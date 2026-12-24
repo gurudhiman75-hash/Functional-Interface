@@ -15,9 +15,9 @@ const spelling:PracticeSet={
       throw new Error(`Invalid CP002 spelling context ${id}`);
     const [a,b,c]=source.x.incorrect;
     const blank=sentence.replace(word,"___");
-    const instruction=["ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸ਼ੁੱਧ ਸ਼ਬਦ ਚੁਣੋ।","ਵਾਕ ਦੇ ਭਾਵ ਅਨੁਸਾਰ ਢੁਕਵਾਂ ਸ਼ੁੱਧ ਰੂਪ ਚੁਣੋ।","ਸ਼ੁੱਧ ਸ਼ਬਦ ਚੁਣ ਕੇ ਵਾਕ ਪੂਰਾ ਕਰੋ।"][index%3];
+    const stem=[`ਵਾਕ “${blank}” ਦੀ ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸ਼ੁੱਧ ਸ਼ਬਦ ਚੁਣੋ।`,`ਵਾਕ “${blank}” ਦੀ ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਭਾਵ ਅਨੁਸਾਰ ਢੁਕਵਾਂ ਸ਼ੁੱਧ ਰੂਪ ਚੁਣੋ।`,`ਸ਼ੁੱਧ ਸ਼ਬਦ ਚੁਣ ਕੇ ਵਾਕ “${blank}” ਪੂਰਾ ਕਰੋ।`][index%3]!;
     const note=generateCP002F01(source.i+1,"Easy").explanation;
-    return [`CP002-EX-${id}`,`${blank}\n${instruction}`,word,a!,b!,c!,`${sentence} ${note}`];
+    return [`CP002-EX-${id}`,stem,word,a!,b!,c!,`${sentence} ${note}`];
   }),
 };
 

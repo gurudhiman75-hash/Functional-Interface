@@ -73,7 +73,7 @@ export function generateCP008F07(seed:number,difficulty:PunjabiDifficulty){
  const combos=[`${altP} — ${s.affix}`,`${p.affix} — ${altS}`,`${altP} — ${altS}`];
  return assemble({seed,difficulty,familyId:"F07",subtype:"DUAL_AFFIX_DIAGNOSIS",
   stem:pickVariant([`‘${p.derived}’ ਦਾ ਅਗੇਤਰ ਅਤੇ ‘${s.derived}’ ਦਾ ਪਿਛੇਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।`,
-   `ਪਹਿਲੇ ਸ਼ਬਦ ਦਾ ਅਗੇਤਰ ਤੇ ਦੂਜੇ ਦਾ ਪਿਛੇਤਰ ਕਿਹੜਾ ਹੈ?\n1. ${p.derived}\n2. ${s.derived}`],r),
+   `‘${p.derived}’ ਵਿੱਚ ਅਗੇਤਰ ਅਤੇ ‘${s.derived}’ ਵਿੱਚ ਪਿਛੇਤਰ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਹਨ?`],r),
   correctAnswer:`${p.affix} — ${s.affix}`,distractors:combos,
   explanation:`${affixNote(p,affixById(p.affixId))}\n${affixNote(s,affixById(s.affixId))}`,
   authorityIds:[p.affixId,p.id,s.affixId,s.id]});
@@ -84,7 +84,7 @@ export function generateCP008F08(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Hard"],"F08");const pairCap=CP008_PREFIX_DERIVATIONS.length*CP008_SUFFIX_DERIVATIONS.length,cap=pairCap*4,r=ord(seed,cap),pattern=r%4,pair=Math.floor(r/4),p=CP008_PREFIX_DERIVATIONS[Math.floor(pair/CP008_SUFFIX_DERIVATIONS.length)]!,s=CP008_SUFFIX_DERIVATIONS[pair%CP008_SUFFIX_DERIVATIONS.length]!;
  const pa=affixById(p.affixId),sa=affixById(s.affixId),t1=pattern===0||pattern===1,t2=pattern===0||pattern===2;
  const claim1=`‘${p.derived}’ = ‘${t1?p.affix:wrongAffix(pa)}’ + ‘${p.root}’।`,claim2=`‘${s.derived}’ = ‘${s.root}’ + ‘${t2?s.affix:wrongAffix(sa)}’।`,correct=VERDICTS[pattern]!;
- return assemble({seed,difficulty,familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",stem:pickVariant([`ਕਥਨਾਂ ਦੀ ਸਹੀ ਸਥਿਤੀ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਹੇਠਲੇ ਦੋ ਸ਼ਬਦ-ਨਿਖੇੜਾਂ ਨੂੰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਕਿਹੜਾ ਵਿਕਲਪ ਦੋਵੇਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਹੈ?\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`],r),correctAnswer:correct,distractors:VERDICTS,explanation:`ਕਥਨ 1 ${t1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${analysis(p)} = ${p.derived}।\nਕਥਨ 2 ${t2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${analysis(s)} = ${s.derived}।`,authorityIds:[p.affixId,p.id,s.affixId,s.id]});
+ return assemble({seed,difficulty,familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",stem:pickVariant([`ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,`ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਦੋਵਾਂ ਸ਼ਬਦ-ਨਿਖੇੜਾਂ ਨੂੰ ਪਰਖ ਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,`ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਦੋਵਾਂ ਕਥਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?`],r),correctAnswer:correct,distractors:VERDICTS,explanation:`ਕਥਨ 1 ${t1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${analysis(p)} = ${p.derived}।\nਕਥਨ 2 ${t2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${analysis(s)} = ${s.derived}।`,authorityIds:[p.affixId,p.id,s.affixId,s.id]});
 }
 export const CP008_FAMILIES=[
  {familyId:"F01",subtype:"PREFIX_IDENTIFICATION",targetDifficulties:["Easy"] as PunjabiDifficulty[],semanticCapacity:CP008_PREFIX_WORDS.length,generate:generateCP008F01},

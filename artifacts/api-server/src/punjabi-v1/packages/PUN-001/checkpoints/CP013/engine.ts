@@ -119,7 +119,7 @@ export function generateCP013F01(seed:number,difficulty:PunjabiDifficulty){
   stem:pickVariant([
    `ਵਾਕ “${a.sentencePa}” ਦਾ ਬਣਤਰ ਅਤੇ ਕਾਰਜ ਪੱਖੋਂ ਸਹੀ ਵਰਗੀਕਰਨ ਕਿਹੜਾ ਹੈ?`,
    `“${a.sentencePa}” ਨੂੰ ਬਣਤਰ ਅਤੇ ਕਾਰਜ ਦੋਵਾਂ ਪੱਖਾਂ ਤੋਂ ਪਛਾਣੋ।`,
-   `ਦਿੱਤੇ ਵਾਕ ਦੀ ਬਣਤਰ ਅਤੇ ਕਾਰਜ ਪੱਖੋਂ ਸਹੀ ਕਿਸਮ ਚੁਣੋ।\n${a.sentencePa}`
+   `ਵਾਕ “${a.sentencePa}” ਦੀ ਬਣਤਰ ਅਤੇ ਕਾਰਜ ਪੱਖੋਂ ਸਹੀ ਕਿਸਮ ਚੁਣੋ।`
   ],i),
   correctAnswer:correct,distractors:candidates,explanation:structureReason(a)+" "+functionReason(a),authorityIds:[a.id]
  });
@@ -132,8 +132,8 @@ export function generateCP013F02(seed:number,difficulty:PunjabiDifficulty){
   seed,difficulty,familyId:"F02",subtype:"FUNCTION_CLASSIFICATION",
   stem:pickVariant([
    `ਕਾਰਜ ਪੱਖੋਂ ਵਾਕ “${a.sentencePa}” ਦੀ ਕਿਸਮ ਕਿਹੜੀ ਹੈ?`,
-   `“${a.sentencePa}”\nਇਹ ਵਾਕ ਕਾਰਜ ਪੱਖੋਂ ਕਿਸ ਕਿਸਮ ਦਾ ਹੈ?`,
-   `ਵਾਕ ਦਾ ਭਾਵ ਸਮਝ ਕੇ ਇਸ ਦੀ ਕਿਸਮ ਚੁਣੋ।\n${a.sentencePa}`
+   `ਵਾਕ “${a.sentencePa}” ਕਾਰਜ ਪੱਖੋਂ ਕਿਸ ਕਿਸਮ ਦਾ ਹੈ?`,
+   `ਵਾਕ “${a.sentencePa}” ਦੇ ਭਾਵ ਅਨੁਸਾਰ ਇਸ ਦੀ ਕਿਸਮ ਚੁਣੋ।`
   ],i),
   correctAnswer:a.functionType,distractors:FUNCTIONS.filter(x=>x!==a.functionType),explanation:functionReason(a),authorityIds:[a.id]
  });
@@ -147,7 +147,7 @@ export function generateCP013F03(seed:number,difficulty:PunjabiDifficulty){
   stem:pickVariant([
    `ਵਾਕ “${a.originalSentence}” ਨੂੰ ਭਾਵ ਬਿਨਾਂ ਬਦਲੇ ‘${a.targetCategory}’ ਵਿੱਚ ਬਦਲੋ।`,
    `‘${a.targetCategory}’ ਵਿੱਚ “${a.originalSentence}” ਦਾ ਢੁਕਵਾਂ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
-   `ਦਿੱਤੇ ਵਾਕ ਦਾ ਭਾਵ ਕਾਇਮ ਰੱਖਦਿਆਂ ਸਹੀ ਰੂਪਾਂਤਰਣ ਚੁਣੋ।\n${a.originalSentence}`
+   `ਭਾਵ ਕਾਇਮ ਰੱਖਦਿਆਂ ਵਾਕ “${a.originalSentence}” ਦਾ ‘${a.targetCategory}’ ਵਿੱਚ ਸਹੀ ਰੂਪਾਂਤਰਣ ਚੁਣੋ।`
   ],i),
   correctAnswer:a.correctSentence,distractors:a.distractors,explanation:a.explanationPa,authorityIds:[a.id]
  });
@@ -161,7 +161,7 @@ export function generateCP013F04(seed:number,difficulty:PunjabiDifficulty){
   stem:pickVariant([
    `ਰੂਪਾਂਤਰਿਤ ਵਾਕ “${a.correctSentence}” ਦਾ ਮੂਲ ‘${a.originalCategory}’ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
    `“${a.correctSentence}” ਕਿਸ ਮੂਲ ਵਾਕ ਦਾ ਭਾਵ-ਸਮਾਨ ਰੂਪ ਹੈ?`,
-   `ਦਿੱਤੇ ਰੂਪਾਂਤਰਣ ਤੋਂ ਮੂਲ ਵਾਕ ਪਛਾਣੋ।\n${a.correctSentence}`
+   `ਰੂਪਾਂਤਰਿਤ ਵਾਕ “${a.correctSentence}” ਤੋਂ ਮੂਲ ਵਾਕ ਪਛਾਣੋ।`
   ],i),
   correctAnswer:a.originalSentence,distractors:peers.map(x=>x.originalSentence),
   explanation:`ਇਸ ਰੂਪਾਂਤਰਣ ਦਾ ਮੂਲ ਵਾਕ “${a.originalSentence}” ਹੈ। ${a.explanationPa}`,
@@ -177,7 +177,7 @@ export function generateCP013F05(seed:number,difficulty:PunjabiDifficulty){
   stem:pickVariant([
    `ਅਸ਼ੁੱਧ ਵਾਕ “${a.incorrectSentence}” ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
    `“${a.incorrectSentence}” ਨੂੰ ਠੀਕ ਕਰਕੇ ਸਹੀ ਵਾਕ ਚੁਣੋ।`,
-   `ਹੇਠ ਦਿੱਤੇ ਅਸ਼ੁੱਧ ਵਾਕ ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?\n${a.incorrectSentence}`
+   `ਵਾਕ “${a.incorrectSentence}” ਨੂੰ ਸ਼ੁੱਧ ਕਰਨ ਉੱਤੇ ਕਿਹੜਾ ਵਾਕ ਬਣੇਗਾ?`
   ],i),
   correctAnswer:a.correctSentence,distractors:a.distractors,explanation:a.explanationPa,authorityIds:[a.id]
  });
@@ -191,7 +191,7 @@ export function generateCP013F06(seed:number,difficulty:PunjabiDifficulty){
   stem:pickVariant([
    `ਵਾਕ “${a.incorrectSentence}” ਵਿੱਚ ਮੁੱਖ ਵਿਆਕਰਨਕ ਗ਼ਲਤੀ ਕਿਸ ਕਿਸਮ ਦੀ ਹੈ?`,
    `“${a.incorrectSentence}” ਦੀ ਅਸ਼ੁੱਧੀ ਨੂੰ ਸਹੀ ਤਰ੍ਹਾਂ ਪਛਾਣੋ।`,
-   `ਦਿੱਤੇ ਵਾਕ ਵਿੱਚ ਕਿਹੜੀ ਵਿਆਕਰਨਕ ਅਸ਼ੁੱਧੀ ਹੈ?\n${a.incorrectSentence}`
+   `ਵਾਕ “${a.incorrectSentence}” ਵਿੱਚ ਕਿਹੜੀ ਵਿਆਕਰਨਕ ਅਸ਼ੁੱਧੀ ਹੈ?`
   ],i),
   correctAnswer:a.errorType,distractors:errorTypes(a),explanation:a.explanationPa,authorityIds:[a.id]
  });
@@ -231,9 +231,9 @@ export function generateCP013F08(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F08",subtype:"DUAL_STRUCTURAL_ANALYSIS",
   stem:pickVariant([
-   `ਦੋਵੇਂ ਵਾਕਾਂ ਦਾ ਬਣਤਰ ਅਤੇ ਕਾਰਜ ਪੱਖੋਂ ਕ੍ਰਮਵਾਰ ਸਹੀ ਵਰਗੀਕਰਨ ਚੁਣੋ।\n1. ${first.sentencePa}\n2. ${second.sentencePa}`,
-   `ਪਹਿਲੇ ਅਤੇ ਦੂਜੇ ਵਾਕ ਲਈ ਸਹੀ ਬਣਤਰ–ਕਾਰਜ ਜੋੜੇ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਹਨ?\n1. ${first.sentencePa}\n2. ${second.sentencePa}`,
-   `ਹੇਠਲੇ ਦੋ ਵਾਕਾਂ ਦਾ ਪੂਰਾ ਵਿਆਕਰਨਕ ਵਰਗੀਕਰਨ ਕਰੋ।\n1. ${first.sentencePa}\n2. ${second.sentencePa}`
+   `ਹੇਠ ਲਿਖੇ ਵਾਕ ਪੜ੍ਹੋ:\n1. ${first.sentencePa}\n2. ${second.sentencePa}\nਦੋਵਾਂ ਵਾਕਾਂ ਦਾ ਬਣਤਰ ਅਤੇ ਕਾਰਜ ਪੱਖੋਂ ਕ੍ਰਮਵਾਰ ਸਹੀ ਵਰਗੀਕਰਨ ਚੁਣੋ।`,
+   `ਹੇਠ ਲਿਖੇ ਵਾਕ ਪੜ੍ਹੋ:\n1. ${first.sentencePa}\n2. ${second.sentencePa}\nਪਹਿਲੇ ਅਤੇ ਦੂਜੇ ਵਾਕ ਲਈ ਸਹੀ ਬਣਤਰ–ਕਾਰਜ ਜੋੜੇ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਹਨ?`,
+   `ਹੇਠ ਲਿਖੇ ਵਾਕ ਪੜ੍ਹੋ:\n1. ${first.sentencePa}\n2. ${second.sentencePa}\nਬਣਤਰ ਅਤੇ ਕਾਰਜ ਪੱਖੋਂ ਇਹਨਾਂ ਵਾਕਾਂ ਦਾ ਕ੍ਰਮਵਾਰ ਵਰਗੀਕਰਨ ਕਰੋ।`
   ],r),
   correctAnswer:correct,distractors:allLabels,
   explanation:`1. ${structureReason(first)} ${functionReason(first)}\n2. ${structureReason(second)} ${functionReason(second)}`,
@@ -262,9 +262,9 @@ export function generateCP013F10(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F10",subtype:"GRAMMATICAL_BLANK_COMPLETION",
   stem:pickVariant([
-   `ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਰੂਪ ਚੁਣੋ।\n${a.template}`,
-   `ਵਾਕ ਨੂੰ ਵਿਆਕਰਨ ਪੱਖੋਂ ਸ਼ੁੱਧ ਕਰਨ ਲਈ ਖ਼ਾਲੀ ਥਾਂ ਭਰੋ।\n${a.template}`,
-   `ਦਿੱਤੇ ਵਾਕ ਵਿੱਚ ਖ਼ਾਲੀ ਥਾਂ ਉੱਤੇ ਕਿਹੜਾ ਰੂਪ ਢੁਕਵਾਂ ਹੈ?\n${a.template}`
+   `ਵਾਕ “${a.template}” ਦੀ ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਰੂਪ ਚੁਣੋ।`,
+   `ਵਾਕ “${a.template}” ਦੀ ਖ਼ਾਲੀ ਥਾਂ ਵਿਆਕਰਨ ਪੱਖੋਂ ਸ਼ੁੱਧ ਰੂਪ ਨਾਲ ਭਰੋ।`,
+   `ਵਾਕ “${a.template}” ਦੀ ਖ਼ਾਲੀ ਥਾਂ ਉੱਤੇ ਕਿਹੜਾ ਰੂਪ ਢੁਕਵਾਂ ਹੈ?`
   ],i),
   correctAnswer:a.correct,distractors:a.distractors,
   explanation:a.explanation,authorityIds:[a.authorityId]
@@ -285,9 +285,9 @@ export function generateCP013F11(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F11",subtype:"MIXED_RULE_VERIFICATION",
   stem:pickVariant([
-   `ਹੇਠਲੇ ਦੋ ਕਥਨਾਂ ਨੂੰ ਵਿਆਕਰਨ ਅਨੁਸਾਰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,
-   `ਦੋਵਾਂ ਕਥਨਾਂ ਦੀ ਜਾਂਚ ਕਰਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,
-   `ਵਾਕ-ਵਰਗੀਕਰਨ ਅਤੇ ਵਾਕ-ਸ਼ੁੱਧੀ ਬਾਰੇ ਦੋਵੇਂ ਕਥਨਾਂ ਨੂੰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`
+   `ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਦੋਵਾਂ ਕਥਨਾਂ ਨੂੰ ਵਿਆਕਰਨ ਅਨੁਸਾਰ ਪਰਖ ਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,
+   `ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਦੋਵਾਂ ਕਥਨਾਂ ਦੀ ਜਾਂਚ ਕਰਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,
+   `ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਵਾਕ-ਵਰਗੀਕਰਨ ਅਤੇ ਵਾਕ-ਸ਼ੁੱਧੀ ਬਾਰੇ ਇਹਨਾਂ ਕਥਨਾਂ ਲਈ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`
   ],r),
   correctAnswer:VERDICTS[pattern]!,distractors:VERDICTS,
   explanation:`ਕਥਨ 1 ${t1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${structureReason(first)} ${functionReason(first)}\nਕਥਨ 2 ${t2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। “${second.correctSentence}” ${second.explanationPa}`,

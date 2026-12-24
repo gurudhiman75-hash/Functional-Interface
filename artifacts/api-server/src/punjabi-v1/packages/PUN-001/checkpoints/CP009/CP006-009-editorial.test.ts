@@ -47,7 +47,7 @@ test("each relation occurs equally often and the key matches both printed pairs"
  const counts=new Map<string,number>(),stems=new Set<string>();
  for(let seed=1;seed<=21560;seed++){
   const q=vocab[6]!.generate(seed,"Hard");
-  const expected=q.stem.split("\n").slice(1).map(line=>labels.get(line.slice(3))).join(" — ");
+  const expected=q.stem.split("\n").slice(1,3).map(line=>labels.get(line.slice(3))).join(" — ");
   assert.equal(q.options[q.correctIndex],expected);
   counts.set(expected,(counts.get(expected)??0)+1);
   stems.add(q.stem);

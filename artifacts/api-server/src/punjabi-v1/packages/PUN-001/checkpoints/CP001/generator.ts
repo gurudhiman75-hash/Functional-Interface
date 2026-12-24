@@ -335,7 +335,7 @@ export function generateCP001F11(seed: number, difficulty: PunjabiDifficulty): P
   const correct = mappingText(quartet, [0, 0, 0, 0]);
   return assemble({
     seed, difficulty, familyId: "F11", subtype: "FOUR_WORD_FEATURE_MATCH",
-    stem: `ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਿਹੜਾ ਹੈ? ${quartet.map(promptWord).join(" · ")}`,
+    stem: `${quartet.map(promptWord).join(", ")} — ਇਹਨਾਂ ਦਾ ਸਹੀ ਮੇਲ ਕਿਹੜਾ ਹੈ?`,
     correctAnswer: correct,
     distractors: [
       mappingText(quartet, [1, 1, 0, 0]),
@@ -490,10 +490,10 @@ function orderPrompt(seed: number, words: boolean): Prompt {
   const random = createRng(`order:${seed}`);
   const candidates = [[1,0,2,3],[0,2,1,3],[0,1,3,2],[2,0,1,3],[1,2,0,3],[0,2,3,1],[3,1,2,0],[2,1,0,3],[0,3,2,1],[3,2,1,0]];
   const [given,...wrong] = random.pickDistinct(candidates,4).map(text);
-  const lead = words ? "ਪਹਿਲੇ ਅੱਖਰ ਅਨੁਸਾਰ ਇਹਨਾਂ ਸ਼ਬਦਾਂ" : "ਪੈਂਤੀ ਅਨੁਸਾਰ ਇਹਨਾਂ ਅੱਖਰਾਂ";
+  const stem = words ? `ਸ਼ਬਦਾਂ ‘${given}’ ਦਾ ਪਹਿਲੇ ਅੱਖਰ ਅਨੁਸਾਰ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?` : `ਅੱਖਰਾਂ ‘${given}’ ਦਾ ਪੈਂਤੀ ਅਨੁਸਾਰ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?`;
   const letters = rows.map(r=>r.text[0]!);
   const positions = letters.map(l=>BASIC_35.find(x=>x.letter===l)!.order);
-  return prompt(rows,`${lead} ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ? ${given}`,
+  return prompt(rows,stem,
     [answer,...wrong],
     `ਪੈਂਤੀ ਵਿੱਚ ${letters.join(", ")} ਦੇ ਸਥਾਨ ਕ੍ਰਮਵਾਰ ${positions.join(", ")} ਹਨ। ਇਸ ਲਈ ਸਹੀ ਕ੍ਰਮ ਹੈ — ${answer}।`);
 }
@@ -516,7 +516,7 @@ function countSigns(seed:number): Prompt {
     const signs = Array.from(w.word).flatMap(ch => CP001_LAGAAN.filter(l => l.symbol === ch).map(l => l.namePa));
     return signs.length ? `‘${w.word}’ ਵਿੱਚ ਲਿਖੀਆਂ ਮਾਤਰਾਵਾਂ ਦੀ ਗਿਣਤੀ ${signs.length} ਹੈ (${signs.join(", ")})।` : `‘${w.word}’ ਵਿੱਚ ਕੋਈ ਮਾਤਰਾ ਨਹੀਂ ਲਿਖੀ ਗਈ।`;
   }).join(" ");
-  return prompt(rows,`‘${rows[0]!.word}’ ਅਤੇ ‘${rows[1]!.word}’ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਮਾਤਰਾ-ਚਿੰਨ੍ਹ ਲਿਖੇ ਹਨ? ਮੁਕਤਾ ਅਤੇ ਲਗਾਖਰ ਨਾ ਗਿਣੋ।`,
+  return prompt(rows,`ਮੁਕਤਾ ਅਤੇ ਲਗਾਖਰ ਛੱਡ ਕੇ ‘${rows[0]!.word}’ ਅਤੇ ‘${rows[1]!.word}’ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੇ ਮਾਤਰਾ-ਚਿੰਨ੍ਹ ਲਿਖੇ ਹਨ?`,
     answers,`${details} ਕੁੱਲ ${counts[0]} + ${counts[1]} = ${n}।`);
 }
 const additions = [

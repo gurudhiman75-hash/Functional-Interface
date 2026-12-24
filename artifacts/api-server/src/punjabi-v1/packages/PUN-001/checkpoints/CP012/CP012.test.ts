@@ -52,7 +52,7 @@ for(const family of CP012_FAMILIES){
    assert(!/(ਬਾਕੀ ਵਿਕਲਪ|ਬਾਕੀ ਤਿੰਨੇ|ਸਿੱਧੇ ਅਰਥ|ਪ੍ਰਮਾਣਿਤ|ਟਕਸਾਲੀ|ਟ੍ਰਿਕ|ਸ਼ਾਰਟਕੱਟ)/u.test(`${q.stem} ${q.explanation}`),`${q.id}: editorial filler`);
    if(family.familyId==="F05"){
     const authority=CP012_AUTHORITIES.find(a=>a.id===q.metadata.authorityIds[0])!;
-    assert(q.stem.includes(authority.situationPa),`${q.id}: situation family must use authored authority situation`);
+    assert(q.stem.includes(authority.situationPa.replace(/।$/u,"")),`${q.id}: situation family must use authored authority situation`);
    }
    assert(!local.has(q.metadata.fingerprint),`${q.id}: duplicate family fingerprint`);local.add(q.metadata.fingerprint);
    assert(!global.has(q.metadata.fingerprint),`${q.id}: cross-family collision`);global.add(q.metadata.fingerprint);

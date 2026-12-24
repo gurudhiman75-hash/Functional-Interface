@@ -45,7 +45,7 @@ for (const family of CP001_FAMILIES) {
         const passing = q.options.filter(w=>w.includes(mark.symbol)!==q.stem.includes("ਨਹੀਂ"));
         assert.deepEqual(passing,[key]);
       } else if (id==="F16" || id==="F19") {
-        const given = q.stem.split("? ")[1]!.split(", ");
+        const given = q.stem.split("‘")[1]!.split("’")[0]!.split(", ");
         const pos = (w:string) => alphabet.indexOf(w[0]!);
         assert.ok(given.every(w=>pos(w)>=0));
         for(const option of q.options) assert.deepEqual(option.split(", ").sort(),[...given].sort());

@@ -243,7 +243,7 @@ export function generateCP004F04(seed: number, difficulty: PunjabiDifficulty): P
   const pair = CP004_DIRECT_NUMBER_PAIRS[index]!;
   return assemble({
     seed, difficulty, familyId: "F04", subtype: "SINGULAR_TO_PLURAL",
-    stem: pluralPractice[pair.singular] ? `‘${pair.singular}’ ਦਾ ਢੁਕਵਾਂ ਬਹੁਵਚਨ ਚੁਣ ਕੇ ਵਾਕ ਪੂਰਾ ਕਰੋ।\n${pluralPractice[pair.singular]![0]}` : directNumberStem(pair.singular, "ਬਹੁਵਚਨ", index),
+    stem: pluralPractice[pair.singular] ? `‘${pair.singular}’ ਦਾ ਢੁਕਵਾਂ ਬਹੁਵਚਨ ਚੁਣ ਕੇ ਵਾਕ “${pluralPractice[pair.singular]![0]}” ਪੂਰਾ ਕਰੋ।` : directNumberStem(pair.singular, "ਬਹੁਵਚਨ", index),
     correctAnswer: pair.plural,
     distractors: pluralPractice[pair.singular]?.slice(1) ?? numberDistractors(pair, "plural"),
     explanation: numberNote(pair),
@@ -316,10 +316,10 @@ export function generateCP004F08(seed: number, difficulty: PunjabiDifficulty): P
   // Some error sentences are shared by singular and plural exercises.
   const subject = context.correct.split(/\s+/u).slice(0,context.correct.startsWith("ਮੇ")?2:1).join(" ");
   const stem = variant([
-    `‘${wrong}’\nਵਾਕ ਦਾ ਕਰਤਾ ‘${subject}’ ਰੱਖ ਕੇ ਸਹੀ ਵਾਕ ਚੁਣੋ।`,
-    `ਕਰਤਾ ‘${subject}’ ਹੋਵੇ ਤਾਂ ਇਸ ਵਾਕ ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?\n‘${wrong}’`,
-    `‘${wrong}’\n‘${subject}’ ਅਨੁਸਾਰ ਵਾਕ ਵਿੱਚ ਲਿੰਗ ਤੇ ਵਚਨ ਦਾ ਮੇਲ ਠੀਕ ਕਰੋ।`,
-    `ਹੇਠਲੇ ਵਾਕ ਨੂੰ ‘${subject}’ ਨਾਲ ਸ਼ੁਰੂ ਕਰ ਕੇ ਸ਼ੁੱਧ ਰੂਪ ਚੁਣੋ।\n‘${wrong}’`,
+    `ਵਾਕ “${wrong}” ਦਾ ਕਰਤਾ ‘${subject}’ ਰੱਖ ਕੇ ਸਹੀ ਵਾਕ ਚੁਣੋ।`,
+    `ਕਰਤਾ ‘${subject}’ ਹੋਵੇ ਤਾਂ ਵਾਕ “${wrong}” ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
+    `ਵਾਕ “${wrong}” ਵਿੱਚ ‘${subject}’ ਅਨੁਸਾਰ ਲਿੰਗ ਤੇ ਵਚਨ ਦਾ ਮੇਲ ਠੀਕ ਕਰੋ।`,
+    `ਵਾਕ “${wrong}” ਨੂੰ ‘${subject}’ ਨਾਲ ਸ਼ੁਰੂ ਕਰ ਕੇ ਸ਼ੁੱਧ ਰੂਪ ਚੁਣੋ।`,
   ], rank);
   return assemble({
     seed, difficulty, familyId: "F08", subtype: "AGREEMENT_ERROR_CORRECTION",

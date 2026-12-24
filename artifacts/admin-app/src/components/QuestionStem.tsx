@@ -4,7 +4,7 @@ export function QuestionStem({ text, className, lang, compact = false }: {
   text: string; className?: string; lang?: string; compact?: boolean;
 }) {
   const lists = matchingLists(text);
-  if (!lists) return <p lang={lang} className={className}>{text}</p>;
+  if (!lists) return <p lang={lang} className={compact ? className : `whitespace-pre-line ${className ?? ''}`}>{text}</p>;
   if (compact) return <p lang={lang} className={className}>{lists.instruction} · {lists.rows.map(row => row[0].text).join(', ')}</p>;
   return (
     <div className={className} lang={lang}>
