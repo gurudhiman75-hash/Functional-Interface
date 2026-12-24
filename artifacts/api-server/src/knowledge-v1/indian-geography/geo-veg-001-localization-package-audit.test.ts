@@ -35,6 +35,8 @@ for (const question of corpus) {
     const nativeScript = language === "hi" ? /\p{Script=Devanagari}/u : /\p{Script=Gurmukhi}/u;
     const foreignScript = language === "hi" ? /\p{Script=Gurmukhi}/u : /\p{Script=Devanagari}/u;
     for (const field of [version.stem, ...version.options, version.explanation]) {
+      // Match codes, years and percentages read the same in every language.
+      if (/^[A-O\d ,.%–-]+$/.test(field)) continue;
       assert.match(field, nativeScript, `${question.questionId}/${language}`);
       assert.doesNotMatch(field, foreignScript, `${question.questionId}/${language}`);
       assert.doesNotMatch(field.replace(/\b(?:II|III|IV)\b/g, ""), /[A-Za-z]{2,}/, `${question.questionId}/${language}`);
