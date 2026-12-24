@@ -53,8 +53,8 @@ router.get("/quick/revision", authenticate, read, (req, res) =>
 router.get("/quick/range", authenticate, read, (req, res) =>
   respond(res, async () => (await runtime()).loadQuickDeskRange(requiredDate(req.query.from), requiredDate(req.query.to))));
 
-router.post("/quick/fetch", authenticate, edit, (_req, res) =>
-  respond(res, async () => (await runtime()).fetchQuickDeskFeeds()));
+router.post("/quick/fetch", authenticate, edit, (req, res) =>
+  respond(res, async () => (await runtime()).fetchQuickDeskFeeds(req.body?.date ? requiredDate(req.body.date) : undefined)));
 
 router.post("/quick/assist", authenticate, edit, (req, res) =>
   respond(res, async () => {

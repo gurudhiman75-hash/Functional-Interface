@@ -64,7 +64,7 @@ export const getQuickDesk = (date: string) => get<QuickDesk>('', { date });
 export const getHistory = (date: string) => get<{ entries: HistoryEntry[] }>('/history', { date });
 export const getRevision = (date: string, revision: number) => get<{ stories: Story[] }>('/revision', { date, revision: String(revision) });
 export const getRange = (from: string, to: string) => get<{ days: RangeDay[] }>('/range', { from, to });
-export const fetchQuickDeskFeeds = () => post<{ created: number; failed: number }>('/fetch', {});
+export const fetchQuickDeskFeeds = (date: string) => post<{ created: number; failed: number }>('/fetch', { date });
 export const changeDesk = (action: DeskAction, body: { date: string; revision: number; stories?: Story[]; language?: Language; comment?: string }) =>
   post<{ revision: number }>(`/${action}`, body);
 export const draftStudy = (story: Story) =>
