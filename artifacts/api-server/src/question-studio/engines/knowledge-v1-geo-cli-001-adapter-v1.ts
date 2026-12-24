@@ -1,3 +1,4 @@
+import { resolveGeoSourceIdsV1 } from "../../knowledge-v1/indian-geography/editorial-v1/geo-added-topics-v1";
 import {
   GEO_CLI_001_OWNING_AUTHORITY_V3,
   auditGeoCli001OwningAuthorityV3,
@@ -278,8 +279,8 @@ export const knowledgeV1GeoCli001QuestionStudioAdapterV1: QuestionStudioEngineAd
       explanation: localizeIndianGeoQuestionV1(question, language, "GEO-CLI-001").explanation,
         difficulty: question.difficulty,
         difficultyLabel: question.difficulty,
-        sourceIds: [...question.sourceIds],
-        sourceFactIds: [...question.sourceFactIds],
+        sourceIds: [...resolveGeoSourceIdsV1(question.questionId, question.sourceIds)],
+        sourceFactIds: [...resolveGeoSourceIdsV1(question.questionId, question.sourceFactIds)],
         solverAuthority: "GEO_CLI_001_OWNING_AUTHORITY_V3",
         registrationStatus: "REGISTERED_REVIEW_ONLY",
         registrationAuthorityId,

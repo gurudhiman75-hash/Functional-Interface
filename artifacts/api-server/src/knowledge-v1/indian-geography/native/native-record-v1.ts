@@ -25,6 +25,8 @@ export function indianGeoNativeSourceHashV1(stem: string, options: readonly stri
 }
 
 // Isolated acronyms, Roman numerals and single Latin labels are allowed.
+// Köppen climate codes are printed in Latin letters in Hindi and Punjabi papers too.
+const KOPPEN_CODES = new Set(["Amw", "BSh", "BWh", "Cwg", "Dfc"]);
 const WORD_TOKEN = /[\p{L}\p{M}\p{Nd}]+/gu;
 const LATIN_WORD = /(?=[A-Za-z]*[a-z])[A-Za-z]{3,}/;
 const LATIN = /\p{Script=Latin}/u;
@@ -32,6 +34,6 @@ const INDIC = /[\p{Script=Devanagari}\p{Script=Gurmukhi}]/u;
 
 export function indianGeoNativeResidueCountV1(text: string): number {
   return (text.match(WORD_TOKEN) ?? []).filter(
-    (word) => LATIN_WORD.test(word) || (LATIN.test(word) && INDIC.test(word)),
+    (word) => (LATIN_WORD.test(word) && !KOPPEN_CODES.has(word)) || (LATIN.test(word) && INDIC.test(word)),
   ).length;
 }
