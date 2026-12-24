@@ -57,6 +57,8 @@ export type QuestionStudioGenerationRequest = {
   seed?: string;
   /** Internal only. Never populated from the HTTP request body. */
   pgkExcludedQuestionIds?: ReadonlySet<string>;
+  /** Server-only content keys for fresh Punjabi Grammar draws. */
+  punExcludedKeys?: readonly string[];
   runtimeMode?: string;
   canonicalProblemId?: string;
   questionLanguageId?: string;

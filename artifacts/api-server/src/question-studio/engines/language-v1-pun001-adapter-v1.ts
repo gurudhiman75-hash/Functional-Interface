@@ -1,3 +1,4 @@
+import { punKey } from "../pun-selection";
 import {addedFamilies, extraCapacity, extraLimits} from "../../punjabi-v1/packages/PUN-001/checkpoints/expansion";
 import type {
   PunjabiDifficulty,
@@ -327,6 +328,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
     const baseSeed = normalizedText(request.seed) || "pun001-question-studio-review-v1";
     const cpOffset = stableSeed(`${baseSeed}:cp`) - 1;
     const questions: Record<string, unknown>[] = [];
+    const used = request.punExcludedKeys ? new Set(request.punExcludedKeys) : undefined;
     let spellingIndex = 0;
     const seenByFamily = new Map<string, Set<string>>();
 
@@ -350,7 +352,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         explicitFamily,
         requestedDifficulty === "Mixed" && !explicitFamily ? index + 1 : preliminarySeed,
       );
-      const family = chooseFamily(
+      let family = chooseFamily(
         cp,
         difficulty,
         selection.familyId,
@@ -365,7 +367,25 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       let question = family.generate(generationSeed, difficulty);
       const selector = cp.cpId + "-" + family.familyId;
       const limit = cp.cpId === "PUN-001-CP001" ? cp001Capacity[family.familyId] : extraLimits.get(selector);
-      if (limit) {
+      if (used) {
+        // Stay in the selected checkpoint and difficulty. Rotate eligible families
+        // when a small family runs out, without widening an explicit selector.
+        let key = punKey(question.stem, question.options);
+        for (let retry = 1; used.has(key) && retry <= 256; retry++) {
+          family = chooseFamily(cp, difficulty, selection.familyId, preliminarySeed + retry);
+          generationSeed = stableSeed(`${baseSeed}:${index}:${cp.cpId}:${family.familyId}:${difficulty}:retry:${retry}`);
+          if (cp.cpId === "PUN-001-CP002" && family.familyId === "F07") {
+            generationSeed = balancedDiagnosisSeed(generationSeed, baseSeed, spellingIndex++);
+          }
+          question = family.generate(generationSeed, difficulty);
+          key = punKey(question.stem, question.options);
+        }
+        if (used.has(key)) throw Object.assign(
+          new Error(`Could not find enough unused Punjabi Grammar questions for ${cp.cpId} (${difficulty}). Try a smaller batch or another selection.`),
+          { statusCode: 409 },
+        );
+        used.add(key);
+      } else if (limit) {
         // Only apply this to families with one distinct prompt per ordinal.
         const seen = seenByFamily.get(selector) ?? new Set<string>();
         if (seen.size >= limit) seen.clear();

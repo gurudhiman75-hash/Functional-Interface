@@ -1,3 +1,5 @@
+import type { TransactionSql } from "postgres";
+import { checkPunBatch, punKey } from "../question-studio/pun-selection";
 import { mixtureWindow } from "../question-studio/mixture-coverage";
 import { coverageWindow } from "../question-studio/number-system-coverage";
 import { randomUUID } from "node:crypto";
@@ -26,6 +28,15 @@ import {
 } from "../question-studio/remote-universal-studio-client";
 
 const router = Router();
+
+async function punHistory(sql: typeof sqlClient | TransactionSql) {
+  const rows = await sql`
+    SELECT DISTINCT payload->>'stem' AS stem, payload->'options' AS options
+    FROM content.generation_item_versions
+    WHERE version_number = 1 AND provider_item_id LIKE 'PUN-001-%'
+  `;
+  return rows.map(row => punKey(row.stem, row.options));
+}
 
 const LANGUAGES = new Set(["en", "hi", "pa"]);
 const DIFFICULTIES = new Set(["Easy", "Medium", "Hard"]);
@@ -553,7 +564,9 @@ router.post(
         ? (asString(req.body?.difficulty) || "Medium")
         : difficultyForRequest(req.body?.difficulty, packageId);
     const runId = randomUUID();
-    const seed = asString(req.body?.seed) || (packageId === "PGK-001" ? runId : undefined);
+    const explicitSeed = asString(req.body?.seed);
+    const freshPun = packageId === "PUN-001" && !explicitSeed;
+    const seed = explicitSeed || (packageId === "PGK-001" || freshPun ? runId : undefined);
     const runtimeMode = selectedPackage
       ? validatePackageRuntimeMode(selectedPackage, req.body?.runtimeMode)
       : asString(req.body?.runtimeMode) || undefined;
@@ -643,6 +656,7 @@ router.post(
     const timestamp = new Date().toISOString();
 
     try {
+      const punExcludedKeys = freshPun ? await punHistory(sqlClient) : undefined;
       const generatedQuestions: Array<Record<string, unknown>> = [];
       const generationContexts: Array<Record<string, unknown>> = [];
       let quantPlan: QuantExamProfilePlan | null = null;
@@ -694,7 +708,7 @@ router.post(
         generationContexts.push(...batches.flatMap(b => b.generationContexts));
       } else if (universalStudioRemoteConfigured() && packageId) {
         const remote = await runUniversalStudioRemote({
-          request: generationRequest,
+          request: punExcludedKeys ? { ...generationRequest, punExcludedKeys } : generationRequest,
           count,
           selectedCpIds,
           examProfileId: req.body?.examProfileId,
@@ -776,6 +790,7 @@ router.post(
             count: request.count,
             seed: cpSeed,
             pgkExcludedQuestionIds,
+            punExcludedKeys,
             canonicalProblemId: request.cpId,
           });
 
@@ -882,6 +897,10 @@ router.post(
       const model = quantPlan ? "quant-v4-exam-profile" : selectedEngineId;
 
       await sqlClient.begin(async (tx) => {
+        if (packageId === "PUN-001") {
+          await tx`select pg_advisory_xact_lock(91827, 1093)`;
+          if (freshPun) checkPunBatch(await punHistory(tx), generatedQuestions);
+        }
         if (packageId === "PGK-001") {
           // Serialize the short write window only. A concurrent draw must not save overlapping items.
           await tx`select pg_advisory_xact_lock(91827, 1092)`;
