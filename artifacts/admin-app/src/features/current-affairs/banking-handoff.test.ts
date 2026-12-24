@@ -24,12 +24,12 @@ describe("Gemini banking coverage", () => {
   });
 
   it("keeps flagged releases inside the Gemini export even when the source list exceeds its cap", () => {
-    const routine = Array.from({ length: 450 }, (_, i) => ({ id: "other-" + i, url: "https://example.com/" + i, title: "Another headline", sourceName: "Example", summary: "" }));
+    const routine = Array.from({ length: 900 }, (_, i) => ({ id: "other-" + i, url: "https://example.com/" + i, title: "Another headline", sourceName: "Example", summary: "" }));
     const result = buildPickRequest("2026-12-12", [...routine, nabard, adb], 0);
     expect(result).toContain('"id":"nabard"');
     expect(result).toContain('"id":"adb"');
     expect(result).toContain('"bankingReview":');
-    expect(result).not.toContain('"id":"other-449"');
+    expect(result).not.toContain('"id":"other-899"');
     expect(buildPickRequest("2026-12-12", [nabard, adb], 0, new Set(nabard.relatedUrls))).not.toContain('"id":"nabard"');
   });
 });

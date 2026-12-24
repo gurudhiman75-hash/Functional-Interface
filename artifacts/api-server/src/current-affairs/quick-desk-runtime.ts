@@ -4,6 +4,7 @@ import { sqlClient } from "../lib/db";
 import { onDemandFeedRunKey, runScheduledFeedIngestion } from "./automation";
 import { BANKING_SOURCE_SWEEPS, bankingReviewReason, bankingSourceForUrl } from "./banking-coverage-policy";
 import { PRIORITY_SOURCE_SWEEPS, editorialPriorityReason, sourceHost } from "./editorial-coverage-policy";
+import { mustIncludeReason } from "./must-include";
 import { quickDeskAIAvailable } from "./quick-desk-assist";
 import {
   LANGUAGES, approvalProblems, contentHash, currentApprovals, describeChanges, normalizeStories,
@@ -94,13 +95,14 @@ async function loadReferences() {
 }
 
 export async function loadQuickDesk(date: string) {
-  const [headlines, day, published, references, bankingChecks] = await Promise.all([
+  const [headlines, day, published, references, bankingChecks, fetches] = await Promise.all([
     sqlClient`
       SELECT candidate.id::text AS id, candidate.raw_title AS title,
         candidate.source_url AS url, source.name AS "sourceName",
         source.coverage_domain AS domain, source.source_type AS "sourceType",
         COALESCE(candidate.raw_summary, '') AS summary,
-        to_char(candidate.published_at AT TIME ZONE 'Asia/Kolkata', 'HH12:MI AM') AS "publishedTime"
+        CASE WHEN candidate.payload->>'listingAdapter' = 'pib_month_releases' THEN NULL
+          ELSE to_char(candidate.published_at AT TIME ZONE 'Asia/Kolkata', 'HH12:MI AM') END AS "publishedTime"
       FROM content.current_affairs_ingestion_candidates candidate
       JOIN content.current_affairs_sources source ON source.id=candidate.source_id
       WHERE (source.ingestion_mode <> 'api' OR (source.source_key = 'tavily_open_news'
@@ -123,9 +125,14 @@ export async function loadQuickDesk(date: string) {
         CASE WHEN metadata->>'lastBankingSourceCheckDate' = ${date} THEN metadata->'lastBankingSourceResults' END
       ) AS results FROM content.current_affairs_sources WHERE source_key = 'tavily_open_news'
     `,
+    sqlClient`
+      SELECT max(last_ingested_at) AS "lastFetchedAt" FROM content.current_affairs_sources
+      WHERE ingestion_mode <> 'api' AND last_ingestion_status = 'success'
+    `,
   ]);
   const cleaned = headlines.map((row) => ({
     bankingReview: bankingReviewReason(String(row.title ?? ""), String(row.summary ?? ""), String(row.url ?? "")),
+    mustInclude: mustIncludeReason(String(row.title ?? "")),
     priorityReview: editorialPriorityReason(String(row.title ?? ""), String(row.summary ?? ""), String(row.url ?? ""))?.label ?? null,
     id: String(row.id),
     title: String(row.title ?? "").replace(/\s+/g, " ").trim(),
@@ -137,9 +144,9 @@ export async function loadQuickDesk(date: string) {
     sourceType: String(row.sourceType ?? ""),
     summary: String(row.summary ?? "").replace(/\s+/g, " ").trim().slice(0, 300),
   }));
-  const { visible: regularVisible, hidden } = splitByRelevance(cleaned.filter((item) => !item.priorityReview));
+  const { visible: regularVisible, hidden } = splitByRelevance(cleaned.filter((item) => !item.priorityReview && !item.mustInclude));
   const visibleIds = new Set(regularVisible.map((item) => item.id));
-  const visible = cleaned.filter((item) => item.priorityReview || visibleIds.has(item.id));
+  const visible = cleaned.filter((item) => item.priorityReview || item.mustInclude || visibleIds.has(item.id));
   const results = bankingChecks[0]?.results;
   const checkRows = Array.isArray(results) ? results as Array<{ key: string; status: string; count: number }> : [];
   return {
@@ -155,6 +162,7 @@ export async function loadQuickDesk(date: string) {
     headlines: groupDuplicateHeadlines(visible),
     hidden: hidden.slice(0, 300),
     hiddenCount: hidden.length,
+    lastFetchedAt: fetches[0]?.lastFetchedAt ? new Date(String(fetches[0].lastFetchedAt)).toISOString() : null,
     stage: day.stage,
     revision: day.revision,
     stories: day.document.stories,
