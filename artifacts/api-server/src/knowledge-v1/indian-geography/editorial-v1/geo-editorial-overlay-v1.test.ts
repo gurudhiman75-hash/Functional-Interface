@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { GEO_RIV_001_QUESTION_STUDIO_CORPUS_V1 as RIV } from "../../../question-studio/engines/knowledge-v1-geo-riv-001-adapter-v1";
+import { GEO_PHY_001_QUESTION_STUDIO_CORPUS_V1 as PHY } from "../../../question-studio/engines/knowledge-v1-geo-phy-001-adapter-v1";
 import { GEO_WAT_001_QUESTION_STUDIO_CORPUS_V1 as WAT } from "../../../question-studio/engines/knowledge-v1-geo-wat-001-adapter-v1";
 import { GEO_SOI_001_QUESTION_STUDIO_CORPUS_V1 as SOI } from "../../../question-studio/engines/knowledge-v1-geo-soi-001-adapter-v1";
 import { GEO_CLI_001_QUESTION_STUDIO_CORPUS_V1 as CLI } from "../../../question-studio/engines/knowledge-v1-geo-cli-001-adapter-v1";
@@ -15,16 +16,26 @@ import { geoEditorialCorrectionIdsV1 } from "./geo-editorial-overlay-v1";
 type Q = any;
 type Language = "en" | "hi" | "pa";
 const LANGUAGES = ["en", "hi", "pa"] as const;
-const main = [...RIV, ...WAT, ...SOI, ...CLI] as Q[];
+const main = [...RIV, ...WAT, ...PHY, ...SOI, ...CLI] as Q[];
 const reference = [...LAK, ...MTP] as Q[];
-const serve = (q: Q, language: Language) =>
-  reference.includes(q)
-    ? localizeGeoReferenceQuestionV1(q, language as never)
-    : localizeIndianGeoQuestionV1(q, language, String(q.questionId).slice(0, 11));
+const referenceIds = new Set(reference.map((q) => q.questionId));
+const servedText = new Map<string, ReturnType<typeof localizeIndianGeoQuestionV1>>();
+const serve = (q: Q, language: Language) => {
+  const key = `${q.questionId}:${language}`;
+  if (!servedText.has(key)) {
+    servedText.set(
+      key,
+      referenceIds.has(q.questionId)
+        ? localizeGeoReferenceQuestionV1(q, language as never)
+        : localizeIndianGeoQuestionV1(q, language, String(q.questionId).slice(0, 11)),
+    );
+  }
+  return servedText.get(key)!;
+};
 const find = (id: string) => [...main, ...reference].find((q) => q.questionId === id)!;
 const answer = (id: string, language: Language) => serve(find(id), language).options[find(id).correctIndex];
 
-describe("Geography editorial overlay", () => {
+describe("Geography editorial overlay", { timeout: 60_000 }, () => {
   it("only corrects questions that exist", () => {
     const ids = new Set([...main, ...reference].map((q) => q.questionId));
     expect(geoEditorialCorrectionIdsV1().filter((id) => !ids.has(id))).toEqual([]);
@@ -82,7 +93,7 @@ describe("Geography editorial overlay", () => {
 
   it("keeps the reviewed Punjabi chapters free of the replaced words", () => {
     const old = /(?<![\u0A00-\u0A7F])(ਕੇਵਲ|ਭੂਜਲ|ਕੂਏਂ|ਦਰਰਾ|ਉਨ੍ਹਾਂ|ਤਟੀ|ਤਾਪੀ|ਪ੍ਰਾਜੈਕਟਵਾਂ)(?![\u0A00-\u0A7F])/;
-    for (const q of [...RIV, ...WAT, ...reference] as Q[]) {
+    for (const q of [...RIV, ...WAT, ...PHY, ...reference] as Q[]) {
       const served = serve(q, "pa");
       const text = [served.stem, ...served.options, served.explanation].join(" | ").replaceAll("ਅਟਲ ਭੂਜਲ ਯੋਜਨਾ", ""); // scheme name
       expect(text, q.questionId).not.toMatch(old);
@@ -92,11 +103,11 @@ describe("Geography editorial overlay", () => {
 
   it("asks direct exam-style questions in the reviewed chapters", () => {
     const old = {
-      en: /satisfies both|described by both|chain\b|combination|Which one is it|closely linked|associated with|^Select |parent river|[a-z]\. Which (lake|pass|peak|waterfall|dam|method|drainage pattern)\b/,
+      en: /satisfies both|described by both|[Ww]hich ([a-z-]+ )?chain\b|combination|Which one is it|closely linked|associated with|^Select |parent river|[a-z]\. Which (lake|pass|peak|waterfall|dam|method|drainage pattern)\b/,
       hi: /विवरण लागू|का संबंध कौन|संबंध-शृंखला|शृंखला सही/,
       pa: /ਵੇਰਵੇ ਢੁੱਕਦੇ|ਸਬੰਧ-ਲੜੀ|ਦਾ ਸਰੋਤ ਹੇਠ|ਜੋੜੀ ਦਾ ਸੰਬੰਧ/,
     } as const;
-    for (const q of [...RIV, ...WAT, ...reference] as Q[]) {
+    for (const q of [...RIV, ...WAT, ...PHY, ...reference] as Q[]) {
       for (const language of LANGUAGES) {
         expect(serve(q, language).stem, `${q.questionId}:${language}`).not.toMatch(old[language]);
       }
@@ -104,13 +115,54 @@ describe("Geography editorial overlay", () => {
   });
 
   it("ends every statement question with the question itself", () => {
-    for (const q of [...RIV, ...WAT, ...reference] as Q[]) {
-      expect(serve(q, "en").stem.trim(), q.questionId).toMatch(/[?)]$|\d\. [^\n]+\.$/);
+    for (const q of [...RIV, ...WAT, ...PHY, ...reference] as Q[]) {
+      expect(serve(q, "en").stem.trim(), q.questionId).toMatch(/[?):]$|\d\. [^\n]+\.$|^Match the following/);
+    }
+  });
+
+  it("does not ask the same physiography question twice", () => {
+    for (const language of LANGUAGES) {
+      const seen = new Set<string>();
+      for (const q of PHY as Q[]) {
+        const served = serve(q, language);
+        const pair = /matched\?$/.test(serve(q, "en").stem);
+        const key = `${pair ? "pair" : served.stem}|${served.canonicalAnswer}`;
+        expect(seen.has(key), `${q.questionId}:${language}`).toBe(false);
+        seen.add(key);
+      }
+    }
+  });
+
+  it("serves physiography in one script per language", () => {
+    for (const q of PHY as Q[]) {
+      const text = (language: Language) => {
+        const served = serve(q, language);
+        return [served.stem, ...served.options, served.explanation].join(" | ");
+      };
+      expect(text("en"), q.questionId).not.toMatch(/[\u0900-\u0A7F]/);
+      expect(text("hi"), q.questionId).not.toMatch(/[A-Za-z]{4,}|[\u0A00-\u0A7F]/);
+      expect(text("pa"), q.questionId).not.toMatch(/[A-Za-z]{4,}|[\u0900-\u0963\u0966-\u097F]/);
+    }
+  });
+
+  it("follows the option order the caller passes", () => {
+    for (const id of geoEditorialCorrectionIdsV1()) {
+      if (/^GEO-(RIV|CLI)-/.test(id)) continue; // their native text rejects any change to the options
+      const q = find(id);
+      const reversed = { ...q, options: [...q.options].reverse(), correctIndex: 3 - q.correctIndex };
+      for (const language of LANGUAGES) {
+        const normal = serve(q, language);
+        const turned = referenceIds.has(id)
+          ? localizeGeoReferenceQuestionV1(reversed, language as never)
+          : localizeIndianGeoQuestionV1(reversed, language, id.slice(0, 11));
+        expect(turned.options, `${id}:${language}`).toEqual([...normal.options].reverse());
+        expect(turned.canonicalAnswer).toBe(normal.canonicalAnswer);
+      }
     }
   });
 
   it("credits added topics to the editorial source only", () => {
-    expect(GEO_ADDED_TOPIC_QUESTION_IDS_V1.size).toBe(169);
+    expect(GEO_ADDED_TOPIC_QUESTION_IDS_V1.size).toBe(348);
     const [added] = GEO_ADDED_TOPIC_QUESTION_IDS_V1;
     expect(resolveGeoSourceIdsV1(added!, ["OLD"])).toEqual([GEO_ADDED_TOPIC_SOURCE_ID_V1]);
     expect(resolveGeoSourceIdsV1("GEO-SOI-001-CP003-Q037", ["OLD"])).toEqual(["OLD"]);

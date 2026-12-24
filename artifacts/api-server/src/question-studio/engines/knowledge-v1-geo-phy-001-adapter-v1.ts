@@ -1,3 +1,4 @@
+import { resolveGeoSourceIdsV1 } from "../../knowledge-v1/indian-geography/editorial-v1/geo-added-topics-v1";
 import { deterministicShuffle } from "../../knowledge-v1/deterministic";
 import {
   GEO_PHY_001_CP013_SOURCE_BATCHES_V1,
@@ -317,8 +318,8 @@ export const knowledgeV1GeoPhy001QuestionStudioAdapterV1: QuestionStudioEngineAd
       explanation: localizeIndianGeoQuestionV1(question, language, "GEO-PHY-001").explanation,
         difficulty: question.difficulty,
         difficultyLabel: question.difficulty,
-        sourceIds: [...question.sourceIds],
-        sourceFactIds: [...question.sourceFactIds],
+        sourceIds: resolveGeoSourceIdsV1(question.questionId, question.sourceIds),
+        sourceFactIds: resolveGeoSourceIdsV1(question.questionId, question.sourceFactIds),
         solverAuthority: "GEO_PHY_001_CONTENT_CLOSED_V1",
         registrationStatus: "REGISTERED_REVIEW_ONLY",
         registrationAuthorityId,
