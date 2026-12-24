@@ -43,7 +43,7 @@ describe("Geography editorial overlay", () => {
   });
 
   it("marks the same answer in every language where the option order used to differ", () => {
-    expect(answer("GEO-WAT-001-CP001-Q003", "en")).toBe("Monsoon-dependent rainfall");
+    expect(answer("GEO-WAT-001-CP001-Q003", "en")).toBe("Most rain falls during the monsoon");
     expect(answer("GEO-WAT-001-CP001-Q003", "hi")).toContain("मानसून");
     expect(answer("GEO-WAT-001-CP001-Q003", "pa")).toContain("ਮਾਨਸੂਨ");
     expect(answer("GEO-WAT-001-CP001-Q008", "hi")).toBe("सिंचाई");
@@ -66,7 +66,7 @@ describe("Geography editorial overlay", () => {
     for (const q of RIV as Q[]) {
       const served = serve(q, "en");
       const wrong = served.options[q.correctIndex]!;
-      if (/incorrectly matched/.test(served.stem)) {
+      if (/(incorrectly|NOT correctly) matched/.test(served.stem)) {
         expect(wrong).not.toMatch(/Indus — near Mansarovar|Ravi — near Rohtang/);
       }
       expect(`${served.stem} ${served.explanation}`).not.toMatch(/(Mahi|Sabarmati) is not an estuary/);
@@ -90,8 +90,27 @@ describe("Geography editorial overlay", () => {
     }
   });
 
+  it("asks direct exam-style questions in the reviewed chapters", () => {
+    const old = {
+      en: /satisfies both|described by both|chain\b|combination|Which one is it|closely linked|associated with|^Select |parent river|[a-z]\. Which (lake|pass|peak|waterfall|dam|method|drainage pattern)\b/,
+      hi: /विवरण लागू|का संबंध कौन|संबंध-शृंखला|शृंखला सही/,
+      pa: /ਵੇਰਵੇ ਢੁੱਕਦੇ|ਸਬੰਧ-ਲੜੀ|ਦਾ ਸਰੋਤ ਹੇਠ|ਜੋੜੀ ਦਾ ਸੰਬੰਧ/,
+    } as const;
+    for (const q of [...RIV, ...WAT, ...reference] as Q[]) {
+      for (const language of LANGUAGES) {
+        expect(serve(q, language).stem, `${q.questionId}:${language}`).not.toMatch(old[language]);
+      }
+    }
+  });
+
+  it("ends every statement question with the question itself", () => {
+    for (const q of [...RIV, ...WAT, ...reference] as Q[]) {
+      expect(serve(q, "en").stem.trim(), q.questionId).toMatch(/[?)]$|\d\. [^\n]+\.$/);
+    }
+  });
+
   it("credits added topics to the editorial source only", () => {
-    expect(GEO_ADDED_TOPIC_QUESTION_IDS_V1.size).toBe(155);
+    expect(GEO_ADDED_TOPIC_QUESTION_IDS_V1.size).toBe(169);
     const [added] = GEO_ADDED_TOPIC_QUESTION_IDS_V1;
     expect(resolveGeoSourceIdsV1(added!, ["OLD"])).toEqual([GEO_ADDED_TOPIC_SOURCE_ID_V1]);
     expect(resolveGeoSourceIdsV1("GEO-SOI-001-CP003-Q037", ["OLD"])).toEqual(["OLD"]);
