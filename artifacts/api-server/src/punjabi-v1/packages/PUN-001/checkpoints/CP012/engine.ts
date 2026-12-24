@@ -62,10 +62,19 @@ export function generateCP012F04(seed:number,difficulty:PunjabiDifficulty){
  return assemble({seed,difficulty,familyId:"F04",subtype:"REVERSE_PROVERB_COMPLETION",stem:pickVariant([`ਅਖਾਣ ‘____ ${a.secondPartPa}’ ਦਾ ਪਹਿਲਾ ਹਿੱਸਾ ਚੁਣੋ।`,`‘${a.secondPartPa}’ ਨਾਲ ਪੂਰਾ ਹੋਣ ਵਾਲੇ ਅਖਾਣ ਦਾ ਪਹਿਲਾ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?`,`ਅਖਾਣ ‘____ ${a.secondPartPa}’ ਪੂਰਾ ਕਰੋ।`],i),correctAnswer:a.firstPartPa,distractors:ps.map(x=>x.firstPartPa),explanation:`ਪੂਰਾ ਅਖਾਣ ‘${a.proverbPa}’ ਹੈ।`,authorityIds:[a.id,...ps.slice(0,3).map(x=>x.id)]});
 }
 
+// Some situations are phrases ending in “ਲਈ”; those run straight into the question.
+function situationStem(situation:string,i:number){
+ if(/ ਲਈ।$/u.test(situation)){
+  const phrase=situation.slice(0,-1);
+  return pickVariant([`${phrase} ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਅਖਾਣ ਕਿਹੜਾ ਹੈ?`,`${phrase} ਕਿਹੜਾ ਅਖਾਣ ਵਰਤਿਆ ਜਾਵੇਗਾ?`,`${phrase} ਸਹੀ ਅਖਾਣ ਚੁਣੋ।`],i);
+ }
+ return pickVariant([`“${situation}”\nਇਸ ਸਥਿਤੀ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਅਖਾਣ ਕਿਹੜਾ ਹੈ?`,`“${situation}”\nਇਸ ਪ੍ਰਸੰਗ ਨਾਲ ਕਿਹੜਾ ਅਖਾਣ ਸਭ ਤੋਂ ਵੱਧ ਮੇਲ ਖਾਂਦਾ ਹੈ?`,`“${situation}”\nਇਸ ਸਥਿਤੀ ਨੂੰ ਦਰਸਾਉਣ ਲਈ ਸਹੀ ਅਖਾਣ ਚੁਣੋ।`],i);
+}
+
 export function generateCP012F05(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F05");
  const i=ord(seed,CP012_AUTHORITIES.length),a=CP012_AUTHORITIES[i]!,ps=contrastPeers(a);
- return assemble({seed,difficulty,familyId:"F05",subtype:"AUTHORED_SITUATION_TO_PROVERB",stem:pickVariant([`“${a.situationPa}”\nਇਸ ਸਥਿਤੀ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਅਖਾਣ ਕਿਹੜਾ ਹੈ?`,`“${a.situationPa}”\nਇਸ ਪ੍ਰਸੰਗ ਨਾਲ ਕਿਹੜਾ ਅਖਾਣ ਸਭ ਤੋਂ ਵੱਧ ਮੇਲ ਖਾਂਦਾ ਹੈ?`,`“${a.situationPa}”\nਇਸ ਸਥਿਤੀ ਨੂੰ ਦਰਸਾਉਣ ਲਈ ਸਹੀ ਅਖਾਣ ਚੁਣੋ।`],i),correctAnswer:a.proverbPa,distractors:ps.map(x=>x.proverbPa),explanation:a.explanationPa,authorityIds:[a.id,...ps.slice(0,3).map(x=>x.id)]});
+ return assemble({seed,difficulty,familyId:"F05",subtype:"AUTHORED_SITUATION_TO_PROVERB",stem:situationStem(a.situationPa,i),correctAnswer:a.proverbPa,distractors:ps.map(x=>x.proverbPa),explanation:a.explanationPa,authorityIds:[a.id,...ps.slice(0,3).map(x=>x.id)]});
 }
 
 function mapping(a:CP012Authority,b:CP012Authority=a){return `${a.proverbPa} — ${b.meaningPa}`;}
