@@ -29,7 +29,7 @@ test("noun examples preserve the class and every marked pronoun has a single tar
   CP003_NOUN_AUTHORITIES.forEach((t, i) => {
     const q = CP003_FAMILIES[0]!.generate(i + 1, "Easy");
     assert.equal(q.options[q.correctIndex], t.categoryNamePa);
-    if (q.stem.startsWith("“")) {
+    if (q.stem.startsWith("ਵਾਕ “")) {
       assert(q.stem.split("”")[0]!.includes(t.word));
       counts.set(t.category, (counts.get(t.category) ?? 0) + 1);
     }
@@ -67,6 +67,6 @@ test("all subject completions use the expected form without printing the key", (
     assert.equal(q.options[q.correctIndex], answer);
     assert(q.stem.includes("___"));
     assert(!q.stem.split(/\s+/).includes(answer));
-    assert(q.explanation.includes(q.stem.split("\n\n")[1]!.replace("___", answer)));
+    assert(q.explanation.includes(q.stem.split("“")[1]!.split("”")[0]!.replace("___", answer)));
   });
 });

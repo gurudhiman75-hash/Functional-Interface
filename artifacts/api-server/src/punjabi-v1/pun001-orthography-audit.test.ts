@@ -56,12 +56,24 @@ function screen(cp:string,family:string,seed:number,field:string,value:string, a
   if (!allowBareMark && /ੱ(?=[\s।?!,;:]|$)/u.test(value))
     warning(cp,family,seed,field,"ADDAK_AT_WORD_END_REVIEW",value);
 }
+// Exam layout: the tested sentence, list or passage comes first and the question
+// closes the stem. Quoted text is masked so a question inside it is not counted.
+function checkStemLayout(id:string,stem:string){
+  assert(/[?।]$/u.test(stem),`${id}: stem must end with its question or instruction: ${stem}`);
+  const masked=stem.replace(/“[^”]*”/gu,"“”").replace(/‘[^’\n]*’/gu,"‘’");
+  const lines=masked.split("\n").filter(Boolean);
+  const last=lines.at(-1)!;
+  assert(!/\?\s+\S/u.test(last),`${id}: text follows the question: ${stem}`);
+  assert(!/(ਚੁਣੋ|ਪਛਾਣੋ|ਦੱਸੋ|ਬਦਲੋ|ਭਰੋ|ਪਰਖੋ)।\s*\S/u.test(last),`${id}: text follows the instruction: ${stem}`);
+  assert(lines.length===1 || /^(\d+\.|ਕਥਨ|ਵਾਕ \d|ਹੇਠ|“)/u.test(lines[0]!),`${id}: multi-line stem must open with its material: ${stem}`);
+}
 for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
  const cp="CP"+String(cpIdx+1).padStart(3,"0");
  const families=[...cpFamilies[cpIdx]!,...addedFamilies(cp)];
  for(const family of families) {
    report.checkedFamilies++;
    for(const difficulty of family.targetDifficulties) {
+     for(let seed=1;seed<=250;seed++) checkStemLayout(`${cp} ${family.familyId} seed ${seed}`,family.generate(seed,difficulty).stem);
      for(const seed of [1,2,3,7,17,43,101,257]){
        const q=family.generate(seed,difficulty);
        report.checkedGeneratedQuestions++;

@@ -50,8 +50,8 @@ const situations:Record<string,string>={
 export function generateCP011F03(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F03");const i=ord(seed,CP011_AUTHORITIES.length),a=CP011_AUTHORITIES[i]!,ps=pickSafe(a,4,seed+29);
  return assemble({seed,difficulty,familyId:"F03",subtype:"AUTHORED_CONTEXT_TO_IDIOM",stem:situations[a.idiomPa]
-  ? `${situations[a.idiomPa]}\n\nਇਸ ਸਥਿਤੀ ਲਈ ਕਿਹੜਾ ਮੁਹਾਵਰਾ ਢੁਕਵਾਂ ਹੈ?`
-  : `${a.contextSentence.replace(/_+/g,"____")}\n\nਖ਼ਾਲੀ ਥਾਂ ਦੇ ਭਾਵ ਅਨੁਸਾਰ ਮੁਹਾਵਰੇ ਦਾ ਮੂਲ ਰੂਪ ਚੁਣੋ।`,correctAnswer:a.idiomPa,distractors:ps.map(x=>x.idiomPa),explanation:a.explanationPa,authorityIds:[a.id,...ps.map(x=>x.id)]});
+  ? `“${situations[a.idiomPa]}”\nਇਸ ਸਥਿਤੀ ਲਈ ਕਿਹੜਾ ਮੁਹਾਵਰਾ ਢੁਕਵਾਂ ਹੈ?`
+  : `ਵਾਕ “${a.contextSentence.replace(/_+/g,"____")}” ਵਿੱਚ ਖ਼ਾਲੀ ਥਾਂ ਦੇ ਭਾਵ ਅਨੁਸਾਰ ਮੁਹਾਵਰੇ ਦਾ ਮੂਲ ਰੂਪ ਚੁਣੋ।`,correctAnswer:a.idiomPa,distractors:ps.map(x=>x.idiomPa),explanation:a.explanationPa,authorityIds:[a.id,...ps.map(x=>x.id)]});
 }
 export function generateCP011F04(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F04");const i=ord(seed,CP011_AUTHORITIES.length),a=CP011_AUTHORITIES[i]!,ps=pickSafe(a,3,seed+41);
@@ -70,14 +70,14 @@ export function generateCP011F07(seed:number,difficulty:PunjabiDifficulty){
  const correct=`${first.idiomPa} — ${second.idiomPa}`;
  const y=pickSafe(second,4,seed+83).find(x=>x.id!==first.id&&x.id!==alt[0]!.id)!;
  const distractors=[`${first.idiomPa} — ${y.idiomPa}`,`${alt[0]!.idiomPa} — ${second.idiomPa}`,`${alt[0]!.idiomPa} — ${y.idiomPa}`];
- return assemble({seed,difficulty,familyId:"F07",subtype:"ORDERED_DUAL_MEANING_TO_IDIOM",stem:pickVariant([`ਦੋਵੇਂ ਅਰਥਾਂ ਲਈ ਕ੍ਰਮਵਾਰ ਸਹੀ ਮੁਹਾਵਰੇ ਚੁਣੋ।\n1. ${first.meaningPa}\n2. ${second.meaningPa}`,`ਪਹਿਲੇ ਅਤੇ ਦੂਜੇ ਭਾਵ ਲਈ ਸਹੀ ਮੁਹਾਵਰੇ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਹਨ?\n1. ${first.meaningPa}\n2. ${second.meaningPa}`,`ਹੇਠਲੇ ਦੋ ਭਾਵਾਂ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਸਹੀ ਮੁਹਾਵਰਾ-ਜੋੜਾ ਚੁਣੋ।\n1. ${first.meaningPa}\n2. ${second.meaningPa}`],i),correctAnswer:correct,distractors,explanation:`1. ${first.explanationPa}\n2. ${second.explanationPa}`,authorityIds:[first.id,second.id,alt[0]!.id,y.id]});
+ return assemble({seed,difficulty,familyId:"F07",subtype:"ORDERED_DUAL_MEANING_TO_IDIOM",stem:pickVariant([`ਹੇਠ ਲਿਖੇ ਅਰਥ ਪੜ੍ਹੋ:\n1. ${first.meaningPa}\n2. ${second.meaningPa}\nਦੋਵਾਂ ਅਰਥਾਂ ਲਈ ਕ੍ਰਮਵਾਰ ਸਹੀ ਮੁਹਾਵਰੇ ਚੁਣੋ।`,`ਹੇਠ ਲਿਖੇ ਅਰਥ ਪੜ੍ਹੋ:\n1. ${first.meaningPa}\n2. ${second.meaningPa}\nਪਹਿਲੇ ਅਤੇ ਦੂਜੇ ਅਰਥ ਲਈ ਸਹੀ ਮੁਹਾਵਰੇ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਹਨ?`,`ਹੇਠ ਲਿਖੇ ਅਰਥ ਪੜ੍ਹੋ:\n1. ${first.meaningPa}\n2. ${second.meaningPa}\nਇਹਨਾਂ ਅਰਥਾਂ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਸਹੀ ਮੁਹਾਵਰਾ-ਜੋੜਾ ਚੁਣੋ।`],i),correctAnswer:correct,distractors,explanation:`1. ${first.explanationPa}\n2. ${second.explanationPa}`,authorityIds:[first.id,second.id,alt[0]!.id,y.id]});
 }
 const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"] as const;
 export function generateCP011F08(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Hard"],"F08");const pairCap=SAFE_ORDERED_PAIRS.length,cap=pairCap*4,r=ord(seed,cap),pattern=r%4,pairIndex=Math.floor(r/4),{first,second}=SAFE_ORDERED_PAIRS[pairIndex]!;
  const firstWrong=pickSafe(first,1,pairIndex+101)[0]!,secondWrong=pickSafe(second,1,pairIndex+131)[0]!,t1=pattern===0||pattern===1,t2=pattern===0||pattern===2;
  const claim1=`‘${first.idiomPa}’ ਦਾ ਅਰਥ ‘${t1?first.meaningPa:firstWrong.meaningPa}’ ਹੈ।`,claim2=`‘${second.idiomPa}’ ਦਾ ਅਰਥ ‘${t2?second.meaningPa:secondWrong.meaningPa}’ ਹੈ।`,correct=VERDICTS[pattern]!;
- return assemble({seed,difficulty,familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",stem:pickVariant([`ਕਥਨਾਂ ਦੀ ਸਹੀ ਸਥਿਤੀ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਹੇਠਲੇ ਦੋ ਮੁਹਾਵਰਾ–ਅਰਥ ਕਥਨਾਂ ਨੂੰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਕਿਹੜਾ ਵਿਕਲਪ ਦੋਵੇਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਹੈ?\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`],r),correctAnswer:correct,distractors:VERDICTS,explanation:`ਕਥਨ 1 ${t1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${first.explanationPa}\nਕਥਨ 2 ${t2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${second.explanationPa}`,authorityIds:[first.id,second.id,firstWrong.id,secondWrong.id]});
+ return assemble({seed,difficulty,familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",stem:pickVariant([`ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,`ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਦੋਵਾਂ ਮੁਹਾਵਰਾ–ਅਰਥ ਕਥਨਾਂ ਨੂੰ ਪਰਖ ਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,`ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਦੋਵਾਂ ਕਥਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?`],r),correctAnswer:correct,distractors:VERDICTS,explanation:`ਕਥਨ 1 ${t1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${first.explanationPa}\nਕਥਨ 2 ${t2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${second.explanationPa}`,authorityIds:[first.id,second.id,firstWrong.id,secondWrong.id]});
 }
 export const CP011_FAMILIES=[
  {familyId:"F01",subtype:"DIRECT_IDIOM_MEANING",targetDifficulties:["Easy"] as PunjabiDifficulty[],semanticCapacity:CP011_AUTHORITIES.length,generate:generateCP011F01},

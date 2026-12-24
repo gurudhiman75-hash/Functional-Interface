@@ -201,7 +201,7 @@ export function generateCP014F07(seed:number,difficulty:PunjabiDifficulty){
  const d3=`${wrong1} — ${wrong2}`;
  return assemble({
   seed,difficulty,familyId:"F07",subtype:"DUAL_PASSAGE_RESOLUTION",
-  stem:`ਹੇਠਾਂ ਦਿੱਤਾ ਪੈਰਾ ਪੜ੍ਹੋ। ਦੋਵੇਂ ਪ੍ਰਸ਼ਨਾਂ ਦੇ ਉੱਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।\n\n${item.passage.textPa}\n\n1. ${item.q1.questionStem}\n2. ${item.q2.questionStem}`,
+  stem:`ਹੇਠਾਂ ਦਿੱਤਾ ਪੈਰਾ ਪੜ੍ਹੋ:\n\n${item.passage.textPa}\n\n1. ${item.q1.questionStem}\n2. ${item.q2.questionStem}\nਦੋਵਾਂ ਪ੍ਰਸ਼ਨਾਂ ਦੇ ਸਹੀ ਉੱਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।`,
   correctAnswer:correct,distractors:[d1,d2,d3],
   explanation:`1. ${item.q1.explanationPa}\n2. ${item.q2.explanationPa}`,
   authorityIds:[item.passage.id,item.q1.qId,item.q2.qId]
@@ -220,9 +220,9 @@ export function generateCP014F08(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F08",subtype:"DUAL_TERMINOLOGY_VERIFICATION",
   stem:pickVariant([
-   `ਦੋਵੇਂ ਪ੍ਰਬੰਧਕੀ ਸ਼ਬਦ-ਜੋੜਿਆਂ ਨੂੰ ਪਰਖ ਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,
-   `ਹੇਠਲੇ ਦੋ ਅਨੁਵਾਦਾਂ ਦੀ ਜਾਂਚ ਕਰਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,
-   `ਕਿਹੜਾ ਵਿਕਲਪ ਦੋਵੇਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਹੈ?\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`
+   `ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਦੋਵਾਂ ਪ੍ਰਬੰਧਕੀ ਸ਼ਬਦ-ਜੋੜਿਆਂ ਨੂੰ ਪਰਖ ਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,
+   `ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਦੋਵਾਂ ਅਨੁਵਾਦਾਂ ਦੀ ਜਾਂਚ ਕਰਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,
+   `ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਦੋਵਾਂ ਕਥਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?`
   ],r),
   correctAnswer:VERDICTS[pattern]!,distractors:VERDICTS,
   explanation:`‘${first.englishTerm}’ ਦਾ ਪੰਜਾਬੀ ਰੂਪ ‘${first.punjabiTerm}’ ਅਤੇ ‘${second.englishTerm}’ ਦਾ ਪੰਜਾਬੀ ਰੂਪ ‘${second.punjabiTerm}’ ਹੈ। ਇਸ ਲਈ ${VERDICTS[pattern]}।`,
@@ -235,7 +235,7 @@ export function generateCP014F09(seed:number,difficulty:PunjabiDifficulty){
  const i=ord(seed,CP014_VOCABULARY_AUTHORITIES.length),a=CP014_VOCABULARY_AUTHORITIES[i]!,p=passageById(a.passageId);
  return assemble({
   seed,difficulty,familyId:"F09",subtype:"VOCABULARY_IN_CONTEXT",
-  stem:`ਹੇਠਾਂ ਦਿੱਤਾ ਪੈਰਾ ਪੜ੍ਹੋ। ਪੈਰੇ ਵਿੱਚ ‘${a.token}’ ਦਾ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਅਰਥ ਕਿਹੜਾ ਹੈ?\n\n${p.textPa}`,
+  stem:`ਹੇਠਾਂ ਦਿੱਤਾ ਪੈਰਾ ਪੜ੍ਹੋ:\n\n${p.textPa}\n\nਪੈਰੇ ਵਿੱਚ ‘${a.token}’ ਦਾ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਅਰਥ ਕਿਹੜਾ ਹੈ?`,
   correctAnswer:a.meaningPa,distractors:a.distractors,explanation:a.explanationPa,authorityIds:[p.id,a.id]
  });
 }
@@ -246,9 +246,9 @@ export function generateCP014F10(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F10",subtype:"PASSAGE_SUPPORTED_STATEMENT",
   stem:pickVariant([
-   `ਪੈਰਾ ਪੜ੍ਹ ਕੇ ਪੈਰੇ ਵਿੱਚ ਦਿੱਤੀ ਜਾਣਕਾਰੀ ਅਨੁਸਾਰ ਸਹੀ ਕਥਨ ਚੁਣੋ।\n\n${p.textPa}`,
-   `ਹੇਠ ਦਿੱਤੇ ਪੈਰੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?\n\n${p.textPa}`,
-   `ਪੈਰੇ ਦੀ ਜਾਣਕਾਰੀ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਕਥਨ ਚੁਣੋ।\n\n${p.textPa}`
+   `ਹੇਠਾਂ ਦਿੱਤਾ ਪੈਰਾ ਪੜ੍ਹੋ:\n\n${p.textPa}\n\nਪੈਰੇ ਵਿੱਚ ਦਿੱਤੀ ਜਾਣਕਾਰੀ ਅਨੁਸਾਰ ਸਹੀ ਕਥਨ ਚੁਣੋ।`,
+   `ਹੇਠਾਂ ਦਿੱਤਾ ਪੈਰਾ ਪੜ੍ਹੋ:\n\n${p.textPa}\n\nਪੈਰੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?`,
+   `ਹੇਠਾਂ ਦਿੱਤਾ ਪੈਰਾ ਪੜ੍ਹੋ:\n\n${p.textPa}\n\nਪੈਰੇ ਦੀ ਜਾਣਕਾਰੀ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਕਥਨ ਚੁਣੋ।`
   ],i),
   correctAnswer:a.supportedStatement,distractors:a.distractors,explanation:a.explanationPa,authorityIds:[p.id,a.id]
  });
@@ -260,9 +260,9 @@ export function generateCP014F11(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F11",subtype:"CONTROLLED_ENGLISH_TO_PUNJABI_SENTENCE",
   stem:pickVariant([
-   `ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਦਾ ਭਾਵ ਸਹੀ ਰੱਖਣ ਵਾਲਾ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਚੁਣੋ।\n${a.english}`,
-   `ਹੇਠਲੇ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਦਾ ਸਹੀ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਕਿਹੜਾ ਹੈ?\n${a.english}`,
-   `ਮੂਲ ਅਰਥ ਬਦਲੇ ਬਿਨਾਂ ਸਹੀ ਪੰਜਾਬੀ ਰੂਪ ਚੁਣੋ।\n${a.english}`
+   `ਅੰਗਰੇਜ਼ੀ ਵਾਕ “${a.english}” ਦਾ ਭਾਵ ਸਹੀ ਰੱਖਣ ਵਾਲਾ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਚੁਣੋ।`,
+   `ਅੰਗਰੇਜ਼ੀ ਵਾਕ “${a.english}” ਦਾ ਸਹੀ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਕਿਹੜਾ ਹੈ?`,
+   `ਮੂਲ ਅਰਥ ਬਦਲੇ ਬਿਨਾਂ ਵਾਕ “${a.english}” ਦਾ ਸਹੀ ਪੰਜਾਬੀ ਰੂਪ ਚੁਣੋ।`
   ],i),
   correctAnswer:a.punjabi,distractors:a.wrongPunjabi,explanation:a.explanationPa,authorityIds:[a.id]
  });
@@ -319,9 +319,9 @@ export function generateCP014F12(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F12",subtype:"CONTROLLED_PUNJABI_TO_ENGLISH_SENTENCE",
   stem:pickVariant([
-   `ਪੰਜਾਬੀ ਵਾਕ ਦਾ ਭਾਵ ਸਹੀ ਰੱਖਣ ਵਾਲਾ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਚੁਣੋ।\n${a.punjabi}`,
-   `ਹੇਠਲੇ ਪੰਜਾਬੀ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਕਿਹੜਾ ਹੈ?\n${a.punjabi}`,
-   `ਦਿੱਤੇ ਪੰਜਾਬੀ ਵਾਕ ਨਾਲ ਅਰਥਕ ਤੌਰ ’ਤੇ ਮੇਲ ਖਾਂਦਾ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਚੁਣੋ।\n${a.punjabi}`
+   `ਪੰਜਾਬੀ ਵਾਕ “${a.punjabi}” ਦਾ ਭਾਵ ਸਹੀ ਰੱਖਣ ਵਾਲਾ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਚੁਣੋ।`,
+   `ਪੰਜਾਬੀ ਵਾਕ “${a.punjabi}” ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਕਿਹੜਾ ਹੈ?`,
+   `ਪੰਜਾਬੀ ਵਾਕ “${a.punjabi}” ਨਾਲ ਅਰਥ ਪੱਖੋਂ ਮੇਲ ਖਾਂਦਾ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਚੁਣੋ।`
   ],i),
   correctAnswer:a.english,distractors:reverseChoices(a),explanation:a.explanationPa,authorityIds:[a.id]
  });

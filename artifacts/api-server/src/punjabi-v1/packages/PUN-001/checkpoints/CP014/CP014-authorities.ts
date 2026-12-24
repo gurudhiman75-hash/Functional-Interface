@@ -96,7 +96,7 @@ export const CP014_PASSAGES: readonly ReadingPassageItem[] = [
       {
         qId: "PSG-002-Q3",
         type: "title",
-        questionStem: "ਇਸ ਪੈਰੇ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਚੁਣੋ:",
+        questionStem: "ਇਸ ਪੈਰੇ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਚੁਣੋ।",
         correctAnswer: "ਪੰਜਾਬ ਦੇ ਦਰਿਆ ਅਤੇ ਆਰਥਿਕ ਜੀਵਨ",
         distractors: [
           "ਫ਼ਾਰਸੀ ਭਾਸ਼ਾ ਦਾ ਵਿਆਕਰਨ",
@@ -290,7 +290,7 @@ export const CP014_PASSAGES: readonly ReadingPassageItem[] = [
     {
       "qId": "PSG-007-Q3",
       "type": "title",
-      "questionStem": "ਇਸ ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਚੁਣੋ:",
+      "questionStem": "ਇਸ ਪੈਰੇ ਦਾ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਚੁਣੋ।",
       "correctAnswer": "ਪੰਜਾਬ ਦੇ ਦਰਿਆ ਅਤੇ ਖੇਤੀਬਾੜੀ ਦੀ ਖ਼ੁਸ਼ਹਾਲੀ",
       "distractors": [
         "ਫ਼ਾਰਸੀ ਬੋਲੀ ਦਾ ਪ੍ਰਭਾਵ",
@@ -419,7 +419,7 @@ export const CP014_PASSAGES: readonly ReadingPassageItem[] = [
     {
       "qId": "PSG-010-Q3",
       "type": "title",
-      "questionStem": "ਇਸ ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਚੁਣੋ:",
+      "questionStem": "ਇਸ ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਸਿਰਲੇਖ ਚੁਣੋ।",
       "correctAnswer": "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ: ਵਿਚਾਰਧਾਰਾ ਅਤੇ ਸਮਾਜਿਕ ਇਨਕਲਾਬ",
       "distractors": [
         "ਬੰਬਾਂ ਦਾ ਇਤਿਹਾਸ",
@@ -517,7 +517,7 @@ export const CP014_PASSAGES: readonly ReadingPassageItem[] = [
       {
         "qId": "PSG-012-Q3",
         "type": "title",
-        "questionStem": "ਇਸ ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਉੱਤਮ ਸਿਰਲੇਖ ਚੁਣੋ:",
+        "questionStem": "ਇਸ ਪੈਰੇ ਦਾ ਸਭ ਤੋਂ ਉੱਤਮ ਸਿਰਲੇਖ ਚੁਣੋ।",
         "correctAnswer": "ਪੰਜਾਬ ਦਾ ਜਲ-ਸੰਕਟ: ਚੁਣੌਤੀਆਂ ਅਤੇ ਹੱਲ",
         "distractors": [
           "ਪੰਜਾਬ ਦੀਆਂ ਨਹਿਰਾਂ",

@@ -47,25 +47,25 @@ export function generateCP012F01(seed:number,difficulty:PunjabiDifficulty){
 export function generateCP012F02(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Easy"],"F02");
  const i=ord(seed,CP012_AUTHORITIES.length),a=CP012_AUTHORITIES[i]!,ps=contrastPeers(a);
- return assemble({seed,difficulty,familyId:"F02",subtype:"FORWARD_PROVERB_COMPLETION",stem:pickVariant([`ਅਖਾਣ ਪੂਰਾ ਕਰੋ: ‘${a.firstPartPa} ____’`,`‘${a.firstPartPa}’ ਤੋਂ ਬਾਅਦ ਅਖਾਣ ਦਾ ਸਹੀ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?`,`ਦਿੱਤੇ ਅਖਾਣ ਦਾ ਅਗਲਾ ਹਿੱਸਾ ਚੁਣੋ: ‘${a.firstPartPa} ____’`],i),correctAnswer:a.secondPartPa,distractors:ps.map(x=>x.secondPartPa),explanation:`ਪੂਰਾ ਅਖਾਣ ‘${a.proverbPa}’ ਹੈ।`,authorityIds:[a.id,...ps.slice(0,3).map(x=>x.id)]});
+ return assemble({seed,difficulty,familyId:"F02",subtype:"FORWARD_PROVERB_COMPLETION",stem:pickVariant([`ਅਖਾਣ ‘${a.firstPartPa} ____’ ਪੂਰਾ ਕਰੋ।`,`‘${a.firstPartPa}’ ਤੋਂ ਬਾਅਦ ਅਖਾਣ ਦਾ ਸਹੀ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?`,`ਅਖਾਣ ‘${a.firstPartPa} ____’ ਦਾ ਅਗਲਾ ਹਿੱਸਾ ਚੁਣੋ।`],i),correctAnswer:a.secondPartPa,distractors:ps.map(x=>x.secondPartPa),explanation:`ਪੂਰਾ ਅਖਾਣ ‘${a.proverbPa}’ ਹੈ।`,authorityIds:[a.id,...ps.slice(0,3).map(x=>x.id)]});
 }
 
 export function generateCP012F03(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Easy"],"F03");
  const i=ord(seed,CP012_AUTHORITIES.length),a=CP012_AUTHORITIES[i]!,ps=contrastPeers(a);
- return assemble({seed,difficulty,familyId:"F03",subtype:"MEANING_TO_PROVERB",stem:pickVariant([`‘${a.meaningPa}’ ਵਾਲੇ ਭਾਵ ਨੂੰ ਦਰਸਾਉਣ ਲਈ ਕਿਹੜਾ ਅਖਾਣ ਢੁਕਵਾਂ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਅਖਾਣ ‘${a.meaningPa}’ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ?`,`ਦਿੱਤੇ ਭਾਵ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਅਖਾਣ ਚੁਣੋ: ‘${a.meaningPa}’`],i),correctAnswer:a.proverbPa,distractors:ps.map(x=>x.proverbPa),explanation:a.explanationPa,authorityIds:[a.id,...ps.slice(0,3).map(x=>x.id)]});
+ return assemble({seed,difficulty,familyId:"F03",subtype:"MEANING_TO_PROVERB",stem:pickVariant([`‘${a.meaningPa}’ ਵਾਲੇ ਭਾਵ ਨੂੰ ਦਰਸਾਉਣ ਲਈ ਕਿਹੜਾ ਅਖਾਣ ਢੁਕਵਾਂ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਅਖਾਣ ‘${a.meaningPa}’ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ?`,`‘${a.meaningPa}’ ਦੇ ਭਾਵ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਅਖਾਣ ਚੁਣੋ।`],i),correctAnswer:a.proverbPa,distractors:ps.map(x=>x.proverbPa),explanation:a.explanationPa,authorityIds:[a.id,...ps.slice(0,3).map(x=>x.id)]});
 }
 
 export function generateCP012F04(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F04");
  const i=ord(seed,CP012_AUTHORITIES.length),a=CP012_AUTHORITIES[i]!,ps=contrastPeers(a);
- return assemble({seed,difficulty,familyId:"F04",subtype:"REVERSE_PROVERB_COMPLETION",stem:pickVariant([`ਅਖਾਣ ਦਾ ਪਹਿਲਾ ਹਿੱਸਾ ਚੁਣੋ: ‘____ ${a.secondPartPa}’`,`‘${a.secondPartPa}’ ਨਾਲ ਪੂਰਾ ਹੋਣ ਵਾਲੇ ਅਖਾਣ ਦਾ ਪਹਿਲਾ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?`,`ਦਿੱਤੇ ਅੰਤ ਤੋਂ ਅਖਾਣ ਪੂਰਾ ਕਰੋ: ‘____ ${a.secondPartPa}’`],i),correctAnswer:a.firstPartPa,distractors:ps.map(x=>x.firstPartPa),explanation:`ਪੂਰਾ ਅਖਾਣ ‘${a.proverbPa}’ ਹੈ।`,authorityIds:[a.id,...ps.slice(0,3).map(x=>x.id)]});
+ return assemble({seed,difficulty,familyId:"F04",subtype:"REVERSE_PROVERB_COMPLETION",stem:pickVariant([`ਅਖਾਣ ‘____ ${a.secondPartPa}’ ਦਾ ਪਹਿਲਾ ਹਿੱਸਾ ਚੁਣੋ।`,`‘${a.secondPartPa}’ ਨਾਲ ਪੂਰਾ ਹੋਣ ਵਾਲੇ ਅਖਾਣ ਦਾ ਪਹਿਲਾ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?`,`ਅਖਾਣ ‘____ ${a.secondPartPa}’ ਪੂਰਾ ਕਰੋ।`],i),correctAnswer:a.firstPartPa,distractors:ps.map(x=>x.firstPartPa),explanation:`ਪੂਰਾ ਅਖਾਣ ‘${a.proverbPa}’ ਹੈ।`,authorityIds:[a.id,...ps.slice(0,3).map(x=>x.id)]});
 }
 
 export function generateCP012F05(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F05");
  const i=ord(seed,CP012_AUTHORITIES.length),a=CP012_AUTHORITIES[i]!,ps=contrastPeers(a);
- return assemble({seed,difficulty,familyId:"F05",subtype:"AUTHORED_SITUATION_TO_PROVERB",stem:pickVariant([`ਹੇਠਾਂ ਦਿੱਤੀ ਸਥਿਤੀ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਅਖਾਣ ਕਿਹੜਾ ਹੈ?\n${a.situationPa}`,`ਦਿੱਤੇ ਪ੍ਰਸੰਗ ਨਾਲ ਕਿਹੜਾ ਅਖਾਣ ਸਭ ਤੋਂ ਵਧੀਆ ਮੇਲ ਖਾਂਦਾ ਹੈ?\n${a.situationPa}`,`ਇਸ ਸਥਿਤੀ ਨੂੰ ਦਰਸਾਉਣ ਲਈ ਸਹੀ ਅਖਾਣ ਚੁਣੋ।\n${a.situationPa}`],i),correctAnswer:a.proverbPa,distractors:ps.map(x=>x.proverbPa),explanation:a.explanationPa,authorityIds:[a.id,...ps.slice(0,3).map(x=>x.id)]});
+ return assemble({seed,difficulty,familyId:"F05",subtype:"AUTHORED_SITUATION_TO_PROVERB",stem:pickVariant([`“${a.situationPa}”\nਇਸ ਸਥਿਤੀ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਅਖਾਣ ਕਿਹੜਾ ਹੈ?`,`“${a.situationPa}”\nਇਸ ਪ੍ਰਸੰਗ ਨਾਲ ਕਿਹੜਾ ਅਖਾਣ ਸਭ ਤੋਂ ਵੱਧ ਮੇਲ ਖਾਂਦਾ ਹੈ?`,`“${a.situationPa}”\nਇਸ ਸਥਿਤੀ ਨੂੰ ਦਰਸਾਉਣ ਲਈ ਸਹੀ ਅਖਾਣ ਚੁਣੋ।`],i),correctAnswer:a.proverbPa,distractors:ps.map(x=>x.proverbPa),explanation:a.explanationPa,authorityIds:[a.id,...ps.slice(0,3).map(x=>x.id)]});
 }
 
 function mapping(a:CP012Authority,b:CP012Authority=a){return `${a.proverbPa} — ${b.meaningPa}`;}
@@ -91,7 +91,7 @@ export function generateCP012F07(seed:number,difficulty:PunjabiDifficulty){
  const correct=`${first.proverbPa} — ${second.proverbPa}`;
  const x=others[0]!,y=contrastPeers(second).find(a=>a.id!==first.id&&a.id!==x.id)!;
  const distractors=[`${first.proverbPa} — ${y.proverbPa}`,`${x.proverbPa} — ${second.proverbPa}`,`${x.proverbPa} — ${y.proverbPa}`];
- return assemble({seed,difficulty,familyId:"F07",subtype:"ORDERED_DUAL_MEANING_TO_PROVERB",stem:pickVariant([`ਦੋਵੇਂ ਭਾਵਾਂ ਲਈ ਕ੍ਰਮਵਾਰ ਸਹੀ ਅਖਾਣ ਚੁਣੋ।\n1. ${first.meaningPa}\n2. ${second.meaningPa}`,`ਪਹਿਲੇ ਅਤੇ ਦੂਜੇ ਭਾਵ ਲਈ ਸਹੀ ਅਖਾਣ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਹਨ?\n1. ${first.meaningPa}\n2. ${second.meaningPa}`,`ਹੇਠਲੇ ਦੋ ਭਾਵਾਂ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਸਹੀ ਅਖਾਣ-ਜੋੜਾ ਚੁਣੋ।\n1. ${first.meaningPa}\n2. ${second.meaningPa}`],r),correctAnswer:correct,distractors,explanation:`1. ${first.proverbPa} — ${first.meaningPa}।\n2. ${second.proverbPa} — ${second.meaningPa}।`,authorityIds:[first.id,second.id,x.id,y.id]});
+ return assemble({seed,difficulty,familyId:"F07",subtype:"ORDERED_DUAL_MEANING_TO_PROVERB",stem:pickVariant([`ਹੇਠ ਲਿਖੇ ਭਾਵ ਪੜ੍ਹੋ:\n1. ${first.meaningPa}\n2. ${second.meaningPa}\nਦੋਵਾਂ ਭਾਵਾਂ ਲਈ ਕ੍ਰਮਵਾਰ ਸਹੀ ਅਖਾਣ ਚੁਣੋ।`,`ਹੇਠ ਲਿਖੇ ਭਾਵ ਪੜ੍ਹੋ:\n1. ${first.meaningPa}\n2. ${second.meaningPa}\nਪਹਿਲੇ ਅਤੇ ਦੂਜੇ ਭਾਵ ਲਈ ਸਹੀ ਅਖਾਣ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਹਨ?`,`ਹੇਠ ਲਿਖੇ ਭਾਵ ਪੜ੍ਹੋ:\n1. ${first.meaningPa}\n2. ${second.meaningPa}\nਇਹਨਾਂ ਭਾਵਾਂ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਸਹੀ ਅਖਾਣ-ਜੋੜਾ ਚੁਣੋ।`],r),correctAnswer:correct,distractors,explanation:`1. ${first.proverbPa} — ${first.meaningPa}।\n2. ${second.proverbPa} — ${second.meaningPa}।`,authorityIds:[first.id,second.id,x.id,y.id]});
 }
 
 const VERDICTS=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"] as const;
@@ -104,7 +104,7 @@ export function generateCP012F08(seed:number,difficulty:PunjabiDifficulty){
  const claim1=`‘${first.proverbPa}’ ਦਾ ਭਾਵ ‘${t1?first.meaningPa:otherForFirst.meaningPa}’ ਹੈ।`;
  const claim2=`‘${second.proverbPa}’ ਦਾ ਭਾਵ ‘${t2?second.meaningPa:otherForSecond.meaningPa}’ ਹੈ।`;
  const correct=VERDICTS[pattern]!;
- return assemble({seed,difficulty,familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",stem:pickVariant([`ਕਥਨਾਂ ਦੀ ਜਾਂਚ ਕਰਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਹੇਠਲੇ ਦੋ ਅਖਾਣ–ਭਾਵ ਕਥਨਾਂ ਨੂੰ ਪਰਖੋ।\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`,`ਕਿਹੜਾ ਵਿਕਲਪ ਦੋਵੇਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਹੈ?\nਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}`],r),correctAnswer:correct,distractors:VERDICTS,explanation:`ਕਥਨ 1 ${t1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${first.explanationPa}\nਕਥਨ 2 ${t2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${second.explanationPa}`,authorityIds:[first.id,second.id,otherForFirst.id,otherForSecond.id]});
+ return assemble({seed,difficulty,familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",stem:pickVariant([`ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਕਥਨਾਂ ਦੀ ਜਾਂਚ ਕਰਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,`ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਦੋਵਾਂ ਅਖਾਣ–ਭਾਵ ਕਥਨਾਂ ਨੂੰ ਪਰਖ ਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,`ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਦੋਵਾਂ ਕਥਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?`],r),correctAnswer:correct,distractors:VERDICTS,explanation:`ਕਥਨ 1 ${t1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${first.explanationPa}\nਕਥਨ 2 ${t2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${second.explanationPa}`,authorityIds:[first.id,second.id,otherForFirst.id,otherForSecond.id]});
 }
 
 export const CP012_FAMILIES=[

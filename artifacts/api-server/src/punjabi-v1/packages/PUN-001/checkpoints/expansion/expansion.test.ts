@@ -42,7 +42,7 @@ test("context set exactly complements existing spelling coverage",()=>{
   const t=missing.find(x=>x.id===id)!;
   assert.equal(t.correct,word);
   const q=f.generate(i+1,"Medium");
-  assert.equal(q.stem.split("\n")[0]!.replace("___",word),sentence);
+  assert.equal(q.stem.split("“")[1]!.split("”")[0]!.replace("___",word),sentence);
   assert.equal(q.options[q.correctIndex],word);
   assert(q.explanation.startsWith(sentence));
  }

@@ -33,7 +33,7 @@ async function punHistory(sql: typeof sqlClient | TransactionSql) {
   const rows = await sql`
     SELECT DISTINCT payload->>'stem' AS stem, payload->'options' AS options
     FROM content.generation_item_versions
-    WHERE version_number = 1 AND provider_item_id LIKE 'PUN-001-%'
+    WHERE provider_item_id LIKE 'PUN-001-%'
   `;
   return rows.map(row => punKey(row.stem, row.options));
 }
