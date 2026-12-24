@@ -1,3 +1,4 @@
+import { resolveGeoSourceIdsV1 } from "../../knowledge-v1/indian-geography/editorial-v1/geo-added-topics-v1";
 import { deterministicShuffle } from "../../knowledge-v1/deterministic";
 import { GEO_MTP_001_OWNING_POOL_V1 } from "../../knowledge-v1/indian-geography/mountain-passes-peaks/geo-mtp-001-owning-pool-v1";
 import { auditGeoMtp001ChapterClosureV1 } from "../../knowledge-v1/indian-geography/mountain-passes-peaks/geo-mtp-001-cp005-mastery-v1";
@@ -177,8 +178,8 @@ export const knowledgeV1GeoMtp001QuestionStudioAdapterV1: QuestionStudioEngineAd
       explanation: localized.explanation,
       difficulty: q.difficulty,
       difficultyLabel: q.difficulty,
-      sourceIds: [...q.sourceIds],
-      sourceFactIds: [...q.sourceFactIds],
+      sourceIds: resolveGeoSourceIdsV1(q.questionId, q.sourceIds),
+      sourceFactIds: resolveGeoSourceIdsV1(q.questionId, q.sourceFactIds),
       registrationStatus: "REGISTERED_REVIEW_ONLY",
       registrationAuthorityId: GEO_MTP_001_CONTENT_AUTHORITY_VERSION_V1,
       authoringReviewApproved: true,

@@ -1,3 +1,4 @@
+import { applyGeoEditorialOverlayV1 } from "./editorial-v1/geo-editorial-overlay-v1";
 import { GEO_NATIVE_CORRECTIONS_V1 } from "./geo-native-corrections-v1";
 import { GEO_PHY_REGION_TEXT_V1 } from "./geo-phy-001-native-region-text-v1";
 import { GEO_SOI_NATIVE_REVIEW_V1 } from "./soils/geo-soi-001-native-review-v1";
@@ -1551,6 +1552,14 @@ function localizeGeoRivBulkV1(question:CanonicalQuestion, language:"hi"|"pa") {
 }
 
 export function localizeIndianGeoQuestionV1(
+  question: CanonicalQuestion,
+  language: IndianGeoLocalizationLanguageV1,
+  packageId?: string,
+): IndianGeoLocalizedQuestionV1 {
+  return applyGeoEditorialOverlayV1(localizeFrozenIndianGeoQuestionV1(question, language, packageId), question, language);
+}
+
+function localizeFrozenIndianGeoQuestionV1(
   question: CanonicalQuestion,
   language: IndianGeoLocalizationLanguageV1,
   packageId?: string,

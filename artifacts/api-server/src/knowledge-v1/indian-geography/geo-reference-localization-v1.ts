@@ -1,3 +1,4 @@
+import { applyGeoEditorialOverlayV1 } from "./editorial-v1/geo-editorial-overlay-v1";
 import { GEO_REFERENCE_STEM_OVERRIDES_V1 } from "./geo-reference-localization-stems-v1";
 
 export type GeoReferenceLanguageV1="en"|"hi"|"pa";
@@ -211,6 +212,9 @@ function genericExplanation(answer:string,language:"hi"|"pa",qlId:string){
  return `ਸਹੀ ਉੱਤਰ ${answer} ਹੈ। ਇਹ ${qlId.startsWith("GEO-LAK")?"ਝੀਲ/ਝਰਨੇ":"ਦਰਰੇ/ਚੋਟੀ"} ਦੇ ਸਥਾਨ ਜਾਂ ਭੂਗੋਲਿਕ ਸੰਬੰਧ ਦੀ ਸਹੀ ਪਛਾਣ ਕਰਦਾ ਹੈ।`;
 }
 export function localizeGeoReferenceQuestionV1(question:CanonicalQuestion,language:GeoReferenceLanguageV1):LocalizedGeoReferenceQuestionV1{
+ return applyGeoEditorialOverlayV1(localizeFrozenGeoReferenceQuestionV1(question,language),question,language);
+}
+function localizeFrozenGeoReferenceQuestionV1(question:CanonicalQuestion,language:GeoReferenceLanguageV1):LocalizedGeoReferenceQuestionV1{
  if(language==="en")return Object.freeze({stem:question.stem,options:Object.freeze([...question.options]),canonicalAnswer:question.canonicalAnswer,explanation:question.explanation});
  const options=Object.freeze(question.options.map(o=>localizeText(o,language)));
  const canonicalAnswer=options[question.correctIndex]!;

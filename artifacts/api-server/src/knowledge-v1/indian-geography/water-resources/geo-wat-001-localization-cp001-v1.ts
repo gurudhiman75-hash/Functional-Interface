@@ -192,7 +192,13 @@ function build(language: Locale, data: typeof HI): readonly LocalizedQuestion[] 
   if (data.options.length !== GEO_WAT_001_CP001_REVIEW_BATCH_V1.length) throw new Error("GEO-WAT-001 CP001 localized option count mismatch");
   if (data.explanations.length !== GEO_WAT_001_CP001_REVIEW_BATCH_V1.length) throw new Error("GEO-WAT-001 CP001 localized explanation count mismatch");
   return Object.freeze(GEO_WAT_001_CP001_REVIEW_BATCH_V1.map((source, index) => {
-    const options = Object.freeze([...data.options[index]!]);
+    // The lists above give the answer first; move it to the position the English question uses.
+    const [answer, ...distractors] = data.options[index]!;
+    const options = Object.freeze([
+      ...distractors.slice(0, source.correctIndex),
+      answer!,
+      ...distractors.slice(source.correctIndex),
+    ]);
     if (options.length !== 4) throw new Error("GEO-WAT-001 CP001 localized question must have four options: " + source.questionId);
     return Object.freeze({
       sourceQuestionId: source.questionId,
