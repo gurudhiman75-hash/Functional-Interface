@@ -1,5 +1,5 @@
 import { strict as assert } from "node:assert";
-import { localizeIndianGeoNativeV1 } from "../../knowledge-v1/indian-geography/native/indian-geo-native-v1";
+import { localizeIndianGeoQuestionV1 } from "../../knowledge-v1/indian-geography/indian-geo-localization-v1";
 import { knowledgeV1QuestionStudioAdapter } from "./knowledge-v1-adapter";
 import {
   GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1,
@@ -45,7 +45,7 @@ for (const language of ["hi", "pa"] as const) {
   for (const question of localized.questions) {
     const canonical = corpusById.get(question.questionId ?? "");
     assert.ok(canonical);
-    const native = localizeIndianGeoNativeV1(canonical, language);
+    const native = localizeIndianGeoQuestionV1(canonical, language, "GEO-AGR-001");
     assert.ok(native);
     assert.equal(question.stem, native.stem);
     assert.deepEqual(question.options, native.options);

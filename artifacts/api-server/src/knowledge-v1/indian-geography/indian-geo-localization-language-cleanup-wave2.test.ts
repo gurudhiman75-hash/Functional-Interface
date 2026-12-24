@@ -15,9 +15,9 @@ const soil=q(
 assert.equal(localizeIndianGeoQuestionV1(soil,"hi","GEO-SOI-001").stem,"मृदा अपरदन और मृदा निर्माण के बीच अंतर को कौन-सा कथन सबसे सही बताता है?");
 assert.equal(localizeIndianGeoQuestionV1(soil,"pa","GEO-SOI-001").stem,"ਮਿੱਟੀ ਕਟਾਅ ਅਤੇ ਮਿੱਟੀ ਬਣਨ ਵਿਚਲਾ ਫਰਕ ਕਿਹੜਾ ਕਥਨ ਸਭ ਤੋਂ ਸਹੀ ਦੱਸਦਾ ਹੈ?");
 
-const agr=GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1.find((question) => question.questionId === "GEO-AGR-001-CP001-Q003")!;
-assert.equal(localizeIndianGeoQuestionV1(agr,"hi","GEO-AGR-001").stem,"एक फसल मानसूनी वर्षा शुरू होने के तुरंत बाद बोई जाती है और वर्षा ऋतु के बाद काटी जाती है। यह किस फसल ऋतु का वर्णन है?");
-assert.equal(localizeIndianGeoQuestionV1(agr,"pa","GEO-AGR-001").stem,"ਇੱਕ ਫ਼ਸਲ ਮੌਨਸੂਨ ਦੀ ਵਰਖਾ ਪੈਣ ਤੋਂ ਛੇਤੀ ਬਾਅਦ ਬੀਜੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਵਰਖਾ ਰੁੱਤ ਪਿੱਛੋਂ ਵੱਢੀ ਜਾਂਦੀ ਹੈ। ਇਹ ਕਿਹੜੀ ਫ਼ਸਲੀ ਰੁੱਤ ਹੈ?");
+const agr=GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1.find((question) => question.questionId === "GEO-AGR-001-CP001-Q002")!;
+assert.equal(localizeIndianGeoQuestionV1(agr,"hi","GEO-AGR-001").stem,"खरीफ़ फ़सलें किन महीनों में बोई जाती हैं?");
+assert.equal(localizeIndianGeoQuestionV1(agr,"pa","GEO-AGR-001").stem,"ਸਾਉਣੀ ਦੀਆਂ ਫ਼ਸਲਾਂ ਕਿਹੜੇ ਮਹੀਨਿਆਂ ਵਿੱਚ ਬੀਜੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?");
 
 const veg=q(
   "Acacia, babool and thorny shrubs are characteristic of which vegetation type?",
