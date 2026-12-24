@@ -10,6 +10,7 @@ import {
   LANGUAGES, approvalProblems, contentHash, currentApprovals, describeChanges, normalizeStories,
   renderDeskMarkdown, renderQuizMarkdown, type DeskDocument, type DeskLanguage, type Story,
 } from "./quick-desk-document";
+import { ensurePibHistoricalCandidates } from "./pib-historical-backfill";
 import { groupDuplicateHeadlines } from "./quick-desk-duplicates";
 import { splitByRelevance } from "./quick-desk-relevance";
 import { fillReleaseSummaries } from "./quick-desk-summaries";
@@ -101,7 +102,7 @@ export async function loadQuickDesk(date: string) {
         candidate.source_url AS url, source.name AS "sourceName",
         source.coverage_domain AS domain, source.source_type AS "sourceType",
         COALESCE(candidate.raw_summary, '') AS summary,
-        CASE WHEN candidate.payload->>'listingAdapter' = 'pib_month_releases' THEN NULL
+        CASE WHEN (candidate.published_at AT TIME ZONE 'UTC')::time = '00:00' THEN NULL -- date only, no time
           ELSE to_char(candidate.published_at AT TIME ZONE 'Asia/Kolkata', 'HH12:MI AM') END AS "publishedTime"
       FROM content.current_affairs_ingestion_candidates candidate
       JOIN content.current_affairs_sources source ON source.id=candidate.source_id
@@ -218,15 +219,23 @@ export async function loadQuickDeskRange(from: string, to: string) {
   };
 }
 
-export async function fetchQuickDeskFeeds(now = new Date()) {
+/** `date` also reads PIB's archive for that day: its feed gives no dates and drops older releases. */
+export async function fetchQuickDeskFeeds(date?: string, now = new Date()) {
   const result = await runScheduledFeedIngestion(now, {
     runKey: onDemandFeedRunKey(now, randomUUID()),
     trigger: "on_demand",
   });
+  // After the feeds, so that releases the feed has just stored get their date too.
+  const pib = date ? await ensurePibHistoricalCandidates(date, { includeRegionalPriority: false }) : null;
+  // Early in the day PIB may simply have nothing for today yet.
+  const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(now);
+  const pibFailed = pib?.status === "failed" && date !== today;
+  if (pib?.status === "failed") console.error("Quick Desk PIB archive failed", pib.error);
   await fillReleaseSummaries().catch((error) => console.error("Quick Desk summaries failed", error));
   return {
-    created: "candidateCreatedCount" in result ? Number(result.candidateCreatedCount) : 0,
-    failed: "failureCount" in result ? Number(result.failureCount) : 0,
+    created: ("candidateCreatedCount" in result ? Number(result.candidateCreatedCount) : 0)
+      + (pib && "created" in pib ? Number(pib.created) : 0),
+    failed: ("failureCount" in result ? Number(result.failureCount) : 0) + (pibFailed ? 1 : 0),
   };
 }
 

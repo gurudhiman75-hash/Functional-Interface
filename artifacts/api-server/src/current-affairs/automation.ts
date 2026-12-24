@@ -109,7 +109,7 @@ async function upsertCandidate(args: {
   externalId?: string;
   summary?: string;
   payload: Record<string, unknown>;
-  /** Leave a release another channel already stored as it is. */
+  /** Leave a release another channel already stored as it is, apart from giving it a date if it has none. */
   keepExisting?: boolean;
 }) {
   const sourceKey = String(args.source.sourceKey);
@@ -124,10 +124,12 @@ async function upsertCandidate(args: {
         ${args.title}, '', ${args.publishedAt ?? null}, ${dedupeKey}, 'queued',
         ${JSON.stringify(args.payload)}::jsonb, now(), now()
       )
-      ON CONFLICT DO NOTHING
-      RETURNING id
+      ON CONFLICT (source_url) DO UPDATE
+      SET published_at = EXCLUDED.published_at, updated_at = now()
+      WHERE content.current_affairs_ingestion_candidates.published_at IS NULL
+      RETURNING (xmax = 0) AS inserted
     `;
-    return Boolean(added[0]);
+    return Boolean(added[0]?.inserted);
   }
   const rows = await sqlClient`
     INSERT INTO content.current_affairs_ingestion_candidates (
