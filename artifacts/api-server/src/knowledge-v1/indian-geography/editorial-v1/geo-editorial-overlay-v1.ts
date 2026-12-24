@@ -5,23 +5,33 @@ type Language = "en" | "hi" | "pa";
 type Fields = Readonly<{ stem?: string; options?: readonly string[]; explanation?: string }>;
 type Served = Readonly<{ stem: string; options: readonly string[]; canonicalAnswer: string; explanation: string }>;
 
-const CORRECTIONS = corrections as Readonly<Record<string, Partial<Record<Language, Fields>>>>;
+/** `source` holds the frozen English options that corrected options were written against, in order. */
+const CORRECTIONS = corrections as unknown as Readonly<
+  Record<string, Partial<Record<Language, Fields>> & { source?: readonly string[] }>
+>;
 
 /** Chapters whose Hindi and Punjabi wording has been reviewed. Others are served unchanged. */
-const REVIEWED_PACKAGES = ["GEO-RIV-001-", "GEO-LAK-001-", "GEO-MTP-001-", "GEO-WAT-001-"] as const;
+const REVIEWED_PACKAGES = ["GEO-RIV-001-", "GEO-LAK-001-", "GEO-MTP-001-", "GEO-WAT-001-", "GEO-PHY-001-"] as const;
 
-/** Applies editorial corrections on top of the frozen text. Option positions and the correct index never change. */
+/** Applies editorial corrections on top of the frozen text. Corrected options follow the order the caller passed. */
 export function applyGeoEditorialOverlayV1<T extends Served>(
   served: T,
-  question: Readonly<{ questionId: string; correctIndex: number }>,
+  question: Readonly<{ questionId: string; correctIndex: number; options: readonly string[] }>,
   language: Language,
 ): Served {
-  const fix = CORRECTIONS[question.questionId]?.[language];
+  const entry = CORRECTIONS[question.questionId];
+  const fix = entry?.[language];
   const reviewed = language !== "en" && REVIEWED_PACKAGES.some((prefix) => question.questionId.startsWith(prefix));
   if (!fix && !reviewed) return served;
   const word = (corrected: string | undefined, frozen: string) =>
     corrected ?? (reviewed ? applyGeoNativeWordingV1(frozen, language as "hi" | "pa") : frozen);
-  const options = Object.freeze(served.options.map((option, index) => word(fix?.options?.[index], option)));
+  const correctedOption = (index: number) => {
+    if (!fix?.options) return undefined;
+    const position = entry?.source?.indexOf(question.options[index]!) ?? -1;
+    if (position < 0) throw new Error(`${question.questionId}: options changed since the editorial correction; review required`);
+    return fix.options[position];
+  };
+  const options = Object.freeze(served.options.map((option, index) => word(correctedOption(index), option)));
   return Object.freeze({
     stem: word(fix?.stem, served.stem),
     options,
