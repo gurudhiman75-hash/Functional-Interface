@@ -19,10 +19,12 @@ assert.equal(localizeIndianGeoQuestionV1(q18,"pa","GEO-SOI-001").canonicalAnswer
 
 const q36=GEO_SOI_001_CP003_REVIEW_BATCH_V1[35]!;
 assert.equal(q36.correctIndex,3);
-assert.equal(localizeIndianGeoQuestionV1(q36,"hi","GEO-SOI-001").canonicalAnswer,"गहरी चिकनी और नमी रोकने वाली मिट्टी");
-assert.equal(localizeIndianGeoQuestionV1(q36,"pa","GEO-SOI-001").canonicalAnswer,"ਡੂੰਘੀ ਚਿਕਣੀ ਅਤੇ ਨਮੀ ਸੰਭਾਲਣ ਵਾਲੀ ਮਿੱਟੀ");
+assert.equal(localizeIndianGeoQuestionV1(q36,"hi","GEO-SOI-001").canonicalAnswer,"I, II और III");
+assert.equal(localizeIndianGeoQuestionV1(q36,"pa","GEO-SOI-001").canonicalAnswer,"I, II ਅਤੇ III");
 
+// Q036 and Q054 used to carry the text of the question six places later, so these answers follow the English question.
+assert.equal(q36.canonicalAnswer,"I, II and III");
 const q54=GEO_SOI_001_CP003_REVIEW_BATCH_V1[53]!;
 assert.equal(q54.correctIndex,1);
-assert.equal(localizeIndianGeoQuestionV1(q54,"hi","GEO-SOI-001").canonicalAnswer,"I, II और III");
-assert.equal(localizeIndianGeoQuestionV1(q54,"pa","GEO-SOI-001").canonicalAnswer,"I, II ਅਤੇ III");
+assert.equal(localizeIndianGeoQuestionV1(q54,"hi","GEO-SOI-001").canonicalAnswer,"काली मिट्टी बेसाल्टिक भूभाग और दरारों से जुड़ी है, जबकि खादर नई नदी जलोढ़ है");
+assert.equal(localizeIndianGeoQuestionV1(q54,"pa","GEO-SOI-001").canonicalAnswer,"ਕਾਲੀ ਮਿੱਟੀ ਬਸਾਲਟੀ ਭੂਖੰਡ ਅਤੇ ਦਰਾਰਾਂ ਨਾਲ ਜੁੜੀ ਹੈ, ਜਦਕਿ ਖਾਦਰ ਨਵੀਂ ਨਦੀ ਜਲੋਢ ਹੈ");
