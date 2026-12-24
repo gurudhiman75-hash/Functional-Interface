@@ -16,19 +16,19 @@ assert.equal(audit.qualityReadyForFreeze,true);
 
 const q2=GEO_SOI_001_CP002_REVIEW_BATCH_V1[1]!;
 assert.equal(q2.correctIndex,1);
-assert.equal(localizeIndianGeoQuestionV1(q2,"hi","GEO-SOI-001").canonicalAnswer,"उत्तरी मैदान");
-assert.equal(localizeIndianGeoQuestionV1(q2,"pa","GEO-SOI-001").canonicalAnswer,"ਉੱਤਰੀ ਮੈਦਾਨ");
+assert.equal(localizeIndianGeoQuestionV1(q2,"hi","GEO-SOI-001").canonicalAnswer,"केवल दो");
+assert.equal(localizeIndianGeoQuestionV1(q2,"pa","GEO-SOI-001").canonicalAnswer,"ਸਿਰਫ਼ ਦੋ");
 const q18=GEO_SOI_001_CP002_REVIEW_BATCH_V1[17]!;
 assert.equal(q18.correctIndex,1);
-assert.equal(localizeIndianGeoQuestionV1(q18,"hi","GEO-SOI-001").canonicalAnswer,"केवल I और II");
-assert.equal(localizeIndianGeoQuestionV1(q18,"pa","GEO-SOI-001").canonicalAnswer,"ਕੇਵਲ I ਅਤੇ II");
+assert.equal(localizeIndianGeoQuestionV1(q18,"hi","GEO-SOI-001").canonicalAnswer,"कंडी");
+assert.equal(localizeIndianGeoQuestionV1(q18,"pa","GEO-SOI-001").canonicalAnswer,"ਕੰਢੀ");
 
 const q36=GEO_SOI_001_CP002_REVIEW_BATCH_V1[35]!;
 assert.equal(q36.correctIndex,3);
-assert.equal(localizeIndianGeoQuestionV1(q36,"hi","GEO-SOI-001").canonicalAnswer,"केवल I और II");
-assert.equal(localizeIndianGeoQuestionV1(q36,"pa","GEO-SOI-001").canonicalAnswer,"ਕੇਵਲ I ਅਤੇ II");
+assert.equal(localizeIndianGeoQuestionV1(q36,"hi","GEO-SOI-001").canonicalAnswer,"यह नदियों द्वारा लाई जाती है।");
+assert.equal(localizeIndianGeoQuestionV1(q36,"pa","GEO-SOI-001").canonicalAnswer,"ਇਹ ਦਰਿਆਵਾਂ ਦੀ ਲਿਆਂਦੀ ਹੁੰਦੀ ਹੈ।");
 
 const q54=GEO_SOI_001_CP002_REVIEW_BATCH_V1[53]!;
 assert.equal(q54.correctIndex,1);
-assert.equal(localizeIndianGeoQuestionV1(q54,"hi","GEO-SOI-001").canonicalAnswer,"I, II और III");
-assert.equal(localizeIndianGeoQuestionV1(q54,"pa","GEO-SOI-001").canonicalAnswer,"I, II ਅਤੇ III");
+assert.equal(localizeIndianGeoQuestionV1(q54,"hi","GEO-SOI-001").canonicalAnswer,"जलोढ़ मिट्टी");
+assert.equal(localizeIndianGeoQuestionV1(q54,"pa","GEO-SOI-001").canonicalAnswer,"ਜਲੋਢ ਮਿੱਟੀ");
