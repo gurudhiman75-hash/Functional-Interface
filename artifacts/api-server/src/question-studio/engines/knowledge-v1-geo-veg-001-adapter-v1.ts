@@ -1,3 +1,4 @@
+import { resolveGeoSourceIdsV1 } from "../../knowledge-v1/indian-geography/editorial-v1/geo-added-topics-v1";
 import { GEO_VEG_001_CP001_REVIEW_BATCH_V1 } from "../../knowledge-v1/indian-geography/natural-vegetation-wildlife/geo-veg-001-cp001-review-batch-v1";
 import { GEO_VEG_001_CP002_REVIEW_BATCH_V1 } from "../../knowledge-v1/indian-geography/natural-vegetation-wildlife/geo-veg-001-cp002-review-batch-v1";
 import { GEO_VEG_001_CP003_REVIEW_BATCH_V1 } from "../../knowledge-v1/indian-geography/natural-vegetation-wildlife/geo-veg-001-cp003-review-batch-v1";
@@ -294,8 +295,8 @@ export const knowledgeV1GeoVeg001QuestionStudioAdapterV1: QuestionStudioEngineAd
       explanation: localizeIndianGeoQuestionV1(question, language, "GEO-VEG-001").explanation,
         difficulty: question.difficulty,
         difficultyLabel: question.difficulty,
-        sourceIds: [...question.sourceIds],
-        sourceFactIds: [...question.sourceFactIds],
+        sourceIds: [...resolveGeoSourceIdsV1(question.questionId, question.sourceIds)],
+        sourceFactIds: [...resolveGeoSourceIdsV1(question.questionId, question.sourceFactIds)],
         solverAuthority: "GEO_VEG_001_CONTENT_CLOSED_V1",
         registrationStatus: "REGISTERED_REVIEW_ONLY",
         registrationAuthorityId,
