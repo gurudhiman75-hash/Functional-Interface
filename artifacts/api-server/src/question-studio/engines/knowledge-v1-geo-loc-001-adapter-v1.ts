@@ -1,3 +1,4 @@
+import { resolveGeoSourceIdsV1 } from "../../knowledge-v1/indian-geography/editorial-v1/geo-added-topics-v1";
 import { deterministicShuffle } from "../../knowledge-v1/deterministic";
 import { GEO_LOC_001_CLOSURE_OWNING_CORPUS_V1, auditGeoLoc001ChapterClosureV1 } from "../../knowledge-v1/indian-geography/location-extent-neighbours/geo-loc-001-chapter-closure-v1";
 import type {
@@ -163,8 +164,8 @@ export const knowledgeV1GeoLoc001QuestionStudioAdapterV1: QuestionStudioEngineAd
       explanation: localizeIndianGeoQuestionV1(q, language, "GEO-LOC-001").explanation,
       difficulty: q.difficulty,
       difficultyLabel: q.difficulty,
-      sourceIds: [...q.sourceIds],
-      sourceFactIds: [...q.sourceFactIds],
+      sourceIds: resolveGeoSourceIdsV1(q.questionId, q.sourceIds),
+      sourceFactIds: resolveGeoSourceIdsV1(q.questionId, q.sourceFactIds),
       registrationStatus: "REGISTERED_INTERNAL_TEST_ELIGIBLE",
       registrationAuthorityId: activation.authorityId,
       contentRegistrationAuthorityId: GEO_LOC_001_CONTENT_AUTHORITY_VERSION_V1,
