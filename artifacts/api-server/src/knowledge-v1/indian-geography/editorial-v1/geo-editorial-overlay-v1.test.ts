@@ -5,6 +5,7 @@ import { GEO_LOC_001_QUESTION_STUDIO_CORPUS_V1 as LOC } from "../../../question-
 import { GEO_WAT_001_QUESTION_STUDIO_CORPUS_V1 as WAT } from "../../../question-studio/engines/knowledge-v1-geo-wat-001-adapter-v1";
 import { GEO_SOI_001_QUESTION_STUDIO_CORPUS_V1 as SOI } from "../../../question-studio/engines/knowledge-v1-geo-soi-001-adapter-v1";
 import { GEO_VEG_001_QUESTION_STUDIO_CORPUS_V1 as VEG } from "../../../question-studio/engines/knowledge-v1-geo-veg-001-adapter-v1";
+import { GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1 as AGR } from "../../../question-studio/engines/knowledge-v1-geo-agr-001-adapter-v1";
 import { GEO_CLI_001_QUESTION_STUDIO_CORPUS_V1 as CLI } from "../../../question-studio/engines/knowledge-v1-geo-cli-001-adapter-v1";
 import { GEO_LAK_001_QUESTION_STUDIO_CORPUS_V1 as LAK } from "../../../question-studio/engines/knowledge-v1-geo-lak-001-adapter-v1";
 import {
@@ -19,7 +20,7 @@ type Q = any;
 const ACRONYMS = /\b(ITCZ|ENSO|INSAT|GSLV)\b/g; // written this way in every language
 type Language = "en" | "hi" | "pa";
 const LANGUAGES = ["en", "hi", "pa"] as const;
-const main = [...RIV, ...WAT, ...PHY, ...LOC, ...SOI, ...CLI, ...VEG] as Q[];
+const main = [...RIV, ...WAT, ...PHY, ...LOC, ...SOI, ...CLI, ...VEG, ...AGR] as Q[];
 const reference = [...LAK, ...MTP] as Q[];
 const referenceIds = new Set(reference.map((q) => q.questionId));
 const servedText = new Map<string, ReturnType<typeof localizeIndianGeoQuestionV1>>();
@@ -95,7 +96,7 @@ describe("Geography editorial overlay", { timeout: 60_000 }, () => {
 
   it("keeps the reviewed Punjabi chapters free of the replaced words", () => {
     const old = /(?<![\u0A00-\u0A7F])(ਕੇਵਲ|ਭੂਜਲ|ਕੂਏਂ|ਦਰਰਾ|ਉਨ੍ਹਾਂ|ਤਟੀ|ਤਾਪੀ|ਪ੍ਰਾਜੈਕਟਵਾਂ)(?![\u0A00-\u0A7F])/;
-    for (const q of [...RIV, ...WAT, ...PHY, ...LOC, ...CLI, ...SOI, ...VEG, ...reference] as Q[]) {
+    for (const q of [...RIV, ...WAT, ...PHY, ...LOC, ...CLI, ...SOI, ...VEG, ...AGR, ...reference] as Q[]) {
       const served = serve(q, "pa");
       const text = [served.stem, ...served.options, served.explanation].join(" | ").replaceAll("ਅਟਲ ਭੂਜਲ ਯੋਜਨਾ", ""); // scheme name
       expect(text, q.questionId).not.toMatch(old);
@@ -109,7 +110,7 @@ describe("Geography editorial overlay", { timeout: 60_000 }, () => {
       hi: /विवरण लागू|का संबंध कौन|संबंध-शृंखला|शृंखला सही/,
       pa: /ਵੇਰਵੇ ਢੁੱਕਦੇ|ਸਬੰਧ-ਲੜੀ|ਦਾ ਸਰੋਤ ਹੇਠ|ਜੋੜੀ ਦਾ ਸੰਬੰਧ/,
     } as const;
-    for (const q of [...RIV, ...WAT, ...PHY, ...LOC, ...CLI, ...SOI, ...VEG, ...reference] as Q[]) {
+    for (const q of [...RIV, ...WAT, ...PHY, ...LOC, ...CLI, ...SOI, ...VEG, ...AGR, ...reference] as Q[]) {
       for (const language of LANGUAGES) {
         expect(serve(q, language).stem, `${q.questionId}:${language}`).not.toMatch(old[language]);
       }
@@ -117,7 +118,7 @@ describe("Geography editorial overlay", { timeout: 60_000 }, () => {
   });
 
   it("ends every statement question with the question itself", () => {
-    for (const q of [...RIV, ...WAT, ...PHY, ...LOC, ...CLI, ...SOI, ...VEG, ...reference] as Q[]) {
+    for (const q of [...RIV, ...WAT, ...PHY, ...LOC, ...CLI, ...SOI, ...VEG, ...AGR, ...reference] as Q[]) {
       expect(serve(q, "en").stem.trim(), q.questionId).toMatch(/[?):]$|\d\. [^\n]+\.$|^Match the following/);
     }
   });
@@ -125,7 +126,7 @@ describe("Geography editorial overlay", { timeout: 60_000 }, () => {
   it("does not ask the same reviewed question twice", () => {
     for (const language of LANGUAGES) {
       const seen = new Set<string>();
-      for (const q of [...PHY, ...LOC, ...CLI, ...SOI, ...VEG] as Q[]) {
+      for (const q of [...PHY, ...LOC, ...CLI, ...SOI, ...VEG, ...AGR] as Q[]) {
         const served = serve(q, language);
         const pair = /matched\?$/.test(serve(q, "en").stem);
         const key = `${pair ? "pair" : served.stem}|${served.canonicalAnswer}`;
@@ -136,7 +137,7 @@ describe("Geography editorial overlay", { timeout: 60_000 }, () => {
   });
 
   it("serves the reviewed chapters in one script per language", () => {
-    for (const q of [...PHY, ...LOC, ...CLI, ...SOI, ...VEG] as Q[]) {
+    for (const q of [...PHY, ...LOC, ...CLI, ...SOI, ...VEG, ...AGR] as Q[]) {
       const text = (language: Language) => {
         const served = serve(q, language);
         return [served.stem, ...served.options, served.explanation].join(" | ").replace(ACRONYMS, "");
@@ -149,7 +150,7 @@ describe("Geography editorial overlay", { timeout: 60_000 }, () => {
 
   it("follows the option order the caller passes", () => {
     for (const id of geoEditorialCorrectionIdsV1()) {
-      if (/^GEO-(RIV|CLI)-/.test(id)) continue; // their native text rejects any change to the options
+      if (/^GEO-(RIV|CLI|AGR)-/.test(id)) continue; // their native text rejects any change to the options
       const q = find(id);
       const reversed = { ...q, options: [...q.options].reverse(), correctIndex: 3 - q.correctIndex };
       for (const language of LANGUAGES) {
@@ -164,7 +165,7 @@ describe("Geography editorial overlay", { timeout: 60_000 }, () => {
   });
 
   it("credits added topics to the editorial source only", () => {
-    expect(GEO_ADDED_TOPIC_QUESTION_IDS_V1.size).toBe(2408);
+    expect(GEO_ADDED_TOPIC_QUESTION_IDS_V1.size).toBe(3005);
     const [added] = GEO_ADDED_TOPIC_QUESTION_IDS_V1;
     expect(resolveGeoSourceIdsV1(added!, ["OLD"])).toEqual([GEO_ADDED_TOPIC_SOURCE_ID_V1]);
     expect(resolveGeoSourceIdsV1("GEO-SOI-001-CP003-Q013", ["OLD"])).toEqual(["OLD"]);
