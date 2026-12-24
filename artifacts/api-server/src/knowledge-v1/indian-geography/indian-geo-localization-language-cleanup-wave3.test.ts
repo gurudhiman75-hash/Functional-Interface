@@ -6,9 +6,9 @@ function q(stem:string, answer:string, distractors:string[], explanation:string)
   return { questionId:"QA-W3", qlId:"QA-QL", stem, options:[answer,...distractors], correctIndex:0, canonicalAnswer:answer, explanation } as const;
 }
 
-const ind=GEO_IND_001_QUESTION_STUDIO_CORPUS_V1.find((question) => question.questionId === "GEO-IND-001-CP006-Q001")!;
-assert.equal(localizeIndianGeoQuestionV1(ind,"hi","GEO-IND-001").stem,"ऐलुमिनियम उत्पादन का मुख्य कच्चा माल कौन-सा अयस्क है?");
-assert.equal(localizeIndianGeoQuestionV1(ind,"pa","GEO-IND-001").stem,"ਐਲੂਮੀਨੀਅਮ ਬਣਾਉਣ ਲਈ ਮੁੱਖ ਕੱਚਾ ਮਾਲ ਕਿਹੜਾ ਅਯਸਕ ਹੈ?");
+const ind=GEO_IND_001_QUESTION_STUDIO_CORPUS_V1.find((question) => question.questionId === "GEO-IND-001-CP006-Q011")!;
+assert.equal(localizeIndianGeoQuestionV1(ind,"hi","GEO-IND-001").stem,"एल्युमिनियम प्रगालक मुख्यतः किसके पास लगाए जाते हैं?");
+assert.equal(localizeIndianGeoQuestionV1(ind,"pa","GEO-IND-001").stem,"ਐਲੂਮੀਨੀਅਮ ਗਾਲ਼ਣ ਵਾਲੇ ਕਾਰਖ਼ਾਨੇ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਸ ਨੇੜੇ ਲਾਏ ਜਾਂਦੇ ਹਨ?");
 
 const trn=q(
   "What is a port hinterland?",
