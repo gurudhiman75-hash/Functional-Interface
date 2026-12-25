@@ -49247,6 +49247,3806 @@
    "II and III only"
   ]
  },
+ "GEO-HAZ-001-CP001-Q001": {
+  "en": {
+   "stem": "In which year did the Bihar–Nepal earthquake take place?",
+   "options": [
+    "2001",
+    "1993",
+    "1905",
+    "1934"
+   ],
+   "explanation": "It destroyed much of Munger."
+  },
+  "hi": {
+   "stem": "बिहार–नेपाल भूकंप किस वर्ष आया था?",
+   "options": [
+    "2001",
+    "1993",
+    "1905",
+    "1934"
+   ],
+   "explanation": "इससे मुंगेर का बड़ा भाग नष्ट हो गया।"
+  },
+  "pa": {
+   "stem": "ਬਿਹਾਰ–ਨੇਪਾਲ ਭੂਚਾਲ ਕਿਹੜੇ ਸਾਲ ਆਇਆ ਸੀ?",
+   "options": [
+    "2001",
+    "1993",
+    "1905",
+    "1934"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਮੁੰਗੇਰ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਤਬਾਹ ਹੋ ਗਿਆ।"
+  },
+  "source": [
+   "Daily tides",
+   "Cloud formation",
+   "River evaporation",
+   "Sudden release of energy along faults in the Earth's crust"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q002": {
+  "en": {
+   "stem": "What is the point inside the Earth where an earthquake begins called?",
+   "options": [
+    "Focus",
+    "Epicentre",
+    "Crater",
+    "Pole"
+   ],
+   "explanation": "It is also called the hypocentre."
+  },
+  "hi": {
+   "stem": "पृथ्वी के अंदर जिस बिंदु से भूकंप शुरू होता है, उसे क्या कहते हैं?",
+   "options": [
+    "उद्गम केंद्र (फ़ोकस)",
+    "अधिकेंद्र",
+    "ज्वालामुखी का मुख",
+    "ध्रुव"
+   ],
+   "explanation": "इसे हाइपोसेंटर भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਧਰਤੀ ਦੇ ਅੰਦਰ ਜਿਸ ਥਾਂ ਤੋਂ ਭੂਚਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਮੂਲ ਕੇਂਦਰ (ਫੋਕਸ)",
+    "ਉੱਪਰਲਾ ਕੇਂਦਰ (ਐਪੀਸੈਂਟਰ)",
+    "ਜਵਾਲਾਮੁਖੀ ਦਾ ਮੂੰਹ",
+    "ਧਰੁਵ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਹਾਈਪੋਸੈਂਟਰ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  },
+  "source": [
+   "Point inside the Earth where rupture begins",
+   "Point directly above it on the surface",
+   "The nearest city",
+   "The strongest building"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q003": {
+  "en": {
+   "stem": "Which point on the surface lies directly above the focus of an earthquake?",
+   "options": [
+    "Core",
+    "Epicentre",
+    "Crater",
+    "Mantle"
+   ],
+   "explanation": "The shaking is usually the strongest near it."
+  },
+  "hi": {
+   "stem": "भूकंप के उद्गम केंद्र के ठीक ऊपर धरातल का बिंदु क्या कहलाता है?",
+   "options": [
+    "क्रोड",
+    "अधिकेंद्र",
+    "ज्वालामुखी का मुख",
+    "मैंटल"
+   ],
+   "explanation": "कंपन प्रायः इसी के पास सबसे तेज़ होता है।"
+  },
+  "pa": {
+   "stem": "ਭੂਚਾਲ ਦੇ ਮੂਲ ਕੇਂਦਰ ਦੇ ਬਿਲਕੁਲ ਉੱਪਰ ਧਰਤੀ ਦੀ ਸਤ੍ਹਾ ਵਾਲੀ ਥਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਧਰਤੀ ਦਾ ਗਰਭ",
+    "ਉੱਪਰਲਾ ਕੇਂਦਰ (ਐਪੀਸੈਂਟਰ)",
+    "ਜਵਾਲਾਮੁਖੀ ਦਾ ਮੂੰਹ",
+    "ਮੈਂਟਲ"
+   ],
+   "explanation": "ਝਟਕੇ ਅਕਸਰ ਇਸੇ ਦੇ ਨੇੜੇ ਸਭ ਤੋਂ ਤੇਜ਼ ਹੁੰਦੇ ਹਨ।"
+  },
+  "source": [
+   "Deepest point of the ocean",
+   "Point on the surface directly above the focus",
+   "Centre of a cyclone",
+   "Source of a river"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q004": {
+  "en": {
+   "stem": "In which year did the Assam earthquake take place?",
+   "options": [
+    "1993",
+    "1967",
+    "1950",
+    "2001"
+   ],
+   "explanation": "It struck on 15 August."
+  },
+  "hi": {
+   "stem": "असम भूकंप किस वर्ष आया था?",
+   "options": [
+    "1993",
+    "1967",
+    "1950",
+    "2001"
+   ],
+   "explanation": "यह 15 अगस्त को आया था।"
+  },
+  "pa": {
+   "stem": "ਅਸਾਮ ਭੂਚਾਲ ਕਿਹੜੇ ਸਾਲ ਆਇਆ ਸੀ?",
+   "options": [
+    "1993",
+    "1967",
+    "1950",
+    "2001"
+   ],
+   "explanation": "ਇਹ 15 ਅਗਸਤ ਨੂੰ ਆਇਆ ਸੀ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q005": {
+  "en": {
+   "stem": "Assertion (A): Earthquakes are frequent in the Himalayan belt.\nReason (R): The Indian Plate is still pushing against the Eurasian Plate.\nChoose the correct option:",
+   "options": [
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true",
+    "Both A and R are true, and R explains A"
+   ],
+   "explanation": "The push builds up stress in the rocks until they break."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): हिमालयी पट्टी में भूकंप बार-बार आते हैं।\nकारण (R): भारतीय प्लेट अब भी यूरेशियाई प्लेट को धकेल रही है।\nसही विकल्प चुनिए:",
+   "options": [
+    "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+    "A सही है, पर R ग़लत है",
+    "A ग़लत है, पर R सही है",
+    "A और R दोनों सही हैं और R, A की व्याख्या करता है"
+   ],
+   "explanation": "इस धक्के से चट्टानों में तनाव बढ़ता है और वे टूटती हैं।"
+  },
+  "pa": {
+   "stem": "ਕਥਨ (A): ਹਿਮਾਲਿਆ ਪੱਟੀ ਵਿੱਚ ਭੂਚਾਲ ਵਾਰ-ਵਾਰ ਆਉਂਦੇ ਹਨ।\nਕਾਰਨ (R): ਭਾਰਤੀ ਪਲੇਟ ਅਜੇ ਵੀ ਯੂਰੇਸ਼ੀਆਈ ਪਲੇਟ ਨੂੰ ਧੱਕ ਰਹੀ ਹੈ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ:",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+    "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਧੱਕੇ ਨਾਲ ਚੱਟਾਨਾਂ ਵਿੱਚ ਤਣਾਅ ਵਧਦਾ ਹੈ ਅਤੇ ਉਹ ਟੁੱਟ ਜਾਂਦੀਆਂ ਹਨ।"
+  },
+  "source": [
+   "Drought",
+   "Heat wave",
+   "River meander",
+   "Earthquake"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q006": {
+  "en": {
+   "stem": "Which scale is used to measure the magnitude of an earthquake?",
+   "options": [
+    "Beaufort scale",
+    "Richter scale",
+    "Mohs scale",
+    "Kelvin scale"
+   ],
+   "explanation": "The Mercalli scale shows the effect of the shaking."
+  },
+  "hi": {
+   "stem": "भूकंप का परिमाण किस पैमाने पर मापा जाता है?",
+   "options": [
+    "ब्यूफ़ोर्ट पैमाना",
+    "रिक्टर पैमाना",
+    "मोह्स पैमाना",
+    "केल्विन पैमाना"
+   ],
+   "explanation": "मरकैली पैमाना कंपन का असर बताता है।"
+  },
+  "pa": {
+   "stem": "ਭੂਚਾਲ ਦੀ ਤੀਬਰਤਾ ਕਿਹੜੇ ਪੈਮਾਨੇ ਉੱਤੇ ਮਾਪੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਬਿਊਫ਼ੋਰਟ ਪੈਮਾਨਾ",
+    "ਰਿਕਟਰ ਪੈਮਾਨਾ",
+    "ਮੋਹਸ ਪੈਮਾਨਾ",
+    "ਕੈਲਵਿਨ ਪੈਮਾਨਾ"
+   ],
+   "explanation": "ਮਰਕੈਲੀ ਪੈਮਾਨਾ ਝਟਕਿਆਂ ਦਾ ਅਸਰ ਦੱਸਦਾ ਹੈ।"
+  },
+  "source": [
+   "Stable central peninsula only",
+   "Himalayan belt",
+   "Coastal plains everywhere equally",
+   "Thar Desert only"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q007": {
+  "en": {
+   "stem": "Into how many seismic zones is India divided under the code now in force?",
+   "options": [
+    "Three",
+    "Six",
+    "Four",
+    "Seven"
+   ],
+   "explanation": "They are Zones II to V. A map with Zone VI was withdrawn in March 2026."
+  },
+  "hi": {
+   "stem": "वर्तमान में लागू संहिता के अनुसार भारत कितने भूकंपीय क्षेत्रों में बँटा है?",
+   "options": [
+    "तीन",
+    "छह",
+    "चार",
+    "सात"
+   ],
+   "explanation": "ये ज़ोन II से V हैं। ज़ोन VI वाला मानचित्र मार्च 2026 में वापस लिया गया।"
+  },
+  "pa": {
+   "stem": "ਹੁਣ ਲਾਗੂ ਕੋਡ ਅਨੁਸਾਰ ਭਾਰਤ ਕਿੰਨੇ ਭੂਚਾਲ ਜ਼ੋਨਾਂ ਵਿੱਚ ਵੰਡਿਆ ਹੋਇਆ ਹੈ?",
+   "options": [
+    "ਤਿੰਨ",
+    "ਛੇ",
+    "ਚਾਰ",
+    "ਸੱਤ"
+   ],
+   "explanation": "ਇਹ ਜ਼ੋਨ II ਤੋਂ V ਹਨ। ਜ਼ੋਨ VI ਵਾਲਾ ਨਕਸ਼ਾ ਮਾਰਚ 2026 ਵਿੱਚ ਵਾਪਸ ਲੈ ਲਿਆ ਗਿਆ।"
+  },
+  "source": [
+   "It has no faults",
+   "It lies at a passive plate centre",
+   "Indian and Eurasian plates are converging",
+   "It has no crustal stress"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q008": {
+  "en": {
+   "stem": "In which year did the Kangra earthquake take place?",
+   "options": [
+    "1934",
+    "1950",
+    "2001",
+    "1905"
+   ],
+   "explanation": "It struck the present Himachal Pradesh."
+  },
+  "hi": {
+   "stem": "काँगड़ा भूकंप किस वर्ष आया था?",
+   "options": [
+    "1934",
+    "1950",
+    "2001",
+    "1905"
+   ],
+   "explanation": "यह वर्तमान हिमाचल प्रदेश में आया था।"
+  },
+  "pa": {
+   "stem": "ਕਾਂਗੜਾ ਭੂਚਾਲ ਕਿਹੜੇ ਸਾਲ ਆਇਆ ਸੀ?",
+   "options": [
+    "1934",
+    "1950",
+    "2001",
+    "1905"
+   ],
+   "explanation": "ਇਹ ਅੱਜ ਦੇ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਆਇਆ ਸੀ।"
+  },
+  "source": [
+   "Only the western coastal plain",
+   "Only central alluvial basins",
+   "No other region",
+   "Northeast India"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q009": {
+  "en": {
+   "stem": "In which year did the Bhuj earthquake take place?",
+   "options": [
+    "2001",
+    "1967",
+    "1934",
+    "1950"
+   ],
+   "explanation": "It struck Gujarat on Republic Day."
+  },
+  "hi": {
+   "stem": "भुज भूकंप किस वर्ष आया था?",
+   "options": [
+    "2001",
+    "1967",
+    "1934",
+    "1950"
+   ],
+   "explanation": "यह गणतंत्र दिवस पर गुजरात में आया था।"
+  },
+  "pa": {
+   "stem": "ਭੁਜ ਭੂਚਾਲ ਕਿਹੜੇ ਸਾਲ ਆਇਆ ਸੀ?",
+   "options": [
+    "2001",
+    "1967",
+    "1934",
+    "1950"
+   ],
+   "explanation": "ਇਹ ਗਣਤੰਤਰ ਦਿਵਸ ਉੱਤੇ ਗੁਜਰਾਤ ਵਿੱਚ ਆਇਆ ਸੀ।"
+  },
+  "source": [
+   "Both I and II are correct",
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q010": {
+  "en": {
+   "stem": "Consider the following statements:\nI. P-waves are the fastest earthquake waves.\nII. Tsunamis are caused by the Moon.\nIII. Aftershocks can follow a big earthquake.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Statement II is wrong. The Moon causes tides, not tsunamis."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. P-तरंगें भूकंप की सबसे तेज़ तरंगें हैं।\nII. सुनामी चंद्रमा के कारण आती है।\nIII. बड़े भूकंप के बाद हल्के झटके आ सकते हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कथन II ग़लत है। चंद्रमा से ज्वार-भाटा आता है, सुनामी नहीं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. P-ਤਰੰਗਾਂ ਭੂਚਾਲ ਦੀਆਂ ਸਭ ਤੋਂ ਤੇਜ਼ ਤਰੰਗਾਂ ਹਨ।\nII. ਸੁਨਾਮੀ ਚੰਦ ਕਰਕੇ ਆਉਂਦੀ ਹੈ।\nIII. ਵੱਡੇ ਭੂਚਾਲ ਤੋਂ ਬਾਅਦ ਹਲਕੇ ਝਟਕੇ ਆ ਸਕਦੇ ਹਨ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਚੰਦ ਕਰਕੇ ਜਵਾਰ-ਭਾਟਾ ਆਉਂਦਾ ਹੈ, ਸੁਨਾਮੀ ਨਹੀਂ।"
+  },
+  "source": [
+   "Coastal storm surge only",
+   "Earthquakes",
+   "Sea erosion only",
+   "Drought only"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q011": {
+  "en": {
+   "stem": "On which date is World Tsunami Awareness Day observed?",
+   "options": [
+    "5 June",
+    "5 November",
+    "22 March",
+    "16 September"
+   ],
+   "explanation": "The United Nations started it in 2015."
+  },
+  "hi": {
+   "stem": "विश्व सुनामी जागरूकता दिवस किस तिथि को मनाया जाता है?",
+   "options": [
+    "5 जून",
+    "5 नवंबर",
+    "22 मार्च",
+    "16 सितंबर"
+   ],
+   "explanation": "संयुक्त राष्ट्र ने इसे 2015 में शुरू किया।"
+  },
+  "pa": {
+   "stem": "ਵਿਸ਼ਵ ਸੁਨਾਮੀ ਜਾਗਰੂਕਤਾ ਦਿਵਸ ਕਿਹੜੀ ਤਾਰੀਖ਼ ਨੂੰ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "5 ਜੂਨ",
+    "5 ਨਵੰਬਰ",
+    "22 ਮਾਰਚ",
+    "16 ਸਤੰਬਰ"
+   ],
+   "explanation": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਨੇ ਇਸ ਨੂੰ 2015 ਵਿੱਚ ਸ਼ੁਰੂ ਕੀਤਾ।"
+  },
+  "source": [
+   "Building on weak foundations",
+   "Earthquake-resistant construction",
+   "Removing reinforcement",
+   "Ignoring building codes"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q012": {
+  "en": {
+   "stem": "The earthquake behind the 2004 Indian Ocean tsunami struck near which island?",
+   "options": [
+    "Sri Lanka",
+    "Madagascar",
+    "Sumatra",
+    "Borneo"
+   ],
+   "explanation": "It struck on 26 December 2004."
+  },
+  "hi": {
+   "stem": "2004 की हिंद महासागर सुनामी लाने वाला भूकंप किस द्वीप के पास आया था?",
+   "options": [
+    "श्रीलंका",
+    "मेडागास्कर",
+    "सुमात्रा",
+    "बोर्नियो"
+   ],
+   "explanation": "यह 26 दिसंबर 2004 को आया था।"
+  },
+  "pa": {
+   "stem": "2004 ਦੀ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਸੁਨਾਮੀ ਵਾਲਾ ਭੂਚਾਲ ਕਿਹੜੇ ਟਾਪੂ ਦੇ ਨੇੜੇ ਆਇਆ ਸੀ?",
+   "options": [
+    "ਸ੍ਰੀਲੰਕਾ",
+    "ਮੈਡਾਗਾਸਕਰ",
+    "ਸੁਮਾਤਰਾ",
+    "ਬੋਰਨੀਓ"
+   ],
+   "explanation": "ਇਹ 26 ਦਸੰਬਰ 2004 ਨੂੰ ਆਇਆ ਸੀ।"
+  },
+  "source": [
+   "They prevent tremors",
+   "They cause plate motion",
+   "They can fall during shaking",
+   "They stop aftershocks"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q013": {
+  "en": {
+   "stem": "Under the code now in force, which seismic zone of India has the highest risk?",
+   "options": [
+    "Zone II",
+    "Zone III",
+    "Zone IV",
+    "Zone V"
+   ],
+   "explanation": "All of north-east India lies in it."
+  },
+  "hi": {
+   "stem": "वर्तमान में लागू संहिता के अनुसार भारत के किस भूकंपीय क्षेत्र में सबसे अधिक ख़तरा है?",
+   "options": [
+    "ज़ोन II",
+    "ज़ोन III",
+    "ज़ोन IV",
+    "ज़ोन V"
+   ],
+   "explanation": "पूरा पूर्वोत्तर भारत इसी में आता है।"
+  },
+  "pa": {
+   "stem": "ਹੁਣ ਲਾਗੂ ਕੋਡ ਅਨੁਸਾਰ ਭਾਰਤ ਦੇ ਕਿਹੜੇ ਭੂਚਾਲ ਜ਼ੋਨ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਖ਼ਤਰਾ ਹੈ?",
+   "options": [
+    "ਜ਼ੋਨ II",
+    "ਜ਼ੋਨ III",
+    "ਜ਼ੋਨ IV",
+    "ਜ਼ੋਨ V"
+   ],
+   "explanation": "ਸਾਰਾ ਉੱਤਰ-ਪੂਰਬੀ ਭਾਰਤ ਇਸੇ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
+  },
+  "source": [
+   "Concentrating weak buildings on faults",
+   "Ignoring soil conditions",
+   "Removing evacuation routes",
+   "Avoiding unsafe construction on active faults and unstable slopes"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q014": {
+  "en": {
+   "stem": "Consider the following statements:\nI. North-east India lies in seismic Zone V.\nII. The Deccan has more earthquakes than the Himalayas.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Statement II is wrong. The Himalayas have far more."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. पूर्वोत्तर भारत भूकंपीय ज़ोन V में है।\nII. दक्कन में हिमालय से अधिक भूकंप आते हैं।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "कथन II ग़लत है। हिमालय में ये कहीं अधिक आते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਉੱਤਰ-ਪੂਰਬੀ ਭਾਰਤ ਭੂਚਾਲ ਜ਼ੋਨ V ਵਿੱਚ ਹੈ।\nII. ਦੱਖਣ ਦੇ ਪਠਾਰ ਵਿੱਚ ਹਿਮਾਲਿਆ ਨਾਲੋਂ ਵੱਧ ਭੂਚਾਲ ਆਉਂਦੇ ਹਨ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਹਿਮਾਲਿਆ ਵਿੱਚ ਇਹ ਕਿਤੇ ਵੱਧ ਆਉਂਦੇ ਹਨ।"
+  },
+  "source": [
+   "Both I and II are correct",
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q015": {
+  "en": {
+   "stem": "Earthquake and its year — which of the following pairs is correctly matched?",
+   "options": [
+    "Kangra — 1950",
+    "Koyna — 1967",
+    "Bhuj — 1934",
+    "Bihar–Nepal — 1950"
+   ],
+   "explanation": "The correct pairs are: Koyna — 1967; Kangra — 1905; Bhuj — 2001; Bihar–Nepal — 1934."
+  },
+  "hi": {
+   "stem": "भूकंप और उसका वर्ष — निम्नलिखित में से कौन-सा युग्म सही सुमेलित है?",
+   "options": [
+    "काँगड़ा — 1950",
+    "कोयना — 1967",
+    "भुज — 1934",
+    "बिहार–नेपाल — 1950"
+   ],
+   "explanation": "सही युग्म: कोयना — 1967; काँगड़ा — 1905; भुज — 2001; बिहार–नेपाल — 1934।"
+  },
+  "pa": {
+   "stem": "ਭੂਚਾਲ ਅਤੇ ਉਸ ਦਾ ਸਾਲ — ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਕਾਂਗੜਾ — 1950",
+    "ਕੋਇਨਾ — 1967",
+    "ਭੁਜ — 1934",
+    "ਬਿਹਾਰ–ਨੇਪਾਲ — 1950"
+   ],
+   "explanation": "ਸਹੀ ਜੋੜੇ: ਕੋਇਨਾ — 1967; ਕਾਂਗੜਾ — 1905; ਭੁਜ — 2001; ਬਿਹਾਰ–ਨੇਪਾਲ — 1934।"
+  },
+  "source": [
+   "Plate movement",
+   "Vulnerability",
+   "Earthquake magnitude",
+   "Tectonic stress"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q016": {
+  "en": {
+   "stem": "In which year did the Latur earthquake take place?",
+   "options": [
+    "1905",
+    "2001",
+    "1950",
+    "1993"
+   ],
+   "explanation": "Latur is in Maharashtra."
+  },
+  "hi": {
+   "stem": "लातूर भूकंप किस वर्ष आया था?",
+   "options": [
+    "1905",
+    "2001",
+    "1950",
+    "1993"
+   ],
+   "explanation": "लातूर महाराष्ट्र में है।"
+  },
+  "pa": {
+   "stem": "ਲਾਤੂਰ ਭੂਚਾਲ ਕਿਹੜੇ ਸਾਲ ਆਇਆ ਸੀ?",
+   "options": [
+    "1905",
+    "2001",
+    "1950",
+    "1993"
+   ],
+   "explanation": "ਲਾਤੂਰ ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ ਹੈ।"
+  },
+  "source": [
+   "A normal daily tide",
+   "A heat wave",
+   "A river flood only",
+   "A series of large sea waves caused by sudden displacement of water"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q017": {
+  "en": {
+   "stem": "What causes most tsunamis?",
+   "options": [
+    "Earthquakes under the sea",
+    "Pull of the Moon",
+    "Monsoon winds",
+    "River floods"
+   ],
+   "explanation": "The sea floor moves suddenly and pushes up the water."
+  },
+  "hi": {
+   "stem": "अधिकांश सुनामी किस कारण आती हैं?",
+   "options": [
+    "समुद्र के नीचे भूकंप",
+    "चंद्रमा का आकर्षण",
+    "मानसूनी हवाएँ",
+    "नदियों की बाढ़"
+   ],
+   "explanation": "समुद्र तल अचानक खिसककर पानी को ऊपर धकेलता है।"
+  },
+  "pa": {
+   "stem": "ਬਹੁਤੀਆਂ ਸੁਨਾਮੀਆਂ ਕਿਸ ਕਾਰਨ ਆਉਂਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਸਮੁੰਦਰ ਹੇਠਾਂ ਭੂਚਾਲ",
+    "ਚੰਦ ਦੀ ਖਿੱਚ",
+    "ਮਾਨਸੂਨੀ ਹਵਾਵਾਂ",
+    "ਦਰਿਆਵਾਂ ਦੇ ਹੜ੍ਹ"
+   ],
+   "explanation": "ਸਮੁੰਦਰ ਦਾ ਤਲ ਅਚਾਨਕ ਖਿਸਕ ਕੇ ਪਾਣੀ ਨੂੰ ਉੱਪਰ ਧੱਕਦਾ ਹੈ।"
+  },
+  "source": [
+   "Strong undersea earthquake",
+   "Desert drought",
+   "Heat wave",
+   "River meander"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q018": {
+  "en": {
+   "stem": "Which instrument records earthquake waves?",
+   "options": [
+    "Barometer",
+    "Seismograph",
+    "Anemometer",
+    "Hygrometer"
+   ],
+   "explanation": "A barometer measures air pressure."
+  },
+  "hi": {
+   "stem": "भूकंप की तरंगों को कौन-सा यंत्र दर्ज करता है?",
+   "options": [
+    "बैरोमीटर",
+    "भूकंपलेखी (सिस्मोग्राफ)",
+    "एनीमोमीटर",
+    "हाइग्रोमीटर"
+   ],
+   "explanation": "बैरोमीटर वायुदाब मापता है।"
+  },
+  "pa": {
+   "stem": "ਭੂਚਾਲ ਦੀਆਂ ਤਰੰਗਾਂ ਕਿਹੜਾ ਯੰਤਰ ਦਰਜ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਬੈਰੋਮੀਟਰ",
+    "ਭੂਚਾਲ-ਮਾਪੀ (ਸਿਸਮੋਗ੍ਰਾਫ਼)",
+    "ਐਨੀਮੋਮੀਟਰ",
+    "ਹਾਈਗ੍ਰੋਮੀਟਰ"
+   ],
+   "explanation": "ਬੈਰੋਮੀਟਰ ਹਵਾ ਦਾ ਦਬਾਅ ਮਾਪਦਾ ਹੈ।"
+  },
+  "source": [
+   "They disappear near shore",
+   "They slow and grow in height in shallow water",
+   "They turn into winds",
+   "They freeze instantly"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q019": {
+  "en": {
+   "stem": "In which year did the Koyna earthquake take place?",
+   "options": [
+    "1993",
+    "1934",
+    "1967",
+    "1950"
+   ],
+   "explanation": "It was linked to the lake behind the Koyna Dam."
+  },
+  "hi": {
+   "stem": "कोयना भूकंप किस वर्ष आया था?",
+   "options": [
+    "1993",
+    "1934",
+    "1967",
+    "1950"
+   ],
+   "explanation": "इसे कोयना बाँध के जलाशय से जोड़ा जाता है।"
+  },
+  "pa": {
+   "stem": "ਕੋਇਨਾ ਭੂਚਾਲ ਕਿਹੜੇ ਸਾਲ ਆਇਆ ਸੀ?",
+   "options": [
+    "1993",
+    "1934",
+    "1967",
+    "1950"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਕੋਇਨਾ ਡੈਮ ਦੀ ਝੀਲ ਨਾਲ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q020": {
+  "en": {
+   "stem": "Match the earthquake with its year:\nA. Latur\nB. Assam\nC. Kangra\nD. Koyna\n1. 1967\n2. 1905\n3. 1993\n4. 1950",
+   "options": [
+    "A-3, B-2, C-4, D-1",
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-4, C-3, D-2",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "explanation": "A. Latur — 1993; B. Assam — 1950; C. Kangra — 1905; D. Koyna — 1967."
+  },
+  "hi": {
+   "stem": "भूकंप का उसके वर्ष से मिलान कीजिए:\nA. लातूर\nB. असम\nC. काँगड़ा\nD. कोयना\n1. 1967\n2. 1905\n3. 1993\n4. 1950",
+   "options": [
+    "A-3, B-2, C-4, D-1",
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-4, C-3, D-2",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "explanation": "A. लातूर — 1993; B. असम — 1950; C. काँगड़ा — 1905; D. कोयना — 1967।"
+  },
+  "pa": {
+   "stem": "ਭੂਚਾਲ ਦਾ ਉਸ ਦੇ ਸਾਲ ਨਾਲ ਮੇਲ ਕਰੋ:\nA. ਲਾਤੂਰ\nB. ਅਸਾਮ\nC. ਕਾਂਗੜਾ\nD. ਕੋਇਨਾ\n1. 1967\n2. 1905\n3. 1993\n4. 1950",
+   "options": [
+    "A-3, B-2, C-4, D-1",
+    "A-2, B-4, C-3, D-1",
+    "A-1, B-4, C-3, D-2",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "explanation": "A. ਲਾਤੂਰ — 1993; B. ਅਸਾਮ — 1950; C. ਕਾਂਗੜਾ — 1905; D. ਕੋਇਨਾ — 1967।"
+  },
+  "source": [
+   "Drought",
+   "Cold wave",
+   "Dust storm",
+   "Tsunami"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q021": {
+  "en": {
+   "stem": "In which city is India's tsunami warning centre located?",
+   "options": [
+    "Chennai",
+    "Kolkata",
+    "Hyderabad",
+    "Pune"
+   ],
+   "explanation": "It is run by INCOIS and began work in 2007."
+  },
+  "hi": {
+   "stem": "भारत का सुनामी चेतावनी केंद्र किस शहर में है?",
+   "options": [
+    "चेन्नई",
+    "कोलकाता",
+    "हैदराबाद",
+    "पुणे"
+   ],
+   "explanation": "इसे इनकोइस चलाता है और यह 2007 में शुरू हुआ।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦਾ ਸੁਨਾਮੀ ਚਿਤਾਵਨੀ ਕੇਂਦਰ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਚੇਨਈ",
+    "ਕੋਲਕਾਤਾ",
+    "ਹੈਦਰਾਬਾਦ",
+    "ਪੁਣੇ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਇਨਕੋਇਸ ਚਲਾਉਂਦਾ ਹੈ ਅਤੇ ਇਹ 2007 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।"
+  },
+  "source": [
+   "NHAI",
+   "DFCCIL",
+   "INCOIS",
+   "NITI Aayog"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q022": {
+  "en": {
+   "stem": "About what share of India's land is prone to moderate or severe earthquakes?",
+   "options": [
+    "20%",
+    "35%",
+    "90%",
+    "59%"
+   ],
+   "explanation": "This land lies in Zones III, IV and V."
+  },
+  "hi": {
+   "stem": "भारत की लगभग कितनी भूमि पर मध्यम से तीव्र भूकंप का ख़तरा है?",
+   "options": [
+    "20%",
+    "35%",
+    "90%",
+    "59%"
+   ],
+   "explanation": "यह भूमि ज़ोन III, IV और V में है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੀ ਲਗਭਗ ਕਿੰਨੀ ਜ਼ਮੀਨ ਉੱਤੇ ਦਰਮਿਆਨੇ ਜਾਂ ਤੇਜ਼ ਭੂਚਾਲ ਦਾ ਖ਼ਤਰਾ ਹੈ?",
+   "options": [
+    "20%",
+    "35%",
+    "90%",
+    "59%"
+   ],
+   "explanation": "ਇਹ ਜ਼ਮੀਨ ਜ਼ੋਨ III, IV ਅਤੇ V ਵਿੱਚ ਹੈ।"
+  },
+  "source": [
+   "Crop prices",
+   "Railway timetables",
+   "Road toll data",
+   "Earthquake location and sea-level observations"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q023": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Tsunami waves grow taller near the coast.\nII. Earthquakes can be predicted to the exact day.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Statement II is wrong. No country can do this yet."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. सुनामी की लहरें तट के पास ऊँची हो जाती हैं।\nII. भूकंप के सटीक दिन की भविष्यवाणी की जा सकती है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "कथन II ग़लत है। अभी कोई देश ऐसा नहीं कर सकता।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸੁਨਾਮੀ ਦੀਆਂ ਲਹਿਰਾਂ ਤੱਟ ਦੇ ਨੇੜੇ ਉੱਚੀਆਂ ਹੋ ਜਾਂਦੀਆਂ ਹਨ।\nII. ਭੂਚਾਲ ਦੇ ਸਹੀ ਦਿਨ ਦੀ ਭਵਿੱਖਬਾਣੀ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਅਜੇ ਕੋਈ ਦੇਸ਼ ਅਜਿਹਾ ਨਹੀਂ ਕਰ ਸਕਦਾ।"
+  },
+  "source": [
+   "They help people move quickly to safer higher ground",
+   "They stop earthquakes",
+   "They reduce rainfall",
+   "They deepen harbours"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q024": {
+  "en": {
+   "stem": "Under the code now in force, in which seismic zone does Delhi lie?",
+   "options": [
+    "Zone II",
+    "Zone IV",
+    "Zone III",
+    "Zone V"
+   ],
+   "explanation": "Chandigarh and Amritsar are also in this zone."
+  },
+  "hi": {
+   "stem": "वर्तमान में लागू संहिता के अनुसार दिल्ली किस भूकंपीय क्षेत्र में है?",
+   "options": [
+    "ज़ोन II",
+    "ज़ोन IV",
+    "ज़ोन III",
+    "ज़ोन V"
+   ],
+   "explanation": "चंडीगढ़ और अमृतसर भी इसी क्षेत्र में हैं।"
+  },
+  "pa": {
+   "stem": "ਹੁਣ ਲਾਗੂ ਕੋਡ ਅਨੁਸਾਰ ਦਿੱਲੀ ਕਿਹੜੇ ਭੂਚਾਲ ਜ਼ੋਨ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਜ਼ੋਨ II",
+    "ਜ਼ੋਨ IV",
+    "ਜ਼ੋਨ III",
+    "ਜ਼ੋਨ V"
+   ],
+   "explanation": "ਚੰਡੀਗੜ੍ਹ ਅਤੇ ਅੰਮ੍ਰਿਤਸਰ ਵੀ ਇਸੇ ਜ਼ੋਨ ਵਿੱਚ ਹਨ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Both I and II are correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-HAZ-001-CP001-Q025": {
+  "en": {
+   "stem": "Consider the following statements:\nI. P-waves are the fastest earthquake waves.\nII. North-east India lies in seismic Zone V.\nIII. The epicentre lies on the surface of the Earth.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "All three statements are correct."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. P-तरंगें भूकंप की सबसे तेज़ तरंगें हैं।\nII. पूर्वोत्तर भारत भूकंपीय ज़ोन V में है।\nIII. अधिकेंद्र पृथ्वी के धरातल पर होता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "तीनों कथन सही हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. P-ਤਰੰਗਾਂ ਭੂਚਾਲ ਦੀਆਂ ਸਭ ਤੋਂ ਤੇਜ਼ ਤਰੰਗਾਂ ਹਨ।\nII. ਉੱਤਰ-ਪੂਰਬੀ ਭਾਰਤ ਭੂਚਾਲ ਜ਼ੋਨ V ਵਿੱਚ ਹੈ।\nIII. ਭੂਚਾਲ ਦਾ ਉੱਪਰਲਾ ਕੇਂਦਰ ਧਰਤੀ ਦੀ ਸਤ੍ਹਾ ਉੱਤੇ ਹੁੰਦਾ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਤਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ।"
+  },
+  "source": [
+   "CWC",
+   "NHAI",
+   "INCOIS",
+   "BRO"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q001": {
+  "en": {
+   "stem": "Cyclone Arnab (2026) struck the coast of which Indian state?",
+   "options": [
+    "West Bengal",
+    "Maharashtra",
+    "Andhra Pradesh",
+    "Odisha"
+   ],
+   "explanation": "It was the first named storm of 2026 in this region."
+  },
+  "hi": {
+   "stem": "चक्रवात अर्नब (2026) भारत के किस राज्य के तट से टकराया था?",
+   "options": [
+    "पश्चिम बंगाल",
+    "महाराष्ट्र",
+    "आंध्र प्रदेश",
+    "ओडिशा"
+   ],
+   "explanation": "यह इस क्षेत्र का 2026 का पहला नामित तूफ़ान था।"
+  },
+  "pa": {
+   "stem": "ਚੱਕਰਵਾਤ ਅਰਨਬ (2026) ਭਾਰਤ ਦੇ ਕਿਹੜੇ ਸੂਬੇ ਦੇ ਤੱਟ ਨਾਲ ਟਕਰਾਇਆ ਸੀ?",
+   "options": [
+    "ਪੱਛਮੀ ਬੰਗਾਲ",
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਓਡੀਸ਼ਾ"
+   ],
+   "explanation": "ਇਹ ਇਸ ਖੇਤਰ ਦਾ 2026 ਦਾ ਪਹਿਲਾ ਨਾਂ ਵਾਲਾ ਤੂਫ਼ਾਨ ਸੀ।"
+  },
+  "source": [
+   "A cold continental high-pressure system",
+   "A river flood",
+   "An intense low-pressure storm over warm tropical seas",
+   "A drought"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q002": {
+  "en": {
+   "stem": "Cyclone Dana (2024) struck the coast of which Indian state?",
+   "options": [
+    "Andhra Pradesh",
+    "West Bengal",
+    "Maharashtra",
+    "Odisha"
+   ],
+   "explanation": "It came ashore near Bhitarkanika."
+  },
+  "hi": {
+   "stem": "चक्रवात दाना (2024) भारत के किस राज्य के तट से टकराया था?",
+   "options": [
+    "आंध्र प्रदेश",
+    "पश्चिम बंगाल",
+    "महाराष्ट्र",
+    "ओडिशा"
+   ],
+   "explanation": "यह भितरकनिका के पास तट पर पहुँचा।"
+  },
+  "pa": {
+   "stem": "ਚੱਕਰਵਾਤ ਦਾਨਾ (2024) ਭਾਰਤ ਦੇ ਕਿਹੜੇ ਸੂਬੇ ਦੇ ਤੱਟ ਨਾਲ ਟਕਰਾਇਆ ਸੀ?",
+   "options": [
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਪੱਛਮੀ ਬੰਗਾਲ",
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਓਡੀਸ਼ਾ"
+   ],
+   "explanation": "ਇਹ ਭਿਤਰਕਨਿਕਾ ਦੇ ਨੇੜੇ ਤੱਟ ਉੱਤੇ ਪਹੁੰਚਿਆ।"
+  },
+  "source": [
+   "Cold desert surface",
+   "Permanent snow",
+   "Dry continental air only",
+   "Warm ocean water"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q003": {
+  "en": {
+   "stem": "The super cyclone of 1999 struck which state?",
+   "options": [
+    "Odisha",
+    "Kerala",
+    "Gujarat",
+    "Tamil Nadu"
+   ],
+   "explanation": "It came in October and hit the coast near Paradip."
+  },
+  "hi": {
+   "stem": "1999 का महाचक्रवात किस राज्य से टकराया था?",
+   "options": [
+    "ओडिशा",
+    "केरल",
+    "गुजरात",
+    "तमिलनाडु"
+   ],
+   "explanation": "यह अक्टूबर में पारादीप के पास तट से टकराया।"
+  },
+  "pa": {
+   "stem": "1999 ਦਾ ਮਹਾਂ-ਚੱਕਰਵਾਤ ਕਿਹੜੇ ਸੂਬੇ ਨਾਲ ਟਕਰਾਇਆ ਸੀ?",
+   "options": [
+    "ਓਡੀਸ਼ਾ",
+    "ਕੇਰਲ",
+    "ਗੁਜਰਾਤ",
+    "ਤਾਮਿਲਨਾਡੂ"
+   ],
+   "explanation": "ਇਹ ਅਕਤੂਬਰ ਵਿੱਚ ਪਾਰਾਦੀਪ ਦੇ ਨੇੜੇ ਤੱਟ ਨਾਲ ਟਕਰਾਇਆ।"
+  },
+  "source": [
+   "East coast",
+   "Only the Himalayan belt",
+   "Only the western desert",
+   "Only central plateau"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q004": {
+  "en": {
+   "stem": "Why does Marathwada often face drought?",
+   "options": [
+    "It lies on the sea coast",
+    "It lies in the rain shadow of the Western Ghats",
+    "It is covered by glaciers",
+    "It gets rain all year"
+   ],
+   "explanation": "The monsoon loses most of its rain on the western slopes."
+  },
+  "hi": {
+   "stem": "मराठवाड़ा में प्रायः सूखा क्यों पड़ता है?",
+   "options": [
+    "यह समुद्र तट पर है",
+    "यह पश्चिमी घाट के वृष्टि छाया क्षेत्र में है",
+    "यह हिमनदों से ढका है",
+    "यहाँ पूरे वर्ष वर्षा होती है"
+   ],
+   "explanation": "मानसून की अधिकतर वर्षा पश्चिमी ढाल पर हो जाती है।"
+  },
+  "pa": {
+   "stem": "ਮਰਾਠਵਾੜਾ ਵਿੱਚ ਅਕਸਰ ਸੋਕਾ ਕਿਉਂ ਪੈਂਦਾ ਹੈ?",
+   "options": [
+    "ਇਹ ਸਮੁੰਦਰ ਕੰਢੇ ਹੈ",
+    "ਇਹ ਪੱਛਮੀ ਘਾਟ ਦੀ ਮੀਂਹ-ਛਾਂ ਵਿੱਚ ਹੈ",
+    "ਇਹ ਗਲੇਸ਼ੀਅਰਾਂ ਨਾਲ ਢਕਿਆ ਹੈ",
+    "ਇੱਥੇ ਸਾਰਾ ਸਾਲ ਮੀਂਹ ਪੈਂਦਾ ਹੈ"
+   ],
+   "explanation": "ਮਾਨਸੂਨ ਦਾ ਬਹੁਤਾ ਮੀਂਹ ਪੱਛਮੀ ਢਲਾਣ ਉੱਤੇ ਹੀ ਪੈ ਜਾਂਦਾ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Both I and II are correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q005": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Cyclone shelters save lives on the Odisha coast.\nII. A cyclone weakens after it reaches land.\nIII. Embankments are built to hold back floods.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "All three statements are correct."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. ओडिशा तट पर चक्रवात आश्रय जान बचाते हैं।\nII. भूमि पर पहुँचने के बाद चक्रवात कमज़ोर हो जाता है।\nIII. बाढ़ रोकने के लिए तटबंध बनाए जाते हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "तीनों कथन सही हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਓਡੀਸ਼ਾ ਦੇ ਤੱਟ ਉੱਤੇ ਚੱਕਰਵਾਤ ਆਸਰਾ ਘਰ ਜਾਨਾਂ ਬਚਾਉਂਦੇ ਹਨ।\nII. ਜ਼ਮੀਨ ਉੱਤੇ ਪਹੁੰਚਣ ਤੋਂ ਬਾਅਦ ਚੱਕਰਵਾਤ ਕਮਜ਼ੋਰ ਹੋ ਜਾਂਦਾ ਹੈ।\nIII. ਹੜ੍ਹ ਰੋਕਣ ਲਈ ਧੁੱਸੀ ਬੰਨ੍ਹ ਬਣਾਏ ਜਾਂਦੇ ਹਨ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਤਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ।"
+  },
+  "source": [
+   "Earthquake",
+   "Avalanche",
+   "Tropical cyclone",
+   "Drought"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q006": {
+  "en": {
+   "stem": "What is the sudden rise of sea water on the coast during a cyclone called?",
+   "options": [
+    "Storm surge",
+    "Neap tide",
+    "Ocean current",
+    "Whirlpool"
+   ],
+   "explanation": "Strong winds and low pressure push the water inland."
+  },
+  "hi": {
+   "stem": "चक्रवात के समय तट पर समुद्री जल के अचानक चढ़ने को क्या कहते हैं?",
+   "options": [
+    "तूफ़ानी लहर (स्टॉर्म सर्ज)",
+    "लघु ज्वार",
+    "महासागरीय धारा",
+    "भँवर"
+   ],
+   "explanation": "तेज़ हवा और निम्न दाब पानी को भूमि की ओर धकेलते हैं।"
+  },
+  "pa": {
+   "stem": "ਚੱਕਰਵਾਤ ਵੇਲੇ ਤੱਟ ਉੱਤੇ ਸਮੁੰਦਰੀ ਪਾਣੀ ਦੇ ਅਚਾਨਕ ਚੜ੍ਹਨ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਤੂਫ਼ਾਨੀ ਛੱਲ (ਸਟੌਰਮ ਸਰਜ)",
+    "ਛੋਟਾ ਜਵਾਰ",
+    "ਸਮੁੰਦਰੀ ਧਾਰਾ",
+    "ਘੁੰਮਣਘੇਰੀ"
+   ],
+   "explanation": "ਤੇਜ਼ ਹਵਾ ਅਤੇ ਘੱਟ ਦਬਾਅ ਪਾਣੀ ਨੂੰ ਜ਼ਮੀਨ ਵੱਲ ਧੱਕਦੇ ਹਨ।"
+  },
+  "source": [
+   "Abnormal rise of sea level driven by a storm",
+   "Normal astronomical tide only",
+   "River groundwater recharge",
+   "Mountain snowmelt"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q007": {
+  "en": {
+   "stem": "Cyclone Montha (2025) struck the coast of which Indian state?",
+   "options": [
+    "Maharashtra",
+    "Andhra Pradesh",
+    "West Bengal",
+    "Odisha"
+   ],
+   "explanation": "Its name was given by Thailand."
+  },
+  "hi": {
+   "stem": "चक्रवात मोंथा (2025) भारत के किस राज्य के तट से टकराया था?",
+   "options": [
+    "महाराष्ट्र",
+    "आंध्र प्रदेश",
+    "पश्चिम बंगाल",
+    "ओडिशा"
+   ],
+   "explanation": "इसका नाम थाईलैंड ने दिया था।"
+  },
+  "pa": {
+   "stem": "ਚੱਕਰਵਾਤ ਮੋਂਥਾ (2025) ਭਾਰਤ ਦੇ ਕਿਹੜੇ ਸੂਬੇ ਦੇ ਤੱਟ ਨਾਲ ਟਕਰਾਇਆ ਸੀ?",
+   "options": [
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਪੱਛਮੀ ਬੰਗਾਲ",
+    "ਓਡੀਸ਼ਾ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਨਾਂ ਥਾਈਲੈਂਡ ਨੇ ਦਿੱਤਾ ਸੀ।"
+  },
+  "source": [
+   "High mountain plateaus",
+   "Low-lying coastal areas",
+   "Interior deserts only",
+   "Deep inland valleys only"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q008": {
+  "en": {
+   "stem": "Match the cyclone with the state it struck:\nA. Gaja (2018)\nB. Aila (2009)\nC. Montha (2025)\nD. Dana (2024)\n1. Odisha\n2. Andhra Pradesh\n3. West Bengal\n4. Tamil Nadu",
+   "options": [
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-3, C-2, D-1",
+    "A-2, B-3, C-1, D-4"
+   ],
+   "explanation": "A. Gaja (2018) — Tamil Nadu; B. Aila (2009) — West Bengal; C. Montha (2025) — Andhra Pradesh; D. Dana (2024) — Odisha."
+  },
+  "hi": {
+   "stem": "चक्रवात का उस राज्य से मिलान कीजिए जिससे वह टकराया:\nA. गाजा (2018)\nB. आइला (2009)\nC. मोंथा (2025)\nD. दाना (2024)\n1. ओडिशा\n2. आंध्र प्रदेश\n3. पश्चिम बंगाल\n4. तमिलनाडु",
+   "options": [
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-3, C-2, D-1",
+    "A-2, B-3, C-1, D-4"
+   ],
+   "explanation": "A. गाजा (2018) — तमिलनाडु; B. आइला (2009) — पश्चिम बंगाल; C. मोंथा (2025) — आंध्र प्रदेश; D. दाना (2024) — ओडिशा।"
+  },
+  "pa": {
+   "stem": "ਚੱਕਰਵਾਤ ਦਾ ਉਸ ਸੂਬੇ ਨਾਲ ਮੇਲ ਕਰੋ ਜਿਸ ਨਾਲ ਉਹ ਟਕਰਾਇਆ:\nA. ਗਾਜਾ (2018)\nB. ਆਇਲਾ (2009)\nC. ਮੋਂਥਾ (2025)\nD. ਦਾਨਾ (2024)\n1. ਓਡੀਸ਼ਾ\n2. ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼\n3. ਪੱਛਮੀ ਬੰਗਾਲ\n4. ਤਾਮਿਲਨਾਡੂ",
+   "options": [
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-1, C-2, D-4",
+    "A-4, B-3, C-2, D-1",
+    "A-2, B-3, C-1, D-4"
+   ],
+   "explanation": "A. ਗਾਜਾ (2018) — ਤਾਮਿਲਨਾਡੂ; B. ਆਇਲਾ (2009) — ਪੱਛਮੀ ਬੰਗਾਲ; C. ਮੋਂਥਾ (2025) — ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼; D. ਦਾਨਾ (2024) — ਓਡੀਸ਼ਾ।"
+  },
+  "source": [
+   "Deltas are always high mountains",
+   "Deltas have no population",
+   "Flat low-lying land allows water to spread far inland",
+   "Storm surges cannot enter estuaries"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q009": {
+  "en": {
+   "stem": "Cyclone Aila (2009) struck the coast of which Indian state?",
+   "options": [
+    "Andhra Pradesh",
+    "Maharashtra",
+    "Odisha",
+    "West Bengal"
+   ],
+   "explanation": "It did great damage in the Sundarbans."
+  },
+  "hi": {
+   "stem": "चक्रवात आइला (2009) भारत के किस राज्य के तट से टकराया था?",
+   "options": [
+    "आंध्र प्रदेश",
+    "महाराष्ट्र",
+    "ओडिशा",
+    "पश्चिम बंगाल"
+   ],
+   "explanation": "इससे सुंदरबन में भारी क्षति हुई।"
+  },
+  "pa": {
+   "stem": "ਚੱਕਰਵਾਤ ਆਇਲਾ (2009) ਭਾਰਤ ਦੇ ਕਿਹੜੇ ਸੂਬੇ ਦੇ ਤੱਟ ਨਾਲ ਟਕਰਾਇਆ ਸੀ?",
+   "options": [
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਓਡੀਸ਼ਾ",
+    "ਪੱਛਮੀ ਬੰਗਾਲ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਸੁੰਦਰਬਨ ਵਿੱਚ ਭਾਰੀ ਨੁਕਸਾਨ ਹੋਇਆ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct",
+   "Both I and II are correct"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q010": {
+  "en": {
+   "stem": "Consider the following statements:\nI. The Ravi, Beas and Sutlej rose in the Punjab floods of 2025.\nII. The west coast has more cyclones than the east coast.\nIII. A storm surge is a rise in river water due to snow.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Statement II is wrong. The east coast has more. Statement III is wrong. It is a rise of sea water in a cyclone."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. 2025 की पंजाब बाढ़ में रावी, ब्यास और सतलुज उफान पर थीं।\nII. पश्चिमी तट पर पूर्वी तट से अधिक चक्रवात आते हैं।\nIII. तूफ़ानी लहर हिम से नदी के जल का बढ़ना है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कथन II ग़लत है। पूर्वी तट पर ये अधिक आते हैं। कथन III ग़लत है। यह चक्रवात में समुद्री जल का चढ़ना है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. 2025 ਦੇ ਪੰਜਾਬ ਹੜ੍ਹਾਂ ਵਿੱਚ ਰਾਵੀ, ਬਿਆਸ ਅਤੇ ਸਤਲੁਜ ਚੜ੍ਹੇ ਹੋਏ ਸਨ।\nII. ਪੱਛਮੀ ਤੱਟ ਉੱਤੇ ਪੂਰਬੀ ਤੱਟ ਨਾਲੋਂ ਵੱਧ ਚੱਕਰਵਾਤ ਆਉਂਦੇ ਹਨ।\nIII. ਤੂਫ਼ਾਨੀ ਛੱਲ ਬਰਫ਼ ਕਰਕੇ ਦਰਿਆ ਦੇ ਪਾਣੀ ਦਾ ਵਧਣਾ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਪੂਰਬੀ ਤੱਟ ਉੱਤੇ ਇਹ ਵੱਧ ਆਉਂਦੇ ਹਨ। ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਇਹ ਚੱਕਰਵਾਤ ਵਿੱਚ ਸਮੁੰਦਰੀ ਪਾਣੀ ਦਾ ਚੜ੍ਹਨਾ ਹੈ।"
+  },
+  "source": [
+   "Storm surge",
+   "Drought",
+   "Earthquake focus",
+   "Cold wave"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q011": {
+  "en": {
+   "stem": "In the 2025 floods, which district of Punjab had the most affected villages?",
+   "options": [
+    "Bathinda",
+    "Moga",
+    "Gurdaspur",
+    "Patiala"
+   ],
+   "explanation": "The Ravi flooded over 300 villages there."
+  },
+  "hi": {
+   "stem": "2025 की बाढ़ में पंजाब के किस ज़िले के सबसे अधिक गाँव प्रभावित हुए?",
+   "options": [
+    "बठिंडा",
+    "मोगा",
+    "गुरदासपुर",
+    "पटियाला"
+   ],
+   "explanation": "रावी से वहाँ 300 से अधिक गाँव डूबे।"
+  },
+  "pa": {
+   "stem": "2025 ਦੇ ਹੜ੍ਹਾਂ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੇ ਸਭ ਤੋਂ ਵੱਧ ਪਿੰਡ ਪ੍ਰਭਾਵਿਤ ਹੋਏ?",
+   "options": [
+    "ਬਠਿੰਡਾ",
+    "ਮੋਗਾ",
+    "ਗੁਰਦਾਸਪੁਰ",
+    "ਪਟਿਆਲਾ"
+   ],
+   "explanation": "ਰਾਵੀ ਨਾਲ ਉੱਥੇ 300 ਤੋਂ ਵੱਧ ਪਿੰਡ ਹੜ੍ਹ ਦੀ ਮਾਰ ਹੇਠ ਆਏ।"
+  },
+  "source": [
+   "Long period of deficient rainfall",
+   "Sudden ground shaking",
+   "Overflow of water onto normally dry land",
+   "Extreme cold only"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q012": {
+  "en": {
+   "stem": "What does the term GLOF stand for?",
+   "options": [
+    "Great Lake Overflow Flood",
+    "Ground Level Ocean Flood",
+    "Global Low Rain Flood",
+    "Glacial Lake Outburst Flood"
+   ],
+   "explanation": "Sikkim saw one in October 2023."
+  },
+  "hi": {
+   "stem": "'जीएलओएफ़' किस प्रकार की बाढ़ को कहते हैं?",
+   "options": [
+    "बड़ी झील भरने से आई बाढ़",
+    "समुद्री जल से आई बाढ़",
+    "कम वर्षा से आई बाढ़",
+    "हिमनद झील फटने से आई बाढ़"
+   ],
+   "explanation": "सिक्किम में ऐसी बाढ़ अक्टूबर 2023 में आई थी।"
+  },
+  "pa": {
+   "stem": "‘ਜੀਐੱਲਓਐੱਫ਼’ ਕਿਸ ਕਿਸਮ ਦੇ ਹੜ੍ਹ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਵੱਡੀ ਝੀਲ ਭਰਨ ਨਾਲ ਆਇਆ ਹੜ੍ਹ",
+    "ਸਮੁੰਦਰੀ ਪਾਣੀ ਨਾਲ ਆਇਆ ਹੜ੍ਹ",
+    "ਘੱਟ ਮੀਂਹ ਨਾਲ ਆਇਆ ਹੜ੍ਹ",
+    "ਗਲੇਸ਼ੀਅਰ ਝੀਲ ਟੁੱਟਣ ਨਾਲ ਆਇਆ ਹੜ੍ਹ"
+   ],
+   "explanation": "ਸਿੱਕਮ ਵਿੱਚ ਅਜਿਹਾ ਹੜ੍ਹ ਅਕਤੂਬਰ 2023 ਵਿੱਚ ਆਇਆ ਸੀ।"
+  },
+  "source": [
+   "Prolonged lack of rain",
+   "Low river discharge",
+   "Permanent drought",
+   "Very heavy rainfall in a catchment"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q013": {
+  "en": {
+   "stem": "Why are flood plains often flooded?",
+   "options": [
+    "They are low land beside rivers",
+    "They lie on high ridges",
+    "They get no rain",
+    "Their soil is frozen"
+   ],
+   "explanation": "The river spreads over them when it rises."
+  },
+  "hi": {
+   "stem": "बाढ़ के मैदानों में बार-बार बाढ़ क्यों आती है?",
+   "options": [
+    "ये नदियों के किनारे की नीची भूमि हैं",
+    "ये ऊँची चोटियों पर हैं",
+    "यहाँ वर्षा नहीं होती",
+    "इनकी मिट्टी जमी रहती है"
+   ],
+   "explanation": "नदी चढ़ने पर इन्हीं पर फैलती है।"
+  },
+  "pa": {
+   "stem": "ਹੜ੍ਹ ਦੇ ਮੈਦਾਨਾਂ ਵਿੱਚ ਅਕਸਰ ਹੜ੍ਹ ਕਿਉਂ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਇਹ ਦਰਿਆਵਾਂ ਕੰਢੇ ਨੀਵੀਂ ਜ਼ਮੀਨ ਹੈ",
+    "ਇਹ ਉੱਚੀਆਂ ਚੋਟੀਆਂ ਉੱਤੇ ਹਨ",
+    "ਇੱਥੇ ਮੀਂਹ ਨਹੀਂ ਪੈਂਦਾ",
+    "ਇਹਨਾਂ ਦੀ ਮਿੱਟੀ ਜੰਮੀ ਰਹਿੰਦੀ ਹੈ"
+   ],
+   "explanation": "ਪਾਣੀ ਚੜ੍ਹਨ ਉੱਤੇ ਦਰਿਆ ਇਹਨਾਂ ਉੱਤੇ ਹੀ ਫੈਲਦਾ ਹੈ।"
+  },
+  "source": [
+   "They are low-lying areas beside rivers",
+   "They are high mountain ridges",
+   "They have no rivers",
+   "They are all deserts"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q014": {
+  "en": {
+   "stem": "What is a main cause of flooding in big cities?",
+   "options": [
+    "Too many parks",
+    "Blocked drains and building over lakes",
+    "Rain water harvesting",
+    "Planting of trees"
+   ],
+   "explanation": "Concrete also stops water from soaking into the ground."
+  },
+  "hi": {
+   "stem": "बड़े शहरों में बाढ़ का एक मुख्य कारण क्या है?",
+   "options": [
+    "बहुत अधिक पार्क",
+    "जाम नाले और झीलों पर निर्माण",
+    "वर्षा जल संचयन",
+    "वृक्षारोपण"
+   ],
+   "explanation": "कंक्रीट भी पानी को ज़मीन में जाने से रोकता है।"
+  },
+  "pa": {
+   "stem": "ਵੱਡੇ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਹੜ੍ਹ ਦਾ ਇੱਕ ਮੁੱਖ ਕਾਰਨ ਕੀ ਹੈ?",
+   "options": [
+    "ਬਹੁਤ ਜ਼ਿਆਦਾ ਪਾਰਕ",
+    "ਬੰਦ ਨਾਲੇ ਅਤੇ ਝੀਲਾਂ ਉੱਤੇ ਉਸਾਰੀ",
+    "ਮੀਂਹ ਦਾ ਪਾਣੀ ਸਾਂਭਣਾ",
+    "ਰੁੱਖ ਲਾਉਣਾ"
+   ],
+   "explanation": "ਕੰਕਰੀਟ ਵੀ ਪਾਣੀ ਨੂੰ ਜ਼ਮੀਨ ਵਿੱਚ ਰਿਸਣ ਤੋਂ ਰੋਕਦਾ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Both I and II are correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q015": {
+  "en": {
+   "stem": "Which statement is NOT true of drought?",
+   "options": [
+    "Wells and ponds dry up.",
+    "It builds up slowly over months.",
+    "Heavy rain on steep slopes often causes it.",
+    "Poor monsoon rain is its usual cause."
+   ],
+   "explanation": "This statement is about landslides."
+  },
+  "hi": {
+   "stem": "सूखे के बारे में कौन-सा कथन सही नहीं है?",
+   "options": [
+    "कुएँ और तालाब सूख जाते हैं।",
+    "यह महीनों में धीरे-धीरे बढ़ता है।",
+    "यह प्रायः खड़ी ढाल पर भारी वर्षा से होता है।",
+    "इसका सामान्य कारण कमज़ोर मानसून है।"
+   ],
+   "explanation": "यह कथन भूस्खलन के बारे में है।"
+  },
+  "pa": {
+   "stem": "ਸੋਕੇ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਖੂਹ ਅਤੇ ਛੱਪੜ ਸੁੱਕ ਜਾਂਦੇ ਹਨ।",
+    "ਇਸ ਦਾ ਅਸਰ ਮਹੀਨਿਆਂ ਵਿੱਚ ਹੌਲੀ-ਹੌਲੀ ਵਧਦਾ ਹੈ।",
+    "ਖੜ੍ਹੀ ਢਲਾਣ ਉੱਤੇ ਭਾਰੀ ਮੀਂਹ ਇਸ ਦਾ ਆਮ ਕਾਰਨ ਹੈ।",
+    "ਇਸ ਦਾ ਆਮ ਕਾਰਨ ਕਮਜ਼ੋਰ ਮਾਨਸੂਨ ਹੈ।"
+   ],
+   "explanation": "ਇਹ ਕਥਨ ਢਿੱਗਾਂ ਡਿੱਗਣ ਬਾਰੇ ਹੈ।"
+  },
+  "source": [
+   "Drought",
+   "Avalanche",
+   "River flood",
+   "Heat wave"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q016": {
+  "en": {
+   "stem": "A long shortage of rain compared with the normal is called what?",
+   "options": [
+    "Agricultural drought",
+    "Meteorological drought",
+    "Hydrological drought",
+    "Flash flood"
+   ],
+   "explanation": "The other types of drought usually follow it."
+  },
+  "hi": {
+   "stem": "सामान्य की तुलना में लंबे समय तक वर्षा की कमी क्या कहलाती है?",
+   "options": [
+    "कृषि सूखा",
+    "मौसम संबंधी सूखा",
+    "जल संबंधी सूखा",
+    "अचानक बाढ़"
+   ],
+   "explanation": "सूखे के अन्य प्रकार प्रायः इसके बाद आते हैं।"
+  },
+  "pa": {
+   "stem": "ਆਮ ਨਾਲੋਂ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਮੀਂਹ ਦੀ ਘਾਟ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਖੇਤੀ ਸੋਕਾ",
+    "ਮੌਸਮੀ ਸੋਕਾ",
+    "ਜਲ ਸੋਕਾ",
+    "ਅਚਾਨਕ ਹੜ੍ਹ"
+   ],
+   "explanation": "ਸੋਕੇ ਦੀਆਂ ਬਾਕੀ ਕਿਸਮਾਂ ਅਕਸਰ ਇਸ ਤੋਂ ਬਾਅਦ ਆਉਂਦੀਆਂ ਹਨ।"
+  },
+  "source": [
+   "Excessive rainfall",
+   "Prolonged significant deficiency of rainfall",
+   "Earthquake shaking",
+   "High sea waves"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q017": {
+  "en": {
+   "stem": "Which state is flooded by the Brahmaputra almost every year?",
+   "options": [
+    "Punjab",
+    "Gujarat",
+    "Assam",
+    "Kerala"
+   ],
+   "explanation": "Heavy rain and silt make the river overflow."
+  },
+  "hi": {
+   "stem": "ब्रह्मपुत्र से लगभग हर वर्ष किस राज्य में बाढ़ आती है?",
+   "options": [
+    "पंजाब",
+    "गुजरात",
+    "असम",
+    "केरल"
+   ],
+   "explanation": "भारी वर्षा और गाद से नदी उफन जाती है।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਹਮਪੁੱਤਰ ਨਾਲ ਲਗਭਗ ਹਰ ਸਾਲ ਕਿਹੜੇ ਸੂਬੇ ਵਿੱਚ ਹੜ੍ਹ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪੰਜਾਬ",
+    "ਗੁਜਰਾਤ",
+    "ਅਸਾਮ",
+    "ਕੇਰਲ"
+   ],
+   "explanation": "ਭਾਰੀ ਮੀਂਹ ਅਤੇ ਗਾਰ ਕਰਕੇ ਦਰਿਆ ਕੰਢਿਆਂ ਤੋਂ ਬਾਹਰ ਆ ਜਾਂਦਾ ਹੈ।"
+  },
+  "source": [
+   "Deep-sea shipping only",
+   "Air traffic only",
+   "Agriculture",
+   "Rail signalling only"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q018": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Drought comes suddenly, like an earthquake.\nII. Building on flood plains lowers the flood risk.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Statement I is wrong. Drought builds up slowly. Statement II is wrong. It raises the risk."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. सूखा भूकंप की तरह अचानक आता है।\nII. बाढ़ के मैदानों में निर्माण से बाढ़ का ख़तरा घटता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "कथन I ग़लत है। सूखा धीरे-धीरे बढ़ता है। कथन II ग़लत है। इससे ख़तरा बढ़ता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸੋਕਾ ਭੂਚਾਲ ਵਾਂਗ ਅਚਾਨਕ ਆਉਂਦਾ ਹੈ।\nII. ਹੜ੍ਹ ਦੇ ਮੈਦਾਨਾਂ ਵਿੱਚ ਉਸਾਰੀ ਨਾਲ ਹੜ੍ਹ ਦਾ ਖ਼ਤਰਾ ਘਟਦਾ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਸੋਕਾ ਹੌਲੀ-ਹੌਲੀ ਵਧਦਾ ਹੈ। ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਇਸ ਨਾਲ ਖ਼ਤਰਾ ਵਧਦਾ ਹੈ।"
+  },
+  "source": [
+   "Excess groundwater recharge",
+   "Continuous flooding",
+   "Permanent snow in fields",
+   "Low soil moisture"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q019": {
+  "en": {
+   "stem": "Cyclone Gaja (2018) struck the coast of which Indian state?",
+   "options": [
+    "Tamil Nadu",
+    "Maharashtra",
+    "Odisha",
+    "Andhra Pradesh"
+   ],
+   "explanation": "It destroyed many coconut farms."
+  },
+  "hi": {
+   "stem": "चक्रवात गाजा (2018) भारत के किस राज्य के तट से टकराया था?",
+   "options": [
+    "तमिलनाडु",
+    "महाराष्ट्र",
+    "ओडिशा",
+    "आंध्र प्रदेश"
+   ],
+   "explanation": "इससे नारियल के बहुत बाग़ नष्ट हुए।"
+  },
+  "pa": {
+   "stem": "ਚੱਕਰਵਾਤ ਗਾਜਾ (2018) ਭਾਰਤ ਦੇ ਕਿਹੜੇ ਸੂਬੇ ਦੇ ਤੱਟ ਨਾਲ ਟਕਰਾਇਆ ਸੀ?",
+   "options": [
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਓਡੀਸ਼ਾ",
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਨਾਰੀਅਲ ਦੇ ਬਹੁਤ ਬਾਗ਼ ਤਬਾਹ ਹੋਏ।"
+  },
+  "source": [
+   "Both I and II are correct",
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q020": {
+  "en": {
+   "stem": "Cyclone and the state it struck — which of the following pairs is correctly matched?",
+   "options": [
+    "Montha (2025) — Maharashtra",
+    "Gaja (2018) — Tamil Nadu",
+    "Aila (2009) — Andhra Pradesh",
+    "Dana (2024) — West Bengal"
+   ],
+   "explanation": "The correct pairs are: Gaja (2018) — Tamil Nadu; Montha (2025) — Andhra Pradesh; Aila (2009) — West Bengal; Dana (2024) — Odisha."
+  },
+  "hi": {
+   "stem": "चक्रवात और वह राज्य जिससे वह टकराया — निम्नलिखित में से कौन-सा युग्म सही सुमेलित है?",
+   "options": [
+    "मोंथा (2025) — महाराष्ट्र",
+    "गाजा (2018) — तमिलनाडु",
+    "आइला (2009) — आंध्र प्रदेश",
+    "दाना (2024) — पश्चिम बंगाल"
+   ],
+   "explanation": "सही युग्म: गाजा (2018) — तमिलनाडु; मोंथा (2025) — आंध्र प्रदेश; आइला (2009) — पश्चिम बंगाल; दाना (2024) — ओडिशा।"
+  },
+  "pa": {
+   "stem": "ਚੱਕਰਵਾਤ ਅਤੇ ਉਹ ਸੂਬਾ ਜਿਸ ਨਾਲ ਉਹ ਟਕਰਾਇਆ — ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਮੋਂਥਾ (2025) — ਮਹਾਰਾਸ਼ਟਰ",
+    "ਗਾਜਾ (2018) — ਤਾਮਿਲਨਾਡੂ",
+    "ਆਇਲਾ (2009) — ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਦਾਨਾ (2024) — ਪੱਛਮੀ ਬੰਗਾਲ"
+   ],
+   "explanation": "ਸਹੀ ਜੋੜੇ: ਗਾਜਾ (2018) — ਤਾਮਿਲਨਾਡੂ; ਮੋਂਥਾ (2025) — ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼; ਆਇਲਾ (2009) — ਪੱਛਮੀ ਬੰਗਾਲ; ਦਾਨਾ (2024) — ਓਡੀਸ਼ਾ।"
+  },
+  "source": [
+   "Storm surge",
+   "Drought",
+   "Tsunami",
+   "Avalanche"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q021": {
+  "en": {
+   "stem": "Cyclone Phyan (2009) struck the coast of which Indian state?",
+   "options": [
+    "Maharashtra",
+    "Tamil Nadu",
+    "Odisha",
+    "Andhra Pradesh"
+   ],
+   "explanation": "It formed in the Arabian Sea."
+  },
+  "hi": {
+   "stem": "चक्रवात फयान (2009) भारत के किस राज्य के तट से टकराया था?",
+   "options": [
+    "महाराष्ट्र",
+    "तमिलनाडु",
+    "ओडिशा",
+    "आंध्र प्रदेश"
+   ],
+   "explanation": "यह अरब सागर में बना था।"
+  },
+  "pa": {
+   "stem": "ਚੱਕਰਵਾਤ ਫਯਾਨ (2009) ਭਾਰਤ ਦੇ ਕਿਹੜੇ ਸੂਬੇ ਦੇ ਤੱਟ ਨਾਲ ਟਕਰਾਇਆ ਸੀ?",
+   "options": [
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਓਡੀਸ਼ਾ",
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਅਰਬ ਸਾਗਰ ਵਿੱਚ ਬਣਿਆ ਸੀ।"
+  },
+  "source": [
+   "Early warning and evacuation",
+   "Ignoring warnings",
+   "Building only on exposed beaches",
+   "Removing shelters"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q022": {
+  "en": {
+   "stem": "When crops fail because the soil has too little moisture, what is it called?",
+   "options": [
+    "Hydrological drought",
+    "Agricultural drought",
+    "Waterlogging",
+    "Soil erosion"
+   ],
+   "explanation": "In a hydrological drought, rivers and ground water run low."
+  },
+  "hi": {
+   "stem": "मिट्टी में नमी की कमी से फ़सल सूख जाए, तो उसे क्या कहते हैं?",
+   "options": [
+    "जल संबंधी सूखा",
+    "कृषि सूखा",
+    "जलभराव",
+    "मृदा अपरदन"
+   ],
+   "explanation": "जल संबंधी सूखे में नदियाँ और भूजल घट जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਮਿੱਟੀ ਵਿੱਚ ਨਮੀ ਦੀ ਘਾਟ ਨਾਲ ਫ਼ਸਲ ਸੁੱਕ ਜਾਵੇ, ਤਾਂ ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਜਲ ਸੋਕਾ",
+    "ਖੇਤੀ ਸੋਕਾ",
+    "ਸੇਮ",
+    "ਭੋਂ ਖੋਰ"
+   ],
+   "explanation": "ਜਲ ਸੋਕੇ ਵਿੱਚ ਦਰਿਆਵਾਂ ਅਤੇ ਜ਼ਮੀਨ ਹੇਠਲਾ ਪਾਣੀ ਘਟ ਜਾਂਦਾ ਹੈ।"
+  },
+  "source": [
+   "Blocking every drain",
+   "Keeping natural drainage and floodways clear",
+   "Building in active river channels",
+   "Removing wetlands"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q023": {
+  "en": {
+   "stem": "Consider the following statements:\nI. The Ravi, Beas and Sutlej rose in the Punjab floods of 2025.\nII. Drip irrigation saves water in dry areas.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Both statements are correct."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. 2025 की पंजाब बाढ़ में रावी, ब्यास और सतलुज उफान पर थीं।\nII. ड्रिप सिंचाई से शुष्क क्षेत्रों में पानी बचता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "दोनों कथन सही हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. 2025 ਦੇ ਪੰਜਾਬ ਹੜ੍ਹਾਂ ਵਿੱਚ ਰਾਵੀ, ਬਿਆਸ ਅਤੇ ਸਤਲੁਜ ਚੜ੍ਹੇ ਹੋਏ ਸਨ।\nII. ਤੁਪਕਾ ਸਿੰਜਾਈ ਨਾਲ ਖ਼ੁਸ਼ਕ ਇਲਾਕਿਆਂ ਵਿੱਚ ਪਾਣੀ ਬਚਦਾ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ।"
+  },
+  "source": [
+   "Greater water wastage",
+   "Removal of storage",
+   "Water conservation and drought-resistant farming",
+   "Continuous groundwater over-pumping"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q024": {
+  "en": {
+   "stem": "Wells and ponds dry up. Poor monsoon rain is its usual cause. Which hazard is this?",
+   "options": [
+    "Avalanche",
+    "Landslide",
+    "Lightning",
+    "Drought"
+   ],
+   "explanation": "It builds up slowly over months."
+  },
+  "hi": {
+   "stem": "कुएँ और तालाब सूख जाते हैं। इसका सामान्य कारण कमज़ोर मानसून है। यह कौन-सा संकट है?",
+   "options": [
+    "हिमस्खलन",
+    "भूस्खलन",
+    "आकाशीय बिजली",
+    "सूखा"
+   ],
+   "explanation": "यह महीनों में धीरे-धीरे बढ़ता है।"
+  },
+  "pa": {
+   "stem": "ਖੂਹ ਅਤੇ ਛੱਪੜ ਸੁੱਕ ਜਾਂਦੇ ਹਨ। ਇਸ ਦਾ ਆਮ ਕਾਰਨ ਕਮਜ਼ੋਰ ਮਾਨਸੂਨ ਹੈ। ਇਹ ਕਿਹੜਾ ਕੁਦਰਤੀ ਖ਼ਤਰਾ ਹੈ?",
+   "options": [
+    "ਬਰਫ਼ ਦੇ ਤੋਦੇ ਡਿੱਗਣਾ",
+    "ਢਿੱਗਾਂ ਡਿੱਗਣਾ",
+    "ਅਸਮਾਨੀ ਬਿਜਲੀ",
+    "ਸੋਕਾ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਅਸਰ ਮਹੀਨਿਆਂ ਵਿੱਚ ਹੌਲੀ-ਹੌਲੀ ਵਧਦਾ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct",
+   "Both I and II are correct"
+  ]
+ },
+ "GEO-HAZ-001-CP002-Q025": {
+  "en": {
+   "stem": "Assertion (A): Storm surges do great damage on the Odisha and Bengal coasts.\nReason (R): Much of the land there is low and flat.\nChoose the correct option:",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "Sea water can travel far inland over such land."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): ओडिशा और बंगाल के तट पर तूफ़ानी लहरें भारी क्षति करती हैं।\nकारण (R): वहाँ की अधिकांश भूमि नीची और समतल है।\nसही विकल्प चुनिए:",
+   "options": [
+    "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+    "A सही है, पर R ग़लत है",
+    "A ग़लत है, पर R सही है"
+   ],
+   "explanation": "ऐसी भूमि पर समुद्री जल दूर तक भीतर चला जाता है।"
+  },
+  "pa": {
+   "stem": "ਕਥਨ (A): ਓਡੀਸ਼ਾ ਅਤੇ ਬੰਗਾਲ ਦੇ ਤੱਟ ਉੱਤੇ ਤੂਫ਼ਾਨੀ ਛੱਲਾਂ ਭਾਰੀ ਨੁਕਸਾਨ ਕਰਦੀਆਂ ਹਨ।\nਕਾਰਨ (R): ਉੱਥੋਂ ਦੀ ਬਹੁਤੀ ਜ਼ਮੀਨ ਨੀਵੀਂ ਅਤੇ ਪੱਧਰੀ ਹੈ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ:",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+    "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਅਜਿਹੀ ਜ਼ਮੀਨ ਉੱਤੇ ਸਮੁੰਦਰੀ ਪਾਣੀ ਦੂਰ ਤੱਕ ਅੰਦਰ ਚਲਾ ਜਾਂਦਾ ਹੈ।"
+  },
+  "source": [
+   "Cyclone and storm surge",
+   "Drought only",
+   "Earthquake focus only",
+   "Cold wave only"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q001": {
+  "en": {
+   "stem": "The Dharali flash flood (2025) took place in which state?",
+   "options": [
+    "Kerala",
+    "Maharashtra",
+    "Sikkim",
+    "Uttarakhand"
+   ],
+   "explanation": "Dharali is in the Uttarkashi district."
+  },
+  "hi": {
+   "stem": "धराली की अचानक बाढ़ (2025) किस राज्य की घटना है?",
+   "options": [
+    "केरल",
+    "महाराष्ट्र",
+    "सिक्किम",
+    "उत्तराखंड"
+   ],
+   "explanation": "धराली उत्तरकाशी ज़िले में है।"
+  },
+  "pa": {
+   "stem": "ਧਰਾਲੀ ਦਾ ਅਚਾਨਕ ਹੜ੍ਹ (2025) ਕਿਹੜੇ ਸੂਬੇ ਦੀ ਘਟਨਾ ਹੈ?",
+   "options": [
+    "ਕੇਰਲ",
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਸਿੱਕਮ",
+    "ਉੱਤਰਾਖੰਡ"
+   ],
+   "explanation": "ਧਰਾਲੀ ਉੱਤਰਕਾਸ਼ੀ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+  },
+  "source": [
+   "Sea-level rise",
+   "A drought",
+   "An air-pressure system",
+   "Downslope movement of rock, soil or debris"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q002": {
+  "en": {
+   "stem": "The Noney landslide (2022) took place in which state?",
+   "options": [
+    "Manipur",
+    "Maharashtra",
+    "Kerala",
+    "Sikkim"
+   ],
+   "explanation": "It hit a railway building camp."
+  },
+  "hi": {
+   "stem": "नोनी भूस्खलन (2022) किस राज्य की घटना है?",
+   "options": [
+    "मणिपुर",
+    "महाराष्ट्र",
+    "केरल",
+    "सिक्किम"
+   ],
+   "explanation": "यह रेल निर्माण के एक शिविर पर गिरा।"
+  },
+  "pa": {
+   "stem": "ਨੋਨੀ ਦੀਆਂ ਢਿੱਗਾਂ (2022) ਕਿਹੜੇ ਸੂਬੇ ਦੀ ਘਟਨਾ ਹੈ?",
+   "options": [
+    "ਮਨੀਪੁਰ",
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਕੇਰਲ",
+    "ਸਿੱਕਮ"
+   ],
+   "explanation": "ਇਹ ਰੇਲ ਉਸਾਰੀ ਦੇ ਇੱਕ ਕੈਂਪ ਉੱਤੇ ਡਿੱਗੀਆਂ।"
+  },
+  "source": [
+   "Intense rainfall",
+   "Stable dry bedrock only",
+   "No slope",
+   "Low gravity"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q003": {
+  "en": {
+   "stem": "Disaster and its state — which of the following pairs is correctly matched?",
+   "options": [
+    "Noney landslide (2022) — Sikkim",
+    "South Lhonak lake burst (2023) — Sikkim",
+    "Malin landslide (2014) — Uttarakhand",
+    "Dharali flash flood (2025) — Maharashtra"
+   ],
+   "explanation": "The correct pairs are: South Lhonak lake burst (2023) — Sikkim; Noney landslide (2022) — Manipur; Malin landslide (2014) — Maharashtra; Dharali flash flood (2025) — Uttarakhand."
+  },
+  "hi": {
+   "stem": "आपदा और उसका राज्य — निम्नलिखित में से कौन-सा युग्म सही सुमेलित है?",
+   "options": [
+    "नोनी भूस्खलन (2022) — सिक्किम",
+    "दक्षिण ल्होनक झील का फटना (2023) — सिक्किम",
+    "मालिण भूस्खलन (2014) — उत्तराखंड",
+    "धराली की अचानक बाढ़ (2025) — महाराष्ट्र"
+   ],
+   "explanation": "सही युग्म: दक्षिण ल्होनक झील का फटना (2023) — सिक्किम; नोनी भूस्खलन (2022) — मणिपुर; मालिण भूस्खलन (2014) — महाराष्ट्र; धराली की अचानक बाढ़ (2025) — उत्तराखंड।"
+  },
+  "pa": {
+   "stem": "ਆਫ਼ਤ ਅਤੇ ਉਸ ਦਾ ਸੂਬਾ — ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਨੋਨੀ ਦੀਆਂ ਢਿੱਗਾਂ (2022) — ਸਿੱਕਮ",
+    "ਦੱਖਣੀ ਲਹੋਨਕ ਝੀਲ ਦਾ ਟੁੱਟਣਾ (2023) — ਸਿੱਕਮ",
+    "ਮਾਲਿਨ ਦੀਆਂ ਢਿੱਗਾਂ (2014) — ਉੱਤਰਾਖੰਡ",
+    "ਧਰਾਲੀ ਦਾ ਅਚਾਨਕ ਹੜ੍ਹ (2025) — ਮਹਾਰਾਸ਼ਟਰ"
+   ],
+   "explanation": "ਸਹੀ ਜੋੜੇ: ਦੱਖਣੀ ਲਹੋਨਕ ਝੀਲ ਦਾ ਟੁੱਟਣਾ (2023) — ਸਿੱਕਮ; ਨੋਨੀ ਦੀਆਂ ਢਿੱਗਾਂ (2022) — ਮਨੀਪੁਰ; ਮਾਲਿਨ ਦੀਆਂ ਢਿੱਗਾਂ (2014) — ਮਹਾਰਾਸ਼ਟਰ; ਧਰਾਲੀ ਦਾ ਅਚਾਨਕ ਹੜ੍ਹ (2025) — ਉੱਤਰਾਖੰਡ।"
+  },
+  "source": [
+   "Flat desert plains only",
+   "Himalayan mountain belt",
+   "Open ocean",
+   "Central alluvial plain everywhere equally"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q004": {
+  "en": {
+   "stem": "Which problem damaged houses in Joshimath in 2023?",
+   "options": [
+    "Forest fire",
+    "Volcanic ash",
+    "Sinking of land",
+    "Sand storm"
+   ],
+   "explanation": "The town is in the Chamoli district of Uttarakhand."
+  },
+  "hi": {
+   "stem": "2023 में जोशीमठ के घरों को किस समस्या से क्षति हुई?",
+   "options": [
+    "वनाग्नि",
+    "ज्वालामुखी की राख",
+    "भू-धँसाव",
+    "रेत की आँधी"
+   ],
+   "explanation": "यह नगर उत्तराखंड के चमोली ज़िले में है।"
+  },
+  "pa": {
+   "stem": "2023 ਵਿੱਚ ਜੋਸ਼ੀਮੱਠ ਦੇ ਘਰਾਂ ਨੂੰ ਕਿਸ ਕਾਰਨ ਨੁਕਸਾਨ ਹੋਇਆ?",
+   "options": [
+    "ਜੰਗਲ ਦੀ ਅੱਗ",
+    "ਜਵਾਲਾਮੁਖੀ ਦੀ ਸੁਆਹ",
+    "ਜ਼ਮੀਨ ਦਾ ਧਸਣਾ",
+    "ਰੇਤ ਦੀ ਹਨੇਰੀ"
+   ],
+   "explanation": "ਇਹ ਸ਼ਹਿਰ ਉੱਤਰਾਖੰਡ ਦੇ ਚਮੋਲੀ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q005": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Landslides are most common on flat plains.\nII. Heat waves are most common in January.\nIII. Avalanches are common in the Thar Desert.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Statement I is wrong. They happen on steep slopes. Statement II is wrong. They come in summer. Statement III is wrong. They happen on snowy mountains."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. भूस्खलन समतल मैदानों में सबसे आम है।\nII. लू जनवरी में सबसे आम है।\nIII. थार मरुस्थल में हिमस्खलन आम हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कथन I ग़लत है। यह खड़ी ढालों पर होता है। कथन II ग़लत है। यह गर्मियों में चलती है। कथन III ग़लत है। ये हिम से ढके पहाड़ों पर होते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਢਿੱਗਾਂ ਪੱਧਰੇ ਮੈਦਾਨਾਂ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਡਿੱਗਦੀਆਂ ਹਨ।\nII. ਲੂ ਜਨਵਰੀ ਵਿੱਚ ਸਭ ਤੋਂ ਆਮ ਹੈ।\nIII. ਥਾਰ ਮਾਰੂਥਲ ਵਿੱਚ ਬਰਫ਼ ਦੇ ਤੋਦੇ ਅਕਸਰ ਡਿੱਗਦੇ ਹਨ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਇਹ ਖੜ੍ਹੀਆਂ ਢਲਾਣਾਂ ਉੱਤੇ ਡਿੱਗਦੀਆਂ ਹਨ। ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਇਹ ਗਰਮੀਆਂ ਵਿੱਚ ਚੱਲਦੀ ਹੈ। ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਇਹ ਬਰਫ਼ੀਲੇ ਪਹਾੜਾਂ ਉੱਤੇ ਡਿੱਗਦੇ ਹਨ।"
+  },
+  "source": [
+   "Drought",
+   "Storm surge",
+   "Tsunami",
+   "Landslide"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q006": {
+  "en": {
+   "stem": "What damages potato fields in Punjab on very cold, clear nights?",
+   "options": [
+    "Dew",
+    "Loo",
+    "Frost",
+    "Dust"
+   ],
+   "explanation": "Farmers give light irrigation to protect the crop."
+  },
+  "hi": {
+   "stem": "पंजाब में बहुत ठंडी, साफ़ रातों में आलू की फ़सल को किससे क्षति होती है?",
+   "options": [
+    "ओस",
+    "लू",
+    "पाला",
+    "धूल"
+   ],
+   "explanation": "किसान फ़सल बचाने के लिए हल्की सिंचाई करते हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਬਹੁਤ ਠੰਢੀਆਂ, ਸਾਫ਼ ਰਾਤਾਂ ਵਿੱਚ ਆਲੂਆਂ ਦੀ ਫ਼ਸਲ ਨੂੰ ਕਿਸ ਨਾਲ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਤ੍ਰੇਲ",
+    "ਲੂ",
+    "ਕੋਰਾ",
+    "ਧੂੜ"
+   ],
+   "explanation": "ਕਿਸਾਨ ਫ਼ਸਲ ਬਚਾਉਣ ਲਈ ਹਲਕਾ ਪਾਣੀ ਲਾਉਂਦੇ ਹਨ।"
+  },
+  "source": [
+   "River flooding",
+   "Sea wave",
+   "Rapid downslope movement of snow and ice",
+   "Heat wave"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q007": {
+  "en": {
+   "stem": "Which part of India faces the most avalanches?",
+   "options": [
+    "Eastern Ghats",
+    "Vindhya Range",
+    "Aravalli Range",
+    "High Himalayas"
+   ],
+   "explanation": "Heavy snow collects there on steep slopes."
+  },
+  "hi": {
+   "stem": "भारत के किस भाग में सबसे अधिक हिमस्खलन होते हैं?",
+   "options": [
+    "पूर्वी घाट",
+    "विंध्य श्रेणी",
+    "अरावली श्रेणी",
+    "ऊँचा हिमालय"
+   ],
+   "explanation": "वहाँ खड़ी ढालों पर भारी हिम जमता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਵਿੱਚ ਬਰਫ਼ ਦੇ ਤੋਦੇ ਸਭ ਤੋਂ ਵੱਧ ਡਿੱਗਦੇ ਹਨ?",
+   "options": [
+    "ਪੂਰਬੀ ਘਾਟ",
+    "ਵਿੰਧਿਆ ਪਰਬਤ",
+    "ਅਰਾਵਲੀ ਪਰਬਤ",
+    "ਉੱਚਾ ਹਿਮਾਲਿਆ"
+   ],
+   "explanation": "ਉੱਥੇ ਖੜ੍ਹੀਆਂ ਢਲਾਣਾਂ ਉੱਤੇ ਭਾਰੀ ਬਰਫ਼ ਜੰਮਦੀ ਹੈ।"
+  },
+  "source": [
+   "Coastal delta",
+   "Thar Desert",
+   "Ganga plain",
+   "High Himalaya"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q008": {
+  "en": {
+   "stem": "A flash is seen before the thunder is heard. It is an electric discharge from a cloud. Which hazard is this?",
+   "options": [
+    "Lightning",
+    "Landslide",
+    "Heat wave",
+    "Avalanche"
+   ],
+   "explanation": "People should not stand under tall trees during it."
+  },
+  "hi": {
+   "stem": "गरज सुनने से पहले चमक दिखती है। यह बादल से होने वाला विद्युत विसर्जन है। यह कौन-सा संकट है?",
+   "options": [
+    "आकाशीय बिजली",
+    "भूस्खलन",
+    "लू",
+    "हिमस्खलन"
+   ],
+   "explanation": "इस समय ऊँचे पेड़ के नीचे खड़ा नहीं होना चाहिए।"
+  },
+  "pa": {
+   "stem": "ਗਰਜ ਸੁਣਨ ਤੋਂ ਪਹਿਲਾਂ ਚਮਕ ਦਿਸਦੀ ਹੈ। ਇਹ ਬੱਦਲ ਵਿੱਚੋਂ ਨਿਕਲਣ ਵਾਲਾ ਬਿਜਲੀ ਦਾ ਝਟਕਾ ਹੈ। ਇਹ ਕਿਹੜਾ ਕੁਦਰਤੀ ਖ਼ਤਰਾ ਹੈ?",
+   "options": [
+    "ਅਸਮਾਨੀ ਬਿਜਲੀ",
+    "ਢਿੱਗਾਂ ਡਿੱਗਣਾ",
+    "ਲੂ",
+    "ਬਰਫ਼ ਦੇ ਤੋਦੇ ਡਿੱਗਣਾ"
+   ],
+   "explanation": "ਇਸ ਵੇਲੇ ਉੱਚੇ ਰੁੱਖ ਹੇਠਾਂ ਨਹੀਂ ਖੜ੍ਹਨਾ ਚਾਹੀਦਾ।"
+  },
+  "source": [
+   "Heavy fresh snowfall on steep slopes",
+   "Absence of snow",
+   "Flat terrain",
+   "Warm sea water"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q009": {
+  "en": {
+   "stem": "Which step helps to prevent landslides on hill slopes?",
+   "options": [
+    "Cutting the foot of the slope",
+    "Planting trees and building retaining walls",
+    "Blocking drains",
+    "Clearing forests"
+   ],
+   "explanation": "Roots hold the soil and walls support the slope."
+  },
+  "hi": {
+   "stem": "पहाड़ी ढालों पर भूस्खलन रोकने में कौन-सा उपाय सहायक है?",
+   "options": [
+    "ढाल का निचला भाग काटना",
+    "पेड़ लगाना और रोक-दीवार बनाना",
+    "नालियाँ बंद करना",
+    "वन काटना"
+   ],
+   "explanation": "जड़ें मिट्टी को बाँधती हैं और दीवार ढाल को सहारा देती है।"
+  },
+  "pa": {
+   "stem": "ਪਹਾੜੀ ਢਲਾਣਾਂ ਉੱਤੇ ਢਿੱਗਾਂ ਡਿੱਗਣ ਤੋਂ ਰੋਕਣ ਲਈ ਕਿਹੜਾ ਕਦਮ ਸਹਾਈ ਹੈ?",
+   "options": [
+    "ਢਲਾਣ ਦਾ ਹੇਠਲਾ ਹਿੱਸਾ ਕੱਟਣਾ",
+    "ਰੁੱਖ ਲਾਉਣਾ ਅਤੇ ਰੋਕ-ਕੰਧ ਬਣਾਉਣਾ",
+    "ਨਾਲੀਆਂ ਬੰਦ ਕਰਨਾ",
+    "ਜੰਗਲ ਕੱਟਣਾ"
+   ],
+   "explanation": "ਜੜ੍ਹਾਂ ਮਿੱਟੀ ਨੂੰ ਬੰਨ੍ਹਦੀਆਂ ਹਨ ਅਤੇ ਕੰਧ ਢਲਾਣ ਨੂੰ ਸਹਾਰਾ ਦਿੰਦੀ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Both I and II are correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q010": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Lightning can strike people working in open fields.\nII. Old people and children suffer more in a heat wave.\nIII. Dense fog often stops flights in Punjab in winter.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "All three statements are correct."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. खुले खेतों में काम करने वालों पर बिजली गिर सकती है।\nII. लू में बुज़ुर्ग और बच्चे अधिक प्रभावित होते हैं।\nIII. सर्दियों में घने कोहरे से पंजाब में प्रायः उड़ानें रुकती हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "तीनों कथन सही हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਖੁੱਲ੍ਹੇ ਖੇਤਾਂ ਵਿੱਚ ਕੰਮ ਕਰਨ ਵਾਲਿਆਂ ਉੱਤੇ ਅਸਮਾਨੀ ਬਿਜਲੀ ਡਿੱਗ ਸਕਦੀ ਹੈ।\nII. ਲੂ ਵਿੱਚ ਬਜ਼ੁਰਗਾਂ ਅਤੇ ਬੱਚਿਆਂ ਉੱਤੇ ਵੱਧ ਅਸਰ ਹੁੰਦਾ ਹੈ।\nIII. ਸਰਦੀਆਂ ਵਿੱਚ ਸੰਘਣੀ ਧੁੰਦ ਕਰਕੇ ਪੰਜਾਬ ਵਿੱਚ ਅਕਸਰ ਉਡਾਣਾਂ ਰੁਕਦੀਆਂ ਹਨ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਤਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ।"
+  },
+  "source": [
+   "Cyclone",
+   "Drought",
+   "Avalanche",
+   "Tsunami"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q011": {
+  "en": {
+   "stem": "The South Lhonak lake burst (2023) took place in which state?",
+   "options": [
+    "Maharashtra",
+    "Uttarakhand",
+    "Kerala",
+    "Sikkim"
+   ],
+   "explanation": "It caused a sudden flood in the Teesta."
+  },
+  "hi": {
+   "stem": "दक्षिण ल्होनक झील का फटना (2023) किस राज्य की घटना है?",
+   "options": [
+    "महाराष्ट्र",
+    "उत्तराखंड",
+    "केरल",
+    "सिक्किम"
+   ],
+   "explanation": "इससे तीस्ता में अचानक बाढ़ आई।"
+  },
+  "pa": {
+   "stem": "ਦੱਖਣੀ ਲਹੋਨਕ ਝੀਲ ਦਾ ਟੁੱਟਣਾ (2023) ਕਿਹੜੇ ਸੂਬੇ ਦੀ ਘਟਨਾ ਹੈ?",
+   "options": [
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਉੱਤਰਾਖੰਡ",
+    "ਕੇਰਲ",
+    "ਸਿੱਕਮ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਤੀਸਤਾ ਵਿੱਚ ਅਚਾਨਕ ਹੜ੍ਹ ਆਇਆ।"
+  },
+  "source": [
+   "A river flood",
+   "A snowstorm",
+   "An earthquake",
+   "Period of unusually high temperature relative to local conditions"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q012": {
+  "en": {
+   "stem": "About what share of India's land is prone to landslides?",
+   "options": [
+    "12.6%",
+    "2.5%",
+    "33%",
+    "59%"
+   ],
+   "explanation": "The figure is from the Geological Survey of India."
+  },
+  "hi": {
+   "stem": "भारत की लगभग कितनी भूमि पर भूस्खलन का ख़तरा है?",
+   "options": [
+    "12.6%",
+    "2.5%",
+    "33%",
+    "59%"
+   ],
+   "explanation": "यह आँकड़ा भारतीय भूवैज्ञानिक सर्वेक्षण का है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੀ ਲਗਭਗ ਕਿੰਨੀ ਜ਼ਮੀਨ ਉੱਤੇ ਢਿੱਗਾਂ ਡਿੱਗਣ ਦਾ ਖ਼ਤਰਾ ਹੈ?",
+   "options": [
+    "12.6%",
+    "2.5%",
+    "33%",
+    "59%"
+   ],
+   "explanation": "ਇਹ ਅੰਕੜਾ ਭਾਰਤੀ ਭੂ-ਵਿਗਿਆਨ ਸਰਵੇਖਣ ਦਾ ਹੈ।"
+  },
+  "source": [
+   "Northern and central plains",
+   "High snowfields only",
+   "Deep ocean",
+   "Only Andaman seas"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q013": {
+  "en": {
+   "stem": "People should drink plenty of water and avoid the afternoon sun. Ahmedabad made India's first city action plan for it in 2013. Which hazard is this?",
+   "options": [
+    "Landslide",
+    "Heat wave",
+    "Avalanche",
+    "Cold wave"
+   ],
+   "explanation": "Outdoor workers suffer most from it in May."
+  },
+  "hi": {
+   "stem": "लोगों को खूब पानी पीना और दोपहर की धूप से बचना चाहिए। इसके लिए भारत की पहली नगर कार्य योजना अहमदाबाद ने 2013 में बनाई। यह कौन-सा संकट है?",
+   "options": [
+    "भूस्खलन",
+    "लू",
+    "हिमस्खलन",
+    "शीत लहर"
+   ],
+   "explanation": "मई में बाहर काम करने वाले इससे सबसे अधिक प्रभावित होते हैं।"
+  },
+  "pa": {
+   "stem": "ਲੋਕਾਂ ਨੂੰ ਬਹੁਤ ਪਾਣੀ ਪੀਣਾ ਅਤੇ ਦੁਪਹਿਰ ਦੀ ਧੁੱਪ ਤੋਂ ਬਚਣਾ ਚਾਹੀਦਾ ਹੈ। ਇਸ ਲਈ ਭਾਰਤ ਦੀ ਪਹਿਲੀ ਸ਼ਹਿਰੀ ਕਾਰਜ ਯੋਜਨਾ ਅਹਿਮਦਾਬਾਦ ਨੇ 2013 ਵਿੱਚ ਬਣਾਈ। ਇਹ ਕਿਹੜਾ ਕੁਦਰਤੀ ਖ਼ਤਰਾ ਹੈ?",
+   "options": [
+    "ਢਿੱਗਾਂ ਡਿੱਗਣਾ",
+    "ਲੂ",
+    "ਬਰਫ਼ ਦੇ ਤੋਦੇ ਡਿੱਗਣਾ",
+    "ਸੀਤ ਲਹਿਰ"
+   ],
+   "explanation": "ਮਈ ਵਿੱਚ ਬਾਹਰ ਕੰਮ ਕਰਨ ਵਾਲਿਆਂ ਉੱਤੇ ਇਸ ਦਾ ਅਸਰ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ।"
+  },
+  "source": [
+   "Only deep-sea sailors",
+   "Elderly people, outdoor workers and people without cooling",
+   "Only airline pilots",
+   "No one"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q014": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Lightning can strike people working in open fields.\nII. Terrace farming reduces the washing away of hill soil.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Both statements are correct."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. खुले खेतों में काम करने वालों पर बिजली गिर सकती है।\nII. सीढ़ीदार खेती से पहाड़ी मिट्टी का बहाव घटता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "दोनों कथन सही हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਖੁੱਲ੍ਹੇ ਖੇਤਾਂ ਵਿੱਚ ਕੰਮ ਕਰਨ ਵਾਲਿਆਂ ਉੱਤੇ ਅਸਮਾਨੀ ਬਿਜਲੀ ਡਿੱਗ ਸਕਦੀ ਹੈ।\nII. ਪੌੜੀਦਾਰ ਖੇਤੀ ਨਾਲ ਪਹਾੜੀ ਮਿੱਟੀ ਦਾ ਵਹਿਣਾ ਘਟਦਾ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q015": {
+  "en": {
+   "stem": "Assertion (A): Landslides are common along new hill roads.\nReason (R): Cutting the foot of a slope makes it weak.\nChoose the correct option:",
+   "options": [
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true",
+    "Both A and R are true, and R explains A"
+   ],
+   "explanation": "Rain then brings the loose soil and rock down."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): नई पहाड़ी सड़कों के किनारे भूस्खलन आम हैं।\nकारण (R): ढाल का निचला भाग काटने से वह कमज़ोर हो जाती है।\nसही विकल्प चुनिए:",
+   "options": [
+    "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+    "A सही है, पर R ग़लत है",
+    "A ग़लत है, पर R सही है",
+    "A और R दोनों सही हैं और R, A की व्याख्या करता है"
+   ],
+   "explanation": "फिर वर्षा से ढीली मिट्टी और चट्टान नीचे आ जाती है।"
+  },
+  "pa": {
+   "stem": "ਕਥਨ (A): ਨਵੀਆਂ ਪਹਾੜੀ ਸੜਕਾਂ ਦੇ ਕੰਢੇ ਢਿੱਗਾਂ ਡਿੱਗਣੀਆਂ ਆਮ ਗੱਲ ਹੈ।\nਕਾਰਨ (R): ਢਲਾਣ ਦਾ ਹੇਠਲਾ ਹਿੱਸਾ ਕੱਟਣ ਨਾਲ ਉਹ ਕਮਜ਼ੋਰ ਹੋ ਜਾਂਦੀ ਹੈ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ:",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+    "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ"
+   ],
+   "explanation": "ਫਿਰ ਮੀਂਹ ਨਾਲ ਢਿੱਲੀ ਮਿੱਟੀ ਅਤੇ ਚੱਟਾਨ ਹੇਠਾਂ ਆ ਜਾਂਦੀ ਹੈ।"
+  },
+  "source": [
+   "Cold wave",
+   "Avalanche",
+   "Tsunami",
+   "Heat wave"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q016": {
+  "en": {
+   "stem": "The Kedarnath flood (2013) took place in which state?",
+   "options": [
+    "Maharashtra",
+    "Kerala",
+    "Manipur",
+    "Uttarakhand"
+   ],
+   "explanation": "It came down the Mandakini valley."
+  },
+  "hi": {
+   "stem": "केदारनाथ बाढ़ (2013) किस राज्य की घटना है?",
+   "options": [
+    "महाराष्ट्र",
+    "केरल",
+    "मणिपुर",
+    "उत्तराखंड"
+   ],
+   "explanation": "यह मंदाकिनी घाटी में आई थी।"
+  },
+  "pa": {
+   "stem": "ਕੇਦਾਰਨਾਥ ਦਾ ਹੜ੍ਹ (2013) ਕਿਹੜੇ ਸੂਬੇ ਦੀ ਘਟਨਾ ਹੈ?",
+   "options": [
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਕੇਰਲ",
+    "ਮਨੀਪੁਰ",
+    "ਉੱਤਰਾਖੰਡ"
+   ],
+   "explanation": "ਇਹ ਮੰਦਾਕਿਨੀ ਘਾਟੀ ਵਿੱਚ ਆਇਆ ਸੀ।"
+  },
+  "source": [
+   "A tropical cyclone",
+   "River flooding",
+   "A heat wave",
+   "Period of unusually low temperature relative to local conditions"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q017": {
+  "en": {
+   "stem": "Apart from the Himalayas, which hills of India face many landslides?",
+   "options": [
+    "Western Ghats",
+    "Aravallis",
+    "Satpuras",
+    "Vindhyas"
+   ],
+   "explanation": "They have steep slopes and very heavy monsoon rain."
+  },
+  "hi": {
+   "stem": "हिमालय के अलावा भारत की किन पहाड़ियों में भूस्खलन अधिक होते हैं?",
+   "options": [
+    "पश्चिमी घाट",
+    "अरावली",
+    "सतपुड़ा",
+    "विंध्य"
+   ],
+   "explanation": "यहाँ खड़ी ढाल और बहुत भारी मानसूनी वर्षा है।"
+  },
+  "pa": {
+   "stem": "ਹਿਮਾਲਿਆ ਤੋਂ ਇਲਾਵਾ ਭਾਰਤ ਦੇ ਕਿਹੜੇ ਪਹਾੜਾਂ ਵਿੱਚ ਢਿੱਗਾਂ ਵੱਧ ਡਿੱਗਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਪੱਛਮੀ ਘਾਟ",
+    "ਅਰਾਵਲੀ",
+    "ਸਤਪੁੜਾ",
+    "ਵਿੰਧਿਆ"
+   ],
+   "explanation": "ਇੱਥੇ ਖੜ੍ਹੀਆਂ ਢਲਾਣਾਂ ਅਤੇ ਬਹੁਤ ਭਾਰੀ ਮਾਨਸੂਨੀ ਮੀਂਹ ਹੈ।"
+  },
+  "source": [
+   "Northern Indian plains",
+   "Equatorial ocean only",
+   "Hot desert summer only",
+   "Southern tropical seas only"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q018": {
+  "en": {
+   "stem": "The Malin landslide (2014) took place in which state?",
+   "options": [
+    "Kerala",
+    "Maharashtra",
+    "Uttarakhand",
+    "Sikkim"
+   ],
+   "explanation": "Malin is a village in the Pune district."
+  },
+  "hi": {
+   "stem": "मालिण भूस्खलन (2014) किस राज्य की घटना है?",
+   "options": [
+    "केरल",
+    "महाराष्ट्र",
+    "उत्तराखंड",
+    "सिक्किम"
+   ],
+   "explanation": "मालिण पुणे ज़िले का एक गाँव है।"
+  },
+  "pa": {
+   "stem": "ਮਾਲਿਨ ਦੀਆਂ ਢਿੱਗਾਂ (2014) ਕਿਹੜੇ ਸੂਬੇ ਦੀ ਘਟਨਾ ਹੈ?",
+   "options": [
+    "ਕੇਰਲ",
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਉੱਤਰਾਖੰਡ",
+    "ਸਿੱਕਮ"
+   ],
+   "explanation": "ਮਾਲਿਨ ਪੁਣੇ ਜ਼ਿਲ੍ਹੇ ਦਾ ਇੱਕ ਪਿੰਡ ਹੈ।"
+  },
+  "source": [
+   "Only swimmers",
+   "People without adequate shelter",
+   "Only pilots",
+   "No one"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q019": {
+  "en": {
+   "stem": "A city is often hotter than the villages around it. What is this effect called?",
+   "options": [
+    "Rain shadow",
+    "Acid rain",
+    "Urban heat island",
+    "Land breeze"
+   ],
+   "explanation": "Concrete and roads store the heat of the day."
+  },
+  "hi": {
+   "stem": "शहर प्रायः आसपास के गाँवों से अधिक गर्म होता है। इस प्रभाव को क्या कहते हैं?",
+   "options": [
+    "वृष्टि छाया",
+    "अम्ल वर्षा",
+    "नगरीय ऊष्मा द्वीप",
+    "स्थल समीर"
+   ],
+   "explanation": "कंक्रीट और सड़कें दिन की गर्मी सोख लेती हैं।"
+  },
+  "pa": {
+   "stem": "ਸ਼ਹਿਰ ਅਕਸਰ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਪਿੰਡਾਂ ਨਾਲੋਂ ਵੱਧ ਗਰਮ ਹੁੰਦਾ ਹੈ। ਇਸ ਪ੍ਰਭਾਵ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਮੀਂਹ-ਛਾਂ",
+    "ਤੇਜ਼ਾਬੀ ਮੀਂਹ",
+    "ਸ਼ਹਿਰੀ ਤਪਸ਼ ਟਾਪੂ",
+    "ਥਲ ਪੌਣ"
+   ],
+   "explanation": "ਕੰਕਰੀਟ ਅਤੇ ਸੜਕਾਂ ਦਿਨ ਦੀ ਗਰਮੀ ਸੋਖ ਲੈਂਦੀਆਂ ਹਨ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q020": {
+  "en": {
+   "stem": "Match the disaster with its state:\nA. Noney landslide (2022)\nB. Malin landslide (2014)\nC. Wayanad landslide (2024)\nD. South Lhonak lake burst (2023)\n1. Maharashtra\n2. Kerala\n3. Manipur\n4. Sikkim",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-2, B-4, C-1, D-3",
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-1, C-2, D-4"
+   ],
+   "explanation": "A. Noney landslide (2022) — Manipur; B. Malin landslide (2014) — Maharashtra; C. Wayanad landslide (2024) — Kerala; D. South Lhonak lake burst (2023) — Sikkim."
+  },
+  "hi": {
+   "stem": "आपदा का उसके राज्य से मिलान कीजिए:\nA. नोनी भूस्खलन (2022)\nB. मालिण भूस्खलन (2014)\nC. वायनाड भूस्खलन (2024)\nD. दक्षिण ल्होनक झील का फटना (2023)\n1. महाराष्ट्र\n2. केरल\n3. मणिपुर\n4. सिक्किम",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-2, B-4, C-1, D-3",
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-1, C-2, D-4"
+   ],
+   "explanation": "A. नोनी भूस्खलन (2022) — मणिपुर; B. मालिण भूस्खलन (2014) — महाराष्ट्र; C. वायनाड भूस्खलन (2024) — केरल; D. दक्षिण ल्होनक झील का फटना (2023) — सिक्किम।"
+  },
+  "pa": {
+   "stem": "ਆਫ਼ਤ ਦਾ ਉਸ ਦੇ ਸੂਬੇ ਨਾਲ ਮੇਲ ਕਰੋ:\nA. ਨੋਨੀ ਦੀਆਂ ਢਿੱਗਾਂ (2022)\nB. ਮਾਲਿਨ ਦੀਆਂ ਢਿੱਗਾਂ (2014)\nC. ਵਾਇਨਾਡ ਦੀਆਂ ਢਿੱਗਾਂ (2024)\nD. ਦੱਖਣੀ ਲਹੋਨਕ ਝੀਲ ਦਾ ਟੁੱਟਣਾ (2023)\n1. ਮਹਾਰਾਸ਼ਟਰ\n2. ਕੇਰਲ\n3. ਮਨੀਪੁਰ\n4. ਸਿੱਕਮ",
+   "options": [
+    "A-1, B-3, C-4, D-2",
+    "A-2, B-4, C-1, D-3",
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-1, C-2, D-4"
+   ],
+   "explanation": "A. ਨੋਨੀ ਦੀਆਂ ਢਿੱਗਾਂ (2022) — ਮਨੀਪੁਰ; B. ਮਾਲਿਨ ਦੀਆਂ ਢਿੱਗਾਂ (2014) — ਮਹਾਰਾਸ਼ਟਰ; C. ਵਾਇਨਾਡ ਦੀਆਂ ਢਿੱਗਾਂ (2024) — ਕੇਰਲ; D. ਦੱਖਣੀ ਲਹੋਨਕ ਝੀਲ ਦਾ ਟੁੱਟਣਾ (2023) — ਸਿੱਕਮ।"
+  },
+  "source": [
+   "Heat wave",
+   "Tsunami",
+   "Storm surge",
+   "Cold wave"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q021": {
+  "en": {
+   "stem": "Lightning is formed by the flow of what?",
+   "options": [
+    "Electric charge",
+    "Sound waves",
+    "Hot lava",
+    "Solar wind"
+   ],
+   "explanation": "The charge builds up inside thunder clouds."
+  },
+  "hi": {
+   "stem": "आकाशीय बिजली किसके प्रवाह से बनती है?",
+   "options": [
+    "विद्युत आवेश",
+    "ध्वनि तरंगें",
+    "गर्म लावा",
+    "सौर पवन"
+   ],
+   "explanation": "यह आवेश गरज वाले बादलों में जमा होता है।"
+  },
+  "pa": {
+   "stem": "ਅਸਮਾਨੀ ਬਿਜਲੀ ਕਿਸ ਦੇ ਵਹਾਅ ਨਾਲ ਬਣਦੀ ਹੈ?",
+   "options": [
+    "ਬਿਜਲਈ ਚਾਰਜ",
+    "ਆਵਾਜ਼ ਦੀਆਂ ਤਰੰਗਾਂ",
+    "ਤੱਤਾ ਲਾਵਾ",
+    "ਸੂਰਜੀ ਹਵਾ"
+   ],
+   "explanation": "ਇਹ ਚਾਰਜ ਗਰਜ ਵਾਲੇ ਬੱਦਲਾਂ ਵਿੱਚ ਇਕੱਠਾ ਹੁੰਦਾ ਹੈ।"
+  },
+  "source": [
+   "Electrical discharge within or between clouds and the ground",
+   "River overflow",
+   "Plate movement",
+   "Sea-level rise"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q022": {
+  "en": {
+   "stem": "The Wayanad landslide (2024) took place in which state?",
+   "options": [
+    "Uttarakhand",
+    "Kerala",
+    "Maharashtra",
+    "Sikkim"
+   ],
+   "explanation": "It struck villages at night after very heavy rain."
+  },
+  "hi": {
+   "stem": "वायनाड भूस्खलन (2024) किस राज्य की घटना है?",
+   "options": [
+    "उत्तराखंड",
+    "केरल",
+    "महाराष्ट्र",
+    "सिक्किम"
+   ],
+   "explanation": "यह बहुत भारी वर्षा के बाद रात में हुआ।"
+  },
+  "pa": {
+   "stem": "ਵਾਇਨਾਡ ਦੀਆਂ ਢਿੱਗਾਂ (2024) ਕਿਹੜੇ ਸੂਬੇ ਦੀ ਘਟਨਾ ਹੈ?",
+   "options": [
+    "ਉੱਤਰਾਖੰਡ",
+    "ਕੇਰਲ",
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਸਿੱਕਮ"
+   ],
+   "explanation": "ਇਹ ਬਹੁਤ ਭਾਰੀ ਮੀਂਹ ਤੋਂ ਬਾਅਦ ਰਾਤ ਨੂੰ ਵਾਪਰੀ।"
+  },
+  "source": [
+   "During clear calm weather only",
+   "During thunderstorms",
+   "During drought without clouds",
+   "During earthquakes only"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q023": {
+  "en": {
+   "stem": "Which is the safest place during lightning?",
+   "options": [
+    "Under a tall tree",
+    "In an open field",
+    "Inside a pucca building",
+    "In a pond"
+   ],
+   "explanation": "Tall trees and open fields are often struck."
+  },
+  "hi": {
+   "stem": "बिजली गिरने के समय सबसे सुरक्षित स्थान कौन-सा है?",
+   "options": [
+    "ऊँचे पेड़ के नीचे",
+    "खुले खेत में",
+    "पक्के भवन के अंदर",
+    "तालाब में"
+   ],
+   "explanation": "ऊँचे पेड़ और खुले खेत पर प्रायः बिजली गिरती है।"
+  },
+  "pa": {
+   "stem": "ਅਸਮਾਨੀ ਬਿਜਲੀ ਵੇਲੇ ਸਭ ਤੋਂ ਸੁਰੱਖਿਅਤ ਥਾਂ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਉੱਚੇ ਰੁੱਖ ਹੇਠਾਂ",
+    "ਖੁੱਲ੍ਹੇ ਖੇਤ ਵਿੱਚ",
+    "ਪੱਕੀ ਇਮਾਰਤ ਦੇ ਅੰਦਰ",
+    "ਛੱਪੜ ਵਿੱਚ"
+   ],
+   "explanation": "ਉੱਚੇ ਰੁੱਖਾਂ ਅਤੇ ਖੁੱਲ੍ਹੇ ਖੇਤਾਂ ਉੱਤੇ ਬਿਜਲੀ ਅਕਸਰ ਡਿੱਗਦੀ ਹੈ।"
+  },
+  "source": [
+   "Stand under an isolated tall tree",
+   "Remain in an open field",
+   "Move inside a substantial building",
+   "Hold a metal pole"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q024": {
+  "en": {
+   "stem": "A mass of snow rushes down a mountain. Fresh snow on steep slopes raises its risk. Which hazard is this?",
+   "options": [
+    "Drought",
+    "Lightning",
+    "Cold wave",
+    "Avalanche"
+   ],
+   "explanation": "Soldiers on the Siachen Glacier often face it."
+  },
+  "hi": {
+   "stem": "हिम का ढेर पहाड़ से तेज़ी से नीचे आता है। खड़ी ढाल पर ताज़ा हिम से इसका ख़तरा बढ़ता है। यह कौन-सा संकट है?",
+   "options": [
+    "सूखा",
+    "आकाशीय बिजली",
+    "शीत लहर",
+    "हिमस्खलन"
+   ],
+   "explanation": "सियाचिन हिमनद पर सैनिक प्रायः इसका सामना करते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਰਫ਼ ਦਾ ਢੇਰ ਪਹਾੜ ਤੋਂ ਤੇਜ਼ੀ ਨਾਲ ਹੇਠਾਂ ਆਉਂਦਾ ਹੈ। ਖੜ੍ਹੀ ਢਲਾਣ ਉੱਤੇ ਤਾਜ਼ੀ ਬਰਫ਼ ਨਾਲ ਇਸ ਦਾ ਖ਼ਤਰਾ ਵਧਦਾ ਹੈ। ਇਹ ਕਿਹੜਾ ਕੁਦਰਤੀ ਖ਼ਤਰਾ ਹੈ?",
+   "options": [
+    "ਸੋਕਾ",
+    "ਅਸਮਾਨੀ ਬਿਜਲੀ",
+    "ਸੀਤ ਲਹਿਰ",
+    "ਬਰਫ਼ ਦੇ ਤੋਦੇ ਡਿੱਗਣਾ"
+   ],
+   "explanation": "ਸਿਆਚਿਨ ਗਲੇਸ਼ੀਅਰ ਉੱਤੇ ਫ਼ੌਜੀ ਅਕਸਰ ਇਸ ਦਾ ਸਾਹਮਣਾ ਕਰਦੇ ਹਨ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct",
+   "Both I and II are correct"
+  ]
+ },
+ "GEO-HAZ-001-CP003-Q025": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Dense fog often stops flights in Punjab in winter.\nII. Cold waves are most common in Kerala.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Statement II is wrong. They are common in north India."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. सर्दियों में घने कोहरे से पंजाब में प्रायः उड़ानें रुकती हैं।\nII. शीत लहर केरल में सबसे आम है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "कथन II ग़लत है। यह उत्तर भारत में आम है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸਰਦੀਆਂ ਵਿੱਚ ਸੰਘਣੀ ਧੁੰਦ ਕਰਕੇ ਪੰਜਾਬ ਵਿੱਚ ਅਕਸਰ ਉਡਾਣਾਂ ਰੁਕਦੀਆਂ ਹਨ।\nII. ਸੀਤ ਲਹਿਰ ਕੇਰਲ ਵਿੱਚ ਸਭ ਤੋਂ ਆਮ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਇਹ ਉੱਤਰੀ ਭਾਰਤ ਵਿੱਚ ਆਮ ਹੈ।"
+  },
+  "source": [
+   "Lightning",
+   "Drought",
+   "Avalanche",
+   "Tsunami"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q001": {
+  "en": {
+   "stem": "What is the full form of NDMA?",
+   "options": [
+    "National Drought Monitoring Agency",
+    "National Dam Maintenance Authority",
+    "National Data Mapping Agency",
+    "National Disaster Management Authority"
+   ],
+   "explanation": "It makes the national policy on disasters."
+  },
+  "hi": {
+   "stem": "आपदा प्रबंधन की राष्ट्रीय संस्था 'एनडीएमए' का पूरा नाम क्या है?",
+   "options": [
+    "राष्ट्रीय सूखा निगरानी एजेंसी",
+    "राष्ट्रीय बाँध रखरखाव प्राधिकरण",
+    "राष्ट्रीय आँकड़ा मानचित्रण एजेंसी",
+    "राष्ट्रीय आपदा प्रबंधन प्राधिकरण"
+   ],
+   "explanation": "यह आपदाओं पर राष्ट्रीय नीति बनाता है।"
+  },
+  "pa": {
+   "stem": "ਆਫ਼ਤ ਪ੍ਰਬੰਧਨ ਦੀ ਕੌਮੀ ਸੰਸਥਾ ‘ਐੱਨਡੀਐੱਮਏ’ ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "ਕੌਮੀ ਸੋਕਾ ਨਿਗਰਾਨੀ ਏਜੰਸੀ",
+    "ਕੌਮੀ ਡੈਮ ਸੰਭਾਲ ਅਥਾਰਟੀ",
+    "ਕੌਮੀ ਅੰਕੜਾ ਨਕਸ਼ਾ ਏਜੰਸੀ",
+    "ਕੌਮੀ ਆਫ਼ਤ ਪ੍ਰਬੰਧਨ ਅਥਾਰਟੀ"
+   ],
+   "explanation": "ਇਹ ਆਫ਼ਤਾਂ ਬਾਰੇ ਕੌਮੀ ਨੀਤੀ ਬਣਾਉਂਦੀ ਹੈ।"
+  },
+  "source": [
+   "National Development Mapping Agency",
+   "National Drought Monitoring Authority",
+   "National Drainage Management Agency",
+   "National Disaster Management Authority"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q002": {
+  "en": {
+   "stem": "Who is the chairperson of the National Disaster Management Authority?",
+   "options": [
+    "Prime Minister",
+    "President",
+    "Home Minister",
+    "Cabinet Secretary"
+   ],
+   "explanation": "The state authority is headed by the Chief Minister."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय आपदा प्रबंधन प्राधिकरण का अध्यक्ष कौन होता है?",
+   "options": [
+    "प्रधानमंत्री",
+    "राष्ट्रपति",
+    "गृह मंत्री",
+    "मंत्रिमंडल सचिव"
+   ],
+   "explanation": "राज्य प्राधिकरण का अध्यक्ष मुख्यमंत्री होता है।"
+  },
+  "pa": {
+   "stem": "ਕੌਮੀ ਆਫ਼ਤ ਪ੍ਰਬੰਧਨ ਅਥਾਰਟੀ ਦਾ ਚੇਅਰਪਰਸਨ ਕੌਣ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+    "ਰਾਸ਼ਟਰਪਤੀ",
+    "ਗ੍ਰਹਿ ਮੰਤਰੀ",
+    "ਕੈਬਨਿਟ ਸਕੱਤਰ"
+   ],
+   "explanation": "ਸੂਬੇ ਦੀ ਅਥਾਰਟੀ ਦਾ ਮੁਖੀ ਮੁੱਖ ਮੰਤਰੀ ਹੁੰਦਾ ਹੈ।"
+  },
+  "source": [
+   "National policy and guidance for disaster management",
+   "Railway operations",
+   "Highway toll collection",
+   "Port dredging"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q003": {
+  "en": {
+   "stem": "What is the SACHET platform used for?",
+   "options": [
+    "Booking rail tickets",
+    "Sending disaster alerts",
+    "Paying road tolls",
+    "Selling farm crops"
+   ],
+   "explanation": "It is run by the National Disaster Management Authority."
+  },
+  "hi": {
+   "stem": "'सचेत' मंच किस काम आता है?",
+   "options": [
+    "रेल टिकट बुक करना",
+    "आपदा की चेतावनी भेजना",
+    "सड़क टोल चुकाना",
+    "फ़सल बेचना"
+   ],
+   "explanation": "इसे राष्ट्रीय आपदा प्रबंधन प्राधिकरण चलाता है।"
+  },
+  "pa": {
+   "stem": "‘ਸਚੇਤ’ ਮੰਚ ਕਿਸ ਕੰਮ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਰੇਲ ਟਿਕਟ ਬੁੱਕ ਕਰਨਾ",
+    "ਆਫ਼ਤ ਦੀ ਚਿਤਾਵਨੀ ਭੇਜਣਾ",
+    "ਸੜਕ ਟੋਲ ਭਰਨਾ",
+    "ਫ਼ਸਲ ਵੇਚਣਾ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਕੌਮੀ ਆਫ਼ਤ ਪ੍ਰਬੰਧਨ ਅਥਾਰਟੀ ਚਲਾਉਂਦੀ ਹੈ।"
+  },
+  "source": [
+   "NHAI FASTag",
+   "SACHET",
+   "IRCTC",
+   "DigiLocker only"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q004": {
+  "en": {
+   "stem": "In which city of Punjab is a battalion of the National Disaster Response Force based?",
+   "options": [
+    "Pathankot",
+    "Moga",
+    "Bathinda",
+    "Patiala"
+   ],
+   "explanation": "It is the 7th battalion."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय आपदा मोचन बल की एक बटालियन पंजाब के किस शहर में है?",
+   "options": [
+    "पठानकोट",
+    "मोगा",
+    "बठिंडा",
+    "पटियाला"
+   ],
+   "explanation": "यह 7वीं बटालियन है।"
+  },
+  "pa": {
+   "stem": "ਕੌਮੀ ਆਫ਼ਤ ਰਾਹਤ ਬਲ ਦੀ ਇੱਕ ਬਟਾਲੀਅਨ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਪਠਾਨਕੋਟ",
+    "ਮੋਗਾ",
+    "ਬਠਿੰਡਾ",
+    "ਪਟਿਆਲਾ"
+   ],
+   "explanation": "ਇਹ 7ਵੀਂ ਬਟਾਲੀਅਨ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q005": {
+  "en": {
+   "stem": "Assertion (A): A correct cyclone forecast may still fail to save lives.\nReason (R): The warning may not reach every village in time.\nChoose the correct option:",
+   "options": [
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true",
+    "Both A and R are true, and R explains A"
+   ],
+   "explanation": "People can move to shelters only if they are told in time."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): चक्रवात का सही पूर्वानुमान भी कभी-कभी जान नहीं बचा पाता।\nकारण (R): चेतावनी हर गाँव तक समय पर नहीं पहुँच पाती।\nसही विकल्प चुनिए:",
+   "options": [
+    "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+    "A सही है, पर R ग़लत है",
+    "A ग़लत है, पर R सही है",
+    "A और R दोनों सही हैं और R, A की व्याख्या करता है"
+   ],
+   "explanation": "समय पर सूचना मिलने पर ही लोग आश्रय तक जा सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਥਨ (A): ਚੱਕਰਵਾਤ ਦੀ ਸਹੀ ਅਗਾਊਂ ਖ਼ਬਰ ਵੀ ਕਈ ਵਾਰ ਜਾਨਾਂ ਨਹੀਂ ਬਚਾ ਸਕਦੀ।\nਕਾਰਨ (R): ਚਿਤਾਵਨੀ ਹਰ ਪਿੰਡ ਤੱਕ ਸਮੇਂ ਸਿਰ ਨਹੀਂ ਪਹੁੰਚਦੀ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ:",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+    "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ"
+   ],
+   "explanation": "ਸਮੇਂ ਸਿਰ ਖ਼ਬਰ ਮਿਲਣ ਉੱਤੇ ਹੀ ਲੋਕ ਆਸਰਾ ਘਰਾਂ ਤੱਕ ਜਾ ਸਕਦੇ ਹਨ।"
+  },
+  "source": [
+   "NHAI",
+   "DFCCIL",
+   "Census of India",
+   "NDMA"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q006": {
+  "en": {
+   "stem": "In which year was the Disaster Management Act passed?",
+   "options": [
+    "1999",
+    "2005",
+    "2010",
+    "2014"
+   ],
+   "explanation": "It was amended in 2025."
+  },
+  "hi": {
+   "stem": "आपदा प्रबंधन अधिनियम किस वर्ष पारित हुआ?",
+   "options": [
+    "1999",
+    "2005",
+    "2010",
+    "2014"
+   ],
+   "explanation": "इसमें 2025 में संशोधन हुआ।"
+  },
+  "pa": {
+   "stem": "ਆਫ਼ਤ ਪ੍ਰਬੰਧਨ ਐਕਟ ਕਿਹੜੇ ਸਾਲ ਪਾਸ ਹੋਇਆ?",
+   "options": [
+    "1999",
+    "2005",
+    "2010",
+    "2014"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ 2025 ਵਿੱਚ ਸੋਧ ਹੋਈ।"
+  },
+  "source": [
+   "NHAI",
+   "India Meteorological Department",
+   "Census of India",
+   "IWAI"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q007": {
+  "en": {
+   "stem": "Which is the single emergency helpline number of India?",
+   "options": [
+    "108",
+    "139",
+    "112",
+    "1930"
+   ],
+   "explanation": "Police, fire and medical help can be had on it."
+  },
+  "hi": {
+   "stem": "भारत का एकल आपातकालीन हेल्पलाइन नंबर कौन-सा है?",
+   "options": [
+    "108",
+    "139",
+    "112",
+    "1930"
+   ],
+   "explanation": "इस पर पुलिस, अग्निशमन और चिकित्सा सहायता मिलती है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦਾ ਇੱਕੋ-ਇੱਕ ਸਾਂਝਾ ਐਮਰਜੈਂਸੀ ਹੈਲਪਲਾਈਨ ਨੰਬਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "108",
+    "139",
+    "112",
+    "1930"
+   ],
+   "explanation": "ਇਸ ਉੱਤੇ ਪੁਲਿਸ, ਅੱਗ ਬੁਝਾਊ ਅਤੇ ਡਾਕਟਰੀ ਮਦਦ ਮਿਲਦੀ ਹੈ।"
+  },
+  "source": [
+   "Earthquake plate motion only",
+   "Rail accidents only",
+   "Cyclones, heat waves and heavy rainfall",
+   "Dam construction only"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q008": {
+  "en": {
+   "stem": "Which body is responsible for tsunami warnings in India?",
+   "options": [
+    "Defence Geoinformatics Research Establishment",
+    "Geological Survey of India",
+    "Central Water Commission",
+    "INCOIS"
+   ],
+   "explanation": "It is an ocean information centre in Hyderabad."
+  },
+  "hi": {
+   "stem": "भारत में सुनामी की चेतावनी की ज़िम्मेदारी किस संस्था की है?",
+   "options": [
+    "रक्षा भू-सूचना विज्ञान अनुसंधान प्रतिष्ठान",
+    "भारतीय भूवैज्ञानिक सर्वेक्षण",
+    "केंद्रीय जल आयोग",
+    "इनकोइस"
+   ],
+   "explanation": "यह हैदराबाद का महासागर सूचना केंद्र है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਸੁਨਾਮੀ ਦੀ ਚਿਤਾਵਨੀ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕਿਹੜੀ ਸੰਸਥਾ ਦੀ ਹੈ?",
+   "options": [
+    "ਰੱਖਿਆ ਭੂ-ਸੂਚਨਾ ਖੋਜ ਸੰਸਥਾ",
+    "ਭਾਰਤੀ ਭੂ-ਵਿਗਿਆਨ ਸਰਵੇਖਣ",
+    "ਕੇਂਦਰੀ ਜਲ ਕਮਿਸ਼ਨ",
+    "ਇਨਕੋਇਸ"
+   ],
+   "explanation": "ਇਹ ਹੈਦਰਾਬਾਦ ਦਾ ਸਮੁੰਦਰੀ ਜਾਣਕਾਰੀ ਕੇਂਦਰ ਹੈ।"
+  },
+  "source": [
+   "They stop cyclones",
+   "They eliminate storm surge",
+   "They deepen ports",
+   "They guide evacuation and preparedness"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q009": {
+  "en": {
+   "stem": "The 2025 amendment to the Disaster Management Act allowed separate authorities for which areas?",
+   "options": [
+    "State capitals and big cities",
+    "Only border villages",
+    "Only islands",
+    "Only forest areas"
+   ],
+   "explanation": "States can set them up in cities with a municipal corporation."
+  },
+  "hi": {
+   "stem": "आपदा प्रबंधन अधिनियम के 2025 के संशोधन से किन क्षेत्रों के लिए अलग प्राधिकरण बन सकते हैं?",
+   "options": [
+    "राज्यों की राजधानियाँ और बड़े शहर",
+    "केवल सीमावर्ती गाँव",
+    "केवल द्वीप",
+    "केवल वन क्षेत्र"
+   ],
+   "explanation": "राज्य इन्हें नगर निगम वाले शहरों में बना सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਆਫ਼ਤ ਪ੍ਰਬੰਧਨ ਐਕਟ ਦੀ 2025 ਦੀ ਸੋਧ ਨਾਲ ਕਿਹੜੇ ਇਲਾਕਿਆਂ ਲਈ ਵੱਖਰੀਆਂ ਅਥਾਰਟੀਆਂ ਬਣ ਸਕਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਸੂਬਿਆਂ ਦੀਆਂ ਰਾਜਧਾਨੀਆਂ ਅਤੇ ਵੱਡੇ ਸ਼ਹਿਰ",
+    "ਸਿਰਫ਼ ਸਰਹੱਦੀ ਪਿੰਡ",
+    "ਸਿਰਫ਼ ਟਾਪੂ",
+    "ਸਿਰਫ਼ ਜੰਗਲੀ ਇਲਾਕੇ"
+   ],
+   "explanation": "ਸੂਬੇ ਇਹਨਾਂ ਨੂੰ ਨਗਰ ਨਿਗਮ ਵਾਲੇ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਬਣਾ ਸਕਦੇ ਹਨ।"
+  },
+  "source": [
+   "Both I and II are correct",
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q010": {
+  "en": {
+   "stem": "Consider the following statements:\nI. The Meghdoot app gives weather advice to farmers.\nII. INCOIS is in Hyderabad.\nIII. The President heads the National Disaster Management Authority.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Statement III is wrong. The Prime Minister heads it."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. 'मेघदूत' ऐप किसानों को मौसम की सलाह देता है।\nII. इनकोइस हैदराबाद में है।\nIII. राष्ट्रीय आपदा प्रबंधन प्राधिकरण का अध्यक्ष राष्ट्रपति होता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कथन III ग़लत है। इसका अध्यक्ष प्रधानमंत्री होता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ‘ਮੇਘਦੂਤ’ ਐਪ ਕਿਸਾਨਾਂ ਨੂੰ ਮੌਸਮ ਦੀ ਸਲਾਹ ਦਿੰਦੀ ਹੈ।\nII. ਇਨਕੋਇਸ ਹੈਦਰਾਬਾਦ ਵਿੱਚ ਹੈ।\nIII. ਕੌਮੀ ਆਫ਼ਤ ਪ੍ਰਬੰਧਨ ਅਥਾਰਟੀ ਦਾ ਮੁਖੀ ਰਾਸ਼ਟਰਪਤੀ ਹੁੰਦਾ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਇਸ ਦਾ ਮੁਖੀ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਹੁੰਦਾ ਹੈ।"
+  },
+  "source": [
+   "CWC only",
+   "IMD",
+   "NHAI",
+   "BRO"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q011": {
+  "en": {
+   "stem": "Which body is responsible for landslide studies in India?",
+   "options": [
+    "Geological Survey of India",
+    "India Meteorological Department",
+    "National Centre for Seismology",
+    "Defence Geoinformatics Research Establishment"
+   ],
+   "explanation": "It works under the Ministry of Mines."
+  },
+  "hi": {
+   "stem": "भारत में भूस्खलन के अध्ययन की ज़िम्मेदारी किस संस्था की है?",
+   "options": [
+    "भारतीय भूवैज्ञानिक सर्वेक्षण",
+    "भारत मौसम विज्ञान विभाग",
+    "राष्ट्रीय भूकंप विज्ञान केंद्र",
+    "रक्षा भू-सूचना विज्ञान अनुसंधान प्रतिष्ठान"
+   ],
+   "explanation": "यह खान मंत्रालय के अधीन है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਢਿੱਗਾਂ ਡਿੱਗਣ ਦੇ ਅਧਿਐਨ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕਿਹੜੀ ਸੰਸਥਾ ਦੀ ਹੈ?",
+   "options": [
+    "ਭਾਰਤੀ ਭੂ-ਵਿਗਿਆਨ ਸਰਵੇਖਣ",
+    "ਭਾਰਤੀ ਮੌਸਮ ਵਿਭਾਗ",
+    "ਕੌਮੀ ਭੂਚਾਲ ਵਿਗਿਆਨ ਕੇਂਦਰ",
+    "ਰੱਖਿਆ ਭੂ-ਸੂਚਨਾ ਖੋਜ ਸੰਸਥਾ"
+   ],
+   "explanation": "ਇਹ ਖਾਣ ਮੰਤਰਾਲੇ ਹੇਠ ਹੈ।"
+  },
+  "source": [
+   "Central Water Commission",
+   "Airports Authority of India",
+   "NHAI",
+   "ISRO only"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q012": {
+  "en": {
+   "stem": "Which body is responsible for flood forecasts in India?",
+   "options": [
+    "Defence Geoinformatics Research Establishment",
+    "Central Water Commission",
+    "India Meteorological Department",
+    "National Centre for Seismology"
+   ],
+   "explanation": "Its app is called FloodWatch India."
+  },
+  "hi": {
+   "stem": "भारत में बाढ़ के पूर्वानुमान की ज़िम्मेदारी किस संस्था की है?",
+   "options": [
+    "रक्षा भू-सूचना विज्ञान अनुसंधान प्रतिष्ठान",
+    "केंद्रीय जल आयोग",
+    "भारत मौसम विज्ञान विभाग",
+    "राष्ट्रीय भूकंप विज्ञान केंद्र"
+   ],
+   "explanation": "इसका ऐप 'फ़्लडवॉच इंडिया' है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਹੜ੍ਹ ਦੀ ਅਗਾਊਂ ਖ਼ਬਰ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕਿਹੜੀ ਸੰਸਥਾ ਦੀ ਹੈ?",
+   "options": [
+    "ਰੱਖਿਆ ਭੂ-ਸੂਚਨਾ ਖੋਜ ਸੰਸਥਾ",
+    "ਕੇਂਦਰੀ ਜਲ ਕਮਿਸ਼ਨ",
+    "ਭਾਰਤੀ ਮੌਸਮ ਵਿਭਾਗ",
+    "ਕੌਮੀ ਭੂਚਾਲ ਵਿਗਿਆਨ ਕੇਂਦਰ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਐਪ ‘ਫਲੱਡਵਾਚ ਇੰਡੀਆ’ ਹੈ।"
+  },
+  "source": [
+   "Railway fares",
+   "River level, discharge and rainfall",
+   "Airline schedules",
+   "Port customs data"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q013": {
+  "en": {
+   "stem": "What does the Damini app warn about?",
+   "options": [
+    "Earthquakes",
+    "Tsunamis",
+    "Lightning",
+    "Landslides"
+   ],
+   "explanation": "The Meghdoot app gives weather advice to farmers."
+  },
+  "hi": {
+   "stem": "'दामिनी' ऐप किसकी चेतावनी देता है?",
+   "options": [
+    "भूकंप",
+    "सुनामी",
+    "आकाशीय बिजली",
+    "भूस्खलन"
+   ],
+   "explanation": "'मेघदूत' ऐप किसानों को मौसम की सलाह देता है।"
+  },
+  "pa": {
+   "stem": "‘ਦਾਮਿਨੀ’ ਐਪ ਕਿਸ ਦੀ ਚਿਤਾਵਨੀ ਦਿੰਦੀ ਹੈ?",
+   "options": [
+    "ਭੂਚਾਲ",
+    "ਸੁਨਾਮੀ",
+    "ਅਸਮਾਨੀ ਬਿਜਲੀ",
+    "ਢਿੱਗਾਂ ਡਿੱਗਣਾ"
+   ],
+   "explanation": "‘ਮੇਘਦੂਤ’ ਐਪ ਕਿਸਾਨਾਂ ਨੂੰ ਮੌਸਮ ਦੀ ਸਲਾਹ ਦਿੰਦੀ ਹੈ।"
+  },
+  "source": [
+   "They stop rainfall",
+   "They eliminate rivers",
+   "They can provide advance information about downstream flood waves",
+   "They prevent all erosion"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q014": {
+  "en": {
+   "stem": "Which body is responsible for avalanche forecasts in India?",
+   "options": [
+    "Geological Survey of India",
+    "INCOIS",
+    "Central Water Commission",
+    "Defence Geoinformatics Research Establishment"
+   ],
+   "explanation": "It is a DRDO laboratory in Chandigarh."
+  },
+  "hi": {
+   "stem": "भारत में हिमस्खलन के पूर्वानुमान की ज़िम्मेदारी किस संस्था की है?",
+   "options": [
+    "भारतीय भूवैज्ञानिक सर्वेक्षण",
+    "इनकोइस",
+    "केंद्रीय जल आयोग",
+    "रक्षा भू-सूचना विज्ञान अनुसंधान प्रतिष्ठान"
+   ],
+   "explanation": "यह चंडीगढ़ में डीआरडीओ की प्रयोगशाला है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਬਰਫ਼ ਦੇ ਤੋਦੇ ਡਿੱਗਣ ਦੀ ਅਗਾਊਂ ਖ਼ਬਰ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕਿਹੜੀ ਸੰਸਥਾ ਦੀ ਹੈ?",
+   "options": [
+    "ਭਾਰਤੀ ਭੂ-ਵਿਗਿਆਨ ਸਰਵੇਖਣ",
+    "ਇਨਕੋਇਸ",
+    "ਕੇਂਦਰੀ ਜਲ ਕਮਿਸ਼ਨ",
+    "ਰੱਖਿਆ ਭੂ-ਸੂਚਨਾ ਖੋਜ ਸੰਸਥਾ"
+   ],
+   "explanation": "ਇਹ ਚੰਡੀਗੜ੍ਹ ਵਿੱਚ ਡੀਆਰਡੀਓ ਦੀ ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct",
+   "Both I and II are correct"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q015": {
+  "en": {
+   "stem": "Consider the following statements:\nI. The Damini app sells crop insurance.\nII. The Central Water Commission issues cyclone warnings.\nIII. Mock drills prepare people for disasters.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Statement I is wrong. It warns of lightning. Statement II is wrong. It issues flood forecasts."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. 'दामिनी' ऐप फ़सल बीमा बेचता है।\nII. केंद्रीय जल आयोग चक्रवात की चेतावनी देता है।\nIII. मॉक ड्रिल लोगों को आपदा के लिए तैयार करती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कथन I ग़लत है। यह बिजली गिरने की चेतावनी देता है। कथन II ग़लत है। यह बाढ़ के पूर्वानुमान देता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ‘ਦਾਮਿਨੀ’ ਐਪ ਫ਼ਸਲ ਬੀਮਾ ਵੇਚਦੀ ਹੈ।\nII. ਕੇਂਦਰੀ ਜਲ ਕਮਿਸ਼ਨ ਚੱਕਰਵਾਤ ਦੀ ਚਿਤਾਵਨੀ ਦਿੰਦਾ ਹੈ।\nIII. ਮੌਕ ਡਰਿੱਲ ਲੋਕਾਂ ਨੂੰ ਆਫ਼ਤ ਲਈ ਤਿਆਰ ਕਰਦੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਇਹ ਅਸਮਾਨੀ ਬਿਜਲੀ ਦੀ ਚਿਤਾਵਨੀ ਦਿੰਦੀ ਹੈ। ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਇਹ ਹੜ੍ਹ ਦੀ ਅਗਾਊਂ ਖ਼ਬਰ ਦਿੰਦਾ ਹੈ।"
+  },
+  "source": [
+   "Central Water Commission",
+   "DFCCIL",
+   "AAI",
+   "NHAI"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q016": {
+  "en": {
+   "stem": "When does a natural hazard become a disaster?",
+   "options": [
+    "When it is forecast",
+    "When it strikes an empty desert",
+    "When it is recorded by instruments",
+    "When it causes heavy loss of life or property"
+   ],
+   "explanation": "A strong earthquake in an empty area is only a hazard."
+  },
+  "hi": {
+   "stem": "प्राकृतिक संकट आपदा कब बनता है?",
+   "options": [
+    "जब उसका पूर्वानुमान हो",
+    "जब वह निर्जन मरुस्थल में आए",
+    "जब यंत्र उसे दर्ज करें",
+    "जब उससे जान-माल की भारी हानि हो"
+   ],
+   "explanation": "निर्जन क्षेत्र का तेज़ भूकंप केवल एक संकट है।"
+  },
+  "pa": {
+   "stem": "ਕੁਦਰਤੀ ਖ਼ਤਰਾ ਆਫ਼ਤ ਕਦੋਂ ਬਣਦਾ ਹੈ?",
+   "options": [
+    "ਜਦੋਂ ਉਸ ਦੀ ਅਗਾਊਂ ਖ਼ਬਰ ਹੋਵੇ",
+    "ਜਦੋਂ ਉਹ ਸੁੰਨੇ ਮਾਰੂਥਲ ਵਿੱਚ ਆਵੇ",
+    "ਜਦੋਂ ਯੰਤਰ ਉਸ ਨੂੰ ਦਰਜ ਕਰਨ",
+    "ਜਦੋਂ ਉਸ ਨਾਲ ਜਾਨ-ਮਾਲ ਦਾ ਭਾਰੀ ਨੁਕਸਾਨ ਹੋਵੇ"
+   ],
+   "explanation": "ਸੁੰਨੇ ਖੇਤਰ ਦਾ ਤੇਜ਼ ਭੂਚਾਲ ਸਿਰਫ਼ ਇੱਕ ਖ਼ਤਰਾ ਹੈ।"
+  },
+  "source": [
+   "The same thing as population density",
+   "Only a disaster after losses occur",
+   "A transport route",
+   "A potentially damaging event or process"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q017": {
+  "en": {
+   "stem": "On which date is the International Day for Disaster Risk Reduction observed?",
+   "options": [
+    "13 October",
+    "22 April",
+    "5 June",
+    "11 July"
+   ],
+   "explanation": "The United Nations observes it."
+  },
+  "hi": {
+   "stem": "अंतरराष्ट्रीय आपदा जोखिम न्यूनीकरण दिवस किस तिथि को मनाया जाता है?",
+   "options": [
+    "13 अक्टूबर",
+    "22 अप्रैल",
+    "5 जून",
+    "11 जुलाई"
+   ],
+   "explanation": "इसे संयुक्त राष्ट्र मनाता है।"
+  },
+  "pa": {
+   "stem": "ਆਫ਼ਤਾਂ ਦਾ ਖ਼ਤਰਾ ਘਟਾਉਣ ਦਾ ਕੌਮਾਂਤਰੀ ਦਿਵਸ ਕਿਹੜੀ ਤਾਰੀਖ਼ ਨੂੰ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "13 ਅਕਤੂਬਰ",
+    "22 ਅਪ੍ਰੈਲ",
+    "5 ਜੂਨ",
+    "11 ਜੁਲਾਈ"
+   ],
+   "explanation": "ਇਹ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਵੱਲੋਂ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ।"
+  },
+  "source": [
+   "People and assets located in hazard-prone areas",
+   "Only earthquake magnitude",
+   "Only rainfall amount",
+   "Only warning time"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q018": {
+  "en": {
+   "stem": "Which body is responsible for earthquake monitoring in India?",
+   "options": [
+    "Central Water Commission",
+    "National Centre for Seismology",
+    "Defence Geoinformatics Research Establishment",
+    "India Meteorological Department"
+   ],
+   "explanation": "It works under the Ministry of Earth Sciences."
+  },
+  "hi": {
+   "stem": "भारत में भूकंप की निगरानी की ज़िम्मेदारी किस संस्था की है?",
+   "options": [
+    "केंद्रीय जल आयोग",
+    "राष्ट्रीय भूकंप विज्ञान केंद्र",
+    "रक्षा भू-सूचना विज्ञान अनुसंधान प्रतिष्ठान",
+    "भारत मौसम विज्ञान विभाग"
+   ],
+   "explanation": "यह पृथ्वी विज्ञान मंत्रालय के अधीन है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਭੂਚਾਲ ਦੀ ਨਿਗਰਾਨੀ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕਿਹੜੀ ਸੰਸਥਾ ਦੀ ਹੈ?",
+   "options": [
+    "ਕੇਂਦਰੀ ਜਲ ਕਮਿਸ਼ਨ",
+    "ਕੌਮੀ ਭੂਚਾਲ ਵਿਗਿਆਨ ਕੇਂਦਰ",
+    "ਰੱਖਿਆ ਭੂ-ਸੂਚਨਾ ਖੋਜ ਸੰਸਥਾ",
+    "ਭਾਰਤੀ ਮੌਸਮ ਵਿਭਾਗ"
+   ],
+   "explanation": "ਇਹ ਧਰਤੀ ਵਿਗਿਆਨ ਮੰਤਰਾਲੇ ਹੇਠ ਹੈ।"
+  },
+  "source": [
+   "The hazard itself",
+   "Susceptibility to damage when exposed to a hazard",
+   "Only population size",
+   "Only river discharge"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q019": {
+  "en": {
+   "stem": "Where is the National Landslide Forecasting Centre located?",
+   "options": [
+    "Dehradun",
+    "Shimla",
+    "Kolkata",
+    "Kochi"
+   ],
+   "explanation": "The Geological Survey of India opened it in 2024."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय भूस्खलन पूर्वानुमान केंद्र कहाँ स्थित है?",
+   "options": [
+    "देहरादून",
+    "शिमला",
+    "कोलकाता",
+    "कोच्चि"
+   ],
+   "explanation": "भारतीय भूवैज्ञानिक सर्वेक्षण ने इसे 2024 में शुरू किया।"
+  },
+  "pa": {
+   "stem": "ਢਿੱਗਾਂ ਡਿੱਗਣ ਦੀ ਅਗਾਊਂ ਖ਼ਬਰ ਦੇਣ ਵਾਲਾ ਕੌਮੀ ਕੇਂਦਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਦੇਹਰਾਦੂਨ",
+    "ਸ਼ਿਮਲਾ",
+    "ਕੋਲਕਾਤਾ",
+    "ਕੋਚੀ"
+   ],
+   "explanation": "ਭਾਰਤੀ ਭੂ-ਵਿਗਿਆਨ ਸਰਵੇਖਣ ਨੇ ਇਸ ਨੂੰ 2024 ਵਿੱਚ ਸ਼ੁਰੂ ਕੀਤਾ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q020": {
+  "en": {
+   "stem": "Match the work with the body responsible for it:\nA. Earthquake monitoring\nB. Landslide studies\nC. Cyclone warnings\nD. Avalanche forecasts\n1. Geological Survey of India\n2. Defence Geoinformatics Research Establishment\n3. India Meteorological Department\n4. National Centre for Seismology",
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-1, B-3, C-2, D-4",
+    "A-2, B-1, C-3, D-4",
+    "A-4, B-1, C-3, D-2"
+   ],
+   "explanation": "A. Earthquake monitoring — National Centre for Seismology; B. Landslide studies — Geological Survey of India; C. Cyclone warnings — India Meteorological Department; D. Avalanche forecasts — Defence Geoinformatics Research Establishment."
+  },
+  "hi": {
+   "stem": "कार्य का उसकी ज़िम्मेदार संस्था से मिलान कीजिए:\nA. भूकंप की निगरानी\nB. भूस्खलन के अध्ययन\nC. चक्रवात की चेतावनी\nD. हिमस्खलन के पूर्वानुमान\n1. भारतीय भूवैज्ञानिक सर्वेक्षण\n2. रक्षा भू-सूचना विज्ञान अनुसंधान प्रतिष्ठान\n3. भारत मौसम विज्ञान विभाग\n4. राष्ट्रीय भूकंप विज्ञान केंद्र",
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-1, B-3, C-2, D-4",
+    "A-2, B-1, C-3, D-4",
+    "A-4, B-1, C-3, D-2"
+   ],
+   "explanation": "A. भूकंप की निगरानी — राष्ट्रीय भूकंप विज्ञान केंद्र; B. भूस्खलन के अध्ययन — भारतीय भूवैज्ञानिक सर्वेक्षण; C. चक्रवात की चेतावनी — भारत मौसम विज्ञान विभाग; D. हिमस्खलन के पूर्वानुमान — रक्षा भू-सूचना विज्ञान अनुसंधान प्रतिष्ठान।"
+  },
+  "pa": {
+   "stem": "ਕੰਮ ਦਾ ਉਸ ਦੀ ਜ਼ਿੰਮੇਵਾਰ ਸੰਸਥਾ ਨਾਲ ਮੇਲ ਕਰੋ:\nA. ਭੂਚਾਲ ਦੀ ਨਿਗਰਾਨੀ\nB. ਢਿੱਗਾਂ ਡਿੱਗਣ ਦੇ ਅਧਿਐਨ\nC. ਚੱਕਰਵਾਤ ਦੀ ਚਿਤਾਵਨੀ\nD. ਬਰਫ਼ ਦੇ ਤੋਦੇ ਡਿੱਗਣ ਦੀ ਅਗਾਊਂ ਖ਼ਬਰ\n1. ਭਾਰਤੀ ਭੂ-ਵਿਗਿਆਨ ਸਰਵੇਖਣ\n2. ਰੱਖਿਆ ਭੂ-ਸੂਚਨਾ ਖੋਜ ਸੰਸਥਾ\n3. ਭਾਰਤੀ ਮੌਸਮ ਵਿਭਾਗ\n4. ਕੌਮੀ ਭੂਚਾਲ ਵਿਗਿਆਨ ਕੇਂਦਰ",
+   "options": [
+    "A-2, B-4, C-1, D-3",
+    "A-1, B-3, C-2, D-4",
+    "A-2, B-1, C-3, D-4",
+    "A-4, B-1, C-3, D-2"
+   ],
+   "explanation": "A. ਭੂਚਾਲ ਦੀ ਨਿਗਰਾਨੀ — ਕੌਮੀ ਭੂਚਾਲ ਵਿਗਿਆਨ ਕੇਂਦਰ; B. ਢਿੱਗਾਂ ਡਿੱਗਣ ਦੇ ਅਧਿਐਨ — ਭਾਰਤੀ ਭੂ-ਵਿਗਿਆਨ ਸਰਵੇਖਣ; C. ਚੱਕਰਵਾਤ ਦੀ ਚਿਤਾਵਨੀ — ਭਾਰਤੀ ਮੌਸਮ ਵਿਭਾਗ; D. ਬਰਫ਼ ਦੇ ਤੋਦੇ ਡਿੱਗਣ ਦੀ ਅਗਾਊਂ ਖ਼ਬਰ — ਰੱਖਿਆ ਭੂ-ਸੂਚਨਾ ਖੋਜ ਸੰਸਥਾ।"
+  },
+  "source": [
+   "Both must have identical losses",
+   "The less-prepared town",
+   "Vulnerability cannot differ",
+   "The better-prepared town"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q021": {
+  "en": {
+   "stem": "Which body is responsible for cyclone warnings in India?",
+   "options": [
+    "India Meteorological Department",
+    "Defence Geoinformatics Research Establishment",
+    "INCOIS",
+    "Central Water Commission"
+   ],
+   "explanation": "It also warns of heat waves and heavy rain."
+  },
+  "hi": {
+   "stem": "भारत में चक्रवात की चेतावनी की ज़िम्मेदारी किस संस्था की है?",
+   "options": [
+    "भारत मौसम विज्ञान विभाग",
+    "रक्षा भू-सूचना विज्ञान अनुसंधान प्रतिष्ठान",
+    "इनकोइस",
+    "केंद्रीय जल आयोग"
+   ],
+   "explanation": "यह लू और भारी वर्षा की भी चेतावनी देता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਚੱਕਰਵਾਤ ਦੀ ਚਿਤਾਵਨੀ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕਿਹੜੀ ਸੰਸਥਾ ਦੀ ਹੈ?",
+   "options": [
+    "ਭਾਰਤੀ ਮੌਸਮ ਵਿਭਾਗ",
+    "ਰੱਖਿਆ ਭੂ-ਸੂਚਨਾ ਖੋਜ ਸੰਸਥਾ",
+    "ਇਨਕੋਇਸ",
+    "ਕੇਂਦਰੀ ਜਲ ਕਮਿਸ਼ਨ"
+   ],
+   "explanation": "ਇਹ ਲੂ ਅਤੇ ਭਾਰੀ ਮੀਂਹ ਦੀ ਚਿਤਾਵਨੀ ਵੀ ਦਿੰਦਾ ਹੈ।"
+  },
+  "source": [
+   "Provide timely information so people can act before impact",
+   "Stop all hazards physically",
+   "Replace evacuation",
+   "Eliminate weather"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q022": {
+  "en": {
+   "stem": "How many battalions does the National Disaster Response Force have?",
+   "options": [
+    "8",
+    "16",
+    "12",
+    "24"
+   ],
+   "explanation": "The force works under the Ministry of Home Affairs."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय आपदा मोचन बल की कितनी बटालियन हैं?",
+   "options": [
+    "8",
+    "16",
+    "12",
+    "24"
+   ],
+   "explanation": "यह बल गृह मंत्रालय के अधीन काम करता है।"
+  },
+  "pa": {
+   "stem": "ਕੌਮੀ ਆਫ਼ਤ ਰਾਹਤ ਬਲ ਦੀਆਂ ਕਿੰਨੀਆਂ ਬਟਾਲੀਅਨਾਂ ਹਨ?",
+   "options": [
+    "8",
+    "16",
+    "12",
+    "24"
+   ],
+   "explanation": "ਇਹ ਬਲ ਗ੍ਰਹਿ ਮੰਤਰਾਲੇ ਹੇਠ ਕੰਮ ਕਰਦਾ ਹੈ।"
+  },
+  "source": [
+   "Warning stays only at national headquarters",
+   "Warning reaches the people actually at risk",
+   "Only scientists receive it",
+   "No local communication occurs"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q023": {
+  "en": {
+   "stem": "Consider the following statements:\nI. The Meghdoot app gives weather advice to farmers.\nII. The National Disaster Response Force works under the Home Ministry.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Both statements are correct."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. 'मेघदूत' ऐप किसानों को मौसम की सलाह देता है।\nII. राष्ट्रीय आपदा मोचन बल गृह मंत्रालय के अधीन है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "दोनों कथन सही हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ‘ਮੇਘਦੂਤ’ ਐਪ ਕਿਸਾਨਾਂ ਨੂੰ ਮੌਸਮ ਦੀ ਸਲਾਹ ਦਿੰਦੀ ਹੈ।\nII. ਕੌਮੀ ਆਫ਼ਤ ਰਾਹਤ ਬਲ ਗ੍ਰਹਿ ਮੰਤਰਾਲੇ ਹੇਠ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ।"
+  },
+  "source": [
+   "Forecasting with no communication",
+   "Alerts with no response plan",
+   "Monitoring, forecasting, communication and response capacity",
+   "No monitoring"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q024": {
+  "en": {
+   "stem": "Which period does the Sendai Framework for disaster risk reduction cover?",
+   "options": [
+    "2005–2015",
+    "2000–2015",
+    "2020–2040",
+    "2015–2030"
+   ],
+   "explanation": "It followed the Hyogo Framework of 2005–2015."
+  },
+  "hi": {
+   "stem": "आपदा जोखिम घटाने का सेंडाई फ़्रेमवर्क किस अवधि के लिए है?",
+   "options": [
+    "2005–2015",
+    "2000–2015",
+    "2020–2040",
+    "2015–2030"
+   ],
+   "explanation": "यह 2005–2015 के ह्योगो फ़्रेमवर्क के बाद आया।"
+  },
+  "pa": {
+   "stem": "ਆਫ਼ਤਾਂ ਦਾ ਖ਼ਤਰਾ ਘਟਾਉਣ ਵਾਲਾ ਸੇਂਡਾਈ ਫਰੇਮਵਰਕ ਕਿਹੜੇ ਸਮੇਂ ਲਈ ਹੈ?",
+   "options": [
+    "2005–2015",
+    "2000–2015",
+    "2020–2040",
+    "2015–2030"
+   ],
+   "explanation": "ਇਹ 2005–2015 ਦੇ ਹਯੋਗੋ ਫਰੇਮਵਰਕ ਤੋਂ ਬਾਅਦ ਆਇਆ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct",
+   "Both I and II are correct"
+  ]
+ },
+ "GEO-HAZ-001-CP004-Q025": {
+  "en": {
+   "stem": "Work and the body responsible for it — which of the following pairs is correctly matched?",
+   "options": [
+    "Tsunami warnings — INCOIS",
+    "Avalanche forecasts — Geological Survey of India",
+    "Flood forecasts — Geological Survey of India",
+    "Earthquake monitoring — Central Water Commission"
+   ],
+   "explanation": "The correct pairs are: tsunami warnings — INCOIS; avalanche forecasts — Defence Geoinformatics Research Establishment; flood forecasts — Central Water Commission; earthquake monitoring — National Centre for Seismology."
+  },
+  "hi": {
+   "stem": "कार्य और उसकी ज़िम्मेदार संस्था — निम्नलिखित में से कौन-सा युग्म सही सुमेलित है?",
+   "options": [
+    "सुनामी की चेतावनी — इनकोइस",
+    "हिमस्खलन के पूर्वानुमान — भारतीय भूवैज्ञानिक सर्वेक्षण",
+    "बाढ़ के पूर्वानुमान — भारतीय भूवैज्ञानिक सर्वेक्षण",
+    "भूकंप की निगरानी — केंद्रीय जल आयोग"
+   ],
+   "explanation": "सही युग्म: सुनामी की चेतावनी — इनकोइस; हिमस्खलन के पूर्वानुमान — रक्षा भू-सूचना विज्ञान अनुसंधान प्रतिष्ठान; बाढ़ के पूर्वानुमान — केंद्रीय जल आयोग; भूकंप की निगरानी — राष्ट्रीय भूकंप विज्ञान केंद्र।"
+  },
+  "pa": {
+   "stem": "ਕੰਮ ਅਤੇ ਉਸ ਦੀ ਜ਼ਿੰਮੇਵਾਰ ਸੰਸਥਾ — ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਸੁਨਾਮੀ ਦੀ ਚਿਤਾਵਨੀ — ਇਨਕੋਇਸ",
+    "ਬਰਫ਼ ਦੇ ਤੋਦੇ ਡਿੱਗਣ ਦੀ ਅਗਾਊਂ ਖ਼ਬਰ — ਭਾਰਤੀ ਭੂ-ਵਿਗਿਆਨ ਸਰਵੇਖਣ",
+    "ਹੜ੍ਹ ਦੀ ਅਗਾਊਂ ਖ਼ਬਰ — ਭਾਰਤੀ ਭੂ-ਵਿਗਿਆਨ ਸਰਵੇਖਣ",
+    "ਭੂਚਾਲ ਦੀ ਨਿਗਰਾਨੀ — ਕੇਂਦਰੀ ਜਲ ਕਮਿਸ਼ਨ"
+   ],
+   "explanation": "ਸਹੀ ਜੋੜੇ: ਸੁਨਾਮੀ ਦੀ ਚਿਤਾਵਨੀ — ਇਨਕੋਇਸ; ਬਰਫ਼ ਦੇ ਤੋਦੇ ਡਿੱਗਣ ਦੀ ਅਗਾਊਂ ਖ਼ਬਰ — ਰੱਖਿਆ ਭੂ-ਸੂਚਨਾ ਖੋਜ ਸੰਸਥਾ; ਹੜ੍ਹ ਦੀ ਅਗਾਊਂ ਖ਼ਬਰ — ਕੇਂਦਰੀ ਜਲ ਕਮਿਸ਼ਨ; ਭੂਚਾਲ ਦੀ ਨਿਗਰਾਨੀ — ਕੌਮੀ ਭੂਚਾਲ ਵਿਗਿਆਨ ਕੇਂਦਰ।"
+  },
+  "source": [
+   "Last-mile communication",
+   "Cyclone formation",
+   "Ocean temperature",
+   "River discharge"
+  ]
+ },
  "GEO-IND-001-CP001-Q001": {
   "en": {
    "stem": "Under the PLI scheme, companies get money for what?",
