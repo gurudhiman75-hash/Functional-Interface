@@ -132,7 +132,8 @@ export function validateWorldGeographyCorpus(rows: readonly WorldGeographyQuesti
       if (l.options.length !== 4 || l.options.some(o => !o.trim()) || new Set(l.options.map(o => o.normalize('NFC').trim().toLowerCase())).size !== 4) throw new Error(`Invalid options: ${q.id}/${language}`);
       const text = [l.stem, ...l.options, l.explanation].join(' ');
       if (/\{\{|\}\}|\b(?:TODO|TBD|undefined)\b/.test(text)) throw new Error(`Unresolved content: ${q.id}`);
-      if (language !== 'en' && /[a-z]/i.test(text)) throw new Error(`English leakage: ${q.id}/${language}`);
+      // Statement numerals (I–III), match labels (A–D) and assertion–reason labels (A, R) are the same in every language.
+      if (language !== 'en' && /[a-z]/i.test(text.replace(/\b(?:I{1,3}|[A-DR])\b/g, ''))) throw new Error(`English leakage: ${q.id}/${language}`);
       if (Number(q.cpId.slice(-3)) >= 24 && language === 'hi' && /[\u0A00-\u0A7F]/.test(text)) throw new Error(`Punjabi-script leakage: ${q.id}/${language}`);
       if (Number(q.cpId.slice(-3)) >= 24 && language === 'pa' && /[\u0900-\u097F]/.test(text.replace(/[।॥]/g, ''))) throw new Error(`Devanagari-script leakage: ${q.id}/${language}`);
       const stemKey = `${language}:${l.stem.normalize('NFC').trim().toLowerCase()}`;

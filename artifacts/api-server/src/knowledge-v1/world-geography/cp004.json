@@ -5,39 +5,39 @@
     "objective": "layer-order",
     "difficulty": "Easy",
     "sourceIds": [
-      "NCERT-INTERIOR",
-      "NASA-EARTH"
+      "NCERT-XI-INTERIOR",
+      "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "Which sequence is correct from Earth's surface towards its centre?",
+        "stem": "Which is the correct order of the Earth's layers from the surface to the centre?",
         "options": [
           "Crust → mantle → core",
           "Mantle → crust → core",
           "Core → crust → mantle",
           "Crust → core → mantle"
         ],
-        "explanation": "The crust is the thin outer layer. The mantle lies beneath it, while the core occupies the central region."
+        "explanation": "The crust is the thinnest layer. The core is at the centre."
       },
       "hi": {
-        "stem": "पृथ्वी की सतह से केंद्र की ओर सही क्रम कौन-सा है?",
+        "stem": "सतह से केंद्र की ओर पृथ्वी की परतों का सही क्रम कौन-सा है?",
         "options": [
           "भूपर्पटी → मैंटल → क्रोड",
           "मैंटल → भूपर्पटी → क्रोड",
           "क्रोड → भूपर्पटी → मैंटल",
           "भूपर्पटी → क्रोड → मैंटल"
         ],
-        "explanation": "भूपर्पटी पतली बाहरी परत है। इसके नीचे मैंटल और मध्य में क्रोड है।"
+        "explanation": "भूपर्पटी सबसे पतली परत है। क्रोड केंद्र में है।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦੀ ਸਤਹ ਤੋਂ ਕੇਂਦਰ ਵੱਲ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਸਤਹ ਤੋਂ ਕੇਂਦਰ ਵੱਲ ਧਰਤੀ ਦੀਆਂ ਪਰਤਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਭੂ-ਪੇਪੜੀ → ਮੈਂਟਲ → ਕੇਂਦਰੀ ਭਾਗ",
-          "ਮੈਂਟਲ → ਭੂ-ਪੇਪੜੀ → ਕੇਂਦਰੀ ਭਾਗ",
-          "ਕੇਂਦਰੀ ਭਾਗ → ਭੂ-ਪੇਪੜੀ → ਮੈਂਟਲ",
-          "ਭੂ-ਪੇਪੜੀ → ਕੇਂਦਰੀ ਭਾਗ → ਮੈਂਟਲ"
+          "ਭੂ-ਪੇਪੜੀ → ਮੈਂਟਲ → ਕੋਰ",
+          "ਮੈਂਟਲ → ਭੂ-ਪੇਪੜੀ → ਕੋਰ",
+          "ਕੋਰ → ਭੂ-ਪੇਪੜੀ → ਮੈਂਟਲ",
+          "ਭੂ-ਪੇਪੜੀ → ਕੋਰ → ਮੈਂਟਲ"
         ],
-        "explanation": "ਭੂ-ਪੇਪੜੀ ਪਤਲੀ ਬਾਹਰੀ ਪਰਤ ਹੈ। ਇਸ ਦੇ ਹੇਠਾਂ ਮੈਂਟਲ ਅਤੇ ਵਿਚਕਾਰ ਕੇਂਦਰੀ ਭਾਗ ਹੈ।"
+        "explanation": "ਭੂ-ਪੇਪੜੀ ਸਭ ਤੋਂ ਪਤਲੀ ਪਰਤ ਹੈ। ਕੋਰ ਕੇਂਦਰ ਵਿੱਚ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -48,39 +48,39 @@
     "objective": "crust-thickness",
     "difficulty": "Medium",
     "sourceIds": [
-      "NCERT-INTERIOR",
-      "NASA-EARTH"
+      "NCERT-XI-INTERIOR",
+      "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "How does continental crust generally compare with oceanic crust?",
+        "stem": "Compared with the oceanic crust, the continental crust is:",
         "options": [
           "Thicker and less dense",
           "Thinner and denser",
           "Thinner and less dense",
           "Thicker and denser"
         ],
-        "explanation": "Continental crust is generally thicker and more buoyant. Oceanic crust is generally thinner and basaltic in composition."
+        "explanation": "The continental crust is about 30 km thick on average. The oceanic crust is about 5 km thick."
       },
       "hi": {
-        "stem": "महासागरीय भूपर्पटी की तुलना में महाद्वीपीय भूपर्पटी सामान्यतः कैसी होती है?",
+        "stem": "महासागरीय भूपर्पटी की तुलना में महाद्वीपीय भूपर्पटी कैसी होती है?",
         "options": [
           "अधिक मोटी और कम घनी",
-          "कम मोटी और अधिक घनी",
-          "कम मोटी और कम घनी",
+          "पतली और अधिक घनी",
+          "पतली और कम घनी",
           "अधिक मोटी और अधिक घनी"
         ],
-        "explanation": "महाद्वीपीय भूपर्पटी सामान्यतः मोटी और कम घनी होती है। महासागरीय भूपर्पटी पतली और मुख्यतः बेसाल्टिक संरचना वाली है।"
+        "explanation": "महाद्वीपीय भूपर्पटी की औसत मोटाई लगभग 30 किमी और महासागरीय की लगभग 5 किमी है।"
       },
       "pa": {
-        "stem": "ਸਮੁੰਦਰੀ ਭੂ-ਪੇਪੜੀ ਦੇ ਮੁਕਾਬਲੇ ਮਹਾਂਦੀਪੀ ਭੂ-ਪੇਪੜੀ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੋ ਜਿਹੀ ਹੁੰਦੀ ਹੈ?",
+        "stem": "ਮਹਾਂਸਾਗਰੀ ਭੂ-ਪੇਪੜੀ ਦੇ ਮੁਕਾਬਲੇ ਮਹਾਂਦੀਪੀ ਭੂ-ਪੇਪੜੀ ਕਿਹੋ ਜਿਹੀ ਹੁੰਦੀ ਹੈ?",
         "options": [
           "ਵੱਧ ਮੋਟੀ ਅਤੇ ਘੱਟ ਸੰਘਣੀ",
-          "ਘੱਟ ਮੋਟੀ ਅਤੇ ਵੱਧ ਸੰਘਣੀ",
-          "ਘੱਟ ਮੋਟੀ ਅਤੇ ਘੱਟ ਸੰਘਣੀ",
+          "ਪਤਲੀ ਅਤੇ ਵੱਧ ਸੰਘਣੀ",
+          "ਪਤਲੀ ਅਤੇ ਘੱਟ ਸੰਘਣੀ",
           "ਵੱਧ ਮੋਟੀ ਅਤੇ ਵੱਧ ਸੰਘਣੀ"
         ],
-        "explanation": "ਮਹਾਂਦੀਪੀ ਭੂ-ਪੇਪੜੀ ਆਮ ਤੌਰ ਉੱਤੇ ਮੋਟੀ ਅਤੇ ਘੱਟ ਸੰਘਣੀ ਹੁੰਦੀ ਹੈ। ਮਹਾਂਸਾਗਰੀ ਭੂ-ਪੇਪੜੀ ਪਤਲੀ ਅਤੇ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਬਸਾਲਟੀ ਬਣਤਰ ਵਾਲੀ ਹੈ।"
+        "explanation": "ਮਹਾਂਦੀਪੀ ਭੂ-ਪੇਪੜੀ ਦੀ ਔਸਤ ਮੋਟਾਈ ਲਗਭਗ 30 ਕਿਲੋਮੀਟਰ ਅਤੇ ਮਹਾਂਸਾਗਰੀ ਦੀ ਲਗਭਗ 5 ਕਿਲੋਮੀਟਰ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -91,39 +91,39 @@
     "objective": "lithosphere",
     "difficulty": "Easy",
     "sourceIds": [
-      "NCERT-INTERIOR",
-      "NASA-EARTH"
+      "NCERT-XI-INTERIOR",
+      "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "Besides the crust, which layer forms part of the lithosphere?",
+        "stem": "The lithosphere consists of the crust and which other part?",
         "options": [
-          "Rigid uppermost mantle",
-          "Entire liquid outer core",
-          "Entire mantle",
+          "Uppermost part of the mantle",
+          "Outer core",
+          "Lower mantle",
           "Inner core"
         ],
-        "explanation": "Lithospheric plates include both crust and rigid upper mantle. They are not made of crust alone."
+        "explanation": "Its thickness varies from about 10 to 200 km."
       },
       "hi": {
-        "stem": "भूपर्पटी के अलावा कौन-सी परत स्थलमंडल का भाग है?",
+        "stem": "स्थलमंडल में भूपर्पटी के साथ और कौन-सा भाग शामिल है?",
         "options": [
-          "मैंटल का कठोर ऊपरी भाग",
-          "पूरा तरल बाहरी क्रोड",
-          "पूरा मैंटल",
+          "मैंटल का सबसे ऊपरी भाग",
+          "बाहरी क्रोड",
+          "निचला मैंटल",
           "आंतरिक क्रोड"
         ],
-        "explanation": "स्थलमंडलीय प्लेटों में भूपर्पटी और ऊपरी कठोर मैंटल दोनों हैं। वे केवल भूपर्पटी से नहीं बनीं।"
+        "explanation": "इसकी मोटाई लगभग 10 से 200 किमी तक होती है।"
       },
       "pa": {
-        "stem": "ਭੂ-ਪੇਪੜੀ ਤੋਂ ਇਲਾਵਾ ਕਿਹੜੀ ਪਰਤ ਥਲ ਮੰਡਲ ਦਾ ਹਿੱਸਾ ਹੈ?",
+        "stem": "ਥਲ-ਮੰਡਲ ਵਿੱਚ ਭੂ-ਪੇਪੜੀ ਦੇ ਨਾਲ ਹੋਰ ਕਿਹੜਾ ਹਿੱਸਾ ਸ਼ਾਮਲ ਹੈ?",
         "options": [
-          "ਮੈਂਟਲ ਦਾ ਸਖ਼ਤ ਸਭ ਤੋਂ ਉੱਪਰਲਾ ਹਿੱਸਾ",
-          "ਪੂਰਾ ਤਰਲ ਬਾਹਰੀ ਕੇਂਦਰੀ ਭਾਗ",
-          "ਪੂਰਾ ਮੈਂਟਲ",
-          "ਅੰਦਰਲਾ ਕੇਂਦਰੀ ਭਾਗ"
+          "ਮੈਂਟਲ ਦਾ ਸਭ ਤੋਂ ਉੱਪਰਲਾ ਹਿੱਸਾ",
+          "ਬਾਹਰੀ ਕੋਰ",
+          "ਹੇਠਲਾ ਮੈਂਟਲ",
+          "ਅੰਦਰੂਨੀ ਕੋਰ"
         ],
-        "explanation": "ਥਲ-ਮੰਡਲੀ ਪਲੇਟਾਂ ਵਿੱਚ ਭੂ-ਪੇਪੜੀ ਅਤੇ ਉੱਪਰਲਾ ਸਖ਼ਤ ਮੈਂਟਲ ਦੋਵੇਂ ਹਨ। ਉਹ ਸਿਰਫ਼ ਭੂ-ਪੇਪੜੀ ਤੋਂ ਨਹੀਂ ਬਣੀਆਂ।"
+        "explanation": "ਇਸ ਦੀ ਮੋਟਾਈ ਲਗਭਗ 10 ਤੋਂ 200 ਕਿਲੋਮੀਟਰ ਤੱਕ ਹੁੰਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -134,39 +134,39 @@
     "objective": "asthenosphere",
     "difficulty": "Medium",
     "sourceIds": [
-      "NCERT-INTERIOR",
-      "NASA-EARTH"
+      "NCERT-XI-INTERIOR",
+      "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "Which statement about the asthenosphere is correct?",
+        "stem": "The weak layer of the upper mantle on which the lithospheric plates move is called:",
         "options": [
-          "A weak upper-mantle zone that deforms slowly",
-          "The rigid crust and uppermost mantle together",
-          "A liquid layer between the mantle and inner core",
-          "The lower part of the continental crust"
+          "Asthenosphere",
+          "Troposphere",
+          "Outer core",
+          "Hydrosphere"
         ],
-        "explanation": "The asthenosphere is mostly solid rock that flows slowly over geological time. It is not a continuous sea of liquid magma."
+        "explanation": "It extends to about 400 km and is the main source of the magma that comes out in volcanic eruptions."
       },
       "hi": {
-        "stem": "दुर्बलतामंडल के बारे में कौन-सा कथन सही है?",
+        "stem": "ऊपरी मैंटल की वह दुर्बल परत, जिस पर स्थलमंडलीय प्लेटें खिसकती हैं, क्या कहलाती है?",
         "options": [
-          "ऊपरी मैंटल का दुर्बल भाग, जो धीरे-धीरे विकृत हो सकता है",
-          "भूपर्पटी और कठोर ऊपरी मैंटल का संयुक्त भाग",
-          "मैंटल और आंतरिक क्रोड के बीच की द्रव परत",
-          "महाद्वीपीय भूपर्पटी का निचला भाग"
+          "दुर्बलतामंडल",
+          "क्षोभमंडल",
+          "बाहरी क्रोड",
+          "जलमंडल"
         ],
-        "explanation": "दुर्बलतामंडल मुख्यतः ठोस चट्टान है जो भूवैज्ञानिक समय में धीरे बह सकती है। यह तरल मैग्मा का निरंतर समुद्र नहीं है।"
+        "explanation": "यह लगभग 400 किमी तक फैली है। ज्वालामुखी से निकलने वाले मैग्मा का यह मुख्य स्रोत है।"
       },
       "pa": {
-        "stem": "ਅਸਥੀਨੋਸਫੀਅਰ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+        "stem": "ਉੱਪਰਲੇ ਮੈਂਟਲ ਦੀ ਉਹ ਕਮਜ਼ੋਰ ਪਰਤ, ਜਿਸ ਉੱਤੇ ਥਲ-ਮੰਡਲ ਦੀਆਂ ਪਲੇਟਾਂ ਖਿਸਕਦੀਆਂ ਹਨ, ਕੀ ਅਖਵਾਉਂਦੀ ਹੈ?",
         "options": [
-          "ਉੱਪਰਲੇ ਮੈਂਟਲ ਦਾ ਕਮਜ਼ੋਰ ਭਾਗ ਜੋ ਹੌਲੀ-ਹੌਲੀ ਰੂਪ ਬਦਲ ਸਕਦਾ ਹੈ",
-          "ਭੂ-ਪੇਪੜੀ ਅਤੇ ਸਖ਼ਤ ਉੱਪਰਲੇ ਮੈਂਟਲ ਦਾ ਸਾਂਝਾ ਭਾਗ",
-          "ਮੈਂਟਲ ਅਤੇ ਅੰਦਰੂਨੀ ਕੇਂਦਰ ਵਿਚਕਾਰ ਤਰਲ ਪਰਤ",
-          "ਮਹਾਂਦੀਪੀ ਭੂ-ਪੇਪੜੀ ਦਾ ਹੇਠਲਾ ਭਾਗ"
+          "ਅਸਥੀਨੋਸਫੀਅਰ",
+          "ਟਰੋਪੋਸਫੀਅਰ",
+          "ਬਾਹਰੀ ਕੋਰ",
+          "ਜਲ-ਮੰਡਲ"
         ],
-        "explanation": "ਇਹ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਠੋਸ ਚੱਟਾਨ ਹੈ ਜੋ ਭੂਗੋਲਿਕ ਤੌਰ ਉੱਤੇ ਲੰਮੇ ਸਮੇਂ ਵਿੱਚ ਹੌਲੀ ਵਹਿ ਸਕਦੀ ਹੈ। ਇਹ ਤਰਲ ਮੈਗਮਾ ਦਾ ਲਗਾਤਾਰ ਸਮੁੰਦਰ ਨਹੀਂ ਹੈ।"
+        "explanation": "ਇਹ ਲਗਭਗ 400 ਕਿਲੋਮੀਟਰ ਤੱਕ ਫੈਲੀ ਹੈ। ਜਵਾਲਾਮੁਖੀ ਵਿੱਚੋਂ ਨਿਕਲਣ ਵਾਲੇ ਮੈਗਮਾ ਦਾ ਇਹ ਮੁੱਖ ਸੋਮਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -177,39 +177,39 @@
     "objective": "outer-core-state",
     "difficulty": "Easy",
     "sourceIds": [
-      "NCERT-INTERIOR",
-      "NASA-EARTH"
+      "NCERT-XI-INTERIOR",
+      "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "Which major internal layer of Earth is liquid?",
+        "stem": "Which layer of the Earth is in a liquid state?",
         "options": [
           "Outer core",
           "Inner core",
-          "Continental crust",
-          "Entire mantle"
+          "Crust",
+          "Lower mantle"
         ],
-        "explanation": "The outer core is liquid, whereas the inner core is solid. Seismic-wave behaviour helps establish this contrast."
+        "explanation": "The movement of liquid iron in the outer core produces the Earth's magnetic field."
       },
       "hi": {
-        "stem": "पृथ्वी की कौन-सी प्रमुख आंतरिक परत तरल है?",
+        "stem": "पृथ्वी की कौन-सी परत तरल अवस्था में है?",
         "options": [
           "बाहरी क्रोड",
           "आंतरिक क्रोड",
-          "महाद्वीपीय भूपर्पटी",
-          "पूरा मैंटल"
+          "भूपर्पटी",
+          "निचला मैंटल"
         ],
-        "explanation": "बाहरी क्रोड तरल और आंतरिक क्रोड ठोस है। भूकंपीय तरंगों का व्यवहार इस अंतर का प्रमाण देता है।"
+        "explanation": "बाहरी क्रोड में तरल लोहे की गति से पृथ्वी का चुंबकीय क्षेत्र बनता है।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦੀ ਕਿਹੜੀ ਮੁੱਖ ਅੰਦਰਲੀ ਪਰਤ ਤਰਲ ਹੈ?",
+        "stem": "ਧਰਤੀ ਦੀ ਕਿਹੜੀ ਪਰਤ ਤਰਲ ਹਾਲਤ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਬਾਹਰਲਾ ਕੇਂਦਰੀ ਭਾਗ",
-          "ਅੰਦਰਲਾ ਕੇਂਦਰੀ ਭਾਗ",
-          "ਮਹਾਂਦੀਪੀ ਭੂ-ਪੇਪੜੀ",
-          "ਪੂਰਾ ਮੈਂਟਲ"
+          "ਬਾਹਰੀ ਕੋਰ",
+          "ਅੰਦਰੂਨੀ ਕੋਰ",
+          "ਭੂ-ਪੇਪੜੀ",
+          "ਹੇਠਲਾ ਮੈਂਟਲ"
         ],
-        "explanation": "ਬਾਹਰਲਾ ਕੇਂਦਰੀ ਭਾਗ ਤਰਲ ਅਤੇ ਅੰਦਰਲਾ ਠੋਸ ਹੈ। ਭੂਚਾਲੀ ਤਰੰਗਾਂ ਦਾ ਵਰਤਾਰਾ ਇਸ ਫ਼ਰਕ ਦਾ ਸਬੂਤ ਦਿੰਦਾ ਹੈ।"
+        "explanation": "ਬਾਹਰੀ ਕੋਰ ਵਿੱਚ ਤਰਲ ਲੋਹੇ ਦੀ ਹਿਲਜੁਲ ਨਾਲ ਧਰਤੀ ਦਾ ਚੁੰਬਕੀ ਖੇਤਰ ਬਣਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -220,39 +220,39 @@
     "objective": "inner-core-pressure",
     "difficulty": "Medium",
     "sourceIds": [
-      "NCERT-INTERIOR",
-      "NASA-EARTH"
+      "NCERT-XI-INTERIOR",
+      "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "What keeps Earth's inner core solid despite its high temperature?",
+        "stem": "Why is the Earth's inner core solid in spite of its very high temperature?",
         "options": [
-          "Extremely high pressure raises the melting point",
-          "Low pressure lowers the melting point",
-          "Its temperature is lower than that of the crust",
-          "It consists mainly of minerals with no iron"
+          "Because of very high pressure",
+          "Because of low pressure",
+          "Because it contains water",
+          "Because it is cooler than the crust"
         ],
-        "explanation": "At the centre, enormous pressure favours the solid state of iron-rich material. Temperature alone does not determine physical state."
+        "explanation": "High pressure raises the melting point, so the iron and nickel there remain solid."
       },
       "hi": {
-        "stem": "अत्यधिक तापमान के बावजूद पृथ्वी का आंतरिक क्रोड ठोस क्यों रहता है?",
+        "stem": "बहुत अधिक तापमान के बावजूद पृथ्वी का आंतरिक क्रोड ठोस क्यों है?",
         "options": [
-          "अत्यधिक दाब गलनांक बढ़ा देता है",
-          "कम दाब गलनांक घटा देता है",
-          "इसका तापमान भूपर्पटी से कम है",
-          "यह मुख्यतः लौहरहित खनिजों से बना है"
+          "बहुत अधिक दाब के कारण",
+          "कम दाब के कारण",
+          "जल होने के कारण",
+          "भूपर्पटी से ठंडा होने के कारण"
         ],
-        "explanation": "केंद्र में अत्यधिक दबाव लौह-समृद्ध पदार्थ को ठोस रखने में सहायक है। पदार्थ की अवस्था केवल तापमान से तय नहीं होती।"
+        "explanation": "अधिक दाब से गलनांक बढ़ जाता है, इसलिए वहाँ लोहा और निकेल ठोस रहते हैं।"
       },
       "pa": {
-        "stem": "ਬਹੁਤ ਵੱਧ ਤਾਪਮਾਨ ਦੇ ਬਾਵਜੂਦ ਧਰਤੀ ਦਾ ਅੰਦਰੂਨੀ ਕੇਂਦਰੀ ਭਾਗ ਠੋਸ ਕਿਉਂ ਰਹਿੰਦਾ ਹੈ?",
+        "stem": "ਬਹੁਤ ਜ਼ਿਆਦਾ ਤਾਪਮਾਨ ਦੇ ਬਾਵਜੂਦ ਧਰਤੀ ਦਾ ਅੰਦਰੂਨੀ ਕੋਰ ਠੋਸ ਕਿਉਂ ਹੈ?",
         "options": [
-          "ਬਹੁਤ ਵੱਧ ਦਬਾਅ ਪਿਘਲਣ ਦਾ ਤਾਪਮਾਨ ਵਧਾ ਦਿੰਦਾ ਹੈ",
-          "ਘੱਟ ਦਬਾਅ ਪਿਘਲਣ ਦਾ ਤਾਪਮਾਨ ਘਟਾ ਦਿੰਦਾ ਹੈ",
-          "ਇਸ ਦਾ ਤਾਪਮਾਨ ਭੂ-ਪੇਪੜੀ ਨਾਲੋਂ ਘੱਟ ਹੈ",
-          "ਇਹ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਲੋਹੇ ਤੋਂ ਬਿਨਾਂ ਖਣਿਜਾਂ ਦਾ ਬਣਿਆ ਹੈ"
+          "ਬਹੁਤ ਜ਼ਿਆਦਾ ਦਬਾਅ ਕਾਰਨ",
+          "ਘੱਟ ਦਬਾਅ ਕਾਰਨ",
+          "ਪਾਣੀ ਹੋਣ ਕਾਰਨ",
+          "ਭੂ-ਪੇਪੜੀ ਤੋਂ ਠੰਢਾ ਹੋਣ ਕਾਰਨ"
         ],
-        "explanation": "ਕੇਂਦਰ ਵਿੱਚ ਬਹੁਤ ਵੱਧ ਦਬਾਅ ਲੋਹੇ ਵਾਲੇ ਪਦਾਰਥ ਨੂੰ ਠੋਸ ਰੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ। ਪਦਾਰਥ ਦੀ ਹਾਲਤ ਸਿਰਫ਼ ਤਾਪਮਾਨ ਨਾਲ ਤੈਅ ਨਹੀਂ ਹੁੰਦੀ।"
+        "explanation": "ਵੱਧ ਦਬਾਅ ਨਾਲ ਪਿਘਲਣ ਦਾ ਤਾਪਮਾਨ ਵਧ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ ਉੱਥੇ ਲੋਹਾ ਅਤੇ ਨਿੱਕਲ ਠੋਸ ਰਹਿੰਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -263,39 +263,39 @@
     "objective": "core-composition",
     "difficulty": "Easy",
     "sourceIds": [
-      "NCERT-INTERIOR",
-      "NASA-EARTH"
+      "NCERT-XI-INTERIOR",
+      "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "Earth's core is composed mainly of which metals?",
+        "stem": "The Earth's core is made up mainly of which two metals?",
         "options": [
           "Iron and nickel",
           "Aluminium and copper",
           "Gold and silver",
           "Calcium and sodium"
         ],
-        "explanation": "Iron dominates the core, with nickel and smaller amounts of other elements. This differs from the silicate-rich mantle."
+        "explanation": "The core is also called 'Nife', from nickel (Ni) and iron (Fe)."
       },
       "hi": {
-        "stem": "पृथ्वी का क्रोड मुख्यतः किन धातुओं से बना है?",
+        "stem": "पृथ्वी का क्रोड मुख्यतः किन दो धातुओं से बना है?",
         "options": [
           "लोहा और निकेल",
           "ऐलुमिनियम और ताँबा",
           "सोना और चाँदी",
-          "कैल्सियम और सोडियम"
+          "कैल्शियम और सोडियम"
         ],
-        "explanation": "क्रोड में लोहा प्रमुख है, साथ में निकेल और अन्य तत्व कम मात्रा में हैं। मैंटल इसके विपरीत सिलिकेट-समृद्ध है।"
+        "explanation": "निकेल और लोहे (फेरम) के नाम पर क्रोड को ‘निफे’ भी कहते हैं।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦਾ ਕੇਂਦਰੀ ਭਾਗ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀਆਂ ਧਾਤਾਂ ਦਾ ਬਣਿਆ ਹੈ?",
+        "stem": "ਧਰਤੀ ਦਾ ਕੋਰ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਹੜੀਆਂ ਦੋ ਧਾਤਾਂ ਦਾ ਬਣਿਆ ਹੈ?",
         "options": [
-          "ਲੋਹਾ ਅਤੇ ਨਿਕਲ",
+          "ਲੋਹਾ ਅਤੇ ਨਿੱਕਲ",
           "ਐਲੂਮੀਨੀਅਮ ਅਤੇ ਤਾਂਬਾ",
           "ਸੋਨਾ ਅਤੇ ਚਾਂਦੀ",
           "ਕੈਲਸ਼ੀਅਮ ਅਤੇ ਸੋਡੀਅਮ"
         ],
-        "explanation": "ਕੇਂਦਰੀ ਭਾਗ ਵਿੱਚ ਲੋਹਾ ਮੁੱਖ ਹੈ, ਨਾਲ ਨਿਕਲ ਅਤੇ ਥੋੜ੍ਹੇ ਹੋਰ ਤੱਤ ਹਨ। ਇਸ ਦੇ ਉਲਟ ਮੈਂਟਲ ਸਿਲੀਕੇਟਾਂ ਨਾਲ ਭਰਪੂਰ ਹੈ।"
+        "explanation": "ਨਿੱਕਲ ਅਤੇ ਲੋਹੇ (ਫੈਰਮ) ਦੇ ਨਾਂ ਉੱਤੇ ਕੋਰ ਨੂੰ ‘ਨਾਈਫ਼’ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -306,39 +306,39 @@
     "objective": "moho",
     "difficulty": "Medium",
     "sourceIds": [
-      "NCERT-INTERIOR",
-      "NASA-EARTH"
+      "NCERT-XI-INTERIOR",
+      "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "The Mohorovičić discontinuity marks the boundary between which layers?",
+        "stem": "The Mohorovicic (Moho) discontinuity lies between which two layers?",
         "options": [
           "Crust and mantle",
           "Mantle and outer core",
-          "Outer and inner core",
-          "Atmosphere and crust"
+          "Outer core and inner core",
+          "Upper crust and lower crust"
         ],
-        "explanation": "The Moho separates crust from mantle. A change in seismic-wave speed helps identify this boundary."
+        "explanation": "The speed of earthquake waves increases suddenly at this boundary."
       },
       "hi": {
-        "stem": "मोहो असांतत्य किन परतों की सीमा है?",
+        "stem": "मोहोरोविचिक (मोहो) असांतत्य किन दो परतों के बीच है?",
         "options": [
           "भूपर्पटी और मैंटल",
           "मैंटल और बाहरी क्रोड",
-          "बाहरी और आंतरिक क्रोड",
-          "वायुमंडल और भूपर्पटी"
+          "बाहरी क्रोड और आंतरिक क्रोड",
+          "ऊपरी और निचली भूपर्पटी"
         ],
-        "explanation": "मोहो भूपर्पटी और मैंटल को अलग करता है। भूकंपीय तरंगों की गति में बदलाव से इसकी पहचान होती है।"
+        "explanation": "इस सीमा पर भूकंपीय तरंगों की गति अचानक बढ़ जाती है।"
       },
       "pa": {
-        "stem": "ਮੋਹੋ ਅਸੰਤਤਤਾ ਕਿਹੜੀਆਂ ਪਰਤਾਂ ਦੀ ਹੱਦ ਹੈ?",
+        "stem": "ਮੋਹੋਰੋਵਿਚਿਕ (ਮੋਹੋ) ਸੀਮਾ ਕਿਹੜੀਆਂ ਦੋ ਪਰਤਾਂ ਦੇ ਵਿਚਕਾਰ ਹੈ?",
         "options": [
           "ਭੂ-ਪੇਪੜੀ ਅਤੇ ਮੈਂਟਲ",
-          "ਮੈਂਟਲ ਅਤੇ ਬਾਹਰਲਾ ਕੇਂਦਰੀ ਭਾਗ",
-          "ਬਾਹਰਲਾ ਅਤੇ ਅੰਦਰਲਾ ਕੇਂਦਰੀ ਭਾਗ",
-          "ਵਾਯੂਮੰਡਲ ਅਤੇ ਭੂ-ਪੇਪੜੀ"
+          "ਮੈਂਟਲ ਅਤੇ ਬਾਹਰੀ ਕੋਰ",
+          "ਬਾਹਰੀ ਕੋਰ ਅਤੇ ਅੰਦਰੂਨੀ ਕੋਰ",
+          "ਉੱਪਰਲੀ ਅਤੇ ਹੇਠਲੀ ਭੂ-ਪੇਪੜੀ"
         ],
-        "explanation": "ਮੋਹੋ ਭੂ-ਪੇਪੜੀ ਅਤੇ ਮੈਂਟਲ ਨੂੰ ਵੱਖ ਕਰਦੀ ਹੈ। ਭੂਚਾਲੀ ਤਰੰਗਾਂ ਦੀ ਚਾਲ ਵਿੱਚ ਬਦਲਾਅ ਨਾਲ ਇਸ ਦੀ ਪਛਾਣ ਹੁੰਦੀ ਹੈ।"
+        "explanation": "ਇਸ ਹੱਦ ਉੱਤੇ ਭੂਚਾਲੀ ਤਰੰਗਾਂ ਦੀ ਗਤੀ ਅਚਾਨਕ ਵਧ ਜਾਂਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -346,42 +346,42 @@
   {
     "id": "WGE-001-CP004-Q009",
     "cpId": "WGE-001-CP004",
-    "objective": "interior-evidence",
+    "objective": "largest-layer-by-volume",
     "difficulty": "Medium",
     "sourceIds": [
-      "NCERT-INTERIOR",
-      "NASA-EARTH"
+      "NCERT-XI-INTERIOR",
+      "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "Which of the following is used to infer the structure of Earth's deep interior?",
+        "stem": "Which layer makes up the largest part of the Earth's volume?",
         "options": [
-          "Seismic wave behaviour",
-          "Annual rainfall patterns",
-          "Changes in ocean surface salinity",
-          "The distribution of surface soils"
+          "Mantle",
+          "Crust",
+          "Outer core",
+          "Inner core"
         ],
-        "explanation": "Wave speeds, refraction and shadow zones reveal internal boundaries and states. Humans have not sampled the inner core directly."
+        "explanation": "The mantle makes up about 84% of the volume, the core about 15% and the crust about 1%."
       },
       "hi": {
-        "stem": "पृथ्वी के गहरे आंतरिक भाग की संरचना का अनुमान लगाने के लिए किसका उपयोग किया जाता है?",
+        "stem": "पृथ्वी के आयतन का सबसे बड़ा भाग किस परत का है?",
         "options": [
-          "भूकंपीय तरंगों का व्यवहार",
-          "वार्षिक वर्षा का प्रतिरूप",
-          "महासागरीय सतही लवणता में परिवर्तन",
-          "सतही मिट्टियों का वितरण"
+          "मैंटल",
+          "भूपर्पटी",
+          "बाहरी क्रोड",
+          "आंतरिक क्रोड"
         ],
-        "explanation": "तरंगों की गति, अपवर्तन और छाया क्षेत्र आंतरिक सीमाएँ व अवस्थाएँ बताते हैं। मनुष्य ने आंतरिक क्रोड से सीधा नमूना नहीं लिया है।"
+        "explanation": "आयतन में मैंटल लगभग 84%, क्रोड लगभग 15% और भूपर्पटी लगभग 1% है।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦੇ ਡੂੰਘੇ ਅੰਦਰੂਨੀ ਭਾਗ ਦੀ ਬਣਤਰ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾਉਣ ਲਈ ਕਿਸ ਦੀ ਵਰਤੋਂ ਕੀਤੀ ਜਾਂਦੀ ਹੈ?",
+        "stem": "ਧਰਤੀ ਦੇ ਆਇਤਨ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਹਿੱਸਾ ਕਿਹੜੀ ਪਰਤ ਦਾ ਹੈ?",
         "options": [
-          "ਭੂਚਾਲੀ ਤਰੰਗਾਂ ਦਾ ਵਰਤਾਰਾ",
-          "ਸਾਲਾਨਾ ਮੀਂਹ ਦਾ ਰੁਝਾਨ",
-          "ਸਮੁੰਦਰ ਦੇ ਸਤਹੀ ਖਾਰਾਪਣ ਵਿੱਚ ਤਬਦੀਲੀ",
-          "ਸਤਹੀ ਮਿੱਟੀਆਂ ਦੀ ਵੰਡ"
+          "ਮੈਂਟਲ",
+          "ਭੂ-ਪੇਪੜੀ",
+          "ਬਾਹਰੀ ਕੋਰ",
+          "ਅੰਦਰੂਨੀ ਕੋਰ"
         ],
-        "explanation": "ਤਰੰਗਾਂ ਦੀ ਚਾਲ, ਅਪਵਰਤਨ ਅਤੇ ਛਾਂ ਵਾਲੇ ਖੇਤਰ ਅੰਦਰਲੀਆਂ ਹੱਦਾਂ ਤੇ ਹਾਲਤਾਂ ਦੱਸਦੇ ਹਨ। ਮਨੁੱਖ ਨੇ ਅੰਦਰਲੇ ਕੇਂਦਰੀ ਭਾਗ ਤੋਂ ਸਿੱਧਾ ਨਮੂਨਾ ਨਹੀਂ ਲਿਆ।"
+        "explanation": "ਆਇਤਨ ਵਿੱਚ ਮੈਂਟਲ ਲਗਭਗ 84%, ਕੋਰ ਲਗਭਗ 15% ਅਤੇ ਭੂ-ਪੇਪੜੀ ਲਗਭਗ 1% ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -389,42 +389,42 @@
   {
     "id": "WGE-001-CP004-Q010",
     "cpId": "WGE-001-CP004",
-    "objective": "mineral-rock",
+    "objective": "most-abundant-crust-element",
     "difficulty": "Easy",
     "sourceIds": [
-      "NCERT-ROCKS",
-      "NPS-ROCKS"
+      "NCERT-XI-INTERIOR",
+      "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "Which statement about rocks and minerals is correct?",
+        "stem": "Which is the most abundant element in the Earth's crust?",
         "options": [
-          "A rock may consist of one or more minerals",
-          "Every rock has a fixed chemical formula",
-          "A mineral is an aggregate of several rocks",
-          "A rock must contain more than one mineral"
+          "Oxygen",
+          "Silicon",
+          "Aluminium",
+          "Iron"
         ],
-        "explanation": "Minerals are natural substances with characteristic composition and structure. Rocks consist of mineral material, sometimes with non-mineral components."
+        "explanation": "Oxygen makes up about 46% of the crust by weight. Silicon is second and aluminium is third."
       },
       "hi": {
-        "stem": "चट्टानों और खनिजों के बारे में कौन-सा कथन सही है?",
+        "stem": "भूपर्पटी में सबसे अधिक मात्रा में कौन-सा तत्व पाया जाता है?",
         "options": [
-          "चट्टान एक या अधिक खनिजों से बनी हो सकती है",
-          "हर चट्टान का निश्चित रासायनिक सूत्र होता है",
-          "खनिज कई चट्टानों का समुच्चय होता है",
-          "चट्टान में एक से अधिक खनिज होना अनिवार्य है"
+          "ऑक्सीजन",
+          "सिलिकॉन",
+          "ऐलुमिनियम",
+          "लोहा"
         ],
-        "explanation": "खनिज विशिष्ट संघटन और संरचना वाले प्राकृतिक पदार्थ हैं। चट्टानों में खनिज पदार्थ और कभी-कभी गैर-खनिज घटक भी होते हैं।"
+        "explanation": "भार के अनुसार भूपर्पटी का लगभग 46% भाग ऑक्सीजन है। सिलिकॉन दूसरे और ऐलुमिनियम तीसरे स्थान पर है।"
       },
       "pa": {
-        "stem": "ਚੱਟਾਨਾਂ ਅਤੇ ਖਣਿਜਾਂ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+        "stem": "ਭੂ-ਪੇਪੜੀ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਮਾਤਰਾ ਵਿੱਚ ਕਿਹੜਾ ਤੱਤ ਮਿਲਦਾ ਹੈ?",
         "options": [
-          "ਚੱਟਾਨ ਇੱਕ ਜਾਂ ਵੱਧ ਖਣਿਜਾਂ ਦੀ ਬਣੀ ਹੋ ਸਕਦੀ ਹੈ",
-          "ਹਰ ਚੱਟਾਨ ਦਾ ਨਿਸ਼ਚਿਤ ਰਸਾਇਣਕ ਫਾਰਮੂਲਾ ਹੁੰਦਾ ਹੈ",
-          "ਖਣਿਜ ਕਈ ਚੱਟਾਨਾਂ ਦਾ ਇਕੱਠ ਹੁੰਦਾ ਹੈ",
-          "ਚੱਟਾਨ ਵਿੱਚ ਇੱਕ ਤੋਂ ਵੱਧ ਖਣਿਜ ਹੋਣੇ ਲਾਜ਼ਮੀ ਹਨ"
+          "ਆਕਸੀਜਨ",
+          "ਸਿਲੀਕਾਨ",
+          "ਐਲੂਮੀਨੀਅਮ",
+          "ਲੋਹਾ"
         ],
-        "explanation": "ਖਣਿਜ ਖ਼ਾਸ ਬਣਤਰ ਅਤੇ ਸੰਘਟਨ ਵਾਲੇ ਕੁਦਰਤੀ ਪਦਾਰਥ ਹਨ। ਚੱਟਾਨਾਂ ਵਿੱਚ ਖਣਿਜ ਪਦਾਰਥ ਅਤੇ ਕਦੇ ਹੋਰ ਗੈਰ-ਖਣਿਜ ਹਿੱਸੇ ਵੀ ਹੁੰਦੇ ਹਨ।"
+        "explanation": "ਭਾਰ ਅਨੁਸਾਰ ਭੂ-ਪੇਪੜੀ ਦਾ ਲਗਭਗ 46% ਹਿੱਸਾ ਆਕਸੀਜਨ ਹੈ। ਸਿਲੀਕਾਨ ਦੂਜੇ ਅਤੇ ਐਲੂਮੀਨੀਅਮ ਤੀਜੇ ਸਥਾਨ ਉੱਤੇ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -440,34 +440,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which process forms igneous rocks?",
+        "stem": "Which rocks are called 'primary rocks'?",
         "options": [
-          "Cooling and solidification of molten material",
-          "Compaction of sand alone",
-          "Evaporation of seawater alone",
-          "Compression of peat alone"
+          "Igneous rocks",
+          "Sedimentary rocks",
+          "Metamorphic rocks",
+          "Organic rocks"
         ],
-        "explanation": "Magma or lava cools and becomes solid rock. Cooling beneath or above the surface produces different textures."
+        "explanation": "They form directly from cooling magma or lava. The other rocks form from them."
       },
       "hi": {
-        "stem": "आग्नेय चट्टानें किस प्रक्रिया से बनती हैं?",
+        "stem": "किन चट्टानों को ‘प्राथमिक चट्टानें’ कहते हैं?",
         "options": [
-          "पिघले पदार्थ का ठंडा होकर जमना",
-          "केवल रेत का संपीडन",
-          "केवल समुद्री जल का वाष्पीकरण",
-          "केवल पीट का संपीडन"
+          "आग्नेय चट्टानें",
+          "अवसादी चट्टानें",
+          "कायांतरित चट्टानें",
+          "जैविक चट्टानें"
         ],
-        "explanation": "मैग्मा या लावा ठंडा होकर ठोस चट्टान बनता है। सतह के नीचे या ऊपर ठंडा होने से बनावट अलग होती है।"
+        "explanation": "ये मैग्मा या लावा के ठंडा होने से सीधे बनती हैं। बाकी चट्टानें इन्हीं से बनती हैं।"
       },
       "pa": {
-        "stem": "ਅਗਨੀ ਚੱਟਾਨਾਂ ਕਿਸ ਪ੍ਰਕਿਰਿਆ ਨਾਲ ਬਣਦੀਆਂ ਹਨ?",
+        "stem": "ਕਿਹੜੀਆਂ ਚੱਟਾਨਾਂ ਨੂੰ ‘ਮੁੱਢਲੀਆਂ ਚੱਟਾਨਾਂ’ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਪਿਘਲੇ ਪਦਾਰਥ ਦਾ ਠੰਢਾ ਹੋ ਕੇ ਜੰਮਣਾ",
-          "ਕੇਵਲ ਰੇਤ ਦਾ ਦਬਣਾ",
-          "ਕੇਵਲ ਸਮੁੰਦਰੀ ਪਾਣੀ ਦਾ ਵਾਸ਼ਪੀਕਰਨ",
-          "ਕੇਵਲ ਪੀਟ ਦਾ ਦਬਣਾ"
+          "ਅਗਨੀ ਚੱਟਾਨਾਂ",
+          "ਤਲਛਟੀ ਚੱਟਾਨਾਂ",
+          "ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨਾਂ",
+          "ਜੈਵਿਕ ਚੱਟਾਨਾਂ"
         ],
-        "explanation": "ਮੈਗਮਾ ਜਾਂ ਲਾਵਾ ਠੰਢਾ ਹੋ ਕੇ ਠੋਸ ਚੱਟਾਨ ਬਣਦਾ ਹੈ। ਸਤਹ ਹੇਠਾਂ ਜਾਂ ਉੱਪਰ ਠੰਢਾ ਹੋਣ ਨਾਲ ਬਣਤਰ ਵੱਖਰੀ ਹੁੰਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਮੈਗਮਾ ਜਾਂ ਲਾਵਾ ਠੰਢਾ ਹੋਣ ਨਾਲ ਸਿੱਧੀਆਂ ਬਣਦੀਆਂ ਹਨ। ਬਾਕੀ ਚੱਟਾਨਾਂ ਇਹਨਾਂ ਤੋਂ ਹੀ ਬਣਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -483,34 +483,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Granite is an example of which rock type?",
+        "stem": "Granite is an example of which type of rock?",
         "options": [
-          "Intrusive igneous",
-          "Extrusive igneous",
-          "Clastic sedimentary",
-          "Organic sedimentary"
+          "Intrusive igneous rock",
+          "Extrusive igneous rock",
+          "Sedimentary rock",
+          "Metamorphic rock"
         ],
-        "explanation": "Granite forms as magma cools slowly below the surface. Slow cooling allows relatively large crystals to grow."
+        "explanation": "It forms when magma cools slowly below the surface, so its crystals are large."
       },
       "hi": {
-        "stem": "ग्रेनाइट किस प्रकार की चट्टान है?",
+        "stem": "ग्रेनाइट किस प्रकार की चट्टान का उदाहरण है?",
         "options": [
-          "अंतर्वेधी आग्नेय",
-          "बहिर्वेधी आग्नेय",
-          "खंडज अवसादी",
-          "जैविक अवसादी"
+          "अंतर्वेधी आग्नेय चट्टान",
+          "बहिर्वेधी आग्नेय चट्टान",
+          "अवसादी चट्टान",
+          "कायांतरित चट्टान"
         ],
-        "explanation": "ग्रेनाइट सतह के नीचे मैग्मा के धीरे ठंडा होने से बनता है। धीमी शीतलन से अपेक्षाकृत बड़े क्रिस्टल बनते हैं।"
+        "explanation": "यह सतह के नीचे मैग्मा के धीरे-धीरे ठंडा होने से बनता है, इसलिए इसके क्रिस्टल बड़े होते हैं।"
       },
       "pa": {
-        "stem": "ਗ੍ਰੇਨਾਈਟ ਕਿਸ ਕਿਸਮ ਦੀ ਚੱਟਾਨ ਹੈ?",
+        "stem": "ਗ੍ਰੇਨਾਈਟ ਕਿਸ ਕਿਸਮ ਦੀ ਚੱਟਾਨ ਦੀ ਉਦਾਹਰਨ ਹੈ?",
         "options": [
-          "ਅੰਦਰ ਬਣੀ ਅਗਨੀ",
-          "ਬਾਹਰ ਬਣੀ ਅਗਨੀ",
-          "ਟੁਕੜਿਆਂ ਤੋਂ ਬਣੀ ਤਲਛਟੀ",
-          "ਜੈਵਿਕ ਤਲਛਟੀ"
+          "ਅੰਦਰੂਨੀ ਅਗਨੀ ਚੱਟਾਨ",
+          "ਬਾਹਰੀ ਅਗਨੀ ਚੱਟਾਨ",
+          "ਤਲਛਟੀ ਚੱਟਾਨ",
+          "ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨ"
         ],
-        "explanation": "ਗ੍ਰੇਨਾਈਟ ਸਤਹ ਹੇਠਾਂ ਮੈਗਮਾ ਦੇ ਹੌਲੀ ਠੰਢਾ ਹੋਣ ਨਾਲ ਬਣਦਾ ਹੈ। ਹੌਲੀ ਠੰਢਾ ਹੋਣ ਨਾਲ ਮੁਕਾਬਲਤਨ ਵੱਡੇ ਕ੍ਰਿਸਟਲ ਬਣਦੇ ਹਨ।"
+        "explanation": "ਇਹ ਸਤਹ ਹੇਠਾਂ ਮੈਗਮਾ ਦੇ ਹੌਲੀ-ਹੌਲੀ ਠੰਢਾ ਹੋਣ ਨਾਲ ਬਣਦਾ ਹੈ, ਇਸ ਲਈ ਇਸ ਦੇ ਰਵੇ ਵੱਡੇ ਹੁੰਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -526,34 +526,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Basalt forms when lava cools and solidifies:",
+        "stem": "Which of the following is an extrusive igneous rock?",
         "options": [
-          "At or near Earth’s surface",
-          "Deep within the crust as a large intrusive body",
-          "Within sedimentary layers by compaction",
-          "Under high pressure without melting"
+          "Basalt",
+          "Granite",
+          "Sandstone",
+          "Marble"
         ],
-        "explanation": "Basalt is a common extrusive igneous rock. Relatively rapid cooling usually produces fine grains."
+        "explanation": "Basalt forms when lava cools quickly on the surface, so its grains are very fine."
       },
       "hi": {
-        "stem": "बेसाल्ट का निर्माण लावा के ठंडा होकर जमने से कहाँ होता है?",
+        "stem": "निम्नलिखित में से कौन-सी बहिर्वेधी आग्नेय चट्टान है?",
         "options": [
-          "पृथ्वी की सतह पर या उसके पास",
-          "भूपर्पटी में गहराई पर एक बड़े अंतर्वेधी पिंड के रूप में",
-          "अवसादी परतों में संपीडन से",
-          "बिना पिघले उच्च दाब में"
+          "बेसाल्ट",
+          "ग्रेनाइट",
+          "बलुआ पत्थर",
+          "संगमरमर"
         ],
-        "explanation": "बेसाल्ट सामान्य बहिर्वेधी आग्नेय चट्टान है। अपेक्षाकृत तेज शीतलन से प्रायः महीन दाने बनते हैं।"
+        "explanation": "बेसाल्ट सतह पर लावा के जल्दी ठंडा होने से बनता है, इसलिए इसके कण बहुत महीन होते हैं।"
       },
       "pa": {
-        "stem": "ਲਾਵਾ ਕਿੱਥੇ ਠੰਢਾ ਹੋ ਕੇ ਜੰਮਣ ਨਾਲ ਬੇਸਾਲਟ ਬਣਦਾ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਬਾਹਰੀ ਅਗਨੀ ਚੱਟਾਨ ਹੈ?",
         "options": [
-          "ਧਰਤੀ ਦੀ ਸਤਹ ਉੱਤੇ ਜਾਂ ਇਸ ਦੇ ਨੇੜੇ",
-          "ਭੂ-ਪੇਪੜੀ ਵਿੱਚ ਡੂੰਘਾਈ ਉੱਤੇ ਇੱਕ ਵੱਡੇ ਅੰਦਰੂਨੀ ਪਿੰਡ ਵਜੋਂ",
-          "ਤਲਛਟੀ ਪਰਤਾਂ ਵਿੱਚ ਦਬਣ ਨਾਲ",
-          "ਬਿਨਾਂ ਪਿਘਲੇ ਵੱਧ ਦਬਾਅ ਹੇਠਾਂ"
+          "ਬਸਾਲਟ",
+          "ਗ੍ਰੇਨਾਈਟ",
+          "ਰੇਤਲਾ ਪੱਥਰ",
+          "ਸੰਗਮਰਮਰ"
         ],
-        "explanation": "ਬਸਾਲਟ ਬਾਹਰ ਬਣਨ ਵਾਲੀ ਆਮ ਅਗਨੀ ਚੱਟਾਨ ਹੈ। ਮੁਕਾਬਲਤਨ ਤੇਜ਼ ਠੰਢਾ ਹੋਣ ਨਾਲ ਆਮ ਤੌਰ ਉੱਤੇ ਬਰੀਕ ਦਾਣੇ ਬਣਦੇ ਹਨ।"
+        "explanation": "ਬਸਾਲਟ ਸਤਹ ਉੱਤੇ ਲਾਵੇ ਦੇ ਛੇਤੀ ਠੰਢਾ ਹੋਣ ਨਾਲ ਬਣਦਾ ਹੈ, ਇਸ ਲਈ ਇਸ ਦੇ ਕਣ ਬਹੁਤ ਬਰੀਕ ਹੁੰਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -569,34 +569,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which rocks form by compaction and cementation of sediments?",
+        "stem": "Which rocks are formed when sediments are pressed and hardened in layers?",
         "options": [
-          "Sedimentary",
-          "Intrusive igneous",
-          "Extrusive igneous",
-          "Metamorphic"
+          "Sedimentary rocks",
+          "Igneous rocks",
+          "Metamorphic rocks",
+          "Volcanic rocks"
         ],
-        "explanation": "Sediments become rock through lithification. Sandstone is a familiar example formed from sand-sized grains."
+        "explanation": "Sandstone, shale and limestone are examples."
       },
       "hi": {
-        "stem": "अवसादों के संपीडन और सीमेंटीकरण से कौन-सी चट्टानें बनती हैं?",
+        "stem": "अवसादों के परतों में दबकर कठोर होने से कौन-सी चट्टानें बनती हैं?",
         "options": [
-          "अवसादी",
-          "अंतर्वेधी आग्नेय",
-          "बहिर्वेधी आग्नेय",
-          "कायांतरित"
+          "अवसादी चट्टानें",
+          "आग्नेय चट्टानें",
+          "कायांतरित चट्टानें",
+          "ज्वालामुखीय चट्टानें"
         ],
-        "explanation": "अवसाद शिलीभवन से चट्टान बनते हैं। रेत के आकार के कणों से बना बलुआ पत्थर इसका परिचित उदाहरण है।"
+        "explanation": "बलुआ पत्थर, शेल और चूना पत्थर इसके उदाहरण हैं।"
       },
       "pa": {
-        "stem": "ਤਲਛਟ ਦੇ ਦਬਣ ਅਤੇ ਕਣਾਂ ਦੇ ਆਪਸ ਵਿੱਚ ਜੁੜਨ ਨਾਲ ਕਿਹੜੀਆਂ ਚੱਟਾਨਾਂ ਬਣਦੀਆਂ ਹਨ?",
+        "stem": "ਤਲਛੱਟ ਦੇ ਪਰਤਾਂ ਵਿੱਚ ਦੱਬ ਕੇ ਸਖ਼ਤ ਹੋਣ ਨਾਲ ਕਿਹੜੀਆਂ ਚੱਟਾਨਾਂ ਬਣਦੀਆਂ ਹਨ?",
         "options": [
-          "ਤਲਛਟੀ",
-          "ਅੰਦਰੂਨੀ ਅਗਨੀ",
-          "ਬਾਹਰੀ ਅਗਨੀ",
-          "ਰੂਪਾਂਤਰਿਤ"
+          "ਤਲਛਟੀ ਚੱਟਾਨਾਂ",
+          "ਅਗਨੀ ਚੱਟਾਨਾਂ",
+          "ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨਾਂ",
+          "ਜਵਾਲਾਮੁਖੀ ਚੱਟਾਨਾਂ"
         ],
-        "explanation": "ਤਲਛਟ ਦੇ ਪੱਥਰ ਬਣਨ ਦੀ ਪ੍ਰਕਿਰਿਆ ਨਾਲ ਚੱਟਾਨ ਬਣਦੀ ਹੈ। ਰੇਤ ਦੇ ਆਕਾਰ ਦੇ ਕਣਾਂ ਤੋਂ ਬਣਿਆ ਰੇਤਲਾ ਪੱਥਰ ਇਸ ਦੀ ਆਮ ਮਿਸਾਲ ਹੈ।"
+        "explanation": "ਰੇਤਲਾ ਪੱਥਰ, ਸ਼ੇਲ ਅਤੇ ਚੂਨਾ ਪੱਥਰ ਇਸ ਦੀਆਂ ਉਦਾਹਰਨਾਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -612,34 +612,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Well-preserved fossils are most commonly found in which rock group?",
+        "stem": "Fossils are mostly found in which type of rock?",
         "options": [
-          "Sedimentary",
-          "Deep intrusive igneous",
-          "Highly metamorphosed rocks",
-          "Fresh lava flows"
+          "Sedimentary rocks",
+          "Igneous rocks",
+          "Metamorphic rocks",
+          "Volcanic rocks"
         ],
-        "explanation": "Burial in sediment can preserve remains and traces. Melting and strong metamorphism usually destroy such evidence."
+        "explanation": "Remains of plants and animals get buried and preserved between layers of sediment."
       },
       "hi": {
-        "stem": "अच्छी तरह सुरक्षित जीवाश्म सामान्यतः किस चट्टान समूह में मिलते हैं?",
+        "stem": "जीवाश्म अधिकतर किस प्रकार की चट्टानों में मिलते हैं?",
         "options": [
-          "अवसादी",
-          "गहरी अंतर्वेधी आग्नेय",
-          "अत्यधिक कायांतरित चट्टानें",
-          "ताजा लावा प्रवाह"
+          "अवसादी चट्टानों में",
+          "आग्नेय चट्टानों में",
+          "कायांतरित चट्टानों में",
+          "ज्वालामुखीय चट्टानों में"
         ],
-        "explanation": "अवसाद में दबने से अवशेष और चिह्न सुरक्षित रह सकते हैं। पिघलना और तीव्र कायांतरण उन्हें प्रायः नष्ट कर देते हैं।"
+        "explanation": "पौधों और जीवों के अवशेष अवसाद की परतों के बीच दबकर सुरक्षित रह जाते हैं।"
       },
       "pa": {
-        "stem": "ਚੰਗੀ ਤਰ੍ਹਾਂ ਸੰਭਾਲੇ ਜੀਵਾਸ਼ਮ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜੇ ਚੱਟਾਨ ਸਮੂਹ ਵਿੱਚ ਮਿਲਦੇ ਹਨ?",
+        "stem": "ਪਥਰਾਟ ਜ਼ਿਆਦਾਤਰ ਕਿਸ ਕਿਸਮ ਦੀਆਂ ਚੱਟਾਨਾਂ ਵਿੱਚ ਮਿਲਦੇ ਹਨ?",
         "options": [
-          "ਤਲਛਟੀ",
-          "ਡੂੰਘੀਆਂ ਅੰਦਰ ਬਣੀਆਂ ਅਗਨੀ",
-          "ਬਹੁਤ ਵੱਧ ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨਾਂ",
-          "ਤਾਜ਼ੇ ਲਾਵਾ ਪ੍ਰਵਾਹ"
+          "ਤਲਛਟੀ ਚੱਟਾਨਾਂ ਵਿੱਚ",
+          "ਅਗਨੀ ਚੱਟਾਨਾਂ ਵਿੱਚ",
+          "ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨਾਂ ਵਿੱਚ",
+          "ਜਵਾਲਾਮੁਖੀ ਚੱਟਾਨਾਂ ਵਿੱਚ"
         ],
-        "explanation": "ਤਲਛਟ ਵਿੱਚ ਦੱਬਣ ਨਾਲ ਅਵਸ਼ੇਸ਼ ਅਤੇ ਨਿਸ਼ਾਨ ਬਚ ਸਕਦੇ ਹਨ। ਪਿਘਲਣਾ ਅਤੇ ਤੀਬਰ ਰੂਪਾਂਤਰਣ ਆਮ ਤੌਰ ਉੱਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਨਸ਼ਟ ਕਰਦੇ ਹਨ।"
+        "explanation": "ਪੌਦਿਆਂ ਅਤੇ ਜੀਵਾਂ ਦੀ ਰਹਿੰਦ-ਖੂੰਹਦ ਤਲਛੱਟ ਦੀਆਂ ਪਰਤਾਂ ਵਿਚਕਾਰ ਦੱਬ ਕੇ ਬਚੀ ਰਹਿੰਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -655,34 +655,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which process converts an existing rock into a metamorphic rock?",
+        "stem": "Rocks that change their form because of great heat and pressure are called:",
         "options": [
-          "Heat and pressure without complete melting",
-          "Complete melting followed by cooling",
-          "Compaction and cementation of loose sediment",
-          "Precipitation of minerals from evaporating water"
+          "Metamorphic rocks",
+          "Igneous rocks",
+          "Sedimentary rocks",
+          "Organic rocks"
         ],
-        "explanation": "Metamorphism changes minerals or texture in the solid state. Complete melting would produce magma instead."
+        "explanation": "Marble, slate and gneiss are examples."
       },
       "hi": {
-        "stem": "किस प्रक्रिया से पहले से मौजूद चट्टान कायांतरित चट्टान में बदलती है?",
+        "stem": "अत्यधिक ताप और दाब से अपना रूप बदलने वाली चट्टानों को क्या कहते हैं?",
         "options": [
-          "पूर्णतः पिघले बिना ताप और दाब का प्रभाव",
-          "पूर्णतः पिघलने के बाद ठंडा होना",
-          "ढीले अवसादों का संपीडन और सीमेंटीकरण",
-          "वाष्पित होते जल से खनिजों का अवक्षेपण"
+          "कायांतरित चट्टानें",
+          "आग्नेय चट्टानें",
+          "अवसादी चट्टानें",
+          "जैविक चट्टानें"
         ],
-        "explanation": "कायांतरण ठोस अवस्था में खनिज या बनावट बदलता है। पूरी तरह पिघलने पर मैग्मा बनेगा।"
+        "explanation": "संगमरमर, स्लेट और नीस इसके उदाहरण हैं।"
       },
       "pa": {
-        "stem": "ਕਿਸ ਪ੍ਰਕਿਰਿਆ ਨਾਲ ਪਹਿਲਾਂ ਮੌਜੂਦ ਚੱਟਾਨ ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨ ਵਿੱਚ ਬਦਲਦੀ ਹੈ?",
+        "stem": "ਬਹੁਤ ਜ਼ਿਆਦਾ ਗਰਮੀ ਅਤੇ ਦਬਾਅ ਨਾਲ ਆਪਣਾ ਰੂਪ ਬਦਲਣ ਵਾਲੀਆਂ ਚੱਟਾਨਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਪੂਰੀ ਤਰ੍ਹਾਂ ਪਿਘਲੇ ਬਿਨਾਂ ਗਰਮੀ ਅਤੇ ਦਬਾਅ ਦਾ ਅਸਰ",
-          "ਪੂਰੀ ਤਰ੍ਹਾਂ ਪਿਘਲਣ ਮਗਰੋਂ ਠੰਢਾ ਹੋਣਾ",
-          "ਢਿੱਲੀ ਤਲਛਟ ਦਾ ਦਬਣਾ ਅਤੇ ਜੁੜਨਾ",
-          "ਵਾਸ਼ਪ ਬਣਦੇ ਪਾਣੀ ਵਿੱਚੋਂ ਖਣਿਜਾਂ ਦਾ ਜਮ੍ਹਾਂ ਹੋਣਾ"
+          "ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨਾਂ",
+          "ਅਗਨੀ ਚੱਟਾਨਾਂ",
+          "ਤਲਛਟੀ ਚੱਟਾਨਾਂ",
+          "ਜੈਵਿਕ ਚੱਟਾਨਾਂ"
         ],
-        "explanation": "ਰੂਪਾਂਤਰਣ ਠੋਸ ਹਾਲਤ ਵਿੱਚ ਖਣਿਜ ਜਾਂ ਬਣਤਰ ਬਦਲਦਾ ਹੈ। ਪੂਰੀ ਤਰ੍ਹਾਂ ਪਿਘਲਣ ਨਾਲ ਮੈਗਮਾ ਬਣੇਗਾ।"
+        "explanation": "ਸੰਗਮਰਮਰ, ਸਲੇਟ ਅਤੇ ਨੀਸ ਇਸ ਦੀਆਂ ਉਦਾਹਰਨਾਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -690,7 +690,7 @@
   {
     "id": "WGE-001-CP004-Q017",
     "cpId": "WGE-001-CP004",
-    "objective": "marble-parent",
+    "objective": "metamorphic-example",
     "difficulty": "Easy",
     "sourceIds": [
       "NPS-METAMORPHIC",
@@ -698,34 +698,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Marble commonly forms through metamorphism of which rock?",
+        "stem": "Which of the following is a metamorphic rock?",
         "options": [
-          "Limestone",
-          "Basalt",
+          "Marble",
+          "Granite",
           "Sandstone",
-          "Coal"
+          "Basalt"
         ],
-        "explanation": "Limestone recrystallises under heat and pressure to form marble. Marble is widely used as a building and decorative stone."
+        "explanation": "Marble is formed when limestone is changed by heat and pressure. The Taj Mahal is built of white marble."
       },
       "hi": {
-        "stem": "संगमरमर सामान्यतः किस चट्टान के कायांतरण से बनता है?",
+        "stem": "निम्नलिखित में से कौन-सी कायांतरित चट्टान है?",
         "options": [
-          "चूना-पत्थर",
-          "बेसाल्ट",
+          "संगमरमर",
+          "ग्रेनाइट",
           "बलुआ पत्थर",
-          "कोयला"
+          "बेसाल्ट"
         ],
-        "explanation": "चूना-पत्थर ताप और दबाव से पुनः क्रिस्टलीकृत होकर संगमरमर बनता है। इसका उपयोग भवनों और सजावट में होता है।"
+        "explanation": "चूना पत्थर ताप और दाब से बदलकर संगमरमर बनता है। ताजमहल सफ़ेद संगमरमर से बना है।"
       },
       "pa": {
-        "stem": "ਸੰਗਮਰਮਰ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀ ਚੱਟਾਨ ਦੇ ਰੂਪਾਂਤਰਣ ਨਾਲ ਬਣਦਾ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨ ਹੈ?",
         "options": [
-          "ਚੂਨਾ-ਪੱਥਰ",
-          "ਬਸਾਲਟ",
+          "ਸੰਗਮਰਮਰ",
+          "ਗ੍ਰੇਨਾਈਟ",
           "ਰੇਤਲਾ ਪੱਥਰ",
-          "ਕੋਲਾ"
+          "ਬਸਾਲਟ"
         ],
-        "explanation": "ਚੂਨਾ-ਪੱਥਰ ਤਾਪ ਅਤੇ ਦਬਾਅ ਨਾਲ ਮੁੜ ਕ੍ਰਿਸਟਲ ਬਣਾਕੇ ਸੰਗਮਰਮਰ ਬਣਦਾ ਹੈ। ਇਹ ਇਮਾਰਤਾਂ ਅਤੇ ਸਜਾਵਟ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਚੂਨਾ ਪੱਥਰ ਗਰਮੀ ਅਤੇ ਦਬਾਅ ਨਾਲ ਬਦਲ ਕੇ ਸੰਗਮਰਮਰ ਬਣਦਾ ਹੈ। ਤਾਜ ਮਹਿਲ ਚਿੱਟੇ ਸੰਗਮਰਮਰ ਦਾ ਬਣਿਆ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -741,34 +741,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Quartzite commonly forms from which parent rock?",
+        "stem": "Quartzite is formed from which rock?",
         "options": [
-          "Quartz-rich sandstone",
+          "Sandstone",
           "Limestone",
           "Shale",
-          "Rock salt"
+          "Granite"
         ],
-        "explanation": "Quartz grains in sandstone recrystallise and interlock during metamorphism. The resulting quartzite is hard and resistant."
+        "explanation": "Heat and pressure join the quartz grains of sandstone into a very hard rock."
       },
       "hi": {
-        "stem": "क्वार्टजाइट सामान्यतः किस मूल चट्टान से बनता है?",
+        "stem": "क्वार्टजाइट किस चट्टान से बनता है?",
         "options": [
-          "क्वार्ट्ज-समृद्ध बलुआ पत्थर",
-          "चूना-पत्थर",
+          "बलुआ पत्थर",
+          "चूना पत्थर",
           "शेल",
-          "सेंधा नमक"
+          "ग्रेनाइट"
         ],
-        "explanation": "कायांतरण में बलुआ पत्थर के क्वार्ट्ज कण पुनः क्रिस्टलीकृत होकर जुड़ते हैं। बना क्वार्टजाइट कठोर और प्रतिरोधी है।"
+        "explanation": "ताप और दाब से बलुआ पत्थर के क्वार्ट्ज कण जुड़कर बहुत कठोर चट्टान बनाते हैं।"
       },
       "pa": {
-        "stem": "ਕੁਆਰਟਜ਼ਾਈਟ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀ ਮੁੱਢਲੀ ਚੱਟਾਨ ਤੋਂ ਬਣਦਾ ਹੈ?",
+        "stem": "ਕੁਆਰਟਜ਼ਾਈਟ ਕਿਹੜੀ ਚੱਟਾਨ ਤੋਂ ਬਣਦਾ ਹੈ?",
         "options": [
-          "ਕੁਆਰਟਜ਼ ਵਾਲਾ ਰੇਤਲਾ ਪੱਥਰ",
-          "ਚੂਨਾ-ਪੱਥਰ",
+          "ਰੇਤਲਾ ਪੱਥਰ",
+          "ਚੂਨਾ ਪੱਥਰ",
           "ਸ਼ੇਲ",
-          "ਚੱਟਾਨੀ ਲੂਣ"
+          "ਗ੍ਰੇਨਾਈਟ"
         ],
-        "explanation": "ਰੂਪਾਂਤਰਣ ਵੇਲੇ ਰੇਤਲੇ ਪੱਥਰ ਦੇ ਕੁਆਰਟਜ਼ ਕਣ ਮੁੜ ਕ੍ਰਿਸਟਲ ਬਣਾਕੇ ਜੁੜਦੇ ਹਨ। ਬਣਿਆ ਕੁਆਰਟਜ਼ਾਈਟ ਸਖ਼ਤ ਅਤੇ ਟਿਕਾਊ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਗਰਮੀ ਅਤੇ ਦਬਾਅ ਨਾਲ ਰੇਤਲੇ ਪੱਥਰ ਦੇ ਕੁਆਰਟਜ਼ ਕਣ ਜੁੜ ਕੇ ਬਹੁਤ ਸਖ਼ਤ ਚੱਟਾਨ ਬਣਾਉਂਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -784,34 +784,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Slate commonly develops from low-grade metamorphism of which rock?",
+        "stem": "Slate is formed by the metamorphism of which rock?",
         "options": [
           "Shale",
           "Granite",
           "Limestone",
-          "Conglomerate"
+          "Basalt"
         ],
-        "explanation": "Shale can change into slate under heat and pressure. Slate splits into thin sheets along its cleavage."
+        "explanation": "Slate splits easily into thin sheets."
       },
       "hi": {
-        "stem": "स्लेट सामान्यतः किस चट्टान के निम्न-श्रेणी कायांतरण से बनती है?",
+        "stem": "स्लेट किस चट्टान के कायांतरण से बनती है?",
         "options": [
           "शेल",
           "ग्रेनाइट",
-          "चूना-पत्थर",
-          "कांग्लोमरेट"
+          "चूना पत्थर",
+          "बेसाल्ट"
         ],
-        "explanation": "शेल ताप और दबाव से स्लेट बन सकती है। स्लेट अपनी विदलन सतहों पर पतली परतों में टूटती है।"
+        "explanation": "स्लेट आसानी से पतली परतों में टूट जाती है।"
       },
       "pa": {
-        "stem": "ਸਲੇਟ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀ ਚੱਟਾਨ ਦੇ ਘੱਟ ਦਰਜੇ ਦੇ ਰੂਪਾਂਤਰਣ ਨਾਲ ਬਣਦੀ ਹੈ?",
+        "stem": "ਸਲੇਟ ਕਿਹੜੀ ਚੱਟਾਨ ਦੇ ਰੂਪਾਂਤਰਣ ਨਾਲ ਬਣਦੀ ਹੈ?",
         "options": [
           "ਸ਼ੇਲ",
           "ਗ੍ਰੇਨਾਈਟ",
-          "ਚੂਨਾ-ਪੱਥਰ",
-          "ਕਾਂਗਲੋਮਰੇਟ"
+          "ਚੂਨਾ ਪੱਥਰ",
+          "ਬਸਾਲਟ"
         ],
-        "explanation": "ਸ਼ੇਲ ਤਾਪ ਅਤੇ ਦਬਾਅ ਨਾਲ ਸਲੇਟ ਬਣ ਸਕਦੀ ਹੈ। ਸਲੇਟ ਆਪਣੀਆਂ ਵੰਡ ਵਾਲੀਆਂ ਸਤਹਾਂ ਉੱਤੇ ਪਤਲੀਆਂ ਤਹਿਆਂ ਵਿੱਚ ਟੁੱਟਦੀ ਹੈ।"
+        "explanation": "ਸਲੇਟ ਸੌਖਿਆਂ ਹੀ ਪਤਲੀਆਂ ਪਰਤਾਂ ਵਿੱਚ ਟੁੱਟ ਜਾਂਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -819,42 +819,42 @@
   {
     "id": "WGE-001-CP004-Q020",
     "cpId": "WGE-001-CP004",
-    "objective": "rock-cycle",
+    "objective": "gutenberg-discontinuity",
     "difficulty": "Medium",
     "sourceIds": [
-      "NCERT-ROCKS",
-      "NPS-ROCKS"
+      "NCERT-XI-INTERIOR",
+      "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "Which statement about the transformation of rocks is correct?",
+        "stem": "Which discontinuity separates the mantle from the outer core?",
         "options": [
-          "Any rock type can change into another through suitable processes",
-          "Only sedimentary rocks can weather",
-          "Metamorphic rocks can never melt",
-          "Igneous rocks cannot supply sediment"
+          "Gutenberg discontinuity",
+          "Moho discontinuity",
+          "Conrad discontinuity",
+          "Lehmann discontinuity"
         ],
-        "explanation": "Weathering, burial, metamorphism and melting connect rock groups. The cycle has multiple pathways rather than one compulsory sequence."
+        "explanation": "It lies at a depth of about 2,900 km."
       },
       "hi": {
-        "stem": "चट्टानों के एक प्रकार से दूसरे प्रकार में बदलने के बारे में कौन-सा कथन सही है?",
+        "stem": "मैंटल और बाहरी क्रोड को कौन-सा असांतत्य अलग करता है?",
         "options": [
-          "उपयुक्त प्रक्रियाओं से एक चट्टान प्रकार दूसरे में बदल सकता है",
-          "केवल अवसादी चट्टानें अपक्षयित हो सकती हैं",
-          "कायांतरित चट्टानें कभी नहीं पिघलतीं",
-          "आग्नेय चट्टानें अवसाद नहीं दे सकतीं"
+          "गुटेनबर्ग असांतत्य",
+          "मोहो असांतत्य",
+          "कॉनराड असांतत्य",
+          "लेहमैन असांतत्य"
         ],
-        "explanation": "अपक्षय, दफन होना, कायांतरण और पिघलना चट्टान समूहों को जोड़ते हैं। चक्र में कई मार्ग हैं, एक अनिवार्य क्रम नहीं।"
+        "explanation": "यह लगभग 2,900 किमी की गहराई पर है।"
       },
       "pa": {
-        "stem": "ਚੱਟਾਨਾਂ ਦੇ ਇੱਕ ਕਿਸਮ ਤੋਂ ਦੂਜੀ ਕਿਸਮ ਵਿੱਚ ਬਦਲਣ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+        "stem": "ਮੈਂਟਲ ਅਤੇ ਬਾਹਰੀ ਕੋਰ ਨੂੰ ਕਿਹੜੀ ਸੀਮਾ ਵੱਖ ਕਰਦੀ ਹੈ?",
         "options": [
-          "ਢੁਕਵੀਆਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਨਾਲ ਇੱਕ ਚੱਟਾਨ ਕਿਸਮ ਦੂਜੀ ਵਿੱਚ ਬਦਲ ਸਕਦੀ ਹੈ",
-          "ਕੇਵਲ ਤਲਛਟੀ ਚੱਟਾਨਾਂ ਟੁੱਟ-ਭੱਜ ਸਕਦੀਆਂ ਹਨ",
-          "ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨਾਂ ਕਦੇ ਨਹੀਂ ਪਿਘਲਦੀਆਂ",
-          "ਅਗਨੀ ਚੱਟਾਨਾਂ ਤਲਛਟ ਨਹੀਂ ਦੇ ਸਕਦੀਆਂ"
+          "ਗੁਟਨਬਰਗ ਸੀਮਾ",
+          "ਮੋਹੋ ਸੀਮਾ",
+          "ਕੋਨਰਾਡ ਸੀਮਾ",
+          "ਲੇਹਮਨ ਸੀਮਾ"
         ],
-        "explanation": "ਟੁੱਟ-ਭੱਜ, ਦੱਬਣਾ, ਰੂਪਾਂਤਰਣ ਅਤੇ ਪਿਘਲਣਾ ਚੱਟਾਨ ਸਮੂਹਾਂ ਨੂੰ ਜੋੜਦੇ ਹਨ। ਚੱਕਰ ਦੇ ਕਈ ਰਸਤੇ ਹਨ, ਇੱਕੋ ਲਾਜ਼ਮੀ ਕ੍ਰਮ ਨਹੀਂ।"
+        "explanation": "ਇਹ ਲਗਭਗ 2,900 ਕਿਲੋਮੀਟਰ ਦੀ ਡੂੰਘਾਈ ਉੱਤੇ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -862,41 +862,41 @@
   {
     "id": "WGE-001-CP004-Q021",
     "cpId": "WGE-001-CP004",
-    "objective": "mineral-use",
+    "objective": "softest-mineral",
     "difficulty": "Easy",
     "sourceIds": [
       "USGS-GRAPHITE"
     ],
     "locales": {
       "en": {
-        "stem": "Which mineral is commonly used as the main material in pencil 'lead'?",
+        "stem": "Which is the softest mineral on the Mohs scale of hardness?",
         "options": [
-          "Graphite",
-          "Quartz",
+          "Talc",
+          "Gypsum",
           "Calcite",
-          "Mica"
+          "Quartz"
         ],
-        "explanation": "Pencil cores contain graphite mixed with clay. The everyday name 'lead' does not mean the metal lead is used."
+        "explanation": "Talc has a hardness of 1. It is used to make talcum powder."
       },
       "hi": {
-        "stem": "पेंसिल की ‘लेड’ में मुख्यतः कौन-सा खनिज प्रयुक्त होता है?",
+        "stem": "मोह्स कठोरता पैमाने पर सबसे नरम खनिज कौन-सा है?",
         "options": [
-          "ग्रेफाइट",
-          "क्वार्ट्ज",
+          "टैल्क",
+          "जिप्सम",
           "कैल्साइट",
-          "अभ्रक"
+          "क्वार्ट्ज"
         ],
-        "explanation": "पेंसिल की कोर में ग्रेफाइट और मिट्टी का मिश्रण होता है। ‘लेड’ नाम का अर्थ सीसा धातु का उपयोग नहीं है।"
+        "explanation": "टैल्क की कठोरता 1 है। इससे टैल्कम पाउडर बनता है।"
       },
       "pa": {
-        "stem": "ਪੈਨਸਿਲ ਦੀ ‘ਲੈੱਡ’ ਵਿੱਚ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਹੜਾ ਖਣਿਜ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+        "stem": "ਮੋਹਸ ਕਠੋਰਤਾ ਪੈਮਾਨੇ ਉੱਤੇ ਸਭ ਤੋਂ ਨਰਮ ਖਣਿਜ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਗ੍ਰੈਫਾਈਟ",
-          "ਕੁਆਰਟਜ਼",
+          "ਟੈਲਕ",
+          "ਜਿਪਸਮ",
           "ਕੈਲਸਾਈਟ",
-          "ਅਬਰਕ"
+          "ਕੁਆਰਟਜ਼"
         ],
-        "explanation": "ਪੈਨਸਿਲ ਦੇ ਵਿਚਕਾਰ ਗ੍ਰੈਫਾਈਟ ਅਤੇ ਮਿੱਟੀ ਦਾ ਮਿਸ਼ਰਣ ਹੁੰਦਾ ਹੈ। ‘ਲੈੱਡ’ ਨਾਂ ਦਾ ਅਰਥ ਸੀਸੇ ਦੀ ਧਾਤ ਦੀ ਵਰਤੋਂ ਨਹੀਂ ਹੈ।"
+        "explanation": "ਟੈਲਕ ਦੀ ਕਠੋਰਤਾ 1 ਹੈ। ਇਸ ਤੋਂ ਟੈਲਕਮ ਪਾਊਡਰ ਬਣਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -904,7 +904,7 @@
   {
     "id": "WGE-001-CP004-Q022",
     "cpId": "WGE-001-CP004",
-    "objective": "limestone-use",
+    "objective": "rock-cycle",
     "difficulty": "Easy",
     "sourceIds": [
       "NCERT-ROCKS",
@@ -912,34 +912,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which rock is an important raw material for cement manufacture?",
+        "stem": "The process by which one type of rock changes into another is called the:",
         "options": [
-          "Limestone",
-          "Slate",
-          "Quartzite",
-          "Obsidian"
+          "Rock cycle",
+          "Water cycle",
+          "Carbon cycle",
+          "Nitrogen cycle"
         ],
-        "explanation": "Limestone supplies calcium carbonate for cement production. It is processed with other materials in a kiln."
+        "explanation": "Igneous, sedimentary and metamorphic rocks can all change into one another over time."
       },
       "hi": {
-        "stem": "सीमेंट बनाने में कौन-सी चट्टान महत्वपूर्ण कच्चा माल है?",
+        "stem": "एक प्रकार की चट्टान के दूसरे प्रकार में बदलने की प्रक्रिया को क्या कहते हैं?",
         "options": [
-          "चूना-पत्थर",
-          "स्लेट",
-          "क्वार्टजाइट",
-          "ऑब्सीडियन"
+          "शैल चक्र",
+          "जल चक्र",
+          "कार्बन चक्र",
+          "नाइट्रोजन चक्र"
         ],
-        "explanation": "चूना-पत्थर सीमेंट के लिए कैल्सियम कार्बोनेट देता है। इसे अन्य पदार्थों के साथ भट्ठी में संसाधित किया जाता है।"
+        "explanation": "आग्नेय, अवसादी और कायांतरित चट्टानें समय के साथ एक-दूसरे में बदल सकती हैं।"
       },
       "pa": {
-        "stem": "ਸੀਮੈਂਟ ਬਣਾਉਣ ਲਈ ਕਿਹੜੀ ਚੱਟਾਨ ਅਹਿਮ ਕੱਚਾ ਮਾਲ ਹੈ?",
+        "stem": "ਇੱਕ ਕਿਸਮ ਦੀ ਚੱਟਾਨ ਦੇ ਦੂਜੀ ਕਿਸਮ ਵਿੱਚ ਬਦਲਣ ਦੀ ਕਿਰਿਆ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਚੂਨਾ-ਪੱਥਰ",
-          "ਸਲੇਟ",
-          "ਕੁਆਰਟਜ਼ਾਈਟ",
-          "ਆਬਸੀਡੀਅਨ"
+          "ਚੱਟਾਨ ਚੱਕਰ",
+          "ਜਲ ਚੱਕਰ",
+          "ਕਾਰਬਨ ਚੱਕਰ",
+          "ਨਾਈਟ੍ਰੋਜਨ ਚੱਕਰ"
         ],
-        "explanation": "ਚੂਨਾ-ਪੱਥਰ ਸੀਮੈਂਟ ਲਈ ਕੈਲਸ਼ੀਅਮ ਕਾਰਬੋਨੇਟ ਦਿੰਦਾ ਹੈ। ਇਸ ਨੂੰ ਹੋਰ ਪਦਾਰਥਾਂ ਨਾਲ ਭੱਠੀ ਵਿੱਚ ਤਿਆਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਅਗਨੀ, ਤਲਛਟੀ ਅਤੇ ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨਾਂ ਸਮੇਂ ਨਾਲ ਇੱਕ-ਦੂਜੀ ਵਿੱਚ ਬਦਲ ਸਕਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -955,34 +955,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "In an undisturbed sedimentary sequence that has not been overturned, the oldest layer is normally:",
+        "stem": "In layers of sedimentary rock that have not been disturbed, the oldest layer is found:",
         "options": [
-          "The lowest layer",
-          "The highest layer",
-          "The layer containing the largest particles",
-          "The layer with the greatest thickness"
+          "At the bottom",
+          "At the top",
+          "In the middle",
+          "At the edges"
         ],
-        "explanation": "Younger sediment is laid on top of older sediment. This superposition rule needs the sequence to be undisturbed."
+        "explanation": "New sediment settles on top of older sediment."
       },
       "hi": {
-        "stem": "अवसादी परतों के ऐसे क्रम में, जो न बाधित हुआ हो और न उलटा हो, सबसे पुरानी परत सामान्यतः कौन-सी होती है?",
+        "stem": "अवसादी चट्टान की जो परतें उलटी-पलटी न हों, उनमें सबसे पुरानी परत कहाँ होती है?",
         "options": [
-          "सबसे निचली परत",
-          "सबसे ऊपरी परत",
-          "सबसे बड़े कणों वाली परत",
-          "सबसे अधिक मोटाई वाली परत"
+          "सबसे नीचे",
+          "सबसे ऊपर",
+          "बीच में",
+          "किनारों पर"
         ],
-        "explanation": "नया अवसाद पुराने के ऊपर जमता है। अध्यारोपण का यह नियम अविक्षुब्ध क्रम के लिए लागू होता है।"
+        "explanation": "नया अवसाद पुराने अवसाद के ऊपर जमता है।"
       },
       "pa": {
-        "stem": "ਤਲਛਟੀ ਪਰਤਾਂ ਦੇ ਅਜਿਹੇ ਕ੍ਰਮ ਵਿੱਚ, ਜਿਸ ਵਿੱਚ ਨਾ ਵਿਗਾੜ ਆਇਆ ਹੋਵੇ ਤੇ ਨਾ ਉਹ ਉਲਟਿਆ ਹੋਵੇ, ਸਭ ਤੋਂ ਪੁਰਾਣੀ ਪਰਤ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀ ਹੁੰਦੀ ਹੈ?",
+        "stem": "ਤਲਛਟੀ ਚੱਟਾਨ ਦੀਆਂ ਜਿਹੜੀਆਂ ਪਰਤਾਂ ਉਲਟੀਆਂ-ਪੁਲਟੀਆਂ ਨਾ ਹੋਣ, ਉਹਨਾਂ ਵਿੱਚ ਸਭ ਤੋਂ ਪੁਰਾਣੀ ਪਰਤ ਕਿੱਥੇ ਹੁੰਦੀ ਹੈ?",
         "options": [
-          "ਸਭ ਤੋਂ ਹੇਠਲੀ ਪਰਤ",
-          "ਸਭ ਤੋਂ ਉੱਪਰਲੀ ਪਰਤ",
-          "ਸਭ ਤੋਂ ਵੱਡੇ ਕਣਾਂ ਵਾਲੀ ਪਰਤ",
-          "ਸਭ ਤੋਂ ਵੱਧ ਮੋਟਾਈ ਵਾਲੀ ਪਰਤ"
+          "ਸਭ ਤੋਂ ਹੇਠਾਂ",
+          "ਸਭ ਤੋਂ ਉੱਪਰ",
+          "ਵਿਚਕਾਰ",
+          "ਕਿਨਾਰਿਆਂ ਉੱਤੇ"
         ],
-        "explanation": "ਨਵੀਂ ਤਲਛਟ ਪੁਰਾਣੀ ਦੇ ਉੱਪਰ ਜਮ੍ਹਾਂ ਹੁੰਦੀ ਹੈ। ਉੱਪਰ-ਹੇਠਾਂ ਦਾ ਇਹ ਨਿਯਮ ਬਿਨਾਂ ਉਲਟ-ਪੁਲਟ ਵਾਲੇ ਕ੍ਰਮ ਉੱਤੇ ਲਾਗੂ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਨਵੀਂ ਤਲਛੱਟ ਪੁਰਾਣੀ ਤਲਛੱਟ ਦੇ ਉੱਪਰ ਜੰਮਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -997,34 +997,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Arrange the following geological eras from oldest to youngest.",
+        "stem": "Which is the correct order of geological eras from the oldest to the youngest?",
         "options": [
           "Palaeozoic → Mesozoic → Cenozoic",
           "Mesozoic → Palaeozoic → Cenozoic",
           "Cenozoic → Mesozoic → Palaeozoic",
           "Palaeozoic → Cenozoic → Mesozoic"
         ],
-        "explanation": "The Palaeozoic precedes the Mesozoic, followed by the Cenozoic. These are eras, not three equally long time intervals."
+        "explanation": "Dinosaurs lived in the Mesozoic era. We live in the Cenozoic era."
       },
       "hi": {
-        "stem": "निम्नलिखित भूवैज्ञानिक महाकल्पों को प्राचीन से नवीन क्रम में रखें।",
+        "stem": "सबसे पुराने से सबसे नए तक भूवैज्ञानिक महाकल्पों का सही क्रम कौन-सा है?",
         "options": [
           "पुराजीवी → मध्यजीवी → नवजीवी",
           "मध्यजीवी → पुराजीवी → नवजीवी",
           "नवजीवी → मध्यजीवी → पुराजीवी",
           "पुराजीवी → नवजीवी → मध्यजीवी"
         ],
-        "explanation": "पुराजीवी के बाद मध्यजीवी और फिर नवजीवी आता है। ये महाकल्प समान अवधि के तीन खंड नहीं हैं।"
+        "explanation": "डायनासोर मध्यजीवी महाकल्प में थे। हम नवजीवी महाकल्प में रह रहे हैं।"
       },
       "pa": {
-        "stem": "ਹੇਠਾਂ ਦਿੱਤੇ ਭੂ-ਵਿਗਿਆਨਕ ਮਹਾਂਕਲਪਾਂ ਨੂੰ ਸਭ ਤੋਂ ਪੁਰਾਣੇ ਤੋਂ ਨਵੇਂ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।",
+        "stem": "ਸਭ ਤੋਂ ਪੁਰਾਣੇ ਤੋਂ ਸਭ ਤੋਂ ਨਵੇਂ ਤੱਕ ਭੂ-ਵਿਗਿਆਨਕ ਯੁੱਗਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਪੁਰਾਜੀਵੀ → ਮੱਧਜੀਵੀ → ਨਵਜੀਵੀ",
-          "ਮੱਧਜੀਵੀ → ਪੁਰਾਜੀਵੀ → ਨਵਜੀਵੀ",
-          "ਨਵਜੀਵੀ → ਮੱਧਜੀਵੀ → ਪੁਰਾਜੀਵੀ",
-          "ਪੁਰਾਜੀਵੀ → ਨਵਜੀਵੀ → ਮੱਧਜੀਵੀ"
+          "ਪੈਲੀਓਜ਼ੋਇਕ → ਮੈਸੋਜ਼ੋਇਕ → ਸੀਨੋਜ਼ੋਇਕ",
+          "ਮੈਸੋਜ਼ੋਇਕ → ਪੈਲੀਓਜ਼ੋਇਕ → ਸੀਨੋਜ਼ੋਇਕ",
+          "ਸੀਨੋਜ਼ੋਇਕ → ਮੈਸੋਜ਼ੋਇਕ → ਪੈਲੀਓਜ਼ੋਇਕ",
+          "ਪੈਲੀਓਜ਼ੋਇਕ → ਸੀਨੋਜ਼ੋਇਕ → ਮੈਸੋਜ਼ੋਇਕ"
         ],
-        "explanation": "ਪੁਰਾਜੀਵੀ ਤੋਂ ਬਾਅਦ ਮੱਧਜੀਵੀ ਅਤੇ ਫਿਰ ਨਵਜੀਵੀ ਆਉਂਦਾ ਹੈ। ਇਹ ਮਹਾਂਕਾਲ ਇੱਕੋ ਲੰਬਾਈ ਦੇ ਤਿੰਨ ਸਮੇਂ ਨਹੀਂ ਹਨ।"
+        "explanation": "ਡਾਇਨਾਸੋਰ ਮੈਸੋਜ਼ੋਇਕ ਯੁੱਗ ਵਿੱਚ ਸਨ। ਅਸੀਂ ਸੀਨੋਜ਼ੋਇਕ ਯੁੱਗ ਵਿੱਚ ਰਹਿ ਰਹੇ ਹਾਂ।"
       }
     },
     "correctIndex": 0
@@ -1032,42 +1032,42 @@
   {
     "id": "WGE-001-CP004-Q025",
     "cpId": "WGE-001-CP004",
-    "objective": "igneous-texture",
+    "objective": "sial-composition",
     "difficulty": "Medium",
     "sourceIds": [
-      "NCERT-ROCKS",
-      "NPS-ROCKS"
+      "NCERT-XI-INTERIOR",
+      "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "Two igneous rocks have similar compositions but different crystal sizes. What does the presence of larger crystals usually indicate?",
+        "stem": "The term 'Sial', used for the continental crust, stands for which two elements?",
         "options": [
-          "Slower cooling",
-          "Faster cooling",
-          "Rapid evaporation",
-          "Greater sediment compaction"
+          "Silicon and aluminium",
+          "Silicon and magnesium",
+          "Sulphur and aluminium",
+          "Sodium and iron"
         ],
-        "explanation": "Slow cooling gives crystals more time to grow. This explains a common contrast between intrusive and extrusive igneous textures."
+        "explanation": "The oceanic crust is called 'Sima', from silicon and magnesium."
       },
       "hi": {
-        "stem": "दो आग्नेय चट्टानों का संघटन समान है, लेकिन क्रिस्टलों का आकार अलग है। बड़े क्रिस्टल सामान्यतः किस बात का संकेत देते हैं?",
+        "stem": "महाद्वीपीय भूपर्पटी के लिए प्रयुक्त ‘सियाल’ शब्द किन दो तत्वों से बना है?",
         "options": [
-          "धीमा शीतलन",
-          "तेज शीतलन",
-          "तीव्र वाष्पीकरण",
-          "अवसादों का अधिक संपीडन"
+          "सिलिकॉन और ऐलुमिनियम",
+          "सिलिकॉन और मैग्नीशियम",
+          "सल्फर और ऐलुमिनियम",
+          "सोडियम और लोहा"
         ],
-        "explanation": "धीमे शीतलन में क्रिस्टलों को बढ़ने का अधिक समय मिलता है। इससे अंतर्वेधी और बहिर्वेधी आग्नेय बनावट का सामान्य अंतर समझ आता है।"
+        "explanation": "महासागरीय भूपर्पटी को ‘सीमा’ कहते हैं, जो सिलिकॉन और मैग्नीशियम से बना है।"
       },
       "pa": {
-        "stem": "ਦੋ ਅਗਨੀ ਚੱਟਾਨਾਂ ਦੀ ਬਣਤਰ ਵਿੱਚ ਤੱਤ ਇੱਕੋ ਜਿਹੇ ਹਨ, ਪਰ ਕ੍ਰਿਸਟਲਾਂ ਦਾ ਆਕਾਰ ਵੱਖ ਹੈ। ਵੱਡੇ ਕ੍ਰਿਸਟਲ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸ ਗੱਲ ਦਾ ਸੰਕੇਤ ਦਿੰਦੇ ਹਨ?",
+        "stem": "ਮਹਾਂਦੀਪੀ ਭੂ-ਪੇਪੜੀ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਸ਼ਬਦ ‘ਸਿਆਲ’ ਕਿਹੜੇ ਦੋ ਤੱਤਾਂ ਤੋਂ ਬਣਿਆ ਹੈ?",
         "options": [
-          "ਹੌਲੀ ਠੰਢਾ ਹੋਣਾ",
-          "ਤੇਜ਼ੀ ਨਾਲ ਠੰਢਾ ਹੋਣਾ",
-          "ਤੇਜ਼ ਵਾਸ਼ਪੀਕਰਨ",
-          "ਤਲਛਟ ਦਾ ਵੱਧ ਦਬਣਾ"
+          "ਸਿਲੀਕਾਨ ਅਤੇ ਐਲੂਮੀਨੀਅਮ",
+          "ਸਿਲੀਕਾਨ ਅਤੇ ਮੈਗਨੀਸ਼ੀਅਮ",
+          "ਸਲਫ਼ਰ ਅਤੇ ਐਲੂਮੀਨੀਅਮ",
+          "ਸੋਡੀਅਮ ਅਤੇ ਲੋਹਾ"
         ],
-        "explanation": "ਹੌਲੀ ਠੰਢਾ ਹੋਣ ਨਾਲ ਕ੍ਰਿਸਟਲਾਂ ਨੂੰ ਵਧਣ ਲਈ ਵੱਧ ਸਮਾਂ ਮਿਲਦਾ ਹੈ। ਇਹ ਅੰਦਰ ਅਤੇ ਬਾਹਰ ਬਣੀਆਂ ਅਗਨੀ ਚੱਟਾਨਾਂ ਦੀ ਬਣਤਰ ਦਾ ਆਮ ਫ਼ਰਕ ਸਮਝਾਉਂਦਾ ਹੈ।"
+        "explanation": "ਮਹਾਂਸਾਗਰੀ ਭੂ-ਪੇਪੜੀ ਨੂੰ ‘ਸਾਈਮਾ’ ਕਹਿੰਦੇ ਹਨ, ਜੋ ਸਿਲੀਕਾਨ ਅਤੇ ਮੈਗਨੀਸ਼ੀਅਮ ਤੋਂ ਬਣਿਆ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -1075,42 +1075,42 @@
   {
     "id": "WGE-001-CP004-Q026",
     "cpId": "WGE-001-CP004",
-    "objective": "rock-pair-test",
+    "objective": "outer-core-evidence",
     "difficulty": "Hard",
     "sourceIds": [
-      "NPS-METAMORPHIC",
-      "NCERT-ROCKS"
+      "NCERT-XI-INTERIOR",
+      "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "Which option correctly matches the rocks with their metamorphic products?",
+        "stem": "Assertion (A): The outer core of the Earth is believed to be liquid.\nReason (R): S-waves of an earthquake do not pass through the outer core.",
         "options": [
-          "Limestone—marble; sandstone—quartzite",
-          "Limestone—slate; sandstone—marble",
-          "Shale—granite; limestone—basalt",
-          "Sandstone—basalt; shale—marble"
+          "Both A and R are true, and R explains A",
+          "Both A and R are true, but R does not explain A",
+          "A is true, but R is false",
+          "A is false, but R is true"
         ],
-        "explanation": "Limestone recrystallises into marble, while quartz-rich sandstone becomes quartzite. Neither transformation requires complete melting."
+        "explanation": "S-waves travel only through solids. Their disappearance at the outer core shows that it is liquid."
       },
       "hi": {
-        "stem": "किस विकल्प में चट्टानों और उनके कायांतरित रूपों का मिलान सही है?",
+        "stem": "अभिकथन (A): पृथ्वी का बाहरी क्रोड तरल माना जाता है।\nकारण (R): भूकंप की एस-तरंगें बाहरी क्रोड से नहीं गुज़रतीं।",
         "options": [
-          "चूना-पत्थर—संगमरमर; बलुआ पत्थर—क्वार्टजाइट",
-          "चूना-पत्थर—स्लेट; बलुआ पत्थर—संगमरमर",
-          "शेल—ग्रेनाइट; चूना-पत्थर—बेसाल्ट",
-          "बलुआ पत्थर—बेसाल्ट; शेल—संगमरमर"
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A सही है, पर R ग़लत है",
+          "A ग़लत है, पर R सही है"
         ],
-        "explanation": "चूना-पत्थर से संगमरमर और क्वार्ट्ज-समृद्ध बलुआ पत्थर से क्वार्टजाइट बनता है। किसी में पूर्ण पिघलना आवश्यक नहीं है।"
+        "explanation": "एस-तरंगें केवल ठोस से गुज़रती हैं। बाहरी क्रोड पर उनका रुक जाना बताता है कि वह तरल है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਚੱਟਾਨਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਰੂਪਾਂਤਰਿਤ ਰੂਪਾਂ ਦਾ ਮਿਲਾਣ ਸਹੀ ਹੈ?",
+        "stem": "ਕਥਨ (A): ਧਰਤੀ ਦਾ ਬਾਹਰੀ ਕੋਰ ਤਰਲ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।\nਕਾਰਨ (R): ਭੂਚਾਲ ਦੀਆਂ ਐੱਸ-ਤਰੰਗਾਂ ਬਾਹਰੀ ਕੋਰ ਵਿੱਚੋਂ ਨਹੀਂ ਲੰਘਦੀਆਂ।",
         "options": [
-          "ਚੂਨਾ-ਪੱਥਰ—ਸੰਗਮਰਮਰ; ਰੇਤਲਾ ਪੱਥਰ—ਕੁਆਰਟਜ਼ਾਈਟ",
-          "ਚੂਨਾ-ਪੱਥਰ—ਸਲੇਟ; ਰੇਤਲਾ ਪੱਥਰ—ਸੰਗਮਰਮਰ",
-          "ਸ਼ੇਲ—ਗ੍ਰੇਨਾਈਟ; ਚੂਨਾ-ਪੱਥਰ—ਬਸਾਲਟ",
-          "ਰੇਤਲਾ ਪੱਥਰ—ਬਸਾਲਟ; ਸ਼ੇਲ—ਸੰਗਮਰਮਰ"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
         ],
-        "explanation": "ਚੂਨਾ-ਪੱਥਰ ਤੋਂ ਸੰਗਮਰਮਰ ਅਤੇ ਕੁਆਰਟਜ਼ ਵਾਲੇ ਰੇਤਲੇ ਪੱਥਰ ਤੋਂ ਕੁਆਰਟਜ਼ਾਈਟ ਬਣਦਾ ਹੈ। ਕਿਸੇ ਵਿੱਚ ਵੀ ਪੂਰਾ ਪਿਘਲਣਾ ਲਾਜ਼ਮੀ ਨਹੀਂ ਹੈ।"
+        "explanation": "ਐੱਸ-ਤਰੰਗਾਂ ਸਿਰਫ਼ ਠੋਸ ਵਿੱਚੋਂ ਲੰਘਦੀਆਂ ਹਨ। ਬਾਹਰੀ ਕੋਰ ਉੱਤੇ ਉਹਨਾਂ ਦਾ ਰੁਕ ਜਾਣਾ ਦੱਸਦਾ ਹੈ ਕਿ ਉਹ ਤਰਲ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -1118,7 +1118,7 @@
   {
     "id": "WGE-001-CP004-Q027",
     "cpId": "WGE-001-CP004",
-    "objective": "mantle-state-trap",
+    "objective": "rock-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "NCERT-INTERIOR",
@@ -1126,34 +1126,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which statement about the physical state of Earth's mantle is correct?",
+        "stem": "Consider the following statements:\nI. Igneous rocks do not contain fossils.\nII. Sedimentary rocks are found in layers.\nIII. Marble is an igneous rock.\nHow many of the above statements are correct?",
         "options": [
-          "Mostly solid, but capable of flow over long timescales",
-          "Entirely molten beneath a rigid crust",
-          "Solid in the lower mantle but entirely liquid in the upper mantle",
-          "Liquid only where it joins the outer core, with no solid-state flow"
+          "Only two",
+          "Only one",
+          "All three",
+          "None"
         ],
-        "explanation": "Mantle rock deforms slowly under high temperature and pressure. A material can be solid yet flow over geological time."
+        "explanation": "Statement III is wrong. Marble is a metamorphic rock."
       },
       "hi": {
-        "stem": "पृथ्वी के मैंटल की भौतिक अवस्था के बारे में कौन-सा कथन सही है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. आग्नेय चट्टानों में जीवाश्म नहीं मिलते।\nII. अवसादी चट्टानें परतों में मिलती हैं।\nIII. संगमरमर आग्नेय चट्टान है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "मुख्यतः ठोस, लेकिन लंबे समय में प्रवाह संभव",
-          "कठोर भूपर्पटी के नीचे पूर्णतः पिघला हुआ",
-          "निचला मैंटल ठोस, पर ऊपरी मैंटल पूर्णतः द्रव",
-          "केवल बाहरी क्रोड से सटे भाग में द्रव, ठोस अवस्था में प्रवाह नहीं"
+          "केवल दो",
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं"
         ],
-        "explanation": "उच्च ताप-दबाव में मैंटल की चट्टान धीरे विकृत होती है। ठोस पदार्थ भी भूवैज्ञानिक समय में बह सकता है।"
+        "explanation": "कथन III ग़लत है। संगमरमर कायांतरित चट्टान है।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦੇ ਮੈਂਟਲ ਦੀ ਭੌਤਿਕ ਅਵਸਥਾ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਅਗਨੀ ਚੱਟਾਨਾਂ ਵਿੱਚ ਪਥਰਾਟ ਨਹੀਂ ਮਿਲਦੇ।\nII. ਤਲਛਟੀ ਚੱਟਾਨਾਂ ਪਰਤਾਂ ਵਿੱਚ ਮਿਲਦੀਆਂ ਹਨ।\nIII. ਸੰਗਮਰਮਰ ਅਗਨੀ ਚੱਟਾਨ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਠੋਸ, ਪਰ ਲੰਮੇ ਸਮੇਂ ਵਿੱਚ ਵਹਿ ਸਕਦਾ ਹੈ",
-          "ਸਖ਼ਤ ਭੂ-ਪੇਪੜੀ ਹੇਠਾਂ ਪੂਰੀ ਤਰ੍ਹਾਂ ਪਿਘਲਿਆ ਹੋਇਆ",
-          "ਹੇਠਲਾ ਮੈਂਟਲ ਠੋਸ, ਪਰ ਉੱਪਰਲਾ ਪੂਰੀ ਤਰ੍ਹਾਂ ਤਰਲ",
-          "ਸਿਰਫ਼ ਬਾਹਰੀ ਕੇਂਦਰ ਨਾਲ ਲੱਗਦਾ ਭਾਗ ਤਰਲ, ਠੋਸ ਹਾਲਤ ਵਿੱਚ ਵਹਾਅ ਨਹੀਂ"
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਉੱਚੇ ਤਾਪ ਅਤੇ ਦਬਾਅ ਹੇਠ ਮੈਂਟਲ ਦੀ ਚੱਟਾਨ ਹੌਲੀ ਰੂਪ ਬਦਲਦੀ ਹੈ। ਠੋਸ ਪਦਾਰਥ ਵੀ ਬਹੁਤ ਲੰਮੇ ਸਮੇਂ ਵਿੱਚ ਵਹਿ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਸੰਗਮਰਮਰ ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨ ਹੈ।"
       }
     },
     "correctIndex": 0

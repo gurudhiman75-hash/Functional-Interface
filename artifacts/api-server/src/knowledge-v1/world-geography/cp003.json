@@ -2,42 +2,42 @@
   {
     "id": "WGE-001-CP003-Q001",
     "cpId": "WGE-001-CP003",
-    "objective": "rotation",
+    "objective": "rotation-period",
     "difficulty": "Easy",
     "sourceIds": [
-      "NASA-SEASONS",
+      "NASA-EARTH-FACTSHEET",
       "NASA-EARTH"
     ],
     "locales": {
       "en": {
-        "stem": "Earth's rotation takes place about:",
+        "stem": "In how much time does the Earth complete one rotation on its axis?",
         "options": [
-          "Its own axis",
-          "The Sun",
-          "The Moon",
-          "The Galactic centre"
+          "23 hours 56 minutes 4 seconds",
+          "24 hours 56 minutes 4 seconds",
+          "27 days 8 hours",
+          "365 days 6 hours"
         ],
-        "explanation": "Rotation means spinning about an axis. Earth's daily rotation produces the regular cycle of day and night."
+        "explanation": "This is called a sidereal day. In daily life it is taken as 24 hours."
       },
       "hi": {
-        "stem": "पृथ्वी का घूर्णन होता है:",
+        "stem": "पृथ्वी अपनी धुरी पर एक चक्कर कितने समय में पूरा करती है?",
         "options": [
-          "अपनी धुरी",
-          "सूर्य",
-          "चंद्रमा",
-          "आकाशगंगा का केंद्र"
+          "23 घंटे 56 मिनट 4 सेकंड",
+          "24 घंटे 56 मिनट 4 सेकंड",
+          "27 दिन 8 घंटे",
+          "365 दिन 6 घंटे"
         ],
-        "explanation": "घूर्णन का अर्थ धुरी पर घूमना है। पृथ्वी का दैनिक घूर्णन दिन-रात का नियमित चक्र बनाता है।"
+        "explanation": "इसे नाक्षत्र दिवस कहते हैं। सामान्य जीवन में इसे 24 घंटे मानते हैं।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦੀ ਘੁੰਮਣ ਗਤੀ ਹੁੰਦੀ ਹੈ:",
+        "stem": "ਧਰਤੀ ਆਪਣੀ ਧੁਰੀ ਦੁਆਲੇ ਇੱਕ ਚੱਕਰ ਕਿੰਨੇ ਸਮੇਂ ਵਿੱਚ ਪੂਰਾ ਕਰਦੀ ਹੈ?",
         "options": [
-          "ਆਪਣੀ ਧੁਰੀ",
-          "ਸੂਰਜ",
-          "ਚੰਦਰਮਾ",
-          "ਆਕਾਸ਼ਗੰਗਾ ਦਾ ਕੇਂਦਰ"
+          "23 ਘੰਟੇ 56 ਮਿੰਟ 4 ਸਕਿੰਟ",
+          "24 ਘੰਟੇ 56 ਮਿੰਟ 4 ਸਕਿੰਟ",
+          "27 ਦਿਨ 8 ਘੰਟੇ",
+          "365 ਦਿਨ 6 ਘੰਟੇ"
         ],
-        "explanation": "ਘੁੰਮਣ ਦਾ ਅਰਥ ਧੁਰੀ ਦੁਆਲੇ ਘੁੰਮਣਾ ਹੈ। ਧਰਤੀ ਦਾ ਰੋਜ਼ਾਨਾ ਘੁੰਮਣਾ ਦਿਨ-ਰਾਤ ਦਾ ਚੱਕਰ ਬਣਾਉਂਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਨੂੰ ਤਾਰਾ ਦਿਨ ਕਹਿੰਦੇ ਹਨ। ਆਮ ਜੀਵਨ ਵਿੱਚ ਇਸ ਨੂੰ 24 ਘੰਟੇ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -45,42 +45,42 @@
   {
     "id": "WGE-001-CP003-Q002",
     "cpId": "WGE-001-CP003",
-    "objective": "revolution",
+    "objective": "revolution-period",
     "difficulty": "Easy",
     "sourceIds": [
-      "NASA-SEASONS",
+      "NASA-EARTH-FACTSHEET",
       "NASA-EARTH"
     ],
     "locales": {
       "en": {
-        "stem": "Earth's revolution is its orbital motion around:",
+        "stem": "The Earth takes about how much time to complete one revolution around the Sun?",
         "options": [
-          "Sun",
-          "Moon",
-          "Venus",
-          "Jupiter"
+          "365¼ days",
+          "360 days",
+          "366½ days",
+          "354 days"
         ],
-        "explanation": "Earth travels around the Sun in an orbit. One revolution takes approximately one year."
+        "explanation": "The extra ¼ day (about 6 hours) each year is adjusted by adding one day in a leap year."
       },
       "hi": {
-        "stem": "पृथ्वी की परिक्रमण गति किसके चारों ओर होती है?",
+        "stem": "पृथ्वी सूर्य की एक परिक्रमा लगभग कितने समय में पूरी करती है?",
         "options": [
-          "सूर्य",
-          "चंद्रमा",
-          "शुक्र",
-          "बृहस्पति"
+          "365¼ दिन",
+          "360 दिन",
+          "366½ दिन",
+          "354 दिन"
         ],
-        "explanation": "पृथ्वी सूर्य के चारों ओर कक्षा में चलती है। एक परिक्रमा में लगभग एक वर्ष लगता है।"
+        "explanation": "हर वर्ष के अतिरिक्त ¼ दिन (लगभग 6 घंटे) को लीप वर्ष में एक दिन जोड़कर पूरा किया जाता है।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਆਪਣੀ ਪਰਿਕਰਮਾ ਕਿਸ ਦੇ ਦੁਆਲੇ ਕਰਦੀ ਹੈ?",
+        "stem": "ਧਰਤੀ ਸੂਰਜ ਦੀ ਇੱਕ ਪਰਿਕਰਮਾ ਲਗਭਗ ਕਿੰਨੇ ਸਮੇਂ ਵਿੱਚ ਪੂਰੀ ਕਰਦੀ ਹੈ?",
         "options": [
-          "ਸੂਰਜ",
-          "ਚੰਦਰਮਾ",
-          "ਸ਼ੁੱਕਰ",
-          "ਬ੍ਰਹਿਸਪਤੀ"
+          "365¼ ਦਿਨ",
+          "360 ਦਿਨ",
+          "366½ ਦਿਨ",
+          "354 ਦਿਨ"
         ],
-        "explanation": "ਧਰਤੀ ਸੂਰਜ ਦੇ ਦੁਆਲੇ ਪੰਧ ਵਿੱਚ ਚੱਲਦੀ ਹੈ। ਇੱਕ ਪਰਿਕਰਮਾ ਵਿੱਚ ਲਗਭਗ ਇੱਕ ਸਾਲ ਲੱਗਦਾ ਹੈ।"
+        "explanation": "ਹਰ ਸਾਲ ਦੇ ਵਾਧੂ ¼ ਦਿਨ (ਲਗਭਗ 6 ਘੰਟੇ) ਨੂੰ ਲੀਪ ਸਾਲ ਵਿੱਚ ਇੱਕ ਦਿਨ ਜੋੜ ਕੇ ਪੂਰਾ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -96,34 +96,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "In which direction does Earth rotate when viewed from above the North Pole?",
+        "stem": "In which direction does the Earth rotate on its axis?",
         "options": [
-          "Anticlockwise",
-          "Clockwise",
-          "Clockwise in June and anticlockwise in December",
-          "Anticlockwise in June and clockwise in December"
+          "West to east",
+          "East to west",
+          "North to south",
+          "South to north"
         ],
-        "explanation": "Earth rotates west to east. From above the North Pole, this appears anticlockwise."
+        "explanation": "This is why the Sun appears to rise in the east and set in the west."
       },
       "hi": {
-        "stem": "उत्तरी ध्रुव के ऊपर से देखने पर पृथ्वी किस दिशा में घूमती है?",
+        "stem": "पृथ्वी अपनी धुरी पर किस दिशा में घूमती है?",
         "options": [
-          "वामावर्त",
-          "दक्षिणावर्त",
-          "जून में दक्षिणावर्त और दिसंबर में वामावर्त",
-          "जून में वामावर्त और दिसंबर में दक्षिणावर्त"
+          "पश्चिम से पूर्व",
+          "पूर्व से पश्चिम",
+          "उत्तर से दक्षिण",
+          "दक्षिण से उत्तर"
         ],
-        "explanation": "पृथ्वी पश्चिम से पूर्व घूमती है। उत्तरी ध्रुव के ऊपर से यह वामावर्त दिखाई देता है।"
+        "explanation": "इसी कारण सूर्य पूर्व में उगता और पश्चिम में डूबता दिखाई देता है।"
       },
       "pa": {
-        "stem": "ਉੱਤਰੀ ਧਰੁਵ ਦੇ ਉੱਪਰੋਂ ਦੇਖਣ ਉੱਤੇ ਧਰਤੀ ਕਿਸ ਦਿਸ਼ਾ ਵਿੱਚ ਘੁੰਮਦੀ ਹੈ?",
+        "stem": "ਧਰਤੀ ਆਪਣੀ ਧੁਰੀ ਦੁਆਲੇ ਕਿਸ ਦਿਸ਼ਾ ਵਿੱਚ ਘੁੰਮਦੀ ਹੈ?",
         "options": [
-          "ਘੜੀ ਦੀਆਂ ਸੂਈਆਂ ਦੇ ਉਲਟ",
-          "ਘੜੀ ਦੀਆਂ ਸੂਈਆਂ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ",
-          "ਜੂਨ ਵਿੱਚ ਘੜੀ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ ਅਤੇ ਦਸੰਬਰ ਵਿੱਚ ਉਲਟ",
-          "ਜੂਨ ਵਿੱਚ ਘੜੀ ਦੀ ਦਿਸ਼ਾ ਦੇ ਉਲਟ ਅਤੇ ਦਸੰਬਰ ਵਿੱਚ ਉਸੇ ਦਿਸ਼ਾ ਵਿੱਚ"
+          "ਪੱਛਮ ਤੋਂ ਪੂਰਬ",
+          "ਪੂਰਬ ਤੋਂ ਪੱਛਮ",
+          "ਉੱਤਰ ਤੋਂ ਦੱਖਣ",
+          "ਦੱਖਣ ਤੋਂ ਉੱਤਰ"
         ],
-        "explanation": "ਧਰਤੀ ਪੱਛਮ ਤੋਂ ਪੂਰਬ ਵੱਲ ਘੁੰਮਦੀ ਹੈ। ਉੱਤਰੀ ਧਰੁਵ ਦੇ ਉੱਪਰੋਂ ਇਹ ਘੜੀ ਦੀਆਂ ਸੂਈਆਂ ਦੇ ਉਲਟ ਦਿਸਦਾ ਹੈ।"
+        "explanation": "ਇਸੇ ਕਾਰਨ ਸੂਰਜ ਪੂਰਬ ਵਿੱਚ ਚੜ੍ਹਦਾ ਅਤੇ ਪੱਛਮ ਵਿੱਚ ਛਿਪਦਾ ਦਿਸਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -139,34 +139,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "What is the main cause of the daily alternation of day and night?",
+        "stem": "What causes day and night on the Earth?",
         "options": [
-          "Earth's rotation",
-          "Earth's changing distance from the Sun",
-          "The Moon's revolution",
-          "Ocean tides"
+          "Rotation of the Earth",
+          "Revolution of the Earth",
+          "Revolution of the Moon",
+          "Tides in the oceans"
         ],
-        "explanation": "As Earth rotates, places move into and out of the sunlit half. Revolution alone does not explain the daily cycle."
+        "explanation": "As the Earth rotates, the half facing the Sun has day and the other half has night."
       },
       "hi": {
-        "stem": "दिन और रात के दैनिक बदलाव का मुख्य कारण क्या है?",
+        "stem": "पृथ्वी पर दिन और रात किस कारण होते हैं?",
         "options": [
-          "पृथ्वी का घूर्णन",
-          "सूर्य से पृथ्वी की बदलती दूरी",
-          "चंद्रमा की परिक्रमा",
-          "समुद्री ज्वार"
+          "पृथ्वी के घूर्णन से",
+          "पृथ्वी की परिक्रमा से",
+          "चंद्रमा की परिक्रमा से",
+          "महासागरों के ज्वार से"
         ],
-        "explanation": "पृथ्वी के घूमने से स्थान प्रकाशित भाग में आते-जाते हैं। केवल परिक्रमा दैनिक चक्र का कारण नहीं है।"
+        "explanation": "पृथ्वी के घूमने पर सूर्य के सामने वाले आधे भाग में दिन और दूसरे भाग में रात होती है।"
       },
       "pa": {
-        "stem": "ਦਿਨ ਅਤੇ ਰਾਤ ਦੇ ਰੋਜ਼ਾਨਾ ਬਦਲਾਅ ਦਾ ਮੁੱਖ ਕਾਰਨ ਕੀ ਹੈ?",
+        "stem": "ਧਰਤੀ ਉੱਤੇ ਦਿਨ ਅਤੇ ਰਾਤ ਕਿਸ ਕਾਰਨ ਹੁੰਦੇ ਹਨ?",
         "options": [
-          "ਧਰਤੀ ਦਾ ਆਪਣੀ ਧੁਰੀ ਦੁਆਲੇ ਘੁੰਮਣਾ",
-          "ਸੂਰਜ ਤੋਂ ਧਰਤੀ ਦੀ ਬਦਲਦੀ ਦੂਰੀ",
-          "ਚੰਦਰਮਾ ਦੀ ਪਰਿਕਰਮਾ",
-          "ਸਮੁੰਦਰੀ ਜਵਾਰ"
+          "ਧਰਤੀ ਦੇ ਧੁਰੀ ਦੁਆਲੇ ਘੁੰਮਣ ਕਾਰਨ",
+          "ਧਰਤੀ ਦੀ ਸੂਰਜ ਦੁਆਲੇ ਪਰਿਕਰਮਾ ਕਾਰਨ",
+          "ਚੰਦਰਮਾ ਦੀ ਪਰਿਕਰਮਾ ਕਾਰਨ",
+          "ਮਹਾਂਸਾਗਰਾਂ ਦੇ ਜਵਾਰ-ਭਾਟੇ ਕਾਰਨ"
         ],
-        "explanation": "ਧਰਤੀ ਦੇ ਘੁੰਮਣ ਨਾਲ ਸਥਾਨ ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਵਾਲੇ ਹਿੱਸੇ ਵਿੱਚ ਆਉਂਦੇ ਅਤੇ ਉਸ ਤੋਂ ਬਾਹਰ ਜਾਂਦੇ ਹਨ। ਕੇਵਲ ਪਰਿਕਰਮਾ ਰੋਜ਼ਾਨਾ ਚੱਕਰ ਨਹੀਂ ਬਣਾਉਂਦੀ।"
+        "explanation": "ਧਰਤੀ ਦੇ ਘੁੰਮਣ ਨਾਲ ਸੂਰਜ ਦੇ ਸਾਹਮਣੇ ਵਾਲੇ ਅੱਧੇ ਹਿੱਸੇ ਵਿੱਚ ਦਿਨ ਅਤੇ ਦੂਜੇ ਹਿੱਸੇ ਵਿੱਚ ਰਾਤ ਹੁੰਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -182,34 +182,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which two parts of Earth are separated by the circle of illumination?",
+        "stem": "The circle that separates day from night on the globe is called:",
         "options": [
-          "Day side and night side",
-          "Northern and Southern Hemispheres",
-          "Land and water",
-          "Tropical and temperate zones"
+          "Circle of illumination",
+          "Arctic Circle",
+          "Great circle",
+          "Tropic of Cancer"
         ],
-        "explanation": "It is the boundary between sunlight and darkness. Its position relative to the poles changes with the seasons."
+        "explanation": "It does not coincide with the Earth's axis because the axis is tilted."
       },
       "hi": {
-        "stem": "प्रदीप्ति वृत्त पृथ्वी के किन दो भागों को अलग करता है?",
+        "stem": "ग्लोब पर दिन और रात को अलग करने वाले वृत्त को क्या कहते हैं?",
         "options": [
-          "दिन वाला और रात वाला भाग",
-          "उत्तरी और दक्षिणी गोलार्ध",
-          "स्थल और जल",
-          "उष्ण और शीतोष्ण कटिबंध"
+          "प्रदीप्ति वृत्त",
+          "आर्कटिक वृत्त",
+          "वृहत् वृत्त",
+          "कर्क वृत्त"
         ],
-        "explanation": "यह सूर्यप्रकाश और अंधकार की सीमा है। ध्रुवों के सापेक्ष इसकी स्थिति ऋतुओं के साथ बदलती है।"
+        "explanation": "धुरी झुकी होने के कारण यह वृत्त पृथ्वी की धुरी से मेल नहीं खाता।"
       },
       "pa": {
-        "stem": "ਪ੍ਰਕਾਸ਼ ਚੱਕਰ ਧਰਤੀ ਦੇ ਕਿਹੜੇ ਦੋ ਹਿੱਸਿਆਂ ਨੂੰ ਵੱਖ ਕਰਦਾ ਹੈ?",
+        "stem": "ਗਲੋਬ ਉੱਤੇ ਦਿਨ ਅਤੇ ਰਾਤ ਨੂੰ ਵੱਖ ਕਰਨ ਵਾਲੇ ਚੱਕਰ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਦਿਨ ਵਾਲਾ ਅਤੇ ਰਾਤ ਵਾਲਾ ਹਿੱਸਾ",
-          "ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ",
-          "ਥਲ ਅਤੇ ਪਾਣੀ",
-          "ਤਪਤ ਅਤੇ ਸਮਸ਼ੀਤੋਸ਼ਣ ਖੰਡ"
+          "ਪ੍ਰਕਾਸ਼ ਚੱਕਰ",
+          "ਆਰਕਟਿਕ ਚੱਕਰ",
+          "ਮਹਾਨ ਚੱਕਰ",
+          "ਕਰਕ ਚੱਕਰ"
         ],
-        "explanation": "ਇਹ ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਅਤੇ ਹਨੇਰੇ ਵਿਚਲੀ ਹੱਦ ਹੈ। ਧਰੁਵਾਂ ਦੇ ਮੁਕਾਬਲੇ ਇਸ ਦੀ ਸਥਿਤੀ ਰੁੱਤਾਂ ਨਾਲ ਬਦਲਦੀ ਹੈ।"
+        "explanation": "ਧੁਰੀ ਝੁਕੀ ਹੋਣ ਕਾਰਨ ਇਹ ਚੱਕਰ ਧਰਤੀ ਦੀ ਧੁਰੀ ਨਾਲ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ।"
       }
     },
     "correctIndex": 0
@@ -225,34 +225,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Earth's axis is tilted by about how much from the perpendicular to its orbital plane?",
+        "stem": "The Earth's axis makes what angle with the plane of its orbit?",
         "options": [
-          "23.5°",
-          "66.5°",
+          "66½°",
+          "23½°",
           "90°",
-          "0°"
+          "45°"
         ],
-        "explanation": "The tilt from the perpendicular is about 23.5°. The angle with the orbital plane itself is about 66.5°."
+        "explanation": "The axis is tilted 23½° from the vertical, so it makes 66½° with the orbital plane."
       },
       "hi": {
-        "stem": "पृथ्वी की धुरी अपने कक्षीय तल के लंब से लगभग कितनी झुकी है?",
+        "stem": "पृथ्वी की धुरी अपने कक्षा तल के साथ कितने अंश का कोण बनाती है?",
         "options": [
-          "23.5°",
-          "66.5°",
+          "66½°",
+          "23½°",
           "90°",
-          "0°"
+          "45°"
         ],
-        "explanation": "लंब से झुकाव लगभग 23.5° है। स्वयं कक्षीय तल से धुरी का कोण लगभग 66.5° है।"
+        "explanation": "धुरी लंबवत् दिशा से 23½° झुकी है, इसलिए कक्षा तल से 66½° का कोण बनाती है।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦੀ ਧੁਰੀ ਆਪਣੇ ਪੰਧ ਦੇ ਤਲ ਉੱਤੇ ਖੜ੍ਹੇ ਲੰਬ ਤੋਂ ਲਗਭਗ ਕਿੰਨੀ ਝੁਕੀ ਹੋਈ ਹੈ?",
+        "stem": "ਧਰਤੀ ਦੀ ਧੁਰੀ ਆਪਣੇ ਪੰਧ ਦੇ ਤਲ ਨਾਲ ਕਿੰਨੇ ਡਿਗਰੀ ਦਾ ਕੋਣ ਬਣਾਉਂਦੀ ਹੈ?",
         "options": [
-          "23.5°",
-          "66.5°",
+          "66½°",
+          "23½°",
           "90°",
-          "0°"
+          "45°"
         ],
-        "explanation": "ਲੰਬ ਤੋਂ ਝੁਕਾਅ ਲਗਭਗ 23.5° ਹੈ। ਪੰਧ ਦੇ ਤਲ ਨਾਲ ਧੁਰੀ ਦਾ ਕੋਣ ਲਗਭਗ 66.5° ਹੈ।"
+        "explanation": "ਧੁਰੀ ਸਿੱਧੀ ਖੜ੍ਹੀ ਰੇਖਾ ਤੋਂ 23½° ਝੁਕੀ ਹੋਈ ਹੈ, ਇਸ ਲਈ ਪੰਧ ਦੇ ਤਲ ਨਾਲ 66½° ਦਾ ਕੋਣ ਬਣਾਉਂਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -268,34 +268,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which combination is primarily responsible for the change of seasons on Earth?",
+        "stem": "What causes the change of seasons on the Earth?",
         "options": [
-          "Axial tilt combined with revolution",
-          "Daily rotation alone",
-          "Changes in the Moon's phases",
-          "Earth being much nearer the Sun in northern summer"
+          "Revolution of the Earth and tilt of its axis",
+          "Rotation of the Earth alone",
+          "Phases of the Moon",
+          "Changes in the speed of winds"
         ],
-        "explanation": "Tilt and revolution change sunlight angle and day length through the year. Seasonal distance changes are not the main cause."
+        "explanation": "Because of the tilt, each hemisphere leans towards the Sun for one part of the year and away from it for the other."
       },
       "hi": {
-        "stem": "पृथ्वी पर ऋतु परिवर्तन का मुख्य कारण कौन-सा संयोजन है?",
+        "stem": "पृथ्वी पर ऋतुएँ किस कारण बदलती हैं?",
         "options": [
-          "धुरी का झुकाव और परिक्रमा",
-          "केवल दैनिक घूर्णन",
-          "चंद्रमा की कलाओं का बदलाव",
-          "उत्तरी गर्मियों में पृथ्वी का सूर्य के बहुत निकट होना"
+          "पृथ्वी की परिक्रमा और धुरी के झुकाव से",
+          "केवल पृथ्वी के घूर्णन से",
+          "चंद्रमा की कलाओं से",
+          "पवनों की गति बदलने से"
         ],
-        "explanation": "झुकाव और परिक्रमा वर्ष भर सूर्यकिरणों का कोण और दिन की अवधि बदलते हैं। दूरी में बदलाव मुख्य कारण नहीं है।"
+        "explanation": "झुकाव के कारण हर गोलार्ध वर्ष के एक भाग में सूर्य की ओर और दूसरे भाग में उससे दूर झुका रहता है।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਉੱਤੇ ਰੁੱਤਾਂ ਬਦਲਣ ਦਾ ਮੁੱਖ ਕਾਰਨ ਕਿਹੜਾ ਸੁਮੇਲ ਹੈ?",
+        "stem": "ਧਰਤੀ ਉੱਤੇ ਰੁੱਤਾਂ ਕਿਸ ਕਾਰਨ ਬਦਲਦੀਆਂ ਹਨ?",
         "options": [
-          "ਧੁਰੀ ਦਾ ਝੁਕਾਅ ਅਤੇ ਪਰਿਕਰਮਾ",
-          "ਕੇਵਲ ਰੋਜ਼ਾਨਾ ਘੁੰਮਣਾ",
-          "ਚੰਦਰਮਾ ਦੀਆਂ ਕਲਾਵਾਂ ਦਾ ਬਦਲਾਅ",
-          "ਉੱਤਰੀ ਗਰਮੀਆਂ ਵਿੱਚ ਧਰਤੀ ਦਾ ਸੂਰਜ ਦੇ ਬਹੁਤ ਨੇੜੇ ਹੋਣਾ"
+          "ਧਰਤੀ ਦੀ ਪਰਿਕਰਮਾ ਅਤੇ ਧੁਰੀ ਦੇ ਝੁਕਾਅ ਕਾਰਨ",
+          "ਸਿਰਫ਼ ਧਰਤੀ ਦੇ ਧੁਰੀ ਦੁਆਲੇ ਘੁੰਮਣ ਕਾਰਨ",
+          "ਚੰਦਰਮਾ ਦੀਆਂ ਕਲਾਵਾਂ ਕਾਰਨ",
+          "ਪੌਣਾਂ ਦੀ ਗਤੀ ਬਦਲਣ ਕਾਰਨ"
         ],
-        "explanation": "ਝੁਕਾਅ ਅਤੇ ਪਰਿਕਰਮਾ ਸਾਲ ਭਰ ਸੂਰਜੀ ਕਿਰਨਾਂ ਦਾ ਕੋਣ ਅਤੇ ਦਿਨ ਦੀ ਲੰਬਾਈ ਬਦਲਦੇ ਹਨ। ਦੂਰੀ ਦਾ ਬਦਲਾਅ ਮੁੱਖ ਕਾਰਨ ਨਹੀਂ ਹੈ।"
+        "explanation": "ਝੁਕਾਅ ਕਾਰਨ ਹਰ ਅਰਧ-ਗੋਲਾ ਸਾਲ ਦੇ ਇੱਕ ਹਿੱਸੇ ਵਿੱਚ ਸੂਰਜ ਵੱਲ ਅਤੇ ਦੂਜੇ ਹਿੱਸੇ ਵਿੱਚ ਉਸ ਤੋਂ ਪਰ੍ਹੇ ਝੁਕਿਆ ਰਹਿੰਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -311,34 +311,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "When it is summer in the Northern Hemisphere, which season prevails in the Southern Hemisphere?",
+        "stem": "When it is summer in the Northern Hemisphere, which season is it in the Southern Hemisphere?",
         "options": [
           "Winter",
           "Summer",
           "Spring",
           "Autumn"
         ],
-        "explanation": "One hemisphere tilts towards the Sun while the other tilts away. Their astronomical seasons are therefore opposite."
+        "explanation": "Seasons are opposite in the two hemispheres. Christmas falls in summer in Australia."
       },
       "hi": {
-        "stem": "जब उत्तरी गोलार्ध में ग्रीष्म ऋतु होती है, तब दक्षिणी गोलार्ध में कौन-सी ऋतु होती है?",
+        "stem": "जब उत्तरी गोलार्ध में गर्मी होती है, तब दक्षिणी गोलार्ध में कौन-सी ऋतु होती है?",
         "options": [
-          "शीत ऋतु",
-          "ग्रीष्म ऋतु",
-          "वसंत ऋतु",
-          "शरद ऋतु"
+          "सर्दी",
+          "गर्मी",
+          "वसंत",
+          "पतझड़"
         ],
-        "explanation": "एक गोलार्ध सूर्य की ओर और दूसरा उससे दूर झुका होता है। इसलिए दोनों की खगोलीय ऋतुएँ विपरीत होती हैं।"
+        "explanation": "दोनों गोलार्धों में ऋतुएँ विपरीत होती हैं। ऑस्ट्रेलिया में क्रिसमस गर्मियों में आता है।"
       },
       "pa": {
-        "stem": "ਜਦੋਂ ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਗਰਮੀ ਦੀ ਰੁੱਤ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਕਿਹੜੀ ਰੁੱਤ ਹੁੰਦੀ ਹੈ?",
+        "stem": "ਜਦੋਂ ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਗਰਮੀ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਕਿਹੜੀ ਰੁੱਤ ਹੁੰਦੀ ਹੈ?",
         "options": [
           "ਸਰਦੀ",
           "ਗਰਮੀ",
           "ਬਸੰਤ",
           "ਪਤਝੜ"
         ],
-        "explanation": "ਇੱਕ ਅਰਧ-ਗੋਲਾ ਸੂਰਜ ਵੱਲ ਅਤੇ ਦੂਜਾ ਉਸ ਤੋਂ ਪਰੇ ਝੁਕਿਆ ਹੁੰਦਾ ਹੈ। ਇਸ ਲਈ ਦੋਵਾਂ ਦੀਆਂ ਖਗੋਲੀ ਰੁੱਤਾਂ ਉਲਟ ਹੁੰਦੀਆਂ ਹਨ।"
+        "explanation": "ਦੋਵਾਂ ਅਰਧ-ਗੋਲਿਆਂ ਵਿੱਚ ਰੁੱਤਾਂ ਉਲਟ ਹੁੰਦੀਆਂ ਹਨ। ਆਸਟ੍ਰੇਲੀਆ ਵਿੱਚ ਕ੍ਰਿਸਮਸ ਗਰਮੀਆਂ ਵਿੱਚ ਆਉਂਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -354,34 +354,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "At the June solstice, the noon Sun is directly overhead near which parallel?",
+        "stem": "On 21 June, the Sun's rays fall vertically on which line?",
         "options": [
           "Tropic of Cancer",
           "Tropic of Capricorn",
           "Equator",
           "Arctic Circle"
         ],
-        "explanation": "At the June solstice, the subsolar point reaches about 23.5° north. This is the Tropic of Cancer."
+        "explanation": "It is the longest day in the Northern Hemisphere and the shortest in the Southern Hemisphere."
       },
       "hi": {
-        "stem": "जून अयनांत पर दोपहर का सूर्य किस अक्षांश रेखा के पास ठीक सिर के ऊपर होता है?",
+        "stem": "21 जून को सूर्य की किरणें किस रेखा पर सीधी पड़ती हैं?",
         "options": [
           "कर्क रेखा",
           "मकर रेखा",
           "भूमध्य रेखा",
           "आर्कटिक वृत्त"
         ],
-        "explanation": "जून अयनांत पर सूर्य का लंबवत बिंदु लगभग 23.5° उत्तर तक पहुँचता है। यह कर्क रेखा है।"
+        "explanation": "यह उत्तरी गोलार्ध का सबसे लंबा और दक्षिणी गोलार्ध का सबसे छोटा दिन होता है।"
       },
       "pa": {
-        "stem": "ਜੂਨ ਦੇ ਅਯਨਾਂਤ ਉੱਤੇ ਦੁਪਹਿਰ ਦਾ ਸੂਰਜ ਕਿਹੜੀ ਰੇਖਾ ਨੇੜੇ ਠੀਕ ਸਿਰ ਉੱਤੇ ਹੁੰਦਾ ਹੈ?",
+        "stem": "21 ਜੂਨ ਨੂੰ ਸੂਰਜ ਦੀਆਂ ਕਿਰਨਾਂ ਕਿਹੜੀ ਰੇਖਾ ਉੱਤੇ ਸਿੱਧੀਆਂ ਪੈਂਦੀਆਂ ਹਨ?",
         "options": [
           "ਕਰਕ ਰੇਖਾ",
           "ਮਕਰ ਰੇਖਾ",
-          "ਭੂਮੱਧ ਰੇਖਾ",
+          "ਭੂ-ਮੱਧ ਰੇਖਾ",
           "ਆਰਕਟਿਕ ਚੱਕਰ"
         ],
-        "explanation": "ਜੂਨ ਦੇ ਅਯਨਾਂਤ ਉੱਤੇ ਸੂਰਜ ਦੇ ਸਿੱਧੇ ਉੱਪਰ ਹੋਣ ਵਾਲਾ ਬਿੰਦੂ ਲਗਭਗ 23.5° ਉੱਤਰ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ। ਇਹ ਕਰਕ ਰੇਖਾ ਹੈ।"
+        "explanation": "ਇਹ ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਅਤੇ ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਦਿਨ ਹੁੰਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -397,34 +397,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "At the December solstice, the noon Sun is directly overhead near which parallel?",
+        "stem": "On 22 December, the Sun's rays fall vertically on which line?",
         "options": [
           "Tropic of Capricorn",
           "Tropic of Cancer",
           "Equator",
           "Antarctic Circle"
         ],
-        "explanation": "The subsolar point reaches about 23.5° south at the December solstice. The Southern Hemisphere is tilted towards the Sun."
+        "explanation": "It is summer in the Southern Hemisphere and winter in the Northern Hemisphere."
       },
       "hi": {
-        "stem": "दिसंबर अयनांत पर दोपहर का सूर्य किस अक्षांश रेखा के पास ठीक सिर के ऊपर होता है?",
+        "stem": "22 दिसंबर को सूर्य की किरणें किस रेखा पर सीधी पड़ती हैं?",
         "options": [
           "मकर रेखा",
           "कर्क रेखा",
           "भूमध्य रेखा",
           "अंटार्कटिक वृत्त"
         ],
-        "explanation": "दिसंबर अयनांत पर लंबवत सूर्य का बिंदु लगभग 23.5° दक्षिण पहुँचता है। दक्षिणी गोलार्ध सूर्य की ओर झुका होता है।"
+        "explanation": "इस समय दक्षिणी गोलार्ध में गर्मी और उत्तरी गोलार्ध में सर्दी होती है।"
       },
       "pa": {
-        "stem": "ਦਸੰਬਰ ਦੇ ਅਯਨਾਂਤ ਉੱਤੇ ਦੁਪਹਿਰ ਦਾ ਸੂਰਜ ਕਿਹੜੀ ਰੇਖਾ ਨੇੜੇ ਠੀਕ ਸਿਰ ਉੱਤੇ ਹੁੰਦਾ ਹੈ?",
+        "stem": "22 ਦਸੰਬਰ ਨੂੰ ਸੂਰਜ ਦੀਆਂ ਕਿਰਨਾਂ ਕਿਹੜੀ ਰੇਖਾ ਉੱਤੇ ਸਿੱਧੀਆਂ ਪੈਂਦੀਆਂ ਹਨ?",
         "options": [
           "ਮਕਰ ਰੇਖਾ",
           "ਕਰਕ ਰੇਖਾ",
-          "ਭੂਮੱਧ ਰੇਖਾ",
+          "ਭੂ-ਮੱਧ ਰੇਖਾ",
           "ਅੰਟਾਰਕਟਿਕ ਚੱਕਰ"
         ],
-        "explanation": "ਦਸੰਬਰ ਦੇ ਅਯਨਾਂਤ ਉੱਤੇ ਸਿੱਧੇ ਉੱਪਰ ਸੂਰਜ ਦਾ ਬਿੰਦੂ ਲਗਭਗ 23.5° ਦੱਖਣ ਪਹੁੰਚਦਾ ਹੈ। ਦੱਖਣੀ ਅਰਧ-ਗੋਲਾ ਸੂਰਜ ਵੱਲ ਝੁਕਿਆ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਵੇਲੇ ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਗਰਮੀ ਅਤੇ ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਸਰਦੀ ਹੁੰਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -440,34 +440,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "At an equinox, the noon Sun is directly overhead at which line?",
+        "stem": "On which dates are day and night nearly equal all over the world?",
         "options": [
-          "Equator",
-          "Tropic of Cancer",
-          "Tropic of Capricorn",
-          "Arctic Circle"
+          "21 March and 23 September",
+          "21 June and 22 December",
+          "3 January and 4 July",
+          "1 January and 31 December"
         ],
-        "explanation": "At the March and September equinoxes, solar declination is approximately zero. The overhead Sun is at the equator."
+        "explanation": "These dates are called equinoxes. The Sun's rays fall vertically on the Equator."
       },
       "hi": {
-        "stem": "विषुव पर दोपहर का सूर्य किस रेखा पर ठीक सिर के ऊपर होता है?",
+        "stem": "पूरे विश्व में दिन और रात लगभग बराबर किन तिथियों को होते हैं?",
         "options": [
-          "भूमध्य रेखा",
-          "कर्क रेखा",
-          "मकर रेखा",
-          "आर्कटिक वृत्त"
+          "21 मार्च और 23 सितंबर",
+          "21 जून और 22 दिसंबर",
+          "3 जनवरी और 4 जुलाई",
+          "1 जनवरी और 31 दिसंबर"
         ],
-        "explanation": "मार्च और सितंबर विषुव पर सूर्य का क्रांतिमान लगभग शून्य है। सूर्य भूमध्य रेखा पर लंबवत होता है।"
+        "explanation": "इन तिथियों को विषुव कहते हैं। सूर्य की किरणें भूमध्य रेखा पर सीधी पड़ती हैं।"
       },
       "pa": {
-        "stem": "ਵਿਸ਼ੂਵ ਉੱਤੇ ਦੁਪਹਿਰ ਦਾ ਸੂਰਜ ਕਿਹੜੀ ਰੇਖਾ ਉੱਤੇ ਠੀਕ ਸਿਰ ਉੱਤੇ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਸਾਰੀ ਦੁਨੀਆ ਵਿੱਚ ਦਿਨ ਅਤੇ ਰਾਤ ਲਗਭਗ ਬਰਾਬਰ ਕਿਹੜੀਆਂ ਤਾਰੀਖ਼ਾਂ ਨੂੰ ਹੁੰਦੇ ਹਨ?",
         "options": [
-          "ਭੂਮੱਧ ਰੇਖਾ",
-          "ਕਰਕ ਰੇਖਾ",
-          "ਮਕਰ ਰੇਖਾ",
-          "ਆਰਕਟਿਕ ਚੱਕਰ"
+          "21 ਮਾਰਚ ਅਤੇ 23 ਸਤੰਬਰ",
+          "21 ਜੂਨ ਅਤੇ 22 ਦਸੰਬਰ",
+          "3 ਜਨਵਰੀ ਅਤੇ 4 ਜੁਲਾਈ",
+          "1 ਜਨਵਰੀ ਅਤੇ 31 ਦਸੰਬਰ"
         ],
-        "explanation": "ਮਾਰਚ ਅਤੇ ਸਤੰਬਰ ਦੇ ਵਿਸ਼ੂਵ ਉੱਤੇ ਸੂਰਜ ਦਾ ਝੁਕਾਅ ਲਗਭਗ ਸਿਫ਼ਰ ਹੁੰਦਾ ਹੈ। ਸੂਰਜ ਭੂਮੱਧ ਰੇਖਾ ਉੱਤੇ ਸਿੱਧਾ ਉੱਪਰ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਇਹਨਾਂ ਨੂੰ ਬਰਾਬਰ ਦਿਨ-ਰਾਤ (ਵਿਸ਼ੂਵ) ਕਹਿੰਦੇ ਹਨ। ਸੂਰਜ ਦੀਆਂ ਕਿਰਨਾਂ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਸਿੱਧੀਆਂ ਪੈਂਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -475,7 +475,7 @@
   {
     "id": "WGE-001-CP003-Q012",
     "cpId": "WGE-001-CP003",
-    "objective": "equinox-daylength",
+    "objective": "equator-day-length",
     "difficulty": "Medium",
     "sourceIds": [
       "NASA-SEASONS",
@@ -483,34 +483,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which statement about day and night at an equinox is correct?",
+        "stem": "At which place are day and night nearly equal throughout the year?",
         "options": [
-          "Day and night are approximately equal",
-          "Daylight is longest in both hemispheres",
-          "Night is longest in both hemispheres",
-          "One hemisphere has continuous daylight"
+          "Equator",
+          "North Pole",
+          "Tropic of Cancer",
+          "Arctic Circle"
         ],
-        "explanation": "Refraction and the Sun's visible disc make observed daylight differ slightly from 12 hours. 'Approximately equal' avoids a false absolute."
+        "explanation": "The difference between day and night increases as one moves from the Equator towards the poles."
       },
       "hi": {
-        "stem": "विषुव के समय दिन और रात के बारे में कौन-सा कथन सही है?",
+        "stem": "किस स्थान पर पूरे वर्ष दिन और रात लगभग बराबर होते हैं?",
         "options": [
-          "दिन और रात लगभग बराबर होते हैं",
-          "दोनों गोलार्धों में दिन सबसे लंबा होता है",
-          "दोनों गोलार्धों में रात सबसे लंबी होती है",
-          "एक गोलार्ध में लगातार दिन रहता है"
+          "भूमध्य रेखा पर",
+          "उत्तरी ध्रुव पर",
+          "कर्क रेखा पर",
+          "आर्कटिक वृत्त पर"
         ],
-        "explanation": "अपवर्तन और सूर्य के दृश्य चक्र के कारण वास्तविक दिन की अवधि 12 घंटे से कुछ अलग होती है। इसलिए ‘लगभग बराबर’ सही है।"
+        "explanation": "भूमध्य रेखा से ध्रुवों की ओर जाने पर दिन और रात का अंतर बढ़ता जाता है।"
       },
       "pa": {
-        "stem": "ਵਿਸ਼ੁਵ ਵੇਲੇ ਦਿਨ ਅਤੇ ਰਾਤ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+        "stem": "ਕਿਹੜੀ ਥਾਂ ਉੱਤੇ ਸਾਰਾ ਸਾਲ ਦਿਨ ਅਤੇ ਰਾਤ ਲਗਭਗ ਬਰਾਬਰ ਹੁੰਦੇ ਹਨ?",
         "options": [
-          "ਦਿਨ ਅਤੇ ਰਾਤ ਲਗਭਗ ਬਰਾਬਰ ਹੁੰਦੇ ਹਨ",
-          "ਦੋਵੇਂ ਅਰਧ-ਗੋਲਿਆਂ ਵਿੱਚ ਦਿਨ ਸਭ ਤੋਂ ਲੰਮਾ ਹੁੰਦਾ ਹੈ",
-          "ਦੋਵੇਂ ਅਰਧ-ਗੋਲਿਆਂ ਵਿੱਚ ਰਾਤ ਸਭ ਤੋਂ ਲੰਮੀ ਹੁੰਦੀ ਹੈ",
-          "ਇੱਕ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਲਗਾਤਾਰ ਦਿਨ ਰਹਿੰਦਾ ਹੈ"
+          "ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ",
+          "ਉੱਤਰੀ ਧਰੁਵ ਉੱਤੇ",
+          "ਕਰਕ ਰੇਖਾ ਉੱਤੇ",
+          "ਆਰਕਟਿਕ ਚੱਕਰ ਉੱਤੇ"
         ],
-        "explanation": "ਅਪਵਰਤਨ ਅਤੇ ਸੂਰਜ ਦੇ ਦਿਸਦੇ ਚੱਕਰ ਕਾਰਨ ਅਸਲ ਦਿਨ ਦੀ ਲੰਬਾਈ 12 ਘੰਟਿਆਂ ਤੋਂ ਕੁਝ ਵੱਖ ਹੁੰਦੀ ਹੈ। ਇਸ ਲਈ ‘ਲਗਭਗ ਬਰਾਬਰ’ ਸਹੀ ਹੈ।"
+        "explanation": "ਭੂ-ਮੱਧ ਰੇਖਾ ਤੋਂ ਧਰੁਵਾਂ ਵੱਲ ਜਾਣ ’ਤੇ ਦਿਨ ਅਤੇ ਰਾਤ ਦਾ ਫ਼ਰਕ ਵਧਦਾ ਜਾਂਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -518,7 +518,7 @@
   {
     "id": "WGE-001-CP003-Q013",
     "cpId": "WGE-001-CP003",
-    "objective": "northern-longest-day",
+    "objective": "leap-year-divisibility",
     "difficulty": "Medium",
     "sourceIds": [
       "NASA-SEASONS",
@@ -526,34 +526,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "A city at 45° N has its longest daylight near the:",
+        "stem": "Which of the following is a leap year?",
         "options": [
-          "June solstice",
-          "December solstice",
-          "March equinox",
-          "September equinox"
+          "2000",
+          "1900",
+          "1800",
+          "2100"
         ],
-        "explanation": "The Northern Hemisphere is tilted most towards the Sun near the June solstice. Its mid-latitudes then have their longest daylight."
+        "explanation": "A century year is a leap year only if it is divisible by 400."
       },
       "hi": {
-        "stem": "45° उत्तरी अक्षांश पर स्थित नगर में दिन की अवधि सबसे अधिक किस समय होती है?",
+        "stem": "निम्नलिखित में से कौन-सा वर्ष लीप वर्ष है?",
         "options": [
-          "जून अयनांत",
-          "दिसंबर अयनांत",
-          "मार्च विषुव",
-          "सितंबर विषुव"
+          "2000",
+          "1900",
+          "1800",
+          "2100"
         ],
-        "explanation": "जून अयनांत के पास उत्तरी गोलार्ध सूर्य की ओर सबसे अधिक झुका होता है। मध्य अक्षांशों पर तब दिन सबसे लंबा होता है।"
+        "explanation": "शताब्दी वर्ष तभी लीप वर्ष होता है जब वह 400 से विभाजित हो।"
       },
       "pa": {
-        "stem": "45° ਉੱਤਰੀ ਵਿਥਕਾਰ ਉੱਤੇ ਸਥਿਤ ਸ਼ਹਿਰ ਵਿੱਚ ਦਿਨ ਸਭ ਤੋਂ ਲੰਮਾ ਕਦੋਂ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸਾਲ ਲੀਪ ਸਾਲ ਹੈ?",
         "options": [
-          "ਜੂਨ ਅਯਨਾਂਤ",
-          "ਦਸੰਬਰ ਅਯਨਾਂਤ",
-          "ਮਾਰਚ ਵਿਸ਼ੂਵ",
-          "ਸਤੰਬਰ ਵਿਸ਼ੂਵ"
+          "2000",
+          "1900",
+          "1800",
+          "2100"
         ],
-        "explanation": "ਜੂਨ ਅਯਨਾਂਤ ਨੇੜੇ ਉੱਤਰੀ ਅਰਧ-ਗੋਲਾ ਸੂਰਜ ਵੱਲ ਸਭ ਤੋਂ ਵੱਧ ਝੁਕਿਆ ਹੁੰਦਾ ਹੈ। ਮੱਧ ਵਿਥਕਾਰਾਂ ਉੱਤੇ ਉਦੋਂ ਦਿਨ ਸਭ ਤੋਂ ਲੰਮਾ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਸਦੀ ਵਾਲਾ ਸਾਲ ਤਦ ਹੀ ਲੀਪ ਸਾਲ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਉਹ 400 ਨਾਲ ਵੰਡਿਆ ਜਾਵੇ।"
       }
     },
     "correctIndex": 0
@@ -569,34 +569,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "A city at 45° S has its longest daylight near the:",
+        "stem": "Which is the longest day in the Southern Hemisphere?",
         "options": [
-          "December solstice",
-          "June solstice",
-          "March equinox",
-          "September equinox"
+          "22 December",
+          "21 June",
+          "21 March",
+          "23 September"
         ],
-        "explanation": "The Southern Hemisphere faces more directly towards the Sun near the December solstice. Daylight duration reaches its annual maximum there."
+        "explanation": "The Southern Hemisphere is then tilted towards the Sun."
       },
       "hi": {
-        "stem": "45° दक्षिणी अक्षांश पर स्थित नगर में दिन की अवधि सबसे अधिक किस समय होती है?",
+        "stem": "दक्षिणी गोलार्ध का सबसे लंबा दिन कौन-सा है?",
         "options": [
-          "दिसंबर अयनांत",
-          "जून अयनांत",
-          "मार्च विषुव",
-          "सितंबर विषुव"
+          "22 दिसंबर",
+          "21 जून",
+          "21 मार्च",
+          "23 सितंबर"
         ],
-        "explanation": "दिसंबर अयनांत के पास दक्षिणी गोलार्ध सूर्य की ओर झुकता है। वहाँ दिन की अवधि वार्षिक अधिकतम होती है।"
+        "explanation": "उस समय दक्षिणी गोलार्ध सूर्य की ओर झुका होता है।"
       },
       "pa": {
-        "stem": "45° ਦੱਖਣੀ ਵਿਥਕਾਰ ਉੱਤੇ ਸਥਿਤ ਸ਼ਹਿਰ ਵਿੱਚ ਦਿਨ ਸਭ ਤੋਂ ਲੰਮਾ ਕਦੋਂ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਿਨ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਦਸੰਬਰ ਅਯਨਾਂਤ",
-          "ਜੂਨ ਅਯਨਾਂਤ",
-          "ਮਾਰਚ ਵਿਸ਼ੂਵ",
-          "ਸਤੰਬਰ ਵਿਸ਼ੂਵ"
+          "22 ਦਸੰਬਰ",
+          "21 ਜੂਨ",
+          "21 ਮਾਰਚ",
+          "23 ਸਤੰਬਰ"
         ],
-        "explanation": "ਦਸੰਬਰ ਅਯਨਾਂਤ ਨੇੜੇ ਦੱਖਣੀ ਅਰਧ-ਗੋਲਾ ਸੂਰਜ ਵੱਲ ਝੁਕਦਾ ਹੈ। ਉੱਥੇ ਦਿਨ ਦੀ ਲੰਬਾਈ ਸਾਲ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ।"
+        "explanation": "ਉਸ ਵੇਲੇ ਦੱਖਣੀ ਅਰਧ-ਗੋਲਾ ਸੂਰਜ ਵੱਲ ਝੁਕਿਆ ਹੁੰਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -604,7 +604,7 @@
   {
     "id": "WGE-001-CP003-Q015",
     "cpId": "WGE-001-CP003",
-    "objective": "north-polar-day",
+    "objective": "midnight-sun-land",
     "difficulty": "Medium",
     "sourceIds": [
       "NASA-SEASONS",
@@ -612,34 +612,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which condition occurs at 80° N around the June solstice?",
+        "stem": "Which country is known as the 'Land of the Midnight Sun'?",
         "options": [
-          "Continuous daylight for at least 24 hours",
-          "Continuous darkness for at least 24 hours",
-          "Approximately twelve hours each of day and night",
-          "The noon Sun directly overhead"
+          "Norway",
+          "Japan",
+          "Brazil",
+          "Egypt"
         ],
-        "explanation": "The northern polar region is tilted towards the Sun. Locations sufficiently poleward remain in sunlight through a full rotation."
+        "explanation": "Northern Norway lies beyond the Arctic Circle, where the Sun does not set for some weeks in summer."
       },
       "hi": {
-        "stem": "जून अयनांत के आसपास 80° उत्तरी अक्षांश पर कौन-सी स्थिति होती है?",
+        "stem": "‘मध्यरात्रि के सूर्य का देश’ किसे कहते हैं?",
         "options": [
-          "कम-से-कम 24 घंटे लगातार दिन",
-          "कम-से-कम 24 घंटे लगातार अंधकार",
-          "दिन और रात लगभग बारह-बारह घंटे",
-          "दोपहर का सूर्य ठीक सिर के ऊपर"
+          "नॉर्वे",
+          "जापान",
+          "ब्राज़ील",
+          "मिस्र"
         ],
-        "explanation": "उत्तरी ध्रुवीय क्षेत्र सूर्य की ओर झुका होता है। पर्याप्त उत्तर के स्थान पूरे घूर्णन के दौरान प्रकाश में रहते हैं।"
+        "explanation": "उत्तरी नॉर्वे आर्कटिक वृत्त के पार है, जहाँ गर्मियों में कुछ सप्ताह सूर्य नहीं डूबता।"
       },
       "pa": {
-        "stem": "ਜੂਨ ਦੇ ਅਯਨਾਂਤ ਨੇੜੇ 80° ਉੱਤਰੀ ਵਿਥਕਾਰ ਉੱਤੇ ਕਿਹੜੀ ਸਥਿਤੀ ਹੁੰਦੀ ਹੈ?",
+        "stem": "‘ਅੱਧੀ ਰਾਤ ਦੇ ਸੂਰਜ ਦਾ ਦੇਸ਼’ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਘੱਟੋ-ਘੱਟ 24 ਘੰਟੇ ਲਗਾਤਾਰ ਦਿਨ",
-          "ਘੱਟੋ-ਘੱਟ 24 ਘੰਟੇ ਲਗਾਤਾਰ ਹਨੇਰਾ",
-          "ਦਿਨ ਅਤੇ ਰਾਤ ਲਗਭਗ ਬਾਰਾਂ-ਬਾਰਾਂ ਘੰਟੇ",
-          "ਦੁਪਹਿਰ ਦਾ ਸੂਰਜ ਸਿਰ ਦੇ ਠੀਕ ਉੱਪਰ"
+          "ਨਾਰਵੇ",
+          "ਜਪਾਨ",
+          "ਬ੍ਰਾਜ਼ੀਲ",
+          "ਮਿਸਰ"
         ],
-        "explanation": "ਉੱਤਰੀ ਧਰੁਵੀ ਖੇਤਰ ਸੂਰਜ ਵੱਲ ਝੁਕਿਆ ਹੁੰਦਾ ਹੈ। ਕਾਫ਼ੀ ਉੱਤਰ ਦੇ ਸਥਾਨ ਪੂਰੇ ਚੱਕਰ ਦੌਰਾਨ ਰੌਸ਼ਨੀ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ।"
+        "explanation": "ਉੱਤਰੀ ਨਾਰਵੇ ਆਰਕਟਿਕ ਚੱਕਰ ਤੋਂ ਪਾਰ ਹੈ, ਜਿੱਥੇ ਗਰਮੀਆਂ ਵਿੱਚ ਕੁਝ ਹਫ਼ਤੇ ਸੂਰਜ ਨਹੀਂ ਛਿਪਦਾ।"
       }
     },
     "correctIndex": 0
@@ -647,7 +647,7 @@
   {
     "id": "WGE-001-CP003-Q016",
     "cpId": "WGE-001-CP003",
-    "objective": "polar-night",
+    "objective": "polar-day-length",
     "difficulty": "Medium",
     "sourceIds": [
       "NASA-SEASONS",
@@ -655,34 +655,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which condition occurs at 80° N around the December solstice?",
+        "stem": "For about how long does daylight last continuously at the North Pole?",
         "options": [
-          "The Sun remains below the horizon for at least 24 hours",
-          "The Sun remains above the horizon for at least 24 hours",
-          "Day and night are approximately twelve hours each",
-          "The noon Sun is directly overhead"
+          "6 months",
+          "24 hours",
+          "1 month",
+          "12 months"
         ],
-        "explanation": "The northern polar region tilts away from the Sun. Polar night means the Sun does not rise, though twilight may occur."
+        "explanation": "The North Pole has about six months of day and six months of night because the axis is tilted."
       },
       "hi": {
-        "stem": "दिसंबर अयनांत के आसपास 80° उत्तरी अक्षांश पर कौन-सी स्थिति होती है?",
+        "stem": "उत्तरी ध्रुव पर लगातार दिन लगभग कितने समय तक रहता है?",
         "options": [
-          "सूर्य कम-से-कम 24 घंटे क्षितिज के नीचे रहता है",
-          "सूर्य कम-से-कम 24 घंटे क्षितिज के ऊपर रहता है",
-          "दिन और रात लगभग बारह-बारह घंटे होते हैं",
-          "दोपहर का सूर्य ठीक सिर के ऊपर होता है"
+          "6 महीने",
+          "24 घंटे",
+          "1 महीना",
+          "12 महीने"
         ],
-        "explanation": "उत्तरी ध्रुवीय क्षेत्र सूर्य से दूर झुका होता है। ध्रुवीय रात में सूर्य नहीं उगता, हालाँकि धुँधला प्रकाश हो सकता है।"
+        "explanation": "धुरी के झुकाव के कारण उत्तरी ध्रुव पर लगभग छह महीने दिन और छह महीने रात रहती है।"
       },
       "pa": {
-        "stem": "ਦਸੰਬਰ ਦੇ ਅਯਨਾਂਤ ਨੇੜੇ 80° ਉੱਤਰੀ ਵਿਥਕਾਰ ਉੱਤੇ ਕਿਹੜੀ ਸਥਿਤੀ ਹੁੰਦੀ ਹੈ?",
+        "stem": "ਉੱਤਰੀ ਧਰੁਵ ਉੱਤੇ ਲਗਾਤਾਰ ਦਿਨ ਲਗਭਗ ਕਿੰਨਾ ਸਮਾਂ ਰਹਿੰਦਾ ਹੈ?",
         "options": [
-          "ਸੂਰਜ ਘੱਟੋ-ਘੱਟ 24 ਘੰਟੇ ਦਿਸਹੱਦੇ ਤੋਂ ਹੇਠਾਂ ਰਹਿੰਦਾ ਹੈ",
-          "ਸੂਰਜ ਘੱਟੋ-ਘੱਟ 24 ਘੰਟੇ ਦਿਸਹੱਦੇ ਤੋਂ ਉੱਪਰ ਰਹਿੰਦਾ ਹੈ",
-          "ਦਿਨ ਅਤੇ ਰਾਤ ਲਗਭਗ ਬਾਰਾਂ-ਬਾਰਾਂ ਘੰਟੇ ਹੁੰਦੇ ਹਨ",
-          "ਦੁਪਹਿਰ ਦਾ ਸੂਰਜ ਸਿਰ ਦੇ ਠੀਕ ਉੱਪਰ ਹੁੰਦਾ ਹੈ"
+          "6 ਮਹੀਨੇ",
+          "24 ਘੰਟੇ",
+          "1 ਮਹੀਨਾ",
+          "12 ਮਹੀਨੇ"
         ],
-        "explanation": "ਉੱਤਰੀ ਧਰੁਵੀ ਖੇਤਰ ਸੂਰਜ ਤੋਂ ਪਰੇ ਝੁਕਿਆ ਹੁੰਦਾ ਹੈ। ਧਰੁਵੀ ਰਾਤ ਵਿੱਚ ਸੂਰਜ ਨਹੀਂ ਚੜ੍ਹਦਾ, ਭਾਵੇਂ ਹਲਕੀ ਰੌਸ਼ਨੀ ਹੋ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਧੁਰੀ ਦੇ ਝੁਕਾਅ ਕਾਰਨ ਉੱਤਰੀ ਧਰੁਵ ਉੱਤੇ ਲਗਭਗ ਛੇ ਮਹੀਨੇ ਦਿਨ ਅਤੇ ਛੇ ਮਹੀਨੇ ਰਾਤ ਰਹਿੰਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -698,34 +698,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "In which region can the noon Sun appear directly overhead?",
+        "stem": "At which of these cities can the Sun never be exactly overhead at noon?",
         "options": [
-          "Between the two tropics, including their boundaries",
-          "Between the Tropic of Cancer and the Arctic Circle",
-          "Between the Tropic of Capricorn and the Antarctic Circle",
-          "Between either polar circle and its pole"
+          "Delhi",
+          "Singapore",
+          "Mumbai",
+          "Chennai"
         ],
-        "explanation": "The subsolar point moves between about 23.5° N and 23.5° S. It does not reach temperate or polar latitudes."
+        "explanation": "The Sun is overhead only between 23½° N and 23½° S. Delhi, at about 28½° N, lies outside these limits."
       },
       "hi": {
-        "stem": "किस क्षेत्र में दोपहर का सूर्य ठीक सिर के ऊपर आ सकता है?",
+        "stem": "इनमें से किस शहर में दोपहर का सूर्य कभी ठीक सिर के ऊपर नहीं आ सकता?",
         "options": [
-          "दोनों उष्णकटिबंधीय रेखाओं के बीच, उनकी सीमाओं सहित",
-          "कर्क रेखा और आर्कटिक वृत्त के बीच",
-          "मकर रेखा और अंटार्कटिक वृत्त के बीच",
-          "किसी ध्रुवीय वृत्त और संबंधित ध्रुव के बीच"
+          "दिल्ली",
+          "सिंगापुर",
+          "मुंबई",
+          "चेन्नई"
         ],
-        "explanation": "लंबवत सूर्य का बिंदु लगभग 23.5° उत्तर और 23.5° दक्षिण के बीच चलता है। यह शीतोष्ण या ध्रुवीय अक्षांशों तक नहीं पहुँचता।"
+        "explanation": "सूर्य केवल 23½° उत्तर और 23½° दक्षिण के बीच सिर के ऊपर आता है। दिल्ली लगभग 28½° उत्तर पर, इस सीमा से बाहर है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੇ ਖੇਤਰ ਵਿੱਚ ਦੁਪਹਿਰ ਦਾ ਸੂਰਜ ਸਿਰ ਦੇ ਠੀਕ ਉੱਪਰ ਆ ਸਕਦਾ ਹੈ?",
+        "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਦੁਪਹਿਰ ਦਾ ਸੂਰਜ ਕਦੇ ਬਿਲਕੁਲ ਸਿਰ ਉੱਤੇ ਨਹੀਂ ਆ ਸਕਦਾ?",
         "options": [
-          "ਦੋਵੇਂ ਖੰਡੀ ਰੇਖਾਵਾਂ ਦੇ ਵਿਚਕਾਰ, ਉਨ੍ਹਾਂ ਦੀਆਂ ਹੱਦਾਂ ਸਮੇਤ",
-          "ਕਰਕ ਰੇਖਾ ਅਤੇ ਆਰਕਟਿਕ ਚੱਕਰ ਵਿਚਕਾਰ",
-          "ਮਕਰ ਰੇਖਾ ਅਤੇ ਅੰਟਾਰਕਟਿਕ ਚੱਕਰ ਵਿਚਕਾਰ",
-          "ਕਿਸੇ ਧਰੁਵੀ ਚੱਕਰ ਅਤੇ ਉਸ ਦੇ ਧਰੁਵ ਵਿਚਕਾਰ"
+          "ਦਿੱਲੀ",
+          "ਸਿੰਗਾਪੁਰ",
+          "ਮੁੰਬਈ",
+          "ਚੇਨਈ"
         ],
-        "explanation": "ਸਿੱਧੇ ਉੱਪਰ ਸੂਰਜ ਦਾ ਬਿੰਦੂ ਲਗਭਗ 23.5° ਉੱਤਰ ਅਤੇ 23.5° ਦੱਖਣ ਵਿਚਕਾਰ ਚੱਲਦਾ ਹੈ। ਇਹ ਸਮਸ਼ੀਤੋਸ਼ਣ ਜਾਂ ਧਰੁਵੀ ਵਿਥਕਾਰਾਂ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚਦਾ।"
+        "explanation": "ਸੂਰਜ ਸਿਰਫ਼ 23½° ਉੱਤਰ ਅਤੇ 23½° ਦੱਖਣ ਵਿਚਕਾਰ ਸਿਰ ਉੱਤੇ ਆਉਂਦਾ ਹੈ। ਦਿੱਲੀ ਲਗਭਗ 28½° ਉੱਤਰ ਉੱਤੇ, ਇਸ ਹੱਦ ਤੋਂ ਬਾਹਰ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -733,7 +733,7 @@
   {
     "id": "WGE-001-CP003-Q018",
     "cpId": "WGE-001-CP003",
-    "objective": "sunrise-apparent-motion",
+    "objective": "solar-eclipse-day",
     "difficulty": "Easy",
     "sourceIds": [
       "NASA-SEASONS",
@@ -741,34 +741,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Why does the Sun appear to move from east to west across the sky each day?",
+        "stem": "A solar eclipse can occur only on which day?",
         "options": [
-          "Earth rotates from west to east",
-          "Earth rotates from east to west",
-          "Earth revolves around the Sun once each day",
-          "Earth changes its axial tilt each day"
+          "New Moon day",
+          "Full Moon day",
+          "Any day of the month",
+          "First quarter day"
         ],
-        "explanation": "The apparent daily motion is opposite Earth's rotation. It is not a daily orbit of the Sun around Earth."
+        "explanation": "On New Moon day the Moon can come between the Sun and the Earth."
       },
       "hi": {
-        "stem": "सूर्य प्रतिदिन आकाश में पूर्व से पश्चिम जाता क्यों दिखाई देता है?",
+        "stem": "सूर्य ग्रहण केवल किस दिन हो सकता है?",
         "options": [
-          "पृथ्वी पश्चिम से पूर्व की ओर घूमती है",
-          "पृथ्वी पूर्व से पश्चिम की ओर घूमती है",
-          "पृथ्वी प्रतिदिन सूर्य की एक परिक्रमा करती है",
-          "पृथ्वी की धुरी का झुकाव प्रतिदिन बदलता है"
+          "अमावस्या को",
+          "पूर्णिमा को",
+          "महीने के किसी भी दिन",
+          "अष्टमी को"
         ],
-        "explanation": "सूर्य की दिखाई देने वाली दैनिक गति पृथ्वी के घूर्णन के विपरीत है। यह सूर्य की पृथ्वी के चारों ओर दैनिक परिक्रमा नहीं है।"
+        "explanation": "अमावस्या को चंद्रमा सूर्य और पृथ्वी के बीच आ सकता है।"
       },
       "pa": {
-        "stem": "ਸੂਰਜ ਹਰ ਰੋਜ਼ ਅਸਮਾਨ ਵਿੱਚ ਪੂਰਬ ਤੋਂ ਪੱਛਮ ਵੱਲ ਜਾਂਦਾ ਕਿਉਂ ਦਿਸਦਾ ਹੈ?",
+        "stem": "ਸੂਰਜ ਗ੍ਰਹਿਣ ਸਿਰਫ਼ ਕਿਸ ਦਿਨ ਲੱਗ ਸਕਦਾ ਹੈ?",
         "options": [
-          "ਧਰਤੀ ਪੱਛਮ ਤੋਂ ਪੂਰਬ ਵੱਲ ਘੁੰਮਦੀ ਹੈ",
-          "ਧਰਤੀ ਪੂਰਬ ਤੋਂ ਪੱਛਮ ਵੱਲ ਘੁੰਮਦੀ ਹੈ",
-          "ਧਰਤੀ ਹਰ ਰੋਜ਼ ਸੂਰਜ ਦੀ ਇੱਕ ਪਰਿਕਰਮਾ ਕਰਦੀ ਹੈ",
-          "ਧਰਤੀ ਦੀ ਧੁਰੀ ਦਾ ਝੁਕਾਅ ਹਰ ਰੋਜ਼ ਬਦਲਦਾ ਹੈ"
+          "ਮੱਸਿਆ ਨੂੰ",
+          "ਪੁੰਨਿਆ ਨੂੰ",
+          "ਮਹੀਨੇ ਦੇ ਕਿਸੇ ਵੀ ਦਿਨ",
+          "ਅਸ਼ਟਮੀ ਨੂੰ"
         ],
-        "explanation": "ਸੂਰਜ ਦੀ ਦਿਸਦੀ ਰੋਜ਼ਾਨਾ ਗਤੀ ਧਰਤੀ ਦੇ ਘੁੰਮਣ ਤੋਂ ਉਲਟ ਹੈ। ਇਹ ਸੂਰਜ ਦੀ ਧਰਤੀ ਦੁਆਲੇ ਰੋਜ਼ਾਨਾ ਪਰਿਕਰਮਾ ਨਹੀਂ ਹੈ।"
+        "explanation": "ਮੱਸਿਆ ਨੂੰ ਚੰਦਰਮਾ ਸੂਰਜ ਅਤੇ ਧਰਤੀ ਦੇ ਵਿਚਕਾਰ ਆ ਸਕਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -776,42 +776,42 @@
   {
     "id": "WGE-001-CP003-Q019",
     "cpId": "WGE-001-CP003",
-    "objective": "perihelion-season-trap",
+    "objective": "perihelion-winter",
     "difficulty": "Hard",
     "sourceIds": [
-      "NASA-SEASONS",
+      "NASA-EARTH-FACTSHEET",
       "NASA-EARTH"
     ],
     "locales": {
       "en": {
-        "stem": "Earth is nearest to the Sun in early January, yet the Northern Hemisphere experiences winter. Which conclusion follows?",
+        "stem": "Assertion (A): The Northern Hemisphere has winter in January even though the Earth is then nearest to the Sun.\nReason (R): Seasons depend mainly on the tilt of the Earth's axis and not on its distance from the Sun.",
         "options": [
-          "Distance from the Sun is not the main cause of seasons",
-          "Winter is caused by being farthest from the Sun",
-          "Axial tilt has no effect",
-          "Both hemispheres must have summer in January"
+          "Both A and R are true, and R explains A",
+          "Both A and R are true, but R does not explain A",
+          "A is true, but R is false",
+          "A is false, but R is true"
         ],
-        "explanation": "Northern winter occurs despite the smaller Earth–Sun distance. Axial tilt gives shorter days and lower solar angles in the north."
+        "explanation": "In January the Northern Hemisphere is tilted away from the Sun. So it gets slanting rays and shorter days."
       },
       "hi": {
-        "stem": "जनवरी के आरंभ में पृथ्वी सूर्य के सबसे निकट होती है, फिर भी उत्तरी गोलार्ध में शीत ऋतु होती है। इससे क्या निष्कर्ष निकलता है?",
+        "stem": "अभिकथन (A): जनवरी में पृथ्वी सूर्य के सबसे निकट होती है, फिर भी उत्तरी गोलार्ध में सर्दी होती है।\nकारण (R): ऋतुएँ मुख्यतः पृथ्वी की धुरी के झुकाव पर निर्भर हैं, सूर्य से दूरी पर नहीं।",
         "options": [
-          "सूर्य से दूरी ऋतुओं का मुख्य कारण नहीं है",
-          "सूर्य से सबसे दूर होना सर्दी का कारण है",
-          "धुरी के झुकाव का असर नहीं है",
-          "जनवरी में दोनों गोलार्धों में गर्मी होनी चाहिए"
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A सही है, पर R ग़लत है",
+          "A ग़लत है, पर R सही है"
         ],
-        "explanation": "कम पृथ्वी-सूर्य दूरी के बावजूद उत्तर में सर्दी होती है। धुरी का झुकाव वहाँ छोटे दिन और कम ऊँचाई वाला सूर्य देता है।"
+        "explanation": "जनवरी में उत्तरी गोलार्ध सूर्य से दूर झुका होता है। इसलिए वहाँ किरणें तिरछी और दिन छोटे होते हैं।"
       },
       "pa": {
-        "stem": "ਜਨਵਰੀ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਧਰਤੀ ਸੂਰਜ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਹੁੰਦੀ ਹੈ, ਫਿਰ ਵੀ ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਸਰਦੀ ਹੁੰਦੀ ਹੈ। ਇਸ ਤੋਂ ਕੀ ਸਿੱਟਾ ਨਿਕਲਦਾ ਹੈ?",
+        "stem": "ਕਥਨ (A): ਜਨਵਰੀ ਵਿੱਚ ਧਰਤੀ ਸੂਰਜ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਹੁੰਦੀ ਹੈ, ਫਿਰ ਵੀ ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਸਰਦੀ ਹੁੰਦੀ ਹੈ।\nਕਾਰਨ (R): ਰੁੱਤਾਂ ਮੁੱਖ ਤੌਰ ’ਤੇ ਧਰਤੀ ਦੀ ਧੁਰੀ ਦੇ ਝੁਕਾਅ ਉੱਤੇ ਨਿਰਭਰ ਹਨ, ਸੂਰਜ ਤੋਂ ਦੂਰੀ ਉੱਤੇ ਨਹੀਂ।",
         "options": [
-          "ਸੂਰਜ ਤੋਂ ਦੂਰੀ ਰੁੱਤਾਂ ਦਾ ਮੁੱਖ ਕਾਰਨ ਨਹੀਂ ਹੈ",
-          "ਸੂਰਜ ਤੋਂ ਸਭ ਤੋਂ ਦੂਰ ਹੋਣਾ ਸਰਦੀ ਦਾ ਕਾਰਨ ਹੈ",
-          "ਧੁਰੀ ਦੇ ਝੁਕਾਅ ਦਾ ਅਸਰ ਨਹੀਂ ਹੈ",
-          "ਜਨਵਰੀ ਵਿੱਚ ਦੋਵੇਂ ਅਰਧ-ਗੋਲਿਆਂ ਵਿੱਚ ਗਰਮੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
         ],
-        "explanation": "ਘੱਟ ਧਰਤੀ-ਸੂਰਜ ਦੂਰੀ ਦੇ ਬਾਵਜੂਦ ਉੱਤਰ ਵਿੱਚ ਸਰਦੀ ਹੁੰਦੀ ਹੈ। ਧੁਰੀ ਦੇ ਝੁਕਾਅ ਕਾਰਨ ਉੱਥੇ ਦਿਨ ਛੋਟੇ ਅਤੇ ਸੂਰਜ ਨੀਵਾਂ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਜਨਵਰੀ ਵਿੱਚ ਉੱਤਰੀ ਅਰਧ-ਗੋਲਾ ਸੂਰਜ ਤੋਂ ਪਰ੍ਹੇ ਝੁਕਿਆ ਹੁੰਦਾ ਹੈ। ਇਸ ਲਈ ਉੱਥੇ ਕਿਰਨਾਂ ਤਿਰਛੀਆਂ ਅਤੇ ਦਿਨ ਛੋਟੇ ਹੁੰਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -827,34 +827,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "If Earth's axis were perpendicular to its orbital plane, which change would largely disappear?",
+        "stem": "If the Earth's axis were not tilted, which of the following would not occur?",
         "options": [
-          "Tilt-driven seasonal changes in day length",
-          "The daily day–night cycle",
-          "Earth's orbital motion",
-          "All differences between equatorial and polar heating"
+          "Change of seasons",
+          "Day and night",
+          "Revolution around the Sun",
+          "Solar eclipse"
         ],
-        "explanation": "Without tilt, the overhead Sun would stay near the equator. Rotation would still produce day and night."
+        "explanation": "Without the tilt, the Sun would always be overhead at the Equator. Day and night would still occur because of rotation."
       },
       "hi": {
-        "stem": "यदि पृथ्वी की धुरी उसके कक्षीय तल पर लंबवत होती, तो कौन-सा परिवर्तन लगभग समाप्त हो जाता?",
+        "stem": "यदि पृथ्वी की धुरी झुकी न होती, तो निम्नलिखित में से क्या नहीं होता?",
         "options": [
-          "झुकाव से होने वाले दिन की अवधि के मौसमी बदलाव",
-          "दैनिक दिन-रात चक्र",
-          "पृथ्वी की कक्षीय गति",
-          "भूमध्य और ध्रुवीय ताप के सभी अंतर"
+          "ऋतु परिवर्तन",
+          "दिन और रात",
+          "सूर्य की परिक्रमा",
+          "सूर्य ग्रहण"
         ],
-        "explanation": "झुकाव न होने पर लंबवत सूर्य भूमध्य रेखा के पास रहेगा। घूर्णन से दिन और रात फिर भी होंगे।"
+        "explanation": "झुकाव न होने पर सूर्य सदा भूमध्य रेखा पर ही सिर के ऊपर रहता। घूर्णन के कारण दिन और रात फिर भी होते।"
       },
       "pa": {
-        "stem": "ਜੇ ਧਰਤੀ ਦੀ ਧੁਰੀ ਇਸ ਦੇ ਪੰਧ ਦੇ ਤਲ ਨਾਲ ਲੰਬਕਾਰੀ ਹੁੰਦੀ, ਤਾਂ ਕਿਹੜੀ ਤਬਦੀਲੀ ਲਗਭਗ ਖ਼ਤਮ ਹੋ ਜਾਂਦੀ?",
+        "stem": "ਜੇ ਧਰਤੀ ਦੀ ਧੁਰੀ ਝੁਕੀ ਨਾ ਹੁੰਦੀ, ਤਾਂ ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕੀ ਨਾ ਹੁੰਦਾ?",
         "options": [
-          "ਝੁਕਾਅ ਕਾਰਨ ਦਿਨ ਦੀ ਲੰਬਾਈ ਦੇ ਮੌਸਮੀ ਬਦਲਾਅ",
-          "ਰੋਜ਼ਾਨਾ ਦਿਨ-ਰਾਤ ਦਾ ਚੱਕਰ",
-          "ਧਰਤੀ ਦੀ ਪੰਧ ਵਾਲੀ ਗਤੀ",
-          "ਭੂਮੱਧ ਅਤੇ ਧਰੁਵੀ ਤਾਪ ਦੇ ਸਾਰੇ ਫ਼ਰਕ"
+          "ਰੁੱਤਾਂ ਦੀ ਤਬਦੀਲੀ",
+          "ਦਿਨ ਅਤੇ ਰਾਤ",
+          "ਸੂਰਜ ਦੀ ਪਰਿਕਰਮਾ",
+          "ਸੂਰਜ ਗ੍ਰਹਿਣ"
         ],
-        "explanation": "ਝੁਕਾਅ ਨਾ ਹੋਣ ਉੱਤੇ ਸਿੱਧੇ ਉੱਪਰ ਸੂਰਜ ਭੂਮੱਧ ਰੇਖਾ ਨੇੜੇ ਰਹੇਗਾ। ਘੁੰਮਣ ਨਾਲ ਦਿਨ ਅਤੇ ਰਾਤ ਫਿਰ ਵੀ ਹੋਣਗੇ।"
+        "explanation": "ਝੁਕਾਅ ਨਾ ਹੋਣ ’ਤੇ ਸੂਰਜ ਹਮੇਸ਼ਾ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਹੀ ਸਿਰ ਉੱਤੇ ਰਹਿੰਦਾ। ਘੁੰਮਣ ਕਾਰਨ ਦਿਨ ਅਤੇ ਰਾਤ ਫਿਰ ਵੀ ਹੁੰਦੇ।"
       }
     },
     "correctIndex": 0
@@ -869,34 +869,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "During a solar eclipse, which body lies between the Sun and Earth?",
+        "stem": "During a solar eclipse, which body comes between the Sun and the Earth?",
         "options": [
           "Moon",
           "Mercury",
           "Venus",
           "Mars"
         ],
-        "explanation": "The Moon blocks sunlight from reaching part of Earth. A solar eclipse therefore affects a limited viewing region."
+        "explanation": "The Moon's shadow falls on a part of the Earth."
       },
       "hi": {
-        "stem": "सूर्य ग्रहण के समय सूर्य और पृथ्वी के बीच कौन-सा पिंड होता है?",
+        "stem": "सूर्य ग्रहण के समय सूर्य और पृथ्वी के बीच कौन आता है?",
         "options": [
           "चंद्रमा",
           "बुध",
           "शुक्र",
           "मंगल"
         ],
-        "explanation": "चंद्रमा पृथ्वी के एक भाग तक सूर्यप्रकाश पहुँचने से रोकता है। इसलिए सूर्य ग्रहण सीमित क्षेत्र से दिखाई देता है।"
+        "explanation": "चंद्रमा की छाया पृथ्वी के एक भाग पर पड़ती है।"
       },
       "pa": {
-        "stem": "ਸੂਰਜ ਗ੍ਰਹਿਣ ਵੇਲੇ ਸੂਰਜ ਅਤੇ ਧਰਤੀ ਵਿਚਕਾਰ ਕਿਹੜਾ ਪਿੰਡ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਸੂਰਜ ਗ੍ਰਹਿਣ ਵੇਲੇ ਸੂਰਜ ਅਤੇ ਧਰਤੀ ਦੇ ਵਿਚਕਾਰ ਕੌਣ ਆਉਂਦਾ ਹੈ?",
         "options": [
           "ਚੰਦਰਮਾ",
           "ਬੁੱਧ",
           "ਸ਼ੁੱਕਰ",
           "ਮੰਗਲ"
         ],
-        "explanation": "ਚੰਦਰਮਾ ਧਰਤੀ ਦੇ ਇੱਕ ਹਿੱਸੇ ਤੱਕ ਧੁੱਪ ਪਹੁੰਚਣ ਤੋਂ ਰੋਕਦਾ ਹੈ। ਇਸ ਲਈ ਸੂਰਜ ਗ੍ਰਹਿਣ ਸੀਮਤ ਖੇਤਰ ਤੋਂ ਦਿਸਦਾ ਹੈ।"
+        "explanation": "ਚੰਦਰਮਾ ਦਾ ਪਰਛਾਵਾਂ ਧਰਤੀ ਦੇ ਇੱਕ ਹਿੱਸੇ ਉੱਤੇ ਪੈਂਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -911,34 +911,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "During a lunar eclipse, the Moon passes through the shadow of:",
+        "stem": "During a lunar eclipse, the shadow of which body falls on the Moon?",
         "options": [
           "Earth",
           "Sun",
           "Venus",
           "Mars"
         ],
-        "explanation": "Earth lies between the Sun and Moon, and its shadow falls on the Moon. The event is visible from suitable locations on Earth's night side."
+        "explanation": "A lunar eclipse can occur only on Full Moon day, when the Earth is between the Sun and the Moon."
       },
       "hi": {
-        "stem": "चंद्रग्रहण के दौरान चंद्रमा किसकी छाया से गुजरता है?",
+        "stem": "चंद्र ग्रहण के समय चंद्रमा पर किसकी छाया पड़ती है?",
         "options": [
           "पृथ्वी",
           "सूर्य",
           "शुक्र",
           "मंगल"
         ],
-        "explanation": "पृथ्वी सूर्य और चंद्रमा के बीच आती है और उसकी छाया चंद्रमा पर पड़ती है। इसे पृथ्वी के रात वाले भाग के उपयुक्त स्थानों से देखा जा सकता है।"
+        "explanation": "चंद्र ग्रहण केवल पूर्णिमा को हो सकता है, जब पृथ्वी सूर्य और चंद्रमा के बीच होती है।"
       },
       "pa": {
-        "stem": "ਚੰਦਰ ਗ੍ਰਹਿਣ ਵੇਲੇ ਚੰਦਰਮਾ ਕਿਸ ਦੀ ਛਾਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ?",
+        "stem": "ਚੰਦਰ ਗ੍ਰਹਿਣ ਵੇਲੇ ਚੰਦਰਮਾ ਉੱਤੇ ਕਿਸ ਦਾ ਪਰਛਾਵਾਂ ਪੈਂਦਾ ਹੈ?",
         "options": [
           "ਧਰਤੀ",
           "ਸੂਰਜ",
           "ਸ਼ੁੱਕਰ",
           "ਮੰਗਲ"
         ],
-        "explanation": "ਧਰਤੀ ਸੂਰਜ ਅਤੇ ਚੰਦਰਮਾ ਵਿਚਕਾਰ ਆਉਂਦੀ ਹੈ ਅਤੇ ਉਸ ਦਾ ਪਰਛਾਵਾਂ ਚੰਦਰਮਾ ਉੱਤੇ ਪੈਂਦਾ ਹੈ। ਇਹ ਧਰਤੀ ਦੇ ਰਾਤ ਵਾਲੇ ਪਾਸੇ ਦੇ ਢੁਕਵੇਂ ਸਥਾਨਾਂ ਤੋਂ ਦਿਸਦਾ ਹੈ।"
+        "explanation": "ਚੰਦਰ ਗ੍ਰਹਿਣ ਸਿਰਫ਼ ਪੁੰਨਿਆ ਨੂੰ ਲੱਗ ਸਕਦਾ ਹੈ, ਜਦੋਂ ਧਰਤੀ ਸੂਰਜ ਅਤੇ ਚੰਦਰਮਾ ਦੇ ਵਿਚਕਾਰ ਹੁੰਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -946,42 +946,42 @@
   {
     "id": "WGE-001-CP003-Q023",
     "cpId": "WGE-001-CP003",
-    "objective": "seasonal-solar-angle",
+    "objective": "rotation-speed",
     "difficulty": "Medium",
     "sourceIds": [
-      "NASA-SEASONS",
+      "NASA-EARTH-FACTSHEET",
       "NASA-EARTH"
     ],
     "locales": {
       "en": {
-        "stem": "Why do vertical Sun rays heat a surface more strongly than oblique rays, other conditions being equal?",
+        "stem": "The speed of the Earth's rotation is greatest at:",
         "options": [
-          "The same solar energy is concentrated over a smaller area",
-          "The same solar energy is spread over a larger area",
-          "The rays pass through a thicker layer of atmosphere",
-          "A greater fraction of incoming energy is reflected"
+          "Equator",
+          "Poles",
+          "Tropic of Cancer",
+          "Arctic Circle"
         ],
-        "explanation": "More direct rays deliver the same incoming energy over a smaller surface area. Low-angle rays spread it more widely."
+        "explanation": "It is about 1,670 km per hour at the Equator and nearly zero at the poles."
       },
       "hi": {
-        "stem": "अन्य परिस्थितियाँ समान होने पर सूर्य की लंबवत किरणें तिरछी किरणों से अधिक ऊष्मा क्यों देती हैं?",
+        "stem": "पृथ्वी के घूर्णन की गति सबसे अधिक कहाँ होती है?",
         "options": [
-          "समान सौर ऊर्जा छोटे क्षेत्र पर केंद्रित होती है",
-          "समान सौर ऊर्जा बड़े क्षेत्र में फैलती है",
-          "किरणें वायुमंडल की अधिक मोटी परत से गुजरती हैं",
-          "आने वाली ऊर्जा का अधिक भाग परावर्तित होता है"
+          "भूमध्य रेखा पर",
+          "ध्रुवों पर",
+          "कर्क रेखा पर",
+          "आर्कटिक वृत्त पर"
         ],
-        "explanation": "अधिक सीधी किरणें समान ऊर्जा छोटे क्षेत्र पर पहुँचाती हैं। तिरछी किरणें उसे बड़े क्षेत्र में फैलाती हैं।"
+        "explanation": "भूमध्य रेखा पर यह लगभग 1,670 किमी प्रति घंटा और ध्रुवों पर लगभग शून्य होती है।"
       },
       "pa": {
-        "stem": "ਬਾਕੀ ਹਾਲਾਤ ਇੱਕੋ ਜਿਹੇ ਹੋਣ ਉੱਤੇ ਸੂਰਜ ਦੀਆਂ ਸਿੱਧੀਆਂ ਪੈਂਦੀਆਂ ਕਿਰਨਾਂ ਤਿਰਛੀਆਂ ਕਿਰਨਾਂ ਨਾਲੋਂ ਸਤਹ ਨੂੰ ਵੱਧ ਗਰਮ ਕਿਉਂ ਕਰਦੀਆਂ ਹਨ?",
+        "stem": "ਧਰਤੀ ਦੇ ਧੁਰੀ ਦੁਆਲੇ ਘੁੰਮਣ ਦੀ ਗਤੀ ਸਭ ਤੋਂ ਵੱਧ ਕਿੱਥੇ ਹੁੰਦੀ ਹੈ?",
         "options": [
-          "ਇੱਕੋ ਜਿੰਨੀ ਸੂਰਜੀ ਊਰਜਾ ਛੋਟੇ ਖੇਤਰ ਉੱਤੇ ਕੇਂਦਰਿਤ ਹੁੰਦੀ ਹੈ",
-          "ਇੱਕੋ ਜਿੰਨੀ ਸੂਰਜੀ ਊਰਜਾ ਵੱਡੇ ਖੇਤਰ ਵਿੱਚ ਫੈਲਦੀ ਹੈ",
-          "ਕਿਰਨਾਂ ਵਾਯੂਮੰਡਲ ਦੀ ਵੱਧ ਮੋਟੀ ਪਰਤ ਵਿੱਚੋਂ ਲੰਘਦੀਆਂ ਹਨ",
-          "ਆਉਂਦੀ ਊਰਜਾ ਦਾ ਵੱਧ ਹਿੱਸਾ ਪਰਤ ਜਾਂਦਾ ਹੈ"
+          "ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ",
+          "ਧਰੁਵਾਂ ਉੱਤੇ",
+          "ਕਰਕ ਰੇਖਾ ਉੱਤੇ",
+          "ਆਰਕਟਿਕ ਚੱਕਰ ਉੱਤੇ"
         ],
-        "explanation": "ਵੱਧ ਸਿੱਧੀਆਂ ਕਿਰਨਾਂ ਇੱਕੋ ਊਰਜਾ ਛੋਟੇ ਖੇਤਰ ਉੱਤੇ ਪਹੁੰਚਾਉਂਦੀਆਂ ਹਨ। ਤਿਰਛੀਆਂ ਕਿਰਨਾਂ ਇਸ ਨੂੰ ਵੱਡੇ ਖੇਤਰ ਉੱਤੇ ਫੈਲਾਉਂਦੀਆਂ ਹਨ।"
+        "explanation": "ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਇਹ ਲਗਭਗ 1,670 ਕਿਲੋਮੀਟਰ ਪ੍ਰਤੀ ਘੰਟਾ ਅਤੇ ਧਰੁਵਾਂ ਉੱਤੇ ਲਗਭਗ ਸਿਫ਼ਰ ਹੁੰਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -989,7 +989,7 @@
   {
     "id": "WGE-001-CP003-Q024",
     "cpId": "WGE-001-CP003",
-    "objective": "solstice-integrated",
+    "objective": "june-solstice-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "NASA-SEASONS",
@@ -997,34 +997,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which option correctly describes the June solstice?",
+        "stem": "Consider the following statements:\nI. On 21 June, the Sun is overhead at the Tropic of Cancer.\nII. On 21 June, the Northern Hemisphere has its longest day.\nIII. On 21 June, it is summer in Australia.\nHow many of the above statements are correct?",
         "options": [
-          "Northern summer; southern winter; overhead Sun near 23.5° N",
-          "Northern winter; southern summer; overhead Sun near 23.5° N",
-          "Summer in both hemispheres; overhead Sun at the equator",
-          "Northern summer; southern winter; overhead Sun near 23.5° S"
+          "Only two",
+          "Only one",
+          "All three",
+          "None"
         ],
-        "explanation": "The northern end of Earth's axis tilts towards the Sun. This links northern summer, southern winter and the overhead Sun at the Tropic of Cancer."
+        "explanation": "Statement III is wrong. It is winter in Australia, which lies in the Southern Hemisphere."
       },
       "hi": {
-        "stem": "जून अयनांत की स्थिति किस विकल्प में सही दी गई है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. 21 जून को सूर्य कर्क रेखा पर सिर के ऊपर होता है।\nII. 21 जून को उत्तरी गोलार्ध का सबसे लंबा दिन होता है।\nIII. 21 जून को ऑस्ट्रेलिया में गर्मी होती है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "उत्तर में गर्मी; दक्षिण में सर्दी; लंबवत सूर्य लगभग 23.5° उत्तर",
-          "उत्तर में सर्दी; दक्षिण में गर्मी; लंबवत सूर्य लगभग 23.5° उत्तर",
-          "दोनों में गर्मी; लंबवत सूर्य भूमध्य रेखा पर",
-          "उत्तर में गर्मी; दक्षिण में सर्दी; लंबवत सूर्य लगभग 23.5° दक्षिण"
+          "केवल दो",
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं"
         ],
-        "explanation": "धुरी का उत्तरी सिरा सूर्य की ओर झुकता है। इसलिए उत्तर में गर्मी, दक्षिण में सर्दी और कर्क रेखा पर लंबवत सूर्य होता है।"
+        "explanation": "कथन III ग़लत है। ऑस्ट्रेलिया दक्षिणी गोलार्ध में है, इसलिए वहाँ सर्दी होती है।"
       },
       "pa": {
-        "stem": "ਜੂਨ ਦੇ ਅਯਨਾਂਤ ਦੀ ਸਥਿਤੀ ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਸਹੀ ਦਿੱਤੀ ਗਈ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. 21 ਜੂਨ ਨੂੰ ਸੂਰਜ ਕਰਕ ਰੇਖਾ ਉੱਤੇ ਬਿਲਕੁਲ ਸਿਰ ਉੱਤੇ ਹੁੰਦਾ ਹੈ।\nII. 21 ਜੂਨ ਨੂੰ ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਿਨ ਹੁੰਦਾ ਹੈ।\nIII. 21 ਜੂਨ ਨੂੰ ਆਸਟ੍ਰੇਲੀਆ ਵਿੱਚ ਗਰਮੀ ਹੁੰਦੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਉੱਤਰ ਵਿੱਚ ਗਰਮੀ; ਦੱਖਣ ਵਿੱਚ ਸਰਦੀ; ਸਿੱਧਾ ਉੱਪਰ ਸੂਰਜ ਲਗਭਗ 23.5° ਉੱਤਰ",
-          "ਉੱਤਰ ਵਿੱਚ ਸਰਦੀ; ਦੱਖਣ ਵਿੱਚ ਗਰਮੀ; ਸਿੱਧਾ ਉੱਪਰ ਸੂਰਜ ਲਗਭਗ 23.5° ਉੱਤਰ",
-          "ਦੋਵਾਂ ਵਿੱਚ ਗਰਮੀ; ਸਿੱਧਾ ਉੱਪਰ ਸੂਰਜ ਭੂਮੱਧ ਰੇਖਾ ਉੱਤੇ",
-          "ਉੱਤਰ ਵਿੱਚ ਗਰਮੀ; ਦੱਖਣ ਵਿੱਚ ਸਰਦੀ; ਸਿੱਧਾ ਉੱਪਰ ਸੂਰਜ ਲਗਭਗ 23.5° ਦੱਖਣ"
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਧੁਰੀ ਦਾ ਉੱਤਰੀ ਸਿਰਾ ਸੂਰਜ ਵੱਲ ਝੁਕਦਾ ਹੈ। ਇਸ ਲਈ ਉੱਤਰ ਵਿੱਚ ਗਰਮੀ, ਦੱਖਣ ਵਿੱਚ ਸਰਦੀ ਅਤੇ ਕਰਕ ਰੇਖਾ ਉੱਤੇ ਸਿੱਧਾ ਉੱਪਰ ਸੂਰਜ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਆਸਟ੍ਰੇਲੀਆ ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਹੈ, ਇਸ ਲਈ ਉੱਥੇ ਸਰਦੀ ਹੁੰਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0

@@ -1078,5 +1078,50 @@
     "kind": "primary-scientific",
     "consultedOn": "2026-10-01",
     "retrievalStatus": "page-read"
+  },
+  {
+    "id": "NASA-EARTH-FACTSHEET",
+    "title": "NASA: Earth Fact Sheet",
+    "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html?level=1",
+    "section": "Radius; density; rotation period; orbit",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-25",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "TIMEANDDATE-TIMEZONES",
+    "title": "timeanddate.com: Which Country Has the Most Time Zones?",
+    "url": "https://www.timeanddate.com/time/country-with-the-most-time-zones.html",
+    "section": "France and Russia time-zone counts",
+    "kind": "reference-encyclopedia",
+    "consultedOn": "2026-12-25",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "RWU-OCEANOGRAPHY",
+    "title": "Introduction to Oceanography (Webb): Overview of the Oceans",
+    "url": "https://rwu.pressbooks.pub/webboceanography/chapter/1-1-overview-of-the-oceans/",
+    "section": "Ocean cover by hemisphere",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-25",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "NCERT-XI-INTERIOR",
+    "title": "NCERT Class XI Fundamentals of Physical Geography, Chapter 3 (SATHEE/IIT Kanpur edition)",
+    "url": "https://sathee.iitk.ac.in/ncert-books/class-11/geography/fundamental-of-physical-geography/chapter-03-interior-of-the-earth",
+    "section": "Interior of the Earth",
+    "kind": "primary-educational",
+    "consultedOn": "2026-12-25",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "NCERT-XI-CONTINENTS",
+    "title": "NCERT Class XI Fundamentals of Physical Geography, Chapter 4 (SATHEE/IIT Kanpur edition)",
+    "url": "https://sathee.iitk.ac.in/ncert-books/class-11/geography/fundamental-of-physical-geography/chapter-04-distribution-of-oceans-and-continents",
+    "section": "Continental drift; sea-floor spreading; plate tectonics",
+    "kind": "primary-educational",
+    "consultedOn": "2026-12-25",
+    "retrievalStatus": "search-excerpt"
   }
 ]

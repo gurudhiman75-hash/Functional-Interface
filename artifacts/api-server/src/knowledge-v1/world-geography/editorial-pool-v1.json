@@ -1,0 +1,2186 @@
+{
+ "WGE-001-CP001-Q-VP-E1-DIRECT-NORTH-AMERICA-THREE-OCEANS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which continent has the Arctic Ocean to its north, the Atlantic Ocean to its east and the Pacific Ocean to its west?",
+    "options": [
+     "South America",
+     "Europe",
+     "Asia",
+     "North America"
+    ],
+    "explanation": "North America touches three oceans."
+   },
+   "hi": {
+    "stem": "किस महाद्वीप के उत्तर में आर्कटिक, पूर्व में अटलांटिक और पश्चिम में प्रशांत महासागर है?",
+    "options": [
+     "दक्षिण अमेरिका",
+     "यूरोप",
+     "एशिया",
+     "उत्तरी अमेरिका"
+    ],
+    "explanation": "उत्तरी अमेरिका तीन महासागरों को छूता है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਮਹਾਂਦੀਪ ਦੇ ਉੱਤਰ ਵੱਲ ਆਰਕਟਿਕ, ਪੂਰਬ ਵੱਲ ਅਟਲਾਂਟਿਕ ਅਤੇ ਪੱਛਮ ਵੱਲ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਹੈ?",
+    "options": [
+     "ਦੱਖਣੀ ਅਮਰੀਕਾ",
+     "ਯੂਰਪ",
+     "ਏਸ਼ੀਆ",
+     "ਉੱਤਰੀ ਅਮਰੀਕਾ"
+    ],
+    "explanation": "ਉੱਤਰੀ ਅਮਰੀਕਾ ਤਿੰਨ ਮਹਾਂਸਾਗਰਾਂ ਨੂੰ ਛੂੰਹਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP001-Q-VP-E1-MATCH-NORTH-AMERICA-THREE-OCEANS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Africa\nB. South America\nC. Europe\nD. Australia\n1. Alps Mountains\n2. Smallest continent\n3. Crossed by both tropics\n4. Andes Mountains",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-4, C-3, D-2",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "Africa — Crossed by both tropics; South America — Andes Mountains; Europe — Alps Mountains; Australia — Smallest continent."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. अफ्रीका\nB. दक्षिण अमेरिका\nC. यूरोप\nD. ऑस्ट्रेलिया\n1. आल्प्स पर्वत\n2. सबसे छोटा महाद्वीप\n3. कर्क और मकर दोनों रेखाएँ गुज़रती हैं\n4. एंडीज पर्वत",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-4, C-3, D-2",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "अफ्रीका — कर्क और मकर दोनों रेखाएँ गुज़रती हैं; दक्षिण अमेरिका — एंडीज पर्वत; यूरोप — आल्प्स पर्वत; ऑस्ट्रेलिया — सबसे छोटा महाद्वीप।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਅਫ਼ਰੀਕਾ\nB. ਦੱਖਣੀ ਅਮਰੀਕਾ\nC. ਯੂਰਪ\nD. ਆਸਟ੍ਰੇਲੀਆ\n1. ਐਲਪਸ ਪਹਾੜ\n2. ਸਭ ਤੋਂ ਛੋਟਾ ਮਹਾਂਦੀਪ\n3. ਕਰਕ ਅਤੇ ਮਕਰ ਦੋਵੇਂ ਰੇਖਾਵਾਂ ਲੰਘਦੀਆਂ ਹਨ\n4. ਐਂਡੀਜ਼ ਪਹਾੜ",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-4, C-3, D-2",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ਅਫ਼ਰੀਕਾ — ਕਰਕ ਅਤੇ ਮਕਰ ਦੋਵੇਂ ਰੇਖਾਵਾਂ ਲੰਘਦੀਆਂ ਹਨ; ਦੱਖਣੀ ਅਮਰੀਕਾ — ਐਂਡੀਜ਼ ਪਹਾੜ; ਯੂਰਪ — ਐਲਪਸ ਪਹਾੜ; ਆਸਟ੍ਰੇਲੀਆ — ਸਭ ਤੋਂ ਛੋਟਾ ਮਹਾਂਦੀਪ।"
+   }
+  }
+ },
+ "WGE-001-CP001-Q-VP-E1-DIRECT-SOUTH-AMERICA-TWO-OCEANS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which mountains form the boundary between Europe and Asia?",
+    "options": [
+     "Alps",
+     "Andes",
+     "Himalayas",
+     "Ural Mountains"
+    ],
+    "explanation": "The Ural Mountains run north to south through Russia."
+   },
+   "hi": {
+    "stem": "यूरोप और एशिया की सीमा कौन-से पर्वत बनाते हैं?",
+    "options": [
+     "आल्प्स पर्वत",
+     "एंडीज पर्वत",
+     "हिमालय पर्वत",
+     "यूराल पर्वत"
+    ],
+    "explanation": "यूराल पर्वत रूस में उत्तर से दक्षिण की ओर फैले हैं।"
+   },
+   "pa": {
+    "stem": "ਯੂਰਪ ਅਤੇ ਏਸ਼ੀਆ ਦੀ ਹੱਦ ਕਿਹੜੇ ਪਹਾੜ ਬਣਾਉਂਦੇ ਹਨ?",
+    "options": [
+     "ਐਲਪਸ ਪਹਾੜ",
+     "ਐਂਡੀਜ਼ ਪਹਾੜ",
+     "ਹਿਮਾਲਿਆ ਪਹਾੜ",
+     "ਯੂਰਾਲ ਪਹਾੜ"
+    ],
+    "explanation": "ਯੂਰਾਲ ਪਹਾੜ ਰੂਸ ਵਿੱਚ ਉੱਤਰ ਤੋਂ ਦੱਖਣ ਵੱਲ ਫੈਲੇ ਹੋਏ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP001-Q-VP-E1-MATCH-SOUTH-AMERICA-TWO-OCEANS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Planet and its description)",
+    "options": [
+     "Saturn — Red Planet",
+     "Mars — Largest planet",
+     "Jupiter — Smallest planet",
+     "Venus — Hottest planet"
+    ],
+    "explanation": "The correct pairs are: Venus — Hottest planet; Saturn — Known for its bright rings; Mars — Red Planet; Jupiter — Largest planet."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (ग्रह और उसका विवरण)",
+    "options": [
+     "शनि — लाल ग्रह",
+     "मंगल — सबसे बड़ा ग्रह",
+     "बृहस्पति — सबसे छोटा ग्रह",
+     "शुक्र — सबसे गर्म ग्रह"
+    ],
+    "explanation": "सही युग्म: शुक्र — सबसे गर्म ग्रह; शनि — चमकीले वलयों के लिए प्रसिद्ध; मंगल — लाल ग्रह; बृहस्पति — सबसे बड़ा ग्रह।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਗ੍ਰਹਿ ਅਤੇ ਉਸ ਦਾ ਵੇਰਵਾ)",
+    "options": [
+     "ਸ਼ਨੀ — ਲਾਲ ਗ੍ਰਹਿ",
+     "ਮੰਗਲ — ਸਭ ਤੋਂ ਵੱਡਾ ਗ੍ਰਹਿ",
+     "ਬ੍ਰਹਿਸਪਤੀ — ਸਭ ਤੋਂ ਛੋਟਾ ਗ੍ਰਹਿ",
+     "ਸ਼ੁੱਕਰ — ਸਭ ਤੋਂ ਗਰਮ ਗ੍ਰਹਿ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸ਼ੁੱਕਰ — ਸਭ ਤੋਂ ਗਰਮ ਗ੍ਰਹਿ; ਸ਼ਨੀ — ਚਮਕੀਲੇ ਛੱਲਿਆਂ ਲਈ ਮਸ਼ਹੂਰ; ਮੰਗਲ — ਲਾਲ ਗ੍ਰਹਿ; ਬ੍ਰਹਿਸਪਤੀ — ਸਭ ਤੋਂ ਵੱਡਾ ਗ੍ਰਹਿ।"
+   }
+  },
+  "sourceIds": [
+   "NASA-EARTH-FACTSHEET",
+   "NASA-EARTH"
+  ]
+ },
+ "WGE-001-CP001-Q-VP-E1-DIRECT-AFRICA-ATLANTIC-INDIAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which is the densest planet of the solar system?",
+    "options": [
+     "Jupiter",
+     "Saturn",
+     "Earth",
+     "Mars"
+    ],
+    "explanation": "The Earth's average density is about 5.5 g/cm³. Saturn is the least dense planet."
+   },
+   "hi": {
+    "stem": "सौरमंडल का सबसे अधिक घनत्व वाला ग्रह कौन-सा है?",
+    "options": [
+     "बृहस्पति",
+     "शनि",
+     "पृथ्वी",
+     "मंगल"
+    ],
+    "explanation": "पृथ्वी का औसत घनत्व लगभग 5.5 ग्राम प्रति घन सेमी है। सबसे कम घनत्व शनि का है।"
+   },
+   "pa": {
+    "stem": "ਸੂਰਜ ਮੰਡਲ ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਘਣਤਾ ਵਾਲਾ ਗ੍ਰਹਿ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+     "ਬ੍ਰਹਿਸਪਤੀ",
+     "ਸ਼ਨੀ",
+     "ਧਰਤੀ",
+     "ਮੰਗਲ"
+    ],
+    "explanation": "ਧਰਤੀ ਦੀ ਔਸਤ ਘਣਤਾ ਲਗਭਗ 5.5 ਗ੍ਰਾਮ ਪ੍ਰਤੀ ਘਣ ਸੈਂਟੀਮੀਟਰ ਹੈ। ਸਭ ਤੋਂ ਘੱਟ ਘਣਤਾ ਸ਼ਨੀ ਦੀ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "NASA-EARTH-FACTSHEET",
+   "NASA-EARTH"
+  ]
+ },
+ "WGE-001-CP001-Q-VP-E1-MATCH-AFRICA-ATLANTIC-INDIAN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Saturn\nB. Mercury\nC. Jupiter\nD. Mars\n1. Red Planet\n2. Known for its bright rings\n3. Smallest planet\n4. Largest planet",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "Saturn — Known for its bright rings; Mercury — Smallest planet; Jupiter — Largest planet; Mars — Red Planet."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. शनि\nB. बुध\nC. बृहस्पति\nD. मंगल\n1. लाल ग्रह\n2. चमकीले वलयों के लिए प्रसिद्ध\n3. सबसे छोटा ग्रह\n4. सबसे बड़ा ग्रह",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "शनि — चमकीले वलयों के लिए प्रसिद्ध; बुध — सबसे छोटा ग्रह; बृहस्पति — सबसे बड़ा ग्रह; मंगल — लाल ग्रह।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸ਼ਨੀ\nB. ਬੁੱਧ\nC. ਬ੍ਰਹਿਸਪਤੀ\nD. ਮੰਗਲ\n1. ਲਾਲ ਗ੍ਰਹਿ\n2. ਚਮਕੀਲੇ ਛੱਲਿਆਂ ਲਈ ਮਸ਼ਹੂਰ\n3. ਸਭ ਤੋਂ ਛੋਟਾ ਗ੍ਰਹਿ\n4. ਸਭ ਤੋਂ ਵੱਡਾ ਗ੍ਰਹਿ",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ਸ਼ਨੀ — ਚਮਕੀਲੇ ਛੱਲਿਆਂ ਲਈ ਮਸ਼ਹੂਰ; ਬੁੱਧ — ਸਭ ਤੋਂ ਛੋਟਾ ਗ੍ਰਹਿ; ਬ੍ਰਹਿਸਪਤੀ — ਸਭ ਤੋਂ ਵੱਡਾ ਗ੍ਰਹਿ; ਮੰਗਲ — ਲਾਲ ਗ੍ਰਹਿ।"
+   }
+  },
+  "sourceIds": [
+   "NASA-EARTH-FACTSHEET",
+   "NASA-EARTH"
+  ]
+ },
+ "WGE-001-CP001-Q-VP-E1-DIRECT-EUROPE-MEDITERRANEAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Sunlight takes about how much time to reach the Earth?",
+    "options": [
+     "1 minute 20 seconds",
+     "4 minutes",
+     "8 minutes 20 seconds",
+     "24 minutes"
+    ],
+    "explanation": "The Earth is about 15 crore km away from the Sun."
+   },
+   "hi": {
+    "stem": "सूर्य का प्रकाश पृथ्वी तक पहुँचने में लगभग कितना समय लेता है?",
+    "options": [
+     "1 मिनट 20 सेकंड",
+     "4 मिनट",
+     "8 मिनट 20 सेकंड",
+     "24 मिनट"
+    ],
+    "explanation": "पृथ्वी सूर्य से लगभग 15 करोड़ किमी दूर है।"
+   },
+   "pa": {
+    "stem": "ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਧਰਤੀ ਤੱਕ ਪਹੁੰਚਣ ਵਿੱਚ ਲਗਭਗ ਕਿੰਨਾ ਸਮਾਂ ਲੈਂਦੀ ਹੈ?",
+    "options": [
+     "1 ਮਿੰਟ 20 ਸਕਿੰਟ",
+     "4 ਮਿੰਟ",
+     "8 ਮਿੰਟ 20 ਸਕਿੰਟ",
+     "24 ਮਿੰਟ"
+    ],
+    "explanation": "ਧਰਤੀ ਸੂਰਜ ਤੋਂ ਲਗਭਗ 15 ਕਰੋੜ ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "NASA-EARTH-FACTSHEET",
+   "NASA-EARTH"
+  ]
+ },
+ "WGE-001-CP001-Q-VP-E1-MATCH-EUROPE-MEDITERRANEAN": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Strait or isthmus and the continents it lies between)",
+    "options": [
+     "Isthmus of Suez — Africa and Asia",
+     "Bosporus Strait — North America and South America",
+     "Bering Strait — Europe and Africa",
+     "Isthmus of Panama — Europe and Asia"
+    ],
+    "explanation": "The correct pairs are: Isthmus of Suez — Africa and Asia; Bosporus Strait — Europe and Asia; Bering Strait — Asia and North America; Isthmus of Panama — North America and South America."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (जलडमरूमध्य या स्थलडमरूमध्य और उससे जुड़े महाद्वीप)",
+    "options": [
+     "स्वेज स्थलडमरूमध्य — अफ्रीका और एशिया",
+     "बोस्पोरस जलडमरूमध्य — उत्तरी अमेरिका और दक्षिण अमेरिका",
+     "बेरिंग जलडमरूमध्य — यूरोप और अफ्रीका",
+     "पनामा स्थलडमरूमध्य — यूरोप और एशिया"
+    ],
+    "explanation": "सही युग्म: स्वेज स्थलडमरूमध्य — अफ्रीका और एशिया; बोस्पोरस जलडमरूमध्य — यूरोप और एशिया; बेरिंग जलडमरूमध्य — एशिया और उत्तरी अमेरिका; पनामा स्थलडमरूमध्य — उत्तरी अमेरिका और दक्षिण अमेरिका।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਜਲਡਮਰੂ ਜਾਂ ਥਲਡਮਰੂ ਅਤੇ ਉਸ ਨਾਲ ਜੁੜੇ ਮਹਾਂਦੀਪ)",
+    "options": [
+     "ਸੁਏਜ਼ ਥਲਡਮਰੂ — ਅਫ਼ਰੀਕਾ ਅਤੇ ਏਸ਼ੀਆ",
+     "ਬੋਸਪੋਰਸ ਜਲਡਮਰੂ — ਉੱਤਰੀ ਅਮਰੀਕਾ ਅਤੇ ਦੱਖਣੀ ਅਮਰੀਕਾ",
+     "ਬੇਰਿੰਗ ਜਲਡਮਰੂ — ਯੂਰਪ ਅਤੇ ਅਫ਼ਰੀਕਾ",
+     "ਪਨਾਮਾ ਥਲਡਮਰੂ — ਯੂਰਪ ਅਤੇ ਏਸ਼ੀਆ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸੁਏਜ਼ ਥਲਡਮਰੂ — ਅਫ਼ਰੀਕਾ ਅਤੇ ਏਸ਼ੀਆ; ਬੋਸਪੋਰਸ ਜਲਡਮਰੂ — ਯੂਰਪ ਅਤੇ ਏਸ਼ੀਆ; ਬੇਰਿੰਗ ਜਲਡਮਰੂ — ਏਸ਼ੀਆ ਅਤੇ ਉੱਤਰੀ ਅਮਰੀਕਾ; ਪਨਾਮਾ ਥਲਡਮਰੂ — ਉੱਤਰੀ ਅਮਰੀਕਾ ਅਤੇ ਦੱਖਣੀ ਅਮਰੀਕਾ।"
+   }
+  }
+ },
+ "WGE-001-CP001-Q-VP-E1-DIRECT-AUSTRALIA-INDIAN-PACIFIC": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which continent is called the 'Island Continent'?",
+    "options": [
+     "Australia",
+     "Antarctica",
+     "Africa",
+     "Europe"
+    ],
+    "explanation": "Australia is surrounded by water on all sides, like an island."
+   },
+   "hi": {
+    "stem": "किस महाद्वीप को ‘द्वीपीय महाद्वीप’ कहते हैं?",
+    "options": [
+     "ऑस्ट्रेलिया",
+     "अंटार्कटिका",
+     "अफ्रीका",
+     "यूरोप"
+    ],
+    "explanation": "ऑस्ट्रेलिया द्वीप की तरह चारों ओर से जल से घिरा है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਮਹਾਂਦੀਪ ਨੂੰ ‘ਟਾਪੂ ਮਹਾਂਦੀਪ’ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਆਸਟ੍ਰੇਲੀਆ",
+     "ਅੰਟਾਰਕਟਿਕਾ",
+     "ਅਫ਼ਰੀਕਾ",
+     "ਯੂਰਪ"
+    ],
+    "explanation": "ਆਸਟ੍ਰੇਲੀਆ ਟਾਪੂ ਵਾਂਗ ਚਾਰੇ ਪਾਸਿਓਂ ਪਾਣੀ ਨਾਲ ਘਿਰਿਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP001-Q-VP-E1-MATCH-AUSTRALIA-INDIAN-PACIFIC": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Bosporus Strait\nB. Bering Strait\nC. Isthmus of Suez\nD. Strait of Gibraltar\n1. Europe and Africa\n2. Africa and Asia\n3. Europe and Asia\n4. Asia and North America",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "Bosporus Strait — Europe and Asia; Bering Strait — Asia and North America; Isthmus of Suez — Africa and Asia; Strait of Gibraltar — Europe and Africa."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. बोस्पोरस जलडमरूमध्य\nB. बेरिंग जलडमरूमध्य\nC. स्वेज स्थलडमरूमध्य\nD. जिब्राल्टर जलडमरूमध्य\n1. यूरोप और अफ्रीका\n2. अफ्रीका और एशिया\n3. यूरोप और एशिया\n4. एशिया और उत्तरी अमेरिका",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "बोस्पोरस जलडमरूमध्य — यूरोप और एशिया; बेरिंग जलडमरूमध्य — एशिया और उत्तरी अमेरिका; स्वेज स्थलडमरूमध्य — अफ्रीका और एशिया; जिब्राल्टर जलडमरूमध्य — यूरोप और अफ्रीका।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਬੋਸਪੋਰਸ ਜਲਡਮਰੂ\nB. ਬੇਰਿੰਗ ਜਲਡਮਰੂ\nC. ਸੁਏਜ਼ ਥਲਡਮਰੂ\nD. ਜਿਬਰਾਲਟਰ ਜਲਡਮਰੂ\n1. ਯੂਰਪ ਅਤੇ ਅਫ਼ਰੀਕਾ\n2. ਅਫ਼ਰੀਕਾ ਅਤੇ ਏਸ਼ੀਆ\n3. ਯੂਰਪ ਅਤੇ ਏਸ਼ੀਆ\n4. ਏਸ਼ੀਆ ਅਤੇ ਉੱਤਰੀ ਅਮਰੀਕਾ",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "ਬੋਸਪੋਰਸ ਜਲਡਮਰੂ — ਯੂਰਪ ਅਤੇ ਏਸ਼ੀਆ; ਬੇਰਿੰਗ ਜਲਡਮਰੂ — ਏਸ਼ੀਆ ਅਤੇ ਉੱਤਰੀ ਅਮਰੀਕਾ; ਸੁਏਜ਼ ਥਲਡਮਰੂ — ਅਫ਼ਰੀਕਾ ਅਤੇ ਏਸ਼ੀਆ; ਜਿਬਰਾਲਟਰ ਜਲਡਮਰੂ — ਯੂਰਪ ਅਤੇ ਅਫ਼ਰੀਕਾ।"
+   }
+  }
+ },
+ "WGE-001-CP001-Q-VP-E1-DIRECT-ASIA-THREE-OCEANS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which continent has no permanent human population?",
+    "options": [
+     "Asia",
+     "Australia",
+     "Antarctica",
+     "South America"
+    ],
+    "explanation": "Only scientists and support staff stay there, at research stations."
+   },
+   "hi": {
+    "stem": "किस महाद्वीप पर लोग स्थायी रूप से नहीं रहते?",
+    "options": [
+     "एशिया",
+     "ऑस्ट्रेलिया",
+     "अंटार्कटिका",
+     "दक्षिण अमेरिका"
+    ],
+    "explanation": "वहाँ अनुसंधान केंद्रों पर केवल वैज्ञानिक और सहायक कर्मचारी रहते हैं।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਮਹਾਂਦੀਪ ਉੱਤੇ ਲੋਕ ਪੱਕੇ ਤੌਰ ’ਤੇ ਨਹੀਂ ਰਹਿੰਦੇ?",
+    "options": [
+     "ਏਸ਼ੀਆ",
+     "ਆਸਟ੍ਰੇਲੀਆ",
+     "ਅੰਟਾਰਕਟਿਕਾ",
+     "ਦੱਖਣੀ ਅਮਰੀਕਾ"
+    ],
+    "explanation": "ਉੱਥੇ ਖੋਜ ਕੇਂਦਰਾਂ ਵਿੱਚ ਸਿਰਫ਼ ਵਿਗਿਆਨੀ ਅਤੇ ਸਹਾਇਕ ਅਮਲਾ ਰਹਿੰਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP001-Q-VP-E1-MATCH-ASIA-THREE-OCEANS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Continent and its feature)",
+    "options": [
+     "Europe — Crossed by both tropics",
+     "South America — Coldest continent",
+     "Asia — Largest continent",
+     "Antarctica — Smallest continent"
+    ],
+    "explanation": "The correct pairs are: Asia — Largest continent; Europe — Alps Mountains; South America — Andes Mountains; Antarctica — Coldest continent."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (महाद्वीप और उसकी विशेषता)",
+    "options": [
+     "यूरोप — कर्क और मकर दोनों रेखाएँ गुज़रती हैं",
+     "दक्षिण अमेरिका — सबसे ठंडा महाद्वीप",
+     "एशिया — सबसे बड़ा महाद्वीप",
+     "अंटार्कटिका — सबसे छोटा महाद्वीप"
+    ],
+    "explanation": "सही युग्म: एशिया — सबसे बड़ा महाद्वीप; यूरोप — आल्प्स पर्वत; दक्षिण अमेरिका — एंडीज पर्वत; अंटार्कटिका — सबसे ठंडा महाद्वीप।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਮਹਾਂਦੀਪ ਅਤੇ ਉਸ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ)",
+    "options": [
+     "ਯੂਰਪ — ਕਰਕ ਅਤੇ ਮਕਰ ਦੋਵੇਂ ਰੇਖਾਵਾਂ ਲੰਘਦੀਆਂ ਹਨ",
+     "ਦੱਖਣੀ ਅਮਰੀਕਾ — ਸਭ ਤੋਂ ਠੰਢਾ ਮਹਾਂਦੀਪ",
+     "ਏਸ਼ੀਆ — ਸਭ ਤੋਂ ਵੱਡਾ ਮਹਾਂਦੀਪ",
+     "ਅੰਟਾਰਕਟਿਕਾ — ਸਭ ਤੋਂ ਛੋਟਾ ਮਹਾਂਦੀਪ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਏਸ਼ੀਆ — ਸਭ ਤੋਂ ਵੱਡਾ ਮਹਾਂਦੀਪ; ਯੂਰਪ — ਐਲਪਸ ਪਹਾੜ; ਦੱਖਣੀ ਅਮਰੀਕਾ — ਐਂਡੀਜ਼ ਪਹਾੜ; ਅੰਟਾਰਕਟਿਕਾ — ਸਭ ਤੋਂ ਠੰਢਾ ਮਹਾਂਦੀਪ।"
+   }
+  }
+ },
+ "WGE-001-CP003-Q-VP-E1-DIRECT-JUNE-SOLSTICE": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "In the Northern Hemisphere, 21 June is known as the:",
+    "options": [
+     "Winter solstice",
+     "Summer solstice",
+     "Spring equinox",
+     "Autumn equinox"
+    ],
+    "explanation": "It is the longest day of the year in the Northern Hemisphere."
+   },
+   "hi": {
+    "stem": "उत्तरी गोलार्ध में 21 जून को क्या कहते हैं?",
+    "options": [
+     "शीत अयनांत",
+     "ग्रीष्म अयनांत",
+     "वसंत विषुव",
+     "शरद विषुव"
+    ],
+    "explanation": "यह उत्तरी गोलार्ध में वर्ष का सबसे लंबा दिन है।"
+   },
+   "pa": {
+    "stem": "ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ 21 ਜੂਨ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਸਰਦੀਆਂ ਦਾ ਅਯਨਾਂਤ",
+     "ਗਰਮੀਆਂ ਦਾ ਅਯਨਾਂਤ",
+     "ਬਸੰਤ ਵਿਸ਼ੂਵ",
+     "ਪਤਝੜ ਵਿਸ਼ੂਵ"
+    ],
+    "explanation": "ਇਹ ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਸਾਲ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਿਨ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP003-Q-VP-E1-MATCH-JUNE-SOLSTICE": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. 21 June\nB. 4 July\nC. 22 December\nD. 3 January\n1. Longest day in the Northern Hemisphere\n2. Shortest day in the Northern Hemisphere\n3. Earth farthest from the Sun\n4. Earth nearest to the Sun",
+    "options": [
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "21 June — Longest day in the Northern Hemisphere; 4 July — Earth farthest from the Sun; 22 December — Shortest day in the Northern Hemisphere; 3 January — Earth nearest to the Sun."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. 21 जून\nB. 4 जुलाई\nC. 22 दिसंबर\nD. 3 जनवरी\n1. उत्तरी गोलार्ध का सबसे लंबा दिन\n2. उत्तरी गोलार्ध का सबसे छोटा दिन\n3. पृथ्वी सूर्य से सबसे दूर\n4. पृथ्वी सूर्य के सबसे निकट",
+    "options": [
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "21 जून — उत्तरी गोलार्ध का सबसे लंबा दिन; 4 जुलाई — पृथ्वी सूर्य से सबसे दूर; 22 दिसंबर — उत्तरी गोलार्ध का सबसे छोटा दिन; 3 जनवरी — पृथ्वी सूर्य के सबसे निकट।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. 21 ਜੂਨ\nB. 4 ਜੁਲਾਈ\nC. 22 ਦਸੰਬਰ\nD. 3 ਜਨਵਰੀ\n1. ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਿਨ\n2. ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਦਿਨ\n3. ਧਰਤੀ ਸੂਰਜ ਤੋਂ ਸਭ ਤੋਂ ਦੂਰ\n4. ਧਰਤੀ ਸੂਰਜ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ",
+    "options": [
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "21 ਜੂਨ — ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਿਨ; 4 ਜੁਲਾਈ — ਧਰਤੀ ਸੂਰਜ ਤੋਂ ਸਭ ਤੋਂ ਦੂਰ; 22 ਦਸੰਬਰ — ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਦਿਨ; 3 ਜਨਵਰੀ — ਧਰਤੀ ਸੂਰਜ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ।"
+   }
+  }
+ },
+ "WGE-001-CP003-Q-VP-E1-DIRECT-DECEMBER-SOLSTICE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which is the shortest day in the Northern Hemisphere?",
+    "options": [
+     "22 December",
+     "21 June",
+     "21 March",
+     "4 July"
+    ],
+    "explanation": "This date is called the winter solstice in the Northern Hemisphere."
+   },
+   "hi": {
+    "stem": "उत्तरी गोलार्ध का सबसे छोटा दिन कौन-सा है?",
+    "options": [
+     "22 दिसंबर",
+     "21 जून",
+     "21 मार्च",
+     "4 जुलाई"
+    ],
+    "explanation": "उत्तरी गोलार्ध में इस तिथि को शीत अयनांत कहते हैं।"
+   },
+   "pa": {
+    "stem": "ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਦਿਨ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+     "22 ਦਸੰਬਰ",
+     "21 ਜੂਨ",
+     "21 ਮਾਰਚ",
+     "4 ਜੁਲਾਈ"
+    ],
+    "explanation": "ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਇਸ ਤਾਰੀਖ਼ ਨੂੰ ਸਰਦੀਆਂ ਦਾ ਅਯਨਾਂਤ ਕਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP003-Q-VP-E1-MATCH-DECEMBER-SOLSTICE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Date and event)",
+    "options": [
+     "4 July — Shortest day in the Northern Hemisphere",
+     "3 January — Earth farthest from the Sun",
+     "23 September — Autumn equinox in the Northern Hemisphere",
+     "21 March — Longest day in the Northern Hemisphere"
+    ],
+    "explanation": "The correct pairs are: 23 September — Autumn equinox in the Northern Hemisphere; 4 July — Earth farthest from the Sun; 3 January — Earth nearest to the Sun; 21 March — Spring equinox in the Northern Hemisphere."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (तिथि और घटना)",
+    "options": [
+     "4 जुलाई — उत्तरी गोलार्ध का सबसे छोटा दिन",
+     "3 जनवरी — पृथ्वी सूर्य से सबसे दूर",
+     "23 सितंबर — उत्तरी गोलार्ध का शरद विषुव",
+     "21 मार्च — उत्तरी गोलार्ध का सबसे लंबा दिन"
+    ],
+    "explanation": "सही युग्म: 23 सितंबर — उत्तरी गोलार्ध का शरद विषुव; 4 जुलाई — पृथ्वी सूर्य से सबसे दूर; 3 जनवरी — पृथ्वी सूर्य के सबसे निकट; 21 मार्च — उत्तरी गोलार्ध का वसंत विषुव।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਤਾਰੀਖ਼ ਅਤੇ ਘਟਨਾ)",
+    "options": [
+     "4 ਜੁਲਾਈ — ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਦਿਨ",
+     "3 ਜਨਵਰੀ — ਧਰਤੀ ਸੂਰਜ ਤੋਂ ਸਭ ਤੋਂ ਦੂਰ",
+     "23 ਸਤੰਬਰ — ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਪਤਝੜ ਵਿਸ਼ੂਵ",
+     "21 ਮਾਰਚ — ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਿਨ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: 23 ਸਤੰਬਰ — ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਪਤਝੜ ਵਿਸ਼ੂਵ; 4 ਜੁਲਾਈ — ਧਰਤੀ ਸੂਰਜ ਤੋਂ ਸਭ ਤੋਂ ਦੂਰ; 3 ਜਨਵਰੀ — ਧਰਤੀ ਸੂਰਜ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ; 21 ਮਾਰਚ — ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਬਸੰਤ ਵਿਸ਼ੂਵ।"
+   }
+  }
+ },
+ "WGE-001-CP003-Q-VP-E1-DIRECT-MARCH-EQUINOX": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "In the Northern Hemisphere, 21 March is known as the:",
+    "options": [
+     "Autumn equinox",
+     "Spring equinox",
+     "Summer solstice",
+     "Winter solstice"
+    ],
+    "explanation": "On this date the Sun is overhead at the Equator. It is also called the vernal equinox."
+   },
+   "hi": {
+    "stem": "उत्तरी गोलार्ध में 21 मार्च को क्या कहते हैं?",
+    "options": [
+     "शरद विषुव",
+     "वसंत विषुव",
+     "ग्रीष्म अयनांत",
+     "शीत अयनांत"
+    ],
+    "explanation": "इस तिथि को सूर्य भूमध्य रेखा पर ठीक सिर के ऊपर होता है।"
+   },
+   "pa": {
+    "stem": "ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ 21 ਮਾਰਚ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਪਤਝੜ ਵਿਸ਼ੂਵ",
+     "ਬਸੰਤ ਵਿਸ਼ੂਵ",
+     "ਗਰਮੀਆਂ ਦਾ ਅਯਨਾਂਤ",
+     "ਸਰਦੀਆਂ ਦਾ ਅਯਨਾਂਤ"
+    ],
+    "explanation": "ਇਸ ਤਾਰੀਖ਼ ਨੂੰ ਸੂਰਜ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਬਿਲਕੁਲ ਸਿਰ ਉੱਤੇ ਹੁੰਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP003-Q-VP-E1-MATCH-MARCH-EQUINOX": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. 23 September\nB. 3 January\nC. 21 June\nD. 4 July\n1. Earth nearest to the Sun\n2. Earth farthest from the Sun\n3. Longest day in the Northern Hemisphere\n4. Autumn equinox in the Northern Hemisphere",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "23 September — Autumn equinox in the Northern Hemisphere; 3 January — Earth nearest to the Sun; 21 June — Longest day in the Northern Hemisphere; 4 July — Earth farthest from the Sun."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. 23 सितंबर\nB. 3 जनवरी\nC. 21 जून\nD. 4 जुलाई\n1. पृथ्वी सूर्य के सबसे निकट\n2. पृथ्वी सूर्य से सबसे दूर\n3. उत्तरी गोलार्ध का सबसे लंबा दिन\n4. उत्तरी गोलार्ध का शरद विषुव",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "23 सितंबर — उत्तरी गोलार्ध का शरद विषुव; 3 जनवरी — पृथ्वी सूर्य के सबसे निकट; 21 जून — उत्तरी गोलार्ध का सबसे लंबा दिन; 4 जुलाई — पृथ्वी सूर्य से सबसे दूर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. 23 ਸਤੰਬਰ\nB. 3 ਜਨਵਰੀ\nC. 21 ਜੂਨ\nD. 4 ਜੁਲਾਈ\n1. ਧਰਤੀ ਸੂਰਜ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ\n2. ਧਰਤੀ ਸੂਰਜ ਤੋਂ ਸਭ ਤੋਂ ਦੂਰ\n3. ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਿਨ\n4. ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਪਤਝੜ ਵਿਸ਼ੂਵ",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "23 ਸਤੰਬਰ — ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਪਤਝੜ ਵਿਸ਼ੂਵ; 3 ਜਨਵਰੀ — ਧਰਤੀ ਸੂਰਜ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ; 21 ਜੂਨ — ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਿਨ; 4 ਜੁਲਾਈ — ਧਰਤੀ ਸੂਰਜ ਤੋਂ ਸਭ ਤੋਂ ਦੂਰ।"
+   }
+  }
+ },
+ "WGE-001-CP003-Q-VP-E1-DIRECT-SEPTEMBER-EQUINOX": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which season begins in the Southern Hemisphere around 23 September?",
+    "options": [
+     "Autumn",
+     "Summer",
+     "Spring",
+     "Winter"
+    ],
+    "explanation": "Autumn begins in the Northern Hemisphere at the same time."
+   },
+   "hi": {
+    "stem": "23 सितंबर के आसपास दक्षिणी गोलार्ध में कौन-सी ऋतु शुरू होती है?",
+    "options": [
+     "पतझड़",
+     "गर्मी",
+     "वसंत",
+     "सर्दी"
+    ],
+    "explanation": "इसी समय उत्तरी गोलार्ध में पतझड़ शुरू होता है।"
+   },
+   "pa": {
+    "stem": "23 ਸਤੰਬਰ ਦੇ ਨੇੜੇ ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਕਿਹੜੀ ਰੁੱਤ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+     "ਪਤਝੜ",
+     "ਗਰਮੀ",
+     "ਬਸੰਤ",
+     "ਸਰਦੀ"
+    ],
+    "explanation": "ਇਸੇ ਵੇਲੇ ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਪਤਝੜ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP003-Q-VP-E1-MATCH-SEPTEMBER-EQUINOX": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Term and what it is linked with)",
+    "options": [
+     "Leap year — Day and night",
+     "Rotation — Change of seasons",
+     "Full Moon day — Lunar eclipse",
+     "Revolution with tilted axis — Solar eclipse"
+    ],
+    "explanation": "The correct pairs are: Full Moon day — Lunar eclipse; Leap year — 366 days; Rotation — Day and night; Revolution with tilted axis — Change of seasons."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (शब्द और उसका संबंध)",
+    "options": [
+     "लीप वर्ष — दिन और रात",
+     "घूर्णन — ऋतु परिवर्तन",
+     "पूर्णिमा — चंद्र ग्रहण",
+     "झुकी धुरी के साथ परिक्रमा — सूर्य ग्रहण"
+    ],
+    "explanation": "सही युग्म: पूर्णिमा — चंद्र ग्रहण; लीप वर्ष — 366 दिन; घूर्णन — दिन और रात; झुकी धुरी के साथ परिक्रमा — ऋतु परिवर्तन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਸ਼ਬਦ ਅਤੇ ਉਸ ਦਾ ਸੰਬੰਧ)",
+    "options": [
+     "ਲੀਪ ਸਾਲ — ਦਿਨ ਅਤੇ ਰਾਤ",
+     "ਧੁਰੀ ਦੁਆਲੇ ਘੁੰਮਣਾ — ਰੁੱਤਾਂ ਦੀ ਤਬਦੀਲੀ",
+     "ਪੁੰਨਿਆ — ਚੰਦਰ ਗ੍ਰਹਿਣ",
+     "ਝੁਕੀ ਧੁਰੀ ਨਾਲ ਪਰਿਕਰਮਾ — ਸੂਰਜ ਗ੍ਰਹਿਣ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਪੁੰਨਿਆ — ਚੰਦਰ ਗ੍ਰਹਿਣ; ਲੀਪ ਸਾਲ — 366 ਦਿਨ; ਧੁਰੀ ਦੁਆਲੇ ਘੁੰਮਣਾ — ਦਿਨ ਅਤੇ ਰਾਤ; ਝੁਕੀ ਧੁਰੀ ਨਾਲ ਪਰਿਕਰਮਾ — ਰੁੱਤਾਂ ਦੀ ਤਬਦੀਲੀ।"
+   }
+  }
+ },
+ "WGE-001-CP003-Q-VP-E1-DIRECT-PERIHELION": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The Earth is nearest to the Sun (perihelion) around which date?",
+    "options": [
+     "4 July",
+     "21 March",
+     "21 June",
+     "3 January"
+    ],
+    "explanation": "The distance is then about 14.7 crore km."
+   },
+   "hi": {
+    "stem": "पृथ्वी सूर्य के सबसे निकट (उपसौर) लगभग किस तिथि को होती है?",
+    "options": [
+     "4 जुलाई",
+     "21 मार्च",
+     "21 जून",
+     "3 जनवरी"
+    ],
+    "explanation": "उस समय दूरी लगभग 14.7 करोड़ किमी होती है।"
+   },
+   "pa": {
+    "stem": "ਧਰਤੀ ਸੂਰਜ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ (ਪੈਰੀਹੀਲੀਅਨ) ਲਗਭਗ ਕਿਹੜੀ ਤਾਰੀਖ਼ ਨੂੰ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+     "4 ਜੁਲਾਈ",
+     "21 ਮਾਰਚ",
+     "21 ਜੂਨ",
+     "3 ਜਨਵਰੀ"
+    ],
+    "explanation": "ਉਸ ਵੇਲੇ ਦੂਰੀ ਲਗਭਗ 14.7 ਕਰੋੜ ਕਿਲੋਮੀਟਰ ਹੁੰਦੀ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "NASA-EARTH-FACTSHEET",
+   "NASA-EARTH"
+  ]
+ },
+ "WGE-001-CP003-Q-VP-E1-MATCH-PERIHELION": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. New Moon day\nB. Full Moon day\nC. Rotation\nD. Leap year\n1. 366 days\n2. Lunar eclipse\n3. Day and night\n4. Solar eclipse",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-1, C-3, D-2",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "New Moon day — Solar eclipse; Full Moon day — Lunar eclipse; Rotation — Day and night; Leap year — 366 days."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. अमावस्या\nB. पूर्णिमा\nC. घूर्णन\nD. लीप वर्ष\n1. 366 दिन\n2. चंद्र ग्रहण\n3. दिन और रात\n4. सूर्य ग्रहण",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-1, C-3, D-2",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "अमावस्या — सूर्य ग्रहण; पूर्णिमा — चंद्र ग्रहण; घूर्णन — दिन और रात; लीप वर्ष — 366 दिन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮੱਸਿਆ\nB. ਪੁੰਨਿਆ\nC. ਧੁਰੀ ਦੁਆਲੇ ਘੁੰਮਣਾ\nD. ਲੀਪ ਸਾਲ\n1. 366 ਦਿਨ\n2. ਚੰਦਰ ਗ੍ਰਹਿਣ\n3. ਦਿਨ ਅਤੇ ਰਾਤ\n4. ਸੂਰਜ ਗ੍ਰਹਿਣ",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-1, C-3, D-2",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "ਮੱਸਿਆ — ਸੂਰਜ ਗ੍ਰਹਿਣ; ਪੁੰਨਿਆ — ਚੰਦਰ ਗ੍ਰਹਿਣ; ਧੁਰੀ ਦੁਆਲੇ ਘੁੰਮਣਾ — ਦਿਨ ਅਤੇ ਰਾਤ; ਲੀਪ ਸਾਲ — 366 ਦਿਨ।"
+   }
+  }
+ },
+ "WGE-001-CP003-Q-VP-E1-DIRECT-APHELION": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is the position called when the Earth is farthest from the Sun?",
+    "options": [
+     "Aphelion",
+     "Perihelion",
+     "Equinox",
+     "Apogee"
+    ],
+    "explanation": "It occurs around 4 July, when the distance is about 15.2 crore km. Apogee is the Moon's farthest position from the Earth."
+   },
+   "hi": {
+    "stem": "जब पृथ्वी सूर्य से सबसे दूर होती है, तो उस स्थिति को क्या कहते हैं?",
+    "options": [
+     "अपसौर",
+     "उपसौर",
+     "विषुव",
+     "अपभू"
+    ],
+    "explanation": "यह लगभग 4 जुलाई को होता है, जब दूरी लगभग 15.2 करोड़ किमी होती है। अपभू चंद्रमा की पृथ्वी से सबसे दूर की स्थिति है।"
+   },
+   "pa": {
+    "stem": "ਜਦੋਂ ਧਰਤੀ ਸੂਰਜ ਤੋਂ ਸਭ ਤੋਂ ਦੂਰ ਹੁੰਦੀ ਹੈ, ਤਾਂ ਉਸ ਸਥਿਤੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਅਪਹੀਲੀਅਨ",
+     "ਪੈਰੀਹੀਲੀਅਨ",
+     "ਵਿਸ਼ੂਵ",
+     "ਅਪੋਜੀ"
+    ],
+    "explanation": "ਇਹ ਲਗਭਗ 4 ਜੁਲਾਈ ਨੂੰ ਹੁੰਦਾ ਹੈ, ਜਦੋਂ ਦੂਰੀ ਲਗਭਗ 15.2 ਕਰੋੜ ਕਿਲੋਮੀਟਰ ਹੁੰਦੀ ਹੈ। ਅਪੋਜੀ ਚੰਦਰਮਾ ਦੀ ਧਰਤੀ ਤੋਂ ਸਭ ਤੋਂ ਦੂਰ ਦੀ ਸਥਿਤੀ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "NASA-EARTH-FACTSHEET",
+   "NASA-EARTH"
+  ]
+ },
+ "WGE-001-CP003-Q-VP-E1-MATCH-APHELION": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Date and event)",
+    "options": [
+     "3 January — Earth nearest to the Sun",
+     "4 July — Autumn equinox in the Northern Hemisphere",
+     "22 December — Earth farthest from the Sun",
+     "23 September — Spring equinox in the Northern Hemisphere"
+    ],
+    "explanation": "The correct pairs are: 3 January — Earth nearest to the Sun; 4 July — Earth farthest from the Sun; 22 December — Shortest day in the Northern Hemisphere; 23 September — Autumn equinox in the Northern Hemisphere."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (तिथि और घटना)",
+    "options": [
+     "3 जनवरी — पृथ्वी सूर्य के सबसे निकट",
+     "4 जुलाई — उत्तरी गोलार्ध का शरद विषुव",
+     "22 दिसंबर — पृथ्वी सूर्य से सबसे दूर",
+     "23 सितंबर — उत्तरी गोलार्ध का वसंत विषुव"
+    ],
+    "explanation": "सही युग्म: 3 जनवरी — पृथ्वी सूर्य के सबसे निकट; 4 जुलाई — पृथ्वी सूर्य से सबसे दूर; 22 दिसंबर — उत्तरी गोलार्ध का सबसे छोटा दिन; 23 सितंबर — उत्तरी गोलार्ध का शरद विषुव।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਤਾਰੀਖ਼ ਅਤੇ ਘਟਨਾ)",
+    "options": [
+     "3 ਜਨਵਰੀ — ਧਰਤੀ ਸੂਰਜ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ",
+     "4 ਜੁਲਾਈ — ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਪਤਝੜ ਵਿਸ਼ੂਵ",
+     "22 ਦਸੰਬਰ — ਧਰਤੀ ਸੂਰਜ ਤੋਂ ਸਭ ਤੋਂ ਦੂਰ",
+     "23 ਸਤੰਬਰ — ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਬਸੰਤ ਵਿਸ਼ੂਵ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: 3 ਜਨਵਰੀ — ਧਰਤੀ ਸੂਰਜ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ; 4 ਜੁਲਾਈ — ਧਰਤੀ ਸੂਰਜ ਤੋਂ ਸਭ ਤੋਂ ਦੂਰ; 22 ਦਸੰਬਰ — ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਦਿਨ; 23 ਸਤੰਬਰ — ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਪਤਝੜ ਵਿਸ਼ੂਵ।"
+   }
+  }
+ },
+ "WGE-001-CP004-Q-VP-E1-DIRECT-GNEISS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Gneiss is formed by the metamorphism of which igneous rock?",
+    "options": [
+     "Basalt",
+     "Obsidian",
+     "Granite",
+     "Pumice"
+    ],
+    "explanation": "Gneiss shows light and dark bands of minerals."
+   },
+   "hi": {
+    "stem": "नीस किस आग्नेय चट्टान के कायांतरण से बनती है?",
+    "options": [
+     "बेसाल्ट",
+     "ऑब्सीडियन",
+     "ग्रेनाइट",
+     "प्यूमिस"
+    ],
+    "explanation": "नीस में खनिजों की हल्की और गहरी पट्टियाँ दिखाई देती हैं।"
+   },
+   "pa": {
+    "stem": "ਨੀਸ ਕਿਹੜੀ ਅਗਨੀ ਚੱਟਾਨ ਦੇ ਰੂਪਾਂਤਰਣ ਨਾਲ ਬਣਦੀ ਹੈ?",
+    "options": [
+     "ਬਸਾਲਟ",
+     "ਓਬਸੀਡੀਅਨ",
+     "ਗ੍ਰੇਨਾਈਟ",
+     "ਪਿਊਮਿਸ"
+    ],
+    "explanation": "ਨੀਸ ਵਿੱਚ ਖਣਿਜਾਂ ਦੀਆਂ ਹਲਕੀਆਂ ਅਤੇ ਗੂੜ੍ਹੀਆਂ ਪੱਟੀਆਂ ਦਿਸਦੀਆਂ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP004-Q-VP-E1-MATCH-GNEISS": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Granite\nB. Limestone\nC. Sandstone\nD. Shale\n1. Slate\n2. Gneiss\n3. Marble\n4. Quartzite",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "Granite — Gneiss; Limestone — Marble; Sandstone — Quartzite; Shale — Slate."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ग्रेनाइट\nB. चूना पत्थर\nC. बलुआ पत्थर\nD. शेल\n1. स्लेट\n2. नीस\n3. संगमरमर\n4. क्वार्टजाइट",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "ग्रेनाइट — नीस; चूना पत्थर — संगमरमर; बलुआ पत्थर — क्वार्टजाइट; शेल — स्लेट।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਗ੍ਰੇਨਾਈਟ\nB. ਚੂਨਾ ਪੱਥਰ\nC. ਰੇਤਲਾ ਪੱਥਰ\nD. ਸ਼ੇਲ\n1. ਸਲੇਟ\n2. ਨੀਸ\n3. ਸੰਗਮਰਮਰ\n4. ਕੁਆਰਟਜ਼ਾਈਟ",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "ਗ੍ਰੇਨਾਈਟ — ਨੀਸ; ਚੂਨਾ ਪੱਥਰ — ਸੰਗਮਰਮਰ; ਰੇਤਲਾ ਪੱਥਰ — ਕੁਆਰਟਜ਼ਾਈਟ; ਸ਼ੇਲ — ਸਲੇਟ।"
+   }
+  }
+ },
+ "WGE-001-CP004-Q-VP-E1-DIRECT-OBSIDIAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which volcanic rock looks like glass?",
+    "options": [
+     "Basalt",
+     "Gabbro",
+     "Obsidian",
+     "Granite"
+    ],
+    "explanation": "The lava cools so quickly that crystals cannot form."
+   },
+   "hi": {
+    "stem": "कौन-सी ज्वालामुखीय चट्टान काँच जैसी दिखती है?",
+    "options": [
+     "बेसाल्ट",
+     "गैब्रो",
+     "ऑब्सीडियन",
+     "ग्रेनाइट"
+    ],
+    "explanation": "लावा इतनी जल्दी ठंडा होता है कि क्रिस्टल नहीं बन पाते।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੀ ਜਵਾਲਾਮੁਖੀ ਚੱਟਾਨ ਕੱਚ ਵਰਗੀ ਦਿਸਦੀ ਹੈ?",
+    "options": [
+     "ਬਸਾਲਟ",
+     "ਗੈਬਰੋ",
+     "ਓਬਸੀਡੀਅਨ",
+     "ਗ੍ਰੇਨਾਈਟ"
+    ],
+    "explanation": "ਲਾਵਾ ਇੰਨੀ ਛੇਤੀ ਠੰਢਾ ਹੁੰਦਾ ਹੈ ਕਿ ਰਵੇ ਨਹੀਂ ਬਣ ਸਕਦੇ।"
+   }
+  }
+ },
+ "WGE-001-CP004-Q-VP-E1-MATCH-OBSIDIAN": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Discontinuity and the layers it separates)",
+    "options": [
+     "Conrad discontinuity — Upper crust and lower crust",
+     "Gutenberg discontinuity — Outer core and inner core",
+     "Moho discontinuity — Mantle and outer core",
+     "Lehmann discontinuity — Crust and mantle"
+    ],
+    "explanation": "The correct pairs are: Conrad discontinuity — Upper crust and lower crust; Gutenberg discontinuity — Mantle and outer core; Moho discontinuity — Crust and mantle; Lehmann discontinuity — Outer core and inner core."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (असांतत्य और उससे अलग होने वाली परतें)",
+    "options": [
+     "कॉनराड असांतत्य — ऊपरी और निचली भूपर्पटी",
+     "गुटेनबर्ग असांतत्य — बाहरी क्रोड और आंतरिक क्रोड",
+     "मोहो असांतत्य — मैंटल और बाहरी क्रोड",
+     "लेहमैन असांतत्य — भूपर्पटी और मैंटल"
+    ],
+    "explanation": "सही युग्म: कॉनराड असांतत्य — ऊपरी और निचली भूपर्पटी; गुटेनबर्ग असांतत्य — मैंटल और बाहरी क्रोड; मोहो असांतत्य — भूपर्पटी और मैंटल; लेहमैन असांतत्य — बाहरी क्रोड और आंतरिक क्रोड।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਸੀਮਾ ਅਤੇ ਉਸ ਨਾਲ ਵੱਖ ਹੋਣ ਵਾਲੀਆਂ ਪਰਤਾਂ)",
+    "options": [
+     "ਕੋਨਰਾਡ ਸੀਮਾ — ਉੱਪਰਲੀ ਅਤੇ ਹੇਠਲੀ ਭੂ-ਪੇਪੜੀ",
+     "ਗੁਟਨਬਰਗ ਸੀਮਾ — ਬਾਹਰੀ ਕੋਰ ਅਤੇ ਅੰਦਰੂਨੀ ਕੋਰ",
+     "ਮੋਹੋ ਸੀਮਾ — ਮੈਂਟਲ ਅਤੇ ਬਾਹਰੀ ਕੋਰ",
+     "ਲੇਹਮਨ ਸੀਮਾ — ਭੂ-ਪੇਪੜੀ ਅਤੇ ਮੈਂਟਲ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕੋਨਰਾਡ ਸੀਮਾ — ਉੱਪਰਲੀ ਅਤੇ ਹੇਠਲੀ ਭੂ-ਪੇਪੜੀ; ਗੁਟਨਬਰਗ ਸੀਮਾ — ਮੈਂਟਲ ਅਤੇ ਬਾਹਰੀ ਕੋਰ; ਮੋਹੋ ਸੀਮਾ — ਭੂ-ਪੇਪੜੀ ਅਤੇ ਮੈਂਟਲ; ਲੇਹਮਨ ਸੀਮਾ — ਬਾਹਰੀ ਕੋਰ ਅਤੇ ਅੰਦਰੂਨੀ ਕੋਰ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-INTERIOR",
+   "NCERT-INTERIOR"
+  ]
+ },
+ "WGE-001-CP004-Q-VP-E1-DIRECT-PUMICE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which rock is so light that it can float on water?",
+    "options": [
+     "Granite",
+     "Marble",
+     "Pumice",
+     "Slate"
+    ],
+    "explanation": "Pumice is full of holes left by gas bubbles in the lava."
+   },
+   "hi": {
+    "stem": "कौन-सी चट्टान इतनी हल्की होती है कि पानी पर तैर सकती है?",
+    "options": [
+     "ग्रेनाइट",
+     "संगमरमर",
+     "प्यूमिस",
+     "स्लेट"
+    ],
+    "explanation": "लावे की गैस के बुलबुलों से प्यूमिस में बहुत-से छेद रह जाते हैं।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੀ ਚੱਟਾਨ ਇੰਨੀ ਹਲਕੀ ਹੁੰਦੀ ਹੈ ਕਿ ਪਾਣੀ ਉੱਤੇ ਤੈਰ ਸਕਦੀ ਹੈ?",
+    "options": [
+     "ਗ੍ਰੇਨਾਈਟ",
+     "ਸੰਗਮਰਮਰ",
+     "ਪਿਊਮਿਸ",
+     "ਸਲੇਟ"
+    ],
+    "explanation": "ਲਾਵੇ ਦੀ ਗੈਸ ਦੇ ਬੁਲਬੁਲਿਆਂ ਨਾਲ ਪਿਊਮਿਸ ਵਿੱਚ ਬਹੁਤ ਸਾਰੇ ਛੇਕ ਰਹਿ ਜਾਂਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP004-Q-VP-E1-MATCH-PUMICE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Lehmann discontinuity\nB. Gutenberg discontinuity\nC. Conrad discontinuity\nD. Moho discontinuity\n1. Upper crust and lower crust\n2. Crust and mantle\n3. Outer core and inner core\n4. Mantle and outer core",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "Lehmann discontinuity — Outer core and inner core; Gutenberg discontinuity — Mantle and outer core; Conrad discontinuity — Upper crust and lower crust; Moho discontinuity — Crust and mantle."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. लेहमैन असांतत्य\nB. गुटेनबर्ग असांतत्य\nC. कॉनराड असांतत्य\nD. मोहो असांतत्य\n1. ऊपरी और निचली भूपर्पटी\n2. भूपर्पटी और मैंटल\n3. बाहरी क्रोड और आंतरिक क्रोड\n4. मैंटल और बाहरी क्रोड",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "लेहमैन असांतत्य — बाहरी क्रोड और आंतरिक क्रोड; गुटेनबर्ग असांतत्य — मैंटल और बाहरी क्रोड; कॉनराड असांतत्य — ऊपरी और निचली भूपर्पटी; मोहो असांतत्य — भूपर्पटी और मैंटल।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਲੇਹਮਨ ਸੀਮਾ\nB. ਗੁਟਨਬਰਗ ਸੀਮਾ\nC. ਕੋਨਰਾਡ ਸੀਮਾ\nD. ਮੋਹੋ ਸੀਮਾ\n1. ਉੱਪਰਲੀ ਅਤੇ ਹੇਠਲੀ ਭੂ-ਪੇਪੜੀ\n2. ਭੂ-ਪੇਪੜੀ ਅਤੇ ਮੈਂਟਲ\n3. ਬਾਹਰੀ ਕੋਰ ਅਤੇ ਅੰਦਰੂਨੀ ਕੋਰ\n4. ਮੈਂਟਲ ਅਤੇ ਬਾਹਰੀ ਕੋਰ",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ਲੇਹਮਨ ਸੀਮਾ — ਬਾਹਰੀ ਕੋਰ ਅਤੇ ਅੰਦਰੂਨੀ ਕੋਰ; ਗੁਟਨਬਰਗ ਸੀਮਾ — ਮੈਂਟਲ ਅਤੇ ਬਾਹਰੀ ਕੋਰ; ਕੋਨਰਾਡ ਸੀਮਾ — ਉੱਪਰਲੀ ਅਤੇ ਹੇਠਲੀ ਭੂ-ਪੇਪੜੀ; ਮੋਹੋ ਸੀਮਾ — ਭੂ-ਪੇਪੜੀ ਅਤੇ ਮੈਂਟਲ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-INTERIOR",
+   "NCERT-INTERIOR"
+  ]
+ },
+ "WGE-001-CP004-Q-VP-E1-DIRECT-CONGLOMERATE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following is a sedimentary rock?",
+    "options": [
+     "Granite",
+     "Slate",
+     "Basalt",
+     "Sandstone"
+    ],
+    "explanation": "Sandstone is made of sand grains joined together. The Red Fort in Delhi is built of red sandstone."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सी अवसादी चट्टान है?",
+    "options": [
+     "ग्रेनाइट",
+     "स्लेट",
+     "बेसाल्ट",
+     "बलुआ पत्थर"
+    ],
+    "explanation": "बलुआ पत्थर रेत के कणों के जुड़ने से बनता है। दिल्ली का लाल क़िला लाल बलुआ पत्थर से बना है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਤਲਛਟੀ ਚੱਟਾਨ ਹੈ?",
+    "options": [
+     "ਗ੍ਰੇਨਾਈਟ",
+     "ਸਲੇਟ",
+     "ਬਸਾਲਟ",
+     "ਰੇਤਲਾ ਪੱਥਰ"
+    ],
+    "explanation": "ਰੇਤਲਾ ਪੱਥਰ ਰੇਤ ਦੇ ਕਣਾਂ ਦੇ ਜੁੜਨ ਨਾਲ ਬਣਦਾ ਹੈ। ਦਿੱਲੀ ਦਾ ਲਾਲ ਕਿਲ੍ਹਾ ਲਾਲ ਰੇਤਲੇ ਪੱਥਰ ਦਾ ਬਣਿਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP004-Q-VP-E1-MATCH-CONGLOMERATE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Rock and its type)",
+    "options": [
+     "Sandstone — Extrusive igneous rock",
+     "Marble — Sedimentary rock",
+     "Basalt — Metamorphic rock",
+     "Granite — Intrusive igneous rock"
+    ],
+    "explanation": "The correct pairs are: Granite — Intrusive igneous rock; Sandstone — Sedimentary rock; Marble — Metamorphic rock; Basalt — Extrusive igneous rock."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (चट्टान और उसका प्रकार)",
+    "options": [
+     "बलुआ पत्थर — बहिर्वेधी आग्नेय चट्टान",
+     "संगमरमर — अवसादी चट्टान",
+     "बेसाल्ट — कायांतरित चट्टान",
+     "ग्रेनाइट — अंतर्वेधी आग्नेय चट्टान"
+    ],
+    "explanation": "सही युग्म: ग्रेनाइट — अंतर्वेधी आग्नेय चट्टान; बलुआ पत्थर — अवसादी चट्टान; संगमरमर — कायांतरित चट्टान; बेसाल्ट — बहिर्वेधी आग्नेय चट्टान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਚੱਟਾਨ ਅਤੇ ਉਸ ਦੀ ਕਿਸਮ)",
+    "options": [
+     "ਰੇਤਲਾ ਪੱਥਰ — ਬਾਹਰੀ ਅਗਨੀ ਚੱਟਾਨ",
+     "ਸੰਗਮਰਮਰ — ਤਲਛਟੀ ਚੱਟਾਨ",
+     "ਬਸਾਲਟ — ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨ",
+     "ਗ੍ਰੇਨਾਈਟ — ਅੰਦਰੂਨੀ ਅਗਨੀ ਚੱਟਾਨ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਗ੍ਰੇਨਾਈਟ — ਅੰਦਰੂਨੀ ਅਗਨੀ ਚੱਟਾਨ; ਰੇਤਲਾ ਪੱਥਰ — ਤਲਛਟੀ ਚੱਟਾਨ; ਸੰਗਮਰਮਰ — ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨ; ਬਸਾਲਟ — ਬਾਹਰੀ ਅਗਨੀ ਚੱਟਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP004-Q-VP-E1-DIRECT-COAL": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following is an organic sedimentary rock?",
+    "options": [
+     "Coal",
+     "Basalt",
+     "Quartzite",
+     "Obsidian"
+    ],
+    "explanation": "Coal is formed from the remains of plants buried for millions of years."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सी जैविक अवसादी चट्टान है?",
+    "options": [
+     "कोयला",
+     "बेसाल्ट",
+     "क्वार्टजाइट",
+     "ऑब्सीडियन"
+    ],
+    "explanation": "कोयला लाखों वर्षों तक दबे पौधों के अवशेषों से बनता है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਜੈਵਿਕ ਤਲਛਟੀ ਚੱਟਾਨ ਹੈ?",
+    "options": [
+     "ਕੋਲਾ",
+     "ਬਸਾਲਟ",
+     "ਕੁਆਰਟਜ਼ਾਈਟ",
+     "ਓਬਸੀਡੀਅਨ"
+    ],
+    "explanation": "ਕੋਲਾ ਲੱਖਾਂ ਸਾਲ ਦੱਬੀ ਰਹੀ ਪੌਦਿਆਂ ਦੀ ਰਹਿੰਦ-ਖੂੰਹਦ ਤੋਂ ਬਣਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP004-Q-VP-E1-MATCH-COAL": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Basalt\nB. Sandstone\nC. Granite\nD. Marble\n1. Metamorphic rock\n2. Intrusive igneous rock\n3. Sedimentary rock\n4. Extrusive igneous rock",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "Basalt — Extrusive igneous rock; Sandstone — Sedimentary rock; Granite — Intrusive igneous rock; Marble — Metamorphic rock."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. बेसाल्ट\nB. बलुआ पत्थर\nC. ग्रेनाइट\nD. संगमरमर\n1. कायांतरित चट्टान\n2. अंतर्वेधी आग्नेय चट्टान\n3. अवसादी चट्टान\n4. बहिर्वेधी आग्नेय चट्टान",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "बेसाल्ट — बहिर्वेधी आग्नेय चट्टान; बलुआ पत्थर — अवसादी चट्टान; ग्रेनाइट — अंतर्वेधी आग्नेय चट्टान; संगमरमर — कायांतरित चट्टान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਬਸਾਲਟ\nB. ਰੇਤਲਾ ਪੱਥਰ\nC. ਗ੍ਰੇਨਾਈਟ\nD. ਸੰਗਮਰਮਰ\n1. ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨ\n2. ਅੰਦਰੂਨੀ ਅਗਨੀ ਚੱਟਾਨ\n3. ਤਲਛਟੀ ਚੱਟਾਨ\n4. ਬਾਹਰੀ ਅਗਨੀ ਚੱਟਾਨ",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ਬਸਾਲਟ — ਬਾਹਰੀ ਅਗਨੀ ਚੱਟਾਨ; ਰੇਤਲਾ ਪੱਥਰ — ਤਲਛਟੀ ਚੱਟਾਨ; ਗ੍ਰੇਨਾਈਟ — ਅੰਦਰੂਨੀ ਅਗਨੀ ਚੱਟਾਨ; ਸੰਗਮਰਮਰ — ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP004-Q-VP-E1-DIRECT-GABBRO": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The Conrad discontinuity lies between which two parts?",
+    "options": [
+     "Upper crust and lower crust",
+     "Crust and mantle",
+     "Mantle and outer core",
+     "Outer core and inner core"
+    ],
+    "explanation": "It is the first discontinuity met below the surface of the continents."
+   },
+   "hi": {
+    "stem": "कॉनराड असांतत्य किन दो भागों के बीच है?",
+    "options": [
+     "ऊपरी भूपर्पटी और निचली भूपर्पटी",
+     "भूपर्पटी और मैंटल",
+     "मैंटल और बाहरी क्रोड",
+     "बाहरी क्रोड और आंतरिक क्रोड"
+    ],
+    "explanation": "महाद्वीपों की सतह के नीचे सबसे पहले यही असांतत्य मिलता है।"
+   },
+   "pa": {
+    "stem": "ਕੋਨਰਾਡ ਸੀਮਾ ਕਿਹੜੇ ਦੋ ਹਿੱਸਿਆਂ ਦੇ ਵਿਚਕਾਰ ਹੈ?",
+    "options": [
+     "ਉੱਪਰਲੀ ਭੂ-ਪੇਪੜੀ ਅਤੇ ਹੇਠਲੀ ਭੂ-ਪੇਪੜੀ",
+     "ਭੂ-ਪੇਪੜੀ ਅਤੇ ਮੈਂਟਲ",
+     "ਮੈਂਟਲ ਅਤੇ ਬਾਹਰੀ ਕੋਰ",
+     "ਬਾਹਰੀ ਕੋਰ ਅਤੇ ਅੰਦਰੂਨੀ ਕੋਰ"
+    ],
+    "explanation": "ਮਹਾਂਦੀਪਾਂ ਦੀ ਸਤਹ ਹੇਠਾਂ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਇਹੀ ਸੀਮਾ ਮਿਲਦੀ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-INTERIOR",
+   "NCERT-INTERIOR"
+  ]
+ },
+ "WGE-001-CP004-Q-VP-E1-MATCH-GABBRO": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Original rock and the metamorphic rock formed from it)",
+    "options": [
+     "Shale — Slate",
+     "Granite — Quartzite",
+     "Limestone — Gneiss",
+     "Sandstone — Marble"
+    ],
+    "explanation": "The correct pairs are: Shale — Slate; Granite — Gneiss; Limestone — Marble; Sandstone — Quartzite."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (मूल चट्टान और उससे बनी कायांतरित चट्टान)",
+    "options": [
+     "शेल — स्लेट",
+     "ग्रेनाइट — क्वार्टजाइट",
+     "चूना पत्थर — नीस",
+     "बलुआ पत्थर — संगमरमर"
+    ],
+    "explanation": "सही युग्म: शेल — स्लेट; ग्रेनाइट — नीस; चूना पत्थर — संगमरमर; बलुआ पत्थर — क्वार्टजाइट।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਮੂਲ ਚੱਟਾਨ ਅਤੇ ਉਸ ਤੋਂ ਬਣੀ ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨ)",
+    "options": [
+     "ਸ਼ੇਲ — ਸਲੇਟ",
+     "ਗ੍ਰੇਨਾਈਟ — ਕੁਆਰਟਜ਼ਾਈਟ",
+     "ਚੂਨਾ ਪੱਥਰ — ਨੀਸ",
+     "ਰੇਤਲਾ ਪੱਥਰ — ਸੰਗਮਰਮਰ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸ਼ੇਲ — ਸਲੇਟ; ਗ੍ਰੇਨਾਈਟ — ਨੀਸ; ਚੂਨਾ ਪੱਥਰ — ਸੰਗਮਰਮਰ; ਰੇਤਲਾ ਪੱਥਰ — ਕੁਆਰਟਜ਼ਾਈਟ।"
+   }
+  }
+ },
+ "WGE-001-CP005-Q-VP-E1-DIRECT-RED-SEA-RIFT": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "The Red Sea was formed because which two plates are moving apart?",
+    "options": [
+     "Indian and Eurasian plates",
+     "African and Arabian plates",
+     "Pacific and Nazca plates",
+     "North American and Caribbean plates"
+    ],
+    "explanation": "The Red Sea is still widening slowly."
+   },
+   "hi": {
+    "stem": "लाल सागर किन दो प्लेटों के दूर जाने से बना?",
+    "options": [
+     "भारतीय और यूरेशियाई प्लेट",
+     "अफ्रीकी और अरब प्लेट",
+     "प्रशांत और नाज़्का प्लेट",
+     "उत्तरी अमेरिकी और कैरेबियाई प्लेट"
+    ],
+    "explanation": "लाल सागर अब भी धीरे-धीरे चौड़ा हो रहा है।"
+   },
+   "pa": {
+    "stem": "ਲਾਲ ਸਾਗਰ ਕਿਹੜੀਆਂ ਦੋ ਪਲੇਟਾਂ ਦੇ ਦੂਰ ਜਾਣ ਨਾਲ ਬਣਿਆ?",
+    "options": [
+     "ਭਾਰਤੀ ਅਤੇ ਯੂਰੇਸ਼ੀਆਈ ਪਲੇਟ",
+     "ਅਫ਼ਰੀਕੀ ਅਤੇ ਅਰਬੀ ਪਲੇਟ",
+     "ਪ੍ਰਸ਼ਾਂਤ ਅਤੇ ਨਾਜ਼ਕਾ ਪਲੇਟ",
+     "ਉੱਤਰੀ ਅਮਰੀਕੀ ਅਤੇ ਕੈਰੇਬੀਅਨ ਪਲੇਟ"
+    ],
+    "explanation": "ਲਾਲ ਸਾਗਰ ਹੁਣ ਵੀ ਹੌਲੀ-ਹੌਲੀ ਚੌੜਾ ਹੋ ਰਿਹਾ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-CONTINENTS",
+   "NCERT-PLATES"
+  ]
+ },
+ "WGE-001-CP005-Q-VP-E1-MATCH-RED-SEA-RIFT": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Tuzo Wilson\nB. Harry Hess\nC. Alfred Wegener\nD. Arthur Holmes\n1. Convection currents in the mantle\n2. Continental drift\n3. Transform faults\n4. Sea-floor spreading",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-3, B-1, C-4, D-2",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "Tuzo Wilson — Transform faults; Harry Hess — Sea-floor spreading; Alfred Wegener — Continental drift; Arthur Holmes — Convection currents in the mantle."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. टूज़ो विल्सन\nB. हैरी हेस\nC. अल्फ्रेड वेगनर\nD. आर्थर होम्स\n1. मैंटल की संवहन धाराएँ\n2. महाद्वीपीय विस्थापन\n3. रूपांतर भ्रंश\n4. समुद्र-तल प्रसरण",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-3, B-1, C-4, D-2",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "टूज़ो विल्सन — रूपांतर भ्रंश; हैरी हेस — समुद्र-तल प्रसरण; अल्फ्रेड वेगनर — महाद्वीपीय विस्थापन; आर्थर होम्स — मैंटल की संवहन धाराएँ।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਟੂਜ਼ੋ ਵਿਲਸਨ\nB. ਹੈਰੀ ਹੈੱਸ\nC. ਅਲਫ਼ਰੈੱਡ ਵੈਗਨਰ\nD. ਆਰਥਰ ਹੋਮਜ਼\n1. ਮੈਂਟਲ ਦੀਆਂ ਸੰਵਹਿਣੀ ਧਾਰਾਵਾਂ\n2. ਮਹਾਂਦੀਪੀ ਖਿਸਕਾਅ\n3. ਟਰਾਂਸਫਾਰਮ ਤਰੇੜਾਂ\n4. ਸਮੁੰਦਰੀ ਤਲ ਦਾ ਫੈਲਾਅ",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-3, B-1, C-4, D-2",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "ਟੂਜ਼ੋ ਵਿਲਸਨ — ਟਰਾਂਸਫਾਰਮ ਤਰੇੜਾਂ; ਹੈਰੀ ਹੈੱਸ — ਸਮੁੰਦਰੀ ਤਲ ਦਾ ਫੈਲਾਅ; ਅਲਫ਼ਰੈੱਡ ਵੈਗਨਰ — ਮਹਾਂਦੀਪੀ ਖਿਸਕਾਅ; ਆਰਥਰ ਹੋਮਜ਼ — ਮੈਂਟਲ ਦੀਆਂ ਸੰਵਹਿਣੀ ਧਾਰਾਵਾਂ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-CONTINENTS",
+   "NCERT-PLATES"
+  ]
+ },
+ "WGE-001-CP005-Q-VP-E1-DIRECT-MARIANA-TRENCH": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which is the largest tectonic plate?",
+    "options": [
+     "Pacific Plate",
+     "Eurasian Plate",
+     "African Plate",
+     "Indian Plate"
+    ],
+    "explanation": "The Pacific Plate is almost entirely oceanic."
+   },
+   "hi": {
+    "stem": "सबसे बड़ी विवर्तनिक प्लेट कौन-सी है?",
+    "options": [
+     "प्रशांत प्लेट",
+     "यूरेशियाई प्लेट",
+     "अफ्रीकी प्लेट",
+     "भारतीय प्लेट"
+    ],
+    "explanation": "प्रशांत प्लेट लगभग पूरी तरह महासागरीय प्लेट है।"
+   },
+   "pa": {
+    "stem": "ਸਭ ਤੋਂ ਵੱਡੀ ਟੈਕਟੋਨਿਕ ਪਲੇਟ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ",
+     "ਯੂਰੇਸ਼ੀਆਈ ਪਲੇਟ",
+     "ਅਫ਼ਰੀਕੀ ਪਲੇਟ",
+     "ਭਾਰਤੀ ਪਲੇਟ"
+    ],
+    "explanation": "ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ ਲਗਭਗ ਪੂਰੀ ਤਰ੍ਹਾਂ ਮਹਾਂਸਾਗਰੀ ਪਲੇਟ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-CONTINENTS",
+   "NCERT-PLATES"
+  ]
+ },
+ "WGE-001-CP005-Q-VP-E1-MATCH-MARIANA-TRENCH": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Minor plate and its location)",
+    "options": [
+     "Cocos Plate — Between Central America and the Pacific Plate",
+     "Nazca Plate — Mostly the land of Saudi Arabia",
+     "Philippine Plate — Between South America and the Pacific Plate",
+     "Arabian Plate — Between the Asiatic and Pacific plates"
+    ],
+    "explanation": "The correct pairs are: Cocos Plate — Between Central America and the Pacific Plate; Nazca Plate — Between South America and the Pacific Plate; Philippine Plate — Between the Asiatic and Pacific plates; Arabian Plate — Mostly the land of Saudi Arabia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (छोटी प्लेट और उसकी स्थिति)",
+    "options": [
+     "कोकोस प्लेट — मध्य अमेरिका और प्रशांत प्लेट के बीच",
+     "नाज़्का प्लेट — अधिकतर सऊदी अरब का भूभाग",
+     "फ़िलीपीन प्लेट — दक्षिण अमेरिका और प्रशांत प्लेट के बीच",
+     "अरब प्लेट — एशियाई और प्रशांत प्लेट के बीच"
+    ],
+    "explanation": "सही युग्म: कोकोस प्लेट — मध्य अमेरिका और प्रशांत प्लेट के बीच; नाज़्का प्लेट — दक्षिण अमेरिका और प्रशांत प्लेट के बीच; फ़िलीपीन प्लेट — एशियाई और प्रशांत प्लेट के बीच; अरब प्लेट — अधिकतर सऊदी अरब का भूभाग।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਛੋਟੀ ਪਲੇਟ ਅਤੇ ਉਸ ਦੀ ਸਥਿਤੀ)",
+    "options": [
+     "ਕੋਕੋਸ ਪਲੇਟ — ਮੱਧ ਅਮਰੀਕਾ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ ਵਿਚਕਾਰ",
+     "ਨਾਜ਼ਕਾ ਪਲੇਟ — ਜ਼ਿਆਦਾਤਰ ਸਾਊਦੀ ਅਰਬ ਦਾ ਥਲ ਭਾਗ",
+     "ਫਿਲੀਪੀਨ ਪਲੇਟ — ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ ਵਿਚਕਾਰ",
+     "ਅਰਬੀ ਪਲੇਟ — ਏਸ਼ੀਆਈ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ ਵਿਚਕਾਰ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕੋਕੋਸ ਪਲੇਟ — ਮੱਧ ਅਮਰੀਕਾ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ ਵਿਚਕਾਰ; ਨਾਜ਼ਕਾ ਪਲੇਟ — ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ ਵਿਚਕਾਰ; ਫਿਲੀਪੀਨ ਪਲੇਟ — ਏਸ਼ੀਆਈ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ ਵਿਚਕਾਰ; ਅਰਬੀ ਪਲੇਟ — ਜ਼ਿਆਦਾਤਰ ਸਾਊਦੀ ਅਰਬ ਦਾ ਥਲ ਭਾਗ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-CONTINENTS",
+   "NCERT-PLATES"
+  ]
+ },
+ "WGE-001-CP005-Q-VP-E1-DIRECT-EAST-PACIFIC-RISE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following was part of the ancient landmass Gondwanaland?",
+    "options": [
+     "North America",
+     "Europe",
+     "Greenland",
+     "India"
+    ],
+    "explanation": "Gondwanaland also included South America, Africa, Australia and Antarctica. The others belonged to Laurasia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन प्राचीन भूखंड गोंडवानालैंड का भाग था?",
+    "options": [
+     "उत्तरी अमेरिका",
+     "यूरोप",
+     "ग्रीनलैंड",
+     "भारत"
+    ],
+    "explanation": "गोंडवानालैंड में दक्षिण अमेरिका, अफ्रीका, ऑस्ट्रेलिया और अंटार्कटिका भी थे। बाकी तीनों लॉरेशिया में थे।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਪ੍ਰਾਚੀਨ ਥਲ ਭਾਗ ਗੋਂਡਵਾਨਾਲੈਂਡ ਦਾ ਹਿੱਸਾ ਸੀ?",
+    "options": [
+     "ਉੱਤਰੀ ਅਮਰੀਕਾ",
+     "ਯੂਰਪ",
+     "ਗ੍ਰੀਨਲੈਂਡ",
+     "ਭਾਰਤ"
+    ],
+    "explanation": "ਗੋਂਡਵਾਨਾਲੈਂਡ ਵਿੱਚ ਦੱਖਣੀ ਅਮਰੀਕਾ, ਅਫ਼ਰੀਕਾ, ਆਸਟ੍ਰੇਲੀਆ ਅਤੇ ਅੰਟਾਰਕਟਿਕਾ ਵੀ ਸਨ। ਬਾਕੀ ਤਿੰਨੇ ਲੌਰੇਸ਼ੀਆ ਵਿੱਚ ਸਨ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-CONTINENTS",
+   "NCERT-PLATES"
+  ]
+ },
+ "WGE-001-CP005-Q-VP-E1-MATCH-EAST-PACIFIC-RISE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Cocos Plate\nB. Philippine Plate\nC. Nazca Plate\nD. Arabian Plate\n1. Between South America and the Pacific Plate\n2. Between the Asiatic and Pacific plates\n3. Between Central America and the Pacific Plate\n4. Mostly the land of Saudi Arabia",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "Cocos Plate — Between Central America and the Pacific Plate; Philippine Plate — Between the Asiatic and Pacific plates; Nazca Plate — Between South America and the Pacific Plate; Arabian Plate — Mostly the land of Saudi Arabia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. कोकोस प्लेट\nB. फ़िलीपीन प्लेट\nC. नाज़्का प्लेट\nD. अरब प्लेट\n1. दक्षिण अमेरिका और प्रशांत प्लेट के बीच\n2. एशियाई और प्रशांत प्लेट के बीच\n3. मध्य अमेरिका और प्रशांत प्लेट के बीच\n4. अधिकतर सऊदी अरब का भूभाग",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "कोकोस प्लेट — मध्य अमेरिका और प्रशांत प्लेट के बीच; फ़िलीपीन प्लेट — एशियाई और प्रशांत प्लेट के बीच; नाज़्का प्लेट — दक्षिण अमेरिका और प्रशांत प्लेट के बीच; अरब प्लेट — अधिकतर सऊदी अरब का भूभाग।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕੋਕੋਸ ਪਲੇਟ\nB. ਫਿਲੀਪੀਨ ਪਲੇਟ\nC. ਨਾਜ਼ਕਾ ਪਲੇਟ\nD. ਅਰਬੀ ਪਲੇਟ\n1. ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ ਵਿਚਕਾਰ\n2. ਏਸ਼ੀਆਈ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ ਵਿਚਕਾਰ\n3. ਮੱਧ ਅਮਰੀਕਾ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ ਵਿਚਕਾਰ\n4. ਜ਼ਿਆਦਾਤਰ ਸਾਊਦੀ ਅਰਬ ਦਾ ਥਲ ਭਾਗ",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "ਕੋਕੋਸ ਪਲੇਟ — ਮੱਧ ਅਮਰੀਕਾ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ ਵਿਚਕਾਰ; ਫਿਲੀਪੀਨ ਪਲੇਟ — ਏਸ਼ੀਆਈ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ ਵਿਚਕਾਰ; ਨਾਜ਼ਕਾ ਪਲੇਟ — ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ ਵਿਚਕਾਰ; ਅਰਬੀ ਪਲੇਟ — ਜ਼ਿਆਦਾਤਰ ਸਾਊਦੀ ਅਰਬ ਦਾ ਥਲ ਭਾਗ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-CONTINENTS",
+   "NCERT-PLATES"
+  ]
+ },
+ "WGE-001-CP005-Q-VP-E1-DIRECT-ALEUTIAN-ARC": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The Mariana Trench has been formed by the sinking of which plate?",
+    "options": [
+     "Pacific Plate",
+     "Indian Plate",
+     "African Plate",
+     "Arabian Plate"
+    ],
+    "explanation": "It is the deepest trench in the world, about 11 km deep, in the western Pacific."
+   },
+   "hi": {
+    "stem": "मेरियाना गर्त किस प्लेट के नीचे धँसने से बना है?",
+    "options": [
+     "प्रशांत प्लेट",
+     "भारतीय प्लेट",
+     "अफ्रीकी प्लेट",
+     "अरब प्लेट"
+    ],
+    "explanation": "यह विश्व का सबसे गहरा गर्त है। पश्चिमी प्रशांत में स्थित इस गर्त की गहराई लगभग 11 किमी है।"
+   },
+   "pa": {
+    "stem": "ਮੇਰੀਆਨਾ ਖਾਈ ਕਿਹੜੀ ਪਲੇਟ ਦੇ ਹੇਠਾਂ ਧਸਣ ਨਾਲ ਬਣੀ ਹੈ?",
+    "options": [
+     "ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ",
+     "ਭਾਰਤੀ ਪਲੇਟ",
+     "ਅਫ਼ਰੀਕੀ ਪਲੇਟ",
+     "ਅਰਬੀ ਪਲੇਟ"
+    ],
+    "explanation": "ਇਹ ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਡੂੰਘੀ ਖਾਈ ਹੈ। ਪੱਛਮੀ ਪ੍ਰਸ਼ਾਂਤ ਦੀ ਇਹ ਖਾਈ ਲਗਭਗ 11 ਕਿਲੋਮੀਟਰ ਡੂੰਘੀ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-CONTINENTS",
+   "NCERT-PLATES"
+  ]
+ },
+ "WGE-001-CP005-Q-VP-E1-MATCH-ALEUTIAN-ARC": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Feature and how it was formed)",
+    "options": [
+     "Mid-Atlantic Ridge — Plates moving apart",
+     "Himalayas — Hotspot volcanoes",
+     "Hawaiian Islands — Plates sliding past each other",
+     "San Andreas Fault — Oceanic plate sinking under a continental plate"
+    ],
+    "explanation": "The correct pairs are: Mid-Atlantic Ridge — Plates moving apart; Himalayas — Collision of two continental plates; Hawaiian Islands — Hotspot volcanoes; San Andreas Fault — Plates sliding past each other."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (भू-आकृति और उसके बनने का कारण)",
+    "options": [
+     "मध्य-अटलांटिक कटक — प्लेटों का दूर जाना",
+     "हिमालय — हॉटस्पॉट ज्वालामुखी",
+     "हवाई द्वीप — प्लेटों का एक-दूसरे के साथ खिसकना",
+     "सैन एंड्रियास भ्रंश — महाद्वीपीय प्लेट के नीचे महासागरीय प्लेट का धँसना"
+    ],
+    "explanation": "सही युग्म: मध्य-अटलांटिक कटक — प्लेटों का दूर जाना; हिमालय — दो महाद्वीपीय प्लेटों की टक्कर; हवाई द्वीप — हॉटस्पॉट ज्वालामुखी; सैन एंड्रियास भ्रंश — प्लेटों का एक-दूसरे के साथ खिसकना।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਭੂ-ਆਕਾਰ ਅਤੇ ਉਸ ਦੇ ਬਣਨ ਦਾ ਕਾਰਨ)",
+    "options": [
+     "ਮੱਧ-ਅਟਲਾਂਟਿਕ ਪਹਾੜੀ ਲੜੀ — ਪਲੇਟਾਂ ਦਾ ਦੂਰ ਜਾਣਾ",
+     "ਹਿਮਾਲਿਆ — ਹੌਟਸਪੌਟ ਜਵਾਲਾਮੁਖੀ",
+     "ਹਵਾਈ ਟਾਪੂ — ਪਲੇਟਾਂ ਦਾ ਇੱਕ-ਦੂਜੀ ਦੇ ਨਾਲ-ਨਾਲ ਖਿਸਕਣਾ",
+     "ਸੈਨ ਐਂਡਰੀਅਸ ਤਰੇੜ — ਮਹਾਂਦੀਪੀ ਪਲੇਟ ਹੇਠਾਂ ਮਹਾਂਸਾਗਰੀ ਪਲੇਟ ਦਾ ਧਸਣਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਮੱਧ-ਅਟਲਾਂਟਿਕ ਪਹਾੜੀ ਲੜੀ — ਪਲੇਟਾਂ ਦਾ ਦੂਰ ਜਾਣਾ; ਹਿਮਾਲਿਆ — ਦੋ ਮਹਾਂਦੀਪੀ ਪਲੇਟਾਂ ਦੀ ਟੱਕਰ; ਹਵਾਈ ਟਾਪੂ — ਹੌਟਸਪੌਟ ਜਵਾਲਾਮੁਖੀ; ਸੈਨ ਐਂਡਰੀਅਸ ਤਰੇੜ — ਪਲੇਟਾਂ ਦਾ ਇੱਕ-ਦੂਜੀ ਦੇ ਨਾਲ-ਨਾਲ ਖਿਸਕਣਾ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-CONTINENTS",
+   "NCERT-PLATES"
+  ]
+ },
+ "WGE-001-CP005-Q-VP-E1-DIRECT-HIMALAYA-COLLISION": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The world's major lithospheric plates are generally counted as how many?",
+    "options": [
+     "Three",
+     "Five",
+     "Twenty",
+     "Seven"
+    ],
+    "explanation": "Among them are the Pacific, Eurasian, African and Antarctic plates. There are also several minor plates."
+   },
+   "hi": {
+    "stem": "स्थलमंडल की बड़ी प्लेटें सामान्यतः कितनी मानी जाती हैं?",
+    "options": [
+     "तीन",
+     "पाँच",
+     "बीस",
+     "सात"
+    ],
+    "explanation": "प्रशांत, यूरेशियाई, अफ्रीकी और अंटार्कटिक प्लेटें इनमें शामिल हैं। इनके अलावा कई छोटी प्लेटें भी हैं।"
+   },
+   "pa": {
+    "stem": "ਥਲ-ਮੰਡਲ ਦੀਆਂ ਵੱਡੀਆਂ ਪਲੇਟਾਂ ਆਮ ਤੌਰ ’ਤੇ ਕਿੰਨੀਆਂ ਮੰਨੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+    "options": [
+     "ਤਿੰਨ",
+     "ਪੰਜ",
+     "ਵੀਹ",
+     "ਸੱਤ"
+    ],
+    "explanation": "ਪ੍ਰਸ਼ਾਂਤ, ਯੂਰੇਸ਼ੀਆਈ, ਅਫ਼ਰੀਕੀ ਅਤੇ ਅੰਟਾਰਕਟਿਕ ਪਲੇਟਾਂ ਇਹਨਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ। ਇਹਨਾਂ ਤੋਂ ਇਲਾਵਾ ਕਈ ਛੋਟੀਆਂ ਪਲੇਟਾਂ ਵੀ ਹਨ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-CONTINENTS",
+   "NCERT-PLATES"
+  ]
+ },
+ "WGE-001-CP005-Q-VP-E1-MATCH-HIMALAYA-COLLISION": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Mid-Atlantic Ridge\nB. Andes\nC. Hawaiian Islands\nD. Himalayas\n1. Plates moving apart\n2. Hotspot volcanoes\n3. Oceanic plate sinking under a continental plate\n4. Collision of two continental plates",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "Mid-Atlantic Ridge — Plates moving apart; Andes — Oceanic plate sinking under a continental plate; Hawaiian Islands — Hotspot volcanoes; Himalayas — Collision of two continental plates."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. मध्य-अटलांटिक कटक\nB. एंडीज\nC. हवाई द्वीप\nD. हिमालय\n1. प्लेटों का दूर जाना\n2. हॉटस्पॉट ज्वालामुखी\n3. महाद्वीपीय प्लेट के नीचे महासागरीय प्लेट का धँसना\n4. दो महाद्वीपीय प्लेटों की टक्कर",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "मध्य-अटलांटिक कटक — प्लेटों का दूर जाना; एंडीज — महाद्वीपीय प्लेट के नीचे महासागरीय प्लेट का धँसना; हवाई द्वीप — हॉटस्पॉट ज्वालामुखी; हिमालय — दो महाद्वीपीय प्लेटों की टक्कर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮੱਧ-ਅਟਲਾਂਟਿਕ ਪਹਾੜੀ ਲੜੀ\nB. ਐਂਡੀਜ਼\nC. ਹਵਾਈ ਟਾਪੂ\nD. ਹਿਮਾਲਿਆ\n1. ਪਲੇਟਾਂ ਦਾ ਦੂਰ ਜਾਣਾ\n2. ਹੌਟਸਪੌਟ ਜਵਾਲਾਮੁਖੀ\n3. ਮਹਾਂਦੀਪੀ ਪਲੇਟ ਹੇਠਾਂ ਮਹਾਂਸਾਗਰੀ ਪਲੇਟ ਦਾ ਧਸਣਾ\n4. ਦੋ ਮਹਾਂਦੀਪੀ ਪਲੇਟਾਂ ਦੀ ਟੱਕਰ",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "ਮੱਧ-ਅਟਲਾਂਟਿਕ ਪਹਾੜੀ ਲੜੀ — ਪਲੇਟਾਂ ਦਾ ਦੂਰ ਜਾਣਾ; ਐਂਡੀਜ਼ — ਮਹਾਂਦੀਪੀ ਪਲੇਟ ਹੇਠਾਂ ਮਹਾਂਸਾਗਰੀ ਪਲੇਟ ਦਾ ਧਸਣਾ; ਹਵਾਈ ਟਾਪੂ — ਹੌਟਸਪੌਟ ਜਵਾਲਾਮੁਖੀ; ਹਿਮਾਲਿਆ — ਦੋ ਮਹਾਂਦੀਪੀ ਪਲੇਟਾਂ ਦੀ ਟੱਕਰ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-CONTINENTS",
+   "NCERT-PLATES"
+  ]
+ },
+ "WGE-001-CP005-Q-VP-E1-DIRECT-SAN-ANDREAS-TRANSFORM": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which currents in the mantle are considered a main cause of plate movement?",
+    "options": [
+     "Ocean currents",
+     "Air currents",
+     "Convection currents",
+     "Tidal currents"
+    ],
+    "explanation": "Hot material rises, spreads, cools and sinks again, and this helps to move the plates."
+   },
+   "hi": {
+    "stem": "मैंटल की कौन-सी धाराएँ प्लेटों की गति का मुख्य कारण मानी जाती हैं?",
+    "options": [
+     "महासागरीय धाराएँ",
+     "वायु धाराएँ",
+     "संवहन धाराएँ",
+     "ज्वारीय धाराएँ"
+    ],
+    "explanation": "गर्म पदार्थ ऊपर उठता है, फैलता है, ठंडा होकर फिर नीचे जाता है। इससे प्लेटों को गति मिलती है।"
+   },
+   "pa": {
+    "stem": "ਮੈਂਟਲ ਦੀਆਂ ਕਿਹੜੀਆਂ ਧਾਰਾਵਾਂ ਪਲੇਟਾਂ ਦੀ ਗਤੀ ਦਾ ਮੁੱਖ ਕਾਰਨ ਮੰਨੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+    "options": [
+     "ਮਹਾਂਸਾਗਰੀ ਧਾਰਾਵਾਂ",
+     "ਹਵਾ ਦੀਆਂ ਧਾਰਾਵਾਂ",
+     "ਸੰਵਹਿਣੀ ਧਾਰਾਵਾਂ",
+     "ਜਵਾਰੀ ਧਾਰਾਵਾਂ"
+    ],
+    "explanation": "ਗਰਮ ਪਦਾਰਥ ਉੱਪਰ ਉੱਠਦਾ, ਫੈਲਦਾ ਅਤੇ ਠੰਢਾ ਹੋ ਕੇ ਫਿਰ ਹੇਠਾਂ ਜਾਂਦਾ ਹੈ। ਇਸ ਨਾਲ ਪਲੇਟਾਂ ਨੂੰ ਗਤੀ ਮਿਲਦੀ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-CONTINENTS",
+   "NCERT-PLATES"
+  ]
+ },
+ "WGE-001-CP005-Q-VP-E1-MATCH-SAN-ANDREAS-TRANSFORM": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Scientist and idea)",
+    "options": [
+     "Alfred Wegener — Convection currents in the mantle",
+     "Arthur Holmes — Sea-floor spreading",
+     "Tuzo Wilson — Transform faults",
+     "Harry Hess — Continental drift"
+    ],
+    "explanation": "The correct pairs are: Tuzo Wilson — Transform faults; Alfred Wegener — Continental drift; Arthur Holmes — Convection currents in the mantle; Harry Hess — Sea-floor spreading."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (वैज्ञानिक और विचार)",
+    "options": [
+     "अल्फ्रेड वेगनर — मैंटल की संवहन धाराएँ",
+     "आर्थर होम्स — समुद्र-तल प्रसरण",
+     "टूज़ो विल्सन — रूपांतर भ्रंश",
+     "हैरी हेस — महाद्वीपीय विस्थापन"
+    ],
+    "explanation": "सही युग्म: टूज़ो विल्सन — रूपांतर भ्रंश; अल्फ्रेड वेगनर — महाद्वीपीय विस्थापन; आर्थर होम्स — मैंटल की संवहन धाराएँ; हैरी हेस — समुद्र-तल प्रसरण।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਵਿਗਿਆਨੀ ਅਤੇ ਵਿਚਾਰ)",
+    "options": [
+     "ਅਲਫ਼ਰੈੱਡ ਵੈਗਨਰ — ਮੈਂਟਲ ਦੀਆਂ ਸੰਵਹਿਣੀ ਧਾਰਾਵਾਂ",
+     "ਆਰਥਰ ਹੋਮਜ਼ — ਸਮੁੰਦਰੀ ਤਲ ਦਾ ਫੈਲਾਅ",
+     "ਟੂਜ਼ੋ ਵਿਲਸਨ — ਟਰਾਂਸਫਾਰਮ ਤਰੇੜਾਂ",
+     "ਹੈਰੀ ਹੈੱਸ — ਮਹਾਂਦੀਪੀ ਖਿਸਕਾਅ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਟੂਜ਼ੋ ਵਿਲਸਨ — ਟਰਾਂਸਫਾਰਮ ਤਰੇੜਾਂ; ਅਲਫ਼ਰੈੱਡ ਵੈਗਨਰ — ਮਹਾਂਦੀਪੀ ਖਿਸਕਾਅ; ਆਰਥਰ ਹੋਮਜ਼ — ਮੈਂਟਲ ਦੀਆਂ ਸੰਵਹਿਣੀ ਧਾਰਾਵਾਂ; ਹੈਰੀ ਹੈੱਸ — ਸਮੁੰਦਰੀ ਤਲ ਦਾ ਫੈਲਾਅ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-CONTINENTS",
+   "NCERT-PLATES"
+  ]
+ },
+ "WGE-001-CP002-Q-VP-E1-TIME-15-DEG": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "When it is 12 noon at Greenwich, what is the local time at 82½° E?",
+    "options": [
+     "5:30 pm",
+     "6:30 am",
+     "4:30 pm",
+     "5:00 pm"
+    ],
+    "explanation": "82½ × 4 = 330 minutes = 5 hours 30 minutes. This is why IST is 5½ hours ahead of Greenwich."
+   },
+   "hi": {
+    "stem": "जब ग्रीनविच में दोपहर के 12 बजे हों, तब 82½° पूर्व पर स्थानीय समय क्या होगा?",
+    "options": [
+     "शाम 5:30 बजे",
+     "सुबह 6:30 बजे",
+     "शाम 4:30 बजे",
+     "शाम 5:00 बजे"
+    ],
+    "explanation": "82½ × 4 = 330 मिनट = 5 घंटे 30 मिनट। इसी कारण भारतीय मानक समय ग्रीनविच से 5½ घंटे आगे है।"
+   },
+   "pa": {
+    "stem": "ਜਦੋਂ ਗ੍ਰੀਨਵਿਚ ਵਿੱਚ ਦੁਪਹਿਰ ਦੇ 12 ਵੱਜੇ ਹੋਣ, ਤਾਂ 82½° ਪੂਰਬ ਉੱਤੇ ਸਥਾਨਕ ਸਮਾਂ ਕੀ ਹੋਵੇਗਾ?",
+    "options": [
+     "ਸ਼ਾਮ 5:30 ਵਜੇ",
+     "ਸਵੇਰੇ 6:30 ਵਜੇ",
+     "ਸ਼ਾਮ 4:30 ਵਜੇ",
+     "ਸ਼ਾਮ 5:00 ਵਜੇ"
+    ],
+    "explanation": "82½ × 4 = 330 ਮਿੰਟ = 5 ਘੰਟੇ 30 ਮਿੰਟ। ਇਸੇ ਕਾਰਨ ਭਾਰਤੀ ਮਿਆਰੀ ਸਮਾਂ ਗ੍ਰੀਨਵਿਚ ਤੋਂ 5½ ਘੰਟੇ ਅੱਗੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP002-Q-VP-E1-LONGITUDE-15-DEG": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "When it is 12 noon at Greenwich, it is 10 am at a place. What is the longitude of that place?",
+    "options": [
+     "30° W",
+     "30° E",
+     "20° W",
+     "15° W"
+    ],
+    "explanation": "The place is 2 hours behind, so it lies to the west. 2 × 15° = 30°."
+   },
+   "hi": {
+    "stem": "जब ग्रीनविच में दोपहर के 12 बजे हों, तब किसी स्थान पर सुबह के 10 बजे हैं। उस स्थान का देशांतर क्या है?",
+    "options": [
+     "30° पश्चिम",
+     "30° पूर्व",
+     "20° पश्चिम",
+     "15° पश्चिम"
+    ],
+    "explanation": "वह स्थान 2 घंटे पीछे है, इसलिए पश्चिम में है। 2 × 15° = 30°।"
+   },
+   "pa": {
+    "stem": "ਜਦੋਂ ਗ੍ਰੀਨਵਿਚ ਵਿੱਚ ਦੁਪਹਿਰ ਦੇ 12 ਵੱਜੇ ਹੋਣ, ਤਾਂ ਕਿਸੇ ਥਾਂ ਉੱਤੇ ਸਵੇਰ ਦੇ 10 ਵੱਜੇ ਹਨ। ਉਸ ਥਾਂ ਦਾ ਦੇਸ਼ਾਂਤਰ ਕੀ ਹੈ?",
+    "options": [
+     "30° ਪੱਛਮ",
+     "30° ਪੂਰਬ",
+     "20° ਪੱਛਮ",
+     "15° ਪੱਛਮ"
+    ],
+    "explanation": "ਉਹ ਥਾਂ 2 ਘੰਟੇ ਪਿੱਛੇ ਹੈ, ਇਸ ਲਈ ਪੱਛਮ ਵੱਲ ਹੈ। 2 × 15° = 30°।"
+   }
+  }
+ },
+ "WGE-001-CP002-Q-VP-E1-TIME-30-DEG": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which country is crossed by both the Equator and the Tropic of Capricorn?",
+    "options": [
+     "Kenya",
+     "Australia",
+     "Indonesia",
+     "Brazil"
+    ],
+    "explanation": "Brazil is the only country crossed by both lines."
+   },
+   "hi": {
+    "stem": "किस देश से भूमध्य रेखा और मकर रेखा दोनों गुज़रती हैं?",
+    "options": [
+     "केन्या",
+     "ऑस्ट्रेलिया",
+     "इंडोनेशिया",
+     "ब्राज़ील"
+    ],
+    "explanation": "ब्राज़ील एकमात्र देश है जिससे दोनों रेखाएँ गुज़रती हैं।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚੋਂ ਭੂ-ਮੱਧ ਰੇਖਾ ਅਤੇ ਮਕਰ ਰੇਖਾ ਦੋਵੇਂ ਲੰਘਦੀਆਂ ਹਨ?",
+    "options": [
+     "ਕੀਨੀਆ",
+     "ਆਸਟ੍ਰੇਲੀਆ",
+     "ਇੰਡੋਨੇਸ਼ੀਆ",
+     "ਬ੍ਰਾਜ਼ੀਲ"
+    ],
+    "explanation": "ਬ੍ਰਾਜ਼ੀਲ ਇੱਕੋ-ਇੱਕ ਦੇਸ਼ ਹੈ ਜਿਸ ਵਿੱਚੋਂ ਦੋਵੇਂ ਰੇਖਾਵਾਂ ਲੰਘਦੀਆਂ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP002-Q-VP-E1-LONGITUDE-30-DEG": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which zone lies between 66½° N and the North Pole?",
+    "options": [
+     "Torrid Zone",
+     "Frigid Zone",
+     "Temperate Zone",
+     "Subtropical Zone"
+    ],
+    "explanation": "The Sun's rays are always slanting here, so it is very cold."
+   },
+   "hi": {
+    "stem": "66½° उत्तर और उत्तरी ध्रुव के बीच कौन-सा कटिबंध है?",
+    "options": [
+     "उष्ण कटिबंध",
+     "शीत कटिबंध",
+     "शीतोष्ण कटिबंध",
+     "उपोष्ण कटिबंध"
+    ],
+    "explanation": "यहाँ सूर्य की किरणें सदा तिरछी पड़ती हैं, इसलिए बहुत ठंड रहती है।"
+   },
+   "pa": {
+    "stem": "66½° ਉੱਤਰ ਅਤੇ ਉੱਤਰੀ ਧਰੁਵ ਵਿਚਕਾਰ ਕਿਹੜਾ ਖੰਡ ਹੈ?",
+    "options": [
+     "ਤਪਤ ਖੰਡ",
+     "ਸੀਤ ਖੰਡ",
+     "ਸਮ-ਸੀਤ ਖੰਡ",
+     "ਉਪ-ਗਰਮ ਖੰਡ"
+    ],
+    "explanation": "ਇੱਥੇ ਸੂਰਜ ਦੀਆਂ ਕਿਰਨਾਂ ਹਮੇਸ਼ਾ ਤਿਰਛੀਆਂ ਪੈਂਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਬਹੁਤ ਠੰਢ ਰਹਿੰਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP002-Q-VP-E1-TIME-45-DEG": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The point where the Equator and the Prime Meridian meet lies in which gulf?",
+    "options": [
+     "Gulf of Aden",
+     "Persian Gulf",
+     "Gulf of Mexico",
+     "Gulf of Guinea"
+    ],
+    "explanation": "The point 0° latitude, 0° longitude is in the Atlantic Ocean, off the coast of West Africa."
+   },
+   "hi": {
+    "stem": "भूमध्य रेखा और प्रधान मध्याह्न रेखा किस खाड़ी में मिलती हैं?",
+    "options": [
+     "अदन की खाड़ी",
+     "फ़ारस की खाड़ी",
+     "मेक्सिको की खाड़ी",
+     "गिनी की खाड़ी"
+    ],
+    "explanation": "0° अक्षांश और 0° देशांतर का बिंदु पश्चिम अफ्रीका के तट के पास अटलांटिक महासागर में है।"
+   },
+   "pa": {
+    "stem": "ਭੂ-ਮੱਧ ਰੇਖਾ ਅਤੇ ਮੁੱਖ ਮੱਧਿਆਨ ਰੇਖਾ ਕਿਹੜੀ ਖਾੜੀ ਵਿੱਚ ਮਿਲਦੀਆਂ ਹਨ?",
+    "options": [
+     "ਅਦਨ ਦੀ ਖਾੜੀ",
+     "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ",
+     "ਮੈਕਸੀਕੋ ਦੀ ਖਾੜੀ",
+     "ਗਿਨੀ ਦੀ ਖਾੜੀ"
+    ],
+    "explanation": "0° ਅਕਸ਼ਾਂਸ਼ ਅਤੇ 0° ਦੇਸ਼ਾਂਤਰ ਦਾ ਬਿੰਦੂ ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਦੇ ਤੱਟ ਨੇੜੇ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP002-Q-VP-E1-LONGITUDE-45-DEG": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "If lines are drawn 1° apart, what is the total number of longitudes?",
+    "options": [
+     "180",
+     "181",
+     "360",
+     "90"
+    ],
+    "explanation": "There are 180 to the east and 180 to the west of 0°, but 180° E and 180° W are the same line. With 0°, the total is 360."
+   },
+   "hi": {
+    "stem": "1° के अंतराल पर कुल कितनी देशांतर रेखाएँ होती हैं?",
+    "options": [
+     "180",
+     "181",
+     "360",
+     "90"
+    ],
+    "explanation": "0° के पूर्व में 180 और पश्चिम में 180 रेखाएँ हैं, पर 180° पूर्व और 180° पश्चिम एक ही रेखा है। 0° को मिलाकर कुल 360 होती हैं।"
+   },
+   "pa": {
+    "stem": "1° ਦੇ ਫ਼ਰਕ ਉੱਤੇ ਕੁੱਲ ਕਿੰਨੀਆਂ ਦੇਸ਼ਾਂਤਰ ਰੇਖਾਵਾਂ ਹੁੰਦੀਆਂ ਹਨ?",
+    "options": [
+     "180",
+     "181",
+     "360",
+     "90"
+    ],
+    "explanation": "0° ਦੇ ਪੂਰਬ ਵੱਲ 180 ਅਤੇ ਪੱਛਮ ਵੱਲ 180 ਰੇਖਾਵਾਂ ਹਨ, ਪਰ 180° ਪੂਰਬ ਅਤੇ 180° ਪੱਛਮ ਇੱਕੋ ਰੇਖਾ ਹੈ। 0° ਸਮੇਤ ਕੁੱਲ 360 ਹੁੰਦੀਆਂ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP002-Q-VP-E1-TIME-60-DEG": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "When it is 6 pm at Greenwich, what is the local time at 75° W?",
+    "options": [
+     "1 pm",
+     "11 pm",
+     "2 pm",
+     "12 noon"
+    ],
+    "explanation": "75 × 4 = 300 minutes = 5 hours. Places to the west are behind, so it is 1 pm there."
+   },
+   "hi": {
+    "stem": "जब ग्रीनविच में शाम के 6 बजे हों, तब 75° पश्चिम पर स्थानीय समय क्या होगा?",
+    "options": [
+     "दोपहर 1 बजे",
+     "रात 11 बजे",
+     "दोपहर 2 बजे",
+     "दोपहर 12 बजे"
+    ],
+    "explanation": "75 × 4 = 300 मिनट = 5 घंटे। पश्चिम के स्थान पीछे होते हैं, इसलिए वहाँ दोपहर का 1 बजेगा।"
+   },
+   "pa": {
+    "stem": "ਜਦੋਂ ਗ੍ਰੀਨਵਿਚ ਵਿੱਚ ਸ਼ਾਮ ਦੇ 6 ਵੱਜੇ ਹੋਣ, ਤਾਂ 75° ਪੱਛਮ ਉੱਤੇ ਸਥਾਨਕ ਸਮਾਂ ਕੀ ਹੋਵੇਗਾ?",
+    "options": [
+     "ਦੁਪਹਿਰ 1 ਵਜੇ",
+     "ਰਾਤ 11 ਵਜੇ",
+     "ਦੁਪਹਿਰ 2 ਵਜੇ",
+     "ਦੁਪਹਿਰ 12 ਵਜੇ"
+    ],
+    "explanation": "75 × 4 = 300 ਮਿੰਟ = 5 ਘੰਟੇ। ਪੱਛਮ ਵੱਲ ਦੀਆਂ ਥਾਵਾਂ ਪਿੱਛੇ ਹੁੰਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਉੱਥੇ ਦੁਪਹਿਰ ਦਾ 1 ਵੱਜੇਗਾ।"
+   }
+  }
+ },
+ "WGE-001-CP002-Q-VP-E1-LONGITUDE-60-DEG": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "When it is 8 am at Greenwich, it is 1 pm at a place. What is the longitude of that place?",
+    "options": [
+     "75° E",
+     "75° W",
+     "60° E",
+     "90° E"
+    ],
+    "explanation": "The place is 5 hours ahead, so it lies to the east. 5 × 15° = 75°."
+   },
+   "hi": {
+    "stem": "जब ग्रीनविच में सुबह के 8 बजे हों, तब किसी स्थान पर दोपहर का 1 बजा है। उस स्थान का देशांतर क्या है?",
+    "options": [
+     "75° पूर्व",
+     "75° पश्चिम",
+     "60° पूर्व",
+     "90° पूर्व"
+    ],
+    "explanation": "वह स्थान 5 घंटे आगे है, इसलिए पूर्व में है। 5 × 15° = 75°।"
+   },
+   "pa": {
+    "stem": "ਜਦੋਂ ਗ੍ਰੀਨਵਿਚ ਵਿੱਚ ਸਵੇਰ ਦੇ 8 ਵੱਜੇ ਹੋਣ, ਤਾਂ ਕਿਸੇ ਥਾਂ ਉੱਤੇ ਦੁਪਹਿਰ ਦਾ 1 ਵੱਜਿਆ ਹੈ। ਉਸ ਥਾਂ ਦਾ ਦੇਸ਼ਾਂਤਰ ਕੀ ਹੈ?",
+    "options": [
+     "75° ਪੂਰਬ",
+     "75° ਪੱਛਮ",
+     "60° ਪੂਰਬ",
+     "90° ਪੂਰਬ"
+    ],
+    "explanation": "ਉਹ ਥਾਂ 5 ਘੰਟੇ ਅੱਗੇ ਹੈ, ਇਸ ਲਈ ਪੂਰਬ ਵੱਲ ਹੈ। 5 × 15° = 75°।"
+   }
+  }
+ },
+ "WGE-001-CP002-Q-VP-E1-TIME-75-DEG": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "City A is at 75° E and City B is at 15° W. What is the difference between their local times?",
+    "options": [
+     "6 hours",
+     "4 hours",
+     "5 hours",
+     "9 hours"
+    ],
+    "explanation": "The two cities are on opposite sides of Greenwich, so add: 75° + 15° = 90°. 90 ÷ 15 = 6 hours."
+   },
+   "hi": {
+    "stem": "शहर ‘क’ 75° पूर्व पर और शहर ‘ख’ 15° पश्चिम पर है। दोनों के स्थानीय समय में कितना अंतर है?",
+    "options": [
+     "6 घंटे",
+     "4 घंटे",
+     "5 घंटे",
+     "9 घंटे"
+    ],
+    "explanation": "दोनों शहर ग्रीनविच के अलग-अलग ओर हैं, इसलिए जोड़ें: 75° + 15° = 90°। 90 ÷ 15 = 6 घंटे।"
+   },
+   "pa": {
+    "stem": "ਸ਼ਹਿਰ ‘ੳ’ 75° ਪੂਰਬ ਉੱਤੇ ਅਤੇ ਸ਼ਹਿਰ ‘ਅ’ 15° ਪੱਛਮ ਉੱਤੇ ਹੈ। ਦੋਵਾਂ ਦੇ ਸਥਾਨਕ ਸਮੇਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
+    "options": [
+     "6 ਘੰਟੇ",
+     "4 ਘੰਟੇ",
+     "5 ਘੰਟੇ",
+     "9 ਘੰਟੇ"
+    ],
+    "explanation": "ਦੋਵੇਂ ਸ਼ਹਿਰ ਗ੍ਰੀਨਵਿਚ ਦੇ ਵੱਖ-ਵੱਖ ਪਾਸੇ ਹਨ, ਇਸ ਲਈ ਜੋੜੋ: 75° + 15° = 90°। 90 ÷ 15 = 6 ਘੰਟੇ।"
+   }
+  }
+ },
+ "WGE-001-CP002-Q-VP-E1-LONGITUDE-75-DEG": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Tropic of Capricorn\nB. Antarctic Circle\nC. Prime Meridian\nD. Arctic Circle\n1. 23½° South\n2. 0° longitude\n3. 66½° South\n4. 66½° North",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "Tropic of Capricorn — 23½° South; Antarctic Circle — 66½° South; Prime Meridian — 0° longitude; Arctic Circle — 66½° North."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. मकर रेखा\nB. अंटार्कटिक वृत्त\nC. प्रधान मध्याह्न रेखा\nD. आर्कटिक वृत्त\n1. 23½° दक्षिण\n2. 0° देशांतर\n3. 66½° दक्षिण\n4. 66½° उत्तर",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "मकर रेखा — 23½° दक्षिण; अंटार्कटिक वृत्त — 66½° दक्षिण; प्रधान मध्याह्न रेखा — 0° देशांतर; आर्कटिक वृत्त — 66½° उत्तर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮਕਰ ਰੇਖਾ\nB. ਅੰਟਾਰਕਟਿਕ ਚੱਕਰ\nC. ਮੁੱਖ ਮੱਧਿਆਨ ਰੇਖਾ\nD. ਆਰਕਟਿਕ ਚੱਕਰ\n1. 23½° ਦੱਖਣ\n2. 0° ਦੇਸ਼ਾਂਤਰ\n3. 66½° ਦੱਖਣ\n4. 66½° ਉੱਤਰ",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "ਮਕਰ ਰੇਖਾ — 23½° ਦੱਖਣ; ਅੰਟਾਰਕਟਿਕ ਚੱਕਰ — 66½° ਦੱਖਣ; ਮੁੱਖ ਮੱਧਿਆਨ ਰੇਖਾ — 0° ਦੇਸ਼ਾਂਤਰ; ਆਰਕਟਿਕ ਚੱਕਰ — 66½° ਉੱਤਰ।"
+   }
+  }
+ },
+ "WGE-001-CP002-Q-VP-E1-TIME-90-DEG": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "When the local time at 90° W is 10 am, what is the local time at 30° E?",
+    "options": [
+     "2 am",
+     "6 pm",
+     "2 pm",
+     "8 pm"
+    ],
+    "explanation": "The difference is 90° + 30° = 120°, or 8 hours. 10 am + 8 hours = 6 pm."
+   },
+   "hi": {
+    "stem": "जब 90° पश्चिम पर स्थानीय समय सुबह के 10 बजे हो, तब 30° पूर्व पर स्थानीय समय क्या होगा?",
+    "options": [
+     "रात 2 बजे",
+     "शाम 6 बजे",
+     "दोपहर 2 बजे",
+     "रात 8 बजे"
+    ],
+    "explanation": "अंतर 90° + 30° = 120°, यानी 8 घंटे है। सुबह 10 बजे + 8 घंटे = शाम 6 बजे।"
+   },
+   "pa": {
+    "stem": "ਜਦੋਂ 90° ਪੱਛਮ ਉੱਤੇ ਸਥਾਨਕ ਸਮਾਂ ਸਵੇਰ ਦੇ 10 ਵਜੇ ਹੋਵੇ, ਤਾਂ 30° ਪੂਰਬ ਉੱਤੇ ਸਥਾਨਕ ਸਮਾਂ ਕੀ ਹੋਵੇਗਾ?",
+    "options": [
+     "ਰਾਤ 2 ਵਜੇ",
+     "ਸ਼ਾਮ 6 ਵਜੇ",
+     "ਦੁਪਹਿਰ 2 ਵਜੇ",
+     "ਰਾਤ 8 ਵਜੇ"
+    ],
+    "explanation": "ਫ਼ਰਕ 90° + 30° = 120°, ਯਾਨੀ 8 ਘੰਟੇ ਹੈ। ਸਵੇਰੇ 10 ਵਜੇ + 8 ਘੰਟੇ = ਸ਼ਾਮ 6 ਵਜੇ।"
+   }
+  }
+ },
+ "WGE-001-CP002-Q-VP-E1-LONGITUDE-90-DEG": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Line and its position)",
+    "options": [
+     "Arctic Circle — 0° longitude",
+     "Tropic of Cancer — 66½° North",
+     "Prime Meridian — 23½° North",
+     "Tropic of Capricorn — 23½° South"
+    ],
+    "explanation": "The correct pairs are: Tropic of Capricorn — 23½° South; Arctic Circle — 66½° North; Tropic of Cancer — 23½° North; Prime Meridian — 0° longitude."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (रेखा और उसकी स्थिति)",
+    "options": [
+     "आर्कटिक वृत्त — 0° देशांतर",
+     "कर्क रेखा — 66½° उत्तर",
+     "प्रधान मध्याह्न रेखा — 23½° उत्तर",
+     "मकर रेखा — 23½° दक्षिण"
+    ],
+    "explanation": "सही युग्म: मकर रेखा — 23½° दक्षिण; आर्कटिक वृत्त — 66½° उत्तर; कर्क रेखा — 23½° उत्तर; प्रधान मध्याह्न रेखा — 0° देशांतर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਰੇਖਾ ਅਤੇ ਉਸ ਦੀ ਸਥਿਤੀ)",
+    "options": [
+     "ਆਰਕਟਿਕ ਚੱਕਰ — 0° ਦੇਸ਼ਾਂਤਰ",
+     "ਕਰਕ ਰੇਖਾ — 66½° ਉੱਤਰ",
+     "ਮੁੱਖ ਮੱਧਿਆਨ ਰੇਖਾ — 23½° ਉੱਤਰ",
+     "ਮਕਰ ਰੇਖਾ — 23½° ਦੱਖਣ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਮਕਰ ਰੇਖਾ — 23½° ਦੱਖਣ; ਆਰਕਟਿਕ ਚੱਕਰ — 66½° ਉੱਤਰ; ਕਰਕ ਰੇਖਾ — 23½° ਉੱਤਰ; ਮੁੱਖ ਮੱਧਿਆਨ ਰੇਖਾ — 0° ਦੇਸ਼ਾਂਤਰ।"
+   }
+  }
+ }
+}
