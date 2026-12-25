@@ -162531,6 +162531,2856 @@
    "All three"
   ]
  },
+ "GEO-PLN-001-CP001-Q001": {
+  "en": {
+   "stem": "The Command Area Development Programme was meant for which area?",
+   "options": [
+    "Areas with little and uncertain rain",
+    "Mountain districts",
+    "Villages near the international border",
+    "Land watered by big irrigation projects"
+   ],
+   "explanation": "It built field channels and levelled the land."
+  },
+  "hi": {
+   "stem": "कमांड क्षेत्र विकास कार्यक्रम किस क्षेत्र के लिए था?",
+   "options": [
+    "कम और अनिश्चित वर्षा वाले क्षेत्र",
+    "पहाड़ी ज़िले",
+    "अंतरराष्ट्रीय सीमा के पास के गाँव",
+    "बड़ी सिंचाई परियोजनाओं से सिंचित भूमि"
+   ],
+   "explanation": "इसमें खेत की नालियाँ बनीं और भूमि समतल की गई।"
+  },
+  "pa": {
+   "stem": "ਕਮਾਂਡ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ ਕਿਹੜੇ ਇਲਾਕੇ ਲਈ ਸੀ?",
+   "options": [
+    "ਘੱਟ ਅਤੇ ਬੇਯਕੀਨੇ ਮੀਂਹ ਵਾਲੇ ਇਲਾਕੇ",
+    "ਪਹਾੜੀ ਜ਼ਿਲ੍ਹੇ",
+    "ਕੌਮਾਂਤਰੀ ਸਰਹੱਦ ਨੇੜਲੇ ਪਿੰਡ",
+    "ਵੱਡੇ ਸਿੰਜਾਈ ਪ੍ਰਾਜੈਕਟਾਂ ਹੇਠਲੀ ਜ਼ਮੀਨ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਖਾਲ਼ ਬਣਾਏ ਗਏ ਅਤੇ ਜ਼ਮੀਨ ਪੱਧਰੀ ਕੀਤੀ ਗਈ।"
+  },
+  "source": [
+   "Random use of resources",
+   "Only map drawing",
+   "Only population counting",
+   "Deliberate allocation of resources to achieve defined development goals"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q002": {
+  "en": {
+   "stem": "What is sectoral planning?",
+   "options": [
+    "Separate plans for farming, industry and other sectors",
+    "One plan for a single village",
+    "A plan for one hill district",
+    "A plan made by a private company"
+   ],
+   "explanation": "Regional planning looks at a place instead."
+  },
+  "hi": {
+   "stem": "खंडीय नियोजन क्या है?",
+   "options": [
+    "कृषि, उद्योग आदि क्षेत्रों की अलग योजनाएँ",
+    "एक ही गाँव की योजना",
+    "एक पहाड़ी ज़िले की योजना",
+    "निजी कंपनी की योजना"
+   ],
+   "explanation": "क्षेत्रीय नियोजन में किसी स्थान को आधार बनाते हैं।"
+  },
+  "pa": {
+   "stem": "ਖੇਤਰਵਾਰ ਯੋਜਨਾਬੰਦੀ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਖੇਤੀ, ਉਦਯੋਗ ਆਦਿ ਲਈ ਵੱਖਰੀਆਂ ਯੋਜਨਾਵਾਂ",
+    "ਇੱਕੋ ਪਿੰਡ ਦੀ ਯੋਜਨਾ",
+    "ਇੱਕ ਪਹਾੜੀ ਜ਼ਿਲ੍ਹੇ ਦੀ ਯੋਜਨਾ",
+    "ਨਿੱਜੀ ਕੰਪਨੀ ਦੀ ਯੋਜਨਾ"
+   ],
+   "explanation": "ਖਿੱਤਾਵਾਰ ਯੋਜਨਾਬੰਦੀ ਕਿਸੇ ਥਾਂ ਨੂੰ ਆਧਾਰ ਬਣਾਉਂਦੀ ਹੈ।"
+  },
+  "source": [
+   "Different regions have different resources, problems and development levels",
+   "All regions are identical",
+   "Only cities need development",
+   "Physical geography never affects development"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q003": {
+  "en": {
+   "stem": "Which activity suits hill areas best?",
+   "options": [
+    "Growing paddy in large fields",
+    "Growing fruit",
+    "Making steel",
+    "Digging canals"
+   ],
+   "explanation": "Fruit trees also hold the soil on slopes."
+  },
+  "hi": {
+   "stem": "पहाड़ी क्षेत्रों के लिए कौन-सी गतिविधि सबसे उपयुक्त है?",
+   "options": [
+    "बड़े खेतों में धान",
+    "फलों की बाग़वानी",
+    "इस्पात बनाना",
+    "नहर खोदना"
+   ],
+   "explanation": "फलों के पेड़ ढाल की मिट्टी को भी बाँधते हैं।"
+  },
+  "pa": {
+   "stem": "ਪਹਾੜੀ ਇਲਾਕਿਆਂ ਲਈ ਕਿਹੜਾ ਕੰਮ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਹੈ?",
+   "options": [
+    "ਵੱਡੇ ਖੇਤਾਂ ਵਿੱਚ ਝੋਨਾ",
+    "ਫਲਾਂ ਦੀ ਬਾਗ਼ਬਾਨੀ",
+    "ਇਸਪਾਤ ਬਣਾਉਣਾ",
+    "ਨਹਿਰਾਂ ਪੁੱਟਣਾ"
+   ],
+   "explanation": "ਫਲਦਾਰ ਰੁੱਖ ਢਲਾਣ ਦੀ ਮਿੱਟੀ ਨੂੰ ਵੀ ਬੰਨ੍ਹਦੇ ਹਨ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Both I and II are correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q004": {
+  "en": {
+   "stem": "Consider the following statements:\nI. The Vibrant Villages Programme develops border villages.\nII. The Aspirational Districts Programme began in 2018.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Both statements are correct."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. वाइब्रेंट विलेजेज़ कार्यक्रम सीमावर्ती गाँवों का विकास करता है।\nII. आकांक्षी ज़िला कार्यक्रम 2018 में शुरू हुआ।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "दोनों कथन सही हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਵਾਈਬ੍ਰੈਂਟ ਵਿਲੇਜਿਜ਼ ਪ੍ਰੋਗਰਾਮ ਸਰਹੱਦੀ ਪਿੰਡਾਂ ਦਾ ਵਿਕਾਸ ਕਰਦਾ ਹੈ।\nII. ਖ਼ਾਹਿਸ਼ੀ ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੋਗਰਾਮ 2018 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ।"
+  },
+  "source": [
+   "Regional planning — same solution for all areas",
+   "Planning — no objectives",
+   "Regional planning — development tailored to area-specific needs",
+   "Planning — no resource allocation"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q005": {
+  "en": {
+   "stem": "Consider the following statements:\nI. No district of Punjab is in the Aspirational Districts Programme.\nII. The Hill Area Development Programme was meant for deserts.\nIII. Target-group planning is made for one mountain range.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Statement I is wrong. Moga and Ferozepur are in it. Statement II is wrong. It was meant for hill districts. Statement III is wrong. It is made for a section of people."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. पंजाब का कोई ज़िला आकांक्षी ज़िला कार्यक्रम में नहीं है।\nII. पर्वतीय क्षेत्र विकास कार्यक्रम मरुस्थलों के लिए था।\nIII. लक्ष्य समूह नियोजन एक पर्वत श्रेणी के लिए होता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कथन I ग़लत है। मोगा और फ़िरोज़पुर इसमें हैं। कथन II ग़लत है। यह पहाड़ी ज़िलों के लिए था। कथन III ग़लत है। यह लोगों के एक वर्ग के लिए होता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਪੰਜਾਬ ਦਾ ਕੋਈ ਜ਼ਿਲ੍ਹਾ ਖ਼ਾਹਿਸ਼ੀ ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੋਗਰਾਮ ਵਿੱਚ ਨਹੀਂ ਹੈ।\nII. ਪਹਾੜੀ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ ਮਾਰੂਥਲਾਂ ਲਈ ਸੀ।\nIII. ਮਿੱਥੇ ਵਰਗ ਲਈ ਯੋਜਨਾਬੰਦੀ ਇੱਕ ਪਰਬਤ ਲੜੀ ਲਈ ਹੁੰਦੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਮੋਗਾ ਅਤੇ ਫ਼ਿਰੋਜ਼ਪੁਰ ਇਸ ਵਿੱਚ ਹਨ। ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਇਹ ਪਹਾੜੀ ਜ਼ਿਲ੍ਹਿਆਂ ਲਈ ਸੀ। ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਇਹ ਲੋਕਾਂ ਦੇ ਇੱਕ ਵਰਗ ਲਈ ਹੁੰਦੀ ਹੈ।"
+  },
+  "source": [
+   "Random investment",
+   "Only national averaging",
+   "No planning",
+   "Area-specific planning"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q006": {
+  "en": {
+   "stem": "What is target-area planning?",
+   "options": [
+    "Planning for a backward region",
+    "Planning for one industry",
+    "Planning for foreign trade",
+    "Planning for the armed forces"
+   ],
+   "explanation": "The Hill Area Development Programme is an example."
+  },
+  "hi": {
+   "stem": "लक्ष्य क्षेत्र नियोजन क्या है?",
+   "options": [
+    "पिछड़े क्षेत्र के लिए नियोजन",
+    "एक उद्योग के लिए नियोजन",
+    "विदेशी व्यापार के लिए नियोजन",
+    "सशस्त्र बलों के लिए नियोजन"
+   ],
+   "explanation": "पर्वतीय क्षेत्र विकास कार्यक्रम इसका उदाहरण है।"
+  },
+  "pa": {
+   "stem": "ਮਿੱਥੇ ਇਲਾਕੇ ਲਈ ਯੋਜਨਾਬੰਦੀ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਪਛੜੇ ਖਿੱਤੇ ਲਈ ਯੋਜਨਾਬੰਦੀ",
+    "ਇੱਕ ਉਦਯੋਗ ਲਈ ਯੋਜਨਾਬੰਦੀ",
+    "ਵਿਦੇਸ਼ੀ ਵਪਾਰ ਲਈ ਯੋਜਨਾਬੰਦੀ",
+    "ਫ਼ੌਜਾਂ ਲਈ ਯੋਜਨਾਬੰਦੀ"
+   ],
+   "explanation": "ਪਹਾੜੀ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ ਇਸ ਦੀ ਮਿਸਾਲ ਹੈ।"
+  },
+  "source": [
+   "Development planning focused on a specific problem region",
+   "Planning only for individuals",
+   "Planning with no geographic focus",
+   "Only urban zoning"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q007": {
+  "en": {
+   "stem": "Which committee prepares the draft development plan of a whole district?",
+   "options": [
+    "Public Accounts Committee",
+    "District Planning Committee",
+    "Estimates Committee",
+    "Monetary Policy Committee"
+   ],
+   "explanation": "It joins the plans of panchayats and municipalities."
+  },
+  "hi": {
+   "stem": "पूरे ज़िले की विकास योजना का प्रारूप कौन-सी समिति बनाती है?",
+   "options": [
+    "लोक लेखा समिति",
+    "ज़िला योजना समिति",
+    "प्राक्कलन समिति",
+    "मौद्रिक नीति समिति"
+   ],
+   "explanation": "यह पंचायतों और नगरपालिकाओं की योजनाओं को जोड़ती है।"
+  },
+  "pa": {
+   "stem": "ਪੂਰੇ ਜ਼ਿਲ੍ਹੇ ਦੀ ਵਿਕਾਸ ਯੋਜਨਾ ਦਾ ਖਰੜਾ ਕਿਹੜੀ ਕਮੇਟੀ ਤਿਆਰ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "ਲੋਕ ਲੇਖਾ ਕਮੇਟੀ",
+    "ਜ਼ਿਲ੍ਹਾ ਯੋਜਨਾ ਕਮੇਟੀ",
+    "ਅਨੁਮਾਨ ਕਮੇਟੀ",
+    "ਮੁਦਰਾ ਨੀਤੀ ਕਮੇਟੀ"
+   ],
+   "explanation": "ਇਹ ਪੰਚਾਇਤਾਂ ਅਤੇ ਨਗਰਪਾਲਿਕਾਵਾਂ ਦੀਆਂ ਯੋਜਨਾਵਾਂ ਨੂੰ ਜੋੜਦੀ ਹੈ।"
+  },
+  "source": [
+   "Scholarship for one student",
+   "Drought-prone area development",
+   "Individual pension only",
+   "Private household budgeting"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q008": {
+  "en": {
+   "stem": "What does regional imbalance mean?",
+   "options": [
+    "All regions have equal income",
+    "A region has two capitals",
+    "Some regions are far less developed than others",
+    "Rainfall is the same everywhere"
+   ],
+   "explanation": "Special plans for backward regions try to reduce it."
+  },
+  "hi": {
+   "stem": "क्षेत्रीय असंतुलन का क्या अर्थ है?",
+   "options": [
+    "सभी क्षेत्रों की आय समान है",
+    "एक क्षेत्र की दो राजधानियाँ हैं",
+    "कुछ क्षेत्र अन्य से बहुत कम विकसित हैं",
+    "वर्षा हर जगह समान है"
+   ],
+   "explanation": "पिछड़े क्षेत्रों की विशेष योजनाएँ इसे घटाने का प्रयास करती हैं।"
+  },
+  "pa": {
+   "stem": "ਖੇਤਰੀ ਅਸੰਤੁਲਨ ਤੋਂ ਕੀ ਭਾਵ ਹੈ?",
+   "options": [
+    "ਸਾਰੇ ਖਿੱਤਿਆਂ ਦੀ ਆਮਦਨ ਬਰਾਬਰ ਹੈ",
+    "ਇੱਕ ਖਿੱਤੇ ਦੀਆਂ ਦੋ ਰਾਜਧਾਨੀਆਂ ਹਨ",
+    "ਕੁਝ ਖਿੱਤੇ ਬਾਕੀਆਂ ਨਾਲੋਂ ਬਹੁਤ ਘੱਟ ਵਿਕਸਿਤ ਹਨ",
+    "ਮੀਂਹ ਹਰ ਥਾਂ ਇੱਕੋ ਜਿਹਾ ਹੈ"
+   ],
+   "explanation": "ਪਛੜੇ ਖਿੱਤਿਆਂ ਦੀਆਂ ਖ਼ਾਸ ਯੋਜਨਾਵਾਂ ਇਸ ਨੂੰ ਘਟਾਉਣ ਲਈ ਹਨ।"
+  },
+  "source": [
+   "They target only one occupation",
+   "They are unrelated to geography",
+   "They focus on regions with specific physical constraints",
+   "They cover all regions equally"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q009": {
+  "en": {
+   "stem": "The Desert Development Programme was meant for which area?",
+   "options": [
+    "Mountain districts",
+    "Land watered by big irrigation projects",
+    "Villages near the international border",
+    "Sandy and cold desert districts"
+   ],
+   "explanation": "It began in 1977–78."
+  },
+  "hi": {
+   "stem": "मरुस्थल विकास कार्यक्रम किस क्षेत्र के लिए था?",
+   "options": [
+    "पहाड़ी ज़िले",
+    "बड़ी सिंचाई परियोजनाओं से सिंचित भूमि",
+    "अंतरराष्ट्रीय सीमा के पास के गाँव",
+    "रेतीले और शीत मरुस्थल के ज़िले"
+   ],
+   "explanation": "यह 1977–78 में शुरू हुआ।"
+  },
+  "pa": {
+   "stem": "ਮਾਰੂਥਲ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ ਕਿਹੜੇ ਇਲਾਕੇ ਲਈ ਸੀ?",
+   "options": [
+    "ਪਹਾੜੀ ਜ਼ਿਲ੍ਹੇ",
+    "ਵੱਡੇ ਸਿੰਜਾਈ ਪ੍ਰਾਜੈਕਟਾਂ ਹੇਠਲੀ ਜ਼ਮੀਨ",
+    "ਕੌਮਾਂਤਰੀ ਸਰਹੱਦ ਨੇੜਲੇ ਪਿੰਡ",
+    "ਰੇਤਲੇ ਅਤੇ ਠੰਢੇ ਮਾਰੂਥਲ ਦੇ ਜ਼ਿਲ੍ਹੇ"
+   ],
+   "explanation": "ਇਹ 1977–78 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct",
+   "Both I and II are correct"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q010": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Good roads help hill villages to sell their fruit.\nII. All regions of India are equally developed.\nIII. The Drought Prone Area Programme was made for flood relief.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Statement II is wrong. Some regions lag far behind others. Statement III is wrong. It was made for areas short of rain."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. अच्छी सड़कों से पहाड़ी गाँवों को फल बेचने में मदद मिलती है।\nII. भारत के सभी क्षेत्र समान रूप से विकसित हैं।\nIII. सूखा संभावी क्षेत्र कार्यक्रम बाढ़ राहत के लिए बना था।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कथन II ग़लत है। कुछ क्षेत्र अन्य से बहुत पीछे हैं। कथन III ग़लत है। यह कम वर्षा वाले क्षेत्रों के लिए बना था।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਚੰਗੀਆਂ ਸੜਕਾਂ ਨਾਲ ਪਹਾੜੀ ਪਿੰਡਾਂ ਨੂੰ ਫਲ ਵੇਚਣ ਵਿੱਚ ਮਦਦ ਮਿਲਦੀ ਹੈ।\nII. ਭਾਰਤ ਦੇ ਸਾਰੇ ਖਿੱਤੇ ਇੱਕੋ ਜਿਹੇ ਵਿਕਸਿਤ ਹਨ।\nIII. ਸੋਕਾ ਮਾਰੇ ਖੇਤਰਾਂ ਦਾ ਪ੍ਰੋਗਰਾਮ ਹੜ੍ਹ ਰਾਹਤ ਲਈ ਬਣਿਆ ਸੀ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਕੁਝ ਖਿੱਤੇ ਬਾਕੀਆਂ ਤੋਂ ਬਹੁਤ ਪਿੱਛੇ ਹਨ। ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਇਹ ਘੱਟ ਮੀਂਹ ਵਾਲੇ ਇਲਾਕਿਆਂ ਲਈ ਬਣਿਆ ਸੀ।"
+  },
+  "source": [
+   "Target-area planning",
+   "Target-group planning",
+   "No planning",
+   "Only sectoral accounting"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q011": {
+  "en": {
+   "stem": "What is target-group planning?",
+   "options": [
+    "Planning for a particular section of people",
+    "Planning for a river basin",
+    "Planning for a desert",
+    "Planning for a new capital"
+   ],
+   "explanation": "Help for small farmers is an example."
+  },
+  "hi": {
+   "stem": "लक्ष्य समूह नियोजन क्या है?",
+   "options": [
+    "लोगों के एक विशेष वर्ग के लिए नियोजन",
+    "नदी बेसिन के लिए नियोजन",
+    "मरुस्थल के लिए नियोजन",
+    "नई राजधानी के लिए नियोजन"
+   ],
+   "explanation": "छोटे किसानों की सहायता इसका उदाहरण है।"
+  },
+  "pa": {
+   "stem": "ਮਿੱਥੇ ਵਰਗ ਲਈ ਯੋਜਨਾਬੰਦੀ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਲੋਕਾਂ ਦੇ ਕਿਸੇ ਖ਼ਾਸ ਵਰਗ ਲਈ ਯੋਜਨਾਬੰਦੀ",
+    "ਦਰਿਆਈ ਬੇਸਿਨ ਲਈ ਯੋਜਨਾਬੰਦੀ",
+    "ਮਾਰੂਥਲ ਲਈ ਯੋਜਨਾਬੰਦੀ",
+    "ਨਵੀਂ ਰਾਜਧਾਨੀ ਲਈ ਯੋਜਨਾਬੰਦੀ"
+   ],
+   "explanation": "ਛੋਟੇ ਕਿਸਾਨਾਂ ਦੀ ਮਦਦ ਇਸ ਦੀ ਮਿਸਾਲ ਹੈ।"
+  },
+  "source": [
+   "Planning focused on a specific section of population",
+   "Planning focused only on a river basin",
+   "Planning with no beneficiaries",
+   "Only city master planning"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q012": {
+  "en": {
+   "stem": "The Drought Prone Area Programme began under which Five Year Plan?",
+   "options": [
+    "First Plan",
+    "Fourth Plan",
+    "Seventh Plan",
+    "Tenth Plan"
+   ],
+   "explanation": "One of its aims was to give work to the people."
+  },
+  "hi": {
+   "stem": "सूखा संभावी क्षेत्र कार्यक्रम किस पंचवर्षीय योजना में शुरू हुआ?",
+   "options": [
+    "पहली योजना",
+    "चौथी योजना",
+    "सातवीं योजना",
+    "दसवीं योजना"
+   ],
+   "explanation": "लोगों को रोज़गार देना इसका एक उद्देश्य था।"
+  },
+  "pa": {
+   "stem": "ਸੋਕਾ ਮਾਰੇ ਖੇਤਰਾਂ ਦਾ ਪ੍ਰੋਗਰਾਮ ਕਿਹੜੀ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ?",
+   "options": [
+    "ਪਹਿਲੀ ਯੋਜਨਾ",
+    "ਚੌਥੀ ਯੋਜਨਾ",
+    "ਸੱਤਵੀਂ ਯੋਜਨਾ",
+    "ਦਸਵੀਂ ਯੋਜਨਾ"
+   ],
+   "explanation": "ਲੋਕਾਂ ਨੂੰ ਰੁਜ਼ਗਾਰ ਦੇਣਾ ਇਸ ਦਾ ਇੱਕ ਮਕਸਦ ਸੀ।"
+  },
+  "source": [
+   "Hill-area development programme",
+   "Programme for small and marginal farmers",
+   "Drought-prone area programme",
+   "River-basin zoning"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q013": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Good roads help hill villages to sell their fruit.\nII. Tank repair and tree planting help drought-prone areas.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Both statements are correct."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. अच्छी सड़कों से पहाड़ी गाँवों को फल बेचने में मदद मिलती है।\nII. तालाबों की मरम्मत और वृक्षारोपण सूखा संभावी क्षेत्रों में सहायक हैं।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "दोनों कथन सही हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਚੰਗੀਆਂ ਸੜਕਾਂ ਨਾਲ ਪਹਾੜੀ ਪਿੰਡਾਂ ਨੂੰ ਫਲ ਵੇਚਣ ਵਿੱਚ ਮਦਦ ਮਿਲਦੀ ਹੈ।\nII. ਛੱਪੜਾਂ ਦੀ ਮੁਰੰਮਤ ਅਤੇ ਰੁੱਖ ਲਾਉਣਾ ਸੋਕਾ ਮਾਰੇ ਇਲਾਕਿਆਂ ਲਈ ਸਹਾਈ ਹਨ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ।"
+  },
+  "source": [
+   "It has no beneficiaries",
+   "It ignores social groups",
+   "It focuses on people rather than a specific geographic region",
+   "It always covers only mountains"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q014": {
+  "en": {
+   "stem": "The Small Farmers Development Agency was an example of what?",
+   "options": [
+    "Target-area planning",
+    "Town planning",
+    "Family planning",
+    "Target-group planning"
+   ],
+   "explanation": "It helped a group of people, not one region."
+  },
+  "hi": {
+   "stem": "लघु कृषक विकास अभिकरण किसका उदाहरण था?",
+   "options": [
+    "लक्ष्य क्षेत्र नियोजन",
+    "नगर नियोजन",
+    "परिवार नियोजन",
+    "लक्ष्य समूह नियोजन"
+   ],
+   "explanation": "यह एक क्षेत्र के बजाय एक वर्ग के लिए था।"
+  },
+  "pa": {
+   "stem": "ਛੋਟੇ ਕਿਸਾਨਾਂ ਦੀ ਵਿਕਾਸ ਏਜੰਸੀ ਕਿਸ ਦੀ ਮਿਸਾਲ ਸੀ?",
+   "options": [
+    "ਮਿੱਥੇ ਇਲਾਕੇ ਲਈ ਯੋਜਨਾਬੰਦੀ",
+    "ਸ਼ਹਿਰੀ ਯੋਜਨਾਬੰਦੀ",
+    "ਪਰਿਵਾਰ ਨਿਯੋਜਨ",
+    "ਮਿੱਥੇ ਵਰਗ ਲਈ ਯੋਜਨਾਬੰਦੀ"
+   ],
+   "explanation": "ਇਹ ਕਿਸੇ ਇਲਾਕੇ ਲਈ ਨਹੀਂ, ਸਗੋਂ ਇੱਕ ਵਰਗ ਲਈ ਸੀ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct",
+   "Both I and II are correct"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q015": {
+  "en": {
+   "stem": "Match the programme with its area:\nA. Desert Development Programme\nB. Command Area Development Programme\nC. Drought Prone Area Programme\nD. Hill Area Development Programme\n1. Land watered by big irrigation projects\n2. Sandy and cold desert districts\n3. Mountain districts\n4. Areas with little and uncertain rain",
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-1, C-3, D-4",
+    "A-3, B-2, C-4, D-1",
+    "A-1, B-3, C-4, D-2"
+   ],
+   "explanation": "A. Desert Development Programme — sandy and cold desert districts; B. Command Area Development Programme — land watered by big irrigation projects; C. Drought Prone Area Programme — areas with little and uncertain rain; D. Hill Area Development Programme — mountain districts."
+  },
+  "hi": {
+   "stem": "कार्यक्रम का उसके क्षेत्र से मिलान कीजिए:\nA. मरुस्थल विकास कार्यक्रम\nB. कमांड क्षेत्र विकास कार्यक्रम\nC. सूखा संभावी क्षेत्र कार्यक्रम\nD. पर्वतीय क्षेत्र विकास कार्यक्रम\n1. बड़ी सिंचाई परियोजनाओं से सिंचित भूमि\n2. रेतीले और शीत मरुस्थल के ज़िले\n3. पहाड़ी ज़िले\n4. कम और अनिश्चित वर्षा वाले क्षेत्र",
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-1, C-3, D-4",
+    "A-3, B-2, C-4, D-1",
+    "A-1, B-3, C-4, D-2"
+   ],
+   "explanation": "A. मरुस्थल विकास कार्यक्रम — रेतीले और शीत मरुस्थल के ज़िले; B. कमांड क्षेत्र विकास कार्यक्रम — बड़ी सिंचाई परियोजनाओं से सिंचित भूमि; C. सूखा संभावी क्षेत्र कार्यक्रम — कम और अनिश्चित वर्षा वाले क्षेत्र; D. पर्वतीय क्षेत्र विकास कार्यक्रम — पहाड़ी ज़िले।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੋਗਰਾਮ ਦਾ ਉਸ ਦੇ ਇਲਾਕੇ ਨਾਲ ਮੇਲ ਕਰੋ:\nA. ਮਾਰੂਥਲ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ\nB. ਕਮਾਂਡ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ\nC. ਸੋਕਾ ਮਾਰੇ ਖੇਤਰਾਂ ਦਾ ਪ੍ਰੋਗਰਾਮ\nD. ਪਹਾੜੀ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ\n1. ਵੱਡੇ ਸਿੰਜਾਈ ਪ੍ਰਾਜੈਕਟਾਂ ਹੇਠਲੀ ਜ਼ਮੀਨ\n2. ਰੇਤਲੇ ਅਤੇ ਠੰਢੇ ਮਾਰੂਥਲ ਦੇ ਜ਼ਿਲ੍ਹੇ\n3. ਪਹਾੜੀ ਜ਼ਿਲ੍ਹੇ\n4. ਘੱਟ ਅਤੇ ਬੇਯਕੀਨੇ ਮੀਂਹ ਵਾਲੇ ਇਲਾਕੇ",
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-2, B-1, C-3, D-4",
+    "A-3, B-2, C-4, D-1",
+    "A-1, B-3, C-4, D-2"
+   ],
+   "explanation": "A. ਮਾਰੂਥਲ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ — ਰੇਤਲੇ ਅਤੇ ਠੰਢੇ ਮਾਰੂਥਲ ਦੇ ਜ਼ਿਲ੍ਹੇ; B. ਕਮਾਂਡ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ — ਵੱਡੇ ਸਿੰਜਾਈ ਪ੍ਰਾਜੈਕਟਾਂ ਹੇਠਲੀ ਜ਼ਮੀਨ; C. ਸੋਕਾ ਮਾਰੇ ਖੇਤਰਾਂ ਦਾ ਪ੍ਰੋਗਰਾਮ — ਘੱਟ ਅਤੇ ਬੇਯਕੀਨੇ ਮੀਂਹ ਵਾਲੇ ਇਲਾਕੇ; D. ਪਹਾੜੀ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ — ਪਹਾੜੀ ਜ਼ਿਲ੍ਹੇ।"
+  },
+  "source": [
+   "Target-group planning",
+   "Target-area planning",
+   "Regional zoning only",
+   "No planning"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q016": {
+  "en": {
+   "stem": "The Hill Area Development Programme was meant for which area?",
+   "options": [
+    "Mountain districts",
+    "Areas with little and uncertain rain",
+    "Sandy and cold desert districts",
+    "Land watered by big irrigation projects"
+   ],
+   "explanation": "It promoted fruit growing, forestry and small industry."
+  },
+  "hi": {
+   "stem": "पर्वतीय क्षेत्र विकास कार्यक्रम किस क्षेत्र के लिए था?",
+   "options": [
+    "पहाड़ी ज़िले",
+    "कम और अनिश्चित वर्षा वाले क्षेत्र",
+    "रेतीले और शीत मरुस्थल के ज़िले",
+    "बड़ी सिंचाई परियोजनाओं से सिंचित भूमि"
+   ],
+   "explanation": "इसने बाग़वानी, वानिकी और लघु उद्योग को बढ़ावा दिया।"
+  },
+  "pa": {
+   "stem": "ਪਹਾੜੀ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ ਕਿਹੜੇ ਇਲਾਕੇ ਲਈ ਸੀ?",
+   "options": [
+    "ਪਹਾੜੀ ਜ਼ਿਲ੍ਹੇ",
+    "ਘੱਟ ਅਤੇ ਬੇਯਕੀਨੇ ਮੀਂਹ ਵਾਲੇ ਇਲਾਕੇ",
+    "ਰੇਤਲੇ ਅਤੇ ਠੰਢੇ ਮਾਰੂਥਲ ਦੇ ਜ਼ਿਲ੍ਹੇ",
+    "ਵੱਡੇ ਸਿੰਜਾਈ ਪ੍ਰਾਜੈਕਟਾਂ ਹੇਠਲੀ ਜ਼ਮੀਨ"
+   ],
+   "explanation": "ਇਸ ਨੇ ਬਾਗ਼ਬਾਨੀ, ਜੰਗਲਾਤ ਅਤੇ ਛੋਟੇ ਉਦਯੋਗਾਂ ਨੂੰ ਵਧਾਇਆ।"
+  },
+  "source": [
+   "Development constraints caused by difficult terrain and fragile environments",
+   "Only coastal flooding",
+   "Only urban traffic",
+   "Only desert salinity"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q017": {
+  "en": {
+   "stem": "Which ministry runs the Vibrant Villages Programme?",
+   "options": [
+    "Ministry of Railways",
+    "Ministry of Home Affairs",
+    "Ministry of Textiles",
+    "Ministry of Coal"
+   ],
+   "explanation": "Its second phase covers border villages of Punjab too."
+  },
+  "hi": {
+   "stem": "वाइब्रेंट विलेजेज़ कार्यक्रम कौन-सा मंत्रालय चलाता है?",
+   "options": [
+    "रेल मंत्रालय",
+    "गृह मंत्रालय",
+    "वस्त्र मंत्रालय",
+    "कोयला मंत्रालय"
+   ],
+   "explanation": "इसके दूसरे चरण में पंजाब के सीमावर्ती गाँव भी हैं।"
+  },
+  "pa": {
+   "stem": "ਵਾਈਬ੍ਰੈਂਟ ਵਿਲੇਜਿਜ਼ ਪ੍ਰੋਗਰਾਮ ਕਿਹੜਾ ਮੰਤਰਾਲਾ ਚਲਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਰੇਲ ਮੰਤਰਾਲਾ",
+    "ਗ੍ਰਹਿ ਮੰਤਰਾਲਾ",
+    "ਕੱਪੜਾ ਮੰਤਰਾਲਾ",
+    "ਕੋਲਾ ਮੰਤਰਾਲਾ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਦੂਜੇ ਪੜਾਅ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਸਰਹੱਦੀ ਪਿੰਡ ਵੀ ਹਨ।"
+  },
+  "source": [
+   "Uncontrolled deforestation",
+   "Horticulture, forestry and soil conservation suited to slopes",
+   "Large-scale slope clearing",
+   "Ignoring erosion"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q018": {
+  "en": {
+   "stem": "The Hill Area Development Programme began under which Five Year Plan?",
+   "options": [
+    "First Plan",
+    "Second Plan",
+    "Fifth Plan",
+    "Eighth Plan"
+   ],
+   "explanation": "It covered 15 hill districts."
+  },
+  "hi": {
+   "stem": "पर्वतीय क्षेत्र विकास कार्यक्रम किस पंचवर्षीय योजना में शुरू हुआ?",
+   "options": [
+    "पहली योजना",
+    "दूसरी योजना",
+    "पाँचवीं योजना",
+    "आठवीं योजना"
+   ],
+   "explanation": "इसमें 15 पहाड़ी ज़िले शामिल थे।"
+  },
+  "pa": {
+   "stem": "ਪਹਾੜੀ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ ਕਿਹੜੀ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ?",
+   "options": [
+    "ਪਹਿਲੀ ਯੋਜਨਾ",
+    "ਦੂਜੀ ਯੋਜਨਾ",
+    "ਪੰਜਵੀਂ ਯੋਜਨਾ",
+    "ਅੱਠਵੀਂ ਯੋਜਨਾ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ 15 ਪਹਾੜੀ ਜ਼ਿਲ੍ਹੇ ਸ਼ਾਮਲ ਸਨ।"
+  },
+  "source": [
+   "Hill areas have no settlements",
+   "Transport worsens every livelihood",
+   "Difficult terrain can isolate settlements and markets",
+   "Roads are unrelated to development"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q019": {
+  "en": {
+   "stem": "The Drought Prone Area Programme was meant for which area?",
+   "options": [
+    "Land watered by big irrigation projects",
+    "Villages near the international border",
+    "Mountain districts",
+    "Areas with little and uncertain rain"
+   ],
+   "explanation": "It stressed watershed work and planting of trees."
+  },
+  "hi": {
+   "stem": "सूखा संभावी क्षेत्र कार्यक्रम किस क्षेत्र के लिए था?",
+   "options": [
+    "बड़ी सिंचाई परियोजनाओं से सिंचित भूमि",
+    "अंतरराष्ट्रीय सीमा के पास के गाँव",
+    "पहाड़ी ज़िले",
+    "कम और अनिश्चित वर्षा वाले क्षेत्र"
+   ],
+   "explanation": "इसमें जल संभर विकास और वृक्षारोपण पर ज़ोर था।"
+  },
+  "pa": {
+   "stem": "ਸੋਕਾ ਮਾਰੇ ਖੇਤਰਾਂ ਦਾ ਪ੍ਰੋਗਰਾਮ ਕਿਹੜੇ ਇਲਾਕੇ ਲਈ ਸੀ?",
+   "options": [
+    "ਵੱਡੇ ਸਿੰਜਾਈ ਪ੍ਰਾਜੈਕਟਾਂ ਹੇਠਲੀ ਜ਼ਮੀਨ",
+    "ਕੌਮਾਂਤਰੀ ਸਰਹੱਦ ਨੇੜਲੇ ਪਿੰਡ",
+    "ਪਹਾੜੀ ਜ਼ਿਲ੍ਹੇ",
+    "ਘੱਟ ਅਤੇ ਬੇਯਕੀਨੇ ਮੀਂਹ ਵਾਲੇ ਇਲਾਕੇ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਮੀਂਹ ਦਾ ਪਾਣੀ ਸਾਂਭਣ ਅਤੇ ਰੁੱਖ ਲਾਉਣ ਉੱਤੇ ਜ਼ੋਰ ਸੀ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct",
+   "Both I and II are correct"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q020": {
+  "en": {
+   "stem": "Consider the following statements:\nI. The Vibrant Villages Programme is meant only for big cities.\nII. Tank repair and tree planting help drought-prone areas.\nIII. Target-group planning is made for one mountain range.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Statement I is wrong. It is meant for border villages. Statement III is wrong. It is made for a section of people."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. वाइब्रेंट विलेजेज़ कार्यक्रम केवल बड़े शहरों के लिए है।\nII. तालाबों की मरम्मत और वृक्षारोपण सूखा संभावी क्षेत्रों में सहायक हैं।\nIII. लक्ष्य समूह नियोजन एक पर्वत श्रेणी के लिए होता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कथन I ग़लत है। यह सीमावर्ती गाँवों के लिए है। कथन III ग़लत है। यह लोगों के एक वर्ग के लिए होता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਵਾਈਬ੍ਰੈਂਟ ਵਿਲੇਜਿਜ਼ ਪ੍ਰੋਗਰਾਮ ਸਿਰਫ਼ ਵੱਡੇ ਸ਼ਹਿਰਾਂ ਲਈ ਹੈ।\nII. ਛੱਪੜਾਂ ਦੀ ਮੁਰੰਮਤ ਅਤੇ ਰੁੱਖ ਲਾਉਣਾ ਸੋਕਾ ਮਾਰੇ ਇਲਾਕਿਆਂ ਲਈ ਸਹਾਈ ਹਨ।\nIII. ਮਿੱਥੇ ਵਰਗ ਲਈ ਯੋਜਨਾਬੰਦੀ ਇੱਕ ਪਰਬਤ ਲੜੀ ਲਈ ਹੁੰਦੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਇਹ ਸਰਹੱਦੀ ਪਿੰਡਾਂ ਲਈ ਹੈ। ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਇਹ ਲੋਕਾਂ ਦੇ ਇੱਕ ਵਰਗ ਲਈ ਹੁੰਦੀ ਹੈ।"
+  },
+  "source": [
+   "Hill-area development",
+   "Coastal-zone planning",
+   "Desert irrigation only",
+   "Port planning"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q021": {
+  "en": {
+   "stem": "The Border Area Development Programme was meant for which area?",
+   "options": [
+    "Sandy and cold desert districts",
+    "Mountain districts",
+    "Areas with little and uncertain rain",
+    "Villages near the international border"
+   ],
+   "explanation": "It began in the 1980s along the western border."
+  },
+  "hi": {
+   "stem": "सीमा क्षेत्र विकास कार्यक्रम किस क्षेत्र के लिए था?",
+   "options": [
+    "रेतीले और शीत मरुस्थल के ज़िले",
+    "पहाड़ी ज़िले",
+    "कम और अनिश्चित वर्षा वाले क्षेत्र",
+    "अंतरराष्ट्रीय सीमा के पास के गाँव"
+   ],
+   "explanation": "यह 1980 के दशक में पश्चिमी सीमा से शुरू हुआ।"
+  },
+  "pa": {
+   "stem": "ਸਰਹੱਦੀ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ ਕਿਹੜੇ ਇਲਾਕੇ ਲਈ ਸੀ?",
+   "options": [
+    "ਰੇਤਲੇ ਅਤੇ ਠੰਢੇ ਮਾਰੂਥਲ ਦੇ ਜ਼ਿਲ੍ਹੇ",
+    "ਪਹਾੜੀ ਜ਼ਿਲ੍ਹੇ",
+    "ਘੱਟ ਅਤੇ ਬੇਯਕੀਨੇ ਮੀਂਹ ਵਾਲੇ ਇਲਾਕੇ",
+    "ਕੌਮਾਂਤਰੀ ਸਰਹੱਦ ਨੇੜਲੇ ਪਿੰਡ"
+   ],
+   "explanation": "ਇਹ 1980 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਪੱਛਮੀ ਸਰਹੱਦ ਤੋਂ ਸ਼ੁਰੂ ਹੋਇਆ।"
+  },
+  "source": [
+   "Increase water wastage",
+   "Promote floodplain settlement",
+   "Ignore rainfall variability",
+   "Reduce vulnerability to chronic water scarcity"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q022": {
+  "en": {
+   "stem": "Which two districts of Punjab are in the Aspirational Districts Programme?",
+   "options": [
+    "Moga and Ferozepur",
+    "Ludhiana and Jalandhar",
+    "Patiala and Rupnagar",
+    "Amritsar and Kapurthala"
+   ],
+   "explanation": "Health, education and farming are among its themes."
+  },
+  "hi": {
+   "stem": "पंजाब के कौन-से दो ज़िले आकांक्षी ज़िला कार्यक्रम में हैं?",
+   "options": [
+    "मोगा और फ़िरोज़पुर",
+    "लुधियाना और जालंधर",
+    "पटियाला और रूपनगर",
+    "अमृतसर और कपूरथला"
+   ],
+   "explanation": "स्वास्थ्य, शिक्षा और कृषि इसके विषयों में हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਦੋ ਜ਼ਿਲ੍ਹੇ ਖ਼ਾਹਿਸ਼ੀ ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੋਗਰਾਮ ਵਿੱਚ ਹਨ?",
+   "options": [
+    "ਮੋਗਾ ਅਤੇ ਫ਼ਿਰੋਜ਼ਪੁਰ",
+    "ਲੁਧਿਆਣਾ ਅਤੇ ਜਲੰਧਰ",
+    "ਪਟਿਆਲਾ ਅਤੇ ਰੂਪਨਗਰ",
+    "ਅੰਮ੍ਰਿਤਸਰ ਅਤੇ ਕਪੂਰਥਲਾ"
+   ],
+   "explanation": "ਸਿਹਤ, ਸਿੱਖਿਆ ਅਤੇ ਖੇਤੀ ਇਸ ਦੇ ਵਿਸ਼ਿਆਂ ਵਿੱਚ ਹਨ।"
+  },
+  "source": [
+   "Watershed development and water conservation",
+   "Uncontrolled groundwater extraction",
+   "Removal of tanks",
+   "High-water crops everywhere"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q023": {
+  "en": {
+   "stem": "Programme and its area — which of the following pairs is correctly matched?",
+   "options": [
+    "Border Area Development Programme — areas with little and uncertain rain",
+    "Hill Area Development Programme — mountain districts",
+    "Command Area Development Programme — sandy and cold desert districts",
+    "Drought Prone Area Programme — villages near the international border"
+   ],
+   "explanation": "The correct pairs are: Hill Area Development Programme — mountain districts; Border Area Development Programme — villages near the international border; Command Area Development Programme — land watered by big irrigation projects; Drought Prone Area Programme — areas with little and uncertain rain."
+  },
+  "hi": {
+   "stem": "कार्यक्रम और उसका क्षेत्र — निम्नलिखित में से कौन-सा युग्म सही सुमेलित है?",
+   "options": [
+    "सीमा क्षेत्र विकास कार्यक्रम — कम और अनिश्चित वर्षा वाले क्षेत्र",
+    "पर्वतीय क्षेत्र विकास कार्यक्रम — पहाड़ी ज़िले",
+    "कमांड क्षेत्र विकास कार्यक्रम — रेतीले और शीत मरुस्थल के ज़िले",
+    "सूखा संभावी क्षेत्र कार्यक्रम — अंतरराष्ट्रीय सीमा के पास के गाँव"
+   ],
+   "explanation": "सही युग्म: पर्वतीय क्षेत्र विकास कार्यक्रम — पहाड़ी ज़िले; सीमा क्षेत्र विकास कार्यक्रम — अंतरराष्ट्रीय सीमा के पास के गाँव; कमांड क्षेत्र विकास कार्यक्रम — बड़ी सिंचाई परियोजनाओं से सिंचित भूमि; सूखा संभावी क्षेत्र कार्यक्रम — कम और अनिश्चित वर्षा वाले क्षेत्र।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੋਗਰਾਮ ਅਤੇ ਉਸ ਦਾ ਇਲਾਕਾ — ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਰਹੱਦੀ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ — ਘੱਟ ਅਤੇ ਬੇਯਕੀਨੇ ਮੀਂਹ ਵਾਲੇ ਇਲਾਕੇ",
+    "ਪਹਾੜੀ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ — ਪਹਾੜੀ ਜ਼ਿਲ੍ਹੇ",
+    "ਕਮਾਂਡ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ — ਰੇਤਲੇ ਅਤੇ ਠੰਢੇ ਮਾਰੂਥਲ ਦੇ ਜ਼ਿਲ੍ਹੇ",
+    "ਸੋਕਾ ਮਾਰੇ ਖੇਤਰਾਂ ਦਾ ਪ੍ਰੋਗਰਾਮ — ਕੌਮਾਂਤਰੀ ਸਰਹੱਦ ਨੇੜਲੇ ਪਿੰਡ"
+   ],
+   "explanation": "ਸਹੀ ਜੋੜੇ: ਪਹਾੜੀ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ — ਪਹਾੜੀ ਜ਼ਿਲ੍ਹੇ; ਸਰਹੱਦੀ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ — ਕੌਮਾਂਤਰੀ ਸਰਹੱਦ ਨੇੜਲੇ ਪਿੰਡ; ਕਮਾਂਡ ਖੇਤਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ — ਵੱਡੇ ਸਿੰਜਾਈ ਪ੍ਰਾਜੈਕਟਾਂ ਹੇਠਲੀ ਜ਼ਮੀਨ; ਸੋਕਾ ਮਾਰੇ ਖੇਤਰਾਂ ਦਾ ਪ੍ਰੋਗਰਾਮ — ਘੱਟ ਅਤੇ ਬੇਯਕੀਨੇ ਮੀਂਹ ਵਾਲੇ ਇਲਾਕੇ।"
+  },
+  "source": [
+   "Only water-intensive farming",
+   "Activities adapted to limited water availability",
+   "No livelihood diversification",
+   "Permanent fallow everywhere"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q024": {
+  "en": {
+   "stem": "Which body leads the Aspirational Districts Programme?",
+   "options": [
+    "Finance Commission",
+    "Reserve Bank of India",
+    "NITI Aayog",
+    "Election Commission"
+   ],
+   "explanation": "It began in January 2018 for the least developed districts."
+  },
+  "hi": {
+   "stem": "आकांक्षी ज़िला कार्यक्रम का नेतृत्व कौन-सी संस्था करती है?",
+   "options": [
+    "वित्त आयोग",
+    "भारतीय रिज़र्व बैंक",
+    "नीति आयोग",
+    "निर्वाचन आयोग"
+   ],
+   "explanation": "यह सबसे कम विकसित ज़िलों के लिए जनवरी 2018 में शुरू हुआ।"
+  },
+  "pa": {
+   "stem": "ਖ਼ਾਹਿਸ਼ੀ ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੋਗਰਾਮ (ਐਸਪੀਰੇਸ਼ਨਲ ਡਿਸਟ੍ਰਿਕਟਸ) ਦੀ ਅਗਵਾਈ ਕਿਹੜੀ ਸੰਸਥਾ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "ਵਿੱਤ ਕਮਿਸ਼ਨ",
+    "ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ",
+    "ਨੀਤੀ ਆਯੋਗ",
+    "ਚੋਣ ਕਮਿਸ਼ਨ"
+   ],
+   "explanation": "ਇਹ ਸਭ ਤੋਂ ਘੱਟ ਵਿਕਸਿਤ ਜ਼ਿਲ੍ਹਿਆਂ ਲਈ ਜਨਵਰੀ 2018 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-PLN-001-CP001-Q025": {
+  "en": {
+   "stem": "Assertion (A): Backward regions need special plans.\nReason (R): One plan does not suit the needs of every region.\nChoose the correct option:",
+   "options": [
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true",
+    "Both A and R are true, and R explains A"
+   ],
+   "explanation": "Hills, deserts and flood areas face different problems."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): पिछड़े क्षेत्रों को विशेष योजनाओं की ज़रूरत होती है।\nकारण (R): एक ही योजना हर क्षेत्र की ज़रूरत के अनुकूल नहीं होती।\nसही विकल्प चुनिए:",
+   "options": [
+    "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+    "A सही है, पर R ग़लत है",
+    "A ग़लत है, पर R सही है",
+    "A और R दोनों सही हैं और R, A की व्याख्या करता है"
+   ],
+   "explanation": "पहाड़, मरुस्थल और बाढ़ क्षेत्र की समस्याएँ अलग होती हैं।"
+  },
+  "pa": {
+   "stem": "ਕਥਨ (A): ਪਛੜੇ ਖਿੱਤਿਆਂ ਨੂੰ ਖ਼ਾਸ ਯੋਜਨਾਵਾਂ ਦੀ ਲੋੜ ਹੁੰਦੀ ਹੈ।\nਕਾਰਨ (R): ਇੱਕੋ ਯੋਜਨਾ ਹਰ ਖਿੱਤੇ ਦੀ ਲੋੜ ਉੱਤੇ ਪੂਰੀ ਨਹੀਂ ਉੱਤਰਦੀ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ:",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+    "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ"
+   ],
+   "explanation": "ਪਹਾੜਾਂ, ਮਾਰੂਥਲਾਂ ਅਤੇ ਹੜ੍ਹ ਵਾਲੇ ਇਲਾਕਿਆਂ ਦੀਆਂ ਸਮੱਸਿਆਵਾਂ ਵੱਖਰੀਆਂ ਹਨ।"
+  },
+  "source": [
+   "Port-led development",
+   "Urban renewal only",
+   "No regional planning",
+   "Drought-prone area planning"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q001": {
+  "en": {
+   "stem": "In which state is the Bharmaur tribal area?",
+   "options": [
+    "Uttarakhand",
+    "Sikkim",
+    "Rajasthan",
+    "Himachal Pradesh"
+   ],
+   "explanation": "It is a hilly area with a cold winter."
+  },
+  "hi": {
+   "stem": "भरमौर जनजातीय क्षेत्र किस राज्य में है?",
+   "options": [
+    "उत्तराखंड",
+    "सिक्किम",
+    "राजस्थान",
+    "हिमाचल प्रदेश"
+   ],
+   "explanation": "यह ठंडी सर्दियों वाला पहाड़ी क्षेत्र है।"
+  },
+  "pa": {
+   "stem": "ਭਰਮੌਰ ਕਬਾਇਲੀ ਇਲਾਕਾ ਕਿਹੜੇ ਸੂਬੇ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਉੱਤਰਾਖੰਡ",
+    "ਸਿੱਕਮ",
+    "ਰਾਜਸਥਾਨ",
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਠੰਢੀਆਂ ਸਰਦੀਆਂ ਵਾਲਾ ਪਹਾੜੀ ਇਲਾਕਾ ਹੈ।"
+  },
+  "source": [
+   "Rajasthan",
+   "Odisha",
+   "Tamil Nadu",
+   "Himachal Pradesh"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q002": {
+  "en": {
+   "stem": "Which tribe mainly lives in Bharmaur?",
+   "options": [
+    "Gaddi",
+    "Bhil",
+    "Santhal",
+    "Toda"
+   ],
+   "explanation": "They speak the Gaddiali dialect."
+  },
+  "hi": {
+   "stem": "भरमौर में मुख्यतः कौन-सी जनजाति रहती है?",
+   "options": [
+    "गद्दी",
+    "भील",
+    "संथाल",
+    "टोडा"
+   ],
+   "explanation": "ये गद्दियाली बोली बोलते हैं।"
+  },
+  "pa": {
+   "stem": "ਭਰਮੌਰ ਵਿੱਚ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਹੜਾ ਕਬੀਲਾ ਰਹਿੰਦਾ ਹੈ?",
+   "options": [
+    "ਗੱਦੀ",
+    "ਭੀਲ",
+    "ਸੰਥਾਲ",
+    "ਟੋਡਾ"
+   ],
+   "explanation": "ਇਹ ਗੱਦਿਆਲੀ ਬੋਲੀ ਬੋਲਦੇ ਹਨ।"
+  },
+  "source": [
+   "Gaddis",
+   "Todas",
+   "Bhils only",
+   "Santhals only"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q003": {
+  "en": {
+   "stem": "The streams of Bharmaur flow into which river?",
+   "options": [
+    "Yamuna",
+    "Ravi",
+    "Satluj",
+    "Ganga"
+   ],
+   "explanation": "The Budhal is one of these streams."
+  },
+  "hi": {
+   "stem": "भरमौर की धाराएँ किस नदी में मिलती हैं?",
+   "options": [
+    "यमुना",
+    "रावी",
+    "सतलुज",
+    "गंगा"
+   ],
+   "explanation": "बुढिल इनमें से एक धारा है।"
+  },
+  "pa": {
+   "stem": "ਭਰਮੌਰ ਦੀਆਂ ਨਦੀਆਂ ਕਿਹੜੇ ਦਰਿਆ ਵਿੱਚ ਮਿਲਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਜਮਨਾ",
+    "ਰਾਵੀ",
+    "ਸਤਲੁਜ",
+    "ਗੰਗਾ"
+   ],
+   "explanation": "ਬੁੱਢਲ ਇਹਨਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨਦੀ ਹੈ।"
+  },
+  "source": [
+   "It is a major seaport",
+   "It shows development challenges in a remote tribal mountain area",
+   "It is a desert metropolis",
+   "It is an industrial corridor"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q004": {
+  "en": {
+   "stem": "Which animals do Gaddi herders mainly keep?",
+   "options": [
+    "Camels",
+    "Pigs",
+    "Sheep and goats",
+    "Buffaloes"
+   ],
+   "explanation": "Wool from the sheep is used for shawls and blankets."
+  },
+  "hi": {
+   "stem": "गद्दी चरवाहे मुख्यतः कौन-से पशु पालते हैं?",
+   "options": [
+    "ऊँट",
+    "सूअर",
+    "भेड़ और बकरी",
+    "भैंस"
+   ],
+   "explanation": "भेड़ की ऊन से शॉल और कंबल बनते हैं।"
+  },
+  "pa": {
+   "stem": "ਗੱਦੀ ਆਜੜੀ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਹੜੇ ਪਸ਼ੂ ਪਾਲਦੇ ਹਨ?",
+   "options": [
+    "ਊਠ",
+    "ਸੂਰ",
+    "ਭੇਡਾਂ ਅਤੇ ਬੱਕਰੀਆਂ",
+    "ਮੱਝਾਂ"
+   ],
+   "explanation": "ਭੇਡਾਂ ਦੀ ਉੱਨ ਤੋਂ ਸ਼ਾਲਾਂ ਅਤੇ ਕੰਬਲ ਬਣਦੇ ਹਨ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q005": {
+  "en": {
+   "stem": "Assertion (A): It costs more to give services in mountain villages.\nReason (R): Mountain homes are few and far apart.\nChoose the correct option:",
+   "options": [
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true",
+    "Both A and R are true, and R explains A"
+   ],
+   "explanation": "One school or clinic serves only a few families there."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): पहाड़ी गाँवों में सुविधाएँ पहुँचाना महँगा पड़ता है।\nकारण (R): पहाड़ों में घर कम और दूर-दूर होते हैं।\nसही विकल्प चुनिए:",
+   "options": [
+    "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+    "A सही है, पर R ग़लत है",
+    "A ग़लत है, पर R सही है",
+    "A और R दोनों सही हैं और R, A की व्याख्या करता है"
+   ],
+   "explanation": "वहाँ एक विद्यालय या अस्पताल कम परिवारों के काम आता है।"
+  },
+  "pa": {
+   "stem": "ਕਥਨ (A): ਪਹਾੜੀ ਪਿੰਡਾਂ ਵਿੱਚ ਸਹੂਲਤਾਂ ਪਹੁੰਚਾਉਣੀਆਂ ਮਹਿੰਗੀਆਂ ਪੈਂਦੀਆਂ ਹਨ।\nਕਾਰਨ (R): ਪਹਾੜਾਂ ਵਿੱਚ ਘਰ ਥੋੜ੍ਹੇ ਅਤੇ ਦੂਰ-ਦੂਰ ਹੁੰਦੇ ਹਨ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ:",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+    "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ"
+   ],
+   "explanation": "ਉੱਥੇ ਇੱਕ ਸਕੂਲ ਜਾਂ ਹਸਪਤਾਲ ਥੋੜ੍ਹੇ ਪਰਿਵਾਰਾਂ ਦੇ ਕੰਮ ਆਉਂਦਾ ਹੈ।"
+  },
+  "source": [
+   "Kandla",
+   "Bhilai",
+   "Paradip",
+   "Bharmaur"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q006": {
+  "en": {
+   "stem": "How many Particularly Vulnerable Tribal Groups does India have?",
+   "options": [
+    "25",
+    "50",
+    "75",
+    "120"
+   ],
+   "explanation": "They live in 18 states and one Union Territory."
+  },
+  "hi": {
+   "stem": "भारत में विशेष रूप से कमज़ोर जनजातीय समूह कितने हैं?",
+   "options": [
+    "25",
+    "50",
+    "75",
+    "120"
+   ],
+   "explanation": "ये 18 राज्यों और एक केंद्र शासित प्रदेश में रहते हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਖ਼ਾਸ ਤੌਰ ’ਤੇ ਕਮਜ਼ੋਰ ਕਬਾਇਲੀ ਸਮੂਹ ਕਿੰਨੇ ਹਨ?",
+   "options": [
+    "25",
+    "50",
+    "75",
+    "120"
+   ],
+   "explanation": "ਇਹ 18 ਸੂਬਿਆਂ ਅਤੇ ਇੱਕ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ।"
+  },
+  "source": [
+   "Flat coastal plain",
+   "Dense port network",
+   "Mountainous terrain and poor accessibility",
+   "No relief variation"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q007": {
+  "en": {
+   "stem": "What is the main aim of the Tribal Sub-Plan?",
+   "options": [
+    "To help the weakest tribal groups",
+    "To earn more from forest produce",
+    "To give tribal children good schooling",
+    "To set aside plan money for tribal areas"
+   ],
+   "explanation": "It began in the 1970s."
+  },
+  "hi": {
+   "stem": "जनजातीय उप-योजना का मुख्य उद्देश्य क्या है?",
+   "options": [
+    "सबसे कमज़ोर जनजातीय समूहों की सहायता",
+    "वन उपज से अधिक आय",
+    "जनजातीय बच्चों को अच्छी शिक्षा",
+    "जनजातीय क्षेत्रों के लिए अलग धन"
+   ],
+   "explanation": "यह 1970 के दशक में शुरू हुई।"
+  },
+  "pa": {
+   "stem": "ਕਬਾਇਲੀ ਉਪ-ਯੋਜਨਾ ਦਾ ਮੁੱਖ ਮਕਸਦ ਕੀ ਹੈ?",
+   "options": [
+    "ਸਭ ਤੋਂ ਕਮਜ਼ੋਰ ਕਬਾਇਲੀ ਸਮੂਹਾਂ ਦੀ ਮਦਦ",
+    "ਜੰਗਲੀ ਉਪਜ ਤੋਂ ਵੱਧ ਕਮਾਈ",
+    "ਕਬਾਇਲੀ ਬੱਚਿਆਂ ਨੂੰ ਚੰਗੀ ਸਿੱਖਿਆ",
+    "ਕਬਾਇਲੀ ਇਲਾਕਿਆਂ ਲਈ ਵੱਖਰਾ ਪੈਸਾ"
+   ],
+   "explanation": "ਇਹ 1970 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ।"
+  },
+  "source": [
+   "Too many seaports",
+   "Excess industrialisation",
+   "No tribal population",
+   "Low access to education and health services"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q008": {
+  "en": {
+   "stem": "Bharmaur lies in which district of Himachal Pradesh?",
+   "options": [
+    "Chamba",
+    "Shimla",
+    "Una",
+    "Solan"
+   ],
+   "explanation": "It is made up of the Bharmaur and Holi tehsils."
+  },
+  "hi": {
+   "stem": "भरमौर हिमाचल प्रदेश के किस ज़िले में है?",
+   "options": [
+    "चंबा",
+    "शिमला",
+    "ऊना",
+    "सोलन"
+   ],
+   "explanation": "इसमें भरमौर और होली तहसीलें हैं।"
+  },
+  "pa": {
+   "stem": "ਭਰਮੌਰ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਚੰਬਾ",
+    "ਸ਼ਿਮਲਾ",
+    "ਊਨਾ",
+    "ਸੋਲਨ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਭਰਮੌਰ ਅਤੇ ਹੋਲੀ ਤਹਿਸੀਲਾਂ ਹਨ।"
+  },
+  "source": [
+   "Schools, roads and health facilities must serve dispersed populations",
+   "They reduce travel distance",
+   "They create dense urban markets",
+   "They eliminate transport needs"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q009": {
+  "en": {
+   "stem": "What held back the development of Bharmaur for long?",
+   "options": [
+    "Too many factories",
+    "Harsh climate and difficult roads",
+    "Crowded cities",
+    "Sea storms"
+   ],
+   "explanation": "Heavy snow cuts off many villages in winter."
+  },
+  "hi": {
+   "stem": "लंबे समय तक भरमौर का विकास किस कारण रुका रहा?",
+   "options": [
+    "बहुत अधिक कारखाने",
+    "कठोर जलवायु और दुर्गम मार्ग",
+    "घनी आबादी वाले नगर",
+    "समुद्री तूफ़ान"
+   ],
+   "explanation": "सर्दियों में भारी हिमपात से कई गाँव कट जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਭਰਮੌਰ ਦਾ ਵਿਕਾਸ ਕਿਸ ਕਾਰਨ ਰੁਕਿਆ ਰਿਹਾ?",
+   "options": [
+    "ਬਹੁਤ ਜ਼ਿਆਦਾ ਕਾਰਖ਼ਾਨੇ",
+    "ਸਖ਼ਤ ਜਲਵਾਯੂ ਅਤੇ ਔਖੇ ਰਾਹ",
+    "ਭੀੜ ਵਾਲੇ ਸ਼ਹਿਰ",
+    "ਸਮੁੰਦਰੀ ਤੂਫ਼ਾਨ"
+   ],
+   "explanation": "ਸਰਦੀਆਂ ਵਿੱਚ ਭਾਰੀ ਬਰਫ਼ਬਾਰੀ ਨਾਲ ਕਈ ਪਿੰਡਾਂ ਦਾ ਰਾਹ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Both I and II are correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q010": {
+  "en": {
+   "stem": "Consider the following statements:\nI. The Gaddis are known for keeping sheep and goats.\nII. PM-JANMAN is a scheme for the weakest tribal groups.\nIII. Fewer Gaddi families now move with their herds.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "All three statements are correct."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. गद्दी लोग भेड़-बकरी पालन के लिए जाने जाते हैं।\nII. पीएम-जनमन सबसे कमज़ोर जनजातीय समूहों की योजना है।\nIII. अब कम गद्दी परिवार पशुओं के साथ मौसमी प्रवास करते हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "तीनों कथन सही हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਗੱਦੀ ਲੋਕ ਭੇਡਾਂ-ਬੱਕਰੀਆਂ ਪਾਲਣ ਲਈ ਜਾਣੇ ਜਾਂਦੇ ਹਨ।\nII. ਪੀਐੱਮ-ਜਨਮਨ ਸਭ ਤੋਂ ਕਮਜ਼ੋਰ ਕਬਾਇਲੀ ਸਮੂਹਾਂ ਦੀ ਯੋਜਨਾ ਹੈ।\nIII. ਹੁਣ ਘੱਟ ਗੱਦੀ ਪਰਿਵਾਰ ਪਸ਼ੂਆਂ ਨਾਲ ਰੁੱਤੀ ਪਰਵਾਸ ਕਰਦੇ ਹਨ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਤਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ।"
+  },
+  "source": [
+   "Coastal flooding",
+   "Port congestion",
+   "Limited accessibility",
+   "Excessive urban density"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q011": {
+  "en": {
+   "stem": "The seasonal movement of herders between high and low pastures is called what?",
+   "options": [
+    "Transhumance",
+    "Urbanisation",
+    "Commuting",
+    "Emigration"
+   ],
+   "explanation": "Gaddi herders go up in summer and come down in winter."
+  },
+  "hi": {
+   "stem": "पशुपालकों का ऊँचे और निचले चरागाहों के बीच मौसमी आवागमन क्या कहलाता है?",
+   "options": [
+    "ऋतु-प्रवास (ट्रांसह्यूमन्स)",
+    "नगरीकरण",
+    "दैनिक आवागमन",
+    "उत्प्रवास"
+   ],
+   "explanation": "गद्दी चरवाहे गर्मियों में ऊपर और सर्दियों में नीचे जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਆਜੜੀਆਂ ਦੇ ਉੱਚੀਆਂ ਅਤੇ ਨੀਵੀਆਂ ਚਰਾਂਦਾਂ ਵਿਚਕਾਰ ਰੁੱਤ ਅਨੁਸਾਰ ਆਉਣ-ਜਾਣ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਰੁੱਤੀ ਪਰਵਾਸ (ਟ੍ਰਾਂਸਹਿਊਮੈਂਸ)",
+    "ਸ਼ਹਿਰੀਕਰਨ",
+    "ਰੋਜ਼ਾਨਾ ਆਉਣਾ-ਜਾਣਾ",
+    "ਵਿਦੇਸ਼ ਜਾ ਵੱਸਣਾ"
+   ],
+   "explanation": "ਗੱਦੀ ਆਜੜੀ ਗਰਮੀਆਂ ਵਿੱਚ ਉੱਪਰ ਅਤੇ ਸਰਦੀਆਂ ਵਿੱਚ ਹੇਠਾਂ ਜਾਂਦੇ ਹਨ।"
+  },
+  "source": [
+   "Education and health services",
+   "Removing all roads",
+   "Reducing schools",
+   "Blocking market access"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q012": {
+  "en": {
+   "stem": "What is the main aim of the Dharti Aaba campaign?",
+   "options": [
+    "To earn more from forest produce",
+    "To develop villages with a tribal majority",
+    "To set aside plan money for tribal areas",
+    "To help the weakest tribal groups"
+   ],
+   "explanation": "It covers about 63,000 villages."
+  },
+  "hi": {
+   "stem": "धरती आबा अभियान का मुख्य उद्देश्य क्या है?",
+   "options": [
+    "वन उपज से अधिक आय",
+    "जनजातीय बहुल गाँवों का विकास",
+    "जनजातीय क्षेत्रों के लिए अलग धन",
+    "सबसे कमज़ोर जनजातीय समूहों की सहायता"
+   ],
+   "explanation": "इसमें लगभग 63,000 गाँव हैं।"
+  },
+  "pa": {
+   "stem": "ਧਰਤੀ ਆਬਾ ਮੁਹਿੰਮ ਦਾ ਮੁੱਖ ਮਕਸਦ ਕੀ ਹੈ?",
+   "options": [
+    "ਜੰਗਲੀ ਉਪਜ ਤੋਂ ਵੱਧ ਕਮਾਈ",
+    "ਕਬਾਇਲੀ ਬਹੁਗਿਣਤੀ ਵਾਲੇ ਪਿੰਡਾਂ ਦਾ ਵਿਕਾਸ",
+    "ਕਬਾਇਲੀ ਇਲਾਕਿਆਂ ਲਈ ਵੱਖਰਾ ਪੈਸਾ",
+    "ਸਭ ਤੋਂ ਕਮਜ਼ੋਰ ਕਬਾਇਲੀ ਸਮੂਹਾਂ ਦੀ ਮਦਦ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਲਗਭਗ 63,000 ਪਿੰਡ ਹਨ।"
+  },
+  "source": [
+   "It only increases rainfall",
+   "It improves access to markets, schools and health care",
+   "It eliminates mountains",
+   "It reduces all livelihoods"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q013": {
+  "en": {
+   "stem": "On which date is Janjatiya Gaurav Divas observed?",
+   "options": [
+    "2 October",
+    "14 April",
+    "15 November",
+    "9 August"
+   ],
+   "explanation": "It is the birth anniversary of Birsa Munda."
+  },
+  "hi": {
+   "stem": "जनजातीय गौरव दिवस किस तिथि को मनाया जाता है?",
+   "options": [
+    "2 अक्टूबर",
+    "14 अप्रैल",
+    "15 नवंबर",
+    "9 अगस्त"
+   ],
+   "explanation": "यह बिरसा मुंडा की जयंती है।"
+  },
+  "pa": {
+   "stem": "ਜਨਜਾਤੀ ਗੌਰਵ ਦਿਵਸ (ਕਬਾਇਲੀ ਮਾਣ ਦਾ ਦਿਨ) ਕਿਹੜੀ ਤਾਰੀਖ਼ ਨੂੰ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "2 ਅਕਤੂਬਰ",
+    "14 ਅਪ੍ਰੈਲ",
+    "15 ਨਵੰਬਰ",
+    "9 ਅਗਸਤ"
+   ],
+   "explanation": "ਇਹ ਬਿਰਸਾ ਮੁੰਡਾ ਦਾ ਜਨਮ ਦਿਨ ਹੈ।"
+  },
+  "source": [
+   "Deep-sea fishing",
+   "Port logistics",
+   "Pastoralism and horticulture adapted to local conditions",
+   "Desert salt mining only"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q014": {
+  "en": {
+   "stem": "'Dharti Aaba' is a title of which tribal leader?",
+   "options": [
+    "Sidhu Murmu",
+    "Tantia Bhil",
+    "Komaram Bheem",
+    "Birsa Munda"
+   ],
+   "explanation": "A programme for tribal villages is named after him."
+  },
+  "hi": {
+   "stem": "'धरती आबा' किस जनजातीय नेता की उपाधि है?",
+   "options": [
+    "सिद्धू मुर्मू",
+    "टंट्या भील",
+    "कोमरम भीम",
+    "बिरसा मुंडा"
+   ],
+   "explanation": "जनजातीय गाँवों का एक कार्यक्रम उनके नाम पर है।"
+  },
+  "pa": {
+   "stem": "‘ਧਰਤੀ ਆਬਾ’ ਕਿਹੜੇ ਕਬਾਇਲੀ ਆਗੂ ਦਾ ਖ਼ਿਤਾਬ ਹੈ?",
+   "options": [
+    "ਸਿੱਧੂ ਮੁਰਮੂ",
+    "ਟਾਂਟੀਆ ਭੀਲ",
+    "ਕੋਮਾਰਮ ਭੀਮ",
+    "ਬਿਰਸਾ ਮੁੰਡਾ"
+   ],
+   "explanation": "ਕਬਾਇਲੀ ਪਿੰਡਾਂ ਦਾ ਇੱਕ ਪ੍ਰੋਗਰਾਮ ਉਹਨਾਂ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct",
+   "Both I and II are correct"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q015": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Birsa Munda was a leader from Kerala.\nII. Bharmaur is a coastal area.\nIII. Local people should take part in tribal development plans.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Statement I is wrong. He was from the present Jharkhand. Statement II is wrong. It is a mountain area."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. बिरसा मुंडा केरल के नेता थे।\nII. भरमौर एक तटीय क्षेत्र है।\nIII. जनजातीय विकास योजनाओं में स्थानीय लोगों की भागीदारी होनी चाहिए।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कथन I ग़लत है। वे वर्तमान झारखंड के थे। कथन II ग़लत है। यह पर्वतीय क्षेत्र है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਬਿਰਸਾ ਮੁੰਡਾ ਕੇਰਲ ਦੇ ਆਗੂ ਸਨ।\nII. ਭਰਮੌਰ ਸਮੁੰਦਰ ਕੰਢੇ ਦਾ ਇਲਾਕਾ ਹੈ।\nIII. ਕਬਾਇਲੀ ਵਿਕਾਸ ਯੋਜਨਾਵਾਂ ਵਿੱਚ ਉੱਥੋਂ ਦੇ ਲੋਕਾਂ ਦੀ ਭਾਈਵਾਲੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਉਹ ਅੱਜ ਦੇ ਝਾਰਖੰਡ ਦੇ ਸਨ। ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਇਹ ਪਹਾੜੀ ਇਲਾਕਾ ਹੈ।"
+  },
+  "source": [
+   "Integrated regional development",
+   "Only transport expansion",
+   "Only urbanisation",
+   "Only population control"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q016": {
+  "en": {
+   "stem": "Which social change followed the development project in Bharmaur?",
+   "options": [
+    "Schools were closed",
+    "More women became literate",
+    "Child marriage increased",
+    "All families became herders"
+   ],
+   "explanation": "Roads, schools and drinking water also improved."
+  },
+  "hi": {
+   "stem": "भरमौर में विकास परियोजना के बाद कौन-सा सामाजिक बदलाव आया?",
+   "options": [
+    "विद्यालय बंद हुए",
+    "महिला साक्षरता बढ़ी",
+    "बाल विवाह बढ़े",
+    "सभी परिवार चरवाहे बन गए"
+   ],
+   "explanation": "सड़क, विद्यालय और पेयजल की स्थिति भी सुधरी।"
+  },
+  "pa": {
+   "stem": "ਭਰਮੌਰ ਵਿੱਚ ਵਿਕਾਸ ਪ੍ਰਾਜੈਕਟ ਤੋਂ ਬਾਅਦ ਕਿਹੜੀ ਸਮਾਜਿਕ ਤਬਦੀਲੀ ਆਈ?",
+   "options": [
+    "ਸਕੂਲ ਬੰਦ ਹੋਏ",
+    "ਔਰਤਾਂ ਵਿੱਚ ਸਾਖਰਤਾ ਵਧੀ",
+    "ਬਾਲ ਵਿਆਹ ਵਧੇ",
+    "ਸਾਰੇ ਪਰਿਵਾਰ ਆਜੜੀ ਬਣ ਗਏ"
+   ],
+   "explanation": "ਸੜਕਾਂ, ਸਕੂਲਾਂ ਅਤੇ ਪੀਣ ਵਾਲੇ ਪਾਣੀ ਦੀ ਸਹੂਲਤ ਵੀ ਸੁਧਰੀ।"
+  },
+  "source": [
+   "One identical programme fits all regions",
+   "Development should respond to local social and ecological conditions",
+   "Local livelihoods should be ignored",
+   "Only urban industries matter"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q017": {
+  "en": {
+   "stem": "What is the main aim of the PM-JANMAN scheme?",
+   "options": [
+    "To set aside plan money for tribal areas",
+    "To give tribal children good schooling",
+    "To help the weakest tribal groups",
+    "To develop villages with a tribal majority"
+   ],
+   "explanation": "It was launched on 15 November 2023."
+  },
+  "hi": {
+   "stem": "पीएम-जनमन योजना का मुख्य उद्देश्य क्या है?",
+   "options": [
+    "जनजातीय क्षेत्रों के लिए अलग धन",
+    "जनजातीय बच्चों को अच्छी शिक्षा",
+    "सबसे कमज़ोर जनजातीय समूहों की सहायता",
+    "जनजातीय बहुल गाँवों का विकास"
+   ],
+   "explanation": "यह 15 नवंबर 2023 को शुरू हुई।"
+  },
+  "pa": {
+   "stem": "ਪੀਐੱਮ-ਜਨਮਨ ਯੋਜਨਾ ਦਾ ਮੁੱਖ ਮਕਸਦ ਕੀ ਹੈ?",
+   "options": [
+    "ਕਬਾਇਲੀ ਇਲਾਕਿਆਂ ਲਈ ਵੱਖਰਾ ਪੈਸਾ",
+    "ਕਬਾਇਲੀ ਬੱਚਿਆਂ ਨੂੰ ਚੰਗੀ ਸਿੱਖਿਆ",
+    "ਸਭ ਤੋਂ ਕਮਜ਼ੋਰ ਕਬਾਇਲੀ ਸਮੂਹਾਂ ਦੀ ਮਦਦ",
+    "ਕਬਾਇਲੀ ਬਹੁਗਿਣਤੀ ਵਾਲੇ ਪਿੰਡਾਂ ਦਾ ਵਿਕਾਸ"
+   ],
+   "explanation": "ਇਹ 15 ਨਵੰਬਰ 2023 ਨੂੰ ਸ਼ੁਰੂ ਹੋਈ।"
+  },
+  "source": [
+   "Participation always delays development",
+   "Local knowledge has no value",
+   "Local communities understand their needs and resource systems",
+   "Only outside agencies should decide"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q018": {
+  "en": {
+   "stem": "In which year was Bharmaur notified as a tribal area?",
+   "options": [
+    "1951",
+    "1991",
+    "2005",
+    "1975"
+   ],
+   "explanation": "It was also made a tribal development project area."
+  },
+  "hi": {
+   "stem": "भरमौर को जनजातीय क्षेत्र किस वर्ष अधिसूचित किया गया?",
+   "options": [
+    "1951",
+    "1991",
+    "2005",
+    "1975"
+   ],
+   "explanation": "इसे जनजातीय विकास परियोजना क्षेत्र भी बनाया गया।"
+  },
+  "pa": {
+   "stem": "ਭਰਮੌਰ ਨੂੰ ਕਬਾਇਲੀ ਇਲਾਕਾ ਕਿਹੜੇ ਸਾਲ ਐਲਾਨਿਆ ਗਿਆ?",
+   "options": [
+    "1951",
+    "1991",
+    "2005",
+    "1975"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਕਬਾਇਲੀ ਵਿਕਾਸ ਪ੍ਰਾਜੈਕਟ ਦਾ ਇਲਾਕਾ ਵੀ ਬਣਾਇਆ ਗਿਆ।"
+  },
+  "source": [
+   "Education improvement",
+   "Health access",
+   "Sustainable livelihood support",
+   "Uncontrolled resource extraction"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q019": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Fewer Gaddi families now move with their herds.\nII. Eklavya schools are meant for tribal elders.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Statement II is wrong. They are for tribal children."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. अब कम गद्दी परिवार पशुओं के साथ मौसमी प्रवास करते हैं।\nII. एकलव्य विद्यालय जनजातीय बुज़ुर्गों के लिए हैं।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "कथन II ग़लत है। ये जनजातीय बच्चों के लिए हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਹੁਣ ਘੱਟ ਗੱਦੀ ਪਰਿਵਾਰ ਪਸ਼ੂਆਂ ਨਾਲ ਰੁੱਤੀ ਪਰਵਾਸ ਕਰਦੇ ਹਨ।\nII. ਏਕਲਵਿਆ ਸਕੂਲ ਕਬਾਇਲੀ ਬਜ਼ੁਰਗਾਂ ਲਈ ਹਨ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਇਹ ਕਬਾਇਲੀ ਬੱਚਿਆਂ ਲਈ ਹਨ।"
+  },
+  "source": [
+   "Both I and II are correct",
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q020": {
+  "en": {
+   "stem": "Scheme and its aim — which of the following pairs is correctly matched?",
+   "options": [
+    "Dharti Aaba campaign — to give tribal children good schooling",
+    "PM-JANMAN scheme — to help the weakest tribal groups",
+    "Tribal Sub-Plan — to help the weakest tribal groups",
+    "Eklavya schools scheme — to develop villages with a tribal majority"
+   ],
+   "explanation": "The correct pairs are: PM-JANMAN scheme — to help the weakest tribal groups; Dharti Aaba campaign — to develop villages with a tribal majority; Tribal Sub-Plan — to set aside plan money for tribal areas; Eklavya schools scheme — to give tribal children good schooling."
+  },
+  "hi": {
+   "stem": "योजना और उसका उद्देश्य — निम्नलिखित में से कौन-सा युग्म सही सुमेलित है?",
+   "options": [
+    "धरती आबा अभियान — जनजातीय बच्चों को अच्छी शिक्षा",
+    "पीएम-जनमन योजना — सबसे कमज़ोर जनजातीय समूहों की सहायता",
+    "जनजातीय उप-योजना — सबसे कमज़ोर जनजातीय समूहों की सहायता",
+    "एकलव्य विद्यालय योजना — जनजातीय बहुल गाँवों का विकास"
+   ],
+   "explanation": "सही युग्म: पीएम-जनमन योजना — सबसे कमज़ोर जनजातीय समूहों की सहायता; धरती आबा अभियान — जनजातीय बहुल गाँवों का विकास; जनजातीय उप-योजना — जनजातीय क्षेत्रों के लिए अलग धन; एकलव्य विद्यालय योजना — जनजातीय बच्चों को अच्छी शिक्षा।"
+  },
+  "pa": {
+   "stem": "ਯੋਜਨਾ ਅਤੇ ਉਸ ਦਾ ਮਕਸਦ — ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਧਰਤੀ ਆਬਾ ਮੁਹਿੰਮ — ਕਬਾਇਲੀ ਬੱਚਿਆਂ ਨੂੰ ਚੰਗੀ ਸਿੱਖਿਆ",
+    "ਪੀਐੱਮ-ਜਨਮਨ ਯੋਜਨਾ — ਸਭ ਤੋਂ ਕਮਜ਼ੋਰ ਕਬਾਇਲੀ ਸਮੂਹਾਂ ਦੀ ਮਦਦ",
+    "ਕਬਾਇਲੀ ਉਪ-ਯੋਜਨਾ — ਸਭ ਤੋਂ ਕਮਜ਼ੋਰ ਕਬਾਇਲੀ ਸਮੂਹਾਂ ਦੀ ਮਦਦ",
+    "ਏਕਲਵਿਆ ਸਕੂਲ ਯੋਜਨਾ — ਕਬਾਇਲੀ ਬਹੁਗਿਣਤੀ ਵਾਲੇ ਪਿੰਡਾਂ ਦਾ ਵਿਕਾਸ"
+   ],
+   "explanation": "ਸਹੀ ਜੋੜੇ: ਪੀਐੱਮ-ਜਨਮਨ ਯੋਜਨਾ — ਸਭ ਤੋਂ ਕਮਜ਼ੋਰ ਕਬਾਇਲੀ ਸਮੂਹਾਂ ਦੀ ਮਦਦ; ਧਰਤੀ ਆਬਾ ਮੁਹਿੰਮ — ਕਬਾਇਲੀ ਬਹੁਗਿਣਤੀ ਵਾਲੇ ਪਿੰਡਾਂ ਦਾ ਵਿਕਾਸ; ਕਬਾਇਲੀ ਉਪ-ਯੋਜਨਾ — ਕਬਾਇਲੀ ਇਲਾਕਿਆਂ ਲਈ ਵੱਖਰਾ ਪੈਸਾ; ਏਕਲਵਿਆ ਸਕੂਲ ਯੋਜਨਾ — ਕਬਾਇਲੀ ਬੱਚਿਆਂ ਨੂੰ ਚੰਗੀ ਸਿੱਖਿਆ।"
+  },
+  "source": [
+   "Uniform top-down planning only",
+   "Context-sensitive inclusive development",
+   "No environmental concern",
+   "Only industrial expansion"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q021": {
+  "en": {
+   "stem": "What is the main aim of the Eklavya schools scheme?",
+   "options": [
+    "To help the weakest tribal groups",
+    "To set aside plan money for tribal areas",
+    "To earn more from forest produce",
+    "To give tribal children good schooling"
+   ],
+   "explanation": "The children live and study at the school."
+  },
+  "hi": {
+   "stem": "एकलव्य विद्यालय योजना का मुख्य उद्देश्य क्या है?",
+   "options": [
+    "सबसे कमज़ोर जनजातीय समूहों की सहायता",
+    "जनजातीय क्षेत्रों के लिए अलग धन",
+    "वन उपज से अधिक आय",
+    "जनजातीय बच्चों को अच्छी शिक्षा"
+   ],
+   "explanation": "बच्चे विद्यालय में रहकर पढ़ते हैं।"
+  },
+  "pa": {
+   "stem": "ਏਕਲਵਿਆ ਸਕੂਲ ਯੋਜਨਾ ਦਾ ਮੁੱਖ ਮਕਸਦ ਕੀ ਹੈ?",
+   "options": [
+    "ਸਭ ਤੋਂ ਕਮਜ਼ੋਰ ਕਬਾਇਲੀ ਸਮੂਹਾਂ ਦੀ ਮਦਦ",
+    "ਕਬਾਇਲੀ ਇਲਾਕਿਆਂ ਲਈ ਵੱਖਰਾ ਪੈਸਾ",
+    "ਜੰਗਲੀ ਉਪਜ ਤੋਂ ਵੱਧ ਕਮਾਈ",
+    "ਕਬਾਇਲੀ ਬੱਚਿਆਂ ਨੂੰ ਚੰਗੀ ਸਿੱਖਿਆ"
+   ],
+   "explanation": "ਬੱਚੇ ਸਕੂਲ ਵਿੱਚ ਰਹਿ ਕੇ ਪੜ੍ਹਦੇ ਹਨ।"
+  },
+  "source": [
+   "Port congestion and coastal erosion",
+   "Dense urbanisation and traffic",
+   "Excess irrigation and salinity only",
+   "Remoteness, mountain terrain and weak social infrastructure"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q022": {
+  "en": {
+   "stem": "What is the main aim of the Van Dhan scheme?",
+   "options": [
+    "To earn more from forest produce",
+    "To set aside plan money for tribal areas",
+    "To help the weakest tribal groups",
+    "To develop villages with a tribal majority"
+   ],
+   "explanation": "Honey and tamarind are cleaned and packed for sale."
+  },
+  "hi": {
+   "stem": "वन धन योजना का मुख्य उद्देश्य क्या है?",
+   "options": [
+    "वन उपज से अधिक आय",
+    "जनजातीय क्षेत्रों के लिए अलग धन",
+    "सबसे कमज़ोर जनजातीय समूहों की सहायता",
+    "जनजातीय बहुल गाँवों का विकास"
+   ],
+   "explanation": "शहद और इमली को साफ़ कर बेचने के लिए पैक किया जाता है।"
+  },
+  "pa": {
+   "stem": "ਵਨ ਧਨ ਯੋਜਨਾ ਦਾ ਮੁੱਖ ਮਕਸਦ ਕੀ ਹੈ?",
+   "options": [
+    "ਜੰਗਲੀ ਉਪਜ ਤੋਂ ਵੱਧ ਕਮਾਈ",
+    "ਕਬਾਇਲੀ ਇਲਾਕਿਆਂ ਲਈ ਵੱਖਰਾ ਪੈਸਾ",
+    "ਸਭ ਤੋਂ ਕਮਜ਼ੋਰ ਕਬਾਇਲੀ ਸਮੂਹਾਂ ਦੀ ਮਦਦ",
+    "ਕਬਾਇਲੀ ਬਹੁਗਿਣਤੀ ਵਾਲੇ ਪਿੰਡਾਂ ਦਾ ਵਿਕਾਸ"
+   ],
+   "explanation": "ਸ਼ਹਿਦ ਅਤੇ ਇਮਲੀ ਸਾਫ਼ ਕਰ ਕੇ ਵੇਚਣ ਲਈ ਪੈਕ ਕੀਤੇ ਜਾਂਦੇ ਹਨ।"
+  },
+  "source": [
+   "Connectivity, education, health and locally suitable livelihoods",
+   "Deforestation and isolation",
+   "Only heavy industry",
+   "No road access"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q023": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Bharmaur is a coastal area.\nII. Bharmaur is in the Chamba district.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Statement I is wrong. It is a mountain area."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. भरमौर एक तटीय क्षेत्र है।\nII. भरमौर चंबा ज़िले में है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "कथन I ग़लत है। यह पर्वतीय क्षेत्र है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਭਰਮੌਰ ਸਮੁੰਦਰ ਕੰਢੇ ਦਾ ਇਲਾਕਾ ਹੈ।\nII. ਭਰਮੌਰ ਚੰਬਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਇਹ ਪਹਾੜੀ ਇਲਾਕਾ ਹੈ।"
+  },
+  "source": [
+   "Bharmaur is a seaport project",
+   "Bharmaur is a target-area tribal development case, not a metropolitan planning case",
+   "Bharmaur is a desert canal command",
+   "Bharmaur is an industrial corridor"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q024": {
+  "en": {
+   "stem": "The Tribal Sub-Plan was introduced under which Five Year Plan?",
+   "options": [
+    "Second Plan",
+    "Third Plan",
+    "Fifth Plan",
+    "Ninth Plan"
+   ],
+   "explanation": "Bharmaur was one of its project areas in Himachal Pradesh."
+  },
+  "hi": {
+   "stem": "जनजातीय उप-योजना किस पंचवर्षीय योजना में शुरू हुई?",
+   "options": [
+    "दूसरी योजना",
+    "तीसरी योजना",
+    "पाँचवीं योजना",
+    "नौवीं योजना"
+   ],
+   "explanation": "भरमौर हिमाचल प्रदेश में इसके परियोजना क्षेत्रों में था।"
+  },
+  "pa": {
+   "stem": "ਕਬਾਇਲੀ ਉਪ-ਯੋਜਨਾ ਕਿਹੜੀ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ?",
+   "options": [
+    "ਦੂਜੀ ਯੋਜਨਾ",
+    "ਤੀਜੀ ਯੋਜਨਾ",
+    "ਪੰਜਵੀਂ ਯੋਜਨਾ",
+    "ਨੌਵੀਂ ਯੋਜਨਾ"
+   ],
+   "explanation": "ਭਰਮੌਰ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਇਸ ਦੇ ਪ੍ਰਾਜੈਕਟ ਇਲਾਕਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ।"
+  },
+  "source": [
+   "It has no geographic constraints",
+   "It demonstrates only national averages",
+   "It links physical remoteness with social and economic development",
+   "It is unrelated to region"
+  ]
+ },
+ "GEO-PLN-001-CP002-Q025": {
+  "en": {
+   "stem": "Match the scheme with its aim:\nA. Eklavya schools scheme\nB. Dharti Aaba campaign\nC. Tribal Sub-Plan\nD. PM-JANMAN scheme\n1. To give tribal children good schooling\n2. To set aside plan money for tribal areas\n3. To help the weakest tribal groups\n4. To develop villages with a tribal majority",
+   "options": [
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-2, C-4, D-1",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "explanation": "A. Eklavya schools scheme — to give tribal children good schooling; B. Dharti Aaba campaign — to develop villages with a tribal majority; C. Tribal Sub-Plan — to set aside plan money for tribal areas; D. PM-JANMAN scheme — to help the weakest tribal groups."
+  },
+  "hi": {
+   "stem": "योजना का उसके उद्देश्य से मिलान कीजिए:\nA. एकलव्य विद्यालय योजना\nB. धरती आबा अभियान\nC. जनजातीय उप-योजना\nD. पीएम-जनमन योजना\n1. जनजातीय बच्चों को अच्छी शिक्षा\n2. जनजातीय क्षेत्रों के लिए अलग धन\n3. सबसे कमज़ोर जनजातीय समूहों की सहायता\n4. जनजातीय बहुल गाँवों का विकास",
+   "options": [
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-2, C-4, D-1",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "explanation": "A. एकलव्य विद्यालय योजना — जनजातीय बच्चों को अच्छी शिक्षा; B. धरती आबा अभियान — जनजातीय बहुल गाँवों का विकास; C. जनजातीय उप-योजना — जनजातीय क्षेत्रों के लिए अलग धन; D. पीएम-जनमन योजना — सबसे कमज़ोर जनजातीय समूहों की सहायता।"
+  },
+  "pa": {
+   "stem": "ਯੋਜਨਾ ਦਾ ਉਸ ਦੇ ਮਕਸਦ ਨਾਲ ਮੇਲ ਕਰੋ:\nA. ਏਕਲਵਿਆ ਸਕੂਲ ਯੋਜਨਾ\nB. ਧਰਤੀ ਆਬਾ ਮੁਹਿੰਮ\nC. ਕਬਾਇਲੀ ਉਪ-ਯੋਜਨਾ\nD. ਪੀਐੱਮ-ਜਨਮਨ ਯੋਜਨਾ\n1. ਕਬਾਇਲੀ ਬੱਚਿਆਂ ਨੂੰ ਚੰਗੀ ਸਿੱਖਿਆ\n2. ਕਬਾਇਲੀ ਇਲਾਕਿਆਂ ਲਈ ਵੱਖਰਾ ਪੈਸਾ\n3. ਸਭ ਤੋਂ ਕਮਜ਼ੋਰ ਕਬਾਇਲੀ ਸਮੂਹਾਂ ਦੀ ਮਦਦ\n4. ਕਬਾਇਲੀ ਬਹੁਗਿਣਤੀ ਵਾਲੇ ਪਿੰਡਾਂ ਦਾ ਵਿਕਾਸ",
+   "options": [
+    "A-4, B-1, C-2, D-3",
+    "A-3, B-1, C-4, D-2",
+    "A-3, B-2, C-4, D-1",
+    "A-1, B-4, C-2, D-3"
+   ],
+   "explanation": "A. ਏਕਲਵਿਆ ਸਕੂਲ ਯੋਜਨਾ — ਕਬਾਇਲੀ ਬੱਚਿਆਂ ਨੂੰ ਚੰਗੀ ਸਿੱਖਿਆ; B. ਧਰਤੀ ਆਬਾ ਮੁਹਿੰਮ — ਕਬਾਇਲੀ ਬਹੁਗਿਣਤੀ ਵਾਲੇ ਪਿੰਡਾਂ ਦਾ ਵਿਕਾਸ; C. ਕਬਾਇਲੀ ਉਪ-ਯੋਜਨਾ — ਕਬਾਇਲੀ ਇਲਾਕਿਆਂ ਲਈ ਵੱਖਰਾ ਪੈਸਾ; D. ਪੀਐੱਮ-ਜਨਮਨ ਯੋਜਨਾ — ਸਭ ਤੋਂ ਕਮਜ਼ੋਰ ਕਬਾਇਲੀ ਸਮੂਹਾਂ ਦੀ ਮਦਦ।"
+  },
+  "source": [
+   "Indira Gandhi Canal",
+   "Damodar Valley",
+   "Nagarjuna Sagar",
+   "Bharmaur"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q001": {
+  "en": {
+   "stem": "Goal 6 of the Sustainable Development Goals is about what?",
+   "options": [
+    "Clean water and sanitation",
+    "Quality education",
+    "Climate action",
+    "Zero hunger"
+   ],
+   "explanation": "India's Jal Jeevan Mission supports it."
+  },
+  "hi": {
+   "stem": "सतत विकास के लक्ष्य 6 का संबंध किससे है?",
+   "options": [
+    "स्वच्छ जल और स्वच्छता",
+    "गुणवत्तापूर्ण शिक्षा",
+    "जलवायु कार्रवाई",
+    "भूख का अंत"
+   ],
+   "explanation": "भारत का जल जीवन मिशन इसमें सहायक है।"
+  },
+  "pa": {
+   "stem": "ਟਿਕਾਊ ਵਿਕਾਸ ਦਾ ਟੀਚਾ 6 ਕਿਸ ਬਾਰੇ ਹੈ?",
+   "options": [
+    "ਸਾਫ਼ ਪਾਣੀ ਅਤੇ ਸਫ਼ਾਈ",
+    "ਮਿਆਰੀ ਸਿੱਖਿਆ",
+    "ਜਲਵਾਯੂ ਬਾਰੇ ਕਦਮ",
+    "ਭੁੱਖ ਦਾ ਖ਼ਾਤਮਾ"
+   ],
+   "explanation": "ਭਾਰਤ ਦਾ ਜਲ ਜੀਵਨ ਮਿਸ਼ਨ ਇਸ ਵਿੱਚ ਸਹਾਈ ਹੈ।"
+  },
+  "source": [
+   "Rajasthan",
+   "Kerala",
+   "Assam",
+   "Odisha"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q002": {
+  "en": {
+   "stem": "What was the Indira Gandhi Canal called earlier?",
+   "options": [
+    "Sirhind Canal",
+    "Rajasthan Canal",
+    "Bhakra Canal",
+    "Ganga Canal"
+   ],
+   "explanation": "It was renamed in 1984."
+  },
+  "hi": {
+   "stem": "इंदिरा गांधी नहर का पुराना नाम क्या था?",
+   "options": [
+    "सरहिंद नहर",
+    "राजस्थान नहर",
+    "भाखड़ा नहर",
+    "गंगा नहर"
+   ],
+   "explanation": "इसका नाम 1984 में बदला गया।"
+  },
+  "pa": {
+   "stem": "ਇੰਦਰਾ ਗਾਂਧੀ ਨਹਿਰ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਕੀ ਸੀ?",
+   "options": [
+    "ਸਰਹਿੰਦ ਨਹਿਰ",
+    "ਰਾਜਸਥਾਨ ਨਹਿਰ",
+    "ਭਾਖੜਾ ਨਹਿਰ",
+    "ਗੰਗਾ ਨਹਿਰ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਨਾਂ 1984 ਵਿੱਚ ਬਦਲਿਆ ਗਿਆ।"
+  },
+  "source": [
+   "Damodar Canal",
+   "Rajasthan Canal",
+   "Upper Ganga Canal",
+   "Buckingham Canal"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q003": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Solar power supports sustainable development.\nII. The Indira Gandhi Canal starts in Punjab.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Both statements are correct."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. सौर ऊर्जा सतत विकास में सहायक है।\nII. इंदिरा गांधी नहर पंजाब से शुरू होती है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "दोनों कथन सही हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸੂਰਜੀ ਊਰਜਾ ਟਿਕਾਊ ਵਿਕਾਸ ਵਿੱਚ ਸਹਾਈ ਹੈ।\nII. ਇੰਦਰਾ ਗਾਂਧੀ ਨਹਿਰ ਪੰਜਾਬ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ।"
+  },
+  "source": [
+   "Mahanadi only",
+   "Godavari only",
+   "Sutlej-Beas system",
+   "Brahmaputra only"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q004": {
+  "en": {
+   "stem": "Why is water pumped up in a lift canal?",
+   "options": [
+    "The water is salty",
+    "The canal is frozen",
+    "The land is under forest",
+    "The land lies higher than the canal"
+   ],
+   "explanation": "In a flow canal, water moves by gravity."
+  },
+  "hi": {
+   "stem": "लिफ़्ट नहर में पानी पंप से ऊपर क्यों उठाया जाता है?",
+   "options": [
+    "पानी खारा होता है",
+    "नहर जमी होती है",
+    "भूमि पर वन होते हैं",
+    "भूमि नहर से ऊँची होती है"
+   ],
+   "explanation": "प्रवाह नहर में पानी ढाल से स्वयं बहता है।"
+  },
+  "pa": {
+   "stem": "ਲਿਫ਼ਟ ਨਹਿਰ ਵਿੱਚ ਪਾਣੀ ਪੰਪਾਂ ਨਾਲ ਉੱਪਰ ਕਿਉਂ ਚੁੱਕਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਪਾਣੀ ਖਾਰਾ ਹੁੰਦਾ ਹੈ",
+    "ਨਹਿਰ ਜੰਮੀ ਹੁੰਦੀ ਹੈ",
+    "ਜ਼ਮੀਨ ਉੱਤੇ ਜੰਗਲ ਹੁੰਦੇ ਹਨ",
+    "ਜ਼ਮੀਨ ਨਹਿਰ ਤੋਂ ਉੱਚੀ ਹੁੰਦੀ ਹੈ"
+   ],
+   "explanation": "ਵਹਾਅ ਵਾਲੀ ਨਹਿਰ ਵਿੱਚ ਪਾਣੀ ਢਲਾਣ ਨਾਲ ਆਪੇ ਵਗਦਾ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct",
+   "Both I and II are correct"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q005": {
+  "en": {
+   "stem": "Assertion (A): Lining a canal helps to prevent waterlogging.\nReason (R): Less water seeps into the ground from a lined canal.\nChoose the correct option:",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "More water also reaches the fields at the far end."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): नहर को पक्का करने से जलभराव रोकने में मदद मिलती है।\nकारण (R): पक्की नहर से भूमि में कम पानी रिसता है।\nसही विकल्प चुनिए:",
+   "options": [
+    "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+    "A सही है, पर R ग़लत है",
+    "A ग़लत है, पर R सही है"
+   ],
+   "explanation": "इससे दूर के खेतों तक भी अधिक पानी पहुँचता है।"
+  },
+  "pa": {
+   "stem": "ਕਥਨ (A): ਨਹਿਰ ਨੂੰ ਪੱਕਾ ਕਰਨ ਨਾਲ ਸੇਮ ਰੋਕਣ ਵਿੱਚ ਮਦਦ ਮਿਲਦੀ ਹੈ।\nਕਾਰਨ (R): ਪੱਕੀ ਨਹਿਰ ਵਿੱਚੋਂ ਜ਼ਮੀਨ ਵਿੱਚ ਘੱਟ ਪਾਣੀ ਰਿਸਦਾ ਹੈ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ:",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+    "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਟੇਲ ਵਾਲੇ ਖੇਤਾਂ ਤੱਕ ਵੀ ਵੱਧ ਪਾਣੀ ਪਹੁੰਚਦਾ ਹੈ।"
+  },
+  "source": [
+   "Indira Gandhi Canal",
+   "Buckingham Canal",
+   "West Coast Canal",
+   "Damodar Canal"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q006": {
+  "en": {
+   "stem": "In which year did work on the Indira Gandhi Canal begin?",
+   "options": [
+    "1947",
+    "1975",
+    "1984",
+    "1958"
+   ],
+   "explanation": "It was built in two stages."
+  },
+  "hi": {
+   "stem": "इंदिरा गांधी नहर का निर्माण किस वर्ष शुरू हुआ?",
+   "options": [
+    "1947",
+    "1975",
+    "1984",
+    "1958"
+   ],
+   "explanation": "इसे दो चरणों में बनाया गया।"
+  },
+  "pa": {
+   "stem": "ਇੰਦਰਾ ਗਾਂਧੀ ਨਹਿਰ ਦੀ ਉਸਾਰੀ ਕਿਹੜੇ ਸਾਲ ਸ਼ੁਰੂ ਹੋਈ?",
+   "options": [
+    "1947",
+    "1975",
+    "1984",
+    "1958"
+   ],
+   "explanation": "ਇਹ ਦੋ ਪੜਾਵਾਂ ਵਿੱਚ ਬਣਾਈ ਗਈ।"
+  },
+  "source": [
+   "Complete disappearance of farming",
+   "Only coastal fishing",
+   "Only mining",
+   "Expansion of irrigated agriculture"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q007": {
+  "en": {
+   "stem": "Goal 2 of the Sustainable Development Goals is about what?",
+   "options": [
+    "Zero hunger",
+    "Quality education",
+    "Climate action",
+    "Clean water and sanitation"
+   ],
+   "explanation": "It also calls for sustainable farming."
+  },
+  "hi": {
+   "stem": "सतत विकास के लक्ष्य 2 का संबंध किससे है?",
+   "options": [
+    "भूख का अंत",
+    "गुणवत्तापूर्ण शिक्षा",
+    "जलवायु कार्रवाई",
+    "स्वच्छ जल और स्वच्छता"
+   ],
+   "explanation": "इसमें टिकाऊ खेती पर भी ज़ोर है।"
+  },
+  "pa": {
+   "stem": "ਟਿਕਾਊ ਵਿਕਾਸ ਦਾ ਟੀਚਾ 2 ਕਿਸ ਬਾਰੇ ਹੈ?",
+   "options": [
+    "ਭੁੱਖ ਦਾ ਖ਼ਾਤਮਾ",
+    "ਮਿਆਰੀ ਸਿੱਖਿਆ",
+    "ਜਲਵਾਯੂ ਬਾਰੇ ਕਦਮ",
+    "ਸਾਫ਼ ਪਾਣੀ ਅਤੇ ਸਫ਼ਾਈ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਟਿਕਾਊ ਖੇਤੀ ਉੱਤੇ ਵੀ ਜ਼ੋਰ ਹੈ।"
+  },
+  "source": [
+   "Increase agricultural employment and settlement",
+   "Eliminate cultivation",
+   "Reduce all population",
+   "Stop market development"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q008": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Sustainable development means using up all resources today.\nII. Crops that need less water suit desert farms.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Statement I is wrong. It saves resources for the future too."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. सतत विकास का अर्थ सभी संसाधन आज ही समाप्त करना है।\nII. कम पानी वाली फ़सलें मरुस्थलीय खेतों के लिए उपयुक्त हैं।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "कथन I ग़लत है। इसमें भविष्य के लिए भी संसाधन बचाए जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਟਿਕਾਊ ਵਿਕਾਸ ਦਾ ਮਤਲਬ ਸਾਰੇ ਸਾਧਨ ਅੱਜ ਹੀ ਮੁਕਾ ਦੇਣਾ ਹੈ।\nII. ਘੱਟ ਪਾਣੀ ਵਾਲੀਆਂ ਫ਼ਸਲਾਂ ਮਾਰੂਥਲ ਦੇ ਖੇਤਾਂ ਲਈ ਢੁਕਵੀਆਂ ਹਨ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਇਸ ਵਿੱਚ ਭਵਿੱਖ ਲਈ ਵੀ ਸਾਧਨ ਬਚਾਏ ਜਾਂਦੇ ਹਨ।"
+  },
+  "source": [
+   "All farmland becomes forest",
+   "More land under cultivation",
+   "No change in cropping",
+   "All land becomes urban"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q009": {
+  "en": {
+   "stem": "By which year are the Sustainable Development Goals to be reached?",
+   "options": [
+    "2027",
+    "2047",
+    "2030",
+    "2070"
+   ],
+   "explanation": "There are 17 goals, adopted by the United Nations in 2015."
+  },
+  "hi": {
+   "stem": "सतत विकास लक्ष्यों को किस वर्ष तक पाना है?",
+   "options": [
+    "2027",
+    "2047",
+    "2030",
+    "2070"
+   ],
+   "explanation": "संयुक्त राष्ट्र ने 2015 में ऐसे 17 लक्ष्य अपनाए।"
+  },
+  "pa": {
+   "stem": "ਟਿਕਾਊ ਵਿਕਾਸ ਦੇ ਟੀਚੇ ਕਿਹੜੇ ਸਾਲ ਤੱਕ ਪੂਰੇ ਕਰਨੇ ਹਨ?",
+   "options": [
+    "2027",
+    "2047",
+    "2030",
+    "2070"
+   ],
+   "explanation": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਨੇ 2015 ਵਿੱਚ ਅਜਿਹੇ 17 ਟੀਚੇ ਅਪਣਾਏ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q010": {
+  "en": {
+   "stem": "Sustainable Development Goal and its subject — which of the following pairs is correctly matched?",
+   "options": [
+    "Goal 6 — climate action",
+    "Goal 13 — clean water and sanitation",
+    "Goal 4 — zero hunger",
+    "Goal 2 — zero hunger"
+   ],
+   "explanation": "The correct pairs are: Goal 2 — zero hunger; Goal 6 — clean water and sanitation; Goal 13 — climate action; Goal 4 — quality education."
+  },
+  "hi": {
+   "stem": "सतत विकास लक्ष्य और उसका विषय — निम्नलिखित में से कौन-सा युग्म सही सुमेलित है?",
+   "options": [
+    "लक्ष्य 6 — जलवायु कार्रवाई",
+    "लक्ष्य 13 — स्वच्छ जल और स्वच्छता",
+    "लक्ष्य 4 — भूख का अंत",
+    "लक्ष्य 2 — भूख का अंत"
+   ],
+   "explanation": "सही युग्म: लक्ष्य 2 — भूख का अंत; लक्ष्य 6 — स्वच्छ जल और स्वच्छता; लक्ष्य 13 — जलवायु कार्रवाई; लक्ष्य 4 — गुणवत्तापूर्ण शिक्षा।"
+  },
+  "pa": {
+   "stem": "ਟਿਕਾਊ ਵਿਕਾਸ ਦਾ ਟੀਚਾ ਅਤੇ ਉਸ ਦਾ ਵਿਸ਼ਾ — ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਟੀਚਾ 6 — ਜਲਵਾਯੂ ਬਾਰੇ ਕਦਮ",
+    "ਟੀਚਾ 13 — ਸਾਫ਼ ਪਾਣੀ ਅਤੇ ਸਫ਼ਾਈ",
+    "ਟੀਚਾ 4 — ਭੁੱਖ ਦਾ ਖ਼ਾਤਮਾ",
+    "ਟੀਚਾ 2 — ਭੁੱਖ ਦਾ ਖ਼ਾਤਮਾ"
+   ],
+   "explanation": "ਸਹੀ ਜੋੜੇ: ਟੀਚਾ 2 — ਭੁੱਖ ਦਾ ਖ਼ਾਤਮਾ; ਟੀਚਾ 6 — ਸਾਫ਼ ਪਾਣੀ ਅਤੇ ਸਫ਼ਾਈ; ਟੀਚਾ 13 — ਜਲਵਾਯੂ ਬਾਰੇ ਕਦਮ; ਟੀਚਾ 4 — ਮਿਆਰੀ ਸਿੱਖਿਆ।"
+  },
+  "source": [
+   "Coastal urbanisation",
+   "Mountain depopulation",
+   "No planning effect",
+   "Regional transformation through irrigation"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q011": {
+  "en": {
+   "stem": "Which crops spread in western Rajasthan after canal water came?",
+   "options": [
+    "Tea and coffee",
+    "Rubber and coconut",
+    "Saffron and apple",
+    "Wheat and cotton"
+   ],
+   "explanation": "Bajra and gram were the main crops earlier."
+  },
+  "hi": {
+   "stem": "नहर का पानी आने पर पश्चिमी राजस्थान में कौन-सी फ़सलें बढ़ीं?",
+   "options": [
+    "चाय और कॉफ़ी",
+    "रबड़ और नारियल",
+    "केसर और सेब",
+    "गेहूँ और कपास"
+   ],
+   "explanation": "पहले बाजरा और चना मुख्य फ़सलें थीं।"
+  },
+  "pa": {
+   "stem": "ਨਹਿਰੀ ਪਾਣੀ ਆਉਣ ਤੋਂ ਬਾਅਦ ਪੱਛਮੀ ਰਾਜਸਥਾਨ ਵਿੱਚ ਕਿਹੜੀਆਂ ਫ਼ਸਲਾਂ ਵਧੀਆਂ?",
+   "options": [
+    "ਚਾਹ ਅਤੇ ਕੌਫ਼ੀ",
+    "ਰਬੜ ਅਤੇ ਨਾਰੀਅਲ",
+    "ਕੇਸਰ ਅਤੇ ਸੇਬ",
+    "ਕਣਕ ਅਤੇ ਨਰਮਾ"
+   ],
+   "explanation": "ਪਹਿਲਾਂ ਬਾਜਰਾ ਅਤੇ ਛੋਲੇ ਮੁੱਖ ਫ਼ਸਲਾਂ ਸਨ।"
+  },
+  "source": [
+   "Glaciation",
+   "Tsunami",
+   "Avalanche",
+   "Waterlogging"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q012": {
+  "en": {
+   "stem": "From which barrage in Punjab does the Indira Gandhi Canal start?",
+   "options": [
+    "Harike",
+    "Ropar",
+    "Madhopur",
+    "Hussainiwala"
+   ],
+   "explanation": "The Beas meets the Satluj there."
+  },
+  "hi": {
+   "stem": "इंदिरा गांधी नहर पंजाब के किस बैराज से निकलती है?",
+   "options": [
+    "हरिके",
+    "रोपड़",
+    "माधोपुर",
+    "हुसैनीवाला"
+   ],
+   "explanation": "वहाँ ब्यास सतलुज से मिलती है।"
+  },
+  "pa": {
+   "stem": "ਇੰਦਰਾ ਗਾਂਧੀ ਨਹਿਰ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਬੈਰਾਜ ਤੋਂ ਨਿਕਲਦੀ ਹੈ?",
+   "options": [
+    "ਹਰੀਕੇ",
+    "ਰੋਪੜ",
+    "ਮਾਧੋਪੁਰ",
+    "ਹੁਸੈਨੀਵਾਲਾ"
+   ],
+   "explanation": "ਉੱਥੇ ਬਿਆਸ ਸਤਲੁਜ ਵਿੱਚ ਮਿਲਦਾ ਹੈ।"
+  },
+  "source": [
+   "Salinity",
+   "Permanent acidification only",
+   "Glacial erosion",
+   "River capture"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q013": {
+  "en": {
+   "stem": "Goal 13 of the Sustainable Development Goals is about what?",
+   "options": [
+    "Clean water and sanitation",
+    "Climate action",
+    "No poverty",
+    "Quality education"
+   ],
+   "explanation": "It asks countries to act on global warming."
+  },
+  "hi": {
+   "stem": "सतत विकास के लक्ष्य 13 का संबंध किससे है?",
+   "options": [
+    "स्वच्छ जल और स्वच्छता",
+    "जलवायु कार्रवाई",
+    "ग़रीबी का अंत",
+    "गुणवत्तापूर्ण शिक्षा"
+   ],
+   "explanation": "यह देशों से वैश्विक तापन पर कदम उठाने को कहता है।"
+  },
+  "pa": {
+   "stem": "ਟਿਕਾਊ ਵਿਕਾਸ ਦਾ ਟੀਚਾ 13 ਕਿਸ ਬਾਰੇ ਹੈ?",
+   "options": [
+    "ਸਾਫ਼ ਪਾਣੀ ਅਤੇ ਸਫ਼ਾਈ",
+    "ਜਲਵਾਯੂ ਬਾਰੇ ਕਦਮ",
+    "ਗ਼ਰੀਬੀ ਦਾ ਖ਼ਾਤਮਾ",
+    "ਮਿਆਰੀ ਸਿੱਖਿਆ"
+   ],
+   "explanation": "ਇਹ ਦੇਸ਼ਾਂ ਨੂੰ ਧਰਤੀ ਦੀ ਵਧਦੀ ਤਪਸ਼ ਬਾਰੇ ਕਦਮ ਚੁੱਕਣ ਲਈ ਕਹਿੰਦਾ ਹੈ।"
+  },
+  "source": [
+   "All crops use equal water",
+   "Water demand may exceed local ecological capacity",
+   "Irrigation water is unlimited",
+   "Crop choice never affects soil"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q014": {
+  "en": {
+   "stem": "What was India's rank in the Sustainable Development Report 2026?",
+   "options": [
+    "12th",
+    "45th",
+    "94th",
+    "150th"
+   ],
+   "explanation": "Finland was first."
+  },
+  "hi": {
+   "stem": "सतत विकास रिपोर्ट 2026 में भारत का स्थान कौन-सा था?",
+   "options": [
+    "12वाँ",
+    "45वाँ",
+    "94वाँ",
+    "150वाँ"
+   ],
+   "explanation": "फ़िनलैंड पहले स्थान पर था।"
+  },
+  "pa": {
+   "stem": "ਟਿਕਾਊ ਵਿਕਾਸ ਰਿਪੋਰਟ 2026 ਵਿੱਚ ਭਾਰਤ ਦਾ ਸਥਾਨ ਕਿਹੜਾ ਸੀ?",
+   "options": [
+    "12ਵਾਂ",
+    "45ਵਾਂ",
+    "94ਵਾਂ",
+    "150ਵਾਂ"
+   ],
+   "explanation": "ਫ਼ਿਨਲੈਂਡ ਪਹਿਲੇ ਸਥਾਨ ਉੱਤੇ ਸੀ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q015": {
+  "en": {
+   "stem": "Match the Sustainable Development Goal with its subject:\nA. Goal 4\nB. Goal 13\nC. Goal 6\nD. Goal 2\n1. Clean water and sanitation\n2. Zero hunger\n3. Climate action\n4. Quality education",
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-3, C-4, D-1",
+    "A-4, B-3, C-1, D-2"
+   ],
+   "explanation": "A. Goal 4 — quality education; B. Goal 13 — climate action; C. Goal 6 — clean water and sanitation; D. Goal 2 — zero hunger."
+  },
+  "hi": {
+   "stem": "सतत विकास लक्ष्य का उसके विषय से मिलान कीजिए:\nA. लक्ष्य 4\nB. लक्ष्य 13\nC. लक्ष्य 6\nD. लक्ष्य 2\n1. स्वच्छ जल और स्वच्छता\n2. भूख का अंत\n3. जलवायु कार्रवाई\n4. गुणवत्तापूर्ण शिक्षा",
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-3, C-4, D-1",
+    "A-4, B-3, C-1, D-2"
+   ],
+   "explanation": "A. लक्ष्य 4 — गुणवत्तापूर्ण शिक्षा; B. लक्ष्य 13 — जलवायु कार्रवाई; C. लक्ष्य 6 — स्वच्छ जल और स्वच्छता; D. लक्ष्य 2 — भूख का अंत।"
+  },
+  "pa": {
+   "stem": "ਟਿਕਾਊ ਵਿਕਾਸ ਦੇ ਟੀਚੇ ਦਾ ਉਸ ਦੇ ਵਿਸ਼ੇ ਨਾਲ ਮੇਲ ਕਰੋ:\nA. ਟੀਚਾ 4\nB. ਟੀਚਾ 13\nC. ਟੀਚਾ 6\nD. ਟੀਚਾ 2\n1. ਸਾਫ਼ ਪਾਣੀ ਅਤੇ ਸਫ਼ਾਈ\n2. ਭੁੱਖ ਦਾ ਖ਼ਾਤਮਾ\n3. ਜਲਵਾਯੂ ਬਾਰੇ ਕਦਮ\n4. ਮਿਆਰੀ ਸਿੱਖਿਆ",
+   "options": [
+    "A-2, B-1, C-4, D-3",
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-3, C-4, D-1",
+    "A-4, B-3, C-1, D-2"
+   ],
+   "explanation": "A. ਟੀਚਾ 4 — ਮਿਆਰੀ ਸਿੱਖਿਆ; B. ਟੀਚਾ 13 — ਜਲਵਾਯੂ ਬਾਰੇ ਕਦਮ; C. ਟੀਚਾ 6 — ਸਾਫ਼ ਪਾਣੀ ਅਤੇ ਸਫ਼ਾਈ; D. ਟੀਚਾ 2 — ਭੁੱਖ ਦਾ ਖ਼ਾਤਮਾ।"
+  },
+  "source": [
+   "Lack of irrigation",
+   "Earthquake risk",
+   "Urban heat island",
+   "Unsustainable canal-command management"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q016": {
+  "en": {
+   "stem": "What is sustainable development?",
+   "options": [
+    "Meeting present needs without harming future generations",
+    "Using all resources as fast as possible",
+    "Stopping all industry",
+    "Raising income alone"
+   ],
+   "explanation": "It balances the economy, society and nature."
+  },
+  "hi": {
+   "stem": "सतत विकास क्या है?",
+   "options": [
+    "भावी पीढ़ियों को हानि पहुँचाए बिना आज की ज़रूरतें पूरी करना",
+    "सभी संसाधन जल्दी से जल्दी उपयोग करना",
+    "सभी उद्योग बंद करना",
+    "केवल आय बढ़ाना"
+   ],
+   "explanation": "इसमें अर्थव्यवस्था, समाज और प्रकृति का संतुलन होता है।"
+  },
+  "pa": {
+   "stem": "ਟਿਕਾਊ ਵਿਕਾਸ ਕੀ ਹੈ?",
+   "options": [
+    "ਆਉਣ ਵਾਲੀਆਂ ਪੀੜ੍ਹੀਆਂ ਦਾ ਨੁਕਸਾਨ ਕੀਤੇ ਬਿਨਾਂ ਅੱਜ ਦੀਆਂ ਲੋੜਾਂ ਪੂਰੀਆਂ ਕਰਨਾ",
+    "ਸਾਰੇ ਸਾਧਨ ਛੇਤੀ ਤੋਂ ਛੇਤੀ ਵਰਤਣਾ",
+    "ਸਾਰੇ ਉਦਯੋਗ ਬੰਦ ਕਰਨਾ",
+    "ਸਿਰਫ਼ ਆਮਦਨ ਵਧਾਉਣਾ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਅਰਥਚਾਰੇ, ਸਮਾਜ ਅਤੇ ਕੁਦਰਤ ਦਾ ਤੋਲ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।"
+  },
+  "source": [
+   "Development that meets present needs without undermining future generations' ability to meet theirs",
+   "Maximum present extraction regardless of future impact",
+   "No development at all",
+   "Only economic growth with no environmental concern"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q017": {
+  "en": {
+   "stem": "The Shahpur Kandi Dam of Punjab is on which river?",
+   "options": [
+    "Beas",
+    "Ravi",
+    "Satluj",
+    "Ghaggar"
+   ],
+   "explanation": "It gives water to Punjab and to Jammu and Kashmir."
+  },
+  "hi": {
+   "stem": "पंजाब का शाहपुर कंडी बाँध किस नदी पर है?",
+   "options": [
+    "ब्यास",
+    "रावी",
+    "सतलुज",
+    "घग्गर"
+   ],
+   "explanation": "इससे पंजाब और जम्मू-कश्मीर को पानी मिलता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦਾ ਸ਼ਾਹਪੁਰ ਕੰਢੀ ਡੈਮ ਕਿਹੜੇ ਦਰਿਆ ਉੱਤੇ ਹੈ?",
+   "options": [
+    "ਬਿਆਸ",
+    "ਰਾਵੀ",
+    "ਸਤਲੁਜ",
+    "ਘੱਗਰ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਪੰਜਾਬ ਅਤੇ ਜੰਮੂ-ਕਸ਼ਮੀਰ ਨੂੰ ਪਾਣੀ ਮਿਲਦਾ ਹੈ।"
+  },
+  "source": [
+   "Ignore ecological limits",
+   "Balance economic, social and environmental goals",
+   "Maximise waste",
+   "Use resources without regard to renewal"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q018": {
+  "en": {
+   "stem": "Goal 1 of the Sustainable Development Goals is about what?",
+   "options": [
+    "Climate action",
+    "Clean water and sanitation",
+    "No poverty",
+    "Quality education"
+   ],
+   "explanation": "193 countries adopted the goals in 2015."
+  },
+  "hi": {
+   "stem": "सतत विकास के लक्ष्य 1 का संबंध किससे है?",
+   "options": [
+    "जलवायु कार्रवाई",
+    "स्वच्छ जल और स्वच्छता",
+    "ग़रीबी का अंत",
+    "गुणवत्तापूर्ण शिक्षा"
+   ],
+   "explanation": "2015 में 193 देशों ने ये लक्ष्य अपनाए।"
+  },
+  "pa": {
+   "stem": "ਟਿਕਾਊ ਵਿਕਾਸ ਦਾ ਟੀਚਾ 1 ਕਿਸ ਬਾਰੇ ਹੈ?",
+   "options": [
+    "ਜਲਵਾਯੂ ਬਾਰੇ ਕਦਮ",
+    "ਸਾਫ਼ ਪਾਣੀ ਅਤੇ ਸਫ਼ਾਈ",
+    "ਗ਼ਰੀਬੀ ਦਾ ਖ਼ਾਤਮਾ",
+    "ਮਿਆਰੀ ਸਿੱਖਿਆ"
+   ],
+   "explanation": "2015 ਵਿੱਚ 193 ਦੇਸ਼ਾਂ ਨੇ ਇਹ ਟੀਚੇ ਅਪਣਾਏ।"
+  },
+  "source": [
+   "It increases waste",
+   "It prevents all development",
+   "It reduces waste and pressure on finite resources",
+   "It makes planning unnecessary"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q019": {
+  "en": {
+   "stem": "What is the system of sharing canal water among farmers by turns called?",
+   "options": [
+    "Jamabandi",
+    "Girdawari",
+    "Consolidation of holdings",
+    "Warabandi"
+   ],
+   "explanation": "It gives each farm water for a fixed time."
+  },
+  "hi": {
+   "stem": "किसानों में नहर का पानी बारी-बारी से बाँटने की व्यवस्था क्या कहलाती है?",
+   "options": [
+    "जमाबंदी",
+    "गिरदावरी",
+    "चकबंदी",
+    "वारबंदी"
+   ],
+   "explanation": "इसमें हर खेत को निश्चित समय तक पानी मिलता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸਾਨਾਂ ਵਿੱਚ ਨਹਿਰੀ ਪਾਣੀ ਵਾਰੀ ਸਿਰ ਵੰਡਣ ਦੇ ਪ੍ਰਬੰਧ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਜਮ੍ਹਾਂਬੰਦੀ",
+    "ਗਿਰਦਾਵਰੀ",
+    "ਮੁਰੱਬਾਬੰਦੀ",
+    "ਵਾਰਾਬੰਦੀ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਹਰ ਖੇਤ ਨੂੰ ਮਿੱਥੇ ਸਮੇਂ ਤੱਕ ਪਾਣੀ ਮਿਲਦਾ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct",
+   "Both I and II are correct"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q020": {
+  "en": {
+   "stem": "Consider the following statements:\nI. There are 17 Sustainable Development Goals.\nII. The Shahpur Kandi Dam is in Rajasthan.\nIII. The Indira Gandhi Canal takes water from the Ganga.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Statement II is wrong. It is in the Pathankot district of Punjab. Statement III is wrong. It takes water from the Satluj and Beas."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. सतत विकास लक्ष्य 17 हैं।\nII. शाहपुर कंडी बाँध राजस्थान में है।\nIII. इंदिरा गांधी नहर गंगा से पानी लेती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कथन II ग़लत है। यह पंजाब के पठानकोट ज़िले में है। कथन III ग़लत है। यह सतलुज और ब्यास से पानी लेती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਟਿਕਾਊ ਵਿਕਾਸ ਦੇ ਟੀਚੇ 17 ਹਨ।\nII. ਸ਼ਾਹਪੁਰ ਕੰਢੀ ਡੈਮ ਰਾਜਸਥਾਨ ਵਿੱਚ ਹੈ।\nIII. ਇੰਦਰਾ ਗਾਂਧੀ ਨਹਿਰ ਗੰਗਾ ਤੋਂ ਪਾਣੀ ਲੈਂਦੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਇਹ ਪੰਜਾਬ ਦੇ ਪਠਾਨਕੋਟ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਇਹ ਸਤਲੁਜ ਅਤੇ ਬਿਆਸ ਤੋਂ ਪਾਣੀ ਲੈਂਦੀ ਹੈ।"
+  },
+  "source": [
+   "No",
+   "Yes, automatically",
+   "Only if population rises",
+   "Sustainability is unrelated"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q021": {
+  "en": {
+   "stem": "Goal 4 of the Sustainable Development Goals is about what?",
+   "options": [
+    "Clean water and sanitation",
+    "Zero hunger",
+    "Quality education",
+    "No poverty"
+   ],
+   "explanation": "It covers all children, girls and boys."
+  },
+  "hi": {
+   "stem": "सतत विकास के लक्ष्य 4 का संबंध किससे है?",
+   "options": [
+    "स्वच्छ जल और स्वच्छता",
+    "भूख का अंत",
+    "गुणवत्तापूर्ण शिक्षा",
+    "ग़रीबी का अंत"
+   ],
+   "explanation": "इसमें सभी बालक और बालिकाएँ शामिल हैं।"
+  },
+  "pa": {
+   "stem": "ਟਿਕਾਊ ਵਿਕਾਸ ਦਾ ਟੀਚਾ 4 ਕਿਸ ਬਾਰੇ ਹੈ?",
+   "options": [
+    "ਸਾਫ਼ ਪਾਣੀ ਅਤੇ ਸਫ਼ਾਈ",
+    "ਭੁੱਖ ਦਾ ਖ਼ਾਤਮਾ",
+    "ਮਿਆਰੀ ਸਿੱਖਿਆ",
+    "ਗ਼ਰੀਬੀ ਦਾ ਖ਼ਾਤਮਾ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਸਾਰੇ ਮੁੰਡੇ ਅਤੇ ਕੁੜੀਆਂ ਸ਼ਾਮਲ ਹਨ।"
+  },
+  "source": [
+   "Unlimited over-irrigation",
+   "Blocking all drains",
+   "Lining canals and improving drainage",
+   "Ignoring salinity"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q022": {
+  "en": {
+   "stem": "Which report of 1987 made the idea of sustainable development popular?",
+   "options": [
+    "Mandal Report",
+    "Kothari Report",
+    "Sarkaria Report",
+    "Brundtland Report"
+   ],
+   "explanation": "Its title was 'Our Common Future'."
+  },
+  "hi": {
+   "stem": "1987 की किस रिपोर्ट ने सतत विकास के विचार को लोकप्रिय बनाया?",
+   "options": [
+    "मंडल रिपोर्ट",
+    "कोठारी रिपोर्ट",
+    "सरकारिया रिपोर्ट",
+    "ब्रंटलैंड रिपोर्ट"
+   ],
+   "explanation": "इसका शीर्षक 'हमारा साझा भविष्य' था।"
+  },
+  "pa": {
+   "stem": "1987 ਦੀ ਕਿਹੜੀ ਰਿਪੋਰਟ ਨੇ ਟਿਕਾਊ ਵਿਕਾਸ ਦੇ ਵਿਚਾਰ ਨੂੰ ਮਸ਼ਹੂਰ ਕੀਤਾ?",
+   "options": [
+    "ਮੰਡਲ ਰਿਪੋਰਟ",
+    "ਕੋਠਾਰੀ ਰਿਪੋਰਟ",
+    "ਸਰਕਾਰੀਆ ਰਿਪੋਰਟ",
+    "ਬਰੰਟਲੈਂਡ ਰਿਪੋਰਟ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਸਿਰਲੇਖ ‘ਸਾਡਾ ਸਾਂਝਾ ਭਵਿੱਖ’ ਸੀ।"
+  },
+  "source": [
+   "Growing only the most water-intensive crops",
+   "Ignoring soil conditions",
+   "Increasing leakage",
+   "Choosing crops suited to local water availability"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q023": {
+  "en": {
+   "stem": "What is the command area of a canal?",
+   "options": [
+    "The land the canal can irrigate",
+    "The office of the canal engineer",
+    "The mountain where its river starts",
+    "The bridge over the canal"
+   ],
+   "explanation": "Field channels carry the water to each farm."
+  },
+  "hi": {
+   "stem": "नहर का कमांड क्षेत्र क्या है?",
+   "options": [
+    "वह भूमि जिसे नहर सींच सके",
+    "नहर अभियंता का कार्यालय",
+    "पहाड़ जहाँ से नदी निकलती है",
+    "नहर पर बना पुल"
+   ],
+   "explanation": "खेत की नालियाँ पानी को हर खेत तक पहुँचाती हैं।"
+  },
+  "pa": {
+   "stem": "ਨਹਿਰ ਦਾ ਕਮਾਂਡ ਖੇਤਰ ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਉਹ ਜ਼ਮੀਨ ਜਿਸ ਨੂੰ ਨਹਿਰ ਸਿੰਜ ਸਕੇ",
+    "ਨਹਿਰੀ ਇੰਜੀਨੀਅਰ ਦਾ ਦਫ਼ਤਰ",
+    "ਪਹਾੜ ਜਿੱਥੋਂ ਦਰਿਆ ਨਿਕਲਦਾ ਹੈ",
+    "ਨਹਿਰ ਉੱਤੇ ਬਣਿਆ ਪੁਲ"
+   ],
+   "explanation": "ਖਾਲ਼ ਪਾਣੀ ਨੂੰ ਹਰ ਖੇਤ ਤੱਕ ਪਹੁੰਚਾਉਂਦੇ ਹਨ।"
+  },
+  "source": [
+   "They reduce wind erosion",
+   "They increase sand movement",
+   "They cause waterlogging",
+   "They remove vegetation"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q024": {
+  "en": {
+   "stem": "Which engineer first gave the idea of the Indira Gandhi Canal?",
+   "options": [
+    "M. Visvesvaraya",
+    "Kanwar Sain",
+    "E. Sreedharan",
+    "Satish Dhawan"
+   ],
+   "explanation": "He put it forward in 1948."
+  },
+  "hi": {
+   "stem": "इंदिरा गांधी नहर का विचार सबसे पहले किस इंजीनियर ने दिया?",
+   "options": [
+    "एम. विश्वेश्वरैया",
+    "कँवर सेन",
+    "ई. श्रीधरन",
+    "सतीश धवन"
+   ],
+   "explanation": "उन्होंने इसे 1948 में रखा था।"
+  },
+  "pa": {
+   "stem": "ਇੰਦਰਾ ਗਾਂਧੀ ਨਹਿਰ ਦਾ ਵਿਚਾਰ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੇ ਇੰਜੀਨੀਅਰ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਐੱਮ. ਵਿਸ਼ਵੇਸ਼ਵਰੱਈਆ",
+    "ਕੰਵਰ ਸੇਨ",
+    "ਈ. ਸ਼੍ਰੀਧਰਨ",
+    "ਸਤੀਸ਼ ਧਵਨ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੇ ਇਹ 1948 ਵਿੱਚ ਪੇਸ਼ ਕੀਤਾ ਸੀ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Both I and II are correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-PLN-001-CP003-Q025": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Crops that need less water suit desert farms.\nII. Trees along the canal check blowing sand.\nIII. The Indira Gandhi Canal starts in Punjab.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "All three statements are correct."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. कम पानी वाली फ़सलें मरुस्थलीय खेतों के लिए उपयुक्त हैं।\nII. नहर के किनारे के पेड़ उड़ती रेत को रोकते हैं।\nIII. इंदिरा गांधी नहर पंजाब से शुरू होती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "तीनों कथन सही हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਘੱਟ ਪਾਣੀ ਵਾਲੀਆਂ ਫ਼ਸਲਾਂ ਮਾਰੂਥਲ ਦੇ ਖੇਤਾਂ ਲਈ ਢੁਕਵੀਆਂ ਹਨ।\nII. ਨਹਿਰ ਕੰਢੇ ਲੱਗੇ ਰੁੱਖ ਉੱਡਦੀ ਰੇਤ ਨੂੰ ਰੋਕਦੇ ਹਨ।\nIII. ਇੰਦਰਾ ਗਾਂਧੀ ਨਹਿਰ ਪੰਜਾਬ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਤਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ।"
+  },
+  "source": [
+   "Maximum short-term extraction",
+   "No planning",
+   "Sustainable development",
+   "Only urbanisation"
+  ]
+ },
  "GEO-POP-001-CP001-Q001": {
   "en": {
    "stem": "What was India's population in Census 2011?",
