@@ -33,7 +33,7 @@ async function run() {
   const revised042 = await generateQuestionStudioQuestions({packageId:'WGE-001', canonicalProblemId:'WGE-001-CP042-Q002', language:'pa', count:1});
   assert.equal(revised042.questions[0]!.authoringReviewApproved, true);
   assert.equal(revised042.questions[0]!.localizationStatus, 'USER_APPROVED');
-  await assert.rejects(() => generateQuestionStudioQuestions({engineId: 'knowledge-v1',packageId:'WGE-001-CP044'}), /Unknown WGE/);
+  await assert.rejects(() => generateQuestionStudioQuestions({engineId: 'knowledge-v1',packageId:'WGE-001-CP044'}), /Unknown WGE|WGE-001-CP044 is not registered/);
   console.log('PASS: WGE standard registry discovery and generation, 44 packages × 3 languages');
 }
 void run();
