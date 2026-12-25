@@ -5,38 +5,39 @@
     "objective": "wegener",
     "difficulty": "Easy",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "Who proposed the continental drift theory in the early twentieth century?",
+        "stem": "Who proposed the Continental Drift Theory in 1912?",
         "options": [
           "Alfred Wegener",
           "Harry Hess",
           "Arthur Holmes",
           "Charles Lyell"
         ],
-        "explanation": "Wegener argued that continents had moved from an earlier joined arrangement. Later plate tectonics supplied a stronger physical framework."
+        "explanation": "Wegener was a German meteorologist. He said that all continents were once joined together."
       },
       "hi": {
-        "stem": "बीसवीं सदी के आरंभ में महाद्वीपीय विस्थापन सिद्धांत किसने प्रस्तुत किया?",
+        "stem": "1912 में महाद्वीपीय विस्थापन सिद्धांत किसने दिया?",
         "options": [
           "अल्फ्रेड वेगनर",
           "हैरी हेस",
           "आर्थर होम्स",
           "चार्ल्स लायल"
         ],
-        "explanation": "वेगेनर ने कहा कि महाद्वीप पहले जुड़े थे और बाद में खिसके। बाद का प्लेट विवर्तनिकी सिद्धांत इसका अधिक मजबूत भौतिक आधार बना।"
+        "explanation": "वेगनर जर्मनी के मौसम वैज्ञानिक थे। उनके अनुसार सभी महाद्वीप कभी आपस में जुड़े हुए थे।"
       },
       "pa": {
-        "stem": "ਵੀਹਵੀਂ ਸਦੀ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਮਹਾਂਦੀਪੀ ਖਿਸਕਾਅ ਦਾ ਸਿਧਾਂਤ ਕਿਸ ਨੇ ਪੇਸ਼ ਕੀਤਾ?",
+        "stem": "1912 ਵਿੱਚ ਮਹਾਂਦੀਪੀ ਖਿਸਕਾਅ ਸਿਧਾਂਤ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
         "options": [
-          "ਅਲਫ਼ਰੇਡ ਵੇਗਨਰ",
-          "ਹੈਰੀ ਹੈਸ",
+          "ਅਲਫ਼ਰੈੱਡ ਵੈਗਨਰ",
+          "ਹੈਰੀ ਹੈੱਸ",
           "ਆਰਥਰ ਹੋਮਜ਼",
           "ਚਾਰਲਸ ਲਾਇਲ"
         ],
-        "explanation": "ਵੇਗਨਰ ਨੇ ਕਿਹਾ ਕਿ ਮਹਾਂਦੀਪ ਪਹਿਲਾਂ ਜੁੜੇ ਸਨ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਖਿਸਕੇ। ਬਾਅਦ ਦੇ ਪਲੇਟ ਟੈਕਟੋਨਿਕਸ ਸਿਧਾਂਤ ਨੇ ਇਸ ਨੂੰ ਵੱਧ ਮਜ਼ਬੂਤ ਭੌਤਿਕ ਆਧਾਰ ਦਿੱਤਾ।"
+        "explanation": "ਵੈਗਨਰ ਜਰਮਨੀ ਦੇ ਮੌਸਮ ਵਿਗਿਆਨੀ ਸਨ। ਉਹਨਾਂ ਅਨੁਸਾਰ ਸਾਰੇ ਮਹਾਂਦੀਪ ਕਦੇ ਆਪਸ ਵਿੱਚ ਜੁੜੇ ਹੋਏ ਸਨ।"
       }
     },
     "correctIndex": 0
@@ -47,38 +48,39 @@
     "objective": "pangaea",
     "difficulty": "Easy",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "What was the supercontinent proposed by Wegener called?",
+        "stem": "What name did Wegener give to the single supercontinent?",
         "options": [
           "Pangaea",
           "Panthalassa",
-          "Tethys",
-          "Pacific"
+          "Laurasia",
+          "Gondwanaland"
         ],
-        "explanation": "Pangaea was the joined supercontinent. Panthalassa was the surrounding great ocean in that reconstruction."
+        "explanation": "Pangaea means 'all earth'. It was surrounded by a huge ocean called Panthalassa."
       },
       "hi": {
-        "stem": "वेगनर द्वारा प्रस्तावित विशाल महाद्वीप का क्या नाम था?",
+        "stem": "वेगनर ने एकमात्र विशाल महाद्वीप को क्या नाम दिया?",
         "options": [
           "पैंजिया",
           "पैंथालासा",
-          "टेथिस",
-          "प्रशांत"
+          "लॉरेशिया",
+          "गोंडवानालैंड"
         ],
-        "explanation": "पैंजिया जुड़ा हुआ महामहाद्वीप था। उस पुनर्निर्माण में आसपास का विशाल महासागर पैंथालासा था।"
+        "explanation": "पैंजिया का अर्थ ‘संपूर्ण पृथ्वी’ है। इसके चारों ओर पैंथालासा नाम का विशाल महासागर था।"
       },
       "pa": {
-        "stem": "ਵੇਗਨਰ ਵੱਲੋਂ ਦੱਸੇ ਗਏ ਵਿਸ਼ਾਲ ਮਹਾਂਦੀਪ ਦਾ ਕੀ ਨਾਂ ਸੀ?",
+        "stem": "ਵੈਗਨਰ ਨੇ ਇੱਕੋ-ਇੱਕ ਵਿਸ਼ਾਲ ਮਹਾਂਦੀਪ ਨੂੰ ਕੀ ਨਾਂ ਦਿੱਤਾ?",
         "options": [
           "ਪੈਂਜੀਆ",
           "ਪੈਂਥਾਲਾਸਾ",
-          "ਟੈਥਿਸ",
-          "ਪ੍ਰਸ਼ਾਂਤ"
+          "ਲੌਰੇਸ਼ੀਆ",
+          "ਗੋਂਡਵਾਨਾਲੈਂਡ"
         ],
-        "explanation": "ਪੈਂਜੀਆ ਜੁੜਿਆ ਹੋਇਆ ਮਹਾਂਭੂਖੰਡ ਸੀ। ਉਸ ਪੁਨਰ-ਨਿਰਮਾਣ ਵਿੱਚ ਆਲੇ-ਦੁਆਲੇ ਦਾ ਵਿਸ਼ਾਲ ਮਹਾਂਸਾਗਰ ਪੈਂਥਾਲਾਸਾ ਸੀ।"
+        "explanation": "ਪੈਂਜੀਆ ਦਾ ਅਰਥ ‘ਸਾਰੀ ਧਰਤੀ’ ਹੈ। ਇਸ ਦੇ ਚਾਰੇ ਪਾਸੇ ਪੈਂਥਾਲਾਸਾ ਨਾਂ ਦਾ ਵਿਸ਼ਾਲ ਮਹਾਂਸਾਗਰ ਸੀ।"
       }
     },
     "correctIndex": 0
@@ -86,41 +88,42 @@
   {
     "id": "WGE-001-CP005-Q003",
     "cpId": "WGE-001-CP005",
-    "objective": "drift-evidence",
+    "objective": "tethys-sea",
     "difficulty": "Medium",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "Similar fossils occur on continents now separated by oceans. Which conclusion does this support?",
+        "stem": "Which sea lay between Laurasia and Gondwanaland?",
         "options": [
-          "The continents were once connected",
-          "The oceans between them have remained unchanged",
-          "Continental positions have always been fixed",
-          "Identical fossils establish identical present-day climates"
+          "Tethys Sea",
+          "Caspian Sea",
+          "Red Sea",
+          "Black Sea"
         ],
-        "explanation": "Shared fossil patterns can record former land connections. They are assessed with rock, climate and coastline evidence."
+        "explanation": "The Himalayas were formed from the sediments of the Tethys Sea."
       },
       "hi": {
-        "stem": "आज महासागरों से अलग महाद्वीपों पर एक जैसे जीवाश्म मिलते हैं। यह किस निष्कर्ष का समर्थन करता है?",
+        "stem": "लॉरेशिया और गोंडवानालैंड के बीच कौन-सा सागर था?",
         "options": [
-          "महाद्वीप कभी आपस में जुड़े थे",
-          "उनके बीच के महासागर हमेशा अपरिवर्तित रहे हैं",
-          "महाद्वीपों की स्थिति हमेशा स्थिर रही है",
-          "समान जीवाश्म वर्तमान जलवायु के समान होने का प्रमाण हैं"
+          "टेथिस सागर",
+          "कैस्पियन सागर",
+          "लाल सागर",
+          "काला सागर"
         ],
-        "explanation": "समान जीवाश्म वितरण पुराने स्थल-संपर्क का संकेत दे सकता है। इसे चट्टानों, जलवायु और तटों के प्रमाण के साथ देखा जाता है।"
+        "explanation": "टेथिस सागर के अवसादों से हिमालय बना।"
       },
       "pa": {
-        "stem": "ਅੱਜ ਸਮੁੰਦਰਾਂ ਨਾਲ ਵੱਖ ਹੋਏ ਮਹਾਂਦੀਪਾਂ ਉੱਤੇ ਇੱਕੋ ਜਿਹੇ ਜੀਵਾਸ਼ਮ ਮਿਲਦੇ ਹਨ। ਇਸ ਤੋਂ ਕਿਹੜੇ ਸਿੱਟੇ ਨੂੰ ਬਲ ਮਿਲਦਾ ਹੈ?",
+        "stem": "ਲੌਰੇਸ਼ੀਆ ਅਤੇ ਗੋਂਡਵਾਨਾਲੈਂਡ ਦੇ ਵਿਚਕਾਰ ਕਿਹੜਾ ਸਾਗਰ ਸੀ?",
         "options": [
-          "ਮਹਾਂਦੀਪ ਕਦੇ ਆਪਸ ਵਿੱਚ ਜੁੜੇ ਹੋਏ ਸਨ",
-          "ਉਨ੍ਹਾਂ ਵਿਚਕਾਰ ਸਮੁੰਦਰ ਹਮੇਸ਼ਾ ਇੱਕੋ ਜਿਹੇ ਰਹੇ ਹਨ",
-          "ਮਹਾਂਦੀਪਾਂ ਦੀ ਸਥਿਤੀ ਹਮੇਸ਼ਾ ਸਥਿਰ ਰਹੀ ਹੈ",
-          "ਇੱਕੋ ਜਿਹੇ ਜੀਵਾਸ਼ਮ ਮੌਜੂਦਾ ਜਲਵਾਯੂ ਇੱਕੋ ਹੋਣ ਦਾ ਸਬੂਤ ਹਨ"
+          "ਟੈਥਿਸ ਸਾਗਰ",
+          "ਕੈਸਪੀਅਨ ਸਾਗਰ",
+          "ਲਾਲ ਸਾਗਰ",
+          "ਕਾਲਾ ਸਾਗਰ"
         ],
-        "explanation": "ਮਿਲਦਾ ਜੀਵਾਸ਼ਮ ਫੈਲਾਅ ਪੁਰਾਣੇ ਥਲ-ਸੰਪਰਕ ਦਾ ਸੰਕੇਤ ਦੇ ਸਕਦਾ ਹੈ। ਇਸ ਨੂੰ ਚੱਟਾਨਾਂ, ਜਲਵਾਯੂ ਅਤੇ ਤੱਟਾਂ ਦੇ ਸਬੂਤ ਨਾਲ ਵੇਖਿਆ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਟੈਥਿਸ ਸਾਗਰ ਦੀ ਤਲਛੱਟ ਤੋਂ ਹਿਮਾਲਿਆ ਬਣਿਆ।"
       }
     },
     "correctIndex": 0
@@ -131,38 +134,39 @@
     "objective": "plate-material",
     "difficulty": "Easy",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "Tectonic plates are fragments of the:",
+        "stem": "Tectonic plates are pieces of which layer?",
         "options": [
           "Lithosphere",
           "Asthenosphere",
-          "Continental crust alone",
-          "Oceanic crust alone"
+          "Outer core",
+          "Lower mantle"
         ],
-        "explanation": "A plate includes crust and the rigid uppermost mantle. A single plate can contain both oceanic and continental areas."
+        "explanation": "Plates move horizontally over the asthenosphere as rigid units."
       },
       "hi": {
-        "stem": "विवर्तनिक प्लेटें किस मंडल के खंड हैं?",
+        "stem": "विवर्तनिक प्लेटें किस परत के टुकड़े हैं?",
         "options": [
           "स्थलमंडल",
           "दुर्बलतामंडल",
-          "केवल महाद्वीपीय भूपर्पटी",
-          "केवल महासागरीय भूपर्पटी"
+          "बाहरी क्रोड",
+          "निचला मैंटल"
         ],
-        "explanation": "प्लेट में भूपर्पटी और मैंटल का कठोर ऊपरी भाग होता है। एक प्लेट में महासागरीय और महाद्वीपीय दोनों क्षेत्र हो सकते हैं।"
+        "explanation": "प्लेटें दुर्बलतामंडल के ऊपर कठोर इकाई के रूप में खिसकती हैं।"
       },
       "pa": {
-        "stem": "ਟੈਕਟੋਨਿਕ ਪਲੇਟਾਂ ਕਿਸ ਮੰਡਲ ਦੇ ਟੁਕੜੇ ਹਨ?",
+        "stem": "ਟੈਕਟੋਨਿਕ ਪਲੇਟਾਂ ਕਿਹੜੀ ਪਰਤ ਦੇ ਟੁਕੜੇ ਹਨ?",
         "options": [
-          "ਥਲ ਮੰਡਲ",
+          "ਥਲ-ਮੰਡਲ",
           "ਅਸਥੀਨੋਸਫੀਅਰ",
-          "ਸਿਰਫ਼ ਮਹਾਂਦੀਪੀ ਭੂ-ਪੇਪੜੀ",
-          "ਸਿਰਫ਼ ਸਮੁੰਦਰੀ ਭੂ-ਪੇਪੜੀ"
+          "ਬਾਹਰੀ ਕੋਰ",
+          "ਹੇਠਲਾ ਮੈਂਟਲ"
         ],
-        "explanation": "ਪਲੇਟ ਵਿੱਚ ਭੂ-ਪੇਪੜੀ ਅਤੇ ਮੈਂਟਲ ਦਾ ਸਖ਼ਤ ਉੱਪਰਲਾ ਹਿੱਸਾ ਹੁੰਦਾ ਹੈ। ਇੱਕ ਪਲੇਟ ਵਿੱਚ ਮਹਾਂਸਾਗਰੀ ਅਤੇ ਮਹਾਂਦੀਪੀ ਦੋਵੇਂ ਖੇਤਰ ਹੋ ਸਕਦੇ ਹਨ।"
+        "explanation": "ਪਲੇਟਾਂ ਅਸਥੀਨੋਸਫੀਅਰ ਦੇ ਉੱਪਰ ਸਖ਼ਤ ਟੁਕੜਿਆਂ ਵਜੋਂ ਖਿਸਕਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -173,38 +177,39 @@
     "objective": "divergent",
     "difficulty": "Easy",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "How do plates move at a divergent boundary?",
+        "stem": "At which type of boundary do two plates move away from each other?",
         "options": [
-          "Away from each other",
-          "Towards each other",
-          "Horizontally past each other",
-          "One beneath the other"
+          "Divergent boundary",
+          "Convergent boundary",
+          "Transform boundary",
+          "Subduction zone"
         ],
-        "explanation": "Divergence stretches the lithosphere. At oceanic ridges, rising magma forms new oceanic crust."
+        "explanation": "New crust is formed here, so it is also called a constructive boundary."
       },
       "hi": {
-        "stem": "अपसारी सीमा पर प्लेटें किस प्रकार चलती हैं?",
+        "stem": "किस प्रकार की सीमा पर दो प्लेटें एक-दूसरे से दूर जाती हैं?",
         "options": [
-          "एक-दूसरे से दूर",
-          "एक-दूसरे की ओर",
-          "एक-दूसरे के पास से क्षैतिज रूप में",
-          "एक प्लेट दूसरी के नीचे"
+          "अपसारी सीमा",
+          "अभिसारी सीमा",
+          "रूपांतर सीमा",
+          "अधोगमन क्षेत्र"
         ],
-        "explanation": "अपसरण स्थलमंडल को खींचता है। महासागरीय कटक पर ऊपर आया मैग्मा नई महासागरीय भूपर्पटी बनाता है।"
+        "explanation": "यहाँ नई भूपर्पटी बनती है, इसलिए इसे रचनात्मक सीमा भी कहते हैं।"
       },
       "pa": {
-        "stem": "ਅਪਸਾਰੀ ਹੱਦ ਉੱਤੇ ਪਲੇਟਾਂ ਕਿਵੇਂ ਹਿਲਦੀਆਂ ਹਨ?",
+        "stem": "ਕਿਸ ਕਿਸਮ ਦੀ ਹੱਦ ਉੱਤੇ ਦੋ ਪਲੇਟਾਂ ਇੱਕ-ਦੂਜੇ ਤੋਂ ਦੂਰ ਜਾਂਦੀਆਂ ਹਨ?",
         "options": [
-          "ਇੱਕ-ਦੂਜੇ ਤੋਂ ਦੂਰ",
-          "ਇੱਕ-ਦੂਜੇ ਵੱਲ",
-          "ਇੱਕ-ਦੂਜੇ ਦੇ ਕੋਲੋਂ ਖਿਤਿਜੀ ਤੌਰ ਉੱਤੇ",
-          "ਇੱਕ ਪਲੇਟ ਦੂਜੀ ਦੇ ਹੇਠਾਂ"
+          "ਅਪਸਾਰੀ ਹੱਦ",
+          "ਅਭਿਸਾਰੀ ਹੱਦ",
+          "ਟਰਾਂਸਫਾਰਮ ਹੱਦ",
+          "ਸਬਡਕਸ਼ਨ ਖੇਤਰ"
         ],
-        "explanation": "ਵੱਖ ਹੋਣ ਨਾਲ ਥਲ-ਮੰਡਲ ਖਿੱਚਦਾ ਹੈ। ਸਮੁੰਦਰੀ ਪਹਾੜੀ ਲੜੀਆਂ ਉੱਤੇ ਉੱਪਰ ਆਇਆ ਮੈਗਮਾ ਨਵੀਂ ਮਹਾਂਸਾਗਰੀ ਭੂ-ਪੇਪੜੀ ਬਣਾਉਂਦਾ ਹੈ।"
+        "explanation": "ਇੱਥੇ ਨਵੀਂ ਭੂ-ਪੇਪੜੀ ਬਣਦੀ ਹੈ, ਇਸ ਲਈ ਇਸ ਨੂੰ ਰਚਨਾਤਮਕ ਹੱਦ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -215,38 +220,39 @@
     "objective": "convergent",
     "difficulty": "Easy",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "How do plates move at a convergent boundary?",
+        "stem": "Fold mountains are formed at which type of plate boundary?",
         "options": [
-          "Towards each other",
-          "Away from each other",
-          "Horizontally past each other without convergence",
-          "With no relative displacement"
+          "Convergent boundary",
+          "Divergent boundary",
+          "Transform boundary",
+          "Mid-ocean ridge"
         ],
-        "explanation": "Convergence can cause subduction or continental collision. The outcome depends on the types of crust involved."
+        "explanation": "When plates push towards each other, the rocks between them are folded and raised."
       },
       "hi": {
-        "stem": "अभिसारी सीमा पर प्लेटें किस प्रकार चलती हैं?",
+        "stem": "वलित पर्वत किस प्रकार की प्लेट सीमा पर बनते हैं?",
         "options": [
-          "एक-दूसरे की ओर",
-          "एक-दूसरे से दूर",
-          "बिना अभिसरण के एक-दूसरे के पास से क्षैतिज रूप में",
-          "बिना सापेक्ष विस्थापन के"
+          "अभिसारी सीमा",
+          "अपसारी सीमा",
+          "रूपांतर सीमा",
+          "मध्य-महासागरीय कटक"
         ],
-        "explanation": "अभिसरण से अधोगमन या महाद्वीपीय टक्कर हो सकती है। परिणाम संबंधित भूपर्पटी के प्रकार पर निर्भर है।"
+        "explanation": "प्लेटें एक-दूसरे की ओर दबाव डालती हैं, तो बीच की चट्टानें मुड़कर ऊपर उठ जाती हैं।"
       },
       "pa": {
-        "stem": "ਅਭਿਸਾਰੀ ਹੱਦ ਉੱਤੇ ਪਲੇਟਾਂ ਕਿਵੇਂ ਹਿਲਦੀਆਂ ਹਨ?",
+        "stem": "ਵਲਦਾਰ ਪਹਾੜ ਕਿਸ ਕਿਸਮ ਦੀ ਪਲੇਟ ਹੱਦ ਉੱਤੇ ਬਣਦੇ ਹਨ?",
         "options": [
-          "ਇੱਕ-ਦੂਜੇ ਵੱਲ",
-          "ਇੱਕ-ਦੂਜੇ ਤੋਂ ਦੂਰ",
-          "ਬਿਨਾਂ ਨੇੜੇ ਆਏ ਇੱਕ-ਦੂਜੇ ਦੇ ਕੋਲੋਂ ਖਿਤਿਜੀ ਤੌਰ ਉੱਤੇ",
-          "ਬਿਨਾਂ ਸਾਪੇਖ ਖਿਸਕਾਅ ਦੇ"
+          "ਅਭਿਸਾਰੀ ਹੱਦ",
+          "ਅਪਸਾਰੀ ਹੱਦ",
+          "ਟਰਾਂਸਫਾਰਮ ਹੱਦ",
+          "ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਪਹਾੜੀ ਲੜੀ"
         ],
-        "explanation": "ਇਕੱਠੇ ਆਉਣ ਨਾਲ ਇੱਕ ਪਲੇਟ ਹੇਠਾਂ ਜਾ ਸਕਦੀ ਹੈ ਜਾਂ ਮਹਾਂਦੀਪੀ ਟੱਕਰ ਹੋ ਸਕਦੀ ਹੈ। ਨਤੀਜਾ ਭੂ-ਪੇਪੜੀ ਦੀ ਕਿਸਮ ਉੱਤੇ ਨਿਰਭਰ ਹੈ।"
+        "explanation": "ਪਲੇਟਾਂ ਇੱਕ-ਦੂਜੇ ਵੱਲ ਦਬਾਅ ਪਾਉਂਦੀਆਂ ਹਨ, ਤਾਂ ਵਿਚਕਾਰਲੀਆਂ ਚੱਟਾਨਾਂ ਮੁੜ ਕੇ ਉੱਪਰ ਉੱਠ ਜਾਂਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -257,38 +263,39 @@
     "objective": "transform",
     "difficulty": "Easy",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "What is the relative motion of plates at a transform boundary?",
+        "stem": "At which type of plate boundary is crust neither formed nor destroyed?",
         "options": [
-          "Horizontal sliding past each other",
-          "Separation with new crust formation",
-          "Convergence with subduction",
-          "Compression with continental collision"
+          "Transform boundary",
+          "Divergent boundary",
+          "Convergent boundary",
+          "Subduction zone"
         ],
-        "explanation": "Transform motion is mainly sideways. Crust is neither systematically created nor consumed along an ideal transform boundary."
+        "explanation": "Here the plates slide past each other horizontally."
       },
       "hi": {
-        "stem": "रूपांतर सीमा पर प्लेटों की सापेक्ष गति कैसी होती है?",
+        "stem": "किस प्रकार की प्लेट सीमा पर भूपर्पटी न बनती है, न नष्ट होती है?",
         "options": [
-          "एक-दूसरे के पास से क्षैतिज रूप में खिसकना",
-          "नई भूपर्पटी बनाते हुए अलग होना",
-          "अधोगमन के साथ अभिसरण",
-          "महाद्वीपीय टक्कर के साथ संपीडन"
+          "रूपांतर सीमा",
+          "अपसारी सीमा",
+          "अभिसारी सीमा",
+          "अधोगमन क्षेत्र"
         ],
-        "explanation": "रूपांतर गति मुख्यतः पार्श्व दिशा में है। आदर्श रूपांतर सीमा पर भूपर्पटी न नियमित बनती है, न नष्ट होती है।"
+        "explanation": "यहाँ प्लेटें एक-दूसरे के साथ क्षैतिज दिशा में खिसकती हैं।"
       },
       "pa": {
-        "stem": "ਰੂਪਾਂਤਰ ਹੱਦ ਉੱਤੇ ਪਲੇਟਾਂ ਇੱਕ-ਦੂਜੇ ਦੇ ਮੁਕਾਬਲੇ ਕਿਵੇਂ ਹਿਲਦੀਆਂ ਹਨ?",
+        "stem": "ਕਿਸ ਕਿਸਮ ਦੀ ਪਲੇਟ ਹੱਦ ਉੱਤੇ ਭੂ-ਪੇਪੜੀ ਨਾ ਬਣਦੀ ਹੈ, ਨਾ ਨਸ਼ਟ ਹੁੰਦੀ ਹੈ?",
         "options": [
-          "ਇੱਕ-ਦੂਜੇ ਦੇ ਕੋਲੋਂ ਖਿਤਿਜੀ ਤੌਰ ਉੱਤੇ ਖਿਸਕਣਾ",
-          "ਨਵੀਂ ਭੂ-ਪੇਪੜੀ ਬਣਾਉਂਦਿਆਂ ਵੱਖ ਹੋਣਾ",
-          "ਹੇਠਾਂ ਉਤਰਨ ਨਾਲ ਅਭਿਸਰਨ",
-          "ਮਹਾਂਦੀਪੀ ਟੱਕਰ ਨਾਲ ਦਬਣਾ"
+          "ਟਰਾਂਸਫਾਰਮ ਹੱਦ",
+          "ਅਪਸਾਰੀ ਹੱਦ",
+          "ਅਭਿਸਾਰੀ ਹੱਦ",
+          "ਸਬਡਕਸ਼ਨ ਖੇਤਰ"
         ],
-        "explanation": "ਟਰਾਂਸਫਾਰਮ ਗਤੀ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਪਾਸੇ ਵੱਲ ਹੈ। ਆਦਰਸ਼ ਅਜਿਹੀ ਹੱਦ ਉੱਤੇ ਭੂ-ਪੇਪੜੀ ਨਾ ਨਿਯਮਤ ਬਣਦੀ ਹੈ, ਨਾ ਖ਼ਤਮ ਹੁੰਦੀ ਹੈ।"
+        "explanation": "ਇੱਥੇ ਪਲੇਟਾਂ ਇੱਕ-ਦੂਜੀ ਦੇ ਨਾਲ-ਨਾਲ ਲੇਟਵੀਂ ਦਿਸ਼ਾ ਵਿੱਚ ਖਿਸਕਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -299,38 +306,39 @@
     "objective": "subduction",
     "difficulty": "Easy",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "Which process is known as subduction?",
+        "stem": "The sinking of one plate under another is called:",
         "options": [
-          "One plate descends beneath another",
-          "Two plates slide sideways without sinking",
-          "New crust rises at a spreading ridge",
-          "Continental crust stretches without sinking"
+          "Subduction",
+          "Erosion",
+          "Weathering",
+          "Deposition"
         ],
-        "explanation": "At a subduction zone, a descending plate enters the mantle. Deep ocean trenches often mark the surface expression."
+        "explanation": "The place where the plate sinks is called a subduction zone. Deep ocean trenches are found there."
       },
       "hi": {
-        "stem": "किस प्रक्रिया को अधोगमन कहते हैं?",
+        "stem": "एक प्लेट के दूसरी प्लेट के नीचे धँसने को क्या कहते हैं?",
         "options": [
-          "एक प्लेट दूसरी के नीचे उतरती है",
-          "दो प्लेटें नीचे उतरे बिना पार्श्व खिसकती हैं",
-          "फैलाव कटक पर नई भूपर्पटी ऊपर आती है",
-          "महाद्वीपीय भूपर्पटी नीचे उतरे बिना खिंचती है"
+          "अधोगमन (सबडक्शन)",
+          "अपरदन",
+          "अपक्षय",
+          "निक्षेपण"
         ],
-        "explanation": "अधोगमन क्षेत्र में उतरती प्लेट मैंटल में जाती है। गहरी महासागरीय खाइयाँ अक्सर इसका सतही संकेत हैं।"
+        "explanation": "प्लेट के धँसने की जगह को अधोगमन क्षेत्र कहते हैं। वहाँ गहरी महासागरीय खाइयाँ मिलती हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਨੂੰ ਸਬਡਕਸ਼ਨ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+        "stem": "ਇੱਕ ਪਲੇਟ ਦੇ ਦੂਜੀ ਪਲੇਟ ਹੇਠਾਂ ਧਸਣ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਇੱਕ ਪਲੇਟ ਦੂਜੀ ਹੇਠਾਂ ਉਤਰਦੀ ਹੈ",
-          "ਦੋ ਪਲੇਟਾਂ ਹੇਠਾਂ ਉਤਰੇ ਬਿਨਾਂ ਪਾਸੇ ਖਿਸਕਦੀਆਂ ਹਨ",
-          "ਫੈਲਾਅ ਕੇਂਦਰ ਉੱਤੇ ਨਵੀਂ ਭੂ-ਪੇਪੜੀ ਉੱਪਰ ਆਉਂਦੀ ਹੈ",
-          "ਮਹਾਂਦੀਪੀ ਭੂ-ਪੇਪੜੀ ਹੇਠਾਂ ਉਤਰੇ ਬਿਨਾਂ ਖਿੱਚਦੀ ਹੈ"
+          "ਸਬਡਕਸ਼ਨ",
+          "ਖੋਰ",
+          "ਮੌਸਮੀ ਟੁੱਟ-ਭੱਜ",
+          "ਤਲਛੱਟ ਦਾ ਜੰਮਣਾ"
         ],
-        "explanation": "ਇਸ ਖੇਤਰ ਵਿੱਚ ਹੇਠਾਂ ਜਾਂਦੀ ਪਲੇਟ ਮੈਂਟਲ ਵਿੱਚ ਉਤਰਦੀ ਹੈ। ਡੂੰਘੀਆਂ ਸਮੁੰਦਰੀ ਖਾਈਆਂ ਅਕਸਰ ਇਸ ਦਾ ਸਤਹੀ ਸੰਕੇਤ ਹਨ।"
+        "explanation": "ਪਲੇਟ ਦੇ ਧਸਣ ਵਾਲੀ ਥਾਂ ਨੂੰ ਸਬਡਕਸ਼ਨ ਖੇਤਰ ਕਹਿੰਦੇ ਹਨ। ਉੱਥੇ ਡੂੰਘੀਆਂ ਸਮੁੰਦਰੀ ਖਾਈਆਂ ਮਿਲਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -341,38 +349,39 @@
     "objective": "mid-atlantic-ridge",
     "difficulty": "Easy",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "The Mid-Atlantic Ridge is mainly which type of plate boundary?",
+        "stem": "The Mid-Atlantic Ridge is an example of which type of plate boundary?",
         "options": [
-          "Divergent",
-          "Convergent with subduction",
-          "Convergent with continental collision",
-          "Transform throughout its length"
+          "Divergent boundary",
+          "Convergent boundary",
+          "Transform boundary",
+          "Collision boundary"
         ],
-        "explanation": "Plates separate along the ridge system and new oceanic crust forms. Transform faults offset segments of the ridge."
+        "explanation": "The American plates are moving away from the Eurasian and African plates here."
       },
       "hi": {
-        "stem": "मध्य-अटलांटिक कटक मुख्यतः किस प्रकार की प्लेट सीमा है?",
+        "stem": "मध्य-अटलांटिक कटक किस प्रकार की प्लेट सीमा का उदाहरण है?",
         "options": [
-          "अपसारी",
-          "अधोगमन वाली अभिसारी",
-          "महाद्वीपीय टक्कर वाली अभिसारी",
-          "पूरी लंबाई में रूपांतर"
+          "अपसारी सीमा",
+          "अभिसारी सीमा",
+          "रूपांतर सीमा",
+          "टक्कर सीमा"
         ],
-        "explanation": "कटक तंत्र में प्लेटें अलग होती हैं और नई महासागरीय भूपर्पटी बनती है। रूपांतर भ्रंश कटक के खंडों को खिसकाते हैं।"
+        "explanation": "यहाँ अमेरिकी प्लेटें यूरेशियाई और अफ्रीकी प्लेटों से दूर जा रही हैं।"
       },
       "pa": {
-        "stem": "ਮੱਧ-ਅਟਲਾਂਟਿਕ ਸਮੁੰਦਰੀ ਪਹਾੜੀ ਲੜੀ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀ ਪਲੇਟ ਹੱਦ ਹੈ?",
+        "stem": "ਮੱਧ-ਅਟਲਾਂਟਿਕ ਪਹਾੜੀ ਲੜੀ ਕਿਸ ਕਿਸਮ ਦੀ ਪਲੇਟ ਹੱਦ ਦੀ ਉਦਾਹਰਨ ਹੈ?",
         "options": [
-          "ਅਪਸਾਰੀ",
-          "ਸਬਡਕਸ਼ਨ ਵਾਲੀ ਅਭਿਸਾਰੀ",
-          "ਮਹਾਂਦੀਪੀ ਟੱਕਰ ਵਾਲੀ ਅਭਿਸਾਰੀ",
-          "ਪੂਰੀ ਲੰਬਾਈ ਵਿੱਚ ਰੂਪਾਂਤਰ"
+          "ਅਪਸਾਰੀ ਹੱਦ",
+          "ਅਭਿਸਾਰੀ ਹੱਦ",
+          "ਟਰਾਂਸਫਾਰਮ ਹੱਦ",
+          "ਟੱਕਰ ਵਾਲੀ ਹੱਦ"
         ],
-        "explanation": "ਪਹਾੜੀ ਲੜੀ ਦੇ ਤੰਤਰ ਵਿੱਚ ਪਲੇਟਾਂ ਵੱਖ ਹੁੰਦੀਆਂ ਅਤੇ ਨਵੀਂ ਮਹਾਂਸਾਗਰੀ ਭੂ-ਪੇਪੜੀ ਬਣਦੀ ਹੈ। ਟਰਾਂਸਫਾਰਮ ਦਰਾਰਾਂ ਇਸ ਦੇ ਖੰਡਾਂ ਨੂੰ ਪਾਸੇ ਕਰਦੀਆਂ ਹਨ।"
+        "explanation": "ਇੱਥੇ ਅਮਰੀਕੀ ਪਲੇਟਾਂ ਯੂਰੇਸ਼ੀਆਈ ਅਤੇ ਅਫ਼ਰੀਕੀ ਪਲੇਟਾਂ ਤੋਂ ਦੂਰ ਜਾ ਰਹੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -380,41 +389,42 @@
   {
     "id": "WGE-001-CP005-Q010",
     "cpId": "WGE-001-CP005",
-    "objective": "sea-floor-age",
+    "objective": "sea-floor-spreading-author",
     "difficulty": "Medium",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "Where is the youngest oceanic crust found in a sea-floor spreading system?",
+        "stem": "Who proposed the concept of sea-floor spreading?",
         "options": [
-          "Near the spreading ridge",
-          "Near a subduction trench",
-          "At the continental margin farthest from the ridge",
-          "At equal age throughout the basin"
+          "Harry Hess",
+          "Alfred Wegener",
+          "Arthur Holmes",
+          "Edward Suess"
         ],
-        "explanation": "New crust forms at spreading centres and moves away. Its age generally increases with distance from the ridge."
+        "explanation": "Hess explained in the early 1960s that new ocean floor forms at mid-ocean ridges and moves outward."
       },
       "hi": {
-        "stem": "समुद्र-तल प्रसरण वाले क्षेत्र में सबसे नई महासागरीय भूपर्पटी कहाँ मिलती है?",
+        "stem": "समुद्र-तल प्रसरण की संकल्पना किसने दी?",
         "options": [
-          "प्रसारी कटक के पास",
-          "अधोगमन गर्त के पास",
-          "कटक से सबसे दूर महाद्वीपीय किनारे पर",
-          "पूरे बेसिन में समान आयु की"
+          "हैरी हेस",
+          "अल्फ्रेड वेगनर",
+          "आर्थर होम्स",
+          "एडवर्ड सुएस"
         ],
-        "explanation": "नई भूपर्पटी फैलाव केंद्रों पर बनकर दूर जाती है। कटक से दूरी के साथ उसकी आयु सामान्यतः बढ़ती है।"
+        "explanation": "हेस ने 1960 के दशक की शुरुआत में बताया कि नया समुद्र-तल मध्य-महासागरीय कटकों पर बनता है और बाहर की ओर फैलता है।"
       },
       "pa": {
-        "stem": "ਸਮੁੰਦਰੀ ਤਲ ਦੇ ਫੈਲਾਅ ਵਾਲੇ ਖੇਤਰ ਵਿੱਚ ਸਭ ਤੋਂ ਨਵੀਂ ਸਮੁੰਦਰੀ ਭੂ-ਪੇਪੜੀ ਕਿੱਥੇ ਮਿਲਦੀ ਹੈ?",
+        "stem": "ਸਮੁੰਦਰੀ ਤਲ ਦੇ ਫੈਲਾਅ ਦੀ ਧਾਰਨਾ ਕਿਸ ਨੇ ਦਿੱਤੀ?",
         "options": [
-          "ਫੈਲਾਅ ਵਾਲੇ ਕਟਕ ਦੇ ਨੇੜੇ",
-          "ਸਬਡਕਸ਼ਨ ਖਾਈ ਦੇ ਨੇੜੇ",
-          "ਕਟਕ ਤੋਂ ਸਭ ਤੋਂ ਦੂਰ ਮਹਾਂਦੀਪੀ ਕਿਨਾਰੇ ਉੱਤੇ",
-          "ਪੂਰੇ ਬੇਸਿਨ ਵਿੱਚ ਇੱਕੋ ਉਮਰ ਦੀ"
+          "ਹੈਰੀ ਹੈੱਸ",
+          "ਅਲਫ਼ਰੈੱਡ ਵੈਗਨਰ",
+          "ਆਰਥਰ ਹੋਮਜ਼",
+          "ਐਡਵਰਡ ਸੂਐੱਸ"
         ],
-        "explanation": "ਨਵੀਂ ਭੂ-ਪੇਪੜੀ ਫੈਲਾਅ ਕੇਂਦਰਾਂ ਉੱਤੇ ਬਣਕੇ ਦੂਰ ਜਾਂਦੀ ਹੈ। ਪਹਾੜੀ ਲੜੀ ਤੋਂ ਦੂਰੀ ਨਾਲ ਇਸ ਦੀ ਉਮਰ ਆਮ ਤੌਰ ਉੱਤੇ ਵਧਦੀ ਹੈ।"
+        "explanation": "ਹੈੱਸ ਨੇ 1960 ਦੇ ਦਹਾਕੇ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਦੱਸਿਆ ਕਿ ਨਵਾਂ ਸਮੁੰਦਰੀ ਤਲ ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਪਹਾੜੀ ਲੜੀਆਂ ਉੱਤੇ ਬਣਦਾ ਅਤੇ ਬਾਹਰ ਵੱਲ ਫੈਲਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -425,38 +435,39 @@
     "objective": "magnetic-stripes",
     "difficulty": "Hard",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "Matching magnetic stripes on either side of an oceanic ridge provide evidence for:",
+        "stem": "Matching magnetic stripes on both sides of a mid-ocean ridge are evidence of:",
         "options": [
           "Sea-floor spreading",
           "Continental collision",
-          "Transform faulting alone",
-          "Subsidence of a stationary ocean floor"
+          "Erosion by rivers",
+          "Glacial action"
         ],
-        "explanation": "Cooling lava records magnetic polarity. Reversals and outward movement produce corresponding bands on either side of a ridge."
+        "explanation": "New rock formed at the ridge records the direction of the Earth's magnetic field and then moves away on both sides."
       },
       "hi": {
-        "stem": "महासागरीय कटक के दोनों ओर समान चुंबकीय पट्टियाँ किसका प्रमाण हैं?",
+        "stem": "मध्य-महासागरीय कटक के दोनों ओर एक जैसी चुंबकीय पट्टियाँ किसका प्रमाण हैं?",
         "options": [
           "समुद्र-तल प्रसरण",
           "महाद्वीपीय टक्कर",
-          "केवल रूपांतर भ्रंशन",
-          "स्थिर समुद्र-तल का धँसना"
+          "नदियों का अपरदन",
+          "हिमनद की क्रिया"
         ],
-        "explanation": "ठंडा लावा चुंबकीय ध्रुवता दर्ज करता है। ध्रुवता के उलटने और बाहर की गति से दोनों ओर मिलती पट्टियाँ बनती हैं।"
+        "explanation": "कटक पर बनी नई चट्टान में पृथ्वी के चुंबकीय क्षेत्र की दिशा दर्ज होती है और फिर वह दोनों ओर खिसकती है।"
       },
       "pa": {
-        "stem": "ਸਮੁੰਦਰੀ ਕਟਕ ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਮਿਲਦੀਆਂ-ਜੁਲਦੀਆਂ ਚੁੰਬਕੀ ਪੱਟੀਆਂ ਕਿਸ ਦਾ ਸਬੂਤ ਹਨ?",
+        "stem": "ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਪਹਾੜੀ ਲੜੀ ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਇੱਕੋ ਜਿਹੀਆਂ ਚੁੰਬਕੀ ਪੱਟੀਆਂ ਕਿਸ ਦਾ ਸਬੂਤ ਹਨ?",
         "options": [
           "ਸਮੁੰਦਰੀ ਤਲ ਦਾ ਫੈਲਾਅ",
           "ਮਹਾਂਦੀਪੀ ਟੱਕਰ",
-          "ਸਿਰਫ਼ ਰੂਪਾਂਤਰ ਭ੍ਰੰਸ਼ਨ",
-          "ਸਥਿਰ ਸਮੁੰਦਰੀ ਤਲ ਦਾ ਧੱਸਣਾ"
+          "ਦਰਿਆਵਾਂ ਦਾ ਖੋਰ",
+          "ਗਲੇਸ਼ੀਅਰ ਦੀ ਕਿਰਿਆ"
         ],
-        "explanation": "ਠੰਢਾ ਹੁੰਦਾ ਲਾਵਾ ਚੁੰਬਕੀ ਧਰੁਵਤਾ ਦਰਜ ਕਰਦਾ ਹੈ। ਧਰੁਵਤਾ ਦੇ ਉਲਟਣ ਅਤੇ ਬਾਹਰਲੀ ਗਤੀ ਨਾਲ ਦੋਵੇਂ ਪਾਸੇ ਮਿਲਦੀਆਂ ਪੱਟੀਆਂ ਬਣਦੀਆਂ ਹਨ।"
+        "explanation": "ਪਹਾੜੀ ਲੜੀ ਉੱਤੇ ਬਣੀ ਨਵੀਂ ਚੱਟਾਨ ਵਿੱਚ ਧਰਤੀ ਦੇ ਚੁੰਬਕੀ ਖੇਤਰ ਦੀ ਦਿਸ਼ਾ ਦਰਜ ਹੁੰਦੀ ਹੈ ਅਤੇ ਫਿਰ ਉਹ ਦੋਵੇਂ ਪਾਸੇ ਖਿਸਕਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -467,38 +478,39 @@
     "objective": "himalayan-collision",
     "difficulty": "Medium",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "The Himalayas chiefly formed through collision of which plates?",
+        "stem": "The Himalayas were formed by the collision of which two plates?",
         "options": [
-          "Indian and Eurasian",
-          "Pacific and Antarctic",
-          "Nazca and South American",
-          "African and North American"
+          "Indian and Eurasian plates",
+          "Pacific and Antarctic plates",
+          "Nazca and South American plates",
+          "African and North American plates"
         ],
-        "explanation": "Continental collision shortened and thickened the crust. Continued convergence raised the mountain system."
+        "explanation": "The Indian Plate is still moving north, so the Himalayas are still rising."
       },
       "hi": {
-        "stem": "हिमालय मुख्यतः किन प्लेटों की टक्कर से बना?",
+        "stem": "हिमालय किन दो प्लेटों की टक्कर से बना?",
         "options": [
-          "भारतीय और यूरेशियाई",
-          "प्रशांत और अंटार्कटिक",
-          "नाज़्का और दक्षिण अमेरिकी",
-          "अफ्रीकी और उत्तरी अमेरिकी"
+          "भारतीय और यूरेशियाई प्लेट",
+          "प्रशांत और अंटार्कटिक प्लेट",
+          "नाज़्का और दक्षिण अमेरिकी प्लेट",
+          "अफ्रीकी और उत्तरी अमेरिकी प्लेट"
         ],
-        "explanation": "महाद्वीपीय टक्कर से भूपर्पटी सिकुड़कर मोटी हुई और पर्वत उठे। दोनों प्लेटों का अभिसरण पर्वतनिर्माण का कारण है।"
+        "explanation": "भारतीय प्लेट अब भी उत्तर की ओर खिसक रही है, इसलिए हिमालय अब भी ऊँचा हो रहा है।"
       },
       "pa": {
-        "stem": "ਹਿਮਾਲਿਆ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀਆਂ ਪਲੇਟਾਂ ਦੀ ਟੱਕਰ ਨਾਲ ਬਣਿਆ?",
+        "stem": "ਹਿਮਾਲਿਆ ਕਿਹੜੀਆਂ ਦੋ ਪਲੇਟਾਂ ਦੀ ਟੱਕਰ ਨਾਲ ਬਣਿਆ?",
         "options": [
-          "ਭਾਰਤੀ ਅਤੇ ਯੂਰੇਸ਼ੀਆਈ",
-          "ਪ੍ਰਸ਼ਾਂਤ ਅਤੇ ਅੰਟਾਰਕਟਿਕ",
-          "ਨਾਜ਼ਕਾ ਅਤੇ ਦੱਖਣੀ ਅਮਰੀਕੀ",
-          "ਅਫ਼ਰੀਕੀ ਅਤੇ ਉੱਤਰੀ ਅਮਰੀਕੀ"
+          "ਭਾਰਤੀ ਅਤੇ ਯੂਰੇਸ਼ੀਆਈ ਪਲੇਟ",
+          "ਪ੍ਰਸ਼ਾਂਤ ਅਤੇ ਅੰਟਾਰਕਟਿਕ ਪਲੇਟ",
+          "ਨਾਜ਼ਕਾ ਅਤੇ ਦੱਖਣੀ ਅਮਰੀਕੀ ਪਲੇਟ",
+          "ਅਫ਼ਰੀਕੀ ਅਤੇ ਉੱਤਰੀ ਅਮਰੀਕੀ ਪਲੇਟ"
         ],
-        "explanation": "ਮਹਾਂਦੀਪੀ ਟੱਕਰ ਨਾਲ ਭੂ-ਪੇਪੜੀ ਸੁੰਗੜ ਕੇ ਮੋਟੀ ਹੋਈ ਅਤੇ ਪਹਾੜ ਉੱਠੇ। ਦੋਵਾਂ ਪਲੇਟਾਂ ਦਾ ਮਿਲਣਾ ਪਹਾੜ ਬਣਨ ਦਾ ਕਾਰਨ ਹੈ।"
+        "explanation": "ਭਾਰਤੀ ਪਲੇਟ ਹੁਣ ਵੀ ਉੱਤਰ ਵੱਲ ਖਿਸਕ ਰਹੀ ਹੈ, ਇਸ ਲਈ ਹਿਮਾਲਿਆ ਹੁਣ ਵੀ ਉੱਚਾ ਹੋ ਰਿਹਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -509,38 +521,39 @@
     "objective": "andes-subduction",
     "difficulty": "Medium",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "Which plate descends beneath the South American Plate along much of the Andes?",
+        "stem": "The Andes Mountains were formed by the sinking of which plate under the South American Plate?",
         "options": [
-          "Nazca",
-          "Arabian",
-          "Indian",
-          "Eurasian"
+          "Nazca Plate",
+          "Arabian Plate",
+          "Indian Plate",
+          "Philippine Plate"
         ],
-        "explanation": "The oceanic Nazca Plate subducts beneath South America. This helps explain the Andean volcanic belt and nearby trench."
+        "explanation": "The Nazca Plate is an oceanic plate in the eastern Pacific."
       },
       "hi": {
-        "stem": "एंडीज के बड़े भाग के साथ दक्षिण अमेरिकी प्लेट के नीचे कौन-सी प्लेट उतरती है?",
+        "stem": "दक्षिण अमेरिकी प्लेट के नीचे किस प्लेट के धँसने से एंडीज पर्वत बना?",
         "options": [
-          "नाज़्का",
-          "अरबी",
-          "भारतीय",
-          "यूरेशियाई"
+          "नाज़्का प्लेट",
+          "अरब प्लेट",
+          "भारतीय प्लेट",
+          "फ़िलीपीन प्लेट"
         ],
-        "explanation": "महासागरीय नाज़्का प्लेट दक्षिण अमेरिका के नीचे जाती है। इससे एंडीज की ज्वालामुखीय पट्टी और निकट की खाई समझ आती है।"
+        "explanation": "नाज़्का प्लेट पूर्वी प्रशांत की महासागरीय प्लेट है।"
       },
       "pa": {
-        "stem": "ਐਂਡੀਜ਼ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਦੇ ਨਾਲ ਦੱਖਣੀ ਅਮਰੀਕੀ ਪਲੇਟ ਹੇਠਾਂ ਕਿਹੜੀ ਪਲੇਟ ਉਤਰਦੀ ਹੈ?",
+        "stem": "ਦੱਖਣੀ ਅਮਰੀਕੀ ਪਲੇਟ ਹੇਠਾਂ ਕਿਹੜੀ ਪਲੇਟ ਦੇ ਧਸਣ ਨਾਲ ਐਂਡੀਜ਼ ਪਹਾੜ ਬਣੇ?",
         "options": [
-          "ਨਾਜ਼ਕਾ",
-          "ਅਰਬੀ",
-          "ਭਾਰਤੀ",
-          "ਯੂਰੇਸ਼ੀਆਈ"
+          "ਨਾਜ਼ਕਾ ਪਲੇਟ",
+          "ਅਰਬੀ ਪਲੇਟ",
+          "ਭਾਰਤੀ ਪਲੇਟ",
+          "ਫਿਲੀਪੀਨ ਪਲੇਟ"
         ],
-        "explanation": "ਮਹਾਂਸਾਗਰੀ ਨਾਜ਼ਕਾ ਪਲੇਟ ਦੱਖਣੀ ਅਮਰੀਕਾ ਹੇਠਾਂ ਜਾਂਦੀ ਹੈ। ਇਸ ਨਾਲ ਐਂਡੀਜ਼ ਦੀ ਜਵਾਲਾਮੁਖੀ ਪੱਟੀ ਅਤੇ ਨੇੜਲੀ ਖਾਈ ਸਮਝ ਆਉਂਦੀ ਹੈ।"
+        "explanation": "ਨਾਜ਼ਕਾ ਪਲੇਟ ਪੂਰਬੀ ਪ੍ਰਸ਼ਾਂਤ ਦੀ ਮਹਾਂਸਾਗਰੀ ਪਲੇਟ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -551,38 +564,39 @@
     "objective": "san-andreas",
     "difficulty": "Medium",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "The San Andreas Fault is a well-known example of which boundary?",
+        "stem": "The San Andreas Fault is an example of which type of plate boundary?",
         "options": [
-          "Transform",
-          "Divergent",
-          "Oceanic subduction",
-          "Continental collision"
+          "Transform boundary",
+          "Divergent boundary",
+          "Convergent boundary",
+          "Collision boundary"
         ],
-        "explanation": "The Pacific and North American plates slide past one another along this fault system. This sideways motion generates earthquakes."
+        "explanation": "It is in California (USA), where the Pacific and North American plates slide past each other."
       },
       "hi": {
-        "stem": "सैन एंड्रियास भ्रंश किस सीमा का प्रसिद्ध उदाहरण है?",
+        "stem": "सैन एंड्रियास भ्रंश किस प्रकार की प्लेट सीमा का उदाहरण है?",
         "options": [
-          "रूपांतर",
-          "अपसारी",
-          "महासागरीय अधोगमन",
-          "महाद्वीपीय टक्कर"
+          "रूपांतर सीमा",
+          "अपसारी सीमा",
+          "अभिसारी सीमा",
+          "टक्कर सीमा"
         ],
-        "explanation": "इस भ्रंश तंत्र में प्रशांत और उत्तरी अमेरिकी प्लेटें पास से खिसकती हैं। पार्श्व गति से भूकंप आते हैं।"
+        "explanation": "यह कैलिफ़ोर्निया (अमेरिका) में है, जहाँ प्रशांत और उत्तरी अमेरिकी प्लेटें एक-दूसरे के साथ खिसकती हैं।"
       },
       "pa": {
-        "stem": "ਸੈਨ ਐਂਡਰੀਅਸ ਦਰਾਰ ਕਿਹੜੀ ਹੱਦ ਦੀ ਮਸ਼ਹੂਰ ਮਿਸਾਲ ਹੈ?",
+        "stem": "ਸੈਨ ਐਂਡਰੀਅਸ ਤਰੇੜ ਕਿਸ ਕਿਸਮ ਦੀ ਪਲੇਟ ਹੱਦ ਦੀ ਉਦਾਹਰਨ ਹੈ?",
         "options": [
-          "ਰੂਪਾਂਤਰ",
-          "ਅਪਸਾਰੀ",
-          "ਸਮੁੰਦਰੀ ਸਬਡਕਸ਼ਨ",
-          "ਮਹਾਂਦੀਪੀ ਟੱਕਰ"
+          "ਟਰਾਂਸਫਾਰਮ ਹੱਦ",
+          "ਅਪਸਾਰੀ ਹੱਦ",
+          "ਅਭਿਸਾਰੀ ਹੱਦ",
+          "ਟੱਕਰ ਵਾਲੀ ਹੱਦ"
         ],
-        "explanation": "ਇਸ ਦਰਾਰ ਤੰਤਰ ਵਿੱਚ ਪ੍ਰਸ਼ਾਂਤ ਅਤੇ ਉੱਤਰੀ ਅਮਰੀਕੀ ਪਲੇਟਾਂ ਕੋਲੋਂ ਖਿਸਕਦੀਆਂ ਹਨ। ਪਾਸੇ ਵਾਲੀ ਗਤੀ ਨਾਲ ਭੂਚਾਲ ਆਉਂਦੇ ਹਨ।"
+        "explanation": "ਇਹ ਕੈਲੀਫ਼ੋਰਨੀਆ (ਅਮਰੀਕਾ) ਵਿੱਚ ਹੈ, ਜਿੱਥੇ ਪ੍ਰਸ਼ਾਂਤ ਅਤੇ ਉੱਤਰੀ ਅਮਰੀਕੀ ਪਲੇਟਾਂ ਇੱਕ-ਦੂਜੀ ਦੇ ਨਾਲ-ਨਾਲ ਖਿਸਕਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -593,38 +607,39 @@
     "objective": "east-african-rift",
     "difficulty": "Medium",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "Which tectonic process is responsible for the East African Rift?",
+        "stem": "The East African Rift Valley has been formed by:",
         "options": [
-          "Continental stretching and rifting",
-          "Continental collision and folding",
-          "Oceanic subduction beneath a continent",
-          "Horizontal motion along a transform boundary"
+          "Plates moving apart",
+          "Plates colliding",
+          "One plate sinking under another",
+          "River erosion alone"
         ],
-        "explanation": "Extension thins the lithosphere and produces faults and rift valleys. Rifting can be an early stage in ocean-basin development."
+        "explanation": "The African Plate is slowly splitting here into two parts."
       },
       "hi": {
-        "stem": "पूर्वी अफ्रीकी भ्रंश घाटी का निर्माण किस विवर्तनिक प्रक्रिया से हुआ है?",
+        "stem": "पूर्वी अफ्रीका की भ्रंश घाटी किस कारण बनी?",
         "options": [
-          "महाद्वीपीय खिंचाव और दरार पड़ना",
-          "महाद्वीपीय टक्कर और वलन",
-          "महाद्वीप के नीचे महासागरीय प्लेट का अधोगमन",
-          "रूपांतर सीमा पर क्षैतिज गति"
+          "प्लेटों के दूर जाने से",
+          "प्लेटों की टक्कर से",
+          "एक प्लेट के दूसरी के नीचे धँसने से",
+          "केवल नदी के अपरदन से"
         ],
-        "explanation": "खिंचाव स्थलमंडल को पतला करके भ्रंश और दरार घाटियाँ बनाता है। यह महासागरीय बेसिन बनने का शुरुआती चरण हो सकता है।"
+        "explanation": "यहाँ अफ्रीकी प्लेट धीरे-धीरे दो भागों में बँट रही है।"
       },
       "pa": {
-        "stem": "ਪੂਰਬੀ ਅਫ਼ਰੀਕੀ ਰਿਫ਼ਟ ਘਾਟੀ ਕਿਹੜੀ ਟੈਕਟੋਨਿਕ ਪ੍ਰਕਿਰਿਆ ਨਾਲ ਬਣੀ ਹੈ?",
+        "stem": "ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਦੀ ਰਿਫ਼ਟ ਘਾਟੀ ਕਿਸ ਕਾਰਨ ਬਣੀ?",
         "options": [
-          "ਮਹਾਂਦੀਪ ਦਾ ਖਿੱਚਿਆ ਜਾਣਾ ਅਤੇ ਦਰਾੜ ਪੈਣਾ",
-          "ਮਹਾਂਦੀਪੀ ਟੱਕਰ ਅਤੇ ਵਲਨ",
-          "ਮਹਾਂਦੀਪ ਹੇਠਾਂ ਸਮੁੰਦਰੀ ਪਲੇਟ ਦਾ ਉਤਰਨਾ",
-          "ਰੂਪਾਂਤਰ ਹੱਦ ਉੱਤੇ ਖਿਤਿਜੀ ਗਤੀ"
+          "ਪਲੇਟਾਂ ਦੇ ਦੂਰ ਜਾਣ ਕਾਰਨ",
+          "ਪਲੇਟਾਂ ਦੀ ਟੱਕਰ ਕਾਰਨ",
+          "ਇੱਕ ਪਲੇਟ ਦੇ ਦੂਜੀ ਹੇਠਾਂ ਧਸਣ ਕਾਰਨ",
+          "ਸਿਰਫ਼ ਦਰਿਆ ਦੇ ਖੋਰ ਕਾਰਨ"
         ],
-        "explanation": "ਖਿੱਚ ਥਲ-ਮੰਡਲ ਨੂੰ ਪਤਲਾ ਕਰਕੇ ਦਰਾਰਾਂ ਅਤੇ ਰਿਫ਼ਟ ਘਾਟੀਆਂ ਬਣਾਉਂਦੀ ਹੈ। ਇਹ ਮਹਾਂਸਾਗਰੀ ਬੇਸਿਨ ਬਣਨ ਦਾ ਸ਼ੁਰੂਆਤੀ ਪੜਾਅ ਹੋ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਇੱਥੇ ਅਫ਼ਰੀਕੀ ਪਲੇਟ ਹੌਲੀ-ਹੌਲੀ ਦੋ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡੀ ਜਾ ਰਹੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -635,38 +650,39 @@
     "objective": "island-arc",
     "difficulty": "Medium",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "Which pair of features commonly develops where two oceanic plates converge?",
+        "stem": "When two oceanic plates collide, which features are formed?",
         "options": [
-          "Trench and volcanic island arc",
-          "Mid-ocean ridge and rift valley",
-          "Fold mountains and continental plateau",
-          "Transform fault and spreading ridge"
+          "Trench and volcanic islands",
+          "Rift valley and lakes",
+          "Mid-ocean ridge",
+          "Plateau and desert"
         ],
-        "explanation": "One oceanic plate descends beneath another. Subduction creates a trench and can generate an arc of volcanic islands."
+        "explanation": "The older, denser plate sinks. The islands of Japan and the Philippines were formed in this way."
       },
       "hi": {
-        "stem": "दो महासागरीय प्लेटों के अभिसरण पर सामान्यतः कौन-सा स्थलरूप युग्म बनता है?",
+        "stem": "दो महासागरीय प्लेटों के टकराने पर क्या बनता है?",
         "options": [
-          "महासागरीय गर्त और ज्वालामुखीय द्वीप चाप",
-          "मध्य-महासागरीय कटक और भ्रंश घाटी",
-          "वलित पर्वत और महाद्वीपीय पठार",
-          "रूपांतर भ्रंश और प्रसारी कटक"
+          "खाई और ज्वालामुखीय द्वीप",
+          "भ्रंश घाटी और झीलें",
+          "मध्य-महासागरीय कटक",
+          "पठार और मरुस्थल"
         ],
-        "explanation": "एक महासागरीय प्लेट दूसरी के नीचे उतरती है। इससे खाई और ज्वालामुखीय द्वीपों का चाप बन सकता है।"
+        "explanation": "अधिक पुरानी और घनी प्लेट नीचे धँसती है। जापान और फ़िलीपींस के द्वीप इसी तरह बने।"
       },
       "pa": {
-        "stem": "ਦੋ ਸਮੁੰਦਰੀ ਪਲੇਟਾਂ ਦੇ ਟਕਰਾਉਣ ਵਾਲੇ ਖੇਤਰ ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜੇ ਦੋ ਭੂ-ਰੂਪ ਬਣਦੇ ਹਨ?",
+        "stem": "ਦੋ ਮਹਾਂਸਾਗਰੀ ਪਲੇਟਾਂ ਦੇ ਟਕਰਾਉਣ ’ਤੇ ਕੀ ਬਣਦਾ ਹੈ?",
         "options": [
-          "ਸਮੁੰਦਰੀ ਖਾਈ ਅਤੇ ਜਵਾਲਾਮੁਖੀ ਟਾਪੂ ਚਾਪ",
-          "ਮੱਧ-ਸਮੁੰਦਰੀ ਕਟਕ ਅਤੇ ਰਿਫ਼ਟ ਘਾਟੀ",
-          "ਵਲਿਤ ਪਹਾੜ ਅਤੇ ਮਹਾਂਦੀਪੀ ਪਠਾਰ",
-          "ਰੂਪਾਂਤਰ ਭ੍ਰੰਸ਼ ਅਤੇ ਫੈਲਾਅ ਵਾਲਾ ਕਟਕ"
+          "ਖਾਈ ਅਤੇ ਜਵਾਲਾਮੁਖੀ ਟਾਪੂ",
+          "ਰਿਫ਼ਟ ਘਾਟੀ ਅਤੇ ਝੀਲਾਂ",
+          "ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਪਹਾੜੀ ਲੜੀ",
+          "ਪਠਾਰ ਅਤੇ ਮਾਰੂਥਲ"
         ],
-        "explanation": "ਇੱਕ ਮਹਾਂਸਾਗਰੀ ਪਲੇਟ ਦੂਜੀ ਹੇਠਾਂ ਉਤਰਦੀ ਹੈ। ਇਸ ਨਾਲ ਖਾਈ ਅਤੇ ਜਵਾਲਾਮੁਖੀ ਟਾਪੂਆਂ ਦਾ ਚਾਪ ਬਣ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਵੱਧ ਪੁਰਾਣੀ ਅਤੇ ਸੰਘਣੀ ਪਲੇਟ ਹੇਠਾਂ ਧਸਦੀ ਹੈ। ਜਪਾਨ ਅਤੇ ਫਿਲੀਪੀਨਜ਼ ਦੇ ਟਾਪੂ ਇਸੇ ਤਰ੍ਹਾਂ ਬਣੇ।"
       }
     },
     "correctIndex": 0
@@ -677,38 +693,39 @@
     "objective": "hotspot",
     "difficulty": "Medium",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "The formation of the Hawaiian island chain is mainly attributed to:",
+        "stem": "The Hawaiian Islands were formed by:",
         "options": [
-          "A plate moving over a hotspot",
-          "Collision between two continental plates",
-          "Subduction at an oceanic trench",
-          "Spreading along a mid-ocean ridge"
+          "Volcanic activity over a hotspot",
+          "Collision of two continents",
+          "Deposition by rivers",
+          "Coral growth alone"
         ],
-        "explanation": "Hotspot volcanism can occur within a plate. Therefore not every volcano marks a plate boundary."
+        "explanation": "The Pacific Plate moves over a fixed hotspot, so a chain of islands has formed."
       },
       "hi": {
-        "stem": "हवाई द्वीप शृंखला के निर्माण का मुख्य कारण है:",
+        "stem": "हवाई द्वीप किस कारण बने?",
         "options": [
-          "हॉटस्पॉट के ऊपर प्लेट की गति",
-          "दो महाद्वीपीय प्लेटों की टक्कर",
-          "महासागरीय गर्त पर अधोगमन",
-          "मध्य-महासागरीय कटक पर प्रसरण"
+          "हॉटस्पॉट पर ज्वालामुखी क्रिया से",
+          "दो महाद्वीपों की टक्कर से",
+          "नदियों के निक्षेपण से",
+          "केवल प्रवाल के बढ़ने से"
         ],
-        "explanation": "तप्त स्थल का ज्वालामुखी प्लेट के भीतर भी हो सकता है। इसलिए हर ज्वालामुखी प्लेट सीमा नहीं दर्शाता।"
+        "explanation": "प्रशांत प्लेट एक स्थिर हॉटस्पॉट के ऊपर से खिसकती है, इसलिए द्वीपों की शृंखला बन गई।"
       },
       "pa": {
-        "stem": "ਹਵਾਈ ਟਾਪੂ ਲੜੀ ਦੇ ਬਣਨ ਦਾ ਮੁੱਖ ਕਾਰਨ ਹੈ:",
+        "stem": "ਹਵਾਈ ਟਾਪੂ ਕਿਸ ਕਾਰਨ ਬਣੇ?",
         "options": [
-          "ਹੌਟਸਪੌਟ ਦੇ ਉੱਪਰ ਪਲੇਟ ਦੀ ਗਤੀ",
-          "ਦੋ ਮਹਾਂਦੀਪੀ ਪਲੇਟਾਂ ਦੀ ਟੱਕਰ",
-          "ਸਮੁੰਦਰੀ ਖਾਈ ਉੱਤੇ ਹੇਠਾਂ ਉਤਰਨਾ",
-          "ਮੱਧ-ਸਮੁੰਦਰੀ ਕਟਕ ਉੱਤੇ ਫੈਲਾਅ"
+          "ਹੌਟਸਪੌਟ ਉੱਤੇ ਜਵਾਲਾਮੁਖੀ ਕਿਰਿਆ ਕਾਰਨ",
+          "ਦੋ ਮਹਾਂਦੀਪਾਂ ਦੀ ਟੱਕਰ ਕਾਰਨ",
+          "ਦਰਿਆਵਾਂ ਦੀ ਤਲਛੱਟ ਜੰਮਣ ਕਾਰਨ",
+          "ਸਿਰਫ਼ ਮੂੰਗੇ ਦੇ ਵਧਣ ਕਾਰਨ"
         ],
-        "explanation": "ਤਪਤ ਕੇਂਦਰ ਵਾਲਾ ਜਵਾਲਾਮੁਖੀ ਪਲੇਟ ਦੇ ਅੰਦਰ ਵੀ ਹੋ ਸਕਦਾ ਹੈ। ਇਸ ਲਈ ਹਰ ਜਵਾਲਾਮੁਖੀ ਪਲੇਟ ਦੀ ਹੱਦ ਨਹੀਂ ਦੱਸਦਾ।"
+        "explanation": "ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ ਇੱਕ ਸਥਿਰ ਹੌਟਸਪੌਟ ਦੇ ਉੱਪਰੋਂ ਖਿਸਕਦੀ ਹੈ, ਇਸ ਲਈ ਟਾਪੂਆਂ ਦੀ ਲੜੀ ਬਣ ਗਈ।"
       }
     },
     "correctIndex": 0
@@ -719,38 +736,39 @@
     "objective": "ring-of-fire",
     "difficulty": "Easy",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "The 'Ring of Fire' is mainly found around which ocean?",
+        "stem": "The 'Ring of Fire' is found around which ocean?",
         "options": [
-          "Pacific",
-          "Atlantic",
-          "Arctic",
-          "Southern"
+          "Pacific Ocean",
+          "Atlantic Ocean",
+          "Arctic Ocean",
+          "Southern Ocean"
         ],
-        "explanation": "Many active plate boundaries surround the Pacific. Numerous earthquakes and volcanoes occur along these margins."
+        "explanation": "Most of the world's earthquakes and active volcanoes occur in this belt."
       },
       "hi": {
-        "stem": "‘अग्नि वलय’ मुख्यतः किस महासागर के चारों ओर है?",
+        "stem": "‘अग्नि वलय’ किस महासागर के चारों ओर है?",
         "options": [
-          "प्रशांत",
-          "अटलांटिक",
-          "आर्कटिक",
-          "दक्षिणी"
+          "प्रशांत महासागर",
+          "अटलांटिक महासागर",
+          "आर्कटिक महासागर",
+          "दक्षिणी महासागर"
         ],
-        "explanation": "प्रशांत के आसपास अनेक सक्रिय प्लेट सीमाएँ हैं। इन किनारों पर बहुत से भूकंप और ज्वालामुखी होते हैं।"
+        "explanation": "विश्व के अधिकतर भूकंप और सक्रिय ज्वालामुखी इसी पट्टी में आते हैं।"
       },
       "pa": {
-        "stem": "‘ਅੱਗ ਦਾ ਘੇਰਾ’ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਹੜੇ ਮਹਾਂਸਾਗਰ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਹੈ?",
+        "stem": "‘ਅੱਗ ਦਾ ਘੇਰਾ’ ਕਿਹੜੇ ਮਹਾਂਸਾਗਰ ਦੁਆਲੇ ਹੈ?",
         "options": [
-          "ਪ੍ਰਸ਼ਾਂਤ",
-          "ਅਟਲਾਂਟਿਕ",
-          "ਆਰਕਟਿਕ",
-          "ਦੱਖਣੀ"
+          "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ",
+          "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ",
+          "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ",
+          "ਦੱਖਣੀ ਮਹਾਂਸਾਗਰ"
         ],
-        "explanation": "ਪ੍ਰਸ਼ਾਂਤ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਕਈ ਸਰਗਰਮ ਪਲੇਟ ਹੱਦਾਂ ਹਨ। ਇਨ੍ਹਾਂ ਕਿਨਾਰਿਆਂ ਉੱਤੇ ਬਹੁਤ ਸਾਰੇ ਭੂਚਾਲ ਅਤੇ ਜਵਾਲਾਮੁਖੀ ਹੁੰਦੇ ਹਨ।"
+        "explanation": "ਦੁਨੀਆ ਦੇ ਜ਼ਿਆਦਾਤਰ ਭੂਚਾਲ ਅਤੇ ਸਰਗਰਮ ਜਵਾਲਾਮੁਖੀ ਇਸੇ ਪੱਟੀ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -758,41 +776,42 @@
   {
     "id": "WGE-001-CP005-Q019",
     "cpId": "WGE-001-CP005",
-    "objective": "plate-continent-distinction",
+    "objective": "fossil-evidence-reason",
     "difficulty": "Hard",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "Which statement about continents and tectonic plates is correct?",
+        "stem": "Assertion (A): Fossils of the ancient reptile Mesosaurus are found in both South America and southern Africa.\nReason (R): South America and Africa were once joined together.",
         "options": [
-          "Their boundaries need not coincide",
-          "Every continent is exactly one plate",
-          "Every plate contains only oceanic crust",
-          "Continents move independently through fixed oceanic crust"
+          "Both A and R are true, and R explains A",
+          "Both A and R are true, but R does not explain A",
+          "A is true, but R is false",
+          "A is false, but R is true"
         ],
-        "explanation": "Continents are carried within lithospheric plates. Plate boundaries may lie on land or beneath oceans."
+        "explanation": "Mesosaurus was a small reptile of shallow water and could not have crossed the Atlantic Ocean."
       },
       "hi": {
-        "stem": "महाद्वीपों और विवर्तनिक प्लेटों के बारे में कौन-सा कथन सही है?",
+        "stem": "अभिकथन (A): प्राचीन सरीसृप मेसोसॉरस के जीवाश्म दक्षिण अमेरिका और दक्षिणी अफ्रीका दोनों में मिलते हैं।\nकारण (R): दक्षिण अमेरिका और अफ्रीका कभी आपस में जुड़े हुए थे।",
         "options": [
-          "इनकी सीमाएँ समान होना जरूरी नहीं",
-          "हर महाद्वीप ठीक एक प्लेट है",
-          "हर प्लेट में केवल महासागरीय भूपर्पटी है",
-          "महाद्वीप स्थिर महासागरीय भूपर्पटी में स्वतंत्र चलते हैं"
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A सही है, पर R ग़लत है",
+          "A ग़लत है, पर R सही है"
         ],
-        "explanation": "महाद्वीप स्थलमंडलीय प्लेटों के साथ चलते हैं। प्लेट सीमाएँ स्थल पर या महासागर के नीचे हो सकती हैं।"
+        "explanation": "मेसोसॉरस उथले पानी का छोटा सरीसृप था। वह अटलांटिक महासागर पार नहीं कर सकता था।"
       },
       "pa": {
-        "stem": "ਮਹਾਂਦੀਪਾਂ ਅਤੇ ਟੈਕਟੋਨਿਕ ਪਲੇਟਾਂ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+        "stem": "ਕਥਨ (A): ਪ੍ਰਾਚੀਨ ਰੀਂਗਣ ਵਾਲੇ ਜੀਵ ਮੈਸੋਸੌਰਸ ਦੇ ਪਥਰਾਟ ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਦੋਵਾਂ ਵਿੱਚ ਮਿਲਦੇ ਹਨ।\nਕਾਰਨ (R): ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਅਫ਼ਰੀਕਾ ਕਦੇ ਆਪਸ ਵਿੱਚ ਜੁੜੇ ਹੋਏ ਸਨ।",
         "options": [
-          "ਇਨ੍ਹਾਂ ਦੀਆਂ ਹੱਦਾਂ ਇੱਕੋ ਹੋਣੀਆਂ ਲਾਜ਼ਮੀ ਨਹੀਂ",
-          "ਹਰ ਮਹਾਂਦੀਪ ਬਿਲਕੁਲ ਇੱਕ ਪਲੇਟ ਹੈ",
-          "ਹਰ ਪਲੇਟ ਵਿੱਚ ਕੇਵਲ ਮਹਾਂਸਾਗਰੀ ਭੂ-ਪੇਪੜੀ ਹੈ",
-          "ਮਹਾਂਦੀਪ ਅਡੋਲ ਮਹਾਂਸਾਗਰੀ ਭੂ-ਪੇਪੜੀ ਵਿੱਚ ਸੁਤੰਤਰ ਚੱਲਦੇ ਹਨ"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
         ],
-        "explanation": "ਮਹਾਂਦੀਪ ਥਲ-ਮੰਡਲੀ ਪਲੇਟਾਂ ਨਾਲ ਚੱਲਦੇ ਹਨ। ਪਲੇਟਾਂ ਦੀਆਂ ਹੱਦਾਂ ਥਲ ਉੱਤੇ ਜਾਂ ਮਹਾਂਸਾਗਰ ਹੇਠਾਂ ਹੋ ਸਕਦੀਆਂ ਹਨ।"
+        "explanation": "ਮੈਸੋਸੌਰਸ ਘੱਟ ਡੂੰਘੇ ਪਾਣੀ ਦਾ ਛੋਟਾ ਜੀਵ ਸੀ। ਉਹ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਪਾਰ ਨਹੀਂ ਕਰ ਸਕਦਾ ਸੀ।"
       }
     },
     "correctIndex": 0
@@ -803,38 +822,39 @@
     "objective": "plate-speed",
     "difficulty": "Easy",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "The movement of tectonic plates is generally of the order of:",
+        "stem": "Tectonic plates generally move at a speed of a few:",
         "options": [
           "Centimetres per year",
-          "Millimetres per century",
           "Metres per day",
-          "Kilometres per year"
+          "Kilometres per year",
+          "Metres per month"
         ],
-        "explanation": "Plate motion is slow on human timescales but accumulates over millions of years. Satellite measurements can detect it."
+        "explanation": "The movement is slow, but it shifts continents by thousands of kilometres over millions of years."
       },
       "hi": {
-        "stem": "विवर्तनिक प्लेटों की गति सामान्यतः किस परिमाण की होती है?",
+        "stem": "विवर्तनिक प्लेटें सामान्यतः किस गति से खिसकती हैं?",
         "options": [
-          "सेंटीमीटर प्रति वर्ष",
-          "मिलीमीटर प्रति शताब्दी",
-          "मीटर प्रति दिन",
-          "किलोमीटर प्रति वर्ष"
+          "कुछ सेंटीमीटर प्रति वर्ष",
+          "कुछ मीटर प्रति दिन",
+          "कुछ किलोमीटर प्रति वर्ष",
+          "कुछ मीटर प्रति माह"
         ],
-        "explanation": "मानवीय समय में प्लेट गति धीमी है, पर लाखों वर्षों में बड़ा बदलाव करती है। उपग्रह मापन इसे पकड़ सकते हैं।"
+        "explanation": "यह गति धीमी है, पर लाखों वर्षों में महाद्वीप हज़ारों किलोमीटर खिसक जाते हैं।"
       },
       "pa": {
-        "stem": "ਟੈਕਟੋਨਿਕ ਪਲੇਟਾਂ ਦੀ ਗਤੀ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸ ਪੱਧਰ ਦੀ ਹੁੰਦੀ ਹੈ?",
+        "stem": "ਟੈਕਟੋਨਿਕ ਪਲੇਟਾਂ ਆਮ ਤੌਰ ’ਤੇ ਕਿਸ ਗਤੀ ਨਾਲ ਖਿਸਕਦੀਆਂ ਹਨ?",
         "options": [
-          "ਸੈਂਟੀਮੀਟਰ ਪ੍ਰਤੀ ਸਾਲ",
-          "ਮਿਲੀਮੀਟਰ ਪ੍ਰਤੀ ਸਦੀ",
-          "ਮੀਟਰ ਪ੍ਰਤੀ ਦਿਨ",
-          "ਕਿਲੋਮੀਟਰ ਪ੍ਰਤੀ ਸਾਲ"
+          "ਕੁਝ ਸੈਂਟੀਮੀਟਰ ਪ੍ਰਤੀ ਸਾਲ",
+          "ਕੁਝ ਮੀਟਰ ਪ੍ਰਤੀ ਦਿਨ",
+          "ਕੁਝ ਕਿਲੋਮੀਟਰ ਪ੍ਰਤੀ ਸਾਲ",
+          "ਕੁਝ ਮੀਟਰ ਪ੍ਰਤੀ ਮਹੀਨਾ"
         ],
-        "explanation": "ਮਨੁੱਖੀ ਸਮੇਂ ਵਿੱਚ ਪਲੇਟ ਗਤੀ ਹੌਲੀ ਹੈ ਪਰ ਲੱਖਾਂ ਸਾਲਾਂ ਵਿੱਚ ਵੱਡਾ ਬਦਲਾਅ ਕਰਦੀ ਹੈ। ਉਪਗ੍ਰਹਿ ਮਾਪ ਇਸ ਨੂੰ ਪਤਾ ਕਰ ਸਕਦੇ ਹਨ।"
+        "explanation": "ਇਹ ਗਤੀ ਹੌਲੀ ਹੈ, ਪਰ ਲੱਖਾਂ ਸਾਲਾਂ ਵਿੱਚ ਮਹਾਂਦੀਪ ਹਜ਼ਾਰਾਂ ਕਿਲੋਮੀਟਰ ਖਿਸਕ ਜਾਂਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -842,41 +862,42 @@
   {
     "id": "WGE-001-CP005-Q021",
     "cpId": "WGE-001-CP005",
-    "objective": "slab-pull",
+    "objective": "convection-current-author",
     "difficulty": "Medium",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "What causes slab pull at a subduction zone?",
+        "stem": "Who first explained the movement of continents by convection currents in the mantle?",
         "options": [
-          "The weight of the cold, dense descending slab",
-          "Pressure exerted by ocean currents on the plate",
-          "Thermal expansion of the descending slab",
-          "Friction from winds over the plate surface"
+          "Arthur Holmes",
+          "Alfred Wegener",
+          "Harry Hess",
+          "Isaac Newton"
         ],
-        "explanation": "A dense descending slab exerts slab pull on the rest of the plate. Plate movement involves several interacting forces."
+        "explanation": "Holmes suggested around 1930 that heat from radioactive elements sets the mantle in slow motion."
       },
       "hi": {
-        "stem": "अधोगमन क्षेत्र में स्लैब पुल का कारण क्या है?",
+        "stem": "मैंटल की संवहन धाराओं से महाद्वीपों की गति किसने समझाई?",
         "options": [
-          "ठंडी और सघन, नीचे उतरती प्लेट का भार",
-          "प्लेट पर महासागरीय धाराओं का दाब",
-          "नीचे उतरती प्लेट का तापीय प्रसार",
-          "प्लेट की सतह पर हवाओं का घर्षण"
+          "आर्थर होम्स",
+          "अल्फ्रेड वेगनर",
+          "हैरी हेस",
+          "आइज़क न्यूटन"
         ],
-        "explanation": "घनी उतरती प्लेट बाकी भाग पर खिंचाव डालती है। प्लेट गति में कई बल मिलकर काम करते हैं।"
+        "explanation": "होम्स ने 1930 के आसपास बताया कि रेडियोधर्मी तत्वों की गर्मी से मैंटल में धीमी गति पैदा होती है।"
       },
       "pa": {
-        "stem": "ਸਬਡਕਸ਼ਨ ਖੇਤਰ ਵਿੱਚ ਸਲੈਬ ਪੁੱਲ ਦਾ ਕਾਰਨ ਕੀ ਹੈ?",
+        "stem": "ਮੈਂਟਲ ਦੀਆਂ ਸੰਵਹਿਣੀ ਧਾਰਾਵਾਂ ਨਾਲ ਮਹਾਂਦੀਪਾਂ ਦੀ ਗਤੀ ਕਿਸ ਨੇ ਸਮਝਾਈ?",
         "options": [
-          "ਠੰਢੀ ਅਤੇ ਸੰਘਣੀ, ਹੇਠਾਂ ਉਤਰਦੀ ਪਲੇਟ ਦਾ ਭਾਰ",
-          "ਪਲੇਟ ਉੱਤੇ ਸਮੁੰਦਰੀ ਧਾਰਾਵਾਂ ਦਾ ਦਬਾਅ",
-          "ਹੇਠਾਂ ਉਤਰਦੀ ਪਲੇਟ ਦਾ ਗਰਮੀ ਨਾਲ ਫੈਲਣਾ",
-          "ਪਲੇਟ ਦੀ ਸਤਹ ਉੱਤੇ ਹਵਾਵਾਂ ਦੀ ਰਗੜ"
+          "ਆਰਥਰ ਹੋਮਜ਼",
+          "ਅਲਫ਼ਰੈੱਡ ਵੈਗਨਰ",
+          "ਹੈਰੀ ਹੈੱਸ",
+          "ਆਈਜ਼ਕ ਨਿਊਟਨ"
         ],
-        "explanation": "ਸੰਘਣੀ ਹੇਠਾਂ ਜਾਂਦੀ ਪਲੇਟ ਬਾਕੀ ਹਿੱਸੇ ਉੱਤੇ ਖਿੱਚ ਪਾਉਂਦੀ ਹੈ। ਪਲੇਟ ਗਤੀ ਵਿੱਚ ਕਈ ਬਲ ਮਿਲਕੇ ਕੰਮ ਕਰਦੇ ਹਨ।"
+        "explanation": "ਹੋਮਜ਼ ਨੇ 1930 ਦੇ ਨੇੜੇ ਦੱਸਿਆ ਕਿ ਰੇਡੀਓਐਕਟਿਵ ਤੱਤਾਂ ਦੀ ਗਰਮੀ ਨਾਲ ਮੈਂਟਲ ਵਿੱਚ ਹੌਲੀ ਗਤੀ ਪੈਦਾ ਹੁੰਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -884,41 +905,42 @@
   {
     "id": "WGE-001-CP005-Q022",
     "cpId": "WGE-001-CP005",
-    "objective": "boundary-comparison",
+    "objective": "plate-boundary-statements",
     "difficulty": "Hard",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "Which option correctly matches plate boundaries with their relative motions?",
+        "stem": "Consider the following statements:\nI. New crust is formed at a divergent boundary.\nII. Plates slide past each other at a convergent boundary.\nIII. Crust is destroyed at a transform boundary.\nHow many of the above statements are correct?",
         "options": [
-          "Divergent—apart; convergent—together; transform—past each other",
-          "Divergent—together; convergent—apart; transform—past each other",
-          "Divergent—apart; convergent—past each other; transform—together",
-          "Divergent—past each other; convergent—together; transform—apart"
+          "Only one",
+          "Only two",
+          "All three",
+          "None"
         ],
-        "explanation": "The three types are classified by relative plate movement. This motion controls their characteristic landforms and hazards."
+        "explanation": "Statements II and III are wrong. Plates move towards each other at a convergent boundary, and crust is destroyed there. They slide past each other at a transform boundary."
       },
       "hi": {
-        "stem": "किस विकल्प में प्लेट सीमाओं और उनकी सापेक्ष गतियों का मिलान सही है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. अपसारी सीमा पर नई भूपर्पटी बनती है।\nII. अभिसारी सीमा पर प्लेटें एक-दूसरे के साथ क्षैतिज दिशा में खिसकती हैं।\nIII. रूपांतर सीमा पर भूपर्पटी नष्ट होती है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "अपसारी—दूर; अभिसारी—पास; रूपांतर—एक-दूसरे के पास से",
-          "अपसारी—पास; अभिसारी—दूर; रूपांतर—एक-दूसरे के पास से",
-          "अपसारी—दूर; अभिसारी—एक-दूसरे के पास से; रूपांतर—पास",
-          "अपसारी—एक-दूसरे के पास से; अभिसारी—पास; रूपांतर—दूर"
+          "केवल एक",
+          "केवल दो",
+          "तीनों",
+          "कोई नहीं"
         ],
-        "explanation": "तीनों प्रकार सापेक्ष प्लेट गति पर आधारित हैं। यही गति उनकी स्थलाकृतियों और खतरों को प्रभावित करती है।"
+        "explanation": "कथन II और III ग़लत हैं। अभिसारी सीमा पर प्लेटें एक-दूसरे की ओर आती हैं और वहीं भूपर्पटी नष्ट होती है। एक-दूसरे के साथ वे रूपांतर सीमा पर खिसकती हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਪਲੇਟਾਂ ਦੀਆਂ ਹੱਦਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸਾਪੇਖ ਗਤੀਆਂ ਦਾ ਮਿਲਾਣ ਸਹੀ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਅਪਸਾਰੀ ਹੱਦ ਉੱਤੇ ਨਵੀਂ ਭੂ-ਪੇਪੜੀ ਬਣਦੀ ਹੈ।\nII. ਅਭਿਸਾਰੀ ਹੱਦ ਉੱਤੇ ਪਲੇਟਾਂ ਇੱਕ-ਦੂਜੀ ਦੇ ਨਾਲ-ਨਾਲ ਲੇਟਵੀਂ ਦਿਸ਼ਾ ਵਿੱਚ ਖਿਸਕਦੀਆਂ ਹਨ।\nIII. ਟਰਾਂਸਫਾਰਮ ਹੱਦ ਉੱਤੇ ਭੂ-ਪੇਪੜੀ ਨਸ਼ਟ ਹੁੰਦੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਅਪਸਾਰੀ—ਦੂਰ; ਅਭਿਸਾਰੀ—ਨੇੜੇ; ਰੂਪਾਂਤਰ—ਇੱਕ-ਦੂਜੇ ਦੇ ਕੋਲੋਂ",
-          "ਅਪਸਾਰੀ—ਨੇੜੇ; ਅਭਿਸਾਰੀ—ਦੂਰ; ਰੂਪਾਂਤਰ—ਇੱਕ-ਦੂਜੇ ਦੇ ਕੋਲੋਂ",
-          "ਅਪਸਾਰੀ—ਦੂਰ; ਅਭਿਸਾਰੀ—ਇੱਕ-ਦੂਜੇ ਦੇ ਕੋਲੋਂ; ਰੂਪਾਂਤਰ—ਨੇੜੇ",
-          "ਅਪਸਾਰੀ—ਇੱਕ-ਦੂਜੇ ਦੇ ਕੋਲੋਂ; ਅਭਿਸਾਰੀ—ਨੇੜੇ; ਰੂਪਾਂਤਰ—ਦੂਰ"
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਤਿੰਨੇ ਕਿਸਮਾਂ ਪਲੇਟਾਂ ਦੀ ਆਪਸੀ ਗਤੀ ਉੱਤੇ ਆਧਾਰਿਤ ਹਨ। ਇਹ ਗਤੀ ਉਨ੍ਹਾਂ ਦੀਆਂ ਭੂ-ਆਕ੍ਰਿਤੀਆਂ ਅਤੇ ਖ਼ਤਰਿਆਂ ਉੱਤੇ ਅਸਰ ਪਾਉਂਦੀ ਹੈ।"
+        "explanation": "ਕਥਨ II ਅਤੇ III ਗ਼ਲਤ ਹਨ। ਅਭਿਸਾਰੀ ਹੱਦ ਉੱਤੇ ਪਲੇਟਾਂ ਇੱਕ-ਦੂਜੇ ਵੱਲ ਆਉਂਦੀਆਂ ਹਨ ਅਤੇ ਉੱਥੇ ਹੀ ਭੂ-ਪੇਪੜੀ ਨਸ਼ਟ ਹੁੰਦੀ ਹੈ। ਨਾਲ-ਨਾਲ ਉਹ ਟਰਾਂਸਫਾਰਮ ਹੱਦ ਉੱਤੇ ਖਿਸਕਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -926,41 +948,42 @@
   {
     "id": "WGE-001-CP005-Q023",
     "cpId": "WGE-001-CP005",
-    "objective": "ridge-trench-balance",
+    "objective": "theory-chronology",
     "difficulty": "Hard",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "New oceanic crust forms at spreading ridges. Which process prevents a corresponding continuous increase in Earth's surface area?",
+        "stem": "Which is the correct order in which these ideas were proposed?",
         "options": [
-          "Recycling of old oceanic lithosphere at subduction zones",
-          "Accumulation of river sediment on the sea floor",
-          "Cooling of continental crust at mountain tops",
-          "Horizontal sliding along transform faults alone"
+          "Continental drift → Convection currents → Sea-floor spreading → Plate tectonics",
+          "Plate tectonics → Continental drift → Sea-floor spreading → Convection currents",
+          "Convection currents → Continental drift → Plate tectonics → Sea-floor spreading",
+          "Sea-floor spreading → Plate tectonics → Continental drift → Convection currents"
         ],
-        "explanation": "Creation at spreading ridges is balanced over time by recycling at subduction zones. Plates are parts of a renewing lithospheric system."
+        "explanation": "Wegener's drift theory came in 1912, Holmes's convection idea around 1930, Hess's sea-floor spreading in the early 1960s and plate tectonics in 1967."
       },
       "hi": {
-        "stem": "प्रसारी कटकों पर नई महासागरीय भूपर्पटी बनती है। कौन-सी प्रक्रिया पृथ्वी के सतही क्षेत्रफल को उसी अनुपात में लगातार बढ़ने से रोकती है?",
+        "stem": "इन विचारों के प्रस्तुत होने का सही क्रम कौन-सा है?",
         "options": [
-          "अधोगमन क्षेत्रों में पुरानी महासागरीय स्थलमंडलीय प्लेट का पुनर्चक्रण",
-          "समुद्र-तल पर नदी की तलछट का जमाव",
-          "पर्वत शिखरों पर महाद्वीपीय भूपर्पटी का ठंडा होना",
-          "केवल रूपांतर भ्रंशों पर क्षैतिज खिसकना"
+          "महाद्वीपीय विस्थापन → संवहन धाराएँ → समुद्र-तल प्रसरण → प्लेट विवर्तनिकी",
+          "प्लेट विवर्तनिकी → महाद्वीपीय विस्थापन → समुद्र-तल प्रसरण → संवहन धाराएँ",
+          "संवहन धाराएँ → महाद्वीपीय विस्थापन → प्लेट विवर्तनिकी → समुद्र-तल प्रसरण",
+          "समुद्र-तल प्रसरण → प्लेट विवर्तनिकी → महाद्वीपीय विस्थापन → संवहन धाराएँ"
         ],
-        "explanation": "फैलाव कटक पर निर्माण का लंबे समय में अधोगमन से संतुलन होता है। स्थलमंडल का पदार्थ पुनर्चक्रित होता रहता है।"
+        "explanation": "वेगनर का सिद्धांत 1912 में, होम्स का संवहन विचार 1930 के आसपास, हेस का समुद्र-तल प्रसरण 1960 के दशक की शुरुआत में और प्लेट विवर्तनिकी 1967 में आई।"
       },
       "pa": {
-        "stem": "ਫੈਲਾਅ ਵਾਲੇ ਕਟਕਾਂ ਉੱਤੇ ਨਵੀਂ ਸਮੁੰਦਰੀ ਭੂ-ਪੇਪੜੀ ਬਣਦੀ ਹੈ। ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਧਰਤੀ ਦਾ ਸਤਹੀ ਖੇਤਰਫਲ ਉਸੇ ਅਨੁਪਾਤ ਵਿੱਚ ਲਗਾਤਾਰ ਵਧਣ ਤੋਂ ਰੋਕਦੀ ਹੈ?",
+        "stem": "ਇਹਨਾਂ ਵਿਚਾਰਾਂ ਦੇ ਪੇਸ਼ ਹੋਣ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਸਬਡਕਸ਼ਨ ਖੇਤਰਾਂ ਵਿੱਚ ਪੁਰਾਣੀ ਸਮੁੰਦਰੀ ਥਲ-ਮੰਡਲੀ ਪਲੇਟ ਦਾ ਮੁੜ ਮੈਂਟਲ ਵਿੱਚ ਜਾਣਾ",
-          "ਸਮੁੰਦਰੀ ਤਲ ਉੱਤੇ ਦਰਿਆ ਦੀ ਤਲਛਟ ਜਮ੍ਹਾਂ ਹੋਣਾ",
-          "ਪਹਾੜੀ ਚੋਟੀਆਂ ਉੱਤੇ ਮਹਾਂਦੀਪੀ ਭੂ-ਪੇਪੜੀ ਦਾ ਠੰਢਾ ਹੋਣਾ",
-          "ਸਿਰਫ਼ ਰੂਪਾਂਤਰ ਭ੍ਰੰਸ਼ਾਂ ਉੱਤੇ ਖਿਤਿਜੀ ਖਿਸਕਣਾ"
+          "ਮਹਾਂਦੀਪੀ ਖਿਸਕਾਅ → ਸੰਵਹਿਣੀ ਧਾਰਾਵਾਂ → ਸਮੁੰਦਰੀ ਤਲ ਦਾ ਫੈਲਾਅ → ਪਲੇਟ ਟੈਕਟੋਨਿਕਸ",
+          "ਪਲੇਟ ਟੈਕਟੋਨਿਕਸ → ਮਹਾਂਦੀਪੀ ਖਿਸਕਾਅ → ਸਮੁੰਦਰੀ ਤਲ ਦਾ ਫੈਲਾਅ → ਸੰਵਹਿਣੀ ਧਾਰਾਵਾਂ",
+          "ਸੰਵਹਿਣੀ ਧਾਰਾਵਾਂ → ਮਹਾਂਦੀਪੀ ਖਿਸਕਾਅ → ਪਲੇਟ ਟੈਕਟੋਨਿਕਸ → ਸਮੁੰਦਰੀ ਤਲ ਦਾ ਫੈਲਾਅ",
+          "ਸਮੁੰਦਰੀ ਤਲ ਦਾ ਫੈਲਾਅ → ਪਲੇਟ ਟੈਕਟੋਨਿਕਸ → ਮਹਾਂਦੀਪੀ ਖਿਸਕਾਅ → ਸੰਵਹਿਣੀ ਧਾਰਾਵਾਂ"
         ],
-        "explanation": "ਫੈਲਾਅ ਵਾਲੀਆਂ ਲੜੀਆਂ ਉੱਤੇ ਬਣਨਾ ਲੰਮੇ ਸਮੇਂ ਵਿੱਚ ਹੇਠਾਂ ਉਤਰਣ ਨਾਲ ਸੰਤੁਲਿਤ ਹੁੰਦਾ ਹੈ। ਥਲ-ਮੰਡਲ ਦਾ ਪਦਾਰਥ ਮੁੜ ਚੱਕਰ ਵਿੱਚ ਆਉਂਦਾ ਰਹਿੰਦਾ ਹੈ।"
+        "explanation": "ਵੈਗਨਰ ਦਾ ਸਿਧਾਂਤ 1912 ਵਿੱਚ, ਹੋਮਜ਼ ਦਾ ਸੰਵਹਿਣੀ ਵਿਚਾਰ 1930 ਦੇ ਨੇੜੇ, ਹੈੱਸ ਦਾ ਸਮੁੰਦਰੀ ਤਲ ਦਾ ਫੈਲਾਅ 1960 ਦੇ ਦਹਾਕੇ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਅਤੇ ਪਲੇਟ ਟੈਕਟੋਨਿਕਸ 1967 ਵਿੱਚ ਆਇਆ।"
       }
     },
     "correctIndex": 0
@@ -968,41 +991,42 @@
   {
     "id": "WGE-001-CP005-Q024",
     "cpId": "WGE-001-CP005",
-    "objective": "rift-versus-fold",
+    "objective": "wegener-forces",
     "difficulty": "Hard",
     "sourceIds": [
+      "NCERT-XI-CONTINENTS",
       "NCERT-PLATES"
     ],
     "locales": {
       "en": {
-        "stem": "Which option correctly identifies the forces that form rift valleys and fold mountains?",
+        "stem": "According to Wegener, which two forces caused the continents to drift?",
         "options": [
-          "Rift valleys—extension; fold mountains—compression",
-          "Rift valleys—compression; fold mountains—extension",
-          "Both—extension",
-          "Both—compression"
+          "Pole-fleeing force and tidal force",
+          "Magnetic force and friction",
+          "Wind and ocean currents",
+          "Gravitational force and electric force"
         ],
-        "explanation": "Extension can lower fault-bounded blocks. Compression shortens rock layers, often folding and uplifting them."
+        "explanation": "Wegener linked the pole-fleeing force to the Earth's rotation. Scientists later found both forces too weak to move continents."
       },
       "hi": {
-        "stem": "किस विकल्प में भ्रंश घाटियों और वलित पर्वतों के निर्माणकारी बल सही दिए गए हैं?",
+        "stem": "वेगनर के अनुसार महाद्वीप किन दो बलों से खिसके?",
         "options": [
-          "भ्रंश घाटियाँ—खिंचाव; वलित पर्वत—संपीडन",
-          "भ्रंश घाटियाँ—संपीडन; वलित पर्वत—खिंचाव",
-          "दोनों—खिंचाव",
-          "दोनों—संपीडन"
+          "ध्रुवीय पलायन बल और ज्वारीय बल",
+          "चुंबकीय बल और घर्षण",
+          "पवन और महासागरीय धाराएँ",
+          "गुरुत्व बल और विद्युत बल"
         ],
-        "explanation": "खिंचाव भ्रंशों के बीच के खंड को नीचे कर सकता है। संपीडन परतों को छोटा करके मोड़ता और ऊपर उठाता है।"
+        "explanation": "वेगनर ने ध्रुवीय पलायन बल को पृथ्वी के घूर्णन से जोड़ा। बाद में वैज्ञानिकों ने दोनों बलों को महाद्वीप खिसकाने के लिए बहुत कमज़ोर पाया।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਰਿਫ਼ਟ ਘਾਟੀਆਂ ਅਤੇ ਵਲਿਤ ਪਹਾੜਾਂ ਨੂੰ ਬਣਾਉਣ ਵਾਲੇ ਬਲ ਸਹੀ ਦਿੱਤੇ ਗਏ ਹਨ?",
+        "stem": "ਵੈਗਨਰ ਅਨੁਸਾਰ ਮਹਾਂਦੀਪ ਕਿਹੜੇ ਦੋ ਬਲਾਂ ਨਾਲ ਖਿਸਕੇ?",
         "options": [
-          "ਰਿਫ਼ਟ ਘਾਟੀਆਂ—ਖਿੱਚ; ਵਲਿਤ ਪਹਾੜ—ਦਬਾਅ",
-          "ਰਿਫ਼ਟ ਘਾਟੀਆਂ—ਦਬਾਅ; ਵਲਿਤ ਪਹਾੜ—ਖਿੱਚ",
-          "ਦੋਵੇਂ—ਖਿੱਚ",
-          "ਦੋਵੇਂ—ਦਬਾਅ"
+          "ਧਰੁਵਾਂ ਤੋਂ ਦੂਰ ਧੱਕਣ ਵਾਲਾ ਬਲ ਅਤੇ ਜਵਾਰੀ ਬਲ",
+          "ਚੁੰਬਕੀ ਬਲ ਅਤੇ ਰਗੜ",
+          "ਪੌਣ ਅਤੇ ਮਹਾਂਸਾਗਰੀ ਧਾਰਾਵਾਂ",
+          "ਗੁਰੂਤਾ ਬਲ ਅਤੇ ਬਿਜਲਈ ਬਲ"
         ],
-        "explanation": "ਖਿੱਚ ਦਰਾਰਾਂ ਵਿਚਕਾਰਲੇ ਟੁਕੜੇ ਨੂੰ ਹੇਠਾਂ ਕਰ ਸਕਦੀ ਹੈ। ਦਬਾਅ ਪਰਤਾਂ ਨੂੰ ਸੁੰਗੋੜ ਕੇ ਮੋੜਦਾ ਅਤੇ ਉੱਪਰ ਚੁੱਕਦਾ ਹੈ।"
+        "explanation": "ਵੈਗਨਰ ਨੇ ਧਰੁਵਾਂ ਤੋਂ ਦੂਰ ਧੱਕਣ ਵਾਲੇ ਬਲ ਨੂੰ ਧਰਤੀ ਦੇ ਘੁੰਮਣ ਨਾਲ ਜੋੜਿਆ। ਬਾਅਦ ਵਿੱਚ ਵਿਗਿਆਨੀਆਂ ਨੇ ਦੋਵਾਂ ਬਲਾਂ ਨੂੰ ਮਹਾਂਦੀਪ ਖਿਸਕਾਉਣ ਲਈ ਬਹੁਤ ਕਮਜ਼ੋਰ ਪਾਇਆ।"
       }
     },
     "correctIndex": 0

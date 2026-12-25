@@ -1,3 +1,4 @@
+import editorialPool from './editorial-pool-v1.json';
 import { deterministicShuffle } from '../deterministic';
 import type { WorldGeographyQuestion } from './corpus';
 import { WGE_REGIONAL_VARIABLE_POOL_QUESTIONS_V1, WGE_REGIONAL_VARIABLE_POOL_QL_IDS_V1 } from './regional-pools-v1';
@@ -507,7 +508,22 @@ function makeOceanCurrentQuestion(target: OceanCurrentFact, targetIndex: number)
   };
 }
 
-export const WGE_VARIABLE_POOL_QUESTIONS_V1: readonly WorldGeographyQuestion[] = deepFreeze([
+type EditorialPoolRevision = Pick<WorldGeographyQuestion, 'correctIndex' | 'locales'> & { sourceIds?: string[] };
+const EDITORIAL_POOL = editorialPool as Record<string, EditorialPoolRevision>;
+
+/** Exam-style wording for pool items. Identity, answer position, difficulty and QL never change. */
+function applyEditorialPool(rows: WorldGeographyQuestion[]): WorldGeographyQuestion[] {
+  const known = new Map(rows.map(row => [row.id, row]));
+  for (const [id, revision] of Object.entries(EDITORIAL_POOL)) {
+    if (known.get(id)?.correctIndex !== revision.correctIndex) throw new Error(`Editorial pool mismatch: ${id}`);
+  }
+  return rows.map(row => {
+    const revision = EDITORIAL_POOL[row.id];
+    return revision ? { ...row, locales: revision.locales, sourceIds: revision.sourceIds ?? row.sourceIds } : row;
+  });
+}
+
+export const WGE_VARIABLE_POOL_QUESTIONS_V1: readonly WorldGeographyQuestion[] = deepFreeze(applyEditorialPool([
   ...CAPITAL_FACTS.flatMap((fact, index) => [
     makeQuestion(fact, 'countryToCapital', index),
     makeQuestion(fact, 'capitalToCountry', index),
@@ -527,6 +543,6 @@ export const WGE_VARIABLE_POOL_QUESTIONS_V1: readonly WorldGeographyQuestion[] =
   ...WGE_AUDIT_E2_VARIABLE_POOL_QUESTIONS_V1,
   ...WGE_AUDIT_E3_VARIABLE_POOL_QUESTIONS_V1,
   ...WGE_AUDIT_E4_VARIABLE_POOL_QUESTIONS_V1,
-]);
+]));
 
 export const WGE_VARIABLE_POOL_QL_IDS_V1 = Object.freeze([...Object.values(qlIds), riverOutletQlId, mountainRangeQlId, lakeDescriptionQlId, desertDescriptionQlId, passageConnectionQlId, oceanCurrentQlId, ...WGE_REGIONAL_VARIABLE_POOL_QL_IDS_V1, ...WGE_AUDIT_D1_VARIABLE_POOL_QL_IDS_V1, ...WGE_AUDIT_D2_VARIABLE_POOL_QL_IDS_V1, ...WGE_AUDIT_D3_VARIABLE_POOL_QL_IDS_V1, ...WGE_AUDIT_E1_VARIABLE_POOL_QL_IDS_V1, ...WGE_AUDIT_E2_VARIABLE_POOL_QL_IDS_V1, ...WGE_AUDIT_E3_VARIABLE_POOL_QL_IDS_V1, ...WGE_AUDIT_E4_VARIABLE_POOL_QL_IDS_V1]);

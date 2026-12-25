@@ -5,39 +5,39 @@
     "objective": "earth-shape",
     "difficulty": "Easy",
     "sourceIds": [
-      "NASA-EARTH",
-      "NOAA-LONGITUDE"
+      "NASA-EARTH-FACTSHEET",
+      "NASA-EARTH"
     ],
     "locales": {
       "en": {
-        "stem": "Which statement about Earth's shape is correct?",
+        "stem": "The shape of the Earth is best described as:",
         "options": [
-          "Nearly spherical, slightly flattened at the poles",
-          "A perfect sphere with equal polar and equatorial diameters",
-          "Elongated along the polar axis",
-          "Flattened at the equator and bulging at the poles"
+          "Geoid",
+          "Perfect sphere",
+          "Cylinder",
+          "Cone"
         ],
-        "explanation": "Earth bulges slightly at the equator. Its polar diameter is therefore smaller than its equatorial diameter."
+        "explanation": "The Earth is slightly flattened at the poles and bulges at the Equator. This shape is called a geoid."
       },
       "hi": {
-        "stem": "पृथ्वी के आकार के बारे में कौन-सा कथन सही है?",
+        "stem": "पृथ्वी का आकार कैसा है?",
         "options": [
-          "लगभग गोलाकार, ध्रुवों पर कुछ चपटी",
-          "पूर्ण गोला, जिसके ध्रुवीय और विषुवतीय व्यास समान हैं",
-          "ध्रुवीय अक्ष की दिशा में लंबी",
-          "भूमध्य रेखा पर चपटी और ध्रुवों पर उभरी हुई"
+          "भू-आभ (जियॉइड)",
+          "पूर्ण गोला",
+          "बेलनाकार",
+          "शंक्वाकार"
         ],
-        "explanation": "पृथ्वी भूमध्य रेखा पर कुछ उभरी हुई है। इसलिए उसका ध्रुवीय व्यास विषुवतीय व्यास से छोटा है।"
+        "explanation": "पृथ्वी ध्रुवों पर थोड़ी चपटी और भूमध्य रेखा पर उभरी हुई है। इस आकार को भू-आभ (जियॉइड) कहते हैं।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦੇ ਆਕਾਰ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+        "stem": "ਧਰਤੀ ਦਾ ਆਕਾਰ ਕਿਹੋ ਜਿਹਾ ਹੈ?",
         "options": [
-          "ਲਗਭਗ ਗੋਲਾਕਾਰ, ਧਰੁਵਾਂ ਉੱਤੇ ਕੁਝ ਚਪਟੀ",
-          "ਪੂਰਾ ਗੋਲਾ, ਜਿਸ ਦੇ ਧਰੁਵੀ ਅਤੇ ਭੂਮੱਧੀ ਵਿਆਸ ਬਰਾਬਰ ਹਨ",
-          "ਧਰੁਵੀ ਧੁਰੀ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ ਲੰਮੀ",
-          "ਭੂਮੱਧ ਰੇਖਾ ਉੱਤੇ ਚਪਟੀ ਅਤੇ ਧਰੁਵਾਂ ਉੱਤੇ ਉੱਭਰੀ ਹੋਈ"
+          "ਜੀਓਇਡ",
+          "ਪੂਰਾ ਗੋਲਾ",
+          "ਵੇਲਣਾਕਾਰ",
+          "ਸ਼ੰਕੂ ਵਰਗਾ"
         ],
-        "explanation": "ਧਰਤੀ ਭੂਮੱਧ ਰੇਖਾ ਉੱਤੇ ਕੁਝ ਉੱਭਰੀ ਹੋਈ ਹੈ। ਇਸ ਲਈ ਇਸ ਦਾ ਧਰੁਵੀ ਵਿਆਸ ਭੂਮੱਧ ਰੇਖਾ ਵਾਲੇ ਵਿਆਸ ਨਾਲੋਂ ਛੋਟਾ ਹੈ।"
+        "explanation": "ਧਰਤੀ ਧਰੁਵਾਂ ਉੱਤੇ ਥੋੜ੍ਹੀ ਚਪਟੀ ਅਤੇ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਉੱਭਰੀ ਹੋਈ ਹੈ। ਇਸ ਆਕਾਰ ਨੂੰ ਜੀਓਇਡ ਕਹਿੰਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -52,34 +52,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which line divides Earth into Northern and Southern Hemispheres?",
+        "stem": "Which line divides the Earth into the Northern and Southern Hemispheres?",
         "options": [
           "Equator",
           "Prime Meridian",
           "Tropic of Cancer",
           "Arctic Circle"
         ],
-        "explanation": "The equator is at 0° latitude. Locations north and south of it belong to the corresponding hemispheres."
+        "explanation": "The Equator is at 0° latitude, midway between the two poles."
       },
       "hi": {
-        "stem": "कौन-सी रेखा पृथ्वी को उत्तरी और दक्षिणी गोलार्धों में बाँटती है?",
+        "stem": "कौन-सी रेखा पृथ्वी को उत्तरी और दक्षिणी गोलार्ध में बाँटती है?",
         "options": [
           "भूमध्य रेखा",
           "प्रधान मध्याह्न रेखा",
           "कर्क रेखा",
           "आर्कटिक वृत्त"
         ],
-        "explanation": "भूमध्य रेखा 0° अक्षांश पर है। इसके उत्तर और दक्षिण के स्थान क्रमशः उत्तरी और दक्षिणी गोलार्ध में आते हैं।"
+        "explanation": "भूमध्य रेखा 0° अक्षांश पर, दोनों ध्रुवों के ठीक बीच में है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਰੇਖਾ ਧਰਤੀ ਨੂੰ ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਅਰਧ-ਗੋਲਿਆਂ ਵਿੱਚ ਵੰਡਦੀ ਹੈ?",
+        "stem": "ਕਿਹੜੀ ਰੇਖਾ ਧਰਤੀ ਨੂੰ ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਵੰਡਦੀ ਹੈ?",
         "options": [
-          "ਭੂਮੱਧ ਰੇਖਾ",
-          "ਪ੍ਰਮੁੱਖ ਮੱਧ ਰੇਖਾ",
+          "ਭੂ-ਮੱਧ ਰੇਖਾ",
+          "ਮੁੱਖ ਮੱਧਿਆਨ ਰੇਖਾ",
           "ਕਰਕ ਰੇਖਾ",
           "ਆਰਕਟਿਕ ਚੱਕਰ"
         ],
-        "explanation": "ਭੂਮੱਧ ਰੇਖਾ 0° ਵਿਥਕਾਰ ਉੱਤੇ ਹੈ। ਇਸ ਦੇ ਉੱਤਰ ਅਤੇ ਦੱਖਣ ਵਾਲੇ ਸਥਾਨ ਕ੍ਰਮਵਾਰ ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।"
+        "explanation": "ਭੂ-ਮੱਧ ਰੇਖਾ 0° ਅਕਸ਼ਾਂਸ਼ ਉੱਤੇ, ਦੋਵਾਂ ਧਰੁਵਾਂ ਦੇ ਐਨ ਵਿਚਕਾਰ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -87,41 +87,42 @@
   {
     "id": "WGE-001-CP001-Q003",
     "cpId": "WGE-001-CP001",
-    "objective": "continent-model",
+    "objective": "blue-planet",
     "difficulty": "Easy",
     "sourceIds": [
-      "NCERT-DOMAINS"
+      "NASA-EARTH-FACTSHEET",
+      "NASA-EARTH"
     ],
     "locales": {
       "en": {
-        "stem": "Which of the following groups consists only of continents?",
+        "stem": "Which planet is called the 'Blue Planet'?",
         "options": [
-          "Asia, Europe and Australia",
-          "Asia, Greenland and Europe",
-          "Africa, Antarctica and Arabia",
-          "Europe, Madagascar and Australia"
+          "Earth",
+          "Neptune",
+          "Uranus",
+          "Venus"
         ],
-        "explanation": "The seven are Asia, Africa, North America, South America, Antarctica, Europe and Australia. Other continental conventions also exist."
+        "explanation": "About 71% of the Earth's surface is covered with water, so it looks blue from space."
       },
       "hi": {
-        "stem": "निम्नलिखित में से किस समूह में केवल महाद्वीप हैं?",
+        "stem": "किस ग्रह को ‘नीला ग्रह’ कहते हैं?",
         "options": [
-          "एशिया, यूरोप और ऑस्ट्रेलिया",
-          "एशिया, ग्रीनलैंड और यूरोप",
-          "अफ्रीका, अंटार्कटिका और अरब",
-          "यूरोप, मेडागास्कर और ऑस्ट्रेलिया"
+          "पृथ्वी",
+          "वरुण",
+          "अरुण",
+          "शुक्र"
         ],
-        "explanation": "ये एशिया, अफ्रीका, उत्तरी अमेरिका, दक्षिणी अमेरिका, अंटार्कटिका, यूरोप और ऑस्ट्रेलिया हैं। महाद्वीपों के वर्गीकरण की अन्य परंपराएँ भी हैं।"
+        "explanation": "पृथ्वी की लगभग 71% सतह पर जल है, इसलिए वह अंतरिक्ष से नीली दिखती है।"
       },
       "pa": {
-        "stem": "ਹੇਠਾਂ ਦਿੱਤੇ ਕਿਹੜੇ ਸਮੂਹ ਵਿੱਚ ਸਿਰਫ਼ ਮਹਾਂਦੀਪ ਹਨ?",
+        "stem": "ਕਿਹੜੇ ਗ੍ਰਹਿ ਨੂੰ ‘ਨੀਲਾ ਗ੍ਰਹਿ’ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਏਸ਼ੀਆ, ਯੂਰਪ ਅਤੇ ਆਸਟ੍ਰੇਲੀਆ",
-          "ਏਸ਼ੀਆ, ਗ੍ਰੀਨਲੈਂਡ ਅਤੇ ਯੂਰਪ",
-          "ਅਫ਼ਰੀਕਾ, ਅੰਟਾਰਕਟਿਕਾ ਅਤੇ ਅਰਬ",
-          "ਯੂਰਪ, ਮੈਡਾਗਾਸਕਰ ਅਤੇ ਆਸਟ੍ਰੇਲੀਆ"
+          "ਧਰਤੀ",
+          "ਵਰੁਣ",
+          "ਅਰੁਣ",
+          "ਸ਼ੁੱਕਰ"
         ],
-        "explanation": "ਇਹ ਏਸ਼ੀਆ, ਅਫ਼ਰੀਕਾ, ਉੱਤਰੀ ਅਮਰੀਕਾ, ਦੱਖਣੀ ਅਮਰੀਕਾ, ਅੰਟਾਰਕਟਿਕਾ, ਯੂਰਪ ਅਤੇ ਆਸਟ੍ਰੇਲੀਆ ਹਨ। ਮਹਾਂਦੀਪਾਂ ਦੀ ਵੰਡ ਦੇ ਹੋਰ ਤਰੀਕੇ ਵੀ ਪ੍ਰਚਲਿਤ ਹਨ।"
+        "explanation": "ਧਰਤੀ ਦੀ ਲਗਭਗ 71% ਸਤਹ ਉੱਤੇ ਪਾਣੀ ਹੈ, ਇਸ ਲਈ ਇਹ ਪੁਲਾੜ ਤੋਂ ਨੀਲੀ ਦਿਸਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -136,34 +137,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which continent has the largest land area?",
+        "stem": "Which is the largest continent by area?",
         "options": [
           "Asia",
           "Africa",
           "North America",
           "Antarctica"
         ],
-        "explanation": "Asia is the largest continent by land area. Africa is the second largest."
+        "explanation": "Asia covers about 30% of the Earth's land area. Africa is second."
       },
       "hi": {
-        "stem": "स्थल क्षेत्रफल की दृष्टि से सबसे बड़ा महाद्वीप कौन-सा है?",
+        "stem": "क्षेत्रफल में सबसे बड़ा महाद्वीप कौन-सा है?",
         "options": [
           "एशिया",
           "अफ्रीका",
           "उत्तरी अमेरिका",
           "अंटार्कटिका"
         ],
-        "explanation": "स्थल क्षेत्रफल के आधार पर एशिया सबसे बड़ा और अफ्रीका दूसरा सबसे बड़ा महाद्वीप है।"
+        "explanation": "एशिया पृथ्वी के लगभग 30% स्थल भाग पर फैला है। अफ्रीका दूसरे स्थान पर है।"
       },
       "pa": {
-        "stem": "ਥਲ ਖੇਤਰਫਲ ਪੱਖੋਂ ਸਭ ਤੋਂ ਵੱਡਾ ਮਹਾਂਦੀਪ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਖੇਤਰਫਲ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਡਾ ਮਹਾਂਦੀਪ ਕਿਹੜਾ ਹੈ?",
         "options": [
           "ਏਸ਼ੀਆ",
           "ਅਫ਼ਰੀਕਾ",
           "ਉੱਤਰੀ ਅਮਰੀਕਾ",
           "ਅੰਟਾਰਕਟਿਕਾ"
         ],
-        "explanation": "ਥਲ ਖੇਤਰਫਲ ਪੱਖੋਂ ਏਸ਼ੀਆ ਸਭ ਤੋਂ ਵੱਡਾ ਅਤੇ ਅਫ਼ਰੀਕਾ ਦੂਜਾ ਸਭ ਤੋਂ ਵੱਡਾ ਮਹਾਂਦੀਪ ਹੈ।"
+        "explanation": "ਏਸ਼ੀਆ ਧਰਤੀ ਦੇ ਲਗਭਗ 30% ਥਲ ਭਾਗ ਉੱਤੇ ਫੈਲਿਆ ਹੈ। ਅਫ਼ਰੀਕਾ ਦੂਜੇ ਸਥਾਨ ਉੱਤੇ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -178,34 +179,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "In the seven-continent model, which is the smallest continent by land area?",
+        "stem": "Which is the smallest continent by area?",
         "options": [
           "Australia",
           "Europe",
           "Antarctica",
           "South America"
         ],
-        "explanation": "Australia is the smallest continent in this convention. Oceania is a wider geographic region, not simply another name for the Australian mainland."
+        "explanation": "Australia is the smallest of the seven continents. Europe is the second smallest."
       },
       "hi": {
-        "stem": "सात-महाद्वीप मॉडल में स्थल क्षेत्रफल के आधार पर सबसे छोटा महाद्वीप कौन-सा है?",
+        "stem": "क्षेत्रफल में सबसे छोटा महाद्वीप कौन-सा है?",
         "options": [
           "ऑस्ट्रेलिया",
           "यूरोप",
           "अंटार्कटिका",
-          "दक्षिणी अमेरिका"
+          "दक्षिण अमेरिका"
         ],
-        "explanation": "इस मॉडल में ऑस्ट्रेलिया सबसे छोटा महाद्वीप है। ओशिनिया एक बड़ा भौगोलिक क्षेत्र है, केवल ऑस्ट्रेलियाई मुख्यभूमि का दूसरा नाम नहीं।"
+        "explanation": "सातों महाद्वीपों में ऑस्ट्रेलिया सबसे छोटा है। उससे बड़ा यूरोप है।"
       },
       "pa": {
-        "stem": "ਸੱਤ-ਮਹਾਂਦੀਪ ਮਾਡਲ ਵਿੱਚ ਥਲ ਖੇਤਰਫਲ ਪੱਖੋਂ ਸਭ ਤੋਂ ਛੋਟਾ ਮਹਾਂਦੀਪ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਖੇਤਰਫਲ ਵਿੱਚ ਸਭ ਤੋਂ ਛੋਟਾ ਮਹਾਂਦੀਪ ਕਿਹੜਾ ਹੈ?",
         "options": [
           "ਆਸਟ੍ਰੇਲੀਆ",
           "ਯੂਰਪ",
           "ਅੰਟਾਰਕਟਿਕਾ",
           "ਦੱਖਣੀ ਅਮਰੀਕਾ"
         ],
-        "explanation": "ਇਸ ਮਾਡਲ ਵਿੱਚ ਆਸਟ੍ਰੇਲੀਆ ਸਭ ਤੋਂ ਛੋਟਾ ਮਹਾਂਦੀਪ ਹੈ। ਓਸ਼ੀਆਨੀਆ ਇੱਕ ਵੱਡਾ ਭੂਗੋਲਿਕ ਖੇਤਰ ਹੈ, ਸਿਰਫ਼ ਆਸਟ੍ਰੇਲੀਆਈ ਮੁੱਖ ਭੂਮੀ ਦਾ ਦੂਜਾ ਨਾਂ ਨਹੀਂ।"
+        "explanation": "ਸੱਤਾਂ ਮਹਾਂਦੀਪਾਂ ਵਿੱਚੋਂ ਆਸਟ੍ਰੇਲੀਆ ਸਭ ਤੋਂ ਛੋਟਾ ਹੈ। ਇਸ ਤੋਂ ਵੱਡਾ ਯੂਰਪ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -213,41 +214,42 @@
   {
     "id": "WGE-001-CP001-Q006",
     "cpId": "WGE-001-CP001",
-    "objective": "oceania-distinction",
+    "objective": "earth-in-solar-system",
     "difficulty": "Medium",
     "sourceIds": [
-      "NCERT-DOMAINS"
+      "NASA-EARTH-FACTSHEET",
+      "NASA-EARTH"
     ],
     "locales": {
       "en": {
-        "stem": "Which statement about Oceania is correct?",
+        "stem": "Consider the following statements:\nI. The Earth is the third planet from the Sun.\nII. The Earth is the largest planet of the solar system.\nWhich of the above statements is/are correct?",
         "options": [
-          "It includes Australia and many Pacific islands",
-          "It consists only of the Australian mainland",
-          "It is another name for the continent of Australia",
-          "It consists of Pacific islands but excludes Australia"
+          "Only I",
+          "Only II",
+          "Both I and II",
+          "Neither I nor II"
         ],
-        "explanation": "Oceania is a regional term covering Australia and Pacific island regions. Its scope is wider than the country Australia."
+        "explanation": "Statement II is wrong. Jupiter is the largest planet. The Earth is fifth in size."
       },
       "hi": {
-        "stem": "ओशिनिया के बारे में कौन-सा कथन सही है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. पृथ्वी सूर्य से तीसरा ग्रह है।\nII. पृथ्वी सौरमंडल का सबसे बड़ा ग्रह है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
         "options": [
-          "इसमें ऑस्ट्रेलिया और प्रशांत के अनेक द्वीप शामिल हैं",
-          "इसमें केवल ऑस्ट्रेलिया का मुख्य भूभाग शामिल है",
-          "यह ऑस्ट्रेलिया महाद्वीप का दूसरा नाम है",
-          "इसमें प्रशांत के द्वीप हैं, लेकिन ऑस्ट्रेलिया नहीं है"
+          "केवल I",
+          "केवल II",
+          "I और II दोनों",
+          "न I, न II"
         ],
-        "explanation": "ओशिनिया क्षेत्रीय नाम है जिसमें ऑस्ट्रेलिया और प्रशांत के द्वीपीय क्षेत्र आते हैं। इसका विस्तार ऑस्ट्रेलिया देश से अधिक है।"
+        "explanation": "कथन II ग़लत है। सबसे बड़ा ग्रह बृहस्पति है। आकार में पृथ्वी पाँचवें स्थान पर है।"
       },
       "pa": {
-        "stem": "ਓਸ਼ੀਨੀਆ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਧਰਤੀ ਸੂਰਜ ਤੋਂ ਤੀਜਾ ਗ੍ਰਹਿ ਹੈ।\nII. ਧਰਤੀ ਸੂਰਜ ਮੰਡਲ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਗ੍ਰਹਿ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
         "options": [
-          "ਇਸ ਵਿੱਚ ਆਸਟ੍ਰੇਲੀਆ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਦੇ ਕਈ ਟਾਪੂ ਸ਼ਾਮਲ ਹਨ",
-          "ਇਸ ਵਿੱਚ ਸਿਰਫ਼ ਆਸਟ੍ਰੇਲੀਆ ਦਾ ਮੁੱਖ ਥਲ ਭਾਗ ਸ਼ਾਮਲ ਹੈ",
-          "ਇਹ ਆਸਟ੍ਰੇਲੀਆ ਮਹਾਂਦੀਪ ਦਾ ਦੂਜਾ ਨਾਂ ਹੈ",
-          "ਇਸ ਵਿੱਚ ਪ੍ਰਸ਼ਾਂਤ ਦੇ ਟਾਪੂ ਹਨ ਪਰ ਆਸਟ੍ਰੇਲੀਆ ਨਹੀਂ ਹੈ"
+          "ਸਿਰਫ਼ I",
+          "ਸਿਰਫ਼ II",
+          "I ਅਤੇ II ਦੋਵੇਂ",
+          "ਨਾ I, ਨਾ II"
         ],
-        "explanation": "ਓਸ਼ੀਆਨੀਆ ਇੱਕ ਖੇਤਰੀ ਨਾਂ ਹੈ ਜਿਸ ਵਿੱਚ ਆਸਟ੍ਰੇਲੀਆ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਦੇ ਟਾਪੂ-ਖੇਤਰ ਆਉਂਦੇ ਹਨ। ਇਸ ਦਾ ਘੇਰਾ ਆਸਟ੍ਰੇਲੀਆ ਦੇਸ਼ ਨਾਲੋਂ ਵੱਡਾ ਹੈ।"
+        "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਸਭ ਤੋਂ ਵੱਡਾ ਗ੍ਰਹਿ ਬ੍ਰਹਿਸਪਤੀ ਹੈ। ਆਕਾਰ ਵਿੱਚ ਧਰਤੀ ਪੰਜਵੇਂ ਸਥਾਨ ਉੱਤੇ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -262,34 +264,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which two continents form the landmass called Eurasia?",
+        "stem": "Which two continents together are called Eurasia?",
         "options": [
           "Europe and Asia",
           "Asia and Africa",
           "Europe and Africa",
           "North America and South America"
         ],
-        "explanation": "Europe and Asia share a continuous landmass. Their conventional continental boundary is not a complete ocean separation."
+        "explanation": "Europe and Asia form one continuous landmass. The Ural Mountains are taken as the boundary between them."
       },
       "hi": {
-        "stem": "यूरेशिया नामक भूभाग किन दो महाद्वीपों से मिलकर बना है?",
+        "stem": "किन दो महाद्वीपों को मिलाकर यूरेशिया कहते हैं?",
         "options": [
           "यूरोप और एशिया",
           "एशिया और अफ्रीका",
           "यूरोप और अफ्रीका",
-          "उत्तरी अमेरिका और दक्षिणी अमेरिका"
+          "उत्तरी अमेरिका और दक्षिण अमेरिका"
         ],
-        "explanation": "यूरोप और एशिया एक सतत भूभाग पर स्थित हैं। उनकी प्रचलित महाद्वीपीय सीमा पूर्ण महासागरीय विभाजन नहीं है।"
+        "explanation": "यूरोप और एशिया एक ही जुड़े हुए भूभाग पर हैं। यूराल पर्वत को इनकी सीमा माना जाता है।"
       },
       "pa": {
-        "stem": "ਯੂਰੇਸ਼ੀਆ ਨਾਂ ਦਾ ਭੂਖੰਡ ਕਿਹੜੇ ਦੋ ਮਹਾਂਦੀਪਾਂ ਤੋਂ ਬਣਦਾ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਦੋ ਮਹਾਂਦੀਪਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਯੂਰੇਸ਼ੀਆ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
           "ਯੂਰਪ ਅਤੇ ਏਸ਼ੀਆ",
           "ਏਸ਼ੀਆ ਅਤੇ ਅਫ਼ਰੀਕਾ",
           "ਯੂਰਪ ਅਤੇ ਅਫ਼ਰੀਕਾ",
           "ਉੱਤਰੀ ਅਮਰੀਕਾ ਅਤੇ ਦੱਖਣੀ ਅਮਰੀਕਾ"
         ],
-        "explanation": "ਯੂਰਪ ਅਤੇ ਏਸ਼ੀਆ ਇੱਕ ਲਗਾਤਾਰ ਭੂਖੰਡ ਉੱਤੇ ਹਨ। ਉਨ੍ਹਾਂ ਦੀ ਪ੍ਰਚਲਿਤ ਮਹਾਂਦੀਪੀ ਹੱਦ ਕੋਈ ਪੂਰਾ ਸਮੁੰਦਰੀ ਵਿਛੋੜਾ ਨਹੀਂ ਹੈ।"
+        "explanation": "ਯੂਰਪ ਅਤੇ ਏਸ਼ੀਆ ਇੱਕੋ ਜੁੜੇ ਹੋਏ ਥਲ ਭਾਗ ਉੱਤੇ ਹਨ। ਯੂਰਾਲ ਪਹਾੜਾਂ ਨੂੰ ਇਹਨਾਂ ਦੀ ਹੱਦ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -297,41 +299,41 @@
   {
     "id": "WGE-001-CP001-Q008",
     "cpId": "WGE-001-CP001",
-    "objective": "africa-crossings",
+    "objective": "continent-crossed-by-three-lines",
     "difficulty": "Medium",
     "sourceIds": [
       "NCERT-DOMAINS"
     ],
     "locales": {
       "en": {
-        "stem": "Which continent is crossed by both the equator and the prime meridian?",
+        "stem": "The Equator, the Tropic of Cancer and the Tropic of Capricorn all pass through which continent?",
         "options": [
           "Africa",
-          "Australia",
+          "Asia",
           "South America",
-          "Antarctica"
+          "Australia"
         ],
-        "explanation": "Both lines cross Africa, at different places. Their intersection lies in the Atlantic Ocean in the Gulf of Guinea."
+        "explanation": "Africa is the only continent crossed by all three lines."
       },
       "hi": {
-        "stem": "भूमध्य रेखा और प्रधान मध्याह्न रेखा दोनों किस महाद्वीप से गुजरती हैं?",
+        "stem": "भूमध्य रेखा, कर्क रेखा और मकर रेखा तीनों किस महाद्वीप से गुज़रती हैं?",
         "options": [
           "अफ्रीका",
-          "ऑस्ट्रेलिया",
-          "दक्षिणी अमेरिका",
-          "अंटार्कटिका"
+          "एशिया",
+          "दक्षिण अमेरिका",
+          "ऑस्ट्रेलिया"
         ],
-        "explanation": "दोनों रेखाएँ अफ्रीका को अलग-अलग स्थानों पर काटती हैं। उनका मिलन बिंदु गिनी की खाड़ी में अटलांटिक महासागर में है।"
+        "explanation": "अफ्रीका एकमात्र महाद्वीप है जिससे तीनों रेखाएँ गुज़रती हैं।"
       },
       "pa": {
-        "stem": "ਭੂਮੱਧ ਰੇਖਾ ਅਤੇ ਪ੍ਰਮੁੱਖ ਮੱਧ ਰੇਖਾ ਦੋਵੇਂ ਕਿਹੜੇ ਮਹਾਂਦੀਪ ਵਿੱਚੋਂ ਲੰਘਦੀਆਂ ਹਨ?",
+        "stem": "ਭੂ-ਮੱਧ ਰੇਖਾ, ਕਰਕ ਰੇਖਾ ਅਤੇ ਮਕਰ ਰੇਖਾ ਤਿੰਨੇ ਕਿਹੜੇ ਮਹਾਂਦੀਪ ਵਿੱਚੋਂ ਲੰਘਦੀਆਂ ਹਨ?",
         "options": [
           "ਅਫ਼ਰੀਕਾ",
-          "ਆਸਟ੍ਰੇਲੀਆ",
+          "ਏਸ਼ੀਆ",
           "ਦੱਖਣੀ ਅਮਰੀਕਾ",
-          "ਅੰਟਾਰਕਟਿਕਾ"
+          "ਆਸਟ੍ਰੇਲੀਆ"
         ],
-        "explanation": "ਦੋਵੇਂ ਰੇਖਾਵਾਂ ਅਫ਼ਰੀਕਾ ਨੂੰ ਵੱਖ-ਵੱਖ ਥਾਵਾਂ ਉੱਤੇ ਕੱਟਦੀਆਂ ਹਨ। ਉਨ੍ਹਾਂ ਦਾ ਮਿਲਣ ਬਿੰਦੂ ਗਿਨੀ ਦੀ ਖਾੜੀ ਵਿੱਚ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਹੈ।"
+        "explanation": "ਅਫ਼ਰੀਕਾ ਇੱਕੋ-ਇੱਕ ਮਹਾਂਦੀਪ ਹੈ ਜਿਸ ਵਿੱਚੋਂ ਤਿੰਨੇ ਰੇਖਾਵਾਂ ਲੰਘਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -346,24 +348,24 @@
     ],
     "locales": {
       "en": {
-        "stem": "The Australian mainland lies in which two hemispheres?",
+        "stem": "The mainland of Australia lies in which two hemispheres?",
         "options": [
           "Southern and Eastern",
           "Northern and Eastern",
           "Southern and Western",
           "Northern and Western"
         ],
-        "explanation": "The mainland is south of the equator and east of the prime meridian. Both conditions determine its hemispheres."
+        "explanation": "Australia is south of the Equator and east of the Prime Meridian."
       },
       "hi": {
-        "stem": "ऑस्ट्रेलिया की मुख्यभूमि किन दो गोलार्धों में स्थित है?",
+        "stem": "ऑस्ट्रेलिया की मुख्य भूमि किन दो गोलार्धों में है?",
         "options": [
           "दक्षिणी और पूर्वी",
           "उत्तरी और पूर्वी",
           "दक्षिणी और पश्चिमी",
           "उत्तरी और पश्चिमी"
         ],
-        "explanation": "मुख्यभूमि भूमध्य रेखा के दक्षिण और प्रधान मध्याह्न रेखा के पूर्व में है। इसलिए यह दक्षिणी और पूर्वी गोलार्ध में आती है।"
+        "explanation": "ऑस्ट्रेलिया भूमध्य रेखा के दक्षिण और प्रधान मध्याह्न रेखा के पूर्व में है।"
       },
       "pa": {
         "stem": "ਆਸਟ੍ਰੇਲੀਆ ਦੀ ਮੁੱਖ ਭੂਮੀ ਕਿਹੜੇ ਦੋ ਅਰਧ-ਗੋਲਿਆਂ ਵਿੱਚ ਹੈ?",
@@ -373,7 +375,7 @@
           "ਦੱਖਣੀ ਅਤੇ ਪੱਛਮੀ",
           "ਉੱਤਰੀ ਅਤੇ ਪੱਛਮੀ"
         ],
-        "explanation": "ਮੁੱਖ ਭੂਮੀ ਭੂਮੱਧ ਰੇਖਾ ਦੇ ਦੱਖਣ ਅਤੇ ਪ੍ਰਮੁੱਖ ਮੱਧ ਰੇਖਾ ਦੇ ਪੂਰਬ ਵਿੱਚ ਹੈ। ਇਸ ਲਈ ਇਹ ਦੱਖਣੀ ਅਤੇ ਪੂਰਬੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਆਉਂਦੀ ਹੈ।"
+        "explanation": "ਆਸਟ੍ਰੇਲੀਆ ਭੂ-ਮੱਧ ਰੇਖਾ ਦੇ ਦੱਖਣ ਅਤੇ ਮੁੱਖ ਮੱਧਿਆਨ ਰੇਖਾ ਦੇ ਪੂਰਬ ਵੱਲ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -388,24 +390,24 @@
     ],
     "locales": {
       "en": {
-        "stem": "The South Pole lies on which continent?",
+        "stem": "The South Pole is located on which continent?",
         "options": [
           "Antarctica",
           "Australia",
           "South America",
           "Africa"
         ],
-        "explanation": "The South Pole is on Antarctica's ice-covered landmass. The North Pole is over the Arctic Ocean."
+        "explanation": "The South Pole is on the ice-covered land of Antarctica. The North Pole is in the Arctic Ocean."
       },
       "hi": {
-        "stem": "दक्षिण ध्रुव किस महाद्वीप पर स्थित है?",
+        "stem": "दक्षिणी ध्रुव किस महाद्वीप पर है?",
         "options": [
           "अंटार्कटिका",
           "ऑस्ट्रेलिया",
-          "दक्षिणी अमेरिका",
+          "दक्षिण अमेरिका",
           "अफ्रीका"
         ],
-        "explanation": "दक्षिण ध्रुव अंटार्कटिका के बर्फ से ढके भूभाग पर है। उत्तरी ध्रुव आर्कटिक महासागर पर स्थित है।"
+        "explanation": "दक्षिणी ध्रुव अंटार्कटिका की बर्फ़ से ढकी भूमि पर है। उत्तरी ध्रुव आर्कटिक महासागर में है।"
       },
       "pa": {
         "stem": "ਦੱਖਣੀ ਧਰੁਵ ਕਿਹੜੇ ਮਹਾਂਦੀਪ ਉੱਤੇ ਹੈ?",
@@ -415,7 +417,7 @@
           "ਦੱਖਣੀ ਅਮਰੀਕਾ",
           "ਅਫ਼ਰੀਕਾ"
         ],
-        "explanation": "ਦੱਖਣੀ ਧਰੁਵ ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਬਰਫ਼ ਨਾਲ ਢੱਕੀ ਧਰਤੀ ਉੱਤੇ ਹੈ। ਉੱਤਰੀ ਧਰੁਵ ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ ਉੱਤੇ ਹੈ।"
+        "explanation": "ਦੱਖਣੀ ਧਰੁਵ ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਬਰਫ਼ ਨਾਲ ਢਕੀ ਧਰਤੀ ਉੱਤੇ ਹੈ। ਉੱਤਰੀ ਧਰੁਵ ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -430,34 +432,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "In the five-ocean convention, which ocean surrounds Antarctica?",
+        "stem": "Which ocean surrounds Antarctica?",
         "options": [
           "Southern Ocean",
           "Arctic Ocean",
-          "Indian Ocean alone",
-          "Atlantic Ocean alone"
+          "Indian Ocean",
+          "Atlantic Ocean"
         ],
-        "explanation": "The Southern Ocean encircles Antarctica. The five named oceans are connected parts of one global ocean."
+        "explanation": "The waters around Antarctica are called the Southern Ocean. The Arctic Ocean lies around the North Pole."
       },
       "hi": {
-        "stem": "पाँच महासागरों की परंपरा में अंटार्कटिका को कौन-सा महासागर घेरे हुए है?",
+        "stem": "अंटार्कटिका को कौन-सा महासागर घेरे हुए है?",
         "options": [
           "दक्षिणी महासागर",
           "आर्कटिक महासागर",
-          "केवल हिंद महासागर",
-          "केवल अटलांटिक महासागर"
+          "हिंद महासागर",
+          "अटलांटिक महासागर"
         ],
-        "explanation": "दक्षिणी महासागर अंटार्कटिका के चारों ओर है। पाँचों नामित महासागर एक ही जुड़े हुए वैश्विक महासागर के भाग हैं।"
+        "explanation": "अंटार्कटिका के चारों ओर के जल को दक्षिणी महासागर कहते हैं। आर्कटिक महासागर उत्तरी ध्रुव के आसपास है।"
       },
       "pa": {
-        "stem": "ਪੰਜ ਮਹਾਂਸਾਗਰਾਂ ਦੀ ਵੰਡ ਅਨੁਸਾਰ ਅੰਟਾਰਕਟਿਕਾ ਨੂੰ ਕਿਹੜਾ ਮਹਾਂਸਾਗਰ ਘੇਰਦਾ ਹੈ?",
+        "stem": "ਅੰਟਾਰਕਟਿਕਾ ਨੂੰ ਕਿਹੜਾ ਮਹਾਂਸਾਗਰ ਘੇਰਦਾ ਹੈ?",
         "options": [
           "ਦੱਖਣੀ ਮਹਾਂਸਾਗਰ",
           "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ",
-          "ਕੇਵਲ ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
-          "ਕੇਵਲ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ"
+          "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+          "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ"
         ],
-        "explanation": "ਦੱਖਣੀ ਮਹਾਂਸਾਗਰ ਅੰਟਾਰਕਟਿਕਾ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਹੈ। ਪੰਜੇ ਮਹਾਂਸਾਗਰ ਇੱਕੋ ਜੁੜੇ ਹੋਏ ਵਿਸ਼ਵ ਮਹਾਂਸਾਗਰ ਦੇ ਹਿੱਸੇ ਹਨ।"
+        "explanation": "ਅੰਟਾਰਕਟਿਕਾ ਦੇ ਚਾਰੇ ਪਾਸੇ ਦੇ ਪਾਣੀ ਨੂੰ ਦੱਖਣੀ ਮਹਾਂਸਾਗਰ ਕਹਿੰਦੇ ਹਨ। ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ ਉੱਤਰੀ ਧਰੁਵ ਦੁਆਲੇ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -472,34 +474,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which ocean has the greatest surface area?",
+        "stem": "Which is the largest ocean in the world?",
         "options": [
-          "Pacific",
-          "Atlantic",
-          "Indian",
-          "Arctic"
+          "Pacific Ocean",
+          "Atlantic Ocean",
+          "Indian Ocean",
+          "Arctic Ocean"
         ],
-        "explanation": "The Pacific is the largest ocean by surface area. It lies between the Americas and Asia–Australia."
+        "explanation": "The Pacific Ocean covers about one-third of the Earth's surface."
       },
       "hi": {
-        "stem": "सतही क्षेत्रफल के आधार पर सबसे बड़ा महासागर कौन-सा है?",
+        "stem": "विश्व का सबसे बड़ा महासागर कौन-सा है?",
         "options": [
-          "प्रशांत",
-          "अटलांटिक",
-          "हिंद",
-          "आर्कटिक"
+          "प्रशांत महासागर",
+          "अटलांटिक महासागर",
+          "हिंद महासागर",
+          "आर्कटिक महासागर"
         ],
-        "explanation": "प्रशांत सतही क्षेत्रफल में सबसे बड़ा महासागर है। यह अमेरिका महाद्वीपों और एशिया–ऑस्ट्रेलिया के बीच है।"
+        "explanation": "प्रशांत महासागर पृथ्वी की लगभग एक-तिहाई सतह पर फैला है।"
       },
       "pa": {
-        "stem": "ਸਤਹੀ ਖੇਤਰਫਲ ਪੱਖੋਂ ਸਭ ਤੋਂ ਵੱਡਾ ਮਹਾਂਸਾਗਰ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਮਹਾਂਸਾਗਰ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਪ੍ਰਸ਼ਾਂਤ",
-          "ਅਟਲਾਂਟਿਕ",
-          "ਹਿੰਦ",
-          "ਆਰਕਟਿਕ"
+          "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ",
+          "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ",
+          "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+          "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ"
         ],
-        "explanation": "ਪ੍ਰਸ਼ਾਂਤ ਸਤਹੀ ਖੇਤਰਫਲ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਡਾ ਮਹਾਂਸਾਗਰ ਹੈ। ਇਹ ਅਮਰੀਕੀ ਮਹਾਂਦੀਪਾਂ ਅਤੇ ਏਸ਼ੀਆ–ਆਸਟ੍ਰੇਲੀਆ ਵਿਚਕਾਰ ਹੈ।"
+        "explanation": "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਧਰਤੀ ਦੀ ਲਗਭਗ ਇੱਕ-ਤਿਹਾਈ ਸਤਹ ਉੱਤੇ ਫੈਲਿਆ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -514,34 +516,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which is the smallest of the five oceans by surface area?",
+        "stem": "Which is the smallest ocean in the world?",
         "options": [
-          "Arctic",
-          "Indian",
-          "Atlantic",
-          "Southern"
+          "Arctic Ocean",
+          "Indian Ocean",
+          "Atlantic Ocean",
+          "Southern Ocean"
         ],
-        "explanation": "The Arctic is the smallest ocean. It occupies the region around the North Pole."
+        "explanation": "The Arctic Ocean lies around the North Pole and is also the shallowest ocean."
       },
       "hi": {
-        "stem": "सतही क्षेत्रफल के आधार पर पाँच महासागरों में सबसे छोटा कौन-सा है?",
+        "stem": "विश्व का सबसे छोटा महासागर कौन-सा है?",
         "options": [
-          "आर्कटिक",
-          "हिंद",
-          "अटलांटिक",
-          "दक्षिणी"
+          "आर्कटिक महासागर",
+          "हिंद महासागर",
+          "अटलांटिक महासागर",
+          "दक्षिणी महासागर"
         ],
-        "explanation": "आर्कटिक सबसे छोटा महासागर है। यह उत्तरी ध्रुव के आसपास का क्षेत्र घेरे हुए है।"
+        "explanation": "आर्कटिक महासागर उत्तरी ध्रुव के आसपास है। यह सबसे उथला महासागर भी है।"
       },
       "pa": {
-        "stem": "ਸਤਹੀ ਖੇਤਰਫਲ ਪੱਖੋਂ ਪੰਜ ਮਹਾਂਸਾਗਰਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਛੋਟਾ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਮਹਾਂਸਾਗਰ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਆਰਕਟਿਕ",
-          "ਹਿੰਦ",
-          "ਅਟਲਾਂਟਿਕ",
-          "ਦੱਖਣੀ"
+          "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ",
+          "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+          "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ",
+          "ਦੱਖਣੀ ਮਹਾਂਸਾਗਰ"
         ],
-        "explanation": "ਆਰਕਟਿਕ ਸਭ ਤੋਂ ਛੋਟਾ ਮਹਾਂਸਾਗਰ ਹੈ। ਇਹ ਉੱਤਰੀ ਧਰੁਵ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਖੇਤਰ ਵਿੱਚ ਹੈ।"
+        "explanation": "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ ਉੱਤਰੀ ਧਰੁਵ ਦੁਆਲੇ ਹੈ। ਇਹ ਸਭ ਤੋਂ ਘੱਟ ਡੂੰਘਾ ਮਹਾਂਸਾਗਰ ਵੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -556,34 +558,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which ocean separates South America from Africa?",
+        "stem": "Which ocean lies between South America and Africa?",
         "options": [
-          "Atlantic",
-          "Pacific",
-          "Arctic",
-          "Indian"
+          "Atlantic Ocean",
+          "Pacific Ocean",
+          "Arctic Ocean",
+          "Indian Ocean"
         ],
-        "explanation": "The Atlantic lies east of South America and west of Africa. Their facing coasts helped inspire early continental-drift arguments."
+        "explanation": "The Atlantic Ocean is east of South America and west of Africa."
       },
       "hi": {
-        "stem": "दक्षिणी अमेरिका और अफ्रीका के बीच कौन-सा महासागर है?",
+        "stem": "दक्षिण अमेरिका और अफ्रीका के बीच कौन-सा महासागर है?",
         "options": [
-          "अटलांटिक",
-          "प्रशांत",
-          "आर्कटिक",
-          "हिंद"
+          "अटलांटिक महासागर",
+          "प्रशांत महासागर",
+          "आर्कटिक महासागर",
+          "हिंद महासागर"
         ],
-        "explanation": "अटलांटिक दक्षिणी अमेरिका के पूर्व और अफ्रीका के पश्चिम में है। इनके आमने-सामने के तटों की बनावट ने महाद्वीपीय विस्थापन के विचार को प्रेरित किया।"
+        "explanation": "अटलांटिक महासागर दक्षिण अमेरिका के पूर्व और अफ्रीका के पश्चिम में है।"
       },
       "pa": {
         "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਅਫ਼ਰੀਕਾ ਵਿਚਕਾਰ ਕਿਹੜਾ ਮਹਾਂਸਾਗਰ ਹੈ?",
         "options": [
-          "ਅਟਲਾਂਟਿਕ",
-          "ਪ੍ਰਸ਼ਾਂਤ",
-          "ਆਰਕਟਿਕ",
-          "ਹਿੰਦ"
+          "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ",
+          "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ",
+          "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ",
+          "ਹਿੰਦ ਮਹਾਂਸਾਗਰ"
         ],
-        "explanation": "ਅਟਲਾਂਟਿਕ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਪੂਰਬ ਅਤੇ ਅਫ਼ਰੀਕਾ ਦੇ ਪੱਛਮ ਵਿੱਚ ਹੈ। ਆਹਮੋ-ਸਾਹਮਣੇ ਦੇ ਤੱਟਾਂ ਦੀ ਬਣਤਰ ਨੇ ਮਹਾਂਦੀਪੀ ਖਿਸਕਾਅ ਦੇ ਵਿਚਾਰ ਨੂੰ ਪ੍ਰੇਰਿਆ।"
+        "explanation": "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਪੂਰਬ ਅਤੇ ਅਫ਼ਰੀਕਾ ਦੇ ਪੱਛਮ ਵੱਲ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -600,32 +602,32 @@
       "en": {
         "stem": "Which ocean has Asia to its north, Africa to its west and Australia to its east?",
         "options": [
-          "Indian",
-          "Atlantic",
-          "Pacific",
-          "Arctic"
+          "Indian Ocean",
+          "Atlantic Ocean",
+          "Pacific Ocean",
+          "Arctic Ocean"
         ],
-        "explanation": "These continental boundaries identify the Indian Ocean. It opens towards the Southern Ocean to the south."
+        "explanation": "The Indian Ocean is the third largest ocean and the only one named after a country."
       },
       "hi": {
         "stem": "किस महासागर के उत्तर में एशिया, पश्चिम में अफ्रीका और पूर्व में ऑस्ट्रेलिया है?",
         "options": [
-          "हिंद",
-          "अटलांटिक",
-          "प्रशांत",
-          "आर्कटिक"
+          "हिंद महासागर",
+          "अटलांटिक महासागर",
+          "प्रशांत महासागर",
+          "आर्कटिक महासागर"
         ],
-        "explanation": "ये महाद्वीपीय सीमाएँ हिंद महासागर की पहचान कराती हैं। दक्षिण में यह दक्षिणी महासागर की ओर खुलता है।"
+        "explanation": "हिंद महासागर तीसरा सबसे बड़ा महासागर है। केवल इसी महासागर का नाम किसी देश के नाम पर है।"
       },
       "pa": {
         "stem": "ਕਿਹੜੇ ਮਹਾਂਸਾਗਰ ਦੇ ਉੱਤਰ ਵੱਲ ਏਸ਼ੀਆ, ਪੱਛਮ ਵੱਲ ਅਫ਼ਰੀਕਾ ਅਤੇ ਪੂਰਬ ਵੱਲ ਆਸਟ੍ਰੇਲੀਆ ਹੈ?",
         "options": [
-          "ਹਿੰਦ",
-          "ਅਟਲਾਂਟਿਕ",
-          "ਪ੍ਰਸ਼ਾਂਤ",
-          "ਆਰਕਟਿਕ"
+          "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+          "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ",
+          "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ",
+          "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ"
         ],
-        "explanation": "ਇਹ ਮਹਾਂਦੀਪੀ ਹੱਦਾਂ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਦੀ ਪਛਾਣ ਕਰਵਾਉਂਦੀਆਂ ਹਨ। ਦੱਖਣ ਵੱਲ ਇਹ ਦੱਖਣੀ ਮਹਾਂਸਾਗਰ ਨਾਲ ਮਿਲਦਾ ਹੈ।"
+        "explanation": "ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਤੀਜਾ ਸਭ ਤੋਂ ਵੱਡਾ ਮਹਾਂਸਾਗਰ ਹੈ। ਸਿਰਫ਼ ਇਸੇ ਮਹਾਂਸਾਗਰ ਦਾ ਨਾਂ ਕਿਸੇ ਦੇਸ਼ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -640,14 +642,14 @@
     ],
     "locales": {
       "en": {
-        "stem": "Approximately what percentage of Earth's surface is covered by water?",
+        "stem": "About what percentage of the Earth's surface is covered with water?",
         "options": [
           "71%",
           "29%",
           "50%",
           "90%"
         ],
-        "explanation": "Water covers about 71% of Earth's surface; land occupies about 29%. These are approximate surface-area shares."
+        "explanation": "About 71% of the surface is water and about 29% is land."
       },
       "hi": {
         "stem": "पृथ्वी की सतह का लगभग कितना प्रतिशत भाग जल से ढका है?",
@@ -657,17 +659,17 @@
           "50%",
           "90%"
         ],
-        "explanation": "पृथ्वी की सतह पर लगभग 71% जल और 29% स्थल है। ये सतही क्षेत्रफल के अनुमानित अनुपात हैं।"
+        "explanation": "सतह का लगभग 71% भाग जल और लगभग 29% भाग स्थल है।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦੀ ਸਤਹ ਦਾ ਲਗਭਗ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹਿੱਸਾ ਪਾਣੀ ਨਾਲ ਢੱਕਿਆ ਹੈ?",
+        "stem": "ਧਰਤੀ ਦੀ ਸਤਹ ਦਾ ਲਗਭਗ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹਿੱਸਾ ਪਾਣੀ ਨਾਲ ਢਕਿਆ ਹੈ?",
         "options": [
           "71%",
           "29%",
           "50%",
           "90%"
         ],
-        "explanation": "ਧਰਤੀ ਦੀ ਸਤਹ ਉੱਤੇ ਲਗਭਗ 71% ਪਾਣੀ ਅਤੇ 29% ਥਲ ਹੈ। ਇਹ ਸਤਹੀ ਖੇਤਰਫਲ ਦੇ ਲਗਭਗ ਅਨੁਪਾਤ ਹਨ।"
+        "explanation": "ਸਤਹ ਦਾ ਲਗਭਗ 71% ਹਿੱਸਾ ਪਾਣੀ ਅਤੇ ਲਗਭਗ 29% ਹਿੱਸਾ ਥਲ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -678,38 +680,39 @@
     "objective": "land-distribution",
     "difficulty": "Medium",
     "sourceIds": [
+      "RWU-OCEANOGRAPHY",
       "NCERT-DOMAINS"
     ],
     "locales": {
       "en": {
-        "stem": "How is Earth's land area distributed between the Northern and Southern Hemispheres?",
+        "stem": "Which hemisphere is known as the 'Water Hemisphere'?",
         "options": [
-          "More land lies in the Northern Hemisphere",
-          "More land lies in the Southern Hemisphere",
-          "The two hemispheres have equal land areas",
-          "The Northern Hemisphere has twice as much land as water"
+          "Southern Hemisphere",
+          "Northern Hemisphere",
+          "Eastern Hemisphere",
+          "Western Hemisphere"
         ],
-        "explanation": "Most continental land is in the Northern Hemisphere. This does not mean that land occupies most of that hemisphere's surface."
+        "explanation": "About 81% of the Southern Hemisphere is water. The Northern Hemisphere has more land."
       },
       "hi": {
-        "stem": "उत्तरी और दक्षिणी गोलार्धों में पृथ्वी का स्थल भाग किस प्रकार बँटा है?",
+        "stem": "किस गोलार्ध को ‘जल गोलार्ध’ कहते हैं?",
         "options": [
-          "अधिक स्थल भाग उत्तरी गोलार्ध में है",
-          "अधिक स्थल भाग दक्षिणी गोलार्ध में है",
-          "दोनों गोलार्धों में स्थल क्षेत्रफल समान है",
-          "उत्तरी गोलार्ध में स्थल क्षेत्रफल जल क्षेत्रफल का दोगुना है"
+          "दक्षिणी गोलार्ध",
+          "उत्तरी गोलार्ध",
+          "पूर्वी गोलार्ध",
+          "पश्चिमी गोलार्ध"
         ],
-        "explanation": "महाद्वीपीय स्थल का बड़ा भाग उत्तरी गोलार्ध में है। इसका अर्थ यह नहीं कि उस गोलार्ध की अधिकतर सतह स्थल है।"
+        "explanation": "दक्षिणी गोलार्ध का लगभग 81% भाग जल है। उत्तरी गोलार्ध में स्थल भाग अधिक है।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦਾ ਥਲ ਭਾਗ ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਅਰਧ-ਗੋਲਿਆਂ ਵਿੱਚ ਕਿਵੇਂ ਵੰਡਿਆ ਹੋਇਆ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਅਰਧ-ਗੋਲੇ ਨੂੰ ‘ਜਲ ਅਰਧ-ਗੋਲਾ’ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਵੱਧ ਥਲ ਭਾਗ ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਹੈ",
-          "ਵੱਧ ਥਲ ਭਾਗ ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਹੈ",
-          "ਦੋਵੇਂ ਅਰਧ-ਗੋਲਿਆਂ ਦਾ ਥਲ ਖੇਤਰਫਲ ਬਰਾਬਰ ਹੈ",
-          "ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਥਲ ਦਾ ਖੇਤਰਫਲ ਪਾਣੀ ਦੇ ਖੇਤਰਫਲ ਤੋਂ ਦੁੱਗਣਾ ਹੈ"
+          "ਦੱਖਣੀ ਅਰਧ-ਗੋਲਾ",
+          "ਉੱਤਰੀ ਅਰਧ-ਗੋਲਾ",
+          "ਪੂਰਬੀ ਅਰਧ-ਗੋਲਾ",
+          "ਪੱਛਮੀ ਅਰਧ-ਗੋਲਾ"
         ],
-        "explanation": "ਮਹਾਂਦੀਪੀ ਥਲ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਹੈ। ਇਸ ਦਾ ਅਰਥ ਇਹ ਨਹੀਂ ਕਿ ਉਸ ਅਰਧ-ਗੋਲੇ ਦੀ ਜ਼ਿਆਦਾਤਰ ਸਤਹ ਥਲ ਹੈ।"
+        "explanation": "ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਲਗਭਗ 81% ਹਿੱਸਾ ਪਾਣੀ ਹੈ। ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਥਲ ਵੱਧ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -724,34 +727,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which narrow land bridge connects North and South America?",
+        "stem": "Which narrow strip of land joins North America and South America?",
         "options": [
           "Isthmus of Panama",
           "Isthmus of Suez",
-          "Strait of Gibraltar",
-          "Bering Strait"
+          "Isthmus of Kra",
+          "Isthmus of Corinth"
         ],
-        "explanation": "The Isthmus of Panama connects the American landmasses. An isthmus is land, whereas a strait is a water passage."
+        "explanation": "An isthmus is a narrow strip of land joining two larger land areas. The Panama Canal is cut through it."
       },
       "hi": {
-        "stem": "उत्तरी और दक्षिणी अमेरिका को कौन-सा संकरा भूभाग जोड़ता है?",
+        "stem": "उत्तरी अमेरिका और दक्षिण अमेरिका को ज़मीन की कौन-सी सँकरी पट्टी जोड़ती है?",
         "options": [
           "पनामा स्थलडमरूमध्य",
           "स्वेज स्थलडमरूमध्य",
-          "जिब्राल्टर जलडमरूमध्य",
-          "बेरिंग जलडमरूमध्य"
+          "क्रा स्थलडमरूमध्य",
+          "कोरिंथ स्थलडमरूमध्य"
         ],
-        "explanation": "पनामा स्थलडमरूमध्य दोनों अमेरिकी भूभागों को जोड़ता है। स्थलडमरूमध्य भूमि की पट्टी है, जबकि जलडमरूमध्य जल का मार्ग है।"
+        "explanation": "दो बड़े भूभागों को जोड़ने वाली सँकरी पट्टी को स्थलडमरूमध्य कहते हैं। पनामा नहर इसी को काटकर बनी है।"
       },
       "pa": {
-        "stem": "ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਅਮਰੀਕਾ ਨੂੰ ਕਿਹੜੀ ਤੰਗ ਥਲ-ਪੱਟੀ ਜੋੜਦੀ ਹੈ?",
+        "stem": "ਉੱਤਰੀ ਅਮਰੀਕਾ ਅਤੇ ਦੱਖਣੀ ਅਮਰੀਕਾ ਨੂੰ ਜ਼ਮੀਨ ਦੀ ਕਿਹੜੀ ਤੰਗ ਪੱਟੀ ਜੋੜਦੀ ਹੈ?",
         "options": [
-          "ਪਨਾਮਾ ਦੀ ਤੰਗ ਥਲ-ਪੱਟੀ",
-          "ਸੁਏਜ਼ ਦੀ ਤੰਗ ਥਲ-ਪੱਟੀ",
-          "ਜਿਬਰਾਲਟਰ ਜਲਡਮਰੂ",
-          "ਬੇਰਿੰਗ ਜਲਡਮਰੂ"
+          "ਪਨਾਮਾ ਥਲਡਮਰੂ",
+          "ਸੁਏਜ਼ ਥਲਡਮਰੂ",
+          "ਕ੍ਰਾ ਥਲਡਮਰੂ",
+          "ਕੋਰਿੰਥ ਥਲਡਮਰੂ"
         ],
-        "explanation": "ਪਨਾਮਾ ਦੀ ਤੰਗ ਥਲ-ਪੱਟੀ ਦੋਵੇਂ ਅਮਰੀਕੀ ਭੂਖੰਡਾਂ ਨੂੰ ਜੋੜਦੀ ਹੈ। ਇਹ ਜ਼ਮੀਨ ਦੀ ਪੱਟੀ ਹੈ, ਜਦਕਿ ਜਲਡਮਰੂ ਪਾਣੀ ਦਾ ਰਸਤਾ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਦੋ ਵੱਡੇ ਥਲ ਭਾਗਾਂ ਨੂੰ ਜੋੜਨ ਵਾਲੀ ਤੰਗ ਪੱਟੀ ਨੂੰ ਥਲਡਮਰੂ ਕਹਿੰਦੇ ਹਨ। ਪਨਾਮਾ ਨਹਿਰ ਇਸੇ ਨੂੰ ਕੱਟ ਕੇ ਬਣੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -766,34 +769,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "The Isthmus of Suez forms the land connection between which continents?",
+        "stem": "The Isthmus of Suez joins which two continents?",
         "options": [
           "Africa and Asia",
           "Europe and Africa",
           "Asia and Australia",
           "Europe and North America"
         ],
-        "explanation": "The Suez isthmus links Africa with Asia. The canal cuts through this narrow land connection."
+        "explanation": "The Suez Canal has been cut through this isthmus. It links the Mediterranean Sea and the Red Sea."
       },
       "hi": {
-        "stem": "स्वेज स्थलडमरूमध्य किन महाद्वीपों के बीच स्थल-संपर्क बनाता है?",
+        "stem": "स्वेज स्थलडमरूमध्य किन दो महाद्वीपों को जोड़ता है?",
         "options": [
           "अफ्रीका और एशिया",
           "यूरोप और अफ्रीका",
           "एशिया और ऑस्ट्रेलिया",
           "यूरोप और उत्तरी अमेरिका"
         ],
-        "explanation": "स्वेज की स्थल-पट्टी अफ्रीका और एशिया को जोड़ती है। नहर इसी संकरे स्थल-संपर्क को काटकर बनाई गई है।"
+        "explanation": "स्वेज नहर इसी को काटकर बनाई गई है। यह भूमध्य सागर और लाल सागर को जोड़ती है।"
       },
       "pa": {
-        "stem": "ਸੁਏਜ਼ ਦੀ ਤੰਗ ਥਲ-ਪੱਟੀ ਕਿਹੜੇ ਮਹਾਂਦੀਪਾਂ ਨੂੰ ਜੋੜਦੀ ਹੈ?",
+        "stem": "ਸੁਏਜ਼ ਥਲਡਮਰੂ ਕਿਹੜੇ ਦੋ ਮਹਾਂਦੀਪਾਂ ਨੂੰ ਜੋੜਦਾ ਹੈ?",
         "options": [
           "ਅਫ਼ਰੀਕਾ ਅਤੇ ਏਸ਼ੀਆ",
           "ਯੂਰਪ ਅਤੇ ਅਫ਼ਰੀਕਾ",
           "ਏਸ਼ੀਆ ਅਤੇ ਆਸਟ੍ਰੇਲੀਆ",
           "ਯੂਰਪ ਅਤੇ ਉੱਤਰੀ ਅਮਰੀਕਾ"
         ],
-        "explanation": "ਸੁਏਜ਼ ਦੀ ਤੰਗ ਥਲ-ਪੱਟੀ ਅਫ਼ਰੀਕਾ ਅਤੇ ਏਸ਼ੀਆ ਨੂੰ ਜੋੜਦੀ ਹੈ। ਨਹਿਰ ਇਸੇ ਪੱਟੀ ਵਿੱਚੋਂ ਕੱਢੀ ਗਈ ਹੈ।"
+        "explanation": "ਸੁਏਜ਼ ਨਹਿਰ ਇਸੇ ਨੂੰ ਕੱਟ ਕੇ ਬਣੀ ਹੈ। ਇਹ ਭੂਮੱਧ ਸਾਗਰ ਅਤੇ ਲਾਲ ਸਾਗਰ ਨੂੰ ਜੋੜਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -808,34 +811,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "The Bering Strait separates which continents?",
+        "stem": "The Bering Strait separates which two continents?",
         "options": [
           "Asia and North America",
           "Asia and Europe",
           "Africa and Europe",
           "Australia and Antarctica"
         ],
-        "explanation": "The strait lies between eastern Siberia and Alaska. These belong to Asia and North America respectively."
+        "explanation": "The strait lies between Russia (Siberia) and the USA (Alaska)."
       },
       "hi": {
-        "stem": "बेरिंग जलडमरूमध्य किन महाद्वीपों को अलग करता है?",
+        "stem": "बेरिंग जलडमरूमध्य किन दो महाद्वीपों को अलग करता है?",
         "options": [
           "एशिया और उत्तरी अमेरिका",
           "एशिया और यूरोप",
           "अफ्रीका और यूरोप",
           "ऑस्ट्रेलिया और अंटार्कटिका"
         ],
-        "explanation": "यह जलडमरूमध्य पूर्वी साइबेरिया और अलास्का के बीच है, जो क्रमशः एशिया और उत्तरी अमेरिका में हैं।"
+        "explanation": "यह रूस (साइबेरिया) और अमेरिका (अलास्का) के बीच है।"
       },
       "pa": {
-        "stem": "ਬੇਰਿੰਗ ਜਲਡਮਰੂ ਕਿਹੜੇ ਮਹਾਂਦੀਪਾਂ ਨੂੰ ਵੱਖ ਕਰਦਾ ਹੈ?",
+        "stem": "ਬੇਰਿੰਗ ਜਲਡਮਰੂ ਕਿਹੜੇ ਦੋ ਮਹਾਂਦੀਪਾਂ ਨੂੰ ਵੱਖ ਕਰਦਾ ਹੈ?",
         "options": [
           "ਏਸ਼ੀਆ ਅਤੇ ਉੱਤਰੀ ਅਮਰੀਕਾ",
           "ਏਸ਼ੀਆ ਅਤੇ ਯੂਰਪ",
           "ਅਫ਼ਰੀਕਾ ਅਤੇ ਯੂਰਪ",
           "ਆਸਟ੍ਰੇਲੀਆ ਅਤੇ ਅੰਟਾਰਕਟਿਕਾ"
         ],
-        "explanation": "ਇਹ ਜਲਡਮਰੂ ਪੂਰਬੀ ਸਾਇਬੇਰੀਆ ਅਤੇ ਅਲਾਸਕਾ ਵਿਚਕਾਰ ਹੈ। ਇਹ ਕ੍ਰਮਵਾਰ ਏਸ਼ੀਆ ਅਤੇ ਉੱਤਰੀ ਅਮਰੀਕਾ ਵਿੱਚ ਹਨ।"
+        "explanation": "ਇਹ ਰੂਸ (ਸਾਇਬੇਰੀਆ) ਅਤੇ ਅਮਰੀਕਾ (ਅਲਾਸਕਾ) ਵਿਚਕਾਰ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -850,34 +853,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Arrange the following continents in decreasing order of area.",
+        "stem": "Which of the following shows the continents in decreasing order of area?",
         "options": [
           "Asia → Africa → North America → South America",
           "Africa → Asia → South America → North America",
           "Asia → North America → Africa → South America",
           "North America → Asia → Africa → South America"
         ],
-        "explanation": "Asia and Africa rank first and second by area. North America is larger than South America."
+        "explanation": "After these four come Antarctica, Europe and Australia."
       },
       "hi": {
-        "stem": "निम्नलिखित महाद्वीपों को क्षेत्रफल के घटते क्रम में रखें।",
+        "stem": "क्षेत्रफल के घटते क्रम में महाद्वीपों का सही क्रम कौन-सा है?",
         "options": [
-          "एशिया → अफ्रीका → उत्तरी अमेरिका → दक्षिणी अमेरिका",
-          "अफ्रीका → एशिया → दक्षिणी अमेरिका → उत्तरी अमेरिका",
-          "एशिया → उत्तरी अमेरिका → अफ्रीका → दक्षिणी अमेरिका",
-          "उत्तरी अमेरिका → एशिया → अफ्रीका → दक्षिणी अमेरिका"
+          "एशिया → अफ्रीका → उत्तरी अमेरिका → दक्षिण अमेरिका",
+          "अफ्रीका → एशिया → दक्षिण अमेरिका → उत्तरी अमेरिका",
+          "एशिया → उत्तरी अमेरिका → अफ्रीका → दक्षिण अमेरिका",
+          "उत्तरी अमेरिका → एशिया → अफ्रीका → दक्षिण अमेरिका"
         ],
-        "explanation": "क्षेत्रफल में एशिया पहले और अफ्रीका दूसरे स्थान पर है। उत्तरी अमेरिका का क्षेत्रफल दक्षिणी अमेरिका से अधिक है।"
+        "explanation": "इन चारों के बाद अंटार्कटिका, यूरोप और ऑस्ट्रेलिया आते हैं।"
       },
       "pa": {
-        "stem": "ਹੇਠਾਂ ਦਿੱਤੇ ਮਹਾਂਦੀਪਾਂ ਨੂੰ ਖੇਤਰਫਲ ਦੇ ਘਟਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।",
+        "stem": "ਖੇਤਰਫਲ ਦੇ ਘਟਦੇ ਕ੍ਰਮ ਵਿੱਚ ਮਹਾਂਦੀਪਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
         "options": [
           "ਏਸ਼ੀਆ → ਅਫ਼ਰੀਕਾ → ਉੱਤਰੀ ਅਮਰੀਕਾ → ਦੱਖਣੀ ਅਮਰੀਕਾ",
           "ਅਫ਼ਰੀਕਾ → ਏਸ਼ੀਆ → ਦੱਖਣੀ ਅਮਰੀਕਾ → ਉੱਤਰੀ ਅਮਰੀਕਾ",
           "ਏਸ਼ੀਆ → ਉੱਤਰੀ ਅਮਰੀਕਾ → ਅਫ਼ਰੀਕਾ → ਦੱਖਣੀ ਅਮਰੀਕਾ",
           "ਉੱਤਰੀ ਅਮਰੀਕਾ → ਏਸ਼ੀਆ → ਅਫ਼ਰੀਕਾ → ਦੱਖਣੀ ਅਮਰੀਕਾ"
         ],
-        "explanation": "ਖੇਤਰਫਲ ਵਿੱਚ ਏਸ਼ੀਆ ਪਹਿਲੇ ਅਤੇ ਅਫ਼ਰੀਕਾ ਦੂਜੇ ਸਥਾਨ ਉੱਤੇ ਹੈ। ਉੱਤਰੀ ਅਮਰੀਕਾ ਦਾ ਖੇਤਰਫਲ ਦੱਖਣੀ ਅਮਰੀਕਾ ਨਾਲੋਂ ਵੱਧ ਹੈ।"
+        "explanation": "ਇਹਨਾਂ ਚਾਰਾਂ ਤੋਂ ਬਾਅਦ ਅੰਟਾਰਕਟਿਕਾ, ਯੂਰਪ ਅਤੇ ਆਸਟ੍ਰੇਲੀਆ ਆਉਂਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -885,41 +888,41 @@
   {
     "id": "WGE-001-CP001-Q022",
     "cpId": "WGE-001-CP001",
-    "objective": "polar-comparison",
+    "objective": "ocean-area-order",
     "difficulty": "Hard",
     "sourceIds": [
       "NCERT-DOMAINS"
     ],
     "locales": {
       "en": {
-        "stem": "Which option correctly identifies the locations of the North and South Poles?",
+        "stem": "Which of the following shows the oceans in decreasing order of area?",
         "options": [
-          "North Pole—ocean; South Pole—continent",
-          "North Pole—continent; South Pole—ocean",
-          "Both poles—continents",
-          "Both poles—open ocean basins"
+          "Pacific → Atlantic → Indian → Arctic",
+          "Atlantic → Pacific → Indian → Arctic",
+          "Pacific → Indian → Atlantic → Arctic",
+          "Pacific → Atlantic → Arctic → Indian"
         ],
-        "explanation": "Arctic ice rests largely on ocean water; Antarctic ice at the South Pole rests on land. Ice cover does not make the underlying settings identical."
+        "explanation": "The Pacific is the largest and the Arctic is the smallest. The Southern Ocean comes between the Indian and the Arctic."
       },
       "hi": {
-        "stem": "उत्तरी और दक्षिणी ध्रुव की स्थिति किस विकल्प में सही दी गई है?",
+        "stem": "क्षेत्रफल के घटते क्रम में महासागरों का सही क्रम कौन-सा है?",
         "options": [
-          "उत्तरी ध्रुव—महासागर; दक्षिणी ध्रुव—महाद्वीप",
-          "उत्तरी ध्रुव—महाद्वीप; दक्षिणी ध्रुव—महासागर",
-          "दोनों ध्रुव—महाद्वीप",
-          "दोनों ध्रुव—खुले महासागरीय बेसिन"
+          "प्रशांत → अटलांटिक → हिंद → आर्कटिक",
+          "अटलांटिक → प्रशांत → हिंद → आर्कटिक",
+          "प्रशांत → हिंद → अटलांटिक → आर्कटिक",
+          "प्रशांत → अटलांटिक → आर्कटिक → हिंद"
         ],
-        "explanation": "आर्कटिक की बर्फ मुख्यतः समुद्री जल पर है; दक्षिण ध्रुव पर अंटार्कटिक बर्फ के नीचे भूमि है। बर्फ होने से दोनों की आधारभूत स्थिति समान नहीं हो जाती।"
+        "explanation": "प्रशांत सबसे बड़ा और आर्कटिक सबसे छोटा है। दक्षिणी महासागर हिंद और आर्कटिक के बीच आता है।"
       },
       "pa": {
-        "stem": "ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਧਰੁਵ ਦੀ ਸਥਿਤੀ ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਸਹੀ ਦਿੱਤੀ ਗਈ ਹੈ?",
+        "stem": "ਖੇਤਰਫਲ ਦੇ ਘਟਦੇ ਕ੍ਰਮ ਵਿੱਚ ਮਹਾਂਸਾਗਰਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਉੱਤਰੀ ਧਰੁਵ—ਮਹਾਂਸਾਗਰ; ਦੱਖਣੀ ਧਰੁਵ—ਮਹਾਂਦੀਪ",
-          "ਉੱਤਰੀ ਧਰੁਵ—ਮਹਾਂਦੀਪ; ਦੱਖਣੀ ਧਰੁਵ—ਮਹਾਂਸਾਗਰ",
-          "ਦੋਵੇਂ ਧਰੁਵ—ਮਹਾਂਦੀਪ",
-          "ਦੋਵੇਂ ਧਰੁਵ—ਖੁੱਲ੍ਹੇ ਮਹਾਂਸਾਗਰੀ ਬੇਸਿਨ"
+          "ਪ੍ਰਸ਼ਾਂਤ → ਅਟਲਾਂਟਿਕ → ਹਿੰਦ → ਆਰਕਟਿਕ",
+          "ਅਟਲਾਂਟਿਕ → ਪ੍ਰਸ਼ਾਂਤ → ਹਿੰਦ → ਆਰਕਟਿਕ",
+          "ਪ੍ਰਸ਼ਾਂਤ → ਹਿੰਦ → ਅਟਲਾਂਟਿਕ → ਆਰਕਟਿਕ",
+          "ਪ੍ਰਸ਼ਾਂਤ → ਅਟਲਾਂਟਿਕ → ਆਰਕਟਿਕ → ਹਿੰਦ"
         ],
-        "explanation": "ਆਰਕਟਿਕ ਦੀ ਬਰਫ਼ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਸਮੁੰਦਰੀ ਪਾਣੀ ਉੱਤੇ ਹੈ; ਦੱਖਣੀ ਧਰੁਵ ਦੀ ਬਰਫ਼ ਹੇਠਾਂ ਜ਼ਮੀਨ ਹੈ। ਬਰਫ਼ ਹੋਣ ਨਾਲ ਦੋਵਾਂ ਦੀ ਭੂਗੋਲਿਕ ਸਥਿਤੀ ਇੱਕੋ ਜਿਹੀ ਨਹੀਂ ਬਣ ਜਾਂਦੀ।"
+        "explanation": "ਪ੍ਰਸ਼ਾਂਤ ਸਭ ਤੋਂ ਵੱਡਾ ਅਤੇ ਆਰਕਟਿਕ ਸਭ ਤੋਂ ਛੋਟਾ ਹੈ। ਦੱਖਣੀ ਮਹਾਂਸਾਗਰ ਹਿੰਦ ਅਤੇ ਆਰਕਟਿਕ ਦੇ ਵਿਚਕਾਰ ਆਉਂਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -927,41 +930,42 @@
   {
     "id": "WGE-001-CP001-Q023",
     "cpId": "WGE-001-CP001",
-    "objective": "equator-mainlands",
+    "objective": "equatorial-bulge-reason",
     "difficulty": "Hard",
     "sourceIds": [
-      "NCERT-DOMAINS"
+      "NASA-EARTH-FACTSHEET",
+      "NASA-EARTH"
     ],
     "locales": {
       "en": {
-        "stem": "The equator crosses the mainland of both continents in which pair?",
+        "stem": "Assertion (A): The Earth bulges at the Equator and is flattened at the poles.\nReason (R): The Earth's rotation produces a centrifugal force that is greatest at the Equator.",
         "options": [
-          "Africa and South America",
-          "Europe and Africa",
-          "Australia and South America",
-          "North America and Europe"
+          "Both A and R are true, and R explains A",
+          "Both A and R are true, but R does not explain A",
+          "A is true, but R is false",
+          "A is false, but R is true"
         ],
-        "explanation": "The equator crosses the African and South American mainlands. In Asia it crosses islands of Indonesia, not the Asian mainland."
+        "explanation": "The spinning Earth is pushed outward most at the Equator. So the equatorial diameter (12,756 km) is about 42 km more than the polar diameter (12,714 km)."
       },
       "hi": {
-        "stem": "किस युग्म के दोनों महाद्वीपों के मुख्य भूभाग से भूमध्य रेखा गुजरती है?",
+        "stem": "अभिकथन (A): पृथ्वी भूमध्य रेखा पर उभरी हुई और ध्रुवों पर चपटी है।\nकारण (R): पृथ्वी के घूर्णन से अपकेंद्री बल बनता है, जो भूमध्य रेखा पर सबसे अधिक होता है।",
         "options": [
-          "अफ्रीका और दक्षिणी अमेरिका",
-          "यूरोप और अफ्रीका",
-          "ऑस्ट्रेलिया और दक्षिणी अमेरिका",
-          "उत्तरी अमेरिका और यूरोप"
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A सही है, पर R ग़लत है",
+          "A ग़लत है, पर R सही है"
         ],
-        "explanation": "भूमध्य रेखा अफ्रीका और दक्षिणी अमेरिका की मुख्यभूमि को काटती है। एशिया में यह इंडोनेशिया के द्वीपों से गुजरती है, एशियाई मुख्यभूमि से नहीं।"
+        "explanation": "घूमती पृथ्वी पर बाहर की ओर बल भूमध्य रेखा पर सबसे अधिक लगता है। इसलिए भूमध्यरेखीय व्यास (12,756 किमी) ध्रुवीय व्यास (12,714 किमी) से लगभग 42 किमी अधिक है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਜੋੜੀ ਦੇ ਦੋਵੇਂ ਮਹਾਂਦੀਪਾਂ ਦੇ ਮੁੱਖ ਥਲ ਭਾਗ ਵਿੱਚੋਂ ਭੂਮੱਧ ਰੇਖਾ ਲੰਘਦੀ ਹੈ?",
+        "stem": "ਕਥਨ (A): ਧਰਤੀ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਉੱਭਰੀ ਹੋਈ ਅਤੇ ਧਰੁਵਾਂ ਉੱਤੇ ਚਪਟੀ ਹੈ।\nਕਾਰਨ (R): ਧਰਤੀ ਦੇ ਧੁਰੀ ਦੁਆਲੇ ਘੁੰਮਣ ਨਾਲ ਅਪਕੇਂਦਰੀ ਬਲ ਬਣਦਾ ਹੈ, ਜੋ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ।",
         "options": [
-          "ਅਫ਼ਰੀਕਾ ਅਤੇ ਦੱਖਣੀ ਅਮਰੀਕਾ",
-          "ਯੂਰਪ ਅਤੇ ਅਫ਼ਰੀਕਾ",
-          "ਆਸਟ੍ਰੇਲੀਆ ਅਤੇ ਦੱਖਣੀ ਅਮਰੀਕਾ",
-          "ਉੱਤਰੀ ਅਮਰੀਕਾ ਅਤੇ ਯੂਰਪ"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
         ],
-        "explanation": "ਭੂਮੱਧ ਰੇਖਾ ਅਫ਼ਰੀਕਾ ਅਤੇ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੀ ਮੁੱਖ ਭੂਮੀ ਨੂੰ ਕੱਟਦੀ ਹੈ। ਏਸ਼ੀਆ ਵਿੱਚ ਇਹ ਇੰਡੋਨੇਸ਼ੀਆ ਦੇ ਟਾਪੂਆਂ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ, ਮੁੱਖ ਭੂਮੀ ਵਿੱਚੋਂ ਨਹੀਂ।"
+        "explanation": "ਘੁੰਮਦੀ ਧਰਤੀ ਉੱਤੇ ਬਾਹਰ ਵੱਲ ਦਾ ਬਲ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਸਭ ਤੋਂ ਵੱਧ ਲੱਗਦਾ ਹੈ। ਇਸ ਲਈ ਭੂ-ਮੱਧ ਰੇਖਾ ਵਾਲਾ ਵਿਆਸ (12,756 ਕਿਲੋਮੀਟਰ) ਧਰੁਵੀ ਵਿਆਸ (12,714 ਕਿਲੋਮੀਟਰ) ਤੋਂ ਲਗਭਗ 42 ਕਿਲੋਮੀਟਰ ਵੱਧ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -969,41 +973,42 @@
   {
     "id": "WGE-001-CP001-Q024",
     "cpId": "WGE-001-CP001",
-    "objective": "connected-ocean",
+    "objective": "earth-circumference",
     "difficulty": "Medium",
     "sourceIds": [
-      "NOAA-OCEANS"
+      "NASA-EARTH-FACTSHEET",
+      "NASA-EARTH"
     ],
     "locales": {
       "en": {
-        "stem": "Why are Earth's oceans regarded as a single global ocean?",
+        "stem": "What is the approximate circumference of the Earth at the Equator?",
         "options": [
-          "Their waters form one connected body",
-          "They all have the same average depth",
-          "Their surface waters have equal salinity",
-          "They lie on a single tectonic plate"
+          "40,075 km",
+          "12,756 km",
+          "30,000 km",
+          "60,000 km"
         ],
-        "explanation": "Ocean names identify regions within a connected system. Water and heat can move between these regions."
+        "explanation": "12,756 km is the equatorial diameter, not the circumference."
       },
       "hi": {
-        "stem": "पृथ्वी के महासागरों को एक विश्व महासागर क्यों माना जाता है?",
+        "stem": "भूमध्य रेखा पर पृथ्वी की परिधि लगभग कितनी है?",
         "options": [
-          "उनका जल एक जुड़ी हुई जलराशि बनाता है",
-          "उनकी औसत गहराई समान है",
-          "उनके सतही जल की लवणता समान है",
-          "वे एक ही विवर्तनिक प्लेट पर स्थित हैं"
+          "40,075 किमी",
+          "12,756 किमी",
+          "30,000 किमी",
+          "60,000 किमी"
         ],
-        "explanation": "महासागरों के नाम एक जुड़े तंत्र के क्षेत्रों को दर्शाते हैं। इन क्षेत्रों के बीच जल और ऊष्मा का आदान-प्रदान होता है।"
+        "explanation": "12,756 किमी भूमध्यरेखीय व्यास है, परिधि नहीं।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦੇ ਮਹਾਂਸਾਗਰਾਂ ਨੂੰ ਇੱਕ ਵਿਸ਼ਵ ਮਹਾਂਸਾਗਰ ਕਿਉਂ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
+        "stem": "ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਧਰਤੀ ਦਾ ਘੇਰਾ ਲਗਭਗ ਕਿੰਨਾ ਹੈ?",
         "options": [
-          "ਉਨ੍ਹਾਂ ਦਾ ਪਾਣੀ ਇੱਕ ਜੁੜੀ ਹੋਈ ਜਲਰਾਸ਼ੀ ਬਣਾਉਂਦਾ ਹੈ",
-          "ਉਨ੍ਹਾਂ ਦੀ ਔਸਤ ਡੂੰਘਾਈ ਇੱਕੋ ਜਿਹੀ ਹੈ",
-          "ਉਨ੍ਹਾਂ ਦੇ ਸਤਹੀ ਪਾਣੀ ਦੀ ਖਾਰਾਪਣ ਮਾਤਰਾ ਇੱਕੋ ਜਿਹੀ ਹੈ",
-          "ਉਹ ਇੱਕੋ ਟੈਕਟੋਨਿਕ ਪਲੇਟ ਉੱਤੇ ਸਥਿਤ ਹਨ"
+          "40,075 ਕਿਲੋਮੀਟਰ",
+          "12,756 ਕਿਲੋਮੀਟਰ",
+          "30,000 ਕਿਲੋਮੀਟਰ",
+          "60,000 ਕਿਲੋਮੀਟਰ"
         ],
-        "explanation": "ਮਹਾਂਸਾਗਰਾਂ ਦੇ ਨਾਂ ਇੱਕ ਜੁੜੇ ਤੰਤਰ ਦੇ ਖੇਤਰਾਂ ਨੂੰ ਦਰਸਾਉਂਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਖੇਤਰਾਂ ਵਿਚਕਾਰ ਪਾਣੀ ਅਤੇ ਤਾਪ ਦਾ ਆਦਾਨ-ਪ੍ਰਦਾਨ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "12,756 ਕਿਲੋਮੀਟਰ ਭੂ-ਮੱਧ ਰੇਖਾ ਵਾਲਾ ਵਿਆਸ ਹੈ, ਘੇਰਾ ਨਹੀਂ।"
       }
     },
     "correctIndex": 0

@@ -10,34 +10,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Latitude measures angular distance north or south of which line?",
+        "stem": "Latitude is the angular distance of a place north or south of which line?",
         "options": [
           "Equator",
           "Prime Meridian",
           "International Date Line",
           "Tropic of Capricorn"
         ],
-        "explanation": "Latitude ranges from 0° at the equator to 90° at either pole. North or south specifies the hemisphere."
+        "explanation": "Latitude is 0° at the Equator and 90° at the poles."
       },
       "hi": {
-        "stem": "अक्षांश किस रेखा से उत्तर या दक्षिण की कोणीय दूरी मापता है?",
+        "stem": "अक्षांश किस रेखा से किसी स्थान की उत्तर या दक्षिण की ओर कोणीय दूरी है?",
         "options": [
           "भूमध्य रेखा",
           "प्रधान मध्याह्न रेखा",
           "अंतरराष्ट्रीय तिथि रेखा",
           "मकर रेखा"
         ],
-        "explanation": "अक्षांश भूमध्य रेखा पर 0° से ध्रुवों पर 90° तक होता है। उत्तर या दक्षिण से गोलार्ध स्पष्ट होता है।"
+        "explanation": "अक्षांश भूमध्य रेखा पर 0° और ध्रुवों पर 90° होता है।"
       },
       "pa": {
-        "stem": "ਵਿਥਕਾਰ ਕਿਹੜੀ ਰੇਖਾ ਤੋਂ ਉੱਤਰ ਜਾਂ ਦੱਖਣ ਵੱਲ ਦੀ ਕੋਣੀ ਦੂਰੀ ਮਾਪਦਾ ਹੈ?",
+        "stem": "ਅਕਸ਼ਾਂਸ਼ ਕਿਹੜੀ ਰੇਖਾ ਤੋਂ ਕਿਸੇ ਥਾਂ ਦੀ ਉੱਤਰ ਜਾਂ ਦੱਖਣ ਵੱਲ ਕੋਣੀ ਦੂਰੀ ਹੈ?",
         "options": [
-          "ਭੂਮੱਧ ਰੇਖਾ",
-          "ਪ੍ਰਮੁੱਖ ਮੱਧ ਰੇਖਾ",
+          "ਭੂ-ਮੱਧ ਰੇਖਾ",
+          "ਮੁੱਖ ਮੱਧਿਆਨ ਰੇਖਾ",
           "ਅੰਤਰਰਾਸ਼ਟਰੀ ਮਿਤੀ ਰੇਖਾ",
           "ਮਕਰ ਰੇਖਾ"
         ],
-        "explanation": "ਵਿਥਕਾਰ ਭੂਮੱਧ ਰੇਖਾ ਉੱਤੇ 0° ਤੋਂ ਧਰੁਵਾਂ ਉੱਤੇ 90° ਤੱਕ ਹੁੰਦਾ ਹੈ। ਉੱਤਰ ਜਾਂ ਦੱਖਣ ਨਾਲ ਅਰਧ-ਗੋਲਾ ਸਪਸ਼ਟ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਅਕਸ਼ਾਂਸ਼ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ 0° ਅਤੇ ਧਰੁਵਾਂ ਉੱਤੇ 90° ਹੁੰਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -53,34 +53,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Longitude is measured east or west from which reference line?",
+        "stem": "Longitudes are measured east and west of which line?",
         "options": [
           "Prime Meridian",
           "Equator",
           "Arctic Circle",
           "Tropic of Cancer"
         ],
-        "explanation": "The prime meridian represents 0° longitude. Longitude extends to 180° east or west."
+        "explanation": "The Prime Meridian is 0° longitude. Longitudes go up to 180° east and west."
       },
       "hi": {
-        "stem": "देशांतर किस संदर्भ रेखा से पूर्व या पश्चिम की ओर मापा जाता है?",
+        "stem": "देशांतर किस रेखा से पूर्व और पश्चिम की ओर मापे जाते हैं?",
         "options": [
           "प्रधान मध्याह्न रेखा",
           "भूमध्य रेखा",
           "आर्कटिक वृत्त",
           "कर्क रेखा"
         ],
-        "explanation": "प्रधान मध्याह्न रेखा 0° देशांतर है। देशांतर पूर्व या पश्चिम में 180° तक मापा जाता है।"
+        "explanation": "प्रधान मध्याह्न रेखा 0° देशांतर है। देशांतर पूर्व और पश्चिम में 180° तक होते हैं।"
       },
       "pa": {
-        "stem": "ਲੰਬਕਾਰ ਕਿਹੜੀ ਹਵਾਲਾ ਰੇਖਾ ਤੋਂ ਪੂਰਬ ਜਾਂ ਪੱਛਮ ਵੱਲ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ?",
+        "stem": "ਦੇਸ਼ਾਂਤਰ ਕਿਹੜੀ ਰੇਖਾ ਤੋਂ ਪੂਰਬ ਅਤੇ ਪੱਛਮ ਵੱਲ ਮਾਪੇ ਜਾਂਦੇ ਹਨ?",
         "options": [
-          "ਪ੍ਰਮੁੱਖ ਮੱਧ ਰੇਖਾ",
-          "ਭੂਮੱਧ ਰੇਖਾ",
+          "ਮੁੱਖ ਮੱਧਿਆਨ ਰੇਖਾ",
+          "ਭੂ-ਮੱਧ ਰੇਖਾ",
           "ਆਰਕਟਿਕ ਚੱਕਰ",
           "ਕਰਕ ਰੇਖਾ"
         ],
-        "explanation": "ਪ੍ਰਮੁੱਖ ਮੱਧ ਰੇਖਾ 0° ਲੰਬਕਾਰ ਹੈ। ਲੰਬਕਾਰ ਪੂਰਬ ਜਾਂ ਪੱਛਮ ਵੱਲ 180° ਤੱਕ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਮੁੱਖ ਮੱਧਿਆਨ ਰੇਖਾ 0° ਦੇਸ਼ਾਂਤਰ ਹੈ। ਦੇਸ਼ਾਂਤਰ ਪੂਰਬ ਅਤੇ ਪੱਛਮ ਵੱਲ 180° ਤੱਕ ਹੁੰਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -96,34 +96,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "The Tropic of Cancer lies at approximately which latitude?",
+        "stem": "The Tropic of Cancer lies at which latitude?",
         "options": [
-          "23.5° N",
-          "23.5° S",
-          "66.5° N",
-          "66.5° S"
+          "23½° N",
+          "23½° S",
+          "66½° N",
+          "66½° S"
         ],
-        "explanation": "The Tropic of Cancer is the northern tropical boundary. The corresponding southern line is the Tropic of Capricorn."
+        "explanation": "The Tropic of Capricorn lies at 23½° S."
       },
       "hi": {
-        "stem": "कर्क रेखा लगभग किस अक्षांश पर है?",
+        "stem": "कर्क रेखा किस अक्षांश पर है?",
         "options": [
-          "23.5° उत्तर",
-          "23.5° दक्षिण",
-          "66.5° उत्तर",
-          "66.5° दक्षिण"
+          "23½° उत्तर",
+          "23½° दक्षिण",
+          "66½° उत्तर",
+          "66½° दक्षिण"
         ],
-        "explanation": "कर्क रेखा उष्णकटिबंध की उत्तरी सीमा है। दक्षिण की समकक्ष रेखा मकर रेखा है।"
+        "explanation": "मकर रेखा 23½° दक्षिण पर है।"
       },
       "pa": {
-        "stem": "ਕਰਕ ਰੇਖਾ ਲਗਭਗ ਕਿਹੜੇ ਵਿਥਕਾਰ ਉੱਤੇ ਹੈ?",
+        "stem": "ਕਰਕ ਰੇਖਾ ਕਿਹੜੇ ਅਕਸ਼ਾਂਸ਼ ਉੱਤੇ ਹੈ?",
         "options": [
-          "23.5° ਉੱਤਰ",
-          "23.5° ਦੱਖਣ",
-          "66.5° ਉੱਤਰ",
-          "66.5° ਦੱਖਣ"
+          "23½° ਉੱਤਰ",
+          "23½° ਦੱਖਣ",
+          "66½° ਉੱਤਰ",
+          "66½° ਦੱਖਣ"
         ],
-        "explanation": "ਕਰਕ ਰੇਖਾ ਤਪਤ ਖੰਡ ਦੀ ਉੱਤਰੀ ਹੱਦ ਹੈ। ਇਸ ਦੇ ਬਰਾਬਰ ਦੱਖਣ ਵਾਲੀ ਰੇਖਾ ਮਕਰ ਰੇਖਾ ਹੈ।"
+        "explanation": "ਮਕਰ ਰੇਖਾ 23½° ਦੱਖਣ ਉੱਤੇ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -131,7 +131,7 @@
   {
     "id": "WGE-001-CP002-Q004",
     "cpId": "WGE-001-CP002",
-    "objective": "capricorn-latitude",
+    "objective": "arctic-circle-latitude",
     "difficulty": "Easy",
     "sourceIds": [
       "NOAA-LONGITUDE",
@@ -139,34 +139,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which named parallel lies approximately 23.5° south of the equator?",
+        "stem": "Which line of latitude lies at 66½° N?",
         "options": [
-          "Tropic of Capricorn",
-          "Tropic of Cancer",
+          "Arctic Circle",
           "Antarctic Circle",
-          "Arctic Circle"
+          "Tropic of Cancer",
+          "Equator"
         ],
-        "explanation": "The Tropic of Capricorn is in the Southern Hemisphere. The polar circles lie much farther from the equator, near 66.5°."
+        "explanation": "The Antarctic Circle lies at 66½° S."
       },
       "hi": {
-        "stem": "भूमध्य रेखा से लगभग 23.5° दक्षिण में कौन-सी नामित अक्षांश रेखा है?",
+        "stem": "66½° उत्तर पर कौन-सी अक्षांश रेखा है?",
         "options": [
-          "मकर रेखा",
-          "कर्क रेखा",
+          "आर्कटिक वृत्त",
           "अंटार्कटिक वृत्त",
-          "आर्कटिक वृत्त"
+          "कर्क रेखा",
+          "भूमध्य रेखा"
         ],
-        "explanation": "मकर रेखा दक्षिणी गोलार्ध में है। ध्रुवीय वृत्त भूमध्य रेखा से अधिक दूर, लगभग 66.5° पर हैं।"
+        "explanation": "अंटार्कटिक वृत्त 66½° दक्षिण पर है।"
       },
       "pa": {
-        "stem": "ਭੂਮੱਧ ਰੇਖਾ ਤੋਂ ਲਗਭਗ 23.5° ਦੱਖਣ ਵੱਲ ਕਿਹੜੀ ਰੇਖਾ ਹੈ?",
+        "stem": "66½° ਉੱਤਰ ਉੱਤੇ ਕਿਹੜੀ ਅਕਸ਼ਾਂਸ਼ ਰੇਖਾ ਹੈ?",
         "options": [
-          "ਮਕਰ ਰੇਖਾ",
-          "ਕਰਕ ਰੇਖਾ",
+          "ਆਰਕਟਿਕ ਚੱਕਰ",
           "ਅੰਟਾਰਕਟਿਕ ਚੱਕਰ",
-          "ਆਰਕਟਿਕ ਚੱਕਰ"
+          "ਕਰਕ ਰੇਖਾ",
+          "ਭੂ-ਮੱਧ ਰੇਖਾ"
         ],
-        "explanation": "ਮਕਰ ਰੇਖਾ ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਹੈ। ਧਰੁਵੀ ਚੱਕਰ ਭੂਮੱਧ ਰੇਖਾ ਤੋਂ ਕਾਫ਼ੀ ਦੂਰ, ਲਗਭਗ 66.5° ਉੱਤੇ ਹਨ।"
+        "explanation": "ਅੰਟਾਰਕਟਿਕ ਚੱਕਰ 66½° ਦੱਖਣ ਉੱਤੇ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -174,7 +174,7 @@
   {
     "id": "WGE-001-CP002-Q005",
     "cpId": "WGE-001-CP002",
-    "objective": "polar-circles",
+    "objective": "torrid-zone",
     "difficulty": "Medium",
     "sourceIds": [
       "NOAA-LONGITUDE",
@@ -182,34 +182,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which pair correctly gives the approximate latitudes of the Arctic and Antarctic Circles?",
+        "stem": "The area between the Tropic of Cancer and the Tropic of Capricorn is called:",
         "options": [
-          "66.5° N and 66.5° S",
-          "23.5° N and 23.5° S",
-          "90° N and 90° S",
-          "45° N and 45° S"
+          "Torrid Zone",
+          "North Temperate Zone",
+          "South Temperate Zone",
+          "Frigid Zone"
         ],
-        "explanation": "The Arctic Circle is north of the equator; the Antarctic Circle is south. They mark approximate limits of polar day/night phenomena."
+        "explanation": "It receives the most heat because the Sun is overhead here at least once a year."
       },
       "hi": {
-        "stem": "आर्कटिक और अंटार्कटिक वृत्तों के लगभग अक्षांशों का सही युग्म कौन-सा है?",
+        "stem": "कर्क रेखा और मकर रेखा के बीच के क्षेत्र को क्या कहते हैं?",
         "options": [
-          "66.5° उत्तर और 66.5° दक्षिण",
-          "23.5° उत्तर और 23.5° दक्षिण",
-          "90° उत्तर और 90° दक्षिण",
-          "45° उत्तर और 45° दक्षिण"
+          "उष्ण कटिबंध",
+          "उत्तरी शीतोष्ण कटिबंध",
+          "दक्षिणी शीतोष्ण कटिबंध",
+          "शीत कटिबंध"
         ],
-        "explanation": "आर्कटिक वृत्त उत्तर में और अंटार्कटिक वृत्त दक्षिण में है। ये ध्रुवीय दिन-रात की घटनाओं की अनुमानित सीमाएँ हैं।"
+        "explanation": "यहाँ सबसे अधिक गर्मी मिलती है, क्योंकि सूर्य वर्ष में कम-से-कम एक बार ठीक सिर के ऊपर होता है।"
       },
       "pa": {
-        "stem": "ਆਰਕਟਿਕ ਅਤੇ ਅੰਟਾਰਕਟਿਕ ਚੱਕਰਾਂ ਦੇ ਲਗਭਗ ਵਿਥਕਾਰਾਂ ਦਾ ਸਹੀ ਜੋੜਾ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਕਰਕ ਰੇਖਾ ਅਤੇ ਮਕਰ ਰੇਖਾ ਵਿਚਕਾਰਲੇ ਖੇਤਰ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "66.5° ਉੱਤਰ ਅਤੇ 66.5° ਦੱਖਣ",
-          "23.5° ਉੱਤਰ ਅਤੇ 23.5° ਦੱਖਣ",
-          "90° ਉੱਤਰ ਅਤੇ 90° ਦੱਖਣ",
-          "45° ਉੱਤਰ ਅਤੇ 45° ਦੱਖਣ"
+          "ਤਪਤ ਖੰਡ",
+          "ਉੱਤਰੀ ਸਮ-ਸੀਤ ਖੰਡ",
+          "ਦੱਖਣੀ ਸਮ-ਸੀਤ ਖੰਡ",
+          "ਸੀਤ ਖੰਡ"
         ],
-        "explanation": "ਆਰਕਟਿਕ ਚੱਕਰ ਉੱਤਰ ਵਿੱਚ ਅਤੇ ਅੰਟਾਰਕਟਿਕ ਚੱਕਰ ਦੱਖਣ ਵਿੱਚ ਹੈ। ਇਹ ਧਰੁਵੀ ਦਿਨ-ਰਾਤ ਦੀਆਂ ਘਟਨਾਵਾਂ ਦੀਆਂ ਲਗਭਗ ਹੱਦਾਂ ਹਨ।"
+        "explanation": "ਇੱਥੇ ਸਭ ਤੋਂ ਵੱਧ ਗਰਮੀ ਮਿਲਦੀ ਹੈ, ਕਿਉਂਕਿ ਸੂਰਜ ਸਾਲ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਾਰ ਬਿਲਕੁਲ ਸਿਰ ਉੱਤੇ ਹੁੰਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -217,7 +217,7 @@
   {
     "id": "WGE-001-CP002-Q006",
     "cpId": "WGE-001-CP002",
-    "objective": "meridian-convergence",
+    "objective": "meridian-spacing",
     "difficulty": "Medium",
     "sourceIds": [
       "NOAA-LONGITUDE",
@@ -225,34 +225,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "What happens to the distance between successive meridians towards the poles?",
+        "stem": "The distance between two consecutive meridians is greatest at:",
         "options": [
-          "It decreases to zero at the pole",
-          "It stays constant",
-          "It increases continuously",
-          "It becomes greatest at the pole"
+          "Equator",
+          "Tropic of Cancer",
+          "Arctic Circle",
+          "North Pole"
         ],
-        "explanation": "All meridians meet at the poles. Equal differences in longitude therefore represent smaller east–west distances at higher latitudes."
+        "explanation": "It is about 111 km at the Equator and becomes zero at the poles, where all meridians meet."
       },
       "hi": {
-        "stem": "ध्रुवों की ओर जाने पर क्रमागत देशांतर रेखाओं के बीच की दूरी में क्या परिवर्तन होता है?",
+        "stem": "दो लगातार देशांतर रेखाओं के बीच की दूरी सबसे अधिक कहाँ होती है?",
         "options": [
-          "ध्रुव पर शून्य होने तक घटती है",
-          "स्थिर रहती है",
-          "लगातार बढ़ती है",
-          "ध्रुव पर सबसे अधिक होती है"
+          "भूमध्य रेखा पर",
+          "कर्क रेखा पर",
+          "आर्कटिक वृत्त पर",
+          "उत्तरी ध्रुव पर"
         ],
-        "explanation": "सभी देशांतर रेखाएँ ध्रुवों पर मिलती हैं। इसलिए समान देशांतर अंतर उच्च अक्षांशों पर कम पूर्व-पश्चिम दूरी दर्शाता है।"
+        "explanation": "भूमध्य रेखा पर यह लगभग 111 किमी होती है। ध्रुवों पर यह शून्य हो जाती है, क्योंकि वहाँ सभी देशांतर रेखाएँ मिलती हैं।"
       },
       "pa": {
-        "stem": "ਧਰੁਵਾਂ ਵੱਲ ਜਾਣ ਨਾਲ ਲਾਗਲੀਆਂ ਲੰਬਕਾਰ ਰੇਖਾਵਾਂ ਵਿਚਕਾਰ ਦੂਰੀ ਕਿਵੇਂ ਬਦਲਦੀ ਹੈ?",
+        "stem": "ਦੋ ਲਗਾਤਾਰ ਦੇਸ਼ਾਂਤਰ ਰੇਖਾਵਾਂ ਵਿਚਕਾਰ ਦੂਰੀ ਸਭ ਤੋਂ ਵੱਧ ਕਿੱਥੇ ਹੁੰਦੀ ਹੈ?",
         "options": [
-          "ਧਰੁਵ ਉੱਤੇ ਸਿਫ਼ਰ ਹੋਣ ਤੱਕ ਘਟਦੀ ਹੈ",
-          "ਇੱਕੋ ਜਿਹੀ ਰਹਿੰਦੀ ਹੈ",
-          "ਲਗਾਤਾਰ ਵਧਦੀ ਹੈ",
-          "ਧਰੁਵ ਉੱਤੇ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ"
+          "ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ",
+          "ਕਰਕ ਰੇਖਾ ਉੱਤੇ",
+          "ਆਰਕਟਿਕ ਚੱਕਰ ਉੱਤੇ",
+          "ਉੱਤਰੀ ਧਰੁਵ ਉੱਤੇ"
         ],
-        "explanation": "ਸਾਰੀਆਂ ਲੰਬਕਾਰ ਰੇਖਾਵਾਂ ਧਰੁਵਾਂ ਉੱਤੇ ਮਿਲਦੀਆਂ ਹਨ। ਇਸ ਲਈ ਲੰਬਕਾਰ ਦਾ ਇੱਕੋ ਫ਼ਰਕ ਉੱਚੇ ਵਿਥਕਾਰਾਂ ਉੱਤੇ ਘੱਟ ਪੂਰਬ-ਪੱਛਮ ਦੂਰੀ ਦਰਸਾਉਂਦਾ ਹੈ।"
+        "explanation": "ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਇਹ ਲਗਭਗ 111 ਕਿਲੋਮੀਟਰ ਹੁੰਦੀ ਹੈ। ਧਰੁਵਾਂ ਉੱਤੇ ਇਹ ਸਿਫ਼ਰ ਹੋ ਜਾਂਦੀ ਹੈ, ਕਿਉਂਕਿ ਉੱਥੇ ਸਾਰੀਆਂ ਦੇਸ਼ਾਂਤਰ ਰੇਖਾਵਾਂ ਮਿਲਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -268,34 +268,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which parallel is a great circle?",
+        "stem": "Which line of latitude is a great circle?",
         "options": [
           "Equator",
           "Tropic of Cancer",
           "Arctic Circle",
           "Tropic of Capricorn"
         ],
-        "explanation": "The equator's plane passes through Earth's centre. Other parallels form smaller circles."
+        "explanation": "A great circle divides the globe into two equal halves. Among the latitudes, only the Equator does so."
       },
       "hi": {
-        "stem": "कौन-सी अक्षांश रेखा बृहत् वृत्त है?",
+        "stem": "कौन-सी अक्षांश रेखा वृहत् वृत्त है?",
         "options": [
           "भूमध्य रेखा",
           "कर्क रेखा",
           "आर्कटिक वृत्त",
           "मकर रेखा"
         ],
-        "explanation": "भूमध्य रेखा का तल पृथ्वी के केंद्र से गुजरता है। अन्य अक्षांश रेखाएँ छोटे वृत्त बनाती हैं।"
+        "explanation": "वृहत् वृत्त ग्लोब को दो बराबर भागों में बाँटता है। अक्षांश रेखाओं में केवल भूमध्य रेखा ऐसा करती है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਵਿਥਕਾਰ ਰੇਖਾ ਮਹਾਨ ਚੱਕਰ ਹੈ?",
+        "stem": "ਕਿਹੜੀ ਅਕਸ਼ਾਂਸ਼ ਰੇਖਾ ਮਹਾਨ ਚੱਕਰ ਹੈ?",
         "options": [
-          "ਭੂਮੱਧ ਰੇਖਾ",
+          "ਭੂ-ਮੱਧ ਰੇਖਾ",
           "ਕਰਕ ਰੇਖਾ",
           "ਆਰਕਟਿਕ ਚੱਕਰ",
           "ਮਕਰ ਰੇਖਾ"
         ],
-        "explanation": "ਭੂਮੱਧ ਰੇਖਾ ਦਾ ਤਲ ਧਰਤੀ ਦੇ ਕੇਂਦਰ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ। ਹੋਰ ਵਿਥਕਾਰ ਰੇਖਾਵਾਂ ਛੋਟੇ ਚੱਕਰ ਬਣਾਉਂਦੀਆਂ ਹਨ।"
+        "explanation": "ਮਹਾਨ ਚੱਕਰ ਗਲੋਬ ਨੂੰ ਦੋ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਦਾ ਹੈ। ਅਕਸ਼ਾਂਸ਼ ਰੇਖਾਵਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਭੂ-ਮੱਧ ਰੇਖਾ ਅਜਿਹਾ ਕਰਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -311,34 +311,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "A place is at 30° S, 60° W. In which hemispheres is it located?",
+        "stem": "A place at 30° S, 60° W lies in which two hemispheres?",
         "options": [
           "Southern and Western",
           "Northern and Western",
           "Southern and Eastern",
           "Northern and Eastern"
         ],
-        "explanation": "South latitude places it below the equator. West longitude places it west of the prime meridian."
+        "explanation": "South latitude means the Southern Hemisphere. West longitude means the Western Hemisphere."
       },
       "hi": {
-        "stem": "कोई स्थान 30° दक्षिण, 60° पश्चिम पर है। वह किन गोलार्धों में है?",
+        "stem": "30° दक्षिण, 60° पश्चिम पर स्थित स्थान किन दो गोलार्धों में है?",
         "options": [
           "दक्षिणी और पश्चिमी",
           "उत्तरी और पश्चिमी",
           "दक्षिणी और पूर्वी",
           "उत्तरी और पूर्वी"
         ],
-        "explanation": "दक्षिण अक्षांश इसे भूमध्य रेखा के दक्षिण में रखता है। पश्चिम देशांतर इसे प्रधान मध्याह्न रेखा के पश्चिम में रखता है।"
+        "explanation": "दक्षिण अक्षांश का अर्थ दक्षिणी गोलार्ध है। पश्चिम देशांतर का अर्थ पश्चिमी गोलार्ध है।"
       },
       "pa": {
-        "stem": "ਕੋਈ ਸਥਾਨ 30° ਦੱਖਣ, 60° ਪੱਛਮ ਉੱਤੇ ਹੈ। ਉਹ ਕਿਹੜੇ ਅਰਧ-ਗੋਲਿਆਂ ਵਿੱਚ ਹੈ?",
+        "stem": "30° ਦੱਖਣ, 60° ਪੱਛਮ ਉੱਤੇ ਸਥਿਤ ਥਾਂ ਕਿਹੜੇ ਦੋ ਅਰਧ-ਗੋਲਿਆਂ ਵਿੱਚ ਹੈ?",
         "options": [
           "ਦੱਖਣੀ ਅਤੇ ਪੱਛਮੀ",
           "ਉੱਤਰੀ ਅਤੇ ਪੱਛਮੀ",
           "ਦੱਖਣੀ ਅਤੇ ਪੂਰਬੀ",
           "ਉੱਤਰੀ ਅਤੇ ਪੂਰਬੀ"
         ],
-        "explanation": "ਦੱਖਣੀ ਵਿਥਕਾਰ ਇਸ ਨੂੰ ਭੂਮੱਧ ਰੇਖਾ ਦੇ ਦੱਖਣ ਵਿੱਚ ਰੱਖਦਾ ਹੈ। ਪੱਛਮੀ ਲੰਬਕਾਰ ਇਸ ਨੂੰ ਪ੍ਰਮੁੱਖ ਮੱਧ ਰੇਖਾ ਦੇ ਪੱਛਮ ਵਿੱਚ ਰੱਖਦਾ ਹੈ।"
+        "explanation": "ਦੱਖਣ ਅਕਸ਼ਾਂਸ਼ ਦਾ ਅਰਥ ਦੱਖਣੀ ਅਰਧ-ਗੋਲਾ ਹੈ। ਪੱਛਮ ਦੇਸ਼ਾਂਤਰ ਦਾ ਅਰਥ ਪੱਛਮੀ ਅਰਧ-ਗੋਲਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -354,34 +354,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "A difference of one hour in mean local solar time corresponds to how many degrees of longitude?",
+        "stem": "The Earth rotates through how many degrees of longitude in one hour?",
         "options": [
           "15°",
           "4°",
           "24°",
           "30°"
         ],
-        "explanation": "360° ÷ 24 hours = 15° per hour. Therefore 1° corresponds to 4 minutes of mean solar time."
+        "explanation": "The Earth turns 360° in 24 hours. 360 ÷ 24 = 15° per hour."
       },
       "hi": {
-        "stem": "माध्य स्थानीय सौर समय में एक घंटे का अंतर कितने देशांतरों के अंतर के बराबर है?",
+        "stem": "पृथ्वी एक घंटे में कितने डिग्री देशांतर घूमती है?",
         "options": [
           "15°",
           "4°",
           "24°",
           "30°"
         ],
-        "explanation": "360° ÷ 24 घंटे = 15° प्रति घंटा। इसलिए 1° देशांतर का अंतर औसत सौर समय में 4 मिनट है।"
+        "explanation": "पृथ्वी 24 घंटे में 360° घूमती है। 360 ÷ 24 = 15° प्रति घंटा।"
       },
       "pa": {
-        "stem": "ਔਸਤ ਸਥਾਨਕ ਸੂਰਜੀ ਸਮੇਂ ਵਿੱਚ ਇੱਕ ਘੰਟੇ ਦਾ ਫ਼ਰਕ ਕਿੰਨੇ ਡਿਗਰੀ ਲੰਬਕਾਰ ਦੇ ਫ਼ਰਕ ਦੇ ਬਰਾਬਰ ਹੈ?",
+        "stem": "ਧਰਤੀ ਇੱਕ ਘੰਟੇ ਵਿੱਚ ਕਿੰਨੇ ਡਿਗਰੀ ਦੇਸ਼ਾਂਤਰ ਘੁੰਮਦੀ ਹੈ?",
         "options": [
           "15°",
           "4°",
           "24°",
           "30°"
         ],
-        "explanation": "360° ÷ 24 ਘੰਟੇ = 15° ਪ੍ਰਤੀ ਘੰਟਾ। ਇਸ ਲਈ 1° ਲੰਬਕਾਰ ਦਾ ਫ਼ਰਕ ਔਸਤ ਸੂਰਜੀ ਸਮੇਂ ਵਿੱਚ 4 ਮਿੰਟ ਹੈ।"
+        "explanation": "ਧਰਤੀ 24 ਘੰਟਿਆਂ ਵਿੱਚ 360° ਘੁੰਮਦੀ ਹੈ। 360 ÷ 24 = 15° ਪ੍ਰਤੀ ਘੰਟਾ।"
       }
     },
     "correctIndex": 0
@@ -389,7 +389,7 @@
   {
     "id": "WGE-001-CP002-Q010",
     "cpId": "WGE-001-CP002",
-    "objective": "east-ahead",
+    "objective": "one-degree-time",
     "difficulty": "Easy",
     "sourceIds": [
       "NOAA-LONGITUDE",
@@ -397,34 +397,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Compared with a place to its west, a place to the east has a mean local solar time that is:",
+        "stem": "The Earth takes how much time to rotate through 1° of longitude?",
         "options": [
-          "Ahead of the western place",
-          "Behind the western place",
-          "Always identical",
-          "Determined only by latitude"
+          "4 minutes",
+          "1 minute",
+          "15 minutes",
+          "60 minutes"
         ],
-        "explanation": "Earth rotates eastward. Eastern meridians reach the Sun-facing position before western meridians."
+        "explanation": "The Earth turns 15° in 60 minutes, so 1° takes 60 ÷ 15 = 4 minutes."
       },
       "hi": {
-        "stem": "पश्चिम में स्थित स्थान की तुलना में पूर्व में स्थित स्थान का माध्य स्थानीय सौर समय होता है:",
+        "stem": "पृथ्वी को 1° देशांतर घूमने में कितना समय लगता है?",
         "options": [
-          "पश्चिमी स्थान से आगे",
-          "पश्चिमी स्थान से पीछे",
-          "हमेशा समान",
-          "केवल अक्षांश से निर्धारित"
+          "4 मिनट",
+          "1 मिनट",
+          "15 मिनट",
+          "60 मिनट"
         ],
-        "explanation": "पृथ्वी पूर्व की ओर घूमती है। पूर्वी देशांतर रेखाएँ पश्चिमी रेखाओं से पहले सूर्य के सामने आती हैं।"
+        "explanation": "पृथ्वी 60 मिनट में 15° घूमती है। इसलिए 1° में 60 ÷ 15 = 4 मिनट लगते हैं।"
       },
       "pa": {
-        "stem": "ਪੱਛਮ ਵੱਲ ਦੇ ਸਥਾਨ ਦੇ ਮੁਕਾਬਲੇ ਪੂਰਬ ਵੱਲ ਦੇ ਸਥਾਨ ਦਾ ਔਸਤ ਸਥਾਨਕ ਸੂਰਜੀ ਸਮਾਂ ਹੁੰਦਾ ਹੈ:",
+        "stem": "ਧਰਤੀ ਨੂੰ 1° ਦੇਸ਼ਾਂਤਰ ਘੁੰਮਣ ਵਿੱਚ ਕਿੰਨਾ ਸਮਾਂ ਲੱਗਦਾ ਹੈ?",
         "options": [
-          "ਪੱਛਮੀ ਸਥਾਨ ਨਾਲੋਂ ਅੱਗੇ",
-          "ਪੱਛਮੀ ਸਥਾਨ ਨਾਲੋਂ ਪਿੱਛੇ",
-          "ਹਮੇਸ਼ਾ ਇੱਕੋ ਜਿਹਾ",
-          "ਕੇਵਲ ਵਿਥਕਾਰ ਨਾਲ ਨਿਰਧਾਰਤ"
+          "4 ਮਿੰਟ",
+          "1 ਮਿੰਟ",
+          "15 ਮਿੰਟ",
+          "60 ਮਿੰਟ"
         ],
-        "explanation": "ਧਰਤੀ ਪੂਰਬ ਵੱਲ ਘੁੰਮਦੀ ਹੈ। ਪੂਰਬੀ ਲੰਬਕਾਰ ਰੇਖਾਵਾਂ ਪੱਛਮੀ ਰੇਖਾਵਾਂ ਤੋਂ ਪਹਿਲਾਂ ਸੂਰਜ ਦੇ ਸਾਹਮਣੇ ਆਉਂਦੀਆਂ ਹਨ।"
+        "explanation": "ਧਰਤੀ 60 ਮਿੰਟਾਂ ਵਿੱਚ 15° ਘੁੰਮਦੀ ਹੈ। ਇਸ ਲਈ 1° ਵਿੱਚ 60 ÷ 15 = 4 ਮਿੰਟ ਲੱਗਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -432,42 +432,41 @@
   {
     "id": "WGE-001-CP002-Q011",
     "cpId": "WGE-001-CP002",
-    "objective": "standard-time-purpose",
+    "objective": "most-time-zones",
     "difficulty": "Easy",
     "sourceIds": [
-      "NOAA-LONGITUDE",
-      "NASA-EARTH"
+      "TIMEANDDATE-TIMEZONES"
     ],
     "locales": {
       "en": {
-        "stem": "What is the main purpose of adopting standard time?",
+        "stem": "Including its overseas territories, which country has the most time zones?",
         "options": [
-          "To use a common civil time within a time zone",
-          "To make every place use its own local solar time",
-          "To keep sunrise at the same clock time throughout the year",
-          "To make the duration of daylight uniform within a country"
+          "France",
+          "Russia",
+          "China",
+          "Canada"
         ],
-        "explanation": "Standard time coordinates clocks within a zone. It does not make each place's local solar noon occur at the same clock time."
+        "explanation": "France has 12 time zones because of its overseas territories. Russia has 11."
       },
       "hi": {
-        "stem": "मानक समय अपनाने का मुख्य उद्देश्य क्या है?",
+        "stem": "विदेशी क्षेत्रों को मिलाकर सबसे अधिक समय क्षेत्र किस देश में हैं?",
         "options": [
-          "एक समय क्षेत्र में समान नागरिक समय अपनाना",
-          "हर स्थान पर उसका अपना स्थानीय सौर समय लागू करना",
-          "पूरे वर्ष सूर्योदय का घड़ी वाला समय समान रखना",
-          "देश में दिन की अवधि समान करना"
+          "फ्रांस",
+          "रूस",
+          "चीन",
+          "कनाडा"
         ],
-        "explanation": "मानक समय एक क्षेत्र की घड़ियों में तालमेल रखता है। इससे हर स्थान का स्थानीय सौर मध्याह्न एक ही घड़ी-समय पर नहीं होता।"
+        "explanation": "विदेशी क्षेत्रों के कारण फ्रांस में 12 समय क्षेत्र हैं। रूस में 11 हैं।"
       },
       "pa": {
-        "stem": "ਮਿਆਰੀ ਸਮਾਂ ਅਪਣਾਉਣ ਦਾ ਮੁੱਖ ਮਕਸਦ ਕੀ ਹੈ?",
+        "stem": "ਸਮੁੰਦਰੋਂ ਪਾਰ ਦੇ ਇਲਾਕਿਆਂ ਸਮੇਤ ਸਭ ਤੋਂ ਵੱਧ ਸਮਾਂ ਖੇਤਰ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹਨ?",
         "options": [
-          "ਇੱਕ ਸਮਾਂ ਖੇਤਰ ਵਿੱਚ ਸਾਂਝਾ ਨਾਗਰਿਕ ਸਮਾਂ ਵਰਤਣਾ",
-          "ਹਰ ਥਾਂ ਉੱਥੋਂ ਦਾ ਆਪਣਾ ਸਥਾਨਕ ਸੂਰਜੀ ਸਮਾਂ ਲਾਗੂ ਕਰਨਾ",
-          "ਸਾਰਾ ਸਾਲ ਸੂਰਜ ਚੜ੍ਹਨ ਦਾ ਘੜੀ ਵਾਲਾ ਸਮਾਂ ਇੱਕੋ ਰੱਖਣਾ",
-          "ਦੇਸ਼ ਵਿੱਚ ਦਿਨ ਦੀ ਲੰਬਾਈ ਇੱਕੋ ਕਰਨਾ"
+          "ਫ਼ਰਾਂਸ",
+          "ਰੂਸ",
+          "ਚੀਨ",
+          "ਕੈਨੇਡਾ"
         ],
-        "explanation": "ਮਿਆਰੀ ਸਮਾਂ ਇੱਕ ਖੇਤਰ ਦੀਆਂ ਘੜੀਆਂ ਵਿੱਚ ਤਾਲਮੇਲ ਰੱਖਦਾ ਹੈ। ਇਸ ਨਾਲ ਹਰ ਸਥਾਨ ਦੀ ਸੂਰਜੀ ਦੁਪਹਿਰ ਘੜੀ ਦੇ ਇੱਕੋ ਸਮੇਂ ਉੱਤੇ ਨਹੀਂ ਹੁੰਦੀ।"
+        "explanation": "ਸਮੁੰਦਰੋਂ ਪਾਰ ਦੇ ਇਲਾਕਿਆਂ ਕਾਰਨ ਫ਼ਰਾਂਸ ਵਿੱਚ 12 ਸਮਾਂ ਖੇਤਰ ਹਨ। ਰੂਸ ਵਿੱਚ 11 ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -475,7 +474,7 @@
   {
     "id": "WGE-001-CP002-Q012",
     "cpId": "WGE-001-CP002",
-    "objective": "civil-time-limit",
+    "objective": "same-meridian-reason",
     "difficulty": "Hard",
     "sourceIds": [
       "NOAA-LONGITUDE",
@@ -483,34 +482,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Two cities are 30° apart in longitude. Which statement must be true, regardless of their official time zones?",
+        "stem": "Assertion (A): All places on the same meridian have the same local time.\nReason (R): The Sun crosses all places on a meridian at the same moment.",
         "options": [
-          "Their mean local solar times differ by two hours",
-          "Their clocks must differ by two hours",
-          "Their clock dates must differ",
-          "Their sunrise times must be identical"
+          "Both A and R are true, and R explains A",
+          "Both A and R are true, but R does not explain A",
+          "A is true, but R is false",
+          "A is false, but R is true"
         ],
-        "explanation": "30° × 4 minutes = 120 minutes. Legal time-zone boundaries can differ from longitude-based solar time."
+        "explanation": "It is noon together at every place on a meridian. So their local time is the same."
       },
       "hi": {
-        "stem": "दो नगरों के देशांतर में 30° का अंतर है। उनके आधिकारिक समय क्षेत्रों की जानकारी के बिना भी कौन-सा कथन सही होगा?",
+        "stem": "अभिकथन (A): एक ही देशांतर रेखा पर स्थित सभी स्थानों का स्थानीय समय समान होता है।\nकारण (R): सूर्य एक देशांतर रेखा के सभी स्थानों को एक ही क्षण पार करता है।",
         "options": [
-          "उनके औसत स्थानीय सौर समय में दो घंटे का अंतर है",
-          "उनकी घड़ियों में अवश्य दो घंटे का अंतर है",
-          "उनकी घड़ी की तारीखें अवश्य अलग हैं",
-          "उनका सूर्योदय समय अवश्य समान है"
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A सही है, पर R ग़लत है",
+          "A ग़लत है, पर R सही है"
         ],
-        "explanation": "30° × 4 मिनट = 120 मिनट। कानूनी समय-क्षेत्र की सीमाएँ देशांतर आधारित सौर समय से अलग हो सकती हैं।"
+        "explanation": "एक देशांतर रेखा के सभी स्थानों पर दोपहर एक साथ होती है। इसलिए उनका स्थानीय समय समान होता है।"
       },
       "pa": {
-        "stem": "ਦੋ ਸ਼ਹਿਰਾਂ ਦੇ ਲੰਬਕਾਰ ਵਿੱਚ 30° ਦਾ ਫ਼ਰਕ ਹੈ। ਉਨ੍ਹਾਂ ਦੇ ਅਧਿਕਾਰਤ ਸਮਾਂ ਖੇਤਰਾਂ ਦੀ ਜਾਣਕਾਰੀ ਤੋਂ ਬਿਨਾਂ ਵੀ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੋਵੇਗਾ?",
+        "stem": "ਕਥਨ (A): ਇੱਕੋ ਦੇਸ਼ਾਂਤਰ ਰੇਖਾ ਉੱਤੇ ਸਥਿਤ ਸਾਰੀਆਂ ਥਾਵਾਂ ਦਾ ਸਥਾਨਕ ਸਮਾਂ ਇੱਕੋ ਹੁੰਦਾ ਹੈ।\nਕਾਰਨ (R): ਸੂਰਜ ਇੱਕ ਦੇਸ਼ਾਂਤਰ ਰੇਖਾ ਦੀਆਂ ਸਾਰੀਆਂ ਥਾਵਾਂ ਨੂੰ ਇੱਕੋ ਵੇਲੇ ਪਾਰ ਕਰਦਾ ਹੈ।",
         "options": [
-          "ਉਨ੍ਹਾਂ ਦੇ ਔਸਤ ਸਥਾਨਕ ਸੂਰਜੀ ਸਮੇਂ ਵਿੱਚ ਦੋ ਘੰਟਿਆਂ ਦਾ ਫ਼ਰਕ ਹੈ",
-          "ਉਨ੍ਹਾਂ ਦੀਆਂ ਘੜੀਆਂ ਵਿੱਚ ਲਾਜ਼ਮੀ ਦੋ ਘੰਟਿਆਂ ਦਾ ਫ਼ਰਕ ਹੈ",
-          "ਉਨ੍ਹਾਂ ਦੀਆਂ ਘੜੀਆਂ ਦੀ ਮਿਤੀ ਲਾਜ਼ਮੀ ਵੱਖਰੀ ਹੈ",
-          "ਉਨ੍ਹਾਂ ਦਾ ਸੂਰਜ ਚੜ੍ਹਨ ਦਾ ਸਮਾਂ ਲਾਜ਼ਮੀ ਇੱਕੋ ਹੈ"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
         ],
-        "explanation": "30° × 4 ਮਿੰਟ = 120 ਮਿੰਟ। ਕਾਨੂੰਨੀ ਸਮਾਂ ਖੇਤਰ ਲੰਬਕਾਰ-ਆਧਾਰਿਤ ਸੂਰਜੀ ਸਮੇਂ ਤੋਂ ਵੱਖ ਹੋ ਸਕਦੇ ਹਨ।"
+        "explanation": "ਇੱਕ ਦੇਸ਼ਾਂਤਰ ਰੇਖਾ ਦੀਆਂ ਸਾਰੀਆਂ ਥਾਵਾਂ ਉੱਤੇ ਦੁਪਹਿਰ ਇਕੱਠੀ ਹੁੰਦੀ ਹੈ। ਇਸ ਲਈ ਉਹਨਾਂ ਦਾ ਸਥਾਨਕ ਸਮਾਂ ਇੱਕੋ ਹੁੰਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -532,27 +531,27 @@
           "90° E",
           "90° W"
         ],
-        "explanation": "It runs mainly through the Pacific near the 180° meridian. Its bends accommodate political and island boundaries."
+        "explanation": "It passes through the Pacific Ocean and bends so that countries and island groups are not divided."
       },
       "hi": {
-        "stem": "अंतरराष्ट्रीय तिथि रेखा मोटे तौर पर किस देशांतर के साथ चलती है?",
+        "stem": "अंतरराष्ट्रीय तिथि रेखा लगभग किस देशांतर के साथ चलती है?",
         "options": [
           "180°",
           "0°",
           "90° पूर्व",
           "90° पश्चिम"
         ],
-        "explanation": "यह मुख्यतः प्रशांत महासागर में 180° देशांतर के पास है। देशों और द्वीप-समूहों की सीमाओं के अनुसार इसमें मोड़ हैं।"
+        "explanation": "यह प्रशांत महासागर से गुज़रती है। देश और द्वीप समूह न बँटें, इसलिए इसे कई जगह मोड़ा गया है।"
       },
       "pa": {
-        "stem": "ਅੰਤਰਰਾਸ਼ਟਰੀ ਮਿਤੀ ਰੇਖਾ ਲਗਭਗ ਕਿਹੜੇ ਲੰਬਕਾਰ ਦੇ ਨਾਲ ਚੱਲਦੀ ਹੈ?",
+        "stem": "ਅੰਤਰਰਾਸ਼ਟਰੀ ਮਿਤੀ ਰੇਖਾ ਲਗਭਗ ਕਿਹੜੇ ਦੇਸ਼ਾਂਤਰ ਦੇ ਨਾਲ ਚੱਲਦੀ ਹੈ?",
         "options": [
           "180°",
           "0°",
           "90° ਪੂਰਬ",
           "90° ਪੱਛਮ"
         ],
-        "explanation": "ਇਹ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਵਿੱਚ 180° ਲੰਬਕਾਰ ਨੇੜੇ ਹੈ। ਦੇਸ਼ਾਂ ਅਤੇ ਟਾਪੂ-ਸਮੂਹਾਂ ਦੀਆਂ ਹੱਦਾਂ ਅਨੁਸਾਰ ਇਸ ਵਿੱਚ ਮੋੜ ਹਨ।"
+        "explanation": "ਇਹ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ। ਦੇਸ਼ ਅਤੇ ਟਾਪੂ ਸਮੂਹ ਨਾ ਵੰਡੇ ਜਾਣ, ਇਸ ਲਈ ਇਸ ਨੂੰ ਕਈ ਥਾਂ ਮੋੜਿਆ ਗਿਆ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -567,34 +566,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "A traveller crosses the International Date Line from east to west. Ignoring journey time, how should the date be adjusted?",
+        "stem": "When a ship crosses the International Date Line from east to west, what change is made in the date?",
         "options": [
-          "Add one day",
-          "Subtract one day",
-          "Add twelve hours",
-          "Subtract twelve hours"
+          "One day is added",
+          "One day is subtracted",
+          "Twelve hours are added",
+          "No change is made"
         ],
-        "explanation": "Westward crossing advances the calendar by one day. Eastward crossing reverses this adjustment."
+        "explanation": "Sailing west across the line, the date moves ahead by one day. Sailing east, it goes back by one day."
       },
       "hi": {
-        "stem": "एक यात्री अंतरराष्ट्रीय तिथि रेखा को पूर्व से पश्चिम की ओर पार करता है। यात्रा के समय को छोड़कर, तिथि में क्या परिवर्तन करना होगा?",
+        "stem": "कोई जहाज़ अंतरराष्ट्रीय तिथि रेखा को पूर्व से पश्चिम की ओर पार करे, तो तिथि में क्या बदलाव होता है?",
         "options": [
-          "एक दिन जोड़ें",
-          "एक दिन घटाएँ",
-          "बारह घंटे जोड़ें",
-          "बारह घंटे घटाएँ"
+          "एक दिन जोड़ा जाता है",
+          "एक दिन घटाया जाता है",
+          "बारह घंटे जोड़े जाते हैं",
+          "कोई बदलाव नहीं होता"
         ],
-        "explanation": "पश्चिम की ओर पार करने पर कैलेंडर एक दिन आगे किया जाता है। पूर्व की ओर पार करने पर इसका उल्टा होता है।"
+        "explanation": "पश्चिम की ओर पार करने पर तिथि एक दिन आगे हो जाती है। पूर्व की ओर पार करने पर एक दिन पीछे हो जाती है।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਯਾਤਰੀ ਅੰਤਰਰਾਸ਼ਟਰੀ ਮਿਤੀ ਰੇਖਾ ਨੂੰ ਪੂਰਬ ਤੋਂ ਪੱਛਮ ਵੱਲ ਪਾਰ ਕਰਦਾ ਹੈ। ਸਫ਼ਰ ਦਾ ਸਮਾਂ ਛੱਡ ਕੇ, ਮਿਤੀ ਵਿੱਚ ਕੀ ਤਬਦੀਲੀ ਕਰਨੀ ਪਵੇਗੀ?",
+        "stem": "ਕੋਈ ਜਹਾਜ਼ ਅੰਤਰਰਾਸ਼ਟਰੀ ਮਿਤੀ ਰੇਖਾ ਨੂੰ ਪੂਰਬ ਤੋਂ ਪੱਛਮ ਵੱਲ ਪਾਰ ਕਰੇ, ਤਾਂ ਮਿਤੀ ਵਿੱਚ ਕੀ ਤਬਦੀਲੀ ਹੁੰਦੀ ਹੈ?",
         "options": [
-          "ਇੱਕ ਦਿਨ ਜੋੜੋ",
-          "ਇੱਕ ਦਿਨ ਘਟਾਓ",
-          "ਬਾਰਾਂ ਘੰਟੇ ਜੋੜੋ",
-          "ਬਾਰਾਂ ਘੰਟੇ ਘਟਾਓ"
+          "ਇੱਕ ਦਿਨ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ",
+          "ਇੱਕ ਦਿਨ ਘਟਾਇਆ ਜਾਂਦਾ ਹੈ",
+          "ਬਾਰਾਂ ਘੰਟੇ ਜੋੜੇ ਜਾਂਦੇ ਹਨ",
+          "ਕੋਈ ਤਬਦੀਲੀ ਨਹੀਂ ਹੁੰਦੀ"
         ],
-        "explanation": "ਪੱਛਮ ਵੱਲ ਪਾਰ ਕਰਨ ਉੱਤੇ ਕੈਲੰਡਰ ਇੱਕ ਦਿਨ ਅੱਗੇ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਪੂਰਬ ਵੱਲ ਪਾਰ ਕਰਨ ਉੱਤੇ ਇਸ ਦੇ ਉਲਟ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਪੱਛਮ ਵੱਲ ਪਾਰ ਕਰਨ ’ਤੇ ਮਿਤੀ ਇੱਕ ਦਿਨ ਅੱਗੇ ਹੋ ਜਾਂਦੀ ਹੈ। ਪੂਰਬ ਵੱਲ ਪਾਰ ਕਰਨ ’ਤੇ ਇੱਕ ਦਿਨ ਪਿੱਛੇ ਹੋ ਜਾਂਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -609,34 +608,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "A traveller crosses the International Date Line from west to east on a Monday. Ignoring journey time, which day should be recorded after crossing?",
+        "stem": "A ship crosses the International Date Line from west to east on a Monday. Which day will it be after crossing?",
         "options": [
           "Sunday",
           "Tuesday",
           "Wednesday",
-          "Monday with no change"
+          "Monday"
         ],
-        "explanation": "An eastward crossing subtracts one calendar day. Monday therefore changes to Sunday for this adjustment."
+        "explanation": "Sailing east across the line, the date goes back by one day. So Monday becomes Sunday."
       },
       "hi": {
-        "stem": "एक यात्री सोमवार को अंतरराष्ट्रीय तिथि रेखा पश्चिम से पूर्व की ओर पार करता है। यात्रा के समय को छोड़कर, पार करने के बाद कौन-सा दिन माना जाएगा?",
+        "stem": "कोई जहाज़ सोमवार को अंतरराष्ट्रीय तिथि रेखा पश्चिम से पूर्व की ओर पार करता है। पार करने के बाद कौन-सा दिन होगा?",
         "options": [
           "रविवार",
           "मंगलवार",
           "बुधवार",
-          "बिना बदलाव सोमवार"
+          "सोमवार"
         ],
-        "explanation": "पूर्व की ओर पार करने पर एक कैलेंडर दिन घटता है। इस समायोजन में सोमवार से रविवार होता है।"
+        "explanation": "पूर्व की ओर पार करने पर तिथि एक दिन पीछे हो जाती है। इसलिए सोमवार की जगह रविवार होगा।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਯਾਤਰੀ ਸੋਮਵਾਰ ਨੂੰ ਅੰਤਰਰਾਸ਼ਟਰੀ ਮਿਤੀ ਰੇਖਾ ਪੱਛਮ ਤੋਂ ਪੂਰਬ ਵੱਲ ਪਾਰ ਕਰਦਾ ਹੈ। ਸਫ਼ਰ ਦਾ ਸਮਾਂ ਛੱਡ ਕੇ, ਪਾਰ ਕਰਨ ਤੋਂ ਬਾਅਦ ਕਿਹੜਾ ਦਿਨ ਮੰਨਿਆ ਜਾਵੇਗਾ?",
+        "stem": "ਕੋਈ ਜਹਾਜ਼ ਸੋਮਵਾਰ ਨੂੰ ਅੰਤਰਰਾਸ਼ਟਰੀ ਮਿਤੀ ਰੇਖਾ ਪੱਛਮ ਤੋਂ ਪੂਰਬ ਵੱਲ ਪਾਰ ਕਰਦਾ ਹੈ। ਪਾਰ ਕਰਨ ਤੋਂ ਬਾਅਦ ਕਿਹੜਾ ਦਿਨ ਹੋਵੇਗਾ?",
         "options": [
           "ਐਤਵਾਰ",
           "ਮੰਗਲਵਾਰ",
           "ਬੁੱਧਵਾਰ",
-          "ਬਿਨਾਂ ਤਬਦੀਲੀ ਸੋਮਵਾਰ"
+          "ਸੋਮਵਾਰ"
         ],
-        "explanation": "ਪੂਰਬ ਵੱਲ ਪਾਰ ਕਰਨ ਉੱਤੇ ਕੈਲੰਡਰ ਦਾ ਇੱਕ ਦਿਨ ਘਟਦਾ ਹੈ। ਇਸ ਤਬਦੀਲੀ ਨਾਲ ਸੋਮਵਾਰ ਤੋਂ ਐਤਵਾਰ ਬਣਦਾ ਹੈ।"
+        "explanation": "ਪੂਰਬ ਵੱਲ ਪਾਰ ਕਰਨ ’ਤੇ ਮਿਤੀ ਇੱਕ ਦਿਨ ਪਿੱਛੇ ਹੋ ਜਾਂਦੀ ਹੈ। ਇਸ ਲਈ ਸੋਮਵਾਰ ਦੀ ਥਾਂ ਐਤਵਾਰ ਹੋਵੇਗਾ।"
       }
     },
     "correctIndex": 0
@@ -644,7 +643,7 @@
   {
     "id": "WGE-001-CP002-Q016",
     "cpId": "WGE-001-CP002",
-    "objective": "same-meridian",
+    "objective": "number-of-latitudes",
     "difficulty": "Medium",
     "sourceIds": [
       "NOAA-LONGITUDE",
@@ -652,34 +651,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Two places lie on the same meridian but at different latitudes. Which of the following is the same at both places at a given instant?",
+        "stem": "If lines are drawn 1° apart, what is the total number of latitudes?",
         "options": [
-          "Mean local solar time",
-          "Day length throughout the year",
-          "Noon Sun altitude",
-          "Annual temperature"
+          "181",
+          "180",
+          "360",
+          "90"
         ],
-        "explanation": "Mean local solar time depends on longitude. Latitude affects day length and solar altitude instead."
+        "explanation": "There are 90 to the north and 90 to the south. With the Equator, the total is 181."
       },
       "hi": {
-        "stem": "दो स्थान एक ही देशांतर रेखा पर, लेकिन अलग-अलग अक्षांशों पर स्थित हैं। किसी एक क्षण दोनों स्थानों पर क्या समान होगा?",
+        "stem": "1° के अंतराल पर कुल कितनी अक्षांश रेखाएँ होती हैं?",
         "options": [
-          "औसत स्थानीय सौर समय",
-          "पूरे वर्ष दिन की अवधि",
-          "दोपहर में सूर्य की ऊँचाई",
-          "वार्षिक तापमान"
+          "181",
+          "180",
+          "360",
+          "90"
         ],
-        "explanation": "औसत स्थानीय सौर समय देशांतर पर निर्भर है। अक्षांश दिन की अवधि और सूर्य की ऊँचाई को प्रभावित करता है।"
+        "explanation": "उत्तर में 90 और दक्षिण में 90 रेखाएँ हैं। भूमध्य रेखा को मिलाकर कुल 181 होती हैं।"
       },
       "pa": {
-        "stem": "ਦੋ ਸਥਾਨ ਇੱਕੋ ਲੰਬਕਾਰ ਰੇਖਾ ਉੱਤੇ ਪਰ ਵੱਖ-ਵੱਖ ਵਿਥਕਾਰਾਂ ਉੱਤੇ ਹਨ। ਕਿਸੇ ਇੱਕ ਪਲ ਦੋਵੇਂ ਸਥਾਨਾਂ ਉੱਤੇ ਕੀ ਇੱਕੋ ਜਿਹਾ ਹੋਵੇਗਾ?",
+        "stem": "1° ਦੇ ਫ਼ਰਕ ਉੱਤੇ ਕੁੱਲ ਕਿੰਨੀਆਂ ਅਕਸ਼ਾਂਸ਼ ਰੇਖਾਵਾਂ ਹੁੰਦੀਆਂ ਹਨ?",
         "options": [
-          "ਔਸਤ ਸਥਾਨਕ ਸੂਰਜੀ ਸਮਾਂ",
-          "ਪੂਰੇ ਸਾਲ ਦਿਨ ਦੀ ਲੰਬਾਈ",
-          "ਦੁਪਹਿਰ ਵੇਲੇ ਸੂਰਜ ਦੀ ਉਚਾਈ",
-          "ਸਾਲਾਨਾ ਤਾਪਮਾਨ"
+          "181",
+          "180",
+          "360",
+          "90"
         ],
-        "explanation": "ਔਸਤ ਸਥਾਨਕ ਸੂਰਜੀ ਸਮਾਂ ਲੰਬਕਾਰ ਉੱਤੇ ਨਿਰਭਰ ਹੈ। ਵਿਥਕਾਰ ਦਿਨ ਦੀ ਲੰਬਾਈ ਅਤੇ ਸੂਰਜ ਦੀ ਉਚਾਈ ਉੱਤੇ ਅਸਰ ਪਾਉਂਦਾ ਹੈ।"
+        "explanation": "ਉੱਤਰ ਵੱਲ 90 ਅਤੇ ਦੱਖਣ ਵੱਲ 90 ਰੇਖਾਵਾਂ ਹਨ। ਭੂ-ਮੱਧ ਰੇਖਾ ਸਮੇਤ ਕੁੱਲ 181 ਹੁੰਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -695,14 +694,14 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which sequence is correct from north to south?",
+        "stem": "Which of the following is the correct order from north to south?",
         "options": [
           "Arctic Circle → Tropic of Cancer → Equator → Tropic of Capricorn",
           "Tropic of Cancer → Arctic Circle → Equator → Tropic of Capricorn",
           "Arctic Circle → Equator → Tropic of Cancer → Tropic of Capricorn",
           "Equator → Tropic of Cancer → Arctic Circle → Tropic of Capricorn"
         ],
-        "explanation": "Their approximate latitudes are 66.5° N, 23.5° N, 0° and 23.5° S. Decreasing latitude gives the stated order."
+        "explanation": "Their latitudes are 66½° N, 23½° N, 0° and 23½° S."
       },
       "hi": {
         "stem": "उत्तर से दक्षिण की ओर सही क्रम कौन-सा है?",
@@ -712,17 +711,17 @@
           "आर्कटिक वृत्त → भूमध्य रेखा → कर्क रेखा → मकर रेखा",
           "भूमध्य रेखा → कर्क रेखा → आर्कटिक वृत्त → मकर रेखा"
         ],
-        "explanation": "इनके लगभग अक्षांश 66.5° उत्तर, 23.5° उत्तर, 0° और 23.5° दक्षिण हैं। इसी आधार पर उत्तर-दक्षिण क्रम बनता है।"
+        "explanation": "इनके अक्षांश क्रमशः 66½° उत्तर, 23½° उत्तर, 0° और 23½° दक्षिण हैं।"
       },
       "pa": {
         "stem": "ਉੱਤਰ ਤੋਂ ਦੱਖਣ ਵੱਲ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਆਰਕਟਿਕ ਚੱਕਰ → ਕਰਕ ਰੇਖਾ → ਭੂਮੱਧ ਰੇਖਾ → ਮਕਰ ਰੇਖਾ",
-          "ਕਰਕ ਰੇਖਾ → ਆਰਕਟਿਕ ਚੱਕਰ → ਭੂਮੱਧ ਰੇਖਾ → ਮਕਰ ਰੇਖਾ",
-          "ਆਰਕਟਿਕ ਚੱਕਰ → ਭੂਮੱਧ ਰੇਖਾ → ਕਰਕ ਰੇਖਾ → ਮਕਰ ਰੇਖਾ",
-          "ਭੂਮੱਧ ਰੇਖਾ → ਕਰਕ ਰੇਖਾ → ਆਰਕਟਿਕ ਚੱਕਰ → ਮਕਰ ਰੇਖਾ"
+          "ਆਰਕਟਿਕ ਚੱਕਰ → ਕਰਕ ਰੇਖਾ → ਭੂ-ਮੱਧ ਰੇਖਾ → ਮਕਰ ਰੇਖਾ",
+          "ਕਰਕ ਰੇਖਾ → ਆਰਕਟਿਕ ਚੱਕਰ → ਭੂ-ਮੱਧ ਰੇਖਾ → ਮਕਰ ਰੇਖਾ",
+          "ਆਰਕਟਿਕ ਚੱਕਰ → ਭੂ-ਮੱਧ ਰੇਖਾ → ਕਰਕ ਰੇਖਾ → ਮਕਰ ਰੇਖਾ",
+          "ਭੂ-ਮੱਧ ਰੇਖਾ → ਕਰਕ ਰੇਖਾ → ਆਰਕਟਿਕ ਚੱਕਰ → ਮਕਰ ਰੇਖਾ"
         ],
-        "explanation": "ਇਨ੍ਹਾਂ ਦੇ ਲਗਭਗ ਵਿਥਕਾਰ 66.5° ਉੱਤਰ, 23.5° ਉੱਤਰ, 0° ਅਤੇ 23.5° ਦੱਖਣ ਹਨ। ਇਸੇ ਆਧਾਰ ਉੱਤੇ ਉੱਤਰ-ਦੱਖਣ ਕ੍ਰਮ ਬਣਦਾ ਹੈ।"
+        "explanation": "ਇਹਨਾਂ ਦੇ ਅਕਸ਼ਾਂਸ਼ ਕ੍ਰਮਵਾਰ 66½° ਉੱਤਰ, 23½° ਉੱਤਰ, 0° ਅਤੇ 23½° ਦੱਖਣ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -738,34 +737,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which of the following cannot be the coordinates of a place on Earth?",
+        "stem": "Which of the following cannot be the location of any place on the Earth?",
         "options": [
           "100° N, 20° E",
           "80° N, 170° E",
           "45° S, 120° W",
           "0°, 180°"
         ],
-        "explanation": "Latitude cannot exceed 90° north or south. Longitude may reach 180° east or west."
+        "explanation": "Latitude cannot be more than 90°. Longitude can go up to 180°."
       },
       "hi": {
-        "stem": "निम्नलिखित में से कौन-से निर्देशांक पृथ्वी पर किसी स्थान के नहीं हो सकते?",
+        "stem": "निम्नलिखित में से कौन-सी स्थिति पृथ्वी पर किसी स्थान की नहीं हो सकती?",
         "options": [
           "100° उत्तर, 20° पूर्व",
           "80° उत्तर, 170° पूर्व",
           "45° दक्षिण, 120° पश्चिम",
           "0°, 180°"
         ],
-        "explanation": "अक्षांश उत्तर या दक्षिण में 90° से अधिक नहीं हो सकता। देशांतर पूर्व या पश्चिम में 180° तक हो सकता है।"
+        "explanation": "अक्षांश 90° से अधिक नहीं हो सकता। देशांतर 180° तक हो सकता है।"
       },
       "pa": {
-        "stem": "ਹੇਠਾਂ ਦਿੱਤੇ ਕਿਹੜੇ ਨਿਰਦੇਸ਼ਾਂਕ ਧਰਤੀ ਉੱਤੇ ਕਿਸੇ ਸਥਾਨ ਦੇ ਨਹੀਂ ਹੋ ਸਕਦੇ?",
+        "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਸਥਿਤੀ ਧਰਤੀ ਉੱਤੇ ਕਿਸੇ ਥਾਂ ਦੀ ਨਹੀਂ ਹੋ ਸਕਦੀ?",
         "options": [
           "100° ਉੱਤਰ, 20° ਪੂਰਬ",
           "80° ਉੱਤਰ, 170° ਪੂਰਬ",
           "45° ਦੱਖਣ, 120° ਪੱਛਮ",
           "0°, 180°"
         ],
-        "explanation": "ਵਿਥਕਾਰ ਉੱਤਰ ਜਾਂ ਦੱਖਣ ਵੱਲ 90° ਤੋਂ ਵੱਧ ਨਹੀਂ ਹੋ ਸਕਦਾ। ਲੰਬਕਾਰ ਪੂਰਬ ਜਾਂ ਪੱਛਮ ਵੱਲ 180° ਤੱਕ ਹੋ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਅਕਸ਼ਾਂਸ਼ 90° ਤੋਂ ਵੱਧ ਨਹੀਂ ਹੋ ਸਕਦਾ। ਦੇਸ਼ਾਂਤਰ 180° ਤੱਕ ਹੋ ਸਕਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -781,34 +780,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "It is 12:00 noon mean local solar time at 0° longitude. What is it at 45° E at the same instant?",
+        "stem": "When it is 12:00 noon at Greenwich, what is the local time at 45° E?",
         "options": [
           "15:00",
           "09:00",
           "12:45",
           "14:00"
         ],
-        "explanation": "45 × 4 = 180 minutes = 3 hours. Add the eastern time difference: 12:00 + 3 hours = 15:00."
+        "explanation": "45 × 4 = 180 minutes = 3 hours. Places to the east are ahead, so 12:00 + 3 hours = 15:00."
       },
       "hi": {
-        "stem": "0° देशांतर पर औसत स्थानीय सौर समय दोपहर 12:00 है। उसी क्षण 45° पूर्व पर कितना होगा?",
+        "stem": "जब ग्रीनविच में दोपहर के 12:00 बजे हों, तब 45° पूर्व पर स्थानीय समय क्या होगा?",
         "options": [
           "15:00",
           "09:00",
           "12:45",
           "14:00"
         ],
-        "explanation": "45 × 4 = 180 मिनट = 3 घंटे। पूर्व का समय जोड़ें: 12:00 + 3 घंटे = 15:00।"
+        "explanation": "45 × 4 = 180 मिनट = 3 घंटे। पूर्व के स्थान आगे होते हैं, इसलिए 12:00 + 3 घंटे = 15:00।"
       },
       "pa": {
-        "stem": "0° ਲੰਬਕਾਰ ਉੱਤੇ ਔਸਤ ਸਥਾਨਕ ਸੂਰਜੀ ਸਮਾਂ ਦੁਪਹਿਰ 12:00 ਹੈ। ਉਸੇ ਪਲ 45° ਪੂਰਬ ਉੱਤੇ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+        "stem": "ਜਦੋਂ ਗ੍ਰੀਨਵਿਚ ਵਿੱਚ ਦੁਪਹਿਰ ਦੇ 12:00 ਵੱਜੇ ਹੋਣ, ਤਾਂ 45° ਪੂਰਬ ਉੱਤੇ ਸਥਾਨਕ ਸਮਾਂ ਕੀ ਹੋਵੇਗਾ?",
         "options": [
           "15:00",
           "09:00",
           "12:45",
           "14:00"
         ],
-        "explanation": "45 × 4 = 180 ਮਿੰਟ = 3 ਘੰਟੇ। ਪੂਰਬ ਦਾ ਸਮਾਂ ਜੋੜੋ: 12:00 + 3 ਘੰਟੇ = 15:00।"
+        "explanation": "45 × 4 = 180 ਮਿੰਟ = 3 ਘੰਟੇ। ਪੂਰਬ ਵੱਲ ਦੀਆਂ ਥਾਵਾਂ ਅੱਗੇ ਹੁੰਦੀਆਂ ਹਨ, ਇਸ ਲਈ 12:00 + 3 ਘੰਟੇ = 15:00।"
       }
     },
     "correctIndex": 0
@@ -824,34 +823,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Mean local solar time at 30° E is 16:00. What is it at 15° W at the same instant?",
+        "stem": "When the local time at 30° E is 16:00, what is the local time at 15° W?",
         "options": [
           "13:00",
           "19:00",
           "15:00",
           "14:00"
         ],
-        "explanation": "The separation is 30° + 15° = 45°. Time difference = 45 × 4 = 180 minutes; 16:00 − 3 hours = 13:00."
+        "explanation": "The difference is 30° + 15° = 45°, or 3 hours. Places to the west are behind, so 16:00 − 3 hours = 13:00."
       },
       "hi": {
-        "stem": "30° पूर्व पर औसत स्थानीय सौर समय 16:00 है। उसी क्षण 15° पश्चिम पर कितना होगा?",
+        "stem": "जब 30° पूर्व पर स्थानीय समय 16:00 हो, तब 15° पश्चिम पर स्थानीय समय क्या होगा?",
         "options": [
           "13:00",
           "19:00",
           "15:00",
           "14:00"
         ],
-        "explanation": "अंतर 30° + 15° = 45° है। समय अंतर = 45 × 4 = 180 मिनट; 16:00 − 3 घंटे = 13:00।"
+        "explanation": "अंतर 30° + 15° = 45°, यानी 3 घंटे है। पश्चिम के स्थान पीछे होते हैं, इसलिए 16:00 − 3 घंटे = 13:00।"
       },
       "pa": {
-        "stem": "30° ਪੂਰਬ ਉੱਤੇ ਔਸਤ ਸਥਾਨਕ ਸੂਰਜੀ ਸਮਾਂ 16:00 ਹੈ। ਉਸੇ ਪਲ 15° ਪੱਛਮ ਉੱਤੇ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+        "stem": "ਜਦੋਂ 30° ਪੂਰਬ ਉੱਤੇ ਸਥਾਨਕ ਸਮਾਂ 16:00 ਹੋਵੇ, ਤਾਂ 15° ਪੱਛਮ ਉੱਤੇ ਸਥਾਨਕ ਸਮਾਂ ਕੀ ਹੋਵੇਗਾ?",
         "options": [
           "13:00",
           "19:00",
           "15:00",
           "14:00"
         ],
-        "explanation": "ਫ਼ਰਕ 30° + 15° = 45° ਹੈ। ਸਮੇਂ ਦਾ ਫ਼ਰਕ = 45 × 4 = 180 ਮਿੰਟ; 16:00 − 3 ਘੰਟੇ = 13:00।"
+        "explanation": "ਫ਼ਰਕ 30° + 15° = 45°, ਯਾਨੀ 3 ਘੰਟੇ ਹੈ। ਪੱਛਮ ਵੱਲ ਦੀਆਂ ਥਾਵਾਂ ਪਿੱਛੇ ਹੁੰਦੀਆਂ ਹਨ, ਇਸ ਲਈ 16:00 − 3 ਘੰਟੇ = 13:00।"
       }
     },
     "correctIndex": 0
@@ -867,34 +866,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "How much mean solar-time difference corresponds to 7.5° longitude?",
+        "stem": "A difference of 7½° of longitude makes how much difference in local time?",
         "options": [
           "30 minutes",
           "15 minutes",
           "45 minutes",
           "60 minutes"
         ],
-        "explanation": "Each degree corresponds to 4 minutes. Thus 7.5 × 4 = 30 minutes."
+        "explanation": "1° makes a difference of 4 minutes. So 7½ × 4 = 30 minutes."
       },
       "hi": {
-        "stem": "7.5° देशांतर के अंतर से औसत सौर समय में कितना अंतर होता है?",
+        "stem": "7½° देशांतर के अंतर से स्थानीय समय में कितना अंतर आता है?",
         "options": [
           "30 मिनट",
           "15 मिनट",
           "45 मिनट",
           "60 मिनट"
         ],
-        "explanation": "प्रत्येक डिग्री का अंतर 4 मिनट है। इसलिए 7.5 × 4 = 30 मिनट।"
+        "explanation": "1° से 4 मिनट का अंतर आता है। इसलिए 7½ × 4 = 30 मिनट।"
       },
       "pa": {
-        "stem": "7.5° ਲੰਬਕਾਰ ਦੇ ਫ਼ਰਕ ਨਾਲ ਔਸਤ ਸੂਰਜੀ ਸਮੇਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਪੈਂਦਾ ਹੈ?",
+        "stem": "7½° ਦੇਸ਼ਾਂਤਰ ਦੇ ਫ਼ਰਕ ਨਾਲ ਸਥਾਨਕ ਸਮੇਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਪੈਂਦਾ ਹੈ?",
         "options": [
           "30 ਮਿੰਟ",
           "15 ਮਿੰਟ",
           "45 ਮਿੰਟ",
           "60 ਮਿੰਟ"
         ],
-        "explanation": "ਹਰ ਡਿਗਰੀ ਦਾ ਫ਼ਰਕ 4 ਮਿੰਟ ਹੈ। ਇਸ ਲਈ 7.5 × 4 = 30 ਮਿੰਟ।"
+        "explanation": "1° ਨਾਲ 4 ਮਿੰਟ ਦਾ ਫ਼ਰਕ ਪੈਂਦਾ ਹੈ। ਇਸ ਲਈ 7½ × 4 = 30 ਮਿੰਟ।"
       }
     },
     "correctIndex": 0
@@ -910,34 +909,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "At 22:45 UTC on 10 June, what is the civil time in a zone fixed at UTC+5:30?",
+        "stem": "When it is 22:45 at Greenwich on 10 June, what is the time and date in India?",
         "options": [
           "04:15 on 11 June",
           "04:15 on 10 June",
           "17:15 on 10 June",
           "03:15 on 11 June"
         ],
-        "explanation": "Add 5 hours 30 minutes: 22:45 + 5:30 = 28:15. Subtract 24 hours, giving 04:15 on the next day."
+        "explanation": "IST is 5 hours 30 minutes ahead. 22:45 + 5:30 = 28:15, which is 04:15 the next day."
       },
       "hi": {
-        "stem": "10 जून को 22:45 यूटीसी पर, यूटीसी+5:30 वाले स्थिर समय क्षेत्र में समय क्या होगा?",
+        "stem": "जब ग्रीनविच में 10 जून को 22:45 बजे हों, तब भारत में समय और तिथि क्या होगी?",
         "options": [
           "11 जून को 04:15",
           "10 जून को 04:15",
           "10 जून को 17:15",
           "11 जून को 03:15"
         ],
-        "explanation": "5 घंटे 30 मिनट जोड़ें: 22:45 + 5:30 = 28:15। 24 घंटे घटाने पर अगले दिन 04:15 मिलता है।"
+        "explanation": "भारतीय मानक समय 5 घंटे 30 मिनट आगे है। 22:45 + 5:30 = 28:15, यानी अगले दिन 04:15।"
       },
       "pa": {
-        "stem": "10 ਜੂਨ ਨੂੰ 22:45 ਯੂਟੀਸੀ ਵੇਲੇ, ਯੂਟੀਸੀ+5:30 ਵਾਲੇ ਨਿਸ਼ਚਿਤ ਸਮਾਂ ਖੇਤਰ ਵਿੱਚ ਸਮਾਂ ਕੀ ਹੋਵੇਗਾ?",
+        "stem": "ਜਦੋਂ ਗ੍ਰੀਨਵਿਚ ਵਿੱਚ 10 ਜੂਨ ਨੂੰ 22:45 ਵੱਜੇ ਹੋਣ, ਤਾਂ ਭਾਰਤ ਵਿੱਚ ਸਮਾਂ ਅਤੇ ਤਾਰੀਖ਼ ਕੀ ਹੋਵੇਗੀ?",
         "options": [
           "11 ਜੂਨ ਨੂੰ 04:15",
           "10 ਜੂਨ ਨੂੰ 04:15",
           "10 ਜੂਨ ਨੂੰ 17:15",
           "11 ਜੂਨ ਨੂੰ 03:15"
         ],
-        "explanation": "5 ਘੰਟੇ 30 ਮਿੰਟ ਜੋੜੋ: 22:45 + 5:30 = 28:15। 24 ਘੰਟੇ ਘਟਾਉਣ ਉੱਤੇ ਅਗਲੇ ਦਿਨ 04:15 ਬਣਦਾ ਹੈ।"
+        "explanation": "ਭਾਰਤੀ ਮਿਆਰੀ ਸਮਾਂ 5 ਘੰਟੇ 30 ਮਿੰਟ ਅੱਗੇ ਹੈ। 22:45 + 5:30 = 28:15, ਯਾਨੀ ਅਗਲੇ ਦਿਨ 04:15।"
       }
     },
     "correctIndex": 0
@@ -953,34 +952,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "At 02:00 UTC on 8 March, what is the civil time in a zone fixed at UTC−4?",
+        "stem": "When it is 02:00 at Greenwich on 8 March, what is the local time at 60° W?",
         "options": [
           "22:00 on 7 March",
           "22:00 on 8 March",
           "06:00 on 8 March",
           "00:00 on 8 March"
         ],
-        "explanation": "Subtract 4 hours from 02:00. Crossing midnight backwards gives 22:00 on the previous day, 7 March."
+        "explanation": "60 × 4 = 240 minutes = 4 hours. Going back 4 hours from 02:00 gives 22:00 on the previous day."
       },
       "hi": {
-        "stem": "8 मार्च को 02:00 यूटीसी पर, यूटीसी−4 वाले स्थिर समय क्षेत्र में समय क्या होगा?",
+        "stem": "जब ग्रीनविच में 8 मार्च को 02:00 बजे हों, तब 60° पश्चिम पर स्थानीय समय क्या होगा?",
         "options": [
           "7 मार्च को 22:00",
           "8 मार्च को 22:00",
           "8 मार्च को 06:00",
           "8 मार्च को 00:00"
         ],
-        "explanation": "02:00 से 4 घंटे घटाएँ। पीछे जाते हुए मध्यरात्रि पार करने पर पिछले दिन, 7 मार्च को 22:00 होता है।"
+        "explanation": "60 × 4 = 240 मिनट = 4 घंटे। 02:00 से 4 घंटे पीछे जाने पर पिछले दिन 22:00 होता है।"
       },
       "pa": {
-        "stem": "8 ਮਾਰਚ ਨੂੰ 02:00 ਯੂਟੀਸੀ ਵੇਲੇ, ਯੂਟੀਸੀ−4 ਵਾਲੇ ਨਿਸ਼ਚਿਤ ਸਮਾਂ ਖੇਤਰ ਵਿੱਚ ਸਮਾਂ ਕੀ ਹੋਵੇਗਾ?",
+        "stem": "ਜਦੋਂ ਗ੍ਰੀਨਵਿਚ ਵਿੱਚ 8 ਮਾਰਚ ਨੂੰ 02:00 ਵੱਜੇ ਹੋਣ, ਤਾਂ 60° ਪੱਛਮ ਉੱਤੇ ਸਥਾਨਕ ਸਮਾਂ ਕੀ ਹੋਵੇਗਾ?",
         "options": [
           "7 ਮਾਰਚ ਨੂੰ 22:00",
           "8 ਮਾਰਚ ਨੂੰ 22:00",
           "8 ਮਾਰਚ ਨੂੰ 06:00",
           "8 ਮਾਰਚ ਨੂੰ 00:00"
         ],
-        "explanation": "02:00 ਤੋਂ 4 ਘੰਟੇ ਘਟਾਓ। ਪਿੱਛੇ ਜਾਂਦਿਆਂ ਅੱਧੀ ਰਾਤ ਪਾਰ ਕਰਨ ਉੱਤੇ ਪਿਛਲੇ ਦਿਨ, 7 ਮਾਰਚ ਨੂੰ 22:00 ਹੁੰਦਾ ਹੈ।"
+        "explanation": "60 × 4 = 240 ਮਿੰਟ = 4 ਘੰਟੇ। 02:00 ਤੋਂ 4 ਘੰਟੇ ਪਿੱਛੇ ਜਾਣ ’ਤੇ ਪਿਛਲੇ ਦਿਨ 22:00 ਹੁੰਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -996,34 +995,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "A place is 2 hours 20 minutes ahead of Greenwich in mean local solar time. What is its longitude?",
+        "stem": "The local time of a place is 2 hours 20 minutes ahead of Greenwich. What is its longitude?",
         "options": [
           "35° E",
           "35° W",
           "30° E",
           "40° E"
         ],
-        "explanation": "2 hours 20 minutes = 140 minutes. Divide by 4 minutes per degree: 140 ÷ 4 = 35°. Being ahead indicates east."
+        "explanation": "2 hours 20 minutes = 140 minutes. 140 ÷ 4 = 35°. The place is ahead, so it lies to the east."
       },
       "hi": {
-        "stem": "किसी स्थान का माध्य स्थानीय सौर समय ग्रीनविच से 2 घंटे 20 मिनट आगे है। उसका देशांतर क्या है?",
+        "stem": "किसी स्थान का स्थानीय समय ग्रीनविच से 2 घंटे 20 मिनट आगे है। उसका देशांतर क्या है?",
         "options": [
           "35° पूर्व",
           "35° पश्चिम",
           "30° पूर्व",
           "40° पूर्व"
         ],
-        "explanation": "2 घंटे 20 मिनट = 140 मिनट। 140 ÷ 4 मिनट प्रति डिग्री = 35°। समय आगे होने से दिशा पूर्व है।"
+        "explanation": "2 घंटे 20 मिनट = 140 मिनट। 140 ÷ 4 = 35°। समय आगे है, इसलिए स्थान पूर्व में है।"
       },
       "pa": {
-        "stem": "ਕਿਸੇ ਸਥਾਨ ਦਾ ਔਸਤ ਸਥਾਨਕ ਸੂਰਜੀ ਸਮਾਂ ਗ੍ਰੀਨਵਿਚ ਤੋਂ 2 ਘੰਟੇ 20 ਮਿੰਟ ਅੱਗੇ ਹੈ। ਉਸ ਦਾ ਲੰਬਕਾਰ ਕੀ ਹੈ?",
+        "stem": "ਕਿਸੇ ਥਾਂ ਦਾ ਸਥਾਨਕ ਸਮਾਂ ਗ੍ਰੀਨਵਿਚ ਤੋਂ 2 ਘੰਟੇ 20 ਮਿੰਟ ਅੱਗੇ ਹੈ। ਉਸ ਦਾ ਦੇਸ਼ਾਂਤਰ ਕੀ ਹੈ?",
         "options": [
           "35° ਪੂਰਬ",
           "35° ਪੱਛਮ",
           "30° ਪੂਰਬ",
           "40° ਪੂਰਬ"
         ],
-        "explanation": "2 ਘੰਟੇ 20 ਮਿੰਟ = 140 ਮਿੰਟ। 140 ÷ 4 ਮਿੰਟ ਪ੍ਰਤੀ ਡਿਗਰੀ = 35°। ਸਮਾਂ ਅੱਗੇ ਹੋਣ ਕਾਰਨ ਦਿਸ਼ਾ ਪੂਰਬ ਹੈ।"
+        "explanation": "2 ਘੰਟੇ 20 ਮਿੰਟ = 140 ਮਿੰਟ। 140 ÷ 4 = 35°। ਸਮਾਂ ਅੱਗੇ ਹੈ, ਇਸ ਲਈ ਥਾਂ ਪੂਰਬ ਵੱਲ ਹੈ।"
       }
     },
     "correctIndex": 0,
