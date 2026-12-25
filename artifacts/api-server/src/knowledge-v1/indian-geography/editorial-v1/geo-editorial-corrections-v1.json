@@ -80861,6 +80861,2856 @@
    "explanation": "ਕਰਨਾਟਕ ਦਾ ਸ਼ਿਵਨਾਸਮੁਦਰਾ ਅਤੇ ਤਾਮਿਲਨਾਡੂ ਦਾ ਹੋਗੇਨੱਕਲ, ਦੋਵੇਂ ਝਰਨੇ ਕਾਵੇਰੀ ਦਰਿਆ ਉੱਤੇ ਹਨ।"
   }
  },
+ "GEO-LND-001-CP001-Q001": {
+  "en": {
+   "stem": "Into how many classes is land divided in India's land-use records?",
+   "options": [
+    "Nine",
+    "Four",
+    "Six",
+    "Twelve"
+   ],
+   "explanation": "Forests, fallow land and net sown area are among them."
+  },
+  "hi": {
+   "stem": "भारत के भूमि उपयोग अभिलेखों में भूमि को कितने वर्गों में बाँटा गया है?",
+   "options": [
+    "नौ",
+    "चार",
+    "छह",
+    "बारह"
+   ],
+   "explanation": "वन, परती भूमि और शुद्ध बोया क्षेत्र इनमें शामिल हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਦੇ ਰਿਕਾਰਡ ਵਿੱਚ ਜ਼ਮੀਨ ਨੂੰ ਕਿੰਨੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ ਹੈ?",
+   "options": [
+    "ਨੌਂ",
+    "ਚਾਰ",
+    "ਛੇ",
+    "ਬਾਰਾਂ"
+   ],
+   "explanation": "ਜੰਗਲ, ਵਿਹਲੀ ਛੱਡੀ ਜ਼ਮੀਨ ਅਤੇ ਨਿਰੋਲ ਬੀਜਿਆ ਰਕਬਾ ਇਹਨਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ।"
+  },
+  "source": [
+   "It supports agriculture, settlements, industry and infrastructure",
+   "It is used only for forests",
+   "It has no economic role",
+   "It is unlimited and uniform"
+  ]
+ },
+ "GEO-LND-001-CP001-Q002": {
+  "en": {
+   "stem": "What was India's cropping intensity in 2023–24?",
+   "options": [
+    "111.1%",
+    "156.8%",
+    "95.4%",
+    "248.6%"
+   ],
+   "explanation": "It was 111.1% in 1950–51."
+  },
+  "hi": {
+   "stem": "2023–24 में भारत की फ़सल सघनता कितनी थी?",
+   "options": [
+    "111.1%",
+    "156.8%",
+    "95.4%",
+    "248.6%"
+   ],
+   "explanation": "1950–51 में यह 111.1% थी।"
+  },
+  "pa": {
+   "stem": "2023–24 ਵਿੱਚ ਭਾਰਤ ਦੀ ਫ਼ਸਲੀ ਘਣਤਾ ਕਿੰਨੀ ਸੀ?",
+   "options": [
+    "111.1%",
+    "156.8%",
+    "95.4%",
+    "248.6%"
+   ],
+   "explanation": "1950–51 ਵਿੱਚ ਇਹ 111.1% ਸੀ।"
+  },
+  "source": [
+   "Only longitude",
+   "Relief, soil, climate and human demand",
+   "Only river names",
+   "Only population sex ratio"
+  ]
+ },
+ "GEO-LND-001-CP001-Q003": {
+  "en": {
+   "stem": "As per the Land Use Statistics 2023–24, about what share of India's land is under forests?",
+   "options": [
+    "5.5%",
+    "45.3%",
+    "23.5%",
+    "60.2%"
+   ],
+   "explanation": "The share was 14.2% in 1950–51."
+  },
+  "hi": {
+   "stem": "भूमि उपयोग सांख्यिकी 2023–24 के अनुसार भारत की लगभग कितनी भूमि पर वन हैं?",
+   "options": [
+    "5.5%",
+    "45.3%",
+    "23.5%",
+    "60.2%"
+   ],
+   "explanation": "1950–51 में यह हिस्सा 14.2% था।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਦੇ 2023–24 ਦੇ ਅੰਕੜਿਆਂ ਅਨੁਸਾਰ ਭਾਰਤ ਦੀ ਲਗਭਗ ਕਿੰਨੀ ਜ਼ਮੀਨ ਜੰਗਲ ਹੇਠ ਹੈ?",
+   "options": [
+    "5.5%",
+    "45.3%",
+    "23.5%",
+    "60.2%"
+   ],
+   "explanation": "1950–51 ਵਿੱਚ ਇਹ ਹਿੱਸਾ 14.2% ਸੀ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-LND-001-CP001-Q004": {
+  "en": {
+   "stem": "In land-use records, what does 'permanent pasture' mean?",
+   "options": [
+    "Land under bamboo and other small groves",
+    "Mountains and deserts that cannot be farmed",
+    "Land fit for farming but unsown for over five years",
+    "Land used for grazing animals"
+   ],
+   "explanation": "Most of it is owned by village panchayats or the government."
+  },
+  "hi": {
+   "stem": "भूमि उपयोग अभिलेखों में 'स्थायी चरागाह' का क्या अर्थ है?",
+   "options": [
+    "बाँस और अन्य छोटे झुरमुटों की भूमि",
+    "पहाड़ और मरुस्थल, जहाँ खेती नहीं हो सकती",
+    "खेती योग्य, पर पाँच वर्ष से अधिक समय से बिना बोई भूमि",
+    "पशु चराने की भूमि"
+   ],
+   "explanation": "इसका अधिकांश भाग पंचायत या सरकार का होता है।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਦੇ ਰਿਕਾਰਡ ਵਿੱਚ ‘ਪੱਕੀ ਚਰਾਂਦ’ ਤੋਂ ਕੀ ਭਾਵ ਹੈ?",
+   "options": [
+    "ਬਾਂਸ ਅਤੇ ਹੋਰ ਛੋਟੀਆਂ ਝਿੜੀਆਂ ਵਾਲੀ ਜ਼ਮੀਨ",
+    "ਪਹਾੜ ਅਤੇ ਮਾਰੂਥਲ, ਜਿੱਥੇ ਖੇਤੀ ਨਹੀਂ ਹੋ ਸਕਦੀ",
+    "ਵਾਹੀ ਦੇ ਯੋਗ, ਪਰ ਪੰਜ ਸਾਲ ਤੋਂ ਵੱਧ ਸਮੇਂ ਤੋਂ ਬਿਨਾਂ ਬੀਜੀ ਜ਼ਮੀਨ",
+    "ਪਸ਼ੂ ਚਾਰਨ ਵਾਲੀ ਜ਼ਮੀਨ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਪੰਚਾਇਤ ਜਾਂ ਸਰਕਾਰ ਦਾ ਹੁੰਦਾ ਹੈ।"
+  },
+  "source": [
+   "Built-up land — river discharge",
+   "Forest land — railway gauge",
+   "Fallow land — sea transport",
+   "Agricultural land — crop production"
+  ]
+ },
+ "GEO-LND-001-CP001-Q005": {
+  "en": {
+   "stem": "Assertion (A): Gross sown area can be larger than net sown area.\nReason (R): A field sown twice is counted twice in gross sown area.\nChoose the correct option:",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "The land itself does not grow; only the count does."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): सकल बोया क्षेत्र शुद्ध बोए क्षेत्र से बड़ा हो सकता है।\nकारण (R): दो बार बोया खेत सकल बोए क्षेत्र में दो बार गिना जाता है।\nसही विकल्प चुनिए:",
+   "options": [
+    "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+    "A सही है, पर R ग़लत है",
+    "A ग़लत है, पर R सही है"
+   ],
+   "explanation": "भूमि नहीं बढ़ती, केवल गिनती बढ़ती है।"
+  },
+  "pa": {
+   "stem": "ਕਥਨ (A): ਕੁੱਲ ਬੀਜਿਆ ਰਕਬਾ ਨਿਰੋਲ ਬੀਜੇ ਰਕਬੇ ਤੋਂ ਵੱਡਾ ਹੋ ਸਕਦਾ ਹੈ।\nਕਾਰਨ (R): ਦੋ ਵਾਰ ਬੀਜਿਆ ਖੇਤ ਕੁੱਲ ਬੀਜੇ ਰਕਬੇ ਵਿੱਚ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ:",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+    "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਜ਼ਮੀਨ ਨਹੀਂ ਵਧਦੀ, ਸਿਰਫ਼ ਗਿਣਤੀ ਵਧਦੀ ਹੈ।"
+  },
+  "source": [
+   "Competing land uses",
+   "Unlimited land supply",
+   "No land-use pressure",
+   "Only climate change"
+  ]
+ },
+ "GEO-LND-001-CP001-Q006": {
+  "en": {
+   "stem": "In land-use records, what does 'barren land' mean?",
+   "options": [
+    "Land under bamboo and other small groves",
+    "Mountains and deserts that cannot be farmed",
+    "Farm land left unsown for one to five years",
+    "Farm land left unsown in the current year"
+   ],
+   "explanation": "Farming it would cost far too much."
+  },
+  "hi": {
+   "stem": "भूमि उपयोग अभिलेखों में 'बंजर और अकृष्य भूमि' का क्या अर्थ है?",
+   "options": [
+    "बाँस और अन्य छोटे झुरमुटों की भूमि",
+    "पहाड़ और मरुस्थल, जहाँ खेती नहीं हो सकती",
+    "एक से पाँच वर्ष तक बिना बोई भूमि",
+    "चालू वर्ष में बिना बोई छोड़ी गई कृषि भूमि"
+   ],
+   "explanation": "इस पर खेती बहुत महँगी पड़ती है।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਦੇ ਰਿਕਾਰਡ ਵਿੱਚ ‘ਬੰਜਰ ਤੇ ਨਾ-ਵਾਹੀਯੋਗ ਜ਼ਮੀਨ’ ਤੋਂ ਕੀ ਭਾਵ ਹੈ?",
+   "options": [
+    "ਬਾਂਸ ਅਤੇ ਹੋਰ ਛੋਟੀਆਂ ਝਿੜੀਆਂ ਵਾਲੀ ਜ਼ਮੀਨ",
+    "ਪਹਾੜ ਅਤੇ ਮਾਰੂਥਲ, ਜਿੱਥੇ ਖੇਤੀ ਨਹੀਂ ਹੋ ਸਕਦੀ",
+    "ਇੱਕ ਤੋਂ ਪੰਜ ਸਾਲ ਤੱਕ ਬਿਨਾਂ ਬੀਜੀ ਜ਼ਮੀਨ",
+    "ਇਸੇ ਸਾਲ ਬਿਨਾਂ ਬੀਜੇ ਛੱਡੀ ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ"
+   ],
+   "explanation": "ਇਸ ਉੱਤੇ ਖੇਤੀ ਬਹੁਤ ਮਹਿੰਗੀ ਪੈਂਦੀ ਹੈ।"
+  },
+  "source": [
+   "Current fallow",
+   "Net sown area",
+   "Barren land",
+   "Forest only"
+  ]
+ },
+ "GEO-LND-001-CP001-Q007": {
+  "en": {
+   "stem": "In land-use records, what does 'miscellaneous tree crops' mean?",
+   "options": [
+    "Farm land left unsown in the current year",
+    "Land fit for farming but unsown for over five years",
+    "Land under bamboo and other small groves",
+    "Mountains and deserts that cannot be farmed"
+   ],
+   "explanation": "It is not counted in net sown area."
+  },
+  "hi": {
+   "stem": "भूमि उपयोग अभिलेखों में 'विविध वृक्ष फ़सलें' का क्या अर्थ है?",
+   "options": [
+    "चालू वर्ष में बिना बोई छोड़ी गई कृषि भूमि",
+    "खेती योग्य, पर पाँच वर्ष से अधिक समय से बिना बोई भूमि",
+    "बाँस और अन्य छोटे झुरमुटों की भूमि",
+    "पहाड़ और मरुस्थल, जहाँ खेती नहीं हो सकती"
+   ],
+   "explanation": "इसे शुद्ध बोए क्षेत्र में नहीं गिना जाता।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਦੇ ਰਿਕਾਰਡ ਵਿੱਚ ‘ਫੁਟਕਲ ਰੁੱਖਾਂ ਹੇਠ ਜ਼ਮੀਨ’ ਤੋਂ ਕੀ ਭਾਵ ਹੈ?",
+   "options": [
+    "ਇਸੇ ਸਾਲ ਬਿਨਾਂ ਬੀਜੇ ਛੱਡੀ ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ",
+    "ਵਾਹੀ ਦੇ ਯੋਗ, ਪਰ ਪੰਜ ਸਾਲ ਤੋਂ ਵੱਧ ਸਮੇਂ ਤੋਂ ਬਿਨਾਂ ਬੀਜੀ ਜ਼ਮੀਨ",
+    "ਬਾਂਸ ਅਤੇ ਹੋਰ ਛੋਟੀਆਂ ਝਿੜੀਆਂ ਵਾਲੀ ਜ਼ਮੀਨ",
+    "ਪਹਾੜ ਅਤੇ ਮਾਰੂਥਲ, ਜਿੱਥੇ ਖੇਤੀ ਨਹੀਂ ਹੋ ਸਕਦੀ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਨਿਰੋਲ ਬੀਜੇ ਰਕਬੇ ਵਿੱਚ ਨਹੀਂ ਗਿਣਿਆ ਜਾਂਦਾ।"
+  },
+  "source": [
+   "Land permanently under forests",
+   "Land permanently barren",
+   "Land left uncultivated for a short period",
+   "Urban built-up land"
+  ]
+ },
+ "GEO-LND-001-CP001-Q008": {
+  "en": {
+   "stem": "A district has 180 hectares of gross sown area and 120 hectares of net sown area. How much land is sown more than once?",
+   "options": [
+    "300 hectares",
+    "150 hectares",
+    "90 hectares",
+    "60 hectares"
+   ],
+   "explanation": "180 − 120 is 60 hectares."
+  },
+  "hi": {
+   "stem": "एक ज़िले का सकल बोया क्षेत्र 180 हेक्टेयर और शुद्ध बोया क्षेत्र 120 हेक्टेयर है। एक से अधिक बार बोया क्षेत्र कितना है?",
+   "options": [
+    "300 हेक्टेयर",
+    "150 हेक्टेयर",
+    "90 हेक्टेयर",
+    "60 हेक्टेयर"
+   ],
+   "explanation": "180 में से 120 घटाने पर 60 हेक्टेयर बचता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਜ਼ਿਲ੍ਹੇ ਦਾ ਕੁੱਲ ਬੀਜਿਆ ਰਕਬਾ 180 ਹੈਕਟੇਅਰ ਅਤੇ ਨਿਰੋਲ ਬੀਜਿਆ ਰਕਬਾ 120 ਹੈਕਟੇਅਰ ਹੈ। ਇੱਕ ਤੋਂ ਵੱਧ ਵਾਰ ਬੀਜਿਆ ਰਕਬਾ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "300 ਹੈਕਟੇਅਰ",
+    "150 ਹੈਕਟੇਅਰ",
+    "90 ਹੈਕਟੇਅਰ",
+    "60 ਹੈਕਟੇਅਰ"
+   ],
+   "explanation": "180 ਵਿੱਚੋਂ 120 ਘਟਾਉਣ ਉੱਤੇ 60 ਹੈਕਟੇਅਰ ਬਚਦਾ ਹੈ।"
+  },
+  "source": [
+   "Net sown area",
+   "Current fallow",
+   "Culturable wasteland only",
+   "Forest area"
+  ]
+ },
+ "GEO-LND-001-CP001-Q009": {
+  "en": {
+   "stem": "A 10-hectare farm is sown twice in a year. What is its gross sown area?",
+   "options": [
+    "20 hectares",
+    "10 hectares",
+    "5 hectares",
+    "40 hectares"
+   ],
+   "explanation": "Its net sown area stays 10 hectares."
+  },
+  "hi": {
+   "stem": "10 हेक्टेयर का खेत वर्ष में दो बार बोया गया। इसका सकल बोया क्षेत्र कितना है?",
+   "options": [
+    "20 हेक्टेयर",
+    "10 हेक्टेयर",
+    "5 हेक्टेयर",
+    "40 हेक्टेयर"
+   ],
+   "explanation": "इसका शुद्ध बोया क्षेत्र 10 हेक्टेयर ही रहता है।"
+  },
+  "pa": {
+   "stem": "10 ਹੈਕਟੇਅਰ ਦਾ ਖੇਤ ਸਾਲ ਵਿੱਚ ਦੋ ਵਾਰ ਬੀਜਿਆ ਗਿਆ। ਇਸ ਦਾ ਕੁੱਲ ਬੀਜਿਆ ਰਕਬਾ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "20 ਹੈਕਟੇਅਰ",
+    "10 ਹੈਕਟੇਅਰ",
+    "5 ਹੈਕਟੇਅਰ",
+    "40 ਹੈਕਟੇਅਰ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਨਿਰੋਲ ਬੀਜਿਆ ਰਕਬਾ 10 ਹੈਕਟੇਅਰ ਹੀ ਰਹਿੰਦਾ ਹੈ।"
+  },
+  "source": [
+   "Both I and II are correct",
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-LND-001-CP001-Q010": {
+  "en": {
+   "stem": "Land class and its meaning — which of the following pairs is correctly matched?",
+   "options": [
+    "Current fallow — land under bamboo and other small groves",
+    "Permanent pasture — land used for grazing animals",
+    "Miscellaneous tree crops — mountains and deserts that cannot be farmed",
+    "Culturable waste — farm land left unsown in the current year"
+   ],
+   "explanation": "The correct pairs are: permanent pasture — land used for grazing animals; current fallow — farm land left unsown in the current year; miscellaneous tree crops — land under bamboo and other small groves; culturable waste — land fit for farming but unsown for over five years."
+  },
+  "hi": {
+   "stem": "भूमि वर्ग और उसका अर्थ — निम्नलिखित में से कौन-सा युग्म सही सुमेलित है?",
+   "options": [
+    "वर्तमान परती — बाँस और अन्य छोटे झुरमुटों की भूमि",
+    "स्थायी चरागाह — पशु चराने की भूमि",
+    "विविध वृक्ष फ़सलें — पहाड़ और मरुस्थल, जहाँ खेती नहीं हो सकती",
+    "कृषि योग्य बंजर — चालू वर्ष में बिना बोई छोड़ी गई कृषि भूमि"
+   ],
+   "explanation": "सही युग्म: स्थायी चरागाह — पशु चराने की भूमि; वर्तमान परती — चालू वर्ष में बिना बोई छोड़ी गई कृषि भूमि; विविध वृक्ष फ़सलें — बाँस और अन्य छोटे झुरमुटों की भूमि; कृषि योग्य बंजर — खेती योग्य, पर पाँच वर्ष से अधिक समय से बिना बोई भूमि।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਦੀ ਸ਼੍ਰੇਣੀ ਅਤੇ ਉਸ ਦਾ ਅਰਥ — ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਚਾਲੂ ਸਾਲ ਦੀ ਵਿਹਲੀ ਜ਼ਮੀਨ — ਬਾਂਸ ਅਤੇ ਹੋਰ ਛੋਟੀਆਂ ਝਿੜੀਆਂ ਵਾਲੀ ਜ਼ਮੀਨ",
+    "ਪੱਕੀ ਚਰਾਂਦ — ਪਸ਼ੂ ਚਾਰਨ ਵਾਲੀ ਜ਼ਮੀਨ",
+    "ਫੁਟਕਲ ਰੁੱਖਾਂ ਹੇਠ ਜ਼ਮੀਨ — ਪਹਾੜ ਅਤੇ ਮਾਰੂਥਲ, ਜਿੱਥੇ ਖੇਤੀ ਨਹੀਂ ਹੋ ਸਕਦੀ",
+    "ਵਾਹੀਯੋਗ ਬੰਜਰ — ਇਸੇ ਸਾਲ ਬਿਨਾਂ ਬੀਜੇ ਛੱਡੀ ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ"
+   ],
+   "explanation": "ਸਹੀ ਜੋੜੇ: ਪੱਕੀ ਚਰਾਂਦ — ਪਸ਼ੂ ਚਾਰਨ ਵਾਲੀ ਜ਼ਮੀਨ; ਚਾਲੂ ਸਾਲ ਦੀ ਵਿਹਲੀ ਜ਼ਮੀਨ — ਇਸੇ ਸਾਲ ਬਿਨਾਂ ਬੀਜੇ ਛੱਡੀ ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ; ਫੁਟਕਲ ਰੁੱਖਾਂ ਹੇਠ ਜ਼ਮੀਨ — ਬਾਂਸ ਅਤੇ ਹੋਰ ਛੋਟੀਆਂ ਝਿੜੀਆਂ ਵਾਲੀ ਜ਼ਮੀਨ; ਵਾਹੀਯੋਗ ਬੰਜਰ — ਵਾਹੀ ਦੇ ਯੋਗ, ਪਰ ਪੰਜ ਸਾਲ ਤੋਂ ਵੱਧ ਸਮੇਂ ਤੋਂ ਬਿਨਾਂ ਬੀਜੀ ਜ਼ਮੀਨ।"
+  },
+  "source": [
+   "Permanent pasture",
+   "Current fallow",
+   "Forest",
+   "Barren land"
+  ]
+ },
+ "GEO-LND-001-CP001-Q011": {
+  "en": {
+   "stem": "What is net sown area?",
+   "options": [
+    "Land sown at least once in a year, counted once",
+    "Land sown twice, counted twice",
+    "All land under forests and farms",
+    "Only the land watered by canals"
+   ],
+   "explanation": "Land with orchards is also included."
+  },
+  "hi": {
+   "stem": "शुद्ध बोया क्षेत्र क्या है?",
+   "options": [
+    "वर्ष में कम से कम एक बार बोई भूमि, जिसे एक ही बार गिना जाए",
+    "दो बार बोई भूमि, जिसे दो बार गिना जाए",
+    "वन और खेतों की सारी भूमि",
+    "केवल नहर से सींची गई भूमि"
+   ],
+   "explanation": "इसमें बाग़ों की भूमि भी शामिल है।"
+  },
+  "pa": {
+   "stem": "ਨਿਰੋਲ ਬੀਜਿਆ ਰਕਬਾ ਕੀ ਹੈ?",
+   "options": [
+    "ਸਾਲ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਵਾਰ ਬੀਜੀ ਜ਼ਮੀਨ, ਜੋ ਇੱਕੋ ਵਾਰ ਗਿਣੀ ਜਾਵੇ",
+    "ਦੋ ਵਾਰ ਬੀਜੀ ਜ਼ਮੀਨ, ਜੋ ਦੋ ਵਾਰ ਗਿਣੀ ਜਾਵੇ",
+    "ਜੰਗਲਾਂ ਅਤੇ ਖੇਤਾਂ ਦੀ ਸਾਰੀ ਜ਼ਮੀਨ",
+    "ਸਿਰਫ਼ ਨਹਿਰ ਨਾਲ ਸਿੰਜੀ ਜ਼ਮੀਨ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਬਾਗ਼ਾਂ ਦੀ ਜ਼ਮੀਨ ਵੀ ਸ਼ਾਮਲ ਹੈ।"
+  },
+  "source": [
+   "Area sown with crops at least once in a year",
+   "Total forest area",
+   "Area under towns only",
+   "Area irrigated twice only"
+  ]
+ },
+ "GEO-LND-001-CP001-Q012": {
+  "en": {
+   "stem": "Which state has the highest share of its land under net sown area?",
+   "options": [
+    "Rajasthan",
+    "Punjab",
+    "Kerala",
+    "Madhya Pradesh"
+   ],
+   "explanation": "About 82% of Punjab's land is sown."
+  },
+  "hi": {
+   "stem": "किस राज्य की भूमि का सबसे अधिक हिस्सा शुद्ध बोया क्षेत्र है?",
+   "options": [
+    "राजस्थान",
+    "पंजाब",
+    "केरल",
+    "मध्य प्रदेश"
+   ],
+   "explanation": "पंजाब की लगभग 82% भूमि बोई जाती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਸੂਬੇ ਦੀ ਜ਼ਮੀਨ ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਹਿੱਸਾ ਨਿਰੋਲ ਬੀਜਿਆ ਰਕਬਾ ਹੈ?",
+   "options": [
+    "ਰਾਜਸਥਾਨ",
+    "ਪੰਜਾਬ",
+    "ਕੇਰਲ",
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਪੰਜਾਬ ਦੀ ਲਗਭਗ 82% ਜ਼ਮੀਨ ਬੀਜੀ ਜਾਂਦੀ ਹੈ।"
+  },
+  "source": [
+   "Twice",
+   "Once",
+   "Three times",
+   "Not counted"
+  ]
+ },
+ "GEO-LND-001-CP001-Q013": {
+  "en": {
+   "stem": "Which figure counts a field twice if it is sown twice in a year?",
+   "options": [
+    "Net sown area",
+    "Forest area",
+    "Gross sown area",
+    "Reporting area"
+   ],
+   "explanation": "It was about 218 million hectares in India in 2023–24."
+  },
+  "hi": {
+   "stem": "वर्ष में दो बार बोए गए खेत को किस आँकड़े में दो बार गिना जाता है?",
+   "options": [
+    "शुद्ध बोया क्षेत्र",
+    "वन क्षेत्र",
+    "सकल बोया क्षेत्र",
+    "प्रतिवेदित क्षेत्र"
+   ],
+   "explanation": "2023–24 में भारत में यह लगभग 218 मिलियन हेक्टेयर था।"
+  },
+  "pa": {
+   "stem": "ਸਾਲ ਵਿੱਚ ਦੋ ਵਾਰ ਬੀਜੇ ਖੇਤ ਨੂੰ ਕਿਹੜੇ ਅੰਕੜੇ ਵਿੱਚ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਨਿਰੋਲ ਬੀਜਿਆ ਰਕਬਾ",
+    "ਜੰਗਲ ਹੇਠਲਾ ਰਕਬਾ",
+    "ਕੁੱਲ ਬੀਜਿਆ ਰਕਬਾ",
+    "ਰਿਕਾਰਡ ਵਾਲਾ ਰਕਬਾ"
+   ],
+   "explanation": "2023–24 ਵਿੱਚ ਭਾਰਤ ਵਿੱਚ ਇਹ ਲਗਭਗ 218 ਮਿਲੀਅਨ ਹੈਕਟੇਅਰ ਸੀ।"
+  },
+  "source": [
+   "Forest area",
+   "Permanent pasture",
+   "Gross cropped area",
+   "Barren land"
+  ]
+ },
+ "GEO-LND-001-CP001-Q014": {
+  "en": {
+   "stem": "Which land-use class is this: land used for grazing animals?",
+   "options": [
+    "Barren land",
+    "Current fallow",
+    "Culturable waste",
+    "Permanent pasture"
+   ],
+   "explanation": "Most of it is owned by village panchayats or the government."
+  },
+  "hi": {
+   "stem": "भूमि उपयोग अभिलेखों में 'पशु चराने की भूमि' को क्या कहते हैं?",
+   "options": [
+    "बंजर और अकृष्य भूमि",
+    "वर्तमान परती",
+    "कृषि योग्य बंजर",
+    "स्थायी चरागाह"
+   ],
+   "explanation": "इसका अधिकांश भाग पंचायत या सरकार का होता है।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਦੇ ਰਿਕਾਰਡ ਵਿੱਚ ‘ਪਸ਼ੂ ਚਾਰਨ ਵਾਲੀ ਜ਼ਮੀਨ’ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਬੰਜਰ ਤੇ ਨਾ-ਵਾਹੀਯੋਗ ਜ਼ਮੀਨ",
+    "ਚਾਲੂ ਸਾਲ ਦੀ ਵਿਹਲੀ ਜ਼ਮੀਨ",
+    "ਵਾਹੀਯੋਗ ਬੰਜਰ",
+    "ਪੱਕੀ ਚਰਾਂਦ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਪੰਚਾਇਤ ਜਾਂ ਸਰਕਾਰ ਦਾ ਹੁੰਦਾ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct",
+   "Both I and II are correct"
+  ]
+ },
+ "GEO-LND-001-CP001-Q015": {
+  "en": {
+   "stem": "Match the land class with its meaning:\nA. Current fallow\nB. Barren land\nC. Permanent pasture\nD. Culturable waste\n1. Land fit for farming but unsown for over five years\n2. Land used for grazing animals\n3. Mountains and deserts that cannot be farmed\n4. Farm land left unsown in the current year",
+   "options": [
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-2, C-4, D-1",
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "explanation": "A. Current fallow — farm land left unsown in the current year; B. Barren land — mountains and deserts that cannot be farmed; C. Permanent pasture — land used for grazing animals; D. Culturable waste — land fit for farming but unsown for over five years."
+  },
+  "hi": {
+   "stem": "भूमि वर्ग का उसके अर्थ से मिलान कीजिए:\nA. वर्तमान परती\nB. बंजर और अकृष्य भूमि\nC. स्थायी चरागाह\nD. कृषि योग्य बंजर\n1. खेती योग्य, पर पाँच वर्ष से अधिक समय से बिना बोई भूमि\n2. पशु चराने की भूमि\n3. पहाड़ और मरुस्थल, जहाँ खेती नहीं हो सकती\n4. चालू वर्ष में बिना बोई छोड़ी गई कृषि भूमि",
+   "options": [
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-2, C-4, D-1",
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "explanation": "A. वर्तमान परती — चालू वर्ष में बिना बोई छोड़ी गई कृषि भूमि; B. बंजर और अकृष्य भूमि — पहाड़ और मरुस्थल, जहाँ खेती नहीं हो सकती; C. स्थायी चरागाह — पशु चराने की भूमि; D. कृषि योग्य बंजर — खेती योग्य, पर पाँच वर्ष से अधिक समय से बिना बोई भूमि।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਦੀ ਸ਼੍ਰੇਣੀ ਦਾ ਉਸ ਦੇ ਅਰਥ ਨਾਲ ਮੇਲ ਕਰੋ:\nA. ਚਾਲੂ ਸਾਲ ਦੀ ਵਿਹਲੀ ਜ਼ਮੀਨ\nB. ਬੰਜਰ ਤੇ ਨਾ-ਵਾਹੀਯੋਗ ਜ਼ਮੀਨ\nC. ਪੱਕੀ ਚਰਾਂਦ\nD. ਵਾਹੀਯੋਗ ਬੰਜਰ\n1. ਵਾਹੀ ਦੇ ਯੋਗ, ਪਰ ਪੰਜ ਸਾਲ ਤੋਂ ਵੱਧ ਸਮੇਂ ਤੋਂ ਬਿਨਾਂ ਬੀਜੀ ਜ਼ਮੀਨ\n2. ਪਸ਼ੂ ਚਾਰਨ ਵਾਲੀ ਜ਼ਮੀਨ\n3. ਪਹਾੜ ਅਤੇ ਮਾਰੂਥਲ, ਜਿੱਥੇ ਖੇਤੀ ਨਹੀਂ ਹੋ ਸਕਦੀ\n4. ਇਸੇ ਸਾਲ ਬਿਨਾਂ ਬੀਜੇ ਛੱਡੀ ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ",
+   "options": [
+    "A-4, B-3, C-2, D-1",
+    "A-3, B-2, C-4, D-1",
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "explanation": "A. ਚਾਲੂ ਸਾਲ ਦੀ ਵਿਹਲੀ ਜ਼ਮੀਨ — ਇਸੇ ਸਾਲ ਬਿਨਾਂ ਬੀਜੇ ਛੱਡੀ ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ; B. ਬੰਜਰ ਤੇ ਨਾ-ਵਾਹੀਯੋਗ ਜ਼ਮੀਨ — ਪਹਾੜ ਅਤੇ ਮਾਰੂਥਲ, ਜਿੱਥੇ ਖੇਤੀ ਨਹੀਂ ਹੋ ਸਕਦੀ; C. ਪੱਕੀ ਚਰਾਂਦ — ਪਸ਼ੂ ਚਾਰਨ ਵਾਲੀ ਜ਼ਮੀਨ; D. ਵਾਹੀਯੋਗ ਬੰਜਰ — ਵਾਹੀ ਦੇ ਯੋਗ, ਪਰ ਪੰਜ ਸਾਲ ਤੋਂ ਵੱਧ ਸਮੇਂ ਤੋਂ ਬਿਨਾਂ ਬੀਜੀ ਜ਼ਮੀਨ।"
+  },
+  "source": [
+   "Net sown area",
+   "Gross cropped area",
+   "Total cropped area counted by seasons",
+   "Number of crop harvests"
+  ]
+ },
+ "GEO-LND-001-CP001-Q016": {
+  "en": {
+   "stem": "In land-use records, what does 'current fallow' mean?",
+   "options": [
+    "Mountains and deserts that cannot be farmed",
+    "Land used for grazing animals",
+    "Farm land left unsown in the current year",
+    "Farm land left unsown for one to five years"
+   ],
+   "explanation": "It can be sown again next year."
+  },
+  "hi": {
+   "stem": "भूमि उपयोग अभिलेखों में 'वर्तमान परती' का क्या अर्थ है?",
+   "options": [
+    "पहाड़ और मरुस्थल, जहाँ खेती नहीं हो सकती",
+    "पशु चराने की भूमि",
+    "चालू वर्ष में बिना बोई छोड़ी गई कृषि भूमि",
+    "एक से पाँच वर्ष तक बिना बोई भूमि"
+   ],
+   "explanation": "इसे अगले वर्ष फिर बोया जा सकता है।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਦੇ ਰਿਕਾਰਡ ਵਿੱਚ ‘ਚਾਲੂ ਸਾਲ ਦੀ ਵਿਹਲੀ ਜ਼ਮੀਨ’ ਤੋਂ ਕੀ ਭਾਵ ਹੈ?",
+   "options": [
+    "ਪਹਾੜ ਅਤੇ ਮਾਰੂਥਲ, ਜਿੱਥੇ ਖੇਤੀ ਨਹੀਂ ਹੋ ਸਕਦੀ",
+    "ਪਸ਼ੂ ਚਾਰਨ ਵਾਲੀ ਜ਼ਮੀਨ",
+    "ਇਸੇ ਸਾਲ ਬਿਨਾਂ ਬੀਜੇ ਛੱਡੀ ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ",
+    "ਇੱਕ ਤੋਂ ਪੰਜ ਸਾਲ ਤੱਕ ਬਿਨਾਂ ਬੀਜੀ ਜ਼ਮੀਨ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਅਗਲੇ ਸਾਲ ਫਿਰ ਬੀਜਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+  },
+  "source": [
+   "To turn it permanently into sea",
+   "To increase road density",
+   "To restore soil moisture or fertility or because of temporary constraints",
+   "To create a port"
+  ]
+ },
+ "GEO-LND-001-CP001-Q017": {
+  "en": {
+   "stem": "In land-use records, what does 'other fallow' mean?",
+   "options": [
+    "Farm land left unsown in the current year",
+    "Land under bamboo and other small groves",
+    "Land used for grazing animals",
+    "Farm land left unsown for one to five years"
+   ],
+   "explanation": "Lack of water or money is a common reason."
+  },
+  "hi": {
+   "stem": "भूमि उपयोग अभिलेखों में 'अन्य परती' का क्या अर्थ है?",
+   "options": [
+    "चालू वर्ष में बिना बोई छोड़ी गई कृषि भूमि",
+    "बाँस और अन्य छोटे झुरमुटों की भूमि",
+    "पशु चराने की भूमि",
+    "एक से पाँच वर्ष तक बिना बोई भूमि"
+   ],
+   "explanation": "पानी या धन की कमी इसका सामान्य कारण है।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਦੇ ਰਿਕਾਰਡ ਵਿੱਚ ‘ਪੁਰਾਣੀ ਵਿਹਲੀ ਜ਼ਮੀਨ’ ਤੋਂ ਕੀ ਭਾਵ ਹੈ?",
+   "options": [
+    "ਇਸੇ ਸਾਲ ਬਿਨਾਂ ਬੀਜੇ ਛੱਡੀ ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ",
+    "ਬਾਂਸ ਅਤੇ ਹੋਰ ਛੋਟੀਆਂ ਝਿੜੀਆਂ ਵਾਲੀ ਜ਼ਮੀਨ",
+    "ਪਸ਼ੂ ਚਾਰਨ ਵਾਲੀ ਜ਼ਮੀਨ",
+    "ਇੱਕ ਤੋਂ ਪੰਜ ਸਾਲ ਤੱਕ ਬਿਨਾਂ ਬੀਜੀ ਜ਼ਮੀਨ"
+   ],
+   "explanation": "ਪਾਣੀ ਜਾਂ ਪੈਸੇ ਦੀ ਘਾਟ ਇਸ ਦਾ ਆਮ ਕਾਰਨ ਹੈ।"
+  },
+  "source": [
+   "Barren land is always cropped",
+   "Both are identical",
+   "Current fallow is forest land",
+   "Current fallow can return to cultivation"
+  ]
+ },
+ "GEO-LND-001-CP001-Q018": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Fallow land can be sown again.\nII. Net sown area counts a field twice if it has two crops.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Statement II is wrong. It is counted only once."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. परती भूमि को फिर बोया जा सकता है।\nII. दो फ़सल होने पर शुद्ध बोए क्षेत्र में खेत दो बार गिना जाता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "कथन II ग़लत है। इसे एक ही बार गिना जाता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਵਿਹਲੀ ਛੱਡੀ ਜ਼ਮੀਨ ਨੂੰ ਫਿਰ ਬੀਜਿਆ ਜਾ ਸਕਦਾ ਹੈ।\nII. ਦੋ ਫ਼ਸਲਾਂ ਹੋਣ ਉੱਤੇ ਨਿਰੋਲ ਬੀਜੇ ਰਕਬੇ ਵਿੱਚ ਖੇਤ ਦੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਇਸ ਨੂੰ ਇੱਕੋ ਵਾਰ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।"
+  },
+  "source": [
+   "Both I and II are correct",
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-LND-001-CP001-Q019": {
+  "en": {
+   "stem": "In land-use records, what does 'culturable waste' mean?",
+   "options": [
+    "Farm land left unsown in the current year",
+    "Land fit for farming but unsown for over five years",
+    "Land used for grazing animals",
+    "Farm land left unsown for one to five years"
+   ],
+   "explanation": "It can be brought back under crops with some effort."
+  },
+  "hi": {
+   "stem": "भूमि उपयोग अभिलेखों में 'कृषि योग्य बंजर' का क्या अर्थ है?",
+   "options": [
+    "चालू वर्ष में बिना बोई छोड़ी गई कृषि भूमि",
+    "खेती योग्य, पर पाँच वर्ष से अधिक समय से बिना बोई भूमि",
+    "पशु चराने की भूमि",
+    "एक से पाँच वर्ष तक बिना बोई भूमि"
+   ],
+   "explanation": "कुछ प्रयास से इस पर फिर खेती हो सकती है।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਦੇ ਰਿਕਾਰਡ ਵਿੱਚ ‘ਵਾਹੀਯੋਗ ਬੰਜਰ’ ਤੋਂ ਕੀ ਭਾਵ ਹੈ?",
+   "options": [
+    "ਇਸੇ ਸਾਲ ਬਿਨਾਂ ਬੀਜੇ ਛੱਡੀ ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ",
+    "ਵਾਹੀ ਦੇ ਯੋਗ, ਪਰ ਪੰਜ ਸਾਲ ਤੋਂ ਵੱਧ ਸਮੇਂ ਤੋਂ ਬਿਨਾਂ ਬੀਜੀ ਜ਼ਮੀਨ",
+    "ਪਸ਼ੂ ਚਾਰਨ ਵਾਲੀ ਜ਼ਮੀਨ",
+    "ਇੱਕ ਤੋਂ ਪੰਜ ਸਾਲ ਤੱਕ ਬਿਨਾਂ ਬੀਜੀ ਜ਼ਮੀਨ"
+   ],
+   "explanation": "ਕੁਝ ਮਿਹਨਤ ਨਾਲ ਇਸ ਉੱਤੇ ਫਿਰ ਖੇਤੀ ਹੋ ਸਕਦੀ ਹੈ।"
+  },
+  "source": [
+   "Forest — current fallow",
+   "Current fallow — temporarily uncultivated agricultural land",
+   "Barren land — cropped twice",
+   "Built-up land — pasture only"
+  ]
+ },
+ "GEO-LND-001-CP001-Q020": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Land under roads and buildings has grown in India since 1951.\nII. All the net sown area of Punjab is irrigated.\nIII. Fallow land can be sown again.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "All three statements are correct."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. 1951 के बाद भारत में सड़कों और भवनों की भूमि बढ़ी है।\nII. पंजाब का पूरा शुद्ध बोया क्षेत्र सिंचित है।\nIII. परती भूमि को फिर बोया जा सकता है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "तीनों कथन सही हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. 1951 ਤੋਂ ਬਾਅਦ ਭਾਰਤ ਵਿੱਚ ਸੜਕਾਂ ਅਤੇ ਇਮਾਰਤਾਂ ਹੇਠਲੀ ਜ਼ਮੀਨ ਵਧੀ ਹੈ।\nII. ਪੰਜਾਬ ਦਾ ਸਾਰਾ ਨਿਰੋਲ ਬੀਜਿਆ ਰਕਬਾ ਸਿੰਜਾਈ ਹੇਠ ਹੈ।\nIII. ਵਿਹਲੀ ਛੱਡੀ ਜ਼ਮੀਨ ਨੂੰ ਫਿਰ ਬੀਜਿਆ ਜਾ ਸਕਦਾ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਤਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ।"
+  },
+  "source": [
+   "Permanent pasture",
+   "Forest",
+   "Current fallow",
+   "Urban land"
+  ]
+ },
+ "GEO-LND-001-CP001-Q021": {
+  "en": {
+   "stem": "Which state has the largest net sown area in hectares?",
+   "options": [
+    "Punjab",
+    "Rajasthan",
+    "Kerala",
+    "Bihar"
+   ],
+   "explanation": "It had about 18 million hectares in 2023–24."
+  },
+  "hi": {
+   "stem": "हेक्टेयर में सबसे बड़ा शुद्ध बोया क्षेत्र किस राज्य का है?",
+   "options": [
+    "पंजाब",
+    "राजस्थान",
+    "केरल",
+    "बिहार"
+   ],
+   "explanation": "2023–24 में यह लगभग 18 मिलियन हेक्टेयर था।"
+  },
+  "pa": {
+   "stem": "ਹੈਕਟੇਅਰਾਂ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਡਾ ਨਿਰੋਲ ਬੀਜਿਆ ਰਕਬਾ ਕਿਹੜੇ ਸੂਬੇ ਦਾ ਹੈ?",
+   "options": [
+    "ਪੰਜਾਬ",
+    "ਰਾਜਸਥਾਨ",
+    "ਕੇਰਲ",
+    "ਬਿਹਾਰ"
+   ],
+   "explanation": "2023–24 ਵਿੱਚ ਇਹ ਲਗਭਗ 18 ਮਿਲੀਅਨ ਹੈਕਟੇਅਰ ਸੀ।"
+  },
+  "source": [
+   "Change in river name",
+   "Conversion of land from one use to another",
+   "Change in latitude",
+   "Change in rainfall only"
+  ]
+ },
+ "GEO-LND-001-CP001-Q022": {
+  "en": {
+   "stem": "What mainly reduces farm land around big cities?",
+   "options": [
+    "Growth of forests",
+    "Heavy rainfall",
+    "Spread of the city",
+    "Crop rotation"
+   ],
+   "explanation": "Farms give way to houses, roads and factories."
+  },
+  "hi": {
+   "stem": "बड़े शहरों के आसपास कृषि भूमि मुख्यतः किस कारण घटती है?",
+   "options": [
+    "वनों का बढ़ना",
+    "भारी वर्षा",
+    "शहर का फैलाव",
+    "फ़सल चक्र"
+   ],
+   "explanation": "खेतों की जगह घर, सड़कें और कारखाने बन जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਵੱਡੇ ਸ਼ਹਿਰਾਂ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਸ ਕਾਰਨ ਘਟਦੀ ਹੈ?",
+   "options": [
+    "ਜੰਗਲਾਂ ਦਾ ਵਧਣਾ",
+    "ਭਾਰੀ ਮੀਂਹ",
+    "ਸ਼ਹਿਰ ਦਾ ਫੈਲਾਅ",
+    "ਫ਼ਸਲੀ ਚੱਕਰ"
+   ],
+   "explanation": "ਖੇਤਾਂ ਦੀ ਥਾਂ ਘਰ, ਸੜਕਾਂ ਅਤੇ ਕਾਰਖ਼ਾਨੇ ਬਣ ਜਾਂਦੇ ਹਨ।"
+  },
+  "source": [
+   "Lower population density",
+   "Forest regeneration only",
+   "Urban expansion",
+   "River recharge"
+  ]
+ },
+ "GEO-LND-001-CP001-Q023": {
+  "en": {
+   "stem": "Which land use covers the largest share of India's land?",
+   "options": [
+    "Forests",
+    "Permanent pastures",
+    "Barren land",
+    "Net sown area"
+   ],
+   "explanation": "Its share was about 45% in 2023–24."
+  },
+  "hi": {
+   "stem": "भारत की सबसे अधिक भूमि किस उपयोग में है?",
+   "options": [
+    "वन",
+    "स्थायी चरागाह",
+    "बंजर भूमि",
+    "शुद्ध बोया क्षेत्र"
+   ],
+   "explanation": "2023–24 में इसका हिस्सा लगभग 45% था।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੀ ਸਭ ਤੋਂ ਵੱਧ ਜ਼ਮੀਨ ਕਿਹੜੀ ਵਰਤੋਂ ਹੇਠ ਹੈ?",
+   "options": [
+    "ਜੰਗਲ",
+    "ਪੱਕੀਆਂ ਚਰਾਂਦਾਂ",
+    "ਬੰਜਰ ਜ਼ਮੀਨ",
+    "ਨਿਰੋਲ ਬੀਜਿਆ ਰਕਬਾ"
+   ],
+   "explanation": "2023–24 ਵਿੱਚ ਇਸ ਦਾ ਹਿੱਸਾ ਲਗਭਗ 45% ਸੀ।"
+  },
+  "source": [
+   "Urban sprawl",
+   "Mining expansion only",
+   "Reservoir submergence",
+   "Bringing suitable wasteland under cultivation"
+  ]
+ },
+ "GEO-LND-001-CP001-Q024": {
+  "en": {
+   "stem": "Which land-use class is this: farm land left unsown in the current year?",
+   "options": [
+    "Current fallow",
+    "Culturable waste",
+    "Permanent pasture",
+    "Barren land"
+   ],
+   "explanation": "It can be sown again next year."
+  },
+  "hi": {
+   "stem": "भूमि उपयोग अभिलेखों में 'चालू वर्ष में बिना बोई छोड़ी गई कृषि भूमि' को क्या कहते हैं?",
+   "options": [
+    "वर्तमान परती",
+    "कृषि योग्य बंजर",
+    "स्थायी चरागाह",
+    "बंजर और अकृष्य भूमि"
+   ],
+   "explanation": "इसे अगले वर्ष फिर बोया जा सकता है।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਦੀ ਵਰਤੋਂ ਦੇ ਰਿਕਾਰਡ ਵਿੱਚ ‘ਇਸੇ ਸਾਲ ਬਿਨਾਂ ਬੀਜੇ ਛੱਡੀ ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ’ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਚਾਲੂ ਸਾਲ ਦੀ ਵਿਹਲੀ ਜ਼ਮੀਨ",
+    "ਵਾਹੀਯੋਗ ਬੰਜਰ",
+    "ਪੱਕੀ ਚਰਾਂਦ",
+    "ਬੰਜਰ ਤੇ ਨਾ-ਵਾਹੀਯੋਗ ਜ਼ਮੀਨ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਅਗਲੇ ਸਾਲ ਫਿਰ ਬੀਜਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+  },
+  "source": [
+   "Both I and II are correct",
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-LND-001-CP001-Q025": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Forests cover more of India's land than farms do.\nII. Net sown area includes land under orchards.\nIII. Land under roads and buildings has grown in India since 1951.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Statement I is wrong. Net sown area is almost twice the forest area."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. भारत में खेतों से अधिक भूमि पर वन हैं।\nII. शुद्ध बोए क्षेत्र में बाग़ों की भूमि शामिल है।\nIII. 1951 के बाद भारत में सड़कों और भवनों की भूमि बढ़ी है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कथन I ग़लत है। शुद्ध बोया क्षेत्र वन क्षेत्र का लगभग दुगुना है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਭਾਰਤ ਵਿੱਚ ਖੇਤਾਂ ਨਾਲੋਂ ਵੱਧ ਜ਼ਮੀਨ ਉੱਤੇ ਜੰਗਲ ਹਨ।\nII. ਨਿਰੋਲ ਬੀਜੇ ਰਕਬੇ ਵਿੱਚ ਬਾਗ਼ਾਂ ਦੀ ਜ਼ਮੀਨ ਸ਼ਾਮਲ ਹੈ।\nIII. 1951 ਤੋਂ ਬਾਅਦ ਭਾਰਤ ਵਿੱਚ ਸੜਕਾਂ ਅਤੇ ਇਮਾਰਤਾਂ ਹੇਠਲੀ ਜ਼ਮੀਨ ਵਧੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਨਿਰੋਲ ਬੀਜਿਆ ਰਕਬਾ ਜੰਗਲਾਂ ਨਾਲੋਂ ਲਗਭਗ ਦੁੱਗਣਾ ਹੈ।"
+  },
+  "source": [
+   "Natural increase",
+   "Land-use change",
+   "River capture",
+   "Soil formation"
+  ]
+ },
+ "GEO-LND-001-CP002-Q001": {
+  "en": {
+   "stem": "What is land degradation?",
+   "options": [
+    "Rise in the price of land",
+    "Sale of farm land",
+    "Survey of village land",
+    "Fall in the quality of land"
+   ],
+   "explanation": "Such land grows fewer crops and plants."
+  },
+  "hi": {
+   "stem": "भूमि निम्नीकरण क्या है?",
+   "options": [
+    "भूमि के मूल्य में वृद्धि",
+    "कृषि भूमि की बिक्री",
+    "गाँव की भूमि का सर्वेक्षण",
+    "भूमि की गुणवत्ता में गिरावट"
+   ],
+   "explanation": "ऐसी भूमि पर फ़सल और पौधे कम उगते हैं।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਦਾ ਖ਼ਰਾਬ ਹੋਣਾ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਜ਼ਮੀਨ ਦੇ ਭਾਅ ਦਾ ਵਧਣਾ",
+    "ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ ਦੀ ਵਿਕਰੀ",
+    "ਪਿੰਡ ਦੀ ਜ਼ਮੀਨ ਦੀ ਮਿਣਤੀ",
+    "ਜ਼ਮੀਨ ਦੀ ਗੁਣਵੱਤਾ ਦਾ ਘਟਣਾ"
+   ],
+   "explanation": "ਅਜਿਹੀ ਜ਼ਮੀਨ ਉੱਤੇ ਫ਼ਸਲ ਅਤੇ ਪੌਦੇ ਘੱਟ ਉੱਗਦੇ ਹਨ।"
+  },
+  "source": [
+   "Increase in soil fertility everywhere",
+   "Only urban growth",
+   "Only rainfall change",
+   "Decline in the productive quality of land"
+  ]
+ },
+ "GEO-LND-001-CP002-Q002": {
+  "en": {
+   "stem": "Which layer of land is lost first when soil erodes?",
+   "options": [
+    "Topsoil",
+    "Bedrock",
+    "Subsoil",
+    "Ground water"
+   ],
+   "explanation": "It holds most of the humus and plant food."
+  },
+  "hi": {
+   "stem": "मृदा अपरदन में भूमि की कौन-सी परत सबसे पहले नष्ट होती है?",
+   "options": [
+    "ऊपरी मिट्टी",
+    "आधार चट्टान",
+    "निचली मिट्टी",
+    "भूजल"
+   ],
+   "explanation": "इसी में अधिकांश ह्यूमस और पोषक तत्व होते हैं।"
+  },
+  "pa": {
+   "stem": "ਭੌਂ-ਖੋਰ ਵਿੱਚ ਜ਼ਮੀਨ ਦੀ ਕਿਹੜੀ ਪਰਤ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਰੁੜ੍ਹਦੀ ਹੈ?",
+   "options": [
+    "ਉੱਪਰਲੀ ਮਿੱਟੀ",
+    "ਹੇਠਲੀ ਚੱਟਾਨ",
+    "ਹੇਠਲੀ ਮਿੱਟੀ",
+    "ਜ਼ਮੀਨ ਹੇਠਲਾ ਪਾਣੀ"
+   ],
+   "explanation": "ਬਹੁਤਾ ਮੱਲ੍ਹੜ ਅਤੇ ਖ਼ੁਰਾਕੀ ਤੱਤ ਇਸੇ ਵਿੱਚ ਹੁੰਦੇ ਹਨ।"
+  },
+  "source": [
+   "Deforestation",
+   "Afforestation",
+   "Controlled grazing",
+   "Soil conservation"
+  ]
+ },
+ "GEO-LND-001-CP002-Q003": {
+  "en": {
+   "stem": "Consider the following statements:\nI. India has no degraded land.\nII. Closed mines should be filled and planted.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Statement I is wrong. Nearly 30% of its land is degraded."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. भारत में निम्नीकृत भूमि नहीं है।\nII. बंद खदानों को भरकर वहाँ पेड़ लगाने चाहिए।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "कथन I ग़लत है। इसकी लगभग 30% भूमि निम्नीकृत है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਭਾਰਤ ਵਿੱਚ ਕੋਈ ਖ਼ਰਾਬ ਜ਼ਮੀਨ ਨਹੀਂ ਹੈ।\nII. ਬੰਦ ਖਾਣਾਂ ਨੂੰ ਭਰ ਕੇ ਉੱਥੇ ਰੁੱਖ ਲਾਉਣੇ ਚਾਹੀਦੇ ਹਨ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਇਸ ਦੀ ਲਗਭਗ 30% ਜ਼ਮੀਨ ਖ਼ਰਾਬ ਹੋ ਚੁੱਕੀ ਹੈ।"
+  },
+  "source": [
+   "Glaciation",
+   "Desertification",
+   "Sea-floor spreading",
+   "Urban agglomeration only"
+  ]
+ },
+ "GEO-LND-001-CP002-Q004": {
+  "en": {
+   "stem": "What is a main cause of land degradation in Punjab and Haryana?",
+   "options": [
+    "Coal mining",
+    "Shifting cultivation",
+    "Over-irrigation",
+    "Sea waves"
+   ],
+   "explanation": "It leaves the land waterlogged and salty."
+  },
+  "hi": {
+   "stem": "पंजाब और हरियाणा में भूमि निम्नीकरण का एक मुख्य कारण क्या है?",
+   "options": [
+    "कोयला खनन",
+    "स्थानांतरी कृषि",
+    "अधिक सिंचाई",
+    "समुद्री लहरें"
+   ],
+   "explanation": "इससे भूमि जलभराव वाली और खारी हो जाती है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਵਿੱਚ ਜ਼ਮੀਨ ਖ਼ਰਾਬ ਹੋਣ ਦਾ ਇੱਕ ਮੁੱਖ ਕਾਰਨ ਕੀ ਹੈ?",
+   "options": [
+    "ਕੋਲੇ ਦੀ ਖੁਦਾਈ",
+    "ਥਾਂ-ਬਦਲਵੀਂ ਖੇਤੀ",
+    "ਵੱਧ ਸਿੰਜਾਈ",
+    "ਸਮੁੰਦਰੀ ਲਹਿਰਾਂ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਜ਼ਮੀਨ ਸੇਮ ਵਾਲੀ ਅਤੇ ਕਲਰਾਠੀ ਹੋ ਜਾਂਦੀ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-LND-001-CP002-Q005": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Only natural causes degrade land.\nII. India has no degraded land.\nIII. Burning paddy stubble makes the soil richer.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Statement I is wrong. People also damage it by mining and overgrazing. Statement II is wrong. Nearly 30% of its land is degraded. Statement III is wrong. It destroys humus and nutrients."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. भूमि केवल प्राकृतिक कारणों से ख़राब होती है।\nII. भारत में निम्नीकृत भूमि नहीं है।\nIII. धान की पराली जलाने से मिट्टी अधिक उपजाऊ होती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कथन I ग़लत है। मनुष्य भी खनन और अधिक चराई से इसे ख़राब करते हैं। कथन II ग़लत है। इसकी लगभग 30% भूमि निम्नीकृत है। कथन III ग़लत है। इससे ह्यूमस और पोषक तत्व नष्ट होते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਜ਼ਮੀਨ ਸਿਰਫ਼ ਕੁਦਰਤੀ ਕਾਰਨਾਂ ਕਰਕੇ ਖ਼ਰਾਬ ਹੁੰਦੀ ਹੈ।\nII. ਭਾਰਤ ਵਿੱਚ ਕੋਈ ਖ਼ਰਾਬ ਜ਼ਮੀਨ ਨਹੀਂ ਹੈ।\nIII. ਝੋਨੇ ਦੀ ਪਰਾਲੀ ਸਾੜਨ ਨਾਲ ਮਿੱਟੀ ਵੱਧ ਉਪਜਾਊ ਹੁੰਦੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਮਨੁੱਖ ਵੀ ਖੁਦਾਈ ਅਤੇ ਵੱਧ ਚਰਾਈ ਨਾਲ ਇਸ ਨੂੰ ਖ਼ਰਾਬ ਕਰਦੇ ਹਨ। ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਇਸ ਦੀ ਲਗਭਗ 30% ਜ਼ਮੀਨ ਖ਼ਰਾਬ ਹੋ ਚੁੱਕੀ ਹੈ। ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਇਸ ਨਾਲ ਮੱਲ੍ਹੜ ਅਤੇ ਖ਼ੁਰਾਕੀ ਤੱਤ ਸੜ ਜਾਂਦੇ ਹਨ।"
+  },
+  "source": [
+   "Urbanisation",
+   "Population growth",
+   "Irrigation expansion",
+   "Land degradation"
+  ]
+ },
+ "GEO-LND-001-CP002-Q006": {
+  "en": {
+   "stem": "Where is the headquarters of the United Nations Convention to Combat Desertification?",
+   "options": [
+    "Paris",
+    "Rome",
+    "Vienna",
+    "Bonn"
+   ],
+   "explanation": "It was adopted on 17 June 1994."
+  },
+  "hi": {
+   "stem": "संयुक्त राष्ट्र मरुस्थलीकरण रोकथाम अभिसमय का मुख्यालय कहाँ है?",
+   "options": [
+    "पेरिस",
+    "रोम",
+    "वियना",
+    "बॉन"
+   ],
+   "explanation": "इसे 17 जून 1994 को अपनाया गया था।"
+  },
+  "pa": {
+   "stem": "ਮਾਰੂਥਲੀਕਰਨ ਰੋਕਣ ਵਾਲੀ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਸੰਧੀ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਪੈਰਿਸ",
+    "ਰੋਮ",
+    "ਵੀਆਨਾ",
+    "ਬੌਨ"
+   ],
+   "explanation": "ਇਹ 17 ਜੂਨ 1994 ਨੂੰ ਅਪਣਾਈ ਗਈ ਸੀ।"
+  },
+  "source": [
+   "It adds humus",
+   "It increases soil depth",
+   "It always improves moisture",
+   "It removes fertile topsoil"
+  ]
+ },
+ "GEO-LND-001-CP002-Q007": {
+  "en": {
+   "stem": "Which state has the largest area of degraded land in India?",
+   "options": [
+    "Rajasthan",
+    "Punjab",
+    "Kerala",
+    "Bihar"
+   ],
+   "explanation": "Wind erosion is strong in its desert."
+  },
+  "hi": {
+   "stem": "भारत में सबसे अधिक निम्नीकृत भूमि किस राज्य में है?",
+   "options": [
+    "राजस्थान",
+    "पंजाब",
+    "केरल",
+    "बिहार"
+   ],
+   "explanation": "इसके मरुस्थल में पवन अपरदन तेज़ है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਖ਼ਰਾਬ ਹੋਈ ਜ਼ਮੀਨ ਕਿਹੜੇ ਸੂਬੇ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਰਾਜਸਥਾਨ",
+    "ਪੰਜਾਬ",
+    "ਕੇਰਲ",
+    "ਬਿਹਾਰ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਮਾਰੂਥਲ ਵਿੱਚ ਹਵਾ ਦਾ ਖੋਰਾ ਤੇਜ਼ ਹੈ।"
+  },
+  "source": [
+   "Removal of vegetation",
+   "Contour farming",
+   "Terracing",
+   "Grass cover"
+  ]
+ },
+ "GEO-LND-001-CP002-Q008": {
+  "en": {
+   "stem": "Which ISRO centre prepared the Desertification and Land Degradation Atlas of India?",
+   "options": [
+    "Satish Dhawan Space Centre, Sriharikota",
+    "Space Applications Centre, Ahmedabad",
+    "Vikram Sarabhai Space Centre, Thiruvananthapuram",
+    "Master Control Facility, Hassan"
+   ],
+   "explanation": "It uses satellite pictures."
+  },
+  "hi": {
+   "stem": "भारत का मरुस्थलीकरण और भूमि निम्नीकरण एटलस इसरो के किस केंद्र ने तैयार किया?",
+   "options": [
+    "सतीश धवन अंतरिक्ष केंद्र, श्रीहरिकोटा",
+    "अंतरिक्ष उपयोग केंद्र, अहमदाबाद",
+    "विक्रम साराभाई अंतरिक्ष केंद्र, तिरुवनंतपुरम",
+    "मुख्य नियंत्रण सुविधा, हासन"
+   ],
+   "explanation": "इसमें उपग्रह चित्रों का उपयोग होता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦਾ ਮਾਰੂਥਲੀਕਰਨ ਅਤੇ ਖ਼ਰਾਬ ਜ਼ਮੀਨ ਦਾ ਐਟਲਸ ਇਸਰੋ ਦੇ ਕਿਹੜੇ ਕੇਂਦਰ ਨੇ ਤਿਆਰ ਕੀਤਾ?",
+   "options": [
+    "ਸਤੀਸ਼ ਧਵਨ ਪੁਲਾੜ ਕੇਂਦਰ, ਸ੍ਰੀਹਰੀਕੋਟਾ",
+    "ਪੁਲਾੜ ਵਰਤੋਂ ਕੇਂਦਰ, ਅਹਿਮਦਾਬਾਦ",
+    "ਵਿਕਰਮ ਸਾਰਾਭਾਈ ਪੁਲਾੜ ਕੇਂਦਰ, ਤਿਰੂਵਨੰਤਪੁਰਮ",
+    "ਮੁੱਖ ਕੰਟਰੋਲ ਕੇਂਦਰ, ਹਾਸਨ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਉਪਗ੍ਰਹਿ ਦੀਆਂ ਤਸਵੀਰਾਂ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+  },
+  "source": [
+   "Glacial deposition only",
+   "Wind erosion",
+   "Tidal erosion only",
+   "River meandering only"
+  ]
+ },
+ "GEO-LND-001-CP002-Q009": {
+  "en": {
+   "stem": "Which activity has damaged much land in Jharkhand and Odisha?",
+   "options": [
+    "Tea growing",
+    "Fishing",
+    "Mining",
+    "Drip irrigation"
+   ],
+   "explanation": "Forests were also cut to open the mines."
+  },
+  "hi": {
+   "stem": "झारखंड और ओडिशा में किस गतिविधि से बहुत भूमि ख़राब हुई है?",
+   "options": [
+    "चाय की खेती",
+    "मछली पकड़ना",
+    "खनन",
+    "ड्रिप सिंचाई"
+   ],
+   "explanation": "खदानें खोलने के लिए वन भी काटे गए।"
+  },
+  "pa": {
+   "stem": "ਝਾਰਖੰਡ ਅਤੇ ਓਡੀਸ਼ਾ ਵਿੱਚ ਕਿਸ ਕੰਮ ਨਾਲ ਬਹੁਤ ਜ਼ਮੀਨ ਖ਼ਰਾਬ ਹੋਈ ਹੈ?",
+   "options": [
+    "ਚਾਹ ਦੀ ਖੇਤੀ",
+    "ਮੱਛੀ ਫੜਨਾ",
+    "ਖਾਣਾਂ ਦੀ ਖੁਦਾਈ",
+    "ਤੁਪਕਾ ਸਿੰਜਾਈ"
+   ],
+   "explanation": "ਖਾਣਾਂ ਖੋਲ੍ਹਣ ਲਈ ਜੰਗਲ ਵੀ ਕੱਟੇ ਗਏ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Both I and II are correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-LND-001-CP002-Q010": {
+  "en": {
+   "stem": "Match the activity with the harm it does to land:\nA. Over-irrigation\nB. Overgrazing\nC. Brick making\nD. Open mining\n1. It leaves deep pits and heaps of waste\n2. It uses up the fertile topsoil\n3. It brings salt to the surface\n4. It removes the grass cover",
+   "options": [
+    "A-4, B-2, C-3, D-1",
+    "A-4, B-1, C-3, D-2",
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "explanation": "A. Over-irrigation — it brings salt to the surface; B. Overgrazing — it removes the grass cover; C. Brick making — it uses up the fertile topsoil; D. Open mining — it leaves deep pits and heaps of waste."
+  },
+  "hi": {
+   "stem": "गतिविधि का उससे भूमि को होने वाली हानि से मिलान कीजिए:\nA. अधिक सिंचाई\nB. अधिक चराई\nC. ईंट निर्माण\nD. खुली खुदाई\n1. गहरे गड्ढे और मलबे के ढेर रह जाते हैं\n2. उपजाऊ ऊपरी मिट्टी खप जाती है\n3. लवण सतह पर आ जाता है\n4. घास का आवरण नष्ट हो जाता है",
+   "options": [
+    "A-4, B-2, C-3, D-1",
+    "A-4, B-1, C-3, D-2",
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "explanation": "A. अधिक सिंचाई — लवण सतह पर आ जाता है; B. अधिक चराई — घास का आवरण नष्ट हो जाता है; C. ईंट निर्माण — उपजाऊ ऊपरी मिट्टी खप जाती है; D. खुली खुदाई — गहरे गड्ढे और मलबे के ढेर रह जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਕੰਮ ਦਾ ਉਸ ਨਾਲ ਜ਼ਮੀਨ ਨੂੰ ਹੋਣ ਵਾਲੇ ਨੁਕਸਾਨ ਨਾਲ ਮੇਲ ਕਰੋ:\nA. ਵੱਧ ਸਿੰਜਾਈ\nB. ਵੱਧ ਚਰਾਈ\nC. ਇੱਟਾਂ ਦੀ ਪਥਾਈ\nD. ਖੁੱਲ੍ਹੀ ਖੁਦਾਈ\n1. ਡੂੰਘੇ ਟੋਏ ਅਤੇ ਮਲਬੇ ਦੇ ਢੇਰ ਰਹਿ ਜਾਂਦੇ ਹਨ\n2. ਉੱਪਰਲੀ ਉਪਜਾਊ ਮਿੱਟੀ ਖਪ ਜਾਂਦੀ ਹੈ\n3. ਲੂਣ ਉੱਪਰ ਆ ਜਾਂਦਾ ਹੈ\n4. ਘਾਹ ਦੀ ਪਰਤ ਮੁੱਕ ਜਾਂਦੀ ਹੈ",
+   "options": [
+    "A-4, B-2, C-3, D-1",
+    "A-4, B-1, C-3, D-2",
+    "A-2, B-4, C-1, D-3",
+    "A-3, B-4, C-2, D-1"
+   ],
+   "explanation": "A. ਵੱਧ ਸਿੰਜਾਈ — ਲੂਣ ਉੱਪਰ ਆ ਜਾਂਦਾ ਹੈ; B. ਵੱਧ ਚਰਾਈ — ਘਾਹ ਦੀ ਪਰਤ ਮੁੱਕ ਜਾਂਦੀ ਹੈ; C. ਇੱਟਾਂ ਦੀ ਪਥਾਈ — ਉੱਪਰਲੀ ਉਪਜਾਊ ਮਿੱਟੀ ਖਪ ਜਾਂਦੀ ਹੈ; D. ਖੁੱਲ੍ਹੀ ਖੁਦਾਈ — ਡੂੰਘੇ ਟੋਏ ਅਤੇ ਮਲਬੇ ਦੇ ਢੇਰ ਰਹਿ ਜਾਂਦੇ ਹਨ।"
+  },
+  "source": [
+   "Groundwater recharge",
+   "Afforestation",
+   "Urban planning",
+   "Soil erosion"
+  ]
+ },
+ "GEO-LND-001-CP002-Q011": {
+  "en": {
+   "stem": "How does stubble burning harm the land?",
+   "options": [
+    "It removes the grass cover",
+    "It brings salt to the surface",
+    "It kills useful organisms in the soil",
+    "It poisons the soil with chemicals"
+   ],
+   "explanation": "The Happy Seeder sows wheat without burning stubble."
+  },
+  "hi": {
+   "stem": "पराली की आग से भूमि को क्या हानि होती है?",
+   "options": [
+    "घास का आवरण नष्ट हो जाता है",
+    "लवण सतह पर आ जाता है",
+    "मिट्टी के उपयोगी जीव मर जाते हैं",
+    "रसायनों से मिट्टी विषैली हो जाती है"
+   ],
+   "explanation": "हैप्पी सीडर पराली जलाए बिना गेहूँ बोता है।"
+  },
+  "pa": {
+   "stem": "ਪਰਾਲੀ ਦੀ ਅੱਗ ਨਾਲ ਜ਼ਮੀਨ ਦਾ ਕੀ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਘਾਹ ਦੀ ਪਰਤ ਮੁੱਕ ਜਾਂਦੀ ਹੈ",
+    "ਲੂਣ ਉੱਪਰ ਆ ਜਾਂਦਾ ਹੈ",
+    "ਮਿੱਟੀ ਦੇ ਲਾਹੇਵੰਦ ਜੀਵ ਮਰ ਜਾਂਦੇ ਹਨ",
+    "ਰਸਾਇਣਾਂ ਨਾਲ ਮਿੱਟੀ ਜ਼ਹਿਰੀਲੀ ਹੋ ਜਾਂਦੀ ਹੈ"
+   ],
+   "explanation": "ਹੈਪੀ ਸੀਡਰ ਪਰਾਲੀ ਸਾੜੇ ਬਿਨਾਂ ਕਣਕ ਬੀਜਦਾ ਹੈ।"
+  },
+  "source": [
+   "It always increases forest cover",
+   "It reduces erosion",
+   "It removes protective vegetation faster than it can recover",
+   "It increases humus automatically"
+  ]
+ },
+ "GEO-LND-001-CP002-Q012": {
+  "en": {
+   "stem": "How does dust from cement factories harm nearby land?",
+   "options": [
+    "It makes the soil fertile",
+    "It cools the soil",
+    "It adds humus to the soil",
+    "It slows the soaking of water into the soil"
+   ],
+   "explanation": "The dust settles as a layer on the land."
+  },
+  "hi": {
+   "stem": "सीमेंट कारखानों की धूल आसपास की भूमि को कैसे हानि पहुँचाती है?",
+   "options": [
+    "मिट्टी उपजाऊ हो जाती है",
+    "मिट्टी ठंडी हो जाती है",
+    "मिट्टी में ह्यूमस बढ़ता है",
+    "मिट्टी में पानी का रिसना घटता है"
+   ],
+   "explanation": "धूल भूमि पर परत बनकर जम जाती है।"
+  },
+  "pa": {
+   "stem": "ਸੀਮਿੰਟ ਕਾਰਖ਼ਾਨਿਆਂ ਦੀ ਧੂੜ ਨੇੜਲੀ ਜ਼ਮੀਨ ਦਾ ਕਿਵੇਂ ਨੁਕਸਾਨ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "ਮਿੱਟੀ ਉਪਜਾਊ ਹੋ ਜਾਂਦੀ ਹੈ",
+    "ਮਿੱਟੀ ਠੰਢੀ ਹੋ ਜਾਂਦੀ ਹੈ",
+    "ਮਿੱਟੀ ਵਿੱਚ ਮੱਲ੍ਹੜ ਵਧਦਾ ਹੈ",
+    "ਮਿੱਟੀ ਵਿੱਚ ਪਾਣੀ ਦਾ ਰਿਸਣਾ ਘਟਦਾ ਹੈ"
+   ],
+   "explanation": "ਧੂੜ ਜ਼ਮੀਨ ਉੱਤੇ ਪਰਤ ਬਣ ਕੇ ਜੰਮ ਜਾਂਦੀ ਹੈ।"
+  },
+  "source": [
+   "It always improves soil structure",
+   "It creates forests automatically",
+   "It reduces all erosion",
+   "Excavation and waste dumps disturb soil and vegetation"
+  ]
+ },
+ "GEO-LND-001-CP002-Q013": {
+  "en": {
+   "stem": "How does overgrazing harm the land?",
+   "options": [
+    "It removes the grass cover",
+    "It kills useful organisms in the soil",
+    "It uses up the fertile topsoil",
+    "It poisons the soil with chemicals"
+   ],
+   "explanation": "It is common in Rajasthan and Gujarat."
+  },
+  "hi": {
+   "stem": "अधिक चराई से भूमि को क्या हानि होती है?",
+   "options": [
+    "घास का आवरण नष्ट हो जाता है",
+    "मिट्टी के उपयोगी जीव मर जाते हैं",
+    "उपजाऊ ऊपरी मिट्टी खप जाती है",
+    "रसायनों से मिट्टी विषैली हो जाती है"
+   ],
+   "explanation": "यह राजस्थान और गुजरात में आम है।"
+  },
+  "pa": {
+   "stem": "ਵੱਧ ਚਰਾਈ ਨਾਲ ਜ਼ਮੀਨ ਦਾ ਕੀ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਘਾਹ ਦੀ ਪਰਤ ਮੁੱਕ ਜਾਂਦੀ ਹੈ",
+    "ਮਿੱਟੀ ਦੇ ਲਾਹੇਵੰਦ ਜੀਵ ਮਰ ਜਾਂਦੇ ਹਨ",
+    "ਉੱਪਰਲੀ ਉਪਜਾਊ ਮਿੱਟੀ ਖਪ ਜਾਂਦੀ ਹੈ",
+    "ਰਸਾਇਣਾਂ ਨਾਲ ਮਿੱਟੀ ਜ਼ਹਿਰੀਲੀ ਹੋ ਜਾਂਦੀ ਹੈ"
+   ],
+   "explanation": "ਇਹ ਰਾਜਸਥਾਨ ਅਤੇ ਗੁਜਰਾਤ ਵਿੱਚ ਆਮ ਹੈ।"
+  },
+  "source": [
+   "Both I and II are correct",
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-LND-001-CP002-Q014": {
+  "en": {
+   "stem": "How does over-irrigation harm the land?",
+   "options": [
+    "It leaves deep pits and heaps of waste",
+    "It brings salt to the surface",
+    "It removes the grass cover",
+    "It uses up the fertile topsoil"
+   ],
+   "explanation": "Good drains reduce the problem."
+  },
+  "hi": {
+   "stem": "अधिक सिंचाई से भूमि को क्या हानि होती है?",
+   "options": [
+    "गहरे गड्ढे और मलबे के ढेर रह जाते हैं",
+    "लवण सतह पर आ जाता है",
+    "घास का आवरण नष्ट हो जाता है",
+    "उपजाऊ ऊपरी मिट्टी खप जाती है"
+   ],
+   "explanation": "अच्छी जल निकासी से यह समस्या घटती है।"
+  },
+  "pa": {
+   "stem": "ਵੱਧ ਸਿੰਜਾਈ ਨਾਲ ਜ਼ਮੀਨ ਦਾ ਕੀ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਡੂੰਘੇ ਟੋਏ ਅਤੇ ਮਲਬੇ ਦੇ ਢੇਰ ਰਹਿ ਜਾਂਦੇ ਹਨ",
+    "ਲੂਣ ਉੱਪਰ ਆ ਜਾਂਦਾ ਹੈ",
+    "ਘਾਹ ਦੀ ਪਰਤ ਮੁੱਕ ਜਾਂਦੀ ਹੈ",
+    "ਉੱਪਰਲੀ ਉਪਜਾਊ ਮਿੱਟੀ ਖਪ ਜਾਂਦੀ ਹੈ"
+   ],
+   "explanation": "ਪਾਣੀ ਦੇ ਚੰਗੇ ਨਿਕਾਸ ਨਾਲ ਇਹ ਸਮੱਸਿਆ ਘਟਦੀ ਹੈ।"
+  },
+  "source": [
+   "Afforestation — vegetation removal",
+   "Mining — surface disturbance",
+   "Contour ploughing — gully formation",
+   "Check dams — wind erosion"
+  ]
+ },
+ "GEO-LND-001-CP002-Q015": {
+  "en": {
+   "stem": "Assertion (A): Overgrazing damages land.\nReason (R): It removes the plants that hold the soil.\nChoose the correct option:",
+   "options": [
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "Both A and R are true, and R explains A",
+    "A is false, but R is true"
+   ],
+   "explanation": "Wind and water then carry the bare soil away."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): अधिक चराई भूमि को ख़राब करती है।\nकारण (R): इससे मिट्टी को बाँधने वाले पौधे नष्ट हो जाते हैं।\nसही विकल्प चुनिए:",
+   "options": [
+    "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+    "A सही है, पर R ग़लत है",
+    "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+    "A ग़लत है, पर R सही है"
+   ],
+   "explanation": "फिर हवा और पानी नंगी मिट्टी को बहा ले जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਥਨ (A): ਵੱਧ ਚਰਾਈ ਜ਼ਮੀਨ ਨੂੰ ਖ਼ਰਾਬ ਕਰਦੀ ਹੈ।\nਕਾਰਨ (R): ਇਸ ਨਾਲ ਮਿੱਟੀ ਨੂੰ ਬੰਨ੍ਹਣ ਵਾਲੇ ਪੌਦੇ ਮੁੱਕ ਜਾਂਦੇ ਹਨ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ:",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਫਿਰ ਹਵਾ ਅਤੇ ਪਾਣੀ ਨੰਗੀ ਮਿੱਟੀ ਨੂੰ ਰੋੜ੍ਹ ਲੈ ਜਾਂਦੇ ਹਨ।"
+  },
+  "source": [
+   "Afforestation",
+   "Terracing",
+   "Overgrazing",
+   "Rainwater harvesting"
+  ]
+ },
+ "GEO-LND-001-CP002-Q016": {
+  "en": {
+   "stem": "The United Nations declared 2026 the International Year of what?",
+   "options": [
+    "Millets",
+    "Glaciers",
+    "Rangelands and Pastoralists",
+    "Soils"
+   ],
+   "explanation": "Millets had their year in 2023."
+  },
+  "hi": {
+   "stem": "संयुक्त राष्ट्र ने 2026 को किसका अंतरराष्ट्रीय वर्ष घोषित किया?",
+   "options": [
+    "मोटे अनाज",
+    "हिमनद",
+    "चरागाह भूमि और पशुचारक",
+    "मृदा"
+   ],
+   "explanation": "मोटे अनाज का वर्ष 2023 था।"
+  },
+  "pa": {
+   "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਨੇ 2026 ਨੂੰ ਕਿਸ ਦਾ ਕੌਮਾਂਤਰੀ ਸਾਲ ਐਲਾਨਿਆ?",
+   "options": [
+    "ਮੋਟੇ ਅਨਾਜ",
+    "ਗਲੇਸ਼ੀਅਰ",
+    "ਚਰਾਂਦਾਂ ਅਤੇ ਆਜੜੀ",
+    "ਮਿੱਟੀ"
+   ],
+   "explanation": "ਮੋਟੇ ਅਨਾਜ ਦਾ ਸਾਲ 2023 ਸੀ।"
+  },
+  "source": [
+   "Groundwater disappears instantly",
+   "Soil dries completely",
+   "Water table rises close to the surface",
+   "Rainfall stops"
+  ]
+ },
+ "GEO-LND-001-CP002-Q017": {
+  "en": {
+   "stem": "How does brick making harm the land?",
+   "options": [
+    "It kills useful organisms in the soil",
+    "It poisons the soil with chemicals",
+    "It leaves deep pits and heaps of waste",
+    "It uses up the fertile topsoil"
+   ],
+   "explanation": "New topsoil takes hundreds of years to form."
+  },
+  "hi": {
+   "stem": "ईंट निर्माण से भूमि को क्या हानि होती है?",
+   "options": [
+    "मिट्टी के उपयोगी जीव मर जाते हैं",
+    "रसायनों से मिट्टी विषैली हो जाती है",
+    "गहरे गड्ढे और मलबे के ढेर रह जाते हैं",
+    "उपजाऊ ऊपरी मिट्टी खप जाती है"
+   ],
+   "explanation": "नई ऊपरी मिट्टी बनने में सैकड़ों वर्ष लगते हैं।"
+  },
+  "pa": {
+   "stem": "ਇੱਟਾਂ ਦੀ ਪਥਾਈ ਨਾਲ ਜ਼ਮੀਨ ਦਾ ਕੀ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਮਿੱਟੀ ਦੇ ਲਾਹੇਵੰਦ ਜੀਵ ਮਰ ਜਾਂਦੇ ਹਨ",
+    "ਰਸਾਇਣਾਂ ਨਾਲ ਮਿੱਟੀ ਜ਼ਹਿਰੀਲੀ ਹੋ ਜਾਂਦੀ ਹੈ",
+    "ਡੂੰਘੇ ਟੋਏ ਅਤੇ ਮਲਬੇ ਦੇ ਢੇਰ ਰਹਿ ਜਾਂਦੇ ਹਨ",
+    "ਉੱਪਰਲੀ ਉਪਜਾਊ ਮਿੱਟੀ ਖਪ ਜਾਂਦੀ ਹੈ"
+   ],
+   "explanation": "ਨਵੀਂ ਉੱਪਰਲੀ ਮਿੱਟੀ ਬਣਨ ਵਿੱਚ ਸੈਂਕੜੇ ਸਾਲ ਲੱਗਦੇ ਹਨ।"
+  },
+  "source": [
+   "Rain removes all salts permanently",
+   "Plants create sea water",
+   "Soil has no minerals",
+   "Evaporation leaves dissolved salts in the soil"
+  ]
+ },
+ "GEO-LND-001-CP002-Q018": {
+  "en": {
+   "stem": "Which country hosted the UN conference on desertification (COP 17) in 2026?",
+   "options": [
+    "Mongolia",
+    "India",
+    "Kenya",
+    "Saudi Arabia"
+   ],
+   "explanation": "It was held in Ulaanbaatar. India hosted COP 14 in 2019."
+  },
+  "hi": {
+   "stem": "2026 में संयुक्त राष्ट्र का मरुस्थलीकरण सम्मेलन (कॉप 17) किस देश में हुआ?",
+   "options": [
+    "मंगोलिया",
+    "भारत",
+    "केन्या",
+    "सऊदी अरब"
+   ],
+   "explanation": "यह उलानबटार में हुआ। भारत ने 2019 में कॉप 14 की मेज़बानी की थी।"
+  },
+  "pa": {
+   "stem": "2026 ਵਿੱਚ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦਾ ਮਾਰੂਥਲੀਕਰਨ ਸੰਮੇਲਨ (ਕੌਪ 17) ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੋਇਆ?",
+   "options": [
+    "ਮੰਗੋਲੀਆ",
+    "ਭਾਰਤ",
+    "ਕੀਨੀਆ",
+    "ਸਾਊਦੀ ਅਰਬ"
+   ],
+   "explanation": "ਇਹ ਉਲਾਨਬਟੋਰ ਵਿੱਚ ਹੋਇਆ। ਭਾਰਤ ਨੇ 2019 ਵਿੱਚ ਕੌਪ 14 ਦੀ ਮੇਜ਼ਬਾਨੀ ਕੀਤੀ ਸੀ।"
+  },
+  "source": [
+   "Both I and II are correct",
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-LND-001-CP002-Q019": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Only natural causes degrade land.\nII. Too much chemical fertiliser can harm the soil.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Statement I is wrong. People also damage it by mining and overgrazing."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. भूमि केवल प्राकृतिक कारणों से ख़राब होती है।\nII. अधिक रासायनिक खाद मिट्टी को हानि पहुँचा सकती है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "कथन I ग़लत है। मनुष्य भी खनन और अधिक चराई से इसे ख़राब करते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਜ਼ਮੀਨ ਸਿਰਫ਼ ਕੁਦਰਤੀ ਕਾਰਨਾਂ ਕਰਕੇ ਖ਼ਰਾਬ ਹੁੰਦੀ ਹੈ।\nII. ਵੱਧ ਰਸਾਇਣਕ ਖਾਦ ਮਿੱਟੀ ਦਾ ਨੁਕਸਾਨ ਕਰ ਸਕਦੀ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਮਨੁੱਖ ਵੀ ਖੁਦਾਈ ਅਤੇ ਵੱਧ ਚਰਾਈ ਨਾਲ ਇਸ ਨੂੰ ਖ਼ਰਾਬ ਕਰਦੇ ਹਨ।"
+  },
+  "source": [
+   "Unlimited flooding",
+   "Adequate drainage",
+   "Blocking all drains",
+   "Over-irrigation"
+  ]
+ },
+ "GEO-LND-001-CP002-Q020": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Cutting forests on slopes speeds up soil loss.\nII. Rajasthan has the most degraded land in India.\nIII. Planting trees helps to restore degraded land.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "All three statements are correct."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. ढालों पर वन काटने से मिट्टी का बहाव बढ़ता है।\nII. भारत में सबसे अधिक निम्नीकृत भूमि राजस्थान में है।\nIII. पेड़ लगाने से निम्नीकृत भूमि सुधरती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "तीनों कथन सही हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਢਲਾਣਾਂ ਉੱਤੇ ਜੰਗਲ ਕੱਟਣ ਨਾਲ ਮਿੱਟੀ ਵੱਧ ਰੁੜ੍ਹਦੀ ਹੈ।\nII. ਭਾਰਤ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਖ਼ਰਾਬ ਜ਼ਮੀਨ ਰਾਜਸਥਾਨ ਵਿੱਚ ਹੈ।\nIII. ਰੁੱਖ ਲਾਉਣ ਨਾਲ ਖ਼ਰਾਬ ਹੋਈ ਜ਼ਮੀਨ ਸੁਧਰਦੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਤਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ।"
+  },
+  "source": [
+   "Afforestation",
+   "River deposition",
+   "Soil salinity",
+   "Urbanisation"
+  ]
+ },
+ "GEO-LND-001-CP002-Q021": {
+  "en": {
+   "stem": "Which process causes the most land degradation in India?",
+   "options": [
+    "Water erosion",
+    "Wind erosion",
+    "Frost",
+    "Earthquakes"
+   ],
+   "explanation": "Loss of plant cover and wind erosion come next."
+  },
+  "hi": {
+   "stem": "भारत में सबसे अधिक भूमि निम्नीकरण किस प्रक्रिया से होता है?",
+   "options": [
+    "जल अपरदन",
+    "पवन अपरदन",
+    "पाला",
+    "भूकंप"
+   ],
+   "explanation": "इसके बाद वनस्पति का नाश और पवन अपरदन आते हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਜ਼ਮੀਨ ਕਿਸ ਨਾਲ ਖ਼ਰਾਬ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਪਾਣੀ ਦਾ ਖੋਰਾ",
+    "ਹਵਾ ਦਾ ਖੋਰਾ",
+    "ਕੋਰਾ",
+    "ਭੂਚਾਲ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਬਨਸਪਤੀ ਦਾ ਘਟਣਾ ਅਤੇ ਹਵਾ ਦਾ ਖੋਰਾ ਆਉਂਦੇ ਹਨ।"
+  },
+  "source": [
+   "Terracing",
+   "Removing all vegetation",
+   "Ploughing straight down steep slopes",
+   "Overgrazing"
+  ]
+ },
+ "GEO-LND-001-CP002-Q022": {
+  "en": {
+   "stem": "How does open mining harm the land?",
+   "options": [
+    "It removes the grass cover",
+    "It leaves deep pits and heaps of waste",
+    "It brings salt to the surface",
+    "It kills useful organisms in the soil"
+   ],
+   "explanation": "Such land can be refilled and planted again."
+  },
+  "hi": {
+   "stem": "खुली खुदाई से भूमि को क्या हानि होती है?",
+   "options": [
+    "घास का आवरण नष्ट हो जाता है",
+    "गहरे गड्ढे और मलबे के ढेर रह जाते हैं",
+    "लवण सतह पर आ जाता है",
+    "मिट्टी के उपयोगी जीव मर जाते हैं"
+   ],
+   "explanation": "ऐसी भूमि को भरकर फिर पेड़ लगाए जा सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਖੁੱਲ੍ਹੀ ਖੁਦਾਈ ਨਾਲ ਜ਼ਮੀਨ ਦਾ ਕੀ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਘਾਹ ਦੀ ਪਰਤ ਮੁੱਕ ਜਾਂਦੀ ਹੈ",
+    "ਡੂੰਘੇ ਟੋਏ ਅਤੇ ਮਲਬੇ ਦੇ ਢੇਰ ਰਹਿ ਜਾਂਦੇ ਹਨ",
+    "ਲੂਣ ਉੱਪਰ ਆ ਜਾਂਦਾ ਹੈ",
+    "ਮਿੱਟੀ ਦੇ ਲਾਹੇਵੰਦ ਜੀਵ ਮਰ ਜਾਂਦੇ ਹਨ"
+   ],
+   "explanation": "ਅਜਿਹੀ ਜ਼ਮੀਨ ਨੂੰ ਭਰ ਕੇ ਫਿਰ ਰੁੱਖ ਲਾਏ ਜਾ ਸਕਦੇ ਹਨ।"
+  },
+  "source": [
+   "Bare fallow everywhere",
+   "Shelterbelts",
+   "Deforestation",
+   "Sand removal only"
+  ]
+ },
+ "GEO-LND-001-CP002-Q023": {
+  "en": {
+   "stem": "How does factory waste harm the land?",
+   "options": [
+    "It kills useful organisms in the soil",
+    "It removes the grass cover",
+    "It poisons the soil with chemicals",
+    "It uses up the fertile topsoil"
+   ],
+   "explanation": "The waste should be treated before it is let out."
+  },
+  "hi": {
+   "stem": "कारखानों की गंदगी से भूमि को क्या हानि होती है?",
+   "options": [
+    "मिट्टी के उपयोगी जीव मर जाते हैं",
+    "घास का आवरण नष्ट हो जाता है",
+    "रसायनों से मिट्टी विषैली हो जाती है",
+    "उपजाऊ ऊपरी मिट्टी खप जाती है"
+   ],
+   "explanation": "इसे बाहर छोड़ने से पहले साफ़ करना चाहिए।"
+  },
+  "pa": {
+   "stem": "ਕਾਰਖ਼ਾਨਿਆਂ ਦੀ ਰਹਿੰਦ-ਖੂੰਹਦ ਨਾਲ ਜ਼ਮੀਨ ਦਾ ਕੀ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਮਿੱਟੀ ਦੇ ਲਾਹੇਵੰਦ ਜੀਵ ਮਰ ਜਾਂਦੇ ਹਨ",
+    "ਘਾਹ ਦੀ ਪਰਤ ਮੁੱਕ ਜਾਂਦੀ ਹੈ",
+    "ਰਸਾਇਣਾਂ ਨਾਲ ਮਿੱਟੀ ਜ਼ਹਿਰੀਲੀ ਹੋ ਜਾਂਦੀ ਹੈ",
+    "ਉੱਪਰਲੀ ਉਪਜਾਊ ਮਿੱਟੀ ਖਪ ਜਾਂਦੀ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਬਾਹਰ ਛੱਡਣ ਤੋਂ ਪਹਿਲਾਂ ਸਾਫ਼ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ।"
+  },
+  "source": [
+   "Open-cast dumping without reclamation",
+   "Overgrazing",
+   "Afforestation",
+   "Burning vegetation repeatedly"
+  ]
+ },
+ "GEO-LND-001-CP002-Q024": {
+  "en": {
+   "stem": "What is the aim of 'land degradation neutrality'?",
+   "options": [
+    "To stop all farming",
+    "To turn forests into farms",
+    "To sell wasteland",
+    "To restore as much land as is damaged"
+   ],
+   "explanation": "The target year is 2030."
+  },
+  "hi": {
+   "stem": "'भूमि निम्नीकरण तटस्थता' का लक्ष्य क्या है?",
+   "options": [
+    "सारी खेती बंद करना",
+    "वनों को खेत बनाना",
+    "बंजर भूमि बेचना",
+    "जितनी भूमि ख़राब हो, उतनी सुधारना"
+   ],
+   "explanation": "इसका लक्ष्य वर्ष 2030 है।"
+  },
+  "pa": {
+   "stem": "‘ਜ਼ਮੀਨ ਦੀ ਖ਼ਰਾਬੀ ਦੀ ਭਰਪਾਈ’ ਦਾ ਕੌਮਾਂਤਰੀ ਟੀਚਾ ਕੀ ਹੈ?",
+   "options": [
+    "ਸਾਰੀ ਖੇਤੀ ਬੰਦ ਕਰਨੀ",
+    "ਜੰਗਲਾਂ ਨੂੰ ਖੇਤ ਬਣਾਉਣਾ",
+    "ਬੰਜਰ ਜ਼ਮੀਨ ਵੇਚਣੀ",
+    "ਜਿੰਨੀ ਜ਼ਮੀਨ ਖ਼ਰਾਬ ਹੋਵੇ, ਓਨੀ ਸੁਧਾਰਨੀ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਟੀਚਾ ਸਾਲ 2030 ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct",
+   "Both I and II are correct"
+  ]
+ },
+ "GEO-LND-001-CP002-Q025": {
+  "en": {
+   "stem": "UN conference on desertification and its host — which of the following pairs is correctly matched?",
+   "options": [
+    "COP 14 (2019) — India",
+    "COP 15 (2022) — Saudi Arabia",
+    "COP 16 (2024) — Ivory Coast",
+    "COP 17 (2026) — India"
+   ],
+   "explanation": "The correct pairs are: COP 14 (2019) — India; COP 15 (2022) — Ivory Coast; COP 16 (2024) — Saudi Arabia; COP 17 (2026) — Mongolia."
+  },
+  "hi": {
+   "stem": "संयुक्त राष्ट्र मरुस्थलीकरण सम्मेलन और मेज़बान देश — निम्नलिखित में से कौन-सा युग्म सही सुमेलित है?",
+   "options": [
+    "कॉप 14 (2019) — भारत",
+    "कॉप 15 (2022) — सऊदी अरब",
+    "कॉप 16 (2024) — आइवरी कोस्ट",
+    "कॉप 17 (2026) — भारत"
+   ],
+   "explanation": "सही युग्म: कॉप 14 (2019) — भारत; कॉप 15 (2022) — आइवरी कोस्ट; कॉप 16 (2024) — सऊदी अरब; कॉप 17 (2026) — मंगोलिया।"
+  },
+  "pa": {
+   "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਮਾਰੂਥਲੀਕਰਨ ਸੰਮੇਲਨ ਅਤੇ ਮੇਜ਼ਬਾਨ ਦੇਸ਼ — ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਕੌਪ 14 (2019) — ਭਾਰਤ",
+    "ਕੌਪ 15 (2022) — ਸਾਊਦੀ ਅਰਬ",
+    "ਕੌਪ 16 (2024) — ਆਈਵਰੀ ਕੋਸਟ",
+    "ਕੌਪ 17 (2026) — ਭਾਰਤ"
+   ],
+   "explanation": "ਸਹੀ ਜੋੜੇ: ਕੌਪ 14 (2019) — ਭਾਰਤ; ਕੌਪ 15 (2022) — ਆਈਵਰੀ ਕੋਸਟ; ਕੌਪ 16 (2024) — ਸਾਊਦੀ ਅਰਬ; ਕੌਪ 17 (2026) — ਮੰਗੋਲੀਆ।"
+  },
+  "source": [
+   "Contour ploughing",
+   "Strip mining",
+   "Over-irrigation",
+   "Urban zoning"
+  ]
+ },
+ "GEO-LND-001-CP003-Q001": {
+  "en": {
+   "stem": "What was the average size of a farm holding in India in the Agriculture Census 2021–22?",
+   "options": [
+    "2.28 hectares",
+    "1.55 hectares",
+    "0.96 hectare",
+    "3.77 hectares"
+   ],
+   "explanation": "It was 1.08 hectares in 2015–16."
+  },
+  "hi": {
+   "stem": "कृषि जनगणना 2021–22 में भारत में जोत का औसत आकार कितना था?",
+   "options": [
+    "2.28 हेक्टेयर",
+    "1.55 हेक्टेयर",
+    "0.96 हेक्टेयर",
+    "3.77 हेक्टेयर"
+   ],
+   "explanation": "2015–16 में यह 1.08 हेक्टेयर था।"
+  },
+  "pa": {
+   "stem": "ਖੇਤੀ ਜਨਗਣਨਾ 2021–22 ਵਿੱਚ ਭਾਰਤ ਵਿੱਚ ਜੋਤ ਦਾ ਔਸਤ ਆਕਾਰ ਕਿੰਨਾ ਸੀ?",
+   "options": [
+    "2.28 ਹੈਕਟੇਅਰ",
+    "1.55 ਹੈਕਟੇਅਰ",
+    "0.96 ਹੈਕਟੇਅਰ",
+    "3.77 ਹੈਕਟੇਅਰ"
+   ],
+   "explanation": "2015–16 ਵਿੱਚ ਇਹ 1.08 ਹੈਕਟੇਅਰ ਸੀ।"
+  },
+  "source": [
+   "Expansion of ocean water",
+   "Urban growth only",
+   "Land degradation in dry areas leading to desert-like conditions",
+   "Formation of glaciers"
+  ]
+ },
+ "GEO-LND-001-CP003-Q002": {
+  "en": {
+   "stem": "In Punjab's land records, what is 'girdawari'?",
+   "options": [
+    "The entry of a new owner after sale or death",
+    "The map of the fields of a village",
+    "The number given to each field",
+    "The record of crops sown in each season"
+   ],
+   "explanation": "It is used to pay relief for damaged crops."
+  },
+  "hi": {
+   "stem": "पंजाब के भूमि अभिलेखों में 'गिरदावरी' क्या है?",
+   "options": [
+    "बिक्री या मृत्यु के बाद नए मालिक का नाम दर्ज होना",
+    "गाँव के खेतों का नक्शा",
+    "हर खेत को दिया गया नंबर",
+    "हर मौसम में बोई फ़सलों का रिकॉर्ड"
+   ],
+   "explanation": "फ़सल ख़राब होने पर मुआवज़ा इसी के आधार पर मिलता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਜ਼ਮੀਨੀ ਰਿਕਾਰਡ ਵਿੱਚ ‘ਗਿਰਦਾਵਰੀ’ ਕੀ ਹੈ?",
+   "options": [
+    "ਵਿਕਰੀ ਜਾਂ ਮੌਤ ਤੋਂ ਬਾਅਦ ਨਵੇਂ ਮਾਲਕ ਦਾ ਨਾਂ ਚੜ੍ਹਨਾ",
+    "ਪਿੰਡ ਦੇ ਖੇਤਾਂ ਦਾ ਨਕਸ਼ਾ",
+    "ਹਰ ਖੇਤ ਨੂੰ ਦਿੱਤਾ ਨੰਬਰ",
+    "ਹਰ ਰੁੱਤ ਵਿੱਚ ਬੀਜੀਆਂ ਫ਼ਸਲਾਂ ਦਾ ਰਿਕਾਰਡ"
+   ],
+   "explanation": "ਫ਼ਸਲ ਖ਼ਰਾਬ ਹੋਣ ਉੱਤੇ ਮੁਆਵਜ਼ਾ ਇਸੇ ਦੇ ਆਧਾਰ ਉੱਤੇ ਮਿਲਦਾ ਹੈ।"
+  },
+  "source": [
+   "Afforestation",
+   "Controlled irrigation",
+   "Watershed treatment",
+   "Overgrazing"
+  ]
+ },
+ "GEO-LND-001-CP003-Q003": {
+  "en": {
+   "stem": "Which official keeps the land records of a village in Punjab?",
+   "options": [
+    "Patwari",
+    "Sarpanch",
+    "Postmaster",
+    "Forest guard"
+   ],
+   "explanation": "A Kanungo checks the work of several Patwaris."
+  },
+  "hi": {
+   "stem": "पंजाब में गाँव की भूमि का रिकॉर्ड कौन-सा अधिकारी रखता है?",
+   "options": [
+    "पटवारी",
+    "सरपंच",
+    "डाकपाल",
+    "वनरक्षक"
+   ],
+   "explanation": "कानूनगो कई पटवारियों के काम की जाँच करता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਪਿੰਡ ਦੀ ਜ਼ਮੀਨ ਦਾ ਰਿਕਾਰਡ ਕੌਣ ਰੱਖਦਾ ਹੈ?",
+   "options": [
+    "ਪਟਵਾਰੀ",
+    "ਸਰਪੰਚ",
+    "ਡਾਕ ਬਾਬੂ",
+    "ਜੰਗਲਾਤ ਗਾਰਡ"
+   ],
+   "explanation": "ਕਾਨੂੰਗੋ ਕਈ ਪਟਵਾਰੀਆਂ ਦੇ ਕੰਮ ਦੀ ਜਾਂਚ ਕਰਦਾ ਹੈ।"
+  },
+  "source": [
+   "Prolonged drought",
+   "High year-round humidity",
+   "Permanent snow",
+   "Frequent flooding only"
+  ]
+ },
+ "GEO-LND-001-CP003-Q004": {
+  "en": {
+   "stem": "In Punjab's land records, what is 'jamabandi'?",
+   "options": [
+    "The map of the fields of a village",
+    "The record of who owns and farms the land",
+    "The entry of a new owner after sale or death",
+    "The record of crops sown in each season"
+   ],
+   "explanation": "It is revised every five years."
+  },
+  "hi": {
+   "stem": "पंजाब के भूमि अभिलेखों में 'जमाबंदी' क्या है?",
+   "options": [
+    "गाँव के खेतों का नक्शा",
+    "भूमि के मालिक और काश्तकार का रिकॉर्ड",
+    "बिक्री या मृत्यु के बाद नए मालिक का नाम दर्ज होना",
+    "हर मौसम में बोई फ़सलों का रिकॉर्ड"
+   ],
+   "explanation": "इसे हर पाँच वर्ष में नया किया जाता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਜ਼ਮੀਨੀ ਰਿਕਾਰਡ ਵਿੱਚ ‘ਜਮ੍ਹਾਂਬੰਦੀ’ ਕੀ ਹੈ?",
+   "options": [
+    "ਪਿੰਡ ਦੇ ਖੇਤਾਂ ਦਾ ਨਕਸ਼ਾ",
+    "ਜ਼ਮੀਨ ਦੇ ਮਾਲਕ ਅਤੇ ਕਾਸ਼ਤਕਾਰ ਦਾ ਰਿਕਾਰਡ",
+    "ਵਿਕਰੀ ਜਾਂ ਮੌਤ ਤੋਂ ਬਾਅਦ ਨਵੇਂ ਮਾਲਕ ਦਾ ਨਾਂ ਚੜ੍ਹਨਾ",
+    "ਹਰ ਰੁੱਤ ਵਿੱਚ ਬੀਜੀਆਂ ਫ਼ਸਲਾਂ ਦਾ ਰਿਕਾਰਡ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਹਰ ਪੰਜ ਸਾਲ ਬਾਅਦ ਨਵਾਂ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Both I and II are correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-LND-001-CP003-Q005": {
+  "en": {
+   "stem": "Land record term and its meaning — which of the following pairs is correctly matched?",
+   "options": [
+    "Jamabandi — the number given to each field",
+    "Girdawari — the entry of a new owner after sale or death",
+    "Intkal — the entry of a new owner after sale or death",
+    "Shajra — the entry of a new owner after sale or death"
+   ],
+   "explanation": "The correct pairs are: intkal — the entry of a new owner after sale or death; jamabandi — the record of who owns and farms the land; girdawari — the record of crops sown in each season; shajra — the map of the fields of a village."
+  },
+  "hi": {
+   "stem": "भूमि अभिलेख का शब्द और उसका अर्थ — निम्नलिखित में से कौन-सा युग्म सही सुमेलित है?",
+   "options": [
+    "जमाबंदी — हर खेत को दिया गया नंबर",
+    "गिरदावरी — बिक्री या मृत्यु के बाद नए मालिक का नाम दर्ज होना",
+    "इंतकाल — बिक्री या मृत्यु के बाद नए मालिक का नाम दर्ज होना",
+    "शजरा — बिक्री या मृत्यु के बाद नए मालिक का नाम दर्ज होना"
+   ],
+   "explanation": "सही युग्म: इंतकाल — बिक्री या मृत्यु के बाद नए मालिक का नाम दर्ज होना; जमाबंदी — भूमि के मालिक और काश्तकार का रिकॉर्ड; गिरदावरी — हर मौसम में बोई फ़सलों का रिकॉर्ड; शजरा — गाँव के खेतों का नक्शा।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨੀ ਰਿਕਾਰਡ ਦਾ ਸ਼ਬਦ ਅਤੇ ਉਸ ਦਾ ਅਰਥ — ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਜਮ੍ਹਾਂਬੰਦੀ — ਹਰ ਖੇਤ ਨੂੰ ਦਿੱਤਾ ਨੰਬਰ",
+    "ਗਿਰਦਾਵਰੀ — ਵਿਕਰੀ ਜਾਂ ਮੌਤ ਤੋਂ ਬਾਅਦ ਨਵੇਂ ਮਾਲਕ ਦਾ ਨਾਂ ਚੜ੍ਹਨਾ",
+    "ਇੰਤਕਾਲ — ਵਿਕਰੀ ਜਾਂ ਮੌਤ ਤੋਂ ਬਾਅਦ ਨਵੇਂ ਮਾਲਕ ਦਾ ਨਾਂ ਚੜ੍ਹਨਾ",
+    "ਸ਼ਜਰਾ — ਵਿਕਰੀ ਜਾਂ ਮੌਤ ਤੋਂ ਬਾਅਦ ਨਵੇਂ ਮਾਲਕ ਦਾ ਨਾਂ ਚੜ੍ਹਨਾ"
+   ],
+   "explanation": "ਸਹੀ ਜੋੜੇ: ਇੰਤਕਾਲ — ਵਿਕਰੀ ਜਾਂ ਮੌਤ ਤੋਂ ਬਾਅਦ ਨਵੇਂ ਮਾਲਕ ਦਾ ਨਾਂ ਚੜ੍ਹਨਾ; ਜਮ੍ਹਾਂਬੰਦੀ — ਜ਼ਮੀਨ ਦੇ ਮਾਲਕ ਅਤੇ ਕਾਸ਼ਤਕਾਰ ਦਾ ਰਿਕਾਰਡ; ਗਿਰਦਾਵਰੀ — ਹਰ ਰੁੱਤ ਵਿੱਚ ਬੀਜੀਆਂ ਫ਼ਸਲਾਂ ਦਾ ਰਿਕਾਰਡ; ਸ਼ਜਰਾ — ਪਿੰਡ ਦੇ ਖੇਤਾਂ ਦਾ ਨਕਸ਼ਾ।"
+  },
+  "source": [
+   "Glaciation",
+   "Urban agglomeration",
+   "Desertification",
+   "River rejuvenation"
+  ]
+ },
+ "GEO-LND-001-CP003-Q006": {
+  "en": {
+   "stem": "In Punjab's land records, what is 'khasra number'?",
+   "options": [
+    "The map of the fields of a village",
+    "The record of crops sown in each season",
+    "The number given to each field",
+    "The entry of a new owner after sale or death"
+   ],
+   "explanation": "The field is found on the village map by it."
+  },
+  "hi": {
+   "stem": "पंजाब के भूमि अभिलेखों में 'खसरा नंबर' क्या है?",
+   "options": [
+    "गाँव के खेतों का नक्शा",
+    "हर मौसम में बोई फ़सलों का रिकॉर्ड",
+    "हर खेत को दिया गया नंबर",
+    "बिक्री या मृत्यु के बाद नए मालिक का नाम दर्ज होना"
+   ],
+   "explanation": "इससे गाँव के नक्शे पर खेत मिल जाता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਜ਼ਮੀਨੀ ਰਿਕਾਰਡ ਵਿੱਚ ‘ਖਸਰਾ ਨੰਬਰ’ ਕੀ ਹੈ?",
+   "options": [
+    "ਪਿੰਡ ਦੇ ਖੇਤਾਂ ਦਾ ਨਕਸ਼ਾ",
+    "ਹਰ ਰੁੱਤ ਵਿੱਚ ਬੀਜੀਆਂ ਫ਼ਸਲਾਂ ਦਾ ਰਿਕਾਰਡ",
+    "ਹਰ ਖੇਤ ਨੂੰ ਦਿੱਤਾ ਨੰਬਰ",
+    "ਵਿਕਰੀ ਜਾਂ ਮੌਤ ਤੋਂ ਬਾਅਦ ਨਵੇਂ ਮਾਲਕ ਦਾ ਨਾਂ ਚੜ੍ਹਨਾ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਪਿੰਡ ਦੇ ਨਕਸ਼ੇ ਉੱਤੇ ਖੇਤ ਲੱਭ ਜਾਂਦਾ ਹੈ।"
+  },
+  "source": [
+   "All fertile cropland",
+   "All forest land",
+   "Land currently degraded or underused with low productive value",
+   "All urban land"
+  ]
+ },
+ "GEO-LND-001-CP003-Q007": {
+  "en": {
+   "stem": "Operation Barga, which gave rights to sharecroppers, was carried out in which state?",
+   "options": [
+    "Punjab",
+    "Kerala",
+    "Gujarat",
+    "West Bengal"
+   ],
+   "explanation": "It began in 1978."
+  },
+  "hi": {
+   "stem": "बटाईदारों को अधिकार देने वाला 'ऑपरेशन बर्गा' किस राज्य में चला?",
+   "options": [
+    "पंजाब",
+    "केरल",
+    "गुजरात",
+    "पश्चिम बंगाल"
+   ],
+   "explanation": "यह 1978 में शुरू हुआ।"
+  },
+  "pa": {
+   "stem": "ਵਟਾਈਦਾਰਾਂ ਨੂੰ ਹੱਕ ਦੇਣ ਵਾਲਾ ‘ਆਪ੍ਰੇਸ਼ਨ ਬਰਗਾ’ ਕਿਹੜੇ ਸੂਬੇ ਵਿੱਚ ਚੱਲਿਆ?",
+   "options": [
+    "ਪੰਜਾਬ",
+    "ਕੇਰਲ",
+    "ਗੁਜਰਾਤ",
+    "ਪੱਛਮੀ ਬੰਗਾਲ"
+   ],
+   "explanation": "ਇਹ 1978 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।"
+  },
+  "source": [
+   "More uncontrolled runoff",
+   "Removing all plants",
+   "Deepening gullies",
+   "Gully control and vegetation"
+  ]
+ },
+ "GEO-LND-001-CP003-Q008": {
+  "en": {
+   "stem": "What do village house owners get under the SVAMITVA scheme?",
+   "options": [
+    "Property card",
+    "Ration card",
+    "Soil health card",
+    "Voter card"
+   ],
+   "explanation": "Drones are used to map the houses."
+  },
+  "hi": {
+   "stem": "स्वामित्व योजना में गाँव के मकान मालिकों को क्या मिलता है?",
+   "options": [
+    "संपत्ति कार्ड",
+    "राशन कार्ड",
+    "मृदा स्वास्थ्य कार्ड",
+    "मतदाता पहचान पत्र"
+   ],
+   "explanation": "मकानों का नक्शा ड्रोन से बनाया जाता है।"
+  },
+  "pa": {
+   "stem": "ਸਵਾਮਿਤਵ ਯੋਜਨਾ ਹੇਠ ਪਿੰਡ ਦੇ ਮਕਾਨ ਮਾਲਕਾਂ ਨੂੰ ਕੀ ਮਿਲਦਾ ਹੈ?",
+   "options": [
+    "ਜਾਇਦਾਦ ਕਾਰਡ",
+    "ਰਾਸ਼ਨ ਕਾਰਡ",
+    "ਮਿੱਟੀ ਸਿਹਤ ਕਾਰਡ",
+    "ਵੋਟਰ ਕਾਰਡ"
+   ],
+   "explanation": "ਮਕਾਨਾਂ ਦਾ ਨਕਸ਼ਾ ਡਰੋਨ ਨਾਲ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ।"
+  },
+  "source": [
+   "Drainage and suitable soil-water management",
+   "Adding more salt",
+   "Blocking drains",
+   "Over-irrigating continuously"
+  ]
+ },
+ "GEO-LND-001-CP003-Q009": {
+  "en": {
+   "stem": "In Punjab's land records, what is 'shajra'?",
+   "options": [
+    "The record of who owns and farms the land",
+    "The map of the fields of a village",
+    "The record of crops sown in each season",
+    "The number given to each field"
+   ],
+   "explanation": "The Patwari keeps it."
+  },
+  "hi": {
+   "stem": "पंजाब के भूमि अभिलेखों में 'शजरा' क्या है?",
+   "options": [
+    "भूमि के मालिक और काश्तकार का रिकॉर्ड",
+    "गाँव के खेतों का नक्शा",
+    "हर मौसम में बोई फ़सलों का रिकॉर्ड",
+    "हर खेत को दिया गया नंबर"
+   ],
+   "explanation": "इसे पटवारी रखता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਜ਼ਮੀਨੀ ਰਿਕਾਰਡ ਵਿੱਚ ‘ਸ਼ਜਰਾ’ ਕੀ ਹੈ?",
+   "options": [
+    "ਜ਼ਮੀਨ ਦੇ ਮਾਲਕ ਅਤੇ ਕਾਸ਼ਤਕਾਰ ਦਾ ਰਿਕਾਰਡ",
+    "ਪਿੰਡ ਦੇ ਖੇਤਾਂ ਦਾ ਨਕਸ਼ਾ",
+    "ਹਰ ਰੁੱਤ ਵਿੱਚ ਬੀਜੀਆਂ ਫ਼ਸਲਾਂ ਦਾ ਰਿਕਾਰਡ",
+    "ਹਰ ਖੇਤ ਨੂੰ ਦਿੱਤਾ ਨੰਬਰ"
+   ],
+   "explanation": "ਇਹ ਪਟਵਾਰੀ ਕੋਲ ਹੁੰਦਾ ਹੈ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Both I and II are correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-LND-001-CP003-Q010": {
+  "en": {
+   "stem": "Consider the following statements:\nI. A marginal farmer has less than one hectare of land.\nII. Farm holdings in India are getting smaller.\nIII. Land is a subject of the State List.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "All three statements are correct."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. सीमांत किसान के पास एक हेक्टेयर से कम भूमि होती है।\nII. भारत में जोतों का आकार घट रहा है।\nIII. भूमि राज्य सूची का विषय है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "तीनों कथन सही हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸੀਮਾਂਤ ਕਿਸਾਨ ਕੋਲ ਇੱਕ ਹੈਕਟੇਅਰ ਤੋਂ ਘੱਟ ਜ਼ਮੀਨ ਹੁੰਦੀ ਹੈ।\nII. ਭਾਰਤ ਵਿੱਚ ਜੋਤਾਂ ਦਾ ਆਕਾਰ ਘਟ ਰਿਹਾ ਹੈ।\nIII. ਜ਼ਮੀਨ ਰਾਜ ਸੂਚੀ ਦਾ ਵਿਸ਼ਾ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਤਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ।"
+  },
+  "source": [
+   "Urban expansion",
+   "Mining intensification",
+   "Land reclamation",
+   "Forest clearing"
+  ]
+ },
+ "GEO-LND-001-CP003-Q011": {
+  "en": {
+   "stem": "What is consolidation of land holdings?",
+   "options": [
+    "Joining a farmer's scattered plots together",
+    "Dividing a field among heirs",
+    "Turning a farm into a factory",
+    "Leaving land unsown"
+   ],
+   "explanation": "Punjab was one of the first states to complete it."
+  },
+  "hi": {
+   "stem": "चकबंदी क्या है?",
+   "options": [
+    "किसान के बिखरे खेतों को एक जगह करना",
+    "खेत को वारिसों में बाँटना",
+    "खेत को कारखाना बनाना",
+    "भूमि को बिना बोए छोड़ना"
+   ],
+   "explanation": "इसे पूरा करने वाले पहले राज्यों में पंजाब था।"
+  },
+  "pa": {
+   "stem": "ਮੁਰੱਬਾਬੰਦੀ ਕੀ ਹੈ?",
+   "options": [
+    "ਕਿਸਾਨ ਦੇ ਖਿੱਲਰੇ ਖੇਤਾਂ ਨੂੰ ਇੱਕ ਥਾਂ ਕਰਨਾ",
+    "ਖੇਤ ਨੂੰ ਵਾਰਸਾਂ ਵਿੱਚ ਵੰਡਣਾ",
+    "ਖੇਤ ਨੂੰ ਕਾਰਖ਼ਾਨਾ ਬਣਾਉਣਾ",
+    "ਜ਼ਮੀਨ ਨੂੰ ਬਿਨਾਂ ਬੀਜੇ ਛੱਡਣਾ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਪੂਰਾ ਕਰਨ ਵਾਲੇ ਪਹਿਲੇ ਸੂਬਿਆਂ ਵਿੱਚ ਪੰਜਾਬ ਸੀ।"
+  },
+  "source": [
+   "Resources used collectively by a community",
+   "Only privately owned factories",
+   "Only central government offices",
+   "Only individual houses"
+  ]
+ },
+ "GEO-LND-001-CP003-Q012": {
+  "en": {
+   "stem": "Which of these is a common property resource?",
+   "options": [
+    "A farmer's own field",
+    "Village grazing land",
+    "A private house",
+    "A factory plot"
+   ],
+   "explanation": "All the people of the village can use it."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सा साझा संपत्ति संसाधन है?",
+   "options": [
+    "किसान का अपना खेत",
+    "गाँव का चरागाह",
+    "निजी मकान",
+    "कारखाने का भूखंड"
+   ],
+   "explanation": "गाँव के सभी लोग इसका उपयोग कर सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਸ਼ਾਮਲਾਤ ਦੀ ਮਿਸਾਲ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਕਿਸਾਨ ਦਾ ਆਪਣਾ ਖੇਤ",
+    "ਪਿੰਡ ਦੀ ਚਰਾਂਦ",
+    "ਨਿੱਜੀ ਮਕਾਨ",
+    "ਕਾਰਖ਼ਾਨੇ ਦਾ ਪਲਾਟ"
+   ],
+   "explanation": "ਪਿੰਡ ਦੇ ਸਾਰੇ ਲੋਕ ਇਸ ਨੂੰ ਵਰਤ ਸਕਦੇ ਹਨ।"
+  },
+  "source": [
+   "Private house plot",
+   "Village grazing land",
+   "Individual factory site",
+   "Personal vehicle"
+  ]
+ },
+ "GEO-LND-001-CP003-Q013": {
+  "en": {
+   "stem": "In which year was the present law on land acquisition and fair compensation passed?",
+   "options": [
+    "1994",
+    "2005",
+    "2013",
+    "2019"
+   ],
+   "explanation": "It replaced a law of 1894."
+  },
+  "hi": {
+   "stem": "भूमि अधिग्रहण और उचित मुआवज़े का वर्तमान कानून किस वर्ष पारित हुआ?",
+   "options": [
+    "1994",
+    "2005",
+    "2013",
+    "2019"
+   ],
+   "explanation": "इसने 1894 के कानून की जगह ली।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਐਕੁਆਇਰ ਕਰਨ ਅਤੇ ਢੁਕਵੇਂ ਮੁਆਵਜ਼ੇ ਦਾ ਮੌਜੂਦਾ ਕਾਨੂੰਨ ਕਿਹੜੇ ਸਾਲ ਪਾਸ ਹੋਇਆ?",
+   "options": [
+    "1994",
+    "2005",
+    "2013",
+    "2019"
+   ],
+   "explanation": "ਇਸ ਨੇ 1894 ਦੇ ਕਾਨੂੰਨ ਦੀ ਥਾਂ ਲਈ।"
+  },
+  "source": [
+   "They have no livelihood role",
+   "They are always unused",
+   "They support grazing, fuel, water and livelihoods",
+   "They only support airports"
+  ]
+ },
+ "GEO-LND-001-CP003-Q014": {
+  "en": {
+   "stem": "Consider the following statements:\nI. The Bhoodan movement was started by Mahatma Gandhi.\nII. Consolidation breaks a field into smaller plots.\nWhich of the above statements is/are correct?",
+   "options": [
+    "Only I",
+    "Only II",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Statement I is wrong. Vinoba Bhave started it in 1951. Statement II is wrong. It joins scattered plots."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. भूदान आंदोलन महात्मा गांधी ने शुरू किया था।\nII. चकबंदी से खेत छोटे टुकड़ों में बँट जाता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न I, न II"
+   ],
+   "explanation": "कथन I ग़लत है। इसे विनोबा भावे ने 1951 में शुरू किया। कथन II ग़लत है। इससे बिखरे खेत जुड़ते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਭੂਦਾਨ ਲਹਿਰ ਮਹਾਤਮਾ ਗਾਂਧੀ ਨੇ ਸ਼ੁਰੂ ਕੀਤੀ ਸੀ।\nII. ਮੁਰੱਬਾਬੰਦੀ ਨਾਲ ਖੇਤ ਛੋਟੇ ਟੁਕੜਿਆਂ ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਇਸ ਨੂੰ ਵਿਨੋਬਾ ਭਾਵੇ ਨੇ 1951 ਵਿੱਚ ਸ਼ੁਰੂ ਕੀਤਾ। ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਇਸ ਨਾਲ ਖਿੱਲਰੇ ਖੇਤ ਜੁੜਦੇ ਹਨ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Only II is correct",
+   "Neither I nor II is correct",
+   "Both I and II are correct"
+  ]
+ },
+ "GEO-LND-001-CP003-Q015": {
+  "en": {
+   "stem": "Assertion (A): Consolidation of holdings helps farmers use machines.\nReason (R): It joins small scattered plots into larger fields.\nChoose the correct option:",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "A tractor works better in one large field."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): चकबंदी से किसानों को मशीनों के उपयोग में मदद मिलती है।\nकारण (R): इससे छोटे बिखरे खेत जुड़कर बड़े हो जाते हैं।\nसही विकल्प चुनिए:",
+   "options": [
+    "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+    "A सही है, पर R ग़लत है",
+    "A ग़लत है, पर R सही है"
+   ],
+   "explanation": "ट्रैक्टर एक बड़े खेत में बेहतर काम करता है।"
+  },
+  "pa": {
+   "stem": "ਕਥਨ (A): ਮੁਰੱਬਾਬੰਦੀ ਨਾਲ ਕਿਸਾਨਾਂ ਲਈ ਮਸ਼ੀਨਾਂ ਵਰਤਣੀਆਂ ਸੌਖੀਆਂ ਹੋ ਜਾਂਦੀਆਂ ਹਨ।\nਕਾਰਨ (R): ਇਸ ਨਾਲ ਛੋਟੇ ਖਿੱਲਰੇ ਖੇਤ ਜੁੜ ਕੇ ਵੱਡੇ ਹੋ ਜਾਂਦੇ ਹਨ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ:",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+    "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਟਰੈਕਟਰ ਇੱਕ ਵੱਡੇ ਖੇਤ ਵਿੱਚ ਵਧੀਆ ਕੰਮ ਕਰਦਾ ਹੈ।"
+  },
+  "source": [
+   "Common property resource",
+   "Private industrial land",
+   "Urban built-up land",
+   "Net sown area only"
+  ]
+ },
+ "GEO-LND-001-CP003-Q016": {
+  "en": {
+   "stem": "What does a land ceiling law fix?",
+   "options": [
+    "The height of a house",
+    "The price of crops",
+    "The most farm land a family can own",
+    "The depth of a well"
+   ],
+   "explanation": "Extra land is given to landless people."
+  },
+  "hi": {
+   "stem": "भूमि हदबंदी कानून क्या तय करता है?",
+   "options": [
+    "मकान की ऊँचाई",
+    "फ़सलों का मूल्य",
+    "एक परिवार के पास अधिकतम कृषि भूमि",
+    "कुएँ की गहराई"
+   ],
+   "explanation": "अतिरिक्त भूमि भूमिहीनों को दी जाती है।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਦੀ ਹੱਦਬੰਦੀ ਦਾ ਕਾਨੂੰਨ ਕੀ ਤੈਅ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਮਕਾਨ ਦੀ ਉਚਾਈ",
+    "ਫ਼ਸਲਾਂ ਦਾ ਭਾਅ",
+    "ਇੱਕ ਪਰਿਵਾਰ ਕੋਲ ਵੱਧ ਤੋਂ ਵੱਧ ਖੇਤੀ ਜ਼ਮੀਨ",
+    "ਖੂਹ ਦੀ ਡੂੰਘਾਈ"
+   ],
+   "explanation": "ਵਾਧੂ ਜ਼ਮੀਨ ਬੇਜ਼ਮੀਨੇ ਲੋਕਾਂ ਨੂੰ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।"
+  },
+  "source": [
+   "Maximising short-term extraction regardless of damage",
+   "Removing all vegetation",
+   "Using land while maintaining long-term productivity and ecological function",
+   "Ignoring soil loss"
+  ]
+ },
+ "GEO-LND-001-CP003-Q017": {
+  "en": {
+   "stem": "Who started the Bhoodan (land gift) movement?",
+   "options": [
+    "Jayaprakash Narayan",
+    "Baba Amte",
+    "Sunderlal Bahuguna",
+    "Vinoba Bhave"
+   ],
+   "explanation": "It began in 1951 at Pochampally in Telangana."
+  },
+  "hi": {
+   "stem": "भूदान आंदोलन किसने शुरू किया?",
+   "options": [
+    "जयप्रकाश नारायण",
+    "बाबा आमटे",
+    "सुंदरलाल बहुगुणा",
+    "विनोबा भावे"
+   ],
+   "explanation": "यह 1951 में तेलंगाना के पोचमपल्ली से शुरू हुआ।"
+  },
+  "pa": {
+   "stem": "ਭੂਦਾਨ ਲਹਿਰ ਕਿਸ ਨੇ ਸ਼ੁਰੂ ਕੀਤੀ?",
+   "options": [
+    "ਜੈਪ੍ਰਕਾਸ਼ ਨਾਰਾਇਣ",
+    "ਬਾਬਾ ਆਮਟੇ",
+    "ਸੁੰਦਰਲਾਲ ਬਹੁਗੁਣਾ",
+    "ਵਿਨੋਬਾ ਭਾਵੇ"
+   ],
+   "explanation": "ਇਹ 1951 ਵਿੱਚ ਤੇਲੰਗਾਨਾ ਦੇ ਪੋਚਮਪੱਲੀ ਤੋਂ ਸ਼ੁਰੂ ਹੋਈ।"
+  },
+  "source": [
+   "Continuous erosion",
+   "Overgrazing",
+   "Uncontrolled salinity",
+   "Crop rotation and soil conservation"
+  ]
+ },
+ "GEO-LND-001-CP003-Q018": {
+  "en": {
+   "stem": "As per the Wastelands Atlas 2019, about what share of India's land is wasteland?",
+   "options": [
+    "17%",
+    "5%",
+    "35%",
+    "50%"
+   ],
+   "explanation": "This is about 55.76 million hectares."
+  },
+  "hi": {
+   "stem": "वेस्टलैंड्स एटलस 2019 के अनुसार भारत की लगभग कितनी भूमि बंजर है?",
+   "options": [
+    "17%",
+    "5%",
+    "35%",
+    "50%"
+   ],
+   "explanation": "यह लगभग 55.76 मिलियन हेक्टेयर है।"
+  },
+  "pa": {
+   "stem": "ਵੇਸਟਲੈਂਡਜ਼ ਐਟਲਸ 2019 ਅਨੁਸਾਰ ਭਾਰਤ ਦੀ ਲਗਭਗ ਕਿੰਨੀ ਜ਼ਮੀਨ ਬੰਜਰ ਹੈ?",
+   "options": [
+    "17%",
+    "5%",
+    "35%",
+    "50%"
+   ],
+   "explanation": "ਇਹ ਲਗਭਗ 55.76 ਮਿਲੀਅਨ ਹੈਕਟੇਅਰ ਹੈ।"
+  },
+  "source": [
+   "Land should be used according to its physical suitability",
+   "Every land type is equally suitable for every use",
+   "Steep slopes are ideal for all construction",
+   "Wetlands should always be converted"
+  ]
+ },
+ "GEO-LND-001-CP003-Q019": {
+  "en": {
+   "stem": "In Punjab's land records, what is 'intkal'?",
+   "options": [
+    "The map of the fields of a village",
+    "The entry of a new owner after sale or death",
+    "The record of crops sown in each season",
+    "The record of who owns and farms the land"
+   ],
+   "explanation": "It is called mutation in English."
+  },
+  "hi": {
+   "stem": "पंजाब के भूमि अभिलेखों में 'इंतकाल' क्या है?",
+   "options": [
+    "गाँव के खेतों का नक्शा",
+    "बिक्री या मृत्यु के बाद नए मालिक का नाम दर्ज होना",
+    "हर मौसम में बोई फ़सलों का रिकॉर्ड",
+    "भूमि के मालिक और काश्तकार का रिकॉर्ड"
+   ],
+   "explanation": "अंग्रेज़ी में इसे म्यूटेशन कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਜ਼ਮੀਨੀ ਰਿਕਾਰਡ ਵਿੱਚ ‘ਇੰਤਕਾਲ’ ਕੀ ਹੈ?",
+   "options": [
+    "ਪਿੰਡ ਦੇ ਖੇਤਾਂ ਦਾ ਨਕਸ਼ਾ",
+    "ਵਿਕਰੀ ਜਾਂ ਮੌਤ ਤੋਂ ਬਾਅਦ ਨਵੇਂ ਮਾਲਕ ਦਾ ਨਾਂ ਚੜ੍ਹਨਾ",
+    "ਹਰ ਰੁੱਤ ਵਿੱਚ ਬੀਜੀਆਂ ਫ਼ਸਲਾਂ ਦਾ ਰਿਕਾਰਡ",
+    "ਜ਼ਮੀਨ ਦੇ ਮਾਲਕ ਅਤੇ ਕਾਸ਼ਤਕਾਰ ਦਾ ਰਿਕਾਰਡ"
+   ],
+   "explanation": "ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਇਸ ਨੂੰ ਮਿਊਟੇਸ਼ਨ ਕਹਿੰਦੇ ਹਨ।"
+  },
+  "source": [
+   "Only I is correct",
+   "Both I and II are correct",
+   "Only II is correct",
+   "Neither I nor II is correct"
+  ]
+ },
+ "GEO-LND-001-CP003-Q020": {
+  "en": {
+   "stem": "Consider the following statements:\nI. Land is a subject of the State List.\nII. Village ponds are a common property resource.\nIII. A marginal farmer has less than one hectare of land.\nHow many of the above statements are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "All three statements are correct."
+  },
+  "hi": {
+   "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. भूमि राज्य सूची का विषय है।\nII. गाँव के तालाब साझा संपत्ति संसाधन हैं।\nIII. सीमांत किसान के पास एक हेक्टेयर से कम भूमि होती है।\nउपर्युक्त में से कितने कथन सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "तीनों कथन सही हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਜ਼ਮੀਨ ਰਾਜ ਸੂਚੀ ਦਾ ਵਿਸ਼ਾ ਹੈ।\nII. ਪਿੰਡ ਦੇ ਛੱਪੜ ਸ਼ਾਮਲਾਤ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।\nIII. ਸੀਮਾਂਤ ਕਿਸਾਨ ਕੋਲ ਇੱਕ ਹੈਕਟੇਅਰ ਤੋਂ ਘੱਟ ਜ਼ਮੀਨ ਹੁੰਦੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਤਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ।"
+  },
+  "source": [
+   "Maximum short-term extraction",
+   "Urban sprawl",
+   "Land capability-based use",
+   "Mining-first planning"
+  ]
+ },
+ "GEO-LND-001-CP003-Q021": {
+  "en": {
+   "stem": "In Punjab, how many kanals make one acre?",
+   "options": [
+    "4",
+    "10",
+    "20",
+    "8"
+   ],
+   "explanation": "One kanal has 20 marlas."
+  },
+  "hi": {
+   "stem": "पंजाब में एक एकड़ में कितने कनाल होते हैं?",
+   "options": [
+    "4",
+    "10",
+    "20",
+    "8"
+   ],
+   "explanation": "एक कनाल में 20 मरला होते हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਇੱਕ ਏਕੜ ਵਿੱਚ ਕਿੰਨੇ ਕਨਾਲ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "4",
+    "10",
+    "20",
+    "8"
+   ],
+   "explanation": "ਇੱਕ ਕਨਾਲ ਵਿੱਚ 20 ਮਰਲੇ ਹੁੰਦੇ ਹਨ।"
+  },
+  "source": [
+   "Afforestation, terracing and contour farming",
+   "Recharge, shelterbelts and drainage",
+   "Watershed treatment and grass cover",
+   "Deforestation, overgrazing and erosion"
+  ]
+ },
+ "GEO-LND-001-CP003-Q022": {
+  "en": {
+   "stem": "Which system was ended by the first land reforms after independence?",
+   "options": [
+    "Zamindari",
+    "Crop rotation",
+    "Panchayati Raj",
+    "Cooperative farming"
+   ],
+   "explanation": "Zamindars had collected rent between farmers and the state."
+  },
+  "hi": {
+   "stem": "स्वतंत्रता के बाद के पहले भूमि सुधारों से कौन-सी प्रथा समाप्त हुई?",
+   "options": [
+    "ज़मींदारी",
+    "फ़सल चक्र",
+    "पंचायती राज",
+    "सहकारी खेती"
+   ],
+   "explanation": "ज़मींदार किसान और सरकार के बीच लगान वसूलते थे।"
+  },
+  "pa": {
+   "stem": "ਆਜ਼ਾਦੀ ਤੋਂ ਬਾਅਦ ਦੇ ਪਹਿਲੇ ਜ਼ਮੀਨੀ ਸੁਧਾਰਾਂ ਨਾਲ ਕਿਹੜਾ ਪ੍ਰਬੰਧ ਖ਼ਤਮ ਹੋਇਆ?",
+   "options": [
+    "ਜ਼ਿਮੀਂਦਾਰੀ (ਜਾਗੀਰਦਾਰੀ)",
+    "ਫ਼ਸਲੀ ਚੱਕਰ",
+    "ਪੰਚਾਇਤੀ ਰਾਜ",
+    "ਸਹਿਕਾਰੀ ਖੇਤੀ"
+   ],
+   "explanation": "ਜ਼ਿਮੀਂਦਾਰ ਕਿਸਾਨ ਅਤੇ ਸਰਕਾਰ ਵਿਚਕਾਰ ਲਗਾਨ ਵਸੂਲਦੇ ਸਨ।"
+  },
+  "source": [
+   "Shelterbelts, controlled grazing and water conservation",
+   "Deforestation and overgrazing",
+   "Unlimited groundwater pumping",
+   "Bare soil and high runoff"
+  ]
+ },
+ "GEO-LND-001-CP003-Q023": {
+  "en": {
+   "stem": "How many digits does Bhu-Aadhaar, the number given to a plot of land, have?",
+   "options": [
+    "10",
+    "14",
+    "12",
+    "16"
+   ],
+   "explanation": "A person's Aadhaar number has 12 digits."
+  },
+  "hi": {
+   "stem": "भूखंड को दिए जाने वाले 'भू-आधार' में कितने अंक होते हैं?",
+   "options": [
+    "10",
+    "14",
+    "12",
+    "16"
+   ],
+   "explanation": "व्यक्ति के आधार नंबर में 12 अंक होते हैं।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਦੇ ਟੁਕੜੇ ਨੂੰ ਦਿੱਤੇ ਜਾਂਦੇ ‘ਭੂ-ਆਧਾਰ’ ਵਿੱਚ ਕਿੰਨੇ ਅੰਕ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "10",
+    "14",
+    "12",
+    "16"
+   ],
+   "explanation": "ਵਿਅਕਤੀ ਦੇ ਆਧਾਰ ਨੰਬਰ ਵਿੱਚ 12 ਅੰਕ ਹੁੰਦੇ ਹਨ।"
+  },
+  "source": [
+   "Both are forests",
+   "Net sown area is cultivated; current fallow is temporarily uncultivated",
+   "Both are permanently barren",
+   "Current fallow is urban land"
+  ]
+ },
+ "GEO-LND-001-CP003-Q024": {
+  "en": {
+   "stem": "One hectare is equal to about how many acres?",
+   "options": [
+    "1.25",
+    "4.05",
+    "2.47",
+    "10.00"
+   ],
+   "explanation": "One hectare is 10,000 square metres."
+  },
+  "hi": {
+   "stem": "एक हेक्टेयर लगभग कितने एकड़ के बराबर है?",
+   "options": [
+    "1.25",
+    "4.05",
+    "2.47",
+    "10.00"
+   ],
+   "explanation": "एक हेक्टेयर 10,000 वर्ग मीटर का होता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਹੈਕਟੇਅਰ ਲਗਭਗ ਕਿੰਨੇ ਏਕੜ ਦੇ ਬਰਾਬਰ ਹੈ?",
+   "options": [
+    "1.25",
+    "4.05",
+    "2.47",
+    "10.00"
+   ],
+   "explanation": "ਇੱਕ ਹੈਕਟੇਅਰ 10,000 ਵਰਗ ਮੀਟਰ ਦਾ ਹੁੰਦਾ ਹੈ।"
+  },
+  "source": [
+   "Both mean wind erosion",
+   "Both mean afforestation",
+   "Waterlogging means excess water; salinity means excess salts",
+   "Both mean urbanisation"
+  ]
+ },
+ "GEO-LND-001-CP003-Q025": {
+  "en": {
+   "stem": "Match the land record term with its meaning:\nA. Khasra number\nB. Jamabandi\nC. Intkal\nD. Shajra\n1. The map of the fields of a village\n2. The number given to each field\n3. The entry of a new owner after sale or death\n4. The record of who owns and farms the land",
+   "options": [
+    "A-3, B-4, C-2, D-1",
+    "A-2, B-4, C-1, D-3",
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "explanation": "A. Khasra number — the number given to each field; B. Jamabandi — the record of who owns and farms the land; C. Intkal — the entry of a new owner after sale or death; D. Shajra — the map of the fields of a village."
+  },
+  "hi": {
+   "stem": "भूमि अभिलेख के शब्द का उसके अर्थ से मिलान कीजिए:\nA. खसरा नंबर\nB. जमाबंदी\nC. इंतकाल\nD. शजरा\n1. गाँव के खेतों का नक्शा\n2. हर खेत को दिया गया नंबर\n3. बिक्री या मृत्यु के बाद नए मालिक का नाम दर्ज होना\n4. भूमि के मालिक और काश्तकार का रिकॉर्ड",
+   "options": [
+    "A-3, B-4, C-2, D-1",
+    "A-2, B-4, C-1, D-3",
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "explanation": "A. खसरा नंबर — हर खेत को दिया गया नंबर; B. जमाबंदी — भूमि के मालिक और काश्तकार का रिकॉर्ड; C. इंतकाल — बिक्री या मृत्यु के बाद नए मालिक का नाम दर्ज होना; D. शजरा — गाँव के खेतों का नक्शा।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨੀ ਰਿਕਾਰਡ ਦੇ ਸ਼ਬਦ ਦਾ ਉਸ ਦੇ ਅਰਥ ਨਾਲ ਮੇਲ ਕਰੋ:\nA. ਖਸਰਾ ਨੰਬਰ\nB. ਜਮ੍ਹਾਂਬੰਦੀ\nC. ਇੰਤਕਾਲ\nD. ਸ਼ਜਰਾ\n1. ਪਿੰਡ ਦੇ ਖੇਤਾਂ ਦਾ ਨਕਸ਼ਾ\n2. ਹਰ ਖੇਤ ਨੂੰ ਦਿੱਤਾ ਨੰਬਰ\n3. ਵਿਕਰੀ ਜਾਂ ਮੌਤ ਤੋਂ ਬਾਅਦ ਨਵੇਂ ਮਾਲਕ ਦਾ ਨਾਂ ਚੜ੍ਹਨਾ\n4. ਜ਼ਮੀਨ ਦੇ ਮਾਲਕ ਅਤੇ ਕਾਸ਼ਤਕਾਰ ਦਾ ਰਿਕਾਰਡ",
+   "options": [
+    "A-3, B-4, C-2, D-1",
+    "A-2, B-4, C-1, D-3",
+    "A-1, B-4, C-3, D-2",
+    "A-2, B-4, C-3, D-1"
+   ],
+   "explanation": "A. ਖਸਰਾ ਨੰਬਰ — ਹਰ ਖੇਤ ਨੂੰ ਦਿੱਤਾ ਨੰਬਰ; B. ਜਮ੍ਹਾਂਬੰਦੀ — ਜ਼ਮੀਨ ਦੇ ਮਾਲਕ ਅਤੇ ਕਾਸ਼ਤਕਾਰ ਦਾ ਰਿਕਾਰਡ; C. ਇੰਤਕਾਲ — ਵਿਕਰੀ ਜਾਂ ਮੌਤ ਤੋਂ ਬਾਅਦ ਨਵੇਂ ਮਾਲਕ ਦਾ ਨਾਂ ਚੜ੍ਹਨਾ; D. ਸ਼ਜਰਾ — ਪਿੰਡ ਦੇ ਖੇਤਾਂ ਦਾ ਨਕਸ਼ਾ।"
+  },
+  "source": [
+   "Random land use",
+   "Maximum extraction",
+   "Unplanned expansion",
+   "Sustainable land management"
+  ]
+ },
  "GEO-LOC-001-CP001-Q001": {
   "en": {
    "stem": "Consider the following statements:\nI. India lies wholly in the Northern Hemisphere.\nII. The mainland of India reaches up to 45°N.\nWhich of the above statements is/are correct?",
