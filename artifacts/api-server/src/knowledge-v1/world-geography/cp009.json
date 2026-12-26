@@ -5,123 +5,123 @@
     "objective": "dry-air-nitrogen",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-ATM-009A"
+      "NCERT-XI-ATMOSPHERE"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which gas makes up the largest share of dry air near Earth's surface?",
+        "stem": "Which gas is found in the largest amount in the atmosphere?",
         "options": [
           "Nitrogen",
           "Oxygen",
           "Argon",
           "Carbon dioxide"
         ],
-        "explanation": "Nitrogen accounts for about 78% of dry air by volume. Oxygen contributes about 21%."
+        "explanation": "Nitrogen makes up about 78% and oxygen about 21% of dry air."
       },
       "hi": {
-        "stem": "पृथ्वी की सतह के पास शुष्क वायु में सबसे अधिक मात्रा किस गैस की है?",
+        "stem": "वायुमंडल में सबसे अधिक मात्रा में कौन-सी गैस पाई जाती है?",
         "options": [
           "नाइट्रोजन",
           "ऑक्सीजन",
           "आर्गन",
           "कार्बन डाइऑक्साइड"
         ],
-        "explanation": "शुष्क वायु के आयतन का लगभग 78% नाइट्रोजन है। ऑक्सीजन का भाग लगभग 21% है।"
+        "explanation": "शुष्क वायु में नाइट्रोजन लगभग 78% और ऑक्सीजन लगभग 21% है।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦੀ ਸਤਹ ਨੇੜੇ ਸੁੱਕੀ ਹਵਾ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਕਿਹੜੀ ਗੈਸ ਹੁੰਦੀ ਹੈ?",
+        "stem": "ਵਾਯੂਮੰਡਲ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਮਾਤਰਾ ਵਿੱਚ ਕਿਹੜੀ ਗੈਸ ਮਿਲਦੀ ਹੈ?",
         "options": [
           "ਨਾਈਟ੍ਰੋਜਨ",
           "ਆਕਸੀਜਨ",
           "ਆਰਗਨ",
           "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ"
         ],
-        "explanation": "ਸੁੱਕੀ ਹਵਾ ਦੇ ਆਇਤਨ ਦਾ ਲਗਭਗ 78% ਨਾਈਟ੍ਰੋਜਨ ਹੈ। ਆਕਸੀਜਨ ਦਾ ਹਿੱਸਾ ਲਗਭਗ 21% ਹੈ।"
+        "explanation": "ਖ਼ੁਸ਼ਕ ਹਵਾ ਵਿੱਚ ਨਾਈਟ੍ਰੋਜਨ ਲਗਭਗ 78% ਅਤੇ ਆਕਸੀਜਨ ਲਗਭਗ 21% ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP009-Q002",
     "cpId": "WGE-001-CP009",
-    "objective": "variable-vapour",
+    "objective": "third-most-abundant-gas",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-ATM-009A"
+      "NCERT-XI-ATMOSPHERE"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which atmospheric gas varies most in concentration from place to place and from season to season?",
+        "stem": "Which is the third most abundant gas in dry air?",
         "options": [
-          "Water vapour",
-          "Nitrogen",
-          "Oxygen",
-          "Argon"
+          "Argon",
+          "Carbon dioxide",
+          "Neon",
+          "Helium"
         ],
-        "explanation": "Water vapour changes with evaporation, condensation and air movement. The major gases have much steadier proportions in well-mixed lower air."
+        "explanation": "Argon makes up about 0.93% of dry air. Carbon dioxide is fourth, at about 0.04%."
       },
       "hi": {
-        "stem": "वायुमंडल में किस गैस की मात्रा स्थान और ऋतु के अनुसार सबसे अधिक बदलती है?",
+        "stem": "शुष्क वायु में मात्रा के अनुसार तीसरे स्थान पर कौन-सी गैस है?",
         "options": [
-          "जलवाष्प",
-          "नाइट्रोजन",
-          "ऑक्सीजन",
-          "आर्गन"
+          "आर्गन",
+          "कार्बन डाइऑक्साइड",
+          "निऑन",
+          "हीलियम"
         ],
-        "explanation": "वाष्पीकरण, संघनन और वायु की गति से जलवाष्प की मात्रा बदलती है। अच्छी तरह मिली हुई निचली वायु में प्रमुख गैसों के अनुपात अधिक स्थिर होते हैं।"
+        "explanation": "शुष्क वायु में आर्गन लगभग 0.93% है। कार्बन डाइऑक्साइड लगभग 0.04% के साथ चौथे स्थान पर है।"
       },
       "pa": {
-        "stem": "ਵਾਯੂਮੰਡਲ ਵਿੱਚ ਕਿਹੜੀ ਗੈਸ ਦੀ ਮਾਤਰਾ ਥਾਂ ਅਤੇ ਰੁੱਤ ਮੁਤਾਬਕ ਸਭ ਤੋਂ ਵੱਧ ਬਦਲਦੀ ਹੈ?",
+        "stem": "ਖ਼ੁਸ਼ਕ ਹਵਾ ਵਿੱਚ ਮਾਤਰਾ ਅਨੁਸਾਰ ਤੀਜੇ ਸਥਾਨ ਉੱਤੇ ਕਿਹੜੀ ਗੈਸ ਹੈ?",
         "options": [
-          "ਪਾਣੀ ਦੀ ਭਾਫ਼",
-          "ਨਾਈਟ੍ਰੋਜਨ",
-          "ਆਕਸੀਜਨ",
-          "ਆਰਗਨ"
+          "ਆਰਗਨ",
+          "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ",
+          "ਨੀਓਨ",
+          "ਹੀਲੀਅਮ"
         ],
-        "explanation": "ਵਾਸ਼ਪੀਕਰਨ, ਸੰਘਣਨ ਅਤੇ ਹਵਾ ਦੀ ਹਿਲਜੁਲ ਨਾਲ ਪਾਣੀ ਦੀ ਭਾਫ਼ ਦੀ ਮਾਤਰਾ ਬਦਲਦੀ ਹੈ। ਚੰਗੀ ਤਰ੍ਹਾਂ ਰਲੀ ਹੇਠਲੀ ਹਵਾ ਵਿੱਚ ਮੁੱਖ ਗੈਸਾਂ ਦੇ ਅਨੁਪਾਤ ਵੱਧ ਸਥਿਰ ਹੁੰਦੇ ਹਨ।"
+        "explanation": "ਖ਼ੁਸ਼ਕ ਹਵਾ ਵਿੱਚ ਆਰਗਨ ਲਗਭਗ 0.93% ਹੈ। ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਲਗਭਗ 0.04% ਨਾਲ ਚੌਥੇ ਸਥਾਨ ਉੱਤੇ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP009-Q003",
     "cpId": "WGE-001-CP009",
-    "objective": "weather-climate",
+    "objective": "ionosphere-radio-waves",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-ATM-009A"
+      "NCERT-XI-ATMOSPHERE"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "The long-term pattern of a region’s temperature and rainfall is its:",
+        "stem": "Which layer of the atmosphere reflects radio waves back to the Earth?",
         "options": [
-          "Climate",
-          "Daily weather",
-          "Air pressure",
-          "Humidity"
+          "Ionosphere",
+          "Troposphere",
+          "Stratosphere",
+          "Mesosphere"
         ],
-        "explanation": "Climate describes long-term patterns and variability. Weather describes atmospheric conditions at a particular time."
+        "explanation": "It contains electrically charged particles called ions. This makes long-distance radio communication possible."
       },
       "hi": {
-        "stem": "किसी क्षेत्र के तापमान और वर्षा के दीर्घकालीन प्रतिरूप को क्या कहते हैं?",
+        "stem": "वायुमंडल की कौन-सी परत रेडियो तरंगों को पृथ्वी की ओर लौटाती है?",
         "options": [
-          "जलवायु",
-          "दैनिक मौसम",
-          "वायुदाब",
-          "आर्द्रता"
+          "आयनमंडल",
+          "क्षोभमंडल",
+          "समतापमंडल",
+          "मध्यमंडल"
         ],
-        "explanation": "जलवायु लंबे समय के प्रतिरूप और उनमें उतार-चढ़ाव बताती है। मौसम किसी विशेष समय की वायुमंडलीय दशा है।"
+        "explanation": "इसमें आयन नाम के विद्युत आवेशित कण होते हैं। इसी से दूर तक रेडियो संचार हो पाता है।"
       },
       "pa": {
-        "stem": "ਕਿਸੇ ਖੇਤਰ ਦੇ ਤਾਪਮਾਨ ਅਤੇ ਮੀਂਹ ਦੇ ਲੰਮੇ ਸਮੇਂ ਦੇ ਰੁਝਾਨ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਵਾਯੂਮੰਡਲ ਦੀ ਕਿਹੜੀ ਪਰਤ ਰੇਡੀਓ ਤਰੰਗਾਂ ਨੂੰ ਧਰਤੀ ਵੱਲ ਮੋੜਦੀ ਹੈ?",
         "options": [
-          "ਜਲਵਾਯੂ",
-          "ਰੋਜ਼ਾਨਾ ਮੌਸਮ",
-          "ਹਵਾ ਦਾ ਦਬਾਅ",
-          "ਨਮੀ"
+          "ਆਇਨੋਸਫੀਅਰ",
+          "ਟਰੋਪੋਸਫੀਅਰ",
+          "ਸਟ੍ਰੈਟੋਸਫੀਅਰ",
+          "ਮੈਸੋਸਫੀਅਰ"
         ],
-        "explanation": "ਜਲਵਾਯੂ ਲੰਮੇ ਸਮੇਂ ਦੇ ਰੁਝਾਨ ਅਤੇ ਉਨ੍ਹਾਂ ਵਿੱਚ ਉਤਾਰ-ਚੜ੍ਹਾਅ ਦੱਸਦੀ ਹੈ। ਮੌਸਮ ਕਿਸੇ ਖ਼ਾਸ ਸਮੇਂ ਦੀ ਵਾਯੂਮੰਡਲੀ ਹਾਲਤ ਹੈ।"
+        "explanation": "ਇਸ ਵਿੱਚ ਆਇਨ ਨਾਂ ਦੇ ਬਿਜਲਈ ਚਾਰਜ ਵਾਲੇ ਕਣ ਹੁੰਦੇ ਹਨ। ਇਸੇ ਕਰਕੇ ਦੂਰ ਤੱਕ ਰੇਡੀਓ ਸੰਚਾਰ ਹੋ ਸਕਦਾ ਹੈ।"
       }
     }
   },
@@ -131,39 +131,39 @@
     "objective": "layer-order",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-ATM-009A"
+      "NCERT-XI-ATMOSPHERE"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Arrange these atmospheric layers from the surface upward.",
+        "stem": "Which is the correct order of the layers of the atmosphere from the Earth's surface upwards?",
         "options": [
           "Troposphere → stratosphere → mesosphere → thermosphere",
           "Stratosphere → troposphere → mesosphere → thermosphere",
           "Troposphere → mesosphere → stratosphere → thermosphere",
           "Troposphere → stratosphere → thermosphere → mesosphere"
         ],
-        "explanation": "The troposphere is the lowest layer. The stratosphere, mesosphere and thermosphere follow above it."
+        "explanation": "The exosphere lies above the thermosphere."
       },
       "hi": {
-        "stem": "वायुमंडलीय परतों को सतह से ऊपर की ओर क्रम में रखें।",
+        "stem": "पृथ्वी की सतह से ऊपर की ओर वायुमंडल की परतों का सही क्रम कौन-सा है?",
         "options": [
           "क्षोभमंडल → समतापमंडल → मध्यमंडल → तापमंडल",
           "समतापमंडल → क्षोभमंडल → मध्यमंडल → तापमंडल",
           "क्षोभमंडल → मध्यमंडल → समतापमंडल → तापमंडल",
           "क्षोभमंडल → समतापमंडल → तापमंडल → मध्यमंडल"
         ],
-        "explanation": "क्षोभमंडल सबसे निचली परत है। इसके ऊपर समतापमंडल, मध्यमंडल और तापमंडल आते हैं।"
+        "explanation": "तापमंडल के ऊपर बहिर्मंडल है।"
       },
       "pa": {
-        "stem": "ਵਾਯੂਮੰਡਲੀ ਪਰਤਾਂ ਨੂੰ ਸਤਹ ਤੋਂ ਉੱਪਰ ਵੱਲ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।",
+        "stem": "ਧਰਤੀ ਦੀ ਸਤਹ ਤੋਂ ਉੱਪਰ ਵੱਲ ਵਾਯੂਮੰਡਲ ਦੀਆਂ ਪਰਤਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਖੋਭ ਮੰਡਲ → ਸਮਤਾਪ ਮੰਡਲ → ਮੱਧ ਮੰਡਲ → ਤਾਪ ਮੰਡਲ",
-          "ਸਮਤਾਪ ਮੰਡਲ → ਖੋਭ ਮੰਡਲ → ਮੱਧ ਮੰਡਲ → ਤਾਪ ਮੰਡਲ",
-          "ਖੋਭ ਮੰਡਲ → ਮੱਧ ਮੰਡਲ → ਸਮਤਾਪ ਮੰਡਲ → ਤਾਪ ਮੰਡਲ",
-          "ਖੋਭ ਮੰਡਲ → ਸਮਤਾਪ ਮੰਡਲ → ਤਾਪ ਮੰਡਲ → ਮੱਧ ਮੰਡਲ"
+          "ਟਰੋਪੋਸਫੀਅਰ → ਸਟ੍ਰੈਟੋਸਫੀਅਰ → ਮੈਸੋਸਫੀਅਰ → ਥਰਮੋਸਫੀਅਰ",
+          "ਸਟ੍ਰੈਟੋਸਫੀਅਰ → ਟਰੋਪੋਸਫੀਅਰ → ਮੈਸੋਸਫੀਅਰ → ਥਰਮੋਸਫੀਅਰ",
+          "ਟਰੋਪੋਸਫੀਅਰ → ਮੈਸੋਸਫੀਅਰ → ਸਟ੍ਰੈਟੋਸਫੀਅਰ → ਥਰਮੋਸਫੀਅਰ",
+          "ਟਰੋਪੋਸਫੀਅਰ → ਸਟ੍ਰੈਟੋਸਫੀਅਰ → ਥਰਮੋਸਫੀਅਰ → ਮੈਸੋਸਫੀਅਰ"
         ],
-        "explanation": "ਖੋਭ ਮੰਡਲ ਸਭ ਤੋਂ ਹੇਠਲੀ ਪਰਤ ਹੈ। ਇਸ ਦੇ ਉੱਪਰ ਸਮਤਾਪ ਮੰਡਲ, ਮੱਧ ਮੰਡਲ ਅਤੇ ਤਾਪ ਮੰਡਲ ਆਉਂਦੇ ਹਨ।"
+        "explanation": "ਥਰਮੋਸਫੀਅਰ ਦੇ ਉੱਪਰ ਐਕਸੋਸਫੀਅਰ ਹੈ।"
       }
     }
   },
@@ -173,39 +173,39 @@
     "objective": "tropospheric-weather",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-ATM-009A"
+      "NCERT-XI-ATMOSPHERE"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Most clouds and rainfall occur in which atmospheric layer?",
+        "stem": "Clouds, rain and storms occur mainly in which layer of the atmosphere?",
         "options": [
           "Troposphere",
           "Stratosphere",
           "Mesosphere",
           "Exosphere"
         ],
-        "explanation": "Most atmospheric water vapour is concentrated in the troposphere. Vertical air movement there supports cloud formation and rainfall."
+        "explanation": "The troposphere is the lowest layer and contains almost all the water vapour and dust."
       },
       "hi": {
-        "stem": "अधिकांश बादल और वर्षा वायुमंडल की किस परत में होते हैं?",
+        "stem": "बादल, वर्षा और आँधी मुख्यतः वायुमंडल की किस परत में होते हैं?",
         "options": [
           "क्षोभमंडल",
           "समतापमंडल",
           "मध्यमंडल",
           "बहिर्मंडल"
         ],
-        "explanation": "वायुमंडलीय जलवाष्प का अधिकांश भाग क्षोभमंडल में है। यहाँ वायु की ऊर्ध्वाधर गति से बादल और वर्षा बनते हैं।"
+        "explanation": "क्षोभमंडल सबसे निचली परत है। लगभग सारी जलवाष्प और धूल इसी में है।"
       },
       "pa": {
-        "stem": "ਜ਼ਿਆਦਾਤਰ ਬੱਦਲ ਅਤੇ ਮੀਂਹ ਵਾਯੂਮੰਡਲ ਦੀ ਕਿਹੜੀ ਪਰਤ ਵਿੱਚ ਬਣਦੇ ਹਨ?",
+        "stem": "ਬੱਦਲ, ਮੀਂਹ ਅਤੇ ਤੂਫ਼ਾਨ ਮੁੱਖ ਤੌਰ ’ਤੇ ਵਾਯੂਮੰਡਲ ਦੀ ਕਿਹੜੀ ਪਰਤ ਵਿੱਚ ਹੁੰਦੇ ਹਨ?",
         "options": [
-          "ਖੋਭ ਮੰਡਲ",
-          "ਸਮਤਾਪ ਮੰਡਲ",
-          "ਮੱਧ ਮੰਡਲ",
-          "ਬਾਹਰੀ ਮੰਡਲ"
+          "ਟਰੋਪੋਸਫੀਅਰ",
+          "ਸਟ੍ਰੈਟੋਸਫੀਅਰ",
+          "ਮੈਸੋਸਫੀਅਰ",
+          "ਐਕਸੋਸਫੀਅਰ"
         ],
-        "explanation": "ਵਾਯੂਮੰਡਲ ਦੀ ਜ਼ਿਆਦਾਤਰ ਪਾਣੀ ਦੀ ਭਾਫ਼ ਖੋਭ ਮੰਡਲ ਵਿੱਚ ਹੁੰਦੀ ਹੈ। ਇੱਥੇ ਹਵਾ ਦੀ ਉੱਪਰ-ਹੇਠਾਂ ਗਤੀ ਬੱਦਲ ਅਤੇ ਮੀਂਹ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ।"
+        "explanation": "ਟਰੋਪੋਸਫੀਅਰ ਸਭ ਤੋਂ ਹੇਠਲੀ ਪਰਤ ਹੈ। ਲਗਭਗ ਸਾਰੇ ਜਲ-ਵਾਸ਼ਪ ਅਤੇ ਧੂੜ ਇਸੇ ਵਿੱਚ ਹਨ।"
       }
     }
   },
@@ -215,39 +215,39 @@
     "objective": "stratospheric-ozone",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-ATM-009A"
+      "NCERT-XI-ATMOSPHERE"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Most of the ozone that shields Earth from harmful ultraviolet radiation is found in the:",
+        "stem": "The ozone layer is found in which layer of the atmosphere?",
         "options": [
           "Stratosphere",
           "Troposphere",
           "Mesosphere",
           "Exosphere"
         ],
-        "explanation": "The stratospheric ozone layer absorbs much of the Sun's harmful ultraviolet radiation. Ozone near the ground has a different role and can be a pollutant."
+        "explanation": "It protects living things by absorbing the Sun's harmful ultraviolet rays."
       },
       "hi": {
-        "stem": "हानिकारक पराबैंगनी विकिरण से पृथ्वी की रक्षा करने वाली अधिकांश ओजोन कहाँ है?",
+        "stem": "ओज़ोन परत वायुमंडल की किस परत में है?",
         "options": [
           "समतापमंडल",
           "क्षोभमंडल",
           "मध्यमंडल",
           "बहिर्मंडल"
         ],
-        "explanation": "समतापमंडलीय ओजोन सूर्य के हानिकारक पराबैंगनी विकिरण का बड़ा भाग अवशोषित करती है। धरातल के पास ओजोन प्रदूषक हो सकती है।"
+        "explanation": "यह सूर्य की हानिकारक पराबैंगनी किरणों को सोखकर जीवों की रक्षा करती है।"
       },
       "pa": {
-        "stem": "ਹਾਨੀਕਾਰਕ ਪਰਾਬੈਂਗਣੀ ਕਿਰਨਾਂ ਤੋਂ ਧਰਤੀ ਦੀ ਰੱਖਿਆ ਕਰਨ ਵਾਲੀ ਜ਼ਿਆਦਾਤਰ ਓਜ਼ੋਨ ਕਿੱਥੇ ਹੈ?",
+        "stem": "ਓਜ਼ੋਨ ਪਰਤ ਵਾਯੂਮੰਡਲ ਦੀ ਕਿਹੜੀ ਪਰਤ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਸਮਤਾਪ ਮੰਡਲ",
-          "ਖੋਭ ਮੰਡਲ",
-          "ਮੱਧ ਮੰਡਲ",
-          "ਬਾਹਰੀ ਮੰਡਲ"
+          "ਸਟ੍ਰੈਟੋਸਫੀਅਰ",
+          "ਟਰੋਪੋਸਫੀਅਰ",
+          "ਮੈਸੋਸਫੀਅਰ",
+          "ਐਕਸੋਸਫੀਅਰ"
         ],
-        "explanation": "ਸਮਤਾਪ ਮੰਡਲ ਦੀ ਓਜ਼ੋਨ ਸੂਰਜ ਦੀਆਂ ਹਾਨੀਕਾਰਕ ਪਰਾਬੈਂਗਣੀ ਕਿਰਨਾਂ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਸੋਖ ਲੈਂਦੀ ਹੈ। ਧਰਤੀ ਨੇੜੇ ਓਜ਼ੋਨ ਪ੍ਰਦੂਸ਼ਕ ਹੋ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਸੂਰਜ ਦੀਆਂ ਨੁਕਸਾਨਦੇਹ ਪਰਾਬੈਂਗਣੀ ਕਿਰਨਾਂ ਨੂੰ ਸੋਖ ਕੇ ਜੀਵਾਂ ਦੀ ਰੱਖਿਆ ਕਰਦੀ ਹੈ।"
       }
     }
   },
@@ -262,34 +262,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Why does temperature generally rise with height in the stratosphere?",
+        "stem": "Why does temperature rise with height in the stratosphere?",
         "options": [
-          "Ozone absorbs ultraviolet radiation",
-          "Pressure increases with height",
-          "Cloud droplets release heat throughout the layer",
-          "The layer is heated mainly by contact with the ground"
+          "Ozone absorbs ultraviolet rays",
+          "Air pressure increases with height",
+          "Clouds give out heat",
+          "It is closer to the Earth's surface"
         ],
-        "explanation": "Absorption of ultraviolet radiation warms the ozone-rich stratosphere. This differs from the usual decrease of temperature with height in the troposphere."
+        "explanation": "Ozone takes in the Sun's ultraviolet energy and warms the air around it."
       },
       "hi": {
-        "stem": "समतापमंडल में ऊँचाई के साथ तापमान सामान्यतः क्यों बढ़ता है?",
+        "stem": "समतापमंडल में ऊँचाई के साथ तापमान क्यों बढ़ता है?",
         "options": [
-          "ओजोन पराबैंगनी विकिरण अवशोषित करती है",
-          "ऊँचाई के साथ दाब बढ़ता है",
-          "पूरी परत में बादलों की बूँदें ऊष्मा छोड़ती हैं",
-          "परत मुख्यतः धरातल के संपर्क से गर्म होती है"
+          "ओज़ोन पराबैंगनी किरणें सोखती है",
+          "ऊँचाई के साथ वायुदाब बढ़ता है",
+          "बादल गर्मी छोड़ते हैं",
+          "यह पृथ्वी की सतह के अधिक पास है"
         ],
-        "explanation": "पराबैंगनी विकिरण के अवशोषण से ओजोनयुक्त समतापमंडल गर्म होता है। क्षोभमंडल में सामान्यतः ऊँचाई के साथ तापमान घटता है।"
+        "explanation": "ओज़ोन सूर्य की पराबैंगनी ऊर्जा सोखकर आसपास की वायु को गर्म करती है।"
       },
       "pa": {
-        "stem": "ਸਮਤਾਪ ਮੰਡਲ ਵਿੱਚ ਉਚਾਈ ਨਾਲ ਤਾਪਮਾਨ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਉਂ ਵਧਦਾ ਹੈ?",
+        "stem": "ਸਟ੍ਰੈਟੋਸਫੀਅਰ ਵਿੱਚ ਉਚਾਈ ਨਾਲ ਤਾਪਮਾਨ ਕਿਉਂ ਵਧਦਾ ਹੈ?",
         "options": [
-          "ਓਜ਼ੋਨ ਪਰਾਬੈਂਗਣੀ ਕਿਰਨਾਂ ਨੂੰ ਸੋਖਦੀ ਹੈ",
-          "ਉਚਾਈ ਨਾਲ ਦਬਾਅ ਵਧਦਾ ਹੈ",
-          "ਪੂਰੀ ਪਰਤ ਵਿੱਚ ਬੱਦਲਾਂ ਦੀਆਂ ਬੂੰਦਾਂ ਗਰਮੀ ਛੱਡਦੀਆਂ ਹਨ",
-          "ਪਰਤ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਧਰਤੀ ਦੇ ਸੰਪਰਕ ਨਾਲ ਗਰਮ ਹੁੰਦੀ ਹੈ"
+          "ਓਜ਼ੋਨ ਪਰਾਬੈਂਗਣੀ ਕਿਰਨਾਂ ਸੋਖਦੀ ਹੈ",
+          "ਉਚਾਈ ਨਾਲ ਹਵਾ ਦਾ ਦਬਾਅ ਵਧਦਾ ਹੈ",
+          "ਬੱਦਲ ਗਰਮੀ ਛੱਡਦੇ ਹਨ",
+          "ਇਹ ਧਰਤੀ ਦੀ ਸਤਹ ਦੇ ਵੱਧ ਨੇੜੇ ਹੈ"
         ],
-        "explanation": "ਪਰਾਬੈਂਗਣੀ ਕਿਰਨਾਂ ਸੋਖਣ ਨਾਲ ਓਜ਼ੋਨ ਵਾਲਾ ਸਮਤਾਪ ਮੰਡਲ ਗਰਮ ਹੁੰਦਾ ਹੈ। ਖੋਭ ਮੰਡਲ ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਉਚਾਈ ਨਾਲ ਤਾਪਮਾਨ ਘਟਦਾ ਹੈ।"
+        "explanation": "ਓਜ਼ੋਨ ਸੂਰਜ ਦੀ ਪਰਾਬੈਂਗਣੀ ਊਰਜਾ ਸੋਖ ਕੇ ਆਲੇ-ਦੁਆਲੇ ਦੀ ਹਵਾ ਨੂੰ ਗਰਮ ਕਰਦੀ ਹੈ।"
       }
     }
   },
@@ -299,39 +299,39 @@
     "objective": "tropopause-depth",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-ATM-009A"
+      "NCERT-XI-ATMOSPHERE"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Why is the tropopause generally higher over the equator than over the poles?",
+        "stem": "Where is the troposphere thickest?",
         "options": [
-          "Heating and convection",
-          "Surface air pressure",
-          "Polar easterlies",
-          "Cooling by snow cover"
+          "Over the Equator",
+          "Over the North Pole",
+          "Over the South Pole",
+          "Over the Arctic Circle"
         ],
-        "explanation": "Strong tropical heating supports deeper convection and a thicker troposphere. Its upper boundary is therefore generally higher in the tropics."
+        "explanation": "It is about 18 km high over the Equator and about 8 km over the poles, because hot air rises higher at the Equator."
       },
       "hi": {
-        "stem": "भूमध्य रेखा पर क्षोभसीमा ध्रुवों की तुलना में सामान्यतः अधिक ऊँची क्यों होती है?",
+        "stem": "क्षोभमंडल सबसे अधिक मोटा कहाँ है?",
         "options": [
-          "अधिक ऊष्मन और संवहन",
-          "अधिक धरातलीय वायुदाब",
-          "ध्रुवीय पूर्वी पवनें",
-          "हिमावरण से अधिक शीतलन"
+          "भूमध्य रेखा पर",
+          "उत्तरी ध्रुव पर",
+          "दक्षिणी ध्रुव पर",
+          "आर्कटिक वृत्त पर"
         ],
-        "explanation": "उष्णकटिबंधीय ऊष्मन से संवहन अधिक ऊँचाई तक होता है और क्षोभमंडल अधिक मोटा रहता है। इसलिए उसकी ऊपरी सीमा भी अधिक ऊँची होती है।"
+        "explanation": "इसकी ऊँचाई भूमध्य रेखा पर लगभग 18 किमी और ध्रुवों पर लगभग 8 किमी है, क्योंकि भूमध्य रेखा पर गर्म वायु अधिक ऊपर उठती है।"
       },
       "pa": {
-        "stem": "ਭੂਮੱਧ ਰੇਖਾ ਉੱਤੇ ਖੋਭ ਸੀਮਾ ਧਰੁਵਾਂ ਨਾਲੋਂ ਆਮ ਤੌਰ ਉੱਤੇ ਵੱਧ ਉੱਚੀ ਕਿਉਂ ਹੁੰਦੀ ਹੈ?",
+        "stem": "ਟਰੋਪੋਸਫੀਅਰ ਸਭ ਤੋਂ ਵੱਧ ਮੋਟਾ ਕਿੱਥੇ ਹੈ?",
         "options": [
-          "ਵੱਧ ਗਰਮੀ ਅਤੇ ਸੰਵਹਨ",
-          "ਵੱਧ ਸਤਹੀ ਹਵਾ ਦਾ ਦਬਾਅ",
-          "ਧਰੁਵੀ ਪੂਰਬੀ ਹਵਾਵਾਂ",
-          "ਬਰਫ਼ ਦੀ ਪਰਤ ਨਾਲ ਵੱਧ ਠੰਢਕ"
+          "ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ",
+          "ਉੱਤਰੀ ਧਰੁਵ ਉੱਤੇ",
+          "ਦੱਖਣੀ ਧਰੁਵ ਉੱਤੇ",
+          "ਆਰਕਟਿਕ ਚੱਕਰ ਉੱਤੇ"
         ],
-        "explanation": "ਖੰਡੀ ਖੇਤਰਾਂ ਵਿੱਚ ਵੱਧ ਗਰਮੀ ਨਾਲ ਸੰਵਹਨ ਵੱਧ ਉਚਾਈ ਤੱਕ ਹੁੰਦਾ ਹੈ ਅਤੇ ਖੋਭ ਮੰਡਲ ਮੋਟਾ ਰਹਿੰਦਾ ਹੈ। ਇਸ ਲਈ ਉਸ ਦੀ ਉੱਪਰਲੀ ਹੱਦ ਵੀ ਉੱਚੀ ਹੁੰਦੀ ਹੈ।"
+        "explanation": "ਇਸ ਦੀ ਉਚਾਈ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਲਗਭਗ 18 ਕਿਲੋਮੀਟਰ ਅਤੇ ਧਰੁਵਾਂ ਉੱਤੇ ਲਗਭਗ 8 ਕਿਲੋਮੀਟਰ ਹੈ, ਕਿਉਂਕਿ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਗਰਮ ਹਵਾ ਵੱਧ ਉੱਪਰ ਉੱਠਦੀ ਹੈ।"
       }
     }
   },
@@ -346,34 +346,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "The solar radiation received by Earth is called:",
+        "stem": "The solar energy received by the Earth is called:",
         "options": [
-          "Incoming solar radiation",
-          "Outgoing terrestrial radiation",
-          "Heat transferred by ocean currents",
-          "Heat released from Earth's interior"
+          "Insolation",
+          "Albedo",
+          "Conduction",
+          "Terrestrial radiation"
         ],
-        "explanation": "Insolation is the solar energy reaching Earth. The energy emitted by Earth is termed terrestrial radiation."
+        "explanation": "Albedo is the part of sunlight that a surface reflects."
       },
       "hi": {
-        "stem": "पृथ्वी को मिलने वाले सौर विकिरण को क्या कहते हैं?",
+        "stem": "पृथ्वी को मिलने वाली सौर ऊर्जा को क्या कहते हैं?",
         "options": [
-          "आने वाला सौर विकिरण",
-          "बाहर जाने वाला पार्थिव विकिरण",
-          "महासागरीय धाराओं द्वारा ऊष्मा का स्थानांतरण",
-          "पृथ्वी के भीतर से निकली ऊष्मा"
+          "सूर्यातप",
+          "एल्बिडो",
+          "चालन",
+          "पार्थिव विकिरण"
         ],
-        "explanation": "पृथ्वी तक पहुँचने वाली सौर ऊर्जा सूर्यातप है। पृथ्वी द्वारा उत्सर्जित ऊर्जा पार्थिव विकिरण कहलाती है।"
+        "explanation": "सतह जितना सूर्य प्रकाश लौटाती है, उसे एल्बिडो कहते हैं।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਨੂੰ ਮਿਲਣ ਵਾਲੇ ਸੂਰਜੀ ਵਿਕਿਰਨ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਧਰਤੀ ਨੂੰ ਮਿਲਣ ਵਾਲੀ ਸੂਰਜੀ ਊਰਜਾ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਆਉਣ ਵਾਲਾ ਸੂਰਜੀ ਵਿਕਿਰਨ",
-          "ਬਾਹਰ ਜਾਣ ਵਾਲਾ ਧਰਤੀ ਦਾ ਵਿਕਿਰਨ",
-          "ਸਮੁੰਦਰੀ ਧਾਰਾਵਾਂ ਰਾਹੀਂ ਗਰਮੀ ਦਾ ਤਬਾਦਲਾ",
-          "ਧਰਤੀ ਦੇ ਅੰਦਰੋਂ ਨਿਕਲਦੀ ਗਰਮੀ"
+          "ਸੂਰਜੀ ਤਾਪ",
+          "ਐਲਬੀਡੋ",
+          "ਚਾਲਨ",
+          "ਧਰਤੀ ਦਾ ਵਿਕਿਰਨ"
         ],
-        "explanation": "ਧਰਤੀ ਤੱਕ ਪਹੁੰਚਦੀ ਸੂਰਜੀ ਊਰਜਾ ਸੂਰਜੀ ਤਾਪ ਹੈ। ਧਰਤੀ ਵੱਲੋਂ ਛੱਡੀ ਊਰਜਾ ਨੂੰ ਧਰਤੀ ਦਾ ਵਿਕਿਰਨ ਕਹਿੰਦੇ ਹਨ।"
+        "explanation": "ਸਤਹ ਜਿੰਨੀ ਸੂਰਜੀ ਰੌਸ਼ਨੀ ਮੋੜਦੀ ਹੈ, ਉਸ ਨੂੰ ਐਲਬੀਡੋ ਕਹਿੰਦੇ ਹਨ।"
       }
     }
   },
@@ -388,83 +388,83 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which surface generally reflects the greatest proportion of incoming sunlight?",
+        "stem": "Which of the following reflects the most sunlight?",
         "options": [
           "Fresh snow",
-          "Dark moist soil",
-          "Dense forest",
-          "Open ocean under a high Sun"
+          "Forest",
+          "Black soil",
+          "Ocean water"
         ],
-        "explanation": "Fresh snow has a high albedo, so it reflects much of the incoming sunlight. Dark surfaces usually absorb a larger share."
+        "explanation": "Fresh snow has the highest albedo. It reflects about 80 to 90% of sunlight."
       },
       "hi": {
-        "stem": "कौन-सी सतह सामान्यतः आने वाले सूर्यप्रकाश का सबसे अधिक भाग परावर्तित करती है?",
+        "stem": "निम्नलिखित में से कौन सूर्य के प्रकाश को सबसे अधिक लौटाता है?",
         "options": [
-          "ताजा हिम",
-          "गहरी नम मिट्टी",
-          "घना वन",
-          "ऊँचे सूर्य के नीचे खुला महासागर"
+          "ताज़ी बर्फ़",
+          "वन",
+          "काली मिट्टी",
+          "महासागर का जल"
         ],
-        "explanation": "ताजा हिम का ऐल्बीडो अधिक है, इसलिए वह बहुत-सा सूर्यप्रकाश परावर्तित करता है। गहरी सतहें सामान्यतः अधिक ऊर्जा सोखती हैं।"
+        "explanation": "ताज़ी बर्फ़ का एल्बिडो सबसे अधिक है। यह लगभग 80 से 90% सूर्य प्रकाश लौटाती है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਸਤਹ ਆਮ ਤੌਰ ਉੱਤੇ ਆਉਂਦੀ ਧੁੱਪ ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਹਿੱਸਾ ਮੋੜ ਦਿੰਦੀ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਚੀਜ਼ ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਨੂੰ ਸਭ ਤੋਂ ਵੱਧ ਮੋੜਦੀ ਹੈ?",
         "options": [
           "ਤਾਜ਼ੀ ਬਰਫ਼",
-          "ਗੂੜ੍ਹੀ ਗਿੱਲੀ ਮਿੱਟੀ",
-          "ਸੰਘਣਾ ਜੰਗਲ",
-          "ਉੱਚੇ ਸੂਰਜ ਹੇਠਾਂ ਖੁੱਲ੍ਹਾ ਸਮੁੰਦਰ"
+          "ਜੰਗਲ",
+          "ਕਾਲੀ ਮਿੱਟੀ",
+          "ਮਹਾਂਸਾਗਰ ਦਾ ਪਾਣੀ"
         ],
-        "explanation": "ਤਾਜ਼ੀ ਬਰਫ਼ ਦਾ ਅਲਬੀਡੋ ਵੱਧ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਉਹ ਬਹੁਤ ਸਾਰੀ ਧੁੱਪ ਮੋੜ ਦਿੰਦੀ ਹੈ। ਗੂੜ੍ਹੀਆਂ ਸਤਹਾਂ ਆਮ ਤੌਰ ਉੱਤੇ ਵੱਧ ਊਰਜਾ ਸੋਖਦੀਆਂ ਹਨ।"
+        "explanation": "ਤਾਜ਼ੀ ਬਰਫ਼ ਦਾ ਐਲਬੀਡੋ ਸਭ ਤੋਂ ਵੱਧ ਹੈ। ਇਹ ਲਗਭਗ 80 ਤੋਂ 90% ਸੂਰਜੀ ਰੌਸ਼ਨੀ ਮੋੜਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP009-Q011",
     "cpId": "WGE-001-CP009",
-    "objective": "terrestrial-radiation",
+    "objective": "mesosphere-meteors",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-ATM-009B"
+      "NCERT-XI-ATMOSPHERE"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Earth's surface emits most of its thermal radiation in which form?",
+        "stem": "Most meteors burn up in which layer of the atmosphere?",
         "options": [
-          "Long-wave infrared",
-          "Short-wave ultraviolet",
-          "Visible blue light",
-          "X-rays"
+          "Mesosphere",
+          "Troposphere",
+          "Stratosphere",
+          "Exosphere"
         ],
-        "explanation": "At ordinary surface temperatures, Earth emits mainly infrared radiation. This has a longer wavelength than most incoming solar energy."
+        "explanation": "They burn because of friction with air and are seen as shooting stars."
       },
       "hi": {
-        "stem": "पृथ्वी की सतह अपना अधिकांश तापीय विकिरण किस रूप में छोड़ती है?",
+        "stem": "अधिकतर उल्काएँ वायुमंडल की किस परत में जल जाती हैं?",
         "options": [
-          "दीर्घतरंग अवरक्त",
-          "लघुतरंग पराबैंगनी",
-          "दृश्य नीला प्रकाश",
-          "एक्स-किरणें"
+          "मध्यमंडल",
+          "क्षोभमंडल",
+          "समतापमंडल",
+          "बहिर्मंडल"
         ],
-        "explanation": "सामान्य सतही तापमान पर पृथ्वी मुख्यतः अवरक्त विकिरण छोड़ती है। इसकी तरंगदैर्घ्य अधिकांश आने वाली सौर ऊर्जा से अधिक होती है।"
+        "explanation": "वायु के घर्षण से जलने पर ये टूटते तारे जैसी दिखती हैं।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦੀ ਸਤਹ ਆਪਣਾ ਜ਼ਿਆਦਾਤਰ ਤਾਪੀ ਵਿਕਿਰਨ ਕਿਸ ਰੂਪ ਵਿੱਚ ਛੱਡਦੀ ਹੈ?",
+        "stem": "ਜ਼ਿਆਦਾਤਰ ਉਲਕਾਵਾਂ ਵਾਯੂਮੰਡਲ ਦੀ ਕਿਹੜੀ ਪਰਤ ਵਿੱਚ ਸੜ ਜਾਂਦੀਆਂ ਹਨ?",
         "options": [
-          "ਲੰਮੀ ਤਰੰਗ ਵਾਲਾ ਅਵਰਕਤ",
-          "ਛੋਟੀ ਤਰੰਗ ਵਾਲਾ ਪਰਾਬੈਂਗਣੀ",
-          "ਦਿਸਣ ਵਾਲੀ ਨੀਲੀ ਰੋਸ਼ਨੀ",
-          "ਐਕਸ-ਕਿਰਨਾਂ"
+          "ਮੈਸੋਸਫੀਅਰ",
+          "ਟਰੋਪੋਸਫੀਅਰ",
+          "ਸਟ੍ਰੈਟੋਸਫੀਅਰ",
+          "ਐਕਸੋਸਫੀਅਰ"
         ],
-        "explanation": "ਆਮ ਸਤਹੀ ਤਾਪਮਾਨ ਉੱਤੇ ਧਰਤੀ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਅਵਰਕਤ ਵਿਕਿਰਨ ਛੱਡਦੀ ਹੈ। ਇਸ ਦੀ ਤਰੰਗ-ਲੰਬਾਈ ਜ਼ਿਆਦਾਤਰ ਆਉਂਦੀ ਸੂਰਜੀ ਊਰਜਾ ਨਾਲੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ।"
+        "explanation": "ਹਵਾ ਦੀ ਰਗੜ ਨਾਲ ਸੜਨ ’ਤੇ ਇਹ ਟੁੱਟਦੇ ਤਾਰੇ ਵਰਗੀਆਂ ਦਿਸਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP009-Q012",
     "cpId": "WGE-001-CP009",
-    "objective": "greenhouse-mechanism",
+    "objective": "not-greenhouse-gas",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-009B"
@@ -472,41 +472,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which radiation do greenhouse gases absorb and re-emit to warm the lower atmosphere?",
+        "stem": "Which of the following is NOT a greenhouse gas?",
         "options": [
-          "Outgoing infrared radiation",
-          "Only incoming ultraviolet radiation",
-          "Only visible sunlight",
-          "Radio waves from the ground"
+          "Nitrogen",
+          "Carbon dioxide",
+          "Methane",
+          "Water vapour"
         ],
-        "explanation": "Greenhouse gases interact with infrared radiation emitted by Earth. Their emission includes radiation directed back towards the surface."
+        "explanation": "Greenhouse gases absorb heat given out by the Earth and keep the air warm. Nitrogen does not."
       },
       "hi": {
-        "stem": "निचले वायुमंडल को गर्म करने के लिए ग्रीनहाउस गैसें किस विकिरण को सोखकर फिर उत्सर्जित करती हैं?",
+        "stem": "निम्नलिखित में से कौन-सी ग्रीनहाउस गैस नहीं है?",
         "options": [
-          "बाहर जाने वाला अवरक्त विकिरण",
-          "केवल आने वाला पराबैंगनी विकिरण",
-          "केवल दृश्य सूर्यप्रकाश",
-          "धरातल की रेडियो तरंगें"
+          "नाइट्रोजन",
+          "कार्बन डाइऑक्साइड",
+          "मीथेन",
+          "जलवाष्प"
         ],
-        "explanation": "ग्रीनहाउस गैसें पृथ्वी से निकलने वाले अवरक्त विकिरण को सोखती और छोड़ती हैं। उत्सर्जित ऊर्जा का कुछ भाग सतह की ओर भी जाता है।"
+        "explanation": "ग्रीनहाउस गैसें पृथ्वी से निकली गर्मी सोखकर वायु को गर्म रखती हैं। नाइट्रोजन ऐसा नहीं करती।"
       },
       "pa": {
-        "stem": "ਹੇਠਲੇ ਵਾਯੂਮੰਡਲ ਨੂੰ ਗਰਮ ਕਰਨ ਲਈ ਗ੍ਰੀਨਹਾਊਸ ਗੈਸਾਂ ਕਿਹੜਾ ਵਿਕਿਰਨ ਸੋਖ ਕੇ ਮੁੜ ਛੱਡਦੀਆਂ ਹਨ?",
+        "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਗ੍ਰੀਨਹਾਊਸ ਗੈਸ ਨਹੀਂ ਹੈ?",
         "options": [
-          "ਬਾਹਰ ਜਾਣ ਵਾਲਾ ਅਵਰਕਤ ਵਿਕਿਰਨ",
-          "ਸਿਰਫ਼ ਆਉਣ ਵਾਲਾ ਪਰਾਬੈਂਗਣੀ ਵਿਕਿਰਨ",
-          "ਸਿਰਫ਼ ਦਿਸਣ ਵਾਲੀ ਧੁੱਪ",
-          "ਧਰਤੀ ਦੀਆਂ ਰੇਡੀਓ ਤਰੰਗਾਂ"
+          "ਨਾਈਟ੍ਰੋਜਨ",
+          "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ",
+          "ਮੀਥੇਨ",
+          "ਜਲ-ਵਾਸ਼ਪ"
         ],
-        "explanation": "ਗ੍ਰੀਨਹਾਊਸ ਗੈਸਾਂ ਧਰਤੀ ਤੋਂ ਨਿਕਲਦਾ ਅਵਰਕਤ ਵਿਕਿਰਨ ਸੋਖਦੀਆਂ ਅਤੇ ਛੱਡਦੀਆਂ ਹਨ। ਛੱਡੀ ਊਰਜਾ ਦਾ ਕੁਝ ਹਿੱਸਾ ਸਤਹ ਵੱਲ ਵੀ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਗ੍ਰੀਨਹਾਊਸ ਗੈਸਾਂ ਧਰਤੀ ਤੋਂ ਨਿਕਲੀ ਗਰਮੀ ਸੋਖ ਕੇ ਹਵਾ ਨੂੰ ਗਰਮ ਰੱਖਦੀਆਂ ਹਨ। ਨਾਈਟ੍ਰੋਜਨ ਅਜਿਹਾ ਨਹੀਂ ਕਰਦੀ।"
       }
     }
   },
   {
     "id": "WGE-001-CP009-Q013",
     "cpId": "WGE-001-CP009",
-    "objective": "conduction-contact",
+    "objective": "atmosphere-heat-source",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-009B"
@@ -514,34 +514,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Air touching a warm ground surface gains heat directly through:",
+        "stem": "The lower atmosphere is heated mainly by:",
         "options": [
-          "Conduction",
-          "Advection",
-          "Condensation",
-          "Reflection"
+          "Heat given out by the Earth's surface",
+          "Direct rays of the Sun",
+          "Heat from volcanoes",
+          "Light from the Moon"
         ],
-        "explanation": "Conduction transfers heat through direct contact. It warms the thin layer of air touching the ground before other processes redistribute that heat."
+        "explanation": "Sunlight first heats the ground. The ground then heats the air from below."
       },
       "hi": {
-        "stem": "गर्म धरातल के संपर्क में आने वाली वायु सीधे किस प्रक्रिया से ऊष्मा पाती है?",
+        "stem": "निचला वायुमंडल मुख्यतः किससे गर्म होता है?",
         "options": [
-          "चालन",
-          "अभिवहन",
-          "संघनन",
-          "परावर्तन"
+          "पृथ्वी की सतह से निकली गर्मी से",
+          "सूर्य की सीधी किरणों से",
+          "ज्वालामुखी की गर्मी से",
+          "चंद्रमा के प्रकाश से"
         ],
-        "explanation": "चालन में सीधे संपर्क से ऊष्मा का स्थानांतरण होता है। धरातल से लगी वायु पहले गर्म होती है, फिर अन्य प्रक्रियाएँ ऊष्मा को फैलाती हैं।"
+        "explanation": "सूर्य का प्रकाश पहले ज़मीन को गर्म करता है। फिर ज़मीन नीचे से वायु को गर्म करती है।"
       },
       "pa": {
-        "stem": "ਗਰਮ ਧਰਤੀ ਨੂੰ ਛੂੰਹਦੀ ਹਵਾ ਸਿੱਧੇ ਤੌਰ ਉੱਤੇ ਕਿਸ ਪ੍ਰਕਿਰਿਆ ਨਾਲ ਗਰਮੀ ਲੈਂਦੀ ਹੈ?",
+        "stem": "ਹੇਠਲਾ ਵਾਯੂਮੰਡਲ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਸ ਨਾਲ ਗਰਮ ਹੁੰਦਾ ਹੈ?",
         "options": [
-          "ਚਾਲਨ",
-          "ਅਭਿਵਹਨ",
-          "ਸੰਘਣਨ",
-          "ਪਰਾਵਰਤਨ"
+          "ਧਰਤੀ ਦੀ ਸਤਹ ਤੋਂ ਨਿਕਲੀ ਗਰਮੀ ਨਾਲ",
+          "ਸੂਰਜ ਦੀਆਂ ਸਿੱਧੀਆਂ ਕਿਰਨਾਂ ਨਾਲ",
+          "ਜਵਾਲਾਮੁਖੀ ਦੀ ਗਰਮੀ ਨਾਲ",
+          "ਚੰਦਰਮਾ ਦੀ ਰੌਸ਼ਨੀ ਨਾਲ"
         ],
-        "explanation": "ਚਾਲਨ ਵਿੱਚ ਸਿੱਧੇ ਸੰਪਰਕ ਨਾਲ ਗਰਮੀ ਦਾ ਤਬਾਦਲਾ ਹੁੰਦਾ ਹੈ। ਧਰਤੀ ਨਾਲ ਲੱਗੀ ਹਵਾ ਪਹਿਲਾਂ ਗਰਮ ਹੁੰਦੀ ਹੈ, ਫਿਰ ਹੋਰ ਪ੍ਰਕਿਰਿਆਵਾਂ ਗਰਮੀ ਫੈਲਾਉਂਦੀਆਂ ਹਨ।"
+        "explanation": "ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਪਹਿਲਾਂ ਜ਼ਮੀਨ ਨੂੰ ਗਰਮ ਕਰਦੀ ਹੈ। ਫਿਰ ਜ਼ਮੀਨ ਹੇਠੋਂ ਹਵਾ ਨੂੰ ਗਰਮ ਕਰਦੀ ਹੈ।"
       }
     }
   },
@@ -556,76 +556,76 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Horizontal movement of warm air into a cooler region transfers heat by:",
+        "stem": "The transfer of heat by the horizontal movement of air is called:",
         "options": [
           "Advection",
+          "Convection",
           "Conduction",
-          "Reflection",
-          "Sublimation"
+          "Radiation"
         ],
-        "explanation": "Advection is horizontal transport by moving air. Convection usually refers to vertical movement in this geographical context."
+        "explanation": "Convection is the transfer of heat by the vertical movement of air."
       },
       "hi": {
-        "stem": "गर्म वायु के क्षैतिज रूप से ठंडे क्षेत्र में जाने पर ऊष्मा का स्थानांतरण किससे होता है?",
+        "stem": "वायु की क्षैतिज गति से गर्मी के स्थानांतरण को क्या कहते हैं?",
         "options": [
           "अभिवहन",
+          "संवहन",
           "चालन",
-          "परावर्तन",
-          "ऊर्ध्वपातन"
+          "विकिरण"
         ],
-        "explanation": "अभिवहन में चलती वायु क्षैतिज दिशा में ऊष्मा ले जाती है। भौगोलिक संदर्भ में संवहन सामान्यतः ऊर्ध्वाधर गति है।"
+        "explanation": "संवहन में गर्मी वायु की ऊर्ध्वाधर गति से जाती है।"
       },
       "pa": {
-        "stem": "ਗਰਮ ਹਵਾ ਦੇ ਖਿਤਿਜੀ ਤੌਰ ਉੱਤੇ ਠੰਢੇ ਖੇਤਰ ਵਿੱਚ ਜਾਣ ਨਾਲ ਗਰਮੀ ਦਾ ਤਬਾਦਲਾ ਕਿਸ ਰਾਹੀਂ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਹਵਾ ਦੀ ਲੇਟਵੀਂ ਗਤੀ ਨਾਲ ਗਰਮੀ ਦੇ ਇੱਕ ਥਾਂ ਤੋਂ ਦੂਜੀ ਥਾਂ ਜਾਣ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਅਭਿਵਹਨ",
+          "ਅਭਿਵਹਿਣ",
+          "ਸੰਵਹਿਣ",
           "ਚਾਲਨ",
-          "ਪਰਾਵਰਤਨ",
-          "ਉਰਧਵਪਾਤਨ"
+          "ਵਿਕਿਰਨ"
         ],
-        "explanation": "ਅਭਿਵਹਨ ਵਿੱਚ ਚੱਲਦੀ ਹਵਾ ਗਰਮੀ ਨੂੰ ਖਿਤਿਜੀ ਦਿਸ਼ਾ ਵਿੱਚ ਲੈ ਜਾਂਦੀ ਹੈ। ਭੂਗੋਲ ਵਿੱਚ ਸੰਵਹਨ ਆਮ ਤੌਰ ਉੱਤੇ ਉੱਪਰ-ਹੇਠਾਂ ਦੀ ਗਤੀ ਹੈ।"
+        "explanation": "ਸੰਵਹਿਣ ਵਿੱਚ ਗਰਮੀ ਹਵਾ ਦੇ ਉੱਪਰ-ਹੇਠਾਂ ਚੱਲਣ ਨਾਲ ਜਾਂਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP009-Q015",
     "cpId": "WGE-001-CP009",
-    "objective": "altitude-calculation",
+    "objective": "atmosphere-mass-height",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-ATM-009B"
+      "NCERT-XI-ATMOSPHERE"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A mountain station records 25°C. If temperature falls by 6.5°C per kilometre, what temperature is expected 2 km higher?",
+        "stem": "About 99% of the mass of the atmosphere lies within what height above the Earth?",
         "options": [
-          "12°C",
-          "18.5°C",
-          "13°C",
-          "38°C"
+          "32 km",
+          "8 km",
+          "100 km",
+          "400 km"
         ],
-        "explanation": "Temperature fall = 6.5 × 2 = 13°C. The expected temperature is 25 − 13 = 12°C; this uses the stated uniform lapse rate."
+        "explanation": "Gravity holds most of the air close to the Earth's surface."
       },
       "hi": {
-        "stem": "पहाड़ी की एक वेधशाला में तापमान २५ डिग्री सेल्सियस है। यदि ऊँचाई के साथ तापमान प्रति किमी ६.५ डिग्री घटे, तो २ किमी ऊपर कितना तापमान होगा?",
+        "stem": "वायुमंडल के द्रव्यमान का लगभग 99% भाग पृथ्वी से कितनी ऊँचाई तक है?",
         "options": [
-          "12 डिग्री सेल्सियस",
-          "18.5 डिग्री सेल्सियस",
-          "13 डिग्री सेल्सियस",
-          "38 डिग्री सेल्सियस"
+          "32 किमी",
+          "8 किमी",
+          "100 किमी",
+          "400 किमी"
         ],
-        "explanation": "तापमान में कमी = ६.५ × २ = १३ डिग्री सेल्सियस। अपेक्षित तापमान = २५ − १३ = १२ डिग्री सेल्सियस; यहाँ दी गई समान तापह्रास दर लागू है।"
+        "explanation": "गुरुत्वाकर्षण अधिकतर वायु को पृथ्वी की सतह के पास रखता है।"
       },
       "pa": {
-        "stem": "ਪਹਾੜੀ ਦੀ ਇੱਕ ਥਾਂ ਉੱਤੇ ਤਾਪਮਾਨ ੨੫ ਡਿਗਰੀ ਸੈਲਸੀਅਸ ਹੈ। ਜੇ ਉਚਾਈ ਨਾਲ ਤਾਪਮਾਨ ਹਰ ਕਿਲੋਮੀਟਰ ੬.੫ ਡਿਗਰੀ ਘਟੇ, ਤਾਂ ੨ ਕਿਮੀ ਉੱਪਰ ਤਾਪਮਾਨ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+        "stem": "ਵਾਯੂਮੰਡਲ ਦੇ ਪੁੰਜ ਦਾ ਲਗਭਗ 99% ਹਿੱਸਾ ਧਰਤੀ ਤੋਂ ਕਿੰਨੀ ਉਚਾਈ ਤੱਕ ਹੈ?",
         "options": [
-          "12°ਸੈ.",
-          "18.5°ਸੈ.",
-          "13°ਸੈ.",
-          "38°ਸੈ."
+          "32 ਕਿਲੋਮੀਟਰ",
+          "8 ਕਿਲੋਮੀਟਰ",
+          "100 ਕਿਲੋਮੀਟਰ",
+          "400 ਕਿਲੋਮੀਟਰ"
         ],
-        "explanation": "ਤਾਪਮਾਨ ਵਿੱਚ ਕਮੀ = 6.5 × 2 = 13°ਸੈ.। ਇਸ ਲਈ ਤਾਪਮਾਨ = 25 − 13 = 12°ਸੈ.; ਇੱਥੇ ਦਿੱਤੀ ਇੱਕਸਾਰ ਦਰ ਵਰਤੀ ਗਈ ਹੈ।"
+        "explanation": "ਗੁਰੂਤਾ ਖਿੱਚ ਜ਼ਿਆਦਾਤਰ ਹਵਾ ਨੂੰ ਧਰਤੀ ਦੀ ਸਤਹ ਨੇੜੇ ਰੱਖਦੀ ਹੈ।"
       }
     }
   },
@@ -640,34 +640,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "During a temperature inversion, the temperature in a layer:",
+        "stem": "When temperature increases with height instead of decreasing, it is called:",
         "options": [
-          "Increases with height through a layer",
-          "Decreases with height through a layer",
-          "Remains uniform from day to night at every altitude",
-          "Changes in step with longitude"
+          "Temperature inversion",
+          "Normal lapse rate",
+          "Insolation",
+          "Condensation"
         ],
-        "explanation": "An inversion reverses the usual tropospheric temperature decrease with height. Warmer air then overlies cooler air."
+        "explanation": "Cold air stays near the ground and warm air lies above it."
       },
       "hi": {
-        "stem": "तापमान प्रतिलोमन के दौरान किसी वायुमंडलीय परत में तापमान:",
+        "stem": "ऊँचाई के साथ तापमान घटने के बजाय बढ़े, तो उसे क्या कहते हैं?",
         "options": [
-          "एक परत में ऊँचाई के साथ तापमान बढ़ता है",
-          "एक परत में ऊँचाई के साथ तापमान घटता है",
-          "हर ऊँचाई पर दिन-रात तापमान समान रहता है",
-          "देशांतर के साथ तापमान बदलता है"
+          "ताप व्युत्क्रमण",
+          "सामान्य ताप ह्रास",
+          "सूर्यातप",
+          "संघनन"
         ],
-        "explanation": "प्रतिलोमन में ऊँचाई के साथ तापमान घटने का सामान्य क्षोभमंडलीय क्रम उलट जाता है। ठंडी वायु के ऊपर गर्म वायु रहती है।"
+        "explanation": "इसमें ठंडी वायु ज़मीन के पास और गर्म वायु उसके ऊपर रहती है।"
       },
       "pa": {
-        "stem": "ਤਾਪਮਾਨ ਦੇ ਉਲਟਾਅ ਦੌਰਾਨ ਵਾਯੂਮੰਡਲ ਦੀ ਇੱਕ ਪਰਤ ਵਿੱਚ ਤਾਪਮਾਨ:",
+        "stem": "ਉਚਾਈ ਨਾਲ ਤਾਪਮਾਨ ਘਟਣ ਦੀ ਥਾਂ ਵਧੇ, ਤਾਂ ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਇੱਕ ਪਰਤ ਵਿੱਚ ਉਚਾਈ ਨਾਲ ਤਾਪਮਾਨ ਵਧਦਾ ਹੈ",
-          "ਇੱਕ ਪਰਤ ਵਿੱਚ ਉਚਾਈ ਨਾਲ ਤਾਪਮਾਨ ਘਟਦਾ ਹੈ",
-          "ਹਰ ਉਚਾਈ ਉੱਤੇ ਦਿਨ-ਰਾਤ ਤਾਪਮਾਨ ਇੱਕੋ ਰਹਿੰਦਾ ਹੈ",
-          "ਲੰਬਕਾਰ ਨਾਲ ਤਾਪਮਾਨ ਬਦਲਦਾ ਹੈ"
+          "ਤਾਪਮਾਨ ਦਾ ਉਲਟਣਾ",
+          "ਤਾਪਮਾਨ ਦਾ ਆਮ ਘਟਣਾ",
+          "ਸੂਰਜੀ ਤਾਪ",
+          "ਸੰਘਣਨ"
         ],
-        "explanation": "ਉਲਟਾਅ ਵਿੱਚ ਖੋਭ ਮੰਡਲ ਦਾ ਉਚਾਈ ਨਾਲ ਤਾਪਮਾਨ ਘਟਣ ਵਾਲਾ ਆਮ ਕ੍ਰਮ ਉਲਟ ਜਾਂਦਾ ਹੈ। ਠੰਢੀ ਹਵਾ ਦੇ ਉੱਪਰ ਗਰਮ ਹਵਾ ਹੁੰਦੀ ਹੈ।"
+        "explanation": "ਇਸ ਵਿੱਚ ਠੰਢੀ ਹਵਾ ਜ਼ਮੀਨ ਨੇੜੇ ਅਤੇ ਗਰਮ ਹਵਾ ਉਸ ਦੇ ਉੱਪਰ ਰਹਿੰਦੀ ਹੈ।"
       }
     }
   },
@@ -682,34 +682,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which night most favours a surface temperature inversion?",
+        "stem": "Temperature inversion near the ground is most likely on which night?",
         "options": [
-          "Clear and calm",
-          "Cloudy with strong winds",
-          "Cloudy with steady rain",
-          "Windy with frequent mixing"
+          "Long winter night with a clear sky and calm air",
+          "Short summer night with clouds",
+          "Rainy night with strong wind",
+          "Cloudy night with strong wind"
         ],
-        "explanation": "A clear sky allows strong surface heat loss, while calm conditions limit mixing. Air next to the cooling ground can become colder than the air above."
+        "explanation": "The ground loses heat quickly under a clear sky, and calm air does not mix."
       },
       "hi": {
-        "stem": "किस प्रकार की रात धरातलीय तापमान प्रतिलोमन के लिए सबसे अनुकूल है?",
+        "stem": "ज़मीन के पास ताप व्युत्क्रमण की संभावना किस रात सबसे अधिक होती है?",
         "options": [
-          "साफ और शांत",
-          "बादलों वाली तथा तेज हवा वाली",
-          "लगातार वर्षा और बादलों वाली",
-          "तेज हवा और बार-बार मिश्रण वाली"
+          "साफ़ आकाश और शांत वायु वाली लंबी सर्द रात",
+          "बादलों वाली छोटी गर्म रात",
+          "तेज़ पवन वाली बरसाती रात",
+          "तेज़ पवन वाली मेघाच्छन्न रात"
         ],
-        "explanation": "साफ आकाश में धरातल अधिक ऊष्मा खोता है और शांत वायु में मिश्रण कम होता है। धरातल के पास की वायु ऊपर की वायु से अधिक ठंडी हो सकती है।"
+        "explanation": "साफ़ आकाश में ज़मीन जल्दी गर्मी खोती है और शांत वायु आपस में नहीं मिलती।"
       },
       "pa": {
-        "stem": "ਕਿਹੋ ਜਿਹੀ ਰਾਤ ਸਤਹੀ ਤਾਪਮਾਨ ਦੇ ਉਲਟਾਅ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵੀਂ ਹੈ?",
+        "stem": "ਜ਼ਮੀਨ ਨੇੜੇ ਤਾਪਮਾਨ ਉਲਟਣ ਦੀ ਸੰਭਾਵਨਾ ਕਿਹੜੀ ਰਾਤ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ?",
         "options": [
-          "ਸਾਫ਼ ਅਤੇ ਸ਼ਾਂਤ",
-          "ਬੱਦਲਾਂ ਅਤੇ ਤੇਜ਼ ਹਵਾ ਵਾਲੀ",
-          "ਲਗਾਤਾਰ ਮੀਂਹ ਅਤੇ ਬੱਦਲਾਂ ਵਾਲੀ",
-          "ਤੇਜ਼ ਹਵਾ ਅਤੇ ਵਾਰ-ਵਾਰ ਰਲਣ ਵਾਲੀ"
+          "ਸਾਫ਼ ਅਸਮਾਨ ਅਤੇ ਸ਼ਾਂਤ ਹਵਾ ਵਾਲੀ ਸਰਦੀਆਂ ਦੀ ਲੰਮੀ ਰਾਤ",
+          "ਬੱਦਲਾਂ ਵਾਲੀ ਗਰਮੀਆਂ ਦੀ ਛੋਟੀ ਰਾਤ",
+          "ਤੇਜ਼ ਹਵਾ ਵਾਲੀ ਬਰਸਾਤੀ ਰਾਤ",
+          "ਤੇਜ਼ ਹਵਾ ਵਾਲੀ ਬੱਦਲਵਾਈ ਦੀ ਰਾਤ"
         ],
-        "explanation": "ਸਾਫ਼ ਆਕਾਸ਼ ਹੇਠਾਂ ਧਰਤੀ ਵੱਧ ਗਰਮੀ ਗੁਆਉਂਦੀ ਹੈ ਅਤੇ ਸ਼ਾਂਤ ਹਵਾ ਵਿੱਚ ਰਲਾਅ ਘੱਟ ਹੁੰਦਾ ਹੈ। ਧਰਤੀ ਨੇੜੇ ਹਵਾ ਉੱਪਰਲੀ ਹਵਾ ਨਾਲੋਂ ਠੰਢੀ ਹੋ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਸਾਫ਼ ਅਸਮਾਨ ਹੇਠ ਜ਼ਮੀਨ ਛੇਤੀ ਗਰਮੀ ਗੁਆਉਂਦੀ ਹੈ ਅਤੇ ਸ਼ਾਂਤ ਹਵਾ ਆਪਸ ਵਿੱਚ ਨਹੀਂ ਰਲਦੀ।"
       }
     }
   },
@@ -724,41 +724,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Two lowland towns lie at the same latitude. Why does the inland town usually have a larger annual temperature range?",
+        "stem": "Why do places near the sea have a moderate climate?",
         "options": [
-          "Land heats and cools faster than the sea",
-          "The sea heats and cools faster than land",
-          "Latitude alone determines the annual range",
-          "Onshore winds eliminate seasonal temperature variation"
+          "Water heats and cools more slowly than land",
+          "Water heats and cools faster than land",
+          "The sea has no temperature change",
+          "Sunlight does not reach the sea"
         ],
-        "explanation": "The sea moderates temperatures because water changes temperature relatively slowly. Inland places receive less of this maritime influence."
+        "explanation": "Places far from the sea have hot summers and cold winters."
       },
       "hi": {
-        "stem": "दो मैदानी नगर एक ही अक्षांश पर हैं। अंतर्देशीय नगर का वार्षिक तापांतर सामान्यतः अधिक क्यों होता है?",
+        "stem": "समुद्र के पास के स्थानों की जलवायु सम क्यों होती है?",
         "options": [
-          "स्थल समुद्र से जल्दी गर्म और ठंडा होता है",
-          "समुद्र स्थल से जल्दी गर्म और ठंडा होता है",
-          "केवल अक्षांश वार्षिक तापांतर तय करता है",
-          "समुद्र से आने वाली हवाएँ मौसमी तापांतर मिटा देती हैं"
+          "जल स्थल से धीरे गर्म और ठंडा होता है",
+          "जल स्थल से जल्दी गर्म और ठंडा होता है",
+          "समुद्र का तापमान कभी नहीं बदलता",
+          "समुद्र तक सूर्य का प्रकाश नहीं पहुँचता"
         ],
-        "explanation": "पानी का तापमान अपेक्षाकृत धीरे बदलने से समुद्र तापमान को संयमित करता है। अंतर्देशीय स्थानों पर यह समुद्री प्रभाव कम होता है।"
+        "explanation": "समुद्र से दूर के स्थानों में गर्मी में बहुत गर्मी और सर्दी में बहुत ठंड होती है।"
       },
       "pa": {
-        "stem": "ਦੋ ਮੈਦਾਨੀ ਸ਼ਹਿਰ ਇੱਕੋ ਵਿਥਕਾਰ ਉੱਤੇ ਹਨ। ਸਮੁੰਦਰ ਤੋਂ ਦੂਰ ਸ਼ਹਿਰ ਦਾ ਸਾਲਾਨਾ ਤਾਪਮਾਨ ਫ਼ਰਕ ਆਮ ਤੌਰ ਉੱਤੇ ਵੱਧ ਕਿਉਂ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਸਮੁੰਦਰ ਨੇੜਲੀਆਂ ਥਾਵਾਂ ਦਾ ਜਲਵਾਯੂ ਸਾਵਾਂ ਕਿਉਂ ਹੁੰਦਾ ਹੈ?",
         "options": [
-          "ਥਲ ਸਮੁੰਦਰ ਨਾਲੋਂ ਜਲਦੀ ਗਰਮ ਅਤੇ ਠੰਢਾ ਹੁੰਦਾ ਹੈ",
-          "ਸਮੁੰਦਰ ਥਲ ਨਾਲੋਂ ਜਲਦੀ ਗਰਮ ਅਤੇ ਠੰਢਾ ਹੁੰਦਾ ਹੈ",
-          "ਸਿਰਫ਼ ਵਿਥਕਾਰ ਸਾਲਾਨਾ ਤਾਪ-ਫ਼ਰਕ ਤੈਅ ਕਰਦਾ ਹੈ",
-          "ਸਮੁੰਦਰ ਵੱਲੋਂ ਆਉਂਦੀਆਂ ਹਵਾਵਾਂ ਮੌਸਮੀ ਤਾਪ-ਫ਼ਰਕ ਮਿਟਾ ਦਿੰਦੀਆਂ ਹਨ"
+          "ਪਾਣੀ ਜ਼ਮੀਨ ਨਾਲੋਂ ਹੌਲੀ ਗਰਮ ਅਤੇ ਠੰਢਾ ਹੁੰਦਾ ਹੈ",
+          "ਪਾਣੀ ਜ਼ਮੀਨ ਨਾਲੋਂ ਛੇਤੀ ਗਰਮ ਅਤੇ ਠੰਢਾ ਹੁੰਦਾ ਹੈ",
+          "ਸਮੁੰਦਰ ਦਾ ਤਾਪਮਾਨ ਕਦੇ ਨਹੀਂ ਬਦਲਦਾ",
+          "ਸਮੁੰਦਰ ਤੱਕ ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਨਹੀਂ ਪਹੁੰਚਦੀ"
         ],
-        "explanation": "ਪਾਣੀ ਦਾ ਤਾਪਮਾਨ ਹੌਲੀ ਬਦਲਣ ਕਰਕੇ ਸਮੁੰਦਰ ਤਾਪਮਾਨ ਨੂੰ ਸੰਤੁਲਿਤ ਰੱਖਦਾ ਹੈ। ਸਮੁੰਦਰ ਤੋਂ ਦੂਰ ਥਾਵਾਂ ਉੱਤੇ ਇਹ ਅਸਰ ਘੱਟ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਸਮੁੰਦਰ ਤੋਂ ਦੂਰ ਦੀਆਂ ਥਾਵਾਂ ਉੱਤੇ ਗਰਮੀਆਂ ਵਿੱਚ ਬਹੁਤ ਗਰਮੀ ਅਤੇ ਸਰਦੀਆਂ ਵਿੱਚ ਬਹੁਤ ਠੰਢ ਹੁੰਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP009-Q019",
     "cpId": "WGE-001-CP009",
-    "objective": "warm-current-coast",
+    "objective": "cfc-ozone",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-009B"
@@ -766,41 +766,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "In winter, what effect can a warm ocean current have on a cool coast when onshore winds carry its air inland?",
+        "stem": "Which chemicals are mainly responsible for the damage to the ozone layer?",
         "options": [
-          "Moderate coastal winter temperatures",
-          "Make winters colder by cooling the air",
-          "Remove the influence of latitude",
-          "Give the coast an equatorial climate"
+          "Chlorofluorocarbons",
+          "Nitrates",
+          "Phosphates",
+          "Carbonates"
         ],
-        "explanation": "A warm current can warm the overlying air, which onshore winds carry towards land. It modifies the climate without overriding all other controls."
+        "explanation": "They were used in refrigerators and sprays. The Montreal Protocol (1987) controls them."
       },
       "hi": {
-        "stem": "सर्दियों में तट की ओर चलने वाली हवा गर्म महासागरीय धारा की वायु को स्थल तक लाए, तो ठंडे तट पर क्या प्रभाव पड़ सकता है?",
+        "stem": "ओज़ोन परत को नुकसान पहुँचाने के लिए मुख्यतः कौन-से रसायन ज़िम्मेदार हैं?",
         "options": [
-          "तटीय शीतकालीन तापमान को अपेक्षाकृत मृदु करना",
-          "वायु को ठंडा करके शीतकाल और ठंडा करना",
-          "अक्षांश का प्रभाव समाप्त करना",
-          "तट पर विषुवतीय जलवायु बनाना"
+          "क्लोरोफ्लोरोकार्बन",
+          "नाइट्रेट",
+          "फॉस्फेट",
+          "कार्बोनेट"
         ],
-        "explanation": "गर्म धारा ऊपर की वायु को गर्म कर सकती है, जिसे समुद्री हवा स्थल तक लाती है। इससे जलवायु बदलती है, पर अन्य सभी कारकों का प्रभाव समाप्त नहीं होता।"
+        "explanation": "इनका उपयोग फ्रिज और स्प्रे में होता था। मॉन्ट्रियल प्रोटोकॉल (1987) इन पर नियंत्रण करता है।"
       },
       "pa": {
-        "stem": "ਸਰਦੀਆਂ ਵਿੱਚ ਜੇ ਸਮੁੰਦਰ ਵੱਲੋਂ ਆਉਂਦੀ ਹਵਾ ਗਰਮ ਸਮੁੰਦਰੀ ਧਾਰਾ ਦੀ ਹਵਾ ਥਲ ਵੱਲ ਲਿਆਵੇ, ਤਾਂ ਠੰਢੇ ਤੱਟ ਉੱਤੇ ਕੀ ਅਸਰ ਪੈ ਸਕਦਾ ਹੈ?",
+        "stem": "ਓਜ਼ੋਨ ਪਰਤ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਣ ਲਈ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਹੜੇ ਰਸਾਇਣ ਜ਼ਿੰਮੇਵਾਰ ਹਨ?",
         "options": [
-          "ਤੱਟੀ ਸਰਦੀਆਂ ਨੂੰ ਮੁਕਾਬਲਤਨ ਨਰਮ ਕਰਨਾ",
-          "ਹਵਾ ਠੰਢੀ ਕਰਕੇ ਸਰਦੀਆਂ ਹੋਰ ਠੰਢੀਆਂ ਕਰਨਾ",
-          "ਵਿਥਕਾਰ ਦਾ ਅਸਰ ਖ਼ਤਮ ਕਰਨਾ",
-          "ਤੱਟ ਉੱਤੇ ਭੂਮੱਧੀ ਜਲਵਾਯੂ ਬਣਾਉਣਾ"
+          "ਕਲੋਰੋਫਲੋਰੋਕਾਰਬਨ",
+          "ਨਾਈਟ੍ਰੇਟ",
+          "ਫਾਸਫੇਟ",
+          "ਕਾਰਬੋਨੇਟ"
         ],
-        "explanation": "ਗਰਮ ਧਾਰਾ ਉੱਪਰਲੀ ਹਵਾ ਨੂੰ ਗਰਮ ਕਰ ਸਕਦੀ ਹੈ, ਜਿਸ ਨੂੰ ਸਮੁੰਦਰੀ ਹਵਾ ਥਲ ਵੱਲ ਲਿਆਉਂਦੀ ਹੈ। ਇਸ ਨਾਲ ਜਲਵਾਯੂ ਬਦਲਦੀ ਹੈ ਪਰ ਹੋਰ ਸਾਰੇ ਕਾਰਕਾਂ ਦਾ ਅਸਰ ਖ਼ਤਮ ਨਹੀਂ ਹੁੰਦਾ।"
+        "explanation": "ਇਹਨਾਂ ਦੀ ਵਰਤੋਂ ਫ਼ਰਿੱਜਾਂ ਅਤੇ ਸਪਰੇਅ ਵਿੱਚ ਹੁੰਦੀ ਸੀ। ਮੌਂਟਰੀਅਲ ਪ੍ਰੋਟੋਕੋਲ (1987) ਇਹਨਾਂ ਉੱਤੇ ਰੋਕ ਲਾਉਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP009-Q020",
     "cpId": "WGE-001-CP009",
-    "objective": "isotherms",
+    "objective": "space-station-layer",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-009B"
@@ -808,167 +808,167 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Lines joining places with equal temperature on a map are called:",
+        "stem": "The International Space Station orbits the Earth in which layer of the atmosphere?",
         "options": [
-          "Isotherms",
-          "Isobars",
-          "Isohyets",
-          "Contours"
+          "Thermosphere",
+          "Troposphere",
+          "Stratosphere",
+          "Mesosphere"
         ],
-        "explanation": "Isotherms connect equal temperatures. The temperature measurement must refer to the same time or averaging period."
+        "explanation": "It orbits at a height of about 400 km."
       },
       "hi": {
-        "stem": "मानचित्र पर समान तापमान वाले स्थानों को जोड़ने वाली रेखाएँ क्या कहलाती हैं?",
+        "stem": "अंतरराष्ट्रीय अंतरिक्ष स्टेशन वायुमंडल की किस परत में पृथ्वी की परिक्रमा करता है?",
         "options": [
-          "समताप रेखाएँ",
-          "समदाब रेखाएँ",
-          "समवर्षा रेखाएँ",
-          "समोच्च रेखाएँ"
+          "तापमंडल",
+          "क्षोभमंडल",
+          "समतापमंडल",
+          "मध्यमंडल"
         ],
-        "explanation": "समताप रेखाएँ समान तापमान वाले स्थान जोड़ती हैं। तुलना एक ही समय या समान औसत अवधि के तापमान की होनी चाहिए।"
+        "explanation": "यह लगभग 400 किमी की ऊँचाई पर परिक्रमा करता है।"
       },
       "pa": {
-        "stem": "ਨਕਸ਼ੇ ਉੱਤੇ ਇੱਕੋ ਤਾਪਮਾਨ ਵਾਲੀਆਂ ਥਾਵਾਂ ਨੂੰ ਜੋੜਨ ਵਾਲੀਆਂ ਰੇਖਾਵਾਂ ਕੀ ਅਖਵਾਉਂਦੀਆਂ ਹਨ?",
+        "stem": "ਅੰਤਰਰਾਸ਼ਟਰੀ ਪੁਲਾੜ ਸਟੇਸ਼ਨ ਵਾਯੂਮੰਡਲ ਦੀ ਕਿਹੜੀ ਪਰਤ ਵਿੱਚ ਧਰਤੀ ਦੀ ਪਰਿਕਰਮਾ ਕਰਦਾ ਹੈ?",
         "options": [
-          "ਸਮਤਾਪ ਰੇਖਾਵਾਂ",
-          "ਸਮਦਾਬ ਰੇਖਾਵਾਂ",
-          "ਸਮਵਰਖਾ ਰੇਖਾਵਾਂ",
-          "ਸਮਉਚਾਈ ਰੇਖਾਵਾਂ"
+          "ਥਰਮੋਸਫੀਅਰ",
+          "ਟਰੋਪੋਸਫੀਅਰ",
+          "ਸਟ੍ਰੈਟੋਸਫੀਅਰ",
+          "ਮੈਸੋਸਫੀਅਰ"
         ],
-        "explanation": "ਸਮਤਾਪ ਰੇਖਾਵਾਂ ਇੱਕੋ ਤਾਪਮਾਨ ਵਾਲੀਆਂ ਥਾਵਾਂ ਜੋੜਦੀਆਂ ਹਨ। ਤੁਲਨਾ ਇੱਕੋ ਸਮੇਂ ਜਾਂ ਇੱਕੋ ਔਸਤ ਮਿਆਦ ਦੇ ਤਾਪਮਾਨ ਦੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਲਗਭਗ 400 ਕਿਲੋਮੀਟਰ ਦੀ ਉਚਾਈ ਉੱਤੇ ਪਰਿਕਰਮਾ ਕਰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP009-Q021",
     "cpId": "WGE-001-CP009",
-    "objective": "energy-surplus",
+    "objective": "coldest-layer",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-ATM-009B"
+      "NCERT-XI-ATMOSPHERE"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "On an annual average, excess heat from low latitudes is transferred towards higher latitudes mainly by:",
+        "stem": "Which is the coldest layer of the atmosphere?",
         "options": [
-          "Atmospheric circulation and ocean currents",
-          "Tides and earthquakes",
-          "Volcanism and soil formation",
-          "Only conduction through rocks"
+          "Mesosphere",
+          "Troposphere",
+          "Stratosphere",
+          "Thermosphere"
         ],
-        "explanation": "Low latitudes receive an energy surplus while high latitudes generally have a deficit. Winds and ocean currents redistribute part of that energy."
+        "explanation": "The temperature falls to about −100°C at its top, about 80 km above the Earth."
       },
       "hi": {
-        "stem": "वार्षिक औसत पर निम्न अक्षांशों की अतिरिक्त ऊष्मा उच्च अक्षांशों तक मुख्यतः किससे पहुँचती है?",
+        "stem": "वायुमंडल की सबसे ठंडी परत कौन-सी है?",
         "options": [
-          "वायुमंडलीय परिसंचरण और महासागरीय धाराएँ",
-          "ज्वार और भूकंप",
-          "ज्वालामुखिता और मृदा निर्माण",
-          "केवल चट्टानों में चालन"
+          "मध्यमंडल",
+          "क्षोभमंडल",
+          "समतापमंडल",
+          "तापमंडल"
         ],
-        "explanation": "निम्न अक्षांशों पर ऊर्जा का अधिशेष और उच्च अक्षांशों पर सामान्यतः घाटा होता है। पवनें और महासागरीय धाराएँ इस ऊर्जा का कुछ भाग पुनर्वितरित करती हैं।"
+        "explanation": "पृथ्वी से लगभग 80 किमी ऊपर, इसकी ऊपरी सीमा पर तापमान लगभग −100°C तक गिर जाता है।"
       },
       "pa": {
-        "stem": "ਸਾਲਾਨਾ ਔਸਤ ਉੱਤੇ ਹੇਠਲੇ ਵਿਥਕਾਰਾਂ ਦੀ ਵਾਧੂ ਗਰਮੀ ਉੱਚੇ ਵਿਥਕਾਰਾਂ ਵੱਲ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਵੇਂ ਜਾਂਦੀ ਹੈ?",
+        "stem": "ਵਾਯੂਮੰਡਲ ਦੀ ਸਭ ਤੋਂ ਠੰਢੀ ਪਰਤ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਵਾਯੂਮੰਡਲੀ ਗੇੜ ਅਤੇ ਸਮੁੰਦਰੀ ਧਾਰਾਵਾਂ",
-          "ਜਵਾਰ ਅਤੇ ਭੂਚਾਲ",
-          "ਜਵਾਲਾਮੁਖੀ ਕਿਰਿਆ ਅਤੇ ਮਿੱਟੀ ਬਣਨਾ",
-          "ਸਿਰਫ਼ ਚੱਟਾਨਾਂ ਵਿੱਚ ਚਾਲਨ"
+          "ਮੈਸੋਸਫੀਅਰ",
+          "ਟਰੋਪੋਸਫੀਅਰ",
+          "ਸਟ੍ਰੈਟੋਸਫੀਅਰ",
+          "ਥਰਮੋਸਫੀਅਰ"
         ],
-        "explanation": "ਹੇਠਲੇ ਵਿਥਕਾਰਾਂ ਉੱਤੇ ਊਰਜਾ ਵਾਧੂ ਅਤੇ ਉੱਚੇ ਵਿਥਕਾਰਾਂ ਉੱਤੇ ਆਮ ਤੌਰ ਉੱਤੇ ਘੱਟ ਹੁੰਦੀ ਹੈ। ਹਵਾਵਾਂ ਅਤੇ ਸਮੁੰਦਰੀ ਧਾਰਾਵਾਂ ਇਸ ਊਰਜਾ ਦਾ ਕੁਝ ਹਿੱਸਾ ਅੱਗੇ ਲਿਜਾਂਦੀਆਂ ਹਨ।"
+        "explanation": "ਧਰਤੀ ਤੋਂ ਲਗਭਗ 80 ਕਿਲੋਮੀਟਰ ਉੱਪਰ, ਇਸ ਦੀ ਉੱਪਰਲੀ ਹੱਦ ਉੱਤੇ ਤਾਪਮਾਨ ਲਗਭਗ −100°C ਤੱਕ ਡਿੱਗ ਜਾਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP009-Q022",
     "cpId": "WGE-001-CP009",
-    "objective": "heat-balance-change",
+    "objective": "atmosphere-statements",
     "difficulty": "Hard",
     "sourceIds": [
-      "WGE-ATM-009B"
+      "NCERT-XI-ATMOSPHERE"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "If Earth absorbs more energy than it emits to space over a sustained period, what happens to the climate system's stored energy?",
+        "stem": "Consider the following statements:\nI. The troposphere is the lowest layer of the atmosphere.\nII. Oxygen is the most abundant gas in the atmosphere.\nIII. The exosphere is the outermost layer of the atmosphere.\nHow many of the above statements are correct?",
         "options": [
-          "It increases",
-          "It decreases",
-          "It stays fixed by definition",
-          "It changes only during daylight"
+          "Only two",
+          "Only one",
+          "All three",
+          "None"
         ],
-        "explanation": "A positive energy balance adds energy to the climate system, including the oceans. A balance diagram is an accounting model, not a rule that warming cannot occur."
+        "explanation": "Statement II is wrong. Nitrogen is the most abundant gas."
       },
       "hi": {
-        "stem": "यदि लंबे समय तक पृथ्वी अंतरिक्ष में छोड़ने से अधिक ऊर्जा सोखे, तो जलवायु तंत्र की संचित ऊर्जा का क्या होगा?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. क्षोभमंडल वायुमंडल की सबसे निचली परत है।\nII. वायुमंडल में सबसे अधिक गैस ऑक्सीजन है।\nIII. बहिर्मंडल वायुमंडल की सबसे बाहरी परत है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "वह बढ़ेगी",
-          "वह घटेगी",
-          "परिभाषा के अनुसार स्थिर रहेगी",
-          "केवल दिन में बदलेगी"
+          "केवल दो",
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं"
         ],
-        "explanation": "धनात्मक ऊर्जा संतुलन से महासागरों सहित जलवायु तंत्र में ऊर्जा जुड़ती है। ऊष्मा संतुलन का चित्र लेखा-जोखा है, यह नियम नहीं कि पृथ्वी गर्म हो ही नहीं सकती।"
+        "explanation": "कथन II ग़लत है। सबसे अधिक गैस नाइट्रोजन है।"
       },
       "pa": {
-        "stem": "ਜੇ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਧਰਤੀ ਪੁਲਾੜ ਵਿੱਚ ਛੱਡਣ ਨਾਲੋਂ ਵੱਧ ਊਰਜਾ ਸੋਖੇ, ਤਾਂ ਜਲਵਾਯੂ ਤੰਤਰ ਦੀ ਜਮ੍ਹਾਂ ਊਰਜਾ ਦਾ ਕੀ ਹੋਵੇਗਾ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਟਰੋਪੋਸਫੀਅਰ ਵਾਯੂਮੰਡਲ ਦੀ ਸਭ ਤੋਂ ਹੇਠਲੀ ਪਰਤ ਹੈ।\nII. ਵਾਯੂਮੰਡਲ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਗੈਸ ਆਕਸੀਜਨ ਹੈ।\nIII. ਐਕਸੋਸਫੀਅਰ ਵਾਯੂਮੰਡਲ ਦੀ ਸਭ ਤੋਂ ਬਾਹਰਲੀ ਪਰਤ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਉਹ ਵਧੇਗੀ",
-          "ਉਹ ਘਟੇਗੀ",
-          "ਪਰਿਭਾਸ਼ਾ ਅਨੁਸਾਰ ਸਥਿਰ ਰਹੇਗੀ",
-          "ਸਿਰਫ਼ ਦਿਨ ਵੇਲੇ ਬਦਲੇਗੀ"
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਧਨਾਤਮਕ ਊਰਜਾ ਸੰਤੁਲਨ ਨਾਲ ਸਮੁੰਦਰਾਂ ਸਮੇਤ ਜਲਵਾਯੂ ਤੰਤਰ ਵਿੱਚ ਊਰਜਾ ਜੁੜਦੀ ਹੈ। ਗਰਮੀ ਦੇ ਸੰਤੁਲਨ ਦਾ ਚਿੱਤਰ ਹਿਸਾਬ ਹੈ, ਇਹ ਨਿਯਮ ਨਹੀਂ ਕਿ ਧਰਤੀ ਗਰਮ ਹੋ ਹੀ ਨਹੀਂ ਸਕਦੀ।"
+        "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਸਭ ਤੋਂ ਵੱਧ ਗੈਸ ਨਾਈਟ੍ਰੋਜਨ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP009-Q023",
     "cpId": "WGE-001-CP009",
-    "objective": "inversion-pollution",
+    "objective": "jet-aircraft-reason",
     "difficulty": "Hard",
     "sourceIds": [
-      "WGE-ATM-009B"
+      "NCERT-XI-ATMOSPHERE"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A city lies beneath a warm air layer while colder air remains near the ground. Why may smoke accumulate near the surface?",
+        "stem": "Assertion (A): Jet aircraft often fly in the lower stratosphere.\nReason (R): The stratosphere is almost free from clouds and storms.",
         "options": [
-          "The stable layering restricts vertical mixing",
-          "The warm layer forces vigorous upward convection",
-          "The inversion removes particles by condensation",
-          "Cold air always contains less smoke than warm air"
+          "Both A and R are true, and R explains A",
+          "Both A and R are true, but R does not explain A",
+          "A is true, but R is false",
+          "A is false, but R is true"
         ],
-        "explanation": "An inversion inhibits the rise and mixing of near-surface air. Pollutants can accumulate if emissions continue and ventilation is weak."
+        "explanation": "The air there is calm, so flying is smooth and safe."
       },
       "hi": {
-        "stem": "एक नगर में धरातल के पास ठंडी वायु के ऊपर गर्म वायु की परत है। धुआँ सतह के पास क्यों जमा हो सकता है?",
+        "stem": "अभिकथन (A): जेट विमान अक्सर समतापमंडल के निचले भाग में उड़ते हैं।\nकारण (R): समतापमंडल में बादल और तूफ़ान लगभग नहीं होते।",
         "options": [
-          "स्थिर परतें ऊर्ध्वाधर मिश्रण को रोकती हैं",
-          "गर्म परत तीव्र ऊर्ध्व संवहन पैदा करती है",
-          "प्रतिलोमन संघनन से कण हटा देता है",
-          "ठंडी वायु में हमेशा गर्म वायु से कम धुआँ होता है"
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A सही है, पर R ग़लत है",
+          "A ग़लत है, पर R सही है"
         ],
-        "explanation": "प्रतिलोमन धरातल की वायु के ऊपर उठने और मिलने को बाधित करता है। उत्सर्जन जारी रहने और वायु निकासी कम होने पर प्रदूषक जमा हो सकते हैं।"
+        "explanation": "वहाँ वायु शांत होती है, इसलिए उड़ान आरामदायक और सुरक्षित रहती है।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਸ਼ਹਿਰ ਵਿੱਚ ਧਰਤੀ ਨੇੜੇ ਠੰਢੀ ਹਵਾ ਦੇ ਉੱਪਰ ਗਰਮ ਹਵਾ ਦੀ ਪਰਤ ਹੈ। ਧੂੰਆਂ ਸਤਹ ਕੋਲ ਕਿਉਂ ਜਮ੍ਹਾਂ ਹੋ ਸਕਦਾ ਹੈ?",
+        "stem": "ਕਥਨ (A): ਜੈੱਟ ਜਹਾਜ਼ ਅਕਸਰ ਸਟ੍ਰੈਟੋਸਫੀਅਰ ਦੇ ਹੇਠਲੇ ਹਿੱਸੇ ਵਿੱਚ ਉੱਡਦੇ ਹਨ।\nਕਾਰਨ (R): ਸਟ੍ਰੈਟੋਸਫੀਅਰ ਵਿੱਚ ਬੱਦਲ ਅਤੇ ਤੂਫ਼ਾਨ ਲਗਭਗ ਨਹੀਂ ਹੁੰਦੇ।",
         "options": [
-          "ਸਥਿਰ ਪਰਤਾਂ ਉੱਪਰ-ਹੇਠਾਂ ਹਵਾ ਦੇ ਰਲਾਅ ਨੂੰ ਰੋਕਦੀਆਂ ਹਨ",
-          "ਗਰਮ ਪਰਤ ਤੇਜ਼ ਉੱਪਰਲਾ ਸੰਵਹਨ ਬਣਾਉਂਦੀ ਹੈ",
-          "ਉਲਟਾਅ ਸੰਘਣਨ ਨਾਲ ਕਣ ਹਟਾ ਦਿੰਦਾ ਹੈ",
-          "ਠੰਢੀ ਹਵਾ ਵਿੱਚ ਹਮੇਸ਼ਾ ਗਰਮ ਹਵਾ ਨਾਲੋਂ ਘੱਟ ਧੂੰਆਂ ਹੁੰਦਾ ਹੈ"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
         ],
-        "explanation": "ਉਲਟਾਅ ਧਰਤੀ ਨੇੜੇ ਹਵਾ ਦੇ ਉੱਠਣ ਅਤੇ ਰਲਣ ਨੂੰ ਰੋਕਦਾ ਹੈ। ਨਿਕਾਸ ਜਾਰੀ ਰਹਿਣ ਅਤੇ ਹਵਾ ਘੱਟ ਬਦਲਣ ਨਾਲ ਪ੍ਰਦੂਸ਼ਕ ਜਮ੍ਹਾਂ ਹੋ ਸਕਦੇ ਹਨ।"
+        "explanation": "ਉੱਥੇ ਹਵਾ ਸ਼ਾਂਤ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਉਡਾਣ ਸੌਖੀ ਅਤੇ ਸੁਰੱਖਿਅਤ ਰਹਿੰਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP009-Q024",
     "cpId": "WGE-001-CP009",
-    "objective": "albedo-energy-calculation",
+    "objective": "earth-average-albedo",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-009B"
@@ -976,34 +976,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Two surfaces receive 200 units of sunlight each. Their albedos are 0.2 and 0.6. If neither transmits light, how much more energy does the first absorb?",
+        "stem": "The Earth as a whole reflects about what share of the sunlight it receives?",
         "options": [
-          "80 units",
-          "40 units",
-          "120 units",
-          "160 units"
+          "30%",
+          "5%",
+          "60%",
+          "90%"
         ],
-        "explanation": "The first absorbs 200 × 0.8 = 160 units; the second absorbs 200 × 0.4 = 80 units. The difference is 160 − 80 = 80 units."
+        "explanation": "This is the average albedo of the Earth. Clouds, snow and ice reflect the most."
       },
       "hi": {
-        "stem": "दो सतहों को 200-200 इकाई सूर्यप्रकाश मिलता है। उनके ऐल्बीडो 0.2 और 0.6 हैं। यदि प्रकाश आर-पार नहीं जाता, तो पहली सतह कितनी अधिक ऊर्जा सोखेगी?",
+        "stem": "पृथ्वी को मिलने वाले सूर्य प्रकाश का लगभग कितना भाग वापस लौट जाता है?",
         "options": [
-          "80 इकाई",
-          "40 इकाई",
-          "120 इकाई",
-          "160 इकाई"
+          "30%",
+          "5%",
+          "60%",
+          "90%"
         ],
-        "explanation": "पहली सतह 200 × 0.8 = 160 और दूसरी 200 × 0.4 = 80 इकाई सोखेगी। अंतर = 160 − 80 = 80 इकाई।"
+        "explanation": "यह पृथ्वी का औसत एल्बिडो है। बादल और बर्फ़ सबसे अधिक प्रकाश लौटाते हैं।"
       },
       "pa": {
-        "stem": "ਦੋ ਸਤਹਾਂ ਨੂੰ 200-200 ਇਕਾਈ ਧੁੱਪ ਮਿਲਦੀ ਹੈ। ਉਨ੍ਹਾਂ ਦੇ ਅਲਬੀਡੋ 0.2 ਅਤੇ 0.6 ਹਨ। ਜੇ ਰੋਸ਼ਨੀ ਆਰ-ਪਾਰ ਨਹੀਂ ਜਾਂਦੀ, ਤਾਂ ਪਹਿਲੀ ਸਤਹ ਕਿੰਨੀ ਵੱਧ ਊਰਜਾ ਸੋਖੇਗੀ?",
+        "stem": "ਧਰਤੀ ਨੂੰ ਮਿਲਣ ਵਾਲੀ ਸੂਰਜੀ ਰੌਸ਼ਨੀ ਦਾ ਲਗਭਗ ਕਿੰਨਾ ਹਿੱਸਾ ਵਾਪਸ ਮੁੜ ਜਾਂਦਾ ਹੈ?",
         "options": [
-          "80 ਇਕਾਈ",
-          "40 ਇਕਾਈ",
-          "120 ਇਕਾਈ",
-          "160 ਇਕਾਈ"
+          "30%",
+          "5%",
+          "60%",
+          "90%"
         ],
-        "explanation": "ਪਹਿਲੀ ਸਤਹ 200 × 0.8 = 160 ਅਤੇ ਦੂਜੀ 200 × 0.4 = 80 ਇਕਾਈ ਸੋਖੇਗੀ। ਫ਼ਰਕ = 160 − 80 = 80 ਇਕਾਈ।"
+        "explanation": "ਇਹ ਧਰਤੀ ਦਾ ਔਸਤ ਐਲਬੀਡੋ ਹੈ। ਬੱਦਲ ਅਤੇ ਬਰਫ਼ ਸਭ ਤੋਂ ਵੱਧ ਰੌਸ਼ਨੀ ਮੋੜਦੇ ਹਨ।"
       }
     }
   }

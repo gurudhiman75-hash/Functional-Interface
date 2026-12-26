@@ -2182,5 +2182,2144 @@
     "explanation": "ਸਹੀ ਜੋੜੇ: ਮਕਰ ਰੇਖਾ — 23½° ਦੱਖਣ; ਆਰਕਟਿਕ ਚੱਕਰ — 66½° ਉੱਤਰ; ਕਰਕ ਰੇਖਾ — 23½° ਉੱਤਰ; ਮੁੱਖ ਮੱਧਿਆਨ ਰੇਖਾ — 0° ਦੇਸ਼ਾਂਤਰ।"
    }
   }
+ },
+ "WGE-001-CP006-Q-VP-E2-DIRECT-P-WAVE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The bowl-shaped opening at the top of a volcano is called a:",
+    "options": [
+     "Cirque",
+     "Sinkhole",
+     "Sill",
+     "Crater"
+    ],
+    "explanation": "Lava, ash and gases come out through it. Rain may fill it to form a crater lake."
+   },
+   "hi": {
+    "stem": "ज्वालामुखी के ऊपर बने कटोरे जैसे मुख को क्या कहते हैं?",
+    "options": [
+     "सर्क",
+     "घोलरंध्र",
+     "सिल",
+     "क्रेटर"
+    ],
+    "explanation": "इससे लावा, राख और गैसें निकलती हैं। वर्षा जल भरने से इसमें क्रेटर झील बन सकती है।"
+   },
+   "pa": {
+    "stem": "ਜਵਾਲਾਮੁਖੀ ਦੇ ਉੱਪਰ ਬਣੇ ਕਟੋਰੇ ਵਰਗੇ ਮੂੰਹ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਸਰਕ",
+     "ਸਿੰਕਹੋਲ",
+     "ਸਿਲ",
+     "ਕ੍ਰੇਟਰ"
+    ],
+    "explanation": "ਇਸ ਵਿੱਚੋਂ ਲਾਵਾ, ਸੁਆਹ ਅਤੇ ਗੈਸਾਂ ਨਿਕਲਦੀਆਂ ਹਨ। ਮੀਂਹ ਦਾ ਪਾਣੀ ਭਰਨ ਨਾਲ ਇਸ ਵਿੱਚ ਕ੍ਰੇਟਰ ਝੀਲ ਬਣ ਸਕਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP006-Q-VP-E2-MATCH-P-WAVE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Krakatoa\nB. Fuji\nC. Popocatepetl\nD. Kilimanjaro\n1. Indonesia\n2. Tanzania\n3. Japan\n4. Mexico",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "Krakatoa — Indonesia; Fuji — Japan; Popocatepetl — Mexico; Kilimanjaro — Tanzania."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. क्राकातोआ\nB. फ़ूजी\nC. पोपोकेटेपेटल\nD. किलिमंजारो\n1. इंडोनेशिया\n2. तंज़ानिया\n3. जापान\n4. मेक्सिको",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "क्राकातोआ — इंडोनेशिया; फ़ूजी — जापान; पोपोकेटेपेटल — मेक्सिको; किलिमंजारो — तंज़ानिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕ੍ਰਾਕਾਤੋਆ\nB. ਫੂਜੀ\nC. ਪੋਪੋਕੈਟੇਪੇਟਲ\nD. ਕਿਲੀਮੰਜਾਰੋ\n1. ਇੰਡੋਨੇਸ਼ੀਆ\n2. ਤਨਜ਼ਾਨੀਆ\n3. ਜਪਾਨ\n4. ਮੈਕਸੀਕੋ",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "ਕ੍ਰਾਕਾਤੋਆ — ਇੰਡੋਨੇਸ਼ੀਆ; ਫੂਜੀ — ਜਪਾਨ; ਪੋਪੋਕੈਟੇਪੇਟਲ — ਮੈਕਸੀਕੋ; ਕਿਲੀਮੰਜਾਰੋ — ਤਨਜ਼ਾਨੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP006-Q-VP-E2-DIRECT-S-WAVE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which gas is released in the largest amount during a volcanic eruption?",
+    "options": [
+     "Water vapour",
+     "Carbon dioxide",
+     "Sulphur dioxide",
+     "Hydrogen"
+    ],
+    "explanation": "Steam forms the largest share of volcanic gases. Carbon dioxide and sulphur dioxide come next."
+   },
+   "hi": {
+    "stem": "ज्वालामुखी विस्फोट में सबसे अधिक मात्रा में कौन-सी गैस निकलती है?",
+    "options": [
+     "जलवाष्प",
+     "कार्बन डाइऑक्साइड",
+     "सल्फर डाइऑक्साइड",
+     "हाइड्रोजन"
+    ],
+    "explanation": "ज्वालामुखी गैसों में सबसे बड़ा भाग भाप का होता है। इसके बाद कार्बन डाइऑक्साइड और सल्फर डाइऑक्साइड आती हैं।"
+   },
+   "pa": {
+    "stem": "ਜਵਾਲਾਮੁਖੀ ਫਟਣ ਵੇਲੇ ਸਭ ਤੋਂ ਵੱਧ ਮਾਤਰਾ ਵਿੱਚ ਕਿਹੜੀ ਗੈਸ ਨਿਕਲਦੀ ਹੈ?",
+    "options": [
+     "ਜਲ-ਵਾਸ਼ਪ",
+     "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ",
+     "ਸਲਫ਼ਰ ਡਾਈਆਕਸਾਈਡ",
+     "ਹਾਈਡ੍ਰੋਜਨ"
+    ],
+    "explanation": "ਜਵਾਲਾਮੁਖੀ ਗੈਸਾਂ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਡਾ ਹਿੱਸਾ ਭਾਫ਼ ਦਾ ਹੁੰਦਾ ਹੈ। ਇਸ ਤੋਂ ਬਾਅਦ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਅਤੇ ਸਲਫ਼ਰ ਡਾਈਆਕਸਾਈਡ ਆਉਂਦੀਆਂ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP006-Q-VP-E2-MATCH-S-WAVE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Earthquake term and its meaning)",
+    "options": [
+     "Richter scale — Place inside the Earth where an earthquake starts",
+     "Focus — Instrument that records earthquake waves",
+     "Mercalli scale — Shows the damage caused by an earthquake",
+     "Seismograph — Measures the magnitude of an earthquake"
+    ],
+    "explanation": "The correct pairs are: Mercalli scale — Shows the damage caused by an earthquake; Richter scale — Measures the magnitude of an earthquake; Focus — Place inside the Earth where an earthquake starts; Seismograph — Instrument that records earthquake waves."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (भूकंप से जुड़ा शब्द और उसका अर्थ)",
+    "options": [
+     "रिक्टर पैमाना — पृथ्वी के अंदर भूकंप शुरू होने का स्थान",
+     "उद्गम केंद्र — भूकंपीय तरंगें दर्ज करने वाला यंत्र",
+     "मरकैली पैमाना — भूकंप से हुआ नुकसान बताता है",
+     "भूकंपमापी — भूकंप का परिमाण मापता है"
+    ],
+    "explanation": "सही युग्म: मरकैली पैमाना — भूकंप से हुआ नुकसान बताता है; रिक्टर पैमाना — भूकंप का परिमाण मापता है; उद्गम केंद्र — पृथ्वी के अंदर भूकंप शुरू होने का स्थान; भूकंपमापी — भूकंपीय तरंगें दर्ज करने वाला यंत्र।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਭੂਚਾਲ ਨਾਲ ਜੁੜਿਆ ਸ਼ਬਦ ਅਤੇ ਉਸ ਦਾ ਅਰਥ)",
+    "options": [
+     "ਰਿਕਟਰ ਪੈਮਾਨਾ — ਧਰਤੀ ਅੰਦਰ ਭੂਚਾਲ ਸ਼ੁਰੂ ਹੋਣ ਦੀ ਥਾਂ",
+     "ਮੂਲ ਕੇਂਦਰ (ਫੋਕਸ) — ਭੂਚਾਲੀ ਤਰੰਗਾਂ ਦਰਜ ਕਰਨ ਵਾਲਾ ਯੰਤਰ",
+     "ਮਰਕੈਲੀ ਪੈਮਾਨਾ — ਭੂਚਾਲ ਨਾਲ ਹੋਇਆ ਨੁਕਸਾਨ ਦੱਸਦਾ ਹੈ",
+     "ਭੂਚਾਲ-ਮਾਪੀ (ਸਿਸਮੋਗ੍ਰਾਫ਼) — ਭੂਚਾਲ ਦਾ ਮਾਪ ਦੱਸਦਾ ਹੈ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਮਰਕੈਲੀ ਪੈਮਾਨਾ — ਭੂਚਾਲ ਨਾਲ ਹੋਇਆ ਨੁਕਸਾਨ ਦੱਸਦਾ ਹੈ; ਰਿਕਟਰ ਪੈਮਾਨਾ — ਭੂਚਾਲ ਦਾ ਮਾਪ ਦੱਸਦਾ ਹੈ; ਮੂਲ ਕੇਂਦਰ (ਫੋਕਸ) — ਧਰਤੀ ਅੰਦਰ ਭੂਚਾਲ ਸ਼ੁਰੂ ਹੋਣ ਦੀ ਥਾਂ; ਭੂਚਾਲ-ਮਾਪੀ (ਸਿਸਮੋਗ੍ਰਾਫ਼) — ਭੂਚਾਲੀ ਤਰੰਗਾਂ ਦਰਜ ਕਰਨ ਵਾਲਾ ਯੰਤਰ।"
+   }
+  }
+ },
+ "WGE-001-CP006-Q-VP-E2-DIRECT-SURFACE-WAVE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "A hot spring that throws out hot water and steam from time to time is called a:",
+    "options": [
+     "Geyser",
+     "Crater",
+     "Fumarole",
+     "Lagoon"
+    ],
+    "explanation": "A fumarole gives out only gases and steam."
+   },
+   "hi": {
+    "stem": "समय-समय पर गर्म पानी और भाप फेंकने वाले गर्म झरने को क्या कहते हैं?",
+    "options": [
+     "गीज़र",
+     "क्रेटर",
+     "धूम्रछिद्र",
+     "लैगून"
+    ],
+    "explanation": "धूम्रछिद्र से केवल गैसें और भाप निकलती हैं।"
+   },
+   "pa": {
+    "stem": "ਸਮੇਂ-ਸਮੇਂ ਉੱਤੇ ਗਰਮ ਪਾਣੀ ਅਤੇ ਭਾਫ਼ ਸੁੱਟਣ ਵਾਲੇ ਗਰਮ ਚਸ਼ਮੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਗੀਜ਼ਰ",
+     "ਕ੍ਰੇਟਰ",
+     "ਧੂੰਏਂ ਵਾਲਾ ਛੇਕ",
+     "ਲੈਗੂਨ"
+    ],
+    "explanation": "ਧੂੰਏਂ ਵਾਲੇ ਛੇਕ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਗੈਸਾਂ ਅਤੇ ਭਾਫ਼ ਨਿਕਲਦੀਆਂ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP006-Q-VP-E2-MATCH-SURFACE-WAVE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Epicentre\nB. Seismograph\nC. Richter scale\nD. Mercalli scale\n1. Place on the surface just above the focus\n2. Instrument that records earthquake waves\n3. Shows the damage caused by an earthquake\n4. Measures the magnitude of an earthquake",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "Epicentre — Place on the surface just above the focus; Seismograph — Instrument that records earthquake waves; Richter scale — Measures the magnitude of an earthquake; Mercalli scale — Shows the damage caused by an earthquake."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. अधिकेंद्र\nB. भूकंपमापी\nC. रिक्टर पैमाना\nD. मरकैली पैमाना\n1. उद्गम केंद्र के ठीक ऊपर सतह का स्थान\n2. भूकंपीय तरंगें दर्ज करने वाला यंत्र\n3. भूकंप से हुआ नुकसान बताता है\n4. भूकंप का परिमाण मापता है",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "अधिकेंद्र — उद्गम केंद्र के ठीक ऊपर सतह का स्थान; भूकंपमापी — भूकंपीय तरंगें दर्ज करने वाला यंत्र; रिक्टर पैमाना — भूकंप का परिमाण मापता है; मरकैली पैमाना — भूकंप से हुआ नुकसान बताता है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਉੱਪਰਲਾ ਕੇਂਦਰ (ਐਪੀਸੈਂਟਰ)\nB. ਭੂਚਾਲ-ਮਾਪੀ (ਸਿਸਮੋਗ੍ਰਾਫ਼)\nC. ਰਿਕਟਰ ਪੈਮਾਨਾ\nD. ਮਰਕੈਲੀ ਪੈਮਾਨਾ\n1. ਮੂਲ ਕੇਂਦਰ ਦੇ ਬਿਲਕੁਲ ਉੱਪਰ ਸਤਹ ਦੀ ਥਾਂ\n2. ਭੂਚਾਲੀ ਤਰੰਗਾਂ ਦਰਜ ਕਰਨ ਵਾਲਾ ਯੰਤਰ\n3. ਭੂਚਾਲ ਨਾਲ ਹੋਇਆ ਨੁਕਸਾਨ ਦੱਸਦਾ ਹੈ\n4. ਭੂਚਾਲ ਦਾ ਮਾਪ ਦੱਸਦਾ ਹੈ",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "ਉੱਪਰਲਾ ਕੇਂਦਰ (ਐਪੀਸੈਂਟਰ) — ਮੂਲ ਕੇਂਦਰ ਦੇ ਬਿਲਕੁਲ ਉੱਪਰ ਸਤਹ ਦੀ ਥਾਂ; ਭੂਚਾਲ-ਮਾਪੀ (ਸਿਸਮੋਗ੍ਰਾਫ਼) — ਭੂਚਾਲੀ ਤਰੰਗਾਂ ਦਰਜ ਕਰਨ ਵਾਲਾ ਯੰਤਰ; ਰਿਕਟਰ ਪੈਮਾਨਾ — ਭੂਚਾਲ ਦਾ ਮਾਪ ਦੱਸਦਾ ਹੈ; ਮਰਕੈਲੀ ਪੈਮਾਨਾ — ਭੂਚਾਲ ਨਾਲ ਹੋਇਆ ਨੁਕਸਾਨ ਦੱਸਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP006-Q-VP-E2-DIRECT-LIQUEFACTION": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "The famous geyser 'Old Faithful' is in which national park?",
+    "options": [
+     "Kruger National Park",
+     "Yellowstone National Park",
+     "Serengeti National Park",
+     "Banff National Park"
+    ],
+    "explanation": "Yellowstone is in the USA and was the world's first national park (1872)."
+   },
+   "hi": {
+    "stem": "प्रसिद्ध गीज़र ‘ओल्ड फ़ेथफ़ुल’ किस राष्ट्रीय उद्यान में है?",
+    "options": [
+     "क्रूगर राष्ट्रीय उद्यान",
+     "येलोस्टोन राष्ट्रीय उद्यान",
+     "सेरेंगेटी राष्ट्रीय उद्यान",
+     "बैन्फ राष्ट्रीय उद्यान"
+    ],
+    "explanation": "येलोस्टोन अमेरिका में है। यह विश्व का पहला राष्ट्रीय उद्यान (1872) था।"
+   },
+   "pa": {
+    "stem": "ਮਸ਼ਹੂਰ ਗੀਜ਼ਰ ‘ਓਲਡ ਫੇਥਫੁੱਲ’ ਕਿਹੜੇ ਰਾਸ਼ਟਰੀ ਪਾਰਕ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਕਰੂਗਰ ਰਾਸ਼ਟਰੀ ਪਾਰਕ",
+     "ਯੈਲੋਸਟੋਨ ਰਾਸ਼ਟਰੀ ਪਾਰਕ",
+     "ਸੇਰੇਂਗੇਟੀ ਰਾਸ਼ਟਰੀ ਪਾਰਕ",
+     "ਬੈਨਫ਼ ਰਾਸ਼ਟਰੀ ਪਾਰਕ"
+    ],
+    "explanation": "ਯੈਲੋਸਟੋਨ ਅਮਰੀਕਾ ਵਿੱਚ ਹੈ। ਇਹ ਦੁਨੀਆ ਦਾ ਪਹਿਲਾ ਰਾਸ਼ਟਰੀ ਪਾਰਕ (1872) ਸੀ।"
+   }
+  }
+ },
+ "WGE-001-CP006-Q-VP-E2-MATCH-LIQUEFACTION": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Batholith\nB. Dyke\nC. Lopolith\nD. Laccolith\n1. Wall-like vertical body\n2. Very large, deep mass of granite\n3. Saucer-shaped body\n4. Dome-shaped body with a flat base",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-3, D-4",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "Batholith — Very large, deep mass of granite; Dyke — Wall-like vertical body; Lopolith — Saucer-shaped body; Laccolith — Dome-shaped body with a flat base."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. बैथोलिथ\nB. डाइक\nC. लोपोलिथ\nD. लैकोलिथ\n1. दीवार जैसा खड़ा पिंड\n2. बहुत बड़ा और गहरा ग्रेनाइट पिंड\n3. तश्तरी जैसा पिंड\n4. समतल आधार वाला गुंबद जैसा पिंड",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-3, D-4",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "बैथोलिथ — बहुत बड़ा और गहरा ग्रेनाइट पिंड; डाइक — दीवार जैसा खड़ा पिंड; लोपोलिथ — तश्तरी जैसा पिंड; लैकोलिथ — समतल आधार वाला गुंबद जैसा पिंड।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਬੈਥੋਲਿਥ\nB. ਡਾਈਕ\nC. ਲੋਪੋਲਿਥ\nD. ਲੈਕੋਲਿਥ\n1. ਕੰਧ ਵਰਗਾ ਖੜ੍ਹਾ ਢੇਰ\n2. ਬਹੁਤ ਵੱਡਾ ਅਤੇ ਡੂੰਘਾ ਗ੍ਰੇਨਾਈਟ ਦਾ ਢੇਰ\n3. ਪਲੇਟ ਵਰਗਾ ਢੇਰ\n4. ਪੱਧਰੇ ਤਲ ਵਾਲਾ ਗੁੰਬਦ ਵਰਗਾ ਢੇਰ",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-3, D-4",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ਬੈਥੋਲਿਥ — ਬਹੁਤ ਵੱਡਾ ਅਤੇ ਡੂੰਘਾ ਗ੍ਰੇਨਾਈਟ ਦਾ ਢੇਰ; ਡਾਈਕ — ਕੰਧ ਵਰਗਾ ਖੜ੍ਹਾ ਢੇਰ; ਲੋਪੋਲਿਥ — ਪਲੇਟ ਵਰਗਾ ਢੇਰ; ਲੈਕੋਲਿਥ — ਪੱਧਰੇ ਤਲ ਵਾਲਾ ਗੁੰਬਦ ਵਰਗਾ ਢੇਰ।"
+   }
+  }
+ },
+ "WGE-001-CP006-Q-VP-E2-DIRECT-TSUNAMI": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "In which ocean do most tsunamis occur?",
+    "options": [
+     "Atlantic Ocean",
+     "Indian Ocean",
+     "Pacific Ocean",
+     "Arctic Ocean"
+    ],
+    "explanation": "Many plates meet around the Pacific, so undersea earthquakes are common there."
+   },
+   "hi": {
+    "stem": "सबसे अधिक सुनामी किस महासागर में आती हैं?",
+    "options": [
+     "अटलांटिक महासागर",
+     "हिंद महासागर",
+     "प्रशांत महासागर",
+     "आर्कटिक महासागर"
+    ],
+    "explanation": "प्रशांत के चारों ओर कई प्लेटें मिलती हैं, इसलिए वहाँ समुद्र के नीचे भूकंप अधिक आते हैं।"
+   },
+   "pa": {
+    "stem": "ਸਭ ਤੋਂ ਵੱਧ ਸੁਨਾਮੀ ਕਿਹੜੇ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਆਉਂਦੀਆਂ ਹਨ?",
+    "options": [
+     "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ",
+     "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+     "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ",
+     "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ"
+    ],
+    "explanation": "ਪ੍ਰਸ਼ਾਂਤ ਦੁਆਲੇ ਕਈ ਪਲੇਟਾਂ ਮਿਲਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਉੱਥੇ ਸਮੁੰਦਰ ਹੇਠਾਂ ਭੂਚਾਲ ਵੱਧ ਆਉਂਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP006-Q-VP-E2-MATCH-TSUNAMI": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Volcano and country)",
+    "options": [
+     "Etna — Italy",
+     "Cotopaxi — Mexico",
+     "Krakatoa — Japan",
+     "Fuji — Tanzania"
+    ],
+    "explanation": "The correct pairs are: Etna — Italy; Cotopaxi — Ecuador; Krakatoa — Indonesia; Fuji — Japan."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (ज्वालामुखी और देश)",
+    "options": [
+     "एटना — इटली",
+     "कोटोपैक्सी — मेक्सिको",
+     "क्राकातोआ — जापान",
+     "फ़ूजी — तंज़ानिया"
+    ],
+    "explanation": "सही युग्म: एटना — इटली; कोटोपैक्सी — इक्वाडोर; क्राकातोआ — इंडोनेशिया; फ़ूजी — जापान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਜਵਾਲਾਮੁਖੀ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਏਟਨਾ — ਇਟਲੀ",
+     "ਕੋਟੋਪੈਕਸੀ — ਮੈਕਸੀਕੋ",
+     "ਕ੍ਰਾਕਾਤੋਆ — ਜਪਾਨ",
+     "ਫੂਜੀ — ਤਨਜ਼ਾਨੀਆ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਏਟਨਾ — ਇਟਲੀ; ਕੋਟੋਪੈਕਸੀ — ਇਕਵਾਡੋਰ; ਕ੍ਰਾਕਾਤੋਆ — ਇੰਡੋਨੇਸ਼ੀਆ; ਫੂਜੀ — ਜਪਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP006-Q-VP-E2-DIRECT-CALDERA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which feature is formed when the top of a volcano collapses after a big eruption?",
+    "options": [
+     "Batholith",
+     "Dyke",
+     "Lava plateau",
+     "Caldera"
+    ],
+    "explanation": "A caldera is much larger than a crater. It may fill with water and become a lake."
+   },
+   "hi": {
+    "stem": "बड़े विस्फोट के बाद ज्वालामुखी के शिखर के धँसने से क्या बनता है?",
+    "options": [
+     "बैथोलिथ",
+     "डाइक",
+     "लावा पठार",
+     "काल्डेरा"
+    ],
+    "explanation": "काल्डेरा क्रेटर से बहुत बड़ा होता है। इसमें पानी भरने से झील बन सकती है।"
+   },
+   "pa": {
+    "stem": "ਵੱਡੇ ਧਮਾਕੇ ਤੋਂ ਬਾਅਦ ਜਵਾਲਾਮੁਖੀ ਦੀ ਚੋਟੀ ਦੇ ਧਸਣ ਨਾਲ ਕੀ ਬਣਦਾ ਹੈ?",
+    "options": [
+     "ਬੈਥੋਲਿਥ",
+     "ਡਾਈਕ",
+     "ਲਾਵਾ ਪਠਾਰ",
+     "ਕੈਲਡੇਰਾ"
+    ],
+    "explanation": "ਕੈਲਡੇਰਾ ਕ੍ਰੇਟਰ ਤੋਂ ਬਹੁਤ ਵੱਡਾ ਹੁੰਦਾ ਹੈ। ਇਸ ਵਿੱਚ ਪਾਣੀ ਭਰਨ ਨਾਲ ਝੀਲ ਬਣ ਸਕਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP006-Q-VP-E2-MATCH-CALDERA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Landform made by magma below the surface and its description)",
+    "options": [
+     "Batholith — Wall-like vertical body",
+     "Dyke — Horizontal sheet between rock layers",
+     "Laccolith — Very large, deep mass of granite",
+     "Lopolith — Saucer-shaped body"
+    ],
+    "explanation": "The correct pairs are: Lopolith — Saucer-shaped body; Batholith — Very large, deep mass of granite; Dyke — Wall-like vertical body; Laccolith — Dome-shaped body with a flat base."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (सतह के नीचे मैग्मा से बनी आकृति और उसका विवरण)",
+    "options": [
+     "बैथोलिथ — दीवार जैसा खड़ा पिंड",
+     "डाइक — चट्टानी परतों के बीच क्षैतिज चादर",
+     "लैकोलिथ — बहुत बड़ा और गहरा ग्रेनाइट पिंड",
+     "लोपोलिथ — तश्तरी जैसा पिंड"
+    ],
+    "explanation": "सही युग्म: लोपोलिथ — तश्तरी जैसा पिंड; बैथोलिथ — बहुत बड़ा और गहरा ग्रेनाइट पिंड; डाइक — दीवार जैसा खड़ा पिंड; लैकोलिथ — समतल आधार वाला गुंबद जैसा पिंड।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਸਤਹ ਹੇਠਾਂ ਮੈਗਮਾ ਨਾਲ ਬਣੀ ਬਣਤਰ ਅਤੇ ਉਸ ਦਾ ਵੇਰਵਾ)",
+    "options": [
+     "ਬੈਥੋਲਿਥ — ਕੰਧ ਵਰਗਾ ਖੜ੍ਹਾ ਢੇਰ",
+     "ਡਾਈਕ — ਚੱਟਾਨਾਂ ਦੀਆਂ ਪਰਤਾਂ ਵਿਚਕਾਰ ਲੇਟਵੀਂ ਚਾਦਰ",
+     "ਲੈਕੋਲਿਥ — ਬਹੁਤ ਵੱਡਾ ਅਤੇ ਡੂੰਘਾ ਗ੍ਰੇਨਾਈਟ ਦਾ ਢੇਰ",
+     "ਲੋਪੋਲਿਥ — ਪਲੇਟ ਵਰਗਾ ਢੇਰ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਲੋਪੋਲਿਥ — ਪਲੇਟ ਵਰਗਾ ਢੇਰ; ਬੈਥੋਲਿਥ — ਬਹੁਤ ਵੱਡਾ ਅਤੇ ਡੂੰਘਾ ਗ੍ਰੇਨਾਈਟ ਦਾ ਢੇਰ; ਡਾਈਕ — ਕੰਧ ਵਰਗਾ ਖੜ੍ਹਾ ਢੇਰ; ਲੈਕੋਲਿਥ — ਪੱਧਰੇ ਤਲ ਵਾਲਾ ਗੁੰਬਦ ਵਰਗਾ ਢੇਰ।"
+   }
+  }
+ },
+ "WGE-001-CP007-Q-VP-E2-DIRECT-GORGE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The Grand Canyon has been cut by which river?",
+    "options": [
+     "Colorado River",
+     "Mississippi River",
+     "Amazon River",
+     "Missouri River"
+    ],
+    "explanation": "The Grand Canyon is in Arizona, USA."
+   },
+   "hi": {
+    "stem": "ग्रैंड कैन्यन किस नदी ने काटकर बनाया है?",
+    "options": [
+     "कोलोराडो नदी",
+     "मिसिसिपी नदी",
+     "अमेज़न नदी",
+     "मिसौरी नदी"
+    ],
+    "explanation": "ग्रैंड कैन्यन अमेरिका के एरिज़ोना राज्य में है।"
+   },
+   "pa": {
+    "stem": "ਗ੍ਰੈਂਡ ਕੈਨੀਅਨ ਕਿਹੜੇ ਦਰਿਆ ਨੇ ਕੱਟ ਕੇ ਬਣਾਈ ਹੈ?",
+    "options": [
+     "ਕੋਲੋਰਾਡੋ ਦਰਿਆ",
+     "ਮਿਸੀਸਿਪੀ ਦਰਿਆ",
+     "ਐਮਾਜ਼ਾਨ ਦਰਿਆ",
+     "ਮਿਸੂਰੀ ਦਰਿਆ"
+    ],
+    "explanation": "ਗ੍ਰੈਂਡ ਕੈਨੀਅਨ ਅਮਰੀਕਾ ਦੇ ਐਰੀਜ਼ੋਨਾ ਰਾਜ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP007-Q-VP-E2-MATCH-GORGE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Growth of plant roots\nB. Oxidation\nC. Frost action\nD. Landslide\n1. Chemical weathering\n2. Physical weathering\n3. Biological weathering\n4. Mass movement",
+    "options": [
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "Growth of plant roots — Biological weathering; Oxidation — Chemical weathering; Frost action — Physical weathering; Landslide — Mass movement."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. पौधों की जड़ों का बढ़ना\nB. ऑक्सीकरण\nC. तुषार क्रिया\nD. भूस्खलन\n1. रासायनिक अपक्षय\n2. भौतिक अपक्षय\n3. जैविक अपक्षय\n4. बृहत् संचलन",
+    "options": [
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "पौधों की जड़ों का बढ़ना — जैविक अपक्षय; ऑक्सीकरण — रासायनिक अपक्षय; तुषार क्रिया — भौतिक अपक्षय; भूस्खलन — बृहत् संचलन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਪੌਦਿਆਂ ਦੀਆਂ ਜੜ੍ਹਾਂ ਦਾ ਵਧਣਾ\nB. ਆਕਸੀਕਰਨ\nC. ਕੋਰੇ ਨਾਲ ਟੁੱਟਣਾ\nD. ਢਿੱਗਾਂ ਡਿੱਗਣਾ\n1. ਰਸਾਇਣਕ ਟੁੱਟ-ਭੱਜ\n2. ਭੌਤਿਕ ਟੁੱਟ-ਭੱਜ\n3. ਜੈਵਿਕ ਟੁੱਟ-ਭੱਜ\n4. ਢਲਾਣੀ ਖਿਸਕਾਅ",
+    "options": [
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "ਪੌਦਿਆਂ ਦੀਆਂ ਜੜ੍ਹਾਂ ਦਾ ਵਧਣਾ — ਜੈਵਿਕ ਟੁੱਟ-ਭੱਜ; ਆਕਸੀਕਰਨ — ਰਸਾਇਣਕ ਟੁੱਟ-ਭੱਜ; ਕੋਰੇ ਨਾਲ ਟੁੱਟਣਾ — ਭੌਤਿਕ ਟੁੱਟ-ਭੱਜ; ਢਿੱਗਾਂ ਡਿੱਗਣਾ — ਢਲਾਣੀ ਖਿਸਕਾਅ।"
+   }
+  }
+ },
+ "WGE-001-CP007-Q-VP-E2-DIRECT-INTERLOCKING-SPURS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The delta of the Nile River is of which type?",
+    "options": [
+     "Bird's foot",
+     "Cuspate (tooth-shaped)",
+     "Estuarine",
+     "Arcuate (fan-shaped)"
+    ],
+    "explanation": "The Nile delta is in Egypt, on the Mediterranean Sea."
+   },
+   "hi": {
+    "stem": "नील नदी का डेल्टा किस प्रकार का है?",
+    "options": [
+     "पक्षी के पंजे जैसा",
+     "दंताकार",
+     "ज्वारनदमुखी",
+     "चापाकार (पंखे जैसा)"
+    ],
+    "explanation": "नील का डेल्टा मिस्र में भूमध्य सागर के तट पर है।"
+   },
+   "pa": {
+    "stem": "ਨੀਲ ਦਰਿਆ ਦਾ ਡੈਲਟਾ ਕਿਸ ਕਿਸਮ ਦਾ ਹੈ?",
+    "options": [
+     "ਪੰਛੀ ਦੇ ਪੰਜੇ ਵਰਗਾ",
+     "ਦੰਦ ਵਰਗਾ",
+     "ਜਵਾਰੀ ਮੁਹਾਣੇ ਵਾਲਾ",
+     "ਪੱਖੇ ਵਰਗਾ"
+    ],
+    "explanation": "ਨੀਲ ਦਾ ਡੈਲਟਾ ਮਿਸਰ ਵਿੱਚ ਭੂਮੱਧ ਸਾਗਰ ਦੇ ਤੱਟ ਉੱਤੇ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "NATGEO-DELTA"
+  ]
+ },
+ "WGE-001-CP007-Q-VP-E2-MATCH-INTERLOCKING-SPURS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Peneplain\nB. Gorge\nC. Pothole\nD. Natural levee\n1. Deep and narrow valley with steep sides\n2. Almost flat land left after long erosion\n3. Round hole in a rocky river bed\n4. Raised bank along a river",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "Peneplain — Almost flat land left after long erosion; Gorge — Deep and narrow valley with steep sides; Pothole — Round hole in a rocky river bed; Natural levee — Raised bank along a river."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. समप्राय मैदान\nB. गॉर्ज\nC. जलगर्तिका\nD. प्राकृतिक तटबंध\n1. खड़ी दीवारों वाली गहरी, सँकरी घाटी\n2. लंबे अपरदन के बाद बची लगभग समतल भूमि\n3. चट्टानी नदी तल का गोल गड्ढा\n4. नदी के साथ ऊँचा किनारा",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "समप्राय मैदान — लंबे अपरदन के बाद बची लगभग समतल भूमि; गॉर्ज — खड़ी दीवारों वाली गहरी, सँकरी घाटी; जलगर्तिका — चट्टानी नदी तल का गोल गड्ढा; प्राकृतिक तटबंध — नदी के साथ ऊँचा किनारा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਲਗਭਗ ਪੱਧਰਾ ਮੈਦਾਨ (ਪੈਨੀਪਲੇਨ)\nB. ਡੂੰਘੀ ਖੱਡ\nC. ਪੱਥਰੀਲਾ ਟੋਆ\nD. ਕੁਦਰਤੀ ਬੰਨ੍ਹ\n1. ਖੜ੍ਹੀਆਂ ਕੰਧਾਂ ਵਾਲੀ ਡੂੰਘੀ ਅਤੇ ਤੰਗ ਘਾਟੀ\n2. ਲੰਮੇ ਖੋਰ ਤੋਂ ਬਾਅਦ ਬਚੀ ਲਗਭਗ ਪੱਧਰੀ ਜ਼ਮੀਨ\n3. ਚੱਟਾਨੀ ਦਰਿਆਈ ਤਲ ਦਾ ਗੋਲ ਟੋਆ\n4. ਦਰਿਆ ਦੇ ਨਾਲ ਉੱਚਾ ਕੰਢਾ",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "ਲਗਭਗ ਪੱਧਰਾ ਮੈਦਾਨ (ਪੈਨੀਪਲੇਨ) — ਲੰਮੇ ਖੋਰ ਤੋਂ ਬਾਅਦ ਬਚੀ ਲਗਭਗ ਪੱਧਰੀ ਜ਼ਮੀਨ; ਡੂੰਘੀ ਖੱਡ — ਖੜ੍ਹੀਆਂ ਕੰਧਾਂ ਵਾਲੀ ਡੂੰਘੀ ਅਤੇ ਤੰਗ ਘਾਟੀ; ਪੱਥਰੀਲਾ ਟੋਆ — ਚੱਟਾਨੀ ਦਰਿਆਈ ਤਲ ਦਾ ਗੋਲ ਟੋਆ; ਕੁਦਰਤੀ ਬੰਨ੍ਹ — ਦਰਿਆ ਦੇ ਨਾਲ ਉੱਚਾ ਕੰਢਾ।"
+   }
+  }
+ },
+ "WGE-001-CP007-Q-VP-E2-DIRECT-SLIP-OFF-SLOPE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Who gave the concept of the 'cycle of erosion' with youth, maturity and old stages?",
+    "options": [
+     "Alfred Wegener",
+     "Walther Penck",
+     "W.M. Davis",
+     "Harry Hess"
+    ],
+    "explanation": "Davis said that landscape depends on structure, process and stage."
+   },
+   "hi": {
+    "stem": "युवा, प्रौढ़ और वृद्ध अवस्था वाले ‘अपरदन चक्र’ की संकल्पना किसने दी?",
+    "options": [
+     "वेगनर",
+     "पेंक",
+     "डेविस",
+     "हेस"
+    ],
+    "explanation": "डेविस के अनुसार स्थलरूप संरचना, प्रक्रम और अवस्था पर निर्भर करते हैं।"
+   },
+   "pa": {
+    "stem": "ਜਵਾਨੀ, ਪ੍ਰੌੜ੍ਹ ਅਤੇ ਬੁਢਾਪੇ ਦੀ ਅਵਸਥਾ ਵਾਲੇ ‘ਖੋਰ ਚੱਕਰ’ ਦੀ ਧਾਰਨਾ ਕਿਸ ਨੇ ਦਿੱਤੀ?",
+    "options": [
+     "ਵੈਗਨਰ",
+     "ਪੈਂਕ",
+     "ਡੇਵਿਸ",
+     "ਹੈੱਸ"
+    ],
+    "explanation": "ਡੇਵਿਸ ਅਨੁਸਾਰ ਭੂ-ਰੂਪ ਬਣਤਰ, ਕਿਰਿਆ ਅਤੇ ਅਵਸਥਾ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP007-Q-VP-E2-MATCH-SLIP-OFF-SLOPE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (River and type of its delta)",
+    "options": [
+     "Nile — Arcuate (fan-shaped)",
+     "Mississippi — Cuspate (tooth-shaped)",
+     "Seine — Bird's foot",
+     "Tiber — Estuarine"
+    ],
+    "explanation": "The correct pairs are: Nile — Arcuate (fan-shaped); Mississippi — Bird's foot; Seine — Estuarine; Tiber — Cuspate (tooth-shaped)."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (नदी और उसके डेल्टा का प्रकार)",
+    "options": [
+     "नील — चापाकार (पंखे जैसा)",
+     "मिसिसिपी — दंताकार",
+     "सीन — पक्षी के पंजे जैसा",
+     "टाइबर — ज्वारनदमुखी"
+    ],
+    "explanation": "सही युग्म: नील — चापाकार (पंखे जैसा); मिसिसिपी — पक्षी के पंजे जैसा; सीन — ज्वारनदमुखी; टाइबर — दंताकार।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦਰਿਆ ਅਤੇ ਉਸ ਦੇ ਡੈਲਟੇ ਦੀ ਕਿਸਮ)",
+    "options": [
+     "ਨੀਲ — ਪੱਖੇ ਵਰਗਾ",
+     "ਮਿਸੀਸਿਪੀ — ਦੰਦ ਵਰਗਾ",
+     "ਸੀਨ — ਪੰਛੀ ਦੇ ਪੰਜੇ ਵਰਗਾ",
+     "ਟਾਈਬਰ — ਜਵਾਰੀ ਮੁਹਾਣੇ ਵਾਲਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਨੀਲ — ਪੱਖੇ ਵਰਗਾ; ਮਿਸੀਸਿਪੀ — ਪੰਛੀ ਦੇ ਪੰਜੇ ਵਰਗਾ; ਸੀਨ — ਜਵਾਰੀ ਮੁਹਾਣੇ ਵਾਲਾ; ਟਾਈਬਰ — ਦੰਦ ਵਰਗਾ।"
+   }
+  },
+  "sourceIds": [
+   "NATGEO-DELTA"
+  ]
+ },
+ "WGE-001-CP007-Q-VP-E2-DIRECT-RIVER-CLIFF": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The large bends made by a river in the plains are called:",
+    "options": [
+     "Levees",
+     "Rapids",
+     "Distributaries",
+     "Meanders"
+    ],
+    "explanation": "They are named after the winding Meander River in Turkey."
+   },
+   "hi": {
+    "stem": "मैदान में नदी द्वारा बनाए गए बड़े मोड़ों को क्या कहते हैं?",
+    "options": [
+     "तटबंध",
+     "क्षिप्रिका",
+     "वितरिका",
+     "विसर्प"
+    ],
+    "explanation": "इनका अंग्रेज़ी नाम तुर्किये की घुमावदार मिएंडर नदी के नाम पर पड़ा है।"
+   },
+   "pa": {
+    "stem": "ਮੈਦਾਨਾਂ ਵਿੱਚ ਦਰਿਆ ਵੱਲੋਂ ਬਣਾਏ ਵੱਡੇ ਸੱਪ ਵਰਗੇ ਮੋੜਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਕੁਦਰਤੀ ਬੰਨ੍ਹ",
+     "ਤੇਜ਼ ਵਹਾਅ",
+     "ਫਾਟ",
+     "ਮੀਐਂਡਰ"
+    ],
+    "explanation": "ਇਹਨਾਂ ਦਾ ਨਾਂ ਤੁਰਕੀ ਦੇ ਵਲੇਵੇਂਦਾਰ ਮੀਐਂਡਰ ਦਰਿਆ ਦੇ ਨਾਂ ਉੱਤੇ ਪਿਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP007-Q-VP-E2-MATCH-RIVER-CLIFF": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (River landform and its description)",
+    "options": [
+     "Peneplain — Deep and narrow valley with steep sides",
+     "Pothole — Raised bank along a river",
+     "Natural levee — Round hole in a rocky river bed",
+     "Monadnock — Hard rock hill left on a peneplain"
+    ],
+    "explanation": "The correct pairs are: Monadnock — Hard rock hill left on a peneplain; Peneplain — Almost flat land left after long erosion; Pothole — Round hole in a rocky river bed; Natural levee — Raised bank along a river."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (नदी की स्थलाकृति और उसका विवरण)",
+    "options": [
+     "समप्राय मैदान — खड़ी दीवारों वाली गहरी, सँकरी घाटी",
+     "जलगर्तिका — नदी के साथ ऊँचा किनारा",
+     "प्राकृतिक तटबंध — चट्टानी नदी तल का गोल गड्ढा",
+     "मोनाडनॉक — समप्राय मैदान पर बची कठोर चट्टान की पहाड़ी"
+    ],
+    "explanation": "सही युग्म: मोनाडनॉक — समप्राय मैदान पर बची कठोर चट्टान की पहाड़ी; समप्राय मैदान — लंबे अपरदन के बाद बची लगभग समतल भूमि; जलगर्तिका — चट्टानी नदी तल का गोल गड्ढा; प्राकृतिक तटबंध — नदी के साथ ऊँचा किनारा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦਰਿਆਈ ਭੂ-ਰੂਪ ਅਤੇ ਉਸ ਦਾ ਵੇਰਵਾ)",
+    "options": [
+     "ਲਗਭਗ ਪੱਧਰਾ ਮੈਦਾਨ (ਪੈਨੀਪਲੇਨ) — ਖੜ੍ਹੀਆਂ ਕੰਧਾਂ ਵਾਲੀ ਡੂੰਘੀ ਅਤੇ ਤੰਗ ਘਾਟੀ",
+     "ਪੱਥਰੀਲਾ ਟੋਆ — ਦਰਿਆ ਦੇ ਨਾਲ ਉੱਚਾ ਕੰਢਾ",
+     "ਕੁਦਰਤੀ ਬੰਨ੍ਹ — ਚੱਟਾਨੀ ਦਰਿਆਈ ਤਲ ਦਾ ਗੋਲ ਟੋਆ",
+     "ਮੋਨੈਡਨੌਕ — ਪੈਨੀਪਲੇਨ ਉੱਤੇ ਬਚੀ ਸਖ਼ਤ ਚੱਟਾਨ ਦੀ ਪਹਾੜੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਮੋਨੈਡਨੌਕ — ਪੈਨੀਪਲੇਨ ਉੱਤੇ ਬਚੀ ਸਖ਼ਤ ਚੱਟਾਨ ਦੀ ਪਹਾੜੀ; ਲਗਭਗ ਪੱਧਰਾ ਮੈਦਾਨ (ਪੈਨੀਪਲੇਨ) — ਲੰਮੇ ਖੋਰ ਤੋਂ ਬਾਅਦ ਬਚੀ ਲਗਭਗ ਪੱਧਰੀ ਜ਼ਮੀਨ; ਪੱਥਰੀਲਾ ਟੋਆ — ਚੱਟਾਨੀ ਦਰਿਆਈ ਤਲ ਦਾ ਗੋਲ ਟੋਆ; ਕੁਦਰਤੀ ਬੰਨ੍ਹ — ਦਰਿਆ ਦੇ ਨਾਲ ਉੱਚਾ ਕੰਢਾ।"
+   }
+  }
+ },
+ "WGE-001-CP007-Q-VP-E2-DIRECT-BRAIDED-CHANNEL": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "A river that divides into many small channels separated by sand bars is called a:",
+    "options": [
+     "Meandering river",
+     "Underground river",
+     "Seasonal river",
+     "Braided river"
+    ],
+    "explanation": "It happens when the river carries more sediment than its water can move."
+   },
+   "hi": {
+    "stem": "रेत के टीलों से अलग हुई कई छोटी धाराओं में बँटी नदी को क्या कहते हैं?",
+    "options": [
+     "विसर्पी नदी",
+     "भूमिगत नदी",
+     "मौसमी नदी",
+     "गुंफित नदी"
+    ],
+    "explanation": "नदी में बहा सकने की क्षमता से अधिक अवसाद होने पर ऐसा होता है।"
+   },
+   "pa": {
+    "stem": "ਰੇਤ ਦੀਆਂ ਢੇਰੀਆਂ ਨਾਲ ਵੱਖ ਹੋਈਆਂ ਕਈ ਛੋਟੀਆਂ ਧਾਰਾਂ ਵਿੱਚ ਵੰਡੇ ਦਰਿਆ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਵਲੇਵੇਂਦਾਰ ਦਰਿਆ",
+     "ਜ਼ਮੀਨਦੋਜ਼ ਦਰਿਆ",
+     "ਮੌਸਮੀ ਦਰਿਆ",
+     "ਗੁੰਦਵਾਂ ਦਰਿਆ"
+    ],
+    "explanation": "ਜਦੋਂ ਦਰਿਆ ਵਿੱਚ ਵਹਾ ਸਕਣ ਦੀ ਸਮਰੱਥਾ ਤੋਂ ਵੱਧ ਤਲਛੱਟ ਹੋਵੇ, ਤਾਂ ਅਜਿਹਾ ਹੁੰਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP007-Q-VP-E2-MATCH-BRAIDED-CHANNEL": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Mississippi\nB. Tiber\nC. Seine\nD. Nile\n1. Cuspate (tooth-shaped)\n2. Estuarine\n3. Arcuate (fan-shaped)\n4. Bird's foot",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "Mississippi — Bird's foot; Tiber — Cuspate (tooth-shaped); Seine — Estuarine; Nile — Arcuate (fan-shaped)."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. मिसिसिपी\nB. टाइबर\nC. सीन\nD. नील\n1. दंताकार\n2. ज्वारनदमुखी\n3. चापाकार (पंखे जैसा)\n4. पक्षी के पंजे जैसा",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "मिसिसिपी — पक्षी के पंजे जैसा; टाइबर — दंताकार; सीन — ज्वारनदमुखी; नील — चापाकार (पंखे जैसा)।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮਿਸੀਸਿਪੀ\nB. ਟਾਈਬਰ\nC. ਸੀਨ\nD. ਨੀਲ\n1. ਦੰਦ ਵਰਗਾ\n2. ਜਵਾਰੀ ਮੁਹਾਣੇ ਵਾਲਾ\n3. ਪੱਖੇ ਵਰਗਾ\n4. ਪੰਛੀ ਦੇ ਪੰਜੇ ਵਰਗਾ",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "ਮਿਸੀਸਿਪੀ — ਪੰਛੀ ਦੇ ਪੰਜੇ ਵਰਗਾ; ਟਾਈਬਰ — ਦੰਦ ਵਰਗਾ; ਸੀਨ — ਜਵਾਰੀ ਮੁਹਾਣੇ ਵਾਲਾ; ਨੀਲ — ਪੱਖੇ ਵਰਗਾ।"
+   }
+  },
+  "sourceIds": [
+   "NATGEO-DELTA"
+  ]
+ },
+ "WGE-001-CP007-Q-VP-E2-DIRECT-DISTRIBUTARY": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The deep pool formed at the foot of a waterfall is called a:",
+    "options": [
+     "Plunge pool",
+     "Oxbow lake",
+     "Playa",
+     "Lagoon"
+    ],
+    "explanation": "Falling water and stones dig into the river bed."
+   },
+   "hi": {
+    "stem": "जलप्रपात के नीचे बने गहरे कुंड को क्या कहते हैं?",
+    "options": [
+     "अवनमन कुंड",
+     "गोखुर झील",
+     "प्लाया",
+     "लैगून"
+    ],
+    "explanation": "गिरता पानी और पत्थर नदी के तल को खोद देते हैं।"
+   },
+   "pa": {
+    "stem": "ਝਰਨੇ ਦੇ ਹੇਠਾਂ ਬਣੇ ਡੂੰਘੇ ਟੋਏ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਝਰਨੇ ਦਾ ਕੁੰਡ",
+     "ਗਊ-ਖੁਰ ਝੀਲ",
+     "ਪਲਾਇਆ",
+     "ਲੈਗੂਨ"
+    ],
+    "explanation": "ਡਿੱਗਦਾ ਪਾਣੀ ਅਤੇ ਪੱਥਰ ਦਰਿਆ ਦੇ ਤਲ ਨੂੰ ਪੁੱਟ ਦਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP007-Q-VP-E2-MATCH-DISTRIBUTARY": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Process and its type)",
+    "options": [
+     "Landslide — Mass movement",
+     "Frost action — Biological weathering",
+     "Growth of plant roots — Chemical weathering",
+     "Oxidation — Physical weathering"
+    ],
+    "explanation": "The correct pairs are: Landslide — Mass movement; Frost action — Physical weathering; Growth of plant roots — Biological weathering; Oxidation — Chemical weathering."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (प्रक्रिया और उसका प्रकार)",
+    "options": [
+     "भूस्खलन — बृहत् संचलन",
+     "तुषार क्रिया — जैविक अपक्षय",
+     "पौधों की जड़ों का बढ़ना — रासायनिक अपक्षय",
+     "ऑक्सीकरण — भौतिक अपक्षय"
+    ],
+    "explanation": "सही युग्म: भूस्खलन — बृहत् संचलन; तुषार क्रिया — भौतिक अपक्षय; पौधों की जड़ों का बढ़ना — जैविक अपक्षय; ऑक्सीकरण — रासायनिक अपक्षय।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਕਿਰਿਆ ਅਤੇ ਉਸ ਦੀ ਕਿਸਮ)",
+    "options": [
+     "ਢਿੱਗਾਂ ਡਿੱਗਣਾ — ਢਲਾਣੀ ਖਿਸਕਾਅ",
+     "ਕੋਰੇ ਨਾਲ ਟੁੱਟਣਾ — ਜੈਵਿਕ ਟੁੱਟ-ਭੱਜ",
+     "ਪੌਦਿਆਂ ਦੀਆਂ ਜੜ੍ਹਾਂ ਦਾ ਵਧਣਾ — ਰਸਾਇਣਕ ਟੁੱਟ-ਭੱਜ",
+     "ਆਕਸੀਕਰਨ — ਭੌਤਿਕ ਟੁੱਟ-ਭੱਜ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਢਿੱਗਾਂ ਡਿੱਗਣਾ — ਢਲਾਣੀ ਖਿਸਕਾਅ; ਕੋਰੇ ਨਾਲ ਟੁੱਟਣਾ — ਭੌਤਿਕ ਟੁੱਟ-ਭੱਜ; ਪੌਦਿਆਂ ਦੀਆਂ ਜੜ੍ਹਾਂ ਦਾ ਵਧਣਾ — ਜੈਵਿਕ ਟੁੱਟ-ਭੱਜ; ਆਕਸੀਕਰਨ — ਰਸਾਇਣਕ ਟੁੱਟ-ਭੱਜ।"
+   }
+  }
+ },
+ "WGE-001-CP008-Q-VP-E2-DIRECT-ESKER": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "A long, winding ridge of sand and gravel deposited by streams under a glacier is called an:",
+    "options": [
+     "Arete",
+     "Esker",
+     "Inselberg",
+     "Atoll"
+    ],
+    "explanation": "It remains as a ridge when the glacier melts."
+   },
+   "hi": {
+    "stem": "हिमनद के नीचे बहने वाली धाराओं से जमी रेत और बजरी की लंबी टेढ़ी-मेढ़ी कटक को क्या कहते हैं?",
+    "options": [
+     "अरेत",
+     "एस्कर",
+     "इंसेलबर्ग",
+     "एटोल"
+    ],
+    "explanation": "हिमनद के पिघलने पर यह कटक के रूप में बची रहती है।"
+   },
+   "pa": {
+    "stem": "ਗਲੇਸ਼ੀਅਰ ਹੇਠਾਂ ਵਗਦੀਆਂ ਧਾਰਾਂ ਨਾਲ ਜੰਮੀ ਰੇਤ ਅਤੇ ਬਜਰੀ ਦੀ ਲੰਮੀ ਵਿੰਗੀ-ਟੇਢੀ ਵੱਟ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਅਰੇਟ",
+     "ਐਸਕਰ",
+     "ਇੰਸਲਬਰਗ",
+     "ਐਟੋਲ"
+    ],
+    "explanation": "ਗਲੇਸ਼ੀਅਰ ਪਿਘਲਣ ’ਤੇ ਇਹ ਵੱਟ ਦੇ ਰੂਪ ਵਿੱਚ ਬਚੀ ਰਹਿੰਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP008-Q-VP-E2-MATCH-ESKER": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Esker\nB. Fjord\nC. Drumlin\nD. Horn\n1. Low, egg-shaped hill\n2. Pyramid-shaped peak\n3. Long, winding ridge of sand and gravel\n4. Glacial valley filled by the sea",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "Esker — Long, winding ridge of sand and gravel; Fjord — Glacial valley filled by the sea; Drumlin — Low, egg-shaped hill; Horn — Pyramid-shaped peak."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. एस्कर\nB. फ़ियोर्ड\nC. ड्रमलिन\nD. हॉर्न\n1. नीची अंडाकार पहाड़ी\n2. पिरामिड जैसी चोटी\n3. रेत और बजरी की लंबी टेढ़ी कटक\n4. समुद्र से भरी हिमानी घाटी",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "एस्कर — रेत और बजरी की लंबी टेढ़ी कटक; फ़ियोर्ड — समुद्र से भरी हिमानी घाटी; ड्रमलिन — नीची अंडाकार पहाड़ी; हॉर्न — पिरामिड जैसी चोटी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਐਸਕਰ\nB. ਫ਼ਿਓਰਡ\nC. ਡਰਮਲਿਨ\nD. ਹੌਰਨ\n1. ਨੀਵੀਂ ਅੰਡਾਕਾਰ ਪਹਾੜੀ\n2. ਪਿਰਾਮਿਡ ਵਰਗੀ ਚੋਟੀ\n3. ਰੇਤ ਅਤੇ ਬਜਰੀ ਦੀ ਲੰਮੀ ਵਿੰਗੀ ਵੱਟ\n4. ਸਮੁੰਦਰ ਨਾਲ ਭਰੀ ਗਲੇਸ਼ੀਅਰ ਘਾਟੀ",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "ਐਸਕਰ — ਰੇਤ ਅਤੇ ਬਜਰੀ ਦੀ ਲੰਮੀ ਵਿੰਗੀ ਵੱਟ; ਫ਼ਿਓਰਡ — ਸਮੁੰਦਰ ਨਾਲ ਭਰੀ ਗਲੇਸ਼ੀਅਰ ਘਾਟੀ; ਡਰਮਲਿਨ — ਨੀਵੀਂ ਅੰਡਾਕਾਰ ਪਹਾੜੀ; ਹੌਰਨ — ਪਿਰਾਮਿਡ ਵਰਗੀ ਚੋਟੀ।"
+   }
+  }
+ },
+ "WGE-001-CP008-Q-VP-E2-DIRECT-OUTWASH-PLAIN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The height above which snow remains throughout the year is called the:",
+    "options": [
+     "Tree line",
+     "Contour line",
+     "Snow line",
+     "Shoreline"
+    ],
+    "explanation": "The snow line is highest in the tropics and comes down to sea level near the poles."
+   },
+   "hi": {
+    "stem": "जिस ऊँचाई के ऊपर पूरे वर्ष बर्फ़ जमी रहती है, उसे क्या कहते हैं?",
+    "options": [
+     "वृक्ष रेखा",
+     "समोच्च रेखा",
+     "हिमरेखा",
+     "तटरेखा"
+    ],
+    "explanation": "हिमरेखा उष्ण कटिबंध में ऊँचाई पर होती है और ध्रुवों के पास समुद्र तल तक आ जाती है।"
+   },
+   "pa": {
+    "stem": "ਜਿਸ ਉਚਾਈ ਤੋਂ ਉੱਪਰ ਸਾਰਾ ਸਾਲ ਬਰਫ਼ ਜੰਮੀ ਰਹਿੰਦੀ ਹੈ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਰੁੱਖ ਰੇਖਾ",
+     "ਸਮ-ਉਚਾਈ ਰੇਖਾ",
+     "ਬਰਫ਼ ਰੇਖਾ",
+     "ਤੱਟ ਰੇਖਾ"
+    ],
+    "explanation": "ਬਰਫ਼ ਰੇਖਾ ਤਪਤ ਖੰਡ ਵਿੱਚ ਵੱਧ ਉਚਾਈ ਉੱਤੇ ਹੁੰਦੀ ਹੈ ਅਤੇ ਧਰੁਵਾਂ ਨੇੜੇ ਸਮੁੰਦਰ ਤਲ ਤੱਕ ਆ ਜਾਂਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP008-Q-VP-E2-MATCH-OUTWASH-PLAIN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Stalactite\nB. Barchan\nC. Sea arch\nD. Oxbow lake\n1. Underground water\n2. Wind\n3. River\n4. Sea waves",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "Stalactite — Underground water; Barchan — Wind; Sea arch — Sea waves; Oxbow lake — River."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. स्टैलेक्टाइट\nB. बरखान\nC. समुद्री मेहराब\nD. गोखुर झील\n1. भूमिगत जल\n2. पवन\n3. नदी\n4. समुद्री लहरें",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "स्टैलेक्टाइट — भूमिगत जल; बरखान — पवन; समुद्री मेहराब — समुद्री लहरें; गोखुर झील — नदी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਟੈਲੇਕਟਾਈਟ\nB. ਬਰਖਾਨ\nC. ਸਮੁੰਦਰੀ ਡਾਟ\nD. ਗਊ-ਖੁਰ ਝੀਲ\n1. ਜ਼ਮੀਨ ਹੇਠਲਾ ਪਾਣੀ\n2. ਹਵਾ\n3. ਦਰਿਆ\n4. ਸਮੁੰਦਰੀ ਲਹਿਰਾਂ",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ਸਟੈਲੇਕਟਾਈਟ — ਜ਼ਮੀਨ ਹੇਠਲਾ ਪਾਣੀ; ਬਰਖਾਨ — ਹਵਾ; ਸਮੁੰਦਰੀ ਡਾਟ — ਸਮੁੰਦਰੀ ਲਹਿਰਾਂ; ਗਊ-ਖੁਰ ਝੀਲ — ਦਰਿਆ।"
+   }
+  }
+ },
+ "WGE-001-CP008-Q-VP-E2-DIRECT-YARDANG": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which long, narrow desert ridge is carved out of soft rock by wind?",
+    "options": [
+     "Barchan",
+     "Moraine",
+     "Levee",
+     "Yardang"
+    ],
+    "explanation": "Yardangs lie in the direction of the wind. They are formed by erosion, not deposition."
+   },
+   "hi": {
+    "stem": "पवन नरम चट्टान को काटकर मरुस्थल में कौन-सी लंबी, सँकरी कटक बनाती है?",
+    "options": [
+     "बरखान",
+     "हिमोढ़",
+     "तटबंध",
+     "यारडांग"
+    ],
+    "explanation": "यारडांग पवन की दिशा में फैले होते हैं। ये निक्षेपण से नहीं, अपरदन से बनते हैं।"
+   },
+   "pa": {
+    "stem": "ਹਵਾ ਨਰਮ ਚੱਟਾਨ ਨੂੰ ਕੱਟ ਕੇ ਮਾਰੂਥਲ ਵਿੱਚ ਕਿਹੜੀ ਲੰਮੀ ਅਤੇ ਤੰਗ ਵੱਟ ਬਣਾਉਂਦੀ ਹੈ?",
+    "options": [
+     "ਬਰਖਾਨ",
+     "ਹਿਮੋੜ੍ਹ",
+     "ਕੁਦਰਤੀ ਬੰਨ੍ਹ",
+     "ਯਾਰਡਾਂਗ"
+    ],
+    "explanation": "ਯਾਰਡਾਂਗ ਹਵਾ ਦੀ ਦਿਸ਼ਾ ਵੱਲ ਫੈਲੇ ਹੁੰਦੇ ਹਨ। ਇਹ ਰੇਤ ਜੰਮਣ ਨਾਲ ਨਹੀਂ, ਖੋਰ ਨਾਲ ਬਣਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP008-Q-VP-E2-MATCH-YARDANG": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Lagoon\nB. Spit\nC. Tombolo\nD. Sea stack\n1. Shallow water cut off by a sand bar\n2. Rock pillar standing in the sea\n3. Sand bar joining an island to the mainland\n4. Sand ridge joined to land at one end",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "Lagoon — Shallow water cut off by a sand bar; Spit — Sand ridge joined to land at one end; Tombolo — Sand bar joining an island to the mainland; Sea stack — Rock pillar standing in the sea."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. लैगून\nB. स्पिट\nC. टॉम्बोलो\nD. समुद्री स्टैक\n1. बालू की पट्टी से अलग हुआ उथला जल\n2. समुद्र में खड़ा चट्टानी स्तंभ\n3. द्वीप को मुख्य भूमि से जोड़ने वाली बालू की पट्टी\n4. एक सिरे पर ज़मीन से जुड़ी बालू की पट्टी",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "लैगून — बालू की पट्टी से अलग हुआ उथला जल; स्पिट — एक सिरे पर ज़मीन से जुड़ी बालू की पट्टी; टॉम्बोलो — द्वीप को मुख्य भूमि से जोड़ने वाली बालू की पट्टी; समुद्री स्टैक — समुद्र में खड़ा चट्टानी स्तंभ।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਲੈਗੂਨ\nB. ਸਪਿਟ\nC. ਟੋਂਬੋਲੋ\nD. ਸਮੁੰਦਰੀ ਥੰਮ੍ਹ (ਸਟੈਕ)\n1. ਰੇਤ ਦੀ ਪੱਟੀ ਨਾਲ ਵੱਖ ਹੋਇਆ ਘੱਟ ਡੂੰਘਾ ਪਾਣੀ\n2. ਸਮੁੰਦਰ ਵਿੱਚ ਖੜ੍ਹਾ ਚੱਟਾਨੀ ਥੰਮ੍ਹ\n3. ਟਾਪੂ ਨੂੰ ਮੁੱਖ ਭੂਮੀ ਨਾਲ ਜੋੜਨ ਵਾਲੀ ਰੇਤ ਦੀ ਪੱਟੀ\n4. ਇੱਕ ਸਿਰੇ ਉੱਤੇ ਜ਼ਮੀਨ ਨਾਲ ਜੁੜੀ ਰੇਤ ਦੀ ਪੱਟੀ",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "ਲੈਗੂਨ — ਰੇਤ ਦੀ ਪੱਟੀ ਨਾਲ ਵੱਖ ਹੋਇਆ ਘੱਟ ਡੂੰਘਾ ਪਾਣੀ; ਸਪਿਟ — ਇੱਕ ਸਿਰੇ ਉੱਤੇ ਜ਼ਮੀਨ ਨਾਲ ਜੁੜੀ ਰੇਤ ਦੀ ਪੱਟੀ; ਟੋਂਬੋਲੋ — ਟਾਪੂ ਨੂੰ ਮੁੱਖ ਭੂਮੀ ਨਾਲ ਜੋੜਨ ਵਾਲੀ ਰੇਤ ਦੀ ਪੱਟੀ; ਸਮੁੰਦਰੀ ਥੰਮ੍ਹ (ਸਟੈਕ) — ਸਮੁੰਦਰ ਵਿੱਚ ਖੜ੍ਹਾ ਚੱਟਾਨੀ ਥੰਮ੍ਹ।"
+   }
+  }
+ },
+ "WGE-001-CP008-Q-VP-E2-DIRECT-SEA-CAVE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following is made by sea waves?",
+    "options": [
+     "Sea cave",
+     "Drumlin",
+     "Barchan",
+     "Stalactite"
+    ],
+    "explanation": "A drumlin is made by a glacier, a barchan by wind and a stalactite by underground water."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सी आकृति समुद्री लहरों से बनती है?",
+    "options": [
+     "समुद्री गुफा",
+     "ड्रमलिन",
+     "बरखान",
+     "स्टैलेक्टाइट"
+    ],
+    "explanation": "ड्रमलिन हिमनद से, बरखान पवन से और स्टैलेक्टाइट भूमिगत जल से बनता है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਭੂ-ਰੂਪ ਸਮੁੰਦਰੀ ਲਹਿਰਾਂ ਨਾਲ ਬਣਦਾ ਹੈ?",
+    "options": [
+     "ਸਮੁੰਦਰੀ ਗੁਫ਼ਾ",
+     "ਡਰਮਲਿਨ",
+     "ਬਰਖਾਨ",
+     "ਸਟੈਲੇਕਟਾਈਟ"
+    ],
+    "explanation": "ਡਰਮਲਿਨ ਗਲੇਸ਼ੀਅਰ ਨਾਲ, ਬਰਖਾਨ ਹਵਾ ਨਾਲ ਅਤੇ ਸਟੈਲੇਕਟਾਈਟ ਜ਼ਮੀਨ ਹੇਠਲੇ ਪਾਣੀ ਨਾਲ ਬਣਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP008-Q-VP-E2-MATCH-SEA-CAVE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Landform and the agent that makes it)",
+    "options": [
+     "Sea arch — River",
+     "Barchan — Glacier",
+     "Stalactite — Underground water",
+     "Oxbow lake — Wind"
+    ],
+    "explanation": "The correct pairs are: Stalactite — Underground water; Sea arch — Sea waves; Barchan — Wind; Oxbow lake — River."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (स्थलाकृति और उसे बनाने वाला कारक)",
+    "options": [
+     "समुद्री मेहराब — नदी",
+     "बरखान — हिमनद",
+     "स्टैलेक्टाइट — भूमिगत जल",
+     "गोखुर झील — पवन"
+    ],
+    "explanation": "सही युग्म: स्टैलेक्टाइट — भूमिगत जल; समुद्री मेहराब — समुद्री लहरें; बरखान — पवन; गोखुर झील — नदी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਭੂ-ਰੂਪ ਅਤੇ ਉਸ ਨੂੰ ਬਣਾਉਣ ਵਾਲਾ ਕਾਰਕ)",
+    "options": [
+     "ਸਮੁੰਦਰੀ ਡਾਟ — ਦਰਿਆ",
+     "ਬਰਖਾਨ — ਗਲੇਸ਼ੀਅਰ",
+     "ਸਟੈਲੇਕਟਾਈਟ — ਜ਼ਮੀਨ ਹੇਠਲਾ ਪਾਣੀ",
+     "ਗਊ-ਖੁਰ ਝੀਲ — ਹਵਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸਟੈਲੇਕਟਾਈਟ — ਜ਼ਮੀਨ ਹੇਠਲਾ ਪਾਣੀ; ਸਮੁੰਦਰੀ ਡਾਟ — ਸਮੁੰਦਰੀ ਲਹਿਰਾਂ; ਬਰਖਾਨ — ਹਵਾ; ਗਊ-ਖੁਰ ਝੀਲ — ਦਰਿਆ।"
+   }
+  }
+ },
+ "WGE-001-CP008-Q-VP-E2-DIRECT-TOMBOLO": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "A sand bar that joins an island to the mainland is called a:",
+    "options": [
+     "Spit",
+     "Tombolo",
+     "Fjord",
+     "Sea stack"
+    ],
+    "explanation": "It is formed by the deposition of sand by waves."
+   },
+   "hi": {
+    "stem": "द्वीप को मुख्य भूमि से जोड़ने वाली बालू की पट्टी को क्या कहते हैं?",
+    "options": [
+     "स्पिट",
+     "टॉम्बोलो",
+     "फ़ियोर्ड",
+     "समुद्री स्टैक"
+    ],
+    "explanation": "यह लहरों द्वारा रेत जमा करने से बनता है।"
+   },
+   "pa": {
+    "stem": "ਟਾਪੂ ਨੂੰ ਮੁੱਖ ਭੂਮੀ ਨਾਲ ਜੋੜਨ ਵਾਲੀ ਰੇਤ ਦੀ ਪੱਟੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਸਪਿਟ",
+     "ਟੋਂਬੋਲੋ",
+     "ਫ਼ਿਓਰਡ",
+     "ਸਮੁੰਦਰੀ ਥੰਮ੍ਹ"
+    ],
+    "explanation": "ਇਹ ਲਹਿਰਾਂ ਵੱਲੋਂ ਰੇਤ ਜਮ੍ਹਾਂ ਕਰਨ ਨਾਲ ਬਣਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP008-Q-VP-E2-MATCH-TOMBOLO": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Glacial landform and its description)",
+    "options": [
+     "Esker — Glacial valley filled by the sea",
+     "Cirque — Armchair-shaped hollow",
+     "Horn — Long, winding ridge of sand and gravel",
+     "Fjord — Low, egg-shaped hill"
+    ],
+    "explanation": "The correct pairs are: Cirque — Armchair-shaped hollow; Esker — Long, winding ridge of sand and gravel; Horn — Pyramid-shaped peak; Fjord — Glacial valley filled by the sea."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (हिमानी स्थलाकृति और उसका विवरण)",
+    "options": [
+     "एस्कर — समुद्र से भरी हिमानी घाटी",
+     "सर्क — आरामकुर्सी जैसा गड्ढा",
+     "हॉर्न — रेत और बजरी की लंबी टेढ़ी कटक",
+     "फ़ियोर्ड — नीची अंडाकार पहाड़ी"
+    ],
+    "explanation": "सही युग्म: सर्क — आरामकुर्सी जैसा गड्ढा; एस्कर — रेत और बजरी की लंबी टेढ़ी कटक; हॉर्न — पिरामिड जैसी चोटी; फ़ियोर्ड — समुद्र से भरी हिमानी घाटी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਗਲੇਸ਼ੀਅਰ ਦਾ ਭੂ-ਰੂਪ ਅਤੇ ਉਸ ਦਾ ਵੇਰਵਾ)",
+    "options": [
+     "ਐਸਕਰ — ਸਮੁੰਦਰ ਨਾਲ ਭਰੀ ਗਲੇਸ਼ੀਅਰ ਘਾਟੀ",
+     "ਸਰਕ — ਬਾਂਹਵਾਲੀ ਕੁਰਸੀ ਵਰਗਾ ਟੋਆ",
+     "ਹੌਰਨ — ਰੇਤ ਅਤੇ ਬਜਰੀ ਦੀ ਲੰਮੀ ਵਿੰਗੀ ਵੱਟ",
+     "ਫ਼ਿਓਰਡ — ਨੀਵੀਂ ਅੰਡਾਕਾਰ ਪਹਾੜੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸਰਕ — ਬਾਂਹਵਾਲੀ ਕੁਰਸੀ ਵਰਗਾ ਟੋਆ; ਐਸਕਰ — ਰੇਤ ਅਤੇ ਬਜਰੀ ਦੀ ਲੰਮੀ ਵਿੰਗੀ ਵੱਟ; ਹੌਰਨ — ਪਿਰਾਮਿਡ ਵਰਗੀ ਚੋਟੀ; ਫ਼ਿਓਰਡ — ਸਮੁੰਦਰ ਨਾਲ ਭਰੀ ਗਲੇਸ਼ੀਅਰ ਘਾਟੀ।"
+   }
+  }
+ },
+ "WGE-001-CP008-Q-VP-E2-DIRECT-LIMESTONE-PAVEMENT": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which is the largest closed hollow found in karst regions?",
+    "options": [
+     "Polje",
+     "Sinkhole",
+     "Uvala",
+     "Stalagmite"
+    ],
+    "explanation": "Several sinkholes join to form an uvala. A polje is larger still and has a flat floor."
+   },
+   "hi": {
+    "stem": "कार्स्ट क्षेत्रों में मिलने वाला सबसे बड़ा बंद गर्त कौन-सा है?",
+    "options": [
+     "पोल्जे",
+     "घोलरंध्र",
+     "युवाला",
+     "स्टैलेग्माइट"
+    ],
+    "explanation": "कई घोलरंध्र मिलकर युवाला बनाते हैं। पोल्जे उससे भी बड़ा और समतल तल वाला होता है।"
+   },
+   "pa": {
+    "stem": "ਕਾਰਸਟ ਖੇਤਰਾਂ ਵਿੱਚ ਮਿਲਣ ਵਾਲਾ ਸਭ ਤੋਂ ਵੱਡਾ ਬੰਦ ਟੋਆ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+     "ਪੋਲਜੇ",
+     "ਸਿੰਕਹੋਲ",
+     "ਯੂਵਾਲਾ",
+     "ਸਟੈਲੇਗਮਾਈਟ"
+    ],
+    "explanation": "ਕਈ ਸਿੰਕਹੋਲ ਮਿਲ ਕੇ ਯੂਵਾਲਾ ਬਣਾਉਂਦੇ ਹਨ। ਪੋਲਜੇ ਉਸ ਤੋਂ ਵੀ ਵੱਡਾ ਅਤੇ ਪੱਧਰੇ ਤਲ ਵਾਲਾ ਹੁੰਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP008-Q-VP-E2-MATCH-LIMESTONE-PAVEMENT": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Coastal landform and its description)",
+    "options": [
+     "Lagoon — Shallow water cut off by a sand bar",
+     "Sea cliff — Sand ridge joined to land at one end",
+     "Tombolo — Steep rock wall facing the sea",
+     "Sea stack — Sand bar joining an island to the mainland"
+    ],
+    "explanation": "The correct pairs are: Lagoon — Shallow water cut off by a sand bar; Sea cliff — Steep rock wall facing the sea; Tombolo — Sand bar joining an island to the mainland; Sea stack — Rock pillar standing in the sea."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (तटीय स्थलाकृति और उसका विवरण)",
+    "options": [
+     "लैगून — बालू की पट्टी से अलग हुआ उथला जल",
+     "समुद्री भृगु — एक सिरे पर ज़मीन से जुड़ी बालू की पट्टी",
+     "टॉम्बोलो — समुद्र की ओर खड़ी चट्टानी दीवार",
+     "समुद्री स्टैक — द्वीप को मुख्य भूमि से जोड़ने वाली बालू की पट्टी"
+    ],
+    "explanation": "सही युग्म: लैगून — बालू की पट्टी से अलग हुआ उथला जल; समुद्री भृगु — समुद्र की ओर खड़ी चट्टानी दीवार; टॉम्बोलो — द्वीप को मुख्य भूमि से जोड़ने वाली बालू की पट्टी; समुद्री स्टैक — समुद्र में खड़ा चट्टानी स्तंभ।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਤੱਟੀ ਭੂ-ਰੂਪ ਅਤੇ ਉਸ ਦਾ ਵੇਰਵਾ)",
+    "options": [
+     "ਲੈਗੂਨ — ਰੇਤ ਦੀ ਪੱਟੀ ਨਾਲ ਵੱਖ ਹੋਇਆ ਘੱਟ ਡੂੰਘਾ ਪਾਣੀ",
+     "ਸਮੁੰਦਰੀ ਖੜ੍ਹੀ ਚੱਟਾਨ — ਇੱਕ ਸਿਰੇ ਉੱਤੇ ਜ਼ਮੀਨ ਨਾਲ ਜੁੜੀ ਰੇਤ ਦੀ ਪੱਟੀ",
+     "ਟੋਂਬੋਲੋ — ਸਮੁੰਦਰ ਵੱਲ ਖੜ੍ਹੀ ਚੱਟਾਨੀ ਕੰਧ",
+     "ਸਮੁੰਦਰੀ ਥੰਮ੍ਹ (ਸਟੈਕ) — ਟਾਪੂ ਨੂੰ ਮੁੱਖ ਭੂਮੀ ਨਾਲ ਜੋੜਨ ਵਾਲੀ ਰੇਤ ਦੀ ਪੱਟੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਲੈਗੂਨ — ਰੇਤ ਦੀ ਪੱਟੀ ਨਾਲ ਵੱਖ ਹੋਇਆ ਘੱਟ ਡੂੰਘਾ ਪਾਣੀ; ਸਮੁੰਦਰੀ ਖੜ੍ਹੀ ਚੱਟਾਨ — ਸਮੁੰਦਰ ਵੱਲ ਖੜ੍ਹੀ ਚੱਟਾਨੀ ਕੰਧ; ਟੋਂਬੋਲੋ — ਟਾਪੂ ਨੂੰ ਮੁੱਖ ਭੂਮੀ ਨਾਲ ਜੋੜਨ ਵਾਲੀ ਰੇਤ ਦੀ ਪੱਟੀ; ਸਮੁੰਦਰੀ ਥੰਮ੍ਹ (ਸਟੈਕ) — ਸਮੁੰਦਰ ਵਿੱਚ ਖੜ੍ਹਾ ਚੱਟਾਨੀ ਥੰਮ੍ਹ।"
+   }
+  }
+ },
+ "WGE-001-CP010-Q-VP-E2-DIRECT-FOEHN": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which warm and dry local wind blows down the northern slopes of the Alps?",
+    "options": [
+     "Foehn",
+     "Bora",
+     "Sirocco",
+     "Chinook"
+    ],
+    "explanation": "It melts snow and helps grapes to ripen in Switzerland."
+   },
+   "hi": {
+    "stem": "आल्प्स की उत्तरी ढाल से कौन-सी गर्म और शुष्क स्थानीय पवन उतरती है?",
+    "options": [
+     "फ़ॉन",
+     "बोरा",
+     "सिरॉको",
+     "चिनूक"
+    ],
+    "explanation": "यह बर्फ़ पिघलाती है और स्विट्ज़रलैंड में अंगूर पकने में मदद करती है।"
+   },
+   "pa": {
+    "stem": "ਐਲਪਸ ਦੀ ਉੱਤਰੀ ਢਲਾਣ ਤੋਂ ਕਿਹੜੀ ਗਰਮ ਅਤੇ ਖ਼ੁਸ਼ਕ ਸਥਾਨਕ ਹਵਾ ਉੱਤਰਦੀ ਹੈ?",
+    "options": [
+     "ਫ਼ੌਨ",
+     "ਬੋਰਾ",
+     "ਸਿਰੋਕੋ",
+     "ਚਿਨੂਕ"
+    ],
+    "explanation": "ਇਹ ਬਰਫ਼ ਪਿਘਲਾਉਂਦੀ ਹੈ ਅਤੇ ਸਵਿਟਜ਼ਰਲੈਂਡ ਵਿੱਚ ਅੰਗੂਰ ਪੱਕਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP010-Q-VP-E2-MATCH-FOEHN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Zonda\nB. Chinook\nC. Bora\nD. Foehn\n1. Argentina\n2. Adriatic coast\n3. Alps\n4. Rocky Mountains",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "Zonda — Argentina; Chinook — Rocky Mountains; Bora — Adriatic coast; Foehn — Alps."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ज़ोंडा\nB. चिनूक\nC. बोरा\nD. फ़ॉन\n1. अर्जेंटीना\n2. एड्रियाटिक तट\n3. आल्प्स पर्वत\n4. रॉकी पर्वत",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "ज़ोंडा — अर्जेंटीना; चिनूक — रॉकी पर्वत; बोरा — एड्रियाटिक तट; फ़ॉन — आल्प्स पर्वत।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਜ਼ੋਂਡਾ\nB. ਚਿਨੂਕ\nC. ਬੋਰਾ\nD. ਫ਼ੌਨ\n1. ਅਰਜਨਟੀਨਾ\n2. ਐਡਰਿਆਟਿਕ ਤੱਟ\n3. ਐਲਪਸ ਪਹਾੜ\n4. ਰੌਕੀ ਪਹਾੜ",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "ਜ਼ੋਂਡਾ — ਅਰਜਨਟੀਨਾ; ਚਿਨੂਕ — ਰੌਕੀ ਪਹਾੜ; ਬੋਰਾ — ਐਡਰਿਆਟਿਕ ਤੱਟ; ਫ਼ੌਨ — ਐਲਪਸ ਪਹਾੜ।"
+   }
+  },
+  "sourceIds": [
+   "MET-OFFICE-WIND-NAMES"
+  ]
+ },
+ "WGE-001-CP010-Q-VP-E2-DIRECT-CHINOOK": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The hot and dusty wind Khamsin blows in which country?",
+    "options": [
+     "France",
+     "Japan",
+     "Egypt",
+     "Brazil"
+    ],
+    "explanation": "Its name comes from the Arabic word for fifty."
+   },
+   "hi": {
+    "stem": "गर्म और धूल भरी पवन खमसिन किस देश में बहती है?",
+    "options": [
+     "फ्रांस",
+     "जापान",
+     "मिस्र",
+     "ब्राज़ील"
+    ],
+    "explanation": "इसका नाम ‘पचास’ के अरबी शब्द से बना है।"
+   },
+   "pa": {
+    "stem": "ਗਰਮ ਅਤੇ ਧੂੜ ਭਰੀ ਹਵਾ ਖ਼ਮਸਿਨ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਵਗਦੀ ਹੈ?",
+    "options": [
+     "ਫ਼ਰਾਂਸ",
+     "ਜਪਾਨ",
+     "ਮਿਸਰ",
+     "ਬ੍ਰਾਜ਼ੀਲ"
+    ],
+    "explanation": "ਇਸ ਦਾ ਨਾਂ ‘ਪੰਜਾਹ’ ਦੇ ਅਰਬੀ ਸ਼ਬਦ ਤੋਂ ਬਣਿਆ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "MET-OFFICE-WIND-NAMES"
+  ]
+ },
+ "WGE-001-CP010-Q-VP-E2-MATCH-CHINOOK": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Wind and its type)",
+    "options": [
+     "Trade winds — Daily daytime wind on coasts",
+     "Monsoon — Permanent winds",
+     "Loo — Local hot wind",
+     "Sea breeze — Seasonal wind"
+    ],
+    "explanation": "The correct pairs are: Loo — Local hot wind; Trade winds — Permanent winds; Monsoon — Seasonal wind; Sea breeze — Daily daytime wind on coasts."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (पवन और उसका प्रकार)",
+    "options": [
+     "व्यापारिक पवनें — तट पर रोज़ दिन में बहने वाली पवन",
+     "मानसून — स्थायी पवनें",
+     "लू — स्थानीय गर्म पवन",
+     "समुद्री समीर — मौसमी पवन"
+    ],
+    "explanation": "सही युग्म: लू — स्थानीय गर्म पवन; व्यापारिक पवनें — स्थायी पवनें; मानसून — मौसमी पवन; समुद्री समीर — तट पर रोज़ दिन में बहने वाली पवन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਹਵਾ ਅਤੇ ਉਸ ਦੀ ਕਿਸਮ)",
+    "options": [
+     "ਵਪਾਰਕ ਹਵਾਵਾਂ — ਤੱਟ ਉੱਤੇ ਰੋਜ਼ ਦਿਨ ਵੇਲੇ ਵਗਣ ਵਾਲੀ ਹਵਾ",
+     "ਮਾਨਸੂਨ — ਸਥਾਈ ਹਵਾਵਾਂ",
+     "ਲੂ — ਸਥਾਨਕ ਗਰਮ ਹਵਾ",
+     "ਸਮੁੰਦਰੀ ਪੌਣ — ਮੌਸਮੀ ਹਵਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਲੂ — ਸਥਾਨਕ ਗਰਮ ਹਵਾ; ਵਪਾਰਕ ਹਵਾਵਾਂ — ਸਥਾਈ ਹਵਾਵਾਂ; ਮਾਨਸੂਨ — ਮੌਸਮੀ ਹਵਾ; ਸਮੁੰਦਰੀ ਪੌਣ — ਤੱਟ ਉੱਤੇ ਰੋਜ਼ ਦਿਨ ਵੇਲੇ ਵਗਣ ਵਾਲੀ ਹਵਾ।"
+   }
+  }
+ },
+ "WGE-001-CP010-Q-VP-E2-DIRECT-MISTRAL": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The warm and dry wind Zonda blows on the eastern side of the Andes in which country?",
+    "options": [
+     "Argentina",
+     "Peru",
+     "Chile",
+     "Mexico"
+    ],
+    "explanation": "It is similar to the Foehn and the Chinook."
+   },
+   "hi": {
+    "stem": "गर्म और शुष्क पवन ज़ोंडा एंडीज के पूर्वी ओर किस देश में बहती है?",
+    "options": [
+     "अर्जेंटीना",
+     "पेरू",
+     "चिली",
+     "मेक्सिको"
+    ],
+    "explanation": "यह फ़ॉन और चिनूक जैसी पवन है।"
+   },
+   "pa": {
+    "stem": "ਗਰਮ ਅਤੇ ਖ਼ੁਸ਼ਕ ਹਵਾ ਜ਼ੋਂਡਾ ਐਂਡੀਜ਼ ਦੇ ਪੂਰਬੀ ਪਾਸੇ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਵਗਦੀ ਹੈ?",
+    "options": [
+     "ਅਰਜਨਟੀਨਾ",
+     "ਪੇਰੂ",
+     "ਚਿਲੀ",
+     "ਮੈਕਸੀਕੋ"
+    ],
+    "explanation": "ਇਹ ਫ਼ੌਨ ਅਤੇ ਚਿਨੂਕ ਵਰਗੀ ਹਵਾ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "MET-OFFICE-WIND-NAMES"
+  ]
+ },
+ "WGE-001-CP010-Q-VP-E2-MATCH-MISTRAL": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Polar high\nB. Subtropical high\nC. Equatorial low\nD. Subpolar low\n1. Near 30°\n2. Near 90°\n3. Near 60°\n4. Near 0°",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "Polar high — Near 90°; Subtropical high — Near 30°; Equatorial low — Near 0°; Subpolar low — Near 60°."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ध्रुवीय उच्च दाब\nB. उपोष्ण उच्च दाब\nC. भूमध्यरेखीय निम्न दाब\nD. उपध्रुवीय निम्न दाब\n1. 30° के पास\n2. 90° के पास\n3. 60° के पास\n4. 0° के पास",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "ध्रुवीय उच्च दाब — 90° के पास; उपोष्ण उच्च दाब — 30° के पास; भूमध्यरेखीय निम्न दाब — 0° के पास; उपध्रुवीय निम्न दाब — 60° के पास।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਧਰੁਵੀ ਵੱਧ ਦਬਾਅ\nB. ਉਪ-ਗਰਮ ਵੱਧ ਦਬਾਅ\nC. ਭੂ-ਮੱਧ ਰੇਖੀ ਘੱਟ ਦਬਾਅ\nD. ਉਪ-ਧਰੁਵੀ ਘੱਟ ਦਬਾਅ\n1. 30° ਦੇ ਨੇੜੇ\n2. 90° ਦੇ ਨੇੜੇ\n3. 60° ਦੇ ਨੇੜੇ\n4. 0° ਦੇ ਨੇੜੇ",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "ਧਰੁਵੀ ਵੱਧ ਦਬਾਅ — 90° ਦੇ ਨੇੜੇ; ਉਪ-ਗਰਮ ਵੱਧ ਦਬਾਅ — 30° ਦੇ ਨੇੜੇ; ਭੂ-ਮੱਧ ਰੇਖੀ ਘੱਟ ਦਬਾਅ — 0° ਦੇ ਨੇੜੇ; ਉਪ-ਧਰੁਵੀ ਘੱਟ ਦਬਾਅ — 60° ਦੇ ਨੇੜੇ।"
+   }
+  }
+ },
+ "WGE-001-CP010-Q-VP-E2-DIRECT-BORA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The cold and strong wind Bora blows on the coast of which sea?",
+    "options": [
+     "Red Sea",
+     "Arabian Sea",
+     "Adriatic Sea",
+     "Caribbean Sea"
+    ],
+    "explanation": "It blows from the mountains towards the coasts of Croatia, Slovenia and north-east Italy."
+   },
+   "hi": {
+    "stem": "ठंडी और तेज़ पवन बोरा किस सागर के तट पर बहती है?",
+    "options": [
+     "लाल सागर",
+     "अरब सागर",
+     "एड्रियाटिक सागर",
+     "कैरेबियन सागर"
+    ],
+    "explanation": "यह पर्वतों से क्रोएशिया, स्लोवेनिया और उत्तर-पूर्वी इटली के तट की ओर बहती है।"
+   },
+   "pa": {
+    "stem": "ਠੰਢੀ ਅਤੇ ਤੇਜ਼ ਹਵਾ ਬੋਰਾ ਕਿਹੜੇ ਸਾਗਰ ਦੇ ਤੱਟ ਉੱਤੇ ਵਗਦੀ ਹੈ?",
+    "options": [
+     "ਲਾਲ ਸਾਗਰ",
+     "ਅਰਬ ਸਾਗਰ",
+     "ਐਡਰਿਆਟਿਕ ਸਾਗਰ",
+     "ਕੈਰੇਬੀਅਨ ਸਾਗਰ"
+    ],
+    "explanation": "ਇਹ ਪਹਾੜਾਂ ਤੋਂ ਕ੍ਰੋਏਸ਼ੀਆ, ਸਲੋਵੇਨੀਆ ਅਤੇ ਉੱਤਰ-ਪੂਰਬੀ ਇਟਲੀ ਦੇ ਤੱਟ ਵੱਲ ਵਗਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP010-Q-VP-E2-MATCH-BORA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Pressure belt and its latitude)",
+    "options": [
+     "Equatorial low — Near 60°",
+     "Polar high — Near 0°",
+     "Subtropical high — Near 30°",
+     "Subpolar low — Near 90°"
+    ],
+    "explanation": "The correct pairs are: Subtropical high — Near 30°; Equatorial low — Near 0°; Polar high — Near 90°; Subpolar low — Near 60°."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (वायुदाब पट्टी और उसका अक्षांश)",
+    "options": [
+     "भूमध्यरेखीय निम्न दाब — 60° के पास",
+     "ध्रुवीय उच्च दाब — 0° के पास",
+     "उपोष्ण उच्च दाब — 30° के पास",
+     "उपध्रुवीय निम्न दाब — 90° के पास"
+    ],
+    "explanation": "सही युग्म: उपोष्ण उच्च दाब — 30° के पास; भूमध्यरेखीय निम्न दाब — 0° के पास; ध्रुवीय उच्च दाब — 90° के पास; उपध्रुवीय निम्न दाब — 60° के पास।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦਬਾਅ ਪੱਟੀ ਅਤੇ ਉਸ ਦਾ ਅਕਸ਼ਾਂਸ਼)",
+    "options": [
+     "ਭੂ-ਮੱਧ ਰੇਖੀ ਘੱਟ ਦਬਾਅ — 60° ਦੇ ਨੇੜੇ",
+     "ਧਰੁਵੀ ਵੱਧ ਦਬਾਅ — 0° ਦੇ ਨੇੜੇ",
+     "ਉਪ-ਗਰਮ ਵੱਧ ਦਬਾਅ — 30° ਦੇ ਨੇੜੇ",
+     "ਉਪ-ਧਰੁਵੀ ਘੱਟ ਦਬਾਅ — 90° ਦੇ ਨੇੜੇ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਉਪ-ਗਰਮ ਵੱਧ ਦਬਾਅ — 30° ਦੇ ਨੇੜੇ; ਭੂ-ਮੱਧ ਰੇਖੀ ਘੱਟ ਦਬਾਅ — 0° ਦੇ ਨੇੜੇ; ਧਰੁਵੀ ਵੱਧ ਦਬਾਅ — 90° ਦੇ ਨੇੜੇ; ਉਪ-ਧਰੁਵੀ ਘੱਟ ਦਬਾਅ — 60° ਦੇ ਨੇੜੇ।"
+   }
+  }
+ },
+ "WGE-001-CP010-Q-VP-E2-DIRECT-HARMATTAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The dry Santa Ana winds, which often spread forest fires, blow in:",
+    "options": [
+     "Siberia (Russia)",
+     "Victoria (Australia)",
+     "California (USA)",
+     "Punjab (India)"
+    ],
+    "explanation": "They blow from the inland deserts towards the coast of southern California."
+   },
+   "hi": {
+    "stem": "अक्सर जंगल की आग फैलाने वाली शुष्क सांता आना पवनें कहाँ बहती हैं?",
+    "options": [
+     "साइबेरिया (रूस)",
+     "विक्टोरिया (ऑस्ट्रेलिया)",
+     "कैलिफ़ोर्निया (अमेरिका)",
+     "पंजाब (भारत)"
+    ],
+    "explanation": "ये भीतरी मरुस्थल से दक्षिणी कैलिफ़ोर्निया के तट की ओर बहती हैं।"
+   },
+   "pa": {
+    "stem": "ਅਕਸਰ ਜੰਗਲ ਦੀ ਅੱਗ ਫੈਲਾਉਣ ਵਾਲੀਆਂ ਖ਼ੁਸ਼ਕ ਸਾਂਤਾ ਆਨਾ ਹਵਾਵਾਂ ਕਿੱਥੇ ਵਗਦੀਆਂ ਹਨ?",
+    "options": [
+     "ਸਾਇਬੇਰੀਆ (ਰੂਸ)",
+     "ਵਿਕਟੋਰੀਆ (ਆਸਟ੍ਰੇਲੀਆ)",
+     "ਕੈਲੀਫ਼ੋਰਨੀਆ (ਅਮਰੀਕਾ)",
+     "ਪੰਜਾਬ (ਭਾਰਤ)"
+    ],
+    "explanation": "ਇਹ ਅੰਦਰੂਨੀ ਮਾਰੂਥਲਾਂ ਤੋਂ ਦੱਖਣੀ ਕੈਲੀਫ਼ੋਰਨੀਆ ਦੇ ਤੱਟ ਵੱਲ ਵਗਦੀਆਂ ਹਨ।"
+   }
+  },
+  "sourceIds": [
+   "MET-OFFICE-WIND-NAMES"
+  ]
+ },
+ "WGE-001-CP010-Q-VP-E2-MATCH-HARMATTAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Loo\nB. Sea breeze\nC. Trade winds\nD. Monsoon\n1. Daily daytime wind on coasts\n2. Permanent winds\n3. Local hot wind\n4. Seasonal wind",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "Loo — Local hot wind; Sea breeze — Daily daytime wind on coasts; Trade winds — Permanent winds; Monsoon — Seasonal wind."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. लू\nB. समुद्री समीर\nC. व्यापारिक पवनें\nD. मानसून\n1. तट पर रोज़ दिन में बहने वाली पवन\n2. स्थायी पवनें\n3. स्थानीय गर्म पवन\n4. मौसमी पवन",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "लू — स्थानीय गर्म पवन; समुद्री समीर — तट पर रोज़ दिन में बहने वाली पवन; व्यापारिक पवनें — स्थायी पवनें; मानसून — मौसमी पवन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਲੂ\nB. ਸਮੁੰਦਰੀ ਪੌਣ\nC. ਵਪਾਰਕ ਹਵਾਵਾਂ\nD. ਮਾਨਸੂਨ\n1. ਤੱਟ ਉੱਤੇ ਰੋਜ਼ ਦਿਨ ਵੇਲੇ ਵਗਣ ਵਾਲੀ ਹਵਾ\n2. ਸਥਾਈ ਹਵਾਵਾਂ\n3. ਸਥਾਨਕ ਗਰਮ ਹਵਾ\n4. ਮੌਸਮੀ ਹਵਾ",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "ਲੂ — ਸਥਾਨਕ ਗਰਮ ਹਵਾ; ਸਮੁੰਦਰੀ ਪੌਣ — ਤੱਟ ਉੱਤੇ ਰੋਜ਼ ਦਿਨ ਵੇਲੇ ਵਗਣ ਵਾਲੀ ਹਵਾ; ਵਪਾਰਕ ਹਵਾਵਾਂ — ਸਥਾਈ ਹਵਾਵਾਂ; ਮਾਨਸੂਨ — ਮੌਸਮੀ ਹਵਾ।"
+   }
+  }
+ },
+ "WGE-001-CP010-Q-VP-E2-DIRECT-SIROCCO": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The Brickfielder is a hot and dusty wind of which country?",
+    "options": [
+     "Australia",
+     "Italy",
+     "Canada",
+     "China"
+    ],
+    "explanation": "It blows from the desert interior towards south-east Australia in summer."
+   },
+   "hi": {
+    "stem": "ब्रिकफ़ील्डर किस देश की गर्म और धूल भरी पवन है?",
+    "options": [
+     "ऑस्ट्रेलिया",
+     "इटली",
+     "कनाडा",
+     "चीन"
+    ],
+    "explanation": "यह गर्मियों में भीतरी मरुस्थल से दक्षिण-पूर्वी ऑस्ट्रेलिया की ओर बहती है।"
+   },
+   "pa": {
+    "stem": "ਬ੍ਰਿਕਫੀਲਡਰ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਗਰਮ ਅਤੇ ਧੂੜ ਭਰੀ ਹਵਾ ਹੈ?",
+    "options": [
+     "ਆਸਟ੍ਰੇਲੀਆ",
+     "ਇਟਲੀ",
+     "ਕੈਨੇਡਾ",
+     "ਚੀਨ"
+    ],
+    "explanation": "ਇਹ ਗਰਮੀਆਂ ਵਿੱਚ ਅੰਦਰੂਨੀ ਮਾਰੂਥਲ ਤੋਂ ਦੱਖਣ-ਪੂਰਬੀ ਆਸਟ੍ਰੇਲੀਆ ਵੱਲ ਵਗਦੀ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "MET-OFFICE-WIND-NAMES"
+  ]
+ },
+ "WGE-001-CP010-Q-VP-E2-MATCH-SIROCCO": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Zonda\nB. Mistral\nC. Harmattan\nD. Khamsin\n1. West Africa\n2. Argentina\n3. Rhone valley of France\n4. Egypt",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "Zonda — Argentina; Mistral — Rhone valley of France; Harmattan — West Africa; Khamsin — Egypt."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ज़ोंडा\nB. मिस्ट्रल\nC. हरमट्टन\nD. खमसिन\n1. पश्चिम अफ्रीका\n2. अर्जेंटीना\n3. फ्रांस की रोन घाटी\n4. मिस्र",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "ज़ोंडा — अर्जेंटीना; मिस्ट्रल — फ्रांस की रोन घाटी; हरमट्टन — पश्चिम अफ्रीका; खमसिन — मिस्र।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਜ਼ੋਂਡਾ\nB. ਮਿਸਟਰਲ\nC. ਹਰਮਾਟਨ\nD. ਖ਼ਮਸਿਨ\n1. ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ\n2. ਅਰਜਨਟੀਨਾ\n3. ਫ਼ਰਾਂਸ ਦੀ ਰੋਨ ਘਾਟੀ\n4. ਮਿਸਰ",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "ਜ਼ੋਂਡਾ — ਅਰਜਨਟੀਨਾ; ਮਿਸਟਰਲ — ਫ਼ਰਾਂਸ ਦੀ ਰੋਨ ਘਾਟੀ; ਹਰਮਾਟਨ — ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ; ਖ਼ਮਸਿਨ — ਮਿਸਰ।"
+   }
+  },
+  "sourceIds": [
+   "MET-OFFICE-WIND-NAMES"
+  ]
+ },
+ "WGE-001-CP009-Q-VP-E2-LAPSE-1KM": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Temperature falls by 6.5°C for every 1,000 m of height. How much will it fall in 2,000 m?",
+    "options": [
+     "6.5°C",
+     "19.5°C",
+     "13°C",
+     "26°C"
+    ],
+    "explanation": "2 × 6.5 = 13°C."
+   },
+   "hi": {
+    "stem": "हर 1,000 मीटर की ऊँचाई पर तापमान 6.5°C घटता है। 2,000 मीटर में यह कितना घटेगा?",
+    "options": [
+     "6.5°C",
+     "19.5°C",
+     "13°C",
+     "26°C"
+    ],
+    "explanation": "2 × 6.5 = 13°C।"
+   },
+   "pa": {
+    "stem": "ਹਰ 1,000 ਮੀਟਰ ਦੀ ਉਚਾਈ ਉੱਤੇ ਤਾਪਮਾਨ 6.5°C ਘਟਦਾ ਹੈ। 2,000 ਮੀਟਰ ਵਿੱਚ ਇਹ ਕਿੰਨਾ ਘਟੇਗਾ?",
+    "options": [
+     "6.5°C",
+     "19.5°C",
+     "13°C",
+     "26°C"
+    ],
+    "explanation": "2 × 6.5 = 13°C।"
+   }
+  }
+ },
+ "WGE-001-CP009-Q-VP-E2-HEIGHT-1KM": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "It is 26°C at sea level and 13°C on a hilltop. If temperature falls by 6.5°C per 1,000 m, how high is the hill?",
+    "options": [
+     "2,000 m",
+     "1,000 m",
+     "3,000 m",
+     "4,000 m"
+    ],
+    "explanation": "The difference is 13°C. 13 ÷ 6.5 = 2, so the height is 2,000 m."
+   },
+   "hi": {
+    "stem": "समुद्र तल पर तापमान 26°C और पहाड़ी की चोटी पर 13°C है। यदि तापमान हर 1,000 मीटर पर 6.5°C घटे, तो पहाड़ी कितनी ऊँची है?",
+    "options": [
+     "2,000 मीटर",
+     "1,000 मीटर",
+     "3,000 मीटर",
+     "4,000 मीटर"
+    ],
+    "explanation": "अंतर 13°C है। 13 ÷ 6.5 = 2, इसलिए ऊँचाई 2,000 मीटर है।"
+   },
+   "pa": {
+    "stem": "ਸਮੁੰਦਰ ਤਲ ਉੱਤੇ ਤਾਪਮਾਨ 26°C ਅਤੇ ਪਹਾੜੀ ਦੀ ਚੋਟੀ ਉੱਤੇ 13°C ਹੈ। ਜੇ ਤਾਪਮਾਨ ਹਰ 1,000 ਮੀਟਰ ਉੱਤੇ 6.5°C ਘਟੇ, ਤਾਂ ਪਹਾੜੀ ਕਿੰਨੀ ਉੱਚੀ ਹੈ?",
+    "options": [
+     "2,000 ਮੀਟਰ",
+     "1,000 ਮੀਟਰ",
+     "3,000 ਮੀਟਰ",
+     "4,000 ਮੀਟਰ"
+    ],
+    "explanation": "ਫ਼ਰਕ 13°C ਹੈ। 13 ÷ 6.5 = 2, ਇਸ ਲਈ ਉਚਾਈ 2,000 ਮੀਟਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP009-Q-VP-E2-LAPSE-2KM": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The temperature at sea level is 30°C. At the normal lapse rate of 6.5°C per 1,000 m, what is it at a height of 1,000 m?",
+    "options": [
+     "36.5°C",
+     "24°C",
+     "17°C",
+     "23.5°C"
+    ],
+    "explanation": "30 − 6.5 = 23.5°C."
+   },
+   "hi": {
+    "stem": "समुद्र तल पर तापमान 30°C है। हर 1,000 मीटर पर 6.5°C की सामान्य दर से 1,000 मीटर की ऊँचाई पर तापमान कितना होगा?",
+    "options": [
+     "36.5°C",
+     "24°C",
+     "17°C",
+     "23.5°C"
+    ],
+    "explanation": "30 − 6.5 = 23.5°C।"
+   },
+   "pa": {
+    "stem": "ਸਮੁੰਦਰ ਤਲ ਉੱਤੇ ਤਾਪਮਾਨ 30°C ਹੈ। ਹਰ 1,000 ਮੀਟਰ ਉੱਤੇ 6.5°C ਦੀ ਆਮ ਦਰ ਨਾਲ 1,000 ਮੀਟਰ ਦੀ ਉਚਾਈ ਉੱਤੇ ਤਾਪਮਾਨ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+    "options": [
+     "36.5°C",
+     "24°C",
+     "17°C",
+     "23.5°C"
+    ],
+    "explanation": "30 − 6.5 = 23.5°C।"
+   }
+  }
+ },
+ "WGE-001-CP009-Q-VP-E2-HEIGHT-2KM": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "What is the boundary between the troposphere and the stratosphere called?",
+    "options": [
+     "Stratopause",
+     "Mesopause",
+     "Ionopause",
+     "Tropopause"
+    ],
+    "explanation": "Temperature stops falling with height at the tropopause."
+   },
+   "hi": {
+    "stem": "क्षोभमंडल और समतापमंडल के बीच की सीमा को क्या कहते हैं?",
+    "options": [
+     "समतापसीमा",
+     "मध्यसीमा",
+     "आयनसीमा",
+     "क्षोभसीमा"
+    ],
+    "explanation": "क्षोभसीमा पर ऊँचाई के साथ तापमान का घटना रुक जाता है।"
+   },
+   "pa": {
+    "stem": "ਟਰੋਪੋਸਫੀਅਰ ਅਤੇ ਸਟ੍ਰੈਟੋਸਫੀਅਰ ਵਿਚਕਾਰਲੀ ਹੱਦ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਸਟ੍ਰੈਟੋਪੌਜ਼",
+     "ਮੈਸੋਪੌਜ਼",
+     "ਆਇਨੋਪੌਜ਼",
+     "ਟਰੋਪੋਪੌਜ਼"
+    ],
+    "explanation": "ਟਰੋਪੋਪੌਜ਼ ਉੱਤੇ ਉਚਾਈ ਨਾਲ ਤਾਪਮਾਨ ਦਾ ਘਟਣਾ ਰੁਕ ਜਾਂਦਾ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-ATMOSPHERE"
+  ]
+ },
+ "WGE-001-CP009-Q-VP-E2-LAPSE-3KM": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The temperature at sea level is 25°C. If it falls by 6.5°C per 1,000 m, what is it at a height of 4,000 m?",
+    "options": [
+     "−1°C",
+     "1°C",
+     "−6°C",
+     "12°C"
+    ],
+    "explanation": "The fall is 4 × 6.5 = 26°C. So 25 − 26 = −1°C."
+   },
+   "hi": {
+    "stem": "समुद्र तल पर तापमान 25°C है। यदि यह हर 1,000 मीटर पर 6.5°C घटे, तो 4,000 मीटर की ऊँचाई पर कितना होगा?",
+    "options": [
+     "−1°C",
+     "1°C",
+     "−6°C",
+     "12°C"
+    ],
+    "explanation": "गिरावट 4 × 6.5 = 26°C है। इसलिए 25 − 26 = −1°C।"
+   },
+   "pa": {
+    "stem": "ਸਮੁੰਦਰ ਤਲ ਉੱਤੇ ਤਾਪਮਾਨ 25°C ਹੈ। ਜੇ ਇਹ ਹਰ 1,000 ਮੀਟਰ ਉੱਤੇ 6.5°C ਘਟੇ, ਤਾਂ 4,000 ਮੀਟਰ ਦੀ ਉਚਾਈ ਉੱਤੇ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+    "options": [
+     "−1°C",
+     "1°C",
+     "−6°C",
+     "12°C"
+    ],
+    "explanation": "ਘਾਟਾ 4 × 6.5 = 26°C ਹੈ। ਇਸ ਲਈ 25 − 26 = −1°C।"
+   }
+  }
+ },
+ "WGE-001-CP009-Q-VP-E2-HEIGHT-3KM": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Exosphere\nB. Stratosphere\nC. Mesosphere\nD. Ionosphere\n1. Outermost layer\n2. Meteors burn up\n3. Ozone layer\n4. Reflects radio waves",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-1, C-3, D-2",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "Exosphere — Outermost layer; Stratosphere — Ozone layer; Mesosphere — Meteors burn up; Ionosphere — Reflects radio waves."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. बहिर्मंडल\nB. समतापमंडल\nC. मध्यमंडल\nD. आयनमंडल\n1. सबसे बाहरी परत\n2. उल्काएँ जल जाती हैं\n3. ओज़ोन परत\n4. रेडियो तरंगें लौटाता है",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-1, C-3, D-2",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "बहिर्मंडल — सबसे बाहरी परत; समतापमंडल — ओज़ोन परत; मध्यमंडल — उल्काएँ जल जाती हैं; आयनमंडल — रेडियो तरंगें लौटाता है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਐਕਸੋਸਫੀਅਰ\nB. ਸਟ੍ਰੈਟੋਸਫੀਅਰ\nC. ਮੈਸੋਸਫੀਅਰ\nD. ਆਇਨੋਸਫੀਅਰ\n1. ਸਭ ਤੋਂ ਬਾਹਰਲੀ ਪਰਤ\n2. ਉਲਕਾਵਾਂ ਸੜ ਜਾਂਦੀਆਂ ਹਨ\n3. ਓਜ਼ੋਨ ਪਰਤ\n4. ਰੇਡੀਓ ਤਰੰਗਾਂ ਮੋੜਦਾ ਹੈ",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-1, C-3, D-2",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "ਐਕਸੋਸਫੀਅਰ — ਸਭ ਤੋਂ ਬਾਹਰਲੀ ਪਰਤ; ਸਟ੍ਰੈਟੋਸਫੀਅਰ — ਓਜ਼ੋਨ ਪਰਤ; ਮੈਸੋਸਫੀਅਰ — ਉਲਕਾਵਾਂ ਸੜ ਜਾਂਦੀਆਂ ਹਨ; ਆਇਨੋਸਫੀਅਰ — ਰੇਡੀਓ ਤਰੰਗਾਂ ਮੋੜਦਾ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-ATMOSPHERE"
+  ]
+ },
+ "WGE-001-CP009-Q-VP-E2-LAPSE-4KM": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "The temperature at sea level is 20°C. If it falls by 6.5°C per 1,000 m, what is it outside an aircraft at 6,000 m?",
+    "options": [
+     "−39°C",
+     "−19°C",
+     "19°C",
+     "−13°C"
+    ],
+    "explanation": "The fall is 6 × 6.5 = 39°C. So 20 − 39 = −19°C."
+   },
+   "hi": {
+    "stem": "समुद्र तल पर तापमान 20°C है। यदि यह हर 1,000 मीटर पर 6.5°C घटे, तो 6,000 मीटर पर उड़ते विमान के बाहर कितना होगा?",
+    "options": [
+     "−39°C",
+     "−19°C",
+     "19°C",
+     "−13°C"
+    ],
+    "explanation": "गिरावट 6 × 6.5 = 39°C है। इसलिए 20 − 39 = −19°C।"
+   },
+   "pa": {
+    "stem": "ਸਮੁੰਦਰ ਤਲ ਉੱਤੇ ਤਾਪਮਾਨ 20°C ਹੈ। ਜੇ ਇਹ ਹਰ 1,000 ਮੀਟਰ ਉੱਤੇ 6.5°C ਘਟੇ, ਤਾਂ 6,000 ਮੀਟਰ ਉੱਤੇ ਉੱਡਦੇ ਜਹਾਜ਼ ਦੇ ਬਾਹਰ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+    "options": [
+     "−39°C",
+     "−19°C",
+     "19°C",
+     "−13°C"
+    ],
+    "explanation": "ਘਾਟਾ 6 × 6.5 = 39°C ਹੈ। ਇਸ ਲਈ 20 − 39 = −19°C।"
+   }
+  }
+ },
+ "WGE-001-CP009-Q-VP-E2-HEIGHT-4KM": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Layer of the atmosphere and its feature)",
+    "options": [
+     "Ionosphere — Ozone layer",
+     "Exosphere — Reflects radio waves",
+     "Mesosphere — Meteors burn up",
+     "Stratosphere — Clouds and rain"
+    ],
+    "explanation": "The correct pairs are: Mesosphere — Meteors burn up; Ionosphere — Reflects radio waves; Exosphere — Outermost layer; Stratosphere — Ozone layer."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (वायुमंडल की परत और उसकी विशेषता)",
+    "options": [
+     "आयनमंडल — ओज़ोन परत",
+     "बहिर्मंडल — रेडियो तरंगें लौटाता है",
+     "मध्यमंडल — उल्काएँ जल जाती हैं",
+     "समतापमंडल — बादल और वर्षा"
+    ],
+    "explanation": "सही युग्म: मध्यमंडल — उल्काएँ जल जाती हैं; आयनमंडल — रेडियो तरंगें लौटाता है; बहिर्मंडल — सबसे बाहरी परत; समतापमंडल — ओज़ोन परत।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਵਾਯੂਮੰਡਲ ਦੀ ਪਰਤ ਅਤੇ ਉਸ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ)",
+    "options": [
+     "ਆਇਨੋਸਫੀਅਰ — ਓਜ਼ੋਨ ਪਰਤ",
+     "ਐਕਸੋਸਫੀਅਰ — ਰੇਡੀਓ ਤਰੰਗਾਂ ਮੋੜਦਾ ਹੈ",
+     "ਮੈਸੋਸਫੀਅਰ — ਉਲਕਾਵਾਂ ਸੜ ਜਾਂਦੀਆਂ ਹਨ",
+     "ਸਟ੍ਰੈਟੋਸਫੀਅਰ — ਬੱਦਲ ਅਤੇ ਮੀਂਹ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਮੈਸੋਸਫੀਅਰ — ਉਲਕਾਵਾਂ ਸੜ ਜਾਂਦੀਆਂ ਹਨ; ਆਇਨੋਸਫੀਅਰ — ਰੇਡੀਓ ਤਰੰਗਾਂ ਮੋੜਦਾ ਹੈ; ਐਕਸੋਸਫੀਅਰ — ਸਭ ਤੋਂ ਬਾਹਰਲੀ ਪਰਤ; ਸਟ੍ਰੈਟੋਸਫੀਅਰ — ਓਜ਼ੋਨ ਪਰਤ।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-ATMOSPHERE"
+  ]
+ },
+ "WGE-001-CP009-Q-VP-E2-LAPSE-5KM": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The temperature of a town at 1,000 m is 22°C. At a fall of 6.5°C per 1,000 m, what is the temperature of a hill station above it at 3,000 m?",
+    "options": [
+     "9°C",
+     "15.5°C",
+     "2.5°C",
+     "35°C"
+    ],
+    "explanation": "The height difference is 2,000 m. The fall is 13°C, so 22 − 13 = 9°C."
+   },
+   "hi": {
+    "stem": "1,000 मीटर पर बसे नगर का तापमान 22°C है। हर 1,000 मीटर पर 6.5°C की गिरावट से उसके ऊपर 3,000 मीटर पर स्थित पर्वतीय नगर का तापमान कितना होगा?",
+    "options": [
+     "9°C",
+     "15.5°C",
+     "2.5°C",
+     "35°C"
+    ],
+    "explanation": "ऊँचाई का अंतर 2,000 मीटर है। गिरावट 13°C है, इसलिए 22 − 13 = 9°C।"
+   },
+   "pa": {
+    "stem": "1,000 ਮੀਟਰ ਉੱਤੇ ਵਸੇ ਸ਼ਹਿਰ ਦਾ ਤਾਪਮਾਨ 22°C ਹੈ। ਹਰ 1,000 ਮੀਟਰ ਉੱਤੇ 6.5°C ਦੇ ਘਾਟੇ ਨਾਲ ਉਸ ਤੋਂ ਉੱਪਰ 3,000 ਮੀਟਰ ਉੱਤੇ ਵਸੇ ਪਹਾੜੀ ਸ਼ਹਿਰ ਦਾ ਤਾਪਮਾਨ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+    "options": [
+     "9°C",
+     "15.5°C",
+     "2.5°C",
+     "35°C"
+    ],
+    "explanation": "ਉਚਾਈ ਦਾ ਫ਼ਰਕ 2,000 ਮੀਟਰ ਹੈ। ਘਾਟਾ 13°C ਹੈ, ਇਸ ਲਈ 22 − 13 = 9°C।"
+   }
+  }
+ },
+ "WGE-001-CP009-Q-VP-E2-HEIGHT-5KM": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Carbon dioxide\nB. Nitrogen\nC. Argon\nD. Oxygen\n1. About 0.93%\n2. About 78%\n3. About 21%\n4. About 0.04%",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-4, C-1, D-2",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "Carbon dioxide — About 0.04%; Nitrogen — About 78%; Argon — About 0.93%; Oxygen — About 21%."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. कार्बन डाइऑक्साइड\nB. नाइट्रोजन\nC. आर्गन\nD. ऑक्सीजन\n1. लगभग 0.93%\n2. लगभग 78%\n3. लगभग 21%\n4. लगभग 0.04%",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-4, C-1, D-2",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "कार्बन डाइऑक्साइड — लगभग 0.04%; नाइट्रोजन — लगभग 78%; आर्गन — लगभग 0.93%; ऑक्सीजन — लगभग 21%।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ\nB. ਨਾਈਟ੍ਰੋਜਨ\nC. ਆਰਗਨ\nD. ਆਕਸੀਜਨ\n1. ਲਗਭਗ 0.93%\n2. ਲਗਭਗ 78%\n3. ਲਗਭਗ 21%\n4. ਲਗਭਗ 0.04%",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-4, C-1, D-2",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ — ਲਗਭਗ 0.04%; ਨਾਈਟ੍ਰੋਜਨ — ਲਗਭਗ 78%; ਆਰਗਨ — ਲਗਭਗ 0.93%; ਆਕਸੀਜਨ — ਲਗਭਗ 21%।"
+   }
+  },
+  "sourceIds": [
+   "NCERT-XI-ATMOSPHERE"
+  ]
+ },
+ "WGE-001-CP009-Q-VP-E2-LAPSE-6KM": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The temperature on a hill 4,000 m high is 4°C. At the normal lapse rate of 6.5°C per 1,000 m, what is it at sea level?",
+    "options": [
+     "26°C",
+     "22°C",
+     "−22°C",
+     "30°C"
+    ],
+    "explanation": "The difference is 4 × 6.5 = 26°C. It is warmer at sea level, so 4 + 26 = 30°C."
+   },
+   "hi": {
+    "stem": "4,000 मीटर ऊँची पहाड़ी पर तापमान 4°C है। हर 1,000 मीटर पर 6.5°C की सामान्य दर से समुद्र तल पर तापमान कितना होगा?",
+    "options": [
+     "26°C",
+     "22°C",
+     "−22°C",
+     "30°C"
+    ],
+    "explanation": "अंतर 4 × 6.5 = 26°C है। समुद्र तल पर अधिक गर्मी होती है, इसलिए 4 + 26 = 30°C।"
+   },
+   "pa": {
+    "stem": "4,000 ਮੀਟਰ ਉੱਚੀ ਪਹਾੜੀ ਉੱਤੇ ਤਾਪਮਾਨ 4°C ਹੈ। ਹਰ 1,000 ਮੀਟਰ ਉੱਤੇ 6.5°C ਦੀ ਆਮ ਦਰ ਨਾਲ ਸਮੁੰਦਰ ਤਲ ਉੱਤੇ ਤਾਪਮਾਨ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+    "options": [
+     "26°C",
+     "22°C",
+     "−22°C",
+     "30°C"
+    ],
+    "explanation": "ਫ਼ਰਕ 4 × 6.5 = 26°C ਹੈ। ਸਮੁੰਦਰ ਤਲ ਉੱਤੇ ਵੱਧ ਗਰਮੀ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ 4 + 26 = 30°C।"
+   }
+  }
+ },
+ "WGE-001-CP009-Q-VP-E2-HEIGHT-6KM": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "It is 32.5°C at sea level. If temperature falls by 6.5°C per 1,000 m, at what height will it be 0°C?",
+    "options": [
+     "3,250 m",
+     "4,500 m",
+     "6,500 m",
+     "5,000 m"
+    ],
+    "explanation": "32.5 ÷ 6.5 = 5, so the temperature reaches 0°C at 5,000 m."
+   },
+   "hi": {
+    "stem": "समुद्र तल पर तापमान 32.5°C है। यदि यह हर 1,000 मीटर पर 6.5°C घटे, तो किस ऊँचाई पर 0°C होगा?",
+    "options": [
+     "3,250 मीटर",
+     "4,500 मीटर",
+     "6,500 मीटर",
+     "5,000 मीटर"
+    ],
+    "explanation": "32.5 ÷ 6.5 = 5, इसलिए 5,000 मीटर पर तापमान 0°C हो जाएगा।"
+   },
+   "pa": {
+    "stem": "ਸਮੁੰਦਰ ਤਲ ਉੱਤੇ ਤਾਪਮਾਨ 32.5°C ਹੈ। ਜੇ ਇਹ ਹਰ 1,000 ਮੀਟਰ ਉੱਤੇ 6.5°C ਘਟੇ, ਤਾਂ ਕਿਹੜੀ ਉਚਾਈ ਉੱਤੇ 0°C ਹੋਵੇਗਾ?",
+    "options": [
+     "3,250 ਮੀਟਰ",
+     "4,500 ਮੀਟਰ",
+     "6,500 ਮੀਟਰ",
+     "5,000 ਮੀਟਰ"
+    ],
+    "explanation": "32.5 ÷ 6.5 = 5, ਇਸ ਲਈ 5,000 ਮੀਟਰ ਉੱਤੇ ਤਾਪਮਾਨ 0°C ਹੋ ਜਾਵੇਗਾ।"
+   }
+  }
  }
 }
