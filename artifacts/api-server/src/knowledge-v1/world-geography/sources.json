@@ -1123,5 +1123,50 @@
     "kind": "primary-educational",
     "consultedOn": "2026-12-25",
     "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "USGS-EQ-SEVERITY",
+    "title": "USGS: The Severity of an Earthquake",
+    "url": "https://pubs.usgs.gov/gip/earthq4/severitygip.html",
+    "section": "Magnitude and intensity",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-26",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "SI-HIGHEST-VOLCANO",
+    "title": "Smithsonian Global Volcanism Program FAQ: What is the world's highest volcano?",
+    "url": "https://webarchive.library.unt.edu/web/20090808025424/http:/www.volcano.si.edu/faq/index.cfm?faq=04",
+    "section": "Nevados Ojos del Salado",
+    "kind": "primary-scientific",
+    "consultedOn": "2026-12-26",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "NATGEO-DELTA",
+    "title": "National Geographic Education: Delta",
+    "url": "https://education.nationalgeographic.org/resource/delta/",
+    "section": "Types of deltas",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-26",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "NCERT-XI-ATMOSPHERE",
+    "title": "NCERT Class XI Fundamentals of Physical Geography, Chapter 7 (SATHEE/IIT Kanpur edition)",
+    "url": "https://sathee.iitk.ac.in/ncert-books/class-11/geography/fundamental-of-physical-geography/chapter-07-composition-and-structure-of-atmosphere",
+    "section": "Composition and structure of the atmosphere",
+    "kind": "primary-educational",
+    "consultedOn": "2026-12-26",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "MET-OFFICE-WIND-NAMES",
+    "title": "Met Office: Winds of the world",
+    "url": "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/wind/wind-names",
+    "section": "Local wind names",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-26",
+    "retrievalStatus": "search-excerpt"
   }
 ]

@@ -10,34 +10,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which feature distinguishes a glacier from a seasonal snowfield?",
+        "stem": "A large mass of ice that moves slowly over land is called a:",
         "options": [
-          "Persistent land ice that moves under its own weight",
-          "Snow that melts completely each summer",
-          "Sea ice carried by ocean currents",
-          "A frozen lake surface that remains stationary"
+          "Glacier",
+          "Iceberg",
+          "Snow line",
+          "Avalanche"
         ],
-        "explanation": "Glaciers form from accumulated snow and move slowly. Their moving ice can erode, transport and deposit material."
+        "explanation": "An iceberg is a large piece of ice floating in the sea."
       },
       "hi": {
-        "stem": "कौन-सी विशेषता हिमनद को मौसमी हिमक्षेत्र से अलग करती है?",
+        "stem": "ज़मीन पर धीरे-धीरे खिसकने वाले बर्फ़ के विशाल पिंड को क्या कहते हैं?",
         "options": [
-          "अपने भार से चलने वाला स्थायी स्थलीय हिमपिंड",
-          "हर गर्मी में पूरी तरह पिघलने वाली बर्फ",
-          "महासागरीय धाराओं से बहती समुद्री बर्फ",
-          "स्थिर रहने वाली झील की जमी सतह"
+          "हिमनद",
+          "हिमखंड",
+          "हिमरेखा",
+          "हिमस्खलन"
         ],
-        "explanation": "हिमनद जमा हिम से बनते और धीरे चलते हैं। चलती बर्फ पदार्थ काटती, ढोती और जमाती है।"
+        "explanation": "हिमखंड समुद्र में तैरता बर्फ़ का बड़ा टुकड़ा है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਵਿਸ਼ੇਸ਼ਤਾ ਹਿਮਨਦ ਨੂੰ ਮੌਸਮੀ ਬਰਫ਼ ਵਾਲੇ ਖੇਤਰ ਤੋਂ ਵੱਖ ਕਰਦੀ ਹੈ?",
+        "stem": "ਜ਼ਮੀਨ ਉੱਤੇ ਹੌਲੀ-ਹੌਲੀ ਖਿਸਕਣ ਵਾਲੇ ਬਰਫ਼ ਦੇ ਵਿਸ਼ਾਲ ਢੇਰ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਆਪਣੇ ਭਾਰ ਨਾਲ ਚੱਲਣ ਵਾਲਾ ਸਥਾਈ ਥਲੀ ਬਰਫ਼ ਦਾ ਪਿੰਡ",
-          "ਹਰ ਗਰਮੀ ਵਿੱਚ ਪੂਰੀ ਤਰ੍ਹਾਂ ਪਿਘਲਣ ਵਾਲੀ ਬਰਫ਼",
-          "ਸਮੁੰਦਰੀ ਧਾਰਾਵਾਂ ਨਾਲ ਵਹਿੰਦੀ ਸਮੁੰਦਰੀ ਬਰਫ਼",
-          "ਝੀਲ ਦੀ ਜੰਮੀ ਹੋਈ ਸਥਿਰ ਸਤਹ"
+          "ਗਲੇਸ਼ੀਅਰ",
+          "ਬਰਫ਼ ਦਾ ਤੋਦਾ",
+          "ਬਰਫ਼ ਰੇਖਾ",
+          "ਬਰਫ਼ ਖਿਸਕਣਾ"
         ],
-        "explanation": "ਹਿਮਨਦ ਜਮ੍ਹਾਂ ਬਰਫ਼ ਤੋਂ ਬਣਦੇ ਅਤੇ ਹੌਲੀ ਚੱਲਦੇ ਹਨ। ਚੱਲਦੀ ਬਰਫ਼ ਪਦਾਰਥ ਕੱਟਦੀ, ਢੋਂਦੀ ਅਤੇ ਜਮ੍ਹਾਂ ਕਰਦੀ ਹੈ।"
+        "explanation": "ਬਰਫ਼ ਦਾ ਤੋਦਾ ਸਮੁੰਦਰ ਵਿੱਚ ਤੈਰਦਾ ਬਰਫ਼ ਦਾ ਵੱਡਾ ਟੁਕੜਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -53,34 +53,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "What is a bowl-shaped depression at the head of a glacial valley called?",
+        "stem": "The armchair-shaped hollow made by a glacier on a mountain side is called a:",
         "options": [
           "Cirque",
-          "Arête",
           "Drumlin",
+          "Esker",
           "Moraine"
         ],
-        "explanation": "A cirque is an erosional hollow shaped by a glacier. A small lake may occupy it after the ice melts."
+        "explanation": "It is also called a corrie. A lake formed in it is called a tarn."
       },
       "hi": {
-        "stem": "हिमनदीय घाटी के ऊपरी सिरे पर कटोरे जैसा गर्त क्या कहलाता है?",
+        "stem": "पर्वत की ढाल पर हिमनद द्वारा बने आरामकुर्सी जैसे गड्ढे को क्या कहते हैं?",
         "options": [
           "सर्क",
-          "अरेत",
           "ड्रमलिन",
+          "एस्कर",
           "हिमोढ़"
         ],
-        "explanation": "सर्क हिमनद के अपरदन से बना गर्त है। बर्फ पिघलने के बाद इसमें छोटी झील हो सकती है।"
+        "explanation": "सर्क में बनी झील को टार्न कहते हैं।"
       },
       "pa": {
-        "stem": "ਹਿਮਨਦੀ ਘਾਟੀ ਦੇ ਉੱਪਰਲੇ ਸਿਰੇ ਉੱਤੇ ਕਟੋਰੇ ਵਰਗੇ ਖੱਡੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਪਹਾੜ ਦੀ ਢਲਾਣ ਉੱਤੇ ਗਲੇਸ਼ੀਅਰ ਵੱਲੋਂ ਬਣਾਏ ਬਾਂਹਵਾਲੀ ਕੁਰਸੀ ਵਰਗੇ ਟੋਏ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
           "ਸਰਕ",
-          "ਅਰੇਤ",
           "ਡਰਮਲਿਨ",
-          "ਮੋਰੇਨ"
+          "ਐਸਕਰ",
+          "ਹਿਮੋੜ੍ਹ"
         ],
-        "explanation": "ਸਰਕ ਹਿਮਨਦ ਦੇ ਕਟਾਅ ਨਾਲ ਬਣਿਆ ਟੋਆ ਹੈ। ਬਰਫ਼ ਪਿਘਲਣ ਤੋਂ ਬਾਅਦ ਇਸ ਵਿੱਚ ਛੋਟੀ ਝੀਲ ਹੋ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਸਰਕ ਵਿੱਚ ਬਣੀ ਝੀਲ ਨੂੰ ਟਾਰਨ ਕਹਿੰਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -96,34 +96,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which glacial landform is a sharp ridge between adjacent cirques?",
+        "stem": "The sharp ridge between two neighbouring cirques is called an:",
         "options": [
-          "Arête",
-          "Horn",
-          "Moraine",
-          "Drumlin"
+          "Arete",
+          "Esker",
+          "Inselberg",
+          "Atoll"
         ],
-        "explanation": "Glacial erosion on both sides narrows a ridge into an arête. It is an erosional feature, not deposited debris."
+        "explanation": "Glaciers wear away the rock from both sides and leave a knife-like edge."
       },
       "hi": {
-        "stem": "पास-पास के सर्कों के बीच तीखी कटक वाला हिमनदीय स्थलरूप क्या कहलाता है?",
+        "stem": "दो पास-पास के सर्कों के बीच की तीखी कटक को क्या कहते हैं?",
         "options": [
           "अरेत",
-          "हॉर्न",
-          "हिमोढ़",
-          "ड्रमलिन"
+          "एस्कर",
+          "इंसेलबर्ग",
+          "एटोल"
         ],
-        "explanation": "दोनों ओर हिमनदीय कटाव धार को संकरा करके अरीत बनाता है। यह अपरदित आकृति है, जमा मलबा नहीं।"
+        "explanation": "हिमनद दोनों ओर से चट्टान को काटते हैं और चाकू जैसी धार बच जाती है।"
       },
       "pa": {
-        "stem": "ਨਾਲ-ਨਾਲ ਦੇ ਸਰਕਾਂ ਵਿਚਕਾਰ ਤਿੱਖੀ ਪਹਾੜੀ ਧਾਰ ਵਾਲੇ ਹਿਮਨਦੀ ਭੂ-ਰੂਪ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਨਾਲ-ਨਾਲ ਬਣੇ ਦੋ ਸਰਕਾਂ ਵਿਚਕਾਰਲੀ ਤਿੱਖੀ ਧਾਰ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਅਰੇਤ",
-          "ਹੌਰਨ",
-          "ਮੋਰੇਨ",
-          "ਡਰਮਲਿਨ"
+          "ਅਰੇਟ",
+          "ਐਸਕਰ",
+          "ਇੰਸਲਬਰਗ",
+          "ਐਟੋਲ"
         ],
-        "explanation": "ਦੋਵੇਂ ਪਾਸੇ ਹਿਮਨਦੀ ਕਟਾਅ ਧਾਰ ਨੂੰ ਤੰਗ ਕਰਕੇ ਅਰੇਤ ਬਣਾਉਂਦਾ ਹੈ। ਇਹ ਕੱਟੀ ਆਕ੍ਰਿਤੀ ਹੈ, ਜਮ੍ਹਾਂ ਮਲਬਾ ਨਹੀਂ।"
+        "explanation": "ਗਲੇਸ਼ੀਅਰ ਦੋਵੇਂ ਪਾਸਿਓਂ ਚੱਟਾਨ ਨੂੰ ਕੱਟਦੇ ਹਨ ਅਤੇ ਚਾਕੂ ਵਰਗੀ ਧਾਰ ਬਚ ਜਾਂਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -139,34 +139,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Glacial erosion on several sides of a mountain produces a pyramidal peak called a:",
+        "stem": "The Matterhorn peak in the Alps is an example of which glacial landform?",
         "options": [
           "Horn",
-          "Arête",
           "Drumlin",
-          "Moraine"
+          "Esker",
+          "Fjord"
         ],
-        "explanation": "Several cirques can cut back towards the same summit. Their combined erosion leaves a sharp pyramidal horn."
+        "explanation": "A horn is a pyramid-shaped peak formed when cirques cut a mountain from several sides."
       },
       "hi": {
-        "stem": "पर्वत के कई ओर हिमनदीय अपरदन से बनी पिरामिड जैसी चोटी क्या कहलाती है?",
+        "stem": "आल्प्स की मैटरहॉर्न चोटी किस हिमानी स्थलाकृति का उदाहरण है?",
         "options": [
           "हॉर्न",
-          "अरेत",
           "ड्रमलिन",
-          "हिमोढ़"
+          "एस्कर",
+          "फ़ियोर्ड"
         ],
-        "explanation": "कई सर्क एक ही शिखर की ओर पीछे कट सकते हैं। संयुक्त कटाव तीखी पिरामिडाकार चोटी छोड़ता है।"
+        "explanation": "कई ओर से सर्कों के कटाव से बनी पिरामिड जैसी चोटी को हॉर्न कहते हैं।"
       },
       "pa": {
-        "stem": "ਪਹਾੜ ਦੇ ਕਈ ਪਾਸਿਆਂ ਉੱਤੇ ਹਿਮਨਦੀ ਕਟਾਅ ਨਾਲ ਬਣੀ ਪਿਰਾਮਿਡ ਵਰਗੀ ਚੋਟੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਐਲਪਸ ਦੀ ਮੈਟਰਹੌਰਨ ਚੋਟੀ ਗਲੇਸ਼ੀਅਰ ਦੇ ਕਿਹੜੇ ਭੂ-ਰੂਪ ਦੀ ਉਦਾਹਰਨ ਹੈ?",
         "options": [
           "ਹੌਰਨ",
-          "ਅਰੇਤ",
           "ਡਰਮਲਿਨ",
-          "ਮੋਰੇਨ"
+          "ਐਸਕਰ",
+          "ਫ਼ਿਓਰਡ"
         ],
-        "explanation": "ਕਈ ਸਰਕ ਇੱਕੋ ਸਿਖਰ ਵੱਲ ਪਿੱਛੇ ਕੱਟ ਸਕਦੇ ਹਨ। ਇਕੱਠਾ ਕਟਾਅ ਤਿੱਖੀ ਪਿਰਾਮਿਡ ਵਰਗੀ ਚੋਟੀ ਛੱਡਦਾ ਹੈ।"
+        "explanation": "ਜਦੋਂ ਸਰਕ ਪਹਾੜ ਨੂੰ ਕਈ ਪਾਸਿਓਂ ਕੱਟਦੇ ਹਨ, ਤਾਂ ਪਿਰਾਮਿਡ ਵਰਗੀ ਚੋਟੀ ਬਣਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -182,34 +182,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "What is the typical cross-sectional shape of a glacial trough?",
+        "stem": "A U-shaped valley is formed by which agent?",
         "options": [
-          "U-shaped",
-          "V-shaped",
-          "Narrow and vertical-sided",
-          "Broad and nearly flat without steep sides"
+          "Glacier",
+          "River",
+          "Wind",
+          "Underground water"
         ],
-        "explanation": "Glacial erosion widens and deepens the valley. This produces a relatively wide floor and steep sides."
+        "explanation": "A glacier cuts both the floor and the sides of the valley."
       },
       "hi": {
-        "stem": "हिमनदीय घाटी का अनुप्रस्थ आकार सामान्यतः कैसा होता है?",
+        "stem": "यू-आकार की घाटी किससे बनती है?",
         "options": [
-          "यू-आकार",
-          "वी-आकार",
-          "संकरी और खड़ी दीवारों वाली",
-          "तीव्र पार्श्व ढालों के बिना चौड़ी और लगभग समतल"
+          "हिमनद",
+          "नदी",
+          "पवन",
+          "भूमिगत जल"
         ],
-        "explanation": "हिमनदीय कटाव घाटी को चौड़ा और गहरा करता है। इससे अपेक्षाकृत चौड़ा तल और खड़े किनारे बनते हैं।"
+        "explanation": "हिमनद घाटी के तल और किनारों दोनों को काटता है।"
       },
       "pa": {
-        "stem": "ਹਿਮਨਦੀ ਘਾਟੀ ਨੂੰ ਆਰ-ਪਾਰ ਦੇਖਣ ਉੱਤੇ ਇਸ ਦਾ ਆਕਾਰ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੋ ਜਿਹਾ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਯੂ-ਆਕਾਰ ਦੀ ਘਾਟੀ ਕਿਸ ਨਾਲ ਬਣਦੀ ਹੈ?",
         "options": [
-          "ਯੂ-ਆਕਾਰ",
-          "ਵੀ-ਆਕਾਰ",
-          "ਤੰਗ ਅਤੇ ਖੜ੍ਹੀਆਂ ਕੰਧਾਂ ਵਾਲੀ",
-          "ਤਿੱਖੇ ਪਾਸਿਆਂ ਤੋਂ ਬਿਨਾਂ ਚੌੜੀ ਅਤੇ ਲਗਭਗ ਪੱਧਰੀ"
+          "ਗਲੇਸ਼ੀਅਰ",
+          "ਦਰਿਆ",
+          "ਹਵਾ",
+          "ਜ਼ਮੀਨ ਹੇਠਲਾ ਪਾਣੀ"
         ],
-        "explanation": "ਹਿਮਨਦੀ ਕਟਾਅ ਘਾਟੀ ਨੂੰ ਚੌੜਾ ਅਤੇ ਡੂੰਘਾ ਕਰਦਾ ਹੈ। ਇਸ ਨਾਲ ਮੁਕਾਬਲਤਨ ਚੌੜਾ ਤਲ ਅਤੇ ਖੜ੍ਹੇ ਕਿਨਾਰੇ ਬਣਦੇ ਹਨ।"
+        "explanation": "ਗਲੇਸ਼ੀਅਰ ਘਾਟੀ ਦੇ ਤਲ ਅਤੇ ਪਾਸਿਆਂ ਦੋਵਾਂ ਨੂੰ ਕੱਟਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -225,34 +225,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "A tributary glacial valley ends above the floor of the main valley. What is it called?",
+        "stem": "The valley of a small glacier that ends high above the main glacial valley is called a:",
         "options": [
           "Hanging valley",
           "Rift valley",
-          "Gorge",
-          "U-shaped main valley"
+          "Blind valley",
+          "V-shaped valley"
         ],
-        "explanation": "The larger main glacier often cuts deeper than its tributary. After melting, the tributary valley can end high above the main floor."
+        "explanation": "Rivers often fall from it into the main valley as waterfalls."
       },
       "hi": {
-        "stem": "एक सहायक हिमनदीय घाटी का तल मुख्य घाटी के तल से ऊपर रह जाता है। यह क्या कहलाती है?",
+        "stem": "छोटे हिमनद की वह घाटी, जो मुख्य हिमानी घाटी से ऊँचाई पर समाप्त होती है, क्या कहलाती है?",
         "options": [
           "लटकती घाटी",
           "भ्रंश घाटी",
-          "महाखड्ड",
-          "यू-आकार की मुख्य घाटी"
+          "अंधी घाटी",
+          "वी-आकार की घाटी"
         ],
-        "explanation": "बड़ा मुख्य हिमनद सहायक से अधिक गहरा काटता है। पिघलने के बाद सहायक घाटी मुख्य तल से ऊपर समाप्त हो सकती है।"
+        "explanation": "यहाँ से नदियाँ अक्सर जलप्रपात बनकर मुख्य घाटी में गिरती हैं।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਸਹਾਇਕ ਹਿਮਨਦੀ ਘਾਟੀ ਦਾ ਤਲ ਮੁੱਖ ਘਾਟੀ ਦੇ ਤਲ ਤੋਂ ਉੱਪਰ ਰਹਿ ਜਾਂਦਾ ਹੈ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਛੋਟੇ ਗਲੇਸ਼ੀਅਰ ਦੀ ਉਹ ਘਾਟੀ, ਜੋ ਮੁੱਖ ਗਲੇਸ਼ੀਅਰ ਘਾਟੀ ਤੋਂ ਉਚਾਈ ਉੱਤੇ ਮੁੱਕਦੀ ਹੈ, ਕੀ ਅਖਵਾਉਂਦੀ ਹੈ?",
         "options": [
-          "ਲਟਕਦੀ ਘਾਟੀ",
+          "ਲਟਕਵੀਂ ਘਾਟੀ",
           "ਰਿਫ਼ਟ ਘਾਟੀ",
-          "ਡੂੰਘੀ ਤੰਗ ਘਾਟੀ",
-          "ਯੂ-ਆਕਾਰ ਦੀ ਮੁੱਖ ਘਾਟੀ"
+          "ਬੰਦ ਘਾਟੀ",
+          "ਵੀ-ਆਕਾਰ ਦੀ ਘਾਟੀ"
         ],
-        "explanation": "ਵੱਡਾ ਮੁੱਖ ਹਿਮਨਦ ਸਹਾਇਕ ਨਾਲੋਂ ਵੱਧ ਡੂੰਘਾ ਕੱਟਦਾ ਹੈ। ਪਿਘਲਣ ਤੋਂ ਬਾਅਦ ਸਹਾਇਕ ਘਾਟੀ ਮੁੱਖ ਤਲ ਤੋਂ ਉੱਪਰ ਮੁੱਕ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਇੱਥੋਂ ਨਦੀਆਂ ਅਕਸਰ ਝਰਨਾ ਬਣ ਕੇ ਮੁੱਖ ਘਾਟੀ ਵਿੱਚ ਡਿੱਗਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -260,7 +260,7 @@
   {
     "id": "WGE-001-CP008-Q007",
     "cpId": "WGE-001-CP008",
-    "objective": "fjord",
+    "objective": "fjord-coast-country",
     "difficulty": "Easy",
     "sourceIds": [
       "NCERT-LANDFORMS",
@@ -268,34 +268,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "How is a fjord formed?",
+        "stem": "Which country is famous for its fjord coast?",
         "options": [
-          "By seawater flooding a glacial valley",
-          "By a river depositing sediment at its mouth",
-          "By wind eroding a coastal basin",
-          "By waves joining an island to the mainland"
+          "Norway",
+          "India",
+          "Brazil",
+          "Egypt"
         ],
-        "explanation": "When the sea enters a deeply eroded glacial valley, a fjord forms. Norway has many well-known examples."
+        "explanation": "A fjord is a deep glacial valley filled by sea water."
       },
       "hi": {
-        "stem": "फ्योर्ड का निर्माण कैसे होता है?",
+        "stem": "फ़ियोर्ड तट के लिए कौन-सा देश प्रसिद्ध है?",
         "options": [
-          "हिमनदीय घाटी में समुद्री जल भरने से",
-          "नदी के मुहाने पर तलछट जमा होने से",
-          "हवा द्वारा तटीय बेसिन काटने से",
-          "लहरों द्वारा द्वीप को मुख्य भूभाग से जोड़ने से"
+          "नॉर्वे",
+          "भारत",
+          "ब्राज़ील",
+          "मिस्र"
         ],
-        "explanation": "समुद्र के गहरी हिमनदीय घाटी में भरने से फ्योर्ड बनता है। नॉर्वे में इसके अनेक प्रसिद्ध उदाहरण हैं।"
+        "explanation": "समुद्री जल से भरी गहरी हिमानी घाटी को फ़ियोर्ड कहते हैं।"
       },
       "pa": {
-        "stem": "ਫਿਓਰਡ ਕਿਵੇਂ ਬਣਦਾ ਹੈ?",
+        "stem": "ਫ਼ਿਓਰਡ ਤੱਟ ਲਈ ਕਿਹੜਾ ਦੇਸ਼ ਮਸ਼ਹੂਰ ਹੈ?",
         "options": [
-          "ਹਿਮਨਦੀ ਘਾਟੀ ਵਿੱਚ ਸਮੁੰਦਰ ਦਾ ਪਾਣੀ ਭਰਨ ਨਾਲ",
-          "ਦਰਿਆ ਦੇ ਮੁਹਾਣੇ ਉੱਤੇ ਤਲਛਟ ਜਮ੍ਹਾਂ ਹੋਣ ਨਾਲ",
-          "ਹਵਾ ਵੱਲੋਂ ਤੱਟੀ ਬੇਸਿਨ ਕੱਟਣ ਨਾਲ",
-          "ਲਹਿਰਾਂ ਵੱਲੋਂ ਟਾਪੂ ਨੂੰ ਮੁੱਖ ਥਲ ਨਾਲ ਜੋੜਨ ਨਾਲ"
+          "ਨਾਰਵੇ",
+          "ਭਾਰਤ",
+          "ਬ੍ਰਾਜ਼ੀਲ",
+          "ਮਿਸਰ"
         ],
-        "explanation": "ਸਮੁੰਦਰ ਦੇ ਡੂੰਘੀ ਹਿਮਨਦੀ ਘਾਟੀ ਵਿੱਚ ਭਰਨ ਨਾਲ ਫਿਓਰਡ ਬਣਦਾ ਹੈ। ਨਾਰਵੇ ਵਿੱਚ ਇਸ ਦੀਆਂ ਕਈ ਮਸ਼ਹੂਰ ਮਿਸਾਲਾਂ ਹਨ।"
+        "explanation": "ਸਮੁੰਦਰ ਦੇ ਪਾਣੀ ਨਾਲ ਭਰੀ ਗਲੇਸ਼ੀਅਰ ਦੀ ਡੂੰਘੀ ਘਾਟੀ ਨੂੰ ਫ਼ਿਓਰਡ ਕਹਿੰਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -311,34 +311,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which landform consists of debris deposited directly by a glacier?",
+        "stem": "The rocks, sand and clay deposited by a glacier are called:",
         "options": [
           "Moraine",
-          "Cirque",
-          "Arête",
-          "Horn"
+          "Loess",
+          "Delta",
+          "Stalactite"
         ],
-        "explanation": "Moraines are accumulations of glacial debris. They can occur along a glacier's sides, middle or former front."
+        "explanation": "Moraines may be terminal, lateral, medial or ground moraines."
       },
       "hi": {
-        "stem": "कौन-सा स्थलरूप हिमनद द्वारा सीधे जमा किए गए मलबे से बनता है?",
+        "stem": "हिमनद द्वारा जमा किए गए पत्थर, रेत और मिट्टी को क्या कहते हैं?",
         "options": [
           "हिमोढ़",
-          "सर्क",
-          "अरेत",
-          "हॉर्न"
+          "लोएस",
+          "डेल्टा",
+          "स्टैलेक्टाइट"
         ],
-        "explanation": "हिमोढ़ हिमनदीय मलबे के जमाव हैं। वे किनारे, मध्य या पुराने अग्रभाग पर हो सकते हैं।"
+        "explanation": "हिमोढ़ अंतिम, पार्श्विक, मध्यस्थ और तलस्थ प्रकार के होते हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਭੂ-ਰੂਪ ਹਿਮਨਦ ਵੱਲੋਂ ਸਿੱਧਾ ਜਮ੍ਹਾਂ ਕੀਤੇ ਮਲਬੇ ਤੋਂ ਬਣਦਾ ਹੈ?",
+        "stem": "ਗਲੇਸ਼ੀਅਰ ਵੱਲੋਂ ਛੱਡੇ ਪੱਥਰ, ਰੇਤ ਅਤੇ ਮਿੱਟੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਮੋਰੇਨ",
-          "ਸਰਕ",
-          "ਅਰੇਤ",
-          "ਹੌਰਨ"
+          "ਹਿਮੋੜ੍ਹ",
+          "ਲੋਐੱਸ",
+          "ਡੈਲਟਾ",
+          "ਸਟੈਲੇਕਟਾਈਟ"
         ],
-        "explanation": "ਹਿਮੋੜ ਹਿਮਨਦੀ ਮਲਬੇ ਦੀਆਂ ਜਮ੍ਹਾਂਵਟਾਂ ਹਨ। ਉਹ ਕਿਨਾਰੇ, ਵਿਚਕਾਰ ਜਾਂ ਪੁਰਾਣੇ ਅਗਲੇ ਸਿਰੇ ਉੱਤੇ ਹੋ ਸਕਦੇ ਹਨ।"
+        "explanation": "ਹਿਮੋੜ੍ਹ ਗਲੇਸ਼ੀਅਰ ਦੇ ਸਿਰੇ, ਪਾਸਿਆਂ, ਵਿਚਕਾਰ ਜਾਂ ਤਲ ਉੱਤੇ ਬਣਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -346,7 +346,7 @@
   {
     "id": "WGE-001-CP008-Q009",
     "cpId": "WGE-001-CP008",
-    "objective": "terminal-moraine",
+    "objective": "lateral-moraine",
     "difficulty": "Medium",
     "sourceIds": [
       "NCERT-LANDFORMS",
@@ -354,34 +354,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "What does a terminal moraine mark?",
+        "stem": "The moraine deposited along the sides of a glacial valley is called:",
         "options": [
-          "The farthest advance of a glacier during a particular episode",
-          "The line where annual accumulation equals annual melting",
-          "The upper limit of the glacier’s snowfield",
-          "The margin between two merging glaciers"
+          "Lateral moraine",
+          "Terminal moraine",
+          "Medial moraine",
+          "Ground moraine"
         ],
-        "explanation": "Debris accumulates at the glacier's end. A terminal moraine records the limit of an advance, not necessarily all advances in its history."
+        "explanation": "A terminal moraine is found at the end of a glacier. A medial moraine is in the middle."
       },
       "hi": {
-        "stem": "अंतस्थ हिमोढ़ किस स्थिति को दर्शाता है?",
+        "stem": "हिमानी घाटी के किनारों पर जमा हिमोढ़ को क्या कहते हैं?",
         "options": [
-          "किसी विशेष चरण में हिमनद के सबसे आगे तक पहुँचने की सीमा",
-          "वार्षिक हिम संचय और पिघलाव के बराबर होने की रेखा",
-          "हिमनद के हिमक्षेत्र की ऊपरी सीमा",
-          "दो मिलते हिमनदों के बीच की सीमा"
+          "पार्श्विक हिमोढ़",
+          "अंतिम हिमोढ़",
+          "मध्यस्थ हिमोढ़",
+          "तलस्थ हिमोढ़"
         ],
-        "explanation": "मलबा हिमनद के अंत में जमा होता है। अंत्य हिमोढ़ एक अग्रगमन की सीमा बताता है, पूरे इतिहास के हर अग्रगमन की नहीं।"
+        "explanation": "अंतिम हिमोढ़ हिमनद के छोर पर और मध्यस्थ हिमोढ़ बीच में मिलता है।"
       },
       "pa": {
-        "stem": "ਅੰਤਲਾ ਮੋਰੇਨ ਕਿਹੜੀ ਸਥਿਤੀ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ?",
+        "stem": "ਗਲੇਸ਼ੀਅਰ ਘਾਟੀ ਦੇ ਪਾਸਿਆਂ ਉੱਤੇ ਜੰਮੇ ਹਿਮੋੜ੍ਹ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਕਿਸੇ ਖ਼ਾਸ ਪੜਾਅ ਵਿੱਚ ਹਿਮਨਦ ਦੇ ਸਭ ਤੋਂ ਅੱਗੇ ਪਹੁੰਚਣ ਦੀ ਹੱਦ",
-          "ਸਾਲਾਨਾ ਬਰਫ਼ ਜਮ੍ਹਾਂ ਹੋਣ ਅਤੇ ਪਿਘਲਣ ਦੇ ਬਰਾਬਰ ਹੋਣ ਦੀ ਰੇਖਾ",
-          "ਹਿਮਨਦ ਦੇ ਬਰਫ਼ ਵਾਲੇ ਖੇਤਰ ਦੀ ਉੱਪਰਲੀ ਹੱਦ",
-          "ਦੋ ਮਿਲਦੇ ਹਿਮਨਦਾਂ ਵਿਚਕਾਰ ਹੱਦ"
+          "ਪਾਸੇ ਦਾ ਹਿਮੋੜ੍ਹ",
+          "ਸਿਰੇ ਦਾ ਹਿਮੋੜ੍ਹ",
+          "ਵਿਚਕਾਰਲਾ ਹਿਮੋੜ੍ਹ",
+          "ਤਲ ਦਾ ਹਿਮੋੜ੍ਹ"
         ],
-        "explanation": "ਮਲਬਾ ਹਿਮਨਦ ਦੇ ਅੰਤ ਉੱਤੇ ਜਮ੍ਹਾਂ ਹੁੰਦਾ ਹੈ। ਅੰਤਲਾ ਹਿਮੋੜ ਇੱਕ ਵਾਰ ਅੱਗੇ ਵਧਣ ਦੀ ਹੱਦ ਦੱਸਦਾ ਹੈ, ਪੂਰੇ ਇਤਿਹਾਸ ਦੀ ਹਰ ਪਹੁੰਚ ਨਹੀਂ।"
+        "explanation": "ਸਿਰੇ ਦਾ ਹਿਮੋੜ੍ਹ ਗਲੇਸ਼ੀਅਰ ਦੇ ਅਖ਼ੀਰਲੇ ਸਿਰੇ ਉੱਤੇ ਅਤੇ ਵਿਚਕਾਰਲਾ ਹਿਮੋੜ੍ਹ ਗਲੇਸ਼ੀਅਰ ਦੇ ਵਿਚਕਾਰ ਮਿਲਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -389,7 +389,7 @@
   {
     "id": "WGE-001-CP008-Q010",
     "cpId": "WGE-001-CP008",
-    "objective": "till-outwash",
+    "objective": "glacial-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "NCERT-LANDFORMS",
@@ -397,34 +397,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "How does glacial till differ from outwash?",
+        "stem": "Consider the following statements:\nI. Cirques and horns are formed by glacial erosion.\nII. Drumlins and eskers are formed by glacial deposition.\nIII. A fjord is formed by wind.\nHow many of the above statements are correct?",
         "options": [
-          "Till is deposited directly by ice; outwash by meltwater",
-          "Till is deposited by meltwater; outwash directly by ice",
-          "Both are deposited directly by ice without flowing water",
-          "Till is wind-deposited; outwash is wave-deposited"
+          "Only two",
+          "Only one",
+          "All three",
+          "None"
         ],
-        "explanation": "Till is commonly unsorted. Meltwater can sort and layer the sediment it carries as outwash."
+        "explanation": "Statement III is wrong. A fjord is a glacial valley drowned by the sea."
       },
       "hi": {
-        "stem": "हिमनदीय टिल और हिमजल निक्षेप में क्या अंतर है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. सर्क और हॉर्न हिमनद के अपरदन से बनते हैं।\nII. ड्रमलिन और एस्कर हिमनद के निक्षेपण से बनते हैं।\nIII. फ़ियोर्ड पवन से बनता है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "टिल सीधे बर्फ से और हिमजल निक्षेप पिघले जल से जमा होता है",
-          "टिल पिघले जल से और हिमजल निक्षेप सीधे बर्फ से जमा होता है",
-          "दोनों बहते जल के बिना सीधे बर्फ से जमा होते हैं",
-          "टिल पवन से और हिमजल निक्षेप लहरों से जमा होता है"
+          "केवल दो",
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं"
         ],
-        "explanation": "टिल सामान्यतः अछँटा होता है। पिघला जल अपने अवसाद को आकार के अनुसार छाँटकर परतों में जमा कर सकता है।"
+        "explanation": "कथन III ग़लत है। फ़ियोर्ड समुद्र में डूबी हिमानी घाटी है।"
       },
       "pa": {
-        "stem": "ਹਿਮਨਦੀ ਟਿਲ ਅਤੇ ਪਿਘਲੀ ਬਰਫ਼ ਦੇ ਪਾਣੀ ਨਾਲ ਬਣੇ ਨਿਖੇਪ ਵਿੱਚ ਕੀ ਫ਼ਰਕ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸਰਕ ਅਤੇ ਹੌਰਨ ਗਲੇਸ਼ੀਅਰ ਦੇ ਖੋਰ ਨਾਲ ਬਣਦੇ ਹਨ।\nII. ਡਰਮਲਿਨ ਅਤੇ ਐਸਕਰ ਗਲੇਸ਼ੀਅਰ ਦੀ ਤਲਛੱਟ ਜੰਮਣ ਨਾਲ ਬਣਦੇ ਹਨ।\nIII. ਫ਼ਿਓਰਡ ਹਵਾ ਨਾਲ ਬਣਦਾ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਟਿਲ ਸਿੱਧਾ ਬਰਫ਼ ਤੋਂ ਅਤੇ ਆਊਟਵਾਸ਼ ਪਿਘਲੇ ਪਾਣੀ ਤੋਂ ਜਮ੍ਹਾਂ ਹੁੰਦਾ ਹੈ",
-          "ਟਿਲ ਪਿਘਲੇ ਪਾਣੀ ਤੋਂ ਅਤੇ ਆਊਟਵਾਸ਼ ਸਿੱਧਾ ਬਰਫ਼ ਤੋਂ ਜਮ੍ਹਾਂ ਹੁੰਦਾ ਹੈ",
-          "ਦੋਵੇਂ ਵਹਿੰਦੇ ਪਾਣੀ ਤੋਂ ਬਿਨਾਂ ਸਿੱਧੇ ਬਰਫ਼ ਤੋਂ ਜਮ੍ਹਾਂ ਹੁੰਦੇ ਹਨ",
-          "ਟਿਲ ਹਵਾ ਨਾਲ ਅਤੇ ਆਊਟਵਾਸ਼ ਲਹਿਰਾਂ ਨਾਲ ਜਮ੍ਹਾਂ ਹੁੰਦਾ ਹੈ"
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਟਿਲ ਆਮ ਤੌਰ ਉੱਤੇ ਬਿਨਾਂ ਛਾਂਟਿਆ ਹੁੰਦਾ ਹੈ। ਪਿਘਲਿਆ ਪਾਣੀ ਆਪਣੀ ਤਲਛਟ ਨੂੰ ਆਕਾਰ ਅਨੁਸਾਰ ਛਾਂਟਕੇ ਪਰਤਾਂ ਵਿੱਚ ਜਮ੍ਹਾਂ ਕਰ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਫ਼ਿਓਰਡ ਸਮੁੰਦਰ ਵਿੱਚ ਡੁੱਬੀ ਗਲੇਸ਼ੀਅਰ ਘਾਟੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -440,34 +440,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which landform is a streamlined hill of glacial sediment shaped beneath moving ice?",
+        "stem": "A group of which glacial landforms is called 'basket of eggs' topography?",
         "options": [
-          "Drumlin",
-          "Cirque",
-          "Arête",
-          "Horn"
+          "Drumlins",
+          "Eskers",
+          "Cirques",
+          "Horns"
         ],
-        "explanation": "Drumlins are elongated landforms shaped under glaciers. Their alignment can help indicate former ice-flow direction."
+        "explanation": "Drumlins are low, oval hills. Many of them together look like eggs in a basket."
       },
       "hi": {
-        "stem": "चलती बर्फ के नीचे हिमनदीय तलछट से बनी धारारेखीय पहाड़ी क्या कहलाती है?",
+        "stem": "किस हिमानी स्थलाकृति के समूह को ‘अंडों की टोकरी’ स्थलाकृति कहते हैं?",
         "options": [
           "ड्रमलिन",
+          "एस्कर",
           "सर्क",
-          "अरेत",
           "हॉर्न"
         ],
-        "explanation": "ड्रमलिन हिमनदों के नीचे बनी लंबी आकृतियाँ हैं। उनका संरेखण पुरानी हिम-प्रवाह दिशा बता सकता है।"
+        "explanation": "ड्रमलिन नीची अंडाकार पहाड़ियाँ हैं। बहुत-से ड्रमलिन टोकरी में रखे अंडों जैसे दिखते हैं।"
       },
       "pa": {
-        "stem": "ਚੱਲਦੀ ਬਰਫ਼ ਦੇ ਹੇਠਾਂ ਹਿਮਨਦੀ ਤਲਛਟ ਤੋਂ ਬਣੀ ਲੰਬੂਤਰੀ ਪਹਾੜੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਗਲੇਸ਼ੀਅਰ ਦੇ ਕਿਹੜੇ ਭੂ-ਰੂਪਾਂ ਦੇ ਸਮੂਹ ਨੂੰ ‘ਅੰਡਿਆਂ ਦੀ ਟੋਕਰੀ’ ਵਰਗਾ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
         "options": [
           "ਡਰਮਲਿਨ",
+          "ਐਸਕਰ",
           "ਸਰਕ",
-          "ਅਰੇਤ",
           "ਹੌਰਨ"
         ],
-        "explanation": "ਡਰਮਲਿਨ ਹਿਮਨਦਾਂ ਹੇਠਾਂ ਬਣੀਆਂ ਲੰਮੀਆਂ ਆਕ੍ਰਿਤੀਆਂ ਹਨ। ਉਨ੍ਹਾਂ ਦੀ ਦਿਸ਼ਾ ਪੁਰਾਣੇ ਬਰਫ਼ੀਲੇ ਵਹਾਅ ਦਾ ਪਤਾ ਦੇ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਡਰਮਲਿਨ ਨੀਵੀਆਂ ਅੰਡਾਕਾਰ ਪਹਾੜੀਆਂ ਹਨ। ਕਈ ਡਰਮਲਿਨ ਇਕੱਠੇ ਟੋਕਰੀ ਵਿੱਚ ਪਏ ਅੰਡਿਆਂ ਵਰਗੇ ਲੱਗਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -482,34 +482,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "What is the removal of loose particles by wind called?",
+        "stem": "The lifting and blowing away of loose sand and dust by wind is called:",
         "options": [
           "Deflation",
-          "Abrasion",
-          "Attrition",
-          "Deposition"
+          "Carbonation",
+          "Subduction",
+          "Attrition"
         ],
-        "explanation": "Wind lifts and carries loose particles. Repeated removal may leave hollows or a stony surface."
+        "explanation": "Deflation leaves shallow hollows in deserts, called blowouts."
       },
       "hi": {
-        "stem": "हवा द्वारा ढीले कणों को उड़ा ले जाने की प्रक्रिया क्या कहलाती है?",
+        "stem": "पवन द्वारा ढीली रेत और धूल उड़ा ले जाने को क्या कहते हैं?",
         "options": [
           "अपवाहन",
-          "घर्षण",
-          "सन्निघर्षण",
-          "निक्षेपण"
+          "कार्बोनेशन",
+          "अधोगमन",
+          "सन्निघर्षण"
         ],
-        "explanation": "हवा ढीले कण उठाकर ले जाती है। बार-बार हटाने से गर्त या पथरीली सतह रह सकती है।"
+        "explanation": "अपवाहन से मरुस्थल में उथले गड्ढे बनते हैं, जिन्हें वातगर्त कहते हैं।"
       },
       "pa": {
-        "stem": "ਹਵਾ ਵੱਲੋਂ ਢਿੱਲੇ ਕਣਾਂ ਨੂੰ ਉਡਾ ਕੇ ਲੈ ਜਾਣ ਦੀ ਪ੍ਰਕਿਰਿਆ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਹਵਾ ਵੱਲੋਂ ਢਿੱਲੀ ਰੇਤ ਅਤੇ ਧੂੜ ਉਡਾ ਕੇ ਲੈ ਜਾਣ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਹਵਾ ਨਾਲ ਕਣਾਂ ਦਾ ਉੱਡਣਾ",
-          "ਘਿਸਾਈ",
-          "ਕਣਾਂ ਦਾ ਆਪਸ ਵਿੱਚ ਟਕਰਾ ਕੇ ਟੁੱਟਣਾ",
-          "ਜਮ੍ਹਾਂਵਟ"
+          "ਉਡਾ ਲੈ ਜਾਣਾ (ਡਿਫਲੇਸ਼ਨ)",
+          "ਕਾਰਬੋਨੇਸ਼ਨ",
+          "ਸਬਡਕਸ਼ਨ",
+          "ਪੱਥਰਾਂ ਦਾ ਆਪਸ ਵਿੱਚ ਘਸਣਾ"
         ],
-        "explanation": "ਹਵਾ ਢਿੱਲੇ ਕਣ ਚੁੱਕਕੇ ਲੈ ਜਾਂਦੀ ਹੈ। ਵਾਰ-ਵਾਰ ਹਟਾਉਣ ਨਾਲ ਟੋਏ ਜਾਂ ਪੱਥਰੀਲੀ ਸਤਹ ਰਹਿ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਇਸ ਨਾਲ ਮਾਰੂਥਲ ਵਿੱਚ ਘੱਟ ਡੂੰਘੇ ਟੋਏ ਬਣਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -517,41 +517,41 @@
   {
     "id": "WGE-001-CP008-Q013",
     "cpId": "WGE-001-CP008",
-    "objective": "wind-abrasion",
+    "objective": "mushroom-rock-agent",
     "difficulty": "Easy",
     "sourceIds": [
       "NCERT-LANDFORMS"
     ],
     "locales": {
       "en": {
-        "stem": "Wind-blown sand wears away an exposed rock surface. Which process is involved?",
+        "stem": "Mushroom rocks in deserts are formed by the action of:",
         "options": [
-          "Wind abrasion",
-          "Deflation without abrasion",
-          "Deposition",
-          "Chemical dissolution"
+          "Wind",
+          "Glaciers",
+          "Rivers",
+          "Sea waves"
         ],
-        "explanation": "Moving sand grains strike and grind the rock. This differs from deflation, which removes loose particles."
+        "explanation": "Sand blown near the ground cuts the lower part of the rock more than the top."
       },
       "hi": {
-        "stem": "हवा के साथ उड़ती रेत खुली चट्टान की सतह को घिसती है। यह कौन-सी प्रक्रिया है?",
+        "stem": "मरुस्थल में छत्रक शैल (मशरूम चट्टान) किससे बनती है?",
         "options": [
-          "पवन घर्षण",
-          "घर्षण के बिना अपवाहन",
-          "निक्षेपण",
-          "रासायनिक घुलन"
+          "पवन",
+          "हिमनद",
+          "नदी",
+          "समुद्री लहरें"
         ],
-        "explanation": "चलते रेत कण चट्टान से टकराकर उसे घिसते हैं। अपवाहन में इसके विपरीत ढीले कण हटते हैं।"
+        "explanation": "ज़मीन के पास उड़ती रेत चट्टान के निचले भाग को ऊपरी भाग से अधिक काटती है।"
       },
       "pa": {
-        "stem": "ਹਵਾ ਨਾਲ ਉੱਡਦੀ ਰੇਤ ਖੁੱਲ੍ਹੀ ਚੱਟਾਨ ਦੀ ਸਤਹ ਨੂੰ ਘਿਸਦੀ ਹੈ। ਇਹ ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਹੈ?",
+        "stem": "ਮਾਰੂਥਲ ਵਿੱਚ ਖੁੰਬ-ਆਕਾਰ ਚੱਟਾਨ ਕਿਸ ਨਾਲ ਬਣਦੀ ਹੈ?",
         "options": [
-          "ਹਵਾ ਨਾਲ ਘਿਸਾਈ",
-          "ਘਿਸਾਈ ਤੋਂ ਬਿਨਾਂ ਕਣਾਂ ਦਾ ਉੱਡਣਾ",
-          "ਜਮ੍ਹਾਂਵਟ",
-          "ਰਸਾਇਣਕ ਘੁਲਣ"
+          "ਹਵਾ",
+          "ਗਲੇਸ਼ੀਅਰ",
+          "ਦਰਿਆ",
+          "ਸਮੁੰਦਰੀ ਲਹਿਰਾਂ"
         ],
-        "explanation": "ਚੱਲਦੇ ਰੇਤ ਕਣ ਚੱਟਾਨ ਨਾਲ ਟਕਰਾਕੇ ਉਸ ਨੂੰ ਘਿਸਦੇ ਹਨ। ਹਵਾਈ ਉਡਾਅ ਵਿੱਚ ਇਸ ਦੇ ਉਲਟ ਢਿੱਲੇ ਕਣ ਹਟਦੇ ਹਨ।"
+        "explanation": "ਜ਼ਮੀਨ ਨੇੜੇ ਉੱਡਦੀ ਰੇਤ ਚੱਟਾਨ ਦੇ ਹੇਠਲੇ ਹਿੱਸੇ ਨੂੰ ਉੱਪਰਲੇ ਹਿੱਸੇ ਤੋਂ ਵੱਧ ਕੱਟਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -566,34 +566,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "In which direction do the horns of a barchan dune point?",
+        "stem": "The horns of a barchan sand dune point in which direction?",
         "options": [
-          "Downwind",
-          "Upwind",
+          "In the direction of the wind",
+          "Against the wind",
           "At right angles to the wind",
-          "Towards each other, independently of wind direction"
+          "Towards the north"
         ],
-        "explanation": "Barchans are crescent-shaped dunes formed with limited sand and a dominant wind direction. Their horns extend downwind."
+        "explanation": "The ends of the dune are low, so wind moves them forward faster than the middle."
       },
       "hi": {
-        "stem": "बरखान के सींग किस दिशा में होते हैं?",
+        "stem": "बरखान बालू टिब्बे के सींग किस दिशा में होते हैं?",
         "options": [
-          "हवा की दिशा में",
-          "हवा के विपरीत",
-          "हवा से समकोण पर",
-          "हवा की दिशा से स्वतंत्र, एक-दूसरे की ओर"
+          "पवन की दिशा में",
+          "पवन के विपरीत",
+          "पवन के समकोण पर",
+          "उत्तर की ओर"
         ],
-        "explanation": "बरखान सीमित रेत और प्रमुख पवन दिशा में बने अर्धचंद्राकार टीले हैं। उनके सींग हवा की दिशा में बढ़ते हैं।"
+        "explanation": "टिब्बे के सिरे नीचे होते हैं, इसलिए पवन उन्हें बीच के भाग से जल्दी आगे बढ़ाती है।"
       },
       "pa": {
-        "stem": "ਬਰਖਾਨ ਦੇ ਸਿੰਗ ਕਿਸ ਦਿਸ਼ਾ ਵੱਲ ਹੁੰਦੇ ਹਨ?",
+        "stem": "ਬਰਖਾਨ ਰੇਤਲੇ ਟਿੱਬੇ ਦੇ ਸਿੰਗ ਕਿਸ ਦਿਸ਼ਾ ਵੱਲ ਹੁੰਦੇ ਹਨ?",
         "options": [
-          "ਹਵਾ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ",
+          "ਹਵਾ ਦੀ ਦਿਸ਼ਾ ਵੱਲ",
           "ਹਵਾ ਦੇ ਉਲਟ",
-          "ਹਵਾ ਨਾਲ ਸਮਕੋਣ ਉੱਤੇ",
-          "ਹਵਾ ਦੀ ਦਿਸ਼ਾ ਤੋਂ ਬਿਨਾਂ, ਇੱਕ-ਦੂਜੇ ਵੱਲ"
+          "ਹਵਾ ਤੋਂ ਸਮਕੋਣ ਉੱਤੇ",
+          "ਉੱਤਰ ਵੱਲ"
         ],
-        "explanation": "ਬਰਖਾਨ ਘੱਟ ਰੇਤ ਅਤੇ ਮੁੱਖ ਹਵਾ-ਦਿਸ਼ਾ ਨਾਲ ਬਣੇ ਅਰਧ-ਚੰਦ ਵਰਗੇ ਟਿੱਬੇ ਹਨ। ਉਨ੍ਹਾਂ ਦੇ ਸਿੰਗ ਹਵਾ ਦੇ ਵਹਾਅ ਵੱਲ ਵਧਦੇ ਹਨ।"
+        "explanation": "ਟਿੱਬੇ ਦੇ ਸਿਰੇ ਨੀਵੇਂ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਹਵਾ ਉਹਨਾਂ ਨੂੰ ਵਿਚਕਾਰਲੇ ਹਿੱਸੇ ਤੋਂ ਛੇਤੀ ਅੱਗੇ ਤੋਰਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -601,41 +601,41 @@
   {
     "id": "WGE-001-CP008-Q015",
     "cpId": "WGE-001-CP008",
-    "objective": "dune-slipface",
+    "objective": "seif-dunes",
     "difficulty": "Medium",
     "sourceIds": [
       "NCERT-LANDFORMS"
     ],
     "locales": {
       "en": {
-        "stem": "On which side of a sand dune is the steep slip face generally found?",
+        "stem": "Long, narrow sand dunes that lie parallel to the main wind are called:",
         "options": [
-          "Leeward side",
-          "Windward side",
-          "Both sides with equal steepness",
-          "The side parallel to the prevailing wind"
+          "Seif dunes",
+          "Barchans",
+          "Drumlins",
+          "Star dunes"
         ],
-        "explanation": "Wind carries sand up the gentler windward slope. Sand avalanches down the leeward slip face."
+        "explanation": "They are also called longitudinal dunes."
       },
       "hi": {
-        "stem": "बालू के टीले का तीव्र ढाल वाला फिसलन तल सामान्यतः किस ओर होता है?",
+        "stem": "मुख्य पवन के समानांतर फैले लंबे और सँकरे बालू टिब्बों को क्या कहते हैं?",
         "options": [
-          "पवनविमुख ओर",
-          "पवनमुखी ओर",
-          "दोनों ओर समान तीव्र ढाल",
-          "प्रचलित हवा के समानांतर ओर"
+          "सीफ़ टिब्बे",
+          "बरखान",
+          "ड्रमलिन",
+          "तारा टिब्बे"
         ],
-        "explanation": "हवा रेत को मंद पवनाभिमुख ढाल पर चढ़ाती है। रेत पवनविमुख तीखे ढाल से नीचे फिसलती है।"
+        "explanation": "इन्हें अनुदैर्ध्य टिब्बे भी कहते हैं।"
       },
       "pa": {
-        "stem": "ਰੇਤ ਦੇ ਟਿੱਬੇ ਦੀ ਤਿੱਖੀ ਢਲਾਣ ਵਾਲੀ ਫਿਸਲਣ ਸਤਹ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸ ਪਾਸੇ ਹੁੰਦੀ ਹੈ?",
+        "stem": "ਮੁੱਖ ਹਵਾ ਦੇ ਸਮਾਨਾਂਤਰ ਫੈਲੇ ਲੰਮੇ ਅਤੇ ਤੰਗ ਰੇਤਲੇ ਟਿੱਬਿਆਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਹਵਾ ਤੋਂ ਪਿਛਲੇ ਪਾਸੇ",
-          "ਹਵਾ ਵੱਲ ਮੂੰਹ ਕਰਦੇ ਪਾਸੇ",
-          "ਦੋਵੇਂ ਪਾਸੇ ਇੱਕੋ ਤਿੱਖੀ ਢਲਾਣ",
-          "ਚੱਲਦੀ ਹਵਾ ਦੇ ਸਮਾਨਾਂਤਰ ਪਾਸੇ"
+          "ਸੀਫ਼ ਟਿੱਬੇ",
+          "ਬਰਖਾਨ",
+          "ਡਰਮਲਿਨ",
+          "ਤਾਰਾ ਟਿੱਬੇ"
         ],
-        "explanation": "ਹਵਾ ਰੇਤ ਨੂੰ ਸਾਹਮਣੇ ਵਾਲੀ ਹੌਲੀ ਢਲਾਣ ਉੱਤੇ ਚੜ੍ਹਾਉਂਦੀ ਹੈ। ਰੇਤ ਓਟ ਵਾਲੀ ਤਿੱਖੀ ਢਲਾਣ ਤੋਂ ਹੇਠਾਂ ਖਿਸਕਦੀ ਹੈ।"
+        "explanation": "ਇਹਨਾਂ ਨੂੰ ਲੰਮੇ ਟਿੱਬੇ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -650,34 +650,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Loess deposits consist mainly of wind-blown:",
+        "stem": "Fine dust carried by wind and deposited far away is called:",
         "options": [
-          "Silt-sized particles",
-          "Coarse sand grains",
-          "Rounded gravel",
-          "Unsorted pebbles and boulders"
+          "Loess",
+          "Moraine",
+          "Till",
+          "Laterite"
         ],
-        "explanation": "Loess is a wind-deposited, predominantly silty sediment. It is finer than the sand that commonly builds dunes."
+        "explanation": "The Loess Plateau of northern China is the best-known example."
       },
       "hi": {
-        "stem": "लोएस निक्षेप मुख्यतः हवा द्वारा लाई गई किस सामग्री से बनते हैं?",
+        "stem": "पवन द्वारा उड़ाकर दूर जमा की गई महीन धूल को क्या कहते हैं?",
         "options": [
-          "गाद के आकार के कण",
-          "मोटे बालू कण",
-          "गोल बजरी",
-          "बिना छँटे कंकड़ और शिलाखंड"
+          "लोएस",
+          "हिमोढ़",
+          "टिल",
+          "लैटेराइट"
         ],
-        "explanation": "लोएस हवा से जमा मुख्यतः गादी अवसाद है। यह सामान्य टीले बनाने वाली रेत से महीन है।"
+        "explanation": "उत्तरी चीन का लोएस पठार इसका सबसे प्रसिद्ध उदाहरण है।"
       },
       "pa": {
-        "stem": "ਲੋਏਸ ਨਿਖੇਪ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਹਵਾ ਵੱਲੋਂ ਲਿਆਂਦੀ ਕਿਹੜੀ ਸਮੱਗਰੀ ਤੋਂ ਬਣਦੇ ਹਨ?",
+        "stem": "ਹਵਾ ਵੱਲੋਂ ਉਡਾ ਕੇ ਦੂਰ ਜਮ੍ਹਾਂ ਕੀਤੀ ਬਰੀਕ ਧੂੜ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਗਾਰ ਦੇ ਆਕਾਰ ਦੇ ਕਣ",
-          "ਮੋਟੇ ਰੇਤ ਦੇ ਕਣ",
-          "ਗੋਲ ਬਜਰੀ",
-          "ਬਿਨਾਂ ਛਾਂਟੇ ਕੰਕਰ ਅਤੇ ਵੱਡੇ ਪੱਥਰ"
+          "ਲੋਐੱਸ",
+          "ਹਿਮੋੜ੍ਹ",
+          "ਟਿੱਲ",
+          "ਲੈਟਰਾਈਟ"
         ],
-        "explanation": "ਲੋਐਸ ਹਵਾ ਨਾਲ ਜਮ੍ਹਾਂ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਗਾਦ ਵਾਲੀ ਤਲਛਟ ਹੈ। ਇਹ ਆਮ ਟਿੱਬੇ ਬਣਾਉਣ ਵਾਲੀ ਰੇਤ ਨਾਲੋਂ ਬਰੀਕ ਹੈ।"
+        "explanation": "ਉੱਤਰੀ ਚੀਨ ਦਾ ਲੋਐੱਸ ਪਠਾਰ ਇਸ ਦੀ ਸਭ ਤੋਂ ਮਸ਼ਹੂਰ ਉਦਾਹਰਨ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -685,41 +685,41 @@
   {
     "id": "WGE-001-CP008-Q017",
     "cpId": "WGE-001-CP008",
-    "objective": "mushroom-rock",
+    "objective": "inselberg",
     "difficulty": "Medium",
     "sourceIds": [
       "NCERT-LANDFORMS"
     ],
     "locales": {
       "en": {
-        "stem": "Which landform can result when wind abrasion is stronger near the base of a rock than near its top?",
+        "stem": "A steep, isolated hill of hard rock standing in a desert plain is called an:",
         "options": [
-          "Mushroom rock",
-          "Barchan",
-          "Loess plain",
-          "Alluvial fan"
+          "Inselberg",
+          "Esker",
+          "Atoll",
+          "Estuary"
         ],
-        "explanation": "Sand concentrated near the ground can erode the base more than the top. Differential rock resistance also influences the shape."
+        "explanation": "Softer rock around it has been worn away. Uluru (Ayers Rock) in Australia is an example."
       },
       "hi": {
-        "stem": "चट्टान के ऊपरी भाग की तुलना में आधार के पास अधिक पवन घर्षण से कौन-सा स्थलरूप बन सकता है?",
+        "stem": "मरुस्थली मैदान में अकेली खड़ी कठोर चट्टान की तीव्र ढाल वाली पहाड़ी को क्या कहते हैं?",
         "options": [
-          "छत्रक शिला",
-          "बरखान",
-          "लोएस मैदान",
-          "जलोढ़ पंख"
+          "इंसेलबर्ग",
+          "एस्कर",
+          "एटोल",
+          "ज्वारनदमुख"
         ],
-        "explanation": "भूमि के पास रेत आधार को ऊपर से अधिक घिस सकती है। चट्टान की अलग प्रतिरोध क्षमता भी आकार प्रभावित करती है।"
+        "explanation": "आसपास की नरम चट्टान घिस चुकी होती है। ऑस्ट्रेलिया का उलुरु (आयर्स रॉक) इसका उदाहरण है।"
       },
       "pa": {
-        "stem": "ਚੱਟਾਨ ਦੇ ਉੱਪਰਲੇ ਹਿੱਸੇ ਨਾਲੋਂ ਇਸ ਦੇ ਹੇਠਲੇ ਹਿੱਸੇ ਉੱਤੇ ਵੱਧ ਹਵਾਈ ਘਿਸਾਈ ਨਾਲ ਕਿਹੜਾ ਭੂ-ਰੂਪ ਬਣ ਸਕਦਾ ਹੈ?",
+        "stem": "ਮਾਰੂਥਲੀ ਮੈਦਾਨ ਵਿੱਚ ਇਕੱਲੀ ਖੜ੍ਹੀ ਸਖ਼ਤ ਚੱਟਾਨ ਦੀ ਤਿੱਖੀ ਢਲਾਣ ਵਾਲੀ ਪਹਾੜੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਖੁੰਬ ਵਰਗੀ ਚੱਟਾਨ",
-          "ਬਰਖਾਨ",
-          "ਲੋਏਸ ਮੈਦਾਨ",
-          "ਜਲੋੜ ਪੱਖਾ"
+          "ਇੰਸਲਬਰਗ",
+          "ਐਸਕਰ",
+          "ਐਟੋਲ",
+          "ਜਵਾਰੀ ਮੁਹਾਣਾ"
         ],
-        "explanation": "ਜ਼ਮੀਨ ਨੇੜੇ ਰੇਤ ਹੇਠਲੇ ਹਿੱਸੇ ਨੂੰ ਉੱਪਰਲੇ ਨਾਲੋਂ ਵੱਧ ਘਿਸ ਸਕਦੀ ਹੈ। ਚੱਟਾਨ ਦੀ ਵੱਖਰੀ ਟਿਕਾਊ ਸਮਰੱਥਾ ਵੀ ਆਕਾਰ ਉੱਤੇ ਅਸਰ ਪਾਉਂਦੀ ਹੈ।"
+        "explanation": "ਆਲੇ-ਦੁਆਲੇ ਦੀ ਨਰਮ ਚੱਟਾਨ ਘਸ ਚੁੱਕੀ ਹੁੰਦੀ ਹੈ। ਆਸਟ੍ਰੇਲੀਆ ਦਾ ਉਲੂਰੂ (ਆਇਰਜ਼ ਰੌਕ) ਇਸ ਦੀ ਉਦਾਹਰਨ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -734,34 +734,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which landform develops when waves undercut and steepen a rocky coast?",
+        "stem": "Which landform is made when sea waves cut a steep rocky coast?",
         "options": [
           "Sea cliff",
+          "Beach",
           "Spit",
-          "Beach ridge",
-          "Tombolo"
+          "Lagoon"
         ],
-        "explanation": "Waves erode the foot of the rock face. Collapse and retreat maintain a steep cliff above a wave-cut platform."
+        "explanation": "Waves cut the base of the rock, the top falls and a steep wall is left."
       },
       "hi": {
-        "stem": "लहरों द्वारा चट्टानी तट का आधार कटने और ढाल तीव्र होने से कौन-सा स्थलरूप बनता है?",
+        "stem": "समुद्री लहरों के चट्टानी तट को काटने से कौन-सी स्थलाकृति बनती है?",
         "options": [
           "समुद्री भृगु",
+          "पुलिन",
           "स्पिट",
-          "पुलिन कटक",
-          "टॉम्बोलो"
+          "लैगून"
         ],
-        "explanation": "लहरें चट्टान का आधार काटती हैं। गिरने और पीछे हटने से तरंग-कटित वेदिका के ऊपर खड़ा तट बनता है।"
+        "explanation": "लहरें चट्टान का आधार काटती हैं, ऊपर का भाग गिरता है और खड़ी दीवार बच जाती है।"
       },
       "pa": {
-        "stem": "ਲਹਿਰਾਂ ਵੱਲੋਂ ਪਥਰੀਲੇ ਤੱਟ ਦਾ ਹੇਠਲਾ ਹਿੱਸਾ ਕੱਟਣ ਅਤੇ ਢਲਾਣ ਤਿੱਖੀ ਕਰਨ ਨਾਲ ਕਿਹੜਾ ਭੂ-ਰੂਪ ਬਣਦਾ ਹੈ?",
+        "stem": "ਸਮੁੰਦਰੀ ਲਹਿਰਾਂ ਦੇ ਚੱਟਾਨੀ ਤੱਟ ਨੂੰ ਕੱਟਣ ਨਾਲ ਕਿਹੜਾ ਭੂ-ਰੂਪ ਬਣਦਾ ਹੈ?",
         "options": [
-          "ਸਮੁੰਦਰੀ ਕਗਾਰ",
+          "ਸਮੁੰਦਰੀ ਖੜ੍ਹੀ ਚੱਟਾਨ",
+          "ਰੇਤਲਾ ਕਿਨਾਰਾ",
           "ਸਪਿਟ",
-          "ਬੀਚ ਦੀ ਪੱਟੀ",
-          "ਟੌਮਬੋਲੋ"
+          "ਲੈਗੂਨ"
         ],
-        "explanation": "ਲਹਿਰਾਂ ਚੱਟਾਨ ਦਾ ਹੇਠਲਾ ਹਿੱਸਾ ਕੱਟਦੀਆਂ ਹਨ। ਡਿੱਗਣ ਅਤੇ ਪਿੱਛੇ ਹਟਣ ਨਾਲ ਲਹਿਰ-ਕੱਟੇ ਤਲ ਤੋਂ ਉੱਪਰ ਖੜ੍ਹਾ ਕਿਨਾਰਾ ਬਣਦਾ ਹੈ।"
+        "explanation": "ਲਹਿਰਾਂ ਚੱਟਾਨ ਦਾ ਹੇਠਲਾ ਹਿੱਸਾ ਕੱਟਦੀਆਂ ਹਨ, ਉੱਪਰਲਾ ਹਿੱਸਾ ਡਿੱਗਦਾ ਹੈ ਅਤੇ ਖੜ੍ਹੀ ਕੰਧ ਬਚ ਜਾਂਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -776,34 +776,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Wave erosion through which coastal feature can form a sea arch?",
+        "stem": "When waves cut right through a rock jutting into the sea, which landform is made?",
         "options": [
-          "A rocky headland",
-          "A beach ridge",
-          "A spit",
-          "A coastal dune"
+          "Sea arch",
+          "Sand bar",
+          "Beach",
+          "Tombolo"
         ],
-        "explanation": "Waves enlarge weaknesses into caves and may cut through a headland. The remaining roof forms an arch."
+        "explanation": "It looks like a natural bridge or door."
       },
       "hi": {
-        "stem": "किस तटीय स्थलरूप को लहरों द्वारा आर-पार काटने से समुद्री मेहराब बन सकता है?",
+        "stem": "लहरें समुद्र में निकली चट्टान को आर-पार काट दें, तो कौन-सी स्थलाकृति बनती है?",
         "options": [
-          "चट्टानी अंतरीप",
-          "पुलिन कटक",
-          "स्पिट",
-          "तटीय बालू का टीला"
+          "समुद्री मेहराब",
+          "बालू रोधिका",
+          "पुलिन",
+          "टॉम्बोलो"
         ],
-        "explanation": "लहरें कमजोर भागों को गुफाओं में बढ़ाकर अंतरीप के आर-पार काट सकती हैं। बची छत मेहराब बनती है।"
+        "explanation": "यह प्राकृतिक पुल या दरवाज़े जैसी दिखती है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੇ ਤੱਟੀ ਭੂ-ਰੂਪ ਨੂੰ ਲਹਿਰਾਂ ਵੱਲੋਂ ਆਰ-ਪਾਰ ਕੱਟਣ ਨਾਲ ਸਮੁੰਦਰੀ ਮਹਿਰਾਬ ਬਣ ਸਕਦਾ ਹੈ?",
+        "stem": "ਲਹਿਰਾਂ ਸਮੁੰਦਰ ਵਿੱਚ ਨਿਕਲੀ ਚੱਟਾਨ ਨੂੰ ਆਰ-ਪਾਰ ਕੱਟ ਦੇਣ, ਤਾਂ ਕਿਹੜਾ ਭੂ-ਰੂਪ ਬਣਦਾ ਹੈ?",
         "options": [
-          "ਸਮੁੰਦਰ ਵਿੱਚ ਅੱਗੇ ਵਧਿਆ ਪਥਰੀਲਾ ਭੂਭਾਗ",
-          "ਬੀਚ ਦੀ ਪੱਟੀ",
-          "ਸਪਿਟ",
-          "ਤੱਟੀ ਰੇਤ ਦਾ ਟਿੱਬਾ"
+          "ਸਮੁੰਦਰੀ ਡਾਟ",
+          "ਰੇਤ ਦੀ ਵੱਟ",
+          "ਰੇਤਲਾ ਕਿਨਾਰਾ",
+          "ਟੋਂਬੋਲੋ"
         ],
-        "explanation": "ਲਹਿਰਾਂ ਕਮਜ਼ੋਰ ਹਿੱਸਿਆਂ ਨੂੰ ਗੁਫ਼ਾਵਾਂ ਵਿੱਚ ਵਧਾਕੇ ਤੱਟ ਦੇ ਆਰ-ਪਾਰ ਕੱਟ ਸਕਦੀਆਂ ਹਨ। ਬਚੀ ਛੱਤ ਮਹਿਰਾਬ ਬਣਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਕੁਦਰਤੀ ਪੁਲ ਜਾਂ ਦਰਵਾਜ਼ੇ ਵਰਗੀ ਦਿਸਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -818,34 +818,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "A sea stack commonly remains after the collapse of a:",
+        "stem": "When the roof of a sea arch falls, the pillar of rock left standing is called a:",
         "options": [
-          "Sea arch",
+          "Sea stack",
           "Spit",
-          "Beach ridge",
-          "Coastal dune"
+          "Sea cave",
+          "Lagoon"
         ],
-        "explanation": "When an arch roof collapses, an isolated stack may remain. Continued erosion can reduce it further to a stump."
+        "explanation": "When waves wear it down further, only a low stump is left."
       },
       "hi": {
-        "stem": "समुद्री स्टैक सामान्यतः किसके ढहने के बाद बचता है?",
+        "stem": "समुद्री मेहराब की छत गिरने पर बचे चट्टानी स्तंभ को क्या कहते हैं?",
         "options": [
-          "समुद्री मेहराब",
+          "समुद्री स्टैक",
           "स्पिट",
-          "पुलिन कटक",
-          "तटीय बालू का टीला"
+          "समुद्री गुफा",
+          "लैगून"
         ],
-        "explanation": "मेहराब की छत गिरने पर अलग स्तंभ बच सकता है। आगे कटाव उसे छोटे अवशेष में बदल सकता है।"
+        "explanation": "लहरों से और घिसने पर केवल नीचा ठूँठ बचता है।"
       },
       "pa": {
-        "stem": "ਸਮੁੰਦਰੀ ਸਟੈਕ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸ ਦੇ ਢਹਿਣ ਤੋਂ ਬਾਅਦ ਬਚਦਾ ਹੈ?",
+        "stem": "ਸਮੁੰਦਰੀ ਡਾਟ ਦੀ ਛੱਤ ਡਿੱਗਣ ’ਤੇ ਬਚੇ ਚੱਟਾਨੀ ਥੰਮ੍ਹ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਸਮੁੰਦਰੀ ਮਹਿਰਾਬ",
+          "ਸਮੁੰਦਰੀ ਥੰਮ੍ਹ (ਸਟੈਕ)",
           "ਸਪਿਟ",
-          "ਬੀਚ ਦੀ ਪੱਟੀ",
-          "ਤੱਟੀ ਰੇਤ ਦਾ ਟਿੱਬਾ"
+          "ਸਮੁੰਦਰੀ ਗੁਫ਼ਾ",
+          "ਲੈਗੂਨ"
         ],
-        "explanation": "ਮਹਿਰਾਬ ਦੀ ਛੱਤ ਡਿੱਗਣ ਉੱਤੇ ਵੱਖਰਾ ਥੰਮ੍ਹ ਬਚ ਸਕਦਾ ਹੈ। ਹੋਰ ਕਟਾਅ ਉਸ ਨੂੰ ਛੋਟੇ ਬਚੇ ਹਿੱਸੇ ਵਿੱਚ ਬਦਲ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਲਹਿਰਾਂ ਨਾਲ ਹੋਰ ਘਸਣ ’ਤੇ ਸਿਰਫ਼ ਨੀਵਾਂ ਮੁੱਢ ਬਚਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -860,34 +860,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which process is chiefly responsible for beach formation?",
+        "stem": "Which of the following is formed by the deposition of sea waves?",
         "options": [
-          "Deposition of sediment along a shore",
-          "Wave erosion without deposition",
-          "Dissolution of coastal limestone",
-          "Uplift of the sea floor without sediment accumulation"
+          "Beach",
+          "Sea cliff",
+          "Sea cave",
+          "Sea arch"
         ],
-        "explanation": "Waves and currents sort and deposit sand or pebbles along shores. Beaches can change as the balance of erosion and deposition changes."
+        "explanation": "The other three are formed by wave erosion."
       },
       "hi": {
-        "stem": "पुलिन के निर्माण का मुख्य कारण कौन-सी प्रक्रिया है?",
+        "stem": "निम्नलिखित में से कौन समुद्री लहरों के निक्षेपण से बनता है?",
         "options": [
-          "तट के साथ तलछट का निक्षेपण",
-          "निक्षेपण के बिना लहरों का अपरदन",
-          "तटीय चूना-पत्थर का घुलना",
-          "तलछट जमाव के बिना समुद्र-तल का उत्थान"
+          "पुलिन (बीच)",
+          "समुद्री भृगु",
+          "समुद्री गुफा",
+          "समुद्री मेहराब"
         ],
-        "explanation": "लहरें और धाराएँ तट पर रेत या कंकड़ छाँटकर जमाती हैं। कटाव-जमाव का संतुलन बदलने से पुलिन भी बदलते हैं।"
+        "explanation": "बाकी तीनों लहरों के अपरदन से बनते हैं।"
       },
       "pa": {
-        "stem": "ਬੀਚ ਬਣਨ ਦਾ ਮੁੱਖ ਕਾਰਨ ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸਮੁੰਦਰੀ ਲਹਿਰਾਂ ਵੱਲੋਂ ਰੇਤ ਜਮ੍ਹਾਂ ਕਰਨ ਨਾਲ ਬਣਦਾ ਹੈ?",
         "options": [
-          "ਤੱਟ ਦੇ ਨਾਲ ਤਲਛਟ ਜਮ੍ਹਾਂ ਹੋਣਾ",
-          "ਜਮ੍ਹਾਂਵਟ ਤੋਂ ਬਿਨਾਂ ਲਹਿਰਾਂ ਦਾ ਕਟਾਅ",
-          "ਤੱਟੀ ਚੂਨਾ-ਪੱਥਰ ਦਾ ਘੁਲਣਾ",
-          "ਤਲਛਟ ਜਮ੍ਹਾਂ ਹੋਏ ਬਿਨਾਂ ਸਮੁੰਦਰੀ ਤਲ ਦਾ ਉੱਪਰ ਉੱਠਣਾ"
+          "ਰੇਤਲਾ ਕਿਨਾਰਾ (ਬੀਚ)",
+          "ਸਮੁੰਦਰੀ ਖੜ੍ਹੀ ਚੱਟਾਨ",
+          "ਸਮੁੰਦਰੀ ਗੁਫ਼ਾ",
+          "ਸਮੁੰਦਰੀ ਡਾਟ"
         ],
-        "explanation": "ਲਹਿਰਾਂ ਅਤੇ ਧਾਰਾਵਾਂ ਤੱਟ ਉੱਤੇ ਰੇਤ ਜਾਂ ਕੰਕਰ ਛਾਂਟਕੇ ਜਮ੍ਹਾਂ ਕਰਦੀਆਂ ਹਨ। ਕਟਾਅ ਅਤੇ ਜਮ੍ਹਾਂਵਟ ਦਾ ਸੰਤੁਲਨ ਬਦਲਣ ਨਾਲ ਕਿਨਾਰੇ ਵੀ ਬਦਲਦੇ ਹਨ।"
+        "explanation": "ਬਾਕੀ ਤਿੰਨੇ ਲਹਿਰਾਂ ਦੇ ਖੋਰ ਨਾਲ ਬਣਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -902,34 +902,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "A narrow ridge of sand projects into the sea and remains attached to land at one end. Identify the landform.",
+        "stem": "A ridge of sand joined to the land at one end with the other end in the sea is called a:",
         "options": [
           "Spit",
           "Tombolo",
-          "Offshore bar",
-          "Sea stack"
+          "Sea stack",
+          "Sea arch"
         ],
-        "explanation": "Longshore sediment transport can extend a spit beyond a bend in the coast. One end remains attached to land."
+        "explanation": "A tombolo joins an island to the mainland."
       },
       "hi": {
-        "stem": "रेत की एक संकरी पट्टी समुद्र में आगे तक फैली है और एक सिरे पर स्थल से जुड़ी है। स्थलरूप पहचानें।",
+        "stem": "जिस बालू की पट्टी का एक सिरा ज़मीन से जुड़ा हो और दूसरा समुद्र में हो, उसे क्या कहते हैं?",
         "options": [
           "स्पिट",
           "टॉम्बोलो",
-          "अपतटीय रोधिका",
-          "समुद्री स्टैक"
+          "समुद्री स्टैक",
+          "समुद्री मेहराब"
         ],
-        "explanation": "तटवर्ती अवसाद परिवहन तट के मोड़ से आगे भूजिह्वा बढ़ा सकता है। इसका एक सिरा स्थल से जुड़ा रहता है।"
+        "explanation": "टॉम्बोलो द्वीप को मुख्य भूमि से जोड़ता है।"
       },
       "pa": {
-        "stem": "ਰੇਤ ਦੀ ਇੱਕ ਤੰਗ ਪੱਟੀ ਸਮੁੰਦਰ ਵਿੱਚ ਅੱਗੇ ਤੱਕ ਫੈਲੀ ਹੈ ਅਤੇ ਇੱਕ ਸਿਰੇ ਤੋਂ ਧਰਤੀ ਨਾਲ ਜੁੜੀ ਹੈ। ਭੂ-ਰੂਪ ਪਛਾਣੋ।",
+        "stem": "ਜਿਸ ਰੇਤ ਦੀ ਪੱਟੀ ਦਾ ਇੱਕ ਸਿਰਾ ਜ਼ਮੀਨ ਨਾਲ ਜੁੜਿਆ ਹੋਵੇ ਅਤੇ ਦੂਜਾ ਸਮੁੰਦਰ ਵਿੱਚ ਹੋਵੇ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
           "ਸਪਿਟ",
-          "ਟੌਮਬੋਲੋ",
-          "ਤੱਟ ਤੋਂ ਦੂਰ ਰੇਤ ਦੀ ਪੱਟੀ",
-          "ਸਮੁੰਦਰੀ ਸਟੈਕ"
+          "ਟੋਂਬੋਲੋ",
+          "ਸਮੁੰਦਰੀ ਥੰਮ੍ਹ",
+          "ਸਮੁੰਦਰੀ ਡਾਟ"
         ],
-        "explanation": "ਤੱਟ ਦੇ ਨਾਲ ਤਲਛਟ ਦੀ ਢੋਆ-ਢੁਆਈ ਮੋੜ ਤੋਂ ਅੱਗੇ ਪੱਟੀ ਵਧਾ ਸਕਦੀ ਹੈ। ਇਸ ਦਾ ਇੱਕ ਸਿਰਾ ਥਲ ਨਾਲ ਜੁੜਿਆ ਰਹਿੰਦਾ ਹੈ।"
+        "explanation": "ਟੋਂਬੋਲੋ ਟਾਪੂ ਨੂੰ ਮੁੱਖ ਭੂਮੀ ਨਾਲ ਜੋੜਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -937,41 +937,41 @@
   {
     "id": "WGE-001-CP008-Q023",
     "cpId": "WGE-001-CP008",
-    "objective": "longshore-drift",
+    "objective": "lagoon",
     "difficulty": "Medium",
     "sourceIds": [
       "NCERT-LANDFORMS"
     ],
     "locales": {
       "en": {
-        "stem": "Waves strike a beach at an angle. In which direction does the resulting longshore drift carry sediment?",
+        "stem": "A shallow body of sea water cut off from the sea by a sand bar or reef is called a:",
         "options": [
-          "Along the shoreline",
-          "Directly offshore at right angles to the beach",
-          "Only vertically within the water column",
-          "Only towards the shore, with no sideways movement"
+          "Lagoon",
+          "Fjord",
+          "Estuary",
+          "Oxbow lake"
         ],
-        "explanation": "Oblique swash and returning backwash shift sediment along the beach. This longshore movement can supply spits and bars."
+        "explanation": "Chilika Lake in Odisha is a well-known example."
       },
       "hi": {
-        "stem": "लहरें तट पर तिरछी पड़ती हैं। इससे उत्पन्न तटवर्ती प्रवाह तलछट को किस दिशा में ले जाता है?",
+        "stem": "बालू की पट्टी या प्रवाल भित्ति से समुद्र से अलग हुए उथले समुद्री जल को क्या कहते हैं?",
         "options": [
-          "तटरेखा के समानांतर",
-          "तट से समकोण पर सीधे समुद्र की ओर",
-          "केवल जलस्तंभ में ऊर्ध्वाधर दिशा में",
-          "पार्श्व गति के बिना केवल तट की ओर"
+          "लैगून",
+          "फ़ियोर्ड",
+          "ज्वारनदमुख",
+          "गोखुर झील"
         ],
-        "explanation": "तिरछा चढ़ता जल और लौटता जल अवसाद को तट के साथ खिसकाते हैं। यह भूजिह्वा और रोधिका को पदार्थ दे सकता है।"
+        "explanation": "ओडिशा की चिल्का झील इसका प्रसिद्ध उदाहरण है।"
       },
       "pa": {
-        "stem": "ਲਹਿਰਾਂ ਤੱਟ ਉੱਤੇ ਤਿਰਛੀਆਂ ਪੈਂਦੀਆਂ ਹਨ। ਇਸ ਨਾਲ ਬਣਿਆ ਤੱਟਵਰਤੀ ਵਹਾਅ ਤਲਛਟ ਨੂੰ ਕਿਸ ਦਿਸ਼ਾ ਵਿੱਚ ਲੈ ਜਾਂਦਾ ਹੈ?",
+        "stem": "ਰੇਤ ਦੀ ਪੱਟੀ ਜਾਂ ਮੂੰਗਾ ਚੱਟਾਨ ਨਾਲ ਸਮੁੰਦਰ ਤੋਂ ਵੱਖ ਹੋਏ ਘੱਟ ਡੂੰਘੇ ਸਮੁੰਦਰੀ ਪਾਣੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਤੱਟ ਰੇਖਾ ਦੇ ਨਾਲ-ਨਾਲ",
-          "ਤੱਟ ਨਾਲ ਸਮਕੋਣ ਉੱਤੇ ਸਿੱਧਾ ਸਮੁੰਦਰ ਵੱਲ",
-          "ਸਿਰਫ਼ ਪਾਣੀ ਵਿੱਚ ਉੱਪਰ-ਹੇਠਾਂ",
-          "ਪਾਸੇ ਵੱਲ ਹਿਲਜੁਲ ਤੋਂ ਬਿਨਾਂ ਸਿਰਫ਼ ਤੱਟ ਵੱਲ"
+          "ਲੈਗੂਨ",
+          "ਫ਼ਿਓਰਡ",
+          "ਜਵਾਰੀ ਮੁਹਾਣਾ",
+          "ਗਊ-ਖੁਰ ਝੀਲ"
         ],
-        "explanation": "ਤਿਰਛਾ ਚੜ੍ਹਦਾ ਅਤੇ ਮੁੜਦਾ ਪਾਣੀ ਤਲਛਟ ਨੂੰ ਕਿਨਾਰੇ ਦੇ ਨਾਲ ਖਿਸਕਾਉਂਦਾ ਹੈ। ਇਹ ਪੱਟੀਆਂ ਅਤੇ ਰੇਤਲੇ ਰੋਕਾਂ ਨੂੰ ਪਦਾਰਥ ਦੇ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਓਡੀਸ਼ਾ ਦੀ ਚਿਲਿਕਾ ਝੀਲ ਇਸ ਦੀ ਮਸ਼ਹੂਰ ਉਦਾਹਰਨ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -986,34 +986,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Karst topography is most commonly developed in:",
+        "stem": "Karst topography develops mainly in which type of rock?",
         "options": [
           "Limestone",
+          "Granite",
           "Basalt",
-          "Quartzite",
-          "Granite"
+          "Slate"
         ],
-        "explanation": "Weakly acidic water dissolves limestone along joints. Caves, sinkholes and underground drainage can develop."
+        "explanation": "It is made by the action of underground water. The name comes from the Karst region near the Adriatic Sea."
       },
       "hi": {
-        "stem": "कार्स्ट स्थलाकृति सामान्यतः किस चट्टान में विकसित होती है?",
+        "stem": "कार्स्ट स्थलाकृति मुख्यतः किस चट्टान में बनती है?",
         "options": [
-          "चूना-पत्थर",
+          "चूना पत्थर",
+          "ग्रेनाइट",
           "बेसाल्ट",
-          "क्वार्टजाइट",
-          "ग्रेनाइट"
+          "स्लेट"
         ],
-        "explanation": "कमजोर अम्लीय जल चूना-पत्थर को संधियों पर घोलता है। गुफाएँ, गर्त और भूमिगत जलमार्ग बन सकते हैं।"
+        "explanation": "यह भूमिगत जल की क्रिया से बनती है। इसका नाम एड्रियाटिक सागर के पास के कार्स्ट क्षेत्र पर पड़ा है।"
       },
       "pa": {
-        "stem": "ਕਾਰਸਟ ਭੂ-ਰੂਪ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸ ਚੱਟਾਨ ਵਿੱਚ ਵਿਕਸਿਤ ਹੁੰਦੇ ਹਨ?",
+        "stem": "ਕਾਰਸਟ ਭੂ-ਰੂਪ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਹੜੀ ਚੱਟਾਨ ਵਿੱਚ ਬਣਦੇ ਹਨ?",
         "options": [
-          "ਚੂਨਾ-ਪੱਥਰ",
-          "ਬੇਸਾਲਟ",
-          "ਕੁਆਰਟਜ਼ਾਈਟ",
-          "ਗ੍ਰੇਨਾਈਟ"
+          "ਚੂਨਾ ਪੱਥਰ",
+          "ਗ੍ਰੇਨਾਈਟ",
+          "ਬਸਾਲਟ",
+          "ਸਲੇਟ"
         ],
-        "explanation": "ਹਲਕਾ ਤੇਜ਼ਾਬੀ ਪਾਣੀ ਚੂਨਾ-ਪੱਥਰ ਨੂੰ ਜੋੜਾਂ ਉੱਤੇ ਘੋਲਦਾ ਹੈ। ਗੁਫ਼ਾਵਾਂ, ਟੋਏ ਅਤੇ ਜ਼ਮੀਨ ਹੇਠਲੇ ਜਲ-ਰਸਤੇ ਬਣ ਸਕਦੇ ਹਨ।"
+        "explanation": "ਇਹ ਜ਼ਮੀਨ ਹੇਠਲੇ ਪਾਣੀ ਦੀ ਕਿਰਿਆ ਨਾਲ ਬਣਦੇ ਹਨ। ਇਹਨਾਂ ਦਾ ਨਾਂ ਐਡਰਿਆਟਿਕ ਸਾਗਰ ਨੇੜਲੇ ਕਾਰਸਟ ਖੇਤਰ ਉੱਤੇ ਪਿਆ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -1028,34 +1028,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "What is a closed depression formed by dissolution or collapse in limestone terrain called?",
+        "stem": "The funnel-shaped hollow found on the surface of limestone regions is called a:",
         "options": [
           "Sinkhole",
+          "Crater",
           "Cirque",
-          "Deflation hollow",
-          "Volcanic crater"
+          "Oasis"
         ],
-        "explanation": "Dissolution can enlarge underground openings. Collapse of a cavity roof is one way a sinkhole forms."
+        "explanation": "It forms when rock dissolves or the roof of a cave falls in."
       },
       "hi": {
-        "stem": "चूना-पत्थर वाले क्षेत्र में घुलने या धँसने से बना बंद गर्त क्या कहलाता है?",
+        "stem": "चूना पत्थर के क्षेत्र की सतह पर मिलने वाले कीप जैसे गड्ढे को क्या कहते हैं?",
         "options": [
-          "सिंकहोल",
+          "घोलरंध्र (सिंकहोल)",
+          "क्रेटर",
           "सर्क",
-          "अपवाहन गर्त",
-          "ज्वालामुखीय क्रेटर"
+          "मरूद्यान"
         ],
-        "explanation": "घुलने से भूमिगत रिक्त स्थान बड़े हो सकते हैं। गुहा की छत धँसना गर्त बनने का एक तरीका है।"
+        "explanation": "यह चट्टान के घुलने या गुफा की छत गिरने से बनता है।"
       },
       "pa": {
-        "stem": "ਚੂਨਾ-ਪੱਥਰ ਵਾਲੇ ਖੇਤਰ ਵਿੱਚ ਘੁਲਣ ਜਾਂ ਧੱਸਣ ਨਾਲ ਬਣੇ ਬੰਦ ਖੱਡੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਚੂਨਾ ਪੱਥਰ ਵਾਲੇ ਖੇਤਰ ਦੀ ਸਤਹ ਉੱਤੇ ਮਿਲਣ ਵਾਲੇ ਕੀਫ਼ ਵਰਗੇ ਟੋਏ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
           "ਸਿੰਕਹੋਲ",
+          "ਕ੍ਰੇਟਰ",
           "ਸਰਕ",
-          "ਹਵਾ ਨਾਲ ਬਣਿਆ ਖੱਡਾ",
-          "ਜਵਾਲਾਮੁਖੀ ਕ੍ਰੇਟਰ"
+          "ਨਖ਼ਲਿਸਤਾਨ"
         ],
-        "explanation": "ਘੁਲਣ ਨਾਲ ਜ਼ਮੀਨ ਹੇਠਲੀਆਂ ਖਾਲੀ ਥਾਵਾਂ ਵੱਡੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਗੁਫ਼ਾ ਦੀ ਛੱਤ ਧਸਣਾ ਟੋਆ ਬਣਨ ਦਾ ਇੱਕ ਤਰੀਕਾ ਹੈ।"
+        "explanation": "ਇਹ ਚੱਟਾਨ ਦੇ ਘੁਲਣ ਜਾਂ ਗੁਫ਼ਾ ਦੀ ਛੱਤ ਡਿੱਗਣ ਨਾਲ ਬਣਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -1070,34 +1070,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "What is a mineral deposit hanging from a limestone cave's roof called?",
+        "stem": "The limestone formation that hangs down from the roof of a cave is called a:",
         "options": [
           "Stalactite",
           "Stalagmite",
-          "Cave column",
-          "Flowstone on the cave floor"
+          "Pillar",
+          "Sinkhole"
         ],
-        "explanation": "Mineral-rich dripping water can deposit calcium carbonate on the roof. The deposit grows downward."
+        "explanation": "It is formed by drops of water containing dissolved limestone."
       },
       "hi": {
-        "stem": "चूना-पत्थर की गुफा की छत से लटकता खनिज निक्षेप क्या कहलाता है?",
+        "stem": "गुफा की छत से नीचे लटकने वाली चूने की आकृति को क्या कहते हैं?",
         "options": [
           "स्टैलेक्टाइट",
           "स्टैलेग्माइट",
-          "गुफा स्तंभ",
-          "गुफा तल पर प्रवाह निक्षेप"
+          "स्तंभ",
+          "घोलरंध्र"
         ],
-        "explanation": "खनिजयुक्त टपकता जल छत पर कैल्सियम कार्बोनेट जमा कर सकता है। निक्षेप नीचे की ओर बढ़ता है।"
+        "explanation": "यह घुले चूने वाले पानी की बूँदों से बनती है।"
       },
       "pa": {
-        "stem": "ਚੂਨਾ-ਪੱਥਰ ਦੀ ਗੁਫ਼ਾ ਦੀ ਛੱਤ ਤੋਂ ਲਟਕਦੇ ਖਣਿਜ ਨਿਖੇਪ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਗੁਫ਼ਾ ਦੀ ਛੱਤ ਤੋਂ ਹੇਠਾਂ ਲਟਕਣ ਵਾਲੀ ਚੂਨੇ ਦੀ ਬਣਤਰ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਸਟੈਲੈਕਟਾਈਟ",
-          "ਸਟੈਲੈਗਮਾਈਟ",
-          "ਗੁਫ਼ਾ ਦਾ ਥੰਮ੍ਹ",
-          "ਗੁਫ਼ਾ ਦੇ ਫਰਸ਼ ਉੱਤੇ ਵਹਾਅ ਨਾਲ ਬਣਿਆ ਨਿਖੇਪ"
+          "ਸਟੈਲੇਕਟਾਈਟ",
+          "ਸਟੈਲੇਗਮਾਈਟ",
+          "ਥੰਮ੍ਹ",
+          "ਸਿੰਕਹੋਲ"
         ],
-        "explanation": "ਖਣਿਜਾਂ ਵਾਲਾ ਟਪਕਦਾ ਪਾਣੀ ਛੱਤ ਉੱਤੇ ਕੈਲਸ਼ੀਅਮ ਕਾਰਬੋਨੇਟ ਜਮ੍ਹਾਂ ਕਰ ਸਕਦਾ ਹੈ। ਜਮ੍ਹਾਂਵਟ ਹੇਠਾਂ ਵੱਲ ਵਧਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਘੁਲੇ ਚੂਨੇ ਵਾਲੇ ਪਾਣੀ ਦੀਆਂ ਬੂੰਦਾਂ ਨਾਲ ਬਣਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -1112,34 +1112,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "What is a mineral deposit growing upward from a cave floor called?",
+        "stem": "The limestone formation that grows upwards from the floor of a cave is called a:",
         "options": [
           "Stalagmite",
           "Stalactite",
-          "Sinkhole",
-          "Cave curtain hanging from the roof"
+          "Drumlin",
+          "Sea stack"
         ],
-        "explanation": "Drops reaching the floor leave mineral deposits that build upward. A stalagmite may join a stalactite to form a column."
+        "explanation": "Water drops falling from the roof leave limestone on the floor."
       },
       "hi": {
-        "stem": "गुफा के तल से ऊपर की ओर बढ़ता खनिज निक्षेप क्या कहलाता है?",
+        "stem": "गुफा के फ़र्श से ऊपर की ओर बढ़ने वाली चूने की आकृति को क्या कहते हैं?",
         "options": [
           "स्टैलेग्माइट",
           "स्टैलेक्टाइट",
-          "सिंकहोल",
-          "छत से लटकता पर्देनुमा निक्षेप"
+          "ड्रमलिन",
+          "समुद्री स्टैक"
         ],
-        "explanation": "तल पर गिरती बूँदें खनिज छोड़ती हैं जो ऊपर बढ़ते हैं। स्टैलेग्माइट स्टैलेक्टाइट से जुड़कर स्तंभ बना सकता है।"
+        "explanation": "छत से गिरती पानी की बूँदें फ़र्श पर चूना छोड़ती हैं।"
       },
       "pa": {
-        "stem": "ਗੁਫ਼ਾ ਦੇ ਫਰਸ਼ ਤੋਂ ਉੱਪਰ ਵੱਲ ਵਧਦੇ ਖਣਿਜ ਨਿਖੇਪ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਗੁਫ਼ਾ ਦੇ ਫ਼ਰਸ਼ ਤੋਂ ਉੱਪਰ ਵੱਲ ਵਧਣ ਵਾਲੀ ਚੂਨੇ ਦੀ ਬਣਤਰ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਸਟੈਲੈਗਮਾਈਟ",
-          "ਸਟੈਲੈਕਟਾਈਟ",
-          "ਸਿੰਕਹੋਲ",
-          "ਛੱਤ ਤੋਂ ਲਟਕਦਾ ਪਰਦੇ ਵਰਗਾ ਨਿਖੇਪ"
+          "ਸਟੈਲੇਗਮਾਈਟ",
+          "ਸਟੈਲੇਕਟਾਈਟ",
+          "ਡਰਮਲਿਨ",
+          "ਸਮੁੰਦਰੀ ਥੰਮ੍ਹ"
         ],
-        "explanation": "ਤਲ ਉੱਤੇ ਡਿੱਗਦੀਆਂ ਬੂੰਦਾਂ ਖਣਿਜ ਛੱਡਦੀਆਂ ਹਨ ਜੋ ਉੱਪਰ ਵਧਦੇ ਹਨ। ਸਟੈਲੈਗਮਾਈਟ ਛੱਤ ਵਾਲੀ ਜਮ੍ਹਾਂਵਟ ਨਾਲ ਮਿਲਕੇ ਥੰਮ੍ਹ ਬਣਾ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਛੱਤ ਤੋਂ ਡਿੱਗਦੀਆਂ ਪਾਣੀ ਦੀਆਂ ਬੂੰਦਾਂ ਫ਼ਰਸ਼ ਉੱਤੇ ਚੂਨਾ ਛੱਡਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -1147,41 +1147,41 @@
   {
     "id": "WGE-001-CP008-Q028",
     "cpId": "WGE-001-CP008",
-    "objective": "process-match",
+    "objective": "valley-shape-reason",
     "difficulty": "Hard",
     "sourceIds": [
       "NCERT-LANDFORMS"
     ],
     "locales": {
       "en": {
-        "stem": "Which option correctly matches the landforms with their principal agents of formation?",
+        "stem": "Assertion (A): Glacial valleys are U-shaped, while young river valleys are V-shaped.\nReason (R): A glacier cuts both the floor and the sides of its valley, while a river in the mountains cuts mainly downwards.",
         "options": [
-          "Cirque—glacier; loess—wind; sea arch—waves",
-          "Cirque—wind; loess—glacier; sea arch—river",
-          "Cirque—river; loess—waves; sea arch—glacier",
-          "Cirque—waves; loess—river; sea arch—wind"
+          "Both A and R are true, and R explains A",
+          "Both A and R are true, but R does not explain A",
+          "A is true, but R is false",
+          "A is false, but R is true"
         ],
-        "explanation": "Cirques and sea arches are chiefly erosional. Loess is a deposit, so agent and process must both be recognised."
+        "explanation": "Cutting the sides as well makes a glacial valley wide with steep walls."
       },
       "hi": {
-        "stem": "किस विकल्प में स्थलरूपों और उनके मुख्य निर्माणकारी कारकों का मिलान सही है?",
+        "stem": "अभिकथन (A): हिमानी घाटियाँ यू-आकार की और युवा नदी घाटियाँ वी-आकार की होती हैं।\nकारण (R): हिमनद घाटी के तल और किनारों दोनों को काटता है, जबकि पर्वतों में नदी मुख्यतः नीचे की ओर काटती है।",
         "options": [
-          "सर्क—हिमनद; लोएस—हवा; समुद्री मेहराब—लहरें",
-          "सर्क—हवा; लोएस—हिमनद; समुद्री मेहराब—नदी",
-          "सर्क—नदी; लोएस—लहरें; समुद्री मेहराब—हिमनद",
-          "सर्क—लहरें; लोएस—नदी; समुद्री मेहराब—हवा"
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A सही है, पर R ग़लत है",
+          "A ग़लत है, पर R सही है"
         ],
-        "explanation": "सर्क और समुद्री मेहराब मुख्यतः अपरदित हैं। लोएस निक्षेप है, इसलिए कारक और प्रक्रिया दोनों पहचानने चाहिए।"
+        "explanation": "किनारे भी कटने से हिमानी घाटी चौड़ी और खड़ी दीवारों वाली बनती है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਭੂ-ਰੂਪਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਬਣਾਉਣ ਵਾਲੇ ਮੁੱਖ ਕਾਰਕਾਂ ਦਾ ਮਿਲਾਣ ਸਹੀ ਹੈ?",
+        "stem": "ਕਥਨ (A): ਗਲੇਸ਼ੀਅਰ ਦੀਆਂ ਘਾਟੀਆਂ ਯੂ-ਆਕਾਰ ਦੀਆਂ ਅਤੇ ਨਵੇਂ ਦਰਿਆਵਾਂ ਦੀਆਂ ਘਾਟੀਆਂ ਵੀ-ਆਕਾਰ ਦੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।\nਕਾਰਨ (R): ਗਲੇਸ਼ੀਅਰ ਘਾਟੀ ਦੇ ਤਲ ਅਤੇ ਪਾਸਿਆਂ ਦੋਵਾਂ ਨੂੰ ਕੱਟਦਾ ਹੈ, ਜਦਕਿ ਪਹਾੜਾਂ ਵਿੱਚ ਦਰਿਆ ਮੁੱਖ ਤੌਰ ’ਤੇ ਹੇਠਾਂ ਵੱਲ ਕੱਟਦਾ ਹੈ।",
         "options": [
-          "ਸਰਕ—ਹਿਮਨਦ; ਲੋਐਸ—ਹਵਾ; ਸਮੁੰਦਰੀ ਮਹਿਰਾਬ—ਲਹਿਰਾਂ",
-          "ਸਰਕ—ਹਵਾ; ਲੋਐਸ—ਹਿਮਨਦ; ਸਮੁੰਦਰੀ ਮਹਿਰਾਬ—ਦਰਿਆ",
-          "ਸਰਕ—ਦਰਿਆ; ਲੋਐਸ—ਲਹਿਰਾਂ; ਸਮੁੰਦਰੀ ਮਹਿਰਾਬ—ਹਿਮਨਦ",
-          "ਸਰਕ—ਲਹਿਰਾਂ; ਲੋਐਸ—ਦਰਿਆ; ਸਮੁੰਦਰੀ ਮਹਿਰਾਬ—ਹਵਾ"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
         ],
-        "explanation": "ਸਰਕ ਅਤੇ ਸਮੁੰਦਰੀ ਮਹਿਰਾਬ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਟਾਅ ਨਾਲ ਬਣਦੇ ਹਨ। ਲੋਐਸ ਜਮ੍ਹਾਂਵਟ ਹੈ, ਇਸ ਲਈ ਕਾਰਕ ਅਤੇ ਪ੍ਰਕਿਰਿਆ ਦੋਵੇਂ ਪਛਾਣਨੇ ਚਾਹੀਦੇ ਹਨ।"
+        "explanation": "ਪਾਸੇ ਵੀ ਕੱਟੇ ਜਾਣ ਨਾਲ ਗਲੇਸ਼ੀਅਰ ਦੀ ਘਾਟੀ ਚੌੜੀ ਅਤੇ ਖੜ੍ਹੀਆਂ ਕੰਧਾਂ ਵਾਲੀ ਬਣਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -1189,41 +1189,41 @@
   {
     "id": "WGE-001-CP008-Q029",
     "cpId": "WGE-001-CP008",
-    "objective": "cave-process-contrast",
+    "objective": "cave-pillar",
     "difficulty": "Hard",
     "sourceIds": [
       "NCERT-LANDFORMS"
     ],
     "locales": {
       "en": {
-        "stem": "Which processes respectively enlarge limestone caves and form dripstone deposits within them?",
+        "stem": "What is formed when a stalactite and a stalagmite join together?",
         "options": [
-          "Dissolution; mineral deposition",
-          "Mineral deposition; dissolution",
-          "Abrasion; wind deposition",
-          "Dissolution; glacial deposition"
+          "Cave pillar",
+          "Sinkhole",
+          "Sea stack",
+          "Blind valley"
         ],
-        "explanation": "Water can dissolve limestone in one setting and later deposit calcium carbonate under changed conditions. Both processes shape karst caves."
+        "explanation": "It is also called a column. It stands from the floor to the roof of the cave."
       },
       "hi": {
-        "stem": "चूना-पत्थर की गुफाओं को बड़ा करने और उनमें टपकन निक्षेप बनाने वाली प्रक्रियाएँ क्रमशः कौन-सी हैं?",
+        "stem": "स्टैलेक्टाइट और स्टैलेग्माइट के आपस में मिलने से क्या बनता है?",
         "options": [
-          "घुलन; खनिज निक्षेपण",
-          "खनिज निक्षेपण; घुलन",
-          "घर्षण; पवन निक्षेपण",
-          "घुलन; हिमनदीय निक्षेपण"
+          "गुफा स्तंभ",
+          "घोलरंध्र",
+          "समुद्री स्टैक",
+          "अंधी घाटी"
         ],
-        "explanation": "जल एक स्थिति में चूना-पत्थर घोलकर बदली परिस्थितियों में कैल्सियम कार्बोनेट जमा कर सकता है। दोनों प्रक्रियाएँ कार्स्ट गुफाएँ बनाती हैं।"
+        "explanation": "यह गुफा के फ़र्श से छत तक खड़ा रहता है।"
       },
       "pa": {
-        "stem": "ਚੂਨਾ-ਪੱਥਰ ਦੀਆਂ ਗੁਫ਼ਾਵਾਂ ਨੂੰ ਵੱਡਾ ਕਰਨ ਅਤੇ ਉਨ੍ਹਾਂ ਅੰਦਰ ਟਪਕਦੇ ਪਾਣੀ ਤੋਂ ਨਿਖੇਪ ਬਣਾਉਣ ਵਾਲੀਆਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਕ੍ਰਮਵਾਰ ਕਿਹੜੀਆਂ ਹਨ?",
+        "stem": "ਸਟੈਲੇਕਟਾਈਟ ਅਤੇ ਸਟੈਲੇਗਮਾਈਟ ਦੇ ਆਪਸ ਵਿੱਚ ਮਿਲਣ ਨਾਲ ਕੀ ਬਣਦਾ ਹੈ?",
         "options": [
-          "ਘੁਲਣਾ; ਖਣਿਜ ਜਮ੍ਹਾਂ ਹੋਣਾ",
-          "ਖਣਿਜ ਜਮ੍ਹਾਂ ਹੋਣਾ; ਘੁਲਣਾ",
-          "ਘਿਸਾਈ; ਹਵਾ ਨਾਲ ਜਮ੍ਹਾਂਵਟ",
-          "ਘੁਲਣਾ; ਹਿਮਨਦੀ ਜਮ੍ਹਾਂਵਟ"
+          "ਗੁਫ਼ਾ ਦਾ ਥੰਮ੍ਹ",
+          "ਸਿੰਕਹੋਲ",
+          "ਸਮੁੰਦਰੀ ਥੰਮ੍ਹ",
+          "ਬੰਦ ਘਾਟੀ"
         ],
-        "explanation": "ਪਾਣੀ ਇੱਕ ਹਾਲਤ ਵਿੱਚ ਚੂਨਾ-ਪੱਥਰ ਘੋਲਕੇ ਬਦਲੀਆਂ ਹਾਲਤਾਂ ਵਿੱਚ ਕੈਲਸ਼ੀਅਮ ਕਾਰਬੋਨੇਟ ਜਮ੍ਹਾਂ ਕਰ ਸਕਦਾ ਹੈ। ਦੋਵੇਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਕਾਰਸਟ ਗੁਫ਼ਾਵਾਂ ਨੂੰ ਰੂਪ ਦਿੰਦੀਆਂ ਹਨ।"
+        "explanation": "ਇਹ ਗੁਫ਼ਾ ਦੇ ਫ਼ਰਸ਼ ਤੋਂ ਛੱਤ ਤੱਕ ਖੜ੍ਹਾ ਹੁੰਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -1238,34 +1238,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which sequence shows the stages of erosion of a rocky headland?",
+        "stem": "Which is the correct order in which a rocky headland is worn away by waves?",
         "options": [
           "Cave → arch → stack → stump",
           "Arch → cave → stump → stack",
-          "Cave → stack → arch → stump",
-          "Stack → arch → cave → stump"
+          "Stack → arch → cave → stump",
+          "Cave → stack → arch → stump"
         ],
-        "explanation": "Waves can enlarge a cave into an arch. Collapse leaves a stack, which further erosion reduces to a stump."
+        "explanation": "A cave is cut through to make an arch. The roof falls and leaves a stack, which is worn down to a stump."
       },
       "hi": {
-        "stem": "कौन-सा क्रम चट्टानी अंतरीप के अपरदन की अवस्थाओं को दर्शाता है?",
+        "stem": "लहरों से चट्टानी अंतरीप के घिसने का सही क्रम कौन-सा है?",
         "options": [
-          "गुफा → मेहराब → स्टैक → स्टंप",
-          "मेहराब → गुफा → स्टंप → स्टैक",
-          "गुफा → स्टैक → मेहराब → स्टंप",
-          "स्टैक → मेहराब → गुफा → स्टंप"
+          "गुफा → मेहराब → स्टैक → ठूँठ",
+          "मेहराब → गुफा → ठूँठ → स्टैक",
+          "स्टैक → मेहराब → गुफा → ठूँठ",
+          "गुफा → स्टैक → मेहराब → ठूँठ"
         ],
-        "explanation": "लहरें गुफा बढ़ाकर मेहराब बना सकती हैं। छत गिरने से स्तंभ और आगे कटाव से छोटा अवशेष बचता है।"
+        "explanation": "गुफा आर-पार कटकर मेहराब बनती है। छत गिरने पर स्टैक बचता है, जो घिसकर ठूँठ रह जाता है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਕ੍ਰਮ ਸਮੁੰਦਰ ਵਿੱਚ ਅੱਗੇ ਵਧੇ ਪਥਰੀਲੇ ਭੂਭਾਗ ਦੇ ਕਟਾਅ ਦੀਆਂ ਅਵਸਥਾਵਾਂ ਦਰਸਾਉਂਦਾ ਹੈ?",
+        "stem": "ਲਹਿਰਾਂ ਨਾਲ ਸਮੁੰਦਰ ਵਿੱਚ ਨਿਕਲੀ ਚੱਟਾਨ ਦੇ ਘਸਣ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਗੁਫ਼ਾ → ਮਹਿਰਾਬ → ਸਟੈਕ → ਸਟੰਪ",
-          "ਮਹਿਰਾਬ → ਗੁਫ਼ਾ → ਸਟੰਪ → ਸਟੈਕ",
-          "ਗੁਫ਼ਾ → ਸਟੈਕ → ਮਹਿਰਾਬ → ਸਟੰਪ",
-          "ਸਟੈਕ → ਮਹਿਰਾਬ → ਗੁਫ਼ਾ → ਸਟੰਪ"
+          "ਗੁਫ਼ਾ → ਡਾਟ → ਥੰਮ੍ਹ → ਮੁੱਢ",
+          "ਡਾਟ → ਗੁਫ਼ਾ → ਮੁੱਢ → ਥੰਮ੍ਹ",
+          "ਥੰਮ੍ਹ → ਡਾਟ → ਗੁਫ਼ਾ → ਮੁੱਢ",
+          "ਗੁਫ਼ਾ → ਥੰਮ੍ਹ → ਡਾਟ → ਮੁੱਢ"
         ],
-        "explanation": "ਲਹਿਰਾਂ ਗੁਫ਼ਾ ਵਧਾਕੇ ਮਹਿਰਾਬ ਬਣਾ ਸਕਦੀਆਂ ਹਨ। ਛੱਤ ਡਿੱਗਣ ਨਾਲ ਥੰਮ੍ਹ ਅਤੇ ਹੋਰ ਕਟਾਅ ਨਾਲ ਛੋਟਾ ਬਚਿਆ ਹਿੱਸਾ ਰਹਿੰਦਾ ਹੈ।"
+        "explanation": "ਗੁਫ਼ਾ ਆਰ-ਪਾਰ ਕੱਟ ਕੇ ਡਾਟ ਬਣਦੀ ਹੈ। ਛੱਤ ਡਿੱਗਣ ’ਤੇ ਥੰਮ੍ਹ ਬਚਦਾ ਹੈ, ਜੋ ਘਸ ਕੇ ਮੁੱਢ ਰਹਿ ਜਾਂਦਾ ਹੈ।"
       }
     },
     "correctIndex": 0

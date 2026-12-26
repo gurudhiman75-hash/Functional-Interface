@@ -2,41 +2,41 @@
   {
     "id": "WGE-001-CP006-Q001",
     "cpId": "WGE-001-CP006",
-    "objective": "focus",
+    "objective": "seismology",
     "difficulty": "Easy",
     "sourceIds": [
       "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "What is the point within Earth where an earthquake originates called?",
+        "stem": "The scientific study of earthquakes is called:",
         "options": [
-          "Focus or hypocentre",
-          "Epicentre",
-          "Seismic station",
-          "Fault scarp"
+          "Seismology",
+          "Volcanology",
+          "Meteorology",
+          "Hydrology"
         ],
-        "explanation": "The focus is below the surface where rupture starts. The epicentre is the surface point directly above it."
+        "explanation": "Volcanology is the study of volcanoes. Meteorology is the study of weather."
       },
       "hi": {
-        "stem": "पृथ्वी के भीतर जिस बिंदु से भूकंप शुरू होता है, उसे क्या कहते हैं?",
+        "stem": "भूकंप के वैज्ञानिक अध्ययन को क्या कहते हैं?",
         "options": [
-          "उद्गम केंद्र या हाइपोसेंटर",
-          "अधिकेंद्र",
-          "भूकंपीय केंद्र",
-          "भ्रंश कगार"
+          "भूकंप विज्ञान",
+          "ज्वालामुखी विज्ञान",
+          "मौसम विज्ञान",
+          "जल विज्ञान"
         ],
-        "explanation": "उद्गम केंद्र सतह के नीचे है जहाँ टूटना शुरू होता है। इसके ठीक ऊपर सतह का बिंदु अधिकेंद्र है।"
+        "explanation": "भूकंप विज्ञान को सीस्मोलॉजी भी कहते हैं।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦੇ ਅੰਦਰ ਜਿਸ ਬਿੰਦੂ ਤੋਂ ਭੂਚਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਭੂਚਾਲਾਂ ਦੇ ਵਿਗਿਆਨਕ ਅਧਿਐਨ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਉਦਗਮ ਕੇਂਦਰ ਜਾਂ ਹਾਈਪੋਸੈਂਟਰ",
-          "ਅਧਿਕੇਂਦਰ",
-          "ਭੂਚਾਲੀ ਸਟੇਸ਼ਨ",
-          "ਭ੍ਰੰਸ਼ ਕਗਾਰ"
+          "ਭੂਚਾਲ ਵਿਗਿਆਨ",
+          "ਜਵਾਲਾਮੁਖੀ ਵਿਗਿਆਨ",
+          "ਮੌਸਮ ਵਿਗਿਆਨ",
+          "ਜਲ ਵਿਗਿਆਨ"
         ],
-        "explanation": "ਉਦਗਮ ਕੇਂਦਰ ਸਤਹ ਹੇਠਾਂ ਹੈ ਜਿੱਥੇ ਟੁੱਟਣਾ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਇਸ ਦੇ ਠੀਕ ਉੱਪਰ ਸਤਹ ਵਾਲਾ ਬਿੰਦੂ ਅਧਿਕੇਂਦਰ ਹੈ।"
+        "explanation": "ਭੂਚਾਲ ਵਿਗਿਆਨ ਨੂੰ ਸਿਸਮੋਲੋਜੀ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -44,41 +44,41 @@
   {
     "id": "WGE-001-CP006-Q002",
     "cpId": "WGE-001-CP006",
-    "objective": "epicentre",
+    "objective": "krakatoa-country",
     "difficulty": "Easy",
     "sourceIds": [
       "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "What is the point on Earth's surface directly above an earthquake's focus called?",
+        "stem": "The Krakatoa volcano is located in which country?",
         "options": [
-          "Epicentre",
-          "Hypocentre",
-          "Magma chamber",
-          "Seismic gap"
+          "Indonesia",
+          "Japan",
+          "Italy",
+          "Philippines"
         ],
-        "explanation": "The epicentre locates the earthquake at the surface. It is distinct from the rupture's starting point at depth."
+        "explanation": "Its eruption in 1883 caused a huge tsunami in the Sunda Strait."
       },
       "hi": {
-        "stem": "भूकंप के उद्गम केंद्र के ठीक ऊपर पृथ्वी की सतह पर स्थित बिंदु क्या कहलाता है?",
+        "stem": "क्राकातोआ ज्वालामुखी किस देश में है?",
         "options": [
-          "अधिकेंद्र",
-          "उद्गम केंद्र",
-          "मैग्मा कक्ष",
-          "भूकंपीय अंतराल"
+          "इंडोनेशिया",
+          "जापान",
+          "इटली",
+          "फ़िलीपींस"
         ],
-        "explanation": "अधिकेंद्र भूकंप की सतही स्थिति दर्शाता है। यह गहराई में टूटना शुरू होने वाले बिंदु से अलग है।"
+        "explanation": "1883 में इसके विस्फोट से सुंडा जलडमरूमध्य में बड़ी सुनामी आई थी।"
       },
       "pa": {
-        "stem": "ਭੂਚਾਲ ਦੇ ਉਦਗਮ ਕੇਂਦਰ ਦੇ ਠੀਕ ਉੱਪਰ ਧਰਤੀ ਦੀ ਸਤਹ ਵਾਲੇ ਬਿੰਦੂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਕ੍ਰਾਕਾਤੋਆ ਜਵਾਲਾਮੁਖੀ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਅਧਿਕੇਂਦਰ",
-          "ਉਦਗਮ ਕੇਂਦਰ",
-          "ਮੈਗਮਾ ਕਮਰਾ",
-          "ਭੂਚਾਲੀ ਅੰਤਰਾਲ"
+          "ਇੰਡੋਨੇਸ਼ੀਆ",
+          "ਜਪਾਨ",
+          "ਇਟਲੀ",
+          "ਫਿਲੀਪੀਨਜ਼"
         ],
-        "explanation": "ਅਧਿਕੇਂਦਰ ਭੂਚਾਲ ਦੀ ਸਤਹੀ ਸਥਿਤੀ ਦੱਸਦਾ ਹੈ। ਇਹ ਡੂੰਘਾਈ ਵਿੱਚ ਟੁੱਟਣਾ ਸ਼ੁਰੂ ਹੋਣ ਵਾਲੇ ਬਿੰਦੂ ਤੋਂ ਵੱਖ ਹੈ।"
+        "explanation": "1883 ਵਿੱਚ ਇਸ ਦੇ ਫਟਣ ਨਾਲ ਸੁੰਡਾ ਜਲਡਮਰੂ ਵਿੱਚ ਵੱਡੀ ਸੁਨਾਮੀ ਆਈ ਸੀ।"
       }
     },
     "correctIndex": 0
@@ -86,41 +86,41 @@
   {
     "id": "WGE-001-CP006-Q003",
     "cpId": "WGE-001-CP006",
-    "objective": "seismograph",
+    "objective": "isoseismal-lines",
     "difficulty": "Easy",
     "sourceIds": [
       "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "Which instrument records ground motion caused by earthquakes?",
+        "stem": "Lines joining places with equal earthquake intensity are called:",
         "options": [
-          "Seismograph",
-          "Barometer",
-          "Hygrometer",
-          "Anemometer"
+          "Isoseismal lines",
+          "Isobars",
+          "Isotherms",
+          "Isohyets"
         ],
-        "explanation": "A seismograph detects and records ground motion produced by seismic waves. The recorded trace is called a seismogram, which helps show the timing and strength of the arriving waves."
+        "explanation": "Isobars show equal pressure, isotherms equal temperature and isohyets equal rainfall."
       },
       "hi": {
-        "stem": "भूकंप से उत्पन्न भूमि की गति कौन-सा यंत्र दर्ज करता है?",
+        "stem": "भूकंप की समान तीव्रता वाले स्थानों को मिलाने वाली रेखाओं को क्या कहते हैं?",
         "options": [
-          "भूकंपलेखी",
-          "वायुदाबमापी",
-          "आर्द्रतामापी",
-          "पवनवेगमापी"
+          "समभूकंप रेखाएँ",
+          "समदाब रेखाएँ",
+          "समताप रेखाएँ",
+          "समवर्षा रेखाएँ"
         ],
-        "explanation": "भूकंपलेखी भूकंपीय तरंगों से उत्पन्न भूमि की गति को दर्ज करता है। इससे बनने वाले अभिलेख को सीस्मोग्राम कहा जाता है, जिससे तरंगों के पहुँचने का समय और उनकी तीव्रता समझी जाती है।"
+        "explanation": "समदाब रेखाएँ समान दाब, समताप रेखाएँ समान तापमान और समवर्षा रेखाएँ समान वर्षा दिखाती हैं।"
       },
       "pa": {
-        "stem": "ਭੂਚਾਲ ਨਾਲ ਪੈਦਾ ਧਰਤੀ ਦੀ ਹਿਲਜੁਲ ਕਿਹੜਾ ਯੰਤਰ ਦਰਜ ਕਰਦਾ ਹੈ?",
+        "stem": "ਭੂਚਾਲ ਦੀ ਇੱਕੋ ਜਿਹੀ ਤੀਬਰਤਾ ਵਾਲੀਆਂ ਥਾਵਾਂ ਨੂੰ ਮਿਲਾਉਣ ਵਾਲੀਆਂ ਰੇਖਾਵਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਭੂਚਾਲ-ਲੇਖੀ",
-          "ਹਵਾ-ਦਬਾਅ ਮਾਪਕ",
-          "ਨਮੀ ਮਾਪਕ",
-          "ਹਵਾ ਦੀ ਚਾਲ ਮਾਪਕ"
+          "ਸਮਭੂਚਾਲ ਰੇਖਾਵਾਂ",
+          "ਸਮਦਾਬ ਰੇਖਾਵਾਂ",
+          "ਸਮਤਾਪ ਰੇਖਾਵਾਂ",
+          "ਸਮਵਰਖਾ ਰੇਖਾਵਾਂ"
         ],
-        "explanation": "ਭੂਚਾਲ-ਲੇਖੀ ਭੂਚਾਲੀ ਤਰੰਗਾਂ ਨਾਲ ਪੈਦਾ ਹੋਈ ਧਰਤੀ ਦੀ ਹਿਲਜੁਲ ਦਰਜ ਕਰਦਾ ਹੈ। ਇਸ ਨਾਲ ਬਣੇ ਰਿਕਾਰਡ ਨੂੰ ਸੀਸਮੋਗ੍ਰਾਮ ਕਹਿੰਦੇ ਹਨ, ਜਿਸ ਤੋਂ ਤਰੰਗਾਂ ਦੇ ਪਹੁੰਚਣ ਦਾ ਸਮਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਤੀਬਰਤਾ ਸਮਝੀ ਜਾਂਦੀ ਹੈ।"
+        "explanation": "ਸਮਦਾਬ ਰੇਖਾਵਾਂ ਬਰਾਬਰ ਦਬਾਅ, ਸਮਤਾਪ ਰੇਖਾਵਾਂ ਬਰਾਬਰ ਤਾਪਮਾਨ ਅਤੇ ਸਮਵਰਖਾ ਰੇਖਾਵਾਂ ਬਰਾਬਰ ਵਰਖਾ ਦਿਖਾਉਂਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0,
@@ -136,34 +136,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which seismic waves are the first to reach a recording station?",
+        "stem": "Which earthquake waves reach a recording station first?",
         "options": [
-          "P waves",
-          "S waves",
-          "Love waves",
-          "Rayleigh waves"
+          "P-waves",
+          "S-waves",
+          "Surface waves",
+          "Tidal waves"
         ],
-        "explanation": "P waves travel faster than S waves through the same material. Their name reflects their primary arrival."
+        "explanation": "P-waves (primary waves) are the fastest earthquake waves."
       },
       "hi": {
-        "stem": "भूकंपीय तरंगों में से कौन-सी रिकॉर्डिंग केंद्र पर सबसे पहले पहुँचती हैं?",
+        "stem": "कौन-सी भूकंपीय तरंगें अभिलेखन केंद्र पर सबसे पहले पहुँचती हैं?",
         "options": [
-          "पी तरंगें",
-          "एस तरंगें",
-          "लव तरंगें",
-          "रेले तरंगें"
+          "पी-तरंगें",
+          "एस-तरंगें",
+          "धरातलीय तरंगें",
+          "ज्वारीय तरंगें"
         ],
-        "explanation": "समान पदार्थ में पी तरंगें एस तरंगों से तेज चलती हैं। वे पहले पहुँचती हैं।"
+        "explanation": "पी-तरंगें (प्राथमिक तरंगें) सबसे तेज़ भूकंपीय तरंगें हैं।"
       },
       "pa": {
-        "stem": "ਭੂਚਾਲ ਦੀਆਂ ਕਿਹੜੀਆਂ ਤਰੰਗਾਂ ਰਿਕਾਰਡਿੰਗ ਕੇਂਦਰ ਉੱਤੇ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਪਹੁੰਚਦੀਆਂ ਹਨ?",
+        "stem": "ਕਿਹੜੀਆਂ ਭੂਚਾਲੀ ਤਰੰਗਾਂ ਭੂਚਾਲ ਮਾਪਣ ਵਾਲੇ ਕੇਂਦਰ ਉੱਤੇ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਪਹੁੰਚਦੀਆਂ ਹਨ?",
         "options": [
-          "ਪੀ ਤਰੰਗਾਂ",
-          "ਐੱਸ ਤਰੰਗਾਂ",
-          "ਲਵ ਤਰੰਗਾਂ",
-          "ਰੇਲੇ ਤਰੰਗਾਂ"
+          "ਪੀ-ਤਰੰਗਾਂ",
+          "ਐੱਸ-ਤਰੰਗਾਂ",
+          "ਸਤਹੀ ਤਰੰਗਾਂ",
+          "ਜਵਾਰੀ ਤਰੰਗਾਂ"
         ],
-        "explanation": "ਇੱਕੋ ਪਦਾਰਥ ਵਿੱਚ ਪੀ ਤਰੰਗਾਂ ਐੱਸ ਤਰੰਗਾਂ ਨਾਲੋਂ ਤੇਜ਼ ਚੱਲਦੀਆਂ ਹਨ। ਇਸ ਲਈ ਉਹ ਪਹਿਲਾਂ ਪਹੁੰਚਦੀਆਂ ਹਨ।"
+        "explanation": "ਪੀ-ਤਰੰਗਾਂ (ਮੁੱਢਲੀਆਂ ਤਰੰਗਾਂ) ਸਭ ਤੋਂ ਤੇਜ਼ ਭੂਚਾਲੀ ਤਰੰਗਾਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -178,34 +178,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which seismic body waves cannot travel through liquid?",
+        "stem": "Which earthquake waves can travel only through solids?",
         "options": [
-          "S waves",
-          "P waves",
-          "Both P and S waves",
-          "Neither P nor S waves"
+          "S-waves",
+          "P-waves",
+          "Both P-waves and S-waves",
+          "Sound waves"
         ],
-        "explanation": "S waves require shear rigidity. Their failure to pass through the outer core supports its liquid state."
+        "explanation": "S-waves (secondary waves) stop at liquids. This is how scientists knew that the outer core is liquid."
       },
       "hi": {
-        "stem": "कौन-सी भूकंपीय भूगर्भीय तरंगें तरल से नहीं गुजर सकतीं?",
+        "stem": "कौन-सी भूकंपीय तरंगें केवल ठोस से गुज़र सकती हैं?",
         "options": [
-          "एस तरंगें",
-          "पी तरंगें",
-          "पी और एस दोनों",
-          "न पी न एस"
+          "एस-तरंगें",
+          "पी-तरंगें",
+          "पी-तरंगें और एस-तरंगें दोनों",
+          "ध्वनि तरंगें"
         ],
-        "explanation": "एस तरंगों के लिए अपरूपण कठोरता जरूरी है। बाहरी क्रोड से न गुजरना उसकी तरल अवस्था का प्रमाण है।"
+        "explanation": "एस-तरंगें (द्वितीयक तरंगें) तरल में रुक जाती हैं। इसी से वैज्ञानिकों को पता चला कि बाहरी क्रोड तरल है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀਆਂ ਅੰਦਰੋਂ ਲੰਘਣ ਵਾਲੀਆਂ ਭੂਚਾਲੀ ਤਰੰਗਾਂ ਤਰਲ ਵਿੱਚੋਂ ਨਹੀਂ ਲੰਘ ਸਕਦੀਆਂ?",
+        "stem": "ਕਿਹੜੀਆਂ ਭੂਚਾਲੀ ਤਰੰਗਾਂ ਸਿਰਫ਼ ਠੋਸ ਵਿੱਚੋਂ ਲੰਘ ਸਕਦੀਆਂ ਹਨ?",
         "options": [
-          "ਐੱਸ ਤਰੰਗਾਂ",
-          "ਪੀ ਤਰੰਗਾਂ",
-          "ਪੀ ਅਤੇ ਐੱਸ ਦੋਵੇਂ",
-          "ਨਾ ਪੀ ਨਾ ਐੱਸ"
+          "ਐੱਸ-ਤਰੰਗਾਂ",
+          "ਪੀ-ਤਰੰਗਾਂ",
+          "ਪੀ-ਤਰੰਗਾਂ ਅਤੇ ਐੱਸ-ਤਰੰਗਾਂ ਦੋਵੇਂ",
+          "ਆਵਾਜ਼ ਦੀਆਂ ਤਰੰਗਾਂ"
         ],
-        "explanation": "ਐੱਸ ਤਰੰਗਾਂ ਲਈ ਕਤਰਣ ਵਾਲੀ ਸਖ਼ਤੀ ਲੋੜੀਂਦੀ ਹੈ। ਬਾਹਰਲੇ ਕੇਂਦਰੀ ਭਾਗ ਵਿੱਚੋਂ ਨਾ ਲੰਘਣਾ ਉਸ ਦੇ ਤਰਲ ਹੋਣ ਦਾ ਸਬੂਤ ਹੈ।"
+        "explanation": "ਐੱਸ-ਤਰੰਗਾਂ (ਦੂਜੇ ਦਰਜੇ ਦੀਆਂ ਤਰੰਗਾਂ) ਤਰਲ ਵਿੱਚ ਰੁਕ ਜਾਂਦੀਆਂ ਹਨ। ਇਸੇ ਤੋਂ ਵਿਗਿਆਨੀਆਂ ਨੂੰ ਪਤਾ ਲੱਗਿਆ ਕਿ ਬਾਹਰੀ ਕੋਰ ਤਰਲ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -213,41 +213,41 @@
   {
     "id": "WGE-001-CP006-Q006",
     "cpId": "WGE-001-CP006",
-    "objective": "p-wave-medium",
+    "objective": "body-wave-statements",
     "difficulty": "Medium",
     "sourceIds": [
       "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "Through which media can P waves pass?",
+        "stem": "Consider the following statements:\nI. P-waves can travel through solids, liquids and gases.\nII. Surface waves reach a recording station last.\nWhich of the above statements is/are correct?",
         "options": [
-          "Both solids and liquids",
-          "Only solids",
-          "Only liquids",
-          "Neither solids nor liquids"
+          "Both I and II",
+          "Only I",
+          "Only II",
+          "Neither I nor II"
         ],
-        "explanation": "P waves are compressional waves. They can propagate through solids and liquids, with changes in speed and direction at boundaries."
+        "explanation": "Both statements are correct. P-waves are the fastest, S-waves come second and surface waves come last."
       },
       "hi": {
-        "stem": "पी तरंगें किन माध्यमों से गुजर सकती हैं?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. पी-तरंगें ठोस, तरल और गैस तीनों से गुज़र सकती हैं।\nII. धरातलीय तरंगें अभिलेखन केंद्र पर सबसे अंत में पहुँचती हैं।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
         "options": [
-          "ठोस और तरल दोनों",
-          "केवल ठोस",
-          "केवल तरल",
-          "न ठोस न तरल"
+          "I और II दोनों",
+          "केवल I",
+          "केवल II",
+          "न I, न II"
         ],
-        "explanation": "पी तरंगें संपीडन तरंगें हैं। वे ठोस और तरल से गुजरती हैं, लेकिन सीमाओं पर उनकी गति और दिशा बदल सकती है।"
+        "explanation": "दोनों कथन सही हैं। पी-तरंगें सबसे तेज़ हैं, फिर एस-तरंगें और अंत में धरातलीय तरंगें पहुँचती हैं।"
       },
       "pa": {
-        "stem": "ਪੀ ਤਰੰਗਾਂ ਕਿਹੜੇ ਮਾਧਿਅਮਾਂ ਵਿੱਚੋਂ ਲੰਘ ਸਕਦੀਆਂ ਹਨ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਪੀ-ਤਰੰਗਾਂ ਠੋਸ, ਤਰਲ ਅਤੇ ਗੈਸ ਤਿੰਨਾਂ ਵਿੱਚੋਂ ਲੰਘ ਸਕਦੀਆਂ ਹਨ।\nII. ਸਤਹੀ ਤਰੰਗਾਂ ਭੂਚਾਲ ਮਾਪਣ ਵਾਲੇ ਕੇਂਦਰ ਉੱਤੇ ਸਭ ਤੋਂ ਅਖ਼ੀਰ ਵਿੱਚ ਪਹੁੰਚਦੀਆਂ ਹਨ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
         "options": [
-          "ਠੋਸ ਅਤੇ ਤਰਲ ਦੋਵੇਂ",
-          "ਕੇਵਲ ਠੋਸ",
-          "ਕੇਵਲ ਤਰਲ",
-          "ਨਾ ਠੋਸ ਨਾ ਤਰਲ"
+          "I ਅਤੇ II ਦੋਵੇਂ",
+          "ਸਿਰਫ਼ I",
+          "ਸਿਰਫ਼ II",
+          "ਨਾ I, ਨਾ II"
         ],
-        "explanation": "ਪੀ ਤਰੰਗਾਂ ਦਬਾਅ ਵਾਲੀਆਂ ਤਰੰਗਾਂ ਹਨ। ਉਹ ਠੋਸ ਅਤੇ ਤਰਲ ਵਿੱਚੋਂ ਲੰਘਦੀਆਂ ਹਨ ਪਰ ਹੱਦਾਂ ਉੱਤੇ ਚਾਲ ਅਤੇ ਦਿਸ਼ਾ ਬਦਲ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ। ਪੀ-ਤਰੰਗਾਂ ਸਭ ਤੋਂ ਤੇਜ਼ ਹਨ, ਫਿਰ ਐੱਸ-ਤਰੰਗਾਂ ਅਤੇ ਅਖ਼ੀਰ ਵਿੱਚ ਸਤਹੀ ਤਰੰਗਾਂ ਪਹੁੰਚਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -262,34 +262,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which seismic waves propagate along Earth's surface?",
+        "stem": "Which earthquake waves cause the most damage to buildings?",
         "options": [
-          "Love and Rayleigh waves",
-          "P and S waves",
-          "P and Love waves",
-          "S and Rayleigh waves"
+          "Surface waves",
+          "P-waves",
+          "S-waves",
+          "Sound waves"
         ],
-        "explanation": "Love and Rayleigh waves travel along Earth’s surface. P and S waves are body waves that travel through its interior."
+        "explanation": "They move along the Earth's surface and shake the ground strongly."
       },
       "hi": {
-        "stem": "कौन-सी भूकंपीय तरंगें पृथ्वी की सतह के साथ चलती हैं?",
+        "stem": "कौन-सी भूकंपीय तरंगें इमारतों को सबसे अधिक नुकसान पहुँचाती हैं?",
         "options": [
-          "लव और रेले तरंगें",
-          "पी और एस तरंगें",
-          "पी और लव तरंगें",
-          "एस और रेले तरंगें"
+          "धरातलीय तरंगें",
+          "पी-तरंगें",
+          "एस-तरंगें",
+          "ध्वनि तरंगें"
         ],
-        "explanation": "लव और रेले तरंगें पृथ्वी की सतह के साथ चलती हैं। पी और एस भूगर्भिक तरंगें हैं, जो पृथ्वी के भीतर से गुजरती हैं।"
+        "explanation": "ये पृथ्वी की सतह के साथ चलती हैं और ज़मीन को तेज़ी से हिलाती हैं।"
       },
       "pa": {
-        "stem": "ਭੂਚਾਲ ਦੀਆਂ ਕਿਹੜੀਆਂ ਤਰੰਗਾਂ ਧਰਤੀ ਦੀ ਸਤਹ ਦੇ ਨਾਲ-ਨਾਲ ਚੱਲਦੀਆਂ ਹਨ?",
+        "stem": "ਕਿਹੜੀਆਂ ਭੂਚਾਲੀ ਤਰੰਗਾਂ ਇਮਾਰਤਾਂ ਨੂੰ ਸਭ ਤੋਂ ਵੱਧ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਂਦੀਆਂ ਹਨ?",
         "options": [
-          "ਲਵ ਅਤੇ ਰੇਲੇ ਤਰੰਗਾਂ",
-          "ਪੀ ਅਤੇ ਐੱਸ ਤਰੰਗਾਂ",
-          "ਪੀ ਅਤੇ ਲਵ ਤਰੰਗਾਂ",
-          "ਐੱਸ ਅਤੇ ਰੇਲੇ ਤਰੰਗਾਂ"
+          "ਸਤਹੀ ਤਰੰਗਾਂ",
+          "ਪੀ-ਤਰੰਗਾਂ",
+          "ਐੱਸ-ਤਰੰਗਾਂ",
+          "ਆਵਾਜ਼ ਦੀਆਂ ਤਰੰਗਾਂ"
         ],
-        "explanation": "ਲਵ ਅਤੇ ਰੇਲੇ ਤਰੰਗਾਂ ਧਰਤੀ ਦੀ ਸਤਹ ਦੇ ਨਾਲ-ਨਾਲ ਚੱਲਦੀਆਂ ਹਨ। ਪੀ ਅਤੇ ਐੱਸ ਅੰਦਰੂਨੀ ਤਰੰਗਾਂ ਹਨ ਜੋ ਧਰਤੀ ਦੇ ਅੰਦਰੋਂ ਲੰਘਦੀਆਂ ਹਨ।"
+        "explanation": "ਇਹ ਧਰਤੀ ਦੀ ਸਤਹ ਦੇ ਨਾਲ-ਨਾਲ ਚੱਲਦੀਆਂ ਹਨ ਅਤੇ ਜ਼ਮੀਨ ਨੂੰ ਜ਼ੋਰ ਨਾਲ ਹਿਲਾਉਂਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -297,41 +297,41 @@
   {
     "id": "WGE-001-CP006-Q008",
     "cpId": "WGE-001-CP006",
-    "objective": "magnitude-intensity",
+    "objective": "richter-amplitude",
     "difficulty": "Medium",
     "sourceIds": [
-      "USGS-MAGNITUDE"
+      "USGS-EQ-SEVERITY"
     ],
     "locales": {
       "en": {
-        "stem": "How does earthquake magnitude differ from intensity?",
+        "stem": "An increase of 1 on the Richter scale means that the amplitude of the waves becomes:",
         "options": [
-          "Magnitude describes source size; intensity describes effects at a place",
-          "Magnitude describes local damage; intensity describes source size",
-          "Both describe source size and remain identical at all places",
-          "Both measure only the depth of the focus"
+          "10 times",
+          "2 times",
+          "5 times",
+          "100 times"
         ],
-        "explanation": "Magnitude estimates an earthquake's size. Intensity varies with distance, local ground conditions and structures."
+        "explanation": "The energy released becomes about 32 times."
       },
       "hi": {
-        "stem": "भूकंप का परिमाण उसकी तीव्रता से किस प्रकार अलग है?",
+        "stem": "रिक्टर पैमाने पर 1 की वृद्धि का अर्थ है कि तरंगों का आयाम कितने गुना हो जाता है?",
         "options": [
-          "परिमाण उद्गम के आकार को और तीव्रता किसी स्थान पर प्रभावों को बताती है",
-          "परिमाण स्थानीय क्षति को और तीव्रता उद्गम के आकार को बताती है",
-          "दोनों उद्गम का आकार बताते हैं और सभी स्थानों पर समान रहते हैं",
-          "दोनों केवल उद्गम केंद्र की गहराई मापते हैं"
+          "10 गुना",
+          "2 गुना",
+          "5 गुना",
+          "100 गुना"
         ],
-        "explanation": "परिमाण भूकंप का आकार बताता है। तीव्रता दूरी, स्थानीय भूमि और इमारतों के अनुसार बदलती है।"
+        "explanation": "निकलने वाली ऊर्जा लगभग 32 गुना हो जाती है।"
       },
       "pa": {
-        "stem": "ਭੂਚਾਲ ਦਾ ਪਰਿਮਾਣ ਉਸ ਦੀ ਤੀਬਰਤਾ ਤੋਂ ਕਿਵੇਂ ਵੱਖ ਹੈ?",
+        "stem": "ਰਿਕਟਰ ਪੈਮਾਨੇ ਉੱਤੇ 1 ਦੇ ਵਾਧੇ ਦਾ ਅਰਥ ਹੈ ਕਿ ਤਰੰਗਾਂ ਦੀ ਉਚਾਈ ਕਿੰਨੇ ਗੁਣਾ ਹੋ ਜਾਂਦੀ ਹੈ?",
         "options": [
-          "ਪਰਿਮਾਣ ਉਦਗਮ ਦੇ ਆਕਾਰ ਨੂੰ ਅਤੇ ਤੀਬਰਤਾ ਕਿਸੇ ਥਾਂ ਦੇ ਪ੍ਰਭਾਵਾਂ ਨੂੰ ਦੱਸਦੀ ਹੈ",
-          "ਪਰਿਮਾਣ ਸਥਾਨਕ ਨੁਕਸਾਨ ਨੂੰ ਅਤੇ ਤੀਬਰਤਾ ਉਦਗਮ ਦੇ ਆਕਾਰ ਨੂੰ ਦੱਸਦੀ ਹੈ",
-          "ਦੋਵੇਂ ਉਦਗਮ ਦਾ ਆਕਾਰ ਦੱਸਦੇ ਹਨ ਅਤੇ ਹਰ ਥਾਂ ਇੱਕੋ ਰਹਿੰਦੇ ਹਨ",
-          "ਦੋਵੇਂ ਸਿਰਫ਼ ਉਦਗਮ ਕੇਂਦਰ ਦੀ ਡੂੰਘਾਈ ਮਾਪਦੇ ਹਨ"
+          "10 ਗੁਣਾ",
+          "2 ਗੁਣਾ",
+          "5 ਗੁਣਾ",
+          "100 ਗੁਣਾ"
         ],
-        "explanation": "ਪਰਿਮਾਣ ਭੂਚਾਲ ਦਾ ਆਕਾਰ ਦੱਸਦਾ ਹੈ। ਤੀਬਰਤਾ ਦੂਰੀ, ਸਥਾਨਕ ਜ਼ਮੀਨ ਅਤੇ ਇਮਾਰਤਾਂ ਅਨੁਸਾਰ ਬਦਲਦੀ ਹੈ।"
+        "explanation": "ਨਿਕਲਣ ਵਾਲੀ ਊਰਜਾ ਲਗਭਗ 32 ਗੁਣਾ ਹੋ ਜਾਂਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -339,41 +339,41 @@
   {
     "id": "WGE-001-CP006-Q009",
     "cpId": "WGE-001-CP006",
-    "objective": "mercalli",
+    "objective": "liquefaction",
     "difficulty": "Medium",
     "sourceIds": [
       "USGS-MAGNITUDE"
     ],
     "locales": {
       "en": {
-        "stem": "What does the Modified Mercalli scale measure?",
+        "stem": "During an earthquake, loose wet soil may start to behave like a liquid. This is called:",
         "options": [
-          "Observed shaking and damage intensity",
-          "Energy released at the source",
-          "Depth of the focus",
-          "Rate of plate movement"
+          "Liquefaction",
+          "Weathering",
+          "Subduction",
+          "Solifluction"
         ],
-        "explanation": "Mercalli intensity uses observed effects. It differs from magnitude measures based on instrumental source estimates."
+        "explanation": "Buildings may sink or tilt when the soil below loses its strength."
       },
       "hi": {
-        "stem": "संशोधित मरकैली मापनी किसका मापन करती है?",
+        "stem": "भूकंप के समय ढीली और गीली मिट्टी तरल जैसा व्यवहार करने लगती है। इसे क्या कहते हैं?",
         "options": [
-          "देखे गए कंपन और क्षति की तीव्रता",
-          "उद्गम पर मुक्त ऊर्जा",
-          "उद्गम केंद्र की गहराई",
-          "प्लेट की गति की दर"
+          "मृदा द्रवीकरण",
+          "अपक्षय",
+          "अधोगमन",
+          "मृदा सर्पण"
         ],
-        "explanation": "मरकैली तीव्रता देखे गए प्रभावों पर आधारित है। यह यंत्रों से आँके गए भूकंप परिमाण से अलग है।"
+        "explanation": "नीचे की मिट्टी कमज़ोर होने पर इमारतें धँस या झुक सकती हैं।"
       },
       "pa": {
-        "stem": "ਸੋਧਿਆ ਹੋਇਆ ਮਰਕੈਲੀ ਪੈਮਾਨਾ ਕੀ ਮਾਪਦਾ ਹੈ?",
+        "stem": "ਭੂਚਾਲ ਵੇਲੇ ਢਿੱਲੀ ਅਤੇ ਗਿੱਲੀ ਮਿੱਟੀ ਤਰਲ ਵਾਂਗ ਵਿਹਾਰ ਕਰਨ ਲੱਗਦੀ ਹੈ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਮਹਿਸੂਸ ਕੀਤੇ ਕੰਬਣ ਅਤੇ ਨੁਕਸਾਨ ਦੀ ਤੀਬਰਤਾ",
-          "ਉਦਗਮ ਉੱਤੇ ਨਿਕਲੀ ਊਰਜਾ",
-          "ਉਦਗਮ ਕੇਂਦਰ ਦੀ ਡੂੰਘਾਈ",
-          "ਪਲੇਟ ਦੀ ਗਤੀ ਦੀ ਦਰ"
+          "ਮਿੱਟੀ ਦਾ ਤਰਲ ਬਣਨਾ",
+          "ਮੌਸਮੀ ਟੁੱਟ-ਭੱਜ",
+          "ਸਬਡਕਸ਼ਨ",
+          "ਮਿੱਟੀ ਦਾ ਖਿਸਕਣਾ"
         ],
-        "explanation": "ਮਰਕੈਲੀ ਤੀਬਰਤਾ ਵੇਖੇ ਗਏ ਅਸਰਾਂ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ। ਇਹ ਯੰਤਰਾਂ ਨਾਲ ਮਾਪੇ ਭੂਚਾਲ ਦੇ ਪਰਿਮਾਣ ਤੋਂ ਵੱਖ ਹੈ।"
+        "explanation": "ਹੇਠਲੀ ਮਿੱਟੀ ਕਮਜ਼ੋਰ ਹੋਣ ’ਤੇ ਇਮਾਰਤਾਂ ਧਸ ਜਾਂ ਝੁਕ ਸਕਦੀਆਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -381,41 +381,41 @@
   {
     "id": "WGE-001-CP006-Q010",
     "cpId": "WGE-001-CP006",
-    "objective": "moment-magnitude",
+    "objective": "alpine-himalayan-belt",
     "difficulty": "Medium",
     "sourceIds": [
       "USGS-MAGNITUDE"
     ],
     "locales": {
       "en": {
-        "stem": "Which factors determine an earthquake's seismic moment, used to calculate moment magnitude?",
+        "stem": "Which earthquake belt runs from the Mediterranean region through the Himalayas to Indonesia?",
         "options": [
-          "Fault area, slip and rock rigidity",
-          "Epicentral distance, building height and soil moisture",
-          "Population density, damage and rescue time",
-          "Latitude, elevation and atmospheric pressure"
+          "Alpine–Himalayan belt",
+          "Circum-Pacific belt",
+          "Mid-Atlantic belt",
+          "East African belt"
         ],
-        "explanation": "Seismic moment depends on fault area, displacement and rigidity. Moment magnitude converts this source measure into a magnitude scale."
+        "explanation": "It is the second most active earthquake belt after the Circum-Pacific belt."
       },
       "hi": {
-        "stem": "आघूर्ण परिमाण की गणना में प्रयुक्त भूकंपीय आघूर्ण किन कारकों से निर्धारित होता है?",
+        "stem": "भूमध्य सागरीय क्षेत्र से हिमालय होते हुए इंडोनेशिया तक कौन-सी भूकंप पट्टी फैली है?",
         "options": [
-          "भ्रंश क्षेत्रफल, खिसकाव और चट्टान की दृढ़ता",
-          "अधिकेंद्र से दूरी, भवन की ऊँचाई और मिट्टी की नमी",
-          "जनसंख्या घनत्व, क्षति और बचाव का समय",
-          "अक्षांश, ऊँचाई और वायुदाब"
+          "आल्प्स-हिमालय पट्टी",
+          "परि-प्रशांत पट्टी",
+          "मध्य-अटलांटिक पट्टी",
+          "पूर्वी अफ्रीकी पट्टी"
         ],
-        "explanation": "भूकंपीय आघूर्ण भ्रंश क्षेत्र, विस्थापन और कठोरता पर निर्भर है। आघूर्ण परिमाण इसे परिमाण मापनी में बदलता है।"
+        "explanation": "परि-प्रशांत पट्टी के बाद यह दूसरी सबसे सक्रिय भूकंप पट्टी है।"
       },
       "pa": {
-        "stem": "ਮੋਮੈਂਟ ਮੈਗਨੀਟਿਊਡ ਦੀ ਗਣਨਾ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਭੂਚਾਲੀ ਮੋਮੈਂਟ ਕਿਹੜੇ ਕਾਰਕਾਂ ਤੋਂ ਨਿਰਧਾਰਤ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਭੂਮੱਧ ਸਾਗਰ ਦੇ ਖੇਤਰ ਤੋਂ ਹਿਮਾਲਿਆ ਰਾਹੀਂ ਇੰਡੋਨੇਸ਼ੀਆ ਤੱਕ ਕਿਹੜੀ ਭੂਚਾਲ ਪੱਟੀ ਫੈਲੀ ਹੈ?",
         "options": [
-          "ਭ੍ਰੰਸ਼ ਦਾ ਖੇਤਰਫਲ, ਖਿਸਕਾਅ ਅਤੇ ਚੱਟਾਨ ਦੀ ਸਖ਼ਤੀ",
-          "ਅਧਿਕੇਂਦਰ ਤੋਂ ਦੂਰੀ, ਇਮਾਰਤ ਦੀ ਉਚਾਈ ਅਤੇ ਮਿੱਟੀ ਦੀ ਨਮੀ",
-          "ਆਬਾਦੀ ਦੀ ਘਣਤਾ, ਨੁਕਸਾਨ ਅਤੇ ਬਚਾਅ ਦਾ ਸਮਾਂ",
-          "ਵਿਥਕਾਰ, ਉਚਾਈ ਅਤੇ ਹਵਾ ਦਾ ਦਬਾਅ"
+          "ਐਲਪਸ-ਹਿਮਾਲਿਆ ਪੱਟੀ",
+          "ਪ੍ਰਸ਼ਾਂਤ ਦੁਆਲੇ ਦੀ ਪੱਟੀ",
+          "ਮੱਧ-ਅਟਲਾਂਟਿਕ ਪੱਟੀ",
+          "ਪੂਰਬੀ ਅਫ਼ਰੀਕੀ ਪੱਟੀ"
         ],
-        "explanation": "ਭੂਚਾਲੀ ਮੋਮੈਂਟ ਦਰਾਰ ਦੇ ਖੇਤਰ, ਖਿਸਕਾਅ ਅਤੇ ਸਖ਼ਤੀ ਉੱਤੇ ਨਿਰਭਰ ਹੈ। ਮੋਮੈਂਟ ਪਰਿਮਾਣ ਇਸ ਨੂੰ ਪਰਿਮਾਣ ਪੈਮਾਨੇ ਵਿੱਚ ਬਦਲਦਾ ਹੈ।"
+        "explanation": "ਪ੍ਰਸ਼ਾਂਤ ਦੁਆਲੇ ਦੀ ਪੱਟੀ ਤੋਂ ਬਾਅਦ ਇਹ ਦੂਜੀ ਸਭ ਤੋਂ ਸਰਗਰਮ ਭੂਚਾਲ ਪੱਟੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -430,34 +430,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "What is the immediate cause of most tectonic earthquakes?",
+        "stem": "What is the main cause of most earthquakes?",
         "options": [
-          "Sudden fault slip releasing stored strain",
-          "Slow deposition of sediment on a floodplain",
-          "Gradual cooling of lava at the surface",
-          "Steady erosion of a mountain slope"
+          "Sudden movement of rocks along a fault",
+          "Heavy rainfall",
+          "Tides in the sea",
+          "Melting of glaciers"
         ],
-        "explanation": "Strain accumulates while a fault is locked. Sudden slip releases energy as seismic waves."
+        "explanation": "Moving plates build up stress in rocks. The rocks slip suddenly and release energy as waves."
       },
       "hi": {
-        "stem": "अधिकांश विवर्तनिक भूकंपों का तात्कालिक कारण क्या है?",
+        "stem": "अधिकतर भूकंपों का मुख्य कारण क्या है?",
         "options": [
-          "भ्रंश पर अचानक खिसकाव से संचित विकृति का मुक्त होना",
-          "बाढ़ मैदान पर तलछट का धीमा निक्षेपण",
-          "सतह पर लावा का धीरे-धीरे ठंडा होना",
-          "पर्वतीय ढाल का लगातार अपरदन"
+          "भ्रंश पर चट्टानों का अचानक खिसकना",
+          "भारी वर्षा",
+          "समुद्र के ज्वार",
+          "हिमनदों का पिघलना"
         ],
-        "explanation": "भ्रंश के अटके रहने पर विकृति जमा होती है। अचानक खिसकने से ऊर्जा भूकंपीय तरंगों के रूप में निकलती है।"
+        "explanation": "प्लेटों की गति से चट्टानों में तनाव बढ़ता है। चट्टानें अचानक खिसकती हैं और ऊर्जा तरंगों के रूप में निकलती है।"
       },
       "pa": {
-        "stem": "ਜ਼ਿਆਦਾਤਰ ਟੈਕਟੋਨਿਕ ਭੂਚਾਲਾਂ ਦਾ ਤੁਰੰਤ ਕਾਰਨ ਕੀ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਜ਼ਿਆਦਾਤਰ ਭੂਚਾਲਾਂ ਦਾ ਮੁੱਖ ਕਾਰਨ ਕੀ ਹੈ?",
         "options": [
-          "ਭ੍ਰੰਸ਼ ਉੱਤੇ ਅਚਾਨਕ ਖਿਸਕਾਅ ਨਾਲ ਜਮ੍ਹਾਂ ਖਿਚਾਅ ਦਾ ਮੁਕਤ ਹੋਣਾ",
-          "ਹੜ੍ਹ ਮੈਦਾਨ ਉੱਤੇ ਤਲਛਟ ਦਾ ਹੌਲੀ ਜਮ੍ਹਾਂ ਹੋਣਾ",
-          "ਸਤਹ ਉੱਤੇ ਲਾਵੇ ਦਾ ਹੌਲੀ-ਹੌਲੀ ਠੰਢਾ ਹੋਣਾ",
-          "ਪਹਾੜੀ ਢਲਾਣ ਦਾ ਲਗਾਤਾਰ ਕਟਾਅ"
+          "ਤਰੇੜ ਉੱਤੇ ਚੱਟਾਨਾਂ ਦਾ ਅਚਾਨਕ ਖਿਸਕਣਾ",
+          "ਭਾਰੀ ਵਰਖਾ",
+          "ਸਮੁੰਦਰ ਦੇ ਜਵਾਰ",
+          "ਗਲੇਸ਼ੀਅਰਾਂ ਦਾ ਪਿਘਲਣਾ"
         ],
-        "explanation": "ਦਰਾਰ ਦੇ ਅਟਕੇ ਰਹਿਣ ਉੱਤੇ ਖਿੱਚ ਜਮ੍ਹਾਂ ਹੁੰਦੀ ਹੈ। ਅਚਾਨਕ ਖਿਸਕਣ ਨਾਲ ਊਰਜਾ ਭੂਚਾਲੀ ਤਰੰਗਾਂ ਵਜੋਂ ਨਿਕਲਦੀ ਹੈ।"
+        "explanation": "ਪਲੇਟਾਂ ਦੀ ਗਤੀ ਨਾਲ ਚੱਟਾਨਾਂ ਵਿੱਚ ਤਣਾਅ ਵਧਦਾ ਹੈ। ਚੱਟਾਨਾਂ ਅਚਾਨਕ ਖਿਸਕਦੀਆਂ ਹਨ ਅਤੇ ਊਰਜਾ ਤਰੰਗਾਂ ਦੇ ਰੂਪ ਵਿੱਚ ਨਿਕਲਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -465,41 +465,41 @@
   {
     "id": "WGE-001-CP006-Q012",
     "cpId": "WGE-001-CP006",
-    "objective": "liquefaction",
+    "objective": "shallow-focus-depth",
     "difficulty": "Medium",
     "sourceIds": [
       "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "Which ground condition is most susceptible to liquefaction during an earthquake?",
+        "stem": "Shallow-focus earthquakes occur up to what depth?",
         "options": [
-          "Loose, water-saturated sediment",
-          "Dry, massive granite",
-          "Well-cemented sandstone",
-          "Dry, compact gravel"
+          "70 km",
+          "300 km",
+          "500 km",
+          "700 km"
         ],
-        "explanation": "Shaking can raise pore-water pressure and reduce sediment strength. The ground may temporarily behave like a fluid."
+        "explanation": "Intermediate earthquakes occur at 70 to 300 km and deep-focus earthquakes at 300 to 700 km."
       },
       "hi": {
-        "stem": "भूकंप के दौरान किस प्रकार की भूमि में द्रवीकरण की संभावना सबसे अधिक होती है?",
+        "stem": "उथले उद्गम वाले भूकंप कितनी गहराई तक आते हैं?",
         "options": [
-          "ढीली, जल-संतृप्त तलछट",
-          "सूखा, सघन ग्रेनाइट",
-          "अच्छी तरह सीमेंटित बलुआ पत्थर",
-          "सूखी, सघन बजरी"
+          "70 किमी",
+          "300 किमी",
+          "500 किमी",
+          "700 किमी"
         ],
-        "explanation": "कंपन से छिद्रों के जल का दबाव बढ़कर अवसाद की मजबूती घटा सकता है। भूमि अस्थायी रूप से तरल जैसा व्यवहार कर सकती है।"
+        "explanation": "मध्यम गहराई के भूकंप 70 से 300 किमी और गहरे उद्गम वाले 300 से 700 किमी पर आते हैं।"
       },
       "pa": {
-        "stem": "ਭੂਚਾਲ ਵੇਲੇ ਕਿਸ ਕਿਸਮ ਦੀ ਜ਼ਮੀਨ ਵਿੱਚ ਦ੍ਰਵੀਕਰਨ ਦੀ ਸੰਭਾਵਨਾ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ?",
+        "stem": "ਘੱਟ ਡੂੰਘੇ ਮੂਲ ਕੇਂਦਰ ਵਾਲੇ ਭੂਚਾਲ ਕਿੰਨੀ ਡੂੰਘਾਈ ਤੱਕ ਆਉਂਦੇ ਹਨ?",
         "options": [
-          "ਢਿੱਲੀ, ਪਾਣੀ ਨਾਲ ਸੰਤ੍ਰਿਪਤ ਤਲਛਟ",
-          "ਸੁੱਕਾ, ਸਖ਼ਤ ਗ੍ਰੇਨਾਈਟ",
-          "ਚੰਗੀ ਤਰ੍ਹਾਂ ਜੁੜਿਆ ਰੇਤਲਾ ਪੱਥਰ",
-          "ਸੁੱਕੀ, ਦੱਬੀ ਹੋਈ ਬਜਰੀ"
+          "70 ਕਿਲੋਮੀਟਰ",
+          "300 ਕਿਲੋਮੀਟਰ",
+          "500 ਕਿਲੋਮੀਟਰ",
+          "700 ਕਿਲੋਮੀਟਰ"
         ],
-        "explanation": "ਹਿਲਜੁਲ ਨਾਲ ਰੰਧਰਾਂ ਦੇ ਪਾਣੀ ਦਾ ਦਬਾਅ ਵਧਕੇ ਤਲਛਟ ਦੀ ਮਜ਼ਬੂਤੀ ਘਟਾ ਸਕਦਾ ਹੈ। ਜ਼ਮੀਨ ਥੋੜ੍ਹੇ ਸਮੇਂ ਲਈ ਤਰਲ ਵਰਗੀ ਹੋ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਦਰਮਿਆਨੀ ਡੂੰਘਾਈ ਵਾਲੇ ਭੂਚਾਲ 70 ਤੋਂ 300 ਕਿਲੋਮੀਟਰ ਅਤੇ ਵੱਧ ਡੂੰਘੇ ਭੂਚਾਲ 300 ਤੋਂ 700 ਕਿਲੋਮੀਟਰ ਉੱਤੇ ਆਉਂਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -514,34 +514,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "What is magma called after it reaches Earth's surface?",
+        "stem": "What is magma called when it reaches the Earth's surface?",
         "options": [
           "Lava",
-          "Magma",
-          "Volcanic ash",
-          "Tuff"
+          "Ash",
+          "Pumice",
+          "Geyser"
         ],
-        "explanation": "Molten rock underground is called magma; at the surface it is called lava. The distinction concerns location."
+        "explanation": "Molten rock below the surface is called magma. It is called lava after it comes out."
       },
       "hi": {
-        "stem": "पृथ्वी की सतह पर पहुँचने के बाद मैग्मा क्या कहलाता है?",
+        "stem": "पृथ्वी की सतह पर आने के बाद मैग्मा को क्या कहते हैं?",
         "options": [
           "लावा",
-          "मैग्मा",
-          "ज्वालामुखीय राख",
-          "टफ"
+          "राख",
+          "प्यूमिस",
+          "गीज़र"
         ],
-        "explanation": "भूमिगत पिघली चट्टान मैग्मा और सतह पर लावा कहलाती है। यह अंतर स्थान का है।"
+        "explanation": "सतह के नीचे पिघली चट्टान को मैग्मा और बाहर आने पर लावा कहते हैं।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦੀ ਸਤਹ ਉੱਤੇ ਪਹੁੰਚਣ ਮਗਰੋਂ ਮੈਗਮਾ ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
+        "stem": "ਧਰਤੀ ਦੀ ਸਤਹ ਉੱਤੇ ਆਉਣ ਤੋਂ ਬਾਅਦ ਮੈਗਮਾ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
           "ਲਾਵਾ",
-          "ਮੈਗਮਾ",
-          "ਜਵਾਲਾਮੁਖੀ ਰਾਖ",
-          "ਟਫ਼"
+          "ਸੁਆਹ",
+          "ਪਿਊਮਿਸ",
+          "ਗੀਜ਼ਰ"
         ],
-        "explanation": "ਧਰਤੀ ਹੇਠਾਂ ਪਿਘਲੀ ਚੱਟਾਨ ਮੈਗਮਾ ਅਤੇ ਸਤਹ ਉੱਤੇ ਲਾਵਾ ਅਖਵਾਉਂਦੀ ਹੈ। ਇਹ ਫ਼ਰਕ ਥਾਂ ਦਾ ਹੈ।"
+        "explanation": "ਸਤਹ ਹੇਠਾਂ ਪਿਘਲੀ ਚੱਟਾਨ ਨੂੰ ਮੈਗਮਾ ਅਤੇ ਬਾਹਰ ਆਉਣ ’ਤੇ ਲਾਵਾ ਕਹਿੰਦੇ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -556,34 +556,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Fluid lava spreads over a wide area and builds a volcano with gentle slopes. Which type of volcano forms?",
+        "stem": "Mauna Loa in Hawaii is an example of which type of volcano?",
         "options": [
           "Shield volcano",
           "Composite volcano",
           "Cinder cone",
-          "Collapse sinkhole"
+          "Extinct volcano"
         ],
-        "explanation": "Fluid basaltic lava can travel far before cooling. Repeated flows build the wide, gently sloping shield."
+        "explanation": "Thin, fast-flowing lava spreads far, so a shield volcano has gentle slopes."
       },
       "hi": {
-        "stem": "पतला लावा बड़े क्षेत्र में फैलकर मंद ढाल वाला ज्वालामुखी बनाता है। यह किस प्रकार का ज्वालामुखी है?",
+        "stem": "हवाई का मौना लोआ किस प्रकार के ज्वालामुखी का उदाहरण है?",
         "options": [
-          "ढाल ज्वालामुखी",
+          "शील्ड ज्वालामुखी",
           "मिश्रित ज्वालामुखी",
-          "राख शंकु",
-          "धँसाव गर्त"
+          "सिंडर शंकु",
+          "मृत ज्वालामुखी"
         ],
-        "explanation": "तरल बेसाल्टिक लावा ठंडा होने से पहले दूर बह सकता है। बार-बार प्रवाह से चौड़ी, मंद ढाल बनती है।"
+        "explanation": "पतला लावा दूर तक फैल जाता है, इसलिए शील्ड ज्वालामुखी की ढाल मंद होती है।"
       },
       "pa": {
-        "stem": "ਪਤਲਾ ਲਾਵਾ ਵੱਡੇ ਖੇਤਰ ਵਿੱਚ ਫੈਲ ਕੇ ਹਲਕੀਆਂ ਢਲਾਣਾਂ ਵਾਲਾ ਜਵਾਲਾਮੁਖੀ ਬਣਾਉਂਦਾ ਹੈ। ਇਹ ਕਿਸ ਕਿਸਮ ਦਾ ਜਵਾਲਾਮੁਖੀ ਹੈ?",
+        "stem": "ਹਵਾਈ ਦਾ ਮੌਨਾ ਲੋਆ ਕਿਸ ਕਿਸਮ ਦੇ ਜਵਾਲਾਮੁਖੀ ਦੀ ਉਦਾਹਰਨ ਹੈ?",
         "options": [
           "ਢਾਲ ਜਵਾਲਾਮੁਖੀ",
           "ਮਿਸ਼ਰਤ ਜਵਾਲਾਮੁਖੀ",
-          "ਰਾਖ ਸ਼ੰਕੂ",
-          "ਧਸਣ ਵਾਲਾ ਟੋਆ"
+          "ਸਿੰਡਰ ਸ਼ੰਕੂ",
+          "ਮਰਿਆ ਹੋਇਆ ਜਵਾਲਾਮੁਖੀ"
         ],
-        "explanation": "ਪਤਲਾ ਬਸਾਲਟੀ ਲਾਵਾ ਠੰਢਾ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਦੂਰ ਵਹਿ ਸਕਦਾ ਹੈ। ਵਾਰ-ਵਾਰ ਵਹਿਣ ਨਾਲ ਚੌੜੀ, ਹੌਲੀ ਢਲਾਣ ਬਣਦੀ ਹੈ।"
+        "explanation": "ਪਤਲਾ ਲਾਵਾ ਦੂਰ ਤੱਕ ਫੈਲ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ ਇਸ ਜਵਾਲਾਮੁਖੀ ਦੀ ਢਲਾਣ ਘੱਟ ਹੁੰਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -598,34 +598,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Alternating layers of lava and volcanic fragments form a steep cone. Identify the type of volcano.",
+        "stem": "A volcano made of alternate layers of lava and ash is called a:",
         "options": [
           "Composite volcano",
           "Shield volcano",
           "Cinder cone",
-          "Lava dome"
+          "Mud volcano"
         ],
-        "explanation": "Composite or stratovolcanoes combine lava and pyroclastic layers. They commonly occur in subduction-related volcanic arcs."
+        "explanation": "It is also called a stratovolcano. Mount Fuji and Mount Vesuvius are examples."
       },
       "hi": {
-        "stem": "लावा और ज्वालामुखीय टुकड़ों की बारी-बारी से बनी परतें एक तीव्र ढाल वाला शंकु बनाती हैं। ज्वालामुखी का प्रकार पहचानें।",
+        "stem": "लावा और राख की एक के बाद एक परतों से बने ज्वालामुखी को क्या कहते हैं?",
         "options": [
           "मिश्रित ज्वालामुखी",
           "शील्ड ज्वालामुखी",
-          "राख शंकु",
-          "लावा गुंबद"
+          "सिंडर शंकु",
+          "पंक ज्वालामुखी"
         ],
-        "explanation": "मिश्रित ज्वालामुखी लावा और ज्वालामुखीय खंडों की परतों से बनते हैं। वे अधोगमन से जुड़े चापों में सामान्य हैं।"
+        "explanation": "फ़ूजी और विसुवियस इसके उदाहरण हैं।"
       },
       "pa": {
-        "stem": "ਲਾਵੇ ਅਤੇ ਜਵਾਲਾਮੁਖੀ ਦੇ ਟੁਕੜਿਆਂ ਦੀਆਂ ਵਾਰੀ-ਵਾਰੀ ਬਣੀਆਂ ਪਰਤਾਂ ਇੱਕ ਤਿੱਖੀ ਢਲਾਣ ਵਾਲਾ ਸ਼ੰਕੂ ਬਣਾਉਂਦੀਆਂ ਹਨ। ਜਵਾਲਾਮੁਖੀ ਦੀ ਕਿਸਮ ਪਛਾਣੋ।",
+        "stem": "ਲਾਵੇ ਅਤੇ ਸੁਆਹ ਦੀਆਂ ਵਾਰੀ-ਵਾਰੀ ਪਰਤਾਂ ਨਾਲ ਬਣੇ ਜਵਾਲਾਮੁਖੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
           "ਮਿਸ਼ਰਤ ਜਵਾਲਾਮੁਖੀ",
-          "ਸ਼ੀਲਡ ਜਵਾਲਾਮੁਖੀ",
-          "ਰਾਖ ਸ਼ੰਕੂ",
-          "ਲਾਵਾ ਗੁੰਬਦ"
+          "ਢਾਲ ਜਵਾਲਾਮੁਖੀ",
+          "ਸਿੰਡਰ ਸ਼ੰਕੂ",
+          "ਚਿੱਕੜ ਵਾਲਾ ਜਵਾਲਾਮੁਖੀ"
         ],
-        "explanation": "ਮਿਸ਼ਰਤ ਜਵਾਲਾਮੁਖੀ ਲਾਵੇ ਅਤੇ ਜਵਾਲਾਮੁਖੀ ਟੁਕੜਿਆਂ ਦੀਆਂ ਪਰਤਾਂ ਤੋਂ ਬਣਦੇ ਹਨ। ਉਹ ਹੇਠਾਂ ਜਾਂਦੀਆਂ ਪਲੇਟਾਂ ਨਾਲ ਜੁੜੇ ਚਾਪਾਂ ਵਿੱਚ ਆਮ ਹਨ।"
+        "explanation": "ਫੂਜੀ ਅਤੇ ਵਿਸੂਵੀਅਸ ਇਸ ਦੀਆਂ ਉਦਾਹਰਨਾਂ ਹਨ।"
       }
     },
     "correctIndex": 0
@@ -633,41 +633,41 @@
   {
     "id": "WGE-001-CP006-Q016",
     "cpId": "WGE-001-CP006",
-    "objective": "cinder-cone",
+    "objective": "highest-volcano",
     "difficulty": "Medium",
     "sourceIds": [
-      "NCERT-INTERIOR"
+      "SI-HIGHEST-VOLCANO"
     ],
     "locales": {
       "en": {
-        "stem": "Which volcanic cone is built mainly from loose fragments deposited around a vent?",
+        "stem": "Which is the highest volcano in the world above sea level?",
         "options": [
-          "Cinder cone",
-          "Shield volcano",
-          "Lava dome",
-          "Composite volcano"
+          "Ojos del Salado",
+          "Mount Fuji",
+          "Mount Etna",
+          "Mount Kilimanjaro"
         ],
-        "explanation": "Cinders and other fragments pile up around a vent. This produces a cone distinct from a large shield built by extensive flows."
+        "explanation": "It is about 6,880 m high and lies in the Andes, on the Chile–Argentina border."
       },
       "hi": {
-        "stem": "ज्वालामुखी के मुख के आसपास जमा ढीले टुकड़ों से मुख्यतः कौन-सा शंकु बनता है?",
+        "stem": "समुद्र तल से विश्व का सबसे ऊँचा ज्वालामुखी कौन-सा है?",
         "options": [
-          "राख शंकु",
-          "शील्ड ज्वालामुखी",
-          "लावा गुंबद",
-          "मिश्रित ज्वालामुखी"
+          "ओजोस डेल सालाडो",
+          "माउंट फ़ूजी",
+          "माउंट एटना",
+          "माउंट किलिमंजारो"
         ],
-        "explanation": "राखीय टुकड़े मुख के आसपास जमा होते हैं। इससे विस्तृत लावा प्रवाह वाले बड़े ढाल से अलग शंकु बनता है।"
+        "explanation": "यह लगभग 6,880 मीटर ऊँचा है और एंडीज पर्वत में चिली-अर्जेंटीना सीमा पर है।"
       },
       "pa": {
-        "stem": "ਜਵਾਲਾਮੁਖੀ ਦੇ ਮੂੰਹ ਦੁਆਲੇ ਜਮ੍ਹਾਂ ਹੋਏ ਢਿੱਲੇ ਟੁਕੜਿਆਂ ਤੋਂ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਹੜਾ ਸ਼ੰਕੂ ਬਣਦਾ ਹੈ?",
+        "stem": "ਸਮੁੰਦਰ ਤਲ ਤੋਂ ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਉੱਚਾ ਜਵਾਲਾਮੁਖੀ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਰਾਖ ਸ਼ੰਕੂ",
-          "ਸ਼ੀਲਡ ਜਵਾਲਾਮੁਖੀ",
-          "ਲਾਵਾ ਗੁੰਬਦ",
-          "ਮਿਸ਼ਰਤ ਜਵਾਲਾਮੁਖੀ"
+          "ਓਜੋਸ ਡੇਲ ਸਾਲਾਡੋ",
+          "ਮਾਊਂਟ ਫੂਜੀ",
+          "ਮਾਊਂਟ ਏਟਨਾ",
+          "ਮਾਊਂਟ ਕਿਲੀਮੰਜਾਰੋ"
         ],
-        "explanation": "ਰਾਖ ਅਤੇ ਹੋਰ ਟੁਕੜੇ ਮੂੰਹ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਜਮ੍ਹਾਂ ਹੁੰਦੇ ਹਨ। ਇਸ ਨਾਲ ਵੱਡੇ ਲਾਵਾ-ਢਾਲ ਤੋਂ ਵੱਖਰਾ ਸ਼ੰਕੂ ਬਣਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਲਗਭਗ 6,880 ਮੀਟਰ ਉੱਚਾ ਹੈ ਅਤੇ ਐਂਡੀਜ਼ ਪਹਾੜਾਂ ਵਿੱਚ ਚਿਲੀ-ਅਰਜਨਟੀਨਾ ਸਰਹੱਦ ਉੱਤੇ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -675,41 +675,41 @@
   {
     "id": "WGE-001-CP006-Q017",
     "cpId": "WGE-001-CP006",
-    "objective": "caldera",
+    "objective": "stromboli-lighthouse",
     "difficulty": "Medium",
     "sourceIds": [
       "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "What is a large volcanic depression formed by collapse called?",
+        "stem": "Which volcano is called the 'Lighthouse of the Mediterranean'?",
         "options": [
-          "Caldera",
-          "Crater",
-          "Lava dome",
-          "Volcanic neck"
+          "Stromboli",
+          "Vesuvius",
+          "Krakatoa",
+          "Cotopaxi"
         ],
-        "explanation": "A caldera commonly forms when overlying rock collapses after substantial magma withdrawal. It is usually larger than an ordinary crater."
+        "explanation": "Stromboli is on an island near Italy. It erupts very often, and its glow can be seen from the sea."
       },
       "hi": {
-        "stem": "धँसाव से बना बड़ा ज्वालामुखीय गर्त क्या कहलाता है?",
+        "stem": "किस ज्वालामुखी को ‘भूमध्य सागर का प्रकाश स्तंभ’ कहते हैं?",
         "options": [
-          "काल्डेरा",
-          "क्रेटर",
-          "लावा गुंबद",
-          "ज्वालामुखीय ग्रीवा"
+          "स्ट्रॉम्बोली",
+          "विसुवियस",
+          "क्राकातोआ",
+          "कोटोपैक्सी"
         ],
-        "explanation": "बहुत मैग्मा निकलने के बाद ऊपर की चट्टान धँसने से काल्डेरा बन सकता है। यह साधारण क्रेटर से सामान्यतः बड़ा है।"
+        "explanation": "स्ट्रॉम्बोली इटली के पास एक द्वीप पर है। यह बार-बार फूटता है और इसकी चमक समुद्र से दिखती है।"
       },
       "pa": {
-        "stem": "ਧੱਸਣ ਨਾਲ ਬਣੇ ਵੱਡੇ ਜਵਾਲਾਮੁਖੀ ਖੱਡੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਕਿਹੜੇ ਜਵਾਲਾਮੁਖੀ ਨੂੰ ‘ਭੂਮੱਧ ਸਾਗਰ ਦਾ ਚਾਨਣ-ਮੁਨਾਰਾ’ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਕਾਲਡੇਰਾ",
-          "ਕ੍ਰੇਟਰ",
-          "ਲਾਵਾ ਗੁੰਬਦ",
-          "ਜਵਾਲਾਮੁਖੀ ਗਰਦਨ"
+          "ਸਟ੍ਰੌਂਬੋਲੀ",
+          "ਵਿਸੂਵੀਅਸ",
+          "ਕ੍ਰਾਕਾਤੋਆ",
+          "ਕੋਟੋਪੈਕਸੀ"
         ],
-        "explanation": "ਬਹੁਤ ਮੈਗਮਾ ਨਿਕਲਣ ਤੋਂ ਬਾਅਦ ਉੱਪਰਲੀ ਚੱਟਾਨ ਧਸਣ ਨਾਲ ਕੈਲਡੇਰਾ ਬਣ ਸਕਦਾ ਹੈ। ਇਹ ਆਮ ਕ੍ਰੇਟਰ ਨਾਲੋਂ ਆਮ ਤੌਰ ਉੱਤੇ ਵੱਡਾ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਸਟ੍ਰੌਂਬੋਲੀ ਇਟਲੀ ਨੇੜੇ ਇੱਕ ਟਾਪੂ ਉੱਤੇ ਹੈ। ਇਹ ਵਾਰ-ਵਾਰ ਫਟਦਾ ਹੈ ਅਤੇ ਇਸ ਦੀ ਚਮਕ ਸਮੁੰਦਰ ਤੋਂ ਦਿਸਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -724,34 +724,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "A volcano is presently inactive but may erupt again. It is classified as:",
+        "stem": "A volcano that has not erupted for a long time but may erupt again is called:",
         "options": [
           "Dormant",
+          "Active",
           "Extinct",
-          "Currently erupting",
-          "Permanently inactive"
+          "Composite"
         ],
-        "explanation": "Dormant means temporarily inactive with potential for future eruption. A quiet interval alone does not prove extinction."
+        "explanation": "An extinct volcano is not expected to erupt again."
       },
       "hi": {
-        "stem": "एक ज्वालामुखी अभी निष्क्रिय है, लेकिन दोबारा फट सकता है। इसे किस श्रेणी में रखा जाता है?",
+        "stem": "जो ज्वालामुखी लंबे समय से नहीं फूटा, पर फिर फूट सकता है, उसे क्या कहते हैं?",
         "options": [
           "प्रसुप्त",
+          "सक्रिय",
           "मृत",
-          "वर्तमान में उद्गारित",
-          "स्थायी रूप से निष्क्रिय"
+          "मिश्रित"
         ],
-        "explanation": "सुप्त का अर्थ भविष्य में विस्फोट की संभावना के साथ अस्थायी निष्क्रियता है। केवल शांत अवधि मृत होने का प्रमाण नहीं है।"
+        "explanation": "मृत ज्वालामुखी के फिर फूटने की आशा नहीं होती।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਜਵਾਲਾਮੁਖੀ ਇਸ ਵੇਲੇ ਸ਼ਾਂਤ ਹੈ, ਪਰ ਮੁੜ ਫਟ ਸਕਦਾ ਹੈ। ਇਸ ਨੂੰ ਕਿਸ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ?",
+        "stem": "ਜਿਹੜਾ ਜਵਾਲਾਮੁਖੀ ਲੰਮੇ ਸਮੇਂ ਤੋਂ ਨਹੀਂ ਫਟਿਆ, ਪਰ ਫਿਰ ਫਟ ਸਕਦਾ ਹੈ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਸੁੱਤਾ ਹੋਇਆ",
-          "ਮ੍ਰਿਤ",
-          "ਇਸ ਵੇਲੇ ਫਟ ਰਿਹਾ",
-          "ਸਥਾਈ ਤੌਰ ਉੱਤੇ ਨਿਸ਼ਕਿਰਿਆ"
+          "ਸੁੱਤਾ ਹੋਇਆ ਜਵਾਲਾਮੁਖੀ",
+          "ਸਰਗਰਮ ਜਵਾਲਾਮੁਖੀ",
+          "ਮਰਿਆ ਹੋਇਆ ਜਵਾਲਾਮੁਖੀ",
+          "ਮਿਸ਼ਰਤ ਜਵਾਲਾਮੁਖੀ"
         ],
-        "explanation": "ਸੁੱਤੇ ਹੋਏ ਦਾ ਅਰਥ ਭਵਿੱਖ ਵਿੱਚ ਫਟਣ ਦੀ ਸੰਭਾਵਨਾ ਨਾਲ ਅਸਥਾਈ ਨਿਸ਼ਕਿਰਿਆਤਾ ਹੈ। ਸਿਰਫ਼ ਸ਼ਾਂਤ ਸਮਾਂ ਮ੍ਰਿਤ ਹੋਣ ਦਾ ਸਬੂਤ ਨਹੀਂ ਹੈ।"
+        "explanation": "ਮਰੇ ਹੋਏ ਜਵਾਲਾਮੁਖੀ ਦੇ ਫਿਰ ਫਟਣ ਦੀ ਉਮੀਦ ਨਹੀਂ ਹੁੰਦੀ।"
       }
     },
     "correctIndex": 0
@@ -773,17 +773,17 @@
           "Indonesia",
           "Mexico"
         ],
-        "explanation": "Mount Fuji is in Japan. Japan lies in a tectonically active part of the Pacific margin."
+        "explanation": "It is the highest mountain in Japan."
       },
       "hi": {
-        "stem": "फूजी ज्वालामुखी किस देश में है?",
+        "stem": "फ़ूजी ज्वालामुखी किस देश में है?",
         "options": [
           "जापान",
           "इटली",
           "इंडोनेशिया",
           "मेक्सिको"
         ],
-        "explanation": "फूजी जापान में है। जापान प्रशांत किनारे के विवर्तनिक रूप से सक्रिय क्षेत्र में है।"
+        "explanation": "यह जापान का सबसे ऊँचा पर्वत है।"
       },
       "pa": {
         "stem": "ਫੂਜੀ ਜਵਾਲਾਮੁਖੀ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
@@ -793,7 +793,7 @@
           "ਇੰਡੋਨੇਸ਼ੀਆ",
           "ਮੈਕਸੀਕੋ"
         ],
-        "explanation": "ਫੂਜੀ ਜਪਾਨ ਵਿੱਚ ਹੈ। ਜਪਾਨ ਪ੍ਰਸ਼ਾਂਤ ਕਿਨਾਰੇ ਦੇ ਟੈਕਟੋਨਿਕ ਤੌਰ ਉੱਤੇ ਸਰਗਰਮ ਖੇਤਰ ਵਿੱਚ ਹੈ।"
+        "explanation": "ਇਹ ਜਪਾਨ ਦਾ ਸਭ ਤੋਂ ਉੱਚਾ ਪਹਾੜ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -808,34 +808,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Mount Vesuvius lies near Naples in which country?",
+        "stem": "Which volcano destroyed the Roman city of Pompeii in 79 AD?",
         "options": [
-          "Italy",
-          "Greece",
-          "Japan",
-          "Chile"
+          "Vesuvius",
+          "Etna",
+          "Stromboli",
+          "Fuji"
         ],
-        "explanation": "Vesuvius is in southern Italy. It is a well-known Mediterranean volcanic example."
+        "explanation": "Vesuvius is near Naples in Italy."
       },
       "hi": {
-        "stem": "नेपल्स के पास वेसुवियस ज्वालामुखी किस देश में है?",
+        "stem": "79 ईस्वी में किस ज्वालामुखी ने रोमन नगर पोम्पेई को नष्ट किया?",
         "options": [
-          "इटली",
-          "यूनान",
-          "जापान",
-          "चिली"
+          "विसुवियस",
+          "एटना",
+          "स्ट्रॉम्बोली",
+          "फ़ूजी"
         ],
-        "explanation": "वेसुवियस दक्षिणी इटली में है। यह भूमध्यसागरीय ज्वालामुखी का प्रसिद्ध उदाहरण है।"
+        "explanation": "विसुवियस इटली में नेपल्स के पास है।"
       },
       "pa": {
-        "stem": "ਨੇਪਲਜ਼ ਨੇੜੇ ਵੇਸੂਵੀਅਸ ਜਵਾਲਾਮੁਖੀ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+        "stem": "79 ਈਸਵੀ ਵਿੱਚ ਕਿਹੜੇ ਜਵਾਲਾਮੁਖੀ ਨੇ ਰੋਮਨ ਸ਼ਹਿਰ ਪੋਂਪੇਈ ਨੂੰ ਤਬਾਹ ਕੀਤਾ?",
         "options": [
-          "ਇਟਲੀ",
-          "ਯੂਨਾਨ",
-          "ਜਪਾਨ",
-          "ਚਿਲੀ"
+          "ਵਿਸੂਵੀਅਸ",
+          "ਏਟਨਾ",
+          "ਸਟ੍ਰੌਂਬੋਲੀ",
+          "ਫੂਜੀ"
         ],
-        "explanation": "ਵੇਸੂਵੀਅਸ ਦੱਖਣੀ ਇਟਲੀ ਵਿੱਚ ਹੈ। ਇਹ ਭੂਮੱਧ ਸਾਗਰੀ ਜਵਾਲਾਮੁਖੀ ਦੀ ਮਸ਼ਹੂਰ ਮਿਸਾਲ ਹੈ।"
+        "explanation": "ਵਿਸੂਵੀਅਸ ਇਟਲੀ ਵਿੱਚ ਨੇਪਲਜ਼ ਦੇ ਨੇੜੇ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -843,41 +843,41 @@
   {
     "id": "WGE-001-CP006-Q021",
     "cpId": "WGE-001-CP006",
-    "objective": "tsunami-trigger",
+    "objective": "strongest-earthquake",
     "difficulty": "Medium",
     "sourceIds": [
       "NOAA-TSUNAMI"
     ],
     "locales": {
       "en": {
-        "stem": "Which sea-floor movement is most likely to generate a major tectonic tsunami?",
+        "stem": "The strongest earthquake ever recorded (magnitude 9.5) struck which country in 1960?",
         "options": [
-          "Sudden vertical displacement of the sea floor",
-          "Slow accumulation of sediment on the sea floor",
-          "Horizontal slip with negligible water displacement",
-          "Gradual cooling of oceanic crust"
+          "Chile",
+          "Japan",
+          "Indonesia",
+          "Nepal"
         ],
-        "explanation": "Rapid sea-floor displacement moves a large water column. Tsunamis can also result from landslides or volcanic events."
+        "explanation": "Its tsunami crossed the Pacific Ocean and reached Hawaii and Japan."
       },
       "hi": {
-        "stem": "समुद्र-तल की कौन-सी गति से बड़ी विवर्तनिक सुनामी उत्पन्न होने की संभावना सबसे अधिक है?",
+        "stem": "अब तक दर्ज सबसे शक्तिशाली भूकंप (परिमाण 9.5) 1960 में किस देश में आया था?",
         "options": [
-          "समुद्र-तल का अचानक ऊर्ध्वाधर विस्थापन",
-          "समुद्र-तल पर तलछट का धीमा जमाव",
-          "बहुत कम जल विस्थापन वाला क्षैतिज खिसकाव",
-          "महासागरीय भूपर्पटी का धीरे-धीरे ठंडा होना"
+          "चिली",
+          "जापान",
+          "इंडोनेशिया",
+          "नेपाल"
         ],
-        "explanation": "तेज समुद्र-तल विस्थापन बड़ी जलराशि को हिलाता है। भूस्खलन या ज्वालामुखीय घटनाएँ भी सुनामी बना सकती हैं।"
+        "explanation": "इसकी सुनामी प्रशांत महासागर पार कर हवाई और जापान तक पहुँची थी।"
       },
       "pa": {
-        "stem": "ਸਮੁੰਦਰੀ ਤਲ ਦੀ ਕਿਹੜੀ ਹਿਲਜੁਲ ਨਾਲ ਵੱਡੀ ਟੈਕਟੋਨਿਕ ਸੁਨਾਮੀ ਪੈਦਾ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਸਭ ਤੋਂ ਵੱਧ ਹੈ?",
+        "stem": "ਹੁਣ ਤੱਕ ਦਰਜ ਸਭ ਤੋਂ ਤਾਕਤਵਰ ਭੂਚਾਲ (ਮਾਪ 9.5) 1960 ਵਿੱਚ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਆਇਆ ਸੀ?",
         "options": [
-          "ਸਮੁੰਦਰੀ ਤਲ ਦਾ ਅਚਾਨਕ ਉੱਪਰ ਜਾਂ ਹੇਠਾਂ ਖਿਸਕਣਾ",
-          "ਸਮੁੰਦਰੀ ਤਲ ਉੱਤੇ ਤਲਛਟ ਦਾ ਹੌਲੀ ਜਮ੍ਹਾਂ ਹੋਣਾ",
-          "ਬਹੁਤ ਘੱਟ ਪਾਣੀ ਹਿਲਾਉਣ ਵਾਲਾ ਖਿਤਿਜੀ ਖਿਸਕਾਅ",
-          "ਸਮੁੰਦਰੀ ਭੂ-ਪੇਪੜੀ ਦਾ ਹੌਲੀ-ਹੌਲੀ ਠੰਢਾ ਹੋਣਾ"
+          "ਚਿਲੀ",
+          "ਜਪਾਨ",
+          "ਇੰਡੋਨੇਸ਼ੀਆ",
+          "ਨੇਪਾਲ"
         ],
-        "explanation": "ਤੇਜ਼ ਸਮੁੰਦਰ-ਤਲ ਖਿਸਕਾਅ ਵੱਡੇ ਪਾਣੀ ਦੇ ਭੰਡਾਰ ਨੂੰ ਹਿਲਾਉਂਦਾ ਹੈ। ਜ਼ਮੀਨ ਖਿਸਕਣ ਜਾਂ ਜਵਾਲਾਮੁਖੀ ਘਟਨਾਵਾਂ ਨਾਲ ਵੀ ਸੁਨਾਮੀ ਬਣ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਇਸ ਦੀ ਸੁਨਾਮੀ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਪਾਰ ਕਰਕੇ ਹਵਾਈ ਅਤੇ ਜਪਾਨ ਤੱਕ ਪਹੁੰਚੀ ਸੀ।"
       }
     },
     "correctIndex": 0
@@ -892,34 +892,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "How do a tsunami's speed and height generally change as it enters shallow coastal water?",
+        "stem": "What happens to a tsunami when it reaches shallow water near the coast?",
         "options": [
-          "Speed decreases and wave height can increase",
-          "Speed increases and wave height decreases",
-          "Both speed and wave height increase",
-          "Speed stays constant while wavelength increases"
+          "Its speed falls and its height rises",
+          "Its speed rises and its height falls",
+          "Both speed and height rise",
+          "Both speed and height fall"
         ],
-        "explanation": "Shallower water slows the wave. Coastal shape and depth changes can concentrate energy and increase local wave height."
+        "explanation": "In the deep sea a tsunami is fast but low, so ships may not even notice it."
       },
       "hi": {
-        "stem": "तट के उथले जल में प्रवेश करने पर सुनामी की गति और ऊँचाई में सामान्यतः क्या परिवर्तन होता है?",
+        "stem": "तट के पास उथले पानी में पहुँचने पर सुनामी में क्या बदलाव आता है?",
         "options": [
-          "गति घटती है और तरंग की ऊँचाई बढ़ सकती है",
-          "गति बढ़ती है और तरंग की ऊँचाई घटती है",
-          "गति और तरंग की ऊँचाई दोनों बढ़ती हैं",
-          "गति स्थिर रहती है और तरंगदैर्घ्य बढ़ता है"
+          "गति घटती है और ऊँचाई बढ़ती है",
+          "गति बढ़ती है और ऊँचाई घटती है",
+          "गति और ऊँचाई दोनों बढ़ती हैं",
+          "गति और ऊँचाई दोनों घटती हैं"
         ],
-        "explanation": "उथला जल तरंग को धीमा करता है। तट की बनावट और गहराई ऊर्जा केंद्रित करके स्थानीय ऊँचाई बढ़ा सकती है।"
+        "explanation": "गहरे समुद्र में सुनामी तेज़ पर कम ऊँची होती है, इसलिए जहाज़ों को इसका पता भी नहीं चलता।"
       },
       "pa": {
-        "stem": "ਤੱਟ ਦੇ ਘੱਟ ਡੂੰਘੇ ਪਾਣੀ ਵਿੱਚ ਦਾਖ਼ਲ ਹੋਣ ਉੱਤੇ ਸੁਨਾਮੀ ਦੀ ਰਫ਼ਤਾਰ ਅਤੇ ਉਚਾਈ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਵੇਂ ਬਦਲਦੀਆਂ ਹਨ?",
+        "stem": "ਤੱਟ ਨੇੜੇ ਘੱਟ ਡੂੰਘੇ ਪਾਣੀ ਵਿੱਚ ਪਹੁੰਚਣ ’ਤੇ ਸੁਨਾਮੀ ਵਿੱਚ ਕੀ ਤਬਦੀਲੀ ਆਉਂਦੀ ਹੈ?",
         "options": [
-          "ਰਫ਼ਤਾਰ ਘਟਦੀ ਹੈ ਅਤੇ ਲਹਿਰ ਦੀ ਉਚਾਈ ਵਧ ਸਕਦੀ ਹੈ",
-          "ਰਫ਼ਤਾਰ ਵਧਦੀ ਹੈ ਅਤੇ ਲਹਿਰ ਦੀ ਉਚਾਈ ਘਟਦੀ ਹੈ",
-          "ਰਫ਼ਤਾਰ ਅਤੇ ਲਹਿਰ ਦੀ ਉਚਾਈ ਦੋਵੇਂ ਵਧਦੀਆਂ ਹਨ",
-          "ਰਫ਼ਤਾਰ ਸਥਿਰ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਤਰੰਗ-ਲੰਬਾਈ ਵਧਦੀ ਹੈ"
+          "ਗਤੀ ਘਟਦੀ ਹੈ ਅਤੇ ਉਚਾਈ ਵਧਦੀ ਹੈ",
+          "ਗਤੀ ਵਧਦੀ ਹੈ ਅਤੇ ਉਚਾਈ ਘਟਦੀ ਹੈ",
+          "ਗਤੀ ਅਤੇ ਉਚਾਈ ਦੋਵੇਂ ਵਧਦੀਆਂ ਹਨ",
+          "ਗਤੀ ਅਤੇ ਉਚਾਈ ਦੋਵੇਂ ਘਟਦੀਆਂ ਹਨ"
         ],
-        "explanation": "ਖੋਖਲਾ ਪਾਣੀ ਲਹਿਰ ਨੂੰ ਹੌਲਾ ਕਰਦਾ ਹੈ। ਤੱਟ ਦੀ ਬਣਤਰ ਅਤੇ ਡੂੰਘਾਈ ਊਰਜਾ ਕੇਂਦਰਿਤ ਕਰਕੇ ਸਥਾਨਕ ਉਚਾਈ ਵਧਾ ਸਕਦੇ ਹਨ।"
+        "explanation": "ਡੂੰਘੇ ਸਮੁੰਦਰ ਵਿੱਚ ਸੁਨਾਮੀ ਤੇਜ਼ ਪਰ ਨੀਵੀਂ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਜਹਾਜ਼ਾਂ ਨੂੰ ਇਸ ਦਾ ਪਤਾ ਵੀ ਨਹੀਂ ਲੱਗਦਾ।"
       }
     },
     "correctIndex": 0
@@ -927,41 +927,41 @@
   {
     "id": "WGE-001-CP006-Q023",
     "cpId": "WGE-001-CP006",
-    "objective": "same-magnitude-effects",
+    "objective": "pacific-belt-reason",
     "difficulty": "Hard",
     "sourceIds": [
       "USGS-MAGNITUDE"
     ],
     "locales": {
       "en": {
-        "stem": "Two towns suffer different levels of damage from the same earthquake. Which factors can account for this difference?",
+        "stem": "Assertion (A): Most volcanoes and earthquakes occur around the Pacific Ocean.\nReason (R): Oceanic plates sink under other plates along the edges of the Pacific Ocean.",
         "options": [
-          "Differences in ground conditions, distance and construction",
-          "A different magnitude assigned to each damaged building",
-          "A different focal depth for each town",
-          "Identical shaking producing identical damage regardless of buildings"
+          "Both A and R are true, and R explains A",
+          "Both A and R are true, but R does not explain A",
+          "A is true, but R is false",
+          "A is false, but R is true"
         ],
-        "explanation": "One earthquake can produce different intensities at different sites. Exposure and building vulnerability also affect damage."
+        "explanation": "Sinking plates cause earthquakes, and the melted rock rises to form volcanoes."
       },
       "hi": {
-        "stem": "एक ही भूकंप से दो नगरों में अलग-अलग स्तर की क्षति होती है। किन कारकों से यह अंतर समझाया जा सकता है?",
+        "stem": "अभिकथन (A): अधिकतर ज्वालामुखी और भूकंप प्रशांत महासागर के चारों ओर आते हैं।\nकारण (R): प्रशांत महासागर के किनारों पर महासागरीय प्लेटें दूसरी प्लेटों के नीचे धँसती हैं।",
         "options": [
-          "भूमि, दूरी और निर्माण में अंतर",
-          "हर क्षतिग्रस्त भवन के लिए अलग भूकंप परिमाण",
-          "हर नगर के लिए उद्गम केंद्र की अलग गहराई",
-          "भवनों से स्वतंत्र, समान कंपन से समान क्षति"
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A सही है, पर R ग़लत है",
+          "A ग़लत है, पर R सही है"
         ],
-        "explanation": "एक भूकंप अलग स्थानों पर अलग तीव्रता दे सकता है। आबादी और भवनों की मजबूती भी क्षति को प्रभावित करती हैं।"
+        "explanation": "धँसती प्लेटों से भूकंप आते हैं और पिघली चट्टान ऊपर उठकर ज्वालामुखी बनाती है।"
       },
       "pa": {
-        "stem": "ਇੱਕੋ ਭੂਚਾਲ ਨਾਲ ਦੋ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਨੁਕਸਾਨ ਦਾ ਪੱਧਰ ਵੱਖਰਾ ਹੈ। ਕਿਹੜੇ ਕਾਰਕ ਇਸ ਫ਼ਰਕ ਨੂੰ ਸਮਝਾ ਸਕਦੇ ਹਨ?",
+        "stem": "ਕਥਨ (A): ਜ਼ਿਆਦਾਤਰ ਜਵਾਲਾਮੁਖੀ ਅਤੇ ਭੂਚਾਲ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਦੁਆਲੇ ਆਉਂਦੇ ਹਨ।\nਕਾਰਨ (R): ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਦੇ ਕਿਨਾਰਿਆਂ ਉੱਤੇ ਮਹਾਂਸਾਗਰੀ ਪਲੇਟਾਂ ਦੂਜੀਆਂ ਪਲੇਟਾਂ ਹੇਠਾਂ ਧਸਦੀਆਂ ਹਨ।",
         "options": [
-          "ਜ਼ਮੀਨ, ਦੂਰੀ ਅਤੇ ਇਮਾਰਤਾਂ ਦੀ ਬਣਤਰ ਵਿੱਚ ਫ਼ਰਕ",
-          "ਹਰ ਨੁਕਸਾਨੀ ਇਮਾਰਤ ਲਈ ਭੂਚਾਲ ਦਾ ਵੱਖਰਾ ਪਰਿਮਾਣ",
-          "ਹਰ ਸ਼ਹਿਰ ਲਈ ਉਦਗਮ ਕੇਂਦਰ ਦੀ ਵੱਖਰੀ ਡੂੰਘਾਈ",
-          "ਇਮਾਰਤਾਂ ਦੀ ਬਣਤਰ ਤੋਂ ਬਿਨਾਂ, ਇੱਕੋ ਕੰਬਣ ਨਾਲ ਇੱਕੋ ਨੁਕਸਾਨ"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
         ],
-        "explanation": "ਇੱਕ ਭੂਚਾਲ ਵੱਖਰੀਆਂ ਥਾਵਾਂ ਉੱਤੇ ਵੱਖਰੀ ਤੀਬਰਤਾ ਦੇ ਸਕਦਾ ਹੈ। ਵਸੋਂ ਅਤੇ ਇਮਾਰਤਾਂ ਦੀ ਮਜ਼ਬੂਤੀ ਵੀ ਨੁਕਸਾਨ ਉੱਤੇ ਅਸਰ ਪਾਉਂਦੀਆਂ ਹਨ।"
+        "explanation": "ਧਸਦੀਆਂ ਪਲੇਟਾਂ ਨਾਲ ਭੂਚਾਲ ਆਉਂਦੇ ਹਨ ਅਤੇ ਪਿਘਲੀ ਚੱਟਾਨ ਉੱਪਰ ਉੱਠ ਕੇ ਜਵਾਲਾਮੁਖੀ ਬਣਾਉਂਦੀ ਹੈ।"
       }
     },
     "correctIndex": 0
@@ -969,41 +969,41 @@
   {
     "id": "WGE-001-CP006-Q024",
     "cpId": "WGE-001-CP006",
-    "objective": "hazard-setting",
+    "objective": "volcano-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "NCERT-INTERIOR"
     ],
     "locales": {
       "en": {
-        "stem": "Which tectonic setting can produce both a volcanic arc and a major tsunami?",
+        "stem": "Consider the following statements:\nI. Shield volcanoes have gentle slopes.\nII. A caldera is a large hollow formed when the top of a volcano collapses.\nIII. Mount Etna is in Japan.\nHow many of the above statements are correct?",
         "options": [
-          "An oceanic subduction margin",
-          "An inland continental collision zone",
-          "An inland transform fault",
-          "A passive continental margin"
+          "Only two",
+          "Only one",
+          "All three",
+          "None"
         ],
-        "explanation": "Subduction can generate arc volcanism and large sea-floor-displacing earthquakes. Not every earthquake there produces a tsunami."
+        "explanation": "Statement III is wrong. Mount Etna is on the island of Sicily in Italy."
       },
       "hi": {
-        "stem": "किस विवर्तनिक क्षेत्र में ज्वालामुखीय चाप और बड़ी सुनामी दोनों उत्पन्न हो सकते हैं?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. शील्ड ज्वालामुखी की ढाल मंद होती है।\nII. ज्वालामुखी के शिखर के धँसने से बने बड़े गड्ढे को काल्डेरा कहते हैं।\nIII. माउंट एटना जापान में है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "महासागरीय अधोगमन सीमा",
-          "स्थल के भीतर महाद्वीपीय टक्कर क्षेत्र",
-          "स्थल के भीतर रूपांतर भ्रंश",
-          "निष्क्रिय महाद्वीपीय किनारा"
+          "केवल दो",
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं"
         ],
-        "explanation": "अधोगमन ज्वालामुखीय चाप और समुद्र-तल हिलाने वाले बड़े भूकंप बना सकता है। वहाँ का हर भूकंप सुनामी नहीं बनाता।"
+        "explanation": "कथन III ग़लत है। माउंट एटना इटली के सिसिली द्वीप पर है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੇ ਟੈਕਟੋਨਿਕ ਖੇਤਰ ਵਿੱਚ ਜਵਾਲਾਮੁਖੀ ਚਾਪ ਅਤੇ ਵੱਡੀ ਸੁਨਾਮੀ ਦੋਵੇਂ ਪੈਦਾ ਹੋ ਸਕਦੇ ਹਨ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਢਾਲ ਜਵਾਲਾਮੁਖੀ ਦੀ ਢਲਾਣ ਘੱਟ ਹੁੰਦੀ ਹੈ।\nII. ਜਵਾਲਾਮੁਖੀ ਦੀ ਚੋਟੀ ਧਸਣ ਨਾਲ ਬਣੇ ਵੱਡੇ ਟੋਏ ਨੂੰ ਕੈਲਡੇਰਾ ਕਹਿੰਦੇ ਹਨ।\nIII. ਮਾਊਂਟ ਏਟਨਾ ਜਪਾਨ ਵਿੱਚ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਸਮੁੰਦਰੀ ਸਬਡਕਸ਼ਨ ਹੱਦ",
-          "ਥਲ ਅੰਦਰ ਮਹਾਂਦੀਪੀ ਟੱਕਰ ਖੇਤਰ",
-          "ਥਲ ਅੰਦਰ ਰੂਪਾਂਤਰ ਭ੍ਰੰਸ਼",
-          "ਨਿਸ਼ਕਿਰਿਆ ਮਹਾਂਦੀਪੀ ਕਿਨਾਰਾ"
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਪਲੇਟ ਦਾ ਹੇਠਾਂ ਉਤਰਨਾ ਜਵਾਲਾਮੁਖੀ ਚਾਪ ਅਤੇ ਸਮੁੰਦਰ-ਤਲ ਹਿਲਾਉਣ ਵਾਲੇ ਵੱਡੇ ਭੂਚਾਲ ਪੈਦਾ ਕਰ ਸਕਦਾ ਹੈ। ਉੱਥੇ ਹਰ ਭੂਚਾਲ ਸੁਨਾਮੀ ਨਹੀਂ ਬਣਾਉਂਦਾ।"
+        "explanation": "ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਮਾਊਂਟ ਏਟਨਾ ਇਟਲੀ ਦੇ ਸਿਸਲੀ ਟਾਪੂ ਉੱਤੇ ਹੈ।"
       }
     },
     "correctIndex": 0
