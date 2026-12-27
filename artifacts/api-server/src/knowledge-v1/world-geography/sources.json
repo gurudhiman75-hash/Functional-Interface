@@ -1168,5 +1168,59 @@
     "kind": "primary-agency",
     "consultedOn": "2026-12-26",
     "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "WMO-RECORDS",
+    "title": "WMO: Records of Weather and Climate Extremes (July 2025)",
+    "url": "https://public.wmo.int/sites/default/files/2025-07/Table_Records_25Jul2025.pdf",
+    "section": "World weather and climate extremes",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "NOAA-STORM-NAMES",
+    "title": "NOAA NESDIS: Hurricanes, Cyclones and Typhoons: What's in a Name?",
+    "url": "https://www.nesdis.noaa.gov/news/hurricanes-cyclones-and-typhoons-whats-name",
+    "section": "Regional names",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "NOAA-SCIJINKS-CYCLONE",
+    "title": "NOAA SciJinks: Hurricanes, Cyclones and Typhoons: What's in a Name?",
+    "url": "https://scijinks.gov/news/hurricanes-cyclones-and-typhoons-whats-name",
+    "section": "Origin of the word cyclone",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "UCMP-GRASSLANDS",
+    "title": "UC Museum of Paleontology, Berkeley: The Grassland Biome",
+    "url": "https://ucmp.berkeley.edu/exhibits/biomes/grasslands.php",
+    "section": "Temperate grasslands",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "BGS-FIVE-DEEPS",
+    "title": "British Geological Survey: Deepest points of the Indian Ocean and Southern Ocean revealed",
+    "url": "https://www.bgs.ac.uk/?p=72154",
+    "section": "Deepest point of each ocean",
+    "kind": "primary-scientific",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "RWU-SALINITY",
+    "title": "Introduction to Oceanography (Webb): 5.3 Salinity Patterns",
+    "url": "https://rwu.pressbooks.pub/webboceanography/chapter/5-3-salinity-patterns/",
+    "section": "Ocean salinity",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
   }
 ]

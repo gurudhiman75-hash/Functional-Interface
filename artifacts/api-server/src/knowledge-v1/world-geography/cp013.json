@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP013-Q001",
     "cpId": "WGE-001-CP013",
-    "objective": "climate-classification-factors",
+    "objective": "mediterranean-winter-rain",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-013"
@@ -10,41 +10,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which two elements form the main basis of the Köppen climate classification?",
+        "stem": "In which season does the Mediterranean region get most of its rain?",
         "options": [
-          "Temperature and precipitation",
-          "Humidity and wind speed",
-          "Air pressure and cloud cover",
-          "Sunshine duration and visibility"
+          "Winter",
+          "Summer",
+          "Spring only",
+          "Equally in all seasons"
         ],
-        "explanation": "Köppen classification uses temperature and precipitation patterns, which are closely related to vegetation."
+        "explanation": "The westerlies bring rain in winter. Summers are dry."
       },
       "hi": {
-        "stem": "कोपेन जलवायु वर्गीकरण का मुख्य आधार कौन-से दो तत्व हैं?",
+        "stem": "भूमध्यसागरीय क्षेत्र में अधिकांश वर्षा किस ऋतु में होती है?",
         "options": [
-          "तापमान और वर्षण",
-          "आर्द्रता और पवन की गति",
-          "वायुदाब और बादलों का आवरण",
-          "धूप की अवधि और दृश्यता"
+          "शीत ऋतु",
+          "ग्रीष्म ऋतु",
+          "केवल वसंत",
+          "सभी ऋतुओं में समान"
         ],
-        "explanation": "कोपेन वर्गीकरण तापमान और वर्षण के प्रतिरूपों पर आधारित है, जिनका वनस्पति से निकट संबंध है।"
+        "explanation": "शीत ऋतु में पछुआ पवनें वर्षा लाती हैं। ग्रीष्म ऋतु शुष्क रहती है।"
       },
       "pa": {
-        "stem": "ਕੋਪਨ ਜਲਵਾਯੂ ਵਰਗੀਕਰਨ ਦਾ ਮੁੱਖ ਆਧਾਰ ਕਿਹੜੇ ਦੋ ਤੱਤ ਹਨ?",
+        "stem": "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਖੇਤਰ ਵਿੱਚ ਬਹੁਤਾ ਮੀਂਹ ਕਿਹੜੀ ਰੁੱਤ ਵਿੱਚ ਪੈਂਦਾ ਹੈ?",
         "options": [
-          "ਤਾਪਮਾਨ ਅਤੇ ਵਰਖਾ",
-          "ਨਮੀ ਅਤੇ ਹਵਾ ਦੀ ਗਤੀ",
-          "ਹਵਾ ਦਾ ਦਬਾਅ ਅਤੇ ਬੱਦਲਾਂ ਦੀ ਢੱਕਣ",
-          "ਧੁੱਪ ਦੀ ਮਿਆਦ ਅਤੇ ਦਿੱਖ"
+          "ਸਰਦੀ",
+          "ਗਰਮੀ",
+          "ਸਿਰਫ਼ ਬਸੰਤ",
+          "ਸਾਰੀਆਂ ਰੁੱਤਾਂ ਵਿੱਚ ਬਰਾਬਰ"
         ],
-        "explanation": "ਕੋਪਨ ਵਰਗੀਕਰਨ ਤਾਪਮਾਨ ਅਤੇ ਵਰਖਾ ਦੇ ਰੂਪਾਂ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ, ਜਿਨ੍ਹਾਂ ਦਾ ਬਨਸਪਤੀ ਨਾਲ ਨੇੜਲਾ ਸੰਬੰਧ ਹੈ।"
+        "explanation": "ਸਰਦੀਆਂ ਵਿੱਚ ਪੱਛਮੀ ਹਵਾਵਾਂ ਮੀਂਹ ਲਿਆਉਂਦੀਆਂ ਹਨ। ਗਰਮੀਆਂ ਖੁਸ਼ਕ ਰਹਿੰਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q002",
     "cpId": "WGE-001-CP013",
-    "objective": "equatorial-climate-rainfall",
+    "objective": "mediterranean-fruits",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-013"
@@ -52,41 +52,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which rainfall pattern is most typical of an equatorial climate?",
+        "stem": "Olives, grapes and citrus fruits are typical products of which climate?",
         "options": [
-          "A single short rainy season",
-          "Heavy rain in most months with little annual temperature range",
-          "Winter rain and a dry summer",
-          "Rain only when temperate cyclones pass"
+          "Equatorial climate",
+          "Mediterranean climate",
+          "Tundra climate",
+          "Hot desert climate"
         ],
-        "explanation": "Strong heating and humid rising air support frequent convectional rain through much of the year near the equator."
+        "explanation": "These plants can survive the long, dry summer. Wine making is common in this region."
       },
       "hi": {
-        "stem": "विषुवतीय जलवायु में वर्षा का कौन-सा प्रतिरूप सामान्य है?",
+        "stem": "जैतून, अंगूर और खट्टे फल किस जलवायु की विशेष उपज हैं?",
         "options": [
-          "वर्षा की एक छोटी ऋतु",
-          "अधिकांश महीनों में भारी वर्षा और सालाना तापांतर बहुत कम",
-          "सर्दियों में वर्षा और गर्मियों में शुष्कता",
-          "केवल समशीतोष्ण चक्रवात आने पर वर्षा"
+          "भूमध्यरेखीय जलवायु",
+          "भूमध्यसागरीय जलवायु",
+          "टुंड्रा जलवायु",
+          "गर्म मरुस्थलीय जलवायु"
         ],
-        "explanation": "भूमध्य रेखा के पास तीव्र ऊष्मा और नम ऊपर उठती वायु से वर्ष के अधिकतर महीनों में संवहनीय वर्षा होती है।"
+        "explanation": "ये पौधे लंबी शुष्क गर्मी सह सकते हैं। इस क्षेत्र में शराब बनाना आम है।"
       },
       "pa": {
-        "stem": "ਭੂ-ਮੱਧੀ ਜਲਵਾਯੂ ਵਿੱਚ ਵਰਖਾ ਦਾ ਕਿਹੜਾ ਰੂਪ ਆਮ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਜੈਤੂਨ, ਅੰਗੂਰ ਅਤੇ ਖੱਟੇ ਫਲ ਕਿਹੜੇ ਜਲਵਾਯੂ ਦੀ ਖ਼ਾਸ ਉਪਜ ਹਨ?",
         "options": [
-          "ਮੀਂਹ ਦੀ ਇੱਕ ਛੋਟੀ ਰੁੱਤ",
-          "ਜ਼ਿਆਦਾਤਰ ਮਹੀਨਿਆਂ ਵਿੱਚ ਭਾਰੀ ਮੀਂਹ ਅਤੇ ਸਾਲਾਨਾ ਤਾਪ-ਫ਼ਰਕ ਬਹੁਤ ਘੱਟ",
-          "ਸਰਦੀਆਂ ਵਿੱਚ ਮੀਂਹ ਅਤੇ ਗਰਮੀਆਂ ਵਿੱਚ ਖੁਸ਼ਕੀ",
-          "ਸਿਰਫ਼ ਸਮਸ਼ੀਤੋਸ਼ਣ ਚੱਕਰਵਾਤ ਆਉਣ ਤੇ ਮੀਂਹ"
+          "ਭੂ-ਮੱਧ ਰੇਖੀ ਜਲਵਾਯੂ",
+          "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ",
+          "ਟੁੰਡਰਾ ਜਲਵਾਯੂ",
+          "ਗਰਮ ਮਾਰੂਥਲੀ ਜਲਵਾਯੂ"
         ],
-        "explanation": "ਭੂ-ਮੱਧ ਰੇਖਾ ਨੇੜੇ ਤੇਜ਼ ਗਰਮੀ ਅਤੇ ਨਮੀ ਵਾਲੀ ਉੱਪਰ ਚੜ੍ਹਦੀ ਹਵਾ ਸਾਲ ਦੇ ਬਹੁਤੇ ਮਹੀਨਿਆਂ ਵਿੱਚ ਸੰਵਹਨੀ ਮੀਂਹ ਲਿਆਉਂਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਪੌਦੇ ਲੰਮੀ ਖੁਸ਼ਕ ਗਰਮੀ ਸਹਿ ਸਕਦੇ ਹਨ। ਇਸ ਖੇਤਰ ਵਿੱਚ ਸ਼ਰਾਬ ਬਣਾਉਣਾ ਆਮ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q003",
     "cpId": "WGE-001-CP013",
-    "objective": "equatorial-regions",
+    "objective": "equatorial-latitudes",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-013"
@@ -94,41 +94,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which set of regions lies mainly within the equatorial rainforest climate belt?",
+        "stem": "The equatorial climate is found mainly between which latitudes?",
         "options": [
-          "Amazon Basin, Congo Basin and Indonesia",
-          "Sahara, Arabian Peninsula and central Australia",
-          "Mediterranean Basin, California and central Chile",
-          "Siberia, northern Canada and Greenland"
+          "10°N and 10°S",
+          "30° and 40°",
+          "50° and 60°",
+          "70° and 90°"
         ],
-        "explanation": "The Amazon and Congo basins and much of Indonesia lie near the equator and have hot, humid conditions through most of the year."
+        "explanation": "The Amazon Basin, the Congo Basin and Indonesia have this climate."
       },
       "hi": {
-        "stem": "कौन-सा समूह मुख्यतः विषुवतीय वर्षावन जलवायु क्षेत्र में आता है?",
+        "stem": "भूमध्यरेखीय जलवायु मुख्य रूप से किन अक्षांशों के बीच पाई जाती है?",
         "options": [
-          "अमेज़न बेसिन, कांगो बेसिन और इंडोनेशिया",
-          "सहारा, अरब प्रायद्वीप और मध्य ऑस्ट्रेलिया",
-          "भूमध्यसागरीय बेसिन, कैलिफ़ोर्निया और मध्य चिली",
-          "साइबेरिया, उत्तरी कनाडा और ग्रीनलैंड"
+          "10° उत्तर और 10° दक्षिण",
+          "30° और 40°",
+          "50° और 60°",
+          "70° और 90°"
         ],
-        "explanation": "अमेज़न और कांगो बेसिन तथा इंडोनेशिया का बड़ा भाग भूमध्य रेखा के पास है और वर्ष के अधिकांश समय गर्म व आर्द्र रहता है।"
+        "explanation": "अमेज़न बेसिन, कांगो बेसिन और इंडोनेशिया में यह जलवायु है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਸਮੂਹ ਮੁੱਖ ਤੌਰ ਤੇ ਭੂ-ਮੱਧੀ ਵਰਖਾ-ਜੰਗਲ ਜਲਵਾਯੂ ਪੱਟੀ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?",
+        "stem": "ਭੂ-ਮੱਧ ਰੇਖੀ ਜਲਵਾਯੂ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਹੜੇ ਅਕਸ਼ਾਂਸ਼ਾਂ ਵਿਚਕਾਰ ਮਿਲਦਾ ਹੈ?",
         "options": [
-          "ਐਮਾਜ਼ਨ ਬੇਸਿਨ, ਕਾਂਗੋ ਬੇਸਿਨ ਅਤੇ ਇੰਡੋਨੇਸ਼ੀਆ",
-          "ਸਹਾਰਾ, ਅਰਬੀ ਪ੍ਰਾਇਦੀਪ ਅਤੇ ਮੱਧ ਆਸਟ੍ਰੇਲੀਆ",
-          "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਬੇਸਿਨ, ਕੈਲੀਫੋਰਨੀਆ ਅਤੇ ਮੱਧ ਚਿਲੀ",
-          "ਸਾਈਬੇਰੀਆ, ਉੱਤਰੀ ਕੈਨੇਡਾ ਅਤੇ ਗ੍ਰੀਨਲੈਂਡ"
+          "10° ਉੱਤਰ ਅਤੇ 10° ਦੱਖਣ",
+          "30° ਅਤੇ 40°",
+          "50° ਅਤੇ 60°",
+          "70° ਅਤੇ 90°"
         ],
-        "explanation": "ਐਮਾਜ਼ਨ ਅਤੇ ਕਾਂਗੋ ਬੇਸਿਨ ਤੇ ਇੰਡੋਨੇਸ਼ੀਆ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਭੂ-ਮੱਧ ਰੇਖਾ ਨੇੜੇ ਹੈ ਅਤੇ ਸਾਲ ਦੇ ਬਹੁਤੇ ਸਮੇਂ ਗਰਮ ਤੇ ਨਮੀ ਵਾਲਾ ਰਹਿੰਦਾ ਹੈ।"
+        "explanation": "ਐਮਾਜ਼ਨ ਬੇਸਿਨ, ਕਾਂਗੋ ਬੇਸਿਨ ਅਤੇ ਇੰਡੋਨੇਸ਼ੀਆ ਵਿੱਚ ਇਹ ਜਲਵਾਯੂ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q004",
     "cpId": "WGE-001-CP013",
-    "objective": "tropical-savanna-seasonality",
+    "objective": "smallest-annual-range",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-013"
@@ -136,41 +136,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "A region has a pronounced wet summer and dry winter, with grassland and scattered trees. Which climate best fits?",
+        "stem": "Which climate has the smallest difference between its hottest and coldest months?",
         "options": [
-          "Equatorial rainforest",
-          "Mediterranean",
-          "Marine west coast",
-          "Tropical savanna"
+          "Siberian climate",
+          "Mediterranean climate",
+          "Hot desert climate",
+          "Equatorial climate"
         ],
-        "explanation": "Tropical savanna climates have distinct wet and dry seasons; the length of the dry season often controls tree cover."
+        "explanation": "The annual range is usually less than 3°C."
       },
       "hi": {
-        "stem": "किसी क्षेत्र में वर्षा वाली गर्मी, शुष्क सर्दी और घास के साथ विरल पेड़ हैं। कौन-सी जलवायु सबसे उपयुक्त है?",
+        "stem": "किस जलवायु में सबसे गर्म और सबसे ठंडे महीने के तापमान में सबसे कम अंतर होता है?",
         "options": [
-          "विषुवतीय वर्षावन",
-          "भूमध्यसागरीय",
-          "समुद्री पश्चिमी तटीय",
-          "उष्णकटिबंधीय सवाना"
+          "साइबेरियाई जलवायु",
+          "भूमध्यसागरीय जलवायु",
+          "गर्म मरुस्थलीय जलवायु",
+          "भूमध्यरेखीय जलवायु"
         ],
-        "explanation": "उष्णकटिबंधीय सवाना में स्पष्ट वर्षा और शुष्क ऋतुएँ होती हैं। शुष्क ऋतु की अवधि पेड़ों की सघनता को प्रभावित करती है।"
+        "explanation": "वार्षिक तापांतर आमतौर पर 3°C से कम होता है।"
       },
       "pa": {
-        "stem": "ਕਿਸੇ ਖੇਤਰ ਵਿੱਚ ਮੀਂਹ ਵਾਲੀ ਗਰਮੀ, ਸੁੱਕੀ ਸਰਦੀ ਅਤੇ ਘਾਹ ਨਾਲ ਛਿੱਟੇ-ਛਿੱਟੇ ਦਰੱਖਤ ਹਨ। ਕਿਹੜੀ ਜਲਵਾਯੂ ਸਭ ਤੋਂ ਢੁੱਕਵੀਂ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਜਲਵਾਯੂ ਵਿੱਚ ਸਭ ਤੋਂ ਗਰਮ ਅਤੇ ਸਭ ਤੋਂ ਠੰਢੇ ਮਹੀਨੇ ਦੇ ਤਾਪਮਾਨ ਵਿੱਚ ਸਭ ਤੋਂ ਘੱਟ ਫ਼ਰਕ ਹੁੰਦਾ ਹੈ?",
         "options": [
-          "ਭੂ-ਮੱਧੀ ਵਰਖਾ-ਜੰਗਲ",
-          "ਭੂ-ਮੱਧ ਸਾਗਰੀ",
-          "ਸਮੁੰਦਰੀ ਪੱਛਮੀ ਤੱਟੀ",
-          "ਗਰਮ-ਖੰਡੀ ਸਵਾਨਾ"
+          "ਸਾਇਬੇਰੀਆਈ ਜਲਵਾਯੂ",
+          "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ",
+          "ਗਰਮ ਮਾਰੂਥਲੀ ਜਲਵਾਯੂ",
+          "ਭੂ-ਮੱਧ ਰੇਖੀ ਜਲਵਾਯੂ"
         ],
-        "explanation": "ਗਰਮ-ਖੰਡੀ ਸਵਾਨਾ ਵਿੱਚ ਮੀਂਹ ਅਤੇ ਖੁਸ਼ਕੀ ਦੀਆਂ ਸਪਸ਼ਟ ਰੁੱਤਾਂ ਹੁੰਦੀਆਂ ਹਨ। ਸੁੱਕੀ ਰੁੱਤ ਦੀ ਮਿਆਦ ਦਰੱਖਤਾਂ ਦੀ ਘਣਤਾ ਉੱਤੇ ਅਸਰ ਪਾਂਦੀ ਹੈ।"
+        "explanation": "ਸਾਲਾਨਾ ਫ਼ਰਕ ਆਮ ਤੌਰ ’ਤੇ 3°C ਤੋਂ ਘੱਟ ਹੁੰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q005",
     "cpId": "WGE-001-CP013",
-    "objective": "tropical-monsoon-versus-savanna",
+    "objective": "british-type-climate",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-013"
@@ -178,41 +178,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "What most clearly separates a tropical monsoon climate from a tropical savanna climate?",
+        "stem": "The 'British type' of climate is another name for the:",
         "options": [
-          "Monsoon climates have no seasonal rainfall pattern",
-          "Monsoon climates generally receive heavier seasonal rain and have a shorter dry season",
-          "Monsoon climates occur only at high latitudes",
-          "Savanna climates have rainfall evenly spread through the year"
+          "Tropical monsoon climate",
+          "Marine west coast climate",
+          "Continental climate",
+          "Polar climate"
         ],
-        "explanation": "Both climates have seasonal rainfall, but monsoon regions usually receive a more concentrated and heavier seasonal rain supply."
+        "explanation": "It has mild winters, cool summers and rain throughout the year."
       },
       "hi": {
-        "stem": "उष्णकटिबंधीय मानसूनी जलवायु को सवाना जलवायु से सबसे स्पष्ट रूप से क्या अलग करता है?",
+        "stem": "'ब्रिटिश तुल्य' जलवायु किसका दूसरा नाम है?",
         "options": [
-          "मानसूनी जलवायु में वर्षा का कोई मौसमी प्रतिरूप नहीं होता",
-          "मानसूनी जलवायु में सामान्यतः अधिक तीव्र मौसमी वर्षा और छोटी शुष्क ऋतु होती है",
-          "मानसूनी जलवायु केवल उच्च अक्षांशों पर मिलती है",
-          "सवाना जलवायु में वर्षा साल भर समान रूप से होती है"
+          "उष्णकटिबंधीय मानसूनी जलवायु",
+          "पश्चिमी तटीय समुद्री जलवायु",
+          "महाद्वीपीय जलवायु",
+          "ध्रुवीय जलवायु"
         ],
-        "explanation": "दोनों में मौसमी वर्षा होती है, लेकिन मानसूनी क्षेत्रों में प्रायः वर्षा अधिक तीव्र और कम अवधि में केंद्रित होती है।"
+        "explanation": "इसमें सर्दी हल्की, गर्मी ठंडी और वर्षा वर्ष भर होती है।"
       },
       "pa": {
-        "stem": "ਗਰਮ-ਖੰਡੀ ਮਾਨਸੂਨੀ ਜਲਵਾਯੂ ਨੂੰ ਸਵਾਨਾ ਜਲਵਾਯੂ ਤੋਂ ਸਭ ਤੋਂ ਸਪਸ਼ਟ ਤੌਰ ਤੇ ਕੀ ਵੱਖ ਕਰਦਾ ਹੈ?",
+        "stem": "'ਬ੍ਰਿਟਿਸ਼ ਕਿਸਮ' ਦਾ ਜਲਵਾਯੂ ਕਿਸ ਦਾ ਦੂਜਾ ਨਾਂ ਹੈ?",
         "options": [
-          "ਮਾਨਸੂਨੀ ਜਲਵਾਯੂ ਵਿੱਚ ਮੀਂਹ ਦਾ ਕੋਈ ਰੁੱਤੀ ਰੂਪ ਨਹੀਂ ਹੁੰਦਾ",
-          "ਮਾਨਸੂਨੀ ਜਲਵਾਯੂ ਵਿੱਚ ਆਮ ਤੌਰ ਤੇ ਵੱਧ ਮੌਸਮੀ ਮੀਂਹ ਅਤੇ ਛੋਟੀ ਸੁੱਕੀ ਰੁੱਤ ਹੁੰਦੀ ਹੈ",
-          "ਮਾਨਸੂਨੀ ਜਲਵਾਯੂ ਸਿਰਫ਼ ਉੱਚੇ ਅਕਸ਼ਾਂਸ਼ਾਂ ਉੱਤੇ ਮਿਲਦੀ ਹੈ",
-          "ਸਵਾਨਾ ਜਲਵਾਯੂ ਵਿੱਚ ਮੀਂਹ ਸਾਲ ਭਰ ਇਕਸਾਰ ਪੈਂਦਾ ਹੈ"
+          "ਗਰਮ-ਖੰਡੀ ਮਾਨਸੂਨੀ ਜਲਵਾਯੂ",
+          "ਪੱਛਮੀ ਤੱਟ ਦਾ ਸਮੁੰਦਰੀ ਜਲਵਾਯੂ",
+          "ਮਹਾਂਦੀਪੀ ਜਲਵਾਯੂ",
+          "ਧਰੁਵੀ ਜਲਵਾਯੂ"
         ],
-        "explanation": "ਦੋਵਾਂ ਵਿੱਚ ਰੁੱਤੀ ਮੀਂਹ ਹੁੰਦਾ ਹੈ, ਪਰ ਮਾਨਸੂਨੀ ਖੇਤਰਾਂ ਵਿੱਚ ਮੀਂਹ ਅਕਸਰ ਵੱਧ ਅਤੇ ਥੋੜ੍ਹੇ ਸਮੇਂ ਵਿੱਚ ਕੇਂਦਰਿਤ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਵਿੱਚ ਸਰਦੀ ਹਲਕੀ, ਗਰਮੀ ਠੰਢੀ ਅਤੇ ਮੀਂਹ ਸਾਰਾ ਸਾਲ ਪੈਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q006",
     "cpId": "WGE-001-CP013",
-    "objective": "hot-desert-subsidence",
+    "objective": "china-type-climate",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-013"
@@ -220,41 +220,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Why are many hot deserts found near 20°–30° latitude?",
+        "stem": "The 'China type' of climate is found on which side of the continents?",
         "options": [
-          "Polar air rises there throughout the year",
-          "Warm currents force continuous rainfall",
-          "Descending air in subtropical high-pressure belts suppresses cloud formation",
-          "The equatorial low-pressure belt remains fixed there"
+          "Western side, near the poles",
+          "Western side, near the Equator",
+          "Eastern side, in warm temperate latitudes",
+          "Only in the centre of continents"
         ],
-        "explanation": "Descending air in the subtropical highs warms and dries, helping to limit cloud and rainfall over many desert regions."
+        "explanation": "South-eastern USA and south-eastern Australia also have a similar climate."
       },
       "hi": {
-        "stem": "कई गर्म मरुस्थल 20°–30° अक्षांशों के पास क्यों पाए जाते हैं?",
+        "stem": "'चीन तुल्य' जलवायु महाद्वीपों के किस भाग में पाई जाती है?",
         "options": [
-          "वहाँ ध्रुवीय वायु पूरे वर्ष ऊपर उठती है",
-          "गर्म धाराएँ लगातार वर्षा कराती हैं",
-          "उपोष्ण उच्चदाब पेटियों में उतरती वायु बादल बनने को रोकती है",
-          "विषुवतीय निम्नदाब पेटी वहीं स्थिर रहती है"
+          "पश्चिमी भाग, ध्रुवों के पास",
+          "पश्चिमी भाग, भूमध्य रेखा के पास",
+          "पूर्वी भाग, गर्म शीतोष्ण अक्षांशों में",
+          "केवल महाद्वीपों के मध्य में"
         ],
-        "explanation": "उपोष्ण उच्चदाब क्षेत्रों में उतरती वायु गर्म और शुष्क होती है, जिससे कई मरुस्थलीय क्षेत्रों में बादल और वर्षा कम होते हैं।"
+        "explanation": "दक्षिण-पूर्वी अमेरिका और दक्षिण-पूर्वी ऑस्ट्रेलिया में भी ऐसी जलवायु है।"
       },
       "pa": {
-        "stem": "ਕਈ ਗਰਮ ਮਾਰੂਥਲ 20°–30° ਅਕਸ਼ਾਂਸ਼ਾਂ ਨੇੜੇ ਕਿਉਂ ਮਿਲਦੇ ਹਨ?",
+        "stem": "'ਚੀਨ ਕਿਸਮ' ਦਾ ਜਲਵਾਯੂ ਮਹਾਂਦੀਪਾਂ ਦੇ ਕਿਹੜੇ ਪਾਸੇ ਮਿਲਦਾ ਹੈ?",
         "options": [
-          "ਉੱਥੇ ਧਰੁਵੀ ਹਵਾ ਸਾਰਾ ਸਾਲ ਉੱਪਰ ਚੜ੍ਹਦੀ ਹੈ",
-          "ਗਰਮ ਧਾਰਾਵਾਂ ਲਗਾਤਾਰ ਮੀਂਹ ਕਰਵਾਉਂਦੀਆਂ ਹਨ",
-          "ਉਪ-ਉੱਸ਼ਣ ਉੱਚ ਦਬਾਅ ਪੱਟੀਆਂ ਵਿੱਚ ਹੇਠਾਂ ਉਤਰਦੀ ਹਵਾ ਬੱਦਲ ਬਣਨ ਤੋਂ ਰੋਕਦੀ ਹੈ",
-          "ਭੂ-ਮੱਧੀ ਘੱਟ ਦਬਾਅ ਪੱਟੀ ਉੱਥੇ ਥਿਰ ਰਹਿੰਦੀ ਹੈ"
+          "ਪੱਛਮੀ ਪਾਸੇ, ਧਰੁਵਾਂ ਨੇੜੇ",
+          "ਪੱਛਮੀ ਪਾਸੇ, ਭੂ-ਮੱਧ ਰੇਖਾ ਨੇੜੇ",
+          "ਪੂਰਬੀ ਪਾਸੇ, ਗਰਮ ਸਮ-ਸੀਤ ਅਕਸ਼ਾਂਸ਼ਾਂ ਵਿੱਚ",
+          "ਸਿਰਫ਼ ਮਹਾਂਦੀਪਾਂ ਦੇ ਵਿਚਕਾਰ"
         ],
-        "explanation": "ਉਪ-ਉੱਸ਼ਣ ਉੱਚ ਦਬਾਅ ਵਾਲੇ ਖੇਤਰਾਂ ਵਿੱਚ ਹੇਠਾਂ ਉਤਰਦੀ ਹਵਾ ਗਰਮ ਤੇ ਸੁੱਕੀ ਹੁੰਦੀ ਹੈ, ਜਿਸ ਨਾਲ ਕਈ ਮਾਰੂਥਲੀ ਖੇਤਰਾਂ ਵਿੱਚ ਬੱਦਲ ਅਤੇ ਮੀਂਹ ਘੱਟ ਹੁੰਦੇ ਹਨ।"
+        "explanation": "ਦੱਖਣ-ਪੂਰਬੀ ਅਮਰੀਕਾ ਅਤੇ ਦੱਖਣ-ਪੂਰਬੀ ਆਸਟਰੇਲੀਆ ਵਿੱਚ ਵੀ ਅਜਿਹਾ ਜਲਵਾਯੂ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q007",
     "cpId": "WGE-001-CP013",
-    "objective": "cold-desert-rainshadow",
+    "objective": "laurentian-climate",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-013"
@@ -262,125 +262,125 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A cold desert lies inland behind high mountains. Which factor most directly limits its rainfall?",
+        "stem": "The 'Laurentian type' of climate is found in:",
         "options": [
-          "The mountains remove much of the incoming moisture on their windward slopes",
-          "Its low latitude produces persistent winter frost",
-          "Moist air rises on the leeward slope and loses its rain there",
-          "The region lies under the equatorial low-pressure belt"
+          "Eastern Canada and north-eastern USA",
+          "Northern Africa",
+          "Southern India",
+          "Central Australia"
         ],
-        "explanation": "Air descending on the leeward side after losing moisture on the windward slopes creates a rain-shadow setting."
+        "explanation": "North-eastern China and northern Japan also have this climate."
       },
       "hi": {
-        "stem": "ऊँचे पर्वतों के पीछे अंतर्देशीय ठंडा मरुस्थल है। उसकी वर्षा सबसे सीधे किस कारण कम होती है?",
+        "stem": "'लॉरेंशियन तुल्य' जलवायु कहाँ पाई जाती है?",
         "options": [
-          "पर्वतों की पवनाभिमुख ढाल आने वाली नमी का बड़ा भाग रोक लेती है",
-          "कम अक्षांश के कारण वहाँ लगातार शीतकालीन पाला पड़ता है",
-          "नम वायु पवनविमुख ढाल पर ऊपर उठकर वहीं वर्षा करती है",
-          "यह क्षेत्र विषुवतीय निम्नदाब पेटी में स्थित है"
+          "पूर्वी कनाडा और उत्तर-पूर्वी अमेरिका",
+          "उत्तरी अफ्रीका",
+          "दक्षिण भारत",
+          "मध्य ऑस्ट्रेलिया"
         ],
-        "explanation": "पवनाभिमुख ढाल पर नमी खोने के बाद वायु पर्वत की दूसरी ओर उतरती है, जिससे वर्षाछाया की स्थिति बनती है।"
+        "explanation": "उत्तर-पूर्वी चीन और उत्तरी जापान में भी यह जलवायु है।"
       },
       "pa": {
-        "stem": "ਉੱਚੇ ਪਹਾੜਾਂ ਦੇ ਪਿੱਛੇ ਅੰਦਰੂਨੀ ਠੰਡਾ ਮਾਰੂਥਲ ਹੈ। ਇਸ ਦੀ ਵਰਖਾ ਸਭ ਤੋਂ ਸਿੱਧੇ ਕਿਹੜੇ ਕਾਰਨ ਘੱਟ ਹੈ?",
+        "stem": "'ਲਾਰੈਂਸ਼ੀਅਨ ਕਿਸਮ' ਦਾ ਜਲਵਾਯੂ ਕਿੱਥੇ ਮਿਲਦਾ ਹੈ?",
         "options": [
-          "ਪਹਾੜਾਂ ਦੀ ਹਵਾ-ਵੱਲੀ ਢਲਾਣ ਆਉਂਦੀ ਨਮੀ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਰੋਕ ਲੈਂਦੀ ਹੈ",
-          "ਘੱਟ ਅਕਸ਼ਾਂਸ਼ ਕਰਕੇ ਉੱਥੇ ਲਗਾਤਾਰ ਸਰਦੀ ਦਾ ਪਾਲਾ ਪੈਂਦਾ ਹੈ",
-          "ਨਮੀ ਵਾਲੀ ਹਵਾ ਪਵਨ-ਵਿਰੋਧੀ ਢਲਾਣ ਉੱਤੇ ਚੜ੍ਹ ਕੇ ਉੱਥੇ ਹੀ ਮੀਂਹ ਪਾਉਂਦੀ ਹੈ",
-          "ਇਹ ਖੇਤਰ ਭੂ-ਮੱਧੀ ਘੱਟ ਦਬਾਅ ਪੱਟੀ ਹੇਠ ਸਥਿਤ ਹੈ"
+          "ਪੂਰਬੀ ਕੈਨੇਡਾ ਅਤੇ ਉੱਤਰ-ਪੂਰਬੀ ਅਮਰੀਕਾ",
+          "ਉੱਤਰੀ ਅਫ਼ਰੀਕਾ",
+          "ਦੱਖਣੀ ਭਾਰਤ",
+          "ਕੇਂਦਰੀ ਆਸਟਰੇਲੀਆ"
         ],
-        "explanation": "ਹਵਾ-ਵੱਲੀ ਢਲਾਣ ਉੱਤੇ ਨਮੀ ਗੁਆਉਣ ਪਿੱਛੋਂ ਹਵਾ ਪਹਾੜ ਦੇ ਦੂਜੇ ਪਾਸੇ ਹੇਠਾਂ ਉਤਰਦੀ ਹੈ, ਜਿਸ ਨਾਲ ਵਰਖਾ-ਛਾਂ ਬਣਦੀ ਹੈ।"
+        "explanation": "ਉੱਤਰ-ਪੂਰਬੀ ਚੀਨ ਅਤੇ ਉੱਤਰੀ ਜਪਾਨ ਵਿੱਚ ਵੀ ਇਹ ਜਲਵਾਯੂ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q008",
     "cpId": "WGE-001-CP013",
-    "objective": "mediterranean-seasonality",
+    "objective": "highest-temperature-place",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-ATM-013"
+      "WMO-RECORDS"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which seasonal pattern defines the Mediterranean climate?",
+        "stem": "The highest air temperature officially recorded on Earth was at which place?",
         "options": [
-          "Wet summers and dry winters",
-          "Dry summers and wetter winters",
-          "Rainfall evenly spread through the year with severe winters",
-          "Permanent frost with little precipitation"
+          "Vostok, Antarctica",
+          "Death Valley, USA",
+          "London, United Kingdom",
+          "Singapore"
         ],
-        "explanation": "Mediterranean climates typically have dry summers and most of their precipitation in the cooler part of the year."
+        "explanation": "The World Meteorological Organization lists 56.7°C, recorded there on 10 July 1913."
       },
       "hi": {
-        "stem": "भूमध्यसागरीय जलवायु की मुख्य मौसमी विशेषता क्या है?",
+        "stem": "पृथ्वी पर आधिकारिक रूप से सबसे अधिक वायु तापमान कहाँ दर्ज किया गया?",
         "options": [
-          "वर्षा वाली गर्मी और शुष्क सर्दी",
-          "शुष्क गर्मी और अधिक वर्षा वाली सर्दी",
-          "साल भर समान वर्षा और कठोर सर्दी",
-          "लगातार पाला और बहुत कम वर्षा"
+          "वोस्तोक, अंटार्कटिका",
+          "डेथ वैली, अमेरिका",
+          "लंदन, यूनाइटेड किंगडम",
+          "सिंगापुर"
         ],
-        "explanation": "भूमध्यसागरीय जलवायु में गर्मियाँ सामान्यतः शुष्क होती हैं और अधिकतर वर्षा ठंडे मौसम में होती है।"
+        "explanation": "विश्व मौसम विज्ञान संगठन के अनुसार 10 जुलाई 1913 को वहाँ 56.7°C दर्ज हुआ।"
       },
       "pa": {
-        "stem": "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ ਦੀ ਮੁੱਖ ਰੁੱਤੀ ਵਿਸ਼ੇਸ਼ਤਾ ਕੀ ਹੈ?",
+        "stem": "ਧਰਤੀ ਉੱਤੇ ਅਧਿਕਾਰਤ ਤੌਰ ’ਤੇ ਹਵਾ ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਤਾਪਮਾਨ ਕਿੱਥੇ ਦਰਜ ਹੋਇਆ?",
         "options": [
-          "ਮੀਂਹ ਵਾਲੀਆਂ ਗਰਮੀਆਂ ਅਤੇ ਸੁੱਕੀਆਂ ਸਰਦੀਆਂ",
-          "ਸੁੱਕੀਆਂ ਗਰਮੀਆਂ ਅਤੇ ਵੱਧ ਮੀਂਹ ਵਾਲੀਆਂ ਸਰਦੀਆਂ",
-          "ਸਾਲ ਭਰ ਇਕਸਾਰ ਮੀਂਹ ਅਤੇ ਕੜਾਕੇ ਦੀ ਸਰਦੀ",
-          "ਸਦਾ ਪਾਲਾ ਅਤੇ ਬਹੁਤ ਘੱਟ ਮੀਂਹ"
+          "ਵੋਸਤੋਕ, ਅੰਟਾਰਕਟਿਕਾ",
+          "ਡੈੱਥ ਵੈਲੀ, ਅਮਰੀਕਾ",
+          "ਲੰਡਨ, ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ",
+          "ਸਿੰਗਾਪੁਰ"
         ],
-        "explanation": "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ ਵਿੱਚ ਗਰਮੀਆਂ ਆਮ ਤੌਰ ਤੇ ਸੁੱਕੀਆਂ ਹੁੰਦੀਆਂ ਹਨ ਅਤੇ ਵੱਧ ਮੀਂਹ ਠੰਡੇ ਮੌਸਮ ਵਿੱਚ ਪੈਂਦਾ ਹੈ।"
+        "explanation": "ਵਿਸ਼ਵ ਮੌਸਮ ਵਿਗਿਆਨ ਸੰਗਠਨ ਅਨੁਸਾਰ 10 ਜੁਲਾਈ 1913 ਨੂੰ ਉੱਥੇ 56.7°C ਦਰਜ ਹੋਇਆ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q009",
     "cpId": "WGE-001-CP013",
-    "objective": "mediterranean-world-regions",
+    "objective": "lowest-temperature-place",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-ATM-013"
+      "WMO-RECORDS"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which group contains well-known Mediterranean-climate regions?",
+        "stem": "The lowest air temperature officially recorded on Earth was at Vostok station. Where is it located?",
         "options": [
-          "Mediterranean Basin, coastal California and central Chile",
-          "Amazon Basin, Congo Basin and Indonesia",
-          "Sahara, Gobi and central Australia",
-          "Greenland, Siberia and Antarctica"
+          "Antarctica",
+          "Greenland",
+          "Siberia",
+          "Alaska"
         ],
-        "explanation": "Mediterranean-type climates occur on several west coasts in the mid-latitudes, including these three regions."
+        "explanation": "A temperature of −89.2°C was recorded there on 21 July 1983."
       },
       "hi": {
-        "stem": "किस समूह में भूमध्यसागरीय जलवायु वाले प्रसिद्ध क्षेत्र हैं?",
+        "stem": "पृथ्वी पर आधिकारिक रूप से सबसे कम वायु तापमान वोस्तोक केंद्र पर दर्ज हुआ। यह कहाँ है?",
         "options": [
-          "भूमध्यसागरीय बेसिन, तटीय कैलिफ़ोर्निया और मध्य चिली",
-          "अमेज़न बेसिन, कांगो बेसिन और इंडोनेशिया",
-          "सहारा, गोबी और मध्य ऑस्ट्रेलिया",
-          "ग्रीनलैंड, साइबेरिया और अंटार्कटिका"
+          "अंटार्कटिका",
+          "ग्रीनलैंड",
+          "साइबेरिया",
+          "अलास्का"
         ],
-        "explanation": "मध्य अक्षांशों के कई पश्चिमी तटों पर भूमध्यसागरीय प्रकार की जलवायु मिलती है; इन तीनों क्षेत्रों में भी ऐसी जलवायु है।"
+        "explanation": "वहाँ 21 जुलाई 1983 को −89.2°C तापमान दर्ज हुआ।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੇ ਸਮੂਹ ਵਿੱਚ ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ ਵਾਲੇ ਪ੍ਰਸਿੱਧ ਖੇਤਰ ਹਨ?",
+        "stem": "ਧਰਤੀ ਉੱਤੇ ਅਧਿਕਾਰਤ ਤੌਰ ’ਤੇ ਹਵਾ ਦਾ ਸਭ ਤੋਂ ਘੱਟ ਤਾਪਮਾਨ ਵੋਸਤੋਕ ਕੇਂਦਰ ਉੱਤੇ ਦਰਜ ਹੋਇਆ। ਇਹ ਕਿੱਥੇ ਹੈ?",
         "options": [
-          "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਬੇਸਿਨ, ਤੱਟੀ ਕੈਲੀਫੋਰਨੀਆ ਅਤੇ ਮੱਧ ਚਿਲੀ",
-          "ਐਮਾਜ਼ਨ ਬੇਸਿਨ, ਕਾਂਗੋ ਬੇਸਿਨ ਅਤੇ ਇੰਡੋਨੇਸ਼ੀਆ",
-          "ਸਹਾਰਾ, ਗੋਬੀ ਅਤੇ ਮੱਧ ਆਸਟ੍ਰੇਲੀਆ",
-          "ਗ੍ਰੀਨਲੈਂਡ, ਸਾਈਬੇਰੀਆ ਅਤੇ ਅੰਟਾਰਕਟਿਕਾ"
+          "ਅੰਟਾਰਕਟਿਕਾ",
+          "ਗ੍ਰੀਨਲੈਂਡ",
+          "ਸਾਇਬੇਰੀਆ",
+          "ਅਲਾਸਕਾ"
         ],
-        "explanation": "ਮੱਧ ਅਕਸ਼ਾਂਸ਼ਾਂ ਦੇ ਕਈ ਪੱਛਮੀ ਤੱਟਾਂ ਉੱਤੇ ਭੂ-ਮੱਧ ਸਾਗਰੀ ਕਿਸਮ ਦੀ ਜਲਵਾਯੂ ਮਿਲਦੀ ਹੈ; ਇਨ੍ਹਾਂ ਤਿੰਨਾਂ ਖੇਤਰਾਂ ਵਿੱਚ ਵੀ ਇਹ ਜਲਵਾਯੂ ਹੈ।"
+        "explanation": "ਉੱਥੇ 21 ਜੁਲਾਈ 1983 ਨੂੰ −89.2°C ਤਾਪਮਾਨ ਦਰਜ ਹੋਇਆ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q010",
     "cpId": "WGE-001-CP013",
-    "objective": "marine-west-coast-setting",
+    "objective": "siberian-climate-north-only",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-013"
@@ -388,41 +388,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which setting is most typical of a marine west coast climate?",
+        "stem": "Why is the 'Siberian type' of climate not found in the Southern Hemisphere?",
         "options": [
-          "An east coast near 25° latitude",
-          "A continental interior at 50° latitude",
-          "A west coast in the mid-latitudes exposed to prevailing westerlies",
-          "A high plateau in the tropics"
+          "The Sun never shines there",
+          "There are no winds there",
+          "There is very little land in those latitudes",
+          "The seasons do not change there"
         ],
-        "explanation": "Marine west coast climates are common on western margins of mid-latitude continents where westerlies bring moist ocean air."
+        "explanation": "Between about 50° and 65° south, the Earth's surface is almost entirely sea."
       },
       "hi": {
-        "stem": "समुद्री पश्चिमी तटीय जलवायु के लिए कौन-सी स्थिति सबसे सामान्य है?",
+        "stem": "'साइबेरियाई तुल्य' जलवायु दक्षिणी गोलार्ध में क्यों नहीं पाई जाती?",
         "options": [
-          "25° अक्षांश के पास पूर्वी तट",
-          "50° अक्षांश पर महाद्वीपीय भीतरी भाग",
-          "मध्य अक्षांश का पश्चिमी तट, जहाँ पछुआ पवनें पहुँचती हैं",
-          "उष्णकटिबंधीय ऊँचा पठार"
+          "वहाँ सूर्य कभी नहीं चमकता",
+          "वहाँ पवनें नहीं चलतीं",
+          "उन अक्षांशों में स्थल बहुत कम है",
+          "वहाँ ऋतुएँ नहीं बदलतीं"
         ],
-        "explanation": "समुद्री पश्चिमी तटीय जलवायु मध्य अक्षांश के महाद्वीपों के पश्चिमी किनारों पर आम है, जहाँ पछुआ पवनें नम समुद्री वायु लाती हैं।"
+        "explanation": "लगभग 50° से 65° दक्षिण के बीच पृथ्वी की सतह लगभग पूरी तरह समुद्र है।"
       },
       "pa": {
-        "stem": "ਸਮੁੰਦਰੀ ਪੱਛਮੀ ਤੱਟੀ ਜਲਵਾਯੂ ਲਈ ਕਿਹੜੀ ਸਥਿਤੀ ਸਭ ਤੋਂ ਆਮ ਹੈ?",
+        "stem": "'ਸਾਇਬੇਰੀਆਈ ਕਿਸਮ' ਦਾ ਜਲਵਾਯੂ ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਕਿਉਂ ਨਹੀਂ ਮਿਲਦਾ?",
         "options": [
-          "25° ਅਕਸ਼ਾਂਸ਼ ਨੇੜੇ ਪੂਰਬੀ ਤੱਟ",
-          "50° ਅਕਸ਼ਾਂਸ਼ ਉੱਤੇ ਮਹਾਂਦੀਪੀ ਅੰਦਰੂਨੀ ਖੇਤਰ",
-          "ਮੱਧ ਅਕਸ਼ਾਂਸ਼ ਦਾ ਪੱਛਮੀ ਤੱਟ ਜਿੱਥੇ ਪੱਛਮੀ ਹਵਾਵਾਂ ਪਹੁੰਚਦੀਆਂ ਹਨ",
-          "ਗਰਮ-ਖੰਡੀ ਉੱਚਾ ਪਠਾਰ"
+          "ਉੱਥੇ ਸੂਰਜ ਕਦੇ ਨਹੀਂ ਚਮਕਦਾ",
+          "ਉੱਥੇ ਹਵਾਵਾਂ ਨਹੀਂ ਵਗਦੀਆਂ",
+          "ਉਹਨਾਂ ਅਕਸ਼ਾਂਸ਼ਾਂ ਵਿੱਚ ਧਰਤੀ ਬਹੁਤ ਘੱਟ ਹੈ",
+          "ਉੱਥੇ ਰੁੱਤਾਂ ਨਹੀਂ ਬਦਲਦੀਆਂ"
         ],
-        "explanation": "ਸਮੁੰਦਰੀ ਪੱਛਮੀ ਤੱਟੀ ਜਲਵਾਯੂ ਮੱਧ ਅਕਸ਼ਾਂਸ਼ੀ ਮਹਾਂਦੀਪਾਂ ਦੇ ਪੱਛਮੀ ਕਿਨਾਰਿਆਂ ਉੱਤੇ ਆਮ ਹੈ, ਜਿੱਥੇ ਪੱਛਮੀ ਹਵਾਵਾਂ ਨਮੀ ਵਾਲੀ ਸਮੁੰਦਰੀ ਹਵਾ ਲਿਆਉਂਦੀਆਂ ਹਨ।"
+        "explanation": "ਲਗਭਗ 50° ਤੋਂ 65° ਦੱਖਣ ਵਿਚਕਾਰ ਲਗਭਗ ਸਾਰਾ ਸਮੁੰਦਰ ਹੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q011",
     "cpId": "WGE-001-CP013",
-    "objective": "continental-interior-temperature-range",
+    "objective": "siberian-annual-range",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-013"
@@ -430,41 +430,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Why do continental interiors often have a larger annual temperature range than nearby coasts?",
+        "stem": "Which is a main feature of the 'Siberian type' of climate?",
         "options": [
-          "Land heats and cools more rapidly than the sea",
-          "The Coriolis effect is stronger inland",
-          "Coastal winds block all sunlight",
-          "Continental air contains more water vapour"
+          "Very large annual range of temperature",
+          "Heavy rain throughout the year",
+          "No winter season",
+          "Very hot nights in winter"
         ],
-        "explanation": "Land has a lower heat capacity than water and usually warms and cools more quickly, increasing seasonal temperature contrasts inland."
+        "explanation": "Summers are short and winters are long and extremely cold."
       },
       "hi": {
-        "stem": "महाद्वीपों के भीतरी भागों में पास के तटों की तुलना में सालाना तापांतर अधिक क्यों होता है?",
+        "stem": "'साइबेरियाई तुल्य' जलवायु की मुख्य विशेषता क्या है?",
         "options": [
-          "स्थल समुद्र की तुलना में जल्दी गर्म और ठंडा होता है",
-          "भीतरी भागों में कोरिओलिस प्रभाव अधिक होता है",
-          "तटीय हवाएँ सारी धूप रोक देती हैं",
-          "महाद्वीपीय वायु में जलवाष्प अधिक होता है"
+          "बहुत अधिक वार्षिक तापांतर",
+          "वर्ष भर भारी वर्षा",
+          "शीत ऋतु का न होना",
+          "शीत ऋतु में बहुत गर्म रातें"
         ],
-        "explanation": "स्थल की ऊष्मा-धारिता जल से कम होती है, इसलिए वह जल्दी गर्म और ठंडा होता है। इससे भीतरी भागों में ऋतुजन्य तापांतर बढ़ता है।"
+        "explanation": "ग्रीष्म ऋतु छोटी तथा शीत ऋतु लंबी और अत्यंत ठंडी होती है।"
       },
       "pa": {
-        "stem": "ਮਹਾਂਦੀਪਾਂ ਦੇ ਅੰਦਰਲੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਨੇੜਲੇ ਤੱਟਾਂ ਨਾਲੋਂ ਸਾਲਾਨਾ ਤਾਪ-ਫ਼ਰਕ ਵੱਧ ਕਿਉਂ ਹੁੰਦਾ ਹੈ?",
+        "stem": "'ਸਾਇਬੇਰੀਆਈ ਕਿਸਮ' ਦੇ ਜਲਵਾਯੂ ਦੀ ਮੁੱਖ ਵਿਸ਼ੇਸ਼ਤਾ ਕੀ ਹੈ?",
         "options": [
-          "ਧਰਤੀ ਸਮੁੰਦਰ ਨਾਲੋਂ ਜਲਦੀ ਗਰਮ ਅਤੇ ਠੰਡੀ ਹੁੰਦੀ ਹੈ",
-          "ਅੰਦਰੂਨੀ ਖੇਤਰਾਂ ਵਿੱਚ ਕੋਰੀਓਲਿਸ ਪ੍ਰਭਾਵ ਵੱਧ ਹੁੰਦਾ ਹੈ",
-          "ਤੱਟੀ ਹਵਾਵਾਂ ਸਾਰੀ ਧੁੱਪ ਰੋਕਦੀਆਂ ਹਨ",
-          "ਮਹਾਂਦੀਪੀ ਹਵਾ ਵਿੱਚ ਜਲ-ਵਾਸ਼ਪ ਵੱਧ ਹੁੰਦੀ ਹੈ"
+          "ਗਰਮੀ-ਸਰਦੀ ਦੇ ਤਾਪਮਾਨ ਵਿੱਚ ਬਹੁਤ ਵੱਡਾ ਫ਼ਰਕ",
+          "ਸਾਰਾ ਸਾਲ ਭਾਰੀ ਮੀਂਹ",
+          "ਸਰਦੀ ਦੀ ਰੁੱਤ ਦਾ ਨਾ ਹੋਣਾ",
+          "ਸਰਦੀਆਂ ਵਿੱਚ ਬਹੁਤ ਗਰਮ ਰਾਤਾਂ"
         ],
-        "explanation": "ਧਰਤੀ ਦੀ ਤਾਪ-ਧਾਰਤਾ ਪਾਣੀ ਨਾਲੋਂ ਘੱਟ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਇਹ ਜਲਦੀ ਗਰਮ ਅਤੇ ਠੰਡੀ ਹੁੰਦੀ ਹੈ। ਇਸ ਨਾਲ ਅੰਦਰੂਨੀ ਖੇਤਰਾਂ ਵਿੱਚ ਰੁੱਤੀ ਤਾਪ-ਫ਼ਰਕ ਵਧਦਾ ਹੈ।"
+        "explanation": "ਗਰਮੀਆਂ ਛੋਟੀਆਂ ਅਤੇ ਸਰਦੀਆਂ ਲੰਮੀਆਂ ਤੇ ਬਹੁਤ ਠੰਢੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q012",
     "cpId": "WGE-001-CP013",
-    "objective": "subarctic-climate-location",
+    "objective": "sudan-type-climate",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-013"
@@ -472,41 +472,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Where is the subarctic climate belt most extensive?",
+        "stem": "The 'Sudan type' is another name for which climate?",
         "options": [
-          "Interior Alaska, Canada and northern Eurasia",
-          "Equatorial South America",
-          "The Mediterranean coast",
-          "The low islands of the western Pacific"
+          "Savanna climate",
+          "Tundra climate",
+          "Mediterranean climate",
+          "Equatorial climate"
         ],
-        "explanation": "Subarctic climates span large inland areas of high northern latitudes, including Canada and northern Eurasia."
+        "explanation": "It has a wet summer and a dry winter."
       },
       "hi": {
-        "stem": "उप-आर्कटिक जलवायु का सबसे बड़ा विस्तार कहाँ है?",
+        "stem": "'सूडान तुल्य' किस जलवायु का दूसरा नाम है?",
         "options": [
-          "अलास्का, कनाडा और उत्तरी यूरेशिया के भीतरी भागों में",
-          "विषुवतीय दक्षिण अमेरिका में",
-          "भूमध्यसागरीय तट पर",
-          "पश्चिमी प्रशांत के निचले द्वीपों पर"
+          "सवाना जलवायु",
+          "टुंड्रा जलवायु",
+          "भूमध्यसागरीय जलवायु",
+          "भूमध्यरेखीय जलवायु"
         ],
-        "explanation": "उप-आर्कटिक जलवायु उच्च उत्तरी अक्षांशों के बड़े अंतर्देशीय क्षेत्रों, जैसे कनाडा और उत्तरी यूरेशिया, में फैली है।"
+        "explanation": "इसमें ग्रीष्म ऋतु नम और शीत ऋतु शुष्क होती है।"
       },
       "pa": {
-        "stem": "ਉਪ-ਆਰਕਟਿਕ ਜਲਵਾਯੂ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਫੈਲਾਅ ਕਿੱਥੇ ਹੈ?",
+        "stem": "'ਸੂਡਾਨ ਕਿਸਮ' ਕਿਹੜੇ ਜਲਵਾਯੂ ਦਾ ਦੂਜਾ ਨਾਂ ਹੈ?",
         "options": [
-          "ਅਲਾਸਕਾ, ਕੈਨੇਡਾ ਅਤੇ ਉੱਤਰੀ ਯੂਰੇਸ਼ੀਆ ਦੇ ਅੰਦਰੂਨੀ ਖੇਤਰਾਂ ਵਿੱਚ",
-          "ਭੂ-ਮੱਧੀ ਦੱਖਣੀ ਅਮਰੀਕਾ ਵਿੱਚ",
-          "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਤੱਟ ਉੱਤੇ",
-          "ਪੱਛਮੀ ਪ੍ਰਸ਼ਾਂਤ ਦੇ ਨੀਵੇਂ ਟਾਪੂਆਂ ਉੱਤੇ"
+          "ਸਵਾਨਾ ਜਲਵਾਯੂ",
+          "ਟੁੰਡਰਾ ਜਲਵਾਯੂ",
+          "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ",
+          "ਭੂ-ਮੱਧ ਰੇਖੀ ਜਲਵਾਯੂ"
         ],
-        "explanation": "ਉਪ-ਆਰਕਟਿਕ ਜਲਵਾਯੂ ਉੱਚੇ ਉੱਤਰੀ ਅਕਸ਼ਾਂਸ਼ਾਂ ਦੇ ਵੱਡੇ ਅੰਦਰੂਨੀ ਖੇਤਰਾਂ, ਜਿਵੇਂ ਕੈਨੇਡਾ ਅਤੇ ਉੱਤਰੀ ਯੂਰੇਸ਼ੀਆ, ਵਿੱਚ ਫੈਲੀ ਹੈ।"
+        "explanation": "ਇਸ ਵਿੱਚ ਗਰਮੀਆਂ ਨਮ ਅਤੇ ਸਰਦੀਆਂ ਖੁਸ਼ਕ ਹੁੰਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q013",
     "cpId": "WGE-001-CP013",
-    "objective": "tundra-vs-icecap",
+    "objective": "desert-climate-statements",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-013"
@@ -514,41 +514,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which feature is typical of tundra climate but not of an ice-cap climate?",
+        "stem": "Consider the following statements:\nI. Hot deserts have a large difference between day and night temperatures.\nII. Most deserts get less than 25 cm of rain in a year.\nWhich of the above statements is/are correct?",
         "options": [
-          "The coldest month falls below freezing",
-          "A short period each year can support low-growing plants",
-          "Strong winds may occur",
-          "Annual precipitation is low"
+          "Only I",
+          "Both I and II",
+          "Only II",
+          "Neither I nor II"
         ],
-        "explanation": "Tundra has a brief growing season in which mosses, lichens and other low plants can grow; ice-cap regions remain too cold for such a season."
+        "explanation": "Both statements are correct. Clear skies let the ground heat up fast by day and cool fast at night."
       },
       "hi": {
-        "stem": "टुंड्रा जलवायु की कौन-सी विशेषता हिमाच्छादित जलवायु से अलग है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. गर्म मरुस्थलों में दिन और रात के तापमान में बड़ा अंतर होता है।\nII. अधिकांश मरुस्थलों में वर्ष में 25 सें.मी. से कम वर्षा होती है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
         "options": [
-          "सबसे ठंडे महीने में तापमान हिमांक से नीचे होना",
-          "हर वर्ष थोड़े समय के लिए कम ऊँचाई वाले पौधों का उग पाना",
-          "तेज हवाएँ चलना",
-          "वार्षिक वर्षण कम होना"
+          "केवल I",
+          "I और II दोनों",
+          "केवल II",
+          "न I, न II"
         ],
-        "explanation": "टुंड्रा में थोड़े समय की बढ़वार ऋतु होती है, जिसमें काई, लाइकेन और छोटे पौधे उग सकते हैं। हिमाच्छादित क्षेत्रों में ऐसी ऋतु नहीं होती।"
+        "explanation": "दोनों कथन सही हैं। साफ़ आसमान के कारण भूमि दिन में तेज़ी से गर्म और रात में तेज़ी से ठंडी होती है।"
       },
       "pa": {
-        "stem": "ਟੁੰਡਰਾ ਜਲਵਾਯੂ ਦੀ ਕਿਹੜੀ ਵਿਸ਼ੇਸ਼ਤਾ ਬਰਫ਼-ਢੱਕੀ ਜਲਵਾਯੂ ਤੋਂ ਵੱਖ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਗਰਮ ਮਾਰੂਥਲਾਂ ਵਿੱਚ ਦਿਨ ਅਤੇ ਰਾਤ ਦੇ ਤਾਪਮਾਨ ਵਿੱਚ ਵੱਡਾ ਫ਼ਰਕ ਹੁੰਦਾ ਹੈ।\nII. ਬਹੁਤੇ ਮਾਰੂਥਲਾਂ ਵਿੱਚ ਸਾਲ ਵਿੱਚ 25 ਸੈਂਟੀਮੀਟਰ ਤੋਂ ਘੱਟ ਮੀਂਹ ਪੈਂਦਾ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
         "options": [
-          "ਸਭ ਤੋਂ ਠੰਡੇ ਮਹੀਨੇ ਵਿੱਚ ਤਾਪਮਾਨ ਜਮਾਵ-ਬਿੰਦੂ ਤੋਂ ਹੇਠਾਂ ਹੋਣਾ",
-          "ਹਰ ਸਾਲ ਥੋੜ੍ਹੇ ਸਮੇਂ ਲਈ ਛੋਟੇ ਪੌਦੇ ਉੱਗ ਸਕਣਾ",
-          "ਤੇਜ਼ ਹਵਾਵਾਂ ਚੱਲਣਾ",
-          "ਸਾਲਾਨਾ ਵਰਖਾ ਘੱਟ ਹੋਣਾ"
+          "ਸਿਰਫ਼ I",
+          "I ਅਤੇ II ਦੋਵੇਂ",
+          "ਸਿਰਫ਼ II",
+          "ਨਾ I, ਨਾ II"
         ],
-        "explanation": "ਟੁੰਡਰਾ ਵਿੱਚ ਥੋੜ੍ਹੀ ਜਿਹੀ ਵਧਣ-ਰੁੱਤ ਹੁੰਦੀ ਹੈ, ਜਿਸ ਵਿੱਚ ਕਾਈ, ਲਾਇਕਨ ਅਤੇ ਛੋਟੇ ਪੌਦੇ ਉੱਗ ਸਕਦੇ ਹਨ। ਬਰਫ਼-ਢੱਕੇ ਖੇਤਰਾਂ ਵਿੱਚ ਇਹ ਰੁੱਤ ਨਹੀਂ ਹੁੰਦੀ।"
+        "explanation": "ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ। ਸਾਫ਼ ਅਸਮਾਨ ਕਾਰਨ ਜ਼ਮੀਨ ਦਿਨੇ ਛੇਤੀ ਤਪਦੀ ਅਤੇ ਰਾਤ ਨੂੰ ਛੇਤੀ ਠੰਢੀ ਹੁੰਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q014",
     "cpId": "WGE-001-CP013",
-    "objective": "icecap-climate-regions",
+    "objective": "mediterranean-city",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-013"
@@ -556,41 +556,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which pair is strongly associated with ice-cap climate?",
+        "stem": "Which of these cities has a Mediterranean climate?",
         "options": [
-          "Amazon Basin and Congo Basin",
-          "Interior Antarctica and central Greenland",
-          "Mediterranean Basin and coastal California",
-          "Central Europe and eastern China"
+          "Moscow",
+          "Rome",
+          "Singapore",
+          "Mumbai"
         ],
-        "explanation": "Ice-cap climate dominates the interiors of Antarctica and Greenland, where even the warmest month remains below freezing."
+        "explanation": "Athens, Los Angeles and Cape Town also have this climate."
       },
       "hi": {
-        "stem": "हिमाच्छादित जलवायु किन दो क्षेत्रों से विशेष रूप से जुड़ी है?",
+        "stem": "इनमें से किस शहर की जलवायु भूमध्यसागरीय है?",
         "options": [
-          "अमेज़न बेसिन और कांगो बेसिन",
-          "अंटार्कटिका का भीतरी भाग और मध्य ग्रीनलैंड",
-          "भूमध्यसागरीय बेसिन और तटीय कैलिफ़ोर्निया",
-          "मध्य यूरोप और पूर्वी चीन"
+          "मॉस्को",
+          "रोम",
+          "सिंगापुर",
+          "मुंबई"
         ],
-        "explanation": "हिमाच्छादित जलवायु अंटार्कटिका और ग्रीनलैंड के भीतरी भागों में प्रमुख है; वहाँ सबसे गर्म महीने में भी तापमान हिमांक से नीचे रहता है।"
+        "explanation": "एथेंस, लॉस एंजिल्स और केप टाउन में भी यह जलवायु है।"
       },
       "pa": {
-        "stem": "ਬਰਫ਼-ਢੱਕੀ ਜਲਵਾਯੂ ਕਿਹੜੇ ਦੋ ਖੇਤਰਾਂ ਨਾਲ ਖ਼ਾਸ ਤੌਰ ਤੇ ਜੁੜੀ ਹੈ?",
+        "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸ਼ਹਿਰ ਦਾ ਜਲਵਾਯੂ ਭੂ-ਮੱਧ ਸਾਗਰੀ ਹੈ?",
         "options": [
-          "ਐਮਾਜ਼ਨ ਬੇਸਿਨ ਅਤੇ ਕਾਂਗੋ ਬੇਸਿਨ",
-          "ਅੰਟਾਰਕਟਿਕਾ ਦਾ ਅੰਦਰੂਨੀ ਹਿੱਸਾ ਅਤੇ ਮੱਧ ਗ੍ਰੀਨਲੈਂਡ",
-          "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਬੇਸਿਨ ਅਤੇ ਤੱਟੀ ਕੈਲੀਫੋਰਨੀਆ",
-          "ਮੱਧ ਯੂਰਪ ਅਤੇ ਪੂਰਬੀ ਚੀਨ"
+          "ਮਾਸਕੋ",
+          "ਰੋਮ",
+          "ਸਿੰਗਾਪੁਰ",
+          "ਮੁੰਬਈ"
         ],
-        "explanation": "ਬਰਫ਼-ਢੱਕੀ ਜਲਵਾਯੂ ਅੰਟਾਰਕਟਿਕਾ ਅਤੇ ਗ੍ਰੀਨਲੈਂਡ ਦੇ ਅੰਦਰੂਨੀ ਹਿੱਸਿਆਂ ਵਿੱਚ ਪ੍ਰਮੁੱਖ ਹੈ; ਉੱਥੇ ਸਭ ਤੋਂ ਗਰਮ ਮਹੀਨੇ ਵਿੱਚ ਵੀ ਤਾਪਮਾਨ ਜਮਾਵ-ਬਿੰਦੂ ਤੋਂ ਹੇਠਾਂ ਰਹਿੰਦਾ ਹੈ।"
+        "explanation": "ਏਥਨਜ਼, ਲਾਸ ਏਂਜਲਸ ਅਤੇ ਕੇਪ ਟਾਊਨ ਵਿੱਚ ਵੀ ਇਹੋ ਜਲਵਾਯੂ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q015",
     "cpId": "WGE-001-CP013",
-    "objective": "highland-climate-altitude",
+    "objective": "rubber-cocoa-climate",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-013"
@@ -598,41 +598,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Two nearby places share a latitude, but the mountain settlement is much cooler. Which factor best explains the difference?",
+        "stem": "Rubber and cocoa grow best in which climate?",
         "options": [
-          "Higher elevation",
-          "Greater distance from the equator",
-          "Greater distance from the coast",
-          "A cold ocean current nearby"
+          "Hot and wet equatorial climate",
+          "Cold and dry tundra climate",
+          "Dry Mediterranean climate",
+          "Hot and dry desert climate"
         ],
-        "explanation": "Air temperature generally decreases with altitude, so highland climates can differ sharply from nearby lowlands at the same latitude."
+        "explanation": "These trees need high temperature and rain throughout the year."
       },
       "hi": {
-        "stem": "दो पास के स्थान एक ही अक्षांश पर हैं, लेकिन पर्वतीय बस्ती बहुत ठंडी है। इसका सबसे अच्छा कारण क्या है?",
+        "stem": "रबड़ और कोको किस जलवायु में सबसे अच्छे उगते हैं?",
         "options": [
-          "अधिक ऊँचाई",
-          "भूमध्य रेखा से अधिक दूरी",
-          "तट से अधिक दूरी",
-          "पास की ठंडी महासागरीय धारा"
+          "गर्म और नम भूमध्यरेखीय जलवायु",
+          "ठंडी और शुष्क टुंड्रा जलवायु",
+          "शुष्क भूमध्यसागरीय जलवायु",
+          "गर्म और शुष्क मरुस्थलीय जलवायु"
         ],
-        "explanation": "ऊँचाई के साथ वायु का तापमान सामान्यतः घटता है। इसलिए समान अक्षांश पर भी पर्वतीय जलवायु पास के मैदानी भाग से अलग हो सकती है।"
+        "explanation": "इन वृक्षों को वर्ष भर अधिक तापमान और वर्षा चाहिए।"
       },
       "pa": {
-        "stem": "ਦੋ ਨੇੜਲੇ ਸਥਾਨ ਇੱਕੋ ਅਕਸ਼ਾਂਸ਼ ਉੱਤੇ ਹਨ, ਪਰ ਪਹਾੜੀ ਬਸਤੀ ਕਾਫ਼ੀ ਠੰਡੀ ਹੈ। ਇਸ ਦਾ ਸਭ ਤੋਂ ਵਧੀਆ ਕਾਰਨ ਕੀ ਹੈ?",
+        "stem": "ਰਬੜ ਅਤੇ ਕੋਕੋ ਕਿਹੜੇ ਜਲਵਾਯੂ ਵਿੱਚ ਸਭ ਤੋਂ ਵਧੀਆ ਉੱਗਦੇ ਹਨ?",
         "options": [
-          "ਵੱਧ ਉਚਾਈ",
-          "ਭੂ-ਮੱਧ ਰੇਖਾ ਤੋਂ ਵੱਧ ਦੂਰੀ",
-          "ਤੱਟ ਤੋਂ ਵੱਧ ਦੂਰੀ",
-          "ਨੇੜਲੀ ਠੰਡੀ ਸਮੁੰਦਰੀ ਧਾਰਾ"
+          "ਗਰਮ ਅਤੇ ਨਮ ਭੂ-ਮੱਧ ਰੇਖੀ ਜਲਵਾਯੂ",
+          "ਠੰਢਾ ਅਤੇ ਖੁਸ਼ਕ ਟੁੰਡਰਾ ਜਲਵਾਯੂ",
+          "ਖੁਸ਼ਕ ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ",
+          "ਗਰਮ ਅਤੇ ਖੁਸ਼ਕ ਮਾਰੂਥਲੀ ਜਲਵਾਯੂ"
         ],
-        "explanation": "ਉਚਾਈ ਨਾਲ ਹਵਾ ਦਾ ਤਾਪਮਾਨ ਆਮ ਤੌਰ ਤੇ ਘਟਦਾ ਹੈ। ਇਸ ਲਈ ਇੱਕੋ ਅਕਸ਼ਾਂਸ਼ ਉੱਤੇ ਵੀ ਪਹਾੜੀ ਜਲਵਾਯੂ ਨੇੜਲੇ ਮੈਦਾਨ ਤੋਂ ਵੱਖ ਹੋ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਇਹਨਾਂ ਰੁੱਖਾਂ ਨੂੰ ਸਾਰਾ ਸਾਲ ਵੱਧ ਤਾਪਮਾਨ ਅਤੇ ਮੀਂਹ ਚਾਹੀਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q016",
     "cpId": "WGE-001-CP013",
-    "objective": "climate-zone-inference",
+    "objective": "desert-western-margin-reason",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-013"
@@ -640,41 +640,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "A station has mild winters, cool summers and rain in most months under onshore westerlies. Which climate is most likely?",
+        "stem": "Assertion (A): Most hot deserts lie on the western side of continents, between about 15° and 30° latitude.\nReason (R): In these areas the trade winds blow from land to sea and bring little rain.",
         "options": [
-          "Hot desert",
-          "Tropical savanna",
-          "Mediterranean",
-          "Marine west coast"
+          "Both A and R are true, but R does not explain A",
+          "A is true, but R is false",
+          "A is false, but R is true",
+          "Both A and R are true, and R explains A"
         ],
-        "explanation": "Mild temperatures and year-round precipitation on a mid-latitude western coast point to a marine west coast climate."
+        "explanation": "Cold ocean currents along these coasts make the air still drier."
       },
       "hi": {
-        "stem": "किसी केंद्र पर सर्दियाँ हल्की, गर्मियाँ ठंडी और पछुआ समुद्री पवनों के साथ अधिकांश महीनों में वर्षा होती है। कौन-सी जलवायु संभावित है?",
+        "stem": "अभिकथन (A): अधिकांश गर्म मरुस्थल महाद्वीपों के पश्चिमी भाग में लगभग 15° से 30° अक्षांशों के बीच हैं।\nकारण (R): इन क्षेत्रों में व्यापारिक पवनें स्थल से समुद्र की ओर चलती हैं और बहुत कम वर्षा लाती हैं।",
         "options": [
-          "गर्म मरुस्थलीय",
-          "उष्णकटिबंधीय सवाना",
-          "भूमध्यसागरीय",
-          "समुद्री पश्चिमी तटीय"
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A सही है, पर R ग़लत है",
+          "A ग़लत है, पर R सही है",
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है"
         ],
-        "explanation": "मध्य अक्षांश के पश्चिमी तट पर हल्का तापमान और वर्ष भर वर्षा समुद्री पश्चिमी तटीय जलवायु की ओर संकेत करते हैं।"
+        "explanation": "इन तटों की ठंडी महासागरीय धाराएँ हवा को और शुष्क बना देती हैं।"
       },
       "pa": {
-        "stem": "ਕਿਸੇ ਕੇਂਦਰ ਉੱਤੇ ਸਰਦੀਆਂ ਹਲਕੀਆਂ, ਗਰਮੀਆਂ ਠੰਡੀਆਂ ਅਤੇ ਪੱਛਮੀ ਸਮੁੰਦਰੀ ਹਵਾਵਾਂ ਨਾਲ ਬਹੁਤੇ ਮਹੀਨਿਆਂ ਵਿੱਚ ਮੀਂਹ ਪੈਂਦਾ ਹੈ। ਕਿਹੜੀ ਜਲਵਾਯੂ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਹੈ?",
+        "stem": "ਕਥਨ (A): ਬਹੁਤੇ ਗਰਮ ਮਾਰੂਥਲ ਮਹਾਂਦੀਪਾਂ ਦੇ ਪੱਛਮੀ ਪਾਸੇ ਲਗਭਗ 15° ਤੋਂ 30° ਅਕਸ਼ਾਂਸ਼ਾਂ ਵਿਚਕਾਰ ਹਨ।\nਕਾਰਨ (R): ਇਹਨਾਂ ਖੇਤਰਾਂ ਵਿੱਚ ਵਪਾਰਕ ਹਵਾਵਾਂ ਧਰਤੀ ਤੋਂ ਸਮੁੰਦਰ ਵੱਲ ਵਗਦੀਆਂ ਹਨ ਅਤੇ ਬਹੁਤ ਘੱਟ ਮੀਂਹ ਲਿਆਉਂਦੀਆਂ ਹਨ।",
         "options": [
-          "ਗਰਮ ਮਾਰੂਥਲੀ",
-          "ਗਰਮ-ਖੰਡੀ ਸਵਾਨਾ",
-          "ਭੂ-ਮੱਧ ਸਾਗਰੀ",
-          "ਸਮੁੰਦਰੀ ਪੱਛਮੀ ਤੱਟੀ"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ"
         ],
-        "explanation": "ਮੱਧ ਅਕਸ਼ਾਂਸ਼ ਦੇ ਪੱਛਮੀ ਤੱਟ ਉੱਤੇ ਹਲਕਾ ਤਾਪਮਾਨ ਅਤੇ ਸਾਲ ਭਰ ਮੀਂਹ ਸਮੁੰਦਰੀ ਪੱਛਮੀ ਤੱਟੀ ਜਲਵਾਯੂ ਵੱਲ ਸੰਕੇਤ ਕਰਦੇ ਹਨ।"
+        "explanation": "ਇਹਨਾਂ ਤੱਟਾਂ ਦੀਆਂ ਠੰਢੀਆਂ ਸਮੁੰਦਰੀ ਧਾਰਾਵਾਂ ਹਵਾ ਨੂੰ ਹੋਰ ਖੁਸ਼ਕ ਬਣਾ ਦਿੰਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q017",
     "cpId": "WGE-001-CP013",
-    "objective": "climate-zone-inference-desert-steppe",
+    "objective": "koppen-tropical-limit",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-013"
@@ -682,41 +682,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "A dry region receives slightly more rain than a true desert and supports short grasses. Which climate type fits best?",
+        "stem": "In the Köppen system, the average temperature of the coldest month in tropical climates is at least:",
         "options": [
-          "Equatorial",
-          "Steppe or semi-arid",
-          "Ice cap",
-          "Humid subtropical"
+          "0°C",
+          "18°C",
+          "10°C",
+          "30°C"
         ],
-        "explanation": "Steppe climates form a semi-arid transition between deserts and wetter grassland or forest climates."
+        "explanation": "Tropical climates are shown by the capital letter A."
       },
       "hi": {
-        "stem": "शुष्क क्षेत्र में मरुस्थल से कुछ अधिक वर्षा होती है और छोटी घास उगती है। कौन-सा जलवायु प्रकार सबसे उपयुक्त है?",
+        "stem": "कोपेन वर्गीकरण में उष्णकटिबंधीय जलवायु के सबसे ठंडे महीने का औसत तापमान कम से कम कितना होता है?",
         "options": [
-          "विषुवतीय",
-          "स्टेपी या अर्ध-शुष्क",
-          "हिमाच्छादित",
-          "आर्द्र उपोष्णकटिबंधीय"
+          "0°C",
+          "18°C",
+          "10°C",
+          "30°C"
         ],
-        "explanation": "स्टेपी जलवायु मरुस्थल और अधिक वर्षा वाले घासभूमि या वन क्षेत्रों के बीच अर्ध-शुष्क संक्रमण बनाती है।"
+        "explanation": "उष्णकटिबंधीय जलवायु को बड़े अक्षर A से दिखाया जाता है।"
       },
       "pa": {
-        "stem": "ਸੁੱਕੇ ਖੇਤਰ ਵਿੱਚ ਮਾਰੂਥਲ ਨਾਲੋਂ ਕੁਝ ਵੱਧ ਮੀਂਹ ਪੈਂਦਾ ਹੈ ਅਤੇ ਛੋਟਾ ਘਾਹ ਉੱਗਦਾ ਹੈ। ਕਿਹੜੀ ਜਲਵਾਯੂ ਸਭ ਤੋਂ ਢੁੱਕਵੀਂ ਹੈ?",
+        "stem": "ਕੋਪੇਨ ਵਰਗੀਕਰਨ ਵਿੱਚ ਗਰਮ-ਖੰਡੀ ਜਲਵਾਯੂ ਦੇ ਸਭ ਤੋਂ ਠੰਢੇ ਮਹੀਨੇ ਦਾ ਔਸਤ ਤਾਪਮਾਨ ਘੱਟੋ-ਘੱਟ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
         "options": [
-          "ਭੂ-ਮੱਧੀ",
-          "ਸਟੈੱਪੀ ਜਾਂ ਅਰਧ-ਸੁੱਕੀ",
-          "ਬਰਫ਼-ਢੱਕੀ",
-          "ਨਮੀ ਵਾਲੀ ਉਪ-ਉੱਸ਼ਣ"
+          "0°C",
+          "18°C",
+          "10°C",
+          "30°C"
         ],
-        "explanation": "ਸਟੈੱਪੀ ਜਲਵਾਯੂ ਮਾਰੂਥਲ ਅਤੇ ਵੱਧ ਮੀਂਹ ਵਾਲੇ ਘਾਹ-ਮੈਦਾਨ ਜਾਂ ਜੰਗਲਾਂ ਵਿਚਕਾਰ ਅਰਧ-ਸੁੱਕਾ ਸੰਕ੍ਰਮਣ ਖੇਤਰ ਬਣਾਉਂਦੀ ਹੈ।"
+        "explanation": "ਗਰਮ-ਖੰਡੀ ਜਲਵਾਯੂ ਨੂੰ ਵੱਡੇ ਅੱਖਰ A ਨਾਲ ਦਿਖਾਇਆ ਜਾਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q018",
     "cpId": "WGE-001-CP013",
-    "objective": "southern-hemisphere-midlatitude-climates",
+    "objective": "polar-climate-limit",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-013"
@@ -724,41 +724,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Why are some Northern Hemisphere climate belts more strongly continental than their Southern Hemisphere counterparts?",
+        "stem": "In polar climates, the average temperature of the warmest month is below:",
         "options": [
-          "The Northern Hemisphere has more extensive high-latitude land areas",
-          "The Southern Hemisphere has no prevailing westerlies",
-          "The Northern Hemisphere receives more solar energy each year",
-          "The Southern Hemisphere has no deserts"
+          "10°C",
+          "18°C",
+          "25°C",
+          "30°C"
         ],
-        "explanation": "Large land areas across northern mid-latitudes allow stronger seasonal heating and cooling contrasts than the ocean-dominated south."
+        "explanation": "For this reason trees do not grow there. Köppen divided polar climates into tundra and ice cap."
       },
       "hi": {
-        "stem": "कुछ उत्तरी गोलार्धीय जलवायु पेटियाँ दक्षिणी गोलार्ध की तुलना में अधिक महाद्वीपीय क्यों हैं?",
+        "stem": "ध्रुवीय जलवायु में सबसे गर्म महीने का औसत तापमान किससे कम रहता है?",
         "options": [
-          "उत्तरी गोलार्ध में उच्च अक्षांशों पर विस्तृत स्थलभाग अधिक हैं",
-          "दक्षिणी गोलार्ध में पछुआ पवनें नहीं चलतीं",
-          "उत्तरी गोलार्ध को हर वर्ष अधिक सौर ऊर्जा मिलती है",
-          "दक्षिणी गोलार्ध में मरुस्थल नहीं हैं"
+          "10°C",
+          "18°C",
+          "25°C",
+          "30°C"
         ],
-        "explanation": "उत्तरी मध्य अक्षांशों में बड़े स्थलभाग गर्मी-सर्दी के तापांतर को बढ़ाते हैं; दक्षिणी मध्य अक्षांशों में महासागर का प्रभाव अधिक है।"
+        "explanation": "इसी कारण वहाँ वृक्ष नहीं उगते। कोपेन ने ध्रुवीय जलवायु को टुंड्रा और हिमटोपी में बाँटा।"
       },
       "pa": {
-        "stem": "ਕੁਝ ਉੱਤਰੀ ਗੋਲਾਰਧੀ ਜਲਵਾਯੂ ਪੱਟੀਆਂ ਦੱਖਣੀ ਗੋਲਾਰਧ ਨਾਲੋਂ ਵੱਧ ਮਹਾਂਦੀਪੀ ਕਿਉਂ ਹਨ?",
+        "stem": "ਧਰੁਵੀ ਜਲਵਾਯੂ ਵਿੱਚ ਸਭ ਤੋਂ ਗਰਮ ਮਹੀਨੇ ਦਾ ਔਸਤ ਤਾਪਮਾਨ ਕਿਸ ਤੋਂ ਘੱਟ ਰਹਿੰਦਾ ਹੈ?",
         "options": [
-          "ਉੱਤਰੀ ਗੋਲਾਰਧ ਵਿੱਚ ਉੱਚੇ ਅਕਸ਼ਾਂਸ਼ਾਂ ਉੱਤੇ ਵੱਡੇ ਧਰਤੀ-ਖੇਤਰ ਹਨ",
-          "ਦੱਖਣੀ ਗੋਲਾਰਧ ਵਿੱਚ ਪੱਛਮੀ ਹਵਾਵਾਂ ਨਹੀਂ ਚਲਦੀਆਂ",
-          "ਉੱਤਰੀ ਗੋਲਾਰਧ ਨੂੰ ਹਰ ਸਾਲ ਵੱਧ ਸੂਰਜੀ ਊਰਜਾ ਮਿਲਦੀ ਹੈ",
-          "ਦੱਖਣੀ ਗੋਲਾਰਧ ਵਿੱਚ ਮਾਰੂਥਲ ਨਹੀਂ ਹਨ"
+          "10°C",
+          "18°C",
+          "25°C",
+          "30°C"
         ],
-        "explanation": "ਉੱਤਰੀ ਮੱਧ ਅਕਸ਼ਾਂਸ਼ਾਂ ਦੇ ਵੱਡੇ ਧਰਤੀ-ਖੇਤਰ ਗਰਮੀ-ਸਰਦੀ ਦਾ ਤਾਪ-ਫ਼ਰਕ ਵਧਾਉਂਦੇ ਹਨ; ਦੱਖਣੀ ਮੱਧ ਅਕਸ਼ਾਂਸ਼ਾਂ ਵਿੱਚ ਸਮੁੰਦਰ ਦਾ ਅਸਰ ਵੱਧ ਹੈ।"
+        "explanation": "ਇਸੇ ਕਾਰਨ ਉੱਥੇ ਰੁੱਖ ਨਹੀਂ ਉੱਗਦੇ। ਕੋਪੇਨ ਨੇ ਧਰੁਵੀ ਜਲਵਾਯੂ ਨੂੰ ਟੁੰਡਰਾ ਅਤੇ ਬਰਫ਼-ਟੋਪੀ ਵਿੱਚ ਵੰਡਿਆ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q019",
     "cpId": "WGE-001-CP013",
-    "objective": "warm-current-coastal-climate",
+    "objective": "mediterranean-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-013"
@@ -766,41 +766,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "A warm ocean current flows past a mid-latitude coast. Which effect is most likely compared with a similar coast beside a cold current?",
+        "stem": "Consider the following statements:\nI. Central Chile has a Mediterranean climate.\nII. The Mediterranean climate has heavy rain in summer.\nIII. This climate is found mainly between 30° and 45° latitude.\nHow many of the above statements are correct?",
         "options": [
-          "Cooler, drier air in all seasons",
-          "More frequent sea ice",
-          "Milder coastal temperatures and greater atmospheric moisture",
-          "A permanent shift to desert climate"
+          "Only one",
+          "All three",
+          "Only two",
+          "None"
         ],
-        "explanation": "Warm currents can moderate nearby coastal temperatures and increase moisture available to the atmosphere, though local winds also matter."
+        "explanation": "Statement II is wrong. Summers are dry in the Mediterranean climate."
       },
       "hi": {
-        "stem": "मध्य अक्षांश के तट के पास गर्म महासागरीय धारा बहती है। ठंडी धारा वाले समान तट की तुलना में कौन-सा प्रभाव अधिक संभावित है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. मध्य चिली में भूमध्यसागरीय जलवायु है।\nII. भूमध्यसागरीय जलवायु में ग्रीष्म ऋतु में भारी वर्षा होती है।\nIII. यह जलवायु मुख्य रूप से 30° से 45° अक्षांशों के बीच पाई जाती है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "हर ऋतु में ठंडी और शुष्क वायु",
-          "समुद्री हिम का अधिक जमाव",
-          "तटीय तापमान अधिक मृदु और वायुमंडल में नमी अधिक",
-          "स्थायी रूप से मरुस्थलीय जलवायु बनना"
+          "केवल एक",
+          "तीनों",
+          "केवल दो",
+          "कोई नहीं"
         ],
-        "explanation": "गर्म धाराएँ पास के तटों का तापमान संतुलित कर सकती हैं और वायुमंडल के लिए नमी बढ़ा सकती हैं, हालांकि स्थानीय पवनें भी असर डालती हैं।"
+        "explanation": "कथन II गलत है। भूमध्यसागरीय जलवायु में ग्रीष्म ऋतु शुष्क होती है।"
       },
       "pa": {
-        "stem": "ਮੱਧ ਅਕਸ਼ਾਂਸ਼ੀ ਤੱਟ ਦੇ ਕੋਲ ਗਰਮ ਸਮੁੰਦਰੀ ਧਾਰਾ ਵਗਦੀ ਹੈ। ਠੰਡੀ ਧਾਰਾ ਵਾਲੇ ਇਸੇ ਤਰ੍ਹਾਂ ਦੇ ਤੱਟ ਨਾਲੋਂ ਕਿਹੜਾ ਅਸਰ ਵੱਧ ਸੰਭਾਵੀ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਕੇਂਦਰੀ ਚਿਲੀ ਵਿੱਚ ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ ਹੈ।\nII. ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ ਵਿੱਚ ਗਰਮੀਆਂ ਵਿੱਚ ਭਾਰੀ ਮੀਂਹ ਪੈਂਦਾ ਹੈ।\nIII. ਇਹ ਜਲਵਾਯੂ ਮੁੱਖ ਤੌਰ ’ਤੇ 30° ਤੋਂ 45° ਅਕਸ਼ਾਂਸ਼ਾਂ ਵਿਚਕਾਰ ਮਿਲਦਾ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਹਰ ਰੁੱਤ ਵਿੱਚ ਠੰਡੀ ਤੇ ਸੁੱਕੀ ਹਵਾ",
-          "ਸਮੁੰਦਰੀ ਬਰਫ਼ ਵੱਧ ਜਮਣਾ",
-          "ਤੱਟੀ ਤਾਪਮਾਨ ਹਲਕਾ ਅਤੇ ਵਾਯੂਮੰਡਲ ਵਿੱਚ ਨਮੀ ਵੱਧ",
-          "ਪੱਕੀ ਮਾਰੂਥਲੀ ਜਲਵਾਯੂ ਬਣਨਾ"
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਗਰਮ ਧਾਰਾਵਾਂ ਨੇੜਲੇ ਤੱਟਾਂ ਦਾ ਤਾਪਮਾਨ ਸੰਤੁਲਿਤ ਕਰ ਸਕਦੀਆਂ ਹਨ ਅਤੇ ਵਾਯੂਮੰਡਲ ਲਈ ਨਮੀ ਵਧਾ ਸਕਦੀਆਂ ਹਨ, ਹਾਲਾਂਕਿ ਸਥਾਨਕ ਹਵਾਵਾਂ ਵੀ ਅਸਰ ਕਰਦੀਆਂ ਹਨ।"
+        "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ ਵਿੱਚ ਗਰਮੀਆਂ ਖੁਸ਼ਕ ਹੁੰਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q020",
     "cpId": "WGE-001-CP013",
-    "objective": "climate-weather-distinction",
+    "objective": "equatorial-rain-season",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-013"
@@ -808,41 +808,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A climate region is identified from long-term averages and patterns of:",
+        "stem": "When does rain fall in the equatorial climate region?",
         "options": [
-          "Temperature and precipitation",
-          "One day’s wind direction",
-          "A single cyclone track",
-          "The tides on one date"
+          "Throughout the year",
+          "Only in winter",
+          "Only in summer",
+          "Once in several years"
         ],
-        "explanation": "Climate describes long-term patterns in atmospheric conditions; a single day or storm cannot define a climate region."
+        "explanation": "There is no dry season. The yearly total is usually above 200 cm."
       },
       "hi": {
-        "stem": "किसी जलवायु क्षेत्र की पहचान दीर्घकालीन औसत और किन प्रतिरूपों से होती है?",
+        "stem": "भूमध्यरेखीय जलवायु क्षेत्र में वर्षा कब होती है?",
         "options": [
-          "तापमान और वर्षण",
-          "एक दिन की पवन दिशा",
-          "एक चक्रवात का मार्ग",
-          "किसी एक तारीख का ज्वार"
+          "वर्ष भर",
+          "केवल शीत ऋतु में",
+          "केवल ग्रीष्म ऋतु में",
+          "कई वर्षों में एक बार"
         ],
-        "explanation": "जलवायु वायुमंडलीय दशाओं के दीर्घकालीन प्रतिरूप बताती है; एक दिन या एक तूफान से जलवायु क्षेत्र तय नहीं होता।"
+        "explanation": "यहाँ कोई शुष्क ऋतु नहीं होती। वार्षिक वर्षा आमतौर पर 200 सें.मी. से अधिक होती है।"
       },
       "pa": {
-        "stem": "ਕਿਸੇ ਜਲਵਾਯੂ ਖੇਤਰ ਦੀ ਪਛਾਣ ਲੰਬੇ ਸਮੇਂ ਦੇ ਔਸਤ ਅਤੇ ਕਿਹੜੇ ਰੂਪਾਂ ਨਾਲ ਹੁੰਦੀ ਹੈ?",
+        "stem": "ਭੂ-ਮੱਧ ਰੇਖੀ ਜਲਵਾਯੂ ਖੇਤਰ ਵਿੱਚ ਮੀਂਹ ਕਦੋਂ ਪੈਂਦਾ ਹੈ?",
         "options": [
-          "ਤਾਪਮਾਨ ਅਤੇ ਵਰਖਾ",
-          "ਇੱਕ ਦਿਨ ਦੀ ਹਵਾ ਦੀ ਦਿਸ਼ਾ",
-          "ਇੱਕ ਚੱਕਰਵਾਤ ਦਾ ਰਸਤਾ",
-          "ਕਿਸੇ ਇੱਕ ਮਿਤੀ ਦਾ ਜਵਾਰ"
+          "ਸਾਰਾ ਸਾਲ",
+          "ਸਿਰਫ਼ ਸਰਦੀਆਂ ਵਿੱਚ",
+          "ਸਿਰਫ਼ ਗਰਮੀਆਂ ਵਿੱਚ",
+          "ਕਈ ਸਾਲਾਂ ਵਿੱਚ ਇੱਕ ਵਾਰ"
         ],
-        "explanation": "ਜਲਵਾਯੂ ਵਾਯੂਮੰਡਲੀ ਹਾਲਤਾਂ ਦੇ ਲੰਬੇ ਸਮੇਂ ਦੇ ਰੂਪ ਦੱਸਦੀ ਹੈ; ਇੱਕ ਦਿਨ ਜਾਂ ਇੱਕ ਤੂਫ਼ਾਨ ਨਾਲ ਜਲਵਾਯੂ ਖੇਤਰ ਤੈਅ ਨਹੀਂ ਹੁੰਦਾ।"
+        "explanation": "ਇੱਥੇ ਕੋਈ ਖੁਸ਼ਕ ਰੁੱਤ ਨਹੀਂ ਹੁੰਦੀ। ਸਾਲਾਨਾ ਮੀਂਹ ਆਮ ਤੌਰ ’ਤੇ 200 ਸੈਂਟੀਮੀਟਰ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q021",
     "cpId": "WGE-001-CP013",
-    "objective": "tundra-climate-vegetation",
+    "objective": "australia-monsoon",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-013"
@@ -850,41 +850,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which vegetation is best adapted to tundra climate?",
+        "stem": "Which part of Australia has a tropical monsoon climate?",
         "options": [
-          "Tall evergreen broadleaf forest",
-          "Low-growing mosses, lichens and dwarf shrubs",
-          "Dense tropical lianas",
-          "Tall grasses with scattered acacia trees"
+          "Southern coast",
+          "Northern coast",
+          "Central desert",
+          "Tasmania"
         ],
-        "explanation": "A short growing season, cold temperatures and often frozen subsoil favour low-growing tundra vegetation."
+        "explanation": "Darwin gets most of its rain from November to April."
       },
       "hi": {
-        "stem": "टुंड्रा जलवायु में कौन-सी वनस्पति सबसे अधिक अनुकूल है?",
+        "stem": "ऑस्ट्रेलिया के किस भाग में उष्णकटिबंधीय मानसूनी जलवायु है?",
         "options": [
-          "ऊँचा सदाबहार चौड़ी पत्ती वाला वन",
-          "कम ऊँचाई वाली काई, लाइकेन और बौनी झाड़ियाँ",
-          "घनी उष्णकटिबंधीय लताएँ",
-          "बबूल के विरल पेड़ों वाली ऊँची घास"
+          "दक्षिणी तट",
+          "उत्तरी तट",
+          "मध्य मरुस्थल",
+          "तस्मानिया"
         ],
-        "explanation": "छोटी बढ़वार ऋतु, कम तापमान और प्रायः जमी अधोमृदा टुंड्रा की कम ऊँचाई वाली वनस्पति के अनुकूल हैं।"
+        "explanation": "डार्विन में अधिकांश वर्षा नवंबर से अप्रैल के बीच होती है।"
       },
       "pa": {
-        "stem": "ਟੁੰਡਰਾ ਜਲਵਾਯੂ ਵਿੱਚ ਕਿਹੜੀ ਬਨਸਪਤੀ ਸਭ ਤੋਂ ਵੱਧ ਅਨੁਕੂਲ ਹੈ?",
+        "stem": "ਆਸਟਰੇਲੀਆ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਵਿੱਚ ਗਰਮ-ਖੰਡੀ ਮਾਨਸੂਨੀ ਜਲਵਾਯੂ ਹੈ?",
         "options": [
-          "ਉੱਚਾ ਸਦਾ-ਹਰਾ ਚੌੜੇ ਪੱਤਿਆਂ ਵਾਲਾ ਜੰਗਲ",
-          "ਨੀਵੀਂ ਕਾਈ, ਲਾਇਕਨ ਅਤੇ ਬੌਣੀਆਂ ਝਾੜੀਆਂ",
-          "ਘਣੀਆਂ ਗਰਮ-ਖੰਡੀ ਵੇਲਾਂ",
-          "ਛਿੱਟੇ ਬਬੂਲਾਂ ਵਾਲੀ ਉੱਚੀ ਘਾਹ"
+          "ਦੱਖਣੀ ਤੱਟ",
+          "ਉੱਤਰੀ ਤੱਟ",
+          "ਕੇਂਦਰੀ ਮਾਰੂਥਲ",
+          "ਤਸਮਾਨੀਆ"
         ],
-        "explanation": "ਛੋਟੀ ਵਧਣ-ਰੁੱਤ, ਘੱਟ ਤਾਪਮਾਨ ਅਤੇ ਅਕਸਰ ਜੰਮੀ ਹੋਈ ਹੇਠਲੀ ਮਿੱਟੀ ਟੁੰਡਰਾ ਦੀ ਨੀਵੀਂ ਬਨਸਪਤੀ ਲਈ ਢੁੱਕਵੀਂ ਹੈ।"
+        "explanation": "ਡਾਰਵਿਨ ਵਿੱਚ ਬਹੁਤਾ ਮੀਂਹ ਨਵੰਬਰ ਤੋਂ ਅਪ੍ਰੈਲ ਵਿਚਕਾਰ ਪੈਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q022",
     "cpId": "WGE-001-CP013",
-    "objective": "humid-subtropical-location",
+    "objective": "sahel-region",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-013"
@@ -892,41 +892,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which region is a typical example of a humid subtropical climate?",
+        "stem": "The semi-arid belt along the southern edge of the Sahara is called the:",
         "options": [
-          "The southeastern United States and eastern China",
-          "The Sahara and Namib deserts",
-          "Interior Antarctica",
-          "The central Amazon Basin"
+          "Sahel",
+          "Pampas",
+          "Outback",
+          "Atacama"
         ],
-        "explanation": "Humid subtropical climates commonly occur on the eastern sides of continents in the subtropics, including these regions."
+        "explanation": "It often faces drought and the spread of the desert."
       },
       "hi": {
-        "stem": "आर्द्र उपोष्णकटिबंधीय जलवायु का सामान्य उदाहरण कौन-सा क्षेत्र है?",
+        "stem": "सहारा के दक्षिणी किनारे की अर्ध-शुष्क पट्टी को क्या कहते हैं?",
         "options": [
-          "दक्षिण-पूर्वी संयुक्त राज्य और पूर्वी चीन",
-          "सहारा और नामीब मरुस्थल",
-          "अंटार्कटिका का भीतरी भाग",
-          "मध्य अमेज़न बेसिन"
+          "साहेल",
+          "पम्पास",
+          "आउटबैक",
+          "अटाकामा"
         ],
-        "explanation": "आर्द्र उपोष्णकटिबंधीय जलवायु उपोष्ण अक्षांशों में महाद्वीपों के पूर्वी भागों पर मिलती है; ये इसके उदाहरण हैं।"
+        "explanation": "यहाँ प्रायः सूखा और मरुस्थल का फैलाव होता है।"
       },
       "pa": {
-        "stem": "ਨਮੀ ਵਾਲੀ ਉਪ-ਉੱਸ਼ਣ ਜਲਵਾਯੂ ਦਾ ਆਮ ਉਦਾਹਰਨ ਕਿਹੜਾ ਖੇਤਰ ਹੈ?",
+        "stem": "ਸਹਾਰਾ ਦੇ ਦੱਖਣੀ ਕਿਨਾਰੇ ਦੀ ਅਰਧ-ਖੁਸ਼ਕ ਪੱਟੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਦੱਖਣ-ਪੂਰਬੀ ਸੰਯੁਕਤ ਰਾਜ ਅਤੇ ਪੂਰਬੀ ਚੀਨ",
-          "ਸਹਾਰਾ ਅਤੇ ਨਾਮੀਬ ਮਾਰੂਥਲ",
-          "ਅੰਟਾਰਕਟਿਕਾ ਦਾ ਅੰਦਰੂਨੀ ਹਿੱਸਾ",
-          "ਮੱਧ ਐਮਾਜ਼ਨ ਬੇਸਿਨ"
+          "ਸਾਹੇਲ",
+          "ਪੰਪਾਸ",
+          "ਆਊਟਬੈਕ",
+          "ਅਟਾਕਾਮਾ"
         ],
-        "explanation": "ਨਮੀ ਵਾਲੀ ਉਪ-ਉੱਸ਼ਣ ਜਲਵਾਯੂ ਉਪ-ਉੱਸ਼ਣ ਅਕਸ਼ਾਂਸ਼ਾਂ ਵਿੱਚ ਮਹਾਂਦੀਪਾਂ ਦੇ ਪੂਰਬੀ ਹਿੱਸਿਆਂ ਉੱਤੇ ਮਿਲਦੀ ਹੈ; ਇਹ ਇਸ ਦੇ ਉਦਾਹਰਨ ਹਨ।"
+        "explanation": "ਇੱਥੇ ਅਕਸਰ ਸੋਕਾ ਪੈਂਦਾ ਹੈ ਅਤੇ ਮਾਰੂਥਲ ਫੈਲਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q023",
     "cpId": "WGE-001-CP013",
-    "objective": "climate-latitude-altitude",
+    "objective": "climate-data-city",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-013"
@@ -934,41 +934,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A tropical city at high elevation is much cooler than a nearby lowland city. Which conclusion is sound?",
+        "stem": "A city has an average temperature of about 27°C in every month and rain throughout the year. Which city could it be?",
         "options": [
-          "Altitude can modify the temperature pattern expected from latitude alone",
-          "A warm ocean current can fully cancel the effect of elevation",
-          "The city must lie farther from the equator than the lowland",
-          "High elevation increases the angle of incoming sunlight"
+          "Singapore",
+          "Cairo",
+          "Moscow",
+          "London"
         ],
-        "explanation": "Latitude is a major control, but altitude lowers temperature and can create a distinct highland climate within the tropics."
+        "explanation": "Singapore lies very close to the Equator."
       },
       "hi": {
-        "stem": "ऊँचाई पर स्थित उष्णकटिबंधीय नगर पास के मैदानी नगर से बहुत ठंडा है। कौन-सा निष्कर्ष सही है?",
+        "stem": "एक शहर में हर महीने औसत तापमान लगभग 27°C रहता है और वर्ष भर वर्षा होती है। यह कौन-सा शहर हो सकता है?",
         "options": [
-          "ऊँचाई अक्षांश से मिलने वाले तापमान प्रतिरूप को बदल सकती है",
-          "गर्म महासागरीय धारा ऊँचाई के प्रभाव को पूरी तरह समाप्त कर देती है",
-          "पर्वतीय नगर मैदानी नगर से भूमध्य रेखा के अधिक दूर ही होगा",
-          "अधिक ऊँचाई पर आने वाली सूर्य-किरणों का कोण बढ़ जाता है"
+          "सिंगापुर",
+          "काहिरा",
+          "मॉस्को",
+          "लंदन"
         ],
-        "explanation": "अक्षांश जलवायु का बड़ा नियंत्रक है, लेकिन ऊँचाई तापमान घटाती है और उष्णकटिबंध में अलग पर्वतीय जलवायु बना सकती है।"
+        "explanation": "सिंगापुर भूमध्य रेखा के बहुत पास है।"
       },
       "pa": {
-        "stem": "ਉੱਚਾਈ ਉੱਤੇ ਵੱਸਿਆ ਗਰਮ-ਖੰਡੀ ਸ਼ਹਿਰ ਨੇੜਲੇ ਮੈਦਾਨੀ ਸ਼ਹਿਰ ਨਾਲੋਂ ਕਾਫ਼ੀ ਠੰਡਾ ਹੈ। ਕਿਹੜਾ ਨਤੀਜਾ ਸਹੀ ਹੈ?",
+        "stem": "ਇੱਕ ਸ਼ਹਿਰ ਵਿੱਚ ਹਰ ਮਹੀਨੇ ਔਸਤ ਤਾਪਮਾਨ ਲਗਭਗ 27°C ਰਹਿੰਦਾ ਹੈ ਅਤੇ ਸਾਰਾ ਸਾਲ ਮੀਂਹ ਪੈਂਦਾ ਹੈ। ਇਹ ਕਿਹੜਾ ਸ਼ਹਿਰ ਹੋ ਸਕਦਾ ਹੈ?",
         "options": [
-          "ਉਚਾਈ ਅਕਸ਼ਾਂਸ਼ ਤੋਂ ਉਮੀਦ ਕੀਤੇ ਤਾਪਮਾਨ ਰੂਪ ਨੂੰ ਬਦਲ ਸਕਦੀ ਹੈ",
-          "ਗਰਮ ਸਮੁੰਦਰੀ ਧਾਰਾ ਉਚਾਈ ਦੇ ਅਸਰ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਖਤਮ ਕਰ ਦਿੰਦੀ ਹੈ",
-          "ਪਹਾੜੀ ਸ਼ਹਿਰ ਮੈਦਾਨੀ ਸ਼ਹਿਰ ਨਾਲੋਂ ਭੂ-ਮੱਧ ਰੇਖਾ ਤੋਂ ਦੂਰ ਹੀ ਹੋਵੇਗਾ",
-          "ਵੱਧ ਉਚਾਈ ਉੱਤੇ ਆਉਣ ਵਾਲੀਆਂ ਸੂਰਜੀ ਕਿਰਨਾਂ ਦਾ ਕੋਣ ਵਧ ਜਾਂਦਾ ਹੈ"
+          "ਸਿੰਗਾਪੁਰ",
+          "ਕਾਹਿਰਾ",
+          "ਮਾਸਕੋ",
+          "ਲੰਡਨ"
         ],
-        "explanation": "ਅਕਸ਼ਾਂਸ਼ ਜਲਵਾਯੂ ਦਾ ਵੱਡਾ ਨਿਯੰਤਰਕ ਹੈ, ਪਰ ਉਚਾਈ ਤਾਪਮਾਨ ਘਟਾਉਂਦੀ ਹੈ ਅਤੇ ਗਰਮ-ਖੰਡੀ ਖੇਤਰ ਵਿੱਚ ਵੱਖਰੀ ਪਹਾੜੀ ਜਲਵਾਯੂ ਬਣਾ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਸਿੰਗਾਪੁਰ ਭੂ-ਮੱਧ ਰੇਖਾ ਦੇ ਬਹੁਤ ਨੇੜੇ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP013-Q024",
     "cpId": "WGE-001-CP013",
-    "objective": "climate-maritime-continental-comparison",
+    "objective": "thornthwaite-basis",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-013"
@@ -976,34 +976,34 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Two locations have similar latitude. One is on a west coast under oceanic westerlies; the other is deep inland. Which contrast is most likely?",
+        "stem": "Thornthwaite's 1948 classification of climate is based mainly on:",
         "options": [
-          "The inland site has the smaller annual temperature range",
-          "The coast has milder temperatures and a smaller annual range",
-          "The coast must be drier in every season",
-          "Both must have identical precipitation"
+          "Wind speed",
+          "Potential evapotranspiration",
+          "Height above sea level",
+          "Type of rock"
         ],
-        "explanation": "Ocean influence moderates seasonal temperature extremes, while inland locations commonly have larger annual temperature ranges."
+        "explanation": "It compares the water that could evaporate with the rain received."
       },
       "hi": {
-        "stem": "दो स्थान समान अक्षांश पर हैं। एक पछुआ समुद्री पवनों वाले पश्चिमी तट पर है और दूसरा बहुत भीतर। कौन-सा अंतर अधिक संभावित है?",
+        "stem": "थॉर्नथ्वेट का 1948 का जलवायु वर्गीकरण मुख्य रूप से किस पर आधारित है?",
         "options": [
-          "भीतरी स्थान का सालाना तापांतर कम होगा",
-          "तट पर तापमान अधिक मृदु और सालाना तापांतर कम होगा",
-          "तट हर ऋतु में अधिक शुष्क होगा",
-          "दोनों में वर्षा बिल्कुल समान होगी"
+          "पवन की गति",
+          "संभाव्य वाष्पोत्सर्जन",
+          "समुद्र तल से ऊँचाई",
+          "चट्टान का प्रकार"
         ],
-        "explanation": "महासागर का प्रभाव ऋतुजन्य ताप-चरम को कम करता है, जबकि अंतर्देशीय स्थानों में सालाना तापांतर अक्सर अधिक होता है।"
+        "explanation": "यह वाष्प बन सकने वाले जल की तुलना प्राप्त वर्षा से करता है।"
       },
       "pa": {
-        "stem": "ਦੋ ਥਾਵਾਂ ਇੱਕੋ ਅਕਸ਼ਾਂਸ਼ ਉੱਤੇ ਹਨ। ਇੱਕ ਸਮੁੰਦਰੀ ਪੱਛਮੀ ਹਵਾਵਾਂ ਵਾਲੇ ਪੱਛਮੀ ਤੱਟ ਉੱਤੇ ਹੈ ਅਤੇ ਦੂਜੀ ਕਾਫ਼ੀ ਅੰਦਰ ਹੈ। ਕਿਹੜਾ ਫ਼ਰਕ ਵੱਧ ਸੰਭਾਵੀ ਹੈ?",
+        "stem": "ਥੌਰਨਥਵੇਟ ਦਾ 1948 ਦਾ ਜਲਵਾਯੂ ਵਰਗੀਕਰਨ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਸ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ?",
         "options": [
-          "ਅੰਦਰੂਨੀ ਥਾਂ ਦਾ ਸਾਲਾਨਾ ਤਾਪ-ਫ਼ਰਕ ਘੱਟ ਹੋਵੇਗਾ",
-          "ਤੱਟ ਉੱਤੇ ਤਾਪਮਾਨ ਹਲਕਾ ਅਤੇ ਸਾਲਾਨਾ ਤਾਪ-ਫ਼ਰਕ ਘੱਟ ਹੋਵੇਗਾ",
-          "ਤੱਟ ਹਰ ਰੁੱਤ ਵਿੱਚ ਵੱਧ ਸੁੱਕਾ ਹੋਵੇਗਾ",
-          "ਦੋਵਾਂ ਵਿੱਚ ਮੀਂਹ ਬਿਲਕੁਲ ਇਕੋ ਜਿਹਾ ਹੋਵੇਗਾ"
+          "ਹਵਾ ਦੀ ਰਫ਼ਤਾਰ",
+          "ਜ਼ਮੀਨ ਅਤੇ ਪੌਦਿਆਂ ਤੋਂ ਸੰਭਵ ਵਾਸ਼ਪੀਕਰਨ",
+          "ਸਮੁੰਦਰ ਤਲ ਤੋਂ ਉਚਾਈ",
+          "ਚੱਟਾਨ ਦੀ ਕਿਸਮ"
         ],
-        "explanation": "ਸਮੁੰਦਰ ਦਾ ਅਸਰ ਰੁੱਤੀ ਤਾਪ-ਚਰਮ ਘਟਾਉਂਦਾ ਹੈ, ਜਦਕਿ ਅੰਦਰੂਨੀ ਥਾਵਾਂ ਉੱਤੇ ਸਾਲਾਨਾ ਤਾਪ-ਫ਼ਰਕ ਅਕਸਰ ਵੱਧ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਵਾਸ਼ਪ ਬਣ ਸਕਣ ਵਾਲੇ ਪਾਣੀ ਦੀ ਤੁਲਨਾ ਪਏ ਮੀਂਹ ਨਾਲ ਕਰਦਾ ਹੈ।"
       }
     }
   }

@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP011-Q001",
     "cpId": "WGE-001-CP011",
-    "objective": "humidity-meaning",
+    "objective": "absolute-humidity",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-011"
@@ -10,41 +10,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which component of air determines its humidity?",
+        "stem": "The mass of water vapour present in a unit volume of air is called:",
         "options": [
-          "Water vapour",
-          "Oxygen",
-          "Cloud droplets only",
-          "Liquid rain at the surface"
+          "Absolute humidity",
+          "Relative humidity",
+          "Dew point",
+          "Condensation"
         ],
-        "explanation": "Humidity describes atmospheric water vapour. Relative humidity compares the actual amount with the amount needed for saturation at that temperature."
+        "explanation": "It is usually given in grams per cubic metre of air."
       },
       "hi": {
-        "stem": "वायु में किस घटक की मात्रा उसकी आर्द्रता बताती है?",
+        "stem": "हवा के प्रति इकाई आयतन में मौजूद जलवाष्प की मात्रा को क्या कहते हैं?",
         "options": [
-          "जलवाष्प",
-          "ऑक्सीजन",
-          "केवल बादल की बूँदें",
-          "धरातल पर तरल वर्षा"
+          "निरपेक्ष आर्द्रता",
+          "सापेक्ष आर्द्रता",
+          "ओसांक",
+          "संघनन"
         ],
-        "explanation": "आर्द्रता वायु में जलवाष्प की मात्रा बताती है। सापेक्ष आर्द्रता वास्तविक मात्रा की उसी तापमान पर संतृप्ति हेतु आवश्यक मात्रा से तुलना करती है।"
+        "explanation": "इसे आमतौर पर ग्राम प्रति घन मीटर में बताया जाता है।"
       },
       "pa": {
-        "stem": "ਹਵਾ ਵਿੱਚ ਕਿਹੜੇ ਹਿੱਸੇ ਦੀ ਮਾਤਰਾ ਇਸ ਦੀ ਨਮੀ ਦੱਸਦੀ ਹੈ?",
+        "stem": "ਹਵਾ ਦੀ ਇੱਕ ਇਕਾਈ ਆਇਤਨ ਵਿੱਚ ਮੌਜੂਦ ਜਲ-ਵਾਸ਼ਪ ਦੀ ਮਾਤਰਾ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਪਾਣੀ ਦੀ ਭਾਫ਼",
-          "ਆਕਸੀਜਨ",
-          "ਸਿਰਫ਼ ਬੱਦਲਾਂ ਦੀਆਂ ਬੂੰਦਾਂ",
-          "ਸਤਹ ਉੱਤੇ ਤਰਲ ਮੀਂਹ"
+          "ਨਿਰਪੇਖ ਨਮੀ",
+          "ਸਾਪੇਖ ਨਮੀ",
+          "ਤ੍ਰੇਲ ਅੰਕ",
+          "ਸੰਘਣਨ"
         ],
-        "explanation": "ਨਮੀ ਹਵਾ ਵਿੱਚ ਪਾਣੀ ਦੀ ਭਾਫ਼ ਦੀ ਮਾਤਰਾ ਦੱਸਦੀ ਹੈ। ਸਾਪੇਖ ਨਮੀ ਅਸਲ ਮਾਤਰਾ ਦੀ ਉਸ ਤਾਪਮਾਨ ਉੱਤੇ ਸੰਤ੍ਰਿਪਤੀ ਲਈ ਲੋੜੀਂਦੀ ਮਾਤਰਾ ਨਾਲ ਤੁਲਨਾ ਕਰਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਆਮ ਤੌਰ ’ਤੇ ਗ੍ਰਾਮ ਪ੍ਰਤੀ ਘਣ ਮੀਟਰ ਵਿੱਚ ਦੱਸੀ ਜਾਂਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q002",
     "cpId": "WGE-001-CP011",
-    "objective": "relative-humidity",
+    "objective": "saturated-relative-humidity",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-011"
@@ -52,39 +52,207 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "As air cools without losing water vapour, what happens to its relative humidity?",
+        "stem": "What is the relative humidity of saturated air?",
         "options": [
-          "It rises",
-          "It falls",
-          "It remains zero",
-          "It changes into atmospheric pressure"
+          "100%",
+          "75%",
+          "50%",
+          "0%"
         ],
-        "explanation": "Cooler air requires less water vapour for saturation. If the actual content is unchanged, relative humidity rises as the air cools."
+        "explanation": "Saturated air holds all the water vapour it can hold at that temperature."
       },
       "hi": {
-        "stem": "जलवाष्प की मात्रा घटे बिना वायु ठंडी हो, तो उसकी सापेक्ष आर्द्रता पर क्या प्रभाव पड़ता है?",
+        "stem": "संतृप्त वायु की सापेक्ष आर्द्रता कितनी होती है?",
         "options": [
-          "बढ़ेगी",
-          "घटेगी",
-          "शून्य रहेगी",
-          "वायुदाब में बदल जाएगी"
+          "100%",
+          "75%",
+          "50%",
+          "0%"
         ],
-        "explanation": "ठंडी वायु को संतृप्त होने के लिए कम जलवाष्प चाहिए। वास्तविक मात्रा स्थिर रहने पर वायु ठंडी होने से सापेक्ष आर्द्रता बढ़ती है।"
+        "explanation": "संतृप्त वायु में उस तापमान पर अधिकतम संभव जलवाष्प होती है।"
       },
       "pa": {
-        "stem": "ਪਾਣੀ ਦੀ ਭਾਫ਼ ਘਟੇ ਬਿਨਾਂ ਹਵਾ ਠੰਢੀ ਹੋਵੇ, ਤਾਂ ਇਸ ਦੀ ਸਾਪੇਖ ਨਮੀ ਉੱਤੇ ਕੀ ਅਸਰ ਪੈਂਦਾ ਹੈ?",
+        "stem": "ਸੰਤ੍ਰਿਪਤ ਹਵਾ ਦੀ ਸਾਪੇਖ ਨਮੀ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
         "options": [
-          "ਵਧੇਗੀ",
-          "ਘਟੇਗੀ",
-          "ਸਿਫ਼ਰ ਰਹੇਗੀ",
-          "ਹਵਾ ਦੇ ਦਬਾਅ ਵਿੱਚ ਬਦਲ ਜਾਵੇਗੀ"
+          "100%",
+          "75%",
+          "50%",
+          "0%"
         ],
-        "explanation": "ਠੰਢੀ ਹਵਾ ਨੂੰ ਸੰਤ੍ਰਿਪਤ ਹੋਣ ਲਈ ਘੱਟ ਭਾਫ਼ ਚਾਹੀਦੀ ਹੈ। ਅਸਲ ਮਾਤਰਾ ਇੱਕੋ ਰਹਿਣ ਉੱਤੇ ਹਵਾ ਠੰਢੀ ਹੋਣ ਨਾਲ ਸਾਪੇਖ ਨਮੀ ਵਧਦੀ ਹੈ।"
+        "explanation": "ਸੰਤ੍ਰਿਪਤ ਹਵਾ ਵਿੱਚ ਉਸ ਤਾਪਮਾਨ ਉੱਤੇ ਵੱਧ ਤੋਂ ਵੱਧ ਜਲ-ਵਾਸ਼ਪ ਹੁੰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q003",
+    "cpId": "WGE-001-CP011",
+    "objective": "relative-humidity-unit",
+    "difficulty": "Easy",
+    "sourceIds": [
+      "WGE-ATM-011"
+    ],
+    "correctIndex": 0,
+    "locales": {
+      "en": {
+        "stem": "Relative humidity is expressed in:",
+        "options": [
+          "Per cent",
+          "Grams",
+          "Millibars",
+          "Degrees Celsius"
+        ],
+        "explanation": "It compares the water vapour in the air with the most the air could hold at that temperature."
+      },
+      "hi": {
+        "stem": "सापेक्ष आर्द्रता किसमें व्यक्त की जाती है?",
+        "options": [
+          "प्रतिशत",
+          "ग्राम",
+          "मिलीबार",
+          "डिग्री सेल्सियस"
+        ],
+        "explanation": "यह हवा में मौजूद जलवाष्प की तुलना उस तापमान पर अधिकतम संभव जलवाष्प से करती है।"
+      },
+      "pa": {
+        "stem": "ਸਾਪੇਖ ਨਮੀ ਕਿਸ ਵਿੱਚ ਦੱਸੀ ਜਾਂਦੀ ਹੈ?",
+        "options": [
+          "ਪ੍ਰਤੀਸ਼ਤ",
+          "ਗ੍ਰਾਮ",
+          "ਮਿਲੀਬਾਰ",
+          "ਡਿਗਰੀ ਸੈਲਸੀਅਸ"
+        ],
+        "explanation": "ਇਹ ਹਵਾ ਵਿਚਲੇ ਜਲ-ਵਾਸ਼ਪ ਦੀ ਤੁਲਨਾ ਉਸ ਤਾਪਮਾਨ ਉੱਤੇ ਵੱਧ ਤੋਂ ਵੱਧ ਸੰਭਵ ਜਲ-ਵਾਸ਼ਪ ਨਾਲ ਕਰਦੀ ਹੈ।"
+      }
+    }
+  },
+  {
+    "id": "WGE-001-CP011-Q004",
+    "cpId": "WGE-001-CP011",
+    "objective": "hail",
+    "difficulty": "Easy",
+    "sourceIds": [
+      "WGE-ATM-011"
+    ],
+    "correctIndex": 0,
+    "locales": {
+      "en": {
+        "stem": "Precipitation that falls as hard, round balls of ice is called:",
+        "options": [
+          "Hail",
+          "Sleet",
+          "Drizzle",
+          "Snow"
+        ],
+        "explanation": "Strong rising air inside a storm cloud carries the drops up again and again, and they freeze in layers."
+      },
+      "hi": {
+        "stem": "बर्फ के कठोर गोल टुकड़ों के रूप में होने वाले वर्षण को क्या कहते हैं?",
+        "options": [
+          "ओलावृष्टि",
+          "सहिम वर्षा",
+          "फुहार",
+          "हिमपात"
+        ],
+        "explanation": "तूफ़ानी बादल में ऊपर उठती तेज़ हवा बूँदों को बार-बार ऊपर ले जाती है और वे परतों में जम जाती हैं।"
+      },
+      "pa": {
+        "stem": "ਬਰਫ਼ ਦੇ ਸਖ਼ਤ ਅਤੇ ਗੋਲ ਟੁਕੜਿਆਂ ਦੇ ਡਿੱਗਣ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "options": [
+          "ਗੜੇਮਾਰ",
+          "ਬਰਫ਼ ਮਿਲਿਆ ਮੀਂਹ",
+          "ਕਿਣਮਿਣ",
+          "ਬਰਫ਼ਬਾਰੀ"
+        ],
+        "explanation": "ਤੂਫ਼ਾਨੀ ਬੱਦਲ ਅੰਦਰ ਉੱਪਰ ਚੜ੍ਹਦੀ ਤੇਜ਼ ਹਵਾ ਬੂੰਦਾਂ ਨੂੰ ਵਾਰ-ਵਾਰ ਉੱਪਰ ਲੈ ਜਾਂਦੀ ਹੈ ਅਤੇ ਉਹ ਪਰਤਾਂ ਵਿੱਚ ਜੰਮ ਜਾਂਦੀਆਂ ਹਨ।"
+      }
+    }
+  },
+  {
+    "id": "WGE-001-CP011-Q005",
+    "cpId": "WGE-001-CP011",
+    "objective": "temperature-relative-humidity",
+    "difficulty": "Medium",
+    "sourceIds": [
+      "WGE-ATM-011"
+    ],
+    "correctIndex": 0,
+    "locales": {
+      "en": {
+        "stem": "If the temperature of air rises but its water vapour stays the same, its relative humidity will:",
+        "options": [
+          "Decrease",
+          "Increase",
+          "Remain the same",
+          "Become 100%"
+        ],
+        "explanation": "Warm air can hold more water vapour, so the same amount is a smaller share."
+      },
+      "hi": {
+        "stem": "यदि हवा का तापमान बढ़े पर जलवाष्प की मात्रा समान रहे, तो उसकी सापेक्ष आर्द्रता:",
+        "options": [
+          "घटेगी",
+          "बढ़ेगी",
+          "समान रहेगी",
+          "100% हो जाएगी"
+        ],
+        "explanation": "गर्म हवा अधिक जलवाष्प धारण कर सकती है, इसलिए वही मात्रा अब छोटा हिस्सा होती है।"
+      },
+      "pa": {
+        "stem": "ਜੇ ਹਵਾ ਦਾ ਤਾਪਮਾਨ ਵਧੇ ਪਰ ਜਲ-ਵਾਸ਼ਪ ਦੀ ਮਾਤਰਾ ਓਨੀ ਹੀ ਰਹੇ, ਤਾਂ ਉਸ ਦੀ ਸਾਪੇਖ ਨਮੀ:",
+        "options": [
+          "ਘਟੇਗੀ",
+          "ਵਧੇਗੀ",
+          "ਓਨੀ ਹੀ ਰਹੇਗੀ",
+          "100% ਹੋ ਜਾਵੇਗੀ"
+        ],
+        "explanation": "ਗਰਮ ਹਵਾ ਵੱਧ ਜਲ-ਵਾਸ਼ਪ ਰੱਖ ਸਕਦੀ ਹੈ, ਇਸ ਲਈ ਓਨੀ ਹੀ ਮਾਤਰਾ ਹੁਣ ਛੋਟਾ ਹਿੱਸਾ ਬਣਦੀ ਹੈ।"
+      }
+    }
+  },
+  {
+    "id": "WGE-001-CP011-Q006",
+    "cpId": "WGE-001-CP011",
+    "objective": "saturated-air",
+    "difficulty": "Easy",
+    "sourceIds": [
+      "WGE-ATM-011"
+    ],
+    "correctIndex": 0,
+    "locales": {
+      "en": {
+        "stem": "Air that cannot hold any more water vapour at a given temperature is called:",
+        "options": [
+          "Saturated air",
+          "Dry air",
+          "Stable air",
+          "Polar air"
+        ],
+        "explanation": "If saturated air is cooled further, some of its water vapour turns into water drops."
+      },
+      "hi": {
+        "stem": "जो हवा किसी तापमान पर और अधिक जलवाष्प धारण नहीं कर सकती, उसे क्या कहते हैं?",
+        "options": [
+          "संतृप्त वायु",
+          "शुष्क वायु",
+          "स्थिर वायु",
+          "ध्रुवीय वायु"
+        ],
+        "explanation": "संतृप्त वायु को और ठंडा करने पर कुछ जलवाष्प पानी की बूँदों में बदल जाती है।"
+      },
+      "pa": {
+        "stem": "ਜਿਹੜੀ ਹਵਾ ਕਿਸੇ ਤਾਪਮਾਨ ਉੱਤੇ ਹੋਰ ਜਲ-ਵਾਸ਼ਪ ਨਹੀਂ ਰੱਖ ਸਕਦੀ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "options": [
+          "ਸੰਤ੍ਰਿਪਤ ਹਵਾ",
+          "ਖੁਸ਼ਕ ਹਵਾ",
+          "ਸਥਿਰ ਹਵਾ",
+          "ਧਰੁਵੀ ਹਵਾ"
+        ],
+        "explanation": "ਸੰਤ੍ਰਿਪਤ ਹਵਾ ਹੋਰ ਠੰਢੀ ਹੋਣ ਉੱਤੇ ਕੁਝ ਜਲ-ਵਾਸ਼ਪ ਪਾਣੀ ਦੀਆਂ ਬੂੰਦਾਂ ਵਿੱਚ ਬਦਲ ਜਾਂਦਾ ਹੈ।"
+      }
+    }
+  },
+  {
+    "id": "WGE-001-CP011-Q007",
     "cpId": "WGE-001-CP011",
     "objective": "condensation-nuclei",
     "difficulty": "Easy",
@@ -94,209 +262,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "What role do tiny airborne particles play in cloud formation?",
+        "stem": "In clouds, water vapour condenses around tiny particles of dust, smoke and salt. These particles are called:",
         "options": [
           "Condensation nuclei",
-          "Pressure centres",
-          "Wind vanes",
-          "Heat sources"
+          "Ozone molecules",
+          "Hailstones",
+          "Ice sheets"
         ],
-        "explanation": "Water vapour can condense on suitable particles in the air. Dust and sea-salt aerosols commonly provide such nuclei."
+        "explanation": "Salt particles from the sea are very good at attracting water vapour."
       },
       "hi": {
-        "stem": "बादल बनने में वायु के सूक्ष्म कण क्या भूमिका निभाते हैं?",
+        "stem": "बादलों में जलवाष्प धूल, धुएँ और नमक के सूक्ष्म कणों पर संघनित होती है। इन कणों को क्या कहते हैं?",
         "options": [
           "संघनन केंद्रक",
-          "दाब केंद्र",
-          "पवनदर्शी",
-          "ऊष्मा स्रोत"
+          "ओज़ोन अणु",
+          "ओले",
+          "हिम चादर"
         ],
-        "explanation": "जलवाष्प वायु के उपयुक्त कणों पर संघनित हो सकती है। धूल और समुद्री लवण के सूक्ष्म कण ऐसे केंद्रक प्रदान करते हैं।"
+        "explanation": "समुद्री नमक के कण जलवाष्प को बहुत अच्छी तरह आकर्षित करते हैं।"
       },
       "pa": {
-        "stem": "ਬੱਦਲ ਬਣਨ ਵਿੱਚ ਹਵਾ ਦੇ ਬਹੁਤ ਛੋਟੇ ਕਣ ਕੀ ਭੂਮਿਕਾ ਨਿਭਾਉਂਦੇ ਹਨ?",
+        "stem": "ਬੱਦਲਾਂ ਵਿੱਚ ਜਲ-ਵਾਸ਼ਪ ਧੂੜ, ਧੂੰਏਂ ਅਤੇ ਲੂਣ ਦੇ ਬਰੀਕ ਕਣਾਂ ਦੁਆਲੇ ਪਾਣੀ ਬਣਦਾ ਹੈ। ਇਹਨਾਂ ਕਣਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
           "ਸੰਘਣਨ ਕੇਂਦਰਕ",
-          "ਦਬਾਅ ਕੇਂਦਰ",
-          "ਹਵਾ-ਦਿਸ਼ਾ ਸੂਚਕ",
-          "ਗਰਮੀ ਦੇ ਸਰੋਤ"
+          "ਓਜ਼ੋਨ ਅਣੂ",
+          "ਗੜੇ",
+          "ਬਰਫ਼ ਦੀ ਚਾਦਰ"
         ],
-        "explanation": "ਪਾਣੀ ਦੀ ਭਾਫ਼ ਹਵਾ ਦੇ ਢੁੱਕਵੇਂ ਕਣਾਂ ਉੱਤੇ ਸੰਘਣੀ ਹੋ ਸਕਦੀ ਹੈ। ਧੂੜ ਅਤੇ ਸਮੁੰਦਰੀ ਲੂਣ ਦੇ ਬਾਰੀਕ ਕਣ ਅਜਿਹੇ ਕੇਂਦਰਕ ਦਿੰਦੇ ਹਨ।"
-      }
-    }
-  },
-  {
-    "id": "WGE-001-CP011-Q004",
-    "cpId": "WGE-001-CP011",
-    "objective": "relative-humidity-100",
-    "difficulty": "Easy",
-    "sourceIds": [
-      "WGE-ATM-011"
-    ],
-    "correctIndex": 0,
-    "locales": {
-      "en": {
-        "stem": "At 100% relative humidity, air at that temperature is:",
-        "options": [
-          "Saturated",
-          "Completely free of water vapour",
-          "At its lowest possible pressure",
-          "Guaranteed to produce heavy rain"
-        ],
-        "explanation": "Saturation means the air holds the maximum water vapour possible at that temperature. It does not by itself guarantee rain; lifting and cloud processes also matter."
-      },
-      "hi": {
-        "stem": "100% सापेक्ष आर्द्रता पर वायु उस तापमान पर कैसी होती है?",
-        "options": [
-          "संतृप्त",
-          "जलवाष्प से पूरी तरह मुक्त",
-          "न्यूनतम संभव दाब पर",
-          "निश्चित रूप से भारी वर्षा वाली"
-        ],
-        "explanation": "संतृप्ति का अर्थ है कि उस तापमान पर वायु में अधिकतम संभव जलवाष्प है। केवल इससे भारी वर्षा निश्चित नहीं होती; बादल बनने और वायु उठने की स्थितियाँ भी जरूरी हैं।"
-      },
-      "pa": {
-        "stem": "100% ਸਾਪੇਖ ਨਮੀ ਉੱਤੇ ਉਸ ਤਾਪਮਾਨ ਵਾਲੀ ਹਵਾ ਕਿਹੋ ਜਿਹੀ ਹੁੰਦੀ ਹੈ?",
-        "options": [
-          "ਸੰਤ੍ਰਿਪਤ",
-          "ਪਾਣੀ ਦੀ ਭਾਫ਼ ਤੋਂ ਪੂਰੀ ਤਰ੍ਹਾਂ ਖਾਲੀ",
-          "ਸਭ ਤੋਂ ਘੱਟ ਸੰਭਵ ਦਬਾਅ ਉੱਤੇ",
-          "ਪੱਕਾ ਭਾਰੀ ਮੀਂਹ ਪਾਉਣ ਵਾਲੀ"
-        ],
-        "explanation": "ਸੰਤ੍ਰਿਪਤੀ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਉਸ ਤਾਪਮਾਨ ਉੱਤੇ ਹਵਾ ਵਿੱਚ ਵੱਧ ਤੋਂ ਵੱਧ ਸੰਭਵ ਭਾਫ਼ ਹੈ। ਸਿਰਫ਼ ਇਸ ਨਾਲ ਭਾਰੀ ਮੀਂਹ ਪੱਕਾ ਨਹੀਂ ਹੁੰਦਾ; ਬੱਦਲ ਬਣਨ ਅਤੇ ਹਵਾ ਚੜ੍ਹਨ ਦੀਆਂ ਹਾਲਤਾਂ ਵੀ ਲੋੜੀਂਦੀਆਂ ਹਨ।"
-      }
-    }
-  },
-  {
-    "id": "WGE-001-CP011-Q005",
-    "cpId": "WGE-001-CP011",
-    "objective": "dew-point",
-    "difficulty": "Medium",
-    "sourceIds": [
-      "WGE-ATM-011"
-    ],
-    "correctIndex": 0,
-    "locales": {
-      "en": {
-        "stem": "When air cools at constant pressure to its dew point, it reaches:",
-        "options": [
-          "Saturated",
-          "Completely dry",
-          "A region of low pressure",
-          "An isobar"
-        ],
-        "explanation": "At the dew point, the air reaches saturation for its existing water-vapour content. Further cooling can lead to condensation."
-      },
-      "hi": {
-        "stem": "स्थिर दाब पर वायु ओसांक तक ठंडी हो, तो वह किस अवस्था में पहुँचती है?",
-        "options": [
-          "संतृप्त",
-          "पूर्णतः शुष्क",
-          "निम्नदाब क्षेत्र",
-          "समदाब रेखा"
-        ],
-        "explanation": "ओसांक पर वायु में मौजूद जलवाष्प की मात्रा के लिए वह संतृप्त हो जाती है। और ठंडा होने पर संघनन हो सकता है।"
-      },
-      "pa": {
-        "stem": "ਇੱਕੋ ਦਬਾਅ ਉੱਤੇ ਹਵਾ ਓਸ-ਬਿੰਦੂ ਤੱਕ ਠੰਢੀ ਹੋਵੇ, ਤਾਂ ਇਹ ਕਿਸ ਹਾਲਤ ਵਿੱਚ ਪਹੁੰਚਦੀ ਹੈ?",
-        "options": [
-          "ਸੰਤ੍ਰਿਪਤ",
-          "ਪੂਰੀ ਤਰ੍ਹਾਂ ਖੁਸ਼ਕ",
-          "ਘੱਟ ਦਬਾਅ ਵਾਲਾ ਖੇਤਰ",
-          "ਸਮਦਾਬ ਰੇਖਾ"
-        ],
-        "explanation": "ਤ੍ਰੇਲ-ਬਿੰਦੂ ਉੱਤੇ ਹਵਾ ਵਿੱਚ ਮੌਜੂਦ ਭਾਫ਼ ਦੀ ਮਾਤਰਾ ਅਨੁਸਾਰ ਹਵਾ ਸੰਤ੍ਰਿਪਤ ਹੋ ਜਾਂਦੀ ਹੈ। ਹੋਰ ਠੰਢੀ ਹੋਣ ਨਾਲ ਸੰਘਣਨ ਹੋ ਸਕਦਾ ਹੈ।"
-      }
-    }
-  },
-  {
-    "id": "WGE-001-CP011-Q006",
-    "cpId": "WGE-001-CP011",
-    "objective": "dew-surface",
-    "difficulty": "Easy",
-    "sourceIds": [
-      "WGE-ATM-011"
-    ],
-    "correctIndex": 0,
-    "locales": {
-      "en": {
-        "stem": "To what temperature must a surface cool for dew to begin forming on it?",
-        "options": [
-          "Dew point",
-          "Boiling point",
-          "Freezing level of the upper troposphere",
-          "Daily maximum temperature"
-        ],
-        "explanation": "A surface cools the adjacent air to its dew point, allowing condensation as liquid droplets. If the surface is below freezing, frost may form instead."
-      },
-      "hi": {
-        "stem": "किस तापमान तक ठंडी होने पर सतह पर ओस बनने लगती है?",
-        "options": [
-          "जब सतह ओसांक तक या उससे नीचे ठंडी हो",
-          "जब सतह जलांक तक गर्म हो",
-          "जब ऊपरी क्षोभमंडल की हिमांक रेखा ऊपर हो",
-          "जब दैनिक अधिकतम तापमान हो"
-        ],
-        "explanation": "सतह पास की वायु को ओसांक तक ठंडा कर देती है और जल की बूँदें संघनित होती हैं। सतह हिमांक से नीचे हो तो पाला बन सकता है।"
-      },
-      "pa": {
-        "stem": "ਸਤਹ ਕਿਹੜੇ ਤਾਪਮਾਨ ਤੱਕ ਠੰਢੀ ਹੋਵੇ ਤਾਂ ਇਸ ਉੱਤੇ ਤ੍ਰੇਲ ਬਣਨ ਲੱਗਦੀ ਹੈ?",
-        "options": [
-          "ਜਦੋਂ ਸਤਹ ਤ੍ਰੇਲ-ਬਿੰਦੂ ਤੱਕ ਜਾਂ ਇਸ ਤੋਂ ਹੇਠਾਂ ਠੰਢੀ ਹੋਵੇ",
-          "ਜਦੋਂ ਸਤਹ ਉਬਾਲ ਦਰਜੇ ਤੱਕ ਗਰਮ ਹੋਵੇ",
-          "ਜਦੋਂ ਉੱਪਰਲੇ ਖੋਭ ਮੰਡਲ ਦੀ ਬਰਫ਼-ਰੇਖਾ ਉੱਪਰ ਹੋਵੇ",
-          "ਜਦੋਂ ਰੋਜ਼ਾਨਾ ਵੱਧ ਤੋਂ ਵੱਧ ਤਾਪਮਾਨ ਹੋਵੇ"
-        ],
-        "explanation": "ਸਤਹ ਨੇੜਲੀ ਹਵਾ ਨੂੰ ਤ੍ਰੇਲ-ਬਿੰਦੂ ਤੱਕ ਠੰਢਾ ਕਰਦੀ ਹੈ ਅਤੇ ਪਾਣੀ ਦੀਆਂ ਬੂੰਦਾਂ ਸੰਘਣੀਆਂ ਹੁੰਦੀਆਂ ਹਨ। ਸਤਹ ਜੰਮਣ ਦੇ ਤਾਪਮਾਨ ਤੋਂ ਹੇਠਾਂ ਹੋਵੇ ਤਾਂ ਪਾਲਾ ਬਣ ਸਕਦਾ ਹੈ।"
-      }
-    }
-  },
-  {
-    "id": "WGE-001-CP011-Q007",
-    "cpId": "WGE-001-CP011",
-    "objective": "frost",
-    "difficulty": "Easy",
-    "sourceIds": [
-      "WGE-ATM-011"
-    ],
-    "correctIndex": 0,
-    "locales": {
-      "en": {
-        "stem": "Frost forms when water vapour changes directly into ice on a surface below freezing. This change is:",
-        "options": [
-          "Deposition",
-          "Evaporation",
-          "Melting",
-          "Advection"
-        ],
-        "explanation": "Deposition changes water vapour directly into ice without first becoming liquid. Frost commonly forms on sufficiently cold surfaces."
-      },
-      "hi": {
-        "stem": "हिमांक से नीचे सतह पर जलवाष्प सीधे बर्फ बन जाए, तो इस प्रक्रिया को क्या कहते हैं?",
-        "options": [
-          "निक्षेपण",
-          "वाष्पीकरण",
-          "गलन",
-          "अभिवहन"
-        ],
-        "explanation": "निक्षेपण में जलवाष्प बिना तरल बने सीधे बर्फ बनती है। पर्याप्त ठंडी सतह पर पाला बन सकता है।"
-      },
-      "pa": {
-        "stem": "ਜੰਮਣ ਦੇ ਤਾਪਮਾਨ ਤੋਂ ਹੇਠਾਂ ਸਤਹ ਉੱਤੇ ਪਾਣੀ ਦੀ ਭਾਫ਼ ਸਿੱਧੀ ਬਰਫ਼ ਬਣੇ, ਤਾਂ ਇਸ ਪ੍ਰਕਿਰਿਆ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
-        "options": [
-          "ਨਿਖੇਪਣ",
-          "ਵਾਸ਼ਪੀਕਰਨ",
-          "ਪਿਘਲਣਾ",
-          "ਅਭਿਵਹਨ"
-        ],
-        "explanation": "ਨਿਖੇਪਣ ਵਿੱਚ ਪਾਣੀ ਦੀ ਭਾਫ਼ ਤਰਲ ਬਣੇ ਬਿਨਾਂ ਸਿੱਧੀ ਬਰਫ਼ ਬਣਦੀ ਹੈ। ਕਾਫ਼ੀ ਠੰਢੀ ਸਤਹ ਉੱਤੇ ਪਾਲਾ ਬਣ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਸਮੁੰਦਰੀ ਲੂਣ ਦੇ ਕਣ ਜਲ-ਵਾਸ਼ਪ ਨੂੰ ਬਹੁਤ ਚੰਗੀ ਤਰ੍ਹਾਂ ਖਿੱਚਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q008",
     "cpId": "WGE-001-CP011",
-    "objective": "fog-versus-cloud",
+    "objective": "sleet",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-011"
@@ -304,41 +304,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "What is the defining feature of fog?",
+        "stem": "Rain mixed with frozen or partly melted snow is called:",
         "options": [
-          "Forms at or very near the ground",
-          "Forms only above mountain summits",
-          "Consists only of falling rain",
-          "Occurs only in deserts"
+          "Sleet",
+          "Dew",
+          "Fog",
+          "Drizzle"
         ],
-        "explanation": "Fog consists of tiny water droplets or ice crystals suspended near the surface. It reduces visibility at ground level."
+        "explanation": "It forms when drops or snowflakes pass through layers of air above and below freezing point."
       },
       "hi": {
-        "stem": "कोहरे की पहचान करने वाली मुख्य विशेषता क्या है?",
+        "stem": "जमी हुई या आधी पिघली बर्फ के साथ मिली वर्षा को क्या कहते हैं?",
         "options": [
-          "धरातल पर या उसके बहुत पास बना बादल",
-          "केवल पर्वत शिखर के ऊपर बना बादल",
-          "केवल गिरती वर्षा से बना पदार्थ",
-          "केवल मरुस्थल में होने वाली घटना"
+          "सहिम वर्षा",
+          "ओस",
+          "कोहरा",
+          "फुहार"
         ],
-        "explanation": "कोहरे में सतह के पास जल की सूक्ष्म बूँदें या बर्फ के कण निलंबित रहते हैं। इससे धरातल के पास दृश्यता घटती है।"
+        "explanation": "यह तब बनती है जब बूँदें या हिमकण हिमांक से ऊपर और नीचे के तापमान वाली वायु परतों से गुज़रते हैं।"
       },
       "pa": {
-        "stem": "ਧੁੰਦ ਦੀ ਪਛਾਣ ਕਰਾਉਣ ਵਾਲੀ ਮੁੱਖ ਵਿਸ਼ੇਸ਼ਤਾ ਕੀ ਹੈ?",
+        "stem": "ਜੰਮੀ ਹੋਈ ਜਾਂ ਅੱਧ-ਪਿਘਲੀ ਬਰਫ਼ ਨਾਲ ਰਲੇ ਮੀਂਹ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਧਰਤੀ ਉੱਤੇ ਜਾਂ ਇਸ ਦੇ ਬਹੁਤ ਨੇੜੇ ਬਣਿਆ ਬੱਦਲ",
-          "ਸਿਰਫ਼ ਪਹਾੜੀ ਚੋਟੀਆਂ ਉੱਤੇ ਬਣਿਆ ਬੱਦਲ",
-          "ਸਿਰਫ਼ ਡਿੱਗਦੇ ਮੀਂਹ ਤੋਂ ਬਣਿਆ ਪਦਾਰਥ",
-          "ਸਿਰਫ਼ ਰੇਗਿਸਤਾਨਾਂ ਵਿੱਚ ਹੋਣ ਵਾਲੀ ਘਟਨਾ"
+          "ਬਰਫ਼ ਮਿਲਿਆ ਮੀਂਹ (ਸਲੀਟ)",
+          "ਤ੍ਰੇਲ",
+          "ਧੁੰਦ",
+          "ਕਿਣਮਿਣ"
         ],
-        "explanation": "ਧੁੰਦ ਵਿੱਚ ਧਰਤੀ ਨੇੜੇ ਪਾਣੀ ਦੀਆਂ ਬਾਰੀਕ ਬੂੰਦਾਂ ਜਾਂ ਬਰਫ਼ ਦੇ ਕਣ ਹਵਾ ਵਿੱਚ ਟਿਕੇ ਰਹਿੰਦੇ ਹਨ। ਇਸ ਨਾਲ ਸਤਹ ਉੱਤੇ ਦਿਸਣ ਦੀ ਦੂਰੀ ਘਟ ਜਾਂਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਉਦੋਂ ਬਣਦਾ ਹੈ ਜਦੋਂ ਬੂੰਦਾਂ ਜਾਂ ਬਰਫ਼ ਦੇ ਕਣ ਜੰਮਣ ਅੰਕ ਤੋਂ ਉੱਪਰ ਅਤੇ ਹੇਠਾਂ ਤਾਪਮਾਨ ਵਾਲੀਆਂ ਹਵਾ ਦੀਆਂ ਪਰਤਾਂ ਵਿੱਚੋਂ ਲੰਘਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q009",
     "cpId": "WGE-001-CP011",
-    "objective": "cloud-upward-lift",
+    "objective": "high-cloud",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-011"
@@ -346,41 +346,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "When rising moist air cools to its dew point, what process begins?",
+        "stem": "Which of the following is a high cloud?",
         "options": [
-          "Condensation",
-          "Evaporation from cloud droplets",
-          "Surface conduction",
-          "Pressure-gradient acceleration"
+          "Cirrostratus",
+          "Altostratus",
+          "Stratocumulus",
+          "Nimbostratus"
         ],
-        "explanation": "Rising air expands in lower pressure and cools. When it reaches saturation, water vapour condenses and clouds can form."
+        "explanation": "High clouds form above about 6,000 m. Their names begin with 'cirro'."
       },
       "hi": {
-        "stem": "ऊपर उठती नम वायु ओसांक तक ठंडी हो, तो कौन-सी प्रक्रिया शुरू होती है?",
+        "stem": "निम्नलिखित में से कौन-सा उच्च बादल है?",
         "options": [
-          "संघनन",
-          "बादल की बूँदों का वाष्पीकरण",
-          "धरातलीय चालन",
-          "दाब-प्रवणता से त्वरण"
+          "पक्षाभ-स्तरी (सिरोस्ट्रेटस)",
+          "मध्य-स्तरी (आल्टोस्ट्रेटस)",
+          "स्तरी-कपासी (स्ट्रेटोक्यूम्यूलस)",
+          "वर्षा-स्तरी (निंबोस्ट्रेटस)"
         ],
-        "explanation": "ऊपर उठती वायु कम दाब में फैलकर ठंडी होती है। संतृप्ति पर जलवाष्प संघनित होकर बादल बना सकती है।"
+        "explanation": "उच्च बादल लगभग 6,000 मीटर से ऊपर बनते हैं। इनके अंग्रेज़ी नाम 'सिरो' से शुरू होते हैं।"
       },
       "pa": {
-        "stem": "ਉੱਪਰ ਚੜ੍ਹਦੀ ਨਮੀ ਵਾਲੀ ਹਵਾ ਓਸ-ਬਿੰਦੂ ਤੱਕ ਠੰਢੀ ਹੋਵੇ, ਤਾਂ ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਉੱਚਾ ਬੱਦਲ ਹੈ?",
         "options": [
-          "ਸੰਘਣਨ",
-          "ਬੱਦਲਾਂ ਦੀਆਂ ਬੂੰਦਾਂ ਦਾ ਵਾਸ਼ਪੀਕਰਨ",
-          "ਸਤਹੀ ਚਾਲਨ",
-          "ਦਬਾਅ-ਢਲਾਣ ਨਾਲ ਤੇਜ਼ੀ"
+          "ਸਿਰੋਸਟਰੇਟਸ",
+          "ਆਲਟੋਸਟਰੇਟਸ",
+          "ਸਟਰੇਟੋਕਿਊਮੁਲਸ",
+          "ਨਿੰਬੋਸਟਰੇਟਸ"
         ],
-        "explanation": "ਉੱਪਰ ਚੜ੍ਹਦੀ ਹਵਾ ਘੱਟ ਦਬਾਅ ਵਿੱਚ ਫੈਲ ਕੇ ਠੰਢੀ ਹੁੰਦੀ ਹੈ। ਸੰਤ੍ਰਿਪਤੀ ਉੱਤੇ ਪਾਣੀ ਦੀ ਭਾਫ਼ ਸੰਘਣੀ ਹੋ ਕੇ ਬੱਦਲ ਬਣਾ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਉੱਚੇ ਬੱਦਲ ਲਗਭਗ 6,000 ਮੀਟਰ ਤੋਂ ਉੱਪਰ ਬਣਦੇ ਹਨ। ਇਹਨਾਂ ਦੇ ਨਾਂ 'ਸਿਰੋ' ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q010",
     "cpId": "WGE-001-CP011",
-    "objective": "convectional-rain",
+    "objective": "drizzle",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-011"
@@ -388,41 +388,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Intense surface heating causes warm, moist air to rise and produce showers. This is:",
+        "stem": "Light rain made of very fine drops, less than 0.5 mm across, is called:",
         "options": [
-          "Convectional rainfall",
-          "Orographic rainfall",
-          "Frontal rainfall",
-          "Drizzle from advection fog"
+          "Drizzle",
+          "Hail",
+          "Sleet",
+          "Cloudburst"
         ],
-        "explanation": "Convection lifts air warmed from below. As the air cools and condenses, heavy local showers or thunderstorms can develop."
+        "explanation": "Drizzle usually falls from low, layered clouds."
       },
       "hi": {
-        "stem": "तेज धरातलीय ऊष्मन से गर्म नम वायु ऊपर उठती है और बौछारें देती है। यह कौन-सी वर्षा है?",
+        "stem": "0.5 मि.मी. से छोटी बहुत बारीक बूँदों वाली हल्की वर्षा को क्या कहते हैं?",
         "options": [
-          "संवहनीय वर्षा",
-          "पर्वतीय वर्षा",
-          "वाताग्री वर्षा",
-          "अभिवहन कोहरे की बूंदाबांदी"
+          "फुहार",
+          "ओलावृष्टि",
+          "सहिम वर्षा",
+          "बादल फटना"
         ],
-        "explanation": "संवहन में नीचे से गर्म हुई वायु ऊपर उठती है। ठंडी होकर संघनित होने पर तेज स्थानीय बौछारें या गरज वाले तूफान बन सकते हैं।"
+        "explanation": "फुहार आमतौर पर नीचे के परतदार बादलों से गिरती है।"
       },
       "pa": {
-        "stem": "ਤੇਜ਼ ਸਤਹੀ ਗਰਮੀ ਨਾਲ ਗਰਮ ਨਮੀ ਵਾਲੀ ਹਵਾ ਉੱਪਰ ਚੜ੍ਹਦੀ ਅਤੇ ਛਿੱਟੇ ਪਾਉਂਦੀ ਹੈ। ਇਹ ਕਿਹੜਾ ਮੀਂਹ ਹੈ?",
+        "stem": "0.5 ਮਿ.ਮੀ. ਤੋਂ ਛੋਟੀਆਂ ਬਹੁਤ ਬਰੀਕ ਬੂੰਦਾਂ ਵਾਲੇ ਹਲਕੇ ਮੀਂਹ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਸੰਵਹਨੀ ਮੀਂਹ",
-          "ਪਹਾੜੀ ਮੀਂਹ",
-          "ਵਾਤਾਗ੍ਰੀ ਮੀਂਹ",
-          "ਅਭਿਵਹਨੀ ਧੁੰਦ ਦੀ ਕਿਣਮਿਣ"
+          "ਕਿਣਮਿਣ",
+          "ਗੜੇਮਾਰ",
+          "ਬਰਫ਼ ਮਿਲਿਆ ਮੀਂਹ",
+          "ਬੱਦਲ ਫਟਣਾ"
         ],
-        "explanation": "ਸੰਵਹਨ ਵਿੱਚ ਹੇਠਾਂ ਤੋਂ ਗਰਮ ਹੋਈ ਹਵਾ ਉੱਪਰ ਚੜ੍ਹਦੀ ਹੈ। ਠੰਢੀ ਹੋ ਕੇ ਸੰਘਣੀ ਹੋਣ ਨਾਲ ਸਥਾਨਕ ਤੇਜ਼ ਛਿੱਟੇ ਜਾਂ ਗਰਜ-ਤੂਫ਼ਾਨ ਬਣ ਸਕਦੇ ਹਨ।"
+        "explanation": "ਕਿਣਮਿਣ ਆਮ ਤੌਰ ’ਤੇ ਨੀਵੇਂ ਪਰਤਦਾਰ ਬੱਦਲਾਂ ਤੋਂ ਹੁੰਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q011",
     "cpId": "WGE-001-CP011",
-    "objective": "orographic-rain",
+    "objective": "equatorial-convectional-rain",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-011"
@@ -430,41 +430,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Rain falling on a mountain’s windward slope is known as:",
+        "stem": "Which type of rainfall is most common in the equatorial region?",
         "options": [
-          "Orographic",
-          "Convectional",
-          "Frontal",
-          "Cyclonic-only"
+          "Convectional rainfall",
+          "Orographic rainfall",
+          "Frontal rainfall",
+          "Snowfall"
         ],
-        "explanation": "Relief forces moist air upwards, causing cooling and condensation. Descending air on the lee side often produces a rain shadow."
+        "explanation": "Strong heating makes moist air rise, so rain often falls in the afternoon."
       },
       "hi": {
-        "stem": "पर्वत की पवनमुखी ढाल पर होने वाली वर्षा को क्या कहते हैं?",
+        "stem": "भूमध्यरेखीय क्षेत्र में किस प्रकार की वर्षा सबसे अधिक होती है?",
         "options": [
-          "पर्वतीय",
-          "संवहनीय",
-          "वाताग्री",
-          "केवल चक्रवाती"
+          "संवहनीय वर्षा",
+          "पर्वतीय वर्षा",
+          "वाताग्री वर्षा",
+          "हिमपात"
         ],
-        "explanation": "स्थलरूप नम वायु को ऊपर उठाता है; वायु ठंडी होकर संघनित होती है। पवनविमुख ढाल पर उतरती हवा से वर्षाछाया बन सकती है।"
+        "explanation": "तेज़ गर्मी से नम हवा ऊपर उठती है, इसलिए वर्षा प्रायः दोपहर बाद होती है।"
       },
       "pa": {
-        "stem": "ਪਹਾੜ ਦੀ ਹਵਾ-ਮੁਖੀ ਢਲਾਣ ਉੱਤੇ ਪੈਣ ਵਾਲੇ ਮੀਂਹ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਭੂ-ਮੱਧ ਰੇਖੀ ਖੇਤਰ ਵਿੱਚ ਕਿਸ ਕਿਸਮ ਦੀ ਵਰਖਾ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ?",
         "options": [
-          "ਪਹਾੜੀ",
-          "ਸੰਵਹਨੀ",
-          "ਵਾਤਾਗ੍ਰੀ",
-          "ਸਿਰਫ਼ ਚੱਕਰਵਾਤੀ"
+          "ਸੰਵਹਿਣੀ ਵਰਖਾ",
+          "ਪਹਾੜੀ ਵਰਖਾ",
+          "ਵਾਤਾਗਰੀ ਵਰਖਾ",
+          "ਬਰਫ਼ਬਾਰੀ"
         ],
-        "explanation": "ਭੂ-ਰੂਪ ਨਮੀ ਵਾਲੀ ਹਵਾ ਨੂੰ ਉੱਪਰ ਚੜ੍ਹਾਉਂਦਾ ਹੈ; ਹਵਾ ਠੰਢੀ ਹੋ ਕੇ ਸੰਘਣੀ ਹੁੰਦੀ ਹੈ। ਦੂਜੇ ਪਾਸੇ ਹੇਠਾਂ ਉਤਰਦੀ ਹਵਾ ਨਾਲ ਵਰਖਾ-ਛਾਂ ਬਣ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਤੇਜ਼ ਗਰਮੀ ਨਾਲ ਨਮ ਹਵਾ ਉੱਪਰ ਉੱਠਦੀ ਹੈ, ਇਸ ਲਈ ਮੀਂਹ ਅਕਸਰ ਦੁਪਹਿਰ ਤੋਂ ਬਾਅਦ ਪੈਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q012",
     "cpId": "WGE-001-CP011",
-    "objective": "frontal-rain",
+    "objective": "mist-visibility",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-011"
@@ -472,41 +472,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which boundary between warm, moist air and colder, denser air can produce steady rain?",
+        "stem": "How does mist differ from fog?",
         "options": [
-          "A front",
-          "A low-pressure trough",
-          "A high-pressure ridge",
-          "A temperature inversion"
+          "Visibility in mist is more than 1 km",
+          "Mist forms only over deserts",
+          "Mist is made of ice only",
+          "Visibility in mist is less than in fog"
         ],
-        "explanation": "At a front, contrasting air masses meet. The lighter warm air is forced to rise over colder air, leading to cloud and precipitation."
+        "explanation": "In fog, visibility falls below 1 km."
       },
       "hi": {
-        "stem": "गर्म, नम वायु और ठंडी, सघन वायु के बीच कौन-सी सीमा लगातार वर्षा करा सकती है?",
+        "stem": "कुहासा कोहरे से किस प्रकार अलग है?",
         "options": [
-          "वाताग्र",
-          "निम्नदाब द्रोणी",
-          "उच्चदाब कटक",
-          "तापमान प्रतिलोमन"
+          "कुहासे में दृश्यता 1 कि.मी. से अधिक होती है",
+          "कुहासा केवल मरुस्थल में बनता है",
+          "कुहासा केवल बर्फ से बनता है",
+          "कुहासे में दृश्यता कोहरे से कम होती है"
         ],
-        "explanation": "वाताग्र पर भिन्न वायुराशियाँ मिलती हैं। हल्की गर्म वायु ठंडी वायु के ऊपर उठती है, जिससे बादल और वर्षा हो सकती है।"
+        "explanation": "कोहरे में दृश्यता 1 कि.मी. से कम हो जाती है।"
       },
       "pa": {
-        "stem": "ਗਰਮ, ਨਮੀ ਵਾਲੀ ਹਵਾ ਅਤੇ ਠੰਢੀ, ਸੰਘਣੀ ਹਵਾ ਵਿਚਕਾਰ ਕਿਹੜੀ ਹੱਦ ਲਗਾਤਾਰ ਮੀਂਹ ਲਿਆ ਸਕਦੀ ਹੈ?",
+        "stem": "ਹਲਕੀ ਧੁੰਦ (ਮਿਸਟ) ਸੰਘਣੀ ਧੁੰਦ ਤੋਂ ਕਿਵੇਂ ਵੱਖਰੀ ਹੈ?",
         "options": [
-          "ਮੋਰਚਾ",
-          "ਘੱਟ-ਦਬਾਅ ਵਾਲੀ ਦ੍ਰੋਣੀ",
-          "ਉੱਚ-ਦਬਾਅ ਵਾਲਾ ਕਟਕ",
-          "ਤਾਪਮਾਨ ਦਾ ਉਲਟਾਅ"
+          "ਇਸ ਵਿੱਚ 1 ਕਿ.ਮੀ. ਤੋਂ ਵੱਧ ਦੂਰ ਤੱਕ ਦਿਸਦਾ ਹੈ",
+          "ਇਹ ਸਿਰਫ਼ ਮਾਰੂਥਲ ਵਿੱਚ ਬਣਦੀ ਹੈ",
+          "ਇਹ ਸਿਰਫ਼ ਬਰਫ਼ ਤੋਂ ਬਣਦੀ ਹੈ",
+          "ਇਸ ਵਿੱਚ ਸੰਘਣੀ ਧੁੰਦ ਨਾਲੋਂ ਘੱਟ ਦਿਸਦਾ ਹੈ"
         ],
-        "explanation": "ਵਾਤਾਗ੍ਰ ਉੱਤੇ ਵੱਖ-ਵੱਖ ਹਵਾਈ ਪੁੰਜ ਮਿਲਦੇ ਹਨ। ਹਲਕੀ ਗਰਮ ਹਵਾ ਠੰਢੀ ਹਵਾ ਉੱਪਰ ਚੜ੍ਹਦੀ ਹੈ ਅਤੇ ਬੱਦਲ ਤੇ ਮੀਂਹ ਬਣ ਸਕਦੇ ਹਨ।"
+        "explanation": "ਸੰਘਣੀ ਧੁੰਦ ਵਿੱਚ 1 ਕਿ.ਮੀ. ਤੋਂ ਘੱਟ ਦੂਰ ਤੱਕ ਦਿਸਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q013",
     "cpId": "WGE-001-CP011",
-    "objective": "rain-shadow",
+    "objective": "humidity-statements",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-011"
@@ -514,41 +514,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A mountain receives heavy rain on its windward side while the leeward plateau is dry. The plateau lies in a:",
+        "stem": "Consider the following statements:\nI. Warm air can hold more water vapour than cold air.\nII. Cooling of moist air raises its relative humidity.\nWhich of the above statements is/are correct?",
         "options": [
-          "Rain shadow",
-          "Cyclone track",
-          "Coastal convergence zone",
-          "Permanent low-pressure belt"
+          "Both I and II",
+          "Only I",
+          "Only II",
+          "Neither I nor II"
         ],
-        "explanation": "Air loses moisture as it rises and rains on the windward side. Drier descending air on the lee side helps create a rain-shadow region."
+        "explanation": "Both statements are correct. When relative humidity reaches 100%, condensation can begin."
       },
       "hi": {
-        "stem": "पर्वत की पवनमुखी ढाल पर भारी वर्षा होती है, जबकि पवनविमुख पठार शुष्क है। पठार किस क्षेत्र में है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. गर्म हवा ठंडी हवा से अधिक जलवाष्प धारण कर सकती है।\nII. नम हवा के ठंडा होने पर उसकी सापेक्ष आर्द्रता बढ़ती है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
         "options": [
-          "वर्षाछाया",
-          "चक्रवात पथ",
-          "तटीय अभिसरण क्षेत्र",
-          "स्थायी निम्नदाब पट्टी"
+          "I और II दोनों",
+          "केवल I",
+          "केवल II",
+          "न I, न II"
         ],
-        "explanation": "पवनमुखी ढाल पर ऊपर उठकर वायु नमी खोती है। दूसरी ओर नीचे उतरती शुष्क वायु वर्षाछाया क्षेत्र बनाने में मदद करती है।"
+        "explanation": "दोनों कथन सही हैं। सापेक्ष आर्द्रता 100% होने पर संघनन शुरू हो सकता है।"
       },
       "pa": {
-        "stem": "ਪਹਾੜ ਦੇ ਹਵਾ-ਮੁਖੀ ਪਾਸੇ ਭਾਰੀ ਮੀਂਹ ਪੈਂਦਾ ਹੈ, ਜਦਕਿ ਦੂਜੇ ਪਾਸੇ ਦਾ ਪਠਾਰ ਖੁਸ਼ਕ ਹੈ। ਪਠਾਰ ਕਿਹੜੇ ਖੇਤਰ ਵਿੱਚ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਗਰਮ ਹਵਾ ਠੰਢੀ ਹਵਾ ਨਾਲੋਂ ਵੱਧ ਜਲ-ਵਾਸ਼ਪ ਰੱਖ ਸਕਦੀ ਹੈ।\nII. ਨਮ ਹਵਾ ਦੇ ਠੰਢਾ ਹੋਣ ਨਾਲ ਉਸ ਦੀ ਸਾਪੇਖ ਨਮੀ ਵਧਦੀ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
         "options": [
-          "ਵਰਖਾ-ਛਾਂ",
-          "ਚੱਕਰਵਾਤ ਦਾ ਰਾਹ",
-          "ਤੱਟੀ ਮਿਲਾਪ ਖੇਤਰ",
-          "ਸਥਾਈ ਘੱਟ ਦਬਾਅ ਪੱਟੀ"
+          "I ਅਤੇ II ਦੋਵੇਂ",
+          "ਸਿਰਫ਼ I",
+          "ਸਿਰਫ਼ II",
+          "ਨਾ I, ਨਾ II"
         ],
-        "explanation": "ਹਵਾ-ਮੁਖੀ ਢਲਾਣ ਉੱਤੇ ਚੜ੍ਹ ਕੇ ਹਵਾ ਨਮੀ ਗੁਆਉਂਦੀ ਹੈ। ਦੂਜੇ ਪਾਸੇ ਹੇਠਾਂ ਉਤਰਦੀ ਖੁਸ਼ਕ ਹਵਾ ਵਰਖਾ-ਛਾਂ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ।"
+        "explanation": "ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ। ਸਾਪੇਖ ਨਮੀ 100% ਹੋਣ ਉੱਤੇ ਸੰਘਣਨ ਸ਼ੁਰੂ ਹੋ ਸਕਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q014",
     "cpId": "WGE-001-CP011",
-    "objective": "rainfall-order",
+    "objective": "cloud-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-011"
@@ -556,41 +556,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Arrange the main steps of orographic rainfall in order.",
+        "stem": "Consider the following statements:\nI. Nimbostratus clouds bring long, steady rain.\nII. Altocumulus is a low cloud.\nIII. Cumulonimbus clouds can grow to a height of more than 10 km.\nHow many of the above statements are correct?",
         "options": [
-          "Moist air rises → expands and cools → condenses → precipitation",
-          "Moist air descends → warms → condenses → precipitation",
-          "Air condenses at sea level → sinks → warms → precipitation",
-          "Air rises → warms by expansion → becomes dry → precipitation"
+          "Only two",
+          "Only one",
+          "All three",
+          "None"
         ],
-        "explanation": "Forced ascent causes expansion and cooling. Once the air reaches saturation, condensation develops and precipitation may follow."
+        "explanation": "Statement II is wrong. Altocumulus is a middle-height cloud."
       },
       "hi": {
-        "stem": "पर्वतीय वर्षा की मुख्य अवस्थाओं को सही क्रम में रखें।",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. वर्षा-स्तरी (निंबोस्ट्रेटस) बादल देर तक लगातार वर्षा करते हैं।\nII. मध्य-कपासी (आल्टोक्यूम्यूलस) निम्न बादल है।\nIII. कपासी-वर्षी (क्यूम्यूलोनिंबस) बादल 10 कि.मी. से अधिक ऊँचाई तक बढ़ सकते हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "नम वायु ऊपर उठती है → फैलकर ठंडी होती है → संघनन होता है → वर्षा होती है",
-          "नम वायु नीचे उतरती है → गर्म होती है → संघनन होता है → वर्षा होती है",
-          "समुद्र तल पर संघनन होता है → वायु नीचे जाती है → गर्म होती है → वर्षा होती है",
-          "वायु ऊपर उठती है → फैलने से गर्म होती है → शुष्क होती है → वर्षा होती है"
+          "केवल दो",
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं"
         ],
-        "explanation": "बाध्य होकर ऊपर उठती वायु फैलकर ठंडी होती है। संतृप्ति पर संघनन होता है और फिर वर्षा हो सकती है।"
+        "explanation": "कथन II गलत है। आल्टोक्यूम्यूलस मध्य ऊँचाई का बादल है।"
       },
       "pa": {
-        "stem": "ਪਹਾੜੀ ਮੀਂਹ ਦੇ ਮੁੱਖ ਪੜਾਅ ਸਹੀ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਨਿੰਬੋਸਟਰੇਟਸ ਬੱਦਲ ਲੰਮਾ ਸਮਾਂ ਲਗਾਤਾਰ ਮੀਂਹ ਪਾਉਂਦੇ ਹਨ।\nII. ਆਲਟੋਕਿਊਮੁਲਸ ਨੀਵਾਂ ਬੱਦਲ ਹੈ।\nIII. ਕਿਊਮੁਲੋਨਿੰਬਸ ਬੱਦਲ 10 ਕਿ.ਮੀ. ਤੋਂ ਵੱਧ ਉਚਾਈ ਤੱਕ ਵਧ ਸਕਦੇ ਹਨ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਨਮੀ ਵਾਲੀ ਹਵਾ ਚੜ੍ਹਦੀ ਹੈ → ਫੈਲ ਕੇ ਠੰਢੀ ਹੁੰਦੀ ਹੈ → ਸੰਘਣਨ ਹੁੰਦਾ ਹੈ → ਮੀਂਹ ਪੈਂਦਾ ਹੈ",
-          "ਨਮੀ ਵਾਲੀ ਹਵਾ ਹੇਠਾਂ ਉਤਰਦੀ ਹੈ → ਗਰਮ ਹੁੰਦੀ ਹੈ → ਸੰਘਣਨ ਹੁੰਦਾ ਹੈ → ਮੀਂਹ ਪੈਂਦਾ ਹੈ",
-          "ਸਮੁੰਦਰ ਤਲ ਉੱਤੇ ਸੰਘਣਨ ਹੁੰਦਾ ਹੈ → ਹਵਾ ਹੇਠਾਂ ਜਾਂਦੀ ਹੈ → ਗਰਮ ਹੁੰਦੀ ਹੈ → ਮੀਂਹ ਪੈਂਦਾ ਹੈ",
-          "ਹਵਾ ਚੜ੍ਹਦੀ ਹੈ → ਫੈਲਣ ਨਾਲ ਗਰਮ ਹੁੰਦੀ ਹੈ → ਖੁਸ਼ਕ ਹੁੰਦੀ ਹੈ → ਮੀਂਹ ਪੈਂਦਾ ਹੈ"
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਚੜ੍ਹਾਈ ਲਈ ਮਜਬੂਰ ਹਵਾ ਫੈਲ ਕੇ ਠੰਢੀ ਹੁੰਦੀ ਹੈ। ਸੰਤ੍ਰਿਪਤੀ ਉੱਤੇ ਸੰਘਣਨ ਹੁੰਦਾ ਹੈ ਅਤੇ ਫਿਰ ਮੀਂਹ ਪੈ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਆਲਟੋਕਿਊਮੁਲਸ ਵਿਚਕਾਰਲੀ ਉਚਾਈ ਦਾ ਬੱਦਲ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q015",
     "cpId": "WGE-001-CP011",
-    "objective": "cloud-condensation",
+    "objective": "vapour-source",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-011"
@@ -598,41 +598,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "What process turns water vapour into liquid cloud droplets?",
+        "stem": "Most of the water vapour in the atmosphere comes from:",
         "options": [
-          "Condensation",
-          "Evaporation",
-          "Sublimation",
-          "Runoff"
+          "Oceans",
+          "Rivers",
+          "Lakes",
+          "Forests"
         ],
-        "explanation": "During condensation, water vapour changes into liquid droplets or ice crystals. Suitable particles in the air can provide surfaces for this change."
+        "explanation": "Oceans cover about 71% of the Earth's surface, so most evaporation takes place there."
       },
       "hi": {
-        "stem": "किस प्रक्रिया से जलवाष्प तरल बादल-बूँदों में बदलती है?",
+        "stem": "वायुमंडल की अधिकांश जलवाष्प कहाँ से आती है?",
         "options": [
-          "संघनन",
-          "वाष्पीकरण",
-          "ऊर्ध्वपातन",
-          "अपवाह"
+          "महासागरों से",
+          "नदियों से",
+          "झीलों से",
+          "वनों से"
         ],
-        "explanation": "संघनन में जलवाष्प तरल बूँदों या बर्फ के कणों में बदलती है। वायु में मौजूद सूक्ष्म कण इस परिवर्तन के लिए सतह देते हैं।"
+        "explanation": "महासागर पृथ्वी की लगभग 71% सतह पर फैले हैं, इसलिए सबसे अधिक वाष्पीकरण वहीं होता है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਨਾਲ ਪਾਣੀ ਦੀ ਭਾਫ਼ ਤਰਲ ਬੱਦਲ-ਬੂੰਦਾਂ ਵਿੱਚ ਬਦਲਦੀ ਹੈ?",
+        "stem": "ਵਾਯੂਮੰਡਲ ਦਾ ਬਹੁਤਾ ਜਲ-ਵਾਸ਼ਪ ਕਿੱਥੋਂ ਆਉਂਦਾ ਹੈ?",
         "options": [
-          "ਸੰਘਣਨ",
-          "ਵਾਸ਼ਪੀਕਰਨ",
-          "ਉਰਧਵਪਾਤਨ",
-          "ਸਤਹੀ ਵਹਾਅ"
+          "ਮਹਾਂਸਾਗਰਾਂ ਤੋਂ",
+          "ਦਰਿਆਵਾਂ ਤੋਂ",
+          "ਝੀਲਾਂ ਤੋਂ",
+          "ਜੰਗਲਾਂ ਤੋਂ"
         ],
-        "explanation": "ਸੰਘਣਨ ਵੇਲੇ ਪਾਣੀ ਦੀ ਭਾਫ਼ ਤਰਲ ਬੂੰਦਾਂ ਜਾਂ ਬਰਫ਼ ਦੇ ਕਣ ਬਣਦੀ ਹੈ। ਹਵਾ ਦੇ ਬਾਰੀਕ ਕਣ ਇਸ ਤਬਦੀਲੀ ਲਈ ਸਤਹ ਦਿੰਦੇ ਹਨ।"
+        "explanation": "ਮਹਾਂਸਾਗਰ ਧਰਤੀ ਦੀ ਲਗਭਗ 71% ਸਤਹ ਉੱਤੇ ਫੈਲੇ ਹਨ, ਇਸ ਲਈ ਸਭ ਤੋਂ ਵੱਧ ਵਾਸ਼ਪੀਕਰਨ ਉੱਥੇ ਹੀ ਹੁੰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q016",
     "cpId": "WGE-001-CP011",
-    "objective": "precipitation-growth",
+    "objective": "leeward-slope",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-011"
@@ -640,41 +640,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Water droplets or ice particles falling from clouds are called:",
+        "stem": "The side of a mountain sheltered from the wind, which gets little rain, is called the:",
         "options": [
-          "Precipitation",
-          "Humidity",
-          "Insolation",
-          "An air mass"
+          "Leeward side",
+          "Windward side",
+          "Seaward side",
+          "Polar side"
         ],
-        "explanation": "Precipitation includes water or ice particles falling from clouds. Cloud droplets must grow sufficiently before they can overcome upward air motion."
+        "explanation": "Air coming down this side becomes warmer and drier."
       },
       "hi": {
-        "stem": "बादलों से गिरने वाली जल-बूँदों या हिम-कणों को क्या कहते हैं?",
+        "stem": "पर्वत का वह भाग जो हवा की ओट में रहता है और जहाँ कम वर्षा होती है, क्या कहलाता है?",
         "options": [
-          "वर्षण",
-          "आर्द्रता",
-          "सूर्यातप",
-          "वायुराशि"
+          "प्रतिपवन ढाल",
+          "पवनाभिमुख ढाल",
+          "समुद्राभिमुख ढाल",
+          "ध्रुवीय ढाल"
         ],
-        "explanation": "बादल से गिरने वाले जल या हिम कण वर्षण हैं। बूँदों को ऊपर उठती वायु का सामना करने से पहले पर्याप्त बड़ा होना पड़ता है।"
+        "explanation": "इस ओर नीचे उतरती हवा गर्म और शुष्क हो जाती है।"
       },
       "pa": {
-        "stem": "ਬੱਦਲਾਂ ਤੋਂ ਡਿੱਗਦੀਆਂ ਪਾਣੀ ਦੀਆਂ ਬੂੰਦਾਂ ਜਾਂ ਬਰਫ਼ ਦੇ ਕਣਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਪਹਾੜ ਦਾ ਉਹ ਪਾਸਾ, ਜੋ ਹਵਾ ਦੀ ਓਟ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ ਅਤੇ ਜਿੱਥੇ ਘੱਟ ਮੀਂਹ ਪੈਂਦਾ ਹੈ, ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
         "options": [
-          "ਵਰਖਣ",
-          "ਨਮੀ",
-          "ਸੂਰਜੀ ਤਾਪ",
-          "ਹਵਾਈ ਪੁੰਜ"
+          "ਓਟ ਵਾਲੀ ਢਲਾਣ",
+          "ਹਵਾ ਵੱਲ ਦੀ ਢਲਾਣ",
+          "ਸਮੁੰਦਰ ਵੱਲ ਦੀ ਢਲਾਣ",
+          "ਧਰੁਵੀ ਢਲਾਣ"
         ],
-        "explanation": "ਬੱਦਲਾਂ ਤੋਂ ਡਿੱਗਦੇ ਪਾਣੀ ਜਾਂ ਬਰਫ਼ ਦੇ ਕਣ ਵਰਖਣ ਹੁੰਦੇ ਹਨ। ਉੱਪਰ ਚੜ੍ਹਦੀ ਹਵਾ ਦਾ ਟਾਕਰਾ ਕਰਨ ਲਈ ਬੂੰਦਾਂ ਕਾਫ਼ੀ ਵੱਡੀਆਂ ਹੋਣੀਆਂ ਚਾਹੀਦੀਆਂ ਹਨ।"
+        "explanation": "ਇਸ ਪਾਸੇ ਹੇਠਾਂ ਉਤਰਦੀ ਹਵਾ ਗਰਮ ਅਤੇ ਖੁਸ਼ਕ ਹੋ ਜਾਂਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q017",
     "cpId": "WGE-001-CP011",
-    "objective": "coastal-rain-contrast",
+    "objective": "alto-prefix",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-011"
@@ -682,41 +682,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Moist air from the ocean reaches a coastal mountain range. Which slope receives the heaviest orographic rain?",
+        "stem": "Clouds with names beginning with 'alto' form at which height?",
         "options": [
-          "The side facing the incoming moist air",
-          "The leeward slope beyond the crest",
-          "Both slopes receive similar rain regardless of wind direction",
-          "The highest part of the range in every case"
+          "Middle height",
+          "Close to the ground",
+          "Very high level",
+          "Above the ozone layer"
         ],
-        "explanation": "Moist air is forced upward on the windward slope, where cooling and condensation support rainfall. The exact distribution also depends on wind direction and relief."
+        "explanation": "Altocumulus and altostratus form at about 2,000 to 6,000 m."
       },
       "hi": {
-        "stem": "समुद्र से आई नम वायु तटीय पर्वत शृंखला तक पहुँचती है। सबसे अधिक पर्वतीय वर्षा किस ढाल पर होगी?",
+        "stem": "'आल्टो' से शुरू होने वाले नामों के बादल किस ऊँचाई पर बनते हैं?",
         "options": [
-          "आने वाली नम वायु के सामने वाली ढाल",
-          "पर्वत-शिखर के पार पवनविमुख ढाल",
-          "पवन-दिशा चाहे जो हो, दोनों ढालों पर लगभग समान वर्षा",
-          "हर दशा में पर्वत शृंखला का सबसे ऊँचा भाग"
+          "मध्य ऊँचाई पर",
+          "ज़मीन के पास",
+          "बहुत अधिक ऊँचाई पर",
+          "ओज़ोन परत से ऊपर"
         ],
-        "explanation": "पवनमुखी ढाल पर नम वायु ऊपर उठती है और ठंडी होकर संघनित होती है। सही स्थान पवन दिशा और स्थलरूप पर भी निर्भर करता है।"
+        "explanation": "आल्टोक्यूम्यूलस और आल्टोस्ट्रेटस लगभग 2,000 से 6,000 मीटर पर बनते हैं।"
       },
       "pa": {
-        "stem": "ਸਮੁੰਦਰ ਤੋਂ ਆਈ ਨਮੀ ਵਾਲੀ ਹਵਾ ਤੱਟੀ ਪਹਾੜੀ ਲੜੀ ਤੱਕ ਪਹੁੰਚਦੀ ਹੈ। ਸਭ ਤੋਂ ਵੱਧ ਪਹਾੜੀ ਮੀਂਹ ਕਿਹੜੀ ਢਲਾਣ ਉੱਤੇ ਪਵੇਗਾ?",
+        "stem": "'ਆਲਟੋ' ਨਾਲ ਸ਼ੁਰੂ ਹੋਣ ਵਾਲੇ ਨਾਂਵਾਂ ਦੇ ਬੱਦਲ ਕਿਹੜੀ ਉਚਾਈ ਉੱਤੇ ਬਣਦੇ ਹਨ?",
         "options": [
-          "ਆਉਂਦੀ ਨਮੀ ਵਾਲੀ ਹਵਾ ਦੇ ਸਾਹਮਣੇ ਵਾਲੀ ਢਲਾਣ",
-          "ਪਹਾੜੀ ਚੋਟੀ ਤੋਂ ਪਾਰ ਹਵਾ-ਵਿਮੁਖ ਢਲਾਣ",
-          "ਹਵਾ ਦੀ ਦਿਸ਼ਾ ਭਾਵੇਂ ਜੋ ਹੋਵੇ, ਦੋਹਾਂ ਢਲਾਣਾਂ ਉੱਤੇ ਲਗਭਗ ਇੱਕੋ ਮੀਂਹ",
-          "ਹਰ ਹਾਲਤ ਵਿੱਚ ਪਹਾੜੀ ਲੜੀ ਦਾ ਸਭ ਤੋਂ ਉੱਚਾ ਹਿੱਸਾ"
+          "ਵਿਚਕਾਰਲੀ ਉਚਾਈ ਉੱਤੇ",
+          "ਜ਼ਮੀਨ ਦੇ ਨੇੜੇ",
+          "ਬਹੁਤ ਵੱਧ ਉਚਾਈ ਉੱਤੇ",
+          "ਓਜ਼ੋਨ ਪਰਤ ਤੋਂ ਉੱਪਰ"
         ],
-        "explanation": "ਹਵਾ-ਮੁਖੀ ਢਲਾਣ ਉੱਤੇ ਨਮੀ ਵਾਲੀ ਹਵਾ ਚੜ੍ਹਦੀ ਅਤੇ ਠੰਢੀ ਹੋ ਕੇ ਸੰਘਣੀ ਹੁੰਦੀ ਹੈ। ਸਹੀ ਥਾਂ ਹਵਾ ਦੀ ਦਿਸ਼ਾ ਅਤੇ ਭੂ-ਰੂਪ ਉੱਤੇ ਵੀ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।"
+        "explanation": "ਆਲਟੋਕਿਊਮੁਲਸ ਅਤੇ ਆਲਟੋਸਟਰੇਟਸ ਲਗਭਗ 2,000 ਤੋਂ 6,000 ਮੀਟਰ ਉੱਤੇ ਬਣਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q018",
     "cpId": "WGE-001-CP011",
-    "objective": "convective-cloud",
+    "objective": "specific-humidity",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-011"
@@ -724,41 +724,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which cloud type most often produces thunderstorms and intense convective showers?",
+        "stem": "The mass of water vapour in a unit mass of air is called:",
         "options": [
-          "Cumulonimbus",
-          "Stratus",
-          "Cirrus",
-          "Fog"
+          "Specific humidity",
+          "Relative humidity",
+          "Absolute humidity",
+          "Dew point"
         ],
-        "explanation": "Strong upward currents build cumulonimbus clouds vertically. These clouds can bring heavy showers, lightning and gusty winds."
+        "explanation": "It does not change when air expands or is compressed. It changes only when water vapour is added or lost."
       },
       "hi": {
-        "stem": "गरज-चमक और तेज संवहनीय बौछारें प्रायः किस प्रकार के बादल से आती हैं?",
+        "stem": "हवा के प्रति इकाई द्रव्यमान में जलवाष्प के द्रव्यमान को क्या कहते हैं?",
         "options": [
-          "क्यूम्यलोनिंबस",
-          "स्ट्रेटस",
-          "सिरस",
-          "कोहरा"
+          "विशिष्ट आर्द्रता",
+          "सापेक्ष आर्द्रता",
+          "निरपेक्ष आर्द्रता",
+          "ओसांक"
         ],
-        "explanation": "तेज ऊपर उठती धाराएँ क्यूम्यलोनिंबस बादलों को ऊर्ध्वाधर रूप से विकसित करती हैं। इनसे तेज बौछारें, बिजली और झोंकेदार हवा आ सकती है।"
+        "explanation": "हवा के फैलने या दबने से यह नहीं बदलती। जलवाष्प जुड़ने या घटने पर ही बदलती है।"
       },
       "pa": {
-        "stem": "ਗਰਜ-ਤੂਫ਼ਾਨ ਅਤੇ ਤੇਜ਼ ਸੰਵਹਨੀ ਛਿੱਟੇ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸ ਕਿਸਮ ਦੇ ਬੱਦਲ ਤੋਂ ਪੈਂਦੇ ਹਨ?",
+        "stem": "ਹਵਾ ਦੇ ਇੱਕ ਇਕਾਈ ਪੁੰਜ ਵਿੱਚ ਜਲ-ਵਾਸ਼ਪ ਦੇ ਪੁੰਜ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਕਿਊਮੂਲੋਨਿੰਬਸ",
-          "ਸਟ੍ਰੇਟਸ",
-          "ਸਿਰਸ",
-          "ਧੁੰਦ"
+          "ਵਿਸ਼ਿਸ਼ਟ ਨਮੀ",
+          "ਸਾਪੇਖ ਨਮੀ",
+          "ਨਿਰਪੇਖ ਨਮੀ",
+          "ਤ੍ਰੇਲ ਅੰਕ"
         ],
-        "explanation": "ਤੇਜ਼ ਉੱਪਰ ਚੜ੍ਹਦੀਆਂ ਹਵਾਈ ਧਾਰਾਵਾਂ ਕਿਊਮੂਲੋਨਿੰਬਸ ਬੱਦਲਾਂ ਨੂੰ ਉਚਾਈ ਵੱਲ ਵਿਕਸਿਤ ਕਰਦੀਆਂ ਹਨ। ਇਨ੍ਹਾਂ ਨਾਲ ਤੇਜ਼ ਛਿੱਟੇ, ਬਿਜਲੀ ਅਤੇ ਝੱਖੜ ਆ ਸਕਦੇ ਹਨ।"
+        "explanation": "ਹਵਾ ਦੇ ਫੈਲਣ ਜਾਂ ਦੱਬਣ ਨਾਲ ਇਹ ਨਹੀਂ ਬਦਲਦੀ। ਇਹ ਸਿਰਫ਼ ਜਲ-ਵਾਸ਼ਪ ਵਧਣ ਜਾਂ ਘਟਣ ਨਾਲ ਬਦਲਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q019",
     "cpId": "WGE-001-CP011",
-    "objective": "rainfall-map",
+    "objective": "nimbus-meaning",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-011"
@@ -766,41 +766,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Lines joining places that receive equal rainfall on a map are called:",
+        "stem": "In cloud names, the Latin word 'nimbus' refers to:",
         "options": [
-          "Isohyets",
-          "Isotherms",
-          "Isobars",
-          "Contours"
+          "Rain",
+          "Heap",
+          "Layer",
+          "Height"
         ],
-        "explanation": "Isohyets connect equal precipitation totals for a specified period. The period and measurement units should be given when comparing maps."
+        "explanation": "Nimbostratus and cumulonimbus are the main rain-bearing clouds."
       },
       "hi": {
-        "stem": "मानचित्र पर समान वर्षा वाले स्थानों को जोड़ने वाली रेखाएँ क्या कहलाती हैं?",
+        "stem": "बादलों के नामों में लैटिन शब्द 'निंबस' किससे संबंधित है?",
         "options": [
-          "समवर्षा रेखाएँ",
-          "समताप रेखाएँ",
-          "समदाब रेखाएँ",
-          "समोच्च रेखाएँ"
+          "वर्षा",
+          "ढेर",
+          "परत",
+          "ऊँचाई"
         ],
-        "explanation": "समवर्षा रेखाएँ निश्चित अवधि में हुई समान वर्षा वाले स्थान जोड़ती हैं। मानचित्र की तुलना में अवधि और मापन इकाई स्पष्ट होनी चाहिए।"
+        "explanation": "निंबोस्ट्रेटस और क्यूम्यूलोनिंबस वर्षा करने वाले मुख्य बादल हैं।"
       },
       "pa": {
-        "stem": "ਨਕਸ਼ੇ ਉੱਤੇ ਇੱਕੋ ਮੀਂਹ ਵਾਲੀਆਂ ਥਾਵਾਂ ਨੂੰ ਜੋੜਨ ਵਾਲੀਆਂ ਰੇਖਾਵਾਂ ਕੀ ਕਹਾਉਂਦੀਆਂ ਹਨ?",
+        "stem": "ਬੱਦਲਾਂ ਦੇ ਨਾਂਵਾਂ ਵਿੱਚ ਲਾਤੀਨੀ ਸ਼ਬਦ 'ਨਿੰਬਸ' ਕਿਸ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ?",
         "options": [
-          "ਸਮਵਰਖਾ ਰੇਖਾਵਾਂ",
-          "ਸਮਤਾਪ ਰੇਖਾਵਾਂ",
-          "ਸਮਦਾਬ ਰੇਖਾਵਾਂ",
-          "ਸਮਉਚਾਈ ਰੇਖਾਵਾਂ"
+          "ਮੀਂਹ",
+          "ਢੇਰ",
+          "ਪਰਤ",
+          "ਉਚਾਈ"
         ],
-        "explanation": "ਸਮਵਰਖਾ ਰੇਖਾਵਾਂ ਨਿਰਧਾਰਤ ਮਿਆਦ ਵਿੱਚ ਇੱਕੋ ਮੀਂਹ ਵਾਲੀਆਂ ਥਾਵਾਂ ਜੋੜਦੀਆਂ ਹਨ। ਨਕਸ਼ਿਆਂ ਦੀ ਤੁਲਨਾ ਵੇਲੇ ਮਿਆਦ ਅਤੇ ਇਕਾਈ ਦੱਸਣੀ ਚਾਹੀਦੀ ਹੈ।"
+        "explanation": "ਨਿੰਬੋਸਟਰੇਟਸ ਅਤੇ ਕਿਊਮੁਲੋਨਿੰਬਸ ਮੀਂਹ ਪਾਉਣ ਵਾਲੇ ਮੁੱਖ ਬੱਦਲ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q020",
     "cpId": "WGE-001-CP011",
-    "objective": "rainfall-seasonality",
+    "objective": "morning-humidity-reason",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-011"
@@ -808,41 +808,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A desert receives most of its small annual rainfall in a few short storms. Why can the average annual total be misleading?",
+        "stem": "Assertion (A): Relative humidity is usually highest around sunrise.\nReason (R): Air is usually coldest around sunrise and can hold less water vapour.",
         "options": [
-          "It hides the timing and concentration of rainfall",
-          "It identifies the wettest month automatically",
-          "It counts the number of rainy days in the year",
-          "It records the duration of each storm"
+          "Both A and R are true, and R explains A",
+          "Both A and R are true, but R does not explain A",
+          "A is true, but R is false",
+          "A is false, but R is true"
         ],
-        "explanation": "Annual totals do not show how rainfall is distributed through the year. A few intense events can have different effects from regular light rainfall."
+        "explanation": "The water vapour stays nearly the same, but the cold air can hold less of it."
       },
       "hi": {
-        "stem": "किसी मरुस्थल की थोड़ी-सी वार्षिक वर्षा कुछ छोटे तूफानों में होती है। औसत वार्षिक कुल क्यों भ्रामक हो सकता है?",
+        "stem": "अभिकथन (A): सापेक्ष आर्द्रता आमतौर पर सूर्योदय के आसपास सबसे अधिक होती है।\nकारण (R): सूर्योदय के आसपास हवा आमतौर पर सबसे ठंडी होती है और कम जलवाष्प धारण कर सकती है।",
         "options": [
-          "यह वर्षा के समय और सघनता को नहीं दिखाता",
-          "यह अपने आप सबसे अधिक वर्षा वाला महीना बता देता है",
-          "यह वर्ष में वर्षा वाले दिनों की संख्या बताता है",
-          "यह हर तूफान की अवधि दर्ज करता है"
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A सही है, पर R ग़लत है",
+          "A ग़लत है, पर R सही है"
         ],
-        "explanation": "वार्षिक कुल यह नहीं बताता कि वर्षा साल में कैसे बँटी है। कुछ तीव्र वर्षा घटनाओं का प्रभाव नियमित हल्की वर्षा से अलग हो सकता है।"
+        "explanation": "जलवाष्प लगभग समान रहती है, पर ठंडी हवा उसे कम मात्रा में धारण कर सकती है।"
       },
       "pa": {
-        "stem": "ਕਿਸੇ ਰੇਗਿਸਤਾਨ ਦਾ ਥੋੜ੍ਹਾ ਸਾਲਾਨਾ ਮੀਂਹ ਕੁਝ ਥੋੜ੍ਹੇ ਸਮੇਂ ਦੇ ਤੂਫ਼ਾਨਾਂ ਵਿੱਚ ਪੈਂਦਾ ਹੈ। ਸਾਲਾਨਾ ਔਸਤ ਕੁੱਲ ਗੁੰਮਰਾਹ ਕਿਉਂ ਕਰ ਸਕਦਾ ਹੈ?",
+        "stem": "ਕਥਨ (A): ਸਾਪੇਖ ਨਮੀ ਆਮ ਤੌਰ ’ਤੇ ਸੂਰਜ ਚੜ੍ਹਨ ਦੇ ਆਸ-ਪਾਸ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ।\nਕਾਰਨ (R): ਸੂਰਜ ਚੜ੍ਹਨ ਦੇ ਆਸ-ਪਾਸ ਹਵਾ ਆਮ ਤੌਰ ’ਤੇ ਸਭ ਤੋਂ ਠੰਢੀ ਹੁੰਦੀ ਹੈ ਅਤੇ ਘੱਟ ਜਲ-ਵਾਸ਼ਪ ਰੱਖ ਸਕਦੀ ਹੈ।",
         "options": [
-          "ਇਹ ਮੀਂਹ ਦਾ ਸਮਾਂ ਅਤੇ ਇਕੱਠ ਨਹੀਂ ਦੱਸਦਾ",
-          "ਇਹ ਆਪਣੇ ਆਪ ਸਭ ਤੋਂ ਵੱਧ ਮੀਂਹ ਵਾਲਾ ਮਹੀਨਾ ਦੱਸਦਾ ਹੈ",
-          "ਇਹ ਸਾਲ ਵਿੱਚ ਮੀਂਹ ਵਾਲੇ ਦਿਨਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸਦਾ ਹੈ",
-          "ਇਹ ਹਰ ਤੂਫ਼ਾਨ ਦਾ ਸਮਾਂ ਦਰਜ ਕਰਦਾ ਹੈ"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
         ],
-        "explanation": "ਸਾਲਾਨਾ ਕੁੱਲ ਇਹ ਨਹੀਂ ਦੱਸਦਾ ਕਿ ਸਾਲ ਭਰ ਮੀਂਹ ਕਿਵੇਂ ਵੰਡਿਆ। ਕੁਝ ਤੇਜ਼ ਮੀਂਹ ਦੀਆਂ ਘਟਨਾਵਾਂ ਦਾ ਅਸਰ ਨਿਯਮਤ ਹਲਕੇ ਮੀਂਹ ਤੋਂ ਵੱਖ ਹੋ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਜਲ-ਵਾਸ਼ਪ ਲਗਭਗ ਓਨਾ ਹੀ ਰਹਿੰਦਾ ਹੈ, ਪਰ ਠੰਢੀ ਹਵਾ ਉਸ ਨੂੰ ਘੱਟ ਮਾਤਰਾ ਵਿੱਚ ਰੱਖ ਸਕਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q021",
     "cpId": "WGE-001-CP011",
-    "objective": "advection-fog",
+    "objective": "luke-howard",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-011"
@@ -850,41 +850,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Moist air moves over a cold ocean current and becomes saturated near the surface. Which fog is most likely?",
+        "stem": "Who gave clouds the names cirrus, cumulus and stratus in the early 19th century?",
         "options": [
-          "Advection fog",
-          "Radiation fog",
-          "Steam fog",
-          "Upslope fog"
+          "Luke Howard",
+          "Wladimir Köppen",
+          "Gilbert Walker",
+          "Francis Beaufort"
         ],
-        "explanation": "Advection fog forms when moist air moves horizontally over a colder surface and cools to its dew point. Radiation fog instead develops as the ground loses heat, usually under clear and calm conditions."
+        "explanation": "Luke Howard was an English chemist. His names are still used today."
       },
       "hi": {
-        "stem": "नम वायु ठंडी महासागरीय धारा के ऊपर से गुजरते हुए सतह के पास संतृप्त हो जाती है। कौन-सा कोहरा बनने की सबसे अधिक संभावना है?",
+        "stem": "19वीं सदी की शुरुआत में बादलों को सिरस, क्यूम्यूलस और स्ट्रेटस नाम किसने दिए?",
         "options": [
-          "अभिवहन कोहरा",
-          "विकिरण कोहरा",
-          "वाष्प कोहरा",
-          "ढाल कोहरा"
+          "ल्यूक हॉवर्ड",
+          "व्लादिमीर कोपेन",
+          "गिल्बर्ट वॉकर",
+          "फ़्रांसिस ब्यूफ़ोर्ट"
         ],
-        "explanation": "अभिवहन कोहरा तब बनता है जब नम वायु ठंडी सतह के ऊपर क्षैतिज रूप से चलकर ओसांक तक ठंडी हो। विकिरण कोहरा आम तौर पर साफ और शांत दशा में धरातल के ऊष्मा खोने से बनता है।"
+        "explanation": "ल्यूक हॉवर्ड एक अंग्रेज़ रसायनशास्त्री थे। उनके दिए नाम आज भी प्रयोग होते हैं।"
       },
       "pa": {
-        "stem": "ਨਮੀ ਵਾਲੀ ਹਵਾ ਠੰਢੀ ਸਮੁੰਦਰੀ ਧਾਰਾ ਦੇ ਉੱਪਰੋਂ ਲੰਘਦੀ ਹੋਈ ਸਤਹ ਨੇੜੇ ਸੰਤ੍ਰਿਪਤ ਹੋ ਜਾਂਦੀ ਹੈ। ਕਿਹੜੀ ਧੁੰਦ ਬਣਨ ਦੀ ਸਭ ਤੋਂ ਵੱਧ ਸੰਭਾਵਨਾ ਹੈ?",
+        "stem": "19ਵੀਂ ਸਦੀ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਬੱਦਲਾਂ ਨੂੰ ਸਿਰਸ, ਕਿਊਮੁਲਸ ਅਤੇ ਸਟਰੇਟਸ ਨਾਂ ਕਿਸ ਨੇ ਦਿੱਤੇ?",
         "options": [
-          "ਐਡਵੈਕਸ਼ਨ ਧੁੰਦ",
-          "ਵਿਕਿਰਣ ਧੁੰਦ",
-          "ਭਾਫ਼ ਧੁੰਦ",
-          "ਢਲਾਣ ਧੁੰਦ"
+          "ਲਿਊਕ ਹਾਵਰਡ",
+          "ਵਲਾਦੀਮੀਰ ਕੋਪੇਨ",
+          "ਗਿਲਬਰਟ ਵਾਕਰ",
+          "ਫ਼ਰਾਂਸਿਸ ਬਿਊਫ਼ੋਰਟ"
         ],
-        "explanation": "ਐਡਵੈਕਸ਼ਨ ਧੁੰਦ ਉਦੋਂ ਬਣਦੀ ਹੈ ਜਦੋਂ ਨਮੀ ਵਾਲੀ ਹਵਾ ਠੰਢੀ ਸਤਹ ਉੱਤੇ ਖਿਤਿਜੀ ਤੌਰ ਤੇ ਚੱਲ ਕੇ ਆਪਣੇ ਓਸ-ਅੰਕ ਤੱਕ ਠੰਢੀ ਹੋ ਜਾਂਦੀ ਹੈ। ਵਿਕਿਰਣ ਧੁੰਦ ਆਮ ਤੌਰ ਤੇ ਸਾਫ਼ ਅਤੇ ਸ਼ਾਂਤ ਹਾਲਤ ਵਿੱਚ ਧਰਤੀ ਦੇ ਤਾਪ ਗੁਆਉਣ ਨਾਲ ਬਣਦੀ ਹੈ।"
+        "explanation": "ਲਿਊਕ ਹਾਵਰਡ ਇੱਕ ਅੰਗਰੇਜ਼ ਰਸਾਇਣ ਵਿਗਿਆਨੀ ਸਨ। ਉਹਨਾਂ ਦੇ ਦਿੱਤੇ ਨਾਂ ਅੱਜ ਵੀ ਵਰਤੇ ਜਾਂਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q022",
     "cpId": "WGE-001-CP011",
-    "objective": "radiation-fog",
+    "objective": "noctilucent-clouds",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-011"
@@ -892,41 +892,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "After a clear, calm night, a shallow fog forms over an inland valley. What most likely cooled the air to saturation?",
+        "stem": "Noctilucent clouds, the highest clouds on Earth, form in which layer of the atmosphere?",
         "options": [
-          "Heat loss from the ground by radiation",
-          "Warm air descending from the stratosphere",
-          "A sudden rise in solar heating",
-          "Strong mixing with dry upper air"
+          "Mesosphere",
+          "Troposphere",
+          "Stratosphere",
+          "Exosphere"
         ],
-        "explanation": "On a clear, calm night the ground loses heat by longwave radiation. Air in contact with the chilled surface cools to its dew point, producing radiation fog."
+        "explanation": "They form about 80 km above the ground and can be seen shining after sunset in high latitudes."
       },
       "hi": {
-        "stem": "साफ और शांत रात के बाद अंतर्देशीय घाटी में हल्का कोहरा बनता है। वायु को संतृप्त करने तक ठंडा करने का सबसे संभावित कारण क्या है?",
+        "stem": "पृथ्वी के सबसे ऊँचे बादल, निशादीप्त (नॉक्टिलुसेंट) बादल, वायुमंडल की किस परत में बनते हैं?",
         "options": [
-          "विकिरण से धरातल का ऊष्मा खोना",
-          "समतापमंडल से गर्म वायु का नीचे उतरना",
-          "सौर तापन का अचानक बढ़ना",
-          "ऊपरी शुष्क वायु के साथ तेज मिश्रण"
+          "मध्यमंडल",
+          "क्षोभमंडल",
+          "समतापमंडल",
+          "बहिर्मंडल"
         ],
-        "explanation": "साफ और शांत रात में धरातल दीर्घतरंग विकिरण से ऊष्मा खोता है। ठंडी सतह के संपर्क में वायु ओसांक तक ठंडी होकर विकिरण कोहरा बनाती है।"
+        "explanation": "ये लगभग 80 कि.मी. की ऊँचाई पर बनते हैं और उच्च अक्षांशों में सूर्यास्त के बाद चमकते दिखते हैं।"
       },
       "pa": {
-        "stem": "ਸਾਫ਼ ਅਤੇ ਸ਼ਾਂਤ ਰਾਤ ਤੋਂ ਬਾਅਦ ਅੰਦਰੂਨੀ ਘਾਟੀ ਉੱਤੇ ਹਲਕੀ ਧੁੰਦ ਬਣਦੀ ਹੈ। ਹਵਾ ਨੂੰ ਸੰਤ੍ਰਿਪਤੀ ਤੱਕ ਠੰਢਾ ਕਰਨ ਦਾ ਸਭ ਤੋਂ ਸੰਭਾਵੀ ਕਾਰਨ ਕੀ ਹੈ?",
+        "stem": "ਧਰਤੀ ਦੇ ਸਭ ਤੋਂ ਉੱਚੇ ਬੱਦਲ, ਰਾਤ ਨੂੰ ਚਮਕਣ ਵਾਲੇ (ਨੌਕਟੀਲੂਸੈਂਟ) ਬੱਦਲ, ਵਾਯੂਮੰਡਲ ਦੀ ਕਿਹੜੀ ਪਰਤ ਵਿੱਚ ਬਣਦੇ ਹਨ?",
         "options": [
-          "ਵਿਕਿਰਣ ਰਾਹੀਂ ਧਰਤੀ ਦਾ ਤਾਪ ਗੁਆਉਣਾ",
-          "ਸਮਤਾਪ ਮੰਡਲ ਤੋਂ ਗਰਮ ਹਵਾ ਦਾ ਹੇਠਾਂ ਉਤਰਨਾ",
-          "ਸੂਰਜੀ ਤਾਪ ਦਾ ਅਚਾਨਕ ਵਧਣਾ",
-          "ਉੱਪਰਲੀ ਸੁੱਕੀ ਹਵਾ ਨਾਲ ਤੇਜ਼ ਮਿਲਾਵਟ"
+          "ਮੀਸੋਸਫੀਅਰ",
+          "ਟਰੋਪੋਸਫੀਅਰ",
+          "ਸਟਰੈਟੋਸਫੀਅਰ",
+          "ਐਕਸੋਸਫੀਅਰ"
         ],
-        "explanation": "ਸਾਫ਼ ਅਤੇ ਸ਼ਾਂਤ ਰਾਤ ਵਿੱਚ ਧਰਤੀ ਲੰਮੀ-ਤਰੰਗੀ ਵਿਕਿਰਣ ਰਾਹੀਂ ਤਾਪ ਗੁਆਉਂਦੀ ਹੈ। ਠੰਢੀ ਸਤਹ ਨਾਲ ਲੱਗੀ ਹਵਾ ਓਸ-ਅੰਕ ਤੱਕ ਠੰਢੀ ਹੋ ਕੇ ਵਿਕਿਰਣ ਧੁੰਦ ਬਣਾਉਂਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਲਗਭਗ 80 ਕਿ.ਮੀ. ਦੀ ਉਚਾਈ ਉੱਤੇ ਬਣਦੇ ਹਨ ਅਤੇ ਉੱਚੇ ਅਕਸ਼ਾਂਸ਼ਾਂ ਵਿੱਚ ਸੂਰਜ ਡੁੱਬਣ ਤੋਂ ਬਾਅਦ ਚਮਕਦੇ ਦਿਸਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q023",
     "cpId": "WGE-001-CP011",
-    "objective": "cloud-formation-sequence",
+    "objective": "relative-humidity-numeric",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-011"
@@ -934,41 +934,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which sequence leads from the uplift of moist air to cloud formation?",
+        "stem": "Air can hold 20 g of water vapour per cubic metre at a given temperature, but it actually holds 10 g. What is its relative humidity?",
         "options": [
-          "Uplift → expansion and cooling → saturation → condensation",
-          "Condensation → compression and warming → uplift → evaporation",
-          "Cooling → falling pressure → evaporation → saturation",
-          "Uplift → warming → lower relative humidity → condensation"
+          "50%",
+          "20%",
+          "10%",
+          "100%"
         ],
-        "explanation": "As unsaturated air rises, pressure falls and the parcel expands and cools. Once it reaches saturation, water vapour can condense on suitable nuclei to form cloud droplets."
+        "explanation": "Relative humidity = (10 ÷ 20) × 100 = 50%."
       },
       "hi": {
-        "stem": "नम वायु के ऊपर उठने से बादल बनने तक की सही प्रक्रिया-श्रृंखला कौन-सी है?",
+        "stem": "किसी तापमान पर हवा प्रति घन मीटर 20 ग्राम जलवाष्प धारण कर सकती है, पर उसमें 10 ग्राम ही है। उसकी सापेक्ष आर्द्रता कितनी है?",
         "options": [
-          "ऊर्ध्वगमन → प्रसार और शीतलन → संतृप्ति → संघनन",
-          "संघनन → संपीड़न और तापन → ऊर्ध्वगमन → वाष्पीकरण",
-          "शीतलन → दाब घटना → वाष्पीकरण → संतृप्ति",
-          "ऊर्ध्वगमन → तापन → सापेक्ष आर्द्रता घटना → संघनन"
+          "50%",
+          "20%",
+          "10%",
+          "100%"
         ],
-        "explanation": "असंतृप्त वायु ऊपर उठते समय कम दाब के कारण फैलती और ठंडी होती है। संतृप्ति पर पहुँचने के बाद जलवाष्प उपयुक्त कणों पर संघनित होकर बादल की बूँदें बना सकती है।"
+        "explanation": "सापेक्ष आर्द्रता = (10 ÷ 20) × 100 = 50%।"
       },
       "pa": {
-        "stem": "ਨਮੀ ਵਾਲੀ ਹਵਾ ਦੇ ਉੱਪਰ ਚੜ੍ਹਨ ਤੋਂ ਬੱਦਲ ਬਣਨ ਤੱਕ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਕਿਸੇ ਤਾਪਮਾਨ ਉੱਤੇ ਹਵਾ ਪ੍ਰਤੀ ਘਣ ਮੀਟਰ 20 ਗ੍ਰਾਮ ਜਲ-ਵਾਸ਼ਪ ਰੱਖ ਸਕਦੀ ਹੈ, ਪਰ ਉਸ ਵਿੱਚ 10 ਗ੍ਰਾਮ ਹੀ ਹੈ। ਉਸ ਦੀ ਸਾਪੇਖ ਨਮੀ ਕਿੰਨੀ ਹੈ?",
         "options": [
-          "ਉੱਪਰ ਚੜ੍ਹਨਾ → ਫੈਲਾਅ ਅਤੇ ਠੰਢਕ → ਸੰਤ੍ਰਿਪਤੀ → ਸੰਘਣਨ",
-          "ਸੰਘਣਨ → ਦਬਾਅ ਅਤੇ ਗਰਮੀ ਵਧਣਾ → ਉੱਪਰ ਚੜ੍ਹਨਾ → ਵਾਸ਼ਪੀਕਰਨ",
-          "ਠੰਢਕ → ਦਬਾਅ ਘਟਣਾ → ਵਾਸ਼ਪੀਕਰਨ → ਸੰਤ੍ਰਿਪਤੀ",
-          "ਉੱਪਰ ਚੜ੍ਹਨਾ → ਗਰਮੀ ਵਧਣਾ → ਸਾਪੇਖ ਨਮੀ ਘਟਣਾ → ਸੰਘਣਨ"
+          "50%",
+          "20%",
+          "10%",
+          "100%"
         ],
-        "explanation": "ਅਸੰਤ੍ਰਿਪਤ ਹਵਾ ਉੱਪਰ ਚੜ੍ਹਦਿਆਂ ਘੱਟ ਦਬਾਅ ਕਾਰਨ ਫੈਲਦੀ ਅਤੇ ਠੰਢੀ ਹੁੰਦੀ ਹੈ। ਸੰਤ੍ਰਿਪਤੀ ਉੱਤੇ ਪਹੁੰਚਣ ਤੋਂ ਬਾਅਦ ਪਾਣੀ ਦੀ ਭਾਫ਼ ਢੁੱਕਵੇਂ ਕਣਾਂ ਉੱਤੇ ਸੰਘਣੀ ਹੋ ਕੇ ਬੱਦਲ ਦੀਆਂ ਬੂੰਦਾਂ ਬਣਾ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਸਾਪੇਖ ਨਮੀ = (10 ÷ 20) × 100 = 50%।"
       }
     }
   },
   {
     "id": "WGE-001-CP011-Q024",
     "cpId": "WGE-001-CP011",
-    "objective": "warm-front-rain",
+    "objective": "adiabatic-cooling",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-011"
@@ -976,34 +976,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Why can a warm front produce steady rain ahead of its surface position?",
+        "stem": "When air rises, it expands and cools without losing heat to the air around it. This is called:",
         "options": [
-          "Warm air glides gradually over denser cold air, producing widespread uplift",
-          "Cold air rapidly undercuts warm air along a narrow line",
-          "Dry air descends on the warm side and evaporates all clouds",
-          "A mountain forces the air upward only at the front's centre"
+          "Adiabatic cooling",
+          "Radiation cooling",
+          "Conduction",
+          "Insolation"
         ],
-        "explanation": "At a warm front, less-dense warm air rises gradually over retreating cold air. The broad, gentle ascent often creates layered cloud and widespread steady precipitation ahead of the surface front."
+        "explanation": "This cooling is the main cause of cloud formation in rising air."
       },
       "hi": {
-        "stem": "उष्ण वाताग्र की सतही स्थिति से आगे लगातार वर्षा क्यों हो सकती है?",
+        "stem": "ऊपर उठती हवा फैलती है और आसपास की हवा को ऊष्मा दिए बिना ठंडी होती है। इसे क्या कहते हैं?",
         "options": [
-          "गर्म वायु घनी ठंडी वायु के ऊपर धीरे-धीरे चढ़ती है और व्यापक उत्थान होता है",
-          "ठंडी वायु संकरी रेखा पर गर्म वायु के नीचे तेजी से घुसती है",
-          "उष्ण पक्ष पर शुष्क वायु उतरकर सभी बादल वाष्पित कर देती है",
-          "केवल वाताग्र के मध्य पर्वत वायु को ऊपर उठाता है"
+          "रुद्धोष्म शीतलन",
+          "विकिरण शीतलन",
+          "चालन",
+          "सूर्यातप"
         ],
-        "explanation": "उष्ण वाताग्र पर कम घनी गर्म वायु पीछे हटती ठंडी वायु के ऊपर धीरे-धीरे चढ़ती है। यह विस्तृत और हल्का उत्थान परतदार बादल तथा सतही वाताग्र से आगे व्यापक लगातार वर्षा ला सकता है।"
+        "explanation": "ऊपर उठती हवा में बादल बनने का मुख्य कारण यही शीतलन है।"
       },
       "pa": {
-        "stem": "ਗਰਮ ਮੋਰਚੇ ਦੀ ਸਤਹੀ ਸਥਿਤੀ ਤੋਂ ਅੱਗੇ ਲਗਾਤਾਰ ਮੀਂਹ ਕਿਉਂ ਪੈ ਸਕਦਾ ਹੈ?",
+        "stem": "ਉੱਪਰ ਉੱਠਦੀ ਹਵਾ ਫੈਲਦੀ ਹੈ ਅਤੇ ਆਲੇ-ਦੁਆਲੇ ਦੀ ਹਵਾ ਨੂੰ ਗਰਮੀ ਦਿੱਤੇ ਬਿਨਾਂ ਠੰਢੀ ਹੁੰਦੀ ਹੈ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਗਰਮ ਹਵਾ ਸੰਘਣੀ ਠੰਢੀ ਹਵਾ ਉੱਤੇ ਹੌਲੀ-ਹੌਲੀ ਚੜ੍ਹਦੀ ਹੈ ਅਤੇ ਵਿਸ਼ਾਲ ਉੱਠਾਣ ਹੁੰਦਾ ਹੈ",
-          "ਠੰਢੀ ਹਵਾ ਤੰਗ ਲਕੀਰ ਉੱਤੇ ਗਰਮ ਹਵਾ ਹੇਠ ਤੇਜ਼ੀ ਨਾਲ ਵੜਦੀ ਹੈ",
-          "ਗਰਮ ਪਾਸੇ ਸੁੱਕੀ ਹਵਾ ਹੇਠਾਂ ਉਤਰ ਕੇ ਸਾਰੇ ਬੱਦਲ ਸੁਕਾ ਦਿੰਦੀ ਹੈ",
-          "ਸਿਰਫ਼ ਮੋਰਚੇ ਦੇ ਵਿਚਕਾਰ ਪਹਾੜ ਹਵਾ ਨੂੰ ਉੱਪਰ ਚੜ੍ਹਾਉਂਦਾ ਹੈ"
+          "ਫੈਲਣ ਨਾਲ ਠੰਢਾ ਹੋਣਾ (ਐਡੀਆਬੈਟਿਕ)",
+          "ਵਿਕਿਰਨ ਨਾਲ ਠੰਢਾ ਹੋਣਾ",
+          "ਚਾਲਨ",
+          "ਸੂਰਜੀ ਤਾਪ"
         ],
-        "explanation": "ਗਰਮ ਮੋਰਚੇ ਉੱਤੇ ਘੱਟ ਸੰਘਣੀ ਗਰਮ ਹਵਾ ਪਿੱਛੇ ਹਟਦੀ ਠੰਢੀ ਹਵਾ ਉੱਤੇ ਹੌਲੀ-ਹੌਲੀ ਚੜ੍ਹਦੀ ਹੈ। ਇਹ ਵਿਸ਼ਾਲ ਅਤੇ ਹੌਲਾ ਉੱਠਾਣ ਪਰਤਦਾਰ ਬੱਦਲ ਅਤੇ ਸਤਹੀ ਮੋਰਚੇ ਤੋਂ ਅੱਗੇ ਲਗਾਤਾਰ ਮੀਂਹ ਲਿਆ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਉੱਪਰ ਉੱਠਦੀ ਹਵਾ ਵਿੱਚ ਬੱਦਲ ਬਣਨ ਦਾ ਮੁੱਖ ਕਾਰਨ ਇਹੋ ਠੰਢਾ ਹੋਣਾ ਹੈ।"
       }
     }
   }

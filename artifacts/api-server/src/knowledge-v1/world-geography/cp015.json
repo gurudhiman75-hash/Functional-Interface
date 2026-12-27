@@ -2,136 +2,133 @@
   {
     "id": "WGE-001-CP015-Q001",
     "cpId": "WGE-001-CP015",
-    "objective": "continental-shelf",
+    "objective": "average-salinity",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-ATM-015A",
-      "WGE-ATM-015B"
+      "RWU-SALINITY"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which ocean-floor zone is the shallow, gently sloping submerged edge of a continent?",
+        "stem": "What is the average salinity of sea water?",
         "options": [
-          "Abyssal plain",
-          "Continental shelf",
-          "Deep-sea trench",
-          "Mid-ocean ridge"
+          "5 parts per thousand",
+          "35 parts per thousand",
+          "100 parts per thousand",
+          "350 parts per thousand"
         ],
-        "explanation": "The continental shelf is the shallow submerged extension of a continent, ending where the seabed descends more steeply."
+        "explanation": "It means that 1 kg of sea water has about 35 g of dissolved salts."
       },
       "hi": {
-        "stem": "महासागर तल का कौन-सा भाग महाद्वीप का उथला, मंद ढाल वाला जलमग्न किनारा है?",
+        "stem": "समुद्री जल की औसत लवणता कितनी है?",
         "options": [
-          "अगाध मैदान",
-          "महाद्वीपीय मग्नतट",
-          "गहरे समुद्र की खाई",
-          "मध्य-महासागरीय कटक"
+          "5 प्रति हज़ार",
+          "35 प्रति हज़ार",
+          "100 प्रति हज़ार",
+          "350 प्रति हज़ार"
         ],
-        "explanation": "महाद्वीपीय मग्नतट महाद्वीप का उथला जलमग्न विस्तार है; इसके बाद समुद्र तल अधिक तीव्रता से नीचे जाता है।"
+        "explanation": "इसका अर्थ है कि 1 कि.ग्रा. समुद्री जल में लगभग 35 ग्राम घुले हुए लवण होते हैं।"
       },
       "pa": {
-        "stem": "ਮਹਾਂਸਾਗਰੀ ਤਲ ਦਾ ਕਿਹੜਾ ਹਿੱਸਾ ਮਹਾਂਦੀਪ ਦਾ ਥੋੜ੍ਹਾ ਡੂੰਘਾ, ਹੌਲੀ ਢਲਾਣ ਵਾਲਾ ਡੁੱਬਿਆ ਕਿਨਾਰਾ ਹੈ?",
+        "stem": "ਸਮੁੰਦਰੀ ਪਾਣੀ ਦਾ ਔਸਤ ਖਾਰਾਪਣ ਕਿੰਨਾ ਹੈ?",
         "options": [
-          "ਅਥਾਹ ਮੈਦਾਨ",
-          "ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼",
-          "ਡੂੰਘੇ ਸਮੁੰਦਰ ਦੀ ਖਾਈ",
-          "ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਕਟਕ"
+          "5 ਪ੍ਰਤੀ ਹਜ਼ਾਰ",
+          "35 ਪ੍ਰਤੀ ਹਜ਼ਾਰ",
+          "100 ਪ੍ਰਤੀ ਹਜ਼ਾਰ",
+          "350 ਪ੍ਰਤੀ ਹਜ਼ਾਰ"
         ],
-        "explanation": "ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ ਮਹਾਂਦੀਪ ਦਾ ਥੋੜ੍ਹਾ ਡੂੰਘਾ ਡੁੱਬਿਆ ਫੈਲਾਅ ਹੁੰਦਾ ਹੈ; ਇਸ ਤੋਂ ਅੱਗੇ ਸਮੁੰਦਰੀ ਤਲ ਹੋਰ ਤਿੱਖਾ ਹੇਠਾਂ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਦਾ ਅਰਥ ਹੈ ਕਿ 1 ਕਿ.ਗ੍ਰਾ. ਸਮੁੰਦਰੀ ਪਾਣੀ ਵਿੱਚ ਲਗਭਗ 35 ਗ੍ਰਾਮ ਘੁਲੇ ਹੋਏ ਲੂਣ ਹੁੰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q002",
     "cpId": "WGE-001-CP015",
-    "objective": "continental-slope",
+    "objective": "mariana-trench-ocean",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-ATM-015A",
-      "WGE-ATM-015B"
+      "BGS-FIVE-DEEPS"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "What connects the continental shelf to the deep-ocean basin?",
+        "stem": "The Mariana Trench, the deepest trench in the world, lies in which ocean?",
         "options": [
-          "Continental slope",
-          "Abyssal plain",
-          "Ocean trench",
-          "Guyot summit"
+          "Pacific Ocean",
+          "Atlantic Ocean",
+          "Indian Ocean",
+          "Arctic Ocean"
         ],
-        "explanation": "The continental slope begins near the shelf break and descends toward the deep-ocean basin."
+        "explanation": "It lies in the western Pacific, to the east of the Philippines."
       },
       "hi": {
-        "stem": "महाद्वीपीय मग्नतट को गहरे महासागरीय बेसिन से कौन जोड़ता है?",
+        "stem": "विश्व का सबसे गहरा गर्त, मेरियाना गर्त, किस महासागर में है?",
         "options": [
-          "महाद्वीपीय ढाल",
-          "अगाध मैदान",
-          "महासागरीय खाई",
-          "गायोट शिखर"
+          "प्रशांत महासागर",
+          "अटलांटिक महासागर",
+          "हिंद महासागर",
+          "आर्कटिक महासागर"
         ],
-        "explanation": "महाद्वीपीय ढाल मग्नतट के किनारे से शुरू होकर गहरे महासागरीय बेसिन की ओर उतरती है।"
+        "explanation": "यह पश्चिमी प्रशांत में, फ़िलीपींस के पूर्व में है।"
       },
       "pa": {
-        "stem": "ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ ਨੂੰ ਡੂੰਘੇ ਮਹਾਂਸਾਗਰੀ ਬੇਸਿਨ ਨਾਲ ਕਿਹੜਾ ਹਿੱਸਾ ਜੋੜਦਾ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਡੂੰਘੀ ਖਾਈ, ਮੇਰੀਆਨਾ ਖਾਈ, ਕਿਹੜੇ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਮਹਾਂਦੀਪੀ ਢਲਾਣ",
-          "ਅਥਾਹ ਮੈਦਾਨ",
-          "ਮਹਾਂਸਾਗਰੀ ਖਾਈ",
-          "ਗਾਇਓਟ ਚੋਟੀ"
+          "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ",
+          "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ",
+          "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+          "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ"
         ],
-        "explanation": "ਮਹਾਂਦੀਪੀ ਢਲਾਣ ਸ਼ੈਲਫ਼ ਦੇ ਕਿਨਾਰੇ ਤੋਂ ਸ਼ੁਰੂ ਹੋ ਕੇ ਡੂੰਘੇ ਮਹਾਂਸਾਗਰੀ ਬੇਸਿਨ ਵੱਲ ਹੇਠਾਂ ਜਾਂਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਪੱਛਮੀ ਪ੍ਰਸ਼ਾਂਤ ਵਿੱਚ, ਫਿਲੀਪੀਨਜ਼ ਦੇ ਪੂਰਬ ਵੱਲ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q003",
     "cpId": "WGE-001-CP015",
-    "objective": "abyssal-plain",
+    "objective": "main-sea-salt",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-ATM-015A",
-      "WGE-ATM-015B"
+      "RWU-SALINITY"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which feature is a broad, nearly level area of the deep-ocean floor?",
+        "stem": "Which salt is present in the largest amount in sea water?",
         "options": [
-          "Continental shelf",
-          "Abyssal plain",
-          "Oceanic island arc",
-          "Submarine canyon"
+          "Magnesium chloride",
+          "Sodium chloride",
+          "Calcium sulphate",
+          "Potassium sulphate"
         ],
-        "explanation": "Abyssal plains are extensive, relatively flat areas of the deep ocean basin, often covered by fine sediment."
+        "explanation": "Common salt makes up about 78% of the salts in sea water. Magnesium chloride comes second."
       },
       "hi": {
-        "stem": "गहरे महासागर तल का विस्तृत, लगभग समतल भाग कौन-सा है?",
+        "stem": "समुद्री जल में कौन-सा लवण सबसे अधिक मात्रा में होता है?",
         "options": [
-          "महाद्वीपीय मग्नतट",
-          "अगाध मैदान",
-          "महासागरीय द्वीप चाप",
-          "समुद्री घाटी"
+          "मैग्नीशियम क्लोराइड",
+          "सोडियम क्लोराइड",
+          "कैल्शियम सल्फेट",
+          "पोटैशियम सल्फेट"
         ],
-        "explanation": "अगाध मैदान गहरे महासागरीय बेसिन के विस्तृत, अपेक्षाकृत समतल भाग हैं, जिन पर महीन तलछट हो सकती है।"
+        "explanation": "साधारण नमक समुद्री जल के लवणों का लगभग 78% है। दूसरे स्थान पर मैग्नीशियम क्लोराइड है।"
       },
       "pa": {
-        "stem": "ਡੂੰਘੇ ਮਹਾਂਸਾਗਰੀ ਤਲ ਦਾ ਵਿਸ਼ਾਲ, ਲਗਭਗ ਸਮਤਲ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਸਮੁੰਦਰੀ ਪਾਣੀ ਵਿੱਚ ਕਿਹੜਾ ਲੂਣ ਸਭ ਤੋਂ ਵੱਧ ਮਾਤਰਾ ਵਿੱਚ ਹੁੰਦਾ ਹੈ?",
         "options": [
-          "ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼",
-          "ਅਥਾਹ ਮੈਦਾਨ",
-          "ਮਹਾਂਸਾਗਰੀ ਟਾਪੂ-ਚਾਪ",
-          "ਸਮੁੰਦਰੀ ਘਾਟੀ"
+          "ਮੈਗਨੀਸ਼ੀਅਮ ਕਲੋਰਾਈਡ",
+          "ਸੋਡੀਅਮ ਕਲੋਰਾਈਡ",
+          "ਕੈਲਸ਼ੀਅਮ ਸਲਫੇਟ",
+          "ਪੋਟਾਸ਼ੀਅਮ ਸਲਫੇਟ"
         ],
-        "explanation": "ਅਥਾਹ ਮੈਦਾਨ ਡੂੰਘੇ ਮਹਾਂਸਾਗਰੀ ਬੇਸਿਨ ਦੇ ਵਿਸ਼ਾਲ, ਤੁਲਨਾਤਮਕ ਤੌਰ ਤੇ ਸਮਤਲ ਹਿੱਸੇ ਹੁੰਦੇ ਹਨ, ਜਿਨ੍ਹਾਂ ਉੱਤੇ ਬਰੀਕ ਗਾਰ ਹੋ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਆਮ ਲੂਣ ਸਮੁੰਦਰੀ ਪਾਣੀ ਦੇ ਲੂਣਾਂ ਦਾ ਲਗਭਗ 78% ਹੈ। ਦੂਜੇ ਨੰਬਰ ਉੱਤੇ ਮੈਗਨੀਸ਼ੀਅਮ ਕਲੋਰਾਈਡ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q004",
     "cpId": "WGE-001-CP015",
-    "objective": "mid-ocean-ridge-process",
+    "objective": "isohaline",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-015A",
@@ -140,170 +137,167 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Mid-ocean ridges are mainly formed at which type of plate boundary?",
+        "stem": "Lines on a map joining places with equal salinity are called:",
         "options": [
-          "Convergent",
-          "Transform",
-          "Divergent",
-          "Collision-only continental"
+          "Isobaths",
+          "Isotherms",
+          "Isohalines",
+          "Isobars"
         ],
-        "explanation": "At divergent boundaries, magma rises as plates move apart and creates new oceanic crust along mid-ocean ridges."
+        "explanation": "Isobaths join places of equal depth."
       },
       "hi": {
-        "stem": "मध्य-महासागरीय कटक मुख्यतः किस प्रकार की प्लेट सीमा पर बनते हैं?",
+        "stem": "मानचित्र पर समान लवणता वाले स्थानों को मिलाने वाली रेखाओं को क्या कहते हैं?",
         "options": [
-          "अभिसारी",
-          "रूपांतरित",
-          "अपसारी",
-          "केवल महाद्वीपीय टक्कर वाली"
+          "समगभीरता रेखाएँ",
+          "समताप रेखाएँ",
+          "समलवण रेखाएँ",
+          "समदाब रेखाएँ"
         ],
-        "explanation": "अपसारी सीमाओं पर प्लेटें अलग होती हैं, मैग्मा ऊपर आता है और कटक के साथ नया महासागरीय भूपर्पटी बनता है।"
+        "explanation": "समगभीरता रेखाएँ समान गहराई वाले स्थानों को मिलाती हैं।"
       },
       "pa": {
-        "stem": "ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਕਟਕ ਮੁੱਖ ਤੌਰ ਤੇ ਕਿਹੜੀ ਪਲੇਟ ਹੱਦ ਉੱਤੇ ਬਣਦੇ ਹਨ?",
+        "stem": "ਨਕਸ਼ੇ ਉੱਤੇ ਬਰਾਬਰ ਖਾਰੇਪਣ ਵਾਲੀਆਂ ਥਾਵਾਂ ਨੂੰ ਮਿਲਾਉਣ ਵਾਲੀਆਂ ਰੇਖਾਵਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਅਭਿਸਾਰੀ",
-          "ਰੂਪਾਂਤਰਣ",
-          "ਅਪਸਾਰੀ",
-          "ਸਿਰਫ਼ ਮਹਾਂਦੀਪੀ ਟੱਕਰ ਵਾਲੀ"
+          "ਸਮਡੂੰਘਾਈ ਰੇਖਾਵਾਂ",
+          "ਸਮਤਾਪ ਰੇਖਾਵਾਂ",
+          "ਸਮਖਾਰ ਰੇਖਾਵਾਂ",
+          "ਸਮਦਾਬ ਰੇਖਾਵਾਂ"
         ],
-        "explanation": "ਅਪਸਾਰੀ ਹੱਦਾਂ ਉੱਤੇ ਪਲੇਟਾਂ ਦੂਰ ਹੁੰਦੀਆਂ ਹਨ, ਮੈਗਮਾ ਉੱਪਰ ਚੜ੍ਹਦਾ ਹੈ ਅਤੇ ਕਟਕਾਂ ਨਾਲ ਨਵੀਂ ਮਹਾਂਸਾਗਰੀ ਭੂ-ਪੇਪੜੀ ਬਣਦੀ ਹੈ।"
+        "explanation": "ਸਮਡੂੰਘਾਈ ਰੇਖਾਵਾਂ ਬਰਾਬਰ ਡੂੰਘਾਈ ਵਾਲੀਆਂ ਥਾਵਾਂ ਨੂੰ ਮਿਲਾਉਂਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q005",
     "cpId": "WGE-001-CP015",
-    "objective": "trench-subduction",
+    "objective": "challenger-deep-depth",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-ATM-015A",
-      "WGE-ATM-015B"
+      "BGS-FIVE-DEEPS"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Deep ocean trenches most commonly form where:",
+        "stem": "About how deep is the Challenger Deep, the deepest known point of the oceans?",
         "options": [
-          "One plate bends down beneath another at a convergent boundary",
-          "Two plates slide past each other without sinking",
-          "A river deposits sediment on a shelf",
-          "A mid-ocean ridge cools and sinks"
+          "11 km",
+          "5 km",
+          "20 km",
+          "2 km"
         ],
-        "explanation": "Trenches commonly mark subduction zones where oceanic lithosphere bends and descends beneath another plate."
+        "explanation": "Recent surveys put it at about 10,900 m. Mount Everest is about 8,849 m high."
       },
       "hi": {
-        "stem": "गहरे महासागरीय गर्त सामान्यतः कहाँ बनते हैं?",
+        "stem": "महासागरों का सबसे गहरा ज्ञात स्थान चैलेंजर डीप लगभग कितना गहरा है?",
         "options": [
-          "अभिसारी सीमा पर एक प्लेट दूसरी के नीचे मुड़कर धँसती है",
-          "दो प्लेटें बिना धँसे एक-दूसरे के साथ खिसकती हैं",
-          "नदी मग्नतट पर तलछट जमा करती है",
-          "मध्य-महासागरीय कटक ठंडा होकर डूबता है"
+          "11 कि.मी.",
+          "5 कि.मी.",
+          "20 कि.मी.",
+          "2 कि.मी."
         ],
-        "explanation": "महासागरीय गर्त प्रायः सबडक्शन क्षेत्रों को चिह्नित करते हैं, जहाँ महासागरीय स्थलमंडल मुड़कर दूसरी प्लेट के नीचे जाता है।"
+        "explanation": "हाल के सर्वेक्षणों में इसकी गहराई लगभग 10,900 मीटर मिली है। माउंट एवरेस्ट लगभग 8,849 मीटर ऊँचा है।"
       },
       "pa": {
-        "stem": "ਡੂੰਘੀਆਂ ਮਹਾਂਸਾਗਰੀ ਖਾਈਆਂ ਆਮ ਤੌਰ ਤੇ ਕਿੱਥੇ ਬਣਦੀਆਂ ਹਨ?",
+        "stem": "ਮਹਾਂਸਾਗਰਾਂ ਦੀ ਸਭ ਤੋਂ ਡੂੰਘੀ ਜਾਣੀ ਹੋਈ ਥਾਂ ਚੈਲੰਜਰ ਡੀਪ ਲਗਭਗ ਕਿੰਨੀ ਡੂੰਘੀ ਹੈ?",
         "options": [
-          "ਅਭਿਸਾਰੀ ਹੱਦ ਉੱਤੇ ਇੱਕ ਪਲੇਟ ਦੂਜੀ ਹੇਠ ਮੁੜ ਕੇ ਧੱਸਦੀ ਹੈ",
-          "ਦੋ ਪਲੇਟਾਂ ਬਿਨਾਂ ਧੱਸੇ ਇੱਕ-ਦੂਜੇ ਕੋਲੋਂ ਲੰਘਦੀਆਂ ਹਨ",
-          "ਦਰਿਆ ਸ਼ੈਲਫ਼ ਉੱਤੇ ਗਾਰ ਜਮ੍ਹਾਂ ਕਰਦਾ ਹੈ",
-          "ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਕਟਕ ਠੰਡਾ ਹੋ ਕੇ ਡੁੱਬਦਾ ਹੈ"
+          "11 ਕਿ.ਮੀ.",
+          "5 ਕਿ.ਮੀ.",
+          "20 ਕਿ.ਮੀ.",
+          "2 ਕਿ.ਮੀ."
         ],
-        "explanation": "ਮਹਾਂਸਾਗਰੀ ਖਾਈਆਂ ਅਕਸਰ ਸਬਡਕਸ਼ਨ ਖੇਤਰ ਦਰਸਾਉਂਦੀਆਂ ਹਨ, ਜਿੱਥੇ ਮਹਾਂਸਾਗਰੀ ਲਿਥੋਸਫੀਅਰ ਮੁੜ ਕੇ ਦੂਜੀ ਪਲੇਟ ਹੇਠ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਹਾਲੀਆ ਸਰਵੇਖਣਾਂ ਵਿੱਚ ਇਸ ਦੀ ਡੂੰਘਾਈ ਲਗਭਗ 10,900 ਮੀਟਰ ਮਿਲੀ ਹੈ। ਮਾਊਂਟ ਐਵਰੈਸਟ ਲਗਭਗ 8,849 ਮੀਟਰ ਉੱਚਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q006",
     "cpId": "WGE-001-CP015",
-    "objective": "continental-margin-sequence",
+    "objective": "atlantic-deepest-trench",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-ATM-015A",
-      "WGE-ATM-015B"
+      "BGS-FIVE-DEEPS"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Moving seaward from a continent, which sequence correctly describes a typical continental margin?",
+        "stem": "The deepest point of the Atlantic Ocean lies in which trench?",
         "options": [
-          "Abyssal plain → shelf → slope → rise",
-          "Shelf → slope → continental rise → deep-ocean basin",
-          "Trench → shelf → ridge → coastline",
-          "Ridge → shelf → canyon → slope"
+          "Java Trench",
+          "Puerto Rico Trench",
+          "Mariana Trench",
+          "Tonga Trench"
         ],
-        "explanation": "A typical margin descends from shelf to slope and often to a gentler continental rise before the deep-ocean basin."
+        "explanation": "It lies just north of the island of Puerto Rico and is more than 8,000 m deep."
       },
       "hi": {
-        "stem": "महाद्वीप से समुद्र की ओर जाते हुए सामान्य महाद्वीपीय किनारे का सही क्रम कौन-सा है?",
+        "stem": "अटलांटिक महासागर का सबसे गहरा स्थान किस गर्त में है?",
         "options": [
-          "अगाध मैदान → मग्नतट → ढाल → महाद्वीपीय उत्थान",
-          "मग्नतट → ढाल → महाद्वीपीय उत्थान → गहरा महासागरीय बेसिन",
-          "गर्त → मग्नतट → कटक → तटरेखा",
-          "कटक → मग्नतट → घाटी → ढाल"
+          "जावा गर्त",
+          "प्यूर्टो रिको गर्त",
+          "मेरियाना गर्त",
+          "टोंगा गर्त"
         ],
-        "explanation": "सामान्य किनारे पर क्रमशः मग्नतट, ढाल और अक्सर मंद महाद्वीपीय उत्थान के बाद गहरा महासागरीय बेसिन आता है।"
+        "explanation": "यह प्यूर्टो रिको द्वीप के ठीक उत्तर में है और 8,000 मीटर से अधिक गहरा है।"
       },
       "pa": {
-        "stem": "ਮਹਾਂਦੀਪ ਤੋਂ ਸਮੁੰਦਰ ਵੱਲ ਜਾਂਦਿਆਂ ਆਮ ਮਹਾਂਦੀਪੀ ਹਾਸ਼ੀਏ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਦੀ ਸਭ ਤੋਂ ਡੂੰਘੀ ਥਾਂ ਕਿਹੜੀ ਖਾਈ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਅਥਾਹ ਮੈਦਾਨ → ਸ਼ੈਲਫ਼ → ਢਲਾਣ → ਮਹਾਂਦੀਪੀ ਉਭਾਰ",
-          "ਸ਼ੈਲਫ਼ → ਢਲਾਣ → ਮਹਾਂਦੀਪੀ ਉਭਾਰ → ਡੂੰਘਾ ਮਹਾਂਸਾਗਰੀ ਬੇਸਿਨ",
-          "ਖਾਈ → ਸ਼ੈਲਫ਼ → ਕਟਕ → ਤੱਟ-ਰੇਖਾ",
-          "ਕਟਕ → ਸ਼ੈਲਫ਼ → ਘਾਟੀ → ਢਲਾਣ"
+          "ਜਾਵਾ ਖਾਈ",
+          "ਪੋਰਟੋ ਰੀਕੋ ਖਾਈ",
+          "ਮੇਰੀਆਨਾ ਖਾਈ",
+          "ਟੋਂਗਾ ਖਾਈ"
         ],
-        "explanation": "ਆਮ ਹਾਸ਼ੀਏ ਉੱਤੇ ਪਹਿਲਾਂ ਸ਼ੈਲਫ਼, ਫਿਰ ਢਲਾਣ ਅਤੇ ਅਕਸਰ ਹੌਲਾ ਮਹਾਂਦੀਪੀ ਉਭਾਰ ਹੁੰਦਾ ਹੈ, ਉਸ ਤੋਂ ਬਾਅਦ ਡੂੰਘਾ ਮਹਾਂਸਾਗਰੀ ਬੇਸਿਨ ਆਉਂਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਪੋਰਟੋ ਰੀਕੋ ਟਾਪੂ ਦੇ ਬਿਲਕੁਲ ਉੱਤਰ ਵੱਲ ਹੈ ਅਤੇ 8,000 ਮੀਟਰ ਤੋਂ ਵੱਧ ਡੂੰਘੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q007",
     "cpId": "WGE-001-CP015",
-    "objective": "continental-shelf-productivity",
+    "objective": "indian-ocean-deepest-trench",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-ATM-015A",
-      "WGE-ATM-015B"
+      "BGS-FIVE-DEEPS"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Why are many continental-shelf waters biologically productive?",
+        "stem": "The deepest point of the Indian Ocean lies in the:",
         "options": [
-          "They receive sunlight and can gain nutrients from river runoff and upwelling",
-          "They have lower salinity than all nearby deep water",
-          "They are protected from all waves and currents",
-          "They lie below the thermocline throughout the year"
+          "Java (Sunda) Trench",
+          "Kuril Trench",
+          "Puerto Rico Trench",
+          "Peru–Chile Trench"
         ],
-        "explanation": "The shallow shelf receives sunlight, while nutrients can arrive from rivers and from upwelling, supporting marine food webs."
+        "explanation": "It lies to the south of the Indonesian islands of Java and Sumatra."
       },
       "hi": {
-        "stem": "महाद्वीपीय मग्नतट के अनेक जल जैविक रूप से उत्पादक क्यों होते हैं?",
+        "stem": "हिंद महासागर का सबसे गहरा स्थान कहाँ है?",
         "options": [
-          "उन्हें धूप मिलती है और नदी के बहाव या अपवेलिंग से पोषक तत्व मिल सकते हैं",
-          "उनकी लवणता पास के सभी गहरे जल से कम होती है",
-          "वे सभी लहरों और धाराओं से सुरक्षित रहते हैं",
-          "वे पूरे वर्ष ताप-प्रवणता परत के नीचे रहते हैं"
+          "जावा (सुंडा) गर्त",
+          "कुरील गर्त",
+          "प्यूर्टो रिको गर्त",
+          "पेरू-चिली गर्त"
         ],
-        "explanation": "उथले मग्नतट पर धूप पहुँचती है और नदियों तथा ऊपर उठते जल से पोषक तत्व आ सकते हैं; इससे समुद्री खाद्य-जाल को सहारा मिलता है।"
+        "explanation": "यह इंडोनेशिया के जावा और सुमात्रा द्वीपों के दक्षिण में है।"
       },
       "pa": {
-        "stem": "ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ ਦੇ ਕਈ ਪਾਣੀ ਜੈਵਿਕ ਤੌਰ ਤੇ ਉਤਪਾਦਕ ਕਿਉਂ ਹੁੰਦੇ ਹਨ?",
+        "stem": "ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਦੀ ਸਭ ਤੋਂ ਡੂੰਘੀ ਥਾਂ ਕਿੱਥੇ ਹੈ?",
         "options": [
-          "ਉਨ੍ਹਾਂ ਨੂੰ ਧੁੱਪ ਮਿਲਦੀ ਹੈ ਅਤੇ ਦਰਿਆਈ ਵਹਾਅ ਜਾਂ ਉੱਪਰ-ਚੜ੍ਹਦੇ ਪਾਣੀ ਤੋਂ ਪੋਸ਼ਕ ਤੱਤ ਮਿਲ ਸਕਦੇ ਹਨ",
-          "ਉਨ੍ਹਾਂ ਦਾ ਖਾਰਾਪਣ ਨੇੜਲੇ ਸਾਰੇ ਡੂੰਘੇ ਪਾਣੀ ਨਾਲੋਂ ਘੱਟ ਹੁੰਦਾ ਹੈ",
-          "ਉਹ ਸਾਰੀਆਂ ਲਹਿਰਾਂ ਅਤੇ ਧਾਰਾਵਾਂ ਤੋਂ ਬਚੇ ਰਹਿੰਦੇ ਹਨ",
-          "ਉਹ ਸਾਰਾ ਸਾਲ ਤਾਪ-ਢਲਾਣ ਪਰਤ ਤੋਂ ਹੇਠਾਂ ਰਹਿੰਦੇ ਹਨ"
+          "ਜਾਵਾ (ਸੁੰਡਾ) ਖਾਈ",
+          "ਕੁਰੀਲ ਖਾਈ",
+          "ਪੋਰਟੋ ਰੀਕੋ ਖਾਈ",
+          "ਪੇਰੂ-ਚਿਲੀ ਖਾਈ"
         ],
-        "explanation": "ਥੋੜ੍ਹੇ ਡੂੰਘੇ ਸ਼ੈਲਫ਼ ਤੱਕ ਧੁੱਪ ਪਹੁੰਚਦੀ ਹੈ ਅਤੇ ਦਰਿਆਵਾਂ ਜਾਂ ਉੱਪਰ ਚੜ੍ਹਦੇ ਪਾਣੀ ਤੋਂ ਪੋਸ਼ਕ ਤੱਤ ਆ ਸਕਦੇ ਹਨ; ਇਸ ਨਾਲ ਸਮੁੰਦਰੀ ਭੋਜਨ-ਜਾਲ ਨੂੰ ਸਹਾਰਾ ਮਿਲਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਇੰਡੋਨੇਸ਼ੀਆ ਦੇ ਜਾਵਾ ਅਤੇ ਸੁਮਾਤਰਾ ਟਾਪੂਆਂ ਦੇ ਦੱਖਣ ਵੱਲ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q008",
     "cpId": "WGE-001-CP015",
-    "objective": "seamount-guyot",
+    "objective": "thermocline",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-015A",
@@ -312,41 +306,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "What is a guyot?",
+        "stem": "The layer of the ocean in which temperature falls rapidly with depth is called the:",
         "options": [
-          "A deep ocean trench at a subduction zone",
-          "A flat-topped submerged volcanic mountain",
-          "A broad continental shelf",
-          "A sediment-filled river delta"
+          "Continental shelf",
+          "Thermocline",
+          "Troposphere",
+          "Lagoon"
         ],
-        "explanation": "A guyot is a flat-topped seamount, commonly interpreted as a volcanic island summit that was eroded near sea level and later submerged."
+        "explanation": "It separates the warm surface water from the cold deep water."
       },
       "hi": {
-        "stem": "गायोट क्या है?",
+        "stem": "महासागर की वह परत जिसमें गहराई के साथ तापमान तेज़ी से घटता है, क्या कहलाती है?",
         "options": [
-          "सबडक्शन क्षेत्र की गहरी महासागरीय खाई",
-          "चपटी चोटी वाला जलमग्न ज्वालामुखीय पर्वत",
-          "विस्तृत महाद्वीपीय मग्नतट",
-          "तलछट से भरा नदी डेल्टा"
+          "महाद्वीपीय मग्नतट",
+          "ताप प्रवणता परत (थर्मोक्लाइन)",
+          "क्षोभमंडल",
+          "लैगून"
         ],
-        "explanation": "गायोट चपटी चोटी वाला समुद्री पर्वत है; इसे प्रायः समुद्र-स्तर के पास अपरदित होकर बाद में डूबे ज्वालामुखीय द्वीप का अवशेष माना जाता है।"
+        "explanation": "यह गर्म सतही जल को ठंडे गहरे जल से अलग करती है।"
       },
       "pa": {
-        "stem": "ਗਾਇਓਟ ਕੀ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਮਹਾਂਸਾਗਰ ਦੀ ਉਹ ਪਰਤ, ਜਿਸ ਵਿੱਚ ਡੂੰਘਾਈ ਨਾਲ ਤਾਪਮਾਨ ਤੇਜ਼ੀ ਨਾਲ ਘਟਦਾ ਹੈ, ਕੀ ਅਖਵਾਉਂਦੀ ਹੈ?",
         "options": [
-          "ਸਬਡਕਸ਼ਨ ਖੇਤਰ ਦੀ ਡੂੰਘੀ ਮਹਾਂਸਾਗਰੀ ਖਾਈ",
-          "ਚਪਟੀ ਚੋਟੀ ਵਾਲਾ ਡੁੱਬਿਆ ਜਵਾਲਾਮੁਖੀ ਪਹਾੜ",
-          "ਵਿਸ਼ਾਲ ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼",
-          "ਗਾਰ ਨਾਲ ਭਰਿਆ ਦਰਿਆਈ ਡੈਲਟਾ"
+          "ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼",
+          "ਥਰਮੋਕਲਾਈਨ",
+          "ਟਰੋਪੋਸਫੀਅਰ",
+          "ਲੈਗੂਨ"
         ],
-        "explanation": "ਗਾਇਓਟ ਚਪਟੀ ਚੋਟੀ ਵਾਲਾ ਸਮੁੰਦਰੀ ਪਹਾੜ ਹੁੰਦਾ ਹੈ; ਇਸ ਨੂੰ ਅਕਸਰ ਸਮੁੰਦਰ-ਪੱਧਰ ਨੇੜੇ ਘਿਸ ਕੇ ਬਾਅਦ ਵਿੱਚ ਡੁੱਬੇ ਜਵਾਲਾਮੁਖੀ ਟਾਪੂ ਦਾ ਅਵਸ਼ੇਸ਼ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਗਰਮ ਸਤਹੀ ਪਾਣੀ ਨੂੰ ਠੰਢੇ ਡੂੰਘੇ ਪਾਣੀ ਤੋਂ ਵੱਖ ਕਰਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q009",
     "cpId": "WGE-001-CP015",
-    "objective": "ocean-seamount",
+    "objective": "fathom-unit",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-015A",
@@ -355,41 +349,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "A seamount is best described as:",
+        "stem": "The fathom is a unit used to measure:",
         "options": [
-          "A flat plain below the continental shelf",
-          "An isolated underwater mountain, commonly volcanic in origin",
-          "A narrow coastal lagoon",
-          "A broad trench running beside a continent"
+          "Speed of wind",
+          "Depth of water",
+          "Salinity of water",
+          "Height of mountains"
         ],
-        "explanation": "Seamounts are underwater mountains rising from the seafloor; many are volcanic, though not all reach the surface."
+        "explanation": "One fathom is equal to 6 feet, or about 1.83 m."
       },
       "hi": {
-        "stem": "समुद्री पर्वत का सबसे उपयुक्त वर्णन क्या है?",
+        "stem": "फ़ैदम का उपयोग क्या मापने के लिए होता है?",
         "options": [
-          "महाद्वीपीय मग्नतट के नीचे समतल मैदान",
-          "समुद्र तल से उठता अकेला जलमग्न पर्वत, जो प्रायः ज्वालामुखीय होता है",
-          "संकरा तटीय लैगून",
-          "महाद्वीप के साथ चलने वाला चौड़ा गर्त"
+          "पवन की गति",
+          "पानी की गहराई",
+          "पानी की लवणता",
+          "पर्वतों की ऊँचाई"
         ],
-        "explanation": "समुद्री पर्वत समुद्र तल से उठने वाले जलमग्न पर्वत हैं; कई ज्वालामुखीय होते हैं, पर सभी सतह तक नहीं पहुँचते।"
+        "explanation": "एक फ़ैदम 6 फ़ुट यानी लगभग 1.83 मीटर के बराबर होता है।"
       },
       "pa": {
-        "stem": "ਸਮੁੰਦਰੀ ਪਹਾੜ ਦਾ ਸਭ ਤੋਂ ਢੁੱਕਵਾਂ ਵਰਣਨ ਕੀ ਹੈ?",
+        "stem": "ਫ਼ੈਦਮ ਕੀ ਮਾਪਣ ਦੀ ਇਕਾਈ ਹੈ?",
         "options": [
-          "ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ ਹੇਠ ਸਮਤਲ ਮੈਦਾਨ",
-          "ਸਮੁੰਦਰੀ ਤਲ ਤੋਂ ਉੱਠਦਾ ਇਕੱਲਾ ਡੁੱਬਿਆ ਪਹਾੜ, ਜੋ ਅਕਸਰ ਜਵਾਲਾਮੁਖੀ ਹੁੰਦਾ ਹੈ",
-          "ਤੰਗ ਤੱਟੀ ਝੀਲ",
-          "ਮਹਾਂਦੀਪ ਨਾਲ ਲੱਗਦੀ ਚੌੜੀ ਖਾਈ"
+          "ਹਵਾ ਦੀ ਰਫ਼ਤਾਰ",
+          "ਪਾਣੀ ਦੀ ਡੂੰਘਾਈ",
+          "ਪਾਣੀ ਦਾ ਖਾਰਾਪਣ",
+          "ਪਹਾੜਾਂ ਦੀ ਉਚਾਈ"
         ],
-        "explanation": "ਸਮੁੰਦਰੀ ਪਹਾੜ ਸਮੁੰਦਰੀ ਤਲ ਤੋਂ ਉੱਠਣ ਵਾਲੇ ਡੁੱਬੇ ਪਹਾੜ ਹੁੰਦੇ ਹਨ; ਕਈ ਜਵਾਲਾਮੁਖੀ ਹੁੰਦੇ ਹਨ, ਪਰ ਸਾਰੇ ਸਤਹ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚਦੇ।"
+        "explanation": "ਇੱਕ ਫ਼ੈਦਮ 6 ਫੁੱਟ ਯਾਨੀ ਲਗਭਗ 1.83 ਮੀਟਰ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q010",
     "cpId": "WGE-001-CP015",
-    "objective": "ocean-temperature-depth",
+    "objective": "shelf-fishing-grounds",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-015C"
@@ -397,41 +391,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "How does ocean-water temperature generally change below the sunlit surface layer?",
+        "stem": "Most of the world's major fishing grounds lie on the:",
         "options": [
-          "It falls with depth, often rapidly through the thermocline",
-          "It rises steadily as pressure increases",
-          "It falls at the same rate through every ocean layer",
-          "It remains nearly constant through the thermocline"
+          "Continental shelf",
+          "Abyssal plain",
+          "Ocean trench",
+          "Mid-ocean ridge"
         ],
-        "explanation": "The thermocline is the layer where temperature declines rapidly between warmer surface water and colder deep water."
+        "explanation": "Sunlight reaches this shallow water, so plankton, the food of fish, grows well."
       },
       "hi": {
-        "stem": "सूर्यप्रकाशित सतही परत के नीचे महासागर के जल का तापमान सामान्यतः कैसे बदलता है?",
+        "stem": "विश्व के अधिकांश प्रमुख मत्स्य क्षेत्र कहाँ हैं?",
         "options": [
-          "गहराई के साथ घटता है और ताप-प्रवणता परत में तेजी से गिर सकता है",
-          "दाब बढ़ने के साथ लगातार बढ़ता है",
-          "हर महासागरीय परत में समान दर से घटता है",
-          "ताप-प्रवणता परत में लगभग स्थिर रहता है"
+          "महाद्वीपीय मग्नतट पर",
+          "वितलीय मैदान पर",
+          "महासागरीय गर्त में",
+          "मध्य-महासागरीय कटक पर"
         ],
-        "explanation": "ताप-प्रवणता परत में गर्म सतही जल और ठंडे गहरे जल के बीच तापमान तेजी से घटता है।"
+        "explanation": "इस उथले जल में सूर्य का प्रकाश पहुँचता है, इसलिए मछलियों का भोजन प्लवक अच्छी तरह बढ़ता है।"
       },
       "pa": {
-        "stem": "ਧੁੱਪ ਪਹੁੰਚਣ ਵਾਲੀ ਉੱਪਰੀ ਪਰਤ ਹੇਠ ਸਮੁੰਦਰੀ ਪਾਣੀ ਦਾ ਤਾਪਮਾਨ ਆਮ ਤੌਰ ਤੇ ਕਿਵੇਂ ਬਦਲਦਾ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੇ ਬਹੁਤੇ ਮੁੱਖ ਮੱਛੀ ਫੜਨ ਵਾਲੇ ਖੇਤਰ ਕਿੱਥੇ ਹਨ?",
         "options": [
-          "ਡੂੰਘਾਈ ਨਾਲ ਘਟਦਾ ਹੈ ਅਤੇ ਤਾਪ-ਢਲਾਣ ਪਰਤ ਵਿੱਚ ਤੇਜ਼ੀ ਨਾਲ ਡਿੱਗ ਸਕਦਾ ਹੈ",
-          "ਦਬਾਅ ਵਧਣ ਨਾਲ ਲਗਾਤਾਰ ਵਧਦਾ ਹੈ",
-          "ਹਰ ਮਹਾਂਸਾਗਰੀ ਪਰਤ ਵਿੱਚ ਇਕੋ ਦਰ ਨਾਲ ਘਟਦਾ ਹੈ",
-          "ਤਾਪ-ਢਲਾਣ ਪਰਤ ਵਿੱਚ ਲਗਭਗ ਥਿਰ ਰਹਿੰਦਾ ਹੈ"
+          "ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ ਉੱਤੇ",
+          "ਡੂੰਘੇ ਸਮੁੰਦਰੀ ਮੈਦਾਨ ਉੱਤੇ",
+          "ਸਮੁੰਦਰੀ ਖਾਈ ਵਿੱਚ",
+          "ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਪਹਾੜੀ ਲੜੀ ਉੱਤੇ"
         ],
-        "explanation": "ਤਾਪ-ਢਲਾਣ ਪਰਤ ਵਿੱਚ ਗਰਮ ਸਤਹੀ ਪਾਣੀ ਅਤੇ ਠੰਡੇ ਡੂੰਘੇ ਪਾਣੀ ਵਿਚਕਾਰ ਤਾਪਮਾਨ ਤੇਜ਼ੀ ਨਾਲ ਘਟਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਘੱਟ ਡੂੰਘੇ ਪਾਣੀ ਵਿੱਚ ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਪਹੁੰਚਦੀ ਹੈ, ਇਸ ਲਈ ਮੱਛੀਆਂ ਦਾ ਭੋਜਨ ਪਲੈਂਕਟਨ ਚੰਗਾ ਵਧਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q011",
     "cpId": "WGE-001-CP015",
-    "objective": "thermocline-definition",
+    "objective": "shelf-edge-depth",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-015C"
@@ -439,213 +433,209 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "The thermocline is the ocean layer in which:",
+        "stem": "The outer edge of the continental shelf usually lies at a depth of about:",
         "options": [
-          "Salinity changes rapidly with depth",
-          "Water density remains constant at every depth",
-          "Temperature changes rapidly with depth",
-          "Currents stop moving between surface and deep water"
+          "2,000 to 3,000 m",
+          "5,000 to 6,000 m",
+          "100 to 200 m",
+          "10,000 to 11,000 m"
         ],
-        "explanation": "A thermocline separates warmer mixed surface water from much colder deep water through a rapid temperature gradient."
+        "explanation": "Beyond this edge, the sea floor falls steeply as the continental slope."
       },
       "hi": {
-        "stem": "ताप-प्रवणता परत महासागर की वह परत है जिसमें:",
+        "stem": "महाद्वीपीय मग्नतट का बाहरी किनारा आमतौर पर लगभग कितनी गहराई पर होता है?",
         "options": [
-          "गहराई के साथ लवणता तेजी से बदलती है",
-          "हर गहराई पर जल का घनत्व स्थिर रहता है",
-          "गहराई के साथ तापमान तेजी से बदलता है",
-          "सतही और गहरे जल के बीच धाराएँ रुक जाती हैं"
+          "2,000 से 3,000 मीटर",
+          "5,000 से 6,000 मीटर",
+          "100 से 200 मीटर",
+          "10,000 से 11,000 मीटर"
         ],
-        "explanation": "ताप-प्रवणता परत गर्म मिश्रित सतही जल को बहुत ठंडे गहरे जल से अलग करती है; इसमें तापमान तेजी से घटता है।"
+        "explanation": "इस किनारे के आगे समुद्र तल महाद्वीपीय ढाल के रूप में तेज़ी से नीचे जाता है।"
       },
       "pa": {
-        "stem": "ਤਾਪ-ਢਲਾਣ ਪਰਤ ਸਮੁੰਦਰ ਦੀ ਉਹ ਪਰਤ ਹੈ ਜਿਸ ਵਿੱਚ:",
+        "stem": "ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ ਦਾ ਬਾਹਰਲਾ ਕਿਨਾਰਾ ਆਮ ਤੌਰ ’ਤੇ ਲਗਭਗ ਕਿੰਨੀ ਡੂੰਘਾਈ ਉੱਤੇ ਹੁੰਦਾ ਹੈ?",
         "options": [
-          "ਡੂੰਘਾਈ ਨਾਲ ਖਾਰਾਪਣ ਤੇਜ਼ੀ ਨਾਲ ਬਦਲਦਾ ਹੈ",
-          "ਹਰ ਡੂੰਘਾਈ ਉੱਤੇ ਪਾਣੀ ਦੀ ਘਣਤਾ ਥਿਰ ਰਹਿੰਦੀ ਹੈ",
-          "ਡੂੰਘਾਈ ਨਾਲ ਤਾਪਮਾਨ ਤੇਜ਼ੀ ਨਾਲ ਬਦਲਦਾ ਹੈ",
-          "ਸਤਹੀ ਅਤੇ ਡੂੰਘੇ ਪਾਣੀ ਵਿਚਕਾਰ ਧਾਰਾਵਾਂ ਰੁਕ ਜਾਂਦੀਆਂ ਹਨ"
+          "2,000 ਤੋਂ 3,000 ਮੀਟਰ",
+          "5,000 ਤੋਂ 6,000 ਮੀਟਰ",
+          "100 ਤੋਂ 200 ਮੀਟਰ",
+          "10,000 ਤੋਂ 11,000 ਮੀਟਰ"
         ],
-        "explanation": "ਤਾਪ-ਢਲਾਣ ਪਰਤ ਗਰਮ ਰਲੇ ਹੋਏ ਸਤਹੀ ਪਾਣੀ ਨੂੰ ਬਹੁਤ ਠੰਡੇ ਡੂੰਘੇ ਪਾਣੀ ਤੋਂ ਵੱਖ ਕਰਦੀ ਹੈ; ਇਸ ਵਿੱਚ ਤਾਪਮਾਨ ਤੇਜ਼ੀ ਨਾਲ ਘਟਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਕਿਨਾਰੇ ਤੋਂ ਅੱਗੇ ਸਮੁੰਦਰ ਦਾ ਤਲ ਮਹਾਂਦੀਪੀ ਢਲਾਣ ਦੇ ਰੂਪ ਵਿੱਚ ਤੇਜ਼ੀ ਨਾਲ ਹੇਠਾਂ ਜਾਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q012",
     "cpId": "WGE-001-CP015",
-    "objective": "ocean-salinity-evaporation",
+    "objective": "saltiest-sea",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-ATM-015A",
-      "WGE-ATM-015B"
+      "RWU-SALINITY"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Where evaporation greatly exceeds precipitation, what is the likely effect on surface salinity?",
+        "stem": "Which of these seas has the highest salinity?",
         "options": [
-          "Salinity falls as freshwater is added by precipitation",
-          "Salinity rises as water is removed but most dissolved salts remain",
-          "Salinity falls because evaporation removes salt before water",
-          "Salinity stays unchanged whenever the sea is enclosed"
+          "Baltic Sea",
+          "Red Sea",
+          "Black Sea",
+          "North Sea"
         ],
-        "explanation": "Evaporation removes water while leaving most dissolved salts behind, tending to increase salinity."
+        "explanation": "Evaporation is very high there, rain is very little and no large river flows into it."
       },
       "hi": {
-        "stem": "जहाँ वाष्पीकरण वर्षा से बहुत अधिक हो, वहाँ सतही लवणता पर क्या प्रभाव पड़ने की संभावना है?",
+        "stem": "इनमें से किस सागर की लवणता सबसे अधिक है?",
         "options": [
-          "वर्षा से मीठा जल जुड़ने पर लवणता घटती है",
-          "जल हटने पर भी अधिकांश घुले लवण रह जाते हैं, इसलिए लवणता बढ़ती है",
-          "लवणता घटती है क्योंकि वाष्पीकरण में जल से पहले लवण उड़ते हैं",
-          "समुद्र बंद होने पर लवणता नहीं बदलती"
+          "बाल्टिक सागर",
+          "लाल सागर",
+          "काला सागर",
+          "उत्तरी सागर"
         ],
-        "explanation": "वाष्पीकरण जल को हटाता है जबकि अधिकांश घुले लवण पीछे रह जाते हैं; इससे लवणता बढ़ने की प्रवृत्ति होती है।"
+        "explanation": "वहाँ वाष्पीकरण बहुत अधिक और वर्षा बहुत कम है तथा कोई बड़ी नदी उसमें नहीं गिरती।"
       },
       "pa": {
-        "stem": "ਜਿੱਥੇ ਵਾਸ਼ਪੀਕਰਨ ਮੀਂਹ ਨਾਲੋਂ ਕਾਫ਼ੀ ਵੱਧ ਹੋਵੇ, ਉੱਥੇ ਸਤਹੀ ਖਾਰਾਪਣ ਉੱਤੇ ਕੀ ਅਸਰ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਹੈ?",
+        "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸਾਗਰ ਦਾ ਖਾਰਾਪਣ ਸਭ ਤੋਂ ਵੱਧ ਹੈ?",
         "options": [
-          "ਮੀਂਹ ਨਾਲ ਮਿੱਠਾ ਪਾਣੀ ਮਿਲਣ ਤੇ ਖਾਰਾਪਣ ਘਟਦਾ ਹੈ",
-          "ਪਾਣੀ ਹਟਣ ਉੱਤੇ ਵੀ ਬਹੁਤੇ ਘੁਲੇ ਲੂਣ ਰਹਿ ਜਾਂਦੇ ਹਨ, ਇਸ ਲਈ ਖਾਰਾਪਣ ਵਧਦਾ ਹੈ",
-          "ਖਾਰਾਪਣ ਘਟਦਾ ਹੈ ਕਿਉਂਕਿ ਵਾਸ਼ਪੀਕਰਨ ਵਿੱਚ ਪਾਣੀ ਤੋਂ ਪਹਿਲਾਂ ਲੂਣ ਉੱਡਦੇ ਹਨ",
-          "ਸਮੁੰਦਰ ਬੰਦ ਹੋਣ ਨਾਲ ਖਾਰਾਪਣ ਨਹੀਂ ਬਦਲਦਾ"
+          "ਬਾਲਟਿਕ ਸਾਗਰ",
+          "ਲਾਲ ਸਾਗਰ",
+          "ਕਾਲਾ ਸਾਗਰ",
+          "ਉੱਤਰੀ ਸਾਗਰ"
         ],
-        "explanation": "ਵਾਸ਼ਪੀਕਰਨ ਪਾਣੀ ਹਟਾਉਂਦਾ ਹੈ ਜਦਕਿ ਬਹੁਤੇ ਘੁਲੇ ਲੂਣ ਪਿੱਛੇ ਰਹਿ ਜਾਂਦੇ ਹਨ; ਇਸ ਨਾਲ ਖਾਰਾਪਣ ਵਧਣ ਦੀ ਰੁਝਾਨ ਹੁੰਦੀ ਹੈ।"
+        "explanation": "ਉੱਥੇ ਵਾਸ਼ਪੀਕਰਨ ਬਹੁਤ ਵੱਧ ਅਤੇ ਮੀਂਹ ਬਹੁਤ ਘੱਟ ਹੈ ਅਤੇ ਕੋਈ ਵੱਡਾ ਦਰਿਆ ਉਸ ਵਿੱਚ ਨਹੀਂ ਡਿੱਗਦਾ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q013",
     "cpId": "WGE-001-CP015",
-    "objective": "ocean-salinity-river-input",
+    "objective": "baltic-low-salinity",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-ATM-015A",
-      "WGE-ATM-015B"
+      "RWU-SALINITY"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Why is surface water near a large river mouth often less saline than nearby open-ocean water?",
+        "stem": "Why is the salinity of the Baltic Sea very low?",
         "options": [
-          "Freshwater input dilutes the seawater",
-          "High evaporation concentrates salts near the mouth",
-          "Upwelling brings salt-free water to the surface",
-          "Tidal mixing removes dissolved salts from the sea"
+          "Many rivers bring fresh water into it",
+          "It lies on the Equator",
+          "It has very high evaporation",
+          "It has no link with any ocean"
         ],
-        "explanation": "Freshwater runoff lowers salinity near river mouths by mixing with and diluting seawater."
+        "explanation": "Low temperature also keeps evaporation low."
       },
       "hi": {
-        "stem": "बड़े नदी मुहाने के पास सतही जल खुले महासागर से कम खारा क्यों हो सकता है?",
+        "stem": "बाल्टिक सागर की लवणता बहुत कम क्यों है?",
         "options": [
-          "मीठे जल का प्रवाह समुद्री जल को पतला करता है",
-          "तेज वाष्पीकरण मुहाने के पास लवणों को सघन करता है",
-          "अपवेलिंग लवण-रहित जल को सतह तक लाती है",
-          "ज्वारीय मिश्रण समुद्र से घुले लवण हटा देता है"
+          "कई नदियाँ इसमें मीठा जल लाती हैं",
+          "यह भूमध्य रेखा पर है",
+          "यहाँ वाष्पीकरण बहुत अधिक है",
+          "इसका किसी महासागर से संबंध नहीं है"
         ],
-        "explanation": "मीठे जल का बहाव समुद्री जल में मिलकर नदी मुहानों के पास लवणता कम करता है।"
+        "explanation": "कम तापमान के कारण वाष्पीकरण भी कम होता है।"
       },
       "pa": {
-        "stem": "ਵੱਡੇ ਦਰਿਆਈ ਮੁਹਾਣੇ ਨੇੜੇ ਸਤਹੀ ਪਾਣੀ ਖੁੱਲ੍ਹੇ ਸਮੁੰਦਰ ਨਾਲੋਂ ਘੱਟ ਖਾਰਾ ਕਿਉਂ ਹੋ ਸਕਦਾ ਹੈ?",
+        "stem": "ਬਾਲਟਿਕ ਸਾਗਰ ਦਾ ਖਾਰਾਪਣ ਬਹੁਤ ਘੱਟ ਕਿਉਂ ਹੈ?",
         "options": [
-          "ਮਿੱਠੇ ਪਾਣੀ ਦਾ ਵਹਾਅ ਸਮੁੰਦਰੀ ਪਾਣੀ ਨੂੰ ਪਤਲਾ ਕਰਦਾ ਹੈ",
-          "ਤੇਜ਼ ਵਾਸ਼ਪੀਕਰਨ ਮੁਹਾਣੇ ਨੇੜੇ ਲੂਣਾਂ ਨੂੰ ਸੰਘਣਾ ਕਰਦਾ ਹੈ",
-          "ਉੱਪਰ-ਚੜ੍ਹਦਾ ਪਾਣੀ ਲੂਣ-ਰਹਿਤ ਪਾਣੀ ਸਤਹ ਤੱਕ ਲਿਆਉਂਦਾ ਹੈ",
-          "ਜਵਾਰੀ ਮਿਲਾਵਟ ਸਮੁੰਦਰ ਵਿਚੋਂ ਘੁਲੇ ਲੂਣ ਹਟਾ ਦਿੰਦੀ ਹੈ"
+          "ਕਈ ਦਰਿਆ ਇਸ ਵਿੱਚ ਮਿੱਠਾ ਪਾਣੀ ਲਿਆਉਂਦੇ ਹਨ",
+          "ਇਹ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਹੈ",
+          "ਇੱਥੇ ਵਾਸ਼ਪੀਕਰਨ ਬਹੁਤ ਵੱਧ ਹੈ",
+          "ਇਹ ਕਿਸੇ ਮਹਾਂਸਾਗਰ ਨਾਲ ਨਹੀਂ ਜੁੜਿਆ"
         ],
-        "explanation": "ਮਿੱਠੇ ਪਾਣੀ ਦਾ ਵਹਾਅ ਸਮੁੰਦਰੀ ਪਾਣੀ ਨਾਲ ਮਿਲ ਕੇ ਦਰਿਆਈ ਮੁਹਾਣਿਆਂ ਨੇੜੇ ਖਾਰਾਪਣ ਘਟਾਉਂਦਾ ਹੈ।"
+        "explanation": "ਘੱਟ ਤਾਪਮਾਨ ਕਾਰਨ ਵਾਸ਼ਪੀਕਰਨ ਵੀ ਘੱਟ ਹੁੰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q014",
     "cpId": "WGE-001-CP015",
-    "objective": "ocean-salinity-high-latitudes",
+    "objective": "evaporation-salinity-statements",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-ATM-015A",
-      "WGE-ATM-015B"
+      "RWU-SALINITY"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which process can lower surface salinity in a high-latitude ocean region?",
+        "stem": "Consider the following statements:\nI. High evaporation increases the salinity of sea water.\nII. Heavy rain increases the salinity of sea water.\nWhich of the above statements is/are correct?",
         "options": [
-          "Rapid evaporation under subtropical high pressure",
-          "Freshwater from precipitation, ice melt or river runoff",
-          "Formation of sea ice removing freshwater from seawater",
-          "Strong sunlight throughout the polar night"
+          "Only II",
+          "Only I",
+          "Both I and II",
+          "Neither I nor II"
         ],
-        "explanation": "Precipitation, melting ice and river runoff add freshwater and can reduce surface salinity."
+        "explanation": "Statement II is wrong. Rain adds fresh water and lowers salinity."
       },
       "hi": {
-        "stem": "उच्च अक्षांश के महासागरीय क्षेत्र में कौन-सी प्रक्रिया सतही लवणता घटा सकती है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. अधिक वाष्पीकरण समुद्री जल की लवणता बढ़ाता है।\nII. भारी वर्षा समुद्री जल की लवणता बढ़ाती है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
         "options": [
-          "उपोष्ण उच्चदाब में तेज वाष्पीकरण",
-          "वर्षा, हिम-पिघलन या नदी बहाव से मीठे जल का मिलना",
-          "समुद्री हिम बनने पर समुद्र से मीठा जल निकलना",
-          "ध्रुवीय रात में तेज धूप"
+          "केवल II",
+          "केवल I",
+          "I और II दोनों",
+          "न I, न II"
         ],
-        "explanation": "वर्षा, पिघलती हिम और नदी का बहाव मीठा जल जोड़ते हैं और सतही लवणता घटा सकते हैं।"
+        "explanation": "कथन II गलत है। वर्षा मीठा जल जोड़ती है और लवणता घटाती है।"
       },
       "pa": {
-        "stem": "ਉੱਚੇ ਅਕਸ਼ਾਂਸ਼ਾਂ ਵਾਲੇ ਸਮੁੰਦਰੀ ਖੇਤਰ ਵਿੱਚ ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਸਤਹੀ ਖਾਰਾਪਣ ਘਟਾ ਸਕਦੀ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਵੱਧ ਵਾਸ਼ਪੀਕਰਨ ਸਮੁੰਦਰੀ ਪਾਣੀ ਦਾ ਖਾਰਾਪਣ ਵਧਾਉਂਦਾ ਹੈ।\nII. ਭਾਰੀ ਮੀਂਹ ਸਮੁੰਦਰੀ ਪਾਣੀ ਦਾ ਖਾਰਾਪਣ ਵਧਾਉਂਦਾ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
         "options": [
-          "ਉਪ-ਉੱਸ਼ਣ ਉੱਚ ਦਬਾਅ ਹੇਠ ਤੇਜ਼ ਵਾਸ਼ਪੀਕਰਨ",
-          "ਮੀਂਹ, ਪਿਘਲੀ ਬਰਫ਼ ਜਾਂ ਦਰਿਆਈ ਵਹਾਅ ਤੋਂ ਮਿੱਠੇ ਪਾਣੀ ਦਾ ਮਿਲਣਾ",
-          "ਸਮੁੰਦਰੀ ਬਰਫ਼ ਬਣਨ ਨਾਲ ਸਮੁੰਦਰ ਵਿਚੋਂ ਮਿੱਠਾ ਪਾਣੀ ਨਿਕਲਣਾ",
-          "ਧਰੁਵੀ ਰਾਤ ਵਿੱਚ ਤੇਜ਼ ਧੁੱਪ"
+          "ਸਿਰਫ਼ II",
+          "ਸਿਰਫ਼ I",
+          "I ਅਤੇ II ਦੋਵੇਂ",
+          "ਨਾ I, ਨਾ II"
         ],
-        "explanation": "ਮੀਂਹ, ਪਿਘਲਦੀ ਬਰਫ਼ ਅਤੇ ਦਰਿਆਈ ਵਹਾਅ ਮਿੱਠਾ ਪਾਣੀ ਜੋੜਦੇ ਹਨ ਅਤੇ ਸਤਹੀ ਖਾਰਾਪਣ ਘਟਾ ਸਕਦੇ ਹਨ।"
+        "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਮੀਂਹ ਮਿੱਠਾ ਪਾਣੀ ਜੋੜਦਾ ਹੈ ਅਤੇ ਖਾਰਾਪਣ ਘਟਾਉਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q015",
     "cpId": "WGE-001-CP015",
-    "objective": "ocean-salinity-seaice-brine",
+    "objective": "equator-salinity-reason",
     "difficulty": "Hard",
     "sourceIds": [
-      "WGE-ATM-015A",
-      "WGE-ATM-015B"
+      "RWU-SALINITY"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "What happens to the salinity of nearby seawater as sea ice forms?",
+        "stem": "Assertion (A): Surface sea water near the Equator is less salty than near the Tropics.\nReason (R): Rainfall near the Equator is heavy, while the areas near the Tropics are dry.",
         "options": [
-          "It tends to increase because most salt is excluded from the ice",
-          "It tends to decrease because sea ice adds freshwater to the water below",
-          "It remains unchanged because freezing removes neither salt nor water",
-          "It changes only when tides turn"
+          "Both A and R are true, and R explains A",
+          "Both A and R are true, but R does not explain A",
+          "A is true, but R is false",
+          "A is false, but R is true"
         ],
-        "explanation": "Sea-ice formation generally rejects most salt into surrounding water, increasing its salinity and density."
+        "explanation": "Salinity is highest at about 20° to 30° latitude, where evaporation is more than rainfall."
       },
       "hi": {
-        "stem": "समुद्री हिम बनने पर पास के समुद्री जल की लवणता पर क्या असर होता है?",
+        "stem": "अभिकथन (A): भूमध्य रेखा के पास सतही समुद्री जल कर्क और मकर रेखाओं के पास के जल से कम खारा है।\nकारण (R): भूमध्य रेखा के पास वर्षा भारी होती है, जबकि कर्क और मकर रेखाओं के पास के क्षेत्र शुष्क हैं।",
         "options": [
-          "अधिकांश लवण हिम में नहीं जाते, इसलिए लवणता बढ़ने की प्रवृत्ति होती है",
-          "समुद्री हिम नीचे के जल में मीठा जल जोड़ती है, इसलिए लवणता घटती है",
-          "हिम बनने में न लवण हटता है न जल, इसलिए लवणता स्थिर रहती है",
-          "लवणता केवल ज्वार बदलने पर बदलती है"
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A सही है, पर R ग़लत है",
+          "A ग़लत है, पर R सही है"
         ],
-        "explanation": "समुद्री हिम बनने पर अधिकांश लवण आसपास के जल में रह जाते हैं; इससे उसकी लवणता और घनत्व बढ़ने की प्रवृत्ति होती है।"
+        "explanation": "लवणता लगभग 20° से 30° अक्षांशों पर सबसे अधिक होती है, जहाँ वाष्पीकरण वर्षा से अधिक है।"
       },
       "pa": {
-        "stem": "ਸਮੁੰਦਰੀ ਬਰਫ਼ ਬਣਨ ਨਾਲ ਨੇੜਲੇ ਸਮੁੰਦਰੀ ਪਾਣੀ ਦੇ ਖਾਰਾਪਣ ਉੱਤੇ ਕੀ ਅਸਰ ਪੈਂਦਾ ਹੈ?",
+        "stem": "ਕਥਨ (A): ਭੂ-ਮੱਧ ਰੇਖਾ ਨੇੜੇ ਸਤਹੀ ਸਮੁੰਦਰੀ ਪਾਣੀ ਕਰਕ ਅਤੇ ਮਕਰ ਰੇਖਾਵਾਂ ਨੇੜਲੇ ਪਾਣੀ ਨਾਲੋਂ ਘੱਟ ਖਾਰਾ ਹੈ।\nਕਾਰਨ (R): ਭੂ-ਮੱਧ ਰੇਖਾ ਨੇੜੇ ਮੀਂਹ ਭਾਰੀ ਪੈਂਦਾ ਹੈ, ਜਦਕਿ ਕਰਕ ਅਤੇ ਮਕਰ ਰੇਖਾਵਾਂ ਨੇੜਲੇ ਖੇਤਰ ਖੁਸ਼ਕ ਹਨ।",
         "options": [
-          "ਜ਼ਿਆਦਾਤਰ ਲੂਣ ਬਰਫ਼ ਵਿੱਚ ਨਹੀਂ ਜਾਂਦਾ, ਇਸ ਲਈ ਖਾਰਾਪਣ ਵਧਣ ਦੀ ਰੁਝਾਨ ਹੁੰਦੀ ਹੈ",
-          "ਸਮੁੰਦਰੀ ਬਰਫ਼ ਹੇਠਲੇ ਪਾਣੀ ਵਿੱਚ ਮਿੱਠਾ ਪਾਣੀ ਜੋੜਦੀ ਹੈ, ਇਸ ਲਈ ਖਾਰਾਪਣ ਘਟਦਾ ਹੈ",
-          "ਬਰਫ਼ ਬਣਨ ਨਾਲ ਨਾ ਲੂਣ ਹਟਦਾ ਹੈ ਨਾ ਪਾਣੀ, ਇਸ ਲਈ ਖਾਰਾਪਣ ਥਿਰ ਰਹਿੰਦਾ ਹੈ",
-          "ਖਾਰਾਪਣ ਸਿਰਫ਼ ਜਵਾਰ ਬਦਲਣ ਨਾਲ ਬਦਲਦਾ ਹੈ"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
         ],
-        "explanation": "ਸਮੁੰਦਰੀ ਬਰਫ਼ ਬਣਨ ਵੇਲੇ ਬਹੁਤਾ ਲੂਣ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਪਾਣੀ ਵਿੱਚ ਰਹਿ ਜਾਂਦਾ ਹੈ; ਇਸ ਨਾਲ ਉਸ ਦਾ ਖਾਰਾਪਣ ਅਤੇ ਘਣਤਾ ਵਧਣ ਦੀ ਰੁਝਾਨ ਹੁੰਦੀ ਹੈ।"
+        "explanation": "ਖਾਰਾਪਣ ਲਗਭਗ 20° ਤੋਂ 30° ਅਕਸ਼ਾਂਸ਼ਾਂ ਉੱਤੇ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ, ਜਿੱਥੇ ਵਾਸ਼ਪੀਕਰਨ ਮੀਂਹ ਨਾਲੋਂ ਵੱਧ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q016",
     "cpId": "WGE-001-CP015",
-    "objective": "ocean-latitudinal-temperature",
+    "objective": "halocline",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-015A",
@@ -654,41 +644,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Why does average surface-ocean temperature generally decrease from the tropics toward the poles?",
+        "stem": "In the halocline layer of the ocean, which property changes rapidly with depth?",
         "options": [
-          "Solar energy arrives at a lower angle and is spread over a larger area at high latitudes",
-          "The water is farther from the Moon’s orbit",
-          "High salinity prevents sunlight from warming the water",
-          "Earth’s rotation draws heat away from the poles"
+          "Salinity",
+          "Sunlight",
+          "Colour",
+          "Sound"
         ],
-        "explanation": "High latitudes receive less concentrated solar energy because the Sun’s rays strike at a lower angle."
+        "explanation": "In the thermocline, it is temperature that changes rapidly."
       },
       "hi": {
-        "stem": "औसत महासागरीय सतह तापमान उष्णकटिबंध से ध्रुवों की ओर सामान्यतः क्यों घटता है?",
+        "stem": "महासागर की हैलोक्लाइन परत में गहराई के साथ कौन-सा गुण तेज़ी से बदलता है?",
         "options": [
-          "उच्च अक्षांशों पर सौर ऊर्जा कम कोण से आती है और बड़े क्षेत्र में फैलती है",
-          "जल चंद्रमा की कक्षा से अधिक दूर होता है",
-          "अधिक लवणता सूर्यप्रकाश को जल गर्म करने से रोकती है",
-          "पृथ्वी का घूर्णन ध्रुवों से ऊष्मा खींच लेता है"
+          "लवणता",
+          "सूर्य का प्रकाश",
+          "रंग",
+          "ध्वनि"
         ],
-        "explanation": "उच्च अक्षांशों पर सूर्य की किरणें कम कोण पर पड़ती हैं, इसलिए सौर ऊर्जा कम सघनता से मिलती है।"
+        "explanation": "थर्मोक्लाइन में तापमान तेज़ी से बदलता है।"
       },
       "pa": {
-        "stem": "ਔਸਤ ਸਮੁੰਦਰੀ ਸਤਹ ਤਾਪਮਾਨ ਗਰਮ-ਖੰਡੀ ਖੇਤਰਾਂ ਤੋਂ ਧਰੁਵਾਂ ਵੱਲ ਆਮ ਤੌਰ ਤੇ ਕਿਉਂ ਘਟਦਾ ਹੈ?",
+        "stem": "ਮਹਾਂਸਾਗਰ ਦੀ ਹੈਲੋਕਲਾਈਨ ਪਰਤ ਵਿੱਚ ਡੂੰਘਾਈ ਨਾਲ ਕਿਹੜਾ ਗੁਣ ਤੇਜ਼ੀ ਨਾਲ ਬਦਲਦਾ ਹੈ?",
         "options": [
-          "ਉੱਚੇ ਅਕਸ਼ਾਂਸ਼ਾਂ ਉੱਤੇ ਸੂਰਜੀ ਊਰਜਾ ਘੱਟ ਕੋਣ ਨਾਲ ਆਉਂਦੀ ਹੈ ਅਤੇ ਵੱਡੇ ਖੇਤਰ ਵਿੱਚ ਫੈਲਦੀ ਹੈ",
-          "ਪਾਣੀ ਚੰਦ ਦੇ ਪੰਧ ਤੋਂ ਹੋਰ ਦੂਰ ਹੁੰਦਾ ਹੈ",
-          "ਵੱਧ ਖਾਰਾਪਣ ਧੁੱਪ ਨੂੰ ਪਾਣੀ ਗਰਮ ਕਰਨ ਤੋਂ ਰੋਕਦਾ ਹੈ",
-          "ਧਰਤੀ ਦਾ ਘੁੰਮਣਾ ਧਰੁਵਾਂ ਤੋਂ ਤਾਪ ਖਿੱਚ ਲੈਂਦਾ ਹੈ"
+          "ਖਾਰਾਪਣ",
+          "ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ",
+          "ਰੰਗ",
+          "ਆਵਾਜ਼"
         ],
-        "explanation": "ਉੱਚੇ ਅਕਸ਼ਾਂਸ਼ਾਂ ਉੱਤੇ ਸੂਰਜ ਦੀਆਂ ਕਿਰਨਾਂ ਘੱਟ ਕੋਣ ਨਾਲ ਪੈਂਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਸੂਰਜੀ ਊਰਜਾ ਘੱਟ ਕੇਂਦਰਿਤ ਮਿਲਦੀ ਹੈ।"
+        "explanation": "ਥਰਮੋਕਲਾਈਨ ਵਿੱਚ ਤਾਪਮਾਨ ਤੇਜ਼ੀ ਨਾਲ ਬਦਲਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q017",
     "cpId": "WGE-001-CP015",
-    "objective": "ocean-upwelling-nutrients",
+    "objective": "mid-atlantic-ridge-shape",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-015A",
@@ -697,41 +687,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Why are some coastal upwelling zones important fishing grounds?",
+        "stem": "The Mid-Atlantic Ridge is shaped like which letter?",
         "options": [
-          "Rising deep water brings nutrients that support plankton and food webs",
-          "Upwelling removes all oxygen from the sea",
-          "Deep water is always warmer than the surface",
-          "Upwelling prevents sunlight from reaching the coast"
+          "S",
+          "T",
+          "O",
+          "Z"
         ],
-        "explanation": "Upwelling can bring nutrient-rich deep water into the sunlit surface layer, supporting plankton and productive fisheries."
+        "explanation": "It runs from north to south along the middle of the ocean. Iceland and the Azores rise above the sea on this ridge."
       },
       "hi": {
-        "stem": "कुछ तटीय अपवेलिंग क्षेत्र महत्वपूर्ण मत्स्य क्षेत्र क्यों होते हैं?",
+        "stem": "मध्य-अटलांटिक कटक का आकार किस अंग्रेज़ी अक्षर जैसा है?",
         "options": [
-          "ऊपर उठता गहरा जल पोषक तत्व लाता है, जो प्लवक और खाद्य-जाल को सहारा देते हैं",
-          "अपवेलिंग समुद्र की सारी ऑक्सीजन हटा देती है",
-          "गहरा जल हमेशा सतही जल से गर्म होता है",
-          "अपवेलिंग तट तक धूप पहुँचने से रोकती है"
+          "एस",
+          "टी",
+          "ओ",
+          "ज़ेड"
         ],
-        "explanation": "ऊपर उठता पोषक तत्वों से भरपूर गहरा जल सूर्यप्रकाशित सतही परत में पहुँच सकता है; इससे प्लवक और उत्पादक मत्स्य क्षेत्र पनपते हैं।"
+        "explanation": "यह महासागर के बीचोंबीच उत्तर से दक्षिण तक फैला है। आइसलैंड और अज़ोर्स इसी कटक पर समुद्र से ऊपर उठे हैं।"
       },
       "pa": {
-        "stem": "ਕੁਝ ਤੱਟੀ ਉੱਪਰ-ਚੜ੍ਹਦੇ ਪਾਣੀ ਵਾਲੇ ਖੇਤਰ ਮਹੱਤਵਪੂਰਨ ਮੱਛੀ-ਪਕੜ ਥਾਵਾਂ ਕਿਉਂ ਹੁੰਦੇ ਹਨ?",
+        "stem": "ਮੱਧ-ਅਟਲਾਂਟਿਕ ਪਹਾੜੀ ਲੜੀ ਦੀ ਸ਼ਕਲ ਕਿਹੜੇ ਅੰਗਰੇਜ਼ੀ ਅੱਖਰ ਵਰਗੀ ਹੈ?",
         "options": [
-          "ਉੱਪਰ ਚੜ੍ਹਦਾ ਡੂੰਘਾ ਪਾਣੀ ਪੋਸ਼ਕ ਤੱਤ ਲਿਆਉਂਦਾ ਹੈ ਜੋ ਪਲੈਂਕਟਨ ਅਤੇ ਭੋਜਨ-ਜਾਲ ਨੂੰ ਸਹਾਰਾ ਦਿੰਦੇ ਹਨ",
-          "ਉੱਪਰ-ਚੜ੍ਹਦਾ ਪਾਣੀ ਸਮੁੰਦਰ ਦੀ ਸਾਰੀ ਆਕਸੀਜਨ ਹਟਾ ਦਿੰਦਾ ਹੈ",
-          "ਡੂੰਘਾ ਪਾਣੀ ਹਮੇਸ਼ਾ ਸਤਹੀ ਪਾਣੀ ਨਾਲੋਂ ਗਰਮ ਹੁੰਦਾ ਹੈ",
-          "ਉੱਪਰ-ਚੜ੍ਹਦਾ ਪਾਣੀ ਤੱਟ ਤੱਕ ਧੁੱਪ ਆਉਣ ਤੋਂ ਰੋਕਦਾ ਹੈ"
+          "ਐੱਸ",
+          "ਟੀ",
+          "ਓ",
+          "ਜ਼ੈੱਡ"
         ],
-        "explanation": "ਪੋਸ਼ਕ ਤੱਤਾਂ ਨਾਲ ਭਰਪੂਰ ਡੂੰਘਾ ਪਾਣੀ ਉੱਪਰ ਚੜ੍ਹ ਕੇ ਧੁੱਪ ਵਾਲੀ ਸਤਹੀ ਪਰਤ ਵਿੱਚ ਆ ਸਕਦਾ ਹੈ; ਇਸ ਨਾਲ ਪਲੈਂਕਟਨ ਅਤੇ ਉਤਪਾਦਕ ਮੱਛੀ-ਖੇਤਰ ਵਧਦੇ ਹਨ।"
+        "explanation": "ਇਹ ਮਹਾਂਸਾਗਰ ਦੇ ਵਿਚਕਾਰ ਉੱਤਰ ਤੋਂ ਦੱਖਣ ਤੱਕ ਫੈਲੀ ਹੈ। ਆਈਸਲੈਂਡ ਅਤੇ ਅਜ਼ੋਰਸ ਇਸੇ ਲੜੀ ਉੱਤੇ ਸਮੁੰਦਰ ਤੋਂ ਉੱਪਰ ਉੱਠੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q018",
     "cpId": "WGE-001-CP015",
-    "objective": "continental-shelf-resources",
+    "objective": "submarine-canyon",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-015A",
@@ -740,41 +730,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Why have many continental shelves been important for offshore petroleum exploration?",
+        "stem": "Deep, steep-sided valleys cut into the continental shelf and slope are called:",
         "options": [
-          "Sedimentary basins and accessible shallow waters can make them prospective areas",
-          "They are made entirely of fresh volcanic lava",
-          "They contain the oldest oceanic crust in each basin",
-          "They form where deep-ocean trenches meet the coast"
+          "Submarine canyons",
+          "Atolls",
+          "Guyots",
+          "Lagoons"
         ],
-        "explanation": "Many shelves overlie sedimentary basins that can contain petroleum systems, and their relatively shallow waters ease exploration."
+        "explanation": "The Hudson Canyon off New York is a well-known example."
       },
       "hi": {
-        "stem": "समुद्रतटीय पेट्रोलियम खोज में अनेक महाद्वीपीय मग्नतट क्यों महत्वपूर्ण रहे हैं?",
+        "stem": "महाद्वीपीय मग्नतट और ढाल में कटी गहरी, खड़ी दीवारों वाली घाटियों को क्या कहते हैं?",
         "options": [
-          "तलछटी बेसिन और अपेक्षाकृत उथला जल उन्हें संभावित क्षेत्र बनाते हैं",
-          "वे पूरी तरह ताजे ज्वालामुखीय लावा से बने हैं",
-          "उनमें प्रत्येक बेसिन की सबसे पुरानी महासागरीय भूपर्पटी होती है",
-          "वे वहाँ बनते हैं जहाँ गहरे महासागरीय गर्त तट से मिलते हैं"
+          "अंतःसागरीय कैनियन",
+          "एटॉल",
+          "गयॉट",
+          "लैगून"
         ],
-        "explanation": "कई मग्नतटों के नीचे पेट्रोलियम तंत्र वाले तलछटी बेसिन होते हैं; उथला जल खोज कार्य को अपेक्षाकृत आसान बनाता है।"
+        "explanation": "न्यूयॉर्क के पास हडसन कैनियन इसका प्रसिद्ध उदाहरण है।"
       },
       "pa": {
-        "stem": "ਸਮੁੰਦਰੀ ਪੈਟਰੋਲੀਅਮ ਖੋਜ ਵਿੱਚ ਕਈ ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ ਮਹੱਤਵਪੂਰਨ ਕਿਉਂ ਰਹੇ ਹਨ?",
+        "stem": "ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ ਅਤੇ ਢਲਾਣ ਵਿੱਚ ਕੱਟੀਆਂ ਡੂੰਘੀਆਂ, ਖੜ੍ਹੀਆਂ ਕੰਧਾਂ ਵਾਲੀਆਂ ਘਾਟੀਆਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਤਲਛਟੀ ਬੇਸਿਨ ਅਤੇ ਥੋੜ੍ਹਾ ਡੂੰਘਾ ਪਾਣੀ ਉਨ੍ਹਾਂ ਨੂੰ ਸੰਭਾਵੀ ਖੇਤਰ ਬਣਾਉਂਦੇ ਹਨ",
-          "ਉਹ ਪੂਰੀ ਤਰ੍ਹਾਂ ਤਾਜ਼ੇ ਜਵਾਲਾਮੁਖੀ ਲਾਵੇ ਦੇ ਬਣੇ ਹਨ",
-          "ਉਨ੍ਹਾਂ ਵਿੱਚ ਹਰ ਬੇਸਿਨ ਦੀ ਸਭ ਤੋਂ ਪੁਰਾਣੀ ਮਹਾਂਸਾਗਰੀ ਭੂ-ਪੇਪੜੀ ਹੁੰਦੀ ਹੈ",
-          "ਉਹ ਉੱਥੇ ਬਣਦੇ ਹਨ ਜਿੱਥੇ ਡੂੰਘੀਆਂ ਮਹਾਂਸਾਗਰੀ ਖਾਈਆਂ ਤੱਟ ਨਾਲ ਮਿਲਦੀਆਂ ਹਨ"
+          "ਸਮੁੰਦਰੀ ਖੱਡਾਂ (ਸਬਮਰੀਨ ਕੈਨੀਅਨ)",
+          "ਐਟੋਲ",
+          "ਗਿਓਟ",
+          "ਲੈਗੂਨ"
         ],
-        "explanation": "ਕਈ ਸ਼ੈਲਫ਼ਾਂ ਹੇਠ ਪੈਟਰੋਲੀਅਮ ਪ੍ਰਣਾਲੀਆਂ ਵਾਲੇ ਤਲਛਟੀ ਬੇਸਿਨ ਹੁੰਦੇ ਹਨ; ਥੋੜ੍ਹਾ ਡੂੰਘਾ ਪਾਣੀ ਖੋਜ ਨੂੰ ਤੁਲਨਾਤਮਕ ਤੌਰ ਤੇ ਸੌਖਾ ਕਰਦਾ ਹੈ।"
+        "explanation": "ਨਿਊਯਾਰਕ ਨੇੜੇ ਹਡਸਨ ਕੈਨੀਅਨ ਇਸ ਦੀ ਮਸ਼ਹੂਰ ਉਦਾਹਰਨ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q019",
     "cpId": "WGE-001-CP015",
-    "objective": "ocean-bathymetry",
+    "objective": "manganese-nodules",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-015A",
@@ -783,41 +773,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "A bathymetric map primarily shows:",
+        "stem": "Polymetallic (manganese) nodules are found mostly on the:",
         "options": [
-          "The height of land above sea level",
-          "The depth and shape of the ocean floor",
-          "The salinity of every river",
-          "The age of coastal cities"
+          "Beaches",
+          "Deep ocean floor",
+          "River beds",
+          "Coral reefs"
         ],
-        "explanation": "Bathymetry maps underwater depth and seafloor relief, the oceanic equivalent of land topography."
+        "explanation": "They contain manganese, nickel, copper and cobalt. The Clarion–Clipperton Zone of the Pacific is famous for them."
       },
       "hi": {
-        "stem": "समुद्रतलीय गहराई का मानचित्र मुख्यतः क्या दिखाता है?",
+        "stem": "बहुधात्विक (मैंगनीज़) पिंड अधिकतर कहाँ पाए जाते हैं?",
         "options": [
-          "समुद्र तल से ऊपर भूमि की ऊँचाई",
-          "महासागर तल की गहराई और आकृति",
-          "हर नदी की लवणता",
-          "तटीय नगरों की आयु"
+          "समुद्र तटों पर",
+          "गहरे महासागरीय तल पर",
+          "नदी तल पर",
+          "प्रवाल भित्तियों पर"
         ],
-        "explanation": "समुद्रतलीय गहराई के मानचित्र जल के नीचे की गहराई और समुद्र तल की आकृति दिखाते हैं; यह स्थलाकृति का समुद्री रूप है।"
+        "explanation": "इनमें मैंगनीज़, निकल, ताँबा और कोबाल्ट होता है। प्रशांत का क्लेरियन-क्लिपरटन क्षेत्र इनके लिए प्रसिद्ध है।"
       },
       "pa": {
-        "stem": "ਸਮੁੰਦਰੀ ਡੂੰਘਾਈ ਦਾ ਨਕਸ਼ਾ ਮੁੱਖ ਤੌਰ ਤੇ ਕੀ ਦਿਖਾਉਂਦਾ ਹੈ?",
+        "stem": "ਬਹੁ-ਧਾਤੂ (ਮੈਂਗਨੀਜ਼) ਡਲੇ ਜ਼ਿਆਦਾਤਰ ਕਿੱਥੇ ਮਿਲਦੇ ਹਨ?",
         "options": [
-          "ਸਮੁੰਦਰ-ਪੱਧਰ ਤੋਂ ਉੱਪਰ ਧਰਤੀ ਦੀ ਉਚਾਈ",
-          "ਮਹਾਂਸਾਗਰੀ ਤਲ ਦੀ ਡੂੰਘਾਈ ਅਤੇ ਬਣਤਰ",
-          "ਹਰ ਦਰਿਆ ਦਾ ਖਾਰਾਪਣ",
-          "ਤੱਟੀ ਸ਼ਹਿਰਾਂ ਦੀ ਉਮਰ"
+          "ਸਮੁੰਦਰੀ ਕੰਢਿਆਂ ਉੱਤੇ",
+          "ਡੂੰਘੇ ਸਮੁੰਦਰ ਦੇ ਤਲ ਉੱਤੇ",
+          "ਦਰਿਆਵਾਂ ਦੇ ਤਲ ਉੱਤੇ",
+          "ਮੂੰਗੇ ਦੀਆਂ ਚੱਟਾਨਾਂ ਉੱਤੇ"
         ],
-        "explanation": "ਸਮੁੰਦਰੀ ਡੂੰਘਾਈ ਦੇ ਨਕਸ਼ੇ ਪਾਣੀ ਹੇਠਲੀ ਡੂੰਘਾਈ ਅਤੇ ਸਮੁੰਦਰੀ ਤਲ ਦੀ ਬਣਤਰ ਦਿਖਾਉਂਦੇ ਹਨ; ਇਹ ਧਰਤੀ ਦੀ ਭੂ-ਆਕ੍ਰਿਤੀ ਦਾ ਸਮੁੰਦਰੀ ਰੂਪ ਹੈ।"
+        "explanation": "ਇਹਨਾਂ ਵਿੱਚ ਮੈਂਗਨੀਜ਼, ਨਿੱਕਲ, ਤਾਂਬਾ ਅਤੇ ਕੋਬਾਲਟ ਹੁੰਦੇ ਹਨ। ਪ੍ਰਸ਼ਾਂਤ ਦਾ ਕਲੈਰੀਅਨ-ਕਲਿੱਪਰਟਨ ਖੇਤਰ ਇਹਨਾਂ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q020",
     "cpId": "WGE-001-CP015",
-    "objective": "mariana-trench-location",
+    "objective": "sonar-depth",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-ATM-015A",
@@ -826,41 +816,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "The Mariana Trench lies in which ocean?",
+        "stem": "Which system uses sound waves to measure the depth of the sea?",
         "options": [
-          "Atlantic",
-          "Indian",
-          "Arctic",
-          "Pacific"
+          "Barometer",
+          "Thermometer",
+          "Rain gauge",
+          "SONAR"
         ],
-        "explanation": "The Mariana Trench is in the western Pacific Ocean, east of the Mariana Islands."
+        "explanation": "The time taken by the echo to return shows how deep the water is."
       },
       "hi": {
-        "stem": "मेरियाना गर्त किस महासागर में स्थित है?",
+        "stem": "समुद्र की गहराई मापने के लिए कौन-सी प्रणाली ध्वनि तरंगों का उपयोग करती है?",
         "options": [
-          "अटलांटिक",
-          "हिंद",
-          "आर्कटिक",
-          "प्रशांत"
+          "बैरोमीटर",
+          "थर्मामीटर",
+          "वर्षामापी",
+          "सोनार"
         ],
-        "explanation": "मेरियाना गर्त पश्चिमी प्रशांत महासागर में, मेरियाना द्वीपों के पूर्व में स्थित है।"
+        "explanation": "प्रतिध्वनि के लौटने में लगा समय गहराई बताता है।"
       },
       "pa": {
-        "stem": "ਮਰੀਆਨਾ ਖਾਈ ਕਿਹੜੇ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਹੈ?",
+        "stem": "ਸਮੁੰਦਰ ਦੀ ਡੂੰਘਾਈ ਮਾਪਣ ਲਈ ਕਿਹੜੀ ਪ੍ਰਣਾਲੀ ਆਵਾਜ਼ ਦੀਆਂ ਤਰੰਗਾਂ ਵਰਤਦੀ ਹੈ?",
         "options": [
-          "ਐਟਲਾਂਟਿਕ",
-          "ਹਿੰਦ",
-          "ਆਰਕਟਿਕ",
-          "ਪ੍ਰਸ਼ਾਂਤ"
+          "ਬੈਰੋਮੀਟਰ",
+          "ਥਰਮਾਮੀਟਰ",
+          "ਵਰਖਾ-ਮਾਪਕ",
+          "ਸੋਨਾਰ"
         ],
-        "explanation": "ਮਰੀਆਨਾ ਖਾਈ ਪੱਛਮੀ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਵਿੱਚ, ਮਰੀਆਨਾ ਟਾਪੂਆਂ ਦੇ ਪੂਰਬ ਵੱਲ ਹੈ।"
+        "explanation": "ਗੂੰਜ ਦੇ ਮੁੜਨ ਵਿੱਚ ਲੱਗਾ ਸਮਾਂ ਡੂੰਘਾਈ ਦੱਸਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q021",
     "cpId": "WGE-001-CP015",
-    "objective": "ocean-relief-order",
+    "objective": "ocean-floor-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-015A",
@@ -869,41 +859,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which sequence moves from the continent toward a typical deep-ocean basin?",
+        "stem": "Consider the following statements:\nI. The continental shelf is the shallowest part of the ocean floor.\nII. Ocean trenches are found only in the middle of oceans.\nIII. The continental slope is steeper than the continental shelf.\nHow many of the above statements are correct?",
         "options": [
-          "Shelf → slope → rise → abyssal plain",
-          "Trench → ridge → shelf → slope",
-          "Abyssal plain → shelf → trench → rise",
-          "Rise → trench → shelf → ridge"
+          "Only two",
+          "Only one",
+          "All three",
+          "None"
         ],
-        "explanation": "A typical continental margin descends across the shelf, slope and rise before meeting the deep basin and its plains."
+        "explanation": "Statement II is wrong. Most trenches lie near the edges of oceans."
       },
       "hi": {
-        "stem": "महाद्वीप से सामान्य गहरे महासागरीय बेसिन की ओर जाने वाला क्रम कौन-सा है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. महाद्वीपीय मग्नतट महासागरीय तल का सबसे उथला भाग है।\nII. महासागरीय गर्त केवल महासागरों के बीच में पाए जाते हैं।\nIII. महाद्वीपीय ढाल महाद्वीपीय मग्नतट से अधिक खड़ी होती है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "मग्नतट → ढाल → उत्थान → अगाध मैदान",
-          "गर्त → कटक → मग्नतट → ढाल",
-          "अगाध मैदान → मग्नतट → गर्त → उत्थान",
-          "उत्थान → गर्त → मग्नतट → कटक"
+          "केवल दो",
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं"
         ],
-        "explanation": "सामान्य महाद्वीपीय किनारा मग्नतट, ढाल और उत्थान से नीचे उतरकर गहरे बेसिन और उसके मैदानों तक पहुँचता है।"
+        "explanation": "कथन II गलत है। अधिकांश गर्त महासागरों के किनारों के पास हैं।"
       },
       "pa": {
-        "stem": "ਮਹਾਂਦੀਪ ਤੋਂ ਆਮ ਡੂੰਘੇ ਮਹਾਂਸਾਗਰੀ ਬੇਸਿਨ ਵੱਲ ਜਾਣ ਵਾਲਾ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ ਮਹਾਂਸਾਗਰੀ ਤਲ ਦਾ ਸਭ ਤੋਂ ਘੱਟ ਡੂੰਘਾ ਹਿੱਸਾ ਹੈ।\nII. ਸਮੁੰਦਰੀ ਖਾਈਆਂ ਸਿਰਫ਼ ਮਹਾਂਸਾਗਰਾਂ ਦੇ ਵਿਚਕਾਰ ਮਿਲਦੀਆਂ ਹਨ।\nIII. ਮਹਾਂਦੀਪੀ ਢਲਾਣ ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ ਨਾਲੋਂ ਵੱਧ ਖੜ੍ਹੀ ਹੁੰਦੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਸ਼ੈਲਫ਼ → ਢਲਾਣ → ਉਭਾਰ → ਅਥਾਹ ਮੈਦਾਨ",
-          "ਖਾਈ → ਕਟਕ → ਸ਼ੈਲਫ਼ → ਢਲਾਣ",
-          "ਅਥਾਹ ਮੈਦਾਨ → ਸ਼ੈਲਫ਼ → ਖਾਈ → ਉਭਾਰ",
-          "ਉਭਾਰ → ਖਾਈ → ਸ਼ੈਲਫ਼ → ਕਟਕ"
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਆਮ ਮਹਾਂਦੀਪੀ ਹਾਸ਼ੀਆ ਸ਼ੈਲਫ਼, ਢਲਾਣ ਅਤੇ ਉਭਾਰ ਤੋਂ ਹੇਠਾਂ ਜਾ ਕੇ ਡੂੰਘੇ ਬੇਸਿਨ ਅਤੇ ਇਸ ਦੇ ਮੈਦਾਨਾਂ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ।"
+        "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਬਹੁਤੀਆਂ ਖਾਈਆਂ ਮਹਾਂਸਾਗਰਾਂ ਦੇ ਕਿਨਾਰਿਆਂ ਨੇੜੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q022",
     "cpId": "WGE-001-CP015",
-    "objective": "mid-ocean-ridge-global-system",
+    "objective": "densest-seawater",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-015A",
@@ -912,41 +902,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Why are mid-ocean ridges often described as a connected global system?",
+        "stem": "Which type of sea water is the densest?",
         "options": [
-          "They form long, linked mountain belts across several ocean basins",
-          "They are isolated peaks on continental shelves",
-          "They occur only in the Arctic Ocean",
-          "They are made by river deposition"
+          "Cold and salty",
+          "Warm and salty",
+          "Cold and less salty",
+          "Warm and less salty"
         ],
-        "explanation": "The mid-ocean ridge system consists of connected or linked spreading ridges extending through multiple ocean basins."
+        "explanation": "Such water sinks near the poles and drives the deep circulation of the oceans."
       },
       "hi": {
-        "stem": "मध्य-महासागरीय कटक को अक्सर जुड़ी हुई वैश्विक प्रणाली क्यों कहा जाता है?",
+        "stem": "किस प्रकार का समुद्री जल सबसे अधिक घना होता है?",
         "options": [
-          "वे कई महासागरीय बेसिनों में लंबी जुड़ी पर्वत-पेटियाँ बनाते हैं",
-          "वे महाद्वीपीय मग्नतट पर अलग-थलग चोटियाँ हैं",
-          "वे केवल आर्कटिक महासागर में मिलते हैं",
-          "वे नदी निक्षेप से बनते हैं"
+          "ठंडा और खारा",
+          "गर्म और खारा",
+          "ठंडा और कम खारा",
+          "गर्म और कम खारा"
         ],
-        "explanation": "मध्य-महासागरीय कटक प्रणाली कई महासागरीय बेसिनों में फैली परस्पर जुड़ी प्रसारी कटक-पेटियों से बनी है।"
+        "explanation": "ऐसा जल ध्रुवों के पास डूबता है और महासागरों का गहरा परिसंचरण चलाता है।"
       },
       "pa": {
-        "stem": "ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਕਟਕਾਂ ਨੂੰ ਅਕਸਰ ਜੁੜੀ ਹੋਈ ਵਿਸ਼ਵ ਪ੍ਰਣਾਲੀ ਕਿਉਂ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਕਿਸ ਕਿਸਮ ਦਾ ਸਮੁੰਦਰੀ ਪਾਣੀ ਸਭ ਤੋਂ ਸੰਘਣਾ ਹੁੰਦਾ ਹੈ?",
         "options": [
-          "ਉਹ ਕਈ ਮਹਾਂਸਾਗਰੀ ਬੇਸਿਨਾਂ ਵਿੱਚ ਲੰਬੀਆਂ ਜੁੜੀਆਂ ਪਹਾੜੀ ਪੱਟੀਆਂ ਬਣਾਉਂਦੇ ਹਨ",
-          "ਉਹ ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ਾਂ ਉੱਤੇ ਇਕੱਲੀਆਂ ਚੋਟੀਆਂ ਹਨ",
-          "ਉਹ ਸਿਰਫ਼ ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਮਿਲਦੇ ਹਨ",
-          "ਉਹ ਦਰਿਆਈ ਜਮਾਵ ਨਾਲ ਬਣਦੇ ਹਨ"
+          "ਠੰਢਾ ਅਤੇ ਖਾਰਾ",
+          "ਗਰਮ ਅਤੇ ਖਾਰਾ",
+          "ਠੰਢਾ ਅਤੇ ਘੱਟ ਖਾਰਾ",
+          "ਗਰਮ ਅਤੇ ਘੱਟ ਖਾਰਾ"
         ],
-        "explanation": "ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਕਟਕ ਪ੍ਰਣਾਲੀ ਕਈ ਮਹਾਂਸਾਗਰੀ ਬੇਸਿਨਾਂ ਵਿੱਚ ਫੈਲੀਆਂ ਆਪਸ ਵਿੱਚ ਜੁੜੀਆਂ ਫੈਲਾਅ ਵਾਲੀਆਂ ਕਟਕ-ਪੱਟੀਆਂ ਤੋਂ ਬਣੀ ਹੈ।"
+        "explanation": "ਅਜਿਹਾ ਪਾਣੀ ਧਰੁਵਾਂ ਨੇੜੇ ਹੇਠਾਂ ਬੈਠਦਾ ਹੈ ਅਤੇ ਮਹਾਂਸਾਗਰਾਂ ਦੇ ਡੂੰਘੇ ਪਾਣੀ ਨੂੰ ਗੇੜ ਵਿੱਚ ਰੱਖਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q023",
     "cpId": "WGE-001-CP015",
-    "objective": "ocean-shelf-slope-break",
+    "objective": "dead-sea-floating",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-ATM-015A",
@@ -955,41 +945,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "What marks the transition from continental shelf to continental slope?",
+        "stem": "Why can a person float easily in the Dead Sea?",
         "options": [
-          "A sudden decrease in water salinity",
-          "The shelf break, where the seabed begins to descend more steeply",
-          "The point where sunlight first reaches the seabed",
-          "The mouth of a submarine trench"
+          "Its water is very hot",
+          "Its water is very salty and dense",
+          "It is very shallow",
+          "It has very strong waves"
         ],
-        "explanation": "The shelf break is the point beyond which the seafloor steepens into the continental slope."
+        "explanation": "It has no outlet, and high evaporation leaves the salt behind."
       },
       "hi": {
-        "stem": "महाद्वीपीय मग्नतट से महाद्वीपीय ढाल में परिवर्तन किससे चिह्नित होता है?",
+        "stem": "मृत सागर में व्यक्ति आसानी से क्यों तैरता रहता है?",
         "options": [
-          "जल की लवणता में अचानक कमी से",
-          "मग्नतट के किनारे से, जहाँ समुद्र तल अधिक तीव्रता से नीचे उतरने लगता है",
-          "उस बिंदु से जहाँ धूप पहली बार समुद्र तल तक पहुँचती है",
-          "समुद्री गर्त के मुहाने से"
+          "इसका जल बहुत गर्म है",
+          "इसका जल बहुत खारा और घना है",
+          "यह बहुत उथला है",
+          "इसमें बहुत तेज़ लहरें हैं"
         ],
-        "explanation": "मग्नतट का किनारा वह स्थान है जिसके आगे समुद्र तल तीव्र ढाल बनाकर नीचे उतरता है।"
+        "explanation": "इसका कोई निकास नहीं है और अधिक वाष्पीकरण के कारण नमक बचा रह जाता है।"
       },
       "pa": {
-        "stem": "ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ ਤੋਂ ਮਹਾਂਦੀਪੀ ਢਲਾਣ ਵੱਲ ਬਦਲਾਅ ਕਿਸ ਨਾਲ ਦਰਸਾਇਆ ਜਾਂਦਾ ਹੈ?",
+        "stem": "ਮ੍ਰਿਤ ਸਾਗਰ ਵਿੱਚ ਬੰਦਾ ਸੌਖਾ ਕਿਉਂ ਤਰਦਾ ਰਹਿੰਦਾ ਹੈ?",
         "options": [
-          "ਪਾਣੀ ਦੇ ਖਾਰਾਪਣ ਵਿੱਚ ਅਚਾਨਕ ਘਾਟ ਨਾਲ",
-          "ਸ਼ੈਲਫ਼ ਦੇ ਕਿਨਾਰੇ ਨਾਲ ਜਿੱਥੇ ਸਮੁੰਦਰੀ ਤਲ ਹੋਰ ਤਿੱਖਾ ਹੇਠਾਂ ਜਾਣ ਲੱਗਦਾ ਹੈ",
-          "ਉਸ ਬਿੰਦੂ ਨਾਲ ਜਿੱਥੇ ਧੁੱਪ ਪਹਿਲੀ ਵਾਰ ਸਮੁੰਦਰੀ ਤਲ ਤੱਕ ਪਹੁੰਚਦੀ ਹੈ",
-          "ਸਮੁੰਦਰੀ ਖਾਈ ਦੇ ਮੂੰਹ ਨਾਲ"
+          "ਇਸ ਦਾ ਪਾਣੀ ਬਹੁਤ ਗਰਮ ਹੈ",
+          "ਇਸ ਦਾ ਪਾਣੀ ਬਹੁਤ ਖਾਰਾ ਅਤੇ ਸੰਘਣਾ ਹੈ",
+          "ਇਹ ਬਹੁਤ ਘੱਟ ਡੂੰਘਾ ਹੈ",
+          "ਇਸ ਵਿੱਚ ਬਹੁਤ ਤੇਜ਼ ਲਹਿਰਾਂ ਹਨ"
         ],
-        "explanation": "ਸ਼ੈਲਫ਼ ਦਾ ਕਿਨਾਰਾ ਉਹ ਥਾਂ ਹੈ ਜਿਸ ਤੋਂ ਅੱਗੇ ਸਮੁੰਦਰੀ ਤਲ ਤਿੱਖੀ ਢਲਾਣ ਨਾਲ ਹੇਠਾਂ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਦਾ ਕੋਈ ਨਿਕਾਸ ਨਹੀਂ ਅਤੇ ਵੱਧ ਵਾਸ਼ਪੀਕਰਨ ਕਾਰਨ ਲੂਣ ਪਿੱਛੇ ਰਹਿ ਜਾਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q024",
     "cpId": "WGE-001-CP015",
-    "objective": "ocean-surface-temperature-upwelling",
+    "objective": "deep-water-temperature",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-015A",
@@ -998,41 +988,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Cold upwelled water reaches a tropical coast. Which immediate effect is most likely in the nearby surface ocean?",
+        "stem": "What is the usual temperature of water near the deep ocean floor?",
         "options": [
-          "Lower surface temperature and increased nutrient supply",
-          "Higher surface temperature and fewer nutrients",
-          "No change in temperature or nutrients",
-          "A permanent increase in sea level"
+          "0°C to 4°C",
+          "15°C to 20°C",
+          "25°C to 30°C",
+          "40°C to 45°C"
         ],
-        "explanation": "Upwelling replaces some warm surface water with colder, nutrient-rich water from below."
+        "explanation": "Sunlight does not reach there, and cold water from the poles spreads along the bottom."
       },
       "hi": {
-        "stem": "ठंडा ऊपर उठता जल उष्णकटिबंधीय तट तक पहुँचता है। पास के सतही महासागर में तत्काल कौन-सा प्रभाव अधिक संभावित है?",
+        "stem": "गहरे महासागरीय तल के पास जल का तापमान सामान्यतः कितना होता है?",
         "options": [
-          "सतही तापमान घटेगा और पोषक तत्व बढ़ेंगे",
-          "सतही तापमान बढ़ेगा और पोषक तत्व घटेंगे",
-          "तापमान और पोषक तत्व नहीं बदलेंगे",
-          "समुद्र तल स्थायी रूप से बढ़ेगा"
+          "0°C से 4°C",
+          "15°C से 20°C",
+          "25°C से 30°C",
+          "40°C से 45°C"
         ],
-        "explanation": "अपवेलिंग में कुछ गर्म सतही जल की जगह नीचे से आया ठंडा, पोषक तत्वों से भरपूर जल लेता है।"
+        "explanation": "वहाँ सूर्य का प्रकाश नहीं पहुँचता और ध्रुवों का ठंडा जल तल पर फैलता है।"
       },
       "pa": {
-        "stem": "ਠੰਡਾ ਉੱਪਰ ਚੜ੍ਹਦਾ ਪਾਣੀ ਗਰਮ-ਖੰਡੀ ਤੱਟ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ। ਨੇੜਲੇ ਸਤਹੀ ਸਮੁੰਦਰ ਵਿੱਚ ਤੁਰੰਤ ਕਿਹੜਾ ਅਸਰ ਵੱਧ ਸੰਭਾਵੀ ਹੈ?",
+        "stem": "ਡੂੰਘੇ ਸਮੁੰਦਰ ਦੇ ਤਲ ਨੇੜੇ ਪਾਣੀ ਦਾ ਤਾਪਮਾਨ ਆਮ ਤੌਰ ’ਤੇ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
         "options": [
-          "ਸਤਹੀ ਤਾਪਮਾਨ ਘਟੇਗਾ ਅਤੇ ਪੋਸ਼ਕ ਤੱਤ ਵਧਣਗੇ",
-          "ਸਤਹੀ ਤਾਪਮਾਨ ਵਧੇਗਾ ਅਤੇ ਪੋਸ਼ਕ ਤੱਤ ਘਟਣਗੇ",
-          "ਤਾਪਮਾਨ ਅਤੇ ਪੋਸ਼ਕ ਤੱਤ ਨਹੀਂ ਬਦਲਣਗੇ",
-          "ਸਮੁੰਦਰ-ਪੱਧਰ ਸਥਾਈ ਤੌਰ ਤੇ ਵਧੇਗਾ"
+          "0°C ਤੋਂ 4°C",
+          "15°C ਤੋਂ 20°C",
+          "25°C ਤੋਂ 30°C",
+          "40°C ਤੋਂ 45°C"
         ],
-        "explanation": "ਉੱਪਰ-ਚੜ੍ਹਦੇ ਪਾਣੀ ਨਾਲ ਗਰਮ ਸਤਹੀ ਪਾਣੀ ਦੀ ਕੁਝ ਥਾਂ ਹੇਠੋਂ ਆਏ ਠੰਡੇ, ਪੋਸ਼ਕ ਤੱਤਾਂ ਭਰਪੂਰ ਪਾਣੀ ਲੈ ਲੈਂਦਾ ਹੈ।"
+        "explanation": "ਉੱਥੇ ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਨਹੀਂ ਪਹੁੰਚਦੀ ਅਤੇ ਧਰੁਵਾਂ ਦਾ ਠੰਢਾ ਪਾਣੀ ਤਲ ਉੱਤੇ ਫੈਲਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP015-Q025",
     "cpId": "WGE-001-CP015",
-    "objective": "ocean-property-factor-comparison",
+    "objective": "sea-ice-salinity",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-ATM-015A",
@@ -1041,34 +1031,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Two enclosed subtropical seas have high evaporation and limited freshwater input. Which property is likely to be relatively high?",
+        "stem": "When sea water freezes, the salinity of the water around the ice:",
         "options": [
-          "Surface salinity",
-          "River discharge",
-          "Sea-ice duration",
-          "Deep-water temperature"
+          "Increases",
+          "Decreases",
+          "Becomes zero",
+          "Does not change"
         ],
-        "explanation": "Strong evaporation and limited freshwater input tend to concentrate dissolved salts in surface water."
+        "explanation": "Most of the salt is left behind in the water when ice forms."
       },
       "hi": {
-        "stem": "दो बंद उपोष्णकटिबंधीय समुद्रों में वाष्पीकरण अधिक और मीठे जल का आगमन कम है। कौन-सा गुण अपेक्षाकृत अधिक हो सकता है?",
+        "stem": "समुद्री जल के जमने पर बर्फ के आसपास के जल की लवणता:",
         "options": [
-          "सतही लवणता",
-          "नदी का बहाव",
-          "समुद्री हिम की अवधि",
-          "गहरे जल का तापमान"
+          "बढ़ती है",
+          "घटती है",
+          "शून्य हो जाती है",
+          "नहीं बदलती"
         ],
-        "explanation": "अधिक वाष्पीकरण और कम मीठा जल सतही जल में घुले लवणों को सघन करने की प्रवृत्ति रखते हैं।"
+        "explanation": "बर्फ बनते समय अधिकांश नमक जल में ही रह जाता है।"
       },
       "pa": {
-        "stem": "ਦੋ ਬੰਦ ਉਪ-ਉੱਸ਼ਣ ਸਮੁੰਦਰਾਂ ਵਿੱਚ ਵਾਸ਼ਪੀਕਰਨ ਵੱਧ ਅਤੇ ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਆਮਦ ਘੱਟ ਹੈ। ਕਿਹੜਾ ਗੁਣ ਤੁਲਨਾਤਮਕ ਤੌਰ ਤੇ ਵੱਧ ਹੋ ਸਕਦਾ ਹੈ?",
+        "stem": "ਸਮੁੰਦਰੀ ਪਾਣੀ ਦੇ ਜੰਮਣ ਉੱਤੇ ਬਰਫ਼ ਦੁਆਲੇ ਪਾਣੀ ਦਾ ਖਾਰਾਪਣ:",
         "options": [
-          "ਸਤਹੀ ਖਾਰਾਪਣ",
-          "ਦਰਿਆਈ ਵਹਾਅ",
-          "ਸਮੁੰਦਰੀ ਬਰਫ਼ ਦੀ ਮਿਆਦ",
-          "ਡੂੰਘੇ ਪਾਣੀ ਦਾ ਤਾਪਮਾਨ"
+          "ਵਧਦਾ ਹੈ",
+          "ਘਟਦਾ ਹੈ",
+          "ਸਿਫ਼ਰ ਹੋ ਜਾਂਦਾ ਹੈ",
+          "ਨਹੀਂ ਬਦਲਦਾ"
         ],
-        "explanation": "ਵੱਧ ਵਾਸ਼ਪੀਕਰਨ ਅਤੇ ਘੱਟ ਮਿੱਠਾ ਪਾਣੀ ਸਤਹੀ ਪਾਣੀ ਵਿੱਚ ਘੁਲੇ ਲੂਣਾਂ ਨੂੰ ਸੰਘਣਾ ਕਰਨ ਦੀ ਰੁਝਾਨ ਰੱਖਦੇ ਹਨ।"
+        "explanation": "ਬਰਫ਼ ਬਣਨ ਸਮੇਂ ਬਹੁਤਾ ਲੂਣ ਪਾਣੀ ਵਿੱਚ ਹੀ ਰਹਿ ਜਾਂਦਾ ਹੈ।"
       }
     }
   }
