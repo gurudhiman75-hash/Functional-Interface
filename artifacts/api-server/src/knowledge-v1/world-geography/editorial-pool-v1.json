@@ -4321,5 +4321,2144 @@
     "explanation": "32.5 ÷ 6.5 = 5, ਇਸ ਲਈ 5,000 ਮੀਟਰ ਉੱਤੇ ਤਾਪਮਾਨ 0°C ਹੋ ਜਾਵੇਗਾ।"
    }
   }
+ },
+ "WGE-001-CP011-Q-VP-E3-DIRECT-CIRRUS": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which clouds are made mostly of ice crystals?",
+    "options": [
+     "Cumulus",
+     "Cirrus",
+     "Stratus",
+     "Stratocumulus"
+    ],
+    "explanation": "Cirrus clouds form at great heights, where the air is very cold."
+   },
+   "hi": {
+    "stem": "कौन-से बादल मुख्य रूप से हिम कणों से बने होते हैं?",
+    "options": [
+     "कपासी (क्यूम्यूलस)",
+     "पक्षाभ (सिरस)",
+     "स्तरी (स्ट्रेटस)",
+     "स्तरी-कपासी (स्ट्रेटोक्यूम्यूलस)"
+    ],
+    "explanation": "सिरस बादल बहुत ऊँचाई पर बनते हैं, जहाँ हवा बहुत ठंडी होती है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਬੱਦਲ ਮੁੱਖ ਤੌਰ ’ਤੇ ਬਰਫ਼ ਦੇ ਕਣਾਂ ਤੋਂ ਬਣੇ ਹੁੰਦੇ ਹਨ?",
+    "options": [
+     "ਕਿਊਮੁਲਸ",
+     "ਸਿਰਸ",
+     "ਸਟਰੇਟਸ",
+     "ਸਟਰੇਟੋਕਿਊਮੁਲਸ"
+    ],
+    "explanation": "ਸਿਰਸ ਬੱਦਲ ਬਹੁਤ ਉਚਾਈ ਉੱਤੇ ਬਣਦੇ ਹਨ, ਜਿੱਥੇ ਹਵਾ ਬਹੁਤ ਠੰਢੀ ਹੁੰਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP011-Q-VP-E3-MATCH-CIRRUS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Cirrostratus\nB. Altocumulus\nC. Cumulonimbus\nD. Stratocumulus\n1. Low cloud\n2. High cloud\n3. Cloud that grows very tall\n4. Middle cloud",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-1, B-3, C-4, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "Cirrostratus — High cloud; Altocumulus — Middle cloud; Cumulonimbus — Cloud that grows very tall; Stratocumulus — Low cloud."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सिरोस्ट्रेटस\nB. आल्टोक्यूम्यूलस\nC. क्यूम्यूलोनिंबस\nD. स्ट्रेटोक्यूम्यूलस\n1. निम्न बादल\n2. उच्च बादल\n3. बहुत ऊँचाई तक बढ़ने वाला बादल\n4. मध्य बादल",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-1, B-3, C-4, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "सिरोस्ट्रेटस — उच्च बादल; आल्टोक्यूम्यूलस — मध्य बादल; क्यूम्यूलोनिंबस — बहुत ऊँचाई तक बढ़ने वाला बादल; स्ट्रेटोक्यूम्यूलस — निम्न बादल।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਿਰੋਸਟਰੇਟਸ\nB. ਆਲਟੋਕਿਊਮੁਲਸ\nC. ਕਿਊਮੁਲੋਨਿੰਬਸ\nD. ਸਟਰੇਟੋਕਿਊਮੁਲਸ\n1. ਨੀਵਾਂ ਬੱਦਲ\n2. ਉੱਚਾ ਬੱਦਲ\n3. ਬਹੁਤ ਉਚਾਈ ਤੱਕ ਵਧਣ ਵਾਲਾ ਬੱਦਲ\n4. ਵਿਚਕਾਰਲਾ ਬੱਦਲ",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-1, B-3, C-4, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "ਸਿਰੋਸਟਰੇਟਸ — ਉੱਚਾ ਬੱਦਲ; ਆਲਟੋਕਿਊਮੁਲਸ — ਵਿਚਕਾਰਲਾ ਬੱਦਲ; ਕਿਊਮੁਲੋਨਿੰਬਸ — ਬਹੁਤ ਉਚਾਈ ਤੱਕ ਵਧਣ ਵਾਲਾ ਬੱਦਲ; ਸਟਰੇਟੋਕਿਊਮੁਲਸ — ਨੀਵਾਂ ਬੱਦਲ।"
+   }
+  }
+ },
+ "WGE-001-CP011-Q-VP-E3-DIRECT-CUMULUS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which clouds have a flat base and a rounded top, and are often seen in fair weather?",
+    "options": [
+     "Cirrus",
+     "Nimbostratus",
+     "Cirrostratus",
+     "Cumulus"
+    ],
+    "explanation": "They form when warm air rises from the heated ground."
+   },
+   "hi": {
+    "stem": "किन बादलों का आधार समतल और शीर्ष गोल होता है, और वे प्रायः साफ़ मौसम में दिखते हैं?",
+    "options": [
+     "पक्षाभ (सिरस)",
+     "वर्षा-स्तरी (निंबोस्ट्रेटस)",
+     "पक्षाभ-स्तरी (सिरोस्ट्रेटस)",
+     "कपासी (क्यूम्यूलस)"
+    ],
+    "explanation": "ये तब बनते हैं जब गर्म ज़मीन से गर्म हवा ऊपर उठती है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਬੱਦਲਾਂ ਦਾ ਤਲ ਪੱਧਰਾ ਅਤੇ ਸਿਖਰ ਗੋਲ ਹੁੰਦਾ ਹੈ, ਅਤੇ ਉਹ ਅਕਸਰ ਸਾਫ਼ ਮੌਸਮ ਵਿੱਚ ਦਿਸਦੇ ਹਨ?",
+    "options": [
+     "ਸਿਰਸ",
+     "ਨਿੰਬੋਸਟਰੇਟਸ",
+     "ਸਿਰੋਸਟਰੇਟਸ",
+     "ਕਿਊਮੁਲਸ"
+    ],
+    "explanation": "ਇਹ ਉਦੋਂ ਬਣਦੇ ਹਨ ਜਦੋਂ ਤਪੀ ਹੋਈ ਜ਼ਮੀਨ ਤੋਂ ਗਰਮ ਹਵਾ ਉੱਪਰ ਉੱਠਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP011-Q-VP-E3-MATCH-CUMULUS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Latin word used in cloud names and its meaning)",
+    "options": [
+     "Stratus — Heap",
+     "Nimbus — Layer",
+     "Cumulus — Rain cloud",
+     "Cirrus — Curl of hair"
+    ],
+    "explanation": "The correct pairs are: Cirrus — Curl of hair; Stratus — Layer; Nimbus — Rain cloud; Cumulus — Heap."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (बादलों के नामों का लैटिन शब्द और उसका अर्थ)",
+    "options": [
+     "स्ट्रेटस — ढेर",
+     "निंबस — परत",
+     "क्यूम्यूलस — वर्षा का बादल",
+     "सिरस — बालों की लट"
+    ],
+    "explanation": "सही युग्म: सिरस — बालों की लट; स्ट्रेटस — परत; निंबस — वर्षा का बादल; क्यूम्यूलस — ढेर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਬੱਦਲਾਂ ਦੇ ਨਾਂਵਾਂ ਦਾ ਲਾਤੀਨੀ ਸ਼ਬਦ ਅਤੇ ਉਸ ਦਾ ਅਰਥ)",
+    "options": [
+     "ਸਟਰੇਟਸ — ਢੇਰ",
+     "ਨਿੰਬਸ — ਪਰਤ",
+     "ਕਿਊਮੁਲਸ — ਮੀਂਹ ਵਾਲਾ ਬੱਦਲ",
+     "ਸਿਰਸ — ਵਾਲਾਂ ਦੀ ਲਟ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸਿਰਸ — ਵਾਲਾਂ ਦੀ ਲਟ; ਸਟਰੇਟਸ — ਪਰਤ; ਨਿੰਬਸ — ਮੀਂਹ ਵਾਲਾ ਬੱਦਲ; ਕਿਊਮੁਲਸ — ਢੇਰ।"
+   }
+  }
+ },
+ "WGE-001-CP011-Q-VP-E3-DIRECT-STRATUS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which low, grey clouds often look like fog that does not touch the ground?",
+    "options": [
+     "Cumulus",
+     "Cirrus",
+     "Cirrocumulus",
+     "Stratus"
+    ],
+    "explanation": "Stratus clouds may bring light drizzle."
+   },
+   "hi": {
+    "stem": "कौन-से नीचे, धूसर बादल ज़मीन को न छूने वाले कोहरे जैसे दिखते हैं?",
+    "options": [
+     "कपासी (क्यूम्यूलस)",
+     "पक्षाभ (सिरस)",
+     "पक्षाभ-कपासी (सिरोक्यूम्यूलस)",
+     "स्तरी (स्ट्रेटस)"
+    ],
+    "explanation": "स्ट्रेटस बादलों से हल्की फुहार पड़ सकती है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਨੀਵੇਂ, ਸਲੇਟੀ ਬੱਦਲ ਜ਼ਮੀਨ ਨੂੰ ਨਾ ਛੂਹਣ ਵਾਲੀ ਧੁੰਦ ਵਰਗੇ ਦਿਸਦੇ ਹਨ?",
+    "options": [
+     "ਕਿਊਮੁਲਸ",
+     "ਸਿਰਸ",
+     "ਸਿਰੋਕਿਊਮੁਲਸ",
+     "ਸਟਰੇਟਸ"
+    ],
+    "explanation": "ਸਟਰੇਟਸ ਬੱਦਲਾਂ ਤੋਂ ਹਲਕੀ ਕਿਣਮਿਣ ਹੋ ਸਕਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP011-Q-VP-E3-MATCH-STRATUS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Drizzle\nB. Sleet\nC. Hail\nD. Virga\n1. Rain mixed with snow\n2. Very fine drops of water\n3. Hard balls of ice\n4. Rain that dries up before reaching the ground",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-1, B-4, C-3, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "Drizzle — Very fine drops of water; Sleet — Rain mixed with snow; Hail — Hard balls of ice; Virga — Rain that dries up before reaching the ground."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. फुहार\nB. सहिम वर्षा\nC. ओले\nD. विर्गा\n1. बर्फ मिली वर्षा\n2. पानी की बहुत बारीक बूँदें\n3. बर्फ के कठोर गोले\n4. ज़मीन तक पहुँचने से पहले सूख जाने वाली वर्षा",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-1, B-4, C-3, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "फुहार — पानी की बहुत बारीक बूँदें; सहिम वर्षा — बर्फ मिली वर्षा; ओले — बर्फ के कठोर गोले; विर्गा — ज़मीन तक पहुँचने से पहले सूख जाने वाली वर्षा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕਿਣਮਿਣ\nB. ਬਰਫ਼ ਮਿਲਿਆ ਮੀਂਹ\nC. ਗੜੇ\nD. ਵਿਰਗਾ\n1. ਬਰਫ਼ ਨਾਲ ਰਲਿਆ ਮੀਂਹ\n2. ਪਾਣੀ ਦੀਆਂ ਬਹੁਤ ਬਰੀਕ ਬੂੰਦਾਂ\n3. ਬਰਫ਼ ਦੇ ਸਖ਼ਤ ਗੋਲੇ\n4. ਜ਼ਮੀਨ ਤੱਕ ਪਹੁੰਚਣ ਤੋਂ ਪਹਿਲਾਂ ਸੁੱਕ ਜਾਣ ਵਾਲਾ ਮੀਂਹ",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-1, B-4, C-3, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "ਕਿਣਮਿਣ — ਪਾਣੀ ਦੀਆਂ ਬਹੁਤ ਬਰੀਕ ਬੂੰਦਾਂ; ਬਰਫ਼ ਮਿਲਿਆ ਮੀਂਹ — ਬਰਫ਼ ਨਾਲ ਰਲਿਆ ਮੀਂਹ; ਗੜੇ — ਬਰਫ਼ ਦੇ ਸਖ਼ਤ ਗੋਲੇ; ਵਿਰਗਾ — ਜ਼ਮੀਨ ਤੱਕ ਪਹੁੰਚਣ ਤੋਂ ਪਹਿਲਾਂ ਸੁੱਕ ਜਾਣ ਵਾਲਾ ਮੀਂਹ।"
+   }
+  }
+ },
+ "WGE-001-CP011-Q-VP-E3-DIRECT-CUMULONIMBUS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which cloud is known as the thunderstorm cloud?",
+    "options": [
+     "Cirrus",
+     "Altostratus",
+     "Cumulonimbus",
+     "Stratus"
+    ],
+    "explanation": "It is a tall cloud that brings lightning, thunder and heavy rain."
+   },
+   "hi": {
+    "stem": "किस बादल को गर्जन-मेघ (तड़ित-झंझा का बादल) कहा जाता है?",
+    "options": [
+     "पक्षाभ (सिरस)",
+     "मध्य-स्तरी (आल्टोस्ट्रेटस)",
+     "कपासी-वर्षी (क्यूम्यूलोनिंबस)",
+     "स्तरी (स्ट्रेटस)"
+    ],
+    "explanation": "यह बहुत ऊँचा बादल है जो बिजली, गरज और भारी वर्षा लाता है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਬੱਦਲ ਨੂੰ ਗਰਜ ਅਤੇ ਬਿਜਲੀ ਵਾਲਾ ਬੱਦਲ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਸਿਰਸ",
+     "ਆਲਟੋਸਟਰੇਟਸ",
+     "ਕਿਊਮੁਲੋਨਿੰਬਸ",
+     "ਸਟਰੇਟਸ"
+    ],
+    "explanation": "ਇਹ ਬਹੁਤ ਉੱਚਾ ਬੱਦਲ ਹੈ ਜੋ ਬਿਜਲੀ, ਗਰਜ ਅਤੇ ਭਾਰੀ ਮੀਂਹ ਲਿਆਉਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP011-Q-VP-E3-MATCH-CUMULONIMBUS": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Humidity term and its meaning)",
+    "options": [
+     "Dew point — Temperature at which air becomes saturated",
+     "Relative humidity — Water vapour in a given volume of air",
+     "Specific humidity — Water vapour as a percentage of the maximum possible",
+     "Absolute humidity — Water vapour in a given mass of air"
+    ],
+    "explanation": "The correct pairs are: Dew point — Temperature at which air becomes saturated; Relative humidity — Water vapour as a percentage of the maximum possible; Specific humidity — Water vapour in a given mass of air; Absolute humidity — Water vapour in a given volume of air."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (आर्द्रता से जुड़ा शब्द और उसका अर्थ)",
+    "options": [
+     "ओसांक — वह तापमान जिस पर हवा संतृप्त हो जाती है",
+     "सापेक्ष आर्द्रता — हवा के निश्चित आयतन में जलवाष्प",
+     "विशिष्ट आर्द्रता — अधिकतम संभव का प्रतिशत जलवाष्प",
+     "निरपेक्ष आर्द्रता — हवा के निश्चित द्रव्यमान में जलवाष्प"
+    ],
+    "explanation": "सही युग्म: ओसांक — वह तापमान जिस पर हवा संतृप्त हो जाती है; सापेक्ष आर्द्रता — अधिकतम संभव का प्रतिशत जलवाष्प; विशिष्ट आर्द्रता — हवा के निश्चित द्रव्यमान में जलवाष्प; निरपेक्ष आर्द्रता — हवा के निश्चित आयतन में जलवाष्प।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਨਮੀ ਨਾਲ ਜੁੜਿਆ ਸ਼ਬਦ ਅਤੇ ਉਸ ਦਾ ਅਰਥ)",
+    "options": [
+     "ਤ੍ਰੇਲ ਅੰਕ — ਉਹ ਤਾਪਮਾਨ ਜਿਸ ਉੱਤੇ ਹਵਾ ਸੰਤ੍ਰਿਪਤ ਹੋ ਜਾਂਦੀ ਹੈ",
+     "ਸਾਪੇਖ ਨਮੀ — ਹਵਾ ਦੇ ਮਿੱਥੇ ਆਇਤਨ ਵਿੱਚ ਜਲ-ਵਾਸ਼ਪ",
+     "ਵਿਸ਼ਿਸ਼ਟ ਨਮੀ — ਵੱਧ ਤੋਂ ਵੱਧ ਸੰਭਵ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਜਲ-ਵਾਸ਼ਪ",
+     "ਨਿਰਪੇਖ ਨਮੀ — ਹਵਾ ਦੇ ਮਿੱਥੇ ਪੁੰਜ ਵਿੱਚ ਜਲ-ਵਾਸ਼ਪ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਤ੍ਰੇਲ ਅੰਕ — ਉਹ ਤਾਪਮਾਨ ਜਿਸ ਉੱਤੇ ਹਵਾ ਸੰਤ੍ਰਿਪਤ ਹੋ ਜਾਂਦੀ ਹੈ; ਸਾਪੇਖ ਨਮੀ — ਵੱਧ ਤੋਂ ਵੱਧ ਸੰਭਵ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਜਲ-ਵਾਸ਼ਪ; ਵਿਸ਼ਿਸ਼ਟ ਨਮੀ — ਹਵਾ ਦੇ ਮਿੱਥੇ ਪੁੰਜ ਵਿੱਚ ਜਲ-ਵਾਸ਼ਪ; ਨਿਰਪੇਖ ਨਮੀ — ਹਵਾ ਦੇ ਮਿੱਥੇ ਆਇਤਨ ਵਿੱਚ ਜਲ-ਵਾਸ਼ਪ।"
+   }
+  }
+ },
+ "WGE-001-CP011-Q-VP-E3-DIRECT-ADVECTION-FOG": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which fog forms when warm, moist air moves over a cold surface?",
+    "options": [
+     "Radiation fog",
+     "Upslope fog",
+     "Smog",
+     "Advection fog"
+    ],
+    "explanation": "The fog off Newfoundland and San Francisco forms in this way."
+   },
+   "hi": {
+    "stem": "गर्म, नम हवा के ठंडी सतह के ऊपर से गुज़रने पर कौन-सा कोहरा बनता है?",
+    "options": [
+     "विकिरण कोहरा",
+     "ढाल कोहरा",
+     "धूम-कोहरा",
+     "अभिवहन कोहरा"
+    ],
+    "explanation": "न्यूफ़ाउंडलैंड और सैन फ़्रांसिस्को के पास का कोहरा इसी तरह बनता है।"
+   },
+   "pa": {
+    "stem": "ਗਰਮ, ਨਮ ਹਵਾ ਦੇ ਠੰਢੀ ਸਤਹ ਉੱਤੋਂ ਲੰਘਣ ਨਾਲ ਕਿਹੜੀ ਧੁੰਦ ਬਣਦੀ ਹੈ?",
+    "options": [
+     "ਵਿਕਿਰਨ ਧੁੰਦ",
+     "ਢਲਾਣੀ ਧੁੰਦ",
+     "ਧੂੰਆਂ-ਧੁੰਦ",
+     "ਵਗਦੀ ਹਵਾ ਵਾਲੀ ਧੁੰਦ (ਐਡਵੈਕਸ਼ਨ)"
+    ],
+    "explanation": "ਨਿਊਫਾਊਂਡਲੈਂਡ ਅਤੇ ਸਾਨ ਫਰਾਂਸਿਸਕੋ ਨੇੜੇ ਧੁੰਦ ਇਸੇ ਤਰ੍ਹਾਂ ਬਣਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP011-Q-VP-E3-MATCH-ADVECTION-FOG": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Relative humidity\nB. Absolute humidity\nC. Dew point\nD. Specific humidity\n1. Water vapour in a given mass of air\n2. Water vapour in a given volume of air\n3. Temperature at which air becomes saturated\n4. Water vapour as a percentage of the maximum possible",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-3, C-4, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "Relative humidity — Water vapour as a percentage of the maximum possible; Absolute humidity — Water vapour in a given volume of air; Dew point — Temperature at which air becomes saturated; Specific humidity — Water vapour in a given mass of air."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सापेक्ष आर्द्रता\nB. निरपेक्ष आर्द्रता\nC. ओसांक\nD. विशिष्ट आर्द्रता\n1. हवा के निश्चित द्रव्यमान में जलवाष्प\n2. हवा के निश्चित आयतन में जलवाष्प\n3. वह तापमान जिस पर हवा संतृप्त हो जाती है\n4. अधिकतम संभव का प्रतिशत जलवाष्प",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-3, C-4, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "सापेक्ष आर्द्रता — अधिकतम संभव का प्रतिशत जलवाष्प; निरपेक्ष आर्द्रता — हवा के निश्चित आयतन में जलवाष्प; ओसांक — वह तापमान जिस पर हवा संतृप्त हो जाती है; विशिष्ट आर्द्रता — हवा के निश्चित द्रव्यमान में जलवाष्प।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਾਪੇਖ ਨਮੀ\nB. ਨਿਰਪੇਖ ਨਮੀ\nC. ਤ੍ਰੇਲ ਅੰਕ\nD. ਵਿਸ਼ਿਸ਼ਟ ਨਮੀ\n1. ਹਵਾ ਦੇ ਮਿੱਥੇ ਪੁੰਜ ਵਿੱਚ ਜਲ-ਵਾਸ਼ਪ\n2. ਹਵਾ ਦੇ ਮਿੱਥੇ ਆਇਤਨ ਵਿੱਚ ਜਲ-ਵਾਸ਼ਪ\n3. ਉਹ ਤਾਪਮਾਨ ਜਿਸ ਉੱਤੇ ਹਵਾ ਸੰਤ੍ਰਿਪਤ ਹੋ ਜਾਂਦੀ ਹੈ\n4. ਵੱਧ ਤੋਂ ਵੱਧ ਸੰਭਵ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਜਲ-ਵਾਸ਼ਪ",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-3, C-4, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "ਸਾਪੇਖ ਨਮੀ — ਵੱਧ ਤੋਂ ਵੱਧ ਸੰਭਵ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਜਲ-ਵਾਸ਼ਪ; ਨਿਰਪੇਖ ਨਮੀ — ਹਵਾ ਦੇ ਮਿੱਥੇ ਆਇਤਨ ਵਿੱਚ ਜਲ-ਵਾਸ਼ਪ; ਤ੍ਰੇਲ ਅੰਕ — ਉਹ ਤਾਪਮਾਨ ਜਿਸ ਉੱਤੇ ਹਵਾ ਸੰਤ੍ਰਿਪਤ ਹੋ ਜਾਂਦੀ ਹੈ; ਵਿਸ਼ਿਸ਼ਟ ਨਮੀ — ਹਵਾ ਦੇ ਮਿੱਥੇ ਪੁੰਜ ਵਿੱਚ ਜਲ-ਵਾਸ਼ਪ।"
+   }
+  }
+ },
+ "WGE-001-CP011-Q-VP-E3-DIRECT-RADIATION-FOG": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which fog forms over land at night and usually clears after sunrise?",
+    "options": [
+     "Advection fog",
+     "Steam fog",
+     "Frontal fog",
+     "Radiation fog"
+    ],
+    "explanation": "The Sun warms the ground, and the small water drops evaporate."
+   },
+   "hi": {
+    "stem": "कौन-सा कोहरा रात में ज़मीन पर बनता है और आमतौर पर सूर्योदय के बाद छँट जाता है?",
+    "options": [
+     "अभिवहन कोहरा",
+     "वाष्प कोहरा",
+     "वाताग्री कोहरा",
+     "विकिरण कोहरा"
+    ],
+    "explanation": "सूर्य ज़मीन को गर्म करता है और पानी की बारीक बूँदें वाष्प बन जाती हैं।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੀ ਧੁੰਦ ਰਾਤ ਨੂੰ ਜ਼ਮੀਨ ਉੱਤੇ ਬਣਦੀ ਹੈ ਅਤੇ ਆਮ ਤੌਰ ’ਤੇ ਸੂਰਜ ਚੜ੍ਹਨ ਤੋਂ ਬਾਅਦ ਛਟ ਜਾਂਦੀ ਹੈ?",
+    "options": [
+     "ਵਗਦੀ ਹਵਾ ਵਾਲੀ ਧੁੰਦ (ਐਡਵੈਕਸ਼ਨ)",
+     "ਭਾਫ਼ ਵਾਲੀ ਧੁੰਦ",
+     "ਵਾਤਾਗਰੀ ਧੁੰਦ",
+     "ਵਿਕਿਰਨ ਧੁੰਦ"
+    ],
+    "explanation": "ਸੂਰਜ ਜ਼ਮੀਨ ਨੂੰ ਗਰਮ ਕਰਦਾ ਹੈ ਅਤੇ ਪਾਣੀ ਦੀਆਂ ਬਰੀਕ ਬੂੰਦਾਂ ਵਾਸ਼ਪ ਬਣ ਜਾਂਦੀਆਂ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP011-Q-VP-E3-MATCH-RADIATION-FOG": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Upslope fog\nB. Advection fog\nC. Steam fog\nD. Radiation fog\n1. Cold air moves over warmer water\n2. Ground cools on a clear night\n3. Warm, moist air moves over a cold surface\n4. Moist air climbs a hillside",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "Upslope fog — Moist air climbs a hillside; Advection fog — Warm, moist air moves over a cold surface; Steam fog — Cold air moves over warmer water; Radiation fog — Ground cools on a clear night."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ढाल कोहरा\nB. अभिवहन कोहरा\nC. वाष्प कोहरा\nD. विकिरण कोहरा\n1. ठंडी हवा का गर्म जल पर जाना\n2. साफ़ रात में ज़मीन का ठंडा होना\n3. गर्म नम हवा का ठंडी सतह पर जाना\n4. नम हवा का पहाड़ी ढाल पर चढ़ना",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "ढाल कोहरा — नम हवा का पहाड़ी ढाल पर चढ़ना; अभिवहन कोहरा — गर्म नम हवा का ठंडी सतह पर जाना; वाष्प कोहरा — ठंडी हवा का गर्म जल पर जाना; विकिरण कोहरा — साफ़ रात में ज़मीन का ठंडा होना।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਢਲਾਣੀ ਧੁੰਦ\nB. ਵਗਦੀ ਹਵਾ ਵਾਲੀ ਧੁੰਦ\nC. ਭਾਫ਼ ਵਾਲੀ ਧੁੰਦ\nD. ਵਿਕਿਰਨ ਧੁੰਦ\n1. ਠੰਢੀ ਹਵਾ ਦਾ ਗਰਮ ਪਾਣੀ ਉੱਤੇ ਜਾਣਾ\n2. ਸਾਫ਼ ਰਾਤ ਨੂੰ ਜ਼ਮੀਨ ਦਾ ਠੰਢਾ ਹੋਣਾ\n3. ਗਰਮ ਨਮ ਹਵਾ ਦਾ ਠੰਢੀ ਸਤਹ ਉੱਤੇ ਜਾਣਾ\n4. ਨਮ ਹਵਾ ਦਾ ਪਹਾੜੀ ਢਲਾਣ ਉੱਤੇ ਚੜ੍ਹਨਾ",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "ਢਲਾਣੀ ਧੁੰਦ — ਨਮ ਹਵਾ ਦਾ ਪਹਾੜੀ ਢਲਾਣ ਉੱਤੇ ਚੜ੍ਹਨਾ; ਵਗਦੀ ਹਵਾ ਵਾਲੀ ਧੁੰਦ — ਗਰਮ ਨਮ ਹਵਾ ਦਾ ਠੰਢੀ ਸਤਹ ਉੱਤੇ ਜਾਣਾ; ਭਾਫ਼ ਵਾਲੀ ਧੁੰਦ — ਠੰਢੀ ਹਵਾ ਦਾ ਗਰਮ ਪਾਣੀ ਉੱਤੇ ਜਾਣਾ; ਵਿਕਿਰਨ ਧੁੰਦ — ਸਾਫ਼ ਰਾਤ ਨੂੰ ਜ਼ਮੀਨ ਦਾ ਠੰਢਾ ਹੋਣਾ।"
+   }
+  }
+ },
+ "WGE-001-CP012-Q-VP-E3-DIRECT-HURRICANE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Katrina, which struck New Orleans in 2005, was a:",
+    "options": [
+     "Typhoon",
+     "Tornado",
+     "Tsunami",
+     "Hurricane"
+    ],
+    "explanation": "Tropical cyclones of the North Atlantic are called hurricanes."
+   },
+   "hi": {
+    "stem": "2005 में न्यू ऑरलियन्स से टकराने वाला कैटरीना क्या था?",
+    "options": [
+     "टाइफ़ून",
+     "टॉरनेडो",
+     "सुनामी",
+     "हरिकेन"
+    ],
+    "explanation": "उत्तर अटलांटिक के उष्णकटिबंधीय चक्रवातों को हरिकेन कहते हैं।"
+   },
+   "pa": {
+    "stem": "2005 ਵਿੱਚ ਨਿਊ ਓਰਲੀਨਜ਼ ਨਾਲ ਟਕਰਾਉਣ ਵਾਲਾ ਕੈਟਰੀਨਾ ਕੀ ਸੀ?",
+    "options": [
+     "ਟਾਈਫੂਨ",
+     "ਟੌਰਨੈਡੋ",
+     "ਸੁਨਾਮੀ",
+     "ਹਰੀਕੇਨ"
+    ],
+    "explanation": "ਉੱਤਰੀ ਅਟਲਾਂਟਿਕ ਦੇ ਗਰਮ-ਖੰਡੀ ਚੱਕਰਵਾਤਾਂ ਨੂੰ ਹਰੀਕੇਨ ਕਹਿੰਦੇ ਹਨ।"
+   }
+  },
+  "sourceIds": [
+   "NOAA-STORM-NAMES"
+  ]
+ },
+ "WGE-001-CP012-Q-VP-E3-MATCH-HURRICANE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Hurricane\nB. Cyclone\nC. Willy-willy (old name)\nD. Typhoon\n1. Indian Ocean\n2. North-west Pacific Ocean\n3. Australia\n4. North Atlantic Ocean",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "Hurricane — North Atlantic Ocean; Cyclone — Indian Ocean; Willy-willy (old name) — Australia; Typhoon — North-west Pacific Ocean."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. हरिकेन\nB. साइक्लोन\nC. विली-विली (पुराना नाम)\nD. टाइफ़ून\n1. हिंद महासागर\n2. उत्तर-पश्चिम प्रशांत महासागर\n3. ऑस्ट्रेलिया\n4. उत्तर अटलांटिक महासागर",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "हरिकेन — उत्तर अटलांटिक महासागर; साइक्लोन — हिंद महासागर; विली-विली (पुराना नाम) — ऑस्ट्रेलिया; टाइफ़ून — उत्तर-पश्चिम प्रशांत महासागर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਹਰੀਕੇਨ\nB. ਸਾਈਕਲੋਨ\nC. ਵਿਲੀ-ਵਿਲੀ (ਪੁਰਾਣਾ ਨਾਂ)\nD. ਟਾਈਫੂਨ\n1. ਹਿੰਦ ਮਹਾਂਸਾਗਰ\n2. ਉੱਤਰ-ਪੱਛਮੀ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ\n3. ਆਸਟਰੇਲੀਆ\n4. ਉੱਤਰੀ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "ਹਰੀਕੇਨ — ਉੱਤਰੀ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ; ਸਾਈਕਲੋਨ — ਹਿੰਦ ਮਹਾਂਸਾਗਰ; ਵਿਲੀ-ਵਿਲੀ (ਪੁਰਾਣਾ ਨਾਂ) — ਆਸਟਰੇਲੀਆ; ਟਾਈਫੂਨ — ਉੱਤਰ-ਪੱਛਮੀ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ।"
+   }
+  },
+  "sourceIds": [
+   "NOAA-STORM-NAMES"
+  ]
+ },
+ "WGE-001-CP012-Q-VP-E3-DIRECT-TYPHOON": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Haiyan, which struck the Philippines in 2013, was a:",
+    "options": [
+     "Hurricane",
+     "Typhoon",
+     "Earthquake",
+     "Volcano"
+    ],
+    "explanation": "Tropical cyclones of the north-west Pacific are called typhoons."
+   },
+   "hi": {
+    "stem": "2013 में फ़िलीपींस से टकराने वाला हैयान क्या था?",
+    "options": [
+     "हरिकेन",
+     "टाइफ़ून",
+     "भूकंप",
+     "ज्वालामुखी"
+    ],
+    "explanation": "उत्तर-पश्चिम प्रशांत के उष्णकटिबंधीय चक्रवातों को टाइफ़ून कहते हैं।"
+   },
+   "pa": {
+    "stem": "2013 ਵਿੱਚ ਫਿਲੀਪੀਨਜ਼ ਨਾਲ ਟਕਰਾਉਣ ਵਾਲਾ ਹੈਯਾਨ ਕੀ ਸੀ?",
+    "options": [
+     "ਹਰੀਕੇਨ",
+     "ਟਾਈਫੂਨ",
+     "ਭੂਚਾਲ",
+     "ਜਵਾਲਾਮੁਖੀ"
+    ],
+    "explanation": "ਉੱਤਰ-ਪੱਛਮੀ ਪ੍ਰਸ਼ਾਂਤ ਦੇ ਗਰਮ-ਖੰਡੀ ਚੱਕਰਵਾਤਾਂ ਨੂੰ ਟਾਈਫੂਨ ਕਹਿੰਦੇ ਹਨ।"
+   }
+  },
+  "sourceIds": [
+   "NOAA-STORM-NAMES"
+  ]
+ },
+ "WGE-001-CP012-Q-VP-E3-MATCH-TYPHOON": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Eyewall\nB. Landfall\nC. Eye\nD. Storm surge\n1. Ring of the strongest winds\n2. Rise of sea level along the coast\n3. Moment when the centre crosses the coast\n4. Calm centre with light winds",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-3, C-4, D-2",
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "Eyewall — Ring of the strongest winds; Landfall — Moment when the centre crosses the coast; Eye — Calm centre with light winds; Storm surge — Rise of sea level along the coast."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. आँख की दीवार\nB. स्थल प्रवेश\nC. आँख\nD. तूफ़ानी महोर्मि\n1. सबसे तेज़ हवाओं का घेरा\n2. तट पर समुद्र का जल स्तर बढ़ना\n3. केंद्र के तट पार करने का समय\n4. हल्की हवा वाला शांत केंद्र",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-3, C-4, D-2",
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "आँख की दीवार — सबसे तेज़ हवाओं का घेरा; स्थल प्रवेश — केंद्र के तट पार करने का समय; आँख — हल्की हवा वाला शांत केंद्र; तूफ़ानी महोर्मि — तट पर समुद्र का जल स्तर बढ़ना।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਅੱਖ ਦੀ ਕੰਧ\nB. ਤੱਟ ਨਾਲ ਟਕਰਾਅ\nC. ਅੱਖ\nD. ਤੂਫ਼ਾਨੀ ਛੱਲ\n1. ਸਭ ਤੋਂ ਤੇਜ਼ ਹਵਾਵਾਂ ਦਾ ਘੇਰਾ\n2. ਤੱਟ ਉੱਤੇ ਸਮੁੰਦਰ ਦਾ ਪਾਣੀ ਚੜ੍ਹਨਾ\n3. ਕੇਂਦਰ ਦੇ ਤੱਟ ਪਾਰ ਕਰਨ ਦਾ ਸਮਾਂ\n4. ਹਲਕੀ ਹਵਾ ਵਾਲਾ ਸ਼ਾਂਤ ਕੇਂਦਰ",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-3, C-4, D-2",
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "ਅੱਖ ਦੀ ਕੰਧ — ਸਭ ਤੋਂ ਤੇਜ਼ ਹਵਾਵਾਂ ਦਾ ਘੇਰਾ; ਤੱਟ ਨਾਲ ਟਕਰਾਅ — ਕੇਂਦਰ ਦੇ ਤੱਟ ਪਾਰ ਕਰਨ ਦਾ ਸਮਾਂ; ਅੱਖ — ਹਲਕੀ ਹਵਾ ਵਾਲਾ ਸ਼ਾਂਤ ਕੇਂਦਰ; ਤੂਫ਼ਾਨੀ ਛੱਲ — ਤੱਟ ਉੱਤੇ ਸਮੁੰਦਰ ਦਾ ਪਾਣੀ ਚੜ੍ਹਨਾ।"
+   }
+  }
+ },
+ "WGE-001-CP012-Q-VP-E3-DIRECT-TROPICAL-CYCLONE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which storm forms only over warm tropical seas and has a calm eye at its centre?",
+    "options": [
+     "Tropical cyclone",
+     "Temperate cyclone",
+     "Tornado",
+     "Dust storm"
+    ],
+    "explanation": "It needs warm sea water, moist air and the Coriolis force."
+   },
+   "hi": {
+    "stem": "कौन-सा तूफ़ान केवल गर्म उष्णकटिबंधीय समुद्रों पर बनता है और उसके केंद्र में शांत आँख होती है?",
+    "options": [
+     "उष्णकटिबंधीय चक्रवात",
+     "शीतोष्ण चक्रवात",
+     "टॉरनेडो",
+     "धूल भरी आँधी"
+    ],
+    "explanation": "इसके लिए गर्म समुद्री जल, नम हवा और कोरिऑलिस बल चाहिए।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜਾ ਤੂਫ਼ਾਨ ਸਿਰਫ਼ ਗਰਮ-ਖੰਡੀ ਸਮੁੰਦਰਾਂ ਉੱਤੇ ਬਣਦਾ ਹੈ ਅਤੇ ਉਸ ਦੇ ਕੇਂਦਰ ਵਿੱਚ ਸ਼ਾਂਤ ਅੱਖ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+     "ਗਰਮ-ਖੰਡੀ ਚੱਕਰਵਾਤ",
+     "ਸਮ-ਸੀਤ ਚੱਕਰਵਾਤ",
+     "ਟੌਰਨੈਡੋ",
+     "ਧੂੜ ਭਰੀ ਹਨੇਰੀ"
+    ],
+    "explanation": "ਇਸ ਲਈ ਗਰਮ ਸਮੁੰਦਰੀ ਪਾਣੀ, ਨਮ ਹਵਾ ਅਤੇ ਕੋਰੀਓਲਿਸ ਬਲ ਚਾਹੀਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP012-Q-VP-E3-MATCH-TROPICAL-CYCLONE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Katrina (2005)\nB. Idai (2019)\nC. Winston (2016)\nD. Haiyan (2013)\n1. Philippines\n2. Fiji\n3. Mozambique\n4. United States",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "Katrina (2005) — United States; Idai (2019) — Mozambique; Winston (2016) — Fiji; Haiyan (2013) — Philippines."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. कैटरीना (2005)\nB. इदाई (2019)\nC. विंस्टन (2016)\nD. हैयान (2013)\n1. फ़िलीपींस\n2. फ़िजी\n3. मोज़ाम्बिक\n4. संयुक्त राज्य अमेरिका",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "कैटरीना (2005) — संयुक्त राज्य अमेरिका; इदाई (2019) — मोज़ाम्बिक; विंस्टन (2016) — फ़िजी; हैयान (2013) — फ़िलीपींस।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕੈਟਰੀਨਾ (2005)\nB. ਇਦਾਈ (2019)\nC. ਵਿੰਸਟਨ (2016)\nD. ਹੈਯਾਨ (2013)\n1. ਫਿਲੀਪੀਨਜ਼\n2. ਫਿਜੀ\n3. ਮੋਜ਼ਾਮਬੀਕ\n4. ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "ਕੈਟਰੀਨਾ (2005) — ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ; ਇਦਾਈ (2019) — ਮੋਜ਼ਾਮਬੀਕ; ਵਿੰਸਟਨ (2016) — ਫਿਜੀ; ਹੈਯਾਨ (2013) — ਫਿਲੀਪੀਨਜ਼।"
+   }
+  }
+ },
+ "WGE-001-CP012-Q-VP-E3-DIRECT-EL-NINO": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which event weakens the trade winds over the Pacific Ocean?",
+    "options": [
+     "La Niña",
+     "Aurora",
+     "El Niño",
+     "Eclipse"
+    ],
+    "explanation": "Warm water then spreads towards the coast of South America."
+   },
+   "hi": {
+    "stem": "कौन-सी घटना प्रशांत महासागर पर व्यापारिक पवनों को कमज़ोर कर देती है?",
+    "options": [
+     "ला नीना",
+     "ध्रुवीय ज्योति",
+     "अल नीनो",
+     "ग्रहण"
+    ],
+    "explanation": "तब गर्म जल दक्षिण अमेरिका के तट की ओर फैल जाता है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੀ ਘਟਨਾ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਉੱਤੇ ਵਪਾਰਕ ਹਵਾਵਾਂ ਨੂੰ ਕਮਜ਼ੋਰ ਕਰ ਦਿੰਦੀ ਹੈ?",
+    "options": [
+     "ਲਾ ਨੀਨਾ",
+     "ਧਰੁਵੀ ਰੌਸ਼ਨੀਆਂ",
+     "ਅਲ ਨੀਨੋ",
+     "ਗ੍ਰਹਿਣ"
+    ],
+    "explanation": "ਉਦੋਂ ਗਰਮ ਪਾਣੀ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਤੱਟ ਵੱਲ ਫੈਲ ਜਾਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP012-Q-VP-E3-MATCH-EL-NINO": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Storm and the country it struck)",
+    "options": [
+     "Nargis (2008) — United States",
+     "Katrina (2005) — Fiji",
+     "Idai (2019) — Mozambique",
+     "Haiyan (2013) — Myanmar"
+    ],
+    "explanation": "The correct pairs are: Idai (2019) — Mozambique; Nargis (2008) — Myanmar; Katrina (2005) — United States; Haiyan (2013) — Philippines."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (तूफ़ान और वह देश जिससे वह टकराया)",
+    "options": [
+     "नरगिस (2008) — संयुक्त राज्य अमेरिका",
+     "कैटरीना (2005) — फ़िजी",
+     "इदाई (2019) — मोज़ाम्बिक",
+     "हैयान (2013) — म्यांमार"
+    ],
+    "explanation": "सही युग्म: इदाई (2019) — मोज़ाम्बिक; नरगिस (2008) — म्यांमार; कैटरीना (2005) — संयुक्त राज्य अमेरिका; हैयान (2013) — फ़िलीपींस।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਤੂਫ਼ਾਨ ਅਤੇ ਉਹ ਦੇਸ਼ ਜਿਸ ਨਾਲ ਉਹ ਟਕਰਾਇਆ)",
+    "options": [
+     "ਨਰਗਿਸ (2008) — ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ",
+     "ਕੈਟਰੀਨਾ (2005) — ਫਿਜੀ",
+     "ਇਦਾਈ (2019) — ਮੋਜ਼ਾਮਬੀਕ",
+     "ਹੈਯਾਨ (2013) — ਮਿਆਂਮਾਰ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਇਦਾਈ (2019) — ਮੋਜ਼ਾਮਬੀਕ; ਨਰਗਿਸ (2008) — ਮਿਆਂਮਾਰ; ਕੈਟਰੀਨਾ (2005) — ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ; ਹੈਯਾਨ (2013) — ਫਿਲੀਪੀਨਜ਼।"
+   }
+  }
+ },
+ "WGE-001-CP012-Q-VP-E3-DIRECT-LA-NINA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is the opposite phase of El Niño called?",
+    "options": [
+     "La Niña",
+     "Loo",
+     "Chinook",
+     "Doldrums"
+    ],
+    "explanation": "During La Niña, the trade winds are stronger than usual."
+   },
+   "hi": {
+    "stem": "अल नीनो की विपरीत अवस्था को क्या कहते हैं?",
+    "options": [
+     "ला नीना",
+     "लू",
+     "चिनूक",
+     "डोलड्रम"
+    ],
+    "explanation": "ला नीना के दौरान व्यापारिक पवनें सामान्य से तेज़ होती हैं।"
+   },
+   "pa": {
+    "stem": "ਅਲ ਨੀਨੋ ਦੀ ਉਲਟੀ ਹਾਲਤ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਲਾ ਨੀਨਾ",
+     "ਲੂ",
+     "ਚਿਨੂਕ",
+     "ਡੋਲਡਰਮ"
+    ],
+    "explanation": "ਲਾ ਨੀਨਾ ਦੌਰਾਨ ਵਪਾਰਕ ਹਵਾਵਾਂ ਆਮ ਨਾਲੋਂ ਤੇਜ਼ ਹੁੰਦੀਆਂ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP012-Q-VP-E3-MATCH-LA-NINA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Tropical cyclone term and its description)",
+    "options": [
+     "Eye — Calm centre with light winds",
+     "Storm surge — Ring of the strongest winds",
+     "Eyewall — Moment when the centre crosses the coast",
+     "Landfall — Curved belts of cloud and rain around the centre"
+    ],
+    "explanation": "The correct pairs are: Eye — Calm centre with light winds; Storm surge — Rise of sea level along the coast; Eyewall — Ring of the strongest winds; Landfall — Moment when the centre crosses the coast."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (उष्णकटिबंधीय चक्रवात से जुड़ा शब्द और उसका विवरण)",
+    "options": [
+     "आँख — हल्की हवा वाला शांत केंद्र",
+     "तूफ़ानी महोर्मि — सबसे तेज़ हवाओं का घेरा",
+     "आँख की दीवार — केंद्र के तट पार करने का समय",
+     "स्थल प्रवेश — केंद्र के चारों ओर बादल और वर्षा की घुमावदार पट्टियाँ"
+    ],
+    "explanation": "सही युग्म: आँख — हल्की हवा वाला शांत केंद्र; तूफ़ानी महोर्मि — तट पर समुद्र का जल स्तर बढ़ना; आँख की दीवार — सबसे तेज़ हवाओं का घेरा; स्थल प्रवेश — केंद्र के तट पार करने का समय।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਗਰਮ-ਖੰਡੀ ਚੱਕਰਵਾਤ ਨਾਲ ਜੁੜਿਆ ਸ਼ਬਦ ਅਤੇ ਉਸ ਦਾ ਵੇਰਵਾ)",
+    "options": [
+     "ਅੱਖ — ਹਲਕੀ ਹਵਾ ਵਾਲਾ ਸ਼ਾਂਤ ਕੇਂਦਰ",
+     "ਤੂਫ਼ਾਨੀ ਛੱਲ — ਸਭ ਤੋਂ ਤੇਜ਼ ਹਵਾਵਾਂ ਦਾ ਘੇਰਾ",
+     "ਅੱਖ ਦੀ ਕੰਧ — ਕੇਂਦਰ ਦੇ ਤੱਟ ਪਾਰ ਕਰਨ ਦਾ ਸਮਾਂ",
+     "ਤੱਟ ਨਾਲ ਟਕਰਾਅ — ਕੇਂਦਰ ਦੁਆਲੇ ਬੱਦਲਾਂ ਅਤੇ ਮੀਂਹ ਦੀਆਂ ਵਲਦਾਰ ਪੱਟੀਆਂ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਅੱਖ — ਹਲਕੀ ਹਵਾ ਵਾਲਾ ਸ਼ਾਂਤ ਕੇਂਦਰ; ਤੂਫ਼ਾਨੀ ਛੱਲ — ਤੱਟ ਉੱਤੇ ਸਮੁੰਦਰ ਦਾ ਪਾਣੀ ਚੜ੍ਹਨਾ; ਅੱਖ ਦੀ ਕੰਧ — ਸਭ ਤੋਂ ਤੇਜ਼ ਹਵਾਵਾਂ ਦਾ ਘੇਰਾ; ਤੱਟ ਨਾਲ ਟਕਰਾਅ — ਕੇਂਦਰ ਦੇ ਤੱਟ ਪਾਰ ਕਰਨ ਦਾ ਸਮਾਂ।"
+   }
+  }
+ },
+ "WGE-001-CP012-Q-VP-E3-DIRECT-ANTICYCLONE": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which pressure system usually brings clear skies and calm, settled weather?",
+    "options": [
+     "Tropical cyclone",
+     "Anticyclone",
+     "Temperate cyclone",
+     "Tornado"
+    ],
+    "explanation": "Air sinks in an anticyclone, so clouds do not form easily."
+   },
+   "hi": {
+    "stem": "कौन-सी दाब प्रणाली आमतौर पर साफ़ आसमान और शांत मौसम लाती है?",
+    "options": [
+     "उष्णकटिबंधीय चक्रवात",
+     "प्रतिचक्रवात",
+     "शीतोष्ण चक्रवात",
+     "टॉरनेडो"
+    ],
+    "explanation": "प्रतिचक्रवात में हवा नीचे उतरती है, इसलिए बादल आसानी से नहीं बनते।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੀ ਦਬਾਅ ਪ੍ਰਣਾਲੀ ਆਮ ਤੌਰ ’ਤੇ ਸਾਫ਼ ਅਸਮਾਨ ਅਤੇ ਸ਼ਾਂਤ ਮੌਸਮ ਲਿਆਉਂਦੀ ਹੈ?",
+    "options": [
+     "ਗਰਮ-ਖੰਡੀ ਚੱਕਰਵਾਤ",
+     "ਪ੍ਰਤੀ-ਚੱਕਰਵਾਤ",
+     "ਸਮ-ਸੀਤ ਚੱਕਰਵਾਤ",
+     "ਟੌਰਨੈਡੋ"
+    ],
+    "explanation": "ਪ੍ਰਤੀ-ਚੱਕਰਵਾਤ ਵਿੱਚ ਹਵਾ ਹੇਠਾਂ ਉਤਰਦੀ ਹੈ, ਇਸ ਲਈ ਬੱਦਲ ਸੌਖੇ ਨਹੀਂ ਬਣਦੇ।"
+   }
+  }
+ },
+ "WGE-001-CP012-Q-VP-E3-MATCH-ANTICYCLONE": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Enhanced Fujita scale\nB. Mohs scale\nC. Richter scale\nD. Saffir–Simpson scale\n1. Hardness of minerals\n2. Tornadoes\n3. Hurricanes\n4. Earthquakes",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "Enhanced Fujita scale — Tornadoes; Mohs scale — Hardness of minerals; Richter scale — Earthquakes; Saffir–Simpson scale — Hurricanes."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. संशोधित फ़ुजीता पैमाना\nB. मोह पैमाना\nC. रिक्टर पैमाना\nD. सैफ़िर-सिम्पसन पैमाना\n1. खनिजों की कठोरता\n2. टॉरनेडो\n3. हरिकेन\n4. भूकंप",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "संशोधित फ़ुजीता पैमाना — टॉरनेडो; मोह पैमाना — खनिजों की कठोरता; रिक्टर पैमाना — भूकंप; सैफ़िर-सिम्पसन पैमाना — हरिकेन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸੋਧਿਆ ਹੋਇਆ ਫੁਜੀਤਾ ਪੈਮਾਨਾ\nB. ਮੋਹ ਪੈਮਾਨਾ\nC. ਰਿਕਟਰ ਪੈਮਾਨਾ\nD. ਸੈਫ਼ਿਰ-ਸਿੰਪਸਨ ਪੈਮਾਨਾ\n1. ਖਣਿਜਾਂ ਦੀ ਕਠੋਰਤਾ\n2. ਟੌਰਨੈਡੋ\n3. ਹਰੀਕੇਨ\n4. ਭੂਚਾਲ",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "ਸੋਧਿਆ ਹੋਇਆ ਫੁਜੀਤਾ ਪੈਮਾਨਾ — ਟੌਰਨੈਡੋ; ਮੋਹ ਪੈਮਾਨਾ — ਖਣਿਜਾਂ ਦੀ ਕਠੋਰਤਾ; ਰਿਕਟਰ ਪੈਮਾਨਾ — ਭੂਚਾਲ; ਸੈਫ਼ਿਰ-ਸਿੰਪਸਨ ਪੈਮਾਨਾ — ਹਰੀਕੇਨ।"
+   }
+  }
+ },
+ "WGE-001-CP013-Q-VP-E3-DIRECT-EQUATORIAL-CLIMATE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which climate is found in the Amazon Basin and the Congo Basin?",
+    "options": [
+     "Equatorial climate",
+     "Mediterranean climate",
+     "Tundra climate",
+     "Hot desert climate"
+    ],
+    "explanation": "It is hot and wet throughout the year."
+   },
+   "hi": {
+    "stem": "अमेज़न बेसिन और कांगो बेसिन में कौन-सी जलवायु पाई जाती है?",
+    "options": [
+     "भूमध्यरेखीय जलवायु",
+     "भूमध्यसागरीय जलवायु",
+     "टुंड्रा जलवायु",
+     "गर्म मरुस्थलीय जलवायु"
+    ],
+    "explanation": "यह वर्ष भर गर्म और नम रहती है।"
+   },
+   "pa": {
+    "stem": "ਐਮਾਜ਼ਨ ਬੇਸਿਨ ਅਤੇ ਕਾਂਗੋ ਬੇਸਿਨ ਵਿੱਚ ਕਿਹੜਾ ਜਲਵਾਯੂ ਮਿਲਦਾ ਹੈ?",
+    "options": [
+     "ਭੂ-ਮੱਧ ਰੇਖੀ ਜਲਵਾਯੂ",
+     "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ",
+     "ਟੁੰਡਰਾ ਜਲਵਾਯੂ",
+     "ਗਰਮ ਮਾਰੂਥਲੀ ਜਲਵਾਯੂ"
+    ],
+    "explanation": "ਇਹ ਸਾਰਾ ਸਾਲ ਗਰਮ ਅਤੇ ਨਮ ਰਹਿੰਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP013-Q-VP-E3-MATCH-EQUATORIAL-CLIMATE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Mediterranean climate\nB. Marine west coast climate\nC. Equatorial climate\nD. Tundra climate\n1. British Isles\n2. Central Chile\n3. Congo Basin\n4. Arctic coast of Siberia",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "Mediterranean climate — Central Chile; Marine west coast climate — British Isles; Equatorial climate — Congo Basin; Tundra climate — Arctic coast of Siberia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. भूमध्यसागरीय जलवायु\nB. पश्चिमी तटीय समुद्री जलवायु\nC. भूमध्यरेखीय जलवायु\nD. टुंड्रा जलवायु\n1. ब्रिटिश द्वीपसमूह\n2. मध्य चिली\n3. कांगो बेसिन\n4. साइबेरिया का आर्कटिक तट",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "भूमध्यसागरीय जलवायु — मध्य चिली; पश्चिमी तटीय समुद्री जलवायु — ब्रिटिश द्वीपसमूह; भूमध्यरेखीय जलवायु — कांगो बेसिन; टुंड्रा जलवायु — साइबेरिया का आर्कटिक तट।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ\nB. ਪੱਛਮੀ ਤੱਟ ਦਾ ਸਮੁੰਦਰੀ ਜਲਵਾਯੂ\nC. ਭੂ-ਮੱਧ ਰੇਖੀ ਜਲਵਾਯੂ\nD. ਟੁੰਡਰਾ ਜਲਵਾਯੂ\n1. ਬ੍ਰਿਟਿਸ਼ ਟਾਪੂ\n2. ਕੇਂਦਰੀ ਚਿਲੀ\n3. ਕਾਂਗੋ ਬੇਸਿਨ\n4. ਸਾਇਬੇਰੀਆ ਦਾ ਆਰਕਟਿਕ ਤੱਟ",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ — ਕੇਂਦਰੀ ਚਿਲੀ; ਪੱਛਮੀ ਤੱਟ ਦਾ ਸਮੁੰਦਰੀ ਜਲਵਾਯੂ — ਬ੍ਰਿਟਿਸ਼ ਟਾਪੂ; ਭੂ-ਮੱਧ ਰੇਖੀ ਜਲਵਾਯੂ — ਕਾਂਗੋ ਬੇਸਿਨ; ਟੁੰਡਰਾ ਜਲਵਾਯੂ — ਸਾਇਬੇਰੀਆ ਦਾ ਆਰਕਟਿਕ ਤੱਟ।"
+   }
+  }
+ },
+ "WGE-001-CP013-Q-VP-E3-DIRECT-SAVANNA-CLIMATE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which climate supports tall grass with scattered trees and has a wet summer and a dry winter?",
+    "options": [
+     "Equatorial climate",
+     "Marine west coast climate",
+     "Savanna climate",
+     "Tundra climate"
+    ],
+    "explanation": "It lies between the equatorial forests and the hot deserts."
+   },
+   "hi": {
+    "stem": "किस जलवायु में लंबी घास के साथ बिखरे वृक्ष होते हैं तथा ग्रीष्म नम और शीत शुष्क होती है?",
+    "options": [
+     "भूमध्यरेखीय जलवायु",
+     "पश्चिमी तटीय समुद्री जलवायु",
+     "सवाना जलवायु",
+     "टुंड्रा जलवायु"
+    ],
+    "explanation": "यह भूमध्यरेखीय वनों और गर्म मरुस्थलों के बीच है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਜਲਵਾਯੂ ਵਿੱਚ ਲੰਮੇ ਘਾਹ ਨਾਲ ਵਿਰਲੇ ਰੁੱਖ ਹੁੰਦੇ ਹਨ, ਗਰਮੀਆਂ ਨਮ ਅਤੇ ਸਰਦੀਆਂ ਖੁਸ਼ਕ ਹੁੰਦੀਆਂ ਹਨ?",
+    "options": [
+     "ਭੂ-ਮੱਧ ਰੇਖੀ ਜਲਵਾਯੂ",
+     "ਪੱਛਮੀ ਤੱਟ ਦਾ ਸਮੁੰਦਰੀ ਜਲਵਾਯੂ",
+     "ਸਵਾਨਾ ਜਲਵਾਯੂ",
+     "ਟੁੰਡਰਾ ਜਲਵਾਯੂ"
+    ],
+    "explanation": "ਇਹ ਭੂ-ਮੱਧ ਰੇਖੀ ਜੰਗਲਾਂ ਅਤੇ ਗਰਮ ਮਾਰੂਥਲਾਂ ਵਿਚਕਾਰ ਮਿਲਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP013-Q-VP-E3-MATCH-SAVANNA-CLIMATE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Climate and a region where it is found)",
+    "options": [
+     "Hot desert climate — Central Chile",
+     "Mediterranean climate — British Isles",
+     "Tundra climate — Arctic coast of Siberia",
+     "Marine west coast climate — Arabian Peninsula"
+    ],
+    "explanation": "The correct pairs are: Tundra climate — Arctic coast of Siberia; Hot desert climate — Arabian Peninsula; Mediterranean climate — Central Chile; Marine west coast climate — British Isles."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (जलवायु और उसका क्षेत्र)",
+    "options": [
+     "गर्म मरुस्थलीय जलवायु — मध्य चिली",
+     "भूमध्यसागरीय जलवायु — ब्रिटिश द्वीपसमूह",
+     "टुंड्रा जलवायु — साइबेरिया का आर्कटिक तट",
+     "पश्चिमी तटीय समुद्री जलवायु — अरब प्रायद्वीप"
+    ],
+    "explanation": "सही युग्म: टुंड्रा जलवायु — साइबेरिया का आर्कटिक तट; गर्म मरुस्थलीय जलवायु — अरब प्रायद्वीप; भूमध्यसागरीय जलवायु — मध्य चिली; पश्चिमी तटीय समुद्री जलवायु — ब्रिटिश द्वीपसमूह।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਜਲਵਾਯੂ ਅਤੇ ਉਸ ਦਾ ਖੇਤਰ)",
+    "options": [
+     "ਗਰਮ ਮਾਰੂਥਲੀ ਜਲਵਾਯੂ — ਕੇਂਦਰੀ ਚਿਲੀ",
+     "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ — ਬ੍ਰਿਟਿਸ਼ ਟਾਪੂ",
+     "ਟੁੰਡਰਾ ਜਲਵਾਯੂ — ਸਾਇਬੇਰੀਆ ਦਾ ਆਰਕਟਿਕ ਤੱਟ",
+     "ਪੱਛਮੀ ਤੱਟ ਦਾ ਸਮੁੰਦਰੀ ਜਲਵਾਯੂ — ਅਰਬ ਪ੍ਰਾਇਦੀਪ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਟੁੰਡਰਾ ਜਲਵਾਯੂ — ਸਾਇਬੇਰੀਆ ਦਾ ਆਰਕਟਿਕ ਤੱਟ; ਗਰਮ ਮਾਰੂਥਲੀ ਜਲਵਾਯੂ — ਅਰਬ ਪ੍ਰਾਇਦੀਪ; ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ — ਕੇਂਦਰੀ ਚਿਲੀ; ਪੱਛਮੀ ਤੱਟ ਦਾ ਸਮੁੰਦਰੀ ਜਲਵਾਯੂ — ਬ੍ਰਿਟਿਸ਼ ਟਾਪੂ।"
+   }
+  }
+ },
+ "WGE-001-CP013-Q-VP-E3-DIRECT-MEDITERRANEAN-CLIMATE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "California, central Chile and south-western Australia share which type of climate?",
+    "options": [
+     "Mediterranean climate",
+     "Savanna climate",
+     "Hot desert climate",
+     "Equatorial climate"
+    ],
+    "explanation": "All three lie on the western side of continents and have dry summers."
+   },
+   "hi": {
+    "stem": "कैलिफ़ोर्निया, मध्य चिली और दक्षिण-पश्चिमी ऑस्ट्रेलिया में किस प्रकार की जलवायु समान है?",
+    "options": [
+     "भूमध्यसागरीय जलवायु",
+     "सवाना जलवायु",
+     "गर्म मरुस्थलीय जलवायु",
+     "भूमध्यरेखीय जलवायु"
+    ],
+    "explanation": "तीनों महाद्वीपों के पश्चिमी भाग में हैं और वहाँ ग्रीष्म ऋतु शुष्क होती है।"
+   },
+   "pa": {
+    "stem": "ਕੈਲੀਫੋਰਨੀਆ, ਕੇਂਦਰੀ ਚਿਲੀ ਅਤੇ ਦੱਖਣ-ਪੱਛਮੀ ਆਸਟਰੇਲੀਆ ਵਿੱਚ ਕਿਹੜਾ ਜਲਵਾਯੂ ਸਾਂਝਾ ਹੈ?",
+    "options": [
+     "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ",
+     "ਸਵਾਨਾ ਜਲਵਾਯੂ",
+     "ਗਰਮ ਮਾਰੂਥਲੀ ਜਲਵਾਯੂ",
+     "ਭੂ-ਮੱਧ ਰੇਖੀ ਜਲਵਾਯੂ"
+    ],
+    "explanation": "ਤਿੰਨੇ ਮਹਾਂਦੀਪਾਂ ਦੇ ਪੱਛਮੀ ਪਾਸੇ ਹਨ ਅਤੇ ਉੱਥੇ ਗਰਮੀਆਂ ਖੁਸ਼ਕ ਹੁੰਦੀਆਂ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP013-Q-VP-E3-MATCH-MEDITERRANEAN-CLIMATE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Equatorial climate\nB. Mediterranean climate\nC. Savanna climate\nD. Hot desert climate\n1. Heavy rain in every season\n2. Rain mostly in summer\n3. Very little rain in any season\n4. Rain mostly in winter",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "Equatorial climate — Heavy rain in every season; Mediterranean climate — Rain mostly in winter; Savanna climate — Rain mostly in summer; Hot desert climate — Very little rain in any season."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. भूमध्यरेखीय जलवायु\nB. भूमध्यसागरीय जलवायु\nC. सवाना जलवायु\nD. गर्म मरुस्थलीय जलवायु\n1. हर ऋतु में भारी वर्षा\n2. अधिकतर ग्रीष्म ऋतु में वर्षा\n3. किसी भी ऋतु में बहुत कम वर्षा\n4. अधिकतर शीत ऋतु में वर्षा",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "भूमध्यरेखीय जलवायु — हर ऋतु में भारी वर्षा; भूमध्यसागरीय जलवायु — अधिकतर शीत ऋतु में वर्षा; सवाना जलवायु — अधिकतर ग्रीष्म ऋतु में वर्षा; गर्म मरुस्थलीय जलवायु — किसी भी ऋतु में बहुत कम वर्षा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਭੂ-ਮੱਧ ਰੇਖੀ ਜਲਵਾਯੂ\nB. ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ\nC. ਸਵਾਨਾ ਜਲਵਾਯੂ\nD. ਗਰਮ ਮਾਰੂਥਲੀ ਜਲਵਾਯੂ\n1. ਹਰ ਰੁੱਤ ਵਿੱਚ ਭਾਰੀ ਮੀਂਹ\n2. ਬਹੁਤਾ ਮੀਂਹ ਗਰਮੀਆਂ ਵਿੱਚ\n3. ਹਰ ਰੁੱਤ ਵਿੱਚ ਬਹੁਤ ਘੱਟ ਮੀਂਹ\n4. ਬਹੁਤਾ ਮੀਂਹ ਸਰਦੀਆਂ ਵਿੱਚ",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "ਭੂ-ਮੱਧ ਰੇਖੀ ਜਲਵਾਯੂ — ਹਰ ਰੁੱਤ ਵਿੱਚ ਭਾਰੀ ਮੀਂਹ; ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ — ਬਹੁਤਾ ਮੀਂਹ ਸਰਦੀਆਂ ਵਿੱਚ; ਸਵਾਨਾ ਜਲਵਾਯੂ — ਬਹੁਤਾ ਮੀਂਹ ਗਰਮੀਆਂ ਵਿੱਚ; ਗਰਮ ਮਾਰੂਥਲੀ ਜਲਵਾਯੂ — ਹਰ ਰੁੱਤ ਵਿੱਚ ਬਹੁਤ ਘੱਟ ਮੀਂਹ।"
+   }
+  }
+ },
+ "WGE-001-CP013-Q-VP-E3-DIRECT-MARINE-WEST-COAST": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "London has which type of climate?",
+    "options": [
+     "Marine west coast climate",
+     "Mediterranean climate",
+     "Savanna climate",
+     "Hot desert climate"
+    ],
+    "explanation": "The sea and the westerlies keep its winters mild."
+   },
+   "hi": {
+    "stem": "लंदन की जलवायु किस प्रकार की है?",
+    "options": [
+     "पश्चिमी तटीय समुद्री जलवायु",
+     "भूमध्यसागरीय जलवायु",
+     "सवाना जलवायु",
+     "गर्म मरुस्थलीय जलवायु"
+    ],
+    "explanation": "समुद्र और पछुआ पवनें यहाँ की सर्दी को हल्का रखती हैं।"
+   },
+   "pa": {
+    "stem": "ਲੰਡਨ ਦਾ ਜਲਵਾਯੂ ਕਿਸ ਕਿਸਮ ਦਾ ਹੈ?",
+    "options": [
+     "ਪੱਛਮੀ ਤੱਟ ਦਾ ਸਮੁੰਦਰੀ ਜਲਵਾਯੂ",
+     "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ",
+     "ਸਵਾਨਾ ਜਲਵਾਯੂ",
+     "ਗਰਮ ਮਾਰੂਥਲੀ ਜਲਵਾਯੂ"
+    ],
+    "explanation": "ਸਮੁੰਦਰ ਅਤੇ ਪੱਛਮੀ ਹਵਾਵਾਂ ਇੱਥੋਂ ਦੀ ਸਰਦੀ ਨੂੰ ਹਲਕਾ ਰੱਖਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP013-Q-VP-E3-MATCH-MARINE-WEST-COAST": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. China type\nB. Sudan type\nC. British type\nD. Siberian type\n1. Savanna climate\n2. Cold continental climate\n3. Humid subtropical climate\n4. Marine west coast climate",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-3, C-4, D-1"
+    ],
+    "explanation": "China type — Humid subtropical climate; Sudan type — Savanna climate; British type — Marine west coast climate; Siberian type — Cold continental climate."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. चीन तुल्य\nB. सूडान तुल्य\nC. ब्रिटिश तुल्य\nD. साइबेरियाई तुल्य\n1. सवाना जलवायु\n2. शीत महाद्वीपीय जलवायु\n3. आर्द्र उपोष्ण जलवायु\n4. पश्चिमी तटीय समुद्री जलवायु",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-3, C-4, D-1"
+    ],
+    "explanation": "चीन तुल्य — आर्द्र उपोष्ण जलवायु; सूडान तुल्य — सवाना जलवायु; ब्रिटिश तुल्य — पश्चिमी तटीय समुद्री जलवायु; साइबेरियाई तुल्य — शीत महाद्वीपीय जलवायु।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਚੀਨ ਕਿਸਮ\nB. ਸੂਡਾਨ ਕਿਸਮ\nC. ਬ੍ਰਿਟਿਸ਼ ਕਿਸਮ\nD. ਸਾਇਬੇਰੀਆਈ ਕਿਸਮ\n1. ਸਵਾਨਾ ਜਲਵਾਯੂ\n2. ਠੰਢਾ ਮਹਾਂਦੀਪੀ ਜਲਵਾਯੂ\n3. ਨਮ ਉਪ-ਗਰਮ ਜਲਵਾਯੂ\n4. ਪੱਛਮੀ ਤੱਟ ਦਾ ਸਮੁੰਦਰੀ ਜਲਵਾਯੂ",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-3, C-4, D-1"
+    ],
+    "explanation": "ਚੀਨ ਕਿਸਮ — ਨਮ ਉਪ-ਗਰਮ ਜਲਵਾਯੂ; ਸੂਡਾਨ ਕਿਸਮ — ਸਵਾਨਾ ਜਲਵਾਯੂ; ਬ੍ਰਿਟਿਸ਼ ਕਿਸਮ — ਪੱਛਮੀ ਤੱਟ ਦਾ ਸਮੁੰਦਰੀ ਜਲਵਾਯੂ; ਸਾਇਬੇਰੀਆਈ ਕਿਸਮ — ਠੰਢਾ ਮਹਾਂਦੀਪੀ ਜਲਵਾਯੂ।"
+   }
+  }
+ },
+ "WGE-001-CP013-Q-VP-E3-DIRECT-TUNDRA-CLIMATE": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Mosses and lichens are the main plants of which climate?",
+    "options": [
+     "Equatorial climate",
+     "Tundra climate",
+     "Savanna climate",
+     "Mediterranean climate"
+    ],
+    "explanation": "The growing season is too short and cold for trees."
+   },
+   "hi": {
+    "stem": "काई (मॉस) और लाइकेन किस जलवायु की मुख्य वनस्पति हैं?",
+    "options": [
+     "भूमध्यरेखीय जलवायु",
+     "टुंड्रा जलवायु",
+     "सवाना जलवायु",
+     "भूमध्यसागरीय जलवायु"
+    ],
+    "explanation": "यहाँ उगने की अवधि इतनी छोटी और ठंडी होती है कि वृक्ष नहीं उगते।"
+   },
+   "pa": {
+    "stem": "ਕਾਈ (ਮੌਸ) ਅਤੇ ਲਾਈਕਨ ਕਿਹੜੇ ਜਲਵਾਯੂ ਦੀ ਮੁੱਖ ਬਨਸਪਤੀ ਹਨ?",
+    "options": [
+     "ਭੂ-ਮੱਧ ਰੇਖੀ ਜਲਵਾਯੂ",
+     "ਟੁੰਡਰਾ ਜਲਵਾਯੂ",
+     "ਸਵਾਨਾ ਜਲਵਾਯੂ",
+     "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ"
+    ],
+    "explanation": "ਇੱਥੇ ਪੌਦੇ ਉੱਗਣ ਦਾ ਸਮਾਂ ਇੰਨਾ ਛੋਟਾ ਅਤੇ ਠੰਢਾ ਹੁੰਦਾ ਹੈ ਕਿ ਰੁੱਖ ਨਹੀਂ ਉੱਗਦੇ।"
+   }
+  }
+ },
+ "WGE-001-CP013-Q-VP-E3-MATCH-TUNDRA-CLIMATE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Regional name and climate type)",
+    "options": [
+     "British type — Humid subtropical climate",
+     "China type — Cold continental climate",
+     "Sudan type — Savanna climate",
+     "Siberian type — Marine west coast climate"
+    ],
+    "explanation": "The correct pairs are: Sudan type — Savanna climate; British type — Marine west coast climate; China type — Humid subtropical climate; Siberian type — Cold continental climate."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (क्षेत्रीय नाम और जलवायु प्रकार)",
+    "options": [
+     "ब्रिटिश तुल्य — आर्द्र उपोष्ण जलवायु",
+     "चीन तुल्य — शीत महाद्वीपीय जलवायु",
+     "सूडान तुल्य — सवाना जलवायु",
+     "साइबेरियाई तुल्य — पश्चिमी तटीय समुद्री जलवायु"
+    ],
+    "explanation": "सही युग्म: सूडान तुल्य — सवाना जलवायु; ब्रिटिश तुल्य — पश्चिमी तटीय समुद्री जलवायु; चीन तुल्य — आर्द्र उपोष्ण जलवायु; साइबेरियाई तुल्य — शीत महाद्वीपीय जलवायु।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਖੇਤਰੀ ਨਾਂ ਅਤੇ ਜਲਵਾਯੂ ਦੀ ਕਿਸਮ)",
+    "options": [
+     "ਬ੍ਰਿਟਿਸ਼ ਕਿਸਮ — ਨਮ ਉਪ-ਗਰਮ ਜਲਵਾਯੂ",
+     "ਚੀਨ ਕਿਸਮ — ਠੰਢਾ ਮਹਾਂਦੀਪੀ ਜਲਵਾਯੂ",
+     "ਸੂਡਾਨ ਕਿਸਮ — ਸਵਾਨਾ ਜਲਵਾਯੂ",
+     "ਸਾਇਬੇਰੀਆਈ ਕਿਸਮ — ਪੱਛਮੀ ਤੱਟ ਦਾ ਸਮੁੰਦਰੀ ਜਲਵਾਯੂ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸੂਡਾਨ ਕਿਸਮ — ਸਵਾਨਾ ਜਲਵਾਯੂ; ਬ੍ਰਿਟਿਸ਼ ਕਿਸਮ — ਪੱਛਮੀ ਤੱਟ ਦਾ ਸਮੁੰਦਰੀ ਜਲਵਾਯੂ; ਚੀਨ ਕਿਸਮ — ਨਮ ਉਪ-ਗਰਮ ਜਲਵਾਯੂ; ਸਾਇਬੇਰੀਆਈ ਕਿਸਮ — ਠੰਢਾ ਮਹਾਂਦੀਪੀ ਜਲਵਾਯੂ।"
+   }
+  }
+ },
+ "WGE-001-CP013-Q-VP-E3-DIRECT-HOT-DESERT-CLIMATE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which climate has very hot days, cool nights and almost no rain?",
+    "options": [
+     "Hot desert climate",
+     "Equatorial climate",
+     "Marine west coast climate",
+     "Mediterranean climate"
+    ],
+    "explanation": "The Sahara and the Arabian Desert have this climate."
+   },
+   "hi": {
+    "stem": "किस जलवायु में दिन बहुत गर्म, रातें ठंडी और वर्षा लगभग नहीं होती?",
+    "options": [
+     "गर्म मरुस्थलीय जलवायु",
+     "भूमध्यरेखीय जलवायु",
+     "पश्चिमी तटीय समुद्री जलवायु",
+     "भूमध्यसागरीय जलवायु"
+    ],
+    "explanation": "सहारा और अरब मरुस्थल में यह जलवायु है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਜਲਵਾਯੂ ਵਿੱਚ ਦਿਨ ਬਹੁਤ ਗਰਮ, ਰਾਤਾਂ ਠੰਢੀਆਂ ਅਤੇ ਮੀਂਹ ਲਗਭਗ ਨਹੀਂ ਪੈਂਦਾ?",
+    "options": [
+     "ਗਰਮ ਮਾਰੂਥਲੀ ਜਲਵਾਯੂ",
+     "ਭੂ-ਮੱਧ ਰੇਖੀ ਜਲਵਾਯੂ",
+     "ਪੱਛਮੀ ਤੱਟ ਦਾ ਸਮੁੰਦਰੀ ਜਲਵਾਯੂ",
+     "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ"
+    ],
+    "explanation": "ਸਹਾਰਾ ਅਤੇ ਅਰਬ ਮਾਰੂਥਲ ਵਿੱਚ ਇਹ ਜਲਵਾਯੂ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP013-Q-VP-E3-MATCH-HOT-DESERT-CLIMATE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Longest dry period\nB. Highest recorded temperature\nC. Heaviest hailstone\nD. Lowest recorded temperature\n1. Death Valley, USA\n2. Vostok, Antarctica\n3. Gopalganj, Bangladesh\n4. Arica, Chile",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "Longest dry period — Arica, Chile; Highest recorded temperature — Death Valley, USA; Heaviest hailstone — Gopalganj, Bangladesh; Lowest recorded temperature — Vostok, Antarctica."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सबसे लंबी वर्षारहित अवधि\nB. सबसे अधिक दर्ज तापमान\nC. सबसे भारी ओला\nD. सबसे कम दर्ज तापमान\n1. डेथ वैली, अमेरिका\n2. वोस्तोक, अंटार्कटिका\n3. गोपालगंज, बांग्लादेश\n4. अरिका, चिली",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "सबसे लंबी वर्षारहित अवधि — अरिका, चिली; सबसे अधिक दर्ज तापमान — डेथ वैली, अमेरिका; सबसे भारी ओला — गोपालगंज, बांग्लादेश; सबसे कम दर्ज तापमान — वोस्तोक, अंटार्कटिका।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮੀਂਹ ਤੋਂ ਬਿਨਾਂ ਸਭ ਤੋਂ ਲੰਮਾ ਸਮਾਂ\nB. ਸਭ ਤੋਂ ਵੱਧ ਦਰਜ ਤਾਪਮਾਨ\nC. ਸਭ ਤੋਂ ਭਾਰਾ ਗੜਾ\nD. ਸਭ ਤੋਂ ਘੱਟ ਦਰਜ ਤਾਪਮਾਨ\n1. ਡੈੱਥ ਵੈਲੀ, ਅਮਰੀਕਾ\n2. ਵੋਸਤੋਕ, ਅੰਟਾਰਕਟਿਕਾ\n3. ਗੋਪਾਲਗੰਜ, ਬੰਗਲਾਦੇਸ਼\n4. ਅਰੀਕਾ, ਚਿਲੀ",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "ਮੀਂਹ ਤੋਂ ਬਿਨਾਂ ਸਭ ਤੋਂ ਲੰਮਾ ਸਮਾਂ — ਅਰੀਕਾ, ਚਿਲੀ; ਸਭ ਤੋਂ ਵੱਧ ਦਰਜ ਤਾਪਮਾਨ — ਡੈੱਥ ਵੈਲੀ, ਅਮਰੀਕਾ; ਸਭ ਤੋਂ ਭਾਰਾ ਗੜਾ — ਗੋਪਾਲਗੰਜ, ਬੰਗਲਾਦੇਸ਼; ਸਭ ਤੋਂ ਘੱਟ ਦਰਜ ਤਾਪਮਾਨ — ਵੋਸਤੋਕ, ਅੰਟਾਰਕਟਿਕਾ।"
+   }
+  },
+  "sourceIds": [
+   "WMO-RECORDS"
+  ]
+ },
+ "WGE-001-CP014-Q-VP-E3-DIRECT-PRAIRIES": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which grassland is known as the 'granary of the world'?",
+    "options": [
+     "Savanna",
+     "Campos",
+     "Prairies",
+     "Llanos"
+    ],
+    "explanation": "It lies in the USA and Canada and produces a large amount of wheat."
+   },
+   "hi": {
+    "stem": "किस घास के मैदान को 'विश्व का अन्न भंडार' कहा जाता है?",
+    "options": [
+     "सवाना",
+     "कैंपोस",
+     "प्रेयरी",
+     "लानोस"
+    ],
+    "explanation": "यह अमेरिका और कनाडा में है और यहाँ बहुत गेहूँ पैदा होता है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਘਾਹ ਦੇ ਮੈਦਾਨ ਨੂੰ 'ਦੁਨੀਆ ਦਾ ਅੰਨ ਭੰਡਾਰ' ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਸਵਾਨਾ",
+     "ਕੈਂਪੋਸ",
+     "ਪ੍ਰੇਰੀ",
+     "ਲਾਨੋਸ"
+    ],
+    "explanation": "ਇਹ ਅਮਰੀਕਾ ਅਤੇ ਕੈਨੇਡਾ ਵਿੱਚ ਹੈ ਅਤੇ ਇੱਥੇ ਬਹੁਤ ਕਣਕ ਪੈਦਾ ਹੁੰਦੀ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "UCMP-GRASSLANDS",
+   "WGE-ATM-014A"
+  ]
+ },
+ "WGE-001-CP014-Q-VP-E3-MATCH-PRAIRIES": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Puszta\nB. Prairies\nC. Veld\nD. Canterbury\n1. Hungary\n2. New Zealand\n3. South Africa\n4. North America",
+    "options": [
+     "A-3, B-1, C-2, D-4",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "Puszta — Hungary; Prairies — North America; Veld — South Africa; Canterbury — New Zealand."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. पुस्ताज़\nB. प्रेयरी\nC. वेल्ड\nD. कैंटरबरी\n1. हंगरी\n2. न्यूज़ीलैंड\n3. दक्षिण अफ्रीका\n4. उत्तर अमेरिका",
+    "options": [
+     "A-3, B-1, C-2, D-4",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "पुस्ताज़ — हंगरी; प्रेयरी — उत्तर अमेरिका; वेल्ड — दक्षिण अफ्रीका; कैंटरबरी — न्यूज़ीलैंड।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਪੁਸਤਾ\nB. ਪ੍ਰੇਰੀ\nC. ਵੈਲਡ\nD. ਕੈਂਟਰਬਰੀ\n1. ਹੰਗਰੀ\n2. ਨਿਊਜ਼ੀਲੈਂਡ\n3. ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ\n4. ਉੱਤਰੀ ਅਮਰੀਕਾ",
+    "options": [
+     "A-3, B-1, C-2, D-4",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "ਪੁਸਤਾ — ਹੰਗਰੀ; ਪ੍ਰੇਰੀ — ਉੱਤਰੀ ਅਮਰੀਕਾ; ਵੈਲਡ — ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ; ਕੈਂਟਰਬਰੀ — ਨਿਊਜ਼ੀਲੈਂਡ।"
+   }
+  },
+  "sourceIds": [
+   "UCMP-GRASSLANDS",
+   "WGE-ATM-014A"
+  ]
+ },
+ "WGE-001-CP014-Q-VP-E3-DIRECT-PAMPAS": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Alfalfa, a rich fodder grass for cattle, is widely grown in which South American grassland?",
+    "options": [
+     "Pampas",
+     "Prairies",
+     "Veld",
+     "Downs"
+    ],
+    "explanation": "The Pampas lie mainly in Argentina."
+   },
+   "hi": {
+    "stem": "पशुओं का पौष्टिक चारा अल्फ़ाल्फ़ा दक्षिण अमेरिका के किस घास के मैदान में बहुत उगाया जाता है?",
+    "options": [
+     "पम्पास",
+     "प्रेयरी",
+     "वेल्ड",
+     "डाउन्स"
+    ],
+    "explanation": "पम्पास मुख्य रूप से अर्जेंटीना में हैं।"
+   },
+   "pa": {
+    "stem": "ਪਸ਼ੂਆਂ ਦਾ ਪੌਸ਼ਟਿਕ ਚਾਰਾ ਅਲਫ਼ਾਲਫ਼ਾ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਕਿਹੜੇ ਘਾਹ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਬਹੁਤ ਉਗਾਇਆ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਪੰਪਾਸ",
+     "ਪ੍ਰੇਰੀ",
+     "ਵੈਲਡ",
+     "ਡਾਊਨਜ਼"
+    ],
+    "explanation": "ਪੰਪਾਸ ਮੁੱਖ ਤੌਰ ’ਤੇ ਅਰਜਨਟੀਨਾ ਵਿੱਚ ਹਨ।"
+   }
+  },
+  "sourceIds": [
+   "UCMP-GRASSLANDS",
+   "WGE-ATM-014A"
+  ]
+ },
+ "WGE-001-CP014-Q-VP-E3-MATCH-PAMPAS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Grassland and region)",
+    "options": [
+     "Canterbury — North America",
+     "Prairies — New Zealand",
+     "Puszta — Hungary",
+     "Pampas — Australia"
+    ],
+    "explanation": "The correct pairs are: Puszta — Hungary; Canterbury — New Zealand; Prairies — North America; Pampas — Argentina."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (घास का मैदान और क्षेत्र)",
+    "options": [
+     "कैंटरबरी — उत्तर अमेरिका",
+     "प्रेयरी — न्यूज़ीलैंड",
+     "पुस्ताज़ — हंगरी",
+     "पम्पास — ऑस्ट्रेलिया"
+    ],
+    "explanation": "सही युग्म: पुस्ताज़ — हंगरी; कैंटरबरी — न्यूज़ीलैंड; प्रेयरी — उत्तर अमेरिका; पम्पास — अर्जेंटीना।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਘਾਹ ਦਾ ਮੈਦਾਨ ਅਤੇ ਖੇਤਰ)",
+    "options": [
+     "ਕੈਂਟਰਬਰੀ — ਉੱਤਰੀ ਅਮਰੀਕਾ",
+     "ਪ੍ਰੇਰੀ — ਨਿਊਜ਼ੀਲੈਂਡ",
+     "ਪੁਸਤਾ — ਹੰਗਰੀ",
+     "ਪੰਪਾਸ — ਆਸਟਰੇਲੀਆ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਪੁਸਤਾ — ਹੰਗਰੀ; ਕੈਂਟਰਬਰੀ — ਨਿਊਜ਼ੀਲੈਂਡ; ਪ੍ਰੇਰੀ — ਉੱਤਰੀ ਅਮਰੀਕਾ; ਪੰਪਾਸ — ਅਰਜਨਟੀਨਾ।"
+   }
+  },
+  "sourceIds": [
+   "UCMP-GRASSLANDS",
+   "WGE-ATM-014A"
+  ]
+ },
+ "WGE-001-CP014-Q-VP-E3-DIRECT-STEPPES": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which grassland stretches from Ukraine across Kazakhstan to Mongolia?",
+    "options": [
+     "Steppes",
+     "Downs",
+     "Campos",
+     "Prairies"
+    ],
+    "explanation": "It is one of the longest grassland belts in the world."
+   },
+   "hi": {
+    "stem": "कौन-सा घास का मैदान यूक्रेन से कज़ाख़स्तान होते हुए मंगोलिया तक फैला है?",
+    "options": [
+     "स्टेपी",
+     "डाउन्स",
+     "कैंपोस",
+     "प्रेयरी"
+    ],
+    "explanation": "यह विश्व की सबसे लंबी घास पट्टियों में से एक है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜਾ ਘਾਹ ਦਾ ਮੈਦਾਨ ਯੂਕਰੇਨ ਤੋਂ ਕਜ਼ਾਖ਼ਸਤਾਨ ਹੁੰਦਾ ਹੋਇਆ ਮੰਗੋਲੀਆ ਤੱਕ ਫੈਲਿਆ ਹੈ?",
+    "options": [
+     "ਸਟੈਪੀ",
+     "ਡਾਊਨਜ਼",
+     "ਕੈਂਪੋਸ",
+     "ਪ੍ਰੇਰੀ"
+    ],
+    "explanation": "ਇਹ ਦੁਨੀਆ ਦੀਆਂ ਸਭ ਤੋਂ ਲੰਮੀਆਂ ਘਾਹ ਪੱਟੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "UCMP-GRASSLANDS",
+   "WGE-ATM-014A"
+  ]
+ },
+ "WGE-001-CP014-Q-VP-E3-MATCH-STEPPES": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Savanna\nB. Hot desert\nC. Tundra\nD. Tropical rainforest\n1. Mahogany and ebony\n2. Tall grass with scattered trees\n3. Cactus and thorny bushes\n4. Mosses and lichens",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "Savanna — Tall grass with scattered trees; Hot desert — Cactus and thorny bushes; Tundra — Mosses and lichens; Tropical rainforest — Mahogany and ebony."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सवाना\nB. गर्म मरुस्थल\nC. टुंड्रा\nD. उष्णकटिबंधीय वर्षावन\n1. महोगनी और आबनूस\n2. बिखरे वृक्षों के साथ लंबी घास\n3. कैक्टस और काँटेदार झाड़ियाँ\n4. काई और लाइकेन",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "सवाना — बिखरे वृक्षों के साथ लंबी घास; गर्म मरुस्थल — कैक्टस और काँटेदार झाड़ियाँ; टुंड्रा — काई और लाइकेन; उष्णकटिबंधीय वर्षावन — महोगनी और आबनूस।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਵਾਨਾ\nB. ਗਰਮ ਮਾਰੂਥਲ\nC. ਟੁੰਡਰਾ\nD. ਗਰਮ-ਖੰਡੀ ਬਰਸਾਤੀ ਜੰਗਲ\n1. ਮਹੋਗਨੀ ਅਤੇ ਆਬਨੂਸ\n2. ਵਿਰਲੇ ਰੁੱਖਾਂ ਨਾਲ ਲੰਮਾ ਘਾਹ\n3. ਕੈਕਟਸ ਅਤੇ ਕੰਡਿਆਲੀਆਂ ਝਾੜੀਆਂ\n4. ਕਾਈ ਅਤੇ ਲਾਈਕਨ",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "ਸਵਾਨਾ — ਵਿਰਲੇ ਰੁੱਖਾਂ ਨਾਲ ਲੰਮਾ ਘਾਹ; ਗਰਮ ਮਾਰੂਥਲ — ਕੈਕਟਸ ਅਤੇ ਕੰਡਿਆਲੀਆਂ ਝਾੜੀਆਂ; ਟੁੰਡਰਾ — ਕਾਈ ਅਤੇ ਲਾਈਕਨ; ਗਰਮ-ਖੰਡੀ ਬਰਸਾਤੀ ਜੰਗਲ — ਮਹੋਗਨੀ ਅਤੇ ਆਬਨੂਸ।"
+   }
+  }
+ },
+ "WGE-001-CP014-Q-VP-E3-DIRECT-VELD": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "What are the temperate grasslands of South Africa called?",
+    "options": [
+     "Pampas",
+     "Puszta",
+     "Veld",
+     "Llanos"
+    ],
+    "explanation": "They lie on the high plateau in the interior of the country."
+   },
+   "hi": {
+    "stem": "दक्षिण अफ्रीका के शीतोष्ण घास के मैदानों को क्या कहते हैं?",
+    "options": [
+     "पम्पास",
+     "पुस्ताज़",
+     "वेल्ड",
+     "लानोस"
+    ],
+    "explanation": "ये देश के आंतरिक ऊँचे पठार पर हैं।"
+   },
+   "pa": {
+    "stem": "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਦੇ ਸਮ-ਸੀਤ ਘਾਹ ਦੇ ਮੈਦਾਨਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਪੰਪਾਸ",
+     "ਪੁਸਤਾ",
+     "ਵੈਲਡ",
+     "ਲਾਨੋਸ"
+    ],
+    "explanation": "ਇਹ ਦੇਸ਼ ਦੇ ਅੰਦਰੂਨੀ ਉੱਚੇ ਪਠਾਰ ਉੱਤੇ ਹਨ।"
+   }
+  },
+  "sourceIds": [
+   "UCMP-GRASSLANDS",
+   "WGE-ATM-014A"
+  ]
+ },
+ "WGE-001-CP014-Q-VP-E3-MATCH-VELD": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Masai\nB. San (Bushmen)\nC. Pygmies\nD. Inuit\n1. Kalahari Desert\n2. East African savanna\n3. Arctic region of North America\n4. Congo Basin",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "Masai — East African savanna; San (Bushmen) — Kalahari Desert; Pygmies — Congo Basin; Inuit — Arctic region of North America."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. मसाई\nB. सान (बुशमैन)\nC. पिग्मी\nD. इनुइट\n1. कालाहारी मरुस्थल\n2. पूर्वी अफ्रीकी सवाना\n3. उत्तर अमेरिका का आर्कटिक क्षेत्र\n4. कांगो बेसिन",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "मसाई — पूर्वी अफ्रीकी सवाना; सान (बुशमैन) — कालाहारी मरुस्थल; पिग्मी — कांगो बेसिन; इनुइट — उत्तर अमेरिका का आर्कटिक क्षेत्र।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮਸਾਈ\nB. ਸਾਨ (ਬੁਸ਼ਮੈਨ)\nC. ਪਿਗਮੀ\nD. ਇਨੂਇਟ\n1. ਕਾਲਾਹਾਰੀ ਮਾਰੂਥਲ\n2. ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਦਾ ਸਵਾਨਾ\n3. ਉੱਤਰੀ ਅਮਰੀਕਾ ਦਾ ਆਰਕਟਿਕ ਖੇਤਰ\n4. ਕਾਂਗੋ ਬੇਸਿਨ",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "ਮਸਾਈ — ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਦਾ ਸਵਾਨਾ; ਸਾਨ (ਬੁਸ਼ਮੈਨ) — ਕਾਲਾਹਾਰੀ ਮਾਰੂਥਲ; ਪਿਗਮੀ — ਕਾਂਗੋ ਬੇਸਿਨ; ਇਨੂਇਟ — ਉੱਤਰੀ ਅਮਰੀਕਾ ਦਾ ਆਰਕਟਿਕ ਖੇਤਰ।"
+   }
+  }
+ },
+ "WGE-001-CP014-Q-VP-E3-DIRECT-TAIGA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Pine, spruce, fir and larch are the main trees of which biome?",
+    "options": [
+     "Taiga",
+     "Tundra",
+     "Savanna",
+     "Tropical rainforest"
+    ],
+    "explanation": "This biome covers large parts of Russia and Canada."
+   },
+   "hi": {
+    "stem": "चीड़, स्प्रूस, फर और लार्च किस जीवोम के मुख्य वृक्ष हैं?",
+    "options": [
+     "टैगा",
+     "टुंड्रा",
+     "सवाना",
+     "उष्णकटिबंधीय वर्षावन"
+    ],
+    "explanation": "यह जीवोम रूस और कनाडा के बड़े भाग में फैला है।"
+   },
+   "pa": {
+    "stem": "ਚੀਲ੍ਹ, ਸਪਰੂਸ, ਫ਼ਰ ਅਤੇ ਲਾਰਚ ਕਿਹੜੇ ਜੀਵ-ਖੇਤਰ ਦੇ ਮੁੱਖ ਰੁੱਖ ਹਨ?",
+    "options": [
+     "ਟੈਗਾ",
+     "ਟੁੰਡਰਾ",
+     "ਸਵਾਨਾ",
+     "ਗਰਮ-ਖੰਡੀ ਬਰਸਾਤੀ ਜੰਗਲ"
+    ],
+    "explanation": "ਇਹ ਜੀਵ-ਖੇਤਰ ਰੂਸ ਅਤੇ ਕੈਨੇਡਾ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਫੈਲਿਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP014-Q-VP-E3-MATCH-TAIGA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Aridisol\nB. Podzol\nC. Chernozem\nD. Laterite\n1. Temperate grasslands\n2. Dry deserts\n3. Hot tropics with heavy rain\n4. Cool coniferous forests",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "Aridisol — Dry deserts; Podzol — Cool coniferous forests; Chernozem — Temperate grasslands; Laterite — Hot tropics with heavy rain."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. एरिडीसॉल\nB. पॉडज़ोल\nC. चरनोज़म\nD. लैटेराइट\n1. शीतोष्ण घास के मैदान\n2. शुष्क मरुस्थल\n3. भारी वर्षा वाले गर्म क्षेत्र\n4. ठंडे शंकुधारी वन",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "एरिडीसॉल — शुष्क मरुस्थल; पॉडज़ोल — ठंडे शंकुधारी वन; चरनोज़म — शीतोष्ण घास के मैदान; लैटेराइट — भारी वर्षा वाले गर्म क्षेत्र।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਐਰਿਡੀਸੋਲ\nB. ਪੋਡਜ਼ੋਲ\nC. ਚਰਨੋਜ਼ਮ\nD. ਲੈਟਰਾਈਟ\n1. ਸਮ-ਸੀਤ ਘਾਹ ਦੇ ਮੈਦਾਨ\n2. ਖੁਸ਼ਕ ਮਾਰੂਥਲ\n3. ਭਾਰੀ ਮੀਂਹ ਵਾਲੇ ਗਰਮ ਖੇਤਰ\n4. ਠੰਢੇ ਕੋਣਧਾਰੀ ਜੰਗਲ",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "ਐਰਿਡੀਸੋਲ — ਖੁਸ਼ਕ ਮਾਰੂਥਲ; ਪੋਡਜ਼ੋਲ — ਠੰਢੇ ਕੋਣਧਾਰੀ ਜੰਗਲ; ਚਰਨੋਜ਼ਮ — ਸਮ-ਸੀਤ ਘਾਹ ਦੇ ਮੈਦਾਨ; ਲੈਟਰਾਈਟ — ਭਾਰੀ ਮੀਂਹ ਵਾਲੇ ਗਰਮ ਖੇਤਰ।"
+   }
+  }
+ },
+ "WGE-001-CP014-Q-VP-E3-DIRECT-TUNDRA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which treeless biome lies between the Arctic ice and the taiga forests?",
+    "options": [
+     "Tundra",
+     "Savanna",
+     "Steppes",
+     "Hot desert"
+    ],
+    "explanation": "Its ground is frozen below the surface for the whole year."
+   },
+   "hi": {
+    "stem": "आर्कटिक हिम और टैगा वनों के बीच कौन-सा वृक्षहीन जीवोम है?",
+    "options": [
+     "टुंड्रा",
+     "सवाना",
+     "स्टेपी",
+     "गर्म मरुस्थल"
+    ],
+    "explanation": "यहाँ सतह के नीचे की भूमि पूरे वर्ष जमी रहती है।"
+   },
+   "pa": {
+    "stem": "ਆਰਕਟਿਕ ਬਰਫ਼ ਅਤੇ ਟੈਗਾ ਜੰਗਲਾਂ ਵਿਚਕਾਰ ਕਿਹੜਾ ਰੁੱਖਾਂ ਤੋਂ ਸੱਖਣਾ ਜੀਵ-ਖੇਤਰ ਹੈ?",
+    "options": [
+     "ਟੁੰਡਰਾ",
+     "ਸਵਾਨਾ",
+     "ਸਟੈਪੀ",
+     "ਗਰਮ ਮਾਰੂਥਲ"
+    ],
+    "explanation": "ਇੱਥੇ ਸਤਹ ਹੇਠਲੀ ਜ਼ਮੀਨ ਸਾਰਾ ਸਾਲ ਜੰਮੀ ਰਹਿੰਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP014-Q-VP-E3-MATCH-TUNDRA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (People and their homeland)",
+    "options": [
+     "Inuit — Arctic region of North America",
+     "Kyrgyz — Congo Basin",
+     "Pygmies — Arabian Desert",
+     "Bedouin — Kalahari Desert"
+    ],
+    "explanation": "The correct pairs are: Inuit — Arctic region of North America; Kyrgyz — Central Asia; Pygmies — Congo Basin; Bedouin — Arabian Desert."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (जनजाति और उनका निवास क्षेत्र)",
+    "options": [
+     "इनुइट — उत्तर अमेरिका का आर्कटिक क्षेत्र",
+     "किर्गिज़ — कांगो बेसिन",
+     "पिग्मी — अरब मरुस्थल",
+     "बेदुईन — कालाहारी मरुस्थल"
+    ],
+    "explanation": "सही युग्म: इनुइट — उत्तर अमेरिका का आर्कटिक क्षेत्र; किर्गिज़ — मध्य एशिया; पिग्मी — कांगो बेसिन; बेदुईन — अरब मरुस्थल।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਲੋਕ ਅਤੇ ਉਹਨਾਂ ਦਾ ਵਸੇਬਾ ਖੇਤਰ)",
+    "options": [
+     "ਇਨੂਇਟ — ਉੱਤਰੀ ਅਮਰੀਕਾ ਦਾ ਆਰਕਟਿਕ ਖੇਤਰ",
+     "ਕਿਰਗਿਜ਼ — ਕਾਂਗੋ ਬੇਸਿਨ",
+     "ਪਿਗਮੀ — ਅਰਬ ਮਾਰੂਥਲ",
+     "ਬੈਦੂਈਨ — ਕਾਲਾਹਾਰੀ ਮਾਰੂਥਲ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਇਨੂਇਟ — ਉੱਤਰੀ ਅਮਰੀਕਾ ਦਾ ਆਰਕਟਿਕ ਖੇਤਰ; ਕਿਰਗਿਜ਼ — ਮੱਧ ਏਸ਼ੀਆ; ਪਿਗਮੀ — ਕਾਂਗੋ ਬੇਸਿਨ; ਬੈਦੂਈਨ — ਅਰਬ ਮਾਰੂਥਲ।"
+   }
+  }
+ },
+ "WGE-001-CP015-Q-VP-E3-DIRECT-CONTINENTAL-SHELF": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which part of the ocean floor is the shallow, gently sloping edge of a continent?",
+    "options": [
+     "Continental slope",
+     "Continental shelf",
+     "Abyssal plain",
+     "Ocean trench"
+    ],
+    "explanation": "Much of the world's offshore oil and natural gas comes from here."
+   },
+   "hi": {
+    "stem": "महासागरीय तल का कौन-सा भाग महाद्वीप का उथला, मंद ढाल वाला किनारा है?",
+    "options": [
+     "महाद्वीपीय ढाल",
+     "महाद्वीपीय मग्नतट",
+     "वितलीय मैदान",
+     "महासागरीय गर्त"
+    ],
+    "explanation": "समुद्र से मिलने वाला अधिकांश तेल और प्राकृतिक गैस यहीं से आता है।"
+   },
+   "pa": {
+    "stem": "ਮਹਾਂਸਾਗਰੀ ਤਲ ਦਾ ਕਿਹੜਾ ਹਿੱਸਾ ਮਹਾਂਦੀਪ ਦਾ ਘੱਟ ਡੂੰਘਾ, ਹਲਕੀ ਢਲਾਣ ਵਾਲਾ ਕਿਨਾਰਾ ਹੈ?",
+    "options": [
+     "ਮਹਾਂਦੀਪੀ ਢਲਾਣ",
+     "ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼",
+     "ਡੂੰਘਾ ਸਮੁੰਦਰੀ ਮੈਦਾਨ",
+     "ਸਮੁੰਦਰੀ ਖਾਈ"
+    ],
+    "explanation": "ਸਮੁੰਦਰ ਵਿੱਚੋਂ ਮਿਲਣ ਵਾਲਾ ਬਹੁਤਾ ਤੇਲ ਅਤੇ ਕੁਦਰਤੀ ਗੈਸ ਇੱਥੋਂ ਹੀ ਆਉਂਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP015-Q-VP-E3-MATCH-CONTINENTAL-SHELF": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Continental slope\nB. Abyssal plain\nC. Continental shelf\nD. Guyot\n1. Flat deep-sea floor\n2. Shallow edge of a continent under the sea\n3. Undersea mountain with a flat top\n4. Steep fall towards the deep sea",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-1, C-2, D-3",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "Continental slope — Steep fall towards the deep sea; Abyssal plain — Flat deep-sea floor; Continental shelf — Shallow edge of a continent under the sea; Guyot — Undersea mountain with a flat top."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. महाद्वीपीय ढाल\nB. वितलीय मैदान\nC. महाद्वीपीय मग्नतट\nD. गयॉट\n1. गहरे समुद्र का समतल तल\n2. समुद्र के नीचे महाद्वीप का उथला किनारा\n3. समतल शीर्ष वाला अंतःसागरीय पर्वत\n4. गहरे समुद्र की ओर तेज़ ढलान",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-1, C-2, D-3",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "महाद्वीपीय ढाल — गहरे समुद्र की ओर तेज़ ढलान; वितलीय मैदान — गहरे समुद्र का समतल तल; महाद्वीपीय मग्नतट — समुद्र के नीचे महाद्वीप का उथला किनारा; गयॉट — समतल शीर्ष वाला अंतःसागरीय पर्वत।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮਹਾਂਦੀਪੀ ਢਲਾਣ\nB. ਡੂੰਘਾ ਸਮੁੰਦਰੀ ਮੈਦਾਨ\nC. ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼\nD. ਗਿਓਟ\n1. ਡੂੰਘੇ ਸਮੁੰਦਰ ਦਾ ਪੱਧਰਾ ਤਲ\n2. ਸਮੁੰਦਰ ਹੇਠਾਂ ਮਹਾਂਦੀਪ ਦਾ ਘੱਟ ਡੂੰਘਾ ਕਿਨਾਰਾ\n3. ਪੱਧਰੇ ਸਿਖਰ ਵਾਲਾ ਸਮੁੰਦਰੀ ਪਹਾੜ\n4. ਡੂੰਘੇ ਸਮੁੰਦਰ ਵੱਲ ਤੇਜ਼ ਢਲਾਣ",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-1, C-2, D-3",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "ਮਹਾਂਦੀਪੀ ਢਲਾਣ — ਡੂੰਘੇ ਸਮੁੰਦਰ ਵੱਲ ਤੇਜ਼ ਢਲਾਣ; ਡੂੰਘਾ ਸਮੁੰਦਰੀ ਮੈਦਾਨ — ਡੂੰਘੇ ਸਮੁੰਦਰ ਦਾ ਪੱਧਰਾ ਤਲ; ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ — ਸਮੁੰਦਰ ਹੇਠਾਂ ਮਹਾਂਦੀਪ ਦਾ ਘੱਟ ਡੂੰਘਾ ਕਿਨਾਰਾ; ਗਿਓਟ — ਪੱਧਰੇ ਸਿਖਰ ਵਾਲਾ ਸਮੁੰਦਰੀ ਪਹਾੜ।"
+   }
+  }
+ },
+ "WGE-001-CP015-Q-VP-E3-DIRECT-CONTINENTAL-SLOPE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which part of the ocean floor falls steeply from the edge of the continental shelf?",
+    "options": [
+     "Continental slope",
+     "Abyssal plain",
+     "Guyot",
+     "Mid-ocean ridge"
+    ],
+    "explanation": "It marks the true edge of the continent."
+   },
+   "hi": {
+    "stem": "महासागरीय तल का कौन-सा भाग महाद्वीपीय मग्नतट के किनारे से तेज़ी से नीचे जाता है?",
+    "options": [
+     "महाद्वीपीय ढाल",
+     "वितलीय मैदान",
+     "गयॉट",
+     "मध्य-महासागरीय कटक"
+    ],
+    "explanation": "यह महाद्वीप की वास्तविक सीमा दिखाता है।"
+   },
+   "pa": {
+    "stem": "ਮਹਾਂਸਾਗਰੀ ਤਲ ਦਾ ਕਿਹੜਾ ਹਿੱਸਾ ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ ਦੇ ਕਿਨਾਰੇ ਤੋਂ ਤੇਜ਼ੀ ਨਾਲ ਹੇਠਾਂ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਮਹਾਂਦੀਪੀ ਢਲਾਣ",
+     "ਡੂੰਘਾ ਸਮੁੰਦਰੀ ਮੈਦਾਨ",
+     "ਗਿਓਟ",
+     "ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਪਹਾੜੀ ਲੜੀ"
+    ],
+    "explanation": "ਇਹ ਮਹਾਂਦੀਪ ਦੀ ਅਸਲ ਹੱਦ ਦਿਖਾਉਂਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP015-Q-VP-E3-MATCH-CONTINENTAL-SLOPE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Ocean-floor feature and its description)",
+    "options": [
+     "Mid-ocean ridge — Steep fall towards the deep sea",
+     "Abyssal plain — Undersea mountain with a flat top",
+     "Continental shelf — Shallow edge of a continent under the sea",
+     "Ocean trench — Flat deep-sea floor"
+    ],
+    "explanation": "The correct pairs are: Continental shelf — Shallow edge of a continent under the sea; Mid-ocean ridge — Long undersea mountain chain; Abyssal plain — Flat deep-sea floor; Ocean trench — Long, narrow and very deep valley."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (महासागरीय तल की आकृति और उसका विवरण)",
+    "options": [
+     "मध्य-महासागरीय कटक — गहरे समुद्र की ओर तेज़ ढलान",
+     "वितलीय मैदान — समतल शीर्ष वाला अंतःसागरीय पर्वत",
+     "महाद्वीपीय मग्नतट — समुद्र के नीचे महाद्वीप का उथला किनारा",
+     "महासागरीय गर्त — गहरे समुद्र का समतल तल"
+    ],
+    "explanation": "सही युग्म: महाद्वीपीय मग्नतट — समुद्र के नीचे महाद्वीप का उथला किनारा; मध्य-महासागरीय कटक — समुद्र के नीचे लंबी पर्वत शृंखला; वितलीय मैदान — गहरे समुद्र का समतल तल; महासागरीय गर्त — लंबी, सँकरी और बहुत गहरी घाटी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਮਹਾਂਸਾਗਰੀ ਤਲ ਦੀ ਬਣਤਰ ਅਤੇ ਉਸ ਦਾ ਵੇਰਵਾ)",
+    "options": [
+     "ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਪਹਾੜੀ ਲੜੀ — ਡੂੰਘੇ ਸਮੁੰਦਰ ਵੱਲ ਤੇਜ਼ ਢਲਾਣ",
+     "ਡੂੰਘਾ ਸਮੁੰਦਰੀ ਮੈਦਾਨ — ਪੱਧਰੇ ਸਿਖਰ ਵਾਲਾ ਸਮੁੰਦਰੀ ਪਹਾੜ",
+     "ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ — ਸਮੁੰਦਰ ਹੇਠਾਂ ਮਹਾਂਦੀਪ ਦਾ ਘੱਟ ਡੂੰਘਾ ਕਿਨਾਰਾ",
+     "ਸਮੁੰਦਰੀ ਖਾਈ — ਡੂੰਘੇ ਸਮੁੰਦਰ ਦਾ ਪੱਧਰਾ ਤਲ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ — ਸਮੁੰਦਰ ਹੇਠਾਂ ਮਹਾਂਦੀਪ ਦਾ ਘੱਟ ਡੂੰਘਾ ਕਿਨਾਰਾ; ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਪਹਾੜੀ ਲੜੀ — ਸਮੁੰਦਰ ਹੇਠਲੀ ਲੰਮੀ ਪਹਾੜੀ ਕਤਾਰ; ਡੂੰਘਾ ਸਮੁੰਦਰੀ ਮੈਦਾਨ — ਡੂੰਘੇ ਸਮੁੰਦਰ ਦਾ ਪੱਧਰਾ ਤਲ; ਸਮੁੰਦਰੀ ਖਾਈ — ਲੰਮੀ, ਤੰਗ ਅਤੇ ਬਹੁਤ ਡੂੰਘੀ ਘਾਟੀ।"
+   }
+  }
+ },
+ "WGE-001-CP015-Q-VP-E3-DIRECT-ABYSSAL-PLAIN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which are the flattest parts of the deep ocean floor?",
+    "options": [
+     "Mid-ocean ridges",
+     "Continental slopes",
+     "Abyssal plains",
+     "Ocean trenches"
+    ],
+    "explanation": "They are usually 3,000 to 6,000 m deep and are covered with fine sediment."
+   },
+   "hi": {
+    "stem": "गहरे महासागरीय तल के सबसे समतल भाग कौन-से हैं?",
+    "options": [
+     "मध्य-महासागरीय कटक",
+     "महाद्वीपीय ढाल",
+     "वितलीय मैदान",
+     "महासागरीय गर्त"
+    ],
+    "explanation": "ये आमतौर पर 3,000 से 6,000 मीटर गहरे होते हैं और महीन तलछट से ढके रहते हैं।"
+   },
+   "pa": {
+    "stem": "ਡੂੰਘੇ ਮਹਾਂਸਾਗਰੀ ਤਲ ਦੇ ਸਭ ਤੋਂ ਪੱਧਰੇ ਹਿੱਸੇ ਕਿਹੜੇ ਹਨ?",
+    "options": [
+     "ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਪਹਾੜੀ ਲੜੀਆਂ",
+     "ਮਹਾਂਦੀਪੀ ਢਲਾਣਾਂ",
+     "ਡੂੰਘੇ ਸਮੁੰਦਰੀ ਮੈਦਾਨ",
+     "ਸਮੁੰਦਰੀ ਖਾਈਆਂ"
+    ],
+    "explanation": "ਇਹ ਆਮ ਤੌਰ ’ਤੇ 3,000 ਤੋਂ 6,000 ਮੀਟਰ ਡੂੰਘੇ ਹੁੰਦੇ ਹਨ ਅਤੇ ਬਰੀਕ ਤਲਛੱਟ ਨਾਲ ਢਕੇ ਰਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP015-Q-VP-E3-MATCH-ABYSSAL-PLAIN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Isohaline\nB. Isotherm\nC. Isobar\nD. Isobath\n1. Equal salinity\n2. Equal temperature\n3. Equal depth of water\n4. Equal air pressure",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "Isohaline — Equal salinity; Isotherm — Equal temperature; Isobar — Equal air pressure; Isobath — Equal depth of water."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. समलवण रेखा\nB. समताप रेखा\nC. समदाब रेखा\nD. समगभीरता रेखा\n1. समान लवणता\n2. समान तापमान\n3. जल की समान गहराई\n4. समान वायुदाब",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "समलवण रेखा — समान लवणता; समताप रेखा — समान तापमान; समदाब रेखा — समान वायुदाब; समगभीरता रेखा — जल की समान गहराई।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਮਖਾਰ ਰੇਖਾ\nB. ਸਮਤਾਪ ਰੇਖਾ\nC. ਸਮਦਾਬ ਰੇਖਾ\nD. ਸਮਡੂੰਘਾਈ ਰੇਖਾ\n1. ਬਰਾਬਰ ਖਾਰਾਪਣ\n2. ਬਰਾਬਰ ਤਾਪਮਾਨ\n3. ਪਾਣੀ ਦੀ ਬਰਾਬਰ ਡੂੰਘਾਈ\n4. ਹਵਾ ਦਾ ਬਰਾਬਰ ਦਬਾਅ",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "ਸਮਖਾਰ ਰੇਖਾ — ਬਰਾਬਰ ਖਾਰਾਪਣ; ਸਮਤਾਪ ਰੇਖਾ — ਬਰਾਬਰ ਤਾਪਮਾਨ; ਸਮਦਾਬ ਰੇਖਾ — ਹਵਾ ਦਾ ਬਰਾਬਰ ਦਬਾਅ; ਸਮਡੂੰਘਾਈ ਰੇਖਾ — ਪਾਣੀ ਦੀ ਬਰਾਬਰ ਡੂੰਘਾਈ।"
+   }
+  }
+ },
+ "WGE-001-CP015-Q-VP-E3-DIRECT-MID-OCEAN-RIDGE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is the longest mountain chain on Earth, most of which lies under the sea?",
+    "options": [
+     "Mid-ocean ridge",
+     "Himalayas",
+     "Andes",
+     "Alps"
+    ],
+    "explanation": "It is about 65,000 km long."
+   },
+   "hi": {
+    "stem": "पृथ्वी की सबसे लंबी पर्वत शृंखला कौन-सी है, जिसका अधिकांश भाग समुद्र के नीचे है?",
+    "options": [
+     "मध्य-महासागरीय कटक",
+     "हिमालय",
+     "एंडीज़",
+     "आल्प्स"
+    ],
+    "explanation": "यह लगभग 65,000 कि.मी. लंबी है।"
+   },
+   "pa": {
+    "stem": "ਧਰਤੀ ਦੀ ਸਭ ਤੋਂ ਲੰਮੀ ਪਹਾੜੀ ਲੜੀ ਕਿਹੜੀ ਹੈ, ਜਿਸ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਸਮੁੰਦਰ ਹੇਠਾਂ ਹੈ?",
+    "options": [
+     "ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਪਹਾੜੀ ਲੜੀ",
+     "ਹਿਮਾਲਿਆ",
+     "ਐਂਡੀਜ਼",
+     "ਐਲਪਸ"
+    ],
+    "explanation": "ਇਹ ਲਗਭਗ 65,000 ਕਿ.ਮੀ. ਲੰਮੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP015-Q-VP-E3-MATCH-MID-OCEAN-RIDGE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Pycnocline\nB. Thermocline\nC. Halocline\nD. Fathom\n1. Unit of depth equal to 6 feet\n2. Layer of rapid change in temperature\n3. Layer of rapid change in salinity\n4. Layer of rapid change in density",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "Pycnocline — Layer of rapid change in density; Thermocline — Layer of rapid change in temperature; Halocline — Layer of rapid change in salinity; Fathom — Unit of depth equal to 6 feet."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. पिक्नोक्लाइन\nB. थर्मोक्लाइन\nC. हैलोक्लाइन\nD. फ़ैदम\n1. 6 फ़ुट के बराबर गहराई की इकाई\n2. तापमान में तेज़ बदलाव की परत\n3. लवणता में तेज़ बदलाव की परत\n4. घनत्व में तेज़ बदलाव की परत",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "पिक्नोक्लाइन — घनत्व में तेज़ बदलाव की परत; थर्मोक्लाइन — तापमान में तेज़ बदलाव की परत; हैलोक्लाइन — लवणता में तेज़ बदलाव की परत; फ़ैदम — 6 फ़ुट के बराबर गहराई की इकाई।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਪਿਕਨੋਕਲਾਈਨ\nB. ਥਰਮੋਕਲਾਈਨ\nC. ਹੈਲੋਕਲਾਈਨ\nD. ਫ਼ੈਦਮ\n1. 6 ਫੁੱਟ ਦੇ ਬਰਾਬਰ ਡੂੰਘਾਈ ਦੀ ਇਕਾਈ\n2. ਤਾਪਮਾਨ ਵਿੱਚ ਤੇਜ਼ ਤਬਦੀਲੀ ਵਾਲੀ ਪਰਤ\n3. ਖਾਰੇਪਣ ਵਿੱਚ ਤੇਜ਼ ਤਬਦੀਲੀ ਵਾਲੀ ਪਰਤ\n4. ਘਣਤਾ ਵਿੱਚ ਤੇਜ਼ ਤਬਦੀਲੀ ਵਾਲੀ ਪਰਤ",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "ਪਿਕਨੋਕਲਾਈਨ — ਘਣਤਾ ਵਿੱਚ ਤੇਜ਼ ਤਬਦੀਲੀ ਵਾਲੀ ਪਰਤ; ਥਰਮੋਕਲਾਈਨ — ਤਾਪਮਾਨ ਵਿੱਚ ਤੇਜ਼ ਤਬਦੀਲੀ ਵਾਲੀ ਪਰਤ; ਹੈਲੋਕਲਾਈਨ — ਖਾਰੇਪਣ ਵਿੱਚ ਤੇਜ਼ ਤਬਦੀਲੀ ਵਾਲੀ ਪਰਤ; ਫ਼ੈਦਮ — 6 ਫੁੱਟ ਦੇ ਬਰਾਬਰ ਡੂੰਘਾਈ ਦੀ ਇਕਾਈ।"
+   }
+  }
+ },
+ "WGE-001-CP015-Q-VP-E3-DIRECT-OCEAN-TRENCH": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which are the deepest parts of the oceans?",
+    "options": [
+     "Ocean trenches",
+     "Continental shelves",
+     "Abyssal plains",
+     "Submarine plateaus"
+    ],
+    "explanation": "They form where one plate sinks below another."
+   },
+   "hi": {
+    "stem": "महासागरों के सबसे गहरे भाग कौन-से हैं?",
+    "options": [
+     "महासागरीय गर्त",
+     "महाद्वीपीय मग्नतट",
+     "वितलीय मैदान",
+     "अंतःसागरीय पठार"
+    ],
+    "explanation": "ये वहाँ बनते हैं जहाँ एक प्लेट दूसरी के नीचे धँसती है।"
+   },
+   "pa": {
+    "stem": "ਮਹਾਂਸਾਗਰਾਂ ਦੇ ਸਭ ਤੋਂ ਡੂੰਘੇ ਹਿੱਸੇ ਕਿਹੜੇ ਹਨ?",
+    "options": [
+     "ਸਮੁੰਦਰੀ ਖਾਈਆਂ",
+     "ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼",
+     "ਡੂੰਘੇ ਸਮੁੰਦਰੀ ਮੈਦਾਨ",
+     "ਸਮੁੰਦਰੀ ਪਠਾਰ"
+    ],
+    "explanation": "ਇਹ ਉੱਥੇ ਬਣਦੀਆਂ ਹਨ ਜਿੱਥੇ ਇੱਕ ਪਲੇਟ ਦੂਜੀ ਦੇ ਹੇਠਾਂ ਧਸਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP015-Q-VP-E3-MATCH-OCEAN-TRENCH": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Ocean term and its meaning)",
+    "options": [
+     "Halocline — Layer of rapid change in salinity",
+     "Pycnocline — Layer of rapid change in temperature",
+     "Thermocline — Unit of depth equal to 6 feet",
+     "Fathom — Layer of rapid change in density"
+    ],
+    "explanation": "The correct pairs are: Halocline — Layer of rapid change in salinity; Pycnocline — Layer of rapid change in density; Thermocline — Layer of rapid change in temperature; Fathom — Unit of depth equal to 6 feet."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (महासागर से जुड़ा शब्द और उसका अर्थ)",
+    "options": [
+     "हैलोक्लाइन — लवणता में तेज़ बदलाव की परत",
+     "पिक्नोक्लाइन — तापमान में तेज़ बदलाव की परत",
+     "थर्मोक्लाइन — 6 फ़ुट के बराबर गहराई की इकाई",
+     "फ़ैदम — घनत्व में तेज़ बदलाव की परत"
+    ],
+    "explanation": "सही युग्म: हैलोक्लाइन — लवणता में तेज़ बदलाव की परत; पिक्नोक्लाइन — घनत्व में तेज़ बदलाव की परत; थर्मोक्लाइन — तापमान में तेज़ बदलाव की परत; फ़ैदम — 6 फ़ुट के बराबर गहराई की इकाई।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਮਹਾਂਸਾਗਰ ਨਾਲ ਜੁੜਿਆ ਸ਼ਬਦ ਅਤੇ ਉਸ ਦਾ ਅਰਥ)",
+    "options": [
+     "ਹੈਲੋਕਲਾਈਨ — ਖਾਰੇਪਣ ਵਿੱਚ ਤੇਜ਼ ਤਬਦੀਲੀ ਵਾਲੀ ਪਰਤ",
+     "ਪਿਕਨੋਕਲਾਈਨ — ਤਾਪਮਾਨ ਵਿੱਚ ਤੇਜ਼ ਤਬਦੀਲੀ ਵਾਲੀ ਪਰਤ",
+     "ਥਰਮੋਕਲਾਈਨ — 6 ਫੁੱਟ ਦੇ ਬਰਾਬਰ ਡੂੰਘਾਈ ਦੀ ਇਕਾਈ",
+     "ਫ਼ੈਦਮ — ਘਣਤਾ ਵਿੱਚ ਤੇਜ਼ ਤਬਦੀਲੀ ਵਾਲੀ ਪਰਤ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਹੈਲੋਕਲਾਈਨ — ਖਾਰੇਪਣ ਵਿੱਚ ਤੇਜ਼ ਤਬਦੀਲੀ ਵਾਲੀ ਪਰਤ; ਪਿਕਨੋਕਲਾਈਨ — ਘਣਤਾ ਵਿੱਚ ਤੇਜ਼ ਤਬਦੀਲੀ ਵਾਲੀ ਪਰਤ; ਥਰਮੋਕਲਾਈਨ — ਤਾਪਮਾਨ ਵਿੱਚ ਤੇਜ਼ ਤਬਦੀਲੀ ਵਾਲੀ ਪਰਤ; ਫ਼ੈਦਮ — 6 ਫੁੱਟ ਦੇ ਬਰਾਬਰ ਡੂੰਘਾਈ ਦੀ ਇਕਾਈ।"
+   }
+  }
+ },
+ "WGE-001-CP015-Q-VP-E3-DIRECT-GUYOT": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "A flat-topped undersea mountain is called a:",
+    "options": [
+     "Trench",
+     "Guyot",
+     "Atoll",
+     "Canyon"
+    ],
+    "explanation": "Its top was worn flat by waves before it sank below the sea. Undersea mountains with pointed tops are called seamounts."
+   },
+   "hi": {
+    "stem": "समतल शीर्ष वाले समुद्र के नीचे के पर्वत को क्या कहते हैं?",
+    "options": [
+     "गर्त",
+     "गयॉट",
+     "एटॉल",
+     "कैनियन"
+    ],
+    "explanation": "समुद्र में डूबने से पहले लहरों ने इसका शीर्ष समतल कर दिया। नुकीले शीर्ष वाले ऐसे पर्वतों को समुद्री टीला (सीमाउंट) कहते हैं।"
+   },
+   "pa": {
+    "stem": "ਪੱਧਰੇ ਸਿਖਰ ਵਾਲੇ ਸਮੁੰਦਰ ਹੇਠਲੇ ਪਹਾੜ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਖਾਈ",
+     "ਗਿਓਟ",
+     "ਐਟੋਲ",
+     "ਖੱਡ"
+    ],
+    "explanation": "ਸਮੁੰਦਰ ਵਿੱਚ ਡੁੱਬਣ ਤੋਂ ਪਹਿਲਾਂ ਲਹਿਰਾਂ ਨੇ ਇਸ ਦਾ ਸਿਖਰ ਪੱਧਰਾ ਕਰ ਦਿੱਤਾ। ਨੋਕਦਾਰ ਸਿਖਰ ਵਾਲੇ ਅਜਿਹੇ ਪਹਾੜਾਂ ਨੂੰ ਸਮੁੰਦਰੀ ਪਹਾੜ (ਸੀਮਾਊਂਟ) ਕਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP015-Q-VP-E3-MATCH-GUYOT": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Java Trench\nB. Challenger Deep\nC. Puerto Rico Trench\nD. Molloy Deep\n1. Atlantic Ocean\n2. Pacific Ocean\n3. Arctic Ocean\n4. Indian Ocean",
+    "options": [
+     "A-1, B-2, C-3, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-1, C-3, D-4",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "Java Trench — Indian Ocean; Challenger Deep — Pacific Ocean; Puerto Rico Trench — Atlantic Ocean; Molloy Deep — Arctic Ocean."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. जावा गर्त\nB. चैलेंजर डीप\nC. प्यूर्टो रिको गर्त\nD. मोलॉय डीप\n1. अटलांटिक महासागर\n2. प्रशांत महासागर\n3. आर्कटिक महासागर\n4. हिंद महासागर",
+    "options": [
+     "A-1, B-2, C-3, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-1, C-3, D-4",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "जावा गर्त — हिंद महासागर; चैलेंजर डीप — प्रशांत महासागर; प्यूर्टो रिको गर्त — अटलांटिक महासागर; मोलॉय डीप — आर्कटिक महासागर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਜਾਵਾ ਖਾਈ\nB. ਚੈਲੰਜਰ ਡੀਪ\nC. ਪੋਰਟੋ ਰੀਕੋ ਖਾਈ\nD. ਮੋਲੌਇ ਡੀਪ\n1. ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ\n2. ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ\n3. ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ\n4. ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+    "options": [
+     "A-1, B-2, C-3, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-1, C-3, D-4",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "ਜਾਵਾ ਖਾਈ — ਹਿੰਦ ਮਹਾਂਸਾਗਰ; ਚੈਲੰਜਰ ਡੀਪ — ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ; ਪੋਰਟੋ ਰੀਕੋ ਖਾਈ — ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ; ਮੋਲੌਇ ਡੀਪ — ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ।"
+   }
+  },
+  "sourceIds": [
+   "BGS-FIVE-DEEPS"
+  ]
  }
 }
