@@ -1339,5 +1339,68 @@
     "kind": "educational-reference",
     "consultedOn": "2026-12-27",
     "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "MOES-MAITRI-II",
+    "title": "Ministry of Earth Sciences: Maitri-2 station (10 December 2025)",
+    "url": "https://moes.gov.in/sites/default/files/PIB2201536.pdf",
+    "section": "Replacement of Maitri",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "NEWSLAUNDRY-ANTARCTICA-2026",
+    "title": "Newslaundry: What Indian scientists do in Antarctica (14 December 2026)",
+    "url": "https://www.newslaundry.com/2026/12/14/what-indian-scientists-do-in-antarctica",
+    "section": "Maitri-II by 2032; stations",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "UN-WUP-2025",
+    "title": "United Nations: World Urbanization Prospects 2025 press release",
+    "url": "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/undesa_pd_2025_press_release_wup25.pdf",
+    "section": "Jakarta, Dhaka, Tokyo",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "OWID-POPULATION-DENSITY",
+    "title": "Our World in Data: Which countries are most densely populated?",
+    "url": "https://ourworldindata.org/most-densely-populated-countries",
+    "section": "Most and least dense countries",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "WNA-URANIUM-2025",
+    "title": "World Nuclear Association: World Uranium Mining Production",
+    "url": "https://world-nuclear.org/information-library/Nuclear-Fuel-Cycle/Mining-of-Uranium/World-Uranium-Mining-Production",
+    "section": "2025 shares",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "DATAHUB-USGS-MCS-2026",
+    "title": "DataHub: World mineral production by country (USGS Mineral Commodity Summaries 2026)",
+    "url": "https://datahub.io/core/world-mineral-production",
+    "section": "Leading producers, 2025",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "AIR-INDIA-RICE-2026",
+    "title": "News on Air: India becomes world’s largest rice producer (5 January 2026)",
+    "url": "https://www.newsonair.gov.in/india-becomes-worlds-largest-rice-producer-says-union-agriculture-minister-shivraj-singh-chouhan",
+    "section": "India and China rice output",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
   }
 ]

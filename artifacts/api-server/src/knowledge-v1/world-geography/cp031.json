@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP031-Q001",
     "cpId": "WGE-001-CP031",
-    "objective": "arctic-ocean-setting",
+    "objective": "india-first-station",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -15,41 +15,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which statement correctly describes the Arctic region?",
+        "stem": "Which was India's first research station in Antarctica?",
         "options": [
-          "It lies entirely south of the Antarctic Circle",
-          "It is a landlocked plateau",
-          "It is centred on an ocean surrounded by northern landmasses",
-          "It is a continent surrounded by the Southern Ocean"
+          "Maitri",
+          "Bharati",
+          "Dakshin Gangotri",
+          "Himadri"
         ],
-        "explanation": "The Arctic is centred on the Arctic Ocean, bordered by northern parts of North America, Europe and Asia."
+        "explanation": "It was set up in 1983. It was later buried in ice and closed."
       },
       "hi": {
-        "stem": "आर्कटिक क्षेत्र का सही वर्णन कौन-सा है?",
+        "stem": "अंटार्कटिका में भारत का पहला अनुसंधान केंद्र कौन-सा था?",
         "options": [
-          "यह पूरी तरह अंटार्कटिक वृत्त के दक्षिण में है",
-          "यह स्थलरुद्ध पठार है",
-          "यह उत्तरी भूभागों से घिरे महासागर के आसपास केंद्रित है",
-          "यह दक्षिणी महासागर से घिरा महाद्वीप है"
+          "मैत्री",
+          "भारती",
+          "दक्षिण गंगोत्री",
+          "हिमाद्रि"
         ],
-        "explanation": "आर्कटिक का केंद्र आर्कटिक महासागर है, जिसके चारों ओर उत्तरी अमेरिका, यूरोप और एशिया के उत्तरी भाग हैं।"
+        "explanation": "यह 1983 में बना था। बाद में यह बर्फ में दब गया और बंद हो गया।"
       },
       "pa": {
-        "stem": "ਆਰਕਟਿਕ ਖੇਤਰ ਦਾ ਸਹੀ ਵਰਣਨ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਅੰਟਾਰਕਟਿਕਾ ਵਿੱਚ ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਖੋਜ ਕੇਂਦਰ ਕਿਹੜਾ ਸੀ?",
         "options": [
-          "ਇਹ ਪੂਰੀ ਤਰ੍ਹਾਂ ਅੰਟਾਰਕਟਿਕ ਚੱਕਰ ਦੇ ਦੱਖਣ ਵੱਲ ਹੈ",
-          "ਇਹ ਧਰਤੀ ਨਾਲ ਘਿਰਿਆ ਪਠਾਰ ਹੈ",
-          "ਇਹ ਉੱਤਰੀ ਧਰਤੀ-ਭਾਗਾਂ ਨਾਲ ਘਿਰੇ ਮਹਾਂਸਾਗਰ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਹੈ",
-          "ਇਹ ਦੱਖਣੀ ਮਹਾਂਸਾਗਰ ਨਾਲ ਘਿਰਿਆ ਮਹਾਂਦੀਪ ਹੈ"
+          "ਮੈਤਰੀ",
+          "ਭਾਰਤੀ",
+          "ਦੱਖਣ ਗੰਗੋਤਰੀ",
+          "ਹਿਮਾਦਰੀ"
         ],
-        "explanation": "ਆਰਕਟਿਕ ਦਾ ਕੇਂਦਰ ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ ਹੈ, ਜਿਸ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਉੱਤਰੀ ਅਮਰੀਕਾ, ਯੂਰਪ ਅਤੇ ਏਸ਼ੀਆ ਦੇ ਉੱਤਰੀ ਹਿੱਸੇ ਹਨ।"
+        "explanation": "ਇਹ 1983 ਵਿੱਚ ਬਣਿਆ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਇਹ ਬਰਫ਼ ਹੇਠਾਂ ਦੱਬ ਗਿਆ ਅਤੇ ਬੰਦ ਹੋ ਗਿਆ।"
       }
     }
   },
   {
     "id": "WGE-001-CP031-Q002",
     "cpId": "WGE-001-CP031",
-    "objective": "vinson-massif-ellworth",
+    "objective": "highest-peak-antarctica",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -62,34 +62,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Mount Vinson lies within which Antarctic mountain range?",
+        "stem": "Which is the highest peak of Antarctica?",
         "options": [
-          "Ellsworth Mountains",
-          "Transantarctic Mountains",
-          "Prince Charles Mountains",
-          "Gamburtsev Mountains"
+          "Vinson Massif",
+          "Mount Erebus",
+          "Mount Elbrus",
+          "Mount Cook"
         ],
-        "explanation": "Mount Vinson is Antarctica’s highest peak and lies in the Ellsworth Mountains. The range is in western Antarctica, near the base of the Antarctic Peninsula."
+        "explanation": "It is about 4,892 m high and lies in the Ellsworth Mountains."
       },
       "hi": {
-        "stem": "माउंट विंसन अंटार्कटिका की किस पर्वत-श्रेणी में स्थित है?",
+        "stem": "अंटार्कटिका की सबसे ऊँची चोटी कौन-सी है?",
         "options": [
-          "एल्सवर्थ पर्वत",
-          "ट्रांसअंटार्कटिक पर्वत",
-          "प्रिंस चार्ल्स पर्वत",
-          "गाम्बुर्त्सेव पर्वत"
+          "विन्सन मैसिफ़",
+          "माउंट एरेबस",
+          "माउंट एल्ब्रुस",
+          "माउंट कुक"
         ],
-        "explanation": "माउंट विन्सन अंटार्कटिका की सबसे ऊँची चोटी है और एल्सवर्थ पर्वतों में स्थित है। यह पर्वत-श्रेणी पश्चिमी अंटार्कटिका में अंटार्कटिक प्रायद्वीप के आधार के निकट है।"
+        "explanation": "यह लगभग 4,892 मीटर ऊँची है और एल्सवर्थ पर्वत में है।"
       },
       "pa": {
-        "stem": "ਮਾਊਂਟ ਵਿਨਸਨ ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਕਿਹੜੀ ਪਹਾੜੀ ਲੜੀ ਵਿੱਚ ਹੈ?",
+        "stem": "ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਐਲਸਵਰਥ ਪਹਾੜ",
-          "ਟ੍ਰਾਂਸਅੰਟਾਰਕਟਿਕ ਪਹਾੜ",
-          "ਪ੍ਰਿੰਸ ਚਾਰਲਜ਼ ਪਹਾੜ",
-          "ਗੈਂਬਰਟਸੇਵ ਪਹਾੜ"
+          "ਵਿਨਸਨ ਮੈਸਿਫ਼",
+          "ਮਾਊਂਟ ਐਰੇਬਸ",
+          "ਮਾਊਂਟ ਐਲਬਰੁਸ",
+          "ਮਾਊਂਟ ਕੁੱਕ"
         ],
-        "explanation": "ਮਾਊਂਟ ਵਿਨਸਨ ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਹੈ ਅਤੇ ਐਲਸਵਰਥ ਪਹਾੜਾਂ ਵਿੱਚ ਸਥਿਤ ਹੈ। ਇਹ ਪਹਾੜੀ ਲੜੀ ਪੱਛਮੀ ਅੰਟਾਰਕਟਿਕਾ ਵਿੱਚ ਅੰਟਾਰਕਟਿਕ ਪ੍ਰਾਇਦੀਪ ਦੇ ਅਧਾਰ ਦੇ ਨੇੜੇ ਹੈ।"
+        "explanation": "ਇਹ ਲਗਭਗ 4,892 ਮੀਟਰ ਉੱਚੀ ਹੈ ਅਤੇ ਐਲਸਵਰਥ ਪਹਾੜਾਂ ਵਿੱਚ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -97,7 +97,7 @@
   {
     "id": "WGE-001-CP031-Q003",
     "cpId": "WGE-001-CP031",
-    "objective": "arctic-sea-ice",
+    "objective": "himadri-place",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -110,41 +110,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "How does Arctic sea ice differ from the Antarctic ice sheet?",
+        "stem": "Himadri, India's research station in the Arctic, is in which place?",
         "options": [
-          "Both are floating ice on the same ocean",
-          "Arctic sea ice rests on a continent, while Antarctic ice floats",
-          "Neither is connected with ocean water",
-          "Sea ice floats on ocean water; the Antarctic ice sheet rests on land"
+          "Greenland (Denmark)",
+          "Alaska (USA)",
+          "Siberia (Russia)",
+          "Svalbard (Norway)"
         ],
-        "explanation": "Arctic sea ice forms over ocean water, whereas the main Antarctic ice sheet covers continental land."
+        "explanation": "It was opened in 2008 at Ny-Ålesund on the island of Spitsbergen."
       },
       "hi": {
-        "stem": "आर्कटिक की समुद्री बर्फ़ अंटार्कटिका की हिमचादर से कैसे अलग है?",
+        "stem": "आर्कटिक में भारत का अनुसंधान केंद्र हिमाद्रि कहाँ है?",
         "options": [
-          "दोनों एक ही महासागर पर तैरती हैं",
-          "आर्कटिक की समुद्री बर्फ़ महाद्वीप पर है और अंटार्कटिका की बर्फ़ तैरती है",
-          "दोनों का महासागर के जल से संबंध नहीं है",
-          "समुद्री बर्फ़ महासागर पर तैरती है; अंटार्कटिका की हिमचादर भूमि पर स्थित है"
+          "ग्रीनलैंड (डेनमार्क)",
+          "अलास्का (अमेरिका)",
+          "साइबेरिया (रूस)",
+          "स्वालबार्ड (नॉर्वे)"
         ],
-        "explanation": "आर्कटिक की समुद्री बर्फ़ महासागर के जल पर बनती है, जबकि अंटार्कटिका की मुख्य हिमचादर महाद्वीपीय भूमि को ढकती है।"
+        "explanation": "यह 2008 में स्पिट्सबर्गेन द्वीप के नी-ऑलेसुंड में खुला।"
       },
       "pa": {
-        "stem": "ਆਰਕਟਿਕ ਦੀ ਸਮੁੰਦਰੀ ਬਰਫ਼ ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਬਰਫ਼ੀਲੀ ਚਾਦਰ ਤੋਂ ਕਿਵੇਂ ਵੱਖਰੀ ਹੈ?",
+        "stem": "ਆਰਕਟਿਕ ਵਿੱਚ ਭਾਰਤ ਦਾ ਖੋਜ ਕੇਂਦਰ ਹਿਮਾਦਰੀ ਕਿੱਥੇ ਹੈ?",
         "options": [
-          "ਦੋਵੇਂ ਇੱਕੋ ਮਹਾਂਸਾਗਰ ਉੱਤੇ ਤੈਰਦੀਆਂ ਹਨ",
-          "ਆਰਕਟਿਕ ਦੀ ਸਮੁੰਦਰੀ ਬਰਫ਼ ਧਰਤੀ ਉੱਤੇ ਹੈ ਅਤੇ ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਬਰਫ਼ ਤੈਰਦੀ ਹੈ",
-          "ਦੋਵਾਂ ਦਾ ਮਹਾਂਸਾਗਰ ਦੇ ਪਾਣੀ ਨਾਲ ਕੋਈ ਸੰਬੰਧ ਨਹੀਂ",
-          "ਸਮੁੰਦਰੀ ਬਰਫ਼ ਮਹਾਂਸਾਗਰ ਦੇ ਪਾਣੀ ਉੱਤੇ ਤੈਰਦੀ ਹੈ; ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਬਰਫ਼ੀਲੀ ਚਾਦਰ ਧਰਤੀ ਉੱਤੇ ਟਿਕੀ ਹੈ"
+          "ਗ੍ਰੀਨਲੈਂਡ (ਡੈਨਮਾਰਕ)",
+          "ਅਲਾਸਕਾ (ਅਮਰੀਕਾ)",
+          "ਸਾਇਬੇਰੀਆ (ਰੂਸ)",
+          "ਸਵਾਲਬਾਰਡ (ਨਾਰਵੇ)"
         ],
-        "explanation": "ਆਰਕਟਿਕ ਦੀ ਸਮੁੰਦਰੀ ਬਰਫ਼ ਮਹਾਂਸਾਗਰ ਦੇ ਪਾਣੀ ਉੱਤੇ ਬਣਦੀ ਹੈ, ਜਦਕਿ ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਮੁੱਖ ਬਰਫ਼ੀਲੀ ਚਾਦਰ ਮਹਾਂਦੀਪੀ ਧਰਤੀ ਨੂੰ ਢੱਕਦੀ ਹੈ।"
+        "explanation": "ਇਹ 2008 ਵਿੱਚ ਸਪਿਟਸਬਰਗਨ ਟਾਪੂ ਦੇ ਨੀ-ਔਲੇਸੁੰਡ ਵਿਖੇ ਖੁੱਲ੍ਹਿਆ।"
       }
     }
   },
   {
     "id": "WGE-001-CP031-Q004",
     "cpId": "WGE-001-CP031",
-    "objective": "greenland-ice-sheet",
+    "objective": "largest-ice-shelf",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -157,88 +157,84 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "What covers most of Greenland’s interior?",
+        "stem": "Which is the largest ice shelf in Antarctica?",
         "options": [
-          "A tropical rainforest",
-          "A continental ice sheet",
-          "Floating Arctic sea ice",
-          "Temperate grassland"
+          "Ronne Ice Shelf",
+          "Ross Ice Shelf",
+          "Larsen Ice Shelf",
+          "Amery Ice Shelf"
         ],
-        "explanation": "Greenland’s large ice sheet rests on the island’s land surface; it is distinct from floating sea ice."
+        "explanation": "An ice shelf is a thick sheet of ice that is joined to the land but floats on the sea."
       },
       "hi": {
-        "stem": "ग्रीनलैंड के आंतरिक भाग का अधिकांश क्षेत्र किससे ढका है?",
+        "stem": "अंटार्कटिका की सबसे बड़ी हिम-चट्टान (आइस शेल्फ़) कौन-सी है?",
         "options": [
-          "उष्णकटिबंधीय वर्षावन",
-          "महाद्वीपीय हिमचादर",
-          "तैरती हुई आर्कटिक समुद्री बर्फ़",
-          "समशीतोष्ण घासभूमि"
+          "रॉन आइस शेल्फ़",
+          "रॉस आइस शेल्फ़",
+          "लार्सन आइस शेल्फ़",
+          "एमरी आइस शेल्फ़"
         ],
-        "explanation": "ग्रीनलैंड की विशाल हिमचादर द्वीप की भूमि पर स्थित है; यह तैरती समुद्री बर्फ़ से अलग है।"
+        "explanation": "आइस शेल्फ़ बर्फ की मोटी चादर है जो भूमि से जुड़ी रहती है, पर समुद्र पर तैरती है।"
       },
       "pa": {
-        "stem": "ਗ੍ਰੀਨਲੈਂਡ ਦੇ ਅੰਦਰੂਨੀ ਹਿੱਸੇ ਦਾ ਜ਼ਿਆਦਾਤਰ ਭਾਗ ਕਿਸ ਨਾਲ ਢੱਕਿਆ ਹੈ?",
+        "stem": "ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਆਈਸ ਸ਼ੈਲਫ਼ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਗਰਮ-ਖੇਤਰੀ ਵਰਖਾ-ਜੰਗਲ",
-          "ਮਹਾਂਦੀਪੀ ਬਰਫ਼ੀਲੀ ਚਾਦਰ",
-          "ਤੈਰਦੀ ਆਰਕਟਿਕ ਸਮੁੰਦਰੀ ਬਰਫ਼",
-          "ਸਮਸ਼ੀਤੋਸ਼ਣ ਘਾਹ-ਭੂਮੀ"
+          "ਰੋਨ ਆਈਸ ਸ਼ੈਲਫ਼",
+          "ਰੌਸ ਆਈਸ ਸ਼ੈਲਫ਼",
+          "ਲਾਰਸਨ ਆਈਸ ਸ਼ੈਲਫ਼",
+          "ਐਮਰੀ ਆਈਸ ਸ਼ੈਲਫ਼"
         ],
-        "explanation": "ਗ੍ਰੀਨਲੈਂਡ ਦੀ ਵਿਸ਼ਾਲ ਬਰਫ਼ੀਲੀ ਚਾਦਰ ਟਾਪੂ ਦੀ ਧਰਤੀ ਉੱਤੇ ਟਿਕੀ ਹੈ; ਇਹ ਤੈਰਦੀ ਸਮੁੰਦਰੀ ਬਰਫ਼ ਤੋਂ ਵੱਖਰੀ ਹੈ।"
+        "explanation": "ਆਈਸ ਸ਼ੈਲਫ਼ ਬਰਫ਼ ਦੀ ਮੋਟੀ ਤਹਿ ਹੈ ਜੋ ਜ਼ਮੀਨ ਨਾਲ ਜੁੜੀ ਹੁੰਦੀ ਹੈ, ਪਰ ਸਮੁੰਦਰ ਉੱਤੇ ਤਰਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP031-Q005",
     "cpId": "WGE-001-CP031",
-    "objective": "drake-passage",
+    "objective": "maitri-ii-year",
     "difficulty": "Hard",
     "sourceIds": [
-      "WGE-REG-M49",
-      "WGE-POLAR-NOAA",
-      "WGE-POLAR-SCAR",
-      "WGE-POLAR-NSIDC",
-      "WGE-POLAR-TREATY",
-      "WGE-REG-UN-MAPS"
+      "MOES-MAITRI-II",
+      "NEWSLAUNDRY-ANTARCTICA-2026"
     ],
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "The Drake Passage separates which two land areas?",
+        "stem": "India plans to replace the Maitri station in Antarctica with Maitri-II by which year?",
         "options": [
-          "Greenland and Canada",
-          "Australia and New Zealand",
-          "Africa and Madagascar",
-          "South America and the Antarctic Peninsula"
+          "2027",
+          "2040",
+          "2047",
+          "2032"
         ],
-        "explanation": "The Drake Passage lies between the southern tip of South America and the Antarctic Peninsula."
+        "explanation": "The date was moved from 2029. The present Maitri station has worked since 1989."
       },
       "hi": {
-        "stem": "ड्रेक पैसेज किन दो भूभागों को अलग करता है?",
+        "stem": "भारत अंटार्कटिका के मैत्री केंद्र के स्थान पर मैत्री-II को किस वर्ष तक बनाने की योजना में है?",
         "options": [
-          "ग्रीनलैंड और कनाडा",
-          "ऑस्ट्रेलिया और न्यूज़ीलैंड",
-          "अफ़्रीका और मेडागास्कर",
-          "दक्षिण अमेरिका और अंटार्कटिक प्रायद्वीप"
+          "2027",
+          "2040",
+          "2047",
+          "2032"
         ],
-        "explanation": "ड्रेक पैसेज दक्षिण अमेरिका के दक्षिणी सिरे और अंटार्कटिक प्रायद्वीप के बीच स्थित है।"
+        "explanation": "पहले यह वर्ष 2029 था। वर्तमान मैत्री केंद्र 1989 से काम कर रहा है।"
       },
       "pa": {
-        "stem": "ਡਰੇਕ ਪੈਸੇਜ ਕਿਹੜੇ ਦੋ ਧਰਤੀ-ਭਾਗਾਂ ਨੂੰ ਵੱਖ ਕਰਦਾ ਹੈ?",
+        "stem": "ਭਾਰਤ ਅੰਟਾਰਕਟਿਕਾ ਦੇ ਮੈਤਰੀ ਕੇਂਦਰ ਦੀ ਥਾਂ ਮੈਤਰੀ-II ਨੂੰ ਕਿਹੜੇ ਸਾਲ ਤੱਕ ਬਣਾਉਣ ਦੀ ਯੋਜਨਾ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਗ੍ਰੀਨਲੈਂਡ ਅਤੇ ਕੈਨੇਡਾ",
-          "ਆਸਟ੍ਰੇਲੀਆ ਅਤੇ ਨਿਊਜ਼ੀਲੈਂਡ",
-          "ਅਫ਼ਰੀਕਾ ਅਤੇ ਮੈਡਾਗਾਸਕਰ",
-          "ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਅੰਟਾਰਕਟਿਕ ਪ੍ਰਾਇਦੀਪ"
+          "2027",
+          "2040",
+          "2047",
+          "2032"
         ],
-        "explanation": "ਡਰੇਕ ਪੈਸੇਜ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਦੱਖਣੀ ਸਿਰੇ ਅਤੇ ਅੰਟਾਰਕਟਿਕ ਪ੍ਰਾਇਦੀਪ ਦੇ ਵਿਚਕਾਰ ਹੈ।"
+        "explanation": "ਪਹਿਲਾਂ ਇਹ ਸਾਲ 2029 ਸੀ। ਮੌਜੂਦਾ ਮੈਤਰੀ ਕੇਂਦਰ 1989 ਤੋਂ ਕੰਮ ਕਰ ਰਿਹਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP031-Q006",
     "cpId": "WGE-001-CP031",
-    "objective": "antarctic-treaty-status",
+    "objective": "antarctic-treaty-year",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-REG-M49",
@@ -251,41 +247,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which statement about Antarctica’s political status is correct?",
+        "stem": "The Antarctic Treaty, which keeps the continent for peaceful and scientific use, was signed in which year?",
         "options": [
-          "It is administered as a province of New Zealand",
-          "It is not a sovereign country; its use is governed by the Antarctic Treaty System",
-          "It is divided into universally recognised sovereign states",
-          "It is part of the Arctic Council"
+          "1945",
+          "1959",
+          "1972",
+          "1983"
         ],
-        "explanation": "Antarctica has no sovereign national government; the Antarctic Treaty System provides the framework for international cooperation and peaceful use."
+        "explanation": "It was signed in Washington by 12 countries and came into force in 1961. India joined it in 1983."
       },
       "hi": {
-        "stem": "अंटार्कटिका की राजनीतिक स्थिति के बारे में कौन-सा कथन सही है?",
+        "stem": "महाद्वीप को शांतिपूर्ण और वैज्ञानिक उपयोग के लिए रखने वाली अंटार्कटिक संधि पर किस वर्ष हस्ताक्षर हुए?",
         "options": [
-          "यह न्यूज़ीलैंड का प्रांत है",
-          "यह संप्रभु देश नहीं है; इसका उपयोग अंटार्कटिक संधि-प्रणाली के अंतर्गत होता है",
-          "यह सार्वभौमिक रूप से मान्य संप्रभु देशों में बँटा है",
-          "यह आर्कटिक परिषद का हिस्सा है"
+          "1945",
+          "1959",
+          "1972",
+          "1983"
         ],
-        "explanation": "अंटार्कटिका की कोई संप्रभु राष्ट्रीय सरकार नहीं है; अंटार्कटिक संधि-प्रणाली अंतरराष्ट्रीय सहयोग और शांतिपूर्ण उपयोग का ढाँचा देती है।"
+        "explanation": "इस पर वाशिंगटन में 12 देशों ने हस्ताक्षर किए और यह 1961 में लागू हुई। भारत 1983 में इसमें शामिल हुआ।"
       },
       "pa": {
-        "stem": "ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਰਾਜਨੀਤਿਕ ਸਥਿਤੀ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?",
+        "stem": "ਮਹਾਂਦੀਪ ਨੂੰ ਸ਼ਾਂਤੀ ਅਤੇ ਵਿਗਿਆਨਕ ਕੰਮਾਂ ਲਈ ਰੱਖਣ ਵਾਲੀ ਅੰਟਾਰਕਟਿਕ ਸੰਧੀ ਉੱਤੇ ਕਿਹੜੇ ਸਾਲ ਦਸਤਖ਼ਤ ਹੋਏ?",
         "options": [
-          "ਇਹ ਨਿਊਜ਼ੀਲੈਂਡ ਦਾ ਸੂਬਾ ਹੈ",
-          "ਇਹ ਪ੍ਰਭੂਸੱਤਾ ਵਾਲਾ ਦੇਸ਼ ਨਹੀਂ ਹੈ; ਇਸ ਦੀ ਵਰਤੋਂ ਅੰਟਾਰਕਟਿਕ ਸੰਧੀ ਪ੍ਰਣਾਲੀ ਹੇਠ ਹੁੰਦੀ ਹੈ",
-          "ਇਹ ਸਭ ਵੱਲੋਂ ਮੰਨੇ ਪ੍ਰਭੂਸੱਤਾ ਵਾਲੇ ਦੇਸ਼ਾਂ ਵਿੱਚ ਵੰਡਿਆ ਹੋਇਆ ਹੈ",
-          "ਇਹ ਆਰਕਟਿਕ ਕੌਂਸਲ ਦਾ ਹਿੱਸਾ ਹੈ"
+          "1945",
+          "1959",
+          "1972",
+          "1983"
         ],
-        "explanation": "ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਕੋਈ ਪ੍ਰਭੂਸੱਤਾ ਵਾਲੀ ਕੌਮੀ ਸਰਕਾਰ ਨਹੀਂ ਹੈ; ਅੰਟਾਰਕਟਿਕ ਸੰਧੀ ਪ੍ਰਣਾਲੀ ਅੰਤਰਰਾਸ਼ਟਰੀ ਸਹਿਯੋਗ ਅਤੇ ਸ਼ਾਂਤੀਪੂਰਨ ਵਰਤੋਂ ਦਾ ਢਾਂਚਾ ਦਿੰਦੀ ਹੈ।"
+        "explanation": "ਇਸ ਉੱਤੇ ਵਾਸ਼ਿੰਗਟਨ ਵਿੱਚ 12 ਦੇਸ਼ਾਂ ਨੇ ਦਸਤਖ਼ਤ ਕੀਤੇ ਅਤੇ ਇਹ 1961 ਵਿੱਚ ਲਾਗੂ ਹੋਈ। ਭਾਰਤ 1983 ਵਿੱਚ ਇਸ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਇਆ।"
       }
     }
   },
   {
     "id": "WGE-001-CP031-Q007",
     "cpId": "WGE-001-CP031",
-    "objective": "transantarctic-mountains",
+    "objective": "transantarctic",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-REG-M49",
@@ -298,88 +294,83 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which mountain chain divides East Antarctica from West Antarctica?",
+        "stem": "Which mountains divide Antarctica into its eastern and western parts?",
         "options": [
           "Transantarctic Mountains",
-          "Andes",
-          "Urals",
-          "Great Dividing Range"
+          "Ellsworth Mountains",
+          "Southern Alps",
+          "Andes"
         ],
-        "explanation": "The Transantarctic Mountains cross the continent and separate its eastern and western sectors."
+        "explanation": "They run for about 3,500 km across the continent."
       },
       "hi": {
-        "stem": "पूर्वी अंटार्कटिका और पश्चिमी अंटार्कटिका को कौन-सी पर्वत-श्रेणी अलग करती है?",
+        "stem": "कौन-से पर्वत अंटार्कटिका को पूर्वी और पश्चिमी भागों में बाँटते हैं?",
         "options": [
           "ट्रांसअंटार्कटिक पर्वत",
-          "एंडीज़",
-          "यूराल",
-          "ग्रेट डिवाइडिंग रेंज"
+          "एल्सवर्थ पर्वत",
+          "दक्षिणी आल्प्स",
+          "एंडीज़"
         ],
-        "explanation": "ट्रांसअंटार्कटिक पर्वत महाद्वीप को पार करते हैं और उसके पूर्वी तथा पश्चिमी भागों को अलग करते हैं।"
+        "explanation": "ये महाद्वीप के आर-पार लगभग 3,500 कि.मी. तक फैले हैं।"
       },
       "pa": {
-        "stem": "ਪੂਰਬੀ ਅੰਟਾਰਕਟਿਕਾ ਅਤੇ ਪੱਛਮੀ ਅੰਟਾਰਕਟਿਕਾ ਨੂੰ ਕਿਹੜੀ ਪਹਾੜੀ ਲੜੀ ਵੱਖ ਕਰਦੀ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਪਹਾੜ ਅੰਟਾਰਕਟਿਕਾ ਨੂੰ ਪੂਰਬੀ ਅਤੇ ਪੱਛਮੀ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਦੇ ਹਨ?",
         "options": [
           "ਟ੍ਰਾਂਸਅੰਟਾਰਕਟਿਕ ਪਹਾੜ",
-          "ਐਂਡੀਜ਼",
-          "ਯੂਰਾਲ",
-          "ਗ੍ਰੇਟ ਡਿਵਾਈਡਿੰਗ ਰੇਂਜ"
+          "ਐਲਸਵਰਥ ਪਹਾੜ",
+          "ਦੱਖਣੀ ਐਲਪਸ",
+          "ਐਂਡੀਜ਼"
         ],
-        "explanation": "ਟ੍ਰਾਂਸਅੰਟਾਰਕਟਿਕ ਪਹਾੜ ਮਹਾਂਦੀਪ ਨੂੰ ਪਾਰ ਕਰਦੇ ਹਨ ਅਤੇ ਇਸ ਦੇ ਪੂਰਬੀ ਤੇ ਪੱਛਮੀ ਹਿੱਸਿਆਂ ਨੂੰ ਵੱਖ ਕਰਦੇ ਹਨ।"
+        "explanation": "ਇਹ ਮਹਾਂਦੀਪ ਦੇ ਆਰ-ਪਾਰ ਲਗਭਗ 3,500 ਕਿ.ਮੀ. ਤੱਕ ਫੈਲੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP031-Q008",
     "cpId": "WGE-001-CP031",
-    "objective": "antarctic-peninsula-direction",
+    "objective": "india-active-stations",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-REG-M49",
-      "WGE-POLAR-NOAA",
-      "WGE-POLAR-SCAR",
-      "WGE-POLAR-NSIDC",
-      "WGE-POLAR-TREATY",
-      "WGE-REG-UN-MAPS"
+      "NEWSLAUNDRY-ANTARCTICA-2026"
     ],
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "The Antarctic Peninsula extends towards which continent?",
+        "stem": "Which two Indian research stations are now working in Antarctica?",
         "options": [
-          "Australia",
-          "Asia",
-          "South America",
-          "Africa"
+          "Himadri and Maitri",
+          "Dakshin Gangotri and Himadri",
+          "Maitri and Bharati",
+          "Bharati and Dakshin Gangotri"
         ],
-        "explanation": "The Antarctic Peninsula projects north from Antarctica towards the southern tip of South America."
+        "explanation": "They are about 3,000 km apart."
       },
       "hi": {
-        "stem": "अंटार्कटिक प्रायद्वीप किस महाद्वीप की ओर बढ़ता है?",
+        "stem": "अंटार्कटिका में भारत के कौन-से दो अनुसंधान केंद्र अब काम कर रहे हैं?",
         "options": [
-          "ऑस्ट्रेलिया",
-          "एशिया",
-          "दक्षिण अमेरिका",
-          "अफ़्रीका"
+          "हिमाद्रि और मैत्री",
+          "दक्षिण गंगोत्री और हिमाद्रि",
+          "मैत्री और भारती",
+          "भारती और दक्षिण गंगोत्री"
         ],
-        "explanation": "अंटार्कटिक प्रायद्वीप अंटार्कटिका से उत्तर की ओर दक्षिण अमेरिका के दक्षिणी सिरे की दिशा में निकला है।"
+        "explanation": "ये एक-दूसरे से लगभग 3,000 कि.मी. दूर हैं।"
       },
       "pa": {
-        "stem": "ਅੰਟਾਰਕਟਿਕ ਪ੍ਰਾਇਦੀਪ ਕਿਹੜੇ ਮਹਾਂਦੀਪ ਵੱਲ ਨਿਕਲਦਾ ਹੈ?",
+        "stem": "ਅੰਟਾਰਕਟਿਕਾ ਵਿੱਚ ਭਾਰਤ ਦੇ ਕਿਹੜੇ ਦੋ ਖੋਜ ਕੇਂਦਰ ਹੁਣ ਕੰਮ ਕਰ ਰਹੇ ਹਨ?",
         "options": [
-          "ਆਸਟ੍ਰੇਲੀਆ",
-          "ਏਸ਼ੀਆ",
-          "ਦੱਖਣੀ ਅਮਰੀਕਾ",
-          "ਅਫ਼ਰੀਕਾ"
+          "ਹਿਮਾਦਰੀ ਅਤੇ ਮੈਤਰੀ",
+          "ਦੱਖਣ ਗੰਗੋਤਰੀ ਅਤੇ ਹਿਮਾਦਰੀ",
+          "ਮੈਤਰੀ ਅਤੇ ਭਾਰਤੀ",
+          "ਭਾਰਤੀ ਅਤੇ ਦੱਖਣ ਗੰਗੋਤਰੀ"
         ],
-        "explanation": "ਅੰਟਾਰਕਟਿਕ ਪ੍ਰਾਇਦੀਪ ਅੰਟਾਰਕਟਿਕਾ ਤੋਂ ਉੱਤਰ ਵੱਲ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਦੱਖਣੀ ਸਿਰੇ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ ਨਿਕਲਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਇੱਕ-ਦੂਜੇ ਤੋਂ ਲਗਭਗ 3,000 ਕਿ.ਮੀ. ਦੂਰ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP031-Q009",
     "cpId": "WGE-001-CP031",
-    "objective": "arctic-permafrost",
+    "objective": "arctic-animal",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -392,41 +383,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Permafrost is ground that remains frozen for at least:",
+        "stem": "Which of these animals lives in the Arctic but not in Antarctica?",
         "options": [
-          "Ten summer months only",
-          "Two consecutive years",
-          "One winter only",
-          "One month each year"
+          "Emperor penguin",
+          "Polar bear",
+          "Leopard seal",
+          "Adélie penguin"
         ],
-        "explanation": "Permafrost is ground that stays at or below freezing for at least two consecutive years."
+        "explanation": "Penguins live in the Southern Hemisphere, so the two never meet in nature."
       },
       "hi": {
-        "stem": "परमाफ़्रॉस्ट वह भूमि है जो कम-से-कम कितने समय तक जमी रहती है?",
+        "stem": "इनमें से कौन-सा जीव आर्कटिक में रहता है, पर अंटार्कटिका में नहीं?",
         "options": [
-          "केवल दस ग्रीष्म महीने",
-          "लगातार दो वर्ष",
-          "केवल एक सर्दी",
-          "हर वर्ष एक महीना"
+          "एम्परर पेंगुइन",
+          "ध्रुवीय भालू",
+          "लेपर्ड सील",
+          "एडेली पेंगुइन"
         ],
-        "explanation": "परमाफ़्रॉस्ट ऐसी भूमि है जो लगातार कम-से-कम दो वर्ष तक हिमांक पर या उससे नीचे रहती है।"
+        "explanation": "पेंगुइन दक्षिणी गोलार्ध में रहते हैं, इसलिए प्रकृति में दोनों कभी नहीं मिलते।"
       },
       "pa": {
-        "stem": "ਪਰਮਾਫ਼ਰੌਸਟ ਉਹ ਧਰਤੀ ਹੈ ਜੋ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੇ ਸਮੇਂ ਲਈ ਜੰਮੀ ਰਹਿੰਦੀ ਹੈ?",
+        "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੀਵ ਆਰਕਟਿਕ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ, ਪਰ ਅੰਟਾਰਕਟਿਕਾ ਵਿੱਚ ਨਹੀਂ?",
         "options": [
-          "ਕੇਵਲ ਦਸ ਗਰਮੀ ਦੇ ਮਹੀਨੇ",
-          "ਲਗਾਤਾਰ ਦੋ ਸਾਲ",
-          "ਕੇਵਲ ਇੱਕ ਸਰਦੀ",
-          "ਹਰ ਸਾਲ ਇੱਕ ਮਹੀਨਾ"
+          "ਐਂਪਰਰ ਪੈਂਗੁਇਨ",
+          "ਧਰੁਵੀ ਰਿੱਛ",
+          "ਲੈਪਰਡ ਸੀਲ",
+          "ਐਡੇਲੀ ਪੈਂਗੁਇਨ"
         ],
-        "explanation": "ਪਰਮਾਫ਼ਰੌਸਟ ਉਹ ਧਰਤੀ ਹੈ ਜੋ ਲਗਾਤਾਰ ਘੱਟੋ-ਘੱਟ ਦੋ ਸਾਲ ਤੱਕ ਜਮਾਉ ਬਿੰਦੂ ਉੱਤੇ ਜਾਂ ਇਸ ਤੋਂ ਹੇਠਾਂ ਰਹਿੰਦੀ ਹੈ।"
+        "explanation": "ਪੈਂਗੁਇਨ ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ, ਇਸ ਲਈ ਕੁਦਰਤ ਵਿੱਚ ਦੋਵੇਂ ਕਦੇ ਨਹੀਂ ਮਿਲਦੇ।"
       }
     }
   },
   {
     "id": "WGE-001-CP031-Q010",
     "cpId": "WGE-001-CP031",
-    "objective": "arctic-states-region",
+    "objective": "first-indian-expedition-leader",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -439,41 +430,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which country has territory in both the Arctic and North America?",
+        "stem": "Who led the first Indian scientific expedition to Antarctica in 1981?",
         "options": [
-          "Brazil",
-          "New Zealand",
-          "South Africa",
-          "Canada"
+          "Raja Ramanna",
+          "Salim Ali",
+          "M. S. Swaminathan",
+          "S. Z. Qasim"
         ],
-        "explanation": "Canada extends into the Arctic region and occupies a large part of northern North America."
+        "explanation": "The team reached the continent in January 1982."
       },
       "hi": {
-        "stem": "किस देश का भूभाग आर्कटिक और उत्तरी अमेरिका दोनों में आता है?",
+        "stem": "1981 में अंटार्कटिका के लिए पहले भारतीय वैज्ञानिक अभियान का नेतृत्व किसने किया?",
         "options": [
-          "ब्राज़ील",
-          "न्यूज़ीलैंड",
-          "दक्षिण अफ़्रीका",
-          "कनाडा"
+          "राजा रमन्ना",
+          "सलीम अली",
+          "एम. एस. स्वामीनाथन",
+          "एस. ज़ेड. क़ासिम"
         ],
-        "explanation": "कनाडा का भूभाग आर्कटिक क्षेत्र तक फैला है और वह उत्तरी अमेरिका के बड़े भाग में स्थित है।"
+        "explanation": "यह दल जनवरी 1982 में महाद्वीप पर पहुँचा।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਭੂ-ਭਾਗ ਆਰਕਟਿਕ ਅਤੇ ਉੱਤਰੀ ਅਮਰੀਕਾ ਦੋਵਾਂ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?",
+        "stem": "1981 ਵਿੱਚ ਅੰਟਾਰਕਟਿਕਾ ਲਈ ਪਹਿਲੀ ਭਾਰਤੀ ਵਿਗਿਆਨਕ ਮੁਹਿੰਮ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
         "options": [
-          "ਬ੍ਰਾਜ਼ੀਲ",
-          "ਨਿਊਜ਼ੀਲੈਂਡ",
-          "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
-          "ਕੈਨੇਡਾ"
+          "ਰਾਜਾ ਰਮੰਨਾ",
+          "ਸਲੀਮ ਅਲੀ",
+          "ਐੱਮ. ਐੱਸ. ਸਵਾਮੀਨਾਥਨ",
+          "ਐੱਸ. ਜ਼ੈੱਡ. ਕਾਸਿਮ"
         ],
-        "explanation": "ਕੈਨੇਡਾ ਦਾ ਭੂ-ਭਾਗ ਆਰਕਟਿਕ ਖੇਤਰ ਤੱਕ ਫੈਲਿਆ ਹੋਇਆ ਹੈ ਅਤੇ ਇਹ ਉੱਤਰੀ ਅਮਰੀਕਾ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਹੈ।"
+        "explanation": "ਇਹ ਟੋਲੀ ਜਨਵਰੀ 1982 ਵਿੱਚ ਮਹਾਂਦੀਪ ਉੱਤੇ ਪਹੁੰਚੀ।"
       }
     }
   },
   {
     "id": "WGE-001-CP031-Q011",
     "cpId": "WGE-001-CP031",
-    "objective": "amundsen-scott-south-pole",
+    "objective": "south-pole-station",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -486,41 +477,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which research station is located at the geographic South Pole?",
+        "stem": "The Amundsen–Scott research station stands at which place?",
         "options": [
-          "Rothera Research Station",
-          "Davis Station",
-          "Amundsen–Scott South Pole Station",
-          "McMurdo Station"
+          "North Pole",
+          "Greenland",
+          "South Pole",
+          "Ross Island"
         ],
-        "explanation": "The United States’ Amundsen–Scott station is located at the geographic South Pole."
+        "explanation": "It is run by the USA. It is named after the first two explorers whose teams reached the pole."
       },
       "hi": {
-        "stem": "भौगोलिक दक्षिण ध्रुव पर कौन-सा अनुसंधान केंद्र स्थित है?",
+        "stem": "अमुंडसेन-स्कॉट अनुसंधान केंद्र किस स्थान पर है?",
         "options": [
-          "रोथेरा अनुसंधान केंद्र",
-          "डेविस केंद्र",
-          "एमुंडसेन–स्कॉट दक्षिण ध्रुव केंद्र",
-          "मैकमुर्डो केंद्र"
+          "उत्तरी ध्रुव",
+          "ग्रीनलैंड",
+          "दक्षिणी ध्रुव",
+          "रॉस द्वीप"
         ],
-        "explanation": "संयुक्त राज्य का एमुंडसेन–स्कॉट केंद्र भौगोलिक दक्षिण ध्रुव पर स्थित है।"
+        "explanation": "इसे अमेरिका चलाता है। इसका नाम उन पहले दो खोजकर्ताओं पर है जिनके दल इस ध्रुव पर पहुँचे।"
       },
       "pa": {
-        "stem": "ਭੂਗੋਲਕ ਦੱਖਣੀ ਧਰੁਵ ਉੱਤੇ ਕਿਹੜਾ ਖੋਜ ਕੇਂਦਰ ਸਥਿਤ ਹੈ?",
+        "stem": "ਐਮੰਡਸਨ-ਸਕੌਟ ਖੋਜ ਕੇਂਦਰ ਕਿਹੜੀ ਥਾਂ ਉੱਤੇ ਹੈ?",
         "options": [
-          "ਰੋਥੇਰਾ ਖੋਜ ਕੇਂਦਰ",
-          "ਡੇਵਿਸ ਕੇਂਦਰ",
-          "ਐਮੰਡਸਨ–ਸਕਾਟ ਦੱਖਣੀ ਧਰੁਵ ਕੇਂਦਰ",
-          "ਮੈਕਮਰਡੋ ਕੇਂਦਰ"
+          "ਉੱਤਰੀ ਧਰੁਵ",
+          "ਗ੍ਰੀਨਲੈਂਡ",
+          "ਦੱਖਣੀ ਧਰੁਵ",
+          "ਰੌਸ ਟਾਪੂ"
         ],
-        "explanation": "ਸੰਯੁਕਤ ਰਾਜ ਦਾ ਐਮੰਡਸਨ–ਸਕਾਟ ਕੇਂਦਰ ਭੂਗੋਲਕ ਦੱਖਣੀ ਧਰੁਵ ਉੱਤੇ ਸਥਿਤ ਹੈ।"
+        "explanation": "ਇਸ ਨੂੰ ਅਮਰੀਕਾ ਚਲਾਉਂਦਾ ਹੈ। ਇਸ ਦਾ ਨਾਂ ਉਹਨਾਂ ਪਹਿਲੇ ਦੋ ਖੋਜੀਆਂ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ ਜਿਨ੍ਹਾਂ ਦੀਆਂ ਟੋਲੀਆਂ ਇਸ ਧਰੁਵ ਉੱਤੇ ਪਹੁੰਚੀਆਂ।"
       }
     }
   },
   {
     "id": "WGE-001-CP031-Q012",
     "cpId": "WGE-001-CP031",
-    "objective": "antarctica-sovereignty-claims",
+    "objective": "polar-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-REG-M49",
@@ -533,34 +524,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "How should territorial claims in Antarctica be described in a basic geography question?",
+        "stem": "Consider the following statements:\nI. The Arctic is mainly an ocean surrounded by land.\nII. Antarctica is land surrounded by an ocean.\nIII. India's Himadri station is in Antarctica.\nHow many of the above statements are correct?",
         "options": [
-          "Several claims exist, but the Antarctic Treaty System sets them aside without resolving them",
-          "The UN has divided the continent into provinces",
-          "Every claim is universally recognised as a sovereign state",
-          "Antarctica is a territory of the Arctic Council"
+          "Only two",
+          "Only one",
+          "All three",
+          "None"
         ],
-        "explanation": "The Antarctic Treaty does not settle competing territorial claims; it preserves the existing positions while promoting peaceful cooperation."
+        "explanation": "Statement III is wrong. Himadri is in the Arctic."
       },
       "hi": {
-        "stem": "अंटार्कटिका के क्षेत्रीय दावों का मूल भूगोल में सही वर्णन क्या है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. आर्कटिक मुख्यतः भूमि से घिरा महासागर है।\nII. अंटार्कटिका महासागर से घिरी भूमि है।\nIII. भारत का हिमाद्रि केंद्र अंटार्कटिका में है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "कई दावे हैं, पर संधि-प्रणाली उन्हें सुलझाए बिना अलग रखती है",
-          "संयुक्त राष्ट्र ने महाद्वीप को प्रांतों में बाँट दिया है",
-          "हर दावा सार्वभौमिक रूप से मान्य संप्रभु देश है",
-          "अंटार्कटिका आर्कटिक परिषद का क्षेत्र है"
+          "केवल दो",
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं"
         ],
-        "explanation": "अंटार्कटिक संधि प्रतिस्पर्धी क्षेत्रीय दावों का निपटारा नहीं करती; यह शांतिपूर्ण सहयोग को बढ़ावा देते हुए मौजूदा स्थितियों को बनाए रखती है।"
+        "explanation": "कथन III गलत है। हिमाद्रि आर्कटिक में है।"
       },
       "pa": {
-        "stem": "ਅੰਟਾਰਕਟਿਕਾ ਦੇ ਖੇਤਰੀ ਦਾਅਵਿਆਂ ਦਾ ਮੁੱਢਲੇ ਭੂਗੋਲ ਵਿੱਚ ਸਹੀ ਵਰਣਨ ਕੀ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਆਰਕਟਿਕ ਮੁੱਖ ਤੌਰ ’ਤੇ ਜ਼ਮੀਨ ਨਾਲ ਘਿਰਿਆ ਮਹਾਂਸਾਗਰ ਹੈ।\nII. ਅੰਟਾਰਕਟਿਕਾ ਮਹਾਂਸਾਗਰ ਨਾਲ ਘਿਰੀ ਧਰਤੀ ਹੈ।\nIII. ਭਾਰਤ ਦਾ ਹਿਮਾਦਰੀ ਕੇਂਦਰ ਅੰਟਾਰਕਟਿਕਾ ਵਿੱਚ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਕਈ ਦਾਅਵੇ ਹਨ, ਪਰ ਸੰਧੀ ਪ੍ਰਣਾਲੀ ਉਨ੍ਹਾਂ ਦਾ ਫ਼ੈਸਲਾ ਕੀਤੇ ਬਿਨਾਂ ਉਨ੍ਹਾਂ ਨੂੰ ਪਾਸੇ ਰੱਖਦੀ ਹੈ",
-          "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਨੇ ਮਹਾਂਦੀਪ ਨੂੰ ਸੂਬਿਆਂ ਵਿੱਚ ਵੰਡ ਦਿੱਤਾ ਹੈ",
-          "ਹਰ ਦਾਅਵਾ ਸਭ ਵੱਲੋਂ ਮੰਨਿਆ ਪ੍ਰਭੂਸੱਤਾ ਵਾਲਾ ਦੇਸ਼ ਹੈ",
-          "ਅੰਟਾਰਕਟਿਕਾ ਆਰਕਟਿਕ ਕੌਂਸਲ ਦਾ ਖੇਤਰ ਹੈ"
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਅੰਟਾਰਕਟਿਕ ਸੰਧੀ ਮੁਕਾਬਲੇ ਵਾਲੇ ਖੇਤਰੀ ਦਾਅਵਿਆਂ ਦਾ ਨਿਪਟਾਰਾ ਨਹੀਂ ਕਰਦੀ; ਇਹ ਸ਼ਾਂਤੀਪੂਰਨ ਸਹਿਯੋਗ ਨੂੰ ਉਤਸ਼ਾਹਿਤ ਕਰਦਿਆਂ ਮੌਜੂਦਾ ਸਥਿਤੀਆਂ ਕਾਇਮ ਰੱਖਦੀ ਹੈ।"
+        "explanation": "ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਹਿਮਾਦਰੀ ਆਰਕਟਿਕ ਵਿੱਚ ਹੈ।"
       }
     }
   }
