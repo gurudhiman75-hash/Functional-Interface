@@ -1222,5 +1222,59 @@
     "kind": "educational-reference",
     "consultedOn": "2026-12-27",
     "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "NOAA-HIGHEST-TIDE",
+    "title": "NOAA Ocean Service: Where is the highest tide?",
+    "url": "https://oceanservice.noaa.gov/facts/highesttide.html",
+    "section": "Bay of Fundy",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "LUMEN-TIDES",
+    "title": "Lumen Learning: Tides (Earth Science)",
+    "url": "https://courses.lumenlearning.com/suny-earthscience/chapter/tides/",
+    "section": "Tidal range, spring and neap tides",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "WORLDATLAS-SEVEN-SUMMITS",
+    "title": "WorldAtlas: The Seven Summits",
+    "url": "https://www.worldatlas.com/webimage/countrys/samerica/landforms/zurbriggen.htm",
+    "section": "Highest peak of each continent",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "USGS-LONGEST-RIVERS",
+    "title": "USGS Water Science School: World's longest rivers",
+    "url": "https://www.usgs.gov/water-science-school/science/rivers-world-worlds-longest-rivers",
+    "section": "River lengths",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "CIA-MAJOR-LAKES",
+    "title": "CIA World Factbook archive (2023): Major lakes",
+    "url": "https://www.cia.gov/the-world-factbook/about/archives/2023/field/major-lakes-area-sq-km",
+    "section": "Lake areas; Lake Toba",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "WORLDATLAS-DEEPEST-LAKES",
+    "title": "WorldAtlas: The 10 deepest lakes in the world",
+    "url": "https://www.worldatlas.com/lakes/the-10-deepest-lakes-in-the-world.html",
+    "section": "Baikal and Tanganyika",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
   }
 ]

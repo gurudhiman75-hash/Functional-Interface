@@ -141,8 +141,8 @@
         "stem": "Rain passes through permeable soil and reaches an aquifer. Which process replenishes the groundwater store?",
         "options": [
           "Surface evaporation",
-          "Groundwater recharge by infiltration",
           "Wave refraction",
+          "Groundwater recharge by infiltration",
           "Ocean upwelling"
         ],
         "explanation": "Infiltration and percolation can carry water downward to recharge an aquifer where geology allows."
@@ -151,8 +151,8 @@
         "stem": "वर्षा पारगम्य मिट्टी से गुजरकर जलभृत तक पहुँचती है। कौन-सी प्रक्रिया भूजल भंडार को भरती है?",
         "options": [
           "सतही वाष्पीकरण",
-          "अंतःस्रवण से भूजल पुनर्भरण",
           "लहरों का अपवर्तन",
+          "अंतःस्रवण से भूजल पुनर्भरण",
           "महासागरीय जल का ऊपर उठना"
         ],
         "explanation": "जहाँ भूगर्भीय दशाएँ अनुमति दें, वहाँ अंतःस्रवण और नीचे रिसाव जलभृत का पुनर्भरण कर सकते हैं।"
@@ -161,8 +161,8 @@
         "stem": "ਮੀਂਹ ਪਾਰਗਮ ਮਿੱਟੀ ਵਿੱਚੋਂ ਲੰਘ ਕੇ ਪਾਣੀ ਸੰਭਾਲਣ ਵਾਲੀ ਭੂਗਰਭੀ ਪਰਤ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ। ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਨੂੰ ਮੁੜ ਭਰਦੀ ਹੈ?",
         "options": [
           "ਸਤਹੀ ਵਾਸ਼ਪੀਕਰਨ",
-          "ਮਿੱਟੀ ਵਿੱਚ ਰਿਸਾਅ ਰਾਹੀਂ ਭੂਜਲ ਮੁੜ-ਭਰਨਾ",
           "ਲਹਿਰਾਂ ਦਾ ਅਪਵਰਤਨ",
+          "ਮਿੱਟੀ ਵਿੱਚ ਰਿਸਾਅ ਰਾਹੀਂ ਭੂਜਲ ਮੁੜ-ਭਰਨਾ",
           "ਸਮੁੰਦਰੀ ਪਾਣੀ ਦਾ ਉੱਪਰ ਚੜ੍ਹਨਾ"
         ],
         "explanation": "ਜਿੱਥੇ ਭੂਗਰਭੀ ਹਾਲਾਤ ਇਜਾਜ਼ਤ ਦੇਣ, ਉੱਥੇ ਮਿੱਟੀ ਵਿੱਚ ਰਿਸਾਅ ਪਾਣੀ ਨੂੰ ਹੇਠਾਂ ਲੈ ਜਾ ਕੇ ਇਸ ਪਰਤ ਵਿੱਚ ਪਾਣੀ ਮੁੜ ਭਰ ਸਕਦਾ ਹੈ।"
@@ -224,30 +224,30 @@
       "en": {
         "stem": "In a mountain basin, winter snowfall is stored and later released during warmer months. Snow and glacier ice act mainly as:",
         "options": [
-          "A seasonal water store",
+          "A map projection",
           "A permanent ocean current",
           "A source of salt in groundwater",
-          "A map projection"
+          "A seasonal water store"
         ],
         "explanation": "Snow and glacier ice store water and can release it later as meltwater, with timing varying by climate."
       },
       "hi": {
         "stem": "पर्वतीय जलग्रहण क्षेत्र में सर्दियों की बर्फ़ जमा रहती है और गर्म महीनों में पिघलकर निकलती है। बर्फ़ और हिमनद मुख्यतः किसका काम करते हैं?",
         "options": [
-          "मौसमी जल-भंडार",
+          "मानचित्र प्रक्षेप",
           "स्थायी महासागरीय धारा",
           "भूजल में लवण का स्रोत",
-          "मानचित्र प्रक्षेप"
+          "मौसमी जल-भंडार"
         ],
         "explanation": "बर्फ़ और हिमनद जल जमा करते हैं और बाद में पिघला जल छोड़ सकते हैं; समय जलवायु के अनुसार बदलता है।"
       },
       "pa": {
         "stem": "ਪਹਾੜੀ ਜਲ-ਗ੍ਰਹਿਣ ਖੇਤਰ ਵਿੱਚ ਸਰਦੀਆਂ ਦੀ ਬਰਫ਼ ਜਮ੍ਹਾਂ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਗਰਮ ਮਹੀਨਿਆਂ ਵਿੱਚ ਪਿਘਲਦੀ ਹੈ। ਬਰਫ਼ ਅਤੇ ਹਿਮਨਦ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕੀ ਹਨ?",
         "options": [
-          "ਮੌਸਮੀ ਪਾਣੀ ਦਾ ਭੰਡਾਰ",
+          "ਨਕਸ਼ਾ-ਪ੍ਰਕਸ਼ੇਪ",
           "ਸਥਾਈ ਸਮੁੰਦਰੀ ਧਾਰਾ",
           "ਭੂਜਲ ਵਿੱਚ ਲੂਣ ਦਾ ਸਰੋਤ",
-          "ਨਕਸ਼ਾ-ਪ੍ਰਕਸ਼ੇਪ"
+          "ਮੌਸਮੀ ਪਾਣੀ ਦਾ ਭੰਡਾਰ"
         ],
         "explanation": "ਬਰਫ਼ ਅਤੇ ਹਿਮਨਦ ਪਾਣੀ ਸੰਭਾਲਦੇ ਹਨ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਪਿਘਲਿਆ ਪਾਣੀ ਛੱਡ ਸਕਦੇ ਹਨ; ਸਮਾਂ ਜਲਵਾਯੂ ਅਨੁਸਾਰ ਬਦਲਦਾ ਹੈ।"
       }
@@ -308,8 +308,8 @@
       "en": {
         "stem": "How can a wetland reduce flood peaks in some river basins?",
         "options": [
-          "By storing and slowly releasing water",
           "By preventing all rainfall",
+          "By storing and slowly releasing water",
           "By stopping the river upstream",
           "By increasing paved surfaces"
         ],
@@ -318,8 +318,8 @@
       "hi": {
         "stem": "कुछ नदी-घाटियों में आर्द्रभूमि बाढ़ की ऊँची लहर को कैसे घटा सकती है?",
         "options": [
-          "जल रोककर धीरे-धीरे छोड़ना",
           "सारी वर्षा रोक देना",
+          "जल रोककर धीरे-धीरे छोड़ना",
           "ऊपर नदी को पूरी तरह रोकना",
           "पक्की सतहें बढ़ाना"
         ],
@@ -328,8 +328,8 @@
       "pa": {
         "stem": "ਕੁਝ ਨਦੀ-ਘਾਟੀਆਂ ਵਿੱਚ ਦਲਦਲੀ ਇਲਾਕਾ ਹੜ੍ਹ ਦੀ ਚੋਟੀ ਕਿਵੇਂ ਘਟਾ ਸਕਦਾ ਹੈ?",
         "options": [
-          "ਪਾਣੀ ਰੋਕ ਕੇ ਹੌਲੀ-ਹੌਲੀ ਛੱਡਣਾ",
           "ਸਾਰਾ ਮੀਂਹ ਰੋਕ ਦੇਣਾ",
+          "ਪਾਣੀ ਰੋਕ ਕੇ ਹੌਲੀ-ਹੌਲੀ ਛੱਡਣਾ",
           "ਉੱਪਰ ਵੱਲ ਨਦੀ ਪੂਰੀ ਰੋਕਣਾ",
           "ਪੱਕੀਆਂ ਸਤਹਾਂ ਵਧਾਉਣਾ"
         ],
@@ -434,30 +434,30 @@
       "en": {
         "stem": "How can ocean water contribute to rainfall over land far from the coast?",
         "options": [
-          "Ocean water evaporates, vapour is transported in air, then condenses and precipitates",
+          "Tides lift clouds over inland areas",
           "Ocean water flows underground directly to every field",
           "Waves carry seawater across the continent",
-          "Tides lift clouds over inland areas"
+          "Ocean water evaporates, vapour is transported in air, then condenses and precipitates"
         ],
         "explanation": "Evaporated water vapour can move with the atmosphere, condense into clouds and fall as precipitation over land."
       },
       "hi": {
         "stem": "तट से दूर स्थल पर वर्षा में महासागरीय जल कैसे योगदान देता है?",
         "options": [
-          "महासागरीय जल वाष्पित होता है, वायु जलवाष्प ले जाती है और फिर संघनन तथा वर्षा होती है",
+          "ज्वार बादलों को अंदरूनी क्षेत्रों के ऊपर उठाता है",
           "महासागर का जल भूमिगत होकर सीधे खेतों तक जाता है",
           "लहरें समुद्री जल को महाद्वीप पार ले जाती हैं",
-          "ज्वार बादलों को अंदरूनी क्षेत्रों के ऊपर उठाता है"
+          "महासागरीय जल वाष्पित होता है, वायु जलवाष्प ले जाती है और फिर संघनन तथा वर्षा होती है"
         ],
         "explanation": "वाष्पित जलवाष्प वायुमंडल के साथ चलकर बादल बना सकती है और स्थल पर वर्षा के रूप में गिर सकती है।"
       },
       "pa": {
         "stem": "ਤਟ ਤੋਂ ਦੂਰ ਧਰਤੀ ਉੱਤੇ ਮੀਂਹ ਵਿੱਚ ਸਮੁੰਦਰੀ ਪਾਣੀ ਕਿਵੇਂ ਯੋਗਦਾਨ ਪਾਉਂਦਾ ਹੈ?",
         "options": [
-          "ਸਮੁੰਦਰੀ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਦਾ ਹੈ, ਹਵਾ ਵਾਸ਼ਪ ਲੈ ਜਾਂਦੀ ਹੈ ਅਤੇ ਫਿਰ ਸੰਘਣਨ ਤੇ ਵਰਖਾ ਹੁੰਦੀ ਹੈ",
+          "ਜਵਾਰ ਬੱਦਲਾਂ ਨੂੰ ਅੰਦਰੂਨੀ ਇਲਾਕਿਆਂ ਉੱਤੇ ਚੁੱਕਦਾ ਹੈ",
           "ਸਮੁੰਦਰ ਦਾ ਪਾਣੀ ਧਰਤੀ ਹੇਠਾਂ ਸਿੱਧਾ ਹਰ ਖੇਤ ਤੱਕ ਜਾਂਦਾ ਹੈ",
           "ਲਹਿਰਾਂ ਸਮੁੰਦਰੀ ਪਾਣੀ ਨੂੰ ਮਹਾਂਦੀਪ ਪਾਰ ਲੈ ਜਾਂਦੀਆਂ ਹਨ",
-          "ਜਵਾਰ ਬੱਦਲਾਂ ਨੂੰ ਅੰਦਰੂਨੀ ਇਲਾਕਿਆਂ ਉੱਤੇ ਚੁੱਕਦਾ ਹੈ"
+          "ਸਮੁੰਦਰੀ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਦਾ ਹੈ, ਹਵਾ ਵਾਸ਼ਪ ਲੈ ਜਾਂਦੀ ਹੈ ਅਤੇ ਫਿਰ ਸੰਘਣਨ ਤੇ ਵਰਖਾ ਹੁੰਦੀ ਹੈ"
         ],
         "explanation": "ਵਾਸ਼ਪ ਬਣਿਆ ਪਾਣੀ ਵਾਤਾਵਰਣ ਨਾਲ ਚੱਲ ਕੇ ਬੱਦਲ ਬਣ ਸਕਦਾ ਹੈ ਅਤੇ ਧਰਤੀ ਉੱਤੇ ਮੀਂਹ ਵਜੋਂ ਡਿੱਗ ਸਕਦਾ ਹੈ।"
       }
@@ -688,8 +688,8 @@
         "stem": "Two basins receive similar rain. The paved basin shows a higher, earlier discharge peak. Which explanation best fits?",
         "options": [
           "More infiltration delays runoff",
-          "Impervious cover speeds runoff into channels",
           "The basin has no drainage network",
+          "Impervious cover speeds runoff into channels",
           "Rainfall did not occur"
         ],
         "explanation": "Urban paving can reduce infiltration and shorten lag time, producing a faster and higher storm-flow response."
@@ -698,8 +698,8 @@
         "stem": "दो जलग्रहण क्षेत्रों में समान वर्षा होती है। पक्के क्षेत्र में जल-प्रवाह की चोटी ऊँची और जल्दी आती है। कारण क्या है?",
         "options": [
           "अधिक अंतःस्रवण बहाव देर से लाता है",
-          "अभेद्य सतह बहाव को जल्दी नालों तक पहुँचाती है",
           "क्षेत्र में जलनिकास जाल नहीं है",
+          "अभेद्य सतह बहाव को जल्दी नालों तक पहुँचाती है",
           "वर्षा हुई ही नहीं"
         ],
         "explanation": "शहरी पक्की सतहें अंतःस्रवण घटाकर समय-विलंब कम कर सकती हैं, जिससे तेज़ और ऊँचा बाढ़-प्रवाह बनता है।"
@@ -708,8 +708,8 @@
         "stem": "ਦੋ ਜਲ-ਗ੍ਰਹਿਣ ਖੇਤਰਾਂ ਵਿੱਚ ਇੱਕੋ ਜਿਹਾ ਮੀਂਹ ਪੈਂਦਾ ਹੈ। ਪੱਕੇ ਖੇਤਰ ਵਿੱਚ ਪਾਣੀ ਦੇ ਵਹਾਅ ਦੀ ਚੋਟੀ ਉੱਚੀ ਅਤੇ ਛੇਤੀ ਆਉਂਦੀ ਹੈ। ਕਾਰਨ ਕੀ ਹੈ?",
         "options": [
           "ਵੱਧ ਮਿੱਟੀ-ਰਿਸਾਅ ਵਹਾਅ ਦੇਰੀ ਨਾਲ ਲਿਆਉਂਦਾ ਹੈ",
-          "ਨਾ-ਸਮਾਉਣ ਵਾਲੀ ਸਤਹ ਵਹਾਅ ਛੇਤੀ ਨਾਲਿਆਂ ਤੱਕ ਲੈਂਦੀ ਹੈ",
           "ਖੇਤਰ ਵਿੱਚ ਨਿਕਾਸੀ ਜਾਲ ਨਹੀਂ",
+          "ਨਾ-ਸਮਾਉਣ ਵਾਲੀ ਸਤਹ ਵਹਾਅ ਛੇਤੀ ਨਾਲਿਆਂ ਤੱਕ ਲੈਂਦੀ ਹੈ",
           "ਮੀਂਹ ਪਿਆ ਹੀ ਨਹੀਂ"
         ],
         "explanation": "ਸ਼ਹਿਰੀ ਪੱਕੀਆਂ ਸਤਹਾਂ ਮਿੱਟੀ-ਰਿਸਾਅ ਘਟਾ ਕੇ ਸਮਾਂ-ਦੇਰੀ ਘਟਾ ਸਕਦੀਆਂ ਹਨ, ਜਿਸ ਨਾਲ ਤੇਜ਼ ਅਤੇ ਉੱਚਾ ਹੜ੍ਹ-ਵਹਾਅ ਬਣਦਾ ਹੈ।"
@@ -772,9 +772,9 @@
         "stem": "A basin receives less precipitation than its combined evaporation and water exports during a long period. What broad balance is indicated?",
         "options": [
           "A water surplus",
-          "A water deficit",
+          "A rising ocean tide",
           "No water movement",
-          "A rising ocean tide"
+          "A water deficit"
         ],
         "explanation": "If inputs remain below combined losses over time, the basin has a water deficit and may draw down storage."
       },
@@ -782,9 +782,9 @@
         "stem": "लंबी अवधि में किसी जलग्रहण क्षेत्र में वर्षा, वाष्पीकरण और बाहर भेजे जल के योग से कम है। कौन-सा जल-संतुलन संकेतित है?",
         "options": [
           "जल-अधिशेष",
-          "जल-घाटा",
+          "बढ़ता समुद्री ज्वार",
           "जल का कोई संचलन नहीं",
-          "बढ़ता समुद्री ज्वार"
+          "जल-घाटा"
         ],
         "explanation": "यदि समय के साथ आगम संयुक्त हानि से कम रहे तो क्षेत्र में जल-घाटा होता है और भंडार घट सकता है।"
       },
@@ -792,9 +792,9 @@
         "stem": "ਲੰਮੇ ਅਰਸੇ ਵਿੱਚ ਜਲ-ਗ੍ਰਹਿਣ ਖੇਤਰ ਵਿੱਚ ਮੀਂਹ, ਵਾਸ਼ਪੀਕਰਨ ਅਤੇ ਬਾਹਰ ਭੇਜੇ ਪਾਣੀ ਦੇ ਜੋੜ ਨਾਲੋਂ ਘੱਟ ਹੈ। ਕਿਹੜਾ ਜਲ-ਸੰਤੁਲਨ ਦਰਸਾਇਆ ਗਿਆ ਹੈ?",
         "options": [
           "ਪਾਣੀ ਦਾ ਵਾਧੂ ਭੰਡਾਰ",
-          "ਪਾਣੀ ਦੀ ਘਾਟ",
+          "ਚੜ੍ਹਦਾ ਸਮੁੰਦਰੀ ਜਵਾਰ",
           "ਪਾਣੀ ਦੀ ਕੋਈ ਗਤੀ ਨਹੀਂ",
-          "ਚੜ੍ਹਦਾ ਸਮੁੰਦਰੀ ਜਵਾਰ"
+          "ਪਾਣੀ ਦੀ ਘਾਟ"
         ],
         "explanation": "ਜੇ ਸਮੇਂ ਨਾਲ ਆਉਣ ਵਾਲਾ ਪਾਣੀ ਕੁੱਲ ਨੁਕਸਾਨ ਤੋਂ ਘੱਟ ਰਹੇ ਤਾਂ ਖੇਤਰ ਵਿੱਚ ਪਾਣੀ ਦੀ ਘਾਟ ਹੁੰਦੀ ਹੈ ਅਤੇ ਭੰਡਾਰ ਘਟ ਸਕਦਾ ਹੈ।"
       }

@@ -2,42 +2,42 @@
   {
     "id": "WGE-001-CP020-Q001",
     "cpId": "WGE-001-CP020",
-    "objective": "great-lakes-largest-area",
+    "objective": "largest-lake-world",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-PHY-020A"
+      "CIA-MAJOR-LAKES"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which Great Lake has the largest surface area?",
+        "stem": "Which is the largest lake in the world by area?",
         "options": [
-          "Superior",
-          "Michigan",
-          "Huron",
-          "Ontario"
+          "Caspian Sea",
+          "Lake Superior",
+          "Lake Victoria",
+          "Lake Baikal"
         ],
-        "explanation": "Lake Superior has the largest surface area of the Great Lakes. It lies between Canada and the United States and forms the northwestern part of the Great Lakes system."
+        "explanation": "It is a salt-water lake. Lake Superior is the largest freshwater lake."
       },
       "hi": {
-        "stem": "महान झीलों में सतही क्षेत्रफल के आधार पर सबसे बड़ी कौन-सी है?",
+        "stem": "क्षेत्रफल के अनुसार विश्व की सबसे बड़ी झील कौन-सी है?",
         "options": [
-          "सुपीरियर",
-          "मिशिगन",
-          "ह्यूरॉन",
-          "ओंटारियो"
+          "कैस्पियन सागर",
+          "सुपीरियर झील",
+          "विक्टोरिया झील",
+          "बैकाल झील"
         ],
-        "explanation": "लेक सुपीरियर का सतही क्षेत्रफल महान झीलों में सबसे अधिक है। यह कनाडा और संयुक्त राज्य अमेरिका के बीच स्थित है और महान झील तंत्र के उत्तर-पश्चिमी भाग में है।"
+        "explanation": "यह खारे जल की झील है। मीठे जल की सबसे बड़ी झील सुपीरियर है।"
       },
       "pa": {
-        "stem": "ਮਹਾਨ ਝੀਲਾਂ ਵਿੱਚੋਂ ਸਤਹੀ ਖੇਤਰਫਲ ਅਨੁਸਾਰ ਸਭ ਤੋਂ ਵੱਡੀ ਕਿਹੜੀ ਹੈ?",
+        "stem": "ਖੇਤਰਫਲ ਪੱਖੋਂ ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਝੀਲ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਸੁਪੀਰੀਅਰ",
-          "ਮਿਸ਼ੀਗਨ",
-          "ਹਿਊਰੋਨ",
-          "ਓਨਟਾਰੀਓ"
+          "ਕੈਸਪੀਅਨ ਸਾਗਰ",
+          "ਸੁਪੀਰੀਅਰ ਝੀਲ",
+          "ਵਿਕਟੋਰੀਆ ਝੀਲ",
+          "ਬੈਕਾਲ ਝੀਲ"
         ],
-        "explanation": "ਲੇਕ ਸੁਪੀਰੀਅਰ ਦਾ ਸਤਹੀ ਖੇਤਰਫਲ ਮਹਾਨ ਝੀਲਾਂ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਹੈ। ਇਹ ਕੈਨੇਡਾ ਅਤੇ ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ ਵਿਚਕਾਰ ਸਥਿਤ ਹੈ ਅਤੇ ਮਹਾਨ ਝੀਲ ਪ੍ਰਣਾਲੀ ਦੇ ਉੱਤਰ-ਪੱਛਮੀ ਹਿੱਸੇ ਵਿੱਚ ਹੈ।"
+        "explanation": "ਇਹ ਖਾਰੇ ਪਾਣੀ ਦੀ ਝੀਲ ਹੈ। ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਝੀਲ ਸੁਪੀਰੀਅਰ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -45,126 +45,126 @@
   {
     "id": "WGE-001-CP020-Q002",
     "cpId": "WGE-001-CP020",
-    "objective": "great-lakes-only-us",
+    "objective": "lake-ladoga",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-PHY-020A"
+      "CIA-MAJOR-LAKES"
     ],
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which lake is the only Great Lake located wholly within the United States?",
+        "stem": "Which is the largest freshwater lake in Europe?",
         "options": [
-          "Superior",
-          "Huron",
-          "Ontario",
-          "Michigan"
+          "Lake Geneva",
+          "Lake Balaton",
+          "Lake Victoria",
+          "Lake Ladoga"
         ],
-        "explanation": "Lake Michigan is the only Great Lake located entirely within the United States; the others are shared with Canada."
+        "explanation": "It is in north-western Russia, near St. Petersburg."
       },
       "hi": {
-        "stem": "कौन-सी झील एकमात्र महान झील है जो पूरी तरह संयुक्त राज्य में स्थित है?",
+        "stem": "यूरोप की सबसे बड़ी मीठे जल की झील कौन-सी है?",
         "options": [
-          "सुपीरियर",
-          "ह्यूरॉन",
-          "ओंटारियो",
-          "मिशिगन"
+          "जिनेवा झील",
+          "बालाटन झील",
+          "विक्टोरिया झील",
+          "लाडोगा झील"
         ],
-        "explanation": "मिशिगन एकमात्र महान झील है जो पूरी तरह संयुक्त राज्य में है; बाकी कनाडा के साथ साझा हैं।"
+        "explanation": "यह उत्तर-पश्चिमी रूस में सेंट पीटर्सबर्ग के पास है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਝੀਲ ਪੂਰੀ ਤਰ੍ਹਾਂ ਸੰਯੁਕਤ ਰਾਜ ਵਿੱਚ ਸਥਿਤ ਹੈ?",
+        "stem": "ਯੂਰਪ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਝੀਲ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਸੁਪੀਰੀਅਰ",
-          "ਹਿਊਰੋਨ",
-          "ਓਨਟਾਰੀਓ",
-          "ਮਿਸ਼ੀਗਨ"
+          "ਜਨੇਵਾ ਝੀਲ",
+          "ਬਾਲਾਟਨ ਝੀਲ",
+          "ਵਿਕਟੋਰੀਆ ਝੀਲ",
+          "ਲਾਡੋਗਾ ਝੀਲ"
         ],
-        "explanation": "ਮਿਸ਼ੀਗਨ ਇਕੱਲੀ ਮਹਾਨ ਝੀਲ ਹੈ ਜੋ ਪੂਰੀ ਤਰ੍ਹਾਂ ਸੰਯੁਕਤ ਰਾਜ ਵਿੱਚ ਹੈ; ਬਾਕੀਆਂ ਕੈਨੇਡਾ ਨਾਲ ਸਾਂਝੀਆਂ ਹਨ।"
+        "explanation": "ਇਹ ਉੱਤਰ-ਪੱਛਮੀ ਰੂਸ ਵਿੱਚ ਸੇਂਟ ਪੀਟਰਜ਼ਬਰਗ ਨੇੜੇ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP020-Q003",
     "cpId": "WGE-001-CP020",
-    "objective": "baikal-volume",
+    "objective": "deepest-lake",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-PHY-020B"
+      "WORLDATLAS-DEEPEST-LAKES"
     ],
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which lake contains the largest volume of freshwater of any lake?",
+        "stem": "Which is the deepest lake in the world?",
         "options": [
-          "Caspian",
-          "Tanganyika",
-          "Baikal",
-          "Victoria"
+          "Lake Superior",
+          "Dead Sea",
+          "Lake Baikal",
+          "Lake Titicaca"
         ],
-        "explanation": "Lake Baikal in Siberia holds more freshwater by volume than any other lake."
+        "explanation": "It is in Siberia, Russia, and is about 1,642 m deep."
       },
       "hi": {
-        "stem": "कौन-सी झील में मीठे पानी का आयतन विश्व की झीलों में सबसे अधिक है?",
+        "stem": "विश्व की सबसे गहरी झील कौन-सी है?",
         "options": [
-          "कैस्पियन सागर",
-          "टांगान्यिका",
-          "बैकाल",
-          "विक्टोरिया"
+          "सुपीरियर झील",
+          "मृत सागर",
+          "बैकाल झील",
+          "टिटिकाका झील"
         ],
-        "explanation": "साइबेरिया की बैकाल झील में किसी भी अन्य झील से अधिक मीठा पानी है।"
+        "explanation": "यह रूस के साइबेरिया में है और लगभग 1,642 मीटर गहरी है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਝੀਲ ਵਿੱਚ ਮਿੱਠੇ ਪਾਣੀ ਦਾ ਆਇਤਨ ਦੁਨੀਆ ਦੀਆਂ ਝੀਲਾਂ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਡੂੰਘੀ ਝੀਲ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਕੈਸਪੀਅਨ ਸਾਗਰ",
-          "ਟਾਂਗਾਨੀਕਾ",
-          "ਬੈਕਾਲ",
-          "ਵਿਕਟੋਰੀਆ"
+          "ਸੁਪੀਰੀਅਰ ਝੀਲ",
+          "ਮ੍ਰਿਤ ਸਾਗਰ",
+          "ਬੈਕਾਲ ਝੀਲ",
+          "ਟਿਟੀਕਾਕਾ ਝੀਲ"
         ],
-        "explanation": "ਸਾਈਬੇਰੀਆ ਦੀ ਬੈਕਾਲ ਝੀਲ ਵਿੱਚ ਹੋਰ ਕਿਸੇ ਵੀ ਝੀਲ ਨਾਲੋਂ ਵੱਧ ਮਿੱਠਾ ਪਾਣੀ ਹੈ।"
+        "explanation": "ਇਹ ਰੂਸ ਦੇ ਸਾਇਬੇਰੀਆ ਵਿੱਚ ਹੈ ਅਤੇ ਲਗਭਗ 1,642 ਮੀਟਰ ਡੂੰਘੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP020-Q004",
     "cpId": "WGE-001-CP020",
-    "objective": "lake-victoria-countries",
+    "objective": "longest-freshwater-lake",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-PHY-020B"
+      "WORLDATLAS-DEEPEST-LAKES"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which lake is bordered by Tanzania, Uganda and Kenya?",
+        "stem": "Which is the longest freshwater lake in the world?",
         "options": [
-          "Baikal",
-          "Victoria",
-          "Tanganyika",
-          "Chad"
+          "Lake Michigan",
+          "Lake Tanganyika",
+          "Lake Chad",
+          "Lake Ontario"
         ],
-        "explanation": "Lake Victoria is shared by Tanzania, Uganda and Kenya in East Africa. It is the largest lake in Africa by surface area and drains northward into the White Nile system."
+        "explanation": "It is about 670 km long and lies in the rift valley of East Africa."
       },
       "hi": {
-        "stem": "कौन-सी झील तंज़ानिया, युगांडा और केन्या से घिरी है?",
+        "stem": "विश्व की सबसे लंबी मीठे जल की झील कौन-सी है?",
         "options": [
-          "बैकाल",
-          "विक्टोरिया",
-          "टांगान्यिका",
-          "चाड झील"
+          "मिशिगन झील",
+          "टांगानिका झील",
+          "चाड झील",
+          "ओंटारियो झील"
         ],
-        "explanation": "विक्टोरिया झील पूर्वी अफ्रीका में तंजानिया, युगांडा और केन्या द्वारा साझा की जाती है। सतही क्षेत्रफल के आधार पर यह अफ्रीका की सबसे बड़ी झील है और इसका जल श्वेत नील तंत्र की ओर बहता है।"
+        "explanation": "यह लगभग 670 कि.मी. लंबी है और पूर्वी अफ्रीका की भ्रंश घाटी में है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਝੀਲ ਤਨਜ਼ਾਨੀਆ, ਯੂਗਾਂਡਾ ਅਤੇ ਕੀਨੀਆ ਨਾਲ ਘਿਰੀ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਲੰਮੀ ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਝੀਲ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਬੈਕਾਲ",
-          "ਵਿਕਟੋਰੀਆ",
-          "ਟਾਂਗਾਨੀਕਾ",
-          "ਚਾਡ ਝੀਲ"
+          "ਮਿਸ਼ੀਗਨ ਝੀਲ",
+          "ਟਾਂਗਾਨੀਕਾ ਝੀਲ",
+          "ਚਾਡ ਝੀਲ",
+          "ਓਨਟਾਰੀਓ ਝੀਲ"
         ],
-        "explanation": "ਵਿਕਟੋਰੀਆ ਝੀਲ ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਤਨਜ਼ਾਨੀਆ, ਯੂਗਾਂਡਾ ਅਤੇ ਕੀਨੀਆ ਵੱਲੋਂ ਸਾਂਝੀ ਕੀਤੀ ਜਾਂਦੀ ਹੈ। ਸਤਹੀ ਖੇਤਰਫਲ ਦੇ ਆਧਾਰ ਉੱਤੇ ਇਹ ਅਫ਼ਰੀਕਾ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਝੀਲ ਹੈ ਅਤੇ ਇਸ ਦਾ ਪਾਣੀ ਵਾਈਟ ਨਾਈਲ ਪ੍ਰਣਾਲੀ ਵੱਲ ਵਗਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਲਗਭਗ 670 ਕਿ.ਮੀ. ਲੰਮੀ ਹੈ ਅਤੇ ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਦੀ ਤਰੇੜ ਘਾਟੀ ਵਿੱਚ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -172,7 +172,7 @@
   {
     "id": "WGE-001-CP020-Q005",
     "cpId": "WGE-001-CP020",
-    "objective": "tanganyika-rift",
+    "objective": "caspian-not-border",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-020B"
@@ -180,83 +180,83 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which lake occupies part of the East African Rift and borders four countries?",
+        "stem": "Which country does NOT touch the Caspian Sea?",
         "options": [
-          "Tanganyika",
-          "Victoria",
-          "Chad",
-          "Ontario"
+          "Uzbekistan",
+          "Iran",
+          "Kazakhstan",
+          "Azerbaijan"
         ],
-        "explanation": "Lake Tanganyika is a long rift lake bordered by Tanzania, the Democratic Republic of the Congo, Burundi and Zambia."
+        "explanation": "Its five coastal countries are Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan."
       },
       "hi": {
-        "stem": "कौन-सी झील पूर्वी अफ्रीकी रिफ्ट में स्थित है और चार देशों से लगती है?",
+        "stem": "कैस्पियन सागर किस देश को नहीं छूता?",
         "options": [
-          "टांगान्यिका",
-          "विक्टोरिया",
-          "चाड झील",
-          "ओंटारियो"
+          "उज़्बेकिस्तान",
+          "ईरान",
+          "कज़ाख़स्तान",
+          "अज़रबैजान"
         ],
-        "explanation": "टांगान्यिका लंबी रिफ्ट झील है, जिसके किनारे तंज़ानिया, कांगो लोकतांत्रिक गणराज्य, बुरुंडी और ज़ाम्बिया हैं।"
+        "explanation": "इसके पाँच तटीय देश रूस, कज़ाख़स्तान, तुर्कमेनिस्तान, ईरान और अज़रबैजान हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਝੀਲ ਪੂਰਬੀ ਅਫ਼ਰੀਕੀ ਰਿਫਟ ਵਿੱਚ ਸਥਿਤ ਹੈ ਅਤੇ ਚਾਰ ਦੇਸ਼ਾਂ ਨਾਲ ਲੱਗਦੀ ਹੈ?",
+        "stem": "ਕੈਸਪੀਅਨ ਸਾਗਰ ਕਿਹੜੇ ਦੇਸ਼ ਨੂੰ ਨਹੀਂ ਲੱਗਦਾ?",
         "options": [
-          "ਟਾਂਗਾਨੀਕਾ",
-          "ਵਿਕਟੋਰੀਆ",
-          "ਚਾਡ ਝੀਲ",
-          "ਓਨਟਾਰੀਓ"
+          "ਉਜ਼ਬੇਕਿਸਤਾਨ",
+          "ਈਰਾਨ",
+          "ਕਜ਼ਾਖ਼ਸਤਾਨ",
+          "ਅਜ਼ਰਬਾਈਜਾਨ"
         ],
-        "explanation": "ਟਾਂਗਾਨੀਕਾ ਲੰਮੀ ਰਿਫਟ ਝੀਲ ਹੈ; ਇਸਦੇ ਕੰਢੇ ਤਨਜ਼ਾਨੀਆ, ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ, ਬੁਰੁੰਡੀ ਅਤੇ ਜ਼ਾਮਬੀਆ ਹਨ।"
+        "explanation": "ਇਸ ਦੇ ਕੰਢੇ ਦੇ ਪੰਜ ਦੇਸ਼ ਰੂਸ, ਕਜ਼ਾਖ਼ਸਤਾਨ, ਤੁਰਕਮੇਨਿਸਤਾਨ, ਈਰਾਨ ਅਤੇ ਅਜ਼ਰਬਾਈਜਾਨ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP020-Q006",
     "cpId": "WGE-001-CP020",
-    "objective": "caspian-inland-water",
+    "objective": "lake-victoria-africa",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-PHY-020B"
+      "CIA-MAJOR-LAKES"
     ],
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which inland water body is saline and has no natural outlet to the ocean?",
+        "stem": "Which is the largest lake in Africa?",
         "options": [
-          "DeadSea",
-          "Aral",
-          "Chad",
-          "Caspian"
+          "Lake Chad",
+          "Lake Tana",
+          "Lake Malawi",
+          "Lake Victoria"
         ],
-        "explanation": "The Caspian is an endorheic inland water body; despite its name, it has no natural ocean outlet."
+        "explanation": "Uganda, Kenya and Tanzania share this lake. The Equator passes through it."
       },
       "hi": {
-        "stem": "कौन-सा अंतर्देशीय जलक्षेत्र खारा है और जिसका महासागर तक प्राकृतिक निकास नहीं है?",
+        "stem": "अफ्रीका की सबसे बड़ी झील कौन-सी है?",
         "options": [
-          "मृत सागर",
-          "अराल सागर",
           "चाड झील",
-          "कैस्पियन सागर"
+          "ताना झील",
+          "मलावी झील",
+          "विक्टोरिया झील"
         ],
-        "explanation": "कैस्पियन अंतःप्रवाही अंतर्देशीय जलाशय है; नाम में सागर होने पर भी इसका महासागर तक प्राकृतिक निकास नहीं है।"
+        "explanation": "युगांडा, केन्या और तंज़ानिया इस झील को साझा करते हैं। भूमध्य रेखा इससे गुज़रती है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਅੰਦਰੂਨੀ ਜਲ-ਖੇਤਰ ਖਾਰਾ ਹੈ ਅਤੇ ਜਿਸਦਾ ਮਹਾਂਸਾਗਰ ਵੱਲ ਕੁਦਰਤੀ ਨਿਕਾਸ ਨਹੀਂ ਹੈ?",
+        "stem": "ਅਫ਼ਰੀਕਾ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਝੀਲ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਮ੍ਰਿਤ ਸਾਗਰ",
-          "ਅਰਾਲ ਸਾਗਰ",
           "ਚਾਡ ਝੀਲ",
-          "ਕੈਸਪੀਅਨ ਸਾਗਰ"
+          "ਤਾਨਾ ਝੀਲ",
+          "ਮਲਾਵੀ ਝੀਲ",
+          "ਵਿਕਟੋਰੀਆ ਝੀਲ"
         ],
-        "explanation": "ਕੈਸਪੀਅਨ ਅੰਦਰੂਨੀ ਨਿਕਾਸ ਵਾਲਾ ਜਲ-ਖੇਤਰ ਹੈ; ਸਾਗਰ ਕਹਾਉਣ ਦੇ ਬਾਵਜੂਦ ਇਸਦਾ ਮਹਾਂਸਾਗਰ ਵੱਲ ਕੁਦਰਤੀ ਨਿਕਾਸ ਨਹੀਂ।"
+        "explanation": "ਇਹ ਝੀਲ ਯੂਗਾਂਡਾ, ਕੀਨੀਆ ਅਤੇ ਤਨਜ਼ਾਨੀਆ ਦੀ ਸਾਂਝੀ ਹੈ। ਭੂ-ਮੱਧ ਰੇਖਾ ਇਸ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP020-Q007",
     "cpId": "WGE-001-CP020",
-    "objective": "dead-sea-hypersaline",
+    "objective": "dead-sea-lowest-land",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-020B"
@@ -264,41 +264,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which lake has exceptionally high salinity and lies in the Jordan Rift Valley?",
+        "stem": "The lowest place on the Earth's land surface is the shore of which lake?",
         "options": [
-          "Victoria",
-          "Ontario",
-          "DeadSea",
-          "Caspian"
+          "Caspian Sea",
+          "Aral Sea",
+          "Dead Sea",
+          "Lake Eyre"
         ],
-        "explanation": "The Dead Sea is a hypersaline lake in the Jordan Rift Valley, between Jordan and the Israel–West Bank area."
+        "explanation": "It lies more than 430 m below sea level, between Jordan and Israel."
       },
       "hi": {
-        "stem": "जॉर्डन रिफ्ट घाटी में स्थित अत्यधिक लवणीय झील कौन-सी है?",
+        "stem": "पृथ्वी के स्थल भाग का सबसे निचला स्थान किस झील का तट है?",
         "options": [
-          "विक्टोरिया",
-          "ओंटारियो",
+          "कैस्पियन सागर",
+          "अरल सागर",
           "मृत सागर",
-          "कैस्पियन सागर"
+          "आयर झील"
         ],
-        "explanation": "मृत सागर जॉर्डन रिफ्ट घाटी में जॉर्डन तथा इज़राइल–वेस्ट बैंक क्षेत्र के बीच स्थित अत्यधिक लवणीय झील है।"
+        "explanation": "यह जॉर्डन और इज़राइल के बीच समुद्र तल से 430 मीटर से अधिक नीचे है।"
       },
       "pa": {
-        "stem": "ਜਾਰਡਨ ਰਿਫਟ ਘਾਟੀ ਵਿੱਚ ਸਥਿਤ ਬਹੁਤ ਖਾਰੀ ਝੀਲ ਕਿਹੜੀ ਹੈ?",
+        "stem": "ਧਰਤੀ ਦੇ ਥਲ ਹਿੱਸੇ ਦੀ ਸਭ ਤੋਂ ਨੀਵੀਂ ਥਾਂ ਕਿਹੜੀ ਝੀਲ ਦਾ ਕੰਢਾ ਹੈ?",
         "options": [
-          "ਵਿਕਟੋਰੀਆ",
-          "ਓਨਟਾਰੀਓ",
+          "ਕੈਸਪੀਅਨ ਸਾਗਰ",
+          "ਅਰਾਲ ਸਾਗਰ",
           "ਮ੍ਰਿਤ ਸਾਗਰ",
-          "ਕੈਸਪੀਅਨ ਸਾਗਰ"
+          "ਆਇਰ ਝੀਲ"
         ],
-        "explanation": "ਮ੍ਰਿਤ ਸਾਗਰ ਜਾਰਡਨ ਰਿਫਟ ਘਾਟੀ ਵਿੱਚ ਜਾਰਡਨ ਅਤੇ ਇਜ਼ਰਾਈਲ–ਵੈਸਟ ਬੈਂਕ ਖੇਤਰ ਵਿਚਕਾਰ ਬਹੁਤ ਖਾਰੀ ਝੀਲ ਹੈ।"
+        "explanation": "ਇਹ ਜਾਰਡਨ ਅਤੇ ਇਜ਼ਰਾਈਲ ਵਿਚਕਾਰ ਸਮੁੰਦਰ ਤਲ ਤੋਂ 430 ਮੀਟਰ ਤੋਂ ਵੱਧ ਨੀਵੀਂ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP020-Q008",
     "cpId": "WGE-001-CP020",
-    "objective": "aral-shrinkage",
+    "objective": "aral-sea-rivers",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-020C"
@@ -306,41 +306,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which inland sea shrank sharply after water was diverted from its feeder rivers for irrigation?",
+        "stem": "The Aral Sea shrank because water was taken for irrigation from which two rivers?",
         "options": [
-          "Baikal",
-          "Aral",
-          "Chad",
-          "Caspian"
+          "Tigris and Euphrates",
+          "Amu Darya and Syr Darya",
+          "Ob and Lena",
+          "Volga and Ural"
         ],
-        "explanation": "Diversions from the Amu Darya and Syr Darya for irrigation caused major shrinkage of the Aral Sea."
+        "explanation": "Most of this water was used for cotton fields."
       },
       "hi": {
-        "stem": "सहायक नदियों का पानी सिंचाई के लिए मोड़ने के बाद किस अंतर्देशीय सागर का विस्तार बहुत घट गया?",
+        "stem": "किन दो नदियों का जल सिंचाई के लिए लेने से अरल सागर सिकुड़ गया?",
         "options": [
-          "बैकाल",
-          "अराल सागर",
-          "चाड झील",
-          "कैस्पियन सागर"
+          "टिगरिस और यूफ्रेट्स",
+          "आमू दरिया और सीर दरिया",
+          "ओब और लेना",
+          "वोल्गा और यूराल"
         ],
-        "explanation": "अमू दरिया और सिर दरिया का पानी सिंचाई के लिए मोड़ने से अराल सागर बहुत सिकुड़ा।"
+        "explanation": "इस जल का अधिकांश भाग कपास के खेतों में लगाया गया।"
       },
       "pa": {
-        "stem": "ਸਹਾਇਕ ਦਰਿਆਵਾਂ ਦਾ ਪਾਣੀ ਸਿੰਚਾਈ ਲਈ ਮੋੜਨ ਤੋਂ ਬਾਅਦ ਕਿਹੜਾ ਅੰਦਰੂਨੀ ਸਾਗਰ ਬਹੁਤ ਸੁੱਕ ਗਿਆ?",
+        "stem": "ਕਿਹੜੇ ਦੋ ਦਰਿਆਵਾਂ ਦਾ ਪਾਣੀ ਸਿੰਜਾਈ ਲਈ ਲੈਣ ਕਾਰਨ ਅਰਾਲ ਸਾਗਰ ਸੁੰਗੜ ਗਿਆ?",
         "options": [
-          "ਬੈਕਾਲ",
-          "ਅਰਾਲ ਸਾਗਰ",
-          "ਚਾਡ ਝੀਲ",
-          "ਕੈਸਪੀਅਨ ਸਾਗਰ"
+          "ਟਿਗਰਿਸ ਅਤੇ ਯੂਫਰੇਟਸ",
+          "ਅਮੂ ਦਰਿਆ ਅਤੇ ਸੀਰ ਦਰਿਆ",
+          "ਓਬ ਅਤੇ ਲੀਨਾ",
+          "ਵੋਲਗਾ ਅਤੇ ਯੂਰਾਲ"
         ],
-        "explanation": "ਅਮੂ ਦਰਿਆ ਅਤੇ ਸਿਰ ਦਰਿਆ ਦਾ ਪਾਣੀ ਸਿੰਚਾਈ ਲਈ ਮੋੜਨ ਕਾਰਨ ਅਰਾਲ ਸਾਗਰ ਬਹੁਤ ਸੁੱਕਿਆ।"
+        "explanation": "ਇਹ ਪਾਣੀ ਜ਼ਿਆਦਾਤਰ ਕਪਾਹ ਦੇ ਖੇਤਾਂ ਨੂੰ ਲਾਇਆ ਗਿਆ।"
       }
     }
   },
   {
     "id": "WGE-001-CP020-Q009",
     "cpId": "WGE-001-CP020",
-    "objective": "lake-chad-sahel",
+    "objective": "highest-waterfall",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-020B"
@@ -348,34 +348,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which lake lies in the Sahel south of the Sahara?",
+        "stem": "Which is the highest waterfall in the world?",
         "options": [
-          "Chad",
-          "Aral",
-          "Victoria",
-          "Tanganyika"
+          "Angel Falls",
+          "Niagara Falls",
+          "Victoria Falls",
+          "Iguazu Falls"
         ],
-        "explanation": "Lake Chad lies in the Sahel and is shared by the basin countries Chad, Nigeria, Niger and Cameroon; its area varies greatly."
+        "explanation": "It is in Venezuela and is about 979 m high."
       },
       "hi": {
-        "stem": "कौन-सी झील सहारा के दक्षिण में साहेल क्षेत्र में स्थित है?",
+        "stem": "विश्व का सबसे ऊँचा जलप्रपात कौन-सा है?",
         "options": [
-          "चाड झील",
-          "अराल सागर",
-          "विक्टोरिया",
-          "टांगान्यिका"
+          "एंजेल जलप्रपात",
+          "नियाग्रा जलप्रपात",
+          "विक्टोरिया जलप्रपात",
+          "इगुआज़ू जलप्रपात"
         ],
-        "explanation": "चाड झील साहेल में है और चाड, नाइजीरिया, नाइजर तथा कैमरून के बेसिन देशों से जुड़ी है; इसका क्षेत्रफल बहुत बदलता है।"
+        "explanation": "यह वेनेज़ुएला में है और लगभग 979 मीटर ऊँचा है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਝੀਲ ਸਹਾਰਾ ਦੇ ਦੱਖਣ ਵਿੱਚ ਸਾਹੇਲ ਖੇਤਰ ਵਿੱਚ ਸਥਿਤ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਉੱਚਾ ਝਰਨਾ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਚਾਡ ਝੀਲ",
-          "ਅਰਾਲ ਸਾਗਰ",
-          "ਵਿਕਟੋਰੀਆ",
-          "ਟਾਂਗਾਨੀਕਾ"
+          "ਐਂਜਲ ਝਰਨਾ",
+          "ਨਿਆਗਰਾ ਝਰਨਾ",
+          "ਵਿਕਟੋਰੀਆ ਝਰਨਾ",
+          "ਇਗੁਆਜ਼ੂ ਝਰਨਾ"
         ],
-        "explanation": "ਚਾਡ ਝੀਲ ਸਾਹੇਲ ਵਿੱਚ ਹੈ ਅਤੇ ਚਾਡ, ਨਾਈਜੀਰੀਆ, ਨਾਈਜਰ ਤੇ ਕੈਮਰੂਨ ਦੇ ਬੇਸਿਨ ਦੇਸ਼ਾਂ ਨਾਲ ਜੁੜੀ ਹੈ; ਇਸਦਾ ਖੇਤਰਫਲ ਕਾਫ਼ੀ ਬਦਲਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਵੈਨੇਜ਼ੁਏਲਾ ਵਿੱਚ ਹੈ ਅਤੇ ਲਗਭਗ 979 ਮੀਟਰ ਉੱਚਾ ਹੈ।"
       }
     }
   },
@@ -390,34 +390,34 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which waterfall lies on the Zambezi River?",
+        "stem": "The Victoria Falls are on which river?",
         "options": [
-          "Niagara",
-          "Iguazu",
-          "Angel",
-          "Victoria"
+          "Nile",
+          "Congo",
+          "Orange",
+          "Zambezi"
         ],
-        "explanation": "Victoria Falls lies on the Zambezi River where the river forms part of the boundary between Zambia and Zimbabwe. The river drops into a narrow gorge at the falls."
+        "explanation": "They lie on the border of Zambia and Zimbabwe."
       },
       "hi": {
-        "stem": "ज़ाम्बेज़ी नदी पर कौन-सा जलप्रपात स्थित है?",
+        "stem": "विक्टोरिया जलप्रपात किस नदी पर है?",
         "options": [
-          "नियाग्रा",
-          "इगुआज़ू",
-          "एंजेल",
-          "विक्टोरिया"
+          "नील",
+          "कांगो",
+          "ऑरेंज",
+          "ज़ाम्बेज़ी"
         ],
-        "explanation": "विक्टोरिया जलप्रपात ज़ाम्बेज़ी नदी पर स्थित है, जहाँ नदी ज़ाम्बिया और ज़िम्बाब्वे की सीमा का हिस्सा बनाती है। यहाँ नदी एक संकरी घाटी में गिरती है।"
+        "explanation": "यह ज़ाम्बिया और ज़िम्बाब्वे की सीमा पर है।"
       },
       "pa": {
-        "stem": "ਜ਼ਾਮਬੇਜ਼ੀ ਦਰਿਆ ਉੱਤੇ ਕਿਹੜਾ ਜਲਪ੍ਰਪਾਤ ਸਥਿਤ ਹੈ?",
+        "stem": "ਵਿਕਟੋਰੀਆ ਝਰਨਾ ਕਿਹੜੇ ਦਰਿਆ ਉੱਤੇ ਹੈ?",
         "options": [
-          "ਨਿਆਗਰਾ",
-          "ਇਗੁਆਜ਼ੂ",
-          "ਐਂਜਲ",
-          "ਵਿਕਟੋਰੀਆ"
+          "ਨੀਲ",
+          "ਕਾਂਗੋ",
+          "ਔਰੇਂਜ",
+          "ਜ਼ਾਮਬੇਜ਼ੀ"
         ],
-        "explanation": "ਵਿਕਟੋਰੀਆ ਝਰਨਾ ਜ਼ਾਮਬੇਜ਼ੀ ਦਰਿਆ ਉੱਤੇ ਸਥਿਤ ਹੈ, ਜਿੱਥੇ ਦਰਿਆ ਜ਼ਾਮਬੀਆ ਅਤੇ ਜ਼ਿੰਬਾਬਵੇ ਦੀ ਸਰਹੱਦ ਦਾ ਹਿੱਸਾ ਬਣਦਾ ਹੈ। ਇੱਥੇ ਦਰਿਆ ਇੱਕ ਤੰਗ ਘਾਟੀ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਜ਼ੈਂਬੀਆ ਅਤੇ ਜ਼ਿੰਬਾਬਵੇ ਦੀ ਸਰਹੱਦ ਉੱਤੇ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -425,7 +425,7 @@
   {
     "id": "WGE-001-CP020-Q011",
     "cpId": "WGE-001-CP020",
-    "objective": "iguazu-border",
+    "objective": "iguazu-countries",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-020E"
@@ -433,34 +433,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which waterfall forms a major waterfall system on the Argentina–Brazil border?",
+        "stem": "The Iguazu Falls lie on the border of which two countries?",
         "options": [
-          "Angel",
-          "Zambezi",
-          "Iguazu",
-          "Niagara"
+          "Peru and Chile",
+          "Colombia and Ecuador",
+          "Argentina and Brazil",
+          "Bolivia and Peru"
         ],
-        "explanation": "Iguazu Falls form a large waterfall system on the Iguazu River along the Argentina–Brazil border. The river divides into many channels before dropping over a broad series of falls."
+        "explanation": "They are made up of more than 200 separate falls."
       },
       "hi": {
-        "stem": "कौन-सा जलप्रपात अर्जेंटीना–ब्राज़ील सीमा पर प्रमुख जलप्रपात-तंत्र बनाता है?",
+        "stem": "इगुआज़ू जलप्रपात किन दो देशों की सीमा पर है?",
         "options": [
-          "एंजेल",
-          "ज़ाम्बेज़ी",
-          "इगुआज़ू",
-          "नियाग्रा"
+          "पेरू और चिली",
+          "कोलंबिया और इक्वाडोर",
+          "अर्जेंटीना और ब्राज़ील",
+          "बोलीविया और पेरू"
         ],
-        "explanation": "इगुआज़ू जलप्रपात इगुआज़ू नदी पर अर्जेंटीना–ब्राज़ील सीमा के साथ एक विशाल जलप्रपात तंत्र बनाता है। नदी कई धाराओं में बँटकर अनेक प्रपातों से नीचे गिरती है।"
+        "explanation": "यह 200 से अधिक अलग-अलग प्रपातों से मिलकर बना है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਜਲ-ਪ੍ਰਪਾਤ ਅਰਜਨਟੀਨਾ–ਬ੍ਰਾਜ਼ੀਲ ਸਰਹੱਦ ਉੱਤੇ ਵੱਡਾ ਜਲ-ਪ੍ਰਪਾਤ ਤੰਤਰ ਬਣਾਉਂਦਾ ਹੈ?",
+        "stem": "ਇਗੁਆਜ਼ੂ ਝਰਨਾ ਕਿਹੜੇ ਦੋ ਦੇਸ਼ਾਂ ਦੀ ਸਰਹੱਦ ਉੱਤੇ ਹੈ?",
         "options": [
-          "ਐਂਜਲ",
-          "ਜ਼ਾਮਬੇਜ਼ੀ",
-          "ਇਗੁਆਜ਼ੂ",
-          "ਨਿਆਗਰਾ"
+          "ਪੇਰੂ ਅਤੇ ਚਿਲੀ",
+          "ਕੋਲੰਬੀਆ ਅਤੇ ਇਕਵਾਡੋਰ",
+          "ਅਰਜਨਟੀਨਾ ਅਤੇ ਬ੍ਰਾਜ਼ੀਲ",
+          "ਬੋਲੀਵੀਆ ਅਤੇ ਪੇਰੂ"
         ],
-        "explanation": "ਇਗੁਆਜ਼ੂ ਝਰਨੇ ਇਗੁਆਜ਼ੂ ਦਰਿਆ ਉੱਤੇ ਅਰਜਨਟੀਨਾ–ਬ੍ਰਾਜ਼ੀਲ ਸਰਹੱਦ ਨਾਲ ਇੱਕ ਵੱਡਾ ਝਰਨਾ ਤੰਤਰ ਬਣਾਉਂਦੇ ਹਨ। ਦਰਿਆ ਕਈ ਧਾਰਾਵਾਂ ਵਿੱਚ ਵੰਡ ਕੇ ਅਨੇਕ ਝਰਨਿਆਂ ਤੋਂ ਹੇਠਾਂ ਡਿੱਗਦਾ ਹੈ।"
+        "explanation": "ਇਹ 200 ਤੋਂ ਵੱਧ ਵੱਖ-ਵੱਖ ਝਰਨਿਆਂ ਨਾਲ ਮਿਲ ਕੇ ਬਣਿਆ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -468,7 +468,7 @@
   {
     "id": "WGE-001-CP020-Q012",
     "cpId": "WGE-001-CP020",
-    "objective": "angel-falls-country",
+    "objective": "niagara-countries",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-020F"
@@ -476,34 +476,34 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which waterfall descends from Auyán-tepui in Venezuela’s Canaima National Park?",
+        "stem": "The Niagara Falls lie on the border of which two countries?",
         "options": [
-          "Zambezi",
-          "Angel",
-          "Niagara",
-          "Iguazu"
+          "USA and Mexico",
+          "USA and Canada",
+          "Norway and Sweden",
+          "Spain and France"
         ],
-        "explanation": "Angel Falls descends from Auyán-tepui, a flat-topped highland in Venezuela’s Canaima National Park. The fall is therefore associated with the distinctive tepui landscape of the Guiana Highlands."
+        "explanation": "They lie between Lake Erie and Lake Ontario."
       },
       "hi": {
-        "stem": "वेनेज़ुएला के कनैमा राष्ट्रीय उद्यान में औयान-टेपुई से कौन-सा जलप्रपात गिरता है?",
+        "stem": "नियाग्रा जलप्रपात किन दो देशों की सीमा पर है?",
         "options": [
-          "ज़ाम्बेज़ी",
-          "एंजेल",
-          "नियाग्रा",
-          "इगुआज़ू"
+          "अमेरिका और मेक्सिको",
+          "अमेरिका और कनाडा",
+          "नॉर्वे और स्वीडन",
+          "स्पेन और फ्रांस"
         ],
-        "explanation": "एंजेल जलप्रपात वेनेज़ुएला के कनाइमा राष्ट्रीय उद्यान में स्थित समतल-शीर्ष आयान-तेपुई से गिरता है। इसलिए यह गयाना उच्चभूमि के विशिष्ट तेपुई स्थलरूप से जुड़ा है।"
+        "explanation": "यह ईरी झील और ओंटारियो झील के बीच है।"
       },
       "pa": {
-        "stem": "ਵੈਨੇਜ਼ੂਏਲਾ ਦੇ ਕਨਾਇਮਾ ਰਾਸ਼ਟਰੀ ਪਾਰਕ ਵਿੱਚ ਔਯਾਨ-ਟੇਪੁਈ ਤੋਂ ਕਿਹੜਾ ਜਲਪ੍ਰਪਾਤ ਡਿੱਗਦਾ ਹੈ?",
+        "stem": "ਨਿਆਗਰਾ ਝਰਨਾ ਕਿਹੜੇ ਦੋ ਦੇਸ਼ਾਂ ਦੀ ਸਰਹੱਦ ਉੱਤੇ ਹੈ?",
         "options": [
-          "ਜ਼ਾਮਬੇਜ਼ੀ",
-          "ਐਂਜਲ",
-          "ਨਿਆਗਰਾ",
-          "ਇਗੁਆਜ਼ੂ"
+          "ਅਮਰੀਕਾ ਅਤੇ ਮੈਕਸੀਕੋ",
+          "ਅਮਰੀਕਾ ਅਤੇ ਕੈਨੇਡਾ",
+          "ਨਾਰਵੇ ਅਤੇ ਸਵੀਡਨ",
+          "ਸਪੇਨ ਅਤੇ ਫ਼ਰਾਂਸ"
         ],
-        "explanation": "ਐਂਜਲ ਝਰਨਾ ਵੇਨੇਜ਼ੂਏਲਾ ਦੇ ਕਨਾਈਮਾ ਰਾਸ਼ਟਰੀ ਉਦਿਆਨ ਵਿੱਚ ਸਥਿਤ ਸਮਤਲ-ਚੋਟੀ ਵਾਲੇ ਆਯਾਨ-ਤੇਪੁਈ ਤੋਂ ਡਿੱਗਦਾ ਹੈ। ਇਸ ਲਈ ਇਹ ਗੁਆਇਨਾ ਉੱਚਭੂਮੀ ਦੇ ਵਿਸ਼ੇਸ਼ ਤੇਪੁਈ ਭੂ-ਰੂਪ ਨਾਲ ਜੁੜਿਆ ਹੈ।"
+        "explanation": "ਇਹ ਈਰੀ ਝੀਲ ਅਤੇ ਓਨਟਾਰੀਓ ਝੀਲ ਵਿਚਕਾਰ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -511,7 +511,7 @@
   {
     "id": "WGE-001-CP020-Q013",
     "cpId": "WGE-001-CP020",
-    "objective": "erie-shallowest",
+    "objective": "largest-artificial-lake",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-020A"
@@ -519,41 +519,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which lake is the shallowest of the five Great Lakes?",
+        "stem": "Lake Volta, one of the largest man-made lakes in the world, is in which country?",
         "options": [
-          "Erie",
-          "Superior",
-          "Huron",
-          "Ontario"
+          "Ghana",
+          "Egypt",
+          "Kenya",
+          "Nigeria"
         ],
-        "explanation": "Lake Erie is the shallowest Great Lake, which makes it especially sensitive to temperature and water-quality changes."
+        "explanation": "It was formed by the Akosombo Dam on the Volta River."
       },
       "hi": {
-        "stem": "कौन-सी झील पाँच महान झीलों में सबसे उथली है?",
+        "stem": "विश्व की सबसे बड़ी कृत्रिम झीलों में से एक, वोल्टा झील, किस देश में है?",
         "options": [
-          "ईरी",
-          "सुपीरियर",
-          "ह्यूरॉन",
-          "ओंटारियो"
+          "घाना",
+          "मिस्र",
+          "केन्या",
+          "नाइजीरिया"
         ],
-        "explanation": "ईरी महान झीलों में सबसे उथली है, इसलिए तापमान और जल-गुणवत्ता में बदलाव का उस पर तेज़ असर पड़ता है।"
+        "explanation": "यह वोल्टा नदी पर बने अकोसोम्बो बाँध से बनी है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਝੀਲ ਪੰਜ ਮਹਾਨ ਝੀਲਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਘੱਟ ਡੂੰਘੀ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੀਆਂ ਸਭ ਤੋਂ ਵੱਡੀਆਂ ਬਣਾਉਟੀ ਝੀਲਾਂ ਵਿੱਚੋਂ ਇੱਕ, ਵੋਲਟਾ ਝੀਲ, ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਈਰੀ",
-          "ਸੁਪੀਰੀਅਰ",
-          "ਹਿਊਰੋਨ",
-          "ਓਨਟਾਰੀਓ"
+          "ਘਾਨਾ",
+          "ਮਿਸਰ",
+          "ਕੀਨੀਆ",
+          "ਨਾਈਜੀਰੀਆ"
         ],
-        "explanation": "ਈਰੀ ਮਹਾਨ ਝੀਲਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਘੱਟ ਡੂੰਘੀ ਹੈ, ਇਸ ਲਈ ਤਾਪਮਾਨ ਅਤੇ ਪਾਣੀ ਦੀ ਗੁਣਵੱਤਾ ਦੇ ਬਦਲਾਅ ਦਾ ਇਸ ’ਤੇ ਜਲਦੀ ਅਸਰ ਪੈਂਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਵੋਲਟਾ ਦਰਿਆ ਉੱਤੇ ਬਣੇ ਅਕੋਸੋਂਬੋ ਡੈਮ ਨਾਲ ਬਣੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP020-Q014",
     "cpId": "WGE-001-CP020",
-    "objective": "niagara-between-lakes",
+    "objective": "great-lakes-us-only",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-020A"
@@ -561,41 +561,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which waterfall is on the river that connects Lakes Erie and Ontario?",
+        "stem": "Which of the Great Lakes lies entirely in the USA?",
         "options": [
-          "Angel",
-          "Iguazu",
-          "Victoria",
-          "Niagara"
+          "Lake Erie",
+          "Lake Huron",
+          "Lake Superior",
+          "Lake Michigan"
         ],
-        "explanation": "The Niagara River carries water from Lake Erie toward Lake Ontario and forms Niagara Falls along its course."
+        "explanation": "The USA and Canada share the other four lakes."
       },
       "hi": {
-        "stem": "कौन-सा जलप्रपात उस नदी पर है जो ईरी और ओंटारियो झीलों को जोड़ती है?",
+        "stem": "ग्रेट लेक्स में से कौन-सी झील पूरी तरह अमेरिका में है?",
         "options": [
-          "एंजेल",
-          "इगुआज़ू",
-          "विक्टोरिया",
-          "नियाग्रा"
+          "ईरी झील",
+          "ह्यूरॉन झील",
+          "सुपीरियर झील",
+          "मिशिगन झील"
         ],
-        "explanation": "नियाग्रा नदी ईरी से ओंटारियो की ओर बहती है और इसके मार्ग में नियाग्रा जलप्रपात बनता है।"
+        "explanation": "शेष चार झीलें अमेरिका और कनाडा की साझी हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਜਲ-ਪ੍ਰਪਾਤ ਉਸ ਦਰਿਆ ਉੱਤੇ ਹੈ ਜੋ ਈਰੀ ਅਤੇ ਓਨਟਾਰੀਓ ਝੀਲਾਂ ਨੂੰ ਜੋੜਦਾ ਹੈ?",
+        "stem": "ਗ੍ਰੇਟ ਲੇਕਸ ਵਿੱਚੋਂ ਕਿਹੜੀ ਝੀਲ ਪੂਰੀ ਤਰ੍ਹਾਂ ਅਮਰੀਕਾ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਐਂਜਲ",
-          "ਇਗੁਆਜ਼ੂ",
-          "ਵਿਕਟੋਰੀਆ",
-          "ਨਿਆਗਰਾ"
+          "ਈਰੀ ਝੀਲ",
+          "ਹਿਊਰੋਨ ਝੀਲ",
+          "ਸੁਪੀਰੀਅਰ ਝੀਲ",
+          "ਮਿਸ਼ੀਗਨ ਝੀਲ"
         ],
-        "explanation": "ਨਿਆਗਰਾ ਦਰਿਆ ਈਰੀ ਤੋਂ ਓਨਟਾਰੀਓ ਵੱਲ ਵਗਦਾ ਹੈ ਅਤੇ ਇਸਦੇ ਰਾਹ ਵਿੱਚ ਨਿਆਗਰਾ ਜਲ-ਪ੍ਰਪਾਤ ਬਣਦਾ ਹੈ।"
+        "explanation": "ਬਾਕੀ ਚਾਰ ਝੀਲਾਂ ਅਮਰੀਕਾ ਅਤੇ ਕੈਨੇਡਾ ਦੀਆਂ ਸਾਂਝੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP020-Q015",
     "cpId": "WGE-001-CP020",
-    "objective": "victoria-white-nile-source",
+    "objective": "great-lakes-size-order",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-020B"
@@ -603,41 +603,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which lake is the best-known source of the White Nile?",
+        "stem": "Which is the correct order of these Great Lakes from the largest to the smallest in area?",
         "options": [
-          "Chad",
-          "Baikal",
-          "Victoria",
-          "Tanganyika"
+          "Huron → Superior → Erie → Michigan",
+          "Michigan → Superior → Huron → Erie",
+          "Superior → Huron → Michigan → Erie",
+          "Superior → Erie → Huron → Michigan"
         ],
-        "explanation": "The White Nile’s best-known source is Lake Victoria, though the full headwater system extends farther south."
+        "explanation": "The fifth lake, Ontario, is smaller than all four."
       },
       "hi": {
-        "stem": "श्वेत नील का प्रसिद्ध स्रोत कौन-सी झील है?",
+        "stem": "क्षेत्रफल में सबसे बड़ी से सबसे छोटी तक इन ग्रेट लेक्स का सही क्रम कौन-सा है?",
         "options": [
-          "चाड झील",
-          "बैकाल",
-          "विक्टोरिया",
-          "टांगान्यिका"
+          "ह्यूरॉन → सुपीरियर → ईरी → मिशिगन",
+          "मिशिगन → सुपीरियर → ह्यूरॉन → ईरी",
+          "सुपीरियर → ह्यूरॉन → मिशिगन → ईरी",
+          "सुपीरियर → ईरी → ह्यूरॉन → मिशिगन"
         ],
-        "explanation": "श्वेत नील का प्रसिद्ध प्रमुख स्रोत विक्टोरिया झील है, हालाँकि इसकी पूरी उद्गम-प्रणाली और दक्षिण तक जाती है।"
+        "explanation": "पाँचवीं झील ओंटारियो इन चारों से छोटी है।"
       },
       "pa": {
-        "stem": "ਚਿੱਟੀ ਨੀਲ ਦਾ ਪ੍ਰਸਿੱਧ ਸਰੋਤ ਕਿਹੜੀ ਝੀਲ ਹੈ?",
+        "stem": "ਖੇਤਰਫਲ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਡੀ ਤੋਂ ਸਭ ਤੋਂ ਛੋਟੀ ਤੱਕ ਇਹਨਾਂ ਗ੍ਰੇਟ ਲੇਕਸ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਚਾਡ ਝੀਲ",
-          "ਬੈਕਾਲ",
-          "ਵਿਕਟੋਰੀਆ",
-          "ਟਾਂਗਾਨੀਕਾ"
+          "ਹਿਊਰੋਨ → ਸੁਪੀਰੀਅਰ → ਈਰੀ → ਮਿਸ਼ੀਗਨ",
+          "ਮਿਸ਼ੀਗਨ → ਸੁਪੀਰੀਅਰ → ਹਿਊਰੋਨ → ਈਰੀ",
+          "ਸੁਪੀਰੀਅਰ → ਹਿਊਰੋਨ → ਮਿਸ਼ੀਗਨ → ਈਰੀ",
+          "ਸੁਪੀਰੀਅਰ → ਈਰੀ → ਹਿਊਰੋਨ → ਮਿਸ਼ੀਗਨ"
         ],
-        "explanation": "ਚਿੱਟੀ ਨੀਲ ਦਾ ਪ੍ਰਸਿੱਧ ਮੁੱਖ ਸਰੋਤ ਵਿਕਟੋਰੀਆ ਝੀਲ ਹੈ, ਹਾਲਾਂਕਿ ਇਸਦੀ ਪੂਰੀ ਸਰੋਤ-ਪ੍ਰਣਾਲੀ ਹੋਰ ਦੱਖਣ ਤੱਕ ਫੈਲਦੀ ਹੈ।"
+        "explanation": "ਪੰਜਵੀਂ ਝੀਲ ਓਨਟਾਰੀਓ ਇਹਨਾਂ ਚਾਰਾਂ ਤੋਂ ਛੋਟੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP020-Q016",
     "cpId": "WGE-001-CP020",
-    "objective": "caspian-saline-inland",
+    "objective": "caspian-lake-reason",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-020B"
@@ -645,41 +645,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which inland water body is saline and has no natural connection to the world ocean?",
+        "stem": "Assertion (A): The Caspian Sea is regarded as a lake.\nReason (R): It is surrounded by land on all sides and has no natural link with any ocean.",
         "options": [
-          "Victoria",
-          "Caspian",
-          "Baikal",
-          "Superior"
+          "Both A and R are true, but R does not explain A",
+          "Both A and R are true, and R explains A",
+          "A is true, but R is false",
+          "A is false, but R is true"
         ],
-        "explanation": "The Caspian is a saline, endorheic inland sea; Lake Baikal and the Great Lakes are freshwater systems."
+        "explanation": "Its water is salty, but less salty than ocean water."
       },
       "hi": {
-        "stem": "कौन-सा अंतर्देशीय जलक्षेत्र खारा है और जिसका विश्व-महासागर से प्राकृतिक जुड़ाव नहीं है?",
+        "stem": "अभिकथन (A): कैस्पियन सागर को झील माना जाता है।\nकारण (R): यह चारों ओर से स्थल से घिरा है और इसका किसी महासागर से प्राकृतिक संबंध नहीं है।",
         "options": [
-          "विक्टोरिया",
-          "कैस्पियन सागर",
-          "बैकाल",
-          "सुपीरियर"
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+          "A सही है, पर R ग़लत है",
+          "A ग़लत है, पर R सही है"
         ],
-        "explanation": "कैस्पियन खारा अंतःप्रवाही अंतर्देशीय सागर है; बैकाल और महान झीलें मीठे पानी की प्रणालियाँ हैं।"
+        "explanation": "इसका जल खारा है, पर महासागर के जल से कम खारा है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਅੰਦਰੂਨੀ ਜਲ-ਖੇਤਰ ਖਾਰਾ ਹੈ ਅਤੇ ਜਿਸਦਾ ਵਿਸ਼ਵ ਮਹਾਂਸਾਗਰ ਨਾਲ ਕੁਦਰਤੀ ਜੋੜ ਨਹੀਂ ਹੈ?",
+        "stem": "ਕਥਨ (A): ਕੈਸਪੀਅਨ ਸਾਗਰ ਨੂੰ ਝੀਲ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।\nਕਾਰਨ (R): ਇਹ ਚਾਰੇ ਪਾਸਿਓਂ ਧਰਤੀ ਨਾਲ ਘਿਰਿਆ ਹੈ ਅਤੇ ਕਿਸੇ ਮਹਾਂਸਾਗਰ ਨਾਲ ਕੁਦਰਤੀ ਤੌਰ ’ਤੇ ਨਹੀਂ ਜੁੜਿਆ।",
         "options": [
-          "ਵਿਕਟੋਰੀਆ",
-          "ਕੈਸਪੀਅਨ ਸਾਗਰ",
-          "ਬੈਕਾਲ",
-          "ਸੁਪੀਰੀਅਰ"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
         ],
-        "explanation": "ਕੈਸਪੀਅਨ ਖਾਰਾ, ਅੰਦਰੂਨੀ ਨਿਕਾਸ ਵਾਲਾ ਜਲ-ਖੇਤਰ ਹੈ; ਬੈਕਾਲ ਅਤੇ ਮਹਾਨ ਝੀਲਾਂ ਮਿੱਠੇ ਪਾਣੀ ਦੀਆਂ ਪ੍ਰਣਾਲੀਆਂ ਹਨ।"
+        "explanation": "ਇਸ ਦਾ ਪਾਣੀ ਖਾਰਾ ਹੈ, ਪਰ ਮਹਾਂਸਾਗਰ ਦੇ ਪਾਣੀ ਨਾਲੋਂ ਘੱਟ ਖਾਰਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP020-Q017",
     "cpId": "WGE-001-CP020",
-    "objective": "great-lakes-outlet",
+    "objective": "mosi-oa-tunya",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-020A"
@@ -687,41 +687,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which lake drains eastward through the St Lawrence River system?",
+        "stem": "Which waterfall is locally called 'Mosi-oa-Tunya', meaning 'the smoke that thunders'?",
         "options": [
-          "Ontario",
-          "Michigan",
-          "Superior",
-          "Huron"
+          "Victoria Falls",
+          "Angel Falls",
+          "Niagara Falls",
+          "Kaieteur Falls"
         ],
-        "explanation": "Lake Ontario is the downstream Great Lake; its outlet continues through the St Lawrence River toward the Atlantic."
+        "explanation": "The spray rising from the falls can be seen from many kilometres away."
       },
       "hi": {
-        "stem": "कौन-सी झील सेंट लॉरेंस नदी-तंत्र से होकर पूर्व की ओर निकलती है?",
+        "stem": "किस जलप्रपात का स्थानीय नाम 'मोसी-ओआ-तुन्या' है, जिसका अर्थ 'गरजता धुआँ' है?",
         "options": [
-          "ओंटारियो",
-          "मिशिगन",
-          "सुपीरियर",
-          "ह्यूरॉन"
+          "विक्टोरिया जलप्रपात",
+          "एंजेल जलप्रपात",
+          "नियाग्रा जलप्रपात",
+          "काइटूर जलप्रपात"
         ],
-        "explanation": "ओंटारियो सबसे नीचे की महान झील है; इसका निकास सेंट लॉरेंस नदी से अटलांटिक की ओर जाता है।"
+        "explanation": "प्रपात से उठती फुहार कई किलोमीटर दूर से दिखाई देती है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਝੀਲ ਸੇਂਟ ਲਾਰੈਂਸ ਦਰਿਆਈ ਤੰਤਰ ਰਾਹੀਂ ਪੂਰਬ ਵੱਲ ਨਿਕਲਦੀ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਝਰਨੇ ਦਾ ਸਥਾਨਕ ਨਾਂ 'ਮੋਸੀ-ਓਆ-ਤੁਨਿਆ' ਹੈ, ਜਿਸ ਦਾ ਅਰਥ 'ਗਰਜਦਾ ਧੂੰਆਂ' ਹੈ?",
         "options": [
-          "ਓਨਟਾਰੀਓ",
-          "ਮਿਸ਼ੀਗਨ",
-          "ਸੁਪੀਰੀਅਰ",
-          "ਹਿਊਰੋਨ"
+          "ਵਿਕਟੋਰੀਆ ਝਰਨਾ",
+          "ਐਂਜਲ ਝਰਨਾ",
+          "ਨਿਆਗਰਾ ਝਰਨਾ",
+          "ਕਾਇਟੂਰ ਝਰਨਾ"
         ],
-        "explanation": "ਓਨਟਾਰੀਓ ਸਭ ਤੋਂ ਹੇਠਾਂ ਵਾਲੀ ਮਹਾਨ ਝੀਲ ਹੈ; ਇਸਦਾ ਨਿਕਾਸ ਸੇਂਟ ਲਾਰੈਂਸ ਦਰਿਆ ਰਾਹੀਂ ਐਟਲਾਂਟਿਕ ਵੱਲ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਝਰਨੇ ਤੋਂ ਉੱਠਦੀ ਫੁਹਾਰ ਕਈ ਕਿਲੋਮੀਟਰ ਦੂਰੋਂ ਦਿਸਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP020-Q018",
     "cpId": "WGE-001-CP020",
-    "objective": "baikal-rift-origin",
+    "objective": "world-lake-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-020B"
@@ -729,41 +729,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which lake occupies a tectonic rift basin in Siberia?",
+        "stem": "Consider the following statements:\nI. Lake Baikal is in Russia.\nII. Lake Superior is a salt-water lake.\nIII. Lake Titicaca lies high in the Andes.\nHow many of the above statements are correct?",
         "options": [
-          "Caspian",
-          "Erie",
-          "Chad",
-          "Baikal"
+          "Only one",
+          "All three",
+          "None",
+          "Only two"
         ],
-        "explanation": "Lake Baikal occupies a deep continental rift, linking its origin to crustal extension."
+        "explanation": "Statement II is wrong. Lake Superior is a freshwater lake."
       },
       "hi": {
-        "stem": "कौन-सी झील साइबेरिया के विवर्तनिक रिफ्ट बेसिन में स्थित है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. बैकाल झील रूस में है।\nII. सुपीरियर झील खारे जल की झील है।\nIII. टिटिकाका झील एंडीज़ में बहुत ऊँचाई पर है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "कैस्पियन सागर",
-          "ईरी",
-          "चाड झील",
-          "बैकाल"
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं",
+          "केवल दो"
         ],
-        "explanation": "बैकाल झील गहरे महाद्वीपीय रिफ्ट में है; इसका निर्माण भू-पर्पटी के खिंचाव से जुड़ा है।"
+        "explanation": "कथन II गलत है। सुपीरियर मीठे जल की झील है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਝੀਲ ਸਾਈਬੇਰੀਆ ਦੇ ਟੈਕਟੋਨਿਕ ਰਿਫਟ ਬੇਸਿਨ ਵਿੱਚ ਸਥਿਤ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਬੈਕਾਲ ਝੀਲ ਰੂਸ ਵਿੱਚ ਹੈ।\nII. ਸੁਪੀਰੀਅਰ ਝੀਲ ਖਾਰੇ ਪਾਣੀ ਦੀ ਝੀਲ ਹੈ।\nIII. ਟਿਟੀਕਾਕਾ ਝੀਲ ਐਂਡੀਜ਼ ਵਿੱਚ ਬਹੁਤ ਉਚਾਈ ਉੱਤੇ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਕੈਸਪੀਅਨ ਸਾਗਰ",
-          "ਈਰੀ",
-          "ਚਾਡ ਝੀਲ",
-          "ਬੈਕਾਲ"
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ",
+          "ਸਿਰਫ਼ ਦੋ"
         ],
-        "explanation": "ਬੈਕਾਲ ਝੀਲ ਡੂੰਘੇ ਮਹਾਂਦੀਪੀ ਰਿਫਟ ਵਿੱਚ ਹੈ; ਇਸਦੀ ਬਣਤਰ ਭੂ-ਪਟਲ ਦੇ ਖਿੱਚ ਨਾਲ ਜੁੜੀ ਹੈ।"
+        "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਸੁਪੀਰੀਅਰ ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਝੀਲ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP020-Q019",
     "cpId": "WGE-001-CP020",
-    "objective": "victoria-falls-border",
+    "objective": "highest-navigable-lake",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-020D"
@@ -771,34 +771,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which waterfall lies on the border between Zambia and Zimbabwe?",
+        "stem": "Which is known as the highest navigable lake in the world?",
         "options": [
-          "Angel",
-          "Niagara",
-          "Victoria",
-          "Iguazu"
+          "Lake Baikal",
+          "Lake Victoria",
+          "Lake Titicaca",
+          "Dead Sea"
         ],
-        "explanation": "Victoria Falls lies directly on the Zambia–Zimbabwe boundary along the Zambezi River. This border location distinguishes it from Niagara on the United States–Canada border and Iguazu on the Argentina–Brazil border."
+        "explanation": "It lies at a height of about 3,810 m on the border of Peru and Bolivia."
       },
       "hi": {
-        "stem": "कौन-सा जलप्रपात ज़ाम्बिया और ज़िम्बाब्वे की सीमा पर स्थित है?",
+        "stem": "विश्व की सबसे ऊँची नौगम्य झील किसे कहा जाता है?",
         "options": [
-          "एंजेल",
-          "नियाग्रा",
-          "विक्टोरिया",
-          "इगुआज़ू"
+          "बैकाल झील",
+          "विक्टोरिया झील",
+          "टिटिकाका झील",
+          "मृत सागर"
         ],
-        "explanation": "विक्टोरिया जलप्रपात ज़ाम्बेज़ी नदी पर ज़ाम्बिया–ज़िम्बाब्वे सीमा पर स्थित है। यह स्थिति इसे संयुक्त राज्य अमेरिका–कनाडा सीमा के नियाग्रा और अर्जेंटीना–ब्राज़ील सीमा के इगुआज़ू से अलग पहचान देती है।"
+        "explanation": "यह पेरू और बोलीविया की सीमा पर लगभग 3,810 मीटर की ऊँचाई पर है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਜਲ-ਪ੍ਰਪਾਤ ਜ਼ਾਮਬੀਆ ਅਤੇ ਜ਼ਿੰਬਾਬਵੇ ਦੀ ਸਰਹੱਦ ਉੱਤੇ ਸਥਿਤ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਥਾਂ ਵਾਲੀ ਝੀਲ, ਜਿਸ ਵਿੱਚ ਵੱਡੇ ਜਹਾਜ਼ ਚੱਲਦੇ ਹਨ, ਕਿਸ ਨੂੰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
         "options": [
-          "ਐਂਜਲ",
-          "ਨਿਆਗਰਾ",
-          "ਵਿਕਟੋਰੀਆ",
-          "ਇਗੁਆਜ਼ੂ"
+          "ਬੈਕਾਲ ਝੀਲ",
+          "ਵਿਕਟੋਰੀਆ ਝੀਲ",
+          "ਟਿਟੀਕਾਕਾ ਝੀਲ",
+          "ਮ੍ਰਿਤ ਸਾਗਰ"
         ],
-        "explanation": "ਵਿਕਟੋਰੀਆ ਝਰਨਾ ਜ਼ਾਮਬੇਜ਼ੀ ਦਰਿਆ ਉੱਤੇ ਜ਼ਾਮਬੀਆ–ਜ਼ਿੰਬਾਬਵੇ ਸਰਹੱਦ ਉੱਤੇ ਸਥਿਤ ਹੈ। ਇਹ ਸਥਿਤੀ ਇਸ ਨੂੰ ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ–ਕੈਨੇਡਾ ਸਰਹੱਦ ਦੇ ਨਿਆਗਰਾ ਅਤੇ ਅਰਜਨਟੀਨਾ–ਬ੍ਰਾਜ਼ੀਲ ਸਰਹੱਦ ਦੇ ਇਗੁਆਜ਼ੂ ਤੋਂ ਵੱਖ ਪਛਾਣ ਦਿੰਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਪੇਰੂ ਅਤੇ ਬੋਲੀਵੀਆ ਦੀ ਸਰਹੱਦ ਉੱਤੇ ਲਗਭਗ 3,810 ਮੀਟਰ ਦੀ ਉਚਾਈ ਉੱਤੇ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -806,7 +806,7 @@
   {
     "id": "WGE-001-CP020-Q020",
     "cpId": "WGE-001-CP020",
-    "objective": "lake-kind-salinity",
+    "objective": "land-of-thousand-lakes",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-020B"
@@ -814,34 +814,34 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which freshwater lake contrasts with the saline Caspian and Dead Sea?",
+        "stem": "Which country is called the 'Land of a Thousand Lakes'?",
         "options": [
-          "Aral",
-          "Baikal",
-          "Caspian",
-          "DeadSea"
+          "Japan",
+          "Finland",
+          "Egypt",
+          "Spain"
         ],
-        "explanation": "Baikal is a freshwater lake; the Caspian and Dead Sea are inland saline waters."
+        "explanation": "Most of its lakes were made by glaciers during the Ice Age."
       },
       "hi": {
-        "stem": "कैस्पियन और मृत सागर के विपरीत मीठे पानी की झील कौन-सी है?",
+        "stem": "किस देश को 'हज़ार झीलों की भूमि' कहा जाता है?",
         "options": [
-          "अराल सागर",
-          "बैकाल",
-          "कैस्पियन सागर",
-          "मृत सागर"
+          "जापान",
+          "फ़िनलैंड",
+          "मिस्र",
+          "स्पेन"
         ],
-        "explanation": "बैकाल मीठे पानी की झील है; कैस्पियन और मृत सागर अंतर्देशीय खारे जलाशय हैं।"
+        "explanation": "इसकी अधिकांश झीलें हिमयुग में हिमनदों से बनी थीं।"
       },
       "pa": {
-        "stem": "ਖਾਰੇ ਕੈਸਪੀਅਨ ਅਤੇ ਮ੍ਰਿਤ ਸਾਗਰ ਦੇ ਉਲਟ ਮਿੱਠੇ ਪਾਣੀ ਵਾਲੀ ਝੀਲ ਕਿਹੜੀ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਨੂੰ 'ਹਜ਼ਾਰ ਝੀਲਾਂ ਦੀ ਧਰਤੀ' ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
         "options": [
-          "ਅਰਾਲ ਸਾਗਰ",
-          "ਬੈਕਾਲ",
-          "ਕੈਸਪੀਅਨ ਸਾਗਰ",
-          "ਮ੍ਰਿਤ ਸਾਗਰ"
+          "ਜਪਾਨ",
+          "ਫਿਨਲੈਂਡ",
+          "ਮਿਸਰ",
+          "ਸਪੇਨ"
         ],
-        "explanation": "ਬੈਕਾਲ ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਝੀਲ ਹੈ; ਕੈਸਪੀਅਨ ਅਤੇ ਮ੍ਰਿਤ ਸਾਗਰ ਅੰਦਰੂਨੀ ਖਾਰੇ ਜਲ-ਖੇਤਰ ਹਨ।"
+        "explanation": "ਇਸ ਦੀਆਂ ਬਹੁਤੀਆਂ ਝੀਲਾਂ ਬਰਫ਼ ਯੁੱਗ ਵਿੱਚ ਗਲੇਸ਼ੀਅਰਾਂ ਨਾਲ ਬਣੀਆਂ ਸਨ।"
       }
     }
   }

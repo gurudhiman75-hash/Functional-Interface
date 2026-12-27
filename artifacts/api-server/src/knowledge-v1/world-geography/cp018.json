@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP018-Q001",
     "cpId": "WGE-001-CP018",
-    "objective": "andes-west-south-america",
+    "objective": "longest-land-range",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-018A",
@@ -11,127 +11,125 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which major mountain chain runs along the western edge of South America?",
+        "stem": "Which is the longest mountain range on land?",
         "options": [
-          "Appalachians",
+          "Himalayas",
           "Andes",
-          "Alps",
-          "Atlas"
+          "Rocky Mountains",
+          "Alps"
         ],
-        "explanation": "The Andes extend along the western side of South America beside the Pacific coast. They form the continent’s principal mountain backbone."
+        "explanation": "It runs for about 7,000 km along the western side of South America."
       },
       "hi": {
-        "stem": "दक्षिण अमेरिका के पश्चिमी किनारे के साथ कौन-सी प्रमुख पर्वतमाला फैली है?",
+        "stem": "स्थल पर सबसे लंबी पर्वत शृंखला कौन-सी है?",
         "options": [
-          "एपलाचियन",
+          "हिमालय",
           "एंडीज़",
-          "आल्प्स",
-          "एटलस"
+          "रॉकी पर्वत",
+          "आल्प्स"
         ],
-        "explanation": "एंडीज़ दक्षिण अमेरिका के पश्चिमी भाग में प्रशांत तट के पास फैली हैं। वे महाद्वीप की मुख्य पर्वतीय रीढ़ बनाती हैं।"
+        "explanation": "यह दक्षिण अमेरिका के पश्चिमी भाग में लगभग 7,000 कि.मी. तक फैली है।"
       },
       "pa": {
-        "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਪੱਛਮੀ ਕਿਨਾਰੇ ਨਾਲ ਕਿਹੜੀ ਮੁੱਖ ਪਰਬਤ-ਲੜੀ ਫੈਲੀ ਹੋਈ ਹੈ?",
+        "stem": "ਧਰਤੀ ਉੱਤੇ ਸਭ ਤੋਂ ਲੰਮੀ ਪਹਾੜੀ ਲੜੀ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਐਪਲੇਸ਼ੀਅਨ",
+          "ਹਿਮਾਲਿਆ",
           "ਐਂਡੀਜ਼",
-          "ਐਲਪਸ",
-          "ਐਟਲਸ"
+          "ਰੌਕੀ ਪਹਾੜ",
+          "ਐਲਪਸ"
         ],
-        "explanation": "ਐਂਡੀਜ਼ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਪੱਛਮੀ ਪਾਸੇ ਪ੍ਰਸ਼ਾਂਤ ਤਟ ਦੇ ਨਾਲ ਫੈਲੀ ਹੋਈ ਹੈ। ਇਹ ਮਹਾਂਦੀਪ ਦੀ ਮੁੱਖ ਪਰਬਤੀ ਰੀੜ੍ਹ ਬਣਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਪੱਛਮੀ ਪਾਸੇ ਲਗਭਗ 7,000 ਕਿ.ਮੀ. ਤੱਕ ਫੈਲੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q002",
     "cpId": "WGE-001-CP018",
-    "objective": "rockies-north-america",
+    "objective": "everest-border",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-PHY-018A",
-      "WGE-PHY-018F"
+      "WORLDATLAS-SEVEN-SUMMITS"
     ],
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "The Rocky Mountains are a major range of which continent?",
+        "stem": "Mount Everest, the highest peak in the world, lies on the border of which two countries?",
         "options": [
-          "South America",
-          "Europe",
-          "Africa",
-          "North America"
+          "India and Nepal",
+          "Bhutan and China",
+          "India and Pakistan",
+          "Nepal and China"
         ],
-        "explanation": "The Rocky Mountains run through western North America, from Canada into the United States. The Great Plains lie to their east."
+        "explanation": "Its height is 8,848.86 m, as announced jointly by the two countries in 2020."
       },
       "hi": {
-        "stem": "रॉकी पर्वतमाला किस महाद्वीप की प्रमुख पर्वतमाला है?",
+        "stem": "विश्व की सबसे ऊँची चोटी माउंट एवरेस्ट किन दो देशों की सीमा पर है?",
         "options": [
-          "दक्षिण अमेरिका",
-          "यूरोप",
-          "अफ्रीका",
-          "उत्तरी अमेरिका"
+          "भारत और नेपाल",
+          "भूटान और चीन",
+          "भारत और पाकिस्तान",
+          "नेपाल और चीन"
         ],
-        "explanation": "रॉकी पर्वतमाला पश्चिमी उत्तरी अमेरिका में कनाडा से संयुक्त राज्य अमेरिका तक फैली है। इसके पूर्व में ग्रेट प्लेन्स स्थित हैं।"
+        "explanation": "दोनों देशों ने 2020 में मिलकर इसकी ऊँचाई 8,848.86 मीटर बताई।"
       },
       "pa": {
-        "stem": "ਰੌਕੀ ਪਰਬਤ-ਲੜੀ ਕਿਹੜੇ ਮਹਾਂਦੀਪ ਦੀ ਮੁੱਖ ਲੜੀ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਮਾਊਂਟ ਐਵਰੈਸਟ ਕਿਹੜੇ ਦੋ ਦੇਸ਼ਾਂ ਦੀ ਸਰਹੱਦ ਉੱਤੇ ਹੈ?",
         "options": [
-          "ਦੱਖਣੀ ਅਮਰੀਕਾ",
-          "ਯੂਰਪ",
-          "ਅਫ਼ਰੀਕਾ",
-          "ਉੱਤਰੀ ਅਮਰੀਕਾ"
+          "ਭਾਰਤ ਅਤੇ ਨੇਪਾਲ",
+          "ਭੂਟਾਨ ਅਤੇ ਚੀਨ",
+          "ਭਾਰਤ ਅਤੇ ਪਾਕਿਸਤਾਨ",
+          "ਨੇਪਾਲ ਅਤੇ ਚੀਨ"
         ],
-        "explanation": "ਰੌਕੀ ਪਰਬਤ-ਲੜੀ ਪੱਛਮੀ ਉੱਤਰੀ ਅਮਰੀਕਾ ਵਿੱਚ ਕੈਨੇਡਾ ਤੋਂ ਸੰਯੁਕਤ ਰਾਜ ਤੱਕ ਫੈਲੀ ਹੈ। ਇਸ ਦੇ ਪੂਰਬ ਵੱਲ ਗ੍ਰੇਟ ਪਲੇਨਜ਼ ਹਨ।"
+        "explanation": "ਦੋਵਾਂ ਦੇਸ਼ਾਂ ਨੇ 2020 ਵਿੱਚ ਮਿਲ ਕੇ ਇਸ ਦੀ ਉਚਾਈ 8,848.86 ਮੀਟਰ ਦੱਸੀ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q003",
     "cpId": "WGE-001-CP018",
-    "objective": "alps-europe",
+    "objective": "highest-peak-africa",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-PHY-018A",
-      "WGE-PHY-018D"
+      "WORLDATLAS-SEVEN-SUMMITS"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which mountain system arcs across central Europe?",
+        "stem": "Which is the highest peak in Africa?",
         "options": [
-          "Alps",
-          "Atlas",
-          "Urals",
-          "Drakensberg"
+          "Mount Kilimanjaro",
+          "Mount Kenya",
+          "Mount Elbrus",
+          "Aconcagua"
         ],
-        "explanation": "The Alps form a high mountain arc across central Europe, including parts of France, Switzerland, Italy, Austria and neighbouring countries."
+        "explanation": "It is a volcanic mountain in Tanzania and is about 5,895 m high."
       },
       "hi": {
-        "stem": "मध्य यूरोप में चापाकार रूप से फैली पर्वत-प्रणाली कौन-सी है?",
+        "stem": "अफ्रीका की सबसे ऊँची चोटी कौन-सी है?",
         "options": [
-          "आल्प्स",
-          "एटलस",
-          "यूराल",
-          "ड्रैकन्सबर्ग"
+          "माउंट किलिमंजारो",
+          "माउंट केन्या",
+          "माउंट एल्ब्रुस",
+          "अकोंकागुआ"
         ],
-        "explanation": "आल्प्स मध्य यूरोप में ऊँचा पर्वतीय चाप बनाती हैं। इनके भाग फ़्रांस, स्विट्ज़रलैंड, इटली, ऑस्ट्रिया और आसपास के देशों में आते हैं।"
+        "explanation": "यह तंज़ानिया का ज्वालामुखी पर्वत है और लगभग 5,895 मीटर ऊँचा है।"
       },
       "pa": {
-        "stem": "ਮੱਧ ਯੂਰਪ ਵਿੱਚ ਚਾਪ ਵਾਂਗ ਫੈਲੀ ਪਰਬਤ-ਪ੍ਰਣਾਲੀ ਕਿਹੜੀ ਹੈ?",
+        "stem": "ਅਫ਼ਰੀਕਾ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਐਲਪਸ",
-          "ਐਟਲਸ",
-          "ਯੂਰਾਲ",
-          "ਡ੍ਰੈਕਨਜ਼ਬਰਗ"
+          "ਮਾਊਂਟ ਕਿਲੀਮੰਜਾਰੋ",
+          "ਮਾਊਂਟ ਕੀਨੀਆ",
+          "ਮਾਊਂਟ ਐਲਬਰੁਸ",
+          "ਅਕੋਂਕਾਗੁਆ"
         ],
-        "explanation": "ਐਲਪਸ ਮੱਧ ਯੂਰਪ ਵਿੱਚ ਉੱਚੀ ਪਰਬਤੀ ਚਾਪ ਬਣਾਉਂਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਦੇ ਹਿੱਸੇ ਫ਼ਰਾਂਸ, ਸਵਿਟਜ਼ਰਲੈਂਡ, ਇਟਲੀ, ਆਸਟ੍ਰੀਆ ਅਤੇ ਨੇੜਲੇ ਦੇਸ਼ਾਂ ਵਿੱਚ ਹਨ।"
+        "explanation": "ਇਹ ਤਨਜ਼ਾਨੀਆ ਦਾ ਜਵਾਲਾਮੁਖੀ ਪਹਾੜ ਹੈ ਅਤੇ ਲਗਭਗ 5,895 ਮੀਟਰ ਉੱਚਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q004",
     "cpId": "WGE-001-CP018",
-    "objective": "atlas-northwest-africa",
+    "objective": "pamir-roof",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-018A",
@@ -140,213 +138,209 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "The Atlas Mountains are located mainly in which part of Africa?",
+        "stem": "Which plateau of Central Asia is called the 'Roof of the World'?",
         "options": [
-          "North-east",
-          "Central",
-          "North-west",
-          "South-east"
+          "Deccan",
+          "Brazilian Plateau",
+          "Pamir",
+          "Colorado Plateau"
         ],
-        "explanation": "The Atlas Mountains extend across north-western Africa, principally in Morocco, Algeria and Tunisia."
+        "explanation": "Several great ranges, such as the Karakoram, Hindu Kush and Tien Shan, meet near it."
       },
       "hi": {
-        "stem": "एटलस पर्वत मुख्यतः अफ्रीका के किस भाग में स्थित हैं?",
+        "stem": "मध्य एशिया के किस पठार को 'विश्व की छत' कहा जाता है?",
         "options": [
-          "उत्तर-पूर्व",
-          "मध्य",
-          "उत्तर-पश्चिम",
-          "दक्षिण-पूर्व"
+          "दक्कन",
+          "ब्राज़ील का पठार",
+          "पामीर",
+          "कोलोराडो पठार"
         ],
-        "explanation": "एटलस पर्वत उत्तर-पश्चिमी अफ्रीका में फैले हैं, मुख्यतः मोरक्को, अल्जीरिया और ट्यूनीशिया में।"
+        "explanation": "काराकोरम, हिंदूकुश और तिएन शान जैसी कई बड़ी शृंखलाएँ इसके पास मिलती हैं।"
       },
       "pa": {
-        "stem": "ਐਟਲਸ ਪਰਬਤ ਮੁੱਖ ਤੌਰ ਤੇ ਅਫ਼ਰੀਕਾ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਵਿੱਚ ਹਨ?",
+        "stem": "ਮੱਧ ਏਸ਼ੀਆ ਦੇ ਕਿਹੜੇ ਪਠਾਰ ਨੂੰ 'ਦੁਨੀਆ ਦੀ ਛੱਤ' ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
         "options": [
-          "ਉੱਤਰ-ਪੂਰਬ",
-          "ਮੱਧ",
-          "ਉੱਤਰ-ਪੱਛਮ",
-          "ਦੱਖਣ-ਪੂਰਬ"
+          "ਦੱਖਣ ਦਾ ਪਠਾਰ",
+          "ਬ੍ਰਾਜ਼ੀਲ ਦਾ ਪਠਾਰ",
+          "ਪਾਮੀਰ",
+          "ਕੋਲੋਰਾਡੋ ਪਠਾਰ"
         ],
-        "explanation": "ਐਟਲਸ ਪਰਬਤ ਉੱਤਰ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਫੈਲੇ ਹੋਏ ਹਨ, ਮੁੱਖ ਤੌਰ ਤੇ ਮੋਰੱਕੋ, ਅਲਜੀਰੀਆ ਅਤੇ ਟਿਊਨੀਸ਼ੀਆ ਵਿੱਚ।"
+        "explanation": "ਕਰਾਕੋਰਮ, ਹਿੰਦੂਕੁਸ਼ ਅਤੇ ਤਿਆਨ ਸ਼ਾਨ ਵਰਗੀਆਂ ਕਈ ਵੱਡੀਆਂ ਲੜੀਆਂ ਇਸ ਦੇ ਨੇੜੇ ਮਿਲਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q005",
     "cpId": "WGE-001-CP018",
-    "objective": "urals-europe-asia-boundary",
+    "objective": "highest-peak-europe",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-PHY-018A",
-      "WGE-PHY-018E"
+      "WORLDATLAS-SEVEN-SUMMITS"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which mountain range is commonly used as part of the conventional boundary between Europe and Asia?",
+        "stem": "Mount Elbrus, the highest peak in Europe, lies in which country?",
         "options": [
-          "Alps",
-          "Urals",
-          "Atlas",
-          "Appalachians"
+          "Switzerland",
+          "Russia",
+          "France",
+          "Italy"
         ],
-        "explanation": "The Urals are commonly treated as part of the conventional Europe–Asia boundary. This boundary is a geographic convention rather than a division between separate landmasses."
+        "explanation": "It is in the Caucasus Mountains and is about 5,642 m high."
       },
       "hi": {
-        "stem": "यूरोप और एशिया की पारंपरिक सीमा के एक भाग के रूप में किस पर्वतमाला को माना जाता है?",
+        "stem": "यूरोप की सबसे ऊँची चोटी माउंट एल्ब्रुस किस देश में है?",
         "options": [
-          "आल्प्स",
-          "यूराल",
-          "एटलस",
-          "एपलाचियन"
+          "स्विट्ज़रलैंड",
+          "रूस",
+          "फ्रांस",
+          "इटली"
         ],
-        "explanation": "यूराल को सामान्यतः यूरोप-एशिया की पारंपरिक सीमा का एक भाग माना जाता है। यह सीमा भौगोलिक परंपरा है, दो अलग भूभागों के बीच वास्तविक महासागरीय विभाजन नहीं।"
+        "explanation": "यह काकेशस पर्वत में है और लगभग 5,642 मीटर ऊँची है।"
       },
       "pa": {
-        "stem": "ਯੂਰਪ ਅਤੇ ਏਸ਼ੀਆ ਦੀ ਰਵਾਇਤੀ ਹੱਦ ਦੇ ਇੱਕ ਹਿੱਸੇ ਵਜੋਂ ਕਿਹੜੀ ਪਰਬਤ-ਲੜੀ ਮੰਨੀ ਜਾਂਦੀ ਹੈ?",
+        "stem": "ਯੂਰਪ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਮਾਊਂਟ ਐਲਬਰੁਸ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਐਲਪਸ",
-          "ਯੂਰਾਲ",
-          "ਐਟਲਸ",
-          "ਐਪਲੇਸ਼ੀਅਨ"
+          "ਸਵਿਟਜ਼ਰਲੈਂਡ",
+          "ਰੂਸ",
+          "ਫ਼ਰਾਂਸ",
+          "ਇਟਲੀ"
         ],
-        "explanation": "ਯੂਰਾਲ ਨੂੰ ਆਮ ਤੌਰ ਤੇ ਯੂਰਪ-ਏਸ਼ੀਆ ਦੀ ਰਵਾਇਤੀ ਹੱਦ ਦਾ ਇੱਕ ਹਿੱਸਾ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਇਹ ਭੂਗੋਲਕ ਰਵਾਇਤ ਹੈ, ਦੋ ਵੱਖਰੇ ਭੂ-ਖੰਡਾਂ ਵਿਚਕਾਰ ਸਮੁੰਦਰੀ ਵੰਡ ਨਹੀਂ।"
+        "explanation": "ਇਹ ਕਾਕੇਸਸ ਪਹਾੜਾਂ ਵਿੱਚ ਹੈ ਅਤੇ ਲਗਭਗ 5,642 ਮੀਟਰ ਉੱਚੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q006",
     "cpId": "WGE-001-CP018",
-    "objective": "great-dividing-range-australia",
+    "objective": "denali-alaska",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-PHY-018A",
-      "WGE-PHY-018H"
+      "WORLDATLAS-SEVEN-SUMMITS"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which mountain system runs along much of eastern Australia?",
+        "stem": "Denali, the highest peak in North America, was earlier known as:",
         "options": [
-          "Great Dividing Range",
-          "Andes",
-          "Drakensberg",
-          "Appalachians"
+          "Mount McKinley",
+          "Mount Logan",
+          "Mount Whitney",
+          "Pikes Peak"
         ],
-        "explanation": "The Great Dividing Range follows much of eastern Australia. It influences drainage toward both the Pacific-facing coast and the interior."
+        "explanation": "It is in Alaska. In 2025, the US government again adopted the older name for official use."
       },
       "hi": {
-        "stem": "पूर्वी ऑस्ट्रेलिया के बड़े भाग के साथ कौन-सी पर्वत-प्रणाली फैली है?",
+        "stem": "उत्तर अमेरिका की सबसे ऊँची चोटी डेनाली का पुराना नाम क्या था?",
         "options": [
-          "ग्रेट डिवाइडिंग रेंज",
-          "एंडीज़",
-          "ड्रैकन्सबर्ग",
-          "एपलाचियन"
+          "माउंट मैकिनले",
+          "माउंट लोगन",
+          "माउंट व्हिटनी",
+          "पाइक्स पीक"
         ],
-        "explanation": "ग्रेट डिवाइडिंग रेंज पूर्वी ऑस्ट्रेलिया के बड़े भाग के साथ फैली है। यह प्रशांत-तटीय ढाल और आंतरिक भाग की ओर जल-निकास को प्रभावित करती है।"
+        "explanation": "यह अलास्का में है। 2025 में अमेरिकी सरकार ने सरकारी कामकाज के लिए पुराना नाम फिर अपनाया।"
       },
       "pa": {
-        "stem": "ਪੂਰਬੀ ਆਸਟ੍ਰੇਲੀਆ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਨਾਲ ਕਿਹੜੀ ਪਰਬਤੀ ਲੜੀ ਫੈਲੀ ਹੈ?",
+        "stem": "ਉੱਤਰੀ ਅਮਰੀਕਾ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਡੇਨਾਲੀ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਕੀ ਸੀ?",
         "options": [
-          "ਗ੍ਰੇਟ ਡਿਵਾਈਡਿੰਗ ਰੇਂਜ",
-          "ਐਂਡੀਜ਼",
-          "ਡ੍ਰੈਕਨਜ਼ਬਰਗ",
-          "ਐਪਲੇਸ਼ੀਅਨ"
+          "ਮਾਊਂਟ ਮੈਕਿਨਲੇ",
+          "ਮਾਊਂਟ ਲੋਗਨ",
+          "ਮਾਊਂਟ ਵਿਟਨੀ",
+          "ਪਾਈਕਸ ਪੀਕ"
         ],
-        "explanation": "ਗ੍ਰੇਟ ਡਿਵਾਈਡਿੰਗ ਰੇਂਜ ਪੂਰਬੀ ਆਸਟ੍ਰੇਲੀਆ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਨਾਲ ਫੈਲੀ ਹੈ। ਇਹ ਪ੍ਰਸ਼ਾਂਤ ਵੱਲਲੇ ਤਟ ਅਤੇ ਅੰਦਰੂਨੀ ਖੇਤਰ ਵੱਲ ਪਾਣੀ ਦੇ ਨਿਕਾਸ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਅਲਾਸਕਾ ਵਿੱਚ ਹੈ। 2025 ਵਿੱਚ ਅਮਰੀਕੀ ਸਰਕਾਰ ਨੇ ਸਰਕਾਰੀ ਕੰਮਕਾਜ ਲਈ ਪੁਰਾਣਾ ਨਾਂ ਮੁੜ ਅਪਣਾਇਆ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q007",
     "cpId": "WGE-001-CP018",
-    "objective": "everest-himalaya-location",
+    "objective": "highest-peak-south-america",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-PHY-018A",
-      "WGE-PHY-018E"
+      "WORLDATLAS-SEVEN-SUMMITS"
     ],
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Mount Everest is part of which mountain system?",
+        "stem": "Which is the highest peak in South America?",
         "options": [
-          "Karakoram",
-          "Pamir",
-          "Hindu Kush",
-          "Himalaya"
+          "Denali",
+          "Mont Blanc",
+          "Mount Kilimanjaro",
+          "Aconcagua"
         ],
-        "explanation": "Mount Everest lies in the Himalaya on the Nepal–China border. It is the highest mountain summit above mean sea level."
+        "explanation": "It is in the Andes of Argentina and is about 6,961 m high."
       },
       "hi": {
-        "stem": "माउंट एवरेस्ट किस पर्वत-प्रणाली का भाग है?",
+        "stem": "दक्षिण अमेरिका की सबसे ऊँची चोटी कौन-सी है?",
         "options": [
-          "काराकोरम",
-          "पामीर",
-          "हिंदूकुश",
-          "हिमालय"
+          "डेनाली",
+          "मोंट ब्लांक",
+          "माउंट किलिमंजारो",
+          "अकोंकागुआ"
         ],
-        "explanation": "माउंट एवरेस्ट नेपाल-चीन सीमा पर हिमालय में स्थित है। यह औसत समुद्र-स्तर से मापा गया पृथ्वी का सबसे ऊँचा पर्वत-शिखर है।"
+        "explanation": "यह अर्जेंटीना के एंडीज़ में है और लगभग 6,961 मीटर ऊँची है।"
       },
       "pa": {
-        "stem": "ਮਾਊਂਟ ਐਵਰੈਸਟ ਕਿਹੜੀ ਪਰਬਤ-ਪ੍ਰਣਾਲੀ ਦਾ ਹਿੱਸਾ ਹੈ?",
+        "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਕਾਰਾਕੋਰਮ",
-          "ਪਾਮੀਰ",
-          "ਹਿੰਦੂਕੁਸ਼",
-          "ਹਿਮਾਲਿਆ"
+          "ਡੇਨਾਲੀ",
+          "ਮੌਂਟ ਬਲਾਂਕ",
+          "ਮਾਊਂਟ ਕਿਲੀਮੰਜਾਰੋ",
+          "ਅਕੋਂਕਾਗੁਆ"
         ],
-        "explanation": "ਮਾਊਂਟ ਐਵਰੈਸਟ ਨੇਪਾਲ-ਚੀਨ ਹੱਦ ਉੱਤੇ ਹਿਮਾਲਿਆ ਵਿੱਚ ਹੈ। ਔਸਤ ਸਮੁੰਦਰੀ ਪੱਧਰ ਤੋਂ ਉੱਚਾਈ ਦੇ ਹਿਸਾਬ ਨਾਲ ਇਹ ਧਰਤੀ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਪਰਬਤੀ ਚੋਟੀ ਹੈ।"
+        "explanation": "ਇਹ ਅਰਜਨਟੀਨਾ ਦੇ ਐਂਡੀਜ਼ ਵਿੱਚ ਹੈ ਅਤੇ ਲਗਭਗ 6,961 ਮੀਟਰ ਉੱਚੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q008",
     "cpId": "WGE-001-CP018",
-    "objective": "aconcagua-andes-peak",
+    "objective": "kosciuszko",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-PHY-018A",
-      "WGE-PHY-018G"
+      "WORLDATLAS-SEVEN-SUMMITS"
     ],
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Aconcagua, the highest summit outside Asia, is located in which range?",
+        "stem": "Which is the highest peak on the mainland of Australia?",
         "options": [
-          "Rockies",
-          "Alps",
-          "Andes",
-          "Atlas"
+          "Mount Cook",
+          "Mount Vinson",
+          "Mount Kosciuszko",
+          "Uluru"
         ],
-        "explanation": "Aconcagua is in the Andes of western Argentina. The qualifier “outside Asia” avoids comparing it with the higher Himalayan peaks."
+        "explanation": "It is in the Great Dividing Range and is about 2,228 m high."
       },
       "hi": {
-        "stem": "एशिया के बाहर स्थित सर्वोच्च शिखर एकॉनकागुआ किस पर्वत-श्रृंखला में है?",
+        "stem": "ऑस्ट्रेलिया की मुख्य भूमि की सबसे ऊँची चोटी कौन-सी है?",
         "options": [
-          "रॉकी",
-          "आल्प्स",
-          "एंडीज़",
-          "एटलस"
+          "माउंट कुक",
+          "माउंट विंसन",
+          "माउंट कोज़ीअस्को",
+          "उलुरु"
         ],
-        "explanation": "एकॉनकागुआ पश्चिमी अर्जेंटीना में एंडीज़ का भाग है। “एशिया के बाहर” कहने से इसकी तुलना हिमालय की अधिक ऊँची चोटियों से नहीं होती।"
+        "explanation": "यह ग्रेट डिवाइडिंग रेंज में है और लगभग 2,228 मीटर ऊँची है।"
       },
       "pa": {
-        "stem": "ਏਸ਼ੀਆ ਤੋਂ ਬਾਹਰਲਾ ਸਭ ਤੋਂ ਉੱਚਾ ਸ਼ਿਖਰ ਅਕੋਂਕਾਗੁਆ ਕਿਹੜੀ ਪਰਬਤ-ਲੜੀ ਵਿੱਚ ਹੈ?",
+        "stem": "ਆਸਟਰੇਲੀਆ ਦੀ ਮੁੱਖ ਧਰਤੀ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਰੌਕੀ",
-          "ਐਲਪਸ",
-          "ਐਂਡੀਜ਼",
-          "ਐਟਲਸ"
+          "ਮਾਊਂਟ ਕੁੱਕ",
+          "ਮਾਊਂਟ ਵਿਨਸਨ",
+          "ਮਾਊਂਟ ਕੋਜ਼ੀਅਸਕੋ",
+          "ਉਲੁਰੂ"
         ],
-        "explanation": "ਅਕੋਂਕਾਗੁਆ ਪੱਛਮੀ ਅਰਜਨਟੀਨਾ ਦੇ ਐਂਡੀਜ਼ ਵਿੱਚ ਹੈ। “ਏਸ਼ੀਆ ਤੋਂ ਬਾਹਰ” ਕਹਿਣ ਨਾਲ ਇਸ ਦੀ ਤੁਲਨਾ ਹਿਮਾਲਿਆ ਦੀਆਂ ਹੋਰ ਉੱਚੀਆਂ ਚੋਟੀਆਂ ਨਾਲ ਨਹੀਂ ਹੁੰਦੀ।"
+        "explanation": "ਇਹ ਗ੍ਰੇਟ ਡਿਵਾਈਡਿੰਗ ਰੇਂਜ ਵਿੱਚ ਹੈ ਅਤੇ ਲਗਭਗ 2,228 ਮੀਟਰ ਉੱਚੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q009",
     "cpId": "WGE-001-CP018",
-    "objective": "kilimanjaro-africa-peak",
+    "objective": "old-fold-mountain",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-018A",
@@ -355,41 +349,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Mount Kilimanjaro is located in which country?",
+        "stem": "Which of the following is an old fold mountain range?",
         "options": [
-          "Kenya",
-          "Tanzania",
-          "Ethiopia",
-          "South Africa"
+          "Himalayas",
+          "Appalachians",
+          "Alps",
+          "Andes"
         ],
-        "explanation": "Kilimanjaro is in north-eastern Tanzania, near the Kenyan border. It is a volcanic mountain massif and Africa’s highest peak."
+        "explanation": "Old fold mountains have been worn down for a very long time, so they are lower and more rounded."
       },
       "hi": {
-        "stem": "माउंट किलिमंजारो किस देश में स्थित है?",
+        "stem": "निम्नलिखित में से कौन-सी प्राचीन वलित पर्वत शृंखला है?",
         "options": [
-          "केन्या",
-          "तंज़ानिया",
-          "इथियोपिया",
-          "दक्षिण अफ्रीका"
+          "हिमालय",
+          "अपलेशियन",
+          "आल्प्स",
+          "एंडीज़"
         ],
-        "explanation": "किलिमंजारो केन्या की सीमा के पास उत्तर-पूर्वी तंज़ानिया में स्थित है। यह ज्वालामुखीय पर्वत-समूह और अफ्रीका की सर्वोच्च चोटी है।"
+        "explanation": "प्राचीन वलित पर्वत बहुत लंबे समय से घिस रहे हैं, इसलिए वे कम ऊँचे और गोलाकार हैं।"
       },
       "pa": {
-        "stem": "ਮਾਊਂਟ ਕਿਲਿਮੰਜਾਰੋ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੀਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਪੁਰਾਣੇ ਵਲਦਾਰ ਪਹਾੜਾਂ ਦੀ ਲੜੀ ਹੈ?",
         "options": [
-          "ਕੀਨੀਆ",
-          "ਤਨਜ਼ਾਨੀਆ",
-          "ਇਥੋਪੀਆ",
-          "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ"
+          "ਹਿਮਾਲਿਆ",
+          "ਐਪਲੇਸ਼ੀਅਨ",
+          "ਐਲਪਸ",
+          "ਐਂਡੀਜ਼"
         ],
-        "explanation": "ਕਿਲਿਮੰਜਾਰੋ ਕੀਨੀਆ ਦੀ ਹੱਦ ਨੇੜੇ ਉੱਤਰ-ਪੂਰਬੀ ਤਨਜ਼ਾਨੀਆ ਵਿੱਚ ਹੈ। ਇਹ ਜੁਆਲਾਮੁਖੀ ਪਰਬਤੀ ਸਮੂਹ ਅਤੇ ਅਫ਼ਰੀਕਾ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਹੈ।"
+        "explanation": "ਪੁਰਾਣੇ ਵਲਦਾਰ ਪਹਾੜ ਬਹੁਤ ਲੰਮੇ ਸਮੇਂ ਤੋਂ ਘਸ ਰਹੇ ਹਨ, ਇਸ ਲਈ ਉਹ ਘੱਟ ਉੱਚੇ ਅਤੇ ਗੋਲਾਈਦਾਰ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q010",
     "cpId": "WGE-001-CP018",
-    "objective": "tibetan-plateau-location",
+    "objective": "mont-blanc-alps",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-018A",
@@ -398,41 +392,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which high plateau lies mainly north of the Himalaya?",
+        "stem": "Mont Blanc is the highest peak of which mountain range?",
         "options": [
-          "Tibetan Plateau",
-          "Brazilian Highlands",
-          "Deccan Plateau",
-          "Colorado Plateau"
+          "Alps",
+          "Andes",
+          "Urals",
+          "Rocky Mountains"
         ],
-        "explanation": "The Tibetan Plateau lies north of the Himalaya and south of the Kunlun Mountains. Its great elevation influences regional climate and river sources."
+        "explanation": "It lies near the border of France and Italy."
       },
       "hi": {
-        "stem": "हिमालय के मुख्यतः उत्तर में कौन-सा ऊँचा पठार स्थित है?",
+        "stem": "मोंट ब्लांक किस पर्वत शृंखला की सबसे ऊँची चोटी है?",
         "options": [
-          "तिब्बती पठार",
-          "ब्राज़ीलियाई उच्चभूमि",
-          "दक्कन का पठार",
-          "कोलोराडो पठार"
+          "आल्प्स",
+          "एंडीज़",
+          "यूराल",
+          "रॉकी पर्वत"
         ],
-        "explanation": "तिब्बती पठार हिमालय के उत्तर और कुनलुन पर्वतों के दक्षिण में स्थित है। इसकी अधिक ऊँचाई क्षेत्रीय जलवायु और नदियों के उद्गम को प्रभावित करती है।"
+        "explanation": "यह फ्रांस और इटली की सीमा के पास है।"
       },
       "pa": {
-        "stem": "ਹਿਮਾਲਿਆ ਦੇ ਮੁੱਖ ਤੌਰ ਤੇ ਉੱਤਰ ਵੱਲ ਕਿਹੜਾ ਉੱਚਾ ਪਠਾਰ ਹੈ?",
+        "stem": "ਮੌਂਟ ਬਲਾਂਕ ਕਿਹੜੀ ਪਹਾੜੀ ਲੜੀ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਹੈ?",
         "options": [
-          "ਤਿੱਬਤੀ ਪਠਾਰ",
-          "ਬ੍ਰਾਜ਼ੀਲ ਦੀ ਉੱਚ-ਭੂਮੀ",
-          "ਦੱਖਣ ਦਾ ਪਠਾਰ",
-          "ਕੋਲੋਰਾਡੋ ਪਠਾਰ"
+          "ਐਲਪਸ",
+          "ਐਂਡੀਜ਼",
+          "ਯੂਰਾਲ",
+          "ਰੌਕੀ ਪਹਾੜ"
         ],
-        "explanation": "ਤਿੱਬਤੀ ਪਠਾਰ ਹਿਮਾਲਿਆ ਦੇ ਉੱਤਰ ਅਤੇ ਕੁਨਲੁਨ ਪਰਬਤਾਂ ਦੇ ਦੱਖਣ ਵੱਲ ਹੈ। ਇਸ ਦੀ ਵੱਡੀ ਉੱਚਾਈ ਖੇਤਰੀ ਮੌਸਮ ਅਤੇ ਦਰਿਆਵਾਂ ਦੇ ਸਰੋਤਾਂ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਫ਼ਰਾਂਸ ਅਤੇ ਇਟਲੀ ਦੀ ਸਰਹੱਦ ਨੇੜੇ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q011",
     "cpId": "WGE-001-CP018",
-    "objective": "altiplano-andes",
+    "objective": "table-mountain",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-018A",
@@ -441,41 +435,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "The Altiplano is a high plateau associated with which mountain range?",
+        "stem": "The flat-topped Table Mountain overlooks which city?",
         "options": [
-          "Alps",
-          "Atlas",
-          "Rockies",
-          "Andes"
+          "Nairobi",
+          "Cairo",
+          "Sydney",
+          "Cape Town"
         ],
-        "explanation": "The Altiplano is an extensive high plateau in the central Andes, mainly across Bolivia and neighbouring parts of Peru, Chile and Argentina."
+        "explanation": "It is in South Africa."
       },
       "hi": {
-        "stem": "अल्टिप्लानो किस पर्वत-श्रृंखला से जुड़ा ऊँचा पठार है?",
+        "stem": "समतल शिखर वाला टेबल माउंटेन किस शहर के पास है?",
         "options": [
-          "आल्प्स",
-          "एटलस",
-          "रॉकी",
-          "एंडीज़"
+          "नैरोबी",
+          "काहिरा",
+          "सिडनी",
+          "केप टाउन"
         ],
-        "explanation": "अल्टिप्लानो मध्य एंडीज़ का विस्तृत ऊँचा पठार है, जो मुख्यतः बोलीविया और पेरू, चिली तथा अर्जेंटीना के निकटवर्ती भागों में फैला है।"
+        "explanation": "यह दक्षिण अफ्रीका में है।"
       },
       "pa": {
-        "stem": "ਅਲਟੀਪਲਾਨੋ ਕਿਹੜੀ ਪਰਬਤ-ਲੜੀ ਨਾਲ ਜੁੜਿਆ ਉੱਚਾ ਪਠਾਰ ਹੈ?",
+        "stem": "ਪੱਧਰੇ ਸਿਖਰ ਵਾਲਾ ਟੇਬਲ ਮਾਊਂਟੇਨ ਕਿਹੜੇ ਸ਼ਹਿਰ ਦੇ ਕੋਲ ਹੈ?",
         "options": [
-          "ਐਲਪਸ",
-          "ਐਟਲਸ",
-          "ਰੌਕੀ",
-          "ਐਂਡੀਜ਼"
+          "ਨੈਰੋਬੀ",
+          "ਕਾਹਿਰਾ",
+          "ਸਿਡਨੀ",
+          "ਕੇਪ ਟਾਊਨ"
         ],
-        "explanation": "ਅਲਟੀਪਲਾਨੋ ਮੱਧ ਐਂਡੀਜ਼ ਦਾ ਵਿਸ਼ਾਲ ਉੱਚਾ ਪਠਾਰ ਹੈ, ਜੋ ਮੁੱਖ ਤੌਰ ਤੇ ਬੋਲੀਵੀਆ ਅਤੇ ਪੇਰੂ, ਚਿਲੀ ਤੇ ਅਰਜਨਟੀਨਾ ਦੇ ਨੇੜਲੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਫੈਲਿਆ ਹੈ।"
+        "explanation": "ਇਹ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q012",
     "cpId": "WGE-001-CP018",
-    "objective": "brazilian-highlands-location",
+    "objective": "block-mountain-example",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-018A",
@@ -484,41 +478,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which upland region occupies much of eastern and central Brazil?",
+        "stem": "The Vosges and the Black Forest are examples of which type of mountains?",
         "options": [
-          "Guiana Highlands",
-          "Patagonian Plateau",
-          "Brazilian Highlands",
-          "Tibetan Plateau"
+          "Volcanic mountains",
+          "Young fold mountains",
+          "Block mountains",
+          "Coral mountains"
         ],
-        "explanation": "The Brazilian Highlands cover a large part of eastern and central Brazil. Rivers flowing from them feed several major South American drainage systems."
+        "explanation": "They stand on either side of the Rhine rift valley."
       },
       "hi": {
-        "stem": "पूर्वी और मध्य ब्राज़ील के बड़े भाग में कौन-सा उच्चभूमि क्षेत्र फैला है?",
+        "stem": "वोस्जेस और ब्लैक फ़ॉरेस्ट किस प्रकार के पर्वतों के उदाहरण हैं?",
         "options": [
-          "गुयाना उच्चभूमि",
-          "पैटागोनियाई पठार",
-          "ब्राज़ीलियाई उच्चभूमि",
-          "तिब्बती पठार"
+          "ज्वालामुखी पर्वत",
+          "नवीन वलित पर्वत",
+          "भ्रंशोत्थ (ब्लॉक) पर्वत",
+          "प्रवाल पर्वत"
         ],
-        "explanation": "ब्राज़ीलियाई उच्चभूमि पूर्वी और मध्य ब्राज़ील के बड़े भाग में फैली है। इससे निकलने वाली नदियाँ दक्षिण अमेरिका की कई प्रमुख नदी-प्रणालियों को जल देती हैं।"
+        "explanation": "ये राइन भ्रंश घाटी के दोनों ओर हैं।"
       },
       "pa": {
-        "stem": "ਪੂਰਬੀ ਅਤੇ ਮੱਧ ਬ੍ਰਾਜ਼ੀਲ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਕਿਹੜਾ ਉੱਚ-ਭੂਮੀ ਖੇਤਰ ਫੈਲਿਆ ਹੈ?",
+        "stem": "ਵੋਸਜਿਸ ਅਤੇ ਬਲੈਕ ਫ਼ਾਰੈੱਸਟ ਕਿਸ ਕਿਸਮ ਦੇ ਪਹਾੜਾਂ ਦੀਆਂ ਉਦਾਹਰਨਾਂ ਹਨ?",
         "options": [
-          "ਗੁਇਆਨਾ ਉੱਚ-ਭੂਮੀ",
-          "ਪੈਟਾਗੋਨੀਆਈ ਪਠਾਰ",
-          "ਬ੍ਰਾਜ਼ੀਲ ਦੀ ਉੱਚ-ਭੂਮੀ",
-          "ਤਿੱਬਤੀ ਪਠਾਰ"
+          "ਜਵਾਲਾਮੁਖੀ ਪਹਾੜ",
+          "ਨਵੇਂ ਵਲਦਾਰ ਪਹਾੜ",
+          "ਬਲਾਕ ਪਹਾੜ",
+          "ਮੂੰਗੇ ਦੇ ਪਹਾੜ"
         ],
-        "explanation": "ਬ੍ਰਾਜ਼ੀਲ ਦੀ ਉੱਚ-ਭੂਮੀ ਪੂਰਬੀ ਅਤੇ ਮੱਧ ਬ੍ਰਾਜ਼ੀਲ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਹੈ। ਇੱਥੋਂ ਨਿਕਲਦੇ ਦਰਿਆ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਕਈ ਮੁੱਖ ਦਰਿਆਈ ਤੰਤਰਾਂ ਨੂੰ ਪਾਣੀ ਦਿੰਦੇ ਹਨ।"
+        "explanation": "ਇਹ ਰਾਈਨ ਦੀ ਤਰੇੜ ਘਾਟੀ ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q013",
     "cpId": "WGE-001-CP018",
-    "objective": "great-plains-east-rockies",
+    "objective": "great-plains-range",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-018A",
@@ -527,41 +521,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "The Great Plains of North America lie mainly to the east of which range?",
+        "stem": "The Great Plains of North America lie to the east of which mountains?",
         "options": [
           "Appalachians",
-          "Rockies",
-          "Alps",
-          "Andes"
+          "Rocky Mountains",
+          "Andes",
+          "Sierra Nevada of Spain"
         ],
-        "explanation": "The Great Plains extend east of the Rocky Mountains across central North America. They slope broadly toward the Mississippi–Missouri lowlands."
+        "explanation": "They are famous for wheat farming and cattle rearing."
       },
       "hi": {
-        "stem": "उत्तरी अमेरिका के ग्रेट प्लेन्स मुख्यतः किस पर्वतमाला के पूर्व में स्थित हैं?",
+        "stem": "उत्तर अमेरिका के विशाल मैदान किन पर्वतों के पूर्व में हैं?",
         "options": [
-          "एपलाचियन",
-          "रॉकी",
-          "आल्प्स",
-          "एंडीज़"
+          "अपलेशियन",
+          "रॉकी पर्वत",
+          "एंडीज़",
+          "स्पेन का सिएरा नेवादा"
         ],
-        "explanation": "ग्रेट प्लेन्स मध्य उत्तरी अमेरिका में रॉकी पर्वतमाला के पूर्व में फैले हैं। इनका ढाल व्यापक रूप से मिसिसिपी-मिसौरी के निम्न मैदानों की ओर है।"
+        "explanation": "ये गेहूँ की खेती और पशुपालन के लिए प्रसिद्ध हैं।"
       },
       "pa": {
-        "stem": "ਉੱਤਰੀ ਅਮਰੀਕਾ ਦੇ ਗ੍ਰੇਟ ਪਲੇਨਜ਼ ਮੁੱਖ ਤੌਰ ਤੇ ਕਿਹੜੀ ਪਰਬਤ-ਲੜੀ ਦੇ ਪੂਰਬ ਵੱਲ ਹਨ?",
+        "stem": "ਉੱਤਰੀ ਅਮਰੀਕਾ ਦੇ ਵੱਡੇ ਮੈਦਾਨ ਕਿਹੜੇ ਪਹਾੜਾਂ ਦੇ ਪੂਰਬ ਵੱਲ ਹਨ?",
         "options": [
           "ਐਪਲੇਸ਼ੀਅਨ",
-          "ਰੌਕੀ",
-          "ਐਲਪਸ",
-          "ਐਂਡੀਜ਼"
+          "ਰੌਕੀ ਪਹਾੜ",
+          "ਐਂਡੀਜ਼",
+          "ਸਪੇਨ ਦਾ ਸੀਏਰਾ ਨੇਵਾਡਾ"
         ],
-        "explanation": "ਗ੍ਰੇਟ ਪਲੇਨਜ਼ ਮੱਧ ਉੱਤਰੀ ਅਮਰੀਕਾ ਵਿੱਚ ਰੌਕੀ ਪਰਬਤਾਂ ਦੇ ਪੂਰਬ ਵੱਲ ਫੈਲੇ ਹਨ। ਇਨ੍ਹਾਂ ਦੀ ਆਮ ਢਲਾਣ ਮਿਸਿਸਿਪੀ-ਮਿਸੂਰੀ ਦੇ ਨੀਵੇਂ ਮੈਦਾਨਾਂ ਵੱਲ ਹੈ।"
+        "explanation": "ਇਹ ਕਣਕ ਦੀ ਖੇਤੀ ਅਤੇ ਪਸ਼ੂ ਪਾਲਣ ਲਈ ਮਸ਼ਹੂਰ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q014",
     "cpId": "WGE-001-CP018",
-    "objective": "west-siberian-plain-bounds",
+    "objective": "appalachian-height-reason",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-018A",
@@ -570,41 +564,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which plain lies between the Ural Mountains and the Yenisei River region?",
+        "stem": "Assertion (A): The Appalachians are lower than the Himalayas.\nReason (R): The Appalachians are much older and have been eroded for a much longer time.",
         "options": [
-          "West Siberian Plain",
-          "North European Plain",
-          "Pampas",
-          "Great Plains"
+          "Both A and R are true, and R explains A",
+          "Both A and R are true, but R does not explain A",
+          "A is true, but R is false",
+          "A is false, but R is true"
         ],
-        "explanation": "The West Siberian Plain occupies the broad lowland east of the Urals and extends toward the Yenisei region. It is one of the world’s extensive low-lying plains."
+        "explanation": "The Himalayas are young fold mountains and are still rising."
       },
       "hi": {
-        "stem": "यूराल पर्वत और येनिसेई नदी क्षेत्र के बीच कौन-सा मैदान स्थित है?",
+        "stem": "अभिकथन (A): अपलेशियन पर्वत हिमालय से कम ऊँचे हैं।\nकारण (R): अपलेशियन बहुत पुराने हैं और बहुत लंबे समय से उनका अपरदन हो रहा है।",
         "options": [
-          "पश्चिम साइबेरियाई मैदान",
-          "उत्तर यूरोपीय मैदान",
-          "पम्पास",
-          "ग्रेट प्लेन्स"
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A सही है, पर R ग़लत है",
+          "A ग़लत है, पर R सही है"
         ],
-        "explanation": "पश्चिम साइबेरियाई मैदान यूराल के पूर्व में विस्तृत निम्नभूमि है और येनिसेई क्षेत्र की ओर फैला है। यह विश्व के विशाल निम्न मैदानों में से एक है।"
+        "explanation": "हिमालय नवीन वलित पर्वत हैं और अब भी ऊपर उठ रहे हैं।"
       },
       "pa": {
-        "stem": "ਯੂਰਾਲ ਪਰਬਤਾਂ ਅਤੇ ਯੇਨੀਸੇਈ ਦਰਿਆਈ ਖੇਤਰ ਵਿਚਕਾਰ ਕਿਹੜਾ ਮੈਦਾਨ ਹੈ?",
+        "stem": "ਕਥਨ (A): ਐਪਲੇਸ਼ੀਅਨ ਪਹਾੜ ਹਿਮਾਲਿਆ ਨਾਲੋਂ ਘੱਟ ਉੱਚੇ ਹਨ।\nਕਾਰਨ (R): ਐਪਲੇਸ਼ੀਅਨ ਬਹੁਤ ਪੁਰਾਣੇ ਹਨ ਅਤੇ ਬਹੁਤ ਲੰਮੇ ਸਮੇਂ ਤੋਂ ਉਹਨਾਂ ਦਾ ਖੋਰ ਹੋ ਰਿਹਾ ਹੈ।",
         "options": [
-          "ਪੱਛਮੀ ਸਾਇਬੇਰੀਆਈ ਮੈਦਾਨ",
-          "ਉੱਤਰੀ ਯੂਰਪੀ ਮੈਦਾਨ",
-          "ਪੰਪਾਸ",
-          "ਗ੍ਰੇਟ ਪਲੇਨਜ਼"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
         ],
-        "explanation": "ਪੱਛਮੀ ਸਾਇਬੇਰੀਆਈ ਮੈਦਾਨ ਯੂਰਾਲ ਦੇ ਪੂਰਬ ਵੱਲ ਵਿਸ਼ਾਲ ਨੀਵੀਂ ਧਰਤੀ ਹੈ ਅਤੇ ਯੇਨੀਸੇਈ ਖੇਤਰ ਵੱਲ ਫੈਲਦਾ ਹੈ। ਇਹ ਦੁਨੀਆ ਦੇ ਵੱਡੇ ਨੀਵੇਂ ਮੈਦਾਨਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+        "explanation": "ਹਿਮਾਲਿਆ ਨਵੇਂ ਵਲਦਾਰ ਪਹਾੜ ਹਨ ਅਤੇ ਅਜੇ ਵੀ ਉੱਚੇ ਉੱਠ ਰਹੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q015",
     "cpId": "WGE-001-CP018",
-    "objective": "north-european-plain-location",
+    "objective": "west-siberian-plain",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-018A",
@@ -613,41 +607,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which broad lowland belt extends across much of northern Europe?",
+        "stem": "The West Siberian Plain lies between the Ural Mountains and which river?",
         "options": [
-          "Pampas",
-          "Tibetan Plateau",
-          "Patagonian Plateau",
-          "North European Plain"
+          "Volga",
+          "Danube",
+          "Amur",
+          "Yenisei"
         ],
-        "explanation": "The North European Plain stretches across northern Europe from areas near France and the Low Countries eastward into Russia. Its open relief has historically supported movement and settlement."
+        "explanation": "It is one of the largest flat plains in the world. The Ob River flows through it."
       },
       "hi": {
-        "stem": "उत्तरी यूरोप के बड़े भाग में कौन-सी विस्तृत निम्नभूमि फैली है?",
+        "stem": "पश्चिमी साइबेरियाई मैदान यूराल पर्वत और किस नदी के बीच है?",
         "options": [
-          "पम्पास",
-          "तिब्बती पठार",
-          "पैटागोनियाई पठार",
-          "उत्तर यूरोपीय मैदान"
+          "वोल्गा",
+          "डेन्यूब",
+          "अमूर",
+          "येनिसेई"
         ],
-        "explanation": "उत्तर यूरोपीय मैदान फ़्रांस और निम्न देशों के आसपास से पूर्व की ओर रूस तक फैला है। इसकी खुली समतल भूमि ने आवागमन और बसावट को अनुकूल बनाया है।"
+        "explanation": "यह विश्व के सबसे बड़े समतल मैदानों में से एक है। ओब नदी इससे होकर बहती है।"
       },
       "pa": {
-        "stem": "ਉੱਤਰੀ ਯੂਰਪ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਕਿਹੜੀ ਵਿਸ਼ਾਲ ਨੀਵੀਂ ਧਰਤੀ ਫੈਲੀ ਹੈ?",
+        "stem": "ਪੱਛਮੀ ਸਾਇਬੇਰੀਆ ਦਾ ਮੈਦਾਨ ਯੂਰਾਲ ਪਹਾੜਾਂ ਅਤੇ ਕਿਹੜੇ ਦਰਿਆ ਵਿਚਕਾਰ ਹੈ?",
         "options": [
-          "ਪੰਪਾਸ",
-          "ਤਿੱਬਤੀ ਪਠਾਰ",
-          "ਪੈਟਾਗੋਨੀਆਈ ਪਠਾਰ",
-          "ਉੱਤਰੀ ਯੂਰਪੀ ਮੈਦਾਨ"
+          "ਵੋਲਗਾ",
+          "ਡੈਨਿਊਬ",
+          "ਅਮੂਰ",
+          "ਯੇਨੀਸੇਈ"
         ],
-        "explanation": "ਉੱਤਰੀ ਯੂਰਪੀ ਮੈਦਾਨ ਫ਼ਰਾਂਸ ਅਤੇ ਨੀਦਰਲੈਂਡਜ਼ ਨੇੜਲੇ ਖੇਤਰਾਂ ਤੋਂ ਪੂਰਬ ਵੱਲ ਰੂਸ ਤੱਕ ਫੈਲਦਾ ਹੈ। ਇਸ ਦੀ ਖੁੱਲ੍ਹੀ ਸਮਤਲ ਧਰਤੀ ਨੇ ਆਵਾਜਾਈ ਅਤੇ ਵਸੇਬੇ ਨੂੰ ਸੌਖਾ ਬਣਾਇਆ।"
+        "explanation": "ਇਹ ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਵੱਡੇ ਪੱਧਰੇ ਮੈਦਾਨਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ। ਓਬ ਦਰਿਆ ਇਸ ਵਿੱਚੋਂ ਵਗਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q016",
     "cpId": "WGE-001-CP018",
-    "objective": "pampas-south-america",
+    "objective": "colorado-plateau-country",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-018A",
@@ -656,41 +650,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "The Pampas are temperate grassland plains chiefly associated with which region?",
+        "stem": "The Colorado Plateau, where the Grand Canyon lies, is in which country?",
         "options": [
-          "Central Asia",
-          "Eastern Africa",
-          "Argentina and Uruguay",
-          "Northern Canada"
+          "Mexico",
+          "Canada",
+          "United States",
+          "Chile"
         ],
-        "explanation": "The Pampas extend across parts of Argentina and Uruguay. Their relatively level grasslands support extensive crop cultivation and livestock raising."
+        "explanation": "The Colorado River has cut the Grand Canyon in this plateau."
       },
       "hi": {
-        "stem": "पम्पास समशीतोष्ण घासभूमि के मैदान मुख्यतः किस क्षेत्र से जुड़े हैं?",
+        "stem": "ग्रैंड कैनियन वाला कोलोराडो पठार किस देश में है?",
         "options": [
-          "मध्य एशिया",
-          "पूर्वी अफ्रीका",
-          "अर्जेंटीना और उरुग्वे",
-          "उत्तरी कनाडा"
+          "मेक्सिको",
+          "कनाडा",
+          "संयुक्त राज्य अमेरिका",
+          "चिली"
         ],
-        "explanation": "पम्पास अर्जेंटीना और उरुग्वे के कुछ भागों में फैले हैं। इनके अपेक्षाकृत समतल घास के मैदानों में खेती और पशुपालन व्यापक है।"
+        "explanation": "कोलोराडो नदी ने इसी पठार में ग्रैंड कैनियन बनाया है।"
       },
       "pa": {
-        "stem": "ਪੰਪਾਸ ਦੇ ਸਮਸ਼ੀਤੋਸ਼ਣ ਘਾਹਦਾਰ ਮੈਦਾਨ ਮੁੱਖ ਤੌਰ ਤੇ ਕਿਹੜੇ ਖੇਤਰ ਨਾਲ ਜੁੜੇ ਹਨ?",
+        "stem": "ਗ੍ਰੈਂਡ ਕੈਨੀਅਨ ਵਾਲਾ ਕੋਲੋਰਾਡੋ ਪਠਾਰ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਮੱਧ ਏਸ਼ੀਆ",
-          "ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ",
-          "ਅਰਜਨਟੀਨਾ ਅਤੇ ਉਰੂਗਵੇ",
-          "ਉੱਤਰੀ ਕੈਨੇਡਾ"
+          "ਮੈਕਸੀਕੋ",
+          "ਕੈਨੇਡਾ",
+          "ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ",
+          "ਚਿਲੀ"
         ],
-        "explanation": "ਪੰਪਾਸ ਅਰਜਨਟੀਨਾ ਅਤੇ ਉਰੂਗਵੇ ਦੇ ਕੁਝ ਹਿੱਸਿਆਂ ਵਿੱਚ ਫੈਲੇ ਹਨ। ਇਨ੍ਹਾਂ ਦੇ ਤੁਲਨਾਤਮਕ ਸਮਤਲ ਘਾਹਦਾਰ ਮੈਦਾਨਾਂ ਵਿੱਚ ਖੇਤੀ ਅਤੇ ਪਸ਼ੂ-ਪਾਲਣ ਵੱਡੇ ਪੱਧਰ ਤੇ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਕੋਲੋਰਾਡੋ ਦਰਿਆ ਨੇ ਇਸੇ ਪਠਾਰ ਵਿੱਚ ਗ੍ਰੈਂਡ ਕੈਨੀਅਨ ਬਣਾਈ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q017",
     "cpId": "WGE-001-CP018",
-    "objective": "fold-mountains-convergence",
+    "objective": "intermontane-plateau",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-018B",
@@ -699,41 +693,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which process most directly forms young fold mountain belts such as the Himalaya?",
+        "stem": "The Tibetan Plateau is called an intermontane plateau because it:",
         "options": [
-          "Wind deposition in a desert basin",
-          "Compression and folding during plate convergence",
-          "Coral growth around a volcanic island",
-          "River erosion of a plateau"
+          "Lies below sea level",
+          "Is enclosed by mountain ranges",
+          "Is made of coral",
+          "Lies on an island"
         ],
-        "explanation": "Where plates converge, compression can fold and uplift rock layers, building mountain belts. The Himalaya formed as the Indian Plate collided with Eurasia."
+        "explanation": "The Himalayas lie to its south and the Kunlun Mountains to its north."
       },
       "hi": {
-        "stem": "हिमालय जैसे नवीन वलित पर्वत-पट्टों का निर्माण मुख्यतः किस प्रक्रिया से होता है?",
+        "stem": "तिब्बत के पठार को अंतरापर्वतीय पठार क्यों कहते हैं?",
         "options": [
-          "मरुस्थलीय बेसिन में पवन निक्षेप",
-          "प्लेटों के अभिसरण पर संपीड़न और वलन",
-          "ज्वालामुखीय द्वीप के चारों ओर प्रवाल-वृद्धि",
-          "पठार का नदी अपरदन"
+          "यह समुद्र तल से नीचे है",
+          "यह पर्वत शृंखलाओं से घिरा है",
+          "यह प्रवाल से बना है",
+          "यह एक द्वीप पर है"
         ],
-        "explanation": "प्लेटों के अभिसरण पर संपीड़न चट्टानी परतों को मोड़कर ऊपर उठा सकता है और पर्वत-पट्ट बनाता है। भारतीय प्लेट और यूरेशियाई प्लेट की टक्कर से हिमालय बना।"
+        "explanation": "इसके दक्षिण में हिमालय और उत्तर में कुनलुन पर्वत हैं।"
       },
       "pa": {
-        "stem": "ਹਿਮਾਲਿਆ ਵਰਗੀਆਂ ਨਵੀਆਂ ਵਲਿਤ ਪਰਬਤੀ ਪੱਟੀਆਂ ਮੁੱਖ ਤੌਰ ਤੇ ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਨਾਲ ਬਣਦੀਆਂ ਹਨ?",
+        "stem": "ਤਿੱਬਤ ਦੇ ਪਠਾਰ ਨੂੰ ਪਹਾੜਾਂ ਵਿਚਲਾ ਪਠਾਰ ਕਿਉਂ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਰੇਗਿਸਤਾਨੀ ਬੇਸਿਨ ਵਿੱਚ ਹਵਾ ਦਾ ਜਮਾਅ",
-          "ਪਲੇਟਾਂ ਦੇ ਮਿਲਣ ਸਮੇਂ ਦਬਾਅ ਅਤੇ ਵਲਣ",
-          "ਜੁਆਲਾਮੁਖੀ ਟਾਪੂ ਦੁਆਲੇ ਪਰਾਲੀ ਦਾ ਵਾਧਾ",
-          "ਪਠਾਰ ਦਾ ਦਰਿਆਈ ਕਟਾਅ"
+          "ਇਹ ਸਮੁੰਦਰ ਤਲ ਤੋਂ ਨੀਵਾਂ ਹੈ",
+          "ਇਹ ਪਹਾੜੀ ਲੜੀਆਂ ਨਾਲ ਘਿਰਿਆ ਹੈ",
+          "ਇਹ ਮੂੰਗੇ ਦਾ ਬਣਿਆ ਹੈ",
+          "ਇਹ ਇੱਕ ਟਾਪੂ ਉੱਤੇ ਹੈ"
         ],
-        "explanation": "ਜਿੱਥੇ ਪਲੇਟਾਂ ਮਿਲਦੀਆਂ ਹਨ, ਉੱਥੇ ਦਬਾਅ ਚੱਟਾਨੀ ਪਰਤਾਂ ਨੂੰ ਮੋੜ ਕੇ ਉੱਪਰ ਚੁੱਕ ਸਕਦਾ ਹੈ ਅਤੇ ਪਰਬਤੀ ਪੱਟੀਆਂ ਬਣਾ ਸਕਦਾ ਹੈ। ਭਾਰਤੀ ਅਤੇ ਯੂਰੇਸ਼ੀਆਈ ਪਲੇਟਾਂ ਦੀ ਟੱਕਰ ਨਾਲ ਹਿਮਾਲਿਆ ਬਣਿਆ।"
+        "explanation": "ਇਸ ਦੇ ਦੱਖਣ ਵਿੱਚ ਹਿਮਾਲਿਆ ਅਤੇ ਉੱਤਰ ਵਿੱਚ ਕੁਨਲੁਨ ਪਹਾੜ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q018",
     "cpId": "WGE-001-CP018",
-    "objective": "plateau-vs-plain",
+    "objective": "plateau-definition",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-018B",
@@ -742,41 +736,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which landform is an elevated area with a relatively level surface and often a steep edge?",
+        "stem": "A large area of high land with a nearly flat top is called a:",
         "options": [
           "Plateau",
           "Plain",
-          "Delta",
-          "Basin"
+          "Valley",
+          "Delta"
         ],
-        "explanation": "A plateau is a broad elevated area with a comparatively level surface. Plains are generally low-relief areas, though their elevations vary."
+        "explanation": "It is also called a tableland."
       },
       "hi": {
-        "stem": "तुलनात्मक रूप से समतल सतह और प्रायः खड़े किनारे वाला ऊँचा भू-भाग कौन-सा है?",
+        "stem": "लगभग समतल शीर्ष वाले ऊँचे और विस्तृत भूभाग को क्या कहते हैं?",
         "options": [
           "पठार",
           "मैदान",
-          "डेल्टा",
-          "बेसिन"
+          "घाटी",
+          "डेल्टा"
         ],
-        "explanation": "पठार अपेक्षाकृत समतल सतह वाला विस्तृत ऊँचा भू-भाग है। मैदानों में सामान्यतः ऊँच-नीच कम होती है, यद्यपि उनकी ऊँचाई अलग-अलग हो सकती है।"
+        "explanation": "इसे टेबललैंड भी कहते हैं।"
       },
       "pa": {
-        "stem": "ਤੁਲਨਾਤਮਕ ਸਮਤਲ ਸਤਹ ਅਤੇ ਅਕਸਰ ਖੜ੍ਹੇ ਕਿਨਾਰੇ ਵਾਲੀ ਉੱਚੀ ਧਰਤੀ ਕਿਹੜੀ ਹੈ?",
+        "stem": "ਲਗਭਗ ਪੱਧਰੇ ਸਿਖਰ ਵਾਲੇ ਉੱਚੇ ਅਤੇ ਵੱਡੇ ਇਲਾਕੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
           "ਪਠਾਰ",
           "ਮੈਦਾਨ",
-          "ਡੈਲਟਾ",
-          "ਬੇਸਿਨ"
+          "ਘਾਟੀ",
+          "ਡੈਲਟਾ"
         ],
-        "explanation": "ਪਠਾਰ ਤੁਲਨਾਤਮਕ ਸਮਤਲ ਸਤਹ ਵਾਲਾ ਵਿਸ਼ਾਲ ਉੱਚਾ ਭੂ-ਭਾਗ ਹੁੰਦਾ ਹੈ। ਮੈਦਾਨਾਂ ਵਿੱਚ ਆਮ ਤੌਰ ਤੇ ਉਚਾਈ-ਨੀਵੀਂ ਘੱਟ ਹੁੰਦੀ ਹੈ, ਭਾਵੇਂ ਉਨ੍ਹਾਂ ਦੀ ਸਮੁੰਦਰ-ਪੱਧਰ ਤੋਂ ਉਚਾਈ ਵੱਖ ਹੋ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਇਸ ਨੂੰ ਟੇਬਲਲੈਂਡ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q019",
     "cpId": "WGE-001-CP018",
-    "objective": "appalachian-old-mountains",
+    "objective": "world-mountain-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-018B",
@@ -785,78 +779,76 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which range is an old, heavily eroded mountain system in eastern North America?",
+        "stem": "Consider the following statements:\nI. The Atlas Mountains are in north-west Africa.\nII. The Andes are the longest mountain range on land.\nIII. The Rocky Mountains are in Europe.\nHow many of the above statements are correct?",
         "options": [
-          "Andes",
-          "Himalaya",
-          "Rockies",
-          "Appalachians"
+          "Only one",
+          "All three",
+          "None",
+          "Only two"
         ],
-        "explanation": "The Appalachians are an ancient mountain system in eastern North America. Long periods of erosion have lowered and rounded many of their peaks compared with young high ranges."
+        "explanation": "Statement III is wrong. The Rocky Mountains are in North America."
       },
       "hi": {
-        "stem": "पूर्वी उत्तरी अमेरिका में पुरानी और अत्यधिक अपरदित पर्वत-प्रणाली कौन-सी है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. एटलस पर्वत उत्तर-पश्चिम अफ्रीका में हैं।\nII. एंडीज़ स्थल पर सबसे लंबी पर्वत शृंखला है।\nIII. रॉकी पर्वत यूरोप में हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "एंडीज़",
-          "हिमालय",
-          "रॉकी",
-          "एपलाचियन"
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं",
+          "केवल दो"
         ],
-        "explanation": "एपलाचियन पूर्वी उत्तरी अमेरिका की प्राचीन पर्वत-प्रणाली है। लंबे अपरदन ने इसकी अनेक चोटियों को नवीन ऊँची पर्वतमालाओं की तुलना में नीचा और गोलाकार बना दिया है।"
+        "explanation": "कथन III गलत है। रॉकी पर्वत उत्तर अमेरिका में हैं।"
       },
       "pa": {
-        "stem": "ਪੂਰਬੀ ਉੱਤਰੀ ਅਮਰੀਕਾ ਵਿੱਚ ਪੁਰਾਣੀ ਅਤੇ ਬਹੁਤ ਘਿਸੀ ਹੋਈ ਪਰਬਤ-ਪ੍ਰਣਾਲੀ ਕਿਹੜੀ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਐਟਲਸ ਪਹਾੜ ਉੱਤਰ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਹਨ।\nII. ਐਂਡੀਜ਼ ਧਰਤੀ ਉੱਤੇ ਸਭ ਤੋਂ ਲੰਮੀ ਪਹਾੜੀ ਲੜੀ ਹੈ।\nIII. ਰੌਕੀ ਪਹਾੜ ਯੂਰਪ ਵਿੱਚ ਹਨ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਐਂਡੀਜ਼",
-          "ਹਿਮਾਲਿਆ",
-          "ਰੌਕੀ",
-          "ਐਪਲੇਸ਼ੀਅਨ"
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ",
+          "ਸਿਰਫ਼ ਦੋ"
         ],
-        "explanation": "ਐਪਲੇਸ਼ੀਅਨ ਪੂਰਬੀ ਉੱਤਰੀ ਅਮਰੀਕਾ ਦੀ ਪੁਰਾਤਨ ਪਰਬਤ-ਪ੍ਰਣਾਲੀ ਹੈ। ਲੰਮੇ ਸਮੇਂ ਦੇ ਕਟਾਅ ਨੇ ਇਸ ਦੀਆਂ ਕਈ ਚੋਟੀਆਂ ਨੂੰ ਨਵੀਆਂ ਉੱਚੀਆਂ ਪਰਬਤ-ਲੜੀਆਂ ਨਾਲੋਂ ਨੀਵਾਂ ਤੇ ਗੋਲ ਕਰ ਦਿੱਤਾ ਹੈ।"
+        "explanation": "ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਰੌਕੀ ਪਹਾੜ ਉੱਤਰੀ ਅਮਰੀਕਾ ਵਿੱਚ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP018-Q020",
     "cpId": "WGE-001-CP018",
-    "objective": "mountain-plain-relationship",
+    "objective": "peak-height-order",
     "difficulty": "Hard",
     "sourceIds": [
-      "WGE-PHY-018A",
-      "WGE-PHY-018B",
-      "NCERT-LANDFORMS"
+      "WORLDATLAS-SEVEN-SUMMITS"
     ],
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which pairing correctly places a major plain relative to a mountain range?",
+        "stem": "Which order of peaks is correct from the highest to the lowest?",
         "options": [
-          "Pampas — west of the Andes",
-          "West Siberian Plain — west of the Urals",
-          "Great Plains — east of the Rockies",
-          "North European Plain — east of the Urals"
+          "Denali → Aconcagua → Elbrus → Kilimanjaro",
+          "Kilimanjaro → Aconcagua → Denali → Elbrus",
+          "Aconcagua → Denali → Kilimanjaro → Elbrus",
+          "Aconcagua → Kilimanjaro → Elbrus → Denali"
         ],
-        "explanation": "The Great Plains lie east of the Rocky Mountains in central North America. The Pampas lie east, not west, of the Andes; the West Siberian Plain lies east of the Urals; and the North European Plain is west of the Urals."
+        "explanation": "Their heights are about 6,961 m, 6,190 m, 5,895 m and 5,642 m."
       },
       "hi": {
-        "stem": "कौन-सा युग्म एक प्रमुख मैदान को पर्वतमाला के सापेक्ष सही स्थान पर रखता है?",
+        "stem": "सबसे ऊँची से सबसे कम ऊँची चोटी का सही क्रम कौन-सा है?",
         "options": [
-          "पम्पास — एंडीज़ के पश्चिम में",
-          "पश्चिम साइबेरियाई मैदान — यूराल के पश्चिम में",
-          "ग्रेट प्लेन्स — रॉकी के पूर्व में",
-          "उत्तर यूरोपीय मैदान — यूराल के पूर्व में"
+          "डेनाली → अकोंकागुआ → एल्ब्रुस → किलिमंजारो",
+          "किलिमंजारो → अकोंकागुआ → डेनाली → एल्ब्रुस",
+          "अकोंकागुआ → डेनाली → किलिमंजारो → एल्ब्रुस",
+          "अकोंकागुआ → किलिमंजारो → एल्ब्रुस → डेनाली"
         ],
-        "explanation": "ग्रेट प्लेन्स मध्य उत्तरी अमेरिका में रॉकी पर्वतमाला के पूर्व में स्थित हैं। पम्पास एंडीज़ के पश्चिम में नहीं, पूर्व में हैं; पश्चिम साइबेरियाई मैदान यूराल के पूर्व में और उत्तर यूरोपीय मैदान यूराल के पश्चिम में है।"
+        "explanation": "इनकी ऊँचाई क्रमशः लगभग 6,961 मीटर, 6,190 मीटर, 5,895 मीटर और 5,642 मीटर है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਜੋੜ ਇੱਕ ਮੁੱਖ ਮੈਦਾਨ ਨੂੰ ਪਰਬਤ-ਲੜੀ ਦੇ ਮੁਕਾਬਲੇ ਸਹੀ ਥਾਂ ਰੱਖਦਾ ਹੈ?",
+        "stem": "ਸਭ ਤੋਂ ਉੱਚੀ ਤੋਂ ਸਭ ਤੋਂ ਨੀਵੀਂ ਚੋਟੀ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਪੰਪਾਸ — ਐਂਡੀਜ਼ ਦੇ ਪੱਛਮ ਵੱਲ",
-          "ਪੱਛਮੀ ਸਾਇਬੇਰੀਆਈ ਮੈਦਾਨ — ਯੂਰਾਲ ਦੇ ਪੱਛਮ ਵੱਲ",
-          "ਗ੍ਰੇਟ ਪਲੇਨਜ਼ — ਰੌਕੀ ਦੇ ਪੂਰਬ ਵੱਲ",
-          "ਉੱਤਰੀ ਯੂਰਪੀ ਮੈਦਾਨ — ਯੂਰਾਲ ਦੇ ਪੂਰਬ ਵੱਲ"
+          "ਡੇਨਾਲੀ → ਅਕੋਂਕਾਗੁਆ → ਐਲਬਰੁਸ → ਕਿਲੀਮੰਜਾਰੋ",
+          "ਕਿਲੀਮੰਜਾਰੋ → ਅਕੋਂਕਾਗੁਆ → ਡੇਨਾਲੀ → ਐਲਬਰੁਸ",
+          "ਅਕੋਂਕਾਗੁਆ → ਡੇਨਾਲੀ → ਕਿਲੀਮੰਜਾਰੋ → ਐਲਬਰੁਸ",
+          "ਅਕੋਂਕਾਗੁਆ → ਕਿਲੀਮੰਜਾਰੋ → ਐਲਬਰੁਸ → ਡੇਨਾਲੀ"
         ],
-        "explanation": "ਗ੍ਰੇਟ ਪਲੇਨਜ਼ ਮੱਧ ਉੱਤਰੀ ਅਮਰੀਕਾ ਵਿੱਚ ਰੌਕੀ ਪਰਬਤਾਂ ਦੇ ਪੂਰਬ ਵੱਲ ਹਨ। ਪੰਪਾਸ ਐਂਡੀਜ਼ ਦੇ ਪੱਛਮ ਨਹੀਂ, ਪੂਰਬ ਵੱਲ ਹਨ; ਪੱਛਮੀ ਸਾਇਬੇਰੀਆਈ ਮੈਦਾਨ ਯੂਰਾਲ ਦੇ ਪੂਰਬ ਅਤੇ ਉੱਤਰੀ ਯੂਰਪੀ ਮੈਦਾਨ ਯੂਰਾਲ ਦੇ ਪੱਛਮ ਵੱਲ ਹੈ।"
+        "explanation": "ਇਹਨਾਂ ਦੀ ਉਚਾਈ ਲੜੀਵਾਰ ਲਗਭਗ 6,961 ਮੀਟਰ, 6,190 ਮੀਟਰ, 5,895 ਮੀਟਰ ਅਤੇ 5,642 ਮੀਟਰ ਹੈ।"
       }
     }
   }

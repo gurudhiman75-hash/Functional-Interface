@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP016-Q001",
     "cpId": "WGE-001-CP016",
-    "objective": "north-atlantic-current-path",
+    "objective": "cause-of-tides",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-016A",
@@ -11,170 +11,167 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which warm current carries water from the Gulf of Mexico towards western Europe?",
+        "stem": "The main cause of ocean tides is the:",
         "options": [
-          "North Atlantic Drift",
-          "Labrador Current",
-          "Canary Current",
-          "Benguela Current"
+          "Gravitational pull of the Moon",
+          "Heat of the Earth's core",
+          "Movement of tectonic plates",
+          "Flow of rivers into the sea"
         ],
-        "explanation": "The Gulf Stream continues across the North Atlantic as the North Atlantic Drift. It carries relatively warm water towards western Europe."
+        "explanation": "The Sun also causes tides, but its effect is smaller because it is much farther away."
       },
       "hi": {
-        "stem": "मैक्सिको की खाड़ी से पश्चिमी यूरोप की ओर गर्म जल कौन-सी धारा ले जाती है?",
+        "stem": "महासागरों में ज्वार-भाटा आने का मुख्य कारण क्या है?",
         "options": [
-          "उत्तरी अटलांटिक प्रवाह",
-          "लैब्राडोर धारा",
-          "कैनरी धारा",
-          "बेंगुएला धारा"
+          "चंद्रमा का गुरुत्वाकर्षण",
+          "पृथ्वी के क्रोड की ऊष्मा",
+          "विवर्तनिक प्लेटों की गति",
+          "समुद्र में नदियों का गिरना"
         ],
-        "explanation": "गल्फ स्ट्रीम उत्तर अटलांटिक में आगे बढ़कर उत्तरी अटलांटिक प्रवाह कहलाती है। यह अपेक्षाकृत गर्म जल पश्चिमी यूरोप की ओर ले जाती है।"
+        "explanation": "सूर्य भी ज्वार लाता है, पर बहुत दूर होने के कारण उसका प्रभाव कम होता है।"
       },
       "pa": {
-        "stem": "ਮੈਕਸੀਕੋ ਦੀ ਖਾੜੀ ਤੋਂ ਪੱਛਮੀ ਯੂਰਪ ਵੱਲ ਗਰਮ ਪਾਣੀ ਕਿਹੜੀ ਧਾਰਾ ਲੈ ਜਾਂਦੀ ਹੈ?",
+        "stem": "ਮਹਾਂਸਾਗਰਾਂ ਵਿੱਚ ਜਵਾਰ-ਭਾਟਾ ਆਉਣ ਦਾ ਮੁੱਖ ਕਾਰਨ ਕੀ ਹੈ?",
         "options": [
-          "ਉੱਤਰੀ ਐਟਲਾਂਟਿਕ ਡ੍ਰਿਫਟ",
-          "ਲੈਬਰਾਡੋਰ ਧਾਰਾ",
-          "ਕੈਨਰੀ ਧਾਰਾ",
-          "ਬੇਂਗੁਏਲਾ ਧਾਰਾ"
+          "ਚੰਦ ਦੀ ਗੁਰੂਤਾ ਖਿੱਚ",
+          "ਧਰਤੀ ਦੇ ਕੋਰ ਦੀ ਗਰਮੀ",
+          "ਧਰਤੀ ਦੀਆਂ ਪਲੇਟਾਂ ਦਾ ਖਿਸਕਣਾ",
+          "ਸਮੁੰਦਰ ਵਿੱਚ ਦਰਿਆਵਾਂ ਦਾ ਡਿੱਗਣਾ"
         ],
-        "explanation": "ਗਲਫ਼ ਸਟ੍ਰੀਮ ਉੱਤਰੀ ਐਟਲਾਂਟਿਕ ਵਿੱਚ ਅੱਗੇ ਵਧ ਕੇ ਉੱਤਰੀ ਐਟਲਾਂਟਿਕ ਡ੍ਰਿਫਟ ਕਹਾਉਂਦੀ ਹੈ। ਇਹ ਤੁਲਨਾਤਮਕ ਗਰਮ ਪਾਣੀ ਪੱਛਮੀ ਯੂਰਪ ਵੱਲ ਲੈ ਜਾਂਦੀ ਹੈ।"
+        "explanation": "ਸੂਰਜ ਵੀ ਜਵਾਰ ਲਿਆਉਂਦਾ ਹੈ, ਪਰ ਬਹੁਤ ਦੂਰ ਹੋਣ ਕਾਰਨ ਉਸ ਦਾ ਅਸਰ ਘੱਟ ਹੁੰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q002",
     "cpId": "WGE-001-CP016",
-    "objective": "kuroshio-location",
+    "objective": "daily-tides",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-PHY-016A",
-      "WGE-PHY-016B"
+      "LUMEN-TIDES"
     ],
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which warm current flows northward past Japan?",
+        "stem": "On most coasts, how many high tides occur in a day?",
         "options": [
-          "California Current",
-          "Oyashio Current",
-          "Kuroshio Current",
-          "Peru Current"
+          "One",
+          "Four",
+          "Two",
+          "Six"
         ],
-        "explanation": "The Kuroshio is a warm western boundary current of the North Pacific that flows along Japan. The cold Oyashio approaches from the north."
+        "explanation": "There are also two low tides each day on most coasts."
       },
       "hi": {
-        "stem": "जापान के पास उत्तर की ओर कौन-सी गर्म धारा बहती है?",
+        "stem": "अधिकांश तटों पर एक दिन में कितनी बार उच्च ज्वार आता है?",
         "options": [
-          "कैलिफ़ोर्निया धारा",
-          "ओयाशियो धारा",
-          "कुरोशियो धारा",
-          "पेरू धारा"
+          "एक",
+          "चार",
+          "दो",
+          "छह"
         ],
-        "explanation": "कुरोशियो उत्तर प्रशांत की गर्म पश्चिमी सीमांत धारा है, जो जापान के साथ बहती है। ठंडी ओयाशियो धारा उत्तर से आती है।"
+        "explanation": "अधिकांश तटों पर दिन में दो बार निम्न ज्वार भी आता है।"
       },
       "pa": {
-        "stem": "ਜਪਾਨ ਦੇ ਨੇੜੇ ਉੱਤਰ ਵੱਲ ਕਿਹੜੀ ਗਰਮ ਧਾਰਾ ਵਗਦੀ ਹੈ?",
+        "stem": "ਬਹੁਤੇ ਤੱਟਾਂ ਉੱਤੇ ਇੱਕ ਦਿਨ ਵਿੱਚ ਕਿੰਨੀ ਵਾਰ ਉੱਚਾ ਜਵਾਰ ਆਉਂਦਾ ਹੈ?",
         "options": [
-          "ਕੈਲੀਫ਼ੋਰਨੀਆ ਧਾਰਾ",
-          "ਓਯਾਸ਼ਿਓ ਧਾਰਾ",
-          "ਕੁਰੋਸ਼ਿਓ ਧਾਰਾ",
-          "ਪੇਰੂ ਧਾਰਾ"
+          "ਇੱਕ",
+          "ਚਾਰ",
+          "ਦੋ",
+          "ਛੇ"
         ],
-        "explanation": "ਕੁਰੋਸ਼ਿਓ ਉੱਤਰੀ ਪ੍ਰਸ਼ਾਂਤ ਦੀ ਗਰਮ ਪੱਛਮੀ ਸੀਮਾਈ ਧਾਰਾ ਹੈ, ਜੋ ਜਪਾਨ ਦੇ ਨਾਲ ਵਗਦੀ ਹੈ। ਠੰਢੀ ਓਯਾਸ਼ਿਓ ਧਾਰਾ ਉੱਤਰ ਵੱਲੋਂ ਆਉਂਦੀ ਹੈ।"
+        "explanation": "ਬਹੁਤੇ ਤੱਟਾਂ ਉੱਤੇ ਦਿਨ ਵਿੱਚ ਦੋ ਵਾਰ ਪਾਣੀ ਹੇਠਾਂ ਵੀ ਉਤਰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q003",
     "cpId": "WGE-001-CP016",
-    "objective": "california-current-coast",
+    "objective": "bay-of-fundy",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-PHY-016A",
-      "WGE-PHY-016B"
+      "NOAA-HIGHEST-TIDE"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which cold current flows southward along the west coast of North America?",
+        "stem": "The highest tides in the world occur in the:",
         "options": [
-          "Gulf Stream",
-          "California Current",
-          "Kuroshio Current",
-          "Brazil Current"
+          "Bay of Bengal",
+          "Bay of Fundy",
+          "Hudson Bay",
+          "Bay of Biscay"
         ],
-        "explanation": "The California Current flows southward along the western coast of North America. It is part of the North Pacific circulation."
+        "explanation": "It lies on the Atlantic coast of Canada. The water level there can change by about 16 m."
       },
       "hi": {
-        "stem": "उत्तरी अमेरिका के पश्चिमी तट के साथ दक्षिण की ओर कौन-सी ठंडी धारा बहती है?",
+        "stem": "विश्व के सबसे ऊँचे ज्वार कहाँ आते हैं?",
         "options": [
-          "गल्फ स्ट्रीम",
-          "कैलिफ़ोर्निया धारा",
-          "कुरोशियो धारा",
-          "ब्राज़ील धारा"
+          "बंगाल की खाड़ी",
+          "फ़ंडी की खाड़ी",
+          "हडसन की खाड़ी",
+          "बिस्के की खाड़ी"
         ],
-        "explanation": "कैलिफ़ोर्निया धारा उत्तरी अमेरिका के पश्चिमी तट के साथ दक्षिण की ओर बहती है। यह उत्तर प्रशांत महासागरीय परिसंचरण का हिस्सा है।"
+        "explanation": "यह कनाडा के अटलांटिक तट पर है। वहाँ जल स्तर लगभग 16 मीटर तक बदल सकता है।"
       },
       "pa": {
-        "stem": "ਉੱਤਰੀ ਅਮਰੀਕਾ ਦੇ ਪੱਛਮੀ ਤਟ ਨਾਲ ਦੱਖਣ ਵੱਲ ਕਿਹੜੀ ਠੰਢੀ ਧਾਰਾ ਵਗਦੀ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਉੱਚੇ ਜਵਾਰ ਕਿੱਥੇ ਆਉਂਦੇ ਹਨ?",
         "options": [
-          "ਗਲਫ਼ ਸਟ੍ਰੀਮ",
-          "ਕੈਲੀਫ਼ੋਰਨੀਆ ਧਾਰਾ",
-          "ਕੁਰੋਸ਼ਿਓ ਧਾਰਾ",
-          "ਬ੍ਰਾਜ਼ੀਲ ਧਾਰਾ"
+          "ਬੰਗਾਲ ਦੀ ਖਾੜੀ",
+          "ਫੰਡੀ ਦੀ ਖਾੜੀ",
+          "ਹਡਸਨ ਦੀ ਖਾੜੀ",
+          "ਬਿਸਕੇ ਦੀ ਖਾੜੀ"
         ],
-        "explanation": "ਕੈਲੀਫ਼ੋਰਨੀਆ ਧਾਰਾ ਉੱਤਰੀ ਅਮਰੀਕਾ ਦੇ ਪੱਛਮੀ ਤਟ ਨਾਲ ਦੱਖਣ ਵੱਲ ਵਗਦੀ ਹੈ। ਇਹ ਉੱਤਰੀ ਪ੍ਰਸ਼ਾਂਤ ਦੇ ਜਲ-ਪਰਿਸੰਚਾਰ ਦਾ ਹਿੱਸਾ ਹੈ।"
+        "explanation": "ਇਹ ਕੈਨੇਡਾ ਦੇ ਅਟਲਾਂਟਿਕ ਤੱਟ ਉੱਤੇ ਹੈ। ਉੱਥੇ ਪਾਣੀ ਦਾ ਪੱਧਰ ਲਗਭਗ 16 ਮੀਟਰ ਤੱਕ ਬਦਲ ਸਕਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q004",
     "cpId": "WGE-001-CP016",
-    "objective": "peru-current-upwelling",
+    "objective": "high-tide-interval",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-PHY-016A",
-      "WGE-PHY-016B"
+      "LUMEN-TIDES"
     ],
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which current and process help support rich fisheries off the west coast of South America?",
+        "stem": "What is the usual time between one high tide and the next?",
         "options": [
-          "Brazil Current and downwelling",
-          "Agulhas Current and coral growth",
-          "Canary Current and river deposition",
-          "Peru Current and coastal upwelling"
+          "6 hours",
+          "18 hours 30 minutes",
+          "24 hours",
+          "12 hours 25 minutes"
         ],
-        "explanation": "The cold Peru (Humboldt) Current flows north along the coast. Winds can move surface water offshore, allowing nutrient-rich deeper water to rise and support productive fisheries."
+        "explanation": "The Moon moves ahead in its orbit, so each day's tides come about 50 minutes later."
       },
       "hi": {
-        "stem": "दक्षिण अमेरिका के पश्चिमी तट के पास समृद्ध मत्स्य क्षेत्र बनाने में कौन-सी धारा और प्रक्रिया सहायक हैं?",
+        "stem": "एक उच्च ज्वार और अगले उच्च ज्वार के बीच सामान्यतः कितना समय होता है?",
         "options": [
-          "ब्राज़ील धारा और अधोगमन",
-          "अगुलहास धारा और प्रवाल वृद्धि",
-          "कैनरी धारा और नदी निक्षेप",
-          "पेरू धारा और तट के पास गहरे जल का ऊपर उठना"
+          "6 घंटे",
+          "18 घंटे 30 मिनट",
+          "24 घंटे",
+          "12 घंटे 25 मिनट"
         ],
-        "explanation": "ठंडी पेरू (हम्बोल्ट) धारा तट के साथ उत्तर की ओर बहती है। पवन सतही जल को तट से दूर ले जा सकती हैं, जिससे पोषक तत्त्वों वाला गहरा जल ऊपर उठता है और मत्स्य क्षेत्र समृद्ध होते हैं।"
+        "explanation": "चंद्रमा अपनी कक्षा में आगे बढ़ता है, इसलिए हर दिन ज्वार लगभग 50 मिनट देर से आता है।"
       },
       "pa": {
-        "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਪੱਛਮੀ ਤਟ ਨੇੜੇ ਭਰਪੂਰ ਮੱਛੀ-ਖੇਤਰ ਬਣਾਉਣ ਵਿੱਚ ਕਿਹੜੀ ਧਾਰਾ ਅਤੇ ਪ੍ਰਕਿਰਿਆ ਸਹਾਇਕ ਹਨ?",
+        "stem": "ਇੱਕ ਉੱਚੇ ਜਵਾਰ ਅਤੇ ਅਗਲੇ ਉੱਚੇ ਜਵਾਰ ਵਿਚਕਾਰ ਆਮ ਤੌਰ ’ਤੇ ਕਿੰਨਾ ਸਮਾਂ ਹੁੰਦਾ ਹੈ?",
         "options": [
-          "ਬ੍ਰਾਜ਼ੀਲ ਧਾਰਾ ਅਤੇ ਹੇਠਾਂ ਡੁੱਬਣਾ",
-          "ਅਗੁਲਹਾਸ ਧਾਰਾ ਅਤੇ ਪਰਾਲੀ ਦਾ ਵਾਧਾ",
-          "ਕੈਨਰੀ ਧਾਰਾ ਅਤੇ ਦਰਿਆਈ ਜਮਾਅ",
-          "ਪੇਰੂ ਧਾਰਾ ਅਤੇ ਤਟ ਨੇੜੇ ਡੂੰਘੇ ਪਾਣੀ ਦਾ ਉੱਪਰ ਆਉਣਾ"
+          "6 ਘੰਟੇ",
+          "18 ਘੰਟੇ 30 ਮਿੰਟ",
+          "24 ਘੰਟੇ",
+          "12 ਘੰਟੇ 25 ਮਿੰਟ"
         ],
-        "explanation": "ਠੰਢੀ ਪੇਰੂ (ਹੰਬੋਲਟ) ਧਾਰਾ ਤਟ ਨਾਲ ਉੱਤਰ ਵੱਲ ਵਗਦੀ ਹੈ। ਹਵਾਵਾਂ ਸਤਹੀ ਪਾਣੀ ਨੂੰ ਤਟ ਤੋਂ ਦੂਰ ਧੱਕ ਸਕਦੀਆਂ ਹਨ, ਜਿਸ ਨਾਲ ਪੋਸ਼ਕ ਤੱਤਾਂ ਵਾਲਾ ਡੂੰਘਾ ਪਾਣੀ ਉੱਪਰ ਆਉਂਦਾ ਹੈ ਅਤੇ ਮੱਛੀ-ਖੇਤਰ ਉਪਜਾਊ ਬਣਦੇ ਹਨ।"
+        "explanation": "ਚੰਦ ਆਪਣੇ ਪੰਧ ਉੱਤੇ ਅੱਗੇ ਵਧਦਾ ਹੈ, ਇਸ ਲਈ ਹਰ ਰੋਜ਼ ਜਵਾਰ ਲਗਭਗ 50 ਮਿੰਟ ਦੇਰ ਨਾਲ ਆਉਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q005",
     "cpId": "WGE-001-CP016",
-    "objective": "benguela-upwelling",
+    "objective": "monsoon-drift",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-016A",
@@ -183,41 +180,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "The Benguela Current and coastal upwelling are characteristic of which coast?",
+        "stem": "In which ocean do the surface currents of the northern part change direction with the monsoon?",
         "options": [
-          "South-western Africa",
-          "Eastern South America",
-          "Western Europe",
-          "Eastern Australia"
+          "Indian Ocean",
+          "Atlantic Ocean",
+          "Pacific Ocean",
+          "Arctic Ocean"
         ],
-        "explanation": "The cold Benguela Current flows northward off south-western Africa. Upwelling in this region brings nutrients toward the surface and supports major fisheries."
+        "explanation": "The monsoon winds blow from opposite directions in summer and winter, and the currents follow them."
       },
       "hi": {
-        "stem": "बेंगुएला धारा और तट के पास गहरे जल का ऊपर उठना किस तट की विशेषता हैं?",
+        "stem": "किस महासागर के उत्तरी भाग की सतही धाराएँ मानसून के साथ दिशा बदलती हैं?",
         "options": [
-          "दक्षिण-पश्चिमी अफ्रीका",
-          "दक्षिण अमेरिका का पूर्वी तट",
-          "पश्चिमी यूरोप",
-          "पूर्वी ऑस्ट्रेलिया"
+          "हिंद महासागर",
+          "अटलांटिक महासागर",
+          "प्रशांत महासागर",
+          "आर्कटिक महासागर"
         ],
-        "explanation": "ठंडी बेंगुएला धारा दक्षिण-पश्चिमी अफ्रीका के तट से उत्तर की ओर बहती है। यहाँ अपवेलिंग पोषक तत्त्वों को सतह तक लाती है और मत्स्य क्षेत्र को सहारा देती है।"
+        "explanation": "मानसूनी पवनें ग्रीष्म और शीत ऋतु में विपरीत दिशाओं से चलती हैं और धाराएँ उनके साथ चलती हैं।"
       },
       "pa": {
-        "stem": "ਬੇਂਗੁਏਲਾ ਧਾਰਾ ਅਤੇ ਤਟ ਨੇੜੇ ਡੂੰਘੇ ਪਾਣੀ ਦਾ ਉੱਪਰ ਆਉਣਾ ਕਿਹੜੇ ਤਟ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਹਨ?",
+        "stem": "ਕਿਹੜੇ ਮਹਾਂਸਾਗਰ ਦੇ ਉੱਤਰੀ ਹਿੱਸੇ ਦੀਆਂ ਸਤਹੀ ਧਾਰਾਵਾਂ ਮਾਨਸੂਨ ਨਾਲ ਦਿਸ਼ਾ ਬਦਲਦੀਆਂ ਹਨ?",
         "options": [
-          "ਦੱਖਣ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ",
-          "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦਾ ਪੂਰਬੀ ਤਟ",
-          "ਪੱਛਮੀ ਯੂਰਪ",
-          "ਪੂਰਬੀ ਆਸਟ੍ਰੇਲੀਆ"
+          "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+          "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ",
+          "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ",
+          "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ"
         ],
-        "explanation": "ਠੰਢੀ ਬੇਂਗੁਏਲਾ ਧਾਰਾ ਦੱਖਣ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਦੇ ਤਟ ਨਾਲ ਉੱਤਰ ਵੱਲ ਵਗਦੀ ਹੈ। ਇੱਥੇ ਉੱਪਰ-ਉਠਾਅ ਪੋਸ਼ਕ ਤੱਤਾਂ ਨੂੰ ਸਤਹ ਤੱਕ ਲਿਆਉਂਦਾ ਹੈ ਅਤੇ ਮੱਛੀ-ਖੇਤਰਾਂ ਨੂੰ ਸਹਾਰਾ ਦਿੰਦਾ ਹੈ।"
+        "explanation": "ਮਾਨਸੂਨੀ ਹਵਾਵਾਂ ਗਰਮੀਆਂ ਅਤੇ ਸਰਦੀਆਂ ਵਿੱਚ ਉਲਟ ਦਿਸ਼ਾਵਾਂ ਤੋਂ ਵਗਦੀਆਂ ਹਨ ਅਤੇ ਧਾਰਾਵਾਂ ਉਹਨਾਂ ਦੇ ਨਾਲ ਚੱਲਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q006",
     "cpId": "WGE-001-CP016",
-    "objective": "labrador-fog-meeting",
+    "objective": "newfoundland-fog",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-016A",
@@ -226,41 +223,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Dense fog near the Grand Banks off Newfoundland is often linked to the meeting of which currents?",
+        "stem": "Dense fog forms off Newfoundland because which two currents meet there?",
         "options": [
-          "Gulf Stream and Canary Current",
-          "Kuroshio and Oyashio currents",
-          "Brazil and Falkland currents",
-          "Gulf Stream and Labrador Current"
+          "Kuroshio and Oyashio Currents",
+          "Brazil and Falkland Currents",
+          "Gulf Stream and Labrador Current",
+          "Gulf Stream and Canary Current"
         ],
-        "explanation": "The warm Gulf Stream and cold Labrador Current meet near the Grand Banks. Their contrasting temperatures favour fog where moist air is cooled."
+        "explanation": "Warm, moist air cools quickly over the cold Labrador Current."
       },
       "hi": {
-        "stem": "न्यूफ़ाउंडलैंड के पास ग्रैंड बैंक क्षेत्र में घना कोहरा प्रायः किन धाराओं के मिलने से जुड़ा है?",
+        "stem": "न्यूफ़ाउंडलैंड के पास घना कोहरा किन दो धाराओं के मिलने से बनता है?",
         "options": [
-          "गल्फ स्ट्रीम और कैनरी धारा",
           "कुरोशियो और ओयाशियो धाराएँ",
           "ब्राज़ील और फ़ॉकलैंड धाराएँ",
-          "गल्फ स्ट्रीम और लैब्राडोर धारा"
+          "गल्फ़ स्ट्रीम और लैब्राडोर धारा",
+          "गल्फ़ स्ट्रीम और कैनरी धारा"
         ],
-        "explanation": "ग्रैंड बैंक के पास गर्म गल्फ स्ट्रीम और ठंडी लैब्राडोर धारा मिलती हैं। तापमान के इस अंतर से नम वायु ठंडी होकर कोहरा बना सकती है।"
+        "explanation": "गर्म, नम हवा ठंडी लैब्राडोर धारा के ऊपर तेज़ी से ठंडी होती है।"
       },
       "pa": {
-        "stem": "ਨਿਊਫਾਊਂਡਲੈਂਡ ਨੇੜੇ ਗ੍ਰੈਂਡ ਬੈਂਕਸ ਦਾ ਸੰਘਣਾ ਕੋਹਰਾ ਅਕਸਰ ਕਿਹੜੀਆਂ ਧਾਰਾਵਾਂ ਦੇ ਮਿਲਾਪ ਨਾਲ ਜੁੜਿਆ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਨਿਊਫਾਊਂਡਲੈਂਡ ਨੇੜੇ ਸੰਘਣੀ ਧੁੰਦ ਕਿਹੜੀਆਂ ਦੋ ਧਾਰਾਵਾਂ ਦੇ ਮਿਲਣ ਨਾਲ ਬਣਦੀ ਹੈ?",
         "options": [
-          "ਗਲਫ਼ ਸਟ੍ਰੀਮ ਅਤੇ ਕੈਨਰੀ ਧਾਰਾ",
           "ਕੁਰੋਸ਼ਿਓ ਅਤੇ ਓਯਾਸ਼ਿਓ ਧਾਰਾਵਾਂ",
           "ਬ੍ਰਾਜ਼ੀਲ ਅਤੇ ਫ਼ਾਕਲੈਂਡ ਧਾਰਾਵਾਂ",
-          "ਗਲਫ਼ ਸਟ੍ਰੀਮ ਅਤੇ ਲੈਬਰਾਡੋਰ ਧਾਰਾ"
+          "ਗਲਫ਼ ਸਟਰੀਮ ਅਤੇ ਲੈਬਰਾਡੋਰ ਧਾਰਾ",
+          "ਗਲਫ਼ ਸਟਰੀਮ ਅਤੇ ਕੈਨਰੀ ਧਾਰਾ"
         ],
-        "explanation": "ਗ੍ਰੈਂਡ ਬੈਂਕਸ ਨੇੜੇ ਗਰਮ ਗਲਫ਼ ਸਟ੍ਰੀਮ ਅਤੇ ਠੰਢੀ ਲੈਬਰਾਡੋਰ ਧਾਰਾ ਮਿਲਦੀਆਂ ਹਨ। ਤਾਪਮਾਨ ਦੇ ਇਸ ਫ਼ਰਕ ਨਾਲ ਨਮੀ ਵਾਲੀ ਹਵਾ ਠੰਢੀ ਹੋ ਕੇ ਕੋਹਰਾ ਬਣਾ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਗਰਮ, ਨਮ ਹਵਾ ਠੰਢੀ ਲੈਬਰਾਡੋਰ ਧਾਰਾ ਉੱਪਰ ਛੇਤੀ ਠੰਢੀ ਹੋ ਜਾਂਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q007",
     "cpId": "WGE-001-CP016",
-    "objective": "warm-current-coastal-moderation",
+    "objective": "upwelling-fish",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-016A",
@@ -269,41 +266,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "How can a warm ocean current affect a nearby coast?",
+        "stem": "Why are the waters off Peru rich in fish?",
         "options": [
-          "It always prevents rainfall",
-          "It can moderate temperatures and add moisture to onshore air",
-          "It makes every nearby desert humid",
-          "It stops seasonal winds"
+          "Many large rivers fall there",
+          "Cold water rich in nutrients rises there",
+          "The sea there is frozen in winter",
+          "The water there has no salt"
         ],
-        "explanation": "A warm current can transfer heat to the air above it and increase moisture available to onshore winds. The local effect still depends on prevailing winds, relief and other climate controls."
+        "explanation": "This rise of deep water is called upwelling. It helps plankton to grow."
       },
       "hi": {
-        "stem": "गर्म महासागरीय धारा निकटवर्ती तट की जलवायु को कैसे प्रभावित कर सकती है?",
+        "stem": "पेरू के पास के समुद्र में मछलियाँ बहुत अधिक क्यों हैं?",
         "options": [
-          "यह वर्षा को हमेशा रोक देती है",
-          "यह तापमान को संतुलित कर सकती है और तटीय वायु में नमी बढ़ा सकती है",
-          "यह हर निकटवर्ती मरुस्थल को आर्द्र बना देती है",
-          "यह मौसमी पवनों को रोक देती है"
+          "वहाँ कई बड़ी नदियाँ गिरती हैं",
+          "पोषक तत्वों से भरपूर ठंडा जल ऊपर आता है",
+          "शीत ऋतु में वहाँ समुद्र जम जाता है",
+          "वहाँ के जल में नमक नहीं है"
         ],
-        "explanation": "गर्म धारा अपने ऊपर की वायु को ऊष्मा दे सकती है और तट की ओर आने वाली पवनों में नमी बढ़ा सकती है। वास्तविक प्रभाव पवनों, स्थलरूप और अन्य जलवायु कारकों पर भी निर्भर करता है।"
+        "explanation": "गहरे जल के ऊपर आने को उत्प्रवाह (अपवेलिंग) कहते हैं। इससे प्लवक बढ़ता है।"
       },
       "pa": {
-        "stem": "ਗਰਮ ਸਮੁੰਦਰੀ ਧਾਰਾ ਨੇੜਲੇ ਤਟ ਦੇ ਮੌਸਮ ਨੂੰ ਕਿਵੇਂ ਪ੍ਰਭਾਵਿਤ ਕਰ ਸਕਦੀ ਹੈ?",
+        "stem": "ਪੇਰੂ ਨੇੜਲੇ ਸਮੁੰਦਰ ਵਿੱਚ ਮੱਛੀਆਂ ਬਹੁਤ ਵੱਧ ਕਿਉਂ ਹਨ?",
         "options": [
-          "ਇਹ ਮੀਂਹ ਨੂੰ ਹਮੇਸ਼ਾ ਰੋਕ ਦਿੰਦੀ ਹੈ",
-          "ਇਹ ਤਾਪਮਾਨ ਨੂੰ ਸੰਤੁਲਿਤ ਕਰ ਸਕਦੀ ਹੈ ਅਤੇ ਤਟੀ ਹਵਾ ਵਿੱਚ ਨਮੀ ਵਧਾ ਸਕਦੀ ਹੈ",
-          "ਇਹ ਹਰ ਨੇੜਲੇ ਰੇਗਿਸਤਾਨ ਨੂੰ ਨਮੀ ਵਾਲਾ ਬਣਾ ਦਿੰਦੀ ਹੈ",
-          "ਇਹ ਮੌਸਮੀ ਹਵਾਵਾਂ ਰੋਕ ਦਿੰਦੀ ਹੈ"
+          "ਉੱਥੇ ਕਈ ਵੱਡੇ ਦਰਿਆ ਡਿੱਗਦੇ ਹਨ",
+          "ਖੁਰਾਕੀ ਤੱਤਾਂ ਨਾਲ ਭਰਪੂਰ ਠੰਢਾ ਪਾਣੀ ਉੱਪਰ ਆਉਂਦਾ ਹੈ",
+          "ਸਰਦੀਆਂ ਵਿੱਚ ਉੱਥੇ ਸਮੁੰਦਰ ਜੰਮ ਜਾਂਦਾ ਹੈ",
+          "ਉੱਥੋਂ ਦੇ ਪਾਣੀ ਵਿੱਚ ਲੂਣ ਨਹੀਂ ਹੈ"
         ],
-        "explanation": "ਗਰਮ ਧਾਰਾ ਆਪਣੇ ਉੱਪਰਲੀ ਹਵਾ ਨੂੰ ਗਰਮੀ ਦੇ ਸਕਦੀ ਹੈ ਅਤੇ ਤਟ ਵੱਲ ਆਉਂਦੀਆਂ ਹਵਾਵਾਂ ਵਿੱਚ ਨਮੀ ਵਧਾ ਸਕਦੀ ਹੈ। ਅਸਲ ਅਸਰ ਹਵਾਵਾਂ, ਭੂ-ਆਕਾਰ ਅਤੇ ਹੋਰ ਮੌਸਮੀ ਕਾਰਕਾਂ ਉੱਤੇ ਵੀ ਨਿਰਭਰ ਕਰਦਾ ਹੈ।"
+        "explanation": "ਡੂੰਘੇ ਪਾਣੀ ਦੇ ਉੱਪਰ ਆਉਣ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਅਪਵੈਲਿੰਗ ਕਹਿੰਦੇ ਹਨ। ਇਸ ਨਾਲ ਪਲੈਂਕਟਨ ਵਧਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q008",
     "cpId": "WGE-001-CP016",
-    "objective": "coastal-upwelling-mechanism",
+    "objective": "sargasso-sea",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-016A",
@@ -312,41 +309,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "What happens during coastal upwelling?",
+        "stem": "The Sargasso Sea, known for its floating seaweed, lies in which ocean?",
         "options": [
-          "Warm surface water sinks at a river mouth",
-          "Tides expose the continental shelf",
-          "A current carries coral fragments shoreward",
-          "Deep, nutrient-rich water rises as surface water moves away"
+          "South Pacific Ocean",
+          "Indian Ocean",
+          "Arctic Ocean",
+          "North Atlantic Ocean"
         ],
-        "explanation": "Upwelling brings deeper water toward the surface, commonly where winds move surface water away from a coast. The rising water often carries nutrients that support marine food webs."
+        "explanation": "It has no land boundary. Ocean currents surround it on all sides."
       },
       "hi": {
-        "stem": "तट के पास गहरा जल ऊपर उठने पर क्या होता है?",
+        "stem": "तैरते समुद्री शैवाल के लिए प्रसिद्ध सारगैसो सागर किस महासागर में है?",
         "options": [
-          "नदी के मुहाने पर गर्म सतही जल नीचे उतरता है",
-          "ज्वार महाद्वीपीय मग्नतट को उजागर करता है",
-          "धारा प्रवाल के टुकड़ों को तट की ओर ले जाती है",
-          "सतही जल हटने पर पोषक तत्त्वों वाला गहरा जल ऊपर उठता है"
+          "दक्षिण प्रशांत महासागर",
+          "हिंद महासागर",
+          "आर्कटिक महासागर",
+          "उत्तर अटलांटिक महासागर"
         ],
-        "explanation": "इस प्रक्रिया में गहरा जल सतह की ओर आता है; यह अक्सर तब होता है जब पवन तट के पास का सतही जल दूर ले जाती हैं। ऊपर आया जल पोषक तत्त्व लाकर समुद्री खाद्य-जाल को सहारा दे सकता है।"
+        "explanation": "इसकी कोई स्थल सीमा नहीं है। यह चारों ओर से महासागरीय धाराओं से घिरा है।"
       },
       "pa": {
-        "stem": "ਤਟ ਨੇੜੇ ਡੂੰਘੇ ਪਾਣੀ ਦਾ ਉੱਪਰ ਆਉਣਾ ਦੌਰਾਨ ਕੀ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਤੈਰਦੀ ਸਮੁੰਦਰੀ ਕਾਈ ਲਈ ਮਸ਼ਹੂਰ ਸਾਰਗਾਸੋ ਸਾਗਰ ਕਿਹੜੇ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਦਰਿਆ ਦੇ ਮੁਹਾਣੇ ਉੱਤੇ ਗਰਮ ਸਤਹੀ ਪਾਣੀ ਹੇਠਾਂ ਜਾਂਦਾ ਹੈ",
-          "ਜਵਾਰ ਮਹਾਂਦੀਪੀ ਸ਼ੈਲਫ਼ ਨੂੰ ਉਘਾੜਦਾ ਹੈ",
-          "ਧਾਰਾ ਪਰਾਲੀ ਦੇ ਟੁਕੜੇ ਤਟ ਵੱਲ ਲਿਆਉਂਦੀ ਹੈ",
-          "ਸਤਹੀ ਪਾਣੀ ਦੂਰ ਜਾਣ ਨਾਲ ਪੋਸ਼ਕ ਤੱਤਾਂ ਵਾਲਾ ਡੂੰਘਾ ਪਾਣੀ ਉੱਪਰ ਆਉਂਦਾ ਹੈ"
+          "ਦੱਖਣੀ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ",
+          "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+          "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ",
+          "ਉੱਤਰੀ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ"
         ],
-        "explanation": "ਉੱਪਰ-ਉਠਾਅ ਵਿੱਚ ਡੂੰਘਾ ਪਾਣੀ ਸਤਹ ਵੱਲ ਆਉਂਦਾ ਹੈ; ਇਹ ਅਕਸਰ ਉਸ ਵੇਲੇ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਹਵਾਵਾਂ ਤਟ ਨੇੜੇ ਦਾ ਸਤਹੀ ਪਾਣੀ ਦੂਰ ਲੈ ਜਾਂਦੀਆਂ ਹਨ। ਉੱਪਰ ਆਇਆ ਪਾਣੀ ਪੋਸ਼ਕ ਤੱਤ ਲਿਆ ਕੇ ਸਮੁੰਦਰੀ ਖੁਰਾਕੀ ਜਾਲ ਨੂੰ ਸਹਾਰਾ ਦਿੰਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਦੀ ਕੋਈ ਜ਼ਮੀਨੀ ਹੱਦ ਨਹੀਂ ਹੈ। ਇਹ ਚਾਰੇ ਪਾਸਿਓਂ ਸਮੁੰਦਰੀ ਧਾਰਾਵਾਂ ਨਾਲ ਘਿਰਿਆ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q009",
     "cpId": "WGE-001-CP016",
-    "objective": "tide-versus-current",
+    "objective": "coral-polyps",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-016C"
@@ -354,125 +351,125 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which statement distinguishes a tide from an ocean current?",
+        "stem": "Coral reefs are built by tiny sea animals called:",
         "options": [
-          "A tide is a periodic change in sea level; a current is directed water movement",
-          "A tide is a river flood; a current is any wave",
-          "A tide moves only eastward; a current moves only westward",
-          "A tide is caused by wind alone; a current only by the Moon"
+          "Polyps",
+          "Plankton",
+          "Jellyfish",
+          "Sponges"
         ],
-        "explanation": "Tides are regular rises and falls in sea level, mainly linked to the gravitational effects of the Moon and Sun. Currents are flows of water and can be driven by wind, density differences or tides."
+        "explanation": "Their hard skeletons of calcium carbonate collect over many years and form reefs."
       },
       "hi": {
-        "stem": "ज्वार-भाटा और महासागरीय धारा में सही अंतर कौन-सा है?",
+        "stem": "प्रवाल भित्तियाँ किन सूक्ष्म समुद्री जीवों से बनती हैं?",
         "options": [
-          "ज्वार-भाटा समुद्र-स्तर का आवर्ती परिवर्तन है; धारा जल का एक दिशा में प्रवाह है",
-          "ज्वार-भाटा नदी की बाढ़ है; धारा कोई भी लहर है",
-          "ज्वार-भाटा केवल पूर्व की ओर चलता है; धारा केवल पश्चिम की ओर",
-          "ज्वार-भाटा केवल पवन से और धारा केवल चंद्रमा से बनती है"
+          "पॉलिप",
+          "प्लवक",
+          "जेलीफ़िश",
+          "स्पंज"
         ],
-        "explanation": "ज्वार-भाटा समुद्र-स्तर का नियमित उठना-गिरना है, जो मुख्यतः चंद्रमा और सूर्य के गुरुत्वीय प्रभाव से जुड़ा है। धाराएँ जल का प्रवाह हैं; उन्हें पवन, घनत्व-अंतर या ज्वारीय गति चला सकती है।"
+        "explanation": "इनके कैल्शियम कार्बोनेट के कठोर कंकाल वर्षों तक जमा होकर भित्ति बनाते हैं।"
       },
       "pa": {
-        "stem": "ਜਵਾਰ-ਭਾਟੇ ਅਤੇ ਸਮੁੰਦਰੀ ਧਾਰਾ ਵਿੱਚ ਸਹੀ ਫ਼ਰਕ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਮੂੰਗੇ ਦੀਆਂ ਚੱਟਾਨਾਂ ਕਿਹੜੇ ਨਿੱਕੇ ਸਮੁੰਦਰੀ ਜੀਵਾਂ ਤੋਂ ਬਣਦੀਆਂ ਹਨ?",
         "options": [
-          "ਜਵਾਰ-ਭਾਟਾ ਸਮੁੰਦਰ-ਪੱਧਰ ਦਾ ਮੁੜ-ਮੁੜ ਹੋਣ ਵਾਲਾ ਬਦਲਾਅ ਹੈ; ਧਾਰਾ ਪਾਣੀ ਦਾ ਇੱਕ ਦਿਸ਼ਾ ਵਿੱਚ ਵਹਾਅ ਹੈ",
-          "ਜਵਾਰ-ਭਾਟਾ ਦਰਿਆ ਦਾ ਹੜ੍ਹ ਹੈ; ਧਾਰਾ ਕੋਈ ਵੀ ਲਹਿਰ ਹੈ",
-          "ਜਵਾਰ-ਭਾਟਾ ਸਿਰਫ਼ ਪੂਰਬ ਵੱਲ ਚਲਦਾ ਹੈ; ਧਾਰਾ ਸਿਰਫ਼ ਪੱਛਮ ਵੱਲ",
-          "ਜਵਾਰ-ਭਾਟਾ ਕੇਵਲ ਹਵਾ ਨਾਲ ਅਤੇ ਧਾਰਾ ਕੇਵਲ ਚੰਦ ਨਾਲ ਬਣਦੀ ਹੈ"
+          "ਪੌਲਿਪ",
+          "ਪਲੈਂਕਟਨ",
+          "ਜੈਲੀਫਿਸ਼",
+          "ਸਪੰਜ"
         ],
-        "explanation": "ਜਵਾਰ-ਭਾਟਾ ਸਮੁੰਦਰ-ਪੱਧਰ ਦਾ ਨਿਯਮਤ ਚੜ੍ਹਨਾ-ਉਤਰਨਾ ਹੈ, ਜੋ ਮੁੱਖ ਤੌਰ ਤੇ ਚੰਦ ਅਤੇ ਸੂਰਜ ਦੇ ਗੁਰੁਤਵੀ ਅਸਰ ਨਾਲ ਜੁੜਿਆ ਹੈ। ਧਾਰਾਵਾਂ ਪਾਣੀ ਦਾ ਵਹਾਅ ਹਨ; ਹਵਾ, ਘਣਤਾ ਦਾ ਫ਼ਰਕ ਜਾਂ ਜਵਾਰੀ ਹਿਲਜੁਲ ਉਨ੍ਹਾਂ ਨੂੰ ਚਲਾ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਇਹਨਾਂ ਦੇ ਕੈਲਸ਼ੀਅਮ ਕਾਰਬੋਨੇਟ ਦੇ ਸਖ਼ਤ ਪਿੰਜਰ ਕਈ ਸਾਲਾਂ ਤੱਕ ਜੁੜ ਕੇ ਚੱਟਾਨ ਬਣਾਉਂਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q010",
     "cpId": "WGE-001-CP016",
-    "objective": "spring-tide-alignment",
+    "objective": "spring-tides",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-PHY-016C"
+      "LUMEN-TIDES"
     ],
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "When are spring tides, with a larger tidal range, most likely?",
+        "stem": "Spring tides occur on which days?",
         "options": [
-          "At first and third quarter moons",
-          "Only at the June solstice",
-          "When Earth is farthest from the Sun",
-          "Near new and full moons"
+          "First and third quarter",
+          "Only on 21 June",
+          "New Moon and Full Moon",
+          "Only on 22 December"
         ],
-        "explanation": "Near new and full moons, the Sun, Moon and Earth are approximately aligned. Their combined tidal effects produce a larger tidal range, called a spring tide."
+        "explanation": "The Sun, Moon and Earth are in a straight line on these days, so their pull adds up."
       },
       "hi": {
-        "stem": "अधिक ज्वारीय अंतर वाली वृहद् ज्वारें सामान्यतः कब आती हैं?",
+        "stem": "बृहत् (दीर्घ) ज्वार किन दिनों में आता है?",
         "options": [
-          "प्रथम और तृतीय चंद्र-चतुर्थांश पर",
-          "केवल जून अयनांत पर",
-          "जब पृथ्वी सूर्य से सबसे दूर होती है",
-          "अमावस्या और पूर्णिमा के आसपास"
+          "पहली और तीसरी चौथाई",
+          "केवल 21 जून",
+          "अमावस्या और पूर्णिमा",
+          "केवल 22 दिसंबर"
         ],
-        "explanation": "अमावस्या और पूर्णिमा के आसपास सूर्य, चंद्रमा और पृथ्वी लगभग एक सीध में होते हैं। उनके संयुक्त ज्वारीय प्रभाव से ज्वारीय अंतर बढ़ता है; इसे वृहद् ज्वार कहते हैं।"
+        "explanation": "इन दिनों सूर्य, चंद्रमा और पृथ्वी सीधी रेखा में होते हैं, इसलिए उनका खिंचाव जुड़ जाता है।"
       },
       "pa": {
-        "stem": "ਜਿਸ ਜਵਾਰ ਵਿੱਚ ਪਾਣੀ ਚੜ੍ਹਨ-ਉਤਰਨ ਦਾ ਫ਼ਰਕ ਵੱਡਾ ਹੁੰਦਾ ਹੈ, ਉਹ ਆਮ ਤੌਰ ਤੇ ਕਦੋਂ ਆਉਂਦਾ ਹੈ?",
+        "stem": "ਸਭ ਤੋਂ ਵੱਡਾ ਜਵਾਰ (ਸਪਰਿੰਗ ਟਾਈਡ) ਕਿਹੜੇ ਦਿਨਾਂ ਨੂੰ ਆਉਂਦਾ ਹੈ?",
         "options": [
-          "ਪਹਿਲੀ ਅਤੇ ਤੀਜੀ ਚੰਦਰ-ਚੌਥਾਈ ਵੇਲੇ",
-          "ਸਿਰਫ਼ ਜੂਨ ਅਯਨਾਂਤ ਵੇਲੇ",
-          "ਜਦੋਂ ਧਰਤੀ ਸੂਰਜ ਤੋਂ ਸਭ ਤੋਂ ਦੂਰ ਹੋਵੇ",
-          "ਮੱਸਿਆ ਅਤੇ ਪੂਰਨਮਾਸ਼ੀ ਦੇ ਨੇੜੇ"
+          "ਅੱਧੇ ਚੰਦ ਵਾਲੇ ਦਿਨ",
+          "ਸਿਰਫ਼ 21 ਜੂਨ",
+          "ਮੱਸਿਆ ਅਤੇ ਪੂਰਨਮਾਸ਼ੀ",
+          "ਸਿਰਫ਼ 22 ਦਸੰਬਰ"
         ],
-        "explanation": "ਮੱਸਿਆ ਅਤੇ ਪੂਰਨਮਾਸ਼ੀ ਦੇ ਨੇੜੇ ਸੂਰਜ, ਚੰਦ ਅਤੇ ਧਰਤੀ ਲਗਭਗ ਇੱਕ ਰੇਖਾ ਵਿੱਚ ਹੁੰਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਦੇ ਮਿਲੇ-ਜੁਲੇ ਜਵਾਰੀ ਅਸਰ ਨਾਲ ਜਵਾਰੀ ਫ਼ਰਕ ਵੱਡਾ ਹੁੰਦਾ ਹੈ; ਇਸ ਲਈ ਇਸ ਵਿੱਚ ਸਮੁੰਦਰ ਦੇ ਚੜ੍ਹਨ-ਉਤਰਨ ਦਾ ਫ਼ਰਕ ਵੱਡਾ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਇਹਨਾਂ ਦਿਨਾਂ ਨੂੰ ਸੂਰਜ, ਚੰਦ ਅਤੇ ਧਰਤੀ ਸਿੱਧੀ ਰੇਖਾ ਵਿੱਚ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਉਹਨਾਂ ਦੀ ਖਿੱਚ ਜੁੜ ਜਾਂਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q011",
     "cpId": "WGE-001-CP016",
-    "objective": "neap-tide-quarter-moon",
+    "objective": "neap-tides",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-PHY-016C"
+      "LUMEN-TIDES"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "At which lunar phases is the tidal range usually smallest?",
+        "stem": "Neap tides occur when the Sun and the Moon are:",
         "options": [
-          "New and full moon",
-          "First and third quarter",
-          "Perigee only",
-          "Solar eclipse only"
+          "In a straight line with the Earth",
+          "At right angles to each other",
+          "Both below the horizon",
+          "Closest to the Earth"
         ],
-        "explanation": "At the first and third quarter phases, the Sun and Moon pull in directions roughly at right angles from Earth. The resulting neap tides have a smaller tidal range."
+        "explanation": "High tides are lower than usual, and low tides are higher than usual."
       },
       "hi": {
-        "stem": "चंद्रमा की किन अवस्थाओं में ज्वारीय अंतर सामान्यतः सबसे कम होता है?",
+        "stem": "लघु ज्वार तब आता है जब सूर्य और चंद्रमा:",
         "options": [
-          "अमावस्या और पूर्णिमा",
-          "प्रथम और तृतीय चतुर्थांश",
-          "केवल उपभू के समय",
-          "केवल सूर्यग्रहण के समय"
+          "पृथ्वी के साथ सीधी रेखा में हों",
+          "एक-दूसरे से समकोण पर हों",
+          "दोनों क्षितिज के नीचे हों",
+          "पृथ्वी के सबसे निकट हों"
         ],
-        "explanation": "प्रथम और तृतीय चतुर्थांश में सूर्य और चंद्रमा का खिंचाव पृथ्वी से देखने पर लगभग समकोण दिशाओं में होता है। इससे कम ज्वारीय अंतर वाली लघु ज्वारें बनती हैं।"
+        "explanation": "इस समय उच्च ज्वार सामान्य से नीचा और निम्न ज्वार सामान्य से ऊँचा होता है।"
       },
       "pa": {
-        "stem": "ਚੰਦ ਦੀਆਂ ਕਿਹੜੀਆਂ ਅਵਸਥਾਵਾਂ ਵਿੱਚ ਜਵਾਰੀ ਫ਼ਰਕ ਆਮ ਤੌਰ ਤੇ ਸਭ ਤੋਂ ਘੱਟ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਛੋਟਾ ਜਵਾਰ (ਨੀਪ ਟਾਈਡ) ਉਦੋਂ ਆਉਂਦਾ ਹੈ ਜਦੋਂ ਸੂਰਜ ਅਤੇ ਚੰਦ:",
         "options": [
-          "ਮੱਸਿਆ ਅਤੇ ਪੂਰਨਮਾਸ਼ੀ",
-          "ਪਹਿਲੀ ਅਤੇ ਤੀਜੀ ਚੌਥਾਈ",
-          "ਸਿਰਫ਼ ਧਰਤੀ ਦੇ ਉਪਭੂ ਵੇਲੇ",
-          "ਸਿਰਫ਼ ਸੂਰਜ ਗ੍ਰਹਿਣ ਵੇਲੇ"
+          "ਧਰਤੀ ਨਾਲ ਸਿੱਧੀ ਰੇਖਾ ਵਿੱਚ ਹੋਣ",
+          "ਇੱਕ-ਦੂਜੇ ਨਾਲ ਸਮਕੋਣ ਉੱਤੇ ਹੋਣ",
+          "ਦੋਵੇਂ ਦਿਸਹੱਦੇ ਤੋਂ ਹੇਠਾਂ ਹੋਣ",
+          "ਧਰਤੀ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਹੋਣ"
         ],
-        "explanation": "ਪਹਿਲੀ ਅਤੇ ਤੀਜੀ ਚੌਥਾਈ ਵੇਲੇ ਸੂਰਜ ਅਤੇ ਚੰਦ ਦਾ ਖਿੱਚ ਧਰਤੀ ਤੋਂ ਵੇਖਣ ਤੇ ਲਗਭਗ ਸਮਕੋਣੀ ਦਿਸ਼ਾਵਾਂ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ਇਸ ਨਾਲ ਘੱਟ ਜਵਾਰੀ ਫ਼ਰਕ ਵਾਲੇ ਛੋਟੇ ਜਵਾਰ ਬਣਦੇ ਹਨ।"
+        "explanation": "ਇਸ ਸਮੇਂ ਉੱਚਾ ਜਵਾਰ ਆਮ ਨਾਲੋਂ ਨੀਵਾਂ ਅਤੇ ਭਾਟਾ ਆਮ ਨਾਲੋਂ ਉੱਚਾ ਰਹਿੰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q012",
     "cpId": "WGE-001-CP016",
-    "objective": "reef-atoll-form",
+    "objective": "great-barrier-reef",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-016D"
@@ -480,41 +477,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which reef forms a roughly ring-shaped structure around a lagoon?",
+        "stem": "The Great Barrier Reef, the largest coral reef system in the world, lies off the coast of:",
         "options": [
-          "Fringing reef",
-          "Barrier reef",
-          "Patch reef",
-          "Atoll"
+          "Brazil",
+          "Mexico",
+          "Madagascar",
+          "Australia"
         ],
-        "explanation": "An atoll is a ring-shaped coral reef enclosing a lagoon, commonly formed around a subsiding volcanic island. Not every atoll is a perfect circle."
+        "explanation": "It stretches along the coast of Queensland for about 2,300 km."
       },
       "hi": {
-        "stem": "लैगून को घेरने वाली लगभग वलयाकार प्रवाल-भित्ति कौन-सी है?",
+        "stem": "विश्व की सबसे बड़ी प्रवाल भित्ति, ग्रेट बैरियर रीफ़, किस देश के तट के पास है?",
         "options": [
-          "तटीय प्रवाल-भित्ति",
-          "अवरोधक प्रवाल-भित्ति",
-          "खंडित प्रवाल-भित्ति",
-          "वलयाकार प्रवाल-द्वीप"
+          "ब्राज़ील",
+          "मेक्सिको",
+          "मेडागास्कर",
+          "ऑस्ट्रेलिया"
         ],
-        "explanation": "एटॉल लैगून को घेरने वाली वलयाकार प्रवाल-भित्ति है; यह प्रायः धँसते ज्वालामुखीय द्वीप के चारों ओर विकसित होती है। प्रत्येक एटॉल का आकार पूर्ण वृत्त जैसा नहीं होता।"
+        "explanation": "यह क्वींसलैंड के तट के साथ लगभग 2,300 कि.मी. तक फैली है।"
       },
       "pa": {
-        "stem": "ਲੈਗੂਨ ਨੂੰ ਘੇਰਨ ਵਾਲੀ ਲਗਭਗ ਛੱਲੇ ਵਰਗੀ ਪਰਾਲੀ ਦੀ ਚਟਾਨ ਕਿਹੜੀ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਮੂੰਗੇ ਦੀ ਚੱਟਾਨ, ਗ੍ਰੇਟ ਬੈਰੀਅਰ ਰੀਫ਼, ਕਿਹੜੇ ਦੇਸ਼ ਦੇ ਤੱਟ ਨੇੜੇ ਹੈ?",
         "options": [
-          "ਤਟੀ ਪਰਾਲੀ-ਚਟਾਨ",
-          "ਰੋਕੂ ਪਰਾਲੀ-ਚਟਾਨ",
-          "ਟੁਕੜੇਦਾਰ ਪਰਾਲੀ-ਚਟਾਨ",
-          "ਐਟੋਲ"
+          "ਬ੍ਰਾਜ਼ੀਲ",
+          "ਮੈਕਸੀਕੋ",
+          "ਮੈਡਾਗਾਸਕਰ",
+          "ਆਸਟਰੇਲੀਆ"
         ],
-        "explanation": "ਐਟੋਲ ਲੈਗੂਨ ਨੂੰ ਘੇਰਨ ਵਾਲੀ ਛੱਲੇ ਵਰਗੀ ਪਰਾਲੀ-ਚਟਾਨ ਹੁੰਦੀ ਹੈ; ਇਹ ਅਕਸਰ ਹੇਠਾਂ ਧੱਸਦੇ ਜੁਆਲਾਮੁਖੀ ਟਾਪੂ ਦੇ ਗੇੜ ਬਣਦੀ ਹੈ। ਹਰ ਐਟੋਲ ਦਾ ਆਕਾਰ ਪੂਰਾ ਗੋਲ ਨਹੀਂ ਹੁੰਦਾ।"
+        "explanation": "ਇਹ ਕੁਈਨਜ਼ਲੈਂਡ ਦੇ ਤੱਟ ਨਾਲ ਲਗਭਗ 2,300 ਕਿ.ਮੀ. ਤੱਕ ਫੈਲੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q013",
     "cpId": "WGE-001-CP016",
-    "objective": "fringing-reef-position",
+    "objective": "coral-bleaching",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-016D"
@@ -522,41 +519,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Where does a fringing reef usually develop?",
+        "stem": "When sea water becomes too warm, corals lose their colour and turn white. This is called:",
         "options": [
-          "Directly along a shore, with little or no lagoon between reef and land",
-          "Far offshore, separated from land by a broad lagoon",
-          "Only around a submerged mid-ocean ridge",
-          "Across the mouth of a deep river"
+          "Coral bleaching",
+          "Eutrophication",
+          "Upwelling",
+          "Leaching"
         ],
-        "explanation": "A fringing reef grows close to the shore. It may be separated from land by a narrow, shallow lagoon, or have no lagoon at all."
+        "explanation": "Corals turn white because they lose the tiny algae that live in them and give them food."
       },
       "hi": {
-        "stem": "तटीय प्रवाल-भित्ति सामान्यतः कहाँ विकसित होती है?",
+        "stem": "समुद्री जल के अधिक गर्म होने पर प्रवाल अपना रंग खोकर सफ़ेद हो जाते हैं। इसे क्या कहते हैं?",
         "options": [
-          "तट के ठीक पास; भूमि और भित्ति के बीच लैगून बहुत छोटा या नहीं होता",
-          "तट से दूर, चौड़े लैगून के पार",
-          "केवल मध्य-महासागरीय कटक के चारों ओर",
-          "गहरे नदी-मुहाने के आर-पार"
+          "प्रवाल विरंजन",
+          "सुपोषण",
+          "उत्प्रवाह",
+          "निक्षालन"
         ],
-        "explanation": "तटीय प्रवाल-भित्ति समुद्र-तट के पास विकसित होती है। भूमि और भित्ति के बीच संकरा उथला लैगून हो सकता है, या लैगून बिल्कुल न हो।"
+        "explanation": "प्रवाल इसलिए सफ़ेद होते हैं क्योंकि उनके भीतर रहने वाले और भोजन देने वाले सूक्ष्म शैवाल निकल जाते हैं।"
       },
       "pa": {
-        "stem": "ਤਟੀ ਪਰਾਲੀ-ਚਟਾਨ ਆਮ ਤੌਰ ਤੇ ਕਿੱਥੇ ਬਣਦੀ ਹੈ?",
+        "stem": "ਸਮੁੰਦਰੀ ਪਾਣੀ ਵੱਧ ਗਰਮ ਹੋਣ ਉੱਤੇ ਮੂੰਗੇ ਆਪਣਾ ਰੰਗ ਗੁਆ ਕੇ ਚਿੱਟੇ ਹੋ ਜਾਂਦੇ ਹਨ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਤਟ ਦੇ ਬਿਲਕੁਲ ਨੇੜੇ; ਧਰਤੀ ਅਤੇ ਚਟਾਨ ਵਿਚਕਾਰ ਲੈਗੂਨ ਬਹੁਤ ਘੱਟ ਜਾਂ ਨਹੀਂ ਹੁੰਦਾ",
-          "ਤਟ ਤੋਂ ਦੂਰ, ਚੌੜੇ ਲੈਗੂਨ ਦੇ ਪਾਰ",
-          "ਸਿਰਫ਼ ਮੱਧ-ਮਹਾਂਸਾਗਰੀ ਕਟਕ ਦੇ ਗੇੜ",
-          "ਡੂੰਘੇ ਦਰਿਆਈ ਮੁਹਾਣੇ ਦੇ ਪਾਰ"
+          "ਮੂੰਗੇ ਦਾ ਚਿੱਟਾ ਪੈਣਾ",
+          "ਪਾਣੀ ਵਿੱਚ ਕਾਈ ਦਾ ਵੱਧ ਫੈਲਣਾ",
+          "ਡੂੰਘੇ ਪਾਣੀ ਦਾ ਉੱਪਰ ਆਉਣਾ",
+          "ਮਿੱਟੀ ਦੇ ਤੱਤਾਂ ਦਾ ਰੁੜ੍ਹਨਾ"
         ],
-        "explanation": "ਤਟੀ ਪਰਾਲੀ-ਚਟਾਨ ਸਮੁੰਦਰੀ ਕੰਢੇ ਦੇ ਨੇੜੇ ਬਣਦੀ ਹੈ। ਧਰਤੀ ਅਤੇ ਚਟਾਨ ਵਿਚਕਾਰ ਤੰਗ, ਥੋੜ੍ਹਾ ਡੂੰਘਾ ਲੈਗੂਨ ਹੋ ਸਕਦਾ ਹੈ ਜਾਂ ਬਿਲਕੁਲ ਨਹੀਂ।"
+        "explanation": "ਮੂੰਗੇ ਇਸ ਲਈ ਚਿੱਟੇ ਹੁੰਦੇ ਹਨ ਕਿਉਂਕਿ ਉਹਨਾਂ ਅੰਦਰ ਰਹਿਣ ਵਾਲੀ ਅਤੇ ਭੋਜਨ ਦੇਣ ਵਾਲੀ ਬਰੀਕ ਕਾਈ ਨਿਕਲ ਜਾਂਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q014",
     "cpId": "WGE-001-CP016",
-    "objective": "barrier-reef-lagoon",
+    "objective": "darwin-coral-theory",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-016D"
@@ -564,41 +561,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "What commonly separates a barrier reef from the adjacent coast?",
+        "stem": "Who explained the formation of atolls by the slow sinking of volcanic islands?",
         "options": [
-          "A deep ocean trench",
-          "A continental divide",
-          "A lagoon",
-          "A river delta"
+          "Alfred Wegener",
+          "Harry Hess",
+          "Charles Darwin",
+          "Luke Howard"
         ],
-        "explanation": "A barrier reef lies offshore and is commonly separated from the coast by a lagoon. The Great Barrier Reef is the best-known example."
+        "explanation": "According to him, a fringing reef becomes a barrier reef and then an atoll as the island sinks."
       },
       "hi": {
-        "stem": "अवरोधक प्रवाल-भित्ति और निकटवर्ती तट के बीच सामान्यतः क्या होता है?",
+        "stem": "ज्वालामुखी द्वीपों के धीरे-धीरे डूबने से एटॉल बनने की व्याख्या किसने की?",
         "options": [
-          "गहरी महासागरीय खाई",
-          "महाद्वीपीय जल-विभाजक",
-          "लैगून",
-          "नदी का डेल्टा"
+          "अल्फ्रेड वेगनर",
+          "हैरी हेस",
+          "चार्ल्स डार्विन",
+          "ल्यूक हॉवर्ड"
         ],
-        "explanation": "अवरोधक प्रवाल-भित्ति तट से कुछ दूर होती है और सामान्यतः उसके तथा तट के बीच लैगून होता है। ग्रेट बैरियर रीफ़ इसका प्रसिद्ध उदाहरण है।"
+        "explanation": "उनके अनुसार द्वीप के डूबने के साथ तटीय भित्ति अवरोधक भित्ति और फिर एटॉल बन जाती है।"
       },
       "pa": {
-        "stem": "ਰੋਕੂ ਪਰਾਲੀ-ਚਟਾਨ ਅਤੇ ਨੇੜਲੇ ਤਟ ਵਿਚਕਾਰ ਆਮ ਤੌਰ ਤੇ ਕੀ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਜਵਾਲਾਮੁਖੀ ਟਾਪੂਆਂ ਦੇ ਹੌਲੀ-ਹੌਲੀ ਡੁੱਬਣ ਨਾਲ ਐਟੋਲ ਬਣਨ ਦੀ ਵਿਆਖਿਆ ਕਿਸ ਨੇ ਕੀਤੀ?",
         "options": [
-          "ਡੂੰਘੀ ਸਮੁੰਦਰੀ ਖਾਈ",
-          "ਮਹਾਂਦੀਪੀ ਜਲ-ਵਿਭਾਜਕ",
-          "ਲੈਗੂਨ",
-          "ਦਰਿਆਈ ਡੈਲਟਾ"
+          "ਅਲਫਰੈਡ ਵੈਗਨਰ",
+          "ਹੈਰੀ ਹੈੱਸ",
+          "ਚਾਰਲਸ ਡਾਰਵਿਨ",
+          "ਲਿਊਕ ਹਾਵਰਡ"
         ],
-        "explanation": "ਰੋਕੂ ਪਰਾਲੀ-ਚਟਾਨ ਤਟ ਤੋਂ ਕੁਝ ਦੂਰ ਹੁੰਦੀ ਹੈ ਅਤੇ ਆਮ ਤੌਰ ਤੇ ਇਸ ਤੇ ਤਟ ਵਿਚਕਾਰ ਲੈਗੂਨ ਹੁੰਦਾ ਹੈ। ਗ੍ਰੇਟ ਬੈਰੀਅਰ ਰੀਫ਼ ਇਸ ਦੀ ਪ੍ਰਸਿੱਧ ਮਿਸਾਲ ਹੈ।"
+        "explanation": "ਉਹਨਾਂ ਅਨੁਸਾਰ ਟਾਪੂ ਦੇ ਡੁੱਬਣ ਨਾਲ ਤੱਟ ਨਾਲ ਲੱਗੀ ਚੱਟਾਨ ਪਹਿਲਾਂ ਰੋਕ ਚੱਟਾਨ ਅਤੇ ਫਿਰ ਐਟੋਲ ਬਣ ਜਾਂਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q015",
     "cpId": "WGE-001-CP016",
-    "objective": "great-barrier-reef-location",
+    "objective": "wave-crest",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-016D"
@@ -606,41 +603,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Along which country’s coast is the Great Barrier Reef located?",
+        "stem": "The highest point of a sea wave is called its:",
         "options": [
-          "South Africa",
-          "Australia",
-          "Japan",
-          "Brazil"
+          "Trough",
+          "Crest",
+          "Length",
+          "Period"
         ],
-        "explanation": "The Great Barrier Reef lies off north-eastern Australia in the Coral Sea. It is a reef system, not a single continuous wall of coral."
+        "explanation": "The lowest point is called the trough."
       },
       "hi": {
-        "stem": "ग्रेट बैरियर रीफ़ किस देश के तट के पास स्थित है?",
+        "stem": "समुद्री तरंग का सबसे ऊँचा भाग क्या कहलाता है?",
         "options": [
-          "दक्षिण अफ्रीका",
-          "ऑस्ट्रेलिया",
-          "जापान",
-          "ब्राज़ील"
+          "गर्त",
+          "शृंग",
+          "लंबाई",
+          "आवर्तकाल"
         ],
-        "explanation": "ग्रेट बैरियर रीफ़ उत्तर-पूर्वी ऑस्ट्रेलिया के पास कोरल सागर में स्थित है। यह प्रवाल-भित्तियों का विस्तृत तंत्र है, कोई एक सतत दीवार नहीं।"
+        "explanation": "सबसे नीचे के भाग को गर्त (द्रोणी) कहते हैं।"
       },
       "pa": {
-        "stem": "ਗ੍ਰੇਟ ਬੈਰੀਅਰ ਰੀਫ਼ ਕਿਹੜੇ ਦੇਸ਼ ਦੇ ਤਟ ਨੇੜੇ ਸਥਿਤ ਹੈ?",
+        "stem": "ਸਮੁੰਦਰੀ ਲਹਿਰ ਦਾ ਸਭ ਤੋਂ ਉੱਚਾ ਹਿੱਸਾ ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
         "options": [
-          "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
-          "ਆਸਟ੍ਰੇਲੀਆ",
-          "ਜਪਾਨ",
-          "ਬ੍ਰਾਜ਼ੀਲ"
+          "ਲਹਿਰ ਦਾ ਨਿਵਾਣ",
+          "ਲਹਿਰ ਦੀ ਚੋਟੀ",
+          "ਲਹਿਰ ਦੀ ਲੰਬਾਈ",
+          "ਲਹਿਰ ਦਾ ਸਮਾਂ"
         ],
-        "explanation": "ਗ੍ਰੇਟ ਬੈਰੀਅਰ ਰੀਫ਼ ਉੱਤਰ-ਪੂਰਬੀ ਆਸਟ੍ਰੇਲੀਆ ਨੇੜੇ ਕੋਰਲ ਸਾਗਰ ਵਿੱਚ ਸਥਿਤ ਹੈ। ਇਹ ਪਰਾਲੀ-ਚਟਾਨਾਂ ਦਾ ਵਿਸ਼ਾਲ ਤੰਤਰ ਹੈ, ਇੱਕੋ ਲਗਾਤਾਰ ਕੰਧ ਨਹੀਂ।"
+        "explanation": "ਸਭ ਤੋਂ ਨੀਵੇਂ ਹਿੱਸੇ ਨੂੰ ਲਹਿਰ ਦਾ ਨਿਵਾਣ ਕਹਿੰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q016",
     "cpId": "WGE-001-CP016",
-    "objective": "reef-growth-conditions",
+    "objective": "coral-growth-conditions",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-016D"
@@ -648,41 +645,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which setting generally favours the growth of shallow-water coral reefs?",
+        "stem": "Which water is best for the growth of coral reefs?",
         "options": [
-          "Clear, warm, sunlit tropical water",
-          "Cold, deep water under permanent sea ice",
-          "Highly turbid water at a large river mouth",
-          "Fresh water in an inland lake"
+          "Warm, clear and shallow water",
+          "Cold and deep water",
+          "Muddy water at river mouths",
+          "Fresh water of lakes"
         ],
-        "explanation": "Reef-building corals generally thrive in warm, clear, shallow marine water where sunlight reaches their symbiotic algae. Local conditions vary, and not all corals are reef builders."
+        "explanation": "Corals need sunlight and a sea temperature of about 20°C or more."
       },
       "hi": {
-        "stem": "उथले प्रवाल-भित्तियों के विकास के लिए कौन-सी स्थिति सामान्यतः अनुकूल है?",
+        "stem": "प्रवाल भित्तियों के बढ़ने के लिए कौन-सा जल सबसे अच्छा है?",
         "options": [
-          "स्वच्छ, गर्म और सूर्यप्रकाश वाली उष्णकटिबंधीय समुद्री जलराशि",
-          "स्थायी समुद्री बर्फ के नीचे ठंडा गहरा जल",
-          "बड़े नदी-मुहाने का अत्यधिक गंदला जल",
-          "अंतर्देशीय झील का मीठा जल"
+          "गर्म, साफ़ और उथला जल",
+          "ठंडा और गहरा जल",
+          "नदी मुहाने का मटमैला जल",
+          "झीलों का मीठा जल"
         ],
-        "explanation": "रीफ़ बनाने वाले प्रवाल सामान्यतः गर्म, स्वच्छ और उथले समुद्री जल में पनपते हैं, जहाँ सूर्यप्रकाश उनके सहजीवी शैवाल तक पहुँचता है। परिस्थितियाँ स्थान के अनुसार बदलती हैं और सभी प्रवाल रीफ़ नहीं बनाते।"
+        "explanation": "प्रवाल को सूर्य का प्रकाश और लगभग 20°C या अधिक तापमान वाला समुद्र चाहिए।"
       },
       "pa": {
-        "stem": "ਥੋੜ੍ਹੇ ਡੂੰਘੇ ਪਰਾਲੀ-ਚਟਾਨਾਂ ਦੇ ਵਾਧੇ ਲਈ ਕਿਹੜੀ ਸਥਿਤੀ ਆਮ ਤੌਰ ਤੇ ਅਨੁਕੂਲ ਹੁੰਦੀ ਹੈ?",
+        "stem": "ਮੂੰਗੇ ਦੀਆਂ ਚੱਟਾਨਾਂ ਵਧਣ ਲਈ ਕਿਹੜਾ ਪਾਣੀ ਸਭ ਤੋਂ ਚੰਗਾ ਹੈ?",
         "options": [
-          "ਸਾਫ਼, ਗਰਮ ਅਤੇ ਧੁੱਪ ਵਾਲਾ ਉੱ਷ਣਕਟੀਬੰਧੀ ਸਮੁੰਦਰੀ ਪਾਣੀ",
-          "ਸਦੀਵੀ ਸਮੁੰਦਰੀ ਬਰਫ਼ ਹੇਠ ਠੰਢਾ ਡੂੰਘਾ ਪਾਣੀ",
-          "ਵੱਡੇ ਦਰਿਆਈ ਮੁਹਾਣੇ ਦਾ ਬਹੁਤ ਗੰਧਲਾ ਪਾਣੀ",
-          "ਅੰਦਰੂਨੀ ਝੀਲ ਦਾ ਮਿੱਠਾ ਪਾਣੀ"
+          "ਗਰਮ, ਸਾਫ਼ ਅਤੇ ਘੱਟ ਡੂੰਘਾ ਪਾਣੀ",
+          "ਠੰਢਾ ਅਤੇ ਡੂੰਘਾ ਪਾਣੀ",
+          "ਦਰਿਆ ਦੇ ਮੁਹਾਣੇ ਦਾ ਗੰਧਲਾ ਪਾਣੀ",
+          "ਝੀਲਾਂ ਦਾ ਮਿੱਠਾ ਪਾਣੀ"
         ],
-        "explanation": "ਚਟਾਨ ਬਣਾਉਣ ਵਾਲੇ ਪਰਾਲੇ ਆਮ ਤੌਰ ਤੇ ਗਰਮ, ਸਾਫ਼ ਅਤੇ ਥੋੜ੍ਹੇ ਡੂੰਘੇ ਸਮੁੰਦਰੀ ਪਾਣੀ ਵਿੱਚ ਵਧਦੇ ਹਨ, ਜਿੱਥੇ ਧੁੱਪ ਉਨ੍ਹਾਂ ਦੇ ਸਹਜੀਵੀ ਕਾਈ ਤੱਕ ਪਹੁੰਚਦੀ ਹੈ। ਸਥਾਨਕ ਹਾਲਾਤ ਵੱਖ ਹੋ ਸਕਦੇ ਹਨ ਅਤੇ ਹਰ ਪਰਾਲਾ ਚਟਾਨ ਨਹੀਂ ਬਣਾਉਂਦਾ।"
+        "explanation": "ਮੂੰਗੇ ਨੂੰ ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਅਤੇ ਲਗਭਗ 20°C ਜਾਂ ਵੱਧ ਤਾਪਮਾਨ ਵਾਲਾ ਸਮੁੰਦਰ ਚਾਹੀਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q017",
     "cpId": "WGE-001-CP016",
-    "objective": "ocean-gyre-rotation",
+    "objective": "current-gyre-statements",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-016A",
@@ -691,41 +688,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "In which direction does a subtropical ocean gyre generally rotate in the Northern Hemisphere?",
+        "stem": "Consider the following statements:\nI. In the North Atlantic, the main circle of ocean currents moves clockwise.\nII. Cold currents generally flow from the Equator towards the poles.\nWhich of the above statements is/are correct?",
         "options": [
-          "Counter-clockwise",
-          "Only westward",
-          "Only eastward",
-          "Clockwise"
+          "Only II",
+          "Both I and II",
+          "Neither I nor II",
+          "Only I"
         ],
-        "explanation": "Subtropical gyres generally rotate clockwise in the Northern Hemisphere and counter-clockwise in the Southern Hemisphere. Basin shape and wind belts help set the circulation."
+        "explanation": "Statement II is wrong. Cold currents generally flow from the poles towards the Equator."
       },
       "hi": {
-        "stem": "उत्तरी गोलार्ध में उपोष्णकटिबंधीय महासागरीय भँवर सामान्यतः किस दिशा में घूमता है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. उत्तर अटलांटिक में महासागरीय धाराओं का मुख्य चक्र घड़ी की सुई की दिशा में चलता है।\nII. ठंडी धाराएँ सामान्यतः भूमध्य रेखा से ध्रुवों की ओर बहती हैं।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
         "options": [
-          "वामावर्त",
-          "केवल पश्चिम की ओर",
-          "केवल पूर्व की ओर",
-          "दक्षिणावर्त"
+          "केवल II",
+          "I और II दोनों",
+          "न I, न II",
+          "केवल I"
         ],
-        "explanation": "उपोष्णकटिबंधीय महासागरीय भँवर उत्तरी गोलार्ध में सामान्यतः दक्षिणावर्त और दक्षिणी गोलार्ध में वामावर्त घूमते हैं। महासागरीय बेसिन का आकार और पवन-पट्टियाँ इस परिसंचरण को प्रभावित करती हैं।"
+        "explanation": "कथन II गलत है। ठंडी धाराएँ सामान्यतः ध्रुवों से भूमध्य रेखा की ओर बहती हैं।"
       },
       "pa": {
-        "stem": "ਉੱਤਰੀ ਗੋਲਾਰਧ ਵਿੱਚ ਉਪ-ਗਰਮ ਖੇਤਰਾਂ ਦਾ ਸਮੁੰਦਰੀ ਭੰਵਰ ਆਮ ਤੌਰ ਤੇ ਕਿਹੜੀ ਦਿਸ਼ਾ ਵਿੱਚ ਘੁੰਮਦਾ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਉੱਤਰੀ ਅਟਲਾਂਟਿਕ ਵਿੱਚ ਸਮੁੰਦਰੀ ਧਾਰਾਵਾਂ ਦਾ ਮੁੱਖ ਚੱਕਰ ਘੜੀ ਦੀਆਂ ਸੂਈਆਂ ਵਾਂਗ ਚੱਲਦਾ ਹੈ।\nII. ਠੰਢੀਆਂ ਧਾਰਾਵਾਂ ਆਮ ਤੌਰ ’ਤੇ ਭੂ-ਮੱਧ ਰੇਖਾ ਤੋਂ ਧਰੁਵਾਂ ਵੱਲ ਵਗਦੀਆਂ ਹਨ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
         "options": [
-          "ਘੜੀ ਦੀ ਉਲਟੀ ਦਿਸ਼ਾ",
-          "ਸਿਰਫ਼ ਪੱਛਮ ਵੱਲ",
-          "ਸਿਰਫ਼ ਪੂਰਬ ਵੱਲ",
-          "ਘੜੀ ਦੀ ਸਿੱਧੀ ਦਿਸ਼ਾ"
+          "ਸਿਰਫ਼ II",
+          "I ਅਤੇ II ਦੋਵੇਂ",
+          "ਨਾ I, ਨਾ II",
+          "ਸਿਰਫ਼ I"
         ],
-        "explanation": "ਉਪ-ਗਰਮ ਖੇਤਰਾਂ ਦਾ ਸਮੁੰਦਰੀ ਭੰਵਰ ਉੱਤਰੀ ਗੋਲਾਰਧ ਵਿੱਚ ਆਮ ਤੌਰ ਤੇ ਸੱਜੇ-ਹੱਥੀ ਅਤੇ ਦੱਖਣੀ ਗੋਲਾਰਧ ਵਿੱਚ ਘੜੀ ਦੀ ਉਲਟੀ ਦਿਸ਼ਾ ਵਿੱਚ ਘੁੰਮਦੇ ਹਨ। ਸਮੁੰਦਰੀ ਬੇਸਿਨ ਦਾ ਆਕਾਰ ਅਤੇ ਹਵਾ-ਪੱਟੀਆਂ ਇਸ ਵਹਾਅ ਨੂੰ ਨਿਰਧਾਰਤ ਕਰਨ ਵਿੱਚ ਸਹਾਇਕ ਹਨ।"
+        "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਠੰਢੀਆਂ ਧਾਰਾਵਾਂ ਆਮ ਤੌਰ ’ਤੇ ਧਰੁਵਾਂ ਤੋਂ ਭੂ-ਮੱਧ ਰੇਖਾ ਵੱਲ ਵਗਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q018",
     "cpId": "WGE-001-CP016",
-    "objective": "north-atlantic-drift-climate-limit",
+    "objective": "norway-ports-reason",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-016A",
@@ -734,83 +731,83 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Why does the North Atlantic Drift not make all of northern Europe uniformly mild?",
+        "stem": "Assertion (A): Most ports of Norway remain free of ice in winter.\nReason (R): The warm North Atlantic Drift flows along the coast of Norway.",
         "options": [
-          "It flows only during summer",
-          "It blocks the westerlies from reaching land",
-          "Its influence varies with winds, distance inland and regional conditions",
-          "It turns into a cold current before reaching Europe"
+          "Both A and R are true, but R does not explain A",
+          "A is true, but R is false",
+          "Both A and R are true, and R explains A",
+          "A is false, but R is true"
         ],
-        "explanation": "The current transports heat, but regional climates also depend on prevailing winds, distance from the sea, relief and season. Its influence is strongest near maritime western coasts, not uniform across the continent."
+        "explanation": "Ports in Labrador, at a lower latitude, freeze because of the cold Labrador Current."
       },
       "hi": {
-        "stem": "उत्तरी अटलांटिक प्रवाह के कारण उत्तरी यूरोप का हर भाग समान रूप से गर्म क्यों नहीं रहता?",
+        "stem": "अभिकथन (A): नॉर्वे के अधिकांश बंदरगाह शीत ऋतु में बर्फ से मुक्त रहते हैं।\nकारण (R): गर्म उत्तर अटलांटिक प्रवाह नॉर्वे के तट के साथ बहता है।",
         "options": [
-          "यह केवल गर्मियों में बहती है",
-          "यह पछुआ पवनों को भूमि तक पहुँचने से रोकती है",
-          "इसका प्रभाव पवनों, समुद्र से दूरी और क्षेत्रीय दशाओं के अनुसार बदलता है",
-          "यूरोप पहुँचने से पहले यह ठंडी धारा बन जाती है"
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A सही है, पर R ग़लत है",
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+          "A ग़लत है, पर R सही है"
         ],
-        "explanation": "यह धारा ऊष्मा ले जाती है, लेकिन क्षेत्रीय जलवायु प्रचलित पवनों, समुद्र से दूरी, स्थलरूप और ऋतु पर भी निर्भर करती है। इसका प्रभाव समुद्र के पास पश्चिमी तटों पर अधिक है; पूरे महाद्वीप में समान नहीं।"
+        "explanation": "लैब्राडोर के बंदरगाह कम अक्षांश पर होते हुए भी ठंडी लैब्राडोर धारा के कारण जम जाते हैं।"
       },
       "pa": {
-        "stem": "ਉੱਤਰੀ ਐਟਲਾਂਟਿਕ ਡ੍ਰਿਫਟ ਕਾਰਨ ਉੱਤਰੀ ਯੂਰਪ ਦਾ ਮੌਸਮ ਹਰ ਥਾਂ ਇੱਕੋ ਜਿਹਾ ਹਲਕਾ ਕਿਉਂ ਨਹੀਂ ਰਹਿੰਦਾ?",
+        "stem": "ਕਥਨ (A): ਨਾਰਵੇ ਦੀਆਂ ਬਹੁਤੀਆਂ ਬੰਦਰਗਾਹਾਂ ਸਰਦੀਆਂ ਵਿੱਚ ਬਰਫ਼ ਤੋਂ ਮੁਕਤ ਰਹਿੰਦੀਆਂ ਹਨ।\nਕਾਰਨ (R): ਗਰਮ ਉੱਤਰੀ ਅਟਲਾਂਟਿਕ ਧਾਰਾ ਨਾਰਵੇ ਦੇ ਤੱਟ ਨਾਲ ਵਗਦੀ ਹੈ।",
         "options": [
-          "ਇਹ ਸਿਰਫ਼ ਗਰਮੀਆਂ ਵਿੱਚ ਵਗਦੀ ਹੈ",
-          "ਇਹ ਪੱਛਮੀ ਹਵਾਵਾਂ ਨੂੰ ਧਰਤੀ ਤੱਕ ਨਹੀਂ ਆਉਣ ਦਿੰਦੀ",
-          "ਇਸ ਦਾ ਅਸਰ ਹਵਾਵਾਂ, ਸਮੁੰਦਰ ਤੋਂ ਦੂਰੀ ਅਤੇ ਸਥਾਨਕ ਹਾਲਾਤਾਂ ਅਨੁਸਾਰ ਬਦਲਦਾ ਹੈ",
-          "ਯੂਰਪ ਪਹੁੰਚਣ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਠੰਢੀ ਧਾਰਾ ਬਣ ਜਾਂਦੀ ਹੈ"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
         ],
-        "explanation": "ਇਹ ਧਾਰਾ ਗਰਮੀ ਲੈ ਜਾਂਦੀ ਹੈ, ਪਰ ਸਥਾਨਕ ਮੌਸਮ ਪ੍ਰਚਲਿਤ ਹਵਾਵਾਂ, ਸਮੁੰਦਰ ਤੋਂ ਦੂਰੀ, ਭੂ-ਆਕਾਰ ਅਤੇ ਰੁੱਤ ਉੱਤੇ ਵੀ ਨਿਰਭਰ ਕਰਦਾ ਹੈ। ਇਸ ਦਾ ਅਸਰ ਸਮੁੰਦਰ ਨੇੜਲੇ ਪੱਛਮੀ ਤਟਾਂ ਉੱਤੇ ਵੱਧ ਹੈ, ਪੂਰੇ ਮਹਾਂਦੀਪ ਵਿੱਚ ਇੱਕੋ ਜਿਹਾ ਨਹੀਂ।"
+        "explanation": "ਲੈਬਰਾਡੋਰ ਦੀਆਂ ਬੰਦਰਗਾਹਾਂ ਘੱਟ ਅਕਸ਼ਾਂਸ਼ ਉੱਤੇ ਹੁੰਦਿਆਂ ਵੀ ਠੰਢੀ ਲੈਬਰਾਡੋਰ ਧਾਰਾ ਕਾਰਨ ਜੰਮ ਜਾਂਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q019",
     "cpId": "WGE-001-CP016",
-    "objective": "tide-range-definition",
+    "objective": "tidal-range",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-PHY-016C"
+      "LUMEN-TIDES"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "What does the tidal range measure?",
+        "stem": "The difference in height between high tide and low tide is called the:",
         "options": [
-          "The speed of a coastal current",
-          "The difference between high-tide and low-tide levels",
-          "The distance a wave travels",
-          "The depth of an ocean trench"
+          "Wavelength",
+          "Tidal range",
+          "Tidal bore",
+          "Sea level"
         ],
-        "explanation": "Tidal range is the vertical difference between high water and low water at a place. It varies with lunar phase and local coastal shape."
+        "explanation": "It is large at spring tide and small at neap tide."
       },
       "hi": {
-        "stem": "ज्वारीय अंतर किसका माप है?",
+        "stem": "उच्च ज्वार और निम्न ज्वार की ऊँचाई के अंतर को क्या कहते हैं?",
         "options": [
-          "तटीय धारा की गति",
-          "उच्च ज्वार और निम्न ज्वार के स्तर का अंतर",
-          "लहर द्वारा तय की गई दूरी",
-          "महासागरीय खाई की गहराई"
+          "तरंगदैर्ध्य",
+          "ज्वारीय परिसर",
+          "ज्वारीय भित्ति",
+          "समुद्र तल"
         ],
-        "explanation": "किसी स्थान पर उच्च जल और निम्न जल के स्तर का ऊर्ध्वाधर अंतर ज्वारीय अंतर कहलाता है। यह चंद्र-अवस्था और स्थानीय तटीय आकार के अनुसार बदलता है।"
+        "explanation": "यह बृहत् ज्वार में अधिक और लघु ज्वार में कम होता है।"
       },
       "pa": {
-        "stem": "ਜਵਾਰੀ ਫ਼ਰਕ ਕਿਸ ਚੀਜ਼ ਦਾ ਮਾਪ ਹੈ?",
+        "stem": "ਜਵਾਰ ਅਤੇ ਭਾਟੇ ਦੀ ਉਚਾਈ ਦੇ ਫ਼ਰਕ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਤਟੀ ਧਾਰਾ ਦੀ ਰਫ਼ਤਾਰ",
-          "ਉੱਚੇ ਜਵਾਰ ਅਤੇ ਨੀਵੇਂ ਜਵਾਰ ਦੇ ਪੱਧਰਾਂ ਵਿਚਕਾਰ ਫ਼ਰਕ",
-          "ਲਹਿਰ ਵੱਲੋਂ ਤੈਅ ਕੀਤੀ ਦੂਰੀ",
-          "ਸਮੁੰਦਰੀ ਖਾਈ ਦੀ ਡੂੰਘਾਈ"
+          "ਲਹਿਰ ਦੀ ਲੰਬਾਈ",
+          "ਜਵਾਰ ਦਾ ਫ਼ਰਕ (ਟਾਈਡਲ ਰੇਂਜ)",
+          "ਦਰਿਆ ਵਿੱਚ ਚੜ੍ਹਦੀ ਜਵਾਰ ਦੀ ਕੰਧ",
+          "ਸਮੁੰਦਰ ਤਲ"
         ],
-        "explanation": "ਕਿਸੇ ਥਾਂ ਉੱਤੇ ਉੱਚੇ ਪਾਣੀ ਅਤੇ ਨੀਵੇਂ ਪਾਣੀ ਦੇ ਪੱਧਰਾਂ ਵਿਚਕਾਰ ਲੰਬਕਾਰੀ ਫ਼ਰਕ ਨੂੰ ਜਵਾਰੀ ਫ਼ਰਕ ਕਹਿੰਦੇ ਹਨ। ਇਹ ਚੰਦ ਦੀ ਅਵਸਥਾ ਅਤੇ ਸਥਾਨਕ ਤਟ-ਆਕਾਰ ਨਾਲ ਬਦਲਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਵੱਡੇ ਜਵਾਰ ਵਿੱਚ ਵੱਧ ਅਤੇ ਛੋਟੇ ਜਵਾਰ ਵਿੱਚ ਘੱਟ ਹੁੰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP016-Q020",
     "cpId": "WGE-001-CP016",
-    "objective": "reef-type-comparison",
+    "objective": "reef-type-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-016D"
@@ -818,34 +815,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A coral reef lies offshore with a broad lagoon between it and the mainland. Which reef type best fits this description?",
+        "stem": "Consider the following statements:\nI. A fringing reef grows close to the shore.\nII. A barrier reef is separated from the coast by a wide lagoon.\nIII. An atoll is a straight reef joined to the mainland.\nHow many of the above statements are correct?",
         "options": [
-          "Barrier reef",
-          "Fringing reef",
-          "Atoll",
-          "Patch reef"
+          "Only two",
+          "Only one",
+          "All three",
+          "None"
         ],
-        "explanation": "A barrier reef runs roughly parallel to the coast but is separated from it by a lagoon, often broad and deep. A fringing reef is closer to shore, while an atoll encloses a lagoon."
+        "explanation": "Statement III is wrong. An atoll is a ring-shaped reef around a lagoon."
       },
       "hi": {
-        "stem": "एक प्रवाल-भित्ति तट से दूर है और उसके तथा मुख्य भूमि के बीच चौड़ा लैगून है। इसका सबसे उपयुक्त प्रकार कौन-सा है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. तटीय भित्ति किनारे के पास बढ़ती है।\nII. अवरोधक भित्ति तट से चौड़े लैगून द्वारा अलग होती है।\nIII. एटॉल मुख्य भूमि से जुड़ी सीधी भित्ति है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "अवरोधक प्रवाल-भित्ति",
-          "तटीय प्रवाल-भित्ति",
-          "वलयाकार प्रवाल-द्वीप",
-          "खंडित प्रवाल-भित्ति"
+          "केवल दो",
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं"
         ],
-        "explanation": "अवरोधक प्रवाल-भित्ति तट के समानांतर दूर तक फैली होती है और बीच में लैगून रहता है, जो चौड़ा और गहरा भी हो सकता है। तटीय भित्ति तट के पास होती है, जबकि एटॉल लैगून को घेरता है।"
+        "explanation": "कथन III गलत है। एटॉल लैगून के चारों ओर छल्ले जैसी भित्ति है।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਪਰਾਲੀ-ਚਟਾਨ ਤਟ ਤੋਂ ਦੂਰ ਹੈ ਅਤੇ ਇਸ ਤੇ ਮੁੱਖ ਧਰਤੀ ਵਿਚਕਾਰ ਚੌੜਾ ਲੈਗੂਨ ਹੈ। ਇਸ ਲਈ ਸਭ ਤੋਂ ਢੁੱਕਵੀਂ ਕਿਸਮ ਕਿਹੜੀ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਤੱਟ ਨਾਲ ਲੱਗੀ ਚੱਟਾਨ (ਫ਼ਰਿੰਜਿੰਗ ਰੀਫ਼) ਕੰਢੇ ਦੇ ਨੇੜੇ ਵਧਦੀ ਹੈ।\nII. ਰੋਕ ਚੱਟਾਨ (ਬੈਰੀਅਰ ਰੀਫ਼) ਅਤੇ ਤੱਟ ਵਿਚਕਾਰ ਚੌੜਾ ਲੈਗੂਨ ਹੁੰਦਾ ਹੈ।\nIII. ਐਟੋਲ ਮੁੱਖ ਧਰਤੀ ਨਾਲ ਜੁੜੀ ਸਿੱਧੀ ਚੱਟਾਨ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਰੋਕੂ ਪਰਾਲੀ-ਚਟਾਨ",
-          "ਤਟੀ ਪਰਾਲੀ-ਚਟਾਨ",
-          "ਐਟੋਲ",
-          "ਟੁਕੜੇਦਾਰ ਪਰਾਲੀ-ਚਟਾਨ"
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਰੋਕੂ ਪਰਾਲੀ-ਚਟਾਨ ਤਟ ਦੇ ਸਮਾਂਤਰ ਦੂਰ ਤੱਕ ਹੁੰਦੀ ਹੈ ਅਤੇ ਵਿਚਕਾਰ ਲੈਗੂਨ ਰਹਿੰਦਾ ਹੈ, ਜੋ ਚੌੜਾ ਤੇ ਡੂੰਘਾ ਵੀ ਹੋ ਸਕਦਾ ਹੈ। ਤਟੀ ਚਟਾਨ ਕੰਢੇ ਕੋਲ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ ਐਟੋਲ ਲੈਗੂਨ ਨੂੰ ਘੇਰਦਾ ਹੈ।"
+        "explanation": "ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਐਟੋਲ ਲੈਗੂਨ ਦੁਆਲੇ ਛੱਲੇ ਵਰਗੀ ਚੱਟਾਨ ਹੈ।"
       }
     }
   }

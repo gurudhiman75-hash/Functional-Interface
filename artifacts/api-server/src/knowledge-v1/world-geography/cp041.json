@@ -485,9 +485,9 @@
         "stem": "Small settlements are far from hospitals and secondary schools. Which response can improve access when facilities cannot be placed everywhere?",
         "options": [
           "Close local roads",
-          "Coordinate transport links and mobile or shared services",
+          "Build only where services already exist",
           "Move every household to the largest city",
-          "Build only where services already exist"
+          "Coordinate transport links and mobile or shared services"
         ],
         "explanation": "Transport links and mobile or shared services can reduce access gaps in dispersed populations."
       },
@@ -495,9 +495,9 @@
         "stem": "छोटी बस्तियाँ अस्पतालों और माध्यमिक विद्यालयों से दूर हैं। जब हर जगह सेवा बनाना संभव न हो तो पहुँच कैसे सुधरेगी?",
         "options": [
           "स्थानीय सड़कें बंद करना",
-          "परिवहन संपर्क और चलित या साझा सेवाओं का समन्वय",
+          "सेवाएँ केवल पहले से सुविधायुक्त जगह बनाना",
           "हर परिवार को बड़े नगर में भेजना",
-          "सेवाएँ केवल पहले से सुविधायुक्त जगह बनाना"
+          "परिवहन संपर्क और चलित या साझा सेवाओं का समन्वय"
         ],
         "explanation": "बिखरी आबादी में परिवहन संपर्क और चलित या साझा सेवाएँ पहुँच की कमी घटा सकती हैं।"
       },
@@ -505,9 +505,9 @@
         "stem": "ਛੋਟੀਆਂ ਬਸਤੀਆਂ ਹਸਪਤਾਲਾਂ ਅਤੇ ਮਾਧਿਮਕ ਸਕੂਲਾਂ ਤੋਂ ਦੂਰ ਹਨ। ਜਦੋਂ ਹਰ ਥਾਂ ਸੇਵਾ ਬਣਾਉਣੀ ਸੰਭਵ ਨਾ ਹੋਵੇ ਤਾਂ ਪਹੁੰਚ ਕਿਵੇਂ ਸੁਧਰੇਗੀ?",
         "options": [
           "ਸਥਾਨਕ ਸੜਕਾਂ ਬੰਦ ਕਰਨਾ",
-          "ਆਵਾਜਾਈ ਜੋੜ ਅਤੇ ਚਲਦੀਆਂ ਜਾਂ ਸਾਂਝੀਆਂ ਸੇਵਾਵਾਂ ਦਾ ਤਾਲਮੇਲ",
+          "ਸੇਵਾਵਾਂ ਸਿਰਫ਼ ਪਹਿਲਾਂ ਤੋਂ ਸਹੂਲਤ ਵਾਲੀ ਥਾਂ ਬਣਾਉਣਾ",
           "ਹਰ ਪਰਿਵਾਰ ਨੂੰ ਵੱਡੇ ਸ਼ਹਿਰ ਭੇਜਣਾ",
-          "ਸੇਵਾਵਾਂ ਸਿਰਫ਼ ਪਹਿਲਾਂ ਤੋਂ ਸਹੂਲਤ ਵਾਲੀ ਥਾਂ ਬਣਾਉਣਾ"
+          "ਆਵਾਜਾਈ ਜੋੜ ਅਤੇ ਚਲਦੀਆਂ ਜਾਂ ਸਾਂਝੀਆਂ ਸੇਵਾਵਾਂ ਦਾ ਤਾਲਮੇਲ"
         ],
         "explanation": "ਖਿੰਡੀ ਆਬਾਦੀ ਵਿੱਚ ਆਵਾਜਾਈ ਜੋੜ ਅਤੇ ਚਲਦੀਆਂ ਜਾਂ ਸਾਂਝੀਆਂ ਸੇਵਾਵਾਂ ਪਹੁੰਚ ਦੀ ਘਾਟ ਘਟਾ ਸਕਦੀਆਂ ਹਨ।"
       }
@@ -613,9 +613,9 @@
         "stem": "A city's edge expands over irrigated farmland. Which conflict may require land-use planning?",
         "options": [
           "Urban growth never changes land use",
-          "Housing and infrastructure compete with food-producing land",
+          "The city loses all transport links",
           "Farmland automatically becomes more fertile",
-          "The city loses all transport links"
+          "Housing and infrastructure compete with food-producing land"
         ],
         "explanation": "Peri-urban growth can convert productive farmland and create competition among housing, infrastructure and food production."
       },
@@ -623,9 +623,9 @@
         "stem": "नगर का फैलाव सिंचित कृषि भूमि पर होता है। किस टकराव के लिए भूमि-उपयोग नियोजन आवश्यक हो सकता है?",
         "options": [
           "शहरी विस्तार भूमि-उपयोग कभी नहीं बदलता",
-          "आवास और आधारभूत ढाँचा खाद्य भूमि से प्रतिस्पर्धा करते हैं",
+          "नगर के सभी परिवहन संपर्क समाप्त हो जाते हैं",
           "कृषि भूमि अपने-आप अधिक उपजाऊ हो जाती है",
-          "नगर के सभी परिवहन संपर्क समाप्त हो जाते हैं"
+          "आवास और आधारभूत ढाँचा खाद्य भूमि से प्रतिस्पर्धा करते हैं"
         ],
         "explanation": "नगर-सीमा का विस्तार उपजाऊ कृषि भूमि बदल सकता है और आवास, आधारभूत ढाँचे तथा खाद्य उत्पादन में प्रतिस्पर्धा पैदा कर सकता है।"
       },
@@ -633,9 +633,9 @@
         "stem": "ਸ਼ਹਿਰ ਦਾ ਫੈਲਾਅ ਸਿੰਜੀ ਖੇਤੀਬਾੜੀ ਧਰਤੀ ਉੱਤੇ ਹੁੰਦਾ ਹੈ। ਕਿਹੜੇ ਟਕਰਾਅ ਲਈ ਭੂ-ਵਰਤੋਂ ਯੋਜਨਾ ਚਾਹੀਦੀ ਹੋ ਸਕਦੀ ਹੈ?",
         "options": [
           "ਸ਼ਹਿਰੀ ਫੈਲਾਅ ਭੂ-ਵਰਤੋਂ ਕਦੇ ਨਹੀਂ ਬਦਲਦਾ",
-          "ਰਿਹਾਇਸ਼ ਅਤੇ ਬੁਨਿਆਦੀ ਢਾਂਚਾ ਅਨਾਜ ਵਾਲੀ ਧਰਤੀ ਨਾਲ ਮੁਕਾਬਲਾ ਕਰਦੇ ਹਨ",
+          "ਸ਼ਹਿਰ ਦੇ ਸਾਰੇ ਆਵਾਜਾਈ ਜੋੜ ਮੁੱਕ ਜਾਂਦੇ ਹਨ",
           "ਖੇਤੀ ਧਰਤੀ ਆਪਣੇ ਆਪ ਹੋਰ ਉਪਜਾਊ ਹੋ ਜਾਂਦੀ ਹੈ",
-          "ਸ਼ਹਿਰ ਦੇ ਸਾਰੇ ਆਵਾਜਾਈ ਜੋੜ ਮੁੱਕ ਜਾਂਦੇ ਹਨ"
+          "ਰਿਹਾਇਸ਼ ਅਤੇ ਬੁਨਿਆਦੀ ਢਾਂਚਾ ਅਨਾਜ ਵਾਲੀ ਧਰਤੀ ਨਾਲ ਮੁਕਾਬਲਾ ਕਰਦੇ ਹਨ"
         ],
         "explanation": "ਸ਼ਹਿਰ-ਕਿਨਾਰੇ ਦਾ ਫੈਲਾਅ ਉਪਜਾਊ ਖੇਤੀ ਧਰਤੀ ਬਦਲ ਸਕਦਾ ਹੈ ਅਤੇ ਰਿਹਾਇਸ਼, ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਤੇ ਅਨਾਜ ਉਤਪਾਦਨ ਵਿਚਕਾਰ ਮੁਕਾਬਲਾ ਪੈਦਾ ਕਰ ਸਕਦਾ ਹੈ।"
       }
@@ -654,30 +654,30 @@
       "en": {
         "stem": "Several firms locate near a research institute and skilled workers. Which advantage may explain this cluster?",
         "options": [
-          "Shared knowledge, labour and collaboration",
+          "A guarantee that costs are zero",
           "Greater distance from suppliers",
           "No communications access",
-          "A guarantee that costs are zero"
+          "Shared knowledge, labour and collaboration"
         ],
         "explanation": "Related firms may cluster to access skilled workers, ideas and collaboration, though this does not guarantee zero costs."
       },
       "hi": {
         "stem": "कई कंपनियाँ अनुसंधान संस्थान और कुशल श्रमिकों के पास स्थित हैं। कौन-सा लाभ इस समूह को समझा सकता है?",
         "options": [
-          "साझा ज्ञान, श्रम और सहयोग",
+          "लागत शून्य होने की गारंटी",
           "आपूर्तिकर्ताओं से अधिक दूरी",
           "संचार पहुँच का अभाव",
-          "लागत शून्य होने की गारंटी"
+          "साझा ज्ञान, श्रम और सहयोग"
         ],
         "explanation": "संबंधित कंपनियाँ कुशल श्रमिकों, विचारों और सहयोग के लिए समूह बना सकती हैं; इससे लागत शून्य होने की गारंटी नहीं होती।"
       },
       "pa": {
         "stem": "ਕਈ ਕੰਪਨੀਆਂ ਖੋਜ ਸੰਸਥਾ ਅਤੇ ਹੁਨਰਮੰਦ ਕਾਮਿਆਂ ਕੋਲ ਵੱਸਦੀਆਂ ਹਨ। ਕਿਹੜਾ ਲਾਭ ਇਸ ਇਕੱਠ ਨੂੰ ਸਮਝਾ ਸਕਦਾ ਹੈ?",
         "options": [
-          "ਸਾਂਝਾ ਗਿਆਨ, ਕਾਮੇ ਅਤੇ ਸਹਿਯੋਗ",
+          "ਲਾਗਤ ਸਿਫ਼ਰ ਹੋਣ ਦੀ ਗਾਰੰਟੀ",
           "ਸਪਲਾਇਰਾਂ ਤੋਂ ਵੱਧ ਦੂਰੀ",
           "ਸੰਚਾਰ ਪਹੁੰਚ ਦੀ ਘਾਟ",
-          "ਲਾਗਤ ਸਿਫ਼ਰ ਹੋਣ ਦੀ ਗਾਰੰਟੀ"
+          "ਸਾਂਝਾ ਗਿਆਨ, ਕਾਮੇ ਅਤੇ ਸਹਿਯੋਗ"
         ],
         "explanation": "ਸਬੰਧਤ ਕੰਪਨੀਆਂ ਹੁਨਰਮੰਦ ਕਾਮਿਆਂ, ਵਿਚਾਰਾਂ ਅਤੇ ਸਹਿਯੋਗ ਲਈ ਇਕੱਠੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ; ਇਸ ਨਾਲ ਲਾਗਤ ਸਿਫ਼ਰ ਹੋਣ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ।"
       }
@@ -780,8 +780,8 @@
       "en": {
         "stem": "Which indicator is used for the health dimension of the standard Human Development Index?",
         "options": [
-          "Life expectancy at birth",
           "Annual exports",
+          "Life expectancy at birth",
           "Population density",
           "Average rainfall"
         ],
@@ -790,8 +790,8 @@
       "hi": {
         "stem": "मानव विकास सूचकांक के स्वास्थ्य आयाम के लिए कौन-सा संकेतक उपयोग होता है?",
         "options": [
-          "जन्म के समय जीवन प्रत्याशा",
           "वार्षिक निर्यात",
+          "जन्म के समय जीवन प्रत्याशा",
           "जनसंख्या घनत्व",
           "औसत वर्षा"
         ],
@@ -800,8 +800,8 @@
       "pa": {
         "stem": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕਾਂਕ ਦੇ ਸਿਹਤ ਪੱਖ ਲਈ ਕਿਹੜਾ ਸੰਕੇਤਕ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
         "options": [
-          "ਜਨਮ ਵੇਲੇ ਜੀਵਨ ਦੀ ਉਮੀਦ",
           "ਸਾਲਾਨਾ ਨਿਰਯਾਤ",
+          "ਜਨਮ ਵੇਲੇ ਜੀਵਨ ਦੀ ਉਮੀਦ",
           "ਆਬਾਦੀ ਘਣਤਾ",
           "ਔਸਤ ਮੀਂਹ"
         ],
