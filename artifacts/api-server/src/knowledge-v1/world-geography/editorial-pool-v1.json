@@ -19589,5 +19589,2540 @@
     "explanation": "ਨਿਊ ਕੈਲੇਡੋਨੀਆ — ਫ਼ਰਾਂਸ; ਪਿਟਕੇਅਰਨ ਟਾਪੂ — ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ; ਗੁਆਮ — ਅਮਰੀਕਾ; ਕੁੱਕ ਟਾਪੂ — ਨਿਊਜ਼ੀਲੈਂਡ।"
    }
   }
+ },
+ "WGE-001-CP031-Q-VP-REGION-IDENTIFY-POLAR-ARCTIC-OCEAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which ocean surrounds the North Pole?",
+    "options": [
+     "Southern Ocean",
+     "Indian Ocean",
+     "Arctic Ocean",
+     "Pacific Ocean"
+    ],
+    "explanation": "Much of it is covered with floating sea ice."
+   },
+   "hi": {
+    "stem": "उत्तरी ध्रुव के चारों ओर कौन-सा महासागर है?",
+    "options": [
+     "दक्षिणी महासागर",
+     "हिंद महासागर",
+     "आर्कटिक महासागर",
+     "प्रशांत महासागर"
+    ],
+    "explanation": "इसका बड़ा भाग तैरती समुद्री बर्फ से ढका रहता है।"
+   },
+   "pa": {
+    "stem": "ਉੱਤਰੀ ਧਰੁਵ ਦੁਆਲੇ ਕਿਹੜਾ ਮਹਾਂਸਾਗਰ ਹੈ?",
+    "options": [
+     "ਦੱਖਣੀ ਮਹਾਂਸਾਗਰ",
+     "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+     "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ",
+     "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ"
+    ],
+    "explanation": "ਇਸ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਤਰਦੀ ਸਮੁੰਦਰੀ ਬਰਫ਼ ਨਾਲ ਢਕਿਆ ਰਹਿੰਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-MATCH-POLAR-ARCTIC-OCEAN": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Syowa\nB. Great Wall\nC. Neumayer\nD. Maitri\n1. China\n2. India\n3. Japan\n4. Germany",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-1, C-4, D-2"
+    ],
+    "explanation": "Syowa — Japan; Great Wall — China; Neumayer — Germany; Maitri — India."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. स्योवा\nB. ग्रेट वॉल\nC. नॉयमायर\nD. मैत्री\n1. चीन\n2. भारत\n3. जापान\n4. जर्मनी",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-1, C-4, D-2"
+    ],
+    "explanation": "स्योवा — जापान; ग्रेट वॉल — चीन; नॉयमायर — जर्मनी; मैत्री — भारत।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਿਓਵਾ\nB. ਗ੍ਰੇਟ ਵਾਲ\nC. ਨੌਇਮਾਇਰ\nD. ਮੈਤਰੀ\n1. ਚੀਨ\n2. ਭਾਰਤ\n3. ਜਪਾਨ\n4. ਜਰਮਨੀ",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-1, C-4, D-2"
+    ],
+    "explanation": "ਸਿਓਵਾ — ਜਪਾਨ; ਗ੍ਰੇਟ ਵਾਲ — ਚੀਨ; ਨੌਇਮਾਇਰ — ਜਰਮਨੀ; ਮੈਤਰੀ — ਭਾਰਤ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-IDENTIFY-POLAR-GREENLAND": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Who was the first person to reach the South Pole?",
+    "options": [
+     "Robert Scott",
+     "Roald Amundsen",
+     "James Cook",
+     "Robert Peary"
+    ],
+    "explanation": "The Norwegian explorer reached it on 14 December 1911. Scott's team arrived about a month later."
+   },
+   "hi": {
+    "stem": "दक्षिणी ध्रुव पर सबसे पहले कौन पहुँचा?",
+    "options": [
+     "रॉबर्ट स्कॉट",
+     "रोआल्ड अमुंडसेन",
+     "जेम्स कुक",
+     "रॉबर्ट पियरी"
+    ],
+    "explanation": "नॉर्वे के ये खोजकर्ता 14 दिसंबर 1911 को वहाँ पहुँचे। स्कॉट का दल लगभग एक महीने बाद पहुँचा।"
+   },
+   "pa": {
+    "stem": "ਦੱਖਣੀ ਧਰੁਵ ਉੱਤੇ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕੌਣ ਪਹੁੰਚਿਆ?",
+    "options": [
+     "ਰਾਬਰਟ ਸਕੌਟ",
+     "ਰੋਆਲਡ ਐਮੰਡਸਨ",
+     "ਜੇਮਜ਼ ਕੁੱਕ",
+     "ਰਾਬਰਟ ਪੀਅਰੀ"
+    ],
+    "explanation": "ਨਾਰਵੇ ਦੇ ਇਹ ਖੋਜੀ 14 ਦਸੰਬਰ 1911 ਨੂੰ ਉੱਥੇ ਪਹੁੰਚੇ। ਸਕੌਟ ਦੀ ਟੋਲੀ ਲਗਭਗ ਇੱਕ ਮਹੀਨੇ ਬਾਅਦ ਪਹੁੰਚੀ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-MATCH-POLAR-GREENLAND": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Bharati station\nB. First expedition to Antarctica\nC. Maitri station\nD. Himadri station\n1. 2008\n2. 1981\n3. 1989\n4. 2012",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "Bharati station — 2012; First expedition to Antarctica — 1981; Maitri station — 1989; Himadri station — 2008."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. भारती केंद्र\nB. अंटार्कटिका का पहला अभियान\nC. मैत्री केंद्र\nD. हिमाद्रि केंद्र\n1. 2008\n2. 1981\n3. 1989\n4. 2012",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "भारती केंद्र — 2012; अंटार्कटिका का पहला अभियान — 1981; मैत्री केंद्र — 1989; हिमाद्रि केंद्र — 2008।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਭਾਰਤੀ ਕੇਂਦਰ\nB. ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਪਹਿਲੀ ਮੁਹਿੰਮ\nC. ਮੈਤਰੀ ਕੇਂਦਰ\nD. ਹਿਮਾਦਰੀ ਕੇਂਦਰ\n1. 2008\n2. 1981\n3. 1989\n4. 2012",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ਭਾਰਤੀ ਕੇਂਦਰ — 2012; ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਪਹਿਲੀ ਮੁਹਿੰਮ — 1981; ਮੈਤਰੀ ਕੇਂਦਰ — 1989; ਹਿਮਾਦਰੀ ਕੇਂਦਰ — 2008।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-IDENTIFY-POLAR-CANADIAN-ARCHIPELAGO": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The National Centre for Polar and Ocean Research (NCPOR), which runs India's polar stations, is in which state?",
+    "options": [
+     "Goa",
+     "Kerala",
+     "Gujarat",
+     "Tamil Nadu"
+    ],
+    "explanation": "It is at Vasco da Gama and works under the Ministry of Earth Sciences."
+   },
+   "hi": {
+    "stem": "भारत के ध्रुवीय केंद्र चलाने वाला राष्ट्रीय ध्रुवीय एवं समुद्री अनुसंधान केंद्र किस राज्य में है?",
+    "options": [
+     "गोवा",
+     "केरल",
+     "गुजरात",
+     "तमिलनाडु"
+    ],
+    "explanation": "यह वास्को-द-गामा में है और पृथ्वी विज्ञान मंत्रालय के अधीन है।"
+   },
+   "pa": {
+    "stem": "ਭਾਰਤ ਦੇ ਧਰੁਵੀ ਕੇਂਦਰ ਚਲਾਉਣ ਵਾਲਾ ਕੌਮੀ ਧਰੁਵੀ ਅਤੇ ਸਮੁੰਦਰੀ ਖੋਜ ਕੇਂਦਰ ਕਿਹੜੇ ਰਾਜ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਗੋਆ",
+     "ਕੇਰਲ",
+     "ਗੁਜਰਾਤ",
+     "ਤਾਮਿਲਨਾਡੂ"
+    ],
+    "explanation": "ਇਹ ਵਾਸਕੋ-ਦਾ-ਗਾਮਾ ਵਿਖੇ ਹੈ ਅਤੇ ਧਰਤੀ ਵਿਗਿਆਨ ਮੰਤਰਾਲੇ ਅਧੀਨ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-MATCH-POLAR-CANADIAN-ARCHIPELAGO": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Polar feature and what it is)",
+    "options": [
+     "Vinson Massif — Active volcano",
+     "Drake Passage — Sea between South America and Antarctica",
+     "Mount Erebus — Arctic island group",
+     "Lake Vostok — Highest peak of Antarctica"
+    ],
+    "explanation": "The correct pairs are: Drake Passage — Sea between South America and Antarctica; Vinson Massif — Highest peak of Antarctica; Mount Erebus — Active volcano; Lake Vostok — Lake under the ice."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (ध्रुवीय स्थान और उसकी पहचान)",
+    "options": [
+     "विन्सन मैसिफ़ — सक्रिय ज्वालामुखी",
+     "ड्रेक मार्ग — दक्षिण अमेरिका और अंटार्कटिका के बीच का समुद्र",
+     "माउंट एरेबस — आर्कटिक द्वीपसमूह",
+     "वोस्तोक झील — अंटार्कटिका की सबसे ऊँची चोटी"
+    ],
+    "explanation": "सही युग्म: ड्रेक मार्ग — दक्षिण अमेरिका और अंटार्कटिका के बीच का समुद्र; विन्सन मैसिफ़ — अंटार्कटिका की सबसे ऊँची चोटी; माउंट एरेबस — सक्रिय ज्वालामुखी; वोस्तोक झील — बर्फ के नीचे की झील।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਧਰੁਵੀ ਥਾਂ ਅਤੇ ਉਸ ਦੀ ਪਛਾਣ)",
+    "options": [
+     "ਵਿਨਸਨ ਮੈਸਿਫ਼ — ਸਰਗਰਮ ਜਵਾਲਾਮੁਖੀ",
+     "ਡਰੇਕ ਰਾਹ — ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਅੰਟਾਰਕਟਿਕਾ ਵਿਚਲਾ ਸਮੁੰਦਰ",
+     "ਮਾਊਂਟ ਐਰੇਬਸ — ਆਰਕਟਿਕ ਟਾਪੂ-ਸਮੂਹ",
+     "ਵੋਸਤੋਕ ਝੀਲ — ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਡਰੇਕ ਰਾਹ — ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਅੰਟਾਰਕਟਿਕਾ ਵਿਚਲਾ ਸਮੁੰਦਰ; ਵਿਨਸਨ ਮੈਸਿਫ਼ — ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ; ਮਾਊਂਟ ਐਰੇਬਸ — ਸਰਗਰਮ ਜਵਾਲਾਮੁਖੀ; ਵੋਸਤੋਕ ਝੀਲ — ਬਰਫ਼ ਹੇਠਲੀ ਝੀਲ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-IDENTIFY-POLAR-BERING-STRAIT": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The Maitri station stands in which ice-free area of Antarctica?",
+    "options": [
+     "Larsemann Hills",
+     "Dry Valleys",
+     "Ross Island",
+     "Schirmacher Oasis"
+    ],
+    "explanation": "A freshwater lake called Priyadarshini lies near the station."
+   },
+   "hi": {
+    "stem": "मैत्री केंद्र अंटार्कटिका के किस हिम-मुक्त क्षेत्र में है?",
+    "options": [
+     "लार्समैन हिल्स",
+     "ड्राई वैलीज़",
+     "रॉस द्वीप",
+     "शिरमाकर ओएसिस"
+    ],
+    "explanation": "इस केंद्र के पास प्रियदर्शिनी नाम की मीठे जल की झील है।"
+   },
+   "pa": {
+    "stem": "ਮੈਤਰੀ ਕੇਂਦਰ ਅੰਟਾਰਕਟਿਕਾ ਦੇ ਕਿਹੜੇ ਬਰਫ਼-ਰਹਿਤ ਇਲਾਕੇ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਲਾਰਸਮੈਨ ਹਿਲਜ਼",
+     "ਡਰਾਈ ਵੈਲੀਜ਼",
+     "ਰੌਸ ਟਾਪੂ",
+     "ਸ਼ਿਰਮਾਕਰ ਓਏਸਿਸ"
+    ],
+    "explanation": "ਇਸ ਕੇਂਦਰ ਨੇੜੇ ਪ੍ਰਿਯਦਰਸ਼ਿਨੀ ਨਾਂ ਦੀ ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਝੀਲ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-MATCH-POLAR-BERING-STRAIT": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. McMurdo\nB. Maitri\nC. Casey\nD. Neumayer\n1. Germany\n2. India\n3. USA\n4. Australia",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-1, C-3, D-2",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "McMurdo — USA; Maitri — India; Casey — Australia; Neumayer — Germany."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. मैकमर्डो\nB. मैत्री\nC. केसी\nD. नॉयमायर\n1. जर्मनी\n2. भारत\n3. अमेरिका\n4. ऑस्ट्रेलिया",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-1, C-3, D-2",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "मैकमर्डो — अमेरिका; मैत्री — भारत; केसी — ऑस्ट्रेलिया; नॉयमायर — जर्मनी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮੈਕਮਰਡੋ\nB. ਮੈਤਰੀ\nC. ਕੇਸੀ\nD. ਨੌਇਮਾਇਰ\n1. ਜਰਮਨੀ\n2. ਭਾਰਤ\n3. ਅਮਰੀਕਾ\n4. ਆਸਟਰੇਲੀਆ",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-1, C-3, D-2",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "ਮੈਕਮਰਡੋ — ਅਮਰੀਕਾ; ਮੈਤਰੀ — ਭਾਰਤ; ਕੇਸੀ — ਆਸਟਰੇਲੀਆ; ਨੌਇਮਾਇਰ — ਜਰਮਨੀ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-IDENTIFY-POLAR-ANTARCTIC-PENINSULA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which continent is called the 'White Continent'?",
+    "options": [
+     "Europe",
+     "Asia",
+     "North America",
+     "Antarctica"
+    ],
+    "explanation": "About 98% of it is covered with ice."
+   },
+   "hi": {
+    "stem": "किस महाद्वीप को 'श्वेत महाद्वीप' कहा जाता है?",
+    "options": [
+     "यूरोप",
+     "एशिया",
+     "उत्तर अमेरिका",
+     "अंटार्कटिका"
+    ],
+    "explanation": "इसका लगभग 98% भाग बर्फ से ढका है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਮਹਾਂਦੀਪ ਨੂੰ 'ਚਿੱਟਾ ਮਹਾਂਦੀਪ' ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਯੂਰਪ",
+     "ਏਸ਼ੀਆ",
+     "ਉੱਤਰੀ ਅਮਰੀਕਾ",
+     "ਅੰਟਾਰਕਟਿਕਾ"
+    ],
+    "explanation": "ਇਸ ਦਾ ਲਗਭਗ 98% ਹਿੱਸਾ ਬਰਫ਼ ਨਾਲ ਢਕਿਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-MATCH-POLAR-ANTARCTIC-PENINSULA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Antarctic research station and country)",
+    "options": [
+     "Vostok — China",
+     "Maitri — United Kingdom",
+     "Syowa — Japan",
+     "McMurdo — Russia"
+    ],
+    "explanation": "The correct pairs are: Syowa — Japan; Vostok — Russia; Maitri — India; McMurdo — USA."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (अंटार्कटिका का अनुसंधान केंद्र और देश)",
+    "options": [
+     "वोस्तोक — चीन",
+     "मैत्री — यूनाइटेड किंगडम",
+     "स्योवा — जापान",
+     "मैकमर्डो — रूस"
+    ],
+    "explanation": "सही युग्म: स्योवा — जापान; वोस्तोक — रूस; मैत्री — भारत; मैकमर्डो — अमेरिका।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਅੰਟਾਰਕਟਿਕਾ ਦਾ ਖੋਜ ਕੇਂਦਰ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਵੋਸਤੋਕ — ਚੀਨ",
+     "ਮੈਤਰੀ — ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ",
+     "ਸਿਓਵਾ — ਜਪਾਨ",
+     "ਮੈਕਮਰਡੋ — ਰੂਸ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸਿਓਵਾ — ਜਪਾਨ; ਵੋਸਤੋਕ — ਰੂਸ; ਮੈਤਰੀ — ਭਾਰਤ; ਮੈਕਮਰਡੋ — ਅਮਰੀਕਾ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-IDENTIFY-POLAR-TRANSANTARCTIC": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which is the largest lake lying under the ice of Antarctica?",
+    "options": [
+     "Lake Baikal",
+     "Lake Vanda",
+     "Lake Vostok",
+     "Lake Ladoga"
+    ],
+    "explanation": "It lies about 4 km below the ice, under Russia's Vostok station."
+   },
+   "hi": {
+    "stem": "अंटार्कटिका की बर्फ के नीचे सबसे बड़ी झील कौन-सी है?",
+    "options": [
+     "बैकाल झील",
+     "वांडा झील",
+     "वोस्तोक झील",
+     "लाडोगा झील"
+    ],
+    "explanation": "यह रूस के वोस्तोक केंद्र के नीचे लगभग 4 कि.मी. मोटी बर्फ के तले है।"
+   },
+   "pa": {
+    "stem": "ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਬਰਫ਼ ਹੇਠਾਂ ਸਭ ਤੋਂ ਵੱਡੀ ਝੀਲ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਬੈਕਾਲ ਝੀਲ",
+     "ਵਾਂਡਾ ਝੀਲ",
+     "ਵੋਸਤੋਕ ਝੀਲ",
+     "ਲਾਡੋਗਾ ਝੀਲ"
+    ],
+    "explanation": "ਇਹ ਰੂਸ ਦੇ ਵੋਸਤੋਕ ਕੇਂਦਰ ਹੇਠਾਂ ਲਗਭਗ 4 ਕਿ.ਮੀ. ਮੋਟੀ ਬਰਫ਼ ਦੇ ਥੱਲੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-MATCH-POLAR-TRANSANTARCTIC": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Fridtjof Nansen\nB. James Cook\nC. Ernest Shackleton\nD. Roald Amundsen\n1. First to reach the South Pole\n2. First to cross the Antarctic Circle\n3. Ship 'Endurance' lost in the ice\n4. Arctic drift in the ship 'Fram'",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "Fridtjof Nansen — Arctic drift in the ship 'Fram'; James Cook — First to cross the Antarctic Circle; Ernest Shackleton — Ship 'Endurance' lost in the ice; Roald Amundsen — First to reach the South Pole."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. फ्रिट्योफ़ नानसेन\nB. जेम्स कुक\nC. अर्नेस्ट शैकलटन\nD. रोआल्ड अमुंडसेन\n1. दक्षिणी ध्रुव पर सबसे पहले पहुँचे\n2. अंटार्कटिक वृत्त को सबसे पहले पार किया\n3. 'एंड्यूरेंस' जहाज़ बर्फ में खोया\n4. 'फ्राम' जहाज़ से आर्कटिक यात्रा",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "फ्रिट्योफ़ नानसेन — 'फ्राम' जहाज़ से आर्कटिक यात्रा; जेम्स कुक — अंटार्कटिक वृत्त को सबसे पहले पार किया; अर्नेस्ट शैकलटन — 'एंड्यूरेंस' जहाज़ बर्फ में खोया; रोआल्ड अमुंडसेन — दक्षिणी ध्रुव पर सबसे पहले पहुँचे।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਫ੍ਰਿਟਿਓਫ ਨਾਨਸੇਨ\nB. ਜੇਮਜ਼ ਕੁੱਕ\nC. ਅਰਨੈਸਟ ਸ਼ੈਕਲਟਨ\nD. ਰੋਆਲਡ ਐਮੰਡਸਨ\n1. ਦੱਖਣੀ ਧਰੁਵ ਉੱਤੇ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਪਹੁੰਚੇ\n2. ਅੰਟਾਰਕਟਿਕ ਚੱਕਰ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਪਾਰ ਕੀਤਾ\n3. 'ਐਂਡਿਓਰੈਂਸ' ਜਹਾਜ਼ ਬਰਫ਼ ਵਿੱਚ ਗੁਆਚਿਆ\n4. 'ਫਰਾਮ' ਜਹਾਜ਼ ਵਿੱਚ ਆਰਕਟਿਕ ਦੀ ਯਾਤਰਾ",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "ਫ੍ਰਿਟਿਓਫ ਨਾਨਸੇਨ — 'ਫਰਾਮ' ਜਹਾਜ਼ ਵਿੱਚ ਆਰਕਟਿਕ ਦੀ ਯਾਤਰਾ; ਜੇਮਜ਼ ਕੁੱਕ — ਅੰਟਾਰਕਟਿਕ ਚੱਕਰ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਪਾਰ ਕੀਤਾ; ਅਰਨੈਸਟ ਸ਼ੈਕਲਟਨ — 'ਐਂਡਿਓਰੈਂਸ' ਜਹਾਜ਼ ਬਰਫ਼ ਵਿੱਚ ਗੁਆਚਿਆ; ਰੋਆਲਡ ਐਮੰਡਸਨ — ਦੱਖਣੀ ਧਰੁਵ ਉੱਤੇ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਪਹੁੰਚੇ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-IDENTIFY-POLAR-ROSS-SEA": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "How many countries are full members of the Arctic Council?",
+    "options": [
+     "5",
+     "8",
+     "12",
+     "15"
+    ],
+    "explanation": "It was formed in 1996. India has been an observer since 2013."
+   },
+   "hi": {
+    "stem": "आर्कटिक परिषद के कितने देश पूर्ण सदस्य हैं?",
+    "options": [
+     "5",
+     "8",
+     "12",
+     "15"
+    ],
+    "explanation": "यह 1996 में बनी थी। भारत 2013 से इसमें पर्यवेक्षक है।"
+   },
+   "pa": {
+    "stem": "ਆਰਕਟਿਕ ਕੌਂਸਲ ਦੇ ਕਿੰਨੇ ਦੇਸ਼ ਪੂਰੇ ਮੈਂਬਰ ਹਨ?",
+    "options": [
+     "5",
+     "8",
+     "12",
+     "15"
+    ],
+    "explanation": "ਇਹ 1996 ਵਿੱਚ ਬਣੀ ਸੀ। ਭਾਰਤ 2013 ਤੋਂ ਇਸ ਵਿੱਚ ਨਿਗਰਾਨ (ਅਬਜ਼ਰਵਰ) ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-MATCH-POLAR-ROSS-SEA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Mount Erebus\nB. Drake Passage\nC. Svalbard\nD. Lake Vostok\n1. Lake under the ice\n2. Sea between South America and Antarctica\n3. Active volcano\n4. Arctic island group",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-4, C-2, D-3",
+     "A-1, B-2, C-4, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "Mount Erebus — Active volcano; Drake Passage — Sea between South America and Antarctica; Svalbard — Arctic island group; Lake Vostok — Lake under the ice."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. माउंट एरेबस\nB. ड्रेक मार्ग\nC. स्वालबार्ड\nD. वोस्तोक झील\n1. बर्फ के नीचे की झील\n2. दक्षिण अमेरिका और अंटार्कटिका के बीच का समुद्र\n3. सक्रिय ज्वालामुखी\n4. आर्कटिक द्वीपसमूह",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-4, C-2, D-3",
+     "A-1, B-2, C-4, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "माउंट एरेबस — सक्रिय ज्वालामुखी; ड्रेक मार्ग — दक्षिण अमेरिका और अंटार्कटिका के बीच का समुद्र; स्वालबार्ड — आर्कटिक द्वीपसमूह; वोस्तोक झील — बर्फ के नीचे की झील।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮਾਊਂਟ ਐਰੇਬਸ\nB. ਡਰੇਕ ਰਾਹ\nC. ਸਵਾਲਬਾਰਡ\nD. ਵੋਸਤੋਕ ਝੀਲ\n1. ਬਰਫ਼ ਹੇਠਲੀ ਝੀਲ\n2. ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਅੰਟਾਰਕਟਿਕਾ ਵਿਚਲਾ ਸਮੁੰਦਰ\n3. ਸਰਗਰਮ ਜਵਾਲਾਮੁਖੀ\n4. ਆਰਕਟਿਕ ਟਾਪੂ-ਸਮੂਹ",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-4, C-2, D-3",
+     "A-1, B-2, C-4, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ਮਾਊਂਟ ਐਰੇਬਸ — ਸਰਗਰਮ ਜਵਾਲਾਮੁਖੀ; ਡਰੇਕ ਰਾਹ — ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਅੰਟਾਰਕਟਿਕਾ ਵਿਚਲਾ ਸਮੁੰਦਰ; ਸਵਾਲਬਾਰਡ — ਆਰਕਟਿਕ ਟਾਪੂ-ਸਮੂਹ; ਵੋਸਤੋਕ ਝੀਲ — ਬਰਫ਼ ਹੇਠਲੀ ਝੀਲ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-IDENTIFY-POLAR-WEDDELL-SEA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which Indian station in Antarctica is at Larsemann Hills?",
+    "options": [
+     "Bharati",
+     "Maitri",
+     "Dakshin Gangotri",
+     "Himadri"
+    ],
+    "explanation": "It started work in 2012 and is India's third station on the continent."
+   },
+   "hi": {
+    "stem": "अंटार्कटिका में भारत का कौन-सा केंद्र लार्समैन हिल्स पर है?",
+    "options": [
+     "भारती",
+     "मैत्री",
+     "दक्षिण गंगोत्री",
+     "हिमाद्रि"
+    ],
+    "explanation": "इसने 2012 में काम शुरू किया और यह महाद्वीप पर भारत का तीसरा केंद्र है।"
+   },
+   "pa": {
+    "stem": "ਅੰਟਾਰਕਟਿਕਾ ਵਿੱਚ ਭਾਰਤ ਦਾ ਕਿਹੜਾ ਕੇਂਦਰ ਲਾਰਸਮੈਨ ਹਿਲਜ਼ ਉੱਤੇ ਹੈ?",
+    "options": [
+     "ਭਾਰਤੀ",
+     "ਮੈਤਰੀ",
+     "ਦੱਖਣ ਗੰਗੋਤਰੀ",
+     "ਹਿਮਾਦਰੀ"
+    ],
+    "explanation": "ਇਸ ਨੇ 2012 ਵਿੱਚ ਕੰਮ ਸ਼ੁਰੂ ਕੀਤਾ ਅਤੇ ਇਹ ਮਹਾਂਦੀਪ ਉੱਤੇ ਭਾਰਤ ਦਾ ਤੀਜਾ ਕੇਂਦਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-MATCH-POLAR-WEDDELL-SEA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (India's polar milestone and year)",
+    "options": [
+     "Dakshin Gangotri station — 2012",
+     "Bharati station — 2008",
+     "Himadri station — 1981",
+     "Maitri station — 1989"
+    ],
+    "explanation": "The correct pairs are: Maitri station — 1989; Dakshin Gangotri station — 1983; Bharati station — 2012; Himadri station — 2008."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (भारत का ध्रुवीय कार्य और वर्ष)",
+    "options": [
+     "दक्षिण गंगोत्री केंद्र — 2012",
+     "भारती केंद्र — 2008",
+     "हिमाद्रि केंद्र — 1981",
+     "मैत्री केंद्र — 1989"
+    ],
+    "explanation": "सही युग्म: मैत्री केंद्र — 1989; दक्षिण गंगोत्री केंद्र — 1983; भारती केंद्र — 2012; हिमाद्रि केंद्र — 2008।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਭਾਰਤ ਦਾ ਧਰੁਵੀ ਕਾਰਜ ਅਤੇ ਸਾਲ)",
+    "options": [
+     "ਦੱਖਣ ਗੰਗੋਤਰੀ ਕੇਂਦਰ — 2012",
+     "ਭਾਰਤੀ ਕੇਂਦਰ — 2008",
+     "ਹਿਮਾਦਰੀ ਕੇਂਦਰ — 1981",
+     "ਮੈਤਰੀ ਕੇਂਦਰ — 1989"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਮੈਤਰੀ ਕੇਂਦਰ — 1989; ਦੱਖਣ ਗੰਗੋਤਰੀ ਕੇਂਦਰ — 1983; ਭਾਰਤੀ ਕੇਂਦਰ — 2012; ਹਿਮਾਦਰੀ ਕੇਂਦਰ — 2008।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-IDENTIFY-POLAR-ANTARCTIC-ICE-SHEET": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "About what share of the world's ice is in Antarctica?",
+    "options": [
+     "10%",
+     "30%",
+     "90%",
+     "50%"
+    ],
+    "explanation": "Most of the remaining ice is in Greenland."
+   },
+   "hi": {
+    "stem": "विश्व की लगभग कितनी बर्फ अंटार्कटिका में है?",
+    "options": [
+     "10%",
+     "30%",
+     "90%",
+     "50%"
+    ],
+    "explanation": "शेष बर्फ का अधिकांश भाग ग्रीनलैंड में है।"
+   },
+   "pa": {
+    "stem": "ਦੁਨੀਆ ਦੀ ਲਗਭਗ ਕਿੰਨੀ ਬਰਫ਼ ਅੰਟਾਰਕਟਿਕਾ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "10%",
+     "30%",
+     "90%",
+     "50%"
+    ],
+    "explanation": "ਬਾਕੀ ਬਰਫ਼ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਗ੍ਰੀਨਲੈਂਡ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-MATCH-POLAR-ANTARCTIC-ICE-SHEET": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Great Wall\nB. Halley\nC. Maitri\nD. Casey\n1. China\n2. Australia\n3. United Kingdom\n4. India",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "Great Wall — China; Halley — United Kingdom; Maitri — India; Casey — Australia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ग्रेट वॉल\nB. हैली\nC. मैत्री\nD. केसी\n1. चीन\n2. ऑस्ट्रेलिया\n3. यूनाइटेड किंगडम\n4. भारत",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "ग्रेट वॉल — चीन; हैली — यूनाइटेड किंगडम; मैत्री — भारत; केसी — ऑस्ट्रेलिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਗ੍ਰੇਟ ਵਾਲ\nB. ਹੈਲੀ\nC. ਮੈਤਰੀ\nD. ਕੇਸੀ\n1. ਚੀਨ\n2. ਆਸਟਰੇਲੀਆ\n3. ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ\n4. ਭਾਰਤ",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "ਗ੍ਰੇਟ ਵਾਲ — ਚੀਨ; ਹੈਲੀ — ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ; ਮੈਤਰੀ — ਭਾਰਤ; ਕੇਸੀ — ਆਸਟਰੇਲੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-IDENTIFY-POLAR-ARCTIC-SEA-ICE": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which continent lies closest to Antarctica?",
+    "options": [
+     "Africa",
+     "South America",
+     "Australia",
+     "Asia"
+    ],
+    "explanation": "The Antarctic Peninsula is only about 1,000 km from its southern tip."
+   },
+   "hi": {
+    "stem": "अंटार्कटिका के सबसे निकट कौन-सा महाद्वीप है?",
+    "options": [
+     "अफ्रीका",
+     "दक्षिण अमेरिका",
+     "ऑस्ट्रेलिया",
+     "एशिया"
+    ],
+    "explanation": "अंटार्कटिक प्रायद्वीप इसके दक्षिणी सिरे से केवल लगभग 1,000 कि.मी. दूर है।"
+   },
+   "pa": {
+    "stem": "ਅੰਟਾਰਕਟਿਕਾ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਕਿਹੜਾ ਮਹਾਂਦੀਪ ਹੈ?",
+    "options": [
+     "ਅਫ਼ਰੀਕਾ",
+     "ਦੱਖਣੀ ਅਮਰੀਕਾ",
+     "ਆਸਟਰੇਲੀਆ",
+     "ਏਸ਼ੀਆ"
+    ],
+    "explanation": "ਅੰਟਾਰਕਟਿਕ ਪ੍ਰਾਇਦੀਪ ਇਸ ਦੇ ਦੱਖਣੀ ਸਿਰੇ ਤੋਂ ਸਿਰਫ਼ ਲਗਭਗ 1,000 ਕਿ.ਮੀ. ਦੂਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-MATCH-POLAR-ARCTIC-SEA-ICE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Svalbard\nB. Drake Passage\nC. Vinson Massif\nD. Lake Vostok\n1. Sea between South America and Antarctica\n2. Lake under the ice\n3. Highest peak of Antarctica\n4. Arctic island group",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "Svalbard — Arctic island group; Drake Passage — Sea between South America and Antarctica; Vinson Massif — Highest peak of Antarctica; Lake Vostok — Lake under the ice."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. स्वालबार्ड\nB. ड्रेक मार्ग\nC. विन्सन मैसिफ़\nD. वोस्तोक झील\n1. दक्षिण अमेरिका और अंटार्कटिका के बीच का समुद्र\n2. बर्फ के नीचे की झील\n3. अंटार्कटिका की सबसे ऊँची चोटी\n4. आर्कटिक द्वीपसमूह",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "स्वालबार्ड — आर्कटिक द्वीपसमूह; ड्रेक मार्ग — दक्षिण अमेरिका और अंटार्कटिका के बीच का समुद्र; विन्सन मैसिफ़ — अंटार्कटिका की सबसे ऊँची चोटी; वोस्तोक झील — बर्फ के नीचे की झील।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਵਾਲਬਾਰਡ\nB. ਡਰੇਕ ਰਾਹ\nC. ਵਿਨਸਨ ਮੈਸਿਫ਼\nD. ਵੋਸਤੋਕ ਝੀਲ\n1. ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਅੰਟਾਰਕਟਿਕਾ ਵਿਚਲਾ ਸਮੁੰਦਰ\n2. ਬਰਫ਼ ਹੇਠਲੀ ਝੀਲ\n3. ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ\n4. ਆਰਕਟਿਕ ਟਾਪੂ-ਸਮੂਹ",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "ਸਵਾਲਬਾਰਡ — ਆਰਕਟਿਕ ਟਾਪੂ-ਸਮੂਹ; ਡਰੇਕ ਰਾਹ — ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਅੰਟਾਰਕਟਿਕਾ ਵਿਚਲਾ ਸਮੁੰਦਰ; ਵਿਨਸਨ ਮੈਸਿਫ਼ — ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ; ਵੋਸਤੋਕ ਝੀਲ — ਬਰਫ਼ ਹੇਠਲੀ ਝੀਲ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-IDENTIFY-POLAR-PERMAFROST": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The sea route through the Arctic islands of Canada is called the:",
+    "options": [
+     "Northwest Passage",
+     "Northern Sea Route",
+     "Drake Passage",
+     "Cape Route"
+    ],
+    "explanation": "It joins the Atlantic and Pacific Oceans. It is opening for longer periods as the sea ice melts."
+   },
+   "hi": {
+    "stem": "कनाडा के आर्कटिक द्वीपों से होकर जाने वाले समुद्री मार्ग को क्या कहते हैं?",
+    "options": [
+     "उत्तर-पश्चिमी मार्ग",
+     "उत्तरी समुद्री मार्ग",
+     "ड्रेक मार्ग",
+     "केप मार्ग"
+    ],
+    "explanation": "यह अटलांटिक और प्रशांत महासागर को जोड़ता है। समुद्री बर्फ पिघलने से यह अधिक समय तक खुला रहने लगा है।"
+   },
+   "pa": {
+    "stem": "ਕੈਨੇਡਾ ਦੇ ਆਰਕਟਿਕ ਟਾਪੂਆਂ ਵਿੱਚੋਂ ਲੰਘਦੇ ਸਮੁੰਦਰੀ ਰਾਹ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਉੱਤਰ-ਪੱਛਮੀ ਰਾਹ",
+     "ਉੱਤਰੀ ਸਮੁੰਦਰੀ ਰਾਹ",
+     "ਡਰੇਕ ਰਾਹ",
+     "ਕੇਪ ਰਾਹ"
+    ],
+    "explanation": "ਇਹ ਅਟਲਾਂਟਿਕ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਨੂੰ ਜੋੜਦਾ ਹੈ। ਸਮੁੰਦਰੀ ਬਰਫ਼ ਪਿਘਲਣ ਨਾਲ ਇਹ ਵੱਧ ਸਮੇਂ ਤੱਕ ਖੁੱਲ੍ਹਾ ਰਹਿਣ ਲੱਗਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-MATCH-POLAR-PERMAFROST": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Dakshin Gangotri station\nB. Bharati station\nC. First expedition to Antarctica\nD. Himadri station\n1. 1981\n2. 2008\n3. 2012\n4. 1983",
+    "options": [
+     "A-1, B-2, C-3, D-4",
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-2, C-4, D-1",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "Dakshin Gangotri station — 1983; Bharati station — 2012; First expedition to Antarctica — 1981; Himadri station — 2008."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. दक्षिण गंगोत्री केंद्र\nB. भारती केंद्र\nC. अंटार्कटिका का पहला अभियान\nD. हिमाद्रि केंद्र\n1. 1981\n2. 2008\n3. 2012\n4. 1983",
+    "options": [
+     "A-1, B-2, C-3, D-4",
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-2, C-4, D-1",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "दक्षिण गंगोत्री केंद्र — 1983; भारती केंद्र — 2012; अंटार्कटिका का पहला अभियान — 1981; हिमाद्रि केंद्र — 2008।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਦੱਖਣ ਗੰਗੋਤਰੀ ਕੇਂਦਰ\nB. ਭਾਰਤੀ ਕੇਂਦਰ\nC. ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਪਹਿਲੀ ਮੁਹਿੰਮ\nD. ਹਿਮਾਦਰੀ ਕੇਂਦਰ\n1. 1981\n2. 2008\n3. 2012\n4. 1983",
+    "options": [
+     "A-1, B-2, C-3, D-4",
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-2, C-4, D-1",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "ਦੱਖਣ ਗੰਗੋਤਰੀ ਕੇਂਦਰ — 1983; ਭਾਰਤੀ ਕੇਂਦਰ — 2012; ਅੰਟਾਰਕਟਿਕਾ ਦੀ ਪਹਿਲੀ ਮੁਹਿੰਮ — 1981; ਹਿਮਾਦਰੀ ਕੇਂਦਰ — 2008।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-IDENTIFY-POLAR-ANTARCTIC-DESERT": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The Northern Sea Route of the Arctic runs along the coast of which country?",
+    "options": [
+     "Canada",
+     "Iceland",
+     "China",
+     "Russia"
+    ],
+    "explanation": "It is the shortest sea route between northern Europe and East Asia."
+   },
+   "hi": {
+    "stem": "आर्कटिक का उत्तरी समुद्री मार्ग किस देश के तट के साथ जाता है?",
+    "options": [
+     "कनाडा",
+     "आइसलैंड",
+     "चीन",
+     "रूस"
+    ],
+    "explanation": "यह उत्तरी यूरोप और पूर्वी एशिया के बीच सबसे छोटा समुद्री मार्ग है।"
+   },
+   "pa": {
+    "stem": "ਆਰਕਟਿਕ ਦਾ ਉੱਤਰੀ ਸਮੁੰਦਰੀ ਰਾਹ ਕਿਹੜੇ ਦੇਸ਼ ਦੇ ਤੱਟ ਨਾਲ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਕੈਨੇਡਾ",
+     "ਆਈਸਲੈਂਡ",
+     "ਚੀਨ",
+     "ਰੂਸ"
+    ],
+    "explanation": "ਇਹ ਉੱਤਰੀ ਯੂਰਪ ਅਤੇ ਪੂਰਬੀ ਏਸ਼ੀਆ ਵਿਚਕਾਰ ਸਭ ਤੋਂ ਛੋਟਾ ਸਮੁੰਦਰੀ ਰਾਹ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP031-Q-VP-REGION-MATCH-POLAR-ANTARCTIC-DESERT": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Antarctic research station and country)",
+    "options": [
+     "Casey — Australia",
+     "Syowa — China",
+     "McMurdo — Germany",
+     "Vostok — Japan"
+    ],
+    "explanation": "The correct pairs are: Casey — Australia; Syowa — Japan; McMurdo — USA; Vostok — Russia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (अंटार्कटिका का अनुसंधान केंद्र और देश)",
+    "options": [
+     "केसी — ऑस्ट्रेलिया",
+     "स्योवा — चीन",
+     "मैकमर्डो — जर्मनी",
+     "वोस्तोक — जापान"
+    ],
+    "explanation": "सही युग्म: केसी — ऑस्ट्रेलिया; स्योवा — जापान; मैकमर्डो — अमेरिका; वोस्तोक — रूस।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਅੰਟਾਰਕਟਿਕਾ ਦਾ ਖੋਜ ਕੇਂਦਰ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਕੇਸੀ — ਆਸਟਰੇਲੀਆ",
+     "ਸਿਓਵਾ — ਚੀਨ",
+     "ਮੈਕਮਰਡੋ — ਜਰਮਨੀ",
+     "ਵੋਸਤੋਕ — ਜਪਾਨ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕੇਸੀ — ਆਸਟਰੇਲੀਆ; ਸਿਓਵਾ — ਜਪਾਨ; ਮੈਕਮਰਡੋ — ਅਮਰੀਕਾ; ਵੋਸਤੋਕ — ਰੂਸ।"
+   }
+  }
+ },
+ "WGE-001-CP032-Q-VP-AUDIT-DIRECT-PHYSIOLOGICAL-DENSITY": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The number of people per unit of farmland is called:",
+    "options": [
+     "Literacy rate",
+     "Sex ratio",
+     "Physiological density",
+     "Net migration"
+    ],
+    "explanation": "It shows the pressure of population on land that can be farmed."
+   },
+   "hi": {
+    "stem": "प्रति इकाई कृषि योग्य भूमि पर लोगों की संख्या को क्या कहते हैं?",
+    "options": [
+     "साक्षरता दर",
+     "लिंगानुपात",
+     "कायिक घनत्व",
+     "शुद्ध प्रवास"
+    ],
+    "explanation": "यह खेती योग्य भूमि पर जनसंख्या का दबाव बताता है।"
+   },
+   "pa": {
+    "stem": "ਵਾਹੀਯੋਗ ਜ਼ਮੀਨ ਦੀ ਹਰ ਇਕਾਈ ਉੱਤੇ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਸਾਖਰਤਾ ਦਰ",
+     "ਲਿੰਗ ਅਨੁਪਾਤ",
+     "ਕਾਇਕ ਘਣਤਾ",
+     "ਸ਼ੁੱਧ ਪਰਵਾਸ"
+    ],
+    "explanation": "ਇਹ ਵਾਹੀਯੋਗ ਜ਼ਮੀਨ ਉੱਤੇ ਆਬਾਦੀ ਦਾ ਦਬਾਅ ਦੱਸਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP032-Q-VP-AUDIT-MATCH-PHYSIOLOGICAL-DENSITY": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Natural increase\nB. Emigration\nC. Population density\nD. Census\n1. Leaving a country to live elsewhere\n2. Births minus deaths\n3. People per sq km\n4. Official count of people",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "Natural increase — Births minus deaths; Emigration — Leaving a country to live elsewhere; Population density — People per sq km; Census — Official count of people."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. प्राकृतिक वृद्धि\nB. उत्प्रवास\nC. जनसंख्या घनत्व\nD. जनगणना\n1. रहने के लिए देश छोड़ना\n2. जन्म में से मृत्यु घटाना\n3. प्रति वर्ग कि.मी. लोग\n4. लोगों की सरकारी गिनती",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "प्राकृतिक वृद्धि — जन्म में से मृत्यु घटाना; उत्प्रवास — रहने के लिए देश छोड़ना; जनसंख्या घनत्व — प्रति वर्ग कि.मी. लोग; जनगणना — लोगों की सरकारी गिनती।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕੁਦਰਤੀ ਵਾਧਾ\nB. ਪਰਵਾਸ\nC. ਆਬਾਦੀ ਦੀ ਘਣਤਾ\nD. ਮਰਦਮਸ਼ੁਮਾਰੀ\n1. ਰਹਿਣ ਲਈ ਦੇਸ਼ ਛੱਡਣਾ\n2. ਜਨਮਾਂ ਵਿੱਚੋਂ ਮੌਤਾਂ ਘਟਾਉਣਾ\n3. ਹਰ ਵਰਗ ਕਿ.ਮੀ. ਵਿੱਚ ਲੋਕ\n4. ਲੋਕਾਂ ਦੀ ਸਰਕਾਰੀ ਗਿਣਤੀ",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "ਕੁਦਰਤੀ ਵਾਧਾ — ਜਨਮਾਂ ਵਿੱਚੋਂ ਮੌਤਾਂ ਘਟਾਉਣਾ; ਪਰਵਾਸ — ਰਹਿਣ ਲਈ ਦੇਸ਼ ਛੱਡਣਾ; ਆਬਾਦੀ ਦੀ ਘਣਤਾ — ਹਰ ਵਰਗ ਕਿ.ਮੀ. ਵਿੱਚ ਲੋਕ; ਮਰਦਮਸ਼ੁਮਾਰੀ — ਲੋਕਾਂ ਦੀ ਸਰਕਾਰੀ ਗਿਣਤੀ।"
+   }
+  }
+ },
+ "WGE-001-CP032-Q-VP-AUDIT-DIRECT-INTERNATIONAL-MIGRATION": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which United Nations agency works for refugees?",
+    "options": [
+     "UNICEF",
+     "UNESCO",
+     "WHO",
+     "UNHCR"
+    ],
+    "explanation": "Its headquarters is in Geneva. It won the Nobel Peace Prize in 1954 and 1981."
+   },
+   "hi": {
+    "stem": "संयुक्त राष्ट्र की कौन-सी संस्था शरणार्थियों के लिए काम करती है?",
+    "options": [
+     "यूनिसेफ़",
+     "यूनेस्को",
+     "डब्ल्यूएचओ",
+     "यूएनएचसीआर"
+    ],
+    "explanation": "इसका मुख्यालय जिनेवा में है। इसे 1954 और 1981 में नोबेल शांति पुरस्कार मिला।"
+   },
+   "pa": {
+    "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦੀ ਕਿਹੜੀ ਸੰਸਥਾ ਸ਼ਰਨਾਰਥੀਆਂ ਲਈ ਕੰਮ ਕਰਦੀ ਹੈ?",
+    "options": [
+     "ਯੂਨੀਸੈੱਫ਼",
+     "ਯੂਨੈਸਕੋ",
+     "ਡਬਲਿਊ.ਐੱਚ.ਓ.",
+     "ਯੂ.ਐੱਨ.ਐੱਚ.ਸੀ.ਆਰ."
+    ],
+    "explanation": "ਇਸ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਜਨੇਵਾ ਵਿੱਚ ਹੈ। ਇਸ ਨੂੰ 1954 ਅਤੇ 1981 ਵਿੱਚ ਨੋਬਲ ਸ਼ਾਂਤੀ ਪੁਰਸਕਾਰ ਮਿਲਿਆ।"
+   }
+  }
+ },
+ "WGE-001-CP032-Q-VP-AUDIT-MATCH-INTERNATIONAL-MIGRATION": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Indonesia\nB. China\nC. United States\nD. Pakistan\n1. Fifth\n2. Second\n3. Fourth\n4. Third",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2",
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "Indonesia — Fourth; China — Second; United States — Third; Pakistan — Fifth."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. इंडोनेशिया\nB. चीन\nC. संयुक्त राज्य अमेरिका\nD. पाकिस्तान\n1. पाँचवाँ\n2. दूसरा\n3. चौथा\n4. तीसरा",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2",
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "इंडोनेशिया — चौथा; चीन — दूसरा; संयुक्त राज्य अमेरिका — तीसरा; पाकिस्तान — पाँचवाँ।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਇੰਡੋਨੇਸ਼ੀਆ\nB. ਚੀਨ\nC. ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ\nD. ਪਾਕਿਸਤਾਨ\n1. ਪੰਜਵਾਂ\n2. ਦੂਜਾ\n3. ਚੌਥਾ\n4. ਤੀਜਾ",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2",
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "ਇੰਡੋਨੇਸ਼ੀਆ — ਚੌਥਾ; ਚੀਨ — ਦੂਜਾ; ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ — ਤੀਜਾ; ਪਾਕਿਸਤਾਨ — ਪੰਜਵਾਂ।"
+   }
+  }
+ },
+ "WGE-001-CP032-Q-VP-AUDIT-DIRECT-INTERNAL-DISPLACEMENT": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "People forced to leave their homes by war, but who stay inside their own country, are called:",
+    "options": [
+     "International migrants",
+     "Internally displaced persons",
+     "Seasonal workers",
+     "Foreign students"
+    ],
+    "explanation": "They are not counted as refugees because they have not crossed a border."
+   },
+   "hi": {
+    "stem": "युद्ध के कारण घर छोड़ने को विवश, पर अपने ही देश में रहने वाले लोगों को क्या कहते हैं?",
+    "options": [
+     "अंतरराष्ट्रीय प्रवासी",
+     "आंतरिक रूप से विस्थापित लोग",
+     "मौसमी मज़दूर",
+     "विदेशी विद्यार्थी"
+    ],
+    "explanation": "सीमा पार न करने के कारण इन्हें शरणार्थी नहीं गिना जाता।"
+   },
+   "pa": {
+    "stem": "ਜੰਗ ਕਾਰਨ ਘਰ ਛੱਡਣ ਲਈ ਮਜਬੂਰ, ਪਰ ਆਪਣੇ ਹੀ ਦੇਸ਼ ਵਿੱਚ ਰਹਿੰਦੇ ਲੋਕਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਕੌਮਾਂਤਰੀ ਪਰਵਾਸੀ",
+     "ਦੇਸ਼ ਅੰਦਰ ਉੱਜੜੇ ਲੋਕ",
+     "ਮੌਸਮੀ ਮਜ਼ਦੂਰ",
+     "ਵਿਦੇਸ਼ੀ ਵਿਦਿਆਰਥੀ"
+    ],
+    "explanation": "ਸਰਹੱਦ ਪਾਰ ਨਾ ਕਰਨ ਕਰਕੇ ਇਹਨਾਂ ਨੂੰ ਸ਼ਰਨਾਰਥੀ ਨਹੀਂ ਗਿਣਿਆ ਜਾਂਦਾ।"
+   }
+  }
+ },
+ "WGE-001-CP032-Q-VP-AUDIT-MATCH-INTERNAL-DISPLACEMENT": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Population term and meaning)",
+    "options": [
+     "Natural increase — People per sq km",
+     "Census — Official count of people",
+     "Population density — Coming into a country to live",
+     "Life expectancy — Leaving a country to live elsewhere"
+    ],
+    "explanation": "The correct pairs are: Census — Official count of people; Natural increase — Births minus deaths; Population density — People per sq km; Life expectancy — Average years a person may live."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (जनसंख्या का शब्द और अर्थ)",
+    "options": [
+     "प्राकृतिक वृद्धि — प्रति वर्ग कि.मी. लोग",
+     "जनगणना — लोगों की सरकारी गिनती",
+     "जनसंख्या घनत्व — देश में रहने आना",
+     "जीवन प्रत्याशा — रहने के लिए देश छोड़ना"
+    ],
+    "explanation": "सही युग्म: जनगणना — लोगों की सरकारी गिनती; प्राकृतिक वृद्धि — जन्म में से मृत्यु घटाना; जनसंख्या घनत्व — प्रति वर्ग कि.मी. लोग; जीवन प्रत्याशा — व्यक्ति के जीने के औसत वर्ष।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਆਬਾਦੀ ਦਾ ਸ਼ਬਦ ਅਤੇ ਅਰਥ)",
+    "options": [
+     "ਕੁਦਰਤੀ ਵਾਧਾ — ਹਰ ਵਰਗ ਕਿ.ਮੀ. ਵਿੱਚ ਲੋਕ",
+     "ਮਰਦਮਸ਼ੁਮਾਰੀ — ਲੋਕਾਂ ਦੀ ਸਰਕਾਰੀ ਗਿਣਤੀ",
+     "ਆਬਾਦੀ ਦੀ ਘਣਤਾ — ਦੇਸ਼ ਵਿੱਚ ਰਹਿਣ ਆਉਣਾ",
+     "ਔਸਤ ਉਮਰ — ਰਹਿਣ ਲਈ ਦੇਸ਼ ਛੱਡਣਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਮਰਦਮਸ਼ੁਮਾਰੀ — ਲੋਕਾਂ ਦੀ ਸਰਕਾਰੀ ਗਿਣਤੀ; ਕੁਦਰਤੀ ਵਾਧਾ — ਜਨਮਾਂ ਵਿੱਚੋਂ ਮੌਤਾਂ ਘਟਾਉਣਾ; ਆਬਾਦੀ ਦੀ ਘਣਤਾ — ਹਰ ਵਰਗ ਕਿ.ਮੀ. ਵਿੱਚ ਲੋਕ; ਔਸਤ ਉਮਰ — ਵਿਅਕਤੀ ਦੇ ਜਿਊਣ ਦੇ ਔਸਤ ਸਾਲ।"
+   }
+  }
+ },
+ "WGE-001-CP032-Q-VP-AUDIT-DIRECT-REMITTANCE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Money that migrants send home to their families is called:",
+    "options": [
+     "Remittance",
+     "Subsidy",
+     "Pension",
+     "Tax"
+    ],
+    "explanation": "India receives more of this money than any other country."
+   },
+   "hi": {
+    "stem": "प्रवासी अपने परिवार को घर जो धन भेजते हैं, उसे क्या कहते हैं?",
+    "options": [
+     "प्रेषित धन (रेमिटेंस)",
+     "अनुदान",
+     "पेंशन",
+     "कर"
+    ],
+    "explanation": "यह धन सबसे अधिक भारत को मिलता है।"
+   },
+   "pa": {
+    "stem": "ਪਰਵਾਸੀ ਆਪਣੇ ਪਰਿਵਾਰ ਨੂੰ ਘਰ ਜੋ ਪੈਸਾ ਭੇਜਦੇ ਹਨ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਪਰਵਾਸੀ ਕਮਾਈ (ਰੈਮਿਟੈਂਸ)",
+     "ਸਬਸਿਡੀ",
+     "ਪੈਨਸ਼ਨ",
+     "ਟੈਕਸ"
+    ],
+    "explanation": "ਇਹ ਪੈਸਾ ਸਭ ਤੋਂ ਵੱਧ ਭਾਰਤ ਨੂੰ ਮਿਲਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP032-Q-VP-AUDIT-MATCH-REMITTANCE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Country and world rank in population (2026))",
+    "options": [
+     "United States — Third",
+     "Pakistan — First",
+     "Indonesia — Second",
+     "India — Fifth"
+    ],
+    "explanation": "The correct pairs are: United States — Third; Pakistan — Fifth; Indonesia — Fourth; India — First."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (देश और जनसंख्या में विश्व स्थान (2026))",
+    "options": [
+     "संयुक्त राज्य अमेरिका — तीसरा",
+     "पाकिस्तान — पहला",
+     "इंडोनेशिया — दूसरा",
+     "भारत — पाँचवाँ"
+    ],
+    "explanation": "सही युग्म: संयुक्त राज्य अमेरिका — तीसरा; पाकिस्तान — पाँचवाँ; इंडोनेशिया — चौथा; भारत — पहला।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੇਸ਼ ਅਤੇ ਆਬਾਦੀ ਵਿੱਚ ਦੁਨੀਆ ਵਿੱਚ ਦਰਜਾ (2026))",
+    "options": [
+     "ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ — ਤੀਜਾ",
+     "ਪਾਕਿਸਤਾਨ — ਪਹਿਲਾ",
+     "ਇੰਡੋਨੇਸ਼ੀਆ — ਦੂਜਾ",
+     "ਭਾਰਤ — ਪੰਜਵਾਂ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ — ਤੀਜਾ; ਪਾਕਿਸਤਾਨ — ਪੰਜਵਾਂ; ਇੰਡੋਨੇਸ਼ੀਆ — ਚੌਥਾ; ਭਾਰਤ — ਪਹਿਲਾ।"
+   }
+  }
+ },
+ "WGE-001-CP032-Q-VP-AUDIT-DIRECT-DEMOGRAPHIC-DIVIDEND": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The replacement level of total fertility rate, at which a population stays steady, is about:",
+    "options": [
+     "1.1",
+     "3.1",
+     "4.1",
+     "2.1"
+    ],
+    "explanation": "On average, each woman must have a little more than two children to replace the parents."
+   },
+   "hi": {
+    "stem": "जिस कुल प्रजनन दर पर जनसंख्या स्थिर रहती है, वह प्रतिस्थापन स्तर लगभग कितना है?",
+    "options": [
+     "1.1",
+     "3.1",
+     "4.1",
+     "2.1"
+    ],
+    "explanation": "माता-पिता की जगह लेने के लिए प्रति स्त्री औसतन दो से थोड़े अधिक बच्चे चाहिए।"
+   },
+   "pa": {
+    "stem": "ਜਿਸ ਕੁੱਲ ਜਣੇਪਾ ਦਰ ਉੱਤੇ ਆਬਾਦੀ ਸਥਿਰ ਰਹਿੰਦੀ ਹੈ, ਉਹ ਲਗਭਗ ਕਿੰਨੀ ਹੈ?",
+    "options": [
+     "1.1",
+     "3.1",
+     "4.1",
+     "2.1"
+    ],
+    "explanation": "ਮਾਪਿਆਂ ਦੀ ਥਾਂ ਲੈਣ ਲਈ ਹਰ ਔਰਤ ਦੇ ਔਸਤਨ ਦੋ ਤੋਂ ਥੋੜ੍ਹੇ ਵੱਧ ਬੱਚੇ ਚਾਹੀਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP032-Q-VP-AUDIT-MATCH-DEMOGRAPHIC-DIVIDEND": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Immigration\nB. Emigration\nC. Population density\nD. Life expectancy\n1. Leaving a country to live elsewhere\n2. People per sq km\n3. Average years a person may live\n4. Coming into a country to live",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "Immigration — Coming into a country to live; Emigration — Leaving a country to live elsewhere; Population density — People per sq km; Life expectancy — Average years a person may live."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. आप्रवास\nB. उत्प्रवास\nC. जनसंख्या घनत्व\nD. जीवन प्रत्याशा\n1. रहने के लिए देश छोड़ना\n2. प्रति वर्ग कि.मी. लोग\n3. व्यक्ति के जीने के औसत वर्ष\n4. देश में रहने आना",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "आप्रवास — देश में रहने आना; उत्प्रवास — रहने के लिए देश छोड़ना; जनसंख्या घनत्व — प्रति वर्ग कि.मी. लोग; जीवन प्रत्याशा — व्यक्ति के जीने के औसत वर्ष।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਆਵਾਸ\nB. ਪਰਵਾਸ\nC. ਆਬਾਦੀ ਦੀ ਘਣਤਾ\nD. ਔਸਤ ਉਮਰ\n1. ਰਹਿਣ ਲਈ ਦੇਸ਼ ਛੱਡਣਾ\n2. ਹਰ ਵਰਗ ਕਿ.ਮੀ. ਵਿੱਚ ਲੋਕ\n3. ਵਿਅਕਤੀ ਦੇ ਜਿਊਣ ਦੇ ਔਸਤ ਸਾਲ\n4. ਦੇਸ਼ ਵਿੱਚ ਰਹਿਣ ਆਉਣਾ",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "ਆਵਾਸ — ਦੇਸ਼ ਵਿੱਚ ਰਹਿਣ ਆਉਣਾ; ਪਰਵਾਸ — ਰਹਿਣ ਲਈ ਦੇਸ਼ ਛੱਡਣਾ; ਆਬਾਦੀ ਦੀ ਘਣਤਾ — ਹਰ ਵਰਗ ਕਿ.ਮੀ. ਵਿੱਚ ਲੋਕ; ਔਸਤ ਉਮਰ — ਵਿਅਕਤੀ ਦੇ ਜਿਊਣ ਦੇ ਔਸਤ ਸਾਲ।"
+   }
+  }
+ },
+ "WGE-001-CP032-Q-VP-AUDIT-DIRECT-POPULATION-MOMENTUM": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The dependency ratio compares children and old people with:",
+    "options": [
+     "Working-age people",
+     "Women only",
+     "City people",
+     "School students"
+    ],
+    "explanation": "People aged 15 to 64 years are usually taken as the working-age group."
+   },
+   "hi": {
+    "stem": "निर्भरता अनुपात बच्चों और वृद्धों की तुलना किससे करता है?",
+    "options": [
+     "कार्यशील आयु के लोग",
+     "केवल स्त्रियाँ",
+     "नगर के लोग",
+     "स्कूली विद्यार्थी"
+    ],
+    "explanation": "सामान्यतः 15 से 64 वर्ष के लोगों को कार्यशील आयु वर्ग माना जाता है।"
+   },
+   "pa": {
+    "stem": "ਨਿਰਭਰਤਾ ਅਨੁਪਾਤ ਬੱਚਿਆਂ ਅਤੇ ਬਜ਼ੁਰਗਾਂ ਦੀ ਤੁਲਨਾ ਕਿਸ ਨਾਲ ਕਰਦਾ ਹੈ?",
+    "options": [
+     "ਕੰਮ ਕਰਨ ਦੀ ਉਮਰ ਦੇ ਲੋਕ",
+     "ਸਿਰਫ਼ ਔਰਤਾਂ",
+     "ਸ਼ਹਿਰ ਦੇ ਲੋਕ",
+     "ਸਕੂਲੀ ਵਿਦਿਆਰਥੀ"
+    ],
+    "explanation": "ਆਮ ਤੌਰ ’ਤੇ 15 ਤੋਂ 64 ਸਾਲ ਦੇ ਲੋਕਾਂ ਨੂੰ ਕੰਮ ਕਰਨ ਦੀ ਉਮਰ ਦੇ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP032-Q-VP-AUDIT-MATCH-POPULATION-MOMENTUM": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Pakistan\nB. China\nC. United States\nD. India\n1. Fifth\n2. Third\n3. First\n4. Second",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "Pakistan — Fifth; China — Second; United States — Third; India — First."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. पाकिस्तान\nB. चीन\nC. संयुक्त राज्य अमेरिका\nD. भारत\n1. पाँचवाँ\n2. तीसरा\n3. पहला\n4. दूसरा",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "पाकिस्तान — पाँचवाँ; चीन — दूसरा; संयुक्त राज्य अमेरिका — तीसरा; भारत — पहला।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਪਾਕਿਸਤਾਨ\nB. ਚੀਨ\nC. ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ\nD. ਭਾਰਤ\n1. ਪੰਜਵਾਂ\n2. ਤੀਜਾ\n3. ਪਹਿਲਾ\n4. ਦੂਜਾ",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ਪਾਕਿਸਤਾਨ — ਪੰਜਵਾਂ; ਚੀਨ — ਦੂਜਾ; ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ — ਤੀਜਾ; ਭਾਰਤ — ਪਹਿਲਾ।"
+   }
+  }
+ },
+ "WGE-001-CP033-Q-VP-AUDIT-DIRECT-DISPERSED-SETTLEMENT": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Houses that stand far apart from one another, as on large farms, form which settlement?",
+    "options": [
+     "Compact",
+     "Circular",
+     "Dispersed",
+     "Linear"
+    ],
+    "explanation": "It is common in hilly areas and on the large farms of the USA, Canada and Australia."
+   },
+   "hi": {
+    "stem": "बड़े खेतों की तरह एक-दूसरे से दूर-दूर बने घर कैसी बस्ती बनाते हैं?",
+    "options": [
+     "सघन",
+     "वृत्ताकार",
+     "प्रकीर्ण (बिखरी हुई)",
+     "रैखिक"
+    ],
+    "explanation": "यह पहाड़ी क्षेत्रों तथा अमेरिका, कनाडा और ऑस्ट्रेलिया के बड़े खेतों पर सामान्य है।"
+   },
+   "pa": {
+    "stem": "ਵੱਡੇ ਖੇਤਾਂ ਵਾਂਗ ਇੱਕ-ਦੂਜੇ ਤੋਂ ਦੂਰ-ਦੂਰ ਬਣੇ ਘਰ ਕਿਹੋ ਜਿਹੀ ਬਸਤੀ ਬਣਾਉਂਦੇ ਹਨ?",
+    "options": [
+     "ਸੰਘਣੀ",
+     "ਗੋਲਾਕਾਰ",
+     "ਖਿੰਡਵੀਂ",
+     "ਕਤਾਰ ਵਾਲੀ"
+    ],
+    "explanation": "ਇਹ ਪਹਾੜੀ ਇਲਾਕਿਆਂ ਅਤੇ ਅਮਰੀਕਾ, ਕੈਨੇਡਾ ਤੇ ਆਸਟਰੇਲੀਆ ਦੇ ਵੱਡੇ ਖੇਤਾਂ ਵਿੱਚ ਆਮ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP033-Q-VP-AUDIT-MATCH-DISPERSED-SETTLEMENT": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Hamlet\nB. Suburb\nC. Megacity\nD. Green belt\n1. City with over 1 crore people\n2. Very small village\n3. Housing area at the edge of a city\n4. Open land kept around a city",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-3, C-4, D-1"
+    ],
+    "explanation": "Hamlet — Very small village; Suburb — Housing area at the edge of a city; Megacity — City with over 1 crore people; Green belt — Open land kept around a city."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. पुरवा\nB. उपनगर\nC. महानगर (मेगासिटी)\nD. हरित पट्टी\n1. 1 करोड़ से अधिक लोगों का शहर\n2. बहुत छोटा गाँव\n3. शहर के किनारे का आवासीय क्षेत्र\n4. शहर के चारों ओर छोड़ी खुली भूमि",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-3, C-4, D-1"
+    ],
+    "explanation": "पुरवा — बहुत छोटा गाँव; उपनगर — शहर के किनारे का आवासीय क्षेत्र; महानगर (मेगासिटी) — 1 करोड़ से अधिक लोगों का शहर; हरित पट्टी — शहर के चारों ओर छोड़ी खुली भूमि।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਢਾਣੀ\nB. ਉਪਨਗਰ\nC. ਮਹਾਂਨਗਰ (ਮੈਗਾਸਿਟੀ)\nD. ਹਰੀ ਪੱਟੀ\n1. 1 ਕਰੋੜ ਤੋਂ ਵੱਧ ਲੋਕਾਂ ਦਾ ਸ਼ਹਿਰ\n2. ਬਹੁਤ ਛੋਟਾ ਪਿੰਡ\n3. ਸ਼ਹਿਰ ਦੇ ਕਿਨਾਰੇ ਦਾ ਰਿਹਾਇਸ਼ੀ ਇਲਾਕਾ\n4. ਸ਼ਹਿਰ ਦੁਆਲੇ ਛੱਡੀ ਖੁੱਲ੍ਹੀ ਜ਼ਮੀਨ",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-3, C-4, D-1"
+    ],
+    "explanation": "ਢਾਣੀ — ਬਹੁਤ ਛੋਟਾ ਪਿੰਡ; ਉਪਨਗਰ — ਸ਼ਹਿਰ ਦੇ ਕਿਨਾਰੇ ਦਾ ਰਿਹਾਇਸ਼ੀ ਇਲਾਕਾ; ਮਹਾਂਨਗਰ (ਮੈਗਾਸਿਟੀ) — 1 ਕਰੋੜ ਤੋਂ ਵੱਧ ਲੋਕਾਂ ਦਾ ਸ਼ਹਿਰ; ਹਰੀ ਪੱਟੀ — ਸ਼ਹਿਰ ਦੁਆਲੇ ਛੱਡੀ ਖੁੱਲ੍ਹੀ ਜ਼ਮੀਨ।"
+   }
+  }
+ },
+ "WGE-001-CP033-Q-VP-AUDIT-DIRECT-CENTRAL-BUSINESS-DISTRICT": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The central area of a city with most of its offices, banks and big shops is called the:",
+    "options": [
+     "Green Belt",
+     "Slum",
+     "Central Business District",
+     "Suburb"
+    ],
+    "explanation": "Land here is costly, so buildings are tall. Manhattan in New York is an example."
+   },
+   "hi": {
+    "stem": "शहर का वह केंद्रीय क्षेत्र जहाँ अधिकांश दफ़्तर, बैंक और बड़ी दुकानें होती हैं, क्या कहलाता है?",
+    "options": [
+     "हरित पट्टी",
+     "झुग्गी बस्ती",
+     "केंद्रीय व्यापार क्षेत्र",
+     "उपनगर"
+    ],
+    "explanation": "यहाँ भूमि महँगी होती है, इसलिए इमारतें ऊँची होती हैं। न्यूयॉर्क का मैनहट्टन इसका उदाहरण है।"
+   },
+   "pa": {
+    "stem": "ਸ਼ਹਿਰ ਦਾ ਉਹ ਕੇਂਦਰੀ ਇਲਾਕਾ ਜਿੱਥੇ ਬਹੁਤੇ ਦਫ਼ਤਰ, ਬੈਂਕ ਅਤੇ ਵੱਡੀਆਂ ਦੁਕਾਨਾਂ ਹੁੰਦੀਆਂ ਹਨ, ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
+    "options": [
+     "ਹਰੀ ਪੱਟੀ",
+     "ਝੁੱਗੀ ਬਸਤੀ",
+     "ਕੇਂਦਰੀ ਵਪਾਰਕ ਖੇਤਰ",
+     "ਉਪਨਗਰ"
+    ],
+    "explanation": "ਇੱਥੇ ਜ਼ਮੀਨ ਮਹਿੰਗੀ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਇਮਾਰਤਾਂ ਉੱਚੀਆਂ ਹੁੰਦੀਆਂ ਹਨ। ਨਿਊਯਾਰਕ ਦਾ ਮੈਨਹਟਨ ਇਸ ਦੀ ਉਦਾਹਰਨ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP033-Q-VP-AUDIT-MATCH-CENTRAL-BUSINESS-DISTRICT": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Cambridge\nB. Hollywood\nC. Pittsburgh\nD. Mecca\n1. Film industry\n2. Pilgrimage\n3. University\n4. Steel industry",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-4, C-1, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "Cambridge — University; Hollywood — Film industry; Pittsburgh — Steel industry; Mecca — Pilgrimage."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. कैम्ब्रिज\nB. हॉलीवुड\nC. पिट्सबर्ग\nD. मक्का\n1. फ़िल्म उद्योग\n2. तीर्थयात्रा\n3. विश्वविद्यालय\n4. इस्पात उद्योग",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-4, C-1, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "कैम्ब्रिज — विश्वविद्यालय; हॉलीवुड — फ़िल्म उद्योग; पिट्सबर्ग — इस्पात उद्योग; मक्का — तीर्थयात्रा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕੈਂਬਰਿਜ\nB. ਹਾਲੀਵੁੱਡ\nC. ਪਿਟਸਬਰਗ\nD. ਮੱਕਾ\n1. ਫ਼ਿਲਮ ਉਦਯੋਗ\n2. ਤੀਰਥ ਯਾਤਰਾ\n3. ਯੂਨੀਵਰਸਿਟੀ\n4. ਸਟੀਲ ਉਦਯੋਗ",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-4, C-1, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "ਕੈਂਬਰਿਜ — ਯੂਨੀਵਰਸਿਟੀ; ਹਾਲੀਵੁੱਡ — ਫ਼ਿਲਮ ਉਦਯੋਗ; ਪਿਟਸਬਰਗ — ਸਟੀਲ ਉਦਯੋਗ; ਮੱਕਾ — ਤੀਰਥ ਯਾਤਰਾ।"
+   }
+  }
+ },
+ "WGE-001-CP033-Q-VP-AUDIT-DIRECT-PERI-URBAN-ZONE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The mixed zone at the edge of a city, where farmland and city land uses meet, is called the:",
+    "options": [
+     "City centre",
+     "Port area",
+     "Rural–urban fringe",
+     "Forest reserve"
+    ],
+    "explanation": "Villages here slowly change into parts of the city."
+   },
+   "hi": {
+    "stem": "शहर के किनारे का मिश्रित क्षेत्र, जहाँ कृषि और नगरीय भूमि उपयोग मिलते हैं, क्या कहलाता है?",
+    "options": [
+     "नगर केंद्र",
+     "बंदरगाह क्षेत्र",
+     "ग्रामीण-नगरीय उपांत",
+     "आरक्षित वन"
+    ],
+    "explanation": "यहाँ के गाँव धीरे-धीरे शहर का भाग बन जाते हैं।"
+   },
+   "pa": {
+    "stem": "ਸ਼ਹਿਰ ਦੇ ਕਿਨਾਰੇ ਦਾ ਰਲਵਾਂ ਇਲਾਕਾ, ਜਿੱਥੇ ਖੇਤ ਅਤੇ ਸ਼ਹਿਰੀ ਇਮਾਰਤਾਂ ਮਿਲਦੀਆਂ ਹਨ, ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
+    "options": [
+     "ਸ਼ਹਿਰ ਦਾ ਕੇਂਦਰ",
+     "ਬੰਦਰਗਾਹੀ ਇਲਾਕਾ",
+     "ਪੇਂਡੂ-ਸ਼ਹਿਰੀ ਕਿਨਾਰਾ",
+     "ਰਾਖਵਾਂ ਜੰਗਲ"
+    ],
+    "explanation": "ਇੱਥੋਂ ਦੇ ਪਿੰਡ ਹੌਲੀ-ਹੌਲੀ ਸ਼ਹਿਰ ਦਾ ਹਿੱਸਾ ਬਣ ਜਾਂਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP033-Q-VP-AUDIT-MATCH-PERI-URBAN-ZONE": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Mark Jefferson\nB. Burgess\nC. Christaller\nD. Homer Hoyt\n1. Sector Model\n2. Concentric Zone Model\n3. Primate City\n4. Central Place Theory",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "Mark Jefferson — Primate City; Burgess — Concentric Zone Model; Christaller — Central Place Theory; Homer Hoyt — Sector Model."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. मार्क जेफ़रसन\nB. बर्गेस\nC. क्रिस्टालर\nD. होमर हॉयट\n1. खंड मॉडल\n2. संकेंद्रीय वलय मॉडल\n3. प्रधान नगर\n4. केंद्रीय स्थान सिद्धांत",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "मार्क जेफ़रसन — प्रधान नगर; बर्गेस — संकेंद्रीय वलय मॉडल; क्रिस्टालर — केंद्रीय स्थान सिद्धांत; होमर हॉयट — खंड मॉडल।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮਾਰਕ ਜੈਫ਼ਰਸਨ\nB. ਬਰਜੈੱਸ\nC. ਕ੍ਰਿਸਟਾਲਰ\nD. ਹੋਮਰ ਹੋਇਟ\n1. ਖੰਡ ਮਾਡਲ\n2. ਗੋਲ ਘੇਰਿਆਂ ਦਾ ਮਾਡਲ\n3. ਮੋਹਰੀ ਸ਼ਹਿਰ\n4. ਕੇਂਦਰੀ ਥਾਂ ਸਿਧਾਂਤ",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ਮਾਰਕ ਜੈਫ਼ਰਸਨ — ਮੋਹਰੀ ਸ਼ਹਿਰ; ਬਰਜੈੱਸ — ਗੋਲ ਘੇਰਿਆਂ ਦਾ ਮਾਡਲ; ਕ੍ਰਿਸਟਾਲਰ — ਕੇਂਦਰੀ ਥਾਂ ਸਿਧਾਂਤ; ਹੋਮਰ ਹੋਇਟ — ਖੰਡ ਮਾਡਲ।"
+   }
+  }
+ },
+ "WGE-001-CP033-Q-VP-AUDIT-DIRECT-COMMUTER-BELT": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "A town where most people live but go daily to a nearby big city for work is called a:",
+    "options": [
+     "Mining town",
+     "Port town",
+     "Dormitory town",
+     "Pilgrim town"
+    ],
+    "explanation": "Such daily travel to work is called commuting."
+   },
+   "hi": {
+    "stem": "वह नगर जहाँ लोग रहते हैं, पर काम के लिए रोज़ पास के बड़े शहर जाते हैं, क्या कहलाता है?",
+    "options": [
+     "खनन नगर",
+     "बंदरगाह नगर",
+     "शयन नगर (डॉर्मिटरी टाउन)",
+     "तीर्थ नगर"
+    ],
+    "explanation": "काम के लिए ऐसी दैनिक यात्रा को अंग्रेज़ी में कम्यूटिंग कहते हैं।"
+   },
+   "pa": {
+    "stem": "ਉਹ ਸ਼ਹਿਰ ਜਿੱਥੇ ਲੋਕ ਰਹਿੰਦੇ ਹਨ, ਪਰ ਕੰਮ ਲਈ ਰੋਜ਼ ਨੇੜਲੇ ਵੱਡੇ ਸ਼ਹਿਰ ਜਾਂਦੇ ਹਨ, ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
+    "options": [
+     "ਖਾਣਾਂ ਵਾਲਾ ਸ਼ਹਿਰ",
+     "ਬੰਦਰਗਾਹੀ ਸ਼ਹਿਰ",
+     "ਰੈਣ-ਬਸੇਰਾ ਸ਼ਹਿਰ (ਡੌਰਮਿਟਰੀ ਟਾਊਨ)",
+     "ਤੀਰਥ ਸ਼ਹਿਰ"
+    ],
+    "explanation": "ਕੰਮ ਲਈ ਅਜਿਹੇ ਰੋਜ਼ਾਨਾ ਸਫ਼ਰ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਕਮਿਊਟਿੰਗ ਕਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP033-Q-VP-AUDIT-MATCH-COMMUTER-BELT": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Settlement term and meaning)",
+    "options": [
+     "Hamlet — City with over 1 crore people",
+     "Slum — Open land kept around a city",
+     "Suburb — Housing area at the edge of a city",
+     "Megacity — Very small village"
+    ],
+    "explanation": "The correct pairs are: Suburb — Housing area at the edge of a city; Hamlet — Very small village; Slum — Crowded area with poor housing; Megacity — City with over 1 crore people."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (बस्ती का शब्द और अर्थ)",
+    "options": [
+     "पुरवा — 1 करोड़ से अधिक लोगों का शहर",
+     "झुग्गी बस्ती — शहर के चारों ओर छोड़ी खुली भूमि",
+     "उपनगर — शहर के किनारे का आवासीय क्षेत्र",
+     "महानगर (मेगासिटी) — बहुत छोटा गाँव"
+    ],
+    "explanation": "सही युग्म: उपनगर — शहर के किनारे का आवासीय क्षेत्र; पुरवा — बहुत छोटा गाँव; झुग्गी बस्ती — ख़राब घरों वाला भीड़ भरा क्षेत्र; महानगर (मेगासिटी) — 1 करोड़ से अधिक लोगों का शहर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਬਸਤੀ ਦਾ ਸ਼ਬਦ ਅਤੇ ਅਰਥ)",
+    "options": [
+     "ਢਾਣੀ — 1 ਕਰੋੜ ਤੋਂ ਵੱਧ ਲੋਕਾਂ ਦਾ ਸ਼ਹਿਰ",
+     "ਝੁੱਗੀ ਬਸਤੀ — ਸ਼ਹਿਰ ਦੁਆਲੇ ਛੱਡੀ ਖੁੱਲ੍ਹੀ ਜ਼ਮੀਨ",
+     "ਉਪਨਗਰ — ਸ਼ਹਿਰ ਦੇ ਕਿਨਾਰੇ ਦਾ ਰਿਹਾਇਸ਼ੀ ਇਲਾਕਾ",
+     "ਮਹਾਂਨਗਰ (ਮੈਗਾਸਿਟੀ) — ਬਹੁਤ ਛੋਟਾ ਪਿੰਡ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਉਪਨਗਰ — ਸ਼ਹਿਰ ਦੇ ਕਿਨਾਰੇ ਦਾ ਰਿਹਾਇਸ਼ੀ ਇਲਾਕਾ; ਢਾਣੀ — ਬਹੁਤ ਛੋਟਾ ਪਿੰਡ; ਝੁੱਗੀ ਬਸਤੀ — ਮਾੜੇ ਘਰਾਂ ਵਾਲਾ ਭੀੜ ਭਰਿਆ ਇਲਾਕਾ; ਮਹਾਂਨਗਰ (ਮੈਗਾਸਿਟੀ) — 1 ਕਰੋੜ ਤੋਂ ਵੱਧ ਲੋਕਾਂ ਦਾ ਸ਼ਹਿਰ।"
+   }
+  }
+ },
+ "WGE-001-CP033-Q-VP-AUDIT-DIRECT-SETTLEMENT-HIERARCHY": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "A city that is far larger and more important than any other city in its country is called a:",
+    "options": [
+     "Primate city",
+     "Satellite town",
+     "Census town",
+     "Garden city"
+    ],
+    "explanation": "Bangkok in Thailand is a well-known example. Mark Jefferson gave this idea in 1939."
+   },
+   "hi": {
+    "stem": "जो शहर अपने देश के किसी भी अन्य शहर से बहुत बड़ा और महत्वपूर्ण हो, उसे क्या कहते हैं?",
+    "options": [
+     "प्रधान नगर (प्राइमेट सिटी)",
+     "उपग्रह नगर",
+     "जनगणना नगर",
+     "उद्यान नगर"
+    ],
+    "explanation": "थाईलैंड का बैंकॉक इसका प्रसिद्ध उदाहरण है। मार्क जेफ़रसन ने 1939 में यह विचार दिया।"
+   },
+   "pa": {
+    "stem": "ਜੋ ਸ਼ਹਿਰ ਆਪਣੇ ਦੇਸ਼ ਦੇ ਕਿਸੇ ਵੀ ਹੋਰ ਸ਼ਹਿਰ ਤੋਂ ਬਹੁਤ ਵੱਡਾ ਅਤੇ ਅਹਿਮ ਹੋਵੇ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਮੋਹਰੀ ਸ਼ਹਿਰ (ਪ੍ਰਾਈਮੇਟ ਸਿਟੀ)",
+     "ਸੈਟੇਲਾਈਟ ਸ਼ਹਿਰ",
+     "ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਾਲਾ ਕਸਬਾ",
+     "ਬਾਗ਼ਾਂ ਦਾ ਸ਼ਹਿਰ"
+    ],
+    "explanation": "ਥਾਈਲੈਂਡ ਦਾ ਬੈਂਕਾਕ ਇਸ ਦੀ ਮਸ਼ਹੂਰ ਉਦਾਹਰਨ ਹੈ। ਮਾਰਕ ਜੈਫ਼ਰਸਨ ਨੇ 1939 ਵਿੱਚ ਇਹ ਵਿਚਾਰ ਦਿੱਤਾ।"
+   }
+  }
+ },
+ "WGE-001-CP033-Q-VP-AUDIT-MATCH-SETTLEMENT-HIERARCHY": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (City and what it is mainly known for)",
+    "options": [
+     "Rotterdam — Port",
+     "Mecca — Steel industry",
+     "Cambridge — Film industry",
+     "Hollywood — University"
+    ],
+    "explanation": "The correct pairs are: Rotterdam — Port; Mecca — Pilgrimage; Cambridge — University; Hollywood — Film industry."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (शहर और उसकी मुख्य पहचान)",
+    "options": [
+     "रॉटरडैम — बंदरगाह",
+     "मक्का — इस्पात उद्योग",
+     "कैम्ब्रिज — फ़िल्म उद्योग",
+     "हॉलीवुड — विश्वविद्यालय"
+    ],
+    "explanation": "सही युग्म: रॉटरडैम — बंदरगाह; मक्का — तीर्थयात्रा; कैम्ब्रिज — विश्वविद्यालय; हॉलीवुड — फ़िल्म उद्योग।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਸ਼ਹਿਰ ਅਤੇ ਉਸ ਦੀ ਮੁੱਖ ਪਛਾਣ)",
+    "options": [
+     "ਰੌਟਰਡੈਮ — ਬੰਦਰਗਾਹ",
+     "ਮੱਕਾ — ਸਟੀਲ ਉਦਯੋਗ",
+     "ਕੈਂਬਰਿਜ — ਫ਼ਿਲਮ ਉਦਯੋਗ",
+     "ਹਾਲੀਵੁੱਡ — ਯੂਨੀਵਰਸਿਟੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਰੌਟਰਡੈਮ — ਬੰਦਰਗਾਹ; ਮੱਕਾ — ਤੀਰਥ ਯਾਤਰਾ; ਕੈਂਬਰਿਜ — ਯੂਨੀਵਰਸਿਟੀ; ਹਾਲੀਵੁੱਡ — ਫ਼ਿਲਮ ਉਦਯੋਗ।"
+   }
+  }
+ },
+ "WGE-001-CP033-Q-VP-AUDIT-DIRECT-URBAN-HEAT-ISLAND": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Who gave the idea of the 'Garden City', a planned town surrounded by green land?",
+    "options": [
+     "Ebenezer Howard",
+     "Le Corbusier",
+     "Patrick Geddes",
+     "Walter Christaller"
+    ],
+    "explanation": "Letchworth in England, started in 1903, was the first such town."
+   },
+   "hi": {
+    "stem": "हरित भूमि से घिरे नियोजित नगर, 'गार्डन सिटी', का विचार किसने दिया?",
+    "options": [
+     "एबेनेज़र हॉवर्ड",
+     "ले कॉर्बुज़िए",
+     "पैट्रिक गेडिस",
+     "वाल्टर क्रिस्टालर"
+    ],
+    "explanation": "इंग्लैंड का लेचवर्थ, जो 1903 में शुरू हुआ, ऐसा पहला नगर था।"
+   },
+   "pa": {
+    "stem": "ਹਰੀ ਧਰਤੀ ਨਾਲ ਘਿਰੇ ਯੋਜਨਾਬੱਧ ਸ਼ਹਿਰ, 'ਗਾਰਡਨ ਸਿਟੀ', ਦਾ ਵਿਚਾਰ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
+    "options": [
+     "ਐਬਨੇਜ਼ਰ ਹਾਵਰਡ",
+     "ਲੇ ਕਾਰਬੂਜ਼ੀਏ",
+     "ਪੈਟਰਿਕ ਗੇਡਿਸ",
+     "ਵਾਲਟਰ ਕ੍ਰਿਸਟਾਲਰ"
+    ],
+    "explanation": "ਇੰਗਲੈਂਡ ਦਾ ਲੈੱਚਵਰਥ, ਜੋ 1903 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ, ਅਜਿਹਾ ਪਹਿਲਾ ਸ਼ਹਿਰ ਸੀ।"
+   }
+  }
+ },
+ "WGE-001-CP033-Q-VP-AUDIT-MATCH-URBAN-HEAT-ISLAND": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Thinker and idea about cities)",
+    "options": [
+     "Burgess — Concentric Zone Model",
+     "Harris and Ullman — Primate City",
+     "Homer Hoyt — Central Place Theory",
+     "Mark Jefferson — Multiple Nuclei Model"
+    ],
+    "explanation": "The correct pairs are: Burgess — Concentric Zone Model; Harris and Ullman — Multiple Nuclei Model; Homer Hoyt — Sector Model; Mark Jefferson — Primate City."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (विचारक और नगरों का सिद्धांत)",
+    "options": [
+     "बर्गेस — संकेंद्रीय वलय मॉडल",
+     "हैरिस और उलमान — प्रधान नगर",
+     "होमर हॉयट — केंद्रीय स्थान सिद्धांत",
+     "मार्क जेफ़रसन — बहु-केंद्र मॉडल"
+    ],
+    "explanation": "सही युग्म: बर्गेस — संकेंद्रीय वलय मॉडल; हैरिस और उलमान — बहु-केंद्र मॉडल; होमर हॉयट — खंड मॉडल; मार्क जेफ़रसन — प्रधान नगर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਵਿਚਾਰਕ ਅਤੇ ਸ਼ਹਿਰਾਂ ਬਾਰੇ ਸਿਧਾਂਤ)",
+    "options": [
+     "ਬਰਜੈੱਸ — ਗੋਲ ਘੇਰਿਆਂ ਦਾ ਮਾਡਲ",
+     "ਹੈਰਿਸ ਅਤੇ ਉਲਮੈਨ — ਮੋਹਰੀ ਸ਼ਹਿਰ",
+     "ਹੋਮਰ ਹੋਇਟ — ਕੇਂਦਰੀ ਥਾਂ ਸਿਧਾਂਤ",
+     "ਮਾਰਕ ਜੈਫ਼ਰਸਨ — ਬਹੁ-ਕੇਂਦਰ ਮਾਡਲ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਬਰਜੈੱਸ — ਗੋਲ ਘੇਰਿਆਂ ਦਾ ਮਾਡਲ; ਹੈਰਿਸ ਅਤੇ ਉਲਮੈਨ — ਬਹੁ-ਕੇਂਦਰ ਮਾਡਲ; ਹੋਮਰ ਹੋਇਟ — ਖੰਡ ਮਾਡਲ; ਮਾਰਕ ਜੈਫ਼ਰਸਨ — ਮੋਹਰੀ ਸ਼ਹਿਰ।"
+   }
+  }
+ },
+ "WGE-001-CP034-Q-VP-AUDIT-DIRECT-SHIFTING-CULTIVATION": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Shifting cultivation is practised mostly in which areas of the world?",
+    "options": [
+     "Polar regions",
+     "Large cities",
+     "Temperate deserts",
+     "Tropical forests"
+    ],
+    "explanation": "It is found in parts of the Amazon Basin, Central Africa and South-East Asia."
+   },
+   "hi": {
+    "stem": "स्थानांतरी खेती विश्व के किन क्षेत्रों में अधिकतर की जाती है?",
+    "options": [
+     "ध्रुवीय क्षेत्र",
+     "बड़े शहर",
+     "शीतोष्ण मरुस्थल",
+     "उष्णकटिबंधीय वन"
+    ],
+    "explanation": "यह अमेज़न बेसिन, मध्य अफ्रीका और दक्षिण-पूर्व एशिया के कुछ भागों में मिलती है।"
+   },
+   "pa": {
+    "stem": "ਥਾਂ-ਬਦਲੀ ਖੇਤੀ ਦੁਨੀਆ ਦੇ ਕਿਹੜੇ ਇਲਾਕਿਆਂ ਵਿੱਚ ਜ਼ਿਆਦਾਤਰ ਕੀਤੀ ਜਾਂਦੀ ਹੈ?",
+    "options": [
+     "ਧਰੁਵੀ ਇਲਾਕੇ",
+     "ਵੱਡੇ ਸ਼ਹਿਰ",
+     "ਸਮ-ਸੀਤ ਮਾਰੂਥਲ",
+     "ਗਰਮ-ਖੰਡੀ ਜੰਗਲ"
+    ],
+    "explanation": "ਇਹ ਐਮਾਜ਼ਾਨ ਬੇਸਿਨ, ਮੱਧ ਅਫ਼ਰੀਕਾ ਅਤੇ ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ ਦੇ ਕੁਝ ਹਿੱਸਿਆਂ ਵਿੱਚ ਮਿਲਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP034-Q-VP-AUDIT-MATCH-SHIFTING-CULTIVATION": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Cocoa\nB. Palm oil\nC. Tea\nD. Coffee\n1. Indonesia\n2. Brazil\n3. China\n4. Ivory Coast",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-1, C-2, D-4",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "Cocoa — Ivory Coast; Palm oil — Indonesia; Tea — China; Coffee — Brazil."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. कोको\nB. पाम तेल\nC. चाय\nD. कॉफ़ी\n1. इंडोनेशिया\n2. ब्राज़ील\n3. चीन\n4. आइवरी कोस्ट",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-1, C-2, D-4",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "कोको — आइवरी कोस्ट; पाम तेल — इंडोनेशिया; चाय — चीन; कॉफ़ी — ब्राज़ील।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕੋਕੋ\nB. ਪਾਮ ਤੇਲ\nC. ਚਾਹ\nD. ਕੌਫ਼ੀ\n1. ਇੰਡੋਨੇਸ਼ੀਆ\n2. ਬ੍ਰਾਜ਼ੀਲ\n3. ਚੀਨ\n4. ਆਈਵਰੀ ਕੋਸਟ",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-1, C-2, D-4",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "ਕੋਕੋ — ਆਈਵਰੀ ਕੋਸਟ; ਪਾਮ ਤੇਲ — ਇੰਡੋਨੇਸ਼ੀਆ; ਚਾਹ — ਚੀਨ; ਕੌਫ਼ੀ — ਬ੍ਰਾਜ਼ੀਲ।"
+   }
+  }
+ },
+ "WGE-001-CP034-Q-VP-AUDIT-DIRECT-TERRACE-FARMING": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which method of farming is used on steep hill slopes to stop soil from washing away?",
+    "options": [
+     "Shifting cultivation",
+     "Truck farming",
+     "Nomadic herding",
+     "Terrace farming"
+    ],
+    "explanation": "Slopes are cut into flat steps. The rice terraces of Banaue in the Philippines are famous."
+   },
+   "hi": {
+    "stem": "खड़ी पहाड़ी ढलानों पर मिट्टी को बहने से रोकने के लिए कौन-सी खेती की जाती है?",
+    "options": [
+     "स्थानांतरी खेती",
+     "ट्रक खेती",
+     "चलवासी पशुचारण",
+     "सीढ़ीदार खेती"
+    ],
+    "explanation": "ढलानों को काटकर समतल सीढ़ियाँ बनाई जाती हैं। फ़िलीपींस में बनाउए के चावल के सीढ़ीदार खेत प्रसिद्ध हैं।"
+   },
+   "pa": {
+    "stem": "ਖੜ੍ਹੀਆਂ ਪਹਾੜੀ ਢਲਾਣਾਂ ਉੱਤੇ ਮਿੱਟੀ ਨੂੰ ਰੁੜ੍ਹਨ ਤੋਂ ਰੋਕਣ ਲਈ ਕਿਹੜੀ ਖੇਤੀ ਕੀਤੀ ਜਾਂਦੀ ਹੈ?",
+    "options": [
+     "ਥਾਂ-ਬਦਲੀ ਖੇਤੀ",
+     "ਟਰੱਕ ਖੇਤੀ",
+     "ਟੱਪਰੀਵਾਸ ਚਰਵਾਹੀ",
+     "ਪੌੜੀਦਾਰ ਖੇਤੀ"
+    ],
+    "explanation": "ਢਲਾਣਾਂ ਨੂੰ ਕੱਟ ਕੇ ਪੱਧਰੀਆਂ ਪੌੜੀਆਂ ਬਣਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ। ਫਿਲੀਪੀਨਜ਼ ਵਿੱਚ ਬਨਾਊਏ ਦੇ ਝੋਨੇ ਦੇ ਪੌੜੀਦਾਰ ਖੇਤ ਮਸ਼ਹੂਰ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP034-Q-VP-AUDIT-MATCH-TERRACE-FARMING": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Milpa\nB. Taungya\nC. Ladang\nD. Roca\n1. Myanmar\n2. Indonesia\n3. Brazil\n4. Mexico",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "Milpa — Mexico; Taungya — Myanmar; Ladang — Indonesia; Roca — Brazil."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. मिल्पा\nB. टाँग्या\nC. लदांग\nD. रोका\n1. म्यांमार\n2. इंडोनेशिया\n3. ब्राज़ील\n4. मेक्सिको",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "मिल्पा — मेक्सिको; टाँग्या — म्यांमार; लदांग — इंडोनेशिया; रोका — ब्राज़ील।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮਿਲਪਾ\nB. ਟਾਂਗਿਆ\nC. ਲਦਾਂਗ\nD. ਰੋਕਾ\n1. ਮਿਆਂਮਾਰ\n2. ਇੰਡੋਨੇਸ਼ੀਆ\n3. ਬ੍ਰਾਜ਼ੀਲ\n4. ਮੈਕਸੀਕੋ",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "ਮਿਲਪਾ — ਮੈਕਸੀਕੋ; ਟਾਂਗਿਆ — ਮਿਆਂਮਾਰ; ਲਦਾਂਗ — ਇੰਡੋਨੇਸ਼ੀਆ; ਰੋਕਾ — ਬ੍ਰਾਜ਼ੀਲ।"
+   }
+  }
+ },
+ "WGE-001-CP034-Q-VP-AUDIT-DIRECT-TRANSHUMANCE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Herders take animals up to mountain pastures in summer and down to valleys in winter. This is called:",
+    "options": [
+     "Ranching",
+     "Crop rotation",
+     "Transhumance",
+     "Dairy farming"
+    ],
+    "explanation": "The Gaddis and Gujjars of the Himalayas do this."
+   },
+   "hi": {
+    "stem": "चरवाहे पशुओं को ग्रीष्म में पर्वतीय चरागाहों पर और शीत में घाटियों में ले जाते हैं। इसे क्या कहते हैं?",
+    "options": [
+     "रैंचिंग",
+     "फसल चक्र",
+     "ऋतु-प्रवास",
+     "डेयरी खेती"
+    ],
+    "explanation": "हिमालय के गद्दी और गुज्जर ऐसा करते हैं।"
+   },
+   "pa": {
+    "stem": "ਚਰਵਾਹੇ ਪਸ਼ੂਆਂ ਨੂੰ ਗਰਮੀਆਂ ਵਿੱਚ ਪਹਾੜੀ ਚਰਾਗਾਹਾਂ ਉੱਤੇ ਅਤੇ ਸਰਦੀਆਂ ਵਿੱਚ ਘਾਟੀਆਂ ਵਿੱਚ ਲੈ ਜਾਂਦੇ ਹਨ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਰੈਂਚਿੰਗ",
+     "ਫ਼ਸਲੀ ਚੱਕਰ",
+     "ਮੌਸਮੀ ਚਰਵਾਹੀ",
+     "ਡੇਅਰੀ ਖੇਤੀ"
+    ],
+    "explanation": "ਹਿਮਾਲਿਆ ਦੇ ਗੱਦੀ ਅਤੇ ਗੁੱਜਰ ਇਸ ਤਰ੍ਹਾਂ ਕਰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP034-Q-VP-AUDIT-MATCH-TRANSHUMANCE": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Sugarcane\nB. Tea\nC. Maize\nD. Potato\n1. Mexico\n2. China\n3. New Guinea\n4. Andes of South America",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "Sugarcane — New Guinea; Tea — China; Maize — Mexico; Potato — Andes of South America."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. गन्ना\nB. चाय\nC. मक्का (अनाज)\nD. आलू\n1. मेक्सिको\n2. चीन\n3. न्यू गिनी\n4. दक्षिण अमेरिका के एंडीज़",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "गन्ना — न्यू गिनी; चाय — चीन; मक्का (अनाज) — मेक्सिको; आलू — दक्षिण अमेरिका के एंडीज़।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਗੰਨਾ\nB. ਚਾਹ\nC. ਮੱਕੀ\nD. ਆਲੂ\n1. ਮੈਕਸੀਕੋ\n2. ਚੀਨ\n3. ਨਿਊ ਗਿਨੀ\n4. ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਐਂਡੀਜ਼",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "ਗੰਨਾ — ਨਿਊ ਗਿਨੀ; ਚਾਹ — ਚੀਨ; ਮੱਕੀ — ਮੈਕਸੀਕੋ; ਆਲੂ — ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਐਂਡੀਜ਼।"
+   }
+  }
+ },
+ "WGE-001-CP034-Q-VP-AUDIT-DIRECT-MARKET-GARDENING": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which country overtook China to become the largest rice producer in the world in 2025?",
+    "options": [
+     "India",
+     "Bangladesh",
+     "Vietnam",
+     "Thailand"
+    ],
+    "explanation": "India produced about 15 crore tonnes of rice that year."
+   },
+   "hi": {
+    "stem": "2025 में चीन को पीछे छोड़कर विश्व का सबसे बड़ा चावल उत्पादक कौन-सा देश बना?",
+    "options": [
+     "भारत",
+     "बांग्लादेश",
+     "वियतनाम",
+     "थाईलैंड"
+    ],
+    "explanation": "उस वर्ष भारत ने लगभग 15 करोड़ टन चावल पैदा किया।"
+   },
+   "pa": {
+    "stem": "2025 ਵਿੱਚ ਚੀਨ ਨੂੰ ਪਿੱਛੇ ਛੱਡ ਕੇ ਕਿਹੜਾ ਦੇਸ਼ ਦੁਨੀਆ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਚੌਲ ਪੈਦਾ ਕਰਨ ਵਾਲਾ ਬਣਿਆ?",
+    "options": [
+     "ਭਾਰਤ",
+     "ਬੰਗਲਾਦੇਸ਼",
+     "ਵੀਅਤਨਾਮ",
+     "ਥਾਈਲੈਂਡ"
+    ],
+    "explanation": "ਉਸ ਸਾਲ ਭਾਰਤ ਨੇ ਲਗਭਗ 15 ਕਰੋੜ ਟਨ ਚੌਲ ਪੈਦਾ ਕੀਤੇ।"
+   }
+  },
+  "sourceIds": [
+   "AIR-INDIA-RICE-2026"
+  ]
+ },
+ "WGE-001-CP034-Q-VP-AUDIT-MATCH-MARKET-GARDENING": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Name of shifting cultivation and country)",
+    "options": [
+     "Conuco — Myanmar",
+     "Taungya — Indonesia",
+     "Milpa — Mexico",
+     "Ladang — Sri Lanka"
+    ],
+    "explanation": "The correct pairs are: Milpa — Mexico; Conuco — Venezuela; Taungya — Myanmar; Ladang — Indonesia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (स्थानांतरी खेती का नाम और देश)",
+    "options": [
+     "कोनुको — म्यांमार",
+     "टाँग्या — इंडोनेशिया",
+     "मिल्पा — मेक्सिको",
+     "लदांग — श्रीलंका"
+    ],
+    "explanation": "सही युग्म: मिल्पा — मेक्सिको; कोनुको — वेनेज़ुएला; टाँग्या — म्यांमार; लदांग — इंडोनेशिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਥਾਂ-ਬਦਲੀ ਖੇਤੀ ਦਾ ਨਾਂ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਕੋਨੂਕੋ — ਮਿਆਂਮਾਰ",
+     "ਟਾਂਗਿਆ — ਇੰਡੋਨੇਸ਼ੀਆ",
+     "ਮਿਲਪਾ — ਮੈਕਸੀਕੋ",
+     "ਲਦਾਂਗ — ਸ੍ਰੀਲੰਕਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਮਿਲਪਾ — ਮੈਕਸੀਕੋ; ਕੋਨੂਕੋ — ਵੈਨੇਜ਼ੁਏਲਾ; ਟਾਂਗਿਆ — ਮਿਆਂਮਾਰ; ਲਦਾਂਗ — ਇੰਡੋਨੇਸ਼ੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP034-Q-VP-AUDIT-DIRECT-CROP-ROTATION": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which crop is the main food of most people in East and South-East Asia?",
+    "options": [
+     "Wheat",
+     "Barley",
+     "Maize",
+     "Rice"
+    ],
+    "explanation": "It needs plenty of water and warm weather. Most of the world's rice is grown and eaten in Asia."
+   },
+   "hi": {
+    "stem": "पूर्वी और दक्षिण-पूर्व एशिया के अधिकांश लोगों का मुख्य भोजन कौन-सी फसल है?",
+    "options": [
+     "गेहूँ",
+     "जौ",
+     "मक्का",
+     "चावल"
+    ],
+    "explanation": "इसे बहुत जल और गर्म मौसम चाहिए। विश्व का अधिकांश चावल एशिया में ही उगाया और खाया जाता है।"
+   },
+   "pa": {
+    "stem": "ਪੂਰਬੀ ਅਤੇ ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ ਦੇ ਬਹੁਤੇ ਲੋਕਾਂ ਦਾ ਮੁੱਖ ਭੋਜਨ ਕਿਹੜੀ ਫ਼ਸਲ ਹੈ?",
+    "options": [
+     "ਕਣਕ",
+     "ਜੌਂ",
+     "ਮੱਕੀ",
+     "ਚੌਲ"
+    ],
+    "explanation": "ਇਸ ਨੂੰ ਬਹੁਤ ਪਾਣੀ ਅਤੇ ਗਰਮ ਮੌਸਮ ਚਾਹੀਦਾ ਹੈ। ਦੁਨੀਆ ਦੇ ਬਹੁਤੇ ਚੌਲ ਏਸ਼ੀਆ ਵਿੱਚ ਹੀ ਉਗਾਏ ਅਤੇ ਖਾਧੇ ਜਾਂਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP034-Q-VP-AUDIT-MATCH-CROP-ROTATION": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Natural rubber\nB. Palm oil\nC. Olive oil\nD. Tea\n1. Spain\n2. Thailand\n3. China\n4. Indonesia",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "Natural rubber — Thailand; Palm oil — Indonesia; Olive oil — Spain; Tea — China."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. प्राकृतिक रबड़\nB. पाम तेल\nC. जैतून तेल\nD. चाय\n1. स्पेन\n2. थाईलैंड\n3. चीन\n4. इंडोनेशिया",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "प्राकृतिक रबड़ — थाईलैंड; पाम तेल — इंडोनेशिया; जैतून तेल — स्पेन; चाय — चीन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕੁਦਰਤੀ ਰਬੜ\nB. ਪਾਮ ਤੇਲ\nC. ਜੈਤੂਨ ਦਾ ਤੇਲ\nD. ਚਾਹ\n1. ਸਪੇਨ\n2. ਥਾਈਲੈਂਡ\n3. ਚੀਨ\n4. ਇੰਡੋਨੇਸ਼ੀਆ",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "ਕੁਦਰਤੀ ਰਬੜ — ਥਾਈਲੈਂਡ; ਪਾਮ ਤੇਲ — ਇੰਡੋਨੇਸ਼ੀਆ; ਜੈਤੂਨ ਦਾ ਤੇਲ — ਸਪੇਨ; ਚਾਹ — ਚੀਨ।"
+   }
+  }
+ },
+ "WGE-001-CP034-Q-VP-AUDIT-DIRECT-MONOCULTURE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The rubber tree first came from the forests of which region?",
+    "options": [
+     "Himalayas",
+     "Siberia",
+     "Mediterranean coast",
+     "Amazon Basin"
+    ],
+    "explanation": "The British carried its seeds to Asia in 1876. Asia now grows most of the world's natural rubber."
+   },
+   "hi": {
+    "stem": "रबड़ का वृक्ष मूल रूप से किस क्षेत्र के वनों का है?",
+    "options": [
+     "हिमालय",
+     "साइबेरिया",
+     "भूमध्यसागरीय तट",
+     "अमेज़न बेसिन"
+    ],
+    "explanation": "अंग्रेज़ 1876 में इसके बीज एशिया लाए। अब विश्व का अधिकांश प्राकृतिक रबड़ एशिया में होता है।"
+   },
+   "pa": {
+    "stem": "ਰਬੜ ਦਾ ਰੁੱਖ ਮੂਲ ਰੂਪ ਵਿੱਚ ਕਿਹੜੇ ਖੇਤਰ ਦੇ ਜੰਗਲਾਂ ਦਾ ਹੈ?",
+    "options": [
+     "ਹਿਮਾਲਿਆ",
+     "ਸਾਇਬੇਰੀਆ",
+     "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਤੱਟ",
+     "ਐਮਾਜ਼ਾਨ ਬੇਸਿਨ"
+    ],
+    "explanation": "ਅੰਗਰੇਜ਼ 1876 ਵਿੱਚ ਇਸ ਦੇ ਬੀਜ ਏਸ਼ੀਆ ਲਿਆਏ। ਹੁਣ ਦੁਨੀਆ ਦਾ ਬਹੁਤਾ ਕੁਦਰਤੀ ਰਬੜ ਏਸ਼ੀਆ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP034-Q-VP-AUDIT-MATCH-MONOCULTURE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Crop or product and its largest producer)",
+    "options": [
+     "Jute — Thailand",
+     "Natural rubber — Spain",
+     "Tea — India",
+     "Cocoa — Ivory Coast"
+    ],
+    "explanation": "The correct pairs are: Cocoa — Ivory Coast; Jute — India; Natural rubber — Thailand; Tea — China."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (फसल या उत्पाद और उसका सबसे बड़ा उत्पादक)",
+    "options": [
+     "जूट — थाईलैंड",
+     "प्राकृतिक रबड़ — स्पेन",
+     "चाय — भारत",
+     "कोको — आइवरी कोस्ट"
+    ],
+    "explanation": "सही युग्म: कोको — आइवरी कोस्ट; जूट — भारत; प्राकृतिक रबड़ — थाईलैंड; चाय — चीन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਫ਼ਸਲ ਜਾਂ ਉਪਜ ਅਤੇ ਉਸ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਉਤਪਾਦਕ)",
+    "options": [
+     "ਪਟਸਨ — ਥਾਈਲੈਂਡ",
+     "ਕੁਦਰਤੀ ਰਬੜ — ਸਪੇਨ",
+     "ਚਾਹ — ਭਾਰਤ",
+     "ਕੋਕੋ — ਆਈਵਰੀ ਕੋਸਟ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕੋਕੋ — ਆਈਵਰੀ ਕੋਸਟ; ਪਟਸਨ — ਭਾਰਤ; ਕੁਦਰਤੀ ਰਬੜ — ਥਾਈਲੈਂਡ; ਚਾਹ — ਚੀਨ।"
+   }
+  }
+ },
+ "WGE-001-CP035-Q-VP-AUDIT-DIRECT-COAL-FOSSIL-FUEL": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which fossil fuel is found as a solid in layers under the ground?",
+    "options": [
+     "Coal",
+     "Petroleum",
+     "Natural gas",
+     "Uranium"
+    ],
+    "explanation": "It formed from plants buried millions of years ago. China produces the most of it."
+   },
+   "hi": {
+    "stem": "कौन-सा जीवाश्म ईंधन भूमि के नीचे ठोस परतों के रूप में मिलता है?",
+    "options": [
+     "कोयला",
+     "पेट्रोलियम",
+     "प्राकृतिक गैस",
+     "यूरेनियम"
+    ],
+    "explanation": "यह लाखों वर्ष पहले दबे पौधों से बना। सबसे अधिक उत्पादन चीन करता है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜਾ ਪਥਰਾਟ ਬਾਲਣ ਧਰਤੀ ਹੇਠਾਂ ਠੋਸ ਪਰਤਾਂ ਦੇ ਰੂਪ ਵਿੱਚ ਮਿਲਦਾ ਹੈ?",
+    "options": [
+     "ਕੋਲਾ",
+     "ਪੈਟਰੋਲੀਅਮ",
+     "ਕੁਦਰਤੀ ਗੈਸ",
+     "ਯੂਰੇਨੀਅਮ"
+    ],
+    "explanation": "ਇਹ ਲੱਖਾਂ ਸਾਲ ਪਹਿਲਾਂ ਦੱਬੇ ਬੂਟਿਆਂ ਤੋਂ ਬਣਿਆ। ਸਭ ਤੋਂ ਵੱਧ ਚੀਨ ਪੈਦਾ ਕਰਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP035-Q-VP-AUDIT-MATCH-COAL-FOSSIL-FUEL": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Platinum\nB. Iron ore\nC. Copper\nD. Nickel\n1. Indonesia\n2. Chile\n3. South Africa\n4. Australia",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "Platinum — South Africa; Iron ore — Australia; Copper — Chile; Nickel — Indonesia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. प्लैटिनम\nB. लौह अयस्क\nC. ताँबा\nD. निकल\n1. इंडोनेशिया\n2. चिली\n3. दक्षिण अफ्रीका\n4. ऑस्ट्रेलिया",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "प्लैटिनम — दक्षिण अफ्रीका; लौह अयस्क — ऑस्ट्रेलिया; ताँबा — चिली; निकल — इंडोनेशिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਪਲੈਟੀਨਮ\nB. ਕੱਚਾ ਲੋਹਾ\nC. ਤਾਂਬਾ\nD. ਨਿੱਕਲ\n1. ਇੰਡੋਨੇਸ਼ੀਆ\n2. ਚਿਲੀ\n3. ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ\n4. ਆਸਟਰੇਲੀਆ",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "ਪਲੈਟੀਨਮ — ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ; ਕੱਚਾ ਲੋਹਾ — ਆਸਟਰੇਲੀਆ; ਤਾਂਬਾ — ਚਿਲੀ; ਨਿੱਕਲ — ਇੰਡੋਨੇਸ਼ੀਆ।"
+   }
+  },
+  "sourceIds": [
+   "DATAHUB-USGS-MCS-2026"
+  ]
+ },
+ "WGE-001-CP035-Q-VP-AUDIT-DIRECT-NATURAL-GAS": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which gas forms the main part of natural gas?",
+    "options": [
+     "Methane",
+     "Oxygen",
+     "Nitrogen",
+     "Carbon dioxide"
+    ],
+    "explanation": "It burns more cleanly than coal and is carried through pipelines or as liquid (LNG)."
+   },
+   "hi": {
+    "stem": "प्राकृतिक गैस का मुख्य भाग कौन-सी गैस होती है?",
+    "options": [
+     "मीथेन",
+     "ऑक्सीजन",
+     "नाइट्रोजन",
+     "कार्बन डाइऑक्साइड"
+    ],
+    "explanation": "यह कोयले से अधिक स्वच्छ जलती है और पाइपलाइनों से या तरल रूप (एलएनजी) में ले जाई जाती है।"
+   },
+   "pa": {
+    "stem": "ਕੁਦਰਤੀ ਗੈਸ ਦਾ ਮੁੱਖ ਹਿੱਸਾ ਕਿਹੜੀ ਗੈਸ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+     "ਮੀਥੇਨ",
+     "ਆਕਸੀਜਨ",
+     "ਨਾਈਟ੍ਰੋਜਨ",
+     "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ"
+    ],
+    "explanation": "ਇਹ ਕੋਲੇ ਨਾਲੋਂ ਸਾਫ਼ ਬਲਦੀ ਹੈ ਅਤੇ ਪਾਈਪਲਾਈਨਾਂ ਰਾਹੀਂ ਜਾਂ ਤਰਲ ਰੂਪ (ਐੱਲ.ਐੱਨ.ਜੀ.) ਵਿੱਚ ਲਿਜਾਈ ਜਾਂਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP035-Q-VP-AUDIT-MATCH-NATURAL-GAS": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Donbas (Ukraine)\nB. Pilbara (Australia)\nC. Ghawar (Saudi Arabia)\nD. Kimberley (South Africa)\n1. Iron ore\n2. Petroleum\n3. Diamond\n4. Coal",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-1, B-2, C-3, D-4",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "Donbas (Ukraine) — Coal; Pilbara (Australia) — Iron ore; Ghawar (Saudi Arabia) — Petroleum; Kimberley (South Africa) — Diamond."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. डोनबास (यूक्रेन)\nB. पिलबारा (ऑस्ट्रेलिया)\nC. घवार (सऊदी अरब)\nD. किम्बरली (दक्षिण अफ्रीका)\n1. लौह अयस्क\n2. पेट्रोलियम\n3. हीरा\n4. कोयला",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-1, B-2, C-3, D-4",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "डोनबास (यूक्रेन) — कोयला; पिलबारा (ऑस्ट्रेलिया) — लौह अयस्क; घवार (सऊदी अरब) — पेट्रोलियम; किम्बरली (दक्षिण अफ्रीका) — हीरा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਡੋਨਬਾਸ (ਯੂਕਰੇਨ)\nB. ਪਿਲਬਾਰਾ (ਆਸਟਰੇਲੀਆ)\nC. ਘਵਾਰ (ਸਾਊਦੀ ਅਰਬ)\nD. ਕਿੰਬਰਲੀ (ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ)\n1. ਕੱਚਾ ਲੋਹਾ\n2. ਪੈਟਰੋਲੀਅਮ\n3. ਹੀਰਾ\n4. ਕੋਲਾ",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-1, B-2, C-3, D-4",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "ਡੋਨਬਾਸ (ਯੂਕਰੇਨ) — ਕੋਲਾ; ਪਿਲਬਾਰਾ (ਆਸਟਰੇਲੀਆ) — ਕੱਚਾ ਲੋਹਾ; ਘਵਾਰ (ਸਾਊਦੀ ਅਰਬ) — ਪੈਟਰੋਲੀਅਮ; ਕਿੰਬਰਲੀ (ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ) — ਹੀਰਾ।"
+   }
+  }
+ },
+ "WGE-001-CP035-Q-VP-AUDIT-DIRECT-URANIUM": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which country is the largest producer of uranium in the world?",
+    "options": [
+     "India",
+     "Germany",
+     "Kazakhstan",
+     "Brazil"
+    ],
+    "explanation": "It produced about 39% of the world's uranium in 2025. Canada was second."
+   },
+   "hi": {
+    "stem": "विश्व में यूरेनियम का सबसे बड़ा उत्पादक देश कौन-सा है?",
+    "options": [
+     "भारत",
+     "जर्मनी",
+     "कज़ाख़स्तान",
+     "ब्राज़ील"
+    ],
+    "explanation": "2025 में इसने विश्व का लगभग 39% यूरेनियम पैदा किया। दूसरे स्थान पर कनाडा था।"
+   },
+   "pa": {
+    "stem": "ਦੁਨੀਆ ਵਿੱਚ ਯੂਰੇਨੀਅਮ ਸਭ ਤੋਂ ਵੱਧ ਕਿਹੜਾ ਦੇਸ਼ ਪੈਦਾ ਕਰਦਾ ਹੈ?",
+    "options": [
+     "ਭਾਰਤ",
+     "ਜਰਮਨੀ",
+     "ਕਜ਼ਾਖ਼ਸਤਾਨ",
+     "ਬ੍ਰਾਜ਼ੀਲ"
+    ],
+    "explanation": "2025 ਵਿੱਚ ਇਸ ਨੇ ਦੁਨੀਆ ਦਾ ਲਗਭਗ 39% ਯੂਰੇਨੀਅਮ ਪੈਦਾ ਕੀਤਾ। ਦੂਜੇ ਨੰਬਰ ਉੱਤੇ ਕੈਨੇਡਾ ਸੀ।"
+   }
+  },
+  "sourceIds": [
+   "WNA-URANIUM-2025"
+  ]
+ },
+ "WGE-001-CP035-Q-VP-AUDIT-MATCH-URANIUM": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Mineral and its largest producer)",
+    "options": [
+     "Copper — Chile",
+     "Graphite — Indonesia",
+     "Cobalt — Kazakhstan",
+     "Nickel — China"
+    ],
+    "explanation": "The correct pairs are: Copper — Chile; Graphite — China; Cobalt — DR Congo; Nickel — Indonesia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (खनिज और उसका सबसे बड़ा उत्पादक)",
+    "options": [
+     "ताँबा — चिली",
+     "ग्रेफ़ाइट — इंडोनेशिया",
+     "कोबाल्ट — कज़ाख़स्तान",
+     "निकल — चीन"
+    ],
+    "explanation": "सही युग्म: ताँबा — चिली; ग्रेफ़ाइट — चीन; कोबाल्ट — कांगो लोकतांत्रिक गणराज्य; निकल — इंडोनेशिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਖਣਿਜ ਅਤੇ ਉਸ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਉਤਪਾਦਕ)",
+    "options": [
+     "ਤਾਂਬਾ — ਚਿਲੀ",
+     "ਗ੍ਰੈਫਾਈਟ — ਇੰਡੋਨੇਸ਼ੀਆ",
+     "ਕੋਬਾਲਟ — ਕਜ਼ਾਖ਼ਸਤਾਨ",
+     "ਨਿੱਕਲ — ਚੀਨ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਤਾਂਬਾ — ਚਿਲੀ; ਗ੍ਰੈਫਾਈਟ — ਚੀਨ; ਕੋਬਾਲਟ — ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ; ਨਿੱਕਲ — ਇੰਡੋਨੇਸ਼ੀਆ।"
+   }
+  },
+  "sourceIds": [
+   "DATAHUB-USGS-MCS-2026"
+  ]
+ },
+ "WGE-001-CP035-Q-VP-AUDIT-DIRECT-LITHIUM": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which light metal is used in the rechargeable batteries of mobile phones?",
+    "options": [
+     "Iron",
+     "Gold",
+     "Tin",
+     "Lithium"
+    ],
+    "explanation": "It is the lightest of all metals and is also called 'white gold'."
+   },
+   "hi": {
+    "stem": "मोबाइल फ़ोन की रिचार्जेबल बैटरियों में कौन-सी हल्की धातु काम आती है?",
+    "options": [
+     "लोहा",
+     "सोना",
+     "टिन",
+     "लिथियम"
+    ],
+    "explanation": "यह सभी धातुओं में सबसे हल्की है और इसे 'सफ़ेद सोना' भी कहते हैं।"
+   },
+   "pa": {
+    "stem": "ਮੋਬਾਈਲ ਫ਼ੋਨ ਦੀਆਂ ਮੁੜ ਚਾਰਜ ਹੋਣ ਵਾਲੀਆਂ ਬੈਟਰੀਆਂ ਵਿੱਚ ਕਿਹੜੀ ਹਲਕੀ ਧਾਤ ਵਰਤੀ ਜਾਂਦੀ ਹੈ?",
+    "options": [
+     "ਲੋਹਾ",
+     "ਸੋਨਾ",
+     "ਟੀਨ",
+     "ਲਿਥੀਅਮ"
+    ],
+    "explanation": "ਇਹ ਸਾਰੀਆਂ ਧਾਤਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਹਲਕੀ ਹੈ ਅਤੇ ਇਸ ਨੂੰ 'ਚਿੱਟਾ ਸੋਨਾ' ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP035-Q-VP-AUDIT-MATCH-LITHIUM": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Nickel\nB. Platinum\nC. Iron ore\nD. Uranium\n1. Indonesia\n2. Australia\n3. Kazakhstan\n4. South Africa",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "Nickel — Indonesia; Platinum — South Africa; Iron ore — Australia; Uranium — Kazakhstan."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. निकल\nB. प्लैटिनम\nC. लौह अयस्क\nD. यूरेनियम\n1. इंडोनेशिया\n2. ऑस्ट्रेलिया\n3. कज़ाख़स्तान\n4. दक्षिण अफ्रीका",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "निकल — इंडोनेशिया; प्लैटिनम — दक्षिण अफ्रीका; लौह अयस्क — ऑस्ट्रेलिया; यूरेनियम — कज़ाख़स्तान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਨਿੱਕਲ\nB. ਪਲੈਟੀਨਮ\nC. ਕੱਚਾ ਲੋਹਾ\nD. ਯੂਰੇਨੀਅਮ\n1. ਇੰਡੋਨੇਸ਼ੀਆ\n2. ਆਸਟਰੇਲੀਆ\n3. ਕਜ਼ਾਖ਼ਸਤਾਨ\n4. ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "ਨਿੱਕਲ — ਇੰਡੋਨੇਸ਼ੀਆ; ਪਲੈਟੀਨਮ — ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ; ਕੱਚਾ ਲੋਹਾ — ਆਸਟਰੇਲੀਆ; ਯੂਰੇਨੀਅਮ — ਕਜ਼ਾਖ਼ਸਤਾਨ।"
+   }
+  },
+  "sourceIds": [
+   "DATAHUB-USGS-MCS-2026"
+  ]
+ },
+ "WGE-001-CP035-Q-VP-AUDIT-DIRECT-OFFSHORE-WIND": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Wind farms built in the sea near the coast are called:",
+    "options": [
+     "Tidal mills",
+     "Solar parks",
+     "Offshore wind farms",
+     "Thermal plants"
+    ],
+    "explanation": "Winds over the sea are stronger and steadier than on land. China and the UK have many of them."
+   },
+   "hi": {
+    "stem": "तट के पास समुद्र में बने पवन ऊर्जा केंद्रों को क्या कहते हैं?",
+    "options": [
+     "ज्वारीय चक्की",
+     "सौर पार्क",
+     "अपतटीय पवन फ़ार्म",
+     "ताप बिजलीघर"
+    ],
+    "explanation": "समुद्र पर पवनें भूमि की तुलना में अधिक तेज़ और स्थिर होती हैं। चीन और ब्रिटेन में ऐसे अनेक फ़ार्म हैं।"
+   },
+   "pa": {
+    "stem": "ਤੱਟ ਨੇੜੇ ਸਮੁੰਦਰ ਵਿੱਚ ਬਣੇ ਪੌਣ ਊਰਜਾ ਕੇਂਦਰਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਜਵਾਰੀ ਚੱਕੀ",
+     "ਸੂਰਜੀ ਪਾਰਕ",
+     "ਸਮੁੰਦਰੀ ਪੌਣ ਫ਼ਾਰਮ",
+     "ਤਾਪ ਬਿਜਲੀਘਰ"
+    ],
+    "explanation": "ਸਮੁੰਦਰ ਉੱਤੇ ਹਵਾਵਾਂ ਜ਼ਮੀਨ ਨਾਲੋਂ ਵੱਧ ਤੇਜ਼ ਅਤੇ ਇਕਸਾਰ ਹੁੰਦੀਆਂ ਹਨ। ਚੀਨ ਅਤੇ ਬਰਤਾਨੀਆ ਵਿੱਚ ਅਜਿਹੇ ਬਹੁਤ ਫ਼ਾਰਮ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP035-Q-VP-AUDIT-MATCH-OFFSHORE-WIND": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (World mining area and mineral)",
+    "options": [
+     "Kalgoorlie (Australia) — Gold",
+     "Donbas (Ukraine) — Diamond",
+     "Pilbara (Australia) — Coal",
+     "Chuquicamata (Chile) — Iron ore"
+    ],
+    "explanation": "The correct pairs are: Kalgoorlie (Australia) — Gold; Donbas (Ukraine) — Coal; Pilbara (Australia) — Iron ore; Chuquicamata (Chile) — Copper."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (विश्व का खनन क्षेत्र और खनिज)",
+    "options": [
+     "कालगुर्ली (ऑस्ट्रेलिया) — सोना",
+     "डोनबास (यूक्रेन) — हीरा",
+     "पिलबारा (ऑस्ट्रेलिया) — कोयला",
+     "चुकीकमाटा (चिली) — लौह अयस्क"
+    ],
+    "explanation": "सही युग्म: कालगुर्ली (ऑस्ट्रेलिया) — सोना; डोनबास (यूक्रेन) — कोयला; पिलबारा (ऑस्ट्रेलिया) — लौह अयस्क; चुकीकमाटा (चिली) — ताँबा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੁਨੀਆ ਦਾ ਖਾਣਾਂ ਵਾਲਾ ਖੇਤਰ ਅਤੇ ਖਣਿਜ)",
+    "options": [
+     "ਕਾਲਗੂਰਲੀ (ਆਸਟਰੇਲੀਆ) — ਸੋਨਾ",
+     "ਡੋਨਬਾਸ (ਯੂਕਰੇਨ) — ਹੀਰਾ",
+     "ਪਿਲਬਾਰਾ (ਆਸਟਰੇਲੀਆ) — ਕੋਲਾ",
+     "ਚੁਕੀਕਮਾਤਾ (ਚਿਲੀ) — ਕੱਚਾ ਲੋਹਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕਾਲਗੂਰਲੀ (ਆਸਟਰੇਲੀਆ) — ਸੋਨਾ; ਡੋਨਬਾਸ (ਯੂਕਰੇਨ) — ਕੋਲਾ; ਪਿਲਬਾਰਾ (ਆਸਟਰੇਲੀਆ) — ਕੱਚਾ ਲੋਹਾ; ਚੁਕੀਕਮਾਤਾ (ਚਿਲੀ) — ਤਾਂਬਾ।"
+   }
+  }
+ },
+ "WGE-001-CP035-Q-VP-AUDIT-DIRECT-METAL-RECYCLING": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Taking useful metals out of old phones and computers is an example of:",
+    "options": [
+     "Open-pit mining",
+     "Shaft mining",
+     "Drilling",
+     "Urban mining"
+    ],
+    "explanation": "It reduces electronic waste and the need to dig new mines."
+   },
+   "hi": {
+    "stem": "पुराने फ़ोन और कंप्यूटरों से उपयोगी धातुएँ निकालना किसका उदाहरण है?",
+    "options": [
+     "खुली खान खनन",
+     "शाफ़्ट खनन",
+     "ड्रिलिंग",
+     "नगरीय खनन"
+    ],
+    "explanation": "इससे इलेक्ट्रॉनिक कचरा और नई खानें खोदने की आवश्यकता घटती है।"
+   },
+   "pa": {
+    "stem": "ਪੁਰਾਣੇ ਫ਼ੋਨਾਂ ਅਤੇ ਕੰਪਿਊਟਰਾਂ ਵਿੱਚੋਂ ਕੰਮ ਦੀਆਂ ਧਾਤਾਂ ਕੱਢਣਾ ਕਿਸ ਦੀ ਉਦਾਹਰਨ ਹੈ?",
+    "options": [
+     "ਖੁੱਲ੍ਹੀ ਖਾਣ ਖਣਨ",
+     "ਸ਼ਾਫ਼ਟ ਖਣਨ",
+     "ਡ੍ਰਿਲਿੰਗ",
+     "ਸ਼ਹਿਰੀ ਖਣਨ"
+    ],
+    "explanation": "ਇਸ ਨਾਲ ਇਲੈਕਟ੍ਰਾਨਿਕ ਕੂੜਾ ਅਤੇ ਨਵੀਆਂ ਖਾਣਾਂ ਪੁੱਟਣ ਦੀ ਲੋੜ ਘਟਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP035-Q-VP-AUDIT-MATCH-METAL-RECYCLING": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Ghawar (Saudi Arabia)\nB. Pilbara (Australia)\nC. Kimberley (South Africa)\nD. Kalgoorlie (Australia)\n1. Iron ore\n2. Petroleum\n3. Gold\n4. Diamond",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "Ghawar (Saudi Arabia) — Petroleum; Pilbara (Australia) — Iron ore; Kimberley (South Africa) — Diamond; Kalgoorlie (Australia) — Gold."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. घवार (सऊदी अरब)\nB. पिलबारा (ऑस्ट्रेलिया)\nC. किम्बरली (दक्षिण अफ्रीका)\nD. कालगुर्ली (ऑस्ट्रेलिया)\n1. लौह अयस्क\n2. पेट्रोलियम\n3. सोना\n4. हीरा",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "घवार (सऊदी अरब) — पेट्रोलियम; पिलबारा (ऑस्ट्रेलिया) — लौह अयस्क; किम्बरली (दक्षिण अफ्रीका) — हीरा; कालगुर्ली (ऑस्ट्रेलिया) — सोना।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਘਵਾਰ (ਸਾਊਦੀ ਅਰਬ)\nB. ਪਿਲਬਾਰਾ (ਆਸਟਰੇਲੀਆ)\nC. ਕਿੰਬਰਲੀ (ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ)\nD. ਕਾਲਗੂਰਲੀ (ਆਸਟਰੇਲੀਆ)\n1. ਕੱਚਾ ਲੋਹਾ\n2. ਪੈਟਰੋਲੀਅਮ\n3. ਸੋਨਾ\n4. ਹੀਰਾ",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "ਘਵਾਰ (ਸਾਊਦੀ ਅਰਬ) — ਪੈਟਰੋਲੀਅਮ; ਪਿਲਬਾਰਾ (ਆਸਟਰੇਲੀਆ) — ਕੱਚਾ ਲੋਹਾ; ਕਿੰਬਰਲੀ (ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ) — ਹੀਰਾ; ਕਾਲਗੂਰਲੀ (ਆਸਟਰੇਲੀਆ) — ਸੋਨਾ।"
+   }
+  }
  }
 }

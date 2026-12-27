@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP032-Q001",
     "cpId": "WGE-001-CP032",
-    "objective": "population-density-definition",
+    "objective": "world-population-milestone",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-POP-UN-DESA",
@@ -13,41 +13,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Population density is generally calculated as population divided by:",
+        "stem": "The world population reached how many people in November 2022, according to the United Nations?",
         "options": [
-          "Number of households",
-          "Annual migration",
-          "Land area",
-          "Births in a year"
+          "500 crore",
+          "700 crore",
+          "800 crore",
+          "1,000 crore"
         ],
-        "explanation": "Population density expresses the number of people per unit of land area."
+        "explanation": "800 crore is the same as 8 billion. It had crossed 7 billion in 2011."
       },
       "hi": {
-        "stem": "जनसंख्या घनत्व सामान्यतः जनसंख्या को किससे भाग देकर निकाला जाता है?",
+        "stem": "संयुक्त राष्ट्र के अनुसार नवंबर 2022 में विश्व की जनसंख्या कितनी हो गई?",
         "options": [
-          "परिवारों की संख्या से",
-          "वार्षिक प्रवास से",
-          "भूमि के क्षेत्रफल से",
-          "एक वर्ष के जन्मों से"
+          "500 करोड़",
+          "700 करोड़",
+          "800 करोड़",
+          "1,000 करोड़"
         ],
-        "explanation": "जनसंख्या घनत्व भूमि के प्रति इकाई क्षेत्र में लोगों की संख्या बताता है।"
+        "explanation": "800 करोड़ यानी 8 अरब। 2011 में यह 7 अरब हुई थी।"
       },
       "pa": {
-        "stem": "ਆਬਾਦੀ ਘਣਤਾ ਆਮ ਤੌਰ ਤੇ ਆਬਾਦੀ ਨੂੰ ਕਿਸ ਨਾਲ ਭਾਗ ਦੇ ਕੇ ਕੱਢੀ ਜਾਂਦੀ ਹੈ?",
+        "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਅਨੁਸਾਰ ਨਵੰਬਰ 2022 ਵਿੱਚ ਦੁਨੀਆ ਦੀ ਆਬਾਦੀ ਕਿੰਨੀ ਹੋ ਗਈ?",
         "options": [
-          "ਪਰਿਵਾਰਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ",
-          "ਸਾਲਾਨਾ ਪਰਵਾਸ ਨਾਲ",
-          "ਧਰਤੀ ਦੇ ਖੇਤਰਫਲ ਨਾਲ",
-          "ਇੱਕ ਸਾਲ ਦੇ ਜਨਮਾਂ ਨਾਲ"
+          "500 ਕਰੋੜ",
+          "700 ਕਰੋੜ",
+          "800 ਕਰੋੜ",
+          "1,000 ਕਰੋੜ"
         ],
-        "explanation": "ਆਬਾਦੀ ਘਣਤਾ ਧਰਤੀ ਦੇ ਪ੍ਰਤੀ ਇਕਾਈ ਖੇਤਰ ਵਿੱਚ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸਦੀ ਹੈ।"
+        "explanation": "800 ਕਰੋੜ ਯਾਨੀ 8 ਅਰਬ। 2011 ਵਿੱਚ ਇਹ 7 ਅਰਬ ਹੋਈ ਸੀ।"
       }
     }
   },
   {
     "id": "WGE-001-CP032-Q002",
     "cpId": "WGE-001-CP032",
-    "objective": "arithmetic-density-limit",
+    "objective": "most-populous-continent",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-POP-UN-DESA",
@@ -58,41 +58,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Why can arithmetic population density hide local crowding?",
+        "stem": "Which continent has the largest population?",
         "options": [
-          "It averages people over the whole area, including sparsely settled land",
-          "It counts only people who migrate",
-          "It measures births but not population",
-          "It excludes every urban settlement"
+          "Asia",
+          "Africa",
+          "Europe",
+          "North America"
         ],
-        "explanation": "An area-wide average can conceal dense cities and thinly populated regions within the same country."
+        "explanation": "It has nearly 60% of the people of the world. Africa is second."
       },
       "hi": {
-        "stem": "अंकगणितीय जनसंख्या घनत्व स्थानीय भीड़ को क्यों छिपा सकता है?",
+        "stem": "सबसे अधिक जनसंख्या किस महाद्वीप की है?",
         "options": [
-          "यह विरल आबादी वाली भूमि सहित पूरे क्षेत्र का औसत लेता है",
-          "यह केवल प्रवासियों को गिनता है",
-          "यह जन्म गिनता है, कुल जनसंख्या नहीं",
-          "यह सभी शहरी बस्तियों को छोड़ देता है"
+          "एशिया",
+          "अफ्रीका",
+          "यूरोप",
+          "उत्तर अमेरिका"
         ],
-        "explanation": "पूरे क्षेत्र का औसत एक ही देश के घनी आबादी वाले शहरों और विरल आबादी वाले भागों के अंतर को छिपा सकता है।"
+        "explanation": "विश्व के लगभग 60% लोग यहाँ रहते हैं। दूसरे स्थान पर अफ्रीका है।"
       },
       "pa": {
-        "stem": "ਅੰਕਗਣਿਤੀ ਆਬਾਦੀ ਘਣਤਾ ਸਥਾਨਕ ਭੀੜ ਨੂੰ ਕਿਉਂ ਲੁਕਾ ਸਕਦੀ ਹੈ?",
+        "stem": "ਸਭ ਤੋਂ ਵੱਧ ਆਬਾਦੀ ਕਿਹੜੇ ਮਹਾਂਦੀਪ ਦੀ ਹੈ?",
         "options": [
-          "ਇਹ ਘੱਟ ਵਸੋਂ ਵਾਲੀ ਧਰਤੀ ਸਮੇਤ ਪੂਰੇ ਖੇਤਰ ਦੀ ਔਸਤ ਕੱਢਦੀ ਹੈ",
-          "ਇਹ ਕੇਵਲ ਪਰਵਾਸੀਆਂ ਨੂੰ ਗਿਣਦੀ ਹੈ",
-          "ਇਹ ਜਨਮ ਗਿਣਦੀ ਹੈ, ਕੁੱਲ ਆਬਾਦੀ ਨਹੀਂ",
-          "ਇਹ ਸਾਰੀਆਂ ਸ਼ਹਿਰੀ ਬਸਤੀਆਂ ਨੂੰ ਛੱਡ ਦਿੰਦੀ ਹੈ"
+          "ਏਸ਼ੀਆ",
+          "ਅਫ਼ਰੀਕਾ",
+          "ਯੂਰਪ",
+          "ਉੱਤਰੀ ਅਮਰੀਕਾ"
         ],
-        "explanation": "ਪੂਰੇ ਖੇਤਰ ਦੀ ਔਸਤ ਇੱਕੋ ਦੇਸ਼ ਦੇ ਸੰਘਣੀ ਵਸੋਂ ਵਾਲੇ ਸ਼ਹਿਰਾਂ ਅਤੇ ਘੱਟ ਵਸੋਂ ਵਾਲੇ ਖੇਤਰਾਂ ਦਾ ਫ਼ਰਕ ਲੁਕਾ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਦੁਨੀਆ ਦੇ ਲਗਭਗ 60% ਲੋਕ ਇੱਥੇ ਰਹਿੰਦੇ ਹਨ। ਦੂਜੇ ਨੰਬਰ ਉੱਤੇ ਅਫ਼ਰੀਕਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP032-Q003",
     "cpId": "WGE-001-CP032",
-    "objective": "population-physical-control",
+    "objective": "third-most-populous",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-POP-UN-DESA",
@@ -103,131 +103,125 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which physical condition commonly limits dense settlement?",
+        "stem": "Which is the third most populous country in the world, after India and China?",
         "options": [
-          "A moderate climate",
-          "A navigable river",
-          "Fertile alluvial soil",
-          "Very low water availability"
+          "Brazil",
+          "Russia",
+          "Japan",
+          "United States"
         ],
-        "explanation": "Severe water shortage constrains farming, industry and daily life, so it often limits settlement density."
+        "explanation": "It has about 35 crore people. Indonesia is fourth."
       },
       "hi": {
-        "stem": "कौन-सी भौतिक स्थिति घनी बसावट को सामान्यतः सीमित करती है?",
+        "stem": "भारत और चीन के बाद विश्व का तीसरा सबसे अधिक जनसंख्या वाला देश कौन-सा है?",
         "options": [
-          "समशीतोष्ण जलवायु",
-          "नौगम्य नदी",
-          "उपजाऊ जलोढ़ मिट्टी",
-          "पानी की बहुत कम उपलब्धता"
+          "ब्राज़ील",
+          "रूस",
+          "जापान",
+          "संयुक्त राज्य अमेरिका"
         ],
-        "explanation": "पानी की भारी कमी खेती, उद्योग और दैनिक जीवन को सीमित करती है, इसलिए यह अक्सर बसावट का घनत्व घटाती है।"
+        "explanation": "यहाँ लगभग 35 करोड़ लोग हैं। चौथे स्थान पर इंडोनेशिया है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਭੌਤਿਕ ਹਾਲਤ ਆਮ ਤੌਰ ਤੇ ਸੰਘਣੀ ਵਸੋਂ ਨੂੰ ਸੀਮਿਤ ਕਰਦੀ ਹੈ?",
+        "stem": "ਭਾਰਤ ਅਤੇ ਚੀਨ ਤੋਂ ਬਾਅਦ ਦੁਨੀਆ ਦਾ ਤੀਜਾ ਸਭ ਤੋਂ ਵੱਧ ਆਬਾਦੀ ਵਾਲਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਮੱਧਮ ਮੌਸਮ",
-          "ਜਹਾਜ਼ਰਾਨੀ ਯੋਗ ਦਰਿਆ",
-          "ਉਪਜਾਊ ਜਲੋੜ ਮਿੱਟੀ",
-          "ਪਾਣੀ ਦੀ ਬਹੁਤ ਘੱਟ ਉਪਲਬਧਤਾ"
+          "ਬ੍ਰਾਜ਼ੀਲ",
+          "ਰੂਸ",
+          "ਜਪਾਨ",
+          "ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ"
         ],
-        "explanation": "ਪਾਣੀ ਦੀ ਭਾਰੀ ਘਾਟ ਖੇਤੀ, ਉਦਯੋਗ ਅਤੇ ਰੋਜ਼ਾਨਾ ਜੀਵਨ ਨੂੰ ਸੀਮਿਤ ਕਰਦੀ ਹੈ, ਇਸ ਲਈ ਇਹ ਅਕਸਰ ਵਸੋਂ ਦੀ ਘਣਤਾ ਘਟਾਉਂਦੀ ਹੈ।"
+        "explanation": "ਇੱਥੇ ਲਗਭਗ 35 ਕਰੋੜ ਲੋਕ ਹਨ। ਚੌਥੇ ਨੰਬਰ ਉੱਤੇ ਇੰਡੋਨੇਸ਼ੀਆ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP032-Q004",
     "cpId": "WGE-001-CP032",
-    "objective": "push-factor-drought",
+    "objective": "highest-density-country",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-POP-UN-DESA",
-      "WGE-POP-IOM",
-      "WGE-POP-NCERT",
-      "WGE-POP-UN-MAPS"
+      "OWID-POPULATION-DENSITY"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "A prolonged drought that forces families to leave their homes is an example of a:",
+        "stem": "Which country has the highest population density in the world?",
         "options": [
-          "Population pyramid",
-          "Push factor",
-          "Pull factor",
-          "Census category"
+          "India",
+          "Monaco",
+          "Bangladesh",
+          "Japan"
         ],
-        "explanation": "A push factor makes people leave a place; prolonged drought can undermine water, livelihoods and safety."
+        "explanation": "It is a tiny city-state. Among larger countries, Bangladesh is the most densely populated."
       },
       "hi": {
-        "stem": "लंबा सूखा, जिसके कारण परिवार घर छोड़ते हैं, किसका उदाहरण है?",
+        "stem": "विश्व में सबसे अधिक जनसंख्या घनत्व किस देश का है?",
         "options": [
-          "जनसंख्या पिरामिड",
-          "प्रतिकर्ष कारक",
-          "आकर्षण कारक",
-          "जनगणना वर्ग"
+          "भारत",
+          "मोनाको",
+          "बांग्लादेश",
+          "जापान"
         ],
-        "explanation": "प्रतिकर्ष कारक लोगों को स्थान छोड़ने के लिए प्रेरित करता है; लंबा सूखा पानी और आजीविका को प्रभावित कर सकता है।"
+        "explanation": "यह बहुत छोटा नगर-राज्य है। बड़े देशों में सबसे अधिक घनत्व बांग्लादेश का है।"
       },
       "pa": {
-        "stem": "ਲੰਮਾ ਸੋਕਾ ਜਿਸ ਕਾਰਨ ਪਰਿਵਾਰ ਘਰ ਛੱਡਣ ਲਈ ਮਜਬੂਰ ਹੋਣ, ਕਿਸ ਦੀ ਮਿਸਾਲ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਵਿੱਚ ਆਬਾਦੀ ਦੀ ਘਣਤਾ ਸਭ ਤੋਂ ਵੱਧ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਹੈ?",
         "options": [
-          "ਆਬਾਦੀ ਪਿਰਾਮਿਡ",
-          "ਧੱਕਣ ਵਾਲਾ ਕਾਰਨ",
-          "ਖਿੱਚਣ ਵਾਲਾ ਕਾਰਨ",
-          "ਜਨਗਣਨਾ ਸ਼੍ਰੇਣੀ"
+          "ਭਾਰਤ",
+          "ਮੋਨਾਕੋ",
+          "ਬੰਗਲਾਦੇਸ਼",
+          "ਜਪਾਨ"
         ],
-        "explanation": "ਧੱਕਣ ਵਾਲਾ ਕਾਰਨ ਲੋਕਾਂ ਨੂੰ ਥਾਂ ਛੱਡਣ ਲਈ ਮਜਬੂਰ ਕਰਦਾ ਹੈ; ਲੰਮਾ ਸੋਕਾ ਪਾਣੀ ਅਤੇ ਰੋਜ਼ੀ-ਰੋਟੀ ਨੂੰ ਪ੍ਰਭਾਵਿਤ ਕਰ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਬਹੁਤ ਛੋਟਾ ਸ਼ਹਿਰੀ ਦੇਸ਼ ਹੈ। ਵੱਡੇ ਦੇਸ਼ਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਵੱਧ ਘਣਤਾ ਬੰਗਲਾਦੇਸ਼ ਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP032-Q005",
     "cpId": "WGE-001-CP032",
-    "objective": "pull-factor-employment",
+    "objective": "lowest-density-country",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-POP-UN-DESA",
-      "WGE-POP-IOM",
-      "WGE-POP-NCERT",
-      "WGE-POP-UN-MAPS"
+      "OWID-POPULATION-DENSITY"
     ],
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "A city attracting migrants because it offers more jobs illustrates a:",
+        "stem": "Which country has the lowest population density in the world?",
         "options": [
-          "Push factor",
-          "Death rate",
-          "Natural increase",
-          "Pull factor"
+          "Nepal",
+          "Egypt",
+          "Vietnam",
+          "Mongolia"
         ],
-        "explanation": "A pull factor draws people towards a destination, for example through employment opportunities."
+        "explanation": "Only about 2 people live in each sq km. The territory of Greenland has even fewer."
       },
       "hi": {
-        "stem": "अधिक रोज़गार के कारण प्रवासियों को आकर्षित करने वाला शहर किसका उदाहरण है?",
+        "stem": "विश्व में सबसे कम जनसंख्या घनत्व किस देश का है?",
         "options": [
-          "प्रतिकर्ष कारक",
-          "मृत्यु दर",
-          "प्राकृतिक वृद्धि",
-          "आकर्षण कारक"
+          "नेपाल",
+          "मिस्र",
+          "वियतनाम",
+          "मंगोलिया"
         ],
-        "explanation": "आकर्षण कारक लोगों को किसी गंतव्य की ओर खींचता है, जैसे रोज़गार के अवसर।"
+        "explanation": "यहाँ प्रति वर्ग कि.मी. केवल लगभग 2 लोग रहते हैं। ग्रीनलैंड क्षेत्र में इससे भी कम हैं।"
       },
       "pa": {
-        "stem": "ਵਧੇਰੇ ਰੋਜ਼ਗਾਰ ਕਾਰਨ ਪਰਵਾਸੀਆਂ ਨੂੰ ਖਿੱਚਣ ਵਾਲਾ ਸ਼ਹਿਰ ਕਿਸ ਦੀ ਮਿਸਾਲ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਵਿੱਚ ਆਬਾਦੀ ਦੀ ਘਣਤਾ ਸਭ ਤੋਂ ਘੱਟ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਹੈ?",
         "options": [
-          "ਧੱਕਣ ਵਾਲਾ ਕਾਰਨ",
-          "ਮੌਤ ਦਰ",
-          "ਕੁਦਰਤੀ ਵਾਧਾ",
-          "ਖਿੱਚਣ ਵਾਲਾ ਕਾਰਨ"
+          "ਨੇਪਾਲ",
+          "ਮਿਸਰ",
+          "ਵੀਅਤਨਾਮ",
+          "ਮੰਗੋਲੀਆ"
         ],
-        "explanation": "ਖਿੱਚਣ ਵਾਲਾ ਕਾਰਨ ਲੋਕਾਂ ਨੂੰ ਕਿਸੇ ਮੰਜ਼ਿਲ ਵੱਲ ਆਕਰਸ਼ਿਤ ਕਰਦਾ ਹੈ, ਜਿਵੇਂ ਰੋਜ਼ਗਾਰ ਦੇ ਮੌਕੇ।"
+        "explanation": "ਇੱਥੇ ਹਰ ਵਰਗ ਕਿ.ਮੀ. ਵਿੱਚ ਸਿਰਫ਼ ਲਗਭਗ 2 ਲੋਕ ਰਹਿੰਦੇ ਹਨ। ਗ੍ਰੀਨਲੈਂਡ ਦੇ ਇਲਾਕੇ ਵਿੱਚ ਇਸ ਤੋਂ ਵੀ ਘੱਟ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP032-Q006",
     "cpId": "WGE-001-CP032",
-    "objective": "rural-urban-migration",
+    "objective": "brain-drain",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-POP-UN-DESA",
@@ -238,41 +232,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Movement from a village to a city within the same country is called:",
+        "stem": "When many skilled people leave their country to work abroad, it is called:",
         "options": [
-          "Natural increase",
-          "Internal rural-to-urban migration",
-          "International migration",
-          "Seasonal nomadism"
+          "Urbanisation",
+          "Brain drain",
+          "Census",
+          "Transhumance"
         ],
-        "explanation": "The move crosses an urban–rural boundary but not a national border, so it is internal rural-to-urban migration."
+        "explanation": "Doctors and engineers moving to richer countries are an example."
       },
       "hi": {
-        "stem": "एक ही देश में गाँव से शहर जाने को क्या कहते हैं?",
+        "stem": "जब बहुत-से कुशल लोग काम के लिए अपना देश छोड़कर विदेश चले जाते हैं, तो उसे क्या कहते हैं?",
         "options": [
-          "प्राकृतिक वृद्धि",
-          "आंतरिक ग्रामीण-नगरीय प्रवास",
-          "अंतरराष्ट्रीय प्रवास",
-          "मौसमी घुमंतू जीवन"
+          "नगरीकरण",
+          "प्रतिभा पलायन",
+          "जनगणना",
+          "ऋतु-प्रवास"
         ],
-        "explanation": "यह आवागमन देश की सीमा पार नहीं करता, इसलिए इसे आंतरिक ग्रामीण-नगरीय प्रवास कहते हैं।"
+        "explanation": "डॉक्टरों और इंजीनियरों का अधिक धनी देशों में जाना इसका उदाहरण है।"
       },
       "pa": {
-        "stem": "ਇੱਕੋ ਦੇਸ਼ ਵਿੱਚ ਪਿੰਡ ਤੋਂ ਸ਼ਹਿਰ ਜਾਣ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਜਦੋਂ ਬਹੁਤ ਸਾਰੇ ਹੁਨਰਮੰਦ ਲੋਕ ਕੰਮ ਲਈ ਆਪਣਾ ਦੇਸ਼ ਛੱਡ ਕੇ ਵਿਦੇਸ਼ ਚਲੇ ਜਾਂਦੇ ਹਨ, ਤਾਂ ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਕੁਦਰਤੀ ਵਾਧਾ",
-          "ਅੰਦਰੂਨੀ ਪੇਂਡੂ-ਸ਼ਹਿਰੀ ਪਰਵਾਸ",
-          "ਅੰਤਰਰਾਸ਼ਟਰੀ ਪਰਵਾਸ",
-          "ਮੌਸਮੀ ਖਾਨਾਬਦੋਸ਼ ਜੀਵਨ"
+          "ਸ਼ਹਿਰੀਕਰਨ",
+          "ਹੁਨਰ ਦੀ ਹਿਜਰਤ (ਬਰੇਨ ਡਰੇਨ)",
+          "ਮਰਦਮਸ਼ੁਮਾਰੀ",
+          "ਮੌਸਮੀ ਚਰਵਾਹੀ"
         ],
-        "explanation": "ਇਸ ਆਵਾਜਾਈ ਵਿੱਚ ਦੇਸ਼ ਦੀ ਸਰਹੱਦ ਪਾਰ ਨਹੀਂ ਹੁੰਦੀ, ਇਸ ਲਈ ਇਹ ਅੰਦਰੂਨੀ ਪੇਂਡੂ-ਸ਼ਹਿਰੀ ਪਰਵਾਸ ਹੈ।"
+        "explanation": "ਡਾਕਟਰਾਂ ਅਤੇ ਇੰਜੀਨੀਅਰਾਂ ਦਾ ਵੱਧ ਅਮੀਰ ਦੇਸ਼ਾਂ ਵਿੱਚ ਜਾਣਾ ਇਸ ਦੀ ਉਦਾਹਰਨ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP032-Q007",
     "cpId": "WGE-001-CP032",
-    "objective": "population-pyramid-wide-base",
+    "objective": "broad-base-pyramid",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-POP-UN-DESA",
@@ -283,41 +277,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A population pyramid with a broad base usually indicates:",
+        "stem": "What does a population pyramid with a broad base and a narrow top show?",
         "options": [
-          "A relatively high share of children and a high birth rate",
-          "A very old population with few children",
-          "Equal numbers in every age group",
-          "A country with no migration"
+          "High birth rate",
+          "Low birth rate",
+          "Many old people",
+          "Falling population"
         ],
-        "explanation": "A broad base represents many younger age groups and commonly reflects high birth rates."
+        "explanation": "The broad base stands for many young children. It is common in developing countries."
       },
       "hi": {
-        "stem": "चौड़े आधार वाला जनसंख्या पिरामिड सामान्यतः क्या दर्शाता है?",
+        "stem": "चौड़े आधार और सँकरे शीर्ष वाला जनसंख्या पिरामिड क्या दिखाता है?",
         "options": [
-          "बच्चों का अपेक्षाकृत बड़ा हिस्सा और ऊँची जन्म-दर",
-          "बहुत वृद्ध आबादी और कम बच्चे",
-          "हर आयु-वर्ग में समान संख्या",
-          "ऐसा देश जहाँ प्रवास नहीं होता"
+          "उच्च जन्म दर",
+          "निम्न जन्म दर",
+          "अधिक वृद्ध लोग",
+          "घटती जनसंख्या"
         ],
-        "explanation": "चौड़ा आधार कम आयु-वर्गों में बड़ी आबादी और सामान्यतः ऊँची जन्म-दर दिखाता है।"
+        "explanation": "चौड़ा आधार छोटे बच्चों की बड़ी संख्या बताता है। यह विकासशील देशों में सामान्य है।"
       },
       "pa": {
-        "stem": "ਚੌੜੇ ਅਧਾਰ ਵਾਲਾ ਆਬਾਦੀ ਪਿਰਾਮਿਡ ਆਮ ਤੌਰ ਤੇ ਕੀ ਦਰਸਾਉਂਦਾ ਹੈ?",
+        "stem": "ਚੌੜੇ ਆਧਾਰ ਅਤੇ ਤੰਗ ਸਿਖਰ ਵਾਲਾ ਆਬਾਦੀ ਪਿਰਾਮਿਡ ਕੀ ਦਿਖਾਉਂਦਾ ਹੈ?",
         "options": [
-          "ਬੱਚਿਆਂ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਅਤੇ ਉੱਚੀ ਜਨਮ ਦਰ",
-          "ਬਹੁਤ ਬੁੱਢੀ ਆਬਾਦੀ ਅਤੇ ਘੱਟ ਬੱਚੇ",
-          "ਹਰ ਉਮਰ ਵਰਗ ਵਿੱਚ ਬਰਾਬਰ ਗਿਣਤੀ",
-          "ਅਜਿਹਾ ਦੇਸ਼ ਜਿੱਥੇ ਪਰਵਾਸ ਨਹੀਂ ਹੁੰਦਾ"
+          "ਵੱਧ ਜਨਮ ਦਰ",
+          "ਘੱਟ ਜਨਮ ਦਰ",
+          "ਬਹੁਤੇ ਬਜ਼ੁਰਗ ਲੋਕ",
+          "ਘਟਦੀ ਆਬਾਦੀ"
         ],
-        "explanation": "ਚੌੜਾ ਅਧਾਰ ਘੱਟ ਉਮਰ ਵਰਗਾਂ ਵਿੱਚ ਵੱਡੀ ਆਬਾਦੀ ਅਤੇ ਆਮ ਤੌਰ ਤੇ ਉੱਚੀ ਜਨਮ ਦਰ ਦਿਖਾਉਂਦਾ ਹੈ।"
+        "explanation": "ਚੌੜਾ ਆਧਾਰ ਛੋਟੇ ਬੱਚਿਆਂ ਦੀ ਵੱਡੀ ਗਿਣਤੀ ਦੱਸਦਾ ਹੈ। ਇਹ ਵਿਕਾਸਸ਼ੀਲ ਦੇਸ਼ਾਂ ਵਿੱਚ ਆਮ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP032-Q008",
     "cpId": "WGE-001-CP032",
-    "objective": "demographic-transition-low-birth",
+    "objective": "transition-second-stage",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-POP-UN-DESA",
@@ -328,34 +322,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "In a late stage of demographic transition, birth rates are generally:",
+        "stem": "In the demographic transition model, population grows fastest when:",
         "options": [
-          "Unrelated to fertility levels",
-          "Fixed at the same level in every country",
-          "Low, with population growth often slowing",
-          "High because death rates rise sharply"
+          "Birth and death rates are both high",
+          "Birth and death rates are both low",
+          "Death rate falls but birth rate stays high",
+          "Birth rate falls below death rate"
         ],
-        "explanation": "In later transition stages, low birth and death rates are typical, and population growth often slows; countries do not all follow an identical path."
+        "explanation": "Better health care and food reduce deaths first. Birth rates fall later."
       },
       "hi": {
-        "stem": "जनांकिकीय संक्रमण के अंतिम चरण में जन्म-दर सामान्यतः कैसी होती है?",
+        "stem": "जनसांख्यिकीय संक्रमण मॉडल में जनसंख्या सबसे तेज़ कब बढ़ती है?",
         "options": [
-          "प्रजनन स्तर से असंबंधित",
-          "हर देश में समान स्तर पर स्थिर",
-          "कम, और जनसंख्या वृद्धि अक्सर धीमी पड़ती है",
-          "ऊँची, क्योंकि मृत्यु-दर तेज़ी से बढ़ती है"
+          "जन्म और मृत्यु दर दोनों ऊँची हों",
+          "जन्म और मृत्यु दर दोनों निम्न हों",
+          "मृत्यु दर घटे पर जन्म दर ऊँची रहे",
+          "जन्म दर मृत्यु दर से कम हो जाए"
         ],
-        "explanation": "अंतिम संक्रमण चरणों में जन्म और मृत्यु-दर सामान्यतः कम होती हैं और जनसंख्या वृद्धि धीमी पड़ सकती है; सभी देशों का मार्ग एक जैसा नहीं होता।"
+        "explanation": "बेहतर स्वास्थ्य सेवा और भोजन से पहले मृत्यु दर घटती है। जन्म दर बाद में घटती है।"
       },
       "pa": {
-        "stem": "ਜਨਸੰਖਿਆਈ ਤਬਦੀਲੀ ਦੇ ਆਖ਼ਰੀ ਪੜਾਅ ਵਿੱਚ ਜਨਮ ਦਰ ਆਮ ਤੌਰ ਤੇ ਕਿਹੋ ਜਿਹੀ ਹੁੰਦੀ ਹੈ?",
+        "stem": "ਆਬਾਦੀ ਤਬਦੀਲੀ ਦੇ ਮਾਡਲ ਵਿੱਚ ਆਬਾਦੀ ਸਭ ਤੋਂ ਤੇਜ਼ ਕਦੋਂ ਵਧਦੀ ਹੈ?",
         "options": [
-          "ਜਣਨ ਦਰ ਨਾਲ ਕੋਈ ਸੰਬੰਧ ਨਹੀਂ",
-          "ਹਰ ਦੇਸ਼ ਵਿੱਚ ਇੱਕੋ ਪੱਧਰ ਤੇ ਸਥਿਰ",
-          "ਘੱਟ, ਅਤੇ ਆਬਾਦੀ ਦਾ ਵਾਧਾ ਅਕਸਰ ਹੌਲਾ ਪੈਂਦਾ ਹੈ",
-          "ਉੱਚੀ, ਕਿਉਂਕਿ ਮੌਤ ਦਰ ਤੇਜ਼ੀ ਨਾਲ ਵਧਦੀ ਹੈ"
+          "ਜਨਮ ਅਤੇ ਮੌਤ ਦਰ ਦੋਵੇਂ ਉੱਚੀਆਂ ਹੋਣ",
+          "ਜਨਮ ਅਤੇ ਮੌਤ ਦਰ ਦੋਵੇਂ ਨੀਵੀਆਂ ਹੋਣ",
+          "ਮੌਤ ਦਰ ਘਟੇ ਪਰ ਜਨਮ ਦਰ ਉੱਚੀ ਰਹੇ",
+          "ਜਨਮ ਦਰ ਮੌਤ ਦਰ ਤੋਂ ਘਟ ਜਾਵੇ"
         ],
-        "explanation": "ਆਖ਼ਰੀ ਪੜਾਵਾਂ ਵਿੱਚ ਜਨਮ ਅਤੇ ਮੌਤ ਦਰ ਆਮ ਤੌਰ ਤੇ ਘੱਟ ਹੁੰਦੀਆਂ ਹਨ ਅਤੇ ਆਬਾਦੀ ਦਾ ਵਾਧਾ ਹੌਲਾ ਪੈ ਸਕਦਾ ਹੈ; ਹਰ ਦੇਸ਼ ਦਾ ਰਸਤਾ ਇੱਕੋ ਜਿਹਾ ਨਹੀਂ ਹੁੰਦਾ।"
+        "explanation": "ਚੰਗੀ ਸਿਹਤ ਸੇਵਾ ਅਤੇ ਖ਼ੁਰਾਕ ਨਾਲ ਪਹਿਲਾਂ ਮੌਤ ਦਰ ਘਟਦੀ ਹੈ। ਜਨਮ ਦਰ ਬਾਅਦ ਵਿੱਚ ਘਟਦੀ ਹੈ।"
       }
     }
   },
@@ -373,41 +367,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Natural increase is the difference between:",
+        "stem": "The natural increase of population is the difference between:",
         "options": [
-          "Population and land area",
+          "Men and women",
           "Births and deaths",
-          "Immigration and emigration",
-          "Urban and rural population"
+          "Villages and towns",
+          "Children and adults"
         ],
-        "explanation": "Natural increase is births minus deaths; migration is accounted for separately in total population change."
+        "explanation": "It does not include people who enter or leave the country."
       },
       "hi": {
-        "stem": "प्राकृतिक वृद्धि किनके बीच का अंतर है?",
+        "stem": "जनसंख्या की प्राकृतिक वृद्धि किनके बीच का अंतर है?",
         "options": [
-          "जनसंख्या और भूमि क्षेत्रफल",
+          "पुरुष और स्त्री",
           "जन्म और मृत्यु",
-          "आप्रवासन और उत्प्रवासन",
-          "नगरीय और ग्रामीण जनसंख्या"
+          "गाँव और नगर",
+          "बच्चे और वयस्क"
         ],
-        "explanation": "प्राकृतिक वृद्धि जन्मों में से मृत्यु घटाने पर मिलती है; कुल जनसंख्या परिवर्तन में प्रवास अलग से जुड़ता है।"
+        "explanation": "इसमें देश में आने या देश से जाने वाले लोग नहीं गिने जाते।"
       },
       "pa": {
-        "stem": "ਕੁਦਰਤੀ ਵਾਧਾ ਕਿਨ੍ਹਾਂ ਵਿਚਕਾਰਲਾ ਫ਼ਰਕ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਆਬਾਦੀ ਦਾ ਕੁਦਰਤੀ ਵਾਧਾ ਕਿਨ੍ਹਾਂ ਵਿਚਲਾ ਫ਼ਰਕ ਹੈ?",
         "options": [
-          "ਆਬਾਦੀ ਅਤੇ ਧਰਤੀ ਦਾ ਖੇਤਰਫਲ",
+          "ਮਰਦ ਅਤੇ ਔਰਤਾਂ",
           "ਜਨਮ ਅਤੇ ਮੌਤਾਂ",
-          "ਆਵਾਸਨ ਅਤੇ ਪ੍ਰਵਾਸਨ",
-          "ਸ਼ਹਿਰੀ ਅਤੇ ਪੇਂਡੂ ਆਬਾਦੀ"
+          "ਪਿੰਡ ਅਤੇ ਸ਼ਹਿਰ",
+          "ਬੱਚੇ ਅਤੇ ਬਾਲਗ"
         ],
-        "explanation": "ਕੁਦਰਤੀ ਵਾਧਾ ਜਨਮਾਂ ਵਿੱਚੋਂ ਮੌਤਾਂ ਘਟਾ ਕੇ ਮਿਲਦਾ ਹੈ; ਕੁੱਲ ਆਬਾਦੀ ਦੇ ਬਦਲਾਅ ਵਿੱਚ ਪਰਵਾਸ ਨੂੰ ਵੱਖਰੇ ਤੌਰ ਤੇ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਵਿੱਚ ਦੇਸ਼ ਵਿੱਚ ਆਉਣ ਜਾਂ ਦੇਸ਼ ਤੋਂ ਜਾਣ ਵਾਲੇ ਲੋਕ ਨਹੀਂ ਗਿਣੇ ਜਾਂਦੇ।"
       }
     }
   },
   {
     "id": "WGE-001-CP032-Q010",
     "cpId": "WGE-001-CP032",
-    "objective": "net-migration",
+    "objective": "immigration-term",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-POP-UN-DESA",
@@ -418,41 +412,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Net migration is generally calculated as:",
+        "stem": "Coming into a new country to live there is called:",
         "options": [
-          "Births minus deaths",
-          "Total population divided by area",
-          "Children minus older people",
-          "Immigrants minus emigrants"
+          "Emigration",
+          "Commuting",
+          "Deportation",
+          "Immigration"
         ],
-        "explanation": "Net migration compares people entering an area with people leaving it over a stated period."
+        "explanation": "Emigration means leaving one's own country to live elsewhere."
       },
       "hi": {
-        "stem": "शुद्ध प्रवास की गणना सामान्यतः कैसे की जाती है?",
+        "stem": "किसी नए देश में रहने के लिए आने को क्या कहते हैं?",
         "options": [
-          "जन्मों में से मृत्यु घटाकर",
-          "कुल जनसंख्या को क्षेत्रफल से भाग देकर",
-          "बच्चों में से वृद्धों को घटाकर",
-          "आप्रवासियों में से उत्प्रवासियों को घटाकर"
+          "उत्प्रवास",
+          "दैनिक आवागमन",
+          "निर्वासन",
+          "आप्रवास"
         ],
-        "explanation": "शुद्ध प्रवास किसी अवधि में क्षेत्र में आने वाले और वहाँ से जाने वाले लोगों की संख्या की तुलना करता है।"
+        "explanation": "उत्प्रवास का अर्थ अपना देश छोड़कर दूसरी जगह रहने जाना है।"
       },
       "pa": {
-        "stem": "ਸ਼ੁੱਧ ਪਰਵਾਸ ਦੀ ਗਿਣਤੀ ਆਮ ਤੌਰ ਤੇ ਕਿਵੇਂ ਕੀਤੀ ਜਾਂਦੀ ਹੈ?",
+        "stem": "ਕਿਸੇ ਨਵੇਂ ਦੇਸ਼ ਵਿੱਚ ਰਹਿਣ ਲਈ ਆਉਣ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਜਨਮਾਂ ਵਿੱਚੋਂ ਮੌਤਾਂ ਘਟਾ ਕੇ",
-          "ਕੁੱਲ ਆਬਾਦੀ ਨੂੰ ਖੇਤਰਫਲ ਨਾਲ ਭਾਗ ਦੇ ਕੇ",
-          "ਬੱਚਿਆਂ ਵਿੱਚੋਂ ਬਜ਼ੁਰਗਾਂ ਨੂੰ ਘਟਾ ਕੇ",
-          "ਆਉਣ ਵਾਲਿਆਂ ਵਿੱਚੋਂ ਜਾਣ ਵਾਲਿਆਂ ਨੂੰ ਘਟਾ ਕੇ"
+          "ਪਰਵਾਸ",
+          "ਰੋਜ਼ਾਨਾ ਆਉਣਾ-ਜਾਣਾ",
+          "ਦੇਸ਼-ਨਿਕਾਲਾ",
+          "ਆਵਾਸ"
         ],
-        "explanation": "ਸ਼ੁੱਧ ਪਰਵਾਸ ਕਿਸੇ ਸਮੇਂ ਦੌਰਾਨ ਖੇਤਰ ਵਿੱਚ ਆਉਣ ਅਤੇ ਉੱਥੋਂ ਜਾਣ ਵਾਲੇ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ ਦੀ ਤੁਲਨਾ ਕਰਦਾ ਹੈ।"
+        "explanation": "ਪਰਵਾਸ ਦਾ ਅਰਥ ਆਪਣਾ ਦੇਸ਼ ਛੱਡ ਕੇ ਕਿਤੇ ਹੋਰ ਰਹਿਣ ਜਾਣਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP032-Q011",
     "cpId": "WGE-001-CP032",
-    "objective": "mortality-transition-sequence",
+    "objective": "malthus-theory",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-POP-UN-DESA",
@@ -463,41 +457,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "In the demographic transition, which change commonly occurs before birth rates fall?",
+        "stem": "Who said that population grows faster than the food supply?",
         "options": [
-          "Migration stops",
-          "The population becomes evenly spread",
-          "Death rates decline",
-          "Birth rates disappear"
+          "Adam Smith",
+          "Charles Darwin",
+          "Thomas Malthus",
+          "Karl Marx"
         ],
-        "explanation": "Improvements in food, sanitation and health often reduce mortality before fertility and birth rates decline."
+        "explanation": "He said in 1798 that population grows geometrically (1, 2, 4, 8), but food only arithmetically (1, 2, 3, 4)."
       },
       "hi": {
-        "stem": "जनांकिकीय संक्रमण में जन्म-दर घटने से पहले सामान्यतः कौन-सा बदलाव होता है?",
+        "stem": "किसने कहा कि जनसंख्या खाद्य आपूर्ति से तेज़ बढ़ती है?",
         "options": [
-          "प्रवास रुक जाता है",
-          "जनसंख्या समान रूप से फैल जाती है",
-          "मृत्यु-दर घटती है",
-          "जन्म-दर समाप्त हो जाती है"
+          "एडम स्मिथ",
+          "चार्ल्स डार्विन",
+          "थॉमस माल्थस",
+          "कार्ल मार्क्स"
         ],
-        "explanation": "भोजन, स्वच्छता और स्वास्थ्य में सुधार से अक्सर प्रजनन और जन्म-दर घटने से पहले मृत्यु-दर कम होती है।"
+        "explanation": "उन्होंने 1798 में कहा कि जनसंख्या गुणोत्तर ढंग (1, 2, 4, 8) से बढ़ती है, पर भोजन केवल अंकगणितीय ढंग (1, 2, 3, 4) से।"
       },
       "pa": {
-        "stem": "ਜਨਸੰਖਿਆਈ ਤਬਦੀਲੀ ਵਿੱਚ ਜਨਮ ਦਰ ਘਟਣ ਤੋਂ ਪਹਿਲਾਂ ਆਮ ਤੌਰ ਤੇ ਕਿਹੜਾ ਬਦਲਾਅ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਕਿਸ ਨੇ ਕਿਹਾ ਕਿ ਆਬਾਦੀ ਅਨਾਜ ਨਾਲੋਂ ਤੇਜ਼ ਵਧਦੀ ਹੈ?",
         "options": [
-          "ਪਰਵਾਸ ਰੁਕ ਜਾਂਦਾ ਹੈ",
-          "ਆਬਾਦੀ ਹਰ ਥਾਂ ਬਰਾਬਰ ਫੈਲ ਜਾਂਦੀ ਹੈ",
-          "ਮੌਤ ਦਰ ਘਟਦੀ ਹੈ",
-          "ਜਨਮ ਦਰ ਖ਼ਤਮ ਹੋ ਜਾਂਦੀ ਹੈ"
+          "ਐਡਮ ਸਮਿਥ",
+          "ਚਾਰਲਸ ਡਾਰਵਿਨ",
+          "ਥਾਮਸ ਮਾਲਥਸ",
+          "ਕਾਰਲ ਮਾਰਕਸ"
         ],
-        "explanation": "ਭੋਜਨ, ਸਫ਼ਾਈ ਅਤੇ ਸਿਹਤ ਵਿੱਚ ਸੁਧਾਰ ਨਾਲ ਅਕਸਰ ਜਣਨ ਅਤੇ ਜਨਮ ਦਰ ਘਟਣ ਤੋਂ ਪਹਿਲਾਂ ਮੌਤ ਦਰ ਘਟਦੀ ਹੈ।"
+        "explanation": "ਉਹਨਾਂ ਨੇ 1798 ਵਿੱਚ ਕਿਹਾ ਕਿ ਆਬਾਦੀ ਗੁਣਾ ਹੋ ਕੇ (1, 2, 4, 8) ਵਧਦੀ ਹੈ, ਪਰ ਅਨਾਜ ਸਿਰਫ਼ ਜੋੜ ਨਾਲ (1, 2, 3, 4)।"
       }
     }
   },
   {
     "id": "WGE-001-CP032-Q012",
     "cpId": "WGE-001-CP032",
-    "objective": "forced-migration",
+    "objective": "refugee-term",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-POP-UN-DESA",
@@ -508,41 +502,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A family leaving its home because of armed conflict is an example of:",
+        "stem": "A person who is forced to leave their country because of war or persecution is called a:",
         "options": [
-          "Forced migration",
-          "Seasonal commuting",
-          "Voluntary retirement migration",
-          "Natural increase"
+          "Refugee",
+          "Tourist",
+          "Commuter",
+          "Nomad"
         ],
-        "explanation": "Armed conflict can compel people to leave, making the movement forced rather than a freely chosen move."
+        "explanation": "The United Nations agency that helps such people is the UNHCR."
       },
       "hi": {
-        "stem": "सशस्त्र संघर्ष के कारण घर छोड़ने वाला परिवार किसका उदाहरण है?",
+        "stem": "युद्ध या उत्पीड़न के कारण अपना देश छोड़ने को विवश व्यक्ति को क्या कहते हैं?",
         "options": [
-          "बलपूर्वक प्रवास",
-          "मौसमी आवागमन",
-          "स्वैच्छिक सेवानिवृत्ति प्रवास",
-          "प्राकृतिक वृद्धि"
+          "शरणार्थी",
+          "पर्यटक",
+          "दैनिक यात्री",
+          "खानाबदोश"
         ],
-        "explanation": "सशस्त्र संघर्ष लोगों को घर छोड़ने के लिए बाध्य कर सकता है; ऐसा जाना स्वैच्छिक चयन नहीं होता।"
+        "explanation": "ऐसे लोगों की सहायता करने वाली संयुक्त राष्ट्र संस्था यूएनएचसीआर है।"
       },
       "pa": {
-        "stem": "ਹਥਿਆਰਬੰਦ ਟਕਰਾਅ ਕਾਰਨ ਘਰ ਛੱਡਣ ਵਾਲਾ ਪਰਿਵਾਰ ਕਿਸ ਦੀ ਮਿਸਾਲ ਹੈ?",
+        "stem": "ਜੰਗ ਜਾਂ ਜ਼ੁਲਮ ਕਾਰਨ ਆਪਣਾ ਦੇਸ਼ ਛੱਡਣ ਲਈ ਮਜਬੂਰ ਵਿਅਕਤੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਮਜਬੂਰੀ ਵਾਲਾ ਪਰਵਾਸ",
-          "ਮੌਸਮੀ ਆਉਣਾ-ਜਾਣਾ",
-          "ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਰਿਟਾਇਰਮੈਂਟ ਪਰਵਾਸ",
-          "ਕੁਦਰਤੀ ਵਾਧਾ"
+          "ਸ਼ਰਨਾਰਥੀ",
+          "ਸੈਲਾਨੀ",
+          "ਰੋਜ਼ਾਨਾ ਮੁਸਾਫ਼ਰ",
+          "ਟੱਪਰੀਵਾਸ"
         ],
-        "explanation": "ਹਥਿਆਰਬੰਦ ਟਕਰਾਅ ਲੋਕਾਂ ਨੂੰ ਘਰ ਛੱਡਣ ਲਈ ਮਜਬੂਰ ਕਰ ਸਕਦਾ ਹੈ; ਇਹ ਜਾਣਾ ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਕੀਤਾ ਗਿਆ ਕਦਮ ਨਹੀਂ ਹੁੰਦਾ।"
+        "explanation": "ਅਜਿਹੇ ਲੋਕਾਂ ਦੀ ਮਦਦ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦੀ ਸ਼ਰਨਾਰਥੀ ਏਜੰਸੀ ਕਰਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP032-Q013",
     "cpId": "WGE-001-CP032",
-    "objective": "age-dependency-ratio",
+    "objective": "population-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-POP-UN-DESA",
@@ -553,34 +547,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "A high share of dependants relative to working-age people usually means:",
+        "stem": "Consider the following statements:\nI. India passed China in population in 2023.\nII. The population of China is now falling.\nIII. Europe has more people than Africa.\nHow many of the above statements are correct?",
         "options": [
-          "No population ageing",
-          "Net migration must be positive",
-          "Greater support needs per working-age person",
-          "Higher arithmetic density by definition"
+          "Only one",
+          "All three",
+          "Only two",
+          "None"
         ],
-        "explanation": "A high dependency ratio means relatively more children and/or older people for each working-age person; it does not itself measure density or migration."
+        "explanation": "Statement III is wrong. Africa has about twice as many people as Europe."
       },
       "hi": {
-        "stem": "कामकाजी आयु के लोगों की तुलना में आश्रितों का बड़ा हिस्सा सामान्यतः क्या दर्शाता है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. 2023 में भारत जनसंख्या में चीन से आगे निकल गया।\nII. चीन की जनसंख्या अब घट रही है।\nIII. यूरोप में अफ्रीका से अधिक लोग हैं।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "जनसंख्या का वृद्ध न होना",
-          "शुद्ध प्रवास का अनिवार्य रूप से धनात्मक होना",
-          "प्रत्येक कामकाजी व्यक्ति पर अधिक सहारा देने की ज़िम्मेदारी",
-          "परिभाषा के अनुसार अधिक अंकगणितीय घनत्व"
+          "केवल एक",
+          "तीनों",
+          "केवल दो",
+          "कोई नहीं"
         ],
-        "explanation": "उच्च निर्भरता अनुपात का अर्थ है कि प्रत्येक कामकाजी व्यक्ति की तुलना में बच्चे और/या वृद्ध अधिक हैं; यह स्वयं घनत्व या प्रवास नहीं मापता।"
+        "explanation": "कथन III गलत है। अफ्रीका में यूरोप से लगभग दोगुने लोग हैं।"
       },
       "pa": {
-        "stem": "ਕੰਮਕਾਜੀ ਉਮਰ ਦੇ ਲੋਕਾਂ ਦੇ ਮੁਕਾਬਲੇ ਆਸ਼੍ਰਿਤ ਲੋਕਾਂ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਆਮ ਤੌਰ ਤੇ ਕੀ ਦਰਸਾਉਂਦਾ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. 2023 ਵਿੱਚ ਭਾਰਤ ਆਬਾਦੀ ਵਿੱਚ ਚੀਨ ਤੋਂ ਅੱਗੇ ਲੰਘ ਗਿਆ।\nII. ਚੀਨ ਦੀ ਆਬਾਦੀ ਹੁਣ ਘਟ ਰਹੀ ਹੈ।\nIII. ਯੂਰਪ ਵਿੱਚ ਅਫ਼ਰੀਕਾ ਤੋਂ ਵੱਧ ਲੋਕ ਹਨ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਆਬਾਦੀ ਦਾ ਬੁੱਢੀ ਨਾ ਹੋਣਾ",
-          "ਸ਼ੁੱਧ ਪਰਵਾਸ ਦਾ ਲਾਜ਼ਮੀ ਤੌਰ ਤੇ ਧਨਾਤਮਕ ਹੋਣਾ",
-          "ਹਰ ਕੰਮਕਾਜੀ ਵਿਅਕਤੀ ਉੱਤੇ ਸਹਾਰੇ ਦੀ ਵੱਧ ਜ਼ਿੰਮੇਵਾਰੀ",
-          "ਪਰਿਭਾਸ਼ਾ ਅਨੁਸਾਰ ਵੱਧ ਅੰਕਗਣਿਤੀ ਘਣਤਾ"
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਉੱਚ ਨਿਰਭਰਤਾ ਅਨੁਪਾਤ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਹਰ ਕੰਮਕਾਜੀ ਵਿਅਕਤੀ ਦੇ ਮੁਕਾਬਲੇ ਬੱਚੇ ਅਤੇ/ਜਾਂ ਬਜ਼ੁਰਗ ਵੱਧ ਹਨ; ਇਹ ਆਪਣੇ ਆਪ ਘਣਤਾ ਜਾਂ ਪਰਵਾਸ ਨਹੀਂ ਮਾਪਦਾ।"
+        "explanation": "ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਯੂਰਪ ਨਾਲੋਂ ਲਗਭਗ ਦੁੱਗਣੇ ਲੋਕ ਹਨ।"
       }
     }
   }

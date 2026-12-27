@@ -2,52 +2,49 @@
   {
     "id": "WGE-001-CP035-Q001",
     "cpId": "WGE-001-CP035",
-    "objective": "reserves-resources-distinction",
+    "objective": "largest-copper-miner",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-RES-USGS-MCS",
-      "WGE-RES-USGS-DATA",
-      "WGE-RES-IEA-ENERGY",
-      "WGE-REG-UN-MAPS"
+      "DATAHUB-USGS-MCS-2026"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "In mineral reporting, which term usually refers to the part of a resource that can be economically extracted under stated conditions?",
+        "stem": "Which country mines the most copper in the world?",
         "options": [
-          "Reserves",
-          "Ore grade",
-          "Overburden",
-          "Gangue"
+          "Chile",
+          "India",
+          "France",
+          "Egypt"
         ],
-        "explanation": "Reserves are the economically recoverable part of a resource under specified technical and economic conditions; estimates can change."
+        "explanation": "Most of its mines, such as Escondida, are in the Atacama Desert."
       },
       "hi": {
-        "stem": "खनिज विवरण में किस शब्द का अर्थ निर्दिष्ट परिस्थितियों में आर्थिक रूप से निकाले जा सकने वाले संसाधन का भाग है?",
+        "stem": "विश्व में सबसे अधिक ताँबा किस देश की खानों से निकलता है?",
         "options": [
-          "भंडार",
-          "अयस्क की मात्रा",
-          "ऊपरी मिट्टी",
-          "अपशिष्ट खनिज"
+          "चिली",
+          "भारत",
+          "फ्रांस",
+          "मिस्र"
         ],
-        "explanation": "भंडार किसी संसाधन का वह भाग है जिसे बताई गई तकनीकी और आर्थिक परिस्थितियों में लाभकारी ढंग से निकाला जा सकता है; अनुमान बदल सकते हैं।"
+        "explanation": "एस्कोंडिडा जैसी इसकी अधिकांश खानें अटाकामा मरुस्थल में हैं।"
       },
       "pa": {
-        "stem": "ਖਣਿਜ ਰਿਪੋਰਟਿੰਗ ਵਿੱਚ ਕਿਹੜਾ ਸ਼ਬਦ ਉਹ ਹਿੱਸਾ ਦੱਸਦਾ ਹੈ ਜਿਸ ਨੂੰ ਦਿੱਤੀਆਂ ਹਾਲਤਾਂ ਵਿੱਚ ਆਰਥਿਕ ਤੌਰ ਤੇ ਕੱਢਿਆ ਜਾ ਸਕੇ?",
+        "stem": "ਦੁਨੀਆ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਤਾਂਬਾ ਕਿਹੜੇ ਦੇਸ਼ ਦੀਆਂ ਖਾਣਾਂ ਵਿੱਚੋਂ ਨਿਕਲਦਾ ਹੈ?",
         "options": [
-          "ਭੰਡਾਰ",
-          "ਕੱਚੀ ਧਾਤ ਵਿੱਚ ਲਾਭਕਾਰੀ ਧਾਤ ਦੀ ਮਾਤਰਾ",
-          "ਉੱਪਰਲੀ ਮਿੱਟੀ",
-          "ਬੇਕਾਰ ਖਣਿਜ"
+          "ਚਿਲੀ",
+          "ਭਾਰਤ",
+          "ਫ਼ਰਾਂਸ",
+          "ਮਿਸਰ"
         ],
-        "explanation": "ਭੰਡਾਰ ਕਿਸੇ ਸਰੋਤ ਦਾ ਉਹ ਹਿੱਸਾ ਹੁੰਦਾ ਹੈ ਜਿਸ ਨੂੰ ਦਿੱਤੀਆਂ ਤਕਨੀਕੀ ਅਤੇ ਆਰਥਿਕ ਹਾਲਤਾਂ ਵਿੱਚ ਲਾਭ ਨਾਲ ਕੱਢਿਆ ਜਾ ਸਕੇ; ਅੰਦਾਜ਼ੇ ਬਦਲ ਸਕਦੇ ਹਨ।"
+        "explanation": "ਐਸਕੋਂਡੀਡਾ ਵਰਗੀਆਂ ਇਸ ਦੀਆਂ ਬਹੁਤੀਆਂ ਖਾਣਾਂ ਅਟਾਕਾਮਾ ਮਾਰੂਥਲ ਵਿੱਚ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP035-Q002",
     "cpId": "WGE-001-CP035",
-    "objective": "bauxite-aluminium-ore",
+    "objective": "persian-gulf-resource",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-RES-USGS-MCS",
@@ -58,79 +55,76 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Bauxite is the principal ore used to produce which metal?",
+        "stem": "The countries around the Persian Gulf are richest in which resource?",
         "options": [
+          "Coal",
+          "Petroleum",
           "Copper",
-          "Aluminium",
-          "Iron",
-          "Nickel"
+          "Forests"
         ],
-        "explanation": "Bauxite is the main ore from which alumina is produced before aluminium is smelted."
+        "explanation": "Saudi Arabia, Iran, Iraq, Kuwait and the UAE have some of the largest oil reserves in the world."
       },
       "hi": {
-        "stem": "बॉक्साइट किस धातु के उत्पादन का प्रमुख अयस्क है?",
+        "stem": "फ़ारस की खाड़ी के आसपास के देश किस संसाधन में सबसे समृद्ध हैं?",
         "options": [
+          "कोयला",
+          "पेट्रोलियम",
           "ताँबा",
-          "एल्युमिनियम",
-          "लोहा",
-          "निकल"
+          "वन"
         ],
-        "explanation": "बॉक्साइट से पहले एल्युमिना बनाया जाता है और फिर उससे एल्युमिनियम गलाकर प्राप्त किया जाता है।"
+        "explanation": "सऊदी अरब, ईरान, इराक, कुवैत और संयुक्त अरब अमीरात में विश्व के सबसे बड़े तेल भंडारों में से कुछ हैं।"
       },
       "pa": {
-        "stem": "ਬਾਕਸਾਈਟ ਕਿਹੜੀ ਧਾਤ ਬਣਾਉਣ ਲਈ ਮੁੱਖ ਕੱਚੀ ਧਾਤ ਹੈ?",
+        "stem": "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਦੁਆਲੇ ਦੇ ਦੇਸ਼ ਕਿਹੜੇ ਸੋਮੇ ਪੱਖੋਂ ਸਭ ਤੋਂ ਅਮੀਰ ਹਨ?",
         "options": [
+          "ਕੋਲਾ",
+          "ਪੈਟਰੋਲੀਅਮ",
           "ਤਾਂਬਾ",
-          "ਐਲੂਮੀਨੀਅਮ",
-          "ਲੋਹਾ",
-          "ਨਿੱਕਲ"
+          "ਜੰਗਲ"
         ],
-        "explanation": "ਬਾਕਸਾਈਟ ਤੋਂ ਪਹਿਲਾਂ ਐਲੂਮੀਨਾ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਫਿਰ ਇਸ ਨੂੰ ਗਲਾ ਕੇ ਐਲੂਮੀਨੀਅਮ ਤਿਆਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਸਾਊਦੀ ਅਰਬ, ਈਰਾਨ, ਇਰਾਕ, ਕੁਵੈਤ ਅਤੇ ਸੰਯੁਕਤ ਅਰਬ ਅਮੀਰਾਤ ਵਿੱਚ ਦੁਨੀਆ ਦੇ ਕੁਝ ਸਭ ਤੋਂ ਵੱਡੇ ਤੇਲ ਭੰਡਾਰ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP035-Q003",
     "cpId": "WGE-001-CP035",
-    "objective": "pilbara-iron-ore",
+    "objective": "largest-iron-ore-producer",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-RES-USGS-MCS",
-      "WGE-RES-USGS-DATA",
-      "WGE-RES-IEA-ENERGY",
-      "WGE-REG-UN-MAPS"
+      "DATAHUB-USGS-MCS-2026"
     ],
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "The Pilbara, a major iron-ore region, is located in which country?",
+        "stem": "Which country is the largest producer of iron ore in the world?",
         "options": [
-          "Brazil",
-          "South Africa",
+          "Japan",
+          "Germany",
           "Australia",
-          "Canada"
+          "Nigeria"
         ],
-        "explanation": "The Pilbara lies in Western Australia. It is one of the world’s major iron-ore mining regions, with large mines linked to export ports. Therefore, the correct country is Australia."
+        "explanation": "Most of it comes from the Pilbara region in the west of the country."
       },
       "hi": {
-        "stem": "प्रमुख लौह-अयस्क क्षेत्र पिलबरा किस देश में स्थित है?",
+        "stem": "विश्व में लौह अयस्क का सबसे बड़ा उत्पादक देश कौन-सा है?",
         "options": [
-          "ब्राज़ील",
-          "दक्षिण अफ्रीका",
+          "जापान",
+          "जर्मनी",
           "ऑस्ट्रेलिया",
-          "कनाडा"
+          "नाइजीरिया"
         ],
-        "explanation": "पिलबरा पश्चिमी ऑस्ट्रेलिया में स्थित है। यह विश्व के प्रमुख लौह-अयस्क खनन क्षेत्रों में से एक है और बड़े खदान क्षेत्रों का निर्यात बंदरगाहों से संपर्क है। इसलिए सही देश ऑस्ट्रेलिया है।"
+        "explanation": "इसका अधिकांश भाग देश के पश्चिम में पिलबारा क्षेत्र से आता है।"
       },
       "pa": {
-        "stem": "ਲੋਹੇ ਦੀ ਕੱਚੀ ਧਾਤ ਲਈ ਪ੍ਰਸਿੱਧ ਪਿਲਬਰਾ ਖੇਤਰ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਕੱਚਾ ਲੋਹਾ ਕਿਹੜਾ ਦੇਸ਼ ਪੈਦਾ ਕਰਦਾ ਹੈ?",
         "options": [
-          "ਬ੍ਰਾਜ਼ੀਲ",
-          "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
-          "ਆਸਟ੍ਰੇਲੀਆ",
-          "ਕੈਨੇਡਾ"
+          "ਜਪਾਨ",
+          "ਜਰਮਨੀ",
+          "ਆਸਟਰੇਲੀਆ",
+          "ਨਾਈਜੀਰੀਆ"
         ],
-        "explanation": "ਪਿਲਬਰਾ ਪੱਛਮੀ ਆਸਟ੍ਰੇਲੀਆ ਵਿੱਚ ਸਥਿਤ ਹੈ। ਇਹ ਦੁਨੀਆ ਦੇ ਮੁੱਖ ਲੋਹ ਅਯਸਕ ਖਦਾਨੀ ਖੇਤਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ ਅਤੇ ਵੱਡੀਆਂ ਖਦਾਨਾਂ ਨਿਰਯਾਤ ਬੰਦਰਗਾਹਾਂ ਨਾਲ ਜੁੜੀਆਂ ਹਨ। ਇਸ ਲਈ ਸਹੀ ਦੇਸ਼ ਆਸਟ੍ਰੇਲੀਆ ਹੈ।"
+        "explanation": "ਇਸ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਦੇਸ਼ ਦੇ ਪੱਛਮ ਵਿੱਚ ਪਿਲਬਾਰਾ ਖੇਤਰ ਤੋਂ ਆਉਂਦਾ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -138,7 +132,7 @@
   {
     "id": "WGE-001-CP035-Q004",
     "cpId": "WGE-001-CP035",
-    "objective": "copper-andes-chile",
+    "objective": "kimberley-diamonds",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-RES-USGS-MCS",
@@ -149,34 +143,34 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "The Andes are especially important for the mining of which metal in Chile?",
+        "stem": "Kimberley in South Africa is famous for the mining of:",
         "options": [
-          "Bauxite",
-          "Tin",
-          "Nickel",
-          "Copper"
+          "Coal",
+          "Petroleum",
+          "Salt",
+          "Diamonds"
         ],
-        "explanation": "Chile’s Andes contain major copper deposits and some of the world’s best-known copper-mining districts. The mountain belt is therefore especially associated with copper mining in Chile."
+        "explanation": "Its old mine, called the 'Big Hole', is one of the largest pits dug by hand."
       },
       "hi": {
-        "stem": "चिली के एंडीज़ क्षेत्र में किस धातु का खनन विशेष रूप से महत्वपूर्ण है?",
+        "stem": "दक्षिण अफ्रीका का किम्बरली किसके खनन के लिए प्रसिद्ध है?",
         "options": [
-          "बॉक्साइट",
-          "टिन",
-          "निकल",
-          "ताँबा"
+          "कोयला",
+          "पेट्रोलियम",
+          "नमक",
+          "हीरा"
         ],
-        "explanation": "चिली के एंडीज़ में बड़े ताँबा भंडार और विश्व के प्रसिद्ध ताँबा-खनन क्षेत्र पाए जाते हैं। इसलिए चिली में एंडीज़ पर्वतीय पट्टी विशेष रूप से ताँबे के खनन से जुड़ी है।"
+        "explanation": "इसकी पुरानी खान 'बिग होल' हाथ से खोदे गए सबसे बड़े गड्ढों में से एक है।"
       },
       "pa": {
-        "stem": "ਚਿਲੀ ਦੇ ਐਂਡੀਜ਼ ਖੇਤਰ ਵਿੱਚ ਕਿਹੜੀ ਧਾਤ ਦੀ ਖਣਨ ਖ਼ਾਸ ਤੌਰ ਤੇ ਮਹੱਤਵਪੂਰਨ ਹੈ?",
+        "stem": "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਦਾ ਕਿੰਬਰਲੀ ਕਿਸ ਦੀਆਂ ਖਾਣਾਂ ਲਈ ਮਸ਼ਹੂਰ ਹੈ?",
         "options": [
-          "ਬਾਕਸਾਈਟ",
-          "ਟਿਨ",
-          "ਨਿੱਕਲ",
-          "ਤਾਂਬਾ"
+          "ਕੋਲਾ",
+          "ਪੈਟਰੋਲੀਅਮ",
+          "ਲੂਣ",
+          "ਹੀਰਾ"
         ],
-        "explanation": "ਚਿਲੀ ਦੇ ਐਂਡੀਜ਼ ਵਿੱਚ ਵੱਡੇ ਤਾਂਬੇ ਦੇ ਭੰਡਾਰ ਅਤੇ ਦੁਨੀਆ ਦੇ ਪ੍ਰਸਿੱਧ ਤਾਂਬਾ-ਖਦਾਨੀ ਖੇਤਰ ਮਿਲਦੇ ਹਨ। ਇਸ ਲਈ ਚਿਲੀ ਵਿੱਚ ਐਂਡੀਜ਼ ਪਹਾੜੀ ਪੱਟੀ ਖਾਸ ਤੌਰ ਉੱਤੇ ਤਾਂਬੇ ਦੀ ਖਦਾਨੀ ਨਾਲ ਜੁੜੀ ਹੈ।"
+        "explanation": "ਇਸ ਦੀ ਪੁਰਾਣੀ ਖਾਣ 'ਬਿਗ ਹੋਲ' ਹੱਥਾਂ ਨਾਲ ਪੁੱਟੇ ਸਭ ਤੋਂ ਵੱਡੇ ਟੋਇਆਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -184,7 +178,7 @@
   {
     "id": "WGE-001-CP035-Q005",
     "cpId": "WGE-001-CP035",
-    "objective": "petroleum-persian-gulf-region",
+    "objective": "opec-founding-city",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-RES-USGS-MCS",
@@ -195,86 +189,83 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which region has long been a major concentration of petroleum fields and export terminals?",
+        "stem": "In which city was OPEC, the group of oil-exporting countries, founded in 1960?",
         "options": [
-          "Persian Gulf region",
-          "Baltic Shield",
-          "Amazon Basin",
-          "Great Lakes region"
+          "Baghdad",
+          "Riyadh",
+          "Tehran",
+          "Dubai"
         ],
-        "explanation": "Petroleum fields and export infrastructure are concentrated around parts of the Persian Gulf, though production varies over time."
+        "explanation": "The five founders were Iran, Iraq, Kuwait, Saudi Arabia and Venezuela."
       },
       "hi": {
-        "stem": "कौन-सा क्षेत्र लंबे समय से पेट्रोलियम क्षेत्रों और निर्यात टर्मिनलों का प्रमुख केंद्र रहा है?",
+        "stem": "तेल निर्यातक देशों का संगठन ओपेक 1960 में किस शहर में बना?",
         "options": [
-          "फारस की खाड़ी का क्षेत्र",
-          "बाल्टिक शील्ड",
-          "अमेज़न बेसिन",
-          "ग्रेट लेक्स क्षेत्र"
+          "बगदाद",
+          "रियाद",
+          "तेहरान",
+          "दुबई"
         ],
-        "explanation": "फारस की खाड़ी के आसपास के कुछ भागों में तेल क्षेत्र और निर्यात ढाँचा केंद्रित हैं, हालांकि उत्पादन समय के साथ बदलता है।"
+        "explanation": "इसके पाँच संस्थापक ईरान, इराक, कुवैत, सऊदी अरब और वेनेज़ुएला थे।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਖੇਤਰ ਲੰਮੇ ਸਮੇਂ ਤੋਂ ਪੈਟਰੋਲੀਅਮ ਖੇਤਰਾਂ ਅਤੇ ਨਿਰਯਾਤ ਟਰਮੀਨਲਾਂ ਦਾ ਵੱਡਾ ਕੇਂਦਰ ਰਿਹਾ ਹੈ?",
+        "stem": "ਤੇਲ ਬਰਾਮਦ ਕਰਨ ਵਾਲੇ ਦੇਸ਼ਾਂ ਦਾ ਸੰਗਠਨ ਓਪੇਕ 1960 ਵਿੱਚ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਬਣਿਆ?",
         "options": [
-          "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਦਾ ਖੇਤਰ",
-          "ਬਾਲਟਿਕ ਸ਼ੀਲਡ",
-          "ਐਮਾਜ਼ਨ ਬੇਸਿਨ",
-          "ਗ੍ਰੇਟ ਲੇਕਸ ਖੇਤਰ"
+          "ਬਗ਼ਦਾਦ",
+          "ਰਿਆਧ",
+          "ਤਹਿਰਾਨ",
+          "ਦੁਬਈ"
         ],
-        "explanation": "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਕੁਝ ਹਿੱਸਿਆਂ ਵਿੱਚ ਤੇਲ ਖੇਤਰ ਅਤੇ ਨਿਰਯਾਤ ਢਾਂਚਾ ਕੇਂਦਰਿਤ ਹਨ, ਹਾਲਾਂਕਿ ਉਤਪਾਦਨ ਸਮੇਂ ਨਾਲ ਬਦਲਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਦੇ ਪੰਜ ਮੋਢੀ ਈਰਾਨ, ਇਰਾਕ, ਕੁਵੈਤ, ਸਾਊਦੀ ਅਰਬ ਅਤੇ ਵੈਨੇਜ਼ੁਏਲਾ ਸਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP035-Q006",
     "cpId": "WGE-001-CP035",
-    "objective": "iron-ore-carajas",
+    "objective": "largest-cobalt-producer",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-RES-USGS-MCS",
-      "WGE-RES-USGS-DATA",
-      "WGE-RES-IEA-ENERGY",
-      "WGE-REG-UN-MAPS"
+      "DATAHUB-USGS-MCS-2026"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "The Carajás mineral province, known for iron ore, lies in which country?",
+        "stem": "Which country produces about three-fourths of the world's cobalt, a metal used in batteries?",
         "options": [
-          "Peru",
           "Brazil",
-          "Argentina",
-          "Mexico"
+          "DR Congo",
+          "Canada",
+          "Indonesia"
         ],
-        "explanation": "The Carajás mineral province is in northern Brazil and includes extensive iron-ore deposits."
+        "explanation": "Most of it is mined in the south of the country along with copper."
       },
       "hi": {
-        "stem": "लौह-अयस्क के लिए प्रसिद्ध काराजास खनिज क्षेत्र किस देश में है?",
+        "stem": "बैटरियों में काम आने वाली धातु कोबाल्ट का लगभग तीन-चौथाई भाग कौन-सा देश पैदा करता है?",
         "options": [
-          "पेरू",
           "ब्राज़ील",
-          "अर्जेंटीना",
-          "मेक्सिको"
+          "कांगो लोकतांत्रिक गणराज्य",
+          "कनाडा",
+          "इंडोनेशिया"
         ],
-        "explanation": "काराजास खनिज क्षेत्र उत्तरी ब्राज़ील में है और वहाँ बड़े लौह-अयस्क भंडार हैं।"
+        "explanation": "इसका अधिकांश भाग देश के दक्षिण में ताँबे के साथ निकलता है।"
       },
       "pa": {
-        "stem": "ਲੋਹੇ ਦੀ ਕੱਚੀ ਧਾਤ ਲਈ ਪ੍ਰਸਿੱਧ ਕਾਰਾਜਾਸ ਖਣਿਜ ਖੇਤਰ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+        "stem": "ਬੈਟਰੀਆਂ ਵਿੱਚ ਵਰਤੀ ਜਾਂਦੀ ਧਾਤ ਕੋਬਾਲਟ ਦਾ ਲਗਭਗ ਤਿੰਨ-ਚੌਥਾਈ ਹਿੱਸਾ ਕਿਹੜਾ ਦੇਸ਼ ਪੈਦਾ ਕਰਦਾ ਹੈ?",
         "options": [
-          "ਪੇਰੂ",
           "ਬ੍ਰਾਜ਼ੀਲ",
-          "ਅਰਜਨਟੀਨਾ",
-          "ਮੈਕਸੀਕੋ"
+          "ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ",
+          "ਕੈਨੇਡਾ",
+          "ਇੰਡੋਨੇਸ਼ੀਆ"
         ],
-        "explanation": "ਕਾਰਾਜਾਸ ਖਣਿਜ ਖੇਤਰ ਉੱਤਰੀ ਬ੍ਰਾਜ਼ੀਲ ਵਿੱਚ ਹੈ ਅਤੇ ਉੱਥੇ ਲੋਹੇ ਦੀ ਕੱਚੀ ਧਾਤ ਦੇ ਵੱਡੇ ਭੰਡਾਰ ਹਨ।"
+        "explanation": "ਇਸ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਦੇਸ਼ ਦੇ ਦੱਖਣ ਵਿੱਚ ਤਾਂਬੇ ਦੇ ਨਾਲ ਨਿਕਲਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP035-Q007",
     "cpId": "WGE-001-CP035",
-    "objective": "geothermal-volcanic-belt",
+    "objective": "iceland-geothermal",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-RES-USGS-MCS",
@@ -285,41 +276,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Geothermal energy is most directly associated with regions where:",
+        "stem": "Which country heats most of its homes with geothermal energy?",
         "options": [
-          "Coal seams lie near the surface",
-          "Strong tides occur",
-          "Heat from the Earth's interior is accessible",
-          "Steady trade winds blow"
+          "Bangladesh",
+          "Egypt",
+          "Iceland",
+          "Cuba"
         ],
-        "explanation": "Geothermal power uses heat from within the Earth, often in volcanically or tectonically active regions."
+        "explanation": "Hot rocks and water lie close to the surface there because it stands on a plate boundary."
       },
       "hi": {
-        "stem": "भूतापीय ऊर्जा का सबसे सीधा संबंध उन क्षेत्रों से है जहाँ:",
+        "stem": "कौन-सा देश अपने अधिकांश घरों को भूतापीय ऊर्जा से गर्म रखता है?",
         "options": [
-          "कोयले की परतें सतह के पास हों",
-          "ज्वार बहुत तेज हों",
-          "पृथ्वी के भीतर की ऊष्मा उपलब्ध हो",
-          "नियमित व्यापारिक पवनें चलें"
+          "बांग्लादेश",
+          "मिस्र",
+          "आइसलैंड",
+          "क्यूबा"
         ],
-        "explanation": "भूतापीय ऊर्जा पृथ्वी के भीतर की ऊष्मा का उपयोग करती है और अक्सर ज्वालामुखीय या विवर्तनिक सक्रिय क्षेत्रों में उपलब्ध होती है।"
+        "explanation": "प्लेट सीमा पर होने के कारण वहाँ गर्म चट्टानें और जल सतह के पास हैं।"
       },
       "pa": {
-        "stem": "ਭੂ-ਤਾਪੀ ਊਰਜਾ ਦਾ ਸਭ ਤੋਂ ਸਿੱਧਾ ਸੰਬੰਧ ਉਹਨਾਂ ਖੇਤਰਾਂ ਨਾਲ ਹੈ ਜਿੱਥੇ:",
+        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਆਪਣੇ ਬਹੁਤੇ ਘਰਾਂ ਨੂੰ ਧਰਤੀ ਹੇਠਲੀ ਗਰਮੀ ਨਾਲ ਨਿੱਘਾ ਰੱਖਦਾ ਹੈ?",
         "options": [
-          "ਕੋਲੇ ਦੀਆਂ ਪਰਤਾਂ ਸਤ੍ਹਾ ਨੇੜੇ ਹੋਣ",
-          "ਜਵਾਰ ਬਹੁਤ ਤੇਜ਼ ਹੋਣ",
-          "ਧਰਤੀ ਦੇ ਅੰਦਰਲੀ ਗਰਮੀ ਮਿਲ ਸਕੇ",
-          "ਨਿਯਮਤ ਵਪਾਰਕ ਹਵਾਵਾਂ ਚੱਲਣ"
+          "ਬੰਗਲਾਦੇਸ਼",
+          "ਮਿਸਰ",
+          "ਆਈਸਲੈਂਡ",
+          "ਕਿਊਬਾ"
         ],
-        "explanation": "ਭੂ-ਤਾਪੀ ਊਰਜਾ ਧਰਤੀ ਦੇ ਅੰਦਰਲੀ ਗਰਮੀ ਵਰਤਦੀ ਹੈ ਅਤੇ ਅਕਸਰ ਜਵਾਲਾਮੁਖੀ ਜਾਂ ਭੂ-ਗਰਭੀ ਸਰਗਰਮ ਖੇਤਰਾਂ ਵਿੱਚ ਮਿਲਦੀ ਹੈ।"
+        "explanation": "ਪਲੇਟਾਂ ਦੀ ਹੱਦ ਉੱਤੇ ਹੋਣ ਕਾਰਨ ਉੱਥੇ ਗਰਮ ਚੱਟਾਨਾਂ ਅਤੇ ਪਾਣੀ ਸਤਹ ਦੇ ਨੇੜੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP035-Q008",
     "cpId": "WGE-001-CP035",
-    "objective": "solar-energy-high-insolation",
+    "objective": "lithium-triangle",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-RES-USGS-MCS",
@@ -330,131 +321,125 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which location is generally favourable for large solar-power installations?",
+        "stem": "The 'Lithium Triangle' of South America lies in which three countries?",
         "options": [
-          "A persistently foggy, shaded valley",
-          "A high-latitude winter coast",
-          "A dense rainforest with low surface sunlight",
-          "A dry region with high annual insolation"
+          "Brazil, Peru and Colombia",
+          "Ecuador, Peru and Brazil",
+          "Uruguay, Paraguay and Brazil",
+          "Argentina, Bolivia and Chile"
         ],
-        "explanation": "High and reliable solar radiation makes many dry subtropical regions favourable for solar generation, subject to grid and land constraints."
+        "explanation": "More than half of the known lithium resources of the world lie under salt flats here."
       },
       "hi": {
-        "stem": "बड़े सौर ऊर्जा संयंत्रों के लिए सामान्यतः कौन-सा स्थान अनुकूल होता है?",
+        "stem": "दक्षिण अमेरिका का 'लिथियम त्रिकोण' किन तीन देशों में है?",
         "options": [
-          "लगातार धुंध वाली छायादार घाटी",
-          "उच्च अक्षांश का शीतकालीन तट",
-          "कम धूप वाला घना वर्षावन",
-          "अधिक वार्षिक सौर विकिरण वाला शुष्क क्षेत्र"
+          "ब्राज़ील, पेरू और कोलंबिया",
+          "इक्वाडोर, पेरू और ब्राज़ील",
+          "उरुग्वे, पराग्वे और ब्राज़ील",
+          "अर्जेंटीना, बोलीविया और चिली"
         ],
-        "explanation": "अधिक और नियमित सौर विकिरण वाले कई शुष्क उपोष्णकटिबंधीय क्षेत्र सौर उत्पादन के अनुकूल हैं; बिजली-जाल और भूमि की सीमाएँ भी देखनी होती हैं।"
+        "explanation": "विश्व के ज्ञात लिथियम संसाधनों का आधे से अधिक भाग यहाँ नमक के मैदानों के नीचे है।"
       },
       "pa": {
-        "stem": "ਵੱਡੇ ਸੂਰਜੀ ਊਰਜਾ ਪਲਾਂਟਾਂ ਲਈ ਆਮ ਤੌਰ ਤੇ ਕਿਹੜੀ ਥਾਂ ਢੁੱਕਵੀਂ ਹੁੰਦੀ ਹੈ?",
+        "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦਾ 'ਲਿਥੀਅਮ ਤਿਕੋਣ' ਕਿਹੜੇ ਤਿੰਨ ਦੇਸ਼ਾਂ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਲਗਾਤਾਰ ਧੁੰਦ ਵਾਲੀ ਛਾਂਦਾਰ ਘਾਟੀ",
-          "ਉੱਚ ਅਕਸ਼ਾਂਸ਼ ਵਾਲਾ ਸਰਦੀ ਦਾ ਤਟ",
-          "ਘੱਟ ਧੁੱਪ ਵਾਲਾ ਸੰਘਣਾ ਵਰਖਾ-ਜੰਗਲ",
-          "ਵੱਧ ਸਾਲਾਨਾ ਸੂਰਜੀ ਰੌਸ਼ਨੀ ਵਾਲਾ ਸੁੱਕਾ ਖੇਤਰ"
+          "ਬ੍ਰਾਜ਼ੀਲ, ਪੇਰੂ ਅਤੇ ਕੋਲੰਬੀਆ",
+          "ਇਕੁਆਡੋਰ, ਪੇਰੂ ਅਤੇ ਬ੍ਰਾਜ਼ੀਲ",
+          "ਉਰੂਗੁਏ, ਪੈਰਾਗੁਏ ਅਤੇ ਬ੍ਰਾਜ਼ੀਲ",
+          "ਅਰਜਨਟੀਨਾ, ਬੋਲੀਵੀਆ ਅਤੇ ਚਿਲੀ"
         ],
-        "explanation": "ਵੱਧ ਅਤੇ ਨਿਯਮਤ ਸੂਰਜੀ ਰੌਸ਼ਨੀ ਵਾਲੇ ਕਈ ਸੁੱਕੇ ਉਪ-ਉਸ਼ਣ ਖੇਤਰ ਸੂਰਜੀ ਬਿਜਲੀ ਲਈ ਢੁੱਕਵੇਂ ਹਨ; ਬਿਜਲੀ ਜਾਲ ਅਤੇ ਜ਼ਮੀਨ ਦੀਆਂ ਸੀਮਾਵਾਂ ਵੀ ਦੇਖਣੀਆਂ ਪੈਂਦੀਆਂ ਹਨ।"
+        "explanation": "ਦੁਨੀਆ ਦੇ ਜਾਣੇ-ਪਛਾਣੇ ਲਿਥੀਅਮ ਭੰਡਾਰਾਂ ਦਾ ਅੱਧੇ ਤੋਂ ਵੱਧ ਹਿੱਸਾ ਇੱਥੇ ਲੂਣ ਦੇ ਮੈਦਾਨਾਂ ਹੇਠਾਂ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP035-Q009",
     "cpId": "WGE-001-CP035",
-    "objective": "wind-energy-coastal-setting",
+    "objective": "largest-platinum-producer",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-RES-USGS-MCS",
-      "WGE-RES-USGS-DATA",
-      "WGE-RES-IEA-ENERGY",
-      "WGE-REG-UN-MAPS"
+      "DATAHUB-USGS-MCS-2026"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Why are coastal and offshore areas often considered for wind farms?",
+        "stem": "Which country is the largest producer of platinum?",
         "options": [
-          "They can have strong, relatively consistent winds",
-          "They contain no competing land uses",
-          "They eliminate the need for transmission lines",
-          "They have no seasonal variation"
+          "South Africa",
+          "India",
+          "Spain",
+          "Thailand"
         ],
-        "explanation": "Coastal and offshore sites can offer strong winds, but projects still require grid connections and environmental assessment."
+        "explanation": "It mines about 70% of the world's platinum. Zimbabwe and Russia are other producers."
       },
       "hi": {
-        "stem": "पवन ऊर्जा के लिए तटीय और समुद्र से दूर के क्षेत्र अक्सर क्यों चुने जाते हैं?",
+        "stem": "प्लैटिनम का सबसे बड़ा उत्पादक देश कौन-सा है?",
         "options": [
-          "वहाँ तेज और अपेक्षाकृत नियमित हवाएँ मिल सकती हैं",
-          "वहाँ भूमि का कोई दूसरा उपयोग नहीं होता",
-          "वहाँ बिजली पारेषण की जरूरत नहीं होती",
-          "वहाँ मौसम के अनुसार बदलाव नहीं होता"
+          "दक्षिण अफ्रीका",
+          "भारत",
+          "स्पेन",
+          "थाईलैंड"
         ],
-        "explanation": "तटीय और समुद्री क्षेत्रों में तेज हवाएँ मिल सकती हैं, पर परियोजनाओं के लिए बिजली-जाल संपर्क और पर्यावरणीय आकलन फिर भी जरूरी हैं।"
+        "explanation": "यह विश्व का लगभग 70% प्लैटिनम निकालता है। ज़िम्बाब्वे और रूस अन्य उत्पादक हैं।"
       },
       "pa": {
-        "stem": "ਪਵਨ ਊਰਜਾ ਲਈ ਤੱਟੀ ਅਤੇ ਸਮੁੰਦਰ ਤੋਂ ਦੂਰ ਵਾਲੇ ਖੇਤਰ ਅਕਸਰ ਕਿਉਂ ਚੁਣੇ ਜਾਂਦੇ ਹਨ?",
+        "stem": "ਪਲੈਟੀਨਮ ਸਭ ਤੋਂ ਵੱਧ ਕਿਹੜਾ ਦੇਸ਼ ਪੈਦਾ ਕਰਦਾ ਹੈ?",
         "options": [
-          "ਉੱਥੇ ਤੇਜ਼ ਅਤੇ ਕਾਫ਼ੀ ਨਿਯਮਤ ਹਵਾਵਾਂ ਮਿਲ ਸਕਦੀਆਂ ਹਨ",
-          "ਉੱਥੇ ਜ਼ਮੀਨ ਦਾ ਹੋਰ ਕੋਈ ਵਰਤੋਂ ਨਹੀਂ ਹੁੰਦੀ",
-          "ਉੱਥੇ ਬਿਜਲੀ ਲਾਈਨਾਂ ਦੀ ਲੋੜ ਨਹੀਂ ਹੁੰਦੀ",
-          "ਉੱਥੇ ਮੌਸਮੀ ਫ਼ਰਕ ਨਹੀਂ ਹੁੰਦਾ"
+          "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
+          "ਭਾਰਤ",
+          "ਸਪੇਨ",
+          "ਥਾਈਲੈਂਡ"
         ],
-        "explanation": "ਤੱਟੀ ਅਤੇ ਸਮੁੰਦਰੀ ਥਾਵਾਂ ਉੱਤੇ ਤੇਜ਼ ਹਵਾਵਾਂ ਮਿਲ ਸਕਦੀਆਂ ਹਨ, ਪਰ ਬਿਜਲੀ ਜਾਲ ਨਾਲ ਜੋੜ ਅਤੇ ਵਾਤਾਵਰਣੀ ਜਾਂਚ ਫਿਰ ਵੀ ਲੋੜੀਂਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਦੁਨੀਆ ਦਾ ਲਗਭਗ 70% ਪਲੈਟੀਨਮ ਕੱਢਦਾ ਹੈ। ਜ਼ਿੰਬਾਬਵੇ ਅਤੇ ਰੂਸ ਹੋਰ ਉਤਪਾਦਕ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP035-Q010",
     "cpId": "WGE-001-CP035",
-    "objective": "hydropower-site-factor",
+    "objective": "largest-nickel-producer",
     "difficulty": "Hard",
     "sourceIds": [
-      "WGE-RES-USGS-MCS",
-      "WGE-RES-USGS-DATA",
-      "WGE-RES-IEA-ENERGY",
-      "WGE-REG-UN-MAPS"
+      "DATAHUB-USGS-MCS-2026"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which physical combination is most useful for a hydroelectric dam?",
+        "stem": "Which country now produces about two-thirds of the world's nickel?",
         "options": [
-          "Flat, dry plain with no river",
-          "Reliable water flow and sufficient elevation difference",
-          "A deep petroleum basin",
-          "A region with only seasonal sea ice"
+          "Kazakhstan",
+          "Indonesia",
+          "Mexico",
+          "Norway"
         ],
-        "explanation": "Hydropower depends on water flow and a usable head, the elevation difference that drives water through turbines."
+        "explanation": "Nickel is used in stainless steel and electric vehicle batteries."
       },
       "hi": {
-        "stem": "जलविद्युत बाँध के लिए कौन-सा भौतिक संयोजन सबसे उपयोगी है?",
+        "stem": "विश्व का लगभग दो-तिहाई निकल अब कौन-सा देश पैदा करता है?",
         "options": [
-          "बिना नदी का समतल शुष्क मैदान",
-          "विश्वसनीय जल प्रवाह और पर्याप्त ऊँचाई-अंतर",
-          "गहरा पेट्रोलियम बेसिन",
-          "केवल मौसमी समुद्री बर्फ वाला क्षेत्र"
+          "कज़ाख़स्तान",
+          "इंडोनेशिया",
+          "मेक्सिको",
+          "नॉर्वे"
         ],
-        "explanation": "जलविद्युत के लिए जल प्रवाह और पानी की ऊँचाई का उपयोगी अंतर चाहिए; यह वही ऊँचाई-अंतर है जो पानी को टरबाइन से गुजारता है।"
+        "explanation": "निकल का उपयोग स्टेनलेस स्टील और इलेक्ट्रिक वाहनों की बैटरियों में होता है।"
       },
       "pa": {
-        "stem": "ਪਣ-ਬਿਜਲੀ ਬੰਨ੍ਹ ਲਈ ਕਿਹੜਾ ਭੌਤਿਕ ਜੋੜ ਸਭ ਤੋਂ ਲਾਭਦਾਇਕ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦਾ ਲਗਭਗ ਦੋ-ਤਿਹਾਈ ਨਿੱਕਲ ਹੁਣ ਕਿਹੜਾ ਦੇਸ਼ ਪੈਦਾ ਕਰਦਾ ਹੈ?",
         "options": [
-          "ਦਰਿਆ ਤੋਂ ਬਿਨਾਂ ਸਮਤਲ ਸੁੱਕਾ ਮੈਦਾਨ",
-          "ਭਰੋਸੇਯੋਗ ਪਾਣੀ ਦਾ ਵਹਾਅ ਅਤੇ ਕਾਫ਼ੀ ਉਚਾਈ ਦਾ ਫ਼ਰਕ",
-          "ਡੂੰਘਾ ਪੈਟਰੋਲੀਅਮ ਬੇਸਿਨ",
-          "ਸਿਰਫ਼ ਮੌਸਮੀ ਸਮੁੰਦਰੀ ਬਰਫ਼ ਵਾਲਾ ਖੇਤਰ"
+          "ਕਜ਼ਾਖ਼ਸਤਾਨ",
+          "ਇੰਡੋਨੇਸ਼ੀਆ",
+          "ਮੈਕਸੀਕੋ",
+          "ਨਾਰਵੇ"
         ],
-        "explanation": "ਪਣ-ਬਿਜਲੀ ਲਈ ਪਾਣੀ ਦਾ ਵਹਾਅ ਅਤੇ ਪਾਣੀ ਦੀ ਉਚਾਈ ਦਾ ਵਰਤਣਯੋਗ ਫ਼ਰਕ ਚਾਹੀਦਾ ਹੈ; ਇਹੀ ਫ਼ਰਕ ਪਾਣੀ ਨੂੰ ਟਰਬਾਈਨ ਵਿੱਚੋਂ ਲੰਘਾਉਂਦਾ ਹੈ।"
+        "explanation": "ਨਿੱਕਲ ਸਟੀਲ (ਸਟੇਨਲੈੱਸ) ਅਤੇ ਬਿਜਲਈ ਵਾਹਨਾਂ ਦੀਆਂ ਬੈਟਰੀਆਂ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP035-Q011",
     "cpId": "WGE-001-CP035",
-    "objective": "mineral-resource-location",
+    "objective": "ghawar-field",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-RES-USGS-MCS",
@@ -465,79 +450,76 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "A mineral deposit is most likely to support a large mine when it is:",
+        "stem": "Ghawar, the largest conventional oilfield in the world, is in which country?",
         "options": [
-          "Remote from transport and technically inaccessible",
-          "Economically recoverable with available technology and infrastructure",
-          "Classified only as a theoretical resource",
-          "Located where no processing is possible"
+          "Iran",
+          "Saudi Arabia",
+          "Nigeria",
+          "Kuwait"
         ],
-        "explanation": "A deposit's economic viability depends on grade, extraction costs, technology, infrastructure and market conditions, not geology alone."
+        "explanation": "It was found in 1948 and is about 280 km long."
       },
       "hi": {
-        "stem": "किस खनिज निक्षेप से बड़ी खदान चलने की संभावना अधिक होती है?",
+        "stem": "विश्व का सबसे बड़ा पारंपरिक तेल क्षेत्र घवार किस देश में है?",
         "options": [
-          "जो परिवहन से दूर और तकनीकी रूप से दुर्गम हो",
-          "जिसे उपलब्ध तकनीक और ढाँचे से लाभकारी ढंग से निकाला जा सके",
-          "जिसे केवल सैद्धांतिक संसाधन कहा गया हो",
-          "जहाँ प्रसंस्करण संभव न हो"
+          "ईरान",
+          "सऊदी अरब",
+          "नाइजीरिया",
+          "कुवैत"
         ],
-        "explanation": "निक्षेप की आर्थिक उपयोगिता अयस्क की गुणवत्ता, निष्कर्षण लागत, तकनीक, ढाँचे और बाजार पर निर्भर करती है, केवल भूविज्ञान पर नहीं।"
+        "explanation": "यह 1948 में मिला था और लगभग 280 कि.मी. लंबा है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੇ ਖਣਿਜ ਜਮ੍ਹਾਂ ਤੋਂ ਵੱਡੀ ਖਾਣ ਚੱਲਣ ਦੀ ਸੰਭਾਵਨਾ ਵੱਧ ਹੁੰਦੀ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਰਵਾਇਤੀ ਤੇਲ ਖੇਤਰ ਘਵਾਰ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਜੋ ਆਵਾਜਾਈ ਤੋਂ ਦੂਰ ਅਤੇ ਤਕਨੀਕੀ ਤੌਰ ਤੇ ਪਹੁੰਚ ਤੋਂ ਬਾਹਰ ਹੋਵੇ",
-          "ਜਿਸ ਨੂੰ ਮੌਜੂਦਾ ਤਕਨੀਕ ਅਤੇ ਢਾਂਚੇ ਨਾਲ ਲਾਭ ਨਾਲ ਕੱਢਿਆ ਜਾ ਸਕੇ",
-          "ਜਿਸ ਨੂੰ ਸਿਰਫ਼ ਸਿਧਾਂਤਕ ਸਰੋਤ ਮੰਨਿਆ ਗਿਆ ਹੋਵੇ",
-          "ਜਿੱਥੇ ਪ੍ਰਸੰਸਕਰਨ ਸੰਭਵ ਨਾ ਹੋਵੇ"
+          "ਈਰਾਨ",
+          "ਸਾਊਦੀ ਅਰਬ",
+          "ਨਾਈਜੀਰੀਆ",
+          "ਕੁਵੈਤ"
         ],
-        "explanation": "ਜਮ੍ਹਾਂ ਖਣਿਜ ਦੀ ਆਰਥਿਕ ਵਰਤੋਂ ਧਾਤ ਦੀ ਗੁਣਵੱਤਾ, ਕੱਢਣ ਦੇ ਖ਼ਰਚ, ਤਕਨੀਕ, ਢਾਂਚੇ ਅਤੇ ਬਾਜ਼ਾਰ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ, ਸਿਰਫ਼ ਭੂ-ਵਿਗਿਆਨ ਉੱਤੇ ਨਹੀਂ।"
+        "explanation": "ਇਹ 1948 ਵਿੱਚ ਮਿਲਿਆ ਸੀ ਅਤੇ ਲਗਭਗ 280 ਕਿ.ਮੀ. ਲੰਮਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP035-Q012",
     "cpId": "WGE-001-CP035",
-    "objective": "renewable-nonrenewable-resource",
+    "objective": "mineral-statements",
     "difficulty": "Hard",
     "sourceIds": [
-      "WGE-RES-USGS-MCS",
-      "WGE-RES-USGS-DATA",
-      "WGE-RES-IEA-ENERGY",
-      "WGE-REG-UN-MAPS"
+      "DATAHUB-USGS-MCS-2026"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which statement correctly distinguishes a renewable energy flow from a fossil-fuel stock?",
+        "stem": "Consider the following statements:\nI. China is the largest producer of rare earths.\nII. Kazakhstan is the largest producer of uranium.\nIII. Petroleum is a renewable resource.\nHow many of the above statements are correct?",
         "options": [
-          "Coal replenishes on a human timescale",
-          "Sunlight is replenished continuously, while coal forms over geological time",
-          "Natural gas is renewable because it is gaseous",
-          "Wind can only be used where coal is mined"
+          "Only one",
+          "Only two",
+          "All three",
+          "None"
         ],
-        "explanation": "Solar radiation is an ongoing energy flow; fossil fuels form over geological timescales and are not replenished at comparable human rates."
+        "explanation": "Statement III is wrong. Petroleum is a fossil fuel and cannot be renewed in a short time."
       },
       "hi": {
-        "stem": "नवीकरणीय ऊर्जा प्रवाह और जीवाश्म ईंधन भंडार में सही अंतर कौन-सा है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. चीन दुर्लभ मृदा तत्वों का सबसे बड़ा उत्पादक है।\nII. कज़ाख़स्तान यूरेनियम का सबसे बड़ा उत्पादक है।\nIII. पेट्रोलियम नवीकरणीय संसाधन है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "कोयला मानव जीवनकाल में फिर बन जाता है",
-          "सूर्य का प्रकाश लगातार मिलता है, जबकि कोयला भूवैज्ञानिक समय में बनता है",
-          "प्राकृतिक गैस गैस होने से नवीकरणीय है",
-          "पवन का उपयोग केवल कोयला खदानों के पास हो सकता है"
+          "केवल एक",
+          "केवल दो",
+          "तीनों",
+          "कोई नहीं"
         ],
-        "explanation": "सौर विकिरण लगातार मिलने वाला ऊर्जा प्रवाह है; जीवाश्म ईंधन भूवैज्ञानिक समय में बनते हैं और मानव समयमान पर फिर से नहीं बनते।"
+        "explanation": "कथन III गलत है। पेट्रोलियम जीवाश्म ईंधन है और कम समय में फिर नहीं बन सकता।"
       },
       "pa": {
-        "stem": "ਨਵਿਆਉਣਯੋਗ ਊਰਜਾ ਦੇ ਵਹਾਅ ਅਤੇ ਜੀਵਾਸ਼ਮ ਇੰਧਨ ਦੇ ਭੰਡਾਰ ਵਿੱਚ ਸਹੀ ਫ਼ਰਕ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਚੀਨ ਦੁਰਲੱਭ ਧਾਤਾਂ (ਰੇਅਰ ਅਰਥ) ਸਭ ਤੋਂ ਵੱਧ ਪੈਦਾ ਕਰਦਾ ਹੈ।\nII. ਕਜ਼ਾਖ਼ਸਤਾਨ ਯੂਰੇਨੀਅਮ ਸਭ ਤੋਂ ਵੱਧ ਪੈਦਾ ਕਰਦਾ ਹੈ।\nIII. ਪੈਟਰੋਲੀਅਮ ਨਵਿਆਉਣਯੋਗ ਸੋਮਾ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਕੋਲਾ ਮਨੁੱਖੀ ਜੀਵਨਕਾਲ ਵਿੱਚ ਮੁੜ ਬਣ ਜਾਂਦਾ ਹੈ",
-          "ਸੂਰਜੀ ਰੌਸ਼ਨੀ ਲਗਾਤਾਰ ਮਿਲਦੀ ਹੈ, ਜਦਕਿ ਕੋਲਾ ਭੂ-ਵਿਗਿਆਨਕ ਸਮੇਂ ਵਿੱਚ ਬਣਦਾ ਹੈ",
-          "ਕੁਦਰਤੀ ਗੈਸ ਗੈਸ ਹੋਣ ਕਰਕੇ ਨਵਿਆਉਣਯੋਗ ਹੈ",
-          "ਪਵਨ ਦੀ ਵਰਤੋਂ ਸਿਰਫ਼ ਕੋਲਾ ਖਾਣਾਂ ਨੇੜੇ ਹੋ ਸਕਦੀ ਹੈ"
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਸੂਰਜੀ ਰੌਸ਼ਨੀ ਲਗਾਤਾਰ ਮਿਲਣ ਵਾਲਾ ਊਰਜਾ ਵਹਾਅ ਹੈ; ਜੀਵਾਸ਼ਮ ਇੰਧਨ ਭੂ-ਵਿਗਿਆਨਕ ਸਮੇਂ ਵਿੱਚ ਬਣਦੇ ਹਨ ਅਤੇ ਮਨੁੱਖੀ ਸਮੇਂ ਵਿੱਚ ਮੁੜ ਨਹੀਂ ਬਣਦੇ।"
+        "explanation": "ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਪੈਟਰੋਲੀਅਮ ਪਥਰਾਟ ਬਾਲਣ ਹੈ ਅਤੇ ਥੋੜ੍ਹੇ ਸਮੇਂ ਵਿੱਚ ਮੁੜ ਨਹੀਂ ਬਣ ਸਕਦਾ।"
       }
     }
   }
