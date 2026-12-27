@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP027-Q001",
     "cpId": "WGE-001-CP027",
-    "objective": "blue-nile-source-highlands",
+    "objective": "largest-country-africa",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -13,34 +13,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which highland region is the source of the Blue Nile at Lake Tana?",
+        "stem": "Which is the largest country in Africa by area?",
         "options": [
-          "EthiopianHighlands",
-          "Atlas",
-          "Drakensberg",
-          "EastAfricanRift"
+          "Algeria",
+          "Nigeria",
+          "Kenya",
+          "Ghana"
         ],
-        "explanation": "The Blue Nile rises from Lake Tana in the Ethiopian Highlands. It flows northwestward into Sudan, where it joins the White Nile at Khartoum."
+        "explanation": "Sudan was the largest until South Sudan separated from it in 2011."
       },
       "hi": {
-        "stem": "टाना झील से निकलने वाली नीली नील का स्रोत कौन-सा उच्चभूमि क्षेत्र है?",
+        "stem": "क्षेत्रफल में अफ्रीका का सबसे बड़ा देश कौन-सा है?",
         "options": [
-          "इथियोपियाई उच्चभूमि",
-          "एटलस पर्वत",
-          "ड्रैकन्सबर्ग पर्वत",
-          "पूर्वी अफ्रीकी रिफ्ट घाटी"
+          "अल्जीरिया",
+          "नाइजीरिया",
+          "केन्या",
+          "घाना"
         ],
-        "explanation": "नीली नील इथियोपियाई उच्चभूमि में टाना झील से निकलती है। यह उत्तर-पश्चिम की ओर सूडान में बहती है और खार्तूम में श्वेत नील से मिलती है।"
+        "explanation": "2011 में दक्षिण सूडान के अलग होने से पहले सूडान सबसे बड़ा था।"
       },
       "pa": {
-        "stem": "ਟਾਨਾ ਝੀਲ ਤੋਂ ਨਿਕਲਣ ਵਾਲੇ ਨੀਲੇ ਨੀਲ ਦਾ ਸਰੋਤ ਕਿਹੜਾ ਉੱਚਭੂਮੀ ਖੇਤਰ ਹੈ?",
+        "stem": "ਖੇਤਰਫਲ ਪੱਖੋਂ ਅਫ਼ਰੀਕਾ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਇਥੋਪੀਆਈ ਉੱਚਭੂਮੀ",
-          "ਐਟਲਸ ਪਹਾੜ",
-          "ਡ੍ਰੈਕਨਜ਼ਬਰਗ ਪਹਾੜ",
-          "ਪੂਰਬੀ ਅਫ਼ਰੀਕੀ ਰਿਫਟ ਘਾਟੀ"
+          "ਅਲਜੀਰੀਆ",
+          "ਨਾਈਜੀਰੀਆ",
+          "ਕੀਨੀਆ",
+          "ਘਾਨਾ"
         ],
-        "explanation": "ਨੀਲੀ ਨਾਈਲ ਇਥੋਪੀਆਈ ਉੱਚਭੂਮੀ ਵਿੱਚ ਟਾਨਾ ਝੀਲ ਤੋਂ ਨਿਕਲਦੀ ਹੈ। ਇਹ ਉੱਤਰ-ਪੱਛਮ ਵੱਲ ਸੁਡਾਨ ਵਿੱਚ ਵਗਦੀ ਹੈ ਅਤੇ ਖਾਰਤੂਮ ਵਿੱਚ ਵਾਈਟ ਨਾਈਲ ਨਾਲ ਮਿਲਦੀ ਹੈ।"
+        "explanation": "2011 ਵਿੱਚ ਦੱਖਣੀ ਸੂਡਾਨ ਦੇ ਵੱਖ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਸੂਡਾਨ ਸਭ ਤੋਂ ਵੱਡਾ ਸੀ।"
       }
     },
     "authoringReviewApproved": true
@@ -48,7 +48,7 @@
   {
     "id": "WGE-001-CP027-Q002",
     "cpId": "WGE-001-CP027",
-    "objective": "sahel-south-sahara",
+    "objective": "great-green-wall",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -59,41 +59,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which semi-arid transition belt lies immediately south of the Sahara?",
+        "stem": "The 'Great Green Wall' project of Africa aims to stop the spread of which desert?",
         "options": [
-          "Sahara",
+          "Kalahari",
           "Namib",
-          "Drakensberg",
-          "Sahel"
+          "Danakil",
+          "Sahara"
         ],
-        "explanation": "The Sahel is a semi-arid transition zone between the Sahara and wetter savanna regions farther south."
+        "explanation": "Trees and plants are being grown in a belt across the Sahel, from Senegal to Djibouti."
       },
       "hi": {
-        "stem": "सहारा के ठीक दक्षिण में कौन-सी अर्ध-शुष्क संक्रमण पट्टी स्थित है?",
+        "stem": "अफ्रीका की 'ग्रेट ग्रीन वॉल' परियोजना का उद्देश्य किस मरुस्थल का फैलाव रोकना है?",
         "options": [
-          "सहारा",
-          "नामिब मरुस्थल",
-          "ड्रैकन्सबर्ग पर्वत",
-          "साहेल"
+          "कालाहारी",
+          "नामीब",
+          "दानाकिल",
+          "सहारा"
         ],
-        "explanation": "साहेल सहारा और दक्षिण में स्थित अधिक वर्षा वाले सवाना क्षेत्रों के बीच अर्ध-शुष्क संक्रमण क्षेत्र है।"
+        "explanation": "सेनेगल से जिबूती तक साहेल की पट्टी में पेड़-पौधे लगाए जा रहे हैं।"
       },
       "pa": {
-        "stem": "ਸਹਾਰਾ ਦੇ ਬਿਲਕੁਲ ਦੱਖਣ ਵੱਲ ਕਿਹੜੀ ਅਰਧ-ਸੁੱਕੀ ਬਦਲਾਅ ਪੱਟੀ ਸਥਿਤ ਹੈ?",
+        "stem": "ਅਫ਼ਰੀਕਾ ਦੇ 'ਗ੍ਰੇਟ ਗ੍ਰੀਨ ਵਾਲ' ਪ੍ਰਾਜੈਕਟ ਦਾ ਮਕਸਦ ਕਿਹੜੇ ਮਾਰੂਥਲ ਦਾ ਫੈਲਾਅ ਰੋਕਣਾ ਹੈ?",
         "options": [
-          "ਸਹਾਰਾ",
-          "ਨਾਮਿਬ ਮਾਰੂਥਲ",
-          "ਡ੍ਰੈਕਨਜ਼ਬਰਗ ਪਹਾੜ",
-          "ਸਾਹੇਲ"
+          "ਕਾਲਾਹਾਰੀ",
+          "ਨਾਮੀਬ",
+          "ਦਾਨਾਕਿਲ",
+          "ਸਹਾਰਾ"
         ],
-        "explanation": "ਸਾਹੇਲ ਸਹਾਰਾ ਅਤੇ ਇਸਦੇ ਦੱਖਣ ਵੱਲ ਵਧੇਰੇ ਵਰਖਾ ਵਾਲੇ ਸਵਾਨਾ ਖੇਤਰਾਂ ਵਿਚਕਾਰ ਅਰਧ-ਸੁੱਕਾ ਬਦਲਾਅ ਖੇਤਰ ਹੈ।"
+        "explanation": "ਸੇਨੇਗਲ ਤੋਂ ਜਿਬੂਤੀ ਤੱਕ ਸਾਹੇਲ ਦੀ ਪੱਟੀ ਵਿੱਚ ਰੁੱਖ-ਬੂਟੇ ਲਾਏ ਜਾ ਰਹੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP027-Q003",
     "cpId": "WGE-001-CP027",
-    "objective": "nile-mediterranean-outlet",
+    "objective": "ocean-east-africa",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -104,41 +104,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which river flows north through Egypt into the Mediterranean Sea?",
+        "stem": "Which ocean touches the eastern coast of Africa?",
         "options": [
-          "Niger",
-          "Zambezi",
-          "Nile",
-          "Congo"
+          "Pacific Ocean",
+          "Arctic Ocean",
+          "Indian Ocean",
+          "Atlantic Ocean"
         ],
-        "explanation": "The Nile flows north through Sudan and Egypt and reaches the Mediterranean Sea."
+        "explanation": "Kenya, Tanzania and Mozambique have coasts on it."
       },
       "hi": {
-        "stem": "मिस्र से उत्तर की ओर बहकर भूमध्य सागर में कौन-सी नदी गिरती है?",
+        "stem": "अफ्रीका के पूर्वी तट पर कौन-सा महासागर है?",
         "options": [
-          "नाइजर",
-          "ज़ाम्बेज़ी",
-          "नील",
-          "कांगो"
+          "प्रशांत महासागर",
+          "आर्कटिक महासागर",
+          "हिंद महासागर",
+          "अटलांटिक महासागर"
         ],
-        "explanation": "नील सूडान और मिस्र से उत्तर की ओर बहती है और भूमध्य सागर में गिरती है।"
+        "explanation": "केन्या, तंज़ानिया और मोज़ाम्बिक के तट इस पर हैं।"
       },
       "pa": {
-        "stem": "ਮਿਸਰ ਵਿੱਚੋਂ ਉੱਤਰ ਵੱਲ ਵਗ ਕੇ ਭੂਮੱਧ ਸਾਗਰ ਵਿੱਚ ਕਿਹੜਾ ਦਰਿਆ ਡਿੱਗਦਾ ਹੈ?",
+        "stem": "ਅਫ਼ਰੀਕਾ ਦੇ ਪੂਰਬੀ ਤੱਟ ਉੱਤੇ ਕਿਹੜਾ ਮਹਾਂਸਾਗਰ ਹੈ?",
         "options": [
-          "ਨਾਈਜਰ",
-          "ਜ਼ੈਂਬੇਜ਼ੀ",
-          "ਨੀਲ",
-          "ਕਾਂਗੋ"
+          "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ",
+          "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ",
+          "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+          "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ"
         ],
-        "explanation": "ਨੀਲ ਸੁਡਾਨ ਅਤੇ ਮਿਸਰ ਵਿੱਚੋਂ ਉੱਤਰ ਵੱਲ ਵਗਦਾ ਹੈ ਅਤੇ ਭੂਮੱਧ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+        "explanation": "ਕੀਨੀਆ, ਤਨਜ਼ਾਨੀਆ ਅਤੇ ਮੋਜ਼ਾਮਬੀਕ ਦੇ ਤੱਟ ਇਸ ਉੱਤੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP027-Q004",
     "cpId": "WGE-001-CP027",
-    "objective": "congo-basin-equatorial-africa",
+    "objective": "second-largest-country-africa",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -149,41 +149,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which river drains a large equatorial basin in Central Africa?",
+        "stem": "Which is the second largest country in Africa by area?",
         "options": [
-          "OrangeRiver",
-          "Congo",
-          "Nile",
-          "Niger"
+          "Egypt",
+          "DR Congo",
+          "Nigeria",
+          "South Africa"
         ],
-        "explanation": "The Congo River drains the Congo Basin, a broad lowland region crossed by the Equator."
+        "explanation": "It covers most of the Congo Basin and is also rich in cobalt and copper."
       },
       "hi": {
-        "stem": "मध्य अफ्रीका के बड़े भूमध्यरेखीय बेसिन का जल निकास कौन-सी नदी करती है?",
+        "stem": "क्षेत्रफल में अफ्रीका का दूसरा सबसे बड़ा देश कौन-सा है?",
         "options": [
-          "ऑरेंज नदी",
-          "कांगो",
-          "नील",
-          "नाइजर"
+          "मिस्र",
+          "कांगो लोकतांत्रिक गणराज्य",
+          "नाइजीरिया",
+          "दक्षिण अफ्रीका"
         ],
-        "explanation": "कांगो नदी कांगो बेसिन का जल निकास करती है; यह विस्तृत निम्नभूमि भूमध्य रेखा से होकर गुजरती है।"
+        "explanation": "इसमें कांगो बेसिन का अधिकांश भाग है। यहाँ कोबाल्ट और ताँबा भी बहुत है।"
       },
       "pa": {
-        "stem": "ਮੱਧ ਅਫ਼ਰੀਕਾ ਦੇ ਵੱਡੇ ਭੂ-ਮੱਧ ਰੇਖਾਈ ਬੇਸਿਨ ਦਾ ਪਾਣੀ ਕਿਹੜਾ ਦਰਿਆ ਲੈ ਜਾਂਦਾ ਹੈ?",
+        "stem": "ਖੇਤਰਫਲ ਪੱਖੋਂ ਅਫ਼ਰੀਕਾ ਦਾ ਦੂਜਾ ਸਭ ਤੋਂ ਵੱਡਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਔਰੇਂਜ ਦਰਿਆ",
-          "ਕਾਂਗੋ",
-          "ਨੀਲ",
-          "ਨਾਈਜਰ"
+          "ਮਿਸਰ",
+          "ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ",
+          "ਨਾਈਜੀਰੀਆ",
+          "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ"
         ],
-        "explanation": "ਕਾਂਗੋ ਦਰਿਆ ਕਾਂਗੋ ਬੇਸਿਨ ਦਾ ਪਾਣੀ ਲੈ ਜਾਂਦਾ ਹੈ; ਇਹ ਵਿਸ਼ਾਲ ਨੀਵਾਂ ਖੇਤਰ ਭੂ-ਮੱਧ ਰੇਖਾ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਵਿੱਚ ਕਾਂਗੋ ਬੇਸਿਨ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਹੈ। ਇੱਥੇ ਕੋਬਾਲਟ ਅਤੇ ਤਾਂਬਾ ਵੀ ਬਹੁਤ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP027-Q005",
     "cpId": "WGE-001-CP027",
-    "objective": "niger-gulf-guinea",
+    "objective": "most-populous-africa",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -194,41 +194,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which West African river forms a delta in Nigeria before reaching the Gulf of Guinea?",
+        "stem": "Which is the most populous country in Africa?",
         "options": [
-          "Niger",
-          "Nile",
-          "Congo",
-          "Zambezi"
+          "Nigeria",
+          "Algeria",
+          "Libya",
+          "Namibia"
         ],
-        "explanation": "The Niger River forms a large delta in Nigeria before entering the Gulf of Guinea."
+        "explanation": "It has more than 23 crore people. Ethiopia is second."
       },
       "hi": {
-        "stem": "गिनी की खाड़ी में गिरने से पहले नाइजीरिया में डेल्टा बनाने वाली पश्चिमी अफ्रीका की नदी कौन-सी है?",
+        "stem": "अफ्रीका का सबसे अधिक जनसंख्या वाला देश कौन-सा है?",
         "options": [
-          "नाइजर",
-          "नील",
-          "कांगो",
-          "ज़ाम्बेज़ी"
+          "नाइजीरिया",
+          "अल्जीरिया",
+          "लीबिया",
+          "नामीबिया"
         ],
-        "explanation": "नाइजर नदी गिनी की खाड़ी में गिरने से पहले नाइजीरिया में बड़ा डेल्टा बनाती है।"
+        "explanation": "यहाँ 23 करोड़ से अधिक लोग रहते हैं। दूसरे स्थान पर इथियोपिया है।"
       },
       "pa": {
-        "stem": "ਗਿਨੀ ਦੀ ਖਾੜੀ ਵਿੱਚ ਡਿੱਗਣ ਤੋਂ ਪਹਿਲਾਂ ਨਾਈਜੀਰੀਆ ਵਿੱਚ ਡੈਲਟਾ ਬਣਾਉਣ ਵਾਲਾ ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਦਾ ਦਰਿਆ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਅਫ਼ਰੀਕਾ ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਆਬਾਦੀ ਵਾਲਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਨਾਈਜਰ",
-          "ਨੀਲ",
-          "ਕਾਂਗੋ",
-          "ਜ਼ੈਂਬੇਜ਼ੀ"
+          "ਨਾਈਜੀਰੀਆ",
+          "ਅਲਜੀਰੀਆ",
+          "ਲੀਬੀਆ",
+          "ਨਾਮੀਬੀਆ"
         ],
-        "explanation": "ਨਾਈਜਰ ਦਰਿਆ ਗਿਨੀ ਦੀ ਖਾੜੀ ਵਿੱਚ ਡਿੱਗਣ ਤੋਂ ਪਹਿਲਾਂ ਨਾਈਜੀਰੀਆ ਵਿੱਚ ਵੱਡਾ ਡੈਲਟਾ ਬਣਾਉਂਦਾ ਹੈ।"
+        "explanation": "ਇੱਥੇ 23 ਕਰੋੜ ਤੋਂ ਵੱਧ ਲੋਕ ਰਹਿੰਦੇ ਹਨ। ਦੂਜੇ ਨੰਬਰ ਉੱਤੇ ਇਥੋਪੀਆ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP027-Q006",
     "cpId": "WGE-001-CP027",
-    "objective": "east-african-rift-lakes-volcanoes",
+    "objective": "serengeti-country",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -239,41 +239,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which rift system crosses East Africa’s lake and volcanic region?",
+        "stem": "The Serengeti National Park, famous for the great migration of wildebeest, is in which country?",
         "options": [
-          "Atlas",
-          "Drakensberg",
-          "Alps",
-          "EastAfricanRift"
+          "Egypt",
+          "Morocco",
+          "Ghana",
+          "Tanzania"
         ],
-        "explanation": "The East African Rift is an active continental rift zone with deep lakes, escarpments and volcanic areas."
+        "explanation": "The animals move each year between the Serengeti and Kenya's Masai Mara."
       },
       "hi": {
-        "stem": "पूर्वी अफ्रीका के झीलों और ज्वालामुखियों वाले क्षेत्र से कौन-सी रिफ्ट प्रणाली गुजरती है?",
+        "stem": "विल्डबीस्ट के विशाल प्रवास के लिए प्रसिद्ध सेरेनगेटी राष्ट्रीय उद्यान किस देश में है?",
         "options": [
-          "एटलस पर्वत",
-          "ड्रैकन्सबर्ग पर्वत",
-          "आल्प्स",
-          "पूर्वी अफ्रीकी रिफ्ट घाटी"
+          "मिस्र",
+          "मोरक्को",
+          "घाना",
+          "तंज़ानिया"
         ],
-        "explanation": "पूर्वी अफ्रीकी रिफ्ट सक्रिय महाद्वीपीय दरार क्षेत्र है, जहाँ गहरी झीलें, कगार और ज्वालामुखीय क्षेत्र हैं।"
+        "explanation": "ये पशु हर वर्ष सेरेनगेटी और केन्या के मसाई मारा के बीच आते-जाते हैं।"
       },
       "pa": {
-        "stem": "ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਦੇ ਝੀਲਾਂ ਅਤੇ ਜਵਾਲਾਮੁਖੀਆਂ ਵਾਲੇ ਖੇਤਰ ਵਿੱਚੋਂ ਕਿਹੜੀ ਰਿਫਟ ਪ੍ਰਣਾਲੀ ਲੰਘਦੀ ਹੈ?",
+        "stem": "ਵਿਲਡਬੀਸਟ ਦੇ ਵੱਡੇ ਪਰਵਾਸ ਲਈ ਮਸ਼ਹੂਰ ਸੇਰੇਨਗੇਟੀ ਕੌਮੀ ਪਾਰਕ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਐਟਲਸ ਪਹਾੜ",
-          "ਡ੍ਰੈਕਨਜ਼ਬਰਗ ਪਹਾੜ",
-          "ਆਲਪਸ",
-          "ਪੂਰਬੀ ਅਫ਼ਰੀਕੀ ਰਿਫਟ ਘਾਟੀ"
+          "ਮਿਸਰ",
+          "ਮੋਰਾਕੋ",
+          "ਘਾਨਾ",
+          "ਤਨਜ਼ਾਨੀਆ"
         ],
-        "explanation": "ਪੂਰਬੀ ਅਫ਼ਰੀਕੀ ਰਿਫਟ ਸਰਗਰਮ ਮਹਾਂਦੀਪੀ ਦਰਾਰ ਖੇਤਰ ਹੈ, ਜਿੱਥੇ ਡੂੰਘੀਆਂ ਝੀਲਾਂ, ਕਿਨਾਰੇ ਅਤੇ ਜਵਾਲਾਮੁਖੀ ਖੇਤਰ ਹਨ।"
+        "explanation": "ਇਹ ਪਸ਼ੂ ਹਰ ਸਾਲ ਸੇਰੇਨਗੇਟੀ ਅਤੇ ਕੀਨੀਆ ਦੇ ਮਸਾਈ ਮਾਰਾ ਵਿਚਕਾਰ ਆਉਂਦੇ-ਜਾਂਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP027-Q007",
     "cpId": "WGE-001-CP027",
-    "objective": "somalia-horn-of-africa",
+    "objective": "caprivi-strip",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-REG-M49",
@@ -284,41 +284,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which country occupies the eastern part of the Horn of Africa?",
+        "stem": "The Caprivi Strip, a narrow arm of land reaching the Zambezi, belongs to which country?",
         "options": [
-          "Nigeria",
-          "SouthAfrica",
-          "Somalia",
-          "Kenya"
+          "Angola",
+          "Zambia",
+          "Namibia",
+          "Botswana"
         ],
-        "explanation": "Somalia occupies the eastern part of the Horn of Africa, south of Djibouti and east of Ethiopia."
+        "explanation": "Germany got it in 1890 to reach the Zambezi River from its colony."
       },
       "hi": {
-        "stem": "अफ़्रीका के हॉर्न का पूर्वी भाग किस देश में आता है?",
+        "stem": "ज़ाम्बेज़ी नदी तक पहुँचने वाली भूमि की सँकरी पट्टी, कैप्रिवी स्ट्रिप, किस देश की है?",
         "options": [
-          "नाइजीरिया",
-          "दक्षिण अफ्रीका",
-          "सोमालिया",
-          "केन्या"
+          "अंगोला",
+          "ज़ाम्बिया",
+          "नामीबिया",
+          "बोत्सवाना"
         ],
-        "explanation": "सोमालिया हॉर्न ऑफ़ अफ्रीका के पूर्वी भाग में, जिबूती के दक्षिण और इथियोपिया के पूर्व में है।"
+        "explanation": "जर्मनी ने अपने उपनिवेश से ज़ाम्बेज़ी नदी तक पहुँचने के लिए इसे 1890 में लिया था।"
       },
       "pa": {
-        "stem": "ਅਫ਼ਰੀਕਾ ਦੇ ਹੌਰਨ ਦਾ ਪੂਰਬੀ ਹਿੱਸਾ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?",
+        "stem": "ਜ਼ੈਂਬੇਜ਼ੀ ਦਰਿਆ ਤੱਕ ਪਹੁੰਚਦੀ ਜ਼ਮੀਨ ਦੀ ਤੰਗ ਪੱਟੀ, ਕੈਪਰੀਵੀ ਸਟ੍ਰਿਪ, ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਹੈ?",
         "options": [
-          "ਨਾਈਜੀਰੀਆ",
-          "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
-          "ਸੋਮਾਲੀਆ",
-          "ਕੀਨੀਆ"
+          "ਅੰਗੋਲਾ",
+          "ਜ਼ੈਂਬੀਆ",
+          "ਨਾਮੀਬੀਆ",
+          "ਬੋਤਸਵਾਨਾ"
         ],
-        "explanation": "ਸੋਮਾਲੀਆ ਅਫ਼ਰੀਕਾ ਦੇ ਹੌਰਨ ਦੇ ਪੂਰਬੀ ਹਿੱਸੇ ਵਿੱਚ, ਜਿਬੂਤੀ ਦੇ ਦੱਖਣ ਅਤੇ ਇਥੋਪੀਆ ਦੇ ਪੂਰਬ ਵੱਲ ਸਥਿਤ ਹੈ।"
+        "explanation": "ਜਰਮਨੀ ਨੇ ਆਪਣੀ ਬਸਤੀ ਤੋਂ ਜ਼ੈਂਬੇਜ਼ੀ ਦਰਿਆ ਤੱਕ ਪਹੁੰਚਣ ਲਈ ਇਹ 1890 ਵਿੱਚ ਲਈ ਸੀ।"
       }
     }
   },
   {
     "id": "WGE-001-CP027-Q008",
     "cpId": "WGE-001-CP027",
-    "objective": "atlas-northwest-africa",
+    "objective": "kilimanjaro-country",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -329,41 +329,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which mountain range runs across Morocco and other parts of northwest Africa?",
+        "stem": "Mount Kilimanjaro is in which country?",
         "options": [
-          "Carpathians",
-          "Atlas",
-          "Alps",
-          "Drakensberg"
+          "Ethiopia",
+          "Tanzania",
+          "Uganda",
+          "South Africa"
         ],
-        "explanation": "The Atlas Mountains extend across Morocco, Algeria and Tunisia in northwest Africa."
+        "explanation": "It is about 5,895 m high and lies close to the border with Kenya."
       },
       "hi": {
-        "stem": "मोरक्को और उत्तर-पश्चिमी अफ्रीका के अन्य भागों में कौन-सी पर्वत-श्रेणी फैली है?",
+        "stem": "किलिमंजारो पर्वत किस देश में है?",
         "options": [
-          "कार्पेथियन पर्वत",
-          "एटलस पर्वत",
-          "आल्प्स",
-          "ड्रैकन्सबर्ग पर्वत"
+          "इथियोपिया",
+          "तंज़ानिया",
+          "युगांडा",
+          "दक्षिण अफ्रीका"
         ],
-        "explanation": "एटलस पर्वत उत्तर-पश्चिमी अफ्रीका में मोरक्को, अल्जीरिया और ट्यूनीशिया तक फैले हैं।"
+        "explanation": "यह लगभग 5,895 मीटर ऊँचा है और केन्या की सीमा के पास है।"
       },
       "pa": {
-        "stem": "ਮੋਰੱਕੋ ਅਤੇ ਉੱਤਰ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਦੇ ਹੋਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਕਿਹੜੀ ਪਹਾੜੀ ਲੜੀ ਫੈਲੀ ਹੈ?",
+        "stem": "ਕਿਲੀਮੰਜਾਰੋ ਪਹਾੜ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਕਾਰਪੇਥੀਅਨ ਪਹਾੜ",
-          "ਐਟਲਸ ਪਹਾੜ",
-          "ਆਲਪਸ",
-          "ਡ੍ਰੈਕਨਜ਼ਬਰਗ ਪਹਾੜ"
+          "ਇਥੋਪੀਆ",
+          "ਤਨਜ਼ਾਨੀਆ",
+          "ਯੂਗਾਂਡਾ",
+          "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ"
         ],
-        "explanation": "ਐਟਲਸ ਪਹਾੜ ਉੱਤਰ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਮੋਰੱਕੋ, ਅਲਜੀਰੀਆ ਅਤੇ ਟਿਊਨੀਸ਼ੀਆ ਤੱਕ ਫੈਲੇ ਹਨ।"
+        "explanation": "ਇਹ ਲਗਭਗ 5,895 ਮੀਟਰ ਉੱਚਾ ਹੈ ਅਤੇ ਕੀਨੀਆ ਦੀ ਸਰਹੱਦ ਦੇ ਨੇੜੇ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP027-Q009",
     "cpId": "WGE-001-CP027",
-    "objective": "lake-victoria-east-africa",
+    "objective": "lake-victoria-countries",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -374,34 +374,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which African lake is bordered by Tanzania, Uganda and Kenya?",
+        "stem": "Lake Victoria is shared by Kenya, Tanzania and:",
         "options": [
-          "LakeVictoria",
-          "LakeChad",
-          "LakeTanganyika",
-          "Caspian"
+          "Uganda",
+          "Rwanda",
+          "Ethiopia",
+          "Malawi"
         ],
-        "explanation": "Lake Victoria is shared by Tanzania, Uganda and Kenya in East Africa. It is Africa’s largest lake by surface area and is an important source region for the White Nile system."
+        "explanation": "The Equator passes through this lake."
       },
       "hi": {
-        "stem": "कौन-सी अफ्रीकी झील तंज़ानिया, युगांडा और केन्या से लगती है?",
+        "stem": "विक्टोरिया झील केन्या, तंज़ानिया और किस देश में फैली है?",
         "options": [
-          "विक्टोरिया झील",
-          "चाड झील",
-          "टांगानिका झील",
-          "कैस्पियन सागर"
+          "युगांडा",
+          "रवांडा",
+          "इथियोपिया",
+          "मलावी"
         ],
-        "explanation": "विक्टोरिया झील पूर्वी अफ्रीका में तंजानिया, युगांडा और केन्या द्वारा साझा की जाती है। सतही क्षेत्रफल के आधार पर यह अफ्रीका की सबसे बड़ी झील है और श्वेत नील तंत्र के लिए महत्वपूर्ण स्रोत क्षेत्र है।"
+        "explanation": "भूमध्य रेखा इस झील से होकर गुज़रती है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਅਫ਼ਰੀਕੀ ਝੀਲ ਤਨਜ਼ਾਨੀਆ, ਯੂਗਾਂਡਾ ਅਤੇ ਕੀਨੀਆ ਨਾਲ ਲੱਗਦੀ ਹੈ?",
+        "stem": "ਵਿਕਟੋਰੀਆ ਝੀਲ ਕੀਨੀਆ, ਤਨਜ਼ਾਨੀਆ ਅਤੇ ਹੋਰ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਫੈਲੀ ਹੈ?",
         "options": [
-          "ਵਿਕਟੋਰੀਆ ਝੀਲ",
-          "ਚਾਡ ਝੀਲ",
-          "ਟਾਂਗਾਨੀਕਾ ਝੀਲ",
-          "ਕੈਸਪੀਅਨ ਸਾਗਰ"
+          "ਯੂਗਾਂਡਾ",
+          "ਰਵਾਂਡਾ",
+          "ਇਥੋਪੀਆ",
+          "ਮਲਾਵੀ"
         ],
-        "explanation": "ਵਿਕਟੋਰੀਆ ਝੀਲ ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਤਨਜ਼ਾਨੀਆ, ਯੂਗਾਂਡਾ ਅਤੇ ਕੀਨੀਆ ਵੱਲੋਂ ਸਾਂਝੀ ਕੀਤੀ ਜਾਂਦੀ ਹੈ। ਸਤਹੀ ਖੇਤਰਫਲ ਦੇ ਆਧਾਰ ਉੱਤੇ ਇਹ ਅਫ਼ਰੀਕਾ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਝੀਲ ਹੈ ਅਤੇ ਵਾਈਟ ਨਾਈਲ ਪ੍ਰਣਾਲੀ ਲਈ ਮਹੱਤਵਪੂਰਨ ਸਰੋਤ ਖੇਤਰ ਹੈ।"
+        "explanation": "ਭੂ-ਮੱਧ ਰੇਖਾ ਇਸ ਝੀਲ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -409,7 +409,7 @@
   {
     "id": "WGE-001-CP027-Q010",
     "cpId": "WGE-001-CP027",
-    "objective": "lake-chad-sahel",
+    "objective": "lake-chad-shrink",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -420,41 +420,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which shallow lake lies in the Sahel near Chad, Niger, Nigeria and Cameroon?",
+        "stem": "Which shallow lake at the edge of the Sahara has shrunk greatly since the 1960s?",
         "options": [
-          "LakeVictoria",
-          "Tanganyika",
-          "DeadSea",
-          "LakeChad"
+          "Lake Malawi",
+          "Lake Tanganyika",
+          "Lake Kariba",
+          "Lake Chad"
         ],
-        "explanation": "Lake Chad lies at the southern edge of the Sahara and its shoreline changes with inflow and climate."
+        "explanation": "Less rain and heavy use of water for farming are the main causes."
       },
       "hi": {
-        "stem": "चाड, नाइजर, नाइजीरिया और कैमरून के पास साहेल में कौन-सी उथली झील स्थित है?",
+        "stem": "सहारा के किनारे की कौन-सी उथली झील 1960 के दशक से बहुत सिकुड़ गई है?",
         "options": [
-          "विक्टोरिया झील",
-          "टांगानिका झील",
-          "मृत सागर",
+          "मलावी झील",
+          "तांगान्यिका झील",
+          "करिबा झील",
           "चाड झील"
         ],
-        "explanation": "चाड झील सहारा के दक्षिणी किनारे पर है और इसका तटवर्ती फैलाव जल-आगमन व जलवायु के साथ बदलता है।"
+        "explanation": "कम वर्षा और खेती के लिए जल का अधिक उपयोग इसके मुख्य कारण हैं।"
       },
       "pa": {
-        "stem": "ਚਾਡ, ਨਾਈਜਰ, ਨਾਈਜੀਰੀਆ ਅਤੇ ਕੈਮਰੂਨ ਨੇੜੇ ਸਾਹੇਲ ਵਿੱਚ ਕਿਹੜੀ ਥੋੜ੍ਹੀ ਡੂੰਘੀ ਝੀਲ ਸਥਿਤ ਹੈ?",
+        "stem": "ਸਹਾਰਾ ਦੇ ਕਿਨਾਰੇ ਦੀ ਕਿਹੜੀ ਘੱਟ ਡੂੰਘੀ ਝੀਲ 1960 ਦੇ ਦਹਾਕੇ ਤੋਂ ਬਹੁਤ ਸੁੰਗੜ ਗਈ ਹੈ?",
         "options": [
-          "ਵਿਕਟੋਰੀਆ ਝੀਲ",
-          "ਟਾਂਗਾਨੀਕਾ ਝੀਲ",
-          "ਮ੍ਰਿਤ ਸਾਗਰ",
+          "ਮਲਾਵੀ ਝੀਲ",
+          "ਤਾਂਗਾਨਿਕਾ ਝੀਲ",
+          "ਕਰੀਬਾ ਝੀਲ",
           "ਚਾਡ ਝੀਲ"
         ],
-        "explanation": "ਚਾਡ ਝੀਲ ਸਹਾਰਾ ਦੇ ਦੱਖਣੀ ਕਿਨਾਰੇ ਉੱਤੇ ਹੈ ਅਤੇ ਇਸਦਾ ਤਟ ਪਾਣੀ ਦੇ ਆਉਣ ਤੇ ਜਲਵਾਯੂ ਨਾਲ ਬਦਲਦਾ ਹੈ।"
+        "explanation": "ਘੱਟ ਮੀਂਹ ਅਤੇ ਖੇਤੀ ਲਈ ਪਾਣੀ ਦੀ ਵੱਧ ਵਰਤੋਂ ਇਸ ਦੇ ਮੁੱਖ ਕਾਰਨ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP027-Q011",
     "cpId": "WGE-001-CP027",
-    "objective": "madagascar-off-mozambique",
+    "objective": "johannesburg-gold-city",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -465,41 +465,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which large island lies across the Mozambique Channel from Africa?",
+        "stem": "Johannesburg, known as the 'City of Gold', is in which country?",
         "options": [
-          "SriLanka",
-          "Cuba",
-          "Madagascar",
-          "Borneo"
+          "Nigeria",
+          "Egypt",
+          "South Africa",
+          "Senegal"
         ],
-        "explanation": "Madagascar lies in the Indian Ocean east of Mozambique, separated from mainland Africa by the Mozambique Channel."
+        "explanation": "Gold was found in the nearby Witwatersrand hills in 1886."
       },
       "hi": {
-        "stem": "अफ्रीका से मोज़ाम्बिक चैनल के पार कौन-सा बड़ा द्वीप है?",
+        "stem": "'सोने का शहर' कहलाने वाला जोहान्सबर्ग किस देश में है?",
         "options": [
-          "श्रीलंका",
-          "क्यूबा",
-          "मेडागास्कर",
-          "बोर्नियो"
+          "नाइजीरिया",
+          "मिस्र",
+          "दक्षिण अफ्रीका",
+          "सेनेगल"
         ],
-        "explanation": "मेडागास्कर हिंद महासागर में मोज़ाम्बिक के पूर्व में है और मुख्यभूमि अफ्रीका से मोज़ाम्बिक चैनल द्वारा अलग है।"
+        "explanation": "1886 में पास की विटवाटर्सरैंड पहाड़ियों में सोना मिला था।"
       },
       "pa": {
-        "stem": "ਅਫ਼ਰੀਕਾ ਤੋਂ ਮੋਜ਼ਾਮਬੀਕ ਚੈਨਲ ਦੇ ਪਾਰ ਕਿਹੜਾ ਵੱਡਾ ਟਾਪੂ ਹੈ?",
+        "stem": "'ਸੋਨੇ ਦਾ ਸ਼ਹਿਰ' ਅਖਵਾਉਂਦਾ ਜੋਹਾਨਸਬਰਗ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਸ੍ਰੀਲੰਕਾ",
-          "ਕਿਊਬਾ",
-          "ਮੈਡਾਗਾਸਕਰ",
-          "ਬੋਰਨਿਓ"
+          "ਨਾਈਜੀਰੀਆ",
+          "ਮਿਸਰ",
+          "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
+          "ਸੇਨੇਗਲ"
         ],
-        "explanation": "ਮੈਡਾਗਾਸਕਰ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਮੋਜ਼ਾਮਬੀਕ ਦੇ ਪੂਰਬ ਵੱਲ ਹੈ ਅਤੇ ਮੁੱਖ ਅਫ਼ਰੀਕਾ ਤੋਂ ਮੋਜ਼ਾਮਬੀਕ ਚੈਨਲ ਰਾਹੀਂ ਵੱਖ ਹੈ।"
+        "explanation": "1886 ਵਿੱਚ ਨੇੜਲੀਆਂ ਵਿਟਵਾਟਰਸਰੈਂਡ ਪਹਾੜੀਆਂ ਵਿੱਚ ਸੋਨਾ ਮਿਲਿਆ ਸੀ।"
       }
     }
   },
   {
     "id": "WGE-001-CP027-Q012",
     "cpId": "WGE-001-CP027",
-    "objective": "namib-atlantic-coast",
+    "objective": "port-louis",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -510,41 +510,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which desert lies along Namibia’s Atlantic coast?",
+        "stem": "Port Louis is the capital of which African island country?",
         "options": [
-          "Gobi",
-          "Namib",
-          "Sahara",
-          "Kalahari"
+          "Seychelles",
+          "Mauritius",
+          "Madagascar",
+          "Comoros"
         ],
-        "explanation": "The Namib is a coastal desert along the Atlantic side of Namibia; cold offshore waters help maintain aridity."
+        "explanation": "Many people of Indian origin live in this country."
       },
       "hi": {
-        "stem": "नामीबिया के अटलांटिक तट पर कौन-सा मरुस्थल है?",
+        "stem": "पोर्ट लुई किस अफ्रीकी द्वीपीय देश की राजधानी है?",
         "options": [
-          "गोबी मरुस्थल",
-          "नामिब मरुस्थल",
-          "सहारा",
-          "कालाहारी क्षेत्र"
+          "सेशेल्स",
+          "मॉरीशस",
+          "मेडागास्कर",
+          "कोमोरोस"
         ],
-        "explanation": "नामिब नामीबिया के अटलांटिक तट पर स्थित तटीय मरुस्थल है; ठंडा समुद्री जल इसकी शुष्कता बनाए रखने में मदद करता है।"
+        "explanation": "इस देश में भारतीय मूल के बहुत लोग रहते हैं।"
       },
       "pa": {
-        "stem": "ਨਾਮੀਬੀਆ ਦੇ ਐਟਲਾਂਟਿਕ ਤਟ ਨਾਲ ਕਿਹੜਾ ਮਾਰੂਥਲ ਲੱਗਦਾ ਹੈ?",
+        "stem": "ਪੋਰਟ ਲੂਈਸ ਕਿਹੜੇ ਅਫ਼ਰੀਕੀ ਟਾਪੂ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
         "options": [
-          "ਗੋਬੀ ਮਾਰੂਥਲ",
-          "ਨਾਮਿਬ ਮਾਰੂਥਲ",
-          "ਸਹਾਰਾ",
-          "ਕਾਲਾਹਾਰੀ ਖੇਤਰ"
+          "ਸੇਸ਼ੇਲਜ਼",
+          "ਮਾਰੀਸ਼ਸ",
+          "ਮੈਡਾਗਾਸਕਰ",
+          "ਕੋਮੋਰੋਸ"
         ],
-        "explanation": "ਨਾਮਿਬ ਨਾਮੀਬੀਆ ਦੇ ਐਟਲਾਂਟਿਕ ਤਟ ਨਾਲ ਲੱਗਦਾ ਤਟੀ ਮਾਰੂਥਲ ਹੈ; ਠੰਢਾ ਸਮੁੰਦਰੀ ਪਾਣੀ ਇਸਦੀ ਖੁਸ਼ਕੀ ਬਣਾਈ ਰੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਦੇਸ਼ ਵਿੱਚ ਭਾਰਤੀ ਮੂਲ ਦੇ ਬਹੁਤ ਲੋਕ ਰਹਿੰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP027-Q013",
     "cpId": "WGE-001-CP027",
-    "objective": "drakensberg-south-africa-lesotho",
+    "objective": "sierra-leone-name",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -555,41 +555,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which range forms part of the escarpment between South Africa and Lesotho?",
+        "stem": "The name of which West African country means 'Lion Mountains'?",
         "options": [
-          "Drakensberg",
-          "Atlas",
-          "Alps",
-          "EthiopianHighlands"
+          "Sierra Leone",
+          "Liberia",
+          "Ghana",
+          "Cameroon"
         ],
-        "explanation": "The Drakensberg is part of the Great Escarpment and runs along the Lesotho–South Africa region."
+        "explanation": "Portuguese sailors gave the name in the 15th century. The capital is Freetown."
       },
       "hi": {
-        "stem": "दक्षिण अफ्रीका और लेसोथो के बीच कगार का भाग कौन-सी पर्वत-श्रेणी बनाती है?",
+        "stem": "पश्चिमी अफ्रीका के किस देश के नाम का अर्थ 'सिंह पर्वत' है?",
         "options": [
-          "ड्रैकन्सबर्ग पर्वत",
-          "एटलस पर्वत",
-          "आल्प्स",
-          "इथियोपियाई उच्चभूमि"
+          "सिएरा लियोन",
+          "लाइबेरिया",
+          "घाना",
+          "कैमरून"
         ],
-        "explanation": "ड्रैकन्सबर्ग महान कगार का भाग है और लेसोथो–दक्षिण अफ्रीका क्षेत्र के साथ फैला है।"
+        "explanation": "पुर्तगाली नाविकों ने 15वीं शताब्दी में यह नाम दिया। इसकी राजधानी फ्रीटाउन है।"
       },
       "pa": {
-        "stem": "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਅਤੇ ਲੇਸੋਥੋ ਵਿਚਕਾਰ ਪਹਾੜੀ ਕਿਨਾਰੇ ਦਾ ਹਿੱਸਾ ਕਿਹੜੀ ਲੜੀ ਬਣਾਉਂਦੀ ਹੈ?",
+        "stem": "ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਦੇ ਕਿਹੜੇ ਦੇਸ਼ ਦੇ ਨਾਂ ਦਾ ਅਰਥ 'ਸ਼ੇਰ ਪਹਾੜ' ਹੈ?",
         "options": [
-          "ਡ੍ਰੈਕਨਜ਼ਬਰਗ ਪਹਾੜ",
-          "ਐਟਲਸ ਪਹਾੜ",
-          "ਆਲਪਸ",
-          "ਇਥੋਪੀਆਈ ਉੱਚਭੂਮੀ"
+          "ਸੀਏਰਾ ਲਿਓਨ",
+          "ਲਾਈਬੇਰੀਆ",
+          "ਘਾਨਾ",
+          "ਕੈਮਰੂਨ"
         ],
-        "explanation": "ਡ੍ਰੈਕਨਜ਼ਬਰਗ ਮਹਾਨ ਕਿਨਾਰੇ ਦਾ ਹਿੱਸਾ ਹੈ ਅਤੇ ਲੇਸੋਥੋ–ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਖੇਤਰ ਨਾਲ ਫੈਲਿਆ ਹੈ।"
+        "explanation": "ਪੁਰਤਗਾਲੀ ਮਲਾਹਾਂ ਨੇ 15ਵੀਂ ਸਦੀ ਵਿੱਚ ਇਹ ਨਾਂ ਦਿੱਤਾ। ਇਸ ਦੀ ਰਾਜਧਾਨੀ ਫਰੀਟਾਊਨ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP027-Q014",
     "cpId": "WGE-001-CP027",
-    "objective": "kalahari-semiarid-region",
+    "objective": "ethiopia-never-colony",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -600,41 +600,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which semi-arid sandy region spans Botswana and parts of Namibia and South Africa?",
+        "stem": "Which African country defeated Italy at the Battle of Adwa in 1896 and stayed independent?",
         "options": [
-          "Sahara",
-          "Namib",
-          "Atacama",
-          "Kalahari"
+          "Kenya",
+          "Libya",
+          "Somalia",
+          "Ethiopia"
         ],
-        "explanation": "The Kalahari is a broad semi-arid region; it is not uniformly a barren sand desert."
+        "explanation": "Italy occupied it only for a few years, from 1936 to 1941."
       },
       "hi": {
-        "stem": "बोत्सवाना तथा नामीबिया और दक्षिण अफ्रीका के कुछ भागों में कौन-सा अर्ध-शुष्क रेतीला क्षेत्र फैला है?",
+        "stem": "किस अफ्रीकी देश ने 1896 में अडवा के युद्ध में इटली को हराया और स्वतंत्र बना रहा?",
         "options": [
-          "सहारा",
-          "नामिब मरुस्थल",
-          "अटाकामा",
-          "कालाहारी क्षेत्र"
+          "केन्या",
+          "लीबिया",
+          "सोमालिया",
+          "इथियोपिया"
         ],
-        "explanation": "कालाहारी विस्तृत अर्ध-शुष्क क्षेत्र है; यह पूरी तरह बंजर रेतीला मरुस्थल नहीं है।"
+        "explanation": "इटली ने इस पर केवल कुछ वर्ष, 1936 से 1941 तक, कब्ज़ा रखा।"
       },
       "pa": {
-        "stem": "ਬੋਤਸਵਾਨਾ ਅਤੇ ਨਾਮੀਬੀਆ ਤੇ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਦੇ ਕੁਝ ਹਿੱਸਿਆਂ ਵਿੱਚ ਕਿਹੜਾ ਅਰਧ-ਸੁੱਕਾ ਰੇਤੀਲਾ ਖੇਤਰ ਫੈਲਿਆ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਅਫ਼ਰੀਕੀ ਦੇਸ਼ ਨੇ 1896 ਵਿੱਚ ਅਡਵਾ ਦੀ ਲੜਾਈ ਵਿੱਚ ਇਟਲੀ ਨੂੰ ਹਰਾਇਆ ਅਤੇ ਆਜ਼ਾਦ ਰਿਹਾ?",
         "options": [
-          "ਸਹਾਰਾ",
-          "ਨਾਮਿਬ ਮਾਰੂਥਲ",
-          "ਅਟਾਕਾਮਾ",
-          "ਕਾਲਾਹਾਰੀ ਖੇਤਰ"
+          "ਕੀਨੀਆ",
+          "ਲੀਬੀਆ",
+          "ਸੋਮਾਲੀਆ",
+          "ਇਥੋਪੀਆ"
         ],
-        "explanation": "ਕਾਲਾਹਾਰੀ ਵਿਸ਼ਾਲ ਅਰਧ-ਸੁੱਕਾ ਖੇਤਰ ਹੈ; ਇਹ ਹਰ ਥਾਂ ਬੰਜਰ ਰੇਤੀਲਾ ਮਾਰੂਥਲ ਨਹੀਂ ਹੈ।"
+        "explanation": "ਇਟਲੀ ਨੇ ਇਸ ਉੱਤੇ ਸਿਰਫ਼ ਕੁਝ ਸਾਲ, 1936 ਤੋਂ 1941 ਤੱਕ, ਕਬਜ਼ਾ ਰੱਖਿਆ।"
       }
     }
   },
   {
     "id": "WGE-001-CP027-Q015",
     "cpId": "WGE-001-CP027",
-    "objective": "gulf-guinea-west-africa-coast",
+    "objective": "niger-gulf",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -645,41 +645,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which gulf indents the coast of West Africa south of Ghana and Nigeria?",
+        "stem": "The Niger River falls into which gulf?",
         "options": [
-          "GulfTonkin",
-          "PersianGulf",
-          "GuineaGulf",
-          "GulfMexico"
+          "Gulf of Aden",
+          "Gulf of Suez",
+          "Gulf of Guinea",
+          "Gulf of Sidra"
         ],
-        "explanation": "The Gulf of Guinea is the Atlantic gulf along the coast of West Africa."
+        "explanation": "It forms a large oil-rich delta in Nigeria."
       },
       "hi": {
-        "stem": "घाना और नाइजीरिया के दक्षिण में पश्चिमी अफ्रीका के तट पर कौन-सी खाड़ी है?",
+        "stem": "नाइजर नदी किस खाड़ी में गिरती है?",
         "options": [
-          "टोंकिन की खाड़ी",
-          "फ़ारस की खाड़ी",
+          "अदन की खाड़ी",
+          "स्वेज़ की खाड़ी",
           "गिनी की खाड़ी",
-          "मैक्सिको की खाड़ी"
+          "सिदरा की खाड़ी"
         ],
-        "explanation": "गिनी की खाड़ी पश्चिमी अफ्रीका के तट से लगी अटलांटिक खाड़ी है।"
+        "explanation": "यह नाइजीरिया में तेल से समृद्ध बड़ा डेल्टा बनाती है।"
       },
       "pa": {
-        "stem": "ਘਾਨਾ ਅਤੇ ਨਾਈਜੀਰੀਆ ਦੇ ਦੱਖਣ ਵੱਲ ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਦੇ ਤਟ ਉੱਤੇ ਕਿਹੜੀ ਖਾੜੀ ਹੈ?",
+        "stem": "ਨਾਈਜਰ ਦਰਿਆ ਕਿਹੜੀ ਖਾੜੀ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ?",
         "options": [
-          "ਟੋਂਕਿਨ ਦੀ ਖਾੜੀ",
-          "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ",
+          "ਅਦਨ ਦੀ ਖਾੜੀ",
+          "ਸੁਏਜ਼ ਦੀ ਖਾੜੀ",
           "ਗਿਨੀ ਦੀ ਖਾੜੀ",
-          "ਮੈਕਸੀਕੋ ਦੀ ਖਾੜੀ"
+          "ਸਿਦਰਾ ਦੀ ਖਾੜੀ"
         ],
-        "explanation": "ਗਿਨੀ ਦੀ ਖਾੜੀ ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਦੇ ਤਟ ਨਾਲ ਲੱਗਦੀ ਐਟਲਾਂਟਿਕ ਖਾੜੀ ਹੈ।"
+        "explanation": "ਇਹ ਨਾਈਜੀਰੀਆ ਵਿੱਚ ਤੇਲ ਨਾਲ ਭਰਪੂਰ ਵੱਡਾ ਡੈਲਟਾ ਬਣਾਉਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP027-Q016",
     "cpId": "WGE-001-CP027",
-    "objective": "lesotho-enclave-africa",
+    "objective": "african-un-members",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -690,34 +690,34 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which African country is completely surrounded by South Africa?",
+        "stem": "How many African countries are members of the United Nations?",
         "options": [
-          "Madagascar",
-          "Lesotho",
-          "Ghana",
-          "Uganda"
+          "27",
+          "54",
+          "44",
+          "65"
         ],
-        "explanation": "Lesotho is an independent sovereign country completely surrounded by South Africa. This makes it an enclave state, unlike nearby countries that have boundaries with more than one neighbour."
+        "explanation": "South Sudan was the last to join, in 2011."
       },
       "hi": {
-        "stem": "कौन-सा अफ्रीकी देश पूरी तरह दक्षिण अफ्रीका से घिरा है?",
+        "stem": "कितने अफ्रीकी देश संयुक्त राष्ट्र के सदस्य हैं?",
         "options": [
-          "मेडागास्कर",
-          "लेसोथो",
-          "घाना",
-          "युगांडा"
+          "27",
+          "54",
+          "44",
+          "65"
         ],
-        "explanation": "लेसोथो एक स्वतंत्र संप्रभु देश है जो पूरी तरह दक्षिण अफ्रीका से घिरा है। इसलिए यह एक एन्क्लेव राज्य है, जबकि आसपास के अन्य देशों की सीमाएँ एक से अधिक पड़ोसियों से मिलती हैं।"
+        "explanation": "सबसे अंत में, 2011 में, दक्षिण सूडान सदस्य बना।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਅਫ਼ਰੀਕੀ ਦੇਸ਼ ਪੂਰੀ ਤਰ੍ਹਾਂ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਨਾਲ ਘਿਰਿਆ ਹੋਇਆ ਹੈ?",
+        "stem": "ਕਿੰਨੇ ਅਫ਼ਰੀਕੀ ਦੇਸ਼ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦੇ ਮੈਂਬਰ ਹਨ?",
         "options": [
-          "ਮੈਡਾਗਾਸਕਰ",
-          "ਲੇਸੋਥੋ",
-          "ਘਾਨਾ",
-          "ਯੂਗਾਂਡਾ"
+          "27",
+          "54",
+          "44",
+          "65"
         ],
-        "explanation": "ਲੇਸੋਥੋ ਇੱਕ ਆਜ਼ਾਦ ਸਰਬਭੌਮ ਦੇਸ਼ ਹੈ ਜੋ ਪੂਰੀ ਤਰ੍ਹਾਂ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਨਾਲ ਘਿਰਿਆ ਹੋਇਆ ਹੈ। ਇਸ ਲਈ ਇਹ ਇੱਕ ਐਨਕਲੇਵ ਰਾਜ ਹੈ, ਜਦਕਿ ਨੇੜਲੇ ਹੋਰ ਦੇਸ਼ਾਂ ਦੀਆਂ ਸਰਹੱਦਾਂ ਇੱਕ ਤੋਂ ਵੱਧ ਪੜੋਸੀਆਂ ਨਾਲ ਮਿਲਦੀਆਂ ਹਨ।"
+        "explanation": "ਸਭ ਤੋਂ ਅਖ਼ੀਰ ਵਿੱਚ, 2011 ਵਿੱਚ, ਦੱਖਣੀ ਸੂਡਾਨ ਮੈਂਬਰ ਬਣਿਆ।"
       }
     },
     "authoringReviewApproved": true
@@ -725,7 +725,7 @@
   {
     "id": "WGE-001-CP027-Q017",
     "cpId": "WGE-001-CP027",
-    "objective": "cape-good-hope-southwest-africa",
+    "objective": "gambia-senegal",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -736,41 +736,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which country includes the Cape of Good Hope near the southwestern tip of Africa?",
+        "stem": "Which narrow country is surrounded by Senegal on three sides?",
         "options": [
-          "SouthAfrica",
-          "Egypt",
-          "Nigeria",
-          "Kenya"
+          "The Gambia",
+          "Togo",
+          "Rwanda",
+          "Malawi"
         ],
-        "explanation": "The Cape of Good Hope is in South Africa; Cape Agulhas, farther southeast, is Africa’s southernmost point."
+        "explanation": "It lies along the Gambia River and is the smallest country on the African mainland."
       },
       "hi": {
-        "stem": "अफ्रीका के दक्षिण-पश्चिमी सिरे के पास केप ऑफ गुड होप किस देश में है?",
+        "stem": "कौन-सा सँकरा देश तीन ओर से सेनेगल से घिरा है?",
         "options": [
-          "दक्षिण अफ्रीका",
-          "मिस्र",
-          "नाइजीरिया",
-          "केन्या"
+          "गाम्बिया",
+          "टोगो",
+          "रवांडा",
+          "मलावी"
         ],
-        "explanation": "केप ऑफ गुड होप दक्षिण अफ्रीका में है; इससे दक्षिण-पूर्व में केप अगुलहास अफ्रीका का सबसे दक्षिणी बिंदु है।"
+        "explanation": "यह गाम्बिया नदी के साथ फैला है और अफ्रीका की मुख्य भूमि का सबसे छोटा देश है।"
       },
       "pa": {
-        "stem": "ਅਫ਼ਰੀਕਾ ਦੇ ਦੱਖਣ-ਪੱਛਮੀ ਸਿਰੇ ਨੇੜੇ ਕੇਪ ਆਫ਼ ਗੁੱਡ ਹੋਪ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+        "stem": "ਕਿਹੜਾ ਤੰਗ ਦੇਸ਼ ਤਿੰਨ ਪਾਸਿਓਂ ਸੇਨੇਗਲ ਨਾਲ ਘਿਰਿਆ ਹੈ?",
         "options": [
-          "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
-          "ਮਿਸਰ",
-          "ਨਾਈਜੀਰੀਆ",
-          "ਕੀਨੀਆ"
+          "ਗਾਂਬੀਆ",
+          "ਟੋਗੋ",
+          "ਰਵਾਂਡਾ",
+          "ਮਲਾਵੀ"
         ],
-        "explanation": "ਕੇਪ ਆਫ਼ ਗੁੱਡ ਹੋਪ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਹੈ; ਇਸ ਤੋਂ ਹੋਰ ਦੱਖਣ-ਪੂਰਬ ਵੱਲ ਕੇਪ ਅਗੁਲਹਾਸ ਅਫ਼ਰੀਕਾ ਦਾ ਸਭ ਤੋਂ ਦੱਖਣੀ ਬਿੰਦੂ ਹੈ।"
+        "explanation": "ਇਹ ਗਾਂਬੀਆ ਦਰਿਆ ਦੇ ਨਾਲ-ਨਾਲ ਫੈਲਿਆ ਹੈ ਅਤੇ ਅਫ਼ਰੀਕਾ ਦੀ ਮੁੱਖ ਧਰਤੀ ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਦੇਸ਼ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP027-Q018",
     "cpId": "WGE-001-CP027",
-    "objective": "blue-white-nile-confluence-khartoum",
+    "objective": "africa-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-REG-M49",
@@ -781,34 +781,34 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "The Blue Nile and White Nile meet at which city?",
+        "stem": "Consider the following statements:\nI. Uganda is a landlocked country.\nII. Morocco has a coast on both the Atlantic Ocean and the Mediterranean Sea.\nIII. Madagascar lies in the Atlantic Ocean.\nHow many of the above statements are correct?",
         "options": [
-          "Cairo",
-          "Juba",
-          "AddisAbaba",
-          "Khartoum"
+          "Only one",
+          "All three",
+          "None",
+          "Only two"
         ],
-        "explanation": "The Blue Nile and White Nile meet at Khartoum, the capital of Sudan."
+        "explanation": "Statement III is wrong. Madagascar lies in the Indian Ocean."
       },
       "hi": {
-        "stem": "नीली नील और श्वेत नील किस शहर में मिलती हैं?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. युगांडा स्थलरुद्ध देश है।\nII. मोरक्को का तट अटलांटिक महासागर और भूमध्य सागर दोनों पर है।\nIII. मेडागास्कर अटलांटिक महासागर में है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "काहिरा",
-          "जूबा",
-          "अदीस अबाबा",
-          "खार्तूम"
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं",
+          "केवल दो"
         ],
-        "explanation": "नीली नील और श्वेत नील सूडान की राजधानी खार्तूम में मिलती हैं।"
+        "explanation": "कथन III गलत है। मेडागास्कर हिंद महासागर में है।"
       },
       "pa": {
-        "stem": "ਨੀਲਾ ਨੀਲ ਅਤੇ ਚਿੱਟਾ ਨੀਲ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਮਿਲਦੇ ਹਨ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਯੂਗਾਂਡਾ ਨੂੰ ਕੋਈ ਸਮੁੰਦਰੀ ਤੱਟ ਨਹੀਂ ਲੱਗਦਾ।\nII. ਮੋਰਾਕੋ ਦਾ ਤੱਟ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਅਤੇ ਭੂ-ਮੱਧ ਸਾਗਰ ਦੋਵਾਂ ਉੱਤੇ ਹੈ।\nIII. ਮੈਡਾਗਾਸਕਰ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਕਾਹਿਰਾ",
-          "ਜੂਬਾ",
-          "ਅਦੀਸ ਅਬਾਬਾ",
-          "ਖਾਰਤੂਮ"
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ",
+          "ਸਿਰਫ਼ ਦੋ"
         ],
-        "explanation": "ਨੀਲਾ ਨੀਲ ਅਤੇ ਚਿੱਟਾ ਨੀਲ ਸੁਡਾਨ ਦੀ ਰਾਜਧਾਨੀ ਖਾਰਤੂਮ ਵਿੱਚ ਮਿਲਦੇ ਹਨ।"
+        "explanation": "ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਮੈਡਾਗਾਸਕਰ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਹੈ।"
       }
     }
   }

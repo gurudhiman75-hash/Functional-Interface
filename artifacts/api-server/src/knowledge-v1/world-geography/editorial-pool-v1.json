@@ -15383,5 +15383,4211 @@
     "explanation": "ਸਹੀ ਜੋੜੇ: ਹੇਰਾਤ — ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ; ਕੈਂਡੀ — ਸ੍ਰੀਲੰਕਾ; ਮੁਲਤਾਨ — ਪਾਕਿਸਤਾਨ; ਸਿਲਹਟ — ਬੰਗਲਾਦੇਸ਼।"
    }
   }
+ },
+ "WGE-001-CP026-Q-VP-REGION-IDENTIFY-EUROPE-IBERIAN": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Greece, Albania and Bulgaria lie on which peninsula?",
+    "options": [
+     "Iberian Peninsula",
+     "Scandinavian Peninsula",
+     "Kola Peninsula",
+     "Balkan Peninsula"
+    ],
+    "explanation": "It lies between the Adriatic Sea and the Black Sea."
+   },
+   "hi": {
+    "stem": "यूनान, अल्बानिया और बुल्गारिया किस प्रायद्वीप पर हैं?",
+    "options": [
+     "आइबेरियन प्रायद्वीप",
+     "स्कैंडिनेवियाई प्रायद्वीप",
+     "कोला प्रायद्वीप",
+     "बाल्कन प्रायद्वीप"
+    ],
+    "explanation": "यह एड्रियाटिक सागर और काला सागर के बीच है।"
+   },
+   "pa": {
+    "stem": "ਯੂਨਾਨ, ਅਲਬਾਨੀਆ ਅਤੇ ਬੁਲਗਾਰੀਆ ਕਿਹੜੇ ਪ੍ਰਾਇਦੀਪ ਉੱਤੇ ਹਨ?",
+    "options": [
+     "ਆਈਬੇਰੀਅਨ ਪ੍ਰਾਇਦੀਪ",
+     "ਸਕੈਂਡੀਨੇਵੀਆ ਪ੍ਰਾਇਦੀਪ",
+     "ਕੋਲਾ ਪ੍ਰਾਇਦੀਪ",
+     "ਬਾਲਕਨ ਪ੍ਰਾਇਦੀਪ"
+    ],
+    "explanation": "ਇਹ ਐਡਰੀਆਟਿਕ ਸਾਗਰ ਅਤੇ ਕਾਲਾ ਸਾਗਰ ਵਿਚਕਾਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-MATCH-EUROPE-IBERIAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Cologne\nB. Rome\nC. Berlin\nD. Paris\n1. Rhine\n2. Seine\n3. Tiber\n4. Spree",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-3, C-4, D-2",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "Cologne — Rhine; Rome — Tiber; Berlin — Spree; Paris — Seine."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. कोलोन\nB. रोम\nC. बर्लिन\nD. पेरिस\n1. राइन\n2. सीन\n3. टाइबर\n4. स्प्रे",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-3, C-4, D-2",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "कोलोन — राइन; रोम — टाइबर; बर्लिन — स्प्रे; पेरिस — सीन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕੋਲੋਨ\nB. ਰੋਮ\nC. ਬਰਲਿਨ\nD. ਪੈਰਿਸ\n1. ਰਾਈਨ\n2. ਸੀਨ\n3. ਟਾਈਬਰ\n4. ਸਪ੍ਰੇ",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-3, C-4, D-2",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ਕੋਲੋਨ — ਰਾਈਨ; ਰੋਮ — ਟਾਈਬਰ; ਬਰਲਿਨ — ਸਪ੍ਰੇ; ਪੈਰਿਸ — ਸੀਨ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-IDENTIFY-EUROPE-SCANDINAVIAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which sea separates Italy from the Balkan Peninsula?",
+    "options": [
+     "Aegean Sea",
+     "North Sea",
+     "Adriatic Sea",
+     "Baltic Sea"
+    ],
+    "explanation": "Croatia and Albania lie on its eastern coast."
+   },
+   "hi": {
+    "stem": "कौन-सा सागर इटली को बाल्कन प्रायद्वीप से अलग करता है?",
+    "options": [
+     "एजियन सागर",
+     "उत्तरी सागर",
+     "एड्रियाटिक सागर",
+     "बाल्टिक सागर"
+    ],
+    "explanation": "क्रोएशिया और अल्बानिया इसके पूर्वी तट पर हैं।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜਾ ਸਾਗਰ ਇਟਲੀ ਨੂੰ ਬਾਲਕਨ ਪ੍ਰਾਇਦੀਪ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ?",
+    "options": [
+     "ਏਜੀਅਨ ਸਾਗਰ",
+     "ਉੱਤਰੀ ਸਾਗਰ",
+     "ਐਡਰੀਆਟਿਕ ਸਾਗਰ",
+     "ਬਾਲਟਿਕ ਸਾਗਰ"
+    ],
+    "explanation": "ਕਰੋਏਸ਼ੀਆ ਅਤੇ ਅਲਬਾਨੀਆ ਇਸ ਦੇ ਪੂਰਬੀ ਤੱਟ ਉੱਤੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-MATCH-EUROPE-SCANDINAVIAN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Lithuania\nB. Slovenia\nC. Croatia\nD. Estonia\n1. Zagreb\n2. Vilnius\n3. Ljubljana\n4. Tallinn",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-2, C-3, D-4"
+    ],
+    "explanation": "Lithuania — Vilnius; Slovenia — Ljubljana; Croatia — Zagreb; Estonia — Tallinn."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. लिथुआनिया\nB. स्लोवेनिया\nC. क्रोएशिया\nD. एस्टोनिया\n1. ज़ाग्रेब\n2. विल्नियस\n3. ल्युब्लियाना\n4. तालिन",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-2, C-3, D-4"
+    ],
+    "explanation": "लिथुआनिया — विल्नियस; स्लोवेनिया — ल्युब्लियाना; क्रोएशिया — ज़ाग्रेब; एस्टोनिया — तालिन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਲਿਥੁਆਨੀਆ\nB. ਸਲੋਵੇਨੀਆ\nC. ਕਰੋਏਸ਼ੀਆ\nD. ਐਸਟੋਨੀਆ\n1. ਜ਼ਾਗਰੇਬ\n2. ਵਿਲਨੀਅਸ\n3. ਲਿਊਬਲਿਆਨਾ\n4. ਤਾਲਿਨ",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-2, C-3, D-4"
+    ],
+    "explanation": "ਲਿਥੁਆਨੀਆ — ਵਿਲਨੀਅਸ; ਸਲੋਵੇਨੀਆ — ਲਿਊਬਲਿਆਨਾ; ਕਰੋਏਸ਼ੀਆ — ਜ਼ਾਗਰੇਬ; ਐਸਟੋਨੀਆ — ਤਾਲਿਨ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-IDENTIFY-EUROPE-JUTLAND": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which sea lies between Greece and Türkiye?",
+    "options": [
+     "Adriatic Sea",
+     "Aegean Sea",
+     "Black Sea",
+     "Irish Sea"
+    ],
+    "explanation": "It has hundreds of islands, and most of them belong to Greece."
+   },
+   "hi": {
+    "stem": "यूनान और तुर्किये के बीच कौन-सा सागर है?",
+    "options": [
+     "एड्रियाटिक सागर",
+     "एजियन सागर",
+     "काला सागर",
+     "आयरिश सागर"
+    ],
+    "explanation": "इसमें सैकड़ों द्वीप हैं, जिनमें से अधिकांश यूनान के हैं।"
+   },
+   "pa": {
+    "stem": "ਯੂਨਾਨ ਅਤੇ ਤੁਰਕੀ ਵਿਚਕਾਰ ਕਿਹੜਾ ਸਾਗਰ ਹੈ?",
+    "options": [
+     "ਐਡਰੀਆਟਿਕ ਸਾਗਰ",
+     "ਏਜੀਅਨ ਸਾਗਰ",
+     "ਕਾਲਾ ਸਾਗਰ",
+     "ਆਇਰਿਸ਼ ਸਾਗਰ"
+    ],
+    "explanation": "ਇਸ ਵਿੱਚ ਸੈਂਕੜੇ ਟਾਪੂ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ਬਹੁਤੇ ਯੂਨਾਨ ਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-MATCH-EUROPE-JUTLAND": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Highest peak and country: Europe)",
+    "options": [
+     "Mount Olympus — Greece",
+     "Grossglockner — Bulgaria",
+     "Zugspitze — Russia",
+     "Mount Elbrus — Germany"
+    ],
+    "explanation": "The correct pairs are: Mount Olympus — Greece; Grossglockner — Austria; Zugspitze — Germany; Mount Elbrus — Russia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (सबसे ऊँची चोटी और देश: यूरोप)",
+    "options": [
+     "माउंट ओलंपस — यूनान",
+     "ग्रोसग्लॉकनर — बुल्गारिया",
+     "त्सुगश्पित्से — रूस",
+     "माउंट एल्ब्रुस — जर्मनी"
+    ],
+    "explanation": "सही युग्म: माउंट ओलंपस — यूनान; ग्रोसग्लॉकनर — ऑस्ट्रिया; त्सुगश्पित्से — जर्मनी; माउंट एल्ब्रुस — रूस।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਅਤੇ ਦੇਸ਼: ਯੂਰਪ)",
+    "options": [
+     "ਮਾਊਂਟ ਓਲੰਪਸ — ਯੂਨਾਨ",
+     "ਗਰੌਸਗਲੌਕਨਰ — ਬੁਲਗਾਰੀਆ",
+     "ਸੁਗਸ਼ਪਿਤਸੇ — ਰੂਸ",
+     "ਮਾਊਂਟ ਐਲਬਰੁਸ — ਜਰਮਨੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਮਾਊਂਟ ਓਲੰਪਸ — ਯੂਨਾਨ; ਗਰੌਸਗਲੌਕਨਰ — ਆਸਟਰੀਆ; ਸੁਗਸ਼ਪਿਤਸੇ — ਜਰਮਨੀ; ਮਾਊਂਟ ਐਲਬਰੁਸ — ਰੂਸ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-IDENTIFY-EUROPE-ITALIAN": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Sweden, Finland, Estonia and Poland all have a coast on which sea?",
+    "options": [
+     "Baltic Sea",
+     "Black Sea",
+     "Adriatic Sea",
+     "Caspian Sea"
+    ],
+    "explanation": "Its water is only slightly salty because many rivers fall into it."
+   },
+   "hi": {
+    "stem": "स्वीडन, फ़िनलैंड, एस्टोनिया और पोलैंड, सभी का तट किस सागर पर है?",
+    "options": [
+     "बाल्टिक सागर",
+     "काला सागर",
+     "एड्रियाटिक सागर",
+     "कैस्पियन सागर"
+    ],
+    "explanation": "इसका जल बहुत कम खारा है, क्योंकि इसमें अनेक नदियाँ गिरती हैं।"
+   },
+   "pa": {
+    "stem": "ਸਵੀਡਨ, ਫਿਨਲੈਂਡ, ਐਸਟੋਨੀਆ ਅਤੇ ਪੋਲੈਂਡ, ਸਾਰਿਆਂ ਦਾ ਤੱਟ ਕਿਹੜੇ ਸਾਗਰ ਉੱਤੇ ਹੈ?",
+    "options": [
+     "ਬਾਲਟਿਕ ਸਾਗਰ",
+     "ਕਾਲਾ ਸਾਗਰ",
+     "ਐਡਰੀਆਟਿਕ ਸਾਗਰ",
+     "ਕੈਸਪੀਅਨ ਸਾਗਰ"
+    ],
+    "explanation": "ਇਸ ਦਾ ਪਾਣੀ ਬਹੁਤ ਘੱਟ ਖਾਰਾ ਹੈ, ਕਿਉਂਕਿ ਇਸ ਵਿੱਚ ਬਹੁਤ ਸਾਰੇ ਦਰਿਆ ਡਿੱਗਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-MATCH-EUROPE-ITALIAN": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Po\nB. Vistula\nC. Seine\nD. Danube\n1. Adriatic Sea\n2. Black Sea\n3. Baltic Sea\n4. English Channel",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "Po — Adriatic Sea; Vistula — Baltic Sea; Seine — English Channel; Danube — Black Sea."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. पो\nB. विस्तुला\nC. सीन\nD. डेन्यूब\n1. एड्रियाटिक सागर\n2. काला सागर\n3. बाल्टिक सागर\n4. इंग्लिश चैनल",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "पो — एड्रियाटिक सागर; विस्तुला — बाल्टिक सागर; सीन — इंग्लिश चैनल; डेन्यूब — काला सागर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਪੋ\nB. ਵਿਸਤੁਲਾ\nC. ਸੀਨ\nD. ਡੈਨਿਊਬ\n1. ਐਡਰੀਆਟਿਕ ਸਾਗਰ\n2. ਕਾਲਾ ਸਾਗਰ\n3. ਬਾਲਟਿਕ ਸਾਗਰ\n4. ਇੰਗਲਿਸ਼ ਚੈਨਲ",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "ਪੋ — ਐਡਰੀਆਟਿਕ ਸਾਗਰ; ਵਿਸਤੁਲਾ — ਬਾਲਟਿਕ ਸਾਗਰ; ਸੀਨ — ਇੰਗਲਿਸ਼ ਚੈਨਲ; ਡੈਨਿਊਬ — ਕਾਲਾ ਸਾਗਰ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-IDENTIFY-EUROPE-ALPS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which sea lies between Great Britain and Denmark?",
+    "options": [
+     "Aegean Sea",
+     "Black Sea",
+     "Mediterranean Sea",
+     "North Sea"
+    ],
+    "explanation": "The Dogger Bank, a rich fishing ground, lies in it."
+   },
+   "hi": {
+    "stem": "ग्रेट ब्रिटेन और डेनमार्क के बीच कौन-सा सागर है?",
+    "options": [
+     "एजियन सागर",
+     "काला सागर",
+     "भूमध्य सागर",
+     "उत्तरी सागर"
+    ],
+    "explanation": "मछली पकड़ने का समृद्ध क्षेत्र डॉगर बैंक इसी में है।"
+   },
+   "pa": {
+    "stem": "ਗ੍ਰੇਟ ਬ੍ਰਿਟੇਨ ਅਤੇ ਡੈਨਮਾਰਕ ਵਿਚਕਾਰ ਕਿਹੜਾ ਸਾਗਰ ਹੈ?",
+    "options": [
+     "ਏਜੀਅਨ ਸਾਗਰ",
+     "ਕਾਲਾ ਸਾਗਰ",
+     "ਭੂ-ਮੱਧ ਸਾਗਰ",
+     "ਉੱਤਰੀ ਸਾਗਰ"
+    ],
+    "explanation": "ਮੱਛੀਆਂ ਫੜਨ ਦਾ ਚੰਗਾ ਖੇਤਰ ਡੌਗਰ ਬੈਂਕ ਇਸੇ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-MATCH-EUROPE-ALPS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (European country and capital)",
+    "options": [
+     "Czech Republic — Belgrade",
+     "Croatia — Dublin",
+     "Estonia — Tallinn",
+     "Ukraine — Prague"
+    ],
+    "explanation": "The correct pairs are: Estonia — Tallinn; Czech Republic — Prague; Croatia — Zagreb; Ukraine — Kyiv."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (यूरोपीय देश और राजधानी)",
+    "options": [
+     "चेक गणराज्य — बेलग्रेड",
+     "क्रोएशिया — डबलिन",
+     "एस्टोनिया — तालिन",
+     "यूक्रेन — प्राग"
+    ],
+    "explanation": "सही युग्म: एस्टोनिया — तालिन; चेक गणराज्य — प्राग; क्रोएशिया — ज़ाग्रेब; यूक्रेन — कीव।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਯੂਰਪੀ ਦੇਸ਼ ਅਤੇ ਰਾਜਧਾਨੀ)",
+    "options": [
+     "ਚੈੱਕ ਗਣਰਾਜ — ਬੇਲਗ੍ਰੇਡ",
+     "ਕਰੋਏਸ਼ੀਆ — ਡਬਲਿਨ",
+     "ਐਸਟੋਨੀਆ — ਤਾਲਿਨ",
+     "ਯੂਕਰੇਨ — ਪ੍ਰਾਗ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਐਸਟੋਨੀਆ — ਤਾਲਿਨ; ਚੈੱਕ ਗਣਰਾਜ — ਪ੍ਰਾਗ; ਕਰੋਏਸ਼ੀਆ — ਜ਼ਾਗਰੇਬ; ਯੂਕਰੇਨ — ਕੀਵ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-IDENTIFY-EUROPE-PYRENEES": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The Rhine and the Rhône both rise in which mountains?",
+    "options": [
+     "Urals",
+     "Pyrenees",
+     "Alps",
+     "Carpathians"
+    ],
+    "explanation": "The Rhine flows north to the North Sea, while the Rhône flows south to the Mediterranean Sea."
+   },
+   "hi": {
+    "stem": "राइन और रोन, दोनों नदियाँ किन पर्वतों से निकलती हैं?",
+    "options": [
+     "यूराल",
+     "पाइरेनीज़",
+     "आल्प्स",
+     "कार्पेथियन"
+    ],
+    "explanation": "राइन उत्तर की ओर उत्तरी सागर में और रोन दक्षिण की ओर भूमध्य सागर में गिरती है।"
+   },
+   "pa": {
+    "stem": "ਰਾਈਨ ਅਤੇ ਰੋਨ, ਦੋਵੇਂ ਦਰਿਆ ਕਿਹੜੇ ਪਹਾੜਾਂ ਤੋਂ ਨਿਕਲਦੇ ਹਨ?",
+    "options": [
+     "ਯੂਰਾਲ",
+     "ਪਾਇਰੇਨੀਜ਼",
+     "ਐਲਪਸ",
+     "ਕਾਰਪੇਥੀਅਨ"
+    ],
+    "explanation": "ਰਾਈਨ ਉੱਤਰ ਵੱਲ ਉੱਤਰੀ ਸਾਗਰ ਵਿੱਚ ਅਤੇ ਰੋਨ ਦੱਖਣ ਵੱਲ ਭੂ-ਮੱਧ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-MATCH-EUROPE-PYRENEES": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Paris\nB. Venice\nC. Oxford\nD. Aberdeen\n1. Queen of the Adriatic\n2. Granite City\n3. City of Dreaming Spires\n4. City of Light",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-4, B-1, C-3, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "Paris — City of Light; Venice — Queen of the Adriatic; Oxford — City of Dreaming Spires; Aberdeen — Granite City."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. पेरिस\nB. वेनिस\nC. ऑक्सफ़ोर्ड\nD. एबरडीन\n1. एड्रियाटिक की रानी\n2. ग्रेनाइट शहर\n3. सपनीले शिखरों का शहर\n4. प्रकाश का शहर",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-4, B-1, C-3, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "पेरिस — प्रकाश का शहर; वेनिस — एड्रियाटिक की रानी; ऑक्सफ़ोर्ड — सपनीले शिखरों का शहर; एबरडीन — ग्रेनाइट शहर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਪੈਰਿਸ\nB. ਵੇਨਿਸ\nC. ਔਕਸਫ਼ੋਰਡ\nD. ਐਬਰਡੀਨ\n1. ਐਡਰੀਆਟਿਕ ਦੀ ਰਾਣੀ\n2. ਗ੍ਰੇਨਾਈਟ ਸ਼ਹਿਰ\n3. ਸੁਪਨਮਈ ਮੀਨਾਰਾਂ ਦਾ ਸ਼ਹਿਰ\n4. ਰੌਸ਼ਨੀ ਦਾ ਸ਼ਹਿਰ",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-4, B-1, C-3, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "ਪੈਰਿਸ — ਰੌਸ਼ਨੀ ਦਾ ਸ਼ਹਿਰ; ਵੇਨਿਸ — ਐਡਰੀਆਟਿਕ ਦੀ ਰਾਣੀ; ਔਕਸਫ਼ੋਰਡ — ਸੁਪਨਮਈ ਮੀਨਾਰਾਂ ਦਾ ਸ਼ਹਿਰ; ਐਬਰਡੀਨ — ਗ੍ਰੇਨਾਈਟ ਸ਼ਹਿਰ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-IDENTIFY-EUROPE-CARPATHIANS": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which mountains form a curve through Slovakia, Ukraine and Romania?",
+    "options": [
+     "Alps",
+     "Carpathians",
+     "Pyrenees",
+     "Apennines"
+    ],
+    "explanation": "They form the eastern part of Europe's young fold mountains."
+   },
+   "hi": {
+    "stem": "कौन-से पर्वत स्लोवाकिया, यूक्रेन और रोमानिया से होकर चाप बनाते हैं?",
+    "options": [
+     "आल्प्स",
+     "कार्पेथियन",
+     "पाइरेनीज़",
+     "एपेनाइन"
+    ],
+    "explanation": "ये यूरोप के नवीन वलित पर्वतों का पूर्वी भाग हैं।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਪਹਾੜ ਸਲੋਵਾਕੀਆ, ਯੂਕਰੇਨ ਅਤੇ ਰੋਮਾਨੀਆ ਵਿੱਚੋਂ ਕਮਾਨ ਵਾਂਗ ਲੰਘਦੇ ਹਨ?",
+    "options": [
+     "ਐਲਪਸ",
+     "ਕਾਰਪੇਥੀਅਨ",
+     "ਪਾਇਰੇਨੀਜ਼",
+     "ਐਪੇਨਾਈਨ"
+    ],
+    "explanation": "ਇਹ ਯੂਰਪ ਦੇ ਨਵੇਂ ਵਲਦਾਰ ਪਹਾੜਾਂ ਦਾ ਪੂਰਬੀ ਹਿੱਸਾ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-MATCH-EUROPE-CARPATHIANS": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Mount Olympus\nB. Musala\nC. Zugspitze\nD. Ben Nevis\n1. Greece\n2. Germany\n3. Bulgaria\n4. United Kingdom",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-1, D-4",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "Mount Olympus — Greece; Musala — Bulgaria; Zugspitze — Germany; Ben Nevis — United Kingdom."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. माउंट ओलंपस\nB. मुसाला\nC. त्सुगश्पित्से\nD. बेन नेविस\n1. यूनान\n2. जर्मनी\n3. बुल्गारिया\n4. यूनाइटेड किंगडम",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-1, D-4",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "माउंट ओलंपस — यूनान; मुसाला — बुल्गारिया; त्सुगश्पित्से — जर्मनी; बेन नेविस — यूनाइटेड किंगडम।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮਾਊਂਟ ਓਲੰਪਸ\nB. ਮੁਸਾਲਾ\nC. ਸੁਗਸ਼ਪਿਤਸੇ\nD. ਬੈੱਨ ਨੇਵਿਸ\n1. ਯੂਨਾਨ\n2. ਜਰਮਨੀ\n3. ਬੁਲਗਾਰੀਆ\n4. ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-1, D-4",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "ਮਾਊਂਟ ਓਲੰਪਸ — ਯੂਨਾਨ; ਮੁਸਾਲਾ — ਬੁਲਗਾਰੀਆ; ਸੁਗਸ਼ਪਿਤਸੇ — ਜਰਮਨੀ; ਬੈੱਨ ਨੇਵਿਸ — ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-IDENTIFY-EUROPE-NORTH-PLAIN": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of these is NOT one of the three Baltic States?",
+    "options": [
+     "Belarus",
+     "Estonia",
+     "Latvia",
+     "Lithuania"
+    ],
+    "explanation": "Belarus has no coast on the Baltic Sea."
+   },
+   "hi": {
+    "stem": "इनमें से कौन-सा तीन बाल्टिक देशों में शामिल नहीं है?",
+    "options": [
+     "बेलारूस",
+     "एस्टोनिया",
+     "लातविया",
+     "लिथुआनिया"
+    ],
+    "explanation": "बेलारूस का बाल्टिक सागर पर कोई तट नहीं है।"
+   },
+   "pa": {
+    "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਤਿੰਨ ਬਾਲਟਿਕ ਦੇਸ਼ਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹੈ?",
+    "options": [
+     "ਬੇਲਾਰੂਸ",
+     "ਐਸਟੋਨੀਆ",
+     "ਲਾਤਵੀਆ",
+     "ਲਿਥੁਆਨੀਆ"
+    ],
+    "explanation": "ਬੇਲਾਰੂਸ ਦਾ ਬਾਲਟਿਕ ਸਾਗਰ ਉੱਤੇ ਕੋਈ ਤੱਟ ਨਹੀਂ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-MATCH-EUROPE-NORTH-PLAIN": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (European river and the sea it falls into)",
+    "options": [
+     "Volga — Adriatic Sea",
+     "Seine — Mediterranean Sea",
+     "Rhône — English Channel",
+     "Vistula — Baltic Sea"
+    ],
+    "explanation": "The correct pairs are: Vistula — Baltic Sea; Volga — Caspian Sea; Seine — English Channel; Rhône — Mediterranean Sea."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (यूरोप की नदी और जिस सागर में गिरती है)",
+    "options": [
+     "वोल्गा — एड्रियाटिक सागर",
+     "सीन — भूमध्य सागर",
+     "रोन — इंग्लिश चैनल",
+     "विस्तुला — बाल्टिक सागर"
+    ],
+    "explanation": "सही युग्म: विस्तुला — बाल्टिक सागर; वोल्गा — कैस्पियन सागर; सीन — इंग्लिश चैनल; रोन — भूमध्य सागर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਯੂਰਪ ਦਾ ਦਰਿਆ ਅਤੇ ਜਿਸ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ)",
+    "options": [
+     "ਵੋਲਗਾ — ਐਡਰੀਆਟਿਕ ਸਾਗਰ",
+     "ਸੀਨ — ਭੂ-ਮੱਧ ਸਾਗਰ",
+     "ਰੋਨ — ਇੰਗਲਿਸ਼ ਚੈਨਲ",
+     "ਵਿਸਤੁਲਾ — ਬਾਲਟਿਕ ਸਾਗਰ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਵਿਸਤੁਲਾ — ਬਾਲਟਿਕ ਸਾਗਰ; ਵੋਲਗਾ — ਕੈਸਪੀਅਨ ਸਾਗਰ; ਸੀਨ — ਇੰਗਲਿਸ਼ ਚੈਨਲ; ਰੋਨ — ਭੂ-ਮੱਧ ਸਾਗਰ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-IDENTIFY-EUROPE-BALTIC": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which is the largest island of Europe?",
+    "options": [
+     "Ireland",
+     "Great Britain",
+     "Sicily",
+     "Corsica"
+    ],
+    "explanation": "England, Scotland and Wales are on this island."
+   },
+   "hi": {
+    "stem": "यूरोप का सबसे बड़ा द्वीप कौन-सा है?",
+    "options": [
+     "आयरलैंड",
+     "ग्रेट ब्रिटेन",
+     "सिसिली",
+     "कोर्सिका"
+    ],
+    "explanation": "इंग्लैंड, स्कॉटलैंड और वेल्स इसी द्वीप पर हैं।"
+   },
+   "pa": {
+    "stem": "ਯੂਰਪ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਟਾਪੂ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+     "ਆਇਰਲੈਂਡ",
+     "ਗ੍ਰੇਟ ਬ੍ਰਿਟੇਨ",
+     "ਸਿਸਲੀ",
+     "ਕੋਰਸਿਕਾ"
+    ],
+    "explanation": "ਇੰਗਲੈਂਡ, ਸਕਾਟਲੈਂਡ ਅਤੇ ਵੇਲਜ਼ ਇਸੇ ਟਾਪੂ ਉੱਤੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-MATCH-EUROPE-BALTIC": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Lisbon\nB. Berlin\nC. Vienna\nD. Prague\n1. Vltava\n2. Spree\n3. Tagus\n4. Danube",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "Lisbon — Tagus; Berlin — Spree; Vienna — Danube; Prague — Vltava."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. लिस्बन\nB. बर्लिन\nC. वियना\nD. प्राग\n1. व्लतावा\n2. स्प्रे\n3. टैगस\n4. डेन्यूब",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "लिस्बन — टैगस; बर्लिन — स्प्रे; वियना — डेन्यूब; प्राग — व्लतावा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਲਿਸਬਨ\nB. ਬਰਲਿਨ\nC. ਵੀਆਨਾ\nD. ਪ੍ਰਾਗ\n1. ਵਲਤਾਵਾ\n2. ਸਪ੍ਰੇ\n3. ਟੈਗਸ\n4. ਡੈਨਿਊਬ",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "ਲਿਸਬਨ — ਟੈਗਸ; ਬਰਲਿਨ — ਸਪ੍ਰੇ; ਵੀਆਨਾ — ਡੈਨਿਊਬ; ਪ੍ਰਾਗ — ਵਲਤਾਵਾ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-IDENTIFY-EUROPE-ADRIATIC": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of these is a Nordic country?",
+    "options": [
+     "Finland",
+     "Austria",
+     "Spain",
+     "Bulgaria"
+    ],
+    "explanation": "Denmark, Iceland, Norway and Sweden are the other Nordic countries."
+   },
+   "hi": {
+    "stem": "इनमें से कौन-सा नॉर्डिक देश है?",
+    "options": [
+     "फ़िनलैंड",
+     "ऑस्ट्रिया",
+     "स्पेन",
+     "बुल्गारिया"
+    ],
+    "explanation": "डेनमार्क, आइसलैंड, नॉर्वे और स्वीडन अन्य नॉर्डिक देश हैं।"
+   },
+   "pa": {
+    "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਨੌਰਡਿਕ ਦੇਸ਼ ਹੈ?",
+    "options": [
+     "ਫਿਨਲੈਂਡ",
+     "ਆਸਟਰੀਆ",
+     "ਸਪੇਨ",
+     "ਬੁਲਗਾਰੀਆ"
+    ],
+    "explanation": "ਡੈਨਮਾਰਕ, ਆਈਸਲੈਂਡ, ਨਾਰਵੇ ਅਤੇ ਸਵੀਡਨ ਬਾਕੀ ਨੌਰਡਿਕ ਦੇਸ਼ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-MATCH-EUROPE-ADRIATIC": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Czech Republic\nB. Lithuania\nC. Latvia\nD. Croatia\n1. Prague\n2. Riga\n3. Zagreb\n4. Vilnius",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "Czech Republic — Prague; Lithuania — Vilnius; Latvia — Riga; Croatia — Zagreb."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. चेक गणराज्य\nB. लिथुआनिया\nC. लातविया\nD. क्रोएशिया\n1. प्राग\n2. रीगा\n3. ज़ाग्रेब\n4. विल्नियस",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "चेक गणराज्य — प्राग; लिथुआनिया — विल्नियस; लातविया — रीगा; क्रोएशिया — ज़ाग्रेब।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਚੈੱਕ ਗਣਰਾਜ\nB. ਲਿਥੁਆਨੀਆ\nC. ਲਾਤਵੀਆ\nD. ਕਰੋਏਸ਼ੀਆ\n1. ਪ੍ਰਾਗ\n2. ਰੀਗਾ\n3. ਜ਼ਾਗਰੇਬ\n4. ਵਿਲਨੀਅਸ",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "ਚੈੱਕ ਗਣਰਾਜ — ਪ੍ਰਾਗ; ਲਿਥੁਆਨੀਆ — ਵਿਲਨੀਅਸ; ਲਾਤਵੀਆ — ਰੀਗਾ; ਕਰੋਏਸ਼ੀਆ — ਜ਼ਾਗਰੇਬ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-IDENTIFY-EUROPE-NORTH-SEA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The fertile plain of the River Po is in which country?",
+    "options": [
+     "Spain",
+     "Norway",
+     "Greece",
+     "Italy"
+    ],
+    "explanation": "Milan and Turin lie in this plain, south of the Alps."
+   },
+   "hi": {
+    "stem": "पो नदी का उपजाऊ मैदान किस देश में है?",
+    "options": [
+     "स्पेन",
+     "नॉर्वे",
+     "यूनान",
+     "इटली"
+    ],
+    "explanation": "मिलान और ट्यूरिन आल्प्स के दक्षिण में इसी मैदान में हैं।"
+   },
+   "pa": {
+    "stem": "ਪੋ ਦਰਿਆ ਦਾ ਉਪਜਾਊ ਮੈਦਾਨ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਸਪੇਨ",
+     "ਨਾਰਵੇ",
+     "ਯੂਨਾਨ",
+     "ਇਟਲੀ"
+    ],
+    "explanation": "ਮਿਲਾਨ ਅਤੇ ਟਿਊਰਿਨ ਐਲਪਸ ਦੇ ਦੱਖਣ ਵੱਲ ਇਸੇ ਮੈਦਾਨ ਵਿੱਚ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-MATCH-EUROPE-NORTH-SEA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (European city and nickname)",
+    "options": [
+     "Oxford — Granite City",
+     "Aberdeen — Eternal City",
+     "Venice — Queen of the Adriatic",
+     "Paris — City of Dreaming Spires"
+    ],
+    "explanation": "The correct pairs are: Venice — Queen of the Adriatic; Oxford — City of Dreaming Spires; Aberdeen — Granite City; Paris — City of Light."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (यूरोप का शहर और उपनाम)",
+    "options": [
+     "ऑक्सफ़ोर्ड — ग्रेनाइट शहर",
+     "एबरडीन — शाश्वत शहर",
+     "वेनिस — एड्रियाटिक की रानी",
+     "पेरिस — सपनीले शिखरों का शहर"
+    ],
+    "explanation": "सही युग्म: वेनिस — एड्रियाटिक की रानी; ऑक्सफ़ोर्ड — सपनीले शिखरों का शहर; एबरडीन — ग्रेनाइट शहर; पेरिस — प्रकाश का शहर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਯੂਰਪ ਦਾ ਸ਼ਹਿਰ ਅਤੇ ਉਪਨਾਮ)",
+    "options": [
+     "ਔਕਸਫ਼ੋਰਡ — ਗ੍ਰੇਨਾਈਟ ਸ਼ਹਿਰ",
+     "ਐਬਰਡੀਨ — ਸਦੀਵੀ ਸ਼ਹਿਰ",
+     "ਵੇਨਿਸ — ਐਡਰੀਆਟਿਕ ਦੀ ਰਾਣੀ",
+     "ਪੈਰਿਸ — ਸੁਪਨਮਈ ਮੀਨਾਰਾਂ ਦਾ ਸ਼ਹਿਰ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਵੇਨਿਸ — ਐਡਰੀਆਟਿਕ ਦੀ ਰਾਣੀ; ਔਕਸਫ਼ੋਰਡ — ਸੁਪਨਮਈ ਮੀਨਾਰਾਂ ਦਾ ਸ਼ਹਿਰ; ਐਬਰਡੀਨ — ਗ੍ਰੇਨਾਈਟ ਸ਼ਹਿਰ; ਪੈਰਿਸ — ਰੌਸ਼ਨੀ ਦਾ ਸ਼ਹਿਰ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-IDENTIFY-EUROPE-BLACK-SEA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The Sea of Azov, the shallowest sea in the world, is joined to which sea?",
+    "options": [
+     "Baltic Sea",
+     "North Sea",
+     "Black Sea",
+     "Red Sea"
+    ],
+    "explanation": "The Kerch Strait joins the two seas."
+   },
+   "hi": {
+    "stem": "विश्व का सबसे उथला सागर, अज़ोव सागर, किस सागर से जुड़ा है?",
+    "options": [
+     "बाल्टिक सागर",
+     "उत्तरी सागर",
+     "काला सागर",
+     "लाल सागर"
+    ],
+    "explanation": "केर्च जलडमरूमध्य दोनों सागरों को जोड़ता है।"
+   },
+   "pa": {
+    "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਘੱਟ ਡੂੰਘਾ ਸਾਗਰ, ਅਜ਼ੋਵ ਸਾਗਰ, ਕਿਹੜੇ ਸਾਗਰ ਨਾਲ ਜੁੜਿਆ ਹੈ?",
+    "options": [
+     "ਬਾਲਟਿਕ ਸਾਗਰ",
+     "ਉੱਤਰੀ ਸਾਗਰ",
+     "ਕਾਲਾ ਸਾਗਰ",
+     "ਲਾਲ ਸਾਗਰ"
+    ],
+    "explanation": "ਕੇਰਚ ਜਲਡਮਰੂ ਦੋਵਾਂ ਸਾਗਰਾਂ ਨੂੰ ਜੋੜਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP026-Q-VP-REGION-MATCH-EUROPE-BLACK-SEA": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Mount Elbrus\nB. Mount Olympus\nC. Grossglockner\nD. Zugspitze\n1. Austria\n2. Greece\n3. Russia\n4. Germany",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "Mount Elbrus — Russia; Mount Olympus — Greece; Grossglockner — Austria; Zugspitze — Germany."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. माउंट एल्ब्रुस\nB. माउंट ओलंपस\nC. ग्रोसग्लॉकनर\nD. त्सुगश्पित्से\n1. ऑस्ट्रिया\n2. यूनान\n3. रूस\n4. जर्मनी",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "माउंट एल्ब्रुस — रूस; माउंट ओलंपस — यूनान; ग्रोसग्लॉकनर — ऑस्ट्रिया; त्सुगश्पित्से — जर्मनी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮਾਊਂਟ ਐਲਬਰੁਸ\nB. ਮਾਊਂਟ ਓਲੰਪਸ\nC. ਗਰੌਸਗਲੌਕਨਰ\nD. ਸੁਗਸ਼ਪਿਤਸੇ\n1. ਆਸਟਰੀਆ\n2. ਯੂਨਾਨ\n3. ਰੂਸ\n4. ਜਰਮਨੀ",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "ਮਾਊਂਟ ਐਲਬਰੁਸ — ਰੂਸ; ਮਾਊਂਟ ਓਲੰਪਸ — ਯੂਨਾਨ; ਗਰੌਸਗਲੌਕਨਰ — ਆਸਟਰੀਆ; ਸੁਗਸ਼ਪਿਤਸੇ — ਜਰਮਨੀ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-IDENTIFY-AFRICA-SAHEL": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Nairobi is the largest city of which East African country?",
+    "options": [
+     "Tanzania",
+     "Uganda",
+     "Ethiopia",
+     "Kenya"
+    ],
+    "explanation": "A national park with lions lies right next to this city."
+   },
+   "hi": {
+    "stem": "नैरोबी पूर्वी अफ्रीका के किस देश का सबसे बड़ा शहर है?",
+    "options": [
+     "तंज़ानिया",
+     "युगांडा",
+     "इथियोपिया",
+     "केन्या"
+    ],
+    "explanation": "इस शहर से सटा हुआ एक राष्ट्रीय उद्यान है, जिसमें शेर रहते हैं।"
+   },
+   "pa": {
+    "stem": "ਨੈਰੋਬੀ ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਦੇ ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਹੈ?",
+    "options": [
+     "ਤਨਜ਼ਾਨੀਆ",
+     "ਯੂਗਾਂਡਾ",
+     "ਇਥੋਪੀਆ",
+     "ਕੀਨੀਆ"
+    ],
+    "explanation": "ਇਸ ਸ਼ਹਿਰ ਦੇ ਨਾਲ ਲੱਗਦਾ ਇੱਕ ਕੌਮੀ ਪਾਰਕ ਹੈ, ਜਿਸ ਵਿੱਚ ਸ਼ੇਰ ਰਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-MATCH-AFRICA-SAHEL": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Madagascar\nB. Mali\nC. Sudan\nD. Morocco\n1. Rabat\n2. Khartoum\n3. Antananarivo\n4. Bamako",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "Madagascar — Antananarivo; Mali — Bamako; Sudan — Khartoum; Morocco — Rabat."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. मेडागास्कर\nB. माली\nC. सूडान\nD. मोरक्को\n1. रबात\n2. ख़ार्तूम\n3. अंतानानारिवो\n4. बमाको",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "मेडागास्कर — अंतानानारिवो; माली — बमाको; सूडान — ख़ार्तूम; मोरक्को — रबात।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮੈਡਾਗਾਸਕਰ\nB. ਮਾਲੀ\nC. ਸੂਡਾਨ\nD. ਮੋਰਾਕੋ\n1. ਰਬਾਤ\n2. ਖ਼ਾਰਤੂਮ\n3. ਅੰਤਾਨਾਨਾਰੀਵੋ\n4. ਬਮਾਕੋ",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "ਮੈਡਾਗਾਸਕਰ — ਅੰਤਾਨਾਨਾਰੀਵੋ; ਮਾਲੀ — ਬਮਾਕੋ; ਸੂਡਾਨ — ਖ਼ਾਰਤੂਮ; ਮੋਰਾਕੋ — ਰਬਾਤ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-IDENTIFY-AFRICA-HORN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Somalia, Ethiopia, Eritrea and Djibouti are together called the:",
+    "options": [
+     "Maghreb",
+     "Sahel",
+     "Horn of Africa",
+     "Cape Region"
+    ],
+    "explanation": "The region juts out into the sea like the horn of an animal."
+   },
+   "hi": {
+    "stem": "सोमालिया, इथियोपिया, इरिट्रिया और जिबूती को मिलाकर क्या कहते हैं?",
+    "options": [
+     "मग़रिब",
+     "साहेल",
+     "अफ्रीका का सींग",
+     "केप क्षेत्र"
+    ],
+    "explanation": "यह क्षेत्र पशु के सींग की तरह समुद्र में निकला हुआ है।"
+   },
+   "pa": {
+    "stem": "ਸੋਮਾਲੀਆ, ਇਥੋਪੀਆ, ਐਰੀਟ੍ਰੀਆ ਅਤੇ ਜਿਬੂਤੀ ਨੂੰ ਮਿਲਾ ਕੇ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਮਗ਼ਰਿਬ",
+     "ਸਾਹੇਲ",
+     "ਅਫ਼ਰੀਕਾ ਦਾ ਸਿੰਗ",
+     "ਕੇਪ ਖੇਤਰ"
+    ],
+    "explanation": "ਇਹ ਖੇਤਰ ਪਸ਼ੂ ਦੇ ਸਿੰਗ ਵਾਂਗ ਸਮੁੰਦਰ ਵਿੱਚ ਨਿਕਲਿਆ ਹੋਇਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-MATCH-AFRICA-HORN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Timbuktu\nB. Alexandria\nC. Durban\nD. Casablanca\n1. Mali\n2. Egypt\n3. Morocco\n4. South Africa",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "Timbuktu — Mali; Alexandria — Egypt; Durban — South Africa; Casablanca — Morocco."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. टिम्बकटू\nB. अलेक्जेंड्रिया\nC. डरबन\nD. कैसाब्लांका\n1. माली\n2. मिस्र\n3. मोरक्को\n4. दक्षिण अफ्रीका",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "टिम्बकटू — माली; अलेक्जेंड्रिया — मिस्र; डरबन — दक्षिण अफ्रीका; कैसाब्लांका — मोरक्को।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਟਿੰਬਕਟੂ\nB. ਸਿਕੰਦਰੀਆ\nC. ਡਰਬਨ\nD. ਕੈਸਾਬਲਾਂਕਾ\n1. ਮਾਲੀ\n2. ਮਿਸਰ\n3. ਮੋਰਾਕੋ\n4. ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ਟਿੰਬਕਟੂ — ਮਾਲੀ; ਸਿਕੰਦਰੀਆ — ਮਿਸਰ; ਡਰਬਨ — ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ; ਕੈਸਾਬਲਾਂਕਾ — ਮੋਰਾਕੋ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-IDENTIFY-AFRICA-MAGHREB": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "The region of Morocco, Algeria and Tunisia is known as the:",
+    "options": [
+     "Sahel",
+     "Maghreb",
+     "Savanna",
+     "Horn of Africa"
+    ],
+    "explanation": "The Arabic word means 'the west' or the place of sunset."
+   },
+   "hi": {
+    "stem": "मोरक्को, अल्जीरिया और ट्यूनीशिया के क्षेत्र को क्या कहते हैं?",
+    "options": [
+     "साहेल",
+     "मग़रिब",
+     "सवाना",
+     "अफ्रीका का सींग"
+    ],
+    "explanation": "इस अरबी शब्द का अर्थ 'पश्चिम' या सूर्यास्त का स्थान है।"
+   },
+   "pa": {
+    "stem": "ਮੋਰਾਕੋ, ਅਲਜੀਰੀਆ ਅਤੇ ਟਿਊਨੀਸ਼ੀਆ ਦੇ ਖੇਤਰ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਸਾਹੇਲ",
+     "ਮਗ਼ਰਿਬ",
+     "ਸਵਾਨਾ",
+     "ਅਫ਼ਰੀਕਾ ਦਾ ਸਿੰਗ"
+    ],
+    "explanation": "ਇਸ ਅਰਬੀ ਸ਼ਬਦ ਦਾ ਅਰਥ 'ਪੱਛਮ' ਜਾਂ ਸੂਰਜ ਡੁੱਬਣ ਦੀ ਥਾਂ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-MATCH-AFRICA-MAGHREB": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (National park and country: Africa)",
+    "options": [
+     "Bwindi — Uganda",
+     "Etosha — Tanzania",
+     "Serengeti — Namibia",
+     "Virunga — Kenya"
+    ],
+    "explanation": "The correct pairs are: Bwindi — Uganda; Etosha — Namibia; Serengeti — Tanzania; Virunga — DR Congo."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (राष्ट्रीय उद्यान और देश: अफ्रीका)",
+    "options": [
+     "ब्विंडी — युगांडा",
+     "एटोशा — तंज़ानिया",
+     "सेरेनगेटी — नामीबिया",
+     "विरुंगा — केन्या"
+    ],
+    "explanation": "सही युग्म: ब्विंडी — युगांडा; एटोशा — नामीबिया; सेरेनगेटी — तंज़ानिया; विरुंगा — कांगो लोकतांत्रिक गणराज्य।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਕੌਮੀ ਪਾਰਕ ਅਤੇ ਦੇਸ਼: ਅਫ਼ਰੀਕਾ)",
+    "options": [
+     "ਬਵਿੰਡੀ — ਯੂਗਾਂਡਾ",
+     "ਏਟੋਸ਼ਾ — ਤਨਜ਼ਾਨੀਆ",
+     "ਸੇਰੇਨਗੇਟੀ — ਨਾਮੀਬੀਆ",
+     "ਵਿਰੁੰਗਾ — ਕੀਨੀਆ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਬਵਿੰਡੀ — ਯੂਗਾਂਡਾ; ਏਟੋਸ਼ਾ — ਨਾਮੀਬੀਆ; ਸੇਰੇਨਗੇਟੀ — ਤਨਜ਼ਾਨੀਆ; ਵਿਰੁੰਗਾ — ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-IDENTIFY-AFRICA-CONGO-BASIN": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The second largest rainforest in the world is in which basin?",
+    "options": [
+     "Congo Basin",
+     "Chad Basin",
+     "Nile Basin",
+     "Kalahari Basin"
+    ],
+    "explanation": "Only the Amazon rainforest is larger."
+   },
+   "hi": {
+    "stem": "विश्व का दूसरा सबसे बड़ा वर्षावन किस बेसिन में है?",
+    "options": [
+     "कांगो बेसिन",
+     "चाड बेसिन",
+     "नील बेसिन",
+     "कालाहारी बेसिन"
+    ],
+    "explanation": "केवल अमेज़न का वर्षावन इससे बड़ा है।"
+   },
+   "pa": {
+    "stem": "ਦੁਨੀਆ ਦਾ ਦੂਜਾ ਸਭ ਤੋਂ ਵੱਡਾ ਬਰਸਾਤੀ ਜੰਗਲ ਕਿਹੜੇ ਬੇਸਿਨ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਕਾਂਗੋ ਬੇਸਿਨ",
+     "ਚਾਡ ਬੇਸਿਨ",
+     "ਨੀਲ ਬੇਸਿਨ",
+     "ਕਾਲਾਹਾਰੀ ਬੇਸਿਨ"
+    ],
+    "explanation": "ਸਿਰਫ਼ ਐਮਾਜ਼ਾਨ ਦਾ ਜੰਗਲ ਇਸ ਤੋਂ ਵੱਡਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-MATCH-AFRICA-CONGO-BASIN": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Angola\nB. Sudan\nC. Senegal\nD. Namibia\n1. Dakar\n2. Windhoek\n3. Khartoum\n4. Luanda",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "Angola — Luanda; Sudan — Khartoum; Senegal — Dakar; Namibia — Windhoek."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. अंगोला\nB. सूडान\nC. सेनेगल\nD. नामीबिया\n1. डकार\n2. विंडहोक\n3. ख़ार्तूम\n4. लुआंडा",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "अंगोला — लुआंडा; सूडान — ख़ार्तूम; सेनेगल — डकार; नामीबिया — विंडहोक।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਅੰਗੋਲਾ\nB. ਸੂਡਾਨ\nC. ਸੇਨੇਗਲ\nD. ਨਾਮੀਬੀਆ\n1. ਡਕਾਰ\n2. ਵਿੰਡਹੁਕ\n3. ਖ਼ਾਰਤੂਮ\n4. ਲੁਆਂਡਾ",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "ਅੰਗੋਲਾ — ਲੁਆਂਡਾ; ਸੂਡਾਨ — ਖ਼ਾਰਤੂਮ; ਸੇਨੇਗਲ — ਡਕਾਰ; ਨਾਮੀਬੀਆ — ਵਿੰਡਹੁਕ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-IDENTIFY-AFRICA-ATLAS": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Casablanca is the largest city of which country?",
+    "options": [
+     "Morocco",
+     "Algeria",
+     "Tunisia",
+     "Libya"
+    ],
+    "explanation": "It is a port on the Atlantic coast. The capital is Rabat."
+   },
+   "hi": {
+    "stem": "कैसाब्लांका किस देश का सबसे बड़ा शहर है?",
+    "options": [
+     "मोरक्को",
+     "अल्जीरिया",
+     "ट्यूनीशिया",
+     "लीबिया"
+    ],
+    "explanation": "यह अटलांटिक तट का बंदरगाह है। राजधानी रबात है।"
+   },
+   "pa": {
+    "stem": "ਕੈਸਾਬਲਾਂਕਾ ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਹੈ?",
+    "options": [
+     "ਮੋਰਾਕੋ",
+     "ਅਲਜੀਰੀਆ",
+     "ਟਿਊਨੀਸ਼ੀਆ",
+     "ਲੀਬੀਆ"
+    ],
+    "explanation": "ਇਹ ਅਟਲਾਂਟਿਕ ਤੱਟ ਦੀ ਬੰਦਰਗਾਹ ਹੈ। ਰਾਜਧਾਨੀ ਰਬਾਤ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-MATCH-AFRICA-ATLAS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (African country and capital)",
+    "options": [
+     "Botswana — Maputo",
+     "Mali — Gaborone",
+     "Libya — Khartoum",
+     "Senegal — Dakar"
+    ],
+    "explanation": "The correct pairs are: Senegal — Dakar; Botswana — Gaborone; Mali — Bamako; Libya — Tripoli."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (अफ्रीकी देश और राजधानी)",
+    "options": [
+     "बोत्सवाना — मापुतो",
+     "माली — गाबोरोन",
+     "लीबिया — ख़ार्तूम",
+     "सेनेगल — डकार"
+    ],
+    "explanation": "सही युग्म: सेनेगल — डकार; बोत्सवाना — गाबोरोन; माली — बमाको; लीबिया — त्रिपोली।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਅਫ਼ਰੀਕੀ ਦੇਸ਼ ਅਤੇ ਰਾਜਧਾਨੀ)",
+    "options": [
+     "ਬੋਤਸਵਾਨਾ — ਮਾਪੂਤੋ",
+     "ਮਾਲੀ — ਗਾਬੋਰੋਨ",
+     "ਲੀਬੀਆ — ਖ਼ਾਰਤੂਮ",
+     "ਸੇਨੇਗਲ — ਡਕਾਰ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸੇਨੇਗਲ — ਡਕਾਰ; ਬੋਤਸਵਾਨਾ — ਗਾਬੋਰੋਨ; ਮਾਲੀ — ਬਮਾਕੋ; ਲੀਬੀਆ — ਤ੍ਰਿਪੋਲੀ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-IDENTIFY-AFRICA-ETHIOPIAN-HIGHLANDS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which country is called the 'Roof of Africa' because of its wide highlands?",
+    "options": [
+     "Botswana",
+     "Senegal",
+     "Egypt",
+     "Ethiopia"
+    ],
+    "explanation": "The Blue Nile rises in these highlands."
+   },
+   "hi": {
+    "stem": "विस्तृत उच्चभूमि के कारण किस देश को 'अफ्रीका की छत' कहते हैं?",
+    "options": [
+     "बोत्सवाना",
+     "सेनेगल",
+     "मिस्र",
+     "इथियोपिया"
+    ],
+    "explanation": "नीली नील इसी उच्चभूमि से निकलती है।"
+   },
+   "pa": {
+    "stem": "ਵਿਸ਼ਾਲ ਉੱਚੀ ਧਰਤੀ ਕਾਰਨ ਕਿਹੜੇ ਦੇਸ਼ ਨੂੰ 'ਅਫ਼ਰੀਕਾ ਦੀ ਛੱਤ' ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਬੋਤਸਵਾਨਾ",
+     "ਸੇਨੇਗਲ",
+     "ਮਿਸਰ",
+     "ਇਥੋਪੀਆ"
+    ],
+    "explanation": "ਨੀਲੀ ਨੀਲ ਇਸੇ ਉੱਚੀ ਧਰਤੀ ਤੋਂ ਨਿਕਲਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-MATCH-AFRICA-ETHIOPIAN-HIGHLANDS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Casablanca\nB. Kano\nC. Durban\nD. Mombasa\n1. Kenya\n2. Morocco\n3. South Africa\n4. Nigeria",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "Casablanca — Morocco; Kano — Nigeria; Durban — South Africa; Mombasa — Kenya."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. कैसाब्लांका\nB. कानो\nC. डरबन\nD. मोम्बासा\n1. केन्या\n2. मोरक्को\n3. दक्षिण अफ्रीका\n4. नाइजीरिया",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "कैसाब्लांका — मोरक्को; कानो — नाइजीरिया; डरबन — दक्षिण अफ्रीका; मोम्बासा — केन्या।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕੈਸਾਬਲਾਂਕਾ\nB. ਕਾਨੋ\nC. ਡਰਬਨ\nD. ਮੋਮਬਾਸਾ\n1. ਕੀਨੀਆ\n2. ਮੋਰਾਕੋ\n3. ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ\n4. ਨਾਈਜੀਰੀਆ",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ਕੈਸਾਬਲਾਂਕਾ — ਮੋਰਾਕੋ; ਕਾਨੋ — ਨਾਈਜੀਰੀਆ; ਡਰਬਨ — ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ; ਮੋਮਬਾਸਾ — ਕੀਨੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-IDENTIFY-AFRICA-DRAKENSBERG": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which mountain country is called the 'Kingdom in the Sky'?",
+    "options": [
+     "Zambia",
+     "Ghana",
+     "Lesotho",
+     "Nigeria"
+    ],
+    "explanation": "All of its land is more than 1,000 m above sea level."
+   },
+   "hi": {
+    "stem": "किस पर्वतीय देश को 'आकाश में बसा राज्य' कहा जाता है?",
+    "options": [
+     "ज़ाम्बिया",
+     "घाना",
+     "लेसोथो",
+     "नाइजीरिया"
+    ],
+    "explanation": "इसकी पूरी भूमि समुद्र तल से 1,000 मीटर से अधिक ऊँची है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਪਹਾੜੀ ਦੇਸ਼ ਨੂੰ 'ਅਸਮਾਨ ਵਿੱਚ ਵਸਿਆ ਰਾਜ' ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਜ਼ੈਂਬੀਆ",
+     "ਘਾਨਾ",
+     "ਲੇਸੋਥੋ",
+     "ਨਾਈਜੀਰੀਆ"
+    ],
+    "explanation": "ਇਸ ਦੀ ਸਾਰੀ ਧਰਤੀ ਸਮੁੰਦਰ ਤਲ ਤੋਂ 1,000 ਮੀਟਰ ਤੋਂ ਵੱਧ ਉੱਚੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-MATCH-AFRICA-DRAKENSBERG": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Virunga\nB. Serengeti\nC. Tsavo\nD. Bwindi\n1. Uganda\n2. Kenya\n3. DR Congo\n4. Tanzania",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "Virunga — DR Congo; Serengeti — Tanzania; Tsavo — Kenya; Bwindi — Uganda."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. विरुंगा\nB. सेरेनगेटी\nC. त्सावो\nD. ब्विंडी\n1. युगांडा\n2. केन्या\n3. कांगो लोकतांत्रिक गणराज्य\n4. तंज़ानिया",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "विरुंगा — कांगो लोकतांत्रिक गणराज्य; सेरेनगेटी — तंज़ानिया; त्सावो — केन्या; ब्विंडी — युगांडा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਵਿਰੁੰਗਾ\nB. ਸੇਰੇਨਗੇਟੀ\nC. ਸਾਵੋ\nD. ਬਵਿੰਡੀ\n1. ਯੂਗਾਂਡਾ\n2. ਕੀਨੀਆ\n3. ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ\n4. ਤਨਜ਼ਾਨੀਆ",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "ਵਿਰੁੰਗਾ — ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ; ਸੇਰੇਨਗੇਟੀ — ਤਨਜ਼ਾਨੀਆ; ਸਾਵੋ — ਕੀਨੀਆ; ਬਵਿੰਡੀ — ਯੂਗਾਂਡਾ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-IDENTIFY-AFRICA-EAST-RIFT": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Lake Assal, the lowest point in Africa, is in which country?",
+    "options": [
+     "Egypt",
+     "Djibouti",
+     "Kenya",
+     "Malawi"
+    ],
+    "explanation": "It is a very salty lake about 155 m below sea level."
+   },
+   "hi": {
+    "stem": "अफ्रीका का सबसे निचला स्थान, असल झील, किस देश में है?",
+    "options": [
+     "मिस्र",
+     "जिबूती",
+     "केन्या",
+     "मलावी"
+    ],
+    "explanation": "यह समुद्र तल से लगभग 155 मीटर नीचे बहुत खारी झील है।"
+   },
+   "pa": {
+    "stem": "ਅਫ਼ਰੀਕਾ ਦੀ ਸਭ ਤੋਂ ਨੀਵੀਂ ਥਾਂ, ਅਸਲ ਝੀਲ, ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਮਿਸਰ",
+     "ਜਿਬੂਤੀ",
+     "ਕੀਨੀਆ",
+     "ਮਲਾਵੀ"
+    ],
+    "explanation": "ਇਹ ਸਮੁੰਦਰ ਤਲ ਤੋਂ ਲਗਭਗ 155 ਮੀਟਰ ਨੀਵੀਂ ਬਹੁਤ ਖਾਰੀ ਝੀਲ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-MATCH-AFRICA-EAST-RIFT": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Ras Dashen\nB. Mount Sinai\nC. Kilimanjaro\nD. Toubkal\n1. Morocco\n2. Ethiopia\n3. Tanzania\n4. Egypt",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "Ras Dashen — Ethiopia; Mount Sinai — Egypt; Kilimanjaro — Tanzania; Toubkal — Morocco."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. रास दाशेन\nB. माउंट सिनाई\nC. किलिमंजारो\nD. तुबकाल\n1. मोरक्को\n2. इथियोपिया\n3. तंज़ानिया\n4. मिस्र",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "रास दाशेन — इथियोपिया; माउंट सिनाई — मिस्र; किलिमंजारो — तंज़ानिया; तुबकाल — मोरक्को।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਰਾਸ ਦਾਸ਼ੇਨ\nB. ਮਾਊਂਟ ਸਿਨਾਈ\nC. ਕਿਲੀਮੰਜਾਰੋ\nD. ਤੁਬਕਾਲ\n1. ਮੋਰਾਕੋ\n2. ਇਥੋਪੀਆ\n3. ਤਨਜ਼ਾਨੀਆ\n4. ਮਿਸਰ",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "ਰਾਸ ਦਾਸ਼ੇਨ — ਇਥੋਪੀਆ; ਮਾਊਂਟ ਸਿਨਾਈ — ਮਿਸਰ; ਕਿਲੀਮੰਜਾਰੋ — ਤਨਜ਼ਾਨੀਆ; ਤੁਬਕਾਲ — ਮੋਰਾਕੋ।"
+   }
+  },
+  "sourceIds": [
+   "UIB-WORLD-MOUNTAINS"
+  ]
+ },
+ "WGE-001-CP027-Q-VP-REGION-IDENTIFY-AFRICA-VICTORIA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Lagos is the largest city of which country?",
+    "options": [
+     "Nigeria",
+     "Ghana",
+     "Kenya",
+     "Senegal"
+    ],
+    "explanation": "It is a port on the Gulf of Guinea. The capital is Abuja."
+   },
+   "hi": {
+    "stem": "लागोस किस देश का सबसे बड़ा शहर है?",
+    "options": [
+     "नाइजीरिया",
+     "घाना",
+     "केन्या",
+     "सेनेगल"
+    ],
+    "explanation": "यह गिनी की खाड़ी का बंदरगाह है। राजधानी अबुजा है।"
+   },
+   "pa": {
+    "stem": "ਲਾਗੋਸ ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਹੈ?",
+    "options": [
+     "ਨਾਈਜੀਰੀਆ",
+     "ਘਾਨਾ",
+     "ਕੀਨੀਆ",
+     "ਸੇਨੇਗਲ"
+    ],
+    "explanation": "ਇਹ ਗਿਨੀ ਦੀ ਖਾੜੀ ਦੀ ਬੰਦਰਗਾਹ ਹੈ। ਰਾਜਧਾਨੀ ਅਬੂਜਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-MATCH-AFRICA-VICTORIA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (African city and country)",
+    "options": [
+     "Alexandria — South Africa",
+     "Durban — Egypt",
+     "Timbuktu — Nigeria",
+     "Casablanca — Morocco"
+    ],
+    "explanation": "The correct pairs are: Casablanca — Morocco; Alexandria — Egypt; Durban — South Africa; Timbuktu — Mali."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (अफ्रीकी शहर और देश)",
+    "options": [
+     "अलेक्जेंड्रिया — दक्षिण अफ्रीका",
+     "डरबन — मिस्र",
+     "टिम्बकटू — नाइजीरिया",
+     "कैसाब्लांका — मोरक्को"
+    ],
+    "explanation": "सही युग्म: कैसाब्लांका — मोरक्को; अलेक्जेंड्रिया — मिस्र; डरबन — दक्षिण अफ्रीका; टिम्बकटू — माली।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਅਫ਼ਰੀਕੀ ਸ਼ਹਿਰ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਸਿਕੰਦਰੀਆ — ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
+     "ਡਰਬਨ — ਮਿਸਰ",
+     "ਟਿੰਬਕਟੂ — ਨਾਈਜੀਰੀਆ",
+     "ਕੈਸਾਬਲਾਂਕਾ — ਮੋਰਾਕੋ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕੈਸਾਬਲਾਂਕਾ — ਮੋਰਾਕੋ; ਸਿਕੰਦਰੀਆ — ਮਿਸਰ; ਡਰਬਨ — ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ; ਟਿੰਬਕਟੂ — ਮਾਲੀ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-IDENTIFY-AFRICA-TANGANYIKA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The White Nile leaves Lake Victoria in which country?",
+    "options": [
+     "Kenya",
+     "Egypt",
+     "Sudan",
+     "Uganda"
+    ],
+    "explanation": "It leaves the lake near the town of Jinja."
+   },
+   "hi": {
+    "stem": "श्वेत नील किस देश में विक्टोरिया झील से निकलती है?",
+    "options": [
+     "केन्या",
+     "मिस्र",
+     "सूडान",
+     "युगांडा"
+    ],
+    "explanation": "यह जिंजा शहर के पास झील से बाहर निकलती है।"
+   },
+   "pa": {
+    "stem": "ਚਿੱਟੀ ਨੀਲ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਵਿਕਟੋਰੀਆ ਝੀਲ ਤੋਂ ਨਿਕਲਦੀ ਹੈ?",
+    "options": [
+     "ਕੀਨੀਆ",
+     "ਮਿਸਰ",
+     "ਸੂਡਾਨ",
+     "ਯੂਗਾਂਡਾ"
+    ],
+    "explanation": "ਇਹ ਜਿੰਜਾ ਸ਼ਹਿਰ ਨੇੜੇ ਝੀਲ ਤੋਂ ਬਾਹਰ ਨਿਕਲਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-MATCH-AFRICA-TANGANYIKA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Virunga\nB. Tsavo\nC. Kruger\nD. Bwindi\n1. South Africa\n2. Kenya\n3. Uganda\n4. DR Congo",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "Virunga — DR Congo; Tsavo — Kenya; Kruger — South Africa; Bwindi — Uganda."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. विरुंगा\nB. त्सावो\nC. क्रूगर\nD. ब्विंडी\n1. दक्षिण अफ्रीका\n2. केन्या\n3. युगांडा\n4. कांगो लोकतांत्रिक गणराज्य",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "विरुंगा — कांगो लोकतांत्रिक गणराज्य; त्सावो — केन्या; क्रूगर — दक्षिण अफ्रीका; ब्विंडी — युगांडा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਵਿਰੁੰਗਾ\nB. ਸਾਵੋ\nC. ਕਰੂਗਰ\nD. ਬਵਿੰਡੀ\n1. ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ\n2. ਕੀਨੀਆ\n3. ਯੂਗਾਂਡਾ\n4. ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "ਵਿਰੁੰਗਾ — ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ; ਸਾਵੋ — ਕੀਨੀਆ; ਕਰੂਗਰ — ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ; ਬਵਿੰਡੀ — ਯੂਗਾਂਡਾ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-IDENTIFY-AFRICA-MALAWI": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The Karoo, a dry plateau known for sheep rearing, is in which country?",
+    "options": [
+     "Kenya",
+     "Morocco",
+     "South Africa",
+     "Ghana"
+    ],
+    "explanation": "It covers a large part of the Cape provinces."
+   },
+   "hi": {
+    "stem": "भेड़ पालन के लिए प्रसिद्ध शुष्क पठार कारू किस देश में है?",
+    "options": [
+     "केन्या",
+     "मोरक्को",
+     "दक्षिण अफ्रीका",
+     "घाना"
+    ],
+    "explanation": "यह केप प्रांतों के बड़े भाग में फैला है।"
+   },
+   "pa": {
+    "stem": "ਭੇਡਾਂ ਪਾਲਣ ਲਈ ਮਸ਼ਹੂਰ ਖੁਸ਼ਕ ਪਠਾਰ ਕਾਰੂ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਕੀਨੀਆ",
+     "ਮੋਰਾਕੋ",
+     "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
+     "ਘਾਨਾ"
+    ],
+    "explanation": "ਇਹ ਕੇਪ ਸੂਬਿਆਂ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਫੈਲਿਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-MATCH-AFRICA-MALAWI": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Mountain and country: Africa)",
+    "options": [
+     "Toubkal — Egypt",
+     "Kilimanjaro — Tanzania",
+     "Ras Dashen — South Africa",
+     "Table Mountain — Morocco"
+    ],
+    "explanation": "The correct pairs are: Kilimanjaro — Tanzania; Toubkal — Morocco; Ras Dashen — Ethiopia; Table Mountain — South Africa."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (पर्वत और देश: अफ्रीका)",
+    "options": [
+     "तुबकाल — मिस्र",
+     "किलिमंजारो — तंज़ानिया",
+     "रास दाशेन — दक्षिण अफ्रीका",
+     "टेबल माउंटेन — मोरक्को"
+    ],
+    "explanation": "सही युग्म: किलिमंजारो — तंज़ानिया; तुबकाल — मोरक्को; रास दाशेन — इथियोपिया; टेबल माउंटेन — दक्षिण अफ्रीका।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਪਹਾੜ ਅਤੇ ਦੇਸ਼: ਅਫ਼ਰੀਕਾ)",
+    "options": [
+     "ਤੁਬਕਾਲ — ਮਿਸਰ",
+     "ਕਿਲੀਮੰਜਾਰੋ — ਤਨਜ਼ਾਨੀਆ",
+     "ਰਾਸ ਦਾਸ਼ੇਨ — ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
+     "ਟੇਬਲ ਮਾਊਂਟੇਨ — ਮੋਰਾਕੋ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕਿਲੀਮੰਜਾਰੋ — ਤਨਜ਼ਾਨੀਆ; ਤੁਬਕਾਲ — ਮੋਰਾਕੋ; ਰਾਸ ਦਾਸ਼ੇਨ — ਇਥੋਪੀਆ; ਟੇਬਲ ਮਾਊਂਟੇਨ — ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ।"
+   }
+  },
+  "sourceIds": [
+   "UIB-WORLD-MOUNTAINS"
+  ]
+ },
+ "WGE-001-CP027-Q-VP-REGION-IDENTIFY-AFRICA-CHAD": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Kinshasa, the capital of DR Congo, stands on the bank of which river?",
+    "options": [
+     "Nile",
+     "Congo",
+     "Niger",
+     "Orange"
+    ],
+    "explanation": "Brazzaville, the capital of another country, stands on the opposite bank."
+   },
+   "hi": {
+    "stem": "कांगो लोकतांत्रिक गणराज्य की राजधानी किंशासा किस नदी के किनारे है?",
+    "options": [
+     "नील",
+     "कांगो",
+     "नाइजर",
+     "ऑरेंज"
+    ],
+    "explanation": "सामने के किनारे पर एक अन्य देश की राजधानी ब्राज़ाविल है।"
+   },
+   "pa": {
+    "stem": "ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ ਦੀ ਰਾਜਧਾਨੀ ਕਿਨਸ਼ਾਸਾ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹੈ?",
+    "options": [
+     "ਨੀਲ",
+     "ਕਾਂਗੋ",
+     "ਨਾਈਜਰ",
+     "ਔਰੇਂਜ"
+    ],
+    "explanation": "ਸਾਹਮਣੇ ਕੰਢੇ ਉੱਤੇ ਇੱਕ ਹੋਰ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਬ੍ਰਾਜ਼ਾਵਿਲ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP027-Q-VP-REGION-MATCH-AFRICA-CHAD": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Senegal\nB. Somalia\nC. Angola\nD. Madagascar\n1. Luanda\n2. Mogadishu\n3. Dakar\n4. Antananarivo",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "Senegal — Dakar; Somalia — Mogadishu; Angola — Luanda; Madagascar — Antananarivo."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सेनेगल\nB. सोमालिया\nC. अंगोला\nD. मेडागास्कर\n1. लुआंडा\n2. मोगादिशु\n3. डकार\n4. अंतानानारिवो",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "सेनेगल — डकार; सोमालिया — मोगादिशु; अंगोला — लुआंडा; मेडागास्कर — अंतानानारिवो।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸੇਨੇਗਲ\nB. ਸੋਮਾਲੀਆ\nC. ਅੰਗੋਲਾ\nD. ਮੈਡਾਗਾਸਕਰ\n1. ਲੁਆਂਡਾ\n2. ਮੋਗਾਦੀਸ਼ੂ\n3. ਡਕਾਰ\n4. ਅੰਤਾਨਾਨਾਰੀਵੋ",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "ਸੇਨੇਗਲ — ਡਕਾਰ; ਸੋਮਾਲੀਆ — ਮੋਗਾਦੀਸ਼ੂ; ਅੰਗੋਲਾ — ਲੁਆਂਡਾ; ਮੈਡਾਗਾਸਕਰ — ਅੰਤਾਨਾਨਾਰੀਵੋ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-IDENTIFY-NORTHAMERICA-CANADIAN-SHIELD": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which language do most people speak in the Canadian province of Quebec?",
+    "options": [
+     "French",
+     "Spanish",
+     "German",
+     "Portuguese"
+    ],
+    "explanation": "French people settled here in the early 1600s."
+   },
+   "hi": {
+    "stem": "कनाडा के क्यूबेक प्रांत में अधिकांश लोग कौन-सी भाषा बोलते हैं?",
+    "options": [
+     "फ्रेंच",
+     "स्पेनिश",
+     "जर्मन",
+     "पुर्तगाली"
+    ],
+    "explanation": "1600 के दशक के आरंभ में फ्रांसीसी लोग यहाँ बसे थे।"
+   },
+   "pa": {
+    "stem": "ਕੈਨੇਡਾ ਦੇ ਕਿਊਬੈਕ ਸੂਬੇ ਵਿੱਚ ਬਹੁਤੇ ਲੋਕ ਕਿਹੜੀ ਭਾਸ਼ਾ ਬੋਲਦੇ ਹਨ?",
+    "options": [
+     "ਫ਼ਰਾਂਸੀਸੀ",
+     "ਸਪੇਨੀ",
+     "ਜਰਮਨ",
+     "ਪੁਰਤਗਾਲੀ"
+    ],
+    "explanation": "1600 ਦੇ ਦਹਾਕੇ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਫ਼ਰਾਂਸੀਸੀ ਲੋਕ ਇੱਥੇ ਵਸੇ ਸਨ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-MATCH-NORTHAMERICA-CANADIAN-SHIELD": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Manitoba\nB. Alberta\nC. Saskatchewan\nD. Ontario\n1. Toronto\n2. Winnipeg\n3. Edmonton\n4. Regina",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "Manitoba — Winnipeg; Alberta — Edmonton; Saskatchewan — Regina; Ontario — Toronto."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. मैनिटोबा\nB. अल्बर्टा\nC. सस्केचवान\nD. ओंटारियो\n1. टोरंटो\n2. विनिपेग\n3. एडमॉन्टन\n4. रेजाइना",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "मैनिटोबा — विनिपेग; अल्बर्टा — एडमॉन्टन; सस्केचवान — रेजाइना; ओंटारियो — टोरंटो।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮੈਨੀਟੋਬਾ\nB. ਐਲਬਰਟਾ\nC. ਸਸਕੈਚਵਨ\nD. ਓਨਟਾਰੀਓ\n1. ਟੋਰਾਂਟੋ\n2. ਵਿਨੀਪੈਗ\n3. ਐਡਮਿੰਟਨ\n4. ਰਿਜਾਈਨਾ",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "ਮੈਨੀਟੋਬਾ — ਵਿਨੀਪੈਗ; ਐਲਬਰਟਾ — ਐਡਮਿੰਟਨ; ਸਸਕੈਚਵਨ — ਰਿਜਾਈਨਾ; ਓਨਟਾਰੀਓ — ਟੋਰਾਂਟੋ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-IDENTIFY-NORTHAMERICA-GREAT-PLAINS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which city is known as the 'Big Apple'?",
+    "options": [
+     "Chicago",
+     "Toronto",
+     "Boston",
+     "New York"
+    ],
+    "explanation": "It is the largest city of the USA. The headquarters of the United Nations is here."
+   },
+   "hi": {
+    "stem": "किस शहर को 'बिग एप्पल' कहा जाता है?",
+    "options": [
+     "शिकागो",
+     "टोरंटो",
+     "बोस्टन",
+     "न्यूयॉर्क"
+    ],
+    "explanation": "यह अमेरिका का सबसे बड़ा शहर है। संयुक्त राष्ट्र का मुख्यालय यहीं है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੂੰ 'ਬਿਗ ਐਪਲ' ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਸ਼ਿਕਾਗੋ",
+     "ਟੋਰਾਂਟੋ",
+     "ਬੋਸਟਨ",
+     "ਨਿਊਯਾਰਕ"
+    ],
+    "explanation": "ਇਹ ਅਮਰੀਕਾ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਹੈ। ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਇੱਥੇ ਹੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-MATCH-NORTHAMERICA-GREAT-PLAINS": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Haiti\nB. Honduras\nC. Costa Rica\nD. Bahamas\n1. Nassau\n2. Tegucigalpa\n3. Port-au-Prince\n4. San José",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "Haiti — Port-au-Prince; Honduras — Tegucigalpa; Costa Rica — San José; Bahamas — Nassau."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. हैती\nB. होंडुरास\nC. कोस्टा रिका\nD. बहामास\n1. नासाउ\n2. तेगुसिगाल्पा\n3. पोर्ट-ऑ-प्रिंस\n4. सान होज़े",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "हैती — पोर्ट-ऑ-प्रिंस; होंडुरास — तेगुसिगाल्पा; कोस्टा रिका — सान होज़े; बहामास — नासाउ।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਹੈਤੀ\nB. ਹੋਂਡੁਰਾਸ\nC. ਕੋਸਟਾ ਰੀਕਾ\nD. ਬਹਾਮਾਸ\n1. ਨਸਾਊ\n2. ਤੇਗੁਸੀਗਾਲਪਾ\n3. ਪੋਰਟ-ਓ-ਪ੍ਰਿੰਸ\n4. ਸਾਨ ਹੋਜ਼ੇ",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "ਹੈਤੀ — ਪੋਰਟ-ਓ-ਪ੍ਰਿੰਸ; ਹੋਂਡੁਰਾਸ — ਤੇਗੁਸੀਗਾਲਪਾ; ਕੋਸਟਾ ਰੀਕਾ — ਸਾਨ ਹੋਜ਼ੇ; ਬਹਾਮਾਸ — ਨਸਾਊ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-IDENTIFY-NORTHAMERICA-CENTRAL-AMERICA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which country of Central America touches Colombia?",
+    "options": [
+     "Honduras",
+     "Belize",
+     "Panama",
+     "Guatemala"
+    ],
+    "explanation": "The thick Darién forest lies along this border."
+   },
+   "hi": {
+    "stem": "मध्य अमेरिका का कौन-सा देश कोलंबिया से लगता है?",
+    "options": [
+     "होंडुरास",
+     "बेलीज़",
+     "पनामा",
+     "ग्वाटेमाला"
+    ],
+    "explanation": "इस सीमा पर दारिएन का घना वन है।"
+   },
+   "pa": {
+    "stem": "ਮੱਧ ਅਮਰੀਕਾ ਦਾ ਕਿਹੜਾ ਦੇਸ਼ ਕੋਲੰਬੀਆ ਨਾਲ ਲੱਗਦਾ ਹੈ?",
+    "options": [
+     "ਹੋਂਡੁਰਾਸ",
+     "ਬੇਲੀਜ਼",
+     "ਪਨਾਮਾ",
+     "ਗੁਆਟੇਮਾਲਾ"
+    ],
+    "explanation": "ਇਸ ਸਰਹੱਦ ਉੱਤੇ ਦਾਰੀਏਨ ਦਾ ਸੰਘਣਾ ਜੰਗਲ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-MATCH-NORTHAMERICA-CENTRAL-AMERICA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Famous place and US state)",
+    "options": [
+     "Houston — Texas",
+     "Hollywood — Arizona",
+     "Pearl Harbor — Florida",
+     "Grand Canyon — California"
+    ],
+    "explanation": "The correct pairs are: Houston — Texas; Hollywood — California; Pearl Harbor — Hawaii; Grand Canyon — Arizona."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (प्रसिद्ध स्थान और अमेरिकी राज्य)",
+    "options": [
+     "ह्यूस्टन — टेक्सास",
+     "हॉलीवुड — एरिज़ोना",
+     "पर्ल हार्बर — फ़्लोरिडा",
+     "ग्रैंड कैन्यन — कैलिफ़ोर्निया"
+    ],
+    "explanation": "सही युग्म: ह्यूस्टन — टेक्सास; हॉलीवुड — कैलिफ़ोर्निया; पर्ल हार्बर — हवाई; ग्रैंड कैन्यन — एरिज़ोना।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਮਸ਼ਹੂਰ ਥਾਂ ਅਤੇ ਅਮਰੀਕੀ ਰਾਜ)",
+    "options": [
+     "ਹਿਊਸਟਨ — ਟੈਕਸਸ",
+     "ਹਾਲੀਵੁੱਡ — ਐਰੀਜ਼ੋਨਾ",
+     "ਪਰਲ ਹਾਰਬਰ — ਫਲੋਰਿਡਾ",
+     "ਗ੍ਰੈਂਡ ਕੈਨੀਅਨ — ਕੈਲੀਫੋਰਨੀਆ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਹਿਊਸਟਨ — ਟੈਕਸਸ; ਹਾਲੀਵੁੱਡ — ਕੈਲੀਫੋਰਨੀਆ; ਪਰਲ ਹਾਰਬਰ — ਹਵਾਈ; ਗ੍ਰੈਂਡ ਕੈਨੀਅਨ — ਐਰੀਜ਼ੋਨਾ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-IDENTIFY-NORTHAMERICA-CARIBBEAN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Kingston is the capital of which Caribbean country?",
+    "options": [
+     "Cuba",
+     "Jamaica",
+     "Haiti",
+     "Barbados"
+    ],
+    "explanation": "The country is famous for Blue Mountain coffee and bauxite."
+   },
+   "hi": {
+    "stem": "किंग्सटन किस कैरेबियन देश की राजधानी है?",
+    "options": [
+     "क्यूबा",
+     "जमैका",
+     "हैती",
+     "बारबाडोस"
+    ],
+    "explanation": "यह देश ब्लू माउंटेन कॉफ़ी और बॉक्साइट के लिए प्रसिद्ध है।"
+   },
+   "pa": {
+    "stem": "ਕਿੰਗਸਟਨ ਕਿਹੜੇ ਕੈਰੇਬੀਅਨ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਕਿਊਬਾ",
+     "ਜਮਾਇਕਾ",
+     "ਹੈਤੀ",
+     "ਬਾਰਬਾਡੋਸ"
+    ],
+    "explanation": "ਇਹ ਦੇਸ਼ ਬਲੂ ਮਾਊਂਟੇਨ ਕੌਫ਼ੀ ਅਤੇ ਬਾਕਸਾਈਟ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-MATCH-NORTHAMERICA-CARIBBEAN": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Chicago\nB. Los Angeles\nC. New York\nD. Philadelphia\n1. City of Angels\n2. Windy City\n3. City of Brotherly Love\n4. Big Apple",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "Chicago — Windy City; Los Angeles — City of Angels; New York — Big Apple; Philadelphia — City of Brotherly Love."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. शिकागो\nB. लॉस एंजिल्स\nC. न्यूयॉर्क\nD. फ़िलाडेल्फ़िया\n1. फ़रिश्तों का शहर\n2. हवाओं का शहर\n3. भाईचारे का शहर\n4. बिग एप्पल",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "शिकागो — हवाओं का शहर; लॉस एंजिल्स — फ़रिश्तों का शहर; न्यूयॉर्क — बिग एप्पल; फ़िलाडेल्फ़िया — भाईचारे का शहर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸ਼ਿਕਾਗੋ\nB. ਲਾਸ ਏਂਜਲਸ\nC. ਨਿਊਯਾਰਕ\nD. ਫਿਲਾਡੈਲਫੀਆ\n1. ਫ਼ਰਿਸ਼ਤਿਆਂ ਦਾ ਸ਼ਹਿਰ\n2. ਹਵਾਵਾਂ ਦਾ ਸ਼ਹਿਰ\n3. ਭਾਈਚਾਰੇ ਦਾ ਸ਼ਹਿਰ\n4. ਬਿਗ ਐਪਲ",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "ਸ਼ਿਕਾਗੋ — ਹਵਾਵਾਂ ਦਾ ਸ਼ਹਿਰ; ਲਾਸ ਏਂਜਲਸ — ਫ਼ਰਿਸ਼ਤਿਆਂ ਦਾ ਸ਼ਹਿਰ; ਨਿਊਯਾਰਕ — ਬਿਗ ਐਪਲ; ਫਿਲਾਡੈਲਫੀਆ — ਭਾਈਚਾਰੇ ਦਾ ਸ਼ਹਿਰ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-IDENTIFY-NORTHAMERICA-ROCKIES": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Yellowstone, the first national park in the world, is in which country?",
+    "options": [
+     "Canada",
+     "USA",
+     "Mexico",
+     "Cuba"
+    ],
+    "explanation": "It was set up in 1872 and is known for its geysers."
+   },
+   "hi": {
+    "stem": "विश्व का पहला राष्ट्रीय उद्यान, येलोस्टोन, किस देश में है?",
+    "options": [
+     "कनाडा",
+     "अमेरिका",
+     "मेक्सिको",
+     "क्यूबा"
+    ],
+    "explanation": "यह 1872 में बना था और अपने गीज़रों के लिए प्रसिद्ध है।"
+   },
+   "pa": {
+    "stem": "ਦੁਨੀਆ ਦਾ ਪਹਿਲਾ ਕੌਮੀ ਪਾਰਕ, ਯੈਲੋਸਟੋਨ, ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਕੈਨੇਡਾ",
+     "ਅਮਰੀਕਾ",
+     "ਮੈਕਸੀਕੋ",
+     "ਕਿਊਬਾ"
+    ],
+    "explanation": "ਇਹ 1872 ਵਿੱਚ ਬਣਿਆ ਸੀ ਅਤੇ ਆਪਣੇ ਗੀਜ਼ਰਾਂ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-MATCH-NORTHAMERICA-ROCKIES": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Saskatchewan\nB. Ontario\nC. British Columbia\nD. Manitoba\n1. Toronto\n2. Regina\n3. Winnipeg\n4. Victoria",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-1, C-4, D-2",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "Saskatchewan — Regina; Ontario — Toronto; British Columbia — Victoria; Manitoba — Winnipeg."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सस्केचवान\nB. ओंटारियो\nC. ब्रिटिश कोलंबिया\nD. मैनिटोबा\n1. टोरंटो\n2. रेजाइना\n3. विनिपेग\n4. विक्टोरिया",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-1, C-4, D-2",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "सस्केचवान — रेजाइना; ओंटारियो — टोरंटो; ब्रिटिश कोलंबिया — विक्टोरिया; मैनिटोबा — विनिपेग।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਸਕੈਚਵਨ\nB. ਓਨਟਾਰੀਓ\nC. ਬ੍ਰਿਟਿਸ਼ ਕੋਲੰਬੀਆ\nD. ਮੈਨੀਟੋਬਾ\n1. ਟੋਰਾਂਟੋ\n2. ਰਿਜਾਈਨਾ\n3. ਵਿਨੀਪੈਗ\n4. ਵਿਕਟੋਰੀਆ",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-1, C-4, D-2",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "ਸਸਕੈਚਵਨ — ਰਿਜਾਈਨਾ; ਓਨਟਾਰੀਓ — ਟੋਰਾਂਟੋ; ਬ੍ਰਿਟਿਸ਼ ਕੋਲੰਬੀਆ — ਵਿਕਟੋਰੀਆ; ਮੈਨੀਟੋਬਾ — ਵਿਨੀਪੈਗ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-IDENTIFY-NORTHAMERICA-APPALACHIANS": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The Golden Gate Bridge is in which city?",
+    "options": [
+     "San Francisco",
+     "New York",
+     "Chicago",
+     "Miami"
+    ],
+    "explanation": "It crosses the opening of San Francisco Bay to the Pacific Ocean."
+   },
+   "hi": {
+    "stem": "गोल्डन गेट ब्रिज किस शहर में है?",
+    "options": [
+     "सैन फ़्रांसिस्को",
+     "न्यूयॉर्क",
+     "शिकागो",
+     "मियामी"
+    ],
+    "explanation": "यह सैन फ़्रांसिस्को खाड़ी के प्रशांत महासागर में खुलने वाले मार्ग पर बना है।"
+   },
+   "pa": {
+    "stem": "ਗੋਲਡਨ ਗੇਟ ਬ੍ਰਿਜ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਸਾਨ ਫਰਾਂਸਿਸਕੋ",
+     "ਨਿਊਯਾਰਕ",
+     "ਸ਼ਿਕਾਗੋ",
+     "ਮਿਆਮੀ"
+    ],
+    "explanation": "ਇਹ ਸਾਨ ਫਰਾਂਸਿਸਕੋ ਖਾੜੀ ਦੇ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਖੁੱਲ੍ਹਦੇ ਰਾਹ ਉੱਤੇ ਬਣਿਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-MATCH-NORTHAMERICA-APPALACHIANS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Country and capital: Central America and Caribbean)",
+    "options": [
+     "Costa Rica — Tegucigalpa",
+     "Jamaica — Bridgetown",
+     "Bahamas — Managua",
+     "Haiti — Port-au-Prince"
+    ],
+    "explanation": "The correct pairs are: Haiti — Port-au-Prince; Costa Rica — San José; Jamaica — Kingston; Bahamas — Nassau."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (देश और राजधानी: मध्य अमेरिका और कैरेबियन)",
+    "options": [
+     "कोस्टा रिका — तेगुसिगाल्पा",
+     "जमैका — ब्रिजटाउन",
+     "बहामास — मानागुआ",
+     "हैती — पोर्ट-ऑ-प्रिंस"
+    ],
+    "explanation": "सही युग्म: हैती — पोर्ट-ऑ-प्रिंस; कोस्टा रिका — सान होज़े; जमैका — किंग्सटन; बहामास — नासाउ।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੇਸ਼ ਅਤੇ ਰਾਜਧਾਨੀ: ਮੱਧ ਅਮਰੀਕਾ ਅਤੇ ਕੈਰੇਬੀਅਨ)",
+    "options": [
+     "ਕੋਸਟਾ ਰੀਕਾ — ਤੇਗੁਸੀਗਾਲਪਾ",
+     "ਜਮਾਇਕਾ — ਬ੍ਰਿਜਟਾਊਨ",
+     "ਬਹਾਮਾਸ — ਮਾਨਾਗੁਆ",
+     "ਹੈਤੀ — ਪੋਰਟ-ਓ-ਪ੍ਰਿੰਸ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਹੈਤੀ — ਪੋਰਟ-ਓ-ਪ੍ਰਿੰਸ; ਕੋਸਟਾ ਰੀਕਾ — ਸਾਨ ਹੋਜ਼ੇ; ਜਮਾਇਕਾ — ਕਿੰਗਸਟਨ; ਬਹਾਮਾਸ — ਨਸਾਊ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-IDENTIFY-NORTHAMERICA-SIERRA-MADRE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Between the Eastern and Western Sierra Madre ranges lies which plateau?",
+    "options": [
+     "Colorado Plateau",
+     "Columbia Plateau",
+     "Bolivian Plateau",
+     "Mexican Plateau"
+    ],
+    "explanation": "Mexico City stands at its high southern end."
+   },
+   "hi": {
+    "stem": "पूर्वी और पश्चिमी सिएरा मैड्रे पर्वतों के बीच कौन-सा पठार है?",
+    "options": [
+     "कोलोराडो पठार",
+     "कोलंबिया पठार",
+     "बोलीविया का पठार",
+     "मेक्सिको का पठार"
+    ],
+    "explanation": "मेक्सिको सिटी इसके ऊँचे दक्षिणी छोर पर है।"
+   },
+   "pa": {
+    "stem": "ਪੂਰਬੀ ਅਤੇ ਪੱਛਮੀ ਸੀਏਰਾ ਮਾਦਰੇ ਪਹਾੜਾਂ ਵਿਚਕਾਰ ਕਿਹੜਾ ਪਠਾਰ ਹੈ?",
+    "options": [
+     "ਕੋਲੋਰਾਡੋ ਪਠਾਰ",
+     "ਕੋਲੰਬੀਆ ਪਠਾਰ",
+     "ਬੋਲੀਵੀਆ ਦਾ ਪਠਾਰ",
+     "ਮੈਕਸੀਕੋ ਦਾ ਪਠਾਰ"
+    ],
+    "explanation": "ਮੈਕਸੀਕੋ ਸਿਟੀ ਇਸ ਦੇ ਉੱਚੇ ਦੱਖਣੀ ਸਿਰੇ ਉੱਤੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-MATCH-NORTHAMERICA-SIERRA-MADRE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Denali\nB. Mount Logan\nC. Pico de Orizaba\nD. Pico Duarte\n1. USA\n2. Canada\n3. Dominican Republic\n4. Mexico",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "Denali — USA; Mount Logan — Canada; Pico de Orizaba — Mexico; Pico Duarte — Dominican Republic."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. डेनाली\nB. माउंट लोगन\nC. पिको दे ओरिज़ाबा\nD. पिको दुआर्ते\n1. अमेरिका\n2. कनाडा\n3. डोमिनिकन गणराज्य\n4. मेक्सिको",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "डेनाली — अमेरिका; माउंट लोगन — कनाडा; पिको दे ओरिज़ाबा — मेक्सिको; पिको दुआर्ते — डोमिनिकन गणराज्य।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਡੇਨਾਲੀ\nB. ਮਾਊਂਟ ਲੋਗਨ\nC. ਪੀਕੋ ਦੇ ਓਰੀਜ਼ਾਬਾ\nD. ਪੀਕੋ ਦੁਆਰਤੇ\n1. ਅਮਰੀਕਾ\n2. ਕੈਨੇਡਾ\n3. ਡੋਮਿਨਿਕਨ ਗਣਰਾਜ\n4. ਮੈਕਸੀਕੋ",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "ਡੇਨਾਲੀ — ਅਮਰੀਕਾ; ਮਾਊਂਟ ਲੋਗਨ — ਕੈਨੇਡਾ; ਪੀਕੋ ਦੇ ਓਰੀਜ਼ਾਬਾ — ਮੈਕਸੀਕੋ; ਪੀਕੋ ਦੁਆਰਤੇ — ਡੋਮਿਨਿਕਨ ਗਣਰਾਜ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-IDENTIFY-NORTHAMERICA-MEXICAN-PLATEAU": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which is the highest peak of Canada?",
+    "options": [
+     "Denali",
+     "Mount Whitney",
+     "Mount Logan",
+     "Pico de Orizaba"
+    ],
+    "explanation": "It is about 5,959 m high and is second only to Denali in North America."
+   },
+   "hi": {
+    "stem": "कनाडा की सबसे ऊँची चोटी कौन-सी है?",
+    "options": [
+     "डेनाली",
+     "माउंट व्हिटनी",
+     "माउंट लोगन",
+     "पिको दे ओरिज़ाबा"
+    ],
+    "explanation": "यह लगभग 5,959 मीटर ऊँची है और उत्तर अमेरिका में केवल डेनाली इससे ऊँची है।"
+   },
+   "pa": {
+    "stem": "ਕੈਨੇਡਾ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਡੇਨਾਲੀ",
+     "ਮਾਊਂਟ ਵਿਟਨੀ",
+     "ਮਾਊਂਟ ਲੋਗਨ",
+     "ਪੀਕੋ ਦੇ ਓਰੀਜ਼ਾਬਾ"
+    ],
+    "explanation": "ਇਹ ਲਗਭਗ 5,959 ਮੀਟਰ ਉੱਚੀ ਹੈ ਅਤੇ ਉੱਤਰੀ ਅਮਰੀਕਾ ਵਿੱਚ ਸਿਰਫ਼ ਡੇਨਾਲੀ ਇਸ ਤੋਂ ਉੱਚੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-MATCH-NORTHAMERICA-MEXICAN-PLATEAU": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Toronto\nB. Chicago\nC. Cleveland\nD. Duluth\n1. Lake Erie\n2. Lake Superior\n3. Lake Michigan\n4. Lake Ontario",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "Toronto — Lake Ontario; Chicago — Lake Michigan; Cleveland — Lake Erie; Duluth — Lake Superior."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. टोरंटो\nB. शिकागो\nC. क्लीवलैंड\nD. डुलुथ\n1. ईरी झील\n2. सुपीरियर झील\n3. मिशिगन झील\n4. ओंटारियो झील",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "टोरंटो — ओंटारियो झील; शिकागो — मिशिगन झील; क्लीवलैंड — ईरी झील; डुलुथ — सुपीरियर झील।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਟੋਰਾਂਟੋ\nB. ਸ਼ਿਕਾਗੋ\nC. ਕਲੀਵਲੈਂਡ\nD. ਡੁਲੁਥ\n1. ਈਰੀ ਝੀਲ\n2. ਸੁਪੀਰੀਅਰ ਝੀਲ\n3. ਮਿਸ਼ੀਗਨ ਝੀਲ\n4. ਓਨਟਾਰੀਓ ਝੀਲ",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "ਟੋਰਾਂਟੋ — ਓਨਟਾਰੀਓ ਝੀਲ; ਸ਼ਿਕਾਗੋ — ਮਿਸ਼ੀਗਨ ਝੀਲ; ਕਲੀਵਲੈਂਡ — ਈਰੀ ਝੀਲ; ਡੁਲੁਥ — ਸੁਪੀਰੀਅਰ ਝੀਲ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-IDENTIFY-NORTHAMERICA-GREAT-LAKES": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Vancouver, Los Angeles and San Francisco are ports on which ocean?",
+    "options": [
+     "Atlantic Ocean",
+     "Arctic Ocean",
+     "Indian Ocean",
+     "Pacific Ocean"
+    ],
+    "explanation": "They lie on the western coast of North America."
+   },
+   "hi": {
+    "stem": "वैंकूवर, लॉस एंजिल्स और सैन फ़्रांसिस्को किस महासागर के बंदरगाह हैं?",
+    "options": [
+     "अटलांटिक महासागर",
+     "आर्कटिक महासागर",
+     "हिंद महासागर",
+     "प्रशांत महासागर"
+    ],
+    "explanation": "ये उत्तर अमेरिका के पश्चिमी तट पर हैं।"
+   },
+   "pa": {
+    "stem": "ਵੈਨਕੂਵਰ, ਲਾਸ ਏਂਜਲਸ ਅਤੇ ਸਾਨ ਫਰਾਂਸਿਸਕੋ ਕਿਹੜੇ ਮਹਾਂਸਾਗਰ ਦੀਆਂ ਬੰਦਰਗਾਹਾਂ ਹਨ?",
+    "options": [
+     "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ",
+     "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ",
+     "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+     "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ"
+    ],
+    "explanation": "ਇਹ ਉੱਤਰੀ ਅਮਰੀਕਾ ਦੇ ਪੱਛਮੀ ਤੱਟ ਉੱਤੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-MATCH-NORTHAMERICA-GREAT-LAKES": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (North American city and nickname)",
+    "options": [
+     "Philadelphia — City of Brotherly Love",
+     "New York — City of Angels",
+     "Detroit — Windy City",
+     "Los Angeles — Motor City"
+    ],
+    "explanation": "The correct pairs are: Philadelphia — City of Brotherly Love; New York — Big Apple; Detroit — Motor City; Los Angeles — City of Angels."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (उत्तर अमेरिकी शहर और उपनाम)",
+    "options": [
+     "फ़िलाडेल्फ़िया — भाईचारे का शहर",
+     "न्यूयॉर्क — फ़रिश्तों का शहर",
+     "डेट्रॉइट — हवाओं का शहर",
+     "लॉस एंजिल्स — मोटर शहर"
+    ],
+    "explanation": "सही युग्म: फ़िलाडेल्फ़िया — भाईचारे का शहर; न्यूयॉर्क — बिग एप्पल; डेट्रॉइट — मोटर शहर; लॉस एंजिल्स — फ़रिश्तों का शहर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਉੱਤਰੀ ਅਮਰੀਕੀ ਸ਼ਹਿਰ ਅਤੇ ਉਪਨਾਮ)",
+    "options": [
+     "ਫਿਲਾਡੈਲਫੀਆ — ਭਾਈਚਾਰੇ ਦਾ ਸ਼ਹਿਰ",
+     "ਨਿਊਯਾਰਕ — ਫ਼ਰਿਸ਼ਤਿਆਂ ਦਾ ਸ਼ਹਿਰ",
+     "ਡੈਟਰੌਇਟ — ਹਵਾਵਾਂ ਦਾ ਸ਼ਹਿਰ",
+     "ਲਾਸ ਏਂਜਲਸ — ਮੋਟਰ ਸ਼ਹਿਰ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਫਿਲਾਡੈਲਫੀਆ — ਭਾਈਚਾਰੇ ਦਾ ਸ਼ਹਿਰ; ਨਿਊਯਾਰਕ — ਬਿਗ ਐਪਲ; ਡੈਟਰੌਇਟ — ਮੋਟਰ ਸ਼ਹਿਰ; ਲਾਸ ਏਂਜਲਸ — ਫ਼ਰਿਸ਼ਤਿਆਂ ਦਾ ਸ਼ਹਿਰ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-IDENTIFY-NORTHAMERICA-HUDSON-BAY": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which is the largest city of Canada?",
+    "options": [
+     "Ottawa",
+     "Vancouver",
+     "Toronto",
+     "Calgary"
+    ],
+    "explanation": "The CN Tower is in this city. Ottawa is the capital."
+   },
+   "hi": {
+    "stem": "कनाडा का सबसे बड़ा शहर कौन-सा है?",
+    "options": [
+     "ओटावा",
+     "वैंकूवर",
+     "टोरंटो",
+     "कैलगरी"
+    ],
+    "explanation": "सीएन टावर इसी शहर में है। राजधानी ओटावा है।"
+   },
+   "pa": {
+    "stem": "ਕੈਨੇਡਾ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+     "ਓਟਾਵਾ",
+     "ਵੈਨਕੂਵਰ",
+     "ਟੋਰਾਂਟੋ",
+     "ਕੈਲਗਰੀ"
+    ],
+    "explanation": "ਸੀ.ਐੱਨ. ਟਾਵਰ ਇਸੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ। ਰਾਜਧਾਨੀ ਓਟਾਵਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-MATCH-NORTHAMERICA-HUDSON-BAY": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Haiti\nB. Barbados\nC. Bahamas\nD. Jamaica\n1. Port-au-Prince\n2. Kingston\n3. Bridgetown\n4. Nassau",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "Haiti — Port-au-Prince; Barbados — Bridgetown; Bahamas — Nassau; Jamaica — Kingston."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. हैती\nB. बारबाडोस\nC. बहामास\nD. जमैका\n1. पोर्ट-ऑ-प्रिंस\n2. किंग्सटन\n3. ब्रिजटाउन\n4. नासाउ",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "हैती — पोर्ट-ऑ-प्रिंस; बारबाडोस — ब्रिजटाउन; बहामास — नासाउ; जमैका — किंग्सटन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਹੈਤੀ\nB. ਬਾਰਬਾਡੋਸ\nC. ਬਹਾਮਾਸ\nD. ਜਮਾਇਕਾ\n1. ਪੋਰਟ-ਓ-ਪ੍ਰਿੰਸ\n2. ਕਿੰਗਸਟਨ\n3. ਬ੍ਰਿਜਟਾਊਨ\n4. ਨਸਾਊ",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "ਹੈਤੀ — ਪੋਰਟ-ਓ-ਪ੍ਰਿੰਸ; ਬਾਰਬਾਡੋਸ — ਬ੍ਰਿਜਟਾਊਨ; ਬਹਾਮਾਸ — ਨਸਾਊ; ਜਮਾਇਕਾ — ਕਿੰਗਸਟਨ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-IDENTIFY-NORTHAMERICA-GULF-CALIFORNIA": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which gulf touches the southern coast of the USA?",
+    "options": [
+     "Gulf of Aden",
+     "Gulf of Mexico",
+     "Gulf of Bothnia",
+     "Gulf of Guinea"
+    ],
+    "explanation": "Texas, Louisiana and Florida lie on it. It is rich in oil and natural gas."
+   },
+   "hi": {
+    "stem": "अमेरिका के दक्षिणी तट पर कौन-सी खाड़ी है?",
+    "options": [
+     "अदन की खाड़ी",
+     "मेक्सिको की खाड़ी",
+     "बोथनिया की खाड़ी",
+     "गिनी की खाड़ी"
+    ],
+    "explanation": "टेक्सास, लुइज़ियाना और फ़्लोरिडा इस पर हैं। यहाँ तेल और प्राकृतिक गैस बहुत है।"
+   },
+   "pa": {
+    "stem": "ਅਮਰੀਕਾ ਦੇ ਦੱਖਣੀ ਤੱਟ ਉੱਤੇ ਕਿਹੜੀ ਖਾੜੀ ਹੈ?",
+    "options": [
+     "ਅਦਨ ਦੀ ਖਾੜੀ",
+     "ਮੈਕਸੀਕੋ ਦੀ ਖਾੜੀ",
+     "ਬੋਥਨੀਆ ਦੀ ਖਾੜੀ",
+     "ਗਿਨੀ ਦੀ ਖਾੜੀ"
+    ],
+    "explanation": "ਟੈਕਸਸ, ਲੂਜ਼ੀਆਨਾ ਅਤੇ ਫਲੋਰਿਡਾ ਇਸ ਉੱਤੇ ਹਨ। ਇੱਥੇ ਤੇਲ ਅਤੇ ਕੁਦਰਤੀ ਗੈਸ ਬਹੁਤ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-MATCH-NORTHAMERICA-GULF-CALIFORNIA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Canadian province and capital)",
+    "options": [
+     "Nova Scotia — Regina",
+     "Saskatchewan — Winnipeg",
+     "British Columbia — Victoria",
+     "Manitoba — Toronto"
+    ],
+    "explanation": "The correct pairs are: British Columbia — Victoria; Nova Scotia — Halifax; Saskatchewan — Regina; Manitoba — Winnipeg."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (कनाडा का प्रांत और राजधानी)",
+    "options": [
+     "नोवा स्कोशिया — रेजाइना",
+     "सस्केचवान — विनिपेग",
+     "ब्रिटिश कोलंबिया — विक्टोरिया",
+     "मैनिटोबा — टोरंटो"
+    ],
+    "explanation": "सही युग्म: ब्रिटिश कोलंबिया — विक्टोरिया; नोवा स्कोशिया — हैलिफ़ैक्स; सस्केचवान — रेजाइना; मैनिटोबा — विनिपेग।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਕੈਨੇਡਾ ਦਾ ਸੂਬਾ ਅਤੇ ਰਾਜਧਾਨੀ)",
+    "options": [
+     "ਨੋਵਾ ਸਕੋਸ਼ੀਆ — ਰਿਜਾਈਨਾ",
+     "ਸਸਕੈਚਵਨ — ਵਿਨੀਪੈਗ",
+     "ਬ੍ਰਿਟਿਸ਼ ਕੋਲੰਬੀਆ — ਵਿਕਟੋਰੀਆ",
+     "ਮੈਨੀਟੋਬਾ — ਟੋਰਾਂਟੋ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਬ੍ਰਿਟਿਸ਼ ਕੋਲੰਬੀਆ — ਵਿਕਟੋਰੀਆ; ਨੋਵਾ ਸਕੋਸ਼ੀਆ — ਹੈਲੀਫੈਕਸ; ਸਸਕੈਚਵਨ — ਰਿਜਾਈਨਾ; ਮੈਨੀਟੋਬਾ — ਵਿਨੀਪੈਗ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-IDENTIFY-NORTHAMERICA-ST-LAWRENCE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The Soo Canals join Lake Superior with which lake?",
+    "options": [
+     "Lake Huron",
+     "Lake Erie",
+     "Lake Ontario",
+     "Lake Winnipeg"
+    ],
+    "explanation": "Iron ore and grain are carried through these canals."
+   },
+   "hi": {
+    "stem": "सू नहरें सुपीरियर झील को किस झील से जोड़ती हैं?",
+    "options": [
+     "ह्यूरन झील",
+     "ईरी झील",
+     "ओंटारियो झील",
+     "विनिपेग झील"
+    ],
+    "explanation": "इन नहरों से लौह अयस्क और अनाज ले जाया जाता है।"
+   },
+   "pa": {
+    "stem": "ਸੂ ਨਹਿਰਾਂ ਸੁਪੀਰੀਅਰ ਝੀਲ ਨੂੰ ਕਿਹੜੀ ਝੀਲ ਨਾਲ ਜੋੜਦੀਆਂ ਹਨ?",
+    "options": [
+     "ਹਿਊਰਨ ਝੀਲ",
+     "ਈਰੀ ਝੀਲ",
+     "ਓਨਟਾਰੀਓ ਝੀਲ",
+     "ਵਿਨੀਪੈਗ ਝੀਲ"
+    ],
+    "explanation": "ਇਹਨਾਂ ਨਹਿਰਾਂ ਰਾਹੀਂ ਕੱਚਾ ਲੋਹਾ ਅਤੇ ਅਨਾਜ ਲਿਜਾਇਆ ਜਾਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP028-Q-VP-REGION-MATCH-NORTHAMERICA-ST-LAWRENCE": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Pearl Harbor\nB. Grand Canyon\nC. Hollywood\nD. Houston\n1. Hawaii\n2. California\n3. Texas\n4. Arizona",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-1, B-4, C-2, D-3",
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "Pearl Harbor — Hawaii; Grand Canyon — Arizona; Hollywood — California; Houston — Texas."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. पर्ल हार्बर\nB. ग्रैंड कैन्यन\nC. हॉलीवुड\nD. ह्यूस्टन\n1. हवाई\n2. कैलिफ़ोर्निया\n3. टेक्सास\n4. एरिज़ोना",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-1, B-4, C-2, D-3",
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "पर्ल हार्बर — हवाई; ग्रैंड कैन्यन — एरिज़ोना; हॉलीवुड — कैलिफ़ोर्निया; ह्यूस्टन — टेक्सास।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਪਰਲ ਹਾਰਬਰ\nB. ਗ੍ਰੈਂਡ ਕੈਨੀਅਨ\nC. ਹਾਲੀਵੁੱਡ\nD. ਹਿਊਸਟਨ\n1. ਹਵਾਈ\n2. ਕੈਲੀਫੋਰਨੀਆ\n3. ਟੈਕਸਸ\n4. ਐਰੀਜ਼ੋਨਾ",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-1, B-4, C-2, D-3",
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ਪਰਲ ਹਾਰਬਰ — ਹਵਾਈ; ਗ੍ਰੈਂਡ ਕੈਨੀਅਨ — ਐਰੀਜ਼ੋਨਾ; ਹਾਲੀਵੁੱਡ — ਕੈਲੀਫੋਰਨੀਆ; ਹਿਊਸਟਨ — ਟੈਕਸਸ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-IDENTIFY-SOUTHAMERICA-PAMPAS": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "The statue of Christ the Redeemer overlooks which city?",
+    "options": [
+     "Buenos Aires",
+     "Rio de Janeiro",
+     "Lima",
+     "Bogotá"
+    ],
+    "explanation": "It stands on Corcovado mountain in Brazil."
+   },
+   "hi": {
+    "stem": "क्राइस्ट द रिडीमर की प्रतिमा किस शहर में है?",
+    "options": [
+     "ब्यूनस आयर्स",
+     "रियो डी जनेरियो",
+     "लीमा",
+     "बोगोटा"
+    ],
+    "explanation": "यह ब्राज़ील के कोरकोवाडो पर्वत पर खड़ी है।"
+   },
+   "pa": {
+    "stem": "ਕ੍ਰਾਈਸਟ ਦ ਰਿਡੀਮਰ ਦਾ ਬੁੱਤ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਬਿਊਨਸ ਆਇਰਸ",
+     "ਰੀਓ ਡੀ ਜਨੇਰੋ",
+     "ਲੀਮਾ",
+     "ਬੋਗੋਟਾ"
+    ],
+    "explanation": "ਇਹ ਬ੍ਰਾਜ਼ੀਲ ਦੇ ਕੋਰਕੋਵਾਡੋ ਪਹਾੜ ਉੱਤੇ ਖੜ੍ਹਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-MATCH-SOUTHAMERICA-PAMPAS": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Peru\nB. Ecuador\nC. Paraguay\nD. Venezuela\n1. Asunción\n2. Quito\n3. Caracas\n4. Lima",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "Peru — Lima; Ecuador — Quito; Paraguay — Asunción; Venezuela — Caracas."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. पेरू\nB. इक्वाडोर\nC. पराग्वे\nD. वेनेज़ुएला\n1. असुनसियोन\n2. क्विटो\n3. कराकस\n4. लीमा",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "पेरू — लीमा; इक्वाडोर — क्विटो; पराग्वे — असुनसियोन; वेनेज़ुएला — कराकस।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਪੇਰੂ\nB. ਇਕੁਆਡੋਰ\nC. ਪੈਰਾਗੁਏ\nD. ਵੈਨੇਜ਼ੁਏਲਾ\n1. ਅਸੁਨਸਿਓਨ\n2. ਕੀਤੋ\n3. ਕਰਾਕਾਸ\n4. ਲੀਮਾ",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "ਪੇਰੂ — ਲੀਮਾ; ਇਕੁਆਡੋਰ — ਕੀਤੋ; ਪੈਰਾਗੁਏ — ਅਸੁਨਸਿਓਨ; ਵੈਨੇਜ਼ੁਏਲਾ — ਕਰਾਕਾਸ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-IDENTIFY-SOUTHAMERICA-PATAGONIA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is the southern region of Argentina and Chile called?",
+    "options": [
+     "Patagonia",
+     "Amazonia",
+     "Llanos",
+     "Gran Chaco"
+    ],
+    "explanation": "It is thinly populated and known for sheep rearing."
+   },
+   "hi": {
+    "stem": "अर्जेंटीना और चिली के दक्षिणी क्षेत्र को क्या कहते हैं?",
+    "options": [
+     "पेटागोनिया",
+     "अमेज़ोनिया",
+     "लानोस",
+     "ग्रान चाको"
+    ],
+    "explanation": "यहाँ आबादी कम है और यह भेड़ पालन के लिए जाना जाता है।"
+   },
+   "pa": {
+    "stem": "ਅਰਜਨਟੀਨਾ ਅਤੇ ਚਿਲੀ ਦੇ ਦੱਖਣੀ ਖੇਤਰ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਪੈਟਾਗੋਨੀਆ",
+     "ਐਮਾਜ਼ੋਨੀਆ",
+     "ਲਾਨੋਸ",
+     "ਗ੍ਰਾਨ ਚਾਕੋ"
+    ],
+    "explanation": "ਇੱਥੇ ਆਬਾਦੀ ਘੱਟ ਹੈ ਅਤੇ ਇਹ ਭੇਡਾਂ ਪਾਲਣ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-MATCH-SOUTHAMERICA-PATAGONIA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Maracaibo\nB. Valparaíso\nC. Medellín\nD. Manaus\n1. Colombia\n2. Chile\n3. Brazil\n4. Venezuela",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "Maracaibo — Venezuela; Valparaíso — Chile; Medellín — Colombia; Manaus — Brazil."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. माराकाइबो\nB. वालपाराइसो\nC. मेडेलिन\nD. मनाउस\n1. कोलंबिया\n2. चिली\n3. ब्राज़ील\n4. वेनेज़ुएला",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "माराकाइबो — वेनेज़ुएला; वालपाराइसो — चिली; मेडेलिन — कोलंबिया; मनाउस — ब्राज़ील।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮਾਰਾਕਾਇਬੋ\nB. ਵਾਲਪਾਰਾਈਸੋ\nC. ਮੇਡੇਯੀਨ\nD. ਮਾਨਾਊਸ\n1. ਕੋਲੰਬੀਆ\n2. ਚਿਲੀ\n3. ਬ੍ਰਾਜ਼ੀਲ\n4. ਵੈਨੇਜ਼ੁਏਲਾ",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "ਮਾਰਾਕਾਇਬੋ — ਵੈਨੇਜ਼ੁਏਲਾ; ਵਾਲਪਾਰਾਈਸੋ — ਚਿਲੀ; ਮੇਡੇਯੀਨ — ਕੋਲੰਬੀਆ; ਮਾਨਾਊਸ — ਬ੍ਰਾਜ਼ੀਲ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-IDENTIFY-SOUTHAMERICA-GRAN-CHACO": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which hot, dry lowland spreads across Paraguay, Bolivia and northern Argentina?",
+    "options": [
+     "Patagonia",
+     "Altiplano",
+     "Selvas",
+     "Gran Chaco"
+    ],
+    "explanation": "Its quebracho trees give tannin, which is used to make leather."
+   },
+   "hi": {
+    "stem": "कौन-सी गर्म, शुष्क निम्नभूमि पराग्वे, बोलीविया और उत्तरी अर्जेंटीना में फैली है?",
+    "options": [
+     "पेटागोनिया",
+     "अल्टिप्लानो",
+     "सेल्वास",
+     "ग्रान चाको"
+    ],
+    "explanation": "यहाँ के क्वेब्राचो वृक्षों से टैनिन मिलता है, जो चमड़ा बनाने में काम आता है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੀ ਗਰਮ, ਖੁਸ਼ਕ ਨੀਵੀਂ ਧਰਤੀ ਪੈਰਾਗੁਏ, ਬੋਲੀਵੀਆ ਅਤੇ ਉੱਤਰੀ ਅਰਜਨਟੀਨਾ ਵਿੱਚ ਫੈਲੀ ਹੈ?",
+    "options": [
+     "ਪੈਟਾਗੋਨੀਆ",
+     "ਅਲਟੀਪਲਾਨੋ",
+     "ਸੇਲਵਾਸ",
+     "ਗ੍ਰਾਨ ਚਾਕੋ"
+    ],
+    "explanation": "ਇੱਥੋਂ ਦੇ ਕੇਬਰਾਚੋ ਰੁੱਖਾਂ ਤੋਂ ਟੈਨਿਨ ਮਿਲਦਾ ਹੈ, ਜੋ ਚਮੜਾ ਬਣਾਉਣ ਦੇ ਕੰਮ ਆਉਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-MATCH-SOUTHAMERICA-GRAN-CHACO": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Highest peak and country: South America)",
+    "options": [
+     "Chimborazo — Venezuela",
+     "Aconcagua — Peru",
+     "Sajama — Bolivia",
+     "Pico Bolívar — Argentina"
+    ],
+    "explanation": "The correct pairs are: Sajama — Bolivia; Chimborazo — Ecuador; Aconcagua — Argentina; Pico Bolívar — Venezuela."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (सबसे ऊँची चोटी और देश: दक्षिण अमेरिका)",
+    "options": [
+     "चिम्बोराज़ो — वेनेज़ुएला",
+     "अकोंकागुआ — पेरू",
+     "सहामा — बोलीविया",
+     "पिको बोलीवर — अर्जेंटीना"
+    ],
+    "explanation": "सही युग्म: सहामा — बोलीविया; चिम्बोराज़ो — इक्वाडोर; अकोंकागुआ — अर्जेंटीना; पिको बोलीवर — वेनेज़ुएला।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਅਤੇ ਦੇਸ਼: ਦੱਖਣੀ ਅਮਰੀਕਾ)",
+    "options": [
+     "ਚਿੰਬੋਰਾਜ਼ੋ — ਵੈਨੇਜ਼ੁਏਲਾ",
+     "ਅਕੋਂਕਾਗੁਆ — ਪੇਰੂ",
+     "ਸਹਾਮਾ — ਬੋਲੀਵੀਆ",
+     "ਪੀਕੋ ਬੋਲੀਵਰ — ਅਰਜਨਟੀਨਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸਹਾਮਾ — ਬੋਲੀਵੀਆ; ਚਿੰਬੋਰਾਜ਼ੋ — ਇਕੁਆਡੋਰ; ਅਕੋਂਕਾਗੁਆ — ਅਰਜਨਟੀਨਾ; ਪੀਕੋ ਬੋਲੀਵਰ — ਵੈਨੇਜ਼ੁਏਲਾ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-IDENTIFY-SOUTHAMERICA-LLANOS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The Llanos grasslands lie in the basin of which river?",
+    "options": [
+     "São Francisco",
+     "Magdalena",
+     "Orinoco",
+     "Colorado"
+    ],
+    "explanation": "They cover parts of Venezuela and Colombia and are used for cattle rearing."
+   },
+   "hi": {
+    "stem": "लानोस घास के मैदान किस नदी के बेसिन में हैं?",
+    "options": [
+     "साओ फ़्रांसिस्को",
+     "मैग्डालेना",
+     "ओरिनोको",
+     "कोलोराडो"
+    ],
+    "explanation": "ये वेनेज़ुएला और कोलंबिया के कुछ भागों में हैं और यहाँ पशुपालन होता है।"
+   },
+   "pa": {
+    "stem": "ਲਾਨੋਸ ਘਾਹ ਦੇ ਮੈਦਾਨ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਬੇਸਿਨ ਵਿੱਚ ਹਨ?",
+    "options": [
+     "ਸਾਓ ਫਰਾਂਸਿਸਕੋ",
+     "ਮੈਗਡਾਲੇਨਾ",
+     "ਓਰੀਨੋਕੋ",
+     "ਕੋਲੋਰਾਡੋ"
+    ],
+    "explanation": "ਇਹ ਵੈਨੇਜ਼ੁਏਲਾ ਅਤੇ ਕੋਲੰਬੀਆ ਦੇ ਕੁਝ ਹਿੱਸਿਆਂ ਵਿੱਚ ਹਨ ਅਤੇ ਇੱਥੇ ਪਸ਼ੂ ਪਾਲੇ ਜਾਂਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-MATCH-SOUTHAMERICA-LLANOS": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Machu Picchu\nB. Kaieteur Falls\nC. Easter Island\nD. Salar de Uyuni\n1. Chile\n2. Guyana\n3. Peru\n4. Bolivia",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "Machu Picchu — Peru; Kaieteur Falls — Guyana; Easter Island — Chile; Salar de Uyuni — Bolivia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. माचू पिच्चू\nB. काइएत्युर जलप्रपात\nC. ईस्टर द्वीप\nD. सालार दे उयूनी\n1. चिली\n2. गुयाना\n3. पेरू\n4. बोलीविया",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "माचू पिच्चू — पेरू; काइएत्युर जलप्रपात — गुयाना; ईस्टर द्वीप — चिली; सालार दे उयूनी — बोलीविया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮਾਚੂ ਪਿਚੂ\nB. ਕਾਇਏਟਰ ਝਰਨਾ\nC. ਈਸਟਰ ਟਾਪੂ\nD. ਸਾਲਾਰ ਦੇ ਉਯੂਨੀ\n1. ਚਿਲੀ\n2. ਗੁਆਨਾ\n3. ਪੇਰੂ\n4. ਬੋਲੀਵੀਆ",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ਮਾਚੂ ਪਿਚੂ — ਪੇਰੂ; ਕਾਇਏਟਰ ਝਰਨਾ — ਗੁਆਨਾ; ਈਸਟਰ ਟਾਪੂ — ਚਿਲੀ; ਸਾਲਾਰ ਦੇ ਉਯੂਨੀ — ਬੋਲੀਵੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-IDENTIFY-SOUTHAMERICA-ANDES": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which ocean lies to the west of South America?",
+    "options": [
+     "Pacific Ocean",
+     "Atlantic Ocean",
+     "Indian Ocean",
+     "Arctic Ocean"
+    ],
+    "explanation": "Peru and Chile have a long coast on this ocean."
+   },
+   "hi": {
+    "stem": "दक्षिण अमेरिका के पश्चिम में कौन-सा महासागर है?",
+    "options": [
+     "प्रशांत महासागर",
+     "अटलांटिक महासागर",
+     "हिंद महासागर",
+     "आर्कटिक महासागर"
+    ],
+    "explanation": "पेरू और चिली का लंबा तट इसी महासागर पर है।"
+   },
+   "pa": {
+    "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਪੱਛਮ ਵੱਲ ਕਿਹੜਾ ਮਹਾਂਸਾਗਰ ਹੈ?",
+    "options": [
+     "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ",
+     "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ",
+     "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+     "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ"
+    ],
+    "explanation": "ਪੇਰੂ ਅਤੇ ਚਿਲੀ ਦਾ ਲੰਮਾ ਤੱਟ ਇਸੇ ਮਹਾਂਸਾਗਰ ਉੱਤੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-MATCH-SOUTHAMERICA-ANDES": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (South American country and capital)",
+    "options": [
+     "Venezuela — Asunción",
+     "Colombia — Caracas",
+     "Chile — Santiago",
+     "Peru — Montevideo"
+    ],
+    "explanation": "The correct pairs are: Chile — Santiago; Venezuela — Caracas; Colombia — Bogotá; Peru — Lima."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (दक्षिण अमेरिकी देश और राजधानी)",
+    "options": [
+     "वेनेज़ुएला — असुनसियोन",
+     "कोलंबिया — कराकस",
+     "चिली — सैंटियागो",
+     "पेरू — मोंटेवीडियो"
+    ],
+    "explanation": "सही युग्म: चिली — सैंटियागो; वेनेज़ुएला — कराकस; कोलंबिया — बोगोटा; पेरू — लीमा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੱਖਣੀ ਅਮਰੀਕੀ ਦੇਸ਼ ਅਤੇ ਰਾਜਧਾਨੀ)",
+    "options": [
+     "ਵੈਨੇਜ਼ੁਏਲਾ — ਅਸੁਨਸਿਓਨ",
+     "ਕੋਲੰਬੀਆ — ਕਰਾਕਾਸ",
+     "ਚਿਲੀ — ਸਾਂਤੀਆਗੋ",
+     "ਪੇਰੂ — ਮੋਂਟੇਵੀਡੀਓ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਚਿਲੀ — ਸਾਂਤੀਆਗੋ; ਵੈਨੇਜ਼ੁਏਲਾ — ਕਰਾਕਾਸ; ਕੋਲੰਬੀਆ — ਬੋਗੋਟਾ; ਪੇਰੂ — ਲੀਮਾ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-IDENTIFY-SOUTHAMERICA-ALTIPLANO": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which high plateau of the Andes lies in Bolivia and Peru?",
+    "options": [
+     "Patagonia",
+     "Pampas",
+     "Mato Grosso",
+     "Altiplano"
+    ],
+    "explanation": "Its average height is about 3,750 m. La Paz lies at its edge."
+   },
+   "hi": {
+    "stem": "बोलीविया और पेरू में एंडीज़ का कौन-सा ऊँचा पठार है?",
+    "options": [
+     "पेटागोनिया",
+     "पम्पास",
+     "माटो ग्रोसो",
+     "अल्टिप्लानो"
+    ],
+    "explanation": "इसकी औसत ऊँचाई लगभग 3,750 मीटर है। ला पाज़ इसके किनारे पर है।"
+   },
+   "pa": {
+    "stem": "ਬੋਲੀਵੀਆ ਅਤੇ ਪੇਰੂ ਵਿੱਚ ਐਂਡੀਜ਼ ਦਾ ਕਿਹੜਾ ਉੱਚਾ ਪਠਾਰ ਹੈ?",
+    "options": [
+     "ਪੈਟਾਗੋਨੀਆ",
+     "ਪੰਪਾਸ",
+     "ਮਾਤੋ ਗ੍ਰੋਸੋ",
+     "ਅਲਟੀਪਲਾਨੋ"
+    ],
+    "explanation": "ਇਸ ਦੀ ਔਸਤ ਉਚਾਈ ਲਗਭਗ 3,750 ਮੀਟਰ ਹੈ। ਲਾ ਪਾਜ਼ ਇਸ ਦੇ ਕਿਨਾਰੇ ਉੱਤੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-MATCH-SOUTHAMERICA-ALTIPLANO": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Medellín\nB. Cusco\nC. Manaus\nD. Guayaquil\n1. Ecuador\n2. Brazil\n3. Colombia\n4. Peru",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "Medellín — Colombia; Cusco — Peru; Manaus — Brazil; Guayaquil — Ecuador."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. मेडेलिन\nB. कुस्को\nC. मनाउस\nD. ग्वायाकिल\n1. इक्वाडोर\n2. ब्राज़ील\n3. कोलंबिया\n4. पेरू",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "मेडेलिन — कोलंबिया; कुस्को — पेरू; मनाउस — ब्राज़ील; ग्वायाकिल — इक्वाडोर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮੇਡੇਯੀਨ\nB. ਕੁਸਕੋ\nC. ਮਾਨਾਊਸ\nD. ਗੁਆਇਆਕਿਲ\n1. ਇਕੁਆਡੋਰ\n2. ਬ੍ਰਾਜ਼ੀਲ\n3. ਕੋਲੰਬੀਆ\n4. ਪੇਰੂ",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "ਮੇਡੇਯੀਨ — ਕੋਲੰਬੀਆ; ਕੁਸਕੋ — ਪੇਰੂ; ਮਾਨਾਊਸ — ਬ੍ਰਾਜ਼ੀਲ; ਗੁਆਇਆਕਿਲ — ਇਕੁਆਡੋਰ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-IDENTIFY-SOUTHAMERICA-BRAZILIAN-HIGHLANDS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which is the largest city of South America by population?",
+    "options": [
+     "Quito",
+     "Lima",
+     "São Paulo",
+     "Caracas"
+    ],
+    "explanation": "It is the chief industrial city of Brazil. The capital is Brasília."
+   },
+   "hi": {
+    "stem": "जनसंख्या में दक्षिण अमेरिका का सबसे बड़ा शहर कौन-सा है?",
+    "options": [
+     "क्विटो",
+     "लीमा",
+     "साओ पाउलो",
+     "कराकस"
+    ],
+    "explanation": "यह ब्राज़ील का मुख्य औद्योगिक शहर है। राजधानी ब्रासीलिया है।"
+   },
+   "pa": {
+    "stem": "ਆਬਾਦੀ ਪੱਖੋਂ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+     "ਕੀਤੋ",
+     "ਲੀਮਾ",
+     "ਸਾਓ ਪਾਓਲੋ",
+     "ਕਰਾਕਾਸ"
+    ],
+    "explanation": "ਇਹ ਬ੍ਰਾਜ਼ੀਲ ਦਾ ਮੁੱਖ ਉਦਯੋਗਿਕ ਸ਼ਹਿਰ ਹੈ। ਰਾਜਧਾਨੀ ਬ੍ਰਾਸੀਲੀਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-MATCH-SOUTHAMERICA-BRAZILIAN-HIGHLANDS": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Chimborazo\nB. Sajama\nC. Pico Bolívar\nD. Aconcagua\n1. Venezuela\n2. Argentina\n3. Bolivia\n4. Ecuador",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-1, B-3, C-4, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "Chimborazo — Ecuador; Sajama — Bolivia; Pico Bolívar — Venezuela; Aconcagua — Argentina."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. चिम्बोराज़ो\nB. सहामा\nC. पिको बोलीवर\nD. अकोंकागुआ\n1. वेनेज़ुएला\n2. अर्जेंटीना\n3. बोलीविया\n4. इक्वाडोर",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-1, B-3, C-4, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "चिम्बोराज़ो — इक्वाडोर; सहामा — बोलीविया; पिको बोलीवर — वेनेज़ुएला; अकोंकागुआ — अर्जेंटीना।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਚਿੰਬੋਰਾਜ਼ੋ\nB. ਸਹਾਮਾ\nC. ਪੀਕੋ ਬੋਲੀਵਰ\nD. ਅਕੋਂਕਾਗੁਆ\n1. ਵੈਨੇਜ਼ੁਏਲਾ\n2. ਅਰਜਨਟੀਨਾ\n3. ਬੋਲੀਵੀਆ\n4. ਇਕੁਆਡੋਰ",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-1, B-3, C-4, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "ਚਿੰਬੋਰਾਜ਼ੋ — ਇਕੁਆਡੋਰ; ਸਹਾਮਾ — ਬੋਲੀਵੀਆ; ਪੀਕੋ ਬੋਲੀਵਰ — ਵੈਨੇਜ਼ੁਏਲਾ; ਅਕੋਂਕਾਗੁਆ — ਅਰਜਨਟੀਨਾ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-IDENTIFY-SOUTHAMERICA-GUIANA-HIGHLANDS": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Mount Roraima, a flat-topped mountain, is the meeting point of Brazil, Venezuela and:",
+    "options": [
+     "Peru",
+     "Guyana",
+     "Paraguay",
+     "Chile"
+    ],
+    "explanation": "It lies in the Guiana Highlands and has steep sides about 400 m high."
+   },
+   "hi": {
+    "stem": "सपाट शिखर वाला रोराइमा पर्वत ब्राज़ील, वेनेज़ुएला और किस देश का मिलन-बिंदु है?",
+    "options": [
+     "पेरू",
+     "गुयाना",
+     "पराग्वे",
+     "चिली"
+    ],
+    "explanation": "यह गुयाना उच्चभूमि में है और इसकी खड़ी दीवारें लगभग 400 मीटर ऊँची हैं।"
+   },
+   "pa": {
+    "stem": "ਪੱਧਰੀ ਚੋਟੀ ਵਾਲਾ ਰੋਰਾਈਮਾ ਪਹਾੜ ਬ੍ਰਾਜ਼ੀਲ, ਵੈਨੇਜ਼ੁਏਲਾ ਅਤੇ ਹੋਰ ਕਿਹੜੇ ਦੇਸ਼ ਦੇ ਮਿਲਣ ਦੀ ਥਾਂ ਹੈ?",
+    "options": [
+     "ਪੇਰੂ",
+     "ਗੁਆਨਾ",
+     "ਪੈਰਾਗੁਏ",
+     "ਚਿਲੀ"
+    ],
+    "explanation": "ਇਹ ਗੁਆਨਾ ਦੇ ਉੱਚੇ ਇਲਾਕੇ ਵਿੱਚ ਹੈ ਅਤੇ ਇਸ ਦੀਆਂ ਖੜ੍ਹੀਆਂ ਕੰਧਾਂ ਲਗਭਗ 400 ਮੀਟਰ ਉੱਚੀਆਂ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-MATCH-SOUTHAMERICA-GUIANA-HIGHLANDS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Angel Falls\nB. Easter Island\nC. Galápagos Islands\nD. Kaieteur Falls\n1. Guyana\n2. Ecuador\n3. Chile\n4. Venezuela",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-2, C-1, D-3",
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "Angel Falls — Venezuela; Easter Island — Chile; Galápagos Islands — Ecuador; Kaieteur Falls — Guyana."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. एंजेल जलप्रपात\nB. ईस्टर द्वीप\nC. गैलापागोस द्वीप\nD. काइएत्युर जलप्रपात\n1. गुयाना\n2. इक्वाडोर\n3. चिली\n4. वेनेज़ुएला",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-2, C-1, D-3",
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "एंजेल जलप्रपात — वेनेज़ुएला; ईस्टर द्वीप — चिली; गैलापागोस द्वीप — इक्वाडोर; काइएत्युर जलप्रपात — गुयाना।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਏਂਜਲ ਝਰਨਾ\nB. ਈਸਟਰ ਟਾਪੂ\nC. ਗੈਲਾਪਾਗੋਸ ਟਾਪੂ\nD. ਕਾਇਏਟਰ ਝਰਨਾ\n1. ਗੁਆਨਾ\n2. ਇਕੁਆਡੋਰ\n3. ਚਿਲੀ\n4. ਵੈਨੇਜ਼ੁਏਲਾ",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-2, C-1, D-3",
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "ਏਂਜਲ ਝਰਨਾ — ਵੈਨੇਜ਼ੁਏਲਾ; ਈਸਟਰ ਟਾਪੂ — ਚਿਲੀ; ਗੈਲਾਪਾਗੋਸ ਟਾਪੂ — ਇਕੁਆਡੋਰ; ਕਾਇਏਟਰ ਝਰਨਾ — ਗੁਆਨਾ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-IDENTIFY-SOUTHAMERICA-AMAZON-BASIN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The Galápagos Islands, studied by Charles Darwin, belong to which country?",
+    "options": [
+     "Chile",
+     "Brazil",
+     "Ecuador",
+     "Argentina"
+    ],
+    "explanation": "They lie in the Pacific Ocean and are known for giant tortoises."
+   },
+   "hi": {
+    "stem": "चार्ल्स डार्विन ने जिन गैलापागोस द्वीपों का अध्ययन किया, वे किस देश के हैं?",
+    "options": [
+     "चिली",
+     "ब्राज़ील",
+     "इक्वाडोर",
+     "अर्जेंटीना"
+    ],
+    "explanation": "ये प्रशांत महासागर में हैं और विशाल कछुओं के लिए प्रसिद्ध हैं।"
+   },
+   "pa": {
+    "stem": "ਚਾਰਲਸ ਡਾਰਵਿਨ ਨੇ ਜਿਨ੍ਹਾਂ ਗੈਲਾਪਾਗੋਸ ਟਾਪੂਆਂ ਦਾ ਅਧਿਐਨ ਕੀਤਾ, ਉਹ ਕਿਹੜੇ ਦੇਸ਼ ਦੇ ਹਨ?",
+    "options": [
+     "ਚਿਲੀ",
+     "ਬ੍ਰਾਜ਼ੀਲ",
+     "ਇਕੁਆਡੋਰ",
+     "ਅਰਜਨਟੀਨਾ"
+    ],
+    "explanation": "ਇਹ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਹਨ ਅਤੇ ਵੱਡੇ ਕੱਛੂਆਂ ਲਈ ਮਸ਼ਹੂਰ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-MATCH-SOUTHAMERICA-AMAZON-BASIN": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Venezuela\nB. Peru\nC. Ecuador\nD. Chile\n1. Caracas\n2. Santiago\n3. Lima\n4. Quito",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "Venezuela — Caracas; Peru — Lima; Ecuador — Quito; Chile — Santiago."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. वेनेज़ुएला\nB. पेरू\nC. इक्वाडोर\nD. चिली\n1. कराकस\n2. सैंटियागो\n3. लीमा\n4. क्विटो",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "वेनेज़ुएला — कराकस; पेरू — लीमा; इक्वाडोर — क्विटो; चिली — सैंटियागो।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਵੈਨੇਜ਼ੁਏਲਾ\nB. ਪੇਰੂ\nC. ਇਕੁਆਡੋਰ\nD. ਚਿਲੀ\n1. ਕਰਾਕਾਸ\n2. ਸਾਂਤੀਆਗੋ\n3. ਲੀਮਾ\n4. ਕੀਤੋ",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "ਵੈਨੇਜ਼ੁਏਲਾ — ਕਰਾਕਾਸ; ਪੇਰੂ — ਲੀਮਾ; ਇਕੁਆਡੋਰ — ਕੀਤੋ; ਚਿਲੀ — ਸਾਂਤੀਆਗੋ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-IDENTIFY-SOUTHAMERICA-ORINOCO": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "The Itaipu Dam, shared by Brazil and Paraguay, is built on which river?",
+    "options": [
+     "Amazon",
+     "Paraná",
+     "Orinoco",
+     "Magdalena"
+    ],
+    "explanation": "It is one of the largest hydroelectric projects in the world."
+   },
+   "hi": {
+    "stem": "ब्राज़ील और पराग्वे का साझा इताइपु बाँध किस नदी पर बना है?",
+    "options": [
+     "अमेज़न",
+     "पराना",
+     "ओरिनोको",
+     "मैग्डालेना"
+    ],
+    "explanation": "यह विश्व की सबसे बड़ी जलविद्युत परियोजनाओं में से एक है।"
+   },
+   "pa": {
+    "stem": "ਬ੍ਰਾਜ਼ੀਲ ਅਤੇ ਪੈਰਾਗੁਏ ਦਾ ਸਾਂਝਾ ਇਤਾਇਪੂ ਡੈਮ ਕਿਹੜੇ ਦਰਿਆ ਉੱਤੇ ਬਣਿਆ ਹੈ?",
+    "options": [
+     "ਐਮਾਜ਼ਾਨ",
+     "ਪਾਰਾਨਾ",
+     "ਓਰੀਨੋਕੋ",
+     "ਮੈਗਡਾਲੇਨਾ"
+    ],
+    "explanation": "ਇਹ ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਵੱਡੇ ਪਣ-ਬਿਜਲੀ ਪ੍ਰਾਜੈਕਟਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-MATCH-SOUTHAMERICA-ORINOCO": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (South American city and country)",
+    "options": [
+     "Valparaíso — Ecuador",
+     "Manaus — Argentina",
+     "Medellín — Colombia",
+     "Maracaibo — Chile"
+    ],
+    "explanation": "The correct pairs are: Medellín — Colombia; Valparaíso — Chile; Manaus — Brazil; Maracaibo — Venezuela."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (दक्षिण अमेरिकी शहर और देश)",
+    "options": [
+     "वालपाराइसो — इक्वाडोर",
+     "मनाउस — अर्जेंटीना",
+     "मेडेलिन — कोलंबिया",
+     "माराकाइबो — चिली"
+    ],
+    "explanation": "सही युग्म: मेडेलिन — कोलंबिया; वालपाराइसो — चिली; मनाउस — ब्राज़ील; माराकाइबो — वेनेज़ुएला।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੱਖਣੀ ਅਮਰੀਕੀ ਸ਼ਹਿਰ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਵਾਲਪਾਰਾਈਸੋ — ਇਕੁਆਡੋਰ",
+     "ਮਾਨਾਊਸ — ਅਰਜਨਟੀਨਾ",
+     "ਮੇਡੇਯੀਨ — ਕੋਲੰਬੀਆ",
+     "ਮਾਰਾਕਾਇਬੋ — ਚਿਲੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਮੇਡੇਯੀਨ — ਕੋਲੰਬੀਆ; ਵਾਲਪਾਰਾਈਸੋ — ਚਿਲੀ; ਮਾਨਾਊਸ — ਬ੍ਰਾਜ਼ੀਲ; ਮਾਰਾਕਾਇਬੋ — ਵੈਨੇਜ਼ੁਏਲਾ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-IDENTIFY-SOUTHAMERICA-PARANA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The Falkland Islands are held by the United Kingdom but claimed by which country?",
+    "options": [
+     "Argentina",
+     "Chile",
+     "Brazil",
+     "Uruguay"
+    ],
+    "explanation": "The two countries fought a war over the islands in 1982. Argentina calls them the Malvinas."
+   },
+   "hi": {
+    "stem": "फ़ॉकलैंड द्वीप यूनाइटेड किंगडम के पास हैं, पर इन पर कौन-सा देश दावा करता है?",
+    "options": [
+     "अर्जेंटीना",
+     "चिली",
+     "ब्राज़ील",
+     "उरुग्वे"
+    ],
+    "explanation": "1982 में इन द्वीपों के लिए दोनों देशों में युद्ध हुआ। अर्जेंटीना इन्हें माल्विनास कहता है।"
+   },
+   "pa": {
+    "stem": "ਫਾਕਲੈਂਡ ਟਾਪੂ ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ ਕੋਲ ਹਨ, ਪਰ ਇਹਨਾਂ ਉੱਤੇ ਕਿਹੜਾ ਦੇਸ਼ ਦਾਅਵਾ ਕਰਦਾ ਹੈ?",
+    "options": [
+     "ਅਰਜਨਟੀਨਾ",
+     "ਚਿਲੀ",
+     "ਬ੍ਰਾਜ਼ੀਲ",
+     "ਉਰੂਗੁਏ"
+    ],
+    "explanation": "1982 ਵਿੱਚ ਇਹਨਾਂ ਟਾਪੂਆਂ ਲਈ ਦੋਵਾਂ ਦੇਸ਼ਾਂ ਵਿੱਚ ਜੰਗ ਹੋਈ। ਅਰਜਨਟੀਨਾ ਇਹਨਾਂ ਨੂੰ ਮਾਲਵੀਨਾਸ ਕਹਿੰਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-MATCH-SOUTHAMERICA-PARANA": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (South American place and country)",
+    "options": [
+     "Easter Island — Venezuela",
+     "Galápagos Islands — Ecuador",
+     "Machu Picchu — Bolivia",
+     "Salar de Uyuni — Chile"
+    ],
+    "explanation": "The correct pairs are: Galápagos Islands — Ecuador; Easter Island — Chile; Machu Picchu — Peru; Salar de Uyuni — Bolivia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (दक्षिण अमेरिका का प्रसिद्ध स्थान और देश)",
+    "options": [
+     "ईस्टर द्वीप — वेनेज़ुएला",
+     "गैलापागोस द्वीप — इक्वाडोर",
+     "माचू पिच्चू — बोलीविया",
+     "सालार दे उयूनी — चिली"
+    ],
+    "explanation": "सही युग्म: गैलापागोस द्वीप — इक्वाडोर; ईस्टर द्वीप — चिली; माचू पिच्चू — पेरू; सालार दे उयूनी — बोलीविया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੀ ਮਸ਼ਹੂਰ ਥਾਂ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਈਸਟਰ ਟਾਪੂ — ਵੈਨੇਜ਼ੁਏਲਾ",
+     "ਗੈਲਾਪਾਗੋਸ ਟਾਪੂ — ਇਕੁਆਡੋਰ",
+     "ਮਾਚੂ ਪਿਚੂ — ਬੋਲੀਵੀਆ",
+     "ਸਾਲਾਰ ਦੇ ਉਯੂਨੀ — ਚਿਲੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਗੈਲਾਪਾਗੋਸ ਟਾਪੂ — ਇਕੁਆਡੋਰ; ਈਸਟਰ ਟਾਪੂ — ਚਿਲੀ; ਮਾਚੂ ਪਿਚੂ — ਪੇਰੂ; ਸਾਲਾਰ ਦੇ ਉਯੂਨੀ — ਬੋਲੀਵੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-IDENTIFY-SOUTHAMERICA-TITICACA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The Salar de Uyuni, the largest salt flat in the world, is in which country?",
+    "options": [
+     "Brazil",
+     "Uruguay",
+     "Colombia",
+     "Bolivia"
+    ],
+    "explanation": "A large store of lithium lies under its salt."
+   },
+   "hi": {
+    "stem": "विश्व का सबसे बड़ा नमक का मैदान, सालार दे उयूनी, किस देश में है?",
+    "options": [
+     "ब्राज़ील",
+     "उरुग्वे",
+     "कोलंबिया",
+     "बोलीविया"
+    ],
+    "explanation": "इसके नमक के नीचे लिथियम का बड़ा भंडार है।"
+   },
+   "pa": {
+    "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਲੂਣ ਦਾ ਮੈਦਾਨ, ਸਾਲਾਰ ਦੇ ਉਯੂਨੀ, ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਬ੍ਰਾਜ਼ੀਲ",
+     "ਉਰੂਗੁਏ",
+     "ਕੋਲੰਬੀਆ",
+     "ਬੋਲੀਵੀਆ"
+    ],
+    "explanation": "ਇਸ ਦੇ ਲੂਣ ਹੇਠਾਂ ਲਿਥੀਅਮ ਦਾ ਵੱਡਾ ਭੰਡਾਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP029-Q-VP-REGION-MATCH-SOUTHAMERICA-TITICACA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Sajama\nB. Huascarán\nC. Pico Bolívar\nD. Chimborazo\n1. Bolivia\n2. Ecuador\n3. Venezuela\n4. Peru",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "Sajama — Bolivia; Huascarán — Peru; Pico Bolívar — Venezuela; Chimborazo — Ecuador."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सहामा\nB. हुआस्कारान\nC. पिको बोलीवर\nD. चिम्बोराज़ो\n1. बोलीविया\n2. इक्वाडोर\n3. वेनेज़ुएला\n4. पेरू",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "सहामा — बोलीविया; हुआस्कारान — पेरू; पिको बोलीवर — वेनेज़ुएला; चिम्बोराज़ो — इक्वाडोर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਹਾਮਾ\nB. ਹੁਆਸਕਾਰਾਨ\nC. ਪੀਕੋ ਬੋਲੀਵਰ\nD. ਚਿੰਬੋਰਾਜ਼ੋ\n1. ਬੋਲੀਵੀਆ\n2. ਇਕੁਆਡੋਰ\n3. ਵੈਨੇਜ਼ੁਏਲਾ\n4. ਪੇਰੂ",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "ਸਹਾਮਾ — ਬੋਲੀਵੀਆ; ਹੁਆਸਕਾਰਾਨ — ਪੇਰੂ; ਪੀਕੋ ਬੋਲੀਵਰ — ਵੈਨੇਜ਼ੁਏਲਾ; ਚਿੰਬੋਰਾਜ਼ੋ — ਇਕੁਆਡੋਰ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-IDENTIFY-OCEANIA-MELANESIA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which is the largest country in Oceania?",
+    "options": [
+     "New Zealand",
+     "Fiji",
+     "Australia",
+     "Papua New Guinea"
+    ],
+    "explanation": "It is the sixth largest country in the world."
+   },
+   "hi": {
+    "stem": "ओशिआनिया का सबसे बड़ा देश कौन-सा है?",
+    "options": [
+     "न्यूज़ीलैंड",
+     "फ़िजी",
+     "ऑस्ट्रेलिया",
+     "पापुआ न्यू गिनी"
+    ],
+    "explanation": "यह विश्व का छठा सबसे बड़ा देश है।"
+   },
+   "pa": {
+    "stem": "ਓਸ਼ੀਆਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+     "ਨਿਊਜ਼ੀਲੈਂਡ",
+     "ਫਿਜੀ",
+     "ਆਸਟਰੇਲੀਆ",
+     "ਪਾਪੂਆ ਨਿਊ ਗਿਨੀ"
+    ],
+    "explanation": "ਇਹ ਦੁਨੀਆ ਦਾ ਛੇਵਾਂ ਸਭ ਤੋਂ ਵੱਡਾ ਦੇਸ਼ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-MATCH-OCEANIA-MELANESIA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. South Australia\nB. Victoria\nC. New South Wales\nD. Western Australia\n1. Melbourne\n2. Sydney\n3. Perth\n4. Adelaide",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-2, C-3, D-4"
+    ],
+    "explanation": "South Australia — Adelaide; Victoria — Melbourne; New South Wales — Sydney; Western Australia — Perth."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. दक्षिण ऑस्ट्रेलिया\nB. विक्टोरिया\nC. न्यू साउथ वेल्स\nD. पश्चिमी ऑस्ट्रेलिया\n1. मेलबर्न\n2. सिडनी\n3. पर्थ\n4. एडिलेड",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-2, C-3, D-4"
+    ],
+    "explanation": "दक्षिण ऑस्ट्रेलिया — एडिलेड; विक्टोरिया — मेलबर्न; न्यू साउथ वेल्स — सिडनी; पश्चिमी ऑस्ट्रेलिया — पर्थ।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਦੱਖਣੀ ਆਸਟਰੇਲੀਆ\nB. ਵਿਕਟੋਰੀਆ\nC. ਨਿਊ ਸਾਊਥ ਵੇਲਜ਼\nD. ਪੱਛਮੀ ਆਸਟਰੇਲੀਆ\n1. ਮੈਲਬੌਰਨ\n2. ਸਿਡਨੀ\n3. ਪਰਥ\n4. ਐਡੀਲੇਡ",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-2, C-3, D-4"
+    ],
+    "explanation": "ਦੱਖਣੀ ਆਸਟਰੇਲੀਆ — ਐਡੀਲੇਡ; ਵਿਕਟੋਰੀਆ — ਮੈਲਬੌਰਨ; ਨਿਊ ਸਾਊਥ ਵੇਲਜ਼ — ਸਿਡਨੀ; ਪੱਛਮੀ ਆਸਟਰੇਲੀਆ — ਪਰਥ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-IDENTIFY-OCEANIA-MICRONESIA": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Fiji, Papua New Guinea and the Solomon Islands belong to which island group?",
+    "options": [
+     "Micronesia",
+     "Melanesia",
+     "Polynesia",
+     "West Indies"
+    ],
+    "explanation": "It lies to the north-east of Australia."
+   },
+   "hi": {
+    "stem": "फ़िजी, पापुआ न्यू गिनी और सोलोमन द्वीप किस द्वीप समूह में आते हैं?",
+    "options": [
+     "माइक्रोनेशिया",
+     "मेलानेशिया",
+     "पॉलिनेशिया",
+     "वेस्ट इंडीज़"
+    ],
+    "explanation": "यह ऑस्ट्रेलिया के उत्तर-पूर्व में है।"
+   },
+   "pa": {
+    "stem": "ਫਿਜੀ, ਪਾਪੂਆ ਨਿਊ ਗਿਨੀ ਅਤੇ ਸੋਲੋਮਨ ਟਾਪੂ ਕਿਹੜੇ ਟਾਪੂ-ਸਮੂਹ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
+    "options": [
+     "ਮਾਈਕ੍ਰੋਨੇਸ਼ੀਆ",
+     "ਮੈਲਾਨੇਸ਼ੀਆ",
+     "ਪੌਲੀਨੇਸ਼ੀਆ",
+     "ਵੈਸਟ ਇੰਡੀਜ਼"
+    ],
+    "explanation": "ਇਹ ਆਸਟਰੇਲੀਆ ਦੇ ਉੱਤਰ-ਪੂਰਬ ਵੱਲ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-MATCH-OCEANIA-MICRONESIA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Solomon Islands\nB. Fiji\nC. Kiribati\nD. Vanuatu\n1. Honiara\n2. Tarawa\n3. Suva\n4. Port Vila",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "Solomon Islands — Honiara; Fiji — Suva; Kiribati — Tarawa; Vanuatu — Port Vila."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सोलोमन द्वीप\nB. फ़िजी\nC. किरिबाती\nD. वानुआतु\n1. होनिआरा\n2. तरावा\n3. सुवा\n4. पोर्ट विला",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "सोलोमन द्वीप — होनिआरा; फ़िजी — सुवा; किरिबाती — तरावा; वानुआतु — पोर्ट विला।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸੋਲੋਮਨ ਟਾਪੂ\nB. ਫਿਜੀ\nC. ਕਿਰੀਬਾਤੀ\nD. ਵਾਨੂਆਟੂ\n1. ਹੋਨੀਆਰਾ\n2. ਤਰਾਵਾ\n3. ਸੂਵਾ\n4. ਪੋਰਟ ਵਿਲਾ",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "ਸੋਲੋਮਨ ਟਾਪੂ — ਹੋਨੀਆਰਾ; ਫਿਜੀ — ਸੂਵਾ; ਕਿਰੀਬਾਤੀ — ਤਰਾਵਾ; ਵਾਨੂਆਟੂ — ਪੋਰਟ ਵਿਲਾ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-IDENTIFY-OCEANIA-POLYNESIA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Hawaii, Samoa and Tonga belong to which island group?",
+    "options": [
+     "Polynesia",
+     "Melanesia",
+     "Micronesia",
+     "Maldives"
+    ],
+    "explanation": "The name means 'many islands'."
+   },
+   "hi": {
+    "stem": "हवाई, समोआ और टोंगा किस द्वीप समूह में आते हैं?",
+    "options": [
+     "पॉलिनेशिया",
+     "मेलानेशिया",
+     "माइक्रोनेशिया",
+     "मालदीव"
+    ],
+    "explanation": "इस नाम का अर्थ 'अनेक द्वीप' है।"
+   },
+   "pa": {
+    "stem": "ਹਵਾਈ, ਸਮੋਆ ਅਤੇ ਟੋਂਗਾ ਕਿਹੜੇ ਟਾਪੂ-ਸਮੂਹ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
+    "options": [
+     "ਪੌਲੀਨੇਸ਼ੀਆ",
+     "ਮੈਲਾਨੇਸ਼ੀਆ",
+     "ਮਾਈਕ੍ਰੋਨੇਸ਼ੀਆ",
+     "ਮਾਲਦੀਵ"
+    ],
+    "explanation": "ਇਸ ਨਾਂ ਦਾ ਅਰਥ 'ਬਹੁਤ ਸਾਰੇ ਟਾਪੂ' ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-MATCH-OCEANIA-POLYNESIA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Pacific island and the country it is linked to)",
+    "options": [
+     "New Caledonia — United Kingdom",
+     "Cook Islands — USA",
+     "Norfolk Island — Australia",
+     "Guam — France"
+    ],
+    "explanation": "The correct pairs are: Norfolk Island — Australia; New Caledonia — France; Cook Islands — New Zealand; Guam — USA."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (प्रशांत का द्वीप और जिस देश से जुड़ा है)",
+    "options": [
+     "न्यू कैलेडोनिया — यूनाइटेड किंगडम",
+     "कुक द्वीप — अमेरिका",
+     "नॉरफ़ॉक द्वीप — ऑस्ट्रेलिया",
+     "गुआम — फ्रांस"
+    ],
+    "explanation": "सही युग्म: नॉरफ़ॉक द्वीप — ऑस्ट्रेलिया; न्यू कैलेडोनिया — फ्रांस; कुक द्वीप — न्यूज़ीलैंड; गुआम — अमेरिका।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਪ੍ਰਸ਼ਾਂਤ ਦਾ ਟਾਪੂ ਅਤੇ ਜਿਸ ਦੇਸ਼ ਨਾਲ ਜੁੜਿਆ ਹੈ)",
+    "options": [
+     "ਨਿਊ ਕੈਲੇਡੋਨੀਆ — ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ",
+     "ਕੁੱਕ ਟਾਪੂ — ਅਮਰੀਕਾ",
+     "ਨੌਰਫੋਕ ਟਾਪੂ — ਆਸਟਰੇਲੀਆ",
+     "ਗੁਆਮ — ਫ਼ਰਾਂਸ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਨੌਰਫੋਕ ਟਾਪੂ — ਆਸਟਰੇਲੀਆ; ਨਿਊ ਕੈਲੇਡੋਨੀਆ — ਫ਼ਰਾਂਸ; ਕੁੱਕ ਟਾਪੂ — ਨਿਊਜ਼ੀਲੈਂਡ; ਗੁਆਮ — ਅਮਰੀਕਾ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-IDENTIFY-OCEANIA-NEW-ZEALAND": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The Maori are the original people of which country?",
+    "options": [
+     "Australia",
+     "Fiji",
+     "Japan",
+     "New Zealand"
+    ],
+    "explanation": "They call their country Aotearoa."
+   },
+   "hi": {
+    "stem": "माओरी किस देश के मूल निवासी हैं?",
+    "options": [
+     "ऑस्ट्रेलिया",
+     "फ़िजी",
+     "जापान",
+     "न्यूज़ीलैंड"
+    ],
+    "explanation": "वे अपने देश को आओतेआरोआ कहते हैं।"
+   },
+   "pa": {
+    "stem": "ਮਾਓਰੀ ਕਿਹੜੇ ਦੇਸ਼ ਦੇ ਮੂਲ ਵਾਸੀ ਹਨ?",
+    "options": [
+     "ਆਸਟਰੇਲੀਆ",
+     "ਫਿਜੀ",
+     "ਜਪਾਨ",
+     "ਨਿਊਜ਼ੀਲੈਂਡ"
+    ],
+    "explanation": "ਉਹ ਆਪਣੇ ਦੇਸ਼ ਨੂੰ ਆਓਤੇਆਰੋਆ ਕਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-MATCH-OCEANIA-NEW-ZEALAND": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Pilbara\nB. Uluru\nC. Great Barrier Reef\nD. Lake Eyre\n1. Northern Territory\n2. Queensland\n3. South Australia\n4. Western Australia",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "Pilbara — Western Australia; Uluru — Northern Territory; Great Barrier Reef — Queensland; Lake Eyre — South Australia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. पिलबारा\nB. उलुरु\nC. ग्रेट बैरियर रीफ़\nD. आयर झील\n1. नॉर्दर्न टेरिटरी\n2. क्वींसलैंड\n3. दक्षिण ऑस्ट्रेलिया\n4. पश्चिमी ऑस्ट्रेलिया",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "पिलबारा — पश्चिमी ऑस्ट्रेलिया; उलुरु — नॉर्दर्न टेरिटरी; ग्रेट बैरियर रीफ़ — क्वींसलैंड; आयर झील — दक्षिण ऑस्ट्रेलिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਪਿਲਬਾਰਾ\nB. ਉਲੁਰੂ\nC. ਗ੍ਰੇਟ ਬੈਰੀਅਰ ਰੀਫ਼\nD. ਆਇਰ ਝੀਲ\n1. ਨੌਰਦਰਨ ਟੈਰੀਟਰੀ\n2. ਕੁਈਨਜ਼ਲੈਂਡ\n3. ਦੱਖਣੀ ਆਸਟਰੇਲੀਆ\n4. ਪੱਛਮੀ ਆਸਟਰੇਲੀਆ",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "ਪਿਲਬਾਰਾ — ਪੱਛਮੀ ਆਸਟਰੇਲੀਆ; ਉਲੁਰੂ — ਨੌਰਦਰਨ ਟੈਰੀਟਰੀ; ਗ੍ਰੇਟ ਬੈਰੀਅਰ ਰੀਫ਼ — ਕੁਈਨਜ਼ਲੈਂਡ; ਆਇਰ ਝੀਲ — ਦੱਖਣੀ ਆਸਟਰੇਲੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-IDENTIFY-OCEANIA-GREAT-DIVIDING": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which mountain range runs along the eastern coast of Australia?",
+    "options": [
+     "Great Dividing Range",
+     "Southern Alps",
+     "Rocky Mountains",
+     "Andes"
+    ],
+    "explanation": "It separates the rainy coast from the dry interior."
+   },
+   "hi": {
+    "stem": "ऑस्ट्रेलिया के पूर्वी तट के साथ कौन-सी पर्वत शृंखला है?",
+    "options": [
+     "ग्रेट डिवाइडिंग रेंज",
+     "दक्षिणी आल्प्स",
+     "रॉकी पर्वत",
+     "एंडीज़"
+    ],
+    "explanation": "यह वर्षा वाले तट को शुष्क भीतरी भाग से अलग करती है।"
+   },
+   "pa": {
+    "stem": "ਆਸਟਰੇਲੀਆ ਦੇ ਪੂਰਬੀ ਤੱਟ ਨਾਲ ਕਿਹੜੀ ਪਹਾੜੀ ਲੜੀ ਹੈ?",
+    "options": [
+     "ਗ੍ਰੇਟ ਡਿਵਾਈਡਿੰਗ ਰੇਂਜ",
+     "ਦੱਖਣੀ ਐਲਪਸ",
+     "ਰੌਕੀ ਪਹਾੜ",
+     "ਐਂਡੀਜ਼"
+    ],
+    "explanation": "ਇਹ ਮੀਂਹ ਵਾਲੇ ਤੱਟ ਨੂੰ ਖੁਸ਼ਕ ਅੰਦਰਲੇ ਹਿੱਸੇ ਤੋਂ ਵੱਖ ਕਰਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-MATCH-OCEANIA-GREAT-DIVIDING": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Australian state and capital)",
+    "options": [
+     "South Australia — Brisbane",
+     "Tasmania — Hobart",
+     "New South Wales — Adelaide",
+     "Queensland — Melbourne"
+    ],
+    "explanation": "The correct pairs are: Tasmania — Hobart; South Australia — Adelaide; New South Wales — Sydney; Queensland — Brisbane."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (ऑस्ट्रेलिया का राज्य और राजधानी)",
+    "options": [
+     "दक्षिण ऑस्ट्रेलिया — ब्रिस्बेन",
+     "तस्मानिया — होबार्ट",
+     "न्यू साउथ वेल्स — एडिलेड",
+     "क्वींसलैंड — मेलबर्न"
+    ],
+    "explanation": "सही युग्म: तस्मानिया — होबार्ट; दक्षिण ऑस्ट्रेलिया — एडिलेड; न्यू साउथ वेल्स — सिडनी; क्वींसलैंड — ब्रिस्बेन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਆਸਟਰੇਲੀਆ ਦਾ ਰਾਜ ਅਤੇ ਰਾਜਧਾਨੀ)",
+    "options": [
+     "ਦੱਖਣੀ ਆਸਟਰੇਲੀਆ — ਬ੍ਰਿਸਬੇਨ",
+     "ਤਸਮਾਨੀਆ — ਹੋਬਾਰਟ",
+     "ਨਿਊ ਸਾਊਥ ਵੇਲਜ਼ — ਐਡੀਲੇਡ",
+     "ਕੁਈਨਜ਼ਲੈਂਡ — ਮੈਲਬੌਰਨ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਤਸਮਾਨੀਆ — ਹੋਬਾਰਟ; ਦੱਖਣੀ ਆਸਟਰੇਲੀਆ — ਐਡੀਲੇਡ; ਨਿਊ ਸਾਊਥ ਵੇਲਜ਼ — ਸਿਡਨੀ; ਕੁਈਨਜ਼ਲੈਂਡ — ਬ੍ਰਿਸਬੇਨ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-IDENTIFY-OCEANIA-SOUTHERN-ALPS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The Southern Alps are the main mountains of which country?",
+    "options": [
+     "Switzerland",
+     "Papua New Guinea",
+     "Chile",
+     "New Zealand"
+    ],
+    "explanation": "They run along the South Island."
+   },
+   "hi": {
+    "stem": "दक्षिणी आल्प्स किस देश के मुख्य पर्वत हैं?",
+    "options": [
+     "स्विट्ज़रलैंड",
+     "पापुआ न्यू गिनी",
+     "चिली",
+     "न्यूज़ीलैंड"
+    ],
+    "explanation": "ये दक्षिणी द्वीप के साथ-साथ फैले हैं।"
+   },
+   "pa": {
+    "stem": "ਦੱਖਣੀ ਐਲਪਸ ਕਿਹੜੇ ਦੇਸ਼ ਦੇ ਮੁੱਖ ਪਹਾੜ ਹਨ?",
+    "options": [
+     "ਸਵਿਟਜ਼ਰਲੈਂਡ",
+     "ਪਾਪੂਆ ਨਿਊ ਗਿਨੀ",
+     "ਚਿਲੀ",
+     "ਨਿਊਜ਼ੀਲੈਂਡ"
+    ],
+    "explanation": "ਇਹ ਦੱਖਣੀ ਟਾਪੂ ਦੇ ਨਾਲ-ਨਾਲ ਫੈਲੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-MATCH-OCEANIA-SOUTHERN-ALPS": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Tonga\nB. Vanuatu\nC. Tuvalu\nD. Kiribati\n1. Port Vila\n2. Nuku'alofa\n3. Tarawa\n4. Funafuti",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "Tonga — Nuku'alofa; Vanuatu — Port Vila; Tuvalu — Funafuti; Kiribati — Tarawa."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. टोंगा\nB. वानुआतु\nC. तुवालु\nD. किरिबाती\n1. पोर्ट विला\n2. नुकुआलोफ़ा\n3. तरावा\n4. फ़ुनाफ़ुति",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "टोंगा — नुकुआलोफ़ा; वानुआतु — पोर्ट विला; तुवालु — फ़ुनाफ़ुति; किरिबाती — तरावा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਟੋਂਗਾ\nB. ਵਾਨੂਆਟੂ\nC. ਤੁਵਾਲੂ\nD. ਕਿਰੀਬਾਤੀ\n1. ਪੋਰਟ ਵਿਲਾ\n2. ਨੁਕੁਆਲੋਫ਼ਾ\n3. ਤਰਾਵਾ\n4. ਫੁਨਾਫੂਤੀ",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "ਟੋਂਗਾ — ਨੁਕੁਆਲੋਫ਼ਾ; ਵਾਨੂਆਟੂ — ਪੋਰਟ ਵਿਲਾ; ਤੁਵਾਲੂ — ਫੁਨਾਫੂਤੀ; ਕਿਰੀਬਾਤੀ — ਤਰਾਵਾ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-IDENTIFY-OCEANIA-NULLARBOR": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which flat, treeless limestone plain lies in southern Australia?",
+    "options": [
+     "Canterbury Plain",
+     "Barkly Tableland",
+     "Nullarbor Plain",
+     "Great Plains"
+    ],
+    "explanation": "Its name comes from Latin words meaning 'no tree'."
+   },
+   "hi": {
+    "stem": "दक्षिणी ऑस्ट्रेलिया में कौन-सा सपाट, वृक्षहीन चूना पत्थर का मैदान है?",
+    "options": [
+     "कैंटरबरी मैदान",
+     "बार्कली पठार",
+     "नलारबोर मैदान",
+     "ग्रेट प्लेन्स"
+    ],
+    "explanation": "इसका नाम लैटिन शब्दों से बना है, जिनका अर्थ 'कोई वृक्ष नहीं' है।"
+   },
+   "pa": {
+    "stem": "ਦੱਖਣੀ ਆਸਟਰੇਲੀਆ ਵਿੱਚ ਕਿਹੜਾ ਪੱਧਰਾ, ਰੁੱਖਾਂ ਤੋਂ ਸੱਖਣਾ ਚੂਨਾ ਪੱਥਰ ਦਾ ਮੈਦਾਨ ਹੈ?",
+    "options": [
+     "ਕੈਂਟਰਬਰੀ ਮੈਦਾਨ",
+     "ਬਾਰਕਲੀ ਪਠਾਰ",
+     "ਨਲਾਰਬੋਰ ਮੈਦਾਨ",
+     "ਗ੍ਰੇਟ ਪਲੇਨਜ਼"
+    ],
+    "explanation": "ਇਸ ਦਾ ਨਾਂ ਲਾਤੀਨੀ ਸ਼ਬਦਾਂ ਤੋਂ ਬਣਿਆ ਹੈ, ਜਿਨ੍ਹਾਂ ਦਾ ਅਰਥ 'ਕੋਈ ਰੁੱਖ ਨਹੀਂ' ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-MATCH-OCEANIA-NULLARBOR": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Guam\nB. Norfolk Island\nC. Pitcairn Islands\nD. New Caledonia\n1. France\n2. Australia\n3. USA\n4. United Kingdom",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "Guam — USA; Norfolk Island — Australia; Pitcairn Islands — United Kingdom; New Caledonia — France."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. गुआम\nB. नॉरफ़ॉक द्वीप\nC. पिटकेर्न द्वीप\nD. न्यू कैलेडोनिया\n1. फ्रांस\n2. ऑस्ट्रेलिया\n3. अमेरिका\n4. यूनाइटेड किंगडम",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "गुआम — अमेरिका; नॉरफ़ॉक द्वीप — ऑस्ट्रेलिया; पिटकेर्न द्वीप — यूनाइटेड किंगडम; न्यू कैलेडोनिया — फ्रांस।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਗੁਆਮ\nB. ਨੌਰਫੋਕ ਟਾਪੂ\nC. ਪਿਟਕੇਅਰਨ ਟਾਪੂ\nD. ਨਿਊ ਕੈਲੇਡੋਨੀਆ\n1. ਫ਼ਰਾਂਸ\n2. ਆਸਟਰੇਲੀਆ\n3. ਅਮਰੀਕਾ\n4. ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "ਗੁਆਮ — ਅਮਰੀਕਾ; ਨੌਰਫੋਕ ਟਾਪੂ — ਆਸਟਰੇਲੀਆ; ਪਿਟਕੇਅਰਨ ਟਾਪੂ — ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ; ਨਿਊ ਕੈਲੇਡੋਨੀਆ — ਫ਼ਰਾਂਸ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-IDENTIFY-OCEANIA-GREAT-ARTESIAN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "New Caledonia, a nickel-rich island group in the Pacific, is a territory of which country?",
+    "options": [
+     "United Kingdom",
+     "France",
+     "Australia",
+     "Japan"
+    ],
+    "explanation": "It lies to the east of Australia. Its capital is Nouméa."
+   },
+   "hi": {
+    "stem": "प्रशांत महासागर का निकल से समृद्ध द्वीप समूह, न्यू कैलेडोनिया, किस देश का क्षेत्र है?",
+    "options": [
+     "यूनाइटेड किंगडम",
+     "फ्रांस",
+     "ऑस्ट्रेलिया",
+     "जापान"
+    ],
+    "explanation": "यह ऑस्ट्रेलिया के पूर्व में है। इसकी राजधानी नूमिया है।"
+   },
+   "pa": {
+    "stem": "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਦਾ ਨਿੱਕਲ ਨਾਲ ਭਰਪੂਰ ਟਾਪੂ-ਸਮੂਹ, ਨਿਊ ਕੈਲੇਡੋਨੀਆ, ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਇਲਾਕਾ ਹੈ?",
+    "options": [
+     "ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ",
+     "ਫ਼ਰਾਂਸ",
+     "ਆਸਟਰੇਲੀਆ",
+     "ਜਪਾਨ"
+    ],
+    "explanation": "ਇਹ ਆਸਟਰੇਲੀਆ ਦੇ ਪੂਰਬ ਵੱਲ ਹੈ। ਇਸ ਦੀ ਰਾਜਧਾਨੀ ਨੂਮੀਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-MATCH-OCEANIA-GREAT-ARTESIAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Kiribati\nB. Solomon Islands\nC. Fiji\nD. Samoa\n1. Suva\n2. Honiara\n3. Apia\n4. Tarawa",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "Kiribati — Tarawa; Solomon Islands — Honiara; Fiji — Suva; Samoa — Apia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. किरिबाती\nB. सोलोमन द्वीप\nC. फ़िजी\nD. समोआ\n1. सुवा\n2. होनिआरा\n3. एपिया\n4. तरावा",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "किरिबाती — तरावा; सोलोमन द्वीप — होनिआरा; फ़िजी — सुवा; समोआ — एपिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕਿਰੀਬਾਤੀ\nB. ਸੋਲੋਮਨ ਟਾਪੂ\nC. ਫਿਜੀ\nD. ਸਮੋਆ\n1. ਸੂਵਾ\n2. ਹੋਨੀਆਰਾ\n3. ਏਪੀਆ\n4. ਤਰਾਵਾ",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "ਕਿਰੀਬਾਤੀ — ਤਰਾਵਾ; ਸੋਲੋਮਨ ਟਾਪੂ — ਹੋਨੀਆਰਾ; ਫਿਜੀ — ਸੂਵਾ; ਸਮੋਆ — ਏਪੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-IDENTIFY-OCEANIA-MURRAY-DARLING": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which is the largest state of Australia by area?",
+    "options": [
+     "Western Australia",
+     "Victoria",
+     "Tasmania",
+     "New South Wales"
+    ],
+    "explanation": "It covers about one-third of the country. Its capital is Perth."
+   },
+   "hi": {
+    "stem": "क्षेत्रफल में ऑस्ट्रेलिया का सबसे बड़ा राज्य कौन-सा है?",
+    "options": [
+     "पश्चिमी ऑस्ट्रेलिया",
+     "विक्टोरिया",
+     "तस्मानिया",
+     "न्यू साउथ वेल्स"
+    ],
+    "explanation": "यह देश के लगभग एक-तिहाई भाग में है। इसकी राजधानी पर्थ है।"
+   },
+   "pa": {
+    "stem": "ਖੇਤਰਫਲ ਪੱਖੋਂ ਆਸਟਰੇਲੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਰਾਜ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+     "ਪੱਛਮੀ ਆਸਟਰੇਲੀਆ",
+     "ਵਿਕਟੋਰੀਆ",
+     "ਤਸਮਾਨੀਆ",
+     "ਨਿਊ ਸਾਊਥ ਵੇਲਜ਼"
+    ],
+    "explanation": "ਇਹ ਦੇਸ਼ ਦੇ ਲਗਭਗ ਤੀਜੇ ਹਿੱਸੇ ਵਿੱਚ ਹੈ। ਇਸ ਦੀ ਰਾਜਧਾਨੀ ਪਰਥ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-MATCH-OCEANIA-MURRAY-DARLING": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Tasmania\nB. Queensland\nC. New South Wales\nD. Western Australia\n1. Perth\n2. Brisbane\n3. Sydney\n4. Hobart",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "Tasmania — Hobart; Queensland — Brisbane; New South Wales — Sydney; Western Australia — Perth."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. तस्मानिया\nB. क्वींसलैंड\nC. न्यू साउथ वेल्स\nD. पश्चिमी ऑस्ट्रेलिया\n1. पर्थ\n2. ब्रिस्बेन\n3. सिडनी\n4. होबार्ट",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "तस्मानिया — होबार्ट; क्वींसलैंड — ब्रिस्बेन; न्यू साउथ वेल्स — सिडनी; पश्चिमी ऑस्ट्रेलिया — पर्थ।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਤਸਮਾਨੀਆ\nB. ਕੁਈਨਜ਼ਲੈਂਡ\nC. ਨਿਊ ਸਾਊਥ ਵੇਲਜ਼\nD. ਪੱਛਮੀ ਆਸਟਰੇਲੀਆ\n1. ਪਰਥ\n2. ਬ੍ਰਿਸਬੇਨ\n3. ਸਿਡਨੀ\n4. ਹੋਬਾਰਟ",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "ਤਸਮਾਨੀਆ — ਹੋਬਾਰਟ; ਕੁਈਨਜ਼ਲੈਂਡ — ਬ੍ਰਿਸਬੇਨ; ਨਿਊ ਸਾਊਥ ਵੇਲਜ਼ — ਸਿਡਨੀ; ਪੱਛਮੀ ਆਸਟਰੇਲੀਆ — ਪਰਥ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-IDENTIFY-OCEANIA-LAKE-EYRE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Uluru (Ayers Rock), a huge red rock sacred to the local people, is in which part of Australia?",
+    "options": [
+     "Tasmania",
+     "Victoria",
+     "Queensland",
+     "Northern Territory"
+    ],
+    "explanation": "It is a sandstone rock about 348 m high, near the centre of the country."
+   },
+   "hi": {
+    "stem": "स्थानीय लोगों के लिए पवित्र विशाल लाल चट्टान उलुरु (एयर्स रॉक) ऑस्ट्रेलिया के किस भाग में है?",
+    "options": [
+     "तस्मानिया",
+     "विक्टोरिया",
+     "क्वींसलैंड",
+     "नॉर्दर्न टेरिटरी"
+    ],
+    "explanation": "यह देश के मध्य के पास बलुआ पत्थर की लगभग 348 मीटर ऊँची चट्टान है।"
+   },
+   "pa": {
+    "stem": "ਸਥਾਨਕ ਲੋਕਾਂ ਲਈ ਪਵਿੱਤਰ ਵੱਡੀ ਲਾਲ ਚੱਟਾਨ ਉਲੁਰੂ (ਏਅਰਜ਼ ਰੌਕ) ਆਸਟਰੇਲੀਆ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਤਸਮਾਨੀਆ",
+     "ਵਿਕਟੋਰੀਆ",
+     "ਕੁਈਨਜ਼ਲੈਂਡ",
+     "ਨੌਰਦਰਨ ਟੈਰੀਟਰੀ"
+    ],
+    "explanation": "ਇਹ ਦੇਸ਼ ਦੇ ਵਿਚਕਾਰ ਨੇੜੇ ਰੇਤਲੇ ਪੱਥਰ ਦੀ ਲਗਭਗ 348 ਮੀਟਰ ਉੱਚੀ ਚੱਟਾਨ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-MATCH-OCEANIA-LAKE-EYRE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Place and Australian state or territory)",
+    "options": [
+     "Great Barrier Reef — Queensland",
+     "Mount Kosciuszko — Northern Territory",
+     "Pilbara — South Australia",
+     "Uluru — New South Wales"
+    ],
+    "explanation": "The correct pairs are: Great Barrier Reef — Queensland; Mount Kosciuszko — New South Wales; Pilbara — Western Australia; Uluru — Northern Territory."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (स्थान और ऑस्ट्रेलिया का राज्य या क्षेत्र)",
+    "options": [
+     "ग्रेट बैरियर रीफ़ — क्वींसलैंड",
+     "माउंट कोज़िअस्को — नॉर्दर्न टेरिटरी",
+     "पिलबारा — दक्षिण ऑस्ट्रेलिया",
+     "उलुरु — न्यू साउथ वेल्स"
+    ],
+    "explanation": "सही युग्म: ग्रेट बैरियर रीफ़ — क्वींसलैंड; माउंट कोज़िअस्को — न्यू साउथ वेल्स; पिलबारा — पश्चिमी ऑस्ट्रेलिया; उलुरु — नॉर्दर्न टेरिटरी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਥਾਂ ਅਤੇ ਆਸਟਰੇਲੀਆ ਦਾ ਰਾਜ ਜਾਂ ਇਲਾਕਾ)",
+    "options": [
+     "ਗ੍ਰੇਟ ਬੈਰੀਅਰ ਰੀਫ਼ — ਕੁਈਨਜ਼ਲੈਂਡ",
+     "ਮਾਊਂਟ ਕੋਸੀਉਸਕੋ — ਨੌਰਦਰਨ ਟੈਰੀਟਰੀ",
+     "ਪਿਲਬਾਰਾ — ਦੱਖਣੀ ਆਸਟਰੇਲੀਆ",
+     "ਉਲੁਰੂ — ਨਿਊ ਸਾਊਥ ਵੇਲਜ਼"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਗ੍ਰੇਟ ਬੈਰੀਅਰ ਰੀਫ਼ — ਕੁਈਨਜ਼ਲੈਂਡ; ਮਾਊਂਟ ਕੋਸੀਉਸਕੋ — ਨਿਊ ਸਾਊਥ ਵੇਲਜ਼; ਪਿਲਬਾਰਾ — ਪੱਛਮੀ ਆਸਟਰੇਲੀਆ; ਉਲੁਰੂ — ਨੌਰਦਰਨ ਟੈਰੀਟਰੀ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-IDENTIFY-OCEANIA-TASMAN-SEA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which sea lies between Australia and New Zealand?",
+    "options": [
+     "Coral Sea",
+     "Bering Sea",
+     "Tasman Sea",
+     "Arafura Sea"
+    ],
+    "explanation": "It is named after the Dutch explorer Abel Tasman."
+   },
+   "hi": {
+    "stem": "ऑस्ट्रेलिया और न्यूज़ीलैंड के बीच कौन-सा सागर है?",
+    "options": [
+     "कोरल सागर",
+     "बेरिंग सागर",
+     "तस्मान सागर",
+     "अराफ़ुरा सागर"
+    ],
+    "explanation": "इसका नाम डच खोजकर्ता एबेल तस्मान पर है।"
+   },
+   "pa": {
+    "stem": "ਆਸਟਰੇਲੀਆ ਅਤੇ ਨਿਊਜ਼ੀਲੈਂਡ ਵਿਚਕਾਰ ਕਿਹੜਾ ਸਾਗਰ ਹੈ?",
+    "options": [
+     "ਕੋਰਲ ਸਾਗਰ",
+     "ਬੇਰਿੰਗ ਸਾਗਰ",
+     "ਤਸਮਾਨ ਸਾਗਰ",
+     "ਅਰਾਫੁਰਾ ਸਾਗਰ"
+    ],
+    "explanation": "ਇਸ ਦਾ ਨਾਂ ਡੱਚ ਖੋਜੀ ਏਬਲ ਤਸਮਾਨ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-MATCH-OCEANIA-TASMAN-SEA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Country and capital: Oceania)",
+    "options": [
+     "Vanuatu — Funafuti",
+     "Tuvalu — Suva",
+     "Fiji — Port Vila",
+     "Samoa — Apia"
+    ],
+    "explanation": "The correct pairs are: Samoa — Apia; Vanuatu — Port Vila; Tuvalu — Funafuti; Fiji — Suva."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (देश और राजधानी: ओशिआनिया)",
+    "options": [
+     "वानुआतु — फ़ुनाफ़ुति",
+     "तुवालु — सुवा",
+     "फ़िजी — पोर्ट विला",
+     "समोआ — एपिया"
+    ],
+    "explanation": "सही युग्म: समोआ — एपिया; वानुआतु — पोर्ट विला; तुवालु — फ़ुनाफ़ुति; फ़िजी — सुवा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੇਸ਼ ਅਤੇ ਰਾਜਧਾਨੀ: ਓਸ਼ੀਆਨੀਆ)",
+    "options": [
+     "ਵਾਨੂਆਟੂ — ਫੁਨਾਫੂਤੀ",
+     "ਤੁਵਾਲੂ — ਸੂਵਾ",
+     "ਫਿਜੀ — ਪੋਰਟ ਵਿਲਾ",
+     "ਸਮੋਆ — ਏਪੀਆ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸਮੋਆ — ਏਪੀਆ; ਵਾਨੂਆਟੂ — ਪੋਰਟ ਵਿਲਾ; ਤੁਵਾਲੂ — ਫੁਨਾਫੂਤੀ; ਫਿਜੀ — ਸੂਵਾ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-IDENTIFY-OCEANIA-CORAL-SEA": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Port Moresby is the capital of which country?",
+    "options": [
+     "Fiji",
+     "Papua New Guinea",
+     "Vanuatu",
+     "Samoa"
+    ],
+    "explanation": "More than 800 languages are spoken in this country, the most in the world."
+   },
+   "hi": {
+    "stem": "पोर्ट मोर्सबी किस देश की राजधानी है?",
+    "options": [
+     "फ़िजी",
+     "पापुआ न्यू गिनी",
+     "वानुआतु",
+     "समोआ"
+    ],
+    "explanation": "इस देश में 800 से अधिक भाषाएँ बोली जाती हैं, जो विश्व में सबसे अधिक हैं।"
+   },
+   "pa": {
+    "stem": "ਪੋਰਟ ਮੋਰਸਬੀ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਫਿਜੀ",
+     "ਪਾਪੂਆ ਨਿਊ ਗਿਨੀ",
+     "ਵਾਨੂਆਟੂ",
+     "ਸਮੋਆ"
+    ],
+    "explanation": "ਇਸ ਦੇਸ਼ ਵਿੱਚ 800 ਤੋਂ ਵੱਧ ਭਾਸ਼ਾਵਾਂ ਬੋਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਜੋ ਦੁਨੀਆ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP030-Q-VP-REGION-MATCH-OCEANIA-CORAL-SEA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. New Caledonia\nB. Pitcairn Islands\nC. Guam\nD. Cook Islands\n1. USA\n2. France\n3. New Zealand\n4. United Kingdom",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "New Caledonia — France; Pitcairn Islands — United Kingdom; Guam — USA; Cook Islands — New Zealand."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. न्यू कैलेडोनिया\nB. पिटकेर्न द्वीप\nC. गुआम\nD. कुक द्वीप\n1. अमेरिका\n2. फ्रांस\n3. न्यूज़ीलैंड\n4. यूनाइटेड किंगडम",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "न्यू कैलेडोनिया — फ्रांस; पिटकेर्न द्वीप — यूनाइटेड किंगडम; गुआम — अमेरिका; कुक द्वीप — न्यूज़ीलैंड।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਨਿਊ ਕੈਲੇਡੋਨੀਆ\nB. ਪਿਟਕੇਅਰਨ ਟਾਪੂ\nC. ਗੁਆਮ\nD. ਕੁੱਕ ਟਾਪੂ\n1. ਅਮਰੀਕਾ\n2. ਫ਼ਰਾਂਸ\n3. ਨਿਊਜ਼ੀਲੈਂਡ\n4. ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "ਨਿਊ ਕੈਲੇਡੋਨੀਆ — ਫ਼ਰਾਂਸ; ਪਿਟਕੇਅਰਨ ਟਾਪੂ — ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ; ਗੁਆਮ — ਅਮਰੀਕਾ; ਕੁੱਕ ਟਾਪੂ — ਨਿਊਜ਼ੀਲੈਂਡ।"
+   }
+  }
  }
 }
