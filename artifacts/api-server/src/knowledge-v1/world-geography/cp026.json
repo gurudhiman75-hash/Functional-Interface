@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP026-Q001",
     "cpId": "WGE-001-CP026",
-    "objective": "alps-central-europe",
+    "objective": "longest-river-europe",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -12,41 +12,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which range crosses Switzerland and Austria and extends into northern Italy?",
+        "stem": "Which is the longest river in Europe?",
         "options": [
-          "Alps",
-          "Pyrenees",
-          "Atlas",
-          "Carpathians"
+          "Volga",
+          "Danube",
+          "Rhine",
+          "Thames"
         ],
-        "explanation": "The Alps form a major arc across central Europe, including Switzerland and Austria, and reach northern Italy."
+        "explanation": "It is about 3,530 km long and flows entirely within Russia. The Danube is the second longest."
       },
       "hi": {
-        "stem": "स्विट्ज़रलैंड और ऑस्ट्रिया से होकर उत्तरी इटली तक कौन-सी पर्वत-श्रेणी फैली है?",
+        "stem": "यूरोप की सबसे लंबी नदी कौन-सी है?",
         "options": [
-          "आल्प्स",
-          "पिरेनीज़",
-          "एटलस पर्वत",
-          "कार्पेथियन पर्वत"
+          "वोल्गा",
+          "डेन्यूब",
+          "राइन",
+          "टेम्स"
         ],
-        "explanation": "आल्प्स मध्य यूरोप में प्रमुख चाप बनाते हैं; इनमें स्विट्ज़रलैंड और ऑस्ट्रिया आते हैं तथा ये उत्तरी इटली तक फैले हैं।"
+        "explanation": "यह लगभग 3,530 कि.मी. लंबी है और पूरी तरह रूस में बहती है। दूसरे स्थान पर डेन्यूब है।"
       },
       "pa": {
-        "stem": "ਸਵਿਟਜ਼ਰਲੈਂਡ ਅਤੇ ਆਸਟਰੀਆ ਵਿੱਚੋਂ ਲੰਘ ਕੇ ਉੱਤਰੀ ਇਟਲੀ ਤੱਕ ਕਿਹੜੀ ਪਹਾੜੀ ਲੜੀ ਫੈਲੀ ਹੈ?",
+        "stem": "ਯੂਰਪ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਰਿਆ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਆਲਪਸ",
-          "ਪਿਰੀਨੀਜ਼",
-          "ਐਟਲਸ ਪਹਾੜ",
-          "ਕਾਰਪੇਥੀਅਨ ਪਹਾੜ"
+          "ਵੋਲਗਾ",
+          "ਡੈਨਿਊਬ",
+          "ਰਾਈਨ",
+          "ਟੇਮਜ਼"
         ],
-        "explanation": "ਆਲਪਸ ਮੱਧ ਯੂਰਪ ਵਿੱਚ ਵੱਡਾ ਚਾਪ ਬਣਾਉਂਦੇ ਹਨ; ਇਨ੍ਹਾਂ ਵਿੱਚ ਸਵਿਟਜ਼ਰਲੈਂਡ ਤੇ ਆਸਟਰੀਆ ਆਉਂਦੇ ਹਨ ਅਤੇ ਇਹ ਉੱਤਰੀ ਇਟਲੀ ਤੱਕ ਫੈਲਦੇ ਹਨ।"
+        "explanation": "ਇਹ ਲਗਭਗ 3,530 ਕਿ.ਮੀ. ਲੰਮਾ ਹੈ ਅਤੇ ਪੂਰਾ ਰੂਸ ਵਿੱਚ ਹੀ ਵਗਦਾ ਹੈ। ਦੂਜੇ ਨੰਬਰ ਉੱਤੇ ਡੈਨਿਊਬ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP026-Q002",
     "cpId": "WGE-001-CP026",
-    "objective": "pyrenees-france-spain",
+    "objective": "france-spain-mountains",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -56,41 +56,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which mountain range forms much of the boundary between Spain and France?",
+        "stem": "Which mountains form the natural border between France and Spain?",
         "options": [
           "Alps",
-          "Ural",
-          "Atlas",
+          "Urals",
+          "Carpathians",
           "Pyrenees"
         ],
-        "explanation": "The Pyrenees extend along much of the border between Spain and France."
+        "explanation": "The small country of Andorra also lies in these mountains."
       },
       "hi": {
-        "stem": "स्पेन और फ़्रांस के बीच सीमा का बड़ा भाग कौन-सी पर्वत-श्रेणी बनाती है?",
+        "stem": "फ्रांस और स्पेन के बीच प्राकृतिक सीमा कौन-से पर्वत बनाते हैं?",
         "options": [
           "आल्प्स",
-          "यूराल पर्वत",
-          "एटलस पर्वत",
-          "पिरेनीज़"
+          "यूराल",
+          "कार्पेथियन",
+          "पाइरेनीज़"
         ],
-        "explanation": "पिरेनीज़ स्पेन और फ़्रांस के बीच सीमा के बड़े भाग में फैले हैं।"
+        "explanation": "छोटा-सा देश अंडोरा भी इन्हीं पर्वतों में है।"
       },
       "pa": {
-        "stem": "ਸਪੇਨ ਅਤੇ ਫ਼ਰਾਂਸ ਵਿਚਕਾਰ ਸਰਹੱਦ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਕਿਹੜੀ ਪਹਾੜੀ ਲੜੀ ਬਣਾਉਂਦੀ ਹੈ?",
+        "stem": "ਫ਼ਰਾਂਸ ਅਤੇ ਸਪੇਨ ਵਿਚਕਾਰ ਕੁਦਰਤੀ ਸਰਹੱਦ ਕਿਹੜੇ ਪਹਾੜ ਬਣਾਉਂਦੇ ਹਨ?",
         "options": [
-          "ਆਲਪਸ",
-          "ਯੂਰਾਲ ਪਹਾੜ",
-          "ਐਟਲਸ ਪਹਾੜ",
-          "ਪਿਰੀਨੀਜ਼"
+          "ਐਲਪਸ",
+          "ਯੂਰਾਲ",
+          "ਕਾਰਪੇਥੀਅਨ",
+          "ਪਾਇਰੇਨੀਜ਼"
         ],
-        "explanation": "ਪਿਰੀਨੀਜ਼ ਸਪੇਨ ਅਤੇ ਫ਼ਰਾਂਸ ਵਿਚਕਾਰ ਸਰਹੱਦ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਨਾਲ ਫੈਲੇ ਹਨ।"
+        "explanation": "ਛੋਟਾ ਜਿਹਾ ਦੇਸ਼ ਅੰਡੋਰਾ ਵੀ ਇਹਨਾਂ ਹੀ ਪਹਾੜਾਂ ਵਿੱਚ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP026-Q003",
     "cpId": "WGE-001-CP026",
-    "objective": "scandinavian-peninsula",
+    "objective": "scandinavian-peninsula-countries",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -100,41 +100,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which peninsula is occupied mainly by Norway and Sweden?",
+        "stem": "Which two countries make up most of the Scandinavian Peninsula?",
         "options": [
-          "Balkan",
-          "Jutland",
-          "Scandinavian",
-          "Iberian"
+          "Denmark and Germany",
+          "Poland and Lithuania",
+          "Norway and Sweden",
+          "France and Spain"
         ],
-        "explanation": "The Scandinavian Peninsula is occupied mainly by Norway and Sweden, with a small part in Finland."
+        "explanation": "It is the largest peninsula of Europe."
       },
       "hi": {
-        "stem": "कौन-सा प्रायद्वीप मुख्यतः नॉर्वे और स्वीडन में फैला है?",
+        "stem": "स्कैंडिनेवियाई प्रायद्वीप का अधिकांश भाग किन दो देशों से बना है?",
         "options": [
-          "बाल्कन प्रायद्वीप",
-          "जटलैंड प्रायद्वीप",
-          "स्कैंडिनेवियाई प्रायद्वीप",
-          "आइबेरियाई प्रायद्वीप"
+          "डेनमार्क और जर्मनी",
+          "पोलैंड और लिथुआनिया",
+          "नॉर्वे और स्वीडन",
+          "फ्रांस और स्पेन"
         ],
-        "explanation": "स्कैंडिनेवियाई प्रायद्वीप मुख्यतः नॉर्वे और स्वीडन में है तथा इसका छोटा भाग फ़िनलैंड में है।"
+        "explanation": "यह यूरोप का सबसे बड़ा प्रायद्वीप है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਪ੍ਰਾਇਦੀਪ ਮੁੱਖ ਤੌਰ ’ਤੇ ਨਾਰਵੇ ਅਤੇ ਸਵੀਡਨ ਵਿੱਚ ਫੈਲਿਆ ਹੈ?",
+        "stem": "ਸਕੈਂਡੀਨੇਵੀਆ ਪ੍ਰਾਇਦੀਪ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਕਿਹੜੇ ਦੋ ਦੇਸ਼ਾਂ ਤੋਂ ਬਣਿਆ ਹੈ?",
         "options": [
-          "ਬਾਲਕਨ ਪ੍ਰਾਇਦੀਪ",
-          "ਜਟਲੈਂਡ ਪ੍ਰਾਇਦੀਪ",
-          "ਸਕੈਂਡੀਨੇਵੀਆਈ ਪ੍ਰਾਇਦੀਪ",
-          "ਆਈਬੇਰੀਆਈ ਪ੍ਰਾਇਦੀਪ"
+          "ਡੈਨਮਾਰਕ ਅਤੇ ਜਰਮਨੀ",
+          "ਪੋਲੈਂਡ ਅਤੇ ਲਿਥੁਆਨੀਆ",
+          "ਨਾਰਵੇ ਅਤੇ ਸਵੀਡਨ",
+          "ਫ਼ਰਾਂਸ ਅਤੇ ਸਪੇਨ"
         ],
-        "explanation": "ਸਕੈਂਡੀਨੇਵੀਆਈ ਪ੍ਰਾਇਦੀਪ ਮੁੱਖ ਤੌਰ ’ਤੇ ਨਾਰਵੇ ਅਤੇ ਸਵੀਡਨ ਵਿੱਚ ਹੈ ਅਤੇ ਇਸਦਾ ਛੋਟਾ ਹਿੱਸਾ ਫਿਨਲੈਂਡ ਵਿੱਚ ਹੈ।"
+        "explanation": "ਇਹ ਯੂਰਪ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਪ੍ਰਾਇਦੀਪ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP026-Q004",
     "cpId": "WGE-001-CP026",
-    "objective": "jutland-denmark-germany",
+    "objective": "jutland-denmark",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -144,41 +144,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which peninsula contains mainland Denmark and extends south into Germany?",
+        "stem": "The mainland of Denmark lies on which peninsula?",
         "options": [
-          "Scandinavian",
+          "Crimea",
           "Jutland",
-          "Iberian",
-          "Balkan"
+          "Iberia",
+          "Brittany"
         ],
-        "explanation": "Jutland forms the mainland part of Denmark and continues south into northern Germany."
+        "explanation": "The capital, Copenhagen, is not on this peninsula. It is on the island of Zealand."
       },
       "hi": {
-        "stem": "कौन-सा प्रायद्वीप डेनमार्क की मुख्यभूमि में है और दक्षिण में जर्मनी तक जाता है?",
+        "stem": "डेनमार्क की मुख्य भूमि किस प्रायद्वीप पर है?",
         "options": [
-          "स्कैंडिनेवियाई प्रायद्वीप",
-          "जटलैंड प्रायद्वीप",
-          "आइबेरियाई प्रायद्वीप",
-          "बाल्कन प्रायद्वीप"
+          "क्रीमिया",
+          "जटलैंड",
+          "आइबेरिया",
+          "ब्रिटनी"
         ],
-        "explanation": "जटलैंड डेनमार्क की मुख्यभूमि बनाता है और दक्षिण में उत्तरी जर्मनी तक जाता है।"
+        "explanation": "राजधानी कोपेनहेगन इस प्रायद्वीप पर नहीं, ज़ीलैंड द्वीप पर है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਪ੍ਰਾਇਦੀਪ ਡੈਨਮਾਰਕ ਦੀ ਮੁੱਖ ਧਰਤੀ ਵਿੱਚ ਹੈ ਅਤੇ ਦੱਖਣ ਵੱਲ ਜਰਮਨੀ ਤੱਕ ਜਾਂਦਾ ਹੈ?",
+        "stem": "ਡੈਨਮਾਰਕ ਦੀ ਮੁੱਖ ਧਰਤੀ ਕਿਹੜੇ ਪ੍ਰਾਇਦੀਪ ਉੱਤੇ ਹੈ?",
         "options": [
-          "ਸਕੈਂਡੀਨੇਵੀਆਈ ਪ੍ਰਾਇਦੀਪ",
-          "ਜਟਲੈਂਡ ਪ੍ਰਾਇਦੀਪ",
-          "ਆਈਬੇਰੀਆਈ ਪ੍ਰਾਇਦੀਪ",
-          "ਬਾਲਕਨ ਪ੍ਰਾਇਦੀਪ"
+          "ਕ੍ਰੀਮੀਆ",
+          "ਜਟਲੈਂਡ",
+          "ਆਈਬੇਰੀਆ",
+          "ਬ੍ਰਿਟਨੀ"
         ],
-        "explanation": "ਜਟਲੈਂਡ ਡੈਨਮਾਰਕ ਦੀ ਮੁੱਖ ਧਰਤੀ ਬਣਾਉਂਦਾ ਹੈ ਅਤੇ ਦੱਖਣ ਵੱਲ ਉੱਤਰੀ ਜਰਮਨੀ ਤੱਕ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਰਾਜਧਾਨੀ ਕੋਪਨਹੇਗਨ ਇਸ ਪ੍ਰਾਇਦੀਪ ਉੱਤੇ ਨਹੀਂ, ਜ਼ੀਲੈਂਡ ਟਾਪੂ ਉੱਤੇ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP026-Q005",
     "cpId": "WGE-001-CP026",
-    "objective": "balkan-southeast-europe",
+    "objective": "ocean-west-europe",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -188,41 +188,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which peninsula occupies much of southeastern Europe?",
+        "stem": "Which ocean lies to the west of Europe?",
         "options": [
-          "Balkan",
-          "Iberian",
-          "Scandinavian",
-          "ArabianPeninsula"
+          "Atlantic Ocean",
+          "Pacific Ocean",
+          "Indian Ocean",
+          "Southern Ocean"
         ],
-        "explanation": "The Balkan Peninsula occupies southeastern Europe, though its precise boundaries vary by definition."
+        "explanation": "Portugal, Spain, France and Ireland have coasts on it."
       },
       "hi": {
-        "stem": "दक्षिण-पूर्वी यूरोप के बड़े भाग में कौन-सा प्रायद्वीप स्थित है?",
+        "stem": "यूरोप के पश्चिम में कौन-सा महासागर है?",
         "options": [
-          "बाल्कन प्रायद्वीप",
-          "आइबेरियाई प्रायद्वीप",
-          "स्कैंडिनेवियाई प्रायद्वीप",
-          "अरब प्रायद्वीप"
+          "अटलांटिक महासागर",
+          "प्रशांत महासागर",
+          "हिंद महासागर",
+          "दक्षिणी महासागर"
         ],
-        "explanation": "बाल्कन प्रायद्वीप दक्षिण-पूर्वी यूरोप में है, हालाँकि इसकी सटीक सीमा परिभाषा के अनुसार बदल सकती है।"
+        "explanation": "पुर्तगाल, स्पेन, फ्रांस और आयरलैंड के तट इस पर हैं।"
       },
       "pa": {
-        "stem": "ਦੱਖਣ-ਪੂਰਬੀ ਯੂਰਪ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਕਿਹੜਾ ਪ੍ਰਾਇਦੀਪ ਸਥਿਤ ਹੈ?",
+        "stem": "ਯੂਰਪ ਦੇ ਪੱਛਮ ਵੱਲ ਕਿਹੜਾ ਮਹਾਂਸਾਗਰ ਹੈ?",
         "options": [
-          "ਬਾਲਕਨ ਪ੍ਰਾਇਦੀਪ",
-          "ਆਈਬੇਰੀਆਈ ਪ੍ਰਾਇਦੀਪ",
-          "ਸਕੈਂਡੀਨੇਵੀਆਈ ਪ੍ਰਾਇਦੀਪ",
-          "ਅਰਬ ਪ੍ਰਾਇਦੀਪ"
+          "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ",
+          "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ",
+          "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+          "ਦੱਖਣੀ ਮਹਾਂਸਾਗਰ"
         ],
-        "explanation": "ਬਾਲਕਨ ਪ੍ਰਾਇਦੀਪ ਦੱਖਣ-ਪੂਰਬੀ ਯੂਰਪ ਵਿੱਚ ਹੈ, ਹਾਲਾਂਕਿ ਇਸਦੀ ਸਹੀ ਹੱਦ ਪਰਿਭਾਸ਼ਾ ਅਨੁਸਾਰ ਬਦਲ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਪੁਰਤਗਾਲ, ਸਪੇਨ, ਫ਼ਰਾਂਸ ਅਤੇ ਆਇਰਲੈਂਡ ਦੇ ਤੱਟ ਇਸ ਉੱਤੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP026-Q006",
     "cpId": "WGE-001-CP026",
-    "objective": "danube-black-sea-delta",
+    "objective": "danube-source",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -232,41 +232,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which river forms a large delta on the Black Sea coast of Romania and Ukraine?",
+        "stem": "The Danube rises in the Black Forest of which country?",
         "options": [
-          "Rhine",
-          "Volga",
-          "Po",
-          "Danube"
+          "Hungary",
+          "Ukraine",
+          "Italy",
+          "Germany"
         ],
-        "explanation": "The Danube flows southeast across Europe and enters the Black Sea through its delta."
+        "explanation": "It flows east through ten countries and falls into the Black Sea."
       },
       "hi": {
-        "stem": "रोमानिया और यूक्रेन के काला सागर तट पर बड़ा डेल्टा कौन-सी नदी बनाती है?",
+        "stem": "डेन्यूब नदी किस देश के ब्लैक फ़ॉरेस्ट से निकलती है?",
         "options": [
-          "राइन",
-          "वोल्गा",
-          "पो नदी",
-          "डेन्यूब"
+          "हंगरी",
+          "यूक्रेन",
+          "इटली",
+          "जर्मनी"
         ],
-        "explanation": "डेन्यूब यूरोप में दक्षिण-पूर्व की ओर बहती है और अपने डेल्टा से काला सागर में गिरती है।"
+        "explanation": "यह पूर्व की ओर दस देशों से होकर बहती है और काला सागर में गिरती है।"
       },
       "pa": {
-        "stem": "ਰੋਮਾਨੀਆ ਅਤੇ ਯੂਕਰੇਨ ਦੇ ਕਾਲੇ ਸਾਗਰ ਤਟ ਉੱਤੇ ਵੱਡਾ ਡੈਲਟਾ ਕਿਹੜਾ ਦਰਿਆ ਬਣਾਉਂਦਾ ਹੈ?",
+        "stem": "ਡੈਨਿਊਬ ਦਰਿਆ ਕਿਹੜੇ ਦੇਸ਼ ਦੇ ਬਲੈਕ ਫੌਰੈਸਟ ਤੋਂ ਨਿਕਲਦਾ ਹੈ?",
         "options": [
-          "ਰਾਈਨ",
-          "ਵੋਲਗਾ",
-          "ਪੋ ਦਰਿਆ",
-          "ਡੈਨਿਊਬ"
+          "ਹੰਗਰੀ",
+          "ਯੂਕਰੇਨ",
+          "ਇਟਲੀ",
+          "ਜਰਮਨੀ"
         ],
-        "explanation": "ਡੈਨਿਊਬ ਯੂਰਪ ਵਿੱਚ ਦੱਖਣ-ਪੂਰਬ ਵੱਲ ਵਗਦਾ ਹੈ ਅਤੇ ਆਪਣੇ ਡੈਲਟੇ ਰਾਹੀਂ ਕਾਲੇ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਪੂਰਬ ਵੱਲ ਦਸ ਦੇਸ਼ਾਂ ਵਿੱਚੋਂ ਵਗਦਾ ਹੋਇਆ ਕਾਲਾ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP026-Q007",
     "cpId": "WGE-001-CP026",
-    "objective": "rhine-north-sea",
+    "objective": "polders-country",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -276,41 +276,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which river reaches the North Sea after crossing Germany and the Netherlands?",
+        "stem": "Large areas of land called polders have been won back from the sea in which country?",
         "options": [
-          "Po",
-          "Danube",
-          "Rhine",
-          "Volga"
+          "Austria",
+          "Greece",
+          "Netherlands",
+          "Finland"
         ],
-        "explanation": "The Rhine flows through western Europe and reaches the North Sea in the Netherlands."
+        "explanation": "Dykes and pumps keep the sea water out. About a quarter of the country is below sea level."
       },
       "hi": {
-        "stem": "जर्मनी और नीदरलैंड से होकर उत्तरी सागर तक कौन-सी नदी पहुँचती है?",
+        "stem": "किस देश में समुद्र से बड़े भू-भाग वापस लिए गए हैं, जिन्हें पोल्डर कहते हैं?",
         "options": [
-          "पो नदी",
-          "डेन्यूब",
-          "राइन",
-          "वोल्गा"
+          "ऑस्ट्रिया",
+          "यूनान",
+          "नीदरलैंड",
+          "फ़िनलैंड"
         ],
-        "explanation": "राइन पश्चिमी यूरोप से होकर बहती है और नीदरलैंड में उत्तरी सागर तक पहुँचती है।"
+        "explanation": "बाँध और पंप समुद्र के जल को बाहर रखते हैं। देश का लगभग एक-चौथाई भाग समुद्र तल से नीचे है।"
       },
       "pa": {
-        "stem": "ਜਰਮਨੀ ਅਤੇ ਨੀਦਰਲੈਂਡ ਵਿੱਚੋਂ ਲੰਘ ਕੇ ਉੱਤਰੀ ਸਾਗਰ ਤੱਕ ਕਿਹੜਾ ਦਰਿਆ ਪਹੁੰਚਦਾ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਸਮੁੰਦਰ ਤੋਂ ਜ਼ਮੀਨ ਦੇ ਵੱਡੇ ਟੁਕੜੇ ਵਾਪਸ ਲਏ ਗਏ ਹਨ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਪੋਲਡਰ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਪੋ ਦਰਿਆ",
-          "ਡੈਨਿਊਬ",
-          "ਰਾਈਨ",
-          "ਵੋਲਗਾ"
+          "ਆਸਟਰੀਆ",
+          "ਯੂਨਾਨ",
+          "ਨੀਦਰਲੈਂਡਜ਼",
+          "ਫਿਨਲੈਂਡ"
         ],
-        "explanation": "ਰਾਈਨ ਪੱਛਮੀ ਯੂਰਪ ਵਿੱਚੋਂ ਵਗਦਾ ਹੈ ਅਤੇ ਨੀਦਰਲੈਂਡ ਵਿੱਚ ਉੱਤਰੀ ਸਾਗਰ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ।"
+        "explanation": "ਬੰਨ੍ਹ ਅਤੇ ਪੰਪ ਸਮੁੰਦਰ ਦੇ ਪਾਣੀ ਨੂੰ ਬਾਹਰ ਰੱਖਦੇ ਹਨ। ਦੇਸ਼ ਦਾ ਲਗਭਗ ਚੌਥਾ ਹਿੱਸਾ ਸਮੁੰਦਰ ਤਲ ਤੋਂ ਨੀਵਾਂ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP026-Q008",
     "cpId": "WGE-001-CP026",
-    "objective": "volga-caspian-outlet",
+    "objective": "eu-headquarters-city",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -320,41 +320,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which major European river drains into the Caspian Sea?",
+        "stem": "Which city is regarded as the headquarters of the European Union?",
         "options": [
-          "Po",
-          "Volga",
-          "Danube",
-          "Rhine"
+          "Geneva",
+          "Brussels",
+          "London",
+          "Oslo"
         ],
-        "explanation": "The Volga flows south through western Russia and ends in the Caspian Sea."
+        "explanation": "The European Commission works from this city in Belgium."
       },
       "hi": {
-        "stem": "कौन-सी प्रमुख यूरोपीय नदी कैस्पियन सागर में गिरती है?",
+        "stem": "किस शहर को यूरोपीय संघ का मुख्यालय माना जाता है?",
         "options": [
-          "पो नदी",
-          "वोल्गा",
-          "डेन्यूब",
-          "राइन"
+          "जिनेवा",
+          "ब्रुसेल्स",
+          "लंदन",
+          "ओस्लो"
         ],
-        "explanation": "वोल्गा पश्चिमी रूस से दक्षिण की ओर बहती है और कैस्पियन सागर में समाप्त होती है।"
+        "explanation": "यूरोपीय आयोग बेल्जियम के इसी शहर से काम करता है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਵੱਡਾ ਯੂਰਪੀ ਦਰਿਆ ਕੈਸਪੀਅਨ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੂੰ ਯੂਰਪੀ ਸੰਘ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
         "options": [
-          "ਪੋ ਦਰਿਆ",
-          "ਵੋਲਗਾ",
-          "ਡੈਨਿਊਬ",
-          "ਰਾਈਨ"
+          "ਜਨੇਵਾ",
+          "ਬ੍ਰਸੇਲਜ਼",
+          "ਲੰਡਨ",
+          "ਓਸਲੋ"
         ],
-        "explanation": "ਵੋਲਗਾ ਪੱਛਮੀ ਰੂਸ ਵਿੱਚੋਂ ਦੱਖਣ ਵੱਲ ਵਗਦਾ ਹੈ ਅਤੇ ਕੈਸਪੀਅਨ ਸਾਗਰ ਵਿੱਚ ਖਤਮ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਯੂਰਪੀ ਕਮਿਸ਼ਨ ਬੈਲਜੀਅਮ ਦੇ ਇਸੇ ਸ਼ਹਿਰ ਤੋਂ ਕੰਮ ਕਰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP026-Q009",
     "cpId": "WGE-001-CP026",
-    "objective": "po-plain-northern-italy",
+    "objective": "largest-mediterranean-island",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -364,41 +364,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which river crosses the Po Valley of northern Italy before reaching the Adriatic Sea?",
+        "stem": "Which is the largest island in the Mediterranean Sea?",
         "options": [
-          "Po",
-          "Rhine",
-          "Danube",
-          "Volga"
+          "Sicily",
+          "Crete",
+          "Cyprus",
+          "Malta"
         ],
-        "explanation": "The Po drains much of northern Italy and enters the Adriatic Sea."
+        "explanation": "It belongs to Italy. The Strait of Messina separates it from the mainland."
       },
       "hi": {
-        "stem": "एड्रियाटिक सागर तक पहुँचने से पहले उत्तरी इटली की पो घाटी से कौन-सी नदी गुजरती है?",
+        "stem": "भूमध्य सागर का सबसे बड़ा द्वीप कौन-सा है?",
         "options": [
-          "पो नदी",
-          "राइन",
-          "डेन्यूब",
-          "वोल्गा"
+          "सिसिली",
+          "क्रीट",
+          "साइप्रस",
+          "माल्टा"
         ],
-        "explanation": "पो नदी उत्तरी इटली के बड़े भाग का जल निकास करती है और एड्रियाटिक सागर में गिरती है।"
+        "explanation": "यह इटली का भाग है। मेसिना जलडमरूमध्य इसे मुख्य भूमि से अलग करता है।"
       },
       "pa": {
-        "stem": "ਐਡਰੀਆਟਿਕ ਸਾਗਰ ਤੱਕ ਪਹੁੰਚਣ ਤੋਂ ਪਹਿਲਾਂ ਉੱਤਰੀ ਇਟਲੀ ਦੀ ਪੋ ਘਾਟੀ ਵਿੱਚੋਂ ਕਿਹੜਾ ਦਰਿਆ ਲੰਘਦਾ ਹੈ?",
+        "stem": "ਭੂ-ਮੱਧ ਸਾਗਰ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਟਾਪੂ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਪੋ ਦਰਿਆ",
-          "ਰਾਈਨ",
-          "ਡੈਨਿਊਬ",
-          "ਵੋਲਗਾ"
+          "ਸਿਸਲੀ",
+          "ਕਰੀਟ",
+          "ਸਾਈਪ੍ਰਸ",
+          "ਮਾਲਟਾ"
         ],
-        "explanation": "ਪੋ ਦਰਿਆ ਉੱਤਰੀ ਇਟਲੀ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਦਾ ਪਾਣੀ ਲੈ ਜਾਂਦਾ ਹੈ ਅਤੇ ਐਡਰੀਆਟਿਕ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਇਟਲੀ ਦਾ ਹਿੱਸਾ ਹੈ। ਮੇਸੀਨਾ ਜਲਡਮਰੂ ਇਸ ਨੂੰ ਮੁੱਖ ਧਰਤੀ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP026-Q010",
     "cpId": "WGE-001-CP026",
-    "objective": "carpathians-central-eastern-europe",
+    "objective": "playground-of-europe",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -408,34 +408,34 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which mountain arc extends across Slovakia and Romania?",
+        "stem": "Which country is called the 'Playground of Europe'?",
         "options": [
-          "Alps",
-          "Pyrenees",
-          "Atlas",
-          "Carpathians"
+          "Belgium",
+          "Romania",
+          "Ireland",
+          "Switzerland"
         ],
-        "explanation": "The Carpathians form a broad mountain arc across Central and Eastern Europe, including Slovakia, Ukraine and Romania. They curve around the Transylvanian region and continue toward the lower Danube area."
+        "explanation": "Tourists come here for skiing, mountains and lakes."
       },
       "hi": {
-        "stem": "स्लोवाकिया और रोमानिया से होकर कौन-सा पर्वतीय चाप फैला है?",
+        "stem": "किस देश को 'यूरोप का खेल का मैदान' कहा जाता है?",
         "options": [
-          "आल्प्स",
-          "पिरेनीज़",
-          "एटलस पर्वत",
-          "कार्पेथियन पर्वत"
+          "बेल्जियम",
+          "रोमानिया",
+          "आयरलैंड",
+          "स्विट्ज़रलैंड"
         ],
-        "explanation": "कार्पेथियन पर्वत मध्य और पूर्वी यूरोप में एक विस्तृत चाप बनाते हैं, जिसमें स्लोवाकिया, यूक्रेन और रोमानिया के भाग शामिल हैं। ये ट्रांसिल्वेनिया क्षेत्र के चारों ओर मुड़ते हुए निचले डेन्यूब क्षेत्र की ओर बढ़ते हैं।"
+        "explanation": "पर्यटक यहाँ स्कीइंग, पर्वतों और झीलों के लिए आते हैं।"
       },
       "pa": {
-        "stem": "ਸਲੋਵਾਕੀਆ ਅਤੇ ਰੋਮਾਨੀਆ ਵਿੱਚੋਂ ਕਿਹੜਾ ਪਹਾੜੀ ਚਾਪ ਲੰਘਦਾ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਨੂੰ 'ਯੂਰਪ ਦਾ ਖੇਡ ਮੈਦਾਨ' ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
         "options": [
-          "ਆਲਪਸ",
-          "ਪਿਰੀਨੀਜ਼",
-          "ਐਟਲਸ ਪਹਾੜ",
-          "ਕਾਰਪੇਥੀਅਨ ਪਹਾੜ"
+          "ਬੈਲਜੀਅਮ",
+          "ਰੋਮਾਨੀਆ",
+          "ਆਇਰਲੈਂਡ",
+          "ਸਵਿਟਜ਼ਰਲੈਂਡ"
         ],
-        "explanation": "ਕਾਰਪੇਥੀਅਨ ਪਹਾੜ ਮੱਧ ਅਤੇ ਪੂਰਬੀ ਯੂਰਪ ਵਿੱਚ ਇੱਕ ਵਿਸ਼ਾਲ ਚਾਪ ਬਣਾਉਂਦੇ ਹਨ, ਜਿਸ ਵਿੱਚ ਸਲੋਵਾਕੀਆ, ਯੂਕਰੇਨ ਅਤੇ ਰੋਮਾਨੀਆ ਦੇ ਹਿੱਸੇ ਸ਼ਾਮਲ ਹਨ। ਇਹ ਟ੍ਰਾਂਸਿਲਵੇਨੀਆ ਖੇਤਰ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਮੁੜਦੇ ਹੋਏ ਹੇਠਲੇ ਡੈਨਿਊਬ ਖੇਤਰ ਵੱਲ ਵਧਦੇ ਹਨ।"
+        "explanation": "ਸੈਲਾਨੀ ਇੱਥੇ ਸਕੀਇੰਗ, ਪਹਾੜਾਂ ਅਤੇ ਝੀਲਾਂ ਲਈ ਆਉਂਦੇ ਹਨ।"
       }
     },
     "authoringReviewApproved": true
@@ -443,7 +443,7 @@
   {
     "id": "WGE-001-CP026-Q011",
     "cpId": "WGE-001-CP026",
-    "objective": "north-european-plain",
+    "objective": "venice-sea",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -453,78 +453,76 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which plain stretches across northern Europe from France through Germany toward Poland?",
+        "stem": "Venice, the city of canals, stands on the coast of which sea?",
         "options": [
-          "EastEuropeanPlain",
-          "WestSiberianPlain",
-          "NorthEuropeanPlain",
-          "PannonianPlain"
+          "Baltic Sea",
+          "Black Sea",
+          "Adriatic Sea",
+          "North Sea"
         ],
-        "explanation": "The North European Plain extends across parts of France, Germany, Poland and neighbouring countries."
+        "explanation": "Boats called gondolas are used on its canals."
       },
       "hi": {
-        "stem": "उत्तरी यूरोप का कौन-सा मैदान फ़्रांस से जर्मनी होते हुए पोलैंड की ओर फैला है?",
+        "stem": "नहरों का शहर वेनिस किस सागर के तट पर है?",
         "options": [
-          "पूर्वी यूरोपीय मैदान",
-          "पश्चिमी साइबेरियाई मैदान",
-          "उत्तरी यूरोपीय मैदान",
-          "पैनोनियन मैदान"
+          "बाल्टिक सागर",
+          "काला सागर",
+          "एड्रियाटिक सागर",
+          "उत्तरी सागर"
         ],
-        "explanation": "उत्तरी यूरोपीय मैदान फ़्रांस, जर्मनी, पोलैंड और पड़ोसी देशों के हिस्सों में फैला है।"
+        "explanation": "इसकी नहरों में गोंडोला नामक नावें चलती हैं।"
       },
       "pa": {
-        "stem": "ਉੱਤਰੀ ਯੂਰਪ ਦਾ ਕਿਹੜਾ ਮੈਦਾਨ ਫ਼ਰਾਂਸ ਤੋਂ ਜਰਮਨੀ ਰਾਹੀਂ ਪੋਲੈਂਡ ਵੱਲ ਫੈਲਦਾ ਹੈ?",
+        "stem": "ਨਹਿਰਾਂ ਦਾ ਸ਼ਹਿਰ ਵੇਨਿਸ ਕਿਹੜੇ ਸਾਗਰ ਦੇ ਤੱਟ ਉੱਤੇ ਹੈ?",
         "options": [
-          "ਪੂਰਬੀ ਯੂਰਪੀ ਮੈਦਾਨ",
-          "ਪੱਛਮੀ ਸਾਇਬੇਰੀਆਈ ਮੈਦਾਨ",
-          "ਉੱਤਰੀ ਯੂਰਪੀ ਮੈਦਾਨ",
-          "ਪੈਨੋਨੀਅਨ ਮੈਦਾਨ"
+          "ਬਾਲਟਿਕ ਸਾਗਰ",
+          "ਕਾਲਾ ਸਾਗਰ",
+          "ਐਡਰੀਆਟਿਕ ਸਾਗਰ",
+          "ਉੱਤਰੀ ਸਾਗਰ"
         ],
-        "explanation": "ਉੱਤਰੀ ਯੂਰਪੀ ਮੈਦਾਨ ਫ਼ਰਾਂਸ, ਜਰਮਨੀ, ਪੋਲੈਂਡ ਅਤੇ ਗੁਆਂਢੀ ਦੇਸ਼ਾਂ ਦੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਫੈਲਿਆ ਹੈ।"
+        "explanation": "ਇਸ ਦੀਆਂ ਨਹਿਰਾਂ ਵਿੱਚ ਗੋਂਡੋਲਾ ਨਾਂ ਦੀਆਂ ਕਿਸ਼ਤੀਆਂ ਚੱਲਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP026-Q012",
     "cpId": "WGE-001-CP026",
-    "objective": "iberian-spain-portugal",
+    "objective": "eu-member-count",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-REG-M49",
-      "WGE-REG-UNGEGN",
-      "WGE-REG-PHYSICAL-WORLD"
+      "EU-FACTS-FIGURES"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which peninsula contains most of Spain and Portugal?",
+        "stem": "How many member countries does the European Union have (2026)?",
         "options": [
-          "Scandinavian",
-          "Iberian",
-          "Balkan",
-          "Jutland"
+          "21",
+          "27",
+          "31",
+          "35"
         ],
-        "explanation": "The Iberian Peninsula forms the southwestern projection of Europe and contains Spain and Portugal. It is separated from the rest of Europe largely by the Pyrenees in the northeast."
+        "explanation": "There were 28 members before the United Kingdom left in 2020."
       },
       "hi": {
-        "stem": "स्पेन और पुर्तगाल का अधिकांश भाग किस प्रायद्वीप में है?",
+        "stem": "यूरोपीय संघ में कितने सदस्य देश हैं (2026)?",
         "options": [
-          "स्कैंडिनेवियाई प्रायद्वीप",
-          "आइबेरियाई प्रायद्वीप",
-          "बाल्कन प्रायद्वीप",
-          "जटलैंड प्रायद्वीप"
+          "21",
+          "27",
+          "31",
+          "35"
         ],
-        "explanation": "आइबेरियाई प्रायद्वीप यूरोप का दक्षिण-पश्चिमी भाग बनाता है और इसमें स्पेन तथा पुर्तगाल स्थित हैं। उत्तर-पूर्व में पिरेनीज़ इसे शेष यूरोप से काफी हद तक अलग करते हैं।"
+        "explanation": "2020 में यूनाइटेड किंगडम के निकलने से पहले 28 सदस्य थे।"
       },
       "pa": {
-        "stem": "ਸਪੇਨ ਅਤੇ ਪੁਰਤਗਾਲ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਕਿਹੜੇ ਪ੍ਰਾਇਦੀਪ ਵਿੱਚ ਹੈ?",
+        "stem": "ਯੂਰਪੀ ਸੰਘ ਦੇ ਕਿੰਨੇ ਮੈਂਬਰ ਦੇਸ਼ ਹਨ (2026)?",
         "options": [
-          "ਸਕੈਂਡੀਨੇਵੀਆਈ ਪ੍ਰਾਇਦੀਪ",
-          "ਆਈਬੇਰੀਆਈ ਪ੍ਰਾਇਦੀਪ",
-          "ਬਾਲਕਨ ਪ੍ਰਾਇਦੀਪ",
-          "ਜਟਲੈਂਡ ਪ੍ਰਾਇਦੀਪ"
+          "21",
+          "27",
+          "31",
+          "35"
         ],
-        "explanation": "ਆਈਬੇਰੀਆਈ ਪ੍ਰਾਇਦੀਪ ਯੂਰਪ ਦਾ ਦੱਖਣ-ਪੱਛਮੀ ਹਿੱਸਾ ਬਣਾਉਂਦਾ ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਸਪੇਨ ਅਤੇ ਪੁਰਤਗਾਲ ਸਥਿਤ ਹਨ। ਉੱਤਰ-ਪੂਰਬ ਵਿੱਚ ਪੀਰੇਨੀਜ਼ ਇਸ ਨੂੰ ਬਾਕੀ ਯੂਰਪ ਤੋਂ ਕਾਫ਼ੀ ਹੱਦ ਤੱਕ ਵੱਖ ਕਰਦੇ ਹਨ।"
+        "explanation": "2020 ਵਿੱਚ ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ ਦੇ ਨਿਕਲਣ ਤੋਂ ਪਹਿਲਾਂ 28 ਮੈਂਬਰ ਸਨ।"
       }
     },
     "authoringReviewApproved": true
@@ -532,7 +530,7 @@
   {
     "id": "WGE-001-CP026-Q013",
     "cpId": "WGE-001-CP026",
-    "objective": "mediterranean-southern-europe",
+    "objective": "sea-europe-africa",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -542,41 +540,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which sea separates southern Europe from North Africa?",
+        "stem": "Which sea lies between Europe and Africa?",
         "options": [
-          "Mediterranean",
-          "BalticSea",
-          "NorthSea",
-          "BlackSea2"
+          "Mediterranean Sea",
+          "North Sea",
+          "Caspian Sea",
+          "Baltic Sea"
         ],
-        "explanation": "The Mediterranean Sea lies between southern Europe, northern Africa and western Asia."
+        "explanation": "It is joined to the Atlantic Ocean by the Strait of Gibraltar."
       },
       "hi": {
-        "stem": "दक्षिणी यूरोप को उत्तर अफ्रीका से कौन-सा सागर अलग करता है?",
+        "stem": "यूरोप और अफ्रीका के बीच कौन-सा सागर है?",
         "options": [
           "भूमध्य सागर",
-          "बाल्टिक सागर",
           "उत्तरी सागर",
-          "काला सागर"
+          "कैस्पियन सागर",
+          "बाल्टिक सागर"
         ],
-        "explanation": "भूमध्य सागर दक्षिणी यूरोप, उत्तरी अफ्रीका और पश्चिमी एशिया के बीच स्थित है।"
+        "explanation": "जिब्राल्टर जलडमरूमध्य इसे अटलांटिक महासागर से जोड़ता है।"
       },
       "pa": {
-        "stem": "ਦੱਖਣੀ ਯੂਰਪ ਨੂੰ ਉੱਤਰੀ ਅਫ਼ਰੀਕਾ ਤੋਂ ਕਿਹੜਾ ਸਾਗਰ ਵੱਖ ਕਰਦਾ ਹੈ?",
+        "stem": "ਯੂਰਪ ਅਤੇ ਅਫ਼ਰੀਕਾ ਵਿਚਕਾਰ ਕਿਹੜਾ ਸਾਗਰ ਹੈ?",
         "options": [
-          "ਭੂਮੱਧ ਸਾਗਰ",
-          "ਬਾਲਟਿਕ ਸਾਗਰ",
+          "ਭੂ-ਮੱਧ ਸਾਗਰ",
           "ਉੱਤਰੀ ਸਾਗਰ",
-          "ਕਾਲਾ ਸਾਗਰ"
+          "ਕੈਸਪੀਅਨ ਸਾਗਰ",
+          "ਬਾਲਟਿਕ ਸਾਗਰ"
         ],
-        "explanation": "ਭੂਮੱਧ ਸਾਗਰ ਦੱਖਣੀ ਯੂਰਪ, ਉੱਤਰੀ ਅਫ਼ਰੀਕਾ ਅਤੇ ਪੱਛਮੀ ਏਸ਼ੀਆ ਵਿਚਕਾਰ ਸਥਿਤ ਹੈ।"
+        "explanation": "ਜਿਬਰਾਲਟਰ ਜਲਡਮਰੂ ਇਸ ਨੂੰ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਨਾਲ ਜੋੜਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP026-Q014",
     "cpId": "WGE-001-CP026",
-    "objective": "iceland-north-atlantic",
+    "objective": "united-kingdom-parts",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -586,34 +584,34 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which island country lies northwest of mainland Europe in the North Atlantic?",
+        "stem": "The United Kingdom is made up of England, Scotland, Wales and:",
         "options": [
-          "Malta",
-          "Cyprus",
-          "Madagascar",
-          "Iceland"
+          "Iceland",
+          "Normandy",
+          "Isle of Man",
+          "Northern Ireland"
         ],
-        "explanation": "Iceland is an island country in the North Atlantic northwest of mainland Europe. It lies near the Mid-Atlantic Ridge, which helps explain its strong volcanic and geothermal activity."
+        "explanation": "The rest of the island of Ireland is a separate country."
       },
       "hi": {
-        "stem": "उत्तरी अटलांटिक में मुख्य यूरोप के उत्तर-पश्चिम में कौन-सा द्वीपीय देश है?",
+        "stem": "यूनाइटेड किंगडम इंग्लैंड, स्कॉटलैंड, वेल्स और किससे मिलकर बना है?",
         "options": [
-          "माल्टा",
-          "साइप्रस",
-          "मेडागास्कर",
-          "आइसलैंड"
+          "आइसलैंड",
+          "नॉरमैंडी",
+          "आइल ऑफ़ मैन",
+          "उत्तरी आयरलैंड"
         ],
-        "explanation": "आइसलैंड उत्तरी अटलांटिक में मुख्यभूमि यूरोप के उत्तर-पश्चिम में स्थित द्वीपीय देश है। यह मध्य-अटलांटिक रिज के पास है, जिससे इसकी तीव्र ज्वालामुखीय और भू-तापीय गतिविधि समझी जाती है।"
+        "explanation": "आयरलैंड द्वीप का शेष भाग एक अलग देश है।"
       },
       "pa": {
-        "stem": "ਉੱਤਰੀ ਐਟਲਾਂਟਿਕ ਵਿੱਚ ਯੂਰਪ ਦੀ ਮੁੱਖ ਧਰਤੀ ਦੇ ਉੱਤਰ-ਪੱਛਮ ਵੱਲ ਕਿਹੜਾ ਟਾਪੂ-ਦੇਸ਼ ਹੈ?",
+        "stem": "ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ ਇੰਗਲੈਂਡ, ਸਕਾਟਲੈਂਡ, ਵੇਲਜ਼ ਅਤੇ ਹੋਰ ਕਿਸ ਨਾਲ ਮਿਲ ਕੇ ਬਣਿਆ ਹੈ?",
         "options": [
-          "ਮਾਲਟਾ",
-          "ਸਾਈਪ੍ਰਸ",
-          "ਮੈਡਾਗਾਸਕਰ",
-          "ਆਈਸਲੈਂਡ"
+          "ਆਈਸਲੈਂਡ",
+          "ਨੌਰਮੈਂਡੀ",
+          "ਆਈਲ ਆਫ਼ ਮੈਨ",
+          "ਉੱਤਰੀ ਆਇਰਲੈਂਡ"
         ],
-        "explanation": "ਆਈਸਲੈਂਡ ਉੱਤਰੀ ਐਟਲਾਂਟਿਕ ਵਿੱਚ ਮੁੱਖਭੂਮੀ ਯੂਰਪ ਦੇ ਉੱਤਰ-ਪੱਛਮ ਵੱਲ ਸਥਿਤ ਟਾਪੂ-ਦੇਸ਼ ਹੈ। ਇਹ ਮੱਧ-ਐਟਲਾਂਟਿਕ ਰਿਜ ਦੇ ਨੇੜੇ ਹੈ, ਜਿਸ ਨਾਲ ਇਸ ਦੀ ਤੀਬਰ ਜਵਾਲਾਮੁਖੀ ਅਤੇ ਭੂ-ਤਾਪੀ ਗਤੀਵਿਧੀ ਸਮਝੀ ਜਾਂਦੀ ਹੈ।"
+        "explanation": "ਆਇਰਲੈਂਡ ਟਾਪੂ ਦਾ ਬਾਕੀ ਹਿੱਸਾ ਇੱਕ ਵੱਖਰਾ ਦੇਸ਼ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -621,51 +619,49 @@
   {
     "id": "WGE-001-CP026-Q015",
     "cpId": "WGE-001-CP026",
-    "objective": "finland-lake-region",
+    "objective": "newest-euro-country",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-REG-M49",
-      "WGE-REG-UNGEGN",
-      "WGE-REG-PHYSICAL-WORLD"
+      "ECB-BULGARIA-EURO-2026"
     ],
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which Nordic country lies between Sweden and Russia and has many lakes?",
+        "stem": "Which country adopted the euro on 1 January 2026?",
         "options": [
-          "Greece",
-          "Denmark",
-          "Finland",
-          "Portugal"
+          "Poland",
+          "Sweden",
+          "Bulgaria",
+          "Hungary"
         ],
-        "explanation": "Finland lies between Sweden and Russia and has a lake-rich landscape shaped by glaciation."
+        "explanation": "It became the 21st member of the euro area. Its earlier currency was the lev."
       },
       "hi": {
-        "stem": "स्वीडन और रूस के बीच स्थित अनेक झीलों वाला नॉर्डिक देश कौन-सा है?",
+        "stem": "1 जनवरी 2026 को किस देश ने यूरो मुद्रा अपनाई?",
         "options": [
-          "ग्रीस",
-          "डेनमार्क",
-          "फ़िनलैंड",
-          "पुर्तगाल"
+          "पोलैंड",
+          "स्वीडन",
+          "बुल्गारिया",
+          "हंगरी"
         ],
-        "explanation": "फ़िनलैंड स्वीडन और रूस के बीच है और हिमानी क्रिया से बना झीलों वाला भू-दृश्य रखता है।"
+        "explanation": "यह यूरो क्षेत्र का 21वाँ सदस्य बना। इसकी पुरानी मुद्रा लेव थी।"
       },
       "pa": {
-        "stem": "ਸਵੀਡਨ ਅਤੇ ਰੂਸ ਵਿਚਕਾਰ ਸਥਿਤ ਬਹੁਤ ਸਾਰੀਆਂ ਝੀਲਾਂ ਵਾਲਾ ਨੌਰਡਿਕ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
+        "stem": "1 ਜਨਵਰੀ 2026 ਨੂੰ ਕਿਹੜੇ ਦੇਸ਼ ਨੇ ਯੂਰੋ ਕਰੰਸੀ ਅਪਣਾਈ?",
         "options": [
-          "ਗ੍ਰੀਸ",
-          "ਡੈਨਮਾਰਕ",
-          "ਫਿਨਲੈਂਡ",
-          "ਪੁਰਤਗਾਲ"
+          "ਪੋਲੈਂਡ",
+          "ਸਵੀਡਨ",
+          "ਬੁਲਗਾਰੀਆ",
+          "ਹੰਗਰੀ"
         ],
-        "explanation": "ਫਿਨਲੈਂਡ ਸਵੀਡਨ ਅਤੇ ਰੂਸ ਵਿਚਕਾਰ ਹੈ ਅਤੇ ਹਿਮਾਨੀ ਕਿਰਿਆ ਨਾਲ ਬਣਿਆ ਝੀਲਾਂ ਵਾਲਾ ਭੂ-ਦ੍ਰਿਸ਼ ਰੱਖਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਯੂਰੋ ਖੇਤਰ ਦਾ 21ਵਾਂ ਮੈਂਬਰ ਬਣਿਆ। ਇਸ ਦੀ ਪੁਰਾਣੀ ਕਰੰਸੀ ਲੇਵ ਸੀ।"
       }
     }
   },
   {
     "id": "WGE-001-CP026-Q016",
     "cpId": "WGE-001-CP026",
-    "objective": "north-sea-nordic-western-europe",
+    "objective": "country-left-eu",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -675,41 +671,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which sea lies between Great Britain and Norway and borders the Netherlands?",
+        "stem": "Which country left the European Union in 2020?",
         "options": [
-          "Mediterranean",
-          "NorthSea",
-          "BalticSea",
-          "BlackSea2"
+          "Norway",
+          "United Kingdom",
+          "Switzerland",
+          "Greece"
         ],
-        "explanation": "The North Sea is bordered by Great Britain to the west and Norway, Denmark, Germany and the Netherlands to the east and south."
+        "explanation": "Its departure is called 'Brexit'. Norway and Switzerland never joined."
       },
       "hi": {
-        "stem": "ग्रेट ब्रिटेन और नॉर्वे के बीच तथा नीदरलैंड से लगा कौन-सा सागर है?",
+        "stem": "2020 में कौन-सा देश यूरोपीय संघ से अलग हुआ?",
         "options": [
-          "भूमध्य सागर",
-          "उत्तरी सागर",
-          "बाल्टिक सागर",
-          "काला सागर"
+          "नॉर्वे",
+          "यूनाइटेड किंगडम",
+          "स्विट्ज़रलैंड",
+          "यूनान"
         ],
-        "explanation": "उत्तरी सागर के पश्चिम में ग्रेट ब्रिटेन और पूर्व तथा दक्षिण में नॉर्वे, डेनमार्क, जर्मनी व नीदरलैंड हैं।"
+        "explanation": "इस अलगाव को 'ब्रेक्ज़िट' कहते हैं। नॉर्वे और स्विट्ज़रलैंड कभी सदस्य नहीं बने।"
       },
       "pa": {
-        "stem": "ਗ੍ਰੇਟ ਬ੍ਰਿਟੇਨ ਅਤੇ ਨਾਰਵੇ ਵਿਚਕਾਰ ਅਤੇ ਨੀਦਰਲੈਂਡ ਨਾਲ ਲੱਗਦਾ ਕਿਹੜਾ ਸਾਗਰ ਹੈ?",
+        "stem": "2020 ਵਿੱਚ ਕਿਹੜਾ ਦੇਸ਼ ਯੂਰਪੀ ਸੰਘ ਤੋਂ ਵੱਖ ਹੋਇਆ?",
         "options": [
-          "ਭੂਮੱਧ ਸਾਗਰ",
-          "ਉੱਤਰੀ ਸਾਗਰ",
-          "ਬਾਲਟਿਕ ਸਾਗਰ",
-          "ਕਾਲਾ ਸਾਗਰ"
+          "ਨਾਰਵੇ",
+          "ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ",
+          "ਸਵਿਟਜ਼ਰਲੈਂਡ",
+          "ਯੂਨਾਨ"
         ],
-        "explanation": "ਉੱਤਰੀ ਸਾਗਰ ਦੇ ਪੱਛਮ ਵੱਲ ਗ੍ਰੇਟ ਬ੍ਰਿਟੇਨ ਅਤੇ ਪੂਰਬ ਤੇ ਦੱਖਣ ਵੱਲ ਨਾਰਵੇ, ਡੈਨਮਾਰਕ, ਜਰਮਨੀ ਤੇ ਨੀਦਰਲੈਂਡ ਹਨ।"
+        "explanation": "ਇਸ ਨੂੰ 'ਬ੍ਰੈਕਸਿਟ' ਕਹਿੰਦੇ ਹਨ। ਨਾਰਵੇ ਅਤੇ ਸਵਿਟਜ਼ਰਲੈਂਡ ਕਦੇ ਮੈਂਬਰ ਨਹੀਂ ਬਣੇ।"
       }
     }
   },
   {
     "id": "WGE-001-CP026-Q017",
     "cpId": "WGE-001-CP026",
-    "objective": "danube-countries-black-sea",
+    "objective": "europe-rivers-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-REG-M49",
@@ -719,41 +715,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which river crosses southeastern Europe and empties into the Black Sea?",
+        "stem": "Consider the following statements:\nI. The Po flows through northern Italy.\nII. The Volga flows entirely within Russia.\nIII. The Rhine rises in the Pyrenees.\nHow many of the above statements are correct?",
         "options": [
-          "Danube",
-          "Rhine",
-          "Volga",
-          "Po"
+          "Only two",
+          "Only one",
+          "All three",
+          "None"
         ],
-        "explanation": "The Danube crosses or borders several countries before reaching the Black Sea."
+        "explanation": "Statement III is wrong. The Rhine rises in the Swiss Alps."
       },
       "hi": {
-        "stem": "दक्षिण-पूर्वी यूरोप से होकर काला सागर में कौन-सी नदी गिरती है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. पो नदी उत्तरी इटली में बहती है।\nII. वोल्गा पूरी तरह रूस में बहती है।\nIII. राइन पाइरेनीज़ से निकलती है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "डेन्यूब",
-          "राइन",
-          "वोल्गा",
-          "पो नदी"
+          "केवल दो",
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं"
         ],
-        "explanation": "डेन्यूब कई देशों से होकर या उनकी सीमा के साथ बहती हुई काला सागर तक पहुँचती है।"
+        "explanation": "कथन III गलत है। राइन स्विस आल्प्स से निकलती है।"
       },
       "pa": {
-        "stem": "ਦੱਖਣ-ਪੂਰਬੀ ਯੂਰਪ ਵਿੱਚੋਂ ਲੰਘ ਕੇ ਕਾਲੇ ਸਾਗਰ ਵਿੱਚ ਕਿਹੜਾ ਦਰਿਆ ਡਿੱਗਦਾ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਪੋ ਦਰਿਆ ਉੱਤਰੀ ਇਟਲੀ ਵਿੱਚ ਵਗਦਾ ਹੈ।\nII. ਵੋਲਗਾ ਪੂਰਾ ਰੂਸ ਵਿੱਚ ਹੀ ਵਗਦਾ ਹੈ।\nIII. ਰਾਈਨ ਪਾਇਰੇਨੀਜ਼ ਤੋਂ ਨਿਕਲਦਾ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਡੈਨਿਊਬ",
-          "ਰਾਈਨ",
-          "ਵੋਲਗਾ",
-          "ਪੋ ਦਰਿਆ"
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਡੈਨਿਊਬ ਕਈ ਦੇਸ਼ਾਂ ਵਿੱਚੋਂ ਜਾਂ ਉਨ੍ਹਾਂ ਦੀ ਸਰਹੱਦ ਨਾਲ ਵਗਦਾ ਹੋਇਆ ਕਾਲੇ ਸਾਗਰ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ।"
+        "explanation": "ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਰਾਈਨ ਸਵਿਸ ਐਲਪਸ ਤੋਂ ਨਿਕਲਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP026-Q018",
     "cpId": "WGE-001-CP026",
-    "objective": "volga-caspian-sea",
+    "objective": "benelux",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -763,34 +759,34 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which is Europe’s longest river and drains into the Caspian Sea?",
+        "stem": "Belgium, the Netherlands and Luxembourg are together called:",
         "options": [
-          "Danube",
-          "Rhine",
-          "Po",
-          "Volga"
+          "Baltic States",
+          "Nordic Countries",
+          "Balkan States",
+          "Benelux"
         ],
-        "explanation": "The Volga is Europe’s longest river and flows southeast into the Caspian Sea."
+        "explanation": "The name is made from the first letters of the three countries."
       },
       "hi": {
-        "stem": "यूरोप की सबसे लंबी नदी कौन-सी है, जो कैस्पियन सागर में गिरती है?",
+        "stem": "बेल्जियम, नीदरलैंड और लक्ज़मबर्ग को मिलाकर क्या कहते हैं?",
         "options": [
-          "डेन्यूब",
-          "राइन",
-          "पो नदी",
-          "वोल्गा"
+          "बाल्टिक देश",
+          "नॉर्डिक देश",
+          "बाल्कन देश",
+          "बेनेलक्स"
         ],
-        "explanation": "वोल्गा यूरोप की सबसे लंबी नदी है और दक्षिण-पूर्व की ओर बहकर कैस्पियन सागर में गिरती है।"
+        "explanation": "यह नाम तीनों देशों के नाम के आरंभिक अक्षरों से बना है।"
       },
       "pa": {
-        "stem": "ਯੂਰਪ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਰਿਆ ਕਿਹੜਾ ਹੈ, ਜੋ ਕੈਸਪੀਅਨ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ?",
+        "stem": "ਬੈਲਜੀਅਮ, ਨੀਦਰਲੈਂਡਜ਼ ਅਤੇ ਲਕਸਮਬਰਗ ਨੂੰ ਮਿਲਾ ਕੇ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਡੈਨਿਊਬ",
-          "ਰਾਈਨ",
-          "ਪੋ ਦਰਿਆ",
-          "ਵੋਲਗਾ"
+          "ਬਾਲਟਿਕ ਦੇਸ਼",
+          "ਨੌਰਡਿਕ ਦੇਸ਼",
+          "ਬਾਲਕਨ ਦੇਸ਼",
+          "ਬੇਨੇਲਕਸ"
         ],
-        "explanation": "ਵੋਲਗਾ ਯੂਰਪ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਰਿਆ ਹੈ ਅਤੇ ਦੱਖਣ-ਪੂਰਬ ਵੱਲ ਵਗ ਕੇ ਕੈਸਪੀਅਨ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਨਾਂ ਤਿੰਨਾਂ ਦੇਸ਼ਾਂ ਦੇ ਨਾਂ ਦੇ ਪਹਿਲੇ ਅੱਖਰਾਂ ਤੋਂ ਬਣਿਆ ਹੈ।"
       }
     }
   }

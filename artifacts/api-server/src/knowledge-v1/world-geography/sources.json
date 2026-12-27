@@ -1312,5 +1312,32 @@
     "kind": "educational-reference",
     "consultedOn": "2026-12-27",
     "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "ECB-BULGARIA-EURO-2026",
+    "title": "European Central Bank: Bulgaria introduces the euro (1 January 2026)",
+    "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html",
+    "section": "21st member of the euro area",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "EU-FACTS-FIGURES",
+    "title": "European Union: Facts and figures",
+    "url": "https://european-union.europa.eu/principles-countries-history/facts-and-figures-european-union_en",
+    "section": "27 member states",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "UIB-WORLD-MOUNTAINS",
+    "title": "University of Bergen: World mountains by prominence",
+    "url": "https://www.ii.uib.no/~petter/mountains/world_finest.html",
+    "section": "Aconcagua, Ras Dashen, Toubkal",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
   }
 ]

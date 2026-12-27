@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP029-Q001",
     "cpId": "WGE-001-CP029",
-    "objective": "roraima-triple-border",
+    "objective": "largest-country-south-america",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -14,41 +14,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Mount Roraima lies near the junction of which three countries?",
+        "stem": "Which is the largest country in South America?",
         "options": [
-          "Argentina, Uruguay and Brazil",
-          "Colombia, Ecuador and Peru",
-          "Venezuela, Guyana and Brazil",
-          "Peru, Bolivia and Chile"
+          "Argentina",
+          "Peru",
+          "Brazil",
+          "Colombia"
         ],
-        "explanation": "Mount Roraima stands near the meeting point of the borders of Venezuela, Guyana and Brazil."
+        "explanation": "It covers nearly half of the continent."
       },
       "hi": {
-        "stem": "माउंट रोराइमा किन तीन देशों की सीमा के मिलन-क्षेत्र के पास स्थित है?",
+        "stem": "दक्षिण अमेरिका का सबसे बड़ा देश कौन-सा है?",
         "options": [
-          "अर्जेंटीना, उरुग्वे और ब्राज़ील",
-          "कोलंबिया, इक्वाडोर और पेरू",
-          "वेनेज़ुएला, गुयाना और ब्राज़ील",
-          "पेरू, बोलीविया और चिली"
+          "अर्जेंटीना",
+          "पेरू",
+          "ब्राज़ील",
+          "कोलंबिया"
         ],
-        "explanation": "माउंट रोराइमा वेनेज़ुएला, गुयाना और ब्राज़ील की सीमाओं के मिलन-क्षेत्र के पास है।"
+        "explanation": "यह महाद्वीप के लगभग आधे भाग में फैला है।"
       },
       "pa": {
-        "stem": "ਮਾਊਂਟ ਰੋਰਾਈਮਾ ਕਿਹੜੇ ਤਿੰਨ ਦੇਸ਼ਾਂ ਦੀਆਂ ਸਰਹੱਦਾਂ ਦੇ ਮਿਲਣ ਵਾਲੇ ਖੇਤਰ ਨੇੜੇ ਹੈ?",
+        "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਅਰਜਨਟੀਨਾ, ਉਰੂਗਵੇ ਅਤੇ ਬ੍ਰਾਜ਼ੀਲ",
-          "ਕੋਲੰਬੀਆ, ਇਕਵਾਡੋਰ ਅਤੇ ਪੇਰੂ",
-          "ਵੇਨੇਜ਼ੂਏਲਾ, ਗੁਯਾਨਾ ਅਤੇ ਬ੍ਰਾਜ਼ੀਲ",
-          "ਪੇਰੂ, ਬੋਲੀਵੀਆ ਅਤੇ ਚਿਲੀ"
+          "ਅਰਜਨਟੀਨਾ",
+          "ਪੇਰੂ",
+          "ਬ੍ਰਾਜ਼ੀਲ",
+          "ਕੋਲੰਬੀਆ"
         ],
-        "explanation": "ਮਾਊਂਟ ਰੋਰਾਈਮਾ ਵੇਨੇਜ਼ੂਏਲਾ, ਗੁਯਾਨਾ ਅਤੇ ਬ੍ਰਾਜ਼ੀਲ ਦੀਆਂ ਸਰਹੱਦਾਂ ਦੇ ਮਿਲਣ ਵਾਲੇ ਖੇਤਰ ਨੇੜੇ ਹੈ।"
+        "explanation": "ਇਹ ਮਹਾਂਦੀਪ ਦੇ ਲਗਭਗ ਅੱਧੇ ਹਿੱਸੇ ਵਿੱਚ ਫੈਲਿਆ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP029-Q002",
     "cpId": "WGE-001-CP029",
-    "objective": "amazon-basin-country",
+    "objective": "amazon-ocean",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -60,41 +60,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Most of the Amazon Basin lies within which country?",
+        "stem": "The Amazon River falls into which ocean?",
         "options": [
-          "Brazil",
-          "Peru",
-          "Colombia",
-          "Ecuador"
+          "Atlantic Ocean",
+          "Pacific Ocean",
+          "Indian Ocean",
+          "Southern Ocean"
         ],
-        "explanation": "The basin extends across several countries, but its largest share lies in northern Brazil."
+        "explanation": "It rises in the Andes of Peru and flows east across Brazil."
       },
       "hi": {
-        "stem": "अमेज़न बेसिन का अधिकांश भाग किस देश में स्थित है?",
+        "stem": "अमेज़न नदी किस महासागर में गिरती है?",
         "options": [
-          "ब्राज़ील",
-          "पेरू",
-          "कोलंबिया",
-          "इक्वाडोर"
+          "अटलांटिक महासागर",
+          "प्रशांत महासागर",
+          "हिंद महासागर",
+          "दक्षिणी महासागर"
         ],
-        "explanation": "बेसिन कई देशों में फैला है, लेकिन इसका सबसे बड़ा भाग उत्तरी ब्राज़ील में है।"
+        "explanation": "यह पेरू के एंडीज़ से निकलकर ब्राज़ील से होती हुई पूर्व की ओर बहती है।"
       },
       "pa": {
-        "stem": "ਐਮਾਜ਼ਨ ਬੇਸਿਨ ਦਾ ਜ਼ਿਆਦਾਤਰ ਹਿੱਸਾ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+        "stem": "ਐਮਾਜ਼ਾਨ ਦਰਿਆ ਕਿਹੜੇ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ?",
         "options": [
-          "ਬ੍ਰਾਜ਼ੀਲ",
-          "ਪੇਰੂ",
-          "ਕੋਲੰਬੀਆ",
-          "ਇਕਵਾਡੋਰ"
+          "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ",
+          "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ",
+          "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+          "ਦੱਖਣੀ ਮਹਾਂਸਾਗਰ"
         ],
-        "explanation": "ਇਹ ਬੇਸਿਨ ਕਈ ਦੇਸ਼ਾਂ ਵਿੱਚ ਫੈਲਿਆ ਹੈ, ਪਰ ਇਸ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਹਿੱਸਾ ਉੱਤਰੀ ਬ੍ਰਾਜ਼ੀਲ ਵਿੱਚ ਹੈ।"
+        "explanation": "ਇਹ ਪੇਰੂ ਦੇ ਐਂਡੀਜ਼ ਤੋਂ ਨਿਕਲ ਕੇ ਬ੍ਰਾਜ਼ੀਲ ਵਿੱਚੋਂ ਹੁੰਦਾ ਹੋਇਆ ਪੂਰਬ ਵੱਲ ਵਗਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP029-Q003",
     "cpId": "WGE-001-CP029",
-    "objective": "gran-chaco-region",
+    "objective": "andes-side",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -106,41 +106,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "The Gran Chaco lowland extends across parts of which three countries?",
+        "stem": "The Andes run along which side of South America?",
         "options": [
-          "Chile, Peru and Ecuador",
-          "Brazil, Uruguay and Guyana",
-          "Colombia, Venezuela and Suriname",
-          "Argentina, Bolivia and Paraguay"
+          "Eastern",
+          "Northern only",
+          "Southern only",
+          "Western"
         ],
-        "explanation": "The Gran Chaco is a broad lowland region shared by northern Argentina, western Paraguay and southeastern Bolivia."
+        "explanation": "They pass through seven countries, from Venezuela to Chile and Argentina."
       },
       "hi": {
-        "stem": "ग्रान चाको निम्नभूमि किन तीन देशों के कुछ भागों में फैली है?",
+        "stem": "एंडीज़ पर्वत दक्षिण अमेरिका के किस ओर फैले हैं?",
         "options": [
-          "चिली, पेरू और इक्वाडोर",
-          "ब्राज़ील, उरुग्वे और गुयाना",
-          "कोलंबिया, वेनेज़ुएला और सूरीनाम",
-          "अर्जेंटीना, बोलीविया और पराग्वे"
+          "पूर्वी",
+          "केवल उत्तरी",
+          "केवल दक्षिणी",
+          "पश्चिमी"
         ],
-        "explanation": "ग्रान चाको विस्तृत निम्नभूमि है जो उत्तरी अर्जेंटीना, पश्चिमी पराग्वे और दक्षिण-पूर्वी बोलीविया में फैली है।"
+        "explanation": "ये वेनेज़ुएला से चिली और अर्जेंटीना तक सात देशों से गुज़रते हैं।"
       },
       "pa": {
-        "stem": "ਗ੍ਰਾਨ ਚਾਕੋ ਨੀਵੀਂ ਧਰਤੀ ਕਿਹੜੇ ਤਿੰਨ ਦੇਸ਼ਾਂ ਦੇ ਕੁਝ ਹਿੱਸਿਆਂ ਵਿੱਚ ਫੈਲੀ ਹੈ?",
+        "stem": "ਐਂਡੀਜ਼ ਪਹਾੜ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਕਿਹੜੇ ਪਾਸੇ ਫੈਲੇ ਹਨ?",
         "options": [
-          "ਚਿਲੀ, ਪੇਰੂ ਅਤੇ ਇਕਵਾਡੋਰ",
-          "ਬ੍ਰਾਜ਼ੀਲ, ਉਰੂਗਵੇ ਅਤੇ ਗੁਯਾਨਾ",
-          "ਕੋਲੰਬੀਆ, ਵੇਨੇਜ਼ੂਏਲਾ ਅਤੇ ਸੂਰੀਨਾਮ",
-          "ਅਰਜਨਟੀਨਾ, ਬੋਲੀਵੀਆ ਅਤੇ ਪੈਰਾਗੁਏ"
+          "ਪੂਰਬੀ",
+          "ਸਿਰਫ਼ ਉੱਤਰੀ",
+          "ਸਿਰਫ਼ ਦੱਖਣੀ",
+          "ਪੱਛਮੀ"
         ],
-        "explanation": "ਗ੍ਰਾਨ ਚਾਕੋ ਵਿਸ਼ਾਲ ਨੀਵੀਂ ਧਰਤੀ ਹੈ ਜੋ ਉੱਤਰੀ ਅਰਜਨਟੀਨਾ, ਪੱਛਮੀ ਪੈਰਾਗੁਏ ਅਤੇ ਦੱਖਣ-ਪੂਰਬੀ ਬੋਲੀਵੀਆ ਵਿੱਚ ਫੈਲੀ ਹੈ।"
+        "explanation": "ਇਹ ਵੈਨੇਜ਼ੁਏਲਾ ਤੋਂ ਚਿਲੀ ਅਤੇ ਅਰਜਨਟੀਨਾ ਤੱਕ ਸੱਤ ਦੇਸ਼ਾਂ ਵਿੱਚੋਂ ਲੰਘਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP029-Q004",
     "cpId": "WGE-001-CP029",
-    "objective": "orinoco-atlantic-outlet",
+    "objective": "orinoco-country",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -152,41 +152,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "The Orinoco River reaches the Atlantic Ocean through which feature?",
+        "stem": "The delta of the Orinoco River is in which country?",
         "options": [
-          "Gulf of Guayaquil",
-          "Orinoco Delta",
-          "Río de la Plata",
-          "Amazon Estuary"
+          "Peru",
+          "Venezuela",
+          "Chile",
+          "Uruguay"
         ],
-        "explanation": "The Orinoco flows northeast across Venezuela and enters the Atlantic through its delta."
+        "explanation": "The river falls into the Atlantic Ocean, near the island of Trinidad."
       },
       "hi": {
-        "stem": "ओरिनोको नदी किस भौगोलिक संरचना से होकर अटलांटिक महासागर तक पहुँचती है?",
+        "stem": "ओरिनोको नदी का डेल्टा किस देश में है?",
         "options": [
-          "ग्वायाकिल की खाड़ी",
-          "ओरिनोको डेल्टा",
-          "रियो दे ला प्लाटा",
-          "अमेज़न मुहाना"
+          "पेरू",
+          "वेनेज़ुएला",
+          "चिली",
+          "उरुग्वे"
         ],
-        "explanation": "ओरिनोको वेनेज़ुएला में उत्तर-पूर्व की ओर बहती है और अपने डेल्टा से अटलांटिक में गिरती है।"
+        "explanation": "यह नदी त्रिनिदाद द्वीप के पास अटलांटिक महासागर में गिरती है।"
       },
       "pa": {
-        "stem": "ਓਰੀਨੋਕੋ ਦਰਿਆ ਕਿਹੜੀ ਭੂਗੋਲਕ ਬਣਤਰ ਰਾਹੀਂ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ?",
+        "stem": "ਓਰੀਨੋਕੋ ਦਰਿਆ ਦਾ ਡੈਲਟਾ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਗੁਆਯਾਕਿਲ ਦੀ ਖਾੜੀ",
-          "ਓਰੀਨੋਕੋ ਡੈਲਟਾ",
-          "ਰਿਓ ਦੇ ਲਾ ਪਲਾਟਾ",
-          "ਐਮਾਜ਼ਨ ਮੁਹਾਣਾ"
+          "ਪੇਰੂ",
+          "ਵੈਨੇਜ਼ੁਏਲਾ",
+          "ਚਿਲੀ",
+          "ਉਰੂਗੁਏ"
         ],
-        "explanation": "ਓਰੀਨੋਕੋ ਵੇਨੇਜ਼ੂਏਲਾ ਵਿੱਚ ਉੱਤਰ-ਪੂਰਬ ਵੱਲ ਵਗਦਾ ਹੈ ਅਤੇ ਆਪਣੇ ਡੈਲਟੇ ਰਾਹੀਂ ਅਟਲਾਂਟਿਕ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਦਰਿਆ ਤ੍ਰਿਨੀਦਾਦ ਟਾਪੂ ਨੇੜੇ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP029-Q005",
     "cpId": "WGE-001-CP029",
-    "objective": "brazil-land-border-exceptions",
+    "objective": "not-bordering-brazil",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -198,34 +198,34 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which two South American countries do not share a land border with Brazil?",
+        "stem": "Which two countries of South America do NOT touch Brazil?",
         "options": [
           "Peru and Bolivia",
-          "Uruguay and Argentina",
+          "Argentina and Uruguay",
           "Colombia and Venezuela",
           "Chile and Ecuador"
         ],
-        "explanation": "Brazil shares land borders with every South American country except Chile and Ecuador. Both of those countries lie on the Pacific side of the continent and do not reach Brazil’s boundary."
+        "explanation": "All the other countries on the continent share a border with Brazil."
       },
       "hi": {
-        "stem": "दक्षिण अमेरिका के कौन-से दो देशों की ब्राज़ील से स्थलीय सीमा नहीं लगती?",
+        "stem": "दक्षिण अमेरिका के किन दो देशों की सीमा ब्राज़ील से नहीं लगती?",
         "options": [
           "पेरू और बोलीविया",
-          "उरुग्वे और अर्जेंटीना",
+          "अर्जेंटीना और उरुग्वे",
           "कोलंबिया और वेनेज़ुएला",
           "चिली और इक्वाडोर"
         ],
-        "explanation": "ब्राज़ील दक्षिण अमेरिका के हर देश से स्थल सीमा साझा करता है, केवल चिली और इक्वाडोर को छोड़कर। ये दोनों देश महाद्वीप के प्रशांत पक्ष में हैं और ब्राज़ील की सीमा तक नहीं पहुँचते।"
+        "explanation": "महाद्वीप के अन्य सभी देशों की सीमा ब्राज़ील से लगती है।"
       },
       "pa": {
-        "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਕਿਹੜੇ ਦੋ ਦੇਸ਼ਾਂ ਦੀ ਬ੍ਰਾਜ਼ੀਲ ਨਾਲ ਜ਼ਮੀਨੀ ਸਰਹੱਦ ਨਹੀਂ ਲੱਗਦੀ?",
+        "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਕਿਹੜੇ ਦੋ ਦੇਸ਼ਾਂ ਦੀ ਸਰਹੱਦ ਬ੍ਰਾਜ਼ੀਲ ਨਾਲ ਨਹੀਂ ਲੱਗਦੀ?",
         "options": [
           "ਪੇਰੂ ਅਤੇ ਬੋਲੀਵੀਆ",
-          "ਉਰੂਗਵੇ ਅਤੇ ਅਰਜਨਟੀਨਾ",
-          "ਕੋਲੰਬੀਆ ਅਤੇ ਵੇਨੇਜ਼ੂਏਲਾ",
-          "ਚਿਲੀ ਅਤੇ ਇਕਵਾਡੋਰ"
+          "ਅਰਜਨਟੀਨਾ ਅਤੇ ਉਰੂਗੁਏ",
+          "ਕੋਲੰਬੀਆ ਅਤੇ ਵੈਨੇਜ਼ੁਏਲਾ",
+          "ਚਿਲੀ ਅਤੇ ਇਕੁਆਡੋਰ"
         ],
-        "explanation": "ਬ੍ਰਾਜ਼ੀਲ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਹਰ ਦੇਸ਼ ਨਾਲ ਧਰਤੀ ਦੀ ਸਰਹੱਦ ਸਾਂਝੀ ਕਰਦਾ ਹੈ, ਸਿਰਫ਼ ਚਿਲੀ ਅਤੇ ਇਕਵਾਡੋਰ ਤੋਂ ਇਲਾਵਾ। ਇਹ ਦੋਵੇਂ ਦੇਸ਼ ਮਹਾਂਦੀਪ ਦੇ ਪ੍ਰਸ਼ਾਂਤ ਪਾਸੇ ਹਨ ਅਤੇ ਬ੍ਰਾਜ਼ੀਲ ਦੀ ਸਰਹੱਦ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚਦੇ।"
+        "explanation": "ਮਹਾਂਦੀਪ ਦੇ ਬਾਕੀ ਸਾਰੇ ਦੇਸ਼ਾਂ ਦੀ ਸਰਹੱਦ ਬ੍ਰਾਜ਼ੀਲ ਨਾਲ ਲੱਗਦੀ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -233,7 +233,7 @@
   {
     "id": "WGE-001-CP029-Q006",
     "cpId": "WGE-001-CP029",
-    "objective": "orinoco-basin",
+    "objective": "landlocked-south-america",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -245,34 +245,34 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "The Llanos are seasonal grasslands of which river basin?",
+        "stem": "Which are the only two landlocked countries of South America?",
         "options": [
-          "São Francisco",
-          "Orinoco",
-          "Amazon",
-          "Paraná"
+          "Peru and Chile",
+          "Bolivia and Paraguay",
+          "Uruguay and Guyana",
+          "Ecuador and Colombia"
         ],
-        "explanation": "The Llanos are broad tropical grasslands in the Orinoco basin, mainly in Venezuela and eastern Colombia. Seasonal flooding and a pronounced wet–dry cycle shape this landscape."
+        "explanation": "Bolivia lost its coast to Chile in a war that ended in 1884."
       },
       "hi": {
-        "stem": "ल्यानोस किस नदी-बेसिन की मौसमी घासभूमि है?",
+        "stem": "दक्षिण अमेरिका के केवल कौन-से दो देश स्थलरुद्ध हैं?",
         "options": [
-          "साओ फ़्रांसिस्को",
-          "ओरिनोको",
-          "अमेज़न",
-          "पराना"
+          "पेरू और चिली",
+          "बोलीविया और पराग्वे",
+          "उरुग्वे और गुयाना",
+          "इक्वाडोर और कोलंबिया"
         ],
-        "explanation": "ल्यानोस ओरिनोको बेसिन की विस्तृत उष्णकटिबंधीय घासभूमियाँ हैं, जो मुख्यतः वेनेज़ुएला और पूर्वी कोलंबिया में फैली हैं। मौसमी बाढ़ और स्पष्ट आर्द्र–शुष्क ऋतुचक्र इस भू-दृश्य को आकार देते हैं।"
+        "explanation": "1884 में समाप्त हुए युद्ध में बोलीविया का तट चिली के पास चला गया।"
       },
       "pa": {
-        "stem": "ਲਿਆਨੋਸ ਕਿਹੜੇ ਦਰਿਆਈ ਬੇਸਿਨ ਦੀ ਮੌਸਮੀ ਘਾਹ-ਭੂਮੀ ਹੈ?",
+        "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਕਿਹੜੇ ਦੋ ਦੇਸ਼ਾਂ ਨੂੰ ਕੋਈ ਸਮੁੰਦਰੀ ਤੱਟ ਨਹੀਂ ਲੱਗਦਾ?",
         "options": [
-          "ਸਾਓ ਫ਼ਰਾਂਸਿਸਕੋ",
-          "ਓਰੀਨੋਕੋ",
-          "ਐਮਾਜ਼ਨ",
-          "ਪਰਾਨਾ"
+          "ਪੇਰੂ ਅਤੇ ਚਿਲੀ",
+          "ਬੋਲੀਵੀਆ ਅਤੇ ਪੈਰਾਗੁਏ",
+          "ਉਰੂਗੁਏ ਅਤੇ ਗੁਆਨਾ",
+          "ਇਕੁਆਡੋਰ ਅਤੇ ਕੋਲੰਬੀਆ"
         ],
-        "explanation": "ਲਿਆਨੋਸ ਓਰੀਨੋਕੋ ਬੇਸਿਨ ਦੇ ਵਿਸ਼ਾਲ ਉਸ਼ਣਕਟੀਬੰਧੀ ਘਾਹ-ਮੈਦਾਨ ਹਨ, ਜੋ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਵੇਨੇਜ਼ੂਏਲਾ ਅਤੇ ਪੂਰਬੀ ਕੋਲੰਬੀਆ ਵਿੱਚ ਫੈਲੇ ਹਨ। ਮੌਸਮੀ ਹੜ੍ਹ ਅਤੇ ਸਪਸ਼ਟ ਗਿੱਲੇ–ਸੁੱਕੇ ਰੁੱਤ ਚੱਕਰ ਇਸ ਭੂ-ਦ੍ਰਿਸ਼ ਨੂੰ ਆਕਾਰ ਦਿੰਦੇ ਹਨ।"
+        "explanation": "1884 ਵਿੱਚ ਮੁੱਕੀ ਜੰਗ ਵਿੱਚ ਬੋਲੀਵੀਆ ਦਾ ਤੱਟ ਚਿਲੀ ਕੋਲ ਚਲਾ ਗਿਆ।"
       }
     },
     "authoringReviewApproved": true
@@ -280,7 +280,7 @@
   {
     "id": "WGE-001-CP029-Q007",
     "cpId": "WGE-001-CP029",
-    "objective": "guiana-highlands-setting",
+    "objective": "colombia-two-coasts",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-REG-M49",
@@ -292,41 +292,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "The Guiana Highlands lie mainly in which part of South America?",
+        "stem": "Which South American country has a coast on both the Pacific Ocean and the Caribbean Sea?",
         "options": [
-          "The north, between the Orinoco and Amazon lowlands",
-          "The far south, east of the Andes",
-          "The southeast, between the Pampas and Atlantic",
-          "The southwest, along the Pacific coast"
+          "Colombia",
+          "Peru",
+          "Venezuela",
+          "Ecuador"
         ],
-        "explanation": "The Guiana Highlands occupy northern South America, north of the Amazon lowlands and east of the Orinoco basin."
+        "explanation": "It lies in the north-western corner of the continent, next to Panama."
       },
       "hi": {
-        "stem": "गुयाना उच्चभूमि दक्षिण अमेरिका के किस भाग में मुख्यतः स्थित है?",
+        "stem": "दक्षिण अमेरिका के किस देश का तट प्रशांत महासागर और कैरेबियन सागर दोनों पर है?",
         "options": [
-          "उत्तर में, ओरिनोको और अमेज़न निम्नभूमियों के बीच",
-          "सुदूर दक्षिण में, एंडीज़ के पूर्व में",
-          "दक्षिण-पूर्व में, पम्पास और अटलांटिक के बीच",
-          "दक्षिण-पश्चिम में, प्रशांत तट के साथ"
+          "कोलंबिया",
+          "पेरू",
+          "वेनेज़ुएला",
+          "इक्वाडोर"
         ],
-        "explanation": "गुयाना उच्चभूमि उत्तरी दक्षिण अमेरिका में, अमेज़न निम्नभूमि के उत्तर और ओरिनोको बेसिन के पूर्व में है।"
+        "explanation": "यह महाद्वीप के उत्तर-पश्चिमी कोने में पनामा से सटा है।"
       },
       "pa": {
-        "stem": "ਗੁਯਾਨਾ ਉੱਚ-ਭੂਮੀ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਵਿੱਚ ਮੁੱਖ ਤੌਰ ਤੇ ਸਥਿਤ ਹੈ?",
+        "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਤੱਟ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਅਤੇ ਕੈਰੇਬੀਅਨ ਸਾਗਰ ਦੋਵਾਂ ਉੱਤੇ ਹੈ?",
         "options": [
-          "ਉੱਤਰ ਵਿੱਚ, ਓਰੀਨੋਕੋ ਅਤੇ ਐਮਾਜ਼ਨ ਦੇ ਨੀਵੇਂ ਮੈਦਾਨਾਂ ਵਿਚਕਾਰ",
-          "ਦੂਰ ਦੱਖਣ ਵਿੱਚ, ਐਂਡੀਜ਼ ਦੇ ਪੂਰਬ ਵੱਲ",
-          "ਦੱਖਣ-ਪੂਰਬ ਵਿੱਚ, ਪੰਪਾਸ ਅਤੇ ਅਟਲਾਂਟਿਕ ਵਿਚਕਾਰ",
-          "ਦੱਖਣ-ਪੱਛਮ ਵਿੱਚ, ਪ੍ਰਸ਼ਾਂਤ ਤਟ ਨਾਲ"
+          "ਕੋਲੰਬੀਆ",
+          "ਪੇਰੂ",
+          "ਵੈਨੇਜ਼ੁਏਲਾ",
+          "ਇਕੁਆਡੋਰ"
         ],
-        "explanation": "ਗੁਯਾਨਾ ਉੱਚ-ਭੂਮੀ ਉੱਤਰੀ ਦੱਖਣੀ ਅਮਰੀਕਾ ਵਿੱਚ, ਐਮਾਜ਼ਨ ਦੇ ਨੀਵੇਂ ਮੈਦਾਨਾਂ ਦੇ ਉੱਤਰ ਅਤੇ ਓਰੀਨੋਕੋ ਬੇਸਿਨ ਦੇ ਪੂਰਬ ਵੱਲ ਹੈ।"
+        "explanation": "ਇਹ ਮਹਾਂਦੀਪ ਦੇ ਉੱਤਰ-ਪੱਛਮੀ ਕੋਨੇ ਵਿੱਚ ਪਨਾਮਾ ਦੇ ਨਾਲ ਲੱਗਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP029-Q008",
     "cpId": "WGE-001-CP029",
-    "objective": "patagonia-rainshadow",
+    "objective": "suriname-dutch",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-REG-M49",
@@ -338,41 +338,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Why is eastern Patagonia much drier than the western side of the southern Andes?",
+        "stem": "In which South American country is Dutch the official language?",
         "options": [
-          "The region lies under the equatorial calm belt",
-          "The Pampas block every westerly wind",
-          "The Andes create a rain shadow to the east",
-          "The Atlantic Current removes all moisture"
+          "Guyana",
+          "Uruguay",
+          "Suriname",
+          "Bolivia"
         ],
-        "explanation": "Moist westerlies lose much of their moisture on the western slopes of the Andes, leaving drier conditions to the east."
+        "explanation": "It was a Dutch colony until 1975. It is also the smallest country of the continent."
       },
       "hi": {
-        "stem": "दक्षिणी एंडीज़ के पश्चिमी भाग की तुलना में पूर्वी पैटागोनिया अधिक शुष्क क्यों है?",
+        "stem": "दक्षिण अमेरिका के किस देश की राजभाषा डच है?",
         "options": [
-          "यह क्षेत्र विषुवतीय शांत पट्टी में है",
-          "पम्पास सभी पछुआ पवनों को रोक देता है",
-          "एंडीज़ के पूर्व में वर्षाछाया बनती है",
-          "अटलांटिक धारा सारी नमी हटा देती है"
+          "गुयाना",
+          "उरुग्वे",
+          "सूरीनाम",
+          "बोलीविया"
         ],
-        "explanation": "नम पछुआ पवनें एंडीज़ की पश्चिमी ढाल पर काफी नमी खो देती हैं, इसलिए पूर्व में शुष्क स्थितियाँ रहती हैं।"
+        "explanation": "यह 1975 तक डच उपनिवेश था। यह महाद्वीप का सबसे छोटा देश भी है।"
       },
       "pa": {
-        "stem": "ਦੱਖਣੀ ਐਂਡੀਜ਼ ਦੇ ਪੱਛਮੀ ਪਾਸੇ ਨਾਲੋਂ ਪੂਰਬੀ ਪੈਟਾਗੋਨੀਆ ਵਧੇਰੇ ਸੁੱਕਾ ਕਿਉਂ ਹੈ?",
+        "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਸਰਕਾਰੀ ਭਾਸ਼ਾ ਡੱਚ ਹੈ?",
         "options": [
-          "ਇਹ ਖੇਤਰ ਭੂ-ਮੱਧ ਰੇਖਾਈ ਸ਼ਾਂਤ ਪੱਟੀ ਵਿੱਚ ਹੈ",
-          "ਪੰਪਾਸ ਸਾਰੀਆਂ ਪੱਛਮੀ ਹਵਾਵਾਂ ਨੂੰ ਰੋਕ ਦਿੰਦਾ ਹੈ",
-          "ਐਂਡੀਜ਼ ਦੇ ਪੂਰਬ ਵੱਲ ਵਰਖਾ-ਛਾਂ ਬਣਦੀ ਹੈ",
-          "ਅਟਲਾਂਟਿਕ ਧਾਰਾ ਸਾਰੀ ਨਮੀ ਖਿੱਚ ਲੈਂਦੀ ਹੈ"
+          "ਗੁਆਨਾ",
+          "ਉਰੂਗੁਏ",
+          "ਸੂਰੀਨਾਮ",
+          "ਬੋਲੀਵੀਆ"
         ],
-        "explanation": "ਨਮੀ ਵਾਲੀਆਂ ਪੱਛਮੀ ਹਵਾਵਾਂ ਐਂਡੀਜ਼ ਦੀਆਂ ਪੱਛਮੀ ਢਲਾਣਾਂ ਉੱਤੇ ਕਾਫ਼ੀ ਨਮੀ ਗੁਆ ਦਿੰਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਪੂਰਬ ਵੱਲ ਖੁਸ਼ਕ ਹਾਲਤਾਂ ਰਹਿੰਦੀਆਂ ਹਨ।"
+        "explanation": "ਇਹ 1975 ਤੱਕ ਡੱਚ ਬਸਤੀ ਸੀ। ਇਹ ਮਹਾਂਦੀਪ ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਦੇਸ਼ ਵੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP029-Q009",
     "cpId": "WGE-001-CP029",
-    "objective": "parana-la-plata-outlet",
+    "objective": "brazil-language",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -384,41 +384,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "The Paraná River reaches the Atlantic through which estuary?",
+        "stem": "Which is the official language of Brazil?",
         "options": [
-          "Gulf of Guayaquil",
-          "Río de la Plata",
-          "Orinoco Delta",
-          "Amazon Estuary"
+          "Spanish",
+          "Portuguese",
+          "French",
+          "English"
         ],
-        "explanation": "The Paraná joins the Uruguay River system near the Río de la Plata, which opens to the South Atlantic."
+        "explanation": "Most other countries of South America speak Spanish."
       },
       "hi": {
-        "stem": "पराना नदी किस मुहाने से होकर अटलांटिक तक पहुँचती है?",
+        "stem": "ब्राज़ील की राजभाषा कौन-सी है?",
         "options": [
-          "ग्वायाकिल की खाड़ी",
-          "रियो दे ला प्लाटा",
-          "ओरिनोको डेल्टा",
-          "अमेज़न मुहाना"
+          "स्पेनिश",
+          "पुर्तगाली",
+          "फ्रेंच",
+          "अंग्रेज़ी"
         ],
-        "explanation": "पराना नदी रियो दे ला प्लाटा के पास उरुग्वे नदी-प्रणाली से मिलती है और यह मुहाना दक्षिण अटलांटिक में खुलता है।"
+        "explanation": "दक्षिण अमेरिका के अधिकांश अन्य देशों में स्पेनिश बोली जाती है।"
       },
       "pa": {
-        "stem": "ਪਰਾਨਾ ਦਰਿਆ ਕਿਹੜੇ ਮੁਹਾਣੇ ਰਾਹੀਂ ਅਟਲਾਂਟਿਕ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ?",
+        "stem": "ਬ੍ਰਾਜ਼ੀਲ ਦੀ ਸਰਕਾਰੀ ਭਾਸ਼ਾ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਗੁਆਯਾਕਿਲ ਦੀ ਖਾੜੀ",
-          "ਰਿਓ ਦੇ ਲਾ ਪਲਾਟਾ",
-          "ਓਰੀਨੋਕੋ ਡੈਲਟਾ",
-          "ਐਮਾਜ਼ਨ ਮੁਹਾਣਾ"
+          "ਸਪੇਨੀ",
+          "ਪੁਰਤਗਾਲੀ",
+          "ਫ਼ਰਾਂਸੀਸੀ",
+          "ਅੰਗਰੇਜ਼ੀ"
         ],
-        "explanation": "ਪਰਾਨਾ ਦਰਿਆ ਰਿਓ ਦੇ ਲਾ ਪਲਾਟਾ ਨੇੜੇ ਉਰੂਗਵੇ ਦਰਿਆ ਪ੍ਰਣਾਲੀ ਨਾਲ ਮਿਲਦਾ ਹੈ ਅਤੇ ਇਹ ਮੁਹਾਣਾ ਦੱਖਣੀ ਅਟਲਾਂਟਿਕ ਵਿੱਚ ਖੁੱਲ੍ਹਦਾ ਹੈ।"
+        "explanation": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਬਹੁਤੇ ਹੋਰ ਦੇਸ਼ਾਂ ਵਿੱਚ ਸਪੇਨੀ ਬੋਲੀ ਜਾਂਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP029-Q010",
     "cpId": "WGE-001-CP029",
-    "objective": "gran-chaco-climate",
+    "objective": "south-america-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-REG-M49",
@@ -430,41 +430,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "The Gran Chaco has which broad climate characteristic?",
+        "stem": "Consider the following statements:\nI. Chile lies between the Andes and the Pacific Ocean.\nII. Uruguay is larger than Argentina.\nIII. The Equator passes through Brazil.\nHow many of the above statements are correct?",
         "options": [
-          "Year-round polar frost",
-          "Mediterranean winter rainfall throughout",
-          "Uniform equatorial rainfall in every month",
-          "Hot summers and a pronounced dry season in much of the region"
+          "Only one",
+          "All three",
+          "None",
+          "Only two"
         ],
-        "explanation": "Much of the Gran Chaco is hot, with rainfall concentrated in a wet season and a marked dry season."
+        "explanation": "Statement II is wrong. Argentina is much larger than Uruguay."
       },
       "hi": {
-        "stem": "ग्रान चाको की जलवायु की प्रमुख विशेषता क्या है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. चिली एंडीज़ और प्रशांत महासागर के बीच है।\nII. उरुग्वे अर्जेंटीना से बड़ा है।\nIII. भूमध्य रेखा ब्राज़ील से गुज़रती है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "साल भर ध्रुवीय पाला",
-          "पूरे क्षेत्र में भूमध्यसागरीय शीतकालीन वर्षा",
-          "हर महीने समान विषुवतीय वर्षा",
-          "गर्म ग्रीष्म और क्षेत्र के बड़े भाग में स्पष्ट शुष्क ऋतु"
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं",
+          "केवल दो"
         ],
-        "explanation": "ग्रान चाको के बड़े भाग में गर्म जलवायु होती है; वर्षा एक आर्द्र ऋतु में अधिक होती है और शुष्क ऋतु स्पष्ट रहती है।"
+        "explanation": "कथन II गलत है। अर्जेंटीना उरुग्वे से बहुत बड़ा है।"
       },
       "pa": {
-        "stem": "ਗ੍ਰਾਨ ਚਾਕੋ ਦੀ ਜਲਵਾਯੂ ਦੀ ਮੁੱਖ ਵਿਸ਼ੇਸ਼ਤਾ ਕੀ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਚਿਲੀ ਐਂਡੀਜ਼ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਵਿਚਕਾਰ ਹੈ।\nII. ਉਰੂਗੁਏ ਅਰਜਨਟੀਨਾ ਤੋਂ ਵੱਡਾ ਹੈ।\nIII. ਭੂ-ਮੱਧ ਰੇਖਾ ਬ੍ਰਾਜ਼ੀਲ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਸਾਲ ਭਰ ਧਰੁਵੀ ਪਾਲਾ",
-          "ਪੂਰੇ ਖੇਤਰ ਵਿੱਚ ਭੂ-ਮੱਧ ਸਾਗਰੀ ਸਰਦੀ ਦੀ ਵਰਖਾ",
-          "ਹਰ ਮਹੀਨੇ ਇੱਕੋ ਜਿਹੀ ਭੂ-ਮੱਧ ਰੇਖਾਈ ਵਰਖਾ",
-          "ਗਰਮ ਗਰਮੀਆਂ ਅਤੇ ਖੇਤਰ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਸਪਸ਼ਟ ਖੁਸ਼ਕ ਰੁੱਤ"
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ",
+          "ਸਿਰਫ਼ ਦੋ"
         ],
-        "explanation": "ਗ੍ਰਾਨ ਚਾਕੋ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਗਰਮ ਜਲਵਾਯੂ ਹੈ; ਵਰਖਾ ਇੱਕ ਵਰਖਾ ਰੁੱਤ ਵਿੱਚ ਵਧੇਰੇ ਹੁੰਦੀ ਹੈ ਅਤੇ ਖੁਸ਼ਕ ਰੁੱਤ ਸਪਸ਼ਟ ਰਹਿੰਦੀ ਹੈ।"
+        "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਅਰਜਨਟੀਨਾ ਉਰੂਗੁਏ ਤੋਂ ਬਹੁਤ ਵੱਡਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP029-Q011",
     "cpId": "WGE-001-CP029",
-    "objective": "tierra-del-fuego-separation",
+    "objective": "tierra-del-fuego",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -476,41 +476,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which strait separates Tierra del Fuego from mainland South America?",
+        "stem": "Tierra del Fuego, at the southern tip of South America, is shared by which two countries?",
         "options": [
-          "Beagle Channel",
-          "Panama Canal",
-          "Strait of Magellan",
-          "Drake Passage"
+          "Peru and Bolivia",
+          "Brazil and Uruguay",
+          "Argentina and Chile",
+          "Colombia and Ecuador"
         ],
-        "explanation": "The Strait of Magellan separates Tierra del Fuego from the South American mainland; the Drake Passage lies farther south."
+        "explanation": "The name means 'Land of Fire'. Ushuaia is its best-known city."
       },
       "hi": {
-        "stem": "टिएरा डेल फुएगो को दक्षिण अमेरिका की मुख्यभूमि से कौन-सा जलडमरूमध्य अलग करता है?",
+        "stem": "दक्षिण अमेरिका के दक्षिणी सिरे पर स्थित टिएरा डेल फ़ुएगो किन दो देशों में बँटा है?",
         "options": [
-          "बीगल चैनल",
-          "पनामा नहर",
-          "मैगेलन जलडमरूमध्य",
-          "ड्रेक पैसेज"
+          "पेरू और बोलीविया",
+          "ब्राज़ील और उरुग्वे",
+          "अर्जेंटीना और चिली",
+          "कोलंबिया और इक्वाडोर"
         ],
-        "explanation": "मैगेलन जलडमरूमध्य टिएरा डेल फुएगो को दक्षिण अमेरिकी मुख्यभूमि से अलग करता है; ड्रेक पैसेज इससे और दक्षिण में है।"
+        "explanation": "इस नाम का अर्थ 'आग की भूमि' है। उशुआइया यहाँ का सबसे प्रसिद्ध शहर है।"
       },
       "pa": {
-        "stem": "ਟਿਏਰਾ ਡੈਲ ਫੂਏਗੋ ਨੂੰ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੀ ਮੁੱਖ ਧਰਤੀ ਤੋਂ ਕਿਹੜਾ ਜਲਡਮਰੂ ਵੱਖ ਕਰਦਾ ਹੈ?",
+        "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਦੱਖਣੀ ਸਿਰੇ ਉੱਤੇ ਸਥਿਤ ਟੀਏਰਾ ਡੈਲ ਫੂਏਗੋ ਕਿਹੜੇ ਦੋ ਦੇਸ਼ਾਂ ਵਿੱਚ ਵੰਡਿਆ ਹੈ?",
         "options": [
-          "ਬੀਗਲ ਚੈਨਲ",
-          "ਪਨਾਮਾ ਨਹਿਰ",
-          "ਮੈਗਲਨ ਜਲਡਮਰੂ",
-          "ਡਰੇਕ ਪੈਸੇਜ"
+          "ਪੇਰੂ ਅਤੇ ਬੋਲੀਵੀਆ",
+          "ਬ੍ਰਾਜ਼ੀਲ ਅਤੇ ਉਰੂਗੁਏ",
+          "ਅਰਜਨਟੀਨਾ ਅਤੇ ਚਿਲੀ",
+          "ਕੋਲੰਬੀਆ ਅਤੇ ਇਕੁਆਡੋਰ"
         ],
-        "explanation": "ਮੈਗਲਨ ਜਲਡਮਰੂ ਟਿਏਰਾ ਡੈਲ ਫੂਏਗੋ ਨੂੰ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੀ ਮੁੱਖ ਧਰਤੀ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ; ਡਰੇਕ ਪੈਸੇਜ ਇਸ ਤੋਂ ਹੋਰ ਦੱਖਣ ਵੱਲ ਹੈ।"
+        "explanation": "ਇਸ ਨਾਂ ਦਾ ਅਰਥ 'ਅੱਗ ਦੀ ਧਰਤੀ' ਹੈ। ਉਸ਼ੁਆਇਆ ਇੱਥੋਂ ਦਾ ਸਭ ਤੋਂ ਮਸ਼ਹੂਰ ਸ਼ਹਿਰ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP029-Q012",
     "cpId": "WGE-001-CP029",
-    "objective": "titicaca-border",
+    "objective": "machu-picchu",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -522,34 +522,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Lake Titicaca lies on the border of which two countries?",
+        "stem": "Machu Picchu, the old city of the Incas, is in which country?",
         "options": [
-          "Peru and Bolivia",
-          "Chile and Argentina",
-          "Brazil and Paraguay",
-          "Ecuador and Colombia"
+          "Peru",
+          "Brazil",
+          "Argentina",
+          "Venezuela"
         ],
-        "explanation": "Lake Titicaca lies high in the Andes on the border between Peru and Bolivia. It occupies part of the Altiplano, the elevated plateau region of the central Andes."
+        "explanation": "It stands in the Andes at a height of about 2,430 m."
       },
       "hi": {
-        "stem": "टिटिकाका झील किन दो देशों की सीमा पर स्थित है?",
+        "stem": "इंका लोगों का पुराना शहर माचू पिच्चू किस देश में है?",
         "options": [
-          "पेरू और बोलीविया",
-          "चिली और अर्जेंटीना",
-          "ब्राज़ील और पराग्वे",
-          "इक्वाडोर और कोलंबिया"
+          "पेरू",
+          "ब्राज़ील",
+          "अर्जेंटीना",
+          "वेनेज़ुएला"
         ],
-        "explanation": "टिटिकाका झील एंडीज़ में ऊँचाई पर पेरू और बोलिविया की सीमा पर स्थित है। यह मध्य एंडीज़ के ऊँचे पठारी क्षेत्र अल्टिप्लानो का हिस्सा है।"
+        "explanation": "यह एंडीज़ में लगभग 2,430 मीटर की ऊँचाई पर है।"
       },
       "pa": {
-        "stem": "ਟਿਟਿਕਾਕਾ ਝੀਲ ਕਿਹੜੇ ਦੋ ਦੇਸ਼ਾਂ ਦੀ ਸਰਹੱਦ ਉੱਤੇ ਹੈ?",
+        "stem": "ਇੰਕਾ ਲੋਕਾਂ ਦਾ ਪੁਰਾਣਾ ਸ਼ਹਿਰ ਮਾਚੂ ਪਿਚੂ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਪੇਰੂ ਅਤੇ ਬੋਲੀਵੀਆ",
-          "ਚਿਲੀ ਅਤੇ ਅਰਜਨਟੀਨਾ",
-          "ਬ੍ਰਾਜ਼ੀਲ ਅਤੇ ਪੈਰਾਗੁਏ",
-          "ਇਕਵਾਡੋਰ ਅਤੇ ਕੋਲੰਬੀਆ"
+          "ਪੇਰੂ",
+          "ਬ੍ਰਾਜ਼ੀਲ",
+          "ਅਰਜਨਟੀਨਾ",
+          "ਵੈਨੇਜ਼ੁਏਲਾ"
         ],
-        "explanation": "ਟਿਟਿਕਾਕਾ ਝੀਲ ਐਂਡੀਜ਼ ਵਿੱਚ ਉਚਾਈ ਉੱਤੇ ਪੇਰੂ ਅਤੇ ਬੋਲੀਵੀਆ ਦੀ ਸਰਹੱਦ ਉੱਤੇ ਸਥਿਤ ਹੈ। ਇਹ ਮੱਧ ਐਂਡੀਜ਼ ਦੇ ਉੱਚੇ ਪਠਾਰੀ ਖੇਤਰ ਅਲਟੀਪਲਾਨੋ ਦਾ ਹਿੱਸਾ ਹੈ।"
+        "explanation": "ਇਹ ਐਂਡੀਜ਼ ਵਿੱਚ ਲਗਭਗ 2,430 ਮੀਟਰ ਦੀ ਉਚਾਈ ਉੱਤੇ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
