@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP041-Q001",
     "cpId": "WGE-001-CP041",
-    "objective": "hdi-dimensions",
+    "objective": "hdi-not-dimension",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-HDI-UNDP"
@@ -10,34 +10,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which three dimensions are combined in the Human Development Index?",
+        "stem": "Which of these is NOT one of the three dimensions of the Human Development Index (HDI)?",
         "options": [
-          "Health, education and income",
-          "Rainfall, relief and soil",
-          "Exports, imports and tariffs",
-          "Population, area and density"
+          "Military strength",
+          "Health",
+          "Education",
+          "Standard of living"
         ],
-        "explanation": "The HDI combines three broad dimensions: health, knowledge and standard of living. These are represented by life expectancy, schooling indicators and income per person. It is therefore a broader measure than income alone."
+        "explanation": "The HDI combines a long and healthy life, knowledge and a decent standard of living."
       },
       "hi": {
-        "stem": "मानव विकास सूचकांक में किन तीन आयामों को जोड़ा जाता है?",
+        "stem": "इनमें से कौन-सा मानव विकास सूचकांक के तीन आयामों में शामिल नहीं है?",
         "options": [
-          "स्वास्थ्य, शिक्षा और आय",
-          "वर्षा, उच्चावच और मिट्टी",
-          "निर्यात, आयात और शुल्क",
-          "जनसंख्या, क्षेत्रफल और घनत्व"
+          "सैन्य शक्ति",
+          "स्वास्थ्य",
+          "शिक्षा",
+          "जीवन स्तर"
         ],
-        "explanation": "मानव विकास सूचकांक तीन व्यापक आयामों को जोड़ता है—स्वास्थ्य, ज्ञान और जीवन स्तर। इन्हें जीवन प्रत्याशा, शिक्षा संबंधी संकेतकों और प्रति व्यक्ति आय से मापा जाता है। इसलिए यह केवल आय से अधिक व्यापक माप है।"
+        "explanation": "यह सूचकांक लंबा और स्वस्थ जीवन, ज्ञान और अच्छा जीवन स्तर मिलाकर बनता है।"
       },
       "pa": {
-        "stem": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕਾਂਕ ਵਿੱਚ ਕਿਹੜੇ ਤਿੰਨ ਪੱਖ ਜੋੜੇ ਜਾਂਦੇ ਹਨ?",
+        "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕ ਅੰਕ ਦੇ ਤਿੰਨ ਪੱਖਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹੈ?",
         "options": [
-          "ਸਿਹਤ, ਸਿੱਖਿਆ ਅਤੇ ਆਮਦਨ",
-          "ਮੀਂਹ, ਧਰਾਤਲ ਅਤੇ ਮਿੱਟੀ",
-          "ਨਿਰਯਾਤ, ਆਯਾਤ ਅਤੇ ਕਰ",
-          "ਆਬਾਦੀ, ਖੇਤਰਫਲ ਅਤੇ ਘਣਤਾ"
+          "ਫ਼ੌਜੀ ਤਾਕਤ",
+          "ਸਿਹਤ",
+          "ਸਿੱਖਿਆ",
+          "ਜੀਵਨ ਪੱਧਰ"
         ],
-        "explanation": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕਾਂਕ ਤਿੰਨ ਵਿਆਪਕ ਪੱਖਾਂ ਨੂੰ ਜੋੜਦਾ ਹੈ—ਸਿਹਤ, ਗਿਆਨ ਅਤੇ ਜੀਵਨ ਪੱਧਰ। ਇਨ੍ਹਾਂ ਨੂੰ ਜੀਵਨ ਉਮੀਦ, ਸਿੱਖਿਆ ਸੰਕੇਤਕਾਂ ਅਤੇ ਪ੍ਰਤੀ ਵਿਅਕਤੀ ਆਮਦਨ ਨਾਲ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ। ਇਸ ਲਈ ਇਹ ਸਿਰਫ਼ ਆਮਦਨ ਨਾਲੋਂ ਵੱਡਾ ਮਾਪ ਹੈ।"
+        "explanation": "ਇਹ ਅੰਕ ਲੰਮੀ ਤੇ ਤੰਦਰੁਸਤ ਜ਼ਿੰਦਗੀ, ਗਿਆਨ ਅਤੇ ਚੰਗੇ ਜੀਵਨ ਪੱਧਰ ਨੂੰ ਮਿਲਾ ਕੇ ਬਣਦਾ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -45,7 +45,7 @@
   {
     "id": "WGE-001-CP041-Q002",
     "cpId": "WGE-001-CP041",
-    "objective": "hdi-average-limit",
+    "objective": "hdi-founder",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-HDI-UNDP"
@@ -53,34 +53,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Two countries have the same average HDI. What important difference could this average hide?",
+        "stem": "Which economist from Pakistan developed the Human Development Index?",
         "options": [
-          "Their coastlines have the same length",
-          "They use identical map projections",
-          "Development outcomes may be distributed unequally within each country",
-          "Their populations must be equal"
+          "Muhammad Yunus",
+          "Abdus Salam",
+          "Mahbub ul Haq",
+          "Raghuram Rajan"
         ],
-        "explanation": "HDI is a national average, so two countries can have the same value while their internal conditions differ greatly. Regional, income or social-group inequalities may be hidden by the average. The same HDI therefore does not mean development is equally distributed."
+        "explanation": "He worked with Amartya Sen. The index was first published in 1990."
       },
       "hi": {
-        "stem": "दो देशों का औसत मानव विकास सूचकांक समान है। यह औसत किस अंतर को छिपा सकता है?",
+        "stem": "पाकिस्तान के किस अर्थशास्त्री ने मानव विकास सूचकांक विकसित किया?",
         "options": [
-          "उनके तटों की लंबाई समान है",
-          "वे एक जैसे मानचित्र प्रक्षेप उपयोग करते हैं",
-          "हर देश के भीतर विकास के लाभ असमान बँटे हो सकते हैं",
-          "उनकी जनसंख्या अवश्य समान है"
+          "मुहम्मद यूनुस",
+          "अब्दुस सलाम",
+          "महबूब उल हक़",
+          "रघुराम राजन"
         ],
-        "explanation": "मानव विकास सूचकांक एक राष्ट्रीय औसत है, इसलिए दो देशों का मान समान होने पर भी उनकी आंतरिक स्थितियाँ बहुत अलग हो सकती हैं। क्षेत्रीय, आय या सामाजिक समूहों की असमानताएँ औसत में छिप सकती हैं। इसलिए समान मानव विकास सूचकांक का अर्थ विकास का समान वितरण नहीं है।"
+        "explanation": "उन्होंने अमर्त्य सेन के साथ काम किया। सूचकांक पहली बार 1990 में प्रकाशित हुआ।"
       },
       "pa": {
-        "stem": "ਦੋ ਦੇਸ਼ਾਂ ਦਾ ਔਸਤ ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕਾਂਕ ਇੱਕੋ ਹੈ। ਇਹ ਔਸਤ ਕਿਹੜਾ ਫ਼ਰਕ ਲੁਕਾ ਸਕਦਾ ਹੈ?",
+        "stem": "ਪਾਕਿਸਤਾਨ ਦੇ ਕਿਹੜੇ ਅਰਥ-ਸ਼ਾਸਤਰੀ ਨੇ ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕ ਅੰਕ ਤਿਆਰ ਕੀਤਾ?",
         "options": [
-          "ਉਨ੍ਹਾਂ ਦੇ ਤਟਾਂ ਦੀ ਲੰਬਾਈ ਇੱਕੋ ਹੈ",
-          "ਉਹ ਇੱਕੋ ਜਿਹੇ ਨਕਸ਼ਾ-ਪ੍ਰਕਸ਼ੇਪ ਵਰਤਦੇ ਹਨ",
-          "ਹਰ ਦੇਸ਼ ਅੰਦਰ ਵਿਕਾਸ ਦੇ ਲਾਭ ਅਸਮਾਨ ਵੰਡੇ ਹੋ ਸਕਦੇ ਹਨ",
-          "ਉਨ੍ਹਾਂ ਦੀ ਆਬਾਦੀ ਲਾਜ਼ਮੀ ਬਰਾਬਰ ਹੈ"
+          "ਮੁਹੰਮਦ ਯੂਨਸ",
+          "ਅਬਦੁਸ ਸਲਾਮ",
+          "ਮਹਿਬੂਬ ਉਲ ਹੱਕ",
+          "ਰਘੂਰਾਮ ਰਾਜਨ"
         ],
-        "explanation": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕਾਂਕ ਇੱਕ ਰਾਸ਼ਟਰੀ ਔਸਤ ਹੈ, ਇਸ ਲਈ ਦੋ ਦੇਸ਼ਾਂ ਦਾ ਮੁੱਲ ਇੱਕੋ ਹੋ ਸਕਦਾ ਹੈ ਪਰ ਅੰਦਰੂਨੀ ਹਾਲਾਤ ਕਾਫ਼ੀ ਵੱਖ ਹੋ ਸਕਦੇ ਹਨ। ਖੇਤਰੀ, ਆਮਦਨੀ ਜਾਂ ਸਮਾਜਕ ਸਮੂਹਾਂ ਦੀਆਂ ਅਸਮਾਨਤਾਵਾਂ ਔਸਤ ਵਿੱਚ ਲੁਕ ਸਕਦੀਆਂ ਹਨ। ਇਸ ਲਈ ਇੱਕੋ ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕਾਂਕ ਦਾ ਅਰਥ ਵਿਕਾਸ ਦਾ ਇੱਕੋ ਜਿਹਾ ਵੰਡ ਹੋਣਾ ਨਹੀਂ ਹੈ।"
+        "explanation": "ਉਹਨਾਂ ਨੇ ਅਮਰਤਿਆ ਸੇਨ ਨਾਲ ਮਿਲ ਕੇ ਕੰਮ ਕੀਤਾ। ਇਹ ਅੰਕ ਪਹਿਲੀ ਵਾਰ 1990 ਵਿੱਚ ਛਪਿਆ।"
       }
     },
     "authoringReviewApproved": true
@@ -88,7 +88,7 @@
   {
     "id": "WGE-001-CP041-Q003",
     "cpId": "WGE-001-CP041",
-    "objective": "primary-sector-resource",
+    "objective": "hdr-publisher",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-HDI-UNDP"
@@ -96,76 +96,76 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which activity belongs most directly to the primary economic sector?",
+        "stem": "Which organisation publishes the Human Development Report?",
         "options": [
-          "Harvesting fish from the sea",
-          "Assembling buses in a factory",
-          "Teaching in a school",
-          "Designing computer software"
+          "UNDP",
+          "UNICEF",
+          "WHO",
+          "World Bank"
         ],
-        "explanation": "Primary activities obtain raw materials directly from nature, including fishing, farming and mining."
+        "explanation": "UNDP stands for United Nations Development Programme. Its headquarters is in New York."
       },
       "hi": {
-        "stem": "कौन-सी गतिविधि सीधे प्राथमिक आर्थिक क्षेत्र में आती है?",
+        "stem": "मानव विकास रिपोर्ट कौन-सा संगठन प्रकाशित करता है?",
         "options": [
-          "समुद्र से मछली पकड़ना",
-          "कारखाने में बसें जोड़ना",
-          "विद्यालय में पढ़ाना",
-          "कंप्यूटर सॉफ्टवेयर बनाना"
+          "यूएनडीपी",
+          "यूनिसेफ़",
+          "डब्ल्यूएचओ",
+          "विश्व बैंक"
         ],
-        "explanation": "प्राथमिक गतिविधियाँ मछली पकड़ने, खेती और खनन सहित प्रकृति से सीधे कच्चा माल प्राप्त करती हैं।"
+        "explanation": "यूएनडीपी यानी संयुक्त राष्ट्र विकास कार्यक्रम। इसका मुख्यालय न्यूयॉर्क में है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਗਤੀਵਿਧੀ ਸਿੱਧੇ ਮੁੱਢਲੇ ਆਰਥਿਕ ਖੇਤਰ ਵਿੱਚ ਆਉਂਦੀ ਹੈ?",
+        "stem": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਰਿਪੋਰਟ ਕਿਹੜਾ ਸੰਗਠਨ ਛਾਪਦਾ ਹੈ?",
         "options": [
-          "ਸਮੁੰਦਰ ਤੋਂ ਮੱਛੀ ਫੜਨਾ",
-          "ਕਾਰਖ਼ਾਨੇ ਵਿੱਚ ਬੱਸਾਂ ਜੋੜਨਾ",
-          "ਸਕੂਲ ਵਿੱਚ ਪੜ੍ਹਾਉਣਾ",
-          "ਕੰਪਿਊਟਰ ਸਾਫਟਵੇਅਰ ਬਣਾਉਣਾ"
+          "ਯੂ.ਐੱਨ.ਡੀ.ਪੀ.",
+          "ਯੂਨੀਸੈੱਫ਼",
+          "ਡਬਲਿਊ.ਐੱਚ.ਓ.",
+          "ਵਿਸ਼ਵ ਬੈਂਕ"
         ],
-        "explanation": "ਮੁੱਢਲੀਆਂ ਗਤੀਵਿਧੀਆਂ ਮੱਛੀ-ਪਕੜ, ਖੇਤੀ ਅਤੇ ਖਾਣੀ ਸਮੇਤ ਕੁਦਰਤ ਤੋਂ ਸਿੱਧਾ ਕੱਚਾ ਮਾਲ ਲੈਂਦੀਆਂ ਹਨ।"
+        "explanation": "ਯੂ.ਐੱਨ.ਡੀ.ਪੀ. ਯਾਨੀ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਵਿਕਾਸ ਪ੍ਰੋਗਰਾਮ। ਇਸ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਨਿਊਯਾਰਕ ਵਿੱਚ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP041-Q004",
     "cpId": "WGE-001-CP041",
-    "objective": "secondary-sector-processing",
+    "objective": "hdi-top-2026",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-HUMGEO-NCERT-SYLLABUS"
+      "UNDP-HDR-2026"
     ],
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "A factory turns iron ore into steel. Which economic sector performs this transformation?",
+        "stem": "Which country is first in the HDI ranking of the Human Development Report 2026?",
         "options": [
-          "Primary",
-          "Tertiary",
-          "Quaternary",
-          "Secondary"
+          "Norway",
+          "Japan",
+          "United States",
+          "Iceland"
         ],
-        "explanation": "Iron ore is a raw material, while steel is a manufactured product. Converting the ore into steel is processing and manufacturing, which belongs to the secondary sector. Primary activities extract resources; secondary activities transform them."
+        "explanation": "Its HDI is 0.975. Norway is second and Switzerland is third."
       },
       "hi": {
-        "stem": "कारखाना लौह-अयस्क को इस्पात में बदलता है। यह काम कौन-सा आर्थिक क्षेत्र करता है?",
+        "stem": "मानव विकास रिपोर्ट 2026 की सूचकांक सूची में कौन-सा देश प्रथम है?",
         "options": [
-          "प्राथमिक",
-          "तृतीयक",
-          "चतुर्थक",
-          "द्वितीयक"
+          "नॉर्वे",
+          "जापान",
+          "संयुक्त राज्य अमेरिका",
+          "आइसलैंड"
         ],
-        "explanation": "लौह अयस्क कच्चा माल है, जबकि इस्पात निर्मित उत्पाद है। अयस्क को इस्पात में बदलना प्रसंस्करण और विनिर्माण है, जो द्वितीयक क्षेत्र में आता है। प्राथमिक क्षेत्र संसाधन निकालता है, जबकि द्वितीयक क्षेत्र उन्हें रूपांतरित करता है।"
+        "explanation": "इसका सूचकांक 0.975 है। दूसरे स्थान पर नॉर्वे और तीसरे पर स्विट्ज़रलैंड है।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਕਾਰਖਾਨਾ ਲੋਹੇ ਦੀ ਕੱਚੀ ਧਾਤ ਨੂੰ ਇਸਪਾਤ ਵਿੱਚ ਬਦਲਦਾ ਹੈ। ਇਹ ਕੰਮ ਕਿਹੜਾ ਆਰਥਿਕ ਖੇਤਰ ਕਰਦਾ ਹੈ?",
+        "stem": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਰਿਪੋਰਟ 2026 ਦੀ ਸੂਚੀ ਵਿੱਚ ਕਿਹੜਾ ਦੇਸ਼ ਪਹਿਲੇ ਨੰਬਰ ਉੱਤੇ ਹੈ?",
         "options": [
-          "ਮੁੱਢਲਾ",
-          "ਤੀਜਾ",
-          "ਚੌਥਾ",
-          "ਦੂਜਾ"
+          "ਨਾਰਵੇ",
+          "ਜਪਾਨ",
+          "ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ",
+          "ਆਈਸਲੈਂਡ"
         ],
-        "explanation": "ਲੋਹ ਅਯਸਕ ਕੱਚਾ ਮਾਲ ਹੈ, ਜਦਕਿ ਸਟੀਲ ਬਣਿਆ ਹੋਇਆ ਉਤਪਾਦ ਹੈ। ਅਯਸਕ ਨੂੰ ਸਟੀਲ ਵਿੱਚ ਬਦਲਣਾ ਪ੍ਰੋਸੈਸਿੰਗ ਅਤੇ ਨਿਰਮਾਣ ਹੈ, ਜੋ ਦੂਜੇ ਖੇਤਰ ਵਿੱਚ ਆਉਂਦਾ ਹੈ। ਪ੍ਰਾਇਮਰੀ ਖੇਤਰ ਸਰੋਤ ਕੱਢਦਾ ਹੈ, ਜਦਕਿ ਸੈਕੰਡਰੀ ਖੇਤਰ ਉਨ੍ਹਾਂ ਨੂੰ ਬਦਲਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਦਾ ਅੰਕ 0.975 ਹੈ। ਦੂਜੇ ਨੰਬਰ ਉੱਤੇ ਨਾਰਵੇ ਅਤੇ ਤੀਜੇ ਉੱਤੇ ਸਵਿਟਜ਼ਰਲੈਂਡ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -173,7 +173,7 @@
   {
     "id": "WGE-001-CP041-Q005",
     "cpId": "WGE-001-CP041",
-    "objective": "tertiary-logistics-service",
+    "objective": "bilateral-trade",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-HUMGEO-NCERT-SYLLABUS",
@@ -182,34 +182,34 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which activity is a tertiary service rather than the production of a physical good?",
+        "stem": "Trade between two countries is called:",
         "options": [
-          "Growing wheat",
-          "Operating a freight warehouse",
-          "Smelting copper ore",
-          "Quarrying stone"
+          "Retail trade",
+          "Bilateral trade",
+          "Internal trade",
+          "Multilateral trade"
         ],
-        "explanation": "Warehousing and logistics help move, store and distribute goods, but they do not themselves manufacture the goods. These are service activities, so they belong to the tertiary sector. The tertiary sector supports both producers and consumers."
+        "explanation": "Trade among many countries is called multilateral trade."
       },
       "hi": {
-        "stem": "कौन-सी गतिविधि भौतिक वस्तु बनाने के बजाय तृतीयक सेवा देती है?",
+        "stem": "दो देशों के बीच के व्यापार को क्या कहते हैं?",
         "options": [
-          "गेहूँ उगाना",
-          "माल-भंडार चलाना",
-          "ताँबे का अयस्क गलाना",
-          "पत्थर की खदान चलाना"
+          "खुदरा व्यापार",
+          "द्विपक्षीय व्यापार",
+          "आंतरिक व्यापार",
+          "बहुपक्षीय व्यापार"
         ],
-        "explanation": "भंडारण और लॉजिस्टिक्स वस्तुओं को रखने, पहुँचाने और वितरित करने में सहायता करते हैं, पर वे स्वयं वस्तुओं का निर्माण नहीं करते। इसलिए ये सेवा गतिविधियाँ हैं और तृतीयक क्षेत्र में आती हैं। तृतीयक क्षेत्र उत्पादकों और उपभोक्ताओं दोनों को सेवाएँ देता है।"
+        "explanation": "अनेक देशों के बीच के व्यापार को बहुपक्षीय व्यापार कहते हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਗਤੀਵਿਧੀ ਭੌਤਿਕ ਵਸਤੂ ਬਣਾਉਣ ਦੀ ਥਾਂ ਤੀਜੇ ਖੇਤਰ ਦੀ ਸੇਵਾ ਦਿੰਦੀ ਹੈ?",
+        "stem": "ਦੋ ਦੇਸ਼ਾਂ ਵਿਚਲੇ ਵਪਾਰ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਕਣਕ ਉਗਾਉਣਾ",
-          "ਮਾਲ-ਗੋਦਾਮ ਚਲਾਉਣਾ",
-          "ਤਾਂਬੇ ਦਾ ਅਯਸ ਪਿਘਲਾਉਣਾ",
-          "ਪੱਥਰ ਦੀ ਖਾਣ ਚਲਾਉਣਾ"
+          "ਪ੍ਰਚੂਨ ਵਪਾਰ",
+          "ਦੁਵੱਲਾ ਵਪਾਰ",
+          "ਅੰਦਰੂਨੀ ਵਪਾਰ",
+          "ਬਹੁ-ਪੱਖੀ ਵਪਾਰ"
         ],
-        "explanation": "ਗੋਦਾਮਬੰਦੀ ਅਤੇ ਲਾਜਿਸਟਿਕਸ ਮਾਲ ਨੂੰ ਸੰਭਾਲਣ, ਪਹੁੰਚਾਉਣ ਅਤੇ ਵੰਡਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ, ਪਰ ਆਪਣੇ ਆਪ ਮਾਲ ਨਹੀਂ ਬਣਾਉਂਦੇ। ਇਸ ਲਈ ਇਹ ਸੇਵਾ ਗਤੀਵਿਧੀਆਂ ਹਨ ਅਤੇ ਤੀਜੇ ਖੇਤਰ ਵਿੱਚ ਆਉਂਦੀਆਂ ਹਨ। ਤੀਜਾ ਖੇਤਰ ਉਤਪਾਦਕਾਂ ਅਤੇ ਖਪਤਕਾਰਾਂ ਦੋਵਾਂ ਨੂੰ ਸੇਵਾਵਾਂ ਦਿੰਦਾ ਹੈ।"
+        "explanation": "ਬਹੁਤ ਸਾਰੇ ਦੇਸ਼ਾਂ ਵਿਚਲੇ ਵਪਾਰ ਨੂੰ ਬਹੁ-ਪੱਖੀ ਵਪਾਰ ਕਹਿੰਦੇ ਹਨ।"
       }
     },
     "authoringReviewApproved": true
@@ -217,7 +217,7 @@
   {
     "id": "WGE-001-CP041-Q006",
     "cpId": "WGE-001-CP041",
-    "objective": "quaternary-research",
+    "objective": "wto-headquarters",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-HUMGEO-NCERT-SYLLABUS"
@@ -225,34 +225,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which activity is a clear example of quaternary work?",
+        "stem": "The headquarters of the World Trade Organization (WTO) is in which city?",
         "options": [
-          "Developing a crop variety through research",
-          "Harvesting timber",
-          "Building a road",
-          "Selling vegetables"
+          "Geneva",
+          "New York",
+          "Paris",
+          "Rome"
         ],
-        "explanation": "Quaternary activities are based mainly on knowledge and information rather than routine production. Research, data analysis and specialised information services are typical examples. That is why research work fits the quaternary sector."
+        "explanation": "It was set up in 1995 in place of GATT."
       },
       "hi": {
-        "stem": "कौन-सी गतिविधि चतुर्थक कार्य का स्पष्ट उदाहरण है?",
+        "stem": "विश्व व्यापार संगठन का मुख्यालय किस शहर में है?",
         "options": [
-          "अनुसंधान से फसल की नई किस्म विकसित करना",
-          "लकड़ी काटना",
-          "सड़क बनाना",
-          "सब्ज़ियाँ बेचना"
+          "जिनेवा",
+          "न्यूयॉर्क",
+          "पेरिस",
+          "रोम"
         ],
-        "explanation": "चतुर्थक गतिविधियाँ मुख्यतः ज्ञान और सूचना पर आधारित होती हैं, न कि सामान्य उत्पादन पर। अनुसंधान, आँकड़ा विश्लेषण और विशेष सूचना सेवाएँ इसके सामान्य उदाहरण हैं। इसलिए शोध कार्य चतुर्थक क्षेत्र में आता है।"
+        "explanation": "यह 1995 में गैट के स्थान पर बना।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਗਤੀਵਿਧੀ ਚੌਥੇ ਖੇਤਰ ਦੇ ਕੰਮ ਦੀ ਸਪਸ਼ਟ ਮਿਸਾਲ ਹੈ?",
+        "stem": "ਵਿਸ਼ਵ ਵਪਾਰ ਸੰਗਠਨ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਖੋਜ ਰਾਹੀਂ ਫ਼ਸਲ ਦੀ ਨਵੀਂ ਕਿਸਮ ਤਿਆਰ ਕਰਨਾ",
-          "ਲੱਕੜ ਕੱਟਣਾ",
-          "ਸੜਕ ਬਣਾਉਣਾ",
-          "ਸਬਜ਼ੀਆਂ ਵੇਚਣਾ"
+          "ਜਨੇਵਾ",
+          "ਨਿਊਯਾਰਕ",
+          "ਪੈਰਿਸ",
+          "ਰੋਮ"
         ],
-        "explanation": "ਚੌਥੇ ਖੇਤਰ ਦੀਆਂ ਗਤੀਵਿਧੀਆਂ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਗਿਆਨ ਅਤੇ ਜਾਣਕਾਰੀ ਉੱਤੇ ਆਧਾਰਿਤ ਹੁੰਦੀਆਂ ਹਨ, ਨਾ ਕਿ ਆਮ ਉਤਪਾਦਨ ਉੱਤੇ। ਖੋਜ, ਡਾਟਾ ਵਿਸ਼ਲੇਸ਼ਣ ਅਤੇ ਵਿਸ਼ੇਸ਼ ਜਾਣਕਾਰੀ ਸੇਵਾਵਾਂ ਇਸ ਦੇ ਆਮ ਉਦਾਹਰਨ ਹਨ। ਇਸ ਲਈ ਖੋਜ ਕੰਮ ਚੌਥੇ ਖੇਤਰ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
+        "explanation": "ਇਹ 1995 ਵਿੱਚ ਗੈਟ ਦੀ ਥਾਂ ਬਣਿਆ।"
       }
     },
     "authoringReviewApproved": true
@@ -260,7 +260,7 @@
   {
     "id": "WGE-001-CP041-Q007",
     "cpId": "WGE-001-CP041",
-    "objective": "sector-interdependence",
+    "objective": "quinary-activity",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-HUMGEO-NCERT-SYLLABUS",
@@ -269,34 +269,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "A bread chain links wheat farms, mills, bakeries and shops. What does this show?",
+        "stem": "Top decision-makers, such as senior government officers and company heads, do which type of activity?",
         "options": [
-          "Economic sectors operate independently",
-          "Only farming creates value",
-          "Different economic sectors depend on one another",
-          "Trade begins only at retail"
+          "Primary",
+          "Secondary",
+          "Quinary",
+          "Tertiary"
         ],
-        "explanation": "The chain contains activities from several sectors. Farming supplies the primary product, mills and bakeries process it in the secondary sector, and shops distribute it through the tertiary sector. It shows how economic sectors depend on one another."
+        "explanation": "They are often called gold-collar workers."
       },
       "hi": {
-        "stem": "रोटी की आपूर्ति-श्रृंखला खेतों, मिलों, बेकरी और दुकानों को जोड़ती है। यह क्या दर्शाती है?",
+        "stem": "वरिष्ठ सरकारी अधिकारी और कंपनी प्रमुख जैसे शीर्ष निर्णय लेने वाले किस प्रकार की क्रिया करते हैं?",
         "options": [
-          "आर्थिक क्षेत्र स्वतंत्र चलते हैं",
-          "मूल्य केवल खेती बनाती है",
-          "अलग-अलग आर्थिक क्षेत्र एक-दूसरे पर निर्भर होते हैं",
-          "व्यापार केवल खुदरा बिक्री से शुरू होता है"
+          "प्राथमिक",
+          "द्वितीयक",
+          "पंचम",
+          "तृतीयक"
         ],
-        "explanation": "इस शृंखला में कई आर्थिक क्षेत्रों की गतिविधियाँ जुड़ी हैं। खेती प्राथमिक उत्पाद देती है, मिलें और बेकरी द्वितीयक क्षेत्र में उसका प्रसंस्करण करती हैं, और दुकानें तृतीयक क्षेत्र के माध्यम से उसे बेचती हैं। इससे आर्थिक क्षेत्रों की परस्पर निर्भरता स्पष्ट होती है।"
+        "explanation": "इन्हें प्रायः 'गोल्ड कॉलर' कर्मी कहते हैं।"
       },
       "pa": {
-        "stem": "ਰੋਟੀ ਦੀ ਲੜੀ ਖੇਤਾਂ, ਮਿੱਲਾਂ, ਬੇਕਰੀਆਂ ਅਤੇ ਦੁਕਾਨਾਂ ਨੂੰ ਜੋੜਦੀ ਹੈ। ਇਹ ਕੀ ਦਰਸਾਉਂਦੀ ਹੈ?",
+        "stem": "ਵੱਡੇ ਸਰਕਾਰੀ ਅਫ਼ਸਰ ਅਤੇ ਕੰਪਨੀਆਂ ਦੇ ਮੁਖੀ ਵਰਗੇ ਸਿਖਰਲੇ ਫ਼ੈਸਲੇ ਲੈਣ ਵਾਲੇ ਲੋਕ ਕਿਹੜੀ ਕਿਰਿਆ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
         "options": [
-          "ਆਰਥਿਕ ਖੇਤਰ ਅਲੱਗ ਚੱਲਦੇ ਹਨ",
-          "ਮੁੱਲ ਸਿਰਫ਼ ਖੇਤੀ ਬਣਾਉਂਦੀ ਹੈ",
-          "ਵੱਖਰੇ ਆਰਥਿਕ ਖੇਤਰ ਇੱਕ-ਦੂਜੇ ਉੱਤੇ ਨਿਰਭਰ ਹਨ",
-          "ਵਪਾਰ ਸਿਰਫ਼ ਖੁਦਰਾ ਵਿਕਰੀ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ"
+          "ਮੁੱਢਲੀ",
+          "ਦੂਜੇ ਦਰਜੇ ਦੀ",
+          "ਪੰਜਵੇਂ ਦਰਜੇ ਦੀ",
+          "ਤੀਜੇ ਦਰਜੇ ਦੀ"
         ],
-        "explanation": "ਇਸ ਲੜੀ ਵਿੱਚ ਕਈ ਆਰਥਿਕ ਖੇਤਰਾਂ ਦੀਆਂ ਗਤੀਵਿਧੀਆਂ ਜੁੜੀਆਂ ਹਨ। ਖੇਤੀ ਪ੍ਰਾਇਮਰੀ ਉਤਪਾਦ ਦਿੰਦੀ ਹੈ, ਮਿਲਾਂ ਅਤੇ ਬੇਕਰੀਆਂ ਸੈਕੰਡਰੀ ਖੇਤਰ ਵਿੱਚ ਉਸ ਦੀ ਪ੍ਰੋਸੈਸਿੰਗ ਕਰਦੀਆਂ ਹਨ ਅਤੇ ਦੁਕਾਨਾਂ ਤੀਜੇ ਖੇਤਰ ਰਾਹੀਂ ਉਸ ਨੂੰ ਵੇਚਦੀਆਂ ਹਨ। ਇਸ ਨਾਲ ਆਰਥਿਕ ਖੇਤਰਾਂ ਦੀ ਆਪਸੀ ਨਿਰਭਰਤਾ ਦਿਖਦੀ ਹੈ।"
+        "explanation": "ਇਹਨਾਂ ਨੂੰ ਅਕਸਰ 'ਗੋਲਡ ਕਾਲਰ' ਕਾਮੇ ਕਹਿੰਦੇ ਹਨ।"
       }
     },
     "authoringReviewApproved": true
@@ -304,92 +304,91 @@
   {
     "id": "WGE-001-CP041-Q008",
     "cpId": "WGE-001-CP041",
-    "objective": "global-value-chain",
+    "objective": "india-hdi-rank-2026",
     "difficulty": "Hard",
     "sourceIds": [
-      "WGE-HUMGEO-NCERT-SYLLABUS",
-      "WGE-IND-WB-GVC"
+      "UN-INDIA-HDR-2026"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "A device is designed in one country, uses parts from several countries and is assembled elsewhere. This is:",
+        "stem": "What is India's HDI rank among 193 countries in the Human Development Report 2026?",
         "options": [
-          "A closed local economy",
-          "A geographically divided global value chain",
-          "A subsistence system",
-          "Single-site production"
+          "102nd",
+          "127th",
+          "115th",
+          "142nd"
         ],
-        "explanation": "Trade and investment connect different locations that perform stages of one product's production."
+        "explanation": "Its HDI value is 0.700."
       },
       "hi": {
-        "stem": "एक उपकरण का डिज़ाइन एक देश में, पुर्ज़े कई देशों से और संयोजन कहीं और होता है। यह क्या है?",
+        "stem": "मानव विकास रिपोर्ट 2026 में 193 देशों में भारत का सूचकांक स्थान कौन-सा है?",
         "options": [
-          "बंद स्थानीय अर्थव्यवस्था",
-          "भौगोलिक रूप से विभाजित वैश्विक मूल्य-श्रृंखला",
-          "निर्वाह प्रणाली",
-          "एक स्थान पर उत्पादन"
+          "102वाँ",
+          "127वाँ",
+          "115वाँ",
+          "142वाँ"
         ],
-        "explanation": "व्यापार और निवेश किसी वस्तु के अलग-अलग उत्पादन चरण करने वाले स्थानों को जोड़ते हैं।"
+        "explanation": "इसका मान 0.700 है।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਯੰਤਰ ਦਾ ਡਿਜ਼ਾਇਨ ਇੱਕ ਦੇਸ਼ ਵਿੱਚ, ਪੁਰਜ਼ੇ ਕਈ ਦੇਸ਼ਾਂ ਤੋਂ ਅਤੇ ਜੋੜਾਈ ਕਿਸੇ ਹੋਰ ਥਾਂ ਹੁੰਦੀ ਹੈ। ਇਹ ਕੀ ਹੈ?",
+        "stem": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਰਿਪੋਰਟ 2026 ਵਿੱਚ 193 ਦੇਸ਼ਾਂ ਵਿੱਚੋਂ ਭਾਰਤ ਦਾ ਦਰਜਾ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਬੰਦ ਸਥਾਨਕ ਅਰਥਵਿਵਸਥਾ",
-          "ਕਈ ਦੇਸ਼ਾਂ ਵਿੱਚ ਫੈਲੀ ਵਿਸ਼ਵ ਮੁੱਲ-ਲੜੀ",
-          "ਗੁਜ਼ਾਰਾ ਪ੍ਰਣਾਲੀ",
-          "ਇੱਕ ਥਾਂ ਉੱਤੇ ਉਤਪਾਦਨ"
+          "102ਵਾਂ",
+          "127ਵਾਂ",
+          "115ਵਾਂ",
+          "142ਵਾਂ"
         ],
-        "explanation": "ਵਪਾਰ ਅਤੇ ਨਿਵੇਸ਼ ਇੱਕ ਵਸਤੂ ਦੇ ਵੱਖਰੇ ਉਤਪਾਦਨ ਪੜਾਅ ਕਰਨ ਵਾਲੀਆਂ ਥਾਵਾਂ ਨੂੰ ਜੋੜਦੇ ਹਨ।"
+        "explanation": "ਇਸ ਦਾ ਅੰਕ 0.700 ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP041-Q009",
     "cpId": "WGE-001-CP041",
-    "objective": "export-specialisation-risk",
+    "objective": "india-hdi-category",
     "difficulty": "Hard",
     "sourceIds": [
-      "WGE-IND-WB-GVC"
+      "UN-INDIA-HDR-2026"
     ],
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "A region relies on one export crop. A global price fall sharply reduces its income. Which risk is clearest?",
+        "stem": "India entered which HDI group for the first time in the Human Development Report 2026?",
         "options": [
-          "Guaranteed rise in rainfall",
-          "Decline in population density",
-          "Complete insulation from world markets",
-          "Vulnerability from narrow specialisation"
+          "Very high",
+          "Medium",
+          "Low",
+          "High"
         ],
-        "explanation": "Specialisation can support trade, but dependence on one export increases exposure to price shocks."
+        "explanation": "The high group begins at 0.700. India was earlier in the medium group."
       },
       "hi": {
-        "stem": "एक क्षेत्र एक निर्यात फसल पर निर्भर है। विश्व बाज़ार में कीमत गिरने से आय घटती है। कौन-सा जोखिम स्पष्ट है?",
+        "stem": "मानव विकास रिपोर्ट 2026 में भारत पहली बार किस सूचकांक वर्ग में आया?",
         "options": [
-          "वर्षा में निश्चित वृद्धि",
-          "जनसंख्या घनत्व में गिरावट",
-          "विश्व बाज़ार से पूर्ण अलगाव",
-          "सीमित विशेषज्ञता से पैदा संवेदनशीलता"
+          "अति उच्च",
+          "मध्यम",
+          "निम्न",
+          "उच्च"
         ],
-        "explanation": "विशेषज्ञता व्यापार को सहारा दे सकती है, पर एक निर्यात पर निर्भरता कीमतों के झटकों का जोखिम बढ़ाती है।"
+        "explanation": "उच्च वर्ग 0.700 से शुरू होता है। भारत पहले मध्यम वर्ग में था।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਖੇਤਰ ਇੱਕ ਨਿਰਯਾਤ ਫ਼ਸਲ ਉੱਤੇ ਨਿਰਭਰ ਹੈ। ਵਿਸ਼ਵ ਕੀਮਤ ਡਿੱਗਣ ਨਾਲ ਆਮਦਨ ਘਟਦੀ ਹੈ। ਕਿਹੜਾ ਜੋਖਮ ਸਪਸ਼ਟ ਹੈ?",
+        "stem": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਰਿਪੋਰਟ 2026 ਵਿੱਚ ਭਾਰਤ ਪਹਿਲੀ ਵਾਰ ਕਿਹੜੇ ਵਰਗ ਵਿੱਚ ਆਇਆ?",
         "options": [
-          "ਮੀਂਹ ਵਿੱਚ ਪੱਕਾ ਵਾਧਾ",
-          "ਆਬਾਦੀ ਘਣਤਾ ਵਿੱਚ ਕਮੀ",
-          "ਵਿਸ਼ਵ ਬਾਜ਼ਾਰ ਤੋਂ ਪੂਰੀ ਵੱਖਰਤਾ",
-          "ਕੀਮਤਾਂ ਦੇ ਝਟਕਿਆਂ ਪ੍ਰਤੀ ਸੰਵੇਦਨਸ਼ੀਲਤਾ"
+          "ਬਹੁਤ ਉੱਚਾ",
+          "ਦਰਮਿਆਨਾ",
+          "ਨੀਵਾਂ",
+          "ਉੱਚਾ"
         ],
-        "explanation": "ਵਿਸ਼ੇਸ਼ਤਾ ਵਪਾਰ ਨੂੰ ਸਹਾਰਾ ਦੇ ਸਕਦੀ ਹੈ, ਪਰ ਇੱਕ ਨਿਰਯਾਤ ਉੱਤੇ ਨਿਰਭਰਤਾ ਕੀਮਤੀ ਝਟਕਿਆਂ ਦਾ ਜੋਖਮ ਵਧਾਉਂਦੀ ਹੈ।"
+        "explanation": "ਉੱਚਾ ਵਰਗ 0.700 ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। ਭਾਰਤ ਪਹਿਲਾਂ ਦਰਮਿਆਨੇ ਵਰਗ ਵਿੱਚ ਸੀ।"
       }
     }
   },
   {
     "id": "WGE-001-CP041-Q010",
     "cpId": "WGE-001-CP041",
-    "objective": "goods-trade-deficit",
+    "objective": "trade-surplus",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-IND-WB-GVC"
@@ -397,84 +396,83 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A country's goods imports are worth more than its goods exports during a period. This indicates:",
+        "stem": "When a country's exports are worth more than its imports, it has a:",
         "options": [
-          "A merchandise trade deficit",
-          "A merchandise trade surplus",
-          "Balanced goods trade",
-          "A fall in land area"
+          "Trade surplus",
+          "Trade deficit",
+          "Budget deficit",
+          "Trade ban"
         ],
-        "explanation": "When goods imports exceed goods exports in value over the stated period, the merchandise balance is in deficit."
+        "explanation": "It is also called a favourable balance of trade."
       },
       "hi": {
-        "stem": "एक अवधि में देश के वस्तु-आयात का मूल्य वस्तु-निर्यात से अधिक है। यह क्या दर्शाता है?",
+        "stem": "जब किसी देश के निर्यात का मूल्य आयात से अधिक हो, तो उसे क्या कहते हैं?",
         "options": [
-          "वस्तु-व्यापार घाटा",
-          "वस्तु-व्यापार अधिशेष",
-          "संतुलित वस्तु-व्यापार",
-          "भूमि क्षेत्र में कमी"
+          "व्यापार अधिशेष",
+          "व्यापार घाटा",
+          "बजट घाटा",
+          "व्यापार प्रतिबंध"
         ],
-        "explanation": "दी गई अवधि में वस्तु-आयात का मूल्य निर्यात से अधिक हो तो वस्तु-व्यापार संतुलन घाटे में होता है।"
+        "explanation": "इसे अनुकूल व्यापार संतुलन भी कहते हैं।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਅਰਸੇ ਵਿੱਚ ਦੇਸ਼ ਦੀਆਂ ਵਸਤਾਂ ਦੇ ਆਯਾਤ ਦਾ ਮੁੱਲ ਨਿਰਯਾਤ ਤੋਂ ਵੱਧ ਹੈ। ਇਹ ਕੀ ਦਰਸਾਉਂਦਾ ਹੈ?",
+        "stem": "ਜਦੋਂ ਕਿਸੇ ਦੇਸ਼ ਦੀ ਬਰਾਮਦ ਦਾ ਮੁੱਲ ਦਰਾਮਦ ਤੋਂ ਵੱਧ ਹੋਵੇ, ਤਾਂ ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਵਸਤੂ-ਵਪਾਰ ਘਾਟਾ",
-          "ਵਸਤੂ-ਵਪਾਰ ਸਰਪਲੱਸ",
-          "ਸੰਤੁਲਿਤ ਵਸਤੂ-ਵਪਾਰ",
-          "ਧਰਤੀ ਖੇਤਰ ਵਿੱਚ ਕਮੀ"
+          "ਵਪਾਰਕ ਵਾਧਾ",
+          "ਵਪਾਰਕ ਘਾਟਾ",
+          "ਬਜਟ ਘਾਟਾ",
+          "ਵਪਾਰ ਉੱਤੇ ਰੋਕ"
         ],
-        "explanation": "ਦਿੱਤੇ ਅਰਸੇ ਵਿੱਚ ਵਸਤਾਂ ਦੇ ਆਯਾਤ ਦਾ ਮੁੱਲ ਨਿਰਯਾਤ ਤੋਂ ਵੱਧ ਹੋਵੇ ਤਾਂ ਵਸਤੂ-ਵਪਾਰ ਸੰਤੁਲਨ ਘਾਟੇ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਨੂੰ ਲਾਹੇਵੰਦਾ ਵਪਾਰ ਸੰਤੁਲਨ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP041-Q011",
     "cpId": "WGE-001-CP041",
-    "objective": "digital-access-divide",
+    "objective": "hdi-lowest-2026",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-HUMGEO-NCERT-SYLLABUS",
-      "WGE-TRN-UNCTAD"
+      "UNDP-HDR-2026"
     ],
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "A city has reliable broadband while nearby rural settlements have weak coverage and few affordable devices. This shows:",
+        "stem": "Which country is last in the HDI ranking of the Human Development Report 2026?",
         "options": [
-          "A uniform communications network",
-          "A decline in urban services",
-          "A spatial digital divide",
-          "A physical trade barrier"
+          "Bangladesh",
+          "Kenya",
+          "South Sudan",
+          "Nepal"
         ],
-        "explanation": "Access to coverage, devices and skills differs by place, creating a spatial digital divide."
+        "explanation": "Its HDI is 0.410. Years of war have damaged its schools and hospitals."
       },
       "hi": {
-        "stem": "नगर में अच्छा इंटरनेट है, जबकि पास की ग्रामीण बस्तियों में कमजोर संपर्क और कम वहनीय उपकरण हैं। यह क्या दिखाता है?",
+        "stem": "मानव विकास रिपोर्ट 2026 की सूचकांक सूची में कौन-सा देश अंतिम स्थान पर है?",
         "options": [
-          "समान संचार-जाल",
-          "शहरी सेवाओं में गिरावट",
-          "स्थानिक डिजिटल अंतर",
-          "भौतिक व्यापार बाधा"
+          "बांग्लादेश",
+          "केन्या",
+          "दक्षिण सूडान",
+          "नेपाल"
         ],
-        "explanation": "संपर्क, उपकरण और कौशल तक पहुँच स्थान के अनुसार अलग होती है और स्थानिक डिजिटल अंतर बनाती है।"
+        "explanation": "इसका सूचकांक 0.410 है। वर्षों के युद्ध से वहाँ के स्कूलों और अस्पतालों को हानि हुई है।"
       },
       "pa": {
-        "stem": "ਸ਼ਹਿਰ ਵਿੱਚ ਚੰਗਾ ਇੰਟਰਨੈੱਟ ਹੈ, ਜਦਕਿ ਨੇੜਲੀਆਂ ਪੇਂਡੂ ਬਸਤੀਆਂ ਵਿੱਚ ਕਮਜ਼ੋਰ ਜੋੜ ਅਤੇ ਘੱਟ ਕਿਫ਼ਾਇਤੀ ਸਾਜ਼ ਹਨ। ਇਹ ਕੀ ਦਰਸਾਉਂਦਾ ਹੈ?",
+        "stem": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਰਿਪੋਰਟ 2026 ਦੀ ਸੂਚੀ ਵਿੱਚ ਕਿਹੜਾ ਦੇਸ਼ ਸਭ ਤੋਂ ਹੇਠਾਂ ਹੈ?",
         "options": [
-          "ਇਕਸਾਰ ਸੰਚਾਰ-ਜਾਲ",
-          "ਸ਼ਹਿਰੀ ਸੇਵਾਵਾਂ ਵਿੱਚ ਕਮੀ",
-          "ਥਾਂ ਅਨੁਸਾਰ ਡਿਜ਼ਿਟਲ ਪਾੜਾ",
-          "ਭੌਤਿਕ ਵਪਾਰ ਰੁਕਾਵਟ"
+          "ਬੰਗਲਾਦੇਸ਼",
+          "ਕੀਨੀਆ",
+          "ਦੱਖਣੀ ਸੂਡਾਨ",
+          "ਨੇਪਾਲ"
         ],
-        "explanation": "ਜੋੜ, ਸਾਜ਼ਾਂ ਅਤੇ ਹੁਨਰ ਤੱਕ ਪਹੁੰਚ ਥਾਂ ਅਨੁਸਾਰ ਵੱਖਰੀ ਹੁੰਦੀ ਹੈ ਅਤੇ ਡਿਜ਼ਿਟਲ ਪਾੜਾ ਬਣਾਉਂਦੀ ਹੈ।"
+        "explanation": "ਇਸ ਦਾ ਅੰਕ 0.410 ਹੈ। ਸਾਲਾਂ ਦੀ ਜੰਗ ਨਾਲ ਉੱਥੋਂ ਦੇ ਸਕੂਲਾਂ ਅਤੇ ਹਸਪਤਾਲਾਂ ਨੂੰ ਨੁਕਸਾਨ ਹੋਇਆ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP041-Q012",
     "cpId": "WGE-001-CP041",
-    "objective": "rural-service-catchment",
+    "objective": "hdi-range",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-HUMGEO-NCERT-SYLLABUS"
@@ -482,41 +480,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Small settlements are far from hospitals and secondary schools. Which response can improve access when facilities cannot be placed everywhere?",
+        "stem": "The value of the Human Development Index lies between:",
         "options": [
-          "Close local roads",
-          "Build only where services already exist",
-          "Move every household to the largest city",
-          "Coordinate transport links and mobile or shared services"
+          "1 and 10",
+          "0 and 100",
+          "1 and 193",
+          "0 and 1"
         ],
-        "explanation": "Transport links and mobile or shared services can reduce access gaps in dispersed populations."
+        "explanation": "A value closer to 1 means higher human development."
       },
       "hi": {
-        "stem": "छोटी बस्तियाँ अस्पतालों और माध्यमिक विद्यालयों से दूर हैं। जब हर जगह सेवा बनाना संभव न हो तो पहुँच कैसे सुधरेगी?",
+        "stem": "मानव विकास सूचकांक का मान किनके बीच होता है?",
         "options": [
-          "स्थानीय सड़कें बंद करना",
-          "सेवाएँ केवल पहले से सुविधायुक्त जगह बनाना",
-          "हर परिवार को बड़े नगर में भेजना",
-          "परिवहन संपर्क और चलित या साझा सेवाओं का समन्वय"
+          "1 और 10",
+          "0 और 100",
+          "1 और 193",
+          "0 और 1"
         ],
-        "explanation": "बिखरी आबादी में परिवहन संपर्क और चलित या साझा सेवाएँ पहुँच की कमी घटा सकती हैं।"
+        "explanation": "मान 1 के जितना पास हो, मानव विकास उतना अधिक होता है।"
       },
       "pa": {
-        "stem": "ਛੋਟੀਆਂ ਬਸਤੀਆਂ ਹਸਪਤਾਲਾਂ ਅਤੇ ਮਾਧਿਮਕ ਸਕੂਲਾਂ ਤੋਂ ਦੂਰ ਹਨ। ਜਦੋਂ ਹਰ ਥਾਂ ਸੇਵਾ ਬਣਾਉਣੀ ਸੰਭਵ ਨਾ ਹੋਵੇ ਤਾਂ ਪਹੁੰਚ ਕਿਵੇਂ ਸੁਧਰੇਗੀ?",
+        "stem": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕ ਅੰਕ ਕਿਨ੍ਹਾਂ ਵਿਚਕਾਰ ਹੁੰਦਾ ਹੈ?",
         "options": [
-          "ਸਥਾਨਕ ਸੜਕਾਂ ਬੰਦ ਕਰਨਾ",
-          "ਸੇਵਾਵਾਂ ਸਿਰਫ਼ ਪਹਿਲਾਂ ਤੋਂ ਸਹੂਲਤ ਵਾਲੀ ਥਾਂ ਬਣਾਉਣਾ",
-          "ਹਰ ਪਰਿਵਾਰ ਨੂੰ ਵੱਡੇ ਸ਼ਹਿਰ ਭੇਜਣਾ",
-          "ਆਵਾਜਾਈ ਜੋੜ ਅਤੇ ਚਲਦੀਆਂ ਜਾਂ ਸਾਂਝੀਆਂ ਸੇਵਾਵਾਂ ਦਾ ਤਾਲਮੇਲ"
+          "1 ਅਤੇ 10",
+          "0 ਅਤੇ 100",
+          "1 ਅਤੇ 193",
+          "0 ਅਤੇ 1"
         ],
-        "explanation": "ਖਿੰਡੀ ਆਬਾਦੀ ਵਿੱਚ ਆਵਾਜਾਈ ਜੋੜ ਅਤੇ ਚਲਦੀਆਂ ਜਾਂ ਸਾਂਝੀਆਂ ਸੇਵਾਵਾਂ ਪਹੁੰਚ ਦੀ ਘਾਟ ਘਟਾ ਸਕਦੀਆਂ ਹਨ।"
+        "explanation": "ਅੰਕ 1 ਦੇ ਜਿੰਨਾ ਨੇੜੇ ਹੋਵੇ, ਮਨੁੱਖੀ ਵਿਕਾਸ ਓਨਾ ਵੱਧ ਹੁੰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP041-Q013",
     "cpId": "WGE-001-CP041",
-    "objective": "settlement-basic-services",
+    "objective": "red-collar",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-HUMGEO-NCERT-SYLLABUS",
@@ -525,41 +523,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "An unplanned settlement grows faster than water, sanitation and transport networks. What is the strongest immediate planning priority?",
+        "stem": "Farmers, miners and others who work outdoors in primary activities are called:",
         "options": [
-          "Remove residents before assessing needs",
-          "Extend safe basic services and involve residents in upgrading",
-          "Block all road access",
-          "Ignore drainage because the settlement is new"
+          "White-collar workers",
+          "Red-collar workers",
+          "Gold-collar workers",
+          "Pink-collar workers"
         ],
-        "explanation": "Safe water, sanitation, access and resident participation address urgent needs and support planned upgrading."
+        "explanation": "Factory workers are called blue-collar workers."
       },
       "hi": {
-        "stem": "एक अनियोजित बस्ती जल, स्वच्छता और परिवहन-जाल से तेज़ बढ़ती है। सबसे उचित तात्कालिक प्राथमिकता क्या है?",
+        "stem": "किसान, खनिक और प्राथमिक क्रियाओं में बाहर काम करने वाले अन्य लोग क्या कहलाते हैं?",
         "options": [
-          "ज़रूरत जाँचे बिना निवासियों को हटाना",
-          "सुरक्षित मूल सेवाएँ बढ़ाना और सुधार में निवासियों को शामिल करना",
-          "सभी सड़क संपर्क रोकना",
-          "बस्ती नई है इसलिए जलनिकास अनदेखा करना"
+          "सफ़ेद कॉलर कर्मी",
+          "लाल कॉलर श्रमिक",
+          "गोल्ड कॉलर कर्मी",
+          "गुलाबी कॉलर कर्मी"
         ],
-        "explanation": "सुरक्षित जल, स्वच्छता, पहुँच और निवासी भागीदारी तात्कालिक ज़रूरतें पूरी कर नियोजित सुधार में सहायक हैं।"
+        "explanation": "कारख़ानों के मज़दूरों को नीला कॉलर श्रमिक कहते हैं।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਬੇਯੋਜਨਾ ਬਸਤੀ ਪਾਣੀ, ਸਫ਼ਾਈ ਅਤੇ ਆਵਾਜਾਈ ਜਾਲ ਨਾਲੋਂ ਤੇਜ਼ ਵਧਦੀ ਹੈ। ਸਭ ਤੋਂ ਢੁੱਕਵੀਂ ਤੁਰੰਤ ਤਰਜੀਹ ਕੀ ਹੈ?",
+        "stem": "ਕਿਸਾਨ, ਖਾਣਾਂ ਦੇ ਮਜ਼ਦੂਰ ਅਤੇ ਮੁੱਢਲੀਆਂ ਕਿਰਿਆਵਾਂ ਵਿੱਚ ਬਾਹਰ ਕੰਮ ਕਰਨ ਵਾਲੇ ਹੋਰ ਲੋਕ ਕੀ ਅਖਵਾਉਂਦੇ ਹਨ?",
         "options": [
-          "ਲੋੜ ਜਾਣੇ ਬਿਨਾਂ ਵਸਨੀਕ ਹਟਾਉਣਾ",
-          "ਸੁਰੱਖਿਅਤ ਮੁੱਢਲੀਆਂ ਸੇਵਾਵਾਂ ਵਧਾਉਣਾ ਅਤੇ ਸੁਧਾਰ ਵਿੱਚ ਵਸਨੀਕਾਂ ਨੂੰ ਜੋੜਨਾ",
-          "ਸਾਰੇ ਸੜਕੀ ਜੋੜ ਰੋਕਣਾ",
-          "ਬਸਤੀ ਨਵੀਂ ਹੈ ਇਸ ਲਈ ਨਿਕਾਸੀ ਅਣਡਿੱਠੀ ਕਰਨੀ"
+          "ਚਿੱਟੇ ਕਾਲਰ ਕਾਮੇ",
+          "ਲਾਲ ਕਾਲਰ ਕਾਮੇ",
+          "ਗੋਲਡ ਕਾਲਰ ਕਾਮੇ",
+          "ਗੁਲਾਬੀ ਕਾਲਰ ਕਾਮੇ"
         ],
-        "explanation": "ਸੁਰੱਖਿਅਤ ਪਾਣੀ, ਸਫ਼ਾਈ, ਪਹੁੰਚ ਅਤੇ ਵਸਨੀਕਾਂ ਦੀ ਭਾਗੀਦਾਰੀ ਤੁਰੰਤ ਲੋੜਾਂ ਪੂਰੀਆਂ ਕਰਕੇ ਯੋਜਨਾਬੱਧ ਸੁਧਾਰ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ।"
+        "explanation": "ਕਾਰਖ਼ਾਨਿਆਂ ਦੇ ਮਜ਼ਦੂਰਾਂ ਨੂੰ ਨੀਲੇ ਕਾਲਰ ਕਾਮੇ ਕਹਿੰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP041-Q014",
     "cpId": "WGE-001-CP041",
-    "objective": "urban-transit-access",
+    "objective": "first-hdr-year",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-HAB-SETTLEMENT-SERVICES"
@@ -567,41 +565,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A city wants to reduce car dependence for short journeys. Which combined strategy is most likely to help?",
+        "stem": "In which year was the first Human Development Report published?",
         "options": [
-          "Frequent public transport with safe walking and cycling routes",
-          "More parking at every destination",
-          "Separate homes from all shops",
-          "Remove footpaths near transit"
+          "1990",
+          "1945",
+          "1972",
+          "2000"
         ],
-        "explanation": "Reliable transit and safe walking or cycling routes make short trips possible without a car."
+        "explanation": "It said that people are the real wealth of a nation, not only its income."
       },
       "hi": {
-        "stem": "नगर छोटे सफ़रों के लिए कार पर निर्भरता घटाना चाहता है। कौन-सी संयुक्त रणनीति सहायक होगी?",
+        "stem": "पहली मानव विकास रिपोर्ट किस वर्ष प्रकाशित हुई?",
         "options": [
-          "नियमित सार्वजनिक परिवहन और सुरक्षित पैदल तथा साइकिल मार्ग",
-          "हर जगह अधिक पार्किंग",
-          "घरों को सभी दुकानों से अलग करना",
-          "परिवहन के पास पैदल-पथ हटाना"
+          "1990",
+          "1945",
+          "1972",
+          "2000"
         ],
-        "explanation": "भरोसेमंद परिवहन और सुरक्षित पैदल या साइकिल मार्ग छोटे सफ़र कार के बिना संभव बनाते हैं।"
+        "explanation": "इसमें कहा गया कि राष्ट्र की असली संपत्ति उसके लोग हैं, केवल आय नहीं।"
       },
       "pa": {
-        "stem": "ਸ਼ਹਿਰ ਛੋਟੇ ਸਫ਼ਰਾਂ ਲਈ ਕਾਰ ਉੱਤੇ ਨਿਰਭਰਤਾ ਘਟਾਉਣਾ ਚਾਹੁੰਦਾ ਹੈ। ਕਿਹੜੀ ਸਾਂਝੀ ਰਣਨੀਤੀ ਮਦਦ ਕਰੇਗੀ?",
+        "stem": "ਪਹਿਲੀ ਮਨੁੱਖੀ ਵਿਕਾਸ ਰਿਪੋਰਟ ਕਿਹੜੇ ਸਾਲ ਛਪੀ?",
         "options": [
-          "ਵਾਰ-ਵਾਰ ਜਨਤਕ ਆਵਾਜਾਈ ਅਤੇ ਸੁਰੱਖਿਅਤ ਪੈਦਲ ਤੇ ਸਾਈਕਲ ਰਾਹ",
-          "ਹਰ ਥਾਂ ਹੋਰ ਪਾਰਕਿੰਗ",
-          "ਘਰਾਂ ਨੂੰ ਸਾਰੀਆਂ ਦੁਕਾਨਾਂ ਤੋਂ ਵੱਖ ਕਰਨਾ",
-          "ਆਵਾਜਾਈ ਕੋਲ ਪੈਦਲ ਰਾਹ ਹਟਾਉਣਾ"
+          "1990",
+          "1945",
+          "1972",
+          "2000"
         ],
-        "explanation": "ਭਰੋਸੇਯੋਗ ਆਵਾਜਾਈ ਅਤੇ ਸੁਰੱਖਿਅਤ ਪੈਦਲ ਜਾਂ ਸਾਈਕਲ ਰਾਹ ਛੋਟੇ ਸਫ਼ਰ ਕਾਰ ਤੋਂ ਬਿਨਾਂ ਸੰਭਵ ਬਣਾਉਂਦੇ ਹਨ।"
+        "explanation": "ਇਸ ਵਿੱਚ ਕਿਹਾ ਗਿਆ ਕਿ ਦੇਸ਼ ਦੀ ਅਸਲ ਦੌਲਤ ਉਸ ਦੇ ਲੋਕ ਹਨ, ਸਿਰਫ਼ ਆਮਦਨ ਨਹੀਂ।"
       }
     }
   },
   {
     "id": "WGE-001-CP041-Q015",
     "cpId": "WGE-001-CP041",
-    "objective": "periurban-farmland-conflict",
+    "objective": "rostow-stages",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-HUMGEO-NCERT-SYLLABUS",
@@ -610,41 +608,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "A city's edge expands over irrigated farmland. Which conflict may require land-use planning?",
+        "stem": "Who gave the five 'stages of economic growth', from traditional society to mass consumption?",
         "options": [
-          "Urban growth never changes land use",
-          "The city loses all transport links",
-          "Farmland automatically becomes more fertile",
-          "Housing and infrastructure compete with food-producing land"
+          "Alfred Weber",
+          "Jean Gottmann",
+          "Adam Smith",
+          "W. W. Rostow"
         ],
-        "explanation": "Peri-urban growth can convert productive farmland and create competition among housing, infrastructure and food production."
+        "explanation": "He gave this model in 1960. Its third stage is called 'take-off'."
       },
       "hi": {
-        "stem": "नगर का फैलाव सिंचित कृषि भूमि पर होता है। किस टकराव के लिए भूमि-उपयोग नियोजन आवश्यक हो सकता है?",
+        "stem": "पारंपरिक समाज से व्यापक उपभोग तक 'आर्थिक वृद्धि की पाँच अवस्थाएँ' किसने बताईं?",
         "options": [
-          "शहरी विस्तार भूमि-उपयोग कभी नहीं बदलता",
-          "नगर के सभी परिवहन संपर्क समाप्त हो जाते हैं",
-          "कृषि भूमि अपने-आप अधिक उपजाऊ हो जाती है",
-          "आवास और आधारभूत ढाँचा खाद्य भूमि से प्रतिस्पर्धा करते हैं"
+          "अल्फ़्रेड वेबर",
+          "ज्याँ गॉटमैन",
+          "एडम स्मिथ",
+          "डब्ल्यू. डब्ल्यू. रोस्टो"
         ],
-        "explanation": "नगर-सीमा का विस्तार उपजाऊ कृषि भूमि बदल सकता है और आवास, आधारभूत ढाँचे तथा खाद्य उत्पादन में प्रतिस्पर्धा पैदा कर सकता है।"
+        "explanation": "उन्होंने यह मॉडल 1960 में दिया। इसकी तीसरी अवस्था को 'टेक-ऑफ़' कहते हैं।"
       },
       "pa": {
-        "stem": "ਸ਼ਹਿਰ ਦਾ ਫੈਲਾਅ ਸਿੰਜੀ ਖੇਤੀਬਾੜੀ ਧਰਤੀ ਉੱਤੇ ਹੁੰਦਾ ਹੈ। ਕਿਹੜੇ ਟਕਰਾਅ ਲਈ ਭੂ-ਵਰਤੋਂ ਯੋਜਨਾ ਚਾਹੀਦੀ ਹੋ ਸਕਦੀ ਹੈ?",
+        "stem": "ਰਵਾਇਤੀ ਸਮਾਜ ਤੋਂ ਵੱਡੀ ਖਪਤ ਤੱਕ 'ਆਰਥਿਕ ਵਾਧੇ ਦੇ ਪੰਜ ਪੜਾਅ' ਕਿਸ ਨੇ ਦੱਸੇ?",
         "options": [
-          "ਸ਼ਹਿਰੀ ਫੈਲਾਅ ਭੂ-ਵਰਤੋਂ ਕਦੇ ਨਹੀਂ ਬਦਲਦਾ",
-          "ਸ਼ਹਿਰ ਦੇ ਸਾਰੇ ਆਵਾਜਾਈ ਜੋੜ ਮੁੱਕ ਜਾਂਦੇ ਹਨ",
-          "ਖੇਤੀ ਧਰਤੀ ਆਪਣੇ ਆਪ ਹੋਰ ਉਪਜਾਊ ਹੋ ਜਾਂਦੀ ਹੈ",
-          "ਰਿਹਾਇਸ਼ ਅਤੇ ਬੁਨਿਆਦੀ ਢਾਂਚਾ ਅਨਾਜ ਵਾਲੀ ਧਰਤੀ ਨਾਲ ਮੁਕਾਬਲਾ ਕਰਦੇ ਹਨ"
+          "ਅਲਫ਼ਰੈਡ ਵੈਬਰ",
+          "ਜਾਂ ਗੌਟਮਾਨ",
+          "ਐਡਮ ਸਮਿਥ",
+          "ਡਬਲਿਊ. ਡਬਲਿਊ. ਰੋਸਟੋ"
         ],
-        "explanation": "ਸ਼ਹਿਰ-ਕਿਨਾਰੇ ਦਾ ਫੈਲਾਅ ਉਪਜਾਊ ਖੇਤੀ ਧਰਤੀ ਬਦਲ ਸਕਦਾ ਹੈ ਅਤੇ ਰਿਹਾਇਸ਼, ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਤੇ ਅਨਾਜ ਉਤਪਾਦਨ ਵਿਚਕਾਰ ਮੁਕਾਬਲਾ ਪੈਦਾ ਕਰ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਉਹਨਾਂ ਨੇ ਇਹ ਮਾਡਲ 1960 ਵਿੱਚ ਦਿੱਤਾ। ਇਸ ਦੇ ਤੀਜੇ ਪੜਾਅ ਨੂੰ 'ਟੇਕ-ਆਫ਼' ਕਹਿੰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP041-Q016",
     "cpId": "WGE-001-CP041",
-    "objective": "cluster-knowledge-labour",
+    "objective": "hdi-income-indicator",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-URB-EPA"
@@ -652,41 +650,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Several firms locate near a research institute and skilled workers. Which advantage may explain this cluster?",
+        "stem": "Which indicator is used in the HDI for the standard of living?",
         "options": [
-          "A guarantee that costs are zero",
-          "Greater distance from suppliers",
-          "No communications access",
-          "Shared knowledge, labour and collaboration"
+          "Number of cars",
+          "Gold reserves",
+          "Length of roads",
+          "GNI per capita"
         ],
-        "explanation": "Related firms may cluster to access skilled workers, ideas and collaboration, though this does not guarantee zero costs."
+        "explanation": "GNI means gross national income. It is measured in PPP dollars."
       },
       "hi": {
-        "stem": "कई कंपनियाँ अनुसंधान संस्थान और कुशल श्रमिकों के पास स्थित हैं। कौन-सा लाभ इस समूह को समझा सकता है?",
+        "stem": "मानव विकास सूचकांक में जीवन स्तर के लिए कौन-सा सूचक लिया जाता है?",
         "options": [
-          "लागत शून्य होने की गारंटी",
-          "आपूर्तिकर्ताओं से अधिक दूरी",
-          "संचार पहुँच का अभाव",
-          "साझा ज्ञान, श्रम और सहयोग"
+          "कारों की संख्या",
+          "स्वर्ण भंडार",
+          "सड़कों की लंबाई",
+          "प्रति व्यक्ति सकल राष्ट्रीय आय"
         ],
-        "explanation": "संबंधित कंपनियाँ कुशल श्रमिकों, विचारों और सहयोग के लिए समूह बना सकती हैं; इससे लागत शून्य होने की गारंटी नहीं होती।"
+        "explanation": "इसे क्रय शक्ति समता वाले डॉलर में मापते हैं।"
       },
       "pa": {
-        "stem": "ਕਈ ਕੰਪਨੀਆਂ ਖੋਜ ਸੰਸਥਾ ਅਤੇ ਹੁਨਰਮੰਦ ਕਾਮਿਆਂ ਕੋਲ ਵੱਸਦੀਆਂ ਹਨ। ਕਿਹੜਾ ਲਾਭ ਇਸ ਇਕੱਠ ਨੂੰ ਸਮਝਾ ਸਕਦਾ ਹੈ?",
+        "stem": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕ ਅੰਕ ਵਿੱਚ ਜੀਵਨ ਪੱਧਰ ਲਈ ਕਿਹੜਾ ਸੂਚਕ ਲਿਆ ਜਾਂਦਾ ਹੈ?",
         "options": [
-          "ਲਾਗਤ ਸਿਫ਼ਰ ਹੋਣ ਦੀ ਗਾਰੰਟੀ",
-          "ਸਪਲਾਇਰਾਂ ਤੋਂ ਵੱਧ ਦੂਰੀ",
-          "ਸੰਚਾਰ ਪਹੁੰਚ ਦੀ ਘਾਟ",
-          "ਸਾਂਝਾ ਗਿਆਨ, ਕਾਮੇ ਅਤੇ ਸਹਿਯੋਗ"
+          "ਕਾਰਾਂ ਦੀ ਗਿਣਤੀ",
+          "ਸੋਨੇ ਦੇ ਭੰਡਾਰ",
+          "ਸੜਕਾਂ ਦੀ ਲੰਬਾਈ",
+          "ਪ੍ਰਤੀ ਵਿਅਕਤੀ ਕੁੱਲ ਕੌਮੀ ਆਮਦਨ"
         ],
-        "explanation": "ਸਬੰਧਤ ਕੰਪਨੀਆਂ ਹੁਨਰਮੰਦ ਕਾਮਿਆਂ, ਵਿਚਾਰਾਂ ਅਤੇ ਸਹਿਯੋਗ ਲਈ ਇਕੱਠੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ; ਇਸ ਨਾਲ ਲਾਗਤ ਸਿਫ਼ਰ ਹੋਣ ਦੀ ਗਾਰੰਟੀ ਨਹੀਂ।"
+        "explanation": "ਇਸ ਨੂੰ ਖ਼ਰੀਦ ਸ਼ਕਤੀ ਬਰਾਬਰੀ ਵਾਲੇ ਡਾਲਰ ਵਿੱਚ ਮਾਪਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP041-Q017",
     "cpId": "WGE-001-CP041",
-    "objective": "service-catchment-settlements",
+    "objective": "brandt-line",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-IND-UNIDO-IDR"
@@ -694,41 +692,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A regional hospital serves several small towns beyond its own settlement. This relationship is best called:",
+        "stem": "The Brandt Line on a world map divides:",
         "options": [
-          "A service catchment linking settlements",
-          "A natural increase rate",
-          "A closed economic system",
-          "A climate boundary"
+          "Rich North and poor South",
+          "Asia and Europe",
+          "Day and night",
+          "Two halves of Korea"
         ],
-        "explanation": "A service catchment draws users from surrounding settlements and creates functional links between places."
+        "explanation": "It was shown in the Brandt Report of 1980. Australia and New Zealand are counted with the North."
       },
       "hi": {
-        "stem": "एक क्षेत्रीय अस्पताल अपने नगर से बाहर कई छोटे नगरों की सेवा करता है। इस संबंध को क्या कहेंगे?",
+        "stem": "विश्व मानचित्र पर ब्रांट रेखा किसे बाँटती है?",
         "options": [
-          "बस्तियों को जोड़ने वाला सेवा-ग्रहण क्षेत्र",
-          "प्राकृतिक वृद्धि दर",
-          "बंद आर्थिक प्रणाली",
-          "जलवायु सीमा"
+          "धनी उत्तर और निर्धन दक्षिण",
+          "एशिया और यूरोप",
+          "दिन और रात",
+          "कोरिया के दो भाग"
         ],
-        "explanation": "सेवा-ग्रहण क्षेत्र आसपास की बस्तियों से लोगों को आकर्षित करता है और स्थानों में कार्यात्मक संबंध बनाता है।"
+        "explanation": "यह 1980 की ब्रांट रिपोर्ट में दिखाई गई। ऑस्ट्रेलिया और न्यूज़ीलैंड उत्तर में गिने जाते हैं।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਖੇਤਰੀ ਹਸਪਤਾਲ ਆਪਣੇ ਸ਼ਹਿਰ ਤੋਂ ਬਾਹਰ ਕਈ ਕਸਬਿਆਂ ਦੀ ਸੇਵਾ ਕਰਦਾ ਹੈ। ਇਸ ਸੰਬੰਧ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+        "stem": "ਦੁਨੀਆ ਦੇ ਨਕਸ਼ੇ ਉੱਤੇ ਬ੍ਰਾਂਟ ਰੇਖਾ ਕਿਸ ਨੂੰ ਵੰਡਦੀ ਹੈ?",
         "options": [
-          "ਬਸਤੀਆਂ ਨੂੰ ਜੋੜਦਾ ਸੇਵਾ-ਖੇਤਰ",
-          "ਕੁਦਰਤੀ ਵਾਧਾ ਦਰ",
-          "ਬੰਦ ਆਰਥਿਕ ਪ੍ਰਣਾਲੀ",
-          "ਜਲਵਾਯੂ ਹੱਦ"
+          "ਅਮੀਰ ਉੱਤਰ ਅਤੇ ਗ਼ਰੀਬ ਦੱਖਣ",
+          "ਏਸ਼ੀਆ ਅਤੇ ਯੂਰਪ",
+          "ਦਿਨ ਅਤੇ ਰਾਤ",
+          "ਕੋਰੀਆ ਦੇ ਦੋ ਹਿੱਸੇ"
         ],
-        "explanation": "ਸੇਵਾ-ਖੇਤਰ ਨੇੜਲੀਆਂ ਬਸਤੀਆਂ ਤੋਂ ਲੋਕਾਂ ਨੂੰ ਖਿੱਚਦਾ ਹੈ ਅਤੇ ਥਾਵਾਂ ਵਿਚਕਾਰ ਕਾਰਜਕਾਰੀ ਜੋੜ ਬਣਾਉਂਦਾ ਹੈ।"
+        "explanation": "ਇਹ 1980 ਦੀ ਬ੍ਰਾਂਟ ਰਿਪੋਰਟ ਵਿੱਚ ਦਿਖਾਈ ਗਈ। ਆਸਟਰੇਲੀਆ ਅਤੇ ਨਿਊਜ਼ੀਲੈਂਡ ਉੱਤਰ ਵਿੱਚ ਗਿਣੇ ਜਾਂਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP041-Q018",
     "cpId": "WGE-001-CP041",
-    "objective": "route-resilience-diversification",
+    "objective": "global-mpi-indicators",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-SET-UNHABITAT"
@@ -736,41 +734,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "A region depends on one border crossing for essential imports. Which strategy improves resilience to a route closure?",
+        "stem": "The global Multidimensional Poverty Index (MPI) uses how many indicators?",
         "options": [
-          "Increase reliance on that crossing",
-          "Develop alternative routes and suppliers",
-          "Remove all storage capacity",
-          "Use one terminal only"
+          "3",
+          "10",
+          "5",
+          "17"
         ],
-        "explanation": "Alternative routes, suppliers and suitable reserves reduce dependence on a single corridor."
+        "explanation": "They cover health, education and standard of living. India's national MPI uses 12."
       },
       "hi": {
-        "stem": "एक क्षेत्र आवश्यक आयात के लिए एक सीमा-पार मार्ग पर निर्भर है। मार्ग बंद होने पर सहनशीलता कैसे बढ़ेगी?",
+        "stem": "वैश्विक बहुआयामी निर्धनता सूचकांक में कितने सूचक लिए जाते हैं?",
         "options": [
-          "उसी मार्ग पर निर्भरता बढ़ाना",
-          "वैकल्पिक मार्ग और आपूर्तिकर्ता विकसित करना",
-          "सभी भंडारण क्षमता हटाना",
-          "केवल एक टर्मिनल उपयोग करना"
+          "3",
+          "10",
+          "5",
+          "17"
         ],
-        "explanation": "वैकल्पिक मार्ग, आपूर्तिकर्ता और उपयुक्त भंडार एक ही गलियारे पर निर्भरता घटाते हैं।"
+        "explanation": "ये स्वास्थ्य, शिक्षा और जीवन स्तर से जुड़े हैं। भारत के राष्ट्रीय सूचकांक में 12 सूचक हैं।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਖੇਤਰ ਜ਼ਰੂਰੀ ਆਯਾਤ ਲਈ ਇੱਕ ਸਰਹੱਦੀ ਰਸਤੇ ਉੱਤੇ ਨਿਰਭਰ ਹੈ। ਰਸਤਾ ਬੰਦ ਹੋਣ ਤੇ ਟਿਕਾਊਪਣ ਕਿਵੇਂ ਵਧੇਗਾ?",
+        "stem": "ਵਿਸ਼ਵ ਬਹੁ-ਪੱਖੀ ਗ਼ਰੀਬੀ ਸੂਚਕ ਅੰਕ ਵਿੱਚ ਕਿੰਨੇ ਸੂਚਕ ਲਏ ਜਾਂਦੇ ਹਨ?",
         "options": [
-          "ਉਸੇ ਰਸਤੇ ਉੱਤੇ ਨਿਰਭਰਤਾ ਵਧਾਉਣਾ",
-          "ਵਿਕਲਪਕ ਰਸਤੇ ਅਤੇ ਸਪਲਾਇਰ ਬਣਾਉਣਾ",
-          "ਸਾਰੀ ਭੰਡਾਰ ਸਮਰੱਥਾ ਹਟਾਉਣਾ",
-          "ਸਿਰਫ਼ ਇੱਕ ਟਰਮੀਨਲ ਵਰਤਣਾ"
+          "3",
+          "10",
+          "5",
+          "17"
         ],
-        "explanation": "ਵਿਕਲਪਕ ਰਸਤੇ, ਸਪਲਾਇਰ ਅਤੇ ਢੁੱਕਵੇਂ ਭੰਡਾਰ ਇੱਕੋ ਲਾਂਘੇ ਉੱਤੇ ਨਿਰਭਰਤਾ ਘਟਾਉਂਦੇ ਹਨ।"
+        "explanation": "ਇਹ ਸਿਹਤ, ਸਿੱਖਿਆ ਅਤੇ ਜੀਵਨ ਪੱਧਰ ਨਾਲ ਜੁੜੇ ਹਨ। ਭਾਰਤ ਦੇ ਕੌਮੀ ਅੰਕ ਵਿੱਚ 12 ਸੂਚਕ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP041-Q019",
     "cpId": "WGE-001-CP041",
-    "objective": "hdi-health-life-expectancy",
+    "objective": "hdi-health-indicator",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-HDI-UNDP"
@@ -778,41 +776,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which indicator is used for the health dimension of the standard Human Development Index?",
+        "stem": "Which indicator is used for health in the Human Development Index?",
         "options": [
-          "Annual exports",
+          "Number of hospitals",
           "Life expectancy at birth",
-          "Population density",
-          "Average rainfall"
+          "Number of doctors",
+          "Average height"
         ],
-        "explanation": "Life expectancy at birth represents the longevity dimension in the standard HDI framework."
+        "explanation": "It tells how many years a newborn baby may be expected to live."
       },
       "hi": {
-        "stem": "मानव विकास सूचकांक के स्वास्थ्य आयाम के लिए कौन-सा संकेतक उपयोग होता है?",
+        "stem": "मानव विकास सूचकांक में स्वास्थ्य के लिए कौन-सा सूचक लिया जाता है?",
         "options": [
-          "वार्षिक निर्यात",
+          "अस्पतालों की संख्या",
           "जन्म के समय जीवन प्रत्याशा",
-          "जनसंख्या घनत्व",
-          "औसत वर्षा"
+          "डॉक्टरों की संख्या",
+          "औसत लंबाई"
         ],
-        "explanation": "मानक मानव विकास सूचकांक में जन्म के समय जीवन प्रत्याशा दीर्घायु आयाम दर्शाती है।"
+        "explanation": "यह बताता है कि नवजात शिशु के कितने वर्ष जीने की आशा है।"
       },
       "pa": {
-        "stem": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕਾਂਕ ਦੇ ਸਿਹਤ ਪੱਖ ਲਈ ਕਿਹੜਾ ਸੰਕੇਤਕ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+        "stem": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕ ਅੰਕ ਵਿੱਚ ਸਿਹਤ ਲਈ ਕਿਹੜਾ ਸੂਚਕ ਲਿਆ ਜਾਂਦਾ ਹੈ?",
         "options": [
-          "ਸਾਲਾਨਾ ਨਿਰਯਾਤ",
-          "ਜਨਮ ਵੇਲੇ ਜੀਵਨ ਦੀ ਉਮੀਦ",
-          "ਆਬਾਦੀ ਘਣਤਾ",
-          "ਔਸਤ ਮੀਂਹ"
+          "ਹਸਪਤਾਲਾਂ ਦੀ ਗਿਣਤੀ",
+          "ਜਨਮ ਵੇਲੇ ਔਸਤ ਉਮਰ ਦੀ ਆਸ",
+          "ਡਾਕਟਰਾਂ ਦੀ ਗਿਣਤੀ",
+          "ਔਸਤ ਕੱਦ"
         ],
-        "explanation": "ਮਿਆਰੀ ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕਾਂਕ ਵਿੱਚ ਜਨਮ ਵੇਲੇ ਜੀਵਨ ਦੀ ਉਮੀਦ ਲੰਮੀ ਉਮਰ ਵਾਲਾ ਪੱਖ ਦਰਸਾਉਂਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਦੱਸਦਾ ਹੈ ਕਿ ਨਵਜੰਮੇ ਬੱਚੇ ਦੇ ਕਿੰਨੇ ਸਾਲ ਜਿਊਣ ਦੀ ਆਸ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP041-Q020",
     "cpId": "WGE-001-CP041",
-    "objective": "hdi-education-years",
+    "objective": "hdi-education-indicators",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-HDI-UNDP"
@@ -820,34 +818,34 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which pair of measures represents the education dimension in the current standard HDI method?",
+        "stem": "Which two measures are used for education in the Human Development Index?",
         "options": [
-          "Adult literacy and school enrolment only",
-          "Total school buildings and teachers",
-          "Years of schooling for children only",
-          "Mean years and expected years of schooling"
+          "Number of schools and colleges",
+          "School fees and books",
+          "Marks and ranks",
+          "Mean and expected years of schooling"
         ],
-        "explanation": "The education dimension combines mean years of schooling among adults with expected years for children entering school."
+        "explanation": "Mean years are counted for adults aged 25 or more. Expected years are for children starting school."
       },
       "hi": {
-        "stem": "मानव विकास सूचकांक की मानक विधि में शिक्षा आयाम को कौन-से दो माप दर्शाते हैं?",
+        "stem": "मानव विकास सूचकांक में शिक्षा के लिए कौन-से दो माप लिए जाते हैं?",
         "options": [
-          "केवल वयस्क साक्षरता और विद्यालय नामांकन",
-          "कुल विद्यालय भवन और शिक्षक",
-          "केवल बच्चों के विद्यालयी वर्ष",
-          "शिक्षा के औसत वर्ष और अपेक्षित वर्ष"
+          "स्कूलों और कॉलेजों की संख्या",
+          "स्कूल शुल्क और पुस्तकें",
+          "अंक और स्थान",
+          "स्कूली शिक्षा के औसत और अपेक्षित वर्ष"
         ],
-        "explanation": "शिक्षा आयाम वयस्कों के शिक्षा के औसत वर्षों और विद्यालय में प्रवेश करने वाले बच्चों के अपेक्षित वर्षों को जोड़ता है।"
+        "explanation": "औसत वर्ष 25 या अधिक आयु के वयस्कों के गिने जाते हैं। अपेक्षित वर्ष स्कूल शुरू करने वाले बच्चों के होते हैं।"
       },
       "pa": {
-        "stem": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕਾਂਕ ਦੀ ਮਿਆਰੀ ਵਿਧੀ ਵਿੱਚ ਸਿੱਖਿਆ ਪੱਖ ਨੂੰ ਕਿਹੜੇ ਦੋ ਮਾਪ ਦਰਸਾਉਂਦੇ ਹਨ?",
+        "stem": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕ ਅੰਕ ਵਿੱਚ ਸਿੱਖਿਆ ਲਈ ਕਿਹੜੇ ਦੋ ਮਾਪ ਲਏ ਜਾਂਦੇ ਹਨ?",
         "options": [
-          "ਸਿਰਫ਼ ਬਾਲਗ ਸਾਖਰਤਾ ਅਤੇ ਸਕੂਲ ਦਾਖ਼ਲਾ",
-          "ਕੁੱਲ ਸਕੂਲ ਇਮਾਰਤਾਂ ਅਤੇ ਅਧਿਆਪਕ",
-          "ਸਿਰਫ਼ ਬੱਚਿਆਂ ਦੇ ਪੜ੍ਹਾਈ ਸਾਲ",
-          "ਪੜ੍ਹਾਈ ਦੇ ਔਸਤ ਸਾਲ ਅਤੇ ਉਮੀਦ ਕੀਤੇ ਸਾਲ"
+          "ਸਕੂਲਾਂ ਅਤੇ ਕਾਲਜਾਂ ਦੀ ਗਿਣਤੀ",
+          "ਸਕੂਲ ਦੀ ਫ਼ੀਸ ਅਤੇ ਕਿਤਾਬਾਂ",
+          "ਨੰਬਰ ਅਤੇ ਦਰਜੇ",
+          "ਸਕੂਲੀ ਪੜ੍ਹਾਈ ਦੇ ਔਸਤ ਅਤੇ ਸੰਭਾਵੀ ਸਾਲ"
         ],
-        "explanation": "ਸਿੱਖਿਆ ਪੱਖ ਬਾਲਗਾਂ ਦੇ ਪੜ੍ਹਾਈ ਦੇ ਔਸਤ ਸਾਲਾਂ ਨੂੰ ਸਕੂਲ ਵਿੱਚ ਦਾਖ਼ਲ ਹੋਣ ਵਾਲੇ ਬੱਚਿਆਂ ਦੇ ਉਮੀਦ ਕੀਤੇ ਸਾਲਾਂ ਨਾਲ ਜੋੜਦਾ ਹੈ।"
+        "explanation": "ਔਸਤ ਸਾਲ 25 ਜਾਂ ਵੱਧ ਉਮਰ ਦੇ ਬਾਲਗਾਂ ਦੇ ਗਿਣੇ ਜਾਂਦੇ ਹਨ। ਸੰਭਾਵੀ ਸਾਲ ਸਕੂਲ ਸ਼ੁਰੂ ਕਰਨ ਵਾਲੇ ਬੱਚਿਆਂ ਦੇ ਹੁੰਦੇ ਹਨ।"
       }
     }
   }

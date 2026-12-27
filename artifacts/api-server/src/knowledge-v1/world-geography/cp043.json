@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP043-Q001",
     "cpId": "WGE-001-CP043",
-    "objective": "remote-sensing-definition",
+    "objective": "remote-sensing-term",
     "difficulty": "Easy",
     "sourceIds": [
       "NCERT-GEOT-TECH",
@@ -11,41 +11,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which method gathers information about Earth’s surface from a distance, without direct physical contact?",
+        "stem": "Getting information about the Earth from satellites or aircraft, without touching it, is called:",
         "options": [
-          "Field surveying",
+          "Land survey",
           "Remote sensing",
-          "Census enumeration",
-          "Laboratory sampling"
+          "Soil testing",
+          "Drilling"
         ],
-        "explanation": "Remote sensing gathers information by measuring energy reflected or emitted from a place. The sensor does not need to touch the surface."
+        "explanation": "Cameras and other sensors record light or heat coming from the Earth."
       },
       "hi": {
-        "stem": "पृथ्वी की सतह की जानकारी बिना सीधे संपर्क के दूर से जुटाने की विधि कौन-सी है?",
+        "stem": "पृथ्वी को छुए बिना उपग्रह या विमान से उसकी जानकारी लेना क्या कहलाता है?",
         "options": [
-          "स्थलीय सर्वेक्षण",
+          "भूमि सर्वेक्षण",
           "सुदूर संवेदन",
-          "जनगणना",
-          "प्रयोगशाला में नमूना लेना"
+          "मिट्टी परीक्षण",
+          "ड्रिलिंग"
         ],
-        "explanation": "सुदूर संवेदन में किसी स्थान से परावर्तित या उत्सर्जित ऊर्जा मापकर जानकारी ली जाती है। उपकरण को सतह छूने की जरूरत नहीं होती।"
+        "explanation": "कैमरे और अन्य संवेदक पृथ्वी से आने वाला प्रकाश या ऊष्मा दर्ज करते हैं।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦੀ ਸਤਹ ਬਾਰੇ ਸਿੱਧੇ ਸੰਪਰਕ ਤੋਂ ਬਿਨਾਂ ਦੂਰੋਂ ਜਾਣਕਾਰੀ ਇਕੱਠੀ ਕਰਨ ਦੀ ਵਿਧੀ ਕਿਹੜੀ ਹੈ?",
+        "stem": "ਧਰਤੀ ਨੂੰ ਛੂਹੇ ਬਿਨਾਂ ਉਪਗ੍ਰਹਿ ਜਾਂ ਹਵਾਈ ਜਹਾਜ਼ ਤੋਂ ਉਸ ਦੀ ਜਾਣਕਾਰੀ ਲੈਣਾ ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
         "options": [
           "ਜ਼ਮੀਨੀ ਸਰਵੇਖਣ",
-          "ਦੂਰ-ਸੰਵੇਦਨ",
-          "ਜਨਗਣਨਾ",
-          "ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਵਿੱਚ ਨਮੂਨਾ ਲੈਣਾ"
+          "ਰਿਮੋਟ ਸੈਂਸਿੰਗ",
+          "ਮਿੱਟੀ ਦੀ ਪਰਖ",
+          "ਡ੍ਰਿਲਿੰਗ"
         ],
-        "explanation": "ਦੂਰ-ਸੰਵੇਦਨ ਵਿੱਚ ਕਿਸੇ ਥਾਂ ਤੋਂ ਪਰਾਵਰਤਿਤ ਜਾਂ ਨਿਕਲੀ ਊਰਜਾ ਮਾਪ ਕੇ ਜਾਣਕਾਰੀ ਲਈ ਜਾਂਦੀ ਹੈ। ਸੈਂਸਰ ਨੂੰ ਸਤਹ ਛੂਹਣ ਦੀ ਲੋੜ ਨਹੀਂ ਹੁੰਦੀ।"
+        "explanation": "ਕੈਮਰੇ ਅਤੇ ਹੋਰ ਸੈਂਸਰ ਧਰਤੀ ਤੋਂ ਆਉਂਦੀ ਰੌਸ਼ਨੀ ਜਾਂ ਗਰਮੀ ਦਰਜ ਕਰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP043-Q002",
     "cpId": "WGE-001-CP043",
-    "objective": "active-radar-sensor",
+    "objective": "gps-owner",
     "difficulty": "Easy",
     "sourceIds": [
       "NCERT-GEOT-TECH"
@@ -53,41 +53,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "A radar instrument sends out a microwave pulse and measures its return. How should it be classified?",
+        "stem": "GPS, used to find places on mobile phones, is run by which country?",
         "options": [
-          "A satellite-positioning receiver",
-          "A passive remote-sensing instrument",
-          "An active remote-sensing instrument",
-          "A raster data layer"
+          "Russia",
+          "China",
+          "USA",
+          "Japan"
         ],
-        "explanation": "An active sensor sends out its own energy and measures what returns. A passive sensor records energy that is already present."
+        "explanation": "GPS stands for Global Positioning System. It has at least 24 working satellites."
       },
       "hi": {
-        "stem": "एक रडार यंत्र सूक्ष्मतरंग संकेत भेजता है और लौटे संकेत को मापता है। इसे किस रूप में वर्गीकृत किया जाएगा?",
+        "stem": "मोबाइल फ़ोन पर स्थान ढूँढने वाला जीपीएस किस देश का है?",
         "options": [
-          "उपग्रह-आधारित स्थिति-निर्धारण यंत्र",
-          "निष्क्रिय सुदूर-संवेदन यंत्र",
-          "सक्रिय सुदूर-संवेदन यंत्र",
-          "रास्टर आँकड़ा-परत"
+          "रूस",
+          "चीन",
+          "अमेरिका",
+          "जापान"
         ],
-        "explanation": "सक्रिय संवेदक अपनी ऊर्जा भेजता है और लौटे संकेत को मापता है। निष्क्रिय संवेदक पहले से मौजूद ऊर्जा दर्ज करता है।"
+        "explanation": "जीपीएस यानी ग्लोबल पोज़िशनिंग सिस्टम। इसमें कम से कम 24 काम करने वाले उपग्रह होते हैं।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਰਡਾਰ ਯੰਤਰ ਮਾਈਕ੍ਰੋਵੇਵ ਸੰਕੇਤ ਭੇਜਦਾ ਹੈ ਅਤੇ ਵਾਪਸ ਆਏ ਸੰਕੇਤ ਨੂੰ ਮਾਪਦਾ ਹੈ। ਇਸ ਨੂੰ ਕਿਵੇਂ ਵਰਗੀਕ੍ਰਿਤ ਕੀਤਾ ਜਾਵੇਗਾ?",
+        "stem": "ਮੋਬਾਈਲ ਫ਼ੋਨ ਉੱਤੇ ਥਾਂ ਲੱਭਣ ਵਾਲਾ ਜੀ.ਪੀ.ਐੱਸ. ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਹੈ?",
         "options": [
-          "ਉਪਗ੍ਰਹਿ-ਆਧਾਰਿਤ ਸਥਿਤੀ-ਨਿਰਧਾਰਣ ਯੰਤਰ",
-          "ਨਿਸ਼ਕਿਰਿਆ ਦੂਰ-ਸੰਵੇਦਨ ਯੰਤਰ",
-          "ਸਰਗਰਮ ਦੂਰ-ਸੰਵੇਦਨ ਯੰਤਰ",
-          "ਰਾਸਟਰ ਡਾਟਾ ਪਰਤ"
+          "ਰੂਸ",
+          "ਚੀਨ",
+          "ਅਮਰੀਕਾ",
+          "ਜਪਾਨ"
         ],
-        "explanation": "ਸਰਗਰਮ ਸੈਂਸਰ ਆਪਣੀ ਊਰਜਾ ਭੇਜਦਾ ਹੈ ਅਤੇ ਵਾਪਸ ਆਏ ਸੰਕੇਤ ਨੂੰ ਮਾਪਦਾ ਹੈ। ਨਿਸ਼ਕਿਰਿਆ ਸੈਂਸਰ ਪਹਿਲਾਂ ਤੋਂ ਮੌਜੂਦ ਊਰਜਾ ਦਰਜ ਕਰਦਾ ਹੈ।"
+        "explanation": "ਜੀ.ਪੀ.ਐੱਸ. ਯਾਨੀ ਗਲੋਬਲ ਪੋਜ਼ੀਸ਼ਨਿੰਗ ਸਿਸਟਮ। ਇਸ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ 24 ਕੰਮ ਕਰਦੇ ਉਪਗ੍ਰਹਿ ਹੁੰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP043-Q003",
     "cpId": "WGE-001-CP043",
-    "objective": "gis-purpose",
+    "objective": "gis-full-form",
     "difficulty": "Easy",
     "sourceIds": [
       "NCERT-GEOT-TECH",
@@ -96,41 +96,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "What is the main purpose of a geographic information system (GIS)?",
+        "stem": "What does GIS stand for?",
         "options": [
-          "To organise and analyse information linked to places",
-          "To measure air pressure at one station",
-          "To record only country names",
-          "To replace every field observation"
+          "Geographic Information System",
+          "General Indian Survey",
+          "Global Internet Service",
+          "Geological Institute of Science"
         ],
-        "explanation": "A GIS stores location-linked data in layers and helps users display and analyse spatial relationships."
+        "explanation": "It stores, studies and shows information that is linked to places on a map."
       },
       "hi": {
-        "stem": "भौगोलिक सूचना प्रणाली का मुख्य काम क्या है?",
+        "stem": "जीआईएस का पूरा नाम क्या है?",
         "options": [
-          "स्थानों से जुड़ी जानकारी को व्यवस्थित करना और उसका विश्लेषण करना",
-          "एक स्थान पर वायुदाब मापना",
-          "केवल देशों के नाम दर्ज करना",
-          "हर मैदानी निरीक्षण की जगह लेना"
+          "ज्योग्राफ़िक इन्फ़ॉर्मेशन सिस्टम",
+          "जनरल इंडियन सर्वे",
+          "ग्लोबल इंटरनेट सर्विस",
+          "जियोलॉजिकल इंस्टीट्यूट ऑफ़ साइंस"
         ],
-        "explanation": "भौगोलिक सूचना प्रणाली स्थान से जुड़ा आँकड़ा परतों में रखती है और स्थानिक संबंध दिखाने तथा जाँचने में मदद करती है।"
+        "explanation": "यह मानचित्र के स्थानों से जुड़ी सूचना को रखता, परखता और दिखाता है।"
       },
       "pa": {
-        "stem": "ਭੂਗੋਲਿਕ ਜਾਣਕਾਰੀ ਪ੍ਰਣਾਲੀ ਦਾ ਮੁੱਖ ਕੰਮ ਕੀ ਹੈ?",
+        "stem": "ਜੀ.ਆਈ.ਐੱਸ. ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
         "options": [
-          "ਥਾਵਾਂ ਨਾਲ ਜੁੜੀ ਜਾਣਕਾਰੀ ਨੂੰ ਵਿਵਸਥਿਤ ਕਰਨਾ ਅਤੇ ਉਸ ਦਾ ਵਿਸ਼ਲੇਸ਼ਣ ਕਰਨਾ",
-          "ਇੱਕ ਥਾਂ ਉੱਤੇ ਹਵਾ ਦਾ ਦਬਾਅ ਮਾਪਣਾ",
-          "ਸਿਰਫ਼ ਦੇਸ਼ਾਂ ਦੇ ਨਾਂ ਦਰਜ ਕਰਨਾ",
-          "ਹਰ ਜ਼ਮੀਨੀ ਨਿਰੀਖਣ ਦੀ ਥਾਂ ਲੈਣਾ"
+          "ਜੀਓਗ੍ਰਾਫ਼ਿਕ ਇਨਫ਼ਰਮੇਸ਼ਨ ਸਿਸਟਮ",
+          "ਜਨਰਲ ਇੰਡੀਅਨ ਸਰਵੇ",
+          "ਗਲੋਬਲ ਇੰਟਰਨੈੱਟ ਸਰਵਿਸ",
+          "ਜੀਓਲੌਜੀਕਲ ਇੰਸਟੀਚਿਊਟ ਆਫ਼ ਸਾਇੰਸ"
         ],
-        "explanation": "ਭੂਗੋਲਿਕ ਜਾਣਕਾਰੀ ਪ੍ਰਣਾਲੀ ਸਥਿਤੀ ਨਾਲ ਜੁੜਿਆ ਡਾਟਾ ਪਰਤਾਂ ਵਿੱਚ ਰੱਖਦੀ ਹੈ ਅਤੇ ਸਥਾਨਕ ਸੰਬੰਧ ਦਿਖਾਉਣ ਤੇ ਪਰਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਨਕਸ਼ੇ ਦੀਆਂ ਥਾਵਾਂ ਨਾਲ ਜੁੜੀ ਜਾਣਕਾਰੀ ਨੂੰ ਸਾਂਭਦਾ, ਪਰਖਦਾ ਅਤੇ ਦਿਖਾਉਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP043-Q004",
     "cpId": "WGE-001-CP043",
-    "objective": "vector-road-line",
+    "objective": "navic-country",
     "difficulty": "Easy",
     "sourceIds": [
       "NCERT-GEOT-TECH"
@@ -138,41 +138,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which vector form is best suited to showing a road on a digital map?",
+        "stem": "NavIC is the satellite navigation system of which country?",
         "options": [
-          "A grid of elevation cells",
-          "A shaded image pixel",
-          "A table with no coordinates",
-          "A line tracing the road’s route"
+          "China",
+          "Israel",
+          "Brazil",
+          "India"
         ],
-        "explanation": "Vector data represent features as points, lines or polygons. A road is naturally represented by a line."
+        "explanation": "It covers India and an area of about 1,500 km around it."
       },
       "hi": {
-        "stem": "डिजिटल मानचित्र पर सड़क दिखाने के लिए कौन-सा वेक्टर रूप सबसे उपयुक्त है?",
+        "stem": "नाविक किस देश की उपग्रह नौसंचालन प्रणाली है?",
         "options": [
-          "ऊँचाई वाली कोशिकाओं का जाल",
-          "चित्र का छायांकित पिक्सेल",
-          "निर्देशांकों के बिना तालिका",
-          "सड़क के मार्ग को दर्शाती रेखा"
+          "चीन",
+          "इज़राइल",
+          "ब्राज़ील",
+          "भारत"
         ],
-        "explanation": "वेक्टर आँकड़े वस्तुओं को बिंदु, रेखा या बहुभुज के रूप में दिखाते हैं। सड़क को रेखा से दिखाना स्वाभाविक है।"
+        "explanation": "यह भारत और उसके चारों ओर लगभग 1,500 कि.मी. के क्षेत्र के लिए है।"
       },
       "pa": {
-        "stem": "ਡਿਜ਼ੀਟਲ ਨਕਸ਼ੇ ਉੱਤੇ ਸੜਕ ਦਿਖਾਉਣ ਲਈ ਕਿਹੜਾ ਵੈਕਟਰ ਰੂਪ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਹੈ?",
+        "stem": "ਨਾਵਿਕ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਉਪਗ੍ਰਹਿ ਰਾਹ-ਦਸੇਰਾ ਪ੍ਰਣਾਲੀ ਹੈ?",
         "options": [
-          "ਉਚਾਈ ਵਾਲੇ ਖਾਨਿਆਂ ਦਾ ਜਾਲ",
-          "ਚਿੱਤਰ ਦਾ ਛਾਂਦਾਰ ਪਿਕਸਲ",
-          "ਕੋਆਰਡੀਨੇਟਾਂ ਤੋਂ ਬਿਨਾਂ ਸਾਰਣੀ",
-          "ਸੜਕ ਦੇ ਰਸਤੇ ਨੂੰ ਦਰਸਾਉਂਦੀ ਰੇਖਾ"
+          "ਚੀਨ",
+          "ਇਜ਼ਰਾਈਲ",
+          "ਬ੍ਰਾਜ਼ੀਲ",
+          "ਭਾਰਤ"
         ],
-        "explanation": "ਵੈਕਟਰ ਡਾਟਾ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਨੂੰ ਬਿੰਦੂ, ਰੇਖਾ ਜਾਂ ਬਹੁਭੁਜ ਵਜੋਂ ਦਰਸਾਉਂਦਾ ਹੈ। ਸੜਕ ਨੂੰ ਰੇਖਾ ਵਜੋਂ ਦਿਖਾਉਣਾ ਸੁਭਾਵਿਕ ਹੈ।"
+        "explanation": "ਇਹ ਭਾਰਤ ਅਤੇ ਉਸ ਦੁਆਲੇ ਲਗਭਗ 1,500 ਕਿ.ਮੀ. ਦੇ ਇਲਾਕੇ ਲਈ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP043-Q005",
     "cpId": "WGE-001-CP043",
-    "objective": "raster-elevation",
+    "objective": "bhuvan-isro",
     "difficulty": "Easy",
     "sourceIds": [
       "NCERT-GEOT-TECH"
@@ -180,41 +180,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "How does raster data commonly represent a continuous surface such as elevation?",
+        "stem": "'Bhuvan', a website that shows maps and satellite images of India, is run by:",
         "options": [
-          "As a list of place names",
-          "As a grid of cells, each storing a value",
-          "As a single route line",
-          "As a set of country capitals"
+          "Google",
+          "ISRO",
+          "Indian Railways",
+          "Reserve Bank of India"
         ],
-        "explanation": "Raster data divide space into cells. A value in each cell can represent elevation or another continuous measurement."
+        "explanation": "It was started in 2009."
       },
       "hi": {
-        "stem": "ऊँचाई जैसी सतत सतह को रास्टर आँकड़े आम तौर पर कैसे दिखाते हैं?",
+        "stem": "भारत के मानचित्र और उपग्रह चित्र दिखाने वाली वेबसाइट 'भुवन' कौन चलाता है?",
         "options": [
-          "स्थान-नामों की सूची के रूप में",
-          "कोशिकाओं के जाल के रूप में, जिनमें हर कोशिका एक मान रखती है",
-          "एक मार्ग-रेखा के रूप में",
-          "देशों की राजधानियों के समूह के रूप में"
+          "गूगल",
+          "इसरो",
+          "भारतीय रेल",
+          "भारतीय रिज़र्व बैंक"
         ],
-        "explanation": "रास्टर आँकड़े स्थान को कोशिकाओं में बाँटते हैं। हर कोशिका का मान ऊँचाई या किसी अन्य सतत माप को दिखा सकता है।"
+        "explanation": "यह 2009 में शुरू हुई।"
       },
       "pa": {
-        "stem": "ਉਚਾਈ ਵਰਗੀ ਲਗਾਤਾਰ ਸਤਹ ਨੂੰ ਰਾਸਟਰ ਡਾਟਾ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਵੇਂ ਦਿਖਾਉਂਦਾ ਹੈ?",
+        "stem": "ਭਾਰਤ ਦੇ ਨਕਸ਼ੇ ਅਤੇ ਉਪਗ੍ਰਹਿ ਤਸਵੀਰਾਂ ਦਿਖਾਉਣ ਵਾਲੀ ਵੈੱਬਸਾਈਟ 'ਭੁਵਨ' ਕੌਣ ਚਲਾਉਂਦਾ ਹੈ?",
         "options": [
-          "ਥਾਵਾਂ ਦੇ ਨਾਂਵਾਂ ਦੀ ਸੂਚੀ ਵਜੋਂ",
-          "ਖਾਨਿਆਂ ਦੇ ਜਾਲ ਵਜੋਂ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਹਰ ਖਾਨਾ ਇੱਕ ਮੁੱਲ ਰੱਖਦਾ ਹੈ",
-          "ਇੱਕ ਰਸਤਾ-ਰੇਖਾ ਵਜੋਂ",
-          "ਦੇਸ਼ਾਂ ਦੀਆਂ ਰਾਜਧਾਨੀਆਂ ਦੇ ਸਮੂਹ ਵਜੋਂ"
+          "ਗੂਗਲ",
+          "ਇਸਰੋ",
+          "ਭਾਰਤੀ ਰੇਲ",
+          "ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ"
         ],
-        "explanation": "ਰਾਸਟਰ ਡਾਟਾ ਥਾਂ ਨੂੰ ਖਾਨਿਆਂ ਵਿੱਚ ਵੰਡਦਾ ਹੈ। ਹਰ ਖਾਨੇ ਦਾ ਮੁੱਲ ਉਚਾਈ ਜਾਂ ਕਿਸੇ ਹੋਰ ਲਗਾਤਾਰ ਮਾਪ ਨੂੰ ਦਰਸਾ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਇਹ 2009 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP043-Q006",
     "cpId": "WGE-001-CP043",
-    "objective": "attribute-table",
+    "objective": "pixel-term",
     "difficulty": "Easy",
     "sourceIds": [
       "NCERT-GEOT-TECH"
@@ -222,125 +222,125 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "In a GIS layer of lakes, which entry is an attribute rather than a location shape?",
+        "stem": "The smallest unit of a digital image is called a:",
         "options": [
-          "The lake outline",
-          "The shoreline coordinates",
-          "The lake’s name and water type",
-          "The line joining nearby lakes"
+          "Hectare",
+          "Contour",
+          "Pixel",
+          "Legend"
         ],
-        "explanation": "Geometry describes where a feature is and what shape it has. Attributes store descriptive facts linked to it, such as name or type."
+        "explanation": "The smaller the area covered by one pixel, the clearer the satellite image."
       },
       "hi": {
-        "stem": "झीलों की भौगोलिक सूचना प्रणाली परत में कौन-सी प्रविष्टि स्थानिक आकृति के बजाय विशेषता है?",
+        "stem": "डिजिटल चित्र की सबसे छोटी इकाई क्या कहलाती है?",
         "options": [
-          "झील की सीमा",
-          "तट के निर्देशांक",
-          "झील का नाम और जल का प्रकार",
-          "पास की झीलों को जोड़ती रेखा"
+          "हेक्टेयर",
+          "समोच्च रेखा",
+          "पिक्सेल",
+          "संकेत सूची"
         ],
-        "explanation": "ज्यामिति बताती है कि वस्तु कहाँ है और उसका आकार क्या है। विशेषताएँ उससे जुड़ी जानकारी, जैसे नाम या प्रकार, रखती हैं।"
+        "explanation": "एक पिक्सेल जितने छोटे क्षेत्र को दिखाए, उपग्रह चित्र उतना स्पष्ट होता है।"
       },
       "pa": {
-        "stem": "ਝੀਲਾਂ ਦੀ ਭੂਗੋਲਿਕ ਜਾਣਕਾਰੀ ਪ੍ਰਣਾਲੀ ਪਰਤ ਵਿੱਚ ਕਿਹੜੀ ਐਂਟਰੀ ਸਥਾਨਿਕ ਆਕਾਰ ਦੀ ਬਜਾਏ ਵੇਰਵੇ ਵਾਲੀ ਜਾਣਕਾਰੀ ਹੈ?",
+        "stem": "ਡਿਜੀਟਲ ਤਸਵੀਰ ਦੀ ਸਭ ਤੋਂ ਛੋਟੀ ਇਕਾਈ ਕੀ ਅਖਵਾਉਂਦੀ ਹੈ?",
         "options": [
-          "ਝੀਲ ਦੀ ਹੱਦ",
-          "ਕੰਢੇ ਦੇ ਕੋਆਰਡੀਨੇਟ",
-          "ਝੀਲ ਦਾ ਨਾਂ ਅਤੇ ਪਾਣੀ ਦੀ ਕਿਸਮ",
-          "ਨੇੜਲੀਆਂ ਝੀਲਾਂ ਨੂੰ ਜੋੜਦੀ ਰੇਖਾ"
+          "ਹੈਕਟੇਅਰ",
+          "ਕੰਟੂਰ ਰੇਖਾ",
+          "ਪਿਕਸਲ",
+          "ਚਿੰਨ੍ਹ-ਸੂਚੀ"
         ],
-        "explanation": "ਜਿਆਮਿਤੀ ਦੱਸਦੀ ਹੈ ਕਿ ਝੀਲ ਕਿੱਥੇ ਹੈ ਅਤੇ ਉਸ ਦੀ ਸ਼ਕਲ ਕੀ ਹੈ। ਇਸ ਨਾਲ ਜੁੜੇ ਵੇਰਵਿਆਂ ਵਿੱਚ ਝੀਲ ਦਾ ਨਾਂ ਜਾਂ ਪਾਣੀ ਦੀ ਕਿਸਮ ਆਉਂਦੀ ਹੈ।"
+        "explanation": "ਇੱਕ ਪਿਕਸਲ ਜਿੰਨਾ ਛੋਟਾ ਇਲਾਕਾ ਦਿਖਾਵੇ, ਉਪਗ੍ਰਹਿ ਤਸਵੀਰ ਓਨੀ ਸਾਫ਼ ਹੁੰਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP043-Q007",
     "cpId": "WGE-001-CP043",
-    "objective": "gis-overlay-hazard",
+    "objective": "nisar-partners",
     "difficulty": "Medium",
     "sourceIds": [
-      "NCERT-GEOT-TECH"
+      "NRSC-NISAR"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A planner overlays flood zones with settlement locations. Which question can this analysis answer most directly?",
+        "stem": "NISAR, a radar satellite launched in July 2025, is a joint mission of ISRO and:",
         "options": [
-          "Which settlements lie inside the mapped flood zones?",
-          "Which settlements have the greatest population density?",
-          "Which settlements changed land cover between two image dates?",
-          "Which settlements lie beyond a chosen distance from a river?"
+          "NASA",
+          "European Space Agency",
+          "Roscosmos",
+          "JAXA"
         ],
-        "explanation": "Overlay analysis compares features from different layers. It can identify settlements that intersect a mapped hazard zone."
+        "explanation": "It can detect very small movements of land and ice through clouds and at night."
       },
       "hi": {
-        "stem": "एक योजनाकार बाढ़-क्षेत्रों को बस्तियों के स्थानों पर अध्यारोपित करता है। यह विश्लेषण किस प्रश्न का सबसे सीधा उत्तर दे सकता है?",
+        "stem": "जुलाई 2025 में छोड़ा गया रडार उपग्रह निसार इसरो और किसका साझा मिशन है?",
         "options": [
-          "कौन-सी बस्तियाँ मानचित्रित बाढ़-क्षेत्रों के भीतर हैं?",
-          "किन बस्तियों का जनसंख्या घनत्व सबसे अधिक है?",
-          "दो चित्रों की तिथियों के बीच किन बस्तियों का भूमि-आवरण बदला?",
-          "कौन-सी बस्तियाँ नदी से चुनी गई दूरी से बाहर हैं?"
+          "नासा",
+          "यूरोपीय अंतरिक्ष एजेंसी",
+          "रोस्कोस्मोस",
+          "जाक्सा"
         ],
-        "explanation": "अध्यारोपण विश्लेषण अलग-अलग परतों की वस्तुओं के स्थानों की तुलना करता है। इससे बाढ़-क्षेत्र में आने वाली बस्तियाँ पहचानी जा सकती हैं।"
+        "explanation": "यह बादलों के पार और रात में भी भूमि और बर्फ की बहुत छोटी हलचल पकड़ सकता है।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਯੋਜਨਾਕਾਰ ਹੜ੍ਹ-ਖੇਤਰਾਂ ਨੂੰ ਬਸਤੀਆਂ ਦੀਆਂ ਸਥਿਤੀਆਂ ਉੱਤੇ ਰੱਖ ਕੇ ਵੇਖਦਾ ਹੈ। ਇਹ ਵਿਸ਼ਲੇਸ਼ਣ ਕਿਹੜੇ ਸਵਾਲ ਦਾ ਸਿੱਧਾ ਜਵਾਬ ਦੇ ਸਕਦਾ ਹੈ?",
+        "stem": "ਜੁਲਾਈ 2025 ਵਿੱਚ ਛੱਡਿਆ ਰਾਡਾਰ ਉਪਗ੍ਰਹਿ ਨਿਸਾਰ ਇਸਰੋ ਅਤੇ ਹੋਰ ਕਿਸ ਦਾ ਸਾਂਝਾ ਮਿਸ਼ਨ ਹੈ?",
         "options": [
-          "ਕਿਹੜੀਆਂ ਬਸਤੀਆਂ ਨਕਸ਼ੇ ਉੱਤੇ ਦਰਸਾਏ ਹੜ੍ਹ-ਖੇਤਰਾਂ ਦੇ ਅੰਦਰ ਹਨ?",
-          "ਕਿਹੜੀਆਂ ਬਸਤੀਆਂ ਦੀ ਆਬਾਦੀ ਘਣਤਾ ਸਭ ਤੋਂ ਵੱਧ ਹੈ?",
-          "ਦੋ ਚਿੱਤਰਾਂ ਦੀਆਂ ਤਰੀਕਾਂ ਵਿਚਕਾਰ ਕਿਹੜੀਆਂ ਬਸਤੀਆਂ ਦਾ ਭੂਮੀ-ਢੱਕਣ ਬਦਲਿਆ?",
-          "ਕਿਹੜੀਆਂ ਬਸਤੀਆਂ ਦਰਿਆ ਤੋਂ ਚੁਣੀ ਦੂਰੀ ਤੋਂ ਬਾਹਰ ਹਨ?"
+          "ਨਾਸਾ",
+          "ਯੂਰਪੀ ਪੁਲਾੜ ਏਜੰਸੀ",
+          "ਰੋਸਕੋਸਮੋਸ",
+          "ਜਾਕਸਾ"
         ],
-        "explanation": "ਵੱਖ-ਵੱਖ ਨਕਸ਼ਾ-ਪਰਤਾਂ ਨੂੰ ਇਕੱਠਾ ਵੇਖਣ ਨਾਲ ਉਨ੍ਹਾਂ ਵਿੱਚ ਦਰਜ ਚੀਜ਼ਾਂ ਦੇ ਟਿਕਾਣਿਆਂ ਦੀ ਤੁਲਨਾ ਹੁੰਦੀ ਹੈ। ਇਸ ਨਾਲ ਹੜ੍ਹ-ਖੇਤਰ ਵਿੱਚ ਆਉਣ ਵਾਲੀਆਂ ਬਸਤੀਆਂ ਲੱਭੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ।"
+        "explanation": "ਇਹ ਬੱਦਲਾਂ ਦੇ ਪਾਰ ਅਤੇ ਰਾਤ ਨੂੰ ਵੀ ਧਰਤੀ ਅਤੇ ਬਰਫ਼ ਦੀ ਬਹੁਤ ਛੋਟੀ ਹਿਲਜੁਲ ਫੜ ਸਕਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP043-Q008",
     "cpId": "WGE-001-CP043",
-    "objective": "buffer-analysis",
+    "objective": "eos-05-first",
     "difficulty": "Medium",
     "sourceIds": [
-      "NCERT-GEOT-TECH"
+      "ISRO-EOS-05"
     ],
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "A team needs to identify all land within a fixed distance of a wildlife corridor. Which GIS operation fits the task?",
+        "stem": "Which is India's first imaging satellite for geosynchronous orbit, launched in September 2026?",
         "options": [
-          "Change the map projection",
-          "Sort places by name",
-          "Convert every feature to a point",
-          "Create a buffer around the corridor"
+          "EOS-06",
+          "Cartosat-3",
+          "INSAT-3DS",
+          "EOS-05"
         ],
-        "explanation": "A buffer creates a zone at a chosen distance around a feature. That zone can then be compared with other map layers."
+        "explanation": "It was launched by GSLV-F17 from Sriharikota."
       },
       "hi": {
-        "stem": "एक दल वन्यजीव गलियारे से निश्चित दूरी के भीतर की भूमि पहचानना चाहता है। कौन-सी भौगोलिक सूचना प्रणाली क्रिया उपयुक्त है?",
+        "stem": "सितंबर 2026 में छोड़ा गया, भूतुल्यकालिक कक्षा के लिए भारत का पहला चित्र लेने वाला उपग्रह कौन-सा है?",
         "options": [
-          "मानचित्र प्रक्षेप बदलना",
-          "स्थान-नामों को क्रम में रखना",
-          "हर वस्तु को बिंदु में बदलना",
-          "गलियारे के चारों ओर दूरी-क्षेत्र बनाना"
+          "ईओएस-06",
+          "कार्टोसैट-3",
+          "इनसैट-3डीएस",
+          "ईओएस-05"
         ],
-        "explanation": "दूरी-क्षेत्र किसी वस्तु के चारों ओर चुनी गई दूरी का क्षेत्र बनाता है। फिर उसकी तुलना अन्य मानचित्र परतों से की जा सकती है।"
+        "explanation": "इसे श्रीहरिकोटा से जीएसएलवी-एफ़17 ने छोड़ा।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਟੀਮ ਜੰਗਲੀ ਜੀਵ ਗਲਿਆਰੇ ਤੋਂ ਨਿਰਧਾਰਤ ਦੂਰੀ ਅੰਦਰਲੀ ਜ਼ਮੀਨ ਪਛਾਣਨਾ ਚਾਹੁੰਦੀ ਹੈ। ਕਿਹੜੀ ਭੂਗੋਲਿਕ ਜਾਣਕਾਰੀ ਪ੍ਰਣਾਲੀ ਕਿਰਿਆ ਢੁਕਵੀਂ ਹੈ?",
+        "stem": "ਸਤੰਬਰ 2026 ਵਿੱਚ ਛੱਡਿਆ, ਧਰਤੀ ਦੇ ਬਰਾਬਰ ਘੁੰਮਣ ਵਾਲੇ ਪੰਧ ਲਈ ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਤਸਵੀਰਾਂ ਲੈਣ ਵਾਲਾ ਉਪਗ੍ਰਹਿ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਨਕਸ਼ਾ ਪ੍ਰਕਸ਼ੇਪ ਬਦਲਣਾ",
-          "ਥਾਵਾਂ ਦੇ ਨਾਂ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖਣਾ",
-          "ਹਰ ਵਿਸ਼ੇਸ਼ਤਾ ਨੂੰ ਬਿੰਦੂ ਬਣਾਉਣਾ",
-          "ਗਲਿਆਰੇ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਦੂਰੀ-ਖੇਤਰ ਬਣਾਉਣਾ"
+          "ਈ.ਓ.ਐੱਸ.-06",
+          "ਕਾਰਟੋਸੈਟ-3",
+          "ਇਨਸੈਟ-3ਡੀ.ਐੱਸ.",
+          "ਈ.ਓ.ਐੱਸ.-05"
         ],
-        "explanation": "ਇਸ ਕਿਰਿਆ ਨਾਲ ਨਕਸ਼ੇ ਵਾਲੀ ਵਿਸ਼ੇਸ਼ਤਾ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਨਿਰਧਾਰਤ ਦੂਰੀ ਤੱਕ ਖੇਤਰ ਬਣਦਾ ਹੈ। ਫਿਰ ਇਸ ਦੀ ਹੋਰ ਨਕਸ਼ਾ-ਪਰਤਾਂ ਨਾਲ ਤੁਲਨਾ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਇਸ ਨੂੰ ਸ੍ਰੀਹਰੀਕੋਟਾ ਤੋਂ ਜੀ.ਐੱਸ.ਐੱਲ.ਵੀ.-ਐੱਫ਼17 ਨੇ ਛੱਡਿਆ।"
       }
     }
   },
   {
     "id": "WGE-001-CP043-Q009",
     "cpId": "WGE-001-CP043",
-    "objective": "spatial-resolution",
+    "objective": "geostationary-height",
     "difficulty": "Medium",
     "sourceIds": [
       "NCERT-GEOT-TECH"
@@ -348,41 +348,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Two satellite images cover the same area. Which one has finer spatial resolution?",
+        "stem": "Geostationary satellites stay above one place on the Equator at a height of about:",
         "options": [
-          "The one that revisits the area more often",
-          "The one that records more wavelength bands",
-          "The one that can distinguish smaller ground features",
-          "The one that stores more place names"
+          "800 km",
+          "3,600 km",
+          "36,000 km",
+          "3,60,000 km"
         ],
-        "explanation": "Spatial resolution concerns the size of the smallest ground features an image can distinguish. Finer resolution reveals smaller details."
+        "explanation": "They take 24 hours to go around the Earth, the same time as the Earth's rotation."
       },
       "hi": {
-        "stem": "दो उपग्रह चित्र एक ही क्षेत्र दिखाते हैं। किसकी स्थानिक विभेदन क्षमता अधिक सूक्ष्म है?",
+        "stem": "भूस्थिर उपग्रह भूमध्य रेखा के एक ही स्थान के ऊपर लगभग कितनी ऊँचाई पर रहते हैं?",
         "options": [
-          "जो क्षेत्र पर अधिक बार लौटता है",
-          "जो अधिक तरंगदैर्घ्य पट्टियाँ दर्ज करता है",
-          "जो धरातल की छोटी वस्तुओं को अलग पहचान सकता है",
-          "जो अधिक स्थान-नाम रखता है"
+          "800 कि.मी.",
+          "3,600 कि.मी.",
+          "36,000 कि.मी.",
+          "3,60,000 कि.मी."
         ],
-        "explanation": "स्थानिक विभेदन बताता है कि चित्र धरातल की कितनी छोटी वस्तु अलग पहचान सकता है। अधिक सूक्ष्म विभेदन में छोटे विवरण दिखते हैं।"
+        "explanation": "ये 24 घंटे में पृथ्वी का चक्कर लगाते हैं, जो पृथ्वी के घूर्णन का समय भी है।"
       },
       "pa": {
-        "stem": "ਦੋ ਉਪਗ੍ਰਹਿ ਚਿੱਤਰ ਇੱਕੋ ਖੇਤਰ ਦਿਖਾਉਂਦੇ ਹਨ। ਕਿਸ ਦਾ ਸਥਾਨਕ ਵਿਭੇਦਨ ਵਧੇਰੇ ਬਰੀਕ ਹੈ?",
+        "stem": "ਧਰਤੀ ਦੇ ਮੁਕਾਬਲੇ ਸਥਿਰ ਰਹਿਣ ਵਾਲੇ ਉਪਗ੍ਰਹਿ ਭੂ-ਮੱਧ ਰੇਖਾ ਦੀ ਇੱਕੋ ਥਾਂ ਉੱਪਰ ਲਗਭਗ ਕਿੰਨੀ ਉਚਾਈ ਉੱਤੇ ਰਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਜੋ ਖੇਤਰ ਉੱਤੇ ਵਧੇਰੇ ਵਾਰ ਮੁੜ ਆਉਂਦਾ ਹੈ",
-          "ਜੋ ਵਧੇਰੇ ਤਰੰਗ-ਲੰਬਾਈ ਪੱਟੀਆਂ ਦਰਜ ਕਰਦਾ ਹੈ",
-          "ਜੋ ਧਰਤੀ ਉੱਤੇ ਛੋਟੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਨੂੰ ਵੱਖਰਾ ਪਛਾਣ ਸਕਦਾ ਹੈ",
-          "ਜੋ ਵਧੇਰੇ ਥਾਂਵਾਂ ਦੇ ਨਾਂ ਸੰਭਾਲਦਾ ਹੈ"
+          "800 ਕਿ.ਮੀ.",
+          "3,600 ਕਿ.ਮੀ.",
+          "36,000 ਕਿ.ਮੀ.",
+          "3,60,000 ਕਿ.ਮੀ."
         ],
-        "explanation": "ਸਥਾਨਕ ਵਿਭੇਦਨ ਦੱਸਦਾ ਹੈ ਕਿ ਚਿੱਤਰ ਧਰਤੀ ਉੱਤੇ ਕਿੰਨੀ ਛੋਟੀ ਵਿਸ਼ੇਸ਼ਤਾ ਨੂੰ ਵੱਖਰਾ ਪਛਾਣ ਸਕਦਾ ਹੈ। ਬਰੀਕ ਵਿਭੇਦਨ ਨਾਲ ਛੋਟੇ ਵੇਰਵੇ ਦਿਸਦੇ ਹਨ।"
+        "explanation": "ਇਹ 24 ਘੰਟਿਆਂ ਵਿੱਚ ਧਰਤੀ ਦਾ ਚੱਕਰ ਲਾਉਂਦੇ ਹਨ, ਜੋ ਧਰਤੀ ਦੇ ਆਪਣੇ ਘੁੰਮਣ ਦਾ ਸਮਾਂ ਵੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP043-Q010",
     "cpId": "WGE-001-CP043",
-    "objective": "temporal-resolution",
+    "objective": "radar-advantage",
     "difficulty": "Medium",
     "sourceIds": [
       "NCERT-GEOT-TECH"
@@ -390,41 +390,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "A satellite records the same region every few days. Which image property does this repeat schedule describe?",
+        "stem": "Which type of satellite sensor can take images at night and through clouds?",
         "options": [
-          "Spatial resolution",
-          "Temporal resolution",
-          "Map scale",
-          "Spectral resolution"
+          "Ordinary camera",
+          "Radar",
+          "Telescope",
+          "Thermometer"
         ],
-        "explanation": "Temporal resolution describes how often a sensor can observe the same area. Frequent revisits help track change over time."
+        "explanation": "It sends out its own radio waves and records the waves that come back."
       },
       "hi": {
-        "stem": "एक उपग्रह हर कुछ दिनों में उसी क्षेत्र का चित्र लेता है। यह दोहराव किस चित्र-गुण को दर्शाता है?",
+        "stem": "कौन-सा उपग्रह संवेदक रात में और बादलों के पार भी चित्र ले सकता है?",
         "options": [
-          "स्थानिक विभेदन",
-          "कालिक विभेदन",
-          "मानचित्र मापनी",
-          "वर्णक्रमीय विभेदन"
+          "साधारण कैमरा",
+          "रडार",
+          "दूरबीन",
+          "तापमापी"
         ],
-        "explanation": "कालिक विभेदन बताता है कि संवेदक उसी क्षेत्र को कितनी बार देख सकता है। बार-बार चित्र मिलने से समय के साथ बदलाव पहचाना जा सकता है।"
+        "explanation": "यह अपनी रेडियो तरंगें भेजता है और लौटकर आने वाली तरंगें दर्ज करता है।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਉਪਗ੍ਰਹਿ ਹਰ ਕੁਝ ਦਿਨਾਂ ਬਾਅਦ ਉਸੇ ਖੇਤਰ ਦਾ ਚਿੱਤਰ ਲੈਂਦਾ ਹੈ। ਇਹ ਦੁਹਰਾਇਆ ਸਮਾਂ-ਕ੍ਰਮ ਚਿੱਤਰ ਦੇ ਕਿਹੜੇ ਗੁਣ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ?",
+        "stem": "ਕਿਹੜਾ ਉਪਗ੍ਰਹਿ ਸੈਂਸਰ ਰਾਤ ਨੂੰ ਅਤੇ ਬੱਦਲਾਂ ਦੇ ਪਾਰ ਵੀ ਤਸਵੀਰਾਂ ਲੈ ਸਕਦਾ ਹੈ?",
         "options": [
-          "ਸਥਾਨਕ ਵਿਭੇਦਨ",
-          "ਸਮੇਂ-ਸਬੰਧੀ ਵਿਭੇਦਨ",
-          "ਨਕਸ਼ੇ ਦਾ ਮਾਪ",
-          "ਵਰਣਕ੍ਰਮੀ ਵਿਭੇਦਨ"
+          "ਸਾਧਾਰਨ ਕੈਮਰਾ",
+          "ਰਾਡਾਰ",
+          "ਦੂਰਬੀਨ",
+          "ਥਰਮਾਮੀਟਰ"
         ],
-        "explanation": "ਸਮੇਂ-ਸਬੰਧੀ ਵਿਭੇਦਨ ਦੱਸਦਾ ਹੈ ਕਿ ਸੈਂਸਰ ਇੱਕੋ ਖੇਤਰ ਨੂੰ ਕਿੰਨੀ ਵਾਰ ਵੇਖ ਸਕਦਾ ਹੈ। ਵਾਰ-ਵਾਰ ਚਿੱਤਰ ਮਿਲਣ ਨਾਲ ਸਮੇਂ ਦੇ ਨਾਲ ਤਬਦੀਲੀ ਪਤਾ ਲੱਗਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਆਪਣੀਆਂ ਰੇਡੀਓ ਤਰੰਗਾਂ ਭੇਜਦਾ ਹੈ ਅਤੇ ਮੁੜ ਕੇ ਆਉਂਦੀਆਂ ਤਰੰਗਾਂ ਦਰਜ ਕਰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP043-Q011",
     "cpId": "WGE-001-CP043",
-    "objective": "satellite-positioning-versus-gis",
+    "objective": "gps-min-satellites",
     "difficulty": "Hard",
     "sourceIds": [
       "NCERT-GEOT-TECH"
@@ -432,41 +432,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "A navigation receiver estimates a team’s position from satellite signals, and GIS compares it with mapped roads. Which statement correctly describes the two tools?",
+        "stem": "At least how many satellites must a GPS receiver use to find its exact position and height?",
         "options": [
-          "GIS receives navigation signals; the receiver stores thematic map layers",
-          "Remote sensing calculates the team’s coordinates; GIS emits radar pulses",
-          "A map projection locates the receiver; the navigation system stores road attributes",
-          "The receiver estimates location; GIS stores and analyses it with road data"
+          "1",
+          "2",
+          "12",
+          "4"
         ],
-        "explanation": "Satellite positioning estimates the receiver’s location from navigation signals. GIS can then compare those coordinates with mapped road layers."
+        "explanation": "Three give the position, and the fourth corrects the error in the receiver's clock."
       },
       "hi": {
-        "stem": "एक नौवहन यंत्र उपग्रह संकेतों से दल की स्थिति निकालता है और भौगोलिक सूचना प्रणाली उसकी तुलना मानचित्रित सड़कों से करती है। दोनों साधनों का सही वर्णन कौन-सा है?",
+        "stem": "सही स्थिति और ऊँचाई जानने के लिए जीपीएस यंत्र को कम से कम कितने उपग्रह चाहिए?",
         "options": [
-          "भौगोलिक सूचना प्रणाली नौवहन संकेत लेती है; स्थिति-निर्धारण यंत्र विषयगत परतें रखता है",
-          "सुदूर संवेदन दल के निर्देशांक निकालता है; भौगोलिक सूचना प्रणाली रडार संकेत भेजती है",
-          "मानचित्र प्रक्षेप यंत्र का स्थान बताता है; नौवहन प्रणाली सड़क की विशेषताएँ रखती है",
-          "स्थिति-निर्धारण यंत्र स्थान निकालता है; भौगोलिक सूचना प्रणाली उसे सड़क आँकड़ों के साथ रखकर जाँचती है"
+          "1",
+          "2",
+          "12",
+          "4"
         ],
-        "explanation": "उपग्रह-आधारित स्थिति-निर्धारण यंत्र नौवहन संकेतों से अपना स्थान निकालता है। फिर भौगोलिक सूचना प्रणाली इन निर्देशांकों की तुलना मानचित्रित सड़क-परत से कर सकती है।"
+        "explanation": "तीन से स्थिति मिलती है और चौथा यंत्र की घड़ी की त्रुटि ठीक करता है।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਨੈਵੀਗੇਸ਼ਨ ਯੰਤਰ ਉਪਗ੍ਰਹਿ ਸੰਕੇਤਾਂ ਤੋਂ ਟੀਮ ਦੀ ਸਥਿਤੀ ਲੱਭਦਾ ਹੈ ਅਤੇ ਭੂਗੋਲਿਕ ਜਾਣਕਾਰੀ ਪ੍ਰਣਾਲੀ ਇਸ ਦੀ ਤੁਲਨਾ ਨਕਸ਼ੇ ਵਾਲੀਆਂ ਸੜਕਾਂ ਨਾਲ ਕਰਦੀ ਹੈ। ਦੋਵਾਂ ਸਾਧਨਾਂ ਦਾ ਠੀਕ ਵਰਣਨ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਸਹੀ ਥਾਂ ਅਤੇ ਉਚਾਈ ਜਾਣਨ ਲਈ ਜੀ.ਪੀ.ਐੱਸ. ਯੰਤਰ ਨੂੰ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੇ ਉਪਗ੍ਰਹਿ ਚਾਹੀਦੇ ਹਨ?",
         "options": [
-          "ਭੂਗੋਲਿਕ ਜਾਣਕਾਰੀ ਪ੍ਰਣਾਲੀ ਨੈਵੀਗੇਸ਼ਨ ਸੰਕੇਤ ਲੈਂਦੀ ਹੈ; ਸਥਿਤੀ-ਨਿਰਧਾਰਣ ਯੰਤਰ ਵਿਸ਼ਾ-ਪਰਤਾਂ ਸੰਭਾਲਦਾ ਹੈ",
-          "ਦੂਰ-ਸੰਵੇਦਨ ਟੀਮ ਦੇ ਕੋਆਰਡੀਨੇਟ ਕੱਢਦਾ ਹੈ; ਭੂਗੋਲਿਕ ਜਾਣਕਾਰੀ ਪ੍ਰਣਾਲੀ ਰਡਾਰ ਸੰਕੇਤ ਭੇਜਦੀ ਹੈ",
-          "ਨਕਸ਼ਾ ਪ੍ਰਕਸ਼ੇਪ ਯੰਤਰ ਦੀ ਸਥਿਤੀ ਦੱਸਦਾ ਹੈ; ਨੈਵੀਗੇਸ਼ਨ ਪ੍ਰਣਾਲੀ ਸੜਕਾਂ ਦੇ ਵੇਰਵੇ ਸੰਭਾਲਦੀ ਹੈ",
-          "ਸਥਿਤੀ-ਨਿਰਧਾਰਣ ਯੰਤਰ ਥਾਂ ਲੱਭਦਾ ਹੈ; ਭੂਗੋਲਿਕ ਜਾਣਕਾਰੀ ਪ੍ਰਣਾਲੀ ਇਸ ਨੂੰ ਸੜਕ ਡਾਟਾ ਨਾਲ ਰੱਖ ਕੇ ਪਰਖਦੀ ਹੈ"
+          "1",
+          "2",
+          "12",
+          "4"
         ],
-        "explanation": "ਉਪਗ੍ਰਹਿ-ਆਧਾਰਿਤ ਸਥਿਤੀ-ਨਿਰਧਾਰਣ ਯੰਤਰ ਨੈਵੀਗੇਸ਼ਨ ਸੰਕੇਤਾਂ ਤੋਂ ਆਪਣੀ ਸਥਿਤੀ ਲੱਭਦਾ ਹੈ। ਫਿਰ ਭੂਗੋਲਿਕ ਜਾਣਕਾਰੀ ਪ੍ਰਣਾਲੀ ਇਨ੍ਹਾਂ ਕੋਆਰਡੀਨੇਟਾਂ ਦੀ ਤੁਲਨਾ ਨਕਸ਼ੇ ਵਾਲੀ ਸੜਕ ਪਰਤ ਨਾਲ ਕਰ ਸਕਦੀ ਹੈ।"
+        "explanation": "ਤਿੰਨ ਨਾਲ ਥਾਂ ਪਤਾ ਲੱਗਦੀ ਹੈ ਅਤੇ ਚੌਥਾ ਯੰਤਰ ਦੀ ਘੜੀ ਦੀ ਗ਼ਲਤੀ ਠੀਕ ਕਰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP043-Q012",
     "cpId": "WGE-001-CP043",
-    "objective": "site-suitability-overlay",
+    "objective": "satellite-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "NCERT-GEOT-TECH",
@@ -475,34 +475,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A city is comparing sites for an emergency centre. It must be outside mapped flood zones, near main roads and within reach of dense settlements. Which approach best supports the decision?",
+        "stem": "Consider the following statements:\nI. GLONASS is the navigation system of Russia.\nII. Galileo is the navigation system of the European Union.\nIII. BeiDou is the navigation system of India.\nHow many of the above statements are correct?",
         "options": [
-          "Combine compatible GIS layers and apply all three location conditions",
-          "Choose the site nearest a dense settlement, even if it lies in a flood zone",
-          "Rank sites only by distance to a main road",
-          "Select the highest site without checking access to settlements"
+          "Only two",
+          "Only one",
+          "All three",
+          "None"
         ],
-        "explanation": "GIS can compare several location layers at once. Applying the stated conditions identifies sites that meet all the requirements."
+        "explanation": "Statement III is wrong. BeiDou belongs to China."
       },
       "hi": {
-        "stem": "एक शहर आपात केंद्र के स्थलों की तुलना कर रहा है। केंद्र बाढ़-क्षेत्र से बाहर, मुख्य सड़कों के पास और घनी बस्तियों की पहुँच में होना चाहिए। कौन-सा तरीका निर्णय में सबसे अधिक मदद करेगा?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. ग्लोनास रूस की नौसंचालन प्रणाली है।\nII. गैलीलियो यूरोपीय संघ की नौसंचालन प्रणाली है।\nIII. बेइदोऊ भारत की नौसंचालन प्रणाली है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "संगत भौगोलिक सूचना प्रणाली परतें मिलाकर तीनों स्थान-शर्तें लागू करें",
-          "बाढ़-क्षेत्र में होने पर भी घनी बस्ती के सबसे पास का स्थल चुनें",
-          "स्थलों को केवल मुख्य सड़क से दूरी के आधार पर क्रम दें",
-          "बस्तियों तक पहुँच जाँचे बिना सबसे ऊँचा स्थल चुनें"
+          "केवल दो",
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं"
         ],
-        "explanation": "भौगोलिक सूचना प्रणाली कई स्थानिक परतों की एक साथ तुलना कर सकती है। दी गई शर्तें लागू करने से सभी जरूरतें पूरी करने वाले स्थल मिलते हैं।"
+        "explanation": "कथन III गलत है। बेइदोऊ चीन की है।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਸ਼ਹਿਰ ਐਮਰਜੈਂਸੀ ਕੇਂਦਰ ਲਈ ਥਾਵਾਂ ਦੀ ਤੁਲਨਾ ਕਰ ਰਿਹਾ ਹੈ। ਕੇਂਦਰ ਹੜ੍ਹ-ਖੇਤਰ ਤੋਂ ਬਾਹਰ, ਮੁੱਖ ਸੜਕਾਂ ਦੇ ਨੇੜੇ ਅਤੇ ਸੰਘਣੀਆਂ ਬਸਤੀਆਂ ਦੀ ਪਹੁੰਚ ਵਿੱਚ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ। ਕਿਹੜਾ ਤਰੀਕਾ ਫੈਸਲੇ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਮਦਦ ਕਰੇਗਾ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਗਲੋਨਾਸ ਰੂਸ ਦੀ ਰਾਹ-ਦਸੇਰਾ ਪ੍ਰਣਾਲੀ ਹੈ।\nII. ਗੈਲੀਲੀਓ ਯੂਰਪੀ ਸੰਘ ਦੀ ਰਾਹ-ਦਸੇਰਾ ਪ੍ਰਣਾਲੀ ਹੈ।\nIII. ਬੇਈਡੂ ਭਾਰਤ ਦੀ ਰਾਹ-ਦਸੇਰਾ ਪ੍ਰਣਾਲੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਮੇਲ ਖਾਂਦੀਆਂ ਭੂਗੋਲਿਕ ਜਾਣਕਾਰੀ ਪ੍ਰਣਾਲੀ ਪਰਤਾਂ ਮਿਲਾ ਕੇ ਤਿੰਨੇ ਸਥਾਨ ਮਾਪਦੰਡ ਲਾਗੂ ਕਰੋ",
-          "ਹੜ੍ਹ-ਖੇਤਰ ਵਿੱਚ ਹੋਣ ਦੇ ਬਾਵਜੂਦ ਸੰਘਣੀ ਬਸਤੀ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਵਾਲੀ ਥਾਂ ਚੁਣੋ",
-          "ਥਾਵਾਂ ਦਾ ਕ੍ਰਮ ਸਿਰਫ਼ ਮੁੱਖ ਸੜਕ ਤੋਂ ਦੂਰੀ ਦੇ ਆਧਾਰ ਉੱਤੇ ਬਣਾਓ",
-          "ਬਸਤੀਆਂ ਤੱਕ ਪਹੁੰਚ ਜਾਂਚੇ ਬਿਨਾਂ ਸਭ ਤੋਂ ਉੱਚੀ ਥਾਂ ਚੁਣੋ"
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਭੂਗੋਲਿਕ ਜਾਣਕਾਰੀ ਪ੍ਰਣਾਲੀ ਕਈ ਸਥਾਨਕ ਪਰਤਾਂ ਦੀ ਇੱਕੋ ਵੇਲੇ ਤੁਲਨਾ ਕਰ ਸਕਦੀ ਹੈ। ਦਿੱਤੀਆਂ ਸ਼ਰਤਾਂ ਲਾਗੂ ਕਰਨ ਨਾਲ ਉਹ ਥਾਵਾਂ ਮਿਲਦੀਆਂ ਹਨ ਜੋ ਸਾਰੀਆਂ ਲੋੜਾਂ ਪੂਰੀਆਂ ਕਰਦੀਆਂ ਹਨ।"
+        "explanation": "ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਬੇਈਡੂ ਚੀਨ ਦੀ ਹੈ।"
       }
     }
   }

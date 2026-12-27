@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP037-Q001",
     "cpId": "WGE-001-CP037",
-    "objective": "containerisation-intermodal-transfer",
+    "objective": "longest-railway-line",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-TRN-UNCTAD",
@@ -11,170 +11,167 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Why did standard shipping containers make international freight transfer more efficient?",
+        "stem": "Which is the longest railway line in the world?",
         "options": [
-          "They removed the need for ports",
-          "The same sealed unit can move between ships, trains and trucks",
-          "They made all cargo weightless",
-          "They replaced every customs check"
+          "Canadian Pacific Railway",
+          "Trans-Siberian Railway",
+          "Orient Express",
+          "Blue Train"
         ],
-        "explanation": "Standard containers can be transferred between ships and land transport without unpacking each item."
+        "explanation": "It runs for about 9,289 km from Moscow to Vladivostok."
       },
       "hi": {
-        "stem": "मानकीकृत माल-पात्रों ने अंतरराष्ट्रीय माल-परिवहन को अधिक सुगम क्यों बनाया?",
+        "stem": "विश्व की सबसे लंबी रेल लाइन कौन-सी है?",
         "options": [
-          "उन्होंने बंदरगाहों की आवश्यकता समाप्त कर दी",
-          "एक ही बंद पात्र जहाज, रेल और ट्रक के बीच बदला जा सकता है",
-          "उन्होंने सभी माल को भारहीन बना दिया",
-          "उन्होंने हर सीमा-जाँच का स्थान ले लिया"
+          "कैनेडियन पैसिफ़िक रेलवे",
+          "ट्रांस-साइबेरियन रेलवे",
+          "ओरिएंट एक्सप्रेस",
+          "ब्लू ट्रेन"
         ],
-        "explanation": "मानकीकृत पात्रों को सामान अलग-अलग खोले बिना जहाज और स्थल-परिवहन के बीच बदला जा सकता है।"
+        "explanation": "यह मॉस्को से व्लादिवोस्तोक तक लगभग 9,289 कि.मी. लंबी है।"
       },
       "pa": {
-        "stem": "ਮਿਆਰੀ ਮਾਲ-ਡੱਬਿਆਂ ਨੇ ਅੰਤਰਰਾਸ਼ਟਰੀ ਮਾਲ-ਢੁਆਈ ਨੂੰ ਹੋਰ ਸੁਗਮ ਕਿਉਂ ਬਣਾਇਆ?",
+        "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਲੰਮੀ ਰੇਲ ਲਾਈਨ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਉਨ੍ਹਾਂ ਨੇ ਬੰਦਰਗਾਹਾਂ ਦੀ ਲੋੜ ਮੁਕਾ ਦਿੱਤੀ",
-          "ਇੱਕੋ ਬੰਦ ਡੱਬਾ ਜਹਾਜ਼, ਰੇਲ ਅਤੇ ਟਰੱਕ ਵਿਚਕਾਰ ਬਦਲਿਆ ਜਾ ਸਕਦਾ ਹੈ",
-          "ਉਨ੍ਹਾਂ ਨੇ ਸਾਰੇ ਮਾਲ ਨੂੰ ਭਾਰ-ਰਹਿਤ ਕਰ ਦਿੱਤਾ",
-          "ਉਨ੍ਹਾਂ ਨੇ ਹਰ ਸਰਹੱਦੀ ਜਾਂਚ ਦੀ ਥਾਂ ਲੈ ਲਈ"
+          "ਕੈਨੇਡੀਅਨ ਪੈਸੀਫਿਕ ਰੇਲਵੇ",
+          "ਟ੍ਰਾਂਸ-ਸਾਇਬੇਰੀਅਨ ਰੇਲਵੇ",
+          "ਓਰੀਐਂਟ ਐਕਸਪ੍ਰੈੱਸ",
+          "ਬਲੂ ਟ੍ਰੇਨ"
         ],
-        "explanation": "ਮਿਆਰੀ ਡੱਬਿਆਂ ਨੂੰ ਸਾਮਾਨ ਖੋਲ੍ਹੇ ਬਿਨਾਂ ਜਹਾਜ਼ ਅਤੇ ਧਰਤੀ ਦੀ ਆਵਾਜਾਈ ਵਿਚਕਾਰ ਬਦਲਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਮਾਸਕੋ ਤੋਂ ਵਲਾਦੀਵੋਸਤੋਕ ਤੱਕ ਲਗਭਗ 9,289 ਕਿ.ਮੀ. ਲੰਮੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP037-Q002",
     "cpId": "WGE-001-CP037",
-    "objective": "rail-port-inland-corridor",
+    "objective": "busiest-airport",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-TRN-WB-CORRIDORS",
-      "WGE-TRN-UNCTAD"
+      "ACI-AIRPORTS-2025"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A landlocked mining region needs to send bulk ore to an overseas market. Which investment most directly links production to maritime shipping?",
+        "stem": "Which city had the busiest airport in the world by total passengers in 2025?",
         "options": [
-          "A freight railway to a seaport",
-          "A passenger cable car to a mountain summit",
-          "A coastal ferry within another country",
-          "A city tram with no freight access"
+          "Atlanta",
+          "London",
+          "Delhi",
+          "Sydney"
         ],
-        "explanation": "A freight railway connecting the mine region to a seaport creates a direct inland-to-maritime cargo corridor."
+        "explanation": "Hartsfield–Jackson Airport handled over 10.6 crore passengers. Dubai was second."
       },
       "hi": {
-        "stem": "एक स्थलरुद्ध खनन क्षेत्र को भारी अयस्क विदेशी बाज़ार तक भेजना है। उत्पादन को समुद्री जहाजरानी से सीधे जोड़ने वाला निवेश कौन-सा है?",
+        "stem": "2025 में कुल यात्रियों की संख्या में विश्व का सबसे व्यस्त हवाई अड्डा किस शहर का था?",
         "options": [
-          "बंदरगाह तक मालगाड़ी रेलमार्ग",
-          "पर्वत-चोटी तक यात्री रोपवे",
-          "दूसरे देश के भीतर तटीय नौका",
-          "माल पहुँच से रहित नगर ट्राम"
+          "अटलांटा",
+          "लंदन",
+          "दिल्ली",
+          "सिडनी"
         ],
-        "explanation": "खनन क्षेत्र को बंदरगाह से जोड़ने वाला माल रेलमार्ग अंदरूनी क्षेत्र से समुद्री माल-ढुलाई तक सीधा गलियारा बनाता है।"
+        "explanation": "हार्ट्सफ़ील्ड-जैक्सन हवाई अड्डे से 10.6 करोड़ से अधिक यात्री गुज़रे। दूसरे स्थान पर दुबई था।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਥਲ-ਬੱਧ ਖਾਣੀ ਖੇਤਰ ਨੂੰ ਭਾਰੀ ਕੱਚੀ ਧਾਤ ਵਿਦੇਸ਼ੀ ਬਾਜ਼ਾਰ ਤੱਕ ਭੇਜਣੀ ਹੈ। ਉਤਪਾਦਨ ਨੂੰ ਸਮੁੰਦਰੀ ਜਹਾਜ਼ਰਾਨੀ ਨਾਲ ਸਿੱਧਾ ਜੋੜਨ ਵਾਲਾ ਨਿਵੇਸ਼ ਕਿਹੜਾ ਹੈ?",
+        "stem": "2025 ਵਿੱਚ ਕੁੱਲ ਮੁਸਾਫ਼ਰਾਂ ਪੱਖੋਂ ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਰੁੱਝਿਆ ਹਵਾਈ ਅੱਡਾ ਕਿਹੜੇ ਸ਼ਹਿਰ ਦਾ ਸੀ?",
         "options": [
-          "ਬੰਦਰਗਾਹ ਤੱਕ ਮਾਲ-ਰੇਲ ਮਾਰਗ",
-          "ਪਹਾੜੀ ਚੋਟੀ ਤੱਕ ਯਾਤਰੀ ਰੋਪਵੇ",
-          "ਕਿਸੇ ਹੋਰ ਦੇਸ਼ ਅੰਦਰ ਤਟਵਰਤੀ ਬੇੜੀ",
-          "ਮਾਲ-ਪਹੁੰਚ ਤੋਂ ਬਿਨਾਂ ਸ਼ਹਿਰੀ ਟਰਾਮ"
+          "ਐਟਲਾਂਟਾ",
+          "ਲੰਡਨ",
+          "ਦਿੱਲੀ",
+          "ਸਿਡਨੀ"
         ],
-        "explanation": "ਖਾਣੀ ਖੇਤਰ ਨੂੰ ਬੰਦਰਗਾਹ ਨਾਲ ਜੋੜਦੀ ਮਾਲ-ਰੇਲ ਅੰਦਰੂਨੀ ਇਲਾਕੇ ਤੋਂ ਸਮੁੰਦਰੀ ਮਾਲ-ਢੁਆਈ ਤੱਕ ਸਿੱਧਾ ਲਾਂਘਾ ਬਣਾਉਂਦੀ ਹੈ।"
+        "explanation": "ਹਾਰਟਸਫ਼ੀਲਡ-ਜੈਕਸਨ ਹਵਾਈ ਅੱਡੇ ਤੋਂ 10.6 ਕਰੋੜ ਤੋਂ ਵੱਧ ਮੁਸਾਫ਼ਰ ਲੰਘੇ। ਦੂਜੇ ਨੰਬਰ ਉੱਤੇ ਦੁਬਈ ਸੀ।"
       }
     }
   },
   {
     "id": "WGE-001-CP037-Q003",
     "cpId": "WGE-001-CP037",
-    "objective": "pipeline-suited-continuous-flow",
+    "objective": "busiest-container-port",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-TRN-EIA",
-      "WGE-TRN-UNCTAD"
+      "LLOYDS-PORTS-2025"
     ],
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which transport mode is especially suited to a steady, high-volume flow of crude oil between fixed terminals?",
+        "stem": "Which is the busiest container port in the world?",
         "options": [
-          "Short-haul passenger aircraft",
-          "Mountain cableway",
-          "Pipeline",
-          "Urban bicycle lane"
+          "Singapore",
+          "Rotterdam",
+          "Shanghai",
+          "Mumbai"
         ],
-        "explanation": "Pipelines are designed for continuous movement of fluids such as crude oil between connected terminals."
+        "explanation": "It handled over 5.5 crore standard containers in 2025. Singapore is second."
       },
       "hi": {
-        "stem": "स्थिर टर्मिनलों के बीच कच्चे तेल के लगातार और बड़ी मात्रा वाले प्रवाह के लिए कौन-सा परिवहन साधन विशेष रूप से उपयुक्त है?",
+        "stem": "विश्व का सबसे व्यस्त कंटेनर बंदरगाह कौन-सा है?",
         "options": [
-          "कम दूरी का यात्री विमान",
-          "पहाड़ी रोपमार्ग",
-          "पाइपलाइन",
-          "शहरी साइकिल मार्ग"
+          "सिंगापुर",
+          "रॉटरडैम",
+          "शंघाई",
+          "मुंबई"
         ],
-        "explanation": "पाइपलाइन जुड़े हुए टर्मिनलों के बीच कच्चे तेल जैसे तरल पदार्थ लगातार पहुँचाने के लिए बनाई जाती हैं।"
+        "explanation": "2025 में यहाँ 5.5 करोड़ से अधिक मानक कंटेनर आए-गए। दूसरे स्थान पर सिंगापुर है।"
       },
       "pa": {
-        "stem": "ਪੱਕੇ ਟਰਮੀਨਲਾਂ ਵਿਚਕਾਰ ਕੱਚੇ ਤੇਲ ਦੇ ਲਗਾਤਾਰ ਅਤੇ ਵੱਡੀ ਮਾਤਰਾ ਵਾਲੇ ਵਹਾਅ ਲਈ ਕਿਹੜਾ ਆਵਾਜਾਈ ਸਾਧਨ ਖ਼ਾਸ ਤੌਰ ਉੱਤੇ ਢੁੱਕਵਾਂ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਰੁੱਝੀ ਕੰਟੇਨਰ ਬੰਦਰਗਾਹ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਛੋਟੀ ਦੂਰੀ ਦਾ ਯਾਤਰੀ ਜਹਾਜ਼",
-          "ਪਹਾੜੀ ਰੋਪ-ਮਾਰਗ",
-          "ਪਾਈਪਲਾਈਨ",
-          "ਸ਼ਹਿਰੀ ਸਾਈਕਲ ਮਾਰਗ"
+          "ਸਿੰਗਾਪੁਰ",
+          "ਰੌਟਰਡੈਮ",
+          "ਸ਼ੰਘਾਈ",
+          "ਮੁੰਬਈ"
         ],
-        "explanation": "ਪਾਈਪਲਾਈਨ ਜੁੜੇ ਟਰਮੀਨਲਾਂ ਵਿਚਕਾਰ ਕੱਚੇ ਤੇਲ ਵਰਗੇ ਤਰਲ ਪਦਾਰਥ ਲਗਾਤਾਰ ਲਿਜਾਣ ਲਈ ਬਣਾਈ ਜਾਂਦੀ ਹੈ।"
+        "explanation": "2025 ਵਿੱਚ ਇੱਥੇ 5.5 ਕਰੋੜ ਤੋਂ ਵੱਧ ਮਿਆਰੀ ਕੰਟੇਨਰ ਆਏ-ਗਏ। ਦੂਜੇ ਨੰਬਰ ਉੱਤੇ ਸਿੰਗਾਪੁਰ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP037-Q004",
     "cpId": "WGE-001-CP037",
-    "objective": "air-freight-time-sensitive-goods",
+    "objective": "longest-rail-tunnel",
     "difficulty": "Hard",
     "sourceIds": [
-      "WGE-TRN-UNCTAD",
-      "WGE-TRN-UNCTAD"
+      "INTENG-RAIL-TUNNELS"
     ],
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "A firm must deliver a small, high-value component overseas within one day. Which mode best meets the time constraint, despite higher cost?",
+        "stem": "Which is the longest railway tunnel in the world?",
         "options": [
-          "Bulk barge",
-          "Long-distance freight train",
-          "Oil pipeline",
-          "Air freight"
+          "Seikan Tunnel",
+          "Channel Tunnel",
+          "Lærdal Tunnel",
+          "Gotthard Base Tunnel"
         ],
-        "explanation": "Air freight is generally faster for urgent, compact, high-value cargo, though it usually costs more per unit than surface or sea transport."
+        "explanation": "It is about 57 km long and passes under the Swiss Alps. It opened in 2016."
       },
       "hi": {
-        "stem": "एक कंपनी को छोटा, मूल्यवान पुर्जा एक दिन में विदेश पहुँचाना है। अधिक लागत के बावजूद समय-सीमा के लिए कौन-सा साधन सबसे उपयुक्त है?",
+        "stem": "विश्व की सबसे लंबी रेल सुरंग कौन-सी है?",
         "options": [
-          "भारी माल की नदी-नौका",
-          "लंबी दूरी की मालगाड़ी",
-          "तेल पाइपलाइन",
-          "हवाई माल-परिवहन"
+          "सेइकन सुरंग",
+          "चैनल सुरंग",
+          "लेर्डाल सुरंग",
+          "गोटहार्ड बेस सुरंग"
         ],
-        "explanation": "तत्काल, छोटा और मूल्यवान माल पहुँचाने में हवाई माल-परिवहन सामान्यतः तेज़ होता है, पर प्रति इकाई इसकी लागत स्थल या समुद्री परिवहन से अधिक होती है।"
+        "explanation": "यह लगभग 57 कि.मी. लंबी है और स्विस आल्प्स के नीचे से गुज़रती है। यह 2016 में खुली।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਕੰਪਨੀ ਨੂੰ ਛੋਟਾ, ਕੀਮਤੀ ਪੁਰਜ਼ਾ ਇੱਕ ਦਿਨ ਵਿੱਚ ਵਿਦੇਸ਼ ਪਹੁੰਚਾਉਣਾ ਹੈ। ਵੱਧ ਲਾਗਤ ਦੇ ਬਾਵਜੂਦ ਸਮੇਂ ਦੀ ਸ਼ਰਤ ਲਈ ਕਿਹੜਾ ਸਾਧਨ ਸਭ ਤੋਂ ਢੁੱਕਵਾਂ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਲੰਮੀ ਰੇਲ ਸੁਰੰਗ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਭਾਰੀ ਮਾਲ ਵਾਲੀ ਨਦੀ-ਬੇੜੀ",
-          "ਲੰਮੀ ਦੂਰੀ ਦੀ ਮਾਲ-ਰੇਲ",
-          "ਤੇਲ ਪਾਈਪਲਾਈਨ",
-          "ਹਵਾਈ ਮਾਲ-ਢੁਆਈ"
+          "ਸੇਈਕਨ ਸੁਰੰਗ",
+          "ਚੈਨਲ ਸੁਰੰਗ",
+          "ਲੇਅਰਡਾਲ ਸੁਰੰਗ",
+          "ਗੋਟਹਾਰਡ ਬੇਸ ਸੁਰੰਗ"
         ],
-        "explanation": "ਤੁਰੰਤ, ਛੋਟਾ ਅਤੇ ਕੀਮਤੀ ਮਾਲ ਪਹੁੰਚਾਉਣ ਲਈ ਹਵਾਈ ਮਾਲ-ਢੁਆਈ ਆਮ ਤੌਰ ਉੱਤੇ ਤੇਜ਼ ਹੁੰਦੀ ਹੈ, ਪਰ ਪ੍ਰਤੀ ਇਕਾਈ ਇਸ ਦੀ ਲਾਗਤ ਧਰਤੀ ਜਾਂ ਸਮੁੰਦਰੀ ਆਵਾਜਾਈ ਨਾਲੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਲਗਭਗ 57 ਕਿ.ਮੀ. ਲੰਮੀ ਹੈ ਅਤੇ ਸਵਿਸ ਐਲਪਸ ਦੇ ਹੇਠੋਂ ਲੰਘਦੀ ਹੈ। ਇਹ 2016 ਵਿੱਚ ਖੁੱਲ੍ਹੀ।"
       }
     }
   },
   {
     "id": "WGE-001-CP037-Q005",
     "cpId": "WGE-001-CP037",
-    "objective": "port-hinterland-meaning",
+    "objective": "port-hinterland",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-TRN-WB-CORRIDORS",
@@ -183,41 +180,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A port’s hinterland is the area that:",
+        "stem": "The area behind a port from which goods come to it and to which goods go is called its:",
         "options": [
-          "The port serves through inland links",
-          "Lies only beyond the open ocean",
-          "Contains the port’s lighthouse",
-          "Has no transport connection to the port"
+          "Hinterland",
+          "Harbour",
+          "Lighthouse",
+          "Lagoon"
         ],
-        "explanation": "A port’s hinterland is its inland service area, connected to the port by road, rail, river or other corridors."
+        "explanation": "A port with good road and rail links has a larger hinterland."
       },
       "hi": {
-        "stem": "बंदरगाह का अंदरूनी सेवा-क्षेत्र किसे कहते हैं?",
+        "stem": "बंदरगाह के पीछे का वह क्षेत्र जहाँ से माल आता है और जहाँ माल जाता है, क्या कहलाता है?",
         "options": [
-          "वह अंदरूनी क्षेत्र जिसे बंदरगाह परिवहन संपर्कों से सेवा देता है",
-          "खुले समुद्र के पार का क्षेत्र",
-          "वह क्षेत्र जहाँ केवल बंदरगाह का प्रकाशस्तंभ हो",
-          "वह क्षेत्र जिसका बंदरगाह से कोई परिवहन संपर्क न हो"
+          "पृष्ठ प्रदेश",
+          "पोताश्रय",
+          "प्रकाश स्तंभ",
+          "लैगून"
         ],
-        "explanation": "बंदरगाह का अंदरूनी सेवा-क्षेत्र वह इलाका होता है, जो सड़क, रेल, नदी या अन्य मार्गों से उससे जुड़ा होता है।"
+        "explanation": "अच्छे सड़क और रेल मार्ग वाले बंदरगाह का पृष्ठ प्रदेश बड़ा होता है।"
       },
       "pa": {
-        "stem": "ਬੰਦਰਗਾਹ ਨਾਲ ਜੁੜਿਆ ਅੰਦਰੂਨੀ ਇਲਾਕਾ ਕੀ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਬੰਦਰਗਾਹ ਦੇ ਪਿੱਛੇ ਦਾ ਉਹ ਇਲਾਕਾ ਜਿੱਥੋਂ ਮਾਲ ਆਉਂਦਾ ਹੈ ਅਤੇ ਜਿੱਥੇ ਮਾਲ ਜਾਂਦਾ ਹੈ, ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
         "options": [
-          "ਉਹ ਅੰਦਰੂਨੀ ਇਲਾਕਾ ਜਿਸ ਨੂੰ ਬੰਦਰਗਾਹ ਸੜਕ, ਰੇਲ, ਨਦੀ ਜਾਂ ਹੋਰ ਆਵਾਜਾਈ ਰਾਹੀਂ ਸੇਵਾ ਦਿੰਦੀ ਹੈ",
-          "ਖੁੱਲ੍ਹੇ ਸਮੁੰਦਰ ਤੋਂ ਪਾਰਲਾ ਖੇਤਰ",
-          "ਉਹ ਖੇਤਰ ਜਿੱਥੇ ਸਿਰਫ਼ ਬੰਦਰਗਾਹ ਦਾ ਚਾਨਣ-ਘਰ ਹੋਵੇ",
-          "ਉਹ ਖੇਤਰ ਜਿਸ ਦਾ ਬੰਦਰਗਾਹ ਨਾਲ ਕੋਈ ਆਵਾਜਾਈ ਜੋੜ ਨਾ ਹੋਵੇ"
+          "ਪਿਛਲਾ ਇਲਾਕਾ (ਹਿੰਟਰਲੈਂਡ)",
+          "ਜਹਾਜ਼ੀ ਟਿਕਾਣਾ",
+          "ਚਾਨਣ ਮੁਨਾਰਾ",
+          "ਲੈਗੂਨ"
         ],
-        "explanation": "ਬੰਦਰਗਾਹ ਨਾਲ ਜੁੜਿਆ ਅੰਦਰੂਨੀ ਇਲਾਕਾ ਉਹ ਹੁੰਦਾ ਹੈ ਜਿਸ ਤੱਕ ਸੜਕ, ਰੇਲ, ਨਦੀ ਜਾਂ ਹੋਰ ਰਸਤਿਆਂ ਰਾਹੀਂ ਬੰਦਰਗਾਹ ਤੋਂ ਪਹੁੰਚਿਆ ਜਾ ਸਕੇ।"
+        "explanation": "ਚੰਗੀਆਂ ਸੜਕਾਂ ਅਤੇ ਰੇਲ ਨਾਲ ਜੁੜੀ ਬੰਦਰਗਾਹ ਦਾ ਇਹ ਇਲਾਕਾ ਵੱਡਾ ਹੁੰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP037-Q006",
     "cpId": "WGE-001-CP037",
-    "objective": "inland-waterway-bulk-cargo",
+    "objective": "trans-australian-railway",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-TRN-WB-CORRIDORS",
@@ -226,34 +223,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "A region has a navigable river, bulky freight and reliable terminals. Which mode may carry that freight efficiently over long inland distances?",
+        "stem": "The 'Indian Pacific' train crosses Australia between Sydney and which city?",
         "options": [
-          "Passenger air service",
-          "Small motorcycles",
-          "Inland water transport",
-          "Cable cars"
+          "Darwin",
+          "Hobart",
+          "Perth",
+          "Cairns"
         ],
-        "explanation": "Where rivers are navigable and terminals are reliable, inland water transport can move bulky cargo efficiently; actual costs depend on the route and service."
+        "explanation": "It joins the Pacific and Indian Ocean coasts. The Nullarbor Plain has the longest straight track in the world."
       },
       "hi": {
-        "stem": "किसी क्षेत्र में नौगम्य नदी, भारी माल और भरोसेमंद टर्मिनल हैं। लंबी दूरी तक माल ले जाने का कौन-सा साधन उपयोगी हो सकता है?",
+        "stem": "'इंडियन पैसिफ़िक' ट्रेन सिडनी और किस शहर के बीच ऑस्ट्रेलिया को पार करती है?",
         "options": [
-          "यात्री विमान सेवा",
-          "छोटी मोटरसाइकिलें",
-          "अंतर्देशीय जल-परिवहन",
-          "रोपवे"
+          "डार्विन",
+          "होबार्ट",
+          "पर्थ",
+          "केर्न्स"
         ],
-        "explanation": "जहाँ नदी नौगम्य हो और टर्मिनल भरोसेमंद हों, वहाँ अंतर्देशीय जल-परिवहन भारी माल ले जा सकता है; लागत मार्ग और सेवा पर निर्भर करती है।"
+        "explanation": "यह प्रशांत और हिंद महासागर के तटों को जोड़ती है। नलारबोर मैदान में विश्व की सबसे लंबी सीधी पटरी है।"
       },
       "pa": {
-        "stem": "ਕਿਸੇ ਖੇਤਰ ਵਿੱਚ ਜਹਾਜ਼ਰਾਨੀ ਯੋਗ ਨਦੀ, ਭਾਰੀ ਮਾਲ ਅਤੇ ਭਰੋਸੇਯੋਗ ਟਰਮੀਨਲ ਹਨ। ਲੰਮੀ ਅੰਦਰੂਨੀ ਦੂਰੀ ਉੱਤੇ ਮਾਲ ਲਿਜਾਣ ਲਈ ਕਿਹੜਾ ਸਾਧਨ ਲਾਭਦਾਇਕ ਹੋ ਸਕਦਾ ਹੈ?",
+        "stem": "'ਇੰਡੀਅਨ ਪੈਸੀਫਿਕ' ਰੇਲਗੱਡੀ ਸਿਡਨੀ ਅਤੇ ਹੋਰ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿਚਕਾਰ ਆਸਟਰੇਲੀਆ ਨੂੰ ਪਾਰ ਕਰਦੀ ਹੈ?",
         "options": [
-          "ਯਾਤਰੀ ਹਵਾਈ ਸੇਵਾ",
-          "ਛੋਟੇ ਮੋਟਰਸਾਈਕਲ",
-          "ਅੰਦਰੂਨੀ ਜਲ-ਆਵਾਜਾਈ",
-          "ਰੋਪਵੇ"
+          "ਡਾਰਵਿਨ",
+          "ਹੋਬਾਰਟ",
+          "ਪਰਥ",
+          "ਕੇਅਰਨਜ਼"
         ],
-        "explanation": "ਜਿੱਥੇ ਨਦੀ ਜਹਾਜ਼ਰਾਨੀ ਯੋਗ ਹੋਵੇ ਅਤੇ ਟਰਮੀਨਲ ਭਰੋਸੇਯੋਗ ਹੋਣ, ਉੱਥੇ ਅੰਦਰੂਨੀ ਜਲ-ਆਵਾਜਾਈ ਭਾਰੀ ਮਾਲ ਲਿਜਾ ਸਕਦੀ ਹੈ; ਲਾਗਤ ਰਸਤੇ ਅਤੇ ਸੇਵਾ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਪ੍ਰਸ਼ਾਂਤ ਅਤੇ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਦੇ ਤੱਟਾਂ ਨੂੰ ਜੋੜਦੀ ਹੈ। ਨਲਾਰਬੋਰ ਮੈਦਾਨ ਵਿੱਚ ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਲੰਮੀ ਸਿੱਧੀ ਪਟੜੀ ਹੈ।"
       }
     }
   }

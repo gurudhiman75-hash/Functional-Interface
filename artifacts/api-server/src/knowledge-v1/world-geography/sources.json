@@ -1402,5 +1402,77 @@
     "kind": "primary-agency",
     "consultedOn": "2026-12-27",
     "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "UNDP-HDR-2026",
+    "title": "UNDP: Human Development Report 2026, Statistical Annex",
+    "url": "https://hdr.undp.org/sites/default/files/2026_HDR/HDR26_Statistical_Annex_PHDI_Table.pdf",
+    "section": "HDI ranks 2025 data",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "UN-INDIA-HDR-2026",
+    "title": "United Nations in India: India enters high human development category (2 December 2026)",
+    "url": "https://india.un.org/en/stories?sort_order=ASC",
+    "section": "India rank 127, HDI 0.700",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "ACI-AIRPORTS-2025",
+    "title": "Airports Council International: Busiest airports in the world",
+    "url": "https://aci.aero/resources/busiest-airports-in-the-world/",
+    "section": "2025 traffic",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "LLOYDS-PORTS-2025",
+    "title": "WION: Top 10 busiest container ports in 2025 (Lloyd’s List)",
+    "url": "https://www.wionews.com/photos/top-10-busiest-container-ports-world-2025-china-shanghai-1792493976286",
+    "section": "Shanghai",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "WORLDSTEEL-2025",
+    "title": "Hürriyet Daily News: Crude steel ranking 2025 (World Steel Association)",
+    "url": "https://www.hurriyetdailynews.com/turkiye-overtakes-germany-to-rank-seventh-in-steel-output-225038",
+    "section": "China, India",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "ISRO-EOS-05",
+    "title": "ISRO: GSLV-F17/EOS-05 mission",
+    "url": "https://www.isro.gov.in/ISRO_EN/Mission_GSLVF17.html",
+    "section": "First geosynchronous imaging satellite",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "NRSC-NISAR",
+    "title": "NRSC Bhoonidhi: NISAR",
+    "url": "https://bhoonidhi.nrsc.gov.in/NISAR/",
+    "section": "Launch 30 July 2025",
+    "kind": "primary-agency",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "INTENG-RAIL-TUNNELS",
+    "title": "Interesting Engineering: Longest railway tunnels",
+    "url": "https://interestingengineering.com/lists/world-7-longest-railway-tunnels",
+    "section": "Gotthard, Seikan, Channel",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
   }
 ]

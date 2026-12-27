@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP042-Q001",
     "cpId": "WGE-001-CP042",
-    "objective": "solar-energy-evaporation",
+    "objective": "ocean-share-water",
     "difficulty": "Easy",
     "correctIndex": 0,
     "sourceIds": [
@@ -10,41 +10,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which process moves liquid water from the ocean surface into the atmosphere?",
+        "stem": "About how much of the Earth's water is in the oceans?",
         "options": [
-          "Evaporation",
-          "Infiltration",
-          "Condensation",
-          "Deposition"
+          "97%",
+          "50%",
+          "71%",
+          "3%"
         ],
-        "explanation": "Solar heating causes surface water to evaporate and enter the atmosphere as water vapour."
+        "explanation": "This water is salty. Only about 3% is fresh water. Oceans cover 71% of the Earth's surface."
       },
       "hi": {
-        "stem": "कौन-सी प्रक्रिया महासागर की सतह से तरल जल को वायुमंडल में पहुँचाती है?",
+        "stem": "पृथ्वी का लगभग कितना जल महासागरों में है?",
         "options": [
-          "वाष्पीकरण",
-          "अंतःस्रवण",
-          "संघनन",
-          "निक्षेपण"
+          "97%",
+          "50%",
+          "71%",
+          "3%"
         ],
-        "explanation": "सौर ताप से सतही जल वाष्पित होकर जलवाष्प के रूप में वायुमंडल में जाता है।"
+        "explanation": "यह जल खारा है। केवल लगभग 3% जल मीठा है। महासागर पृथ्वी की 71% सतह पर हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਸਮੁੰਦਰ ਦੀ ਸਤਹ ਤੋਂ ਤਰਲ ਪਾਣੀ ਨੂੰ ਵਾਤਾਵਰਣ ਵਿੱਚ ਲੈ ਜਾਂਦੀ ਹੈ?",
+        "stem": "ਧਰਤੀ ਦਾ ਲਗਭਗ ਕਿੰਨਾ ਪਾਣੀ ਮਹਾਂਸਾਗਰਾਂ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਵਾਸ਼ਪੀਕਰਨ",
-          "ਮਿੱਟੀ ਵਿੱਚ ਰਿਸਾਅ",
-          "ਸੰਘਣਨ",
-          "ਜਮਾਵ"
+          "97%",
+          "50%",
+          "71%",
+          "3%"
         ],
-        "explanation": "ਸੂਰਜੀ ਤਾਪ ਨਾਲ ਸਤਹੀ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣ ਕੇ ਜਲ-ਵਾਸ਼ਪ ਰੂਪ ਵਿੱਚ ਵਾਤਾਵਰਣ ਵਿੱਚ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਪਾਣੀ ਖਾਰਾ ਹੈ। ਸਿਰਫ਼ ਲਗਭਗ 3% ਪਾਣੀ ਮਿੱਠਾ ਹੈ। ਮਹਾਂਸਾਗਰ ਧਰਤੀ ਦੀ 71% ਸਤਹ ਉੱਤੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q002",
     "cpId": "WGE-001-CP042",
-    "objective": "water-vapour-condensation",
+    "objective": "precipitation-term",
     "difficulty": "Easy",
     "correctIndex": 1,
     "sourceIds": [
@@ -52,34 +52,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Water vapour cools and forms tiny cloud droplets. Which process has occurred?",
+        "stem": "Rain, snow, hail and sleet are together called:",
         "options": [
-          "Runoff",
+          "Evaporation",
+          "Precipitation",
           "Condensation",
-          "Infiltration",
-          "Transpiration"
+          "Infiltration"
         ],
-        "explanation": "Condensation occurs when water vapour cools enough to change into tiny liquid droplets. Cloud droplets form through this process. Evaporation is the reverse change, from liquid water to vapour."
+        "explanation": "It brings water from the clouds back to the Earth."
       },
       "hi": {
-        "stem": "जलवाष्प ठंडी होकर बादल की छोटी बूँदें बनाती है। कौन-सी प्रक्रिया हुई?",
+        "stem": "वर्षा, हिम, ओले और सहिम वृष्टि को मिलाकर क्या कहते हैं?",
         "options": [
-          "सतही बहाव",
+          "वाष्पीकरण",
+          "वर्षण",
           "संघनन",
-          "अंतःस्रवण",
-          "वाष्पोत्सर्जन"
+          "अंतःस्यंदन"
         ],
-        "explanation": "संघनन तब होता है जब जलवाष्प ठंडी होकर सूक्ष्म तरल बूंदों में बदलती है। बादल की बूंदें इसी प्रक्रिया से बनती हैं। वाष्पीकरण इसके विपरीत प्रक्रिया है, जिसमें तरल जल वाष्प बनता है।"
+        "explanation": "यह बादलों का जल पृथ्वी पर वापस लाता है।"
       },
       "pa": {
-        "stem": "ਜਲ-ਵਾਸ਼ਪ ਠੰਢੀ ਹੋ ਕੇ ਬੱਦਲਾਂ ਦੀਆਂ ਨਿੱਕੀਆਂ ਬੂੰਦਾਂ ਬਣਾਉਂਦੀ ਹੈ। ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਹੋਈ?",
+        "stem": "ਮੀਂਹ, ਬਰਫ਼, ਗੜੇ ਅਤੇ ਬਰਫ਼ੀਲੇ ਮੀਂਹ ਨੂੰ ਮਿਲਾ ਕੇ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਸਤਹੀ ਵਹਾਅ",
-          "ਸੰਘਣਨ",
-          "ਮਿੱਟੀ ਵਿੱਚ ਰਿਸਾਅ",
-          "ਬਾਫ਼-ਉਤਸਰਜਨ"
+          "ਵਾਸ਼ਪੀਕਰਨ",
+          "ਵਰਖਾ (ਬਰਸਣਾ)",
+          "ਸੰਘਣਾਪਣ",
+          "ਜ਼ਮੀਨ ਵਿੱਚ ਰਿਸਣਾ"
         ],
-        "explanation": "ਸੰਘਣਨ ਉਸ ਵੇਲੇ ਹੁੰਦਾ ਹੈ ਜਦੋਂ ਜਲ-ਵਾਸ਼ਪ ਠੰਢੀ ਹੋ ਕੇ ਬਹੁਤ ਛੋਟੀਆਂ ਤਰਲ ਬੂੰਦਾਂ ਵਿੱਚ ਬਦਲਦੀ ਹੈ। ਬੱਦਲਾਂ ਦੀਆਂ ਬੂੰਦਾਂ ਇਸੇ ਪ੍ਰਕਿਰਿਆ ਨਾਲ ਬਣਦੀਆਂ ਹਨ। ਵਾਸ਼ਪੀਕਰਨ ਇਸ ਦਾ ਉਲਟ ਹੈ, ਜਿਸ ਵਿੱਚ ਤਰਲ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਬੱਦਲਾਂ ਦਾ ਪਾਣੀ ਧਰਤੀ ਉੱਤੇ ਵਾਪਸ ਲਿਆਉਂਦੀ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -87,7 +87,7 @@
   {
     "id": "WGE-001-CP042-Q003",
     "cpId": "WGE-001-CP042",
-    "objective": "plant-transpiration-water-cycle",
+    "objective": "sdg-water",
     "difficulty": "Easy",
     "correctIndex": 3,
     "sourceIds": [
@@ -95,34 +95,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "Water released from plant leaves into the air enters the water cycle through:",
+        "stem": "Which Sustainable Development Goal (SDG) is about clean water and sanitation?",
         "options": [
-          "Infiltration",
-          "Runoff",
-          "Condensation",
-          "Transpiration"
+          "Goal 1",
+          "Goal 13",
+          "Goal 17",
+          "Goal 6"
         ],
-        "explanation": "Plants absorb water through their roots and release part of it as water vapour from their leaves. This transfer to the atmosphere is called transpiration. It is an important pathway in the water cycle."
+        "explanation": "There are 17 goals in all, to be reached by 2030."
       },
       "hi": {
-        "stem": "पौधों की पत्तियों से हवा में निकला जल किस प्रक्रिया से जल-चक्र में शामिल होता है?",
+        "stem": "स्वच्छ जल और स्वच्छता से जुड़ा सतत विकास लक्ष्य कौन-सा है?",
         "options": [
-          "अंतःस्रवण",
-          "सतही बहाव",
-          "संघनन",
-          "वाष्पोत्सर्जन"
+          "लक्ष्य 1",
+          "लक्ष्य 13",
+          "लक्ष्य 17",
+          "लक्ष्य 6"
         ],
-        "explanation": "पौधे जड़ों से जल लेते हैं और उसका कुछ भाग पत्तियों से जलवाष्प के रूप में वायुमंडल में छोड़ते हैं। इस प्रक्रिया को वाष्पोत्सर्जन कहा जाता है। यह जलचक्र का एक महत्वपूर्ण मार्ग है।"
+        "explanation": "कुल 17 लक्ष्य हैं, जिन्हें 2030 तक पाना है।"
       },
       "pa": {
-        "stem": "ਬੂਟਿਆਂ ਦੇ ਪੱਤਿਆਂ ਤੋਂ ਹਵਾ ਵਿੱਚ ਨਿਕਲਿਆ ਪਾਣੀ ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਰਾਹੀਂ ਜਲ-ਚੱਕਰ ਵਿੱਚ ਸ਼ਾਮਲ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਸਾਫ਼ ਪਾਣੀ ਅਤੇ ਸਫ਼ਾਈ ਨਾਲ ਜੁੜਿਆ ਟਿਕਾਊ ਵਿਕਾਸ ਟੀਚਾ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਮਿੱਟੀ ਵਿੱਚ ਰਿਸਾਅ",
-          "ਸਤਹੀ ਵਹਾਅ",
-          "ਸੰਘਣਨ",
-          "ਬਾਫ਼-ਉਤਸਰਜਨ"
+          "ਟੀਚਾ 1",
+          "ਟੀਚਾ 13",
+          "ਟੀਚਾ 17",
+          "ਟੀਚਾ 6"
         ],
-        "explanation": "ਪੌਦੇ ਜੜ੍ਹਾਂ ਰਾਹੀਂ ਪਾਣੀ ਲੈਂਦੇ ਹਨ ਅਤੇ ਉਸ ਦਾ ਕੁਝ ਹਿੱਸਾ ਪੱਤਿਆਂ ਰਾਹੀਂ ਜਲ-ਵਾਸ਼ਪ ਵਜੋਂ ਵਾਤਾਵਰਣ ਵਿੱਚ ਛੱਡਦੇ ਹਨ। ਇਸ ਪ੍ਰਕਿਰਿਆ ਨੂੰ ਵਾਸ਼ਪੋਤਸਰਜਨ ਕਿਹਾ ਜਾਂਦਾ ਹੈ। ਇਹ ਜਲ-ਚੱਕਰ ਦਾ ਇੱਕ ਮਹੱਤਵਪੂਰਨ ਰਾਹ ਹੈ।"
+        "explanation": "ਕੁੱਲ 17 ਟੀਚੇ ਹਨ, ਜੋ 2030 ਤੱਕ ਪੂਰੇ ਕਰਨੇ ਹਨ।"
       }
     },
     "authoringReviewApproved": true
@@ -130,7 +130,7 @@
   {
     "id": "WGE-001-CP042-Q004",
     "cpId": "WGE-001-CP042",
-    "objective": "infiltration-groundwater-recharge",
+    "objective": "aquifer-term",
     "difficulty": "Medium",
     "correctIndex": 2,
     "sourceIds": [
@@ -138,41 +138,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "Rain passes through permeable soil and reaches an aquifer. Which process replenishes the groundwater store?",
+        "stem": "A layer of rock or sand under the ground that holds water and lets it flow is called an:",
         "options": [
-          "Surface evaporation",
-          "Wave refraction",
-          "Groundwater recharge by infiltration",
-          "Ocean upwelling"
+          "Iceberg",
+          "Isobar",
+          "Aquifer",
+          "Oasis"
         ],
-        "explanation": "Infiltration and percolation can carry water downward to recharge an aquifer where geology allows."
+        "explanation": "Wells and tube wells draw water from it."
       },
       "hi": {
-        "stem": "वर्षा पारगम्य मिट्टी से गुजरकर जलभृत तक पहुँचती है। कौन-सी प्रक्रिया भूजल भंडार को भरती है?",
+        "stem": "भूमि के नीचे जल रखने और बहने देने वाली चट्टान या रेत की परत क्या कहलाती है?",
         "options": [
-          "सतही वाष्पीकरण",
-          "लहरों का अपवर्तन",
-          "अंतःस्रवण से भूजल पुनर्भरण",
-          "महासागरीय जल का ऊपर उठना"
+          "हिमशैल",
+          "समदाब रेखा",
+          "जलभृत",
+          "मरूद्यान"
         ],
-        "explanation": "जहाँ भूगर्भीय दशाएँ अनुमति दें, वहाँ अंतःस्रवण और नीचे रिसाव जलभृत का पुनर्भरण कर सकते हैं।"
+        "explanation": "कुएँ और नलकूप इसी से जल खींचते हैं।"
       },
       "pa": {
-        "stem": "ਮੀਂਹ ਪਾਰਗਮ ਮਿੱਟੀ ਵਿੱਚੋਂ ਲੰਘ ਕੇ ਪਾਣੀ ਸੰਭਾਲਣ ਵਾਲੀ ਭੂਗਰਭੀ ਪਰਤ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ। ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਨੂੰ ਮੁੜ ਭਰਦੀ ਹੈ?",
+        "stem": "ਧਰਤੀ ਹੇਠਾਂ ਪਾਣੀ ਸਾਂਭਣ ਅਤੇ ਵਗਣ ਦੇਣ ਵਾਲੀ ਚੱਟਾਨ ਜਾਂ ਰੇਤ ਦੀ ਪਰਤ ਕੀ ਅਖਵਾਉਂਦੀ ਹੈ?",
         "options": [
-          "ਸਤਹੀ ਵਾਸ਼ਪੀਕਰਨ",
-          "ਲਹਿਰਾਂ ਦਾ ਅਪਵਰਤਨ",
-          "ਮਿੱਟੀ ਵਿੱਚ ਰਿਸਾਅ ਰਾਹੀਂ ਭੂਜਲ ਮੁੜ-ਭਰਨਾ",
-          "ਸਮੁੰਦਰੀ ਪਾਣੀ ਦਾ ਉੱਪਰ ਚੜ੍ਹਨਾ"
+          "ਬਰਫ਼ ਦਾ ਤੋਦਾ",
+          "ਆਈਸੋਬਾਰ",
+          "ਜਲ-ਪਰਤ (ਐਕੁਇਫ਼ਰ)",
+          "ਨਖ਼ਲਿਸਤਾਨ"
         ],
-        "explanation": "ਜਿੱਥੇ ਭੂਗਰਭੀ ਹਾਲਾਤ ਇਜਾਜ਼ਤ ਦੇਣ, ਉੱਥੇ ਮਿੱਟੀ ਵਿੱਚ ਰਿਸਾਅ ਪਾਣੀ ਨੂੰ ਹੇਠਾਂ ਲੈ ਜਾ ਕੇ ਇਸ ਪਰਤ ਵਿੱਚ ਪਾਣੀ ਮੁੜ ਭਰ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਖੂਹ ਅਤੇ ਟਿਊਬਵੈੱਲ ਇਸੇ ਵਿੱਚੋਂ ਪਾਣੀ ਖਿੱਚਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q005",
     "cpId": "WGE-001-CP042",
-    "objective": "impervious-surface-runoff",
+    "objective": "impermeable-rock",
     "difficulty": "Medium",
     "correctIndex": 0,
     "sourceIds": [
@@ -180,41 +180,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "After heavy rain, a paved district sends water quickly into drains. Which change most directly explains the rapid runoff?",
+        "stem": "Which of these does NOT let water pass through it easily?",
         "options": [
-          "Impervious surfaces limit infiltration",
-          "More forest interception",
-          "Greater aquifer storage",
-          "Lower rainfall intensity"
+          "Clay",
+          "Sand",
+          "Gravel",
+          "Sandstone"
         ],
-        "explanation": "Pavement reduces infiltration, so a greater share of rain can flow rapidly over the surface into channels."
+        "explanation": "Its grains are packed very closely, so water collects above it."
       },
       "hi": {
-        "stem": "तेज़ वर्षा के बाद पक्का शहरी क्षेत्र पानी को जल्दी नालियों में भेजता है। तेज़ बहाव का सीधा कारण क्या है?",
+        "stem": "इनमें से किससे होकर जल आसानी से नहीं गुज़रता?",
         "options": [
-          "अभेद्य सतहें अंतःस्रवण घटाती हैं",
-          "अधिक वन-अवरोधन",
-          "अधिक जलभृत भंडारण",
-          "कम वर्षा तीव्रता"
+          "चिकनी मिट्टी",
+          "रेत",
+          "बजरी",
+          "बलुआ पत्थर"
         ],
-        "explanation": "पक्की सतहें अंतःस्रवण घटाती हैं, इसलिए वर्षा का अधिक भाग सतह पर बहकर जल्दी नालियों तक पहुँच सकता है।"
+        "explanation": "इसके कण बहुत पास-पास होते हैं, इसलिए जल इसके ऊपर जमा हो जाता है।"
       },
       "pa": {
-        "stem": "ਤੇਜ਼ ਮੀਂਹ ਤੋਂ ਬਾਅਦ ਪੱਕਾ ਸ਼ਹਿਰੀ ਇਲਾਕਾ ਪਾਣੀ ਨੂੰ ਛੇਤੀ ਨਾਲਿਆਂ ਵਿੱਚ ਭੇਜਦਾ ਹੈ। ਤੇਜ਼ ਵਹਾਅ ਦਾ ਸਿੱਧਾ ਕਾਰਨ ਕੀ ਹੈ?",
+        "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਸ ਵਿੱਚੋਂ ਪਾਣੀ ਸੌਖਾ ਨਹੀਂ ਲੰਘਦਾ?",
         "options": [
-          "ਨਾ-ਸਮਾਉਣ ਵਾਲੀਆਂ ਸਤਹਾਂ ਮਿੱਟੀ ਵਿੱਚ ਰਿਸਾਅ ਘਟਾਉਂਦੀਆਂ ਹਨ",
-          "ਵੱਧ ਜੰਗਲੀ ਰੋਕ",
-          "ਵੱਧ ਭੂਜਲ ਭੰਡਾਰ",
-          "ਘੱਟ ਮੀਂਹ ਦੀ ਤੀਬਰਤਾ"
+          "ਚੀਕਣੀ ਮਿੱਟੀ",
+          "ਰੇਤ",
+          "ਬਜਰੀ",
+          "ਰੇਤਲਾ ਪੱਥਰ"
         ],
-        "explanation": "ਪੱਕੀਆਂ ਸਤਹਾਂ ਮਿੱਟੀ ਵਿੱਚ ਰਿਸਾਅ ਘਟਾਉਂਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਮੀਂਹ ਦਾ ਵੱਧ ਹਿੱਸਾ ਸਤਹ ਉੱਤੇ ਤੇਜ਼ੀ ਨਾਲ ਨਾਲਿਆਂ ਤੱਕ ਵਹਿ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਦੇ ਕਣ ਬਹੁਤ ਨੇੜੇ-ਨੇੜੇ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਪਾਣੀ ਇਸ ਦੇ ਉੱਪਰ ਜਮ੍ਹਾਂ ਹੋ ਜਾਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q006",
     "cpId": "WGE-001-CP042",
-    "objective": "snow-glacier-storage",
+    "objective": "freshwater-store",
     "difficulty": "Medium",
     "correctIndex": 3,
     "sourceIds": [
@@ -222,41 +222,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "In a mountain basin, winter snowfall is stored and later released during warmer months. Snow and glacier ice act mainly as:",
+        "stem": "Where is most of the Earth's fresh water stored?",
         "options": [
-          "A map projection",
-          "A permanent ocean current",
-          "A source of salt in groundwater",
-          "A seasonal water store"
+          "Rivers",
+          "Lakes",
+          "Clouds",
+          "Ice caps and glaciers"
         ],
-        "explanation": "Snow and glacier ice store water and can release it later as meltwater, with timing varying by climate."
+        "explanation": "They hold about 69% of all fresh water. Underground water is second with about 30%."
       },
       "hi": {
-        "stem": "पर्वतीय जलग्रहण क्षेत्र में सर्दियों की बर्फ़ जमा रहती है और गर्म महीनों में पिघलकर निकलती है। बर्फ़ और हिमनद मुख्यतः किसका काम करते हैं?",
+        "stem": "पृथ्वी का अधिकांश मीठा जल कहाँ है?",
         "options": [
-          "मानचित्र प्रक्षेप",
-          "स्थायी महासागरीय धारा",
-          "भूजल में लवण का स्रोत",
-          "मौसमी जल-भंडार"
+          "नदियाँ",
+          "झीलें",
+          "बादल",
+          "हिम चादरें और हिमनद"
         ],
-        "explanation": "बर्फ़ और हिमनद जल जमा करते हैं और बाद में पिघला जल छोड़ सकते हैं; समय जलवायु के अनुसार बदलता है।"
+        "explanation": "इनमें कुल मीठे जल का लगभग 69% है। दूसरे स्थान पर लगभग 30% भूमिगत जल है।"
       },
       "pa": {
-        "stem": "ਪਹਾੜੀ ਜਲ-ਗ੍ਰਹਿਣ ਖੇਤਰ ਵਿੱਚ ਸਰਦੀਆਂ ਦੀ ਬਰਫ਼ ਜਮ੍ਹਾਂ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਗਰਮ ਮਹੀਨਿਆਂ ਵਿੱਚ ਪਿਘਲਦੀ ਹੈ। ਬਰਫ਼ ਅਤੇ ਹਿਮਨਦ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕੀ ਹਨ?",
+        "stem": "ਧਰਤੀ ਦਾ ਬਹੁਤਾ ਮਿੱਠਾ ਪਾਣੀ ਕਿੱਥੇ ਹੈ?",
         "options": [
-          "ਨਕਸ਼ਾ-ਪ੍ਰਕਸ਼ੇਪ",
-          "ਸਥਾਈ ਸਮੁੰਦਰੀ ਧਾਰਾ",
-          "ਭੂਜਲ ਵਿੱਚ ਲੂਣ ਦਾ ਸਰੋਤ",
-          "ਮੌਸਮੀ ਪਾਣੀ ਦਾ ਭੰਡਾਰ"
+          "ਦਰਿਆ",
+          "ਝੀਲਾਂ",
+          "ਬੱਦਲ",
+          "ਬਰਫ਼ ਦੀਆਂ ਤਹਿਆਂ ਅਤੇ ਗਲੇਸ਼ੀਅਰ"
         ],
-        "explanation": "ਬਰਫ਼ ਅਤੇ ਹਿਮਨਦ ਪਾਣੀ ਸੰਭਾਲਦੇ ਹਨ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਪਿਘਲਿਆ ਪਾਣੀ ਛੱਡ ਸਕਦੇ ਹਨ; ਸਮਾਂ ਜਲਵਾਯੂ ਅਨੁਸਾਰ ਬਦਲਦਾ ਹੈ।"
+        "explanation": "ਇਹਨਾਂ ਵਿੱਚ ਕੁੱਲ ਮਿੱਠੇ ਪਾਣੀ ਦਾ ਲਗਭਗ 69% ਹੈ। ਦੂਜੇ ਨੰਬਰ ਉੱਤੇ ਲਗਭਗ 30% ਧਰਤੀ ਹੇਠਲਾ ਪਾਣੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q007",
     "cpId": "WGE-001-CP042",
-    "objective": "groundwater-overuse-water-table",
+    "objective": "artesian-well",
     "difficulty": "Hard",
     "correctIndex": 2,
     "sourceIds": [
@@ -264,41 +264,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "A town pumps groundwater faster than it is replenished for many years. Which result is most likely near the wells?",
+        "stem": "A well from which water rises by its own pressure, without a pump, is called an:",
         "options": [
-          "The water table rises everywhere",
-          "The aquifer turns into an ocean",
-          "The local water table may fall",
-          "Rainfall must increase"
+          "Step well",
+          "Oil well",
+          "Artesian well",
+          "Dug well"
         ],
-        "explanation": "If pumping persistently exceeds recharge, groundwater levels can decline; the amount depends on aquifer conditions and use."
+        "explanation": "The water is trapped between two layers of rock that do not let it pass."
       },
       "hi": {
-        "stem": "एक नगर कई वर्षों तक भूजल के पुनर्भरण से तेज़ पानी निकालता है। कुओं के पास कौन-सा परिणाम अधिक संभावित है?",
+        "stem": "जिस कुएँ से जल बिना पंप के अपने दाब से ऊपर आता है, उसे क्या कहते हैं?",
         "options": [
-          "हर जगह जल-स्तर ऊपर उठता है",
-          "जलभृत महासागर बन जाता है",
-          "स्थानीय भूजल-स्तर नीचे जा सकता है",
-          "वर्षा अवश्य बढ़ती है"
+          "बावड़ी",
+          "तेल कुआँ",
+          "पाताल तोड़ कुआँ (आर्टीज़ियन)",
+          "खुदा हुआ कुआँ"
         ],
-        "explanation": "यदि निकासी लगातार पुनर्भरण से अधिक हो तो भूजल-स्तर घट सकता है; मात्रा जलभृत और उपयोग पर निर्भर करती है।"
+        "explanation": "जल दो ऐसी चट्टानी परतों के बीच फँसा होता है जो उसे गुज़रने नहीं देतीं।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਸ਼ਹਿਰ ਕਈ ਸਾਲਾਂ ਤੱਕ ਭੂਜਲ ਮੁੜ-ਭਰਨ ਨਾਲੋਂ ਤੇਜ਼ ਪਾਣੀ ਕੱਢਦਾ ਹੈ। ਖੂਹਾਂ ਕੋਲ ਕਿਹੜਾ ਨਤੀਜਾ ਵਧੇਰੇ ਸੰਭਵ ਹੈ?",
+        "stem": "ਜਿਸ ਖੂਹ ਤੋਂ ਪਾਣੀ ਪੰਪ ਤੋਂ ਬਿਨਾਂ ਆਪਣੇ ਦਬਾਅ ਨਾਲ ਉੱਪਰ ਆਉਂਦਾ ਹੈ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਹਰ ਥਾਂ ਜਲ-ਪੱਧਰ ਚੜ੍ਹਦਾ ਹੈ",
-          "ਜਲ-ਭੰਡਾਰ ਸਮੁੰਦਰ ਬਣ ਜਾਂਦਾ ਹੈ",
-          "ਸਥਾਨਕ ਭੂਜਲ-ਪੱਧਰ ਹੇਠਾਂ ਜਾ ਸਕਦਾ ਹੈ",
-          "ਮੀਂਹ ਲਾਜ਼ਮੀ ਵਧਦਾ ਹੈ"
+          "ਬਾਉਲੀ",
+          "ਤੇਲ ਦਾ ਖੂਹ",
+          "ਆਪੇ ਵਗਦਾ ਖੂਹ (ਆਰਟੀਜ਼ੀਅਨ)",
+          "ਪੁੱਟਿਆ ਖੂਹ"
         ],
-        "explanation": "ਜੇ ਪਾਣੀ ਕੱਢਣਾ ਲਗਾਤਾਰ ਮੁੜ-ਭਰਨ ਤੋਂ ਵੱਧ ਹੋਵੇ ਤਾਂ ਭੂਜਲ-ਪੱਧਰ ਘਟ ਸਕਦਾ ਹੈ; ਮਾਤਰਾ ਜਲ-ਭੰਡਾਰ ਅਤੇ ਵਰਤੋਂ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।"
+        "explanation": "ਪਾਣੀ ਚੱਟਾਨ ਦੀਆਂ ਦੋ ਅਜਿਹੀਆਂ ਪਰਤਾਂ ਵਿਚਕਾਰ ਫਸਿਆ ਹੁੰਦਾ ਹੈ ਜੋ ਉਸ ਨੂੰ ਲੰਘਣ ਨਹੀਂ ਦਿੰਦੀਆਂ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q008",
     "cpId": "WGE-001-CP042",
-    "objective": "wetland-flood-storage",
+    "objective": "desalination",
     "difficulty": "Medium",
     "correctIndex": 1,
     "sourceIds": [
@@ -306,41 +306,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "How can a wetland reduce flood peaks in some river basins?",
+        "stem": "Removing salt from sea water to make it fit for drinking is called:",
         "options": [
-          "By preventing all rainfall",
-          "By storing and slowly releasing water",
-          "By stopping the river upstream",
-          "By increasing paved surfaces"
+          "Irrigation",
+          "Desalination",
+          "Fermentation",
+          "Sedimentation"
         ],
-        "explanation": "Wetlands can temporarily store water and slow its movement, although their effect varies with size and basin conditions."
+        "explanation": "Saudi Arabia and the UAE get much of their drinking water in this way."
       },
       "hi": {
-        "stem": "कुछ नदी-घाटियों में आर्द्रभूमि बाढ़ की ऊँची लहर को कैसे घटा सकती है?",
+        "stem": "समुद्री जल से नमक हटाकर उसे पीने योग्य बनाना क्या कहलाता है?",
         "options": [
-          "सारी वर्षा रोक देना",
-          "जल रोककर धीरे-धीरे छोड़ना",
-          "ऊपर नदी को पूरी तरह रोकना",
-          "पक्की सतहें बढ़ाना"
+          "सिंचाई",
+          "विलवणीकरण",
+          "किण्वन",
+          "अवसादन"
         ],
-        "explanation": "आर्द्रभूमियाँ कुछ जल अस्थायी रूप से रोककर उसका बहाव धीमा कर सकती हैं; प्रभाव उनके आकार और घाटी की दशाओं पर निर्भर करता है।"
+        "explanation": "सऊदी अरब और संयुक्त अरब अमीरात को पीने का बहुत-सा जल इसी से मिलता है।"
       },
       "pa": {
-        "stem": "ਕੁਝ ਨਦੀ-ਘਾਟੀਆਂ ਵਿੱਚ ਦਲਦਲੀ ਇਲਾਕਾ ਹੜ੍ਹ ਦੀ ਚੋਟੀ ਕਿਵੇਂ ਘਟਾ ਸਕਦਾ ਹੈ?",
+        "stem": "ਸਮੁੰਦਰੀ ਪਾਣੀ ਵਿੱਚੋਂ ਲੂਣ ਕੱਢ ਕੇ ਉਸ ਨੂੰ ਪੀਣ ਯੋਗ ਬਣਾਉਣਾ ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
         "options": [
-          "ਸਾਰਾ ਮੀਂਹ ਰੋਕ ਦੇਣਾ",
-          "ਪਾਣੀ ਰੋਕ ਕੇ ਹੌਲੀ-ਹੌਲੀ ਛੱਡਣਾ",
-          "ਉੱਪਰ ਵੱਲ ਨਦੀ ਪੂਰੀ ਰੋਕਣਾ",
-          "ਪੱਕੀਆਂ ਸਤਹਾਂ ਵਧਾਉਣਾ"
+          "ਸਿੰਜਾਈ",
+          "ਖਾਰਾਪਣ ਦੂਰ ਕਰਨਾ",
+          "ਖ਼ਮੀਰ ਉੱਠਣਾ",
+          "ਗਾਦ ਬੈਠਣਾ"
         ],
-        "explanation": "ਦਲਦਲੀ ਇਲਾਕੇ ਕੁਝ ਪਾਣੀ ਅਸਥਾਈ ਤੌਰ ਉੱਤੇ ਰੋਕ ਕੇ ਵਹਾਅ ਹੌਲਾ ਕਰ ਸਕਦੇ ਹਨ; ਅਸਰ ਆਕਾਰ ਅਤੇ ਘਾਟੀ ਦੇ ਹਾਲਾਤਾਂ ਅਨੁਸਾਰ ਬਦਲਦਾ ਹੈ।"
+        "explanation": "ਸਾਊਦੀ ਅਰਬ ਅਤੇ ਸੰਯੁਕਤ ਅਰਬ ਅਮੀਰਾਤ ਨੂੰ ਪੀਣ ਦਾ ਬਹੁਤ ਸਾਰਾ ਪਾਣੀ ਇਸੇ ਤਰ੍ਹਾਂ ਮਿਲਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q009",
     "cpId": "WGE-001-CP042",
-    "objective": "shared-river-basin-coordination",
+    "objective": "virtual-water",
     "difficulty": "Hard",
     "correctIndex": 0,
     "sourceIds": [
@@ -348,41 +348,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "Two countries share a river basin. Which approach best addresses upstream and downstream water needs?",
+        "stem": "The water used to grow or make a product, though we do not see it in the product, is called:",
         "options": [
-          "Share flow data and negotiate coordinated basin management",
-          "Allow only the upstream country to measure flow",
-          "Ignore seasonal changes",
-          "Build projects without informing the other country"
+          "Virtual water",
+          "Heavy water",
+          "Hard water",
+          "Dead water"
         ],
-        "explanation": "Shared data and coordination help countries consider seasonal flows, water uses and downstream effects together."
+        "explanation": "Growing 1 kg of rice may use about 2,500 litres of water. Tony Allan gave this idea in 1993."
       },
       "hi": {
-        "stem": "दो देश एक नदी-घाटी साझा करते हैं। ऊपर और नीचे के जल-हितों का बेहतर समाधान क्या है?",
+        "stem": "किसी उत्पाद को उगाने या बनाने में लगा जल, जो उत्पाद में दिखाई नहीं देता, क्या कहलाता है?",
         "options": [
-          "प्रवाह के आँकड़े साझा कर समन्वित घाटी-प्रबंधन पर बातचीत",
-          "केवल ऊपरी देश को प्रवाह मापने देना",
-          "मौसमी बदलाव अनदेखा करना",
-          "दूसरे देश को बताए बिना परियोजनाएँ बनाना"
+          "आभासी जल",
+          "भारी जल",
+          "कठोर जल",
+          "मृत जल"
         ],
-        "explanation": "साझा आँकड़े और समन्वय देशों को मौसमी प्रवाह, उपयोग और नीचे की ओर पड़ने वाले प्रभावों पर साथ विचार करने में मदद करते हैं।"
+        "explanation": "1 कि.ग्रा. चावल उगाने में लगभग 2,500 लीटर जल लग सकता है। टोनी एलन ने 1993 में यह विचार दिया।"
       },
       "pa": {
-        "stem": "ਦੋ ਦੇਸ਼ ਇੱਕ ਨਦੀ-ਘਾਟੀ ਸਾਂਝੀ ਕਰਦੇ ਹਨ। ਉੱਪਰਲੇ ਅਤੇ ਹੇਠਲੇ ਪਾਣੀ ਦੀਆਂ ਲੋੜਾਂ ਲਈ ਵਧੀਆ ਢੰਗ ਕੀ ਹੈ?",
+        "stem": "ਕਿਸੇ ਚੀਜ਼ ਨੂੰ ਉਗਾਉਣ ਜਾਂ ਬਣਾਉਣ ਵਿੱਚ ਲੱਗਾ ਪਾਣੀ, ਜੋ ਚੀਜ਼ ਵਿੱਚ ਦਿਸਦਾ ਨਹੀਂ, ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
         "options": [
-          "ਵਹਾਅ ਦੇ ਅੰਕੜੇ ਸਾਂਝੇ ਕਰਕੇ ਘਾਟੀ ਦੇ ਸਾਂਝੇ ਪ੍ਰਬੰਧ ਉੱਤੇ ਗੱਲਬਾਤ",
-          "ਸਿਰਫ਼ ਉੱਪਰਲੇ ਦੇਸ਼ ਨੂੰ ਵਹਾਅ ਮਾਪਣ ਦੇਣਾ",
-          "ਮੌਸਮੀ ਬਦਲਾਅ ਅਣਡਿੱਠੇ ਕਰਨੇ",
-          "ਦੂਜੇ ਦੇਸ਼ ਨੂੰ ਦੱਸੇ ਬਿਨਾਂ ਯੋਜਨਾਵਾਂ ਬਣਾਉਣੀਆਂ"
+          "ਲੁਕਿਆ ਪਾਣੀ (ਵਰਚੁਅਲ ਵਾਟਰ)",
+          "ਭਾਰਾ ਪਾਣੀ",
+          "ਸਖ਼ਤ ਪਾਣੀ",
+          "ਮੁਰਦਾ ਪਾਣੀ"
         ],
-        "explanation": "ਸਾਂਝੇ ਅੰਕੜੇ ਅਤੇ ਤਾਲਮੇਲ ਦੇਸ਼ਾਂ ਨੂੰ ਮੌਸਮੀ ਵਹਾਅ, ਵਰਤੋਂ ਅਤੇ ਹੇਠਾਂ ਪੈਣ ਵਾਲੇ ਅਸਰਾਂ ਉੱਤੇ ਇਕੱਠੇ ਵਿਚਾਰ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ।"
+        "explanation": "1 ਕਿ.ਗ੍ਰਾ. ਚੌਲ ਉਗਾਉਣ ਉੱਤੇ ਲਗਭਗ 2,500 ਲੀਟਰ ਪਾਣੀ ਲੱਗ ਸਕਦਾ ਹੈ। ਟੋਨੀ ਐਲਨ ਨੇ 1993 ਵਿੱਚ ਇਹ ਵਿਚਾਰ ਦਿੱਤਾ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q010",
     "cpId": "WGE-001-CP042",
-    "objective": "ocean-dominant-water-store",
+    "objective": "clothes-dry-fast",
     "difficulty": "Easy",
     "correctIndex": 2,
     "sourceIds": [
@@ -390,41 +390,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which store contains by far the largest share of Earth's water?",
+        "stem": "Evaporation is fastest when the weather is:",
         "options": [
-          "Rivers",
-          "Atmospheric clouds",
-          "Oceans",
-          "Freshwater lakes"
+          "Cold and wet",
+          "Cool and calm",
+          "Hot, dry and windy",
+          "Foggy and still"
         ],
-        "explanation": "The oceans hold most of Earth's water, and most ocean water is saline."
+        "explanation": "This is why wet clothes dry quickly on a hot, windy day."
       },
       "hi": {
-        "stem": "पृथ्वी के जल का सबसे बड़ा हिस्सा किस भंडार में है?",
+        "stem": "वाष्पीकरण सबसे तेज़ कब होता है?",
         "options": [
-          "नदियाँ",
-          "वायुमंडलीय बादल",
-          "महासागर",
-          "मीठे पानी की झीलें"
+          "ठंडे और नम मौसम में",
+          "ठंडे और शांत मौसम में",
+          "गर्म, शुष्क और हवादार मौसम में",
+          "कोहरे वाले मौसम में"
         ],
-        "explanation": "महासागरों में पृथ्वी का अधिकांश जल है और अधिकांश महासागरीय जल खारा है।"
+        "explanation": "इसीलिए गर्म, हवादार दिन में गीले कपड़े जल्दी सूखते हैं।"
       },
       "pa": {
-        "stem": "ਧਰਤੀ ਦੇ ਪਾਣੀ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਹਿੱਸਾ ਕਿਹੜੇ ਭੰਡਾਰ ਵਿੱਚ ਹੈ?",
+        "stem": "ਵਾਸ਼ਪੀਕਰਨ ਸਭ ਤੋਂ ਤੇਜ਼ ਕਦੋਂ ਹੁੰਦਾ ਹੈ?",
         "options": [
-          "ਨਦੀਆਂ",
-          "ਵਾਤਾਵਰਣੀ ਬੱਦਲ",
-          "ਸਮੁੰਦਰ",
-          "ਮਿੱਠੇ ਪਾਣੀ ਦੀਆਂ ਝੀਲਾਂ"
+          "ਠੰਢੇ ਅਤੇ ਸਿੱਲ੍ਹੇ ਮੌਸਮ ਵਿੱਚ",
+          "ਠੰਢੇ ਅਤੇ ਸ਼ਾਂਤ ਮੌਸਮ ਵਿੱਚ",
+          "ਗਰਮ, ਖੁਸ਼ਕ ਅਤੇ ਹਵਾਦਾਰ ਮੌਸਮ ਵਿੱਚ",
+          "ਧੁੰਦ ਵਾਲੇ ਮੌਸਮ ਵਿੱਚ"
         ],
-        "explanation": "ਸਮੁੰਦਰਾਂ ਵਿੱਚ ਧਰਤੀ ਦਾ ਬਹੁਤਾ ਪਾਣੀ ਹੈ ਅਤੇ ਸਮੁੰਦਰੀ ਪਾਣੀ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਖਾਰਾ ਹੈ।"
+        "explanation": "ਇਸੇ ਲਈ ਗਰਮ, ਹਵਾ ਵਾਲੇ ਦਿਨ ਗਿੱਲੇ ਕੱਪੜੇ ਛੇਤੀ ਸੁੱਕਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q011",
     "cpId": "WGE-001-CP042",
-    "objective": "ocean-evaporation-land-rain",
+    "objective": "evapotranspiration",
     "difficulty": "Medium",
     "correctIndex": 3,
     "sourceIds": [
@@ -432,41 +432,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "How can ocean water contribute to rainfall over land far from the coast?",
+        "stem": "The total loss of water from the soil and plants to the air is called:",
         "options": [
-          "Tides lift clouds over inland areas",
-          "Ocean water flows underground directly to every field",
-          "Waves carry seawater across the continent",
-          "Ocean water evaporates, vapour is transported in air, then condenses and precipitates"
+          "Percolation",
+          "Runoff",
+          "Sublimation",
+          "Evapotranspiration"
         ],
-        "explanation": "Evaporated water vapour can move with the atmosphere, condense into clouds and fall as precipitation over land."
+        "explanation": "It is evaporation from the soil together with transpiration from plants."
       },
       "hi": {
-        "stem": "तट से दूर स्थल पर वर्षा में महासागरीय जल कैसे योगदान देता है?",
+        "stem": "मिट्टी और पौधों से वायु में जल की कुल हानि को क्या कहते हैं?",
         "options": [
-          "ज्वार बादलों को अंदरूनी क्षेत्रों के ऊपर उठाता है",
-          "महासागर का जल भूमिगत होकर सीधे खेतों तक जाता है",
-          "लहरें समुद्री जल को महाद्वीप पार ले जाती हैं",
-          "महासागरीय जल वाष्पित होता है, वायु जलवाष्प ले जाती है और फिर संघनन तथा वर्षा होती है"
+          "अंतःस्रवण",
+          "अपवाह",
+          "ऊर्ध्वपातन",
+          "वाष्पन-वाष्पोत्सर्जन"
         ],
-        "explanation": "वाष्पित जलवाष्प वायुमंडल के साथ चलकर बादल बना सकती है और स्थल पर वर्षा के रूप में गिर सकती है।"
+        "explanation": "इसमें मिट्टी से वाष्पीकरण और पौधों से निकला जल दोनों शामिल हैं।"
       },
       "pa": {
-        "stem": "ਤਟ ਤੋਂ ਦੂਰ ਧਰਤੀ ਉੱਤੇ ਮੀਂਹ ਵਿੱਚ ਸਮੁੰਦਰੀ ਪਾਣੀ ਕਿਵੇਂ ਯੋਗਦਾਨ ਪਾਉਂਦਾ ਹੈ?",
+        "stem": "ਮਿੱਟੀ ਅਤੇ ਬੂਟਿਆਂ ਤੋਂ ਹਵਾ ਵਿੱਚ ਪਾਣੀ ਦੇ ਕੁੱਲ ਨੁਕਸਾਨ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਜਵਾਰ ਬੱਦਲਾਂ ਨੂੰ ਅੰਦਰੂਨੀ ਇਲਾਕਿਆਂ ਉੱਤੇ ਚੁੱਕਦਾ ਹੈ",
-          "ਸਮੁੰਦਰ ਦਾ ਪਾਣੀ ਧਰਤੀ ਹੇਠਾਂ ਸਿੱਧਾ ਹਰ ਖੇਤ ਤੱਕ ਜਾਂਦਾ ਹੈ",
-          "ਲਹਿਰਾਂ ਸਮੁੰਦਰੀ ਪਾਣੀ ਨੂੰ ਮਹਾਂਦੀਪ ਪਾਰ ਲੈ ਜਾਂਦੀਆਂ ਹਨ",
-          "ਸਮੁੰਦਰੀ ਪਾਣੀ ਵਾਸ਼ਪ ਬਣਦਾ ਹੈ, ਹਵਾ ਵਾਸ਼ਪ ਲੈ ਜਾਂਦੀ ਹੈ ਅਤੇ ਫਿਰ ਸੰਘਣਨ ਤੇ ਵਰਖਾ ਹੁੰਦੀ ਹੈ"
+          "ਪਾਣੀ ਦਾ ਰਿਸਣਾ",
+          "ਸਤਹੀ ਵਹਾਅ",
+          "ਉੱਡ-ਜਾਣਾ",
+          "ਵਾਸ਼ਪੀਕਰਨ-ਉਤਸਰਜਨ"
         ],
-        "explanation": "ਵਾਸ਼ਪ ਬਣਿਆ ਪਾਣੀ ਵਾਤਾਵਰਣ ਨਾਲ ਚੱਲ ਕੇ ਬੱਦਲ ਬਣ ਸਕਦਾ ਹੈ ਅਤੇ ਧਰਤੀ ਉੱਤੇ ਮੀਂਹ ਵਜੋਂ ਡਿੱਗ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਵਿੱਚ ਮਿੱਟੀ ਤੋਂ ਉੱਡਿਆ ਪਾਣੀ ਅਤੇ ਬੂਟਿਆਂ ਤੋਂ ਨਿਕਲਿਆ ਪਾਣੀ ਦੋਵੇਂ ਸ਼ਾਮਲ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q012",
     "cpId": "WGE-001-CP042",
-    "objective": "wind-fetch-wave-size",
+    "objective": "wave-fetch",
     "difficulty": "Medium",
     "correctIndex": 0,
     "sourceIds": [
@@ -474,41 +474,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "For wind-generated surface waves, which combination can produce larger waves?",
+        "stem": "The distance of open sea over which the wind blows to make waves is called the:",
         "options": [
-          "Stronger wind, longer duration and longer fetch",
-          "Still air over a short distance",
-          "Less time and weaker wind",
-          "A smaller water body alone"
+          "Fetch",
+          "Tide",
+          "Fathom",
+          "Knot"
         ],
-        "explanation": "Wave growth depends on wind speed, duration and fetch, the distance wind blows over open water."
+        "explanation": "A longer fetch and stronger winds make larger waves."
       },
       "hi": {
-        "stem": "पवन से बनी सतही लहरों के लिए कौन-सा मेल बड़ी लहरें बना सकता है?",
+        "stem": "खुले समुद्र की वह दूरी जिस पर पवन बहकर लहरें बनाती है, क्या कहलाती है?",
         "options": [
-          "तेज़ हवा, लंबी अवधि और लंबा पवन-प्रवाह क्षेत्र",
-          "कम दूरी पर शांत हवा",
-          "कम समय और हल्की हवा",
-          "केवल छोटा जलाशय"
+          "फ़ेच",
+          "ज्वार",
+          "फ़ैदम",
+          "नॉट"
         ],
-        "explanation": "लहरों की वृद्धि हवा की गति, अवधि और खुले जल पर हवा की दूरी पर निर्भर करती है।"
+        "explanation": "अधिक लंबा फ़ेच और तेज़ पवन बड़ी लहरें बनाते हैं।"
       },
       "pa": {
-        "stem": "ਹਵਾ ਨਾਲ ਬਣੀਆਂ ਸਤਹੀ ਲਹਿਰਾਂ ਲਈ ਕਿਹੜਾ ਮੇਲ ਵੱਡੀਆਂ ਲਹਿਰਾਂ ਪੈਦਾ ਕਰ ਸਕਦਾ ਹੈ?",
+        "stem": "ਖੁੱਲ੍ਹੇ ਸਮੁੰਦਰ ਦੀ ਉਹ ਦੂਰੀ ਜਿਸ ਉੱਤੇ ਹਵਾ ਵਗ ਕੇ ਲਹਿਰਾਂ ਬਣਾਉਂਦੀ ਹੈ, ਕੀ ਅਖਵਾਉਂਦੀ ਹੈ?",
         "options": [
-          "ਤੇਜ਼ ਹਵਾ, ਲੰਮਾ ਸਮਾਂ ਅਤੇ ਲੰਮਾ ਹਵਾ-ਵਹਾਅ ਖੇਤਰ",
-          "ਛੋਟੀ ਦੂਰੀ ਉੱਤੇ ਸ਼ਾਂਤ ਹਵਾ",
-          "ਘੱਟ ਸਮਾਂ ਅਤੇ ਹੌਲੀ ਹਵਾ",
-          "ਸਿਰਫ਼ ਛੋਟਾ ਜਲ-ਖੇਤਰ"
+          "ਫ਼ੈੱਚ",
+          "ਜਵਾਰ",
+          "ਫ਼ੈਦਮ",
+          "ਨੌਟ"
         ],
-        "explanation": "ਲਹਿਰਾਂ ਦਾ ਵਾਧਾ ਹਵਾ ਦੀ ਰਫ਼ਤਾਰ, ਸਮਾਂ ਅਤੇ ਖੁੱਲ੍ਹੇ ਪਾਣੀ ਉੱਤੇ ਹਵਾ ਦੀ ਦੂਰੀ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ।"
+        "explanation": "ਵੱਧ ਲੰਮਾ ਫ਼ੈੱਚ ਅਤੇ ਤੇਜ਼ ਹਵਾ ਵੱਡੀਆਂ ਲਹਿਰਾਂ ਬਣਾਉਂਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q013",
     "cpId": "WGE-001-CP042",
-    "objective": "wave-energy-transfer",
+    "objective": "zone-of-saturation",
     "difficulty": "Hard",
     "correctIndex": 2,
     "sourceIds": [
@@ -516,41 +516,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "What is mainly transferred shoreward by a passing surface wave in deep water?",
+        "stem": "Below the water table, all the spaces in the rock and soil are filled with water. This is the:",
         "options": [
-          "The entire ocean water mass",
-          "A permanent shift of all water molecules",
-          "Energy, while water particles mostly move in orbital paths",
-          "Only dissolved salt"
+          "Zone of aeration",
+          "Humus layer",
+          "Zone of saturation",
+          "Ozone layer"
         ],
-        "explanation": "A surface wave carries energy; in deep water the water particles mostly oscillate rather than travelling with the wave."
+        "explanation": "Above the water table, the spaces hold both air and water."
       },
       "hi": {
-        "stem": "गहरे जल में गुजरती सतही लहर मुख्यतः क्या तट की ओर ले जाती है?",
+        "stem": "भौम जलस्तर के नीचे चट्टान और मिट्टी के सभी छिद्र जल से भरे होते हैं। इसे क्या कहते हैं?",
         "options": [
-          "पूरा महासागरीय जल-द्रव्यमान",
-          "सभी जल-अणुओं का स्थायी स्थानांतरण",
-          "ऊर्जा, जबकि जल-कण अधिकतर कक्षीय पथ में चलते हैं",
-          "केवल घुला हुआ नमक"
+          "वातन क्षेत्र",
+          "ह्यूमस परत",
+          "संतृप्त क्षेत्र",
+          "ओज़ोन परत"
         ],
-        "explanation": "सतही लहर ऊर्जा ले जाती है; गहरे जल में जल-कण अधिकतर दोलन करते हैं, लहर के साथ दूर नहीं जाते।"
+        "explanation": "जलस्तर के ऊपर छिद्रों में वायु और जल दोनों होते हैं।"
       },
       "pa": {
-        "stem": "ਡੂੰਘੇ ਪਾਣੀ ਵਿੱਚ ਲੰਘਦੀ ਸਤਹੀ ਲਹਿਰ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕੀ ਤਟ ਵੱਲ ਲੈ ਜਾਂਦੀ ਹੈ?",
+        "stem": "ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦੇ ਪੱਧਰ ਤੋਂ ਹੇਠਾਂ ਚੱਟਾਨ ਅਤੇ ਮਿੱਟੀ ਦੀਆਂ ਸਾਰੀਆਂ ਵਿੱਥਾਂ ਪਾਣੀ ਨਾਲ ਭਰੀਆਂ ਹੁੰਦੀਆਂ ਹਨ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਸਾਰਾ ਸਮੁੰਦਰੀ ਪਾਣੀ",
-          "ਸਾਰੇ ਜਲ-ਕਣਾਂ ਦਾ ਪੱਕਾ ਸਥਾਨ-ਬਦਲਾਅ",
-          "ਊਰਜਾ, ਜਦਕਿ ਪਾਣੀ ਦੇ ਕਣ ਵੱਧਤਰ ਗੋਲਾਕਾਰ ਰਾਹਾਂ ਵਿੱਚ ਹਿਲਦੇ ਹਨ",
-          "ਸਿਰਫ਼ ਘੁਲਿਆ ਲੂਣ"
+          "ਹਵਾ ਵਾਲਾ ਖੇਤਰ",
+          "ਮੱਲੜ੍ਹ ਦੀ ਪਰਤ",
+          "ਪਾਣੀ ਨਾਲ ਭਰਪੂਰ ਖੇਤਰ",
+          "ਓਜ਼ੋਨ ਪਰਤ"
         ],
-        "explanation": "ਸਤਹੀ ਲਹਿਰ ਊਰਜਾ ਲੈ ਜਾਂਦੀ ਹੈ; ਡੂੰਘੇ ਪਾਣੀ ਵਿੱਚ ਜਲ-ਕਣ ਵੱਧਤਰ ਡੋਲਦੇ ਹਨ, ਲਹਿਰ ਨਾਲ ਦੂਰ ਨਹੀਂ ਜਾਂਦੇ।"
+        "explanation": "ਇਸ ਪੱਧਰ ਤੋਂ ਉੱਪਰ ਵਿੱਥਾਂ ਵਿੱਚ ਹਵਾ ਅਤੇ ਪਾਣੀ ਦੋਵੇਂ ਹੁੰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q014",
     "cpId": "WGE-001-CP042",
-    "objective": "tsunami-generation-not-tide",
+    "objective": "day-zero-city",
     "difficulty": "Hard",
     "correctIndex": 1,
     "sourceIds": [
@@ -558,41 +558,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "Which event can generate a tsunami by suddenly displacing a large volume of seawater?",
+        "stem": "Which city came close to 'Day Zero' in 2018, when its water taps were to be shut off?",
         "options": [
-          "A daily sea breeze",
-          "A large undersea earthquake",
-          "A normal river flood",
-          "A change in cloud cover"
+          "London",
+          "Cape Town",
+          "Singapore",
+          "Toronto"
         ],
-        "explanation": "A large undersea earthquake can displace the seabed and water column, generating tsunami waves; not every earthquake does so."
+        "explanation": "Three years of drought had nearly emptied its dams."
       },
       "hi": {
-        "stem": "समुद्री जल की बड़ी मात्रा को अचानक खिसकाकर कौन-सी घटना सुनामी बना सकती है?",
+        "stem": "2018 में कौन-सा शहर 'डे ज़ीरो' के पास पहुँच गया था, जब उसके नल बंद किए जाने थे?",
         "options": [
-          "दैनिक समुद्री समीर",
-          "बड़ा समुद्रतलीय भूकंप",
-          "सामान्य नदी-बाढ़",
-          "बादलों के आवरण में बदलाव"
+          "लंदन",
+          "केप टाउन",
+          "सिंगापुर",
+          "टोरंटो"
         ],
-        "explanation": "बड़ा समुद्रतलीय भूकंप समुद्र-तल और जल-स्तंभ को खिसकाकर सुनामी लहरें बना सकता है; हर भूकंप ऐसा नहीं करता।"
+        "explanation": "तीन वर्ष के सूखे से उसके बाँध लगभग ख़ाली हो गए थे।"
       },
       "pa": {
-        "stem": "ਸਮੁੰਦਰੀ ਪਾਣੀ ਦੀ ਵੱਡੀ ਮਾਤਰਾ ਨੂੰ ਅਚਾਨਕ ਹਿਲਾ ਕੇ ਕਿਹੜੀ ਘਟਨਾ ਸੁਨਾਮੀ ਪੈਦਾ ਕਰ ਸਕਦੀ ਹੈ?",
+        "stem": "2018 ਵਿੱਚ ਕਿਹੜਾ ਸ਼ਹਿਰ 'ਡੇ ਜ਼ੀਰੋ' ਦੇ ਨੇੜੇ ਪਹੁੰਚ ਗਿਆ ਸੀ, ਜਦੋਂ ਉਸ ਦੀਆਂ ਟੂਟੀਆਂ ਬੰਦ ਕੀਤੀਆਂ ਜਾਣੀਆਂ ਸਨ?",
         "options": [
-          "ਰੋਜ਼ਾਨਾ ਸਮੁੰਦਰੀ ਹਵਾ",
-          "ਵੱਡਾ ਸਮੁੰਦਰ-ਹੇਠਲਾ ਭੂਚਾਲ",
-          "ਆਮ ਨਦੀ-ਹੜ੍ਹ",
-          "ਬੱਦਲਾਂ ਦੀ ਢਕਾਈ ਵਿੱਚ ਬਦਲਾਅ"
+          "ਲੰਡਨ",
+          "ਕੇਪ ਟਾਊਨ",
+          "ਸਿੰਗਾਪੁਰ",
+          "ਟੋਰਾਂਟੋ"
         ],
-        "explanation": "ਵੱਡਾ ਸਮੁੰਦਰ-ਹੇਠਲਾ ਭੂਚਾਲ ਸਮੁੰਦਰ-ਤਲ ਅਤੇ ਪਾਣੀ ਦੇ ਸਤੰਭ ਨੂੰ ਹਿਲਾ ਕੇ ਸੁਨਾਮੀ ਲਹਿਰਾਂ ਪੈਦਾ ਕਰ ਸਕਦਾ ਹੈ; ਹਰ ਭੂਚਾਲ ਅਜਿਹਾ ਨਹੀਂ ਕਰਦਾ।"
+        "explanation": "ਤਿੰਨ ਸਾਲ ਦੇ ਸੋਕੇ ਨਾਲ ਉਸ ਦੇ ਡੈਮ ਲਗਭਗ ਖ਼ਾਲੀ ਹੋ ਗਏ ਸਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q015",
     "cpId": "WGE-001-CP042",
-    "objective": "bathymetric-contour-reading",
+    "objective": "water-table-term",
     "difficulty": "Medium",
     "correctIndex": 0,
     "sourceIds": [
@@ -600,41 +600,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "On a bathymetric chart, what do contour lines joining places of equal depth show?",
+        "stem": "The upper level of underground water is called the:",
         "options": [
-          "The shape and depth pattern of the seabed",
-          "The route of every ocean current",
-          "Annual rainfall on land",
-          "Political boundaries at sea"
+          "Water table",
+          "Sea level",
+          "Snow line",
+          "Tree line"
         ],
-        "explanation": "Bathymetric contours connect points of equal water depth and help show underwater relief."
+        "explanation": "It rises in the rainy season and falls in the dry season."
       },
       "hi": {
-        "stem": "समुद्री गहराई के मानचित्र पर समान गहराई वाले स्थानों को जोड़ती रेखाएँ क्या दिखाती हैं?",
+        "stem": "भूमिगत जल की ऊपरी सतह को क्या कहते हैं?",
         "options": [
-          "समुद्र-तल का आकार और गहराई का प्रतिरूप",
-          "हर महासागरीय धारा का मार्ग",
-          "स्थल पर वार्षिक वर्षा",
-          "समुद्र की राजनीतिक सीमाएँ"
+          "भौम जलस्तर",
+          "समुद्र तल",
+          "हिम रेखा",
+          "वृक्ष रेखा"
         ],
-        "explanation": "समुद्री गहराई की समोच्च रेखाएँ समान गहराई वाले बिंदुओं को जोड़ती हैं और जलमग्न उच्चावच दिखाती हैं।"
+        "explanation": "यह वर्षा ऋतु में ऊपर आता है और शुष्क ऋतु में नीचे जाता है।"
       },
       "pa": {
-        "stem": "ਸਮੁੰਦਰੀ ਡੂੰਘਾਈ ਦੇ ਨਕਸ਼ੇ ਉੱਤੇ ਇੱਕੋ ਡੂੰਘਾਈ ਵਾਲੀਆਂ ਥਾਵਾਂ ਜੋੜਦੀਆਂ ਰੇਖਾਵਾਂ ਕੀ ਦਿਖਾਉਂਦੀਆਂ ਹਨ?",
+        "stem": "ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦੀ ਉੱਪਰਲੀ ਸਤਹ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਸਮੁੰਦਰ-ਤਲ ਦਾ ਰੂਪ ਅਤੇ ਡੂੰਘਾਈ ਦਾ ਨਮੂਨਾ",
-          "ਹਰ ਸਮੁੰਦਰੀ ਧਾਰਾ ਦਾ ਰਾਹ",
-          "ਧਰਤੀ ਉੱਤੇ ਸਾਲਾਨਾ ਮੀਂਹ",
-          "ਸਮੁੰਦਰ ਦੀਆਂ ਰਾਜਨੀਤਿਕ ਹੱਦਾਂ"
+          "ਪਾਣੀ ਦਾ ਪੱਧਰ (ਵਾਟਰ ਟੇਬਲ)",
+          "ਸਮੁੰਦਰ ਤਲ",
+          "ਬਰਫ਼ ਰੇਖਾ",
+          "ਰੁੱਖ ਰੇਖਾ"
         ],
-        "explanation": "ਸਮੁੰਦਰੀ ਡੂੰਘਾਈ ਦੀਆਂ ਸਮੋਚ ਰੇਖਾਵਾਂ ਇੱਕੋ ਡੂੰਘਾਈ ਵਾਲੇ ਬਿੰਦੂ ਜੋੜਦੀਆਂ ਅਤੇ ਪਾਣੀ ਹੇਠਲਾ ਧਰਾਤਲ ਦਿਖਾਉਂਦੀਆਂ ਹਨ।"
+        "explanation": "ਇਹ ਬਰਸਾਤ ਵਿੱਚ ਉੱਪਰ ਆਉਂਦਾ ਹੈ ਅਤੇ ਸੁੱਕੀ ਰੁੱਤ ਵਿੱਚ ਹੇਠਾਂ ਜਾਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q016",
     "cpId": "WGE-001-CP042",
-    "objective": "isohyet-equal-rainfall",
+    "objective": "water-cycle-term",
     "difficulty": "Easy",
     "correctIndex": 3,
     "sourceIds": [
@@ -642,34 +642,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "A weather map uses isohyets. What do these lines connect?",
+        "stem": "The endless movement of water between the sea, the air and the land is called the:",
         "options": [
-          "Equal air pressure",
-          "Equal elevation",
-          "Equal water depth",
-          "Equal rainfall over a stated period"
+          "Carbon cycle",
+          "Rock cycle",
+          "Lunar cycle",
+          "Water cycle"
         ],
-        "explanation": "An isohyet joins places that received the same amount of precipitation during the period shown on the map. Closely spaced isohyets indicate a rapid change in rainfall over distance. Isohyets should not be confused with isobars, which show equal air pressure."
+        "explanation": "It is also called the hydrological cycle."
       },
       "hi": {
-        "stem": "मौसम मानचित्र में समवर्षा रेखाएँ हैं। ये रेखाएँ किन स्थानों को जोड़ती हैं?",
+        "stem": "समुद्र, वायु और भूमि के बीच जल की निरंतर गति को क्या कहते हैं?",
         "options": [
-          "समान वायुदाब",
-          "समान ऊँचाई",
-          "समान जल-गहराई",
-          "दी गई अवधि में समान वर्षा"
+          "कार्बन चक्र",
+          "शैल चक्र",
+          "चंद्र चक्र",
+          "जल चक्र"
         ],
-        "explanation": "समवर्षा रेखा मानचित्र पर दिखाए गए समय में समान वर्षा प्राप्त करने वाले स्थानों को जोड़ती है। पास-पास की समवर्षा रेखाएँ कम दूरी में वर्षा के तेज बदलाव को दिखाती हैं। इन्हें समदाब रेखाओं से नहीं मिलाना चाहिए, जो समान वायुदाब दर्शाती हैं।"
+        "explanation": "इसे जलीय चक्र भी कहते हैं।"
       },
       "pa": {
-        "stem": "ਮੌਸਮੀ ਨਕਸ਼ੇ ਉੱਤੇ ਸਮਵਰਖਾ ਰੇਖਾਵਾਂ ਹਨ। ਇਹ ਰੇਖਾਵਾਂ ਕਿਹੜੀਆਂ ਥਾਵਾਂ ਜੋੜਦੀਆਂ ਹਨ?",
+        "stem": "ਸਮੁੰਦਰ, ਹਵਾ ਅਤੇ ਧਰਤੀ ਵਿਚਕਾਰ ਪਾਣੀ ਦੀ ਲਗਾਤਾਰ ਚਾਲ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਇੱਕੋ ਹਵਾਈ ਦਬਾਅ",
-          "ਇੱਕੋ ਉਚਾਈ",
-          "ਇੱਕੋ ਪਾਣੀ ਦੀ ਡੂੰਘਾਈ",
-          "ਦਿੱਤੇ ਅਰਸੇ ਵਿੱਚ ਇੱਕੋ ਮੀਂਹ"
+          "ਕਾਰਬਨ ਚੱਕਰ",
+          "ਚੱਟਾਨ ਚੱਕਰ",
+          "ਚੰਦਰਮਾ ਚੱਕਰ",
+          "ਜਲ ਚੱਕਰ"
         ],
-        "explanation": "ਸਮਵਰਖਾ ਰੇਖਾ ਨਕਸ਼ੇ ਉੱਤੇ ਦਿਖਾਏ ਸਮੇਂ ਦੌਰਾਨ ਇੱਕੋ ਜਿਹੀ ਵਰਖਾ ਪ੍ਰਾਪਤ ਕਰਨ ਵਾਲੀਆਂ ਥਾਵਾਂ ਨੂੰ ਜੋੜਦੀ ਹੈ। ਨੇੜੇ-ਨੇੜੇ ਸਮਵਰਖਾ ਰੇਖਾਵਾਂ ਘੱਟ ਦੂਰੀ ਵਿੱਚ ਵਰਖਾ ਦੇ ਤੇਜ਼ ਬਦਲਾਅ ਨੂੰ ਦਿਖਾਉਂਦੀਆਂ ਹਨ। ਇਨ੍ਹਾਂ ਨੂੰ ਸਮਦਬਾਅ ਰੇਖਾਵਾਂ ਨਾਲ ਨਹੀਂ ਮਿਲਾਉਣਾ ਚਾਹੀਦਾ, ਜੋ ਇੱਕੋ ਹਵਾਈ ਦਬਾਅ ਦਿਖਾਉਂਦੀਆਂ ਹਨ।"
+        "explanation": "ਇਸ ਰਾਹੀਂ ਪਾਣੀ ਮੁੜ-ਮੁੜ ਵਰਤੋਂ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -677,7 +677,7 @@
   {
     "id": "WGE-001-CP042-Q017",
     "cpId": "WGE-001-CP042",
-    "objective": "storm-hydrograph-urban-response",
+    "objective": "ogallala-country",
     "difficulty": "Hard",
     "correctIndex": 2,
     "sourceIds": [
@@ -685,41 +685,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "Two basins receive similar rain. The paved basin shows a higher, earlier discharge peak. Which explanation best fits?",
+        "stem": "The Ogallala Aquifer, used for farming on the Great Plains, is in which country?",
         "options": [
-          "More infiltration delays runoff",
-          "The basin has no drainage network",
-          "Impervious cover speeds runoff into channels",
-          "Rainfall did not occur"
+          "Australia",
+          "China",
+          "USA",
+          "Egypt"
         ],
-        "explanation": "Urban paving can reduce infiltration and shorten lag time, producing a faster and higher storm-flow response."
+        "explanation": "Its water level is falling because farmers pump it out faster than rain can refill it."
       },
       "hi": {
-        "stem": "दो जलग्रहण क्षेत्रों में समान वर्षा होती है। पक्के क्षेत्र में जल-प्रवाह की चोटी ऊँची और जल्दी आती है। कारण क्या है?",
+        "stem": "ग्रेट प्लेन्स में खेती के काम आने वाला ओगलाला जलभृत किस देश में है?",
         "options": [
-          "अधिक अंतःस्रवण बहाव देर से लाता है",
-          "क्षेत्र में जलनिकास जाल नहीं है",
-          "अभेद्य सतह बहाव को जल्दी नालों तक पहुँचाती है",
-          "वर्षा हुई ही नहीं"
+          "ऑस्ट्रेलिया",
+          "चीन",
+          "अमेरिका",
+          "मिस्र"
         ],
-        "explanation": "शहरी पक्की सतहें अंतःस्रवण घटाकर समय-विलंब कम कर सकती हैं, जिससे तेज़ और ऊँचा बाढ़-प्रवाह बनता है।"
+        "explanation": "इसका जलस्तर गिर रहा है, क्योंकि किसान वर्षा से भरने की तुलना में तेज़ी से जल निकालते हैं।"
       },
       "pa": {
-        "stem": "ਦੋ ਜਲ-ਗ੍ਰਹਿਣ ਖੇਤਰਾਂ ਵਿੱਚ ਇੱਕੋ ਜਿਹਾ ਮੀਂਹ ਪੈਂਦਾ ਹੈ। ਪੱਕੇ ਖੇਤਰ ਵਿੱਚ ਪਾਣੀ ਦੇ ਵਹਾਅ ਦੀ ਚੋਟੀ ਉੱਚੀ ਅਤੇ ਛੇਤੀ ਆਉਂਦੀ ਹੈ। ਕਾਰਨ ਕੀ ਹੈ?",
+        "stem": "ਗ੍ਰੇਟ ਪਲੇਨਜ਼ ਵਿੱਚ ਖੇਤੀ ਦੇ ਕੰਮ ਆਉਂਦੀ ਓਗਾਲਾਲਾ ਜਲ-ਪਰਤ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਵੱਧ ਮਿੱਟੀ-ਰਿਸਾਅ ਵਹਾਅ ਦੇਰੀ ਨਾਲ ਲਿਆਉਂਦਾ ਹੈ",
-          "ਖੇਤਰ ਵਿੱਚ ਨਿਕਾਸੀ ਜਾਲ ਨਹੀਂ",
-          "ਨਾ-ਸਮਾਉਣ ਵਾਲੀ ਸਤਹ ਵਹਾਅ ਛੇਤੀ ਨਾਲਿਆਂ ਤੱਕ ਲੈਂਦੀ ਹੈ",
-          "ਮੀਂਹ ਪਿਆ ਹੀ ਨਹੀਂ"
+          "ਆਸਟਰੇਲੀਆ",
+          "ਚੀਨ",
+          "ਅਮਰੀਕਾ",
+          "ਮਿਸਰ"
         ],
-        "explanation": "ਸ਼ਹਿਰੀ ਪੱਕੀਆਂ ਸਤਹਾਂ ਮਿੱਟੀ-ਰਿਸਾਅ ਘਟਾ ਕੇ ਸਮਾਂ-ਦੇਰੀ ਘਟਾ ਸਕਦੀਆਂ ਹਨ, ਜਿਸ ਨਾਲ ਤੇਜ਼ ਅਤੇ ਉੱਚਾ ਹੜ੍ਹ-ਵਹਾਅ ਬਣਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਦਾ ਪੱਧਰ ਡਿੱਗ ਰਿਹਾ ਹੈ, ਕਿਉਂਕਿ ਕਿਸਾਨ ਮੀਂਹ ਨਾਲ ਭਰਨ ਨਾਲੋਂ ਤੇਜ਼ੀ ਨਾਲ ਪਾਣੀ ਕੱਢਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q018",
     "cpId": "WGE-001-CP042",
-    "objective": "discharge-measurement",
+    "objective": "cumec-unit",
     "difficulty": "Medium",
     "correctIndex": 1,
     "sourceIds": [
@@ -727,41 +727,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "A river gauge records 40 cubic metres of water passing a point each second. Which quantity is being measured?",
+        "stem": "The flow of a river is measured in:",
         "options": [
-          "Channel width",
-          "Discharge",
-          "Water salinity",
-          "Rainfall duration"
+          "Kilometres per hour",
+          "Cubic metres per second",
+          "Millibars",
+          "Decibels"
         ],
-        "explanation": "Discharge is the volume of water passing a cross-section per unit time."
+        "explanation": "The short form of this unit is cumec."
       },
       "hi": {
-        "stem": "नदी मापक दर्ज करता है कि हर सेकंड एक बिंदु से चालीस घन मीटर जल गुजरता है। कौन-सी मात्रा मापी गई है?",
+        "stem": "नदी का प्रवाह किस इकाई में मापा जाता है?",
         "options": [
-          "चैनल की चौड़ाई",
-          "जल-प्रवाह मात्रा",
-          "जल की लवणता",
-          "वर्षा अवधि"
+          "कि.मी. प्रति घंटा",
+          "घन मीटर प्रति सेकंड",
+          "मिलीबार",
+          "डेसिबल"
         ],
-        "explanation": "जल-प्रवाह मात्रा प्रति इकाई समय में नदी के अनुप्रस्थ भाग से गुजरने वाले जल का आयतन है।"
+        "explanation": "इस इकाई को संक्षेप में क्यूमेक कहते हैं।"
       },
       "pa": {
-        "stem": "ਨਦੀ ਮਾਪਕ ਦਰਜ ਕਰਦਾ ਹੈ ਕਿ ਹਰ ਸਕਿੰਟ ਇੱਕ ਬਿੰਦੂ ਤੋਂ ਚਾਲੀ ਘਣ ਮੀਟਰ ਪਾਣੀ ਲੰਘਦਾ ਹੈ। ਕਿਹੜੀ ਮਾਤਰਾ ਮਾਪੀ ਗਈ ਹੈ?",
+        "stem": "ਦਰਿਆ ਦਾ ਵਹਾਅ ਕਿਹੜੀ ਇਕਾਈ ਵਿੱਚ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ?",
         "options": [
-          "ਨਦੀ-ਪਟੜੀ ਦੀ ਚੌੜਾਈ",
-          "ਨਦੀ ਦੇ ਵਹਾਅ ਦੀ ਦਰ",
-          "ਪਾਣੀ ਦੀ ਖਾਰਾਪਣ",
-          "ਮੀਂਹ ਦੀ ਮਿਆਦ"
+          "ਕਿ.ਮੀ. ਪ੍ਰਤੀ ਘੰਟਾ",
+          "ਘਣ ਮੀਟਰ ਪ੍ਰਤੀ ਸਕਿੰਟ",
+          "ਮਿਲੀਬਾਰ",
+          "ਡੈਸੀਬਲ"
         ],
-        "explanation": "ਵਹਾਅ ਦੀ ਦਰ ਪ੍ਰਤੀ ਇਕਾਈ ਸਮੇਂ ਵਿੱਚ ਨਦੀ ਦੇ ਕੱਟ-ਭਾਗ ਵਿੱਚੋਂ ਲੰਘਦੇ ਪਾਣੀ ਦਾ ਆਇਤਨ ਹੈ।"
+        "explanation": "ਇਸ ਇਕਾਈ ਨੂੰ ਛੋਟੇ ਰੂਪ ਵਿੱਚ ਕਿਊਮੈੱਕ ਕਹਿੰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q019",
     "cpId": "WGE-001-CP042",
-    "objective": "water-balance-surplus-deficit",
+    "objective": "ramsar-country",
     "difficulty": "Hard",
     "correctIndex": 3,
     "sourceIds": [
@@ -769,41 +769,41 @@
     ],
     "locales": {
       "en": {
-        "stem": "A basin receives less precipitation than its combined evaporation and water exports during a long period. What broad balance is indicated?",
+        "stem": "Ramsar, where the treaty to protect wetlands was signed in 1971, is in which country?",
         "options": [
-          "A water surplus",
-          "A rising ocean tide",
-          "No water movement",
-          "A water deficit"
+          "India",
+          "Switzerland",
+          "Brazil",
+          "Iran"
         ],
-        "explanation": "If inputs remain below combined losses over time, the basin has a water deficit and may draw down storage."
+        "explanation": "The city lies on the coast of the Caspian Sea. World Wetlands Day is on 2 February."
       },
       "hi": {
-        "stem": "लंबी अवधि में किसी जलग्रहण क्षेत्र में वर्षा, वाष्पीकरण और बाहर भेजे जल के योग से कम है। कौन-सा जल-संतुलन संकेतित है?",
+        "stem": "रामसर, जहाँ 1971 में आर्द्रभूमि बचाने की संधि हुई, किस देश में है?",
         "options": [
-          "जल-अधिशेष",
-          "बढ़ता समुद्री ज्वार",
-          "जल का कोई संचलन नहीं",
-          "जल-घाटा"
+          "भारत",
+          "स्विट्ज़रलैंड",
+          "ब्राज़ील",
+          "ईरान"
         ],
-        "explanation": "यदि समय के साथ आगम संयुक्त हानि से कम रहे तो क्षेत्र में जल-घाटा होता है और भंडार घट सकता है।"
+        "explanation": "यह शहर कैस्पियन सागर के तट पर है। विश्व आर्द्रभूमि दिवस 2 फ़रवरी को होता है।"
       },
       "pa": {
-        "stem": "ਲੰਮੇ ਅਰਸੇ ਵਿੱਚ ਜਲ-ਗ੍ਰਹਿਣ ਖੇਤਰ ਵਿੱਚ ਮੀਂਹ, ਵਾਸ਼ਪੀਕਰਨ ਅਤੇ ਬਾਹਰ ਭੇਜੇ ਪਾਣੀ ਦੇ ਜੋੜ ਨਾਲੋਂ ਘੱਟ ਹੈ। ਕਿਹੜਾ ਜਲ-ਸੰਤੁਲਨ ਦਰਸਾਇਆ ਗਿਆ ਹੈ?",
+        "stem": "ਰਾਮਸਰ, ਜਿੱਥੇ 1971 ਵਿੱਚ ਜਲਗਾਹਾਂ ਬਚਾਉਣ ਦੀ ਸੰਧੀ ਹੋਈ, ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਪਾਣੀ ਦਾ ਵਾਧੂ ਭੰਡਾਰ",
-          "ਚੜ੍ਹਦਾ ਸਮੁੰਦਰੀ ਜਵਾਰ",
-          "ਪਾਣੀ ਦੀ ਕੋਈ ਗਤੀ ਨਹੀਂ",
-          "ਪਾਣੀ ਦੀ ਘਾਟ"
+          "ਭਾਰਤ",
+          "ਸਵਿਟਜ਼ਰਲੈਂਡ",
+          "ਬ੍ਰਾਜ਼ੀਲ",
+          "ਈਰਾਨ"
         ],
-        "explanation": "ਜੇ ਸਮੇਂ ਨਾਲ ਆਉਣ ਵਾਲਾ ਪਾਣੀ ਕੁੱਲ ਨੁਕਸਾਨ ਤੋਂ ਘੱਟ ਰਹੇ ਤਾਂ ਖੇਤਰ ਵਿੱਚ ਪਾਣੀ ਦੀ ਘਾਟ ਹੁੰਦੀ ਹੈ ਅਤੇ ਭੰਡਾਰ ਘਟ ਸਕਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਸ਼ਹਿਰ ਕੈਸਪੀਅਨ ਸਾਗਰ ਦੇ ਤੱਟ ਉੱਤੇ ਹੈ। ਵਿਸ਼ਵ ਜਲਗਾਹ ਦਿਵਸ 2 ਫ਼ਰਵਰੀ ਨੂੰ ਹੁੰਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP042-Q020",
     "cpId": "WGE-001-CP042",
-    "objective": "rainfall-runoff-land-cover",
+    "objective": "water-statements",
     "difficulty": "Hard",
     "correctIndex": 0,
     "sourceIds": [
@@ -811,34 +811,34 @@
     ],
     "locales": {
       "en": {
-        "stem": "A hydrograph shows a delayed, lower peak after similar rainfall in a forested basin than in a paved basin. Which factor helps explain the difference?",
+        "stem": "Consider the following statements:\nI. Forest soil soaks up more rainwater than a paved road.\nII. Rivers hold most of the world's fresh water.\nIII. The Sun gives the energy for the water cycle.\nHow many of the above statements are correct?",
         "options": [
-          "Vegetation and soils can intercept and store water",
-          "Forest cover prevents all rain",
-          "Pavement increases infiltration",
-          "A hydrograph measures only wind"
+          "Only two",
+          "Only one",
+          "All three",
+          "None"
         ],
-        "explanation": "Interception, infiltration and temporary storage can slow runoff and spread the river response over time."
+        "explanation": "Statement II is wrong. Rivers hold less than 1% of fresh water."
       },
       "hi": {
-        "stem": "समान वर्षा के बाद वनाच्छादित क्षेत्र का जलालेख पक्के क्षेत्र की तुलना में देर से और नीची चोटी दिखाता है। कौन-सा कारक अंतर समझाता है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. वन की मिट्टी पक्की सड़क से अधिक वर्षा जल सोखती है।\nII. विश्व का अधिकांश मीठा जल नदियों में है।\nIII. जल चक्र को ऊर्जा सूर्य से मिलती है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "वनस्पति और मिट्टी जल रोक तथा जमा सकती हैं",
-          "वन सभी वर्षा रोक देते हैं",
-          "पक्की सतह अंतःस्रवण बढ़ाती है",
-          "जलालेख केवल हवा मापता है"
+          "केवल दो",
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं"
         ],
-        "explanation": "अवरोधन, अंतःस्रवण और अस्थायी भंडारण बहाव धीमा कर नदी की प्रतिक्रिया को समय में फैला सकते हैं।"
+        "explanation": "कथन II गलत है। नदियों में मीठे जल का 1% से भी कम है।"
       },
       "pa": {
-        "stem": "ਇੱਕੋ ਮੀਂਹ ਪਿੱਛੋਂ ਜੰਗਲ ਵਾਲੇ ਖੇਤਰ ਦਾ ਜਲ-ਲੇਖ ਪੱਕੇ ਖੇਤਰ ਨਾਲੋਂ ਦੇਰੀ ਨਾਲ ਅਤੇ ਨੀਵੀਂ ਚੋਟੀ ਦਿਖਾਉਂਦਾ ਹੈ। ਕਿਹੜਾ ਕਾਰਕ ਫ਼ਰਕ ਸਮਝਾਉਂਦਾ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਜੰਗਲ ਦੀ ਮਿੱਟੀ ਪੱਕੀ ਸੜਕ ਨਾਲੋਂ ਵੱਧ ਮੀਂਹ ਦਾ ਪਾਣੀ ਸੋਖਦੀ ਹੈ।\nII. ਦੁਨੀਆ ਦਾ ਬਹੁਤਾ ਮਿੱਠਾ ਪਾਣੀ ਦਰਿਆਵਾਂ ਵਿੱਚ ਹੈ।\nIII. ਜਲ ਚੱਕਰ ਨੂੰ ਊਰਜਾ ਸੂਰਜ ਤੋਂ ਮਿਲਦੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਬਨਸਪਤੀ ਅਤੇ ਮਿੱਟੀ ਪਾਣੀ ਰੋਕ ਤੇ ਸੰਭਾਲ ਸਕਦੇ ਹਨ",
-          "ਜੰਗਲ ਸਾਰਾ ਮੀਂਹ ਰੋਕ ਦਿੰਦੇ ਹਨ",
-          "ਪੱਕੀ ਸਤਹ ਮਿੱਟੀ-ਰਿਸਾਅ ਵਧਾਉਂਦੀ ਹੈ",
-          "ਜਲ-ਲੇਖ ਸਿਰਫ਼ ਹਵਾ ਮਾਪਦਾ ਹੈ"
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਰੋਕ, ਮਿੱਟੀ-ਰਿਸਾਅ ਅਤੇ ਅਸਥਾਈ ਭੰਡਾਰ ਵਹਾਅ ਹੌਲਾ ਕਰਕੇ ਨਦੀ ਦੀ ਪ੍ਰਤੀਕਿਰਿਆ ਨੂੰ ਸਮੇਂ ਵਿੱਚ ਫੈਲਾ ਸਕਦੇ ਹਨ।"
+        "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਦਰਿਆਵਾਂ ਵਿੱਚ ਮਿੱਠੇ ਪਾਣੀ ਦਾ 1% ਤੋਂ ਵੀ ਘੱਟ ਹੈ।"
       }
     }
   }
