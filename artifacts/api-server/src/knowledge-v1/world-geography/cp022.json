@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP022-Q001",
     "cpId": "WGE-001-CP022",
-    "objective": "capital-australia",
+    "objective": "second-largest-country",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-022A"
@@ -10,41 +10,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which city is Australia’s national capital?",
+        "stem": "Which is the second largest country in the world by area?",
         "options": [
-          "Canberra",
-          "Sydney",
-          "Melbourne",
-          "Perth"
+          "Canada",
+          "China",
+          "United States",
+          "Brazil"
         ],
-        "explanation": "Canberra is Australia’s national capital; Sydney and Melbourne are larger cities but are not the capital."
+        "explanation": "It covers about 1 crore sq km. Only Russia is larger."
       },
       "hi": {
-        "stem": "ऑस्ट्रेलिया की राष्ट्रीय राजधानी कौन-सा शहर है?",
+        "stem": "क्षेत्रफल में विश्व का दूसरा सबसे बड़ा देश कौन-सा है?",
         "options": [
-          "कैनबरा",
-          "सिडनी",
-          "मेलबर्न",
-          "पर्थ"
+          "कनाडा",
+          "चीन",
+          "संयुक्त राज्य अमेरिका",
+          "ब्राज़ील"
         ],
-        "explanation": "कैनबरा ऑस्ट्रेलिया की राष्ट्रीय राजधानी है; सिडनी और मेलबर्न बड़े शहर हैं, राजधानी नहीं।"
+        "explanation": "इसका क्षेत्रफल लगभग 1 करोड़ वर्ग कि.मी. है। केवल रूस इससे बड़ा है।"
       },
       "pa": {
-        "stem": "ਆਸਟ੍ਰੇਲੀਆ ਦੀ ਰਾਸ਼ਟਰੀ ਰਾਜਧਾਨੀ ਕਿਹੜਾ ਸ਼ਹਿਰ ਹੈ?",
+        "stem": "ਖੇਤਰਫਲ ਪੱਖੋਂ ਦੁਨੀਆ ਦਾ ਦੂਜਾ ਸਭ ਤੋਂ ਵੱਡਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਕੈਨਬਰਾ",
-          "ਸਿਡਨੀ",
-          "ਮੈਲਬਰਨ",
-          "ਪਰਥ"
+          "ਕੈਨੇਡਾ",
+          "ਚੀਨ",
+          "ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ",
+          "ਬ੍ਰਾਜ਼ੀਲ"
         ],
-        "explanation": "ਕੈਨਬਰਾ ਆਸਟ੍ਰੇਲੀਆ ਦੀ ਰਾਸ਼ਟਰੀ ਰਾਜਧਾਨੀ ਹੈ; ਸਿਡਨੀ ਅਤੇ ਮੈਲਬਰਨ ਵੱਡੇ ਸ਼ਹਿਰ ਹਨ, ਰਾਜਧਾਨੀ ਨਹੀਂ।"
+        "explanation": "ਇਸ ਦਾ ਖੇਤਰਫਲ ਲਗਭਗ 1 ਕਰੋੜ ਵਰਗ ਕਿ.ਮੀ. ਹੈ। ਸਿਰਫ਼ ਰੂਸ ਇਸ ਤੋਂ ਵੱਡਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP022-Q002",
     "cpId": "WGE-001-CP022",
-    "objective": "capital-kazakhstan",
+    "objective": "largest-landlocked-country",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-022A"
@@ -52,34 +52,34 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which city is the capital of Kazakhstan?",
+        "stem": "Which is the largest landlocked country in the world by area?",
         "options": [
-          "Almaty",
-          "Tashkent",
-          "Bishkek",
-          "Astana"
+          "Mongolia",
+          "Chad",
+          "Bolivia",
+          "Kazakhstan"
         ],
-        "explanation": "Astana is the capital of Kazakhstan. Almaty, the country’s largest city, served as the capital until 1997, which is why the two cities are commonly confused in static-GK questions."
+        "explanation": "A landlocked country has no coast on an ocean or an open sea."
       },
       "hi": {
-        "stem": "कौन-सा शहर कज़ाख़स्तान की राजधानी है?",
+        "stem": "क्षेत्रफल में विश्व का सबसे बड़ा स्थलरुद्ध देश कौन-सा है?",
         "options": [
-          "अल्माटी",
-          "ताशकंद",
-          "बिश्केक",
-          "अस्ताना"
+          "मंगोलिया",
+          "चाड",
+          "बोलीविया",
+          "कज़ाख़स्तान"
         ],
-        "explanation": "अस्ताना कज़ाख़स्तान की राजधानी है। देश का सबसे बड़ा शहर अल्माटी 1997 तक राजधानी था, इसलिए सामान्य ज्ञान के प्रश्नों में दोनों शहरों को अक्सर भ्रमित किया जाता है।"
+        "explanation": "स्थलरुद्ध देश की सीमा किसी महासागर या खुले समुद्र से नहीं लगती।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਸ਼ਹਿਰ ਕਜ਼ਾਖਸਤਾਨ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+        "stem": "ਖੇਤਰਫਲ ਪੱਖੋਂ ਸਮੁੰਦਰੀ ਤੱਟ ਤੋਂ ਸੱਖਣਾ ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਅਲਮਾਟੀ",
-          "ਤਾਸ਼ਕੰਦ",
-          "ਬਿਸ਼ਕੇਕ",
-          "ਅਸਤਾਨਾ"
+          "ਮੰਗੋਲੀਆ",
+          "ਚਾਡ",
+          "ਬੋਲੀਵੀਆ",
+          "ਕਜ਼ਾਖ਼ਸਤਾਨ"
         ],
-        "explanation": "ਅਸਤਾਨਾ ਕਜ਼ਾਖਸਤਾਨ ਦੀ ਰਾਜਧਾਨੀ ਹੈ। ਦੇਸ਼ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਅਲਮਾਟੀ 1997 ਤੱਕ ਰਾਜਧਾਨੀ ਸੀ, ਇਸ ਲਈ ਆਮ ਗਿਆਨ ਦੇ ਸਵਾਲਾਂ ਵਿੱਚ ਦੋਵੇਂ ਸ਼ਹਿਰ ਅਕਸਰ ਗਲਤ ਮਿਲਾਏ ਜਾਂਦੇ ਹਨ।"
+        "explanation": "ਅਜਿਹੇ ਦੇਸ਼ ਚਾਰੇ ਪਾਸਿਓਂ ਜ਼ਮੀਨ ਨਾਲ ਘਿਰੇ ਹੁੰਦੇ ਹਨ।"
       }
     },
     "authoringReviewApproved": true
@@ -87,7 +87,7 @@
   {
     "id": "WGE-001-CP022-Q003",
     "cpId": "WGE-001-CP022",
-    "objective": "capital-tanzania",
+    "objective": "smallest-country",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-022A"
@@ -95,41 +95,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which city is the capital of Tanzania?",
+        "stem": "Which is the smallest country in the world?",
         "options": [
-          "Nairobi",
-          "Kampala",
-          "Dodoma",
-          "Dar es Salaam"
+          "Monaco",
+          "Maldives",
+          "Vatican City",
+          "San Marino"
         ],
-        "explanation": "Dodoma is Tanzania’s capital; Dar es Salaam remains its largest city and a major port."
+        "explanation": "It is only about 0.44 sq km in area and lies inside the city of Rome."
       },
       "hi": {
-        "stem": "कौन-सा शहर तंज़ानिया की राजधानी है?",
+        "stem": "विश्व का सबसे छोटा देश कौन-सा है?",
         "options": [
-          "नैरोबी",
-          "कंपाला",
-          "डोडोमा",
-          "दार एस सलाम"
+          "मोनाको",
+          "मालदीव",
+          "वेटिकन सिटी",
+          "सैन मैरिनो"
         ],
-        "explanation": "डोडोमा तंज़ानिया की राजधानी है; दार एस सलाम इसका सबसे बड़ा शहर और प्रमुख बंदरगाह है।"
+        "explanation": "इसका क्षेत्रफल केवल लगभग 0.44 वर्ग कि.मी. है और यह रोम शहर के भीतर है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਸ਼ਹਿਰ ਤਨਜ਼ਾਨੀਆ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਨੈਰੋਬੀ",
-          "ਕੰਪਾਲਾ",
-          "ਡੋਡੋਮਾ",
-          "ਦਾਰ ਐਸ ਸਲਾਮ"
+          "ਮੋਨਾਕੋ",
+          "ਮਾਲਦੀਵ",
+          "ਵੈਟੀਕਨ ਸਿਟੀ",
+          "ਸਾਨ ਮਾਰੀਨੋ"
         ],
-        "explanation": "ਡੋਡੋਮਾ ਤਨਜ਼ਾਨੀਆ ਦੀ ਰਾਜਧਾਨੀ ਹੈ; ਦਾਰ ਐਸ ਸਲਾਮ ਇਸਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਅਤੇ ਮੁੱਖ ਬੰਦਰਗਾਹ ਹੈ।"
+        "explanation": "ਇਸ ਦਾ ਖੇਤਰਫਲ ਸਿਰਫ਼ ਲਗਭਗ 0.44 ਵਰਗ ਕਿ.ਮੀ. ਹੈ ਅਤੇ ਇਹ ਰੋਮ ਸ਼ਹਿਰ ਦੇ ਅੰਦਰ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP022-Q004",
     "cpId": "WGE-001-CP022",
-    "objective": "capital-myanmar",
+    "objective": "longest-border",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-022A"
@@ -137,34 +137,34 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which city is the capital of Myanmar?",
+        "stem": "The longest land border between two countries is between:",
         "options": [
-          "Dhaka",
-          "Naypyidaw",
-          "Yangon",
-          "Mandalay"
+          "Russia and China",
+          "USA and Canada",
+          "India and Bangladesh",
+          "Chile and Argentina"
         ],
-        "explanation": "Naypyidaw is the capital of Myanmar. Yangon is the country’s largest city and former capital, so it remains the most common distractor in capital-city questions."
+        "explanation": "It is about 8,890 km long, including the border with Alaska."
       },
       "hi": {
-        "stem": "कौन-सा शहर म्यांमार की राजधानी है?",
+        "stem": "दो देशों के बीच विश्व की सबसे लंबी सीमा किनके बीच है?",
         "options": [
-          "ढाका",
-          "नेपीडॉ",
-          "यांगून",
-          "मांडले"
+          "रूस और चीन",
+          "अमेरिका और कनाडा",
+          "भारत और बांग्लादेश",
+          "चिली और अर्जेंटीना"
         ],
-        "explanation": "नेपीडॉ म्यांमार की राजधानी है। यांगून देश का सबसे बड़ा शहर और पूर्व राजधानी है, इसलिए राजधानी संबंधी प्रश्नों में यह सबसे सामान्य भ्रमकारी विकल्प होता है।"
+        "explanation": "अलास्का की सीमा सहित यह लगभग 8,890 कि.मी. लंबी है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਸ਼ਹਿਰ ਮਿਆਂਮਾਰ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+        "stem": "ਦੋ ਦੇਸ਼ਾਂ ਵਿਚਕਾਰ ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਲੰਮੀ ਸਰਹੱਦ ਕਿਨ੍ਹਾਂ ਵਿਚਕਾਰ ਹੈ?",
         "options": [
-          "ਢਾਕਾ",
-          "ਨੇਪੀਡੌ",
-          "ਯਾਂਗੂਨ",
-          "ਮਾਂਡਲੇ"
+          "ਰੂਸ ਅਤੇ ਚੀਨ",
+          "ਅਮਰੀਕਾ ਅਤੇ ਕੈਨੇਡਾ",
+          "ਭਾਰਤ ਅਤੇ ਬੰਗਲਾਦੇਸ਼",
+          "ਚਿਲੀ ਅਤੇ ਅਰਜਨਟੀਨਾ"
         ],
-        "explanation": "ਨੇਪੀਡੌ ਮਿਆਂਮਾਰ ਦੀ ਰਾਜਧਾਨੀ ਹੈ। ਯਾਂਗੂਨ ਦੇਸ਼ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਅਤੇ ਸਾਬਕਾ ਰਾਜਧਾਨੀ ਹੈ, ਇਸ ਲਈ ਰਾਜਧਾਨੀ ਵਾਲੇ ਸਵਾਲਾਂ ਵਿੱਚ ਇਹ ਸਭ ਤੋਂ ਆਮ ਭੁਲਾਵਾ ਵਿਕਲਪ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਅਲਾਸਕਾ ਦੀ ਸਰਹੱਦ ਸਮੇਤ ਇਹ ਲਗਭਗ 8,890 ਕਿ.ਮੀ. ਲੰਮੀ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -172,7 +172,7 @@
   {
     "id": "WGE-001-CP022-Q005",
     "cpId": "WGE-001-CP022",
-    "objective": "capital-france",
+    "objective": "most-populous-country",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-022A"
@@ -180,34 +180,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which city is the capital of France?",
+        "stem": "According to United Nations estimates, which is the most populous country in the world?",
         "options": [
-          "Paris",
-          "Lyon",
-          "Marseille",
-          "Nice"
+          "India",
+          "China",
+          "United States",
+          "Indonesia"
         ],
-        "explanation": "Paris is the capital of France and its principal political centre. Lyon, Marseille and Nice are major French cities, but none of them is the national capital."
+        "explanation": "India passed China in 2023."
       },
       "hi": {
-        "stem": "कौन-सा शहर फ्रांस की राजधानी है?",
+        "stem": "संयुक्त राष्ट्र के अनुमान के अनुसार विश्व का सबसे अधिक जनसंख्या वाला देश कौन-सा है?",
         "options": [
-          "पेरिस",
-          "ल्योन",
-          "मार्सेय",
-          "नीस"
+          "भारत",
+          "चीन",
+          "संयुक्त राज्य अमेरिका",
+          "इंडोनेशिया"
         ],
-        "explanation": "पेरिस फ्रांस की राजधानी और उसका प्रमुख राजनीतिक केंद्र है। लियोन, मार्सेय और नीस बड़े फ्रांसीसी शहर हैं, लेकिन इनमें से कोई भी राष्ट्रीय राजधानी नहीं है।"
+        "explanation": "भारत 2023 में चीन से आगे निकल गया।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਸ਼ਹਿਰ ਫ਼ਰਾਂਸ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+        "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦੇ ਅੰਦਾਜ਼ੇ ਅਨੁਸਾਰ ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਆਬਾਦੀ ਵਾਲਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਪੈਰਿਸ",
-          "ਲਿਓਂ",
-          "ਮਾਰਸੇਈ",
-          "ਨੀਸ"
+          "ਭਾਰਤ",
+          "ਚੀਨ",
+          "ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ",
+          "ਇੰਡੋਨੇਸ਼ੀਆ"
         ],
-        "explanation": "ਪੈਰਿਸ ਫ਼ਰਾਂਸ ਦੀ ਰਾਜਧਾਨੀ ਅਤੇ ਇਸ ਦਾ ਮੁੱਖ ਰਾਜਨੀਤਿਕ ਕੇਂਦਰ ਹੈ। ਲਿਓਂ, ਮਾਰਸੇ ਅਤੇ ਨੀਸ ਵੱਡੇ ਫ਼ਰਾਂਸੀਸੀ ਸ਼ਹਿਰ ਹਨ, ਪਰ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੋਈ ਵੀ ਰਾਸ਼ਟਰੀ ਰਾਜਧਾਨੀ ਨਹੀਂ ਹੈ।"
+        "explanation": "ਭਾਰਤ 2023 ਵਿੱਚ ਚੀਨ ਤੋਂ ਅੱਗੇ ਲੰਘ ਗਿਆ।"
       }
     },
     "authoringReviewApproved": true
@@ -215,49 +215,49 @@
   {
     "id": "WGE-001-CP022-Q006",
     "cpId": "WGE-001-CP022",
-    "objective": "south-africa-capital-functions",
+    "objective": "equatorial-guinea-new-capital",
     "difficulty": "Hard",
     "sourceIds": [
-      "WGE-PHY-022A"
+      "ARCHDAILY-MOVING-CAPITALS"
     ],
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which city serves as South Africa’s executive capital, while Cape Town is legislative and Bloemfontein traditionally judicial?",
+        "stem": "In January 2026, Equatorial Guinea officially moved its capital from Malabo to:",
         "options": [
-          "Cape Town",
-          "Bloemfontein",
-          "Johannesburg",
-          "Pretoria"
+          "Bata",
+          "Libreville",
+          "Yaoundé",
+          "Ciudad de la Paz"
         ],
-        "explanation": "South Africa has distinct capital functions: Pretoria is executive, Cape Town legislative, and Bloemfontein traditionally judicial."
+        "explanation": "The new capital is on the mainland, while Malabo is on Bioko Island."
       },
       "hi": {
-        "stem": "कौन-सा शहर दक्षिण अफ्रीका की कार्यपालिका राजधानी है; केप टाउन विधायी और ब्लूमफ़ोन्टेन परंपरागत न्यायिक राजधानी है?",
+        "stem": "जनवरी 2026 में इक्वेटोरियल गिनी ने अपनी राजधानी आधिकारिक रूप से मलाबो से कहाँ बदली?",
         "options": [
-          "केप टाउन",
-          "ब्लूमफ़ोन्टेन",
-          "जोहान्सबर्ग",
-          "प्रिटोरिया"
+          "बाटा",
+          "लिब्रेविल",
+          "याउंडे",
+          "सिउदाद दे ला पाज़"
         ],
-        "explanation": "दक्षिण अफ्रीका में राजधानी के कार्य बँटे हैं: प्रिटोरिया कार्यपालिका, केप टाउन विधायी और ब्लूमफ़ोन्टेन परंपरागत न्यायिक केंद्र है।"
+        "explanation": "नई राजधानी मुख्य भूमि पर है, जबकि मलाबो बियोको द्वीप पर है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਸ਼ਹਿਰ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਦੀ ਕਾਰਜਕਾਰੀ ਰਾਜਧਾਨੀ ਹੈ; ਕੇਪ ਟਾਊਨ ਵਿਧਾਨਕ ਅਤੇ ਬਲੂਮਫੋਂਟੇਨ ਰਵਾਇਤੀ ਨਿਆਂਕ ਰਾਜਧਾਨੀ ਹੈ?",
+        "stem": "ਜਨਵਰੀ 2026 ਵਿੱਚ ਇਕੁਆਟੋਰੀਅਲ ਗਿਨੀ ਨੇ ਆਪਣੀ ਰਾਜਧਾਨੀ ਅਧਿਕਾਰਤ ਤੌਰ ’ਤੇ ਮਲਾਬੋ ਤੋਂ ਕਿੱਥੇ ਬਦਲੀ?",
         "options": [
-          "ਕੇਪ ਟਾਊਨ",
-          "ਬਲੂਮਫੋਂਟੇਨ",
-          "ਜੋਹਾਨਸਬਰਗ",
-          "ਪ੍ਰਿਟੋਰੀਆ"
+          "ਬਾਟਾ",
+          "ਲਿਬਰਵਿਲ",
+          "ਯਾਊਂਦੇ",
+          "ਸਿਉਦਾਦ ਦੇ ਲਾ ਪਾਜ਼"
         ],
-        "explanation": "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਰਾਜਧਾਨੀ ਦੇ ਕੰਮ ਵੱਖਰੇ ਹਨ: ਪ੍ਰਿਟੋਰੀਆ ਕਾਰਜਕਾਰੀ, ਕੇਪ ਟਾਊਨ ਵਿਧਾਨਕ ਅਤੇ ਬਲੂਮਫੋਂਟੇਨ ਰਵਾਇਤੀ ਨਿਆਂਕ ਕੇਂਦਰ ਹੈ।"
+        "explanation": "ਨਵੀਂ ਰਾਜਧਾਨੀ ਮੁੱਖ ਧਰਤੀ ਉੱਤੇ ਹੈ, ਜਦਕਿ ਮਲਾਬੋ ਬੀਓਕੋ ਟਾਪੂ ਉੱਤੇ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP022-Q007",
     "cpId": "WGE-001-CP022",
-    "objective": "capital-bolivia-constitutional",
+    "objective": "bolivia-constitutional-capital",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-022A"
@@ -265,41 +265,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which city is Bolivia’s constitutional capital? La Paz is the seat of government.",
+        "stem": "Which city is the constitutional capital of Bolivia?",
         "options": [
+          "La Paz",
           "Santa Cruz",
-          "Cochabamba",
           "Sucre",
-          "La Paz"
+          "Potosí"
         ],
-        "explanation": "Sucre is Bolivia’s constitutional capital. The executive and legislative branches sit in La Paz."
+        "explanation": "The government works from La Paz, but Sucre remains the constitutional capital."
       },
       "hi": {
-        "stem": "बोलीविया की संवैधानिक राजधानी कौन-सा शहर है? सरकार का मुख्यालय ला पाज़ में है।",
+        "stem": "बोलीविया की संवैधानिक राजधानी कौन-सी है?",
         "options": [
+          "ला पाज़",
           "सांता क्रूज़",
-          "कोचाबांबा",
           "सूक्रे",
-          "ला पाज़"
+          "पोटोसी"
         ],
-        "explanation": "सूक्रे बोलीविया की संवैधानिक राजधानी है। कार्यपालिका और विधायिका ला पाज़ में बैठती हैं।"
+        "explanation": "सरकार ला पाज़ से काम करती है, पर संवैधानिक राजधानी सूक्रे ही है।"
       },
       "pa": {
-        "stem": "ਬੋਲੀਵੀਆ ਦੀ ਸੰਵਿਧਾਨਕ ਰਾਜਧਾਨੀ ਕਿਹੜਾ ਸ਼ਹਿਰ ਹੈ? ਸਰਕਾਰ ਦਾ ਕੇਂਦਰ ਲਾ ਪਾਜ਼ ਵਿੱਚ ਹੈ।",
+        "stem": "ਬੋਲੀਵੀਆ ਦੀ ਸੰਵਿਧਾਨਕ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਸਾਂਤਾ ਕ੍ਰੂਜ਼",
-          "ਕੋਚਾਬੰਬਾ",
+          "ਲਾ ਪਾਜ਼",
+          "ਸਾਂਤਾ ਕਰੂਜ਼",
           "ਸੂਕਰੇ",
-          "ਲਾ ਪਾਜ਼"
+          "ਪੋਟੋਸੀ"
         ],
-        "explanation": "ਸੂਕਰੇ ਬੋਲੀਵੀਆ ਦੀ ਸੰਵਿਧਾਨਕ ਰਾਜਧਾਨੀ ਹੈ। ਕਾਰਜਕਾਰੀ ਅਤੇ ਵਿਧਾਨਕ ਸੰਸਥਾਵਾਂ ਲਾ ਪਾਜ਼ ਵਿੱਚ ਹਨ।"
+        "explanation": "ਸਰਕਾਰ ਲਾ ਪਾਜ਼ ਤੋਂ ਕੰਮ ਕਰਦੀ ਹੈ, ਪਰ ਸੰਵਿਧਾਨਕ ਰਾਜਧਾਨੀ ਸੂਕਰੇ ਹੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP022-Q008",
     "cpId": "WGE-001-CP022",
-    "objective": "netherlands-capital-seat",
+    "objective": "netherlands-government-seat",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-022A"
@@ -307,41 +307,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which city is the constitutional capital of the Netherlands? The government sits in The Hague.",
+        "stem": "Amsterdam is the capital of the Netherlands. In which city does its government sit?",
         "options": [
+          "Rotterdam",
+          "The Hague",
           "Utrecht",
-          "Amsterdam",
-          "Hague",
-          "Rotterdam"
+          "Eindhoven"
         ],
-        "explanation": "Amsterdam is the constitutional capital; The Hague is the seat of government and parliament."
+        "explanation": "The International Court of Justice is also in The Hague."
       },
       "hi": {
-        "stem": "नीदरलैंड की संवैधानिक राजधानी कौन-सा शहर है? सरकार हेग में बैठती है।",
+        "stem": "एम्स्टर्डम नीदरलैंड की राजधानी है। वहाँ की सरकार किस शहर से चलती है?",
         "options": [
+          "रॉटरडैम",
+          "द हेग",
           "यूट्रेक्ट",
-          "एम्स्टर्डम",
-          "हेग",
-          "रॉटरडैम"
+          "आइंडहोवन"
         ],
-        "explanation": "एम्स्टर्डम संवैधानिक राजधानी है; हेग सरकार और संसद का केंद्र है।"
+        "explanation": "अंतरराष्ट्रीय न्यायालय भी द हेग में है।"
       },
       "pa": {
-        "stem": "ਨੀਦਰਲੈਂਡ ਦੀ ਸੰਵਿਧਾਨਕ ਰਾਜਧਾਨੀ ਕਿਹੜਾ ਸ਼ਹਿਰ ਹੈ? ਸਰਕਾਰ ਹੇਗ ਵਿੱਚ ਬੈਠਦੀ ਹੈ।",
+        "stem": "ਐਮਸਟਰਡਮ ਨੀਦਰਲੈਂਡਜ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ। ਉੱਥੋਂ ਦੀ ਸਰਕਾਰ ਕਿਹੜੇ ਸ਼ਹਿਰ ਤੋਂ ਚੱਲਦੀ ਹੈ?",
         "options": [
-          "ਯੂਟ੍ਰੇਖ਼ਤ",
-          "ਐਮਸਟਰਡਮ",
+          "ਰੌਟਰਡੈਮ",
           "ਹੇਗ",
-          "ਰੌਟਰਡੈਮ"
+          "ਯੂਟਰੈਕਟ",
+          "ਆਈਂਡਹੋਵਨ"
         ],
-        "explanation": "ਐਮਸਟਰਡਮ ਸੰਵਿਧਾਨਕ ਰਾਜਧਾਨੀ ਹੈ; ਹੇਗ ਸਰਕਾਰ ਅਤੇ ਸੰਸਦ ਦਾ ਕੇਂਦਰ ਹੈ।"
+        "explanation": "ਕੌਮਾਂਤਰੀ ਅਦਾਲਤ ਵੀ ਹੇਗ ਵਿੱਚ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP022-Q009",
     "cpId": "WGE-001-CP022",
-    "objective": "landlocked-switzerland",
+    "objective": "landlocked-europe",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-022B"
@@ -349,34 +349,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which landlocked country lies in Central Europe?",
+        "stem": "Which of these European countries is landlocked?",
         "options": [
           "Switzerland",
           "Portugal",
-          "Norway",
-          "Greece"
+          "Greece",
+          "Norway"
         ],
-        "explanation": "Switzerland is landlocked in Central Europe and has no coastline. Portugal, Norway and Greece all have sea coasts, so they do not fit the landlocked condition."
+        "explanation": "It is surrounded by France, Germany, Austria, Liechtenstein and Italy."
       },
       "hi": {
-        "stem": "मध्य यूरोप में स्थित स्थलरुद्ध देश कौन-सा है?",
+        "stem": "यूरोप के इन देशों में से कौन-सा स्थलरुद्ध है?",
         "options": [
           "स्विट्ज़रलैंड",
           "पुर्तगाल",
-          "नॉर्वे",
-          "यूनान"
+          "यूनान",
+          "नॉर्वे"
         ],
-        "explanation": "स्विट्ज़रलैंड मध्य यूरोप का स्थलरुद्ध देश है और इसकी कोई समुद्री तटरेखा नहीं है। पुर्तगाल, नॉर्वे और ग्रीस सभी के समुद्री तट हैं, इसलिए वे स्थलरुद्ध नहीं हैं।"
+        "explanation": "यह फ्रांस, जर्मनी, ऑस्ट्रिया, लिकटेंस्टीन और इटली से घिरा है।"
       },
       "pa": {
-        "stem": "ਮੱਧ ਯੂਰਪ ਵਿੱਚ ਸਥਿਤ ਭੂ-ਬੱਧ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਯੂਰਪ ਦੇ ਇਹਨਾਂ ਦੇਸ਼ਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਨੂੰ ਕੋਈ ਸਮੁੰਦਰੀ ਤੱਟ ਨਹੀਂ ਲੱਗਦਾ?",
         "options": [
           "ਸਵਿਟਜ਼ਰਲੈਂਡ",
           "ਪੁਰਤਗਾਲ",
-          "ਨਾਰਵੇ",
-          "ਯੂਨਾਨ"
+          "ਯੂਨਾਨ",
+          "ਨਾਰਵੇ"
         ],
-        "explanation": "ਸਵਿਟਜ਼ਰਲੈਂਡ ਮੱਧ ਯੂਰਪ ਦਾ ਭੂ-ਬੱਧ ਦੇਸ਼ ਹੈ ਅਤੇ ਇਸ ਦੀ ਕੋਈ ਸਮੁੰਦਰੀ ਤਟਰੇਖਾ ਨਹੀਂ ਹੈ। ਪੁਰਤਗਾਲ, ਨਾਰਵੇ ਅਤੇ ਗ੍ਰੀਸ ਸਭ ਦੇ ਸਮੁੰਦਰੀ ਤਟ ਹਨ, ਇਸ ਲਈ ਉਹ ਭੂ-ਬੱਧ ਨਹੀਂ ਹਨ।"
+        "explanation": "ਇਹ ਫ਼ਰਾਂਸ, ਜਰਮਨੀ, ਆਸਟਰੀਆ, ਲੀਖਟਨਸਟਾਈਨ ਅਤੇ ਇਟਲੀ ਨਾਲ ਘਿਰਿਆ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -384,7 +384,7 @@
   {
     "id": "WGE-001-CP022-Q010",
     "cpId": "WGE-001-CP022",
-    "objective": "island-state-japan",
+    "objective": "land-rising-sun",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-022B"
@@ -392,34 +392,34 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which East Asian country is an island nation?",
+        "stem": "Which country is called the 'Land of the Rising Sun'?",
         "options": [
-          "Mongolia",
-          "Laos",
-          "Nepal",
+          "Norway",
+          "Thailand",
+          "Egypt",
           "Japan"
         ],
-        "explanation": "Japan is an island country in the northwest Pacific; Mongolia, Laos and Nepal are landlocked."
+        "explanation": "It lies at the eastern edge of Asia."
       },
       "hi": {
-        "stem": "पूर्वी एशिया का कौन-सा देश द्वीपीय राष्ट्र है?",
+        "stem": "किस देश को 'उगते सूर्य का देश' कहा जाता है?",
         "options": [
-          "मंगोलिया",
-          "लाओस",
-          "नेपाल",
+          "नॉर्वे",
+          "थाईलैंड",
+          "मिस्र",
           "जापान"
         ],
-        "explanation": "जापान उत्तर-पश्चिमी प्रशांत का द्वीपीय देश है; मंगोलिया, लाओस और नेपाल स्थलरुद्ध हैं।"
+        "explanation": "यह एशिया के पूर्वी छोर पर है।"
       },
       "pa": {
-        "stem": "ਪੂਰਬੀ ਏਸ਼ੀਆ ਦਾ ਕਿਹੜਾ ਦੇਸ਼ ਟਾਪੂ-ਰਾਸ਼ਟਰ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਨੂੰ 'ਚੜ੍ਹਦੇ ਸੂਰਜ ਦਾ ਦੇਸ਼' ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
         "options": [
-          "ਮੰਗੋਲੀਆ",
-          "ਲਾਓਸ",
-          "ਨੇਪਾਲ",
+          "ਨਾਰਵੇ",
+          "ਥਾਈਲੈਂਡ",
+          "ਮਿਸਰ",
           "ਜਪਾਨ"
         ],
-        "explanation": "ਜਪਾਨ ਉੱਤਰ-ਪੱਛਮੀ ਪ੍ਰਸ਼ਾਂਤ ਦਾ ਟਾਪੂ-ਦੇਸ਼ ਹੈ; ਮੰਗੋਲੀਆ, ਲਾਓਸ ਅਤੇ ਨੇਪਾਲ ਭੂ-ਬੱਧ ਹਨ।"
+        "explanation": "ਇਹ ਏਸ਼ੀਆ ਦੇ ਪੂਰਬੀ ਸਿਰੇ ਉੱਤੇ ਹੈ।"
       }
     }
   },
@@ -434,34 +434,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which country is entirely surrounded by South Africa?",
+        "stem": "Which country is completely surrounded by South Africa?",
         "options": [
           "Botswana",
-          "Namibia",
+          "Eswatini",
           "Lesotho",
-          "Eswatini"
+          "Namibia"
         ],
-        "explanation": "Lesotho is an independent sovereign country completely surrounded by South Africa. A country enclosed within another country is called an enclave in this geographic sense."
+        "explanation": "Eswatini touches Mozambique as well, so it is not completely surrounded."
       },
       "hi": {
-        "stem": "कौन-सा देश पूरी तरह दक्षिण अफ्रीका से घिरा है?",
+        "stem": "कौन-सा देश चारों ओर से दक्षिण अफ्रीका से घिरा है?",
         "options": [
           "बोत्सवाना",
-          "नामीबिया",
+          "एस्वातीनी",
           "लेसोथो",
-          "एस्वातिनी"
+          "नामीबिया"
         ],
-        "explanation": "लेसोथो एक स्वतंत्र संप्रभु देश है जो पूरी तरह दक्षिण अफ्रीका से घिरा है। इस प्रकार दूसरे देश के भीतर चारों ओर से घिरे देश को भौगोलिक अर्थ में एन्क्लेव कहा जाता है।"
+        "explanation": "एस्वातीनी की सीमा मोज़ाम्बिक से भी लगती है, इसलिए वह पूरी तरह घिरा नहीं है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਪੂਰੀ ਤਰ੍ਹਾਂ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਨਾਲ ਘਿਰਿਆ ਹੈ?",
+        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਚਾਰੇ ਪਾਸਿਓਂ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਨਾਲ ਘਿਰਿਆ ਹੈ?",
         "options": [
           "ਬੋਤਸਵਾਨਾ",
-          "ਨਾਮੀਬੀਆ",
-          "ਲੈਸੋਥੋ",
-          "ਐਸਵਾਤੀਨੀ"
+          "ਐਸਵਾਤੀਨੀ",
+          "ਲੇਸੋਥੋ",
+          "ਨਾਮੀਬੀਆ"
         ],
-        "explanation": "ਲੇਸੋਥੋ ਇੱਕ ਆਜ਼ਾਦ ਸਰਬਭੌਮ ਦੇਸ਼ ਹੈ ਜੋ ਪੂਰੀ ਤਰ੍ਹਾਂ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਨਾਲ ਘਿਰਿਆ ਹੋਇਆ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਦੂਜੇ ਦੇਸ਼ ਦੇ ਅੰਦਰ ਚਾਰੋਂ ਪਾਸਿਆਂ ਤੋਂ ਘਿਰੇ ਦੇਸ਼ ਨੂੰ ਭੂਗੋਲਿਕ ਅਰਥ ਵਿੱਚ ਐਨਕਲੇਵ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਐਸਵਾਤੀਨੀ ਦੀ ਸਰਹੱਦ ਮੋਜ਼ਾਮਬੀਕ ਨਾਲ ਵੀ ਲੱਗਦੀ ਹੈ, ਇਸ ਲਈ ਉਹ ਪੂਰਾ ਘਿਰਿਆ ਨਹੀਂ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -469,7 +469,7 @@
   {
     "id": "WGE-001-CP022-Q012",
     "cpId": "WGE-001-CP022",
-    "objective": "san-marino-enclave",
+    "objective": "italy-enclaves",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-022B"
@@ -477,34 +477,34 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which country is a sovereign state enclosed by Italy?",
+        "stem": "Which two countries are completely surrounded by Italy?",
         "options": [
-          "Malta",
-          "SanMarino",
-          "Monaco",
-          "Andorra"
+          "Monaco and Andorra",
+          "San Marino and Vatican City",
+          "Malta and Cyprus",
+          "Austria and Slovenia"
         ],
-        "explanation": "San Marino is an independent sovereign state completely enclosed by Italy. It is one of Europe’s small states and should not be confused with Monaco or Andorra, which are not enclosed by Italy."
+        "explanation": "A country completely surrounded by one other country is called an enclave."
       },
       "hi": {
-        "stem": "कौन-सा देश इटली से घिरा संप्रभु देश है?",
+        "stem": "कौन-से दो देश चारों ओर से इटली से घिरे हैं?",
         "options": [
-          "माल्टा",
-          "सैन मरीनो",
-          "मोनाको",
-          "अंडोरा"
+          "मोनाको और अंडोरा",
+          "सैन मैरिनो और वेटिकन सिटी",
+          "माल्टा और साइप्रस",
+          "ऑस्ट्रिया और स्लोवेनिया"
         ],
-        "explanation": "सान मरीनो एक स्वतंत्र संप्रभु राज्य है जो पूरी तरह इटली से घिरा है। यह यूरोप के छोटे राज्यों में से एक है और इसे मोनाको या अंडोरा से नहीं मिलाना चाहिए।"
+        "explanation": "किसी एक देश से पूरी तरह घिरे देश को अंतःक्षेत्र (एन्क्लेव) कहते हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਇਟਲੀ ਨਾਲ ਘਿਰਿਆ ਪ੍ਰਭੂਸੱਤਾ ਵਾਲਾ ਦੇਸ਼ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਦੋ ਦੇਸ਼ ਚਾਰੇ ਪਾਸਿਓਂ ਇਟਲੀ ਨਾਲ ਘਿਰੇ ਹਨ?",
         "options": [
-          "ਮਾਲਟਾ",
-          "ਸੈਨ ਮਰੀਨੋ",
-          "ਮੋਨਾਕੋ",
-          "ਅੰਡੋਰਾ"
+          "ਮੋਨਾਕੋ ਅਤੇ ਅੰਡੋਰਾ",
+          "ਸਾਨ ਮਾਰੀਨੋ ਅਤੇ ਵੈਟੀਕਨ ਸਿਟੀ",
+          "ਮਾਲਟਾ ਅਤੇ ਸਾਈਪ੍ਰਸ",
+          "ਆਸਟਰੀਆ ਅਤੇ ਸਲੋਵੇਨੀਆ"
         ],
-        "explanation": "ਸਾਨ ਮਰੀਨੋ ਇੱਕ ਆਜ਼ਾਦ ਸਰਬਭੌਮ ਰਾਜ ਹੈ ਜੋ ਪੂਰੀ ਤਰ੍ਹਾਂ ਇਟਲੀ ਨਾਲ ਘਿਰਿਆ ਹੈ। ਇਹ ਯੂਰਪ ਦੇ ਛੋਟੇ ਰਾਜਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ ਅਤੇ ਇਸ ਨੂੰ ਮੋਨਾਕੋ ਜਾਂ ਅੰਡੋਰਾ ਨਾਲ ਨਹੀਂ ਮਿਲਾਉਣਾ ਚਾਹੀਦਾ।"
+        "explanation": "ਇੱਕੋ ਦੇਸ਼ ਨਾਲ ਪੂਰੀ ਤਰ੍ਹਾਂ ਘਿਰੇ ਦੇਸ਼ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਐਨਕਲੇਵ ਕਹਿੰਦੇ ਹਨ।"
       }
     },
     "authoringReviewApproved": true
@@ -512,7 +512,7 @@
   {
     "id": "WGE-001-CP022-Q013",
     "cpId": "WGE-001-CP022",
-    "objective": "transcontinental-turkey",
+    "objective": "china-neighbours",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-022B"
@@ -520,41 +520,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which country has territory in both Europe and Asia?",
+        "stem": "With how many countries does China share a land border?",
         "options": [
-          "Turkey",
-          "Portugal",
-          "Mongolia",
-          "Iran"
+          "14",
+          "7",
+          "9",
+          "20"
         ],
-        "explanation": "Turkey spans southeastern Europe and western Asia, separated in part by the Turkish Straits."
+        "explanation": "Russia also has 14 land neighbours. No other country has more."
       },
       "hi": {
-        "stem": "किस देश का भूभाग यूरोप और एशिया दोनों में फैला है?",
+        "stem": "चीन की स्थल सीमा कितने देशों से लगती है?",
         "options": [
-          "तुर्किये",
-          "पुर्तगाल",
-          "मंगोलिया",
-          "ईरान"
+          "14",
+          "7",
+          "9",
+          "20"
         ],
-        "explanation": "तुर्किये दक्षिण-पूर्वी यूरोप और पश्चिमी एशिया में फैला है; दोनों भागों के बीच तुर्की जलडमरूमध्य हैं।"
+        "explanation": "रूस के भी 14 स्थलीय पड़ोसी हैं। किसी अन्य देश के इससे अधिक नहीं हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਭੂ-ਭਾਗ ਯੂਰਪ ਅਤੇ ਏਸ਼ੀਆ ਦੋਹਾਂ ਵਿੱਚ ਫੈਲਿਆ ਹੈ?",
+        "stem": "ਚੀਨ ਦੀ ਜ਼ਮੀਨੀ ਸਰਹੱਦ ਕਿੰਨੇ ਦੇਸ਼ਾਂ ਨਾਲ ਲੱਗਦੀ ਹੈ?",
         "options": [
-          "ਤੁਰਕੀਏ",
-          "ਪੁਰਤਗਾਲ",
-          "ਮੰਗੋਲੀਆ",
-          "ਈਰਾਨ"
+          "14",
+          "7",
+          "9",
+          "20"
         ],
-        "explanation": "ਤੁਰਕੀਏ ਦੱਖਣ-ਪੂਰਬੀ ਯੂਰਪ ਅਤੇ ਪੱਛਮੀ ਏਸ਼ੀਆ ਵਿੱਚ ਫੈਲਿਆ ਹੈ; ਦੋਹਾਂ ਹਿੱਸਿਆਂ ਵਿਚਕਾਰ ਤੁਰਕੀ ਜਲਡਮਰੂ ਹਨ।"
+        "explanation": "ਰੂਸ ਦੇ ਵੀ 14 ਜ਼ਮੀਨੀ ਗੁਆਂਢੀ ਹਨ। ਹੋਰ ਕਿਸੇ ਦੇਸ਼ ਦੇ ਇਸ ਤੋਂ ਵੱਧ ਨਹੀਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP022-Q014",
     "cpId": "WGE-001-CP022",
-    "objective": "transcontinental-egypt",
+    "objective": "sinai-country",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-022B"
@@ -562,41 +562,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which country lies mainly in Africa but also includes the Sinai Peninsula in Asia?",
+        "stem": "Which African country also has a part in Asia, the Sinai Peninsula?",
         "options": [
           "Libya",
           "Sudan",
           "Algeria",
           "Egypt"
         ],
-        "explanation": "Egypt is mainly in northeastern Africa; the Sinai Peninsula lies in Asia."
+        "explanation": "The Suez Canal separates Sinai from the African part of the country."
       },
       "hi": {
-        "stem": "कौन-सा देश मुख्यतः अफ्रीका में है, जबकि सिनाई प्रायद्वीप एशिया में स्थित है?",
+        "stem": "किस अफ्रीकी देश का एक भाग, सिनाई प्रायद्वीप, एशिया में है?",
         "options": [
           "लीबिया",
           "सूडान",
           "अल्जीरिया",
           "मिस्र"
         ],
-        "explanation": "मिस्र मुख्यतः उत्तर-पूर्वी अफ्रीका में है; सिनाई प्रायद्वीप एशिया में स्थित है।"
+        "explanation": "स्वेज़ नहर सिनाई को देश के अफ्रीकी भाग से अलग करती है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਮੁੱਖ ਤੌਰ ’ਤੇ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਹੈ, ਜਦਕਿ ਸਿਨਾਈ ਪ੍ਰਾਇਦੀਪ ਏਸ਼ੀਆ ਵਿੱਚ ਸਥਿਤ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਅਫ਼ਰੀਕੀ ਦੇਸ਼ ਦਾ ਇੱਕ ਹਿੱਸਾ, ਸਿਨਾਈ ਪ੍ਰਾਇਦੀਪ, ਏਸ਼ੀਆ ਵਿੱਚ ਹੈ?",
         "options": [
           "ਲੀਬੀਆ",
           "ਸੂਡਾਨ",
           "ਅਲਜੀਰੀਆ",
           "ਮਿਸਰ"
         ],
-        "explanation": "ਮਿਸਰ ਮੁੱਖ ਤੌਰ ’ਤੇ ਉੱਤਰ-ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਹੈ; ਸਿਨਾਈ ਪ੍ਰਾਇਦੀਪ ਏਸ਼ੀਆ ਵਿੱਚ ਹੈ।"
+        "explanation": "ਸੁਏਜ਼ ਨਹਿਰ ਸਿਨਾਈ ਨੂੰ ਦੇਸ਼ ਦੇ ਅਫ਼ਰੀਕੀ ਹਿੱਸੇ ਤੋਂ ਵੱਖ ਕਰਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP022-Q015",
     "cpId": "WGE-001-CP022",
-    "objective": "vatican-enclave",
+    "objective": "capital-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-022B"
@@ -604,34 +604,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which country is an independent state enclosed within Rome?",
+        "stem": "Consider the following statements:\nI. Canberra is the capital of Australia.\nII. Istanbul is the capital of Türkiye.\nIII. Brasília is the capital of Brazil.\nHow many of the above statements are correct?",
         "options": [
-          "Cyprus",
-          "Monaco",
-          "Vatican",
-          "Malta"
+          "Only one",
+          "All three",
+          "Only two",
+          "None"
         ],
-        "explanation": "Vatican City is an independent sovereign state completely enclosed within the city of Rome. It is therefore both a city-state and an enclave within Italy."
+        "explanation": "Statement II is wrong. The capital of Türkiye is Ankara."
       },
       "hi": {
-        "stem": "कौन-सा देश रोम के भीतर स्थित स्वतंत्र देश है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. कैनबरा ऑस्ट्रेलिया की राजधानी है।\nII. इस्तांबुल तुर्किये की राजधानी है।\nIII. ब्रासीलिया ब्राज़ील की राजधानी है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "साइप्रस",
-          "मोनाको",
-          "वेटिकन सिटी",
-          "माल्टा"
+          "केवल एक",
+          "तीनों",
+          "केवल दो",
+          "कोई नहीं"
         ],
-        "explanation": "वेटिकन सिटी एक स्वतंत्र संप्रभु राज्य है जो रोम नगर के भीतर पूरी तरह घिरा हुआ है। इसलिए यह नगर-राज्य भी है और इटली के भीतर एक एन्क्लेव भी है।"
+        "explanation": "कथन II गलत है। तुर्किये की राजधानी अंकारा है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਰੋਮ ਦੇ ਅੰਦਰ ਸਥਿਤ ਆਜ਼ਾਦ ਦੇਸ਼ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਕੈਨਬਰਾ ਆਸਟਰੇਲੀਆ ਦੀ ਰਾਜਧਾਨੀ ਹੈ।\nII. ਇਸਤਾਂਬੁਲ ਤੁਰਕੀ ਦੀ ਰਾਜਧਾਨੀ ਹੈ।\nIII. ਬ੍ਰਾਸੀਲੀਆ ਬ੍ਰਾਜ਼ੀਲ ਦੀ ਰਾਜਧਾਨੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਸਾਇਪ੍ਰਸ",
-          "ਮੋਨਾਕੋ",
-          "ਵੈਟੀਕਨ ਸਿਟੀ",
-          "ਮਾਲਟਾ"
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਵੈਟੀਕਨ ਸਿਟੀ ਇੱਕ ਆਜ਼ਾਦ ਸਰਬਭੌਮ ਰਾਜ ਹੈ ਜੋ ਰੋਮ ਸ਼ਹਿਰ ਦੇ ਅੰਦਰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਘਿਰਿਆ ਹੋਇਆ ਹੈ। ਇਸ ਲਈ ਇਹ ਸ਼ਹਿਰ-ਰਾਜ ਵੀ ਹੈ ਅਤੇ ਇਟਲੀ ਦੇ ਅੰਦਰ ਇੱਕ ਐਨਕਲੇਵ ਵੀ ਹੈ।"
+        "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਤੁਰਕੀ ਦੀ ਰਾਜਧਾਨੀ ਅੰਕਾਰਾ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -639,7 +639,7 @@
   {
     "id": "WGE-001-CP022-Q016",
     "cpId": "WGE-001-CP022",
-    "objective": "capital-egypt",
+    "objective": "boot-shaped-country",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-022A"
@@ -647,41 +647,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which city is the capital of Egypt?",
+        "stem": "Which country looks like a long boot on the map?",
         "options": [
-          "Khartoum",
-          "Cairo",
-          "Alexandria",
-          "Tripoli"
+          "Norway",
+          "Italy",
+          "Chile",
+          "Japan"
         ],
-        "explanation": "Cairo is Egypt’s capital, near the Nile Delta in the north of the country."
+        "explanation": "It is a peninsula in the Mediterranean Sea."
       },
       "hi": {
-        "stem": "कौन-सा शहर मिस्र की राजधानी है?",
+        "stem": "मानचित्र पर कौन-सा देश लंबे जूते (बूट) जैसा दिखता है?",
         "options": [
-          "खार्तूम",
-          "काहिरा",
-          "अलेक्ज़ेंड्रिया",
-          "त्रिपोली"
+          "नॉर्वे",
+          "इटली",
+          "चिली",
+          "जापान"
         ],
-        "explanation": "काहिरा मिस्र की राजधानी है और देश के उत्तर में नील डेल्टा के पास स्थित है।"
+        "explanation": "यह भूमध्य सागर में स्थित प्रायद्वीप है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਸ਼ਹਿਰ ਮਿਸਰ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+        "stem": "ਨਕਸ਼ੇ ਉੱਤੇ ਕਿਹੜਾ ਦੇਸ਼ ਲੰਮੇ ਬੂਟ ਵਰਗਾ ਦਿਸਦਾ ਹੈ?",
         "options": [
-          "ਖਾਰਤੂਮ",
-          "ਕਾਹਿਰਾ",
-          "ਅਲੈਗਜ਼ੈਂਡਰੀਆ",
-          "ਤ੍ਰਿਪੋਲੀ"
+          "ਨਾਰਵੇ",
+          "ਇਟਲੀ",
+          "ਚਿਲੀ",
+          "ਜਪਾਨ"
         ],
-        "explanation": "ਕਾਹਿਰਾ ਮਿਸਰ ਦੀ ਰਾਜਧਾਨੀ ਹੈ ਅਤੇ ਦੇਸ਼ ਦੇ ਉੱਤਰ ਵਿੱਚ ਨੀਲ ਡੈਲਟਾ ਨੇੜੇ ਸਥਿਤ ਹੈ।"
+        "explanation": "ਇਹ ਭੂ-ਮੱਧ ਸਾਗਰ ਵਿੱਚ ਇੱਕ ਪ੍ਰਾਇਦੀਪ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP022-Q017",
     "cpId": "WGE-001-CP022",
-    "objective": "capital-russia",
+    "objective": "japan-currency",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-022A"
@@ -689,34 +689,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which city is the capital of Russia?",
+        "stem": "What is the currency of Japan?",
         "options": [
-          "Moscow",
-          "Saint Petersburg",
-          "Kyiv",
-          "Minsk"
+          "Yen",
+          "Yuan",
+          "Won",
+          "Baht"
         ],
-        "explanation": "Moscow is the capital of Russia and lies in the European part of the country. Saint Petersburg is another major Russian city, but it is not the present national capital."
+        "explanation": "The yuan is used in China, the won in South Korea and the baht in Thailand."
       },
       "hi": {
-        "stem": "कौन-सा शहर रूस की राजधानी है?",
+        "stem": "जापान की मुद्रा क्या है?",
         "options": [
-          "मॉस्को",
-          "सेंट पीटर्सबर्ग",
-          "कीव",
-          "मिन्स्क"
+          "येन",
+          "युआन",
+          "वॉन",
+          "बात"
         ],
-        "explanation": "मॉस्को रूस की राजधानी है और देश के यूरोपीय भाग में स्थित है। सेंट पीटर्सबर्ग भी रूस का प्रमुख शहर है, लेकिन वर्तमान राष्ट्रीय राजधानी नहीं है।"
+        "explanation": "युआन चीन की, वॉन दक्षिण कोरिया की और बात थाईलैंड की मुद्रा है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਸ਼ਹਿਰ ਰੂਸ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+        "stem": "ਜਪਾਨ ਦੀ ਕਰੰਸੀ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਮਾਸਕੋ",
-          "ਸੇਂਟ ਪੀਟਰਜ਼ਬਰਗ",
-          "ਕੀਵ",
-          "ਮਿੰਸਕ"
+          "ਯੇਨ",
+          "ਯੁਆਨ",
+          "ਵੌਨ",
+          "ਬਾਹਤ"
         ],
-        "explanation": "ਮਾਸਕੋ ਰੂਸ ਦੀ ਰਾਜਧਾਨੀ ਹੈ ਅਤੇ ਦੇਸ਼ ਦੇ ਯੂਰਪੀ ਹਿੱਸੇ ਵਿੱਚ ਸਥਿਤ ਹੈ। ਸੇਂਟ ਪੀਟਰਜ਼ਬਰਗ ਵੀ ਰੂਸ ਦਾ ਮੁੱਖ ਸ਼ਹਿਰ ਹੈ, ਪਰ ਮੌਜੂਦਾ ਰਾਸ਼ਟਰੀ ਰਾਜਧਾਨੀ ਨਹੀਂ ਹੈ।"
+        "explanation": "ਯੁਆਨ ਚੀਨ ਦੀ, ਵੌਨ ਦੱਖਣੀ ਕੋਰੀਆ ਦੀ ਅਤੇ ਬਾਹਤ ਥਾਈਲੈਂਡ ਦੀ ਕਰੰਸੀ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -724,7 +724,7 @@
   {
     "id": "WGE-001-CP022-Q018",
     "cpId": "WGE-001-CP022",
-    "objective": "capital-turkey",
+    "objective": "russia-currency",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-022A"
@@ -732,34 +732,34 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which city is the capital of Türkiye?",
+        "stem": "What is the currency of Russia?",
         "options": [
-          "Istanbul",
-          "Izmir",
-          "Bursa",
-          "Ankara"
+          "Euro",
+          "Lira",
+          "Krona",
+          "Rouble"
         ],
-        "explanation": "Ankara is the capital of Türkiye. Istanbul is the country’s largest city and historic imperial centre, so it is a common distractor, but the modern national capital is Ankara."
+        "explanation": "One rouble is divided into 100 kopecks."
       },
       "hi": {
-        "stem": "कौन-सा शहर तुर्किये की राजधानी है?",
+        "stem": "रूस की मुद्रा क्या है?",
         "options": [
-          "इस्तांबुल",
-          "इज़मिर",
-          "बुर्सा",
-          "अंकारा"
+          "यूरो",
+          "लीरा",
+          "क्रोना",
+          "रूबल"
         ],
-        "explanation": "अंकारा तुर्किये की राजधानी है। इस्तांबुल देश का सबसे बड़ा शहर और ऐतिहासिक साम्राज्यिक केंद्र है, इसलिए वह सामान्य भ्रमकारी विकल्प है, लेकिन आधुनिक राष्ट्रीय राजधानी अंकारा है।"
+        "explanation": "एक रूबल में 100 कोपेक होते हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਸ਼ਹਿਰ ਤੁਰਕੀਏ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+        "stem": "ਰੂਸ ਦੀ ਕਰੰਸੀ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਇਸਤਾਂਬੁਲ",
-          "ਇਜ਼ਮੀਰ",
-          "ਬਰਸਾ",
-          "ਅੰਕਾਰਾ"
+          "ਯੂਰੋ",
+          "ਲੀਰਾ",
+          "ਕਰੋਨਾ",
+          "ਰੂਬਲ"
         ],
-        "explanation": "ਅੰਕਾਰਾ ਤੁਰਕੀਏ ਦੀ ਰਾਜਧਾਨੀ ਹੈ। ਇਸਤਾਂਬੁਲ ਦੇਸ਼ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਅਤੇ ਇਤਿਹਾਸਕ ਸਾਮਰਾਜੀ ਕੇਂਦਰ ਹੈ, ਇਸ ਲਈ ਇਹ ਆਮ ਭੁਲਾਵਾ ਵਿਕਲਪ ਹੈ, ਪਰ ਆਧੁਨਿਕ ਰਾਸ਼ਟਰੀ ਰਾਜਧਾਨੀ ਅੰਕਾਰਾ ਹੈ।"
+        "explanation": "ਇੱਕ ਰੂਬਲ ਵਿੱਚ 100 ਕੋਪੇਕ ਹੁੰਦੇ ਹਨ।"
       }
     },
     "authoringReviewApproved": true
@@ -767,7 +767,7 @@
   {
     "id": "WGE-001-CP022-Q019",
     "cpId": "WGE-001-CP022",
-    "objective": "transcontinental-russia",
+    "objective": "newest-un-member",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-022B"
@@ -775,34 +775,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which country extends across eastern Europe and northern Asia?",
+        "stem": "Which country became the 193rd member of the United Nations in 2011?",
         "options": [
-          "Egypt",
-          "Kazakhstan",
-          "Russia",
-          "Turkey"
+          "Kosovo",
+          "Timor-Leste",
+          "South Sudan",
+          "Montenegro"
         ],
-        "explanation": "Russia extends across eastern Europe and northern Asia, so it is a transcontinental country. The Ural Mountains are commonly used as part of the conventional boundary between its European and Asian regions."
+        "explanation": "It became independent from Sudan on 9 July 2011. Its capital is Juba."
       },
       "hi": {
-        "stem": "कौन-सा देश पूर्वी यूरोप और उत्तरी एशिया में फैला है?",
+        "stem": "2011 में कौन-सा देश संयुक्त राष्ट्र का 193वाँ सदस्य बना?",
         "options": [
-          "मिस्र",
-          "कज़ाख़स्तान",
-          "रूस",
-          "तुर्किये"
+          "कोसोवो",
+          "तिमोर-लेस्ते",
+          "दक्षिण सूडान",
+          "मोंटेनेग्रो"
         ],
-        "explanation": "रूस पूर्वी यूरोप और उत्तरी एशिया दोनों में फैला है, इसलिए यह अंतरमहाद्वीपीय देश है। यूराल पर्वतों को इसके यूरोपीय और एशियाई भागों की पारंपरिक सीमा के हिस्से के रूप में माना जाता है।"
+        "explanation": "यह 9 जुलाई 2011 को सूडान से स्वतंत्र हुआ। इसकी राजधानी जूबा है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਪੂਰਬੀ ਯੂਰਪ ਅਤੇ ਉੱਤਰੀ ਏਸ਼ੀਆ ਵਿੱਚ ਫੈਲਿਆ ਹੈ?",
+        "stem": "2011 ਵਿੱਚ ਕਿਹੜਾ ਦੇਸ਼ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦਾ 193ਵਾਂ ਮੈਂਬਰ ਬਣਿਆ?",
         "options": [
-          "ਮਿਸਰ",
-          "ਕਜ਼ਾਖਸਤਾਨ",
-          "ਰੂਸ",
-          "ਤੁਰਕੀਏ"
+          "ਕੋਸੋਵੋ",
+          "ਤਿਮੋਰ-ਲੇਸਤੇ",
+          "ਦੱਖਣੀ ਸੂਡਾਨ",
+          "ਮੋਂਟੇਨੇਗਰੋ"
         ],
-        "explanation": "ਰੂਸ ਪੂਰਬੀ ਯੂਰਪ ਅਤੇ ਉੱਤਰੀ ਏਸ਼ੀਆ ਦੋਵਾਂ ਵਿੱਚ ਫੈਲਿਆ ਹੈ, ਇਸ ਲਈ ਇਹ ਅੰਤਰ-ਮਹਾਂਦੀਪੀ ਦੇਸ਼ ਹੈ। ਯੂਰਾਲ ਪਹਾੜਾਂ ਨੂੰ ਇਸ ਦੇ ਯੂਰਪੀ ਅਤੇ ਏਸ਼ੀਆਈ ਹਿੱਸਿਆਂ ਦੀ ਰਵਾਇਤੀ ਸਰਹੱਦ ਦੇ ਹਿੱਸੇ ਵਜੋਂ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਇਹ 9 ਜੁਲਾਈ 2011 ਨੂੰ ਸੂਡਾਨ ਤੋਂ ਆਜ਼ਾਦ ਹੋਇਆ। ਇਸ ਦੀ ਰਾਜਧਾਨੀ ਜੂਬਾ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -810,7 +810,7 @@
   {
     "id": "WGE-001-CP022-Q020",
     "cpId": "WGE-001-CP022",
-    "objective": "sovereign-state-enclave",
+    "objective": "doubly-landlocked",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-022A",
@@ -819,41 +819,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which country is a sovereign state completely surrounded by Italy?",
+        "stem": "Which country is 'doubly landlocked', that is, surrounded only by landlocked countries?",
         "options": [
-          "Cyprus",
-          "Vatican",
-          "Greenland",
-          "Malta"
+          "Nepal",
+          "Uzbekistan",
+          "Austria",
+          "Zambia"
         ],
-        "explanation": "Vatican City is an independent sovereign state enclosed within Rome; Greenland is an autonomous territory within the Kingdom of Denmark."
+        "explanation": "Liechtenstein in Europe is the only other such country."
       },
       "hi": {
-        "stem": "कौन-सा देश इटली से पूरी तरह घिरा संप्रभु देश है?",
+        "stem": "कौन-सा देश 'दोहरा स्थलरुद्ध' है, यानी केवल स्थलरुद्ध देशों से घिरा है?",
         "options": [
-          "साइप्रस",
-          "वेटिकन सिटी",
-          "ग्रीनलैंड",
-          "माल्टा"
+          "नेपाल",
+          "उज़्बेकिस्तान",
+          "ऑस्ट्रिया",
+          "ज़ाम्बिया"
         ],
-        "explanation": "वेटिकन सिटी रोम के भीतर स्वतंत्र संप्रभु देश है; ग्रीनलैंड डेनमार्क राज्य का स्वायत्त क्षेत्र है।"
+        "explanation": "ऐसा दूसरा देश केवल यूरोप का लिकटेंस्टीन है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਇਟਲੀ ਨਾਲ ਪੂਰੀ ਤਰ੍ਹਾਂ ਘਿਰਿਆ ਪ੍ਰਭੂਸੱਤਾ ਵਾਲਾ ਦੇਸ਼ ਹੈ?",
+        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਸਿਰਫ਼ ਉਹਨਾਂ ਦੇਸ਼ਾਂ ਨਾਲ ਘਿਰਿਆ ਹੈ ਜਿਨ੍ਹਾਂ ਨੂੰ ਆਪ ਵੀ ਕੋਈ ਸਮੁੰਦਰੀ ਤੱਟ ਨਹੀਂ ਲੱਗਦਾ?",
         "options": [
-          "ਸਾਇਪ੍ਰਸ",
-          "ਵੈਟੀਕਨ ਸਿਟੀ",
-          "ਗ੍ਰੀਨਲੈਂਡ",
-          "ਮਾਲਟਾ"
+          "ਨੇਪਾਲ",
+          "ਉਜ਼ਬੇਕਿਸਤਾਨ",
+          "ਆਸਟਰੀਆ",
+          "ਜ਼ੈਂਬੀਆ"
         ],
-        "explanation": "ਵੈਟੀਕਨ ਸਿਟੀ ਰੋਮ ਅੰਦਰ ਆਜ਼ਾਦ ਪ੍ਰਭੂਸੱਤਾ ਵਾਲਾ ਦੇਸ਼ ਹੈ; ਗ੍ਰੀਨਲੈਂਡ ਡੈਨਮਾਰਕ ਰਾਜ ਦਾ ਖੁਦਮੁਖਤਿਆਰ ਖੇਤਰ ਹੈ।"
+        "explanation": "ਅਜਿਹਾ ਦੂਜਾ ਦੇਸ਼ ਸਿਰਫ਼ ਯੂਰਪ ਦਾ ਲੀਖਟਨਸਟਾਈਨ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP022-Q021",
     "cpId": "WGE-001-CP022",
-    "objective": "territory-not-sovereign",
+    "objective": "greenland-kingdom",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-022B"
@@ -861,41 +861,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which territory has extensive self-government within the Kingdom of Denmark but is not a sovereign state?",
+        "stem": "Greenland is a self-governing territory of which kingdom?",
         "options": [
-          "Greenland",
-          "Iceland",
-          "Malta",
-          "Cyprus"
+          "Denmark",
+          "Norway",
+          "Sweden",
+          "Netherlands"
         ],
-        "explanation": "Greenland has extensive self-government but remains within the Kingdom of Denmark; it is not a separate sovereign state."
+        "explanation": "Its capital is Nuuk. It belongs to the North American continent geographically."
       },
       "hi": {
-        "stem": "डेनमार्क राज्य का कौन-सा क्षेत्र व्यापक स्वशासन रखता है, पर स्वतंत्र संप्रभु देश नहीं है?",
+        "stem": "ग्रीनलैंड किस राज्य का स्वशासित क्षेत्र है?",
         "options": [
-          "ग्रीनलैंड",
-          "आइसलैंड",
-          "माल्टा",
-          "साइप्रस"
+          "डेनमार्क",
+          "नॉर्वे",
+          "स्वीडन",
+          "नीदरलैंड"
         ],
-        "explanation": "ग्रीनलैंड को व्यापक स्वशासन प्राप्त है, पर वह डेनमार्क राज्य का भाग है; अलग संप्रभु देश नहीं।"
+        "explanation": "इसकी राजधानी नूक है। भौगोलिक रूप से यह उत्तर अमेरिका महाद्वीप का भाग है।"
       },
       "pa": {
-        "stem": "ਡੈਨਮਾਰਕ ਰਾਜ ਦਾ ਕਿਹੜਾ ਖੇਤਰ ਵੱਡਾ ਖੁਦ-ਸ਼ਾਸਨ ਰੱਖਦਾ ਹੈ ਪਰ ਆਜ਼ਾਦ ਪ੍ਰਭੂਸੱਤਾ ਵਾਲਾ ਦੇਸ਼ ਨਹੀਂ ਹੈ?",
+        "stem": "ਗ੍ਰੀਨਲੈਂਡ ਕਿਹੜੇ ਰਾਜ ਦਾ ਖ਼ੁਦਮੁਖ਼ਤਾਰ ਇਲਾਕਾ ਹੈ?",
         "options": [
-          "ਗ੍ਰੀਨਲੈਂਡ",
-          "ਆਈਸਲੈਂਡ",
-          "ਮਾਲਟਾ",
-          "ਸਾਇਪ੍ਰਸ"
+          "ਡੈਨਮਾਰਕ",
+          "ਨਾਰਵੇ",
+          "ਸਵੀਡਨ",
+          "ਨੀਦਰਲੈਂਡਜ਼"
         ],
-        "explanation": "ਗ੍ਰੀਨਲੈਂਡ ਨੂੰ ਵੱਡਾ ਖੁਦ-ਸ਼ਾਸਨ ਪ੍ਰਾਪਤ ਹੈ, ਪਰ ਇਹ ਡੈਨਮਾਰਕ ਰਾਜ ਦਾ ਹਿੱਸਾ ਹੈ; ਵੱਖਰਾ ਪ੍ਰਭੂਸੱਤਾ ਵਾਲਾ ਦੇਸ਼ ਨਹੀਂ।"
+        "explanation": "ਇਸ ਦੀ ਰਾਜਧਾਨੀ ਨੂਕ ਹੈ। ਭੂਗੋਲਿਕ ਤੌਰ ’ਤੇ ਇਹ ਉੱਤਰੀ ਅਮਰੀਕਾ ਮਹਾਂਦੀਪ ਦਾ ਹਿੱਸਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP022-Q022",
     "cpId": "WGE-001-CP022",
-    "objective": "kaliningrad-exclave",
+    "objective": "kaliningrad",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-022B"
@@ -903,41 +903,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Kaliningrad is an exclave of which country?",
+        "stem": "Kaliningrad, which lies between Poland and Lithuania, belongs to which country?",
         "options": [
-          "Poland",
-          "Lithuania",
+          "Germany",
+          "Belarus",
           "Latvia",
           "Russia"
         ],
-        "explanation": "Kaliningrad is a Russian exclave on the Baltic Sea between Poland and Lithuania."
+        "explanation": "It is separated from the rest of its country and lies on the Baltic Sea."
       },
       "hi": {
-        "stem": "कालिनिनग्राद किस देश का एक्सक्लेव है?",
+        "stem": "पोलैंड और लिथुआनिया के बीच स्थित कैलिनिनग्राद किस देश का भाग है?",
         "options": [
-          "पोलैंड",
-          "लिथुआनिया",
+          "जर्मनी",
+          "बेलारूस",
           "लातविया",
           "रूस"
         ],
-        "explanation": "कैलिनिनग्राद बाल्टिक सागर पर पोलैंड और लिथुआनिया के बीच रूस का एक्सक्लेव है।"
+        "explanation": "यह अपने देश के शेष भाग से अलग है और बाल्टिक सागर पर है।"
       },
       "pa": {
-        "stem": "ਕਾਲਿਨਿਨਗ੍ਰਾਦ ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਐਕਸਕਲੇਵ ਹੈ?",
+        "stem": "ਪੋਲੈਂਡ ਅਤੇ ਲਿਥੁਆਨੀਆ ਵਿਚਕਾਰ ਸਥਿਤ ਕਾਲੀਨਿਨਗਰਾਦ ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਹਿੱਸਾ ਹੈ?",
         "options": [
-          "ਪੋਲੈਂਡ",
-          "ਲਿਥੁਆਨੀਆ",
+          "ਜਰਮਨੀ",
+          "ਬੇਲਾਰੂਸ",
           "ਲਾਤਵੀਆ",
           "ਰੂਸ"
         ],
-        "explanation": "ਕਾਲਿਨਿਨਗ੍ਰਾਦ ਬਾਲਟਿਕ ਸਾਗਰ ਉੱਤੇ ਪੋਲੈਂਡ ਅਤੇ ਲਿਥੂਆਨੀਆ ਵਿਚਕਾਰ ਰੂਸ ਦਾ ਐਕਸਕਲੇਵ ਹੈ।"
+        "explanation": "ਇਹ ਆਪਣੇ ਦੇਸ਼ ਦੇ ਬਾਕੀ ਹਿੱਸੇ ਤੋਂ ਵੱਖਰਾ ਹੈ ਅਤੇ ਬਾਲਟਿਕ ਸਾਗਰ ਉੱਤੇ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP022-Q023",
     "cpId": "WGE-001-CP022",
-    "objective": "multiple-capitals-south-africa",
+    "objective": "three-capitals",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-022A"
@@ -945,34 +945,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which country distributes its executive, legislative and judicial capital functions among different cities?",
+        "stem": "Which country has three capitals: Pretoria, Cape Town and Bloemfontein?",
         "options": [
-          "Bolivia",
-          "France",
-          "SouthAfrica",
-          "Netherlands"
+          "Nigeria",
+          "Kenya",
+          "South Africa",
+          "Zimbabwe"
         ],
-        "explanation": "South Africa distributes national capital functions among Pretoria, Cape Town and Bloemfontein."
+        "explanation": "Pretoria is the executive, Cape Town the legislative and Bloemfontein the judicial capital."
       },
       "hi": {
-        "stem": "कौन-सा देश अपनी कार्यपालिका, विधायिका और न्यायपालिका के राजधानी-कार्य अलग-अलग शहरों में बाँटता है?",
+        "stem": "किस देश की तीन राजधानियाँ, प्रिटोरिया, केप टाउन और ब्लोमफ़ोंटेन, हैं?",
         "options": [
-          "बोलीविया",
-          "फ्रांस",
+          "नाइजीरिया",
+          "केन्या",
           "दक्षिण अफ्रीका",
-          "नीदरलैंड"
+          "ज़िम्बाब्वे"
         ],
-        "explanation": "दक्षिण अफ्रीका में राष्ट्रीय राजधानी के कार्य प्रिटोरिया, केप टाउन और ब्लूमफ़ोन्टेन में बँटे हैं।"
+        "explanation": "प्रिटोरिया कार्यकारी, केप टाउन विधायी और ब्लोमफ़ोंटेन न्यायिक राजधानी है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਆਪਣੇ ਕਾਰਜਕਾਰੀ, ਵਿਧਾਨਕ ਅਤੇ ਨਿਆਂਕ ਰਾਜਧਾਨੀ-ਕੰਮ ਵੱਖ-ਵੱਖ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਵੰਡਦਾ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਦੀਆਂ ਤਿੰਨ ਰਾਜਧਾਨੀਆਂ, ਪ੍ਰਿਟੋਰੀਆ, ਕੇਪ ਟਾਊਨ ਅਤੇ ਬਲੋਮਫੋਂਟੇਨ, ਹਨ?",
         "options": [
-          "ਬੋਲੀਵੀਆ",
-          "ਫ਼ਰਾਂਸ",
+          "ਨਾਈਜੀਰੀਆ",
+          "ਕੀਨੀਆ",
           "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
-          "ਨੀਦਰਲੈਂਡ"
+          "ਜ਼ਿੰਬਾਬਵੇ"
         ],
-        "explanation": "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਰਾਸ਼ਟਰੀ ਰਾਜਧਾਨੀ ਦੇ ਕੰਮ ਪ੍ਰਿਟੋਰੀਆ, ਕੇਪ ਟਾਊਨ ਅਤੇ ਬਲੂਮਫੋਂਟੇਨ ਵਿੱਚ ਵੰਡੇ ਹਨ।"
+        "explanation": "ਪ੍ਰਿਟੋਰੀਆ ਵਿੱਚ ਸਰਕਾਰ, ਕੇਪ ਟਾਊਨ ਵਿੱਚ ਸੰਸਦ ਅਤੇ ਬਲੋਮਫੋਂਟੇਨ ਵਿੱਚ ਸਿਖਰਲੀ ਅਪੀਲ ਅਦਾਲਤ ਹੈ।"
       }
     }
   }

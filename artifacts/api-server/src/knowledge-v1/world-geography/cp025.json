@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP025-Q001",
     "cpId": "WGE-001-CP025",
-    "objective": "zagros-western-flank",
+    "objective": "largest-country-west-asia",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -14,41 +14,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which range forms a major divide between the Iranian Plateau and the Mesopotamian lowlands?",
+        "stem": "Which is the largest country of West Asia by area?",
         "options": [
-          "Zagros",
-          "Caucasus",
-          "Atlas",
-          "Alps"
+          "Saudi Arabia",
+          "Iran",
+          "Iraq",
+          "Yemen"
         ],
-        "explanation": "The Zagros Mountains form a prominent barrier between the Iranian Plateau and Mesopotamia."
+        "explanation": "No permanent river flows in this country."
       },
       "hi": {
-        "stem": "ईरानी पठार और मेसोपोटामिया की निम्नभूमि के बीच प्रमुख विभाजक कौन-सी पर्वत-श्रेणी है?",
+        "stem": "क्षेत्रफल में पश्चिम एशिया का सबसे बड़ा देश कौन-सा है?",
         "options": [
-          "ज़ाग्रोस पर्वत",
-          "काकेशस पर्वत",
-          "एटलस पर्वत",
-          "आल्प्स"
+          "सऊदी अरब",
+          "ईरान",
+          "इराक",
+          "यमन"
         ],
-        "explanation": "ज़ाग्रोस पर्वत ईरानी पठार और मेसोपोटामिया के बीच प्रमुख बाधा बनाते हैं।"
+        "explanation": "इस देश में कोई बारहमासी नदी नहीं बहती।"
       },
       "pa": {
-        "stem": "ਈਰਾਨੀ ਪਠਾਰ ਅਤੇ ਮੈਸੋਪੋਟੇਮੀਆ ਦੇ ਨੀਵੇਂ ਮੈਦਾਨਾਂ ਵਿਚਕਾਰ ਵੱਡਾ ਵਿਭਾਜਕ ਕਿਹੜੀ ਪਹਾੜੀ ਲੜੀ ਹੈ?",
+        "stem": "ਖੇਤਰਫਲ ਪੱਖੋਂ ਪੱਛਮੀ ਏਸ਼ੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਜ਼ਾਗਰੋਸ ਪਹਾੜ",
-          "ਕਾਕੇਸ਼ਸ ਪਹਾੜ",
-          "ਐਟਲਸ ਪਹਾੜ",
-          "ਆਲਪਸ"
+          "ਸਾਊਦੀ ਅਰਬ",
+          "ਈਰਾਨ",
+          "ਇਰਾਕ",
+          "ਯਮਨ"
         ],
-        "explanation": "ਜ਼ਾਗਰੋਸ ਪਹਾੜ ਈਰਾਨੀ ਪਠਾਰ ਅਤੇ ਮੈਸੋਪੋਟੇਮੀਆ ਵਿਚਕਾਰ ਪ੍ਰਮੁੱਖ ਰੁਕਾਵਟ ਹਨ।"
+        "explanation": "ਇਸ ਦੇਸ਼ ਵਿੱਚ ਸਾਰਾ ਸਾਲ ਵਗਣ ਵਾਲਾ ਕੋਈ ਦਰਿਆ ਨਹੀਂ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP025-Q002",
     "cpId": "WGE-001-CP025",
-    "objective": "iranian-plateau-location",
+    "objective": "burj-khalifa-city",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -60,41 +60,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which plateau extends from Iran into Afghanistan and Pakistan?",
+        "stem": "The Burj Khalifa, the tallest building in the world, is in which city?",
         "options": [
-          "TibetanPlateau",
-          "AnatolianPlateau",
-          "DeccanPlateau",
-          "IranianPlateau"
+          "Doha",
+          "Riyadh",
+          "Abu Dhabi",
+          "Dubai"
         ],
-        "explanation": "The Iranian Plateau covers much of Iran and extends eastward into neighbouring parts of South and Central Asia."
+        "explanation": "It is about 828 m high. Dubai is in the United Arab Emirates."
       },
       "hi": {
-        "stem": "कौन-सा पठार ईरान से अफ़ग़ानिस्तान और पाकिस्तान तक फैला है?",
+        "stem": "विश्व की सबसे ऊँची इमारत बुर्ज ख़लीफ़ा किस शहर में है?",
         "options": [
-          "तिब्बती पठार",
-          "अनातोलियाई पठार",
-          "दक्कन का पठार",
-          "ईरानी पठार"
+          "दोहा",
+          "रियाद",
+          "अबू धाबी",
+          "दुबई"
         ],
-        "explanation": "ईरानी पठार ईरान के बड़े भाग में फैला है और पूर्व में दक्षिण व मध्य एशिया के पड़ोसी क्षेत्रों तक जाता है।"
+        "explanation": "यह लगभग 828 मीटर ऊँची है। दुबई संयुक्त अरब अमीरात में है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਪਠਾਰ ਈਰਾਨ ਤੋਂ ਅਫ਼ਗਾਨਿਸਤਾਨ ਅਤੇ ਪਾਕਿਸਤਾਨ ਤੱਕ ਫੈਲਿਆ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਇਮਾਰਤ ਬੁਰਜ ਖ਼ਲੀਫ਼ਾ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਤਿੱਬਤੀ ਪਠਾਰ",
-          "ਅਨਾਤੋਲੀਆਈ ਪਠਾਰ",
-          "ਦੱਖਣੀ ਪਠਾਰ",
-          "ਈਰਾਨੀ ਪਠਾਰ"
+          "ਦੋਹਾ",
+          "ਰਿਆਧ",
+          "ਅਬੂ ਧਾਬੀ",
+          "ਦੁਬਈ"
         ],
-        "explanation": "ਈਰਾਨੀ ਪਠਾਰ ਈਰਾਨ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਫੈਲਿਆ ਹੈ ਅਤੇ ਪੂਰਬ ਵੱਲ ਦੱਖਣੀ ਤੇ ਮੱਧ ਏਸ਼ੀਆ ਦੇ ਗੁਆਂਢੀ ਖੇਤਰਾਂ ਤੱਕ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਲਗਭਗ 828 ਮੀਟਰ ਉੱਚੀ ਹੈ। ਦੁਬਈ ਸੰਯੁਕਤ ਅਰਬ ਅਮੀਰਾਤ ਵਿੱਚ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP025-Q003",
     "cpId": "WGE-001-CP025",
-    "objective": "zagros-western-iran",
+    "objective": "iran-iraq-mountains",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -106,41 +106,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which mountain range forms much of the Iran–Iraq border?",
+        "stem": "Which mountains lie along the border of Iran and Iraq?",
         "options": [
-          "Carpathians",
-          "Alps",
-          "Zagros",
-          "Atlas"
+          "Atlas Mountains",
+          "Hindu Kush",
+          "Zagros Mountains",
+          "Ural Mountains"
         ],
-        "explanation": "The Zagros Mountains run along western Iran and form much of its border with Iraq."
+        "explanation": "Many oilfields of Iran lie at the foot of these mountains."
       },
       "hi": {
-        "stem": "ईरान–इराक सीमा का बड़ा भाग कौन-सी पर्वत-श्रेणी बनाती है?",
+        "stem": "ईरान और इराक की सीमा के साथ कौन-से पर्वत हैं?",
         "options": [
-          "कार्पेथियन पर्वत",
-          "आल्प्स",
+          "एटलस पर्वत",
+          "हिंदूकुश",
           "ज़ाग्रोस पर्वत",
-          "एटलस पर्वत"
+          "यूराल पर्वत"
         ],
-        "explanation": "ज़ाग्रोस पर्वत पश्चिमी ईरान में फैले हैं और इराक के साथ इसकी सीमा का बड़ा भाग बनाते हैं।"
+        "explanation": "ईरान के कई तेल क्षेत्र इन पर्वतों की तलहटी में हैं।"
       },
       "pa": {
-        "stem": "ਈਰਾਨ–ਇਰਾਕ ਸਰਹੱਦ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਕਿਹੜੀ ਪਹਾੜੀ ਲੜੀ ਬਣਾਉਂਦੀ ਹੈ?",
+        "stem": "ਈਰਾਨ ਅਤੇ ਇਰਾਕ ਦੀ ਸਰਹੱਦ ਨਾਲ ਕਿਹੜੇ ਪਹਾੜ ਹਨ?",
         "options": [
-          "ਕਾਰਪੇਥੀਅਨ ਪਹਾੜ",
-          "ਆਲਪਸ",
+          "ਐਟਲਸ ਪਹਾੜ",
+          "ਹਿੰਦੂਕੁਸ਼",
           "ਜ਼ਾਗਰੋਸ ਪਹਾੜ",
-          "ਐਟਲਸ ਪਹਾੜ"
+          "ਯੂਰਾਲ ਪਹਾੜ"
         ],
-        "explanation": "ਜ਼ਾਗਰੋਸ ਪਹਾੜ ਪੱਛਮੀ ਈਰਾਨ ਨਾਲ ਫੈਲੇ ਹਨ ਅਤੇ ਇਰਾਕ ਨਾਲ ਇਸਦੀ ਸਰਹੱਦ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਬਣਾਉਂਦੇ ਹਨ।"
+        "explanation": "ਈਰਾਨ ਦੇ ਕਈ ਤੇਲ ਖੇਤਰ ਇਹਨਾਂ ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP025-Q004",
     "cpId": "WGE-001-CP025",
-    "objective": "tigris-euphrates-iraq",
+    "objective": "shatt-al-arab",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -152,41 +152,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "The Tigris and Euphrates join to form which river?",
+        "stem": "The Tigris and the Euphrates join to form which river?",
         "options": [
-          "JordanRiver",
-          "ShattAlArab",
-          "Niger",
-          "Nile"
+          "Jordan",
+          "Shatt al-Arab",
+          "Karun",
+          "Amu Darya"
         ],
-        "explanation": "The Tigris and Euphrates join to form the Shatt al-Arab, which flows into the Persian Gulf."
+        "explanation": "It falls into the Persian Gulf and forms a part of the border between Iran and Iraq."
       },
       "hi": {
-        "stem": "दजला और फ़रात मिलकर कौन-सी नदी बनाते हैं?",
+        "stem": "टिगरिस और यूफ्रेट्स मिलकर कौन-सी नदी बनाती हैं?",
         "options": [
-          "जॉर्डन नदी",
-          "शत्त अल-अरब",
-          "नाइजर",
-          "नील"
+          "जॉर्डन",
+          "शत-अल-अरब",
+          "कारून",
+          "आमू दरिया"
         ],
-        "explanation": "दजला और फ़रात मिलकर शत्त अल-अरब बनाती हैं, जो फ़ारस की खाड़ी में गिरती है।"
+        "explanation": "यह फ़ारस की खाड़ी में गिरती है और ईरान-इराक सीमा का एक भाग बनाती है।"
       },
       "pa": {
-        "stem": "ਦਜਲਾ ਅਤੇ ਫ਼ਰਾਤ ਮਿਲ ਕੇ ਕਿਹੜਾ ਦਰਿਆ ਬਣਾਉਂਦੇ ਹਨ?",
+        "stem": "ਟਿਗਰਿਸ ਅਤੇ ਯੂਫਰੇਟਸ ਮਿਲ ਕੇ ਕਿਹੜਾ ਦਰਿਆ ਬਣਾਉਂਦੇ ਹਨ?",
         "options": [
-          "ਜਾਰਡਨ ਦਰਿਆ",
-          "ਸ਼ੱਤ ਅਲ-ਅਰਬ",
-          "ਨਾਈਜਰ",
-          "ਨੀਲ"
+          "ਜਾਰਡਨ",
+          "ਸ਼ੱਤ-ਅਲ-ਅਰਬ",
+          "ਕਾਰੂਨ",
+          "ਅਮੂ ਦਰਿਆ"
         ],
-        "explanation": "ਦਜਲਾ ਅਤੇ ਫ਼ਰਾਤ ਮਿਲ ਕੇ ਸ਼ੱਤ ਅਲ-ਅਰਬ ਬਣਾਉਂਦੇ ਹਨ, ਜੋ ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ ਅਤੇ ਈਰਾਨ-ਇਰਾਕ ਸਰਹੱਦ ਦਾ ਇੱਕ ਹਿੱਸਾ ਬਣਾਉਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP025-Q005",
     "cpId": "WGE-001-CP025",
-    "objective": "mesopotamian-plain-rivers",
+    "objective": "bahrain-island",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -198,41 +198,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which country contains most of the lower Tigris–Euphrates plain?",
+        "stem": "Which island country lies in the Persian Gulf?",
         "options": [
-          "Iraq",
-          "Iran",
-          "Turkey",
-          "SaudiArabia"
+          "Bahrain",
+          "Qatar",
+          "Cyprus",
+          "Kuwait"
         ],
-        "explanation": "The lower Mesopotamian plain and the confluence region lie mainly in Iraq."
+        "explanation": "A long sea bridge joins it to Saudi Arabia."
       },
       "hi": {
-        "stem": "दजला–फ़रात का निचला मैदानी क्षेत्र मुख्यतः किस देश में है?",
+        "stem": "फ़ारस की खाड़ी में कौन-सा द्वीपीय देश है?",
         "options": [
-          "इराक",
-          "ईरान",
-          "तुर्किये",
-          "सऊदी अरब"
+          "बहरीन",
+          "क़तर",
+          "साइप्रस",
+          "कुवैत"
         ],
-        "explanation": "निचला मेसोपोटामियाई मैदान और संगम क्षेत्र मुख्यतः इराक में स्थित हैं।"
+        "explanation": "एक लंबा समुद्री पुल इसे सऊदी अरब से जोड़ता है।"
       },
       "pa": {
-        "stem": "ਦਜਲਾ–ਫ਼ਰਾਤ ਦਾ ਹੇਠਲਾ ਮੈਦਾਨੀ ਖੇਤਰ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+        "stem": "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਵਿੱਚ ਕਿਹੜਾ ਟਾਪੂ ਦੇਸ਼ ਹੈ?",
         "options": [
-          "ਇਰਾਕ",
-          "ਈਰਾਨ",
-          "ਤੁਰਕੀਏ",
-          "ਸਾਊਦੀ ਅਰਬ"
+          "ਬਹਿਰੀਨ",
+          "ਕਤਰ",
+          "ਸਾਈਪ੍ਰਸ",
+          "ਕੁਵੈਤ"
         ],
-        "explanation": "ਹੇਠਲਾ ਮੈਸੋਪੋਟੇਮੀਆਈ ਮੈਦਾਨ ਅਤੇ ਸੰਗਮ ਖੇਤਰ ਮੁੱਖ ਤੌਰ ’ਤੇ ਇਰਾਕ ਵਿੱਚ ਹਨ।"
+        "explanation": "ਇੱਕ ਲੰਮਾ ਸਮੁੰਦਰੀ ਪੁਲ ਇਸ ਨੂੰ ਸਾਊਦੀ ਅਰਬ ਨਾਲ ਜੋੜਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP025-Q006",
     "cpId": "WGE-001-CP025",
-    "objective": "dardanelles-aegean-marmara",
+    "objective": "qatar-neighbour",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -244,34 +244,34 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "The Dardanelles connects the Aegean Sea with the Sea of:",
+        "stem": "Qatar shares its only land border with which country?",
         "options": [
-          "Bosporus",
-          "Hormuz",
-          "Malacca",
-          "Marmara"
+          "Oman",
+          "Iran",
+          "Kuwait",
+          "Saudi Arabia"
         ],
-        "explanation": "The Dardanelles connects the Aegean Sea with the Sea of Marmara. Farther northeast, the Bosporus connects the Sea of Marmara with the Black Sea, creating an important strait sequence through Türkiye."
+        "explanation": "Qatar is a small peninsula in the Persian Gulf, rich in natural gas."
       },
       "hi": {
-        "stem": "डार्डानेल्स जलडमरूमध्य एजियन सागर को किस सागर से जोड़ता है?",
+        "stem": "क़तर की एकमात्र स्थल सीमा किस देश से लगती है?",
         "options": [
-          "बोस्फोरस",
-          "हॉर्मुज़ जलडमरूमध्य",
-          "मलक्का जलडमरूमध्य",
-          "मरमरा सागर"
+          "ओमान",
+          "ईरान",
+          "कुवैत",
+          "सऊदी अरब"
         ],
-        "explanation": "डार्डानेल्स जलडमरूमध्य एजियन सागर को मरमरा सागर से जोड़ता है। आगे उत्तर-पूर्व में बोस्फोरस मरमरा सागर को काला सागर से जोड़ता है, जिससे तुर्किये में एक महत्वपूर्ण जलडमरूमध्य क्रम बनता है।"
+        "explanation": "क़तर फ़ारस की खाड़ी में प्राकृतिक गैस से समृद्ध छोटा प्रायद्वीप है।"
       },
       "pa": {
-        "stem": "ਡਾਰਡਾਨੇਲਸ ਜਲਡਮਰੂ ਏਜੀਅਨ ਸਾਗਰ ਨੂੰ ਕਿਹੜੇ ਸਾਗਰ ਨਾਲ ਜੋੜਦਾ ਹੈ?",
+        "stem": "ਕਤਰ ਦੀ ਇੱਕੋ-ਇੱਕ ਜ਼ਮੀਨੀ ਸਰਹੱਦ ਕਿਹੜੇ ਦੇਸ਼ ਨਾਲ ਲੱਗਦੀ ਹੈ?",
         "options": [
-          "ਬੋਸਫੋਰਸ",
-          "ਹੋਰਮੁਜ਼ ਜਲਡਮਰੂ",
-          "ਮਲੱਕਾ ਜਲਡਮਰੂ",
-          "ਮਰਮਰਾ ਸਾਗਰ"
+          "ਓਮਾਨ",
+          "ਈਰਾਨ",
+          "ਕੁਵੈਤ",
+          "ਸਾਊਦੀ ਅਰਬ"
         ],
-        "explanation": "ਡਾਰਡਾਨੇਲਸ ਜਲਡਮਰੂ ਏਜੀਅਨ ਸਾਗਰ ਨੂੰ ਮਰਮਰਾ ਸਾਗਰ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਅੱਗੇ ਉੱਤਰ-ਪੂਰਬ ਵੱਲ ਬੋਸਫੋਰਸ ਮਰਮਰਾ ਸਾਗਰ ਨੂੰ ਕਾਲੇ ਸਾਗਰ ਨਾਲ ਜੋੜਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਤੁਰਕੀਏ ਵਿੱਚ ਇੱਕ ਮਹੱਤਵਪੂਰਨ ਜਲਡਮਰੂ ਲੜੀ ਬਣਦੀ ਹੈ।"
+        "explanation": "ਕਤਰ ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਵਿੱਚ ਇੱਕ ਛੋਟਾ ਪ੍ਰਾਇਦੀਪ ਹੈ, ਜਿੱਥੇ ਕੁਦਰਤੀ ਗੈਸ ਬਹੁਤ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -279,7 +279,7 @@
   {
     "id": "WGE-001-CP025-Q007",
     "cpId": "WGE-001-CP025",
-    "objective": "red-sea-arabian-peninsula",
+    "objective": "red-sea-separates",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -291,34 +291,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which sea separates the Arabian Peninsula from northeast Africa?",
+        "stem": "Which sea separates the Arabian Peninsula from Africa?",
         "options": [
-          "NorthSea",
-          "BlackSea",
-          "RedSea",
-          "Caspian"
+          "Black Sea",
+          "Caspian Sea",
+          "Red Sea",
+          "Aral Sea"
         ],
-        "explanation": "The Red Sea lies between northeastern Africa and the Arabian Peninsula. It connects southward with the Gulf of Aden through Bab el-Mandeb and northward with the Mediterranean through the Suez Canal."
+        "explanation": "It is slowly widening because the African and Arabian plates are moving apart."
       },
       "hi": {
-        "stem": "अरब प्रायद्वीप और उत्तर-पूर्वी अफ्रीका के बीच कौन-सा सागर है?",
+        "stem": "कौन-सा सागर अरब प्रायद्वीप को अफ्रीका से अलग करता है?",
         "options": [
-          "उत्तरी सागर",
           "काला सागर",
+          "कैस्पियन सागर",
           "लाल सागर",
-          "कैस्पियन सागर"
+          "अरल सागर"
         ],
-        "explanation": "लाल सागर उत्तर-पूर्वी अफ्रीका और अरब प्रायद्वीप के बीच स्थित है। यह दक्षिण में बाब-अल-मंदेब के माध्यम से अदन की खाड़ी और उत्तर में स्वेज नहर के माध्यम से भूमध्य सागर से जुड़ता है।"
+        "explanation": "अफ्रीकी और अरब प्लेटों के दूर हटने से यह धीरे-धीरे चौड़ा हो रहा है।"
       },
       "pa": {
-        "stem": "ਅਰਬ ਪ੍ਰਾਇਦੀਪ ਅਤੇ ਉੱਤਰ-ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਵਿਚਕਾਰ ਕਿਹੜਾ ਸਾਗਰ ਹੈ?",
+        "stem": "ਕਿਹੜਾ ਸਾਗਰ ਅਰਬ ਪ੍ਰਾਇਦੀਪ ਨੂੰ ਅਫ਼ਰੀਕਾ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ?",
         "options": [
-          "ਉੱਤਰੀ ਸਾਗਰ",
           "ਕਾਲਾ ਸਾਗਰ",
+          "ਕੈਸਪੀਅਨ ਸਾਗਰ",
           "ਲਾਲ ਸਾਗਰ",
-          "ਕੈਸਪੀਅਨ ਸਾਗਰ"
+          "ਅਰਾਲ ਸਾਗਰ"
         ],
-        "explanation": "ਲਾਲ ਸਾਗਰ ਉੱਤਰ-ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਅਤੇ ਅਰਬ ਪ੍ਰਾਇਦੀਪ ਵਿਚਕਾਰ ਸਥਿਤ ਹੈ। ਇਹ ਦੱਖਣ ਵੱਲ ਬਾਬ ਅਲ-ਮੰਦਬ ਰਾਹੀਂ ਅਦਨ ਦੀ ਖਾੜੀ ਅਤੇ ਉੱਤਰ ਵੱਲ ਸੁਏਜ਼ ਨਹਿਰ ਰਾਹੀਂ ਭੂ-ਮੱਧ ਸਾਗਰ ਨਾਲ ਜੁੜਦਾ ਹੈ।"
+        "explanation": "ਅਫ਼ਰੀਕੀ ਅਤੇ ਅਰਬ ਪਲੇਟਾਂ ਦੇ ਦੂਰ ਹਟਣ ਕਾਰਨ ਇਹ ਹੌਲੀ-ਹੌਲੀ ਚੌੜਾ ਹੋ ਰਿਹਾ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -326,7 +326,7 @@
   {
     "id": "WGE-001-CP025-Q008",
     "cpId": "WGE-001-CP025",
-    "objective": "jordan-rift-dead-sea",
+    "objective": "longest-river-west-asia",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -338,41 +338,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which saline lake lies in the Jordan Rift Valley between Jordan and Israel/Palestine?",
+        "stem": "Which is the longest river of West Asia?",
         "options": [
-          "LakeChad",
-          "DeadSea",
-          "Caspian",
-          "Aral"
+          "Jordan",
+          "Euphrates",
+          "Tigris",
+          "Karun"
         ],
-        "explanation": "The Dead Sea occupies a deep basin in the Jordan Rift Valley and has very high salinity."
+        "explanation": "It rises in Türkiye and flows through Syria and Iraq."
       },
       "hi": {
-        "stem": "जॉर्डन और इज़राइल/फ़िलिस्तीन के बीच जॉर्डन रिफ्ट घाटी में कौन-सी खारी झील स्थित है?",
+        "stem": "पश्चिम एशिया की सबसे लंबी नदी कौन-सी है?",
         "options": [
-          "चाड झील",
-          "मृत सागर",
-          "कैस्पियन सागर",
-          "अराल सागर"
+          "जॉर्डन",
+          "यूफ्रेट्स",
+          "टिगरिस",
+          "कारून"
         ],
-        "explanation": "मृत सागर जॉर्डन रिफ्ट घाटी के गहरे बेसिन में है और इसका पानी बहुत खारा है।"
+        "explanation": "यह तुर्किये से निकलकर सीरिया और इराक से होकर बहती है।"
       },
       "pa": {
-        "stem": "ਜਾਰਡਨ ਅਤੇ ਇਜ਼ਰਾਈਲ/ਫ਼ਲਸਤੀਨ ਵਿਚਕਾਰ ਜਾਰਡਨ ਰਿਫਟ ਘਾਟੀ ਵਿੱਚ ਕਿਹੜੀ ਖਾਰੀ ਝੀਲ ਸਥਿਤ ਹੈ?",
+        "stem": "ਪੱਛਮੀ ਏਸ਼ੀਆ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਰਿਆ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਚਾਡ ਝੀਲ",
-          "ਮ੍ਰਿਤ ਸਾਗਰ",
-          "ਕੈਸਪੀਅਨ ਸਾਗਰ",
-          "ਅਰਾਲ ਸਾਗਰ"
+          "ਜਾਰਡਨ",
+          "ਯੂਫਰੇਟਸ",
+          "ਟਿਗਰਿਸ",
+          "ਕਾਰੂਨ"
         ],
-        "explanation": "ਮ੍ਰਿਤ ਸਾਗਰ ਜਾਰਡਨ ਰਿਫਟ ਘਾਟੀ ਦੇ ਡੂੰਘੇ ਬੇਸਿਨ ਵਿੱਚ ਹੈ ਅਤੇ ਇਸਦਾ ਪਾਣੀ ਬਹੁਤ ਖਾਰਾ ਹੈ।"
+        "explanation": "ਇਹ ਤੁਰਕੀ ਤੋਂ ਨਿਕਲ ਕੇ ਸੀਰੀਆ ਅਤੇ ਇਰਾਕ ਵਿੱਚੋਂ ਵਗਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP025-Q009",
     "cpId": "WGE-001-CP025",
-    "objective": "anatolian-plateau-turkey",
+    "objective": "ararat-country",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -384,34 +384,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Most of Türkiye’s interior lies on which plateau?",
+        "stem": "Mount Ararat is the highest peak of which country?",
         "options": [
-          "AnatolianPlateau",
-          "IranianPlateau",
-          "TibetanPlateau",
-          "DeccanPlateau"
+          "Türkiye",
+          "Iran",
+          "Syria",
+          "Lebanon"
         ],
-        "explanation": "The Anatolian Plateau occupies much of central Türkiye. It lies between major mountain systems and forms the broad interior highland of the Anatolian Peninsula."
+        "explanation": "It is a sleeping volcano about 5,137 m high."
       },
       "hi": {
-        "stem": "तुर्किये का अधिकांश आंतरिक भाग किस पठार पर स्थित है?",
+        "stem": "माउंट अरारात किस देश की सबसे ऊँची चोटी है?",
         "options": [
-          "अनातोलियाई पठार",
-          "ईरानी पठार",
-          "तिब्बती पठार",
-          "दक्कन का पठार"
+          "तुर्किये",
+          "ईरान",
+          "सीरिया",
+          "लेबनान"
         ],
-        "explanation": "अनातोलियाई पठार मध्य तुर्किये के बड़े भाग में फैला है। यह प्रमुख पर्वत प्रणालियों के बीच स्थित है और अनातोलियाई प्रायद्वीप की विस्तृत आंतरिक उच्चभूमि बनाता है।"
+        "explanation": "यह लगभग 5,137 मीटर ऊँचा प्रसुप्त ज्वालामुखी है।"
       },
       "pa": {
-        "stem": "ਤੁਰਕੀਏ ਦਾ ਵੱਡਾ ਅੰਦਰੂਨੀ ਭਾਗ ਕਿਹੜੇ ਪਠਾਰ ਉੱਤੇ ਸਥਿਤ ਹੈ?",
+        "stem": "ਮਾਊਂਟ ਅਰਾਰਾਤ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਹੈ?",
         "options": [
-          "ਅਨਾਤੋਲੀਆਈ ਪਠਾਰ",
-          "ਈਰਾਨੀ ਪਠਾਰ",
-          "ਤਿੱਬਤੀ ਪਠਾਰ",
-          "ਦੱਖਣੀ ਪਠਾਰ"
+          "ਤੁਰਕੀ",
+          "ਈਰਾਨ",
+          "ਸੀਰੀਆ",
+          "ਲਿਬਨਾਨ"
         ],
-        "explanation": "ਅਨਾਤੋਲੀਆਈ ਪਠਾਰ ਮੱਧ ਤੁਰਕੀਏ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਫੈਲਿਆ ਹੈ। ਇਹ ਮੁੱਖ ਪਹਾੜੀ ਪ੍ਰਣਾਲੀਆਂ ਵਿਚਕਾਰ ਸਥਿਤ ਹੈ ਅਤੇ ਅਨਾਤੋਲੀਆਈ ਪ੍ਰਾਇਦੀਪ ਦੀ ਵਿਸ਼ਾਲ ਅੰਦਰੂਨੀ ਉੱਚਭੂਮੀ ਬਣਾਉਂਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਲਗਭਗ 5,137 ਮੀਟਰ ਉੱਚਾ ਸੁੱਤਾ ਹੋਇਆ ਜਵਾਲਾਮੁਖੀ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -419,7 +419,7 @@
   {
     "id": "WGE-001-CP025-Q010",
     "cpId": "WGE-001-CP025",
-    "objective": "bosporus-black-sea-marmara",
+    "objective": "cedar-flag",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -431,34 +431,34 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which strait joins the Black Sea to the Sea of Marmara?",
+        "stem": "Which country has a cedar tree on its national flag?",
         "options": [
-          "Hormuz",
-          "Dardanelles",
-          "Malacca",
-          "Bosporus"
+          "Jordan",
+          "Iraq",
+          "Oman",
+          "Lebanon"
         ],
-        "explanation": "The Bosporus connects the Black Sea with the Sea of Marmara and passes through Istanbul. Together with the Dardanelles, it forms the water route between the Black Sea and the Aegean–Mediterranean system."
+        "explanation": "It lies on the eastern coast of the Mediterranean Sea."
       },
       "hi": {
-        "stem": "काला सागर को मरमरा सागर से कौन-सा जलडमरूमध्य जोड़ता है?",
+        "stem": "किस देश के राष्ट्रीय ध्वज पर देवदार (सीडर) का वृक्ष है?",
         "options": [
-          "हॉर्मुज़ जलडमरूमध्य",
-          "डार्डानेल्स जलडमरूमध्य",
-          "मलक्का जलडमरूमध्य",
-          "बोस्फोरस"
+          "जॉर्डन",
+          "इराक",
+          "ओमान",
+          "लेबनान"
         ],
-        "explanation": "बोस्फोरस काला सागर को मरमरा सागर से जोड़ता है और इस्तांबुल से होकर गुजरता है। डार्डानेल्स के साथ मिलकर यह काला सागर को एजियन–भूमध्य समुद्री तंत्र से जोड़ने वाला जलमार्ग बनाता है।"
+        "explanation": "यह भूमध्य सागर के पूर्वी तट पर है।"
       },
       "pa": {
-        "stem": "ਕਾਲੇ ਸਾਗਰ ਨੂੰ ਮਰਮਰਾ ਸਾਗਰ ਨਾਲ ਕਿਹੜਾ ਜਲਡਮਰੂ ਜੋੜਦਾ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਦੇ ਕੌਮੀ ਝੰਡੇ ਉੱਤੇ ਦਿਆਰ (ਸੀਡਰ) ਦਾ ਰੁੱਖ ਹੈ?",
         "options": [
-          "ਹੋਰਮੁਜ਼ ਜਲਡਮਰੂ",
-          "ਡਾਰਡਾਨੇਲਸ ਜਲਡਮਰੂ",
-          "ਮਲੱਕਾ ਜਲਡਮਰੂ",
-          "ਬੋਸਫੋਰਸ"
+          "ਜਾਰਡਨ",
+          "ਇਰਾਕ",
+          "ਓਮਾਨ",
+          "ਲਿਬਨਾਨ"
         ],
-        "explanation": "ਬੋਸਫੋਰਸ ਕਾਲੇ ਸਾਗਰ ਨੂੰ ਮਰਮਰਾ ਸਾਗਰ ਨਾਲ ਜੋੜਦਾ ਹੈ ਅਤੇ ਇਸਤਾਂਬੁਲ ਵਿਚੋਂ ਲੰਘਦਾ ਹੈ। ਡਾਰਡਾਨੇਲਸ ਨਾਲ ਮਿਲ ਕੇ ਇਹ ਕਾਲੇ ਸਾਗਰ ਨੂੰ ਏਜੀਅਨ–ਭੂ-ਮੱਧ ਸਮੁੰਦਰੀ ਪ੍ਰਣਾਲੀ ਨਾਲ ਜੋੜਨ ਵਾਲਾ ਜਲਮਾਰਗ ਬਣਾਉਂਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਭੂ-ਮੱਧ ਸਾਗਰ ਦੇ ਪੂਰਬੀ ਤੱਟ ਉੱਤੇ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -466,7 +466,7 @@
   {
     "id": "WGE-001-CP025-Q011",
     "cpId": "WGE-001-CP025",
-    "objective": "levant-eastern-mediterranean",
+    "objective": "damavand",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -478,41 +478,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Lebanon and Syria lie in which eastern Mediterranean region?",
+        "stem": "Which is the highest peak of Iran?",
         "options": [
-          "Caucasus",
-          "Anatolia",
-          "Levant",
-          "ArabianPeninsula"
+          "Mount Ararat",
+          "Mount Sinai",
+          "Mount Damavand",
+          "Mount Elbrus"
         ],
-        "explanation": "The Levant is the eastern Mediterranean region that includes Lebanon and Syria."
+        "explanation": "It is a volcano in the Elburz Mountains, about 5,600 m high."
       },
       "hi": {
-        "stem": "लेबनान और सीरिया पूर्वी भूमध्यसागरीय क्षेत्र के किस भाग में आते हैं?",
+        "stem": "ईरान की सबसे ऊँची चोटी कौन-सी है?",
         "options": [
-          "काकेशस पर्वत",
-          "अनातोलिया",
-          "लेवांत",
-          "अरब प्रायद्वीप"
+          "माउंट अरारात",
+          "माउंट सिनाई",
+          "माउंट दमावंद",
+          "माउंट एल्ब्रुस"
         ],
-        "explanation": "लेवांत पूर्वी भूमध्यसागरीय क्षेत्र है, जिसमें लेबनान और सीरिया आते हैं।"
+        "explanation": "यह अल्बुर्ज़ पर्वत का ज्वालामुखी है और लगभग 5,600 मीटर ऊँचा है।"
       },
       "pa": {
-        "stem": "ਲੇਬਨਾਨ ਅਤੇ ਸੀਰੀਆ ਪੂਰਬੀ ਭੂਮੱਧ ਸਾਗਰੀ ਖੇਤਰ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
+        "stem": "ਈਰਾਨ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਕਾਕੇਸ਼ਸ ਪਹਾੜ",
-          "ਅਨਾਤੋਲੀਆ",
-          "ਲੇਵਾਂਤ",
-          "ਅਰਬ ਪ੍ਰਾਇਦੀਪ"
+          "ਮਾਊਂਟ ਅਰਾਰਾਤ",
+          "ਮਾਊਂਟ ਸਿਨਾਈ",
+          "ਮਾਊਂਟ ਦਮਾਵੰਦ",
+          "ਮਾਊਂਟ ਐਲਬਰੁਸ"
         ],
-        "explanation": "ਲੇਵਾਂਤ ਪੂਰਬੀ ਭੂਮੱਧ ਸਾਗਰੀ ਖੇਤਰ ਹੈ, ਜਿਸ ਵਿੱਚ ਲੇਬਨਾਨ ਅਤੇ ਸੀਰੀਆ ਆਉਂਦੇ ਹਨ।"
+        "explanation": "ਇਹ ਅਲਬੁਰਜ਼ ਪਹਾੜਾਂ ਦਾ ਜਵਾਲਾਮੁਖੀ ਹੈ ਅਤੇ ਲਗਭਗ 5,600 ਮੀਟਰ ਉੱਚਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP025-Q012",
     "cpId": "WGE-001-CP025",
-    "objective": "persian-gulf-arabian-sea",
+    "objective": "persian-gulf-sides",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -524,34 +524,34 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Iran and the Arabian Peninsula lie on opposite sides of which gulf?",
+        "stem": "Which gulf lies between Iran and Saudi Arabia?",
         "options": [
-          "BlackSea",
-          "PersianGulf",
-          "GulfTonkin",
-          "RedSea"
+          "Gulf of Aden",
+          "Persian Gulf",
+          "Gulf of Aqaba",
+          "Gulf of Suez"
         ],
-        "explanation": "The Persian Gulf lies between Iran to the northeast and the Arabian Peninsula to the southwest. Its only natural sea outlet is through the Strait of Hormuz toward the Gulf of Oman."
+        "explanation": "The countries around it have some of the largest oil reserves in the world."
       },
       "hi": {
-        "stem": "ईरान और अरब प्रायद्वीप किस खाड़ी के विपरीत किनारों पर स्थित हैं?",
+        "stem": "ईरान और सऊदी अरब के बीच कौन-सी खाड़ी है?",
         "options": [
-          "काला सागर",
+          "अदन की खाड़ी",
           "फ़ारस की खाड़ी",
-          "टोंकिन की खाड़ी",
-          "लाल सागर"
+          "अक़ाबा की खाड़ी",
+          "स्वेज़ की खाड़ी"
         ],
-        "explanation": "फ़ारस की खाड़ी उत्तर-पूर्व में ईरान और दक्षिण-पश्चिम में अरब प्रायद्वीप के बीच स्थित है। इसका प्राकृतिक समुद्री निकास होर्मुज़ जलडमरूमध्य से होकर ओमान की खाड़ी की ओर है।"
+        "explanation": "इसके आसपास के देशों में विश्व के सबसे बड़े तेल भंडारों में से कुछ हैं।"
       },
       "pa": {
-        "stem": "ਈਰਾਨ ਅਤੇ ਅਰਬ ਪ੍ਰਾਇਦੀਪ ਕਿਹੜੀ ਖਾੜੀ ਦੇ ਦੋਹਾਂ ਪਾਸੇ ਸਥਿਤ ਹਨ?",
+        "stem": "ਈਰਾਨ ਅਤੇ ਸਾਊਦੀ ਅਰਬ ਵਿਚਕਾਰ ਕਿਹੜੀ ਖਾੜੀ ਹੈ?",
         "options": [
-          "ਕਾਲਾ ਸਾਗਰ",
+          "ਅਦਨ ਦੀ ਖਾੜੀ",
           "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ",
-          "ਟੋਂਕਿਨ ਦੀ ਖਾੜੀ",
-          "ਲਾਲ ਸਾਗਰ"
+          "ਅਕਾਬਾ ਦੀ ਖਾੜੀ",
+          "ਸੁਏਜ਼ ਦੀ ਖਾੜੀ"
         ],
-        "explanation": "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਉੱਤਰ-ਪੂਰਬ ਵੱਲ ਇਰਾਨ ਅਤੇ ਦੱਖਣ-ਪੱਛਮ ਵੱਲ ਅਰਬ ਪ੍ਰਾਇਦੀਪ ਵਿਚਕਾਰ ਸਥਿਤ ਹੈ। ਇਸ ਦਾ ਕੁਦਰਤੀ ਸਮੁੰਦਰੀ ਨਿਕਾਸ ਹੋਰਮੁਜ਼ ਜਲਡਮਰੂ ਰਾਹੀਂ ਓਮਾਨ ਦੀ ਖਾੜੀ ਵੱਲ ਹੈ।"
+        "explanation": "ਇਸ ਦੁਆਲੇ ਦੇ ਦੇਸ਼ਾਂ ਵਿੱਚ ਦੁਨੀਆ ਦੇ ਕੁਝ ਸਭ ਤੋਂ ਵੱਡੇ ਤੇਲ ਭੰਡਾਰ ਹਨ।"
       }
     },
     "authoringReviewApproved": true
@@ -559,7 +559,7 @@
   {
     "id": "WGE-001-CP025-Q013",
     "cpId": "WGE-001-CP025",
-    "objective": "suez-mediterranean-red-sea",
+    "objective": "mecca-medina",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -571,34 +571,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which canal links the Mediterranean Sea and the Red Sea?",
+        "stem": "The cities of Mecca and Medina are in which country?",
         "options": [
-          "Suez",
-          "PanamaIsthmus",
-          "Hormuz",
-          "Bosporus"
+          "Saudi Arabia",
+          "Jordan",
+          "Iraq",
+          "Egypt"
         ],
-        "explanation": "The Suez Canal connects the Mediterranean Sea with the Red Sea across the Isthmus of Suez. It provides a direct shipping route between Europe and the Indian Ocean region without sailing around Africa."
+        "explanation": "Both lie in the western part of the country, near the Red Sea."
       },
       "hi": {
-        "stem": "भूमध्य सागर और लाल सागर को कौन-सी नहर जोड़ती है?",
+        "stem": "मक्का और मदीना शहर किस देश में हैं?",
         "options": [
-          "स्वेज नहर",
-          "पनामा स्थलडमरूमध्य",
-          "हॉर्मुज़ जलडमरूमध्य",
-          "बोस्फोरस"
+          "सऊदी अरब",
+          "जॉर्डन",
+          "इराक",
+          "मिस्र"
         ],
-        "explanation": "स्वेज नहर स्वेज स्थलडमरूमध्य के पार भूमध्य सागर को लाल सागर से जोड़ती है। यह अफ्रीका का चक्कर लगाए बिना यूरोप और हिंद महासागर क्षेत्र के बीच सीधा समुद्री मार्ग देती है।"
+        "explanation": "दोनों देश के पश्चिमी भाग में लाल सागर के पास हैं।"
       },
       "pa": {
-        "stem": "ਭੂਮੱਧ ਸਾਗਰ ਅਤੇ ਲਾਲ ਸਾਗਰ ਨੂੰ ਕਿਹੜੀ ਨਹਿਰ ਜੋੜਦੀ ਹੈ?",
+        "stem": "ਮੱਕਾ ਅਤੇ ਮਦੀਨਾ ਸ਼ਹਿਰ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹਨ?",
         "options": [
-          "ਸੂਏਜ਼ ਨਹਿਰ",
-          "ਪਨਾਮਾ ਭੂ-ਸੰਯੋਜਕ",
-          "ਹੋਰਮੁਜ਼ ਜਲਡਮਰੂ",
-          "ਬੋਸਫੋਰਸ"
+          "ਸਾਊਦੀ ਅਰਬ",
+          "ਜਾਰਡਨ",
+          "ਇਰਾਕ",
+          "ਮਿਸਰ"
         ],
-        "explanation": "ਸੁਏਜ਼ ਨਹਿਰ ਸੁਏਜ਼ ਦੀ ਤੰਗ ਥਲ-ਪੱਟੀ ਰਾਹੀਂ ਭੂ-ਮੱਧ ਸਾਗਰ ਨੂੰ ਲਾਲ ਸਾਗਰ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਇਹ ਅਫ਼ਰੀਕਾ ਦਾ ਚੱਕਰ ਲਾਏ ਬਿਨਾਂ ਯੂਰਪ ਅਤੇ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਖੇਤਰ ਵਿਚਕਾਰ ਸਿੱਧਾ ਸਮੁੰਦਰੀ ਰਾਹ ਦਿੰਦੀ ਹੈ।"
+        "explanation": "ਦੋਵੇਂ ਦੇਸ਼ ਦੇ ਪੱਛਮੀ ਹਿੱਸੇ ਵਿੱਚ ਲਾਲ ਸਾਗਰ ਦੇ ਨੇੜੇ ਹਨ।"
       }
     },
     "authoringReviewApproved": true
@@ -606,7 +606,7 @@
   {
     "id": "WGE-001-CP025-Q014",
     "cpId": "WGE-001-CP025",
-    "objective": "oman-gulf-of-oman",
+    "objective": "petra-country",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-REG-M49",
@@ -618,41 +618,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which country borders both the Strait of Hormuz and the Gulf of Oman?",
+        "stem": "The ancient rock-cut city of Petra is in which country?",
         "options": [
+          "Syria",
+          "Türkiye",
           "Yemen",
-          "Jordan",
-          "Lebanon",
-          "Oman"
+          "Jordan"
         ],
-        "explanation": "Oman occupies the southeastern Arabian Peninsula and borders both the Gulf of Oman and the Strait of Hormuz."
+        "explanation": "It is called the 'Rose City' because of the colour of its rock."
       },
       "hi": {
-        "stem": "हॉर्मुज़ जलडमरूमध्य और ओमान की खाड़ी, दोनों से कौन-सा देश लगता है?",
+        "stem": "चट्टानों को काटकर बना प्राचीन शहर पेट्रा किस देश में है?",
         "options": [
+          "सीरिया",
+          "तुर्किये",
           "यमन",
-          "जॉर्डन",
-          "लेबनान",
-          "ओमान"
+          "जॉर्डन"
         ],
-        "explanation": "ओमान अरब प्रायद्वीप के दक्षिण-पूर्व में है और ओमान की खाड़ी तथा हॉर्मुज़ जलडमरूमध्य दोनों से लगता है।"
+        "explanation": "चट्टान के रंग के कारण इसे 'गुलाबी शहर' (रोज़ सिटी) कहते हैं।"
       },
       "pa": {
-        "stem": "ਹੋਰਮੁਜ਼ ਜਲਡਮਰੂ ਅਤੇ ਓਮਾਨ ਦੀ ਖਾੜੀ, ਦੋਹਾਂ ਨਾਲ ਕਿਹੜਾ ਦੇਸ਼ ਲੱਗਦਾ ਹੈ?",
+        "stem": "ਚੱਟਾਨਾਂ ਨੂੰ ਕੱਟ ਕੇ ਬਣਿਆ ਪੁਰਾਤਨ ਸ਼ਹਿਰ ਪੈਟਰਾ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
+          "ਸੀਰੀਆ",
+          "ਤੁਰਕੀ",
           "ਯਮਨ",
-          "ਜਾਰਡਨ",
-          "ਲੇਬਨਾਨ",
-          "ਓਮਾਨ"
+          "ਜਾਰਡਨ"
         ],
-        "explanation": "ਓਮਾਨ ਅਰਬ ਪ੍ਰਾਇਦੀਪ ਦੇ ਦੱਖਣ-ਪੂਰਬ ਵਿੱਚ ਹੈ ਅਤੇ ਓਮਾਨ ਦੀ ਖਾੜੀ ਤੇ ਹੋਰਮੁਜ਼ ਜਲਡਮਰੂ ਦੋਹਾਂ ਨਾਲ ਲੱਗਦਾ ਹੈ।"
+        "explanation": "ਚੱਟਾਨ ਦੇ ਰੰਗ ਕਾਰਨ ਇਸ ਨੂੰ 'ਗੁਲਾਬੀ ਸ਼ਹਿਰ' (ਰੋਜ਼ ਸਿਟੀ) ਕਹਿੰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP025-Q015",
     "cpId": "WGE-001-CP025",
-    "objective": "rub-al-khali-arabia",
+    "objective": "uae-emirates",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -664,41 +664,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which desert covers much of the southeastern Arabian Peninsula?",
+        "stem": "How many emirates make up the United Arab Emirates?",
         "options": [
-          "Namib",
-          "Sahara",
-          "RubAlKhali",
-          "Gobi"
+          "5",
+          "9",
+          "7",
+          "11"
         ],
-        "explanation": "Rub al-Khali, the Empty Quarter, covers a large area of the southern Arabian Peninsula."
+        "explanation": "Abu Dhabi is the largest emirate and the capital. Dubai has the most people."
       },
       "hi": {
-        "stem": "दक्षिण-पूर्वी अरब प्रायद्वीप का बड़ा भाग किस मरुस्थल से ढका है?",
+        "stem": "संयुक्त अरब अमीरात में कितने अमीरात हैं?",
         "options": [
-          "नामिब मरुस्थल",
-          "सहारा",
-          "रुब-अल-ख़ाली",
-          "गोबी मरुस्थल"
+          "5",
+          "9",
+          "7",
+          "11"
         ],
-        "explanation": "रुब-अल-ख़ाली यानी एम्प्टी क्वार्टर दक्षिणी अरब प्रायद्वीप के बड़े भाग में फैला है।"
+        "explanation": "अबू धाबी सबसे बड़ा अमीरात और राजधानी है। सबसे अधिक आबादी दुबई की है।"
       },
       "pa": {
-        "stem": "ਅਰਬ ਪ੍ਰਾਇਦੀਪ ਦੇ ਦੱਖਣ-ਪੂਰਬੀ ਵੱਡੇ ਹਿੱਸੇ ਉੱਤੇ ਕਿਹੜਾ ਮਾਰੂਥਲ ਫੈਲਿਆ ਹੈ?",
+        "stem": "ਸੰਯੁਕਤ ਅਰਬ ਅਮੀਰਾਤ ਵਿੱਚ ਕਿੰਨੇ ਅਮੀਰਾਤ ਹਨ?",
         "options": [
-          "ਨਾਮਿਬ ਮਾਰੂਥਲ",
-          "ਸਹਾਰਾ",
-          "ਰੁਬ-ਅਲ-ਖ਼ਾਲੀ",
-          "ਗੋਬੀ ਮਾਰੂਥਲ"
+          "5",
+          "9",
+          "7",
+          "11"
         ],
-        "explanation": "ਰੁਬ-ਅਲ-ਖ਼ਾਲੀ ਦੱਖਣੀ ਅਰਬ ਪ੍ਰਾਇਦੀਪ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਫੈਲਿਆ ਹੋਇਆ ਹੈ।"
+        "explanation": "ਅਬੂ ਧਾਬੀ ਸਭ ਤੋਂ ਵੱਡਾ ਅਮੀਰਾਤ ਅਤੇ ਰਾਜਧਾਨੀ ਹੈ। ਸਭ ਤੋਂ ਵੱਧ ਆਬਾਦੀ ਦੁਬਈ ਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP025-Q016",
     "cpId": "WGE-001-CP025",
-    "objective": "turkey-two-continents",
+    "objective": "chabahar-port",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -710,34 +710,34 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Most of Türkiye occupies which peninsula?",
+        "stem": "India has helped to develop the Chabahar Port. In which country is it?",
         "options": [
-          "ArabianPeninsula",
-          "Anatolia",
-          "Iberian",
-          "Balkan"
+          "Oman",
+          "Iran",
+          "Pakistan",
+          "Yemen"
         ],
-        "explanation": "Anatolia, also called Asia Minor, forms most of Türkiye’s land area in southwestern Asia. A smaller part of the country lies in southeastern Europe across the Turkish straits."
+        "explanation": "It lies on the Gulf of Oman and gives a sea route to Afghanistan that avoids Pakistan."
       },
       "hi": {
-        "stem": "तुर्किये का अधिकांश भाग किस प्रायद्वीप में आता है?",
+        "stem": "भारत ने चाबहार बंदरगाह के विकास में सहयोग किया है। यह किस देश में है?",
         "options": [
-          "अरब प्रायद्वीप",
-          "अनातोलिया",
-          "आइबेरियाई प्रायद्वीप",
-          "बाल्कन प्रायद्वीप"
+          "ओमान",
+          "ईरान",
+          "पाकिस्तान",
+          "यमन"
         ],
-        "explanation": "अनातोलिया, जिसे एशिया माइनर भी कहा जाता है, दक्षिण-पश्चिमी एशिया में तुर्किये के अधिकांश भूभाग को बनाता है। देश का छोटा भाग तुर्की जलडमरूमध्यों के पार दक्षिण-पूर्वी यूरोप में है।"
+        "explanation": "यह ओमान की खाड़ी पर है और पाकिस्तान से गए बिना अफ़ग़ानिस्तान पहुँचने का मार्ग देता है।"
       },
       "pa": {
-        "stem": "ਤੁਰਕੀਏ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਕਿਹੜੇ ਪ੍ਰਾਇਦੀਪ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?",
+        "stem": "ਭਾਰਤ ਨੇ ਚਾਬਹਾਰ ਬੰਦਰਗਾਹ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕੀਤੀ ਹੈ। ਇਹ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਅਰਬ ਪ੍ਰਾਇਦੀਪ",
-          "ਅਨਾਤੋਲੀਆ",
-          "ਆਈਬੇਰੀਆਈ ਪ੍ਰਾਇਦੀਪ",
-          "ਬਾਲਕਨ ਪ੍ਰਾਇਦੀਪ"
+          "ਓਮਾਨ",
+          "ਈਰਾਨ",
+          "ਪਾਕਿਸਤਾਨ",
+          "ਯਮਨ"
         ],
-        "explanation": "ਅਨਾਤੋਲੀਆ, ਜਿਸ ਨੂੰ ਏਸ਼ੀਆ ਮਾਈਨਰ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ, ਦੱਖਣ-ਪੱਛਮੀ ਏਸ਼ੀਆ ਵਿੱਚ ਤੁਰਕੀਏ ਦੇ ਜ਼ਿਆਦਾਤਰ ਭੂ-ਭਾਗ ਨੂੰ ਬਣਾਉਂਦਾ ਹੈ। ਦੇਸ਼ ਦਾ ਛੋਟਾ ਹਿੱਸਾ ਤੁਰਕੀ ਜਲਡਮਰੂਆਂ ਦੇ ਪਾਰ ਦੱਖਣ-ਪੂਰਬੀ ਯੂਰਪ ਵਿੱਚ ਹੈ।"
+        "explanation": "ਇਹ ਓਮਾਨ ਦੀ ਖਾੜੀ ਉੱਤੇ ਹੈ ਅਤੇ ਪਾਕਿਸਤਾਨ ਵਿੱਚੋਂ ਲੰਘੇ ਬਿਨਾਂ ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ ਪਹੁੰਚਣ ਦਾ ਰਾਹ ਦਿੰਦੀ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -745,7 +745,7 @@
   {
     "id": "WGE-001-CP025-Q017",
     "cpId": "WGE-001-CP025",
-    "objective": "armenia-landlocked-west-asia",
+    "objective": "armenia-landlocked",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -757,34 +757,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which landlocked country lies in the South Caucasus?",
+        "stem": "Which of these countries has no sea coast?",
         "options": [
           "Armenia",
-          "Turkey",
-          "UAE",
-          "Oman"
+          "Georgia",
+          "Türkiye",
+          "Lebanon"
         ],
-        "explanation": "Armenia is a landlocked country in the South Caucasus. Because it has no coastline, its external transport depends on land connections through neighbouring countries."
+        "explanation": "It lies in the South Caucasus. Its capital is Yerevan."
       },
       "hi": {
-        "stem": "दक्षिण काकेशस का कौन-सा देश स्थलरुद्ध है?",
+        "stem": "इनमें से किस देश का कोई समुद्री तट नहीं है?",
         "options": [
           "आर्मेनिया",
+          "जॉर्जिया",
           "तुर्किये",
-          "संयुक्त अरब अमीरात",
-          "ओमान"
+          "लेबनान"
         ],
-        "explanation": "आर्मेनिया दक्षिण काकेशस का स्थलरुद्ध देश है। समुद्री तट न होने के कारण इसका बाहरी परिवहन पड़ोसी देशों के माध्यम से स्थल संपर्कों पर निर्भर करता है।"
+        "explanation": "यह दक्षिणी काकेशस में है। इसकी राजधानी येरेवान है।"
       },
       "pa": {
-        "stem": "ਦੱਖਣੀ ਕਾਕੇਸ਼ਸ ਦਾ ਕਿਹੜਾ ਦੇਸ਼ ਭੂ-ਬੱਧ ਹੈ?",
+        "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਦੇਸ਼ ਨੂੰ ਕੋਈ ਸਮੁੰਦਰੀ ਤੱਟ ਨਹੀਂ ਲੱਗਦਾ?",
         "options": [
           "ਅਰਮੀਨੀਆ",
-          "ਤੁਰਕੀਏ",
-          "ਸੰਯੁਕਤ ਅਰਬ ਅਮੀਰਾਤ",
-          "ਓਮਾਨ"
+          "ਜਾਰਜੀਆ",
+          "ਤੁਰਕੀ",
+          "ਲਿਬਨਾਨ"
         ],
-        "explanation": "ਆਰਮੀਨੀਆ ਦੱਖਣੀ ਕਾਕੇਸਸ ਦਾ ਭੂ-ਬੱਧ ਦੇਸ਼ ਹੈ। ਸਮੁੰਦਰੀ ਤਟ ਨਾ ਹੋਣ ਕਾਰਨ ਇਸ ਦੀ ਬਾਹਰੀ ਆਵਾਜਾਈ ਪੜੋਸੀ ਦੇਸ਼ਾਂ ਰਾਹੀਂ ਧਰਤੀ ਦੇ ਸੰਪਰਕਾਂ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਦੱਖਣੀ ਕਾਕੇਸਸ ਵਿੱਚ ਹੈ। ਇਸ ਦੀ ਰਾਜਧਾਨੀ ਯੇਰੇਵਾਨ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -792,7 +792,7 @@
   {
     "id": "WGE-001-CP025-Q018",
     "cpId": "WGE-001-CP025",
-    "objective": "anatolia-between-seas",
+    "objective": "west-asia-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-REG-M49",
@@ -804,41 +804,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "The Bosporus and Dardanelles are located in which country?",
+        "stem": "Consider the following statements:\nI. Iran has coasts on both the Caspian Sea and the Persian Gulf.\nII. Yemen lies in the south of the Arabian Peninsula.\nIII. Iraq has a coast on the Mediterranean Sea.\nHow many of the above statements are correct?",
         "options": [
-          "Iran",
-          "Egypt",
-          "SaudiArabia",
-          "Turkey"
+          "Only one",
+          "All three",
+          "None",
+          "Only two"
         ],
-        "explanation": "Both straits lie in Türkiye and connect the Black Sea region with the Aegean and Mediterranean seas."
+        "explanation": "Statement III is wrong. Iraq has only a short coast on the Persian Gulf."
       },
       "hi": {
-        "stem": "बोस्फोरस और डार्डानेल्स किस देश में स्थित हैं?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. ईरान का तट कैस्पियन सागर और फ़ारस की खाड़ी दोनों पर है।\nII. यमन अरब प्रायद्वीप के दक्षिण में है।\nIII. इराक का तट भूमध्य सागर पर है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "ईरान",
-          "मिस्र",
-          "सऊदी अरब",
-          "तुर्किये"
+          "केवल एक",
+          "तीनों",
+          "कोई नहीं",
+          "केवल दो"
         ],
-        "explanation": "दोनों जलडमरूमध्य तुर्किये में हैं और काला सागर क्षेत्र को एजियन व भूमध्य सागर से जोड़ते हैं।"
+        "explanation": "कथन III गलत है। इराक का केवल फ़ारस की खाड़ी पर छोटा तट है।"
       },
       "pa": {
-        "stem": "ਬੋਸਫੋਰਸ ਅਤੇ ਡਾਰਡਾਨੇਲਸ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਸਥਿਤ ਹਨ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਈਰਾਨ ਦਾ ਤੱਟ ਕੈਸਪੀਅਨ ਸਾਗਰ ਅਤੇ ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਦੋਵਾਂ ਉੱਤੇ ਹੈ।\nII. ਯਮਨ ਅਰਬ ਪ੍ਰਾਇਦੀਪ ਦੇ ਦੱਖਣ ਵਿੱਚ ਹੈ।\nIII. ਇਰਾਕ ਦਾ ਤੱਟ ਭੂ-ਮੱਧ ਸਾਗਰ ਉੱਤੇ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਈਰਾਨ",
-          "ਮਿਸਰ",
-          "ਸਾਊਦੀ ਅਰਬ",
-          "ਤੁਰਕੀਏ"
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ",
+          "ਸਿਰਫ਼ ਦੋ"
         ],
-        "explanation": "ਦੋਵੇਂ ਜਲਡਮਰੂ ਤੁਰਕੀਏ ਵਿੱਚ ਹਨ ਅਤੇ ਕਾਲੇ ਸਾਗਰ ਦੇ ਖੇਤਰ ਨੂੰ ਏਜੀਅਨ ਅਤੇ ਭੂਮੱਧ ਸਾਗਰਾਂ ਨਾਲ ਜੋੜਦੇ ਹਨ।"
+        "explanation": "ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਇਰਾਕ ਦਾ ਸਿਰਫ਼ ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਉੱਤੇ ਛੋਟਾ ਤੱਟ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP025-Q019",
     "cpId": "WGE-001-CP025",
-    "objective": "jordan-river-dead-sea",
+    "objective": "socotra-island",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-M49",
@@ -850,34 +850,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which river flows into the Dead Sea from the north?",
+        "stem": "Socotra Island, known for its dragon blood trees, belongs to which country?",
         "options": [
-          "Euphrates",
-          "Nile",
-          "JordanRiver",
-          "Tigris"
+          "Oman",
+          "Somalia",
+          "Yemen",
+          "Iran"
         ],
-        "explanation": "The Jordan River flows south through the Jordan Valley and ends in the Dead Sea."
+        "explanation": "It lies in the Arabian Sea, near the Gulf of Aden."
       },
       "hi": {
-        "stem": "उत्तर से मृत सागर में कौन-सी नदी गिरती है?",
+        "stem": "'ड्रैगन ब्लड' वृक्षों के लिए प्रसिद्ध सोकोत्रा द्वीप किस देश का है?",
         "options": [
-          "फ़रात",
-          "नील",
-          "जॉर्डन नदी",
-          "दजला"
+          "ओमान",
+          "सोमालिया",
+          "यमन",
+          "ईरान"
         ],
-        "explanation": "जॉर्डन नदी जॉर्डन घाटी से दक्षिण की ओर बहती है और मृत सागर में समाप्त होती है।"
+        "explanation": "यह अरब सागर में अदन की खाड़ी के पास है।"
       },
       "pa": {
-        "stem": "ਉੱਤਰ ਵੱਲੋਂ ਮ੍ਰਿਤ ਸਾਗਰ ਵਿੱਚ ਕਿਹੜਾ ਦਰਿਆ ਡਿੱਗਦਾ ਹੈ?",
+        "stem": "'ਡਰੈਗਨ ਬਲੱਡ' ਰੁੱਖਾਂ ਲਈ ਮਸ਼ਹੂਰ ਸੋਕੋਤਰਾ ਟਾਪੂ ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਹੈ?",
         "options": [
-          "ਫ਼ਰਾਤ",
-          "ਨੀਲ",
-          "ਜਾਰਡਨ ਦਰਿਆ",
-          "ਦਜਲਾ"
+          "ਓਮਾਨ",
+          "ਸੋਮਾਲੀਆ",
+          "ਯਮਨ",
+          "ਈਰਾਨ"
         ],
-        "explanation": "ਜਾਰਡਨ ਦਰਿਆ ਜਾਰਡਨ ਘਾਟੀ ਵਿੱਚੋਂ ਦੱਖਣ ਵੱਲ ਵਗਦਾ ਹੈ ਅਤੇ ਮ੍ਰਿਤ ਸਾਗਰ ਵਿੱਚ ਖਤਮ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਅਰਬ ਸਾਗਰ ਵਿੱਚ ਅਦਨ ਦੀ ਖਾੜੀ ਨੇੜੇ ਹੈ।"
       }
     }
   }

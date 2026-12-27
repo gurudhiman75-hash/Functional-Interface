@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP021-Q001",
     "cpId": "WGE-001-CP021",
-    "objective": "sahara-hot-desert",
+    "objective": "largest-hot-desert",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-021A",
@@ -11,34 +11,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which desert extends across much of North Africa?",
+        "stem": "Which is the largest hot desert in the world?",
         "options": [
           "Sahara",
-          "Gobi",
+          "Kalahari",
           "Atacama",
-          "Namib"
+          "Gobi"
         ],
-        "explanation": "The Sahara extends across a vast belt of North Africa from the Atlantic side toward the Red Sea region. It is the world’s largest hot desert; Antarctica is larger when polar deserts are included."
+        "explanation": "It covers most of North Africa. Only the cold deserts of the polar regions are larger."
       },
       "hi": {
-        "stem": "कौन-सा मरुस्थल उत्तरी अफ्रीका के बड़े भाग में फैला है?",
+        "stem": "विश्व का सबसे बड़ा गर्म मरुस्थल कौन-सा है?",
         "options": [
           "सहारा",
-          "गोबी",
+          "कालाहारी",
           "अटाकामा",
-          "नामिब"
+          "गोबी"
         ],
-        "explanation": "सहारा उत्तर अफ्रीका में अटलांटिक तट से लाल सागर क्षेत्र की ओर विशाल पट्टी में फैला है। यह विश्व का सबसे बड़ा गर्म मरुस्थल है; ध्रुवीय मरुस्थलों को शामिल करने पर अंटार्कटिका इससे बड़ा है।"
+        "explanation": "यह उत्तरी अफ्रीका के अधिकांश भाग में फैला है। केवल ध्रुवीय क्षेत्रों के शीत मरुस्थल इससे बड़े हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਮਾਰੂਥਲ ਉੱਤਰੀ ਅਫ਼ਰੀਕਾ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਫੈਲਿਆ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਗਰਮ ਮਾਰੂਥਲ ਕਿਹੜਾ ਹੈ?",
         "options": [
           "ਸਹਾਰਾ",
-          "ਗੋਬੀ",
+          "ਕਾਲਾਹਾਰੀ",
           "ਅਟਾਕਾਮਾ",
-          "ਨਾਮਿਬ"
+          "ਗੋਬੀ"
         ],
-        "explanation": "ਸਹਾਰਾ ਉੱਤਰੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਐਟਲਾਂਟਿਕ ਪਾਸੇ ਤੋਂ ਲਾਲ ਸਾਗਰ ਖੇਤਰ ਵੱਲ ਇੱਕ ਵਿਸ਼ਾਲ ਪੱਟੀ ਵਿੱਚ ਫੈਲਿਆ ਹੈ। ਇਹ ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਗਰਮ ਰੇਗਿਸਤਾਨ ਹੈ; ਧਰੁਵੀ ਰੇਗਿਸਤਾਨਾਂ ਨੂੰ ਸ਼ਾਮਲ ਕਰਨ ਉੱਤੇ ਅੰਟਾਰਕਟਿਕਾ ਇਸ ਤੋਂ ਵੱਡਾ ਹੈ।"
+        "explanation": "ਇਹ ਉੱਤਰੀ ਅਫ਼ਰੀਕਾ ਦੇ ਬਹੁਤੇ ਹਿੱਸੇ ਵਿੱਚ ਫੈਲਿਆ ਹੈ। ਸਿਰਫ਼ ਧਰੁਵੀ ਖੇਤਰਾਂ ਦੇ ਠੰਢੇ ਮਾਰੂਥਲ ਇਸ ਤੋਂ ਵੱਡੇ ਹਨ।"
       }
     },
     "authoringReviewApproved": true
@@ -46,7 +46,7 @@
   {
     "id": "WGE-001-CP021-Q002",
     "cpId": "WGE-001-CP021",
-    "objective": "gobi-cold-desert",
+    "objective": "gobi-countries",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-021A",
@@ -55,41 +55,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which desert lies across Mongolia and northern China?",
+        "stem": "The Gobi Desert is spread over which two countries?",
         "options": [
-          "Sahara",
-          "Kalahari",
-          "Atacama",
-          "Gobi"
+          "India and Pakistan",
+          "Iran and Iraq",
+          "Chile and Peru",
+          "Mongolia and China"
         ],
-        "explanation": "The Gobi is a cold desert extending across southern Mongolia and northern China."
+        "explanation": "It is a cold desert."
       },
       "hi": {
-        "stem": "कौन-सा मरुस्थल मंगोलिया और उत्तरी चीन में फैला है?",
+        "stem": "गोबी मरुस्थल किन दो देशों में फैला है?",
         "options": [
-          "सहारा",
-          "कालाहारी",
-          "अटाकामा",
-          "गोबी"
+          "भारत और पाकिस्तान",
+          "ईरान और इराक",
+          "चिली और पेरू",
+          "मंगोलिया और चीन"
         ],
-        "explanation": "गोबी ठंडा मरुस्थल है, जो दक्षिणी मंगोलिया और उत्तरी चीन में फैला है।"
+        "explanation": "यह एक शीत मरुस्थल है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਮਾਰੂਥਲ ਮੰਗੋਲੀਆ ਅਤੇ ਉੱਤਰੀ ਚੀਨ ਵਿੱਚ ਫੈਲਿਆ ਹੈ?",
+        "stem": "ਗੋਬੀ ਮਾਰੂਥਲ ਕਿਹੜੇ ਦੋ ਦੇਸ਼ਾਂ ਵਿੱਚ ਫੈਲਿਆ ਹੈ?",
         "options": [
-          "ਸਹਾਰਾ",
-          "ਕਾਲਾਹਾਰੀ",
-          "ਅਟਾਕਾਮਾ",
-          "ਗੋਬੀ"
+          "ਭਾਰਤ ਅਤੇ ਪਾਕਿਸਤਾਨ",
+          "ਈਰਾਨ ਅਤੇ ਇਰਾਕ",
+          "ਚਿਲੀ ਅਤੇ ਪੇਰੂ",
+          "ਮੰਗੋਲੀਆ ਅਤੇ ਚੀਨ"
         ],
-        "explanation": "ਗੋਬੀ ਠੰਢਾ ਮਾਰੂਥਲ ਹੈ, ਜੋ ਦੱਖਣੀ ਮੰਗੋਲੀਆ ਅਤੇ ਉੱਤਰੀ ਚੀਨ ਵਿੱਚ ਫੈਲਿਆ ਹੈ।"
+        "explanation": "ਇਹ ਇੱਕ ਠੰਢਾ ਮਾਰੂਥਲ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP021-Q003",
     "cpId": "WGE-001-CP021",
-    "objective": "atacama-west-coast",
+    "objective": "atacama-country",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-021A",
@@ -98,34 +98,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which desert lies along the Pacific side of northern Chile?",
+        "stem": "The Atacama Desert, one of the driest places on Earth, is in which country?",
         "options": [
-          "Sahara",
-          "Gobi",
-          "Atacama",
-          "Namib"
+          "Kenya",
+          "Spain",
+          "Chile",
+          "Australia"
         ],
-        "explanation": "The Atacama Desert lies along the Pacific side of northern Chile. Its extreme dryness is linked to subtropical high pressure, the cold Peru Current and the rain-shadow effect of surrounding relief."
+        "explanation": "It lies between the Andes and the Pacific Ocean. It is rich in copper and nitrates."
       },
       "hi": {
-        "stem": "कौन-सा मरुस्थल उत्तरी चिली के प्रशांत तट के साथ स्थित है?",
+        "stem": "पृथ्वी के सबसे शुष्क स्थानों में से एक, अटाकामा मरुस्थल, किस देश में है?",
         "options": [
-          "सहारा",
-          "गोबी",
-          "अटाकामा",
-          "नामिब"
+          "केन्या",
+          "स्पेन",
+          "चिली",
+          "ऑस्ट्रेलिया"
         ],
-        "explanation": "अटाकामा मरुस्थल उत्तरी चिली के प्रशांत तट के साथ स्थित है। इसकी अत्यधिक शुष्कता उपोष्ण उच्च दाब, ठंडी पेरू धारा और आसपास के स्थलरूप के वर्षाछाया प्रभाव से जुड़ी है।"
+        "explanation": "यह एंडीज़ और प्रशांत महासागर के बीच है। यहाँ ताँबा और नाइट्रेट बहुत मिलते हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਮਾਰੂਥਲ ਉੱਤਰੀ ਚਿਲੀ ਦੇ ਪ੍ਰਸ਼ਾਂਤ ਤਟ ਨਾਲ ਸਥਿਤ ਹੈ?",
+        "stem": "ਧਰਤੀ ਦੀਆਂ ਸਭ ਤੋਂ ਖੁਸ਼ਕ ਥਾਵਾਂ ਵਿੱਚੋਂ ਇੱਕ, ਅਟਾਕਾਮਾ ਮਾਰੂਥਲ, ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਸਹਾਰਾ",
-          "ਗੋਬੀ",
-          "ਅਟਾਕਾਮਾ",
-          "ਨਾਮਿਬ"
+          "ਕੀਨੀਆ",
+          "ਸਪੇਨ",
+          "ਚਿਲੀ",
+          "ਆਸਟਰੇਲੀਆ"
         ],
-        "explanation": "ਅਟਾਕਾਮਾ ਰੇਗਿਸਤਾਨ ਉੱਤਰੀ ਚਿਲੀ ਦੇ ਪ੍ਰਸ਼ਾਂਤ ਤਟ ਨਾਲ ਸਥਿਤ ਹੈ। ਇਸ ਦੀ ਬਹੁਤ ਵੱਧ ਸੁੱਕਿਆਪਣ ਉਪ-ਉਸ਼ਣ ਉੱਚ ਦਬਾਅ, ਠੰਢੀ ਪੇਰੂ ਧਾਰਾ ਅਤੇ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਭੂ-ਰੂਪ ਦੇ ਵਰਖਾ-ਛਾਂ ਪ੍ਰਭਾਵ ਨਾਲ ਜੁੜੀ ਹੈ।"
+        "explanation": "ਇਹ ਐਂਡੀਜ਼ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਵਿਚਕਾਰ ਹੈ। ਇੱਥੇ ਤਾਂਬਾ ਅਤੇ ਨਾਈਟ੍ਰੇਟ ਬਹੁਤ ਮਿਲਦੇ ਹਨ।"
       }
     },
     "authoringReviewApproved": true
@@ -133,7 +133,7 @@
   {
     "id": "WGE-001-CP021-Q004",
     "cpId": "WGE-001-CP021",
-    "objective": "namib-coastal-desert",
+    "objective": "namib-oldest",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-021A",
@@ -142,41 +142,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which desert runs along the Atlantic coast of southwestern Africa?",
+        "stem": "Which desert is often called the oldest desert in the world?",
         "options": [
-          "Gobi",
+          "Thar",
           "Namib",
-          "Kalahari",
-          "Sahara"
+          "Mojave",
+          "Karakum"
         ],
-        "explanation": "The Namib is a coastal desert along Namibia and adjacent southwestern African coasts."
+        "explanation": "It lies along the Atlantic coast of south-western Africa."
       },
       "hi": {
-        "stem": "कौन-सा मरुस्थल दक्षिण-पश्चिमी अफ्रीका के अटलांटिक तट के साथ फैला है?",
+        "stem": "किस मरुस्थल को प्रायः विश्व का सबसे पुराना मरुस्थल कहा जाता है?",
         "options": [
-          "गोबी",
-          "नामिब",
-          "कालाहारी",
-          "सहारा"
+          "थार",
+          "नामीब",
+          "मोजावे",
+          "काराकुम"
         ],
-        "explanation": "नामिब नामीबिया और पास के दक्षिण-पश्चिमी अफ्रीकी तटों के साथ स्थित तटीय मरुस्थल है।"
+        "explanation": "यह दक्षिण-पश्चिमी अफ्रीका के अटलांटिक तट के साथ है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਮਾਰੂਥਲ ਦੱਖਣ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਦੇ ਐਟਲਾਂਟਿਕ ਤਟ ਨਾਲ ਫੈਲਿਆ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਮਾਰੂਥਲ ਨੂੰ ਅਕਸਰ ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਪੁਰਾਣਾ ਮਾਰੂਥਲ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
         "options": [
-          "ਗੋਬੀ",
-          "ਨਾਮਿਬ",
-          "ਕਾਲਾਹਾਰੀ",
-          "ਸਹਾਰਾ"
+          "ਥਾਰ",
+          "ਨਾਮੀਬ",
+          "ਮੋਹਾਵੇ",
+          "ਕਾਰਾਕੁਮ"
         ],
-        "explanation": "ਨਾਮਿਬ ਨਾਮੀਬੀਆ ਅਤੇ ਨਾਲ ਦੇ ਦੱਖਣ-ਪੱਛਮੀ ਅਫ਼ਰੀਕੀ ਤਟਾਂ ਨਾਲ ਲੱਗਦਾ ਤਟੀ ਮਾਰੂਥਲ ਹੈ।"
+        "explanation": "ਇਹ ਦੱਖਣ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਦੇ ਅਟਲਾਂਟਿਕ ਤੱਟ ਨਾਲ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP021-Q005",
     "cpId": "WGE-001-CP021",
-    "objective": "antarctica-polar-desert",
+    "objective": "largest-desert-all",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-021A",
@@ -185,118 +185,118 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which continent is classified as a polar desert because it receives very little precipitation?",
+        "stem": "Including cold deserts, which is the largest desert in the world?",
         "options": [
-          "Antarctica",
-          "Gobi",
-          "Sahara",
-          "Kalahari"
+          "Antarctic Desert",
+          "Sahara Desert",
+          "Arabian Desert",
+          "Gobi Desert"
         ],
-        "explanation": "Antarctica qualifies as a desert because precipitation is extremely low, despite its ice cover."
+        "explanation": "A place is called a desert because it gets very little rain or snow, not because it is hot."
       },
       "hi": {
-        "stem": "बहुत कम वर्षण के कारण किस महाद्वीप को ध्रुवीय मरुस्थल माना जाता है?",
+        "stem": "शीत मरुस्थलों को मिलाकर विश्व का सबसे बड़ा मरुस्थल कौन-सा है?",
         "options": [
-          "अंटार्कटिका",
-          "गोबी",
-          "सहारा",
-          "कालाहारी"
+          "अंटार्कटिक मरुस्थल",
+          "सहारा मरुस्थल",
+          "अरब मरुस्थल",
+          "गोबी मरुस्थल"
         ],
-        "explanation": "अंटार्कटिका में बर्फ़ होने के बावजूद वर्षण बहुत कम है, इसलिए यह मरुस्थल है।"
+        "explanation": "किसी स्थान को मरुस्थल बहुत कम वर्षा या हिमपात के कारण कहते हैं, गर्मी के कारण नहीं।"
       },
       "pa": {
-        "stem": "ਬਹੁਤ ਘੱਟ ਵਰਖਾ ਕਾਰਨ ਕਿਹੜੇ ਮਹਾਂਦੀਪ ਨੂੰ ਧਰੁਵੀ ਮਾਰੂਥਲ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
+        "stem": "ਠੰਢੇ ਮਾਰੂਥਲਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਮਾਰੂਥਲ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਅੰਟਾਰਕਟਿਕਾ",
-          "ਗੋਬੀ",
-          "ਸਹਾਰਾ",
-          "ਕਾਲਾਹਾਰੀ"
+          "ਅੰਟਾਰਕਟਿਕ ਮਾਰੂਥਲ",
+          "ਸਹਾਰਾ ਮਾਰੂਥਲ",
+          "ਅਰਬ ਮਾਰੂਥਲ",
+          "ਗੋਬੀ ਮਾਰੂਥਲ"
         ],
-        "explanation": "ਅੰਟਾਰਕਟਿਕਾ ਵਿੱਚ ਬਰਫ਼ ਹੋਣ ਦੇ ਬਾਵਜੂਦ ਵਰਖਾ ਬਹੁਤ ਘੱਟ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਇਹ ਮਾਰੂਥਲ ਹੈ।"
+        "explanation": "ਕਿਸੇ ਥਾਂ ਨੂੰ ਮਾਰੂਥਲ ਬਹੁਤ ਘੱਟ ਮੀਂਹ ਜਾਂ ਬਰਫ਼ਬਾਰੀ ਕਾਰਨ ਕਹਿੰਦੇ ਹਨ, ਗਰਮੀ ਕਾਰਨ ਨਹੀਂ।"
       }
     }
   },
   {
     "id": "WGE-001-CP021-Q006",
     "cpId": "WGE-001-CP021",
-    "objective": "greenland-island-arctic",
+    "objective": "largest-island",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-PHY-021B"
+      "WORLDATLAS-LARGEST-ISLANDS"
     ],
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which island is the world’s largest island, excluding continents?",
+        "stem": "Which is the largest island in the world?",
         "options": [
-          "Madagascar",
           "Borneo",
-          "NewGuinea",
+          "Madagascar",
+          "Sumatra",
           "Greenland"
         ],
-        "explanation": "Greenland is conventionally counted as the largest island; Australia is classified as a continent."
+        "explanation": "Australia is larger, but it is regarded as a continent."
       },
       "hi": {
-        "stem": "कौन-सा द्वीप महाद्वीपों को छोड़कर दुनिया का सबसे बड़ा द्वीप है?",
+        "stem": "विश्व का सबसे बड़ा द्वीप कौन-सा है?",
         "options": [
-          "मेडागास्कर",
           "बोर्नियो",
-          "न्यू गिनी",
+          "मेडागास्कर",
+          "सुमात्रा",
           "ग्रीनलैंड"
         ],
-        "explanation": "ग्रीनलैंड को सामान्यतः सबसे बड़ा द्वीप माना जाता है; ऑस्ट्रेलिया महाद्वीप है।"
+        "explanation": "ऑस्ट्रेलिया इससे बड़ा है, पर उसे महाद्वीप माना जाता है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਟਾਪੂ ਮਹਾਂਦੀਪਾਂ ਨੂੰ ਛੱਡ ਕੇ ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਟਾਪੂ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਟਾਪੂ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਮੈਡਾਗਾਸਕਰ",
           "ਬੋਰਨਿਓ",
-          "ਨਿਊ ਗਿਨੀ",
+          "ਮੈਡਾਗਾਸਕਰ",
+          "ਸੁਮਾਤਰਾ",
           "ਗ੍ਰੀਨਲੈਂਡ"
         ],
-        "explanation": "ਗ੍ਰੀਨਲੈਂਡ ਨੂੰ ਆਮ ਤੌਰ ’ਤੇ ਸਭ ਤੋਂ ਵੱਡਾ ਟਾਪੂ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ; ਆਸਟ੍ਰੇਲੀਆ ਮਹਾਂਦੀਪ ਹੈ।"
+        "explanation": "ਆਸਟਰੇਲੀਆ ਇਸ ਤੋਂ ਵੱਡਾ ਹੈ, ਪਰ ਉਸ ਨੂੰ ਮਹਾਂਦੀਪ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP021-Q007",
     "cpId": "WGE-001-CP021",
-    "objective": "madagascar-location",
+    "objective": "madagascar-largest-africa",
     "difficulty": "Easy",
     "sourceIds": [
-      "WGE-PHY-021B"
+      "WORLDATLAS-LARGEST-ISLANDS"
     ],
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which island lies in the Indian Ocean off southeastern Africa?",
+        "stem": "Which is the largest island of Africa?",
         "options": [
-          "Iceland",
-          "SriLanka",
+          "Zanzibar",
+          "Mauritius",
           "Madagascar",
-          "Greenland"
+          "Sri Lanka"
         ],
-        "explanation": "Madagascar is a large island in the Indian Ocean east of Mozambique. The Mozambique Channel separates it from the southeastern coast of mainland Africa."
+        "explanation": "It is the fourth largest island in the world and is famous for its lemurs."
       },
       "hi": {
-        "stem": "कौन-सा द्वीप दक्षिण-पूर्वी अफ्रीका के तट से दूर हिंद महासागर में स्थित है?",
+        "stem": "अफ्रीका का सबसे बड़ा द्वीप कौन-सा है?",
         "options": [
-          "आइसलैंड",
-          "श्रीलंका",
+          "ज़ंज़ीबार",
+          "मॉरीशस",
           "मेडागास्कर",
-          "ग्रीनलैंड"
+          "श्रीलंका"
         ],
-        "explanation": "मेडागास्कर हिंद महासागर में मोज़ाम्बिक के पूर्व में स्थित एक बड़ा द्वीप है। मोज़ाम्बिक चैनल इसे दक्षिण-पूर्वी अफ्रीकी मुख्य भूमि से अलग करता है।"
+        "explanation": "यह विश्व का चौथा सबसे बड़ा द्वीप है और लीमर के लिए प्रसिद्ध है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਟਾਪੂ ਦੱਖਣ-ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਤੋਂ ਦੂਰ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਸਥਿਤ ਹੈ?",
+        "stem": "ਅਫ਼ਰੀਕਾ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਟਾਪੂ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਆਈਸਲੈਂਡ",
-          "ਸ੍ਰੀਲੰਕਾ",
+          "ਜ਼ਾਂਜ਼ੀਬਾਰ",
+          "ਮਾਰੀਸ਼ਸ",
           "ਮੈਡਾਗਾਸਕਰ",
-          "ਗ੍ਰੀਨਲੈਂਡ"
+          "ਸ੍ਰੀਲੰਕਾ"
         ],
-        "explanation": "ਮੈਡਾਗਾਸਕਰ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਮੋਜ਼ਾਮਬੀਕ ਦੇ ਪੂਰਬ ਵੱਲ ਸਥਿਤ ਇੱਕ ਵੱਡਾ ਟਾਪੂ ਹੈ। ਮੋਜ਼ਾਮਬੀਕ ਚੈਨਲ ਇਸ ਨੂੰ ਦੱਖਣ-ਪੂਰਬੀ ਅਫ਼ਰੀਕੀ ਮੁੱਖ ਧਰਤੀ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਦੁਨੀਆ ਦਾ ਚੌਥਾ ਸਭ ਤੋਂ ਵੱਡਾ ਟਾਪੂ ਹੈ ਅਤੇ ਲੀਮਰ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -304,42 +304,42 @@
   {
     "id": "WGE-001-CP021-Q008",
     "cpId": "WGE-001-CP021",
-    "objective": "borneo-three-states",
+    "objective": "borneo-countries",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-PHY-021B"
+      "WORLDATLAS-LARGEST-ISLANDS"
     ],
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which island is shared by Brunei, Indonesia and Malaysia?",
+        "stem": "Which island is shared by three countries: Indonesia, Malaysia and Brunei?",
         "options": [
-          "Greenland",
+          "Java",
           "Borneo",
-          "Madagascar",
-          "NewGuinea"
+          "Sumatra",
+          "Luzon"
         ],
-        "explanation": "Borneo is shared by three states: Indonesia occupies the largest part, Malaysia occupies areas in the north, and Brunei lies on the northern coast. This makes it a politically divided island."
+        "explanation": "It is the third largest island in the world."
       },
       "hi": {
-        "stem": "कौन-सा द्वीप ब्रुनेई, इंडोनेशिया और मलेशिया में बँटा है?",
+        "stem": "कौन-सा द्वीप तीन देशों, इंडोनेशिया, मलेशिया और ब्रुनेई, में बँटा है?",
         "options": [
-          "ग्रीनलैंड",
+          "जावा",
           "बोर्नियो",
-          "मेडागास्कर",
-          "न्यू गिनी"
+          "सुमात्रा",
+          "लूज़ॉन"
         ],
-        "explanation": "बोर्नियो तीन देशों में विभाजित है। सबसे बड़ा भाग इंडोनेशिया में है, उत्तर के कुछ भाग मलेशिया में हैं और ब्रुनेई उत्तरी तट पर स्थित है। इसलिए यह राजनीतिक रूप से विभाजित द्वीप है।"
+        "explanation": "यह विश्व का तीसरा सबसे बड़ा द्वीप है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਟਾਪੂ ਬਰੂਨੇਈ, ਇੰਡੋਨੇਸ਼ੀਆ ਅਤੇ ਮਲੇਸ਼ੀਆ ਵਿੱਚ ਵੰਡਿਆ ਹੋਇਆ ਹੈ?",
+        "stem": "ਕਿਹੜਾ ਟਾਪੂ ਤਿੰਨ ਦੇਸ਼ਾਂ, ਇੰਡੋਨੇਸ਼ੀਆ, ਮਲੇਸ਼ੀਆ ਅਤੇ ਬਰੂਨੇਈ, ਵਿੱਚ ਵੰਡਿਆ ਹੈ?",
         "options": [
-          "ਗ੍ਰੀਨਲੈਂਡ",
+          "ਜਾਵਾ",
           "ਬੋਰਨਿਓ",
-          "ਮੈਡਾਗਾਸਕਰ",
-          "ਨਿਊ ਗਿਨੀ"
+          "ਸੁਮਾਤਰਾ",
+          "ਲੂਜ਼ੋਨ"
         ],
-        "explanation": "ਬੋਰਨਿਓ ਤਿੰਨ ਦੇਸ਼ਾਂ ਵਿੱਚ ਵੰਡਿਆ ਹੋਇਆ ਹੈ। ਸਭ ਤੋਂ ਵੱਡਾ ਹਿੱਸਾ ਇੰਡੋਨੇਸ਼ੀਆ ਵਿੱਚ ਹੈ, ਉੱਤਰ ਦੇ ਕੁਝ ਹਿੱਸੇ ਮਲੇਸ਼ੀਆ ਵਿੱਚ ਹਨ ਅਤੇ ਬਰੂਨੇਈ ਉੱਤਰੀ ਤਟ ਉੱਤੇ ਸਥਿਤ ਹੈ। ਇਸ ਲਈ ਇਹ ਰਾਜਨੀਤਿਕ ਤੌਰ ਉੱਤੇ ਵੰਡਿਆ ਟਾਪੂ ਹੈ।"
+        "explanation": "ਇਹ ਦੁਨੀਆ ਦਾ ਤੀਜਾ ਸਭ ਤੋਂ ਵੱਡਾ ਟਾਪੂ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -347,49 +347,49 @@
   {
     "id": "WGE-001-CP021-Q009",
     "cpId": "WGE-001-CP021",
-    "objective": "new-guinea-australia",
+    "objective": "second-largest-island",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-PHY-021B"
+      "WORLDATLAS-LARGEST-ISLANDS"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which island lies north of Australia and is divided between Indonesia and Papua New Guinea?",
+        "stem": "Which is the second largest island in the world?",
         "options": [
-          "NewGuinea",
-          "Borneo",
-          "Madagascar",
-          "Greenland"
+          "New Guinea",
+          "Honshu",
+          "Great Britain",
+          "Baffin Island"
         ],
-        "explanation": "New Guinea lies north of Australia; its western part belongs to Indonesia and its eastern part to Papua New Guinea."
+        "explanation": "Its western half belongs to Indonesia, and its eastern half is the mainland of Papua New Guinea."
       },
       "hi": {
-        "stem": "कौन-सा द्वीप ऑस्ट्रेलिया के उत्तर में है और इंडोनेशिया तथा पापुआ न्यू गिनी में बँटा है?",
+        "stem": "विश्व का दूसरा सबसे बड़ा द्वीप कौन-सा है?",
         "options": [
           "न्यू गिनी",
-          "बोर्नियो",
-          "मेडागास्कर",
-          "ग्रीनलैंड"
+          "होंशू",
+          "ग्रेट ब्रिटेन",
+          "बैफ़िन द्वीप"
         ],
-        "explanation": "न्यू गिनी ऑस्ट्रेलिया के उत्तर में है; इसका पश्चिमी भाग इंडोनेशिया और पूर्वी भाग पापुआ न्यू गिनी में है।"
+        "explanation": "इसका पश्चिमी आधा भाग इंडोनेशिया में है और पूर्वी आधा भाग पापुआ न्यू गिनी की मुख्य भूमि है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਟਾਪੂ ਆਸਟ੍ਰੇਲੀਆ ਦੇ ਉੱਤਰ ਵਿੱਚ ਹੈ ਅਤੇ ਇੰਡੋਨੇਸ਼ੀਆ ਤੇ ਪਾਪੂਆ ਨਿਊ ਗਿਨੀ ਵਿੱਚ ਵੰਡਿਆ ਹੋਇਆ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦਾ ਦੂਜਾ ਸਭ ਤੋਂ ਵੱਡਾ ਟਾਪੂ ਕਿਹੜਾ ਹੈ?",
         "options": [
           "ਨਿਊ ਗਿਨੀ",
-          "ਬੋਰਨਿਓ",
-          "ਮੈਡਾਗਾਸਕਰ",
-          "ਗ੍ਰੀਨਲੈਂਡ"
+          "ਹੋਂਸ਼ੂ",
+          "ਗ੍ਰੇਟ ਬ੍ਰਿਟੇਨ",
+          "ਬੈਫਿਨ ਟਾਪੂ"
         ],
-        "explanation": "ਨਿਊ ਗਿਨੀ ਆਸਟ੍ਰੇਲੀਆ ਦੇ ਉੱਤਰ ਵਿੱਚ ਹੈ; ਇਸਦਾ ਪੱਛਮੀ ਹਿੱਸਾ ਇੰਡੋਨੇਸ਼ੀਆ ਅਤੇ ਪੂਰਬੀ ਹਿੱਸਾ ਪਾਪੂਆ ਨਿਊ ਗਿਨੀ ਵਿੱਚ ਹੈ।"
+        "explanation": "ਇਸ ਦਾ ਪੱਛਮੀ ਅੱਧਾ ਹਿੱਸਾ ਇੰਡੋਨੇਸ਼ੀਆ ਵਿੱਚ ਹੈ ਅਤੇ ਪੂਰਬੀ ਅੱਧਾ ਹਿੱਸਾ ਪਾਪੂਆ ਨਿਊ ਗਿਨੀ ਦੀ ਮੁੱਖ ਧਰਤੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP021-Q010",
     "cpId": "WGE-001-CP021",
-    "objective": "arabian-peninsula-waters",
+    "objective": "largest-peninsula",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-021B"
@@ -397,41 +397,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which peninsula is bounded by the Red Sea to the west and the Persian Gulf to the northeast?",
+        "stem": "Which is the largest peninsula in the world?",
         "options": [
-          "Iberian",
-          "Yucatan",
-          "Sinai",
-          "Arabian"
+          "Iberian Peninsula",
+          "Malay Peninsula",
+          "Korean Peninsula",
+          "Arabian Peninsula"
         ],
-        "explanation": "The Arabian Peninsula projects between the Red Sea, Arabian Sea and Persian Gulf."
+        "explanation": "It lies between the Red Sea and the Persian Gulf. Saudi Arabia covers most of it."
       },
       "hi": {
-        "stem": "कौन-सा प्रायद्वीप पश्चिम में लाल सागर और उत्तर-पूर्व में फ़ारस की खाड़ी से घिरा है?",
+        "stem": "विश्व का सबसे बड़ा प्रायद्वीप कौन-सा है?",
         "options": [
-          "आइबेरियाई प्रायद्वीप",
-          "युकातान प्रायद्वीप",
-          "सिनाई",
+          "आइबेरियन प्रायद्वीप",
+          "मलय प्रायद्वीप",
+          "कोरियाई प्रायद्वीप",
           "अरब प्रायद्वीप"
         ],
-        "explanation": "अरब प्रायद्वीप लाल सागर, अरब सागर और फ़ारस की खाड़ी के बीच फैला है।"
+        "explanation": "यह लाल सागर और फ़ारस की खाड़ी के बीच है। इसका अधिकांश भाग सऊदी अरब में है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਪ੍ਰਾਇਦੀਪ ਪੱਛਮ ਵੱਲ ਲਾਲ ਸਾਗਰ ਅਤੇ ਉੱਤਰ-ਪੂਰਬ ਵੱਲ ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਨਾਲ ਘਿਰਿਆ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਪ੍ਰਾਇਦੀਪ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਆਈਬੇਰੀਆਈ ਪ੍ਰਾਇਦੀਪ",
-          "ਯੂਕਾਤਾਨ ਪ੍ਰਾਇਦੀਪ",
-          "ਸਿਨਾਈ",
+          "ਆਈਬੇਰੀਅਨ ਪ੍ਰਾਇਦੀਪ",
+          "ਮਲਾਇਆ ਪ੍ਰਾਇਦੀਪ",
+          "ਕੋਰੀਆ ਪ੍ਰਾਇਦੀਪ",
           "ਅਰਬ ਪ੍ਰਾਇਦੀਪ"
         ],
-        "explanation": "ਅਰਬ ਪ੍ਰਾਇਦੀਪ ਲਾਲ ਸਾਗਰ, ਅਰਬ ਸਾਗਰ ਅਤੇ ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਵਿਚਕਾਰ ਫੈਲਿਆ ਹੈ।"
+        "explanation": "ਇਹ ਲਾਲ ਸਾਗਰ ਅਤੇ ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਵਿਚਕਾਰ ਹੈ। ਇਸ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਸਾਊਦੀ ਅਰਬ ਵਿੱਚ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP021-Q011",
     "cpId": "WGE-001-CP021",
-    "objective": "panama-isthmus",
+    "objective": "kra-isthmus",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-021B",
@@ -440,41 +440,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which isthmus joins North and South America and contains the Panama Canal?",
+        "stem": "The Isthmus of Kra, the narrowest part of the Malay Peninsula, lies in which country?",
         "options": [
-          "IsthmusOfTehuantepec",
-          "KraIsthmus",
-          "Panama",
-          "SuezIsthmus"
+          "Vietnam",
+          "Philippines",
+          "Thailand",
+          "Cambodia"
         ],
-        "explanation": "The Isthmus of Panama is the narrow land bridge between North and South America."
+        "explanation": "It lies between the Andaman Sea and the Gulf of Thailand."
       },
       "hi": {
-        "stem": "कौन-सा स्थलडमरूमध्य उत्तर और दक्षिण अमेरिका को जोड़ता है और इसमें पनामा नहर है?",
+        "stem": "मलय प्रायद्वीप का सबसे सँकरा भाग, क्रा स्थलसंधि, किस देश में है?",
         "options": [
-          "तेहुआंतेपेक स्थलडमरूमध्य",
-          "क्रा स्थलडमरूमध्य",
-          "पनामा स्थलडमरूमध्य",
-          "स्वेज स्थलडमरूमध्य"
+          "वियतनाम",
+          "फ़िलीपींस",
+          "थाईलैंड",
+          "कंबोडिया"
         ],
-        "explanation": "पनामा स्थलडमरूमध्य उत्तर और दक्षिण अमेरिका के बीच संकरा भू-संपर्क है।"
+        "explanation": "यह अंडमान सागर और थाईलैंड की खाड़ी के बीच है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਤੰਗ ਥਲ-ਪੱਟੀ ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਅਮਰੀਕਾ ਨੂੰ ਜੋੜਦੀ ਹੈ ਅਤੇ ਜਿਸ ਵਿੱਚੋਂ ਪਨਾਮਾ ਨਹਿਰ ਲੰਘਦੀ ਹੈ?",
+        "stem": "ਮਲਾਇਆ ਪ੍ਰਾਇਦੀਪ ਦਾ ਸਭ ਤੋਂ ਤੰਗ ਹਿੱਸਾ, ਕ੍ਰਾ ਥਲ-ਪੱਟੀ, ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਤੇਹੁਆਂਤੇਪੇਕ",
-          "ਕ੍ਰਾ",
-          "ਪਨਾਮਾ",
-          "ਸੂਏਜ਼"
+          "ਵੀਅਤਨਾਮ",
+          "ਫਿਲੀਪੀਨਜ਼",
+          "ਥਾਈਲੈਂਡ",
+          "ਕੰਬੋਡੀਆ"
         ],
-        "explanation": "ਪਨਾਮਾ ਦੀ ਤੰਗ ਥਲ-ਪੱਟੀ ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਅਮਰੀਕਾ ਨੂੰ ਜੋੜਦੀ ਹੈ। ਇਸ ਭੂ-ਆਕਾਰ ਨੂੰ ਥਲ-ਡਮਰੂ ਵੀ ਕਹਿੰਦੇ ਹਨ। ਪਨਾਮਾ ਨਹਿਰ ਇਸੇ ਪੱਟੀ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਅੰਡੇਮਾਨ ਸਾਗਰ ਅਤੇ ਥਾਈਲੈਂਡ ਦੀ ਖਾੜੀ ਵਿਚਕਾਰ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP021-Q012",
     "cpId": "WGE-001-CP021",
-    "objective": "cape-good-hope",
+    "objective": "cape-of-good-hope",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-021B"
@@ -482,41 +482,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which cape marks the southwestern tip of Africa near Cape Town?",
+        "stem": "The Cape of Good Hope is located in which country?",
         "options": [
-          "CapeYork",
-          "GoodHope",
-          "Horn",
-          "CapeAgulhas"
+          "Argentina",
+          "South Africa",
+          "Portugal",
+          "Morocco"
         ],
-        "explanation": "The Cape of Good Hope is on South Africa’s southwestern coast; Cape Agulhas is the continent’s southernmost point."
+        "explanation": "Bartolomeu Dias sailed around it in 1488. It lies near Cape Town."
       },
       "hi": {
-        "stem": "कौन-सा अंतरीप केप टाउन के पास अफ्रीका के दक्षिण-पश्चिमी सिरे पर है?",
+        "stem": "केप ऑफ़ गुड होप (उत्तमाशा अंतरीप) किस देश में है?",
         "options": [
-          "केप यॉर्क",
-          "अच्छी आशा अंतरीप",
-          "हॉर्न अंतरीप",
-          "केप अगुलहास"
+          "अर्जेंटीना",
+          "दक्षिण अफ्रीका",
+          "पुर्तगाल",
+          "मोरक्को"
         ],
-        "explanation": "अच्छी आशा अंतरीप दक्षिण अफ्रीका के दक्षिण-पश्चिमी तट पर है; महाद्वीप का दक्षिणतम बिंदु केप अगुलहास है।"
+        "explanation": "बार्टोलोमेउ डियास 1488 में इसका चक्कर लगाकर गए थे। यह केप टाउन के पास है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਅੰਤਰੀਪ ਕੇਪ ਟਾਊਨ ਨੇੜੇ ਅਫ਼ਰੀਕਾ ਦੇ ਦੱਖਣ-ਪੱਛਮੀ ਸਿਰੇ ਉੱਤੇ ਹੈ?",
+        "stem": "ਕੇਪ ਆਫ਼ ਗੁੱਡ ਹੋਪ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਕੇਪ ਯੌਰਕ",
-          "ਗੁੱਡ ਹੋਪ ਅੰਤਰੀਪ",
-          "ਹੌਰਨ ਅੰਤਰੀਪ",
-          "ਕੇਪ ਅਗੁਲਹਾਸ"
+          "ਅਰਜਨਟੀਨਾ",
+          "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
+          "ਪੁਰਤਗਾਲ",
+          "ਮੋਰਾਕੋ"
         ],
-        "explanation": "ਗੁੱਡ ਹੋਪ ਅੰਤਰੀਪ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਦੇ ਦੱਖਣ-ਪੱਛਮੀ ਤਟ ਉੱਤੇ ਹੈ; ਮਹਾਂਦੀਪ ਦਾ ਸਭ ਤੋਂ ਦੱਖਣੀ ਬਿੰਦੂ ਕੇਪ ਅਗੁਲਹਾਸ ਹੈ।"
+        "explanation": "ਬਾਰਤੋਲੋਮਿਊ ਡੀਆਸ 1488 ਵਿੱਚ ਇਸ ਦੁਆਲਿਓਂ ਲੰਘੇ ਸਨ। ਇਹ ਕੇਪ ਟਾਊਨ ਨੇੜੇ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP021-Q013",
     "cpId": "WGE-001-CP021",
-    "objective": "kalahari-southern-africa",
+    "objective": "kalahari-country",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-021A",
@@ -525,41 +525,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which desert occupies much of Botswana and extends into Namibia and South Africa?",
+        "stem": "Which country is largely covered by the Kalahari Desert?",
         "options": [
-          "Kalahari",
-          "Namib",
-          "Sahara",
-          "Gobi"
+          "Botswana",
+          "Egypt",
+          "Ghana",
+          "Ethiopia"
         ],
-        "explanation": "The Kalahari is a large semi-arid sandy basin across Botswana and neighbouring parts of southern Africa."
+        "explanation": "The San (Bushmen) people live in this desert."
       },
       "hi": {
-        "stem": "कौन-सा मरुस्थल बोत्सवाना के बड़े भाग में है और नामीबिया व दक्षिण अफ्रीका तक फैला है?",
+        "stem": "किस देश का अधिकांश भाग कालाहारी मरुस्थल से ढका है?",
         "options": [
-          "कालाहारी",
-          "नामिब",
-          "सहारा",
-          "गोबी"
+          "बोत्सवाना",
+          "मिस्र",
+          "घाना",
+          "इथियोपिया"
         ],
-        "explanation": "कालाहारी बोत्सवाना और दक्षिणी अफ्रीका के पड़ोसी भागों में फैला बड़ा अर्ध-शुष्क रेतीला बेसिन है।"
+        "explanation": "इस मरुस्थल में सान (बुशमैन) लोग रहते हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਮਾਰੂਥਲ ਬੋਤਸਵਾਨਾ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਹੈ ਅਤੇ ਨਾਮੀਬੀਆ ਤੇ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਤੱਕ ਫੈਲਦਾ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਕਾਲਾਹਾਰੀ ਮਾਰੂਥਲ ਨਾਲ ਢਕਿਆ ਹੈ?",
         "options": [
-          "ਕਾਲਾਹਾਰੀ",
-          "ਨਾਮਿਬ",
-          "ਸਹਾਰਾ",
-          "ਗੋਬੀ"
+          "ਬੋਤਸਵਾਨਾ",
+          "ਮਿਸਰ",
+          "ਘਾਨਾ",
+          "ਇਥੋਪੀਆ"
         ],
-        "explanation": "ਕਾਲਾਹਾਰੀ ਬੋਤਸਵਾਨਾ ਅਤੇ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਦੇ ਨੇੜਲੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਫੈਲਿਆ ਵੱਡਾ ਅਰਧ-ਸੁੱਕਾ ਰੇਤਲਾ ਖੇਤਰ ਹੈ।"
+        "explanation": "ਇਸ ਮਾਰੂਥਲ ਵਿੱਚ ਸਾਨ (ਬੁਸ਼ਮੈਨ) ਲੋਕ ਰਹਿੰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP021-Q014",
     "cpId": "WGE-001-CP021",
-    "objective": "patagonia-desert",
+    "objective": "patagonian-rain-shadow",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-021A",
@@ -568,41 +568,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which desert lies mainly in southern Argentina east of the Andes?",
+        "stem": "Why is the Patagonian Desert of Argentina dry?",
         "options": [
-          "Atacama",
-          "Gobi",
-          "Namib",
-          "Patagonian"
+          "It lies on the Equator",
+          "It is below sea level",
+          "It is surrounded by warm seas",
+          "It lies in the rain shadow of the Andes"
         ],
-        "explanation": "The Patagonian Desert lies in the rain-shadow east of the southern Andes, chiefly in Argentina."
+        "explanation": "The westerly winds drop their rain on the Chilean side of the mountains."
       },
       "hi": {
-        "stem": "कौन-सा मरुस्थल एंडीज़ के पूर्व में मुख्यतः दक्षिणी अर्जेंटीना में स्थित है?",
+        "stem": "अर्जेंटीना का पेटागोनिया मरुस्थल शुष्क क्यों है?",
         "options": [
-          "अटाकामा",
-          "गोबी",
-          "नामिब",
-          "पैटागोनिया"
+          "यह भूमध्य रेखा पर है",
+          "यह समुद्र तल से नीचे है",
+          "यह गर्म समुद्रों से घिरा है",
+          "यह एंडीज़ के वृष्टि-छाया क्षेत्र में है"
         ],
-        "explanation": "पैटागोनिया मरुस्थल दक्षिणी एंडीज़ की वर्षाछाया में, मुख्यतः अर्जेंटीना में है।"
+        "explanation": "पछुआ पवनें अपनी वर्षा पर्वतों के चिली वाले भाग में कर देती हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਮਾਰੂਥਲ ਐਂਡੀਜ਼ ਦੇ ਪੂਰਬ ਵੱਲ ਮੁੱਖ ਤੌਰ ’ਤੇ ਦੱਖਣੀ ਅਰਜਨਟੀਨਾ ਵਿੱਚ ਸਥਿਤ ਹੈ?",
+        "stem": "ਅਰਜਨਟੀਨਾ ਦਾ ਪੈਟਾਗੋਨੀਆ ਮਾਰੂਥਲ ਖੁਸ਼ਕ ਕਿਉਂ ਹੈ?",
         "options": [
-          "ਅਟਾਕਾਮਾ",
-          "ਗੋਬੀ",
-          "ਨਾਮਿਬ",
-          "ਪੈਟਾਗੋਨੀਆ"
+          "ਇਹ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਹੈ",
+          "ਇਹ ਸਮੁੰਦਰ ਤਲ ਤੋਂ ਨੀਵਾਂ ਹੈ",
+          "ਇਹ ਗਰਮ ਸਮੁੰਦਰਾਂ ਨਾਲ ਘਿਰਿਆ ਹੈ",
+          "ਇਹ ਐਂਡੀਜ਼ ਦੀ ਮੀਂਹ-ਛਾਂ ਵਿੱਚ ਹੈ"
         ],
-        "explanation": "ਪੈਟਾਗੋਨੀਆਈ ਮਾਰੂਥਲ ਦੱਖਣੀ ਐਂਡੀਜ਼ ਦੀ ਵਰਖਾ-ਛਾਂ ਵਿੱਚ, ਮੁੱਖ ਤੌਰ ’ਤੇ ਅਰਜਨਟੀਨਾ ਵਿੱਚ ਹੈ।"
+        "explanation": "ਪੱਛਮੀ ਹਵਾਵਾਂ ਆਪਣਾ ਮੀਂਹ ਪਹਾੜਾਂ ਦੇ ਚਿਲੀ ਵਾਲੇ ਪਾਸੇ ਪਾ ਦਿੰਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP021-Q015",
     "cpId": "WGE-001-CP021",
-    "objective": "taklamakan-tarim-basin",
+    "objective": "archipelago-definition",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-021A",
@@ -611,34 +611,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which desert occupies much of the Tarim Basin in western China?",
+        "stem": "A group of many islands lying close together is called an:",
         "options": [
-          "Sahara",
-          "Kalahari",
-          "Taklamakan",
-          "Gobi"
+          "Isthmus",
+          "Estuary",
+          "Archipelago",
+          "Oasis"
         ],
-        "explanation": "The Taklamakan Desert occupies much of the Tarim Basin in Xinjiang, western China. It is enclosed by high mountain systems and is one of the major deserts of interior Asia."
+        "explanation": "Indonesia, the Philippines and Japan are examples."
       },
       "hi": {
-        "stem": "पश्चिमी चीन के तारिम बेसिन के बड़े भाग में कौन-सा मरुस्थल फैला है?",
+        "stem": "पास-पास स्थित अनेक द्वीपों के समूह को क्या कहते हैं?",
         "options": [
-          "सहारा",
-          "कालाहारी",
-          "तकला माकान",
-          "गोबी"
+          "स्थलसंधि",
+          "ज्वारनदमुख",
+          "द्वीपसमूह",
+          "मरूद्यान"
         ],
-        "explanation": "तकला माकान मरुस्थल पश्चिमी चीन के शिनजियांग में तारिम बेसिन के बड़े भाग में फैला है। इसके चारों ओर ऊँची पर्वत-श्रेणियाँ हैं और यह आंतरिक एशिया के प्रमुख मरुस्थलों में से एक है।"
+        "explanation": "इंडोनेशिया, फ़िलीपींस और जापान इसके उदाहरण हैं।"
       },
       "pa": {
-        "stem": "ਪੱਛਮੀ ਚੀਨ ਦੇ ਤਾਰਿਮ ਬੇਸਿਨ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਕਿਹੜਾ ਰੇਗਿਸਤਾਨ ਫੈਲਿਆ ਹੈ?",
+        "stem": "ਨੇੜੇ-ਨੇੜੇ ਸਥਿਤ ਬਹੁਤ ਸਾਰੇ ਟਾਪੂਆਂ ਦੇ ਇਕੱਠ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਸਹਾਰਾ",
-          "ਕਾਲਾਹਾਰੀ",
-          "ਤਕਲਾ ਮਕਾਨ",
-          "ਗੋਬੀ"
+          "ਥਲ-ਪੱਟੀ",
+          "ਜਵਾਰੀ ਮੁਹਾਣਾ",
+          "ਟਾਪੂ-ਸਮੂਹ",
+          "ਨਖ਼ਲਿਸਤਾਨ"
         ],
-        "explanation": "ਤਕਲਾ ਮਕਾਨ ਰੇਗਿਸਤਾਨ ਪੱਛਮੀ ਚੀਨ ਦੇ ਸ਼ਿਨਜਿਆਂਗ ਵਿੱਚ ਤਾਰਿਮ ਬੇਸਿਨ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਫੈਲਿਆ ਹੈ। ਇਸ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਉੱਚੀਆਂ ਪਹਾੜੀ ਲੜੀਆਂ ਹਨ ਅਤੇ ਇਹ ਅੰਦਰੂਨੀ ਏਸ਼ੀਆ ਦੇ ਮੁੱਖ ਰੇਗਿਸਤਾਨਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+        "explanation": "ਇੰਡੋਨੇਸ਼ੀਆ, ਫਿਲੀਪੀਨਜ਼ ਅਤੇ ਜਪਾਨ ਇਸ ਦੀਆਂ ਉਦਾਹਰਨਾਂ ਹਨ।"
       }
     },
     "authoringReviewApproved": true
@@ -646,7 +646,7 @@
   {
     "id": "WGE-001-CP021-Q016",
     "cpId": "WGE-001-CP021",
-    "objective": "iceland-north-atlantic",
+    "objective": "iceland-fire-ice",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-021B"
@@ -654,41 +654,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which island is a volcanic island in the North Atlantic between Greenland and Norway?",
+        "stem": "Which island country is called the 'Land of Fire and Ice'?",
         "options": [
-          "Borneo",
+          "Ireland",
           "Iceland",
-          "Greenland",
-          "Madagascar"
+          "New Zealand",
+          "Cuba"
         ],
-        "explanation": "Iceland is a volcanic island in the North Atlantic, southeast of Greenland."
+        "explanation": "It has many volcanoes and hot springs as well as large glaciers."
       },
       "hi": {
-        "stem": "कौन-सा द्वीप ग्रीनलैंड और नॉर्वे के बीच उत्तर अटलांटिक का ज्वालामुखीय द्वीप है?",
+        "stem": "किस द्वीपीय देश को 'आग और बर्फ की भूमि' कहा जाता है?",
         "options": [
-          "बोर्नियो",
+          "आयरलैंड",
           "आइसलैंड",
-          "ग्रीनलैंड",
-          "मेडागास्कर"
+          "न्यूज़ीलैंड",
+          "क्यूबा"
         ],
-        "explanation": "आइसलैंड ग्रीनलैंड के दक्षिण-पूर्व में उत्तर अटलांटिक का ज्वालामुखीय द्वीप है।"
+        "explanation": "यहाँ अनेक ज्वालामुखी और गर्म जल के स्रोत हैं तथा बड़े हिमनद भी हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਟਾਪੂ ਗ੍ਰੀਨਲੈਂਡ ਅਤੇ ਨਾਰਵੇ ਵਿਚਕਾਰ ਉੱਤਰੀ ਐਟਲਾਂਟਿਕ ਦਾ ਜਵਾਲਾਮੁਖੀ ਟਾਪੂ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਟਾਪੂ ਦੇਸ਼ ਨੂੰ 'ਅੱਗ ਅਤੇ ਬਰਫ਼ ਦੀ ਧਰਤੀ' ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
         "options": [
-          "ਬੋਰਨਿਓ",
+          "ਆਇਰਲੈਂਡ",
           "ਆਈਸਲੈਂਡ",
-          "ਗ੍ਰੀਨਲੈਂਡ",
-          "ਮੈਡਾਗਾਸਕਰ"
+          "ਨਿਊਜ਼ੀਲੈਂਡ",
+          "ਕਿਊਬਾ"
         ],
-        "explanation": "ਆਈਸਲੈਂਡ ਗ੍ਰੀਨਲੈਂਡ ਦੇ ਦੱਖਣ-ਪੂਰਬ ਵਿੱਚ ਉੱਤਰੀ ਐਟਲਾਂਟਿਕ ਦਾ ਜਵਾਲਾਮੁਖੀ ਟਾਪੂ ਹੈ।"
+        "explanation": "ਇੱਥੇ ਬਹੁਤ ਸਾਰੇ ਜਵਾਲਾਮੁਖੀ, ਗਰਮ ਪਾਣੀ ਦੇ ਚਸ਼ਮੇ ਅਤੇ ਵੱਡੇ ਗਲੇਸ਼ੀਅਰ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP021-Q017",
     "cpId": "WGE-001-CP021",
-    "objective": "philippines-archipelago",
+    "objective": "crimean-peninsula",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-021B"
@@ -696,34 +696,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which country is an archipelago in the western Pacific, east of Vietnam?",
+        "stem": "The Crimean Peninsula extends into which sea?",
         "options": [
-          "Philippines",
-          "Japan",
-          "Indonesia",
-          "NewGuinea"
+          "Black Sea",
+          "Baltic Sea",
+          "Red Sea",
+          "Caspian Sea"
         ],
-        "explanation": "The Philippines is an archipelagic country in the western Pacific, east of Vietnam. Its many islands lie between the South China Sea and the Philippine Sea."
+        "explanation": "A narrow strip of land joins it to the mainland in the north."
       },
       "hi": {
-        "stem": "पश्चिमी प्रशांत में वियतनाम के पूर्व स्थित द्वीपसमूह वाला देश कौन-सा है?",
+        "stem": "क्रीमिया प्रायद्वीप किस सागर में निकला हुआ है?",
         "options": [
-          "फ़िलिपींस",
-          "जापान",
-          "इंडोनेशिया",
-          "न्यू गिनी"
+          "काला सागर",
+          "बाल्टिक सागर",
+          "लाल सागर",
+          "कैस्पियन सागर"
         ],
-        "explanation": "फिलीपींस पश्चिमी प्रशांत में वियतनाम के पूर्व में स्थित एक द्वीपसमूह देश है। इसके अनेक द्वीप दक्षिण चीन सागर और फिलीपीन सागर के बीच फैले हैं।"
+        "explanation": "उत्तर में भूमि की एक सँकरी पट्टी इसे मुख्य भूमि से जोड़ती है।"
       },
       "pa": {
-        "stem": "ਪੱਛਮੀ ਪ੍ਰਸ਼ਾਂਤ ਵਿੱਚ ਵੀਅਤਨਾਮ ਦੇ ਪੂਰਬ ਵੱਲ ਸਥਿਤ ਟਾਪੂ-ਸਮੂਹ ਵਾਲਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਕ੍ਰੀਮੀਆ ਪ੍ਰਾਇਦੀਪ ਕਿਹੜੇ ਸਾਗਰ ਵਿੱਚ ਨਿਕਲਿਆ ਹੋਇਆ ਹੈ?",
         "options": [
-          "ਫ਼ਿਲੀਪੀਨਜ਼",
-          "ਜਪਾਨ",
-          "ਇੰਡੋਨੇਸ਼ੀਆ",
-          "ਨਿਊ ਗਿਨੀ"
+          "ਕਾਲਾ ਸਾਗਰ",
+          "ਬਾਲਟਿਕ ਸਾਗਰ",
+          "ਲਾਲ ਸਾਗਰ",
+          "ਕੈਸਪੀਅਨ ਸਾਗਰ"
         ],
-        "explanation": "ਫਿਲੀਪੀਨਜ਼ ਪੱਛਮੀ ਪ੍ਰਸ਼ਾਂਤ ਵਿੱਚ ਵੀਅਤਨਾਮ ਦੇ ਪੂਰਬ ਵੱਲ ਸਥਿਤ ਇੱਕ ਟਾਪੂ-ਸਮੂਹ ਦੇਸ਼ ਹੈ। ਇਸ ਦੇ ਅਨੇਕ ਟਾਪੂ ਦੱਖਣੀ ਚੀਨ ਸਾਗਰ ਅਤੇ ਫਿਲੀਪੀਨ ਸਾਗਰ ਵਿਚਕਾਰ ਫੈਲੇ ਹਨ।"
+        "explanation": "ਉੱਤਰ ਵੱਲ ਜ਼ਮੀਨ ਦੀ ਇੱਕ ਤੰਗ ਪੱਟੀ ਇਸ ਨੂੰ ਮੁੱਖ ਧਰਤੀ ਨਾਲ ਜੋੜਦੀ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -731,7 +731,7 @@
   {
     "id": "WGE-001-CP021-Q018",
     "cpId": "WGE-001-CP021",
-    "objective": "indonesia-equatorial-archipelago",
+    "objective": "largest-archipelago-country",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-021B"
@@ -739,41 +739,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which country is a vast archipelagic state straddling the Equator between the Indian and Pacific oceans?",
+        "stem": "Which is the largest country in the world made up entirely of islands?",
         "options": [
-          "Philippines",
           "Japan",
-          "SriLanka",
+          "United Kingdom",
+          "Maldives",
           "Indonesia"
         ],
-        "explanation": "Indonesia consists of thousands of islands spread across the equatorial seas between Asia and Australia."
+        "explanation": "It has more than 17,000 islands, including Sumatra and Java."
       },
       "hi": {
-        "stem": "हिंद और प्रशांत महासागरों के बीच भूमध्य रेखा पर फैला विशाल द्वीपीय देश कौन-सा है?",
+        "stem": "केवल द्वीपों से बना विश्व का सबसे बड़ा देश कौन-सा है?",
         "options": [
-          "फ़िलिपींस",
           "जापान",
-          "श्रीलंका",
+          "यूनाइटेड किंगडम",
+          "मालदीव",
           "इंडोनेशिया"
         ],
-        "explanation": "इंडोनेशिया एशिया और ऑस्ट्रेलिया के बीच भूमध्यरेखीय समुद्रों में फैले हज़ारों द्वीपों से बना है।"
+        "explanation": "इसमें सुमात्रा और जावा सहित 17,000 से अधिक द्वीप हैं।"
       },
       "pa": {
-        "stem": "ਹਿੰਦ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰਾਂ ਵਿਚਕਾਰ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਫੈਲਿਆ ਵਿਸ਼ਾਲ ਟਾਪੂ-ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਸਿਰਫ਼ ਟਾਪੂਆਂ ਤੋਂ ਬਣਿਆ ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਫ਼ਿਲੀਪੀਨਜ਼",
           "ਜਪਾਨ",
-          "ਸ੍ਰੀਲੰਕਾ",
+          "ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ",
+          "ਮਾਲਦੀਵ",
           "ਇੰਡੋਨੇਸ਼ੀਆ"
         ],
-        "explanation": "ਇੰਡੋਨੇਸ਼ੀਆ ਏਸ਼ੀਆ ਅਤੇ ਆਸਟ੍ਰੇਲੀਆ ਵਿਚਕਾਰ ਭੂ-ਮੱਧ ਰੇਖਾਈ ਸਮੁੰਦਰਾਂ ਵਿੱਚ ਫੈਲੇ ਹਜ਼ਾਰਾਂ ਟਾਪੂਆਂ ਤੋਂ ਬਣਿਆ ਹੈ।"
+        "explanation": "ਇਸ ਵਿੱਚ ਸੁਮਾਤਰਾ ਅਤੇ ਜਾਵਾ ਸਮੇਤ 17,000 ਤੋਂ ਵੱਧ ਟਾਪੂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP021-Q019",
     "cpId": "WGE-001-CP021",
-    "objective": "iberian-two-states",
+    "objective": "iberian-countries",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-021B"
@@ -781,41 +781,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which peninsula contains most of Spain and Portugal in southwestern Europe?",
+        "stem": "Which two countries cover most of the Iberian Peninsula?",
         "options": [
-          "Yucatan",
-          "Sinai",
-          "Iberian",
-          "Arabian"
+          "Norway and Sweden",
+          "Italy and Greece",
+          "Spain and Portugal",
+          "France and Belgium"
         ],
-        "explanation": "The Iberian Peninsula is occupied chiefly by Spain and Portugal and lies between the Atlantic and Mediterranean."
+        "explanation": "The Pyrenees separate this peninsula from the rest of Europe."
       },
       "hi": {
-        "stem": "कौन-सा प्रायद्वीप दक्षिण-पश्चिमी यूरोप में स्पेन और पुर्तगाल का अधिकांश भाग समेटे है?",
+        "stem": "आइबेरियन प्रायद्वीप के अधिकांश भाग में कौन-से दो देश हैं?",
         "options": [
-          "युकातान प्रायद्वीप",
-          "सिनाई",
-          "आइबेरियाई प्रायद्वीप",
-          "अरब प्रायद्वीप"
+          "नॉर्वे और स्वीडन",
+          "इटली और यूनान",
+          "स्पेन और पुर्तगाल",
+          "फ्रांस और बेल्जियम"
         ],
-        "explanation": "आइबेरियाई प्रायद्वीप में मुख्यतः स्पेन और पुर्तगाल हैं; यह अटलांटिक और भूमध्य सागर के बीच है।"
+        "explanation": "पाइरेनीज़ पर्वत इस प्रायद्वीप को शेष यूरोप से अलग करते हैं।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਪ੍ਰਾਇਦੀਪ ਦੱਖਣ-ਪੱਛਮੀ ਯੂਰਪ ਵਿੱਚ ਸਪੇਨ ਅਤੇ ਪੁਰਤਗਾਲ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਸਮੇਟਦਾ ਹੈ?",
+        "stem": "ਆਈਬੇਰੀਅਨ ਪ੍ਰਾਇਦੀਪ ਦੇ ਬਹੁਤੇ ਹਿੱਸੇ ਵਿੱਚ ਕਿਹੜੇ ਦੋ ਦੇਸ਼ ਹਨ?",
         "options": [
-          "ਯੂਕਾਤਾਨ ਪ੍ਰਾਇਦੀਪ",
-          "ਸਿਨਾਈ",
-          "ਆਈਬੇਰੀਆਈ ਪ੍ਰਾਇਦੀਪ",
-          "ਅਰਬ ਪ੍ਰਾਇਦੀਪ"
+          "ਨਾਰਵੇ ਅਤੇ ਸਵੀਡਨ",
+          "ਇਟਲੀ ਅਤੇ ਯੂਨਾਨ",
+          "ਸਪੇਨ ਅਤੇ ਪੁਰਤਗਾਲ",
+          "ਫ਼ਰਾਂਸ ਅਤੇ ਬੈਲਜੀਅਮ"
         ],
-        "explanation": "ਆਈਬੇਰੀਆਈ ਪ੍ਰਾਇਦੀਪ ਵਿੱਚ ਮੁੱਖ ਤੌਰ ’ਤੇ ਸਪੇਨ ਅਤੇ ਪੁਰਤਗਾਲ ਹਨ; ਇਹ ਐਟਲਾਂਟਿਕ ਅਤੇ ਭੂ-ਮੱਧ ਸਾਗਰ ਵਿਚਕਾਰ ਹੈ।"
+        "explanation": "ਪਾਇਰੇਨੀਜ਼ ਪਹਾੜ ਇਸ ਪ੍ਰਾਇਦੀਪ ਨੂੰ ਬਾਕੀ ਯੂਰਪ ਤੋਂ ਵੱਖ ਕਰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP021-Q020",
     "cpId": "WGE-001-CP021",
-    "objective": "yucatan-water-bodies",
+    "objective": "cape-agulhas",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-021B"
@@ -823,76 +823,76 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which peninsula separates the Gulf of Mexico from the Caribbean Sea?",
+        "stem": "Which is the southernmost point of the mainland of Africa?",
         "options": [
-          "Sinai",
-          "Yucatan",
-          "Arabian",
-          "Iberian"
+          "Cape of Good Hope",
+          "Cape Agulhas",
+          "Cape Verde",
+          "Cape Horn"
         ],
-        "explanation": "The Yucatán Peninsula lies between the Gulf of Mexico and the Caribbean Sea."
+        "explanation": "The boundary between the Atlantic and Indian Oceans is drawn from this cape."
       },
       "hi": {
-        "stem": "कौन-सा प्रायद्वीप मैक्सिको की खाड़ी को कैरेबियन सागर से अलग करता है?",
+        "stem": "अफ्रीका की मुख्य भूमि का सबसे दक्षिणी बिंदु कौन-सा है?",
         "options": [
-          "सिनाई",
-          "युकातान प्रायद्वीप",
-          "अरब प्रायद्वीप",
-          "आइबेरियाई प्रायद्वीप"
+          "केप ऑफ़ गुड होप",
+          "केप अगुलहास",
+          "केप वर्दे",
+          "केप हॉर्न"
         ],
-        "explanation": "युकातान प्रायद्वीप मैक्सिको की खाड़ी और कैरेबियन सागर के बीच है।"
+        "explanation": "अटलांटिक और हिंद महासागर की सीमा इसी अंतरीप से मानी जाती है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਪ੍ਰਾਇਦੀਪ ਮੈਕਸੀਕੋ ਦੀ ਖਾੜੀ ਨੂੰ ਕੈਰੇਬੀਅਨ ਸਾਗਰ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ?",
+        "stem": "ਅਫ਼ਰੀਕਾ ਦੀ ਮੁੱਖ ਧਰਤੀ ਦਾ ਸਭ ਤੋਂ ਦੱਖਣੀ ਸਿਰਾ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਸਿਨਾਈ",
-          "ਯੂਕਾਤਾਨ ਪ੍ਰਾਇਦੀਪ",
-          "ਅਰਬ ਪ੍ਰਾਇਦੀਪ",
-          "ਆਈਬੇਰੀਆਈ ਪ੍ਰਾਇਦੀਪ"
+          "ਕੇਪ ਆਫ਼ ਗੁੱਡ ਹੋਪ",
+          "ਕੇਪ ਅਗੁਲਹਾਸ",
+          "ਕੇਪ ਵਰਡੇ",
+          "ਕੇਪ ਹੌਰਨ"
         ],
-        "explanation": "ਯੂਕਾਤਾਨ ਪ੍ਰਾਇਦੀਪ ਮੈਕਸੀਕੋ ਦੀ ਖਾੜੀ ਅਤੇ ਕੈਰੇਬੀਅਨ ਸਾਗਰ ਵਿਚਕਾਰ ਹੈ।"
+        "explanation": "ਅਟਲਾਂਟਿਕ ਅਤੇ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਦੀ ਹੱਦ ਇੱਥੋਂ ਹੀ ਮੰਨੀ ਜਾਂਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP021-Q021",
     "cpId": "WGE-001-CP021",
-    "objective": "cape-horn-passage",
+    "objective": "island-size-order",
     "difficulty": "Hard",
     "sourceIds": [
-      "WGE-PHY-021B"
+      "WORLDATLAS-LARGEST-ISLANDS"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which cape marks the southern tip of the Tierra del Fuego archipelago in Chile?",
+        "stem": "Which is the correct order of these islands from the largest to the smallest?",
         "options": [
-          "Horn",
-          "GoodHope",
-          "CapeAgulhas",
-          "CapeYork"
+          "Greenland → New Guinea → Borneo → Madagascar",
+          "New Guinea → Greenland → Madagascar → Borneo",
+          "Greenland → Borneo → Madagascar → New Guinea",
+          "Borneo → New Guinea → Greenland → Madagascar"
         ],
-        "explanation": "Cape Horn lies at the southern end of the Tierra del Fuego archipelago in Chile, beside the Drake Passage."
+        "explanation": "Greenland has an area of about 21.7 lakh sq km. New Guinea is next, with about 7.9 lakh sq km."
       },
       "hi": {
-        "stem": "कौन-सा अंतरीप चिली के तिएरा डेल फ़ुएगो द्वीपसमूह के दक्षिणी सिरे पर है?",
+        "stem": "सबसे बड़े से सबसे छोटे तक इन द्वीपों का सही क्रम कौन-सा है?",
         "options": [
-          "हॉर्न अंतरीप",
-          "अच्छी आशा अंतरीप",
-          "केप अगुलहास",
-          "केप यॉर्क"
+          "ग्रीनलैंड → न्यू गिनी → बोर्नियो → मेडागास्कर",
+          "न्यू गिनी → ग्रीनलैंड → मेडागास्कर → बोर्नियो",
+          "ग्रीनलैंड → बोर्नियो → मेडागास्कर → न्यू गिनी",
+          "बोर्नियो → न्यू गिनी → ग्रीनलैंड → मेडागास्कर"
         ],
-        "explanation": "हॉर्न अंतरीप चिली के तिएरा डेल फ़ुएगो द्वीपसमूह के दक्षिणी छोर पर, ड्रेक जलडमरूमध्य के पास है।"
+        "explanation": "ग्रीनलैंड का क्षेत्रफल लगभग 21.7 लाख वर्ग कि.मी. है। इसके बाद न्यू गिनी लगभग 7.9 लाख वर्ग कि.मी. का है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਅੰਤਰੀਪ ਚਿਲੀ ਦੇ ਤੀਏਰਾ ਡੈਲ ਫ਼ੂਏਗੋ ਟਾਪੂ-ਸਮੂਹ ਦੇ ਦੱਖਣੀ ਸਿਰੇ ਉੱਤੇ ਹੈ?",
+        "stem": "ਸਭ ਤੋਂ ਵੱਡੇ ਤੋਂ ਸਭ ਤੋਂ ਛੋਟੇ ਤੱਕ ਇਹਨਾਂ ਟਾਪੂਆਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਹੌਰਨ ਅੰਤਰੀਪ",
-          "ਗੁੱਡ ਹੋਪ ਅੰਤਰੀਪ",
-          "ਕੇਪ ਅਗੁਲਹਾਸ",
-          "ਕੇਪ ਯੌਰਕ"
+          "ਗ੍ਰੀਨਲੈਂਡ → ਨਿਊ ਗਿਨੀ → ਬੋਰਨਿਓ → ਮੈਡਾਗਾਸਕਰ",
+          "ਨਿਊ ਗਿਨੀ → ਗ੍ਰੀਨਲੈਂਡ → ਮੈਡਾਗਾਸਕਰ → ਬੋਰਨਿਓ",
+          "ਗ੍ਰੀਨਲੈਂਡ → ਬੋਰਨਿਓ → ਮੈਡਾਗਾਸਕਰ → ਨਿਊ ਗਿਨੀ",
+          "ਬੋਰਨਿਓ → ਨਿਊ ਗਿਨੀ → ਗ੍ਰੀਨਲੈਂਡ → ਮੈਡਾਗਾਸਕਰ"
         ],
-        "explanation": "ਹੌਰਨ ਅੰਤਰੀਪ ਚਿਲੀ ਦੇ ਤੀਏਰਾ ਡੈਲ ਫ਼ੂਏਗੋ ਟਾਪੂ-ਸਮੂਹ ਦੇ ਦੱਖਣੀ ਸਿਰੇ ਉੱਤੇ, ਡਰੇਕ ਜਲਡਮਰੂ ਨੇੜੇ ਹੈ।"
+        "explanation": "ਗ੍ਰੀਨਲੈਂਡ ਦਾ ਖੇਤਰਫਲ ਲਗਭਗ 21.7 ਲੱਖ ਵਰਗ ਕਿ.ਮੀ. ਹੈ। ਇਸ ਤੋਂ ਬਾਅਦ ਨਿਊ ਗਿਨੀ ਲਗਭਗ 7.9 ਲੱਖ ਵਰਗ ਕਿ.ਮੀ. ਦਾ ਹੈ।"
       }
     }
   }
