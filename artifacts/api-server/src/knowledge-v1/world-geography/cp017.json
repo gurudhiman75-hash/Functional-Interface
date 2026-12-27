@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP017-Q001",
     "cpId": "WGE-001-CP017",
-    "objective": "gibraltar-connection",
+    "objective": "gibraltar-countries",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-017A",
@@ -12,41 +12,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "The Strait of Gibraltar links which two bodies of water?",
+        "stem": "The Strait of Gibraltar separates Spain from which country?",
         "options": [
-          "Red Sea and Gulf of Aden",
-          "Black Sea and Sea of Marmara",
-          "Atlantic Ocean and Mediterranean Sea",
-          "Persian Gulf and Gulf of Oman"
+          "Egypt",
+          "Türkiye",
+          "Morocco",
+          "Italy"
         ],
-        "explanation": "The Strait of Gibraltar connects the Atlantic Ocean with the Mediterranean Sea. It lies between southern Spain and northern Morocco."
+        "explanation": "It is only about 14 km wide at its narrowest point."
       },
       "hi": {
-        "stem": "जिब्राल्टर जलडमरूमध्य किन दो जलराशियों को जोड़ता है?",
+        "stem": "जिब्राल्टर जलडमरूमध्य स्पेन को किस देश से अलग करता है?",
         "options": [
-          "लाल सागर और अदन की खाड़ी",
-          "काला सागर और मरमरा सागर",
-          "अटलांटिक महासागर और भूमध्य सागर",
-          "फ़ारस की खाड़ी और ओमान की खाड़ी"
+          "मिस्र",
+          "तुर्किये",
+          "मोरक्को",
+          "इटली"
         ],
-        "explanation": "जिब्राल्टर जलडमरूमध्य अटलांटिक महासागर को भूमध्य सागर से जोड़ता है। यह दक्षिणी स्पेन और उत्तरी मोरक्को के बीच स्थित है।"
+        "explanation": "सबसे सँकरे स्थान पर इसकी चौड़ाई केवल लगभग 14 कि.मी. है।"
       },
       "pa": {
-        "stem": "ਜਿਬਰਾਲਟਰ ਜਲਡਮਰੂ ਕਿਹੜੇ ਦੋ ਜਲ-ਖੇਤਰਾਂ ਨੂੰ ਜੋੜਦਾ ਹੈ?",
+        "stem": "ਜਿਬਰਾਲਟਰ ਜਲਡਮਰੂ ਸਪੇਨ ਨੂੰ ਕਿਹੜੇ ਦੇਸ਼ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ?",
         "options": [
-          "ਲਾਲ ਸਾਗਰ ਅਤੇ ਅਦਨ ਦੀ ਖਾੜੀ",
-          "ਕਾਲਾ ਸਾਗਰ ਅਤੇ ਮਾਰਮਾਰਾ ਸਾਗਰ",
-          "ਐਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਅਤੇ ਭੂ-ਮੱਧ ਸਾਗਰ",
-          "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਅਤੇ ਓਮਾਨ ਦੀ ਖਾੜੀ"
+          "ਮਿਸਰ",
+          "ਤੁਰਕੀ",
+          "ਮੋਰਾਕੋ",
+          "ਇਟਲੀ"
         ],
-        "explanation": "ਜਿਬਰਾਲਟਰ ਜਲਡਮਰੂ ਐਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਨੂੰ ਭੂ-ਮੱਧ ਸਾਗਰ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਇਹ ਦੱਖਣੀ ਸਪੇਨ ਅਤੇ ਉੱਤਰੀ ਮੋਰੱਕੋ ਵਿਚਕਾਰ ਹੈ।"
+        "explanation": "ਸਭ ਤੋਂ ਤੰਗ ਥਾਂ ਉੱਤੇ ਇਸ ਦੀ ਚੌੜਾਈ ਸਿਰਫ਼ ਲਗਭਗ 14 ਕਿ.ਮੀ. ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q002",
     "cpId": "WGE-001-CP017",
-    "objective": "hormuz-chokepoint",
+    "objective": "hormuz-countries",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-017A",
@@ -56,41 +56,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which strait connects the Persian Gulf with the Gulf of Oman?",
+        "stem": "The Strait of Hormuz lies between which two countries?",
         "options": [
-          "Strait of Hormuz",
-          "Bab el-Mandeb",
-          "Strait of Malacca",
-          "Dardanelles"
+          "Iran and Oman",
+          "Iraq and Kuwait",
+          "Egypt and Sudan",
+          "Yemen and Somalia"
         ],
-        "explanation": "The Strait of Hormuz is the narrow outlet from the Persian Gulf to the Gulf of Oman and the Arabian Sea."
+        "explanation": "It is one of the most important oil routes in the world."
       },
       "hi": {
-        "stem": "फ़ारस की खाड़ी को ओमान की खाड़ी से कौन-सा जलडमरूमध्य जोड़ता है?",
+        "stem": "होर्मुज़ जलडमरूमध्य किन दो देशों के बीच है?",
         "options": [
-          "होर्मुज़ जलडमरूमध्य",
-          "बाब-अल-मंदेब",
-          "मलक्का जलडमरूमध्य",
-          "डार्डानेल्स"
+          "ईरान और ओमान",
+          "इराक और कुवैत",
+          "मिस्र और सूडान",
+          "यमन और सोमालिया"
         ],
-        "explanation": "होर्मुज़ जलडमरूमध्य फ़ारस की खाड़ी से ओमान की खाड़ी और आगे अरब सागर तक जाने वाला संकरा मार्ग है।"
+        "explanation": "यह विश्व के सबसे महत्वपूर्ण तेल मार्गों में से एक है।"
       },
       "pa": {
-        "stem": "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਨੂੰ ਓਮਾਨ ਦੀ ਖਾੜੀ ਨਾਲ ਕਿਹੜਾ ਜਲਡਮਰੂ ਜੋੜਦਾ ਹੈ?",
+        "stem": "ਹੋਰਮੁਜ਼ ਜਲਡਮਰੂ ਕਿਹੜੇ ਦੋ ਦੇਸ਼ਾਂ ਵਿਚਕਾਰ ਹੈ?",
         "options": [
-          "ਹੋਰਮੁਜ਼ ਜਲਡਮਰੂ",
-          "ਬਾਬ-ਅਲ-ਮੰਦਬ",
-          "ਮਲੱਕਾ ਜਲਡਮਰੂ",
-          "ਡਾਰਡਾਨੇਲਜ਼"
+          "ਈਰਾਨ ਅਤੇ ਓਮਾਨ",
+          "ਇਰਾਕ ਅਤੇ ਕੁਵੈਤ",
+          "ਮਿਸਰ ਅਤੇ ਸੂਡਾਨ",
+          "ਯਮਨ ਅਤੇ ਸੋਮਾਲੀਆ"
         ],
-        "explanation": "ਹੋਰਮੁਜ਼ ਜਲਡਮਰੂ ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਤੋਂ ਓਮਾਨ ਦੀ ਖਾੜੀ ਅਤੇ ਅੱਗੇ ਅਰਬ ਸਾਗਰ ਵੱਲ ਜਾਣ ਵਾਲਾ ਤੰਗ ਰਸਤਾ ਹੈ।"
+        "explanation": "ਇਹ ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਅਹਿਮ ਤੇਲ ਮਾਰਗਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q003",
     "cpId": "WGE-001-CP017",
-    "objective": "bab-el-mandeb-connection",
+    "objective": "kiel-canal",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-017A",
@@ -100,41 +100,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Bab el-Mandeb lies between the Red Sea and which gulf?",
+        "stem": "The Kiel Canal connects the North Sea with the:",
         "options": [
-          "Gulf of Guinea",
-          "Gulf of Oman",
-          "Persian Gulf",
-          "Gulf of Aden"
+          "Black Sea",
+          "Mediterranean Sea",
+          "Red Sea",
+          "Baltic Sea"
         ],
-        "explanation": "Bab el-Mandeb connects the Red Sea with the Gulf of Aden, at the entrance to the Arabian Sea. Yemen lies to its north-east and Djibouti and Eritrea to its west."
+        "explanation": "It lies in northern Germany."
       },
       "hi": {
-        "stem": "बाब-अल-मंदेब लाल सागर को किस खाड़ी से जोड़ता है?",
+        "stem": "कील नहर उत्तरी सागर को किससे जोड़ती है?",
         "options": [
-          "गिनी की खाड़ी",
-          "ओमान की खाड़ी",
-          "फ़ारस की खाड़ी",
-          "अदन की खाड़ी"
+          "काला सागर",
+          "भूमध्य सागर",
+          "लाल सागर",
+          "बाल्टिक सागर"
         ],
-        "explanation": "बाब-अल-मंदेब लाल सागर को अदन की खाड़ी से जोड़ता है, जहाँ से अरब सागर की ओर मार्ग जाता है। इसके उत्तर-पूर्व में यमन और पश्चिम में जिबूती तथा इरिट्रिया हैं।"
+        "explanation": "यह उत्तरी जर्मनी में है।"
       },
       "pa": {
-        "stem": "ਬਾਬ-ਅਲ-ਮੰਦਬ ਲਾਲ ਸਾਗਰ ਨੂੰ ਕਿਹੜੀ ਖਾੜੀ ਨਾਲ ਜੋੜਦਾ ਹੈ?",
+        "stem": "ਕੀਲ ਨਹਿਰ ਉੱਤਰੀ ਸਾਗਰ ਨੂੰ ਕਿਸ ਨਾਲ ਜੋੜਦੀ ਹੈ?",
         "options": [
-          "ਗਿਨੀ ਦੀ ਖਾੜੀ",
-          "ਓਮਾਨ ਦੀ ਖਾੜੀ",
-          "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ",
-          "ਅਦਨ ਦੀ ਖਾੜੀ"
+          "ਕਾਲਾ ਸਾਗਰ",
+          "ਭੂ-ਮੱਧ ਸਾਗਰ",
+          "ਲਾਲ ਸਾਗਰ",
+          "ਬਾਲਟਿਕ ਸਾਗਰ"
         ],
-        "explanation": "ਬਾਬ-ਅਲ-ਮੰਦਬ ਲਾਲ ਸਾਗਰ ਨੂੰ ਅਦਨ ਦੀ ਖਾੜੀ ਨਾਲ ਜੋੜਦਾ ਹੈ, ਜਿੱਥੋਂ ਅਰਬ ਸਾਗਰ ਵੱਲ ਰਸਤਾ ਜਾਂਦਾ ਹੈ। ਇਸ ਦੇ ਉੱਤਰ-ਪੂਰਬ ਵਿੱਚ ਯਮਨ ਅਤੇ ਪੱਛਮ ਵਿੱਚ ਜਿਬੂਤੀ ਤੇ ਇਰੀਟ੍ਰੀਆ ਹਨ।"
+        "explanation": "ਇਹ ਉੱਤਰੀ ਜਰਮਨੀ ਵਿੱਚ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q004",
     "cpId": "WGE-001-CP017",
-    "objective": "malacca-strait-route",
+    "objective": "corinth-canal",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-017A",
@@ -144,41 +144,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which strait is a major sea route between the Andaman Sea and the South China Sea?",
+        "stem": "The Corinth Canal is located in which country?",
         "options": [
-          "Bering Strait",
-          "Strait of Malacca",
-          "Dover Strait",
-          "Torres Strait"
+          "Spain",
+          "Greece",
+          "Netherlands",
+          "Sweden"
         ],
-        "explanation": "The Strait of Malacca lies between the Malay Peninsula and Sumatra. It forms a major route between the Andaman Sea and the South China Sea."
+        "explanation": "It cuts through the narrow Isthmus of Corinth."
       },
       "hi": {
-        "stem": "अंडमान सागर और दक्षिण चीन सागर के बीच प्रमुख समुद्री मार्ग कौन-सा जलडमरूमध्य है?",
+        "stem": "कोरिंथ नहर किस देश में है?",
         "options": [
-          "बेरिंग जलडमरूमध्य",
-          "मलक्का जलडमरूमध्य",
-          "डोवर जलडमरूमध्य",
-          "टोरेस जलडमरूमध्य"
+          "स्पेन",
+          "यूनान (ग्रीस)",
+          "नीदरलैंड",
+          "स्वीडन"
         ],
-        "explanation": "मलक्का जलडमरूमध्य मलय प्रायद्वीप और सुमात्रा के बीच स्थित है। यह अंडमान सागर और दक्षिण चीन सागर के बीच प्रमुख मार्ग है।"
+        "explanation": "यह सँकरे कोरिंथ स्थलसंधि को काटकर बनाई गई है।"
       },
       "pa": {
-        "stem": "ਅੰਡਮਾਨ ਸਾਗਰ ਅਤੇ ਦੱਖਣੀ ਚੀਨ ਸਾਗਰ ਵਿਚਕਾਰ ਮੁੱਖ ਸਮੁੰਦਰੀ ਰਸਤਾ ਕਿਹੜਾ ਜਲਡਮਰੂ ਹੈ?",
+        "stem": "ਕੋਰਿੰਥ ਨਹਿਰ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਬੇਰਿੰਗ ਜਲਡਮਰੂ",
-          "ਮਲੱਕਾ ਜਲਡਮਰੂ",
-          "ਡੋਵਰ ਜਲਡਮਰੂ",
-          "ਟੋਰੇਸ ਜਲਡਮਰੂ"
+          "ਸਪੇਨ",
+          "ਯੂਨਾਨ",
+          "ਨੀਦਰਲੈਂਡਜ਼",
+          "ਸਵੀਡਨ"
         ],
-        "explanation": "ਮਲੱਕਾ ਜਲਡਮਰੂ ਮਲਾਇਆ ਪ੍ਰਾਇਦੀਪ ਅਤੇ ਸੁਮਾਤਰਾ ਵਿਚਕਾਰ ਹੈ। ਇਹ ਅੰਡਮਾਨ ਸਾਗਰ ਅਤੇ ਦੱਖਣੀ ਚੀਨ ਸਾਗਰ ਵਿਚਕਾਰ ਮੁੱਖ ਰਸਤਾ ਹੈ।"
+        "explanation": "ਇਹ ਕੋਰਿੰਥ ਦੀ ਤੰਗ ਥਲ-ਪੱਟੀ ਨੂੰ ਕੱਟ ਕੇ ਬਣਾਈ ਗਈ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q005",
     "cpId": "WGE-001-CP017",
-    "objective": "bering-separates-continents",
+    "objective": "largest-gulf",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-017A",
@@ -188,41 +188,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which strait separates north-eastern Asia from north-western North America?",
+        "stem": "Which is the largest gulf in the world?",
         "options": [
-          "Davis Strait",
-          "Strait of Gibraltar",
-          "Bering Strait",
-          "Strait of Magellan"
+          "Persian Gulf",
+          "Gulf of Aden",
+          "Gulf of Mexico",
+          "Gulf of Thailand"
         ],
-        "explanation": "The Bering Strait separates Russia’s Chukotka Peninsula from Alaska. It also connects the Bering Sea with the Chukchi Sea."
+        "explanation": "It is bordered by the USA, Mexico and Cuba."
       },
       "hi": {
-        "stem": "उत्तर-पूर्वी एशिया और उत्तर-पश्चिमी उत्तरी अमेरिका को कौन-सा जलडमरूमध्य अलग करता है?",
+        "stem": "विश्व की सबसे बड़ी खाड़ी (गल्फ़) कौन-सी है?",
         "options": [
-          "डेविस जलडमरूमध्य",
-          "जिब्राल्टर जलडमरूमध्य",
-          "बेरिंग जलडमरूमध्य",
-          "मैगलन जलडमरूमध्य"
+          "फ़ारस की खाड़ी",
+          "अदन की खाड़ी",
+          "मेक्सिको की खाड़ी",
+          "थाईलैंड की खाड़ी"
         ],
-        "explanation": "बेरिंग जलडमरूमध्य रूस के चुकोटका प्रायद्वीप को अलास्का से अलग करता है। यह बेरिंग सागर को चुकची सागर से भी जोड़ता है।"
+        "explanation": "इसके किनारे अमेरिका, मेक्सिको और क्यूबा हैं।"
       },
       "pa": {
-        "stem": "ਉੱਤਰ-ਪੂਰਬੀ ਏਸ਼ੀਆ ਅਤੇ ਉੱਤਰ-ਪੱਛਮੀ ਉੱਤਰੀ ਅਮਰੀਕਾ ਨੂੰ ਕਿਹੜਾ ਜਲਡਮਰੂ ਵੱਖ ਕਰਦਾ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਖਾੜੀ (ਗਲਫ਼) ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਡੇਵਿਸ ਜਲਡਮਰੂ",
-          "ਜਿਬਰਾਲਟਰ ਜਲਡਮਰੂ",
-          "ਬੇਰਿੰਗ ਜਲਡਮਰੂ",
-          "ਮੈਗਲਨ ਜਲਡਮਰੂ"
+          "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ",
+          "ਅਦਨ ਦੀ ਖਾੜੀ",
+          "ਮੈਕਸੀਕੋ ਦੀ ਖਾੜੀ",
+          "ਥਾਈਲੈਂਡ ਦੀ ਖਾੜੀ"
         ],
-        "explanation": "ਬੇਰਿੰਗ ਜਲਡਮਰੂ ਰੂਸ ਦੇ ਚੁਕੋਤਕਾ ਪ੍ਰਾਇਦੀਪ ਨੂੰ ਅਲਾਸਕਾ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ। ਇਹ ਬੇਰਿੰਗ ਸਾਗਰ ਨੂੰ ਚੁਕਚੀ ਸਾਗਰ ਨਾਲ ਵੀ ਜੋੜਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਦੇ ਕੰਢੇ ਅਮਰੀਕਾ, ਮੈਕਸੀਕੋ ਅਤੇ ਕਿਊਬਾ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q006",
     "cpId": "WGE-001-CP017",
-    "objective": "panama-canal-oceans",
+    "objective": "panama-canal-year",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-017B",
@@ -231,41 +231,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "The Panama Canal provides a ship route between which oceans?",
+        "stem": "In which year was the Panama Canal opened?",
         "options": [
-          "Atlantic and Pacific",
-          "Indian and Atlantic",
-          "Arctic and Pacific",
-          "Indian and Southern"
+          "1914",
+          "1869",
+          "1945",
+          "1956"
         ],
-        "explanation": "The Panama Canal crosses the Isthmus of Panama and links the Atlantic side, through the Caribbean Sea, with the Pacific Ocean."
+        "explanation": "It joins the Atlantic and Pacific Oceans, so ships need not go around South America."
       },
       "hi": {
-        "stem": "पनामा नहर किन महासागरों के बीच जहाज़ी मार्ग देती है?",
+        "stem": "पनामा नहर किस वर्ष खोली गई थी?",
         "options": [
-          "अटलांटिक और प्रशांत",
-          "हिंद और अटलांटिक",
-          "आर्कटिक और प्रशांत",
-          "हिंद और दक्षिणी"
+          "1914",
+          "1869",
+          "1945",
+          "1956"
         ],
-        "explanation": "पनामा नहर पनामा भू-संधि को पार करके कैरेबियन सागर के रास्ते अटलांटिक क्षेत्र को प्रशांत महासागर से जोड़ती है।"
+        "explanation": "यह अटलांटिक और प्रशांत महासागरों को जोड़ती है, इसलिए जहाज़ों को दक्षिण अमेरिका का चक्कर नहीं लगाना पड़ता।"
       },
       "pa": {
-        "stem": "ਪਨਾਮਾ ਨਹਿਰ ਕਿਹੜੇ ਮਹਾਂਸਾਗਰਾਂ ਵਿਚਕਾਰ ਜਹਾਜ਼ੀ ਰਸਤਾ ਦਿੰਦੀ ਹੈ?",
+        "stem": "ਪਨਾਮਾ ਨਹਿਰ ਕਿਹੜੇ ਸਾਲ ਖੋਲ੍ਹੀ ਗਈ ਸੀ?",
         "options": [
-          "ਐਟਲਾਂਟਿਕ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ",
-          "ਹਿੰਦ ਅਤੇ ਐਟਲਾਂਟਿਕ",
-          "ਆਰਕਟਿਕ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ",
-          "ਹਿੰਦ ਅਤੇ ਦੱਖਣੀ"
+          "1914",
+          "1869",
+          "1945",
+          "1956"
         ],
-        "explanation": "ਪਨਾਮਾ ਨਹਿਰ ਪਨਾਮਾ ਦੀ ਭੂ-ਸੰਧੀ ਪਾਰ ਕਰਦੀ ਹੈ ਅਤੇ ਕੈਰੀਬੀਅਨ ਸਾਗਰ ਰਾਹੀਂ ਐਟਲਾਂਟਿਕ ਪਾਸੇ ਨੂੰ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਨਾਲ ਜੋੜਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਅਟਲਾਂਟਿਕ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰਾਂ ਨੂੰ ਜੋੜਦੀ ਹੈ, ਇਸ ਲਈ ਜਹਾਜ਼ਾਂ ਨੂੰ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੁਆਲੇ ਨਹੀਂ ਜਾਣਾ ਪੈਂਦਾ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q007",
     "cpId": "WGE-001-CP017",
-    "objective": "suez-canal-seas",
+    "objective": "suez-country",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-017B",
@@ -274,41 +274,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which two seas are directly linked by the Suez Canal?",
+        "stem": "The Suez Canal lies in which country?",
         "options": [
-          "Arabian Sea and Red Sea",
-          "Black Sea and Mediterranean Sea",
-          "Caspian Sea and Persian Gulf",
-          "Mediterranean Sea and Red Sea"
+          "Libya",
+          "Saudi Arabia",
+          "Sudan",
+          "Egypt"
         ],
-        "explanation": "The Suez Canal connects the Mediterranean Sea with the Red Sea. It provides a route between Europe and the Indian Ocean without going around southern Africa."
+        "explanation": "Port Said lies at its northern end and the city of Suez at its southern end."
       },
       "hi": {
-        "stem": "स्वेज नहर किन दो सागरों को सीधे जोड़ती है?",
+        "stem": "स्वेज़ नहर किस देश में है?",
         "options": [
-          "अरब सागर और लाल सागर",
-          "काला सागर और भूमध्य सागर",
-          "कैस्पियन सागर और फ़ारस की खाड़ी",
-          "भूमध्य सागर और लाल सागर"
+          "लीबिया",
+          "सऊदी अरब",
+          "सूडान",
+          "मिस्र"
         ],
-        "explanation": "स्वेज नहर भूमध्य सागर को लाल सागर से जोड़ती है। इससे यूरोप और हिंद महासागर के बीच दक्षिणी अफ्रीका का चक्कर लगाए बिना मार्ग मिलता है।"
+        "explanation": "इसके उत्तरी छोर पर पोर्ट सईद और दक्षिणी छोर पर स्वेज़ शहर है।"
       },
       "pa": {
-        "stem": "ਸੂਏਜ਼ ਨਹਿਰ ਕਿਹੜੇ ਦੋ ਸਾਗਰਾਂ ਨੂੰ ਸਿੱਧਾ ਜੋੜਦੀ ਹੈ?",
+        "stem": "ਸੁਏਜ਼ ਨਹਿਰ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਅਰਬ ਸਾਗਰ ਅਤੇ ਲਾਲ ਸਾਗਰ",
-          "ਕਾਲਾ ਸਾਗਰ ਅਤੇ ਭੂ-ਮੱਧ ਸਾਗਰ",
-          "ਕੈਸਪੀਅਨ ਸਾਗਰ ਅਤੇ ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ",
-          "ਭੂ-ਮੱਧ ਸਾਗਰ ਅਤੇ ਲਾਲ ਸਾਗਰ"
+          "ਲੀਬੀਆ",
+          "ਸਾਊਦੀ ਅਰਬ",
+          "ਸੂਡਾਨ",
+          "ਮਿਸਰ"
         ],
-        "explanation": "ਸੂਏਜ਼ ਨਹਿਰ ਭੂ-ਮੱਧ ਸਾਗਰ ਨੂੰ ਲਾਲ ਸਾਗਰ ਨਾਲ ਜੋੜਦੀ ਹੈ। ਇਸ ਰਾਹੀਂ ਯੂਰਪ ਅਤੇ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਵਿਚਕਾਰ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਦਾ ਚੱਕਰ ਲਗਾਏ ਬਿਨਾਂ ਰਸਤਾ ਮਿਲਦਾ ਹੈ।"
+        "explanation": "ਇਸ ਦੇ ਉੱਤਰੀ ਸਿਰੇ ਉੱਤੇ ਪੋਰਟ ਸਈਦ ਅਤੇ ਦੱਖਣੀ ਸਿਰੇ ਉੱਤੇ ਸੁਏਜ਼ ਸ਼ਹਿਰ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q008",
     "cpId": "WGE-001-CP017",
-    "objective": "mediterranean-surrounding-continents",
+    "objective": "canal-locks",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-017A",
@@ -317,41 +317,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which three continents border the Mediterranean Sea?",
+        "stem": "Which canal uses locks to raise and lower ships?",
         "options": [
-          "Europe, North America and Africa",
-          "Europe, Africa and Asia",
-          "Asia, Australia and Europe",
-          "Africa, South America and Asia"
+          "Suez Canal",
+          "Panama Canal",
+          "Corinth Canal",
+          "None of these"
         ],
-        "explanation": "The Mediterranean Sea lies between southern Europe, northern Africa and western Asia. Its narrow western outlet to the Atlantic is the Strait of Gibraltar."
+        "explanation": "Ships are lifted about 26 m to Gatun Lake and then lowered to the sea on the other side."
       },
       "hi": {
-        "stem": "भूमध्य सागर के तट पर कौन-से तीन महाद्वीप स्थित हैं?",
+        "stem": "किस नहर में जहाज़ों को ऊपर उठाने और नीचे उतारने के लिए जलपाश (लॉक) हैं?",
         "options": [
-          "यूरोप, उत्तरी अमेरिका और अफ्रीका",
-          "यूरोप, अफ्रीका और एशिया",
-          "एशिया, ऑस्ट्रेलिया और यूरोप",
-          "अफ्रीका, दक्षिण अमेरिका और एशिया"
+          "स्वेज़ नहर",
+          "पनामा नहर",
+          "कोरिंथ नहर",
+          "इनमें से कोई नहीं"
         ],
-        "explanation": "भूमध्य सागर दक्षिणी यूरोप, उत्तरी अफ्रीका और पश्चिमी एशिया के बीच स्थित है। इसका अटलांटिक से संकरा पश्चिमी मार्ग जिब्राल्टर जलडमरूमध्य है।"
+        "explanation": "जहाज़ों को लगभग 26 मीटर ऊपर गाटुन झील तक उठाया जाता है और फिर दूसरी ओर समुद्र में उतारा जाता है।"
       },
       "pa": {
-        "stem": "ਭੂ-ਮੱਧ ਸਾਗਰ ਦੇ ਕੰਢੇ ਕਿਹੜੇ ਤਿੰਨ ਮਹਾਂਦੀਪ ਹਨ?",
+        "stem": "ਕਿਹੜੀ ਨਹਿਰ ਵਿੱਚ ਜਹਾਜ਼ਾਂ ਨੂੰ ਉੱਪਰ ਚੁੱਕਣ ਅਤੇ ਹੇਠਾਂ ਉਤਾਰਨ ਲਈ ਪਾਣੀ ਦੇ ਫਾਟਕ (ਲਾਕ) ਹਨ?",
         "options": [
-          "ਯੂਰਪ, ਉੱਤਰੀ ਅਮਰੀਕਾ ਅਤੇ ਅਫ਼ਰੀਕਾ",
-          "ਯੂਰਪ, ਅਫ਼ਰੀਕਾ ਅਤੇ ਏਸ਼ੀਆ",
-          "ਏਸ਼ੀਆ, ਆਸਟ੍ਰੇਲੀਆ ਅਤੇ ਯੂਰਪ",
-          "ਅਫ਼ਰੀਕਾ, ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਏਸ਼ੀਆ"
+          "ਸੁਏਜ਼ ਨਹਿਰ",
+          "ਪਨਾਮਾ ਨਹਿਰ",
+          "ਕੋਰਿੰਥ ਨਹਿਰ",
+          "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਭੂ-ਮੱਧ ਸਾਗਰ ਦੱਖਣੀ ਯੂਰਪ, ਉੱਤਰੀ ਅਫ਼ਰੀਕਾ ਅਤੇ ਪੱਛਮੀ ਏਸ਼ੀਆ ਵਿਚਕਾਰ ਹੈ। ਐਟਲਾਂਟਿਕ ਵੱਲ ਇਸ ਦਾ ਤੰਗ ਪੱਛਮੀ ਰਸਤਾ ਜਿਬਰਾਲਟਰ ਜਲਡਮਰੂ ਹੈ।"
+        "explanation": "ਜਹਾਜ਼ਾਂ ਨੂੰ ਲਗਭਗ 26 ਮੀਟਰ ਉੱਪਰ ਗਾਤੂਨ ਝੀਲ ਤੱਕ ਚੁੱਕਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਫਿਰ ਦੂਜੇ ਪਾਸੇ ਸਮੁੰਦਰ ਵਿੱਚ ਉਤਾਰਿਆ ਜਾਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q009",
     "cpId": "WGE-001-CP017",
-    "objective": "arabian-sea-location",
+    "objective": "strait-definition",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-017A",
@@ -360,41 +360,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "The Arabian Sea is part of which ocean?",
+        "stem": "A narrow passage of water that joins two larger water bodies is called a:",
         "options": [
-          "Atlantic Ocean",
-          "Pacific Ocean",
-          "Indian Ocean",
-          "Southern Ocean"
+          "Isthmus",
+          "Peninsula",
+          "Strait",
+          "Delta"
         ],
-        "explanation": "The Arabian Sea is in the north-western part of the Indian Ocean, between the Arabian Peninsula and the Indian subcontinent."
+        "explanation": "The Bering Strait and the Malacca Strait are examples."
       },
       "hi": {
-        "stem": "अरब सागर किस महासागर का भाग है?",
+        "stem": "दो बड़े जलभागों को जोड़ने वाले सँकरे जलमार्ग को क्या कहते हैं?",
         "options": [
-          "अटलांटिक महासागर",
-          "प्रशांत महासागर",
-          "हिंद महासागर",
-          "दक्षिणी महासागर"
+          "स्थलसंधि",
+          "प्रायद्वीप",
+          "जलडमरूमध्य",
+          "डेल्टा"
         ],
-        "explanation": "अरब सागर हिंद महासागर के उत्तर-पश्चिमी भाग में, अरब प्रायद्वीप और भारतीय उपमहाद्वीप के बीच स्थित है।"
+        "explanation": "बेरिंग और मलक्का जलडमरूमध्य इसके उदाहरण हैं।"
       },
       "pa": {
-        "stem": "ਅਰਬ ਸਾਗਰ ਕਿਹੜੇ ਮਹਾਂਸਾਗਰ ਦਾ ਹਿੱਸਾ ਹੈ?",
+        "stem": "ਪਾਣੀ ਦੇ ਦੋ ਵੱਡੇ ਹਿੱਸਿਆਂ ਨੂੰ ਜੋੜਨ ਵਾਲੇ ਤੰਗ ਜਲ-ਮਾਰਗ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
         "options": [
-          "ਐਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ",
-          "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ",
-          "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
-          "ਦੱਖਣੀ ਮਹਾਂਸਾਗਰ"
+          "ਥਲ-ਪੱਟੀ",
+          "ਪ੍ਰਾਇਦੀਪ",
+          "ਜਲਡਮਰੂ",
+          "ਡੈਲਟਾ"
         ],
-        "explanation": "ਅਰਬ ਸਾਗਰ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਦੇ ਉੱਤਰ-ਪੱਛਮੀ ਹਿੱਸੇ ਵਿੱਚ, ਅਰਬ ਪ੍ਰਾਇਦੀਪ ਅਤੇ ਭਾਰਤੀ ਉਪਮਹਾਂਦੀਪ ਵਿਚਕਾਰ ਹੈ।"
+        "explanation": "ਬੇਰਿੰਗ ਅਤੇ ਮਲੱਕਾ ਜਲਡਮਰੂ ਇਸ ਦੀਆਂ ਉਦਾਹਰਨਾਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q010",
     "cpId": "WGE-001-CP017",
-    "objective": "bay-of-bengal-relative-location",
+    "objective": "largest-bay",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-017A",
@@ -403,41 +403,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which large bay lies east of the Indian subcontinent?",
+        "stem": "Which is the largest bay in the world?",
         "options": [
           "Bay of Bengal",
           "Hudson Bay",
           "Bay of Biscay",
-          "Gulf of California"
+          "Baffin Bay"
         ],
-        "explanation": "The Bay of Bengal occupies the north-eastern part of the Indian Ocean, east of India and west of Myanmar."
+        "explanation": "It is the north-eastern part of the Indian Ocean."
       },
       "hi": {
-        "stem": "भारतीय उपमहाद्वीप के पूर्व में कौन-सी बड़ी खाड़ी स्थित है?",
+        "stem": "विश्व की सबसे बड़ी खाड़ी (बे) कौन-सी है?",
         "options": [
           "बंगाल की खाड़ी",
           "हडसन की खाड़ी",
           "बिस्के की खाड़ी",
-          "कैलिफ़ोर्निया की खाड़ी"
+          "बैफ़िन की खाड़ी"
         ],
-        "explanation": "बंगाल की खाड़ी हिंद महासागर के उत्तर-पूर्वी भाग में, भारत के पूर्व और म्यांमार के पश्चिम में स्थित है।"
+        "explanation": "यह हिंद महासागर का उत्तर-पूर्वी भाग है।"
       },
       "pa": {
-        "stem": "ਭਾਰਤੀ ਉਪਮਹਾਂਦੀਪ ਦੇ ਪੂਰਬ ਵੱਲ ਕਿਹੜੀ ਵੱਡੀ ਖਾੜੀ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਖਾੜੀ (ਬੇਅ) ਕਿਹੜੀ ਹੈ?",
         "options": [
           "ਬੰਗਾਲ ਦੀ ਖਾੜੀ",
           "ਹਡਸਨ ਦੀ ਖਾੜੀ",
           "ਬਿਸਕੇ ਦੀ ਖਾੜੀ",
-          "ਕੈਲੀਫ਼ੋਰਨੀਆ ਦੀ ਖਾੜੀ"
+          "ਬੈਫਿਨ ਦੀ ਖਾੜੀ"
         ],
-        "explanation": "ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਦੇ ਉੱਤਰ-ਪੂਰਬੀ ਹਿੱਸੇ ਵਿੱਚ, ਭਾਰਤ ਦੇ ਪੂਰਬ ਅਤੇ ਮਿਆਂਮਾਰ ਦੇ ਪੱਛਮ ਵੱਲ ਹੈ।"
+        "explanation": "ਇਹ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਦਾ ਉੱਤਰ-ਪੂਰਬੀ ਹਿੱਸਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q011",
     "cpId": "WGE-001-CP017",
-    "objective": "gulf-of-mexico-borders",
+    "objective": "sea-of-azov",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-017A",
@@ -446,41 +446,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which set of countries borders the Gulf of Mexico?",
+        "stem": "Which is generally considered the shallowest sea in the world?",
         "options": [
-          "Brazil, Uruguay and Argentina",
-          "Spain, Morocco and Algeria",
-          "India, Pakistan and Iran",
-          "United States, Mexico and Cuba"
+          "Red Sea",
+          "Coral Sea",
+          "Caribbean Sea",
+          "Sea of Azov"
         ],
-        "explanation": "The Gulf of Mexico is bordered by the southern United States, eastern Mexico and Cuba. It connects to the Caribbean Sea through the Yucatán Channel."
+        "explanation": "It lies north of the Black Sea. Its greatest depth is only about 14 m."
       },
       "hi": {
-        "stem": "कौन-से देश मैक्सिको की खाड़ी से लगते हैं?",
+        "stem": "सामान्यतः विश्व का सबसे उथला सागर किसे माना जाता है?",
         "options": [
-          "ब्राज़ील, उरुग्वे और अर्जेंटीना",
-          "स्पेन, मोरक्को और अल्जीरिया",
-          "भारत, पाकिस्तान और ईरान",
-          "संयुक्त राज्य अमेरिका, मैक्सिको और क्यूबा"
+          "लाल सागर",
+          "कोरल सागर",
+          "कैरेबियन सागर",
+          "आज़ोव सागर"
         ],
-        "explanation": "मैक्सिको की खाड़ी के तट पर दक्षिणी संयुक्त राज्य अमेरिका, पूर्वी मैक्सिको और क्यूबा हैं। यह युकातान जलमार्ग से कैरेबियन सागर से जुड़ती है।"
+        "explanation": "यह काला सागर के उत्तर में है। इसकी अधिकतम गहराई केवल लगभग 14 मीटर है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਮੈਕਸੀਕੋ ਦੀ ਖਾੜੀ ਨਾਲ ਲੱਗਦੇ ਹਨ?",
+        "stem": "ਆਮ ਤੌਰ ’ਤੇ ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਘੱਟ ਡੂੰਘਾ ਸਾਗਰ ਕਿਸ ਨੂੰ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
         "options": [
-          "ਬ੍ਰਾਜ਼ੀਲ, ਉਰੂਗਵੇ ਅਤੇ ਅਰਜਨਟੀਨਾ",
-          "ਸਪੇਨ, ਮੋਰੱਕੋ ਅਤੇ ਅਲਜੀਰੀਆ",
-          "ਭਾਰਤ, ਪਾਕਿਸਤਾਨ ਅਤੇ ਇਰਾਨ",
-          "ਸੰਯੁਕਤ ਰਾਜ, ਮੈਕਸੀਕੋ ਅਤੇ ਕਿਊਬਾ"
+          "ਲਾਲ ਸਾਗਰ",
+          "ਕੋਰਲ ਸਾਗਰ",
+          "ਕੈਰੇਬੀਅਨ ਸਾਗਰ",
+          "ਅਜ਼ੋਵ ਸਾਗਰ"
         ],
-        "explanation": "ਮੈਕਸੀਕੋ ਦੀ ਖਾੜੀ ਨਾਲ ਦੱਖਣੀ ਸੰਯੁਕਤ ਰਾਜ, ਪੂਰਬੀ ਮੈਕਸੀਕੋ ਅਤੇ ਕਿਊਬਾ ਲੱਗਦੇ ਹਨ। ਇਹ ਯੂਕਾਤਾਨ ਜਲ-ਰਾਹ ਰਾਹੀਂ ਕੈਰੀਬੀਅਨ ਸਾਗਰ ਨਾਲ ਜੁੜਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਕਾਲਾ ਸਾਗਰ ਦੇ ਉੱਤਰ ਵਿੱਚ ਹੈ। ਇਸ ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਡੂੰਘਾਈ ਸਿਰਫ਼ ਲਗਭਗ 14 ਮੀਟਰ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q012",
     "cpId": "WGE-001-CP017",
-    "objective": "hudson-bay-canada",
+    "objective": "english-channel",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-017A",
@@ -489,41 +489,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Hudson Bay is located mainly within which country?",
+        "stem": "The English Channel lies between:",
         "options": [
-          "United States",
-          "Canada",
-          "Russia",
-          "Denmark"
+          "Spain and Portugal",
+          "United Kingdom and France",
+          "Norway and Denmark",
+          "Italy and Greece"
         ],
-        "explanation": "Hudson Bay is a large inland sea in north-eastern Canada. It opens northward toward the Arctic Ocean."
+        "explanation": "A rail tunnel under the sea also joins the two countries."
       },
       "hi": {
-        "stem": "हडसन की खाड़ी मुख्यतः किस देश में स्थित है?",
+        "stem": "इंग्लिश चैनल किनके बीच है?",
         "options": [
-          "संयुक्त राज्य अमेरिका",
-          "कनाडा",
-          "रूस",
-          "डेनमार्क"
+          "स्पेन और पुर्तगाल",
+          "यूनाइटेड किंगडम और फ्रांस",
+          "नॉर्वे और डेनमार्क",
+          "इटली और यूनान"
         ],
-        "explanation": "हडसन की खाड़ी उत्तर-पूर्वी कनाडा में स्थित एक विशाल अंतर्देशीय सागर है। इसका उत्तरी भाग आर्कटिक महासागर की ओर खुलता है।"
+        "explanation": "समुद्र के नीचे बनी रेल सुरंग भी दोनों देशों को जोड़ती है।"
       },
       "pa": {
-        "stem": "ਹਡਸਨ ਦੀ ਖਾੜੀ ਮੁੱਖ ਤੌਰ ਤੇ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਸਥਿਤ ਹੈ?",
+        "stem": "ਇੰਗਲਿਸ਼ ਚੈਨਲ ਕਿਨ੍ਹਾਂ ਵਿਚਕਾਰ ਹੈ?",
         "options": [
-          "ਸੰਯੁਕਤ ਰਾਜ",
-          "ਕੈਨੇਡਾ",
-          "ਰੂਸ",
-          "ਡੈਨਮਾਰਕ"
+          "ਸਪੇਨ ਅਤੇ ਪੁਰਤਗਾਲ",
+          "ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ ਅਤੇ ਫ਼ਰਾਂਸ",
+          "ਨਾਰਵੇ ਅਤੇ ਡੈਨਮਾਰਕ",
+          "ਇਟਲੀ ਅਤੇ ਯੂਨਾਨ"
         ],
-        "explanation": "ਹਡਸਨ ਦੀ ਖਾੜੀ ਉੱਤਰ-ਪੂਰਬੀ ਕੈਨੇਡਾ ਵਿੱਚ ਸਥਿਤ ਇੱਕ ਵਿਸ਼ਾਲ ਅੰਦਰੂਨੀ ਸਾਗਰ ਹੈ। ਇਸ ਦਾ ਉੱਤਰੀ ਪਾਸਾ ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ ਵੱਲ ਖੁੱਲ੍ਹਦਾ ਹੈ।"
+        "explanation": "ਸਮੁੰਦਰ ਹੇਠਾਂ ਬਣੀ ਰੇਲ ਸੁਰੰਗ ਵੀ ਦੋਵਾਂ ਦੇਸ਼ਾਂ ਨੂੰ ਜੋੜਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q013",
     "cpId": "WGE-001-CP017",
-    "objective": "bosporus-sea-sequence",
+    "objective": "black-sea-route",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-017A",
@@ -533,41 +533,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which sequence correctly traces the water route from the Black Sea toward the Aegean Sea?",
+        "stem": "Which is the correct route of a ship going from the Black Sea to the Aegean Sea?",
         "options": [
-          "Bosporus — Sea of Marmara — Dardanelles",
-          "Dardanelles — Bosporus — Sea of Marmara",
-          "Strait of Gibraltar — Aegean Sea — Bosporus",
-          "Bosphorus — Gulf of Aqaba — Dardanelles"
+          "Bosporus → Sea of Marmara → Dardanelles",
+          "Dardanelles → Sea of Marmara → Bosporus",
+          "Sea of Marmara → Bosporus → Dardanelles",
+          "Bosporus → Dardanelles → Sea of Marmara"
         ],
-        "explanation": "The Bosporus leads from the Black Sea to the Sea of Marmara; the Dardanelles then connects the Sea of Marmara toward the Aegean Sea."
+        "explanation": "The whole route passes through Türkiye."
       },
       "hi": {
-        "stem": "काला सागर से एजियन सागर की ओर जलमार्ग का सही क्रम कौन-सा है?",
+        "stem": "काला सागर से एजियन सागर जाने वाले जहाज़ का सही मार्ग कौन-सा है?",
         "options": [
-          "बॉस्फोरस — मरमरा सागर — डार्डानेल्स",
-          "डार्डानेल्स — बॉस्फोरस — मरमरा सागर",
-          "जिब्राल्टर जलडमरूमध्य — एजियन सागर — बॉस्फोरस",
-          "बॉस्फोरस — अकाबा की खाड़ी — डार्डानेल्स"
+          "बॉस्फोरस → मरमरा सागर → डार्डानेल्स",
+          "डार्डानेल्स → मरमरा सागर → बॉस्फोरस",
+          "मरमरा सागर → बॉस्फोरस → डार्डानेल्स",
+          "बॉस्फोरस → डार्डानेल्स → मरमरा सागर"
         ],
-        "explanation": "बॉस्फोरस काला सागर को मरमरा सागर से जोड़ता है। इसके बाद डार्डानेल्स मरमरा सागर को एजियन सागर की ओर जोड़ता है।"
+        "explanation": "यह पूरा मार्ग तुर्किये से होकर जाता है।"
       },
       "pa": {
-        "stem": "ਕਾਲੇ ਸਾਗਰ ਤੋਂ ਏਜੀਅਨ ਸਾਗਰ ਵੱਲ ਪਾਣੀ ਦੇ ਰਸਤੇ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਕਾਲਾ ਸਾਗਰ ਤੋਂ ਏਜੀਅਨ ਸਾਗਰ ਜਾਣ ਵਾਲੇ ਜਹਾਜ਼ ਦਾ ਸਹੀ ਰਾਹ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਬੋਸਫੋਰਸ — ਮਾਰਮਾਰਾ ਸਾਗਰ — ਡਾਰਡਾਨੇਲਜ਼",
-          "ਡਾਰਡਾਨੇਲਜ਼ — ਬੋਸਫੋਰਸ — ਮਾਰਮਾਰਾ ਸਾਗਰ",
-          "ਜਿਬਰਾਲਟਰ ਜਲਡਮਰੂ — ਏਜੀਅਨ ਸਾਗਰ — ਬੋਸਫੋਰਸ",
-          "ਬੋਸਫੋਰਸ — ਅਕਾਬਾ ਦੀ ਖਾੜੀ — ਡਾਰਡਾਨੇਲਜ਼"
+          "ਬੋਸਫੋਰਸ → ਮਾਰਮਾਰਾ ਸਾਗਰ → ਡਾਰਡਾਨੇਲਜ਼",
+          "ਡਾਰਡਾਨੇਲਜ਼ → ਮਾਰਮਾਰਾ ਸਾਗਰ → ਬੋਸਫੋਰਸ",
+          "ਮਾਰਮਾਰਾ ਸਾਗਰ → ਬੋਸਫੋਰਸ → ਡਾਰਡਾਨੇਲਜ਼",
+          "ਬੋਸਫੋਰਸ → ਡਾਰਡਾਨੇਲਜ਼ → ਮਾਰਮਾਰਾ ਸਾਗਰ"
         ],
-        "explanation": "ਬੋਸਫੋਰਸ ਕਾਲੇ ਸਾਗਰ ਨੂੰ ਮਾਰਮਾਰਾ ਸਾਗਰ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਇਸ ਤੋਂ ਅੱਗੇ ਡਾਰਡਾਨੇਲਜ਼ ਮਾਰਮਾਰਾ ਸਾਗਰ ਨੂੰ ਏਜੀਅਨ ਸਾਗਰ ਵੱਲ ਜੋੜਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਸਾਰਾ ਰਾਹ ਤੁਰਕੀ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q014",
     "cpId": "WGE-001-CP017",
-    "objective": "dardanelles-location",
+    "objective": "istanbul-strait",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-017A",
@@ -577,41 +577,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "The Dardanelles connects the Sea of Marmara with which sea?",
+        "stem": "The city of Istanbul lies on both sides of which strait?",
         "options": [
-          "Black Sea",
-          "Adriatic Sea",
-          "Aegean Sea",
-          "Caspian Sea"
+          "Dardanelles",
+          "Dover Strait",
+          "Bosporus",
+          "Bering Strait"
         ],
-        "explanation": "The Dardanelles forms the south-western passage from the Sea of Marmara to the Aegean Sea. The Bosporus is the passage between the Black Sea and the Sea of Marmara."
+        "explanation": "One side of the city is in Europe and the other is in Asia."
       },
       "hi": {
-        "stem": "डार्डानेल्स मरमरा सागर को किस सागर से जोड़ता है?",
+        "stem": "इस्तांबुल शहर किस जलडमरूमध्य के दोनों ओर बसा है?",
         "options": [
-          "काला सागर",
-          "एड्रियाटिक सागर",
-          "एजियन सागर",
-          "कैस्पियन सागर"
+          "डार्डानेल्स",
+          "डोवर जलडमरूमध्य",
+          "बॉस्फोरस",
+          "बेरिंग जलडमरूमध्य"
         ],
-        "explanation": "डार्डानेल्स मरमरा सागर से एजियन सागर की ओर दक्षिण-पश्चिमी मार्ग बनाता है। बॉस्फोरस काला सागर और मरमरा सागर के बीच का मार्ग है।"
+        "explanation": "शहर का एक भाग यूरोप में और दूसरा एशिया में है।"
       },
       "pa": {
-        "stem": "ਡਾਰਡਾਨੇਲਜ਼ ਮਾਰਮਾਰਾ ਸਾਗਰ ਨੂੰ ਕਿਹੜੇ ਸਾਗਰ ਨਾਲ ਜੋੜਦਾ ਹੈ?",
+        "stem": "ਇਸਤਾਂਬੁਲ ਸ਼ਹਿਰ ਕਿਹੜੇ ਜਲਡਮਰੂ ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਵਸਿਆ ਹੈ?",
         "options": [
-          "ਕਾਲਾ ਸਾਗਰ",
-          "ਐਡਰੀਐਟਿਕ ਸਾਗਰ",
-          "ਏਜੀਅਨ ਸਾਗਰ",
-          "ਕੈਸਪੀਅਨ ਸਾਗਰ"
+          "ਡਾਰਡਾਨੇਲਜ਼",
+          "ਡੋਵਰ ਜਲਡਮਰੂ",
+          "ਬੋਸਫੋਰਸ",
+          "ਬੇਰਿੰਗ ਜਲਡਮਰੂ"
         ],
-        "explanation": "ਡਾਰਡਾਨੇਲਜ਼ ਮਾਰਮਾਰਾ ਸਾਗਰ ਤੋਂ ਏਜੀਅਨ ਸਾਗਰ ਵੱਲ ਦੱਖਣ-ਪੱਛਮੀ ਰਸਤਾ ਹੈ। ਬੋਸਫੋਰਸ ਕਾਲੇ ਸਾਗਰ ਅਤੇ ਮਾਰਮਾਰਾ ਸਾਗਰ ਵਿਚਕਾਰ ਰਸਤਾ ਹੈ।"
+        "explanation": "ਸ਼ਹਿਰ ਦਾ ਇੱਕ ਪਾਸਾ ਯੂਰਪ ਵਿੱਚ ਅਤੇ ਦੂਜਾ ਏਸ਼ੀਆ ਵਿੱਚ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q015",
     "cpId": "WGE-001-CP017",
-    "objective": "bass-strait-separation",
+    "objective": "davis-strait",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-021B",
@@ -620,34 +620,34 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Bass Strait separates mainland Australia from which island?",
+        "stem": "The Davis Strait separates Greenland from which country?",
         "options": [
-          "New Guinea",
-          "Tasmania",
-          "New Zealand",
-          "Timor"
+          "Iceland",
+          "Canada",
+          "Norway",
+          "Russia"
         ],
-        "explanation": "Bass Strait lies between mainland Australia and Tasmania. It is a major sea passage south of the Australian mainland."
+        "explanation": "It joins Baffin Bay with the Labrador Sea."
       },
       "hi": {
-        "stem": "बास जलडमरूमध्य ऑस्ट्रेलिया की मुख्य भूमि को किस द्वीप से अलग करता है?",
+        "stem": "डेविस जलडमरूमध्य ग्रीनलैंड को किस देश से अलग करता है?",
         "options": [
-          "न्यू गिनी",
-          "तस्मानिया",
-          "न्यूज़ीलैंड",
-          "तिमोर"
+          "आइसलैंड",
+          "कनाडा",
+          "नॉर्वे",
+          "रूस"
         ],
-        "explanation": "बास जलडमरूमध्य ऑस्ट्रेलिया की मुख्य भूमि और तस्मानिया के बीच स्थित है। यह ऑस्ट्रेलियाई मुख्य भूमि के दक्षिण में एक महत्वपूर्ण समुद्री मार्ग है।"
+        "explanation": "यह बैफ़िन की खाड़ी को लैब्राडोर सागर से जोड़ता है।"
       },
       "pa": {
-        "stem": "ਬਾਸ ਜਲਡਮਰੂ ਆਸਟ੍ਰੇਲੀਆ ਦੀ ਮੁੱਖ ਧਰਤੀ ਨੂੰ ਕਿਹੜੇ ਟਾਪੂ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ?",
+        "stem": "ਡੇਵਿਸ ਜਲਡਮਰੂ ਗ੍ਰੀਨਲੈਂਡ ਨੂੰ ਕਿਹੜੇ ਦੇਸ਼ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ?",
         "options": [
-          "ਨਿਊ ਗਿਨੀ",
-          "ਤਸਮਾਨੀਆ",
-          "ਨਿਊਜ਼ੀਲੈਂਡ",
-          "ਤਿਮੋਰ"
+          "ਆਈਸਲੈਂਡ",
+          "ਕੈਨੇਡਾ",
+          "ਨਾਰਵੇ",
+          "ਰੂਸ"
         ],
-        "explanation": "ਬਾਸ ਜਲਡਮਰੂ ਆਸਟ੍ਰੇਲੀਆ ਦੀ ਮੁੱਖ ਧਰਤੀ ਅਤੇ ਤਸਮਾਨੀਆ ਵਿਚਕਾਰ ਸਥਿਤ ਹੈ। ਇਹ ਆਸਟ੍ਰੇਲੀਆਈ ਮੁੱਖ ਧਰਤੀ ਦੇ ਦੱਖਣ ਵੱਲ ਇੱਕ ਮਹੱਤਵਪੂਰਨ ਸਮੁੰਦਰੀ ਰਾਹ ਹੈ।"
+        "explanation": "ਇਹ ਬੈਫਿਨ ਦੀ ਖਾੜੀ ਨੂੰ ਲੈਬਰਾਡੋਰ ਸਾਗਰ ਨਾਲ ਜੋੜਦਾ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -655,7 +655,7 @@
   {
     "id": "WGE-001-CP017-Q016",
     "cpId": "WGE-001-CP017",
-    "objective": "mozambique-channel-location",
+    "objective": "gate-of-tears",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-017A",
@@ -664,41 +664,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "The Mozambique Channel separates Madagascar from which mainland?",
+        "stem": "Which strait's name means 'Gate of Tears' in Arabic?",
         "options": [
-          "South America",
-          "Arabian Peninsula",
-          "Western Australia",
-          "Africa"
+          "Gibraltar",
+          "Hormuz",
+          "Malacca",
+          "Bab el-Mandeb"
         ],
-        "explanation": "The Mozambique Channel lies between Madagascar and the south-eastern African mainland, mainly along Mozambique."
+        "explanation": "It got this name because sailing through it was dangerous."
       },
       "hi": {
-        "stem": "मोज़ाम्बिक जलमार्ग मेडागास्कर को किस मुख्य भूभाग से अलग करता है?",
+        "stem": "किस जलडमरूमध्य के अरबी नाम का अर्थ 'आँसुओं का द्वार' है?",
         "options": [
-          "दक्षिण अमेरिका",
-          "अरब प्रायद्वीप",
-          "पश्चिमी ऑस्ट्रेलिया",
-          "अफ्रीका"
+          "जिब्राल्टर",
+          "होर्मुज़",
+          "मलक्का",
+          "बाब-अल-मंदेब"
         ],
-        "explanation": "मोज़ाम्बिक जलमार्ग मेडागास्कर और दक्षिण-पूर्वी अफ्रीका के मुख्य भूभाग, विशेषकर मोज़ाम्बिक, के बीच स्थित है।"
+        "explanation": "यहाँ से जहाज़ ले जाना खतरनाक था, इसलिए इसे यह नाम मिला।"
       },
       "pa": {
-        "stem": "ਮੋਜ਼ਾਮਬੀਕ ਜਲ-ਰਾਹ ਮੈਡਾਗਾਸਕਰ ਨੂੰ ਕਿਹੜੀ ਮੁੱਖ ਧਰਤੀ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਜਲਡਮਰੂ ਦੇ ਅਰਬੀ ਨਾਂ ਦਾ ਅਰਥ 'ਹੰਝੂਆਂ ਦਾ ਦਰਵਾਜ਼ਾ' ਹੈ?",
         "options": [
-          "ਦੱਖਣੀ ਅਮਰੀਕਾ",
-          "ਅਰਬ ਪ੍ਰਾਇਦੀਪ",
-          "ਪੱਛਮੀ ਆਸਟ੍ਰੇਲੀਆ",
-          "ਅਫ਼ਰੀਕਾ"
+          "ਜਿਬਰਾਲਟਰ",
+          "ਹੋਰਮੁਜ਼",
+          "ਮਲੱਕਾ",
+          "ਬਾਬ-ਅਲ-ਮੰਦੇਬ"
         ],
-        "explanation": "ਮੋਜ਼ਾਮਬੀਕ ਜਲ-ਰਾਹ ਮੈਡਾਗਾਸਕਰ ਅਤੇ ਦੱਖਣ-ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਦੀ ਮੁੱਖ ਧਰਤੀ, ਖ਼ਾਸ ਕਰਕੇ ਮੋਜ਼ਾਮਬੀਕ, ਵਿਚਕਾਰ ਹੈ।"
+        "explanation": "ਇੱਥੋਂ ਜਹਾਜ਼ ਲੰਘਾਉਣਾ ਖ਼ਤਰਨਾਕ ਸੀ, ਇਸ ਲਈ ਇਸ ਨੂੰ ਇਹ ਨਾਂ ਮਿਲਿਆ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q017",
     "cpId": "WGE-001-CP017",
-    "objective": "dover-strait-waterbodies",
+    "objective": "passage-statements",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-017A",
@@ -708,41 +708,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which strait connects the English Channel with the North Sea?",
+        "stem": "Consider the following statements:\nI. The Mozambique Channel lies between Africa and Madagascar.\nII. The Bass Strait lies between India and Sri Lanka.\nWhich of the above statements is/are correct?",
         "options": [
-          "Dover Strait",
-          "Davis Strait",
-          "Torres Strait",
-          "Cook Strait"
+          "Only I",
+          "Only II",
+          "Both I and II",
+          "Neither I nor II"
         ],
-        "explanation": "The Strait of Dover is the narrowest part of the English Channel and opens into the North Sea. It lies between south-eastern England and northern France."
+        "explanation": "Statement II is wrong. The Bass Strait lies between Australia and Tasmania."
       },
       "hi": {
-        "stem": "अंग्रेज़ी चैनल को उत्तरी सागर से कौन-सा जलडमरूमध्य जोड़ता है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. मोज़ाम्बिक चैनल अफ्रीका और मेडागास्कर के बीच है।\nII. बास जलडमरूमध्य भारत और श्रीलंका के बीच है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
         "options": [
-          "डोवर जलडमरूमध्य",
-          "डेविस जलडमरूमध्य",
-          "टोरेस जलडमरूमध्य",
-          "कुक जलडमरूमध्य"
+          "केवल I",
+          "केवल II",
+          "I और II दोनों",
+          "न I, न II"
         ],
-        "explanation": "डोवर जलडमरूमध्य अंग्रेज़ी चैनल का सबसे संकरा भाग है और उत्तरी सागर में खुलता है। यह दक्षिण-पूर्वी इंग्लैंड और उत्तरी फ़्रांस के बीच है।"
+        "explanation": "कथन II गलत है। बास जलडमरूमध्य ऑस्ट्रेलिया और तस्मानिया के बीच है।"
       },
       "pa": {
-        "stem": "ਇੰਗਲਿਸ਼ ਚੈਨਲ ਨੂੰ ਉੱਤਰੀ ਸਾਗਰ ਨਾਲ ਕਿਹੜਾ ਜਲਡਮਰੂ ਜੋੜਦਾ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਮੋਜ਼ਾਮਬੀਕ ਚੈਨਲ ਅਫ਼ਰੀਕਾ ਅਤੇ ਮੈਡਾਗਾਸਕਰ ਵਿਚਕਾਰ ਹੈ।\nII. ਬਾਸ ਜਲਡਮਰੂ ਭਾਰਤ ਅਤੇ ਸ੍ਰੀਲੰਕਾ ਵਿਚਕਾਰ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
         "options": [
-          "ਡੋਵਰ ਜਲਡਮਰੂ",
-          "ਡੇਵਿਸ ਜਲਡਮਰੂ",
-          "ਟੋਰੇਸ ਜਲਡਮਰੂ",
-          "ਕੁੱਕ ਜਲਡਮਰੂ"
+          "ਸਿਰਫ਼ I",
+          "ਸਿਰਫ਼ II",
+          "I ਅਤੇ II ਦੋਵੇਂ",
+          "ਨਾ I, ਨਾ II"
         ],
-        "explanation": "ਡੋਵਰ ਜਲਡਮਰੂ ਇੰਗਲਿਸ਼ ਚੈਨਲ ਦਾ ਸਭ ਤੋਂ ਤੰਗ ਹਿੱਸਾ ਹੈ ਅਤੇ ਉੱਤਰੀ ਸਾਗਰ ਵਿੱਚ ਖੁੱਲ੍ਹਦਾ ਹੈ। ਇਹ ਦੱਖਣ-ਪੂਰਬੀ ਇੰਗਲੈਂਡ ਅਤੇ ਉੱਤਰੀ ਫ਼ਰਾਂਸ ਵਿਚਕਾਰ ਹੈ।"
+        "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਬਾਸ ਜਲਡਮਰੂ ਆਸਟਰੇਲੀਆ ਅਤੇ ਤਸਮਾਨੀਆ ਵਿਚਕਾਰ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP017-Q018",
     "cpId": "WGE-001-CP017",
-    "objective": "strait-channel-canal-difference",
+    "objective": "suez-no-locks-reason",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-017B",
@@ -751,34 +751,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which feature is an artificial ship passage cut across an isthmus?",
+        "stem": "Assertion (A): The Suez Canal does not need locks.\nReason (R): The Mediterranean Sea and the Red Sea are at nearly the same level.",
         "options": [
-          "Gulf",
-          "Strait",
-          "Canal",
-          "Bay"
+          "Both A and R are true, but R does not explain A",
+          "A is true, but R is false",
+          "Both A and R are true, and R explains A",
+          "A is false, but R is true"
         ],
-        "explanation": "A canal is a human-made waterway. The Panama Canal cuts across the Isthmus of Panama; a strait is a natural narrow water passage."
+        "explanation": "The Panama Canal needs locks because ships must cross high land."
       },
       "hi": {
-        "stem": "भू-संधि को काटकर बनाया गया कृत्रिम जहाज़ी जलमार्ग कौन-सा है?",
+        "stem": "अभिकथन (A): स्वेज़ नहर में जलपाश (लॉक) की आवश्यकता नहीं है।\nकारण (R): भूमध्य सागर और लाल सागर का जल स्तर लगभग समान है।",
         "options": [
-          "खाड़ी",
-          "जलडमरूमध्य",
-          "नहर",
-          "उपसागर"
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A सही है, पर R ग़लत है",
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+          "A ग़लत है, पर R सही है"
         ],
-        "explanation": "नहर मानव-निर्मित जलमार्ग है। पनामा नहर पनामा भू-संधि को पार करती है; जलडमरूमध्य प्राकृतिक संकरा जलमार्ग होता है।"
+        "explanation": "पनामा नहर में जलपाश चाहिए क्योंकि जहाज़ों को ऊँची भूमि पार करनी होती है।"
       },
       "pa": {
-        "stem": "ਭੂ-ਸੰਧੀ ਨੂੰ ਕੱਟ ਕੇ ਬਣਾਇਆ ਕ੍ਰਿਤ੍ਰਿਮ ਜਹਾਜ਼ੀ ਜਲ-ਰਸਤਾ ਕਿਹੜਾ ਹੁੰਦਾ ਹੈ?",
+        "stem": "ਕਥਨ (A): ਸੁਏਜ਼ ਨਹਿਰ ਵਿੱਚ ਪਾਣੀ ਦੇ ਫਾਟਕਾਂ (ਲਾਕ) ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ।\nਕਾਰਨ (R): ਭੂ-ਮੱਧ ਸਾਗਰ ਅਤੇ ਲਾਲ ਸਾਗਰ ਦੇ ਪਾਣੀ ਦਾ ਪੱਧਰ ਲਗਭਗ ਬਰਾਬਰ ਹੈ।",
         "options": [
-          "ਖਾੜੀ",
-          "ਜਲਡਮਰੂ",
-          "ਨਹਿਰ",
-          "ਖਾੜਾ"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
         ],
-        "explanation": "ਨਹਿਰ ਮਨੁੱਖ ਵੱਲੋਂ ਬਣਾਇਆ ਜਲ-ਰਸਤਾ ਹੈ। ਪਨਾਮਾ ਨਹਿਰ ਪਨਾਮਾ ਦੀ ਭੂ-ਸੰਧੀ ਪਾਰ ਕਰਦੀ ਹੈ; ਜਲਡਮਰੂ ਕੁਦਰਤੀ ਤੰਗ ਜਲ-ਰਸਤਾ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਪਨਾਮਾ ਨਹਿਰ ਵਿੱਚ ਫਾਟਕ ਚਾਹੀਦੇ ਹਨ ਕਿਉਂਕਿ ਜਹਾਜ਼ਾਂ ਨੂੰ ਉੱਚੀ ਜ਼ਮੀਨ ਪਾਰ ਕਰਨੀ ਪੈਂਦੀ ਹੈ।"
       }
     }
   }

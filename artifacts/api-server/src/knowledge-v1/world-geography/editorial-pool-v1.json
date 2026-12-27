@@ -6460,5 +6460,3179 @@
   "sourceIds": [
    "BGS-FIVE-DEEPS"
   ]
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-AMAZON-ATLANTIC": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which river flows through the largest rainforest in the world?",
+    "options": [
+     "Congo",
+     "Orinoco",
+     "Amazon",
+     "Mekong"
+    ],
+    "explanation": "It rises in the Andes and falls into the Atlantic Ocean."
+   },
+   "hi": {
+    "stem": "विश्व के सबसे बड़े वर्षावन से होकर कौन-सी नदी बहती है?",
+    "options": [
+     "कांगो",
+     "ओरिनोको",
+     "अमेज़न",
+     "मेकांग"
+    ],
+    "explanation": "यह एंडीज़ से निकलकर अटलांटिक महासागर में गिरती है।"
+   },
+   "pa": {
+    "stem": "ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਵੱਡੇ ਬਰਸਾਤੀ ਜੰਗਲ ਵਿੱਚੋਂ ਕਿਹੜਾ ਦਰਿਆ ਵਗਦਾ ਹੈ?",
+    "options": [
+     "ਕਾਂਗੋ",
+     "ਓਰੀਨੋਕੋ",
+     "ਐਮਾਜ਼ਨ",
+     "ਮੇਕਾਂਗ"
+    ],
+    "explanation": "ਇਹ ਐਂਡੀਜ਼ ਵਿੱਚੋਂ ਨਿਕਲ ਕੇ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-NILE-MEDITERRANEAN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which country is called the 'Gift of the Nile'?",
+    "options": [
+     "Sudan",
+     "Egypt",
+     "Ethiopia",
+     "Uganda"
+    ],
+    "explanation": "The Greek historian Herodotus is linked with this description."
+   },
+   "hi": {
+    "stem": "किस देश को 'नील नदी का उपहार' कहा जाता है?",
+    "options": [
+     "सूडान",
+     "मिस्र",
+     "इथियोपिया",
+     "युगांडा"
+    ],
+    "explanation": "यह वर्णन यूनानी इतिहासकार हेरोडोटस से जुड़ा है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਨੂੰ 'ਨੀਲ ਦਰਿਆ ਦੀ ਦੇਣ' ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਸੂਡਾਨ",
+     "ਮਿਸਰ",
+     "ਇਥੋਪੀਆ",
+     "ਯੂਗਾਂਡਾ"
+    ],
+    "explanation": "ਇਹ ਗੱਲ ਯੂਨਾਨੀ ਇਤਿਹਾਸਕਾਰ ਹੈਰੋਡੋਟਸ ਨਾਲ ਜੁੜੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-NIGER-GUINEA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which river of West Africa falls into the Gulf of Guinea through a large delta?",
+    "options": [
+     "Zambezi",
+     "Orange",
+     "Niger",
+     "Nile"
+    ],
+    "explanation": "Its delta lies in Nigeria and is rich in oil."
+   },
+   "hi": {
+    "stem": "पश्चिमी अफ्रीका की कौन-सी नदी बड़ा डेल्टा बनाकर गिनी की खाड़ी में गिरती है?",
+    "options": [
+     "ज़ाम्बेज़ी",
+     "ऑरेंज",
+     "नाइजर",
+     "नील"
+    ],
+    "explanation": "इसका डेल्टा नाइजीरिया में है और वहाँ बहुत तेल मिलता है।"
+   },
+   "pa": {
+    "stem": "ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਦਾ ਕਿਹੜਾ ਦਰਿਆ ਵੱਡਾ ਡੈਲਟਾ ਬਣਾ ਕੇ ਗਿਨੀ ਦੀ ਖਾੜੀ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ?",
+    "options": [
+     "ਜ਼ਾਮਬੇਜ਼ੀ",
+     "ਔਰੇਂਜ",
+     "ਨਾਈਜਰ",
+     "ਨੀਲ"
+    ],
+    "explanation": "ਇਸ ਦਾ ਡੈਲਟਾ ਨਾਈਜੀਰੀਆ ਵਿੱਚ ਹੈ ਅਤੇ ਉੱਥੇ ਬਹੁਤ ਤੇਲ ਮਿਲਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-ZAMBEZI-INDIAN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which African river forms the border between Zambia and Zimbabwe?",
+    "options": [
+     "Congo",
+     "Zambezi",
+     "Limpopo",
+     "Nile"
+    ],
+    "explanation": "The Victoria Falls and the Kariba Dam are on this river."
+   },
+   "hi": {
+    "stem": "अफ्रीका की कौन-सी नदी ज़ाम्बिया और ज़िम्बाब्वे की सीमा बनाती है?",
+    "options": [
+     "कांगो",
+     "ज़ाम्बेज़ी",
+     "लिम्पोपो",
+     "नील"
+    ],
+    "explanation": "विक्टोरिया जलप्रपात और करीबा बाँध इसी नदी पर हैं।"
+   },
+   "pa": {
+    "stem": "ਅਫ਼ਰੀਕਾ ਦਾ ਕਿਹੜਾ ਦਰਿਆ ਜ਼ੈਂਬੀਆ ਅਤੇ ਜ਼ਿੰਬਾਬਵੇ ਦੀ ਸਰਹੱਦ ਬਣਾਉਂਦਾ ਹੈ?",
+    "options": [
+     "ਕਾਂਗੋ",
+     "ਜ਼ਾਮਬੇਜ਼ੀ",
+     "ਲਿਮਪੋਪੋ",
+     "ਨੀਲ"
+    ],
+    "explanation": "ਵਿਕਟੋਰੀਆ ਝਰਨਾ ਅਤੇ ਕਰੀਬਾ ਡੈਮ ਇਸੇ ਦਰਿਆ ਉੱਤੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-VOLGA-CASPIAN": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Volgograd, earlier called Stalingrad, stands on the bank of which river?",
+    "options": [
+     "Volga",
+     "Danube",
+     "Don",
+     "Dnieper"
+    ],
+    "explanation": "The Volga is the longest river in Europe."
+   },
+   "hi": {
+    "stem": "पहले स्टालिनग्राद कहलाने वाला वोल्गोग्राद किस नदी के किनारे है?",
+    "options": [
+     "वोल्गा",
+     "डेन्यूब",
+     "डॉन",
+     "नीपर"
+    ],
+    "explanation": "वोल्गा यूरोप की सबसे लंबी नदी है।"
+   },
+   "pa": {
+    "stem": "ਪਹਿਲਾਂ ਸਟਾਲਿਨਗਰਾਦ ਅਖਵਾਉਂਦਾ ਵੋਲਗੋਗਰਾਦ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹੈ?",
+    "options": [
+     "ਵੋਲਗਾ",
+     "ਡੈਨਿਊਬ",
+     "ਡੌਨ",
+     "ਨੀਪਰ"
+    ],
+    "explanation": "ਵੋਲਗਾ ਯੂਰਪ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਰਿਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-DANUBE-BLACK-SEA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Mississippi\nB. Rhine\nC. Yangtze\nD. Danube\n1. North Sea\n2. Black Sea\n3. Gulf of Mexico\n4. East China Sea",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "Mississippi — Gulf of Mexico; Rhine — North Sea; Yangtze — East China Sea; Danube — Black Sea."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. मिसिसिपी\nB. राइन\nC. यांग्त्सी\nD. डेन्यूब\n1. उत्तरी सागर\n2. काला सागर\n3. मेक्सिको की खाड़ी\n4. पूर्वी चीन सागर",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "मिसिसिपी — मेक्सिको की खाड़ी; राइन — उत्तरी सागर; यांग्त्सी — पूर्वी चीन सागर; डेन्यूब — काला सागर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮਿਸੀਸਿਪੀ\nB. ਰਾਈਨ\nC. ਯਾਂਗਤਸੀ\nD. ਡੈਨਿਊਬ\n1. ਉੱਤਰੀ ਸਾਗਰ\n2. ਕਾਲਾ ਸਾਗਰ\n3. ਮੈਕਸੀਕੋ ਦੀ ਖਾੜੀ\n4. ਪੂਰਬੀ ਚੀਨ ਸਾਗਰ",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-3, C-2, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ਮਿਸੀਸਿਪੀ — ਮੈਕਸੀਕੋ ਦੀ ਖਾੜੀ; ਰਾਈਨ — ਉੱਤਰੀ ਸਾਗਰ; ਯਾਂਗਤਸੀ — ਪੂਰਬੀ ਚੀਨ ਸਾਗਰ; ਡੈਨਿਊਬ — ਕਾਲਾ ਸਾਗਰ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-RHINE-NORTH-SEA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Rome\nB. Lahore\nC. Washington, D.C.\nD. London\n1. Thames\n2. Tiber\n3. Potomac\n4. Ravi",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "Rome — Tiber; Lahore — Ravi; Washington, D.C. — Potomac; London — Thames."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. रोम\nB. लाहौर\nC. वाशिंगटन डी.सी.\nD. लंदन\n1. टेम्स\n2. टाइबर\n3. पोटोमैक\n4. रावी",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "रोम — टाइबर; लाहौर — रावी; वाशिंगटन डी.सी. — पोटोमैक; लंदन — टेम्स।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਰੋਮ\nB. ਲਾਹੌਰ\nC. ਵਾਸ਼ਿੰਗਟਨ ਡੀ.ਸੀ.\nD. ਲੰਡਨ\n1. ਥੇਮਜ਼\n2. ਟਾਈਬਰ\n3. ਪੋਟੋਮੈਕ\n4. ਰਾਵੀ",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ਰੋਮ — ਟਾਈਬਰ; ਲਾਹੌਰ — ਰਾਵੀ; ਵਾਸ਼ਿੰਗਟਨ ਡੀ.ਸੀ. — ਪੋਟੋਮੈਕ; ਲੰਡਨ — ਥੇਮਜ਼।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-MISSISSIPPI-MEXICO": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (River and the sea into which it falls)",
+    "options": [
+     "Yangtze — East China Sea",
+     "Volga — Black Sea",
+     "Danube — Baltic Sea",
+     "Mississippi — Caspian Sea"
+    ],
+    "explanation": "The correct pairs are: Yangtze — East China Sea; Volga — Caspian Sea; Danube — Black Sea; Mississippi — Gulf of Mexico."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (नदी और वह सागर जिसमें वह गिरती है)",
+    "options": [
+     "यांग्त्सी — पूर्वी चीन सागर",
+     "वोल्गा — काला सागर",
+     "डेन्यूब — बाल्टिक सागर",
+     "मिसिसिपी — कैस्पियन सागर"
+    ],
+    "explanation": "सही युग्म: यांग्त्सी — पूर्वी चीन सागर; वोल्गा — कैस्पियन सागर; डेन्यूब — काला सागर; मिसिसिपी — मेक्सिको की खाड़ी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦਰਿਆ ਅਤੇ ਉਹ ਸਾਗਰ ਜਿਸ ਵਿੱਚ ਉਹ ਡਿੱਗਦਾ ਹੈ)",
+    "options": [
+     "ਯਾਂਗਤਸੀ — ਪੂਰਬੀ ਚੀਨ ਸਾਗਰ",
+     "ਵੋਲਗਾ — ਕਾਲਾ ਸਾਗਰ",
+     "ਡੈਨਿਊਬ — ਬਾਲਟਿਕ ਸਾਗਰ",
+     "ਮਿਸੀਸਿਪੀ — ਕੈਸਪੀਅਨ ਸਾਗਰ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਯਾਂਗਤਸੀ — ਪੂਰਬੀ ਚੀਨ ਸਾਗਰ; ਵੋਲਗਾ — ਕੈਸਪੀਅਨ ਸਾਗਰ; ਡੈਨਿਊਬ — ਕਾਲਾ ਸਾਗਰ; ਮਿਸੀਸਿਪੀ — ਮੈਕਸੀਕੋ ਦੀ ਖਾੜੀ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-MACKENZIE-BEAUFORT": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which waterway links the Great Lakes with the Atlantic Ocean?",
+    "options": [
+     "Mississippi River",
+     "Hudson Bay",
+     "Colorado River",
+     "St. Lawrence River"
+    ],
+    "explanation": "Large ships can reach the lakes through the St. Lawrence Seaway."
+   },
+   "hi": {
+    "stem": "ग्रेट लेक्स को अटलांटिक महासागर से कौन-सा जलमार्ग जोड़ता है?",
+    "options": [
+     "मिसिसिपी नदी",
+     "हडसन की खाड़ी",
+     "कोलोराडो नदी",
+     "सेंट लॉरेंस नदी"
+    ],
+    "explanation": "सेंट लॉरेंस समुद्री मार्ग से बड़े जहाज़ इन झीलों तक पहुँचते हैं।"
+   },
+   "pa": {
+    "stem": "ਗ੍ਰੇਟ ਲੇਕਸ (ਵੱਡੀਆਂ ਝੀਲਾਂ) ਨੂੰ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਨਾਲ ਕਿਹੜਾ ਜਲ-ਮਾਰਗ ਜੋੜਦਾ ਹੈ?",
+    "options": [
+     "ਮਿਸੀਸਿਪੀ ਦਰਿਆ",
+     "ਹਡਸਨ ਦੀ ਖਾੜੀ",
+     "ਕੋਲੋਰਾਡੋ ਦਰਿਆ",
+     "ਸੇਂਟ ਲਾਰੈਂਸ ਦਰਿਆ"
+    ],
+    "explanation": "ਸੇਂਟ ਲਾਰੈਂਸ ਸਮੁੰਦਰੀ ਰਾਹ ਰਾਹੀਂ ਵੱਡੇ ਜਹਾਜ਼ ਇਹਨਾਂ ਝੀਲਾਂ ਤੱਕ ਪਹੁੰਚਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-YANGTZE-EAST-CHINA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Hoover Dam\nB. Kariba Dam\nC. Itaipu Dam\nD. Tarbela Dam\n1. Indus\n2. Zambezi\n3. Colorado\n4. Paraná",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "Hoover Dam — Colorado; Kariba Dam — Zambezi; Itaipu Dam — Paraná; Tarbela Dam — Indus."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. हूवर बाँध\nB. करीबा बाँध\nC. इताइपु बाँध\nD. तरबेला बाँध\n1. सिंधु\n2. ज़ाम्बेज़ी\n3. कोलोराडो\n4. पराना",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "हूवर बाँध — कोलोराडो; करीबा बाँध — ज़ाम्बेज़ी; इताइपु बाँध — पराना; तरबेला बाँध — सिंधु।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਹੂਵਰ ਡੈਮ\nB. ਕਰੀਬਾ ਡੈਮ\nC. ਇਤਾਇਪੂ ਡੈਮ\nD. ਤਰਬੇਲਾ ਡੈਮ\n1. ਸਿੰਧ\n2. ਜ਼ਾਮਬੇਜ਼ੀ\n3. ਕੋਲੋਰਾਡੋ\n4. ਪਰਾਨਾ",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "ਹੂਵਰ ਡੈਮ — ਕੋਲੋਰਾਡੋ; ਕਰੀਬਾ ਡੈਮ — ਜ਼ਾਮਬੇਜ਼ੀ; ਇਤਾਇਪੂ ਡੈਮ — ਪਰਾਨਾ; ਤਰਬੇਲਾ ਡੈਮ — ਸਿੰਧ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-HUANG-HE-BOHAI": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Volga\nB. Yangtze\nC. Rhine\nD. Vistula\n1. East China Sea\n2. Baltic Sea\n3. North Sea\n4. Caspian Sea",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "Volga — Caspian Sea; Yangtze — East China Sea; Rhine — North Sea; Vistula — Baltic Sea."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. वोल्गा\nB. यांग्त्सी\nC. राइन\nD. विस्तुला\n1. पूर्वी चीन सागर\n2. बाल्टिक सागर\n3. उत्तरी सागर\n4. कैस्पियन सागर",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "वोल्गा — कैस्पियन सागर; यांग्त्सी — पूर्वी चीन सागर; राइन — उत्तरी सागर; विस्तुला — बाल्टिक सागर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਵੋਲਗਾ\nB. ਯਾਂਗਤਸੀ\nC. ਰਾਈਨ\nD. ਵਿਸਤੁਲਾ\n1. ਪੂਰਬੀ ਚੀਨ ਸਾਗਰ\n2. ਬਾਲਟਿਕ ਸਾਗਰ\n3. ਉੱਤਰੀ ਸਾਗਰ\n4. ਕੈਸਪੀਅਨ ਸਾਗਰ",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "ਵੋਲਗਾ — ਕੈਸਪੀਅਨ ਸਾਗਰ; ਯਾਂਗਤਸੀ — ਪੂਰਬੀ ਚੀਨ ਸਾਗਰ; ਰਾਈਨ — ਉੱਤਰੀ ਸਾਗਰ; ਵਿਸਤੁਲਾ — ਬਾਲਟਿਕ ਸਾਗਰ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-MEKONG-SOUTH-CHINA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The delta of which river is called the 'Rice Bowl of Vietnam'?",
+    "options": [
+     "Mekong",
+     "Irrawaddy",
+     "Yangtze",
+     "Tigris"
+    ],
+    "explanation": "The delta lies in the south of Vietnam."
+   },
+   "hi": {
+    "stem": "किस नदी के डेल्टा को 'वियतनाम का चावल का कटोरा' कहा जाता है?",
+    "options": [
+     "मेकांग",
+     "इरावदी",
+     "यांग्त्सी",
+     "टिगरिस"
+    ],
+    "explanation": "यह डेल्टा वियतनाम के दक्षिण में है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਡੈਲਟੇ ਨੂੰ 'ਵੀਅਤਨਾਮ ਦਾ ਚੌਲਾਂ ਦਾ ਕਟੋਰਾ' ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਮੇਕਾਂਗ",
+     "ਇਰਾਵਦੀ",
+     "ਯਾਂਗਤਸੀ",
+     "ਟਿਗਰਿਸ"
+    ],
+    "explanation": "ਇਹ ਡੈਲਟਾ ਵੀਅਤਨਾਮ ਦੇ ਦੱਖਣ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-CONGO-ATLANTIC": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (City and river)",
+    "options": [
+     "Lahore — Potomac",
+     "Paris — Nile",
+     "Budapest — Danube",
+     "New York — Ravi"
+    ],
+    "explanation": "The correct pairs are: Budapest — Danube; Lahore — Ravi; Paris — Seine; New York — Hudson."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (शहर और नदी)",
+    "options": [
+     "लाहौर — पोटोमैक",
+     "पेरिस — नील",
+     "बुडापेस्ट — डेन्यूब",
+     "न्यूयॉर्क — रावी"
+    ],
+    "explanation": "सही युग्म: बुडापेस्ट — डेन्यूब; लाहौर — रावी; पेरिस — सीन; न्यूयॉर्क — हडसन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਸ਼ਹਿਰ ਅਤੇ ਦਰਿਆ)",
+    "options": [
+     "ਲਾਹੌਰ — ਪੋਟੋਮੈਕ",
+     "ਪੈਰਿਸ — ਨੀਲ",
+     "ਬੁਡਾਪੈਸਟ — ਡੈਨਿਊਬ",
+     "ਨਿਊਯਾਰਕ — ਰਾਵੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਬੁਡਾਪੈਸਟ — ਡੈਨਿਊਬ; ਲਾਹੌਰ — ਰਾਵੀ; ਪੈਰਿਸ — ਸੀਨ; ਨਿਊਯਾਰਕ — ਹਡਸਨ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-ST-LAWRENCE-ATLANTIC": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Cairo\nB. Paris\nC. Washington, D.C.\nD. Budapest\n1. Nile\n2. Danube\n3. Potomac\n4. Seine",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-1, C-4, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "Cairo — Nile; Paris — Seine; Washington, D.C. — Potomac; Budapest — Danube."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. काहिरा\nB. पेरिस\nC. वाशिंगटन डी.सी.\nD. बुडापेस्ट\n1. नील\n2. डेन्यूब\n3. पोटोमैक\n4. सीन",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-1, C-4, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "काहिरा — नील; पेरिस — सीन; वाशिंगटन डी.सी. — पोटोमैक; बुडापेस्ट — डेन्यूब।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕਾਹਿਰਾ\nB. ਪੈਰਿਸ\nC. ਵਾਸ਼ਿੰਗਟਨ ਡੀ.ਸੀ.\nD. ਬੁਡਾਪੈਸਟ\n1. ਨੀਲ\n2. ਡੈਨਿਊਬ\n3. ਪੋਟੋਮੈਕ\n4. ਸੀਨ",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-1, C-4, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "ਕਾਹਿਰਾ — ਨੀਲ; ਪੈਰਿਸ — ਸੀਨ; ਵਾਸ਼ਿੰਗਟਨ ਡੀ.ਸੀ. — ਪੋਟੋਮੈਕ; ਬੁਡਾਪੈਸਟ — ਡੈਨਿਊਬ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-TIGRIS-EUPHRATES-PERSIAN-GULF": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Baghdad, the capital of Iraq, stands on the bank of which river?",
+    "options": [
+     "Euphrates",
+     "Jordan",
+     "Nile",
+     "Tigris"
+    ],
+    "explanation": "The Tigris and the Euphrates join to form the Shatt al-Arab."
+   },
+   "hi": {
+    "stem": "इराक की राजधानी बगदाद किस नदी के किनारे है?",
+    "options": [
+     "यूफ्रेट्स",
+     "जॉर्डन",
+     "नील",
+     "टिगरिस"
+    ],
+    "explanation": "टिगरिस और यूफ्रेट्स मिलकर शत-अल-अरब बनाती हैं।"
+   },
+   "pa": {
+    "stem": "ਇਰਾਕ ਦੀ ਰਾਜਧਾਨੀ ਬਗ਼ਦਾਦ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹੈ?",
+    "options": [
+     "ਯੂਫਰੇਟਸ",
+     "ਜਾਰਡਨ",
+     "ਨੀਲ",
+     "ਟਿਗਰਿਸ"
+    ],
+    "explanation": "ਟਿਗਰਿਸ ਅਤੇ ਯੂਫਰੇਟਸ ਮਿਲ ਕੇ ਸ਼ੱਤ-ਅਲ-ਅਰਬ ਬਣਾਉਂਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-LENA-LAPTEV": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The Ob, Yenisei and Lena rivers of Russia flow into which ocean?",
+    "options": [
+     "Pacific Ocean",
+     "Indian Ocean",
+     "Arctic Ocean",
+     "Atlantic Ocean"
+    ],
+    "explanation": "Their mouths stay frozen for many months each year."
+   },
+   "hi": {
+    "stem": "रूस की ओब, येनिसेई और लेना नदियाँ किस महासागर में गिरती हैं?",
+    "options": [
+     "प्रशांत महासागर",
+     "हिंद महासागर",
+     "आर्कटिक महासागर",
+     "अटलांटिक महासागर"
+    ],
+    "explanation": "हर वर्ष कई महीनों तक इनके मुहाने जमे रहते हैं।"
+   },
+   "pa": {
+    "stem": "ਰੂਸ ਦੇ ਓਬ, ਯੇਨੀਸੇਈ ਅਤੇ ਲੀਨਾ ਦਰਿਆ ਕਿਹੜੇ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦੇ ਹਨ?",
+    "options": [
+     "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ",
+     "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+     "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ",
+     "ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ"
+    ],
+    "explanation": "ਹਰ ਸਾਲ ਕਈ ਮਹੀਨੇ ਇਹਨਾਂ ਦੇ ਮੁਹਾਣੇ ਜੰਮੇ ਰਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-OB-KARA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Nile\nB. Volga\nC. Amazon\nD. Yangtze\n1. Europe\n2. Asia\n3. Africa\n4. South America",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "Nile — Africa; Volga — Europe; Amazon — South America; Yangtze — Asia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. नील\nB. वोल्गा\nC. अमेज़न\nD. यांग्त्सी\n1. यूरोप\n2. एशिया\n3. अफ्रीका\n4. दक्षिण अमेरिका",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "नील — अफ्रीका; वोल्गा — यूरोप; अमेज़न — दक्षिण अमेरिका; यांग्त्सी — एशिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਨੀਲ\nB. ਵੋਲਗਾ\nC. ਐਮਾਜ਼ਨ\nD. ਯਾਂਗਤਸੀ\n1. ਯੂਰਪ\n2. ਏਸ਼ੀਆ\n3. ਅਫ਼ਰੀਕਾ\n4. ਦੱਖਣੀ ਅਮਰੀਕਾ",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "ਨੀਲ — ਅਫ਼ਰੀਕਾ; ਵੋਲਗਾ — ਯੂਰਪ; ਐਮਾਜ਼ਨ — ਦੱਖਣੀ ਅਮਰੀਕਾ; ਯਾਂਗਤਸੀ — ਏਸ਼ੀਆ।"
+   }
+  },
+  "sourceIds": [
+   "USGS-LONGEST-RIVERS"
+  ]
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-YENISEI-KARA": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (River and the sea into which it falls)",
+    "options": [
+     "Volga — Baltic Sea",
+     "Rhine — North Sea",
+     "Yangtze — Indian Ocean",
+     "Nile — East China Sea"
+    ],
+    "explanation": "The correct pairs are: Rhine — North Sea; Volga — Caspian Sea; Yangtze — East China Sea; Nile — Mediterranean Sea."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (नदी और वह सागर जिसमें वह गिरती है)",
+    "options": [
+     "वोल्गा — बाल्टिक सागर",
+     "राइन — उत्तरी सागर",
+     "यांग्त्सी — हिंद महासागर",
+     "नील — पूर्वी चीन सागर"
+    ],
+    "explanation": "सही युग्म: राइन — उत्तरी सागर; वोल्गा — कैस्पियन सागर; यांग्त्सी — पूर्वी चीन सागर; नील — भूमध्य सागर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦਰਿਆ ਅਤੇ ਉਹ ਸਾਗਰ ਜਿਸ ਵਿੱਚ ਉਹ ਡਿੱਗਦਾ ਹੈ)",
+    "options": [
+     "ਵੋਲਗਾ — ਬਾਲਟਿਕ ਸਾਗਰ",
+     "ਰਾਈਨ — ਉੱਤਰੀ ਸਾਗਰ",
+     "ਯਾਂਗਤਸੀ — ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+     "ਨੀਲ — ਪੂਰਬੀ ਚੀਨ ਸਾਗਰ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਰਾਈਨ — ਉੱਤਰੀ ਸਾਗਰ; ਵੋਲਗਾ — ਕੈਸਪੀਅਨ ਸਾਗਰ; ਯਾਂਗਤਸੀ — ਪੂਰਬੀ ਚੀਨ ਸਾਗਰ; ਨੀਲ — ਭੂ-ਮੱਧ ਸਾਗਰ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-DON-AZOV": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Rome\nB. Budapest\nC. Cairo\nD. Lahore\n1. Nile\n2. Danube\n3. Tiber\n4. Ravi",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "Rome — Tiber; Budapest — Danube; Cairo — Nile; Lahore — Ravi."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. रोम\nB. बुडापेस्ट\nC. काहिरा\nD. लाहौर\n1. नील\n2. डेन्यूब\n3. टाइबर\n4. रावी",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "रोम — टाइबर; बुडापेस्ट — डेन्यूब; काहिरा — नील; लाहौर — रावी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਰੋਮ\nB. ਬੁਡਾਪੈਸਟ\nC. ਕਾਹਿਰਾ\nD. ਲਾਹੌਰ\n1. ਨੀਲ\n2. ਡੈਨਿਊਬ\n3. ਟਾਈਬਰ\n4. ਰਾਵੀ",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "ਰੋਮ — ਟਾਈਬਰ; ਬੁਡਾਪੈਸਟ — ਡੈਨਿਊਬ; ਕਾਹਿਰਾ — ਨੀਲ; ਲਾਹੌਰ — ਰਾਵੀ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-DNIEPER-BLACK-SEA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Kyiv, the capital of Ukraine, stands on the bank of which river?",
+    "options": [
+     "Dnieper",
+     "Volga",
+     "Danube",
+     "Vistula"
+    ],
+    "explanation": "The Dnieper flows into the Black Sea."
+   },
+   "hi": {
+    "stem": "यूक्रेन की राजधानी कीव किस नदी के किनारे है?",
+    "options": [
+     "नीपर",
+     "वोल्गा",
+     "डेन्यूब",
+     "विस्तुला"
+    ],
+    "explanation": "नीपर काला सागर में गिरती है।"
+   },
+   "pa": {
+    "stem": "ਯੂਕਰੇਨ ਦੀ ਰਾਜਧਾਨੀ ਕੀਵ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹੈ?",
+    "options": [
+     "ਨੀਪਰ",
+     "ਵੋਲਗਾ",
+     "ਡੈਨਿਊਬ",
+     "ਵਿਸਤੁਲਾ"
+    ],
+    "explanation": "ਨੀਪਰ ਕਾਲਾ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-PO-ADRIATIC": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which is the longest river of Italy?",
+    "options": [
+     "Tiber",
+     "Arno",
+     "Po",
+     "Seine"
+    ],
+    "explanation": "It flows through a fertile plain in northern Italy and falls into the Adriatic Sea."
+   },
+   "hi": {
+    "stem": "इटली की सबसे लंबी नदी कौन-सी है?",
+    "options": [
+     "टाइबर",
+     "आर्नो",
+     "पो",
+     "सीन"
+    ],
+    "explanation": "यह उत्तरी इटली के उपजाऊ मैदान से होकर एड्रियाटिक सागर में गिरती है।"
+   },
+   "pa": {
+    "stem": "ਇਟਲੀ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਰਿਆ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+     "ਟਾਈਬਰ",
+     "ਆਰਨੋ",
+     "ਪੋ",
+     "ਸੀਨ"
+    ],
+    "explanation": "ਇਹ ਉੱਤਰੀ ਇਟਲੀ ਦੇ ਉਪਜਾਊ ਮੈਦਾਨ ਵਿੱਚੋਂ ਵਗ ਕੇ ਐਡਰਿਆਟਿਕ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-RHONE-MEDITERRANEAN": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Dam and river)",
+    "options": [
+     "Kariba Dam — Indus",
+     "Itaipu Dam — Colorado",
+     "Aswan High Dam — Zambezi",
+     "Three Gorges Dam — Yangtze"
+    ],
+    "explanation": "The correct pairs are: Three Gorges Dam — Yangtze; Kariba Dam — Zambezi; Itaipu Dam — Paraná; Aswan High Dam — Nile."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (बाँध और नदी)",
+    "options": [
+     "करीबा बाँध — सिंधु",
+     "इताइपु बाँध — कोलोराडो",
+     "आस्वान हाई बाँध — ज़ाम्बेज़ी",
+     "थ्री गॉर्जेस बाँध — यांग्त्सी"
+    ],
+    "explanation": "सही युग्म: थ्री गॉर्जेस बाँध — यांग्त्सी; करीबा बाँध — ज़ाम्बेज़ी; इताइपु बाँध — पराना; आस्वान हाई बाँध — नील।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਡੈਮ ਅਤੇ ਦਰਿਆ)",
+    "options": [
+     "ਕਰੀਬਾ ਡੈਮ — ਸਿੰਧ",
+     "ਇਤਾਇਪੂ ਡੈਮ — ਕੋਲੋਰਾਡੋ",
+     "ਅਸਵਾਨ ਹਾਈ ਡੈਮ — ਜ਼ਾਮਬੇਜ਼ੀ",
+     "ਥ੍ਰੀ ਗੌਰਜਿਜ਼ ਡੈਮ — ਯਾਂਗਤਸੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਥ੍ਰੀ ਗੌਰਜਿਜ਼ ਡੈਮ — ਯਾਂਗਤਸੀ; ਕਰੀਬਾ ਡੈਮ — ਜ਼ਾਮਬੇਜ਼ੀ; ਇਤਾਇਪੂ ਡੈਮ — ਪਰਾਨਾ; ਅਸਵਾਨ ਹਾਈ ਡੈਮ — ਨੀਲ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-ELBE-NORTH-SEA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Volga\nB. Vistula\nC. Zambezi\nD. Yangtze\n1. Caspian Sea\n2. Indian Ocean\n3. East China Sea\n4. Baltic Sea",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "Volga — Caspian Sea; Vistula — Baltic Sea; Zambezi — Indian Ocean; Yangtze — East China Sea."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. वोल्गा\nB. विस्तुला\nC. ज़ाम्बेज़ी\nD. यांग्त्सी\n1. कैस्पियन सागर\n2. हिंद महासागर\n3. पूर्वी चीन सागर\n4. बाल्टिक सागर",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "वोल्गा — कैस्पियन सागर; विस्तुला — बाल्टिक सागर; ज़ाम्बेज़ी — हिंद महासागर; यांग्त्सी — पूर्वी चीन सागर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਵੋਲਗਾ\nB. ਵਿਸਤੁਲਾ\nC. ਜ਼ਾਮਬੇਜ਼ੀ\nD. ਯਾਂਗਤਸੀ\n1. ਕੈਸਪੀਅਨ ਸਾਗਰ\n2. ਹਿੰਦ ਮਹਾਂਸਾਗਰ\n3. ਪੂਰਬੀ ਚੀਨ ਸਾਗਰ\n4. ਬਾਲਟਿਕ ਸਾਗਰ",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "ਵੋਲਗਾ — ਕੈਸਪੀਅਨ ਸਾਗਰ; ਵਿਸਤੁਲਾ — ਬਾਲਟਿਕ ਸਾਗਰ; ਜ਼ਾਮਬੇਜ਼ੀ — ਹਿੰਦ ਮਹਾਂਸਾਗਰ; ਯਾਂਗਤਸੀ — ਪੂਰਬੀ ਚੀਨ ਸਾਗਰ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-VISTULA-BALTIC": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (City and river)",
+    "options": [
+     "Budapest — Seine",
+     "Cologne — Danube",
+     "Cairo — Nile",
+     "Paris — Potomac"
+    ],
+    "explanation": "The correct pairs are: Cairo — Nile; Budapest — Danube; Cologne — Rhine; Paris — Seine."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (शहर और नदी)",
+    "options": [
+     "बुडापेस्ट — सीन",
+     "कोलोन — डेन्यूब",
+     "काहिरा — नील",
+     "पेरिस — पोटोमैक"
+    ],
+    "explanation": "सही युग्म: काहिरा — नील; बुडापेस्ट — डेन्यूब; कोलोन — राइन; पेरिस — सीन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਸ਼ਹਿਰ ਅਤੇ ਦਰਿਆ)",
+    "options": [
+     "ਬੁਡਾਪੈਸਟ — ਸੀਨ",
+     "ਕੋਲੋਨ — ਡੈਨਿਊਬ",
+     "ਕਾਹਿਰਾ — ਨੀਲ",
+     "ਪੈਰਿਸ — ਪੋਟੋਮੈਕ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕਾਹਿਰਾ — ਨੀਲ; ਬੁਡਾਪੈਸਟ — ਡੈਨਿਊਬ; ਕੋਲੋਨ — ਰਾਈਨ; ਪੈਰਿਸ — ਸੀਨ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-COLUMBIA-PACIFIC": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The Hoover Dam of the USA is built on which river?",
+    "options": [
+     "Columbia",
+     "Mississippi",
+     "Hudson",
+     "Colorado"
+    ],
+    "explanation": "The lake behind this dam is called Lake Mead."
+   },
+   "hi": {
+    "stem": "अमेरिका का हूवर बाँध किस नदी पर बना है?",
+    "options": [
+     "कोलंबिया",
+     "मिसिसिपी",
+     "हडसन",
+     "कोलोराडो"
+    ],
+    "explanation": "इस बाँध के पीछे की झील को मीड झील कहते हैं।"
+   },
+   "pa": {
+    "stem": "ਅਮਰੀਕਾ ਦਾ ਹੂਵਰ ਡੈਮ ਕਿਹੜੇ ਦਰਿਆ ਉੱਤੇ ਬਣਿਆ ਹੈ?",
+    "options": [
+     "ਕੋਲੰਬੀਆ",
+     "ਮਿਸੀਸਿਪੀ",
+     "ਹਡਸਨ",
+     "ਕੋਲੋਰਾਡੋ"
+    ],
+    "explanation": "ਇਸ ਡੈਮ ਪਿਛਲੀ ਝੀਲ ਨੂੰ ਮੀਡ ਝੀਲ ਕਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-COLORADO-GULF-CALIFORNIA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Longest river and continent)",
+    "options": [
+     "Yangtze — North America",
+     "Missouri — Australia",
+     "Amazon — South America",
+     "Murray — Africa"
+    ],
+    "explanation": "The correct pairs are: Amazon — South America; Yangtze — Asia; Missouri — North America; Murray — Australia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (सबसे लंबी नदी और महाद्वीप)",
+    "options": [
+     "यांग्त्सी — उत्तर अमेरिका",
+     "मिसौरी — ऑस्ट्रेलिया",
+     "अमेज़न — दक्षिण अमेरिका",
+     "मरे — अफ्रीका"
+    ],
+    "explanation": "सही युग्म: अमेज़न — दक्षिण अमेरिका; यांग्त्सी — एशिया; मिसौरी — उत्तर अमेरिका; मरे — ऑस्ट्रेलिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਸਭ ਤੋਂ ਲੰਮਾ ਦਰਿਆ ਅਤੇ ਮਹਾਂਦੀਪ)",
+    "options": [
+     "ਯਾਂਗਤਸੀ — ਉੱਤਰੀ ਅਮਰੀਕਾ",
+     "ਮਿਸੂਰੀ — ਆਸਟਰੇਲੀਆ",
+     "ਐਮਾਜ਼ਨ — ਦੱਖਣੀ ਅਮਰੀਕਾ",
+     "ਮਰੇ — ਅਫ਼ਰੀਕਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਐਮਾਜ਼ਨ — ਦੱਖਣੀ ਅਮਰੀਕਾ; ਯਾਂਗਤਸੀ — ਏਸ਼ੀਆ; ਮਿਸੂਰੀ — ਉੱਤਰੀ ਅਮਰੀਕਾ; ਮਰੇ — ਆਸਟਰੇਲੀਆ।"
+   }
+  },
+  "sourceIds": [
+   "USGS-LONGEST-RIVERS"
+  ]
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-ORINOCO-ATLANTIC": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which river flows mainly through Venezuela and falls into the Atlantic Ocean?",
+    "options": [
+     "Amazon",
+     "Orinoco",
+     "Paraná",
+     "Magdalena"
+    ],
+    "explanation": "The Angel Falls lie in its basin."
+   },
+   "hi": {
+    "stem": "कौन-सी नदी मुख्य रूप से वेनेज़ुएला से होकर अटलांटिक महासागर में गिरती है?",
+    "options": [
+     "अमेज़न",
+     "ओरिनोको",
+     "पराना",
+     "मैग्डेलेना"
+    ],
+    "explanation": "एंजेल जलप्रपात इसी के बेसिन में है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜਾ ਦਰਿਆ ਮੁੱਖ ਤੌਰ ’ਤੇ ਵੈਨੇਜ਼ੁਏਲਾ ਵਿੱਚੋਂ ਵਗ ਕੇ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ?",
+    "options": [
+     "ਐਮਾਜ਼ਨ",
+     "ਓਰੀਨੋਕੋ",
+     "ਪਰਾਨਾ",
+     "ਮੈਗਡਾਲੇਨਾ"
+    ],
+    "explanation": "ਐਂਜਲ ਝਰਨਾ ਇਸੇ ਦੇ ਬੇਸਿਨ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP019-Q-VP01-RIVEROUTLET-SAO-FRANCISCO-ATLANTIC": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Three Gorges Dam\nB. Kariba Dam\nC. Itaipu Dam\nD. Tarbela Dam\n1. Paraná\n2. Zambezi\n3. Yangtze\n4. Indus",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "Three Gorges Dam — Yangtze; Kariba Dam — Zambezi; Itaipu Dam — Paraná; Tarbela Dam — Indus."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. थ्री गॉर्जेस बाँध\nB. करीबा बाँध\nC. इताइपु बाँध\nD. तरबेला बाँध\n1. पराना\n2. ज़ाम्बेज़ी\n3. यांग्त्सी\n4. सिंधु",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "थ्री गॉर्जेस बाँध — यांग्त्सी; करीबा बाँध — ज़ाम्बेज़ी; इताइपु बाँध — पराना; तरबेला बाँध — सिंधु।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਥ੍ਰੀ ਗੌਰਜਿਜ਼ ਡੈਮ\nB. ਕਰੀਬਾ ਡੈਮ\nC. ਇਤਾਇਪੂ ਡੈਮ\nD. ਤਰਬੇਲਾ ਡੈਮ\n1. ਪਰਾਨਾ\n2. ਜ਼ਾਮਬੇਜ਼ੀ\n3. ਯਾਂਗਤਸੀ\n4. ਸਿੰਧ",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "ਥ੍ਰੀ ਗੌਰਜਿਜ਼ ਡੈਮ — ਯਾਂਗਤਸੀ; ਕਰੀਬਾ ਡੈਮ — ਜ਼ਾਮਬੇਜ਼ੀ; ਇਤਾਇਪੂ ਡੈਮ — ਪਰਾਨਾ; ਤਰਬੇਲਾ ਡੈਮ — ਸਿੰਧ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-ANDES": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which mountain range passes through Peru, Bolivia and Chile?",
+    "options": [
+     "Alps",
+     "Rocky Mountains",
+     "Andes",
+     "Atlas Mountains"
+    ],
+    "explanation": "The ancient Inca civilisation grew in these mountains."
+   },
+   "hi": {
+    "stem": "कौन-सी पर्वत शृंखला पेरू, बोलीविया और चिली से होकर गुज़रती है?",
+    "options": [
+     "आल्प्स",
+     "रॉकी पर्वत",
+     "एंडीज़",
+     "एटलस पर्वत"
+    ],
+    "explanation": "प्राचीन इंका सभ्यता इन्हीं पर्वतों में विकसित हुई थी।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੀ ਪਹਾੜੀ ਲੜੀ ਪੇਰੂ, ਬੋਲੀਵੀਆ ਅਤੇ ਚਿਲੀ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ?",
+    "options": [
+     "ਐਲਪਸ",
+     "ਰੌਕੀ ਪਹਾੜ",
+     "ਐਂਡੀਜ਼",
+     "ਐਟਲਸ ਪਹਾੜ"
+    ],
+    "explanation": "ਪੁਰਾਣੀ ਇੰਕਾ ਸੱਭਿਅਤਾ ਇਹਨਾਂ ਪਹਾੜਾਂ ਵਿੱਚ ਵਧੀ-ਫੁੱਲੀ ਸੀ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-ROCKIES": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Yellowstone, the world's first national park, lies in which mountains?",
+    "options": [
+     "Appalachians",
+     "Andes",
+     "Rocky Mountains",
+     "Alps"
+    ],
+    "explanation": "It is famous for its geysers and hot springs."
+   },
+   "hi": {
+    "stem": "विश्व का पहला राष्ट्रीय उद्यान येलोस्टोन किन पर्वतों में है?",
+    "options": [
+     "अपलेशियन",
+     "एंडीज़",
+     "रॉकी पर्वत",
+     "आल्प्स"
+    ],
+    "explanation": "यह गीज़र और गर्म जल के झरनों के लिए प्रसिद्ध है।"
+   },
+   "pa": {
+    "stem": "ਦੁਨੀਆ ਦਾ ਪਹਿਲਾ ਰਾਸ਼ਟਰੀ ਪਾਰਕ ਯੈਲੋਸਟੋਨ ਕਿਹੜੇ ਪਹਾੜਾਂ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਐਪਲੇਸ਼ੀਅਨ",
+     "ਐਂਡੀਜ਼",
+     "ਰੌਕੀ ਪਹਾੜ",
+     "ਐਲਪਸ"
+    ],
+    "explanation": "ਇਹ ਗੀਜ਼ਰ ਅਤੇ ਗਰਮ ਪਾਣੀ ਦੇ ਚਸ਼ਮਿਆਂ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-ALPS": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which mountain range covers a large part of Switzerland and Austria?",
+    "options": [
+     "Alps",
+     "Pyrenees",
+     "Carpathians",
+     "Caucasus"
+    ],
+    "explanation": "The Rhine and the Rhône rivers rise in these mountains."
+   },
+   "hi": {
+    "stem": "कौन-सी पर्वत शृंखला स्विट्ज़रलैंड और ऑस्ट्रिया के बड़े भाग में फैली है?",
+    "options": [
+     "आल्प्स",
+     "पाइरेनीज़",
+     "कार्पेथियन",
+     "काकेशस"
+    ],
+    "explanation": "राइन और रोन नदियाँ इन्हीं पर्वतों से निकलती हैं।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੀ ਪਹਾੜੀ ਲੜੀ ਸਵਿਟਜ਼ਰਲੈਂਡ ਅਤੇ ਆਸਟਰੀਆ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਫੈਲੀ ਹੈ?",
+    "options": [
+     "ਐਲਪਸ",
+     "ਪਾਇਰੇਨੀਜ਼",
+     "ਕਾਰਪੇਥੀਅਨ",
+     "ਕਾਕੇਸਸ"
+    ],
+    "explanation": "ਰਾਈਨ ਅਤੇ ਰੋਨ ਦਰਿਆ ਇਹਨਾਂ ਪਹਾੜਾਂ ਤੋਂ ਨਿਕਲਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-ATLAS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which mountains extend across Morocco, Algeria and Tunisia?",
+    "options": [
+     "Drakensberg",
+     "Zagros Mountains",
+     "Ural Mountains",
+     "Atlas Mountains"
+    ],
+    "explanation": "They separate the Mediterranean coast from the Sahara."
+   },
+   "hi": {
+    "stem": "कौन-से पर्वत मोरक्को, अल्जीरिया और ट्यूनीशिया में फैले हैं?",
+    "options": [
+     "ड्रेकेन्सबर्ग",
+     "ज़ाग्रोस पर्वत",
+     "यूराल पर्वत",
+     "एटलस पर्वत"
+    ],
+    "explanation": "ये भूमध्यसागरीय तट को सहारा से अलग करते हैं।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਪਹਾੜ ਮੋਰਾਕੋ, ਅਲਜੀਰੀਆ ਅਤੇ ਟਿਊਨੀਸ਼ੀਆ ਵਿੱਚ ਫੈਲੇ ਹਨ?",
+    "options": [
+     "ਡਰੇਕਨਜ਼ਬਰਗ",
+     "ਜ਼ਾਗਰੋਸ ਪਹਾੜ",
+     "ਯੂਰਾਲ ਪਹਾੜ",
+     "ਐਟਲਸ ਪਹਾੜ"
+    ],
+    "explanation": "ਇਹ ਭੂ-ਮੱਧ ਸਾਗਰੀ ਤੱਟ ਨੂੰ ਸਹਾਰਾ ਤੋਂ ਵੱਖ ਕਰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-URALS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Great Dividing Range\nB. Appalachians\nC. Drakensberg\nD. Ural Mountains\n1. Russia\n2. Eastern Australia\n3. South Africa\n4. Eastern USA",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "Great Dividing Range — Eastern Australia; Appalachians — Eastern USA; Drakensberg — South Africa; Ural Mountains — Russia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ग्रेट डिवाइडिंग रेंज\nB. अपलेशियन\nC. ड्रेकेन्सबर्ग\nD. यूराल पर्वत\n1. रूस\n2. पूर्वी ऑस्ट्रेलिया\n3. दक्षिण अफ्रीका\n4. पूर्वी अमेरिका",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ग्रेट डिवाइडिंग रेंज — पूर्वी ऑस्ट्रेलिया; अपलेशियन — पूर्वी अमेरिका; ड्रेकेन्सबर्ग — दक्षिण अफ्रीका; यूराल पर्वत — रूस।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਗ੍ਰੇਟ ਡਿਵਾਈਡਿੰਗ ਰੇਂਜ\nB. ਐਪਲੇਸ਼ੀਅਨ\nC. ਡਰੇਕਨਜ਼ਬਰਗ\nD. ਯੂਰਾਲ ਪਹਾੜ\n1. ਰੂਸ\n2. ਪੂਰਬੀ ਆਸਟਰੇਲੀਆ\n3. ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ\n4. ਪੂਰਬੀ ਅਮਰੀਕਾ",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ਗ੍ਰੇਟ ਡਿਵਾਈਡਿੰਗ ਰੇਂਜ — ਪੂਰਬੀ ਆਸਟਰੇਲੀਆ; ਐਪਲੇਸ਼ੀਅਨ — ਪੂਰਬੀ ਅਮਰੀਕਾ; ਡਰੇਕਨਜ਼ਬਰਗ — ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ; ਯੂਰਾਲ ਪਹਾੜ — ਰੂਸ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-GREAT-DIVIDING-RANGE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Denali\nB. Kilimanjaro\nC. Mount Everest\nD. Vinson Massif\n1. Africa\n2. North America\n3. Asia\n4. Antarctica",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "Denali — North America; Kilimanjaro — Africa; Mount Everest — Asia; Vinson Massif — Antarctica."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. डेनाली\nB. किलिमंजारो\nC. माउंट एवरेस्ट\nD. विंसन मैसिफ़\n1. अफ्रीका\n2. उत्तर अमेरिका\n3. एशिया\n4. अंटार्कटिका",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "डेनाली — उत्तर अमेरिका; किलिमंजारो — अफ्रीका; माउंट एवरेस्ट — एशिया; विंसन मैसिफ़ — अंटार्कटिका।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਡੇਨਾਲੀ\nB. ਕਿਲੀਮੰਜਾਰੋ\nC. ਮਾਊਂਟ ਐਵਰੈਸਟ\nD. ਵਿਨਸਨ ਮੈਸਿਫ਼\n1. ਅਫ਼ਰੀਕਾ\n2. ਉੱਤਰੀ ਅਮਰੀਕਾ\n3. ਏਸ਼ੀਆ\n4. ਅੰਟਾਰਕਟਿਕਾ",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ਡੇਨਾਲੀ — ਉੱਤਰੀ ਅਮਰੀਕਾ; ਕਿਲੀਮੰਜਾਰੋ — ਅਫ਼ਰੀਕਾ; ਮਾਊਂਟ ਐਵਰੈਸਟ — ਏਸ਼ੀਆ; ਵਿਨਸਨ ਮੈਸਿਫ਼ — ਅੰਟਾਰਕਟਿਕਾ।"
+   }
+  },
+  "sourceIds": [
+   "WORLDATLAS-SEVEN-SUMMITS"
+  ]
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-HIMALAYA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "In which mountain range are most of the world's peaks above 8,000 m?",
+    "options": [
+     "Andes",
+     "Hindu Kush",
+     "Himalayas",
+     "Kunlun Mountains"
+    ],
+    "explanation": "Of the 14 such peaks, 10 are in the Himalayas and 4 are in the Karakoram."
+   },
+   "hi": {
+    "stem": "विश्व की 8,000 मीटर से ऊँची अधिकांश चोटियाँ किस पर्वत शृंखला में हैं?",
+    "options": [
+     "एंडीज़",
+     "हिंदूकुश",
+     "हिमालय",
+     "कुनलुन पर्वत"
+    ],
+    "explanation": "ऐसी 14 चोटियों में से 10 हिमालय में और 4 काराकोरम में हैं।"
+   },
+   "pa": {
+    "stem": "ਦੁਨੀਆ ਦੀਆਂ 8,000 ਮੀਟਰ ਤੋਂ ਉੱਚੀਆਂ ਬਹੁਤੀਆਂ ਚੋਟੀਆਂ ਕਿਹੜੀ ਪਹਾੜੀ ਲੜੀ ਵਿੱਚ ਹਨ?",
+    "options": [
+     "ਐਂਡੀਜ਼",
+     "ਹਿੰਦੂਕੁਸ਼",
+     "ਹਿਮਾਲਿਆ",
+     "ਕੁਨਲੁਨ ਪਹਾੜ"
+    ],
+    "explanation": "ਅਜਿਹੀਆਂ 14 ਚੋਟੀਆਂ ਵਿੱਚੋਂ 10 ਹਿਮਾਲਿਆ ਵਿੱਚ ਅਤੇ 4 ਕਰਾਕੋਰਮ ਵਿੱਚ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-APPALACHIANS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Highest peak and continent)",
+    "options": [
+     "Aconcagua — Europe",
+     "Denali — Africa",
+     "Kilimanjaro — Antarctica",
+     "Mount Everest — Asia"
+    ],
+    "explanation": "The correct pairs are: Mount Everest — Asia; Aconcagua — South America; Denali — North America; Kilimanjaro — Africa."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (सबसे ऊँची चोटी और महाद्वीप)",
+    "options": [
+     "अकोंकागुआ — यूरोप",
+     "डेनाली — अफ्रीका",
+     "किलिमंजारो — अंटार्कटिका",
+     "माउंट एवरेस्ट — एशिया"
+    ],
+    "explanation": "सही युग्म: माउंट एवरेस्ट — एशिया; अकोंकागुआ — दक्षिण अमेरिका; डेनाली — उत्तर अमेरिका; किलिमंजारो — अफ्रीका।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਅਤੇ ਮਹਾਂਦੀਪ)",
+    "options": [
+     "ਅਕੋਂਕਾਗੁਆ — ਯੂਰਪ",
+     "ਡੇਨਾਲੀ — ਅਫ਼ਰੀਕਾ",
+     "ਕਿਲੀਮੰਜਾਰੋ — ਅੰਟਾਰਕਟਿਕਾ",
+     "ਮਾਊਂਟ ਐਵਰੈਸਟ — ਏਸ਼ੀਆ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਮਾਊਂਟ ਐਵਰੈਸਟ — ਏਸ਼ੀਆ; ਅਕੋਂਕਾਗੁਆ — ਦੱਖਣੀ ਅਮਰੀਕਾ; ਡੇਨਾਲੀ — ਉੱਤਰੀ ਅਮਰੀਕਾ; ਕਿਲੀਮੰਜਾਰੋ — ਅਫ਼ਰੀਕਾ।"
+   }
+  },
+  "sourceIds": [
+   "WORLDATLAS-SEVEN-SUMMITS"
+  ]
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-PYRENEES": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The small country of Andorra lies in which mountains?",
+    "options": [
+     "Carpathians",
+     "Alps",
+     "Urals",
+     "Pyrenees"
+    ],
+    "explanation": "It lies between France and Spain."
+   },
+   "hi": {
+    "stem": "छोटा देश अंडोरा किन पर्वतों में स्थित है?",
+    "options": [
+     "कार्पेथियन",
+     "आल्प्स",
+     "यूराल",
+     "पाइरेनीज़"
+    ],
+    "explanation": "यह फ्रांस और स्पेन के बीच है।"
+   },
+   "pa": {
+    "stem": "ਛੋਟਾ ਦੇਸ਼ ਅੰਡੋਰਾ ਕਿਹੜੇ ਪਹਾੜਾਂ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਕਾਰਪੇਥੀਅਨ",
+     "ਐਲਪਸ",
+     "ਯੂਰਾਲ",
+     "ਪਾਇਰੇਨੀਜ਼"
+    ],
+    "explanation": "ਇਹ ਫ਼ਰਾਂਸ ਅਤੇ ਸਪੇਨ ਵਿਚਕਾਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-CARPATHIANS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Great Dividing Range\nB. Appalachians\nC. Pyrenees\nD. Atlas Mountains\n1. Eastern Australia\n2. Eastern USA\n3. North-west Africa\n4. Border of France and Spain",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-2, C-4, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "Great Dividing Range — Eastern Australia; Appalachians — Eastern USA; Pyrenees — Border of France and Spain; Atlas Mountains — North-west Africa."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ग्रेट डिवाइडिंग रेंज\nB. अपलेशियन\nC. पाइरेनीज़\nD. एटलस पर्वत\n1. पूर्वी ऑस्ट्रेलिया\n2. पूर्वी अमेरिका\n3. उत्तर-पश्चिम अफ्रीका\n4. फ्रांस और स्पेन की सीमा",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-2, C-4, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ग्रेट डिवाइडिंग रेंज — पूर्वी ऑस्ट्रेलिया; अपलेशियन — पूर्वी अमेरिका; पाइरेनीज़ — फ्रांस और स्पेन की सीमा; एटलस पर्वत — उत्तर-पश्चिम अफ्रीका।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਗ੍ਰੇਟ ਡਿਵਾਈਡਿੰਗ ਰੇਂਜ\nB. ਐਪਲੇਸ਼ੀਅਨ\nC. ਪਾਇਰੇਨੀਜ਼\nD. ਐਟਲਸ ਪਹਾੜ\n1. ਪੂਰਬੀ ਆਸਟਰੇਲੀਆ\n2. ਪੂਰਬੀ ਅਮਰੀਕਾ\n3. ਉੱਤਰ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ\n4. ਫ਼ਰਾਂਸ ਅਤੇ ਸਪੇਨ ਦੀ ਸਰਹੱਦ",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-2, C-4, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ਗ੍ਰੇਟ ਡਿਵਾਈਡਿੰਗ ਰੇਂਜ — ਪੂਰਬੀ ਆਸਟਰੇਲੀਆ; ਐਪਲੇਸ਼ੀਅਨ — ਪੂਰਬੀ ਅਮਰੀਕਾ; ਪਾਇਰੇਨੀਜ਼ — ਫ਼ਰਾਂਸ ਅਤੇ ਸਪੇਨ ਦੀ ਸਰਹੱਦ; ਐਟਲਸ ਪਹਾੜ — ਉੱਤਰ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-CAUCASUS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which mountains lie between the Black Sea and the Caspian Sea?",
+    "options": [
+     "Zagros Mountains",
+     "Tien Shan",
+     "Caucasus Mountains",
+     "Atlas Mountains"
+    ],
+    "explanation": "Georgia, Armenia and Azerbaijan are countries of this region."
+   },
+   "hi": {
+    "stem": "काला सागर और कैस्पियन सागर के बीच कौन-से पर्वत हैं?",
+    "options": [
+     "ज़ाग्रोस पर्वत",
+     "तिएन शान",
+     "काकेशस पर्वत",
+     "एटलस पर्वत"
+    ],
+    "explanation": "जॉर्जिया, आर्मेनिया और अज़रबैजान इसी क्षेत्र के देश हैं।"
+   },
+   "pa": {
+    "stem": "ਕਾਲਾ ਸਾਗਰ ਅਤੇ ਕੈਸਪੀਅਨ ਸਾਗਰ ਵਿਚਕਾਰ ਕਿਹੜੇ ਪਹਾੜ ਹਨ?",
+    "options": [
+     "ਜ਼ਾਗਰੋਸ ਪਹਾੜ",
+     "ਤਿਆਨ ਸ਼ਾਨ",
+     "ਕਾਕੇਸਸ ਪਹਾੜ",
+     "ਐਟਲਸ ਪਹਾੜ"
+    ],
+    "explanation": "ਜਾਰਜੀਆ, ਅਰਮੀਨੀਆ ਅਤੇ ਅਜ਼ਰਬਾਈਜਾਨ ਇਸੇ ਖੇਤਰ ਦੇ ਦੇਸ਼ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-TIEN-SHAN": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Tibetan Plateau\nB. Kimberley Plateau\nC. Colorado Plateau\nD. Anatolian Plateau\n1. China\n2. Türkiye\n3. USA\n4. Australia",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "Tibetan Plateau — China; Kimberley Plateau — Australia; Colorado Plateau — USA; Anatolian Plateau — Türkiye."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. तिब्बत का पठार\nB. किम्बरली पठार\nC. कोलोराडो पठार\nD. अनातोलिया का पठार\n1. चीन\n2. तुर्किये\n3. अमेरिका\n4. ऑस्ट्रेलिया",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "तिब्बत का पठार — चीन; किम्बरली पठार — ऑस्ट्रेलिया; कोलोराडो पठार — अमेरिका; अनातोलिया का पठार — तुर्किये।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਤਿੱਬਤ ਦਾ ਪਠਾਰ\nB. ਕਿੰਬਰਲੇ ਪਠਾਰ\nC. ਕੋਲੋਰਾਡੋ ਪਠਾਰ\nD. ਅਨਾਤੋਲੀਆ ਦਾ ਪਠਾਰ\n1. ਚੀਨ\n2. ਤੁਰਕੀ\n3. ਅਮਰੀਕਾ\n4. ਆਸਟਰੇਲੀਆ",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "ਤਿੱਬਤ ਦਾ ਪਠਾਰ — ਚੀਨ; ਕਿੰਬਰਲੇ ਪਠਾਰ — ਆਸਟਰੇਲੀਆ; ਕੋਲੋਰਾਡੋ ਪਠਾਰ — ਅਮਰੀਕਾ; ਅਨਾਤੋਲੀਆ ਦਾ ਪਠਾਰ — ਤੁਰਕੀ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-SOUTHERN-ALPS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Aoraki (Mount Cook), the highest peak of New Zealand, is in which mountains?",
+    "options": [
+     "Great Dividing Range",
+     "Rocky Mountains",
+     "Drakensberg",
+     "Southern Alps"
+    ],
+    "explanation": "They run along the South Island."
+   },
+   "hi": {
+    "stem": "न्यूज़ीलैंड की सबसे ऊँची चोटी आओराकी (माउंट कुक) किन पर्वतों में है?",
+    "options": [
+     "ग्रेट डिवाइडिंग रेंज",
+     "रॉकी पर्वत",
+     "ड्रेकेन्सबर्ग",
+     "दक्षिणी आल्प्स"
+    ],
+    "explanation": "ये दक्षिणी द्वीप में फैले हैं।"
+   },
+   "pa": {
+    "stem": "ਨਿਊਜ਼ੀਲੈਂਡ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਆਓਰਾਕੀ (ਮਾਊਂਟ ਕੁੱਕ) ਕਿਹੜੇ ਪਹਾੜਾਂ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਗ੍ਰੇਟ ਡਿਵਾਈਡਿੰਗ ਰੇਂਜ",
+     "ਰੌਕੀ ਪਹਾੜ",
+     "ਡਰੇਕਨਜ਼ਬਰਗ",
+     "ਦੱਖਣੀ ਐਲਪਸ"
+    ],
+    "explanation": "ਇਹ ਦੱਖਣੀ ਟਾਪੂ ਵਿੱਚ ਫੈਲੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-DRAKENSBERG": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which mountain range of southern Africa has a name that means 'Dragon's Mountain'?",
+    "options": [
+     "Atlas Mountains",
+     "Ethiopian Highlands",
+     "Drakensberg",
+     "Table Mountain"
+    ],
+    "explanation": "It lies in South Africa and Lesotho."
+   },
+   "hi": {
+    "stem": "दक्षिणी अफ्रीका की किस पर्वत शृंखला के नाम का अर्थ 'ड्रैगन का पर्वत' है?",
+    "options": [
+     "एटलस पर्वत",
+     "इथियोपियाई उच्चभूमि",
+     "ड्रेकेन्सबर्ग",
+     "टेबल माउंटेन"
+    ],
+    "explanation": "यह दक्षिण अफ्रीका और लेसोथो में है।"
+   },
+   "pa": {
+    "stem": "ਦੱਖਣੀ ਅਫ਼ਰੀਕੀ ਖੇਤਰ ਦੀ ਕਿਹੜੀ ਪਹਾੜੀ ਲੜੀ ਦੇ ਨਾਂ ਦਾ ਅਰਥ 'ਅਜਗਰ ਦਾ ਪਹਾੜ' ਹੈ?",
+    "options": [
+     "ਐਟਲਸ ਪਹਾੜ",
+     "ਇਥੋਪੀਆ ਦੇ ਉੱਚੇ ਇਲਾਕੇ",
+     "ਡਰੇਕਨਜ਼ਬਰਗ",
+     "ਟੇਬਲ ਮਾਊਂਟੇਨ"
+    ],
+    "explanation": "ਇਹ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਅਤੇ ਲੇਸੋਥੋ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-ETHIOPIAN-HIGHLANDS": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Plateau and country)",
+    "options": [
+     "Tibetan Plateau — China",
+     "Deccan Plateau — Türkiye",
+     "Kimberley Plateau — India",
+     "Colorado Plateau — Australia"
+    ],
+    "explanation": "The correct pairs are: Tibetan Plateau — China; Deccan Plateau — India; Kimberley Plateau — Australia; Colorado Plateau — USA."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (पठार और देश)",
+    "options": [
+     "तिब्बत का पठार — चीन",
+     "दक्कन का पठार — तुर्किये",
+     "किम्बरली पठार — भारत",
+     "कोलोराडो पठार — ऑस्ट्रेलिया"
+    ],
+    "explanation": "सही युग्म: तिब्बत का पठार — चीन; दक्कन का पठार — भारत; किम्बरली पठार — ऑस्ट्रेलिया; कोलोराडो पठार — अमेरिका।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਪਠਾਰ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਤਿੱਬਤ ਦਾ ਪਠਾਰ — ਚੀਨ",
+     "ਦੱਖਣ ਦਾ ਪਠਾਰ — ਤੁਰਕੀ",
+     "ਕਿੰਬਰਲੇ ਪਠਾਰ — ਭਾਰਤ",
+     "ਕੋਲੋਰਾਡੋ ਪਠਾਰ — ਆਸਟਰੇਲੀਆ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਤਿੱਬਤ ਦਾ ਪਠਾਰ — ਚੀਨ; ਦੱਖਣ ਦਾ ਪਠਾਰ — ਭਾਰਤ; ਕਿੰਬਰਲੇ ਪਠਾਰ — ਆਸਟਰੇਲੀਆ; ਕੋਲੋਰਾਡੋ ਪਠਾਰ — ਅਮਰੀਕਾ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-SIERRA-MADRE-OCCIDENTAL": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Vosges\nB. Fuji\nC. Urals\nD. Andes\n1. Old fold mountain\n2. Young fold mountain\n3. Volcanic mountain\n4. Block mountain",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "Vosges — Block mountain; Fuji — Volcanic mountain; Urals — Old fold mountain; Andes — Young fold mountain."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. वोस्जेस\nB. फ़ूजी\nC. यूराल\nD. एंडीज़\n1. प्राचीन वलित पर्वत\n2. नवीन वलित पर्वत\n3. ज्वालामुखी पर्वत\n4. ब्लॉक पर्वत",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "वोस्जेस — ब्लॉक पर्वत; फ़ूजी — ज्वालामुखी पर्वत; यूराल — प्राचीन वलित पर्वत; एंडीज़ — नवीन वलित पर्वत।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਵੋਸਜਿਸ\nB. ਫੂਜੀ\nC. ਯੂਰਾਲ\nD. ਐਂਡੀਜ਼\n1. ਪੁਰਾਣਾ ਵਲਦਾਰ ਪਹਾੜ\n2. ਨਵਾਂ ਵਲਦਾਰ ਪਹਾੜ\n3. ਜਵਾਲਾਮੁਖੀ ਪਹਾੜ\n4. ਬਲਾਕ ਪਹਾੜ",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "ਵੋਸਜਿਸ — ਬਲਾਕ ਪਹਾੜ; ਫੂਜੀ — ਜਵਾਲਾਮੁਖੀ ਪਹਾੜ; ਯੂਰਾਲ — ਪੁਰਾਣਾ ਵਲਦਾਰ ਪਹਾੜ; ਐਂਡੀਜ਼ — ਨਵਾਂ ਵਲਦਾਰ ਪਹਾੜ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-SCANDINAVIAN-MOUNTAINS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Mountain range and region)",
+    "options": [
+     "Zagros Mountains — Eastern Australia",
+     "Atlas Mountains — Iran",
+     "Appalachians — Eastern USA",
+     "Great Dividing Range — North-west Africa"
+    ],
+    "explanation": "The correct pairs are: Appalachians — Eastern USA; Zagros Mountains — Iran; Atlas Mountains — North-west Africa; Great Dividing Range — Eastern Australia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (पर्वत शृंखला और क्षेत्र)",
+    "options": [
+     "ज़ाग्रोस पर्वत — पूर्वी ऑस्ट्रेलिया",
+     "एटलस पर्वत — ईरान",
+     "अपलेशियन — पूर्वी अमेरिका",
+     "ग्रेट डिवाइडिंग रेंज — उत्तर-पश्चिम अफ्रीका"
+    ],
+    "explanation": "सही युग्म: अपलेशियन — पूर्वी अमेरिका; ज़ाग्रोस पर्वत — ईरान; एटलस पर्वत — उत्तर-पश्चिम अफ्रीका; ग्रेट डिवाइडिंग रेंज — पूर्वी ऑस्ट्रेलिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਪਹਾੜੀ ਲੜੀ ਅਤੇ ਖੇਤਰ)",
+    "options": [
+     "ਜ਼ਾਗਰੋਸ ਪਹਾੜ — ਪੂਰਬੀ ਆਸਟਰੇਲੀਆ",
+     "ਐਟਲਸ ਪਹਾੜ — ਈਰਾਨ",
+     "ਐਪਲੇਸ਼ੀਅਨ — ਪੂਰਬੀ ਅਮਰੀਕਾ",
+     "ਗ੍ਰੇਟ ਡਿਵਾਈਡਿੰਗ ਰੇਂਜ — ਉੱਤਰ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਐਪਲੇਸ਼ੀਅਨ — ਪੂਰਬੀ ਅਮਰੀਕਾ; ਜ਼ਾਗਰੋਸ ਪਹਾੜ — ਈਰਾਨ; ਐਟਲਸ ਪਹਾੜ — ਉੱਤਰ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ; ਗ੍ਰੇਟ ਡਿਵਾਈਡਿੰਗ ਰੇਂਜ — ਪੂਰਬੀ ਆਸਟਰੇਲੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP018-Q-VP01-RANGE-KUNLUN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which mountains form the northern boundary of the Tibetan Plateau?",
+    "options": [
+     "Himalayas",
+     "Kunlun Mountains",
+     "Zagros Mountains",
+     "Caucasus Mountains"
+    ],
+    "explanation": "The Himalayas form its southern boundary."
+   },
+   "hi": {
+    "stem": "तिब्बत के पठार की उत्तरी सीमा कौन-से पर्वत बनाते हैं?",
+    "options": [
+     "हिमालय",
+     "कुनलुन पर्वत",
+     "ज़ाग्रोस पर्वत",
+     "काकेशस पर्वत"
+    ],
+    "explanation": "इसकी दक्षिणी सीमा हिमालय बनाता है।"
+   },
+   "pa": {
+    "stem": "ਤਿੱਬਤ ਦੇ ਪਠਾਰ ਦੀ ਉੱਤਰੀ ਹੱਦ ਕਿਹੜੇ ਪਹਾੜ ਬਣਾਉਂਦੇ ਹਨ?",
+    "options": [
+     "ਹਿਮਾਲਿਆ",
+     "ਕੁਨਲੁਨ ਪਹਾੜ",
+     "ਜ਼ਾਗਰੋਸ ਪਹਾੜ",
+     "ਕਾਕੇਸਸ ਪਹਾੜ"
+    ],
+    "explanation": "ਇਸ ਦੀ ਦੱਖਣੀ ਹੱਦ ਹਿਮਾਲਿਆ ਬਣਾਉਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-SUPERIOR": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which lake is the largest of the five Great Lakes of North America?",
+    "options": [
+     "Lake Ontario",
+     "Lake Erie",
+     "Lake Superior",
+     "Lake Michigan"
+    ],
+    "explanation": "It is also the deepest of the five."
+   },
+   "hi": {
+    "stem": "उत्तर अमेरिका की पाँच ग्रेट लेक्स में सबसे बड़ी झील कौन-सी है?",
+    "options": [
+     "ओंटारियो झील",
+     "ईरी झील",
+     "सुपीरियर झील",
+     "मिशिगन झील"
+    ],
+    "explanation": "यह पाँचों में सबसे गहरी भी है।"
+   },
+   "pa": {
+    "stem": "ਉੱਤਰੀ ਅਮਰੀਕਾ ਦੀਆਂ ਪੰਜ ਗ੍ਰੇਟ ਲੇਕਸ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਵੱਡੀ ਝੀਲ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਓਨਟਾਰੀਓ ਝੀਲ",
+     "ਈਰੀ ਝੀਲ",
+     "ਸੁਪੀਰੀਅਰ ਝੀਲ",
+     "ਮਿਸ਼ੀਗਨ ਝੀਲ"
+    ],
+    "explanation": "ਇਹ ਪੰਜਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਡੂੰਘੀ ਵੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-MICHIGAN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "The city of Chicago stands on the shore of which lake?",
+    "options": [
+     "Lake Ontario",
+     "Lake Michigan",
+     "Lake Huron",
+     "Lake Superior"
+    ],
+    "explanation": "Chicago is in the state of Illinois, USA."
+   },
+   "hi": {
+    "stem": "शिकागो शहर किस झील के किनारे है?",
+    "options": [
+     "ओंटारियो झील",
+     "मिशिगन झील",
+     "ह्यूरॉन झील",
+     "सुपीरियर झील"
+    ],
+    "explanation": "शिकागो अमेरिका के इलिनॉय राज्य में है।"
+   },
+   "pa": {
+    "stem": "ਸ਼ਿਕਾਗੋ ਸ਼ਹਿਰ ਕਿਹੜੀ ਝੀਲ ਦੇ ਕੰਢੇ ਹੈ?",
+    "options": [
+     "ਓਨਟਾਰੀਓ ਝੀਲ",
+     "ਮਿਸ਼ੀਗਨ ਝੀਲ",
+     "ਹਿਊਰੋਨ ਝੀਲ",
+     "ਸੁਪੀਰੀਅਰ ਝੀਲ"
+    ],
+    "explanation": "ਸ਼ਿਕਾਗੋ ਅਮਰੀਕਾ ਦੇ ਇਲੀਨੌਇ ਰਾਜ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-BAIKAL": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Lake Eyre\nB. Lake Baikal\nC. Lake Toba\nD. Lake Vänern\n1. Indonesia\n2. Australia\n3. Russia\n4. Sweden",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "Lake Eyre — Australia; Lake Baikal — Russia; Lake Toba — Indonesia; Lake Vänern — Sweden."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. आयर झील\nB. बैकाल झील\nC. टोबा झील\nD. वेनर्न झील\n1. इंडोनेशिया\n2. ऑस्ट्रेलिया\n3. रूस\n4. स्वीडन",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "आयर झील — ऑस्ट्रेलिया; बैकाल झील — रूस; टोबा झील — इंडोनेशिया; वेनर्न झील — स्वीडन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਆਇਰ ਝੀਲ\nB. ਬੈਕਾਲ ਝੀਲ\nC. ਟੋਬਾ ਝੀਲ\nD. ਵੇਨਰਨ ਝੀਲ\n1. ਇੰਡੋਨੇਸ਼ੀਆ\n2. ਆਸਟਰੇਲੀਆ\n3. ਰੂਸ\n4. ਸਵੀਡਨ",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "ਆਇਰ ਝੀਲ — ਆਸਟਰੇਲੀਆ; ਬੈਕਾਲ ਝੀਲ — ਰੂਸ; ਟੋਬਾ ਝੀਲ — ਇੰਡੋਨੇਸ਼ੀਆ; ਵੇਨਰਨ ਝੀਲ — ਸਵੀਡਨ।"
+   }
+  },
+  "sourceIds": [
+   "CIA-MAJOR-LAKES"
+  ]
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-VICTORIA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which African lake is considered the main source of the White Nile?",
+    "options": [
+     "Lake Victoria",
+     "Lake Tana",
+     "Lake Chad",
+     "Lake Tanganyika"
+    ],
+    "explanation": "The Nile leaves this lake at Jinja in Uganda."
+   },
+   "hi": {
+    "stem": "अफ्रीका की किस झील को श्वेत नील का मुख्य स्रोत माना जाता है?",
+    "options": [
+     "विक्टोरिया झील",
+     "ताना झील",
+     "चाड झील",
+     "टांगानिका झील"
+    ],
+    "explanation": "नील युगांडा के जिंजा में इस झील से निकलती है।"
+   },
+   "pa": {
+    "stem": "ਅਫ਼ਰੀਕਾ ਦੀ ਕਿਹੜੀ ਝੀਲ ਨੂੰ ਚਿੱਟੇ ਨੀਲ ਦਾ ਮੁੱਖ ਸੋਮਾ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਵਿਕਟੋਰੀਆ ਝੀਲ",
+     "ਤਾਨਾ ਝੀਲ",
+     "ਚਾਡ ਝੀਲ",
+     "ਟਾਂਗਾਨੀਕਾ ਝੀਲ"
+    ],
+    "explanation": "ਨੀਲ ਯੂਗਾਂਡਾ ਦੇ ਜਿੰਜਾ ਵਿੱਚ ਇਸ ਝੀਲ ਤੋਂ ਨਿਕਲਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-TANGANYIKA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which is the second deepest lake in the world, after Lake Baikal?",
+    "options": [
+     "Lake Victoria",
+     "Lake Superior",
+     "Lake Tanganyika",
+     "Lake Balkhash"
+    ],
+    "explanation": "It is about 1,470 m deep."
+   },
+   "hi": {
+    "stem": "बैकाल के बाद विश्व की दूसरी सबसे गहरी झील कौन-सी है?",
+    "options": [
+     "विक्टोरिया झील",
+     "सुपीरियर झील",
+     "टांगानिका झील",
+     "बाल्खाश झील"
+    ],
+    "explanation": "यह लगभग 1,470 मीटर गहरी है।"
+   },
+   "pa": {
+    "stem": "ਬੈਕਾਲ ਤੋਂ ਬਾਅਦ ਦੁਨੀਆ ਦੀ ਦੂਜੀ ਸਭ ਤੋਂ ਡੂੰਘੀ ਝੀਲ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਵਿਕਟੋਰੀਆ ਝੀਲ",
+     "ਸੁਪੀਰੀਅਰ ਝੀਲ",
+     "ਟਾਂਗਾਨੀਕਾ ਝੀਲ",
+     "ਬਾਲਖਾਸ਼ ਝੀਲ"
+    ],
+    "explanation": "ਇਹ ਲਗਭਗ 1,470 ਮੀਟਰ ਡੂੰਘੀ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "WORLDATLAS-DEEPEST-LAKES"
+  ]
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-ARAL": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which lake lies between Kazakhstan and Uzbekistan and has lost most of its water since the 1960s?",
+    "options": [
+     "Caspian Sea",
+     "Aral Sea",
+     "Lake Baikal",
+     "Lake Balkhash"
+    ],
+    "explanation": "Old ships now lie in the desert on its dry bed."
+   },
+   "hi": {
+    "stem": "कौन-सी झील कज़ाख़स्तान और उज़्बेकिस्तान के बीच है और 1960 के दशक से उसका अधिकांश जल सूख चुका है?",
+    "options": [
+     "कैस्पियन सागर",
+     "अरल सागर",
+     "बैकाल झील",
+     "बाल्खाश झील"
+    ],
+    "explanation": "उसके सूखे तल के मरुस्थल में अब पुराने जहाज़ पड़े हैं।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੀ ਝੀਲ ਕਜ਼ਾਖ਼ਸਤਾਨ ਅਤੇ ਉਜ਼ਬੇਕਿਸਤਾਨ ਵਿਚਕਾਰ ਹੈ ਅਤੇ 1960 ਦੇ ਦਹਾਕੇ ਤੋਂ ਉਸ ਦਾ ਬਹੁਤਾ ਪਾਣੀ ਸੁੱਕ ਚੁੱਕਾ ਹੈ?",
+    "options": [
+     "ਕੈਸਪੀਅਨ ਸਾਗਰ",
+     "ਅਰਾਲ ਸਾਗਰ",
+     "ਬੈਕਾਲ ਝੀਲ",
+     "ਬਾਲਖਾਸ਼ ਝੀਲ"
+    ],
+    "explanation": "ਉਸ ਦੇ ਸੁੱਕੇ ਤਲ ਦੇ ਮਾਰੂਥਲ ਵਿੱਚ ਹੁਣ ਪੁਰਾਣੇ ਜਹਾਜ਼ ਪਏ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-CHAD": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Iguazu Falls\nB. Victoria Falls\nC. Angel Falls\nD. Niagara Falls\n1. Zambia and Zimbabwe\n2. Venezuela\n3. Argentina and Brazil\n4. USA and Canada",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-2, C-3, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "Iguazu Falls — Argentina and Brazil; Victoria Falls — Zambia and Zimbabwe; Angel Falls — Venezuela; Niagara Falls — USA and Canada."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. इगुआज़ू जलप्रपात\nB. विक्टोरिया जलप्रपात\nC. एंजेल जलप्रपात\nD. नियाग्रा जलप्रपात\n1. ज़ाम्बिया और ज़िम्बाब्वे\n2. वेनेज़ुएला\n3. अर्जेंटीना और ब्राज़ील\n4. अमेरिका और कनाडा",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-2, C-3, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "इगुआज़ू जलप्रपात — अर्जेंटीना और ब्राज़ील; विक्टोरिया जलप्रपात — ज़ाम्बिया और ज़िम्बाब्वे; एंजेल जलप्रपात — वेनेज़ुएला; नियाग्रा जलप्रपात — अमेरिका और कनाडा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਇਗੁਆਜ਼ੂ ਝਰਨਾ\nB. ਵਿਕਟੋਰੀਆ ਝਰਨਾ\nC. ਐਂਜਲ ਝਰਨਾ\nD. ਨਿਆਗਰਾ ਝਰਨਾ\n1. ਜ਼ੈਂਬੀਆ ਅਤੇ ਜ਼ਿੰਬਾਬਵੇ\n2. ਵੈਨੇਜ਼ੁਏਲਾ\n3. ਅਰਜਨਟੀਨਾ ਅਤੇ ਬ੍ਰਾਜ਼ੀਲ\n4. ਅਮਰੀਕਾ ਅਤੇ ਕੈਨੇਡਾ",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-2, C-3, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "ਇਗੁਆਜ਼ੂ ਝਰਨਾ — ਅਰਜਨਟੀਨਾ ਅਤੇ ਬ੍ਰਾਜ਼ੀਲ; ਵਿਕਟੋਰੀਆ ਝਰਨਾ — ਜ਼ੈਂਬੀਆ ਅਤੇ ਜ਼ਿੰਬਾਬਵੇ; ਐਂਜਲ ਝਰਨਾ — ਵੈਨੇਜ਼ੁਏਲਾ; ਨਿਆਗਰਾ ਝਰਨਾ — ਅਮਰੀਕਾ ਅਤੇ ਕੈਨੇਡਾ।"
+   }
+  }
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-ERIE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which is the shallowest of the Great Lakes?",
+    "options": [
+     "Lake Superior",
+     "Lake Michigan",
+     "Lake Erie",
+     "Lake Huron"
+    ],
+    "explanation": "Its greatest depth is only about 64 m."
+   },
+   "hi": {
+    "stem": "ग्रेट लेक्स में सबसे उथली झील कौन-सी है?",
+    "options": [
+     "सुपीरियर झील",
+     "मिशिगन झील",
+     "ईरी झील",
+     "ह्यूरॉन झील"
+    ],
+    "explanation": "इसकी अधिकतम गहराई केवल लगभग 64 मीटर है।"
+   },
+   "pa": {
+    "stem": "ਗ੍ਰੇਟ ਲੇਕਸ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਘੱਟ ਡੂੰਘੀ ਝੀਲ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਸੁਪੀਰੀਅਰ ਝੀਲ",
+     "ਮਿਸ਼ੀਗਨ ਝੀਲ",
+     "ਈਰੀ ਝੀਲ",
+     "ਹਿਊਰੋਨ ਝੀਲ"
+    ],
+    "explanation": "ਇਸ ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਡੂੰਘਾਈ ਸਿਰਫ਼ ਲਗਭਗ 64 ਮੀਟਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-ONTARIO": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The city of Toronto stands on the shore of which lake?",
+    "options": [
+     "Lake Michigan",
+     "Lake Superior",
+     "Lake Ontario",
+     "Great Bear Lake"
+    ],
+    "explanation": "Toronto is the largest city of Canada."
+   },
+   "hi": {
+    "stem": "टोरंटो शहर किस झील के किनारे है?",
+    "options": [
+     "मिशिगन झील",
+     "सुपीरियर झील",
+     "ओंटारियो झील",
+     "ग्रेट बियर झील"
+    ],
+    "explanation": "टोरंटो कनाडा का सबसे बड़ा शहर है।"
+   },
+   "pa": {
+    "stem": "ਟੋਰਾਂਟੋ ਸ਼ਹਿਰ ਕਿਹੜੀ ਝੀਲ ਦੇ ਕੰਢੇ ਹੈ?",
+    "options": [
+     "ਮਿਸ਼ੀਗਨ ਝੀਲ",
+     "ਸੁਪੀਰੀਅਰ ਝੀਲ",
+     "ਓਨਟਾਰੀਓ ਝੀਲ",
+     "ਗ੍ਰੇਟ ਬੀਅਰ ਝੀਲ"
+    ],
+    "explanation": "ਟੋਰਾਂਟੋ ਕੈਨੇਡਾ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-HURON": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following is one of the five Great Lakes of North America?",
+    "options": [
+     "Lake Victoria",
+     "Lake Ladoga",
+     "Lake Titicaca",
+     "Lake Huron"
+    ],
+    "explanation": "The other four are Superior, Michigan, Erie and Ontario."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सी उत्तर अमेरिका की पाँच ग्रेट लेक्स में से एक है?",
+    "options": [
+     "विक्टोरिया झील",
+     "लाडोगा झील",
+     "टिटिकाका झील",
+     "ह्यूरॉन झील"
+    ],
+    "explanation": "शेष चार सुपीरियर, मिशिगन, ईरी और ओंटारियो हैं।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖੀਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਉੱਤਰੀ ਅਮਰੀਕਾ ਦੀਆਂ ਪੰਜ ਗ੍ਰੇਟ ਲੇਕਸ ਵਿੱਚੋਂ ਇੱਕ ਹੈ?",
+    "options": [
+     "ਵਿਕਟੋਰੀਆ ਝੀਲ",
+     "ਲਾਡੋਗਾ ਝੀਲ",
+     "ਟਿਟੀਕਾਕਾ ਝੀਲ",
+     "ਹਿਊਰੋਨ ਝੀਲ"
+    ],
+    "explanation": "ਬਾਕੀ ਚਾਰ ਸੁਪੀਰੀਅਰ, ਮਿਸ਼ੀਗਨ, ਈਰੀ ਅਤੇ ਓਨਟਾਰੀਓ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-CASPIAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Lake and country)",
+    "options": [
+     "Lake Eyre — Sweden",
+     "Lake Vänern — Russia",
+     "Great Bear Lake — Canada",
+     "Lake Baikal — Indonesia"
+    ],
+    "explanation": "The correct pairs are: Great Bear Lake — Canada; Lake Eyre — Australia; Lake Vänern — Sweden; Lake Baikal — Russia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (झील और देश)",
+    "options": [
+     "आयर झील — स्वीडन",
+     "वेनर्न झील — रूस",
+     "ग्रेट बियर झील — कनाडा",
+     "बैकाल झील — इंडोनेशिया"
+    ],
+    "explanation": "सही युग्म: ग्रेट बियर झील — कनाडा; आयर झील — ऑस्ट्रेलिया; वेनर्न झील — स्वीडन; बैकाल झील — रूस।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਝੀਲ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਆਇਰ ਝੀਲ — ਸਵੀਡਨ",
+     "ਵੇਨਰਨ ਝੀਲ — ਰੂਸ",
+     "ਗ੍ਰੇਟ ਬੀਅਰ ਝੀਲ — ਕੈਨੇਡਾ",
+     "ਬੈਕਾਲ ਝੀਲ — ਇੰਡੋਨੇਸ਼ੀਆ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਗ੍ਰੇਟ ਬੀਅਰ ਝੀਲ — ਕੈਨੇਡਾ; ਆਇਰ ਝੀਲ — ਆਸਟਰੇਲੀਆ; ਵੇਨਰਨ ਝੀਲ — ਸਵੀਡਨ; ਬੈਕਾਲ ਝੀਲ — ਰੂਸ।"
+   }
+  },
+  "sourceIds": [
+   "CIA-MAJOR-LAKES"
+  ]
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-TITICACA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which lake lies high in the Andes Mountains?",
+    "options": [
+     "Lake Tanganyika",
+     "Lake Ontario",
+     "Lake Chad",
+     "Lake Titicaca"
+    ],
+    "explanation": "People there make boats and floating islands from totora reeds."
+   },
+   "hi": {
+    "stem": "एंडीज़ पर्वत में बहुत ऊँचाई पर कौन-सी झील है?",
+    "options": [
+     "टांगानिका झील",
+     "ओंटारियो झील",
+     "चाड झील",
+     "टिटिकाका झील"
+    ],
+    "explanation": "वहाँ के लोग टोटोरा नरकट से नावें और तैरते द्वीप बनाते हैं।"
+   },
+   "pa": {
+    "stem": "ਐਂਡੀਜ਼ ਪਹਾੜਾਂ ਵਿੱਚ ਬਹੁਤ ਉਚਾਈ ਉੱਤੇ ਕਿਹੜੀ ਝੀਲ ਹੈ?",
+    "options": [
+     "ਟਾਂਗਾਨੀਕਾ ਝੀਲ",
+     "ਓਨਟਾਰੀਓ ਝੀਲ",
+     "ਚਾਡ ਝੀਲ",
+     "ਟਿਟੀਕਾਕਾ ਝੀਲ"
+    ],
+    "explanation": "ਉੱਥੋਂ ਦੇ ਲੋਕ ਟੋਟੋਰਾ ਕਾਨਿਆਂ ਨਾਲ ਕਿਸ਼ਤੀਆਂ ਅਤੇ ਤੈਰਦੇ ਟਾਪੂ ਬਣਾਉਂਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-MALAWI": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which lake is also known as Lake Nyasa?",
+    "options": [
+     "Lake Malawi",
+     "Lake Victoria",
+     "Lake Tana",
+     "Lake Chad"
+    ],
+    "explanation": "It is the third largest lake in Africa."
+   },
+   "hi": {
+    "stem": "किस झील को न्यासा झील भी कहते हैं?",
+    "options": [
+     "मलावी झील",
+     "विक्टोरिया झील",
+     "ताना झील",
+     "चाड झील"
+    ],
+    "explanation": "यह अफ्रीका की तीसरी सबसे बड़ी झील है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੀ ਝੀਲ ਨੂੰ ਨਿਆਸਾ ਝੀਲ ਵੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਮਲਾਵੀ ਝੀਲ",
+     "ਵਿਕਟੋਰੀਆ ਝੀਲ",
+     "ਤਾਨਾ ਝੀਲ",
+     "ਚਾਡ ਝੀਲ"
+    ],
+    "explanation": "ਇਹ ਅਫ਼ਰੀਕਾ ਦੀ ਤੀਜੀ ਸਭ ਤੋਂ ਵੱਡੀ ਝੀਲ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-GREAT-BEAR": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Lake Titicaca\nB. Lake Toba\nC. Lake Baikal\nD. Lake Superior\n1. Largest volcanic lake\n2. Highest navigable lake\n3. Largest freshwater lake by area\n4. Deepest lake",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "Lake Titicaca — Highest navigable lake; Lake Toba — Largest volcanic lake; Lake Baikal — Deepest lake; Lake Superior — Largest freshwater lake by area."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. टिटिकाका झील\nB. टोबा झील\nC. बैकाल झील\nD. सुपीरियर झील\n1. सबसे बड़ी ज्वालामुखी झील\n2. सबसे ऊँची नौगम्य झील\n3. क्षेत्रफल में मीठे जल की सबसे बड़ी झील\n4. सबसे गहरी झील",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "टिटिकाका झील — सबसे ऊँची नौगम्य झील; टोबा झील — सबसे बड़ी ज्वालामुखी झील; बैकाल झील — सबसे गहरी झील; सुपीरियर झील — क्षेत्रफल में मीठे जल की सबसे बड़ी झील।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਟਿਟੀਕਾਕਾ ਝੀਲ\nB. ਟੋਬਾ ਝੀਲ\nC. ਬੈਕਾਲ ਝੀਲ\nD. ਸੁਪੀਰੀਅਰ ਝੀਲ\n1. ਸਭ ਤੋਂ ਵੱਡੀ ਜਵਾਲਾਮੁਖੀ ਝੀਲ\n2. ਸਭ ਤੋਂ ਉੱਚੀ ਜਹਾਜ਼ਰਾਨੀ ਵਾਲੀ ਝੀਲ\n3. ਖੇਤਰਫਲ ਵਿੱਚ ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਝੀਲ\n4. ਸਭ ਤੋਂ ਡੂੰਘੀ ਝੀਲ",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ਟਿਟੀਕਾਕਾ ਝੀਲ — ਸਭ ਤੋਂ ਉੱਚੀ ਜਹਾਜ਼ਰਾਨੀ ਵਾਲੀ ਝੀਲ; ਟੋਬਾ ਝੀਲ — ਸਭ ਤੋਂ ਵੱਡੀ ਜਵਾਲਾਮੁਖੀ ਝੀਲ; ਬੈਕਾਲ ਝੀਲ — ਸਭ ਤੋਂ ਡੂੰਘੀ ਝੀਲ; ਸੁਪੀਰੀਅਰ ਝੀਲ — ਖੇਤਰਫਲ ਵਿੱਚ ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਝੀਲ।"
+   }
+  },
+  "sourceIds": [
+   "CIA-MAJOR-LAKES"
+  ]
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-GREAT-SLAVE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Waterfall and country)",
+    "options": [
+     "Niagara Falls — Argentina and Brazil",
+     "Iguazu Falls — Zambia and Zimbabwe",
+     "Kaieteur Falls — Guyana",
+     "Angel Falls — USA and Canada"
+    ],
+    "explanation": "The correct pairs are: Kaieteur Falls — Guyana; Niagara Falls — USA and Canada; Iguazu Falls — Argentina and Brazil; Angel Falls — Venezuela."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (जलप्रपात और देश)",
+    "options": [
+     "नियाग्रा जलप्रपात — अर्जेंटीना और ब्राज़ील",
+     "इगुआज़ू जलप्रपात — ज़ाम्बिया और ज़िम्बाब्वे",
+     "काइटूर जलप्रपात — गुयाना",
+     "एंजेल जलप्रपात — अमेरिका और कनाडा"
+    ],
+    "explanation": "सही युग्म: काइटूर जलप्रपात — गुयाना; नियाग्रा जलप्रपात — अमेरिका और कनाडा; इगुआज़ू जलप्रपात — अर्जेंटीना और ब्राज़ील; एंजेल जलप्रपात — वेनेज़ुएला।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਝਰਨਾ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਨਿਆਗਰਾ ਝਰਨਾ — ਅਰਜਨਟੀਨਾ ਅਤੇ ਬ੍ਰਾਜ਼ੀਲ",
+     "ਇਗੁਆਜ਼ੂ ਝਰਨਾ — ਜ਼ੈਂਬੀਆ ਅਤੇ ਜ਼ਿੰਬਾਬਵੇ",
+     "ਕਾਇਟੂਰ ਝਰਨਾ — ਗੁਯਾਨਾ",
+     "ਐਂਜਲ ਝਰਨਾ — ਅਮਰੀਕਾ ਅਤੇ ਕੈਨੇਡਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕਾਇਟੂਰ ਝਰਨਾ — ਗੁਯਾਨਾ; ਨਿਆਗਰਾ ਝਰਨਾ — ਅਮਰੀਕਾ ਅਤੇ ਕੈਨੇਡਾ; ਇਗੁਆਜ਼ੂ ਝਰਨਾ — ਅਰਜਨਟੀਨਾ ਅਤੇ ਬ੍ਰਾਜ਼ੀਲ; ਐਂਜਲ ਝਰਨਾ — ਵੈਨੇਜ਼ੁਏਲਾ।"
+   }
+  }
+ },
+ "WGE-001-CP020-Q-VP01-LAKE-BALKHASH": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which lake of Kazakhstan has fresh water in its western part and salty water in its eastern part?",
+    "options": [
+     "Lake Baikal",
+     "Aral Sea",
+     "Lake Ladoga",
+     "Lake Balkhash"
+    ],
+    "explanation": "The Ili River brings fresh water into its western part."
+   },
+   "hi": {
+    "stem": "कज़ाख़स्तान की किस झील के पश्चिमी भाग का जल मीठा और पूर्वी भाग का जल खारा है?",
+    "options": [
+     "बैकाल झील",
+     "अरल सागर",
+     "लाडोगा झील",
+     "बाल्खाश झील"
+    ],
+    "explanation": "इली नदी इसके पश्चिमी भाग में मीठा जल लाती है।"
+   },
+   "pa": {
+    "stem": "ਕਜ਼ਾਖ਼ਸਤਾਨ ਦੀ ਕਿਹੜੀ ਝੀਲ ਦੇ ਪੱਛਮੀ ਹਿੱਸੇ ਦਾ ਪਾਣੀ ਮਿੱਠਾ ਅਤੇ ਪੂਰਬੀ ਹਿੱਸੇ ਦਾ ਪਾਣੀ ਖਾਰਾ ਹੈ?",
+    "options": [
+     "ਬੈਕਾਲ ਝੀਲ",
+     "ਅਰਾਲ ਸਾਗਰ",
+     "ਲਾਡੋਗਾ ਝੀਲ",
+     "ਬਾਲਖਾਸ਼ ਝੀਲ"
+    ],
+    "explanation": "ਇਲੀ ਦਰਿਆ ਇਸ ਦੇ ਪੱਛਮੀ ਹਿੱਸੇ ਵਿੱਚ ਮਿੱਠਾ ਪਾਣੀ ਲਿਆਉਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-GIBRALTAR": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which strait is known as the 'Key to the Mediterranean'?",
+    "options": [
+     "Strait of Hormuz",
+     "Bering Strait",
+     "Strait of Gibraltar",
+     "Strait of Malacca"
+    ],
+    "explanation": "It is the only natural passage between the Mediterranean Sea and the Atlantic Ocean."
+   },
+   "hi": {
+    "stem": "किस जलडमरूमध्य को 'भूमध्य सागर की कुंजी' कहा जाता है?",
+    "options": [
+     "होर्मुज़ जलडमरूमध्य",
+     "बेरिंग जलडमरूमध्य",
+     "जिब्राल्टर जलडमरूमध्य",
+     "मलक्का जलडमरूमध्य"
+    ],
+    "explanation": "यह भूमध्य सागर और अटलांटिक महासागर के बीच एकमात्र प्राकृतिक मार्ग है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਜਲਡਮਰੂ ਨੂੰ 'ਭੂ-ਮੱਧ ਸਾਗਰ ਦੀ ਕੁੰਜੀ' ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਹੋਰਮੁਜ਼ ਜਲਡਮਰੂ",
+     "ਬੇਰਿੰਗ ਜਲਡਮਰੂ",
+     "ਜਿਬਰਾਲਟਰ ਜਲਡਮਰੂ",
+     "ਮਲੱਕਾ ਜਲਡਮਰੂ"
+    ],
+    "explanation": "ਇਹ ਭੂ-ਮੱਧ ਸਾਗਰ ਅਤੇ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਵਿਚਕਾਰ ਇੱਕੋ-ਇੱਕ ਕੁਦਰਤੀ ਰਾਹ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-HORMUZ": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Ships carrying oil from Kuwait to the open sea must pass through which strait?",
+    "options": [
+     "Bab el-Mandeb",
+     "Strait of Hormuz",
+     "Strait of Gibraltar",
+     "Bosporus"
+    ],
+    "explanation": "Hormuz is the only sea route out of the Persian Gulf."
+   },
+   "hi": {
+    "stem": "कुवैत से खुले समुद्र की ओर तेल ले जाने वाले जहाज़ों को किस जलडमरूमध्य से गुज़रना पड़ता है?",
+    "options": [
+     "बाब-अल-मंदेब",
+     "होर्मुज़ जलडमरूमध्य",
+     "जिब्राल्टर जलडमरूमध्य",
+     "बॉस्फोरस"
+    ],
+    "explanation": "फ़ारस की खाड़ी से बाहर निकलने का एकमात्र समुद्री मार्ग होर्मुज़ है।"
+   },
+   "pa": {
+    "stem": "ਕੁਵੈਤ ਤੋਂ ਖੁੱਲ੍ਹੇ ਸਮੁੰਦਰ ਵੱਲ ਤੇਲ ਲਿਜਾਣ ਵਾਲੇ ਜਹਾਜ਼ਾਂ ਨੂੰ ਕਿਹੜੇ ਜਲਡਮਰੂ ਵਿੱਚੋਂ ਲੰਘਣਾ ਪੈਂਦਾ ਹੈ?",
+    "options": [
+     "ਬਾਬ-ਅਲ-ਮੰਦੇਬ",
+     "ਹੋਰਮੁਜ਼ ਜਲਡਮਰੂ",
+     "ਜਿਬਰਾਲਟਰ ਜਲਡਮਰੂ",
+     "ਬੋਸਫੋਰਸ"
+    ],
+    "explanation": "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਤੋਂ ਬਾਹਰ ਨਿਕਲਣ ਦਾ ਇੱਕੋ-ਇੱਕ ਸਮੁੰਦਰੀ ਰਾਹ ਹੋਰਮੁਜ਼ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-BAB-EL-MANDEB": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which strait lies between Yemen and Djibouti?",
+    "options": [
+     "Strait of Hormuz",
+     "Bab el-Mandeb",
+     "Strait of Messina",
+     "Dardanelles"
+    ],
+    "explanation": "It connects the Red Sea with the Gulf of Aden."
+   },
+   "hi": {
+    "stem": "यमन और जिबूती के बीच कौन-सा जलडमरूमध्य है?",
+    "options": [
+     "होर्मुज़ जलडमरूमध्य",
+     "बाब-अल-मंदेब",
+     "मेसिना जलडमरूमध्य",
+     "डार्डानेल्स"
+    ],
+    "explanation": "यह लाल सागर को अदन की खाड़ी से जोड़ता है।"
+   },
+   "pa": {
+    "stem": "ਯਮਨ ਅਤੇ ਜਿਬੂਤੀ ਵਿਚਕਾਰ ਕਿਹੜਾ ਜਲਡਮਰੂ ਹੈ?",
+    "options": [
+     "ਹੋਰਮੁਜ਼ ਜਲਡਮਰੂ",
+     "ਬਾਬ-ਅਲ-ਮੰਦੇਬ",
+     "ਮੇਸੀਨਾ ਜਲਡਮਰੂ",
+     "ਡਾਰਡਾਨੇਲਜ਼"
+    ],
+    "explanation": "ਇਹ ਲਾਲ ਸਾਗਰ ਨੂੰ ਅਦਨ ਦੀ ਖਾੜੀ ਨਾਲ ਜੋੜਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-MALACCA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Bosporus\nB. Dover Strait\nC. Bab el-Mandeb\nD. Strait of Malacca\n1. English Channel and North Sea\n2. Black Sea and Sea of Marmara\n3. Red Sea and Gulf of Aden\n4. Andaman Sea and South China Sea",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "Bosporus — Black Sea and Sea of Marmara; Dover Strait — English Channel and North Sea; Bab el-Mandeb — Red Sea and Gulf of Aden; Strait of Malacca — Andaman Sea and South China Sea."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. बॉस्फोरस\nB. डोवर जलडमरूमध्य\nC. बाब-अल-मंदेब\nD. मलक्का जलडमरूमध्य\n1. इंग्लिश चैनल और उत्तरी सागर\n2. काला सागर और मरमरा सागर\n3. लाल सागर और अदन की खाड़ी\n4. अंडमान सागर और दक्षिण चीन सागर",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "बॉस्फोरस — काला सागर और मरमरा सागर; डोवर जलडमरूमध्य — इंग्लिश चैनल और उत्तरी सागर; बाब-अल-मंदेब — लाल सागर और अदन की खाड़ी; मलक्का जलडमरूमध्य — अंडमान सागर और दक्षिण चीन सागर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਬੋਸਫੋਰਸ\nB. ਡੋਵਰ ਜਲਡਮਰੂ\nC. ਬਾਬ-ਅਲ-ਮੰਦੇਬ\nD. ਮਲੱਕਾ ਜਲਡਮਰੂ\n1. ਇੰਗਲਿਸ਼ ਚੈਨਲ ਅਤੇ ਉੱਤਰੀ ਸਾਗਰ\n2. ਕਾਲਾ ਸਾਗਰ ਅਤੇ ਮਾਰਮਾਰਾ ਸਾਗਰ\n3. ਲਾਲ ਸਾਗਰ ਅਤੇ ਅਦਨ ਦੀ ਖਾੜੀ\n4. ਅੰਡੇਮਾਨ ਸਾਗਰ ਅਤੇ ਦੱਖਣੀ ਚੀਨ ਸਾਗਰ",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "ਬੋਸਫੋਰਸ — ਕਾਲਾ ਸਾਗਰ ਅਤੇ ਮਾਰਮਾਰਾ ਸਾਗਰ; ਡੋਵਰ ਜਲਡਮਰੂ — ਇੰਗਲਿਸ਼ ਚੈਨਲ ਅਤੇ ਉੱਤਰੀ ਸਾਗਰ; ਬਾਬ-ਅਲ-ਮੰਦੇਬ — ਲਾਲ ਸਾਗਰ ਅਤੇ ਅਦਨ ਦੀ ਖਾੜੀ; ਮਲੱਕਾ ਜਲਡਮਰੂ — ਅੰਡੇਮਾਨ ਸਾਗਰ ਅਤੇ ਦੱਖਣੀ ਚੀਨ ਸਾਗਰ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-BERING": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which strait separates Russia from Alaska (USA)?",
+    "options": [
+     "Davis Strait",
+     "Bering Strait",
+     "Torres Strait",
+     "Strait of Magellan"
+    ],
+    "explanation": "The International Date Line passes through this strait."
+   },
+   "hi": {
+    "stem": "कौन-सा जलडमरूमध्य रूस को अलास्का (अमेरिका) से अलग करता है?",
+    "options": [
+     "डेविस जलडमरूमध्य",
+     "बेरिंग जलडमरूमध्य",
+     "टोरेस जलडमरूमध्य",
+     "मैगलन जलडमरूमध्य"
+    ],
+    "explanation": "अंतरराष्ट्रीय तिथि रेखा इसी जलडमरूमध्य से गुज़रती है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜਾ ਜਲਡਮਰੂ ਰੂਸ ਨੂੰ ਅਲਾਸਕਾ (ਅਮਰੀਕਾ) ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ?",
+    "options": [
+     "ਡੇਵਿਸ ਜਲਡਮਰੂ",
+     "ਬੇਰਿੰਗ ਜਲਡਮਰੂ",
+     "ਟੋਰੇਸ ਜਲਡਮਰੂ",
+     "ਮੈਗਲਨ ਜਲਡਮਰੂ"
+    ],
+    "explanation": "ਕੌਮਾਂਤਰੀ ਤਾਰੀਖ਼ ਰੇਖਾ ਇਸੇ ਜਲਡਮਰੂ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-BOSPORUS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Kiel Canal\nB. Suez Canal\nC. Corinth Canal\nD. Panama Canal\n1. Egypt\n2. Germany\n3. Greece\n4. Panama",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-1, C-3, D-2",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "Kiel Canal — Germany; Suez Canal — Egypt; Corinth Canal — Greece; Panama Canal — Panama."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. कील नहर\nB. स्वेज़ नहर\nC. कोरिंथ नहर\nD. पनामा नहर\n1. मिस्र\n2. जर्मनी\n3. यूनान\n4. पनामा",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-1, C-3, D-2",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "कील नहर — जर्मनी; स्वेज़ नहर — मिस्र; कोरिंथ नहर — यूनान; पनामा नहर — पनामा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕੀਲ ਨਹਿਰ\nB. ਸੁਏਜ਼ ਨਹਿਰ\nC. ਕੋਰਿੰਥ ਨਹਿਰ\nD. ਪਨਾਮਾ ਨਹਿਰ\n1. ਮਿਸਰ\n2. ਜਰਮਨੀ\n3. ਯੂਨਾਨ\n4. ਪਨਾਮਾ",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-4, B-1, C-3, D-2",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "ਕੀਲ ਨਹਿਰ — ਜਰਮਨੀ; ਸੁਏਜ਼ ਨਹਿਰ — ਮਿਸਰ; ਕੋਰਿੰਥ ਨਹਿਰ — ਯੂਨਾਨ; ਪਨਾਮਾ ਨਹਿਰ — ਪਨਾਮਾ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-DARDANELLES": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Strait and the water bodies it joins)",
+    "options": [
+     "Bosporus — Atlantic Ocean and Mediterranean Sea",
+     "Strait of Gibraltar — English Channel and North Sea",
+     "Dover Strait — Andaman Sea and South China Sea",
+     "Bab el-Mandeb — Red Sea and Gulf of Aden"
+    ],
+    "explanation": "The correct pairs are: Bab el-Mandeb — Red Sea and Gulf of Aden; Bosporus — Black Sea and Sea of Marmara; Strait of Gibraltar — Atlantic Ocean and Mediterranean Sea; Dover Strait — English Channel and North Sea."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (जलडमरूमध्य और उससे जुड़ने वाले जलभाग)",
+    "options": [
+     "बॉस्फोरस — अटलांटिक महासागर और भूमध्य सागर",
+     "जिब्राल्टर जलडमरूमध्य — इंग्लिश चैनल और उत्तरी सागर",
+     "डोवर जलडमरूमध्य — अंडमान सागर और दक्षिण चीन सागर",
+     "बाब-अल-मंदेब — लाल सागर और अदन की खाड़ी"
+    ],
+    "explanation": "सही युग्म: बाब-अल-मंदेब — लाल सागर और अदन की खाड़ी; बॉस्फोरस — काला सागर और मरमरा सागर; जिब्राल्टर जलडमरूमध्य — अटलांटिक महासागर और भूमध्य सागर; डोवर जलडमरूमध्य — इंग्लिश चैनल और उत्तरी सागर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਜਲਡਮਰੂ ਅਤੇ ਉਸ ਨਾਲ ਜੁੜਨ ਵਾਲੇ ਸਾਗਰ)",
+    "options": [
+     "ਬੋਸਫੋਰਸ — ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਅਤੇ ਭੂ-ਮੱਧ ਸਾਗਰ",
+     "ਜਿਬਰਾਲਟਰ ਜਲਡਮਰੂ — ਇੰਗਲਿਸ਼ ਚੈਨਲ ਅਤੇ ਉੱਤਰੀ ਸਾਗਰ",
+     "ਡੋਵਰ ਜਲਡਮਰੂ — ਅੰਡੇਮਾਨ ਸਾਗਰ ਅਤੇ ਦੱਖਣੀ ਚੀਨ ਸਾਗਰ",
+     "ਬਾਬ-ਅਲ-ਮੰਦੇਬ — ਲਾਲ ਸਾਗਰ ਅਤੇ ਅਦਨ ਦੀ ਖਾੜੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਬਾਬ-ਅਲ-ਮੰਦੇਬ — ਲਾਲ ਸਾਗਰ ਅਤੇ ਅਦਨ ਦੀ ਖਾੜੀ; ਬੋਸਫੋਰਸ — ਕਾਲਾ ਸਾਗਰ ਅਤੇ ਮਾਰਮਾਰਾ ਸਾਗਰ; ਜਿਬਰਾਲਟਰ ਜਲਡਮਰੂ — ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਅਤੇ ਭੂ-ਮੱਧ ਸਾਗਰ; ਡੋਵਰ ਜਲਡਮਰੂ — ਇੰਗਲਿਸ਼ ਚੈਨਲ ਅਤੇ ਉੱਤਰੀ ਸਾਗਰ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-DOVER": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which strait is the narrowest part of the English Channel?",
+    "options": [
+     "Dover Strait",
+     "Bass Strait",
+     "Cook Strait",
+     "Korea Strait"
+    ],
+    "explanation": "England and France are only about 33 km apart here."
+   },
+   "hi": {
+    "stem": "इंग्लिश चैनल का सबसे सँकरा भाग कौन-सा जलडमरूमध्य है?",
+    "options": [
+     "डोवर जलडमरूमध्य",
+     "बास जलडमरूमध्य",
+     "कुक जलडमरूमध्य",
+     "कोरिया जलडमरूमध्य"
+    ],
+    "explanation": "यहाँ इंग्लैंड और फ्रांस के बीच दूरी केवल लगभग 33 कि.मी. है।"
+   },
+   "pa": {
+    "stem": "ਇੰਗਲਿਸ਼ ਚੈਨਲ ਦਾ ਸਭ ਤੋਂ ਤੰਗ ਹਿੱਸਾ ਕਿਹੜਾ ਜਲਡਮਰੂ ਹੈ?",
+    "options": [
+     "ਡੋਵਰ ਜਲਡਮਰੂ",
+     "ਬਾਸ ਜਲਡਮਰੂ",
+     "ਕੁੱਕ ਜਲਡਮਰੂ",
+     "ਕੋਰੀਆ ਜਲਡਮਰੂ"
+    ],
+    "explanation": "ਇੱਥੇ ਇੰਗਲੈਂਡ ਅਤੇ ਫ਼ਰਾਂਸ ਵਿਚਕਾਰ ਦੂਰੀ ਸਿਰਫ਼ ਲਗਭਗ 33 ਕਿ.ਮੀ. ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-SUNDA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The Krakatoa volcano lies in which strait?",
+    "options": [
+     "Lombok Strait",
+     "Strait of Malacca",
+     "Torres Strait",
+     "Sunda Strait"
+    ],
+    "explanation": "The Sunda Strait lies between Java and Sumatra."
+   },
+   "hi": {
+    "stem": "क्राकातोआ ज्वालामुखी किस जलडमरूमध्य में है?",
+    "options": [
+     "लोम्बोक जलडमरूमध्य",
+     "मलक्का जलडमरूमध्य",
+     "टोरेस जलडमरूमध्य",
+     "सुंडा जलडमरूमध्य"
+    ],
+    "explanation": "सुंडा जलडमरूमध्य जावा और सुमात्रा के बीच है।"
+   },
+   "pa": {
+    "stem": "ਕ੍ਰਾਕਾਤੋਆ ਜਵਾਲਾਮੁਖੀ ਕਿਹੜੇ ਜਲਡਮਰੂ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਲੋਮਬੋਕ ਜਲਡਮਰੂ",
+     "ਮਲੱਕਾ ਜਲਡਮਰੂ",
+     "ਟੋਰੇਸ ਜਲਡਮਰੂ",
+     "ਸੁੰਡਾ ਜਲਡਮਰੂ"
+    ],
+    "explanation": "ਸੁੰਡਾ ਜਲਡਮਰੂ ਜਾਵਾ ਅਤੇ ਸੁਮਾਤਰਾ ਵਿਚਕਾਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-LOMBOK": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Lombok Strait\nB. Korea Strait\nC. Sunda Strait\nD. Bass Strait\n1. Bali and Lombok\n2. Java and Sumatra\n3. Australia and Tasmania\n4. South Korea and Japan",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "Lombok Strait — Bali and Lombok; Korea Strait — South Korea and Japan; Sunda Strait — Java and Sumatra; Bass Strait — Australia and Tasmania."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. लोम्बोक जलडमरूमध्य\nB. कोरिया जलडमरूमध्य\nC. सुंडा जलडमरूमध्य\nD. बास जलडमरूमध्य\n1. बाली और लोम्बोक\n2. जावा और सुमात्रा\n3. ऑस्ट्रेलिया और तस्मानिया\n4. दक्षिण कोरिया और जापान",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "लोम्बोक जलडमरूमध्य — बाली और लोम्बोक; कोरिया जलडमरूमध्य — दक्षिण कोरिया और जापान; सुंडा जलडमरूमध्य — जावा और सुमात्रा; बास जलडमरूमध्य — ऑस्ट्रेलिया और तस्मानिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਲੋਮਬੋਕ ਜਲਡਮਰੂ\nB. ਕੋਰੀਆ ਜਲਡਮਰੂ\nC. ਸੁੰਡਾ ਜਲਡਮਰੂ\nD. ਬਾਸ ਜਲਡਮਰੂ\n1. ਬਾਲੀ ਅਤੇ ਲੋਮਬੋਕ\n2. ਜਾਵਾ ਅਤੇ ਸੁਮਾਤਰਾ\n3. ਆਸਟਰੇਲੀਆ ਅਤੇ ਤਸਮਾਨੀਆ\n4. ਦੱਖਣੀ ਕੋਰੀਆ ਅਤੇ ਜਪਾਨ",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "ਲੋਮਬੋਕ ਜਲਡਮਰੂ — ਬਾਲੀ ਅਤੇ ਲੋਮਬੋਕ; ਕੋਰੀਆ ਜਲਡਮਰੂ — ਦੱਖਣੀ ਕੋਰੀਆ ਅਤੇ ਜਪਾਨ; ਸੁੰਡਾ ਜਲਡਮਰੂ — ਜਾਵਾ ਅਤੇ ਸੁਮਾਤਰਾ; ਬਾਸ ਜਲਡਮਰੂ — ਆਸਟਰੇਲੀਆ ਅਤੇ ਤਸਮਾਨੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-TORRES": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which strait lies between Australia and the island of New Guinea?",
+    "options": [
+     "Bass Strait",
+     "Cook Strait",
+     "Sunda Strait",
+     "Torres Strait"
+    ],
+    "explanation": "It joins the Coral Sea with the Arafura Sea."
+   },
+   "hi": {
+    "stem": "ऑस्ट्रेलिया और न्यू गिनी द्वीप के बीच कौन-सा जलडमरूमध्य है?",
+    "options": [
+     "बास जलडमरूमध्य",
+     "कुक जलडमरूमध्य",
+     "सुंडा जलडमरूमध्य",
+     "टोरेस जलडमरूमध्य"
+    ],
+    "explanation": "यह कोरल सागर को अराफ़ुरा सागर से जोड़ता है।"
+   },
+   "pa": {
+    "stem": "ਆਸਟਰੇਲੀਆ ਅਤੇ ਨਿਊ ਗਿਨੀ ਟਾਪੂ ਵਿਚਕਾਰ ਕਿਹੜਾ ਜਲਡਮਰੂ ਹੈ?",
+    "options": [
+     "ਬਾਸ ਜਲਡਮਰੂ",
+     "ਕੁੱਕ ਜਲਡਮਰੂ",
+     "ਸੁੰਡਾ ਜਲਡਮਰੂ",
+     "ਟੋਰੇਸ ਜਲਡਮਰੂ"
+    ],
+    "explanation": "ਇਹ ਕੋਰਲ ਸਾਗਰ ਨੂੰ ਅਰਾਫੁਰਾ ਸਾਗਰ ਨਾਲ ਜੋੜਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-MAGELLAN": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which strait near the southern tip of South America is named after a Portuguese sailor?",
+    "options": [
+     "Davis Strait",
+     "Cook Strait",
+     "Bering Strait",
+     "Strait of Magellan"
+    ],
+    "explanation": "Ferdinand Magellan sailed through it in 1520."
+   },
+   "hi": {
+    "stem": "दक्षिण अमेरिका के दक्षिणी छोर के पास किस जलडमरूमध्य का नाम एक पुर्तगाली नाविक पर रखा गया है?",
+    "options": [
+     "डेविस जलडमरूमध्य",
+     "कुक जलडमरूमध्य",
+     "बेरिंग जलडमरूमध्य",
+     "मैगलन जलडमरूमध्य"
+    ],
+    "explanation": "फ़र्डिनेंड मैगलन 1520 में यहाँ से गुज़रे थे।"
+   },
+   "pa": {
+    "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਦੱਖਣੀ ਸਿਰੇ ਨੇੜੇ ਕਿਹੜੇ ਜਲਡਮਰੂ ਦਾ ਨਾਂ ਇੱਕ ਪੁਰਤਗਾਲੀ ਮਲਾਹ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ?",
+    "options": [
+     "ਡੇਵਿਸ ਜਲਡਮਰੂ",
+     "ਕੁੱਕ ਜਲਡਮਰੂ",
+     "ਬੇਰਿੰਗ ਜਲਡਮਰੂ",
+     "ਮੈਗਲਨ ਜਲਡਮਰੂ"
+    ],
+    "explanation": "ਫਰਡੀਨੈਂਡ ਮੈਗਲਨ 1520 ਵਿੱਚ ਇੱਥੋਂ ਲੰਘੇ ਸਨ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-MOZAMBIQUE-CHANNEL": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which channel lies between Madagascar and the mainland of Africa?",
+    "options": [
+     "Mozambique Channel",
+     "English Channel",
+     "Yucatán Channel",
+     "Bristol Channel"
+    ],
+    "explanation": "It is a part of the Indian Ocean."
+   },
+   "hi": {
+    "stem": "मेडागास्कर और अफ्रीका की मुख्य भूमि के बीच कौन-सा चैनल है?",
+    "options": [
+     "मोज़ाम्बिक चैनल",
+     "इंग्लिश चैनल",
+     "युकाटन चैनल",
+     "ब्रिस्टल चैनल"
+    ],
+    "explanation": "यह हिंद महासागर का भाग है।"
+   },
+   "pa": {
+    "stem": "ਮੈਡਾਗਾਸਕਰ ਅਤੇ ਅਫ਼ਰੀਕਾ ਦੀ ਮੁੱਖ ਧਰਤੀ ਵਿਚਕਾਰ ਕਿਹੜਾ ਚੈਨਲ ਹੈ?",
+    "options": [
+     "ਮੋਜ਼ਾਮਬੀਕ ਚੈਨਲ",
+     "ਇੰਗਲਿਸ਼ ਚੈਨਲ",
+     "ਯੁਕਾਤਾਨ ਚੈਨਲ",
+     "ਬ੍ਰਿਸਟਲ ਚੈਨਲ"
+    ],
+    "explanation": "ਇਹ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਦਾ ਹਿੱਸਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-KOREA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Strait and the lands it separates)",
+    "options": [
+     "Sunda Strait — Australia and Tasmania",
+     "Cook Strait — South Korea and Japan",
+     "Lombok Strait — Bali and Lombok",
+     "Bass Strait — North and South Islands of New Zealand"
+    ],
+    "explanation": "The correct pairs are: Lombok Strait — Bali and Lombok; Sunda Strait — Java and Sumatra; Cook Strait — North and South Islands of New Zealand; Bass Strait — Australia and Tasmania."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (जलडमरूमध्य और उससे अलग होने वाले भूभाग)",
+    "options": [
+     "सुंडा जलडमरूमध्य — ऑस्ट्रेलिया और तस्मानिया",
+     "कुक जलडमरूमध्य — दक्षिण कोरिया और जापान",
+     "लोम्बोक जलडमरूमध्य — बाली और लोम्बोक",
+     "बास जलडमरूमध्य — न्यूज़ीलैंड के उत्तरी और दक्षिणी द्वीप"
+    ],
+    "explanation": "सही युग्म: लोम्बोक जलडमरूमध्य — बाली और लोम्बोक; सुंडा जलडमरूमध्य — जावा और सुमात्रा; कुक जलडमरूमध्य — न्यूज़ीलैंड के उत्तरी और दक्षिणी द्वीप; बास जलडमरूमध्य — ऑस्ट्रेलिया और तस्मानिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਜਲਡਮਰੂ ਅਤੇ ਉਸ ਨਾਲ ਵੱਖ ਹੋਣ ਵਾਲੇ ਇਲਾਕੇ)",
+    "options": [
+     "ਸੁੰਡਾ ਜਲਡਮਰੂ — ਆਸਟਰੇਲੀਆ ਅਤੇ ਤਸਮਾਨੀਆ",
+     "ਕੁੱਕ ਜਲਡਮਰੂ — ਦੱਖਣੀ ਕੋਰੀਆ ਅਤੇ ਜਪਾਨ",
+     "ਲੋਮਬੋਕ ਜਲਡਮਰੂ — ਬਾਲੀ ਅਤੇ ਲੋਮਬੋਕ",
+     "ਬਾਸ ਜਲਡਮਰੂ — ਨਿਊਜ਼ੀਲੈਂਡ ਦੇ ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਟਾਪੂ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਲੋਮਬੋਕ ਜਲਡਮਰੂ — ਬਾਲੀ ਅਤੇ ਲੋਮਬੋਕ; ਸੁੰਡਾ ਜਲਡਮਰੂ — ਜਾਵਾ ਅਤੇ ਸੁਮਾਤਰਾ; ਕੁੱਕ ਜਲਡਮਰੂ — ਨਿਊਜ਼ੀਲੈਂਡ ਦੇ ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਟਾਪੂ; ਬਾਸ ਜਲਡਮਰੂ — ਆਸਟਰੇਲੀਆ ਅਤੇ ਤਸਮਾਨੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-TAIWAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which strait lies between Taiwan and mainland China?",
+    "options": [
+     "Korea Strait",
+     "Luzon Strait",
+     "Taiwan Strait",
+     "Palk Strait"
+    ],
+    "explanation": "It joins the East China Sea with the South China Sea."
+   },
+   "hi": {
+    "stem": "ताइवान और चीन की मुख्य भूमि के बीच कौन-सा जलडमरूमध्य है?",
+    "options": [
+     "कोरिया जलडमरूमध्य",
+     "लूज़ॉन जलडमरूमध्य",
+     "ताइवान जलडमरूमध्य",
+     "पाक जलडमरूमध्य"
+    ],
+    "explanation": "यह पूर्वी चीन सागर को दक्षिण चीन सागर से जोड़ता है।"
+   },
+   "pa": {
+    "stem": "ਤਾਈਵਾਨ ਅਤੇ ਚੀਨ ਦੀ ਮੁੱਖ ਧਰਤੀ ਵਿਚਕਾਰ ਕਿਹੜਾ ਜਲਡਮਰੂ ਹੈ?",
+    "options": [
+     "ਕੋਰੀਆ ਜਲਡਮਰੂ",
+     "ਲੂਜ਼ੋਨ ਜਲਡਮਰੂ",
+     "ਤਾਈਵਾਨ ਜਲਡਮਰੂ",
+     "ਪਾਕ ਜਲਡਮਰੂ"
+    ],
+    "explanation": "ਇਹ ਪੂਰਬੀ ਚੀਨ ਸਾਗਰ ਨੂੰ ਦੱਖਣੀ ਚੀਨ ਸਾਗਰ ਨਾਲ ਜੋੜਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP017-Q-VP01-PASSAGE-MESSINA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which strait lies between Sicily and the mainland of Italy?",
+    "options": [
+     "Strait of Messina",
+     "Strait of Gibraltar",
+     "Dardanelles",
+     "Dover Strait"
+    ],
+    "explanation": "Sicily is the largest island in the Mediterranean Sea."
+   },
+   "hi": {
+    "stem": "सिसिली और इटली की मुख्य भूमि के बीच कौन-सा जलडमरूमध्य है?",
+    "options": [
+     "मेसिना जलडमरूमध्य",
+     "जिब्राल्टर जलडमरूमध्य",
+     "डार्डानेल्स",
+     "डोवर जलडमरूमध्य"
+    ],
+    "explanation": "सिसिली भूमध्य सागर का सबसे बड़ा द्वीप है।"
+   },
+   "pa": {
+    "stem": "ਸਿਸਲੀ ਅਤੇ ਇਟਲੀ ਦੀ ਮੁੱਖ ਧਰਤੀ ਵਿਚਕਾਰ ਕਿਹੜਾ ਜਲਡਮਰੂ ਹੈ?",
+    "options": [
+     "ਮੇਸੀਨਾ ਜਲਡਮਰੂ",
+     "ਜਿਬਰਾਲਟਰ ਜਲਡਮਰੂ",
+     "ਡਾਰਡਾਨੇਲਜ਼",
+     "ਡੋਵਰ ਜਲਡਮਰੂ"
+    ],
+    "explanation": "ਸਿਸਲੀ ਭੂ-ਮੱਧ ਸਾਗਰ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਟਾਪੂ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP016-Q-VP01-CURRENT-NORTH-ATLANTIC-DRIFT": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Peru Current\nB. Labrador Current\nC. Canary Current\nD. Brazil Current\n1. Eastern Canada\n2. North-western Africa\n3. Eastern South America\n4. Western South America",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "Peru Current — Western South America; Labrador Current — Eastern Canada; Canary Current — North-western Africa; Brazil Current — Eastern South America."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. पेरू धारा\nB. लैब्राडोर धारा\nC. कैनरी धारा\nD. ब्राज़ील धारा\n1. पूर्वी कनाडा\n2. उत्तर-पश्चिमी अफ्रीका\n3. पूर्वी दक्षिण अमेरिका\n4. पश्चिमी दक्षिण अमेरिका",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "पेरू धारा — पश्चिमी दक्षिण अमेरिका; लैब्राडोर धारा — पूर्वी कनाडा; कैनरी धारा — उत्तर-पश्चिमी अफ्रीका; ब्राज़ील धारा — पूर्वी दक्षिण अमेरिका।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਪੇਰੂ ਧਾਰਾ\nB. ਲੈਬਰਾਡੋਰ ਧਾਰਾ\nC. ਕੈਨਰੀ ਧਾਰਾ\nD. ਬ੍ਰਾਜ਼ੀਲ ਧਾਰਾ\n1. ਪੂਰਬੀ ਕੈਨੇਡਾ\n2. ਉੱਤਰ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ\n3. ਦੱਖਣੀ ਅਮਰੀਕਾ ਦਾ ਪੂਰਬੀ ਪਾਸਾ\n4. ਦੱਖਣੀ ਅਮਰੀਕਾ ਦਾ ਪੱਛਮੀ ਪਾਸਾ",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-4, C-1, D-3"
+    ],
+    "explanation": "ਪੇਰੂ ਧਾਰਾ — ਦੱਖਣੀ ਅਮਰੀਕਾ ਦਾ ਪੱਛਮੀ ਪਾਸਾ; ਲੈਬਰਾਡੋਰ ਧਾਰਾ — ਪੂਰਬੀ ਕੈਨੇਡਾ; ਕੈਨਰੀ ਧਾਰਾ — ਉੱਤਰ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ; ਬ੍ਰਾਜ਼ੀਲ ਧਾਰਾ — ਦੱਖਣੀ ਅਮਰੀਕਾ ਦਾ ਪੂਰਬੀ ਪਾਸਾ।"
+   }
+  }
+ },
+ "WGE-001-CP016-Q-VP01-CURRENT-KUROSHIO": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which warm current is also called the Japan Current?",
+    "options": [
+     "Kuroshio Current",
+     "Oyashio Current",
+     "California Current",
+     "Labrador Current"
+    ],
+    "explanation": "It is also known as the 'Black Stream' because of its dark blue water."
+   },
+   "hi": {
+    "stem": "किस गर्म धारा को जापान धारा भी कहते हैं?",
+    "options": [
+     "कुरोशियो धारा",
+     "ओयाशियो धारा",
+     "कैलिफ़ोर्निया धारा",
+     "लैब्राडोर धारा"
+    ],
+    "explanation": "गहरे नीले जल के कारण इसे 'काली धारा' भी कहते हैं।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੀ ਗਰਮ ਧਾਰਾ ਨੂੰ ਜਪਾਨ ਧਾਰਾ ਵੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਕੁਰੋਸ਼ਿਓ ਧਾਰਾ",
+     "ਓਯਾਸ਼ਿਓ ਧਾਰਾ",
+     "ਕੈਲੀਫੋਰਨੀਆ ਧਾਰਾ",
+     "ਲੈਬਰਾਡੋਰ ਧਾਰਾ"
+    ],
+    "explanation": "ਗੂੜ੍ਹੇ ਨੀਲੇ ਪਾਣੀ ਕਾਰਨ ਇਸ ਨੂੰ 'ਕਾਲੀ ਧਾਰਾ' ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP016-Q-VP01-CURRENT-CALIFORNIA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which cold current helps to cause the summer fog of San Francisco?",
+    "options": [
+     "Benguela Current",
+     "Oyashio Current",
+     "California Current",
+     "Peru Current"
+    ],
+    "explanation": "It flows south along the western coast of the USA."
+   },
+   "hi": {
+    "stem": "सैन फ़्रांसिस्को के ग्रीष्मकालीन कोहरे में किस ठंडी धारा की भूमिका है?",
+    "options": [
+     "बेंगुएला धारा",
+     "ओयाशियो धारा",
+     "कैलिफ़ोर्निया धारा",
+     "पेरू धारा"
+    ],
+    "explanation": "यह अमेरिका के पश्चिमी तट के साथ दक्षिण की ओर बहती है।"
+   },
+   "pa": {
+    "stem": "ਸਾਨ ਫਰਾਂਸਿਸਕੋ ਦੀ ਗਰਮੀਆਂ ਦੀ ਧੁੰਦ ਵਿੱਚ ਕਿਹੜੀ ਠੰਢੀ ਧਾਰਾ ਦਾ ਹੱਥ ਹੈ?",
+    "options": [
+     "ਬੇਂਗੁਏਲਾ ਧਾਰਾ",
+     "ਓਯਾਸ਼ਿਓ ਧਾਰਾ",
+     "ਕੈਲੀਫੋਰਨੀਆ ਧਾਰਾ",
+     "ਪੇਰੂ ਧਾਰਾ"
+    ],
+    "explanation": "ਇਹ ਅਮਰੀਕਾ ਦੇ ਪੱਛਮੀ ਤੱਟ ਨਾਲ ਦੱਖਣ ਵੱਲ ਵਗਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP016-Q-VP01-CURRENT-PERU-HUMBOLDT": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Benguela Current\nB. California Current\nC. Peru Current\nD. Canary Current\n1. Western Sahara\n2. Atacama Desert\n3. Desert of Baja California\n4. Namib Desert",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "Benguela Current — Namib Desert; California Current — Desert of Baja California; Peru Current — Atacama Desert; Canary Current — Western Sahara."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. बेंगुएला धारा\nB. कैलिफ़ोर्निया धारा\nC. पेरू धारा\nD. कैनरी धारा\n1. पश्चिमी सहारा\n2. अटाकामा मरुस्थल\n3. बाहा कैलिफ़ोर्निया का मरुस्थल\n4. नामीब मरुस्थल",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "बेंगुएला धारा — नामीब मरुस्थल; कैलिफ़ोर्निया धारा — बाहा कैलिफ़ोर्निया का मरुस्थल; पेरू धारा — अटाकामा मरुस्थल; कैनरी धारा — पश्चिमी सहारा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਬੇਂਗੁਏਲਾ ਧਾਰਾ\nB. ਕੈਲੀਫੋਰਨੀਆ ਧਾਰਾ\nC. ਪੇਰੂ ਧਾਰਾ\nD. ਕੈਨਰੀ ਧਾਰਾ\n1. ਪੱਛਮੀ ਸਹਾਰਾ\n2. ਅਟਾਕਾਮਾ ਮਾਰੂਥਲ\n3. ਬਾਹਾ ਕੈਲੀਫੋਰਨੀਆ ਦਾ ਮਾਰੂਥਲ\n4. ਨਾਮੀਬ ਮਾਰੂਥਲ",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ਬੇਂਗੁਏਲਾ ਧਾਰਾ — ਨਾਮੀਬ ਮਾਰੂਥਲ; ਕੈਲੀਫੋਰਨੀਆ ਧਾਰਾ — ਬਾਹਾ ਕੈਲੀਫੋਰਨੀਆ ਦਾ ਮਾਰੂਥਲ; ਪੇਰੂ ਧਾਰਾ — ਅਟਾਕਾਮਾ ਮਾਰੂਥਲ; ਕੈਨਰੀ ਧਾਰਾ — ਪੱਛਮੀ ਸਹਾਰਾ।"
+   }
+  }
+ },
+ "WGE-001-CP016-Q-VP01-CURRENT-BENGUELA": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which cold current flows along the coast of the Namib Desert?",
+    "options": [
+     "Agulhas Current",
+     "Benguela Current",
+     "Canary Current",
+     "Brazil Current"
+    ],
+    "explanation": "Cold water cools the air above it, so the coast gets fog but very little rain."
+   },
+   "hi": {
+    "stem": "नामीब मरुस्थल के तट के साथ कौन-सी ठंडी धारा बहती है?",
+    "options": [
+     "अगुलहास धारा",
+     "बेंगुएला धारा",
+     "कैनरी धारा",
+     "ब्राज़ील धारा"
+    ],
+    "explanation": "ठंडा जल ऊपर की हवा को ठंडा कर देता है, इसलिए तट पर कोहरा होता है पर वर्षा बहुत कम।"
+   },
+   "pa": {
+    "stem": "ਨਾਮੀਬ ਮਾਰੂਥਲ ਦੇ ਤੱਟ ਨਾਲ ਕਿਹੜੀ ਠੰਢੀ ਧਾਰਾ ਵਗਦੀ ਹੈ?",
+    "options": [
+     "ਅਗੁਲਹਾਸ ਧਾਰਾ",
+     "ਬੇਂਗੁਏਲਾ ਧਾਰਾ",
+     "ਕੈਨਰੀ ਧਾਰਾ",
+     "ਬ੍ਰਾਜ਼ੀਲ ਧਾਰਾ"
+    ],
+    "explanation": "ਠੰਢਾ ਪਾਣੀ ਉੱਪਰਲੀ ਹਵਾ ਨੂੰ ਠੰਢਾ ਕਰ ਦਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਤੱਟ ਉੱਤੇ ਧੁੰਦ ਪੈਂਦੀ ਹੈ ਪਰ ਮੀਂਹ ਬਹੁਤ ਘੱਟ।"
+   }
+  }
+ },
+ "WGE-001-CP016-Q-VP01-CURRENT-GULF-STREAM": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which warm current starts in the Gulf of Mexico and flows along the eastern coast of the USA?",
+    "options": [
+     "Labrador Current",
+     "Canary Current",
+     "Peru Current",
+     "Gulf Stream"
+    ],
+    "explanation": "Farther north-east it becomes the North Atlantic Drift."
+   },
+   "hi": {
+    "stem": "कौन-सी गर्म धारा मेक्सिको की खाड़ी से निकलकर अमेरिका के पूर्वी तट के साथ बहती है?",
+    "options": [
+     "लैब्राडोर धारा",
+     "कैनरी धारा",
+     "पेरू धारा",
+     "गल्फ़ स्ट्रीम"
+    ],
+    "explanation": "आगे उत्तर-पूर्व में यह उत्तर अटलांटिक प्रवाह बन जाती है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੀ ਗਰਮ ਧਾਰਾ ਮੈਕਸੀਕੋ ਦੀ ਖਾੜੀ ਤੋਂ ਨਿਕਲ ਕੇ ਅਮਰੀਕਾ ਦੇ ਪੂਰਬੀ ਤੱਟ ਨਾਲ ਵਗਦੀ ਹੈ?",
+    "options": [
+     "ਲੈਬਰਾਡੋਰ ਧਾਰਾ",
+     "ਕੈਨਰੀ ਧਾਰਾ",
+     "ਪੇਰੂ ਧਾਰਾ",
+     "ਗਲਫ਼ ਸਟਰੀਮ"
+    ],
+    "explanation": "ਅੱਗੇ ਉੱਤਰ-ਪੂਰਬ ਵੱਲ ਇਹ ਉੱਤਰੀ ਅਟਲਾਂਟਿਕ ਧਾਰਾ ਬਣ ਜਾਂਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP016-Q-VP01-CURRENT-LABRADOR": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which cold current carries icebergs towards Newfoundland?",
+    "options": [
+     "Gulf Stream",
+     "Labrador Current",
+     "Kuroshio Current",
+     "Benguela Current"
+    ],
+    "explanation": "Many of these icebergs break off from the glaciers of Greenland."
+   },
+   "hi": {
+    "stem": "कौन-सी ठंडी धारा हिमखंडों को न्यूफ़ाउंडलैंड की ओर लाती है?",
+    "options": [
+     "गल्फ़ स्ट्रीम",
+     "लैब्राडोर धारा",
+     "कुरोशियो धारा",
+     "बेंगुएला धारा"
+    ],
+    "explanation": "इनमें से कई हिमखंड ग्रीनलैंड के हिमनदों से टूटकर आते हैं।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੀ ਠੰਢੀ ਧਾਰਾ ਬਰਫ਼ ਦੇ ਤੋਦਿਆਂ ਨੂੰ ਨਿਊਫਾਊਂਡਲੈਂਡ ਵੱਲ ਲਿਆਉਂਦੀ ਹੈ?",
+    "options": [
+     "ਗਲਫ਼ ਸਟਰੀਮ",
+     "ਲੈਬਰਾਡੋਰ ਧਾਰਾ",
+     "ਕੁਰੋਸ਼ਿਓ ਧਾਰਾ",
+     "ਬੇਂਗੁਏਲਾ ਧਾਰਾ"
+    ],
+    "explanation": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਈ ਤੋਦੇ ਗ੍ਰੀਨਲੈਂਡ ਦੇ ਗਲੇਸ਼ੀਅਰਾਂ ਤੋਂ ਟੁੱਟ ਕੇ ਆਉਂਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP016-Q-VP01-CURRENT-CANARY": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Ocean current and coast)",
+    "options": [
+     "Canary Current — North-western Africa",
+     "Peru Current — Eastern South America",
+     "Brazil Current — Eastern Canada",
+     "Labrador Current — Western South America"
+    ],
+    "explanation": "The correct pairs are: Canary Current — North-western Africa; Peru Current — Western South America; Brazil Current — Eastern South America; Labrador Current — Eastern Canada."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (महासागरीय धारा और तट)",
+    "options": [
+     "कैनरी धारा — उत्तर-पश्चिमी अफ्रीका",
+     "पेरू धारा — पूर्वी दक्षिण अमेरिका",
+     "ब्राज़ील धारा — पूर्वी कनाडा",
+     "लैब्राडोर धारा — पश्चिमी दक्षिण अमेरिका"
+    ],
+    "explanation": "सही युग्म: कैनरी धारा — उत्तर-पश्चिमी अफ्रीका; पेरू धारा — पश्चिमी दक्षिण अमेरिका; ब्राज़ील धारा — पूर्वी दक्षिण अमेरिका; लैब्राडोर धारा — पूर्वी कनाडा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਸਮੁੰਦਰੀ ਧਾਰਾ ਅਤੇ ਤੱਟ)",
+    "options": [
+     "ਕੈਨਰੀ ਧਾਰਾ — ਉੱਤਰ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ",
+     "ਪੇਰੂ ਧਾਰਾ — ਦੱਖਣੀ ਅਮਰੀਕਾ ਦਾ ਪੂਰਬੀ ਪਾਸਾ",
+     "ਬ੍ਰਾਜ਼ੀਲ ਧਾਰਾ — ਪੂਰਬੀ ਕੈਨੇਡਾ",
+     "ਲੈਬਰਾਡੋਰ ਧਾਰਾ — ਦੱਖਣੀ ਅਮਰੀਕਾ ਦਾ ਪੱਛਮੀ ਪਾਸਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕੈਨਰੀ ਧਾਰਾ — ਉੱਤਰ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ; ਪੇਰੂ ਧਾਰਾ — ਦੱਖਣੀ ਅਮਰੀਕਾ ਦਾ ਪੱਛਮੀ ਪਾਸਾ; ਬ੍ਰਾਜ਼ੀਲ ਧਾਰਾ — ਦੱਖਣੀ ਅਮਰੀਕਾ ਦਾ ਪੂਰਬੀ ਪਾਸਾ; ਲੈਬਰਾਡੋਰ ਧਾਰਾ — ਪੂਰਬੀ ਕੈਨੇਡਾ।"
+   }
+  }
+ },
+ "WGE-001-CP016-Q-VP01-CURRENT-BRAZIL": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which warm current flows along the eastern coast of South America?",
+    "options": [
+     "Peru Current",
+     "Falkland Current",
+     "Brazil Current",
+     "Agulhas Current"
+    ],
+    "explanation": "The Peru Current flows along the western coast and is cold."
+   },
+   "hi": {
+    "stem": "दक्षिण अमेरिका के पूर्वी तट के साथ कौन-सी गर्म धारा बहती है?",
+    "options": [
+     "पेरू धारा",
+     "फ़ॉकलैंड धारा",
+     "ब्राज़ील धारा",
+     "अगुलहास धारा"
+    ],
+    "explanation": "पेरू धारा पश्चिमी तट के साथ बहती है और ठंडी है।"
+   },
+   "pa": {
+    "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਪੂਰਬੀ ਤੱਟ ਨਾਲ ਕਿਹੜੀ ਗਰਮ ਧਾਰਾ ਵਗਦੀ ਹੈ?",
+    "options": [
+     "ਪੇਰੂ ਧਾਰਾ",
+     "ਫ਼ਾਕਲੈਂਡ ਧਾਰਾ",
+     "ਬ੍ਰਾਜ਼ੀਲ ਧਾਰਾ",
+     "ਅਗੁਲਹਾਸ ਧਾਰਾ"
+    ],
+    "explanation": "ਪੇਰੂ ਧਾਰਾ ਪੱਛਮੀ ਤੱਟ ਨਾਲ ਵਗਦੀ ਹੈ ਅਤੇ ਠੰਢੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP016-Q-VP01-CURRENT-AGULHAS": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Tide\nB. Tsunami\nC. Ocean current\nD. Upwelling\n1. Cold deep water coming to the surface\n2. Steady flow of sea water in one direction\n3. Regular rise and fall of sea level\n4. Huge waves caused by an undersea earthquake",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "Tide — Regular rise and fall of sea level; Tsunami — Huge waves caused by an undersea earthquake; Ocean current — Steady flow of sea water in one direction; Upwelling — Cold deep water coming to the surface."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ज्वार-भाटा\nB. सुनामी\nC. महासागरीय धारा\nD. उत्प्रवाह\n1. ठंडे गहरे जल का सतह पर आना\n2. एक दिशा में समुद्री जल का निरंतर बहाव\n3. समुद्र तल का नियमित चढ़ना-उतरना\n4. समुद्र के नीचे भूकंप से उठी विशाल लहरें",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "ज्वार-भाटा — समुद्र तल का नियमित चढ़ना-उतरना; सुनामी — समुद्र के नीचे भूकंप से उठी विशाल लहरें; महासागरीय धारा — एक दिशा में समुद्री जल का निरंतर बहाव; उत्प्रवाह — ठंडे गहरे जल का सतह पर आना।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਜਵਾਰ-ਭਾਟਾ\nB. ਸੁਨਾਮੀ\nC. ਸਮੁੰਦਰੀ ਧਾਰਾ\nD. ਅਪਵੈਲਿੰਗ\n1. ਡੂੰਘੇ ਠੰਢੇ ਪਾਣੀ ਦਾ ਸਤਹ ਉੱਤੇ ਆਉਣਾ\n2. ਇੱਕ ਦਿਸ਼ਾ ਵਿੱਚ ਸਮੁੰਦਰੀ ਪਾਣੀ ਦਾ ਲਗਾਤਾਰ ਵਹਾਅ\n3. ਸਮੁੰਦਰ ਦੇ ਪਾਣੀ ਦਾ ਨੇਮ ਨਾਲ ਚੜ੍ਹਨਾ-ਉਤਰਨਾ\n4. ਸਮੁੰਦਰ ਹੇਠਾਂ ਭੂਚਾਲ ਨਾਲ ਉੱਠੀਆਂ ਵੱਡੀਆਂ ਲਹਿਰਾਂ",
+    "options": [
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "ਜਵਾਰ-ਭਾਟਾ — ਸਮੁੰਦਰ ਦੇ ਪਾਣੀ ਦਾ ਨੇਮ ਨਾਲ ਚੜ੍ਹਨਾ-ਉਤਰਨਾ; ਸੁਨਾਮੀ — ਸਮੁੰਦਰ ਹੇਠਾਂ ਭੂਚਾਲ ਨਾਲ ਉੱਠੀਆਂ ਵੱਡੀਆਂ ਲਹਿਰਾਂ; ਸਮੁੰਦਰੀ ਧਾਰਾ — ਇੱਕ ਦਿਸ਼ਾ ਵਿੱਚ ਸਮੁੰਦਰੀ ਪਾਣੀ ਦਾ ਲਗਾਤਾਰ ਵਹਾਅ; ਅਪਵੈਲਿੰਗ — ਡੂੰਘੇ ਠੰਢੇ ਪਾਣੀ ਦਾ ਸਤਹ ਉੱਤੇ ਆਉਣਾ।"
+   }
+  }
+ },
+ "WGE-001-CP016-Q-VP01-CURRENT-OYASHIO": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Cold current and the desert on its coast)",
+    "options": [
+     "California Current — Desert of Baja California",
+     "Benguela Current — Atacama Desert",
+     "Peru Current — Western Sahara",
+     "Canary Current — Namib Desert"
+    ],
+    "explanation": "The correct pairs are: California Current — Desert of Baja California; Benguela Current — Namib Desert; Peru Current — Atacama Desert; Canary Current — Western Sahara."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (ठंडी धारा और उसके तट का मरुस्थल)",
+    "options": [
+     "कैलिफ़ोर्निया धारा — बाहा कैलिफ़ोर्निया का मरुस्थल",
+     "बेंगुएला धारा — अटाकामा मरुस्थल",
+     "पेरू धारा — पश्चिमी सहारा",
+     "कैनरी धारा — नामीब मरुस्थल"
+    ],
+    "explanation": "सही युग्म: कैलिफ़ोर्निया धारा — बाहा कैलिफ़ोर्निया का मरुस्थल; बेंगुएला धारा — नामीब मरुस्थल; पेरू धारा — अटाकामा मरुस्थल; कैनरी धारा — पश्चिमी सहारा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਠੰਢੀ ਧਾਰਾ ਅਤੇ ਉਸ ਦੇ ਤੱਟ ਦਾ ਮਾਰੂਥਲ)",
+    "options": [
+     "ਕੈਲੀਫੋਰਨੀਆ ਧਾਰਾ — ਬਾਹਾ ਕੈਲੀਫੋਰਨੀਆ ਦਾ ਮਾਰੂਥਲ",
+     "ਬੇਂਗੁਏਲਾ ਧਾਰਾ — ਅਟਾਕਾਮਾ ਮਾਰੂਥਲ",
+     "ਪੇਰੂ ਧਾਰਾ — ਪੱਛਮੀ ਸਹਾਰਾ",
+     "ਕੈਨਰੀ ਧਾਰਾ — ਨਾਮੀਬ ਮਾਰੂਥਲ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕੈਲੀਫੋਰਨੀਆ ਧਾਰਾ — ਬਾਹਾ ਕੈਲੀਫੋਰਨੀਆ ਦਾ ਮਾਰੂਥਲ; ਬੇਂਗੁਏਲਾ ਧਾਰਾ — ਨਾਮੀਬ ਮਾਰੂਥਲ; ਪੇਰੂ ਧਾਰਾ — ਅਟਾਕਾਮਾ ਮਾਰੂਥਲ; ਕੈਨਰੀ ਧਾਰਾ — ਪੱਛਮੀ ਸਹਾਰਾ।"
+   }
+  }
+ },
+ "WGE-001-CP016-Q-VP01-CURRENT-EAST-AUSTRALIAN": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following is a warm ocean current?",
+    "options": [
+     "East Australian Current",
+     "Peru Current",
+     "Canary Current",
+     "California Current"
+    ],
+    "explanation": "The other three are cold currents."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सी गर्म महासागरीय धारा है?",
+    "options": [
+     "पूर्वी ऑस्ट्रेलियाई धारा",
+     "पेरू धारा",
+     "कैनरी धारा",
+     "कैलिफ़ोर्निया धारा"
+    ],
+    "explanation": "शेष तीनों ठंडी धाराएँ हैं।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖੀਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਗਰਮ ਸਮੁੰਦਰੀ ਧਾਰਾ ਹੈ?",
+    "options": [
+     "ਪੂਰਬੀ ਆਸਟਰੇਲੀਆ ਧਾਰਾ",
+     "ਪੇਰੂ ਧਾਰਾ",
+     "ਕੈਨਰੀ ਧਾਰਾ",
+     "ਕੈਲੀਫੋਰਨੀਆ ਧਾਰਾ"
+    ],
+    "explanation": "ਬਾਕੀ ਤਿੰਨੇ ਠੰਢੀਆਂ ਧਾਰਾਵਾਂ ਹਨ।"
+   }
+  }
  }
 }
