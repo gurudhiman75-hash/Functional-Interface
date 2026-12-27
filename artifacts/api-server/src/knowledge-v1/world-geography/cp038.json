@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP038-Q001",
     "cpId": "WGE-001-CP038",
-    "objective": "contour-v-shape-upstream",
+    "objective": "contour-line-meaning",
     "difficulty": "Easy",
     "sourceIds": [
       "NCERT-LANDFORMS",
@@ -11,41 +11,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "On a topographic map, contour lines make a V shape where they cross a stream. Which way does the V point?",
+        "stem": "Contour lines on a map join places that have the same:",
         "options": [
-          "Downstream",
-          "Along the contour interval",
-          "Upstream toward higher ground",
-          "Toward the nearest coast"
+          "Amount of rainfall",
+          "Average temperature",
+          "Height above sea level",
+          "Number of people"
         ],
-        "explanation": "Contour lines bend upstream where they cross a valley; the V points toward higher ground."
+        "explanation": "They are drawn in brown on topographic maps."
       },
       "hi": {
-        "stem": "स्थलाकृतिक मानचित्र पर समोच्च रेखाएँ नदी को पार करते समय वी आकार बनाती हैं। यह आकार किस दिशा में नुकीला होता है?",
+        "stem": "मानचित्र पर समोच्च रेखाएँ उन स्थानों को जोड़ती हैं जिनमें क्या समान होता है?",
         "options": [
-          "धारा के नीचे की ओर",
-          "समोच्च अंतराल के साथ",
-          "ऊँची भूमि की ओर, धारा के ऊपर",
-          "निकटतम तट की ओर"
+          "वर्षा",
+          "तापमान",
+          "समुद्र तल से ऊँचाई",
+          "जनसंख्या"
         ],
-        "explanation": "घाटी को पार करते समय समोच्च रेखाएँ धारा के ऊपर की ओर मुड़ती हैं; वी का सिरा ऊँची भूमि की ओर होता है।"
+        "explanation": "स्थलाकृतिक मानचित्रों पर ये भूरे रंग से बनाई जाती हैं।"
       },
       "pa": {
-        "stem": "ਸਥਲ-ਆਕ੍ਰਿਤੀ ਨਕਸ਼ੇ ਉੱਤੇ ਸਮੋਚ ਰੇਖਾਵਾਂ ਨਦੀ ਨੂੰ ਪਾਰ ਕਰਦਿਆਂ ਵੀ ਆਕਾਰ ਬਣਾਉਂਦੀਆਂ ਹਨ। ਇਹ ਆਕਾਰ ਕਿਹੜੀ ਦਿਸ਼ਾ ਵੱਲ ਨੋਕ ਕਰਦਾ ਹੈ?",
+        "stem": "ਨਕਸ਼ੇ ਉੱਤੇ ਕੰਟੂਰ ਰੇਖਾਵਾਂ ਉਹਨਾਂ ਥਾਵਾਂ ਨੂੰ ਜੋੜਦੀਆਂ ਹਨ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਕੀ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ?",
         "options": [
-          "ਧਾਰਾ ਦੇ ਹੇਠਾਂ ਵੱਲ",
-          "ਸਮੋਚ ਅੰਤਰਾਲ ਦੇ ਨਾਲ",
-          "ਉੱਚੀ ਧਰਤੀ ਵੱਲ, ਧਾਰਾ ਦੇ ਉੱਪਰ",
-          "ਨੇੜਲੇ ਤਟ ਵੱਲ"
+          "ਮੀਂਹ",
+          "ਤਾਪਮਾਨ",
+          "ਸਮੁੰਦਰ ਤਲ ਤੋਂ ਉਚਾਈ",
+          "ਆਬਾਦੀ"
         ],
-        "explanation": "ਘਾਟੀ ਪਾਰ ਕਰਦਿਆਂ ਸਮੋਚ ਰੇਖਾਵਾਂ ਧਾਰਾ ਦੇ ਉੱਪਰ ਵੱਲ ਮੁੜਦੀਆਂ ਹਨ; ਵੀ ਦੀ ਨੋਕ ਉੱਚੀ ਧਰਤੀ ਵੱਲ ਹੁੰਦੀ ਹੈ।"
+        "explanation": "ਧਰਾਤਲੀ ਨਕਸ਼ਿਆਂ ਉੱਤੇ ਇਹ ਭੂਰੇ ਰੰਗ ਨਾਲ ਬਣਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP038-Q002",
     "cpId": "WGE-001-CP038",
-    "objective": "contour-spacing-slope-steepness",
+    "objective": "close-contours",
     "difficulty": "Easy",
     "sourceIds": [
       "NCERT-LANDFORMS",
@@ -54,41 +54,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Two hills are shown with the same contour interval. What do very closely spaced contours indicate?",
+        "stem": "Contour lines drawn very close together show a:",
         "options": [
-          "A steep slope",
-          "A broad, level plain",
-          "A river with no valley",
-          "A low point below sea level"
+          "Steep slope",
+          "Gentle slope",
+          "Flat plain",
+          "Deep lake"
         ],
-        "explanation": "A large change in elevation over a short horizontal distance is shown by closely spaced contours, indicating a steep slope."
+        "explanation": "Lines that are far apart show a gentle slope."
       },
       "hi": {
-        "stem": "दो पहाड़ियों पर समोच्च अंतराल समान है। बहुत पास-पास बनी समोच्च रेखाएँ क्या दर्शाती हैं?",
+        "stem": "बहुत पास-पास बनी समोच्च रेखाएँ क्या दिखाती हैं?",
         "options": [
-          "खड़ी ढलान",
-          "चौड़ा समतल मैदान",
-          "घाटी-विहीन नदी",
-          "समुद्र तल से नीचे का निम्न स्थान"
+          "तीव्र ढाल",
+          "मंद ढाल",
+          "समतल मैदान",
+          "गहरी झील"
         ],
-        "explanation": "कम क्षैतिज दूरी में ऊँचाई का बड़ा अंतर पास-पास बनी समोच्च रेखाओं से दिखता है और खड़ी ढलान दर्शाता है।"
+        "explanation": "दूर-दूर बनी रेखाएँ मंद ढाल दिखाती हैं।"
       },
       "pa": {
-        "stem": "ਦੋ ਪਹਾੜੀਆਂ ਉੱਤੇ ਸਮੋਚ ਅੰਤਰਾਲ ਇੱਕੋ ਜਿਹਾ ਹੈ। ਬਹੁਤ ਨੇੜੇ ਬਣੀਆਂ ਸਮੋਚ ਰੇਖਾਵਾਂ ਕੀ ਦਰਸਾਉਂਦੀਆਂ ਹਨ?",
+        "stem": "ਬਹੁਤ ਨੇੜੇ-ਨੇੜੇ ਬਣੀਆਂ ਕੰਟੂਰ ਰੇਖਾਵਾਂ ਕੀ ਦਿਖਾਉਂਦੀਆਂ ਹਨ?",
         "options": [
-          "ਖੜੀ ਢਲਾਣ",
-          "ਚੌੜਾ ਸਮਤਲ ਮੈਦਾਨ",
-          "ਘਾਟੀ ਤੋਂ ਬਿਨਾਂ ਨਦੀ",
-          "ਸਮੁੰਦਰ-ਤਲ ਤੋਂ ਹੇਠਾਂ ਨੀਵਾਂ ਥਾਂ"
+          "ਤਿੱਖੀ ਢਲਾਣ",
+          "ਹਲਕੀ ਢਲਾਣ",
+          "ਪੱਧਰਾ ਮੈਦਾਨ",
+          "ਡੂੰਘੀ ਝੀਲ"
         ],
-        "explanation": "ਘੱਟ ਲੰਬਕਾਰੀ ਦੂਰੀ ਵਿੱਚ ਉਚਾਈ ਦਾ ਵੱਡਾ ਫ਼ਰਕ ਨੇੜੇ-ਨੇੜੇ ਸਮੋਚ ਰੇਖਾਵਾਂ ਨਾਲ ਦਿਖਦਾ ਹੈ ਅਤੇ ਖੜੀ ਢਲਾਣ ਦਰਸਾਉਂਦਾ ਹੈ।"
+        "explanation": "ਦੂਰ-ਦੂਰ ਬਣੀਆਂ ਰੇਖਾਵਾਂ ਹਲਕੀ ਢਲਾਣ ਦਿਖਾਉਂਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP038-Q003",
     "cpId": "WGE-001-CP038",
-    "objective": "watershed-upstream-land-use-downstream-risk",
+    "objective": "circular-contours-hill",
     "difficulty": "Medium",
     "sourceIds": [
       "NCERT-LANDFORMS",
@@ -97,41 +97,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "A town lies downstream from a catchment where forest has been cleared. Which change most directly raises the town’s rapid-runoff flood risk?",
+        "stem": "Nearly circular contour lines whose height increases towards the centre show a:",
         "options": [
-          "More water soaking into deep soil",
-          "Less interception and infiltration on the cleared slopes",
-          "A smaller drainage basin",
-          "A longer river channel"
+          "River valley",
+          "Conical hill",
+          "Crater",
+          "Cliff"
         ],
-        "explanation": "Removing forest cover can reduce interception and infiltration, allowing more rainwater to reach channels quickly; local outcomes also depend on soil and rainfall."
+        "explanation": "If the height falls towards the centre, they show a hollow or a crater."
       },
       "hi": {
-        "stem": "एक नगर उस जलग्रहण क्षेत्र के नीचे स्थित है जहाँ जंगल काटे गए हैं। कौन-सा बदलाव नगर में तेज़ सतही बहाव से बाढ़ का जोखिम सबसे सीधे बढ़ाता है?",
+        "stem": "लगभग वृत्ताकार समोच्च रेखाएँ, जिनकी ऊँचाई केंद्र की ओर बढ़ती है, क्या दिखाती हैं?",
         "options": [
-          "गहरी मिट्टी में अधिक जल का सोखना",
-          "वन-विहीन ढलानों पर अवरोधन और अंतःस्रवण का घटना",
-          "जलनिकास क्षेत्र का छोटा होना",
-          "नदी मार्ग का लंबा होना"
+          "नदी घाटी",
+          "शंक्वाकार पहाड़ी",
+          "क्रेटर",
+          "खड़ी चट्टान"
         ],
-        "explanation": "वन हटने से जल का अवरोधन और मिट्टी में अंतःस्रवण घट सकता है; तब अधिक वर्षाजल जल्दी नदी-नालों तक पहुँचता है। वास्तविक असर मिट्टी और वर्षा पर भी निर्भर करता है।"
+        "explanation": "यदि ऊँचाई केंद्र की ओर घटे, तो वे गड्ढा या क्रेटर दिखाती हैं।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਸ਼ਹਿਰ ਉਸ ਜਲ-ਗ੍ਰਹਿਣ ਖੇਤਰ ਤੋਂ ਹੇਠਾਂ ਹੈ ਜਿੱਥੇ ਜੰਗਲ ਕੱਟਿਆ ਗਿਆ ਹੈ। ਕਿਹੜਾ ਬਦਲਾਅ ਸ਼ਹਿਰ ਵਿੱਚ ਤੇਜ਼ ਸਤਹੀ ਵਹਾਅ ਕਾਰਨ ਹੜ੍ਹ ਦਾ ਖ਼ਤਰਾ ਸਿੱਧੇ ਤੌਰ ਉੱਤੇ ਵਧਾਉਂਦਾ ਹੈ?",
+        "stem": "ਲਗਭਗ ਗੋਲ ਕੰਟੂਰ ਰੇਖਾਵਾਂ, ਜਿਨ੍ਹਾਂ ਦੀ ਉਚਾਈ ਕੇਂਦਰ ਵੱਲ ਵਧਦੀ ਹੈ, ਕੀ ਦਿਖਾਉਂਦੀਆਂ ਹਨ?",
         "options": [
-          "ਡੂੰਘੀ ਮਿੱਟੀ ਵਿੱਚ ਹੋਰ ਪਾਣੀ ਸਮਾਉਣਾ",
-          "ਜੰਗਲ-ਰਹਿਤ ਢਲਾਣਾਂ ਉੱਤੇ ਰੋਕ ਅਤੇ ਮਿੱਟੀ ਵਿੱਚ ਰਿਸਾਅ ਘਟਣਾ",
-          "ਜਲ-ਨਿਕਾਸ ਖੇਤਰ ਦਾ ਛੋਟਾ ਹੋਣਾ",
-          "ਨਦੀ-ਮਾਰਗ ਦਾ ਲੰਮਾ ਹੋਣਾ"
+          "ਦਰਿਆਈ ਘਾਟੀ",
+          "ਸ਼ੰਕੂ ਵਰਗੀ ਪਹਾੜੀ",
+          "ਜਵਾਲਾਮੁਖੀ ਦਾ ਮੂੰਹ",
+          "ਖੜ੍ਹੀ ਚੱਟਾਨ"
         ],
-        "explanation": "ਜੰਗਲ ਹਟਣ ਨਾਲ ਪਾਣੀ ਰੁਕਣ ਅਤੇ ਮਿੱਟੀ ਵਿੱਚ ਰਿਸਣ ਦੀ ਮਾਤਰਾ ਘਟ ਸਕਦੀ ਹੈ; ਫਿਰ ਵੱਧ ਮੀਂਹ ਦਾ ਪਾਣੀ ਛੇਤੀ ਨਦੀਆਂ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ। ਅਸਲ ਅਸਰ ਮਿੱਟੀ ਅਤੇ ਮੀਂਹ ਉੱਤੇ ਵੀ ਨਿਰਭਰ ਕਰਦਾ ਹੈ।"
+        "explanation": "ਜੇ ਉਚਾਈ ਕੇਂਦਰ ਵੱਲ ਘਟੇ, ਤਾਂ ਉਹ ਟੋਆ ਜਾਂ ਜਵਾਲਾਮੁਖੀ ਦਾ ਮੂੰਹ ਦਿਖਾਉਂਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP038-Q004",
     "cpId": "WGE-001-CP038",
-    "objective": "floodplain-zoning-exposure",
+    "objective": "nile-delta-shrinking",
     "difficulty": "Medium",
     "sourceIds": [
       "NCERT-LANDFORMS",
@@ -140,41 +140,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "A growing settlement occupies a low floodplain beside a river. Which planning choice most directly reduces exposure to frequent inundation?",
+        "stem": "Why is the coast of the Nile Delta being worn away since the Aswan High Dam was built?",
         "options": [
-          "Build more homes on the lowest ground",
-          "Straighten every tributary without assessment",
-          "Remove flood-warning signs",
-          "Keep critical facilities outside the mapped flood-prone zone"
+          "More rain falls there",
+          "The river now flows south",
+          "Volcanoes have erupted",
+          "Less silt reaches the delta"
         ],
-        "explanation": "Keeping hospitals and other essential facilities outside mapped flood-prone areas reduces their exposure; zoning and warning systems also help."
+        "explanation": "The dam holds back the silt that once built up the delta each year."
       },
       "hi": {
-        "stem": "एक बढ़ती बस्ती नदी के पास निचले बाढ़-मैदान में फैल रही है। बार-बार जलमग्न होने के जोखिम को सबसे सीधे घटाने वाला नियोजन निर्णय कौन-सा है?",
+        "stem": "आस्वान हाई बाँध बनने के बाद से नील डेल्टा का तट क्यों कट रहा है?",
         "options": [
-          "सबसे निचली भूमि पर और घर बनाना",
-          "जाँच के बिना हर सहायक नदी को सीधा करना",
-          "बाढ़ चेतावनी संकेत हटाना",
-          "महत्वपूर्ण सेवाओं को चिह्नित बाढ़-जोखिम क्षेत्र से बाहर रखना"
+          "वहाँ अधिक वर्षा होती है",
+          "नदी अब दक्षिण की ओर बहती है",
+          "ज्वालामुखी फटे हैं",
+          "डेल्टा तक कम गाद पहुँचती है"
         ],
-        "explanation": "अस्पतालों और अन्य आवश्यक सेवाओं को चिह्नित बाढ़-जोखिम क्षेत्र से बाहर रखने से उनका जोखिम घटता है; भूमि-उपयोग नियोजन और चेतावनी व्यवस्था भी सहायक हैं।"
+        "explanation": "जो गाद हर वर्ष डेल्टा बनाती थी, उसे बाँध रोक लेता है।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਵਧਦੀ ਬਸਤੀ ਨਦੀ ਕੋਲ ਨੀਵੇਂ ਹੜ੍ਹ-ਮੈਦਾਨ ਵਿੱਚ ਫੈਲ ਰਹੀ ਹੈ। ਵਾਰ-ਵਾਰ ਪਾਣੀ ਚੜ੍ਹਨ ਦਾ ਖ਼ਤਰਾ ਸਿੱਧੇ ਤੌਰ ਉੱਤੇ ਘਟਾਉਣ ਵਾਲਾ ਯੋਜਨਾਤਮਕ ਫ਼ੈਸਲਾ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਅਸਵਾਨ ਹਾਈ ਡੈਮ ਬਣਨ ਤੋਂ ਬਾਅਦ ਨੀਲ ਡੈਲਟਾ ਦਾ ਤੱਟ ਕਿਉਂ ਖੁਰ ਰਿਹਾ ਹੈ?",
         "options": [
-          "ਸਭ ਤੋਂ ਨੀਵੀਂ ਧਰਤੀ ਉੱਤੇ ਹੋਰ ਘਰ ਬਣਾਉਣਾ",
-          "ਜਾਂਚ ਤੋਂ ਬਿਨਾਂ ਹਰ ਸਹਾਇਕ ਨਦੀ ਨੂੰ ਸਿੱਧਾ ਕਰਨਾ",
-          "ਹੜ੍ਹ-ਚੇਤਾਵਨੀ ਨਿਸ਼ਾਨ ਹਟਾਉਣਾ",
-          "ਜ਼ਰੂਰੀ ਸੇਵਾਵਾਂ ਨੂੰ ਨਕਸ਼ੇ ਦੇ ਹੜ੍ਹ-ਖ਼ਤਰੇ ਵਾਲੇ ਖੇਤਰ ਤੋਂ ਬਾਹਰ ਰੱਖਣਾ"
+          "ਉੱਥੇ ਵੱਧ ਮੀਂਹ ਪੈਂਦਾ ਹੈ",
+          "ਦਰਿਆ ਹੁਣ ਦੱਖਣ ਵੱਲ ਵਗਦਾ ਹੈ",
+          "ਜਵਾਲਾਮੁਖੀ ਫਟੇ ਹਨ",
+          "ਡੈਲਟੇ ਤੱਕ ਘੱਟ ਗਾਦ ਪਹੁੰਚਦੀ ਹੈ"
         ],
-        "explanation": "ਹਸਪਤਾਲਾਂ ਅਤੇ ਹੋਰ ਜ਼ਰੂਰੀ ਸੇਵਾਵਾਂ ਨੂੰ ਨਕਸ਼ੇ ਦੇ ਹੜ੍ਹ-ਖ਼ਤਰੇ ਵਾਲੇ ਖੇਤਰ ਤੋਂ ਬਾਹਰ ਰੱਖਣ ਨਾਲ ਉਹਨਾਂ ਦਾ ਜੋਖਮ ਘਟਦਾ ਹੈ; ਭੂ-ਵਰਤੋਂ ਯੋਜਨਾ ਅਤੇ ਚੇਤਾਵਨੀ ਪ੍ਰਬੰਧ ਵੀ ਮਦਦ ਕਰਦੇ ਹਨ।"
+        "explanation": "ਜਿਹੜੀ ਗਾਦ ਹਰ ਸਾਲ ਡੈਲਟਾ ਬਣਾਉਂਦੀ ਸੀ, ਉਸ ਨੂੰ ਡੈਮ ਰੋਕ ਲੈਂਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP038-Q005",
     "cpId": "WGE-001-CP038",
-    "objective": "closed-contours-hachures-depression",
+    "objective": "ticked-contours",
     "difficulty": "Hard",
     "sourceIds": [
       "NCERT-LANDFORMS",
@@ -183,41 +183,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "A topographic map shows closed contour lines with short inward ticks. What landform do these hachured contours usually represent?",
+        "stem": "On a map, closed contour lines with short ticks pointing inwards show a:",
         "options": [
-          "A depression",
-          "A conical peak",
-          "A river terrace",
-          "A saddle between two peaks"
+          "Depression",
+          "Hill",
+          "Plateau",
+          "Waterfall"
         ],
-        "explanation": "Short inward hachures on closed contours mark a depression whose interior is lower than the surrounding ground."
+        "explanation": "The ticks point downhill, towards the lower ground in the middle."
       },
       "hi": {
-        "stem": "स्थलाकृतिक मानचित्र पर बंद समोच्च रेखाओं के भीतर छोटे निशान बने हैं। ऐसे खाँचेदार समोच्च सामान्यतः किस स्थलरूप को दर्शाते हैं?",
+        "stem": "मानचित्र पर भीतर की ओर छोटी रेखाओं वाली बंद समोच्च रेखाएँ क्या दिखाती हैं?",
         "options": [
-          "गर्त या धँसा हुआ भाग",
-          "शंक्वाकार चोटी",
-          "नदी का सोपान",
-          "दो चोटियों के बीच की काठी"
+          "गर्त (निचला गड्ढा)",
+          "पहाड़ी",
+          "पठार",
+          "जलप्रपात"
         ],
-        "explanation": "बंद समोच्चों पर भीतर की ओर बने छोटे निशान ऐसे गर्त को दिखाते हैं जिसका भीतरी भाग आसपास की भूमि से नीचा होता है।"
+        "explanation": "छोटी रेखाएँ ढाल की दिशा में, बीच की नीची भूमि की ओर होती हैं।"
       },
       "pa": {
-        "stem": "ਸਥਲ-ਆਕ੍ਰਿਤੀ ਨਕਸ਼ੇ ਉੱਤੇ ਬੰਦ ਸਮੋਚ ਰੇਖਾਵਾਂ ਅੰਦਰ ਛੋਟੇ ਨਿਸ਼ਾਨ ਹਨ। ਅਜਿਹੀਆਂ ਹੈਚ-ਨਿਸ਼ਾਨ ਵਾਲੀਆਂ ਰੇਖਾਵਾਂ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜਾ ਭੂ-ਰੂਪ ਦਿਖਾਉਂਦੀਆਂ ਹਨ?",
+        "stem": "ਨਕਸ਼ੇ ਉੱਤੇ ਅੰਦਰ ਵੱਲ ਛੋਟੀਆਂ ਲਕੀਰਾਂ ਵਾਲੀਆਂ ਬੰਦ ਕੰਟੂਰ ਰੇਖਾਵਾਂ ਕੀ ਦਿਖਾਉਂਦੀਆਂ ਹਨ?",
         "options": [
-          "ਖੱਡ ਜਾਂ ਧੱਸਿਆ ਹਿੱਸਾ",
-          "ਸੰਕੂ-ਆਕਾਰ ਚੋਟੀ",
-          "ਨਦੀ ਦਾ ਪੌੜਾ",
-          "ਦੋ ਚੋਟੀਆਂ ਵਿਚਕਾਰ ਕਾਠੀ"
+          "ਨੀਵਾਂ ਟੋਆ",
+          "ਪਹਾੜੀ",
+          "ਪਠਾਰ",
+          "ਝਰਨਾ"
         ],
-        "explanation": "ਬੰਦ ਸਮੋਚਾਂ ਉੱਤੇ ਅੰਦਰ ਵੱਲ ਛੋਟੇ ਨਿਸ਼ਾਨ ਅਜਿਹੀ ਖੱਡ ਦਿਖਾਉਂਦੇ ਹਨ ਜਿਸ ਦਾ ਅੰਦਰਲਾ ਹਿੱਸਾ ਆਲੇ-ਦੁਆਲੇ ਦੀ ਧਰਤੀ ਤੋਂ ਨੀਵਾਂ ਹੁੰਦਾ ਹੈ।"
+        "explanation": "ਛੋਟੀਆਂ ਲਕੀਰਾਂ ਢਲਾਣ ਵੱਲ, ਵਿਚਕਾਰਲੀ ਨੀਵੀਂ ਧਰਤੀ ਵੱਲ ਹੁੰਦੀਆਂ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP038-Q006",
     "cpId": "WGE-001-CP038",
-    "objective": "river-mouth-sediment-low-energy-delta",
+    "objective": "merged-contours-cliff",
     "difficulty": "Hard",
     "sourceIds": [
       "NCERT-LANDFORMS",
@@ -226,34 +226,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "A river enters a sheltered, shallow sea and loses speed. Which process most directly encourages a delta to build outward?",
+        "stem": "Several contour lines meeting to form one line show a:",
         "options": [
-          "The river dissolves all its bed load",
-          "Strong offshore winds carry every particle away",
-          "The river deposits sediment as its flow decelerates",
-          "Tides prevent sediment from settling anywhere"
+          "Wide plain",
+          "Gentle hill",
+          "Vertical cliff",
+          "Sand beach"
         ],
-        "explanation": "When a river slows as it enters a lower-energy water body, it can deposit sediment that helps a delta grow; waves and tides may reshape it."
+        "explanation": "Points of different heights lie one above the other there."
       },
       "hi": {
-        "stem": "एक नदी शांत और उथले समुद्र में प्रवेश करके धीमी हो जाती है। कौन-सी प्रक्रिया डेल्टा को बाहर की ओर बढ़ने में सबसे सीधे सहायता करती है?",
+        "stem": "कई समोच्च रेखाएँ मिलकर एक रेखा बन जाएँ, तो वे क्या दिखाती हैं?",
         "options": [
-          "नदी अपने तलछट को पूरी तरह घोल देती है",
-          "तेज़ अपतटीय पवन सभी कणों को बहा ले जाती है",
-          "प्रवाह धीमा होने पर नदी तलछट जमा करती है",
-          "ज्वार कहीं भी तलछट को जमने नहीं देता"
+          "चौड़ा मैदान",
+          "मंद पहाड़ी",
+          "खड़ी चट्टान (भृगु)",
+          "रेतीला तट"
         ],
-        "explanation": "कम ऊर्जा वाले जल में प्रवेश करते समय नदी की गति घटे तो वह तलछट जमा कर सकती है और डेल्टा का विस्तार हो सकता है; लहरें और ज्वार उसका आकार बदल सकते हैं।"
+        "explanation": "वहाँ अलग-अलग ऊँचाई के बिंदु एक के ऊपर एक होते हैं।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਨਦੀ ਸ਼ਾਂਤ ਅਤੇ ਘੱਟ ਡੂੰਘੇ ਸਮੁੰਦਰ ਵਿੱਚ ਦਾਖ਼ਲ ਹੋ ਕੇ ਹੌਲੀ ਹੋ ਜਾਂਦੀ ਹੈ। ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਡੈਲਟੇ ਨੂੰ ਬਾਹਰ ਵੱਲ ਵਧਣ ਵਿੱਚ ਸਿੱਧੀ ਮਦਦ ਕਰਦੀ ਹੈ?",
+        "stem": "ਕਈ ਕੰਟੂਰ ਰੇਖਾਵਾਂ ਮਿਲ ਕੇ ਇੱਕ ਰੇਖਾ ਬਣ ਜਾਣ, ਤਾਂ ਉਹ ਕੀ ਦਿਖਾਉਂਦੀਆਂ ਹਨ?",
         "options": [
-          "ਨਦੀ ਆਪਣਾ ਸਾਰਾ ਤਲਛਟ ਘੋਲ ਦਿੰਦੀ ਹੈ",
-          "ਤੇਜ਼ ਤਟ-ਤੋਂ-ਦੂਰ ਹਵਾਵਾਂ ਹਰ ਕਣ ਲੈ ਜਾਂਦੀਆਂ ਹਨ",
-          "ਵਹਾਅ ਹੌਲਾ ਹੋਣ ਉੱਤੇ ਨਦੀ ਤਲਛਟ ਜਮ੍ਹਾਂ ਕਰਦੀ ਹੈ",
-          "ਜਵਾਰ ਕਿਤੇ ਵੀ ਤਲਛਟ ਨੂੰ ਜਮਣ ਨਹੀਂ ਦਿੰਦਾ"
+          "ਚੌੜਾ ਮੈਦਾਨ",
+          "ਹਲਕੀ ਪਹਾੜੀ",
+          "ਖੜ੍ਹੀ ਚੱਟਾਨ",
+          "ਰੇਤਲਾ ਕੰਢਾ"
         ],
-        "explanation": "ਘੱਟ ਊਰਜਾ ਵਾਲੇ ਜਲ ਵਿੱਚ ਦਾਖ਼ਲ ਹੋਣ ਸਮੇਂ ਨਦੀ ਦੀ ਰਫ਼ਤਾਰ ਘਟੇ ਤਾਂ ਉਹ ਤਲਛਟ ਜਮ੍ਹਾਂ ਕਰ ਸਕਦੀ ਹੈ ਅਤੇ ਡੈਲਟਾ ਫੈਲ ਸਕਦਾ ਹੈ; ਲਹਿਰਾਂ ਅਤੇ ਜਵਾਰ ਇਸ ਦਾ ਰੂਪ ਬਦਲ ਸਕਦੇ ਹਨ।"
+        "explanation": "ਉੱਥੇ ਵੱਖ-ਵੱਖ ਉਚਾਈ ਦੀਆਂ ਥਾਵਾਂ ਇੱਕ ਦੇ ਉੱਪਰ ਇੱਕ ਹੁੰਦੀਆਂ ਹਨ।"
       }
     }
   }

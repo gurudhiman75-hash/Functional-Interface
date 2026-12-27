@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP039-Q001",
     "cpId": "WGE-001-CP039",
-    "objective": "lake-superior-area-versus-volume",
+    "objective": "tallest-statue",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-020A",
@@ -13,41 +13,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which Great Lake is largest by surface area?",
+        "stem": "Which is the tallest statue in the world?",
         "options": [
-          "Lake Erie",
-          "Lake Ontario",
-          "Lake Superior",
-          "Lake Huron"
+          "Statue of Liberty",
+          "Christ the Redeemer",
+          "Statue of Unity",
+          "Spring Temple Buddha"
         ],
-        "explanation": "Lake Superior is the largest of the Great Lakes by surface area; that does not mean every ‘largest lake’ measure refers to it."
+        "explanation": "It is 182 m high and shows Sardar Vallabhbhai Patel. It stands at Kevadia in Gujarat."
       },
       "hi": {
-        "stem": "क्षेत्रफल के आधार पर कौन-सी महान झील सबसे बड़ी है?",
+        "stem": "विश्व की सबसे ऊँची प्रतिमा कौन-सी है?",
         "options": [
-          "एरी झील",
-          "ओंटारियो झील",
-          "सुपीरियर झील",
-          "ह्यूरॉन झील"
+          "स्टैच्यू ऑफ़ लिबर्टी",
+          "क्राइस्ट द रिडीमर",
+          "स्टैच्यू ऑफ़ यूनिटी",
+          "स्प्रिंग टेंपल बुद्ध"
         ],
-        "explanation": "क्षेत्रफल के आधार पर सुपीरियर महान झीलों में सबसे बड़ी है; ‘सबसे बड़ी झील’ का हर माप इसी को नहीं दर्शाता।"
+        "explanation": "यह 182 मीटर ऊँची है और सरदार वल्लभभाई पटेल की है। यह गुजरात के केवड़िया में है।"
       },
       "pa": {
-        "stem": "ਸਤਹੀ ਖੇਤਰਫਲ ਅਨੁਸਾਰ ਕਿਹੜੀ ਮਹਾਨ ਝੀਲ ਸਭ ਤੋਂ ਵੱਡੀ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਉੱਚਾ ਬੁੱਤ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਏਰੀ ਝੀਲ",
-          "ਓਂਟਾਰੀਓ ਝੀਲ",
-          "ਸੁਪੀਰੀਅਰ ਝੀਲ",
-          "ਹਿਊਰੋਨ ਝੀਲ"
+          "ਸਟੈਚੂ ਆਫ਼ ਲਿਬਰਟੀ",
+          "ਕ੍ਰਾਈਸਟ ਦ ਰਿਡੀਮਰ",
+          "ਸਟੈਚੂ ਆਫ਼ ਯੂਨਿਟੀ",
+          "ਸਪਰਿੰਗ ਟੈਂਪਲ ਬੁੱਧ"
         ],
-        "explanation": "ਖੇਤਰਫਲ ਅਨੁਸਾਰ ਸੁਪੀਰੀਅਰ ਮਹਾਨ ਝੀਲਾਂ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਡੀ ਹੈ; ‘ਸਭ ਤੋਂ ਵੱਡੀ ਝੀਲ’ ਦਾ ਹਰ ਮਾਪ ਇਸੇ ਨੂੰ ਨਹੀਂ ਦੱਸਦਾ।"
+        "explanation": "ਇਹ 182 ਮੀਟਰ ਉੱਚਾ ਹੈ ਅਤੇ ਸਰਦਾਰ ਵੱਲਭਭਾਈ ਪਟੇਲ ਦਾ ਹੈ। ਇਹ ਗੁਜਰਾਤ ਦੇ ਕੇਵੜੀਆ ਵਿਖੇ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP039-Q002",
     "cpId": "WGE-001-CP039",
-    "objective": "baikal-freshwater-volume",
+    "objective": "most-lakes-country",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-020B",
@@ -56,41 +56,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which lake is known for holding the greatest volume of freshwater among the world’s lakes?",
+        "stem": "Which country has the largest number of lakes in the world?",
         "options": [
-          "Lake Baikal",
-          "Lake Victoria",
-          "Lake Superior",
-          "Lake Tanganyika"
+          "Canada",
+          "India",
+          "Brazil",
+          "Egypt"
         ],
-        "explanation": "Lake Baikal in Siberia is commonly identified as the world’s largest freshwater lake by volume."
+        "explanation": "Glaciers of the Ice Age carved most of these lakes."
       },
       "hi": {
-        "stem": "विश्व की झीलों में मीठे पानी का सबसे अधिक आयतन किस झील में है?",
+        "stem": "विश्व में सबसे अधिक झीलें किस देश में हैं?",
         "options": [
-          "बैकाल झील",
-          "विक्टोरिया झील",
-          "सुपीरियर झील",
-          "टांगान्यीका झील"
+          "कनाडा",
+          "भारत",
+          "ब्राज़ील",
+          "मिस्र"
         ],
-        "explanation": "साइबेरिया की बैकाल झील को सामान्यतः मीठे पानी के आयतन के आधार पर विश्व की सबसे बड़ी झील माना जाता है।"
+        "explanation": "हिम युग के हिमनदों ने इनमें से अधिकांश झीलें बनाईं।"
       },
       "pa": {
-        "stem": "ਦੁਨੀਆ ਦੀਆਂ ਝੀਲਾਂ ਵਿੱਚ ਤਾਜ਼ੇ ਪਾਣੀ ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਆਇਤਨ ਕਿਹੜੀ ਝੀਲ ਵਿੱਚ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਝੀਲਾਂ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹਨ?",
         "options": [
-          "ਬੈਕਾਲ ਝੀਲ",
-          "ਵਿਕਟੋਰੀਆ ਝੀਲ",
-          "ਸੁਪੀਰੀਅਰ ਝੀਲ",
-          "ਟਾਂਗਾਨੀਕਾ ਝੀਲ"
+          "ਕੈਨੇਡਾ",
+          "ਭਾਰਤ",
+          "ਬ੍ਰਾਜ਼ੀਲ",
+          "ਮਿਸਰ"
         ],
-        "explanation": "ਸਾਈਬੇਰੀਆ ਦੀ ਬੈਕਾਲ ਝੀਲ ਨੂੰ ਆਮ ਤੌਰ ਤੇ ਤਾਜ਼ੇ ਪਾਣੀ ਦੇ ਆਇਤਨ ਅਨੁਸਾਰ ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਝੀਲ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
+        "explanation": "ਬਰਫ਼ਾਨੀ ਯੁੱਗ ਦੇ ਗਲੇਸ਼ੀਅਰਾਂ ਨੇ ਇਹਨਾਂ ਵਿੱਚੋਂ ਬਹੁਤੀਆਂ ਝੀਲਾਂ ਬਣਾਈਆਂ।"
       }
     }
   },
   {
     "id": "WGE-001-CP039-Q003",
     "cpId": "WGE-001-CP039",
-    "objective": "elevation-vs-local-relief",
+    "objective": "longest-cave",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-REG-UN-MAPS",
@@ -99,41 +99,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "A mountain summit is 6,000 m above sea level and rises 4,000 m above its nearby base. Which pair gives elevation and local rise, in that order?",
+        "stem": "Mammoth Cave, the longest known cave system in the world, is in which country?",
         "options": [
-          "4,000 m and 6,000 m",
-          "10,000 m and 6,000 m",
-          "6,000 m and 10,000 m",
-          "6,000 m and 4,000 m"
+          "Vietnam",
+          "Mexico",
+          "Slovenia",
+          "USA"
         ],
-        "explanation": "Elevation is measured relative to sea level; the stated rise above the nearby base is a separate local relief measure."
+        "explanation": "More than 680 km of it has been mapped. It is in the state of Kentucky."
       },
       "hi": {
-        "stem": "एक पर्वत-शिखर समुद्र तल से ६,००० मीटर ऊँचा है और पास के आधार से ४,००० मीटर ऊपर उठता है। क्रमशः ऊँचाई और स्थानीय उभार कितना है?",
+        "stem": "विश्व की सबसे लंबी ज्ञात गुफा प्रणाली मैमथ केव किस देश में है?",
         "options": [
-          "४,००० मीटर और ६,००० मीटर",
-          "१०,००० मीटर और ६,००० मीटर",
-          "६,००० मीटर और १०,००० मीटर",
-          "६,००० मीटर और ४,००० मीटर"
+          "वियतनाम",
+          "मेक्सिको",
+          "स्लोवेनिया",
+          "अमेरिका"
         ],
-        "explanation": "समुद्र तल से ऊँचाई और पास के आधार से उभार अलग-अलग माप हैं।"
+        "explanation": "इसके 680 कि.मी. से अधिक भाग का मानचित्र बन चुका है। यह केंटकी राज्य में है।"
       },
       "pa": {
-        "stem": "ਇੱਕ ਪਹਾੜੀ ਚੋਟੀ ਸਮੁੰਦਰ ਤਲ ਤੋਂ ੬,੦੦੦ ਮੀਟਰ ਉੱਚੀ ਹੈ ਅਤੇ ਨੇੜਲੇ ਆਧਾਰ ਤੋਂ ੪,੦੦੦ ਮੀਟਰ ਉੱਪਰ ਉੱਠਦੀ ਹੈ। ਕ੍ਰਮਵਾਰ ਉਚਾਈ ਅਤੇ ਸਥਾਨਕ ਉਭਾਰ ਕਿੰਨਾ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਲੰਮੀ ਜਾਣੀ-ਪਛਾਣੀ ਗੁਫ਼ਾ ਮੈਮਥ ਕੇਵ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "੪,੦੦੦ ਮੀਟਰ ਅਤੇ ੬,੦੦੦ ਮੀਟਰ",
-          "੧੦,੦੦੦ ਮੀਟਰ ਅਤੇ ੬,੦੦੦ ਮੀਟਰ",
-          "੬,੦੦੦ ਮੀਟਰ ਅਤੇ ੧੦,੦੦੦ ਮੀਟਰ",
-          "੬,੦੦੦ ਮੀਟਰ ਅਤੇ ੪,੦੦੦ ਮੀਟਰ"
+          "ਵੀਅਤਨਾਮ",
+          "ਮੈਕਸੀਕੋ",
+          "ਸਲੋਵੇਨੀਆ",
+          "ਅਮਰੀਕਾ"
         ],
-        "explanation": "ਸਮੁੰਦਰ ਤਲ ਤੋਂ ਉਚਾਈ ਅਤੇ ਨੇੜਲੇ ਆਧਾਰ ਤੋਂ ਉਭਾਰ ਵੱਖਰੇ ਮਾਪ ਹਨ।"
+        "explanation": "ਇਸ ਦੇ 680 ਕਿ.ਮੀ. ਤੋਂ ਵੱਧ ਹਿੱਸੇ ਦਾ ਨਕਸ਼ਾ ਬਣ ਚੁੱਕਾ ਹੈ। ਇਹ ਕੈਂਟਕੀ ਰਾਜ ਵਿੱਚ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP039-Q004",
     "cpId": "WGE-001-CP039",
-    "objective": "antarctica-largest-desert-sahara-hot",
+    "objective": "most-islands-country",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-021A",
@@ -143,41 +143,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which statement distinguishes the largest desert from the largest hot desert?",
+        "stem": "Which country has the largest number of islands in the world?",
         "options": [
-          "Sahara is largest overall; Antarctica is the largest hot desert",
-          "Antarctica is largest overall; Sahara is the largest hot desert",
-          "Gobi is largest overall; Namib is the largest hot desert",
-          "Greenland is a hot desert; Sahara is polar"
+          "Indonesia",
+          "Sweden",
+          "Japan",
+          "Maldives"
         ],
-        "explanation": "Antarctica is the largest desert overall when polar deserts are included; the Sahara is the largest hot desert."
+        "explanation": "It has more than 2 lakh islands, but most are very small and have no people."
       },
       "hi": {
-        "stem": "सबसे बड़े मरुस्थल और सबसे बड़े गर्म मरुस्थल में सही अंतर कौन-सा है?",
+        "stem": "विश्व में सबसे अधिक द्वीप किस देश में हैं?",
         "options": [
-          "सहारा कुल मिलाकर सबसे बड़ा है; अंटार्कटिका सबसे बड़ा गर्म मरुस्थल है",
-          "अंटार्कटिका कुल मिलाकर सबसे बड़ा है; सहारा सबसे बड़ा गर्म मरुस्थल है",
-          "गोबी कुल मिलाकर सबसे बड़ा है; नामीब सबसे बड़ा गर्म मरुस्थल है",
-          "ग्रीनलैंड गर्म मरुस्थल है; सहारा ध्रुवीय है"
+          "इंडोनेशिया",
+          "स्वीडन",
+          "जापान",
+          "मालदीव"
         ],
-        "explanation": "ध्रुवीय मरुस्थलों को शामिल करने पर अंटार्कटिका कुल क्षेत्रफल में सबसे बड़ा है; सहारा सबसे बड़ा गर्म मरुस्थल है।"
+        "explanation": "यहाँ 2 लाख से अधिक द्वीप हैं, पर अधिकांश बहुत छोटे और निर्जन हैं।"
       },
       "pa": {
-        "stem": "ਸਭ ਤੋਂ ਵੱਡੇ ਮਾਰੂਥਲ ਅਤੇ ਸਭ ਤੋਂ ਵੱਡੇ ਗਰਮ ਮਾਰੂਥਲ ਵਿੱਚ ਸਹੀ ਫ਼ਰਕ ਕਿਹੜਾ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਟਾਪੂ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹਨ?",
         "options": [
-          "ਸਹਾਰਾ ਕੁੱਲ ਮਿਲਾ ਕੇ ਸਭ ਤੋਂ ਵੱਡਾ ਹੈ; ਅੰਟਾਰਕਟਿਕਾ ਸਭ ਤੋਂ ਵੱਡਾ ਗਰਮ ਮਾਰੂਥਲ ਹੈ",
-          "ਅੰਟਾਰਕਟਿਕਾ ਕੁੱਲ ਮਿਲਾ ਕੇ ਸਭ ਤੋਂ ਵੱਡਾ ਹੈ; ਸਹਾਰਾ ਸਭ ਤੋਂ ਵੱਡਾ ਗਰਮ ਮਾਰੂਥਲ ਹੈ",
-          "ਗੋਬੀ ਕੁੱਲ ਮਿਲਾ ਕੇ ਸਭ ਤੋਂ ਵੱਡਾ ਹੈ; ਨਾਮੀਬ ਸਭ ਤੋਂ ਵੱਡਾ ਗਰਮ ਮਾਰੂਥਲ ਹੈ",
-          "ਗ੍ਰੀਨਲੈਂਡ ਗਰਮ ਮਾਰੂਥਲ ਹੈ; ਸਹਾਰਾ ਧਰੁਵੀ ਹੈ"
+          "ਇੰਡੋਨੇਸ਼ੀਆ",
+          "ਸਵੀਡਨ",
+          "ਜਪਾਨ",
+          "ਮਾਲਦੀਵ"
         ],
-        "explanation": "ਧਰੁਵੀ ਮਾਰੂਥਲ ਸ਼ਾਮਲ ਕਰਨ ਤੇ ਅੰਟਾਰਕਟਿਕਾ ਕੁੱਲ ਖੇਤਰਫਲ ਅਨੁਸਾਰ ਸਭ ਤੋਂ ਵੱਡਾ ਹੈ; ਸਹਾਰਾ ਸਭ ਤੋਂ ਵੱਡਾ ਗਰਮ ਮਾਰੂਥਲ ਹੈ।"
+        "explanation": "ਇੱਥੇ 2 ਲੱਖ ਤੋਂ ਵੱਧ ਟਾਪੂ ਹਨ, ਪਰ ਬਹੁਤੇ ਬਹੁਤ ਛੋਟੇ ਹਨ ਅਤੇ ਉੱਥੇ ਕੋਈ ਨਹੀਂ ਰਹਿੰਦਾ।"
       }
     }
   },
   {
     "id": "WGE-001-CP039-Q005",
     "cpId": "WGE-001-CP039",
-    "objective": "river-length-source-dependent",
+    "objective": "deepest-canyon",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-019A"
@@ -185,41 +185,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Why should a question about the ‘world’s longest river’ name its measurement source or convention?",
+        "stem": "Which river has cut the deepest canyon on land, near Namcha Barwa in Tibet?",
         "options": [
-          "River lengths never change",
-          "Every atlas measures tributaries identically",
-          "Headwater choices and measurement methods can produce different totals",
-          "Only rivers in one continent can be compared"
+          "Colorado",
+          "Indus",
+          "Yarlung Tsangpo",
+          "Yangtze"
         ],
-        "explanation": "River-length rankings can vary with the chosen source, tributary path and measurement method, so a source-qualified claim is safer."
+        "explanation": "It is over 5,000 m deep in places. The river is called the Brahmaputra in India."
       },
       "hi": {
-        "stem": "‘विश्व की सबसे लंबी नदी’ पर प्रश्न में मापन का स्रोत या पद्धति बताना क्यों उपयोगी है?",
+        "stem": "तिब्बत में नामचा बरवा के पास स्थल का सबसे गहरा कैन्यन किस नदी ने काटा है?",
         "options": [
-          "नदियों की लंबाई कभी नहीं बदलती",
-          "हर एटलस सहायक नदियों को एक ही तरह मापता है",
-          "उद्गम-धारा और मापन पद्धति से कुल लंबाई अलग हो सकती है",
-          "केवल एक महाद्वीप की नदियों की तुलना हो सकती है"
+          "कोलोराडो",
+          "सिंधु",
+          "यारलुंग त्सांगपो",
+          "यांग्त्सी"
         ],
-        "explanation": "नदी की लंबाई की सूची चुने गए उद्गम, सहायक धारा और मापन पद्धति से बदल सकती है, इसलिए स्रोत बताना बेहतर है।"
+        "explanation": "यह कहीं-कहीं 5,000 मीटर से अधिक गहरा है। भारत में इस नदी को ब्रह्मपुत्र कहते हैं।"
       },
       "pa": {
-        "stem": "‘ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਲੰਮੀ ਨਦੀ’ ਬਾਰੇ ਸਵਾਲ ਵਿੱਚ ਮਾਪ ਦਾ ਸਰੋਤ ਜਾਂ ਢੰਗ ਦੱਸਣਾ ਕਿਉਂ ਚੰਗਾ ਹੈ?",
+        "stem": "ਤਿੱਬਤ ਵਿੱਚ ਨਾਮਚਾ ਬਰਵਾ ਨੇੜੇ ਧਰਤੀ ਦੀ ਸਭ ਤੋਂ ਡੂੰਘੀ ਖੱਡ ਕਿਹੜੇ ਦਰਿਆ ਨੇ ਕੱਟੀ ਹੈ?",
         "options": [
-          "ਨਦੀਆਂ ਦੀ ਲੰਬਾਈ ਕਦੇ ਨਹੀਂ ਬਦਲਦੀ",
-          "ਹਰ ਐਟਲਸ ਸਹਾਇਕ ਨਦੀਆਂ ਨੂੰ ਇੱਕੋ ਤਰ੍ਹਾਂ ਮਾਪਦਾ ਹੈ",
-          "ਚੁਣੇ ਸਰੋਤ-ਧਾਰਾ ਅਤੇ ਮਾਪਣ ਦੇ ਢੰਗ ਨਾਲ ਕੁੱਲ ਲੰਬਾਈ ਵੱਖ ਹੋ ਸਕਦੀ ਹੈ",
-          "ਸਿਰਫ਼ ਇੱਕ ਮਹਾਂਦੀਪ ਦੀਆਂ ਨਦੀਆਂ ਦੀ ਤੁਲਨਾ ਹੋ ਸਕਦੀ ਹੈ"
+          "ਕੋਲੋਰਾਡੋ",
+          "ਸਿੰਧ",
+          "ਯਾਰਲੁੰਗ ਸਾਂਗਪੋ",
+          "ਯਾਂਗਤਸੀ"
         ],
-        "explanation": "ਨਦੀ ਦੀ ਲੰਬਾਈ ਦੀ ਦਰਜਾਬੰਦੀ ਚੁਣੇ ਸਰੋਤ, ਸਹਾਇਕ ਧਾਰਾ ਅਤੇ ਮਾਪਣ ਦੇ ਢੰਗ ਨਾਲ ਬਦਲ ਸਕਦੀ ਹੈ, ਇਸ ਲਈ ਸਰੋਤ ਦੱਸਣਾ ਚੰਗਾ ਹੈ।"
+        "explanation": "ਇਹ ਕਿਤੇ-ਕਿਤੇ 5,000 ਮੀਟਰ ਤੋਂ ਵੱਧ ਡੂੰਘੀ ਹੈ। ਭਾਰਤ ਵਿੱਚ ਇਸ ਦਰਿਆ ਨੂੰ ਬ੍ਰਹਮਪੁੱਤਰ ਕਹਿੰਦੇ ਹਨ।"
       }
     }
   },
   {
     "id": "WGE-001-CP039-Q006",
     "cpId": "WGE-001-CP039",
-    "objective": "territory-country-capital-qualification",
+    "objective": "highest-town",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-REG-M49",
@@ -230,34 +230,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which statement about Greenland and Nuuk is most precise?",
+        "stem": "La Rinconada, the highest permanent town in the world, is in which country?",
         "options": [
-          "Nuuk is Greenland’s capital; Greenland is part of the Kingdom of Denmark with extensive self-government",
-          "Nuuk is the capital of an independent sovereign state called Greenland",
-          "Greenland is a city and Nuuk is its region",
-          "Nuuk is the capital of Denmark"
+          "Peru",
+          "Nepal",
+          "China",
+          "Bolivia"
         ],
-        "explanation": "Nuuk is Greenland’s capital. Greenland is part of the Kingdom of Denmark and has extensive self-government."
+        "explanation": "It is a gold-mining town in the Andes, about 5,100 m above sea level."
       },
       "hi": {
-        "stem": "ग्रीनलैंड और नूक के बारे में कौन-सा कथन सबसे सटीक है?",
+        "stem": "विश्व का सबसे ऊँचा स्थायी नगर ला रिंकोनाडा किस देश में है?",
         "options": [
-          "नूक ग्रीनलैंड की राजधानी है; ग्रीनलैंड डेनमार्क राज्य का हिस्सा है और उसे व्यापक स्वशासन प्राप्त है",
-          "नूक स्वतंत्र संप्रभु देश ग्रीनलैंड की राजधानी है",
-          "ग्रीनलैंड एक शहर है और नूक उसका क्षेत्र है",
-          "नूक डेनमार्क की राजधानी है"
+          "पेरू",
+          "नेपाल",
+          "चीन",
+          "बोलीविया"
         ],
-        "explanation": "नूक ग्रीनलैंड की राजधानी है। ग्रीनलैंड डेनमार्क राज्य का हिस्सा है और उसे व्यापक स्वशासन प्राप्त है।"
+        "explanation": "यह एंडीज़ में समुद्र तल से लगभग 5,100 मीटर ऊँचा सोने की खानों वाला नगर है।"
       },
       "pa": {
-        "stem": "ਗ੍ਰੀਨਲੈਂਡ ਅਤੇ ਨੂਕ ਬਾਰੇ ਕਿਹੜਾ ਬਿਆਨ ਸਭ ਤੋਂ ਸਹੀ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਉੱਚਾ ਪੱਕਾ ਵਸਿਆ ਸ਼ਹਿਰ ਲਾ ਰਿੰਕੋਨਾਡਾ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਨੂਕ ਗ੍ਰੀਨਲੈਂਡ ਦੀ ਰਾਜਧਾਨੀ ਹੈ; ਗ੍ਰੀਨਲੈਂਡ ਡੈਨਮਾਰਕ ਰਾਜ ਦਾ ਹਿੱਸਾ ਹੈ ਅਤੇ ਇਸ ਨੂੰ ਵਿਆਪਕ ਖੁਦ-ਸ਼ਾਸਨ ਹੈ",
-          "ਨੂਕ ਆਜ਼ਾਦ ਸਰਬਭੌਮ ਗ੍ਰੀਨਲੈਂਡ ਦੀ ਰਾਜਧਾਨੀ ਹੈ",
-          "ਗ੍ਰੀਨਲੈਂਡ ਇੱਕ ਸ਼ਹਿਰ ਹੈ ਅਤੇ ਨੂਕ ਇਸ ਦਾ ਇਲਾਕਾ ਹੈ",
-          "ਨੂਕ ਡੈਨਮਾਰਕ ਦੀ ਰਾਜਧਾਨੀ ਹੈ"
+          "ਪੇਰੂ",
+          "ਨੇਪਾਲ",
+          "ਚੀਨ",
+          "ਬੋਲੀਵੀਆ"
         ],
-        "explanation": "ਨੂਕ ਗ੍ਰੀਨਲੈਂਡ ਦੀ ਰਾਜਧਾਨੀ ਹੈ। ਗ੍ਰੀਨਲੈਂਡ ਡੈਨਮਾਰਕ ਰਾਜ ਦਾ ਹਿੱਸਾ ਹੈ ਅਤੇ ਇਸ ਨੂੰ ਵਿਆਪਕ ਖੁਦ-ਸ਼ਾਸਨ ਹੈ।"
+        "explanation": "ਇਹ ਐਂਡੀਜ਼ ਵਿੱਚ ਸਮੁੰਦਰ ਤਲ ਤੋਂ ਲਗਭਗ 5,100 ਮੀਟਰ ਉੱਚਾ ਸੋਨੇ ਦੀਆਂ ਖਾਣਾਂ ਵਾਲਾ ਸ਼ਹਿਰ ਹੈ।"
       }
     }
   }

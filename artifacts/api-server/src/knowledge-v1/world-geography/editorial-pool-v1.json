@@ -22124,5 +22124,3931 @@
     "explanation": "ਘਵਾਰ (ਸਾਊਦੀ ਅਰਬ) — ਪੈਟਰੋਲੀਅਮ; ਪਿਲਬਾਰਾ (ਆਸਟਰੇਲੀਆ) — ਕੱਚਾ ਲੋਹਾ; ਕਿੰਬਰਲੀ (ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ) — ਹੀਰਾ; ਕਾਲਗੂਰਲੀ (ਆਸਟਰੇਲੀਆ) — ਸੋਨਾ।"
    }
   }
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-DIRECT-DRY-PORT": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The Qinghai–Tibet Railway, the highest railway in the world, is in which country?",
+    "options": [
+     "China",
+     "Peru",
+     "Nepal",
+     "Switzerland"
+    ],
+    "explanation": "It reaches a height of about 5,072 m at the Tanggula Pass."
+   },
+   "hi": {
+    "stem": "विश्व की सबसे ऊँची रेल लाइन छिंगहाई-तिब्बत रेलवे किस देश में है?",
+    "options": [
+     "चीन",
+     "पेरू",
+     "नेपाल",
+     "स्विट्ज़रलैंड"
+    ],
+    "explanation": "यह तांगगुला दर्रे पर लगभग 5,072 मीटर की ऊँचाई तक पहुँचती है।"
+   },
+   "pa": {
+    "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਰੇਲ ਲਾਈਨ ਛਿੰਗਹਾਈ-ਤਿੱਬਤ ਰੇਲਵੇ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਚੀਨ",
+     "ਪੇਰੂ",
+     "ਨੇਪਾਲ",
+     "ਸਵਿਟਜ਼ਰਲੈਂਡ"
+    ],
+    "explanation": "ਇਹ ਤਾਂਗਗੁਲਾ ਦੱਰੇ ਉੱਤੇ ਲਗਭਗ 5,072 ਮੀਟਰ ਦੀ ਉਚਾਈ ਤੱਕ ਪਹੁੰਚਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-MATCH-DRY-PORT": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Lærdal road tunnel\nB. Seikan Tunnel\nC. Qinghai–Tibet Railway\nD. Gotthard Base Tunnel\n1. Norway\n2. China\n3. Japan\n4. Switzerland",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "Lærdal road tunnel — Norway; Seikan Tunnel — Japan; Qinghai–Tibet Railway — China; Gotthard Base Tunnel — Switzerland."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. लेर्डाल सड़क सुरंग\nB. सेइकन सुरंग\nC. छिंगहाई-तिब्बत रेलवे\nD. गोटहार्ड बेस सुरंग\n1. नॉर्वे\n2. चीन\n3. जापान\n4. स्विट्ज़रलैंड",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "लेर्डाल सड़क सुरंग — नॉर्वे; सेइकन सुरंग — जापान; छिंगहाई-तिब्बत रेलवे — चीन; गोटहार्ड बेस सुरंग — स्विट्ज़रलैंड।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਲੇਅਰਡਾਲ ਸੜਕ ਸੁਰੰਗ\nB. ਸੇਈਕਨ ਸੁਰੰਗ\nC. ਛਿੰਗਹਾਈ-ਤਿੱਬਤ ਰੇਲਵੇ\nD. ਗੋਟਹਾਰਡ ਬੇਸ ਸੁਰੰਗ\n1. ਨਾਰਵੇ\n2. ਚੀਨ\n3. ਜਪਾਨ\n4. ਸਵਿਟਜ਼ਰਲੈਂਡ",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "ਲੇਅਰਡਾਲ ਸੜਕ ਸੁਰੰਗ — ਨਾਰਵੇ; ਸੇਈਕਨ ਸੁਰੰਗ — ਜਪਾਨ; ਛਿੰਗਹਾਈ-ਤਿੱਬਤ ਰੇਲਵੇ — ਚੀਨ; ਗੋਟਹਾਰਡ ਬੇਸ ਸੁਰੰਗ — ਸਵਿਟਜ਼ਰਲੈਂਡ।"
+   }
+  }
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-DIRECT-TRANSSHIPMENT-HUB": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The Channel Tunnel joins the United Kingdom with which country?",
+    "options": [
+     "Ireland",
+     "Norway",
+     "Spain",
+     "France"
+    ],
+    "explanation": "It is a railway tunnel about 50 km long under the English Channel. It opened in 1994."
+   },
+   "hi": {
+    "stem": "चैनल सुरंग यूनाइटेड किंगडम को किस देश से जोड़ती है?",
+    "options": [
+     "आयरलैंड",
+     "नॉर्वे",
+     "स्पेन",
+     "फ्रांस"
+    ],
+    "explanation": "यह इंग्लिश चैनल के नीचे लगभग 50 कि.मी. लंबी रेल सुरंग है। यह 1994 में खुली।"
+   },
+   "pa": {
+    "stem": "ਚੈਨਲ ਸੁਰੰਗ ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ ਨੂੰ ਕਿਹੜੇ ਦੇਸ਼ ਨਾਲ ਜੋੜਦੀ ਹੈ?",
+    "options": [
+     "ਆਇਰਲੈਂਡ",
+     "ਨਾਰਵੇ",
+     "ਸਪੇਨ",
+     "ਫ਼ਰਾਂਸ"
+    ],
+    "explanation": "ਇਹ ਇੰਗਲਿਸ਼ ਚੈਨਲ ਹੇਠਾਂ ਲਗਭਗ 50 ਕਿ.ਮੀ. ਲੰਮੀ ਰੇਲ ਸੁਰੰਗ ਹੈ। ਇਹ 1994 ਵਿੱਚ ਖੁੱਲ੍ਹੀ।"
+   }
+  },
+  "sourceIds": [
+   "INTENG-RAIL-TUNNELS"
+  ]
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-MATCH-TRANSSHIPMENT-HUB": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Hamburg\nB. Busan\nC. Santos\nD. Antwerp\n1. South Korea\n2. Germany\n3. Belgium\n4. Brazil",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "Hamburg — Germany; Busan — South Korea; Santos — Brazil; Antwerp — Belgium."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. हैम्बर्ग\nB. बुसान\nC. सैंटोस\nD. एंटवर्प\n1. दक्षिण कोरिया\n2. जर्मनी\n3. बेल्जियम\n4. ब्राज़ील",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "हैम्बर्ग — जर्मनी; बुसान — दक्षिण कोरिया; सैंटोस — ब्राज़ील; एंटवर्प — बेल्जियम।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਹੈਮਬਰਗ\nB. ਬੁਸਾਨ\nC. ਸਾਂਤੋਸ\nD. ਐਂਟਵਰਪ\n1. ਦੱਖਣੀ ਕੋਰੀਆ\n2. ਜਰਮਨੀ\n3. ਬੈਲਜੀਅਮ\n4. ਬ੍ਰਾਜ਼ੀਲ",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "ਹੈਮਬਰਗ — ਜਰਮਨੀ; ਬੁਸਾਨ — ਦੱਖਣੀ ਕੋਰੀਆ; ਸਾਂਤੋਸ — ਬ੍ਰਾਜ਼ੀਲ; ਐਂਟਵਰਪ — ਬੈਲਜੀਅਮ।"
+   }
+  }
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-DIRECT-BULK-CARRIER": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Ships sailing between Europe and India save a long trip around Africa by using which canal?",
+    "options": [
+     "Panama Canal",
+     "Kiel Canal",
+     "Suez Canal",
+     "Erie Canal"
+    ],
+    "explanation": "Without it, they must go around the Cape of Good Hope."
+   },
+   "hi": {
+    "stem": "यूरोप और भारत के बीच चलने वाले जहाज़ किस नहर से जाकर अफ्रीका के लंबे चक्कर से बचते हैं?",
+    "options": [
+     "पनामा नहर",
+     "कील नहर",
+     "स्वेज़ नहर",
+     "ईरी नहर"
+    ],
+    "explanation": "इसके बिना उन्हें केप ऑफ़ गुड होप का चक्कर लगाना पड़ता है।"
+   },
+   "pa": {
+    "stem": "ਯੂਰਪ ਅਤੇ ਭਾਰਤ ਵਿਚਕਾਰ ਚੱਲਣ ਵਾਲੇ ਜਹਾਜ਼ ਕਿਹੜੀ ਨਹਿਰ ਰਾਹੀਂ ਜਾ ਕੇ ਅਫ਼ਰੀਕਾ ਦੇ ਲੰਮੇ ਗੇੜ ਤੋਂ ਬਚਦੇ ਹਨ?",
+    "options": [
+     "ਪਨਾਮਾ ਨਹਿਰ",
+     "ਕੀਲ ਨਹਿਰ",
+     "ਸੁਏਜ਼ ਨਹਿਰ",
+     "ਈਰੀ ਨਹਿਰ"
+    ],
+    "explanation": "ਇਸ ਤੋਂ ਬਿਨਾਂ ਉਹਨਾਂ ਨੂੰ ਕੇਪ ਆਫ਼ ਗੁੱਡ ਹੋਪ ਦੁਆਲਿਓਂ ਜਾਣਾ ਪੈਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-MATCH-BULK-CARRIER": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Airport and city)",
+    "options": [
+     "O'Hare — Chicago",
+     "Heathrow — New York",
+     "John F. Kennedy — Tokyo",
+     "Schiphol — London"
+    ],
+    "explanation": "The correct pairs are: O'Hare — Chicago; Heathrow — London; John F. Kennedy — New York; Schiphol — Amsterdam."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (हवाई अड्डा और शहर)",
+    "options": [
+     "ओ'हेयर — शिकागो",
+     "हीथ्रो — न्यूयॉर्क",
+     "जॉन एफ़. केनेडी — टोक्यो",
+     "स्खिपोल — लंदन"
+    ],
+    "explanation": "सही युग्म: ओ'हेयर — शिकागो; हीथ्रो — लंदन; जॉन एफ़. केनेडी — न्यूयॉर्क; स्खिपोल — एम्स्टर्डम।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਹਵਾਈ ਅੱਡਾ ਅਤੇ ਸ਼ਹਿਰ)",
+    "options": [
+     "ਓਹੇਅਰ — ਸ਼ਿਕਾਗੋ",
+     "ਹੀਥਰੋ — ਨਿਊਯਾਰਕ",
+     "ਜੌਨ ਐੱਫ਼. ਕੈਨੇਡੀ — ਟੋਕੀਓ",
+     "ਸਖ਼ਿਪੋਲ — ਲੰਡਨ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਓਹੇਅਰ — ਸ਼ਿਕਾਗੋ; ਹੀਥਰੋ — ਲੰਡਨ; ਜੌਨ ਐੱਫ਼. ਕੈਨੇਡੀ — ਨਿਊਯਾਰਕ; ਸਖ਼ਿਪੋਲ — ਐਮਸਟਰਡਮ।"
+   }
+  }
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-DIRECT-TANKER": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which type of ship carries crude oil?",
+    "options": [
+     "Tanker",
+     "Liner",
+     "Ferry",
+     "Trawler"
+    ],
+    "explanation": "A very large one can carry over 20 lakh barrels of oil."
+   },
+   "hi": {
+    "stem": "कच्चा तेल किस प्रकार के जहाज़ से ले जाया जाता है?",
+    "options": [
+     "टैंकर",
+     "लाइनर",
+     "फ़ेरी",
+     "ट्रॉलर"
+    ],
+    "explanation": "बहुत बड़ा टैंकर 20 लाख बैरल से अधिक तेल ले जा सकता है।"
+   },
+   "pa": {
+    "stem": "ਕੱਚਾ ਤੇਲ ਕਿਹੋ ਜਿਹੇ ਜਹਾਜ਼ ਰਾਹੀਂ ਲਿਜਾਇਆ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਟੈਂਕਰ",
+     "ਲਾਈਨਰ",
+     "ਫ਼ੈਰੀ",
+     "ਟ੍ਰਾਲਰ"
+    ],
+    "explanation": "ਬਹੁਤ ਵੱਡਾ ਟੈਂਕਰ 20 ਲੱਖ ਬੈਰਲ ਤੋਂ ਵੱਧ ਤੇਲ ਲਿਜਾ ਸਕਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-MATCH-TANKER": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Charles de Gaulle\nB. Schiphol\nC. O'Hare\nD. Haneda\n1. Chicago\n2. Tokyo\n3. Paris\n4. Amsterdam",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-2, C-4, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "Charles de Gaulle — Paris; Schiphol — Amsterdam; O'Hare — Chicago; Haneda — Tokyo."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. चार्ल्स द गॉल\nB. स्खिपोल\nC. ओ'हेयर\nD. हानेदा\n1. शिकागो\n2. टोक्यो\n3. पेरिस\n4. एम्स्टर्डम",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-2, C-4, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "चार्ल्स द गॉल — पेरिस; स्खिपोल — एम्स्टर्डम; ओ'हेयर — शिकागो; हानेदा — टोक्यो।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਚਾਰਲਸ ਦ ਗਾਲ\nB. ਸਖ਼ਿਪੋਲ\nC. ਓਹੇਅਰ\nD. ਹਾਨੇਡਾ\n1. ਸ਼ਿਕਾਗੋ\n2. ਟੋਕੀਓ\n3. ਪੈਰਿਸ\n4. ਐਮਸਟਰਡਮ",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-2, C-4, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "ਚਾਰਲਸ ਦ ਗਾਲ — ਪੈਰਿਸ; ਸਖ਼ਿਪੋਲ — ਐਮਸਟਰਡਮ; ਓਹੇਅਰ — ਸ਼ਿਕਾਗੋ; ਹਾਨੇਡਾ — ਟੋਕੀਓ।"
+   }
+  }
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-DIRECT-ROLL-ON-ROLL-OFF": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The Pan-American Highway runs from Alaska in the north to which country in the south?",
+    "options": [
+     "Brazil",
+     "Venezuela",
+     "Argentina",
+     "Cuba"
+    ],
+    "explanation": "It is about 30,000 km long. It has one gap, at the Darién forest near Panama."
+   },
+   "hi": {
+    "stem": "पैन-अमेरिकन राजमार्ग उत्तर में अलास्का से दक्षिण में किस देश तक जाता है?",
+    "options": [
+     "ब्राज़ील",
+     "वेनेज़ुएला",
+     "अर्जेंटीना",
+     "क्यूबा"
+    ],
+    "explanation": "यह लगभग 30,000 कि.मी. लंबा है। पनामा के पास दारिएन वन में यह एक जगह टूटा है।"
+   },
+   "pa": {
+    "stem": "ਪੈਨ-ਅਮੈਰੀਕਨ ਸ਼ਾਹਰਾਹ ਉੱਤਰ ਵਿੱਚ ਅਲਾਸਕਾ ਤੋਂ ਦੱਖਣ ਵਿੱਚ ਕਿਹੜੇ ਦੇਸ਼ ਤੱਕ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਬ੍ਰਾਜ਼ੀਲ",
+     "ਵੈਨੇਜ਼ੁਏਲਾ",
+     "ਅਰਜਨਟੀਨਾ",
+     "ਕਿਊਬਾ"
+    ],
+    "explanation": "ਇਹ ਲਗਭਗ 30,000 ਕਿ.ਮੀ. ਲੰਮਾ ਹੈ। ਪਨਾਮਾ ਨੇੜੇ ਦਾਰੀਏਨ ਜੰਗਲ ਵਿੱਚ ਇਹ ਇੱਕ ਥਾਂ ਟੁੱਟਿਆ ਹੋਇਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-MATCH-ROLL-ON-ROLL-OFF": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Airline and country)",
+    "options": [
+     "Lufthansa — Indonesia",
+     "Garuda — Australia",
+     "KLM — Netherlands",
+     "Qantas — United Arab Emirates"
+    ],
+    "explanation": "The correct pairs are: KLM — Netherlands; Lufthansa — Germany; Garuda — Indonesia; Qantas — Australia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (विमान सेवा और देश)",
+    "options": [
+     "लुफ़्थांसा — इंडोनेशिया",
+     "गरुड़ — ऑस्ट्रेलिया",
+     "केएलएम — नीदरलैंड",
+     "क्वांटास — संयुक्त अरब अमीरात"
+    ],
+    "explanation": "सही युग्म: केएलएम — नीदरलैंड; लुफ़्थांसा — जर्मनी; गरुड़ — इंडोनेशिया; क्वांटास — ऑस्ट्रेलिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਹਵਾਈ ਸੇਵਾ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਲੁਫ਼ਥਾਂਸਾ — ਇੰਡੋਨੇਸ਼ੀਆ",
+     "ਗਰੁੜ — ਆਸਟਰੇਲੀਆ",
+     "ਕੇ.ਐੱਲ.ਐੱਮ. — ਨੀਦਰਲੈਂਡਜ਼",
+     "ਕੁਆਂਟਾਸ — ਸੰਯੁਕਤ ਅਰਬ ਅਮੀਰਾਤ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕੇ.ਐੱਲ.ਐੱਮ. — ਨੀਦਰਲੈਂਡਜ਼; ਲੁਫ਼ਥਾਂਸਾ — ਜਰਮਨੀ; ਗਰੁੜ — ਇੰਡੋਨੇਸ਼ੀਆ; ਕੁਆਂਟਾਸ — ਆਸਟਰੇਲੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-DIRECT-CHOKEPOINT": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which canal was blocked for six days in March 2021 by the ship 'Ever Given'?",
+    "options": [
+     "Panama Canal",
+     "Kiel Canal",
+     "Corinth Canal",
+     "Suez Canal"
+    ],
+    "explanation": "Hundreds of ships had to wait. It showed how much world trade depends on this route."
+   },
+   "hi": {
+    "stem": "मार्च 2021 में 'एवर गिवेन' जहाज़ के फँसने से कौन-सी नहर छह दिन बंद रही?",
+    "options": [
+     "पनामा नहर",
+     "कील नहर",
+     "कोरिंथ नहर",
+     "स्वेज़ नहर"
+    ],
+    "explanation": "सैकड़ों जहाज़ों को प्रतीक्षा करनी पड़ी। इससे पता चला कि विश्व व्यापार इस मार्ग पर कितना निर्भर है।"
+   },
+   "pa": {
+    "stem": "ਮਾਰਚ 2021 ਵਿੱਚ 'ਐਵਰ ਗਿਵਨ' ਜਹਾਜ਼ ਦੇ ਫਸਣ ਨਾਲ ਕਿਹੜੀ ਨਹਿਰ ਛੇ ਦਿਨ ਬੰਦ ਰਹੀ?",
+    "options": [
+     "ਪਨਾਮਾ ਨਹਿਰ",
+     "ਕੀਲ ਨਹਿਰ",
+     "ਕੋਰਿੰਥ ਨਹਿਰ",
+     "ਸੁਏਜ਼ ਨਹਿਰ"
+    ],
+    "explanation": "ਸੈਂਕੜੇ ਜਹਾਜ਼ਾਂ ਨੂੰ ਉਡੀਕ ਕਰਨੀ ਪਈ। ਇਸ ਤੋਂ ਪਤਾ ਲੱਗਿਆ ਕਿ ਦੁਨੀਆ ਦਾ ਵਪਾਰ ਇਸ ਰਾਹ ਉੱਤੇ ਕਿੰਨਾ ਨਿਰਭਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-MATCH-CHOKEPOINT": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Santos\nB. Yokohama\nC. Hamburg\nD. Antwerp\n1. Germany\n2. Belgium\n3. Brazil\n4. Japan",
+    "options": [
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "Santos — Brazil; Yokohama — Japan; Hamburg — Germany; Antwerp — Belgium."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सैंटोस\nB. योकोहामा\nC. हैम्बर्ग\nD. एंटवर्प\n1. जर्मनी\n2. बेल्जियम\n3. ब्राज़ील\n4. जापान",
+    "options": [
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "सैंटोस — ब्राज़ील; योकोहामा — जापान; हैम्बर्ग — जर्मनी; एंटवर्प — बेल्जियम।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਾਂਤੋਸ\nB. ਯੋਕੋਹਾਮਾ\nC. ਹੈਮਬਰਗ\nD. ਐਂਟਵਰਪ\n1. ਜਰਮਨੀ\n2. ਬੈਲਜੀਅਮ\n3. ਬ੍ਰਾਜ਼ੀਲ\n4. ਜਪਾਨ",
+    "options": [
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ਸਾਂਤੋਸ — ਬ੍ਰਾਜ਼ੀਲ; ਯੋਕੋਹਾਮਾ — ਜਪਾਨ; ਹੈਮਬਰਗ — ਜਰਮਨੀ; ਐਂਟਵਰਪ — ਬੈਲਜੀਅਮ।"
+   }
+  }
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-DIRECT-HUB-SPOKE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which city had the busiest airport for international passengers in 2025?",
+    "options": [
+     "Atlanta",
+     "Beijing",
+     "Chicago",
+     "Dubai"
+    ],
+    "explanation": "It is a meeting point for flights between Europe, Asia, Africa and Australia."
+   },
+   "hi": {
+    "stem": "2025 में अंतरराष्ट्रीय यात्रियों के लिए सबसे व्यस्त हवाई अड्डा किस शहर का था?",
+    "options": [
+     "अटलांटा",
+     "बीजिंग",
+     "शिकागो",
+     "दुबई"
+    ],
+    "explanation": "यह यूरोप, एशिया, अफ्रीका और ऑस्ट्रेलिया के बीच की उड़ानों का मिलन-बिंदु है।"
+   },
+   "pa": {
+    "stem": "2025 ਵਿੱਚ ਕੌਮਾਂਤਰੀ ਮੁਸਾਫ਼ਰਾਂ ਲਈ ਸਭ ਤੋਂ ਰੁੱਝਿਆ ਹਵਾਈ ਅੱਡਾ ਕਿਹੜੇ ਸ਼ਹਿਰ ਦਾ ਸੀ?",
+    "options": [
+     "ਐਟਲਾਂਟਾ",
+     "ਬੀਜਿੰਗ",
+     "ਸ਼ਿਕਾਗੋ",
+     "ਦੁਬਈ"
+    ],
+    "explanation": "ਇਹ ਯੂਰਪ, ਏਸ਼ੀਆ, ਅਫ਼ਰੀਕਾ ਅਤੇ ਆਸਟਰੇਲੀਆ ਵਿਚਕਾਰ ਉਡਾਣਾਂ ਦੇ ਮਿਲਣ ਦੀ ਥਾਂ ਹੈ।"
+   }
+  },
+  "sourceIds": [
+   "ACI-AIRPORTS-2025"
+  ]
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-MATCH-HUB-SPOKE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Railway or tunnel and country)",
+    "options": [
+     "Qinghai–Tibet Railway — Russia",
+     "Seikan Tunnel — Switzerland",
+     "Gotthard Base Tunnel — China",
+     "Lærdal road tunnel — Norway"
+    ],
+    "explanation": "The correct pairs are: Lærdal road tunnel — Norway; Qinghai–Tibet Railway — China; Seikan Tunnel — Japan; Gotthard Base Tunnel — Switzerland."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (रेलवे या सुरंग और देश)",
+    "options": [
+     "छिंगहाई-तिब्बत रेलवे — रूस",
+     "सेइकन सुरंग — स्विट्ज़रलैंड",
+     "गोटहार्ड बेस सुरंग — चीन",
+     "लेर्डाल सड़क सुरंग — नॉर्वे"
+    ],
+    "explanation": "सही युग्म: लेर्डाल सड़क सुरंग — नॉर्वे; छिंगहाई-तिब्बत रेलवे — चीन; सेइकन सुरंग — जापान; गोटहार्ड बेस सुरंग — स्विट्ज़रलैंड।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਰੇਲਵੇ ਜਾਂ ਸੁਰੰਗ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਛਿੰਗਹਾਈ-ਤਿੱਬਤ ਰੇਲਵੇ — ਰੂਸ",
+     "ਸੇਈਕਨ ਸੁਰੰਗ — ਸਵਿਟਜ਼ਰਲੈਂਡ",
+     "ਗੋਟਹਾਰਡ ਬੇਸ ਸੁਰੰਗ — ਚੀਨ",
+     "ਲੇਅਰਡਾਲ ਸੜਕ ਸੁਰੰਗ — ਨਾਰਵੇ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਲੇਅਰਡਾਲ ਸੜਕ ਸੁਰੰਗ — ਨਾਰਵੇ; ਛਿੰਗਹਾਈ-ਤਿੱਬਤ ਰੇਲਵੇ — ਚੀਨ; ਸੇਈਕਨ ਸੁਰੰਗ — ਜਪਾਨ; ਗੋਟਹਾਰਡ ਬੇਸ ਸੁਰੰਗ — ਸਵਿਟਜ਼ਰਲੈਂਡ।"
+   }
+  }
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-DIRECT-LAST-MILE-ROAD": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The world's first high-speed 'bullet train' started in 1964 in which country?",
+    "options": [
+     "Japan",
+     "France",
+     "China",
+     "Germany"
+    ],
+    "explanation": "The Shinkansen first ran between Tokyo and Osaka."
+   },
+   "hi": {
+    "stem": "विश्व की पहली तेज़ गति की 'बुलेट ट्रेन' 1964 में किस देश में शुरू हुई?",
+    "options": [
+     "जापान",
+     "फ्रांस",
+     "चीन",
+     "जर्मनी"
+    ],
+    "explanation": "शिंकानसेन पहले टोक्यो और ओसाका के बीच चली।"
+   },
+   "pa": {
+    "stem": "ਦੁਨੀਆ ਦੀ ਪਹਿਲੀ ਤੇਜ਼ ਰਫ਼ਤਾਰ 'ਬੁਲੇਟ ਟ੍ਰੇਨ' 1964 ਵਿੱਚ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ?",
+    "options": [
+     "ਜਪਾਨ",
+     "ਫ਼ਰਾਂਸ",
+     "ਚੀਨ",
+     "ਜਰਮਨੀ"
+    ],
+    "explanation": "ਸ਼ਿੰਕਾਨਸੇਨ ਪਹਿਲਾਂ ਟੋਕੀਓ ਅਤੇ ਓਸਾਕਾ ਵਿਚਕਾਰ ਚੱਲੀ।"
+   }
+  }
+ },
+ "WGE-001-CP037-Q-VP-AUDIT-MATCH-LAST-MILE-ROAD": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Aeroflot\nB. KLM\nC. Garuda\nD. Lufthansa\n1. Germany\n2. Russia\n3. Indonesia\n4. Netherlands",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "Aeroflot — Russia; KLM — Netherlands; Garuda — Indonesia; Lufthansa — Germany."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. एयरोफ़्लोट\nB. केएलएम\nC. गरुड़\nD. लुफ़्थांसा\n1. जर्मनी\n2. रूस\n3. इंडोनेशिया\n4. नीदरलैंड",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "एयरोफ़्लोट — रूस; केएलएम — नीदरलैंड; गरुड़ — इंडोनेशिया; लुफ़्थांसा — जर्मनी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਏਅਰੋਫਲੋਟ\nB. ਕੇ.ਐੱਲ.ਐੱਮ.\nC. ਗਰੁੜ\nD. ਲੁਫ਼ਥਾਂਸਾ\n1. ਜਰਮਨੀ\n2. ਰੂਸ\n3. ਇੰਡੋਨੇਸ਼ੀਆ\n4. ਨੀਦਰਲੈਂਡਜ਼",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "ਏਅਰੋਫਲੋਟ — ਰੂਸ; ਕੇ.ਐੱਲ.ਐੱਮ. — ਨੀਦਰਲੈਂਡਜ਼; ਗਰੁੜ — ਇੰਡੋਨੇਸ਼ੀਆ; ਲੁਫ਼ਥਾਂਸਾ — ਜਰਮਨੀ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-DIRECT-CONTOUR-INTERVAL": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The difference in height between two neighbouring contour lines is called the:",
+    "options": [
+     "Map scale",
+     "Latitude",
+     "Contour interval",
+     "Legend"
+    ],
+    "explanation": "It stays the same on one map, for example 20 m."
+   },
+   "hi": {
+    "stem": "दो पास की समोच्च रेखाओं के बीच ऊँचाई के अंतर को क्या कहते हैं?",
+    "options": [
+     "मानचित्र मापनी",
+     "अक्षांश",
+     "समोच्च अंतराल",
+     "संकेत सूची"
+    ],
+    "explanation": "एक मानचित्र पर यह समान रहता है, जैसे 20 मीटर।"
+   },
+   "pa": {
+    "stem": "ਦੋ ਨੇੜਲੀਆਂ ਕੰਟੂਰ ਰੇਖਾਵਾਂ ਵਿਚਲੇ ਉਚਾਈ ਦੇ ਫ਼ਰਕ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਨਕਸ਼ੇ ਦਾ ਪੈਮਾਨਾ",
+     "ਅਕਸ਼ਾਂਸ਼",
+     "ਕੰਟੂਰ ਅੰਤਰਾਲ",
+     "ਚਿੰਨ੍ਹ-ਸੂਚੀ"
+    ],
+    "explanation": "ਇੱਕ ਨਕਸ਼ੇ ਉੱਤੇ ਇਹ ਇੱਕੋ ਜਿਹਾ ਰਹਿੰਦਾ ਹੈ, ਜਿਵੇਂ 20 ਮੀਟਰ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-MATCH-CONTOUR-INTERVAL": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Brown\nB. Blue\nC. Red\nD. Yellow\n1. Water bodies\n2. Contour lines\n3. Settlements and roads\n4. Cultivated land",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-4, C-2, D-1",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "Brown — Contour lines; Blue — Water bodies; Red — Settlements and roads; Yellow — Cultivated land."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. भूरा\nB. नीला\nC. लाल\nD. पीला\n1. जलाशय\n2. समोच्च रेखाएँ\n3. बस्तियाँ और सड़कें\n4. कृषि भूमि",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-4, C-2, D-1",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "भूरा — समोच्च रेखाएँ; नीला — जलाशय; लाल — बस्तियाँ और सड़कें; पीला — कृषि भूमि।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਭੂਰਾ\nB. ਨੀਲਾ\nC. ਲਾਲ\nD. ਪੀਲਾ\n1. ਪਾਣੀ ਵਾਲੀਆਂ ਥਾਵਾਂ\n2. ਕੰਟੂਰ ਰੇਖਾਵਾਂ\n3. ਬਸਤੀਆਂ ਅਤੇ ਸੜਕਾਂ\n4. ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-4, C-2, D-1",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-2, C-1, D-4"
+    ],
+    "explanation": "ਭੂਰਾ — ਕੰਟੂਰ ਰੇਖਾਵਾਂ; ਨੀਲਾ — ਪਾਣੀ ਵਾਲੀਆਂ ਥਾਵਾਂ; ਲਾਲ — ਬਸਤੀਆਂ ਅਤੇ ਸੜਕਾਂ; ਪੀਲਾ — ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-DIRECT-DRAINAGE-DIVIDE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which colour shows rivers, lakes and other water bodies on a topographic map?",
+    "options": [
+     "Red",
+     "Yellow",
+     "Blue",
+     "Brown"
+    ],
+    "explanation": "Red is used for settlements and roads."
+   },
+   "hi": {
+    "stem": "स्थलाकृतिक मानचित्र पर नदियाँ, झीलें और अन्य जलाशय किस रंग से दिखाए जाते हैं?",
+    "options": [
+     "लाल",
+     "पीला",
+     "नीला",
+     "भूरा"
+    ],
+    "explanation": "लाल रंग बस्तियों और सड़कों के लिए है।"
+   },
+   "pa": {
+    "stem": "ਧਰਾਤਲੀ ਨਕਸ਼ੇ ਉੱਤੇ ਦਰਿਆ, ਝੀਲਾਂ ਅਤੇ ਹੋਰ ਪਾਣੀ ਵਾਲੀਆਂ ਥਾਵਾਂ ਕਿਹੜੇ ਰੰਗ ਨਾਲ ਦਿਖਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+    "options": [
+     "ਲਾਲ",
+     "ਪੀਲਾ",
+     "ਨੀਲਾ",
+     "ਭੂਰਾ"
+    ],
+    "explanation": "ਲਾਲ ਰੰਗ ਬਸਤੀਆਂ ਅਤੇ ਸੜਕਾਂ ਲਈ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-MATCH-DRAINAGE-DIVIDE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Lines close together\nB. Circles rising to the centre\nC. Lines far apart\nD. Closed lines with inward ticks\n1. Depression\n2. Gentle slope\n3. Conical hill\n4. Steep slope",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-1, C-4, D-2"
+    ],
+    "explanation": "Lines close together — Steep slope; Circles rising to the centre — Conical hill; Lines far apart — Gentle slope; Closed lines with inward ticks — Depression."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. पास-पास रेखाएँ\nB. केंद्र की ओर ऊँचे होते वृत्त\nC. दूर-दूर रेखाएँ\nD. भीतर छोटी रेखाओं वाली बंद रेखाएँ\n1. गर्त\n2. मंद ढाल\n3. शंक्वाकार पहाड़ी\n4. तीव्र ढाल",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-1, C-4, D-2"
+    ],
+    "explanation": "पास-पास रेखाएँ — तीव्र ढाल; केंद्र की ओर ऊँचे होते वृत्त — शंक्वाकार पहाड़ी; दूर-दूर रेखाएँ — मंद ढाल; भीतर छोटी रेखाओं वाली बंद रेखाएँ — गर्त।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਨੇੜੇ-ਨੇੜੇ ਰੇਖਾਵਾਂ\nB. ਕੇਂਦਰ ਵੱਲ ਉੱਚੇ ਹੁੰਦੇ ਗੋਲੇ\nC. ਦੂਰ-ਦੂਰ ਰੇਖਾਵਾਂ\nD. ਅੰਦਰ ਛੋਟੀਆਂ ਲਕੀਰਾਂ ਵਾਲੀਆਂ ਬੰਦ ਰੇਖਾਵਾਂ\n1. ਨੀਵਾਂ ਟੋਆ\n2. ਹਲਕੀ ਢਲਾਣ\n3. ਸ਼ੰਕੂ ਵਰਗੀ ਪਹਾੜੀ\n4. ਤਿੱਖੀ ਢਲਾਣ",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-1, C-4, D-2"
+    ],
+    "explanation": "ਨੇੜੇ-ਨੇੜੇ ਰੇਖਾਵਾਂ — ਤਿੱਖੀ ਢਲਾਣ; ਕੇਂਦਰ ਵੱਲ ਉੱਚੇ ਹੁੰਦੇ ਗੋਲੇ — ਸ਼ੰਕੂ ਵਰਗੀ ਪਹਾੜੀ; ਦੂਰ-ਦੂਰ ਰੇਖਾਵਾਂ — ਹਲਕੀ ਢਲਾਣ; ਅੰਦਰ ਛੋਟੀਆਂ ਲਕੀਰਾਂ ਵਾਲੀਆਂ ਬੰਦ ਰੇਖਾਵਾਂ — ਨੀਵਾਂ ਟੋਆ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-DIRECT-IMPERVIOUS-RUNOFF": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Who prepares the topographic maps of India?",
+    "options": [
+     "Survey of India",
+     "Geological Survey of India",
+     "Reserve Bank of India",
+     "Census Office"
+    ],
+    "explanation": "It was set up in 1767 and has its headquarters at Dehradun."
+   },
+   "hi": {
+    "stem": "भारत के स्थलाकृतिक मानचित्र कौन बनाता है?",
+    "options": [
+     "भारतीय सर्वेक्षण विभाग",
+     "भारतीय भूवैज्ञानिक सर्वेक्षण",
+     "भारतीय रिज़र्व बैंक",
+     "जनगणना कार्यालय"
+    ],
+    "explanation": "यह 1767 में बना और इसका मुख्यालय देहरादून में है।"
+   },
+   "pa": {
+    "stem": "ਭਾਰਤ ਦੇ ਧਰਾਤਲੀ ਨਕਸ਼ੇ ਕੌਣ ਬਣਾਉਂਦਾ ਹੈ?",
+    "options": [
+     "ਸਰਵੇ ਆਫ਼ ਇੰਡੀਆ",
+     "ਜੀਓਲੌਜੀਕਲ ਸਰਵੇ ਆਫ਼ ਇੰਡੀਆ",
+     "ਰਿਜ਼ਰਵ ਬੈਂਕ ਆਫ਼ ਇੰਡੀਆ",
+     "ਮਰਦਮਸ਼ੁਮਾਰੀ ਦਫ਼ਤਰ"
+    ],
+    "explanation": "ਇਹ 1767 ਵਿੱਚ ਬਣਿਆ ਅਤੇ ਇਸ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਦੇਹਰਾਦੂਨ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-MATCH-IMPERVIOUS-RUNOFF": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Hygrometer\nB. Clinometer\nC. Fathometer\nD. Anemometer\n1. Depth of the sea\n2. Humidity\n3. Slope\n4. Wind speed",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-3, C-4, D-1"
+    ],
+    "explanation": "Hygrometer — Humidity; Clinometer — Slope; Fathometer — Depth of the sea; Anemometer — Wind speed."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. हाइग्रोमीटर\nB. क्लाइनोमीटर\nC. फ़ैदोमीटर\nD. एनीमोमीटर\n1. समुद्र की गहराई\n2. आर्द्रता\n3. ढाल\n4. पवन की गति",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-3, C-4, D-1"
+    ],
+    "explanation": "हाइग्रोमीटर — आर्द्रता; क्लाइनोमीटर — ढाल; फ़ैदोमीटर — समुद्र की गहराई; एनीमोमीटर — पवन की गति।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਹਾਈਗ੍ਰੋਮੀਟਰ\nB. ਕਲਾਈਨੋਮੀਟਰ\nC. ਫ਼ੈਦੋਮੀਟਰ\nD. ਐਨੀਮੋਮੀਟਰ\n1. ਸਮੁੰਦਰ ਦੀ ਡੂੰਘਾਈ\n2. ਨਮੀ\n3. ਢਲਾਣ\n4. ਹਵਾ ਦੀ ਰਫ਼ਤਾਰ",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-1, D-4",
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-3, C-4, D-1"
+    ],
+    "explanation": "ਹਾਈਗ੍ਰੋਮੀਟਰ — ਨਮੀ; ਕਲਾਈਨੋਮੀਟਰ — ਢਲਾਣ; ਫ਼ੈਦੋਮੀਟਰ — ਸਮੁੰਦਰ ਦੀ ਡੂੰਘਾਈ; ਐਨੀਮੋਮੀਟਰ — ਹਵਾ ਦੀ ਰਫ਼ਤਾਰ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-DIRECT-UPSTREAM-SEDIMENT-TRAP": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Contour lines shaped like a 'V' pointing towards higher ground show a:",
+    "options": [
+     "Volcano",
+     "Flat plain",
+     "Sea coast",
+     "River valley"
+    ],
+    "explanation": "If the 'V' points towards lower ground, it shows a spur or ridge."
+   },
+   "hi": {
+    "stem": "ऊँची भूमि की ओर नोक वाली, नुकीले कोण जैसी समोच्च रेखाएँ क्या दिखाती हैं?",
+    "options": [
+     "ज्वालामुखी",
+     "समतल मैदान",
+     "समुद्र तट",
+     "नदी घाटी"
+    ],
+    "explanation": "यदि नोक नीची भूमि की ओर हो, तो वे पर्वत स्कंध दिखाती हैं।"
+   },
+   "pa": {
+    "stem": "ਉੱਚੀ ਧਰਤੀ ਵੱਲ ਨੋਕ ਵਾਲੀਆਂ ਤਿੱਖੇ ਕੋਣ ਵਰਗੀਆਂ ਕੰਟੂਰ ਰੇਖਾਵਾਂ ਕੀ ਦਿਖਾਉਂਦੀਆਂ ਹਨ?",
+    "options": [
+     "ਜਵਾਲਾਮੁਖੀ",
+     "ਪੱਧਰਾ ਮੈਦਾਨ",
+     "ਸਮੁੰਦਰੀ ਤੱਟ",
+     "ਦਰਿਆਈ ਘਾਟੀ"
+    ],
+    "explanation": "ਜੇ ਨੋਕ ਨੀਵੀਂ ਧਰਤੀ ਵੱਲ ਹੋਵੇ, ਤਾਂ ਉਹ ਪਹਾੜ ਦੀ ਬਾਹੀ ਦਿਖਾਉਂਦੀਆਂ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-MATCH-UPSTREAM-SEDIMENT-TRAP": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Contour pattern and landform)",
+    "options": [
+     "Lines close together — Gentle slope",
+     "Lines far apart — Cliff",
+     "Lines merging into one — Steep slope",
+     "Closed lines with inward ticks — Depression"
+    ],
+    "explanation": "The correct pairs are: Closed lines with inward ticks — Depression; Lines close together — Steep slope; Lines far apart — Gentle slope; Lines merging into one — Cliff."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (समोच्च रेखाओं का रूप और स्थलरूप)",
+    "options": [
+     "पास-पास रेखाएँ — मंद ढाल",
+     "दूर-दूर रेखाएँ — खड़ी चट्टान",
+     "एक में मिलती रेखाएँ — तीव्र ढाल",
+     "भीतर छोटी रेखाओं वाली बंद रेखाएँ — गर्त"
+    ],
+    "explanation": "सही युग्म: भीतर छोटी रेखाओं वाली बंद रेखाएँ — गर्त; पास-पास रेखाएँ — तीव्र ढाल; दूर-दूर रेखाएँ — मंद ढाल; एक में मिलती रेखाएँ — खड़ी चट्टान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਕੰਟੂਰ ਰੇਖਾਵਾਂ ਦਾ ਰੂਪ ਅਤੇ ਧਰਾਤਲ)",
+    "options": [
+     "ਨੇੜੇ-ਨੇੜੇ ਰੇਖਾਵਾਂ — ਹਲਕੀ ਢਲਾਣ",
+     "ਦੂਰ-ਦੂਰ ਰੇਖਾਵਾਂ — ਖੜ੍ਹੀ ਚੱਟਾਨ",
+     "ਇੱਕ ਵਿੱਚ ਮਿਲਦੀਆਂ ਰੇਖਾਵਾਂ — ਤਿੱਖੀ ਢਲਾਣ",
+     "ਅੰਦਰ ਛੋਟੀਆਂ ਲਕੀਰਾਂ ਵਾਲੀਆਂ ਬੰਦ ਰੇਖਾਵਾਂ — ਨੀਵਾਂ ਟੋਆ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਅੰਦਰ ਛੋਟੀਆਂ ਲਕੀਰਾਂ ਵਾਲੀਆਂ ਬੰਦ ਰੇਖਾਵਾਂ — ਨੀਵਾਂ ਟੋਆ; ਨੇੜੇ-ਨੇੜੇ ਰੇਖਾਵਾਂ — ਤਿੱਖੀ ਢਲਾਣ; ਦੂਰ-ਦੂਰ ਰੇਖਾਵਾਂ — ਹਲਕੀ ਢਲਾਣ; ਇੱਕ ਵਿੱਚ ਮਿਲਦੀਆਂ ਰੇਖਾਵਾਂ — ਖੜ੍ਹੀ ਚੱਟਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-DIRECT-WINDWARD-RAIN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "The list that explains the signs and colours used on a map is called the:",
+    "options": [
+     "Scale",
+     "Legend",
+     "Grid",
+     "Title"
+    ],
+    "explanation": "It is also called the key of the map."
+   },
+   "hi": {
+    "stem": "मानचित्र पर प्रयुक्त चिह्नों और रंगों को समझाने वाली सूची क्या कहलाती है?",
+    "options": [
+     "मापनी",
+     "संकेत सूची",
+     "जाल",
+     "शीर्षक"
+    ],
+    "explanation": "इसे मानचित्र की कुंजी भी कहते हैं।"
+   },
+   "pa": {
+    "stem": "ਨਕਸ਼ੇ ਉੱਤੇ ਵਰਤੇ ਚਿੰਨ੍ਹਾਂ ਅਤੇ ਰੰਗਾਂ ਨੂੰ ਸਮਝਾਉਣ ਵਾਲੀ ਸੂਚੀ ਕੀ ਅਖਵਾਉਂਦੀ ਹੈ?",
+    "options": [
+     "ਪੈਮਾਨਾ",
+     "ਚਿੰਨ੍ਹ-ਸੂਚੀ",
+     "ਜਾਲ",
+     "ਸਿਰਲੇਖ"
+    ],
+    "explanation": "ਇਸ ਨੂੰ ਨਕਸ਼ੇ ਦੀ ਕੁੰਜੀ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-MATCH-WINDWARD-RAIN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Map colour and what it shows)",
+    "options": [
+     "Brown — Forests",
+     "Blue — Water bodies",
+     "Red — Contour lines",
+     "Yellow — Settlements and roads"
+    ],
+    "explanation": "The correct pairs are: Blue — Water bodies; Brown — Contour lines; Red — Settlements and roads; Yellow — Cultivated land."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (मानचित्र का रंग और क्या दिखाता है)",
+    "options": [
+     "भूरा — वन",
+     "नीला — जलाशय",
+     "लाल — समोच्च रेखाएँ",
+     "पीला — बस्तियाँ और सड़कें"
+    ],
+    "explanation": "सही युग्म: नीला — जलाशय; भूरा — समोच्च रेखाएँ; लाल — बस्तियाँ और सड़कें; पीला — कृषि भूमि।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਨਕਸ਼ੇ ਦਾ ਰੰਗ ਅਤੇ ਕੀ ਦਿਖਾਉਂਦਾ ਹੈ)",
+    "options": [
+     "ਭੂਰਾ — ਜੰਗਲ",
+     "ਨੀਲਾ — ਪਾਣੀ ਵਾਲੀਆਂ ਥਾਵਾਂ",
+     "ਲਾਲ — ਕੰਟੂਰ ਰੇਖਾਵਾਂ",
+     "ਪੀਲਾ — ਬਸਤੀਆਂ ਅਤੇ ਸੜਕਾਂ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਨੀਲਾ — ਪਾਣੀ ਵਾਲੀਆਂ ਥਾਵਾਂ; ਭੂਰਾ — ਕੰਟੂਰ ਰੇਖਾਵਾਂ; ਲਾਲ — ਬਸਤੀਆਂ ਅਤੇ ਸੜਕਾਂ; ਪੀਲਾ — ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-DIRECT-UPWELLING-FISHERIES": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which colour is used for cultivated land on a topographic map?",
+    "options": [
+     "Yellow",
+     "Blue",
+     "Black",
+     "Red"
+    ],
+    "explanation": "Forests are shown in green."
+   },
+   "hi": {
+    "stem": "स्थलाकृतिक मानचित्र पर कृषि भूमि किस रंग से दिखाई जाती है?",
+    "options": [
+     "पीला",
+     "नीला",
+     "काला",
+     "लाल"
+    ],
+    "explanation": "वन हरे रंग से दिखाए जाते हैं।"
+   },
+   "pa": {
+    "stem": "ਧਰਾਤਲੀ ਨਕਸ਼ੇ ਉੱਤੇ ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ ਕਿਹੜੇ ਰੰਗ ਨਾਲ ਦਿਖਾਈ ਜਾਂਦੀ ਹੈ?",
+    "options": [
+     "ਪੀਲਾ",
+     "ਨੀਲਾ",
+     "ਕਾਲਾ",
+     "ਲਾਲ"
+    ],
+    "explanation": "ਜੰਗਲ ਹਰੇ ਰੰਗ ਨਾਲ ਦਿਖਾਏ ਜਾਂਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-MATCH-UPWELLING-FISHERIES": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Instrument and what it measures)",
+    "options": [
+     "Fathometer — Depth of the sea",
+     "Clinometer — Distance travelled",
+     "Anemometer — Height",
+     "Hygrometer — Area on a map"
+    ],
+    "explanation": "The correct pairs are: Fathometer — Depth of the sea; Clinometer — Slope; Anemometer — Wind speed; Hygrometer — Humidity."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (यंत्र और क्या मापता है)",
+    "options": [
+     "फ़ैदोमीटर — समुद्र की गहराई",
+     "क्लाइनोमीटर — तय की दूरी",
+     "एनीमोमीटर — ऊँचाई",
+     "हाइग्रोमीटर — मानचित्र पर क्षेत्रफल"
+    ],
+    "explanation": "सही युग्म: फ़ैदोमीटर — समुद्र की गहराई; क्लाइनोमीटर — ढाल; एनीमोमीटर — पवन की गति; हाइग्रोमीटर — आर्द्रता।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਯੰਤਰ ਅਤੇ ਕੀ ਮਾਪਦਾ ਹੈ)",
+    "options": [
+     "ਫ਼ੈਦੋਮੀਟਰ — ਸਮੁੰਦਰ ਦੀ ਡੂੰਘਾਈ",
+     "ਕਲਾਈਨੋਮੀਟਰ — ਤੈਅ ਕੀਤੀ ਦੂਰੀ",
+     "ਐਨੀਮੋਮੀਟਰ — ਉਚਾਈ",
+     "ਹਾਈਗ੍ਰੋਮੀਟਰ — ਨਕਸ਼ੇ ਉੱਤੇ ਖੇਤਰਫਲ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਫ਼ੈਦੋਮੀਟਰ — ਸਮੁੰਦਰ ਦੀ ਡੂੰਘਾਈ; ਕਲਾਈਨੋਮੀਟਰ — ਢਲਾਣ; ਐਨੀਮੋਮੀਟਰ — ਹਵਾ ਦੀ ਰਫ਼ਤਾਰ; ਹਾਈਗ੍ਰੋਮੀਟਰ — ਨਮੀ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-DIRECT-FLOODPLAIN-EXPOSURE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which instrument is used to measure horizontal and vertical angles in land survey?",
+    "options": [
+     "Barometer",
+     "Hygrometer",
+     "Theodolite",
+     "Rain gauge"
+    ],
+    "explanation": "It was used in the Great Trigonometrical Survey that measured Mount Everest."
+   },
+   "hi": {
+    "stem": "भूमि सर्वेक्षण में क्षैतिज और ऊर्ध्वाधर कोण किस यंत्र से मापे जाते हैं?",
+    "options": [
+     "बैरोमीटर",
+     "हाइग्रोमीटर",
+     "थियोडोलाइट",
+     "वर्षामापी"
+    ],
+    "explanation": "माउंट एवरेस्ट को मापने वाले महान त्रिकोणमितीय सर्वेक्षण में इसका उपयोग हुआ था।"
+   },
+   "pa": {
+    "stem": "ਜ਼ਮੀਨ ਦੇ ਸਰਵੇਖਣ ਵਿੱਚ ਲੇਟਵੇਂ ਅਤੇ ਖੜ੍ਹਵੇਂ ਕੋਣ ਕਿਹੜੇ ਯੰਤਰ ਨਾਲ ਮਾਪੇ ਜਾਂਦੇ ਹਨ?",
+    "options": [
+     "ਬੈਰੋਮੀਟਰ",
+     "ਹਾਈਗ੍ਰੋਮੀਟਰ",
+     "ਥੀਓਡੋਲਾਈਟ",
+     "ਵਰਖਾ-ਮਾਪੀ"
+    ],
+    "explanation": "ਮਾਊਂਟ ਐਵਰੈਸਟ ਨੂੰ ਮਾਪਣ ਵਾਲੇ ਮਹਾਨ ਤਿਕੋਣਮਿਤੀ ਸਰਵੇਖਣ ਵਿੱਚ ਇਹ ਵਰਤਿਆ ਗਿਆ ਸੀ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-MATCH-FLOODPLAIN-EXPOSURE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Circles rising to the centre\nB. Lines merging into one\nC. Lines close together\nD. Closed lines with inward ticks\n1. Cliff\n2. Conical hill\n3. Depression\n4. Steep slope",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "Circles rising to the centre — Conical hill; Lines merging into one — Cliff; Lines close together — Steep slope; Closed lines with inward ticks — Depression."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. केंद्र की ओर ऊँचे होते वृत्त\nB. एक में मिलती रेखाएँ\nC. पास-पास रेखाएँ\nD. भीतर छोटी रेखाओं वाली बंद रेखाएँ\n1. खड़ी चट्टान\n2. शंक्वाकार पहाड़ी\n3. गर्त\n4. तीव्र ढाल",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "केंद्र की ओर ऊँचे होते वृत्त — शंक्वाकार पहाड़ी; एक में मिलती रेखाएँ — खड़ी चट्टान; पास-पास रेखाएँ — तीव्र ढाल; भीतर छोटी रेखाओं वाली बंद रेखाएँ — गर्त।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕੇਂਦਰ ਵੱਲ ਉੱਚੇ ਹੁੰਦੇ ਗੋਲੇ\nB. ਇੱਕ ਵਿੱਚ ਮਿਲਦੀਆਂ ਰੇਖਾਵਾਂ\nC. ਨੇੜੇ-ਨੇੜੇ ਰੇਖਾਵਾਂ\nD. ਅੰਦਰ ਛੋਟੀਆਂ ਲਕੀਰਾਂ ਵਾਲੀਆਂ ਬੰਦ ਰੇਖਾਵਾਂ\n1. ਖੜ੍ਹੀ ਚੱਟਾਨ\n2. ਸ਼ੰਕੂ ਵਰਗੀ ਪਹਾੜੀ\n3. ਨੀਵਾਂ ਟੋਆ\n4. ਤਿੱਖੀ ਢਲਾਣ",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "ਕੇਂਦਰ ਵੱਲ ਉੱਚੇ ਹੁੰਦੇ ਗੋਲੇ — ਸ਼ੰਕੂ ਵਰਗੀ ਪਹਾੜੀ; ਇੱਕ ਵਿੱਚ ਮਿਲਦੀਆਂ ਰੇਖਾਵਾਂ — ਖੜ੍ਹੀ ਚੱਟਾਨ; ਨੇੜੇ-ਨੇੜੇ ਰੇਖਾਵਾਂ — ਤਿੱਖੀ ਢਲਾਣ; ਅੰਦਰ ਛੋਟੀਆਂ ਲਕੀਰਾਂ ਵਾਲੀਆਂ ਬੰਦ ਰੇਖਾਵਾਂ — ਨੀਵਾਂ ਟੋਆ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-DIRECT-ALTITUDE-TEMPERATURE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which direction is usually at the top of a map?",
+    "options": [
+     "South",
+     "East",
+     "West",
+     "North"
+    ],
+    "explanation": "When the top is north, the right side is east and the left side is west."
+   },
+   "hi": {
+    "stem": "मानचित्र के ऊपरी भाग में सामान्यतः कौन-सी दिशा होती है?",
+    "options": [
+     "दक्षिण",
+     "पूर्व",
+     "पश्चिम",
+     "उत्तर"
+    ],
+    "explanation": "ऊपर उत्तर हो, तो दाईं ओर पूर्व और बाईं ओर पश्चिम होता है।"
+   },
+   "pa": {
+    "stem": "ਨਕਸ਼ੇ ਦੇ ਉੱਪਰਲੇ ਪਾਸੇ ਆਮ ਤੌਰ ’ਤੇ ਕਿਹੜੀ ਦਿਸ਼ਾ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+     "ਦੱਖਣ",
+     "ਪੂਰਬ",
+     "ਪੱਛਮ",
+     "ਉੱਤਰ"
+    ],
+    "explanation": "ਉੱਪਰ ਉੱਤਰ ਹੋਵੇ, ਤਾਂ ਸੱਜੇ ਪਾਸੇ ਪੂਰਬ ਅਤੇ ਖੱਬੇ ਪਾਸੇ ਪੱਛਮ ਹੁੰਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP038-Q-VP-AUDIT-MATCH-ALTITUDE-TEMPERATURE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Fathometer\nB. Anemometer\nC. Odometer\nD. Altimeter\n1. Depth of the sea\n2. Distance travelled\n3. Wind speed\n4. Height",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-4, C-1, D-2",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "Fathometer — Depth of the sea; Anemometer — Wind speed; Odometer — Distance travelled; Altimeter — Height."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. फ़ैदोमीटर\nB. एनीमोमीटर\nC. ओडोमीटर\nD. अल्टीमीटर\n1. समुद्र की गहराई\n2. तय की दूरी\n3. पवन की गति\n4. ऊँचाई",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-4, C-1, D-2",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "फ़ैदोमीटर — समुद्र की गहराई; एनीमोमीटर — पवन की गति; ओडोमीटर — तय की दूरी; अल्टीमीटर — ऊँचाई।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਫ਼ੈਦੋਮੀਟਰ\nB. ਐਨੀਮੋਮੀਟਰ\nC. ਓਡੋਮੀਟਰ\nD. ਅਲਟੀਮੀਟਰ\n1. ਸਮੁੰਦਰ ਦੀ ਡੂੰਘਾਈ\n2. ਤੈਅ ਕੀਤੀ ਦੂਰੀ\n3. ਹਵਾ ਦੀ ਰਫ਼ਤਾਰ\n4. ਉਚਾਈ",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-4, C-1, D-2",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "ਫ਼ੈਦੋਮੀਟਰ — ਸਮੁੰਦਰ ਦੀ ਡੂੰਘਾਈ; ਐਨੀਮੋਮੀਟਰ — ਹਵਾ ਦੀ ਰਫ਼ਤਾਰ; ਓਡੋਮੀਟਰ — ਤੈਅ ਕੀਤੀ ਦੂਰੀ; ਅਲਟੀਮੀਟਰ — ਉਚਾਈ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-DIRECT-LARGEST-ISLAND-QUALIFIER": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The coast redwood, the tallest type of tree in the world, grows in which country?",
+    "options": [
+     "USA",
+     "Brazil",
+     "India",
+     "Kenya"
+    ],
+    "explanation": "The tallest one, named Hyperion, is about 116 m high. It is in California."
+   },
+   "hi": {
+    "stem": "विश्व का सबसे ऊँचा वृक्ष कोस्ट रेडवुड किस देश में उगता है?",
+    "options": [
+     "अमेरिका",
+     "ब्राज़ील",
+     "भारत",
+     "केन्या"
+    ],
+    "explanation": "सबसे ऊँचा वृक्ष 'हाइपेरियन' लगभग 116 मीटर ऊँचा है। यह कैलिफ़ोर्निया में है।"
+   },
+   "pa": {
+    "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਉੱਚਾ ਰੁੱਖ ਕੋਸਟ ਰੈੱਡਵੁੱਡ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਉੱਗਦਾ ਹੈ?",
+    "options": [
+     "ਅਮਰੀਕਾ",
+     "ਬ੍ਰਾਜ਼ੀਲ",
+     "ਭਾਰਤ",
+     "ਕੀਨੀਆ"
+    ],
+    "explanation": "ਸਭ ਤੋਂ ਉੱਚਾ ਰੁੱਖ 'ਹਾਈਪੇਰੀਅਨ' ਲਗਭਗ 116 ਮੀਟਰ ਉੱਚਾ ਹੈ। ਇਹ ਕੈਲੀਫੋਰਨੀਆ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-MATCH-LARGEST-ISLAND-QUALIFIER": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Highest waterfall\nB. Tallest statue\nC. Tallest building\nD. Largest bay\n1. Burj Khalifa\n2. Angel Falls\n3. Bay of Bengal\n4. Statue of Unity",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "Highest waterfall — Angel Falls; Tallest statue — Statue of Unity; Tallest building — Burj Khalifa; Largest bay — Bay of Bengal."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सबसे ऊँचा जलप्रपात\nB. सबसे ऊँची प्रतिमा\nC. सबसे ऊँची इमारत\nD. सबसे बड़ी खाड़ी\n1. बुर्ज ख़लीफ़ा\n2. एंजेल जलप्रपात\n3. बंगाल की खाड़ी\n4. स्टैच्यू ऑफ़ यूनिटी",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "सबसे ऊँचा जलप्रपात — एंजेल जलप्रपात; सबसे ऊँची प्रतिमा — स्टैच्यू ऑफ़ यूनिटी; सबसे ऊँची इमारत — बुर्ज ख़लीफ़ा; सबसे बड़ी खाड़ी — बंगाल की खाड़ी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਭ ਤੋਂ ਉੱਚਾ ਝਰਨਾ\nB. ਸਭ ਤੋਂ ਉੱਚਾ ਬੁੱਤ\nC. ਸਭ ਤੋਂ ਉੱਚੀ ਇਮਾਰਤ\nD. ਸਭ ਤੋਂ ਵੱਡੀ ਖਾੜੀ\n1. ਬੁਰਜ ਖ਼ਲੀਫ਼ਾ\n2. ਏਂਜਲ ਝਰਨਾ\n3. ਬੰਗਾਲ ਦੀ ਖਾੜੀ\n4. ਸਟੈਚੂ ਆਫ਼ ਯੂਨਿਟੀ",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "ਸਭ ਤੋਂ ਉੱਚਾ ਝਰਨਾ — ਏਂਜਲ ਝਰਨਾ; ਸਭ ਤੋਂ ਉੱਚਾ ਬੁੱਤ — ਸਟੈਚੂ ਆਫ਼ ਯੂਨਿਟੀ; ਸਭ ਤੋਂ ਉੱਚੀ ਇਮਾਰਤ — ਬੁਰਜ ਖ਼ਲੀਫ਼ਾ; ਸਭ ਤੋਂ ਵੱਡੀ ਖਾੜੀ — ਬੰਗਾਲ ਦੀ ਖਾੜੀ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-DIRECT-CASPIAN-AREA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Son Doong, the largest cave passage in the world, is in which country?",
+    "options": [
+     "Vietnam",
+     "France",
+     "Türkiye",
+     "Australia"
+    ],
+    "explanation": "It is so large that it has its own forest and river inside."
+   },
+   "hi": {
+    "stem": "विश्व की सबसे विशाल गुफा सोन डूंग किस देश में है?",
+    "options": [
+     "वियतनाम",
+     "फ्रांस",
+     "तुर्किये",
+     "ऑस्ट्रेलिया"
+    ],
+    "explanation": "यह इतनी बड़ी है कि इसके भीतर अपना वन और नदी है।"
+   },
+   "pa": {
+    "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਵਿਸ਼ਾਲ ਗੁਫ਼ਾ ਸੋਨ ਡੂੰਗ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਵੀਅਤਨਾਮ",
+     "ਫ਼ਰਾਂਸ",
+     "ਤੁਰਕੀ",
+     "ਆਸਟਰੇਲੀਆ"
+    ],
+    "explanation": "ਇਹ ਇੰਨੀ ਵੱਡੀ ਹੈ ਕਿ ਇਸ ਦੇ ਅੰਦਰ ਆਪਣਾ ਜੰਗਲ ਅਤੇ ਦਰਿਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-MATCH-CASPIAN-AREA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Giant's Causeway\nB. Great Blue Hole\nC. Ha Long Bay\nD. Plitvice Lakes\n1. United Kingdom\n2. Croatia\n3. Vietnam\n4. Belize",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "Giant's Causeway — United Kingdom; Great Blue Hole — Belize; Ha Long Bay — Vietnam; Plitvice Lakes — Croatia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. जायंट्स कॉज़वे\nB. ग्रेट ब्लू होल\nC. हा लोंग खाड़ी\nD. प्लिटविस झीलें\n1. यूनाइटेड किंगडम\n2. क्रोएशिया\n3. वियतनाम\n4. बेलीज़",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "जायंट्स कॉज़वे — यूनाइटेड किंगडम; ग्रेट ब्लू होल — बेलीज़; हा लोंग खाड़ी — वियतनाम; प्लिटविस झीलें — क्रोएशिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਜਾਇੰਟਸ ਕੌਜ਼ਵੇ\nB. ਗ੍ਰੇਟ ਬਲੂ ਹੋਲ\nC. ਹਾ ਲੌਂਗ ਖਾੜੀ\nD. ਪਲਿਤਵਿਤਸੇ ਝੀਲਾਂ\n1. ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ\n2. ਕਰੋਏਸ਼ੀਆ\n3. ਵੀਅਤਨਾਮ\n4. ਬੇਲੀਜ਼",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "ਜਾਇੰਟਸ ਕੌਜ਼ਵੇ — ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ; ਗ੍ਰੇਟ ਬਲੂ ਹੋਲ — ਬੇਲੀਜ਼; ਹਾ ਲੌਂਗ ਖਾੜੀ — ਵੀਅਤਨਾਮ; ਪਲਿਤਵਿਤਸੇ ਝੀਲਾਂ — ਕਰੋਏਸ਼ੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-DIRECT-SUPERIOR-FRESH-AREA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which is the only country that covers a whole continent?",
+    "options": [
+     "Russia",
+     "China",
+     "Brazil",
+     "Australia"
+    ],
+    "explanation": "Russia is much larger, but it lies in two continents, Europe and Asia."
+   },
+   "hi": {
+    "stem": "एकमात्र कौन-सा देश पूरे महाद्वीप में फैला है?",
+    "options": [
+     "रूस",
+     "चीन",
+     "ब्राज़ील",
+     "ऑस्ट्रेलिया"
+    ],
+    "explanation": "रूस इससे बहुत बड़ा है, पर वह दो महाद्वीपों, यूरोप और एशिया, में है।"
+   },
+   "pa": {
+    "stem": "ਇੱਕੋ-ਇੱਕ ਕਿਹੜਾ ਦੇਸ਼ ਪੂਰੇ ਮਹਾਂਦੀਪ ਵਿੱਚ ਫੈਲਿਆ ਹੈ?",
+    "options": [
+     "ਰੂਸ",
+     "ਚੀਨ",
+     "ਬ੍ਰਾਜ਼ੀਲ",
+     "ਆਸਟਰੇਲੀਆ"
+    ],
+    "explanation": "ਰੂਸ ਇਸ ਤੋਂ ਬਹੁਤ ਵੱਡਾ ਹੈ, ਪਰ ਉਹ ਦੋ ਮਹਾਂਦੀਪਾਂ, ਯੂਰਪ ਅਤੇ ਏਸ਼ੀਆ, ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-MATCH-SUPERIOR-FRESH-AREA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Stonehenge\nB. Abu Simbel\nC. Acropolis\nD. Colosseum\n1. Egypt\n2. United Kingdom\n3. Greece\n4. Italy",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "Stonehenge — United Kingdom; Abu Simbel — Egypt; Acropolis — Greece; Colosseum — Italy."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. स्टोनहेंज\nB. अबू सिंबल\nC. एक्रोपोलिस\nD. कोलोसियम\n1. मिस्र\n2. यूनाइटेड किंगडम\n3. यूनान\n4. इटली",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "स्टोनहेंज — यूनाइटेड किंगडम; अबू सिंबल — मिस्र; एक्रोपोलिस — यूनान; कोलोसियम — इटली।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਟੋਨਹੈਂਜ\nB. ਅਬੂ ਸਿੰਬਲ\nC. ਐਕਰੋਪੋਲਿਸ\nD. ਕੋਲੋਸੀਅਮ\n1. ਮਿਸਰ\n2. ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ\n3. ਯੂਨਾਨ\n4. ਇਟਲੀ",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "ਸਟੋਨਹੈਂਜ — ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ; ਅਬੂ ਸਿੰਬਲ — ਮਿਸਰ; ਐਕਰੋਪੋਲਿਸ — ਯੂਨਾਨ; ਕੋਲੋਸੀਅਮ — ਇਟਲੀ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-DIRECT-BAIKAL-VOLUME": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The Komodo dragon, the largest lizard in the world, lives naturally in which country?",
+    "options": [
+     "Indonesia",
+     "Mexico",
+     "Egypt",
+     "India"
+    ],
+    "explanation": "It can grow to about 3 m long."
+   },
+   "hi": {
+    "stem": "विश्व की सबसे बड़ी छिपकली कोमोडो ड्रैगन प्राकृतिक रूप से किस देश में रहती है?",
+    "options": [
+     "इंडोनेशिया",
+     "मेक्सिको",
+     "मिस्र",
+     "भारत"
+    ],
+    "explanation": "यह लगभग 3 मीटर तक लंबी हो सकती है।"
+   },
+   "pa": {
+    "stem": "ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਕਿਰਲੀ ਕੋਮੋਡੋ ਡਰੈਗਨ ਕੁਦਰਤੀ ਤੌਰ ’ਤੇ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ?",
+    "options": [
+     "ਇੰਡੋਨੇਸ਼ੀਆ",
+     "ਮੈਕਸੀਕੋ",
+     "ਮਿਸਰ",
+     "ਭਾਰਤ"
+    ],
+    "explanation": "ਇਹ ਲਗਭਗ 3 ਮੀਟਰ ਤੱਕ ਲੰਮੀ ਹੋ ਸਕਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-MATCH-BAIKAL-VOLUME": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (World record and its holder)",
+    "options": [
+     "Largest bay — Bay of Bengal",
+     "Largest coral reef — Burj Khalifa",
+     "Tallest statue — Great Barrier Reef",
+     "Highest waterfall — Statue of Unity"
+    ],
+    "explanation": "The correct pairs are: Largest bay — Bay of Bengal; Largest coral reef — Great Barrier Reef; Tallest statue — Statue of Unity; Highest waterfall — Angel Falls."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (विश्व कीर्तिमान और किसका)",
+    "options": [
+     "सबसे बड़ी खाड़ी — बंगाल की खाड़ी",
+     "सबसे बड़ी प्रवाल भित्ति — बुर्ज ख़लीफ़ा",
+     "सबसे ऊँची प्रतिमा — ग्रेट बैरियर रीफ़",
+     "सबसे ऊँचा जलप्रपात — स्टैच्यू ऑफ़ यूनिटी"
+    ],
+    "explanation": "सही युग्म: सबसे बड़ी खाड़ी — बंगाल की खाड़ी; सबसे बड़ी प्रवाल भित्ति — ग्रेट बैरियर रीफ़; सबसे ऊँची प्रतिमा — स्टैच्यू ऑफ़ यूनिटी; सबसे ऊँचा जलप्रपात — एंजेल जलप्रपात।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੁਨੀਆ ਦਾ ਰਿਕਾਰਡ ਅਤੇ ਕਿਸ ਦਾ)",
+    "options": [
+     "ਸਭ ਤੋਂ ਵੱਡੀ ਖਾੜੀ — ਬੰਗਾਲ ਦੀ ਖਾੜੀ",
+     "ਸਭ ਤੋਂ ਵੱਡੀ ਮੂੰਗਾ ਚੱਟਾਨ — ਬੁਰਜ ਖ਼ਲੀਫ਼ਾ",
+     "ਸਭ ਤੋਂ ਉੱਚਾ ਬੁੱਤ — ਗ੍ਰੇਟ ਬੈਰੀਅਰ ਰੀਫ਼",
+     "ਸਭ ਤੋਂ ਉੱਚਾ ਝਰਨਾ — ਸਟੈਚੂ ਆਫ਼ ਯੂਨਿਟੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸਭ ਤੋਂ ਵੱਡੀ ਖਾੜੀ — ਬੰਗਾਲ ਦੀ ਖਾੜੀ; ਸਭ ਤੋਂ ਵੱਡੀ ਮੂੰਗਾ ਚੱਟਾਨ — ਗ੍ਰੇਟ ਬੈਰੀਅਰ ਰੀਫ਼; ਸਭ ਤੋਂ ਉੱਚਾ ਬੁੱਤ — ਸਟੈਚੂ ਆਫ਼ ਯੂਨਿਟੀ; ਸਭ ਤੋਂ ਉੱਚਾ ਝਰਨਾ — ਏਂਜਲ ਝਰਨਾ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-DIRECT-ANTARCTICA-DESERT": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which is the largest country in the Southern Hemisphere?",
+    "options": [
+     "Australia",
+     "Brazil",
+     "Argentina",
+     "South Africa"
+    ],
+    "explanation": "A small northern part of it lies in the Northern Hemisphere. Australia is second."
+   },
+   "hi": {
+    "stem": "दक्षिणी गोलार्ध का सबसे बड़ा देश कौन-सा है?",
+    "options": [
+     "ऑस्ट्रेलिया",
+     "ब्राज़ील",
+     "अर्जेंटीना",
+     "दक्षिण अफ्रीका"
+    ],
+    "explanation": "इसका छोटा उत्तरी भाग उत्तरी गोलार्ध में है। दूसरे स्थान पर ऑस्ट्रेलिया है।"
+   },
+   "pa": {
+    "stem": "ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+     "ਆਸਟਰੇਲੀਆ",
+     "ਬ੍ਰਾਜ਼ੀਲ",
+     "ਅਰਜਨਟੀਨਾ",
+     "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ"
+    ],
+    "explanation": "ਇਸ ਦਾ ਛੋਟਾ ਉੱਤਰੀ ਹਿੱਸਾ ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਹੈ। ਦੂਜੇ ਨੰਬਰ ਉੱਤੇ ਆਸਟਰੇਲੀਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-MATCH-ANTARCTICA-DESERT": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Tallest statue\nB. Largest coral reef\nC. Highest waterfall\nD. Largest bay\n1. Bay of Bengal\n2. Great Barrier Reef\n3. Angel Falls\n4. Statue of Unity",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "Tallest statue — Statue of Unity; Largest coral reef — Great Barrier Reef; Highest waterfall — Angel Falls; Largest bay — Bay of Bengal."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सबसे ऊँची प्रतिमा\nB. सबसे बड़ी प्रवाल भित्ति\nC. सबसे ऊँचा जलप्रपात\nD. सबसे बड़ी खाड़ी\n1. बंगाल की खाड़ी\n2. ग्रेट बैरियर रीफ़\n3. एंजेल जलप्रपात\n4. स्टैच्यू ऑफ़ यूनिटी",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "सबसे ऊँची प्रतिमा — स्टैच्यू ऑफ़ यूनिटी; सबसे बड़ी प्रवाल भित्ति — ग्रेट बैरियर रीफ़; सबसे ऊँचा जलप्रपात — एंजेल जलप्रपात; सबसे बड़ी खाड़ी — बंगाल की खाड़ी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਭ ਤੋਂ ਉੱਚਾ ਬੁੱਤ\nB. ਸਭ ਤੋਂ ਵੱਡੀ ਮੂੰਗਾ ਚੱਟਾਨ\nC. ਸਭ ਤੋਂ ਉੱਚਾ ਝਰਨਾ\nD. ਸਭ ਤੋਂ ਵੱਡੀ ਖਾੜੀ\n1. ਬੰਗਾਲ ਦੀ ਖਾੜੀ\n2. ਗ੍ਰੇਟ ਬੈਰੀਅਰ ਰੀਫ਼\n3. ਏਂਜਲ ਝਰਨਾ\n4. ਸਟੈਚੂ ਆਫ਼ ਯੂਨਿਟੀ",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-2, C-3, D-1",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "ਸਭ ਤੋਂ ਉੱਚਾ ਬੁੱਤ — ਸਟੈਚੂ ਆਫ਼ ਯੂਨਿਟੀ; ਸਭ ਤੋਂ ਵੱਡੀ ਮੂੰਗਾ ਚੱਟਾਨ — ਗ੍ਰੇਟ ਬੈਰੀਅਰ ਰੀਫ਼; ਸਭ ਤੋਂ ਉੱਚਾ ਝਰਨਾ — ਏਂਜਲ ਝਰਨਾ; ਸਭ ਤੋਂ ਵੱਡੀ ਖਾੜੀ — ਬੰਗਾਲ ਦੀ ਖਾੜੀ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-DIRECT-SAHARA-HOT-DESERT": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which country receives the largest number of foreign tourists in most years?",
+    "options": [
+     "India",
+     "France",
+     "Canada",
+     "Russia"
+    ],
+    "explanation": "About 10 crore visitors go there each year. Paris is its most popular city."
+   },
+   "hi": {
+    "stem": "अधिकतर वर्षों में सबसे अधिक विदेशी पर्यटक किस देश में आते हैं?",
+    "options": [
+     "भारत",
+     "फ्रांस",
+     "कनाडा",
+     "रूस"
+    ],
+    "explanation": "वहाँ हर वर्ष लगभग 10 करोड़ लोग जाते हैं। पेरिस सबसे लोकप्रिय शहर है।"
+   },
+   "pa": {
+    "stem": "ਬਹੁਤੇ ਸਾਲਾਂ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਵਿਦੇਸ਼ੀ ਸੈਲਾਨੀ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
+    "options": [
+     "ਭਾਰਤ",
+     "ਫ਼ਰਾਂਸ",
+     "ਕੈਨੇਡਾ",
+     "ਰੂਸ"
+    ],
+    "explanation": "ਉੱਥੇ ਹਰ ਸਾਲ ਲਗਭਗ 10 ਕਰੋੜ ਲੋਕ ਜਾਂਦੇ ਹਨ। ਪੈਰਿਸ ਸਭ ਤੋਂ ਹਰਮਨ-ਪਿਆਰਾ ਸ਼ਹਿਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-MATCH-SAHARA-HOT-DESERT": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Monument and country)",
+    "options": [
+     "Abu Simbel — France",
+     "Chichén Itzá — Mexico",
+     "Borobudur — Egypt",
+     "Acropolis — Italy"
+    ],
+    "explanation": "The correct pairs are: Chichén Itzá — Mexico; Abu Simbel — Egypt; Borobudur — Indonesia; Acropolis — Greece."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (स्मारक और देश)",
+    "options": [
+     "अबू सिंबल — फ्रांस",
+     "चिचेन इत्ज़ा — मेक्सिको",
+     "बोरोबुदुर — मिस्र",
+     "एक्रोपोलिस — इटली"
+    ],
+    "explanation": "सही युग्म: चिचेन इत्ज़ा — मेक्सिको; अबू सिंबल — मिस्र; बोरोबुदुर — इंडोनेशिया; एक्रोपोलिस — यूनान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਯਾਦਗਾਰ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਅਬੂ ਸਿੰਬਲ — ਫ਼ਰਾਂਸ",
+     "ਚਿਚੇਨ ਇਤਜ਼ਾ — ਮੈਕਸੀਕੋ",
+     "ਬੋਰੋਬੁਦੁਰ — ਮਿਸਰ",
+     "ਐਕਰੋਪੋਲਿਸ — ਇਟਲੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਚਿਚੇਨ ਇਤਜ਼ਾ — ਮੈਕਸੀਕੋ; ਅਬੂ ਸਿੰਬਲ — ਮਿਸਰ; ਬੋਰੋਬੁਦੁਰ — ਇੰਡੋਨੇਸ਼ੀਆ; ਐਕਰੋਪੋਲਿਸ — ਯੂਨਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-DIRECT-RIVER-LENGTH-METHOD": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "One of the longest sea crossings in the world joins Hong Kong and Zhuhai with which place?",
+    "options": [
+     "Taipei",
+     "Shanghai",
+     "Macao",
+     "Singapore"
+    ],
+    "explanation": "It is a bridge and tunnel about 55 km long, opened in 2018."
+   },
+   "hi": {
+    "stem": "विश्व के सबसे लंबे समुद्री सेतुओं में से एक हांगकांग और झुहाई को किस स्थान से जोड़ता है?",
+    "options": [
+     "ताइपे",
+     "शंघाई",
+     "मकाऊ",
+     "सिंगापुर"
+    ],
+    "explanation": "यह लगभग 55 कि.मी. लंबा पुल और सुरंग है, जो 2018 में खुला।"
+   },
+   "pa": {
+    "stem": "ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਲੰਮੇ ਸਮੁੰਦਰੀ ਪੁਲਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹਾਂਗਕਾਂਗ ਅਤੇ ਜ਼ੂਹਾਈ ਨੂੰ ਕਿਹੜੀ ਥਾਂ ਨਾਲ ਜੋੜਦਾ ਹੈ?",
+    "options": [
+     "ਤਾਈਪੇ",
+     "ਸ਼ੰਘਾਈ",
+     "ਮਕਾਓ",
+     "ਸਿੰਗਾਪੁਰ"
+    ],
+    "explanation": "ਇਹ ਲਗਭਗ 55 ਕਿ.ਮੀ. ਲੰਮਾ ਪੁਲ ਅਤੇ ਸੁਰੰਗ ਹੈ, ਜੋ 2018 ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-MATCH-RIVER-LENGTH-METHOD": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Natural wonder and country)",
+    "options": [
+     "Giant's Causeway — United Kingdom",
+     "Jeju Island — Croatia",
+     "Great Blue Hole — South Korea",
+     "Plitvice Lakes — Vietnam"
+    ],
+    "explanation": "The correct pairs are: Giant's Causeway — United Kingdom; Jeju Island — South Korea; Great Blue Hole — Belize; Plitvice Lakes — Croatia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (प्राकृतिक आश्चर्य और देश)",
+    "options": [
+     "जायंट्स कॉज़वे — यूनाइटेड किंगडम",
+     "जेजू द्वीप — क्रोएशिया",
+     "ग्रेट ब्लू होल — दक्षिण कोरिया",
+     "प्लिटविस झीलें — वियतनाम"
+    ],
+    "explanation": "सही युग्म: जायंट्स कॉज़वे — यूनाइटेड किंगडम; जेजू द्वीप — दक्षिण कोरिया; ग्रेट ब्लू होल — बेलीज़; प्लिटविस झीलें — क्रोएशिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਕੁਦਰਤੀ ਅਜੂਬਾ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਜਾਇੰਟਸ ਕੌਜ਼ਵੇ — ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ",
+     "ਜੇਜੂ ਟਾਪੂ — ਕਰੋਏਸ਼ੀਆ",
+     "ਗ੍ਰੇਟ ਬਲੂ ਹੋਲ — ਦੱਖਣੀ ਕੋਰੀਆ",
+     "ਪਲਿਤਵਿਤਸੇ ਝੀਲਾਂ — ਵੀਅਤਨਾਮ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਜਾਇੰਟਸ ਕੌਜ਼ਵੇ — ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ; ਜੇਜੂ ਟਾਪੂ — ਦੱਖਣੀ ਕੋਰੀਆ; ਗ੍ਰੇਟ ਬਲੂ ਹੋਲ — ਬੇਲੀਜ਼; ਪਲਿਤਵਿਤਸੇ ਝੀਲਾਂ — ਕਰੋਏਸ਼ੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-DIRECT-TERRITORY-SOVEREIGNTY": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Ushuaia, often called the 'End of the World', is in which country?",
+    "options": [
+     "South Africa",
+     "New Zealand",
+     "Peru",
+     "Argentina"
+    ],
+    "explanation": "It is one of the southernmost cities in the world. Many ships to Antarctica leave from here."
+   },
+   "hi": {
+    "stem": "प्रायः 'दुनिया का छोर' कहलाने वाला उशुआइया किस देश में है?",
+    "options": [
+     "दक्षिण अफ्रीका",
+     "न्यूज़ीलैंड",
+     "पेरू",
+     "अर्जेंटीना"
+    ],
+    "explanation": "यह विश्व के सबसे दक्षिणी शहरों में से एक है। अंटार्कटिका के कई जहाज़ यहीं से जाते हैं।"
+   },
+   "pa": {
+    "stem": "ਅਕਸਰ 'ਦੁਨੀਆ ਦਾ ਸਿਰਾ' ਅਖਵਾਉਂਦਾ ਉਸ਼ੁਆਇਆ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
+     "ਨਿਊਜ਼ੀਲੈਂਡ",
+     "ਪੇਰੂ",
+     "ਅਰਜਨਟੀਨਾ"
+    ],
+    "explanation": "ਇਹ ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਦੱਖਣੀ ਸ਼ਹਿਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ। ਅੰਟਾਰਕਟਿਕਾ ਦੇ ਕਈ ਜਹਾਜ਼ ਇੱਥੋਂ ਹੀ ਜਾਂਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP039-Q-VP-AUDIT-MATCH-TERRITORY-SOVEREIGNTY": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Jeju Island\nB. Giant's Causeway\nC. Great Blue Hole\nD. Plitvice Lakes\n1. South Korea\n2. United Kingdom\n3. Croatia\n4. Belize",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "Jeju Island — South Korea; Giant's Causeway — United Kingdom; Great Blue Hole — Belize; Plitvice Lakes — Croatia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. जेजू द्वीप\nB. जायंट्स कॉज़वे\nC. ग्रेट ब्लू होल\nD. प्लिटविस झीलें\n1. दक्षिण कोरिया\n2. यूनाइटेड किंगडम\n3. क्रोएशिया\n4. बेलीज़",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "जेजू द्वीप — दक्षिण कोरिया; जायंट्स कॉज़वे — यूनाइटेड किंगडम; ग्रेट ब्लू होल — बेलीज़; प्लिटविस झीलें — क्रोएशिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਜੇਜੂ ਟਾਪੂ\nB. ਜਾਇੰਟਸ ਕੌਜ਼ਵੇ\nC. ਗ੍ਰੇਟ ਬਲੂ ਹੋਲ\nD. ਪਲਿਤਵਿਤਸੇ ਝੀਲਾਂ\n1. ਦੱਖਣੀ ਕੋਰੀਆ\n2. ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ\n3. ਕਰੋਏਸ਼ੀਆ\n4. ਬੇਲੀਜ਼",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-2, C-4, D-3"
+    ],
+    "explanation": "ਜੇਜੂ ਟਾਪੂ — ਦੱਖਣੀ ਕੋਰੀਆ; ਜਾਇੰਟਸ ਕੌਜ਼ਵੇ — ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ; ਗ੍ਰੇਟ ਬਲੂ ਹੋਲ — ਬੇਲੀਜ਼; ਪਲਿਤਵਿਤਸੇ ਝੀਲਾਂ — ਕਰੋਏਸ਼ੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-DIRECT-REPRESENTATIVE-FRACTION": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "A map scale written as 1:50,000 is called a:",
+    "options": [
+     "Linear scale",
+     "Representative fraction",
+     "Statement of scale",
+     "Contour value"
+    ],
+    "explanation": "It has no unit, so it can be used with any system of measurement."
+   },
+   "hi": {
+    "stem": "1:50,000 के रूप में लिखी मानचित्र मापनी क्या कहलाती है?",
+    "options": [
+     "रैखिक मापनी",
+     "निरूपक भिन्न",
+     "कथनात्मक मापनी",
+     "समोच्च मान"
+    ],
+    "explanation": "इसमें कोई इकाई नहीं होती, इसलिए यह हर माप प्रणाली में चलती है।"
+   },
+   "pa": {
+    "stem": "1:50,000 ਦੇ ਰੂਪ ਵਿੱਚ ਲਿਖਿਆ ਨਕਸ਼ੇ ਦਾ ਪੈਮਾਨਾ ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
+    "options": [
+     "ਰੇਖੀ ਪੈਮਾਨਾ",
+     "ਪ੍ਰਤੀਨਿਧ ਭਿੰਨ",
+     "ਕਥਨ ਪੈਮਾਨਾ",
+     "ਕੰਟੂਰ ਮੁੱਲ"
+    ],
+    "explanation": "ਇਸ ਦੀ ਕੋਈ ਇਕਾਈ ਨਹੀਂ ਹੁੰਦੀ, ਇਸ ਲਈ ਇਹ ਹਰ ਮਾਪ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਚੱਲਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-MATCH-REPRESENTATIVE-FRACTION": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Weather map\nB. Physical map\nC. Geological map\nD. Political map\n1. Pressure, wind and rain\n2. Rocks\n3. Countries and boundaries\n4. Mountains and rivers",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-2, C-3, D-4"
+    ],
+    "explanation": "Weather map — Pressure, wind and rain; Physical map — Mountains and rivers; Geological map — Rocks; Political map — Countries and boundaries."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. मौसम मानचित्र\nB. भौतिक मानचित्र\nC. भूवैज्ञानिक मानचित्र\nD. राजनीतिक मानचित्र\n1. दाब, पवन और वर्षा\n2. चट्टानें\n3. देश और सीमाएँ\n4. पर्वत और नदियाँ",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-2, C-3, D-4"
+    ],
+    "explanation": "मौसम मानचित्र — दाब, पवन और वर्षा; भौतिक मानचित्र — पर्वत और नदियाँ; भूवैज्ञानिक मानचित्र — चट्टानें; राजनीतिक मानचित्र — देश और सीमाएँ।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮੌਸਮ ਦਾ ਨਕਸ਼ਾ\nB. ਭੌਤਿਕ ਨਕਸ਼ਾ\nC. ਭੂ-ਵਿਗਿਆਨਕ ਨਕਸ਼ਾ\nD. ਰਾਜਨੀਤਿਕ ਨਕਸ਼ਾ\n1. ਦਬਾਅ, ਹਵਾ ਅਤੇ ਮੀਂਹ\n2. ਚੱਟਾਨਾਂ\n3. ਦੇਸ਼ ਅਤੇ ਸਰਹੱਦਾਂ\n4. ਪਹਾੜ ਅਤੇ ਦਰਿਆ",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-2, C-3, D-4"
+    ],
+    "explanation": "ਮੌਸਮ ਦਾ ਨਕਸ਼ਾ — ਦਬਾਅ, ਹਵਾ ਅਤੇ ਮੀਂਹ; ਭੌਤਿਕ ਨਕਸ਼ਾ — ਪਹਾੜ ਅਤੇ ਦਰਿਆ; ਭੂ-ਵਿਗਿਆਨਕ ਨਕਸ਼ਾ — ਚੱਟਾਨਾਂ; ਰਾਜਨੀਤਿਕ ਨਕਸ਼ਾ — ਦੇਸ਼ ਅਤੇ ਸਰਹੱਦਾਂ।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-DIRECT-GREAT-CIRCLE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The shortest route between two places on the globe lies along a:",
+    "options": [
+     "Line of latitude",
+     "Small circle",
+     "Contour line",
+     "Great circle"
+    ],
+    "explanation": "Aircraft on long flights often follow such a route to save fuel and time."
+   },
+   "hi": {
+    "stem": "ग्लोब पर दो स्थानों के बीच सबसे छोटा मार्ग किसके साथ होता है?",
+    "options": [
+     "अक्षांश रेखा",
+     "लघु वृत्त",
+     "समोच्च रेखा",
+     "बृहत् वृत्त"
+    ],
+    "explanation": "लंबी उड़ानों के विमान ईंधन और समय बचाने के लिए प्रायः ऐसे मार्ग पर चलते हैं।"
+   },
+   "pa": {
+    "stem": "ਗਲੋਬ ਉੱਤੇ ਦੋ ਥਾਵਾਂ ਵਿਚਕਾਰ ਸਭ ਤੋਂ ਛੋਟਾ ਰਾਹ ਕਿਸ ਦੇ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+    "options": [
+     "ਅਕਸ਼ਾਂਸ਼ ਰੇਖਾ",
+     "ਛੋਟਾ ਚੱਕਰ",
+     "ਕੰਟੂਰ ਰੇਖਾ",
+     "ਵੱਡਾ ਚੱਕਰ"
+    ],
+    "explanation": "ਲੰਮੀਆਂ ਉਡਾਣਾਂ ਦੇ ਜਹਾਜ਼ ਤੇਲ ਅਤੇ ਸਮਾਂ ਬਚਾਉਣ ਲਈ ਅਕਸਰ ਅਜਿਹੇ ਰਾਹ ਉੱਤੇ ਚੱਲਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-MATCH-GREAT-CIRCLE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Isobath\nB. Isohyet\nC. Isohel\nD. Isoseismal line\n1. Depth of water\n2. Earthquake intensity\n3. Rainfall\n4. Sunshine",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "Isobath — Depth of water; Isohyet — Rainfall; Isohel — Sunshine; Isoseismal line — Earthquake intensity."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. आइसोबाथ\nB. समवर्षा रेखा (आइसोहाइट)\nC. आइसोहेल\nD. आइसोसीस्मल रेखा\n1. जल की गहराई\n2. भूकंप की तीव्रता\n3. वर्षा\n4. धूप",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "आइसोबाथ — जल की गहराई; समवर्षा रेखा (आइसोहाइट) — वर्षा; आइसोहेल — धूप; आइसोसीस्मल रेखा — भूकंप की तीव्रता।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਆਈਸੋਬਾਥ\nB. ਆਈਸੋਹਾਈਟ\nC. ਆਈਸੋਹੈੱਲ\nD. ਆਈਸੋਸੀਸਮਲ ਰੇਖਾ\n1. ਪਾਣੀ ਦੀ ਡੂੰਘਾਈ\n2. ਭੂਚਾਲ ਦੀ ਤੀਬਰਤਾ\n3. ਮੀਂਹ\n4. ਧੁੱਪ",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "ਆਈਸੋਬਾਥ — ਪਾਣੀ ਦੀ ਡੂੰਘਾਈ; ਆਈਸੋਹਾਈਟ — ਮੀਂਹ; ਆਈਸੋਹੈੱਲ — ਧੁੱਪ; ਆਈਸੋਸੀਸਮਲ ਰੇਖਾ — ਭੂਚਾਲ ਦੀ ਤੀਬਰਤਾ।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-DIRECT-PROJECTION-DISTORTION": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Drawing the lines of latitude and longitude of the round Earth on a flat paper is called:",
+    "options": [
+     "Map projection",
+     "Map enlargement",
+     "Triangulation",
+     "Contouring"
+    ],
+    "explanation": "No flat map can show area, shape, distance and direction all correctly."
+   },
+   "hi": {
+    "stem": "गोल पृथ्वी की अक्षांश और देशांतर रेखाओं को समतल काग़ज़ पर बनाना क्या कहलाता है?",
+    "options": [
+     "मानचित्र प्रक्षेप",
+     "मानचित्र विवर्धन",
+     "त्रिभुजन",
+     "समोच्च रेखण"
+    ],
+    "explanation": "कोई भी समतल मानचित्र क्षेत्रफल, आकार, दूरी और दिशा सब एक साथ सही नहीं दिखा सकता।"
+   },
+   "pa": {
+    "stem": "ਗੋਲ ਧਰਤੀ ਦੀਆਂ ਅਕਸ਼ਾਂਸ਼ ਅਤੇ ਦੇਸ਼ਾਂਤਰ ਰੇਖਾਵਾਂ ਨੂੰ ਪੱਧਰੇ ਕਾਗਜ਼ ਉੱਤੇ ਬਣਾਉਣਾ ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
+    "options": [
+     "ਨਕਸ਼ਾ ਪ੍ਰਖੇਪ",
+     "ਨਕਸ਼ਾ ਵੱਡਾ ਕਰਨਾ",
+     "ਤਿਕੋਣਬੰਦੀ",
+     "ਕੰਟੂਰ ਬਣਾਉਣਾ"
+    ],
+    "explanation": "ਕੋਈ ਵੀ ਪੱਧਰਾ ਨਕਸ਼ਾ ਖੇਤਰਫਲ, ਸ਼ਕਲ, ਦੂਰੀ ਅਤੇ ਦਿਸ਼ਾ ਸਾਰੇ ਇਕੱਠੇ ਸਹੀ ਨਹੀਂ ਦਿਖਾ ਸਕਦਾ।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-MATCH-PROJECTION-DISTORTION": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. 1:50,000\nB. 1:250,000\nC. 1:25,000\nD. 1:10,000\n1. 500 m\n2. 250 m\n3. 100 m\n4. 2.5 km",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "1:50,000 — 500 m; 1:250,000 — 2.5 km; 1:25,000 — 250 m; 1:10,000 — 100 m."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. 1:50,000\nB. 1:250,000\nC. 1:25,000\nD. 1:10,000\n1. 500 मीटर\n2. 250 मीटर\n3. 100 मीटर\n4. 2.5 कि.मी.",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "1:50,000 — 500 मीटर; 1:250,000 — 2.5 कि.मी.; 1:25,000 — 250 मीटर; 1:10,000 — 100 मीटर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. 1:50,000\nB. 1:250,000\nC. 1:25,000\nD. 1:10,000\n1. 500 ਮੀਟਰ\n2. 250 ਮੀਟਰ\n3. 100 ਮੀਟਰ\n4. 2.5 ਕਿ.ਮੀ.",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "1:50,000 — 500 ਮੀਟਰ; 1:250,000 — 2.5 ਕਿ.ਮੀ.; 1:25,000 — 250 ਮੀਟਰ; 1:10,000 — 100 ਮੀਟਰ।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-DIRECT-RAIN-SHADOW": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Maps that show the boundaries of fields and houses, used by revenue officers, are called:",
+    "options": [
+     "Weather maps",
+     "Wall maps",
+     "Cadastral maps",
+     "Atlas maps"
+    ],
+    "explanation": "They are drawn on a very large scale, such as 1:4,000."
+   },
+   "hi": {
+    "stem": "खेतों और मकानों की सीमाएँ दिखाने वाले, राजस्व अधिकारियों के काम के मानचित्र क्या कहलाते हैं?",
+    "options": [
+     "मौसम मानचित्र",
+     "दीवार मानचित्र",
+     "भूकर मानचित्र",
+     "एटलस मानचित्र"
+    ],
+    "explanation": "ये बहुत बड़ी मापनी पर बनते हैं, जैसे 1:4,000।"
+   },
+   "pa": {
+    "stem": "ਖੇਤਾਂ ਅਤੇ ਘਰਾਂ ਦੀਆਂ ਹੱਦਾਂ ਦਿਖਾਉਣ ਵਾਲੇ, ਮਾਲ ਮਹਿਕਮੇ ਦੇ ਕੰਮ ਆਉਂਦੇ ਨਕਸ਼ੇ ਕੀ ਅਖਵਾਉਂਦੇ ਹਨ?",
+    "options": [
+     "ਮੌਸਮ ਦੇ ਨਕਸ਼ੇ",
+     "ਕੰਧ ਨਕਸ਼ੇ",
+     "ਜ਼ਮੀਨੀ ਹੱਦਬੰਦੀ ਦੇ ਨਕਸ਼ੇ",
+     "ਐਟਲਸ ਨਕਸ਼ੇ"
+    ],
+    "explanation": "ਇਹ ਬਹੁਤ ਵੱਡੇ ਪੈਮਾਨੇ ਉੱਤੇ ਬਣਦੇ ਹਨ, ਜਿਵੇਂ 1:4,000।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-MATCH-RAIN-SHADOW": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Eratosthenes\nB. Gerardus Mercator\nC. James Rennell\nD. Martin Behaim\n1. World map projection of 1569\n2. Measured the size of the Earth\n3. First Surveyor General of Bengal\n4. Oldest surviving globe",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-2, C-3, D-4",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "Eratosthenes — Measured the size of the Earth; Gerardus Mercator — World map projection of 1569; James Rennell — First Surveyor General of Bengal; Martin Behaim — Oldest surviving globe."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. एराटोस्थनीज़\nB. जेरार्डस मर्केटर\nC. जेम्स रेनेल\nD. मार्टिन बेहाइम\n1. 1569 का विश्व मानचित्र प्रक्षेप\n2. पृथ्वी का आकार मापा\n3. बंगाल के पहले महासर्वेक्षक\n4. सबसे पुराना बचा ग्लोब",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-2, C-3, D-4",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "एराटोस्थनीज़ — पृथ्वी का आकार मापा; जेरार्डस मर्केटर — 1569 का विश्व मानचित्र प्रक्षेप; जेम्स रेनेल — बंगाल के पहले महासर्वेक्षक; मार्टिन बेहाइम — सबसे पुराना बचा ग्लोब।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਐਰਾਟੋਸਥੀਨਜ਼\nB. ਜੇਰਾਰਡਸ ਮਰਕੇਟਰ\nC. ਜੇਮਜ਼ ਰੈਨਲ\nD. ਮਾਰਟਿਨ ਬੇਹਾਈਮ\n1. 1569 ਦਾ ਦੁਨੀਆ ਦਾ ਨਕਸ਼ਾ ਪ੍ਰਖੇਪ\n2. ਧਰਤੀ ਦਾ ਘੇਰਾ ਮਾਪਿਆ\n3. ਬੰਗਾਲ ਦੇ ਪਹਿਲੇ ਸਰਵੇਅਰ ਜਨਰਲ\n4. ਸਭ ਤੋਂ ਪੁਰਾਣਾ ਬਚਿਆ ਗਲੋਬ",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-2, C-3, D-4",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "ਐਰਾਟੋਸਥੀਨਜ਼ — ਧਰਤੀ ਦਾ ਘੇਰਾ ਮਾਪਿਆ; ਜੇਰਾਰਡਸ ਮਰਕੇਟਰ — 1569 ਦਾ ਦੁਨੀਆ ਦਾ ਨਕਸ਼ਾ ਪ੍ਰਖੇਪ; ਜੇਮਜ਼ ਰੈਨਲ — ਬੰਗਾਲ ਦੇ ਪਹਿਲੇ ਸਰਵੇਅਰ ਜਨਰਲ; ਮਾਰਟਿਨ ਬੇਹਾਈਮ — ਸਭ ਤੋਂ ਪੁਰਾਣਾ ਬਚਿਆ ਗਲੋਬ।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-DIRECT-PORT-SITING": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "If 4 cm on a map shows 1 km on the ground, what is the scale of the map?",
+    "options": [
+     "1:4,000",
+     "1:40,000",
+     "1:25,000",
+     "1:250,000"
+    ],
+    "explanation": "1 km is 100,000 cm. Dividing this by 4 gives 25,000."
+   },
+   "hi": {
+    "stem": "यदि मानचित्र पर 4 से.मी. भूमि पर 1 कि.मी. दिखाता है, तो मानचित्र की मापनी क्या है?",
+    "options": [
+     "1:4,000",
+     "1:40,000",
+     "1:25,000",
+     "1:250,000"
+    ],
+    "explanation": "1 कि.मी. = 100,000 से.मी.। इसे 4 से भाग देने पर 25,000 आता है।"
+   },
+   "pa": {
+    "stem": "ਜੇ ਨਕਸ਼ੇ ਉੱਤੇ 4 ਸੈ.ਮੀ. ਜ਼ਮੀਨ ਉੱਤੇ 1 ਕਿ.ਮੀ. ਦਿਖਾਉਂਦਾ ਹੈ, ਤਾਂ ਨਕਸ਼ੇ ਦਾ ਪੈਮਾਨਾ ਕੀ ਹੈ?",
+    "options": [
+     "1:4,000",
+     "1:40,000",
+     "1:25,000",
+     "1:250,000"
+    ],
+    "explanation": "1 ਕਿ.ਮੀ. = 100,000 ਸੈ.ਮੀ.। ਇਸ ਨੂੰ 4 ਨਾਲ ਵੰਡਣ ਉੱਤੇ 25,000 ਆਉਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-MATCH-PORT-SITING": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Line on a map and what is equal along it)",
+    "options": [
+     "Isoneph — Sunshine",
+     "Isobath — Rainfall",
+     "Isoseismal line — Earthquake intensity",
+     "Isohyet — Depth of water"
+    ],
+    "explanation": "The correct pairs are: Isoseismal line — Earthquake intensity; Isoneph — Cloudiness; Isobath — Depth of water; Isohyet — Rainfall."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (मानचित्र की रेखा और उस पर क्या समान है)",
+    "options": [
+     "आइसोनेफ़ — धूप",
+     "आइसोबाथ — वर्षा",
+     "आइसोसीस्मल रेखा — भूकंप की तीव्रता",
+     "समवर्षा रेखा (आइसोहाइट) — जल की गहराई"
+    ],
+    "explanation": "सही युग्म: आइसोसीस्मल रेखा — भूकंप की तीव्रता; आइसोनेफ़ — बादल; आइसोबाथ — जल की गहराई; समवर्षा रेखा (आइसोहाइट) — वर्षा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਨਕਸ਼ੇ ਦੀ ਰੇਖਾ ਅਤੇ ਉਸ ਉੱਤੇ ਕੀ ਬਰਾਬਰ ਹੈ)",
+    "options": [
+     "ਆਈਸੋਨੈੱਫ਼ — ਧੁੱਪ",
+     "ਆਈਸੋਬਾਥ — ਮੀਂਹ",
+     "ਆਈਸੋਸੀਸਮਲ ਰੇਖਾ — ਭੂਚਾਲ ਦੀ ਤੀਬਰਤਾ",
+     "ਆਈਸੋਹਾਈਟ — ਪਾਣੀ ਦੀ ਡੂੰਘਾਈ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਆਈਸੋਸੀਸਮਲ ਰੇਖਾ — ਭੂਚਾਲ ਦੀ ਤੀਬਰਤਾ; ਆਈਸੋਨੈੱਫ਼ — ਬੱਦਲਵਾਈ; ਆਈਸੋਬਾਥ — ਪਾਣੀ ਦੀ ਡੂੰਘਾਈ; ਆਈਸੋਹਾਈਟ — ਮੀਂਹ।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-DIRECT-SOLAR-RESOURCE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The needle of a magnetic compass points towards the:",
+    "options": [
+     "Nearest sea",
+     "Equator",
+     "Rising Sun",
+     "Magnetic north"
+    ],
+    "explanation": "Magnetic north is a little away from the true North Pole and moves slowly."
+   },
+   "hi": {
+    "stem": "चुंबकीय कंपास की सुई किस ओर संकेत करती है?",
+    "options": [
+     "निकटतम समुद्र",
+     "भूमध्य रेखा",
+     "उगता सूर्य",
+     "चुंबकीय उत्तर"
+    ],
+    "explanation": "चुंबकीय उत्तर वास्तविक उत्तरी ध्रुव से थोड़ा अलग है और धीरे-धीरे खिसकता है।"
+   },
+   "pa": {
+    "stem": "ਚੁੰਬਕੀ ਕੰਪਾਸ ਦੀ ਸੂਈ ਕਿਸ ਵੱਲ ਇਸ਼ਾਰਾ ਕਰਦੀ ਹੈ?",
+    "options": [
+     "ਨੇੜਲਾ ਸਮੁੰਦਰ",
+     "ਭੂ-ਮੱਧ ਰੇਖਾ",
+     "ਚੜ੍ਹਦਾ ਸੂਰਜ",
+     "ਚੁੰਬਕੀ ਉੱਤਰ"
+    ],
+    "explanation": "ਚੁੰਬਕੀ ਉੱਤਰ ਅਸਲ ਉੱਤਰੀ ਧਰੁਵ ਤੋਂ ਥੋੜ੍ਹਾ ਵੱਖਰਾ ਹੈ ਅਤੇ ਹੌਲੀ-ਹੌਲੀ ਖਿਸਕਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-MATCH-SOLAR-RESOURCE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Map scale and what 1 cm shows)",
+    "options": [
+     "1:25,000 — 500 m",
+     "1:250,000 — 10 km",
+     "1:1,000,000 — 250 m",
+     "1:10,000 — 100 m"
+    ],
+    "explanation": "The correct pairs are: 1:10,000 — 100 m; 1:25,000 — 250 m; 1:250,000 — 2.5 km; 1:1,000,000 — 10 km."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (मानचित्र मापनी और 1 से.मी. क्या दिखाता है)",
+    "options": [
+     "1:25,000 — 500 मीटर",
+     "1:250,000 — 10 कि.मी.",
+     "1:1,000,000 — 250 मीटर",
+     "1:10,000 — 100 मीटर"
+    ],
+    "explanation": "सही युग्म: 1:10,000 — 100 मीटर; 1:25,000 — 250 मीटर; 1:250,000 — 2.5 कि.मी.; 1:1,000,000 — 10 कि.मी.।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਨਕਸ਼ੇ ਦਾ ਪੈਮਾਨਾ ਅਤੇ 1 ਸੈ.ਮੀ. ਕੀ ਦਿਖਾਉਂਦਾ ਹੈ)",
+    "options": [
+     "1:25,000 — 500 ਮੀਟਰ",
+     "1:250,000 — 10 ਕਿ.ਮੀ.",
+     "1:1,000,000 — 250 ਮੀਟਰ",
+     "1:10,000 — 100 ਮੀਟਰ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: 1:10,000 — 100 ਮੀਟਰ; 1:25,000 — 250 ਮੀਟਰ; 1:250,000 — 2.5 ਕਿ.ਮੀ.; 1:1,000,000 — 10 ਕਿ.ਮੀ.।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-DIRECT-DRAINAGE-DIVIDE-ROAD": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which map projection is most suitable for showing the polar regions?",
+    "options": [
+     "Cylindrical projection",
+     "Mercator projection",
+     "Zenithal projection",
+     "Conical projection"
+    ],
+    "explanation": "The pole lies at the centre, and the longitudes spread out from it like the spokes of a wheel."
+   },
+   "hi": {
+    "stem": "ध्रुवीय क्षेत्र दिखाने के लिए कौन-सा मानचित्र प्रक्षेप सबसे उपयुक्त है?",
+    "options": [
+     "बेलनाकार प्रक्षेप",
+     "मर्केटर प्रक्षेप",
+     "खमध्य प्रक्षेप",
+     "शंक्वाकार प्रक्षेप"
+    ],
+    "explanation": "ध्रुव केंद्र में होता है और देशांतर रेखाएँ पहिए की तीलियों की तरह फैलती हैं।"
+   },
+   "pa": {
+    "stem": "ਧਰੁਵੀ ਇਲਾਕੇ ਦਿਖਾਉਣ ਲਈ ਕਿਹੜਾ ਨਕਸ਼ਾ ਪ੍ਰਖੇਪ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਹੈ?",
+    "options": [
+     "ਵੇਲਣਾਕਾਰ ਪ੍ਰਖੇਪ",
+     "ਮਰਕੇਟਰ ਪ੍ਰਖੇਪ",
+     "ਜ਼ੈਨੀਥਲ ਪ੍ਰਖੇਪ",
+     "ਸ਼ੰਕੂ ਪ੍ਰਖੇਪ"
+    ],
+    "explanation": "ਧਰੁਵ ਕੇਂਦਰ ਵਿੱਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਦੇਸ਼ਾਂਤਰ ਰੇਖਾਵਾਂ ਪਹੀਏ ਦੇ ਗਜ਼ਾਂ ਵਾਂਗ ਫੈਲਦੀਆਂ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-MATCH-DRAINAGE-DIVIDE-ROAD": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Geographer or map maker and contribution)",
+    "options": [
+     "Eratosthenes — Oldest surviving globe",
+     "Gerardus Mercator — World map projection of 1569",
+     "Martin Behaim — Measured the size of the Earth",
+     "James Rennell — Wrote 'Geographia'"
+    ],
+    "explanation": "The correct pairs are: Gerardus Mercator — World map projection of 1569; Eratosthenes — Measured the size of the Earth; Martin Behaim — Oldest surviving globe; James Rennell — First Surveyor General of Bengal."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (भूगोलवेत्ता या मानचित्रकार और योगदान)",
+    "options": [
+     "एराटोस्थनीज़ — सबसे पुराना बचा ग्लोब",
+     "जेरार्डस मर्केटर — 1569 का विश्व मानचित्र प्रक्षेप",
+     "मार्टिन बेहाइम — पृथ्वी का आकार मापा",
+     "जेम्स रेनेल — 'ज्योग्राफ़िया' लिखी"
+    ],
+    "explanation": "सही युग्म: जेरार्डस मर्केटर — 1569 का विश्व मानचित्र प्रक्षेप; एराटोस्थनीज़ — पृथ्वी का आकार मापा; मार्टिन बेहाइम — सबसे पुराना बचा ग्लोब; जेम्स रेनेल — बंगाल के पहले महासर्वेक्षक।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਭੂਗੋਲ-ਵਿਗਿਆਨੀ ਜਾਂ ਨਕਸ਼ਾਕਾਰ ਅਤੇ ਯੋਗਦਾਨ)",
+    "options": [
+     "ਐਰਾਟੋਸਥੀਨਜ਼ — ਸਭ ਤੋਂ ਪੁਰਾਣਾ ਬਚਿਆ ਗਲੋਬ",
+     "ਜੇਰਾਰਡਸ ਮਰਕੇਟਰ — 1569 ਦਾ ਦੁਨੀਆ ਦਾ ਨਕਸ਼ਾ ਪ੍ਰਖੇਪ",
+     "ਮਾਰਟਿਨ ਬੇਹਾਈਮ — ਧਰਤੀ ਦਾ ਘੇਰਾ ਮਾਪਿਆ",
+     "ਜੇਮਜ਼ ਰੈਨਲ — 'ਜੀਓਗ੍ਰਾਫ਼ੀਆ' ਲਿਖੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਜੇਰਾਰਡਸ ਮਰਕੇਟਰ — 1569 ਦਾ ਦੁਨੀਆ ਦਾ ਨਕਸ਼ਾ ਪ੍ਰਖੇਪ; ਐਰਾਟੋਸਥੀਨਜ਼ — ਧਰਤੀ ਦਾ ਘੇਰਾ ਮਾਪਿਆ; ਮਾਰਟਿਨ ਬੇਹਾਈਮ — ਸਭ ਤੋਂ ਪੁਰਾਣਾ ਬਚਿਆ ਗਲੋਬ; ਜੇਮਜ਼ ਰੈਨਲ — ਬੰਗਾਲ ਦੇ ਪਹਿਲੇ ਸਰਵੇਅਰ ਜਨਰਲ।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-DIRECT-CURRENT-COASTAL-CLIMATE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "A map that uses dots of equal value to show how people or crops are spread is called a:",
+    "options": [
+     "Dot map",
+     "Road map",
+     "Relief map",
+     "Political map"
+    ],
+    "explanation": "One dot may stand for, say, 1,000 people."
+   },
+   "hi": {
+    "stem": "लोगों या फसलों का वितरण समान मान वाले बिंदुओं से दिखाने वाला मानचित्र क्या कहलाता है?",
+    "options": [
+     "बिंदु मानचित्र",
+     "सड़क मानचित्र",
+     "उच्चावच मानचित्र",
+     "राजनीतिक मानचित्र"
+    ],
+    "explanation": "एक बिंदु, मान लीजिए, 1,000 लोगों को दिखा सकता है।"
+   },
+   "pa": {
+    "stem": "ਲੋਕਾਂ ਜਾਂ ਫ਼ਸਲਾਂ ਦਾ ਫੈਲਾਅ ਬਰਾਬਰ ਮੁੱਲ ਦੇ ਬਿੰਦੂਆਂ ਨਾਲ ਦਿਖਾਉਣ ਵਾਲਾ ਨਕਸ਼ਾ ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
+    "options": [
+     "ਬਿੰਦੂ ਨਕਸ਼ਾ",
+     "ਸੜਕੀ ਨਕਸ਼ਾ",
+     "ਧਰਾਤਲ ਦਾ ਨਕਸ਼ਾ",
+     "ਰਾਜਨੀਤਿਕ ਨਕਸ਼ਾ"
+    ],
+    "explanation": "ਇੱਕ ਬਿੰਦੂ, ਮੰਨ ਲਓ, 1,000 ਲੋਕਾਂ ਨੂੰ ਦਿਖਾ ਸਕਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP040-Q-VP-AUDIT-MATCH-CURRENT-COASTAL-CLIMATE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Isoseismal line\nB. Isobath\nC. Isoneph\nD. Isohel\n1. Earthquake intensity\n2. Depth of water\n3. Sunshine\n4. Cloudiness",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "Isoseismal line — Earthquake intensity; Isobath — Depth of water; Isoneph — Cloudiness; Isohel — Sunshine."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. आइसोसीस्मल रेखा\nB. आइसोबाथ\nC. आइसोनेफ़\nD. आइसोहेल\n1. भूकंप की तीव्रता\n2. जल की गहराई\n3. धूप\n4. बादल",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "आइसोसीस्मल रेखा — भूकंप की तीव्रता; आइसोबाथ — जल की गहराई; आइसोनेफ़ — बादल; आइसोहेल — धूप।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਆਈਸੋਸੀਸਮਲ ਰੇਖਾ\nB. ਆਈਸੋਬਾਥ\nC. ਆਈਸੋਨੈੱਫ਼\nD. ਆਈਸੋਹੈੱਲ\n1. ਭੂਚਾਲ ਦੀ ਤੀਬਰਤਾ\n2. ਪਾਣੀ ਦੀ ਡੂੰਘਾਈ\n3. ਧੁੱਪ\n4. ਬੱਦਲਵਾਈ",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "ਆਈਸੋਸੀਸਮਲ ਰੇਖਾ — ਭੂਚਾਲ ਦੀ ਤੀਬਰਤਾ; ਆਈਸੋਬਾਥ — ਪਾਣੀ ਦੀ ਡੂੰਘਾਈ; ਆਈਸੋਨੈੱਫ਼ — ਬੱਦਲਵਾਈ; ਆਈਸੋਹੈੱਲ — ਧੁੱਪ।"
+   }
+  }
+ },
+ "WGE-001-CP036-Q-VP-AUDIT-DIRECT-AGGLOMERATION-ECONOMIES": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Bakeries and dairies are usually set up near cities because their products:",
+    "options": [
+     "Spoil quickly",
+     "Are very light",
+     "Need sea water",
+     "Are sold abroad"
+    ],
+    "explanation": "Such industries stay close to the market."
+   },
+   "hi": {
+    "stem": "बेकरी और डेयरी प्रायः शहरों के पास लगाई जाती हैं, क्योंकि उनके उत्पाद कैसे होते हैं?",
+    "options": [
+     "जल्दी ख़राब होते हैं",
+     "बहुत हल्के होते हैं",
+     "समुद्री जल चाहते हैं",
+     "विदेश में बिकते हैं"
+    ],
+    "explanation": "ऐसे उद्योग बाज़ार के पास रहते हैं।"
+   },
+   "pa": {
+    "stem": "ਬੇਕਰੀਆਂ ਅਤੇ ਡੇਅਰੀਆਂ ਅਕਸਰ ਸ਼ਹਿਰਾਂ ਨੇੜੇ ਲਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ, ਕਿਉਂਕਿ ਉਹਨਾਂ ਦਾ ਮਾਲ ਕਿਹੋ ਜਿਹਾ ਹੁੰਦਾ ਹੈ?",
+    "options": [
+     "ਛੇਤੀ ਖ਼ਰਾਬ ਹੁੰਦਾ ਹੈ",
+     "ਬਹੁਤ ਹਲਕਾ ਹੁੰਦਾ ਹੈ",
+     "ਸਮੁੰਦਰੀ ਪਾਣੀ ਮੰਗਦਾ ਹੈ",
+     "ਵਿਦੇਸ਼ ਵਿੱਚ ਵਿਕਦਾ ਹੈ"
+    ],
+    "explanation": "ਅਜਿਹੇ ਉਦਯੋਗ ਮੰਡੀ ਦੇ ਨੇੜੇ ਰਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP036-Q-VP-AUDIT-MATCH-AGGLOMERATION-ECONOMIES": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Sheffield\nB. Geneva\nC. Detroit\nD. Havana\n1. Watches\n2. Motor cars\n3. Cutlery\n4. Cigars",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "Sheffield — Cutlery; Geneva — Watches; Detroit — Motor cars; Havana — Cigars."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. शेफ़ील्ड\nB. जिनेवा\nC. डेट्रॉइट\nD. हवाना\n1. घड़ियाँ\n2. मोटर कार\n3. छुरी-काँटे\n4. सिगार",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "शेफ़ील्ड — छुरी-काँटे; जिनेवा — घड़ियाँ; डेट्रॉइट — मोटर कार; हवाना — सिगार।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸ਼ੈਫ਼ੀਲਡ\nB. ਜਨੇਵਾ\nC. ਡੈਟਰੌਇਟ\nD. ਹਵਾਨਾ\n1. ਘੜੀਆਂ\n2. ਮੋਟਰ ਕਾਰਾਂ\n3. ਛੁਰੀਆਂ-ਕਾਂਟੇ\n4. ਸਿਗਾਰ",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "ਸ਼ੈਫ਼ੀਲਡ — ਛੁਰੀਆਂ-ਕਾਂਟੇ; ਜਨੇਵਾ — ਘੜੀਆਂ; ਡੈਟਰੌਇਟ — ਮੋਟਰ ਕਾਰਾਂ; ਹਵਾਨਾ — ਸਿਗਾਰ।"
+   }
+  }
+ },
+ "WGE-001-CP036-Q-VP-AUDIT-DIRECT-DEGLOMERATION": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Shenzhen, one of the first Special Economic Zones, is in which country?",
+    "options": [
+     "China",
+     "Vietnam",
+     "Malaysia",
+     "Philippines"
+    ],
+    "explanation": "It was set up in 1980 next to Hong Kong and grew from a small town into a huge city."
+   },
+   "hi": {
+    "stem": "पहले विशेष आर्थिक क्षेत्रों में से एक शेनझेन किस देश में है?",
+    "options": [
+     "चीन",
+     "वियतनाम",
+     "मलेशिया",
+     "फ़िलीपींस"
+    ],
+    "explanation": "यह 1980 में हांगकांग के पास बना और छोटे कस्बे से विशाल शहर बन गया।"
+   },
+   "pa": {
+    "stem": "ਪਹਿਲੇ ਵਿਸ਼ੇਸ਼ ਆਰਥਿਕ ਖੇਤਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਸ਼ੇਨਜ਼ੇਨ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਚੀਨ",
+     "ਵੀਅਤਨਾਮ",
+     "ਮਲੇਸ਼ੀਆ",
+     "ਫਿਲੀਪੀਨਜ਼"
+    ],
+    "explanation": "ਇਹ 1980 ਵਿੱਚ ਹਾਂਗਕਾਂਗ ਨੇੜੇ ਬਣਿਆ ਅਤੇ ਛੋਟੇ ਕਸਬੇ ਤੋਂ ਬਹੁਤ ਵੱਡਾ ਸ਼ਹਿਰ ਬਣ ਗਿਆ।"
+   }
+  }
+ },
+ "WGE-001-CP036-Q-VP-AUDIT-MATCH-DEGLOMERATION": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Donbas\nB. Ruhr\nC. Midlands\nD. Keihin\n1. Ukraine\n2. United Kingdom\n3. Japan\n4. Germany",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "Donbas — Ukraine; Ruhr — Germany; Midlands — United Kingdom; Keihin — Japan."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. डोनबास\nB. रूर\nC. मिडलैंड्स\nD. केइहिन\n1. यूक्रेन\n2. यूनाइटेड किंगडम\n3. जापान\n4. जर्मनी",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "डोनबास — यूक्रेन; रूर — जर्मनी; मिडलैंड्स — यूनाइटेड किंगडम; केइहिन — जापान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਡੋਨਬਾਸ\nB. ਰੂਰ\nC. ਮਿਡਲੈਂਡਜ਼\nD. ਕੇਈਹਿਨ\n1. ਯੂਕਰੇਨ\n2. ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ\n3. ਜਪਾਨ\n4. ਜਰਮਨੀ",
+    "options": [
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ਡੋਨਬਾਸ — ਯੂਕਰੇਨ; ਰੂਰ — ਜਰਮਨੀ; ਮਿਡਲੈਂਡਜ਼ — ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ; ਕੇਈਹਿਨ — ਜਪਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP036-Q-VP-AUDIT-DIRECT-BACKWARD-LINKAGE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which industry is called a basic industry because many other industries use its products?",
+    "options": [
+     "Toys",
+     "Bakery",
+     "Garments",
+     "Iron and steel"
+    ],
+    "explanation": "Machines, cars, bridges and railways all need steel."
+   },
+   "hi": {
+    "stem": "किस उद्योग को आधारभूत उद्योग कहते हैं, क्योंकि उसके उत्पाद अनेक अन्य उद्योगों में लगते हैं?",
+    "options": [
+     "खिलौने",
+     "बेकरी",
+     "सिले वस्त्र",
+     "लोहा और इस्पात"
+    ],
+    "explanation": "मशीनें, कारें, पुल और रेल, सभी को इस्पात चाहिए।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਉਦਯੋਗ ਨੂੰ ਬੁਨਿਆਦੀ ਉਦਯੋਗ ਕਹਿੰਦੇ ਹਨ, ਕਿਉਂਕਿ ਉਸ ਦਾ ਮਾਲ ਬਹੁਤ ਸਾਰੇ ਹੋਰ ਉਦਯੋਗਾਂ ਵਿੱਚ ਲੱਗਦਾ ਹੈ?",
+    "options": [
+     "ਖਿਡੌਣੇ",
+     "ਬੇਕਰੀ",
+     "ਸੀਤੇ ਕੱਪੜੇ",
+     "ਲੋਹਾ ਅਤੇ ਸਟੀਲ"
+    ],
+    "explanation": "ਮਸ਼ੀਨਾਂ, ਕਾਰਾਂ, ਪੁਲ ਅਤੇ ਰੇਲ, ਸਾਰਿਆਂ ਨੂੰ ਸਟੀਲ ਚਾਹੀਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP036-Q-VP-AUDIT-MATCH-BACKWARD-LINKAGE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Company and its home country)",
+    "options": [
+     "Volkswagen — South Korea",
+     "Nokia — Netherlands",
+     "Samsung — Switzerland",
+     "Boeing — USA"
+    ],
+    "explanation": "The correct pairs are: Boeing — USA; Volkswagen — Germany; Nokia — Finland; Samsung — South Korea."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (कंपनी और उसका मूल देश)",
+    "options": [
+     "फ़ॉक्सवैगन — दक्षिण कोरिया",
+     "नोकिया — नीदरलैंड",
+     "सैमसंग — स्विट्ज़रलैंड",
+     "बोइंग — अमेरिका"
+    ],
+    "explanation": "सही युग्म: बोइंग — अमेरिका; फ़ॉक्सवैगन — जर्मनी; नोकिया — फ़िनलैंड; सैमसंग — दक्षिण कोरिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਕੰਪਨੀ ਅਤੇ ਉਸ ਦਾ ਮੂਲ ਦੇਸ਼)",
+    "options": [
+     "ਫ਼ੌਕਸਵੈਗਨ — ਦੱਖਣੀ ਕੋਰੀਆ",
+     "ਨੋਕੀਆ — ਨੀਦਰਲੈਂਡਜ਼",
+     "ਸੈਮਸੰਗ — ਸਵਿਟਜ਼ਰਲੈਂਡ",
+     "ਬੋਇੰਗ — ਅਮਰੀਕਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਬੋਇੰਗ — ਅਮਰੀਕਾ; ਫ਼ੌਕਸਵੈਗਨ — ਜਰਮਨੀ; ਨੋਕੀਆ — ਫਿਨਲੈਂਡ; ਸੈਮਸੰਗ — ਦੱਖਣੀ ਕੋਰੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP036-Q-VP-AUDIT-DIRECT-FORWARD-LINKAGE": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which city of Belgium is a famous centre of the diamond trade?",
+    "options": [
+     "Bruges",
+     "Antwerp",
+     "Ghent",
+     "Liège"
+    ],
+    "explanation": "Rough diamonds from Africa and Russia have been cut and sold here for centuries."
+   },
+   "hi": {
+    "stem": "बेल्जियम का कौन-सा शहर हीरे के व्यापार का प्रसिद्ध केंद्र है?",
+    "options": [
+     "ब्रुज",
+     "एंटवर्प",
+     "गेंट",
+     "लिएज"
+    ],
+    "explanation": "अफ्रीका और रूस के कच्चे हीरे यहाँ सदियों से तराशे और बेचे जाते हैं।"
+   },
+   "pa": {
+    "stem": "ਬੈਲਜੀਅਮ ਦਾ ਕਿਹੜਾ ਸ਼ਹਿਰ ਹੀਰਿਆਂ ਦੇ ਵਪਾਰ ਦਾ ਮਸ਼ਹੂਰ ਕੇਂਦਰ ਹੈ?",
+    "options": [
+     "ਬਰੂਜ",
+     "ਐਂਟਵਰਪ",
+     "ਗੈਂਟ",
+     "ਲੀਏਜ"
+    ],
+    "explanation": "ਅਫ਼ਰੀਕਾ ਅਤੇ ਰੂਸ ਦੇ ਕੱਚੇ ਹੀਰੇ ਇੱਥੇ ਸਦੀਆਂ ਤੋਂ ਤਰਾਸ਼ੇ ਅਤੇ ਵੇਚੇ ਜਾਂਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP036-Q-VP-AUDIT-MATCH-FORWARD-LINKAGE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Nokia\nB. Nestlé\nC. Boeing\nD. Samsung\n1. USA\n2. South Korea\n3. Finland\n4. Switzerland",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "Nokia — Finland; Nestlé — Switzerland; Boeing — USA; Samsung — South Korea."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. नोकिया\nB. नेस्ले\nC. बोइंग\nD. सैमसंग\n1. अमेरिका\n2. दक्षिण कोरिया\n3. फ़िनलैंड\n4. स्विट्ज़रलैंड",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "नोकिया — फ़िनलैंड; नेस्ले — स्विट्ज़रलैंड; बोइंग — अमेरिका; सैमसंग — दक्षिण कोरिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਨੋਕੀਆ\nB. ਨੈਸਲੇ\nC. ਬੋਇੰਗ\nD. ਸੈਮਸੰਗ\n1. ਅਮਰੀਕਾ\n2. ਦੱਖਣੀ ਕੋਰੀਆ\n3. ਫਿਨਲੈਂਡ\n4. ਸਵਿਟਜ਼ਰਲੈਂਡ",
+    "options": [
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-1, C-3, D-4",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "ਨੋਕੀਆ — ਫਿਨਲੈਂਡ; ਨੈਸਲੇ — ਸਵਿਟਜ਼ਰਲੈਂਡ; ਬੋਇੰਗ — ਅਮਰੀਕਾ; ਸੈਮਸੰਗ — ਦੱਖਣੀ ਕੋਰੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP036-Q-VP-AUDIT-DIRECT-INDUSTRIAL-INERTIA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "An industry stays in a place even after its original advantages are gone. This is called:",
+    "options": [
+     "Industrial inertia",
+     "Industrial revolution",
+     "Industrial dispute",
+     "Industrial licence"
+    ],
+    "explanation": "Moving old plants and trained workers would cost too much."
+   },
+   "hi": {
+    "stem": "मूल लाभ समाप्त होने पर भी उद्योग उसी स्थान पर बना रहता है। इसे क्या कहते हैं?",
+    "options": [
+     "औद्योगिक जड़ता",
+     "औद्योगिक क्रांति",
+     "औद्योगिक विवाद",
+     "औद्योगिक लाइसेंस"
+    ],
+    "explanation": "पुराने संयंत्र और प्रशिक्षित श्रमिक हटाने में बहुत ख़र्च आता है।"
+   },
+   "pa": {
+    "stem": "ਮੂਲ ਲਾਭ ਮੁੱਕ ਜਾਣ ਤੋਂ ਬਾਅਦ ਵੀ ਉਦਯੋਗ ਉਸੇ ਥਾਂ ਟਿਕਿਆ ਰਹਿੰਦਾ ਹੈ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਉਦਯੋਗਿਕ ਜੜ੍ਹਤਾ",
+     "ਉਦਯੋਗਿਕ ਕ੍ਰਾਂਤੀ",
+     "ਉਦਯੋਗਿਕ ਝਗੜਾ",
+     "ਉਦਯੋਗਿਕ ਲਾਇਸੈਂਸ"
+    ],
+    "explanation": "ਪੁਰਾਣੇ ਕਾਰਖ਼ਾਨੇ ਅਤੇ ਸਿੱਖੇ ਹੋਏ ਮਜ਼ਦੂਰ ਹਟਾਉਣ ਉੱਤੇ ਬਹੁਤ ਖ਼ਰਚ ਆਉਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP036-Q-VP-AUDIT-MATCH-INDUSTRIAL-INERTIA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Industrial region and country)",
+    "options": [
+     "Rust Belt — Germany",
+     "Midlands — Ukraine",
+     "Keihin — Japan",
+     "Donbas — France"
+    ],
+    "explanation": "The correct pairs are: Keihin — Japan; Rust Belt — USA; Midlands — United Kingdom; Donbas — Ukraine."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (औद्योगिक क्षेत्र और देश)",
+    "options": [
+     "रस्ट बेल्ट — जर्मनी",
+     "मिडलैंड्स — यूक्रेन",
+     "केइहिन — जापान",
+     "डोनबास — फ्रांस"
+    ],
+    "explanation": "सही युग्म: केइहिन — जापान; रस्ट बेल्ट — अमेरिका; मिडलैंड्स — यूनाइटेड किंगडम; डोनबास — यूक्रेन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਉਦਯੋਗਿਕ ਖੇਤਰ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਰਸਟ ਬੈਲਟ — ਜਰਮਨੀ",
+     "ਮਿਡਲੈਂਡਜ਼ — ਯੂਕਰੇਨ",
+     "ਕੇਈਹਿਨ — ਜਪਾਨ",
+     "ਡੋਨਬਾਸ — ਫ਼ਰਾਂਸ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕੇਈਹਿਨ — ਜਪਾਨ; ਰਸਟ ਬੈਲਟ — ਅਮਰੀਕਾ; ਮਿਡਲੈਂਡਜ਼ — ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ; ਡੋਨਬਾਸ — ਯੂਕਰੇਨ।"
+   }
+  }
+ },
+ "WGE-001-CP036-Q-VP-AUDIT-DIRECT-GLOBAL-VALUE-CHAIN-STAGE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Who started the moving assembly line for making cars in 1913?",
+    "options": [
+     "Henry Ford",
+     "James Watt",
+     "Thomas Edison",
+     "Karl Marx"
+    ],
+    "explanation": "It cut the time to build a Model T car from about 12 hours to about 1.5 hours."
+   },
+   "hi": {
+    "stem": "1913 में कार बनाने की चलती असेंबली लाइन किसने शुरू की?",
+    "options": [
+     "हेनरी फ़ोर्ड",
+     "जेम्स वाट",
+     "थॉमस एडिसन",
+     "कार्ल मार्क्स"
+    ],
+    "explanation": "इससे मॉडल टी कार बनाने का समय लगभग 12 घंटे से घटकर लगभग 1.5 घंटे रह गया।"
+   },
+   "pa": {
+    "stem": "1913 ਵਿੱਚ ਕਾਰਾਂ ਬਣਾਉਣ ਦੀ ਚੱਲਦੀ ਅਸੈਂਬਲੀ ਲਾਈਨ ਕਿਸ ਨੇ ਸ਼ੁਰੂ ਕੀਤੀ?",
+    "options": [
+     "ਹੈਨਰੀ ਫ਼ੋਰਡ",
+     "ਜੇਮਜ਼ ਵਾਟ",
+     "ਥਾਮਸ ਐਡੀਸਨ",
+     "ਕਾਰਲ ਮਾਰਕਸ"
+    ],
+    "explanation": "ਇਸ ਨਾਲ ਮਾਡਲ ਟੀ ਕਾਰ ਬਣਾਉਣ ਦਾ ਸਮਾਂ ਲਗਭਗ 12 ਘੰਟੇ ਤੋਂ ਘਟ ਕੇ ਲਗਭਗ 1.5 ਘੰਟੇ ਰਹਿ ਗਿਆ।"
+   }
+  }
+ },
+ "WGE-001-CP036-Q-VP-AUDIT-MATCH-GLOBAL-VALUE-CHAIN-STAGE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (City and its famous industry)",
+    "options": [
+     "Havana — Watches",
+     "Seattle — Cotton textiles",
+     "Sheffield — Cutlery",
+     "Detroit — Cigars"
+    ],
+    "explanation": "The correct pairs are: Sheffield — Cutlery; Havana — Cigars; Seattle — Aircraft; Detroit — Motor cars."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (शहर और उसका प्रसिद्ध उद्योग)",
+    "options": [
+     "हवाना — घड़ियाँ",
+     "सिएटल — सूती वस्त्र",
+     "शेफ़ील्ड — छुरी-काँटे",
+     "डेट्रॉइट — सिगार"
+    ],
+    "explanation": "सही युग्म: शेफ़ील्ड — छुरी-काँटे; हवाना — सिगार; सिएटल — विमान; डेट्रॉइट — मोटर कार।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਸ਼ਹਿਰ ਅਤੇ ਉਸ ਦਾ ਮਸ਼ਹੂਰ ਉਦਯੋਗ)",
+    "options": [
+     "ਹਵਾਨਾ — ਘੜੀਆਂ",
+     "ਸਿਆਟਲ — ਸੂਤੀ ਕੱਪੜਾ",
+     "ਸ਼ੈਫ਼ੀਲਡ — ਛੁਰੀਆਂ-ਕਾਂਟੇ",
+     "ਡੈਟਰੌਇਟ — ਸਿਗਾਰ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸ਼ੈਫ਼ੀਲਡ — ਛੁਰੀਆਂ-ਕਾਂਟੇ; ਹਵਾਨਾ — ਸਿਗਾਰ; ਸਿਆਟਲ — ਹਵਾਈ ਜਹਾਜ਼; ਡੈਟਰੌਇਟ — ਮੋਟਰ ਕਾਰਾਂ।"
+   }
+  }
+ },
+ "WGE-001-CP043-Q-VP-AUDIT-DIRECT-GEOREFERENCING": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "The National Remote Sensing Centre (NRSC) of ISRO is in which city?",
+    "options": [
+     "Jaipur",
+     "Hyderabad",
+     "Patna",
+     "Bhopal"
+    ],
+    "explanation": "It receives and supplies satellite images for farming, water and disaster work."
+   },
+   "hi": {
+    "stem": "इसरो का राष्ट्रीय सुदूर संवेदन केंद्र किस शहर में है?",
+    "options": [
+     "जयपुर",
+     "हैदराबाद",
+     "पटना",
+     "भोपाल"
+    ],
+    "explanation": "यह खेती, जल और आपदा कार्यों के लिए उपग्रह चित्र लेता और देता है।"
+   },
+   "pa": {
+    "stem": "ਇਸਰੋ ਦਾ ਕੌਮੀ ਰਿਮੋਟ ਸੈਂਸਿੰਗ ਕੇਂਦਰ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਜੈਪੁਰ",
+     "ਹੈਦਰਾਬਾਦ",
+     "ਪਟਨਾ",
+     "ਭੋਪਾਲ"
+    ],
+    "explanation": "ਇਹ ਖੇਤੀ, ਪਾਣੀ ਅਤੇ ਆਫ਼ਤ ਦੇ ਕੰਮਾਂ ਲਈ ਉਪਗ੍ਰਹਿ ਤਸਵੀਰਾਂ ਲੈਂਦਾ ਅਤੇ ਦਿੰਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP043-Q-VP-AUDIT-MATCH-GEOREFERENCING": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Vector\nB. Buffer\nC. Raster\nD. Pixel\n1. Fixed distance around a feature\n2. Points, lines and areas\n3. Data in small squares\n4. Smallest unit of an image",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-1, C-3, D-4",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "Vector — Points, lines and areas; Buffer — Fixed distance around a feature; Raster — Data in small squares; Pixel — Smallest unit of an image."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. वेक्टर\nB. बफ़र\nC. रास्टर\nD. पिक्सेल\n1. किसी वस्तु के चारों ओर निश्चित दूरी\n2. बिंदु, रेखा और क्षेत्र\n3. छोटे वर्गों में आँकड़े\n4. चित्र की सबसे छोटी इकाई",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-1, C-3, D-4",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "वेक्टर — बिंदु, रेखा और क्षेत्र; बफ़र — किसी वस्तु के चारों ओर निश्चित दूरी; रास्टर — छोटे वर्गों में आँकड़े; पिक्सेल — चित्र की सबसे छोटी इकाई।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਵੈਕਟਰ\nB. ਬਫ਼ਰ\nC. ਰਾਸਟਰ\nD. ਪਿਕਸਲ\n1. ਕਿਸੇ ਚੀਜ਼ ਦੁਆਲੇ ਪੱਕੀ ਦੂਰੀ\n2. ਬਿੰਦੂ, ਰੇਖਾ ਅਤੇ ਖੇਤਰ\n3. ਛੋਟੇ ਵਰਗਾਂ ਵਿੱਚ ਅੰਕੜੇ\n4. ਤਸਵੀਰ ਦੀ ਸਭ ਤੋਂ ਛੋਟੀ ਇਕਾਈ",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-1, C-3, D-4",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "ਵੈਕਟਰ — ਬਿੰਦੂ, ਰੇਖਾ ਅਤੇ ਖੇਤਰ; ਬਫ਼ਰ — ਕਿਸੇ ਚੀਜ਼ ਦੁਆਲੇ ਪੱਕੀ ਦੂਰੀ; ਰਾਸਟਰ — ਛੋਟੇ ਵਰਗਾਂ ਵਿੱਚ ਅੰਕੜੇ; ਪਿਕਸਲ — ਤਸਵੀਰ ਦੀ ਸਭ ਤੋਂ ਛੋਟੀ ਇਕਾਈ।"
+   }
+  }
+ },
+ "WGE-001-CP043-Q-VP-AUDIT-DIRECT-DIGITAL-ELEVATION-MODEL": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "A digital elevation model (DEM) gives information about the:",
+    "options": [
+     "Height of land",
+     "Number of people",
+     "Price of land",
+     "Colour of soil"
+    ],
+    "explanation": "It is used to study slopes, floods and landslides."
+   },
+   "hi": {
+    "stem": "डिजिटल एलिवेशन मॉडल किसकी जानकारी देता है?",
+    "options": [
+     "भूमि की ऊँचाई",
+     "लोगों की संख्या",
+     "भूमि का मूल्य",
+     "मिट्टी का रंग"
+    ],
+    "explanation": "इससे ढाल, बाढ़ और भूस्खलन का अध्ययन होता है।"
+   },
+   "pa": {
+    "stem": "ਡਿਜੀਟਲ ਐਲੀਵੇਸ਼ਨ ਮਾਡਲ ਕਿਸ ਬਾਰੇ ਜਾਣਕਾਰੀ ਦਿੰਦਾ ਹੈ?",
+    "options": [
+     "ਧਰਤੀ ਦੀ ਉਚਾਈ",
+     "ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ",
+     "ਜ਼ਮੀਨ ਦਾ ਮੁੱਲ",
+     "ਮਿੱਟੀ ਦਾ ਰੰਗ"
+    ],
+    "explanation": "ਇਸ ਨਾਲ ਢਲਾਣਾਂ, ਹੜ੍ਹਾਂ ਅਤੇ ਢਿੱਗਾਂ ਡਿੱਗਣ ਦਾ ਅਧਿਐਨ ਹੁੰਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP043-Q-VP-AUDIT-MATCH-DIGITAL-ELEVATION-MODEL": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. NavIC\nB. Galileo\nC. BeiDou\nD. GPS\n1. USA\n2. European Union\n3. India\n4. China",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "NavIC — India; Galileo — European Union; BeiDou — China; GPS — USA."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. नाविक\nB. गैलीलियो\nC. बेइदोऊ\nD. जीपीएस\n1. अमेरिका\n2. यूरोपीय संघ\n3. भारत\n4. चीन",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "नाविक — भारत; गैलीलियो — यूरोपीय संघ; बेइदोऊ — चीन; जीपीएस — अमेरिका।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਨਾਵਿਕ\nB. ਗੈਲੀਲੀਓ\nC. ਬੇਈਡੂ\nD. ਜੀ.ਪੀ.ਐੱਸ.\n1. ਅਮਰੀਕਾ\n2. ਯੂਰਪੀ ਸੰਘ\n3. ਭਾਰਤ\n4. ਚੀਨ",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "ਨਾਵਿਕ — ਭਾਰਤ; ਗੈਲੀਲੀਓ — ਯੂਰਪੀ ਸੰਘ; ਬੇਈਡੂ — ਚੀਨ; ਜੀ.ਪੀ.ਐੱਸ. — ਅਮਰੀਕਾ।"
+   }
+  }
+ },
+ "WGE-001-CP043-Q-VP-AUDIT-DIRECT-MULTISPECTRAL-IMAGERY": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which was India's first operational remote sensing satellite, launched in 1988?",
+    "options": [
+     "IRS-1A",
+     "Aryabhata",
+     "Rohini",
+     "APPLE"
+    ],
+    "explanation": "It was launched from Baikonur. It gave images for farming, forests and water."
+   },
+   "hi": {
+    "stem": "1988 में छोड़ा गया भारत का पहला कार्यशील सुदूर संवेदन उपग्रह कौन-सा था?",
+    "options": [
+     "आईआरएस-1ए",
+     "आर्यभट",
+     "रोहिणी",
+     "एप्पल"
+    ],
+    "explanation": "इसे बैकोनूर से छोड़ा गया। इसने खेती, वन और जल के लिए चित्र दिए।"
+   },
+   "pa": {
+    "stem": "1988 ਵਿੱਚ ਛੱਡਿਆ ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਕੰਮਕਾਜੀ ਰਿਮੋਟ ਸੈਂਸਿੰਗ ਉਪਗ੍ਰਹਿ ਕਿਹੜਾ ਸੀ?",
+    "options": [
+     "ਆਈ.ਆਰ.ਐੱਸ.-1ਏ",
+     "ਆਰੀਆਭੱਟ",
+     "ਰੋਹਿਣੀ",
+     "ਐਪਲ"
+    ],
+    "explanation": "ਇਸ ਨੂੰ ਬੈਕਾਨੂਰ ਤੋਂ ਛੱਡਿਆ ਗਿਆ। ਇਸ ਨੇ ਖੇਤੀ, ਜੰਗਲ ਅਤੇ ਪਾਣੀ ਲਈ ਤਸਵੀਰਾਂ ਦਿੱਤੀਆਂ।"
+   }
+  }
+ },
+ "WGE-001-CP043-Q-VP-AUDIT-MATCH-MULTISPECTRAL-IMAGERY": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Astrosat\nB. Cartosat\nC. Oceansat\nD. RISAT\n1. Study of the oceans\n2. Making maps\n3. Radar images\n4. Study of stars",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "Astrosat — Study of stars; Cartosat — Making maps; Oceansat — Study of the oceans; RISAT — Radar images."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. एस्ट्रोसैट\nB. कार्टोसैट\nC. ओशनसैट\nD. रीसैट\n1. महासागरों का अध्ययन\n2. मानचित्र बनाना\n3. रडार चित्र\n4. तारों का अध्ययन",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "एस्ट्रोसैट — तारों का अध्ययन; कार्टोसैट — मानचित्र बनाना; ओशनसैट — महासागरों का अध्ययन; रीसैट — रडार चित्र।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਐਸਟ੍ਰੋਸੈਟ\nB. ਕਾਰਟੋਸੈਟ\nC. ਓਸ਼ਨਸੈਟ\nD. ਰੀਸੈਟ\n1. ਮਹਾਂਸਾਗਰਾਂ ਦਾ ਅਧਿਐਨ\n2. ਨਕਸ਼ੇ ਬਣਾਉਣਾ\n3. ਰਾਡਾਰ ਤਸਵੀਰਾਂ\n4. ਤਾਰਿਆਂ ਦਾ ਅਧਿਐਨ",
+    "options": [
+     "A-4, B-2, C-1, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "ਐਸਟ੍ਰੋਸੈਟ — ਤਾਰਿਆਂ ਦਾ ਅਧਿਐਨ; ਕਾਰਟੋਸੈਟ — ਨਕਸ਼ੇ ਬਣਾਉਣਾ; ਓਸ਼ਨਸੈਟ — ਮਹਾਂਸਾਗਰਾਂ ਦਾ ਅਧਿਐਨ; ਰੀਸੈਟ — ਰਾਡਾਰ ਤਸਵੀਰਾਂ।"
+   }
+  }
+ },
+ "WGE-001-CP043-Q-VP-AUDIT-DIRECT-CHANGE-DETECTION": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Landsat, which has taken images of the Earth since 1972, is a satellite programme of which country?",
+    "options": [
+     "India",
+     "France",
+     "USA",
+     "Japan"
+    ],
+    "explanation": "Its images show how forests, cities and glaciers have changed over 50 years."
+   },
+   "hi": {
+    "stem": "1972 से पृथ्वी के चित्र ले रहा लैंडसैट किस देश का उपग्रह कार्यक्रम है?",
+    "options": [
+     "भारत",
+     "फ्रांस",
+     "अमेरिका",
+     "जापान"
+    ],
+    "explanation": "इसके चित्र दिखाते हैं कि 50 वर्षों में वन, शहर और हिमनद कैसे बदले।"
+   },
+   "pa": {
+    "stem": "1972 ਤੋਂ ਧਰਤੀ ਦੀਆਂ ਤਸਵੀਰਾਂ ਲੈ ਰਿਹਾ ਲੈਂਡਸੈਟ ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਉਪਗ੍ਰਹਿ ਪ੍ਰੋਗਰਾਮ ਹੈ?",
+    "options": [
+     "ਭਾਰਤ",
+     "ਫ਼ਰਾਂਸ",
+     "ਅਮਰੀਕਾ",
+     "ਜਪਾਨ"
+    ],
+    "explanation": "ਇਸ ਦੀਆਂ ਤਸਵੀਰਾਂ ਦਿਖਾਉਂਦੀਆਂ ਹਨ ਕਿ 50 ਸਾਲਾਂ ਵਿੱਚ ਜੰਗਲ, ਸ਼ਹਿਰ ਅਤੇ ਗਲੇਸ਼ੀਅਰ ਕਿਵੇਂ ਬਦਲੇ।"
+   }
+  }
+ },
+ "WGE-001-CP043-Q-VP-AUDIT-MATCH-CHANGE-DETECTION": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Satellite navigation system and owner)",
+    "options": [
+     "Galileo — USA",
+     "GPS — Japan",
+     "BeiDou — China",
+     "QZSS — Russia"
+    ],
+    "explanation": "The correct pairs are: BeiDou — China; Galileo — European Union; GPS — USA; QZSS — Japan."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (उपग्रह नौसंचालन प्रणाली और स्वामी)",
+    "options": [
+     "गैलीलियो — अमेरिका",
+     "जीपीएस — जापान",
+     "बेइदोऊ — चीन",
+     "क्यूज़ेडएसएस — रूस"
+    ],
+    "explanation": "सही युग्म: बेइदोऊ — चीन; गैलीलियो — यूरोपीय संघ; जीपीएस — अमेरिका; क्यूज़ेडएसएस — जापान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਉਪਗ੍ਰਹਿ ਰਾਹ-ਦਸੇਰਾ ਪ੍ਰਣਾਲੀ ਅਤੇ ਮਾਲਕ)",
+    "options": [
+     "ਗੈਲੀਲੀਓ — ਅਮਰੀਕਾ",
+     "ਜੀ.ਪੀ.ਐੱਸ. — ਜਪਾਨ",
+     "ਬੇਈਡੂ — ਚੀਨ",
+     "ਕਿਊ.ਜ਼ੈੱਡ.ਐੱਸ.ਐੱਸ. — ਰੂਸ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਬੇਈਡੂ — ਚੀਨ; ਗੈਲੀਲੀਓ — ਯੂਰਪੀ ਸੰਘ; ਜੀ.ਪੀ.ਐੱਸ. — ਅਮਰੀਕਾ; ਕਿਊ.ਜ਼ੈੱਡ.ਐੱਸ.ਐੱਸ. — ਜਪਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP043-Q-VP-AUDIT-DIRECT-GROUND-TRUTHING": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Checking a satellite image by visiting the actual place is called:",
+    "options": [
+     "Geocoding",
+     "Map projection",
+     "Triangulation",
+     "Ground truthing"
+    ],
+    "explanation": "It tells whether an area marked as forest or crop is really so."
+   },
+   "hi": {
+    "stem": "वास्तविक स्थान पर जाकर उपग्रह चित्र की जाँच करना क्या कहलाता है?",
+    "options": [
+     "जियोकोडिंग",
+     "मानचित्र प्रक्षेप",
+     "त्रिभुजन",
+     "भू-सत्यापन"
+    ],
+    "explanation": "इससे पता चलता है कि वन या फसल दिखाया गया क्षेत्र वास्तव में वैसा है या नहीं।"
+   },
+   "pa": {
+    "stem": "ਅਸਲ ਥਾਂ ਉੱਤੇ ਜਾ ਕੇ ਉਪਗ੍ਰਹਿ ਤਸਵੀਰ ਦੀ ਜਾਂਚ ਕਰਨਾ ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
+    "options": [
+     "ਜੀਓਕੋਡਿੰਗ",
+     "ਨਕਸ਼ਾ ਪ੍ਰਖੇਪ",
+     "ਤਿਕੋਣਬੰਦੀ",
+     "ਮੌਕੇ ਉੱਤੇ ਤਸਦੀਕ"
+    ],
+    "explanation": "ਇਸ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਜੰਗਲ ਜਾਂ ਫ਼ਸਲ ਦਿਖਾਇਆ ਇਲਾਕਾ ਸੱਚਮੁੱਚ ਉਹੀ ਹੈ ਜਾਂ ਨਹੀਂ।"
+   }
+  }
+ },
+ "WGE-001-CP043-Q-VP-AUDIT-MATCH-GROUND-TRUTHING": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Indian satellite and main use)",
+    "options": [
+     "Oceansat — Radar images",
+     "INSAT-3DS — Study of the oceans",
+     "RISAT — Study of stars",
+     "Cartosat — Making maps"
+    ],
+    "explanation": "The correct pairs are: Cartosat — Making maps; Oceansat — Study of the oceans; INSAT-3DS — Weather; RISAT — Radar images."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (भारतीय उपग्रह और मुख्य उपयोग)",
+    "options": [
+     "ओशनसैट — रडार चित्र",
+     "इनसैट-3डीएस — महासागरों का अध्ययन",
+     "रीसैट — तारों का अध्ययन",
+     "कार्टोसैट — मानचित्र बनाना"
+    ],
+    "explanation": "सही युग्म: कार्टोसैट — मानचित्र बनाना; ओशनसैट — महासागरों का अध्ययन; इनसैट-3डीएस — मौसम; रीसैट — रडार चित्र।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਭਾਰਤੀ ਉਪਗ੍ਰਹਿ ਅਤੇ ਮੁੱਖ ਵਰਤੋਂ)",
+    "options": [
+     "ਓਸ਼ਨਸੈਟ — ਰਾਡਾਰ ਤਸਵੀਰਾਂ",
+     "ਇਨਸੈਟ-3ਡੀ.ਐੱਸ. — ਮਹਾਂਸਾਗਰਾਂ ਦਾ ਅਧਿਐਨ",
+     "ਰੀਸੈਟ — ਤਾਰਿਆਂ ਦਾ ਅਧਿਐਨ",
+     "ਕਾਰਟੋਸੈਟ — ਨਕਸ਼ੇ ਬਣਾਉਣਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕਾਰਟੋਸੈਟ — ਨਕਸ਼ੇ ਬਣਾਉਣਾ; ਓਸ਼ਨਸੈਟ — ਮਹਾਂਸਾਗਰਾਂ ਦਾ ਅਧਿਐਨ; ਇਨਸੈਟ-3ਡੀ.ਐੱਸ. — ਮੌਸਮ; ਰੀਸੈਟ — ਰਾਡਾਰ ਤਸਵੀਰਾਂ।"
+   }
+  }
+ },
+ "WGE-001-CP043-Q-VP-AUDIT-DIRECT-GEOCODING": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Most remote sensing satellites go around the Earth in which type of orbit?",
+    "options": [
+     "Geostationary orbit",
+     "Sun-synchronous polar orbit",
+     "Lunar orbit",
+     "Solar orbit"
+    ],
+    "explanation": "They pass over each place at nearly the same local time, so images can be compared."
+   },
+   "hi": {
+    "stem": "अधिकांश सुदूर संवेदन उपग्रह किस प्रकार की कक्षा में पृथ्वी का चक्कर लगाते हैं?",
+    "options": [
+     "भूस्थिर कक्षा",
+     "सूर्य-तुल्यकालिक ध्रुवीय कक्षा",
+     "चंद्र कक्षा",
+     "सौर कक्षा"
+    ],
+    "explanation": "ये हर स्थान से लगभग एक ही स्थानीय समय पर गुज़रते हैं, इसलिए चित्रों की तुलना हो सकती है।"
+   },
+   "pa": {
+    "stem": "ਬਹੁਤੇ ਰਿਮੋਟ ਸੈਂਸਿੰਗ ਉਪਗ੍ਰਹਿ ਕਿਹੋ ਜਿਹੇ ਪੰਧ ਵਿੱਚ ਧਰਤੀ ਦਾ ਚੱਕਰ ਲਾਉਂਦੇ ਹਨ?",
+    "options": [
+     "ਭੂ-ਸਥਿਰ ਪੰਧ",
+     "ਸੂਰਜ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਧਰੁਵੀ ਪੰਧ",
+     "ਚੰਦਰਮਾ ਦਾ ਪੰਧ",
+     "ਸੂਰਜ ਦਾ ਪੰਧ"
+    ],
+    "explanation": "ਇਹ ਹਰ ਥਾਂ ਤੋਂ ਲਗਭਗ ਇੱਕੋ ਸਥਾਨਕ ਸਮੇਂ ਲੰਘਦੇ ਹਨ, ਇਸ ਲਈ ਤਸਵੀਰਾਂ ਦੀ ਤੁਲਨਾ ਹੋ ਸਕਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP043-Q-VP-AUDIT-MATCH-GEOCODING": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (GIS or map data term and meaning)",
+    "options": [
+     "Buffer — Data in small squares",
+     "Vector — Points, lines and areas",
+     "Pixel — Fixed distance around a feature",
+     "Raster — Smallest unit of an image"
+    ],
+    "explanation": "The correct pairs are: Vector — Points, lines and areas; Buffer — Fixed distance around a feature; Pixel — Smallest unit of an image; Raster — Data in small squares."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (जीआईएस का शब्द और अर्थ)",
+    "options": [
+     "बफ़र — छोटे वर्गों में आँकड़े",
+     "वेक्टर — बिंदु, रेखा और क्षेत्र",
+     "पिक्सेल — किसी वस्तु के चारों ओर निश्चित दूरी",
+     "रास्टर — चित्र की सबसे छोटी इकाई"
+    ],
+    "explanation": "सही युग्म: वेक्टर — बिंदु, रेखा और क्षेत्र; बफ़र — किसी वस्तु के चारों ओर निश्चित दूरी; पिक्सेल — चित्र की सबसे छोटी इकाई; रास्टर — छोटे वर्गों में आँकड़े।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਜੀ.ਆਈ.ਐੱਸ. ਦਾ ਸ਼ਬਦ ਅਤੇ ਅਰਥ)",
+    "options": [
+     "ਬਫ਼ਰ — ਛੋਟੇ ਵਰਗਾਂ ਵਿੱਚ ਅੰਕੜੇ",
+     "ਵੈਕਟਰ — ਬਿੰਦੂ, ਰੇਖਾ ਅਤੇ ਖੇਤਰ",
+     "ਪਿਕਸਲ — ਕਿਸੇ ਚੀਜ਼ ਦੁਆਲੇ ਪੱਕੀ ਦੂਰੀ",
+     "ਰਾਸਟਰ — ਤਸਵੀਰ ਦੀ ਸਭ ਤੋਂ ਛੋਟੀ ਇਕਾਈ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਵੈਕਟਰ — ਬਿੰਦੂ, ਰੇਖਾ ਅਤੇ ਖੇਤਰ; ਬਫ਼ਰ — ਕਿਸੇ ਚੀਜ਼ ਦੁਆਲੇ ਪੱਕੀ ਦੂਰੀ; ਪਿਕਸਲ — ਤਸਵੀਰ ਦੀ ਸਭ ਤੋਂ ਛੋਟੀ ਇਕਾਈ; ਰਾਸਟਰ — ਛੋਟੇ ਵਰਗਾਂ ਵਿੱਚ ਅੰਕੜੇ।"
+   }
+  }
+ },
+ "WGE-001-CP041-Q-VP-E4-DIRECT-PRIMARY-SECTOR": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of these is a primary activity?",
+    "options": [
+     "Banking",
+     "Fishing",
+     "Teaching",
+     "Cloth making"
+    ],
+    "explanation": "Primary activities take things directly from nature."
+   },
+   "hi": {
+    "stem": "इनमें से कौन-सी प्राथमिक क्रिया है?",
+    "options": [
+     "बैंकिंग",
+     "मछली पकड़ना",
+     "शिक्षण",
+     "कपड़ा बनाना"
+    ],
+    "explanation": "प्राथमिक क्रियाएँ सीधे प्रकृति से वस्तुएँ लेती हैं।"
+   },
+   "pa": {
+    "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਮੁੱਢਲੀ ਕਿਰਿਆ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਬੈਂਕਿੰਗ",
+     "ਮੱਛੀ ਫੜਨਾ",
+     "ਪੜ੍ਹਾਉਣਾ",
+     "ਕੱਪੜਾ ਬਣਾਉਣਾ"
+    ],
+    "explanation": "ਮੁੱਢਲੀਆਂ ਕਿਰਿਆਵਾਂ ਸਿੱਧਾ ਕੁਦਰਤ ਤੋਂ ਚੀਜ਼ਾਂ ਲੈਂਦੀਆਂ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP041-Q-VP-E4-MATCH-PRIMARY-SECTOR": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Steel making\nB. Scientific research\nC. Shopkeeping\nD. Top policy making\n1. Quinary\n2. Tertiary\n3. Quaternary\n4. Secondary",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-4, C-3, D-1",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "Steel making — Secondary; Scientific research — Quaternary; Shopkeeping — Tertiary; Top policy making — Quinary."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. इस्पात निर्माण\nB. वैज्ञानिक शोध\nC. दुकानदारी\nD. शीर्ष नीति निर्माण\n1. पंचम\n2. तृतीयक\n3. चतुर्थक\n4. द्वितीयक",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-4, C-3, D-1",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "इस्पात निर्माण — द्वितीयक; वैज्ञानिक शोध — चतुर्थक; दुकानदारी — तृतीयक; शीर्ष नीति निर्माण — पंचम।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਟੀਲ ਬਣਾਉਣਾ\nB. ਵਿਗਿਆਨਕ ਖੋਜ\nC. ਦੁਕਾਨਦਾਰੀ\nD. ਸਿਖਰਲੀ ਨੀਤੀ ਬਣਾਉਣਾ\n1. ਪੰਜਵੇਂ ਦਰਜੇ ਦਾ\n2. ਤੀਜੇ ਦਰਜੇ ਦਾ\n3. ਚੌਥੇ ਦਰਜੇ ਦਾ\n4. ਦੂਜੇ ਦਰਜੇ ਦਾ",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-3, C-2, D-1",
+     "A-2, B-4, C-3, D-1",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "ਸਟੀਲ ਬਣਾਉਣਾ — ਦੂਜੇ ਦਰਜੇ ਦਾ; ਵਿਗਿਆਨਕ ਖੋਜ — ਚੌਥੇ ਦਰਜੇ ਦਾ; ਦੁਕਾਨਦਾਰੀ — ਤੀਜੇ ਦਰਜੇ ਦਾ; ਸਿਖਰਲੀ ਨੀਤੀ ਬਣਾਉਣਾ — ਪੰਜਵੇਂ ਦਰਜੇ ਦਾ।"
+   }
+  }
+ },
+ "WGE-001-CP041-Q-VP-E4-DIRECT-SECONDARY-SECTOR": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Making sugar from sugarcane is an example of which activity?",
+    "options": [
+     "Primary",
+     "Tertiary",
+     "Secondary",
+     "Quaternary"
+    ],
+    "explanation": "Secondary activities change raw materials into useful goods."
+   },
+   "hi": {
+    "stem": "गन्ने से चीनी बनाना किस क्रिया का उदाहरण है?",
+    "options": [
+     "प्राथमिक",
+     "तृतीयक",
+     "द्वितीयक",
+     "चतुर्थक"
+    ],
+    "explanation": "द्वितीयक क्रियाएँ कच्चे माल को उपयोगी वस्तुओं में बदलती हैं।"
+   },
+   "pa": {
+    "stem": "ਗੰਨੇ ਤੋਂ ਖੰਡ ਬਣਾਉਣਾ ਕਿਹੜੀ ਕਿਰਿਆ ਦੀ ਉਦਾਹਰਨ ਹੈ?",
+    "options": [
+     "ਮੁੱਢਲੀ",
+     "ਤੀਜੇ ਦਰਜੇ ਦੀ",
+     "ਦੂਜੇ ਦਰਜੇ ਦੀ",
+     "ਚੌਥੇ ਦਰਜੇ ਦੀ"
+    ],
+    "explanation": "ਦੂਜੇ ਦਰਜੇ ਦੀਆਂ ਕਿਰਿਆਵਾਂ ਕੱਚੇ ਮਾਲ ਨੂੰ ਕੰਮ ਦੀਆਂ ਚੀਜ਼ਾਂ ਵਿੱਚ ਬਦਲਦੀਆਂ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP041-Q-VP-E4-MATCH-SECONDARY-SECTOR": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. OECD\nB. ASEAN\nC. WTO\nD. OPEC\n1. Jakarta\n2. Paris\n3. Vienna\n4. Geneva",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "OECD — Paris; ASEAN — Jakarta; WTO — Geneva; OPEC — Vienna."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ओईसीडी\nB. आसियान\nC. विश्व व्यापार संगठन\nD. ओपेक\n1. जकार्ता\n2. पेरिस\n3. वियना\n4. जिनेवा",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "ओईसीडी — पेरिस; आसियान — जकार्ता; विश्व व्यापार संगठन — जिनेवा; ओपेक — वियना।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਓ.ਈ.ਸੀ.ਡੀ.\nB. ਆਸੀਆਨ\nC. ਵਿਸ਼ਵ ਵਪਾਰ ਸੰਗਠਨ\nD. ਓਪੇਕ\n1. ਜਕਾਰਤਾ\n2. ਪੈਰਿਸ\n3. ਵੀਆਨਾ\n4. ਜਨੇਵਾ",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-1, C-4, D-3",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "ਓ.ਈ.ਸੀ.ਡੀ. — ਪੈਰਿਸ; ਆਸੀਆਨ — ਜਕਾਰਤਾ; ਵਿਸ਼ਵ ਵਪਾਰ ਸੰਗਠਨ — ਜਨੇਵਾ; ਓਪੇਕ — ਵੀਆਨਾ।"
+   }
+  }
+ },
+ "WGE-001-CP041-Q-VP-E4-DIRECT-TERTIARY-SECTOR": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Trade, transport and banking belong to which group of activities?",
+    "options": [
+     "Primary",
+     "Secondary",
+     "Quinary",
+     "Tertiary"
+    ],
+    "explanation": "They provide services and do not make goods."
+   },
+   "hi": {
+    "stem": "व्यापार, परिवहन और बैंकिंग किस वर्ग की क्रियाएँ हैं?",
+    "options": [
+     "प्राथमिक",
+     "द्वितीयक",
+     "पंचम",
+     "तृतीयक"
+    ],
+    "explanation": "ये सेवाएँ देती हैं, वस्तुएँ नहीं बनातीं।"
+   },
+   "pa": {
+    "stem": "ਵਪਾਰ, ਆਵਾਜਾਈ ਅਤੇ ਬੈਂਕਿੰਗ ਕਿਹੜੇ ਵਰਗ ਦੀਆਂ ਕਿਰਿਆਵਾਂ ਹਨ?",
+    "options": [
+     "ਮੁੱਢਲੀਆਂ",
+     "ਦੂਜੇ ਦਰਜੇ ਦੀਆਂ",
+     "ਪੰਜਵੇਂ ਦਰਜੇ ਦੀਆਂ",
+     "ਤੀਜੇ ਦਰਜੇ ਦੀਆਂ"
+    ],
+    "explanation": "ਇਹ ਸੇਵਾਵਾਂ ਦਿੰਦੀਆਂ ਹਨ, ਚੀਜ਼ਾਂ ਨਹੀਂ ਬਣਾਉਂਦੀਆਂ।"
+   }
+  }
+ },
+ "WGE-001-CP041-Q-VP-E4-MATCH-TERTIARY-SECTOR": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Gold-collar\nB. White-collar\nC. Blue-collar\nD. Red-collar\n1. Top decision making\n2. Farming and mining\n3. Office work\n4. Factory work",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "Gold-collar — Top decision making; White-collar — Office work; Blue-collar — Factory work; Red-collar — Farming and mining."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. गोल्ड कॉलर\nB. सफ़ेद कॉलर\nC. नीला कॉलर\nD. लाल कॉलर\n1. शीर्ष निर्णय लेना\n2. खेती और खनन\n3. दफ़्तर का काम\n4. कारख़ाने का काम",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "गोल्ड कॉलर — शीर्ष निर्णय लेना; सफ़ेद कॉलर — दफ़्तर का काम; नीला कॉलर — कारख़ाने का काम; लाल कॉलर — खेती और खनन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਗੋਲਡ ਕਾਲਰ\nB. ਚਿੱਟਾ ਕਾਲਰ\nC. ਨੀਲਾ ਕਾਲਰ\nD. ਲਾਲ ਕਾਲਰ\n1. ਸਿਖਰਲੇ ਫ਼ੈਸਲੇ ਲੈਣਾ\n2. ਖੇਤੀ ਅਤੇ ਖਣਨ\n3. ਦਫ਼ਤਰ ਦਾ ਕੰਮ\n4. ਕਾਰਖ਼ਾਨੇ ਦਾ ਕੰਮ",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "ਗੋਲਡ ਕਾਲਰ — ਸਿਖਰਲੇ ਫ਼ੈਸਲੇ ਲੈਣਾ; ਚਿੱਟਾ ਕਾਲਰ — ਦਫ਼ਤਰ ਦਾ ਕੰਮ; ਨੀਲਾ ਕਾਲਰ — ਕਾਰਖ਼ਾਨੇ ਦਾ ਕੰਮ; ਲਾਲ ਕਾਲਰ — ਖੇਤੀ ਅਤੇ ਖਣਨ।"
+   }
+  }
+ },
+ "WGE-001-CP041-Q-VP-E4-DIRECT-QUATERNARY-SECTOR": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Research, software development and data analysis belong to which group of activities?",
+    "options": [
+     "Primary",
+     "Quaternary",
+     "Secondary",
+     "Quinary"
+    ],
+    "explanation": "These jobs depend on knowledge and information."
+   },
+   "hi": {
+    "stem": "शोध, सॉफ़्टवेयर विकास और आँकड़ों का विश्लेषण किस वर्ग की क्रियाएँ हैं?",
+    "options": [
+     "प्राथमिक",
+     "चतुर्थक",
+     "द्वितीयक",
+     "पंचम"
+    ],
+    "explanation": "ये काम ज्ञान और सूचना पर आधारित हैं।"
+   },
+   "pa": {
+    "stem": "ਖੋਜ, ਸਾਫ਼ਟਵੇਅਰ ਬਣਾਉਣਾ ਅਤੇ ਅੰਕੜਿਆਂ ਦੀ ਪੜਤਾਲ ਕਿਹੜੇ ਵਰਗ ਦੀਆਂ ਕਿਰਿਆਵਾਂ ਹਨ?",
+    "options": [
+     "ਮੁੱਢਲੀਆਂ",
+     "ਚੌਥੇ ਦਰਜੇ ਦੀਆਂ",
+     "ਦੂਜੇ ਦਰਜੇ ਦੀਆਂ",
+     "ਪੰਜਵੇਂ ਦਰਜੇ ਦੀਆਂ"
+    ],
+    "explanation": "ਇਹ ਕੰਮ ਗਿਆਨ ਅਤੇ ਜਾਣਕਾਰੀ ਉੱਤੇ ਆਧਾਰਿਤ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP041-Q-VP-E4-MATCH-QUATERNARY-SECTOR": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Organisation and headquarters)",
+    "options": [
+     "World Bank — Paris",
+     "WTO — Geneva",
+     "European Union — Jakarta",
+     "ASEAN — Brussels"
+    ],
+    "explanation": "The correct pairs are: WTO — Geneva; World Bank — Washington, D.C.; European Union — Brussels; ASEAN — Jakarta."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (संगठन और मुख्यालय)",
+    "options": [
+     "विश्व बैंक — पेरिस",
+     "विश्व व्यापार संगठन — जिनेवा",
+     "यूरोपीय संघ — जकार्ता",
+     "आसियान — ब्रुसेल्स"
+    ],
+    "explanation": "सही युग्म: विश्व व्यापार संगठन — जिनेवा; विश्व बैंक — वाशिंगटन डी.सी.; यूरोपीय संघ — ब्रुसेल्स; आसियान — जकार्ता।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਸੰਗਠਨ ਅਤੇ ਮੁੱਖ ਦਫ਼ਤਰ)",
+    "options": [
+     "ਵਿਸ਼ਵ ਬੈਂਕ — ਪੈਰਿਸ",
+     "ਵਿਸ਼ਵ ਵਪਾਰ ਸੰਗਠਨ — ਜਨੇਵਾ",
+     "ਯੂਰਪੀ ਸੰਘ — ਜਕਾਰਤਾ",
+     "ਆਸੀਆਨ — ਬ੍ਰਸੇਲਜ਼"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਵਿਸ਼ਵ ਵਪਾਰ ਸੰਗਠਨ — ਜਨੇਵਾ; ਵਿਸ਼ਵ ਬੈਂਕ — ਵਾਸ਼ਿੰਗਟਨ ਡੀ.ਸੀ.; ਯੂਰਪੀ ਸੰਘ — ਬ੍ਰਸੇਲਜ਼; ਆਸੀਆਨ — ਜਕਾਰਤਾ।"
+   }
+  }
+ },
+ "WGE-001-CP041-Q-VP-E4-DIRECT-GLOBAL-VALUE-CHAIN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "The trade agreement USMCA, which replaced NAFTA in 2020, joins the USA, Canada and:",
+    "options": [
+     "Brazil",
+     "Mexico",
+     "Cuba",
+     "Panama"
+    ],
+    "explanation": "It allows most goods to be traded freely among the three countries."
+   },
+   "hi": {
+    "stem": "2020 में नाफ़्टा के स्थान पर आया व्यापार समझौता यूएसएमसीए अमेरिका, कनाडा और किस देश के बीच है?",
+    "options": [
+     "ब्राज़ील",
+     "मेक्सिको",
+     "क्यूबा",
+     "पनामा"
+    ],
+    "explanation": "इससे तीनों देशों में अधिकांश वस्तुओं का मुक्त व्यापार होता है।"
+   },
+   "pa": {
+    "stem": "2020 ਵਿੱਚ ਨਾਫ਼ਟਾ ਦੀ ਥਾਂ ਆਇਆ ਵਪਾਰ ਸਮਝੌਤਾ ਯੂ.ਐੱਸ.ਐੱਮ.ਸੀ.ਏ. ਅਮਰੀਕਾ, ਕੈਨੇਡਾ ਅਤੇ ਹੋਰ ਕਿਹੜੇ ਦੇਸ਼ ਵਿਚਕਾਰ ਹੈ?",
+    "options": [
+     "ਬ੍ਰਾਜ਼ੀਲ",
+     "ਮੈਕਸੀਕੋ",
+     "ਕਿਊਬਾ",
+     "ਪਨਾਮਾ"
+    ],
+    "explanation": "ਇਸ ਨਾਲ ਤਿੰਨਾਂ ਦੇਸ਼ਾਂ ਵਿੱਚ ਬਹੁਤੀਆਂ ਚੀਜ਼ਾਂ ਦਾ ਖੁੱਲ੍ਹਾ ਵਪਾਰ ਹੁੰਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP041-Q-VP-E4-MATCH-GLOBAL-VALUE-CHAIN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Name of workers and their work)",
+    "options": [
+     "Gold-collar — Farming and mining",
+     "Blue-collar — Factory work",
+     "White-collar — Top decision making",
+     "Red-collar — Office work"
+    ],
+    "explanation": "The correct pairs are: Blue-collar — Factory work; Gold-collar — Top decision making; White-collar — Office work; Red-collar — Farming and mining."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (कर्मियों का नाम और उनका काम)",
+    "options": [
+     "गोल्ड कॉलर — खेती और खनन",
+     "नीला कॉलर — कारख़ाने का काम",
+     "सफ़ेद कॉलर — शीर्ष निर्णय लेना",
+     "लाल कॉलर — दफ़्तर का काम"
+    ],
+    "explanation": "सही युग्म: नीला कॉलर — कारख़ाने का काम; गोल्ड कॉलर — शीर्ष निर्णय लेना; सफ़ेद कॉलर — दफ़्तर का काम; लाल कॉलर — खेती और खनन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਕਾਮਿਆਂ ਦਾ ਨਾਂ ਅਤੇ ਉਹਨਾਂ ਦਾ ਕੰਮ)",
+    "options": [
+     "ਗੋਲਡ ਕਾਲਰ — ਖੇਤੀ ਅਤੇ ਖਣਨ",
+     "ਨੀਲਾ ਕਾਲਰ — ਕਾਰਖ਼ਾਨੇ ਦਾ ਕੰਮ",
+     "ਚਿੱਟਾ ਕਾਲਰ — ਸਿਖਰਲੇ ਫ਼ੈਸਲੇ ਲੈਣਾ",
+     "ਲਾਲ ਕਾਲਰ — ਦਫ਼ਤਰ ਦਾ ਕੰਮ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਨੀਲਾ ਕਾਲਰ — ਕਾਰਖ਼ਾਨੇ ਦਾ ਕੰਮ; ਗੋਲਡ ਕਾਲਰ — ਸਿਖਰਲੇ ਫ਼ੈਸਲੇ ਲੈਣਾ; ਚਿੱਟਾ ਕਾਲਰ — ਦਫ਼ਤਰ ਦਾ ਕੰਮ; ਲਾਲ ਕਾਲਰ — ਖੇਤੀ ਅਤੇ ਖਣਨ।"
+   }
+  }
+ },
+ "WGE-001-CP041-Q-VP-E4-DIRECT-SERVICE-CATCHMENT": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Travelling to another country for medical treatment is called:",
+    "options": [
+     "Emigration",
+     "Eco-tourism",
+     "Medical tourism",
+     "Outsourcing"
+    ],
+    "explanation": "India, Thailand and Türkiye receive many such patients because treatment costs less there."
+   },
+   "hi": {
+    "stem": "इलाज के लिए दूसरे देश की यात्रा करना क्या कहलाता है?",
+    "options": [
+     "उत्प्रवास",
+     "पारिस्थितिक पर्यटन",
+     "चिकित्सा पर्यटन",
+     "आउटसोर्सिंग"
+    ],
+    "explanation": "भारत, थाईलैंड और तुर्किये में ऐसे बहुत रोगी आते हैं, क्योंकि वहाँ इलाज सस्ता है।"
+   },
+   "pa": {
+    "stem": "ਇਲਾਜ ਲਈ ਦੂਜੇ ਦੇਸ਼ ਦੀ ਯਾਤਰਾ ਕਰਨਾ ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
+    "options": [
+     "ਪਰਵਾਸ",
+     "ਕੁਦਰਤ ਪੱਖੀ ਸੈਰ-ਸਪਾਟਾ",
+     "ਇਲਾਜ ਸੈਰ-ਸਪਾਟਾ",
+     "ਆਊਟਸੋਰਸਿੰਗ"
+    ],
+    "explanation": "ਭਾਰਤ, ਥਾਈਲੈਂਡ ਅਤੇ ਤੁਰਕੀ ਵਿੱਚ ਅਜਿਹੇ ਬਹੁਤ ਮਰੀਜ਼ ਆਉਂਦੇ ਹਨ, ਕਿਉਂਕਿ ਉੱਥੇ ਇਲਾਜ ਸਸਤਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP041-Q-VP-E4-MATCH-SERVICE-CATCHMENT": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. European Union\nB. SAARC\nC. OPEC\nD. OECD\n1. Vienna\n2. Kathmandu\n3. Brussels\n4. Paris",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "European Union — Brussels; SAARC — Kathmandu; OPEC — Vienna; OECD — Paris."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. यूरोपीय संघ\nB. सार्क\nC. ओपेक\nD. ओईसीडी\n1. वियना\n2. काठमांडू\n3. ब्रुसेल्स\n4. पेरिस",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "यूरोपीय संघ — ब्रुसेल्स; सार्क — काठमांडू; ओपेक — वियना; ओईसीडी — पेरिस।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਯੂਰਪੀ ਸੰਘ\nB. ਸਾਰਕ\nC. ਓਪੇਕ\nD. ਓ.ਈ.ਸੀ.ਡੀ.\n1. ਵੀਆਨਾ\n2. ਕਾਠਮੰਡੂ\n3. ਬ੍ਰਸੇਲਜ਼\n4. ਪੈਰਿਸ",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "ਯੂਰਪੀ ਸੰਘ — ਬ੍ਰਸੇਲਜ਼; ਸਾਰਕ — ਕਾਠਮੰਡੂ; ਓਪੇਕ — ਵੀਆਨਾ; ਓ.ਈ.ਸੀ.ਡੀ. — ਪੈਰਿਸ।"
+   }
+  }
+ },
+ "WGE-001-CP042-Q-VP-E4-DIRECT-EVAPORATION": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "What are clouds made of?",
+    "options": [
+     "Smoke and ash",
+     "Tiny water drops and ice crystals",
+     "Pure oxygen",
+     "Salt and sand"
+    ],
+    "explanation": "They are so small and light that rising air keeps them up."
+   },
+   "hi": {
+    "stem": "बादल किससे बने होते हैं?",
+    "options": [
+     "धुआँ और राख",
+     "जल की नन्ही बूँदें और हिम कण",
+     "शुद्ध ऑक्सीजन",
+     "नमक और रेत"
+    ],
+    "explanation": "ये इतने छोटे और हल्के होते हैं कि ऊपर उठती वायु इन्हें थामे रखती है।"
+   },
+   "pa": {
+    "stem": "ਬੱਦਲ ਕਿਸ ਦੇ ਬਣੇ ਹੁੰਦੇ ਹਨ?",
+    "options": [
+     "ਧੂੰਆਂ ਅਤੇ ਸੁਆਹ",
+     "ਪਾਣੀ ਦੀਆਂ ਨਿੱਕੀਆਂ ਬੂੰਦਾਂ ਅਤੇ ਬਰਫ਼ ਦੇ ਕਣ",
+     "ਸ਼ੁੱਧ ਆਕਸੀਜਨ",
+     "ਲੂਣ ਅਤੇ ਰੇਤ"
+    ],
+    "explanation": "ਇਹ ਇੰਨੇ ਛੋਟੇ ਅਤੇ ਹਲਕੇ ਹੁੰਦੇ ਹਨ ਕਿ ਉੱਪਰ ਉੱਠਦੀ ਹਵਾ ਇਹਨਾਂ ਨੂੰ ਟਿਕਾਈ ਰੱਖਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP042-Q-VP-E4-MATCH-EVAPORATION": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Evaporation\nB. Infiltration\nC. Condensation\nD. Precipitation\n1. Water soaks into the soil\n2. Water changes into vapour\n3. Rain or snow falls\n4. Vapour changes into water",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "Evaporation — Water changes into vapour; Infiltration — Water soaks into the soil; Condensation — Vapour changes into water; Precipitation — Rain or snow falls."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. वाष्पीकरण\nB. अंतःस्यंदन\nC. संघनन\nD. वर्षण\n1. जल का मिट्टी में सोखा जाना\n2. जल का वाष्प बनना\n3. वर्षा या हिम का गिरना\n4. वाष्प का जल बनना",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "वाष्पीकरण — जल का वाष्प बनना; अंतःस्यंदन — जल का मिट्टी में सोखा जाना; संघनन — वाष्प का जल बनना; वर्षण — वर्षा या हिम का गिरना।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਵਾਸ਼ਪੀਕਰਨ\nB. ਜ਼ਮੀਨ ਵਿੱਚ ਰਿਸਣਾ\nC. ਸੰਘਣਾਪਣ\nD. ਵਰਖਾ (ਬਰਸਣਾ)\n1. ਪਾਣੀ ਦਾ ਮਿੱਟੀ ਵਿੱਚ ਸੋਖਿਆ ਜਾਣਾ\n2. ਪਾਣੀ ਦਾ ਭਾਫ਼ ਬਣਨਾ\n3. ਮੀਂਹ ਜਾਂ ਬਰਫ਼ ਦਾ ਡਿੱਗਣਾ\n4. ਭਾਫ਼ ਦਾ ਪਾਣੀ ਬਣਨਾ",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "ਵਾਸ਼ਪੀਕਰਨ — ਪਾਣੀ ਦਾ ਭਾਫ਼ ਬਣਨਾ; ਜ਼ਮੀਨ ਵਿੱਚ ਰਿਸਣਾ — ਪਾਣੀ ਦਾ ਮਿੱਟੀ ਵਿੱਚ ਸੋਖਿਆ ਜਾਣਾ; ਸੰਘਣਾਪਣ — ਭਾਫ਼ ਦਾ ਪਾਣੀ ਬਣਨਾ; ਵਰਖਾ (ਬਰਸਣਾ) — ਮੀਂਹ ਜਾਂ ਬਰਫ਼ ਦਾ ਡਿੱਗਣਾ।"
+   }
+  }
+ },
+ "WGE-001-CP042-Q-VP-E4-DIRECT-CONDENSATION": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Clouds, dew and fog are all formed by which process?",
+    "options": [
+     "Condensation",
+     "Evaporation",
+     "Transpiration",
+     "Erosion"
+    ],
+    "explanation": "Water vapour cools and changes into tiny drops of water."
+   },
+   "hi": {
+    "stem": "बादल, ओस और कोहरा, सभी किस प्रक्रिया से बनते हैं?",
+    "options": [
+     "संघनन",
+     "वाष्पीकरण",
+     "पौधों से जल निकलना",
+     "अपरदन"
+    ],
+    "explanation": "जलवाष्प ठंडी होकर जल की नन्ही बूँदों में बदल जाती है।"
+   },
+   "pa": {
+    "stem": "ਬੱਦਲ, ਤ੍ਰੇਲ ਅਤੇ ਧੁੰਦ, ਸਾਰੇ ਕਿਹੜੀ ਕਿਰਿਆ ਨਾਲ ਬਣਦੇ ਹਨ?",
+    "options": [
+     "ਸੰਘਣਾਪਣ",
+     "ਵਾਸ਼ਪੀਕਰਨ",
+     "ਬੂਟਿਆਂ ਤੋਂ ਪਾਣੀ ਨਿਕਲਣਾ",
+     "ਖੁਰਨਾ"
+    ],
+    "explanation": "ਭਾਫ਼ ਠੰਢੀ ਹੋ ਕੇ ਪਾਣੀ ਦੀਆਂ ਨਿੱਕੀਆਂ ਬੂੰਦਾਂ ਵਿੱਚ ਬਦਲ ਜਾਂਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP042-Q-VP-E4-MATCH-CONDENSATION": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Water table\nB. Spring\nC. Aquifer\nD. Geyser\n1. Rock layer that holds water\n2. Hot water thrown up at times\n3. Upper level of underground water\n4. Water comes out on its own",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "Water table — Upper level of underground water; Spring — Water comes out on its own; Aquifer — Rock layer that holds water; Geyser — Hot water thrown up at times."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. भौम जलस्तर\nB. सोता\nC. जलभृत\nD. गीज़र\n1. जल रखने वाली चट्टानी परत\n2. समय-समय पर उछलता गर्म जल\n3. भूमिगत जल की ऊपरी सतह\n4. जल का अपने आप निकलना",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "भौम जलस्तर — भूमिगत जल की ऊपरी सतह; सोता — जल का अपने आप निकलना; जलभृत — जल रखने वाली चट्टानी परत; गीज़र — समय-समय पर उछलता गर्म जल।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਪਾਣੀ ਦਾ ਪੱਧਰ\nB. ਚਸ਼ਮਾ\nC. ਜਲ-ਪਰਤ (ਐਕੁਇਫ਼ਰ)\nD. ਗੀਜ਼ਰ\n1. ਪਾਣੀ ਸਾਂਭਣ ਵਾਲੀ ਚੱਟਾਨੀ ਪਰਤ\n2. ਸਮੇਂ-ਸਮੇਂ ਉੱਪਰ ਉੱਛਲਦਾ ਗਰਮ ਪਾਣੀ\n3. ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦੀ ਉੱਪਰਲੀ ਸਤਹ\n4. ਪਾਣੀ ਦਾ ਆਪਣੇ ਆਪ ਨਿਕਲਣਾ",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "ਪਾਣੀ ਦਾ ਪੱਧਰ — ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦੀ ਉੱਪਰਲੀ ਸਤਹ; ਚਸ਼ਮਾ — ਪਾਣੀ ਦਾ ਆਪਣੇ ਆਪ ਨਿਕਲਣਾ; ਜਲ-ਪਰਤ (ਐਕੁਇਫ਼ਰ) — ਪਾਣੀ ਸਾਂਭਣ ਵਾਲੀ ਚੱਟਾਨੀ ਪਰਤ; ਗੀਜ਼ਰ — ਸਮੇਂ-ਸਮੇਂ ਉੱਪਰ ਉੱਛਲਦਾ ਗਰਮ ਪਾਣੀ।"
+   }
+  }
+ },
+ "WGE-001-CP042-Q-VP-E4-DIRECT-TRANSPIRATION": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Plants give out water vapour mainly through which part?",
+    "options": [
+     "Roots",
+     "Seeds",
+     "Flowers",
+     "Leaves"
+    ],
+    "explanation": "This process is called transpiration. The tiny holes in leaves are called stomata."
+   },
+   "hi": {
+    "stem": "पौधे जलवाष्प मुख्यतः किस भाग से छोड़ते हैं?",
+    "options": [
+     "जड़ें",
+     "बीज",
+     "फूल",
+     "पत्तियाँ"
+    ],
+    "explanation": "पत्तियों के नन्हे छिद्रों को रंध्र कहते हैं।"
+   },
+   "pa": {
+    "stem": "ਬੂਟੇ ਭਾਫ਼ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਹੜੇ ਹਿੱਸੇ ਰਾਹੀਂ ਛੱਡਦੇ ਹਨ?",
+    "options": [
+     "ਜੜ੍ਹਾਂ",
+     "ਬੀਜ",
+     "ਫੁੱਲ",
+     "ਪੱਤੇ"
+    ],
+    "explanation": "ਪੱਤਿਆਂ ਦੇ ਨਿੱਕੇ ਸੁਰਾਖ਼ਾਂ ਨੂੰ ਸਟੋਮੈਟਾ ਕਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP042-Q-VP-E4-MATCH-TRANSPIRATION": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Water cycle term and meaning)",
+    "options": [
+     "Precipitation — Water changes into vapour",
+     "Evaporation — Water flows over the land",
+     "Runoff — Water soaks into the soil",
+     "Condensation — Vapour changes into water"
+    ],
+    "explanation": "The correct pairs are: Condensation — Vapour changes into water; Precipitation — Rain or snow falls; Evaporation — Water changes into vapour; Runoff — Water flows over the land."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (जल चक्र का शब्द और अर्थ)",
+    "options": [
+     "वर्षण — जल का वाष्प बनना",
+     "वाष्पीकरण — जल का भूमि पर बहना",
+     "अपवाह — जल का मिट्टी में सोखा जाना",
+     "संघनन — वाष्प का जल बनना"
+    ],
+    "explanation": "सही युग्म: संघनन — वाष्प का जल बनना; वर्षण — वर्षा या हिम का गिरना; वाष्पीकरण — जल का वाष्प बनना; अपवाह — जल का भूमि पर बहना।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਜਲ ਚੱਕਰ ਦਾ ਸ਼ਬਦ ਅਤੇ ਅਰਥ)",
+    "options": [
+     "ਵਰਖਾ (ਬਰਸਣਾ) — ਪਾਣੀ ਦਾ ਭਾਫ਼ ਬਣਨਾ",
+     "ਵਾਸ਼ਪੀਕਰਨ — ਪਾਣੀ ਦਾ ਜ਼ਮੀਨ ਉੱਤੇ ਵਗਣਾ",
+     "ਸਤਹੀ ਵਹਾਅ — ਪਾਣੀ ਦਾ ਮਿੱਟੀ ਵਿੱਚ ਸੋਖਿਆ ਜਾਣਾ",
+     "ਸੰਘਣਾਪਣ — ਭਾਫ਼ ਦਾ ਪਾਣੀ ਬਣਨਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸੰਘਣਾਪਣ — ਭਾਫ਼ ਦਾ ਪਾਣੀ ਬਣਨਾ; ਵਰਖਾ (ਬਰਸਣਾ) — ਮੀਂਹ ਜਾਂ ਬਰਫ਼ ਦਾ ਡਿੱਗਣਾ; ਵਾਸ਼ਪੀਕਰਨ — ਪਾਣੀ ਦਾ ਭਾਫ਼ ਬਣਨਾ; ਸਤਹੀ ਵਹਾਅ — ਪਾਣੀ ਦਾ ਜ਼ਮੀਨ ਉੱਤੇ ਵਗਣਾ।"
+   }
+  }
+ },
+ "WGE-001-CP042-Q-VP-E4-DIRECT-INFILTRATION": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The soaking of rainwater into the soil is called:",
+    "options": [
+     "Infiltration",
+     "Evaporation",
+     "Runoff",
+     "Condensation"
+    ],
+    "explanation": "Trees, grass and loose soil increase it."
+   },
+   "hi": {
+    "stem": "वर्षा जल का मिट्टी में सोखा जाना क्या कहलाता है?",
+    "options": [
+     "अंतःस्यंदन",
+     "वाष्पीकरण",
+     "अपवाह",
+     "संघनन"
+    ],
+    "explanation": "वृक्ष, घास और ढीली मिट्टी इसे बढ़ाते हैं।"
+   },
+   "pa": {
+    "stem": "ਮੀਂਹ ਦੇ ਪਾਣੀ ਦਾ ਮਿੱਟੀ ਵਿੱਚ ਸੋਖਿਆ ਜਾਣਾ ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
+    "options": [
+     "ਜ਼ਮੀਨ ਵਿੱਚ ਰਿਸਣਾ",
+     "ਵਾਸ਼ਪੀਕਰਨ",
+     "ਸਤਹੀ ਵਹਾਅ",
+     "ਸੰਘਣਾਪਣ"
+    ],
+    "explanation": "ਰੁੱਖ, ਘਾਹ ਅਤੇ ਪੋਲੀ ਮਿੱਟੀ ਇਸ ਨੂੰ ਵਧਾਉਂਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP042-Q-VP-E4-MATCH-INFILTRATION": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Runoff\nB. Evaporation\nC. Condensation\nD. Precipitation\n1. Water flows over the land\n2. Rain or snow falls\n3. Water changes into vapour\n4. Vapour changes into water",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "Runoff — Water flows over the land; Evaporation — Water changes into vapour; Condensation — Vapour changes into water; Precipitation — Rain or snow falls."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. अपवाह\nB. वाष्पीकरण\nC. संघनन\nD. वर्षण\n1. जल का भूमि पर बहना\n2. वर्षा या हिम का गिरना\n3. जल का वाष्प बनना\n4. वाष्प का जल बनना",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "अपवाह — जल का भूमि पर बहना; वाष्पीकरण — जल का वाष्प बनना; संघनन — वाष्प का जल बनना; वर्षण — वर्षा या हिम का गिरना।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਤਹੀ ਵਹਾਅ\nB. ਵਾਸ਼ਪੀਕਰਨ\nC. ਸੰਘਣਾਪਣ\nD. ਵਰਖਾ (ਬਰਸਣਾ)\n1. ਪਾਣੀ ਦਾ ਜ਼ਮੀਨ ਉੱਤੇ ਵਗਣਾ\n2. ਮੀਂਹ ਜਾਂ ਬਰਫ਼ ਦਾ ਡਿੱਗਣਾ\n3. ਪਾਣੀ ਦਾ ਭਾਫ਼ ਬਣਨਾ\n4. ਭਾਫ਼ ਦਾ ਪਾਣੀ ਬਣਨਾ",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "ਸਤਹੀ ਵਹਾਅ — ਪਾਣੀ ਦਾ ਜ਼ਮੀਨ ਉੱਤੇ ਵਗਣਾ; ਵਾਸ਼ਪੀਕਰਨ — ਪਾਣੀ ਦਾ ਭਾਫ਼ ਬਣਨਾ; ਸੰਘਣਾਪਣ — ਭਾਫ਼ ਦਾ ਪਾਣੀ ਬਣਨਾ; ਵਰਖਾ (ਬਰਸਣਾ) — ਮੀਂਹ ਜਾਂ ਬਰਫ਼ ਦਾ ਡਿੱਗਣਾ।"
+   }
+  }
+ },
+ "WGE-001-CP042-Q-VP-E4-DIRECT-SURFACE-RUNOFF": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Rainwater that flows over the land into streams and rivers is called:",
+    "options": [
+     "Groundwater",
+     "Surface runoff",
+     "Water vapour",
+     "Dew"
+    ],
+    "explanation": "It is higher where the ground is hard, steep or covered with concrete."
+   },
+   "hi": {
+    "stem": "भूमि के ऊपर बहकर नालों और नदियों में जाने वाला वर्षा जल क्या कहलाता है?",
+    "options": [
+     "भूमिगत जल",
+     "सतही अपवाह",
+     "जलवाष्प",
+     "ओस"
+    ],
+    "explanation": "कठोर, ढालू या कंक्रीट से ढकी भूमि पर यह अधिक होता है।"
+   },
+   "pa": {
+    "stem": "ਜ਼ਮੀਨ ਦੇ ਉੱਪਰੋਂ ਵਗ ਕੇ ਨਾਲਿਆਂ ਅਤੇ ਦਰਿਆਵਾਂ ਵਿੱਚ ਜਾਣ ਵਾਲਾ ਮੀਂਹ ਦਾ ਪਾਣੀ ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?",
+    "options": [
+     "ਧਰਤੀ ਹੇਠਲਾ ਪਾਣੀ",
+     "ਸਤਹੀ ਵਹਾਅ",
+     "ਭਾਫ਼",
+     "ਤ੍ਰੇਲ"
+    ],
+    "explanation": "ਸਖ਼ਤ, ਢਲਾਣ ਵਾਲੀ ਜਾਂ ਕੰਕਰੀਟ ਨਾਲ ਢਕੀ ਜ਼ਮੀਨ ਉੱਤੇ ਇਹ ਵੱਧ ਹੁੰਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP042-Q-VP-E4-MATCH-SURFACE-RUNOFF": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Underground water term and meaning)",
+    "options": [
+     "Geyser — Upper level of underground water",
+     "Spring — Hot water thrown up at times",
+     "Aquifer — Rock layer that holds water",
+     "Water table — Water comes out on its own"
+    ],
+    "explanation": "The correct pairs are: Aquifer — Rock layer that holds water; Geyser — Hot water thrown up at times; Spring — Water comes out on its own; Water table — Upper level of underground water."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (भूमिगत जल का शब्द और अर्थ)",
+    "options": [
+     "गीज़र — भूमिगत जल की ऊपरी सतह",
+     "सोता — समय-समय पर उछलता गर्म जल",
+     "जलभृत — जल रखने वाली चट्टानी परत",
+     "भौम जलस्तर — जल का अपने आप निकलना"
+    ],
+    "explanation": "सही युग्म: जलभृत — जल रखने वाली चट्टानी परत; गीज़र — समय-समय पर उछलता गर्म जल; सोता — जल का अपने आप निकलना; भौम जलस्तर — भूमिगत जल की ऊपरी सतह।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦਾ ਸ਼ਬਦ ਅਤੇ ਅਰਥ)",
+    "options": [
+     "ਗੀਜ਼ਰ — ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦੀ ਉੱਪਰਲੀ ਸਤਹ",
+     "ਚਸ਼ਮਾ — ਸਮੇਂ-ਸਮੇਂ ਉੱਪਰ ਉੱਛਲਦਾ ਗਰਮ ਪਾਣੀ",
+     "ਜਲ-ਪਰਤ (ਐਕੁਇਫ਼ਰ) — ਪਾਣੀ ਸਾਂਭਣ ਵਾਲੀ ਚੱਟਾਨੀ ਪਰਤ",
+     "ਪਾਣੀ ਦਾ ਪੱਧਰ — ਪਾਣੀ ਦਾ ਆਪਣੇ ਆਪ ਨਿਕਲਣਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਜਲ-ਪਰਤ (ਐਕੁਇਫ਼ਰ) — ਪਾਣੀ ਸਾਂਭਣ ਵਾਲੀ ਚੱਟਾਨੀ ਪਰਤ; ਗੀਜ਼ਰ — ਸਮੇਂ-ਸਮੇਂ ਉੱਪਰ ਉੱਛਲਦਾ ਗਰਮ ਪਾਣੀ; ਚਸ਼ਮਾ — ਪਾਣੀ ਦਾ ਆਪਣੇ ਆਪ ਨਿਕਲਣਾ; ਪਾਣੀ ਦਾ ਪੱਧਰ — ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦੀ ਉੱਪਰਲੀ ਸਤਹ।"
+   }
+  }
+ },
+ "WGE-001-CP042-Q-VP-E4-DIRECT-GROUNDWATER-RECHARGE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "A place where underground water comes out naturally at the surface is called a:",
+    "options": [
+     "Dam",
+     "Tank",
+     "Spring",
+     "Canal"
+    ],
+    "explanation": "Many rivers begin from such places."
+   },
+   "hi": {
+    "stem": "जहाँ भूमिगत जल अपने आप सतह पर निकल आता है, उस स्थान को क्या कहते हैं?",
+    "options": [
+     "बाँध",
+     "तालाब",
+     "झरना-स्रोत (सोता)",
+     "नहर"
+    ],
+    "explanation": "अनेक नदियाँ ऐसे स्थानों से शुरू होती हैं।"
+   },
+   "pa": {
+    "stem": "ਜਿੱਥੇ ਧਰਤੀ ਹੇਠਲਾ ਪਾਣੀ ਆਪਣੇ ਆਪ ਸਤਹ ਉੱਤੇ ਨਿਕਲ ਆਉਂਦਾ ਹੈ, ਉਸ ਥਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+     "ਡੈਮ",
+     "ਤਲਾਅ",
+     "ਚਸ਼ਮਾ",
+     "ਨਹਿਰ"
+    ],
+    "explanation": "ਬਹੁਤ ਸਾਰੇ ਦਰਿਆ ਅਜਿਹੀਆਂ ਥਾਵਾਂ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP042-Q-VP-E4-MATCH-GROUNDWATER-RECHARGE": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Great Artesian Basin\nB. Nubian Sandstone\nC. Ogallala\nD. Guarani\n1. USA\n2. South America\n3. Australia\n4. North-east Africa",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "Great Artesian Basin — Australia; Nubian Sandstone — North-east Africa; Ogallala — USA; Guarani — South America."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ग्रेट आर्टीज़ियन बेसिन\nB. नूबियन सैंडस्टोन\nC. ओगलाला\nD. गुआरानी\n1. अमेरिका\n2. दक्षिण अमेरिका\n3. ऑस्ट्रेलिया\n4. उत्तर-पूर्वी अफ्रीका",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "ग्रेट आर्टीज़ियन बेसिन — ऑस्ट्रेलिया; नूबियन सैंडस्टोन — उत्तर-पूर्वी अफ्रीका; ओगलाला — अमेरिका; गुआरानी — दक्षिण अमेरिका।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਗ੍ਰੇਟ ਆਰਟੀਜ਼ੀਅਨ ਬੇਸਿਨ\nB. ਨੂਬੀਅਨ ਸੈਂਡਸਟੋਨ\nC. ਓਗਾਲਾਲਾ\nD. ਗੁਆਰਾਨੀ\n1. ਅਮਰੀਕਾ\n2. ਦੱਖਣੀ ਅਮਰੀਕਾ\n3. ਆਸਟਰੇਲੀਆ\n4. ਉੱਤਰ-ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "ਗ੍ਰੇਟ ਆਰਟੀਜ਼ੀਅਨ ਬੇਸਿਨ — ਆਸਟਰੇਲੀਆ; ਨੂਬੀਅਨ ਸੈਂਡਸਟੋਨ — ਉੱਤਰ-ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ; ਓਗਾਲਾਲਾ — ਅਮਰੀਕਾ; ਗੁਆਰਾਨੀ — ਦੱਖਣੀ ਅਮਰੀਕਾ।"
+   }
+  }
  }
 }
