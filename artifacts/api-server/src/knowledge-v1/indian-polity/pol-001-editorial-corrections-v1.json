@@ -1,100 +1,204 @@
 {
   "POL-CP001-V1-001": {
-    "en": {},
+    "en": {
+      "stem": "Which Act set up the Board of Control?",
+      "explanation": "It looked after the Company's political affairs. Trade stayed with the Court of Directors."
+    },
     "hi": {
-      "explanation": "पिट्स इंडिया एक्ट, 1784 ने राजनीतिक मामलों के लिए बोर्ड ऑफ कंट्रोल बनाया। व्यापारिक मामले निदेशक मंडल के पास रहे।"
+      "explanation": "यह कंपनी के राजनीतिक मामले देखता था। व्यापार निदेशक मंडल के पास रहा।",
+      "stem": "'बोर्ड ऑफ़ कंट्रोल' की स्थापना किस अधिनियम से हुई?"
     },
     "pa": {
-      "explanation": "ਪਿਟਸ ਇੰਡੀਆ ਐਕਟ, 1784 ਨੇ ਸਿਆਸੀ ਮਾਮਲਿਆਂ ਲਈ ਬੋਰਡ ਆਫ਼ ਕੰਟਰੋਲ ਬਣਾਇਆ। ਵਪਾਰਕ ਮਾਮਲੇ ਕੋਰਟ ਆਫ਼ ਡਾਇਰੈਕਟਰਜ਼ ਕੋਲ ਰਹੇ।"
+      "explanation": "ਇਹ ਕੰਪਨੀ ਦੇ ਸਿਆਸੀ ਮਾਮਲੇ ਦੇਖਦਾ ਸੀ। ਵਪਾਰ ਕੋਰਟ ਆਫ਼ ਡਾਇਰੈਕਟਰਜ਼ ਕੋਲ ਰਿਹਾ।",
+      "stem": "'ਬੋਰਡ ਆਫ਼ ਕੰਟਰੋਲ' ਕਿਹੜੇ ਐਕਟ ਨਾਲ ਬਣਿਆ?"
     }
   },
   "POL-CP001-V1-002": {
-    "en": {},
+    "en": {
+      "stem": "In which year was the Regulating Act passed?",
+      "options": [
+        "1757",
+        "1773",
+        "1784",
+        "1813"
+      ],
+      "explanation": "It was the first Act of the British Parliament to control the East India Company's rule in India."
+    },
     "hi": {
-      "explanation": "चार्टर एक्ट, 1793 ने कंपनी का चार्टर बीस वर्ष के लिए बढ़ाया और शासन की मौजूदा व्यवस्था लगभग वैसी ही रखी।"
+      "explanation": "भारत में ईस्ट इंडिया कंपनी के शासन पर नियंत्रण के लिए यह ब्रिटिश संसद का पहला अधिनियम था।",
+      "stem": "रेग्युलेटिंग एक्ट किस वर्ष पारित हुआ?",
+      "options": [
+        "1757",
+        "1773",
+        "1784",
+        "1813"
+      ]
     },
     "pa": {
-      "explanation": "ਚਾਰਟਰ ਐਕਟ, 1793 ਨੇ ਕੰਪਨੀ ਦਾ ਚਾਰਟਰ ਵੀਹ ਸਾਲਾਂ ਲਈ ਵਧਾਇਆ ਅਤੇ ਸ਼ਾਸਨ ਦਾ ਮੌਜੂਦਾ ਪ੍ਰਬੰਧ ਲਗਭਗ ਉਵੇਂ ਹੀ ਰੱਖਿਆ।"
+      "explanation": "ਭਾਰਤ ਵਿੱਚ ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਦੇ ਰਾਜ ਉੱਤੇ ਕੰਟਰੋਲ ਲਈ ਇਹ ਬਰਤਾਨਵੀ ਸੰਸਦ ਦਾ ਪਹਿਲਾ ਐਕਟ ਸੀ।",
+      "stem": "ਰੈਗੂਲੇਟਿੰਗ ਐਕਟ ਕਿਹੜੇ ਸਾਲ ਪਾਸ ਹੋਇਆ?",
+      "options": [
+        "1757",
+        "1773",
+        "1784",
+        "1813"
+      ]
     }
   },
   "POL-CP001-V1-003": {
-    "en": {},
+    "en": {
+      "stem": "Which Act ended the Company's trade monopoly in India, except in tea and trade with China?",
+      "explanation": "The remaining monopoly was ended by the Charter Act of 1833."
+    },
     "hi": {
-      "explanation": "चार्टर एक्ट, 1813 ने भारत में कंपनी का व्यापारिक एकाधिकार समाप्त किया, पर चाय और चीन के व्यापार पर एकाधिकार बना रहा।"
+      "explanation": "बचा हुआ एकाधिकार 1833 के चार्टर एक्ट से समाप्त हुआ।",
+      "stem": "किस अधिनियम ने चाय और चीन के व्यापार को छोड़कर भारत में कंपनी का व्यापारिक एकाधिकार समाप्त किया?"
     },
     "pa": {
-      "explanation": "ਚਾਰਟਰ ਐਕਟ, 1813 ਨੇ ਭਾਰਤ ਵਿੱਚ ਕੰਪਨੀ ਦੀ ਵਪਾਰਕ ਇਜਾਰੇਦਾਰੀ ਖਤਮ ਕੀਤੀ, ਪਰ ਚਾਹ ਅਤੇ ਚੀਨ ਦੇ ਵਪਾਰ 'ਤੇ ਇਜਾਰੇਦਾਰੀ ਕਾਇਮ ਰਹੀ।"
+      "explanation": "ਬਾਕੀ ਰਹਿੰਦੀ ਇਜਾਰੇਦਾਰੀ 1833 ਦੇ ਚਾਰਟਰ ਐਕਟ ਨਾਲ ਖ਼ਤਮ ਹੋਈ।",
+      "stem": "ਕਿਹੜੇ ਐਕਟ ਨੇ ਚਾਹ ਅਤੇ ਚੀਨ ਦੇ ਵਪਾਰ ਨੂੰ ਛੱਡ ਕੇ ਭਾਰਤ ਵਿੱਚ ਕੰਪਨੀ ਦੀ ਵਪਾਰਕ ਇਜਾਰੇਦਾਰੀ ਖ਼ਤਮ ਕੀਤੀ?"
     }
   },
   "POL-CP001-V1-004": {
-    "en": {},
+    "en": {
+      "stem": "Which Act made the Governor-General of Bengal the Governor-General of India?",
+      "explanation": "It also ended the Company's trading work and made it only a ruling body."
+    },
     "hi": {
-      "explanation": "चार्टर एक्ट, 1833 ने बंगाल के गवर्नर-जनरल को भारत का गवर्नर-जनरल बनाया और कंपनी की बची हुई व्यापारिक गतिविधियाँ समाप्त कीं।"
+      "explanation": "इसने कंपनी का व्यापार भी बंद किया और उसे केवल शासन करने वाली संस्था बना दिया।",
+      "stem": "किस अधिनियम ने बंगाल के गवर्नर-जनरल को भारत का गवर्नर-जनरल बनाया?"
     },
     "pa": {
-      "explanation": "ਚਾਰਟਰ ਐਕਟ, 1833 ਨੇ ਬੰਗਾਲ ਦੇ ਗਵਰਨਰ-ਜਨਰਲ ਨੂੰ ਭਾਰਤ ਦਾ ਗਵਰਨਰ-ਜਨਰਲ ਬਣਾਇਆ ਅਤੇ ਕੰਪਨੀ ਦਾ ਬਾਕੀ ਬਚਿਆ ਵਪਾਰ ਖਤਮ ਕੀਤਾ।"
+      "explanation": "ਇਸ ਨੇ ਕੰਪਨੀ ਦਾ ਵਪਾਰ ਵੀ ਬੰਦ ਕੀਤਾ ਅਤੇ ਉਸ ਨੂੰ ਸਿਰਫ਼ ਰਾਜ ਚਲਾਉਣ ਵਾਲੀ ਸੰਸਥਾ ਬਣਾ ਦਿੱਤਾ।",
+      "stem": "ਕਿਹੜੇ ਐਕਟ ਨੇ ਬੰਗਾਲ ਦੇ ਗਵਰਨਰ-ਜਨਰਲ ਨੂੰ ਭਾਰਤ ਦਾ ਗਵਰਨਰ-ਜਨਰਲ ਬਣਾਇਆ?"
     }
   },
   "POL-CP001-V1-005": {
     "en": {
-      "explanation": "The Charter Act, 1793 renewed the Company's charter for twenty years."
+      "explanation": "The Regulating Act, 1773 created this post. The Governor of Bengal became the Governor-General.",
+      "stem": "Who was the first Governor-General of Bengal?",
+      "options": [
+        "Warren Hastings",
+        "Robert Clive",
+        "Lord Cornwallis",
+        "Lord Wellesley"
+      ]
     },
     "hi": {
-      "explanation": "चार्टर एक्ट, 1793 ने कंपनी का चार्टर बीस वर्ष के लिए आगे बढ़ाया।"
+      "explanation": "यह पद रेग्युलेटिंग एक्ट, 1773 से बना। बंगाल के गवर्नर को गवर्नर-जनरल बनाया गया।",
+      "stem": "बंगाल के पहले गवर्नर-जनरल कौन थे?",
+      "options": [
+        "वॉरेन हेस्टिंग्स",
+        "रॉबर्ट क्लाइव",
+        "लॉर्ड कॉर्नवालिस",
+        "लॉर्ड वेलेज़ली"
+      ]
     },
     "pa": {
-      "explanation": "ਚਾਰਟਰ ਐਕਟ, 1793 ਨੇ ਕੰਪਨੀ ਦਾ ਚਾਰਟਰ ਵੀਹ ਸਾਲਾਂ ਲਈ ਅੱਗੇ ਵਧਾਇਆ।"
+      "explanation": "ਇਹ ਅਹੁਦਾ ਰੈਗੂਲੇਟਿੰਗ ਐਕਟ, 1773 ਨਾਲ ਬਣਿਆ। ਬੰਗਾਲ ਦੇ ਗਵਰਨਰ ਨੂੰ ਗਵਰਨਰ-ਜਨਰਲ ਬਣਾਇਆ ਗਿਆ।",
+      "stem": "ਬੰਗਾਲ ਦਾ ਪਹਿਲਾ ਗਵਰਨਰ-ਜਨਰਲ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਵਾਰਨ ਹੇਸਟਿੰਗਜ਼",
+        "ਰੌਬਰਟ ਕਲਾਈਵ",
+        "ਲਾਰਡ ਕਾਰਨਵਾਲਿਸ",
+        "ਲਾਰਡ ਵੈਲਜ਼ਲੀ"
+      ]
     }
   },
   "POL-CP001-V1-006": {
     "en": {
-      "explanation": "The Charter Act, 1813 ended the Company's trade monopoly in India, except for tea and trade with China."
+      "explanation": "The Regulating Act, 1773 provided for this court. H. J. Kania was the first Chief Justice of India.",
+      "stem": "Who was the first Chief Justice of the Supreme Court set up at Calcutta in 1774?",
+      "options": [
+        "William Jones",
+        "Elijah Impey",
+        "Philip Francis",
+        "H. J. Kania"
+      ]
     },
     "hi": {
-      "explanation": "चार्टर एक्ट, 1813 ने भारत में कंपनी का व्यापारिक एकाधिकार समाप्त किया, केवल चाय और चीन का व्यापार उसके पास रहा।"
+      "explanation": "इस न्यायालय का प्रावधान रेग्युलेटिंग एक्ट, 1773 में था। एच. जे. कानिया भारत के पहले मुख्य न्यायाधीश थे।",
+      "stem": "1774 में कलकत्ता में बने सर्वोच्च न्यायालय के पहले मुख्य न्यायाधीश कौन थे?",
+      "options": [
+        "विलियम जोन्स",
+        "एलिजा इम्पे",
+        "फ़िलिप फ़्रांसिस",
+        "एच. जे. कानिया"
+      ]
     },
     "pa": {
-      "explanation": "ਚਾਰਟਰ ਐਕਟ, 1813 ਨੇ ਭਾਰਤ ਵਿੱਚ ਕੰਪਨੀ ਦੀ ਵਪਾਰਕ ਇਜਾਰੇਦਾਰੀ ਖਤਮ ਕੀਤੀ, ਸਿਰਫ਼ ਚਾਹ ਅਤੇ ਚੀਨ ਦਾ ਵਪਾਰ ਉਸ ਕੋਲ ਰਿਹਾ।"
+      "explanation": "ਇਸ ਅਦਾਲਤ ਦਾ ਪ੍ਰਬੰਧ ਰੈਗੂਲੇਟਿੰਗ ਐਕਟ, 1773 ਵਿੱਚ ਸੀ। ਐੱਚ. ਜੇ. ਕਾਨੀਆ ਭਾਰਤ ਦੇ ਪਹਿਲੇ ਚੀਫ਼ ਜਸਟਿਸ ਸਨ।",
+      "stem": "1774 ਵਿੱਚ ਕਲਕੱਤੇ ਵਿਖੇ ਬਣੀ ਸੁਪਰੀਮ ਕੋਰਟ ਦਾ ਪਹਿਲਾ ਚੀਫ਼ ਜਸਟਿਸ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਵਿਲੀਅਮ ਜੋਨਜ਼",
+        "ਏਲੀਜਾ ਇੰਪੇ",
+        "ਫ਼ਿਲਿਪ ਫ਼ਰਾਂਸਿਸ",
+        "ਐੱਚ. ਜੇ. ਕਾਨੀਆ"
+      ]
     }
   },
   "POL-CP001-V1-007": {
     "en": {
       "options": [
-        "It created the Board of Control",
-        "It introduced separate electorates for Muslims",
-        "It made the Governor-General of Bengal the Governor-General of India",
-        "It introduced dyarchy in the provinces"
+        "Lord Ripon",
+        "Lord Lytton",
+        "Lord Macaulay",
+        "Lord Curzon"
       ],
-      "explanation": "The Charter Act, 1833 made the Governor-General of Bengal the Governor-General of India. It also ended the Company's remaining commercial activities."
+      "explanation": "The Charter Act, 1833 added this member. He also headed the first Law Commission of India in 1834.",
+      "stem": "Who was the first Law Member of the Governor-General's Council?"
     },
     "hi": {
       "options": [
-        "बोर्ड ऑफ कंट्रोल की स्थापना",
-        "मुसलमानों के लिए पृथक निर्वाचन की शुरुआत",
-        "बंगाल के गवर्नर-जनरल को भारत का गवर्नर-जनरल बनाना",
-        "प्रांतों में द्वैध शासन की शुरुआत"
+        "लॉर्ड रिपन",
+        "लॉर्ड लिटन",
+        "लॉर्ड मैकाले",
+        "लॉर्ड कर्ज़न"
       ],
-      "explanation": "चार्टर एक्ट, 1833 ने बंगाल के गवर्नर-जनरल को भारत का गवर्नर-जनरल बनाया। इसी से कंपनी की बची हुई व्यापारिक गतिविधियाँ भी समाप्त हुईं।"
+      "explanation": "यह सदस्य चार्टर एक्ट, 1833 से जोड़ा गया। वे 1834 में बने पहले विधि आयोग के अध्यक्ष भी थे।",
+      "stem": "गवर्नर-जनरल की परिषद के पहले विधि सदस्य कौन थे?"
     },
     "pa": {
       "options": [
-        "ਬੋਰਡ ਆਫ ਕੰਟਰੋਲ ਦੀ ਸਥਾਪਨਾ",
-        "ਮੁਸਲਮਾਨਾਂ ਲਈ ਵੱਖਰੇ ਚੋਣ ਹਲਕਿਆਂ ਦੀ ਸ਼ੁਰੂਆਤ",
-        "ਬੰਗਾਲ ਦੇ ਗਵਰਨਰ-ਜਨਰਲ ਨੂੰ ਭਾਰਤ ਦਾ ਗਵਰਨਰ-ਜਨਰਲ ਬਣਾਉਣਾ",
-        "ਸੂਬਿਆਂ ਵਿੱਚ ਦੋਹਰੇ ਸ਼ਾਸਨ ਦੀ ਸ਼ੁਰੂਆਤ"
+        "ਲਾਰਡ ਰਿਪਨ",
+        "ਲਾਰਡ ਲਿਟਨ",
+        "ਲਾਰਡ ਮੈਕਾਲੇ",
+        "ਲਾਰਡ ਕਰਜ਼ਨ"
       ],
-      "explanation": "ਚਾਰਟਰ ਐਕਟ, 1833 ਨੇ ਬੰਗਾਲ ਦੇ ਗਵਰਨਰ-ਜਨਰਲ ਨੂੰ ਭਾਰਤ ਦਾ ਗਵਰਨਰ-ਜਨਰਲ ਬਣਾਇਆ। ਇਸੇ ਨਾਲ ਕੰਪਨੀ ਦਾ ਬਾਕੀ ਬਚਿਆ ਵਪਾਰ ਵੀ ਖ਼ਤਮ ਹੋ ਗਿਆ।"
+      "explanation": "ਇਹ ਮੈਂਬਰ ਚਾਰਟਰ ਐਕਟ, 1833 ਨਾਲ ਜੋੜਿਆ ਗਿਆ। ਉਹ 1834 ਵਿੱਚ ਬਣੇ ਪਹਿਲੇ ਕਾਨੂੰਨ ਕਮਿਸ਼ਨ ਦਾ ਚੇਅਰਮੈਨ ਵੀ ਸੀ।",
+      "stem": "ਗਵਰਨਰ-ਜਨਰਲ ਦੀ ਕੌਂਸਲ ਦਾ ਪਹਿਲਾ ਕਾਨੂੰਨ ਮੈਂਬਰ ਕੌਣ ਸੀ?"
     }
   },
   "POL-CP001-V1-008": {
     "en": {
-      "explanation": "The Charter Act, 1853 separated the law-making work of the Governor-General's Council from its executive work."
+      "explanation": "It separated the law-making and executive work of the Governor-General's Council.",
+      "stem": "In which year was the last of the Charter Acts passed?",
+      "options": [
+        "1793",
+        "1833",
+        "1858",
+        "1853"
+      ]
     },
     "hi": {
-      "explanation": "चार्टर एक्ट, 1853 ने गवर्नर-जनरल की परिषद के कानून बनाने के काम को कार्यपालिका के काम से अलग किया।"
+      "explanation": "इसने गवर्नर-जनरल की परिषद के विधायी और कार्यपालिका कार्यों को अलग किया।",
+      "stem": "अंतिम चार्टर एक्ट किस वर्ष पारित हुआ?",
+      "options": [
+        "1793",
+        "1833",
+        "1858",
+        "1853"
+      ]
     },
     "pa": {
-      "explanation": "ਚਾਰਟਰ ਐਕਟ, 1853 ਨੇ ਗਵਰਨਰ-ਜਨਰਲ ਦੀ ਕੌਂਸਲ ਦੇ ਕਾਨੂੰਨ ਬਣਾਉਣ ਦੇ ਕੰਮ ਨੂੰ ਪ੍ਰਬੰਧਕੀ ਕੰਮ ਤੋਂ ਵੱਖ ਕੀਤਾ।"
+      "explanation": "ਇਸ ਨੇ ਗਵਰਨਰ-ਜਨਰਲ ਦੀ ਕੌਂਸਲ ਦੇ ਕਾਨੂੰਨ ਬਣਾਉਣ ਅਤੇ ਰਾਜ ਚਲਾਉਣ ਦੇ ਕੰਮ ਵੱਖ ਕੀਤੇ।",
+      "stem": "ਆਖ਼ਰੀ ਚਾਰਟਰ ਐਕਟ ਕਿਹੜੇ ਸਾਲ ਪਾਸ ਹੋਇਆ?",
+      "options": [
+        "1793",
+        "1833",
+        "1858",
+        "1853"
+      ]
     }
   },
   "POL-CP001-V1-009": {
@@ -131,88 +235,666 @@
   },
   "POL-CP001-V1-010": {
     "en": {
-      "stem": "Who was the first Governor-General of India under the Charter Act, 1833?",
+      "stem": "Who was the first Viceroy of India?",
       "options": [
-        "Warren Hastings",
-        "Lord William Bentinck",
-        "Lord Cornwallis",
-        "Lord Dalhousie"
+        "Lord Dalhousie",
+        "Lord Canning",
+        "Lord Mayo",
+        "Lord Mountbatten"
       ],
-      "explanation": "The Charter Act of 1833 made the Governor-General of Bengal the Governor-General of India. Lord William Bentinck was the first to hold that title. Warren Hastings was the first Governor-General of Bengal."
+      "explanation": "He got this title in 1858, when the Crown took over from the Company. Lord Mountbatten was the last Viceroy."
     },
     "hi": {
-      "stem": "चार्टर एक्ट, 1833 के तहत भारत के पहले गवर्नर-जनरल कौन थे?",
+      "stem": "भारत के पहले वायसराय कौन थे?",
       "options": [
-        "वॉरेन हेस्टिंग्स",
-        "लॉर्ड विलियम बेंटिक",
-        "लॉर्ड कॉर्नवालिस",
-        "लॉर्ड डलहौज़ी"
+        "लॉर्ड डलहौज़ी",
+        "लॉर्ड कैनिंग",
+        "लॉर्ड मेयो",
+        "लॉर्ड माउंटबेटन"
       ],
-      "explanation": "1833 के चार्टर एक्ट ने बंगाल के गवर्नर-जनरल को भारत का गवर्नर-जनरल बनाया। यह पद सबसे पहले लॉर्ड विलियम बेंटिक को मिला। वॉरेन हेस्टिंग्स बंगाल के पहले गवर्नर-जनरल थे।"
+      "explanation": "1858 में शासन कंपनी से क्राउन के हाथ में आने पर उन्हें यह उपाधि मिली। अंतिम वायसराय लॉर्ड माउंटबेटन थे।"
     },
     "pa": {
-      "stem": "ਚਾਰਟਰ ਐਕਟ, 1833 ਅਧੀਨ ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਗਵਰਨਰ-ਜਨਰਲ ਕੌਣ ਸੀ?",
+      "stem": "ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਵਾਇਸਰਾਏ ਕੌਣ ਸੀ?",
       "options": [
-        "ਵਾਰਨ ਹੇਸਟਿੰਗਜ਼",
-        "ਲਾਰਡ ਵਿਲੀਅਮ ਬੈਂਟਿੰਕ",
-        "ਲਾਰਡ ਕਾਰਨਵਾਲਿਸ",
-        "ਲਾਰਡ ਡਲਹੌਜ਼ੀ"
+        "ਲਾਰਡ ਡਲਹੌਜ਼ੀ",
+        "ਲਾਰਡ ਕੈਨਿੰਗ",
+        "ਲਾਰਡ ਮੇਓ",
+        "ਲਾਰਡ ਮਾਊਂਟਬੈਟਨ"
       ],
-      "explanation": "1833 ਦੇ ਚਾਰਟਰ ਐਕਟ ਨੇ ਬੰਗਾਲ ਦੇ ਗਵਰਨਰ-ਜਨਰਲ ਨੂੰ ਭਾਰਤ ਦਾ ਗਵਰਨਰ-ਜਨਰਲ ਬਣਾਇਆ। ਇਹ ਅਹੁਦਾ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਲਾਰਡ ਵਿਲੀਅਮ ਬੈਂਟਿੰਕ ਨੂੰ ਮਿਲਿਆ। ਵਾਰਨ ਹੇਸਟਿੰਗਜ਼ ਬੰਗਾਲ ਦਾ ਪਹਿਲਾ ਗਵਰਨਰ-ਜਨਰਲ ਸੀ।"
+      "explanation": "1858 ਵਿੱਚ ਰਾਜ ਕੰਪਨੀ ਤੋਂ ਤਾਜ ਦੇ ਹੱਥ ਆਉਣ ਉੱਤੇ ਉਸ ਨੂੰ ਇਹ ਖ਼ਿਤਾਬ ਮਿਲਿਆ। ਆਖ਼ਰੀ ਵਾਇਸਰਾਏ ਲਾਰਡ ਮਾਊਂਟਬੈਟਨ ਸੀ।"
     }
   },
   "POL-CP001-V1-011": {
     "en": {
-      "stem": "Which Act opened the covenanted civil service in India to open competition?",
+      "stem": "Which Act opened the civil services in India to open competition?",
       "options": [
         "Charter Act, 1813",
         "Charter Act, 1833",
         "Charter Act, 1853",
         "Government of India Act, 1858"
       ],
-      "explanation": "The Charter Act of 1853 ended the Directors' power to nominate civil servants and introduced selection through open competition. The Macaulay Committee followed in 1854."
+      "explanation": "The Macaulay Committee was then set up in 1854 to plan the examination."
     },
     "hi": {
-      "stem": "किस अधिनियम ने भारत की सिविल सेवा में खुली प्रतियोगिता से भर्ती शुरू की?",
+      "stem": "किस अधिनियम ने भारत की सिविल सेवा को खुली प्रतियोगिता के लिए खोला?",
       "options": [
         "चार्टर एक्ट, 1813",
         "चार्टर एक्ट, 1833",
         "चार्टर एक्ट, 1853",
         "भारत शासन अधिनियम, 1858"
       ],
-      "explanation": "1853 के चार्टर एक्ट ने निदेशकों द्वारा नामांकन की व्यवस्था समाप्त की और खुली प्रतियोगिता से चयन शुरू किया। इसके बाद 1854 में मैकाले समिति बनी।"
+      "explanation": "परीक्षा की योजना के लिए 1854 में मैकाले समिति बनी।"
     },
     "pa": {
-      "stem": "ਕਿਹੜੇ ਐਕਟ ਨੇ ਭਾਰਤ ਦੀ ਸਿਵਲ ਸੇਵਾ ਵਿੱਚ ਖੁੱਲ੍ਹੇ ਮੁਕਾਬਲੇ ਰਾਹੀਂ ਭਰਤੀ ਸ਼ੁਰੂ ਕੀਤੀ?",
+      "stem": "ਕਿਹੜੇ ਐਕਟ ਨੇ ਭਾਰਤ ਦੀ ਸਿਵਲ ਸੇਵਾ ਨੂੰ ਖੁੱਲ੍ਹੇ ਮੁਕਾਬਲੇ ਲਈ ਖੋਲ੍ਹਿਆ?",
       "options": [
         "ਚਾਰਟਰ ਐਕਟ, 1813",
         "ਚਾਰਟਰ ਐਕਟ, 1833",
         "ਚਾਰਟਰ ਐਕਟ, 1853",
         "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1858"
       ],
-      "explanation": "1853 ਦੇ ਚਾਰਟਰ ਐਕਟ ਨੇ ਡਾਇਰੈਕਟਰਾਂ ਵੱਲੋਂ ਨਾਮਜ਼ਦਗੀ ਦੀ ਪ੍ਰਥਾ ਖਤਮ ਕੀਤੀ ਅਤੇ ਖੁੱਲ੍ਹੇ ਮੁਕਾਬਲੇ ਰਾਹੀਂ ਚੋਣ ਸ਼ੁਰੂ ਕੀਤੀ। ਇਸ ਤੋਂ ਬਾਅਦ 1854 ਵਿੱਚ ਮੈਕਾਲੇ ਕਮੇਟੀ ਬਣੀ।"
+      "explanation": "ਪ੍ਰੀਖਿਆ ਦੀ ਯੋਜਨਾ ਲਈ 1854 ਵਿੱਚ ਮੈਕਾਲੇ ਕਮੇਟੀ ਬਣੀ।"
+    }
+  },
+  "POL-CP001-V1-012": {
+    "en": {
+      "stem": "Which of the following pairs is correctly matched?",
+      "options": [
+        "Charter Act, 1813 — Separate electorates",
+        "Pitt's India Act, 1784 — Dyarchy in the provinces",
+        "Indian Councils Act, 1892 — Board of Control",
+        "Charter Act, 1833 — Governor-General of India"
+      ],
+      "explanation": "The Board of Control came in 1784, separate electorates in 1909 and provincial dyarchy in 1919."
+    },
+    "hi": {
+      "stem": "निम्न में से कौन-सा युग्म सही सुमेलित है?",
+      "options": [
+        "चार्टर एक्ट, 1813 — पृथक निर्वाचक मंडल",
+        "पिट्स इंडिया एक्ट, 1784 — प्रांतों में द्वैध शासन",
+        "भारतीय परिषद अधिनियम, 1892 — बोर्ड ऑफ़ कंट्रोल",
+        "चार्टर एक्ट, 1833 — भारत का गवर्नर-जनरल"
+      ],
+      "explanation": "बोर्ड ऑफ़ कंट्रोल 1784 में, पृथक निर्वाचक मंडल 1909 में और प्रांतों में द्वैध शासन 1919 में आया।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜ ਸਹੀ ਮਿਲਾਇਆ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਚਾਰਟਰ ਐਕਟ, 1813 — ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ",
+        "ਪਿਟਸ ਇੰਡੀਆ ਐਕਟ, 1784 — ਸੂਬਿਆਂ ਵਿੱਚ ਦੋਹਰਾ ਰਾਜ",
+        "ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1892 — ਬੋਰਡ ਆਫ਼ ਕੰਟਰੋਲ",
+        "ਚਾਰਟਰ ਐਕਟ, 1833 — ਭਾਰਤ ਦਾ ਗਵਰਨਰ-ਜਨਰਲ"
+      ],
+      "explanation": "ਬੋਰਡ ਆਫ਼ ਕੰਟਰੋਲ 1784 ਵਿੱਚ, ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ 1909 ਵਿੱਚ ਅਤੇ ਸੂਬਿਆਂ ਵਿੱਚ ਦੋਹਰਾ ਰਾਜ 1919 ਵਿੱਚ ਆਇਆ।"
+    }
+  },
+  "POL-CP001-V1-013": {
+    "en": {
+      "stem": "Which of the following pairs is correctly matched?",
+      "options": [
+        "Lord Canning — Portfolio system",
+        "Lord Minto — Dyarchy in the provinces",
+        "Warren Hastings — Separate electorates",
+        "Lord William Bentinck — Provincial autonomy"
+      ],
+      "explanation": "Canning gave each member of his Council charge of a department. This began in 1859."
+    },
+    "hi": {
+      "stem": "निम्न में से कौन-सा युग्म सही सुमेलित है?",
+      "options": [
+        "लॉर्ड कैनिंग — विभागीय (पोर्टफ़ोलियो) प्रणाली",
+        "लॉर्ड मिंटो — प्रांतों में द्वैध शासन",
+        "वॉरेन हेस्टिंग्स — पृथक निर्वाचक मंडल",
+        "लॉर्ड विलियम बेंटिंक — प्रांतीय स्वायत्तता"
+      ],
+      "explanation": "कैनिंग ने अपनी परिषद के हर सदस्य को एक विभाग सौंपा। यह 1859 में शुरू हुआ।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜ ਸਹੀ ਮਿਲਾਇਆ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਲਾਰਡ ਕੈਨਿੰਗ — ਮਹਿਕਮੇ ਵੰਡਣ ਦੀ (ਪੋਰਟਫੋਲੀਓ) ਪ੍ਰਣਾਲੀ",
+        "ਲਾਰਡ ਮਿੰਟੋ — ਸੂਬਿਆਂ ਵਿੱਚ ਦੋਹਰਾ ਰਾਜ",
+        "ਵਾਰਨ ਹੇਸਟਿੰਗਜ਼ — ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ",
+        "ਲਾਰਡ ਵਿਲੀਅਮ ਬੈਂਟਿੰਕ — ਸੂਬਾਈ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ"
+      ],
+      "explanation": "ਕੈਨਿੰਗ ਨੇ ਆਪਣੀ ਕੌਂਸਲ ਦੇ ਹਰ ਮੈਂਬਰ ਨੂੰ ਇੱਕ ਮਹਿਕਮਾ ਸੌਂਪਿਆ। ਇਹ 1859 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।"
+    }
+  },
+  "POL-CP001-V1-014": {
+    "en": {
+      "stem": "Which of the following pairs is correctly matched?",
+      "options": [
+        "Charter Act, 1853 — Separate electorates",
+        "Government of India Act, 1858 — Secretary of State for India",
+        "Indian Councils Act, 1892 — Provincial autonomy",
+        "Regulating Act, 1773 — Open civil service examination"
+      ],
+      "explanation": "The Secretary of State was a member of the British Cabinet. A council of 15 members helped him."
+    },
+    "hi": {
+      "stem": "निम्न में से कौन-सा युग्म सही सुमेलित है?",
+      "options": [
+        "चार्टर एक्ट, 1853 — पृथक निर्वाचक मंडल",
+        "भारत शासन अधिनियम, 1858 — भारत सचिव",
+        "भारतीय परिषद अधिनियम, 1892 — प्रांतीय स्वायत्तता",
+        "रेग्युलेटिंग एक्ट, 1773 — खुली सिविल सेवा परीक्षा"
+      ],
+      "explanation": "भारत सचिव ब्रिटिश मंत्रिमंडल का सदस्य था। 15 सदस्यों की परिषद उसकी सहायता करती थी।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜ ਸਹੀ ਮਿਲਾਇਆ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਚਾਰਟਰ ਐਕਟ, 1853 — ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ",
+        "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1858 — ਭਾਰਤ ਸਕੱਤਰ",
+        "ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1892 — ਸੂਬਾਈ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ",
+        "ਰੈਗੂਲੇਟਿੰਗ ਐਕਟ, 1773 — ਸਿਵਲ ਸੇਵਾ ਦੀ ਖੁੱਲ੍ਹੀ ਪ੍ਰੀਖਿਆ"
+      ],
+      "explanation": "ਭਾਰਤ ਸਕੱਤਰ ਬਰਤਾਨਵੀ ਮੰਤਰੀ ਮੰਡਲ ਦਾ ਮੈਂਬਰ ਸੀ। 15 ਮੈਂਬਰਾਂ ਦੀ ਕੌਂਸਲ ਉਸ ਦੀ ਮਦਦ ਕਰਦੀ ਸੀ।"
+    }
+  },
+  "POL-CP001-V1-015": {
+    "en": {
+      "stem": "Which of the following pairs is correctly matched?",
+      "options": [
+        "Charter Act, 1813 — Two independent Dominions",
+        "Government of India Act, 1858 — Dyarchy in the provinces",
+        "Indian Councils Act, 1861 — Ordinance power of the Viceroy",
+        "Indian Councils Act, 1909 — End of Company rule"
+      ],
+      "explanation": "The Viceroy could issue an ordinance in an emergency. It stayed in force for six months."
+    },
+    "hi": {
+      "stem": "निम्न में से कौन-सा युग्म सही सुमेलित है?",
+      "options": [
+        "चार्टर एक्ट, 1813 — दो स्वतंत्र डोमिनियन",
+        "भारत शासन अधिनियम, 1858 — प्रांतों में द्वैध शासन",
+        "भारतीय परिषद अधिनियम, 1861 — वायसराय की अध्यादेश शक्ति",
+        "भारतीय परिषद अधिनियम, 1909 — कंपनी शासन का अंत"
+      ],
+      "explanation": "वायसराय आपात स्थिति में अध्यादेश जारी कर सकता था। यह छह महीने तक लागू रहता था।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜ ਸਹੀ ਮਿਲਾਇਆ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਚਾਰਟਰ ਐਕਟ, 1813 — ਦੋ ਆਜ਼ਾਦ ਡੋਮੀਨੀਅਨ",
+        "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1858 — ਸੂਬਿਆਂ ਵਿੱਚ ਦੋਹਰਾ ਰਾਜ",
+        "ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1861 — ਵਾਇਸਰਾਏ ਦੀ ਆਰਡੀਨੈਂਸ ਸ਼ਕਤੀ",
+        "ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1909 — ਕੰਪਨੀ ਰਾਜ ਦਾ ਅੰਤ"
+      ],
+      "explanation": "ਵਾਇਸਰਾਏ ਐਮਰਜੈਂਸੀ ਵਿੱਚ ਆਰਡੀਨੈਂਸ ਜਾਰੀ ਕਰ ਸਕਦਾ ਸੀ। ਇਹ ਛੇ ਮਹੀਨੇ ਤੱਕ ਲਾਗੂ ਰਹਿੰਦਾ ਸੀ।"
+    }
+  },
+  "POL-CP001-V1-016": {
+    "en": {
+      "stem": "Which of the following pairs is NOT correctly matched?",
+      "options": [
+        "Regulating Act, 1773 — Governor-General of Bengal",
+        "Pitt's India Act, 1784 — Board of Control",
+        "Charter Act, 1813 — One lakh rupees for education",
+        "Charter Act, 1853 — Separate electorates"
+      ],
+      "explanation": "Separate electorates for Muslims came in 1909."
+    },
+    "hi": {
+      "stem": "निम्न में से कौन-सा युग्म सही सुमेलित नहीं है?",
+      "options": [
+        "रेग्युलेटिंग एक्ट, 1773 — बंगाल का गवर्नर-जनरल",
+        "पिट्स इंडिया एक्ट, 1784 — बोर्ड ऑफ़ कंट्रोल",
+        "चार्टर एक्ट, 1813 — शिक्षा के लिए एक लाख रुपये",
+        "चार्टर एक्ट, 1853 — पृथक निर्वाचक मंडल"
+      ],
+      "explanation": "मुसलमानों के लिए पृथक निर्वाचक मंडल 1909 में आए।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜ ਸਹੀ ਨਹੀਂ ਮਿਲਾਇਆ ਗਿਆ?",
+      "options": [
+        "ਰੈਗੂਲੇਟਿੰਗ ਐਕਟ, 1773 — ਬੰਗਾਲ ਦਾ ਗਵਰਨਰ-ਜਨਰਲ",
+        "ਪਿਟਸ ਇੰਡੀਆ ਐਕਟ, 1784 — ਬੋਰਡ ਆਫ਼ ਕੰਟਰੋਲ",
+        "ਚਾਰਟਰ ਐਕਟ, 1813 — ਸਿੱਖਿਆ ਲਈ ਇੱਕ ਲੱਖ ਰੁਪਏ",
+        "ਚਾਰਟਰ ਐਕਟ, 1853 — ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ"
+      ],
+      "explanation": "ਮੁਸਲਮਾਨਾਂ ਲਈ ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ 1909 ਵਿੱਚ ਆਏ।"
+    }
+  },
+  "POL-CP001-V1-017": {
+    "en": {
+      "stem": "Which Act first gave India a two-House legislature at the Centre?",
+      "options": [
+        "Government of India Act, 1919",
+        "Indian Councils Act, 1861",
+        "Indian Councils Act, 1909",
+        "Government of India Act, 1858"
+      ],
+      "explanation": "The two Houses were the Council of State and the Legislative Assembly."
+    },
+    "hi": {
+      "stem": "किस अधिनियम ने पहली बार केंद्र में दो सदनों वाली विधायिका दी?",
+      "options": [
+        "भारत शासन अधिनियम, 1919",
+        "भारतीय परिषद अधिनियम, 1861",
+        "भारतीय परिषद अधिनियम, 1909",
+        "भारत शासन अधिनियम, 1858"
+      ],
+      "explanation": "ये दो सदन थे: राज्य परिषद और केंद्रीय विधानसभा।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਐਕਟ ਨੇ ਪਹਿਲੀ ਵਾਰ ਕੇਂਦਰ ਵਿੱਚ ਦੋ ਸਦਨਾਂ ਵਾਲੀ ਵਿਧਾਨਪਾਲਿਕਾ ਦਿੱਤੀ?",
+      "options": [
+        "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919",
+        "ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1861",
+        "ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1909",
+        "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1858"
+      ],
+      "explanation": "ਇਹ ਦੋ ਸਦਨ ਸਨ: ਰਾਜ ਕੌਂਸਲ ਅਤੇ ਕੇਂਦਰੀ ਵਿਧਾਨ ਸਭਾ।"
+    }
+  },
+  "POL-CP001-V1-018": {
+    "en": {
+      "stem": "Which Act gave legal recognition to the portfolio system started by Lord Canning?",
+      "options": [
+        "Government of India Act, 1919",
+        "Indian Councils Act, 1861",
+        "Indian Councils Act, 1892",
+        "Government of India Act, 1935"
+      ],
+      "explanation": "Under this system, each member of the Viceroy's Council looked after one or more departments."
+    },
+    "hi": {
+      "stem": "लॉर्ड कैनिंग की शुरू की गई विभागीय (पोर्टफ़ोलियो) प्रणाली को किस अधिनियम ने कानूनी मान्यता दी?",
+      "options": [
+        "भारत शासन अधिनियम, 1919",
+        "भारतीय परिषद अधिनियम, 1861",
+        "भारतीय परिषद अधिनियम, 1892",
+        "भारत शासन अधिनियम, 1935"
+      ],
+      "explanation": "इस प्रणाली में वायसराय की परिषद का हर सदस्य एक या अधिक विभाग सँभालता था।"
+    },
+    "pa": {
+      "stem": "ਲਾਰਡ ਕੈਨਿੰਗ ਦੀ ਸ਼ੁਰੂ ਕੀਤੀ ਮਹਿਕਮੇ ਵੰਡਣ ਦੀ (ਪੋਰਟਫੋਲੀਓ) ਪ੍ਰਣਾਲੀ ਨੂੰ ਕਿਹੜੇ ਐਕਟ ਨੇ ਕਾਨੂੰਨੀ ਮਾਨਤਾ ਦਿੱਤੀ?",
+      "options": [
+        "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919",
+        "ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1861",
+        "ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1892",
+        "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1935"
+      ],
+      "explanation": "ਇਸ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਵਾਇਸਰਾਏ ਦੀ ਕੌਂਸਲ ਦਾ ਹਰ ਮੈਂਬਰ ਇੱਕ ਜਾਂ ਵੱਧ ਮਹਿਕਮੇ ਸੰਭਾਲਦਾ ਸੀ।"
+    }
+  },
+  "POL-CP001-V1-019": {
+    "en": {
+      "stem": "Who was the first Indian to join the Viceroy's Executive Council?",
+      "options": [
+        "Dadabhai Naoroji",
+        "Gopal Krishna Gokhale",
+        "Satyendra Prasanna Sinha",
+        "Tej Bahadur Sapru"
+      ],
+      "explanation": "He joined as Law Member in 1909, the year of the Morley-Minto Reforms."
+    },
+    "hi": {
+      "stem": "वायसराय की कार्यकारी परिषद में शामिल होने वाले पहले भारतीय कौन थे?",
+      "options": [
+        "दादाभाई नौरोजी",
+        "गोपाल कृष्ण गोखले",
+        "सत्येंद्र प्रसन्न सिन्हा",
+        "तेज बहादुर सप्रू"
+      ],
+      "explanation": "वे 1909 में विधि सदस्य बने। मॉर्ले-मिंटो सुधार इसी वर्ष आए।"
+    },
+    "pa": {
+      "stem": "ਵਾਇਸਰਾਏ ਦੀ ਕਾਰਜਕਾਰੀ ਕੌਂਸਲ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣ ਵਾਲੇ ਪਹਿਲੇ ਭਾਰਤੀ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਦਾਦਾਭਾਈ ਨੌਰੋਜੀ",
+        "ਗੋਪਾਲ ਕ੍ਰਿਸ਼ਨ ਗੋਖਲੇ",
+        "ਸਤਯੇਂਦਰ ਪ੍ਰਸੰਨ ਸਿਨਹਾ",
+        "ਤੇਜ ਬਹਾਦਰ ਸਪਰੂ"
+      ],
+      "explanation": "ਉਹ 1909 ਵਿੱਚ ਕਾਨੂੰਨ ਮੈਂਬਰ ਬਣੇ। ਮਾਰਲੇ-ਮਿੰਟੋ ਸੁਧਾਰ ਵੀ ਇਸੇ ਸਾਲ ਆਏ।"
+    }
+  },
+  "POL-CP001-V1-020": {
+    "en": {
+      "stem": "Which Act first let the Viceroy nominate Indians to his legislative council?",
+      "explanation": "In 1862, Lord Canning nominated the Raja of Benaras, the Maharaja of Patiala and Sir Dinkar Rao.",
+      "options": [
+        "Indian Councils Act, 1909",
+        "Government of India Act, 1858",
+        "Pitt's India Act, 1784",
+        "Indian Councils Act, 1861"
+      ]
+    },
+    "hi": {
+      "stem": "किस अधिनियम ने पहली बार वायसराय को अपनी विधायी परिषद में भारतीयों को नामित करने की अनुमति दी?",
+      "explanation": "1862 में लॉर्ड कैनिंग ने बनारस के राजा, पटियाला के महाराजा और सर दिनकर राव को नामित किया।",
+      "options": [
+        "भारतीय परिषद अधिनियम, 1909",
+        "भारत शासन अधिनियम, 1858",
+        "पिट्स इंडिया एक्ट, 1784",
+        "भारतीय परिषद अधिनियम, 1861"
+      ]
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਐਕਟ ਨੇ ਪਹਿਲੀ ਵਾਰ ਵਾਇਸਰਾਏ ਨੂੰ ਆਪਣੀ ਵਿਧਾਨਕ ਕੌਂਸਲ ਵਿੱਚ ਭਾਰਤੀਆਂ ਨੂੰ ਨਾਮਜ਼ਦ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿੱਤੀ?",
+      "explanation": "1862 ਵਿੱਚ ਲਾਰਡ ਕੈਨਿੰਗ ਨੇ ਬਨਾਰਸ ਦੇ ਰਾਜੇ, ਪਟਿਆਲੇ ਦੇ ਮਹਾਰਾਜੇ ਅਤੇ ਸਰ ਦਿਨਕਰ ਰਾਓ ਨੂੰ ਨਾਮਜ਼ਦ ਕੀਤਾ।",
+      "options": [
+        "ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1909",
+        "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1858",
+        "ਪਿਟਸ ਇੰਡੀਆ ਐਕਟ, 1784",
+        "ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1861"
+      ]
+    }
+  },
+  "POL-CP001-V1-021": {
+    "en": {
+      "stem": "Which Act first allowed members of the legislative councils to discuss the budget and ask questions?",
+      "explanation": "They could not vote on the budget or ask follow-up questions."
+    },
+    "hi": {
+      "stem": "किस अधिनियम ने पहली बार विधायी परिषदों के सदस्यों को बजट पर चर्चा करने और प्रश्न पूछने की अनुमति दी?",
+      "explanation": "वे बजट पर मतदान नहीं कर सकते थे और पूरक प्रश्न नहीं पूछ सकते थे।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਐਕਟ ਨੇ ਪਹਿਲੀ ਵਾਰ ਵਿਧਾਨਕ ਕੌਂਸਲਾਂ ਦੇ ਮੈਂਬਰਾਂ ਨੂੰ ਬਜਟ ਉੱਤੇ ਚਰਚਾ ਕਰਨ ਅਤੇ ਸਵਾਲ ਪੁੱਛਣ ਦੀ ਆਗਿਆ ਦਿੱਤੀ?",
+      "explanation": "ਉਹ ਬਜਟ ਉੱਤੇ ਵੋਟ ਨਹੀਂ ਪਾ ਸਕਦੇ ਸਨ ਅਤੇ ਪੂਰਕ ਸਵਾਲ ਨਹੀਂ ਪੁੱਛ ਸਕਦੇ ਸਨ।"
+    }
+  },
+  "POL-CP001-V1-022": {
+    "en": {
+      "stem": "Which Act introduced separate electorates for Muslims?",
+      "explanation": "Only Muslim voters could elect the Muslim members. Lord Minto is called the father of communal electorates."
+    },
+    "hi": {
+      "stem": "किस अधिनियम ने मुसलमानों के लिए पृथक निर्वाचक मंडल शुरू किए?",
+      "explanation": "मुस्लिम सदस्यों को केवल मुस्लिम मतदाता चुनते थे। लॉर्ड मिंटो को सांप्रदायिक निर्वाचन का जनक कहा जाता है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਐਕਟ ਨੇ ਮੁਸਲਮਾਨਾਂ ਲਈ ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ ਸ਼ੁਰੂ ਕੀਤੇ?",
+      "explanation": "ਮੁਸਲਿਮ ਮੈਂਬਰਾਂ ਨੂੰ ਸਿਰਫ਼ ਮੁਸਲਿਮ ਵੋਟਰ ਚੁਣਦੇ ਸਨ। ਲਾਰਡ ਮਿੰਟੋ ਨੂੰ ਫ਼ਿਰਕੂ ਚੋਣ ਮੰਡਲਾਂ ਦਾ ਪਿਤਾ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  "POL-CP001-V1-023": {
+    "en": {
+      "stem": "Which Act introduced dyarchy in the provinces?",
+      "explanation": "Provincial subjects were divided into reserved and transferred subjects. Ministers looked after the transferred ones."
+    },
+    "hi": {
+      "stem": "किस अधिनियम ने प्रांतों में द्वैध शासन शुरू किया?",
+      "explanation": "प्रांतीय विषय आरक्षित और हस्तांतरित में बाँटे गए। हस्तांतरित विषय मंत्री देखते थे।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਐਕਟ ਨੇ ਸੂਬਿਆਂ ਵਿੱਚ ਦੋਹਰਾ ਰਾਜ ਸ਼ੁਰੂ ਕੀਤਾ?",
+      "explanation": "ਸੂਬਾਈ ਵਿਸ਼ੇ ਰਾਖਵੇਂ ਅਤੇ ਸੌਂਪੇ ਹੋਏ ਵਿਸ਼ਿਆਂ ਵਿੱਚ ਵੰਡੇ ਗਏ। ਸੌਂਪੇ ਹੋਏ ਵਿਸ਼ੇ ਮੰਤਰੀ ਦੇਖਦੇ ਸਨ।"
     }
   },
   "POL-CP001-V1-024": {
     "en": {
-      "explanation": "The Montagu-Chelmsford Reforms were enacted as the Government of India Act, 1919. It introduced dyarchy in the provinces."
+      "explanation": "Montagu was the Secretary of State for India and Lord Chelmsford was the Viceroy.",
+      "stem": "Which Act is also known as the Montagu-Chelmsford Reforms?"
     },
     "hi": {
-      "explanation": "मॉन्टेग्यू-चेम्सफोर्ड सुधार भारत शासन अधिनियम, 1919 के रूप में लागू हुए। इससे प्रांतों में द्वैध शासन शुरू हुआ।"
+      "explanation": "मॉन्टेग्यू भारत सचिव थे और लॉर्ड चेम्सफोर्ड वायसराय थे।",
+      "stem": "किस अधिनियम को मॉन्टेग्यू-चेम्सफोर्ड सुधार भी कहते हैं?"
     },
     "pa": {
-      "explanation": "ਮਾਂਟੇਗਿਊ-ਚੇਮਸਫੋਰਡ ਸੁਧਾਰ ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919 ਵਜੋਂ ਲਾਗੂ ਹੋਏ। ਇਸ ਨਾਲ ਸੂਬਿਆਂ ਵਿੱਚ ਦੋਹਰਾ ਸ਼ਾਸਨ (ਡਾਇਆਰਕੀ) ਸ਼ੁਰੂ ਹੋਇਆ।"
+      "explanation": "ਮਾਂਟੇਗਿਊ ਭਾਰਤ ਸਕੱਤਰ ਸੀ ਅਤੇ ਲਾਰਡ ਚੇਮਸਫੋਰਡ ਵਾਇਸਰਾਏ ਸੀ।",
+      "stem": "ਕਿਹੜੇ ਐਕਟ ਨੂੰ ਮਾਂਟੇਗਿਊ-ਚੇਮਸਫੋਰਡ ਸੁਧਾਰ ਵੀ ਕਹਿੰਦੇ ਹਨ?"
     }
   },
   "POL-CP001-V1-025": {
     "en": {
-      "explanation": "The Morley-Minto Reforms were enacted as the Indian Councils Act, 1909. It introduced separate electorates for Muslims."
+      "explanation": "John Morley was the Secretary of State for India. The reforms came in 1909.",
+      "stem": "At the time of the Morley-Minto Reforms, which post did Lord Minto hold?",
+      "options": [
+        "Viceroy of India",
+        "Secretary of State for India",
+        "Prime Minister of Britain",
+        "Governor of Bengal"
+      ]
     },
     "hi": {
-      "explanation": "मॉर्ले-मिंटो सुधार भारतीय परिषद अधिनियम, 1909 के रूप में लागू हुए। इससे मुसलमानों के लिए पृथक निर्वाचन शुरू हुआ।"
+      "explanation": "जॉन मॉर्ले भारत सचिव थे। ये सुधार 1909 में आए।",
+      "stem": "मॉर्ले-मिंटो सुधार के समय लॉर्ड मिंटो किस पद पर थे?",
+      "options": [
+        "भारत के वायसराय",
+        "भारत सचिव",
+        "ब्रिटेन के प्रधानमंत्री",
+        "बंगाल के गवर्नर"
+      ]
     },
     "pa": {
-      "explanation": "ਮਾਰਲੇ-ਮਿੰਟੋ ਸੁਧਾਰ ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1909 ਵਜੋਂ ਲਾਗੂ ਹੋਏ। ਇਸ ਨਾਲ ਮੁਸਲਮਾਨਾਂ ਲਈ ਵੱਖਰੇ ਚੋਣ ਹਲਕੇ ਸ਼ੁਰੂ ਹੋਏ।"
+      "explanation": "ਜੌਨ ਮਾਰਲੇ ਭਾਰਤ ਸਕੱਤਰ ਸੀ। ਇਹ ਸੁਧਾਰ 1909 ਵਿੱਚ ਆਏ।",
+      "stem": "ਮਾਰਲੇ-ਮਿੰਟੋ ਸੁਧਾਰਾਂ ਵੇਲੇ ਲਾਰਡ ਮਿੰਟੋ ਕਿਹੜੇ ਅਹੁਦੇ ਉੱਤੇ ਸੀ?",
+      "options": [
+        "ਭਾਰਤ ਦਾ ਵਾਇਸਰਾਏ",
+        "ਭਾਰਤ ਸਕੱਤਰ",
+        "ਬਰਤਾਨੀਆ ਦਾ ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+        "ਬੰਗਾਲ ਦਾ ਗਵਰਨਰ"
+      ]
+    }
+  },
+  "POL-CP001-V1-026": {
+    "en": {
+      "stem": "Consider the following statements:\nI. The Act of 1892 allowed council members to discuss the budget.\nII. The Act of 1909 gave Muslims separate electorates.\nWhich of the statements given above is/are correct?",
+      "explanation": "Both statements are correct. Both Acts were named the Indian Councils Act.",
+      "options": [
+        "I only",
+        "Both I and II",
+        "II only",
+        "Neither I nor II"
+      ]
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार कीजिए:\nI. 1892 के अधिनियम ने परिषद के सदस्यों को बजट पर चर्चा की अनुमति दी।\nII. 1909 के अधिनियम ने मुसलमानों को पृथक निर्वाचक मंडल दिए।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+      "explanation": "दोनों कथन सही हैं। दोनों का नाम भारतीय परिषद अधिनियम था।",
+      "options": [
+        "केवल I",
+        "I और II दोनों",
+        "केवल II",
+        "न तो I, न II"
+      ]
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. 1892 ਦੇ ਐਕਟ ਨੇ ਕੌਂਸਲ ਦੇ ਮੈਂਬਰਾਂ ਨੂੰ ਬਜਟ ਉੱਤੇ ਚਰਚਾ ਦੀ ਆਗਿਆ ਦਿੱਤੀ।\nII. 1909 ਦੇ ਐਕਟ ਨੇ ਮੁਸਲਮਾਨਾਂ ਨੂੰ ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ ਦਿੱਤੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+      "explanation": "ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ। ਦੋਵਾਂ ਦਾ ਨਾਂ ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ ਸੀ।",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II",
+        "ਨਾ I, ਨਾ II"
+      ]
+    }
+  },
+  "POL-CP001-V1-027": {
+    "en": {
+      "stem": "Consider the following statements:\nI. The Government of India Act, 1919 gave separate electorates to Sikhs.\nII. The Government of India Act, 1919 ended separate electorates for Muslims.\nWhich of the statements given above is/are correct?",
+      "explanation": "Statement II is wrong. Muslims kept their separate electorates, and these were extended to Sikhs and some others.",
+      "options": [
+        "Both I and II",
+        "II only",
+        "I only",
+        "Neither I nor II"
+      ]
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार कीजिए:\nI. भारत शासन अधिनियम, 1919 ने सिखों को पृथक निर्वाचक मंडल दिए।\nII. भारत शासन अधिनियम, 1919 ने मुसलमानों के पृथक निर्वाचक मंडल समाप्त किए।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+      "explanation": "कथन II गलत है। मुसलमानों के पृथक निर्वाचक मंडल बने रहे और सिखों तथा कुछ अन्य को भी दिए गए।",
+      "options": [
+        "I और II दोनों",
+        "केवल II",
+        "केवल I",
+        "न तो I, न II"
+      ]
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919 ਨੇ ਸਿੱਖਾਂ ਨੂੰ ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ ਦਿੱਤੇ।\nII. ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919 ਨੇ ਮੁਸਲਮਾਨਾਂ ਦੇ ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ ਖ਼ਤਮ ਕੀਤੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+      "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਮੁਸਲਮਾਨਾਂ ਦੇ ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ ਬਣੇ ਰਹੇ ਅਤੇ ਸਿੱਖਾਂ ਤੇ ਕੁਝ ਹੋਰਾਂ ਨੂੰ ਵੀ ਦਿੱਤੇ ਗਏ।",
+      "options": [
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II",
+        "ਸਿਰਫ਼ I",
+        "ਨਾ I, ਨਾ II"
+      ]
+    }
+  },
+  "POL-CP001-V1-028": {
+    "en": {
+      "stem": "Consider the following statements:\nI. The Government of India Act, 1919 gave full autonomy to the provinces.\nII. The Government of India Act, 1935 proposed an All-India Federation.\nWhich of the statements given above is/are correct?",
+      "explanation": "Statement I is wrong. Provincial autonomy came with the Act of 1935. The federation never came into being.",
+      "options": [
+        "I only",
+        "Neither I nor II",
+        "Both I and II",
+        "II only"
+      ]
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार कीजिए:\nI. भारत शासन अधिनियम, 1919 ने प्रांतों को पूर्ण स्वायत्तता दी।\nII. भारत शासन अधिनियम, 1935 ने अखिल भारतीय संघ का प्रस्ताव रखा।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+      "explanation": "कथन I गलत है। प्रांतीय स्वायत्तता 1935 के अधिनियम से आई। संघ कभी नहीं बना।",
+      "options": [
+        "केवल I",
+        "न तो I, न II",
+        "I और II दोनों",
+        "केवल II"
+      ]
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919 ਨੇ ਸੂਬਿਆਂ ਨੂੰ ਪੂਰੀ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ ਦਿੱਤੀ।\nII. ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1935 ਨੇ ਸਰਬ ਭਾਰਤੀ ਸੰਘ ਦੀ ਤਜਵੀਜ਼ ਰੱਖੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+      "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਸੂਬਾਈ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ 1935 ਦੇ ਐਕਟ ਨਾਲ ਆਈ। ਸੰਘ ਕਦੇ ਨਹੀਂ ਬਣਿਆ।",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "ਨਾ I, ਨਾ II",
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II"
+      ]
+    }
+  },
+  "POL-CP001-V1-029": {
+    "en": {
+      "stem": "Consider the following statements:\nI. The Government of India Act, 1935 made India independent.\nII. The Indian Independence Act, 1947 set up the Reserve Bank of India.\nWhich of the statements given above is/are correct?",
+      "explanation": "Both are wrong. The Act of 1947 made India independent. The Reserve Bank was set up under the RBI Act, 1934.",
+      "options": [
+        "Neither I nor II",
+        "II only",
+        "Both I and II",
+        "I only"
+      ]
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार कीजिए:\nI. भारत शासन अधिनियम, 1935 ने भारत को स्वतंत्र किया।\nII. भारतीय स्वतंत्रता अधिनियम, 1947 ने भारतीय रिज़र्व बैंक की स्थापना की।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+      "explanation": "दोनों गलत हैं। भारत 1947 के अधिनियम से स्वतंत्र हुआ। रिज़र्व बैंक आरबीआई अधिनियम, 1934 से बना।",
+      "options": [
+        "न तो I, न II",
+        "केवल II",
+        "I और II दोनों",
+        "केवल I"
+      ]
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1935 ਨੇ ਭਾਰਤ ਨੂੰ ਆਜ਼ਾਦ ਕੀਤਾ।\nII. ਭਾਰਤੀ ਆਜ਼ਾਦੀ ਐਕਟ, 1947 ਨੇ ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ ਬਣਾਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+      "explanation": "ਦੋਵੇਂ ਗ਼ਲਤ ਹਨ। ਭਾਰਤ 1947 ਦੇ ਐਕਟ ਨਾਲ ਆਜ਼ਾਦ ਹੋਇਆ। ਰਿਜ਼ਰਵ ਬੈਂਕ ਆਰ.ਬੀ.ਆਈ. ਐਕਟ, 1934 ਨਾਲ ਬਣਿਆ।",
+      "options": [
+        "ਨਾ I, ਨਾ II",
+        "ਸਿਰਫ਼ II",
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ I"
+      ]
+    }
+  },
+  "POL-CP001-V1-030": {
+    "en": {
+      "stem": "Consider the following statements:\n1. The Regulating Act, 1773 created the post of Governor-General of Bengal.\n2. Pitt's India Act, 1784 ended the rule of the Company.\n3. The Charter Act, 1833 made laws for all British India the work of the Governor-General in Council.\nHow many of the statements given above are correct?",
+      "explanation": "Statement 2 is wrong. Company rule ended with the Act of 1858.",
+      "options": [
+        "None",
+        "Only two",
+        "Only one",
+        "All three"
+      ]
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार कीजिए:\n1. रेग्युलेटिंग एक्ट, 1773 ने बंगाल के गवर्नर-जनरल का पद बनाया।\n2. पिट्स इंडिया एक्ट, 1784 ने कंपनी का शासन समाप्त किया।\n3. चार्टर एक्ट, 1833 ने पूरे ब्रिटिश भारत के लिए कानून बनाने का काम परिषद सहित गवर्नर-जनरल को दिया।\nऊपर दिए गए कितने कथन सही हैं?",
+      "explanation": "कथन 2 गलत है। कंपनी का शासन 1858 के अधिनियम से समाप्त हुआ।",
+      "options": [
+        "कोई नहीं",
+        "केवल दो",
+        "केवल एक",
+        "तीनों"
+      ]
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰੈਗੂਲੇਟਿੰਗ ਐਕਟ, 1773 ਨੇ ਬੰਗਾਲ ਦੇ ਗਵਰਨਰ-ਜਨਰਲ ਦਾ ਅਹੁਦਾ ਬਣਾਇਆ।\n2. ਪਿਟਸ ਇੰਡੀਆ ਐਕਟ, 1784 ਨੇ ਕੰਪਨੀ ਦਾ ਰਾਜ ਖ਼ਤਮ ਕੀਤਾ।\n3. ਚਾਰਟਰ ਐਕਟ, 1833 ਨੇ ਪੂਰੇ ਬਰਤਾਨਵੀ ਭਾਰਤ ਲਈ ਕਾਨੂੰਨ ਬਣਾਉਣ ਦਾ ਕੰਮ ਕੌਂਸਲ ਸਮੇਤ ਗਵਰਨਰ-ਜਨਰਲ ਨੂੰ ਦਿੱਤਾ।\nਉੱਪਰ ਦਿੱਤੇ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "explanation": "ਕਥਨ 2 ਗ਼ਲਤ ਹੈ। ਕੰਪਨੀ ਦਾ ਰਾਜ 1858 ਦੇ ਐਕਟ ਨਾਲ ਖ਼ਤਮ ਹੋਇਆ।",
+      "options": [
+        "ਕੋਈ ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਦੋ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਤਿੰਨੇ"
+      ]
+    }
+  },
+  "POL-CP001-V1-031": {
+    "en": {
+      "stem": "Consider the following statements:\n1. The Government of India Act, 1919 introduced provincial autonomy.\n2. The Government of India Act, 1935 separated Burma from India.\n3. The Indian Independence Act, 1947 created two Dominions, India and Pakistan.\nHow many of the statements given above are correct?",
+      "explanation": "Statement 1 is wrong. The Act of 1919 introduced dyarchy. Burma was separated in 1937.",
+      "options": [
+        "None",
+        "Only one",
+        "Only two",
+        "All three"
+      ]
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार कीजिए:\n1. भारत शासन अधिनियम, 1919 ने प्रांतीय स्वायत्तता शुरू की।\n2. भारत शासन अधिनियम, 1935 ने बर्मा को भारत से अलग किया।\n3. भारतीय स्वतंत्रता अधिनियम, 1947 ने दो डोमिनियन, भारत और पाकिस्तान, बनाए।\nऊपर दिए गए कितने कथन सही हैं?",
+      "explanation": "कथन 1 गलत है। 1919 के अधिनियम ने द्वैध शासन शुरू किया। बर्मा 1937 में अलग हुआ।",
+      "options": [
+        "कोई नहीं",
+        "केवल एक",
+        "केवल दो",
+        "तीनों"
+      ]
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919 ਨੇ ਸੂਬਾਈ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ ਸ਼ੁਰੂ ਕੀਤੀ।\n2. ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1935 ਨੇ ਬਰਮਾ ਨੂੰ ਭਾਰਤ ਤੋਂ ਵੱਖ ਕੀਤਾ।\n3. ਭਾਰਤੀ ਆਜ਼ਾਦੀ ਐਕਟ, 1947 ਨੇ ਦੋ ਡੋਮੀਨੀਅਨ, ਭਾਰਤ ਅਤੇ ਪਾਕਿਸਤਾਨ, ਬਣਾਏ।\nਉੱਪਰ ਦਿੱਤੇ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "explanation": "ਕਥਨ 1 ਗ਼ਲਤ ਹੈ। 1919 ਦੇ ਐਕਟ ਨੇ ਦੋਹਰਾ ਰਾਜ ਸ਼ੁਰੂ ਕੀਤਾ। ਬਰਮਾ 1937 ਵਿੱਚ ਵੱਖ ਹੋਇਆ।",
+      "options": [
+        "ਕੋਈ ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਸਿਰਫ਼ ਦੋ",
+        "ਤਿੰਨੇ"
+      ]
+    }
+  },
+  "POL-CP001-V1-032": {
+    "en": {
+      "stem": "Consider the following statements:\n1. The Act of 1935 ended dyarchy in the provinces.\n2. The Act of 1935 divided subjects into Federal, Provincial and Concurrent Lists.\n3. The Act of 1935 provided for a Federal Court.\nHow many of the statements given above are correct?",
+      "explanation": "All three are correct. Many parts of our Constitution came from this Act.",
+      "options": [
+        "None",
+        "Only one",
+        "Only two",
+        "All three"
+      ]
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार कीजिए:\n1. 1935 के अधिनियम ने प्रांतों में द्वैध शासन समाप्त किया।\n2. 1935 के अधिनियम ने विषयों को संघीय, प्रांतीय और समवर्ती सूचियों में बाँटा।\n3. 1935 के अधिनियम ने संघीय न्यायालय का प्रावधान किया।\nऊपर दिए गए कितने कथन सही हैं?",
+      "explanation": "तीनों सही हैं। हमारे संविधान के अनेक भाग इसी अधिनियम से आए।",
+      "options": [
+        "कोई नहीं",
+        "केवल एक",
+        "केवल दो",
+        "तीनों"
+      ]
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. 1935 ਦੇ ਐਕਟ ਨੇ ਸੂਬਿਆਂ ਵਿੱਚ ਦੋਹਰਾ ਰਾਜ ਖ਼ਤਮ ਕੀਤਾ।\n2. 1935 ਦੇ ਐਕਟ ਨੇ ਵਿਸ਼ਿਆਂ ਨੂੰ ਸੰਘੀ, ਸੂਬਾਈ ਅਤੇ ਸਾਂਝੀ ਸੂਚੀ ਵਿੱਚ ਵੰਡਿਆ।\n3. 1935 ਦੇ ਐਕਟ ਨੇ ਸੰਘੀ ਅਦਾਲਤ ਦਾ ਪ੍ਰਬੰਧ ਕੀਤਾ।\nਉੱਪਰ ਦਿੱਤੇ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "explanation": "ਤਿੰਨੇ ਸਹੀ ਹਨ। ਸਾਡੇ ਸੰਵਿਧਾਨ ਦੇ ਕਈ ਹਿੱਸੇ ਇਸੇ ਐਕਟ ਤੋਂ ਆਏ।",
+      "options": [
+        "ਕੋਈ ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਸਿਰਫ਼ ਦੋ",
+        "ਤਿੰਨੇ"
+      ]
     }
   },
   "POL-CP001-V1-033": {
@@ -313,34 +995,34 @@
   },
   "POL-CP001-V1-036": {
     "en": {
-      "stem": "Why was the Simon Commission boycotted in India?",
+      "stem": "How many members did the Simon Commission have?",
       "options": [
-        "It proposed the partition of India",
-        "It ended provincial councils",
-        "It refused to visit India",
-        "It had no Indian member"
+        "3",
+        "11",
+        "15",
+        "7"
       ],
-      "explanation": "The Simon Commission was appointed in 1927 to review the Government of India Act, 1919. All seven members were British, so major Indian parties boycotted it."
+      "explanation": "All of them were British, so Indians boycotted it. It was set up in 1927 under John Simon."
     },
     "hi": {
-      "stem": "भारत में साइमन कमीशन का बहिष्कार क्यों किया गया?",
+      "stem": "साइमन कमीशन में कितने सदस्य थे?",
       "options": [
-        "इसने भारत के विभाजन का प्रस्ताव रखा",
-        "इसने प्रांतीय परिषदें समाप्त कर दीं",
-        "इसने भारत आने से मना कर दिया",
-        "इसमें कोई भारतीय सदस्य नहीं था"
+        "3",
+        "11",
+        "15",
+        "7"
       ],
-      "explanation": "साइमन कमीशन 1927 में भारत शासन अधिनियम, 1919 की समीक्षा के लिए बना। इसके सातों सदस्य अंग्रेज़ थे, इसलिए प्रमुख भारतीय दलों ने इसका बहिष्कार किया।"
+      "explanation": "सभी सदस्य अंग्रेज़ थे, इसलिए भारतीयों ने इसका बहिष्कार किया। यह 1927 में जॉन साइमन की अध्यक्षता में बना।"
     },
     "pa": {
-      "stem": "ਭਾਰਤ ਵਿੱਚ ਸਾਈਮਨ ਕਮਿਸ਼ਨ ਦਾ ਬਾਈਕਾਟ ਕਿਉਂ ਕੀਤਾ ਗਿਆ?",
+      "stem": "ਸਾਈਮਨ ਕਮਿਸ਼ਨ ਵਿੱਚ ਕਿੰਨੇ ਮੈਂਬਰ ਸਨ?",
       "options": [
-        "ਇਸਨੇ ਭਾਰਤ ਦੀ ਵੰਡ ਦੀ ਤਜਵੀਜ਼ ਰੱਖੀ",
-        "ਇਸਨੇ ਸੂਬਾਈ ਕੌਂਸਲਾਂ ਖਤਮ ਕਰ ਦਿੱਤੀਆਂ",
-        "ਇਸਨੇ ਭਾਰਤ ਆਉਣ ਤੋਂ ਮਨ੍ਹਾ ਕਰ ਦਿੱਤਾ",
-        "ਇਸ ਵਿੱਚ ਕੋਈ ਭਾਰਤੀ ਮੈਂਬਰ ਨਹੀਂ ਸੀ"
+        "3",
+        "11",
+        "15",
+        "7"
       ],
-      "explanation": "ਸਾਈਮਨ ਕਮਿਸ਼ਨ 1927 ਵਿੱਚ ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919 ਦੀ ਸਮੀਖਿਆ ਲਈ ਬਣਿਆ। ਇਸਦੇ ਸੱਤੇ ਮੈਂਬਰ ਅੰਗਰੇਜ਼ ਸਨ, ਇਸ ਲਈ ਮੁੱਖ ਭਾਰਤੀ ਪਾਰਟੀਆਂ ਨੇ ਇਸਦਾ ਬਾਈਕਾਟ ਕੀਤਾ।"
+      "explanation": "ਸਾਰੇ ਮੈਂਬਰ ਅੰਗਰੇਜ਼ ਸਨ, ਇਸ ਲਈ ਭਾਰਤੀਆਂ ਨੇ ਇਸ ਦਾ ਬਾਈਕਾਟ ਕੀਤਾ। ਇਹ 1927 ਵਿੱਚ ਜੌਨ ਸਾਈਮਨ ਦੀ ਅਗਵਾਈ ਹੇਠ ਬਣਿਆ।"
     }
   },
   "POL-CP001-V1-037": {
@@ -441,103 +1123,401 @@
   },
   "POL-CP001-V1-040": {
     "en": {
-      "explanation": "The Indian Councils Act, 1909 gave Muslims separate electorates. The Government of India Act, 1919 brought dyarchy to the provinces."
+      "explanation": "Subjects like defence and foreign affairs were to stay with the Governor-General. This part never came into force.",
+      "stem": "The Act of 1935 ended dyarchy in the provinces but proposed it at which level?",
+      "options": [
+        "The districts",
+        "The princely States",
+        "The municipalities",
+        "The Centre"
+      ]
     },
     "hi": {
-      "explanation": "1909 के अधिनियम ने मुसलमानों को पृथक निर्वाचन दिया। 1919 के अधिनियम ने प्रांतों में द्वैध शासन लागू किया।"
+      "explanation": "रक्षा और विदेश जैसे विषय गवर्नर-जनरल के पास रहने थे। यह भाग कभी लागू नहीं हुआ।",
+      "stem": "1935 के अधिनियम ने प्रांतों में द्वैध शासन समाप्त किया, पर उसे किस स्तर पर लागू करने का प्रस्ताव रखा?",
+      "options": [
+        "ज़िले",
+        "देशी रियासतें",
+        "नगरपालिकाएँ",
+        "केंद्र"
+      ]
     },
     "pa": {
-      "explanation": "1909 ਦੇ ਐਕਟ ਨੇ ਮੁਸਲਮਾਨਾਂ ਨੂੰ ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ ਦਿੱਤੇ। 1919 ਦੇ ਐਕਟ ਨੇ ਸੂਬਿਆਂ ਵਿੱਚ ਦੋਹਰਾ ਰਾਜ ਲਾਗੂ ਕੀਤਾ।"
+      "explanation": "ਰੱਖਿਆ ਅਤੇ ਵਿਦੇਸ਼ ਵਰਗੇ ਵਿਸ਼ੇ ਗਵਰਨਰ-ਜਨਰਲ ਕੋਲ ਰਹਿਣੇ ਸਨ। ਇਹ ਹਿੱਸਾ ਕਦੇ ਲਾਗੂ ਨਹੀਂ ਹੋਇਆ।",
+      "stem": "1935 ਦੇ ਐਕਟ ਨੇ ਸੂਬਿਆਂ ਵਿੱਚ ਦੋਹਰਾ ਰਾਜ ਖ਼ਤਮ ਕੀਤਾ, ਪਰ ਉਸ ਨੂੰ ਕਿਹੜੇ ਪੱਧਰ ਉੱਤੇ ਲਾਗੂ ਕਰਨ ਦੀ ਤਜਵੀਜ਼ ਰੱਖੀ?",
+      "options": [
+        "ਜ਼ਿਲ੍ਹੇ",
+        "ਦੇਸੀ ਰਿਆਸਤਾਂ",
+        "ਨਗਰ ਪਾਲਿਕਾਵਾਂ",
+        "ਕੇਂਦਰ"
+      ]
     }
   },
   "POL-CP001-V1-041": {
     "en": {
-      "explanation": "The Government of India Act, 1919 brought dyarchy to the provinces. The Act of 1935 replaced it with provincial autonomy and proposed an all-India federation."
+      "explanation": "Under our Constitution, residuary powers lie with Parliament (Article 248).",
+      "stem": "Under the Government of India Act, 1935, who held the residuary powers?",
+      "options": [
+        "The Governor-General",
+        "The provinces",
+        "The Federal Court",
+        "The princely States"
+      ]
     },
     "hi": {
-      "explanation": "1919 के अधिनियम ने प्रांतों में द्वैध शासन लागू किया। 1935 के अधिनियम ने उसकी जगह प्रांतीय स्वायत्तता दी और अखिल भारतीय संघ का प्रस्ताव रखा।"
+      "explanation": "हमारे संविधान में अवशिष्ट शक्तियाँ संसद के पास हैं (अनुच्छेद 248)।",
+      "stem": "भारत शासन अधिनियम, 1935 में अवशिष्ट शक्तियाँ किसके पास थीं?",
+      "options": [
+        "गवर्नर-जनरल",
+        "प्रांत",
+        "संघीय न्यायालय",
+        "देशी रियासतें"
+      ]
     },
     "pa": {
-      "explanation": "1919 ਦੇ ਐਕਟ ਨੇ ਸੂਬਿਆਂ ਵਿੱਚ ਦੋਹਰਾ ਰਾਜ ਲਾਗੂ ਕੀਤਾ। 1935 ਦੇ ਐਕਟ ਨੇ ਉਸਦੀ ਥਾਂ ਸੂਬਾਈ ਖੁਦਮੁਖਤਿਆਰੀ ਦਿੱਤੀ ਅਤੇ ਕੁੱਲ ਹਿੰਦ ਸੰਘ ਦੀ ਤਜਵੀਜ਼ ਰੱਖੀ।"
+      "explanation": "ਸਾਡੇ ਸੰਵਿਧਾਨ ਵਿੱਚ ਇਹ ਸ਼ਕਤੀਆਂ ਸੰਸਦ ਕੋਲ ਹਨ (ਅਨੁਛੇਦ 248)।",
+      "stem": "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1935 ਵਿੱਚ ਬਾਕੀ ਬਚੀਆਂ ਸ਼ਕਤੀਆਂ ਕਿਸ ਕੋਲ ਸਨ?",
+      "options": [
+        "ਗਵਰਨਰ-ਜਨਰਲ",
+        "ਸੂਬੇ",
+        "ਸੰਘੀ ਅਦਾਲਤ",
+        "ਦੇਸੀ ਰਿਆਸਤਾਂ"
+      ]
     }
   },
   "POL-CP001-V1-042": {
     "en": {
-      "explanation": "The Regulating Act, 1773 created the post of Governor-General of Bengal. Pitt's India Act, 1784 created the Board of Control and a system of dual control."
+      "explanation": "It was set up under the Act of 1935. The Supreme Court took its place in 1950.",
+      "stem": "In which year did the Federal Court of India begin its work?",
+      "options": [
+        "1919",
+        "1937",
+        "1935",
+        "1950"
+      ]
     },
     "hi": {
-      "explanation": "रेग्युलेटिंग एक्ट, 1773 ने बंगाल के गवर्नर-जनरल का पद बनाया। पिट्स इंडिया एक्ट, 1784 ने बोर्ड ऑफ कंट्रोल और द्वैध नियंत्रण की व्यवस्था बनाई।"
+      "explanation": "यह 1935 के अधिनियम के अंतर्गत बना। 1950 में सर्वोच्च न्यायालय ने इसका स्थान लिया।",
+      "stem": "भारत के संघीय न्यायालय ने किस वर्ष काम शुरू किया?",
+      "options": [
+        "1919",
+        "1937",
+        "1935",
+        "1950"
+      ]
     },
     "pa": {
-      "explanation": "ਰੈਗੂਲੇਟਿੰਗ ਐਕਟ, 1773 ਨੇ ਬੰਗਾਲ ਦੇ ਗਵਰਨਰ-ਜਨਰਲ ਦਾ ਅਹੁਦਾ ਬਣਾਇਆ। ਪਿਟਸ ਇੰਡੀਆ ਐਕਟ, 1784 ਨੇ ਬੋਰਡ ਆਫ਼ ਕੰਟਰੋਲ ਅਤੇ ਦੋਹਰੇ ਕੰਟਰੋਲ ਦਾ ਪ੍ਰਬੰਧ ਬਣਾਇਆ।"
+      "explanation": "ਇਹ 1935 ਦੇ ਐਕਟ ਅਧੀਨ ਬਣੀ। 1950 ਵਿੱਚ ਸੁਪਰੀਮ ਕੋਰਟ ਨੇ ਇਸ ਦੀ ਥਾਂ ਲਈ।",
+      "stem": "ਭਾਰਤ ਦੀ ਸੰਘੀ ਅਦਾਲਤ ਨੇ ਕਿਹੜੇ ਸਾਲ ਕੰਮ ਸ਼ੁਰੂ ਕੀਤਾ?",
+      "options": [
+        "1919",
+        "1937",
+        "1935",
+        "1950"
+      ]
     }
   },
   "POL-CP002-V1-001": {
     "en": {
-      "explanation": "Rajendra Prasad was elected permanent President of the Constituent Assembly on 11 December 1946. He succeeded the temporary Chairmanship used for the opening sitting."
+      "explanation": "Two days earlier, Sachchidananda Sinha had presided over the first meeting as temporary Chairman."
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "explanation": "दो दिन पहले सच्चिदानंद सिन्हा ने अस्थायी अध्यक्ष के रूप में पहली बैठक की अध्यक्षता की थी।"
+    },
+    "pa": {
+      "explanation": "ਦੋ ਦਿਨ ਪਹਿਲਾਂ ਸੱਚਿਦਾਨੰਦ ਸਿੰਹਾ ਨੇ ਅਸਥਾਈ ਪ੍ਰਧਾਨ ਵਜੋਂ ਪਹਿਲੀ ਬੈਠਕ ਦੀ ਪ੍ਰਧਾਨਗੀ ਕੀਤੀ ਸੀ।"
+    }
+  },
+  "POL-CP002-V1-002": {
+    "en": {
+      "explanation": "It was adopted on 22 January 1947 and later became the basis of the Preamble."
+    },
+    "hi": {
+      "explanation": "यह 22 जनवरी 1947 को स्वीकार हुआ और आगे चलकर प्रस्तावना का आधार बना।"
+    },
+    "pa": {
+      "explanation": "ਇਹ 22 ਜਨਵਰੀ 1947 ਨੂੰ ਸਵੀਕਾਰ ਹੋਇਆ ਅਤੇ ਅੱਗੇ ਚੱਲ ਕੇ ਪ੍ਰਸਤਾਵਨਾ ਦਾ ਆਧਾਰ ਬਣਿਆ।"
+    }
+  },
+  "POL-CP002-V1-004": {
+    "en": {
+      "stem": "How many sessions did the Constituent Assembly hold to frame the Constitution?",
+      "options": [
+        "7",
+        "22",
+        "165",
+        "11"
+      ],
+      "explanation": "These sessions covered 165 days. Of these, 114 days were spent on the Draft Constitution."
+    },
+    "hi": {
+      "stem": "संविधान बनाने के लिए संविधान सभा के कितने सत्र हुए?",
+      "options": [
+        "7",
+        "22",
+        "165",
+        "11"
+      ],
+      "explanation": "ये सत्र 165 दिन चले। इनमें से 114 दिन संविधान के प्रारूप पर लगे।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਬਣਾਉਣ ਲਈ ਸੰਵਿਧਾਨ ਸਭਾ ਦੇ ਕਿੰਨੇ ਇਜਲਾਸ ਹੋਏ?",
+      "options": [
+        "7",
+        "22",
+        "165",
+        "11"
+      ],
+      "explanation": "ਇਹ ਇਜਲਾਸ 165 ਦਿਨ ਚੱਲੇ। ਇਹਨਾਂ ਵਿੱਚੋਂ 114 ਦਿਨ ਸੰਵਿਧਾਨ ਦੇ ਮਸੌਦੇ ਉੱਤੇ ਲੱਗੇ।"
+    }
+  },
+  "POL-CP002-V1-005": {
+    "en": {
+      "stem": "How many women were members of the Constituent Assembly?",
+      "options": [
+        "15",
+        "5",
+        "26",
+        "33"
+      ],
+      "explanation": "Among them were Sarojini Naidu, Rajkumari Amrit Kaur and Hansa Mehta."
+    },
+    "hi": {
+      "stem": "संविधान सभा में कितनी महिला सदस्य थीं?",
+      "options": [
+        "15",
+        "5",
+        "26",
+        "33"
+      ],
+      "explanation": "इनमें सरोजिनी नायडू, राजकुमारी अमृत कौर और हंसा मेहता थीं।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਸਭਾ ਵਿੱਚ ਕਿੰਨੀਆਂ ਔਰਤਾਂ ਮੈਂਬਰ ਸਨ?",
+      "options": [
+        "15",
+        "5",
+        "26",
+        "33"
+      ],
+      "explanation": "ਇਹਨਾਂ ਵਿੱਚ ਸਰੋਜਨੀ ਨਾਇਡੂ, ਰਾਜਕੁਮਾਰੀ ਅੰਮ੍ਰਿਤ ਕੌਰ ਅਤੇ ਹੰਸਾ ਮਹਿਤਾ ਸਨ।"
+    }
+  },
+  "POL-CP002-V1-006": {
+    "en": {
+      "stem": "How long did the Constituent Assembly take to frame the Constitution?",
+      "options": [
+        "1 year, 6 months, 10 days",
+        "2 years, 11 months, 18 days",
+        "3 years, 5 months, 12 days",
+        "4 years, 2 months, 20 days"
+      ],
+      "explanation": "The work ran from 9 December 1946 to 26 November 1949."
+    },
+    "hi": {
+      "stem": "संविधान बनाने में संविधान सभा को कितना समय लगा?",
+      "options": [
+        "1 वर्ष, 6 माह, 10 दिन",
+        "2 वर्ष, 11 माह, 18 दिन",
+        "3 वर्ष, 5 माह, 12 दिन",
+        "4 वर्ष, 2 माह, 20 दिन"
+      ],
+      "explanation": "यह काम 9 दिसंबर 1946 से 26 नवंबर 1949 तक चला।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਬਣਾਉਣ ਵਿੱਚ ਸੰਵਿਧਾਨ ਸਭਾ ਨੂੰ ਕਿੰਨਾ ਸਮਾਂ ਲੱਗਾ?",
+      "options": [
+        "1 ਸਾਲ, 6 ਮਹੀਨੇ, 10 ਦਿਨ",
+        "2 ਸਾਲ, 11 ਮਹੀਨੇ, 18 ਦਿਨ",
+        "3 ਸਾਲ, 5 ਮਹੀਨੇ, 12 ਦਿਨ",
+        "4 ਸਾਲ, 2 ਮਹੀਨੇ, 20 ਦਿਨ"
+      ],
+      "explanation": "ਇਹ ਕੰਮ 9 ਦਸੰਬਰ 1946 ਤੋਂ 26 ਨਵੰਬਰ 1949 ਤੱਕ ਚੱਲਿਆ।"
+    }
   },
   "POL-CP002-V1-007": {
     "en": {
-      "stem": "Who served as the Chairman of the Drafting Committee?",
-      "explanation": "B. R. Ambedkar served as the Chairman of the Drafting Committee. The Drafting Committee gave legal form to the Assembly's decisions and scrutinised the constitutional draft."
+      "stem": "Who was the Chairman of the Drafting Committee?",
+      "explanation": "The committee was appointed on 29 August 1947. Ambedkar is called the chief architect of the Constitution."
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "प्रारूप समिति के अध्यक्ष कौन थे?",
+      "explanation": "समिति 29 अगस्त 1947 को बनी। आंबेडकर को संविधान का मुख्य शिल्पकार कहा जाता है।"
+    },
+    "pa": {
+      "stem": "ਮਸੌਦਾ ਕਮੇਟੀ ਦੇ ਚੇਅਰਮੈਨ ਕੌਣ ਸਨ?",
+      "explanation": "ਕਮੇਟੀ 29 ਅਗਸਤ 1947 ਨੂੰ ਬਣੀ। ਅੰਬੇਡਕਰ ਨੂੰ ਸੰਵਿਧਾਨ ਦਾ ਮੁੱਖ ਨਿਰਮਾਤਾ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+    }
   },
   "POL-CP002-V1-008": {
     "en": {
-      "stem": "Who served as the mover of the Objectives Resolution?",
-      "explanation": "Jawaharlal Nehru served as the mover of the Objectives Resolution. He moved the Resolution on 13 December 1946."
+      "stem": "Who moved the Objectives Resolution in the Constituent Assembly?",
+      "explanation": "He moved it on 13 December 1946. It laid down the ideals of the new Constitution."
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "संविधान सभा में उद्देश्य प्रस्ताव किसने पेश किया?",
+      "explanation": "उन्होंने इसे 13 दिसंबर 1946 को पेश किया। इसमें नए संविधान के आदर्श बताए गए थे।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਸਭਾ ਵਿੱਚ ਉਦੇਸ਼ ਪ੍ਰਸਤਾਵ ਕਿਸ ਨੇ ਪੇਸ਼ ਕੀਤਾ?",
+      "explanation": "ਉਹਨਾਂ ਨੇ ਇਹ 13 ਦਸੰਬਰ 1946 ਨੂੰ ਪੇਸ਼ ਕੀਤਾ। ਇਸ ਵਿੱਚ ਨਵੇਂ ਸੰਵਿਧਾਨ ਦੇ ਆਦਰਸ਼ ਦੱਸੇ ਗਏ ਸਨ।"
+    }
   },
   "POL-CP002-V1-009": {
     "en": {
-      "stem": "Who served as the temporary Chairman of the Constituent Assembly at its first sitting?",
-      "explanation": "Sachchidananda Sinha served as the temporary Chairman of the Constituent Assembly at its first sitting. He presided over the opening sitting on 9 December 1946."
+      "stem": "Who was the temporary Chairman of the Constituent Assembly at its first meeting?",
+      "explanation": "He was chosen as the oldest member, following the French practice."
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "संविधान सभा की पहली बैठक के अस्थायी अध्यक्ष कौन थे?",
+      "explanation": "फ़्रांसीसी परंपरा के अनुसार सबसे वरिष्ठ सदस्य होने के कारण उन्हें चुना गया।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਸਭਾ ਦੀ ਪਹਿਲੀ ਬੈਠਕ ਦੇ ਅਸਥਾਈ ਪ੍ਰਧਾਨ ਕੌਣ ਸਨ?",
+      "explanation": "ਫ਼ਰਾਂਸੀਸੀ ਰਵਾਇਤ ਅਨੁਸਾਰ ਸਭ ਤੋਂ ਵੱਡੀ ਉਮਰ ਦੇ ਮੈਂਬਰ ਹੋਣ ਕਰਕੇ ਉਹਨਾਂ ਨੂੰ ਚੁਣਿਆ ਗਿਆ।"
+    }
   },
   "POL-CP002-V1-010": {
     "en": {
-      "stem": "Who served as the permanent President of the Constituent Assembly?",
-      "explanation": "Rajendra Prasad served as the permanent President of the Constituent Assembly. He was elected to the permanent chair on 11 December 1946."
+      "stem": "Who was the permanent President of the Constituent Assembly?",
+      "explanation": "He later became the first President of India."
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "संविधान सभा के स्थायी अध्यक्ष कौन थे?",
+      "explanation": "वे आगे चलकर भारत के पहले राष्ट्रपति बने।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਸਭਾ ਦੇ ਸਥਾਈ ਪ੍ਰਧਾਨ ਕੌਣ ਸਨ?",
+      "explanation": "ਉਹ ਬਾਅਦ ਵਿੱਚ ਭਾਰਤ ਦੇ ਪਹਿਲੇ ਰਾਸ਼ਟਰਪਤੀ ਬਣੇ।"
+    }
   },
   "POL-CP002-V1-011": {
     "en": {
-      "explanation": "Jawaharlal Nehru was the mover of the Objectives Resolution. He moved the Resolution on 13 December 1946."
+      "explanation": "He wrote it in a flowing italic style. The Hindi copy was written by Vasant Krishan Vaidya.",
+      "stem": "Who wrote the original English Constitution of India by hand?",
+      "options": [
+        "Nandalal Bose",
+        "Satyajit Ray",
+        "Prem Behari Narain Raizada",
+        "B. N. Rau"
+      ]
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "भारत के मूल अंग्रेज़ी संविधान को हाथ से किसने लिखा?",
+      "options": [
+        "नंदलाल बोस",
+        "सत्यजित राय",
+        "प्रेम बिहारी नारायण रायज़ादा",
+        "बी. एन. राव"
+      ],
+      "explanation": "उन्होंने इसे सुंदर तिरछी लिखावट में लिखा। हिंदी प्रति वसंत कृष्ण वैद्य ने लिखी।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਦੇ ਮੂਲ ਅੰਗਰੇਜ਼ੀ ਸੰਵਿਧਾਨ ਨੂੰ ਹੱਥ ਨਾਲ ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+      "options": [
+        "ਨੰਦਲਾਲ ਬੋਸ",
+        "ਸਤਿਆਜੀਤ ਰੇਅ",
+        "ਪ੍ਰੇਮ ਬਿਹਾਰੀ ਨਾਰਾਇਣ ਰਾਏਜ਼ਾਦਾ",
+        "ਬੀ. ਐਨ. ਰਾਓ"
+      ],
+      "explanation": "ਉਹਨਾਂ ਨੇ ਇਹ ਸੋਹਣੀ ਤਿਰਛੀ ਲਿਖਾਈ ਵਿੱਚ ਲਿਖਿਆ। ਹਿੰਦੀ ਕਾਪੀ ਵਸੰਤ ਕ੍ਰਿਸ਼ਨ ਵੈਦ ਨੇ ਲਿਖੀ।"
+    }
   },
   "POL-CP002-V1-012": {
     "en": {
-      "explanation": "Sachchidananda Sinha was the temporary Chairman of the Constituent Assembly at its first sitting. He presided over the opening sitting on 9 December 1946."
+      "explanation": "The artists were from Santiniketan. They showed scenes from Indian history at the start of each Part.",
+      "stem": "Which artist and his team decorated the pages of the original Constitution?",
+      "options": [
+        "Raja Ravi Varma",
+        "Amrita Sher-Gil",
+        "M. F. Husain",
+        "Nandalal Bose"
+      ]
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "मूल संविधान के पृष्ठों को किस कलाकार और उनकी टोली ने सजाया?",
+      "options": [
+        "राजा रवि वर्मा",
+        "अमृता शेरगिल",
+        "एम. एफ़. हुसैन",
+        "नंदलाल बोस"
+      ],
+      "explanation": "कलाकार शांतिनिकेतन से थे। उन्होंने हर भाग के आरंभ में भारतीय इतिहास के दृश्य बनाए।"
+    },
+    "pa": {
+      "stem": "ਮੂਲ ਸੰਵਿਧਾਨ ਦੇ ਪੰਨਿਆਂ ਨੂੰ ਕਿਹੜੇ ਕਲਾਕਾਰ ਅਤੇ ਉਸ ਦੀ ਟੋਲੀ ਨੇ ਸਜਾਇਆ?",
+      "options": [
+        "ਰਾਜਾ ਰਵੀ ਵਰਮਾ",
+        "ਅੰਮ੍ਰਿਤਾ ਸ਼ੇਰਗਿੱਲ",
+        "ਐਮ. ਐਫ਼. ਹੁਸੈਨ",
+        "ਨੰਦਲਾਲ ਬੋਸ"
+      ],
+      "explanation": "ਕਲਾਕਾਰ ਸ਼ਾਂਤੀਨਿਕੇਤਨ ਤੋਂ ਸਨ। ਉਹਨਾਂ ਨੇ ਹਰ ਭਾਗ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਭਾਰਤੀ ਇਤਿਹਾਸ ਦੇ ਦ੍ਰਿਸ਼ ਬਣਾਏ।"
+    }
   },
   "POL-CP002-V1-013": {
     "en": {
-      "explanation": "Rajendra Prasad was the permanent President of the Constituent Assembly. He was elected to the permanent chair on 11 December 1946."
+      "explanation": "It was shown on the seal of the Assembly.",
+      "stem": "Which animal was the symbol of the Constituent Assembly?",
+      "options": [
+        "Elephant",
+        "Lion",
+        "Horse",
+        "Bull"
+      ]
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "संविधान सभा का प्रतीक चिह्न कौन-सा पशु था?",
+      "options": [
+        "हाथी",
+        "सिंह",
+        "घोड़ा",
+        "बैल"
+      ],
+      "explanation": "यह सभा की मुहर पर बना था।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਸਭਾ ਦਾ ਚਿੰਨ੍ਹ ਕਿਹੜਾ ਜਾਨਵਰ ਸੀ?",
+      "options": [
+        "ਹਾਥੀ",
+        "ਸ਼ੇਰ",
+        "ਘੋੜਾ",
+        "ਬਲਦ"
+      ],
+      "explanation": "ਇਹ ਸਭਾ ਦੀ ਮੋਹਰ ਉੱਤੇ ਬਣਿਆ ਸੀ।"
+    }
   },
   "POL-CP002-V1-014": {
     "en": {
-      "explanation": "B. N. Rau was the Constitutional Adviser to the Constituent Assembly. He prepared a rough draft for consideration by the Drafting Committee."
+      "explanation": "He prepared the first rough draft of the Constitution. He was not a member of the Assembly.",
+      "stem": "Who was the Constitutional Adviser to the Constituent Assembly?",
+      "options": [
+        "K. M. Munshi",
+        "B. N. Rau",
+        "Alladi Krishnaswamy Ayyar",
+        "T. T. Krishnamachari"
+      ]
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "संविधान सभा के संवैधानिक सलाहकार कौन थे?",
+      "options": [
+        "के. एम. मुंशी",
+        "बी. एन. राव",
+        "अल्लादी कृष्णस्वामी अय्यर",
+        "टी. टी. कृष्णमाचारी"
+      ],
+      "explanation": "उन्होंने संविधान का पहला कच्चा प्रारूप बनाया। वे सभा के सदस्य नहीं थे।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਸਭਾ ਦੇ ਸੰਵਿਧਾਨਕ ਸਲਾਹਕਾਰ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਕੇ. ਐਮ. ਮੁਨਸ਼ੀ",
+        "ਬੀ. ਐਨ. ਰਾਓ",
+        "ਅੱਲਾਦੀ ਕ੍ਰਿਸ਼ਨਾਸਵਾਮੀ ਅਈਅਰ",
+        "ਟੀ. ਟੀ. ਕ੍ਰਿਸ਼ਨਾਮਾਚਾਰੀ"
+      ],
+      "explanation": "ਉਹਨਾਂ ਨੇ ਸੰਵਿਧਾਨ ਦਾ ਪਹਿਲਾ ਕੱਚਾ ਖਰੜਾ ਬਣਾਇਆ। ਉਹ ਸਭਾ ਦੇ ਮੈਂਬਰ ਨਹੀਂ ਸਨ।"
+    }
   },
   "POL-CP002-V1-015": {
     "en": {
@@ -571,15 +1551,200 @@
       "explanation": "'ਕਾਨੂੰਨ ਵੱਲੋਂ ਸਥਾਪਤ ਪ੍ਰਕਿਰਿਆ' ਜਪਾਨ ਦੇ ਸੰਵਿਧਾਨ ਤੋਂ ਲਈ ਗਈ ਹੈ। 'ਕਾਨੂੰਨ ਦੀ ਉਚਿਤ ਪ੍ਰਕਿਰਿਆ' ਅਮਰੀਕੀ ਸੰਵਿਧਾਨ ਦਾ ਵਾਕੰਸ਼ ਹੈ।"
     }
   },
-  "POL-CP002-V1-023": {
+  "POL-CP002-V1-016": {
     "en": {
-      "stem": "How many Articles did the Constitution have when it came into force?"
+      "explanation": "He also headed the Union Constitution Committee and the States Committee."
     },
     "hi": {
-      "stem": "संविधान लागू होने के समय उसमें कितने अनुच्छेद थे?"
+      "explanation": "वे संघ संविधान समिति और राज्य समिति के भी अध्यक्ष थे।"
     },
     "pa": {
-      "stem": "ਸੰਵਿਧਾਨ ਲਾਗੂ ਹੋਣ ਵੇਲੇ ਉਸ ਵਿੱਚ ਕਿੰਨੇ ਅਨੁਛੇਦ ਸਨ?"
+      "explanation": "ਉਹ ਸੰਘ ਸੰਵਿਧਾਨ ਕਮੇਟੀ ਅਤੇ ਰਾਜ ਕਮੇਟੀ ਦੇ ਵੀ ਪ੍ਰਧਾਨ ਸਨ।"
+    }
+  },
+  "POL-CP002-V1-017": {
+    "en": {
+      "stem": "Who chaired the Assam Tribal Areas Sub-Committee of the Constituent Assembly?",
+      "options": [
+        "Gopinath Bardoloi",
+        "A. V. Thakkar",
+        "J. B. Kripalani",
+        "K. M. Munshi"
+      ],
+      "explanation": "He was the Premier of Assam. The Sixth Schedule is based on the report of this committee."
+    },
+    "hi": {
+      "stem": "संविधान सभा की असम जनजातीय क्षेत्र उप-समिति के अध्यक्ष कौन थे?",
+      "options": [
+        "गोपीनाथ बोरदोलोई",
+        "ए. वी. ठक्कर",
+        "जे. बी. कृपलानी",
+        "के. एम. मुंशी"
+      ],
+      "explanation": "वे असम के प्रधानमंत्री (प्रीमियर) थे। छठी अनुसूची इसी समिति की रिपोर्ट पर आधारित है।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਸਭਾ ਦੀ ਅਸਾਮ ਕਬਾਇਲੀ ਖੇਤਰ ਉਪ-ਕਮੇਟੀ ਦੇ ਪ੍ਰਧਾਨ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਗੋਪੀਨਾਥ ਬੋਰਦੋਲੋਈ",
+        "ਏ. ਵੀ. ਠੱਕਰ",
+        "ਜੇ. ਬੀ. ਕ੍ਰਿਪਲਾਨੀ",
+        "ਕੇ. ਐਮ. ਮੁਨਸ਼ੀ"
+      ],
+      "explanation": "ਉਹ ਅਸਾਮ ਦੇ ਪ੍ਰੀਮੀਅਰ ਸਨ। ਛੇਵੀਂ ਅਨੁਸੂਚੀ ਇਸੇ ਕਮੇਟੀ ਦੀ ਰਿਪੋਰਟ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ।"
+    }
+  },
+  "POL-CP002-V1-018": {
+    "en": {
+      "explanation": "He also headed the Advisory Committee on Fundamental Rights and Minorities."
+    },
+    "hi": {
+      "explanation": "वे मौलिक अधिकार और अल्पसंख्यक सलाहकार समिति के भी अध्यक्ष थे।"
+    },
+    "pa": {
+      "explanation": "ਉਹ ਮੂਲ ਅਧਿਕਾਰਾਂ ਅਤੇ ਘੱਟਗਿਣਤੀਆਂ ਬਾਰੇ ਸਲਾਹਕਾਰ ਕਮੇਟੀ ਦੇ ਵੀ ਪ੍ਰਧਾਨ ਸਨ।"
+    }
+  },
+  "POL-CP002-V1-019": {
+    "en": {
+      "stem": "Which of the following pairs is correctly matched?",
+      "options": [
+        "Drafting Committee — Rajendra Prasad",
+        "Provincial Constitution Committee — B. R. Ambedkar",
+        "Union Powers Committee — Jawaharlal Nehru",
+        "Union Constitution Committee — Vallabhbhai Patel"
+      ],
+      "explanation": "Ambedkar headed the Drafting Committee and Patel the Provincial Constitution Committee."
+    },
+    "hi": {
+      "stem": "निम्न में से कौन-सा युग्म सही सुमेलित है?",
+      "options": [
+        "प्रारूप समिति — राजेंद्र प्रसाद",
+        "प्रांतीय संविधान समिति — बी. आर. आंबेडकर",
+        "संघ शक्ति समिति — जवाहरलाल नेहरू",
+        "संघ संविधान समिति — वल्लभभाई पटेल"
+      ],
+      "explanation": "आंबेडकर प्रारूप समिति के और पटेल प्रांतीय संविधान समिति के अध्यक्ष थे।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜ ਸਹੀ ਮਿਲਾਇਆ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਮਸੌਦਾ ਕਮੇਟੀ — ਰਾਜੇਂਦਰ ਪ੍ਰਸਾਦ",
+        "ਸੂਬਾਈ ਸੰਵਿਧਾਨ ਕਮੇਟੀ — ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ",
+        "ਸੰਘ ਸ਼ਕਤੀ ਕਮੇਟੀ — ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ",
+        "ਸੰਘ ਸੰਵਿਧਾਨ ਕਮੇਟੀ — ਵੱਲਭਭਾਈ ਪਟੇਲ"
+      ],
+      "explanation": "ਅੰਬੇਡਕਰ ਮਸੌਦਾ ਕਮੇਟੀ ਦੇ ਅਤੇ ਪਟੇਲ ਸੂਬਾਈ ਸੰਵਿਧਾਨ ਕਮੇਟੀ ਦੇ ਪ੍ਰਧਾਨ ਸਨ।"
+    }
+  },
+  "POL-CP002-V1-020": {
+    "en": {
+      "stem": "Who chaired the Fundamental Rights Sub-Committee of the Constituent Assembly?",
+      "options": [
+        "Gopinath Bardoloi",
+        "H. C. Mookerjee",
+        "A. V. Thakkar",
+        "J. B. Kripalani"
+      ],
+      "explanation": "It worked under the Advisory Committee headed by Vallabhbhai Patel."
+    },
+    "hi": {
+      "stem": "संविधान सभा की मौलिक अधिकार उप-समिति के अध्यक्ष कौन थे?",
+      "options": [
+        "गोपीनाथ बोरदोलोई",
+        "एच. सी. मुखर्जी",
+        "ए. वी. ठक्कर",
+        "जे. बी. कृपलानी"
+      ],
+      "explanation": "यह वल्लभभाई पटेल की अध्यक्षता वाली सलाहकार समिति के अधीन काम करती थी।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਸਭਾ ਦੀ ਮੂਲ ਅਧਿਕਾਰ ਉਪ-ਕਮੇਟੀ ਦੇ ਪ੍ਰਧਾਨ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਗੋਪੀਨਾਥ ਬੋਰਦੋਲੋਈ",
+        "ਐੱਚ. ਸੀ. ਮੁਖਰਜੀ",
+        "ਏ. ਵੀ. ਠੱਕਰ",
+        "ਜੇ. ਬੀ. ਕ੍ਰਿਪਲਾਨੀ"
+      ],
+      "explanation": "ਇਹ ਵੱਲਭਭਾਈ ਪਟੇਲ ਦੀ ਪ੍ਰਧਾਨਗੀ ਵਾਲੀ ਸਲਾਹਕਾਰ ਕਮੇਟੀ ਅਧੀਨ ਕੰਮ ਕਰਦੀ ਸੀ।"
+    }
+  },
+  "POL-CP002-V1-021": {
+    "en": {
+      "stem": "Who was elected Vice-President of the Constituent Assembly?",
+      "options": [
+        "H. C. Mookerjee",
+        "Vallabhbhai Patel",
+        "K. M. Munshi",
+        "C. Rajagopalachari"
+      ],
+      "explanation": "He was a Christian leader from Bengal and later became the Governor of West Bengal."
+    },
+    "hi": {
+      "stem": "संविधान सभा के उपाध्यक्ष कौन चुने गए?",
+      "options": [
+        "एच. सी. मुखर्जी",
+        "वल्लभभाई पटेल",
+        "के. एम. मुंशी",
+        "सी. राजगोपालाचारी"
+      ],
+      "explanation": "वे बंगाल के ईसाई नेता थे और बाद में पश्चिम बंगाल के राज्यपाल बने।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਸਭਾ ਦੇ ਉਪ-ਪ੍ਰਧਾਨ ਕੌਣ ਚੁਣੇ ਗਏ?",
+      "options": [
+        "ਐੱਚ. ਸੀ. ਮੁਖਰਜੀ",
+        "ਵੱਲਭਭਾਈ ਪਟੇਲ",
+        "ਕੇ. ਐਮ. ਮੁਨਸ਼ੀ",
+        "ਸੀ. ਰਾਜਗੋਪਾਲਾਚਾਰੀ"
+      ],
+      "explanation": "ਉਹ ਬੰਗਾਲ ਦੇ ਈਸਾਈ ਆਗੂ ਸਨ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਪੱਛਮੀ ਬੰਗਾਲ ਦੇ ਰਾਜਪਾਲ ਬਣੇ।"
+    }
+  },
+  "POL-CP002-V1-022": {
+    "en": {
+      "stem": "Who chaired the Steering Committee of the Constituent Assembly?",
+      "options": [
+        "B. R. Ambedkar",
+        "Rajendra Prasad",
+        "Jawaharlal Nehru",
+        "Vallabhbhai Patel"
+      ],
+      "explanation": "He also headed the Rules of Procedure Committee and the committee on the National Flag."
+    },
+    "hi": {
+      "stem": "संविधान सभा की संचालन समिति के अध्यक्ष कौन थे?",
+      "options": [
+        "बी. आर. आंबेडकर",
+        "राजेंद्र प्रसाद",
+        "जवाहरलाल नेहरू",
+        "वल्लभभाई पटेल"
+      ],
+      "explanation": "वे प्रक्रिया नियम समिति और राष्ट्रीय ध्वज समिति के भी अध्यक्ष थे।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਸਭਾ ਦੀ ਸੰਚਾਲਨ ਕਮੇਟੀ ਦੇ ਪ੍ਰਧਾਨ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ",
+        "ਰਾਜੇਂਦਰ ਪ੍ਰਸਾਦ",
+        "ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ",
+        "ਵੱਲਭਭਾਈ ਪਟੇਲ"
+      ],
+      "explanation": "ਉਹ ਕਾਰਵਾਈ ਨਿਯਮ ਕਮੇਟੀ ਅਤੇ ਰਾਸ਼ਟਰੀ ਝੰਡੇ ਬਾਰੇ ਕਮੇਟੀ ਦੇ ਵੀ ਪ੍ਰਧਾਨ ਸਨ।"
+    }
+  },
+  "POL-CP002-V1-023": {
+    "en": {
+      "stem": "How many Articles were there in the original Constitution?",
+      "explanation": "It also had 22 Parts and 8 Schedules."
+    },
+    "hi": {
+      "stem": "मूल संविधान में कितने अनुच्छेद थे?",
+      "explanation": "इसमें 22 भाग और 8 अनुसूचियाँ भी थीं।"
+    },
+    "pa": {
+      "stem": "ਮੂਲ ਸੰਵਿਧਾਨ ਵਿੱਚ ਕਿੰਨੇ ਅਨੁਛੇਦ ਸਨ?",
+      "explanation": "ਇਸ ਵਿੱਚ 22 ਭਾਗ ਅਤੇ 8 ਅਨੁਸੂਚੀਆਂ ਵੀ ਸਨ।"
     }
   },
   "POL-CP002-V1-024": {
@@ -618,88 +1783,581 @@
       "stem": "ਕੈਬਨਿਟ ਮਿਸ਼ਨ ਯੋਜਨਾ ਵਿੱਚ ਸੰਵਿਧਾਨ ਸਭਾ ਦੀਆਂ ਕਿੰਨੀਆਂ ਸੀਟਾਂ ਬਰਤਾਨਵੀ ਭਾਰਤ ਨੂੰ ਦਿੱਤੀਆਂ ਗਈਆਂ?"
     }
   },
-  "POL-CP002-V1-035": {
+  "POL-CP002-V1-027": {
     "en": {
-      "stem": "Consider the following statements:\n1. Rajendra Prasad was the permanent President of the Constituent Assembly.\n2. Union Constitution Committee was chaired by Jawaharlal Nehru.\n3. B. R. Ambedkar was the mover of the Objectives Resolution.\nHow many of the statements given above are correct?",
-      "explanation": "Statements 1 and 2 are correct. Statement 3 is wrong because Jawaharlal Nehru moved the Objectives Resolution; B. R. Ambedkar chaired the Drafting Committee."
+      "stem": "Under the Cabinet Mission Plan, who elected the provincial members of the Constituent Assembly?",
+      "options": [
+        "All adult citizens",
+        "The Viceroy's Council",
+        "Provincial Legislative Assemblies",
+        "Rulers of princely States"
+      ],
+      "explanation": "It was an indirect election by proportional representation with the single transferable vote."
     },
     "hi": {
-      "explanation": "कथन 1 और 2 सही हैं। कथन 3 गलत है, क्योंकि उद्देश्य प्रस्ताव जवाहरलाल नेहरू ने रखा था। बी. आर. आंबेडकर प्रारूप समिति के अध्यक्ष थे।"
+      "stem": "कैबिनेट मिशन योजना में संविधान सभा के प्रांतीय सदस्यों को किसने चुना?",
+      "options": [
+        "सभी वयस्क नागरिक",
+        "वायसराय की परिषद",
+        "प्रांतीय विधानसभाएँ",
+        "देशी रियासतों के शासक"
+      ],
+      "explanation": "यह एकल संक्रमणीय मत वाला, आनुपातिक प्रतिनिधित्व से हुआ अप्रत्यक्ष चुनाव था।"
     },
     "pa": {
-      "explanation": "ਬਿਆਨ 1 ਅਤੇ 2 ਸਹੀ ਹਨ। ਬਿਆਨ 3 ਗਲਤ ਹੈ, ਕਿਉਂਕਿ ਉਦੇਸ਼ ਪ੍ਰਸਤਾਵ ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ ਨੇ ਪੇਸ਼ ਕੀਤਾ ਸੀ। ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ ਮਸੌਦਾ ਕਮੇਟੀ ਦੇ ਚੇਅਰਮੈਨ ਸਨ।"
+      "stem": "ਕੈਬਨਿਟ ਮਿਸ਼ਨ ਯੋਜਨਾ ਵਿੱਚ ਸੰਵਿਧਾਨ ਸਭਾ ਦੇ ਸੂਬਾਈ ਮੈਂਬਰਾਂ ਨੂੰ ਕਿਸ ਨੇ ਚੁਣਿਆ?",
+      "options": [
+        "ਸਾਰੇ ਬਾਲਗ ਨਾਗਰਿਕ",
+        "ਵਾਇਸਰਾਏ ਦੀ ਕੌਂਸਲ",
+        "ਸੂਬਾਈ ਵਿਧਾਨ ਸਭਾਵਾਂ",
+        "ਦੇਸੀ ਰਿਆਸਤਾਂ ਦੇ ਰਾਜੇ"
+      ],
+      "explanation": "ਇਹ ਇਕਹਿਰੀ ਤਬਾਦਲਾਯੋਗ ਵੋਟ ਵਾਲੀ, ਅਨੁਪਾਤਕ ਨੁਮਾਇੰਦਗੀ ਨਾਲ ਹੋਈ ਅਸਿੱਧੀ ਚੋਣ ਸੀ।"
+    }
+  },
+  "POL-CP002-V1-028": {
+    "en": {
+      "stem": "Which of the following pairs is correctly matched?",
+      "options": [
+        "Objectives Resolution moved — 22 January 1947",
+        "Drafting Committee appointed — 13 December 1946",
+        "Constitution signed — 26 January 1950",
+        "First meeting of the Constituent Assembly — 9 December 1946"
+      ],
+      "explanation": "The Constitution was signed on 24 January 1950 and came into force two days later."
+    },
+    "hi": {
+      "stem": "निम्न में से कौन-सा युग्म सही सुमेलित है?",
+      "options": [
+        "उद्देश्य प्रस्ताव पेश — 22 जनवरी 1947",
+        "प्रारूप समिति नियुक्त — 13 दिसंबर 1946",
+        "संविधान पर हस्ताक्षर — 26 जनवरी 1950",
+        "संविधान सभा की पहली बैठक — 9 दिसंबर 1946"
+      ],
+      "explanation": "संविधान पर 24 जनवरी 1950 को हस्ताक्षर हुए और वह दो दिन बाद लागू हुआ।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜ ਸਹੀ ਮਿਲਾਇਆ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਉਦੇਸ਼ ਪ੍ਰਸਤਾਵ ਪੇਸ਼ — 22 ਜਨਵਰੀ 1947",
+        "ਮਸੌਦਾ ਕਮੇਟੀ ਨਿਯੁਕਤ — 13 ਦਸੰਬਰ 1946",
+        "ਸੰਵਿਧਾਨ ਉੱਤੇ ਦਸਤਖ਼ਤ — 26 ਜਨਵਰੀ 1950",
+        "ਸੰਵਿਧਾਨ ਸਭਾ ਦੀ ਪਹਿਲੀ ਬੈਠਕ — 9 ਦਸੰਬਰ 1946"
+      ],
+      "explanation": "ਸੰਵਿਧਾਨ ਉੱਤੇ 24 ਜਨਵਰੀ 1950 ਨੂੰ ਦਸਤਖ਼ਤ ਹੋਏ ਅਤੇ ਉਹ ਦੋ ਦਿਨ ਬਾਅਦ ਲਾਗੂ ਹੋਇਆ।"
+    }
+  },
+  "POL-CP002-V1-029": {
+    "en": {
+      "stem": "When did the Constituent Assembly adopt the National Flag?",
+      "options": [
+        "22 July 1947",
+        "15 August 1947",
+        "26 November 1949",
+        "26 January 1950"
+      ],
+      "explanation": "The flag was designed by Pingali Venkayya. The wheel in its centre has 24 spokes."
+    },
+    "hi": {
+      "stem": "संविधान सभा ने राष्ट्रीय ध्वज कब अपनाया?",
+      "options": [
+        "22 जुलाई 1947",
+        "15 अगस्त 1947",
+        "26 नवंबर 1949",
+        "26 जनवरी 1950"
+      ],
+      "explanation": "ध्वज की रूपरेखा पिंगली वेंकैया ने बनाई थी। इसके बीच के चक्र में 24 तीलियाँ हैं।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਸਭਾ ਨੇ ਰਾਸ਼ਟਰੀ ਝੰਡਾ ਕਦੋਂ ਅਪਣਾਇਆ?",
+      "options": [
+        "22 ਜੁਲਾਈ 1947",
+        "15 ਅਗਸਤ 1947",
+        "26 ਨਵੰਬਰ 1949",
+        "26 ਜਨਵਰੀ 1950"
+      ],
+      "explanation": "ਝੰਡੇ ਦਾ ਨਮੂਨਾ ਪਿੰਗਲੀ ਵੈਂਕਈਆ ਨੇ ਬਣਾਇਆ ਸੀ। ਇਸ ਦੇ ਵਿਚਕਾਰਲੇ ਚੱਕਰ ਵਿੱਚ 24 ਡੰਡੀਆਂ ਹਨ।"
+    }
+  },
+  "POL-CP002-V1-030": {
+    "en": {
+      "stem": "When did the Constituent Assembly adopt 'Jana Gana Mana' as the National Anthem?",
+      "options": [
+        "15 August 1947",
+        "24 January 1950",
+        "22 July 1947",
+        "26 November 1949"
+      ],
+      "explanation": "On the same day, Rajendra Prasad was elected the first President of India."
+    },
+    "hi": {
+      "stem": "संविधान सभा ने 'जन गण मन' को राष्ट्रगान के रूप में कब अपनाया?",
+      "options": [
+        "15 अगस्त 1947",
+        "24 जनवरी 1950",
+        "22 जुलाई 1947",
+        "26 नवंबर 1949"
+      ],
+      "explanation": "उसी दिन राजेंद्र प्रसाद भारत के पहले राष्ट्रपति चुने गए।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਸਭਾ ਨੇ 'ਜਨ ਗਣ ਮਨ' ਨੂੰ ਰਾਸ਼ਟਰੀ ਗੀਤ ਵਜੋਂ ਕਦੋਂ ਅਪਣਾਇਆ?",
+      "options": [
+        "15 ਅਗਸਤ 1947",
+        "24 ਜਨਵਰੀ 1950",
+        "22 ਜੁਲਾਈ 1947",
+        "26 ਨਵੰਬਰ 1949"
+      ],
+      "explanation": "ਉਸੇ ਦਿਨ ਰਾਜੇਂਦਰ ਪ੍ਰਸਾਦ ਭਾਰਤ ਦੇ ਪਹਿਲੇ ਰਾਸ਼ਟਰਪਤੀ ਚੁਣੇ ਗਏ।"
+    }
+  },
+  "POL-CP002-V1-031": {
+    "en": {
+      "stem": "Consider the following statements:\nI. Sardar Patel was the permanent President of the Constituent Assembly.\nII. The Drafting Committee was appointed on 29 August 1947.\nWhich of the statements given above is/are correct?",
+      "explanation": "Statement I is wrong. Rajendra Prasad was the permanent President.",
+      "options": [
+        "I only",
+        "Both I and II",
+        "II only",
+        "Neither I nor II"
+      ]
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार कीजिए:\nI. सरदार पटेल संविधान सभा के स्थायी अध्यक्ष थे।\nII. प्रारूप समिति 29 अगस्त 1947 को नियुक्त हुई।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+      "explanation": "कथन I गलत है। स्थायी अध्यक्ष राजेंद्र प्रसाद थे।",
+      "options": [
+        "केवल I",
+        "I और II दोनों",
+        "केवल II",
+        "न तो I, न II"
+      ]
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸਰਦਾਰ ਪਟੇਲ ਸੰਵਿਧਾਨ ਸਭਾ ਦੇ ਸਥਾਈ ਪ੍ਰਧਾਨ ਸਨ।\nII. ਮਸੌਦਾ ਕਮੇਟੀ 29 ਅਗਸਤ 1947 ਨੂੰ ਨਿਯੁਕਤ ਹੋਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+      "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਸਥਾਈ ਪ੍ਰਧਾਨ ਰਾਜੇਂਦਰ ਪ੍ਰਸਾਦ ਸਨ।",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II",
+        "ਨਾ I, ਨਾ II"
+      ]
+    }
+  },
+  "POL-CP002-V1-032": {
+    "en": {
+      "stem": "Consider the following statements:\nI. B. R. Ambedkar moved the Objectives Resolution.\nII. The Constituent Assembly was elected directly by the people.\nWhich of the statements given above is/are correct?",
+      "explanation": "Both are wrong. Nehru moved the resolution. Provincial assemblies elected the members.",
+      "options": [
+        "I only",
+        "II only",
+        "Both I and II",
+        "Neither I nor II"
+      ]
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार कीजिए:\nI. बी. आर. आंबेडकर ने उद्देश्य प्रस्ताव पेश किया।\nII. संविधान सभा को जनता ने सीधे चुना था।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+      "explanation": "दोनों गलत हैं। प्रस्ताव नेहरू ने पेश किया। सदस्यों को प्रांतीय विधानसभाओं ने चुना।",
+      "options": [
+        "केवल I",
+        "केवल II",
+        "I और II दोनों",
+        "न तो I, न II"
+      ]
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ ਨੇ ਉਦੇਸ਼ ਪ੍ਰਸਤਾਵ ਪੇਸ਼ ਕੀਤਾ।\nII. ਸੰਵਿਧਾਨ ਸਭਾ ਨੂੰ ਲੋਕਾਂ ਨੇ ਸਿੱਧਾ ਚੁਣਿਆ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+      "explanation": "ਦੋਵੇਂ ਗ਼ਲਤ ਹਨ। ਪ੍ਰਸਤਾਵ ਨਹਿਰੂ ਨੇ ਪੇਸ਼ ਕੀਤਾ। ਮੈਂਬਰਾਂ ਨੂੰ ਸੂਬਾਈ ਵਿਧਾਨ ਸਭਾਵਾਂ ਨੇ ਚੁਣਿਆ।",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "ਸਿਰਫ਼ II",
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਨਾ I, ਨਾ II"
+      ]
+    }
+  },
+  "POL-CP002-V1-033": {
+    "en": {
+      "stem": "Consider the following statements:\nI. The Constitution was adopted on 26 November 1949.\nII. 26 November is observed as Constitution Day.\nWhich of the statements given above is/are correct?",
+      "explanation": "Both are correct. Constitution Day has been observed since 2015.",
+      "options": [
+        "Both I and II",
+        "II only",
+        "I only",
+        "Neither I nor II"
+      ]
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार कीजिए:\nI. संविधान 26 नवंबर 1949 को अपनाया गया।\nII. 26 नवंबर संविधान दिवस के रूप में मनाया जाता है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+      "explanation": "दोनों सही हैं। संविधान दिवस 2015 से मनाया जा रहा है।",
+      "options": [
+        "I और II दोनों",
+        "केवल II",
+        "केवल I",
+        "न तो I, न II"
+      ]
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸੰਵਿਧਾਨ 26 ਨਵੰਬਰ 1949 ਨੂੰ ਅਪਣਾਇਆ ਗਿਆ।\nII. 26 ਨਵੰਬਰ ਸੰਵਿਧਾਨ ਦਿਵਸ ਵਜੋਂ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+      "explanation": "ਦੋਵੇਂ ਸਹੀ ਹਨ। ਸੰਵਿਧਾਨ ਦਿਵਸ 2015 ਤੋਂ ਮਨਾਇਆ ਜਾ ਰਿਹਾ ਹੈ।",
+      "options": [
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II",
+        "ਸਿਰਫ਼ I",
+        "ਨਾ I, ਨਾ II"
+      ]
+    }
+  },
+  "POL-CP002-V1-034": {
+    "en": {
+      "stem": "Consider the following statements:\nI. The Muslim League stayed away from the first meeting of the Constituent Assembly.\nII. Mahatma Gandhi was a member of the Constituent Assembly.\nWhich of the statements given above is/are correct?",
+      "explanation": "Statement II is wrong. Gandhi was not a member. The League wanted a separate assembly for Pakistan.",
+      "options": [
+        "II only",
+        "I only",
+        "Both I and II",
+        "Neither I nor II"
+      ]
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार कीजिए:\nI. मुस्लिम लीग संविधान सभा की पहली बैठक से दूर रही।\nII. महात्मा गांधी संविधान सभा के सदस्य थे।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+      "explanation": "कथन II गलत है। गांधी सदस्य नहीं थे। लीग पाकिस्तान के लिए अलग सभा चाहती थी।",
+      "options": [
+        "केवल II",
+        "केवल I",
+        "I और II दोनों",
+        "न तो I, न II"
+      ]
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਮੁਸਲਿਮ ਲੀਗ ਸੰਵਿਧਾਨ ਸਭਾ ਦੀ ਪਹਿਲੀ ਬੈਠਕ ਤੋਂ ਦੂਰ ਰਹੀ।\nII. ਮਹਾਤਮਾ ਗਾਂਧੀ ਸੰਵਿਧਾਨ ਸਭਾ ਦੇ ਮੈਂਬਰ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+      "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਗਾਂਧੀ ਮੈਂਬਰ ਨਹੀਂ ਸਨ। ਲੀਗ ਪਾਕਿਸਤਾਨ ਲਈ ਵੱਖਰੀ ਸਭਾ ਚਾਹੁੰਦੀ ਸੀ।",
+      "options": [
+        "ਸਿਰਫ਼ II",
+        "ਸਿਰਫ਼ I",
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਨਾ I, ਨਾ II"
+      ]
+    }
+  },
+  "POL-CP002-V1-035": {
+    "en": {
+      "stem": "Consider the following statements:\n1. Rajendra Prasad was the permanent President of the Constituent Assembly.\n2. Jawaharlal Nehru headed the Union Constitution Committee.\n3. B. N. Rau headed the Drafting Committee.\nHow many of the statements given above are correct?",
+      "explanation": "Statement 3 is wrong. B. R. Ambedkar headed the Drafting Committee.",
+      "options": [
+        "None",
+        "Only one",
+        "Only two",
+        "All three"
+      ]
+    },
+    "hi": {
+      "explanation": "कथन 3 गलत है। प्रारूप समिति के अध्यक्ष बी. आर. आंबेडकर थे।",
+      "stem": "निम्न कथनों पर विचार कीजिए:\n1. राजेंद्र प्रसाद संविधान सभा के स्थायी अध्यक्ष थे।\n2. जवाहरलाल नेहरू संघ संविधान समिति के अध्यक्ष थे।\n3. बी. एन. राव प्रारूप समिति के अध्यक्ष थे।\nऊपर दिए गए कितने कथन सही हैं?",
+      "options": [
+        "कोई नहीं",
+        "केवल एक",
+        "केवल दो",
+        "तीनों"
+      ]
+    },
+    "pa": {
+      "explanation": "ਕਥਨ 3 ਗ਼ਲਤ ਹੈ। ਮਸੌਦਾ ਕਮੇਟੀ ਦੇ ਪ੍ਰਧਾਨ ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ ਸਨ।",
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਾਜੇਂਦਰ ਪ੍ਰਸਾਦ ਸੰਵਿਧਾਨ ਸਭਾ ਦੇ ਸਥਾਈ ਪ੍ਰਧਾਨ ਸਨ।\n2. ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ ਸੰਘ ਸੰਵਿਧਾਨ ਕਮੇਟੀ ਦੇ ਪ੍ਰਧਾਨ ਸਨ।\n3. ਬੀ. ਐਨ. ਰਾਓ ਮਸੌਦਾ ਕਮੇਟੀ ਦੇ ਪ੍ਰਧਾਨ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਕੋਈ ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਸਿਰਫ਼ ਦੋ",
+        "ਤਿੰਨੇ"
+      ]
     }
   },
   "POL-CP002-V1-036": {
     "en": {
-      "stem": "Consider the following statements:\n1. B. N. Rau was the temporary Chairman of the Constituent Assembly at its first sitting.\n2. Provincial Constitution Committee was chaired by Vallabhbhai Patel.\n3. Jawaharlal Nehru was the mover of the Objectives Resolution.\nHow many of the statements given above are correct?",
-      "explanation": "Statements 2 and 3 are correct. Statement 1 is wrong because Sachchidananda Sinha was the temporary Chairman; B. N. Rau was the Constitutional Adviser."
+      "stem": "Consider the following statements:\n1. The Constituent Assembly was set up under the Cripps Mission.\n2. Seats were given to provinces roughly at one member for every 10 lakh people.\n3. The princely States had 93 seats in the Assembly.\nHow many of the statements given above are correct?",
+      "explanation": "Statement 1 is wrong. The Assembly was set up under the Cabinet Mission Plan of 1946.",
+      "options": [
+        "None",
+        "Only one",
+        "All three",
+        "Only two"
+      ]
     },
     "hi": {
-      "explanation": "कथन 2 और 3 सही हैं। कथन 1 गलत है, क्योंकि अस्थायी अध्यक्ष सच्चिदानंद सिन्हा थे। बी. एन. राव संवैधानिक सलाहकार थे।"
+      "explanation": "कथन 1 गलत है। सभा 1946 की कैबिनेट मिशन योजना के अंतर्गत बनी।",
+      "stem": "निम्न कथनों पर विचार कीजिए:\n1. संविधान सभा क्रिप्स मिशन के अंतर्गत बनी।\n2. प्रांतों को लगभग हर 10 लाख लोगों पर एक सीट दी गई।\n3. सभा में देशी रियासतों की 93 सीटें थीं।\nऊपर दिए गए कितने कथन सही हैं?",
+      "options": [
+        "कोई नहीं",
+        "केवल एक",
+        "तीनों",
+        "केवल दो"
+      ]
     },
     "pa": {
-      "explanation": "ਬਿਆਨ 2 ਅਤੇ 3 ਸਹੀ ਹਨ। ਬਿਆਨ 1 ਗਲਤ ਹੈ, ਕਿਉਂਕਿ ਅਸਥਾਈ ਪ੍ਰਧਾਨ ਸੱਚਿਦਾਨੰਦ ਸਿਨਹਾ ਸਨ। ਬੀ. ਐਨ. ਰਾਓ ਸੰਵਿਧਾਨਕ ਸਲਾਹਕਾਰ ਸਨ।"
+      "explanation": "ਕਥਨ 1 ਗ਼ਲਤ ਹੈ। ਸਭਾ 1946 ਦੀ ਕੈਬਨਿਟ ਮਿਸ਼ਨ ਯੋਜਨਾ ਅਧੀਨ ਬਣੀ।",
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸੰਵਿਧਾਨ ਸਭਾ ਕ੍ਰਿਪਸ ਮਿਸ਼ਨ ਅਧੀਨ ਬਣੀ।\n2. ਸੂਬਿਆਂ ਨੂੰ ਲਗਭਗ ਹਰ 10 ਲੱਖ ਲੋਕਾਂ ਪਿੱਛੇ ਇੱਕ ਸੀਟ ਦਿੱਤੀ ਗਈ।\n3. ਸਭਾ ਵਿੱਚ ਦੇਸੀ ਰਿਆਸਤਾਂ ਦੀਆਂ 93 ਸੀਟਾਂ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਕੋਈ ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਤਿੰਨੇ",
+        "ਸਿਰਫ਼ ਦੋ"
+      ]
     }
   },
   "POL-CP002-V1-037": {
     "en": {
-      "stem": "Consider the following statements:\n1. B. R. Ambedkar was the Chairman of the Drafting Committee.\n2. Advisory Committee on Fundamental Rights, Minorities and Tribal and Excluded Areas was chaired by B. R. Ambedkar.\n3. Sachchidananda Sinha was the temporary Chairman of the Constituent Assembly at its first sitting.\nHow many of the statements given above are correct?",
-      "explanation": "Statements 1 and 3 are correct. Statement 2 is wrong because Vallabhbhai Patel chaired the Advisory Committee on Fundamental Rights and Minorities."
+      "stem": "Consider the following statements:\n1. The Drafting Committee had seven members.\n2. The original Constitution was printed on a press.\n3. The original Constitution had 8 Schedules.\nHow many of the statements given above are correct?",
+      "explanation": "Statement 2 is wrong. The original Constitution was written by hand.",
+      "options": [
+        "Only two",
+        "Only one",
+        "None",
+        "All three"
+      ]
     },
     "hi": {
-      "explanation": "कथन 1 और 3 सही हैं। कथन 2 गलत है, क्योंकि मौलिक अधिकार और अल्पसंख्यक संबंधी सलाहकार समिति के अध्यक्ष वल्लभभाई पटेल थे।"
+      "explanation": "कथन 2 गलत है। मूल संविधान हाथ से लिखा गया था।",
+      "stem": "निम्न कथनों पर विचार कीजिए:\n1. प्रारूप समिति में सात सदस्य थे।\n2. मूल संविधान छापेखाने में छपा था।\n3. मूल संविधान में 8 अनुसूचियाँ थीं।\nऊपर दिए गए कितने कथन सही हैं?",
+      "options": [
+        "केवल दो",
+        "केवल एक",
+        "कोई नहीं",
+        "तीनों"
+      ]
     },
     "pa": {
-      "explanation": "ਬਿਆਨ 1 ਅਤੇ 3 ਸਹੀ ਹਨ। ਬਿਆਨ 2 ਗਲਤ ਹੈ, ਕਿਉਂਕਿ ਮੂਲ ਅਧਿਕਾਰਾਂ ਅਤੇ ਘੱਟਗਿਣਤੀਆਂ ਬਾਰੇ ਸਲਾਹਕਾਰ ਕਮੇਟੀ ਦੇ ਚੇਅਰਮੈਨ ਵੱਲਭਭਾਈ ਪਟੇਲ ਸਨ।"
+      "explanation": "ਕਥਨ 2 ਗ਼ਲਤ ਹੈ। ਮੂਲ ਸੰਵਿਧਾਨ ਹੱਥ ਨਾਲ ਲਿਖਿਆ ਗਿਆ ਸੀ।",
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਮਸੌਦਾ ਕਮੇਟੀ ਵਿੱਚ ਸੱਤ ਮੈਂਬਰ ਸਨ।\n2. ਮੂਲ ਸੰਵਿਧਾਨ ਛਾਪੇਖ਼ਾਨੇ ਵਿੱਚ ਛਪਿਆ ਸੀ।\n3. ਮੂਲ ਸੰਵਿਧਾਨ ਵਿੱਚ 8 ਅਨੁਸੂਚੀਆਂ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ ਦੋ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਕੋਈ ਨਹੀਂ",
+        "ਤਿੰਨੇ"
+      ]
     }
   },
   "POL-CP002-V1-038": {
     "en": {
-      "explanation": "First sitting: 9 December 1946. Objectives Resolution moved: 13 December 1946. Drafting Committee appointed: 29 August 1947. Draft Constitution submitted: 21 February 1948."
+      "explanation": "December 1946, January 1947, August 1947 and November 1949.",
+      "stem": "Arrange these events in the correct order.",
+      "options": [
+        "Objectives Resolution → First meeting → Drafting Committee → Constitution adopted",
+        "First meeting → Objectives Resolution → Drafting Committee → Constitution adopted",
+        "First meeting → Drafting Committee → Objectives Resolution → Constitution adopted",
+        "Drafting Committee → First meeting → Constitution adopted → Objectives Resolution"
+      ]
     },
     "hi": {
-      "explanation": "पहली बैठक 9 दिसंबर 1946, उद्देश्य प्रस्ताव 13 दिसंबर 1946, प्रारूप समिति की नियुक्ति 29 अगस्त 1947 और संविधान का मसौदा 21 फरवरी 1948।"
+      "explanation": "दिसंबर 1946, जनवरी 1947, अगस्त 1947 और नवंबर 1949।",
+      "stem": "इन घटनाओं को सही क्रम में लगाइए।",
+      "options": [
+        "उद्देश्य प्रस्ताव → पहली बैठक → प्रारूप समिति → संविधान अपनाया गया",
+        "पहली बैठक → उद्देश्य प्रस्ताव → प्रारूप समिति → संविधान अपनाया गया",
+        "पहली बैठक → प्रारूप समिति → उद्देश्य प्रस्ताव → संविधान अपनाया गया",
+        "प्रारूप समिति → पहली बैठक → संविधान अपनाया गया → उद्देश्य प्रस्ताव"
+      ]
     },
     "pa": {
-      "explanation": "ਪਹਿਲੀ ਬੈਠਕ 9 ਦਸੰਬਰ 1946, ਉਦੇਸ਼ ਪ੍ਰਸਤਾਵ 13 ਦਸੰਬਰ 1946, ਮਸੌਦਾ ਕਮੇਟੀ ਦੀ ਨਿਯੁਕਤੀ 29 ਅਗਸਤ 1947 ਅਤੇ ਸੰਵਿਧਾਨ ਦਾ ਮਸੌਦਾ 21 ਫਰਵਰੀ 1948।"
+      "explanation": "ਦਸੰਬਰ 1946, ਜਨਵਰੀ 1947, ਅਗਸਤ 1947 ਅਤੇ ਨਵੰਬਰ 1949।",
+      "stem": "ਇਹਨਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸਹੀ ਤਰਤੀਬ ਵਿੱਚ ਲਾਓ।",
+      "options": [
+        "ਉਦੇਸ਼ ਪ੍ਰਸਤਾਵ → ਪਹਿਲੀ ਬੈਠਕ → ਮਸੌਦਾ ਕਮੇਟੀ → ਸੰਵਿਧਾਨ ਅਪਣਾਇਆ",
+        "ਪਹਿਲੀ ਬੈਠਕ → ਉਦੇਸ਼ ਪ੍ਰਸਤਾਵ → ਮਸੌਦਾ ਕਮੇਟੀ → ਸੰਵਿਧਾਨ ਅਪਣਾਇਆ",
+        "ਪਹਿਲੀ ਬੈਠਕ → ਮਸੌਦਾ ਕਮੇਟੀ → ਉਦੇਸ਼ ਪ੍ਰਸਤਾਵ → ਸੰਵਿਧਾਨ ਅਪਣਾਇਆ",
+        "ਮਸੌਦਾ ਕਮੇਟੀ → ਪਹਿਲੀ ਬੈਠਕ → ਸੰਵਿਧਾਨ ਅਪਣਾਇਆ → ਉਦੇਸ਼ ਪ੍ਰਸਤਾਵ"
+      ]
     }
   },
   "POL-CP002-V1-039": {
     "en": {
-      "explanation": "Rajendra Prasad elected: 11 December 1946. Objectives Resolution adopted: 22 January 1947. Draft Constitution submitted: 21 February 1948. Constitution adopted: 26 November 1949."
+      "explanation": "July 1947, February 1948, 26 November 1949 and 24 January 1950.",
+      "stem": "Arrange these events in the correct order.",
+      "options": [
+        "Draft Constitution submitted → National Flag adopted → Constitution adopted → Constitution signed",
+        "National Flag adopted → Draft Constitution submitted → Constitution signed → Constitution adopted",
+        "National Flag adopted → Draft Constitution submitted → Constitution adopted → Constitution signed",
+        "Constitution adopted → National Flag adopted → Draft Constitution submitted → Constitution signed"
+      ]
     },
     "hi": {
-      "explanation": "राजेंद्र प्रसाद का चुनाव 11 दिसंबर 1946, उद्देश्य प्रस्ताव स्वीकृत 22 जनवरी 1947, मसौदा 21 फरवरी 1948 और संविधान अंगीकृत 26 नवंबर 1949।"
+      "explanation": "जुलाई 1947, फ़रवरी 1948, 26 नवंबर 1949 और 24 जनवरी 1950।",
+      "stem": "इन घटनाओं को सही क्रम में लगाइए।",
+      "options": [
+        "संविधान का प्रारूप सौंपा → राष्ट्रीय ध्वज अपनाया → संविधान अपनाया → संविधान पर हस्ताक्षर",
+        "राष्ट्रीय ध्वज अपनाया → संविधान का प्रारूप सौंपा → संविधान पर हस्ताक्षर → संविधान अपनाया",
+        "राष्ट्रीय ध्वज अपनाया → संविधान का प्रारूप सौंपा → संविधान अपनाया → संविधान पर हस्ताक्षर",
+        "संविधान अपनाया → राष्ट्रीय ध्वज अपनाया → संविधान का प्रारूप सौंपा → संविधान पर हस्ताक्षर"
+      ]
     },
     "pa": {
-      "explanation": "ਰਾਜੇਂਦਰ ਪ੍ਰਸਾਦ ਦੀ ਚੋਣ 11 ਦਸੰਬਰ 1946, ਉਦੇਸ਼ ਪ੍ਰਸਤਾਵ ਸਵੀਕਾਰ 22 ਜਨਵਰੀ 1947, ਮਸੌਦਾ 21 ਫਰਵਰੀ 1948 ਅਤੇ ਸੰਵਿਧਾਨ ਅਪਣਾਇਆ 26 ਨਵੰਬਰ 1949।"
+      "explanation": "ਜੁਲਾਈ 1947, ਫ਼ਰਵਰੀ 1948, 26 ਨਵੰਬਰ 1949 ਅਤੇ 24 ਜਨਵਰੀ 1950।",
+      "stem": "ਇਹਨਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸਹੀ ਤਰਤੀਬ ਵਿੱਚ ਲਾਓ।",
+      "options": [
+        "ਸੰਵਿਧਾਨ ਦਾ ਮਸੌਦਾ ਸੌਂਪਿਆ → ਰਾਸ਼ਟਰੀ ਝੰਡਾ ਅਪਣਾਇਆ → ਸੰਵਿਧਾਨ ਅਪਣਾਇਆ → ਸੰਵਿਧਾਨ ਉੱਤੇ ਦਸਤਖ਼ਤ",
+        "ਰਾਸ਼ਟਰੀ ਝੰਡਾ ਅਪਣਾਇਆ → ਸੰਵਿਧਾਨ ਦਾ ਮਸੌਦਾ ਸੌਂਪਿਆ → ਸੰਵਿਧਾਨ ਉੱਤੇ ਦਸਤਖ਼ਤ → ਸੰਵਿਧਾਨ ਅਪਣਾਇਆ",
+        "ਰਾਸ਼ਟਰੀ ਝੰਡਾ ਅਪਣਾਇਆ → ਸੰਵਿਧਾਨ ਦਾ ਮਸੌਦਾ ਸੌਂਪਿਆ → ਸੰਵਿਧਾਨ ਅਪਣਾਇਆ → ਸੰਵਿਧਾਨ ਉੱਤੇ ਦਸਤਖ਼ਤ",
+        "ਸੰਵਿਧਾਨ ਅਪਣਾਇਆ → ਰਾਸ਼ਟਰੀ ਝੰਡਾ ਅਪਣਾਇਆ → ਸੰਵਿਧਾਨ ਦਾ ਮਸੌਦਾ ਸੌਂਪਿਆ → ਸੰਵਿਧਾਨ ਉੱਤੇ ਦਸਤਖ਼ਤ"
+      ]
     }
   },
   "POL-CP002-V1-040": {
     "en": {
-      "explanation": "Objectives Resolution moved: 13 December 1946. Drafting Committee appointed: 29 August 1947. Constitution adopted: 26 November 1949. Constitution signed: 24 January 1950."
+      "explanation": "The committee had seven members, with B. R. Ambedkar as Chairman.",
+      "stem": "Who among the following was a member of the Drafting Committee?",
+      "options": [
+        "Jawaharlal Nehru",
+        "Rajendra Prasad",
+        "Vallabhbhai Patel",
+        "K. M. Munshi"
+      ]
     },
     "hi": {
-      "explanation": "उद्देश्य प्रस्ताव 13 दिसंबर 1946, प्रारूप समिति 29 अगस्त 1947, संविधान अंगीकृत 26 नवंबर 1949 और हस्ताक्षर 24 जनवरी 1950।"
+      "explanation": "समिति में सात सदस्य थे और बी. आर. आंबेडकर अध्यक्ष थे।",
+      "stem": "निम्न में से कौन प्रारूप समिति के सदस्य थे?",
+      "options": [
+        "जवाहरलाल नेहरू",
+        "राजेंद्र प्रसाद",
+        "वल्लभभाई पटेल",
+        "के. एम. मुंशी"
+      ]
     },
     "pa": {
-      "explanation": "ਉਦੇਸ਼ ਪ੍ਰਸਤਾਵ 13 ਦਸੰਬਰ 1946, ਮਸੌਦਾ ਕਮੇਟੀ 29 ਅਗਸਤ 1947, ਸੰਵਿਧਾਨ ਅਪਣਾਇਆ 26 ਨਵੰਬਰ 1949 ਅਤੇ ਦਸਤਖ਼ਤ 24 ਜਨਵਰੀ 1950।"
+      "explanation": "ਕਮੇਟੀ ਵਿੱਚ ਸੱਤ ਮੈਂਬਰ ਸਨ ਅਤੇ ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ ਪ੍ਰਧਾਨ ਸਨ।",
+      "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਮਸੌਦਾ ਕਮੇਟੀ ਦੇ ਮੈਂਬਰ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ",
+        "ਰਾਜੇਂਦਰ ਪ੍ਰਸਾਦ",
+        "ਵੱਲਭਭਾਈ ਪਟੇਲ",
+        "ਕੇ. ਐਮ. ਮੁਨਸ਼ੀ"
+      ]
     }
   },
   "POL-CP002-V1-041": {
     "en": {
-      "stem": "The Indian Constitution's Fundamental Rights drew major inspiration from which source?"
+      "stem": "The idea of Fundamental Rights was taken from the constitution of which country?",
+      "options": [
+        "USA",
+        "Ireland",
+        "Canada",
+        "Japan"
+      ],
+      "explanation": "Judicial review and the post of Vice-President also came from there."
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "मौलिक अधिकारों का विचार किस देश के संविधान से लिया गया?",
+      "options": [
+        "अमेरिका",
+        "आयरलैंड",
+        "कनाडा",
+        "जापान"
+      ],
+      "explanation": "न्यायिक पुनरावलोकन और उपराष्ट्रपति का पद भी वहीं से आए।"
+    },
+    "pa": {
+      "stem": "ਮੂਲ ਅਧਿਕਾਰਾਂ ਦਾ ਵਿਚਾਰ ਕਿਹੜੇ ਦੇਸ਼ ਦੇ ਸੰਵਿਧਾਨ ਤੋਂ ਲਿਆ ਗਿਆ?",
+      "options": [
+        "ਅਮਰੀਕਾ",
+        "ਆਇਰਲੈਂਡ",
+        "ਕੈਨੇਡਾ",
+        "ਜਪਾਨ"
+      ],
+      "explanation": "ਨਿਆਂਇਕ ਪੜਚੋਲ ਅਤੇ ਉਪ-ਰਾਸ਼ਟਰਪਤੀ ਦਾ ਅਹੁਦਾ ਵੀ ਉੱਥੋਂ ਹੀ ਆਏ।"
+    }
   },
   "POL-CP002-V1-042": {
     "en": {
-      "stem": "The Indian Constitution's Directive Principles of State Policy drew major inspiration from which source?"
+      "stem": "The Directive Principles of State Policy were borrowed from the constitution of which country?",
+      "options": [
+        "USA",
+        "Ireland",
+        "Australia",
+        "Germany"
+      ],
+      "explanation": "The method of electing the President also came from Ireland."
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "राज्य के नीति निदेशक तत्व किस देश के संविधान से लिए गए?",
+      "options": [
+        "अमेरिका",
+        "आयरलैंड",
+        "ऑस्ट्रेलिया",
+        "जर्मनी"
+      ],
+      "explanation": "राष्ट्रपति के चुनाव की पद्धति भी आयरलैंड से आई।"
+    },
+    "pa": {
+      "stem": "ਰਾਜ ਦੇ ਨੀਤੀ-ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਕਿਹੜੇ ਦੇਸ਼ ਦੇ ਸੰਵਿਧਾਨ ਤੋਂ ਲਏ ਗਏ?",
+      "options": [
+        "ਅਮਰੀਕਾ",
+        "ਆਇਰਲੈਂਡ",
+        "ਆਸਟਰੇਲੀਆ",
+        "ਜਰਮਨੀ"
+      ],
+      "explanation": "ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਦਾ ਢੰਗ ਵੀ ਆਇਰਲੈਂਡ ਤੋਂ ਆਇਆ।"
+    }
+  },
+  "POL-CP002-V1-043": {
+    "en": {
+      "stem": "The largest part of the Indian Constitution was taken from which Act?",
+      "options": [
+        "Indian Councils Act, 1909",
+        "Government of India Act, 1919",
+        "Government of India Act, 1935",
+        "Indian Independence Act, 1947"
+      ],
+      "explanation": "The office of Governor, the emergency provisions and the Public Service Commissions came from it."
+    },
+    "hi": {
+      "stem": "भारतीय संविधान का सबसे बड़ा भाग किस अधिनियम से लिया गया?",
+      "options": [
+        "भारतीय परिषद अधिनियम, 1909",
+        "भारत शासन अधिनियम, 1919",
+        "भारत शासन अधिनियम, 1935",
+        "भारतीय स्वतंत्रता अधिनियम, 1947"
+      ],
+      "explanation": "राज्यपाल का पद, आपातकालीन प्रावधान और लोक सेवा आयोग इसी से आए।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤੀ ਸੰਵਿਧਾਨ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਹਿੱਸਾ ਕਿਹੜੇ ਐਕਟ ਤੋਂ ਲਿਆ ਗਿਆ?",
+      "options": [
+        "ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1909",
+        "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919",
+        "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1935",
+        "ਭਾਰਤੀ ਆਜ਼ਾਦੀ ਐਕਟ, 1947"
+      ],
+      "explanation": "ਰਾਜਪਾਲ ਦਾ ਅਹੁਦਾ, ਐਮਰਜੈਂਸੀ ਦੇ ਪ੍ਰਬੰਧ ਅਤੇ ਲੋਕ ਸੇਵਾ ਕਮਿਸ਼ਨ ਇਸੇ ਤੋਂ ਆਏ।"
+    }
+  },
+  "POL-CP002-V1-044": {
+    "en": {
+      "stem": "India took its parliamentary system of government from which country?",
+      "options": [
+        "USA",
+        "France",
+        "Switzerland",
+        "Britain"
+      ],
+      "explanation": "The rule of law and single citizenship also came from Britain."
+    },
+    "hi": {
+      "stem": "भारत ने संसदीय शासन प्रणाली किस देश से ली?",
+      "options": [
+        "अमेरिका",
+        "फ्रांस",
+        "स्विट्ज़रलैंड",
+        "ब्रिटेन"
+      ],
+      "explanation": "विधि का शासन और एकल नागरिकता भी ब्रिटेन से आए।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਨੇ ਸੰਸਦੀ ਸ਼ਾਸਨ ਪ੍ਰਣਾਲੀ ਕਿਹੜੇ ਦੇਸ਼ ਤੋਂ ਲਈ?",
+      "options": [
+        "ਅਮਰੀਕਾ",
+        "ਫ਼ਰਾਂਸ",
+        "ਸਵਿਟਜ਼ਰਲੈਂਡ",
+        "ਬਰਤਾਨੀਆ"
+      ],
+      "explanation": "ਕਾਨੂੰਨ ਦਾ ਰਾਜ ਅਤੇ ਇਕਹਿਰੀ ਨਾਗਰਿਕਤਾ ਵੀ ਬਰਤਾਨੀਆ ਤੋਂ ਆਈਆਂ।"
+    }
   },
   "POL-CP002-V1-045": {
     "en": {
@@ -829,82 +2487,508 @@
       "explanation": "ਸੰਵਿਧਾਨ ਸੋਧਣ ਦੀ ਪ੍ਰਕਿਰਿਆ ਅਤੇ ਰਾਜ ਸਭਾ ਮੈਂਬਰਾਂ ਦੀ ਅਸਿੱਧੀ ਚੋਣ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਦੇ ਸੰਵਿਧਾਨ ਤੋਂ ਪ੍ਰੇਰਿਤ ਹੈ।"
     }
   },
+  "POL-CP002-V1-049": {
+    "en": {
+      "stem": "Which provisions of the Constitution came into force on 26 November 1949 itself?",
+      "options": [
+        "Citizenship and elections",
+        "Fundamental Rights",
+        "Directive Principles",
+        "Emergency provisions"
+      ],
+      "explanation": "Articles 5 to 9 on citizenship and Article 324 on elections were among them. The rest came into force on 26 January 1950."
+    },
+    "hi": {
+      "stem": "संविधान के कौन-से प्रावधान 26 नवंबर 1949 को ही लागू हो गए थे?",
+      "options": [
+        "नागरिकता और चुनाव",
+        "मौलिक अधिकार",
+        "नीति निदेशक तत्व",
+        "आपातकालीन प्रावधान"
+      ],
+      "explanation": "इनमें नागरिकता के अनुच्छेद 5 से 9 और चुनाव का अनुच्छेद 324 थे। शेष 26 जनवरी 1950 को लागू हुए।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਦੇ ਕਿਹੜੇ ਪ੍ਰਬੰਧ 26 ਨਵੰਬਰ 1949 ਨੂੰ ਹੀ ਲਾਗੂ ਹੋ ਗਏ ਸਨ?",
+      "options": [
+        "ਨਾਗਰਿਕਤਾ ਅਤੇ ਚੋਣਾਂ",
+        "ਮੂਲ ਅਧਿਕਾਰ",
+        "ਨੀਤੀ-ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ",
+        "ਐਮਰਜੈਂਸੀ ਦੇ ਪ੍ਰਬੰਧ"
+      ],
+      "explanation": "ਇਹਨਾਂ ਵਿੱਚ ਨਾਗਰਿਕਤਾ ਦੇ ਅਨੁਛੇਦ 5 ਤੋਂ 9 ਅਤੇ ਚੋਣਾਂ ਦਾ ਅਨੁਛੇਦ 324 ਸਨ। ਬਾਕੀ 26 ਜਨਵਰੀ 1950 ਨੂੰ ਲਾਗੂ ਹੋਏ।"
+    }
+  },
+  "POL-CP002-V1-050": {
+    "en": {
+      "stem": "Who first put forward the idea of a Constituent Assembly for India in 1934?",
+      "options": [
+        "B. R. Ambedkar",
+        "M. N. Roy",
+        "Motilal Nehru",
+        "Subhas Chandra Bose"
+      ],
+      "explanation": "The Congress officially demanded a Constituent Assembly in 1935."
+    },
+    "hi": {
+      "stem": "1934 में भारत के लिए संविधान सभा का विचार सबसे पहले किसने रखा?",
+      "options": [
+        "बी. आर. आंबेडकर",
+        "एम. एन. रॉय",
+        "मोतीलाल नेहरू",
+        "सुभाष चंद्र बोस"
+      ],
+      "explanation": "कांग्रेस ने 1935 में आधिकारिक रूप से संविधान सभा की माँग की।"
+    },
+    "pa": {
+      "stem": "1934 ਵਿੱਚ ਭਾਰਤ ਲਈ ਸੰਵਿਧਾਨ ਸਭਾ ਦਾ ਵਿਚਾਰ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸ ਨੇ ਰੱਖਿਆ?",
+      "options": [
+        "ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ",
+        "ਐਮ. ਐਨ. ਰਾਏ",
+        "ਮੋਤੀਲਾਲ ਨਹਿਰੂ",
+        "ਸੁਭਾਸ਼ ਚੰਦਰ ਬੋਸ"
+      ],
+      "explanation": "ਕਾਂਗਰਸ ਨੇ 1935 ਵਿੱਚ ਅਧਿਕਾਰਤ ਤੌਰ ’ਤੇ ਸੰਵਿਧਾਨ ਸਭਾ ਦੀ ਮੰਗ ਕੀਤੀ।"
+    }
+  },
+  "POL-CP003-V3-005": {
+    "en": {
+      "stem": "The words Liberty, Equality and Fraternity in the Preamble were inspired by which revolution?",
+      "options": [
+        "French Revolution",
+        "Russian Revolution",
+        "American Revolution",
+        "Industrial Revolution"
+      ],
+      "explanation": "The French Revolution took place in 1789. The idea of a Republic also came from France."
+    },
+    "hi": {
+      "stem": "प्रस्तावना के शब्द स्वतंत्रता, समानता और बंधुता किस क्रांति से प्रेरित हैं?",
+      "options": [
+        "फ्रांसीसी क्रांति",
+        "रूसी क्रांति",
+        "अमेरिकी क्रांति",
+        "औद्योगिक क्रांति"
+      ],
+      "explanation": "फ्रांसीसी क्रांति 1789 में हुई। गणराज्य का विचार भी फ्रांस से आया।"
+    },
+    "pa": {
+      "stem": "ਪ੍ਰਸਤਾਵਨਾ ਦੇ ਸ਼ਬਦ ਆਜ਼ਾਦੀ, ਸਮਾਨਤਾ ਅਤੇ ਭਾਈਚਾਰਾ ਕਿਹੜੀ ਕ੍ਰਾਂਤੀ ਤੋਂ ਪ੍ਰੇਰਿਤ ਹਨ?",
+      "options": [
+        "ਫ਼ਰਾਂਸੀਸੀ ਕ੍ਰਾਂਤੀ",
+        "ਰੂਸੀ ਕ੍ਰਾਂਤੀ",
+        "ਅਮਰੀਕੀ ਕ੍ਰਾਂਤੀ",
+        "ਉਦਯੋਗਿਕ ਕ੍ਰਾਂਤੀ"
+      ],
+      "explanation": "ਫ਼ਰਾਂਸੀਸੀ ਕ੍ਰਾਂਤੀ 1789 ਵਿੱਚ ਹੋਈ। ਗਣਰਾਜ ਦਾ ਵਿਚਾਰ ਵੀ ਫ਼ਰਾਂਸ ਤੋਂ ਆਇਆ।"
+    }
+  },
+  "POL-CP003-V3-006": {
+    "en": {
+      "stem": "Who called the Preamble the 'identity card of the Constitution'?",
+      "options": [
+        "K. M. Munshi",
+        "N. A. Palkhivala",
+        "Ernest Barker",
+        "Thakur Das Bhargava"
+      ],
+      "explanation": "K. M. Munshi called it the horoscope of our republic. Ernest Barker called it the key-note."
+    },
+    "hi": {
+      "stem": "प्रस्तावना को 'संविधान का परिचय-पत्र' किसने कहा?",
+      "options": [
+        "के. एम. मुंशी",
+        "एन. ए. पालखीवाला",
+        "अर्नेस्ट बार्कर",
+        "ठाकुर दास भार्गव"
+      ],
+      "explanation": "के. एम. मुंशी ने इसे हमारे गणराज्य की जन्मकुंडली कहा। अर्नेस्ट बार्कर ने इसे 'की-नोट' (मूल स्वर) कहा।"
+    },
+    "pa": {
+      "stem": "ਪ੍ਰਸਤਾਵਨਾ ਨੂੰ 'ਸੰਵਿਧਾਨ ਦਾ ਪਛਾਣ-ਪੱਤਰ' ਕਿਸ ਨੇ ਕਿਹਾ?",
+      "options": [
+        "ਕੇ. ਐਮ. ਮੁਨਸ਼ੀ",
+        "ਐਨ. ਏ. ਪਾਲਖੀਵਾਲਾ",
+        "ਅਰਨੈਸਟ ਬਾਰਕਰ",
+        "ਠਾਕੁਰ ਦਾਸ ਭਾਰਗਵ"
+      ],
+      "explanation": "ਕੇ. ਐਮ. ਮੁਨਸ਼ੀ ਨੇ ਇਸ ਨੂੰ ਸਾਡੇ ਗਣਰਾਜ ਦੀ ਜਨਮ-ਪੱਤਰੀ ਕਿਹਾ। ਅਰਨੈਸਟ ਬਾਰਕਰ ਨੇ ਇਸ ਨੂੰ 'ਕੀ-ਨੋਟ' (ਮੂਲ ਸੁਰ) ਕਿਹਾ।"
+    }
+  },
+  "POL-CP003-V3-007": {
+    "en": {
+      "stem": "With which words does the Preamble begin?",
+      "options": [
+        "In the name of God",
+        "India, that is Bharat",
+        "We, the people of India",
+        "Justice, liberty, equality"
+      ],
+      "explanation": "They show that the Constitution gets its authority from the people."
+    },
+    "hi": {
+      "stem": "प्रस्तावना किन शब्दों से शुरू होती है?",
+      "options": [
+        "ईश्वर के नाम पर",
+        "भारत, अर्थात् इंडिया",
+        "हम, भारत के लोग",
+        "न्याय, स्वतंत्रता, समानता"
+      ],
+      "explanation": "ये शब्द बताते हैं कि संविधान को शक्ति जनता से मिलती है।"
+    },
+    "pa": {
+      "stem": "ਪ੍ਰਸਤਾਵਨਾ ਕਿਹੜੇ ਸ਼ਬਦਾਂ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ?",
+      "options": [
+        "ਰੱਬ ਦੇ ਨਾਂ ਉੱਤੇ",
+        "ਇੰਡੀਆ, ਯਾਨੀ ਭਾਰਤ",
+        "ਅਸੀਂ, ਭਾਰਤ ਦੇ ਲੋਕ",
+        "ਨਿਆਂ, ਆਜ਼ਾਦੀ, ਸਮਾਨਤਾ"
+      ],
+      "explanation": "ਇਹ ਸ਼ਬਦ ਦੱਸਦੇ ਹਨ ਕਿ ਸੰਵਿਧਾਨ ਨੂੰ ਤਾਕਤ ਲੋਕਾਂ ਤੋਂ ਮਿਲਦੀ ਹੈ।"
+    }
+  },
+  "POL-CP003-V3-008": {
+    "en": {
+      "stem": "The Preamble of the Constitution is based on which of the following?",
+      "options": [
+        "Nehru Report",
+        "August Offer",
+        "Government of India Act, 1919",
+        "Objectives Resolution"
+      ],
+      "explanation": "Jawaharlal Nehru moved this resolution on 13 December 1946."
+    },
+    "hi": {
+      "stem": "संविधान की प्रस्तावना इनमें से किस पर आधारित है?",
+      "options": [
+        "नेहरू रिपोर्ट",
+        "अगस्त प्रस्ताव",
+        "भारत शासन अधिनियम, 1919",
+        "उद्देश्य प्रस्ताव"
+      ],
+      "explanation": "जवाहरलाल नेहरू ने यह प्रस्ताव 13 दिसंबर 1946 को पेश किया।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਦੀ ਪ੍ਰਸਤਾਵਨਾ ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਸ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ?",
+      "options": [
+        "ਨਹਿਰੂ ਰਿਪੋਰਟ",
+        "ਅਗਸਤ ਪੇਸ਼ਕਸ਼",
+        "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919",
+        "ਉਦੇਸ਼ ਪ੍ਰਸਤਾਵ"
+      ],
+      "explanation": "ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ ਨੇ ਇਹ ਪ੍ਰਸਤਾਵ 13 ਦਸੰਬਰ 1946 ਨੂੰ ਪੇਸ਼ ਕੀਤਾ।"
+    }
+  },
+  "POL-CP003-V3-012": {
+    "en": {
+      "stem": "How many times has the Preamble been amended?",
+      "options": [
+        "Never",
+        "Twice",
+        "Three times",
+        "Once"
+      ],
+      "explanation": "It was amended only in 1976, by the Forty-second Amendment."
+    },
+    "hi": {
+      "stem": "प्रस्तावना में कितनी बार संशोधन हुआ है?",
+      "options": [
+        "कभी नहीं",
+        "दो बार",
+        "तीन बार",
+        "एक बार"
+      ],
+      "explanation": "यह केवल 1976 में 42वें संशोधन से बदली गई।"
+    },
+    "pa": {
+      "stem": "ਪ੍ਰਸਤਾਵਨਾ ਵਿੱਚ ਕਿੰਨੀ ਵਾਰ ਸੋਧ ਹੋਈ ਹੈ?",
+      "options": [
+        "ਕਦੇ ਨਹੀਂ",
+        "ਦੋ ਵਾਰ",
+        "ਤਿੰਨ ਵਾਰ",
+        "ਇੱਕ ਵਾਰ"
+      ],
+      "explanation": "ਇਹ ਸਿਰਫ਼ 1976 ਵਿੱਚ 42ਵੀਂ ਸੋਧ ਨਾਲ ਬਦਲੀ ਗਈ।"
+    }
+  },
+  "POL-CP003-V3-013": {
+    "en": {
+      "stem": "Which three words did the Forty-second Amendment add to the Preamble?",
+      "options": [
+        "Socialist, Secular and Integrity",
+        "Sovereign, Socialist and Republic",
+        "Justice, Liberty and Equality",
+        "Democratic, Secular and Fraternity"
+      ],
+      "explanation": "The amendment was made in 1976, during the National Emergency."
+    },
+    "hi": {
+      "stem": "42वें संशोधन ने प्रस्तावना में कौन-से तीन शब्द जोड़े?",
+      "options": [
+        "समाजवादी, पंथनिरपेक्ष और अखंडता",
+        "संप्रभु, समाजवादी और गणराज्य",
+        "न्याय, स्वतंत्रता और समानता",
+        "लोकतांत्रिक, पंथनिरपेक्ष और बंधुता"
+      ],
+      "explanation": "यह संशोधन 1976 में राष्ट्रीय आपातकाल के दौरान हुआ।"
+    },
+    "pa": {
+      "stem": "42ਵੀਂ ਸੋਧ ਨੇ ਪ੍ਰਸਤਾਵਨਾ ਵਿੱਚ ਕਿਹੜੇ ਤਿੰਨ ਸ਼ਬਦ ਜੋੜੇ?",
+      "options": [
+        "ਸਮਾਜਵਾਦੀ, ਧਰਮ ਨਿਰਪੱਖ ਅਤੇ ਅਖੰਡਤਾ",
+        "ਪ੍ਰਭੂਸੱਤਾ-ਸੰਪੰਨ, ਸਮਾਜਵਾਦੀ ਅਤੇ ਗਣਰਾਜ",
+        "ਨਿਆਂ, ਆਜ਼ਾਦੀ ਅਤੇ ਸਮਾਨਤਾ",
+        "ਲੋਕਤੰਤਰੀ, ਧਰਮ ਨਿਰਪੱਖ ਅਤੇ ਭਾਈਚਾਰਾ"
+      ],
+      "explanation": "ਇਹ ਸੋਧ 1976 ਵਿੱਚ ਕੌਮੀ ਐਮਰਜੈਂਸੀ ਦੌਰਾਨ ਹੋਈ।"
+    }
+  },
   "POL-CP003-V3-015": {
     "en": {
-      "explanation": "Article 2 deals with admission or establishment of new States."
+      "explanation": "Dadra and Nagar Haveli was merged with Daman and Diu on 26 January 2020.",
+      "stem": "How many States and Union Territories does India have?",
+      "options": [
+        "29 States and 7 Union Territories",
+        "28 States and 9 Union Territories",
+        "28 States and 8 Union Territories",
+        "27 States and 8 Union Territories"
+      ]
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "भारत में कितने राज्य और केंद्र शासित प्रदेश हैं?",
+      "options": [
+        "29 राज्य और 7 केंद्र शासित प्रदेश",
+        "28 राज्य और 9 केंद्र शासित प्रदेश",
+        "28 राज्य और 8 केंद्र शासित प्रदेश",
+        "27 राज्य और 8 केंद्र शासित प्रदेश"
+      ],
+      "explanation": "26 जनवरी 2020 को दादरा और नगर हवेली को दमन और दीव में मिलाया गया।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਵਿੱਚ ਕਿੰਨੇ ਰਾਜ ਅਤੇ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਹਨ?",
+      "options": [
+        "29 ਰਾਜ ਅਤੇ 7 ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼",
+        "28 ਰਾਜ ਅਤੇ 9 ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼",
+        "28 ਰਾਜ ਅਤੇ 8 ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼",
+        "27 ਰਾਜ ਅਤੇ 8 ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼"
+      ],
+      "explanation": "26 ਜਨਵਰੀ 2020 ਨੂੰ ਦਾਦਰਾ ਅਤੇ ਨਗਰ ਹਵੇਲੀ ਨੂੰ ਦਮਨ ਅਤੇ ਦੀਵ ਨਾਲ ਮਿਲਾਇਆ ਗਿਆ।"
+    }
   },
   "POL-CP003-V3-016": {
     "en": {
-      "explanation": "Article 3 deals with formation of new States and alteration of areas, boundaries or names of existing States."
+      "explanation": "It was formed from Andhra Pradesh on 2 June 2014. The other three were formed in 2000.",
+      "stem": "Which is the newest State of India?",
+      "options": [
+        "Jharkhand",
+        "Uttarakhand",
+        "Chhattisgarh",
+        "Telangana"
+      ]
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "भारत का सबसे नया राज्य कौन-सा है?",
+      "options": [
+        "झारखंड",
+        "उत्तराखंड",
+        "छत्तीसगढ़",
+        "तेलंगाना"
+      ],
+      "explanation": "यह 2 जून 2014 को आंध्र प्रदेश से बना। अन्य तीन राज्य 2000 में बने।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਦਾ ਸਭ ਤੋਂ ਨਵਾਂ ਰਾਜ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਝਾਰਖੰਡ",
+        "ਉੱਤਰਾਖੰਡ",
+        "ਛੱਤੀਸਗੜ੍ਹ",
+        "ਤੇਲੰਗਾਨਾ"
+      ],
+      "explanation": "ਇਹ 2 ਜੂਨ 2014 ਨੂੰ ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼ ਤੋਂ ਬਣਿਆ। ਬਾਕੀ ਤਿੰਨ ਰਾਜ 2000 ਵਿੱਚ ਬਣੇ।"
+    }
   },
   "POL-CP003-V3-017": {
     "en": {
-      "explanation": "Article 4 deals with consequential provisions for laws made under Articles 2 and 3."
+      "explanation": "It was formed on 1 November under the Punjab Reorganisation Act. Chandigarh became a Union Territory.",
+      "stem": "In which year was Haryana formed as a separate State from Punjab?",
+      "options": [
+        "1966",
+        "1956",
+        "1960",
+        "1971"
+      ]
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "हरियाणा किस वर्ष पंजाब से अलग राज्य बना?",
+      "options": [
+        "1966",
+        "1956",
+        "1960",
+        "1971"
+      ],
+      "explanation": "यह पंजाब पुनर्गठन अधिनियम से 1 नवंबर को बना। चंडीगढ़ केंद्र शासित प्रदेश बना।"
+    },
+    "pa": {
+      "stem": "ਹਰਿਆਣਾ ਕਿਹੜੇ ਸਾਲ ਪੰਜਾਬ ਤੋਂ ਵੱਖਰਾ ਰਾਜ ਬਣਿਆ?",
+      "options": [
+        "1966",
+        "1956",
+        "1960",
+        "1971"
+      ],
+      "explanation": "ਇਹ ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ ਨਾਲ 1 ਨਵੰਬਰ ਨੂੰ ਬਣਿਆ। ਚੰਡੀਗੜ੍ਹ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਿਆ।"
+    }
   },
   "POL-CP003-V3-018": {
     "en": {
-      "explanation": "Article 1 deals with name and territory of the Union."
+      "explanation": "It became the 22nd State by the Thirty-sixth Amendment.",
+      "stem": "In which year did Sikkim become a State of India?",
+      "options": [
+        "1961",
+        "1975",
+        "1969",
+        "1987"
+      ]
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "सिक्किम किस वर्ष भारत का राज्य बना?",
+      "options": [
+        "1961",
+        "1975",
+        "1969",
+        "1987"
+      ],
+      "explanation": "यह 36वें संशोधन से 22वाँ राज्य बना।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਕਮ ਕਿਹੜੇ ਸਾਲ ਭਾਰਤ ਦਾ ਰਾਜ ਬਣਿਆ?",
+      "options": [
+        "1961",
+        "1975",
+        "1969",
+        "1987"
+      ],
+      "explanation": "ਇਹ 36ਵੀਂ ਸੋਧ ਨਾਲ 22ਵਾਂ ਰਾਜ ਬਣਿਆ।"
+    }
   },
   "POL-CP003-V3-019": {
     "en": {
-      "stem": "Which Article deals with formation of new States and alteration of areas, boundaries or names of existing States?",
-      "explanation": "Article 3 deals with formation of new States and alteration of areas, boundaries or names of existing States."
+      "stem": "Under which Article can Parliament form a new State or change the name of a State?",
+      "explanation": "Parliament can also change the area or boundary of a State under it."
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "संसद किस अनुच्छेद के अंतर्गत नया राज्य बना सकती है या किसी राज्य का नाम बदल सकती है?",
+      "explanation": "इसके अंतर्गत संसद राज्य का क्षेत्र या सीमा भी बदल सकती है।"
+    },
+    "pa": {
+      "stem": "ਸੰਸਦ ਕਿਹੜੇ ਅਨੁਛੇਦ ਅਧੀਨ ਨਵਾਂ ਰਾਜ ਬਣਾ ਸਕਦੀ ਹੈ ਜਾਂ ਕਿਸੇ ਰਾਜ ਦਾ ਨਾਂ ਬਦਲ ਸਕਦੀ ਹੈ?",
+      "explanation": "ਇਸ ਅਧੀਨ ਸੰਸਦ ਰਾਜ ਦਾ ਖੇਤਰ ਜਾਂ ਹੱਦ ਵੀ ਬਦਲ ਸਕਦੀ ਹੈ।"
+    }
   },
   "POL-CP003-V3-020": {
     "en": {
-      "stem": "Which Article deals with consequential provisions for laws made under Articles 2 and 3?",
-      "explanation": "Article 4 deals with consequential provisions for laws made under Articles 2 and 3."
+      "stem": "Which Article says that a law made under Article 2 or 3 is not a constitutional amendment?",
+      "explanation": "So Parliament can pass such a law by a simple majority."
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "कौन-सा अनुच्छेद कहता है कि अनुच्छेद 2 या 3 के अंतर्गत बना कानून संविधान संशोधन नहीं है?",
+      "explanation": "इसलिए संसद ऐसा कानून साधारण बहुमत से पारित कर सकती है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜਾ ਅਨੁਛੇਦ ਕਹਿੰਦਾ ਹੈ ਕਿ ਅਨੁਛੇਦ 2 ਜਾਂ 3 ਅਧੀਨ ਬਣਿਆ ਕਾਨੂੰਨ ਸੰਵਿਧਾਨ ਸੋਧ ਨਹੀਂ ਹੈ?",
+      "explanation": "ਇਸ ਲਈ ਸੰਸਦ ਅਜਿਹਾ ਕਾਨੂੰਨ ਸਾਧਾਰਨ ਬਹੁਮਤ ਨਾਲ ਪਾਸ ਕਰ ਸਕਦੀ ਹੈ।"
+    }
   },
   "POL-CP003-V3-021": {
     "en": {
-      "stem": "Which Article deals with name and territory of the Union?",
-      "explanation": "Article 1 deals with name and territory of the Union."
+      "stem": "Which Article deals with the name and territory of the Union?",
+      "explanation": "It says that India, that is Bharat, shall be a Union of States."
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "संघ के नाम और राज्यक्षेत्र का वर्णन किस अनुच्छेद में है?",
+      "explanation": "इसके अनुसार भारत, अर्थात् इंडिया, राज्यों का संघ होगा।"
+    },
+    "pa": {
+      "stem": "ਸੰਘ ਦੇ ਨਾਂ ਅਤੇ ਖੇਤਰ ਦਾ ਵੇਰਵਾ ਕਿਹੜੇ ਅਨੁਛੇਦ ਵਿੱਚ ਹੈ?",
+      "explanation": "ਇਸ ਅਨੁਸਾਰ ਇੰਡੀਆ, ਯਾਨੀ ਭਾਰਤ, ਰਾਜਾਂ ਦਾ ਸੰਘ ਹੋਵੇਗਾ।"
+    }
   },
   "POL-CP003-V3-022": {
     "en": {
-      "stem": "Which Article deals with admission or establishment of new States?",
-      "explanation": "Article 2 deals with admission or establishment of new States."
+      "stem": "Under which Article can Parliament admit new States into the Union of India?",
+      "explanation": "Article 3 is different. It deals with changes in the existing States."
     },
-    "hi": {},
-    "pa": {}
-  },
-  "POL-CP003-V3-023": {
-    "en": {},
     "hi": {
-      "explanation": "अनुच्छेद 1 कहता है, ‘इंडिया, अर्थात भारत, राज्यों का संघ होगा।’ इसलिए संविधान में दोनों नाम मिलते हैं।"
+      "stem": "संसद किस अनुच्छेद के अंतर्गत नए राज्यों को भारत संघ में शामिल कर सकती है?",
+      "explanation": "अनुच्छेद 3 इससे अलग है। वह मौजूदा राज्यों में बदलाव के बारे में है।"
     },
     "pa": {
-      "explanation": "ਅਨੁਛੇਦ 1 ਕਹਿੰਦਾ ਹੈ, ‘ਇੰਡੀਆ, ਅਰਥਾਤ ਭਾਰਤ, ਰਾਜਾਂ ਦਾ ਸੰਘ ਹੋਵੇਗਾ।’ ਇਸ ਲਈ ਸੰਵਿਧਾਨ ਵਿੱਚ ਦੋਵੇਂ ਨਾਮ ਮਿਲਦੇ ਹਨ।"
+      "stem": "ਸੰਸਦ ਕਿਹੜੇ ਅਨੁਛੇਦ ਅਧੀਨ ਨਵੇਂ ਰਾਜਾਂ ਨੂੰ ਭਾਰਤ ਸੰਘ ਵਿੱਚ ਸ਼ਾਮਲ ਕਰ ਸਕਦੀ ਹੈ?",
+      "explanation": "ਅਨੁਛੇਦ 3 ਇਸ ਤੋਂ ਵੱਖਰਾ ਹੈ। ਉਹ ਮੌਜੂਦਾ ਰਾਜਾਂ ਵਿੱਚ ਤਬਦੀਲੀ ਬਾਰੇ ਹੈ।"
+    }
+  },
+  "POL-CP003-V3-023": {
+    "en": {
+      "stem": "Article 1 of the Constitution uses which two names for our country?",
+      "options": [
+        "India and Hindustan",
+        "Bharat and Hindustan",
+        "India and Bharat",
+        "Aryavarta and Bharat"
+      ],
+      "explanation": "Its opening words are 'India, that is Bharat'."
+    },
+    "hi": {
+      "explanation": "अंग्रेज़ी पाठ 'इंडिया, दैट इज़ भारत' शब्दों से शुरू होता है।",
+      "stem": "संविधान के अनुच्छेद 1 में हमारे देश के कौन-से दो नाम हैं?",
+      "options": [
+        "इंडिया और हिंदुस्तान",
+        "भारत और हिंदुस्तान",
+        "इंडिया और भारत",
+        "आर्यावर्त और भारत"
+      ]
+    },
+    "pa": {
+      "explanation": "ਇਹ 'ਇੰਡੀਆ, ਯਾਨੀ ਭਾਰਤ' ਸ਼ਬਦਾਂ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।",
+      "stem": "ਸੰਵਿਧਾਨ ਦੇ ਅਨੁਛੇਦ 1 ਵਿੱਚ ਸਾਡੇ ਦੇਸ਼ ਦੇ ਕਿਹੜੇ ਦੋ ਨਾਂ ਹਨ?",
+      "options": [
+        "ਇੰਡੀਆ ਅਤੇ ਹਿੰਦੁਸਤਾਨ",
+        "ਭਾਰਤ ਅਤੇ ਹਿੰਦੁਸਤਾਨ",
+        "ਇੰਡੀਆ ਅਤੇ ਭਾਰਤ",
+        "ਆਰੀਆਵਰਤ ਅਤੇ ਭਾਰਤ"
+      ]
     }
   },
   "POL-CP003-V3-024": {
-    "en": {},
+    "en": {
+      "stem": "What majority does Parliament need to form a new State?",
+      "options": [
+        "Two-thirds majority",
+        "Three-fourths majority",
+        "Approval of half the States",
+        "Simple majority"
+      ],
+      "explanation": "Such a law is not treated as a constitutional amendment (Article 4)."
+    },
     "hi": {
-      "explanation": "अनुच्छेद 1(3) भारत के क्षेत्र में तीन चीज़ें गिनता है: राज्यों के क्षेत्र, पहली अनुसूची के संघ राज्य क्षेत्र और आगे अर्जित किए जाने वाले क्षेत्र।"
+      "explanation": "ऐसा कानून संविधान संशोधन नहीं माना जाता (अनुच्छेद 4)।",
+      "stem": "नया राज्य बनाने के लिए संसद को कैसा बहुमत चाहिए?",
+      "options": [
+        "दो-तिहाई बहुमत",
+        "तीन-चौथाई बहुमत",
+        "आधे राज्यों की मंज़ूरी",
+        "साधारण बहुमत"
+      ]
     },
     "pa": {
-      "explanation": "ਅਨੁਛੇਦ 1(3) ਭਾਰਤ ਦੇ ਖੇਤਰ ਵਿੱਚ ਤਿੰਨ ਚੀਜ਼ਾਂ ਗਿਣਦਾ ਹੈ: ਰਾਜਾਂ ਦੇ ਖੇਤਰ, ਪਹਿਲੀ ਅਨੁਸੂਚੀ ਦੇ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਅਤੇ ਅੱਗੇ ਹਾਸਲ ਕੀਤੇ ਜਾਣ ਵਾਲੇ ਖੇਤਰ।"
+      "explanation": "ਅਜਿਹਾ ਕਾਨੂੰਨ ਸੰਵਿਧਾਨ ਸੋਧ ਨਹੀਂ ਮੰਨਿਆ ਜਾਂਦਾ (ਅਨੁਛੇਦ 4)।",
+      "stem": "ਨਵਾਂ ਰਾਜ ਬਣਾਉਣ ਲਈ ਸੰਸਦ ਨੂੰ ਕਿਹੋ ਜਿਹਾ ਬਹੁਮਤ ਚਾਹੀਦਾ ਹੈ?",
+      "options": [
+        "ਦੋ-ਤਿਹਾਈ ਬਹੁਮਤ",
+        "ਤਿੰਨ-ਚੌਥਾਈ ਬਹੁਮਤ",
+        "ਅੱਧੇ ਰਾਜਾਂ ਦੀ ਮਨਜ਼ੂਰੀ",
+        "ਸਾਧਾਰਨ ਬਹੁਮਤ"
+      ]
     }
   },
   "POL-CP003-V3-025": {
@@ -917,37 +3001,63 @@
     }
   },
   "POL-CP003-V3-026": {
-    "en": {},
+    "en": {
+      "stem": "Which Schedule of the Constitution lists the States and Union Territories?",
+      "explanation": "The Fourth Schedule gives the number of Rajya Sabha seats of each State."
+    },
     "hi": {
-      "explanation": "पहली अनुसूची में सभी राज्यों और संघ राज्य क्षेत्रों के नाम और उनके क्षेत्र दिए गए हैं। अनुच्छेद 1 इसी अनुसूची का उल्लेख करता है।"
+      "explanation": "चौथी अनुसूची में हर राज्य की राज्यसभा सीटों की संख्या है।",
+      "stem": "संविधान की किस अनुसूची में राज्यों और केंद्र शासित प्रदेशों की सूची है?"
     },
     "pa": {
-      "explanation": "ਪਹਿਲੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਸਾਰੇ ਰਾਜਾਂ ਅਤੇ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਦੇ ਨਾਮ ਅਤੇ ਖੇਤਰ ਦਿੱਤੇ ਗਏ ਹਨ। ਅਨੁਛੇਦ 1 ਇਸੇ ਅਨੁਸੂਚੀ ਦਾ ਜ਼ਿਕਰ ਕਰਦਾ ਹੈ।"
+      "explanation": "ਚੌਥੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਹਰ ਰਾਜ ਦੀਆਂ ਰਾਜ ਸਭਾ ਸੀਟਾਂ ਦੀ ਗਿਣਤੀ ਹੈ।",
+      "stem": "ਸੰਵਿਧਾਨ ਦੀ ਕਿਹੜੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਰਾਜਾਂ ਅਤੇ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਦੀ ਸੂਚੀ ਹੈ?"
     }
   },
   "POL-CP003-V3-027": {
-    "en": {},
+    "en": {
+      "stem": "A Bill to form a new State can be introduced in Parliament only on whose recommendation?",
+      "explanation": "The Bill can be introduced in either House of Parliament."
+    },
     "hi": {
-      "explanation": "राज्य बनाने या उसका क्षेत्र, सीमा या नाम बदलने वाला विधेयक राष्ट्रपति की सिफारिश के बाद ही संसद में रखा जा सकता है।"
+      "explanation": "विधेयक संसद के किसी भी सदन में पेश हो सकता है।",
+      "stem": "नया राज्य बनाने का विधेयक संसद में केवल किसकी सिफ़ारिश पर पेश हो सकता है?"
     },
     "pa": {
-      "explanation": "ਨਵਾਂ ਰਾਜ ਬਣਾਉਣ ਜਾਂ ਕਿਸੇ ਰਾਜ ਦਾ ਖੇਤਰ, ਹੱਦ ਜਾਂ ਨਾਮ ਬਦਲਣ ਵਾਲਾ ਬਿੱਲ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਤੋਂ ਬਾਅਦ ਹੀ ਸੰਸਦ ਵਿੱਚ ਪੇਸ਼ ਹੋ ਸਕਦਾ ਹੈ।"
+      "explanation": "ਬਿੱਲ ਸੰਸਦ ਦੇ ਕਿਸੇ ਵੀ ਸਦਨ ਵਿੱਚ ਪੇਸ਼ ਹੋ ਸਕਦਾ ਹੈ।",
+      "stem": "ਨਵਾਂ ਰਾਜ ਬਣਾਉਣ ਦਾ ਬਿੱਲ ਸੰਸਦ ਵਿੱਚ ਸਿਰਫ਼ ਕਿਸ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਉੱਤੇ ਪੇਸ਼ ਹੋ ਸਕਦਾ ਹੈ?"
     }
   },
   "POL-CP003-V3-028": {
     "en": {
       "options": [
-        "Put the proposal to a statewide referendum",
-        "Obtain the State Legislature's binding consent",
-        "Refer it to the Supreme Court for approval",
-        "Refer it to the State Legislature for its views"
-      ]
+        "The Supreme Court",
+        "The Election Commission",
+        "The Governor of that State",
+        "The Legislature of that State"
+      ],
+      "stem": "Before a Bill changes the boundary of a State, the President must send it to whom for views?",
+      "explanation": "The President fixes a time limit for the State Legislature to give its views."
     },
     "hi": {
-      "explanation": "राष्ट्रपति प्रस्ताव को राज्य विधानमंडल के पास भेजते हैं और विचार देने की अवधि तय करते हैं। राज्य की सहमति आवश्यक नहीं है।"
+      "explanation": "राष्ट्रपति राय देने के लिए राज्य विधानमंडल की समय-सीमा तय करते हैं।",
+      "stem": "किसी राज्य की सीमा बदलने वाला विधेयक राष्ट्रपति को राय के लिए किसे भेजना होता है?",
+      "options": [
+        "सर्वोच्च न्यायालय",
+        "निर्वाचन आयोग",
+        "उस राज्य का राज्यपाल",
+        "उस राज्य का विधानमंडल"
+      ]
     },
     "pa": {
-      "explanation": "ਰਾਸ਼ਟਰਪਤੀ ਪ੍ਰਸਤਾਵ ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਕੋਲ ਭੇਜਦਾ ਹੈ ਅਤੇ ਵਿਚਾਰ ਦੇਣ ਦਾ ਸਮਾਂ ਤੈਅ ਕਰਦਾ ਹੈ। ਰਾਜ ਦੀ ਸਹਿਮਤੀ ਲਾਜ਼ਮੀ ਨਹੀਂ ਹੈ।"
+      "explanation": "ਰਾਸ਼ਟਰਪਤੀ ਰਾਏ ਦੇਣ ਲਈ ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਵਾਸਤੇ ਸਮਾਂ-ਹੱਦ ਤੈਅ ਕਰਦੇ ਹਨ।",
+      "stem": "ਕਿਸੇ ਰਾਜ ਦੀ ਹੱਦ ਬਦਲਣ ਵਾਲਾ ਬਿੱਲ ਰਾਸ਼ਟਰਪਤੀ ਨੂੰ ਰਾਏ ਲਈ ਕਿਸ ਨੂੰ ਭੇਜਣਾ ਪੈਂਦਾ ਹੈ?",
+      "options": [
+        "ਸੁਪਰੀਮ ਕੋਰਟ",
+        "ਚੋਣ ਕਮਿਸ਼ਨ",
+        "ਉਸ ਰਾਜ ਦਾ ਰਾਜਪਾਲ",
+        "ਉਸ ਰਾਜ ਦਾ ਵਿਧਾਨ ਮੰਡਲ"
+      ]
     }
   },
   "POL-CP003-V3-029": {
@@ -961,61 +3071,385 @@
   },
   "POL-CP003-V3-030": {
     "en": {
-      "stem": "Under Article 3, what is the role of the affected State Legislature?",
+      "stem": "If a State Legislature opposes a Bill to divide the State, Parliament:",
       "options": [
-        "Giving a binding veto on the Bill",
-        "Giving its views on the proposal sent by the President",
-        "Ratifying the Bill after Parliament passes it",
-        "Permitting the President to introduce the Bill"
-      ]
+        "Must drop the Bill",
+        "Can still pass the Bill",
+        "Must hold a referendum",
+        "Must ask the Supreme Court"
+      ],
+      "explanation": "The views of the State are not binding on Parliament."
     },
     "hi": {
-      "explanation": "अनुच्छेद 3 का विधेयक किसी राज्य को प्रभावित करे तो राष्ट्रपति उसे राज्य विधानमंडल के पास विचार के लिए भेजते हैं। ये विचार संसद पर बाध्यकारी नहीं होते।"
+      "explanation": "राज्य की राय संसद पर बाध्यकारी नहीं है।",
+      "stem": "यदि राज्य विधानमंडल राज्य के बँटवारे के विधेयक का विरोध करे, तो संसद क्या कर सकती है?",
+      "options": [
+        "विधेयक छोड़ना होगा",
+        "फिर भी विधेयक पारित कर सकती है",
+        "जनमत संग्रह कराना होगा",
+        "सर्वोच्च न्यायालय से पूछना होगा"
+      ]
     },
     "pa": {
-      "explanation": "ਅਨੁਛੇਦ 3 ਦਾ ਬਿੱਲ ਕਿਸੇ ਰਾਜ 'ਤੇ ਅਸਰ ਪਾਵੇ ਤਾਂ ਰਾਸ਼ਟਰਪਤੀ ਉਸਨੂੰ ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਕੋਲ ਵਿਚਾਰ ਜਾਣਨ ਲਈ ਭੇਜਦਾ ਹੈ। ਇਹ ਵਿਚਾਰ ਮੰਨਣਾ ਸੰਸਦ ਲਈ ਲਾਜ਼ਮੀ ਨਹੀਂ ਹੁੰਦਾ।"
+      "explanation": "ਰਾਜ ਦੀ ਰਾਏ ਮੰਨਣਾ ਸੰਸਦ ਲਈ ਲਾਜ਼ਮੀ ਨਹੀਂ ਹੈ।",
+      "stem": "ਜੇ ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਰਾਜ ਦੀ ਵੰਡ ਦੇ ਬਿੱਲ ਦਾ ਵਿਰੋਧ ਕਰੇ, ਤਾਂ ਸੰਸਦ ਕੀ ਕਰ ਸਕਦੀ ਹੈ?",
+      "options": [
+        "ਬਿੱਲ ਛੱਡਣਾ ਪਵੇਗਾ",
+        "ਫਿਰ ਵੀ ਬਿੱਲ ਪਾਸ ਕਰ ਸਕਦੀ ਹੈ",
+        "ਲੋਕ-ਰਾਏ ਕਰਵਾਉਣੀ ਪਵੇਗੀ",
+        "ਸੁਪਰੀਮ ਕੋਰਟ ਤੋਂ ਪੁੱਛਣਾ ਪਵੇਗਾ"
+      ]
     }
   },
   "POL-CP003-V3-031": {
-    "en": {},
+    "en": {
+      "stem": "Madras State was renamed as which State in 1969?",
+      "options": [
+        "Kerala",
+        "Karnataka",
+        "Tamil Nadu",
+        "Andhra Pradesh"
+      ],
+      "explanation": "The city of Madras was renamed Chennai in 1996."
+    },
     "hi": {
-      "explanation": "अनुच्छेद 4 कहता है कि अनुच्छेद 2 या 3 का कानून अनुच्छेद 368 का संविधान संशोधन नहीं माना जाएगा। इसलिए यह साधारण बहुमत से पारित हो सकता है।"
+      "explanation": "मद्रास शहर का नाम 1996 में चेन्नई रखा गया।",
+      "stem": "1969 में मद्रास राज्य का नाम बदलकर क्या रखा गया?",
+      "options": [
+        "केरल",
+        "कर्नाटक",
+        "तमिलनाडु",
+        "आंध्र प्रदेश"
+      ]
     },
     "pa": {
-      "explanation": "ਅਨੁਛੇਦ 4 ਕਹਿੰਦਾ ਹੈ ਕਿ ਅਨੁਛੇਦ 2 ਜਾਂ 3 ਦਾ ਕਾਨੂੰਨ ਅਨੁਛੇਦ 368 ਵਾਲੀ ਸੰਵਿਧਾਨ ਸੋਧ ਨਹੀਂ ਮੰਨਿਆ ਜਾਵੇਗਾ। ਇਸ ਲਈ ਇਹ ਸਧਾਰਨ ਬਹੁਮਤ ਨਾਲ ਪਾਸ ਹੋ ਸਕਦਾ ਹੈ।"
+      "explanation": "ਮਦਰਾਸ ਸ਼ਹਿਰ ਦਾ ਨਾਂ 1996 ਵਿੱਚ ਚੇਨਈ ਰੱਖਿਆ ਗਿਆ।",
+      "stem": "1969 ਵਿੱਚ ਮਦਰਾਸ ਰਾਜ ਦਾ ਨਾਂ ਬਦਲ ਕੇ ਕੀ ਰੱਖਿਆ ਗਿਆ?",
+      "options": [
+        "ਕੇਰਲ",
+        "ਕਰਨਾਟਕ",
+        "ਤਾਮਿਲਨਾਡੂ",
+        "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼"
+      ]
+    }
+  },
+  "POL-CP003-V3-032": {
+    "en": {
+      "stem": "What was the old name of Karnataka before 1973?",
+      "options": [
+        "Travancore",
+        "Hyderabad",
+        "Coorg",
+        "Mysore"
+      ],
+      "explanation": "In the same way, the United Provinces became Uttar Pradesh in 1950."
+    },
+    "hi": {
+      "stem": "1973 से पहले कर्नाटक का क्या नाम था?",
+      "options": [
+        "त्रावणकोर",
+        "हैदराबाद",
+        "कूर्ग",
+        "मैसूर"
+      ],
+      "explanation": "इसी तरह संयुक्त प्रांत का नाम 1950 में उत्तर प्रदेश रखा गया।"
+    },
+    "pa": {
+      "stem": "1973 ਤੋਂ ਪਹਿਲਾਂ ਕਰਨਾਟਕ ਦਾ ਕੀ ਨਾਂ ਸੀ?",
+      "options": [
+        "ਤਰਾਵਣਕੋਰ",
+        "ਹੈਦਰਾਬਾਦ",
+        "ਕੂਰਗ",
+        "ਮੈਸੂਰ"
+      ],
+      "explanation": "ਇਸੇ ਤਰ੍ਹਾਂ ਸੰਯੁਕਤ ਪ੍ਰਾਂਤ ਦਾ ਨਾਂ 1950 ਵਿੱਚ ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਰੱਖਿਆ ਗਿਆ।"
     }
   },
   "POL-CP003-V3-033": {
-    "en": {},
+    "en": {
+      "stem": "Bombay State was divided into which two States in 1960?",
+      "options": [
+        "Maharashtra and Gujarat",
+        "Maharashtra and Goa",
+        "Gujarat and Rajasthan",
+        "Maharashtra and Karnataka"
+      ],
+      "explanation": "The division took place on 1 May, on the basis of the Marathi and Gujarati languages."
+    },
     "hi": {
-      "explanation": "अनुच्छेद 2 या 3 का कानून पहली और चौथी अनुसूची बदल सकता है। अनुच्छेद 4 के कारण वह अनुच्छेद 368 का संविधान संशोधन नहीं माना जाता।"
+      "explanation": "यह बँटवारा 1 मई को मराठी और गुजराती भाषा के आधार पर हुआ।",
+      "stem": "1960 में बंबई राज्य को किन दो राज्यों में बाँटा गया?",
+      "options": [
+        "महाराष्ट्र और गुजरात",
+        "महाराष्ट्र और गोवा",
+        "गुजरात और राजस्थान",
+        "महाराष्ट्र और कर्नाटक"
+      ]
     },
     "pa": {
-      "explanation": "ਅਨੁਛੇਦ 2 ਜਾਂ 3 ਦਾ ਕਾਨੂੰਨ ਪਹਿਲੀ ਅਤੇ ਚੌਥੀ ਅਨੁਸੂਚੀ ਬਦਲ ਸਕਦਾ ਹੈ। ਅਨੁਛੇਦ 4 ਕਾਰਨ ਉਹ ਅਨੁਛੇਦ 368 ਵਾਲੀ ਸੰਵਿਧਾਨ ਸੋਧ ਨਹੀਂ ਮੰਨਿਆ ਜਾਂਦਾ।"
+      "explanation": "ਇਹ ਵੰਡ 1 ਮਈ ਨੂੰ ਮਰਾਠੀ ਅਤੇ ਗੁਜਰਾਤੀ ਭਾਸ਼ਾ ਦੇ ਆਧਾਰ ਉੱਤੇ ਹੋਈ।",
+      "stem": "1960 ਵਿੱਚ ਬੰਬਈ ਰਾਜ ਨੂੰ ਕਿਹੜੇ ਦੋ ਰਾਜਾਂ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ?",
+      "options": [
+        "ਮਹਾਰਾਸ਼ਟਰ ਅਤੇ ਗੁਜਰਾਤ",
+        "ਮਹਾਰਾਸ਼ਟਰ ਅਤੇ ਗੋਆ",
+        "ਗੁਜਰਾਤ ਅਤੇ ਰਾਜਸਥਾਨ",
+        "ਮਹਾਰਾਸ਼ਟਰ ਅਤੇ ਕਰਨਾਟਕ"
+      ]
     }
   },
   "POL-CP003-V3-034": {
-    "en": {},
+    "en": {
+      "stem": "When a new State is formed, which two Schedules of the Constitution are changed?",
+      "explanation": "The First Schedule lists the States. The Fourth Schedule gives their Rajya Sabha seats."
+    },
     "hi": {
-      "explanation": "पहली अनुसूची में राज्यों के नाम और क्षेत्र हैं और चौथी में राज्यसभा की सीटें। राज्य बदलने पर इन दोनों में बदलाव करना पड़ता है।"
+      "explanation": "पहली अनुसूची में राज्यों की सूची है। चौथी अनुसूची में उनकी राज्यसभा सीटें हैं।",
+      "stem": "नया राज्य बनने पर संविधान की कौन-सी दो अनुसूचियाँ बदली जाती हैं?"
     },
     "pa": {
-      "explanation": "ਪਹਿਲੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਰਾਜਾਂ ਦੇ ਨਾਮ ਅਤੇ ਖੇਤਰ ਹਨ ਅਤੇ ਚੌਥੀ ਵਿੱਚ ਰਾਜ ਸਭਾ ਦੀਆਂ ਸੀਟਾਂ। ਰਾਜ ਬਦਲਣ 'ਤੇ ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਵਿੱਚ ਤਬਦੀਲੀ ਕਰਨੀ ਪੈਂਦੀ ਹੈ।"
+      "explanation": "ਪਹਿਲੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਰਾਜਾਂ ਦੀ ਸੂਚੀ ਹੈ। ਚੌਥੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਉਹਨਾਂ ਦੀਆਂ ਰਾਜ ਸਭਾ ਸੀਟਾਂ ਹਨ।",
+      "stem": "ਨਵਾਂ ਰਾਜ ਬਣਨ ਉੱਤੇ ਸੰਵਿਧਾਨ ਦੀਆਂ ਕਿਹੜੀਆਂ ਦੋ ਅਨੁਸੂਚੀਆਂ ਬਦਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?"
     }
   },
   "POL-CP003-V3-035": {
     "en": {
-      "explanation": "Article 8 deals with citizenship of certain persons of Indian origin residing outside India."
+      "explanation": "They form Part II of the Constitution.",
+      "stem": "Articles 5 to 11 of the Constitution deal with which subject?",
+      "options": [
+        "Fundamental Rights",
+        "Elections",
+        "Citizenship",
+        "Fundamental Duties"
+      ]
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "संविधान के अनुच्छेद 5 से 11 किस विषय से संबंधित हैं?",
+      "options": [
+        "मौलिक अधिकार",
+        "चुनाव",
+        "नागरिकता",
+        "मौलिक कर्तव्य"
+      ],
+      "explanation": "ये संविधान का भाग II हैं।"
+    },
+    "pa": {
+      "stem": "ਸੰਵਿਧਾਨ ਦੇ ਅਨੁਛੇਦ 5 ਤੋਂ 11 ਕਿਹੜੇ ਵਿਸ਼ੇ ਬਾਰੇ ਹਨ?",
+      "options": [
+        "ਮੂਲ ਅਧਿਕਾਰ",
+        "ਚੋਣਾਂ",
+        "ਨਾਗਰਿਕਤਾ",
+        "ਮੂਲ ਫ਼ਰਜ਼"
+      ],
+      "explanation": "ਇਹ ਸੰਵਿਧਾਨ ਦਾ ਭਾਗ II ਹਨ।"
+    }
   },
   "POL-CP003-V3-036": {
     "en": {
-      "explanation": "Article 9 deals with effect of voluntarily acquiring citizenship of a foreign State."
+      "explanation": "India does not allow dual citizenship.",
+      "stem": "What happens when an Indian citizen takes the citizenship of another country by choice?",
+      "options": [
+        "Both citizenships continue",
+        "Parliament must decide",
+        "A fine is charged",
+        "Indian citizenship ends"
+      ]
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "जब कोई भारतीय नागरिक अपनी इच्छा से दूसरे देश की नागरिकता लेता है, तो क्या होता है?",
+      "options": [
+        "दोनों नागरिकताएँ चलती रहती हैं",
+        "संसद को निर्णय लेना होता है",
+        "जुर्माना लगता है",
+        "भारतीय नागरिकता समाप्त हो जाती है"
+      ],
+      "explanation": "भारत दोहरी नागरिकता की अनुमति नहीं देता।"
+    },
+    "pa": {
+      "stem": "ਜਦੋਂ ਕੋਈ ਭਾਰਤੀ ਨਾਗਰਿਕ ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਦੂਜੇ ਦੇਸ਼ ਦੀ ਨਾਗਰਿਕਤਾ ਲੈਂਦਾ ਹੈ, ਤਾਂ ਕੀ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "ਦੋਵੇਂ ਨਾਗਰਿਕਤਾਵਾਂ ਚੱਲਦੀਆਂ ਰਹਿੰਦੀਆਂ ਹਨ",
+        "ਸੰਸਦ ਨੂੰ ਫ਼ੈਸਲਾ ਕਰਨਾ ਪੈਂਦਾ ਹੈ",
+        "ਜੁਰਮਾਨਾ ਲੱਗਦਾ ਹੈ",
+        "ਭਾਰਤੀ ਨਾਗਰਿਕਤਾ ਖ਼ਤਮ ਹੋ ਜਾਂਦੀ ਹੈ"
+      ],
+      "explanation": "ਭਾਰਤ ਦੋਹਰੀ ਨਾਗਰਿਕਤਾ ਦੀ ਆਗਿਆ ਨਹੀਂ ਦਿੰਦਾ।"
+    }
+  },
+  "POL-CP003-V3-037": {
+    "en": {
+      "stem": "The Citizenship Act, 1955 gives how many ways of getting Indian citizenship?",
+      "options": [
+        "Five",
+        "Two",
+        "Three",
+        "Seven"
+      ],
+      "explanation": "They are birth, descent, registration, naturalisation and joining of a new territory with India."
+    },
+    "hi": {
+      "stem": "नागरिकता अधिनियम, 1955 में भारतीय नागरिकता पाने के कितने तरीके हैं?",
+      "options": [
+        "पाँच",
+        "दो",
+        "तीन",
+        "सात"
+      ],
+      "explanation": "ये हैं: जन्म, वंश, पंजीकरण, देशीयकरण और नए क्षेत्र का भारत में मिलना।"
+    },
+    "pa": {
+      "stem": "ਨਾਗਰਿਕਤਾ ਐਕਟ, 1955 ਵਿੱਚ ਭਾਰਤੀ ਨਾਗਰਿਕਤਾ ਲੈਣ ਦੇ ਕਿੰਨੇ ਤਰੀਕੇ ਹਨ?",
+      "options": [
+        "ਪੰਜ",
+        "ਦੋ",
+        "ਤਿੰਨ",
+        "ਸੱਤ"
+      ],
+      "explanation": "ਇਹ ਹਨ: ਜਨਮ, ਵੰਸ਼, ਰਜਿਸਟਰੇਸ਼ਨ, ਦੇਸੀਕਰਨ ਅਤੇ ਨਵੇਂ ਖੇਤਰ ਦਾ ਭਾਰਤ ਵਿੱਚ ਮਿਲਣਾ।"
+    }
+  },
+  "POL-CP003-V3-038": {
+    "en": {
+      "stem": "Which Article says that a person who takes foreign citizenship by choice is not a citizen of India?",
+      "explanation": "The Citizenship Act, 1955 has the same rule in Section 9."
+    },
+    "hi": {
+      "stem": "कौन-सा अनुच्छेद कहता है कि अपनी इच्छा से विदेशी नागरिकता लेने वाला व्यक्ति भारत का नागरिक नहीं है?",
+      "explanation": "नागरिकता अधिनियम, 1955 की धारा 9 में भी यही नियम है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜਾ ਅਨੁਛੇਦ ਕਹਿੰਦਾ ਹੈ ਕਿ ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਵਿਦੇਸ਼ੀ ਨਾਗਰਿਕਤਾ ਲੈਣ ਵਾਲਾ ਵਿਅਕਤੀ ਭਾਰਤ ਦਾ ਨਾਗਰਿਕ ਨਹੀਂ ਹੈ?",
+      "explanation": "ਨਾਗਰਿਕਤਾ ਐਕਟ, 1955 ਦੀ ਧਾਰਾ 9 ਵਿੱਚ ਵੀ ਇਹੀ ਨਿਯਮ ਹੈ।"
+    }
+  },
+  "POL-CP003-V3-039": {
+    "en": {
+      "stem": "India borrowed the idea of single citizenship from which country?",
+      "options": [
+        "USA",
+        "Canada",
+        "Britain",
+        "Switzerland"
+      ],
+      "explanation": "The USA and Switzerland have dual citizenship, one of the nation and one of the State."
+    },
+    "hi": {
+      "stem": "भारत ने एकल नागरिकता का विचार किस देश से लिया?",
+      "options": [
+        "अमेरिका",
+        "कनाडा",
+        "ब्रिटेन",
+        "स्विट्ज़रलैंड"
+      ],
+      "explanation": "अमेरिका और स्विट्ज़रलैंड में दोहरी नागरिकता है, एक देश की और एक राज्य की।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਨੇ ਇਕਹਿਰੀ ਨਾਗਰਿਕਤਾ ਦਾ ਵਿਚਾਰ ਕਿਹੜੇ ਦੇਸ਼ ਤੋਂ ਲਿਆ?",
+      "options": [
+        "ਅਮਰੀਕਾ",
+        "ਕੈਨੇਡਾ",
+        "ਬਰਤਾਨੀਆ",
+        "ਸਵਿਟਜ਼ਰਲੈਂਡ"
+      ],
+      "explanation": "ਅਮਰੀਕਾ ਅਤੇ ਸਵਿਟਜ਼ਰਲੈਂਡ ਵਿੱਚ ਦੋਹਰੀ ਨਾਗਰਿਕਤਾ ਹੈ, ਇੱਕ ਦੇਸ਼ ਦੀ ਅਤੇ ਇੱਕ ਰਾਜ ਦੀ।"
+    }
+  },
+  "POL-CP003-V3-040": {
+    "en": {
+      "stem": "Which Article gives Parliament the power to make laws on citizenship?",
+      "explanation": "Parliament used this power to pass the Citizenship Act, 1955."
+    },
+    "hi": {
+      "stem": "कौन-सा अनुच्छेद संसद को नागरिकता पर कानून बनाने की शक्ति देता है?",
+      "explanation": "इसी शक्ति से संसद ने नागरिकता अधिनियम, 1955 बनाया।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜਾ ਅਨੁਛੇਦ ਸੰਸਦ ਨੂੰ ਨਾਗਰਿਕਤਾ ਬਾਰੇ ਕਾਨੂੰਨ ਬਣਾਉਣ ਦੀ ਸ਼ਕਤੀ ਦਿੰਦਾ ਹੈ?",
+      "explanation": "ਇਸੇ ਸ਼ਕਤੀ ਨਾਲ ਸੰਸਦ ਨੇ ਨਾਗਰਿਕਤਾ ਐਕਟ, 1955 ਬਣਾਇਆ।"
+    }
+  },
+  "POL-CP003-V3-041": {
+    "en": {
+      "stem": "Consider the following statements about Article 5:\n1. Article 5 required domicile (permanent home) in India.\n2. Birth in India was one of its conditions.\n3. It asked everyone to have lived in India for ten years.\nHow many of the statements are correct?",
+      "explanation": "Statement 3 is wrong. Five years of residence was one of three alternative conditions."
+    },
+    "hi": {
+      "stem": "अनुच्छेद 5 के बारे में निम्न कथनों पर विचार कीजिए:\n1. अनुच्छेद 5 के लिए भारत में अधिवास (स्थायी घर) आवश्यक था।\n2. भारत में जन्म इसकी एक शर्त थी।\n3. इसके लिए सभी को दस वर्ष भारत में रहना आवश्यक था।\nकितने कथन सही हैं?",
+      "explanation": "कथन 3 गलत है। पाँच वर्ष का निवास तीन वैकल्पिक शर्तों में से एक था।"
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 5 ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਅਨੁਛੇਦ 5 ਲਈ ਭਾਰਤ ਵਿੱਚ ਪੱਕਾ ਟਿਕਾਣਾ (ਡੋਮਿਸਾਈਲ) ਲਾਜ਼ਮੀ ਸੀ।\n2. ਭਾਰਤ ਵਿੱਚ ਜਨਮ ਇਸ ਦੀ ਇੱਕ ਸ਼ਰਤ ਸੀ।\n3. ਇਸ ਲਈ ਸਾਰਿਆਂ ਦਾ ਦਸ ਸਾਲ ਭਾਰਤ ਵਿੱਚ ਰਹਿਣਾ ਲਾਜ਼ਮੀ ਸੀ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "explanation": "ਕਥਨ 3 ਗ਼ਲਤ ਹੈ। ਪੰਜ ਸਾਲ ਦਾ ਨਿਵਾਸ ਤਿੰਨ ਬਦਲਵੀਆਂ ਸ਼ਰਤਾਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ।"
+    }
+  },
+  "POL-CP003-V3-042": {
+    "en": {
+      "stem": "Consider the following statements about Article 5:\n1. Article 5 deals with citizenship at the start of the Constitution.\n2. A person with either parent born in India could qualify.\n3. A person living in India for the last five years could qualify.\nHow many of the statements are correct?",
+      "explanation": "All three are correct. The person also had to have domicile in India."
+    },
+    "hi": {
+      "stem": "अनुच्छेद 5 के बारे में निम्न कथनों पर विचार कीजिए:\n1. अनुच्छेद 5 संविधान लागू होने के समय की नागरिकता के बारे में है।\n2. जिसके माता या पिता में से कोई भारत में जन्मा हो, वह पात्र हो सकता था।\n3. जो पिछले पाँच वर्ष से भारत में रह रहा हो, वह पात्र हो सकता था।\nकितने कथन सही हैं?",
+      "explanation": "तीनों सही हैं। व्यक्ति का भारत में अधिवास भी आवश्यक था।"
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 5 ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਅਨੁਛੇਦ 5 ਸੰਵਿਧਾਨ ਲਾਗੂ ਹੋਣ ਵੇਲੇ ਦੀ ਨਾਗਰਿਕਤਾ ਬਾਰੇ ਹੈ।\n2. ਜਿਸ ਦੇ ਮਾਤਾ ਜਾਂ ਪਿਤਾ ਵਿੱਚੋਂ ਕੋਈ ਭਾਰਤ ਵਿੱਚ ਜੰਮਿਆ ਹੋਵੇ, ਉਹ ਯੋਗ ਹੋ ਸਕਦਾ ਸੀ।\n3. ਜਿਹੜਾ ਪਿਛਲੇ ਪੰਜ ਸਾਲ ਤੋਂ ਭਾਰਤ ਵਿੱਚ ਰਹਿ ਰਿਹਾ ਹੋਵੇ, ਉਹ ਯੋਗ ਹੋ ਸਕਦਾ ਸੀ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "explanation": "ਤਿੰਨੇ ਸਹੀ ਹਨ। ਵਿਅਕਤੀ ਦਾ ਭਾਰਤ ਵਿੱਚ ਪੱਕਾ ਟਿਕਾਣਾ ਹੋਣਾ ਵੀ ਲਾਜ਼ਮੀ ਸੀ।"
+    }
+  },
+  "POL-CP003-V3-043": {
+    "en": {
+      "stem": "Consider the following statements about Article 5:\n1. Article 5 had no condition of domicile in India.\n2. Five years of residence in India was one of its conditions.\n3. Only people born in India could qualify under it.\nHow many of the statements are correct?",
+      "explanation": "Only statement 2 is correct. Domicile was needed, and birth was just one of three alternatives."
+    },
+    "hi": {
+      "stem": "अनुच्छेद 5 के बारे में निम्न कथनों पर विचार कीजिए:\n1. अनुच्छेद 5 में भारत में अधिवास की कोई शर्त नहीं थी।\n2. भारत में पाँच वर्ष का निवास इसकी एक शर्त थी।\n3. केवल भारत में जन्मे लोग ही इसके पात्र हो सकते थे।\nकितने कथन सही हैं?",
+      "explanation": "केवल कथन 2 सही है। अधिवास आवश्यक था और जन्म तीन विकल्पों में से एक था।"
+    },
+    "pa": {
+      "stem": "ਅਨੁਛੇਦ 5 ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਅਨੁਛੇਦ 5 ਵਿੱਚ ਭਾਰਤ ਵਿੱਚ ਪੱਕੇ ਟਿਕਾਣੇ ਦੀ ਕੋਈ ਸ਼ਰਤ ਨਹੀਂ ਸੀ।\n2. ਭਾਰਤ ਵਿੱਚ ਪੰਜ ਸਾਲ ਦਾ ਨਿਵਾਸ ਇਸ ਦੀ ਇੱਕ ਸ਼ਰਤ ਸੀ।\n3. ਸਿਰਫ਼ ਭਾਰਤ ਵਿੱਚ ਜੰਮੇ ਲੋਕ ਹੀ ਇਸ ਦੇ ਯੋਗ ਹੋ ਸਕਦੇ ਸਨ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "explanation": "ਸਿਰਫ਼ ਕਥਨ 2 ਸਹੀ ਹੈ। ਪੱਕਾ ਟਿਕਾਣਾ ਲਾਜ਼ਮੀ ਸੀ ਅਤੇ ਜਨਮ ਤਿੰਨ ਬਦਲਾਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ।"
+    }
+  },
+  "POL-CP003-V3-044": {
+    "en": {
+      "stem": "Which Article gave citizenship to people who came to India from Pakistan after Partition?",
+      "explanation": "It treated people who came before 19 July 1948 and after that date differently."
+    },
+    "hi": {
+      "stem": "बँटवारे के बाद पाकिस्तान से भारत आए लोगों को किस अनुच्छेद ने नागरिकता दी?",
+      "explanation": "इसमें 19 जुलाई 1948 से पहले और बाद में आए लोगों के लिए अलग नियम थे।"
+    },
+    "pa": {
+      "stem": "ਵੰਡ ਤੋਂ ਬਾਅਦ ਪਾਕਿਸਤਾਨ ਤੋਂ ਭਾਰਤ ਆਏ ਲੋਕਾਂ ਨੂੰ ਕਿਹੜੇ ਅਨੁਛੇਦ ਨੇ ਨਾਗਰਿਕਤਾ ਦਿੱਤੀ?",
+      "explanation": "ਇਸ ਵਿੱਚ 19 ਜੁਲਾਈ 1948 ਤੋਂ ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਆਏ ਲੋਕਾਂ ਲਈ ਵੱਖਰੇ ਨਿਯਮ ਸਨ।"
+    }
+  },
+  "POL-CP003-V3-045": {
+    "en": {
+      "stem": "Which Article deals with people who went to Pakistan after 1 March 1947 but later came back to India?",
+      "explanation": "They needed a permit for resettlement or permanent return."
+    },
+    "hi": {
+      "stem": "1 मार्च 1947 के बाद पाकिस्तान गए, पर बाद में भारत लौटे लोगों के बारे में कौन-सा अनुच्छेद है?",
+      "explanation": "उन्हें पुनर्वास या स्थायी वापसी का परमिट चाहिए था।"
+    },
+    "pa": {
+      "stem": "1 ਮਾਰਚ 1947 ਤੋਂ ਬਾਅਦ ਪਾਕਿਸਤਾਨ ਗਏ, ਪਰ ਬਾਅਦ ਵਿੱਚ ਭਾਰਤ ਮੁੜੇ ਲੋਕਾਂ ਬਾਰੇ ਕਿਹੜਾ ਅਨੁਛੇਦ ਹੈ?",
+      "explanation": "ਉਹਨਾਂ ਨੂੰ ਮੁੜ-ਵਸੇਬੇ ਜਾਂ ਪੱਕੀ ਵਾਪਸੀ ਦਾ ਪਰਮਿਟ ਚਾਹੀਦਾ ਸੀ।"
+    }
+  },
+  "POL-CP003-V3-046": {
+    "en": {
+      "stem": "Which Article deals with the citizenship of people of Indian origin living outside India?",
+      "explanation": "They could register with the Indian embassy or consulate in that country."
+    },
+    "hi": {
+      "stem": "भारत से बाहर रहने वाले भारतीय मूल के लोगों की नागरिकता किस अनुच्छेद में है?",
+      "explanation": "वे उस देश में भारतीय दूतावास या वाणिज्य दूतावास में पंजीकरण करा सकते थे।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਤੋਂ ਬਾਹਰ ਰਹਿੰਦੇ ਭਾਰਤੀ ਮੂਲ ਦੇ ਲੋਕਾਂ ਦੀ ਨਾਗਰਿਕਤਾ ਕਿਹੜੇ ਅਨੁਛੇਦ ਵਿੱਚ ਹੈ?",
+      "explanation": "ਉਹ ਉਸ ਦੇਸ਼ ਵਿੱਚ ਭਾਰਤੀ ਦੂਤਘਰ ਜਾਂ ਕੌਂਸਲਖ਼ਾਨੇ ਵਿੱਚ ਨਾਂ ਦਰਜ ਕਰਵਾ ਸਕਦੇ ਸਨ।"
+    }
   },
   "POL-CP003-V3-047": {
     "en": {
@@ -1114,30 +3548,227 @@
     }
   },
   "POL-CP003-V3-050": {
-    "en": {},
+    "en": {
+      "stem": "Consider the following statements:\n1. The Preamble cannot be enforced in a court of law.\n2. The Preamble mentions the date of adoption of the Constitution.\n3. The word 'federal' appears in the Preamble.\nHow many of the statements are correct?",
+      "explanation": "Statement 3 is wrong. The word 'federal' is not used in the Preamble. The date given is 26 November 1949.",
+      "options": [
+        "None",
+        "Only two",
+        "Only one",
+        "All three"
+      ]
+    },
     "hi": {
-      "explanation": "कथन 1 और 2 सही हैं। कथन 3 गलत है, क्योंकि ‘समाजवादी’ और ‘पंथनिरपेक्ष’ शब्द 42वें संविधान संशोधन (1976) से जोड़े गए।"
+      "explanation": "कथन 3 गलत है। प्रस्तावना में 'संघीय' शब्द नहीं है। दी गई तिथि 26 नवंबर 1949 है।",
+      "stem": "निम्न कथनों पर विचार कीजिए:\n1. प्रस्तावना को न्यायालय में लागू नहीं कराया जा सकता।\n2. प्रस्तावना में संविधान अपनाने की तिथि दी गई है।\n3. प्रस्तावना में 'संघीय' शब्द आता है।\nकितने कथन सही हैं?",
+      "options": [
+        "कोई नहीं",
+        "केवल दो",
+        "केवल एक",
+        "तीनों"
+      ]
     },
     "pa": {
-      "explanation": "ਬਿਆਨ 1 ਅਤੇ 2 ਸਹੀ ਹਨ। ਬਿਆਨ 3 ਗਲਤ ਹੈ, ਕਿਉਂਕਿ ‘ਸਮਾਜਵਾਦੀ’ ਅਤੇ ‘ਧਰਮ ਨਿਰਪੱਖ’ ਸ਼ਬਦ 42ਵੀਂ ਸੰਵਿਧਾਨ ਸੋਧ (1976) ਨਾਲ ਜੋੜੇ ਗਏ।"
+      "explanation": "ਕਥਨ 3 ਗ਼ਲਤ ਹੈ। ਪ੍ਰਸਤਾਵਨਾ ਵਿੱਚ 'ਸੰਘੀ' ਸ਼ਬਦ ਨਹੀਂ ਹੈ। ਦਿੱਤੀ ਤਾਰੀਖ਼ 26 ਨਵੰਬਰ 1949 ਹੈ।",
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਪ੍ਰਸਤਾਵਨਾ ਨੂੰ ਅਦਾਲਤ ਰਾਹੀਂ ਲਾਗੂ ਨਹੀਂ ਕਰਵਾਇਆ ਜਾ ਸਕਦਾ।\n2. ਪ੍ਰਸਤਾਵਨਾ ਵਿੱਚ ਸੰਵਿਧਾਨ ਅਪਣਾਉਣ ਦੀ ਤਾਰੀਖ਼ ਦਿੱਤੀ ਗਈ ਹੈ।\n3. ਪ੍ਰਸਤਾਵਨਾ ਵਿੱਚ 'ਸੰਘੀ' ਸ਼ਬਦ ਆਉਂਦਾ ਹੈ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਕੋਈ ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਦੋ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਤਿੰਨੇ"
+      ]
     }
   },
   "POL-CP003-V3-051": {
-    "en": {},
+    "en": {
+      "stem": "Consider the following statements:\n1. Goa became a State of India in 1987.\n2. A State Legislature can stop Parliament from changing the boundary of the State.\n3. The States Reorganisation Act was passed in 1956.\nHow many of the statements are correct?",
+      "explanation": "Statement 2 is wrong. The State can only give its views. Goa became the 25th State.",
+      "options": [
+        "None",
+        "Only one",
+        "Only two",
+        "All three"
+      ]
+    },
     "hi": {
-      "explanation": "कथन 1 और 3 सही हैं। कथन 2 गलत है, क्योंकि अनुच्छेद 3 में राज्य विधानमंडल केवल विचार देता है, उसके पास वीटो नहीं है।"
+      "explanation": "कथन 2 गलत है। राज्य केवल अपनी राय दे सकता है। गोवा 25वाँ राज्य बना।",
+      "stem": "निम्न कथनों पर विचार कीजिए:\n1. गोवा 1987 में भारत का राज्य बना।\n2. राज्य विधानमंडल संसद को राज्य की सीमा बदलने से रोक सकता है।\n3. राज्य पुनर्गठन अधिनियम 1956 में पारित हुआ।\nकितने कथन सही हैं?",
+      "options": [
+        "कोई नहीं",
+        "केवल एक",
+        "केवल दो",
+        "तीनों"
+      ]
     },
     "pa": {
-      "explanation": "ਬਿਆਨ 1 ਅਤੇ 3 ਸਹੀ ਹਨ। ਬਿਆਨ 2 ਗਲਤ ਹੈ, ਕਿਉਂਕਿ ਅਨੁਛੇਦ 3 ਵਿੱਚ ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਸਿਰਫ਼ ਵਿਚਾਰ ਦਿੰਦਾ ਹੈ, ਉਸ ਕੋਲ ਵੀਟੋ ਨਹੀਂ ਹੈ।"
+      "explanation": "ਕਥਨ 2 ਗ਼ਲਤ ਹੈ। ਰਾਜ ਸਿਰਫ਼ ਆਪਣੀ ਰਾਏ ਦੇ ਸਕਦਾ ਹੈ। ਗੋਆ 25ਵਾਂ ਰਾਜ ਬਣਿਆ।",
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਗੋਆ 1987 ਵਿੱਚ ਭਾਰਤ ਦਾ ਰਾਜ ਬਣਿਆ।\n2. ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਸੰਸਦ ਨੂੰ ਰਾਜ ਦੀ ਹੱਦ ਬਦਲਣ ਤੋਂ ਰੋਕ ਸਕਦਾ ਹੈ।\n3. ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ 1956 ਵਿੱਚ ਪਾਸ ਹੋਇਆ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਕੋਈ ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਸਿਰਫ਼ ਦੋ",
+        "ਤਿੰਨੇ"
+      ]
     }
   },
   "POL-CP003-V3-052": {
-    "en": {},
+    "en": {
+      "stem": "Which of these is a way of losing Indian citizenship under the Citizenship Act, 1955?",
+      "options": [
+        "Registration",
+        "Naturalisation",
+        "Descent",
+        "Renunciation"
+      ],
+      "explanation": "The other two ways are termination and deprivation."
+    },
     "hi": {
-      "explanation": "प्रस्तावना संविधान के आदर्श बताती है। अनुच्छेद 4 राज्य-पुनर्गठन कानूनों से जुड़े बदलावों पर और अनुच्छेद 11 नागरिकता पर कानून बनाने की संसद की शक्ति पर है।"
+      "explanation": "अन्य दो तरीके हैं: समाप्ति और वंचित किया जाना।",
+      "stem": "नागरिकता अधिनियम, 1955 में इनमें से कौन-सा भारतीय नागरिकता खोने का तरीका है?",
+      "options": [
+        "पंजीकरण",
+        "देशीयकरण",
+        "वंश",
+        "स्वेच्छा से त्याग"
+      ]
     },
     "pa": {
-      "explanation": "ਪ੍ਰਸਤਾਵਨਾ ਸੰਵਿਧਾਨ ਦੇ ਆਦਰਸ਼ ਦੱਸਦੀ ਹੈ। ਅਨੁਛੇਦ 4 ਰਾਜਾਂ ਦੇ ਪੁਨਰਗਠਨ ਵਾਲੇ ਕਾਨੂੰਨਾਂ ਨਾਲ ਜੁੜੀਆਂ ਤਬਦੀਲੀਆਂ ਬਾਰੇ ਅਤੇ ਅਨੁਛੇਦ 11 ਨਾਗਰਿਕਤਾ ਬਾਰੇ ਕਾਨੂੰਨ ਬਣਾਉਣ ਦੀ ਸੰਸਦ ਦੀ ਸ਼ਕਤੀ ਬਾਰੇ ਹੈ।"
+      "explanation": "ਬਾਕੀ ਦੋ ਤਰੀਕੇ ਹਨ: ਆਪਣੇ ਆਪ ਖ਼ਤਮ ਹੋਣਾ ਅਤੇ ਸਰਕਾਰ ਵੱਲੋਂ ਖੋਹ ਲੈਣਾ।",
+      "stem": "ਨਾਗਰਿਕਤਾ ਐਕਟ, 1955 ਵਿੱਚ ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਭਾਰਤੀ ਨਾਗਰਿਕਤਾ ਗੁਆਉਣ ਦਾ ਤਰੀਕਾ ਹੈ?",
+      "options": [
+        "ਰਜਿਸਟਰੇਸ਼ਨ",
+        "ਦੇਸੀਕਰਨ",
+        "ਵੰਸ਼",
+        "ਆਪ ਛੱਡਣਾ"
+      ]
+    }
+  },
+  "POL-CP003-V3-053": {
+    "en": {
+      "stem": "The Citizenship (Amendment) Act, 2019 covers certain migrants who entered India on or before:",
+      "options": [
+        "31 December 2014",
+        "26 January 1950",
+        "24 March 1971",
+        "31 December 2019"
+      ],
+      "explanation": "It covers Hindus, Sikhs, Buddhists, Jains, Parsis and Christians from Afghanistan, Bangladesh and Pakistan."
+    },
+    "hi": {
+      "stem": "नागरिकता (संशोधन) अधिनियम, 2019 किस तिथि तक भारत आए कुछ प्रवासियों पर लागू होता है?",
+      "options": [
+        "31 दिसंबर 2014",
+        "26 जनवरी 1950",
+        "24 मार्च 1971",
+        "31 दिसंबर 2019"
+      ],
+      "explanation": "यह अफ़ग़ानिस्तान, बांग्लादेश और पाकिस्तान से आए हिंदू, सिख, बौद्ध, जैन, पारसी और ईसाई लोगों के लिए है।"
+    },
+    "pa": {
+      "stem": "ਨਾਗਰਿਕਤਾ (ਸੋਧ) ਐਕਟ, 2019 ਕਿਹੜੀ ਤਾਰੀਖ਼ ਤੱਕ ਭਾਰਤ ਆਏ ਕੁਝ ਪਰਵਾਸੀਆਂ ਉੱਤੇ ਲਾਗੂ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "31 ਦਸੰਬਰ 2014",
+        "26 ਜਨਵਰੀ 1950",
+        "24 ਮਾਰਚ 1971",
+        "31 ਦਸੰਬਰ 2019"
+      ],
+      "explanation": "ਇਹ ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ, ਬੰਗਲਾਦੇਸ਼ ਅਤੇ ਪਾਕਿਸਤਾਨ ਤੋਂ ਆਏ ਹਿੰਦੂ, ਸਿੱਖ, ਬੋਧੀ, ਜੈਨ, ਪਾਰਸੀ ਅਤੇ ਈਸਾਈ ਲੋਕਾਂ ਲਈ ਹੈ।"
+    }
+  },
+  "POL-CP003-V3-054": {
+    "en": {
+      "stem": "An Overseas Citizen of India (OCI) cardholder does NOT have which right?",
+      "options": [
+        "To visit India many times",
+        "To vote in Indian elections",
+        "To stay in India for long",
+        "To buy a house in India"
+      ],
+      "explanation": "OCI is not full citizenship. Such a person also cannot hold a constitutional post."
+    },
+    "hi": {
+      "stem": "भारत के विदेशी नागरिक (ओसीआई) कार्डधारक को कौन-सा अधिकार नहीं है?",
+      "options": [
+        "अनेक बार भारत आना",
+        "भारत में मतदान करना",
+        "लंबे समय तक भारत में रहना",
+        "भारत में मकान ख़रीदना"
+      ],
+      "explanation": "यह पूर्ण नागरिकता नहीं है। ऐसा व्यक्ति संवैधानिक पद भी नहीं ले सकता।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਦੇ ਵਿਦੇਸ਼ੀ ਨਾਗਰਿਕ (ਓ.ਸੀ.ਆਈ.) ਕਾਰਡਧਾਰਕ ਨੂੰ ਕਿਹੜਾ ਅਧਿਕਾਰ ਨਹੀਂ ਹੈ?",
+      "options": [
+        "ਕਈ ਵਾਰ ਭਾਰਤ ਆਉਣਾ",
+        "ਭਾਰਤ ਵਿੱਚ ਵੋਟ ਪਾਉਣਾ",
+        "ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਭਾਰਤ ਵਿੱਚ ਰਹਿਣਾ",
+        "ਭਾਰਤ ਵਿੱਚ ਘਰ ਖ਼ਰੀਦਣਾ"
+      ],
+      "explanation": "ਇਹ ਪੂਰੀ ਨਾਗਰਿਕਤਾ ਨਹੀਂ ਹੈ। ਅਜਿਹਾ ਵਿਅਕਤੀ ਸੰਵਿਧਾਨਕ ਅਹੁਦਾ ਵੀ ਨਹੀਂ ਲੈ ਸਕਦਾ।"
+    }
+  },
+  "POL-CP003-V3-055": {
+    "en": {
+      "stem": "Which Act governs how a person gets or loses Indian citizenship today?",
+      "options": [
+        "Representation of the People Act, 1951",
+        "Passports Act, 1967",
+        "Citizenship Act, 1955",
+        "States Reorganisation Act, 1956"
+      ],
+      "explanation": "Parliament made it under Article 11 of the Constitution."
+    },
+    "hi": {
+      "stem": "आज भारतीय नागरिकता पाने या खोने के नियम किस अधिनियम में हैं?",
+      "options": [
+        "लोक प्रतिनिधित्व अधिनियम, 1951",
+        "पासपोर्ट अधिनियम, 1967",
+        "नागरिकता अधिनियम, 1955",
+        "राज्य पुनर्गठन अधिनियम, 1956"
+      ],
+      "explanation": "संसद ने इसे संविधान के अनुच्छेद 11 के अंतर्गत बनाया।"
+    },
+    "pa": {
+      "stem": "ਅੱਜ ਭਾਰਤੀ ਨਾਗਰਿਕਤਾ ਲੈਣ ਜਾਂ ਗੁਆਉਣ ਦੇ ਨਿਯਮ ਕਿਹੜੇ ਐਕਟ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਲੋਕ ਪ੍ਰਤੀਨਿਧਤਾ ਐਕਟ, 1951",
+        "ਪਾਸਪੋਰਟ ਐਕਟ, 1967",
+        "ਨਾਗਰਿਕਤਾ ਐਕਟ, 1955",
+        "ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ, 1956"
+      ],
+      "explanation": "ਸੰਸਦ ਨੇ ਇਹ ਸੰਵਿਧਾਨ ਦੇ ਅਨੁਛੇਦ 11 ਅਧੀਨ ਬਣਾਇਆ।"
+    }
+  },
+  "POL-CP003-V3-056": {
+    "en": {
+      "stem": "In which case did the Supreme Court first say that the Preamble is NOT a part of the Constitution?",
+      "options": [
+        "Kesavananda Bharati case",
+        "Minerva Mills case",
+        "Maneka Gandhi case",
+        "Berubari Union case"
+      ],
+      "explanation": "It said this in 1960. The Kesavananda Bharati judgment of 1973 changed this view."
+    },
+    "hi": {
+      "stem": "किस मामले में सर्वोच्च न्यायालय ने पहले कहा था कि प्रस्तावना संविधान का भाग नहीं है?",
+      "options": [
+        "केशवानंद भारती मामला",
+        "मिनर्वा मिल्स मामला",
+        "मेनका गांधी मामला",
+        "बेरुबारी संघ मामला"
+      ],
+      "explanation": "यह 1960 में कहा गया। 1973 के केशवानंद भारती निर्णय ने यह मत बदल दिया।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਮਾਮਲੇ ਵਿੱਚ ਸੁਪਰੀਮ ਕੋਰਟ ਨੇ ਪਹਿਲਾਂ ਕਿਹਾ ਸੀ ਕਿ ਪ੍ਰਸਤਾਵਨਾ ਸੰਵਿਧਾਨ ਦਾ ਹਿੱਸਾ ਨਹੀਂ ਹੈ?",
+      "options": [
+        "ਕੇਸ਼ਵਾਨੰਦ ਭਾਰਤੀ ਮਾਮਲਾ",
+        "ਮਿਨਰਵਾ ਮਿੱਲਜ਼ ਮਾਮਲਾ",
+        "ਮੇਨਕਾ ਗਾਂਧੀ ਮਾਮਲਾ",
+        "ਬੇਰੂਬਾੜੀ ਯੂਨੀਅਨ ਮਾਮਲਾ"
+      ],
+      "explanation": "ਇਹ 1960 ਵਿੱਚ ਕਿਹਾ ਗਿਆ। 1973 ਦੇ ਕੇਸ਼ਵਾਨੰਦ ਭਾਰਤੀ ਫ਼ੈਸਲੇ ਨੇ ਇਹ ਰਾਏ ਬਦਲ ਦਿੱਤੀ।"
     }
   },
   "POL-CP003-V3-057": {

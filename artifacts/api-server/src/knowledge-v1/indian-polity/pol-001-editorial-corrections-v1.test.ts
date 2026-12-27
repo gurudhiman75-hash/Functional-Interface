@@ -13,7 +13,7 @@ const english = new Map(POL_001_QUESTION_STUDIO_CORPUS_V1.map((q) => [q.question
 
 /** Expected English answers for the questions that used to have more than one correct option. */
 const singleAnswer: Readonly<Record<string, RegExp>> = {
-  "POL-CP001-V1-007": /Governor-General of India/,
+  "POL-CP001-V1-007": /^Lord Macaulay$/,
   "POL-CP004-V3-014": /^Citizens only$/,
   "POL-CP006-V3-011": /^Election of the President/,
   "POL-CP006-V3-012": /^Extent of executive power/,
@@ -32,7 +32,7 @@ const singleAnswer: Readonly<Record<string, RegExp>> = {
 
 describe("POL-001 editorial corrections V1", () => {
   it("targets only existing questions", () => {
-    expect(correctedIds).toHaveLength(429);
+    expect(correctedIds).toHaveLength(492);
     for (const id of correctedIds) expect(english.has(id), id).toBe(true);
   });
 
@@ -87,7 +87,7 @@ describe("POL-001 editorial corrections V1", () => {
       "POL-CP021-V1-063": "Sukumar Sen",
     };
     for (const [id, answer] of Object.entries(answers)) expect(english.get(id)!.canonicalAnswer, id).toBe(answer);
-    expect(Object.keys(POL_001_ADDED_TOPIC_SOURCE_IDS_V1)).toHaveLength(71);
+    expect(Object.keys(POL_001_ADDED_TOPIC_SOURCE_IDS_V1)).toHaveLength(144);
     for (const [id, sourceIds] of Object.entries(POL_001_ADDED_TOPIC_SOURCE_IDS_V1)) {
       expect(english.get(id)!.sourceIds, id).toEqual(sourceIds);
     }
