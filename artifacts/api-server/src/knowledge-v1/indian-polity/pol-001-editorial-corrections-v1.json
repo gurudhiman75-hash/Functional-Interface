@@ -556,15 +556,33 @@
   "POL-CP001-V1-020": {
     "en": {
       "stem": "Which Act first let the Viceroy nominate Indians to his legislative council?",
-      "explanation": "In 1862, Lord Canning nominated the Raja of Benaras, the Maharaja of Patiala and Sir Dinkar Rao."
+      "explanation": "In 1862, Lord Canning nominated the Raja of Benaras, the Maharaja of Patiala and Sir Dinkar Rao.",
+      "options": [
+        "Indian Councils Act, 1909",
+        "Government of India Act, 1858",
+        "Pitt's India Act, 1784",
+        "Indian Councils Act, 1861"
+      ]
     },
     "hi": {
       "stem": "किस अधिनियम ने पहली बार वायसराय को अपनी विधायी परिषद में भारतीयों को नामित करने की अनुमति दी?",
-      "explanation": "1862 में लॉर्ड कैनिंग ने बनारस के राजा, पटियाला के महाराजा और सर दिनकर राव को नामित किया।"
+      "explanation": "1862 में लॉर्ड कैनिंग ने बनारस के राजा, पटियाला के महाराजा और सर दिनकर राव को नामित किया।",
+      "options": [
+        "भारतीय परिषद अधिनियम, 1909",
+        "भारत शासन अधिनियम, 1858",
+        "पिट्स इंडिया एक्ट, 1784",
+        "भारतीय परिषद अधिनियम, 1861"
+      ]
     },
     "pa": {
       "stem": "ਕਿਹੜੇ ਐਕਟ ਨੇ ਪਹਿਲੀ ਵਾਰ ਵਾਇਸਰਾਏ ਨੂੰ ਆਪਣੀ ਵਿਧਾਨਕ ਕੌਂਸਲ ਵਿੱਚ ਭਾਰਤੀਆਂ ਨੂੰ ਨਾਮਜ਼ਦ ਕਰਨ ਦੀ ਆਗਿਆ ਦਿੱਤੀ?",
-      "explanation": "1862 ਵਿੱਚ ਲਾਰਡ ਕੈਨਿੰਗ ਨੇ ਬਨਾਰਸ ਦੇ ਰਾਜੇ, ਪਟਿਆਲੇ ਦੇ ਮਹਾਰਾਜੇ ਅਤੇ ਸਰ ਦਿਨਕਰ ਰਾਓ ਨੂੰ ਨਾਮਜ਼ਦ ਕੀਤਾ।"
+      "explanation": "1862 ਵਿੱਚ ਲਾਰਡ ਕੈਨਿੰਗ ਨੇ ਬਨਾਰਸ ਦੇ ਰਾਜੇ, ਪਟਿਆਲੇ ਦੇ ਮਹਾਰਾਜੇ ਅਤੇ ਸਰ ਦਿਨਕਰ ਰਾਓ ਨੂੰ ਨਾਮਜ਼ਦ ਕੀਤਾ।",
+      "options": [
+        "ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1909",
+        "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1858",
+        "ਪਿਟਸ ਇੰਡੀਆ ਐਕਟ, 1784",
+        "ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1861"
+      ]
     }
   },
   "POL-CP001-V1-021": {
@@ -658,99 +676,225 @@
   "POL-CP001-V1-026": {
     "en": {
       "stem": "Consider the following statements:\nI. The Act of 1892 allowed council members to discuss the budget.\nII. The Act of 1909 gave Muslims separate electorates.\nWhich of the statements given above is/are correct?",
-      "explanation": "Both statements are correct. Both Acts were named the Indian Councils Act."
+      "explanation": "Both statements are correct. Both Acts were named the Indian Councils Act.",
+      "options": [
+        "I only",
+        "Both I and II",
+        "II only",
+        "Neither I nor II"
+      ]
     },
     "hi": {
       "stem": "निम्न कथनों पर विचार कीजिए:\nI. 1892 के अधिनियम ने परिषद के सदस्यों को बजट पर चर्चा की अनुमति दी।\nII. 1909 के अधिनियम ने मुसलमानों को पृथक निर्वाचक मंडल दिए।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
-      "explanation": "दोनों कथन सही हैं। दोनों का नाम भारतीय परिषद अधिनियम था।"
+      "explanation": "दोनों कथन सही हैं। दोनों का नाम भारतीय परिषद अधिनियम था।",
+      "options": [
+        "केवल I",
+        "I और II दोनों",
+        "केवल II",
+        "न तो I, न II"
+      ]
     },
     "pa": {
       "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. 1892 ਦੇ ਐਕਟ ਨੇ ਕੌਂਸਲ ਦੇ ਮੈਂਬਰਾਂ ਨੂੰ ਬਜਟ ਉੱਤੇ ਚਰਚਾ ਦੀ ਆਗਿਆ ਦਿੱਤੀ।\nII. 1909 ਦੇ ਐਕਟ ਨੇ ਮੁਸਲਮਾਨਾਂ ਨੂੰ ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ ਦਿੱਤੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
-      "explanation": "ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ। ਦੋਵਾਂ ਦਾ ਨਾਂ ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ ਸੀ।"
+      "explanation": "ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ। ਦੋਵਾਂ ਦਾ ਨਾਂ ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ ਸੀ।",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II",
+        "ਨਾ I, ਨਾ II"
+      ]
     }
   },
   "POL-CP001-V1-027": {
     "en": {
       "stem": "Consider the following statements:\nI. The Government of India Act, 1919 gave separate electorates to Sikhs.\nII. The Government of India Act, 1919 ended separate electorates for Muslims.\nWhich of the statements given above is/are correct?",
-      "explanation": "Statement II is wrong. Muslims kept their separate electorates, and these were extended to Sikhs and some others."
+      "explanation": "Statement II is wrong. Muslims kept their separate electorates, and these were extended to Sikhs and some others.",
+      "options": [
+        "Both I and II",
+        "II only",
+        "I only",
+        "Neither I nor II"
+      ]
     },
     "hi": {
       "stem": "निम्न कथनों पर विचार कीजिए:\nI. भारत शासन अधिनियम, 1919 ने सिखों को पृथक निर्वाचक मंडल दिए।\nII. भारत शासन अधिनियम, 1919 ने मुसलमानों के पृथक निर्वाचक मंडल समाप्त किए।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
-      "explanation": "कथन II गलत है। मुसलमानों के पृथक निर्वाचक मंडल बने रहे और सिखों तथा कुछ अन्य को भी दिए गए।"
+      "explanation": "कथन II गलत है। मुसलमानों के पृथक निर्वाचक मंडल बने रहे और सिखों तथा कुछ अन्य को भी दिए गए।",
+      "options": [
+        "I और II दोनों",
+        "केवल II",
+        "केवल I",
+        "न तो I, न II"
+      ]
     },
     "pa": {
       "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919 ਨੇ ਸਿੱਖਾਂ ਨੂੰ ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ ਦਿੱਤੇ।\nII. ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919 ਨੇ ਮੁਸਲਮਾਨਾਂ ਦੇ ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ ਖ਼ਤਮ ਕੀਤੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
-      "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਮੁਸਲਮਾਨਾਂ ਦੇ ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ ਬਣੇ ਰਹੇ ਅਤੇ ਸਿੱਖਾਂ ਤੇ ਕੁਝ ਹੋਰਾਂ ਨੂੰ ਵੀ ਦਿੱਤੇ ਗਏ।"
+      "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਮੁਸਲਮਾਨਾਂ ਦੇ ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ ਬਣੇ ਰਹੇ ਅਤੇ ਸਿੱਖਾਂ ਤੇ ਕੁਝ ਹੋਰਾਂ ਨੂੰ ਵੀ ਦਿੱਤੇ ਗਏ।",
+      "options": [
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II",
+        "ਸਿਰਫ਼ I",
+        "ਨਾ I, ਨਾ II"
+      ]
     }
   },
   "POL-CP001-V1-028": {
     "en": {
       "stem": "Consider the following statements:\nI. The Government of India Act, 1919 gave full autonomy to the provinces.\nII. The Government of India Act, 1935 proposed an All-India Federation.\nWhich of the statements given above is/are correct?",
-      "explanation": "Statement I is wrong. Provincial autonomy came with the Act of 1935. The federation never came into being."
+      "explanation": "Statement I is wrong. Provincial autonomy came with the Act of 1935. The federation never came into being.",
+      "options": [
+        "I only",
+        "Neither I nor II",
+        "Both I and II",
+        "II only"
+      ]
     },
     "hi": {
       "stem": "निम्न कथनों पर विचार कीजिए:\nI. भारत शासन अधिनियम, 1919 ने प्रांतों को पूर्ण स्वायत्तता दी।\nII. भारत शासन अधिनियम, 1935 ने अखिल भारतीय संघ का प्रस्ताव रखा।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
-      "explanation": "कथन I गलत है। प्रांतीय स्वायत्तता 1935 के अधिनियम से आई। संघ कभी नहीं बना।"
+      "explanation": "कथन I गलत है। प्रांतीय स्वायत्तता 1935 के अधिनियम से आई। संघ कभी नहीं बना।",
+      "options": [
+        "केवल I",
+        "न तो I, न II",
+        "I और II दोनों",
+        "केवल II"
+      ]
     },
     "pa": {
       "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919 ਨੇ ਸੂਬਿਆਂ ਨੂੰ ਪੂਰੀ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ ਦਿੱਤੀ।\nII. ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1935 ਨੇ ਸਰਬ ਭਾਰਤੀ ਸੰਘ ਦੀ ਤਜਵੀਜ਼ ਰੱਖੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
-      "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਸੂਬਾਈ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ 1935 ਦੇ ਐਕਟ ਨਾਲ ਆਈ। ਸੰਘ ਕਦੇ ਨਹੀਂ ਬਣਿਆ।"
+      "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਸੂਬਾਈ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ 1935 ਦੇ ਐਕਟ ਨਾਲ ਆਈ। ਸੰਘ ਕਦੇ ਨਹੀਂ ਬਣਿਆ।",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "ਨਾ I, ਨਾ II",
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II"
+      ]
     }
   },
   "POL-CP001-V1-029": {
     "en": {
       "stem": "Consider the following statements:\nI. The Government of India Act, 1935 made India independent.\nII. The Indian Independence Act, 1947 set up the Reserve Bank of India.\nWhich of the statements given above is/are correct?",
-      "explanation": "Both are wrong. The Act of 1947 made India independent. The Reserve Bank was set up under the RBI Act, 1934."
+      "explanation": "Both are wrong. The Act of 1947 made India independent. The Reserve Bank was set up under the RBI Act, 1934.",
+      "options": [
+        "Neither I nor II",
+        "II only",
+        "Both I and II",
+        "I only"
+      ]
     },
     "hi": {
       "stem": "निम्न कथनों पर विचार कीजिए:\nI. भारत शासन अधिनियम, 1935 ने भारत को स्वतंत्र किया।\nII. भारतीय स्वतंत्रता अधिनियम, 1947 ने भारतीय रिज़र्व बैंक की स्थापना की।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
-      "explanation": "दोनों गलत हैं। भारत 1947 के अधिनियम से स्वतंत्र हुआ। रिज़र्व बैंक आरबीआई अधिनियम, 1934 से बना।"
+      "explanation": "दोनों गलत हैं। भारत 1947 के अधिनियम से स्वतंत्र हुआ। रिज़र्व बैंक आरबीआई अधिनियम, 1934 से बना।",
+      "options": [
+        "न तो I, न II",
+        "केवल II",
+        "I और II दोनों",
+        "केवल I"
+      ]
     },
     "pa": {
       "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1935 ਨੇ ਭਾਰਤ ਨੂੰ ਆਜ਼ਾਦ ਕੀਤਾ।\nII. ਭਾਰਤੀ ਆਜ਼ਾਦੀ ਐਕਟ, 1947 ਨੇ ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ ਬਣਾਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
-      "explanation": "ਦੋਵੇਂ ਗ਼ਲਤ ਹਨ। ਭਾਰਤ 1947 ਦੇ ਐਕਟ ਨਾਲ ਆਜ਼ਾਦ ਹੋਇਆ। ਰਿਜ਼ਰਵ ਬੈਂਕ ਆਰ.ਬੀ.ਆਈ. ਐਕਟ, 1934 ਨਾਲ ਬਣਿਆ।"
+      "explanation": "ਦੋਵੇਂ ਗ਼ਲਤ ਹਨ। ਭਾਰਤ 1947 ਦੇ ਐਕਟ ਨਾਲ ਆਜ਼ਾਦ ਹੋਇਆ। ਰਿਜ਼ਰਵ ਬੈਂਕ ਆਰ.ਬੀ.ਆਈ. ਐਕਟ, 1934 ਨਾਲ ਬਣਿਆ।",
+      "options": [
+        "ਨਾ I, ਨਾ II",
+        "ਸਿਰਫ਼ II",
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ I"
+      ]
     }
   },
   "POL-CP001-V1-030": {
     "en": {
       "stem": "Consider the following statements:\n1. The Regulating Act, 1773 created the post of Governor-General of Bengal.\n2. Pitt's India Act, 1784 ended the rule of the Company.\n3. The Charter Act, 1833 made laws for all British India the work of the Governor-General in Council.\nHow many of the statements given above are correct?",
-      "explanation": "Statement 2 is wrong. Company rule ended with the Act of 1858."
+      "explanation": "Statement 2 is wrong. Company rule ended with the Act of 1858.",
+      "options": [
+        "None",
+        "Only two",
+        "Only one",
+        "All three"
+      ]
     },
     "hi": {
       "stem": "निम्न कथनों पर विचार कीजिए:\n1. रेग्युलेटिंग एक्ट, 1773 ने बंगाल के गवर्नर-जनरल का पद बनाया।\n2. पिट्स इंडिया एक्ट, 1784 ने कंपनी का शासन समाप्त किया।\n3. चार्टर एक्ट, 1833 ने पूरे ब्रिटिश भारत के लिए कानून बनाने का काम परिषद सहित गवर्नर-जनरल को दिया।\nऊपर दिए गए कितने कथन सही हैं?",
-      "explanation": "कथन 2 गलत है। कंपनी का शासन 1858 के अधिनियम से समाप्त हुआ।"
+      "explanation": "कथन 2 गलत है। कंपनी का शासन 1858 के अधिनियम से समाप्त हुआ।",
+      "options": [
+        "कोई नहीं",
+        "केवल दो",
+        "केवल एक",
+        "तीनों"
+      ]
     },
     "pa": {
       "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰੈਗੂਲੇਟਿੰਗ ਐਕਟ, 1773 ਨੇ ਬੰਗਾਲ ਦੇ ਗਵਰਨਰ-ਜਨਰਲ ਦਾ ਅਹੁਦਾ ਬਣਾਇਆ।\n2. ਪਿਟਸ ਇੰਡੀਆ ਐਕਟ, 1784 ਨੇ ਕੰਪਨੀ ਦਾ ਰਾਜ ਖ਼ਤਮ ਕੀਤਾ।\n3. ਚਾਰਟਰ ਐਕਟ, 1833 ਨੇ ਪੂਰੇ ਬਰਤਾਨਵੀ ਭਾਰਤ ਲਈ ਕਾਨੂੰਨ ਬਣਾਉਣ ਦਾ ਕੰਮ ਕੌਂਸਲ ਸਮੇਤ ਗਵਰਨਰ-ਜਨਰਲ ਨੂੰ ਦਿੱਤਾ।\nਉੱਪਰ ਦਿੱਤੇ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
-      "explanation": "ਕਥਨ 2 ਗ਼ਲਤ ਹੈ। ਕੰਪਨੀ ਦਾ ਰਾਜ 1858 ਦੇ ਐਕਟ ਨਾਲ ਖ਼ਤਮ ਹੋਇਆ।"
+      "explanation": "ਕਥਨ 2 ਗ਼ਲਤ ਹੈ। ਕੰਪਨੀ ਦਾ ਰਾਜ 1858 ਦੇ ਐਕਟ ਨਾਲ ਖ਼ਤਮ ਹੋਇਆ।",
+      "options": [
+        "ਕੋਈ ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਦੋ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਤਿੰਨੇ"
+      ]
     }
   },
   "POL-CP001-V1-031": {
     "en": {
       "stem": "Consider the following statements:\n1. The Government of India Act, 1919 introduced provincial autonomy.\n2. The Government of India Act, 1935 separated Burma from India.\n3. The Indian Independence Act, 1947 created two Dominions, India and Pakistan.\nHow many of the statements given above are correct?",
-      "explanation": "Statement 1 is wrong. The Act of 1919 introduced dyarchy. Burma was separated in 1937."
+      "explanation": "Statement 1 is wrong. The Act of 1919 introduced dyarchy. Burma was separated in 1937.",
+      "options": [
+        "None",
+        "Only one",
+        "Only two",
+        "All three"
+      ]
     },
     "hi": {
       "stem": "निम्न कथनों पर विचार कीजिए:\n1. भारत शासन अधिनियम, 1919 ने प्रांतीय स्वायत्तता शुरू की।\n2. भारत शासन अधिनियम, 1935 ने बर्मा को भारत से अलग किया।\n3. भारतीय स्वतंत्रता अधिनियम, 1947 ने दो डोमिनियन, भारत और पाकिस्तान, बनाए।\nऊपर दिए गए कितने कथन सही हैं?",
-      "explanation": "कथन 1 गलत है। 1919 के अधिनियम ने द्वैध शासन शुरू किया। बर्मा 1937 में अलग हुआ।"
+      "explanation": "कथन 1 गलत है। 1919 के अधिनियम ने द्वैध शासन शुरू किया। बर्मा 1937 में अलग हुआ।",
+      "options": [
+        "कोई नहीं",
+        "केवल एक",
+        "केवल दो",
+        "तीनों"
+      ]
     },
     "pa": {
       "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919 ਨੇ ਸੂਬਾਈ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ ਸ਼ੁਰੂ ਕੀਤੀ।\n2. ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1935 ਨੇ ਬਰਮਾ ਨੂੰ ਭਾਰਤ ਤੋਂ ਵੱਖ ਕੀਤਾ।\n3. ਭਾਰਤੀ ਆਜ਼ਾਦੀ ਐਕਟ, 1947 ਨੇ ਦੋ ਡੋਮੀਨੀਅਨ, ਭਾਰਤ ਅਤੇ ਪਾਕਿਸਤਾਨ, ਬਣਾਏ।\nਉੱਪਰ ਦਿੱਤੇ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
-      "explanation": "ਕਥਨ 1 ਗ਼ਲਤ ਹੈ। 1919 ਦੇ ਐਕਟ ਨੇ ਦੋਹਰਾ ਰਾਜ ਸ਼ੁਰੂ ਕੀਤਾ। ਬਰਮਾ 1937 ਵਿੱਚ ਵੱਖ ਹੋਇਆ।"
+      "explanation": "ਕਥਨ 1 ਗ਼ਲਤ ਹੈ। 1919 ਦੇ ਐਕਟ ਨੇ ਦੋਹਰਾ ਰਾਜ ਸ਼ੁਰੂ ਕੀਤਾ। ਬਰਮਾ 1937 ਵਿੱਚ ਵੱਖ ਹੋਇਆ।",
+      "options": [
+        "ਕੋਈ ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਸਿਰਫ਼ ਦੋ",
+        "ਤਿੰਨੇ"
+      ]
     }
   },
   "POL-CP001-V1-032": {
     "en": {
       "stem": "Consider the following statements:\n1. The Act of 1935 ended dyarchy in the provinces.\n2. The Act of 1935 divided subjects into Federal, Provincial and Concurrent Lists.\n3. The Act of 1935 provided for a Federal Court.\nHow many of the statements given above are correct?",
-      "explanation": "All three are correct. Many parts of our Constitution came from this Act."
+      "explanation": "All three are correct. Many parts of our Constitution came from this Act.",
+      "options": [
+        "None",
+        "Only one",
+        "Only two",
+        "All three"
+      ]
     },
     "hi": {
       "stem": "निम्न कथनों पर विचार कीजिए:\n1. 1935 के अधिनियम ने प्रांतों में द्वैध शासन समाप्त किया।\n2. 1935 के अधिनियम ने विषयों को संघीय, प्रांतीय और समवर्ती सूचियों में बाँटा।\n3. 1935 के अधिनियम ने संघीय न्यायालय का प्रावधान किया।\nऊपर दिए गए कितने कथन सही हैं?",
-      "explanation": "तीनों सही हैं। हमारे संविधान के अनेक भाग इसी अधिनियम से आए।"
+      "explanation": "तीनों सही हैं। हमारे संविधान के अनेक भाग इसी अधिनियम से आए।",
+      "options": [
+        "कोई नहीं",
+        "केवल एक",
+        "केवल दो",
+        "तीनों"
+      ]
     },
     "pa": {
       "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. 1935 ਦੇ ਐਕਟ ਨੇ ਸੂਬਿਆਂ ਵਿੱਚ ਦੋਹਰਾ ਰਾਜ ਖ਼ਤਮ ਕੀਤਾ।\n2. 1935 ਦੇ ਐਕਟ ਨੇ ਵਿਸ਼ਿਆਂ ਨੂੰ ਸੰਘੀ, ਸੂਬਾਈ ਅਤੇ ਸਾਂਝੀ ਸੂਚੀ ਵਿੱਚ ਵੰਡਿਆ।\n3. 1935 ਦੇ ਐਕਟ ਨੇ ਸੰਘੀ ਅਦਾਲਤ ਦਾ ਪ੍ਰਬੰਧ ਕੀਤਾ।\nਉੱਪਰ ਦਿੱਤੇ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
-      "explanation": "ਤਿੰਨੇ ਸਹੀ ਹਨ। ਸਾਡੇ ਸੰਵਿਧਾਨ ਦੇ ਕਈ ਹਿੱਸੇ ਇਸੇ ਐਕਟ ਤੋਂ ਆਏ।"
+      "explanation": "ਤਿੰਨੇ ਸਹੀ ਹਨ। ਸਾਡੇ ਸੰਵਿਧਾਨ ਦੇ ਕਈ ਹਿੱਸੇ ਇਸੇ ਐਕਟ ਤੋਂ ਆਏ।",
+      "options": [
+        "ਕੋਈ ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਸਿਰਫ਼ ਦੋ",
+        "ਤਿੰਨੇ"
+      ]
     }
   },
   "POL-CP001-V1-033": {
@@ -1770,99 +1914,225 @@
   "POL-CP002-V1-031": {
     "en": {
       "stem": "Consider the following statements:\nI. Sardar Patel was the permanent President of the Constituent Assembly.\nII. The Drafting Committee was appointed on 29 August 1947.\nWhich of the statements given above is/are correct?",
-      "explanation": "Statement I is wrong. Rajendra Prasad was the permanent President."
+      "explanation": "Statement I is wrong. Rajendra Prasad was the permanent President.",
+      "options": [
+        "I only",
+        "Both I and II",
+        "II only",
+        "Neither I nor II"
+      ]
     },
     "hi": {
       "stem": "निम्न कथनों पर विचार कीजिए:\nI. सरदार पटेल संविधान सभा के स्थायी अध्यक्ष थे।\nII. प्रारूप समिति 29 अगस्त 1947 को नियुक्त हुई।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
-      "explanation": "कथन I गलत है। स्थायी अध्यक्ष राजेंद्र प्रसाद थे।"
+      "explanation": "कथन I गलत है। स्थायी अध्यक्ष राजेंद्र प्रसाद थे।",
+      "options": [
+        "केवल I",
+        "I और II दोनों",
+        "केवल II",
+        "न तो I, न II"
+      ]
     },
     "pa": {
       "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸਰਦਾਰ ਪਟੇਲ ਸੰਵਿਧਾਨ ਸਭਾ ਦੇ ਸਥਾਈ ਪ੍ਰਧਾਨ ਸਨ।\nII. ਮਸੌਦਾ ਕਮੇਟੀ 29 ਅਗਸਤ 1947 ਨੂੰ ਨਿਯੁਕਤ ਹੋਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
-      "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਸਥਾਈ ਪ੍ਰਧਾਨ ਰਾਜੇਂਦਰ ਪ੍ਰਸਾਦ ਸਨ।"
+      "explanation": "ਕਥਨ I ਗ਼ਲਤ ਹੈ। ਸਥਾਈ ਪ੍ਰਧਾਨ ਰਾਜੇਂਦਰ ਪ੍ਰਸਾਦ ਸਨ।",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II",
+        "ਨਾ I, ਨਾ II"
+      ]
     }
   },
   "POL-CP002-V1-032": {
     "en": {
       "stem": "Consider the following statements:\nI. B. R. Ambedkar moved the Objectives Resolution.\nII. The Constituent Assembly was elected directly by the people.\nWhich of the statements given above is/are correct?",
-      "explanation": "Both are wrong. Nehru moved the resolution. Provincial assemblies elected the members."
+      "explanation": "Both are wrong. Nehru moved the resolution. Provincial assemblies elected the members.",
+      "options": [
+        "I only",
+        "II only",
+        "Both I and II",
+        "Neither I nor II"
+      ]
     },
     "hi": {
       "stem": "निम्न कथनों पर विचार कीजिए:\nI. बी. आर. आंबेडकर ने उद्देश्य प्रस्ताव पेश किया।\nII. संविधान सभा को जनता ने सीधे चुना था।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
-      "explanation": "दोनों गलत हैं। प्रस्ताव नेहरू ने पेश किया। सदस्यों को प्रांतीय विधानसभाओं ने चुना।"
+      "explanation": "दोनों गलत हैं। प्रस्ताव नेहरू ने पेश किया। सदस्यों को प्रांतीय विधानसभाओं ने चुना।",
+      "options": [
+        "केवल I",
+        "केवल II",
+        "I और II दोनों",
+        "न तो I, न II"
+      ]
     },
     "pa": {
       "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ ਨੇ ਉਦੇਸ਼ ਪ੍ਰਸਤਾਵ ਪੇਸ਼ ਕੀਤਾ।\nII. ਸੰਵਿਧਾਨ ਸਭਾ ਨੂੰ ਲੋਕਾਂ ਨੇ ਸਿੱਧਾ ਚੁਣਿਆ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
-      "explanation": "ਦੋਵੇਂ ਗ਼ਲਤ ਹਨ। ਪ੍ਰਸਤਾਵ ਨਹਿਰੂ ਨੇ ਪੇਸ਼ ਕੀਤਾ। ਮੈਂਬਰਾਂ ਨੂੰ ਸੂਬਾਈ ਵਿਧਾਨ ਸਭਾਵਾਂ ਨੇ ਚੁਣਿਆ।"
+      "explanation": "ਦੋਵੇਂ ਗ਼ਲਤ ਹਨ। ਪ੍ਰਸਤਾਵ ਨਹਿਰੂ ਨੇ ਪੇਸ਼ ਕੀਤਾ। ਮੈਂਬਰਾਂ ਨੂੰ ਸੂਬਾਈ ਵਿਧਾਨ ਸਭਾਵਾਂ ਨੇ ਚੁਣਿਆ।",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "ਸਿਰਫ਼ II",
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਨਾ I, ਨਾ II"
+      ]
     }
   },
   "POL-CP002-V1-033": {
     "en": {
       "stem": "Consider the following statements:\nI. The Constitution was adopted on 26 November 1949.\nII. 26 November is observed as Constitution Day.\nWhich of the statements given above is/are correct?",
-      "explanation": "Both are correct. Constitution Day has been observed since 2015."
+      "explanation": "Both are correct. Constitution Day has been observed since 2015.",
+      "options": [
+        "Both I and II",
+        "II only",
+        "I only",
+        "Neither I nor II"
+      ]
     },
     "hi": {
       "stem": "निम्न कथनों पर विचार कीजिए:\nI. संविधान 26 नवंबर 1949 को अपनाया गया।\nII. 26 नवंबर संविधान दिवस के रूप में मनाया जाता है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
-      "explanation": "दोनों सही हैं। संविधान दिवस 2015 से मनाया जा रहा है।"
+      "explanation": "दोनों सही हैं। संविधान दिवस 2015 से मनाया जा रहा है।",
+      "options": [
+        "I और II दोनों",
+        "केवल II",
+        "केवल I",
+        "न तो I, न II"
+      ]
     },
     "pa": {
       "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸੰਵਿਧਾਨ 26 ਨਵੰਬਰ 1949 ਨੂੰ ਅਪਣਾਇਆ ਗਿਆ।\nII. 26 ਨਵੰਬਰ ਸੰਵਿਧਾਨ ਦਿਵਸ ਵਜੋਂ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
-      "explanation": "ਦੋਵੇਂ ਸਹੀ ਹਨ। ਸੰਵਿਧਾਨ ਦਿਵਸ 2015 ਤੋਂ ਮਨਾਇਆ ਜਾ ਰਿਹਾ ਹੈ।"
+      "explanation": "ਦੋਵੇਂ ਸਹੀ ਹਨ। ਸੰਵਿਧਾਨ ਦਿਵਸ 2015 ਤੋਂ ਮਨਾਇਆ ਜਾ ਰਿਹਾ ਹੈ।",
+      "options": [
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II",
+        "ਸਿਰਫ਼ I",
+        "ਨਾ I, ਨਾ II"
+      ]
     }
   },
   "POL-CP002-V1-034": {
     "en": {
       "stem": "Consider the following statements:\nI. The Muslim League stayed away from the first meeting of the Constituent Assembly.\nII. Mahatma Gandhi was a member of the Constituent Assembly.\nWhich of the statements given above is/are correct?",
-      "explanation": "Statement II is wrong. Gandhi was not a member. The League wanted a separate assembly for Pakistan."
+      "explanation": "Statement II is wrong. Gandhi was not a member. The League wanted a separate assembly for Pakistan.",
+      "options": [
+        "II only",
+        "I only",
+        "Both I and II",
+        "Neither I nor II"
+      ]
     },
     "hi": {
       "stem": "निम्न कथनों पर विचार कीजिए:\nI. मुस्लिम लीग संविधान सभा की पहली बैठक से दूर रही।\nII. महात्मा गांधी संविधान सभा के सदस्य थे।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
-      "explanation": "कथन II गलत है। गांधी सदस्य नहीं थे। लीग पाकिस्तान के लिए अलग सभा चाहती थी।"
+      "explanation": "कथन II गलत है। गांधी सदस्य नहीं थे। लीग पाकिस्तान के लिए अलग सभा चाहती थी।",
+      "options": [
+        "केवल II",
+        "केवल I",
+        "I और II दोनों",
+        "न तो I, न II"
+      ]
     },
     "pa": {
       "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਮੁਸਲਿਮ ਲੀਗ ਸੰਵਿਧਾਨ ਸਭਾ ਦੀ ਪਹਿਲੀ ਬੈਠਕ ਤੋਂ ਦੂਰ ਰਹੀ।\nII. ਮਹਾਤਮਾ ਗਾਂਧੀ ਸੰਵਿਧਾਨ ਸਭਾ ਦੇ ਮੈਂਬਰ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
-      "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਗਾਂਧੀ ਮੈਂਬਰ ਨਹੀਂ ਸਨ। ਲੀਗ ਪਾਕਿਸਤਾਨ ਲਈ ਵੱਖਰੀ ਸਭਾ ਚਾਹੁੰਦੀ ਸੀ।"
+      "explanation": "ਕਥਨ II ਗ਼ਲਤ ਹੈ। ਗਾਂਧੀ ਮੈਂਬਰ ਨਹੀਂ ਸਨ। ਲੀਗ ਪਾਕਿਸਤਾਨ ਲਈ ਵੱਖਰੀ ਸਭਾ ਚਾਹੁੰਦੀ ਸੀ।",
+      "options": [
+        "ਸਿਰਫ਼ II",
+        "ਸਿਰਫ਼ I",
+        "I ਅਤੇ II ਦੋਵੇਂ",
+        "ਨਾ I, ਨਾ II"
+      ]
     }
   },
   "POL-CP002-V1-035": {
     "en": {
       "stem": "Consider the following statements:\n1. Rajendra Prasad was the permanent President of the Constituent Assembly.\n2. Jawaharlal Nehru headed the Union Constitution Committee.\n3. B. N. Rau headed the Drafting Committee.\nHow many of the statements given above are correct?",
-      "explanation": "Statement 3 is wrong. B. R. Ambedkar headed the Drafting Committee."
+      "explanation": "Statement 3 is wrong. B. R. Ambedkar headed the Drafting Committee.",
+      "options": [
+        "None",
+        "Only one",
+        "Only two",
+        "All three"
+      ]
     },
     "hi": {
       "explanation": "कथन 3 गलत है। प्रारूप समिति के अध्यक्ष बी. आर. आंबेडकर थे।",
-      "stem": "निम्न कथनों पर विचार कीजिए:\n1. राजेंद्र प्रसाद संविधान सभा के स्थायी अध्यक्ष थे।\n2. जवाहरलाल नेहरू संघ संविधान समिति के अध्यक्ष थे।\n3. बी. एन. राव प्रारूप समिति के अध्यक्ष थे।\nऊपर दिए गए कितने कथन सही हैं?"
+      "stem": "निम्न कथनों पर विचार कीजिए:\n1. राजेंद्र प्रसाद संविधान सभा के स्थायी अध्यक्ष थे।\n2. जवाहरलाल नेहरू संघ संविधान समिति के अध्यक्ष थे।\n3. बी. एन. राव प्रारूप समिति के अध्यक्ष थे।\nऊपर दिए गए कितने कथन सही हैं?",
+      "options": [
+        "कोई नहीं",
+        "केवल एक",
+        "केवल दो",
+        "तीनों"
+      ]
     },
     "pa": {
       "explanation": "ਕਥਨ 3 ਗ਼ਲਤ ਹੈ। ਮਸੌਦਾ ਕਮੇਟੀ ਦੇ ਪ੍ਰਧਾਨ ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ ਸਨ।",
-      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਾਜੇਂਦਰ ਪ੍ਰਸਾਦ ਸੰਵਿਧਾਨ ਸਭਾ ਦੇ ਸਥਾਈ ਪ੍ਰਧਾਨ ਸਨ।\n2. ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ ਸੰਘ ਸੰਵਿਧਾਨ ਕਮੇਟੀ ਦੇ ਪ੍ਰਧਾਨ ਸਨ।\n3. ਬੀ. ਐਨ. ਰਾਓ ਮਸੌਦਾ ਕਮੇਟੀ ਦੇ ਪ੍ਰਧਾਨ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?"
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਾਜੇਂਦਰ ਪ੍ਰਸਾਦ ਸੰਵਿਧਾਨ ਸਭਾ ਦੇ ਸਥਾਈ ਪ੍ਰਧਾਨ ਸਨ।\n2. ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ ਸੰਘ ਸੰਵਿਧਾਨ ਕਮੇਟੀ ਦੇ ਪ੍ਰਧਾਨ ਸਨ।\n3. ਬੀ. ਐਨ. ਰਾਓ ਮਸੌਦਾ ਕਮੇਟੀ ਦੇ ਪ੍ਰਧਾਨ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਕੋਈ ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਸਿਰਫ਼ ਦੋ",
+        "ਤਿੰਨੇ"
+      ]
     }
   },
   "POL-CP002-V1-036": {
     "en": {
       "stem": "Consider the following statements:\n1. The Constituent Assembly was set up under the Cripps Mission.\n2. Seats were given to provinces roughly at one member for every 10 lakh people.\n3. The princely States had 93 seats in the Assembly.\nHow many of the statements given above are correct?",
-      "explanation": "Statement 1 is wrong. The Assembly was set up under the Cabinet Mission Plan of 1946."
+      "explanation": "Statement 1 is wrong. The Assembly was set up under the Cabinet Mission Plan of 1946.",
+      "options": [
+        "None",
+        "Only one",
+        "All three",
+        "Only two"
+      ]
     },
     "hi": {
       "explanation": "कथन 1 गलत है। सभा 1946 की कैबिनेट मिशन योजना के अंतर्गत बनी।",
-      "stem": "निम्न कथनों पर विचार कीजिए:\n1. संविधान सभा क्रिप्स मिशन के अंतर्गत बनी।\n2. प्रांतों को लगभग हर 10 लाख लोगों पर एक सीट दी गई।\n3. सभा में देशी रियासतों की 93 सीटें थीं।\nऊपर दिए गए कितने कथन सही हैं?"
+      "stem": "निम्न कथनों पर विचार कीजिए:\n1. संविधान सभा क्रिप्स मिशन के अंतर्गत बनी।\n2. प्रांतों को लगभग हर 10 लाख लोगों पर एक सीट दी गई।\n3. सभा में देशी रियासतों की 93 सीटें थीं।\nऊपर दिए गए कितने कथन सही हैं?",
+      "options": [
+        "कोई नहीं",
+        "केवल एक",
+        "तीनों",
+        "केवल दो"
+      ]
     },
     "pa": {
       "explanation": "ਕਥਨ 1 ਗ਼ਲਤ ਹੈ। ਸਭਾ 1946 ਦੀ ਕੈਬਨਿਟ ਮਿਸ਼ਨ ਯੋਜਨਾ ਅਧੀਨ ਬਣੀ।",
-      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸੰਵਿਧਾਨ ਸਭਾ ਕ੍ਰਿਪਸ ਮਿਸ਼ਨ ਅਧੀਨ ਬਣੀ।\n2. ਸੂਬਿਆਂ ਨੂੰ ਲਗਭਗ ਹਰ 10 ਲੱਖ ਲੋਕਾਂ ਪਿੱਛੇ ਇੱਕ ਸੀਟ ਦਿੱਤੀ ਗਈ।\n3. ਸਭਾ ਵਿੱਚ ਦੇਸੀ ਰਿਆਸਤਾਂ ਦੀਆਂ 93 ਸੀਟਾਂ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?"
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸੰਵਿਧਾਨ ਸਭਾ ਕ੍ਰਿਪਸ ਮਿਸ਼ਨ ਅਧੀਨ ਬਣੀ।\n2. ਸੂਬਿਆਂ ਨੂੰ ਲਗਭਗ ਹਰ 10 ਲੱਖ ਲੋਕਾਂ ਪਿੱਛੇ ਇੱਕ ਸੀਟ ਦਿੱਤੀ ਗਈ।\n3. ਸਭਾ ਵਿੱਚ ਦੇਸੀ ਰਿਆਸਤਾਂ ਦੀਆਂ 93 ਸੀਟਾਂ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਕੋਈ ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਤਿੰਨੇ",
+        "ਸਿਰਫ਼ ਦੋ"
+      ]
     }
   },
   "POL-CP002-V1-037": {
     "en": {
       "stem": "Consider the following statements:\n1. The Drafting Committee had seven members.\n2. The original Constitution was printed on a press.\n3. The original Constitution had 8 Schedules.\nHow many of the statements given above are correct?",
-      "explanation": "Statement 2 is wrong. The original Constitution was written by hand."
+      "explanation": "Statement 2 is wrong. The original Constitution was written by hand.",
+      "options": [
+        "Only two",
+        "Only one",
+        "None",
+        "All three"
+      ]
     },
     "hi": {
       "explanation": "कथन 2 गलत है। मूल संविधान हाथ से लिखा गया था।",
-      "stem": "निम्न कथनों पर विचार कीजिए:\n1. प्रारूप समिति में सात सदस्य थे।\n2. मूल संविधान छापेखाने में छपा था।\n3. मूल संविधान में 8 अनुसूचियाँ थीं।\nऊपर दिए गए कितने कथन सही हैं?"
+      "stem": "निम्न कथनों पर विचार कीजिए:\n1. प्रारूप समिति में सात सदस्य थे।\n2. मूल संविधान छापेखाने में छपा था।\n3. मूल संविधान में 8 अनुसूचियाँ थीं।\nऊपर दिए गए कितने कथन सही हैं?",
+      "options": [
+        "केवल दो",
+        "केवल एक",
+        "कोई नहीं",
+        "तीनों"
+      ]
     },
     "pa": {
       "explanation": "ਕਥਨ 2 ਗ਼ਲਤ ਹੈ। ਮੂਲ ਸੰਵਿਧਾਨ ਹੱਥ ਨਾਲ ਲਿਖਿਆ ਗਿਆ ਸੀ।",
-      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਮਸੌਦਾ ਕਮੇਟੀ ਵਿੱਚ ਸੱਤ ਮੈਂਬਰ ਸਨ।\n2. ਮੂਲ ਸੰਵਿਧਾਨ ਛਾਪੇਖ਼ਾਨੇ ਵਿੱਚ ਛਪਿਆ ਸੀ।\n3. ਮੂਲ ਸੰਵਿਧਾਨ ਵਿੱਚ 8 ਅਨੁਸੂਚੀਆਂ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?"
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਮਸੌਦਾ ਕਮੇਟੀ ਵਿੱਚ ਸੱਤ ਮੈਂਬਰ ਸਨ।\n2. ਮੂਲ ਸੰਵਿਧਾਨ ਛਾਪੇਖ਼ਾਨੇ ਵਿੱਚ ਛਪਿਆ ਸੀ।\n3. ਮੂਲ ਸੰਵਿਧਾਨ ਵਿੱਚ 8 ਅਨੁਸੂਚੀਆਂ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ ਦੋ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਕੋਈ ਨਹੀਂ",
+        "ਤਿੰਨੇ"
+      ]
     }
   },
   "POL-CP002-V1-038": {
@@ -3280,29 +3550,65 @@
   "POL-CP003-V3-050": {
     "en": {
       "stem": "Consider the following statements:\n1. The Preamble cannot be enforced in a court of law.\n2. The Preamble mentions the date of adoption of the Constitution.\n3. The word 'federal' appears in the Preamble.\nHow many of the statements are correct?",
-      "explanation": "Statement 3 is wrong. The word 'federal' is not used in the Preamble. The date given is 26 November 1949."
+      "explanation": "Statement 3 is wrong. The word 'federal' is not used in the Preamble. The date given is 26 November 1949.",
+      "options": [
+        "None",
+        "Only two",
+        "Only one",
+        "All three"
+      ]
     },
     "hi": {
       "explanation": "कथन 3 गलत है। प्रस्तावना में 'संघीय' शब्द नहीं है। दी गई तिथि 26 नवंबर 1949 है।",
-      "stem": "निम्न कथनों पर विचार कीजिए:\n1. प्रस्तावना को न्यायालय में लागू नहीं कराया जा सकता।\n2. प्रस्तावना में संविधान अपनाने की तिथि दी गई है।\n3. प्रस्तावना में 'संघीय' शब्द आता है।\nकितने कथन सही हैं?"
+      "stem": "निम्न कथनों पर विचार कीजिए:\n1. प्रस्तावना को न्यायालय में लागू नहीं कराया जा सकता।\n2. प्रस्तावना में संविधान अपनाने की तिथि दी गई है।\n3. प्रस्तावना में 'संघीय' शब्द आता है।\nकितने कथन सही हैं?",
+      "options": [
+        "कोई नहीं",
+        "केवल दो",
+        "केवल एक",
+        "तीनों"
+      ]
     },
     "pa": {
       "explanation": "ਕਥਨ 3 ਗ਼ਲਤ ਹੈ। ਪ੍ਰਸਤਾਵਨਾ ਵਿੱਚ 'ਸੰਘੀ' ਸ਼ਬਦ ਨਹੀਂ ਹੈ। ਦਿੱਤੀ ਤਾਰੀਖ਼ 26 ਨਵੰਬਰ 1949 ਹੈ।",
-      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਪ੍ਰਸਤਾਵਨਾ ਨੂੰ ਅਦਾਲਤ ਰਾਹੀਂ ਲਾਗੂ ਨਹੀਂ ਕਰਵਾਇਆ ਜਾ ਸਕਦਾ।\n2. ਪ੍ਰਸਤਾਵਨਾ ਵਿੱਚ ਸੰਵਿਧਾਨ ਅਪਣਾਉਣ ਦੀ ਤਾਰੀਖ਼ ਦਿੱਤੀ ਗਈ ਹੈ।\n3. ਪ੍ਰਸਤਾਵਨਾ ਵਿੱਚ 'ਸੰਘੀ' ਸ਼ਬਦ ਆਉਂਦਾ ਹੈ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?"
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਪ੍ਰਸਤਾਵਨਾ ਨੂੰ ਅਦਾਲਤ ਰਾਹੀਂ ਲਾਗੂ ਨਹੀਂ ਕਰਵਾਇਆ ਜਾ ਸਕਦਾ।\n2. ਪ੍ਰਸਤਾਵਨਾ ਵਿੱਚ ਸੰਵਿਧਾਨ ਅਪਣਾਉਣ ਦੀ ਤਾਰੀਖ਼ ਦਿੱਤੀ ਗਈ ਹੈ।\n3. ਪ੍ਰਸਤਾਵਨਾ ਵਿੱਚ 'ਸੰਘੀ' ਸ਼ਬਦ ਆਉਂਦਾ ਹੈ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਕੋਈ ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਦੋ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਤਿੰਨੇ"
+      ]
     }
   },
   "POL-CP003-V3-051": {
     "en": {
       "stem": "Consider the following statements:\n1. Goa became a State of India in 1987.\n2. A State Legislature can stop Parliament from changing the boundary of the State.\n3. The States Reorganisation Act was passed in 1956.\nHow many of the statements are correct?",
-      "explanation": "Statement 2 is wrong. The State can only give its views. Goa became the 25th State."
+      "explanation": "Statement 2 is wrong. The State can only give its views. Goa became the 25th State.",
+      "options": [
+        "None",
+        "Only one",
+        "Only two",
+        "All three"
+      ]
     },
     "hi": {
       "explanation": "कथन 2 गलत है। राज्य केवल अपनी राय दे सकता है। गोवा 25वाँ राज्य बना।",
-      "stem": "निम्न कथनों पर विचार कीजिए:\n1. गोवा 1987 में भारत का राज्य बना।\n2. राज्य विधानमंडल संसद को राज्य की सीमा बदलने से रोक सकता है।\n3. राज्य पुनर्गठन अधिनियम 1956 में पारित हुआ।\nकितने कथन सही हैं?"
+      "stem": "निम्न कथनों पर विचार कीजिए:\n1. गोवा 1987 में भारत का राज्य बना।\n2. राज्य विधानमंडल संसद को राज्य की सीमा बदलने से रोक सकता है।\n3. राज्य पुनर्गठन अधिनियम 1956 में पारित हुआ।\nकितने कथन सही हैं?",
+      "options": [
+        "कोई नहीं",
+        "केवल एक",
+        "केवल दो",
+        "तीनों"
+      ]
     },
     "pa": {
       "explanation": "ਕਥਨ 2 ਗ਼ਲਤ ਹੈ। ਰਾਜ ਸਿਰਫ਼ ਆਪਣੀ ਰਾਏ ਦੇ ਸਕਦਾ ਹੈ। ਗੋਆ 25ਵਾਂ ਰਾਜ ਬਣਿਆ।",
-      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਗੋਆ 1987 ਵਿੱਚ ਭਾਰਤ ਦਾ ਰਾਜ ਬਣਿਆ।\n2. ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਸੰਸਦ ਨੂੰ ਰਾਜ ਦੀ ਹੱਦ ਬਦਲਣ ਤੋਂ ਰੋਕ ਸਕਦਾ ਹੈ।\n3. ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ 1956 ਵਿੱਚ ਪਾਸ ਹੋਇਆ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?"
+      "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਗੋਆ 1987 ਵਿੱਚ ਭਾਰਤ ਦਾ ਰਾਜ ਬਣਿਆ।\n2. ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਸੰਸਦ ਨੂੰ ਰਾਜ ਦੀ ਹੱਦ ਬਦਲਣ ਤੋਂ ਰੋਕ ਸਕਦਾ ਹੈ।\n3. ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ 1956 ਵਿੱਚ ਪਾਸ ਹੋਇਆ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਬਿਆਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਕੋਈ ਨਹੀਂ",
+        "ਸਿਰਫ਼ ਇੱਕ",
+        "ਸਿਰਫ਼ ਦੋ",
+        "ਤਿੰਨੇ"
+      ]
     }
   },
   "POL-CP003-V3-052": {
