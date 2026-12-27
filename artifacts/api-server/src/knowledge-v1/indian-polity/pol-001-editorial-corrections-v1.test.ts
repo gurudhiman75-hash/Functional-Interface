@@ -32,7 +32,7 @@ const singleAnswer: Readonly<Record<string, RegExp>> = {
 
 describe("POL-001 editorial corrections V1", () => {
   it("targets only existing questions", () => {
-    expect(correctedIds).toHaveLength(707);
+    expect(correctedIds).toHaveLength(935);
     for (const id of correctedIds) expect(english.has(id), id).toBe(true);
   });
 
@@ -87,7 +87,7 @@ describe("POL-001 editorial corrections V1", () => {
       "POL-CP021-V1-063": "Sukumar Sen",
     };
     for (const [id, answer] of Object.entries(answers)) expect(english.get(id)!.canonicalAnswer, id).toBe(answer);
-    expect(Object.keys(POL_001_ADDED_TOPIC_SOURCE_IDS_V1)).toHaveLength(278);
+    expect(Object.keys(POL_001_ADDED_TOPIC_SOURCE_IDS_V1)).toHaveLength(339);
     for (const [id, sourceIds] of Object.entries(POL_001_ADDED_TOPIC_SOURCE_IDS_V1)) {
       expect(english.get(id)!.sourceIds, id).toEqual(sourceIds);
     }
