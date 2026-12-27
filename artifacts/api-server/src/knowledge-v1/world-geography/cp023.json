@@ -2,7 +2,7 @@
   {
     "id": "WGE-001-CP023-Q001",
     "cpId": "WGE-001-CP023",
-    "objective": "capital-pakistan",
+    "objective": "largest-city-pakistan",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-023A"
@@ -10,41 +10,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which city is the capital of Pakistan?",
+        "stem": "Which is the largest city of Pakistan?",
         "options": [
-          "Islamabad",
           "Karachi",
+          "Islamabad",
           "Lahore",
           "Peshawar"
         ],
-        "explanation": "Islamabad is Pakistan’s capital; Karachi is its largest city and a major seaport."
+        "explanation": "It is also the country's main seaport. The capital is Islamabad."
       },
       "hi": {
-        "stem": "कौन-सा शहर पाकिस्तान की राजधानी है?",
+        "stem": "पाकिस्तान का सबसे बड़ा शहर कौन-सा है?",
         "options": [
-          "इस्लामाबाद",
           "कराची",
+          "इस्लामाबाद",
           "लाहौर",
           "पेशावर"
         ],
-        "explanation": "इस्लामाबाद पाकिस्तान की राजधानी है; कराची इसका सबसे बड़ा शहर और प्रमुख बंदरगाह है।"
+        "explanation": "यह देश का मुख्य समुद्री बंदरगाह भी है। राजधानी इस्लामाबाद है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਸ਼ਹਿਰ ਪਾਕਿਸਤਾਨ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+        "stem": "ਪਾਕਿਸਤਾਨ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਕਿਹੜਾ ਹੈ?",
         "options": [
-          "ਇਸਲਾਮਾਬਾਦ",
           "ਕਰਾਚੀ",
+          "ਇਸਲਾਮਾਬਾਦ",
           "ਲਾਹੌਰ",
-          "ਪੇਸ਼ਾਵਰ"
+          "ਪਿਸ਼ਾਵਰ"
         ],
-        "explanation": "ਇਸਲਾਮਾਬਾਦ ਪਾਕਿਸਤਾਨ ਦੀ ਰਾਜਧਾਨੀ ਹੈ; ਕਰਾਚੀ ਇਸਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਅਤੇ ਮੁੱਖ ਬੰਦਰਗਾਹ ਹੈ।"
+        "explanation": "ਇਹ ਦੇਸ਼ ਦੀ ਮੁੱਖ ਸਮੁੰਦਰੀ ਬੰਦਰਗਾਹ ਵੀ ਹੈ। ਰਾਜਧਾਨੀ ਇਸਲਾਮਾਬਾਦ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP023-Q002",
     "cpId": "WGE-001-CP023",
-    "objective": "capital-afghanistan",
+    "objective": "kandahar-country",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-023A",
@@ -53,41 +53,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which city is the capital of Afghanistan?",
+        "stem": "The city of Kandahar is in which country?",
         "options": [
-          "Kandahar",
-          "Herat",
-          "Mazar-i-Sharif",
-          "Kabul"
+          "Pakistan",
+          "Iran",
+          "Nepal",
+          "Afghanistan"
         ],
-        "explanation": "Kabul lies in eastern Afghanistan, in a valley surrounded by the Hindu Kush region."
+        "explanation": "It is one of the largest cities of the country, after Kabul."
       },
       "hi": {
-        "stem": "कौन-सा शहर अफ़ग़ानिस्तान की राजधानी है?",
+        "stem": "कंधार शहर किस देश में है?",
         "options": [
-          "कंधार",
-          "हेरात",
-          "मज़ार-ए-शरीफ़",
-          "काबुल"
+          "पाकिस्तान",
+          "ईरान",
+          "नेपाल",
+          "अफ़ग़ानिस्तान"
         ],
-        "explanation": "काबुल पूर्वी अफ़ग़ानिस्तान में हिंदू कुश क्षेत्र से घिरी घाटी में है।"
+        "explanation": "यह काबुल के बाद देश के सबसे बड़े शहरों में से एक है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਸ਼ਹਿਰ ਅਫ਼ਗਾਨਿਸਤਾਨ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+        "stem": "ਕੰਧਾਰ ਸ਼ਹਿਰ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਕੰਧਾਰ",
-          "ਹੇਰਾਤ",
-          "ਮਜ਼ਾਰ-ਏ-ਸ਼ਰੀਫ਼",
-          "ਕਾਬੁਲ"
+          "ਪਾਕਿਸਤਾਨ",
+          "ਈਰਾਨ",
+          "ਨੇਪਾਲ",
+          "ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ"
         ],
-        "explanation": "ਕਾਬੁਲ ਪੂਰਬੀ ਅਫ਼ਗਾਨਿਸਤਾਨ ਵਿੱਚ ਹਿੰਦੂ ਕੁਸ਼ ਖੇਤਰ ਨਾਲ ਘਿਰੀ ਘਾਟੀ ਵਿੱਚ ਹੈ।"
+        "explanation": "ਇਹ ਕਾਬੁਲ ਤੋਂ ਬਾਅਦ ਦੇਸ਼ ਦੇ ਸਭ ਤੋਂ ਵੱਡੇ ਸ਼ਹਿਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP023-Q003",
     "cpId": "WGE-001-CP023",
-    "objective": "capital-nepal",
+    "objective": "lumbini-country",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-023A",
@@ -96,41 +96,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which city is Nepal’s capital in the Kathmandu Valley?",
+        "stem": "Lumbini, the birthplace of Gautama Buddha, is in which country?",
         "options": [
-          "Thimphu",
-          "Dhaka",
-          "Kathmandu",
-          "Pokhara"
+          "India",
+          "Sri Lanka",
+          "Nepal",
+          "Bhutan"
         ],
-        "explanation": "Kathmandu is Nepal’s capital, situated in a valley within the Himalayan foothills."
+        "explanation": "It lies in the Terai plains, near the Indian border. It is a UNESCO World Heritage Site."
       },
       "hi": {
-        "stem": "कौन-सा शहर काठमांडू घाटी में नेपाल की राजधानी है?",
+        "stem": "गौतम बुद्ध का जन्मस्थान लुंबिनी किस देश में है?",
         "options": [
-          "थिम्फू",
-          "ढाका",
-          "काठमांडू",
-          "पोखरा"
+          "भारत",
+          "श्रीलंका",
+          "नेपाल",
+          "भूटान"
         ],
-        "explanation": "काठमांडू नेपाल की राजधानी है और हिमालय की तलहटी की घाटी में स्थित है।"
+        "explanation": "यह भारतीय सीमा के पास तराई के मैदान में है। यह यूनेस्को विश्व धरोहर स्थल है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਸ਼ਹਿਰ ਕਾਠਮੰਡੂ ਘਾਟੀ ਵਿੱਚ ਨੇਪਾਲ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+        "stem": "ਗੌਤਮ ਬੁੱਧ ਦਾ ਜਨਮ ਅਸਥਾਨ ਲੁੰਬਿਨੀ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਥਿੰਫੂ",
-          "ਢਾਕਾ",
-          "ਕਾਠਮੰਡੂ",
-          "ਪੋਖਰਾ"
+          "ਭਾਰਤ",
+          "ਸ੍ਰੀਲੰਕਾ",
+          "ਨੇਪਾਲ",
+          "ਭੂਟਾਨ"
         ],
-        "explanation": "ਕਾਠਮੰਡੂ ਨੇਪਾਲ ਦੀ ਰਾਜਧਾਨੀ ਹੈ ਅਤੇ ਹਿਮਾਲਿਆ ਦੀਆਂ ਪਹਾੜੀ ਢਲਾਣਾਂ ਵਾਲੀ ਘਾਟੀ ਵਿੱਚ ਹੈ।"
+        "explanation": "ਇਹ ਭਾਰਤੀ ਸਰਹੱਦ ਨੇੜੇ ਤਰਾਈ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਹੈ। ਇਹ ਯੂਨੈਸਕੋ ਦੀ ਵਿਸ਼ਵ ਵਿਰਾਸਤ ਥਾਂ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP023-Q004",
     "cpId": "WGE-001-CP023",
-    "objective": "capital-bhutan",
+    "objective": "tigers-nest",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-023A"
@@ -138,34 +138,34 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which city is the capital of Bhutan?",
+        "stem": "The 'Tiger's Nest' (Paro Taktsang) monastery, built on a cliff, is in which country?",
         "options": [
-          "Male",
-          "Thimphu",
-          "Kathmandu",
-          "Kabul"
+          "Nepal",
+          "Bhutan",
+          "Myanmar",
+          "Sri Lanka"
         ],
-        "explanation": "Thimphu is the capital of Bhutan and lies in the country’s western highlands. Bhutan is a landlocked Himalayan state, so Thimphu is an inland mountain capital."
+        "explanation": "It stands above the Paro valley, at a height of about 3,120 m."
       },
       "hi": {
-        "stem": "कौन-सा शहर भूटान की राजधानी है?",
+        "stem": "खड़ी चट्टान पर बना 'टाइगर्स नेस्ट' (पारो तक्तसांग) मठ किस देश में है?",
         "options": [
-          "माले",
-          "थिम्फू",
-          "काठमांडू",
-          "काबुल"
+          "नेपाल",
+          "भूटान",
+          "म्यांमार",
+          "श्रीलंका"
         ],
-        "explanation": "थिम्फू भूटान की राजधानी है और देश के पश्चिमी उच्चभूमि क्षेत्र में स्थित है। भूटान स्थलरुद्ध हिमालयी देश है, इसलिए थिम्फू एक अंतर्देशीय पर्वतीय राजधानी है।"
+        "explanation": "यह पारो घाटी के ऊपर लगभग 3,120 मीटर की ऊँचाई पर है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਸ਼ਹਿਰ ਭੂਟਾਨ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+        "stem": "ਖੜ੍ਹੀ ਚੱਟਾਨ ਉੱਤੇ ਬਣਿਆ 'ਟਾਈਗਰਜ਼ ਨੈਸਟ' (ਪਾਰੋ ਤਕਤਸਾਂਗ) ਮੱਠ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਮਾਲੇ",
-          "ਥਿੰਫੂ",
-          "ਕਾਠਮੰਡੂ",
-          "ਕਾਬੁਲ"
+          "ਨੇਪਾਲ",
+          "ਭੂਟਾਨ",
+          "ਮਿਆਂਮਾਰ",
+          "ਸ੍ਰੀਲੰਕਾ"
         ],
-        "explanation": "ਥਿੰਫੂ ਭੂਟਾਨ ਦੀ ਰਾਜਧਾਨੀ ਹੈ ਅਤੇ ਦੇਸ਼ ਦੇ ਪੱਛਮੀ ਉੱਚਭੂਮੀ ਖੇਤਰ ਵਿੱਚ ਸਥਿਤ ਹੈ। ਭੂਟਾਨ ਭੂ-ਬੱਧ ਹਿਮਾਲਿਆਈ ਦੇਸ਼ ਹੈ, ਇਸ ਲਈ ਥਿੰਫੂ ਇੱਕ ਅੰਦਰੂਨੀ ਪਹਾੜੀ ਰਾਜਧਾਨੀ ਹੈ।"
+        "explanation": "ਇਹ ਪਾਰੋ ਘਾਟੀ ਉੱਪਰ ਲਗਭਗ 3,120 ਮੀਟਰ ਦੀ ਉਚਾਈ ਉੱਤੇ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -173,7 +173,7 @@
   {
     "id": "WGE-001-CP023-Q005",
     "cpId": "WGE-001-CP023",
-    "objective": "capital-bangladesh",
+    "objective": "dhaka-river",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-023A",
@@ -182,34 +182,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which city is the capital of Bangladesh?",
+        "stem": "Dhaka, the capital of Bangladesh, stands on the bank of which river?",
         "options": [
-          "Dhaka",
-          "Chittagong",
-          "Colombo",
-          "Islamabad"
+          "Buriganga",
+          "Indus",
+          "Irrawaddy",
+          "Mahaweli"
         ],
-        "explanation": "Dhaka is the capital of Bangladesh and lies in the low-lying Ganges–Brahmaputra–Meghna delta region. This delta setting helps explain the country’s dense river network and widespread floodplains."
+        "explanation": "The Buriganga is a small river to the south-west of the city."
       },
       "hi": {
-        "stem": "कौन-सा शहर बांग्लादेश की राजधानी है?",
+        "stem": "बांग्लादेश की राजधानी ढाका किस नदी के किनारे है?",
         "options": [
-          "ढाका",
-          "चटगाँव",
-          "कोलंबो",
-          "इस्लामाबाद"
+          "बूढ़ी गंगा",
+          "सिंधु",
+          "इरावदी",
+          "महावेली"
         ],
-        "explanation": "ढाका बांग्लादेश की राजधानी है और निम्न गंगा–ब्रह्मपुत्र–मेघना डेल्टा क्षेत्र में स्थित है। यह डेल्टा स्थिति देश के घने नदी जाल और विस्तृत बाढ़-मैदानों को समझने में मदद करती है।"
+        "explanation": "बूढ़ी गंगा शहर के दक्षिण-पश्चिम में बहने वाली छोटी नदी है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਸ਼ਹਿਰ ਬੰਗਲਾਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+        "stem": "ਬੰਗਲਾਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਢਾਕਾ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹੈ?",
         "options": [
-          "ਢਾਕਾ",
-          "ਚਟਗਾਂਵ",
-          "ਕੋਲੰਬੋ",
-          "ਇਸਲਾਮਾਬਾਦ"
+          "ਬੁੜ੍ਹੀ ਗੰਗਾ",
+          "ਸਿੰਧ",
+          "ਇਰਾਵਦੀ",
+          "ਮਹਾਵੇਲੀ"
         ],
-        "explanation": "ਢਾਕਾ ਬੰਗਲਾਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ ਅਤੇ ਨੀਵੇਂ ਗੰਗਾ–ਬ੍ਰਹਮਪੁਤ੍ਰ–ਮੇਘਨਾ ਡੈਲਟਾ ਖੇਤਰ ਵਿੱਚ ਸਥਿਤ ਹੈ। ਇਹ ਡੈਲਟਾਈ ਸਥਿਤੀ ਦੇਸ਼ ਦੇ ਘਣੇ ਦਰਿਆਈ ਜਾਲ ਅਤੇ ਵਿਸ਼ਾਲ ਹੜ੍ਹ-ਮੈਦਾਨਾਂ ਨੂੰ ਸਮਝਾਉਂਦੀ ਹੈ।"
+        "explanation": "ਬੁੜ੍ਹੀ ਗੰਗਾ ਸ਼ਹਿਰ ਦੇ ਦੱਖਣ-ਪੱਛਮ ਵੱਲ ਵਗਦਾ ਛੋਟਾ ਦਰਿਆ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -217,7 +217,7 @@
   {
     "id": "WGE-001-CP023-Q006",
     "cpId": "WGE-001-CP023",
-    "objective": "capital-maldives",
+    "objective": "saarc-secretariat",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-023A"
@@ -225,41 +225,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which city is the capital of the Maldives?",
+        "stem": "The secretariat of SAARC is located in which city?",
         "options": [
-          "Colombo",
+          "New Delhi",
           "Dhaka",
-          "Kabul",
-          "Male"
+          "Colombo",
+          "Kathmandu"
         ],
-        "explanation": "Malé is the capital of the Maldives, an island country of atolls in the Indian Ocean."
+        "explanation": "SAARC was set up in Dhaka in December 1985."
       },
       "hi": {
-        "stem": "कौन-सा शहर मालदीव की राजधानी है?",
+        "stem": "सार्क का सचिवालय किस शहर में है?",
         "options": [
-          "कोलंबो",
+          "नई दिल्ली",
           "ढाका",
-          "काबुल",
-          "माले"
+          "कोलंबो",
+          "काठमांडू"
         ],
-        "explanation": "माले मालदीव की राजधानी है; मालदीव हिंद महासागर के प्रवाल द्वीपों वाला देश है।"
+        "explanation": "सार्क की स्थापना दिसंबर 1985 में ढाका में हुई थी।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਸ਼ਹਿਰ ਮਾਲਦੀਵ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+        "stem": "ਸਾਰਕ ਦਾ ਸਕੱਤਰੇਤ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਕੋਲੰਬੋ",
+          "ਨਵੀਂ ਦਿੱਲੀ",
           "ਢਾਕਾ",
-          "ਕਾਬੁਲ",
-          "ਮਾਲੇ"
+          "ਕੋਲੰਬੋ",
+          "ਕਾਠਮੰਡੂ"
         ],
-        "explanation": "ਮਾਲੇ ਮਾਲਦੀਵ ਦੀ ਰਾਜਧਾਨੀ ਹੈ; ਮਾਲਦੀਵ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਦੇ ਐਟੋਲ ਟਾਪੂਆਂ ਵਾਲਾ ਦੇਸ਼ ਹੈ।"
+        "explanation": "ਸਾਰਕ ਦੀ ਸਥਾਪਨਾ ਦਸੰਬਰ 1985 ਵਿੱਚ ਢਾਕਾ ਵਿਖੇ ਹੋਈ ਸੀ।"
       }
     }
   },
   {
     "id": "WGE-001-CP023-Q007",
     "cpId": "WGE-001-CP023",
-    "objective": "capital-sri-lanka",
+    "objective": "colombo-commercial",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-023A"
@@ -267,41 +267,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which city is Sri Lanka’s legislative capital, while Colombo is its principal commercial city?",
+        "stem": "Which is the largest city and commercial capital of Sri Lanka?",
         "options": [
           "Kandy",
-          "Galle",
-          "SriJayawardenepuraKotte",
-          "Colombo"
+          "Jaffna",
+          "Colombo",
+          "Galle"
         ],
-        "explanation": "Sri Jayawardenepura Kotte is Sri Lanka’s legislative capital; Colombo remains the largest commercial centre."
+        "explanation": "The official capital is Sri Jayawardenepura Kotte, close to Colombo."
       },
       "hi": {
-        "stem": "श्रीलंका की विधायी राजधानी कौन-सा शहर है, जबकि कोलंबो उसका प्रमुख वाणिज्यिक शहर है?",
+        "stem": "श्रीलंका का सबसे बड़ा शहर और वाणिज्यिक राजधानी कौन-सी है?",
         "options": [
           "कैंडी",
-          "गाले",
-          "श्री जयवर्धनेपुरा कोट्टे",
-          "कोलंबो"
+          "जाफ़ना",
+          "कोलंबो",
+          "गॉल"
         ],
-        "explanation": "श्री जयवर्धनेपुरा कोट्टे श्रीलंका की विधायी राजधानी है; कोलंबो प्रमुख वाणिज्यिक केंद्र है।"
+        "explanation": "आधिकारिक राजधानी श्री जयवर्धनेपुरा कोट्टे है, जो कोलंबो के पास है।"
       },
       "pa": {
-        "stem": "ਸ੍ਰੀਲੰਕਾ ਦੀ ਵਿਧਾਨਕ ਰਾਜਧਾਨੀ ਕਿਹੜਾ ਸ਼ਹਿਰ ਹੈ, ਜਦਕਿ ਕੋਲੰਬੋ ਇਸਦਾ ਮੁੱਖ ਵਪਾਰਕ ਸ਼ਹਿਰ ਹੈ?",
+        "stem": "ਸ੍ਰੀਲੰਕਾ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਅਤੇ ਵਪਾਰਕ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
         "options": [
           "ਕੈਂਡੀ",
-          "ਗਾਲੇ",
-          "ਸ੍ਰੀ ਜੈਵਰਧਨੇਪੁਰਾ ਕੋੱਟੇ",
-          "ਕੋਲੰਬੋ"
+          "ਜਾਫ਼ਨਾ",
+          "ਕੋਲੰਬੋ",
+          "ਗਾਲ"
         ],
-        "explanation": "ਸ੍ਰੀ ਜੈਵਰਧਨੇਪੁਰਾ ਕੋੱਟੇ ਸ੍ਰੀਲੰਕਾ ਦੀ ਵਿਧਾਨਕ ਰਾਜਧਾਨੀ ਹੈ; ਕੋਲੰਬੋ ਮੁੱਖ ਵਪਾਰਕ ਕੇਂਦਰ ਹੈ।"
+        "explanation": "ਅਧਿਕਾਰਤ ਰਾਜਧਾਨੀ ਸ੍ਰੀ ਜੈਵਰਧਨੇਪੁਰਾ ਕੋਟੇ ਹੈ, ਜੋ ਕੋਲੰਬੋ ਦੇ ਨੇੜੇ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP023-Q008",
     "cpId": "WGE-001-CP023",
-    "objective": "indus-pakistan-outlet",
+    "objective": "mangla-dam",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-023B"
@@ -309,41 +309,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which river flows south through Pakistan and reaches the Arabian Sea?",
+        "stem": "The Mangla Dam is built on which river?",
         "options": [
-          "Jamuna",
-          "Indus",
-          "Ganges",
-          "Brahmaputra"
+          "Chenab",
+          "Jhelum",
+          "Ravi",
+          "Kabul"
         ],
-        "explanation": "The Indus runs through Pakistan and forms a delta at the Arabian Sea."
+        "explanation": "It is one of the large dams built under the plan of the Indus Waters Treaty. It lies in Pakistan-occupied Jammu and Kashmir."
       },
       "hi": {
-        "stem": "कौन-सी नदी पाकिस्तान से दक्षिण की ओर बहकर अरब सागर में गिरती है?",
+        "stem": "मंगला बाँध किस नदी पर बना है?",
         "options": [
-          "जमुना",
-          "सिंधु",
-          "गंगा",
-          "ब्रह्मपुत्र"
+          "चिनाब",
+          "झेलम",
+          "रावी",
+          "काबुल"
         ],
-        "explanation": "सिंधु पाकिस्तान से बहती है और अरब सागर पर डेल्टा बनाती है।"
+        "explanation": "यह सिंधु जल संधि की योजना के अंतर्गत बने बड़े बाँधों में से एक है। यह पाक-अधिकृत जम्मू-कश्मीर में है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦਰਿਆ ਪਾਕਿਸਤਾਨ ਵਿੱਚੋਂ ਦੱਖਣ ਵੱਲ ਵਗ ਕੇ ਅਰਬ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ?",
+        "stem": "ਮੰਗਲਾ ਡੈਮ ਕਿਹੜੇ ਦਰਿਆ ਉੱਤੇ ਬਣਿਆ ਹੈ?",
         "options": [
-          "ਜਮੁਨਾ",
-          "ਸਿੰਧ",
-          "ਗੰਗਾ",
-          "ਬ੍ਰਹਮਪੁੱਤਰ"
+          "ਚਨਾਬ",
+          "ਜਿਹਲਮ",
+          "ਰਾਵੀ",
+          "ਕਾਬੁਲ"
         ],
-        "explanation": "ਸਿੰਧ ਦਰਿਆ ਪਾਕਿਸਤਾਨ ਵਿੱਚੋਂ ਵਗਦਾ ਹੈ ਅਤੇ ਅਰਬ ਸਾਗਰ ਕੋਲ ਡੈਲਟਾ ਬਣਾਉਂਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਸਿੰਧ ਜਲ ਸੰਧੀ ਦੀ ਯੋਜਨਾ ਅਧੀਨ ਬਣੇ ਵੱਡੇ ਡੈਮਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ। ਇਹ ਪਾਕਿਸਤਾਨ ਦੇ ਕਬਜ਼ੇ ਵਾਲੇ ਜੰਮੂ-ਕਸ਼ਮੀਰ ਵਿੱਚ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP023-Q009",
     "cpId": "WGE-001-CP023",
-    "objective": "brahmaputra-bangladesh-name",
+    "objective": "helmand-river",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-023B"
@@ -351,41 +351,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which river is known as the Jamuna after entering Bangladesh?",
+        "stem": "Which river of Afghanistan ends in inland lakes and marshes and does not reach any sea?",
         "options": [
-          "Jamuna",
+          "Helmand",
+          "Kabul",
           "Indus",
-          "Ganges",
-          "KabulRiver"
+          "Jhelum"
         ],
-        "explanation": "The Brahmaputra enters Bangladesh as the Jamuna and later joins the Ganges distributary system."
+        "explanation": "It ends in the Sistan Basin on the Iran–Afghanistan border."
       },
       "hi": {
-        "stem": "कौन-सी नदी बांग्लादेश में प्रवेश करने के बाद जमुना कहलाती है?",
+        "stem": "अफ़ग़ानिस्तान की कौन-सी नदी अंतर्देशीय झीलों और दलदल में समाप्त होती है और किसी समुद्र तक नहीं पहुँचती?",
         "options": [
-          "जमुना",
+          "हेलमंद",
+          "काबुल",
           "सिंधु",
-          "गंगा",
-          "काबुल नदी"
+          "झेलम"
         ],
-        "explanation": "ब्रह्मपुत्र बांग्लादेश में जमुना नाम से प्रवेश करती है और आगे गंगा नदी-तंत्र से मिलती है।"
+        "explanation": "यह ईरान-अफ़ग़ानिस्तान सीमा के सीस्तान बेसिन में समाप्त होती है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦਰਿਆ ਬੰਗਲਾਦੇਸ਼ ਵਿੱਚ ਦਾਖ਼ਲ ਹੋਣ ਮਗਰੋਂ ਜਮੁਨਾ ਕਹਾਉਂਦਾ ਹੈ?",
+        "stem": "ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ ਦਾ ਕਿਹੜਾ ਦਰਿਆ ਅੰਦਰੂਨੀ ਝੀਲਾਂ ਅਤੇ ਦਲਦਲ ਵਿੱਚ ਮੁੱਕ ਜਾਂਦਾ ਹੈ ਅਤੇ ਕਿਸੇ ਸਮੁੰਦਰ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚਦਾ?",
         "options": [
-          "ਜਮੁਨਾ",
+          "ਹੇਲਮੰਦ",
+          "ਕਾਬੁਲ",
           "ਸਿੰਧ",
-          "ਗੰਗਾ",
-          "ਕਾਬੁਲ ਦਰਿਆ"
+          "ਜਿਹਲਮ"
         ],
-        "explanation": "ਬ੍ਰਹਮਪੁੱਤਰ ਬੰਗਲਾਦੇਸ਼ ਵਿੱਚ ਜਮੁਨਾ ਨਾਮ ਨਾਲ ਦਾਖ਼ਲ ਹੁੰਦਾ ਹੈ ਅਤੇ ਅੱਗੇ ਗੰਗਾ ਦੇ ਦਰਿਆਈ ਤੰਤਰ ਨਾਲ ਮਿਲਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਈਰਾਨ-ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ ਸਰਹੱਦ ਦੇ ਸੀਸਤਾਨ ਬੇਸਿਨ ਵਿੱਚ ਮੁੱਕਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP023-Q010",
     "cpId": "WGE-001-CP023",
-    "objective": "bangladesh-bay-coast",
+    "objective": "second-largest-south-asia",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-023A"
@@ -393,41 +393,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which country has a southern coastline on the Bay of Bengal?",
+        "stem": "After India, which is the largest country of South Asia by area?",
         "options": [
-          "Nepal",
-          "Bhutan",
           "Afghanistan",
-          "Bangladesh"
+          "Nepal",
+          "Bangladesh",
+          "Pakistan"
         ],
-        "explanation": "Bangladesh borders the Bay of Bengal to the south; Nepal, Bhutan and Afghanistan are landlocked."
+        "explanation": "Afghanistan is a little smaller than Pakistan."
       },
       "hi": {
-        "stem": "किस देश का दक्षिणी तट बंगाल की खाड़ी से लगता है?",
+        "stem": "क्षेत्रफल में भारत के बाद दक्षिण एशिया का सबसे बड़ा देश कौन-सा है?",
         "options": [
-          "नेपाल",
-          "भूटान",
           "अफ़ग़ानिस्तान",
-          "बांग्लादेश"
+          "नेपाल",
+          "बांग्लादेश",
+          "पाकिस्तान"
         ],
-        "explanation": "बांग्लादेश के दक्षिण में बंगाल की खाड़ी है; नेपाल, भूटान और अफ़ग़ानिस्तान स्थलरुद्ध हैं।"
+        "explanation": "अफ़ग़ानिस्तान पाकिस्तान से थोड़ा छोटा है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਦੱਖਣੀ ਤਟ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਨਾਲ ਲੱਗਦਾ ਹੈ?",
+        "stem": "ਖੇਤਰਫਲ ਪੱਖੋਂ ਭਾਰਤ ਤੋਂ ਬਾਅਦ ਦੱਖਣੀ ਏਸ਼ੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
         "options": [
+          "ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ",
           "ਨੇਪਾਲ",
-          "ਭੂਟਾਨ",
-          "ਅਫ਼ਗਾਨਿਸਤਾਨ",
-          "ਬੰਗਲਾਦੇਸ਼"
+          "ਬੰਗਲਾਦੇਸ਼",
+          "ਪਾਕਿਸਤਾਨ"
         ],
-        "explanation": "ਬੰਗਲਾਦੇਸ਼ ਦੇ ਦੱਖਣ ਵੱਲ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਹੈ; ਨੇਪਾਲ, ਭੂਟਾਨ ਅਤੇ ਅਫ਼ਗਾਨਿਸਤਾਨ ਭੂ-ਬੱਧ ਹਨ।"
+        "explanation": "ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ ਪਾਕਿਸਤਾਨ ਨਾਲੋਂ ਥੋੜ੍ਹਾ ਛੋਟਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP023-Q011",
     "cpId": "WGE-001-CP023",
-    "objective": "nepal-kathmandu-himalaya",
+    "objective": "gwadar-port",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-023A",
@@ -436,34 +436,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which South Asian country contains the Kathmandu Valley and rises northward into the Himalaya?",
+        "stem": "The Gwadar Port, developed with Chinese help, is in which country?",
         "options": [
-          "SriLanka",
-          "Maldives",
-          "Nepal",
+          "Iran",
+          "Oman",
+          "Pakistan",
           "Bangladesh"
         ],
-        "explanation": "Nepal contains the Kathmandu Valley in its central hill region and extends northward into the high Himalaya. Its relief rises sharply from lowland plains to some of the world’s highest mountains."
+        "explanation": "It is in Balochistan, on the Arabian Sea."
       },
       "hi": {
-        "stem": "कौन-सा दक्षिण एशियाई देश काठमांडू घाटी को समेटे हुए है और उत्तर की ओर हिमालय तक ऊँचा होता जाता है?",
+        "stem": "चीन की सहायता से विकसित ग्वादर बंदरगाह किस देश में है?",
         "options": [
-          "श्रीलंका",
-          "मालदीव",
-          "नेपाल",
+          "ईरान",
+          "ओमान",
+          "पाकिस्तान",
           "बांग्लादेश"
         ],
-        "explanation": "नेपाल के मध्य पहाड़ी भाग में काठमांडू घाटी स्थित है और देश उत्तर की ओर ऊँचे हिमालय तक उठता है। इसकी स्थलाकृति निम्न मैदानों से बहुत ऊँचे पर्वतों तक तेजी से बदलती है।"
+        "explanation": "यह बलूचिस्तान में अरब सागर के तट पर है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦੱਖਣੀ ਏਸ਼ੀਆਈ ਦੇਸ਼ ਕਾਠਮੰਡੂ ਘਾਟੀ ਨੂੰ ਸਮੇਟਦਾ ਹੈ ਅਤੇ ਉੱਤਰ ਵੱਲ ਹਿਮਾਲਿਆ ਤੱਕ ਉੱਚਾ ਹੁੰਦਾ ਜਾਂਦਾ ਹੈ?",
+        "stem": "ਚੀਨ ਦੀ ਮਦਦ ਨਾਲ ਬਣੀ ਗਵਾਦਰ ਬੰਦਰਗਾਹ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਸ੍ਰੀਲੰਕਾ",
-          "ਮਾਲਦੀਵ",
-          "ਨੇਪਾਲ",
+          "ਈਰਾਨ",
+          "ਓਮਾਨ",
+          "ਪਾਕਿਸਤਾਨ",
           "ਬੰਗਲਾਦੇਸ਼"
         ],
-        "explanation": "ਨੇਪਾਲ ਦੇ ਮੱਧ ਪਹਾੜੀ ਹਿੱਸੇ ਵਿੱਚ ਕਾਠਮੰਡੂ ਘਾਟੀ ਸਥਿਤ ਹੈ ਅਤੇ ਦੇਸ਼ ਉੱਤਰ ਵੱਲ ਉੱਚੇ ਹਿਮਾਲਿਆ ਤੱਕ ਚੜ੍ਹਦਾ ਹੈ। ਇਸ ਦੀ ਭੂ-ਆਕ੍ਰਿਤੀ ਨੀਵੇਂ ਮੈਦਾਨਾਂ ਤੋਂ ਬਹੁਤ ਉੱਚੇ ਪਹਾੜਾਂ ਤੱਕ ਤੇਜ਼ੀ ਨਾਲ ਬਦਲਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਬਲੋਚਿਸਤਾਨ ਵਿੱਚ ਅਰਬ ਸਾਗਰ ਦੇ ਤੱਟ ਉੱਤੇ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -471,7 +471,7 @@
   {
     "id": "WGE-001-CP023-Q012",
     "cpId": "WGE-001-CP023",
-    "objective": "bhutan-eastern-himalaya",
+    "objective": "gross-national-happiness",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-023A",
@@ -480,34 +480,34 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which landlocked South Asian country has Thimphu as its capital and lies on the southern slopes of the eastern Himalaya?",
+        "stem": "Which country measures its progress by 'Gross National Happiness'?",
         "options": [
-          "Maldives",
+          "Nepal",
           "Bhutan",
-          "Bangladesh",
-          "SriLanka"
+          "Maldives",
+          "Sri Lanka"
         ],
-        "explanation": "Bhutan is a landlocked Himalayan country whose capital is Thimphu. Much of the country lies on the southern slopes of the eastern Himalaya, with elevation generally increasing northward."
+        "explanation": "The idea was given by its fourth king, Jigme Singye Wangchuck."
       },
       "hi": {
-        "stem": "कौन-सा स्थलरुद्ध दक्षिण एशियाई देश, जिसकी राजधानी थिम्फू है, पूर्वी हिमालय की दक्षिणी ढालों पर स्थित है?",
+        "stem": "कौन-सा देश अपनी प्रगति 'सकल राष्ट्रीय प्रसन्नता' से मापता है?",
         "options": [
-          "मालदीव",
+          "नेपाल",
           "भूटान",
-          "बांग्लादेश",
+          "मालदीव",
           "श्रीलंका"
         ],
-        "explanation": "भूटान एक स्थलरुद्ध हिमालयी देश है जिसकी राजधानी थिम्फू है। इसका बड़ा भाग पूर्वी हिमालय की दक्षिणी ढालों पर है और सामान्यतः उत्तर की ओर ऊँचाई बढ़ती है।"
+        "explanation": "यह विचार वहाँ के चौथे राजा जिग्मे सिंग्ये वांगचुक ने दिया था।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਭੂ-ਬੱਧ ਦੱਖਣੀ ਏਸ਼ੀਆਈ ਦੇਸ਼, ਜਿਸ ਦੀ ਰਾਜਧਾਨੀ ਥਿੰਫੂ ਹੈ, ਪੂਰਬੀ ਹਿਮਾਲਿਆ ਦੀਆਂ ਦੱਖਣੀ ਢਲਾਣਾਂ ਉੱਤੇ ਸਥਿਤ ਹੈ?",
+        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਆਪਣੀ ਤਰੱਕੀ 'ਕੁੱਲ ਕੌਮੀ ਖ਼ੁਸ਼ੀ' ਨਾਲ ਮਾਪਦਾ ਹੈ?",
         "options": [
-          "ਮਾਲਦੀਵ",
+          "ਨੇਪਾਲ",
           "ਭੂਟਾਨ",
-          "ਬੰਗਲਾਦੇਸ਼",
+          "ਮਾਲਦੀਵ",
           "ਸ੍ਰੀਲੰਕਾ"
         ],
-        "explanation": "ਭੂਟਾਨ ਇੱਕ ਭੂ-ਬੱਧ ਹਿਮਾਲਿਆਈ ਦੇਸ਼ ਹੈ ਜਿਸ ਦੀ ਰਾਜਧਾਨੀ ਥਿੰਫੂ ਹੈ। ਇਸ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਪੂਰਬੀ ਹਿਮਾਲਿਆ ਦੀਆਂ ਦੱਖਣੀ ਢਲਾਣਾਂ ਉੱਤੇ ਹੈ ਅਤੇ ਆਮ ਤੌਰ ਉੱਤੇ ਉੱਤਰ ਵੱਲ ਉਚਾਈ ਵਧਦੀ ਹੈ।"
+        "explanation": "ਇਹ ਵਿਚਾਰ ਉੱਥੋਂ ਦੇ ਚੌਥੇ ਰਾਜੇ ਜਿਗਮੇ ਸਿੰਗੇ ਵਾਂਗਚੁਕ ਨੇ ਦਿੱਤਾ ਸੀ।"
       }
     },
     "authoringReviewApproved": true
@@ -515,7 +515,7 @@
   {
     "id": "WGE-001-CP023-Q013",
     "cpId": "WGE-001-CP023",
-    "objective": "sri-lanka-island-country",
+    "objective": "pearl-indian-ocean",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-023A"
@@ -523,34 +523,34 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which South Asian island country lies in the Indian Ocean immediately south of the Bay of Bengal?",
+        "stem": "Which country is called the 'Pearl of the Indian Ocean'?",
         "options": [
-          "SriLanka",
-          "Maldives",
-          "Bangladesh",
-          "Myanmar"
+          "Sri Lanka",
+          "Japan",
+          "Cuba",
+          "Iceland"
         ],
-        "explanation": "Sri Lanka is a South Asian island country in the northern Indian Ocean. It lies just south of the Bay of Bengal and has a mountainous central interior surrounded by coastal lowlands."
+        "explanation": "It is also called the 'Teardrop of India' because of its shape."
       },
       "hi": {
-        "stem": "बंगाल की खाड़ी के ठीक दक्षिण में हिंद महासागर में कौन-सा दक्षिण एशियाई द्वीपीय देश स्थित है?",
+        "stem": "किस देश को 'हिंद महासागर का मोती' कहा जाता है?",
         "options": [
           "श्रीलंका",
-          "मालदीव",
-          "बांग्लादेश",
-          "म्यांमार"
+          "जापान",
+          "क्यूबा",
+          "आइसलैंड"
         ],
-        "explanation": "श्रीलंका उत्तरी हिंद महासागर में स्थित दक्षिण एशियाई द्वीपीय देश है। यह बंगाल की खाड़ी के दक्षिण में है और इसके मध्य भाग में ऊँची भूमि तथा चारों ओर तटीय निम्नभूमि है।"
+        "explanation": "आकार के कारण इसे 'भारत का आँसू' भी कहते हैं।"
       },
       "pa": {
-        "stem": "ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਦੇ ਠੀਕ ਦੱਖਣ ਵੱਲ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਕਿਹੜਾ ਦੱਖਣੀ ਏਸ਼ੀਆਈ ਟਾਪੂ-ਦੇਸ਼ ਸਥਿਤ ਹੈ?",
+        "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਨੂੰ 'ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਦਾ ਮੋਤੀ' ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
         "options": [
           "ਸ੍ਰੀਲੰਕਾ",
-          "ਮਾਲਦੀਵ",
-          "ਬੰਗਲਾਦੇਸ਼",
-          "ਮਿਆਂਮਾਰ"
+          "ਜਪਾਨ",
+          "ਕਿਊਬਾ",
+          "ਆਈਸਲੈਂਡ"
         ],
-        "explanation": "ਸ੍ਰੀਲੰਕਾ ਉੱਤਰੀ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਸਥਿਤ ਦੱਖਣੀ ਏਸ਼ੀਆਈ ਟਾਪੂ-ਦੇਸ਼ ਹੈ। ਇਹ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਦੇ ਦੱਖਣ ਵੱਲ ਹੈ ਅਤੇ ਇਸ ਦੇ ਮੱਧ ਵਿੱਚ ਉੱਚੀ ਧਰਤੀ ਤੇ ਆਲੇ-ਦੁਆਲੇ ਤਟਵਰਤੀ ਨੀਵੀਂ ਧਰਤੀ ਹੈ।"
+        "explanation": "ਸ਼ਕਲ ਕਾਰਨ ਇਸ ਨੂੰ 'ਭਾਰਤ ਦਾ ਹੰਝੂ' ਵੀ ਕਹਿੰਦੇ ਹਨ।"
       }
     },
     "authoringReviewApproved": true
@@ -558,42 +558,42 @@
   {
     "id": "WGE-001-CP023-Q014",
     "cpId": "WGE-001-CP023",
-    "objective": "maldives-coral-atolls",
+    "objective": "highest-peak-sri-lanka",
     "difficulty": "Medium",
     "sourceIds": [
-      "WGE-PHY-023A"
+      "MAPSOFWORLD-HIGHEST-POINTS"
     ],
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which South Asian country consists mainly of coral atolls spread across the Indian Ocean?",
+        "stem": "Which is the highest peak of Sri Lanka?",
         "options": [
-          "SriLanka",
-          "Seychelles",
-          "Comoros",
-          "Maldives"
+          "Adam's Peak",
+          "Anamudi",
+          "Tirich Mir",
+          "Pidurutalagala"
         ],
-        "explanation": "The Maldives is an archipelago made up of low coral islands grouped into atolls. Its islands extend in a north–south chain across the central northern Indian Ocean."
+        "explanation": "It is about 2,524 m high. Adam's Peak is more famous but lower."
       },
       "hi": {
-        "stem": "कौन-सा दक्षिण एशियाई देश हिंद महासागर में फैले मुख्यतः प्रवाल एटोलों से बना है?",
+        "stem": "श्रीलंका की सबसे ऊँची चोटी कौन-सी है?",
         "options": [
-          "श्रीलंका",
-          "सेशेल्स",
-          "कोमोरोस",
-          "मालदीव"
+          "एडम्स पीक",
+          "अनामुडी",
+          "तिरिच मीर",
+          "पिदुरुतलागला"
         ],
-        "explanation": "मालदीव निम्न प्रवाल द्वीपों का द्वीपसमूह है जो एटोलों में संगठित हैं। इसके द्वीप उत्तरी हिंद महासागर के मध्य भाग में उत्तर-दक्षिण दिशा में फैले हैं।"
+        "explanation": "यह लगभग 2,524 मीटर ऊँची है। एडम्स पीक अधिक प्रसिद्ध है, पर इससे कम ऊँची है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦੱਖਣੀ ਏਸ਼ੀਆਈ ਦੇਸ਼ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਫੈਲੇ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕੋਰਲ ਐਟੋਲਾਂ ਤੋਂ ਬਣਿਆ ਹੈ?",
+        "stem": "ਸ੍ਰੀਲੰਕਾ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਸ੍ਰੀਲੰਕਾ",
-          "ਸੇਸ਼ੇਲਸ",
-          "ਕੋਮੋਰੋਸ",
-          "ਮਾਲਦੀਵ"
+          "ਐਡਮਜ਼ ਪੀਕ",
+          "ਅਨਾਮੁਡੀ",
+          "ਤਿਰਿਚ ਮੀਰ",
+          "ਪਿਦੁਰੁਤਲਾਗਲਾ"
         ],
-        "explanation": "ਮਾਲਦੀਵ ਨੀਵੇਂ ਕੋਰਲ ਟਾਪੂਆਂ ਦਾ ਟਾਪੂ-ਸਮੂਹ ਹੈ ਜੋ ਐਟੋਲਾਂ ਵਿੱਚ ਗਠਿਤ ਹਨ। ਇਸ ਦੇ ਟਾਪੂ ਉੱਤਰੀ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਦੇ ਮੱਧ ਹਿੱਸੇ ਵਿੱਚ ਉੱਤਰ-ਦੱਖਣ ਲੜੀ ਵਜੋਂ ਫੈਲੇ ਹਨ।"
+        "explanation": "ਇਹ ਲਗਭਗ 2,524 ਮੀਟਰ ਉੱਚੀ ਹੈ। ਐਡਮਜ਼ ਪੀਕ ਵੱਧ ਮਸ਼ਹੂਰ ਹੈ, ਪਰ ਇਸ ਤੋਂ ਨੀਵੀਂ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -601,7 +601,7 @@
   {
     "id": "WGE-001-CP023-Q015",
     "cpId": "WGE-001-CP023",
-    "objective": "myanmar-bay-andaman",
+    "objective": "hambantota-port",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-023A"
@@ -609,34 +609,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which country occupies the western edge of mainland Southeast Asia and has coasts on the Bay of Bengal and the Andaman Sea?",
+        "stem": "Sri Lanka leased which port to a Chinese company for 99 years in 2017?",
         "options": [
-          "Maldives",
-          "SriLanka",
-          "Myanmar",
-          "Pakistan"
+          "Trincomalee",
+          "Galle",
+          "Hambantota",
+          "Colombo"
         ],
-        "explanation": "Myanmar forms the western side of mainland Southeast Asia. Its western and southern coasts face the Bay of Bengal and the Andaman Sea, while the Irrawaddy basin occupies much of its central lowland."
+        "explanation": "It lies on the southern coast, near the main shipping route of the Indian Ocean."
       },
       "hi": {
-        "stem": "कौन-सा देश मुख्यभूमि दक्षिण-पूर्व एशिया के पश्चिमी किनारे पर स्थित है और बंगाल की खाड़ी तथा अंडमान सागर दोनों पर तट रखता है?",
+        "stem": "श्रीलंका ने 2017 में कौन-सा बंदरगाह 99 वर्ष के पट्टे पर एक चीनी कंपनी को दिया?",
         "options": [
-          "मालदीव",
-          "श्रीलंका",
-          "म्यांमार",
-          "पाकिस्तान"
+          "त्रिंकोमाली",
+          "गॉल",
+          "हम्बनटोटा",
+          "कोलंबो"
         ],
-        "explanation": "म्यांमार मुख्यभूमि दक्षिण-पूर्व एशिया के पश्चिमी भाग में स्थित है। इसके पश्चिमी और दक्षिणी तट बंगाल की खाड़ी तथा अंडमान सागर की ओर हैं और इरावदी बेसिन इसके मध्य निम्नभाग का बड़ा हिस्सा घेरे हुए है।"
+        "explanation": "यह दक्षिणी तट पर हिंद महासागर के मुख्य जहाज़ मार्ग के पास है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਮੁੱਖਭੂਮੀ ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ ਦੇ ਪੱਛਮੀ ਕਿਨਾਰੇ ਉੱਤੇ ਸਥਿਤ ਹੈ ਅਤੇ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਤੇ ਅੰਡਮਾਨ ਸਾਗਰ ਦੋਵਾਂ ਉੱਤੇ ਤਟ ਰੱਖਦਾ ਹੈ?",
+        "stem": "ਸ੍ਰੀਲੰਕਾ ਨੇ 2017 ਵਿੱਚ ਕਿਹੜੀ ਬੰਦਰਗਾਹ 99 ਸਾਲ ਦੇ ਪਟੇ ਉੱਤੇ ਇੱਕ ਚੀਨੀ ਕੰਪਨੀ ਨੂੰ ਦਿੱਤੀ?",
         "options": [
-          "ਮਾਲਦੀਵ",
-          "ਸ੍ਰੀਲੰਕਾ",
-          "ਮਿਆਂਮਾਰ",
-          "ਪਾਕਿਸਤਾਨ"
+          "ਤ੍ਰਿੰਕੋਮਾਲੀ",
+          "ਗਾਲ",
+          "ਹੰਬਨਟੋਟਾ",
+          "ਕੋਲੰਬੋ"
         ],
-        "explanation": "ਮਿਆਂਮਾਰ ਮੁੱਖਭੂਮੀ ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ ਦੇ ਪੱਛਮੀ ਹਿੱਸੇ ਵਿੱਚ ਸਥਿਤ ਹੈ। ਇਸ ਦੇ ਪੱਛਮੀ ਅਤੇ ਦੱਖਣੀ ਤਟ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਅਤੇ ਅੰਡਮਾਨ ਸਾਗਰ ਵੱਲ ਹਨ ਅਤੇ ਇਰਾਵਦੀ ਬੇਸਿਨ ਇਸ ਦੇ ਮੱਧ ਨੀਵੇਂ ਹਿੱਸੇ ਦਾ ਵੱਡਾ ਭਾਗ ਘੇਰਦਾ ਹੈ।"
+        "explanation": "ਇਹ ਦੱਖਣੀ ਤੱਟ ਉੱਤੇ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਦੇ ਮੁੱਖ ਜਹਾਜ਼ੀ ਰਾਹ ਨੇੜੇ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -644,7 +644,7 @@
   {
     "id": "WGE-001-CP023-Q016",
     "cpId": "WGE-001-CP023",
-    "objective": "pakistan-arabian-coast",
+    "objective": "pakistan-coast",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-023A",
@@ -653,84 +653,83 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which country reaches the Arabian Sea south of the Indus Plain?",
+        "stem": "Pakistan has a coast on which sea?",
         "options": [
-          "Afghanistan",
-          "Pakistan",
-          "Nepal",
-          "Bhutan"
+          "Bay of Bengal",
+          "Arabian Sea",
+          "Andaman Sea",
+          "Caspian Sea"
         ],
-        "explanation": "Pakistan reaches the Arabian Sea in the south; its Indus plain lies inland to the north."
+        "explanation": "The Indus also falls into this sea near Karachi."
       },
       "hi": {
-        "stem": "सिंधु मैदान के दक्षिण में कौन-सा देश अरब सागर तक पहुँचता है?",
+        "stem": "पाकिस्तान का तट किस सागर पर है?",
         "options": [
-          "अफ़ग़ानिस्तान",
-          "पाकिस्तान",
-          "नेपाल",
-          "भूटान"
+          "बंगाल की खाड़ी",
+          "अरब सागर",
+          "अंडमान सागर",
+          "कैस्पियन सागर"
         ],
-        "explanation": "पाकिस्तान दक्षिण में अरब सागर तक पहुँचता है; सिंधु मैदान उत्तर में भीतर स्थित है।"
+        "explanation": "सिंधु नदी भी कराची के पास इसी सागर में गिरती है।"
       },
       "pa": {
-        "stem": "ਸਿੰਧ ਮੈਦਾਨ ਦੇ ਦੱਖਣ ਵੱਲ ਕਿਹੜਾ ਦੇਸ਼ ਅਰਬ ਸਾਗਰ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ?",
+        "stem": "ਪਾਕਿਸਤਾਨ ਦਾ ਤੱਟ ਕਿਹੜੇ ਸਾਗਰ ਉੱਤੇ ਹੈ?",
         "options": [
-          "ਅਫ਼ਗਾਨਿਸਤਾਨ",
-          "ਪਾਕਿਸਤਾਨ",
-          "ਨੇਪਾਲ",
-          "ਭੂਟਾਨ"
+          "ਬੰਗਾਲ ਦੀ ਖਾੜੀ",
+          "ਅਰਬ ਸਾਗਰ",
+          "ਅੰਡੇਮਾਨ ਸਾਗਰ",
+          "ਕੈਸਪੀਅਨ ਸਾਗਰ"
         ],
-        "explanation": "ਪਾਕਿਸਤਾਨ ਦੱਖਣ ਵਿੱਚ ਅਰਬ ਸਾਗਰ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ; ਸਿੰਧ ਮੈਦਾਨ ਉੱਤਰ ਵੱਲ ਅੰਦਰੂਨੀ ਹਿੱਸੇ ਵਿੱਚ ਹੈ।"
+        "explanation": "ਸਿੰਧ ਦਰਿਆ ਵੀ ਕਰਾਚੀ ਨੇੜੇ ਇਸੇ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP023-Q017",
     "cpId": "WGE-001-CP023",
-    "objective": "himalaya-nepal-china",
+    "objective": "highest-hindu-kush",
     "difficulty": "Hard",
     "sourceIds": [
-      "WGE-PHY-023A",
-      "WGE-PHY-023B"
+      "MAPSOFWORLD-HIGHEST-POINTS"
     ],
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which mountain range forms much of Nepal’s northern boundary with China?",
+        "stem": "Which is the highest peak of the Hindu Kush range?",
         "options": [
-          "Himalaya",
-          "HinduKush",
-          "Karakoram",
-          "Aravalli"
+          "Tirich Mir",
+          "Noshaq",
+          "Nanga Parbat",
+          "Annapurna"
         ],
-        "explanation": "The Himalaya runs along Nepal’s northern boundary with the Tibet Autonomous Region of China."
+        "explanation": "It is about 7,708 m high and lies in Pakistan. Noshaq is the highest peak of Afghanistan."
       },
       "hi": {
-        "stem": "कौन-सी पर्वत-श्रेणी नेपाल की चीन के साथ उत्तरी सीमा का बड़ा भाग बनाती है?",
+        "stem": "हिंदूकुश शृंखला की सबसे ऊँची चोटी कौन-सी है?",
         "options": [
-          "हिमालय",
-          "हिंदू कुश",
-          "काराकोरम",
-          "अरावली"
+          "तिरिच मीर",
+          "नोशाक",
+          "नंगा पर्वत",
+          "अन्नपूर्णा"
         ],
-        "explanation": "हिमालय नेपाल की उत्तरी सीमा के साथ चीन के तिब्बत स्वायत्त क्षेत्र तक फैला है।"
+        "explanation": "यह लगभग 7,708 मीटर ऊँची है और पाकिस्तान में है। नोशाक अफ़ग़ानिस्तान की सबसे ऊँची चोटी है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਪਹਾੜੀ ਲੜੀ ਨੇਪਾਲ ਦੀ ਚੀਨ ਨਾਲ ਉੱਤਰੀ ਸਰਹੱਦ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਬਣਾਉਂਦੀ ਹੈ?",
+        "stem": "ਹਿੰਦੂਕੁਸ਼ ਲੜੀ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਕਿਹੜੀ ਹੈ?",
         "options": [
-          "ਹਿਮਾਲਿਆ",
-          "ਹਿੰਦੂ ਕੁਸ਼",
-          "ਕਾਰਾਕੋਰਮ",
-          "ਅਰਾਵਲੀ"
+          "ਤਿਰਿਚ ਮੀਰ",
+          "ਨੋਸ਼ਾਕ",
+          "ਨੰਗਾ ਪਰਬਤ",
+          "ਅੰਨਪੂਰਨਾ"
         ],
-        "explanation": "ਹਿਮਾਲਿਆ ਨੇਪਾਲ ਦੀ ਉੱਤਰੀ ਸਰਹੱਦ ਨਾਲ ਚੀਨ ਦੇ ਤਿੱਬਤ ਖੁਦਮੁਖਤਿਆਰ ਖੇਤਰ ਤੱਕ ਫੈਲਿਆ ਹੈ।"
+        "explanation": "ਇਹ ਲਗਭਗ 7,708 ਮੀਟਰ ਉੱਚੀ ਹੈ ਅਤੇ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਹੈ। ਨੋਸ਼ਾਕ ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP023-Q018",
     "cpId": "WGE-001-CP023",
-    "objective": "hindu-kush-afghanistan",
+    "objective": "khyber-pass",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-023A",
@@ -739,41 +738,41 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which mountain system crosses central Afghanistan and extends toward Pakistan?",
+        "stem": "The Khyber Pass connects which two countries?",
         "options": [
-          "Himalaya",
-          "Karakoram",
-          "WesternGhats",
-          "HinduKush"
+          "India and China",
+          "Nepal and China",
+          "Iran and Iraq",
+          "Pakistan and Afghanistan"
         ],
-        "explanation": "The Hindu Kush is the major mountain system crossing central Afghanistan and extending toward Pakistan."
+        "explanation": "It lies on the old route between Peshawar and Kabul."
       },
       "hi": {
-        "stem": "कौन-सी पर्वत-प्रणाली मध्य अफ़ग़ानिस्तान से होकर पाकिस्तान की ओर फैली है?",
+        "stem": "ख़ैबर दर्रा किन दो देशों को जोड़ता है?",
         "options": [
-          "हिमालय",
-          "काराकोरम",
-          "पश्चिमी घाट",
-          "हिंदू कुश"
+          "भारत और चीन",
+          "नेपाल और चीन",
+          "ईरान और इराक",
+          "पाकिस्तान और अफ़ग़ानिस्तान"
         ],
-        "explanation": "हिंदू कुश अफ़ग़ानिस्तान के मध्य से होकर पाकिस्तान की ओर फैली प्रमुख पर्वत-प्रणाली है।"
+        "explanation": "यह पेशावर और काबुल के बीच पुराने मार्ग पर है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜੀ ਪਹਾੜੀ ਪ੍ਰਣਾਲੀ ਮੱਧ ਅਫ਼ਗਾਨਿਸਤਾਨ ਵਿੱਚੋਂ ਲੰਘ ਕੇ ਪਾਕਿਸਤਾਨ ਵੱਲ ਫੈਲਦੀ ਹੈ?",
+        "stem": "ਖ਼ੈਬਰ ਦੱਰਾ ਕਿਹੜੇ ਦੋ ਦੇਸ਼ਾਂ ਨੂੰ ਜੋੜਦਾ ਹੈ?",
         "options": [
-          "ਹਿਮਾਲਿਆ",
-          "ਕਾਰਾਕੋਰਮ",
-          "ਪੱਛਮੀ ਘਾਟ",
-          "ਹਿੰਦੂ ਕੁਸ਼"
+          "ਭਾਰਤ ਅਤੇ ਚੀਨ",
+          "ਨੇਪਾਲ ਅਤੇ ਚੀਨ",
+          "ਈਰਾਨ ਅਤੇ ਇਰਾਕ",
+          "ਪਾਕਿਸਤਾਨ ਅਤੇ ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ"
         ],
-        "explanation": "ਹਿੰਦੂ ਕੁਸ਼ ਅਫ਼ਗਾਨਿਸਤਾਨ ਦੇ ਮੱਧ ਵਿੱਚੋਂ ਲੰਘ ਕੇ ਪਾਕਿਸਤਾਨ ਵੱਲ ਫੈਲੀ ਮੁੱਖ ਪਹਾੜੀ ਲੜੀ ਹੈ।"
+        "explanation": "ਇਹ ਪਿਸ਼ਾਵਰ ਅਤੇ ਕਾਬੁਲ ਵਿਚਕਾਰ ਪੁਰਾਣੇ ਰਾਹ ਉੱਤੇ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP023-Q019",
     "cpId": "WGE-001-CP023",
-    "objective": "afghanistan-landlocked",
+    "objective": "not-landlocked-south-asia",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-023A"
@@ -781,41 +780,41 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which country is landlocked and lies west of Pakistan?",
+        "stem": "Which of these South Asian countries has a sea coast?",
         "options": [
-          "SriLanka",
-          "Maldives",
-          "Afghanistan",
-          "Bangladesh"
+          "Nepal",
+          "Bhutan",
+          "Bangladesh",
+          "Afghanistan"
         ],
-        "explanation": "Afghanistan has no coastline and borders Pakistan to its east and southeast."
+        "explanation": "The other three are landlocked. The coast of Bangladesh is on the Bay of Bengal."
       },
       "hi": {
-        "stem": "कौन-सा देश स्थलरुद्ध है और पाकिस्तान के पश्चिम में स्थित है?",
+        "stem": "दक्षिण एशिया के इन देशों में से किसका समुद्री तट है?",
         "options": [
-          "श्रीलंका",
-          "मालदीव",
-          "अफ़ग़ानिस्तान",
-          "बांग्लादेश"
+          "नेपाल",
+          "भूटान",
+          "बांग्लादेश",
+          "अफ़ग़ानिस्तान"
         ],
-        "explanation": "अफ़ग़ानिस्तान का समुद्री तट नहीं है और इसकी पूर्वी तथा दक्षिण-पूर्वी सीमा पाकिस्तान से लगती है।"
+        "explanation": "शेष तीनों स्थलरुद्ध हैं। बांग्लादेश का तट बंगाल की खाड़ी पर है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਭੂ-ਬੱਧ ਹੈ ਅਤੇ ਪਾਕਿਸਤਾਨ ਦੇ ਪੱਛਮ ਵੱਲ ਸਥਿਤ ਹੈ?",
+        "stem": "ਦੱਖਣੀ ਏਸ਼ੀਆ ਦੇ ਇਹਨਾਂ ਦੇਸ਼ਾਂ ਵਿੱਚੋਂ ਕਿਸ ਨੂੰ ਸਮੁੰਦਰੀ ਤੱਟ ਲੱਗਦਾ ਹੈ?",
         "options": [
-          "ਸ੍ਰੀਲੰਕਾ",
-          "ਮਾਲਦੀਵ",
-          "ਅਫ਼ਗਾਨਿਸਤਾਨ",
-          "ਬੰਗਲਾਦੇਸ਼"
+          "ਨੇਪਾਲ",
+          "ਭੂਟਾਨ",
+          "ਬੰਗਲਾਦੇਸ਼",
+          "ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ"
         ],
-        "explanation": "ਅਫ਼ਗਾਨਿਸਤਾਨ ਦਾ ਸਮੁੰਦਰੀ ਤਟ ਨਹੀਂ ਅਤੇ ਇਸਦੀ ਪੂਰਬੀ ਤੇ ਦੱਖਣ-ਪੂਰਬੀ ਸਰਹੱਦ ਪਾਕਿਸਤਾਨ ਨਾਲ ਲੱਗਦੀ ਹੈ।"
+        "explanation": "ਬਾਕੀ ਤਿੰਨੇ ਚਾਰੇ ਪਾਸਿਓਂ ਜ਼ਮੀਨ ਨਾਲ ਘਿਰੇ ਹਨ। ਬੰਗਲਾਦੇਸ਼ ਦਾ ਤੱਟ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਉੱਤੇ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP023-Q020",
     "cpId": "WGE-001-CP023",
-    "objective": "brahmaputra-tibet-name",
+    "objective": "south-asia-statements",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-023B"
@@ -823,41 +822,41 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which river rises on the Tibetan Plateau, where its upper course is called the Yarlung Tsangpo?",
+        "stem": "Consider the following statements:\nI. Nepal touches only two countries, India and China.\nII. Bangladesh touches only two countries, India and Myanmar.\nIII. Bhutan touches Bangladesh.\nHow many of the above statements are correct?",
         "options": [
-          "Jamuna",
-          "Brahmaputra",
-          "Indus",
-          "Ganges"
+          "Only one",
+          "Only two",
+          "All three",
+          "None"
         ],
-        "explanation": "The Brahmaputra begins as the Yarlung Tsangpo on the Tibetan Plateau before flowing east and then turning south."
+        "explanation": "Statement III is wrong. Bhutan touches only India and China."
       },
       "hi": {
-        "stem": "कौन-सी नदी तिब्बती पठार से निकलती है, जहाँ इसका ऊपरी भाग यारलुंग त्सांगपो कहलाता है?",
+        "stem": "निम्नलिखित कथनों पर विचार कीजिए:\nI. नेपाल की सीमा केवल दो देशों, भारत और चीन, से लगती है।\nII. बांग्लादेश की सीमा केवल दो देशों, भारत और म्यांमार, से लगती है।\nIII. भूटान की सीमा बांग्लादेश से लगती है।\nउपर्युक्त में से कितने कथन सही हैं?",
         "options": [
-          "जमुना",
-          "ब्रह्मपुत्र",
-          "सिंधु",
-          "गंगा"
+          "केवल एक",
+          "केवल दो",
+          "तीनों",
+          "कोई नहीं"
         ],
-        "explanation": "ब्रह्मपुत्र तिब्बती पठार पर यारलुंग त्सांगपो के रूप में निकलती है, फिर पूर्व और बाद में दक्षिण की ओर मुड़ती है।"
+        "explanation": "कथन III गलत है। भूटान की सीमा केवल भारत और चीन से लगती है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦਰਿਆ ਤਿੱਬਤੀ ਪਠਾਰ ਤੋਂ ਨਿਕਲਦਾ ਹੈ, ਜਿੱਥੇ ਇਸਦਾ ਉੱਪਰਲਾ ਰਸਤਾ ਯਾਰਲੁੰਗ ਸਾਂਗਪੋ ਕਹਾਉਂਦਾ ਹੈ?",
+        "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ’ਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਨੇਪਾਲ ਦੀ ਸਰਹੱਦ ਸਿਰਫ਼ ਦੋ ਦੇਸ਼ਾਂ, ਭਾਰਤ ਅਤੇ ਚੀਨ, ਨਾਲ ਲੱਗਦੀ ਹੈ।\nII. ਬੰਗਲਾਦੇਸ਼ ਦੀ ਸਰਹੱਦ ਸਿਰਫ਼ ਦੋ ਦੇਸ਼ਾਂ, ਭਾਰਤ ਅਤੇ ਮਿਆਂਮਾਰ, ਨਾਲ ਲੱਗਦੀ ਹੈ।\nIII. ਭੂਟਾਨ ਦੀ ਸਰਹੱਦ ਬੰਗਲਾਦੇਸ਼ ਨਾਲ ਲੱਗਦੀ ਹੈ।\nਉਪਰੋਕਤ ਵਿੱਚੋਂ ਕਿੰਨੇ ਕਥਨ ਸਹੀ ਹਨ?",
         "options": [
-          "ਜਮੁਨਾ",
-          "ਬ੍ਰਹਮਪੁੱਤਰ",
-          "ਸਿੰਧ",
-          "ਗੰਗਾ"
+          "ਸਿਰਫ਼ ਇੱਕ",
+          "ਸਿਰਫ਼ ਦੋ",
+          "ਤਿੰਨੇ",
+          "ਕੋਈ ਨਹੀਂ"
         ],
-        "explanation": "ਬ੍ਰਹਮਪੁੱਤਰ ਤਿੱਬਤੀ ਪਠਾਰ ਉੱਤੇ ਯਾਰਲੁੰਗ ਸਾਂਗਪੋ ਵਜੋਂ ਨਿਕਲਦਾ ਹੈ, ਫਿਰ ਪੂਰਬ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਦੱਖਣ ਵੱਲ ਮੁੜਦਾ ਹੈ।"
+        "explanation": "ਕਥਨ III ਗ਼ਲਤ ਹੈ। ਭੂਟਾਨ ਦੀ ਸਰਹੱਦ ਸਿਰਫ਼ ਭਾਰਤ ਅਤੇ ਚੀਨ ਨਾਲ ਲੱਗਦੀ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP023-Q021",
     "cpId": "WGE-001-CP023",
-    "objective": "ganges-brahmaputra-delta",
+    "objective": "coxs-bazar",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-023B"
@@ -865,41 +864,41 @@
     "correctIndex": 0,
     "locales": {
       "en": {
-        "stem": "Which river joins the Ganges river system in Bangladesh before reaching the Bay of Bengal?",
+        "stem": "Cox's Bazar, one of the longest natural sea beaches in the world, is in which country?",
         "options": [
-          "Brahmaputra",
-          "Indus",
-          "Kabul",
-          "Jamuna"
+          "Bangladesh",
+          "Maldives",
+          "Sri Lanka",
+          "Pakistan"
         ],
-        "explanation": "The Ganges and Brahmaputra systems combine in Bangladesh and form a vast delta at the Bay of Bengal."
+        "explanation": "The beach is about 120 km long."
       },
       "hi": {
-        "stem": "कौन-सी नदी बंगाल की खाड़ी तक पहुँचने से पहले बांग्लादेश में गंगा नदी-तंत्र से मिलती है?",
+        "stem": "विश्व के सबसे लंबे प्राकृतिक समुद्र तटों में से एक, कॉक्स बाज़ार, किस देश में है?",
         "options": [
-          "ब्रह्मपुत्र",
-          "सिंधु",
-          "काबुल",
-          "जमुना"
+          "बांग्लादेश",
+          "मालदीव",
+          "श्रीलंका",
+          "पाकिस्तान"
         ],
-        "explanation": "गंगा और ब्रह्मपुत्र नदी-तंत्र बांग्लादेश में मिलकर बंगाल की खाड़ी पर विशाल डेल्टा बनाते हैं।"
+        "explanation": "यह समुद्र तट लगभग 120 कि.मी. लंबा है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦਰਿਆ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਤੱਕ ਪਹੁੰਚਣ ਤੋਂ ਪਹਿਲਾਂ ਬੰਗਲਾਦੇਸ਼ ਵਿੱਚ ਗੰਗਾ ਦਰਿਆਈ ਤੰਤਰ ਨਾਲ ਮਿਲਦਾ ਹੈ?",
+        "stem": "ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਲੰਮੇ ਕੁਦਰਤੀ ਸਮੁੰਦਰੀ ਕੰਢਿਆਂ ਵਿੱਚੋਂ ਇੱਕ, ਕੌਕਸ ਬਾਜ਼ਾਰ, ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
         "options": [
-          "ਬ੍ਰਹਮਪੁੱਤਰ",
-          "ਸਿੰਧ",
-          "ਕਾਬੁਲ",
-          "ਜਮੁਨਾ"
+          "ਬੰਗਲਾਦੇਸ਼",
+          "ਮਾਲਦੀਵ",
+          "ਸ੍ਰੀਲੰਕਾ",
+          "ਪਾਕਿਸਤਾਨ"
         ],
-        "explanation": "ਗੰਗਾ ਅਤੇ ਬ੍ਰਹਮਪੁੱਤਰ ਦਰਿਆਈ ਤੰਤਰ ਬੰਗਲਾਦੇਸ਼ ਵਿੱਚ ਮਿਲ ਕੇ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਕੋਲ ਵਿਸ਼ਾਲ ਡੈਲਟਾ ਬਣਾਉਂਦੇ ਹਨ।"
+        "explanation": "ਇਹ ਕੰਢਾ ਲਗਭਗ 120 ਕਿ.ਮੀ. ਲੰਮਾ ਹੈ।"
       }
     }
   },
   {
     "id": "WGE-001-CP023-Q022",
     "cpId": "WGE-001-CP023",
-    "objective": "china-nepal-north",
+    "objective": "nepal-north-neighbour",
     "difficulty": "Easy",
     "sourceIds": [
       "WGE-PHY-023A"
@@ -907,34 +906,34 @@
     "correctIndex": 3,
     "locales": {
       "en": {
-        "stem": "Which country lies north of Nepal across the Himalaya?",
+        "stem": "Which country lies to the north of Nepal?",
         "options": [
-          "Pakistan",
+          "Bhutan",
           "Bangladesh",
-          "Myanmar",
+          "Pakistan",
           "China"
         ],
-        "explanation": "China lies directly north of Nepal across the Himalayan mountain belt. Nepal’s northern frontier meets the Tibet Autonomous Region of China along high Himalayan terrain."
+        "explanation": "India lies to its south, east and west."
       },
       "hi": {
-        "stem": "कौन-सा देश हिमालय के पार नेपाल के उत्तर में स्थित है?",
+        "stem": "नेपाल के उत्तर में कौन-सा देश है?",
         "options": [
-          "पाकिस्तान",
+          "भूटान",
           "बांग्लादेश",
-          "म्यांमार",
+          "पाकिस्तान",
           "चीन"
         ],
-        "explanation": "चीन नेपाल के सीधे उत्तर में हिमालयी पर्वत पट्टी के पार स्थित है। नेपाल की उत्तरी सीमा ऊँचे हिमालयी भूभाग में चीन के तिब्बत स्वायत्त क्षेत्र से मिलती है।"
+        "explanation": "इसके दक्षिण, पूर्व और पश्चिम में भारत है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਹਿਮਾਲਿਆ ਦੇ ਪਾਰ ਨੇਪਾਲ ਦੇ ਉੱਤਰ ਵੱਲ ਸਥਿਤ ਹੈ?",
+        "stem": "ਨੇਪਾਲ ਦੇ ਉੱਤਰ ਵੱਲ ਕਿਹੜਾ ਦੇਸ਼ ਹੈ?",
         "options": [
-          "ਪਾਕਿਸਤਾਨ",
+          "ਭੂਟਾਨ",
           "ਬੰਗਲਾਦੇਸ਼",
-          "ਮਿਆਂਮਾਰ",
+          "ਪਾਕਿਸਤਾਨ",
           "ਚੀਨ"
         ],
-        "explanation": "ਚੀਨ ਨੇਪਾਲ ਦੇ ਸਿੱਧੇ ਉੱਤਰ ਵੱਲ ਹਿਮਾਲਿਆਈ ਪਹਾੜੀ ਪੱਟੀ ਦੇ ਪਾਰ ਸਥਿਤ ਹੈ। ਨੇਪਾਲ ਦੀ ਉੱਤਰੀ ਸਰਹੱਦ ਉੱਚੇ ਹਿਮਾਲਿਆਈ ਭੂ-ਭਾਗ ਵਿੱਚ ਚੀਨ ਦੇ ਤਿਬਤ ਸਵਾਇਤ ਖੇਤਰ ਨਾਲ ਮਿਲਦੀ ਹੈ।"
+        "explanation": "ਇਸ ਦੇ ਦੱਖਣ, ਪੂਰਬ ਅਤੇ ਪੱਛਮ ਵੱਲ ਭਾਰਤ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -942,7 +941,7 @@
   {
     "id": "WGE-001-CP023-Q023",
     "cpId": "WGE-001-CP023",
-    "objective": "myanmar-regional-gateway",
+    "objective": "chattogram-river",
     "difficulty": "Medium",
     "sourceIds": [
       "WGE-PHY-023A"
@@ -950,34 +949,34 @@
     "correctIndex": 2,
     "locales": {
       "en": {
-        "stem": "Which country lies between Bangladesh and Thailand and forms the western gateway to mainland Southeast Asia?",
+        "stem": "Chattogram (Chittagong), the main seaport of Bangladesh, stands on which river?",
         "options": [
-          "Afghanistan",
-          "Maldives",
-          "Myanmar",
-          "Nepal"
+          "Padma",
+          "Mahaweli",
+          "Karnaphuli",
+          "Kabul"
         ],
-        "explanation": "Myanmar lies between Bangladesh to the west and Thailand to the east. Its position places it at the western edge of mainland Southeast Asia and links the Bay of Bengal region with the interior of Southeast Asia."
+        "explanation": "The Kaptai Dam is also built on this river."
       },
       "hi": {
-        "stem": "कौन-सा देश बांग्लादेश और थाईलैंड के बीच स्थित है और मुख्यभूमि दक्षिण-पूर्व एशिया का पश्चिमी प्रवेश क्षेत्र बनाता है?",
+        "stem": "बांग्लादेश का मुख्य समुद्री बंदरगाह चट्टोग्राम (चटगाँव) किस नदी पर है?",
         "options": [
-          "अफ़ग़ानिस्तान",
-          "मालदीव",
-          "म्यांमार",
-          "नेपाल"
+          "पद्मा",
+          "महावेली",
+          "कर्णफुली",
+          "काबुल"
         ],
-        "explanation": "म्यांमार पश्चिम में बांग्लादेश और पूर्व में थाईलैंड के बीच स्थित है। इसकी स्थिति इसे मुख्यभूमि दक्षिण-पूर्व एशिया के पश्चिमी किनारे पर रखती है और बंगाल की खाड़ी क्षेत्र को दक्षिण-पूर्व एशिया के आंतरिक भाग से जोड़ती है।"
+        "explanation": "काप्ताई बाँध भी इसी नदी पर बना है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਬੰਗਲਾਦੇਸ਼ ਅਤੇ ਥਾਈਲੈਂਡ ਵਿਚਕਾਰ ਸਥਿਤ ਹੈ ਅਤੇ ਮੁੱਖਭੂਮੀ ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ ਦਾ ਪੱਛਮੀ ਦਰਵਾਜ਼ਾ ਬਣਦਾ ਹੈ?",
+        "stem": "ਬੰਗਲਾਦੇਸ਼ ਦੀ ਮੁੱਖ ਸਮੁੰਦਰੀ ਬੰਦਰਗਾਹ ਚਟੋਗਰਾਮ (ਚਿਟਾਗਾਂਗ) ਕਿਹੜੇ ਦਰਿਆ ਉੱਤੇ ਹੈ?",
         "options": [
-          "ਅਫ਼ਗਾਨਿਸਤਾਨ",
-          "ਮਾਲਦੀਵ",
-          "ਮਿਆਂਮਾਰ",
-          "ਨੇਪਾਲ"
+          "ਪਦਮਾ",
+          "ਮਹਾਵੇਲੀ",
+          "ਕਰਨਾਫੁਲੀ",
+          "ਕਾਬੁਲ"
         ],
-        "explanation": "ਮਿਆਂਮਾਰ ਪੱਛਮ ਵੱਲ ਬੰਗਲਾਦੇਸ਼ ਅਤੇ ਪੂਰਬ ਵੱਲ ਥਾਈਲੈਂਡ ਵਿਚਕਾਰ ਸਥਿਤ ਹੈ। ਇਸ ਦੀ ਸਥਿਤੀ ਇਸ ਨੂੰ ਮੁੱਖਭੂਮੀ ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ ਦੇ ਪੱਛਮੀ ਕਿਨਾਰੇ ਉੱਤੇ ਰੱਖਦੀ ਹੈ ਅਤੇ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਖੇਤਰ ਨੂੰ ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ ਦੇ ਅੰਦਰੂਨੀ ਹਿੱਸੇ ਨਾਲ ਜੋੜਦੀ ਹੈ।"
+        "explanation": "ਕਪਤਾਈ ਡੈਮ ਵੀ ਇਸੇ ਦਰਿਆ ਉੱਤੇ ਬਣਿਆ ਹੈ।"
       }
     },
     "authoringReviewApproved": true
@@ -985,7 +984,7 @@
   {
     "id": "WGE-001-CP023-Q024",
     "cpId": "WGE-001-CP023",
-    "objective": "bangladesh-delta-setting",
+    "objective": "maldives-sea-level-reason",
     "difficulty": "Hard",
     "sourceIds": [
       "WGE-PHY-023A",
@@ -994,34 +993,34 @@
     "correctIndex": 1,
     "locales": {
       "en": {
-        "stem": "Which country occupies the lower Ganges–Brahmaputra delta at the head of the Bay of Bengal?",
+        "stem": "Assertion (A): A rise in sea level is a serious threat to the Maldives.\nReason (R): Most of the land of the Maldives is less than 2 m above sea level.",
         "options": [
-          "Afghanistan",
-          "Bangladesh",
-          "Nepal",
-          "Bhutan"
+          "Both A and R are true, but R does not explain A",
+          "Both A and R are true, and R explains A",
+          "A is true, but R is false",
+          "A is false, but R is true"
         ],
-        "explanation": "Much of Bangladesh lies on the low-lying delta formed by the Ganges, Brahmaputra and Meghna river systems."
+        "explanation": "The country is made of low coral islands."
       },
       "hi": {
-        "stem": "कौन-सा देश बंगाल की खाड़ी के शीर्ष पर निचले गंगा–ब्रह्मपुत्र डेल्टा में स्थित है?",
+        "stem": "अभिकथन (A): समुद्र तल का बढ़ना मालदीव के लिए गंभीर खतरा है।\nकारण (R): मालदीव की अधिकांश भूमि समुद्र तल से 2 मीटर से भी कम ऊँची है।",
         "options": [
-          "अफ़ग़ानिस्तान",
-          "बांग्लादेश",
-          "नेपाल",
-          "भूटान"
+          "A और R दोनों सही हैं, पर R, A की व्याख्या नहीं करता",
+          "A और R दोनों सही हैं और R, A की व्याख्या करता है",
+          "A सही है, पर R ग़लत है",
+          "A ग़लत है, पर R सही है"
         ],
-        "explanation": "बांग्लादेश का बड़ा भाग गंगा, ब्रह्मपुत्र और मेघना नदी-तंत्रों से बने निचले डेल्टा पर है।"
+        "explanation": "यह देश कम ऊँचे प्रवाल द्वीपों से बना है।"
       },
       "pa": {
-        "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਦੇ ਸਿਰੇ ਉੱਤੇ ਹੇਠਲੇ ਗੰਗਾ–ਬ੍ਰਹਮਪੁੱਤਰ ਡੈਲਟਾ ਵਿੱਚ ਸਥਿਤ ਹੈ?",
+        "stem": "ਕਥਨ (A): ਸਮੁੰਦਰ ਦਾ ਪੱਧਰ ਵਧਣਾ ਮਾਲਦੀਵ ਲਈ ਗੰਭੀਰ ਖ਼ਤਰਾ ਹੈ।\nਕਾਰਨ (R): ਮਾਲਦੀਵ ਦੀ ਬਹੁਤੀ ਜ਼ਮੀਨ ਸਮੁੰਦਰ ਤਲ ਤੋਂ 2 ਮੀਟਰ ਤੋਂ ਵੀ ਘੱਟ ਉੱਚੀ ਹੈ।",
         "options": [
-          "ਅਫ਼ਗਾਨਿਸਤਾਨ",
-          "ਬੰਗਲਾਦੇਸ਼",
-          "ਨੇਪਾਲ",
-          "ਭੂਟਾਨ"
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+          "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+          "A ਸਹੀ ਹੈ, ਪਰ R ਗ਼ਲਤ ਹੈ",
+          "A ਗ਼ਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
         ],
-        "explanation": "ਬੰਗਲਾਦੇਸ਼ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਗੰਗਾ, ਬ੍ਰਹਮਪੁੱਤਰ ਅਤੇ ਮੇਘਨਾ ਦਰਿਆਈ ਤੰਤਰਾਂ ਨਾਲ ਬਣੇ ਨੀਵੇਂ ਡੈਲਟੇ ਉੱਤੇ ਹੈ।"
+        "explanation": "ਇਹ ਦੇਸ਼ ਮੂੰਗੇ ਦੇ ਨੀਵੇਂ ਟਾਪੂਆਂ ਤੋਂ ਬਣਿਆ ਹੈ।"
       }
     }
   }

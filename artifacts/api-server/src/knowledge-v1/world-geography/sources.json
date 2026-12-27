@@ -1276,5 +1276,41 @@
     "kind": "educational-reference",
     "consultedOn": "2026-12-27",
     "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "WORLDATLAS-LARGEST-ISLANDS",
+    "title": "WorldAtlas: Largest and Highest Islands of the World",
+    "url": "https://www.worldatlas.com/geography/largest-and-highest-islands-of-the-world.html",
+    "section": "The 10 largest islands",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "MAPSOFWORLD-HIGHEST-POINTS",
+    "title": "Maps of World: Countries by highest points",
+    "url": "https://www.mapsofworld.com/thematic-maps/countries-by-highest-points.html",
+    "section": "Highest peak of each country",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "THESTAR-NUSANTARA-2026",
+    "title": "The Star: Indonesia’s Nusantara capital project faces fresh doubts (27 November 2026)",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/27/indonesias-nusantara-capital-project-faces-fresh-doubts",
+    "section": "Jakarta remains the capital",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "ARCHDAILY-MOVING-CAPITALS",
+    "title": "ArchDaily: Moving Capitals Across Global Contexts",
+    "url": "https://www.archdaily.com/1038561/moving-capitals-across-global-contexts-from-strategic-planning-to-environmental-necessity",
+    "section": "Equatorial Guinea, January 2026",
+    "kind": "educational-reference",
+    "consultedOn": "2026-12-27",
+    "retrievalStatus": "search-excerpt"
   }
 ]

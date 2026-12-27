@@ -9634,5 +9634,5754 @@
     "explanation": "ਬਾਕੀ ਤਿੰਨੇ ਠੰਢੀਆਂ ਧਾਰਾਵਾਂ ਹਨ।"
    }
   }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-AUSTRALIA-CANBERRA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Australia?",
+    "options": [
+     "Sydney",
+     "Melbourne",
+     "Canberra",
+     "Perth"
+    ],
+    "explanation": "Sydney is the largest city, but it is not the capital."
+   },
+   "hi": {
+    "stem": "ऑस्ट्रेलिया की राजधानी क्या है?",
+    "options": [
+     "सिडनी",
+     "मेलबर्न",
+     "कैनबरा",
+     "पर्थ"
+    ],
+    "explanation": "सिडनी सबसे बड़ा शहर है, पर राजधानी नहीं।"
+   },
+   "pa": {
+    "stem": "ਆਸਟਰੇਲੀਆ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਸਿਡਨੀ",
+     "ਮੈਲਬੌਰਨ",
+     "ਕੈਨਬਰਾ",
+     "ਪਰਥ"
+    ],
+    "explanation": "ਸਿਡਨੀ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਹੈ, ਪਰ ਰਾਜਧਾਨੀ ਨਹੀਂ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-AUSTRALIA-CANBERRA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Oslo is the capital of which country?",
+    "options": [
+     "Norway",
+     "Denmark",
+     "Iceland",
+     "Sweden"
+    ],
+    "explanation": "The Nobel Peace Prize is given in this city."
+   },
+   "hi": {
+    "stem": "ओस्लो किस देश की राजधानी है?",
+    "options": [
+     "नॉर्वे",
+     "डेनमार्क",
+     "आइसलैंड",
+     "स्वीडन"
+    ],
+    "explanation": "नोबेल शांति पुरस्कार इसी शहर में दिया जाता है।"
+   },
+   "pa": {
+    "stem": "ਓਸਲੋ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਨਾਰਵੇ",
+     "ਡੈਨਮਾਰਕ",
+     "ਆਈਸਲੈਂਡ",
+     "ਸਵੀਡਨ"
+    ],
+    "explanation": "ਨੋਬਲ ਸ਼ਾਂਤੀ ਪੁਰਸਕਾਰ ਇਸੇ ਸ਼ਹਿਰ ਵਿੱਚ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-AUSTRALIA-CANBERRA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Cuba\nB. Argentina\nC. France\nD. Saudi Arabia\n1. Buenos Aires\n2. Havana\n3. Riyadh\n4. Paris",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "Cuba — Havana; Argentina — Buenos Aires; France — Paris; Saudi Arabia — Riyadh."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. क्यूबा\nB. अर्जेंटीना\nC. फ्रांस\nD. सऊदी अरब\n1. ब्यूनस आयर्स\n2. हवाना\n3. रियाद\n4. पेरिस",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "क्यूबा — हवाना; अर्जेंटीना — ब्यूनस आयर्स; फ्रांस — पेरिस; सऊदी अरब — रियाद।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕਿਊਬਾ\nB. ਅਰਜਨਟੀਨਾ\nC. ਫ਼ਰਾਂਸ\nD. ਸਾਊਦੀ ਅਰਬ\n1. ਬਿਊਨਸ ਆਇਰਸ\n2. ਹਵਾਨਾ\n3. ਰਿਆਧ\n4. ਪੈਰਿਸ",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-4, D-1"
+    ],
+    "explanation": "ਕਿਊਬਾ — ਹਵਾਨਾ; ਅਰਜਨਟੀਨਾ — ਬਿਊਨਸ ਆਇਰਸ; ਫ਼ਰਾਂਸ — ਪੈਰਿਸ; ਸਾਊਦੀ ਅਰਬ — ਰਿਆਧ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-KAZAKHSTAN-ASTANA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Kazakhstan?",
+    "options": [
+     "Almaty",
+     "Tashkent",
+     "Astana",
+     "Bishkek"
+    ],
+    "explanation": "It was called Nur-Sultan from 2019 to 2022."
+   },
+   "hi": {
+    "stem": "कज़ाख़स्तान की राजधानी क्या है?",
+    "options": [
+     "अल्माटी",
+     "ताशकंद",
+     "अस्ताना",
+     "बिश्केक"
+    ],
+    "explanation": "2019 से 2022 तक इसका नाम नूर-सुल्तान था।"
+   },
+   "pa": {
+    "stem": "ਕਜ਼ਾਖ਼ਸਤਾਨ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਅਲਮਾਟੀ",
+     "ਤਾਸ਼ਕੰਦ",
+     "ਅਸਤਾਨਾ",
+     "ਬਿਸ਼ਕੇਕ"
+    ],
+    "explanation": "2019 ਤੋਂ 2022 ਤੱਕ ਇਸ ਦਾ ਨਾਂ ਨੂਰ-ਸੁਲਤਾਨ ਸੀ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-KAZAKHSTAN-ASTANA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Helsinki is the capital of which country?",
+    "options": [
+     "Sweden",
+     "Iceland",
+     "Finland",
+     "Denmark"
+    ],
+    "explanation": "It lies on the Gulf of Finland."
+   },
+   "hi": {
+    "stem": "हेलसिंकी किस देश की राजधानी है?",
+    "options": [
+     "स्वीडन",
+     "आइसलैंड",
+     "फ़िनलैंड",
+     "डेनमार्क"
+    ],
+    "explanation": "यह फ़िनलैंड की खाड़ी पर है।"
+   },
+   "pa": {
+    "stem": "ਹੇਲਸਿੰਕੀ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਸਵੀਡਨ",
+     "ਆਈਸਲੈਂਡ",
+     "ਫਿਨਲੈਂਡ",
+     "ਡੈਨਮਾਰਕ"
+    ],
+    "explanation": "ਇਹ ਫਿਨਲੈਂਡ ਦੀ ਖਾੜੀ ਉੱਤੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-KAZAKHSTAN-ASTANA": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Country and capital)",
+    "options": [
+     "Belgium — Budapest",
+     "Greece — Athens",
+     "United Kingdom — Brussels",
+     "Austria — Helsinki"
+    ],
+    "explanation": "The correct pairs are: Greece — Athens; Belgium — Brussels; United Kingdom — London; Austria — Vienna."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (देश और राजधानी)",
+    "options": [
+     "बेल्जियम — बुडापेस्ट",
+     "यूनान — एथेंस",
+     "यूनाइटेड किंगडम — ब्रुसेल्स",
+     "ऑस्ट्रिया — हेलसिंकी"
+    ],
+    "explanation": "सही युग्म: यूनान — एथेंस; बेल्जियम — ब्रुसेल्स; यूनाइटेड किंगडम — लंदन; ऑस्ट्रिया — वियना।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੇਸ਼ ਅਤੇ ਰਾਜਧਾਨੀ)",
+    "options": [
+     "ਬੈਲਜੀਅਮ — ਬੁਡਾਪੈਸਟ",
+     "ਯੂਨਾਨ — ਏਥਨਜ਼",
+     "ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ — ਬ੍ਰਸੇਲਜ਼",
+     "ਆਸਟਰੀਆ — ਹੇਲਸਿੰਕੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਯੂਨਾਨ — ਏਥਨਜ਼; ਬੈਲਜੀਅਮ — ਬ੍ਰਸੇਲਜ਼; ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ — ਲੰਡਨ; ਆਸਟਰੀਆ — ਵੀਆਨਾ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-TANZANIA-DODOMA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Tanzania?",
+    "options": [
+     "Dar es Salaam",
+     "Arusha",
+     "Dodoma",
+     "Mombasa"
+    ],
+    "explanation": "Dar es Salaam is the largest city and the former capital."
+   },
+   "hi": {
+    "stem": "तंज़ानिया की राजधानी क्या है?",
+    "options": [
+     "दार-एस-सलाम",
+     "अरुशा",
+     "डोडोमा",
+     "मोम्बासा"
+    ],
+    "explanation": "दार-एस-सलाम सबसे बड़ा शहर और पूर्व राजधानी है।"
+   },
+   "pa": {
+    "stem": "ਤਨਜ਼ਾਨੀਆ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਦਾਰ-ਏਸ-ਸਲਾਮ",
+     "ਅਰੁਸ਼ਾ",
+     "ਡੋਡੋਮਾ",
+     "ਮੋਮਬਾਸਾ"
+    ],
+    "explanation": "ਦਾਰ-ਏਸ-ਸਲਾਮ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਅਤੇ ਪੁਰਾਣੀ ਰਾਜਧਾਨੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-TANZANIA-DODOMA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Copenhagen is the capital of which country?",
+    "options": [
+     "Denmark",
+     "Sweden",
+     "Iceland",
+     "Belgium"
+    ],
+    "explanation": "A bridge and tunnel join it to Malmö in Sweden."
+   },
+   "hi": {
+    "stem": "कोपेनहेगन किस देश की राजधानी है?",
+    "options": [
+     "डेनमार्क",
+     "स्वीडन",
+     "आइसलैंड",
+     "बेल्जियम"
+    ],
+    "explanation": "एक पुल और सुरंग इसे स्वीडन के माल्मो से जोड़ते हैं।"
+   },
+   "pa": {
+    "stem": "ਕੋਪਨਹੇਗਨ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਡੈਨਮਾਰਕ",
+     "ਸਵੀਡਨ",
+     "ਆਈਸਲੈਂਡ",
+     "ਬੈਲਜੀਅਮ"
+    ],
+    "explanation": "ਇੱਕ ਪੁਲ ਅਤੇ ਸੁਰੰਗ ਇਸ ਨੂੰ ਸਵੀਡਨ ਦੇ ਮਾਲਮੋ ਨਾਲ ਜੋੜਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-TANZANIA-DODOMA": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Germany\nB. Thailand\nC. South Korea\nD. Japan\n1. Won\n2. Yen\n3. Baht\n4. Euro",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-3, C-1, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "Germany — Euro; Thailand — Baht; South Korea — Won; Japan — Yen."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. जर्मनी\nB. थाईलैंड\nC. दक्षिण कोरिया\nD. जापान\n1. वॉन\n2. येन\n3. बात\n4. यूरो",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-3, C-1, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "जर्मनी — यूरो; थाईलैंड — बात; दक्षिण कोरिया — वॉन; जापान — येन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਜਰਮਨੀ\nB. ਥਾਈਲੈਂਡ\nC. ਦੱਖਣੀ ਕੋਰੀਆ\nD. ਜਪਾਨ\n1. ਵੌਨ\n2. ਯੇਨ\n3. ਬਾਹਤ\n4. ਯੂਰੋ",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-3, C-1, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-3, D-4"
+    ],
+    "explanation": "ਜਰਮਨੀ — ਯੂਰੋ; ਥਾਈਲੈਂਡ — ਬਾਹਤ; ਦੱਖਣੀ ਕੋਰੀਆ — ਵੌਨ; ਜਪਾਨ — ਯੇਨ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-MYANMAR-NAYPYIDAW": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Malaysia?",
+    "options": [
+     "Penang",
+     "Kuala Lumpur",
+     "Malacca",
+     "Johor Bahru"
+    ],
+    "explanation": "Most government offices are in the nearby city of Putrajaya."
+   },
+   "hi": {
+    "stem": "मलेशिया की राजधानी क्या है?",
+    "options": [
+     "पेनांग",
+     "कुआलालंपुर",
+     "मलक्का",
+     "जोहोर बाहरू"
+    ],
+    "explanation": "अधिकांश सरकारी कार्यालय पास के पुत्रजया शहर में हैं।"
+   },
+   "pa": {
+    "stem": "ਮਲੇਸ਼ੀਆ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਪੇਨਾਂਗ",
+     "ਕੁਆਲਾਲੰਪੁਰ",
+     "ਮਲੱਕਾ",
+     "ਜੋਹੋਰ ਬਾਹਰੂ"
+    ],
+    "explanation": "ਬਹੁਤੇ ਸਰਕਾਰੀ ਦਫ਼ਤਰ ਨੇੜਲੇ ਪੁੱਤਰਜਾਇਆ ਸ਼ਹਿਰ ਵਿੱਚ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-MYANMAR-NAYPYIDAW": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Stockholm is the capital of which country?",
+    "options": [
+     "Finland",
+     "Norway",
+     "Sweden",
+     "Georgia"
+    ],
+    "explanation": "The city is built on 14 islands."
+   },
+   "hi": {
+    "stem": "स्टॉकहोम किस देश की राजधानी है?",
+    "options": [
+     "फ़िनलैंड",
+     "नॉर्वे",
+     "स्वीडन",
+     "जॉर्जिया"
+    ],
+    "explanation": "यह शहर 14 द्वीपों पर बसा है।"
+   },
+   "pa": {
+    "stem": "ਸਟਾਕਹੋਮ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਫਿਨਲੈਂਡ",
+     "ਨਾਰਵੇ",
+     "ਸਵੀਡਨ",
+     "ਜਾਰਜੀਆ"
+    ],
+    "explanation": "ਇਹ ਸ਼ਹਿਰ 14 ਟਾਪੂਆਂ ਉੱਤੇ ਵਸਿਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-MYANMAR-NAYPYIDAW": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Dutch East Indies\nB. Burma\nC. Zaire\nD. Siam\n1. DR Congo\n2. Indonesia\n3. Thailand\n4. Myanmar",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "Dutch East Indies — Indonesia; Burma — Myanmar; Zaire — DR Congo; Siam — Thailand."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. डच ईस्ट इंडीज़\nB. बर्मा\nC. ज़ैरे\nD. स्याम\n1. कांगो लोकतांत्रिक गणराज्य\n2. इंडोनेशिया\n3. थाईलैंड\n4. म्यांमार",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "डच ईस्ट इंडीज़ — इंडोनेशिया; बर्मा — म्यांमार; ज़ैरे — कांगो लोकतांत्रिक गणराज्य; स्याम — थाईलैंड।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਡੱਚ ਈਸਟ ਇੰਡੀਜ਼\nB. ਬਰਮਾ\nC. ਜ਼ਾਇਰ\nD. ਸਿਆਮ\n1. ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ\n2. ਇੰਡੋਨੇਸ਼ੀਆ\n3. ਥਾਈਲੈਂਡ\n4. ਮਿਆਂਮਾਰ",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-3, C-2, D-1",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "ਡੱਚ ਈਸਟ ਇੰਡੀਜ਼ — ਇੰਡੋਨੇਸ਼ੀਆ; ਬਰਮਾ — ਮਿਆਂਮਾਰ; ਜ਼ਾਇਰ — ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ; ਸਿਆਮ — ਥਾਈਲੈਂਡ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-FRANCE-PARIS": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of France?",
+    "options": [
+     "Paris",
+     "Lyon",
+     "Marseille",
+     "Nice"
+    ],
+    "explanation": "Paris is on the River Seine."
+   },
+   "hi": {
+    "stem": "फ्रांस की राजधानी क्या है?",
+    "options": [
+     "पेरिस",
+     "ल्यों",
+     "मार्सेय",
+     "नीस"
+    ],
+    "explanation": "पेरिस सीन नदी पर है।"
+   },
+   "pa": {
+    "stem": "ਫ਼ਰਾਂਸ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਪੈਰਿਸ",
+     "ਲਿਓਂ",
+     "ਮਾਰਸੇਲ",
+     "ਨੀਸ"
+    ],
+    "explanation": "ਪੈਰਿਸ ਸੀਨ ਦਰਿਆ ਉੱਤੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-FRANCE-PARIS": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Reykjavik is the capital of which country?",
+    "options": [
+     "Iceland",
+     "Finland",
+     "Sweden",
+     "Norway"
+    ],
+    "explanation": "It is the northernmost capital of an independent country."
+   },
+   "hi": {
+    "stem": "रेक्याविक किस देश की राजधानी है?",
+    "options": [
+     "आइसलैंड",
+     "फ़िनलैंड",
+     "स्वीडन",
+     "नॉर्वे"
+    ],
+    "explanation": "यह किसी स्वतंत्र देश की सबसे उत्तरी राजधानी है।"
+   },
+   "pa": {
+    "stem": "ਰੇਕਿਆਵਿਕ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਆਈਸਲੈਂਡ",
+     "ਫਿਨਲੈਂਡ",
+     "ਸਵੀਡਨ",
+     "ਨਾਰਵੇ"
+    ],
+    "explanation": "ਇਹ ਕਿਸੇ ਆਜ਼ਾਦ ਦੇਸ਼ ਦੀ ਸਭ ਤੋਂ ਉੱਤਰੀ ਰਾਜਧਾਨੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-FRANCE-PARIS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Indonesia\nB. Venezuela\nC. Türkiye\nD. Australia\n1. Jakarta\n2. Ankara\n3. Canberra\n4. Caracas",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "Indonesia — Jakarta; Venezuela — Caracas; Türkiye — Ankara; Australia — Canberra."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. इंडोनेशिया\nB. वेनेज़ुएला\nC. तुर्किये\nD. ऑस्ट्रेलिया\n1. जकार्ता\n2. अंकारा\n3. कैनबरा\n4. कराकस",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "इंडोनेशिया — जकार्ता; वेनेज़ुएला — कराकस; तुर्किये — अंकारा; ऑस्ट्रेलिया — कैनबरा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਇੰਡੋਨੇਸ਼ੀਆ\nB. ਵੈਨੇਜ਼ੁਏਲਾ\nC. ਤੁਰਕੀ\nD. ਆਸਟਰੇਲੀਆ\n1. ਜਕਾਰਤਾ\n2. ਅੰਕਾਰਾ\n3. ਕੈਨਬਰਾ\n4. ਕਰਾਕਾਸ",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "ਇੰਡੋਨੇਸ਼ੀਆ — ਜਕਾਰਤਾ; ਵੈਨੇਜ਼ੁਏਲਾ — ਕਰਾਕਾਸ; ਤੁਰਕੀ — ਅੰਕਾਰਾ; ਆਸਟਰੇਲੀਆ — ਕੈਨਬਰਾ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-EGYPT-CAIRO": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Egypt?",
+    "options": [
+     "Alexandria",
+     "Luxor",
+     "Aswan",
+     "Cairo"
+    ],
+    "explanation": "Egypt is also building a new administrative capital to the east of Cairo."
+   },
+   "hi": {
+    "stem": "मिस्र की राजधानी क्या है?",
+    "options": [
+     "अलेक्जेंड्रिया",
+     "लक्सर",
+     "आस्वान",
+     "काहिरा"
+    ],
+    "explanation": "मिस्र काहिरा के पूर्व में एक नई प्रशासनिक राजधानी भी बना रहा है।"
+   },
+   "pa": {
+    "stem": "ਮਿਸਰ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਸਿਕੰਦਰੀਆ",
+     "ਲਕਸਰ",
+     "ਅਸਵਾਨ",
+     "ਕਾਹਿਰਾ"
+    ],
+    "explanation": "ਮਿਸਰ ਕਾਹਿਰਾ ਦੇ ਪੂਰਬ ਵੱਲ ਇੱਕ ਨਵੀਂ ਪ੍ਰਸ਼ਾਸਨਿਕ ਰਾਜਧਾਨੀ ਵੀ ਬਣਾ ਰਿਹਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-EGYPT-CAIRO": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Lisbon is the capital of which country?",
+    "options": [
+     "Switzerland",
+     "Greece",
+     "Austria",
+     "Portugal"
+    ],
+    "explanation": "It lies at the mouth of the Tagus River."
+   },
+   "hi": {
+    "stem": "लिस्बन किस देश की राजधानी है?",
+    "options": [
+     "स्विट्ज़रलैंड",
+     "यूनान",
+     "ऑस्ट्रिया",
+     "पुर्तगाल"
+    ],
+    "explanation": "यह टैगस नदी के मुहाने पर है।"
+   },
+   "pa": {
+    "stem": "ਲਿਸਬਨ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਸਵਿਟਜ਼ਰਲੈਂਡ",
+     "ਯੂਨਾਨ",
+     "ਆਸਟਰੀਆ",
+     "ਪੁਰਤਗਾਲ"
+    ],
+    "explanation": "ਇਹ ਟੈਗਸ ਦਰਿਆ ਦੇ ਮੁਹਾਣੇ ਉੱਤੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-EGYPT-CAIRO": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Thailand\nB. Norway\nC. Australia\nD. Finland\n1. Land of White Elephants\n2. Land of the Midnight Sun\n3. Land of a Thousand Lakes\n4. Land of the Kangaroo",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-2, C-4, D-3",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "Thailand — Land of White Elephants; Norway — Land of the Midnight Sun; Australia — Land of the Kangaroo; Finland — Land of a Thousand Lakes."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. थाईलैंड\nB. नॉर्वे\nC. ऑस्ट्रेलिया\nD. फ़िनलैंड\n1. सफ़ेद हाथियों की भूमि\n2. मध्यरात्रि के सूर्य का देश\n3. हज़ार झीलों की भूमि\n4. कंगारुओं का देश",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-2, C-4, D-3",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "थाईलैंड — सफ़ेद हाथियों की भूमि; नॉर्वे — मध्यरात्रि के सूर्य का देश; ऑस्ट्रेलिया — कंगारुओं का देश; फ़िनलैंड — हज़ार झीलों की भूमि।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਥਾਈਲੈਂਡ\nB. ਨਾਰਵੇ\nC. ਆਸਟਰੇਲੀਆ\nD. ਫਿਨਲੈਂਡ\n1. ਚਿੱਟੇ ਹਾਥੀਆਂ ਦੀ ਧਰਤੀ\n2. ਅੱਧੀ ਰਾਤ ਦੇ ਸੂਰਜ ਦਾ ਦੇਸ਼\n3. ਹਜ਼ਾਰ ਝੀਲਾਂ ਦੀ ਧਰਤੀ\n4. ਕੰਗਾਰੂਆਂ ਦਾ ਦੇਸ਼",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-1, B-2, C-4, D-3",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "ਥਾਈਲੈਂਡ — ਚਿੱਟੇ ਹਾਥੀਆਂ ਦੀ ਧਰਤੀ; ਨਾਰਵੇ — ਅੱਧੀ ਰਾਤ ਦੇ ਸੂਰਜ ਦਾ ਦੇਸ਼; ਆਸਟਰੇਲੀਆ — ਕੰਗਾਰੂਆਂ ਦਾ ਦੇਸ਼; ਫਿਨਲੈਂਡ — ਹਜ਼ਾਰ ਝੀਲਾਂ ਦੀ ਧਰਤੀ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-RUSSIA-MOSCOW": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Russia?",
+    "options": [
+     "St. Petersburg",
+     "Moscow",
+     "Vladivostok",
+     "Kazan"
+    ],
+    "explanation": "St. Petersburg was the capital for most of the time from 1712 to 1918."
+   },
+   "hi": {
+    "stem": "रूस की राजधानी क्या है?",
+    "options": [
+     "सेंट पीटर्सबर्ग",
+     "मॉस्को",
+     "व्लादिवोस्तोक",
+     "कज़ान"
+    ],
+    "explanation": "1712 से 1918 तक अधिकांश समय सेंट पीटर्सबर्ग राजधानी था।"
+   },
+   "pa": {
+    "stem": "ਰੂਸ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਸੇਂਟ ਪੀਟਰਜ਼ਬਰਗ",
+     "ਮਾਸਕੋ",
+     "ਵਲਾਦੀਵੋਸਤੋਕ",
+     "ਕਜ਼ਾਨ"
+    ],
+    "explanation": "1712 ਤੋਂ 1918 ਤੱਕ ਬਹੁਤਾ ਸਮਾਂ ਸੇਂਟ ਪੀਟਰਜ਼ਬਰਗ ਰਾਜਧਾਨੀ ਸੀ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-RUSSIA-MOSCOW": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Athens is the capital of which country?",
+    "options": [
+     "Austria",
+     "Greece",
+     "Belgium",
+     "Switzerland"
+    ],
+    "explanation": "The first modern Olympic Games were held here in 1896."
+   },
+   "hi": {
+    "stem": "एथेंस किस देश की राजधानी है?",
+    "options": [
+     "ऑस्ट्रिया",
+     "यूनान",
+     "बेल्जियम",
+     "स्विट्ज़रलैंड"
+    ],
+    "explanation": "पहले आधुनिक ओलंपिक खेल 1896 में यहीं हुए थे।"
+   },
+   "pa": {
+    "stem": "ਏਥਨਜ਼ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਆਸਟਰੀਆ",
+     "ਯੂਨਾਨ",
+     "ਬੈਲਜੀਅਮ",
+     "ਸਵਿਟਜ਼ਰਲੈਂਡ"
+    ],
+    "explanation": "ਪਹਿਲੀਆਂ ਆਧੁਨਿਕ ਓਲੰਪਿਕ ਖੇਡਾਂ 1896 ਵਿੱਚ ਇੱਥੇ ਹੀ ਹੋਈਆਂ ਸਨ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-RUSSIA-MOSCOW": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Country and currency)",
+    "options": [
+     "Brazil — Ringgit",
+     "Japan — Krona",
+     "Mexico — Peso",
+     "Ghana — Dong"
+    ],
+    "explanation": "The correct pairs are: Mexico — Peso; Brazil — Real; Japan — Yen; Ghana — Cedi."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (देश और मुद्रा)",
+    "options": [
+     "ब्राज़ील — रिंगिट",
+     "जापान — क्रोना",
+     "मेक्सिको — पेसो",
+     "घाना — डोंग"
+    ],
+    "explanation": "सही युग्म: मेक्सिको — पेसो; ब्राज़ील — रियाल (ब्राज़ीली); जापान — येन; घाना — सेडी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੇਸ਼ ਅਤੇ ਕਰੰਸੀ)",
+    "options": [
+     "ਬ੍ਰਾਜ਼ੀਲ — ਰਿੰਗਿਟ",
+     "ਜਪਾਨ — ਕਰੋਨਾ",
+     "ਮੈਕਸੀਕੋ — ਪੇਸੋ",
+     "ਘਾਨਾ — ਡੌਂਗ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਮੈਕਸੀਕੋ — ਪੇਸੋ; ਬ੍ਰਾਜ਼ੀਲ — ਰੀਅਲ; ਜਪਾਨ — ਯੇਨ; ਘਾਨਾ — ਸੇਡੀ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-TURKIYE-ANKARA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Türkiye?",
+    "options": [
+     "Istanbul",
+     "Izmir",
+     "Ankara",
+     "Antalya"
+    ],
+    "explanation": "Istanbul is the largest city, but Ankara has been the capital since 1923."
+   },
+   "hi": {
+    "stem": "तुर्किये की राजधानी क्या है?",
+    "options": [
+     "इस्तांबुल",
+     "इज़मिर",
+     "अंकारा",
+     "अंताल्या"
+    ],
+    "explanation": "इस्तांबुल सबसे बड़ा शहर है, पर 1923 से राजधानी अंकारा है।"
+   },
+   "pa": {
+    "stem": "ਤੁਰਕੀ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਇਸਤਾਂਬੁਲ",
+     "ਇਜ਼ਮੀਰ",
+     "ਅੰਕਾਰਾ",
+     "ਅੰਤਾਲਿਆ"
+    ],
+    "explanation": "ਇਸਤਾਂਬੁਲ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਹੈ, ਪਰ 1923 ਤੋਂ ਰਾਜਧਾਨੀ ਅੰਕਾਰਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-TURKIYE-ANKARA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Bern is the capital of which country?",
+    "options": [
+     "Belgium",
+     "Portugal",
+     "Switzerland",
+     "Greece"
+    ],
+    "explanation": "Zurich is the largest city, but it is not the capital."
+   },
+   "hi": {
+    "stem": "बर्न किस देश की राजधानी है?",
+    "options": [
+     "बेल्जियम",
+     "पुर्तगाल",
+     "स्विट्ज़रलैंड",
+     "यूनान"
+    ],
+    "explanation": "ज़्यूरिख़ सबसे बड़ा शहर है, पर राजधानी नहीं।"
+   },
+   "pa": {
+    "stem": "ਬਰਨ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਬੈਲਜੀਅਮ",
+     "ਪੁਰਤਗਾਲ",
+     "ਸਵਿਟਜ਼ਰਲੈਂਡ",
+     "ਯੂਨਾਨ"
+    ],
+    "explanation": "ਜ਼ਿਊਰਿਖ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਹੈ, ਪਰ ਰਾਜਧਾਨੀ ਨਹੀਂ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-TURKIYE-ANKARA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Venezuela\nB. Russia\nC. Cuba\nD. Romania\n1. Bucharest\n2. Caracas\n3. Havana\n4. Moscow",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-1, C-2, D-3",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "Venezuela — Caracas; Russia — Moscow; Cuba — Havana; Romania — Bucharest."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. वेनेज़ुएला\nB. रूस\nC. क्यूबा\nD. रोमानिया\n1. बुख़ारेस्ट\n2. कराकस\n3. हवाना\n4. मॉस्को",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-1, C-2, D-3",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "वेनेज़ुएला — कराकस; रूस — मॉस्को; क्यूबा — हवाना; रोमानिया — बुख़ारेस्ट।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਵੈਨੇਜ਼ੁਏਲਾ\nB. ਰੂਸ\nC. ਕਿਊਬਾ\nD. ਰੋਮਾਨੀਆ\n1. ਬੁਖਾਰੈਸਟ\n2. ਕਰਾਕਾਸ\n3. ਹਵਾਨਾ\n4. ਮਾਸਕੋ",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-1, C-2, D-3",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "ਵੈਨੇਜ਼ੁਏਲਾ — ਕਰਾਕਾਸ; ਰੂਸ — ਮਾਸਕੋ; ਕਿਊਬਾ — ਹਵਾਨਾ; ਰੋਮਾਨੀਆ — ਬੁਖਾਰੈਸਟ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-CANADA-OTTAWA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Canada?",
+    "options": [
+     "Toronto",
+     "Vancouver",
+     "Ottawa",
+     "Montreal"
+    ],
+    "explanation": "Toronto is the largest city of Canada."
+   },
+   "hi": {
+    "stem": "कनाडा की राजधानी क्या है?",
+    "options": [
+     "टोरंटो",
+     "वैंकूवर",
+     "ओटावा",
+     "मॉन्ट्रियल"
+    ],
+    "explanation": "टोरंटो कनाडा का सबसे बड़ा शहर है।"
+   },
+   "pa": {
+    "stem": "ਕੈਨੇਡਾ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਟੋਰਾਂਟੋ",
+     "ਵੈਨਕੂਵਰ",
+     "ਓਟਾਵਾ",
+     "ਮੌਂਟਰੀਅਲ"
+    ],
+    "explanation": "ਟੋਰਾਂਟੋ ਕੈਨੇਡਾ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-CANADA-OTTAWA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Vienna is the capital of which country?",
+    "options": [
+     "Switzerland",
+     "Portugal",
+     "Austria",
+     "Belgium"
+    ],
+    "explanation": "The headquarters of OPEC is in this city."
+   },
+   "hi": {
+    "stem": "वियना किस देश की राजधानी है?",
+    "options": [
+     "स्विट्ज़रलैंड",
+     "पुर्तगाल",
+     "ऑस्ट्रिया",
+     "बेल्जियम"
+    ],
+    "explanation": "ओपेक का मुख्यालय इसी शहर में है।"
+   },
+   "pa": {
+    "stem": "ਵੀਆਨਾ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਸਵਿਟਜ਼ਰਲੈਂਡ",
+     "ਪੁਰਤਗਾਲ",
+     "ਆਸਟਰੀਆ",
+     "ਬੈਲਜੀਅਮ"
+    ],
+    "explanation": "ਓਪੇਕ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਇਸੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-CANADA-OTTAWA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Old name and present name of country)",
+    "options": [
+     "Abyssinia — Sri Lanka",
+     "Persia — DR Congo",
+     "Southern Rhodesia — Ethiopia",
+     "Gold Coast — Ghana"
+    ],
+    "explanation": "The correct pairs are: Gold Coast — Ghana; Abyssinia — Ethiopia; Persia — Iran; Southern Rhodesia — Zimbabwe."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (देश का पुराना और वर्तमान नाम)",
+    "options": [
+     "अबीसीनिया — श्रीलंका",
+     "फ़ारस — कांगो लोकतांत्रिक गणराज्य",
+     "दक्षिणी रोडेशिया — इथियोपिया",
+     "गोल्ड कोस्ट — घाना"
+    ],
+    "explanation": "सही युग्म: गोल्ड कोस्ट — घाना; अबीसीनिया — इथियोपिया; फ़ारस — ईरान; दक्षिणी रोडेशिया — ज़िम्बाब्वे।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੇਸ਼ ਦਾ ਪੁਰਾਣਾ ਅਤੇ ਮੌਜੂਦਾ ਨਾਂ)",
+    "options": [
+     "ਅਬੀਸੀਨੀਆ — ਸ੍ਰੀਲੰਕਾ",
+     "ਫ਼ਾਰਸ — ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ",
+     "ਦੱਖਣੀ ਰੋਡੇਸ਼ੀਆ — ਇਥੋਪੀਆ",
+     "ਗੋਲਡ ਕੋਸਟ — ਘਾਨਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਗੋਲਡ ਕੋਸਟ — ਘਾਨਾ; ਅਬੀਸੀਨੀਆ — ਇਥੋਪੀਆ; ਫ਼ਾਰਸ — ਈਰਾਨ; ਦੱਖਣੀ ਰੋਡੇਸ਼ੀਆ — ਜ਼ਿੰਬਾਬਵੇ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-BRAZIL-BRASILIA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Brazil?",
+    "options": [
+     "Rio de Janeiro",
+     "São Paulo",
+     "Salvador",
+     "Brasília"
+    ],
+    "explanation": "Rio de Janeiro was the capital until 1960."
+   },
+   "hi": {
+    "stem": "ब्राज़ील की राजधानी क्या है?",
+    "options": [
+     "रियो डी जनेरियो",
+     "साओ पाउलो",
+     "साल्वाडोर",
+     "ब्रासीलिया"
+    ],
+    "explanation": "1960 तक रियो डी जनेरियो राजधानी था।"
+   },
+   "pa": {
+    "stem": "ਬ੍ਰਾਜ਼ੀਲ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਰੀਓ ਡੀ ਜਨੇਰੋ",
+     "ਸਾਓ ਪਾਓਲੋ",
+     "ਸਾਲਵਾਡੋਰ",
+     "ਬ੍ਰਾਸੀਲੀਆ"
+    ],
+    "explanation": "1960 ਤੱਕ ਰੀਓ ਡੀ ਜਨੇਰੋ ਰਾਜਧਾਨੀ ਸੀ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-BRAZIL-BRASILIA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Brussels is the capital of which country?",
+    "options": [
+     "Greece",
+     "Switzerland",
+     "Cuba",
+     "Belgium"
+    ],
+    "explanation": "The headquarters of NATO is in this city."
+   },
+   "hi": {
+    "stem": "ब्रुसेल्स किस देश की राजधानी है?",
+    "options": [
+     "यूनान",
+     "स्विट्ज़रलैंड",
+     "क्यूबा",
+     "बेल्जियम"
+    ],
+    "explanation": "नाटो का मुख्यालय इसी शहर में है।"
+   },
+   "pa": {
+    "stem": "ਬ੍ਰਸੇਲਜ਼ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਯੂਨਾਨ",
+     "ਸਵਿਟਜ਼ਰਲੈਂਡ",
+     "ਕਿਊਬਾ",
+     "ਬੈਲਜੀਅਮ"
+    ],
+    "explanation": "ਨਾਟੋ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਇਸੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-BRAZIL-BRASILIA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. South Africa\nB. Poland\nC. Nigeria\nD. Malaysia\n1. Ringgit\n2. Naira\n3. Zloty\n4. Rand",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "South Africa — Rand; Poland — Zloty; Nigeria — Naira; Malaysia — Ringgit."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. दक्षिण अफ्रीका\nB. पोलैंड\nC. नाइजीरिया\nD. मलेशिया\n1. रिंगिट\n2. नायरा\n3. ज़्लॉटी\n4. रैंड",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "दक्षिण अफ्रीका — रैंड; पोलैंड — ज़्लॉटी; नाइजीरिया — नायरा; मलेशिया — रिंगिट।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ\nB. ਪੋਲੈਂਡ\nC. ਨਾਈਜੀਰੀਆ\nD. ਮਲੇਸ਼ੀਆ\n1. ਰਿੰਗਿਟ\n2. ਨਾਇਰਾ\n3. ਜ਼ਲੋਟੀ\n4. ਰੈਂਡ",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-3, C-2, D-1",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ — ਰੈਂਡ; ਪੋਲੈਂਡ — ਜ਼ਲੋਟੀ; ਨਾਈਜੀਰੀਆ — ਨਾਇਰਾ; ਮਲੇਸ਼ੀਆ — ਰਿੰਗਿਟ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-ARGENTINA-BUENOS-AIRES": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Argentina?",
+    "options": [
+     "Buenos Aires",
+     "Córdoba",
+     "Rosario",
+     "Mendoza"
+    ],
+    "explanation": "It lies on the Río de la Plata estuary."
+   },
+   "hi": {
+    "stem": "अर्जेंटीना की राजधानी क्या है?",
+    "options": [
+     "ब्यूनस आयर्स",
+     "कोर्डोबा",
+     "रोसारियो",
+     "मेंडोज़ा"
+    ],
+    "explanation": "यह रियो दे ला प्लाता के मुहाने पर है।"
+   },
+   "pa": {
+    "stem": "ਅਰਜਨਟੀਨਾ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਬਿਊਨਸ ਆਇਰਸ",
+     "ਕੋਰਡੋਬਾ",
+     "ਰੋਸਾਰੀਓ",
+     "ਮੇਂਡੋਜ਼ਾ"
+    ],
+    "explanation": "ਇਹ ਰੀਓ ਦੇ ਲਾ ਪਲਾਤਾ ਦੇ ਮੁਹਾਣੇ ਉੱਤੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-ARGENTINA-BUENOS-AIRES": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Warsaw is the capital of which country?",
+    "options": [
+     "Poland",
+     "Romania",
+     "Hungary",
+     "Belarus"
+    ],
+    "explanation": "It stands on the Vistula River."
+   },
+   "hi": {
+    "stem": "वारसॉ किस देश की राजधानी है?",
+    "options": [
+     "पोलैंड",
+     "रोमानिया",
+     "हंगरी",
+     "बेलारूस"
+    ],
+    "explanation": "यह विस्तुला नदी पर है।"
+   },
+   "pa": {
+    "stem": "ਵਾਰਸਾ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਪੋਲੈਂਡ",
+     "ਰੋਮਾਨੀਆ",
+     "ਹੰਗਰੀ",
+     "ਬੇਲਾਰੂਸ"
+    ],
+    "explanation": "ਇਹ ਵਿਸਤੁਲਾ ਦਰਿਆ ਉੱਤੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-ARGENTINA-BUENOS-AIRES": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Canada\nB. South Korea\nC. Mongolia\nD. Switzerland\n1. Ulaanbaatar\n2. Bern\n3. Ottawa\n4. Seoul",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "Canada — Ottawa; South Korea — Seoul; Mongolia — Ulaanbaatar; Switzerland — Bern."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. कनाडा\nB. दक्षिण कोरिया\nC. मंगोलिया\nD. स्विट्ज़रलैंड\n1. उलानबाटर\n2. बर्न\n3. ओटावा\n4. सियोल",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "कनाडा — ओटावा; दक्षिण कोरिया — सियोल; मंगोलिया — उलानबाटर; स्विट्ज़रलैंड — बर्न।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕੈਨੇਡਾ\nB. ਦੱਖਣੀ ਕੋਰੀਆ\nC. ਮੰਗੋਲੀਆ\nD. ਸਵਿਟਜ਼ਰਲੈਂਡ\n1. ਉਲਾਨਬਾਤਰ\n2. ਬਰਨ\n3. ਓਟਾਵਾ\n4. ਸਿਓਲ",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ਕੈਨੇਡਾ — ਓਟਾਵਾ; ਦੱਖਣੀ ਕੋਰੀਆ — ਸਿਓਲ; ਮੰਗੋਲੀਆ — ਉਲਾਨਬਾਤਰ; ਸਵਿਟਜ਼ਰਲੈਂਡ — ਬਰਨ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-MEXICO-MEXICO-CITY": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Mexico?",
+    "options": [
+     "Mexico City",
+     "Guadalajara",
+     "Monterrey",
+     "Cancún"
+    ],
+    "explanation": "It stands on the site of Tenochtitlan, the old Aztec capital."
+   },
+   "hi": {
+    "stem": "मेक्सिको की राजधानी क्या है?",
+    "options": [
+     "मेक्सिको सिटी",
+     "ग्वाडलहारा",
+     "मॉन्टेरे",
+     "कैनकुन"
+    ],
+    "explanation": "यह एज़्टेक की पुरानी राजधानी तेनोच्तितलान के स्थान पर बसा है।"
+   },
+   "pa": {
+    "stem": "ਮੈਕਸੀਕੋ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਮੈਕਸੀਕੋ ਸਿਟੀ",
+     "ਗੁਆਡਾਲਾਹਾਰਾ",
+     "ਮੋਂਟੇਰੇ",
+     "ਕੈਨਕੁਨ"
+    ],
+    "explanation": "ਇਹ ਐਜ਼ਟੈਕ ਲੋਕਾਂ ਦੀ ਪੁਰਾਣੀ ਰਾਜਧਾਨੀ ਤੇਨੋਚਤਿਤਲਾਨ ਦੀ ਥਾਂ ਉੱਤੇ ਵਸਿਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-MEXICO-MEXICO-CITY": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Budapest is the capital of which country?",
+    "options": [
+     "Hungary",
+     "Romania",
+     "Poland",
+     "Denmark"
+    ],
+    "explanation": "The Danube divides the city into Buda and Pest."
+   },
+   "hi": {
+    "stem": "बुडापेस्ट किस देश की राजधानी है?",
+    "options": [
+     "हंगरी",
+     "रोमानिया",
+     "पोलैंड",
+     "डेनमार्क"
+    ],
+    "explanation": "डेन्यूब इस शहर को बुडा और पेस्ट में बाँटती है।"
+   },
+   "pa": {
+    "stem": "ਬੁਡਾਪੈਸਟ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਹੰਗਰੀ",
+     "ਰੋਮਾਨੀਆ",
+     "ਪੋਲੈਂਡ",
+     "ਡੈਨਮਾਰਕ"
+    ],
+    "explanation": "ਡੈਨਿਊਬ ਇਸ ਸ਼ਹਿਰ ਨੂੰ ਬੁਡਾ ਅਤੇ ਪੈਸਟ ਵਿੱਚ ਵੰਡਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-MEXICO-MEXICO-CITY": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Country and capital)",
+    "options": [
+     "Philippines — Riyadh",
+     "Thailand — Bangkok",
+     "Japan — Ulaanbaatar",
+     "Iran — Manila"
+    ],
+    "explanation": "The correct pairs are: Thailand — Bangkok; Philippines — Manila; Japan — Tokyo; Iran — Tehran."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (देश और राजधानी)",
+    "options": [
+     "फ़िलीपींस — रियाद",
+     "थाईलैंड — बैंकॉक",
+     "जापान — उलानबाटर",
+     "ईरान — मनीला"
+    ],
+    "explanation": "सही युग्म: थाईलैंड — बैंकॉक; फ़िलीपींस — मनीला; जापान — टोक्यो; ईरान — तेहरान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੇਸ਼ ਅਤੇ ਰਾਜਧਾਨੀ)",
+    "options": [
+     "ਫਿਲੀਪੀਨਜ਼ — ਰਿਆਧ",
+     "ਥਾਈਲੈਂਡ — ਬੈਂਕਾਕ",
+     "ਜਪਾਨ — ਉਲਾਨਬਾਤਰ",
+     "ਈਰਾਨ — ਮਨੀਲਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਥਾਈਲੈਂਡ — ਬੈਂਕਾਕ; ਫਿਲੀਪੀਨਜ਼ — ਮਨੀਲਾ; ਜਪਾਨ — ਟੋਕੀਓ; ਈਰਾਨ — ਤਹਿਰਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-UNITED-STATES-WASHINGTON-DC": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of the United States?",
+    "options": [
+     "New York",
+     "Los Angeles",
+     "Washington, D.C.",
+     "Chicago"
+    ],
+    "explanation": "New York is the largest city of the country."
+   },
+   "hi": {
+    "stem": "संयुक्त राज्य अमेरिका की राजधानी क्या है?",
+    "options": [
+     "न्यूयॉर्क",
+     "लॉस एंजिल्स",
+     "वाशिंगटन डी.सी.",
+     "शिकागो"
+    ],
+    "explanation": "न्यूयॉर्क देश का सबसे बड़ा शहर है।"
+   },
+   "pa": {
+    "stem": "ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਨਿਊਯਾਰਕ",
+     "ਲਾਸ ਏਂਜਲਸ",
+     "ਵਾਸ਼ਿੰਗਟਨ ਡੀ.ਸੀ.",
+     "ਸ਼ਿਕਾਗੋ"
+    ],
+    "explanation": "ਨਿਊਯਾਰਕ ਦੇਸ਼ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-UNITED-STATES-WASHINGTON-DC": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Bucharest is the capital of which country?",
+    "options": [
+     "Romania",
+     "Poland",
+     "Bulgaria",
+     "Belarus"
+    ],
+    "explanation": "Do not confuse it with Budapest, the capital of Hungary."
+   },
+   "hi": {
+    "stem": "बुख़ारेस्ट किस देश की राजधानी है?",
+    "options": [
+     "रोमानिया",
+     "पोलैंड",
+     "बुल्गारिया",
+     "बेलारूस"
+    ],
+    "explanation": "इसे हंगरी की राजधानी बुडापेस्ट न समझें।"
+   },
+   "pa": {
+    "stem": "ਬੁਖਾਰੈਸਟ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਰੋਮਾਨੀਆ",
+     "ਪੋਲੈਂਡ",
+     "ਬੁਲਗਾਰੀਆ",
+     "ਬੇਲਾਰੂਸ"
+    ],
+    "explanation": "ਇਸ ਨੂੰ ਹੰਗਰੀ ਦੀ ਰਾਜਧਾਨੀ ਬੁਡਾਪੈਸਟ ਨਾ ਸਮਝੋ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-UNITED-STATES-WASHINGTON-DC": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Burma\nB. Ceylon\nC. Dutch East Indies\nD. Siam\n1. Thailand\n2. Sri Lanka\n3. Indonesia\n4. Myanmar",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "Burma — Myanmar; Ceylon — Sri Lanka; Dutch East Indies — Indonesia; Siam — Thailand."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. बर्मा\nB. सीलोन\nC. डच ईस्ट इंडीज़\nD. स्याम\n1. थाईलैंड\n2. श्रीलंका\n3. इंडोनेशिया\n4. म्यांमार",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "बर्मा — म्यांमार; सीलोन — श्रीलंका; डच ईस्ट इंडीज़ — इंडोनेशिया; स्याम — थाईलैंड।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਬਰਮਾ\nB. ਸੀਲੋਨ\nC. ਡੱਚ ਈਸਟ ਇੰਡੀਜ਼\nD. ਸਿਆਮ\n1. ਥਾਈਲੈਂਡ\n2. ਸ੍ਰੀਲੰਕਾ\n3. ਇੰਡੋਨੇਸ਼ੀਆ\n4. ਮਿਆਂਮਾਰ",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "ਬਰਮਾ — ਮਿਆਂਮਾਰ; ਸੀਲੋਨ — ਸ੍ਰੀਲੰਕਾ; ਡੱਚ ਈਸਟ ਇੰਡੀਜ਼ — ਇੰਡੋਨੇਸ਼ੀਆ; ਸਿਆਮ — ਥਾਈਲੈਂਡ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-UNITED-KINGDOM-LONDON": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of the United Kingdom?",
+    "options": [
+     "Manchester",
+     "London",
+     "Edinburgh",
+     "Birmingham"
+    ],
+    "explanation": "Edinburgh is the capital of Scotland, a part of the country."
+   },
+   "hi": {
+    "stem": "यूनाइटेड किंगडम की राजधानी क्या है?",
+    "options": [
+     "मैनचेस्टर",
+     "लंदन",
+     "एडिनबरा",
+     "बर्मिंघम"
+    ],
+    "explanation": "एडिनबरा इसी देश के भाग स्कॉटलैंड की राजधानी है।"
+   },
+   "pa": {
+    "stem": "ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਮਾਨਚੈਸਟਰ",
+     "ਲੰਡਨ",
+     "ਐਡਿਨਬਰਾ",
+     "ਬਰਮਿੰਘਮ"
+    ],
+    "explanation": "ਐਡਿਨਬਰਾ ਇਸੇ ਦੇਸ਼ ਦੇ ਹਿੱਸੇ ਸਕਾਟਲੈਂਡ ਦੀ ਰਾਜਧਾਨੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-UNITED-KINGDOM-LONDON": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Sofia is the capital of which country?",
+    "options": [
+     "Poland",
+     "Bulgaria",
+     "Hungary",
+     "Romania"
+    ],
+    "explanation": "The country lies on the western coast of the Black Sea."
+   },
+   "hi": {
+    "stem": "सोफ़िया किस देश की राजधानी है?",
+    "options": [
+     "पोलैंड",
+     "बुल्गारिया",
+     "हंगरी",
+     "रोमानिया"
+    ],
+    "explanation": "यह देश काला सागर के पश्चिमी तट पर है।"
+   },
+   "pa": {
+    "stem": "ਸੋਫ਼ੀਆ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਪੋਲੈਂਡ",
+     "ਬੁਲਗਾਰੀਆ",
+     "ਹੰਗਰੀ",
+     "ਰੋਮਾਨੀਆ"
+    ],
+    "explanation": "ਇਹ ਦੇਸ਼ ਕਾਲਾ ਸਾਗਰ ਦੇ ਪੱਛਮੀ ਤੱਟ ਉੱਤੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-UNITED-KINGDOM-LONDON": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Vietnam\nB. Ethiopia\nC. South Korea\nD. China\n1. Birr\n2. Yuan\n3. Dong\n4. Won",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "Vietnam — Dong; Ethiopia — Birr; South Korea — Won; China — Yuan."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. वियतनाम\nB. इथियोपिया\nC. दक्षिण कोरिया\nD. चीन\n1. बिर्र\n2. युआन\n3. डोंग\n4. वॉन",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "वियतनाम — डोंग; इथियोपिया — बिर्र; दक्षिण कोरिया — वॉन; चीन — युआन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਵੀਅਤਨਾਮ\nB. ਇਥੋਪੀਆ\nC. ਦੱਖਣੀ ਕੋਰੀਆ\nD. ਚੀਨ\n1. ਬਿਰ\n2. ਯੁਆਨ\n3. ਡੌਂਗ\n4. ਵੌਨ",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "ਵੀਅਤਨਾਮ — ਡੌਂਗ; ਇਥੋਪੀਆ — ਬਿਰ; ਦੱਖਣੀ ਕੋਰੀਆ — ਵੌਨ; ਚੀਨ — ਯੁਆਨ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-GERMANY-BERLIN": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Germany?",
+    "options": [
+     "Munich",
+     "Bonn",
+     "Frankfurt",
+     "Berlin"
+    ],
+    "explanation": "Bonn was the capital of West Germany before the country was reunited in 1990."
+   },
+   "hi": {
+    "stem": "जर्मनी की राजधानी क्या है?",
+    "options": [
+     "म्यूनिख",
+     "बॉन",
+     "फ्रैंकफर्ट",
+     "बर्लिन"
+    ],
+    "explanation": "1990 में एकीकरण से पहले बॉन पश्चिम जर्मनी की राजधानी था।"
+   },
+   "pa": {
+    "stem": "ਜਰਮਨੀ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਮਿਊਨਿਖ",
+     "ਬੌਨ",
+     "ਫਰੈਂਕਫਰਟ",
+     "ਬਰਲਿਨ"
+    ],
+    "explanation": "1990 ਵਿੱਚ ਮੁੜ ਇੱਕ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਬੌਨ ਪੱਛਮੀ ਜਰਮਨੀ ਦੀ ਰਾਜਧਾਨੀ ਸੀ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-GERMANY-BERLIN": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Minsk is the capital of which country?",
+    "options": [
+     "Poland",
+     "Hungary",
+     "Cambodia",
+     "Belarus"
+    ],
+    "explanation": "The country has no sea coast."
+   },
+   "hi": {
+    "stem": "मिन्स्क किस देश की राजधानी है?",
+    "options": [
+     "पोलैंड",
+     "हंगरी",
+     "कंबोडिया",
+     "बेलारूस"
+    ],
+    "explanation": "इस देश का कोई समुद्री तट नहीं है।"
+   },
+   "pa": {
+    "stem": "ਮਿੰਸਕ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਪੋਲੈਂਡ",
+     "ਹੰਗਰੀ",
+     "ਕੰਬੋਡੀਆ",
+     "ਬੇਲਾਰੂਸ"
+    ],
+    "explanation": "ਇਸ ਦੇਸ਼ ਨੂੰ ਕੋਈ ਸਮੁੰਦਰੀ ਤੱਟ ਨਹੀਂ ਲੱਗਦਾ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-GERMANY-BERLIN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Country and nickname)",
+    "options": [
+     "Thailand — Land of the Maple Leaf",
+     "Japan — Land of the Kangaroo",
+     "Norway — Land of the Midnight Sun",
+     "Cuba — Land of the Rising Sun"
+    ],
+    "explanation": "The correct pairs are: Norway — Land of the Midnight Sun; Thailand — Land of White Elephants; Japan — Land of the Rising Sun; Cuba — Sugar Bowl of the World."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (देश और उपनाम)",
+    "options": [
+     "थाईलैंड — मैपल के पत्ते का देश",
+     "जापान — कंगारुओं का देश",
+     "नॉर्वे — मध्यरात्रि के सूर्य का देश",
+     "क्यूबा — उगते सूर्य का देश"
+    ],
+    "explanation": "सही युग्म: नॉर्वे — मध्यरात्रि के सूर्य का देश; थाईलैंड — सफ़ेद हाथियों की भूमि; जापान — उगते सूर्य का देश; क्यूबा — विश्व का चीनी का कटोरा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੇਸ਼ ਅਤੇ ਉਪਨਾਮ)",
+    "options": [
+     "ਥਾਈਲੈਂਡ — ਮੈਪਲ ਦੇ ਪੱਤੇ ਦਾ ਦੇਸ਼",
+     "ਜਪਾਨ — ਕੰਗਾਰੂਆਂ ਦਾ ਦੇਸ਼",
+     "ਨਾਰਵੇ — ਅੱਧੀ ਰਾਤ ਦੇ ਸੂਰਜ ਦਾ ਦੇਸ਼",
+     "ਕਿਊਬਾ — ਚੜ੍ਹਦੇ ਸੂਰਜ ਦਾ ਦੇਸ਼"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਨਾਰਵੇ — ਅੱਧੀ ਰਾਤ ਦੇ ਸੂਰਜ ਦਾ ਦੇਸ਼; ਥਾਈਲੈਂਡ — ਚਿੱਟੇ ਹਾਥੀਆਂ ਦੀ ਧਰਤੀ; ਜਪਾਨ — ਚੜ੍ਹਦੇ ਸੂਰਜ ਦਾ ਦੇਸ਼; ਕਿਊਬਾ — ਦੁਨੀਆ ਦਾ ਖੰਡ ਦਾ ਕਟੋਰਾ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-ITALY-ROME": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Italy?",
+    "options": [
+     "Rome",
+     "Milan",
+     "Venice",
+     "Naples"
+    ],
+    "explanation": "Rome is called the 'City of Seven Hills'."
+   },
+   "hi": {
+    "stem": "इटली की राजधानी क्या है?",
+    "options": [
+     "रोम",
+     "मिलान",
+     "वेनिस",
+     "नेपल्स"
+    ],
+    "explanation": "रोम को 'सात पहाड़ियों का शहर' कहते हैं।"
+   },
+   "pa": {
+    "stem": "ਇਟਲੀ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਰੋਮ",
+     "ਮਿਲਾਨ",
+     "ਵੇਨਿਸ",
+     "ਨੇਪਲਜ਼"
+    ],
+    "explanation": "ਰੋਮ ਨੂੰ 'ਸੱਤ ਪਹਾੜੀਆਂ ਦਾ ਸ਼ਹਿਰ' ਕਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-ITALY-ROME": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Baku is the capital of which country?",
+    "options": [
+     "Mongolia",
+     "Georgia",
+     "Azerbaijan",
+     "Cambodia"
+    ],
+    "explanation": "It is a port on the Caspian Sea, known for its oil."
+   },
+   "hi": {
+    "stem": "बाकू किस देश की राजधानी है?",
+    "options": [
+     "मंगोलिया",
+     "जॉर्जिया",
+     "अज़रबैजान",
+     "कंबोडिया"
+    ],
+    "explanation": "यह कैस्पियन सागर का बंदरगाह है और तेल के लिए प्रसिद्ध है।"
+   },
+   "pa": {
+    "stem": "ਬਾਕੂ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਮੰਗੋਲੀਆ",
+     "ਜਾਰਜੀਆ",
+     "ਅਜ਼ਰਬਾਈਜਾਨ",
+     "ਕੰਬੋਡੀਆ"
+    ],
+    "explanation": "ਇਹ ਕੈਸਪੀਅਨ ਸਾਗਰ ਦੀ ਬੰਦਰਗਾਹ ਹੈ ਅਤੇ ਤੇਲ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-ITALY-ROME": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Hungary\nB. Chile\nC. Venezuela\nD. Finland\n1. Helsinki\n2. Budapest\n3. Santiago\n4. Caracas",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "Hungary — Budapest; Chile — Santiago; Venezuela — Caracas; Finland — Helsinki."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. हंगरी\nB. चिली\nC. वेनेज़ुएला\nD. फ़िनलैंड\n1. हेलसिंकी\n2. बुडापेस्ट\n3. सैंटियागो\n4. कराकस",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "हंगरी — बुडापेस्ट; चिली — सैंटियागो; वेनेज़ुएला — कराकस; फ़िनलैंड — हेलसिंकी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਹੰਗਰੀ\nB. ਚਿਲੀ\nC. ਵੈਨੇਜ਼ੁਏਲਾ\nD. ਫਿਨਲੈਂਡ\n1. ਹੇਲਸਿੰਕੀ\n2. ਬੁਡਾਪੈਸਟ\n3. ਸਾਂਤੀਆਗੋ\n4. ਕਰਾਕਾਸ",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-3, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ਹੰਗਰੀ — ਬੁਡਾਪੈਸਟ; ਚਿਲੀ — ਸਾਂਤੀਆਗੋ; ਵੈਨੇਜ਼ੁਏਲਾ — ਕਰਾਕਾਸ; ਫਿਨਲੈਂਡ — ਹੇਲਸਿੰਕੀ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-SPAIN-MADRID": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Spain?",
+    "options": [
+     "Madrid",
+     "Barcelona",
+     "Seville",
+     "Valencia"
+    ],
+    "explanation": "Madrid lies almost in the centre of the country."
+   },
+   "hi": {
+    "stem": "स्पेन की राजधानी क्या है?",
+    "options": [
+     "मैड्रिड",
+     "बार्सिलोना",
+     "सेविले",
+     "वालेंसिया"
+    ],
+    "explanation": "मैड्रिड लगभग देश के मध्य में है।"
+   },
+   "pa": {
+    "stem": "ਸਪੇਨ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਮੈਡਰਿਡ",
+     "ਬਾਰਸੀਲੋਨਾ",
+     "ਸੇਵੀਲ",
+     "ਵਾਲੈਂਸੀਆ"
+    ],
+    "explanation": "ਮੈਡਰਿਡ ਲਗਭਗ ਦੇਸ਼ ਦੇ ਵਿਚਕਾਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-SPAIN-MADRID": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Tbilisi is the capital of which country?",
+    "options": [
+     "Cambodia",
+     "Philippines",
+     "Georgia",
+     "Mongolia"
+    ],
+    "explanation": "The country lies between the Black Sea and the Caucasus Mountains."
+   },
+   "hi": {
+    "stem": "त्बिलिसी किस देश की राजधानी है?",
+    "options": [
+     "कंबोडिया",
+     "फ़िलीपींस",
+     "जॉर्जिया",
+     "मंगोलिया"
+    ],
+    "explanation": "यह देश काला सागर और काकेशस पर्वत के बीच है।"
+   },
+   "pa": {
+    "stem": "ਤਬੀਲਿਸੀ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਕੰਬੋਡੀਆ",
+     "ਫਿਲੀਪੀਨਜ਼",
+     "ਜਾਰਜੀਆ",
+     "ਮੰਗੋਲੀਆ"
+    ],
+    "explanation": "ਇਹ ਦੇਸ਼ ਕਾਲਾ ਸਾਗਰ ਅਤੇ ਕਾਕੇਸਸ ਪਹਾੜਾਂ ਵਿਚਕਾਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-SPAIN-MADRID": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Country and capital)",
+    "options": [
+     "Ghana — Lusaka",
+     "Rwanda — Addis Ababa",
+     "Ethiopia — Cairo",
+     "Zimbabwe — Harare"
+    ],
+    "explanation": "The correct pairs are: Zimbabwe — Harare; Ghana — Accra; Rwanda — Kigali; Ethiopia — Addis Ababa."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (देश और राजधानी)",
+    "options": [
+     "घाना — लुसाका",
+     "रवांडा — अदीस अबाबा",
+     "इथियोपिया — काहिरा",
+     "ज़िम्बाब्वे — हरारे"
+    ],
+    "explanation": "सही युग्म: ज़िम्बाब्वे — हरारे; घाना — अकरा; रवांडा — किगाली; इथियोपिया — अदीस अबाबा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੇਸ਼ ਅਤੇ ਰਾਜਧਾਨੀ)",
+    "options": [
+     "ਘਾਨਾ — ਲੁਸਾਕਾ",
+     "ਰਵਾਂਡਾ — ਅਦੀਸ ਅਬਾਬਾ",
+     "ਇਥੋਪੀਆ — ਕਾਹਿਰਾ",
+     "ਜ਼ਿੰਬਾਬਵੇ — ਹਰਾਰੇ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਜ਼ਿੰਬਾਬਵੇ — ਹਰਾਰੇ; ਘਾਨਾ — ਅਕਰਾ; ਰਵਾਂਡਾ — ਕਿਗਾਲੀ; ਇਥੋਪੀਆ — ਅਦੀਸ ਅਬਾਬਾ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-JAPAN-TOKYO": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Japan?",
+    "options": [
+     "Tokyo",
+     "Kyoto",
+     "Osaka",
+     "Hiroshima"
+    ],
+    "explanation": "Kyoto was the old imperial capital. Tokyo was earlier called Edo."
+   },
+   "hi": {
+    "stem": "जापान की राजधानी क्या है?",
+    "options": [
+     "टोक्यो",
+     "क्योटो",
+     "ओसाका",
+     "हिरोशिमा"
+    ],
+    "explanation": "क्योटो पुरानी शाही राजधानी थी। टोक्यो का पुराना नाम एदो था।"
+   },
+   "pa": {
+    "stem": "ਜਪਾਨ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਟੋਕੀਓ",
+     "ਕਿਓਟੋ",
+     "ਓਸਾਕਾ",
+     "ਹੀਰੋਸ਼ੀਮਾ"
+    ],
+    "explanation": "ਕਿਓਟੋ ਪੁਰਾਣੀ ਸ਼ਾਹੀ ਰਾਜਧਾਨੀ ਸੀ। ਟੋਕੀਓ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਏਡੋ ਸੀ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-JAPAN-TOKYO": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Ulaanbaatar is the capital of which country?",
+    "options": [
+     "Mongolia",
+     "Georgia",
+     "Philippines",
+     "Azerbaijan"
+    ],
+    "explanation": "It is known as the coldest national capital."
+   },
+   "hi": {
+    "stem": "उलानबाटर किस देश की राजधानी है?",
+    "options": [
+     "मंगोलिया",
+     "जॉर्जिया",
+     "फ़िलीपींस",
+     "अज़रबैजान"
+    ],
+    "explanation": "इसे विश्व की सबसे ठंडी राजधानी माना जाता है।"
+   },
+   "pa": {
+    "stem": "ਉਲਾਨਬਾਤਰ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਮੰਗੋਲੀਆ",
+     "ਜਾਰਜੀਆ",
+     "ਫਿਲੀਪੀਨਜ਼",
+     "ਅਜ਼ਰਬਾਈਜਾਨ"
+    ],
+    "explanation": "ਇਸ ਨੂੰ ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਠੰਢੀ ਰਾਜਧਾਨੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-JAPAN-TOKYO": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Finland\nB. Norway\nC. Japan\nD. Cuba\n1. Land of the Rising Sun\n2. Sugar Bowl of the World\n3. Land of the Midnight Sun\n4. Land of a Thousand Lakes",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-1, C-2, D-3",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "Finland — Land of a Thousand Lakes; Norway — Land of the Midnight Sun; Japan — Land of the Rising Sun; Cuba — Sugar Bowl of the World."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. फ़िनलैंड\nB. नॉर्वे\nC. जापान\nD. क्यूबा\n1. उगते सूर्य का देश\n2. विश्व का चीनी का कटोरा\n3. मध्यरात्रि के सूर्य का देश\n4. हज़ार झीलों की भूमि",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-1, C-2, D-3",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "फ़िनलैंड — हज़ार झीलों की भूमि; नॉर्वे — मध्यरात्रि के सूर्य का देश; जापान — उगते सूर्य का देश; क्यूबा — विश्व का चीनी का कटोरा।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਫਿਨਲੈਂਡ\nB. ਨਾਰਵੇ\nC. ਜਪਾਨ\nD. ਕਿਊਬਾ\n1. ਚੜ੍ਹਦੇ ਸੂਰਜ ਦਾ ਦੇਸ਼\n2. ਦੁਨੀਆ ਦਾ ਖੰਡ ਦਾ ਕਟੋਰਾ\n3. ਅੱਧੀ ਰਾਤ ਦੇ ਸੂਰਜ ਦਾ ਦੇਸ਼\n4. ਹਜ਼ਾਰ ਝੀਲਾਂ ਦੀ ਧਰਤੀ",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-1, C-2, D-3",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "ਫਿਨਲੈਂਡ — ਹਜ਼ਾਰ ਝੀਲਾਂ ਦੀ ਧਰਤੀ; ਨਾਰਵੇ — ਅੱਧੀ ਰਾਤ ਦੇ ਸੂਰਜ ਦਾ ਦੇਸ਼; ਜਪਾਨ — ਚੜ੍ਹਦੇ ਸੂਰਜ ਦਾ ਦੇਸ਼; ਕਿਊਬਾ — ਦੁਨੀਆ ਦਾ ਖੰਡ ਦਾ ਕਟੋਰਾ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-CHINA-BEIJING": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Indonesia?",
+    "options": [
+     "Surabaya",
+     "Jakarta",
+     "Bandung",
+     "Medan"
+    ],
+    "explanation": "A new capital, Nusantara, is being built on the island of Borneo."
+   },
+   "hi": {
+    "stem": "इंडोनेशिया की राजधानी क्या है?",
+    "options": [
+     "सुराबाया",
+     "जकार्ता",
+     "बांडुंग",
+     "मेदान"
+    ],
+    "explanation": "बोर्नियो द्वीप पर नई राजधानी नुसंतारा बनाई जा रही है।"
+   },
+   "pa": {
+    "stem": "ਇੰਡੋਨੇਸ਼ੀਆ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਸੁਰਾਬਾਯਾ",
+     "ਜਕਾਰਤਾ",
+     "ਬਾਂਡੁੰਗ",
+     "ਮੇਦਾਨ"
+    ],
+    "explanation": "ਬੋਰਨਿਓ ਟਾਪੂ ਉੱਤੇ ਨਵੀਂ ਰਾਜਧਾਨੀ ਨੁਸਾਂਤਾਰਾ ਬਣਾਈ ਜਾ ਰਹੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-CHINA-BEIJING": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Phnom Penh is the capital of which country?",
+    "options": [
+     "Philippines",
+     "Georgia",
+     "Cambodia",
+     "Azerbaijan"
+    ],
+    "explanation": "It stands on the Mekong River."
+   },
+   "hi": {
+    "stem": "नोम पेन्ह किस देश की राजधानी है?",
+    "options": [
+     "फ़िलीपींस",
+     "जॉर्जिया",
+     "कंबोडिया",
+     "अज़रबैजान"
+    ],
+    "explanation": "यह मेकांग नदी पर है।"
+   },
+   "pa": {
+    "stem": "ਨੋਮ ਪੇਨ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਫਿਲੀਪੀਨਜ਼",
+     "ਜਾਰਜੀਆ",
+     "ਕੰਬੋਡੀਆ",
+     "ਅਜ਼ਰਬਾਈਜਾਨ"
+    ],
+    "explanation": "ਇਹ ਮੇਕਾਂਗ ਦਰਿਆ ਉੱਤੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-CHINA-BEIJING": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Brazil\nB. Nigeria\nC. Germany\nD. Malaysia\n1. Ringgit\n2. Naira\n3. Euro\n4. Real",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "Brazil — Real; Nigeria — Naira; Germany — Euro; Malaysia — Ringgit."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ब्राज़ील\nB. नाइजीरिया\nC. जर्मनी\nD. मलेशिया\n1. रिंगिट\n2. नायरा\n3. यूरो\n4. रियाल (ब्राज़ीली)",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "ब्राज़ील — रियाल (ब्राज़ीली); नाइजीरिया — नायरा; जर्मनी — यूरो; मलेशिया — रिंगिट।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਬ੍ਰਾਜ਼ੀਲ\nB. ਨਾਈਜੀਰੀਆ\nC. ਜਰਮਨੀ\nD. ਮਲੇਸ਼ੀਆ\n1. ਰਿੰਗਿਟ\n2. ਨਾਇਰਾ\n3. ਯੂਰੋ\n4. ਰੀਅਲ",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "ਬ੍ਰਾਜ਼ੀਲ — ਰੀਅਲ; ਨਾਈਜੀਰੀਆ — ਨਾਇਰਾ; ਜਰਮਨੀ — ਯੂਰੋ; ਮਲੇਸ਼ੀਆ — ਰਿੰਗਿਟ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-SOUTH-KOREA-SEOUL": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of South Korea?",
+    "options": [
+     "Busan",
+     "Incheon",
+     "Seoul",
+     "Pyongyang"
+    ],
+    "explanation": "Pyongyang is the capital of North Korea."
+   },
+   "hi": {
+    "stem": "दक्षिण कोरिया की राजधानी क्या है?",
+    "options": [
+     "बुसान",
+     "इंचियोन",
+     "सियोल",
+     "प्योंगयांग"
+    ],
+    "explanation": "प्योंगयांग उत्तर कोरिया की राजधानी है।"
+   },
+   "pa": {
+    "stem": "ਦੱਖਣੀ ਕੋਰੀਆ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਬੁਸਾਨ",
+     "ਇੰਚਿਓਨ",
+     "ਸਿਓਲ",
+     "ਪਿਓਂਗਯਾਂਗ"
+    ],
+    "explanation": "ਪਿਓਂਗਯਾਂਗ ਉੱਤਰੀ ਕੋਰੀਆ ਦੀ ਰਾਜਧਾਨੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-SOUTH-KOREA-SEOUL": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Manila is the capital of which country?",
+    "options": [
+     "Philippines",
+     "Azerbaijan",
+     "Mongolia",
+     "Peru"
+    ],
+    "explanation": "The headquarters of the Asian Development Bank is in this city area."
+   },
+   "hi": {
+    "stem": "मनीला किस देश की राजधानी है?",
+    "options": [
+     "फ़िलीपींस",
+     "अज़रबैजान",
+     "मंगोलिया",
+     "पेरू"
+    ],
+    "explanation": "एशियाई विकास बैंक का मुख्यालय इसी महानगर में है।"
+   },
+   "pa": {
+    "stem": "ਮਨੀਲਾ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਫਿਲੀਪੀਨਜ਼",
+     "ਅਜ਼ਰਬਾਈਜਾਨ",
+     "ਮੰਗੋਲੀਆ",
+     "ਪੇਰੂ"
+    ],
+    "explanation": "ਏਸ਼ੀਆਈ ਵਿਕਾਸ ਬੈਂਕ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਇਸੇ ਮਹਾਂਨਗਰ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-SOUTH-KOREA-SEOUL": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Australia\nB. Saudi Arabia\nC. Sweden\nD. Greece\n1. Athens\n2. Riyadh\n3. Canberra\n4. Stockholm",
+    "options": [
+     "A-1, B-2, C-3, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "Australia — Canberra; Saudi Arabia — Riyadh; Sweden — Stockholm; Greece — Athens."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ऑस्ट्रेलिया\nB. सऊदी अरब\nC. स्वीडन\nD. यूनान\n1. एथेंस\n2. रियाद\n3. कैनबरा\n4. स्टॉकहोम",
+    "options": [
+     "A-1, B-2, C-3, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "ऑस्ट्रेलिया — कैनबरा; सऊदी अरब — रियाद; स्वीडन — स्टॉकहोम; यूनान — एथेंस।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਆਸਟਰੇਲੀਆ\nB. ਸਾਊਦੀ ਅਰਬ\nC. ਸਵੀਡਨ\nD. ਯੂਨਾਨ\n1. ਏਥਨਜ਼\n2. ਰਿਆਧ\n3. ਕੈਨਬਰਾ\n4. ਸਟਾਕਹੋਮ",
+    "options": [
+     "A-1, B-2, C-3, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-3, B-2, C-4, D-1",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "ਆਸਟਰੇਲੀਆ — ਕੈਨਬਰਾ; ਸਾਊਦੀ ਅਰਬ — ਰਿਆਧ; ਸਵੀਡਨ — ਸਟਾਕਹੋਮ; ਯੂਨਾਨ — ਏਥਨਜ਼।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-THAILAND-BANGKOK": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Thailand?",
+    "options": [
+     "Bangkok",
+     "Chiang Mai",
+     "Phuket",
+     "Pattaya"
+    ],
+    "explanation": "Thailand was earlier called Siam."
+   },
+   "hi": {
+    "stem": "थाईलैंड की राजधानी क्या है?",
+    "options": [
+     "बैंकॉक",
+     "चियांग माई",
+     "फुकेट",
+     "पटाया"
+    ],
+    "explanation": "थाईलैंड का पुराना नाम स्याम था।"
+   },
+   "pa": {
+    "stem": "ਥਾਈਲੈਂਡ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਬੈਂਕਾਕ",
+     "ਚਿਆਂਗ ਮਾਈ",
+     "ਫੁਕੇਟ",
+     "ਪਟਾਇਆ"
+    ],
+    "explanation": "ਥਾਈਲੈਂਡ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਸਿਆਮ ਸੀ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-THAILAND-BANGKOK": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Harare is the capital of which country?",
+    "options": [
+     "Ghana",
+     "Zambia",
+     "Zimbabwe",
+     "Uganda"
+    ],
+    "explanation": "It was called Salisbury until 1982."
+   },
+   "hi": {
+    "stem": "हरारे किस देश की राजधानी है?",
+    "options": [
+     "घाना",
+     "ज़ाम्बिया",
+     "ज़िम्बाब्वे",
+     "युगांडा"
+    ],
+    "explanation": "1982 तक इसका नाम सैलिसबरी था।"
+   },
+   "pa": {
+    "stem": "ਹਰਾਰੇ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਘਾਨਾ",
+     "ਜ਼ੈਂਬੀਆ",
+     "ਜ਼ਿੰਬਾਬਵੇ",
+     "ਯੂਗਾਂਡਾ"
+    ],
+    "explanation": "1982 ਤੱਕ ਇਸ ਦਾ ਨਾਂ ਸੈਲਿਸਬਰੀ ਸੀ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-THAILAND-BANGKOK": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Country and currency)",
+    "options": [
+     "Sweden — Real",
+     "Malaysia — Ringgit",
+     "Germany — Birr",
+     "Japan — Forint"
+    ],
+    "explanation": "The correct pairs are: Malaysia — Ringgit; Sweden — Krona; Germany — Euro; Japan — Yen."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (देश और मुद्रा)",
+    "options": [
+     "स्वीडन — रियाल (ब्राज़ीली)",
+     "मलेशिया — रिंगिट",
+     "जर्मनी — बिर्र",
+     "जापान — फ़ोरिंट"
+    ],
+    "explanation": "सही युग्म: मलेशिया — रिंगिट; स्वीडन — क्रोना; जर्मनी — यूरो; जापान — येन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੇਸ਼ ਅਤੇ ਕਰੰਸੀ)",
+    "options": [
+     "ਸਵੀਡਨ — ਰੀਅਲ",
+     "ਮਲੇਸ਼ੀਆ — ਰਿੰਗਿਟ",
+     "ਜਰਮਨੀ — ਬਿਰ",
+     "ਜਪਾਨ — ਫੋਰਿੰਟ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਮਲੇਸ਼ੀਆ — ਰਿੰਗਿਟ; ਸਵੀਡਨ — ਕਰੋਨਾ; ਜਰਮਨੀ — ਯੂਰੋ; ਜਪਾਨ — ਯੇਨ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-VIETNAM-HANOI": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Vietnam?",
+    "options": [
+     "Ho Chi Minh City",
+     "Da Nang",
+     "Hue",
+     "Hanoi"
+    ],
+    "explanation": "Ho Chi Minh City is larger, but it is not the capital."
+   },
+   "hi": {
+    "stem": "वियतनाम की राजधानी क्या है?",
+    "options": [
+     "हो ची मिन्ह शहर",
+     "दा नांग",
+     "ह्यू",
+     "हनोई"
+    ],
+    "explanation": "हो ची मिन्ह शहर बड़ा है, पर राजधानी नहीं।"
+   },
+   "pa": {
+    "stem": "ਵੀਅਤਨਾਮ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਹੋ ਚੀ ਮਿਨ ਸ਼ਹਿਰ",
+     "ਦਾ ਨਾਂਗ",
+     "ਹੂਏ",
+     "ਹਨੋਈ"
+    ],
+    "explanation": "ਹੋ ਚੀ ਮਿਨ ਸ਼ਹਿਰ ਵੱਡਾ ਹੈ, ਪਰ ਰਾਜਧਾਨੀ ਨਹੀਂ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-VIETNAM-HANOI": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Lusaka is the capital of which country?",
+    "options": [
+     "Uganda",
+     "Rwanda",
+     "Romania",
+     "Zambia"
+    ],
+    "explanation": "The country is known for its copper mines."
+   },
+   "hi": {
+    "stem": "लुसाका किस देश की राजधानी है?",
+    "options": [
+     "युगांडा",
+     "रवांडा",
+     "रोमानिया",
+     "ज़ाम्बिया"
+    ],
+    "explanation": "यह देश ताँबे की खानों के लिए प्रसिद्ध है।"
+   },
+   "pa": {
+    "stem": "ਲੁਸਾਕਾ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਯੂਗਾਂਡਾ",
+     "ਰਵਾਂਡਾ",
+     "ਰੋਮਾਨੀਆ",
+     "ਜ਼ੈਂਬੀਆ"
+    ],
+    "explanation": "ਇਹ ਦੇਸ਼ ਤਾਂਬੇ ਦੀਆਂ ਖਾਣਾਂ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-VIETNAM-HANOI": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Ceylon\nB. Southern Rhodesia\nC. Zaire\nD. Abyssinia\n1. DR Congo\n2. Ethiopia\n3. Sri Lanka\n4. Zimbabwe",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-2, C-3, D-4"
+    ],
+    "explanation": "Ceylon — Sri Lanka; Southern Rhodesia — Zimbabwe; Zaire — DR Congo; Abyssinia — Ethiopia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सीलोन\nB. दक्षिणी रोडेशिया\nC. ज़ैरे\nD. अबीसीनिया\n1. कांगो लोकतांत्रिक गणराज्य\n2. इथियोपिया\n3. श्रीलंका\n4. ज़िम्बाब्वे",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-2, C-3, D-4"
+    ],
+    "explanation": "सीलोन — श्रीलंका; दक्षिणी रोडेशिया — ज़िम्बाब्वे; ज़ैरे — कांगो लोकतांत्रिक गणराज्य; अबीसीनिया — इथियोपिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸੀਲੋਨ\nB. ਦੱਖਣੀ ਰੋਡੇਸ਼ੀਆ\nC. ਜ਼ਾਇਰ\nD. ਅਬੀਸੀਨੀਆ\n1. ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ\n2. ਇਥੋਪੀਆ\n3. ਸ੍ਰੀਲੰਕਾ\n4. ਜ਼ਿੰਬਾਬਵੇ",
+    "options": [
+     "A-3, B-4, C-1, D-2",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-2, C-3, D-4"
+    ],
+    "explanation": "ਸੀਲੋਨ — ਸ੍ਰੀਲੰਕਾ; ਦੱਖਣੀ ਰੋਡੇਸ਼ੀਆ — ਜ਼ਿੰਬਾਬਵੇ; ਜ਼ਾਇਰ — ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ; ਅਬੀਸੀਨੀਆ — ਇਥੋਪੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-SAUDI-ARABIA-RIYADH": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Saudi Arabia?",
+    "options": [
+     "Riyadh",
+     "Jeddah",
+     "Mecca",
+     "Medina"
+    ],
+    "explanation": "Jeddah is the main port on the Red Sea."
+   },
+   "hi": {
+    "stem": "सऊदी अरब की राजधानी क्या है?",
+    "options": [
+     "रियाद",
+     "जेद्दा",
+     "मक्का",
+     "मदीना"
+    ],
+    "explanation": "जेद्दा लाल सागर पर मुख्य बंदरगाह है।"
+   },
+   "pa": {
+    "stem": "ਸਾਊਦੀ ਅਰਬ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਰਿਆਧ",
+     "ਜੱਦਾਹ",
+     "ਮੱਕਾ",
+     "ਮਦੀਨਾ"
+    ],
+    "explanation": "ਜੱਦਾਹ ਲਾਲ ਸਾਗਰ ਉੱਤੇ ਮੁੱਖ ਬੰਦਰਗਾਹ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-SAUDI-ARABIA-RIYADH": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Kampala is the capital of which country?",
+    "options": [
+     "Rwanda",
+     "Zimbabwe",
+     "Uganda",
+     "Greece"
+    ],
+    "explanation": "It lies near Lake Victoria."
+   },
+   "hi": {
+    "stem": "कंपाला किस देश की राजधानी है?",
+    "options": [
+     "रवांडा",
+     "ज़िम्बाब्वे",
+     "युगांडा",
+     "यूनान"
+    ],
+    "explanation": "यह विक्टोरिया झील के पास है।"
+   },
+   "pa": {
+    "stem": "ਕੰਪਾਲਾ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਰਵਾਂਡਾ",
+     "ਜ਼ਿੰਬਾਬਵੇ",
+     "ਯੂਗਾਂਡਾ",
+     "ਯੂਨਾਨ"
+    ],
+    "explanation": "ਇਹ ਵਿਕਟੋਰੀਆ ਝੀਲ ਦੇ ਨੇੜੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-SAUDI-ARABIA-RIYADH": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Finland\nB. France\nC. Iceland\nD. Rwanda\n1. Reykjavik\n2. Helsinki\n3. Kigali\n4. Paris",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-2, C-4, D-3",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "Finland — Helsinki; France — Paris; Iceland — Reykjavik; Rwanda — Kigali."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. फ़िनलैंड\nB. फ्रांस\nC. आइसलैंड\nD. रवांडा\n1. रेक्याविक\n2. हेलसिंकी\n3. किगाली\n4. पेरिस",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-2, C-4, D-3",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "फ़िनलैंड — हेलसिंकी; फ्रांस — पेरिस; आइसलैंड — रेक्याविक; रवांडा — किगाली।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਫਿਨਲੈਂਡ\nB. ਫ਼ਰਾਂਸ\nC. ਆਈਸਲੈਂਡ\nD. ਰਵਾਂਡਾ\n1. ਰੇਕਿਆਵਿਕ\n2. ਹੇਲਸਿੰਕੀ\n3. ਕਿਗਾਲੀ\n4. ਪੈਰਿਸ",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-2, C-4, D-3",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "ਫਿਨਲੈਂਡ — ਹੇਲਸਿੰਕੀ; ਫ਼ਰਾਂਸ — ਪੈਰਿਸ; ਆਈਸਲੈਂਡ — ਰੇਕਿਆਵਿਕ; ਰਵਾਂਡਾ — ਕਿਗਾਲੀ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-UAE-ABU-DHABI": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of the United Arab Emirates?",
+    "options": [
+     "Abu Dhabi",
+     "Dubai",
+     "Sharjah",
+     "Ajman"
+    ],
+    "explanation": "Dubai is the largest city, but it is not the capital."
+   },
+   "hi": {
+    "stem": "संयुक्त अरब अमीरात की राजधानी क्या है?",
+    "options": [
+     "अबू धाबी",
+     "दुबई",
+     "शारजाह",
+     "अजमान"
+    ],
+    "explanation": "दुबई सबसे बड़ा शहर है, पर राजधानी नहीं।"
+   },
+   "pa": {
+    "stem": "ਸੰਯੁਕਤ ਅਰਬ ਅਮੀਰਾਤ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਅਬੂ ਧਾਬੀ",
+     "ਦੁਬਈ",
+     "ਸ਼ਾਰਜਾਹ",
+     "ਅਜਮਾਨ"
+    ],
+    "explanation": "ਦੁਬਈ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਹੈ, ਪਰ ਰਾਜਧਾਨੀ ਨਹੀਂ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-UAE-ABU-DHABI": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Kigali is the capital of which country?",
+    "options": [
+     "Rwanda",
+     "Ghana",
+     "Zambia",
+     "Uganda"
+    ],
+    "explanation": "The country is called the 'Land of a Thousand Hills'."
+   },
+   "hi": {
+    "stem": "किगाली किस देश की राजधानी है?",
+    "options": [
+     "रवांडा",
+     "घाना",
+     "ज़ाम्बिया",
+     "युगांडा"
+    ],
+    "explanation": "इस देश को 'हज़ार पहाड़ियों की भूमि' कहते हैं।"
+   },
+   "pa": {
+    "stem": "ਕਿਗਾਲੀ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਰਵਾਂਡਾ",
+     "ਘਾਨਾ",
+     "ਜ਼ੈਂਬੀਆ",
+     "ਯੂਗਾਂਡਾ"
+    ],
+    "explanation": "ਇਸ ਦੇਸ਼ ਨੂੰ 'ਹਜ਼ਾਰ ਪਹਾੜੀਆਂ ਦੀ ਧਰਤੀ' ਕਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-UAE-ABU-DHABI": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Country and capital)",
+    "options": [
+     "Venezuela — Santiago",
+     "Colombia — Ottawa",
+     "Mexico — Caracas",
+     "Cuba — Havana"
+    ],
+    "explanation": "The correct pairs are: Cuba — Havana; Venezuela — Caracas; Colombia — Bogotá; Mexico — Mexico City."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (देश और राजधानी)",
+    "options": [
+     "वेनेज़ुएला — सैंटियागो",
+     "कोलंबिया — ओटावा",
+     "मेक्सिको — कराकस",
+     "क्यूबा — हवाना"
+    ],
+    "explanation": "सही युग्म: क्यूबा — हवाना; वेनेज़ुएला — कराकस; कोलंबिया — बोगोटा; मेक्सिको — मेक्सिको सिटी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੇਸ਼ ਅਤੇ ਰਾਜਧਾਨੀ)",
+    "options": [
+     "ਵੈਨੇਜ਼ੁਏਲਾ — ਸਾਂਤੀਆਗੋ",
+     "ਕੋਲੰਬੀਆ — ਓਟਾਵਾ",
+     "ਮੈਕਸੀਕੋ — ਕਰਾਕਾਸ",
+     "ਕਿਊਬਾ — ਹਵਾਨਾ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕਿਊਬਾ — ਹਵਾਨਾ; ਵੈਨੇਜ਼ੁਏਲਾ — ਕਰਾਕਾਸ; ਕੋਲੰਬੀਆ — ਬੋਗੋਟਾ; ਮੈਕਸੀਕੋ — ਮੈਕਸੀਕੋ ਸਿਟੀ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-IRAN-TEHRAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Iran?",
+    "options": [
+     "Isfahan",
+     "Shiraz",
+     "Tehran",
+     "Mashhad"
+    ],
+    "explanation": "Tehran lies at the foot of the Elburz Mountains."
+   },
+   "hi": {
+    "stem": "ईरान की राजधानी क्या है?",
+    "options": [
+     "इस्फ़हान",
+     "शिराज़",
+     "तेहरान",
+     "मशहद"
+    ],
+    "explanation": "तेहरान अल्बुर्ज़ पर्वत की तलहटी में है।"
+   },
+   "pa": {
+    "stem": "ਈਰਾਨ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਇਸਫ਼ਹਾਨ",
+     "ਸ਼ੀਰਾਜ਼",
+     "ਤਹਿਰਾਨ",
+     "ਮਸ਼ਹਦ"
+    ],
+    "explanation": "ਤਹਿਰਾਨ ਅਲਬੁਰਜ਼ ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-IRAN-TEHRAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Accra is the capital of which country?",
+    "options": [
+     "Uganda",
+     "Zimbabwe",
+     "Ghana",
+     "Cuba"
+    ],
+    "explanation": "It lies on the Gulf of Guinea."
+   },
+   "hi": {
+    "stem": "अकरा किस देश की राजधानी है?",
+    "options": [
+     "युगांडा",
+     "ज़िम्बाब्वे",
+     "घाना",
+     "क्यूबा"
+    ],
+    "explanation": "यह गिनी की खाड़ी पर है।"
+   },
+   "pa": {
+    "stem": "ਅਕਰਾ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਯੂਗਾਂਡਾ",
+     "ਜ਼ਿੰਬਾਬਵੇ",
+     "ਘਾਨਾ",
+     "ਕਿਊਬਾ"
+    ],
+    "explanation": "ਇਹ ਗਿਨੀ ਦੀ ਖਾੜੀ ਉੱਤੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-IRAN-TEHRAN": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Mexico\nB. China\nC. Germany\nD. Vietnam\n1. Dong\n2. Euro\n3. Peso\n4. Yuan",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-3, B-4, C-1, D-2",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "Mexico — Peso; China — Yuan; Germany — Euro; Vietnam — Dong."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. मेक्सिको\nB. चीन\nC. जर्मनी\nD. वियतनाम\n1. डोंग\n2. यूरो\n3. पेसो\n4. युआन",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-3, B-4, C-1, D-2",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "मेक्सिको — पेसो; चीन — युआन; जर्मनी — यूरो; वियतनाम — डोंग।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮੈਕਸੀਕੋ\nB. ਚੀਨ\nC. ਜਰਮਨੀ\nD. ਵੀਅਤਨਾਮ\n1. ਡੌਂਗ\n2. ਯੂਰੋ\n3. ਪੇਸੋ\n4. ਯੁਆਨ",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-3, B-1, C-2, D-4",
+     "A-3, B-4, C-1, D-2",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "ਮੈਕਸੀਕੋ — ਪੇਸੋ; ਚੀਨ — ਯੁਆਨ; ਜਰਮਨੀ — ਯੂਰੋ; ਵੀਅਤਨਾਮ — ਡੌਂਗ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-IRAQ-BAGHDAD": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Iraq?",
+    "options": [
+     "Baghdad",
+     "Basra",
+     "Mosul",
+     "Najaf"
+    ],
+    "explanation": "Baghdad was the capital of the Abbasid Caliphate."
+   },
+   "hi": {
+    "stem": "इराक की राजधानी क्या है?",
+    "options": [
+     "बगदाद",
+     "बसरा",
+     "मोसुल",
+     "नजफ़"
+    ],
+    "explanation": "बगदाद अब्बासी ख़िलाफ़त की राजधानी था।"
+   },
+   "pa": {
+    "stem": "ਇਰਾਕ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਬਗ਼ਦਾਦ",
+     "ਬਸਰਾ",
+     "ਮੋਸੁਲ",
+     "ਨਜਫ਼"
+    ],
+    "explanation": "ਬਗ਼ਦਾਦ ਅੱਬਾਸੀ ਖ਼ਿਲਾਫ਼ਤ ਦੀ ਰਾਜਧਾਨੀ ਸੀ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-IRAQ-BAGHDAD": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Lima is the capital of which country?",
+    "options": [
+     "Colombia",
+     "Cuba",
+     "Peru",
+     "Venezuela"
+    ],
+    "explanation": "It is a coastal city in a very dry region."
+   },
+   "hi": {
+    "stem": "लीमा किस देश की राजधानी है?",
+    "options": [
+     "कोलंबिया",
+     "क्यूबा",
+     "पेरू",
+     "वेनेज़ुएला"
+    ],
+    "explanation": "यह बहुत शुष्क क्षेत्र में बसा तटीय शहर है।"
+   },
+   "pa": {
+    "stem": "ਲੀਮਾ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਕੋਲੰਬੀਆ",
+     "ਕਿਊਬਾ",
+     "ਪੇਰੂ",
+     "ਵੈਨੇਜ਼ੁਏਲਾ"
+    ],
+    "explanation": "ਇਹ ਬਹੁਤ ਖੁਸ਼ਕ ਖੇਤਰ ਵਿੱਚ ਵਸਿਆ ਤੱਟੀ ਸ਼ਹਿਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-IRAQ-BAGHDAD": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Old name and present name of country)",
+    "options": [
+     "Ceylon — Myanmar",
+     "Southern Rhodesia — Zimbabwe",
+     "Persia — Thailand",
+     "Gold Coast — Iran"
+    ],
+    "explanation": "The correct pairs are: Southern Rhodesia — Zimbabwe; Ceylon — Sri Lanka; Persia — Iran; Gold Coast — Ghana."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (देश का पुराना और वर्तमान नाम)",
+    "options": [
+     "सीलोन — म्यांमार",
+     "दक्षिणी रोडेशिया — ज़िम्बाब्वे",
+     "फ़ारस — थाईलैंड",
+     "गोल्ड कोस्ट — ईरान"
+    ],
+    "explanation": "सही युग्म: दक्षिणी रोडेशिया — ज़िम्बाब्वे; सीलोन — श्रीलंका; फ़ारस — ईरान; गोल्ड कोस्ट — घाना।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੇਸ਼ ਦਾ ਪੁਰਾਣਾ ਅਤੇ ਮੌਜੂਦਾ ਨਾਂ)",
+    "options": [
+     "ਸੀਲੋਨ — ਮਿਆਂਮਾਰ",
+     "ਦੱਖਣੀ ਰੋਡੇਸ਼ੀਆ — ਜ਼ਿੰਬਾਬਵੇ",
+     "ਫ਼ਾਰਸ — ਥਾਈਲੈਂਡ",
+     "ਗੋਲਡ ਕੋਸਟ — ਈਰਾਨ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਦੱਖਣੀ ਰੋਡੇਸ਼ੀਆ — ਜ਼ਿੰਬਾਬਵੇ; ਸੀਲੋਨ — ਸ੍ਰੀਲੰਕਾ; ਫ਼ਾਰਸ — ਈਰਾਨ; ਗੋਲਡ ਕੋਸਟ — ਘਾਨਾ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-ETHIOPIA-ADDIS-ABABA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Ethiopia?",
+    "options": [
+     "Asmara",
+     "Djibouti",
+     "Addis Ababa",
+     "Mogadishu"
+    ],
+    "explanation": "The headquarters of the African Union is also in this city."
+   },
+   "hi": {
+    "stem": "इथियोपिया की राजधानी क्या है?",
+    "options": [
+     "अस्मारा",
+     "जिबूती",
+     "अदीस अबाबा",
+     "मोगादिशु"
+    ],
+    "explanation": "अफ्रीकी संघ का मुख्यालय भी इसी शहर में है।"
+   },
+   "pa": {
+    "stem": "ਇਥੋਪੀਆ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਅਸਮਾਰਾ",
+     "ਜਿਬੂਤੀ",
+     "ਅਦੀਸ ਅਬਾਬਾ",
+     "ਮੋਗਾਦੀਸ਼ੂ"
+    ],
+    "explanation": "ਅਫ਼ਰੀਕੀ ਸੰਘ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਵੀ ਇਸੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-ETHIOPIA-ADDIS-ABABA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Santiago is the capital of which country?",
+    "options": [
+     "Venezuela",
+     "Cuba",
+     "Chile",
+     "Colombia"
+    ],
+    "explanation": "Chile is a very long and narrow country."
+   },
+   "hi": {
+    "stem": "सैंटियागो किस देश की राजधानी है?",
+    "options": [
+     "वेनेज़ुएला",
+     "क्यूबा",
+     "चिली",
+     "कोलंबिया"
+    ],
+    "explanation": "चिली बहुत लंबा और सँकरा देश है।"
+   },
+   "pa": {
+    "stem": "ਸਾਂਤੀਆਗੋ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਵੈਨੇਜ਼ੁਏਲਾ",
+     "ਕਿਊਬਾ",
+     "ਚਿਲੀ",
+     "ਕੋਲੰਬੀਆ"
+    ],
+    "explanation": "ਚਿਲੀ ਬਹੁਤ ਲੰਮਾ ਅਤੇ ਤੰਗ ਦੇਸ਼ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-ETHIOPIA-ADDIS-ABABA": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. United Kingdom\nB. Malaysia\nC. Iraq\nD. Uganda\n1. Kampala\n2. Baghdad\n3. London\n4. Kuala Lumpur",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "United Kingdom — London; Malaysia — Kuala Lumpur; Iraq — Baghdad; Uganda — Kampala."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. यूनाइटेड किंगडम\nB. मलेशिया\nC. इराक\nD. युगांडा\n1. कंपाला\n2. बगदाद\n3. लंदन\n4. कुआलालंपुर",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "यूनाइटेड किंगडम — लंदन; मलेशिया — कुआलालंपुर; इराक — बगदाद; युगांडा — कंपाला।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ\nB. ਮਲੇਸ਼ੀਆ\nC. ਇਰਾਕ\nD. ਯੂਗਾਂਡਾ\n1. ਕੰਪਾਲਾ\n2. ਬਗ਼ਦਾਦ\n3. ਲੰਡਨ\n4. ਕੁਆਲਾਲੰਪੁਰ",
+    "options": [
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-4, C-2, D-1",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-4, C-3, D-1"
+    ],
+    "explanation": "ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ — ਲੰਡਨ; ਮਲੇਸ਼ੀਆ — ਕੁਆਲਾਲੰਪੁਰ; ਇਰਾਕ — ਬਗ਼ਦਾਦ; ਯੂਗਾਂਡਾ — ਕੰਪਾਲਾ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-KENYA-NAIROBI": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Kenya?",
+    "options": [
+     "Nairobi",
+     "Mombasa",
+     "Kisumu",
+     "Kampala"
+    ],
+    "explanation": "The headquarters of the United Nations Environment Programme is also here."
+   },
+   "hi": {
+    "stem": "केन्या की राजधानी क्या है?",
+    "options": [
+     "नैरोबी",
+     "मोम्बासा",
+     "किसुमू",
+     "कंपाला"
+    ],
+    "explanation": "संयुक्त राष्ट्र पर्यावरण कार्यक्रम का मुख्यालय भी यहीं है।"
+   },
+   "pa": {
+    "stem": "ਕੀਨੀਆ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਨੈਰੋਬੀ",
+     "ਮੋਮਬਾਸਾ",
+     "ਕਿਸੁਮੂ",
+     "ਕੰਪਾਲਾ"
+    ],
+    "explanation": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਵਾਤਾਵਰਨ ਪ੍ਰੋਗਰਾਮ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਵੀ ਇੱਥੇ ਹੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-KENYA-NAIROBI": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Bogotá is the capital of which country?",
+    "options": [
+     "Colombia",
+     "Peru",
+     "Venezuela",
+     "Zimbabwe"
+    ],
+    "explanation": "It lies about 2,600 m above sea level in the Andes."
+   },
+   "hi": {
+    "stem": "बोगोटा किस देश की राजधानी है?",
+    "options": [
+     "कोलंबिया",
+     "पेरू",
+     "वेनेज़ुएला",
+     "ज़िम्बाब्वे"
+    ],
+    "explanation": "यह एंडीज़ में समुद्र तल से लगभग 2,600 मीटर ऊँचा है।"
+   },
+   "pa": {
+    "stem": "ਬੋਗੋਟਾ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਕੋਲੰਬੀਆ",
+     "ਪੇਰੂ",
+     "ਵੈਨੇਜ਼ੁਏਲਾ",
+     "ਜ਼ਿੰਬਾਬਵੇ"
+    ],
+    "explanation": "ਇਹ ਐਂਡੀਜ਼ ਵਿੱਚ ਸਮੁੰਦਰ ਤਲ ਤੋਂ ਲਗਭਗ 2,600 ਮੀਟਰ ਉੱਚਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-KENYA-NAIROBI": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Australia\nB. Thailand\nC. Canada\nD. Norway\n1. Land of White Elephants\n2. Land of the Midnight Sun\n3. Land of the Kangaroo\n4. Land of the Maple Leaf",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "Australia — Land of the Kangaroo; Thailand — Land of White Elephants; Canada — Land of the Maple Leaf; Norway — Land of the Midnight Sun."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ऑस्ट्रेलिया\nB. थाईलैंड\nC. कनाडा\nD. नॉर्वे\n1. सफ़ेद हाथियों की भूमि\n2. मध्यरात्रि के सूर्य का देश\n3. कंगारुओं का देश\n4. मैपल के पत्ते का देश",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "ऑस्ट्रेलिया — कंगारुओं का देश; थाईलैंड — सफ़ेद हाथियों की भूमि; कनाडा — मैपल के पत्ते का देश; नॉर्वे — मध्यरात्रि के सूर्य का देश।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਆਸਟਰੇਲੀਆ\nB. ਥਾਈਲੈਂਡ\nC. ਕੈਨੇਡਾ\nD. ਨਾਰਵੇ\n1. ਚਿੱਟੇ ਹਾਥੀਆਂ ਦੀ ਧਰਤੀ\n2. ਅੱਧੀ ਰਾਤ ਦੇ ਸੂਰਜ ਦਾ ਦੇਸ਼\n3. ਕੰਗਾਰੂਆਂ ਦਾ ਦੇਸ਼\n4. ਮੈਪਲ ਦੇ ਪੱਤੇ ਦਾ ਦੇਸ਼",
+    "options": [
+     "A-1, B-3, C-2, D-4",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "ਆਸਟਰੇਲੀਆ — ਕੰਗਾਰੂਆਂ ਦਾ ਦੇਸ਼; ਥਾਈਲੈਂਡ — ਚਿੱਟੇ ਹਾਥੀਆਂ ਦੀ ਧਰਤੀ; ਕੈਨੇਡਾ — ਮੈਪਲ ਦੇ ਪੱਤੇ ਦਾ ਦੇਸ਼; ਨਾਰਵੇ — ਅੱਧੀ ਰਾਤ ਦੇ ਸੂਰਜ ਦਾ ਦੇਸ਼।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-NIGERIA-ABUJA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of Nigeria?",
+    "options": [
+     "Lagos",
+     "Kano",
+     "Abuja",
+     "Ibadan"
+    ],
+    "explanation": "Lagos was the capital until 1991."
+   },
+   "hi": {
+    "stem": "नाइजीरिया की राजधानी क्या है?",
+    "options": [
+     "लागोस",
+     "कानो",
+     "अबुजा",
+     "इबादान"
+    ],
+    "explanation": "1991 तक लागोस राजधानी था।"
+   },
+   "pa": {
+    "stem": "ਨਾਈਜੀਰੀਆ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਲਾਗੋਸ",
+     "ਕਾਨੋ",
+     "ਅਬੂਜਾ",
+     "ਇਬਾਦਾਨ"
+    ],
+    "explanation": "1991 ਤੱਕ ਲਾਗੋਸ ਰਾਜਧਾਨੀ ਸੀ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-NIGERIA-ABUJA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Caracas is the capital of which country?",
+    "options": [
+     "Venezuela",
+     "Chile",
+     "Colombia",
+     "Austria"
+    ],
+    "explanation": "The country has very large oil reserves."
+   },
+   "hi": {
+    "stem": "कराकस किस देश की राजधानी है?",
+    "options": [
+     "वेनेज़ुएला",
+     "चिली",
+     "कोलंबिया",
+     "ऑस्ट्रिया"
+    ],
+    "explanation": "इस देश में बहुत बड़े तेल भंडार हैं।"
+   },
+   "pa": {
+    "stem": "ਕਰਾਕਾਸ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਵੈਨੇਜ਼ੁਏਲਾ",
+     "ਚਿਲੀ",
+     "ਕੋਲੰਬੀਆ",
+     "ਆਸਟਰੀਆ"
+    ],
+    "explanation": "ਇਸ ਦੇਸ਼ ਵਿੱਚ ਬਹੁਤ ਵੱਡੇ ਤੇਲ ਭੰਡਾਰ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-NIGERIA-ABUJA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Country and capital)",
+    "options": [
+     "Poland — Minsk",
+     "Italy — Oslo",
+     "Romania — Rome",
+     "Finland — Helsinki"
+    ],
+    "explanation": "The correct pairs are: Finland — Helsinki; Poland — Warsaw; Italy — Rome; Romania — Bucharest."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (देश और राजधानी)",
+    "options": [
+     "पोलैंड — मिन्स्क",
+     "इटली — ओस्लो",
+     "रोमानिया — रोम",
+     "फ़िनलैंड — हेलसिंकी"
+    ],
+    "explanation": "सही युग्म: फ़िनलैंड — हेलसिंकी; पोलैंड — वारसॉ; इटली — रोम; रोमानिया — बुख़ारेस्ट।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੇਸ਼ ਅਤੇ ਰਾਜਧਾਨੀ)",
+    "options": [
+     "ਪੋਲੈਂਡ — ਮਿੰਸਕ",
+     "ਇਟਲੀ — ਓਸਲੋ",
+     "ਰੋਮਾਨੀਆ — ਰੋਮ",
+     "ਫਿਨਲੈਂਡ — ਹੇਲਸਿੰਕੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਫਿਨਲੈਂਡ — ਹੇਲਸਿੰਕੀ; ਪੋਲੈਂਡ — ਵਾਰਸਾ; ਇਟਲੀ — ਰੋਮ; ਰੋਮਾਨੀਆ — ਬੁਖਾਰੈਸਟ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-COUNTRYTOCAPITAL-NEW-ZEALAND-WELLINGTON": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "What is the capital of New Zealand?",
+    "options": [
+     "Auckland",
+     "Christchurch",
+     "Hamilton",
+     "Wellington"
+    ],
+    "explanation": "Auckland is the largest city of the country."
+   },
+   "hi": {
+    "stem": "न्यूज़ीलैंड की राजधानी क्या है?",
+    "options": [
+     "ऑकलैंड",
+     "क्राइस्टचर्च",
+     "हैमिल्टन",
+     "वेलिंगटन"
+    ],
+    "explanation": "ऑकलैंड देश का सबसे बड़ा शहर है।"
+   },
+   "pa": {
+    "stem": "ਨਿਊਜ਼ੀਲੈਂਡ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਆਕਲੈਂਡ",
+     "ਕ੍ਰਾਈਸਟਚਰਚ",
+     "ਹੈਮਿਲਟਨ",
+     "ਵੈਲਿੰਗਟਨ"
+    ],
+    "explanation": "ਆਕਲੈਂਡ ਦੇਸ਼ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-CAPITALTOCOUNTRY-NEW-ZEALAND-WELLINGTON": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Havana is the capital of which country?",
+    "options": [
+     "Chile",
+     "Peru",
+     "Mongolia",
+     "Cuba"
+    ],
+    "explanation": "Cuba is the largest island of the Caribbean Sea."
+   },
+   "hi": {
+    "stem": "हवाना किस देश की राजधानी है?",
+    "options": [
+     "चिली",
+     "पेरू",
+     "मंगोलिया",
+     "क्यूबा"
+    ],
+    "explanation": "क्यूबा कैरेबियन सागर का सबसे बड़ा द्वीप है।"
+   },
+   "pa": {
+    "stem": "ਹਵਾਨਾ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਚਿਲੀ",
+     "ਪੇਰੂ",
+     "ਮੰਗੋਲੀਆ",
+     "ਕਿਊਬਾ"
+    ],
+    "explanation": "ਕਿਊਬਾ ਕੈਰੇਬੀਅਨ ਸਾਗਰ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਟਾਪੂ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP022-Q-VP01-MATCHEDPAIR-NEW-ZEALAND-WELLINGTON": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Country and currency)",
+    "options": [
+     "Japan — Dong",
+     "Hungary — Euro",
+     "Ethiopia — Birr",
+     "Mexico — Yuan"
+    ],
+    "explanation": "The correct pairs are: Ethiopia — Birr; Japan — Yen; Hungary — Forint; Mexico — Peso."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (देश और मुद्रा)",
+    "options": [
+     "जापान — डोंग",
+     "हंगरी — यूरो",
+     "इथियोपिया — बिर्र",
+     "मेक्सिको — युआन"
+    ],
+    "explanation": "सही युग्म: इथियोपिया — बिर्र; जापान — येन; हंगरी — फ़ोरिंट; मेक्सिको — पेसो।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੇਸ਼ ਅਤੇ ਕਰੰਸੀ)",
+    "options": [
+     "ਜਪਾਨ — ਡੌਂਗ",
+     "ਹੰਗਰੀ — ਯੂਰੋ",
+     "ਇਥੋਪੀਆ — ਬਿਰ",
+     "ਮੈਕਸੀਕੋ — ਯੁਆਨ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਇਥੋਪੀਆ — ਬਿਰ; ਜਪਾਨ — ਯੇਨ; ਹੰਗਰੀ — ਫੋਰਿੰਟ; ਮੈਕਸੀਕੋ — ਪੇਸੋ।"
+   }
+  }
+ },
+ "WGE-001-CP021-Q-VP01-DESERT-SAHARA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which desert covers large parts of Algeria, Libya and Egypt?",
+    "options": [
+     "Sahara",
+     "Kalahari",
+     "Namib",
+     "Sonoran"
+    ],
+    "explanation": "It stretches from the Atlantic Ocean to the Red Sea."
+   },
+   "hi": {
+    "stem": "अल्जीरिया, लीबिया और मिस्र के बड़े भाग में कौन-सा मरुस्थल है?",
+    "options": [
+     "सहारा",
+     "कालाहारी",
+     "नामीब",
+     "सोनोरन"
+    ],
+    "explanation": "यह अटलांटिक महासागर से लाल सागर तक फैला है।"
+   },
+   "pa": {
+    "stem": "ਅਲਜੀਰੀਆ, ਲੀਬੀਆ ਅਤੇ ਮਿਸਰ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ ਕਿਹੜਾ ਮਾਰੂਥਲ ਹੈ?",
+    "options": [
+     "ਸਹਾਰਾ",
+     "ਕਾਲਾਹਾਰੀ",
+     "ਨਾਮੀਬ",
+     "ਸੋਨੋਰਨ"
+    ],
+    "explanation": "ਇਹ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਤੋਂ ਲਾਲ ਸਾਗਰ ਤੱਕ ਫੈਲਿਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP021-Q-VP01-DESERT-GOBI": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of these Asian deserts has very cold winters?",
+    "options": [
+     "Thar",
+     "Arabian Desert",
+     "Rub al Khali",
+     "Gobi"
+    ],
+    "explanation": "It lies far inland on a high plateau, where winter temperatures fall far below 0°C."
+   },
+   "hi": {
+    "stem": "एशिया के इन मरुस्थलों में से किसमें शीत ऋतु बहुत ठंडी होती है?",
+    "options": [
+     "थार",
+     "अरब मरुस्थल",
+     "रब-अल-ख़ाली",
+     "गोबी"
+    ],
+    "explanation": "यह समुद्र से बहुत दूर ऊँचे पठार पर है, जहाँ शीत ऋतु में तापमान 0°C से बहुत नीचे चला जाता है।"
+   },
+   "pa": {
+    "stem": "ਏਸ਼ੀਆ ਦੇ ਇਹਨਾਂ ਮਾਰੂਥਲਾਂ ਵਿੱਚੋਂ ਕਿਸ ਵਿੱਚ ਸਰਦੀਆਂ ਬਹੁਤ ਠੰਢੀਆਂ ਹੁੰਦੀਆਂ ਹਨ?",
+    "options": [
+     "ਥਾਰ",
+     "ਅਰਬ ਮਾਰੂਥਲ",
+     "ਰੁਬ-ਅਲ-ਖ਼ਾਲੀ",
+     "ਗੋਬੀ"
+    ],
+    "explanation": "ਇਹ ਸਮੁੰਦਰ ਤੋਂ ਬਹੁਤ ਦੂਰ ਉੱਚੇ ਪਠਾਰ ਉੱਤੇ ਹੈ, ਜਿੱਥੇ ਸਰਦੀਆਂ ਵਿੱਚ ਤਾਪਮਾਨ 0°C ਤੋਂ ਬਹੁਤ ਹੇਠਾਂ ਚਲਾ ਜਾਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP021-Q-VP01-DESERT-ATACAMA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Karakum\nB. Kalahari\nC. Atacama\nD. Great Sandy Desert\n1. Chile\n2. Turkmenistan\n3. Botswana\n4. Australia",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "Karakum — Turkmenistan; Kalahari — Botswana; Atacama — Chile; Great Sandy Desert — Australia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. काराकुम\nB. कालाहारी\nC. अटाकामा\nD. ग्रेट सैंडी मरुस्थल\n1. चिली\n2. तुर्कमेनिस्तान\n3. बोत्सवाना\n4. ऑस्ट्रेलिया",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "काराकुम — तुर्कमेनिस्तान; कालाहारी — बोत्सवाना; अटाकामा — चिली; ग्रेट सैंडी मरुस्थल — ऑस्ट्रेलिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕਾਰਾਕੁਮ\nB. ਕਾਲਾਹਾਰੀ\nC. ਅਟਾਕਾਮਾ\nD. ਗ੍ਰੇਟ ਸੈਂਡੀ ਮਾਰੂਥਲ\n1. ਚਿਲੀ\n2. ਤੁਰਕਮੇਨਿਸਤਾਨ\n3. ਬੋਤਸਵਾਨਾ\n4. ਆਸਟਰੇਲੀਆ",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-2, C-1, D-4",
+     "A-2, B-3, C-1, D-4",
+     "A-4, B-1, C-2, D-3"
+    ],
+    "explanation": "ਕਾਰਾਕੁਮ — ਤੁਰਕਮੇਨਿਸਤਾਨ; ਕਾਲਾਹਾਰੀ — ਬੋਤਸਵਾਨਾ; ਅਟਾਕਾਮਾ — ਚਿਲੀ; ਗ੍ਰੇਟ ਸੈਂਡੀ ਮਾਰੂਥਲ — ਆਸਟਰੇਲੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP021-Q-VP01-DESERT-NAMIB": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Svalbard\nB. Azores\nC. Hawaii\nD. Seychelles\n1. Arctic Ocean\n2. Indian Ocean\n3. Pacific Ocean\n4. Atlantic Ocean",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "Svalbard — Arctic Ocean; Azores — Atlantic Ocean; Hawaii — Pacific Ocean; Seychelles — Indian Ocean."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. स्वालबार्ड\nB. अज़ोर्स\nC. हवाई\nD. सेशेल्स\n1. आर्कटिक महासागर\n2. हिंद महासागर\n3. प्रशांत महासागर\n4. अटलांटिक महासागर",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "स्वालबार्ड — आर्कटिक महासागर; अज़ोर्स — अटलांटिक महासागर; हवाई — प्रशांत महासागर; सेशेल्स — हिंद महासागर।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਵਾਲਬਾਰਡ\nB. ਅਜ਼ੋਰਸ\nC. ਹਵਾਈ\nD. ਸੇਸ਼ੇਲਜ਼\n1. ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ\n2. ਹਿੰਦ ਮਹਾਂਸਾਗਰ\n3. ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ\n4. ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-3, C-1, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-4, C-3, D-2"
+    ],
+    "explanation": "ਸਵਾਲਬਾਰਡ — ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ; ਅਜ਼ੋਰਸ — ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ; ਹਵਾਈ — ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ; ਸੇਸ਼ੇਲਜ਼ — ਹਿੰਦ ਮਹਾਂਸਾਗਰ।"
+   }
+  }
+ },
+ "WGE-001-CP021-Q-VP01-DESERT-ANTARCTIC": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Corsica\nB. Baffin Island\nC. Honshu\nD. Crete\n1. Greece\n2. Canada\n3. France\n4. Japan",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "Corsica — France; Baffin Island — Canada; Honshu — Japan; Crete — Greece."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. कोर्सिका\nB. बैफ़िन द्वीप\nC. होंशू\nD. क्रीट\n1. यूनान\n2. कनाडा\n3. फ्रांस\n4. जापान",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "कोर्सिका — फ्रांस; बैफ़िन द्वीप — कनाडा; होंशू — जापान; क्रीट — यूनान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕੋਰਸਿਕਾ\nB. ਬੈਫਿਨ ਟਾਪੂ\nC. ਹੋਂਸ਼ੂ\nD. ਕਰੀਟ\n1. ਯੂਨਾਨ\n2. ਕੈਨੇਡਾ\n3. ਫ਼ਰਾਂਸ\n4. ਜਪਾਨ",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-3, C-2, D-4",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "ਕੋਰਸਿਕਾ — ਫ਼ਰਾਂਸ; ਬੈਫਿਨ ਟਾਪੂ — ਕੈਨੇਡਾ; ਹੋਂਸ਼ੂ — ਜਪਾਨ; ਕਰੀਟ — ਯੂਨਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP021-Q-VP01-DESERT-KALAHARI": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Desert and country)",
+    "options": [
+     "Kalahari — Turkmenistan",
+     "Taklamakan — China",
+     "Atacama — USA",
+     "Karakum — Iran"
+    ],
+    "explanation": "The correct pairs are: Taklamakan — China; Kalahari — Botswana; Atacama — Chile; Karakum — Turkmenistan."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (मरुस्थल और देश)",
+    "options": [
+     "कालाहारी — तुर्कमेनिस्तान",
+     "तकलामकान — चीन",
+     "अटाकामा — अमेरिका",
+     "काराकुम — ईरान"
+    ],
+    "explanation": "सही युग्म: तकलामकान — चीन; कालाहारी — बोत्सवाना; अटाकामा — चिली; काराकुम — तुर्कमेनिस्तान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਮਾਰੂਥਲ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਕਾਲਾਹਾਰੀ — ਤੁਰਕਮੇਨਿਸਤਾਨ",
+     "ਤਕਲਾਮਕਾਨ — ਚੀਨ",
+     "ਅਟਾਕਾਮਾ — ਅਮਰੀਕਾ",
+     "ਕਾਰਾਕੁਮ — ਈਰਾਨ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਤਕਲਾਮਕਾਨ — ਚੀਨ; ਕਾਲਾਹਾਰੀ — ਬੋਤਸਵਾਨਾ; ਅਟਾਕਾਮਾ — ਚਿਲੀ; ਕਾਰਾਕੁਮ — ਤੁਰਕਮੇਨਿਸਤਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP021-Q-VP01-DESERT-PATAGONIAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Kathiawar\nB. Yucatán\nC. Sinai\nD. Kamchatka\n1. Mexico\n2. Russia\n3. India\n4. Egypt",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "Kathiawar — India; Yucatán — Mexico; Sinai — Egypt; Kamchatka — Russia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. काठियावाड़\nB. युकाटन\nC. सिनाई\nD. कामचटका\n1. मेक्सिको\n2. रूस\n3. भारत\n4. मिस्र",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "काठियावाड़ — भारत; युकाटन — मेक्सिको; सिनाई — मिस्र; कामचटका — रूस।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕਾਠੀਆਵਾੜ\nB. ਯੁਕਾਤਾਨ\nC. ਸਿਨਾਈ\nD. ਕਾਮਚਟਕਾ\n1. ਮੈਕਸੀਕੋ\n2. ਰੂਸ\n3. ਭਾਰਤ\n4. ਮਿਸਰ",
+    "options": [
+     "A-1, B-4, C-2, D-3",
+     "A-4, B-2, C-3, D-1",
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-3, C-1, D-2"
+    ],
+    "explanation": "ਕਾਠੀਆਵਾੜ — ਭਾਰਤ; ਯੁਕਾਤਾਨ — ਮੈਕਸੀਕੋ; ਸਿਨਾਈ — ਮਿਸਰ; ਕਾਮਚਟਕਾ — ਰੂਸ।"
+   }
+  }
+ },
+ "WGE-001-CP021-Q-VP01-DESERT-ARABIAN": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which is the largest desert in Asia?",
+    "options": [
+     "Arabian Desert",
+     "Thar Desert",
+     "Gobi Desert",
+     "Karakum Desert"
+    ],
+    "explanation": "It covers most of the Arabian Peninsula."
+   },
+   "hi": {
+    "stem": "एशिया का सबसे बड़ा मरुस्थल कौन-सा है?",
+    "options": [
+     "अरब मरुस्थल",
+     "थार मरुस्थल",
+     "गोबी मरुस्थल",
+     "काराकुम मरुस्थल"
+    ],
+    "explanation": "यह अरब प्रायद्वीप के अधिकांश भाग में फैला है।"
+   },
+   "pa": {
+    "stem": "ਏਸ਼ੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਮਾਰੂਥਲ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+     "ਅਰਬ ਮਾਰੂਥਲ",
+     "ਥਾਰ ਮਾਰੂਥਲ",
+     "ਗੋਬੀ ਮਾਰੂਥਲ",
+     "ਕਾਰਾਕੁਮ ਮਾਰੂਥਲ"
+    ],
+    "explanation": "ਇਹ ਅਰਬ ਪ੍ਰਾਇਦੀਪ ਦੇ ਬਹੁਤੇ ਹਿੱਸੇ ਵਿੱਚ ਫੈਲਿਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP021-Q-VP01-DESERT-MOJAVE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Death Valley lies in which desert?",
+    "options": [
+     "Mojave Desert",
+     "Atacama Desert",
+     "Great Victoria Desert",
+     "Namib Desert"
+    ],
+    "explanation": "It is in California, USA, and is the lowest place in North America."
+   },
+   "hi": {
+    "stem": "डेथ वैली किस मरुस्थल में है?",
+    "options": [
+     "मोजावे मरुस्थल",
+     "अटाकामा मरुस्थल",
+     "ग्रेट विक्टोरिया मरुस्थल",
+     "नामीब मरुस्थल"
+    ],
+    "explanation": "यह अमेरिका के कैलिफ़ोर्निया में है और उत्तर अमेरिका का सबसे निचला स्थान है।"
+   },
+   "pa": {
+    "stem": "ਡੈੱਥ ਵੈਲੀ ਕਿਹੜੇ ਮਾਰੂਥਲ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਮੋਹਾਵੇ ਮਾਰੂਥਲ",
+     "ਅਟਾਕਾਮਾ ਮਾਰੂਥਲ",
+     "ਗ੍ਰੇਟ ਵਿਕਟੋਰੀਆ ਮਾਰੂਥਲ",
+     "ਨਾਮੀਬ ਮਾਰੂਥਲ"
+    ],
+    "explanation": "ਇਹ ਅਮਰੀਕਾ ਦੇ ਕੈਲੀਫੋਰਨੀਆ ਵਿੱਚ ਹੈ ਅਤੇ ਉੱਤਰੀ ਅਮਰੀਕਾ ਦੀ ਸਭ ਤੋਂ ਨੀਵੀਂ ਥਾਂ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP021-Q-VP01-DESERT-SONORAN": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Atacama\nB. Dasht-e Lut\nC. Kalahari\nD. Great Sandy Desert\n1. Iran\n2. Chile\n3. Australia\n4. Botswana",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-3, C-4, D-1"
+    ],
+    "explanation": "Atacama — Chile; Dasht-e Lut — Iran; Kalahari — Botswana; Great Sandy Desert — Australia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. अटाकामा\nB. दश्त-ए-लूत\nC. कालाहारी\nD. ग्रेट सैंडी मरुस्थल\n1. ईरान\n2. चिली\n3. ऑस्ट्रेलिया\n4. बोत्सवाना",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-3, C-4, D-1"
+    ],
+    "explanation": "अटाकामा — चिली; दश्त-ए-लूत — ईरान; कालाहारी — बोत्सवाना; ग्रेट सैंडी मरुस्थल — ऑस्ट्रेलिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਅਟਾਕਾਮਾ\nB. ਦਸ਼ਤ-ਏ-ਲੂਤ\nC. ਕਾਲਾਹਾਰੀ\nD. ਗ੍ਰੇਟ ਸੈਂਡੀ ਮਾਰੂਥਲ\n1. ਈਰਾਨ\n2. ਚਿਲੀ\n3. ਆਸਟਰੇਲੀਆ\n4. ਬੋਤਸਵਾਨਾ",
+    "options": [
+     "A-2, B-1, C-4, D-3",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-2, B-3, C-4, D-1"
+    ],
+    "explanation": "ਅਟਾਕਾਮਾ — ਚਿਲੀ; ਦਸ਼ਤ-ਏ-ਲੂਤ — ਈਰਾਨ; ਕਾਲਾਹਾਰੀ — ਬੋਤਸਵਾਨਾ; ਗ੍ਰੇਟ ਸੈਂਡੀ ਮਾਰੂਥਲ — ਆਸਟਰੇਲੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP021-Q-VP01-DESERT-CHIHUAHUAN": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Island and country)",
+    "options": [
+     "Crete — Greece",
+     "Tasmania — Tanzania",
+     "Zanzibar — Japan",
+     "Honshu — Italy"
+    ],
+    "explanation": "The correct pairs are: Crete — Greece; Tasmania — Australia; Zanzibar — Tanzania; Honshu — Japan."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (द्वीप और देश)",
+    "options": [
+     "क्रीट — यूनान",
+     "तस्मानिया — तंज़ानिया",
+     "ज़ंज़ीबार — जापान",
+     "होंशू — इटली"
+    ],
+    "explanation": "सही युग्म: क्रीट — यूनान; तस्मानिया — ऑस्ट्रेलिया; ज़ंज़ीबार — तंज़ानिया; होंशू — जापान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਟਾਪੂ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਕਰੀਟ — ਯੂਨਾਨ",
+     "ਤਸਮਾਨੀਆ — ਤਨਜ਼ਾਨੀਆ",
+     "ਜ਼ਾਂਜ਼ੀਬਾਰ — ਜਪਾਨ",
+     "ਹੋਂਸ਼ੂ — ਇਟਲੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕਰੀਟ — ਯੂਨਾਨ; ਤਸਮਾਨੀਆ — ਆਸਟਰੇਲੀਆ; ਜ਼ਾਂਜ਼ੀਬਾਰ — ਤਨਜ਼ਾਨੀਆ; ਹੋਂਸ਼ੂ — ਜਪਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP021-Q-VP01-DESERT-GREAT-VICTORIA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which is the largest desert in Australia?",
+    "options": [
+     "Gibson Desert",
+     "Simpson Desert",
+     "Great Victoria Desert",
+     "Tanami Desert"
+    ],
+    "explanation": "It lies in Western Australia and South Australia."
+   },
+   "hi": {
+    "stem": "ऑस्ट्रेलिया का सबसे बड़ा मरुस्थल कौन-सा है?",
+    "options": [
+     "गिब्सन मरुस्थल",
+     "सिम्पसन मरुस्थल",
+     "ग्रेट विक्टोरिया मरुस्थल",
+     "तनामी मरुस्थल"
+    ],
+    "explanation": "यह पश्चिमी ऑस्ट्रेलिया और दक्षिण ऑस्ट्रेलिया राज्यों में है।"
+   },
+   "pa": {
+    "stem": "ਆਸਟਰੇਲੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਮਾਰੂਥਲ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+     "ਗਿਬਸਨ ਮਾਰੂਥਲ",
+     "ਸਿੰਪਸਨ ਮਾਰੂਥਲ",
+     "ਗ੍ਰੇਟ ਵਿਕਟੋਰੀਆ ਮਾਰੂਥਲ",
+     "ਤਨਾਮੀ ਮਾਰੂਥਲ"
+    ],
+    "explanation": "ਇਹ ਪੱਛਮੀ ਆਸਟਰੇਲੀਆ ਅਤੇ ਦੱਖਣੀ ਆਸਟਰੇਲੀਆ ਰਾਜਾਂ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP021-Q-VP01-DESERT-TAKLAMAKAN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which desert lies in the Tarim Basin of western China?",
+    "options": [
+     "Karakum",
+     "Taklamakan",
+     "Kyzylkum",
+     "Thar"
+    ],
+    "explanation": "The branches of the old Silk Road passed along its northern and southern edges."
+   },
+   "hi": {
+    "stem": "पश्चिमी चीन के तारिम बेसिन में कौन-सा मरुस्थल है?",
+    "options": [
+     "काराकुम",
+     "तकलामकान",
+     "किज़िलकुम",
+     "थार"
+    ],
+    "explanation": "पुराने रेशम मार्ग की शाखाएँ इसके उत्तरी और दक्षिणी किनारों से गुज़रती थीं।"
+   },
+   "pa": {
+    "stem": "ਪੱਛਮੀ ਚੀਨ ਦੇ ਤਾਰਿਮ ਬੇਸਿਨ ਵਿੱਚ ਕਿਹੜਾ ਮਾਰੂਥਲ ਹੈ?",
+    "options": [
+     "ਕਾਰਾਕੁਮ",
+     "ਤਕਲਾਮਕਾਨ",
+     "ਕਿਜ਼ਿਲਕੁਮ",
+     "ਥਾਰ"
+    ],
+    "explanation": "ਪੁਰਾਣੇ ਰੇਸ਼ਮ ਮਾਰਗ ਦੀਆਂ ਸ਼ਾਖਾਵਾਂ ਇਸ ਦੇ ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਕਿਨਾਰਿਆਂ ਤੋਂ ਲੰਘਦੀਆਂ ਸਨ।"
+   }
+  }
+ },
+ "WGE-001-CP021-Q-VP01-DESERT-RUB-AL-KHALI": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which sand desert is known as the 'Empty Quarter'?",
+    "options": [
+     "Taklamakan",
+     "Rub al Khali",
+     "Sonoran",
+     "Kalahari"
+    ],
+    "explanation": "It lies in the southern part of the Arabian Peninsula."
+   },
+   "hi": {
+    "stem": "किस रेतीले मरुस्थल को 'एम्प्टी क्वार्टर' (खाली भाग) कहा जाता है?",
+    "options": [
+     "तकलामकान",
+     "रब-अल-ख़ाली",
+     "सोनोरन",
+     "कालाहारी"
+    ],
+    "explanation": "यह अरब प्रायद्वीप के दक्षिणी भाग में है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਰੇਤਲੇ ਮਾਰੂਥਲ ਨੂੰ 'ਐਂਪਟੀ ਕੁਆਰਟਰ' (ਖ਼ਾਲੀ ਹਿੱਸਾ) ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਤਕਲਾਮਕਾਨ",
+     "ਰੁਬ-ਅਲ-ਖ਼ਾਲੀ",
+     "ਸੋਨੋਰਨ",
+     "ਕਾਲਾਹਾਰੀ"
+    ],
+    "explanation": "ਇਹ ਅਰਬ ਪ੍ਰਾਇਦੀਪ ਦੇ ਦੱਖਣੀ ਹਿੱਸੇ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-IDENTIFY-EAST-ASIA-MONGOLIA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which landlocked country lies between Russia and China?",
+    "options": [
+     "Mongolia",
+     "Nepal",
+     "Laos",
+     "Uzbekistan"
+    ],
+    "explanation": "It is one of the most thinly populated countries in the world."
+   },
+   "hi": {
+    "stem": "रूस और चीन के बीच कौन-सा स्थलरुद्ध देश है?",
+    "options": [
+     "मंगोलिया",
+     "नेपाल",
+     "लाओस",
+     "उज़्बेकिस्तान"
+    ],
+    "explanation": "यह विश्व के सबसे कम घनी आबादी वाले देशों में से एक है।"
+   },
+   "pa": {
+    "stem": "ਰੂਸ ਅਤੇ ਚੀਨ ਵਿਚਕਾਰ ਜ਼ਮੀਨ ਨਾਲ ਘਿਰਿਆ ਕਿਹੜਾ ਦੇਸ਼ ਹੈ?",
+    "options": [
+     "ਮੰਗੋਲੀਆ",
+     "ਨੇਪਾਲ",
+     "ਲਾਓਸ",
+     "ਉਜ਼ਬੇਕਿਸਤਾਨ"
+    ],
+    "explanation": "ਇਹ ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਵਿਰਲੀ ਆਬਾਦੀ ਵਾਲੇ ਦੇਸ਼ਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-MATCH-EAST-ASIA-MONGOLIA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Shinano\nB. Han\nC. Irrawaddy\nD. Yangtze\n1. Myanmar\n2. China\n3. Japan\n4. South Korea",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "Shinano — Japan; Han — South Korea; Irrawaddy — Myanmar; Yangtze — China."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. शिनानो\nB. हान\nC. इरावदी\nD. यांग्त्सी\n1. म्यांमार\n2. चीन\n3. जापान\n4. दक्षिण कोरिया",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "शिनानो — जापान; हान — दक्षिण कोरिया; इरावदी — म्यांमार; यांग्त्सी — चीन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸ਼ਿਨਾਨੋ\nB. ਹਾਨ\nC. ਇਰਾਵਦੀ\nD. ਯਾਂਗਤਸੀ\n1. ਮਿਆਂਮਾਰ\n2. ਚੀਨ\n3. ਜਪਾਨ\n4. ਦੱਖਣੀ ਕੋਰੀਆ",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-1, C-4, D-3",
+     "A-3, B-2, C-4, D-1",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ਸ਼ਿਨਾਨੋ — ਜਪਾਨ; ਹਾਨ — ਦੱਖਣੀ ਕੋਰੀਆ; ਇਰਾਵਦੀ — ਮਿਆਂਮਾਰ; ਯਾਂਗਤਸੀ — ਚੀਨ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-IDENTIFY-EAST-ASIA-LAOS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which is the only landlocked country of Southeast Asia?",
+    "options": [
+     "Cambodia",
+     "Vietnam",
+     "Thailand",
+     "Laos"
+    ],
+    "explanation": "It is surrounded by China, Myanmar, Thailand, Cambodia and Vietnam."
+   },
+   "hi": {
+    "stem": "दक्षिण-पूर्व एशिया का एकमात्र स्थलरुद्ध देश कौन-सा है?",
+    "options": [
+     "कंबोडिया",
+     "वियतनाम",
+     "थाईलैंड",
+     "लाओस"
+    ],
+    "explanation": "यह चीन, म्यांमार, थाईलैंड, कंबोडिया और वियतनाम से घिरा है।"
+   },
+   "pa": {
+    "stem": "ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ ਦੇ ਕਿਹੜੇ ਦੇਸ਼ ਨੂੰ ਕੋਈ ਸਮੁੰਦਰੀ ਤੱਟ ਨਹੀਂ ਲੱਗਦਾ?",
+    "options": [
+     "ਕੰਬੋਡੀਆ",
+     "ਵੀਅਤਨਾਮ",
+     "ਥਾਈਲੈਂਡ",
+     "ਲਾਓਸ"
+    ],
+    "explanation": "ਇਹ ਚੀਨ, ਮਿਆਂਮਾਰ, ਥਾਈਲੈਂਡ, ਕੰਬੋਡੀਆ ਅਤੇ ਵੀਅਤਨਾਮ ਨਾਲ ਘਿਰਿਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-MATCH-EAST-ASIA-LAOS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Tajikistan\nB. Turkmenistan\nC. Kyrgyzstan\nD. Uzbekistan\n1. Bishkek\n2. Ashgabat\n3. Tashkent\n4. Dushanbe",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-2, C-1, D-3",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "Tajikistan — Dushanbe; Turkmenistan — Ashgabat; Kyrgyzstan — Bishkek; Uzbekistan — Tashkent."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ताजिकिस्तान\nB. तुर्कमेनिस्तान\nC. किर्गिज़स्तान\nD. उज़्बेकिस्तान\n1. बिश्केक\n2. अश्गाबात\n3. ताशकंद\n4. दुशांबे",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-2, C-1, D-3",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "ताजिकिस्तान — दुशांबे; तुर्कमेनिस्तान — अश्गाबात; किर्गिज़स्तान — बिश्केक; उज़्बेकिस्तान — ताशकंद।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਤਾਜਿਕਿਸਤਾਨ\nB. ਤੁਰਕਮੇਨਿਸਤਾਨ\nC. ਕਿਰਗਿਜ਼ਸਤਾਨ\nD. ਉਜ਼ਬੇਕਿਸਤਾਨ\n1. ਬਿਸ਼ਕੇਕ\n2. ਅਸ਼ਗਾਬਾਤ\n3. ਤਾਸ਼ਕੰਦ\n4. ਦੁਸ਼ਾਂਬੇ",
+    "options": [
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-2, C-1, D-3",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "ਤਾਜਿਕਿਸਤਾਨ — ਦੁਸ਼ਾਂਬੇ; ਤੁਰਕਮੇਨਿਸਤਾਨ — ਅਸ਼ਗਾਬਾਤ; ਕਿਰਗਿਜ਼ਸਤਾਨ — ਬਿਸ਼ਕੇਕ; ਉਜ਼ਬੇਕਿਸਤਾਨ — ਤਾਸ਼ਕੰਦ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-IDENTIFY-EAST-ASIA-KAZAKHSTAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The Baikonur Cosmodrome, used by Russia for space launches, is in which country?",
+    "options": [
+     "Uzbekistan",
+     "Mongolia",
+     "Kazakhstan",
+     "Kyrgyzstan"
+    ],
+    "explanation": "Yuri Gagarin's flight started from here in 1961."
+   },
+   "hi": {
+    "stem": "रूस द्वारा अंतरिक्ष प्रक्षेपण के लिए प्रयुक्त बैकोनूर कॉस्मोड्रोम किस देश में है?",
+    "options": [
+     "उज़्बेकिस्तान",
+     "मंगोलिया",
+     "कज़ाख़स्तान",
+     "किर्गिज़स्तान"
+    ],
+    "explanation": "1961 में यूरी गगारिन की उड़ान यहीं से शुरू हुई थी।"
+   },
+   "pa": {
+    "stem": "ਰੂਸ ਵੱਲੋਂ ਪੁਲਾੜ ਉਡਾਣਾਂ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਬੈਕਾਨੂਰ ਕੇਂਦਰ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਉਜ਼ਬੇਕਿਸਤਾਨ",
+     "ਮੰਗੋਲੀਆ",
+     "ਕਜ਼ਾਖ਼ਸਤਾਨ",
+     "ਕਿਰਗਿਜ਼ਸਤਾਨ"
+    ],
+    "explanation": "1961 ਵਿੱਚ ਯੂਰੀ ਗਾਗਾਰਿਨ ਦੀ ਉਡਾਣ ਇੱਥੋਂ ਹੀ ਸ਼ੁਰੂ ਹੋਈ ਸੀ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-MATCH-EAST-ASIA-KAZAKHSTAN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Central Asian country and capital)",
+    "options": [
+     "Tajikistan — Ashgabat",
+     "Uzbekistan — Tashkent",
+     "Kazakhstan — Bishkek",
+     "Kyrgyzstan — Dushanbe"
+    ],
+    "explanation": "The correct pairs are: Uzbekistan — Tashkent; Tajikistan — Dushanbe; Kazakhstan — Astana; Kyrgyzstan — Bishkek."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (मध्य एशियाई देश और राजधानी)",
+    "options": [
+     "ताजिकिस्तान — अश्गाबात",
+     "उज़्बेकिस्तान — ताशकंद",
+     "कज़ाख़स्तान — बिश्केक",
+     "किर्गिज़स्तान — दुशांबे"
+    ],
+    "explanation": "सही युग्म: उज़्बेकिस्तान — ताशकंद; ताजिकिस्तान — दुशांबे; कज़ाख़स्तान — अस्ताना; किर्गिज़स्तान — बिश्केक।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਮੱਧ ਏਸ਼ੀਆਈ ਦੇਸ਼ ਅਤੇ ਰਾਜਧਾਨੀ)",
+    "options": [
+     "ਤਾਜਿਕਿਸਤਾਨ — ਅਸ਼ਗਾਬਾਤ",
+     "ਉਜ਼ਬੇਕਿਸਤਾਨ — ਤਾਸ਼ਕੰਦ",
+     "ਕਜ਼ਾਖ਼ਸਤਾਨ — ਬਿਸ਼ਕੇਕ",
+     "ਕਿਰਗਿਜ਼ਸਤਾਨ — ਦੁਸ਼ਾਂਬੇ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਉਜ਼ਬੇਕਿਸਤਾਨ — ਤਾਸ਼ਕੰਦ; ਤਾਜਿਕਿਸਤਾਨ — ਦੁਸ਼ਾਂਬੇ; ਕਜ਼ਾਖ਼ਸਤਾਨ — ਅਸਤਾਨਾ; ਕਿਰਗਿਜ਼ਸਤਾਨ — ਬਿਸ਼ਕੇਕ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-IDENTIFY-EAST-ASIA-VIETNAM": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Ho Chi Minh City, earlier called Saigon, is in which country?",
+    "options": [
+     "Thailand",
+     "Vietnam",
+     "Laos",
+     "Myanmar"
+    ],
+    "explanation": "It is the largest city of the country. The capital is Hanoi."
+   },
+   "hi": {
+    "stem": "पहले साइगॉन कहलाने वाला हो ची मिन्ह शहर किस देश में है?",
+    "options": [
+     "थाईलैंड",
+     "वियतनाम",
+     "लाओस",
+     "म्यांमार"
+    ],
+    "explanation": "यह देश का सबसे बड़ा शहर है। राजधानी हनोई है।"
+   },
+   "pa": {
+    "stem": "ਪਹਿਲਾਂ ਸਾਇਗੌਨ ਅਖਵਾਉਂਦਾ ਹੋ ਚੀ ਮਿਨ ਸ਼ਹਿਰ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਥਾਈਲੈਂਡ",
+     "ਵੀਅਤਨਾਮ",
+     "ਲਾਓਸ",
+     "ਮਿਆਂਮਾਰ"
+    ],
+    "explanation": "ਇਹ ਦੇਸ਼ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਹੈ। ਰਾਜਧਾਨੀ ਹਨੋਈ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-MATCH-EAST-ASIA-VIETNAM": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (River and country: East and Southeast Asia)",
+    "options": [
+     "Irrawaddy — Myanmar",
+     "Yangtze — Japan",
+     "Chao Phraya — South Korea",
+     "Shinano — Thailand"
+    ],
+    "explanation": "The correct pairs are: Irrawaddy — Myanmar; Yangtze — China; Chao Phraya — Thailand; Shinano — Japan."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (नदी और देश: पूर्वी और दक्षिण-पूर्व एशिया)",
+    "options": [
+     "इरावदी — म्यांमार",
+     "यांग्त्सी — जापान",
+     "चाओ फ्राया — दक्षिण कोरिया",
+     "शिनानो — थाईलैंड"
+    ],
+    "explanation": "सही युग्म: इरावदी — म्यांमार; यांग्त्सी — चीन; चाओ फ्राया — थाईलैंड; शिनानो — जापान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦਰਿਆ ਅਤੇ ਦੇਸ਼: ਪੂਰਬੀ ਅਤੇ ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ)",
+    "options": [
+     "ਇਰਾਵਦੀ — ਮਿਆਂਮਾਰ",
+     "ਯਾਂਗਤਸੀ — ਜਪਾਨ",
+     "ਚਾਓ ਫਰਾਇਆ — ਦੱਖਣੀ ਕੋਰੀਆ",
+     "ਸ਼ਿਨਾਨੋ — ਥਾਈਲੈਂਡ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਇਰਾਵਦੀ — ਮਿਆਂਮਾਰ; ਯਾਂਗਤਸੀ — ਚੀਨ; ਚਾਓ ਫਰਾਇਆ — ਥਾਈਲੈਂਡ; ਸ਼ਿਨਾਨੋ — ਜਪਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-IDENTIFY-EAST-ASIA-TIBETAN-PLATEAU": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Lhasa is the chief city of which high region?",
+    "options": [
+     "Mongolian Plateau",
+     "Korean Peninsula",
+     "Anatolian Plateau",
+     "Tibetan Plateau"
+    ],
+    "explanation": "It is about 3,650 m above sea level."
+   },
+   "hi": {
+    "stem": "ल्हासा किस ऊँचे क्षेत्र का प्रमुख शहर है?",
+    "options": [
+     "मंगोलिया का पठार",
+     "कोरियाई प्रायद्वीप",
+     "अनातोलिया का पठार",
+     "तिब्बत का पठार"
+    ],
+    "explanation": "यह समुद्र तल से लगभग 3,650 मीटर ऊँचा है।"
+   },
+   "pa": {
+    "stem": "ਲਹਾਸਾ ਕਿਹੜੇ ਉੱਚੇ ਖੇਤਰ ਦਾ ਮੁੱਖ ਸ਼ਹਿਰ ਹੈ?",
+    "options": [
+     "ਮੰਗੋਲੀਆ ਦਾ ਪਠਾਰ",
+     "ਕੋਰੀਆ ਪ੍ਰਾਇਦੀਪ",
+     "ਅਨਾਤੋਲੀਆ ਦਾ ਪਠਾਰ",
+     "ਤਿੱਬਤ ਦਾ ਪਠਾਰ"
+    ],
+    "explanation": "ਇਹ ਸਮੁੰਦਰ ਤਲ ਤੋਂ ਲਗਭਗ 3,650 ਮੀਟਰ ਉੱਚਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-MATCH-EAST-ASIA-TIBETAN-PLATEAU": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Cambodia\nB. Vietnam\nC. Indonesia\nD. Mongolia\n1. Dong\n2. Riel\n3. Rupiah\n4. Tögrög",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-3, C-2, D-1",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "Cambodia — Riel; Vietnam — Dong; Indonesia — Rupiah; Mongolia — Tögrög."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. कंबोडिया\nB. वियतनाम\nC. इंडोनेशिया\nD. मंगोलिया\n1. डोंग\n2. रील\n3. रुपिया\n4. तुगरिक",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-3, C-2, D-1",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "कंबोडिया — रील; वियतनाम — डोंग; इंडोनेशिया — रुपिया; मंगोलिया — तुगरिक।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਕੰਬੋਡੀਆ\nB. ਵੀਅਤਨਾਮ\nC. ਇੰਡੋਨੇਸ਼ੀਆ\nD. ਮੰਗੋਲੀਆ\n1. ਡੌਂਗ\n2. ਰੀਅਲ\n3. ਰੁਪੀਆਹ\n4. ਤੁਗਰਿਕ",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-3, C-2, D-1",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "ਕੰਬੋਡੀਆ — ਰੀਅਲ; ਵੀਅਤਨਾਮ — ਡੌਂਗ; ਇੰਡੋਨੇਸ਼ੀਆ — ਰੁਪੀਆਹ; ਮੰਗੋਲੀਆ — ਤੁਗਰਿਕ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-IDENTIFY-EAST-ASIA-GOBI": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which sea lies between China and the Korean Peninsula?",
+    "options": [
+     "Sea of Okhotsk",
+     "Java Sea",
+     "Yellow Sea",
+     "Arabian Sea"
+    ],
+    "explanation": "The yellow silt brought by the Huang He gives this sea its name."
+   },
+   "hi": {
+    "stem": "चीन और कोरियाई प्रायद्वीप के बीच कौन-सा सागर है?",
+    "options": [
+     "ओखोत्स्क सागर",
+     "जावा सागर",
+     "पीला सागर",
+     "अरब सागर"
+    ],
+    "explanation": "ह्वांग हो द्वारा लाई गई पीली गाद के कारण इसका यह नाम पड़ा।"
+   },
+   "pa": {
+    "stem": "ਚੀਨ ਅਤੇ ਕੋਰੀਆ ਪ੍ਰਾਇਦੀਪ ਵਿਚਕਾਰ ਕਿਹੜਾ ਸਾਗਰ ਹੈ?",
+    "options": [
+     "ਓਖੋਤਸਕ ਸਾਗਰ",
+     "ਜਾਵਾ ਸਾਗਰ",
+     "ਪੀਲਾ ਸਾਗਰ",
+     "ਅਰਬ ਸਾਗਰ"
+    ],
+    "explanation": "ਹਵਾਂਗ ਹੋ ਵੱਲੋਂ ਲਿਆਂਦੀ ਪੀਲੀ ਗਾਦ ਕਾਰਨ ਇਸ ਦਾ ਇਹ ਨਾਂ ਪਿਆ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-MATCH-EAST-ASIA-GOBI": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Mongolia\nB. Brunei\nC. Timor-Leste\nD. Cambodia\n1. Ulaanbaatar\n2. Phnom Penh\n3. Bandar Seri Begawan\n4. Dili",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "Mongolia — Ulaanbaatar; Brunei — Bandar Seri Begawan; Timor-Leste — Dili; Cambodia — Phnom Penh."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. मंगोलिया\nB. ब्रुनेई\nC. तिमोर-लेस्ते\nD. कंबोडिया\n1. उलानबाटर\n2. नोम पेन्ह\n3. बंदर सेरी बेगावान\n4. डिली",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "मंगोलिया — उलानबाटर; ब्रुनेई — बंदर सेरी बेगावान; तिमोर-लेस्ते — डिली; कंबोडिया — नोम पेन्ह।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮੰਗੋਲੀਆ\nB. ਬਰੂਨੇਈ\nC. ਤਿਮੋਰ-ਲੇਸਤੇ\nD. ਕੰਬੋਡੀਆ\n1. ਉਲਾਨਬਾਤਰ\n2. ਨੋਮ ਪੇਨ\n3. ਬੰਦਰ ਸੇਰੀ ਬੇਗਾਵਾਨ\n4. ਡਿਲੀ",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-2, B-4, C-3, D-1",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "ਮੰਗੋਲੀਆ — ਉਲਾਨਬਾਤਰ; ਬਰੂਨੇਈ — ਬੰਦਰ ਸੇਰੀ ਬੇਗਾਵਾਨ; ਤਿਮੋਰ-ਲੇਸਤੇ — ਡਿਲੀ; ਕੰਬੋਡੀਆ — ਨੋਮ ਪੇਨ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-IDENTIFY-EAST-ASIA-TARIM": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which is the highest peak of the Tien Shan mountains?",
+    "options": [
+     "Mount Fuji",
+     "Jengish Chokusu",
+     "Mount Kinabalu",
+     "Tirich Mir"
+    ],
+    "explanation": "It is about 7,439 m high and lies on the border of Kyrgyzstan and China. It is also called Pobeda Peak."
+   },
+   "hi": {
+    "stem": "तिएन शान पर्वत की सबसे ऊँची चोटी कौन-सी है?",
+    "options": [
+     "माउंट फ़ूजी",
+     "जेंगिश चोकुसु",
+     "माउंट किनाबालू",
+     "तिरिच मीर"
+    ],
+    "explanation": "यह लगभग 7,439 मीटर ऊँची है और किर्गिज़स्तान-चीन सीमा पर है। इसे पोबेदा चोटी भी कहते हैं।"
+   },
+   "pa": {
+    "stem": "ਤਿਆਨ ਸ਼ਾਨ ਪਹਾੜਾਂ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਮਾਊਂਟ ਫੂਜੀ",
+     "ਜੇਂਗਿਸ਼ ਚੋਕੁਸੂ",
+     "ਮਾਊਂਟ ਕਿਨਾਬਾਲੂ",
+     "ਤਿਰਿਚ ਮੀਰ"
+    ],
+    "explanation": "ਇਹ ਲਗਭਗ 7,439 ਮੀਟਰ ਉੱਚੀ ਹੈ ਅਤੇ ਕਿਰਗਿਜ਼ਸਤਾਨ-ਚੀਨ ਸਰਹੱਦ ਉੱਤੇ ਹੈ। ਇਸ ਨੂੰ ਪੋਬੇਦਾ ਚੋਟੀ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+   }
+  },
+  "sourceIds": [
+   "MAPSOFWORLD-HIGHEST-POINTS"
+  ]
+ },
+ "WGE-001-CP024-Q-VP-REGION-MATCH-EAST-ASIA-TARIM": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Fansipan\nB. Puncak Jaya\nC. Mount Apo\nD. Mount Fuji\n1. Philippines\n2. Indonesia\n3. Japan\n4. Vietnam",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-1, B-4, C-2, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "Fansipan — Vietnam; Puncak Jaya — Indonesia; Mount Apo — Philippines; Mount Fuji — Japan."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. फांसिपान\nB. पुंचक जया\nC. माउंट अपो\nD. माउंट फ़ूजी\n1. फ़िलीपींस\n2. इंडोनेशिया\n3. जापान\n4. वियतनाम",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-1, B-4, C-2, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "फांसिपान — वियतनाम; पुंचक जया — इंडोनेशिया; माउंट अपो — फ़िलीपींस; माउंट फ़ूजी — जापान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਫਾਂਸੀਪਾਨ\nB. ਪੁੰਚਾਕ ਜਯਾ\nC. ਮਾਊਂਟ ਅਪੋ\nD. ਮਾਊਂਟ ਫੂਜੀ\n1. ਫਿਲੀਪੀਨਜ਼\n2. ਇੰਡੋਨੇਸ਼ੀਆ\n3. ਜਪਾਨ\n4. ਵੀਅਤਨਾਮ",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-1, B-4, C-2, D-3",
+     "A-4, B-2, C-1, D-3",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "ਫਾਂਸੀਪਾਨ — ਵੀਅਤਨਾਮ; ਪੁੰਚਾਕ ਜਯਾ — ਇੰਡੋਨੇਸ਼ੀਆ; ਮਾਊਂਟ ਅਪੋ — ਫਿਲੀਪੀਨਜ਼; ਮਾਊਂਟ ਫੂਜੀ — ਜਪਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-IDENTIFY-EAST-ASIA-TIEN-SHAN": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which mountains cover most of Kyrgyzstan?",
+    "options": [
+     "Tien Shan",
+     "Zagros Mountains",
+     "Taurus Mountains",
+     "Himalayas"
+    ],
+    "explanation": "The name means 'Heavenly Mountains' in Chinese."
+   },
+   "hi": {
+    "stem": "किर्गिज़स्तान के अधिकांश भाग में कौन-से पर्वत हैं?",
+    "options": [
+     "तिएन शान",
+     "ज़ाग्रोस पर्वत",
+     "टॉरस पर्वत",
+     "हिमालय"
+    ],
+    "explanation": "चीनी भाषा में इस नाम का अर्थ 'स्वर्गिक पर्वत' है।"
+   },
+   "pa": {
+    "stem": "ਕਿਰਗਿਜ਼ਸਤਾਨ ਦੇ ਬਹੁਤੇ ਹਿੱਸੇ ਵਿੱਚ ਕਿਹੜੇ ਪਹਾੜ ਹਨ?",
+    "options": [
+     "ਤਿਆਨ ਸ਼ਾਨ",
+     "ਜ਼ਾਗਰੋਸ ਪਹਾੜ",
+     "ਟੌਰਸ ਪਹਾੜ",
+     "ਹਿਮਾਲਿਆ"
+    ],
+    "explanation": "ਚੀਨੀ ਭਾਸ਼ਾ ਵਿੱਚ ਇਸ ਨਾਂ ਦਾ ਅਰਥ 'ਸਵਰਗੀ ਪਹਾੜ' ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-MATCH-EAST-ASIA-TIEN-SHAN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Highest peak and country: East and Southeast Asia)",
+    "options": [
+     "Puncak Jaya — Philippines",
+     "Mount Fuji — Japan",
+     "Fansipan — Malaysia",
+     "Mount Kinabalu — Indonesia"
+    ],
+    "explanation": "The correct pairs are: Mount Fuji — Japan; Puncak Jaya — Indonesia; Fansipan — Vietnam; Mount Kinabalu — Malaysia."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (सबसे ऊँची चोटी और देश: पूर्वी और दक्षिण-पूर्व एशिया)",
+    "options": [
+     "पुंचक जया — फ़िलीपींस",
+     "माउंट फ़ूजी — जापान",
+     "फांसिपान — मलेशिया",
+     "माउंट किनाबालू — इंडोनेशिया"
+    ],
+    "explanation": "सही युग्म: माउंट फ़ूजी — जापान; पुंचक जया — इंडोनेशिया; फांसिपान — वियतनाम; माउंट किनाबालू — मलेशिया।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਅਤੇ ਦੇਸ਼: ਪੂਰਬੀ ਅਤੇ ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ)",
+    "options": [
+     "ਪੁੰਚਾਕ ਜਯਾ — ਫਿਲੀਪੀਨਜ਼",
+     "ਮਾਊਂਟ ਫੂਜੀ — ਜਪਾਨ",
+     "ਫਾਂਸੀਪਾਨ — ਮਲੇਸ਼ੀਆ",
+     "ਮਾਊਂਟ ਕਿਨਾਬਾਲੂ — ਇੰਡੋਨੇਸ਼ੀਆ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਮਾਊਂਟ ਫੂਜੀ — ਜਪਾਨ; ਪੁੰਚਾਕ ਜਯਾ — ਇੰਡੋਨੇਸ਼ੀਆ; ਫਾਂਸੀਪਾਨ — ਵੀਅਤਨਾਮ; ਮਾਊਂਟ ਕਿਨਾਬਾਲੂ — ਮਲੇਸ਼ੀਆ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-IDENTIFY-EAST-ASIA-MEKONG": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Tonlé Sap, the largest freshwater lake of Southeast Asia, is in which country?",
+    "options": [
+     "Cambodia",
+     "Malaysia",
+     "Myanmar",
+     "Philippines"
+    ],
+    "explanation": "It is joined to the Mekong and becomes much larger in the rainy season."
+   },
+   "hi": {
+    "stem": "दक्षिण-पूर्व एशिया की सबसे बड़ी मीठे जल की झील, टोनले साप, किस देश में है?",
+    "options": [
+     "कंबोडिया",
+     "मलेशिया",
+     "म्यांमार",
+     "फ़िलीपींस"
+    ],
+    "explanation": "यह मेकांग से जुड़ी है और वर्षा ऋतु में बहुत बड़ी हो जाती है।"
+   },
+   "pa": {
+    "stem": "ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਝੀਲ, ਤੋਨਲੇ ਸਾਪ, ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਕੰਬੋਡੀਆ",
+     "ਮਲੇਸ਼ੀਆ",
+     "ਮਿਆਂਮਾਰ",
+     "ਫਿਲੀਪੀਨਜ਼"
+    ],
+    "explanation": "ਇਹ ਮੇਕਾਂਗ ਨਾਲ ਜੁੜੀ ਹੈ ਅਤੇ ਬਰਸਾਤ ਵਿੱਚ ਬਹੁਤ ਵੱਡੀ ਹੋ ਜਾਂਦੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-MATCH-EAST-ASIA-MEKONG": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Tajikistan\nB. Kazakhstan\nC. Uzbekistan\nD. Kyrgyzstan\n1. Astana\n2. Tashkent\n3. Dushanbe\n4. Bishkek",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "Tajikistan — Dushanbe; Kazakhstan — Astana; Uzbekistan — Tashkent; Kyrgyzstan — Bishkek."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. ताजिकिस्तान\nB. कज़ाख़स्तान\nC. उज़्बेकिस्तान\nD. किर्गिज़स्तान\n1. अस्ताना\n2. ताशकंद\n3. दुशांबे\n4. बिश्केक",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "ताजिकिस्तान — दुशांबे; कज़ाख़स्तान — अस्ताना; उज़्बेकिस्तान — ताशकंद; किर्गिज़स्तान — बिश्केक।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਤਾਜਿਕਿਸਤਾਨ\nB. ਕਜ਼ਾਖ਼ਸਤਾਨ\nC. ਉਜ਼ਬੇਕਿਸਤਾਨ\nD. ਕਿਰਗਿਜ਼ਸਤਾਨ\n1. ਅਸਤਾਨਾ\n2. ਤਾਸ਼ਕੰਦ\n3. ਦੁਸ਼ਾਂਬੇ\n4. ਬਿਸ਼ਕੇਕ",
+    "options": [
+     "A-3, B-1, C-4, D-2",
+     "A-4, B-1, C-2, D-3",
+     "A-4, B-1, C-3, D-2",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "ਤਾਜਿਕਿਸਤਾਨ — ਦੁਸ਼ਾਂਬੇ; ਕਜ਼ਾਖ਼ਸਤਾਨ — ਅਸਤਾਨਾ; ਉਜ਼ਬੇਕਿਸਤਾਨ — ਤਾਸ਼ਕੰਦ; ਕਿਰਗਿਜ਼ਸਤਾਨ — ਬਿਸ਼ਕੇਕ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-IDENTIFY-EAST-ASIA-IRRAWADDY": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which is the main river of Myanmar?",
+    "options": [
+     "Mekong",
+     "Chao Phraya",
+     "Red River",
+     "Irrawaddy"
+    ],
+    "explanation": "The city of Mandalay is on its bank. It falls into the Andaman Sea."
+   },
+   "hi": {
+    "stem": "म्यांमार की मुख्य नदी कौन-सी है?",
+    "options": [
+     "मेकांग",
+     "चाओ फ्राया",
+     "लाल नदी",
+     "इरावदी"
+    ],
+    "explanation": "मांडले शहर इसके किनारे है। यह अंडमान सागर में गिरती है।"
+   },
+   "pa": {
+    "stem": "ਮਿਆਂਮਾਰ ਦਾ ਮੁੱਖ ਦਰਿਆ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+     "ਮੇਕਾਂਗ",
+     "ਚਾਓ ਫਰਾਇਆ",
+     "ਲਾਲ ਦਰਿਆ",
+     "ਇਰਾਵਦੀ"
+    ],
+    "explanation": "ਮਾਂਡਲੇ ਸ਼ਹਿਰ ਇਸ ਦੇ ਕੰਢੇ ਹੈ। ਇਹ ਅੰਡੇਮਾਨ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-MATCH-EAST-ASIA-IRRAWADDY": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Mongolia\nB. Kazakhstan\nC. Vietnam\nD. Cambodia\n1. Dong\n2. Riel\n3. Tögrög\n4. Tenge",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "Mongolia — Tögrög; Kazakhstan — Tenge; Vietnam — Dong; Cambodia — Riel."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. मंगोलिया\nB. कज़ाख़स्तान\nC. वियतनाम\nD. कंबोडिया\n1. डोंग\n2. रील\n3. तुगरिक\n4. टेंगे",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "मंगोलिया — तुगरिक; कज़ाख़स्तान — टेंगे; वियतनाम — डोंग; कंबोडिया — रील।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮੰਗੋਲੀਆ\nB. ਕਜ਼ਾਖ਼ਸਤਾਨ\nC. ਵੀਅਤਨਾਮ\nD. ਕੰਬੋਡੀਆ\n1. ਡੌਂਗ\n2. ਰੀਅਲ\n3. ਤੁਗਰਿਕ\n4. ਤੇਂਗੇ",
+    "options": [
+     "A-4, B-3, C-1, D-2",
+     "A-4, B-2, C-1, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-3, B-1, C-2, D-4"
+    ],
+    "explanation": "ਮੰਗੋਲੀਆ — ਤੁਗਰਿਕ; ਕਜ਼ਾਖ਼ਸਤਾਨ — ਤੇਂਗੇ; ਵੀਅਤਨਾਮ — ਡੌਂਗ; ਕੰਬੋਡੀਆ — ਰੀਅਲ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-IDENTIFY-EAST-ASIA-CHAO-PHRAYA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Bangkok, the capital of Thailand, stands on the bank of which river?",
+    "options": [
+     "Irrawaddy",
+     "Yangtze",
+     "Chao Phraya",
+     "Salween"
+    ],
+    "explanation": "The river falls into the Gulf of Thailand."
+   },
+   "hi": {
+    "stem": "थाईलैंड की राजधानी बैंकॉक किस नदी के किनारे है?",
+    "options": [
+     "इरावदी",
+     "यांग्त्सी",
+     "चाओ फ्राया",
+     "सालवीन"
+    ],
+    "explanation": "यह नदी थाईलैंड की खाड़ी में गिरती है।"
+   },
+   "pa": {
+    "stem": "ਥਾਈਲੈਂਡ ਦੀ ਰਾਜਧਾਨੀ ਬੈਂਕਾਕ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹੈ?",
+    "options": [
+     "ਇਰਾਵਦੀ",
+     "ਯਾਂਗਤਸੀ",
+     "ਚਾਓ ਫਰਾਇਆ",
+     "ਸਾਲਵੀਨ"
+    ],
+    "explanation": "ਇਹ ਦਰਿਆ ਥਾਈਲੈਂਡ ਦੀ ਖਾੜੀ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-MATCH-EAST-ASIA-CHAO-PHRAYA": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (East or Southeast Asian country and capital)",
+    "options": [
+     "Brunei — Ulaanbaatar",
+     "North Korea — Pyongyang",
+     "Mongolia — Vientiane",
+     "Laos — Bandar Seri Begawan"
+    ],
+    "explanation": "The correct pairs are: North Korea — Pyongyang; Brunei — Bandar Seri Begawan; Mongolia — Ulaanbaatar; Laos — Vientiane."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (पूर्वी या दक्षिण-पूर्व एशियाई देश और राजधानी)",
+    "options": [
+     "ब्रुनेई — उलानबाटर",
+     "उत्तर कोरिया — प्योंगयांग",
+     "मंगोलिया — वियनतियाने",
+     "लाओस — बंदर सेरी बेगावान"
+    ],
+    "explanation": "सही युग्म: उत्तर कोरिया — प्योंगयांग; ब्रुनेई — बंदर सेरी बेगावान; मंगोलिया — उलानबाटर; लाओस — वियनतियाने।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਪੂਰਬੀ ਜਾਂ ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆਈ ਦੇਸ਼ ਅਤੇ ਰਾਜਧਾਨੀ)",
+    "options": [
+     "ਬਰੂਨੇਈ — ਉਲਾਨਬਾਤਰ",
+     "ਉੱਤਰੀ ਕੋਰੀਆ — ਪਿਓਂਗਯਾਂਗ",
+     "ਮੰਗੋਲੀਆ — ਵਿਅਨਤੀਆਨ",
+     "ਲਾਓਸ — ਬੰਦਰ ਸੇਰੀ ਬੇਗਾਵਾਨ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਉੱਤਰੀ ਕੋਰੀਆ — ਪਿਓਂਗਯਾਂਗ; ਬਰੂਨੇਈ — ਬੰਦਰ ਸੇਰੀ ਬੇਗਾਵਾਨ; ਮੰਗੋਲੀਆ — ਉਲਾਨਬਾਤਰ; ਲਾਓਸ — ਵਿਅਨਤੀਆਨ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-IDENTIFY-EAST-ASIA-RED-RIVER": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Hanoi, the capital of Vietnam, stands on the bank of which river?",
+    "options": [
+     "Mekong",
+     "Red River",
+     "Yangtze",
+     "Chao Phraya"
+    ],
+    "explanation": "The river rises in China and falls into the Gulf of Tonkin."
+   },
+   "hi": {
+    "stem": "वियतनाम की राजधानी हनोई किस नदी के किनारे है?",
+    "options": [
+     "मेकांग",
+     "लाल नदी",
+     "यांग्त्सी",
+     "चाओ फ्राया"
+    ],
+    "explanation": "यह नदी चीन से निकलकर टोंकिन की खाड़ी में गिरती है।"
+   },
+   "pa": {
+    "stem": "ਵੀਅਤਨਾਮ ਦੀ ਰਾਜਧਾਨੀ ਹਨੋਈ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹੈ?",
+    "options": [
+     "ਮੇਕਾਂਗ",
+     "ਲਾਲ ਦਰਿਆ",
+     "ਯਾਂਗਤਸੀ",
+     "ਚਾਓ ਫਰਾਇਆ"
+    ],
+    "explanation": "ਇਹ ਦਰਿਆ ਚੀਨ ਤੋਂ ਨਿਕਲ ਕੇ ਟੋਂਕਿਨ ਦੀ ਖਾੜੀ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP024-Q-VP-REGION-MATCH-EAST-ASIA-RED-RIVER": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Mount Apo\nB. Puncak Jaya\nC. Mount Kinabalu\nD. Fansipan\n1. Malaysia\n2. Philippines\n3. Indonesia\n4. Vietnam",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "Mount Apo — Philippines; Puncak Jaya — Indonesia; Mount Kinabalu — Malaysia; Fansipan — Vietnam."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. माउंट अपो\nB. पुंचक जया\nC. माउंट किनाबालू\nD. फांसिपान\n1. मलेशिया\n2. फ़िलीपींस\n3. इंडोनेशिया\n4. वियतनाम",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "माउंट अपो — फ़िलीपींस; पुंचक जया — इंडोनेशिया; माउंट किनाबालू — मलेशिया; फांसिपान — वियतनाम।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਮਾਊਂਟ ਅਪੋ\nB. ਪੁੰਚਾਕ ਜਯਾ\nC. ਮਾਊਂਟ ਕਿਨਾਬਾਲੂ\nD. ਫਾਂਸੀਪਾਨ\n1. ਮਲੇਸ਼ੀਆ\n2. ਫਿਲੀਪੀਨਜ਼\n3. ਇੰਡੋਨੇਸ਼ੀਆ\n4. ਵੀਅਤਨਾਮ",
+    "options": [
+     "A-2, B-3, C-1, D-4",
+     "A-3, B-1, C-2, D-4",
+     "A-2, B-3, C-4, D-1",
+     "A-3, B-4, C-2, D-1"
+    ],
+    "explanation": "ਮਾਊਂਟ ਅਪੋ — ਫਿਲੀਪੀਨਜ਼; ਪੁੰਚਾਕ ਜਯਾ — ਇੰਡੋਨੇਸ਼ੀਆ; ਮਾਊਂਟ ਕਿਨਾਬਾਲੂ — ਮਲੇਸ਼ੀਆ; ਫਾਂਸੀਪਾਨ — ਵੀਅਤਨਾਮ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-IDENTIFY-WEST-ASIA-TURKIYE": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which country lies partly in Asia and partly in Europe, and has Istanbul as its largest city?",
+    "options": [
+     "Iran",
+     "Egypt",
+     "Greece",
+     "Türkiye"
+    ],
+    "explanation": "About 97% of its area is in Asia."
+   },
+   "hi": {
+    "stem": "कौन-सा देश आंशिक रूप से एशिया और आंशिक रूप से यूरोप में है, और उसका सबसे बड़ा शहर इस्तांबुल है?",
+    "options": [
+     "ईरान",
+     "मिस्र",
+     "यूनान",
+     "तुर्किये"
+    ],
+    "explanation": "इसका लगभग 97% क्षेत्र एशिया में है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜਾ ਦੇਸ਼ ਕੁਝ ਏਸ਼ੀਆ ਅਤੇ ਕੁਝ ਯੂਰਪ ਵਿੱਚ ਹੈ, ਅਤੇ ਉਸ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਇਸਤਾਂਬੁਲ ਹੈ?",
+    "options": [
+     "ਈਰਾਨ",
+     "ਮਿਸਰ",
+     "ਯੂਨਾਨ",
+     "ਤੁਰਕੀ"
+    ],
+    "explanation": "ਇਸ ਦਾ ਲਗਭਗ 97% ਇਲਾਕਾ ਏਸ਼ੀਆ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-MATCH-WEST-ASIA-TURKIYE": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Syria\nB. Cyprus\nC. Bahrain\nD. Armenia\n1. Nicosia\n2. Damascus\n3. Manama\n4. Yerevan",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "Syria — Damascus; Cyprus — Nicosia; Bahrain — Manama; Armenia — Yerevan."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सीरिया\nB. साइप्रस\nC. बहरीन\nD. आर्मेनिया\n1. निकोसिया\n2. दमिश्क\n3. मनामा\n4. येरेवान",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "सीरिया — दमिश्क; साइप्रस — निकोसिया; बहरीन — मनामा; आर्मेनिया — येरेवान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸੀਰੀਆ\nB. ਸਾਈਪ੍ਰਸ\nC. ਬਹਿਰੀਨ\nD. ਅਰਮੀਨੀਆ\n1. ਨਿਕੋਸੀਆ\n2. ਦਮਿਸ਼ਕ\n3. ਮਨਾਮਾ\n4. ਯੇਰੇਵਾਨ",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-1, B-4, C-2, D-3",
+     "A-3, B-4, C-1, D-2",
+     "A-4, B-3, C-2, D-1"
+    ],
+    "explanation": "ਸੀਰੀਆ — ਦਮਿਸ਼ਕ; ਸਾਈਪ੍ਰਸ — ਨਿਕੋਸੀਆ; ਬਹਿਰੀਨ — ਮਨਾਮਾ; ਅਰਮੀਨੀਆ — ਯੇਰੇਵਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-IDENTIFY-WEST-ASIA-IRAN": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which country lies between the Caspian Sea in the north and the Persian Gulf in the south?",
+    "options": [
+     "Iraq",
+     "Türkiye",
+     "Iran",
+     "Syria"
+    ],
+    "explanation": "It was earlier known as Persia."
+   },
+   "hi": {
+    "stem": "उत्तर में कैस्पियन सागर और दक्षिण में फ़ारस की खाड़ी के बीच कौन-सा देश है?",
+    "options": [
+     "इराक",
+     "तुर्किये",
+     "ईरान",
+     "सीरिया"
+    ],
+    "explanation": "पहले इसे फ़ारस कहा जाता था।"
+   },
+   "pa": {
+    "stem": "ਉੱਤਰ ਵਿੱਚ ਕੈਸਪੀਅਨ ਸਾਗਰ ਅਤੇ ਦੱਖਣ ਵਿੱਚ ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਵਿਚਕਾਰ ਕਿਹੜਾ ਦੇਸ਼ ਹੈ?",
+    "options": [
+     "ਇਰਾਕ",
+     "ਤੁਰਕੀ",
+     "ਈਰਾਨ",
+     "ਸੀਰੀਆ"
+    ],
+    "explanation": "ਪਹਿਲਾਂ ਇਸ ਨੂੰ ਫ਼ਾਰਸ ਕਿਹਾ ਜਾਂਦਾ ਸੀ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-MATCH-WEST-ASIA-IRAN": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Georgia\nB. Israel\nC. Saudi Arabia\nD. United Arab Emirates\n1. Riyal\n2. Lari\n3. New Shekel\n4. Dirham",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "Georgia — Lari; Israel — New Shekel; Saudi Arabia — Riyal; United Arab Emirates — Dirham."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. जॉर्जिया\nB. इज़राइल\nC. सऊदी अरब\nD. संयुक्त अरब अमीरात\n1. रियाल\n2. लारी\n3. न्यू शेकेल\n4. दिरहम",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "जॉर्जिया — लारी; इज़राइल — न्यू शेकेल; सऊदी अरब — रियाल; संयुक्त अरब अमीरात — दिरहम।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਜਾਰਜੀਆ\nB. ਇਜ਼ਰਾਈਲ\nC. ਸਾਊਦੀ ਅਰਬ\nD. ਸੰਯੁਕਤ ਅਰਬ ਅਮੀਰਾਤ\n1. ਰਿਆਲ\n2. ਲਾਰੀ\n3. ਨਵਾਂ ਸ਼ੇਕੇਲ\n4. ਦਿਰਹਾਮ",
+    "options": [
+     "A-4, B-1, C-3, D-2",
+     "A-2, B-4, C-1, D-3",
+     "A-1, B-2, C-4, D-3",
+     "A-2, B-3, C-1, D-4"
+    ],
+    "explanation": "ਜਾਰਜੀਆ — ਲਾਰੀ; ਇਜ਼ਰਾਈਲ — ਨਵਾਂ ਸ਼ੇਕੇਲ; ਸਾਊਦੀ ਅਰਬ — ਰਿਆਲ; ਸੰਯੁਕਤ ਅਰਬ ਅਮੀਰਾਤ — ਦਿਰਹਾਮ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-IDENTIFY-WEST-ASIA-IRAQ": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Basra, the main port of the lower Tigris–Euphrates plain, is in which country?",
+    "options": [
+     "Kuwait",
+     "Iraq",
+     "Iran",
+     "Syria"
+    ],
+    "explanation": "It is the centre of the country's southern oil region."
+   },
+   "hi": {
+    "stem": "टिगरिस-यूफ्रेट्स के निचले मैदान का मुख्य बंदरगाह बसरा किस देश में है?",
+    "options": [
+     "कुवैत",
+     "इराक",
+     "ईरान",
+     "सीरिया"
+    ],
+    "explanation": "यह देश के दक्षिणी तेल क्षेत्र का केंद्र है।"
+   },
+   "pa": {
+    "stem": "ਟਿਗਰਿਸ-ਯੂਫਰੇਟਸ ਦੇ ਹੇਠਲੇ ਮੈਦਾਨ ਦੀ ਮੁੱਖ ਬੰਦਰਗਾਹ ਬਸਰਾ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਕੁਵੈਤ",
+     "ਇਰਾਕ",
+     "ਈਰਾਨ",
+     "ਸੀਰੀਆ"
+    ],
+    "explanation": "ਇਹ ਦੇਸ਼ ਦੇ ਦੱਖਣੀ ਤੇਲ ਖੇਤਰ ਦਾ ਕੇਂਦਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-MATCH-WEST-ASIA-IRAQ": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Persepolis\nB. Baalbek\nC. Babylon\nD. Socotra\n1. Lebanon\n2. Iraq\n3. Yemen\n4. Iran",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "Persepolis — Iran; Baalbek — Lebanon; Babylon — Iraq; Socotra — Yemen."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. पर्सेपोलिस\nB. बालबेक\nC. बेबीलोन\nD. सोकोत्रा\n1. लेबनान\n2. इराक\n3. यमन\n4. ईरान",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "पर्सेपोलिस — ईरान; बालबेक — लेबनान; बेबीलोन — इराक; सोकोत्रा — यमन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਪਰਸੇਪੋਲਿਸ\nB. ਬਾਲਬੇਕ\nC. ਬਾਬਲ\nD. ਸੋਕੋਤਰਾ\n1. ਲਿਬਨਾਨ\n2. ਇਰਾਕ\n3. ਯਮਨ\n4. ਈਰਾਨ",
+    "options": [
+     "A-2, B-4, C-3, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-1, C-2, D-3",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "ਪਰਸੇਪੋਲਿਸ — ਈਰਾਨ; ਬਾਲਬੇਕ — ਲਿਬਨਾਨ; ਬਾਬਲ — ਇਰਾਕ; ਸੋਕੋਤਰਾ — ਯਮਨ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-IDENTIFY-WEST-ASIA-OMAN": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Muscat is the capital of which country of the Arabian Peninsula?",
+    "options": [
+     "Oman",
+     "Yemen",
+     "Qatar",
+     "Bahrain"
+    ],
+    "explanation": "The country lies at the south-eastern corner of the peninsula."
+   },
+   "hi": {
+    "stem": "मस्कट अरब प्रायद्वीप के किस देश की राजधानी है?",
+    "options": [
+     "ओमान",
+     "यमन",
+     "क़तर",
+     "बहरीन"
+    ],
+    "explanation": "यह देश प्रायद्वीप के दक्षिण-पूर्वी कोने पर है।"
+   },
+   "pa": {
+    "stem": "ਮਸਕਟ ਅਰਬ ਪ੍ਰਾਇਦੀਪ ਦੇ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਹੈ?",
+    "options": [
+     "ਓਮਾਨ",
+     "ਯਮਨ",
+     "ਕਤਰ",
+     "ਬਹਿਰੀਨ"
+    ],
+    "explanation": "ਇਹ ਦੇਸ਼ ਪ੍ਰਾਇਦੀਪ ਦੇ ਦੱਖਣ-ਪੂਰਬੀ ਕੋਨੇ ਉੱਤੇ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-MATCH-WEST-ASIA-OMAN": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (West Asian country and capital)",
+    "options": [
+     "Syria — Doha",
+     "Cyprus — Nicosia",
+     "Armenia — Damascus",
+     "Lebanon — Yerevan"
+    ],
+    "explanation": "The correct pairs are: Cyprus — Nicosia; Syria — Damascus; Armenia — Yerevan; Lebanon — Beirut."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (पश्चिम एशियाई देश और राजधानी)",
+    "options": [
+     "सीरिया — दोहा",
+     "साइप्रस — निकोसिया",
+     "आर्मेनिया — दमिश्क",
+     "लेबनान — येरेवान"
+    ],
+    "explanation": "सही युग्म: साइप्रस — निकोसिया; सीरिया — दमिश्क; आर्मेनिया — येरेवान; लेबनान — बेरूत।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਪੱਛਮੀ ਏਸ਼ੀਆਈ ਦੇਸ਼ ਅਤੇ ਰਾਜਧਾਨੀ)",
+    "options": [
+     "ਸੀਰੀਆ — ਦੋਹਾ",
+     "ਸਾਈਪ੍ਰਸ — ਨਿਕੋਸੀਆ",
+     "ਅਰਮੀਨੀਆ — ਦਮਿਸ਼ਕ",
+     "ਲਿਬਨਾਨ — ਯੇਰੇਵਾਨ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਸਾਈਪ੍ਰਸ — ਨਿਕੋਸੀਆ; ਸੀਰੀਆ — ਦਮਿਸ਼ਕ; ਅਰਮੀਨੀਆ — ਯੇਰੇਵਾਨ; ਲਿਬਨਾਨ — ਬੈਰੂਤ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-IDENTIFY-WEST-ASIA-ANATOLIAN-PLATEAU": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Ankara, the capital of Türkiye, stands on which plateau?",
+    "options": [
+     "Anatolian Plateau",
+     "Iranian Plateau",
+     "Tibetan Plateau",
+     "Deccan Plateau"
+    ],
+    "explanation": "This plateau lies between the Pontic and Taurus Mountains."
+   },
+   "hi": {
+    "stem": "तुर्किये की राजधानी अंकारा किस पठार पर है?",
+    "options": [
+     "अनातोलिया का पठार",
+     "ईरान का पठार",
+     "तिब्बत का पठार",
+     "दक्कन का पठार"
+    ],
+    "explanation": "यह पठार पोंटिक और टॉरस पर्वतों के बीच है।"
+   },
+   "pa": {
+    "stem": "ਤੁਰਕੀ ਦੀ ਰਾਜਧਾਨੀ ਅੰਕਾਰਾ ਕਿਹੜੇ ਪਠਾਰ ਉੱਤੇ ਹੈ?",
+    "options": [
+     "ਅਨਾਤੋਲੀਆ ਦਾ ਪਠਾਰ",
+     "ਈਰਾਨ ਦਾ ਪਠਾਰ",
+     "ਤਿੱਬਤ ਦਾ ਪਠਾਰ",
+     "ਦੱਖਣ ਦਾ ਪਠਾਰ"
+    ],
+    "explanation": "ਇਹ ਪਠਾਰ ਪੌਂਟਿਕ ਅਤੇ ਟੌਰਸ ਪਹਾੜਾਂ ਵਿਚਕਾਰ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-MATCH-WEST-ASIA-ANATOLIAN-PLATEAU": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Syria\nB. Yemen\nC. Lebanon\nD. Jordan\n1. Damascus\n2. Amman\n3. Sana'a\n4. Beirut",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "Syria — Damascus; Yemen — Sana'a; Lebanon — Beirut; Jordan — Amman."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सीरिया\nB. यमन\nC. लेबनान\nD. जॉर्डन\n1. दमिश्क\n2. अम्मान\n3. सना\n4. बेरूत",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "सीरिया — दमिश्क; यमन — सना; लेबनान — बेरूत; जॉर्डन — अम्मान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸੀਰੀਆ\nB. ਯਮਨ\nC. ਲਿਬਨਾਨ\nD. ਜਾਰਡਨ\n1. ਦਮਿਸ਼ਕ\n2. ਅੱਮਾਨ\n3. ਸਨਾ\n4. ਬੈਰੂਤ",
+    "options": [
+     "A-1, B-2, C-4, D-3",
+     "A-3, B-4, C-2, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-1, B-3, C-4, D-2"
+    ],
+    "explanation": "ਸੀਰੀਆ — ਦਮਿਸ਼ਕ; ਯਮਨ — ਸਨਾ; ਲਿਬਨਾਨ — ਬੈਰੂਤ; ਜਾਰਡਨ — ਅੱਮਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-IDENTIFY-WEST-ASIA-ZAGROS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which mountains form the longest range of Iran?",
+    "options": [
+     "Elburz Mountains",
+     "Taurus Mountains",
+     "Hindu Kush",
+     "Zagros Mountains"
+    ],
+    "explanation": "They run for about 1,600 km from the north-west to the Strait of Hormuz."
+   },
+   "hi": {
+    "stem": "ईरान की सबसे लंबी पर्वत शृंखला कौन-सी है?",
+    "options": [
+     "अल्बुर्ज़ पर्वत",
+     "टॉरस पर्वत",
+     "हिंदूकुश",
+     "ज़ाग्रोस पर्वत"
+    ],
+    "explanation": "यह उत्तर-पश्चिम से होर्मुज़ जलडमरूमध्य तक लगभग 1,600 कि.मी. फैली है।"
+   },
+   "pa": {
+    "stem": "ਈਰਾਨ ਦੀ ਸਭ ਤੋਂ ਲੰਮੀ ਪਹਾੜੀ ਲੜੀ ਕਿਹੜੀ ਹੈ?",
+    "options": [
+     "ਅਲਬੁਰਜ਼ ਪਹਾੜ",
+     "ਟੌਰਸ ਪਹਾੜ",
+     "ਹਿੰਦੂਕੁਸ਼",
+     "ਜ਼ਾਗਰੋਸ ਪਹਾੜ"
+    ],
+    "explanation": "ਇਹ ਉੱਤਰ-ਪੱਛਮ ਤੋਂ ਹੋਰਮੁਜ਼ ਜਲਡਮਰੂ ਤੱਕ ਲਗਭਗ 1,600 ਕਿ.ਮੀ. ਫੈਲੀ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-MATCH-WEST-ASIA-ZAGROS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (West Asian country and currency)",
+    "options": [
+     "United Arab Emirates — New Shekel",
+     "Türkiye — Dirham",
+     "Kuwait — Dinar",
+     "Israel — Lari"
+    ],
+    "explanation": "The correct pairs are: Kuwait — Dinar; United Arab Emirates — Dirham; Türkiye — Lira; Israel — New Shekel."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (पश्चिम एशियाई देश और मुद्रा)",
+    "options": [
+     "संयुक्त अरब अमीरात — न्यू शेकेल",
+     "तुर्किये — दिरहम",
+     "कुवैत — दीनार",
+     "इज़राइल — लारी"
+    ],
+    "explanation": "सही युग्म: कुवैत — दीनार; संयुक्त अरब अमीरात — दिरहम; तुर्किये — लीरा; इज़राइल — न्यू शेकेल।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਪੱਛਮੀ ਏਸ਼ੀਆਈ ਦੇਸ਼ ਅਤੇ ਕਰੰਸੀ)",
+    "options": [
+     "ਸੰਯੁਕਤ ਅਰਬ ਅਮੀਰਾਤ — ਨਵਾਂ ਸ਼ੇਕੇਲ",
+     "ਤੁਰਕੀ — ਦਿਰਹਾਮ",
+     "ਕੁਵੈਤ — ਦੀਨਾਰ",
+     "ਇਜ਼ਰਾਈਲ — ਲਾਰੀ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਕੁਵੈਤ — ਦੀਨਾਰ; ਸੰਯੁਕਤ ਅਰਬ ਅਮੀਰਾਤ — ਦਿਰਹਾਮ; ਤੁਰਕੀ — ਲੀਰਾ; ਇਜ਼ਰਾਈਲ — ਨਵਾਂ ਸ਼ੇਕੇਲ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-IDENTIFY-WEST-ASIA-TAURUS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which mountains run along the southern coast of Türkiye?",
+    "options": [
+     "Elburz Mountains",
+     "Caucasus Mountains",
+     "Taurus Mountains",
+     "Atlas Mountains"
+    ],
+    "explanation": "They stand between the Anatolian Plateau and the Mediterranean Sea."
+   },
+   "hi": {
+    "stem": "तुर्किये के दक्षिणी तट के साथ कौन-से पर्वत हैं?",
+    "options": [
+     "अल्बुर्ज़ पर्वत",
+     "काकेशस पर्वत",
+     "टॉरस पर्वत",
+     "एटलस पर्वत"
+    ],
+    "explanation": "ये अनातोलिया के पठार और भूमध्य सागर के बीच हैं।"
+   },
+   "pa": {
+    "stem": "ਤੁਰਕੀ ਦੇ ਦੱਖਣੀ ਤੱਟ ਨਾਲ ਕਿਹੜੇ ਪਹਾੜ ਹਨ?",
+    "options": [
+     "ਅਲਬੁਰਜ਼ ਪਹਾੜ",
+     "ਕਾਕੇਸਸ ਪਹਾੜ",
+     "ਟੌਰਸ ਪਹਾੜ",
+     "ਐਟਲਸ ਪਹਾੜ"
+    ],
+    "explanation": "ਇਹ ਅਨਾਤੋਲੀਆ ਦੇ ਪਠਾਰ ਅਤੇ ਭੂ-ਮੱਧ ਸਾਗਰ ਵਿਚਕਾਰ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-MATCH-WEST-ASIA-TAURUS": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (West Asian place and country)",
+    "options": [
+     "Cappadocia — Yemen",
+     "Baalbek — Lebanon",
+     "Palmyra — Jordan",
+     "Socotra — Syria"
+    ],
+    "explanation": "The correct pairs are: Baalbek — Lebanon; Cappadocia — Türkiye; Palmyra — Syria; Socotra — Yemen."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (पश्चिम एशिया का प्रसिद्ध स्थान और देश)",
+    "options": [
+     "कप्पाडोसिया — यमन",
+     "बालबेक — लेबनान",
+     "पल्माइरा — जॉर्डन",
+     "सोकोत्रा — सीरिया"
+    ],
+    "explanation": "सही युग्म: बालबेक — लेबनान; कप्पाडोसिया — तुर्किये; पल्माइरा — सीरिया; सोकोत्रा — यमन।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਪੱਛਮੀ ਏਸ਼ੀਆ ਦੀ ਮਸ਼ਹੂਰ ਥਾਂ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਕੈਪਾਡੋਸੀਆ — ਯਮਨ",
+     "ਬਾਲਬੇਕ — ਲਿਬਨਾਨ",
+     "ਪਲਮਾਇਰਾ — ਜਾਰਡਨ",
+     "ਸੋਕੋਤਰਾ — ਸੀਰੀਆ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਬਾਲਬੇਕ — ਲਿਬਨਾਨ; ਕੈਪਾਡੋਸੀਆ — ਤੁਰਕੀ; ਪਲਮਾਇਰਾ — ਸੀਰੀਆ; ਸੋਕੋਤਰਾ — ਯਮਨ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-IDENTIFY-WEST-ASIA-IRANIAN-PLATEAU": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "The Dasht-e Kavir and Dasht-e Lut deserts lie on which plateau?",
+    "options": [
+     "Anatolian Plateau",
+     "Iranian Plateau",
+     "Pamir Plateau",
+     "Colorado Plateau"
+    ],
+    "explanation": "The Lut Desert is one of the hottest places on Earth."
+   },
+   "hi": {
+    "stem": "दश्त-ए-कवीर और दश्त-ए-लूत मरुस्थल किस पठार पर हैं?",
+    "options": [
+     "अनातोलिया का पठार",
+     "ईरान का पठार",
+     "पामीर का पठार",
+     "कोलोराडो पठार"
+    ],
+    "explanation": "लूत मरुस्थल पृथ्वी के सबसे गर्म स्थानों में से एक है।"
+   },
+   "pa": {
+    "stem": "ਦਸ਼ਤ-ਏ-ਕਵੀਰ ਅਤੇ ਦਸ਼ਤ-ਏ-ਲੂਤ ਮਾਰੂਥਲ ਕਿਹੜੇ ਪਠਾਰ ਉੱਤੇ ਹਨ?",
+    "options": [
+     "ਅਨਾਤੋਲੀਆ ਦਾ ਪਠਾਰ",
+     "ਈਰਾਨ ਦਾ ਪਠਾਰ",
+     "ਪਾਮੀਰ ਦਾ ਪਠਾਰ",
+     "ਕੋਲੋਰਾਡੋ ਪਠਾਰ"
+    ],
+    "explanation": "ਲੂਤ ਮਾਰੂਥਲ ਧਰਤੀ ਦੀਆਂ ਸਭ ਤੋਂ ਗਰਮ ਥਾਵਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-MATCH-WEST-ASIA-IRANIAN-PLATEAU": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Babylon\nB. Baalbek\nC. Petra\nD. Cappadocia\n1. Iraq\n2. Türkiye\n3. Lebanon\n4. Jordan",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "Babylon — Iraq; Baalbek — Lebanon; Petra — Jordan; Cappadocia — Türkiye."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. बेबीलोन\nB. बालबेक\nC. पेट्रा\nD. कप्पाडोसिया\n1. इराक\n2. तुर्किये\n3. लेबनान\n4. जॉर्डन",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "बेबीलोन — इराक; बालबेक — लेबनान; पेट्रा — जॉर्डन; कप्पाडोसिया — तुर्किये।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਬਾਬਲ\nB. ਬਾਲਬੇਕ\nC. ਪੈਟਰਾ\nD. ਕੈਪਾਡੋਸੀਆ\n1. ਇਰਾਕ\n2. ਤੁਰਕੀ\n3. ਲਿਬਨਾਨ\n4. ਜਾਰਡਨ",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-4, B-3, C-1, D-2",
+     "A-3, B-1, C-2, D-4",
+     "A-4, B-2, C-3, D-1"
+    ],
+    "explanation": "ਬਾਬਲ — ਇਰਾਕ; ਬਾਲਬੇਕ — ਲਿਬਨਾਨ; ਪੈਟਰਾ — ਜਾਰਡਨ; ਕੈਪਾਡੋਸੀਆ — ਤੁਰਕੀ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-IDENTIFY-WEST-ASIA-DEAD-SEA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which salty lake lies between Jordan and Israel?",
+    "options": [
+     "Lake Van",
+     "Caspian Sea",
+     "Dead Sea",
+     "Lake Urmia"
+    ],
+    "explanation": "No fish can live in its very salty water."
+   },
+   "hi": {
+    "stem": "जॉर्डन और इज़राइल के बीच कौन-सी खारी झील है?",
+    "options": [
+     "वान झील",
+     "कैस्पियन सागर",
+     "मृत सागर",
+     "उर्मिया झील"
+    ],
+    "explanation": "इसके बहुत खारे जल में मछलियाँ जीवित नहीं रह सकतीं।"
+   },
+   "pa": {
+    "stem": "ਜਾਰਡਨ ਅਤੇ ਇਜ਼ਰਾਈਲ ਵਿਚਕਾਰ ਕਿਹੜੀ ਖਾਰੀ ਝੀਲ ਹੈ?",
+    "options": [
+     "ਵਾਨ ਝੀਲ",
+     "ਕੈਸਪੀਅਨ ਸਾਗਰ",
+     "ਮ੍ਰਿਤ ਸਾਗਰ",
+     "ਉਰਮੀਆ ਝੀਲ"
+    ],
+    "explanation": "ਇਸ ਦੇ ਬਹੁਤ ਖਾਰੇ ਪਾਣੀ ਵਿੱਚ ਮੱਛੀਆਂ ਜਿਊਂਦੀਆਂ ਨਹੀਂ ਰਹਿ ਸਕਦੀਆਂ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-MATCH-WEST-ASIA-DEAD-SEA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Bahrain\nB. Armenia\nC. Yemen\nD. Lebanon\n1. Yerevan\n2. Beirut\n3. Sana'a\n4. Manama",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "Bahrain — Manama; Armenia — Yerevan; Yemen — Sana'a; Lebanon — Beirut."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. बहरीन\nB. आर्मेनिया\nC. यमन\nD. लेबनान\n1. येरेवान\n2. बेरूत\n3. सना\n4. मनामा",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "बहरीन — मनामा; आर्मेनिया — येरेवान; यमन — सना; लेबनान — बेरूत।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਬਹਿਰੀਨ\nB. ਅਰਮੀਨੀਆ\nC. ਯਮਨ\nD. ਲਿਬਨਾਨ\n1. ਯੇਰੇਵਾਨ\n2. ਬੈਰੂਤ\n3. ਸਨਾ\n4. ਮਨਾਮਾ",
+    "options": [
+     "A-2, B-1, C-3, D-4",
+     "A-4, B-1, C-2, D-3",
+     "A-3, B-2, C-1, D-4",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "ਬਹਿਰੀਨ — ਮਨਾਮਾ; ਅਰਮੀਨੀਆ — ਯੇਰੇਵਾਨ; ਯਮਨ — ਸਨਾ; ਲਿਬਨਾਨ — ਬੈਰੂਤ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-IDENTIFY-WEST-ASIA-JORDAN-RIVER": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which river falls into the Dead Sea?",
+    "options": [
+     "Tigris",
+     "Jordan River",
+     "Euphrates",
+     "Nile"
+    ],
+    "explanation": "It first passes through the Sea of Galilee, a freshwater lake."
+   },
+   "hi": {
+    "stem": "मृत सागर में कौन-सी नदी गिरती है?",
+    "options": [
+     "टिगरिस",
+     "जॉर्डन नदी",
+     "यूफ्रेट्स",
+     "नील"
+    ],
+    "explanation": "यह पहले मीठे जल की झील, गलील सागर, से होकर गुज़रती है।"
+   },
+   "pa": {
+    "stem": "ਮ੍ਰਿਤ ਸਾਗਰ ਵਿੱਚ ਕਿਹੜਾ ਦਰਿਆ ਡਿੱਗਦਾ ਹੈ?",
+    "options": [
+     "ਟਿਗਰਿਸ",
+     "ਜਾਰਡਨ ਦਰਿਆ",
+     "ਯੂਫਰੇਟਸ",
+     "ਨੀਲ"
+    ],
+    "explanation": "ਇਹ ਪਹਿਲਾਂ ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਝੀਲ, ਗੈਲਿਲੀ ਸਾਗਰ, ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-MATCH-WEST-ASIA-JORDAN-RIVER": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Socotra\nB. Baalbek\nC. Palmyra\nD. Babylon\n1. Yemen\n2. Iraq\n3. Syria\n4. Lebanon",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-3, C-1, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "Socotra — Yemen; Baalbek — Lebanon; Palmyra — Syria; Babylon — Iraq."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सोकोत्रा\nB. बालबेक\nC. पल्माइरा\nD. बेबीलोन\n1. यमन\n2. इराक\n3. सीरिया\n4. लेबनान",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-3, C-1, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "सोकोत्रा — यमन; बालबेक — लेबनान; पल्माइरा — सीरिया; बेबीलोन — इराक।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸੋਕੋਤਰਾ\nB. ਬਾਲਬੇਕ\nC. ਪਲਮਾਇਰਾ\nD. ਬਾਬਲ\n1. ਯਮਨ\n2. ਇਰਾਕ\n3. ਸੀਰੀਆ\n4. ਲਿਬਨਾਨ",
+    "options": [
+     "A-2, B-3, C-4, D-1",
+     "A-4, B-3, C-1, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-2, C-1, D-3"
+    ],
+    "explanation": "ਸੋਕੋਤਰਾ — ਯਮਨ; ਬਾਲਬੇਕ — ਲਿਬਨਾਨ; ਪਲਮਾਇਰਾ — ਸੀਰੀਆ; ਬਾਬਲ — ਇਰਾਕ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-IDENTIFY-WEST-ASIA-GULF-AQABA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The Israeli port of Eilat and the only port of Jordan lie on which gulf?",
+    "options": [
+     "Gulf of Aqaba",
+     "Gulf of Oman",
+     "Gulf of Aden",
+     "Persian Gulf"
+    ],
+    "explanation": "It is the north-eastern arm of the Red Sea."
+   },
+   "hi": {
+    "stem": "इज़राइल का इलात बंदरगाह और जॉर्डन का एकमात्र बंदरगाह किस खाड़ी पर हैं?",
+    "options": [
+     "अक़ाबा की खाड़ी",
+     "ओमान की खाड़ी",
+     "अदन की खाड़ी",
+     "फ़ारस की खाड़ी"
+    ],
+    "explanation": "यह लाल सागर की उत्तर-पूर्वी शाखा है।"
+   },
+   "pa": {
+    "stem": "ਇਜ਼ਰਾਈਲ ਦੀ ਏਲਾਤ ਬੰਦਰਗਾਹ ਅਤੇ ਜਾਰਡਨ ਦੀ ਇੱਕੋ-ਇੱਕ ਬੰਦਰਗਾਹ ਕਿਹੜੀ ਖਾੜੀ ਉੱਤੇ ਹਨ?",
+    "options": [
+     "ਅਕਾਬਾ ਦੀ ਖਾੜੀ",
+     "ਓਮਾਨ ਦੀ ਖਾੜੀ",
+     "ਅਦਨ ਦੀ ਖਾੜੀ",
+     "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ"
+    ],
+    "explanation": "ਇਹ ਲਾਲ ਸਾਗਰ ਦੀ ਉੱਤਰ-ਪੂਰਬੀ ਸ਼ਾਖਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-MATCH-WEST-ASIA-GULF-AQABA": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (West Asian place and country)",
+    "options": [
+     "Petra — Türkiye",
+     "Persepolis — Iran",
+     "Cappadocia — Iraq",
+     "Babylon — Lebanon"
+    ],
+    "explanation": "The correct pairs are: Persepolis — Iran; Petra — Jordan; Cappadocia — Türkiye; Babylon — Iraq."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (पश्चिम एशिया का प्रसिद्ध स्थान और देश)",
+    "options": [
+     "पेट्रा — तुर्किये",
+     "पर्सेपोलिस — ईरान",
+     "कप्पाडोसिया — इराक",
+     "बेबीलोन — लेबनान"
+    ],
+    "explanation": "सही युग्म: पर्सेपोलिस — ईरान; पेट्रा — जॉर्डन; कप्पाडोसिया — तुर्किये; बेबीलोन — इराक।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਪੱਛਮੀ ਏਸ਼ੀਆ ਦੀ ਮਸ਼ਹੂਰ ਥਾਂ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਪੈਟਰਾ — ਤੁਰਕੀ",
+     "ਪਰਸੇਪੋਲਿਸ — ਈਰਾਨ",
+     "ਕੈਪਾਡੋਸੀਆ — ਇਰਾਕ",
+     "ਬਾਬਲ — ਲਿਬਨਾਨ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਪਰਸੇਪੋਲਿਸ — ਈਰਾਨ; ਪੈਟਰਾ — ਜਾਰਡਨ; ਕੈਪਾਡੋਸੀਆ — ਤੁਰਕੀ; ਬਾਬਲ — ਇਰਾਕ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-IDENTIFY-WEST-ASIA-GULF-OMAN": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which gulf lies between Iran and Oman and opens into the Arabian Sea?",
+    "options": [
+     "Gulf of Aqaba",
+     "Gulf of Suez",
+     "Gulf of Mexico",
+     "Gulf of Oman"
+    ],
+    "explanation": "Ships from the Persian Gulf enter it through the Strait of Hormuz."
+   },
+   "hi": {
+    "stem": "कौन-सी खाड़ी ईरान और ओमान के बीच है और अरब सागर में खुलती है?",
+    "options": [
+     "अक़ाबा की खाड़ी",
+     "स्वेज़ की खाड़ी",
+     "मेक्सिको की खाड़ी",
+     "ओमान की खाड़ी"
+    ],
+    "explanation": "फ़ारस की खाड़ी के जहाज़ होर्मुज़ जलडमरूमध्य से होकर इसमें आते हैं।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੀ ਖਾੜੀ ਈਰਾਨ ਅਤੇ ਓਮਾਨ ਵਿਚਕਾਰ ਹੈ ਅਤੇ ਅਰਬ ਸਾਗਰ ਵਿੱਚ ਖੁੱਲ੍ਹਦੀ ਹੈ?",
+    "options": [
+     "ਅਕਾਬਾ ਦੀ ਖਾੜੀ",
+     "ਸੁਏਜ਼ ਦੀ ਖਾੜੀ",
+     "ਮੈਕਸੀਕੋ ਦੀ ਖਾੜੀ",
+     "ਓਮਾਨ ਦੀ ਖਾੜੀ"
+    ],
+    "explanation": "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਦੇ ਜਹਾਜ਼ ਹੋਰਮੁਜ਼ ਜਲਡਮਰੂ ਰਾਹੀਂ ਇਸ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP025-Q-VP-REGION-MATCH-WEST-ASIA-GULF-OMAN": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Saudi Arabia\nB. Kuwait\nC. United Arab Emirates\nD. Georgia\n1. Dirham\n2. Riyal\n3. Lari\n4. Dinar",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-3, B-1, C-4, D-2",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "Saudi Arabia — Riyal; Kuwait — Dinar; United Arab Emirates — Dirham; Georgia — Lari."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सऊदी अरब\nB. कुवैत\nC. संयुक्त अरब अमीरात\nD. जॉर्जिया\n1. दिरहम\n2. रियाल\n3. लारी\n4. दीनार",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-3, B-1, C-4, D-2",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "सऊदी अरब — रियाल; कुवैत — दीनार; संयुक्त अरब अमीरात — दिरहम; जॉर्जिया — लारी।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਾਊਦੀ ਅਰਬ\nB. ਕੁਵੈਤ\nC. ਸੰਯੁਕਤ ਅਰਬ ਅਮੀਰਾਤ\nD. ਜਾਰਜੀਆ\n1. ਦਿਰਹਾਮ\n2. ਰਿਆਲ\n3. ਲਾਰੀ\n4. ਦੀਨਾਰ",
+    "options": [
+     "A-2, B-4, C-1, D-3",
+     "A-3, B-1, C-4, D-2",
+     "A-1, B-2, C-4, D-3",
+     "A-4, B-1, C-3, D-2"
+    ],
+    "explanation": "ਸਾਊਦੀ ਅਰਬ — ਰਿਆਲ; ਕੁਵੈਤ — ਦੀਨਾਰ; ਸੰਯੁਕਤ ਅਰਬ ਅਮੀਰਾਤ — ਦਿਰਹਾਮ; ਜਾਰਜੀਆ — ਲਾਰੀ।"
+   }
+  }
+ },
+ "WGE-001-CP023-Q-VP-E4-DIRECT-PAKISTAN-INDUS": {
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "The ruins of Mohenjo-daro and Harappa are in which present-day country?",
+    "options": [
+     "India",
+     "Pakistan",
+     "Afghanistan",
+     "Iran"
+    ],
+    "explanation": "Mohenjo-daro is in Sindh, and Harappa is in Punjab."
+   },
+   "hi": {
+    "stem": "मोहनजोदड़ो और हड़प्पा के अवशेष वर्तमान में किस देश में हैं?",
+    "options": [
+     "भारत",
+     "पाकिस्तान",
+     "अफ़ग़ानिस्तान",
+     "ईरान"
+    ],
+    "explanation": "मोहनजोदड़ो सिंध में और हड़प्पा पंजाब में है।"
+   },
+   "pa": {
+    "stem": "ਮੋਹਿੰਜੋਦੜੋ ਅਤੇ ਹੜੱਪਾ ਦੇ ਖੰਡਰ ਅੱਜ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹਨ?",
+    "options": [
+     "ਭਾਰਤ",
+     "ਪਾਕਿਸਤਾਨ",
+     "ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ",
+     "ਈਰਾਨ"
+    ],
+    "explanation": "ਮੋਹਿੰਜੋਦੜੋ ਸਿੰਧ ਵਿੱਚ ਅਤੇ ਹੜੱਪਾ ਪੰਜਾਬ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP023-Q-VP-E4-MATCH-PAKISTAN-INDUS": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Herat\nB. Paro\nC. Sylhet\nD. Kandy\n1. Sri Lanka\n2. Bangladesh\n3. Afghanistan\n4. Bhutan",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-3, B-1, C-4, D-2",
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "Herat — Afghanistan; Paro — Bhutan; Sylhet — Bangladesh; Kandy — Sri Lanka."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. हेरात\nB. पारो\nC. सिलहट\nD. कैंडी\n1. श्रीलंका\n2. बांग्लादेश\n3. अफ़ग़ानिस्तान\n4. भूटान",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-3, B-1, C-4, D-2",
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "हेरात — अफ़ग़ानिस्तान; पारो — भूटान; सिलहट — बांग्लादेश; कैंडी — श्रीलंका।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਹੇਰਾਤ\nB. ਪਾਰੋ\nC. ਸਿਲਹਟ\nD. ਕੈਂਡੀ\n1. ਸ੍ਰੀਲੰਕਾ\n2. ਬੰਗਲਾਦੇਸ਼\n3. ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ\n4. ਭੂਟਾਨ",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-3, B-1, C-4, D-2",
+     "A-3, B-4, C-2, D-1",
+     "A-3, B-4, C-1, D-2"
+    ],
+    "explanation": "ਹੇਰਾਤ — ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ; ਪਾਰੋ — ਭੂਟਾਨ; ਸਿਲਹਟ — ਬੰਗਲਾਦੇਸ਼; ਕੈਂਡੀ — ਸ੍ਰੀਲੰਕਾ।"
+   }
+  }
+ },
+ "WGE-001-CP023-Q-VP-E4-DIRECT-NEPAL-HIMALAYA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which country's national flag is not rectangular?",
+    "options": [
+     "Bhutan",
+     "Sri Lanka",
+     "Pakistan",
+     "Nepal"
+    ],
+    "explanation": "It is made of two triangles, one above the other."
+   },
+   "hi": {
+    "stem": "किस देश का राष्ट्रीय ध्वज आयताकार नहीं है?",
+    "options": [
+     "भूटान",
+     "श्रीलंका",
+     "पाकिस्तान",
+     "नेपाल"
+    ],
+    "explanation": "यह एक के ऊपर एक दो त्रिभुजों से बना है।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਕੌਮੀ ਝੰਡਾ ਆਇਤਾਕਾਰ ਨਹੀਂ ਹੈ?",
+    "options": [
+     "ਭੂਟਾਨ",
+     "ਸ੍ਰੀਲੰਕਾ",
+     "ਪਾਕਿਸਤਾਨ",
+     "ਨੇਪਾਲ"
+    ],
+    "explanation": "ਇਹ ਇੱਕ ਦੇ ਉੱਪਰ ਇੱਕ ਦੋ ਤਿਕੋਣਾਂ ਤੋਂ ਬਣਿਆ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP023-Q-VP-E4-MATCH-NEPAL-HIMALAYA": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Sylhet\nB. Pokhara\nC. Kandy\nD. Herat\n1. Nepal\n2. Bangladesh\n3. Afghanistan\n4. Sri Lanka",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "Sylhet — Bangladesh; Pokhara — Nepal; Kandy — Sri Lanka; Herat — Afghanistan."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. सिलहट\nB. पोखरा\nC. कैंडी\nD. हेरात\n1. नेपाल\n2. बांग्लादेश\n3. अफ़ग़ानिस्तान\n4. श्रीलंका",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "सिलहट — बांग्लादेश; पोखरा — नेपाल; कैंडी — श्रीलंका; हेरात — अफ़ग़ानिस्तान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਸਿਲਹਟ\nB. ਪੋਖਰਾ\nC. ਕੈਂਡੀ\nD. ਹੇਰਾਤ\n1. ਨੇਪਾਲ\n2. ਬੰਗਲਾਦੇਸ਼\n3. ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ\n4. ਸ੍ਰੀਲੰਕਾ",
+    "options": [
+     "A-1, B-4, C-3, D-2",
+     "A-2, B-3, C-4, D-1",
+     "A-1, B-2, C-3, D-4",
+     "A-2, B-1, C-4, D-3"
+    ],
+    "explanation": "ਸਿਲਹਟ — ਬੰਗਲਾਦੇਸ਼; ਪੋਖਰਾ — ਨੇਪਾਲ; ਕੈਂਡੀ — ਸ੍ਰੀਲੰਕਾ; ਹੇਰਾਤ — ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP023-Q-VP-E4-DIRECT-BHUTAN-EASTERN-HIMALAYA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which small Himalayan country is known for absorbing more carbon dioxide than it produces?",
+    "options": [
+     "Bhutan",
+     "Nepal",
+     "Afghanistan",
+     "Bangladesh"
+    ],
+    "explanation": "Forests cover about 70% of its land."
+   },
+   "hi": {
+    "stem": "कौन-सा छोटा हिमालयी देश जितनी कार्बन डाइऑक्साइड छोड़ता है उससे अधिक सोखने के लिए जाना जाता है?",
+    "options": [
+     "भूटान",
+     "नेपाल",
+     "अफ़ग़ानिस्तान",
+     "बांग्लादेश"
+    ],
+    "explanation": "इसकी लगभग 70% भूमि पर वन हैं।"
+   },
+   "pa": {
+    "stem": "ਕਿਹੜਾ ਛੋਟਾ ਹਿਮਾਲਿਆਈ ਦੇਸ਼ ਜਿੰਨੀ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਛੱਡਦਾ ਹੈ ਉਸ ਤੋਂ ਵੱਧ ਸੋਖਣ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+     "ਭੂਟਾਨ",
+     "ਨੇਪਾਲ",
+     "ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ",
+     "ਬੰਗਲਾਦੇਸ਼"
+    ],
+    "explanation": "ਇਸ ਦੀ ਲਗਭਗ 70% ਧਰਤੀ ਉੱਤੇ ਜੰਗਲ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP023-Q-VP-E4-MATCH-BHUTAN-EASTERN-HIMALAYA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Chattogram (Chittagong)\nB. Trincomalee\nC. Mundra\nD. Gwadar\n1. Pakistan\n2. Sri Lanka\n3. Bangladesh\n4. India",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "Chattogram (Chittagong) — Bangladesh; Trincomalee — Sri Lanka; Mundra — India; Gwadar — Pakistan."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. चट्टोग्राम (चटगाँव)\nB. त्रिंकोमाली\nC. मुंद्रा\nD. ग्वादर\n1. पाकिस्तान\n2. श्रीलंका\n3. बांग्लादेश\n4. भारत",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "चट्टोग्राम (चटगाँव) — बांग्लादेश; त्रिंकोमाली — श्रीलंका; मुंद्रा — भारत; ग्वादर — पाकिस्तान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਚਟੋਗਰਾਮ (ਚਿਟਾਗਾਂਗ)\nB. ਤ੍ਰਿੰਕੋਮਾਲੀ\nC. ਮੁੰਦਰਾ\nD. ਗਵਾਦਰ\n1. ਪਾਕਿਸਤਾਨ\n2. ਸ੍ਰੀਲੰਕਾ\n3. ਬੰਗਲਾਦੇਸ਼\n4. ਭਾਰਤ",
+    "options": [
+     "A-3, B-2, C-4, D-1",
+     "A-1, B-4, C-3, D-2",
+     "A-1, B-2, C-3, D-4",
+     "A-1, B-4, C-2, D-3"
+    ],
+    "explanation": "ਚਟੋਗਰਾਮ (ਚਿਟਾਗਾਂਗ) — ਬੰਗਲਾਦੇਸ਼; ਤ੍ਰਿੰਕੋਮਾਲੀ — ਸ੍ਰੀਲੰਕਾ; ਮੁੰਦਰਾ — ਭਾਰਤ; ਗਵਾਦਰ — ਪਾਕਿਸਤਾਨ।"
+   }
+  }
+ },
+ "WGE-001-CP023-Q-VP-E4-DIRECT-BANGLADESH-DELTA": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The larger part of the Sundarbans mangrove forest lies in which country?",
+    "options": [
+     "Myanmar",
+     "Sri Lanka",
+     "Bangladesh",
+     "Pakistan"
+    ],
+    "explanation": "About 60% of the forest is in Bangladesh, and the rest is in India."
+   },
+   "hi": {
+    "stem": "सुंदरबन मैंग्रोव वन का अधिक भाग किस देश में है?",
+    "options": [
+     "म्यांमार",
+     "श्रीलंका",
+     "बांग्लादेश",
+     "पाकिस्तान"
+    ],
+    "explanation": "इस वन का लगभग 60% भाग बांग्लादेश में और शेष भारत में है।"
+   },
+   "pa": {
+    "stem": "ਸੁੰਦਰਬਨ ਦੇ ਮੈਂਗਰੋਵ ਜੰਗਲ ਦਾ ਵੱਧ ਹਿੱਸਾ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਮਿਆਂਮਾਰ",
+     "ਸ੍ਰੀਲੰਕਾ",
+     "ਬੰਗਲਾਦੇਸ਼",
+     "ਪਾਕਿਸਤਾਨ"
+    ],
+    "explanation": "ਇਸ ਜੰਗਲ ਦਾ ਲਗਭਗ 60% ਹਿੱਸਾ ਬੰਗਲਾਦੇਸ਼ ਵਿੱਚ ਅਤੇ ਬਾਕੀ ਭਾਰਤ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP023-Q-VP-E4-MATCH-BANGLADESH-DELTA": {
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Match the following:\nA. Pidurutalagala\nB. Mount Everest\nC. Noshaq\nD. Gangkhar Puensum\n1. Sri Lanka\n2. Bhutan\n3. Nepal\n4. Afghanistan",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "Pidurutalagala — Sri Lanka; Mount Everest — Nepal; Noshaq — Afghanistan; Gangkhar Puensum — Bhutan."
+   },
+   "hi": {
+    "stem": "निम्नलिखित का सही मिलान कीजिए:\nA. पिदुरुतलागला\nB. माउंट एवरेस्ट\nC. नोशाक\nD. गंगखर पुएनसुम\n1. श्रीलंका\n2. भूटान\n3. नेपाल\n4. अफ़ग़ानिस्तान",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "पिदुरुतलागला — श्रीलंका; माउंट एवरेस्ट — नेपाल; नोशाक — अफ़ग़ानिस्तान; गंगखर पुएनसुम — भूटान।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਦਾ ਸਹੀ ਮੇਲ ਕਰੋ:\nA. ਪਿਦੁਰੁਤਲਾਗਲਾ\nB. ਮਾਊਂਟ ਐਵਰੈਸਟ\nC. ਨੋਸ਼ਾਕ\nD. ਗੰਗਖਰ ਪੁਏਨਸੁਮ\n1. ਸ੍ਰੀਲੰਕਾ\n2. ਭੂਟਾਨ\n3. ਨੇਪਾਲ\n4. ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ",
+    "options": [
+     "A-1, B-3, C-4, D-2",
+     "A-1, B-4, C-3, D-2",
+     "A-4, B-2, C-3, D-1",
+     "A-1, B-3, C-2, D-4"
+    ],
+    "explanation": "ਪਿਦੁਰੁਤਲਾਗਲਾ — ਸ੍ਰੀਲੰਕਾ; ਮਾਊਂਟ ਐਵਰੈਸਟ — ਨੇਪਾਲ; ਨੋਸ਼ਾਕ — ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ; ਗੰਗਖਰ ਪੁਏਨਸੁਮ — ਭੂਟਾਨ।"
+   }
+  },
+  "sourceIds": [
+   "MAPSOFWORLD-HIGHEST-POINTS"
+  ]
+ },
+ "WGE-001-CP023-Q-VP-E4-DIRECT-SRI-LANKA-ISLAND": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The Mahaweli is the longest river of which country?",
+    "options": [
+     "Nepal",
+     "Bangladesh",
+     "Sri Lanka",
+     "Myanmar"
+    ],
+    "explanation": "It is about 335 km long and falls into the Bay of Bengal near Trincomalee."
+   },
+   "hi": {
+    "stem": "महावेली किस देश की सबसे लंबी नदी है?",
+    "options": [
+     "नेपाल",
+     "बांग्लादेश",
+     "श्रीलंका",
+     "म्यांमार"
+    ],
+    "explanation": "यह लगभग 335 कि.मी. लंबी है और त्रिंकोमाली के पास बंगाल की खाड़ी में गिरती है।"
+   },
+   "pa": {
+    "stem": "ਮਹਾਵੇਲੀ ਕਿਹੜੇ ਦੇਸ਼ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਰਿਆ ਹੈ?",
+    "options": [
+     "ਨੇਪਾਲ",
+     "ਬੰਗਲਾਦੇਸ਼",
+     "ਸ੍ਰੀਲੰਕਾ",
+     "ਮਿਆਂਮਾਰ"
+    ],
+    "explanation": "ਇਹ ਲਗਭਗ 335 ਕਿ.ਮੀ. ਲੰਮਾ ਹੈ ਅਤੇ ਤ੍ਰਿੰਕੋਮਾਲੀ ਨੇੜੇ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+   }
+  }
+ },
+ "WGE-001-CP023-Q-VP-E4-MATCH-SRI-LANKA-ISLAND": {
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (Highest peak and country: South Asia)",
+    "options": [
+     "Gangkhar Puensum — Nepal",
+     "Noshaq — Bhutan",
+     "Pidurutalagala — Sri Lanka",
+     "Mount Everest — Afghanistan"
+    ],
+    "explanation": "The correct pairs are: Pidurutalagala — Sri Lanka; Gangkhar Puensum — Bhutan; Noshaq — Afghanistan; Mount Everest — Nepal."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (सबसे ऊँची चोटी और देश: दक्षिण एशिया)",
+    "options": [
+     "गंगखर पुएनसुम — नेपाल",
+     "नोशाक — भूटान",
+     "पिदुरुतलागला — श्रीलंका",
+     "माउंट एवरेस्ट — अफ़ग़ानिस्तान"
+    ],
+    "explanation": "सही युग्म: पिदुरुतलागला — श्रीलंका; गंगखर पुएनसुम — भूटान; नोशाक — अफ़ग़ानिस्तान; माउंट एवरेस्ट — नेपाल।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਅਤੇ ਦੇਸ਼: ਦੱਖਣੀ ਏਸ਼ੀਆ)",
+    "options": [
+     "ਗੰਗਖਰ ਪੁਏਨਸੁਮ — ਨੇਪਾਲ",
+     "ਨੋਸ਼ਾਕ — ਭੂਟਾਨ",
+     "ਪਿਦੁਰੁਤਲਾਗਲਾ — ਸ੍ਰੀਲੰਕਾ",
+     "ਮਾਊਂਟ ਐਵਰੈਸਟ — ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਪਿਦੁਰੁਤਲਾਗਲਾ — ਸ੍ਰੀਲੰਕਾ; ਗੰਗਖਰ ਪੁਏਨਸੁਮ — ਭੂਟਾਨ; ਨੋਸ਼ਾਕ — ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ; ਮਾਊਂਟ ਐਵਰੈਸਟ — ਨੇਪਾਲ।"
+   }
+  },
+  "sourceIds": [
+   "MAPSOFWORLD-HIGHEST-POINTS"
+  ]
+ },
+ "WGE-001-CP023-Q-VP-E4-DIRECT-MALDIVES-ATOLLS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which South Asian country is made up entirely of coral islands (atolls)?",
+    "options": [
+     "Sri Lanka",
+     "Bangladesh",
+     "Pakistan",
+     "Maldives"
+    ],
+    "explanation": "It has about 1,200 islands, and people live on about 200 of them."
+   },
+   "hi": {
+    "stem": "दक्षिण एशिया का कौन-सा देश पूरी तरह प्रवाल द्वीपों (एटॉल) से बना है?",
+    "options": [
+     "श्रीलंका",
+     "बांग्लादेश",
+     "पाकिस्तान",
+     "मालदीव"
+    ],
+    "explanation": "इसमें लगभग 1,200 द्वीप हैं, जिनमें से लगभग 200 पर लोग रहते हैं।"
+   },
+   "pa": {
+    "stem": "ਦੱਖਣੀ ਏਸ਼ੀਆ ਦਾ ਕਿਹੜਾ ਦੇਸ਼ ਪੂਰੀ ਤਰ੍ਹਾਂ ਮੂੰਗੇ ਦੇ ਟਾਪੂਆਂ (ਐਟੋਲ) ਤੋਂ ਬਣਿਆ ਹੈ?",
+    "options": [
+     "ਸ੍ਰੀਲੰਕਾ",
+     "ਬੰਗਲਾਦੇਸ਼",
+     "ਪਾਕਿਸਤਾਨ",
+     "ਮਾਲਦੀਵ"
+    ],
+    "explanation": "ਇਸ ਵਿੱਚ ਲਗਭਗ 1,200 ਟਾਪੂ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ਲਗਭਗ 200 ਉੱਤੇ ਲੋਕ ਰਹਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ "WGE-001-CP023-Q-VP-E4-MATCH-MALDIVES-ATOLLS": {
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which of the following pairs is correctly matched? (South Asian city and country)",
+    "options": [
+     "Kandy — Bangladesh",
+     "Multan — Sri Lanka",
+     "Sylhet — Nepal",
+     "Herat — Afghanistan"
+    ],
+    "explanation": "The correct pairs are: Herat — Afghanistan; Kandy — Sri Lanka; Multan — Pakistan; Sylhet — Bangladesh."
+   },
+   "hi": {
+    "stem": "निम्नलिखित में से कौन-सा युग्म सही सुमेलित है? (दक्षिण एशियाई शहर और देश)",
+    "options": [
+     "कैंडी — बांग्लादेश",
+     "मुल्तान — श्रीलंका",
+     "सिलहट — नेपाल",
+     "हेरात — अफ़ग़ानिस्तान"
+    ],
+    "explanation": "सही युग्म: हेरात — अफ़ग़ानिस्तान; कैंडी — श्रीलंका; मुल्तान — पाकिस्तान; सिलहट — बांग्लादेश।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਮੇਲ ਖਾਂਦਾ ਹੈ? (ਦੱਖਣੀ ਏਸ਼ੀਆਈ ਸ਼ਹਿਰ ਅਤੇ ਦੇਸ਼)",
+    "options": [
+     "ਕੈਂਡੀ — ਬੰਗਲਾਦੇਸ਼",
+     "ਮੁਲਤਾਨ — ਸ੍ਰੀਲੰਕਾ",
+     "ਸਿਲਹਟ — ਨੇਪਾਲ",
+     "ਹੇਰਾਤ — ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ"
+    ],
+    "explanation": "ਸਹੀ ਜੋੜੇ: ਹੇਰਾਤ — ਅਫ਼ਗ਼ਾਨਿਸਤਾਨ; ਕੈਂਡੀ — ਸ੍ਰੀਲੰਕਾ; ਮੁਲਤਾਨ — ਪਾਕਿਸਤਾਨ; ਸਿਲਹਟ — ਬੰਗਲਾਦੇਸ਼।"
+   }
+  }
  }
 }
