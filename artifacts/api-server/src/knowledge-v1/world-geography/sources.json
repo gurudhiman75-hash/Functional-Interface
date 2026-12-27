@@ -1415,7 +1415,7 @@
   {
     "id": "UN-INDIA-HDR-2026",
     "title": "United Nations in India: India enters high human development category (2 December 2026)",
-    "url": "https://india.un.org/en/stories?sort_order=ASC",
+    "url": "https://india.un.org/en/326950-india-enters-high-human-development-category-first-time-ranks-127-out-193-countries",
     "section": "India rank 127, HDI 0.700",
     "kind": "primary-agency",
     "consultedOn": "2026-12-27",
@@ -1441,8 +1441,8 @@
   },
   {
     "id": "WORLDSTEEL-2025",
-    "title": "Hürriyet Daily News: Crude steel ranking 2025 (World Steel Association)",
-    "url": "https://www.hurriyetdailynews.com/turkiye-overtakes-germany-to-rank-seventh-in-steel-output-225038",
+    "title": "Expometals: The steel planisphere, major steel-producing countries (World Steel Association data)",
+    "url": "https://ssr.expometals.net/en/news/the-steel-planisphere-the-major-steel-producing-countries-id17086",
     "section": "China, India",
     "kind": "educational-reference",
     "consultedOn": "2026-12-27",
@@ -1468,9 +1468,9 @@
   },
   {
     "id": "INTENG-RAIL-TUNNELS",
-    "title": "Interesting Engineering: Longest railway tunnels",
-    "url": "https://interestingengineering.com/lists/world-7-longest-railway-tunnels",
-    "section": "Gotthard, Seikan, Channel",
+    "title": "GKToday: Longest Bridges, Tunnels and Highways",
+    "url": "https://www.gktoday.in/longest-bridges-tunnels-and-highways/",
+    "section": "Gotthard Base Tunnel, Channel Tunnel",
     "kind": "educational-reference",
     "consultedOn": "2026-12-27",
     "retrievalStatus": "search-excerpt"
