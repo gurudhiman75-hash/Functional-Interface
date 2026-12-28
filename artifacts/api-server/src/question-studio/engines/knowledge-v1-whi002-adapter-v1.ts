@@ -2,6 +2,7 @@ import { deterministicShuffle } from "../../knowledge-v1/deterministic";
 import en from "../../knowledge-v1/world-history-cp002-en-v1.json";
 import hi from "../../knowledge-v1/world-history-cp002-hi-v1.json";
 import pa from "../../knowledge-v1/world-history-cp002-pa-v1.json";
+import { applyWhiEditorialV1 } from "../../knowledge-v1/world-history/whi-001-editorial-corrections-v1";
 import type {
   QuestionStudioEngineAdapter,
   QuestionStudioGenerationRequest,
@@ -50,7 +51,8 @@ const rawByLanguage: Readonly<Record<QuestionStudioLanguage, readonly RawQuestio
   pa: pa as RawQuestion[],
 };
 function normalizeCorpus(language: QuestionStudioLanguage): readonly Question[] {
-  const normalized = rawByLanguage[language].map((q) => {
+  const normalized = rawByLanguage[language].map((row) => {
+    const q = applyWhiEditorialV1(row, language);
     const options = q.options.map((option) => option.text);
     const correctIndex = q.options.findIndex((option) => option.key === q.correctOption);
     if (correctIndex < 0) throw new Error(`${q.questionId}: missing keyed answer`);

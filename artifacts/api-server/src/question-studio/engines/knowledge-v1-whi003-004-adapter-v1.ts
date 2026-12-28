@@ -8,6 +8,7 @@ import cp004pa from "../../knowledge-v1/world-history-cp004-pa-v1.json";
 import cp005en from "../../knowledge-v1/world-history-cp005-en-v1.json";
 import cp005hi from "../../knowledge-v1/world-history-cp005-hi-v1.json";
 import cp005pa from "../../knowledge-v1/world-history-cp005-pa-v1.json";
+import { applyWhiEditorialV1 } from "../../knowledge-v1/world-history/whi-001-editorial-corrections-v1";
 import type {
   QuestionStudioEngineAdapter,
   QuestionStudioGenerationRequest,
@@ -65,7 +66,8 @@ const difficulties = ["Easy", "Medium", "Hard"] as const;
 const locales: Readonly<Record<QuestionStudioLanguage, string>> = { en: "en-IN", hi: "hi-IN", pa: "pa-IN" };
 
 function normalize(config: Config, language: QuestionStudioLanguage): readonly Question[] {
-  const rows = config.pools[language].map((q) => {
+  const rows = config.pools[language].map((row) => {
+    const q = applyWhiEditorialV1(row, language);
     const options = q.options.map((option) => option.text);
     const correctIndex = q.options.findIndex((option) => option.key === q.correctOption);
     if (correctIndex < 0) throw new Error(`${q.questionId}: missing keyed answer`);
