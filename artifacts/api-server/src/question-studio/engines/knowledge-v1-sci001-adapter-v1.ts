@@ -33,7 +33,7 @@ const locales: Readonly<Record<ScienceLocaleV1, string>> = Object.freeze({
 });
 
 /** 5,280 authored questions less the retired physics two-statement questions. */
-const SERVED_QUESTIONS_PER_LANGUAGE = 2945;
+const SERVED_QUESTIONS_PER_LANGUAGE = 2973;
 
 function materialize(locale: ScienceLocaleV1): readonly ScienceFinalLocalizedQuestionV1[] {
   return Object.freeze(

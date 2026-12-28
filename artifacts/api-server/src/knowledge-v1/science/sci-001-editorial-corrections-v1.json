@@ -17567,6 +17567,38 @@
    "explanation": "ਦਰਪਣ ਦੀ ਉਚਾਈ ਵਿਅਕਤੀ ਦੀ ਉਚਾਈ ਤੋਂ ਅੱਧੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।"
   }
  },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A02-A24": {
+  "en": {
+   "stem": "An object moves towards a fixed plane mirror at 2 m/s. At what speed do the object and its image approach each other?",
+   "options": [
+    "4 m/s",
+    "2 m/s",
+    "1 m/s",
+    "8 m/s"
+   ],
+   "explanation": "The image moves towards the mirror at the same speed, so the gap closes at 2 + 2 = 4 m/s."
+  },
+  "hi": {
+   "stem": "एक वस्तु स्थिर समतल दर्पण की ओर 2 m/s से बढ़ती है। वस्तु और उसका प्रतिबिंब किस चाल से एक-दूसरे के पास आते हैं?",
+   "options": [
+    "4 m/s",
+    "2 m/s",
+    "1 m/s",
+    "8 m/s"
+   ],
+   "explanation": "प्रतिबिंब भी उसी चाल से दर्पण की ओर बढ़ता है, इसलिए दूरी 2 + 2 = 4 m/s से घटती है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਵਸਤੂ ਖੜ੍ਹੇ ਸਮਤਲ ਦਰਪਣ ਵੱਲ 2 m/s ਨਾਲ ਵਧਦੀ ਹੈ। ਵਸਤੂ ਅਤੇ ਉਸ ਦਾ ਪ੍ਰਤਿਬਿੰਬ ਕਿਸ ਚਾਲ ਨਾਲ ਇੱਕ-ਦੂਜੇ ਦੇ ਨੇੜੇ ਆਉਂਦੇ ਹਨ?",
+   "options": [
+    "4 m/s",
+    "2 m/s",
+    "1 m/s",
+    "8 m/s"
+   ],
+   "explanation": "ਪ੍ਰਤਿਬਿੰਬ ਵੀ ਓਸੇ ਚਾਲ ਨਾਲ ਦਰਪਣ ਵੱਲ ਵਧਦਾ ਹੈ, ਇਸ ਲਈ ਦੂਰੀ 2 + 2 = 4 m/s ਨਾਲ ਘਟਦੀ ਹੈ।"
+  }
+ },
  "SCI-PHYS-V2-SCI-CP-007-PAIR-A03-A23": {
   "en": {
    "stem": "The word AMBULANCE is written in reverse on the vehicle so that drivers ahead",
@@ -17663,6 +17695,38 @@
    "explanation": "ਬਲਬ ਅਵਤਲ ਪਰਾਵਰਤਕ ਦੇ ਫੋਕਸ ਉੱਤੇ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।"
   }
  },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A04-A24": {
+  "en": {
+   "stem": "An object is placed 30 cm in front of a concave mirror of focal length 20 cm. Where is the image formed?",
+   "options": [
+    "60 cm behind the mirror",
+    "60 cm in front of the mirror",
+    "12 cm in front of the mirror",
+    "50 cm in front of the mirror"
+   ],
+   "explanation": "1/v = 1/f − 1/u = −1/20 + 1/30 = −1/60, so v = −60 cm. The image is real."
+  },
+  "hi": {
+   "stem": "20 cm फोकस दूरी वाले अवतल दर्पण के सामने 30 cm पर एक वस्तु रखी है। प्रतिबिंब कहाँ बनेगा?",
+   "options": [
+    "दर्पण के पीछे 60 cm पर",
+    "दर्पण के सामने 60 cm पर",
+    "दर्पण के सामने 12 cm पर",
+    "दर्पण के सामने 50 cm पर"
+   ],
+   "explanation": "1/v = 1/f − 1/u = −1/20 + 1/30 = −1/60, इसलिए v = −60 cm। प्रतिबिंब वास्तविक है।"
+  },
+  "pa": {
+   "stem": "20 cm ਫੋਕਸ ਦੂਰੀ ਵਾਲੇ ਅਵਤਲ ਦਰਪਣ ਦੇ ਸਾਹਮਣੇ 30 cm ਉੱਤੇ ਇੱਕ ਵਸਤੂ ਰੱਖੀ ਹੈ। ਪ੍ਰਤਿਬਿੰਬ ਕਿੱਥੇ ਬਣੇਗਾ?",
+   "options": [
+    "ਦਰਪਣ ਦੇ ਪਿੱਛੇ 60 cm ਉੱਤੇ",
+    "ਦਰਪਣ ਦੇ ਸਾਹਮਣੇ 60 cm ਉੱਤੇ",
+    "ਦਰਪਣ ਦੇ ਸਾਹਮਣੇ 12 cm ਉੱਤੇ",
+    "ਦਰਪਣ ਦੇ ਸਾਹਮਣੇ 50 cm ਉੱਤੇ"
+   ],
+   "explanation": "1/v = 1/f − 1/u = −1/20 + 1/30 = −1/60, ਇਸ ਲਈ v = −60 cm। ਪ੍ਰਤਿਬਿੰਬ ਵਾਸਤਵਿਕ ਹੈ।"
+  }
+ },
  "SCI-PHYS-V2-SCI-CP-007-PAIR-A05-A23": {
   "en": {
    "stem": "The image formed by a convex mirror is always",
@@ -17693,6 +17757,70 @@
     "ਆਭਾਸੀ, ਸਿੱਧਾ ਅਤੇ ਛੋਟਾ"
    ],
    "explanation": "ਪ੍ਰਤਿਬਿੰਬ ਦਰਪਣ ਦੇ ਪਿੱਛੇ ਧਰੁਵ ਅਤੇ ਫੋਕਸ ਦੇ ਵਿਚਕਾਰ ਬਣਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A05-A24": {
+  "en": {
+   "stem": "An object is 20 cm in front of a convex mirror of focal length 20 cm. Where is the image formed?",
+   "options": [
+    "10 cm behind the mirror",
+    "20 cm behind the mirror",
+    "10 cm in front of the mirror",
+    "At infinity"
+   ],
+   "explanation": "1/v = 1/f − 1/u = 1/20 + 1/20 = 1/10, so v = +10 cm. The image is virtual."
+  },
+  "hi": {
+   "stem": "20 cm फोकस दूरी वाले उत्तल दर्पण के सामने 20 cm पर एक वस्तु है। प्रतिबिंब कहाँ बनेगा?",
+   "options": [
+    "दर्पण के पीछे 10 cm पर",
+    "दर्पण के पीछे 20 cm पर",
+    "दर्पण के सामने 10 cm पर",
+    "अनंत पर"
+   ],
+   "explanation": "1/v = 1/f − 1/u = 1/20 + 1/20 = 1/10, इसलिए v = +10 cm। प्रतिबिंब आभासी है।"
+  },
+  "pa": {
+   "stem": "20 cm ਫੋਕਸ ਦੂਰੀ ਵਾਲੇ ਉੱਤਲ ਦਰਪਣ ਦੇ ਸਾਹਮਣੇ 20 cm ਉੱਤੇ ਇੱਕ ਵਸਤੂ ਹੈ। ਪ੍ਰਤਿਬਿੰਬ ਕਿੱਥੇ ਬਣੇਗਾ?",
+   "options": [
+    "ਦਰਪਣ ਦੇ ਪਿੱਛੇ 10 cm ਉੱਤੇ",
+    "ਦਰਪਣ ਦੇ ਪਿੱਛੇ 20 cm ਉੱਤੇ",
+    "ਦਰਪਣ ਦੇ ਸਾਹਮਣੇ 10 cm ਉੱਤੇ",
+    "ਅਨੰਤ ਉੱਤੇ"
+   ],
+   "explanation": "1/v = 1/f − 1/u = 1/20 + 1/20 = 1/10, ਇਸ ਲਈ v = +10 cm। ਪ੍ਰਤਿਬਿੰਬ ਆਭਾਸੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A06-A24": {
+  "en": {
+   "stem": "The magnification produced by a concave mirror is −1. The object is placed",
+   "options": [
+    "at the focus",
+    "between the focus and the pole",
+    "at the centre of curvature",
+    "at infinity"
+   ],
+   "explanation": "The minus sign shows a real, inverted image. A value of 1 shows that it is of the same size."
+  },
+  "hi": {
+   "stem": "एक अवतल दर्पण का आवर्धन −1 है। वस्तु कहाँ रखी है?",
+   "options": [
+    "फोकस पर",
+    "फोकस और ध्रुव के बीच",
+    "वक्रता केंद्र पर",
+    "अनंत पर"
+   ],
+   "explanation": "ऋण चिह्न वास्तविक और उलटा प्रतिबिंब बताता है। मान 1 बताता है कि वह वस्तु के बराबर है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਅਵਤਲ ਦਰਪਣ ਦਾ ਵਡਦਰਸ਼ਨ (ਮੈਗਨੀਫਿਕੇਸ਼ਨ) −1 ਹੈ। ਵਸਤੂ ਕਿੱਥੇ ਰੱਖੀ ਹੈ?",
+   "options": [
+    "ਫੋਕਸ ਉੱਤੇ",
+    "ਫੋਕਸ ਅਤੇ ਧਰੁਵ ਦੇ ਵਿਚਕਾਰ",
+    "ਵਕਰਤਾ ਕੇਂਦਰ ਉੱਤੇ",
+    "ਅਨੰਤ ਉੱਤੇ"
+   ],
+   "explanation": "ਰਿਣ ਚਿੰਨ੍ਹ ਵਾਸਤਵਿਕ ਅਤੇ ਉਲਟਾ ਪ੍ਰਤਿਬਿੰਬ ਦੱਸਦਾ ਹੈ। ਮੁੱਲ 1 ਦੱਸਦਾ ਹੈ ਕਿ ਉਹ ਵਸਤੂ ਦੇ ਬਰਾਬਰ ਹੈ।"
   }
  },
  "SCI-PHYS-V2-SCI-CP-007-PAIR-A07-A21": {
@@ -17791,6 +17919,38 @@
    "explanation": "ਪਾਣੀ ਤੋਂ ਹਵਾ ਵਿੱਚ ਜਾਂਦੇ ਸਮੇਂ ਪ੍ਰਕਾਸ਼ ਦੀ ਦਿਸ਼ਾ ਬਦਲ ਜਾਂਦੀ ਹੈ।"
   }
  },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A07-A24": {
+  "en": {
+   "stem": "Light enters a medium from air at 45° and is refracted at 30°. The refractive index of the medium is",
+   "options": [
+    "√3",
+    "1.5",
+    "2",
+    "√2"
+   ],
+   "explanation": "n = sin 45° ÷ sin 30° = √2, or about 1.41."
+  },
+  "hi": {
+   "stem": "प्रकाश वायु से एक माध्यम में 45° पर प्रवेश करता है और 30° पर अपवर्तित होता है। माध्यम का अपवर्तनांक कितना है?",
+   "options": [
+    "√3",
+    "1.5",
+    "2",
+    "√2"
+   ],
+   "explanation": "n = sin 45° ÷ sin 30° = √2, यानी लगभग 1.41।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਕਾਸ਼ ਹਵਾ ਤੋਂ ਇੱਕ ਮਾਧਿਅਮ ਵਿੱਚ 45° ਉੱਤੇ ਦਾਖਲ ਹੁੰਦਾ ਹੈ ਅਤੇ 30° ਉੱਤੇ ਅਪਵਰਤਿਤ ਹੁੰਦਾ ਹੈ। ਮਾਧਿਅਮ ਦਾ ਅਪਵਰਤਨਾਂਕ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "√3",
+    "1.5",
+    "2",
+    "√2"
+   ],
+   "explanation": "n = sin 45° ÷ sin 30° = √2, ਯਾਨੀ ਲਗਭਗ 1.41।"
+  }
+ },
  "SCI-PHYS-V2-SCI-CP-007-PAIR-A08-A22": {
   "en": {
    "stem": "The refractive index of a glass is 1.5. The speed of light in it is",
@@ -17853,6 +18013,70 @@
     "ਬਰਫ਼"
    ],
    "explanation": "ਹੀਰੇ ਦਾ ਅਪਵਰਤਨਾਂਕ ਲਗਭਗ 2.42, ਕੱਚ ਦਾ ਲਗਭਗ 1.5 ਅਤੇ ਪਾਣੀ ਦਾ 1.33 ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A08-A24": {
+  "en": {
+   "stem": "The refractive index of water is 4/3 and that of glass is 3/2. The refractive index of glass with respect to water is",
+   "options": [
+    "8/9",
+    "2",
+    "1/2",
+    "9/8"
+   ],
+   "explanation": "Divide the index of glass by that of water: 3/2 ÷ 4/3 = 9/8."
+  },
+  "hi": {
+   "stem": "जल का अपवर्तनांक 4/3 और काँच का 3/2 है। जल के सापेक्ष काँच का अपवर्तनांक कितना है?",
+   "options": [
+    "8/9",
+    "2",
+    "1/2",
+    "9/8"
+   ],
+   "explanation": "काँच के अपवर्तनांक को जल के अपवर्तनांक से भाग दें: 3/2 ÷ 4/3 = 9/8।"
+  },
+  "pa": {
+   "stem": "ਪਾਣੀ ਦਾ ਅਪਵਰਤਨਾਂਕ 4/3 ਅਤੇ ਕੱਚ ਦਾ 3/2 ਹੈ। ਪਾਣੀ ਦੇ ਮੁਕਾਬਲੇ ਕੱਚ ਦਾ ਅਪਵਰਤਨਾਂਕ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "8/9",
+    "2",
+    "1/2",
+    "9/8"
+   ],
+   "explanation": "ਕੱਚ ਦੇ ਅਪਵਰਤਨਾਂਕ ਨੂੰ ਪਾਣੀ ਦੇ ਅਪਵਰਤਨਾਂਕ ਨਾਲ ਭਾਗ ਕਰੋ: 3/2 ÷ 4/3 = 9/8।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A09-A24": {
+  "en": {
+   "stem": "A coin lies at the bottom of water 20 cm deep. Seen from directly above, how deep does it appear? (Refractive index of water = 4/3)",
+   "options": [
+    "20 cm",
+    "27 cm",
+    "15 cm",
+    "5 cm"
+   ],
+   "explanation": "Apparent depth = real depth ÷ refractive index = 20 ÷ 4/3 = 15 cm."
+  },
+  "hi": {
+   "stem": "20 cm गहरे जल के तल पर एक सिक्का पड़ा है। ठीक ऊपर से देखने पर वह कितनी गहराई पर दिखेगा? (जल का अपवर्तनांक = 4/3)",
+   "options": [
+    "20 cm",
+    "27 cm",
+    "15 cm",
+    "5 cm"
+   ],
+   "explanation": "आभासी गहराई = वास्तविक गहराई ÷ अपवर्तनांक = 20 ÷ 4/3 = 15 cm।"
+  },
+  "pa": {
+   "stem": "20 cm ਡੂੰਘੇ ਪਾਣੀ ਦੇ ਤਲ ਉੱਤੇ ਇੱਕ ਸਿੱਕਾ ਪਿਆ ਹੈ। ਠੀਕ ਉੱਪਰੋਂ ਦੇਖਣ ਉੱਤੇ ਉਹ ਕਿੰਨੀ ਡੂੰਘਾਈ ਉੱਤੇ ਦਿਸੇਗਾ? (ਪਾਣੀ ਦਾ ਅਪਵਰਤਨਾਂਕ = 4/3)",
+   "options": [
+    "20 cm",
+    "27 cm",
+    "15 cm",
+    "5 cm"
+   ],
+   "explanation": "ਆਭਾਸੀ ਡੂੰਘਾਈ = ਅਸਲ ਡੂੰਘਾਈ ÷ ਅਪਵਰਤਨਾਂਕ = 20 ÷ 4/3 = 15 cm।"
   }
  },
  "SCI-PHYS-V2-SCI-CP-007-PAIR-A10-A22": {
@@ -17919,6 +18143,70 @@
    "explanation": "ਇਸ ਦਾ ਕ੍ਰਾਂਤਿਕ ਕੋਣ ਲਗਭਗ 24° ਹੀ ਹੈ, ਇਸ ਲਈ ਪ੍ਰਕਾਸ਼ ਅੰਦਰ ਕਈ ਵਾਰ ਪਰਾਵਰਤਿਤ ਹੁੰਦਾ ਹੈ।"
   }
  },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A10-A24": {
+  "en": {
+   "stem": "The critical angle of a medium in air is 30°. Its refractive index is",
+   "options": [
+    "2",
+    "1.5",
+    "√2",
+    "0.5"
+   ],
+   "explanation": "n = 1 ÷ sin 30° = 1 ÷ 0.5 = 2."
+  },
+  "hi": {
+   "stem": "वायु में किसी माध्यम का क्रांतिक कोण 30° है। उसका अपवर्तनांक कितना है?",
+   "options": [
+    "2",
+    "1.5",
+    "√2",
+    "0.5"
+   ],
+   "explanation": "n = 1 ÷ sin 30° = 1 ÷ 0.5 = 2।"
+  },
+  "pa": {
+   "stem": "ਹਵਾ ਵਿੱਚ ਕਿਸੇ ਮਾਧਿਅਮ ਦਾ ਕ੍ਰਾਂਤਿਕ ਕੋਣ 30° ਹੈ। ਉਸ ਦਾ ਅਪਵਰਤਨਾਂਕ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "2",
+    "1.5",
+    "√2",
+    "0.5"
+   ],
+   "explanation": "n = 1 ÷ sin 30° = 1 ÷ 0.5 = 2।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A11-A24": {
+  "en": {
+   "stem": "In an optical fibre, the refractive index of the core compared with that of the cladding is",
+   "options": [
+    "lower",
+    "higher",
+    "equal",
+    "always zero"
+   ],
+   "explanation": "Total internal reflection needs light to go from a denser medium towards a rarer one."
+  },
+  "hi": {
+   "stem": "प्रकाशिक तंतु में क्रोड का अपवर्तनांक आवरण (क्लैडिंग) की तुलना में कैसा होता है?",
+   "options": [
+    "कम",
+    "अधिक",
+    "बराबर",
+    "सदैव शून्य"
+   ],
+   "explanation": "पूर्ण आंतरिक परावर्तन के लिए प्रकाश का सघन माध्यम से विरल की ओर जाना आवश्यक है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਕਾਸ਼ੀ ਰੇਸ਼ੇ ਵਿੱਚ ਕੋਰ ਦਾ ਅਪਵਰਤਨਾਂਕ ਬਾਹਰੀ ਪਰਤ (ਕਲੈਡਿੰਗ) ਦੇ ਮੁਕਾਬਲੇ ਕਿਹੋ ਜਿਹਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਘੱਟ",
+    "ਵੱਧ",
+    "ਬਰਾਬਰ",
+    "ਹਮੇਸ਼ਾ ਸਿਫ਼ਰ"
+   ],
+   "explanation": "ਪੂਰਨ ਅੰਦਰੂਨੀ ਪਰਾਵਰਤਨ ਲਈ ਪ੍ਰਕਾਸ਼ ਦਾ ਸੰਘਣੇ ਮਾਧਿਅਮ ਤੋਂ ਵਿਰਲੇ ਵੱਲ ਜਾਣਾ ਜ਼ਰੂਰੀ ਹੈ।"
+  }
+ },
  "SCI-PHYS-V2-SCI-CP-007-PAIR-A12-A23": {
   "en": {
    "stem": "For a convex lens, an object placed at 2F forms an image that is",
@@ -17949,6 +18237,38 @@
     "ਆਭਾਸੀ, ਸਿੱਧਾ ਅਤੇ ਛੋਟਾ"
    ],
    "explanation": "ਪ੍ਰਤਿਬਿੰਬ ਲੈਂਸ ਦੇ ਦੂਜੇ ਪਾਸੇ 2F ਉੱਤੇ ਬਣਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A13-A24": {
+  "en": {
+   "stem": "An object is 20 cm from a concave lens of focal length 20 cm. Its image is",
+   "options": [
+    "virtual, 10 cm from the lens",
+    "real, 10 cm from the lens",
+    "virtual, 40 cm from the lens",
+    "real, 20 cm from the lens"
+   ],
+   "explanation": "1/v = 1/f + 1/u = −1/20 − 1/20 = −1/10, so v = −10 cm, on the same side as the object."
+  },
+  "hi": {
+   "stem": "20 cm फोकस दूरी वाले अवतल लेंस से 20 cm पर एक वस्तु है। उसका प्रतिबिंब कैसा होगा?",
+   "options": [
+    "आभासी, लेंस से 10 cm पर",
+    "वास्तविक, लेंस से 10 cm पर",
+    "आभासी, लेंस से 40 cm पर",
+    "वास्तविक, लेंस से 20 cm पर"
+   ],
+   "explanation": "1/v = 1/f + 1/u = −1/20 − 1/20 = −1/10, इसलिए v = −10 cm, यानी वस्तु की ओर।"
+  },
+  "pa": {
+   "stem": "20 cm ਫੋਕਸ ਦੂਰੀ ਵਾਲੇ ਅਵਤਲ ਲੈਂਸ ਤੋਂ 20 cm ਉੱਤੇ ਇੱਕ ਵਸਤੂ ਹੈ। ਉਸ ਦਾ ਪ੍ਰਤਿਬਿੰਬ ਕਿਹੋ ਜਿਹਾ ਹੋਵੇਗਾ?",
+   "options": [
+    "ਆਭਾਸੀ, ਲੈਂਸ ਤੋਂ 10 cm ਉੱਤੇ",
+    "ਵਾਸਤਵਿਕ, ਲੈਂਸ ਤੋਂ 10 cm ਉੱਤੇ",
+    "ਆਭਾਸੀ, ਲੈਂਸ ਤੋਂ 40 cm ਉੱਤੇ",
+    "ਵਾਸਤਵਿਕ, ਲੈਂਸ ਤੋਂ 20 cm ਉੱਤੇ"
+   ],
+   "explanation": "1/v = 1/f + 1/u = −1/20 − 1/20 = −1/10, ਇਸ ਲਈ v = −10 cm, ਯਾਨੀ ਵਸਤੂ ਵਾਲੇ ਪਾਸੇ।"
   }
  },
  "SCI-PHYS-V2-SCI-CP-007-PAIR-A14-A23": {
@@ -18015,6 +18335,38 @@
    "explanation": "ਕੋਰਨੀਆ ਦੀ ਗੋਲਾਈ ਇੱਕੋ ਜਿਹੀ ਨਹੀਂ ਹੁੰਦੀ, ਇਸ ਲਈ ਇੱਕ ਦਿਸ਼ਾ ਦੀਆਂ ਰੇਖਾਵਾਂ ਧੁੰਦਲੀਆਂ ਦਿਸਦੀਆਂ ਹਨ।"
   }
  },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A15-A24": {
+  "en": {
+   "stem": "A short-sighted person cannot see clearly beyond 2 m. What lens power corrects this?",
+   "options": [
+    "+0.5 D",
+    "−2 D",
+    "+2 D",
+    "−0.5 D"
+   ],
+   "explanation": "The lens needs a focal length of −2 m, so P = 1 ÷ (−2) = −0.5 D."
+  },
+  "hi": {
+   "stem": "एक निकट दृष्टि दोष वाला व्यक्ति 2 m से आगे स्पष्ट नहीं देख सकता। किस शक्ति का लेंस इसे ठीक करेगा?",
+   "options": [
+    "+0.5 D",
+    "−2 D",
+    "+2 D",
+    "−0.5 D"
+   ],
+   "explanation": "लेंस की फोकस दूरी −2 m चाहिए, इसलिए P = 1 ÷ (−2) = −0.5 D।"
+  },
+  "pa": {
+   "stem": "ਨਿਕਟ-ਦ੍ਰਿਸ਼ਟੀ ਦੋਸ਼ ਵਾਲਾ ਵਿਅਕਤੀ 2 m ਤੋਂ ਅੱਗੇ ਸਾਫ਼ ਨਹੀਂ ਦੇਖ ਸਕਦਾ। ਕਿੰਨੀ ਸ਼ਕਤੀ ਦਾ ਲੈਂਸ ਇਸ ਨੂੰ ਠੀਕ ਕਰੇਗਾ?",
+   "options": [
+    "+0.5 D",
+    "−2 D",
+    "+2 D",
+    "−0.5 D"
+   ],
+   "explanation": "ਲੈਂਸ ਦੀ ਫੋਕਸ ਦੂਰੀ −2 m ਚਾਹੀਦੀ ਹੈ, ਇਸ ਲਈ P = 1 ÷ (−2) = −0.5 D।"
+  }
+ },
  "SCI-PHYS-V2-SCI-CP-007-PAIR-A16-A23": {
   "en": {
    "stem": "The least distance of distinct vision for a normal eye is",
@@ -18045,6 +18397,38 @@
     "1 m"
    ],
    "explanation": "ਇਸ ਤੋਂ ਨੇੜੇ ਦੀਆਂ ਵਸਤੂਆਂ ਧੁੰਦਲੀਆਂ ਦਿਸਦੀਆਂ ਹਨ। ਦੂਰ ਬਿੰਦੂ ਅਨੰਤ ਉੱਤੇ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A16-A24": {
+  "en": {
+   "stem": "A long-sighted person has a near point of 50 cm. What lens power is needed to read at 25 cm?",
+   "options": [
+    "−2 D",
+    "+4 D",
+    "+0.5 D",
+    "+2 D"
+   ],
+   "explanation": "P = 1/0.25 − 1/0.50 = 4 − 2 = +2 D. A convex lens is used."
+  },
+  "hi": {
+   "stem": "एक दूर दृष्टि दोष वाले व्यक्ति का निकट बिंदु 50 cm है। 25 cm पर पढ़ने के लिए किस शक्ति का लेंस चाहिए?",
+   "options": [
+    "−2 D",
+    "+4 D",
+    "+0.5 D",
+    "+2 D"
+   ],
+   "explanation": "P = 1/0.25 − 1/0.50 = 4 − 2 = +2 D। उत्तल लेंस का उपयोग होता है।"
+  },
+  "pa": {
+   "stem": "ਦੂਰ-ਦ੍ਰਿਸ਼ਟੀ ਦੋਸ਼ ਵਾਲੇ ਵਿਅਕਤੀ ਦਾ ਨੇੜਲਾ ਬਿੰਦੂ 50 cm ਹੈ। 25 cm ਉੱਤੇ ਪੜ੍ਹਨ ਲਈ ਕਿੰਨੀ ਸ਼ਕਤੀ ਦਾ ਲੈਂਸ ਚਾਹੀਦਾ ਹੈ?",
+   "options": [
+    "−2 D",
+    "+4 D",
+    "+0.5 D",
+    "+2 D"
+   ],
+   "explanation": "P = 1/0.25 − 1/0.50 = 4 − 2 = +2 D। ਉੱਤਲ ਲੈਂਸ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
   }
  },
  "SCI-PHYS-V2-SCI-CP-007-PAIR-A18-A21": {
@@ -18141,6 +18525,38 @@
     "ਜਾਮਨੀ"
    ],
    "explanation": "ਜਾਮਨੀ ਦੀ ਤਰੰਗ-ਲੰਬਾਈ ਸਭ ਤੋਂ ਘੱਟ ਹੁੰਦੀ ਹੈ। ਲਾਲ ਸਭ ਤੋਂ ਘੱਟ ਮੁੜਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A18-A24": {
+  "en": {
+   "stem": "Which colour of light travels fastest in glass?",
+   "options": [
+    "Red",
+    "Violet",
+    "Blue",
+    "Green"
+   ],
+   "explanation": "Glass has the lowest refractive index for red. In vacuum all colours travel at the same speed."
+  },
+  "hi": {
+   "stem": "काँच में किस रंग का प्रकाश सबसे तेज चलता है?",
+   "options": [
+    "लाल",
+    "बैंगनी",
+    "नीला",
+    "हरा"
+   ],
+   "explanation": "लाल रंग के लिए काँच का अपवर्तनांक सबसे कम होता है। निर्वात में सभी रंगों की चाल समान होती है।"
+  },
+  "pa": {
+   "stem": "ਕੱਚ ਵਿੱਚ ਕਿਸ ਰੰਗ ਦਾ ਪ੍ਰਕਾਸ਼ ਸਭ ਤੋਂ ਤੇਜ਼ ਚੱਲਦਾ ਹੈ?",
+   "options": [
+    "ਲਾਲ",
+    "ਬੈਂਗਣੀ",
+    "ਨੀਲਾ",
+    "ਹਰਾ"
+   ],
+   "explanation": "ਲਾਲ ਰੰਗ ਲਈ ਕੱਚ ਦਾ ਅਪਵਰਤਨਾਂਕ ਸਭ ਤੋਂ ਘੱਟ ਹੁੰਦਾ ਹੈ। ਖਲਾਅ ਵਿੱਚ ਸਾਰੇ ਰੰਗਾਂ ਦੀ ਚਾਲ ਬਰਾਬਰ ਹੁੰਦੀ ਹੈ।"
   }
  },
  "SCI-PHYS-V2-SCI-CP-007-PAIR-A20-A23": {
@@ -19071,6 +19487,38 @@
    "explanation": "ਧਰੁਵਾਂ ਨੇੜੇ ਖੇਤਰ ਰੇਖਾਵਾਂ ਸਭ ਤੋਂ ਨੇੜੇ-ਨੇੜੇ ਹੁੰਦੀਆਂ ਹਨ।"
   }
  },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A03-A24": {
+  "en": {
+   "stem": "If the distance from a long straight current-carrying wire is doubled, the magnetic field becomes",
+   "options": [
+    "double",
+    "half",
+    "one-fourth",
+    "four times"
+   ],
+   "explanation": "The field of a long straight wire is inversely proportional to the distance from it."
+  },
+  "hi": {
+   "stem": "धारावाही लंबे सीधे तार से दूरी दोगुनी करने पर चुंबकीय क्षेत्र कितना हो जाता है?",
+   "options": [
+    "दोगुना",
+    "आधा",
+    "एक-चौथाई",
+    "चार गुना"
+   ],
+   "explanation": "लंबे सीधे तार का चुंबकीय क्षेत्र उससे दूरी के व्युत्क्रमानुपाती होता है।"
+  },
+  "pa": {
+   "stem": "ਧਾਰਾ ਵਾਲੀ ਲੰਮੀ ਸਿੱਧੀ ਤਾਰ ਤੋਂ ਦੂਰੀ ਦੋਗੁਣੀ ਕਰਨ ਉੱਤੇ ਚੁੰਬਕੀ ਖੇਤਰ ਕਿੰਨਾ ਹੋ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਦੋਗੁਣਾ",
+    "ਅੱਧਾ",
+    "ਇੱਕ-ਚੌਥਾਈ",
+    "ਚਾਰ ਗੁਣਾ"
+   ],
+   "explanation": "ਲੰਮੀ ਸਿੱਧੀ ਤਾਰ ਦਾ ਚੁੰਬਕੀ ਖੇਤਰ ਉਸ ਤੋਂ ਦੂਰੀ ਦੇ ਉਲਟ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
  "SCI-PHYS-V2-SCI-CP-009-PAIR-A04-A22": {
   "en": {
    "stem": "What is the angle of dip at the Earth's magnetic poles?",
@@ -19133,6 +19581,38 @@
     "ਕ੍ਰਾਂਤਿਕ ਕੋਣ"
    ],
    "explanation": "ਝੁਕਾਅ ਕੋਣ ਧਰਤੀ ਦੇ ਖੇਤਰ ਦਾ ਲੇਟਵੀਂ ਦਿਸ਼ਾ ਤੋਂ ਝੁਕਾਅ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A04-A24": {
+  "en": {
+   "stem": "What is the angle of dip at the magnetic equator?",
+   "options": [
+    "45°",
+    "0°",
+    "90°",
+    "180°"
+   ],
+   "explanation": "The Earth's field is horizontal there, so a freely suspended magnetic needle stays horizontal."
+  },
+  "hi": {
+   "stem": "चुंबकीय विषुवत रेखा पर नमन कोण कितना होता है?",
+   "options": [
+    "45°",
+    "0°",
+    "90°",
+    "180°"
+   ],
+   "explanation": "वहाँ पृथ्वी का चुंबकीय क्षेत्र क्षैतिज होता है, इसलिए स्वतंत्र लटकी चुंबकीय सुई क्षैतिज रहती है।"
+  },
+  "pa": {
+   "stem": "ਚੁੰਬਕੀ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਝੁਕਾਅ ਕੋਣ (ਡਿਪ) ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "45°",
+    "0°",
+    "90°",
+    "180°"
+   ],
+   "explanation": "ਉੱਥੇ ਧਰਤੀ ਦਾ ਚੁੰਬਕੀ ਖੇਤਰ ਲੇਟਵਾਂ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਖੁੱਲ੍ਹੀ ਲਟਕਦੀ ਚੁੰਬਕੀ ਸੂਈ ਲੇਟਵੀਂ ਰਹਿੰਦੀ ਹੈ।"
   }
  },
  "SCI-PHYS-V2-SCI-CP-009-PAIR-A05-A21": {
@@ -19231,6 +19711,38 @@
    "explanation": "ਚੁੰਬਕ ਇਨ੍ਹਾਂ ਨੂੰ ਜ਼ੋਰ ਨਾਲ ਖਿੱਚਦਾ ਹੈ ਅਤੇ ਇਨ੍ਹਾਂ ਤੋਂ ਚੁੰਬਕ ਬਣਾਏ ਜਾ ਸਕਦੇ ਹਨ।"
   }
  },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A05-A24": {
+  "en": {
+   "stem": "Aluminium, which is weakly attracted by a strong magnet, is",
+   "options": [
+    "paramagnetic",
+    "diamagnetic",
+    "ferromagnetic",
+    "non-metallic"
+   ],
+   "explanation": "Diamagnetic substances such as copper and bismuth are weakly repelled."
+  },
+  "hi": {
+   "stem": "प्रबल चुंबक से हल्का आकर्षित होने वाला एल्युमिनियम कैसा पदार्थ है?",
+   "options": [
+    "अनुचुंबकीय",
+    "प्रतिचुंबकीय",
+    "लौहचुंबकीय",
+    "अधात्विक"
+   ],
+   "explanation": "ताँबा और बिस्मथ जैसे प्रतिचुंबकीय पदार्थ हल्के प्रतिकर्षित होते हैं।"
+  },
+  "pa": {
+   "stem": "ਤਾਕਤਵਰ ਚੁੰਬਕ ਵੱਲ ਹਲਕਾ ਖਿੱਚਿਆ ਜਾਣ ਵਾਲਾ ਐਲੂਮੀਨੀਅਮ ਕਿਹੋ ਜਿਹਾ ਪਦਾਰਥ ਹੈ?",
+   "options": [
+    "ਅਨੁ-ਚੁੰਬਕੀ",
+    "ਪ੍ਰਤੀ-ਚੁੰਬਕੀ",
+    "ਲੋਹ-ਚੁੰਬਕੀ",
+    "ਗੈਰ-ਧਾਤੂ"
+   ],
+   "explanation": "ਤਾਂਬਾ ਅਤੇ ਬਿਸਮਥ ਵਰਗੇ ਪ੍ਰਤੀ-ਚੁੰਬਕੀ ਪਦਾਰਥ ਹਲਕੇ ਪਰ੍ਹਾਂ ਧੱਕੇ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
  "SCI-PHYS-V2-SCI-CP-009-PAIR-A06-A23": {
   "en": {
    "stem": "Permanent magnets are usually made of",
@@ -19295,6 +19807,38 @@
    "explanation": "ਖੇਤਰ ਧਾਰਾ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਤਾਰ ਤੋਂ ਦੂਰੀ ਵਧਣ ਉੱਤੇ ਘਟਦਾ ਹੈ।"
   }
  },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A07-A24": {
+  "en": {
+   "stem": "Current flows vertically upward in a straight wire. Seen from above, its magnetic field lines are",
+   "options": [
+    "clockwise circles",
+    "straight lines upward",
+    "straight lines downward",
+    "anticlockwise circles"
+   ],
+   "explanation": "Point the right thumb upward along the current. The fingers curl anticlockwise."
+  },
+  "hi": {
+   "stem": "एक सीधे तार में धारा ऊर्ध्वाधर ऊपर की ओर बहती है। ऊपर से देखने पर इसकी चुंबकीय क्षेत्र रेखाएँ कैसी होंगी?",
+   "options": [
+    "दक्षिणावर्त वृत्त",
+    "ऊपर की ओर सीधी रेखाएँ",
+    "नीचे की ओर सीधी रेखाएँ",
+    "वामावर्त वृत्त"
+   ],
+   "explanation": "दाएँ हाथ का अँगूठा धारा की दिशा में ऊपर रखें। अँगुलियाँ वामावर्त मुड़ती हैं।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਸਿੱਧੀ ਤਾਰ ਵਿੱਚ ਧਾਰਾ ਸਿੱਧੀ ਉੱਪਰ ਵੱਲ ਵਹਿੰਦੀ ਹੈ। ਉੱਪਰੋਂ ਦੇਖਣ ਉੱਤੇ ਇਸ ਦੀਆਂ ਚੁੰਬਕੀ ਖੇਤਰ ਰੇਖਾਵਾਂ ਕਿਹੋ ਜਿਹੀਆਂ ਹੋਣਗੀਆਂ?",
+   "options": [
+    "ਘੜੀ ਦੀ ਦਿਸ਼ਾ ਵਾਲੇ ਚੱਕਰ",
+    "ਉੱਪਰ ਵੱਲ ਸਿੱਧੀਆਂ ਰੇਖਾਵਾਂ",
+    "ਹੇਠਾਂ ਵੱਲ ਸਿੱਧੀਆਂ ਰੇਖਾਵਾਂ",
+    "ਘੜੀ ਦੀ ਉਲਟ ਦਿਸ਼ਾ ਵਾਲੇ ਚੱਕਰ"
+   ],
+   "explanation": "ਸੱਜੇ ਹੱਥ ਦਾ ਅੰਗੂਠਾ ਧਾਰਾ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ ਉੱਪਰ ਰੱਖੋ। ਉਂਗਲਾਂ ਘੜੀ ਦੀ ਉਲਟ ਦਿਸ਼ਾ ਵਿੱਚ ਮੁੜਦੀਆਂ ਹਨ।"
+  }
+ },
  "SCI-PHYS-V2-SCI-CP-009-PAIR-A09-A23": {
   "en": {
    "stem": "The magnetic field inside a long current-carrying solenoid is",
@@ -19327,6 +19871,38 @@
    "explanation": "ਇਸ ਦੇ ਅੰਦਰ ਖੇਤਰ ਰੇਖਾਵਾਂ ਸਮਾਂਤਰ ਅਤੇ ਬਰਾਬਰ ਦੂਰੀ ਉੱਤੇ ਹੁੰਦੀਆਂ ਹਨ।"
   }
  },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A09-A24": {
+  "en": {
+   "stem": "If both the current and the turns per unit length of a long solenoid are doubled, the field inside becomes",
+   "options": [
+    "double",
+    "half",
+    "four times",
+    "unchanged"
+   ],
+   "explanation": "The field inside is proportional to current × turns per unit length, so it becomes 2 × 2 = 4 times."
+  },
+  "hi": {
+   "stem": "लंबी परिनालिका की धारा और प्रति इकाई लंबाई फेरे दोनों दोगुने करने पर अंदर का क्षेत्र कितना होगा?",
+   "options": [
+    "दोगुना",
+    "आधा",
+    "चार गुना",
+    "अपरिवर्तित"
+   ],
+   "explanation": "अंदर का क्षेत्र धारा × प्रति इकाई लंबाई फेरों के समानुपाती है, इसलिए 2 × 2 = 4 गुना होगा।"
+  },
+  "pa": {
+   "stem": "ਲੰਮੀ ਸੋਲੀਨਾਇਡ ਦੀ ਧਾਰਾ ਅਤੇ ਪ੍ਰਤੀ ਇਕਾਈ ਲੰਬਾਈ ਫੇਰੇ ਦੋਵੇਂ ਦੋਗੁਣੇ ਕਰਨ ਉੱਤੇ ਅੰਦਰਲਾ ਖੇਤਰ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+   "options": [
+    "ਦੋਗੁਣਾ",
+    "ਅੱਧਾ",
+    "ਚਾਰ ਗੁਣਾ",
+    "ਓਨਾ ਹੀ"
+   ],
+   "explanation": "ਅੰਦਰਲਾ ਖੇਤਰ ਧਾਰਾ × ਪ੍ਰਤੀ ਇਕਾਈ ਲੰਬਾਈ ਫੇਰਿਆਂ ਦੇ ਸਿੱਧੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ 2 × 2 = 4 ਗੁਣਾ ਹੋਵੇਗਾ।"
+  }
+ },
  "SCI-PHYS-V2-SCI-CP-009-PAIR-A10-A23": {
   "en": {
    "stem": "Which change will not make an electromagnet stronger?",
@@ -19357,6 +19933,38 @@
     "ਲੋਹੇ ਦੀ ਥਾਂ ਲੱਕੜ ਦੀ ਕੋਰ"
    ],
    "explanation": "ਲੱਕੜ ਚੁੰਬਕੀ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਖੇਤਰ ਬਹੁਤ ਕਮਜ਼ੋਰ ਹੋ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A10-A24": {
+  "en": {
+   "stem": "Which change makes the strongest electromagnet from the same coil?",
+   "options": [
+    "Adding a soft iron core and increasing the current",
+    "Adding a copper core and increasing the current",
+    "Removing the core and reducing the current",
+    "Adding a wooden core and reducing the current"
+   ],
+   "explanation": "Soft iron gets strongly magnetised by the coil, while copper and wood do not."
+  },
+  "hi": {
+   "stem": "एक ही कुंडली से सबसे प्रबल विद्युत चुंबक किस परिवर्तन से बनेगा?",
+   "options": [
+    "नरम लोहे की क्रोड डालना और धारा बढ़ाना",
+    "ताँबे की क्रोड डालना और धारा बढ़ाना",
+    "क्रोड हटाना और धारा घटाना",
+    "लकड़ी की क्रोड डालना और धारा घटाना"
+   ],
+   "explanation": "नरम लोहा कुंडली से प्रबल रूप से चुंबकित होता है, ताँबा और लकड़ी नहीं।"
+  },
+  "pa": {
+   "stem": "ਇੱਕੋ ਕੁੰਡਲੀ ਤੋਂ ਸਭ ਤੋਂ ਤਾਕਤਵਰ ਬਿਜਲਈ ਚੁੰਬਕ ਕਿਸ ਬਦਲਾਅ ਨਾਲ ਬਣੇਗਾ?",
+   "options": [
+    "ਨਰਮ ਲੋਹੇ ਦੀ ਕੋਰ ਪਾਉਣਾ ਅਤੇ ਧਾਰਾ ਵਧਾਉਣਾ",
+    "ਤਾਂਬੇ ਦੀ ਕੋਰ ਪਾਉਣਾ ਅਤੇ ਧਾਰਾ ਵਧਾਉਣਾ",
+    "ਕੋਰ ਹਟਾਉਣਾ ਅਤੇ ਧਾਰਾ ਘਟਾਉਣਾ",
+    "ਲੱਕੜ ਦੀ ਕੋਰ ਪਾਉਣਾ ਅਤੇ ਧਾਰਾ ਘਟਾਉਣਾ"
+   ],
+   "explanation": "ਨਰਮ ਲੋਹਾ ਕੁੰਡਲੀ ਨਾਲ ਬਹੁਤ ਤਕੜਾ ਚੁੰਬਕ ਬਣ ਜਾਂਦਾ ਹੈ, ਪਰ ਤਾਂਬਾ ਅਤੇ ਲੱਕੜ ਨਹੀਂ।"
   }
  },
  "SCI-PHYS-V2-SCI-CP-009-PAIR-A11-A23": {
@@ -19455,6 +20063,38 @@
    "explanation": "F = BIl sin θ, ਇਸ ਲਈ ਤਾਰ ਦੇ ਸਮਾਂਤਰ ਹੋਣ ਉੱਤੇ ਬਲ ਸਿਫ਼ਰ ਹੁੰਦਾ ਹੈ।"
   }
  },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A12-A24": {
+  "en": {
+   "stem": "A 2 m wire carrying 3 A lies at right angles to a magnetic field of 0.5 T. The force on it is",
+   "options": [
+    "6 N",
+    "3 N",
+    "1.5 N",
+    "12 N"
+   ],
+   "explanation": "F = BIL = 0.5 × 3 × 2 = 3 N."
+  },
+  "hi": {
+   "stem": "3 A धारा वाला 2 m लंबा तार 0.5 T के चुंबकीय क्षेत्र के लंबवत रखा है। उस पर कितना बल लगेगा?",
+   "options": [
+    "6 N",
+    "3 N",
+    "1.5 N",
+    "12 N"
+   ],
+   "explanation": "F = BIL = 0.5 × 3 × 2 = 3 N।"
+  },
+  "pa": {
+   "stem": "3 A ਧਾਰਾ ਵਾਲੀ 2 m ਲੰਮੀ ਤਾਰ 0.5 T ਦੇ ਚੁੰਬਕੀ ਖੇਤਰ ਦੇ ਲੰਬ ਰੂਪ ਵਿੱਚ ਰੱਖੀ ਹੈ। ਉਸ ਉੱਤੇ ਕਿੰਨਾ ਬਲ ਲੱਗੇਗਾ?",
+   "options": [
+    "6 N",
+    "3 N",
+    "1.5 N",
+    "12 N"
+   ],
+   "explanation": "F = BIL = 0.5 × 3 × 2 = 3 N।"
+  }
+ },
  "SCI-PHYS-V2-SCI-CP-009-PAIR-A13-A23": {
   "en": {
    "stem": "In Fleming's left-hand rule, the forefinger shows the direction of the",
@@ -19485,6 +20125,38 @@
     "ਚੁੰਬਕੀ ਖੇਤਰ"
    ],
    "explanation": "ਵਿਚਲੀ ਉਂਗਲ ਧਾਰਾ ਦੀ ਅਤੇ ਅੰਗੂਠਾ ਬਲ ਦੀ ਦਿਸ਼ਾ ਦੱਸਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A13-A24": {
+  "en": {
+   "stem": "A horizontal wire carries current towards the east in a magnetic field directed north. The force on the wire is",
+   "options": [
+    "vertically upward",
+    "vertically downward",
+    "towards the west",
+    "towards the south"
+   ],
+   "explanation": "By Fleming's left-hand rule, forefinger north and middle finger east make the thumb point up."
+  },
+  "hi": {
+   "stem": "एक क्षैतिज तार में धारा पूर्व की ओर है और चुंबकीय क्षेत्र उत्तर की ओर है। तार पर बल किस दिशा में होगा?",
+   "options": [
+    "ऊर्ध्वाधर ऊपर",
+    "ऊर्ध्वाधर नीचे",
+    "पश्चिम की ओर",
+    "दक्षिण की ओर"
+   ],
+   "explanation": "फ्लेमिंग के बाएँ हाथ के नियम में तर्जनी उत्तर और मध्यमा पूर्व रखने पर अँगूठा ऊपर होता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਲੇਟਵੀਂ ਤਾਰ ਵਿੱਚ ਧਾਰਾ ਪੂਰਬ ਵੱਲ ਹੈ ਅਤੇ ਚੁੰਬਕੀ ਖੇਤਰ ਉੱਤਰ ਵੱਲ ਹੈ। ਤਾਰ ਉੱਤੇ ਬਲ ਕਿਸ ਦਿਸ਼ਾ ਵਿੱਚ ਲੱਗੇਗਾ?",
+   "options": [
+    "ਸਿੱਧਾ ਉੱਪਰ ਵੱਲ",
+    "ਸਿੱਧਾ ਹੇਠਾਂ ਵੱਲ",
+    "ਪੱਛਮ ਵੱਲ",
+    "ਦੱਖਣ ਵੱਲ"
+   ],
+   "explanation": "ਫਲੇਮਿੰਗ ਦੇ ਖੱਬੇ ਹੱਥ ਦੇ ਨਿਯਮ ਵਿੱਚ ਪਹਿਲੀ ਉਂਗਲ ਉੱਤਰ ਅਤੇ ਵਿਚਕਾਰਲੀ ਉਂਗਲ ਪੂਰਬ ਵੱਲ ਰੱਖਣ ਉੱਤੇ ਅੰਗੂਠਾ ਉੱਪਰ ਹੁੰਦਾ ਹੈ।"
   }
  },
  "SCI-PHYS-V2-SCI-CP-009-PAIR-A14-A23": {
@@ -19519,6 +20191,38 @@
    "explanation": "ਇਸ ਨਾਲ ਕੁੰਡਲੀ ਇੱਕੋ ਦਿਸ਼ਾ ਵਿੱਚ ਘੁੰਮਦੀ ਰਹਿੰਦੀ ਹੈ।"
   }
  },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A14-A24": {
+  "en": {
+   "stem": "A DC motor draws 5 A at 220 V and is 80% efficient. Its mechanical output power is",
+   "options": [
+    "1100 W",
+    "220 W",
+    "880 W",
+    "1375 W"
+   ],
+   "explanation": "Input power = 220 × 5 = 1100 W, and 80% of 1100 W is 880 W."
+  },
+  "hi": {
+   "stem": "एक DC मोटर 220 V पर 5 A धारा लेती है और उसकी दक्षता 80% है। उसकी यांत्रिक निर्गत शक्ति कितनी है?",
+   "options": [
+    "1100 W",
+    "220 W",
+    "880 W",
+    "1375 W"
+   ],
+   "explanation": "निवेश शक्ति = 220 × 5 = 1100 W, और 1100 W का 80% = 880 W।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ DC ਮੋਟਰ 220 V ਉੱਤੇ 5 A ਧਾਰਾ ਲੈਂਦੀ ਹੈ ਅਤੇ ਉਸ ਦੀ ਕੁਸ਼ਲਤਾ 80% ਹੈ। ਉਸ ਦੀ ਯਾਂਤ੍ਰਿਕ ਆਉਟਪੁੱਟ ਸ਼ਕਤੀ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "1100 W",
+    "220 W",
+    "880 W",
+    "1375 W"
+   ],
+   "explanation": "ਇਨਪੁੱਟ ਸ਼ਕਤੀ = 220 × 5 = 1100 W, ਅਤੇ 1100 W ਦਾ 80% = 880 W।"
+  }
+ },
  "SCI-PHYS-V2-SCI-CP-009-PAIR-A15-A23": {
   "en": {
    "stem": "Which law states that an induced current always opposes the change that produces it?",
@@ -19551,6 +20255,70 @@
    "explanation": "ਲੈਂਜ਼ ਦਾ ਨਿਯਮ ਊਰਜਾ ਦੀ ਸੰਭਾਲ ਉੱਤੇ ਅਧਾਰਿਤ ਹੈ।"
   }
  },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A15-A24": {
+  "en": {
+   "stem": "The magnetic flux through a single-turn coil changes steadily from 0.2 Wb to 0.6 Wb in 0.1 s. The induced emf is",
+   "options": [
+    "0.4 V",
+    "8 V",
+    "0.04 V",
+    "4 V"
+   ],
+   "explanation": "Induced emf = change in flux ÷ time = 0.4 ÷ 0.1 = 4 V."
+  },
+  "hi": {
+   "stem": "एक फेरे वाली कुंडली का चुंबकीय फ्लक्स 0.1 s में 0.2 Wb से 0.6 Wb तक एकसमान बदलता है। प्रेरित विद्युत वाहक बल कितना है?",
+   "options": [
+    "0.4 V",
+    "8 V",
+    "0.04 V",
+    "4 V"
+   ],
+   "explanation": "प्रेरित विद्युत वाहक बल = फ्लक्स में परिवर्तन ÷ समय = 0.4 ÷ 0.1 = 4 V।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਫੇਰੇ ਵਾਲੀ ਕੁੰਡਲੀ ਦਾ ਚੁੰਬਕੀ ਫਲਕਸ 0.1 s ਵਿੱਚ 0.2 Wb ਤੋਂ 0.6 Wb ਤੱਕ ਇਕਸਾਰ ਬਦਲਦਾ ਹੈ। ਪ੍ਰੇਰਿਤ ਬਿਜਲਈ ਵਾਹਕ ਬਲ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "0.4 V",
+    "8 V",
+    "0.04 V",
+    "4 V"
+   ],
+   "explanation": "ਪ੍ਰੇਰਿਤ ਬਿਜਲਈ ਵਾਹਕ ਬਲ = ਫਲਕਸ ਵਿੱਚ ਬਦਲਾਅ ÷ ਸਮਾਂ = 0.4 ÷ 0.1 = 4 V।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A17-A24": {
+  "en": {
+   "stem": "If the coil of an AC generator is turned twice as fast, its peak voltage becomes",
+   "options": [
+    "half",
+    "four times",
+    "double",
+    "unchanged"
+   ],
+   "explanation": "The peak voltage is proportional to the speed of rotation. The frequency also doubles."
+  },
+  "hi": {
+   "stem": "AC जनित्र की कुंडली दोगुनी तेजी से घुमाने पर उसकी शिखर वोल्टता कितनी होगी?",
+   "options": [
+    "आधी",
+    "चार गुनी",
+    "दोगुनी",
+    "अपरिवर्तित"
+   ],
+   "explanation": "शिखर वोल्टता घूर्णन गति के समानुपाती है। आवृत्ति भी दोगुनी हो जाती है।"
+  },
+  "pa": {
+   "stem": "AC ਜਨਰੇਟਰ ਦੀ ਕੁੰਡਲੀ ਦੋਗੁਣੀ ਤੇਜ਼ੀ ਨਾਲ ਘੁਮਾਉਣ ਉੱਤੇ ਉਸ ਦਾ ਸਿਖਰਲਾ ਵੋਲਟੇਜ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+   "options": [
+    "ਅੱਧਾ",
+    "ਚਾਰ ਗੁਣਾ",
+    "ਦੋਗੁਣਾ",
+    "ਓਨਾ ਹੀ"
+   ],
+   "explanation": "ਸਿਖਰਲਾ ਵੋਲਟੇਜ ਘੁੰਮਣ ਦੀ ਗਤੀ ਦੇ ਸਿੱਧੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ਆਵਿਰਤੀ ਵੀ ਦੋਗੁਣੀ ਹੋ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
  "SCI-PHYS-V2-SCI-CP-009-PAIR-A18-A23": {
   "en": {
    "stem": "Which device changes alternating current into direct current?",
@@ -19581,6 +20349,70 @@
     "ਰੈਕਟੀਫਾਇਰ"
    ],
    "explanation": "ਇਨਵਰਟਰ ਇਸ ਦਾ ਉਲਟ ਕੰਮ ਕਰਦਾ ਹੈ, ਯਾਨੀ ਸਿੱਧੀ ਧਾਰਾ ਨੂੰ ਪ੍ਰਤਿਵਰਤੀ ਧਾਰਾ ਵਿੱਚ ਬਦਲਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A18-A24": {
+  "en": {
+   "stem": "The household supply in India is 50 Hz AC. How many times does the current reverse direction in one second?",
+   "options": [
+    "100",
+    "50",
+    "25",
+    "220"
+   ],
+   "explanation": "The current reverses twice in each cycle, so 50 × 2 = 100 times."
+  },
+  "hi": {
+   "stem": "भारत में घरेलू आपूर्ति 50 Hz AC है। एक सेकंड में धारा कितनी बार दिशा बदलती है?",
+   "options": [
+    "100",
+    "50",
+    "25",
+    "220"
+   ],
+   "explanation": "धारा प्रत्येक चक्र में दो बार दिशा बदलती है, इसलिए 50 × 2 = 100 बार।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਘਰੇਲੂ ਸਪਲਾਈ 50 Hz AC ਹੈ। ਇੱਕ ਸਕਿੰਟ ਵਿੱਚ ਧਾਰਾ ਕਿੰਨੀ ਵਾਰ ਦਿਸ਼ਾ ਬਦਲਦੀ ਹੈ?",
+   "options": [
+    "100",
+    "50",
+    "25",
+    "220"
+   ],
+   "explanation": "ਧਾਰਾ ਹਰ ਚੱਕਰ ਵਿੱਚ ਦੋ ਵਾਰ ਦਿਸ਼ਾ ਬਦਲਦੀ ਹੈ, ਇਸ ਲਈ 50 × 2 = 100 ਵਾਰ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A19-A24": {
+  "en": {
+   "stem": "A transformer's primary coil is connected to a steady DC supply. The steady output voltage of the secondary is",
+   "options": [
+    "equal to the input",
+    "zero",
+    "double the input",
+    "half the input"
+   ],
+   "explanation": "Steady DC gives a constant magnetic flux, so no voltage is induced."
+  },
+  "hi": {
+   "stem": "ट्रांसफॉर्मर की प्राथमिक कुंडली को स्थिर DC आपूर्ति से जोड़ा गया है। द्वितीयक की स्थिर निर्गत वोल्टता कितनी होगी?",
+   "options": [
+    "निवेश के बराबर",
+    "शून्य",
+    "निवेश की दोगुनी",
+    "निवेश की आधी"
+   ],
+   "explanation": "स्थिर DC से चुंबकीय फ्लक्स नहीं बदलता, इसलिए वोल्टता प्रेरित नहीं होती।"
+  },
+  "pa": {
+   "stem": "ਟ੍ਰਾਂਸਫਾਰਮਰ ਦੀ ਪ੍ਰਾਇਮਰੀ ਕੁੰਡਲੀ ਨੂੰ ਸਥਿਰ DC ਸਪਲਾਈ ਨਾਲ ਜੋੜਿਆ ਗਿਆ ਹੈ। ਸੈਕੰਡਰੀ ਦਾ ਸਥਿਰ ਆਉਟਪੁੱਟ ਵੋਲਟੇਜ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+   "options": [
+    "ਇਨਪੁੱਟ ਦੇ ਬਰਾਬਰ",
+    "ਸਿਫ਼ਰ",
+    "ਇਨਪੁੱਟ ਤੋਂ ਦੋਗੁਣਾ",
+    "ਇਨਪੁੱਟ ਤੋਂ ਅੱਧਾ"
+   ],
+   "explanation": "ਸਥਿਰ DC ਨਾਲ ਚੁੰਬਕੀ ਫਲਕਸ ਨਹੀਂ ਬਦਲਦਾ, ਇਸ ਲਈ ਵੋਲਟੇਜ ਪ੍ਰੇਰਿਤ ਨਹੀਂ ਹੁੰਦਾ।"
   }
  },
  "SCI-PHYS-V2-SCI-CP-009-PAIR-A20-A22": {
@@ -19645,6 +20477,70 @@
     "20 V"
    ],
    "explanation": "Vs = Vp × Ns ÷ Np = 40 × 500 ÷ 100 = 200 V।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A20-A24": {
+  "en": {
+   "stem": "An ideal transformer changes 220 V to 22 V. If the primary current is 2 A, the secondary current is",
+   "options": [
+    "0.2 A",
+    "20 A",
+    "2 A",
+    "200 A"
+   ],
+   "explanation": "Input power = output power, so I = 220 × 2 ÷ 22 = 20 A."
+  },
+  "hi": {
+   "stem": "एक आदर्श ट्रांसफॉर्मर 220 V को 22 V में बदलता है। प्राथमिक धारा 2 A हो तो द्वितीयक धारा कितनी होगी?",
+   "options": [
+    "0.2 A",
+    "20 A",
+    "2 A",
+    "200 A"
+   ],
+   "explanation": "निवेश शक्ति = निर्गत शक्ति, इसलिए I = 220 × 2 ÷ 22 = 20 A।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਆਦਰਸ਼ ਟ੍ਰਾਂਸਫਾਰਮਰ 220 V ਨੂੰ 22 V ਵਿੱਚ ਬਦਲਦਾ ਹੈ। ਪ੍ਰਾਇਮਰੀ ਧਾਰਾ 2 A ਹੋਵੇ ਤਾਂ ਸੈਕੰਡਰੀ ਧਾਰਾ ਕਿੰਨੀ ਹੋਵੇਗੀ?",
+   "options": [
+    "0.2 A",
+    "20 A",
+    "2 A",
+    "200 A"
+   ],
+   "explanation": "ਇਨਪੁੱਟ ਸ਼ਕਤੀ = ਆਉਟਪੁੱਟ ਸ਼ਕਤੀ, ਇਸ ਲਈ I = 220 × 2 ÷ 22 = 20 A।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A21-A24": {
+  "en": {
+   "stem": "The same power is sent through the same line at 10 times the voltage. The heat loss in the line becomes",
+   "options": [
+    "1/100",
+    "1/10",
+    "10 times",
+    "100 times"
+   ],
+   "explanation": "The current falls to 1/10, and the loss depends on I²R, so it falls to 1/100."
+  },
+  "hi": {
+   "stem": "उसी लाइन से उतनी ही शक्ति 10 गुनी वोल्टता पर भेजी जाती है। लाइन में ऊष्मा हानि कितनी हो जाएगी?",
+   "options": [
+    "1/100",
+    "1/10",
+    "10 गुनी",
+    "100 गुनी"
+   ],
+   "explanation": "धारा 1/10 रह जाती है और हानि I²R पर निर्भर है, इसलिए वह 1/100 रह जाती है।"
+  },
+  "pa": {
+   "stem": "ਓਸੇ ਲਾਈਨ ਰਾਹੀਂ ਓਨੀ ਹੀ ਸ਼ਕਤੀ 10 ਗੁਣਾ ਵੋਲਟੇਜ ਉੱਤੇ ਭੇਜੀ ਜਾਂਦੀ ਹੈ। ਲਾਈਨ ਵਿੱਚ ਤਾਪ ਦਾ ਨੁਕਸਾਨ ਕਿੰਨਾ ਹੋ ਜਾਵੇਗਾ?",
+   "options": [
+    "1/100",
+    "1/10",
+    "10 ਗੁਣਾ",
+    "100 ਗੁਣਾ"
+   ],
+   "explanation": "ਧਾਰਾ 1/10 ਰਹਿ ਜਾਂਦੀ ਹੈ ਅਤੇ ਨੁਕਸਾਨ I²R ਉੱਤੇ ਨਿਰਭਰ ਹੈ, ਇਸ ਲਈ ਉਹ 1/100 ਰਹਿ ਜਾਂਦਾ ਹੈ।"
   }
  },
  "SCI-PHYS-V2-SCI-CP-010-PAIR-A01-A20": {
