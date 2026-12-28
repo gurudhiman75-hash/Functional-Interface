@@ -311,7 +311,7 @@ for (const [id, sourceIds] of Object.entries({ ...ECO_001_ADDED_TOPIC_SOURCE_IDS
   fail(servedIds.has(id), `${id}: source entry for unknown question`);
   for (const sourceId of sourceIds) fail(Boolean(ECO_001_ADDED_TOPIC_SOURCES_V1[sourceId]), `${id}: unknown source ${sourceId}`);
 }
-fail(Object.keys(ECO_001_ADDED_TOPIC_SOURCE_IDS_V1).length === 266, "expected 266 added-topic questions");
+fail(Object.keys(ECO_001_ADDED_TOPIC_SOURCE_IDS_V1).length === 382, "expected 382 added-topic questions");
 
 fail(
   locales.flatMap((locale) => generateEcoCp001Cp028LocalizedReviewV1(locale)).length === 3396,
