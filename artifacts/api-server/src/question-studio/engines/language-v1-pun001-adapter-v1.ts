@@ -85,7 +85,7 @@ const reading = getCP014BreadthReport();
 const FIXED_AUTHORITIES = 3024;
 const FIXED_CAPACITY = 9755410957;
 const finiteSelectors = new Set<string>([
-  ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...capacities.keys(),
+  ...CP015_BATCH_LIMITS.keys(), ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...capacities.keys(),
 ]);
 const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...CP018_BATCH_LIMITS, ...capacities]);
 const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
