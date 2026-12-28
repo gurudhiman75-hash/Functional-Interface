@@ -1,7 +1,9 @@
+import { createRng } from "../../../../core/deterministic-rng";
+import { practice, practiceSources } from "./practice";
 import { assembleQuestion, ordinal, requireDifficulty, type QuestionDraft } from "../../../../core/assemble-question";
 import type { PunjabiDifficulty } from "../../../../core/types";
 import {
-  CP017_AUTHORITY_COUNT, DIALECT_FACTS, DIALECTS, LONG_VOWELS, PLACE_NOTES, SCRIPT_FACTS,
+  CP017_AUTHORITY_COUNT as baseCount, DIALECT_FACTS, DIALECTS, LONG_VOWELS, PLACE_NOTES, SCRIPT_FACTS,
   SHORT_VOWELS, SOUND_KINDS, SOUND_ROWS, TERMS, type DialectId, type Term,
 } from "./CP017-authorities";
 
@@ -15,7 +17,13 @@ function family(familyId: string, subtype: string, difficulty: PunjabiDifficulty
     semanticCapacity,
     generate(seed: number, actual: PunjabiDifficulty) {
       requireDifficulty(actual, difficulty, `CP017 ${familyId}`);
-      return assembleQuestion("CP017", "1.0.0", { seed, difficulty, familyId, subtype, ...build(ordinal(seed, semanticCapacity)) });
+      const i=ordinal(seed,semanticCapacity);
+      // Repeated seeds for one ordinal must retain the same exclusion key.
+      const q=assembleQuestion("CP017","2.0.0",{seed:i+1,difficulty,familyId,subtype,...build(i)});
+      const correctIndex=createRng("CP017:"+familyId+":"+Math.floor(i/4)).shuffle([0,1,2,3])[i%4]!;
+      const options=[...q.options];
+      [options[q.correctIndex],options[correctIndex]]=[options[correctIndex]!,options[q.correctIndex]!];
+      return {...q,options,correctIndex,metadata:{...q.metadata,seed}};
     },
   };
 }
@@ -33,8 +41,18 @@ const PLACES = DIALECTS.flatMap((d) => d.places.map((placePa) => ({ placePa, dia
 /** The four dialects of Indian Punjab. Each has enough places to list together. */
 const MAIN = DIALECTS.slice(0, 4);
 const list = (items: readonly string[]) => `${items.slice(0, -1).join(", ")} ਅਤੇ ${items.at(-1)}`;
-const placeNote = (p: string, d: string) => `${p} ਦੇ ਇਲਾਕੇ ਵਿੱਚ ${d} ਬੋਲੀ ਜਾਂਦੀ ਹੈ।`;
+const placeNote = (p: string, d: string) => `${p} ਦੇ ਇਲਾਕੇ ਦਾ ਰਵਾਇਤੀ ਸੰਬੰਧ ${d} ਨਾਲ ਹੈ।`;
 
+const groups=MAIN.flatMap(d=>{
+  const out:{d:typeof d;places:string[]}[]=[];
+  for(let i=0;i<d.places.length;i++)for(let j=i+1;j<d.places.length;j++)for(let k=j+1;k<d.places.length;k++)
+    out.push({d,places:[d.places[i]!,d.places[j]!,d.places[k]!]});
+  return out;
+});
+const placeCombinations=createRng("CP017-F13-places").shuffle(Array.from({length:216},(_,i)=>i));
+const arrangements:number[][]=[];
+for(let a=0;a<4;a++)for(let b=0;b<4;b++)for(let c=0;c<4;c++)
+  if(new Set([a,b,c]).size===3)arrangements.push([a,b,c,6-a-b-c]);
 const ORDERS = [[0, 1, 2, 3], [2, 0, 3, 1], [1, 3, 0, 2], [3, 2, 1, 0], [1, 0, 3, 2], [2, 3, 0, 1]] as const;
 const SWAPS = [[1, 0, 2, 3], [0, 1, 3, 2], [3, 1, 2, 0], [0, 2, 1, 3]] as const;
 
@@ -88,10 +106,13 @@ export const CP017_FAMILIES = [
     const r = i % 5, row = SOUND_ROWS[r]!, odd = SOUND_ROWS[(r + 1 + (Math.floor(i / 5) % 4)) % 5]!;
     const column = Math.floor(i / 20), answer = odd.letters[column]!;
     const same = [0, 1, 2].map((d) => row.letters[(column + d) % 5]!);
+    const slot=createRng("odd"+Math.floor(i/4)).shuffle([0,1,2,3])[i%4]!;
+    const printed=createRng("peers"+i).shuffle(same);
+    printed.splice(slot,0,answer);
     return {
-      stem: `${list([...same.slice(0, column % 3), answer, ...same.slice(column % 3)])} ਵਿੱਚੋਂ ਕਿਹੜੀ ਧੁਨੀ ${row.placePa} ਨਹੀਂ ਹੈ?`,
+      stem: `${list(printed)} ਵਿੱਚੋਂ ਕਿਹੜੀ ਧੁਨੀ ${row.placePa} ਨਹੀਂ ਹੈ?`,
       correctAnswer: answer, distractors: same,
-      explanation: `‘${answer}’ ${odd.placePa} ਧੁਨੀ ਹੈ। ${list(same)} ${row.placePa} ਧੁਨੀਆਂ ਹਨ।`,
+      explanation: `‘${answer}’ ${odd.placePa} ਧੁਨੀ ਹੈ। ਇਸ ਨੂੰ ਬੋਲਦਿਆਂ ${PLACE_NOTES[SOUND_ROWS.indexOf(odd)]}। ਬਾਕੀ ਤਿੰਨ ਧੁਨੀਆਂ ${row.placePa} ਹਨ।`,
       authorityIds: [`CP017-ROW-${r + 1}`, `CP017-ROW-${SOUND_ROWS.indexOf(odd) + 1}`],
     };
   }),
@@ -108,7 +129,7 @@ export const CP017_FAMILIES = [
     // The nasal of the row is voiced as well, so voiced questions use voiceless letters only.
     const voiced = kind.id === "VOICED", next = SOUND_ROWS[(r + 1) % 5]!;
     return {
-      stem: voiced ? `ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਧੁਨੀ ${kind.namePa} ਹੈ?` : `${row.placePa} ਧੁਨੀਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ${kind.namePa} ਹੈ?`,
+      stem: voiced ? `ਹੇਠਾਂ ਦਿੱਤੀਆਂ ਧੁਨੀਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ${row.placePa} ਅਤੇ ${kind.namePa} ਹੈ?` : `${row.placePa} ਧੁਨੀਆਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ${kind.namePa} ਹੈ?`,
       correctAnswer: letter,
       distractors: voiced ? [...row.letters.slice(0, 2), ...next.letters.slice(0, 2)] : SOUND_KINDS.map((k) => row.letters[k.column]!),
       explanation: `‘${letter}’ ${kind.namePa} ਧੁਨੀ ਹੈ। ${kind.whyPa}।`, authorityIds: [SOUND_CLAIMS[i]!.id],
@@ -143,24 +164,24 @@ export const CP017_FAMILIES = [
   family("F10", "PLACE_TO_DIALECT", "Easy", PLACES.length, (i) => {
     const p = PLACES[i]!;
     return {
-      stem: i % 2 ? `${p.placePa} ਦੇ ਇਲਾਕੇ ਵਿੱਚ ਕਿਹੜੀ ਬੋਲੀ ਵਰਤੀ ਜਾਂਦੀ ਹੈ?` : `${p.placePa} ਕਿਹੜੀ ਬੋਲੀ ਦੇ ਇਲਾਕੇ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?`,
+      stem: i % 2 ? `${p.placePa} ਦੇ ਇਲਾਕੇ ਨਾਲ ਰਵਾਇਤੀ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀ ਬੋਲੀ ਜੁੜੀ ਹੈ?` : `${p.placePa} ਦਾ ਰਵਾਇਤੀ ਸੰਬੰਧ ਕਿਹੜੀ ਬੋਲੀ ਨਾਲ ਹੈ?`,
       correctAnswer: p.dialect.namePa, distractors: DIALECTS.filter((d) => d !== p.dialect).map((d) => d.namePa),
       explanation: placeNote(p.placePa, p.dialect.namePa), authorityIds: [`CP017-PLC-${p.placePa}`],
     };
   }),
-  family("F11", "DIALECT_TO_PLACES", "Medium", 12, (i) => {
-    const d = MAIN[i % 4]!, shift = Math.floor(i / 4);
-    const three = (x: typeof d, s: number) => [0, 1, 2].map((k) => x.places[(k + s) % x.places.length]!);
-    const right = three(d, shift), others = MAIN.filter((x) => x !== d);
-    // Each wrong group has one or two places from another dialect.
-    const wrong = others.flatMap((x) => [
-      [right[0]!, right[1]!, x.places[shift % x.places.length]!],
-      [right[2]!, x.places[0]!, x.places[1]!],
-    ]);
+  family("F11","DIALECT_TO_PLACES","Medium",groups.length,i=>{
+    const {d,places}=groups[i]!;
+    const others=MAIN.filter(x=>x!==d);
+    const other=others[i%others.length]!;
+    const alternative=Array.from({length:3},(_,j)=>other.places[(i+j)%other.places.length]!);
+    const wrong=alternative.map((_,j)=>places.map((p,k)=>k===j?p:alternative[k]!));
+    const candidates=createRng("area"+i).shuffle([...new Set([...places,...wrong.flat()])]);
     return {
-      stem: [`ਕਿਹੜੇ ਤਿੰਨੇ ਇਲਾਕੇ ${d.namePa} ਬੋਲੀ ਦੇ ਹਨ?`, `${d.namePa} ਬੋਲੀ ਦੇ ਇਲਾਕਿਆਂ ਦਾ ਸਹੀ ਸਮੂਹ ਕਿਹੜਾ ਹੈ?`, `ਕਿਹੜੇ ਸਮੂਹ ਦੇ ਤਿੰਨਾਂ ਇਲਾਕਿਆਂ ਵਿੱਚ ${d.namePa} ਬੋਲੀ ਜਾਂਦੀ ਹੈ?`][shift]!,
-      correctAnswer: right.join(", "), distractors: wrong.map((w) => w.join(", ")),
-      explanation: `${list(right)} ਵਿੱਚ ${d.namePa} ਬੋਲੀ ਜਾਂਦੀ ਹੈ।`, authorityIds: right.map((p) => `CP017-PLC-${p}`),
+      stem:`${list(candidates)} ਵਿੱਚੋਂ ਕਿਹੜੇ ਤਿੰਨ ਇਲਾਕੇ ਰਵਾਇਤੀ ਤੌਰ ਉੱਤੇ ${d.namePa} ਨਾਲ ਜੁੜੇ ਹਨ?`,
+      correctAnswer:places.join(", "),
+      distractors:wrong.map(v=>v.join(", ")),
+      explanation:`${list(places)} ਦਾ ਰਵਾਇਤੀ ਸੰਬੰਧ ${d.namePa} ਨਾਲ ਹੈ। ਬਾਕੀ ਇਲਾਕਿਆਂ ਦਾ ਮੇਲ ਇਹ ਹੈ — ${alternative.map(p=>p+" ("+other.namePa+")").join(", ")}।`,
+      authorityIds:candidates.map(p=>"CP017-PLC-"+p),
     };
   }),
   family("F12", "FEATURE_TO_DIALECT", "Medium", DIALECT_FACTS.length, (i) => {
@@ -172,12 +193,12 @@ export const CP017_FAMILIES = [
       explanation: f.notePa, authorityIds: [f.id],
     };
   }),
-  family("F13", "MATCH_PLACES_AND_DIALECTS", "Hard", 3 * 4 * 6 * 3, (i) => {
+  family("F13", "MATCH_PLACES_AND_DIALECTS", "Hard", 72, (i) => {
     // Mixed-radix choice of one place per main dialect; the printed order also varies.
     const n = MAIN.map((d) => d.places.length), picks: number[] = [];
-    let k = i;
+    let k = placeCombinations[i]!;
     for (const size of n) { picks.push(k % size); k = Math.floor(k / size); }
-    const pairs = ORDERS[i % ORDERS.length]!.map((j) => ({ placePa: MAIN[j]!.places[picks[j]!]!, name: MAIN[j]!.namePa }));
+    const pairs = arrangements[i % arrangements.length]!.map((j) => ({ placePa: MAIN[j]!.places[picks[j]!]!, name: MAIN[j]!.namePa }));
     const names = pairs.map((p) => p.name);
     return {
       stem: `${pairs.map((p, j) => `${j + 1}. ${p.placePa}`).join("\n")}\nਇਹਨਾਂ ਇਲਾਕਿਆਂ ਦੀਆਂ ਬੋਲੀਆਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?`,
@@ -186,21 +207,22 @@ export const CP017_FAMILIES = [
       authorityIds: pairs.map((p) => `CP017-PLC-${p.placePa}`),
     };
   }),
-  family("F14", "TWO_STATEMENTS", "Hard", SOUND_CLAIMS.length * 5 * 4, (i) => {
-    const pattern = i % 4, pair = Math.floor(i / 4), at = Math.floor(pair / 5);
-    const first = SOUND_CLAIMS[at]!, second = PLACE_CLAIMS[(at + (pair % 5) * 4) % PLACE_CLAIMS.length]!;
+  family("F14", "TWO_STATEMENTS", "Hard", SOUND_CLAIMS.length * 4, (i) => {
+    const at=Math.floor(i/4),pattern=(i+at)%4;
+    const first = SOUND_CLAIMS[at]!, second = PLACE_CLAIMS[(i*11) % PLACE_CLAIMS.length]!;
     const firstTrue = pattern === 0 || pattern === 1, secondTrue = pattern === 0 || pattern === 2;
-    const wrong = (c: Claim) => c.wrong[(pair + at) % c.wrong.length]!;
+    const wrong = (c: Claim) => c.wrong[(i + at) % c.wrong.length]!;
     return {
       stem: `ਕਥਨ 1: ${first.say(firstTrue ? first.right : wrong(first))}\nਕਥਨ 2: ${second.say(secondTrue ? second.right : wrong(second))}\nਦੋਵਾਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਵਿਕਲਪ ਕਿਹੜਾ ਹੈ?`,
       correctAnswer: VERDICTS[pattern]!, distractors: VERDICTS,
-      explanation: `1. ${first.say(first.right)}\n2. ${second.say(second.right)}`, authorityIds: [first.id, second.id],
+      explanation: `1. ${firstTrue?"ਸਹੀ":"ਗ਼ਲਤ"} — ${first.say(first.right)} ${SOUND_KINDS[at%4]!.whyPa}।\n2. ${secondTrue?"ਸਹੀ":"ਗ਼ਲਤ"} — ${second.say(second.right)}`, authorityIds: [first.id, second.id],
     };
   }),
+  ...practice.map(([id,subtype,difficulty,rows])=>family(id,subtype,difficulty,rows.length,i=>rows[i]!)),
 ] as const;
 
 export const CP017_CAPACITY = CP017_FAMILIES.reduce((n, f) => n + f.semanticCapacity, 0);
 /** Distinct questions per family inside one batch. */
 export const CP017_BATCH_LIMITS = new Map(CP017_FAMILIES
   .map((f) => [`PUN-001-CP017-${f.familyId}`, f.semanticCapacity] as const));
-export { CP017_AUTHORITY_COUNT };
+export const CP017_AUTHORITY_COUNT=baseCount+practiceSources;

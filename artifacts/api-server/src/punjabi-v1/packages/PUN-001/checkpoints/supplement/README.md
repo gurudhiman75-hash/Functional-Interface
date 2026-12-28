@@ -1,10 +1,9 @@
 # Punjabi Grammar review · CP001–CP023
 
-The current supplement adds 19 families and 348 prompts from 136 entries. CP016 now owns its paired punctuation family, including the original twelve examples.
+The current supplement adds 17 families and 324 prompts from 124 entries. CP017 owns its phonetics exercises. CP016 owns its paired punctuation family, including the original twelve examples.
 
 | Checkpoint | Changes | Added prompts |
 |---|---|---:|
-| CP017 | F15–F16 apply phonetic features in context and in pairs. Existing dialect questions remain unchanged. | 24 |
 | CP018 | Gurbani and grammar retain all original selectors. | 0 |
 | CP019 | Confusable words and contextual meanings | 72 |
 | CP020 | Word origins, including examples of ਤਤਸਮ and ਤਦਭਵ beyond CP017 definitions | 60 |

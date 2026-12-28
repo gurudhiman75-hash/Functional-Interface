@@ -14,7 +14,6 @@ const titles = [
 const code = (n: number) => "PUN-001-CP" + String(n).padStart(3, "0");
 export const cpTitles = Object.fromEntries(titles.map((title, i) => [code(i+1), title]));
 const topics = [
-  ["PHONETICS",17,15],
   ["CONFUSABLES",19,1], ["WORD_ORIGIN",20,1],
   ["SANDHI_COMPOUND",21,1], ["VOICE",22,1], ["MULTIPLE_MEANINGS",23,1],
 ] as const;
@@ -46,9 +45,6 @@ function application(topic: Topic, i: number, example: string) {
     case "CONFUSABLES": return context(example,["ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?","ਅਰਥ ਅਨੁਸਾਰ ਵਾਕ ਪੂਰਾ ਕਰੋ।","ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣ ਕੇ ਖ਼ਾਲੀ ਥਾਂ ਭਰੋ।"][i%3]!);
     case "WORD_ORIGIN": return /[?]|ਪਛਾਣੋ।|ਦੱਸੋ।/.test(example) ? example :
       example + " ਉਤਪਤੀ ਅਨੁਸਾਰ ਇਸ ਪੰਜਾਬੀ ਸ਼ਬਦ ਦਾ ਵਰਗ ਚੁਣੋ।";
-    case "PHONETICS":
-      if (/[?]|ਦੱਸੋ।|ਚੁਣੋ।/.test(example)) return example;
-      return context(example,i<2 || i===6 || i===7 ? "ਉਚਾਰਨ ਦੀ ਵਿਧੀ ਅਨੁਸਾਰ ਪਹਿਲੀ ਧੁਨੀ ਦਾ ਵਰਗ ਚੁਣੋ।" : "ਧੁਨੀ ਦਾ ਲੱਛਣ ਪਛਾਣੋ।");
     default: return example;
   }
 }
@@ -70,8 +66,8 @@ function choices(topic: Topic, i: number, entries: Entry[]) {
   }
   const others = [...new Set(pool.map(row=>row[0]))].filter(a=>a!==answer);
   const rng = createRng(topic + ":" + i);
-  // Always include the contrast in spelling and voicing questions.
-  if (topic === "CONFUSABLES" || (topic === "PHONETICS" && i >= 2 && i <= 7)) {
+  // Always include the contrast in spelling questions.
+  if (topic === "CONFUSABLES") {
     const contrast = entries[i ^ 1]![0];
     return [answer, contrast, ...rng.pickDistinct(others.filter(a=>a!==contrast),2)];
   }
@@ -154,11 +150,8 @@ export const capacities = new Map<string,number>();
 export const supplements = topics.map(([topic,cp,first])=>{
   const cpId = code(cp);
   const difficulties: PunjabiDifficulty[] = cp===19 || cp===22 ? [...levels,"Hard"] : levels;
-  // CP017 F01 already tests the simpler forms.
-  const start = cp===17 ? 1 : 0;
-  const families = difficulties.slice(start).map((difficulty,index): PunjabiQuestionFamilyDefinition=>{
-    const level = start+index;
-    const familyId = "F"+String(first+index).padStart(2,"0");
+  const families = difficulties.map((difficulty,level): PunjabiQuestionFamilyDefinition=>{
+    const familyId = "F"+String(first+level).padStart(2,"0");
     const subtype = topic+"_"+["RECOGNITION","APPLICATION","PAIRED","CONTRAST"][level];
     const length = level===3 ? (cp===22 ? impersonal.length : readings.length) : cp===22 ? voice.length : grammar[topic]!.length;
     const rows = Array.from({length},(_,i)=>level===3 ? contrast(topic,i) : cp===22 ? voiceItem(i,level) : lexical(topic,i,level));
