@@ -13,7 +13,7 @@ test("fresh batches avoid previous questions even with a repeated seed", async (
       ...request, seed: "same-seed", punExcludedKeys: [...history],
     });
     assert.equal(questions.length, 25);
-    assert.equal(new Set(questions.map(q => q.cpId)).size, 17);
+    assert.equal(new Set(questions.map(q => q.cpId)).size, 23);
     checkPunBatch(history, questions);
     history.push(...questions.map(key));
   }

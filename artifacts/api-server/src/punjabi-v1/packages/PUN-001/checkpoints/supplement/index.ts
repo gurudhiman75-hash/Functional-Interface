@@ -8,15 +8,15 @@ const titles = [
   "ਵਿਸ਼ੇਸ਼ਣ ਤੇ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ", "ਕਿਰਿਆ ਤੇ ਕਾਲ", "ਕਾਰਕ, ਸੰਬੰਧਕ, ਯੋਜਕ ਤੇ ਵਿਸਮਿਕ", "ਅਗੇਤਰ, ਪਿਛੇਤਰ ਤੇ ਸ਼ਬਦ-ਰਚਨਾ",
   "ਸਮਾਨਾਰਥਕ ਤੇ ਵਿਰੋਧੀ ਸ਼ਬਦ", "ਬਹੁਤੇ ਸ਼ਬਦਾਂ ਦੀ ਥਾਂ ਇੱਕ ਸ਼ਬਦ", "ਮੁਹਾਵਰੇ", "ਅਖਾਣ",
   "ਵਾਕ-ਵਟਾਂਦਰਾ ਤੇ ਸ਼ੁੱਧੀ", "ਪਾਠ-ਬੋਧ, ਦਫ਼ਤਰੀ ਸ਼ਬਦਾਵਲੀ ਤੇ ਅਨੁਵਾਦ",
-  "ਗਿਣਤੀ, ਭਿੰਨਾਂ ਤੇ ਦੇਸੀ ਮਹੀਨੇ", "ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ", "ਭਾਸ਼ਾ, ਉਪਭਾਸ਼ਾਵਾਂ ਤੇ ਧੁਨੀ ਵਿਗਿਆਨ", "ਬਹੁਅਰਥਕ ਸ਼ਬਦ", "ਸਮਰੂਪੀ ਭਿੰਨਾਰਥਕ ਸ਼ਬਦ", "ਤਤਸਮ, ਤਦਭਵ, ਦੇਸੀ ਤੇ ਵਿਦੇਸ਼ੀ ਸ਼ਬਦ",
-  "ਸੰਧੀ ਤੇ ਸਮਾਸ", "ਵਾਚ ਤੇ ਵਾਚ ਬਦਲੀ",
+  "ਗਿਣਤੀ, ਭਿੰਨਾਂ ਤੇ ਦੇਸੀ ਮਹੀਨੇ", "ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ", "ਭਾਸ਼ਾ, ਉਪਭਾਸ਼ਾਵਾਂ ਤੇ ਧੁਨੀ ਵਿਗਿਆਨ", "ਗੁਰਬਾਣੀ ਤੇ ਵਿਆਕਰਨ", "ਸਮਰੂਪੀ ਭਿੰਨਾਰਥਕ ਸ਼ਬਦ", "ਤਤਸਮ, ਤਦਭਵ, ਦੇਸੀ ਤੇ ਵਿਦੇਸ਼ੀ ਸ਼ਬਦ",
+  "ਸੰਧੀ ਤੇ ਸਮਾਸ", "ਵਾਚ ਤੇ ਵਾਚ ਬਦਲੀ", "ਬਹੁਅਰਥਕ ਸ਼ਬਦ",
 ];
 const code = (n: number) => "PUN-001-CP" + String(n).padStart(3, "0");
 export const cpTitles = Object.fromEntries(titles.map((title, i) => [code(i+1), title]));
 const topics = [
-  ["PUNCTUATION",16,10], ["DIALECT",17,15], ["PHONETICS",17,18],
-  ["MULTIPLE_MEANINGS",18,1], ["CONFUSABLES",19,1], ["WORD_ORIGIN",20,1],
-  ["SANDHI_COMPOUND",21,1], ["VOICE",22,1],
+  ["PUNCTUATION",16,10], ["PHONETICS",17,15],
+  ["CONFUSABLES",19,1], ["WORD_ORIGIN",20,1],
+  ["SANDHI_COMPOUND",21,1], ["VOICE",22,1], ["MULTIPLE_MEANINGS",23,1],
 ] as const;
 type Topic = typeof topics[number][0];
 const levels: PunjabiDifficulty[] = ["Easy","Medium","Hard"];
@@ -24,27 +24,31 @@ type Item = { stem: string; choices: string[]; explanation: string; sources: num
 
 function recognition(topic: Topic, i: number, cue: string) {
   switch (topic) {
-    case "PUNCTUATION": return cue + " ਕਿਹੜਾ ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?";
-    case "MULTIPLE_MEANINGS": return "ਕਿਹੜੇ ਇੱਕ ਸ਼ਬਦ ਦੇ ਇਹ ਦੋਵੇਂ ਅਰਥ ਹਨ?\n" + cue + "।";
+    case "MULTIPLE_MEANINGS": return "‘"+cue+"’ ਲਈ ਕਿਹੜਾ ਇੱਕੋ ਸ਼ਬਦ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?";
     case "CONFUSABLES": return "‘" + cue + "’ ਦੇ ਅਰਥਾਂ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।";
-    case "WORD_ORIGIN": return "ਮੂਲ ਦੇ ਆਧਾਰ ਉੱਤੇ ਸਹੀ ਵਰਗ ਚੁਣੋ — " + cue + "।";
+    case "WORD_ORIGIN": return cue + "। ਉਤਪਤੀ ਅਨੁਸਾਰ ਇਹ ਕਿਹੜੇ ਵਰਗ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?";
     case "SANDHI_COMPOUND": return i < 6 ? "‘" + cue + "’ ਦੀ ਸਵਰ ਸੰਧੀ ਨਾਲ ਕਿਹੜਾ ਸ਼ਬਦ ਬਣਦਾ ਹੈ?" :
       "‘" + cue + "’ ਲਈ ਸਮਾਸੀ ਸ਼ਬਦ ਚੁਣੋ।";
-    case "DIALECT": return i < 8 ? cue + " ਦੇ ਇਲਾਕੇ ਦੀ ਰਵਾਇਤੀ ਉਪਭਾਸ਼ਾ ਕਿਹੜੀ ਹੈ?" :
-      "‘" + cue + "’ ਲਈ ਭਾਸ਼ਾ ਵਿਗਿਆਨ ਦਾ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।";
-    default: return "ਧੁਨੀ ਵਿਗਿਆਨ ਵਿੱਚ ਇਸ ਲੱਛਣ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ? " + cue + "।";
+    default: throw new Error("Unsupported recognition topic");
   }
+}
+
+function context(sentence:string, task:string) {
+  return "“"+sentence+"”\n"+task;
+}
+function paired(left:string, right:string, task:string) {
+  return "1. "+left+"\n2. "+right+"\n"+task;
 }
 
 function application(topic: Topic, i: number, example: string) {
   switch (topic) {
-    case "PUNCTUATION": return "□ ਦੀ ਥਾਂ ਢੁੱਕਵਾਂ ਚਿੰਨ੍ਹ ਚੁਣੋ।\n" + example;
-    case "MULTIPLE_MEANINGS": return ["ਦੋਵਾਂ ਖ਼ਾਲੀ ਥਾਵਾਂ ਲਈ ਇੱਕੋ ਸ਼ਬਦ ਚੁਣੋ।","ਕਿਹੜਾ ਸ਼ਬਦ ਦੋਵਾਂ ਵਾਕਾਂ ਵਿੱਚ ਵੱਖਰੇ ਅਰਥ ਦਿੰਦਾ ਹੈ?","ਇੱਕੋ ਸ਼ਬਦ ਨਾਲ ਦੋਵੇਂ ਵਾਕ ਪੂਰੇ ਕਰੋ।"][i%3]+"\n"+example;
-    case "CONFUSABLES": return ["ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?","ਅਰਥ ਅਨੁਸਾਰ ਵਾਕ ਪੂਰਾ ਕਰੋ।","ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣ ਕੇ ਖ਼ਾਲੀ ਥਾਂ ਭਰੋ।"][i%3]+"\n"+example;
+    case "MULTIPLE_MEANINGS": return context(example,["ਦੋਵਾਂ ਖ਼ਾਲੀ ਥਾਵਾਂ ਲਈ ਇੱਕੋ ਸ਼ਬਦ ਚੁਣੋ।","ਕਿਹੜਾ ਸ਼ਬਦ ਦੋਵਾਂ ਵਾਕਾਂ ਵਿੱਚ ਵੱਖਰੇ ਅਰਥ ਦਿੰਦਾ ਹੈ?","ਇੱਕੋ ਸ਼ਬਦ ਨਾਲ ਦੋਵੇਂ ਵਾਕ ਪੂਰੇ ਕਰੋ।"][i%3]!);
+    case "CONFUSABLES": return context(example,["ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?","ਅਰਥ ਅਨੁਸਾਰ ਵਾਕ ਪੂਰਾ ਕਰੋ।","ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣ ਕੇ ਖ਼ਾਲੀ ਥਾਂ ਭਰੋ।"][i%3]!);
     case "WORD_ORIGIN": return /[?]|ਪਛਾਣੋ।|ਦੱਸੋ।/.test(example) ? example :
       example + " ਉਤਪਤੀ ਅਨੁਸਾਰ ਇਸ ਪੰਜਾਬੀ ਸ਼ਬਦ ਦਾ ਵਰਗ ਚੁਣੋ।";
-    case "DIALECT": return i < 8 ? example + [" ਇੱਥੇ ਕਿਹੜੀ ਉਪਭਾਸ਼ਾ ਪ੍ਰਚੱਲਤ ਹੈ?"," ਇਹ ਸਮੱਗਰੀ ਕਿਸ ਉਪਭਾਸ਼ਾ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ?"," ਇਸ ਖੇਤਰ ਦੀ ਰਵਾਇਤੀ ਬੋਲੀ ਪਛਾਣੋ।"][i%3] : example;
-    case "PHONETICS": return (i<2 || i===6 || i===7 ? "ਉਚਾਰਨ ਦੀ ਵਿਧੀ ਅਨੁਸਾਰ ਵਰਗ ਚੁਣੋ।" : i<4 ? "ਪ੍ਰਾਣ ਅਨੁਸਾਰ ਵਰਗ ਚੁਣੋ।" : i<6 ? "ਨਾਦ-ਤੰਦਾਂ ਦੀ ਕੰਬਣੀ ਅਨੁਸਾਰ ਵਰਗ ਚੁਣੋ।" : "ਧੁਨੀ ਦਾ ਲੱਛਣ ਪਛਾਣੋ।")+"\n"+example;
+    case "PHONETICS":
+      if (/[?]|ਦੱਸੋ।|ਚੁਣੋ।/.test(example)) return example;
+      return context(example,i<2 || i===6 || i===7 ? "ਉਚਾਰਨ ਦੀ ਵਿਧੀ ਅਨੁਸਾਰ ਪਹਿਲੀ ਧੁਨੀ ਦਾ ਵਰਗ ਚੁਣੋ।" : "ਧੁਨੀ ਦਾ ਲੱਛਣ ਪਛਾਣੋ।");
     default: return example;
   }
 }
@@ -52,7 +56,6 @@ function application(topic: Topic, i: number, example: string) {
 function choices(topic: Topic, i: number, entries: Entry[]) {
   const answer = entries[i]![0];
   let pool = entries;
-  if (topic === "DIALECT") pool = i < 8 ? entries.slice(0,8) : entries.slice(8);
   if (topic === "SANDHI_COMPOUND") {
     const near = [
       ["ਮਹਾਆਤਮਾ","ਮਹਿਤਮਾ","ਮਹਾਤਮ"], ["ਪਰਮਤਮਾ","ਪਰਮਆਤਮਾ","ਪਰਮੋਤਮਾ"],
@@ -84,7 +87,7 @@ function lexical(topic: Topic, i: number, level: number): Item {
     choices: options, explanation: why, sources: [i],
   };
   // Both halves must be resolved. No choice can be eliminated just by counting occurrences.
-  const j = (i + (topic === "SANDHI_COMPOUND" ? 5 : topic === "DIALECT" ? 1 : 3)) % rows.length;
+  const j = (i + (topic === "SANDHI_COMPOUND" ? 5 : 3)) % rows.length;
   const other = rows[j]!;
   const [a,b] = options;
   const [c,d] = choices(topic,j,rows);
@@ -93,22 +96,22 @@ function lexical(topic: Topic, i: number, level: number): Item {
   const task = topic === "PUNCTUATION" ? "ਦੋਵਾਂ ਵਾਕਾਂ ਵਿੱਚ □ ਦੀ ਥਾਂ ਆਉਣ ਵਾਲੇ ਚਿੰਨ੍ਹ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।" :
     topic === "MULTIPLE_MEANINGS" ? "ਹਰੇਕ ਲੜੀ ਵਿੱਚ ਦਿੱਤੇ ਦੋਵਾਂ ਅਰਥਾਂ ਲਈ ਇੱਕ ਸ਼ਬਦ ਚੁਣੋ।" :
     topic === "WORD_ORIGIN" ? "ਦੋਵਾਂ ਵੇਰਵਿਆਂ ਅਨੁਸਾਰ ਸ਼ਬਦਾਂ ਦੇ ਵਰਗ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।" :
-    topic === "SANDHI_COMPOUND" ? "ਦੋਵਾਂ ਜੋੜਾਂ ਤੋਂ ਬਣਦੇ ਸ਼ਬਦ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।" :
-    "ਦੋਵਾਂ ਸੰਕੇਤਾਂ ਲਈ ਢੁੱਕਵੇਂ ਸ਼ਬਦ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।";
-  return {stem: task+"\n(ੳ) "+left+"\n(ਅ) "+right,
+    topic === "SANDHI_COMPOUND" ? "ਦੋਵਾਂ ਲਈ ਢੁੱਕਵੇਂ ਸ਼ਬਦ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।" :
+    "ਦੋਵਾਂ ਵੇਰਵਿਆਂ ਨਾਲ ਮੇਲ ਖਾਂਦੇ ਸ਼ਬਦ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।";
+  return {stem: paired(left,right,task),
     choices:[a+" / "+c, b+" / "+c, a+" / "+d, b+" / "+d],
-    explanation: "(ੳ) "+why+"\n(ਅ) "+other[3], sources:[i,j]};
+    explanation: "1. "+why+"\n2. "+other[3], sources:[i,j]};
 }
 
 function voiceItem(i: number, level: number): Item {
   const [active,passive,verb,x,y,z,object,agreement] = voice[i]!;
   const why = "‘"+object+"’ "+agreement+" ਹੈ। ਇਸ ਲਈ ਕਰਮਣੀ ਵਾਚ ਵਿੱਚ ਭੂਤ ਕਾਲ ਦਾ ਰੂਪ ‘"+verb+"’ ਬਣਦਾ ਹੈ।";
   if (level === 0) return {
-    stem:"ਕਰਮਣੀ ਵਾਚ ਦਾ ਇਹ ਵਾਕ ਭੂਤ ਕਾਲ ਵਿੱਚ ਪੂਰਾ ਕਰੋ।\n"+passive.replace(verb,"___"),
+    stem:context(passive.replace(verb,"___"),"ਕਰਮਣੀ ਵਾਚ ਦਾ ਇਹ ਵਾਕ ਭੂਤ ਕਾਲ ਵਿੱਚ ਪੂਰਾ ਕਰੋ।"),
     choices:[verb,x,y,z], explanation:why, sources:[i],
   };
   if (level === 1) return {
-    stem:"ਕਾਲ ਤੇ ਅਰਥ ਬਦਲੇ ਬਿਨਾਂ ਕਰਮਣੀ ਵਾਚ ਵਿੱਚ ਬਦਲੋ।\n"+active,
+    stem:context(active,"ਕਾਲ ਤੇ ਅਰਥ ਬਦਲੇ ਬਿਨਾਂ ਇਸ ਵਾਕ ਨੂੰ ਕਰਮਣੀ ਵਾਚ ਵਿੱਚ ਬਦਲੋ।"),
     choices:[verb,x,y,z].map(v=>passive.replace(verb,v)), explanation:why, sources:[i],
   };
   const j=(i+7)%voice.length;
@@ -116,10 +119,10 @@ function voiceItem(i: number, level: number): Item {
   const firstVerb = active.split(" ").at(-1)!.slice(0,-1);
   const secondVerb = second.split(" ").at(-1)!.slice(0,-1);
   return {
-    stem:"ਕਰਤਰੀ ਵਾਚ ਵਿੱਚ ਬਦਲਣ ਵੇਲੇ ਅੰਤ ਵਿੱਚ ਕਿਹੜੀਆਂ ਕਿਰਿਆਵਾਂ ਆਉਣਗੀਆਂ? ਕਾਲ ਉਹੀ ਰੱਖੋ।\n(ੳ) "+passive+"\n(ਅ) "+converted,
+    stem:paired(passive,converted,"ਕਾਲ ਬਦਲੇ ਬਿਨਾਂ ਕਰਤਰੀ ਵਾਚ ਵਿੱਚ ਲਿਖਣ ਵੇਲੇ ਦੋਵਾਂ ਵਾਕਾਂ ਦੇ ਅੰਤ ਵਿੱਚ ਕਿਹੜੇ ਕਿਰਿਆ ਰੂਪ ਆਉਣਗੇ?"),
     choices:[firstVerb+" / "+secondVerb,x.split(" ")[0]+" / "+secondVerb,
       firstVerb+" / "+wrong.split(" ")[0],x.split(" ")[0]+" / "+wrong.split(" ")[0]],
-    explanation:"ਕਰਤਰੀ ਵਾਚ ਵਿੱਚ ਦੋਵੇਂ ਵਾਕ ਇਸ ਤਰ੍ਹਾਂ ਬਣਦੇ ਹਨ।\n(ੳ) "+active+"\n(ਅ) "+second+
+    explanation:"ਕਰਤਰੀ ਵਾਚ ਵਿੱਚ ਦੋਵੇਂ ਵਾਕ ਇਸ ਤਰ੍ਹਾਂ ਬਣਦੇ ਹਨ।\n1. "+active+"\n2. "+second+
       "\n‘"+object+"’ "+agreement+" ਹੈ ਤੇ ‘"+noun+"’ "+form+" ਹੈ। ਕਿਰਿਆਵਾਂ ਇਨ੍ਹਾਂ ਦੇ ਲਿੰਗ ਤੇ ਵਚਨ ਅਨੁਸਾਰ ਬਦਲਦੀਆਂ ਹਨ।",
     sources:[i,j],
   };
@@ -128,7 +131,7 @@ function voiceItem(i: number, level: number): Item {
 function contrast(topic: Topic, i: number): Item {
   if (topic === "CONFUSABLES") {
     const [word,first,second,a,b] = readings[i]!;
-    return { stem:"‘"+word+"’ ਦੇ ਅਰਥ ਦੋਵਾਂ ਵਾਕਾਂ ਦੇ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।\n(ੳ) "+first+"\n(ਅ) "+second,
+    return { stem:paired(first,second,"‘"+word+"’ ਦੇ ਅਰਥ ਦੋਵਾਂ ਵਾਕਾਂ ਦੇ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।"),
       choices:[a+" / "+b,b+" / "+a,a+" / "+a,b+" / "+b],
       explanation:"ਪਹਿਲੇ ਵਾਕ ਵਿੱਚ ‘"+word+"’ ਦਾ ਭਾਵ ‘"+a+"’ ਹੈ। ਦੂਜੇ ਵਿੱਚ ਇਹ ‘"+b+"’ ਦੇ ਅਰਥ ਵਿੱਚ ਵਰਤਿਆ ਹੈ।",
       sources:[20+i] };
@@ -140,7 +143,7 @@ function contrast(topic: Topic, i: number): Item {
   const alternative = i%2 ? "ਕਰਤਰੀ ਵਾਚ" : "ਕਰਮਣੀ ਵਾਚ";
   const flip = i%4 >= 2;
   const pair = (a:string,b:string)=>flip ? b+" / "+a : a+" / "+b;
-  return { stem:"ਦੋਵਾਂ ਵਾਕਾਂ ਦੀ ਵਾਚ ਕ੍ਰਮ ਅਨੁਸਾਰ ਪਛਾਣੋ।\n(ੳ) "+(flip?comparison:sentence)+"\n(ਅ) "+(flip?sentence:comparison),
+  return { stem:paired(flip?comparison:sentence,flip?sentence:comparison,"ਦੋਵਾਂ ਵਾਕਾਂ ਦੀ ਵਾਚ ਕ੍ਰਮ ਅਨੁਸਾਰ ਪਛਾਣੋ।"),
     choices:[pair("ਭਾਵ ਵਾਚ",form),pair(form,"ਭਾਵ ਵਾਚ"),pair("ਭਾਵ ਵਾਚ",alternative),pair(alternative,form)],
     explanation:"‘"+verb+"’ ਵਾਲੇ ਵਾਕ ਵਿੱਚ ਕੰਮ ਕਰ ਸਕਣ ਜਾਂ ਨਾ ਕਰ ਸਕਣ ਦਾ ਭਾਵ ਮੁੱਖ ਹੈ। ਇਹ ਭਾਵ ਵਾਚ ਹੈ। "+
       (i%2 ? "‘"+passive+"’ ਵਿੱਚ ਕਰਮ ਨੂੰ ਮੁੱਖ ਰੱਖਿਆ ਹੈ, ਇਸ ਲਈ ਇਹ ਕਰਮਣੀ ਵਾਚ ਹੈ।" :
@@ -152,8 +155,11 @@ export const capacities = new Map<string,number>();
 export const supplements = topics.map(([topic,cp,first])=>{
   const cpId = code(cp);
   const difficulties: PunjabiDifficulty[] = cp===19 || cp===22 ? [...levels,"Hard"] : levels;
-  const families = difficulties.map((difficulty,level): PunjabiQuestionFamilyDefinition=>{
-    const familyId = "F"+String(first+level).padStart(2,"0");
+  // CP016 F04/F06 and CP017 F01 already test the simpler forms.
+  const start = cp===16 ? 2 : cp===17 ? 1 : 0;
+  const families = difficulties.slice(start).map((difficulty,index): PunjabiQuestionFamilyDefinition=>{
+    const level = start+index;
+    const familyId = "F"+String(first+index).padStart(2,"0");
     const subtype = topic+"_"+["RECOGNITION","APPLICATION","PAIRED","CONTRAST"][level];
     const length = level===3 ? (cp===22 ? impersonal.length : readings.length) : cp===22 ? voice.length : grammar[topic]!.length;
     const rows = Array.from({length},(_,i)=>level===3 ? contrast(topic,i) : cp===22 ? voiceItem(i,level) : lexical(topic,i,level));
@@ -172,7 +178,7 @@ export const supplements = topics.map(([topic,cp,first])=>{
         return {id:cpId+"-"+familyId+"-"+fingerprint,stem,options,correctIndex,explanation,difficulty,
           metadata:{engine:"punjabi-v1",packageId:"PUN-001",cpId,familyId,subtype,difficulty,language:"pa-Guru",
             seed,authorityIds:sources.map(n=>cpId+"-"+topic+"-A"+String(n+1).padStart(3,"0")),
-            generatorRevision:"1.0.0-grammar",fingerprint,lifecycle:"REVIEW_ONLY"}};
+            generatorRevision:"1.1.0-grammar",fingerprint,lifecycle:"REVIEW_ONLY"}};
       }};
   });
   return {cpId,topic,families};

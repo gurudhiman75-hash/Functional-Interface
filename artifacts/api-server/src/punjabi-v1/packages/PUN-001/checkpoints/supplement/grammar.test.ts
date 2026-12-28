@@ -4,6 +4,17 @@ import { grammar, voice, readings } from "./examples";
 import { languageV1Pun001QuestionStudioAdapterV1 as adapter, PUN_001_PACKAGE_V1 as pkg } from "../../../../../question-studio/engines/language-v1-pun001-adapter-v1";
 import { punKey } from "../../../../../question-studio/pun-selection";
 
+import { CP016_FAMILIES } from "../CP016";
+import { CP017_FAMILIES } from "../CP017";
+import { CP018_FAMILIES } from "../CP018";
+
+const normalized = (stem:string)=>stem.normalize("NFC").toLowerCase().replace(/[^a-z0-9\u0900-\u097f\u0a00-\u0a7f]+/g," ").trim();
+const existing = new Set<string>();
+for(const f of [...CP016_FAMILIES,...CP017_FAMILIES,...CP018_FAMILIES]){
+  for(let seed=1;seed<=f.semanticCapacity;seed++){
+    existing.add(normalized(f.generate(seed,f.targetDifficulties[0]!).stem));
+  }
+}
 const stems=new Set<string>(), ids=new Set<string>();
 const request={packageId:"PUN-001",language:"pa" as const,seed:"grammar-audit",count:12};
 assert.deepEqual(pkg.cpIds,Object.keys(cpTitles));
@@ -19,7 +30,8 @@ for(const cp of supplements){
     const positions=[0,0,0,0];
     for(const q of output.questions){
       const stem=String(q.stem);
-      const key=stem.toLowerCase().replace(/[^a-z0-9\u0900-\u097f\u0a00-\u0a7f]+/g," ").trim();
+      const key=normalized(stem);
+      assert.ok(!existing.has(key),stem);
       assert.ok(!stems.has(key),stem);
       stems.add(key);
       assert.ok(!ids.has(String(q.questionId)));
@@ -58,7 +70,7 @@ for(const cp of supplements){
     const used=output.questions.map(q=>punKey(q.stem,q.options));
     await assert.rejects(adapter.generate({...input,count:1,punExcludedKeys:used}),/No unused/);
   }
-  if(n<18) continue;
+  if(n<19) continue;
   for(const difficulty of ["Easy","Medium","Hard","Mixed"]){
     const questions=(await adapter.generate({...request,canonicalProblemId:cp.cpId,difficulty,count:difficulty==="Mixed"?50:20})).questions;
     assert.equal(new Set(questions.map(q=>q.stem)).size,questions.length);
@@ -68,11 +80,11 @@ for(const cp of supplements){
 for (const cpId of pkg.cpIds.slice(15)) {
   const sample = {...request,canonicalProblemId:cpId,difficulty:"Mixed",count:50};
   const full = (await adapter.generate(sample)).questions;
-  assert.equal(new Set(full.map(q=>punKey(q.stem,q.options))).size,50);
+  assert.equal(new Set(full.map(q=>punKey(q.stem,q.options))).size,50,cpId);
   const first = (await adapter.generate({...sample,count:9})).questions;
   const keys = first.map(q=>punKey(q.stem,q.options));
   const next = (await adapter.generate({...sample,count:9,punExcludedKeys:keys})).questions;
   assert.ok(next.every(q=>!keys.includes(punKey(q.stem,q.options))));
 }
-assert.equal(stems.size,432);
-console.log("Passed 432 questions, 26 families and 5 new checkpoint rotations");
+assert.equal(stems.size,360);
+console.log("Passed 360 questions, 20 families and 5 new checkpoint rotations");

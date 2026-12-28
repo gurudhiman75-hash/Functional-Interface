@@ -17,7 +17,7 @@ const english = new Map(HIS_001_QUESTION_STUDIO_CORPUS_V1.en.map((q) => [q.quest
 describe("HIS-001 editorial corrections V1", () => {
   it("targets only existing questions", () => {
     for (const id of [...correctedIds, ...HIS_001_ADDED_TOPIC_QUESTION_IDS_V1]) expect(english.has(id), id).toBe(true);
-    expect(new Set(HIS_001_ADDED_TOPIC_QUESTION_IDS_V1).size).toBe(203);
+    expect(new Set(HIS_001_ADDED_TOPIC_QUESTION_IDS_V1).size).toBe(479);
   });
 
   for (const locale of LOCALES) {

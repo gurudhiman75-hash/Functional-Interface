@@ -1,31 +1,28 @@
-# Punjabi Grammar coverage review
+# Punjabi Grammar review · CP001–CP023
 
-The current New-main inventory has 17 checkpoints and 188 families. CP015 remains the numbers and calendar checkpoint. CP016 and CP017 keep every registered family ID. CP018–CP022 are new. There are now 214 families and 22 checkpoints.
+New-main through #3975 has 18 checkpoints, 205 families and 4,737 source entries. This supplement adds 20 families with 360 distinct prompts from 148 entries. The combined totals are 23 checkpoints, 225 families and 4,885 entries.
 
-| Topic | Earlier coverage | Current assignment | Added prompts |
-|---|---|---|---:|
-| ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ | CP013 F12 and CP016 F01–F09 | CP016 F10–F12 for choosing marks in context and paired sentences | 36 |
-| ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਅਤੇ ਉਪਭਾਸ਼ਾਵਾਂ | CP017 terms and regions | CP017 F15–F17 for language concepts and regions | 36 |
-| ਧੁਨੀ ਵਿਗਿਆਨ | CP001 articulation and CP017 sound classification | CP017 F18–F20 for sound contrasts, nasalization, stress and tone | 36 |
-| ਬਹੁਅਰਥਕ ਸ਼ਬਦ | CP009 single-context meanings | CP018 uses a shared word in two contexts | 60 |
-| ਸਮਰੂਪੀ ਭਿੰਨਾਰਥਕ ਸ਼ਬਦ | CP002 spelling and CP009 meanings | CP019 distinguishes similar spellings and identical forms in different contexts | 72 |
-| ਤਤਸਮ, ਤਦਭਵ, ਦੇਸੀ ਤੇ ਵਿਦੇਸ਼ੀ | CP008 affixes and CP017 definitions | CP020 classifies origins and changes in form | 60 |
-| ਸੰਧੀ ਤੇ ਸਮਾਸ | CP008 affix formation | CP021 covers Sanskrit vowel joins and Punjabi compounds | 60 |
-| ਵਾਚ ਅਤੇ ਵਾਚ ਬਦਲੀ | CP006 tense and transitivity, CP013 corrections | CP022 covers agreement, active and passive transformations and impersonal voice | 72 |
-| ਦਫ਼ਤਰੀ ਸ਼ਬਦਾਵਲੀ | CP014 F04–F06 and F08 | Retained in CP014 | 0 |
-| ਵਾਕਾਂ ਦਾ ਅਨੁਵਾਦ | CP014 F11–F14 | Retained in CP014 | 0 |
+| Checkpoint | Changes | Added prompts |
+|---|---|---:|
+| CP016 | F10 pairs punctuation gaps. F04 and F06 already cover individual uses and blanks. | 12 |
+| CP017 | F15–F16 apply phonetic features in context and in pairs. Existing dialect questions remain unchanged. | 24 |
+| CP018 | Gurbani and grammar retain all original selectors. | 0 |
+| CP019 | Confusable words and contextual meanings | 72 |
+| CP020 | Word origins, including examples of ਤਤਸਮ and ਤਦਭਵ beyond CP017 definitions | 60 |
+| CP021 | Vowel sandhi and compound words | 60 |
+| CP022 | Active, passive and impersonal voice | 72 |
+| CP023 | Multiple meanings, moved from the draft CP018 | 60 |
 
-## Editorial review
+Of the 432 draft prompts, 72 duplicated existing tasks and were removed. This also removes the disputed Sangrur dialect example. Each new checkpoint supports 20 easy, 20 medium and at least 20 hard questions. CP019 and CP022 have 12 additional hard contrasts each. The counts exclude option permutations. Correct positions are balanced across each complete family. A single family or difficulty can run out before the whole checkpoint does.
 
-The 432 prompts use 160 source entries. An example can appear in recognition, application and paired tasks. Counts exclude option permutations. Each family distributes correct answers equally across four positions over its full set. Review remains manual.
+For example, the earlier CP019 prompt opened with “ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?” and then gave the sentence. The revised prompt puts the context first.
 
-CP018–CP022 each have 20 questions per difficulty, plus 12 hard contrasts in CP019 and CP022. Each additional family in CP016–CP017 has 12 questions. A fresh batch excludes previously used keys. If the requested difficulty runs out, reduce the count or change difficulty. Mixed batches rotate difficulties. Existing CP-specific selections keep their original IDs. Chapter-wide seed rotation changes with the number of checkpoints.
+> “ਬਾਰਾਂ ਮਹੀਨਿਆਂ ਦਾ ਇਹ ਕੋਰਸ ਉਸ ਨੇ ਇੱਕ ___ ਵਿੱਚ ਪੂਰਾ ਕੀਤਾ।”  
+> ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?
 
-Examples of edits
+Answer **ਸਾਲ**. ਬਾਰਾਂ ਮਹੀਨਿਆਂ ਨੂੰ ‘ਸਾਲ’ ਕਹਿੰਦੇ ਹਨ। ‘ਸ਼ਾਲ’ ਮੋਢਿਆਂ ਉੱਤੇ ਲੈਣ ਵਾਲਾ ਕੱਪੜਾ ਹੈ।
 
-- CP019 initially asked for a wild animal. A second wild animal became a valid distractor as the pool grew. The revised clue specifies a long snout and the sentence describes uprooting maize.
-- CP020 now asks learners to classify ‘ਸਟੇਸ਼ਨ’ in a railway sentence without stating the source language in the question.
-- CP017 now uses the existing terminology ਨਾਦ-ਤੰਦਾਂ, ਸਘੋਸ਼ and ਮਹਾਂ-ਪ੍ਰਾਣ.
+The adapter checks exclusions within the requested checkpoint and difficulty. Chapter-level seed rotation changes with the number of checkpoints. All additions require manual approval.
 
 ## Editorial references
 
