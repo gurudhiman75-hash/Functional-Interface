@@ -15,6 +15,10 @@ export function punKey(stem: unknown, options: unknown, providerId?: unknown, co
       return createHash("sha256").update(JSON.stringify(["CP002", spelling, ids])).digest("base64url");
     }
   }
+  const nounPronoun = /^PUN-001-CP003-(F(?:0[1-9]|1[0-2]))(?:-|$)/.exec(String(providerId))?.[1];
+  if (nounPronoun && Array.isArray(authorityIds) && authorityIds.length && authorityIds.every(id => typeof id === "string" && id.length > 0)) {
+    return createHash("sha256").update(JSON.stringify(["CP003", nounPronoun, [...authorityIds].sort()])).digest("base64url");
+  }
   const family = /^PUN-001-CP001-(F\d{2})(?:-|$)/.exec(String(providerId))?.[1];
   if (family) {
     // Reordering the supplied letters or words doesn't change an ordering task.
