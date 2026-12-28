@@ -60,13 +60,13 @@ assert.equal(pkg.cpIds?.length, 26);
 assert.equal(new Set(pkg.cpIds).size, 26);
 assert.equal(pkg.metadata?.cpCount, 26);
 assert.equal(pkg.metadata?.qlCount, 182);
-assert.equal(pkg.metadata?.englishQuestionCount, 1092);
-assert.equal(pkg.metadata?.hindiQuestionCount, 1092);
-assert.equal(pkg.metadata?.punjabiQuestionCount, 1092);
-assert.equal(pkg.metadata?.multilingualReviewSurfaceCount, 3276);
+assert.equal(pkg.metadata?.englishQuestionCount, 1134);
+assert.equal(pkg.metadata?.hindiQuestionCount, 1134);
+assert.equal(pkg.metadata?.punjabiQuestionCount, 1134);
+assert.equal(pkg.metadata?.multilingualReviewSurfaceCount, 3402);
 assert.equal(pkg.metadata?.englishFreezeAuthorityId, PGK_001_ENGLISH_FREEZE_AUTHORITY_V1);
 assert.equal(pkg.metadata?.multilingualLocalizationComplete, true);
-assert.equal(pkg.metadata?.payloadsPerPermanentQl, 6);
+assert.equal(pkg.metadata?.frozenPayloadsPerPermanentQl, 6);
 assert.equal(pkg.metadata?.registrationAuthorityId, PGK_001_QUESTION_STUDIO_REGISTRATION_AUTHORITY_V1);
 
 assert.equal(PGK_001_QUESTION_STUDIO_CORPUS_V1.length, 1092);

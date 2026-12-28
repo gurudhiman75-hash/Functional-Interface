@@ -1,0 +1,2969 @@
+[
+  {
+    "id": 101,
+    "ql": 1,
+    "difficulty": "Easy",
+    "key": "profile-1",
+    "sources": [
+      "prof"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What is the traditional meaning of the name ‘Punjab’?",
+      "options": [
+        "Land of five rivers",
+        "Land of five mountains",
+        "Land of five lakes",
+        "Land of five forts"
+      ],
+      "explanation": "The name is commonly explained from Punj, meaning five, and Aab, meaning water. It therefore carries the sense 'land of five rivers'."
+    },
+    "hi": {
+      "stem": "‘पंजाब’ नाम का प्रचलित अर्थ क्या है?",
+      "options": [
+        "पाँच नदियों की भूमि",
+        "पाँच पर्वतों की भूमि",
+        "पाँच झीलों की भूमि",
+        "पाँच किलों की भूमि"
+      ],
+      "explanation": "पंजाब नाम को सामान्यतः पंज यानी पाँच और आब यानी पानी से समझाया जाता है। इसलिए इसका अर्थ पाँच नदियों की भूमि माना जाता है।"
+    },
+    "pa": {
+      "stem": "‘ਪੰਜਾਬ’ ਨਾਂ ਦਾ ਕੀ ਅਰਥ ਹੈ?",
+      "options": [
+        "ਪੰਜ ਦਰਿਆਵਾਂ ਦੀ ਧਰਤੀ",
+        "ਪੰਜ ਪਹਾੜਾਂ ਦੀ ਧਰਤੀ",
+        "ਪੰਜ ਝੀਲਾਂ ਦੀ ਧਰਤੀ",
+        "ਪੰਜ ਕਿਲ੍ਹਿਆਂ ਦੀ ਧਰਤੀ"
+      ],
+      "explanation": "ਫ਼ਾਰਸੀ ਵਿੱਚ ‘ਪੰਜ’ ਦਾ ਅਰਥ ਪੰਜ ਅਤੇ ‘ਆਬ’ ਦਾ ਅਰਥ ਪਾਣੀ ਹੈ। ਇੱਥੇ ਪਾਣੀ ਤੋਂ ਭਾਵ ਦਰਿਆ ਹੈ। ਇਸੇ ਲਈ ਪੰਜਾਬ ਨੂੰ ਪੰਜ ਦਰਿਆਵਾਂ ਦੀ ਧਰਤੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 102,
+    "ql": 1,
+    "difficulty": "Easy",
+    "key": "profile-2",
+    "sources": [
+      "prof"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which river was NOT among the five rivers of undivided Punjab?",
+      "options": [
+        "Jhelum",
+        "Ghaggar",
+        "Chenab",
+        "Ravi"
+      ],
+      "explanation": "The five were the Sutlej, Beas, Ravi, Chenab and Jhelum. The Ghaggar flows through the region but is outside this group."
+    },
+    "hi": {
+      "stem": "इनमें से कौन-सी नदी अविभाजित पंजाब की पाँच नदियों में शामिल नहीं थी?",
+      "options": [
+        "झेलम",
+        "घग्गर",
+        "चिनाब",
+        "रावी"
+      ],
+      "explanation": "सतलुज, ब्यास, रावी, चिनाब और झेलम अविभाजित पंजाब की पाँच नदियाँ थीं। घग्गर इस क्षेत्र में बहती है, लेकिन इन पाँच में शामिल नहीं है।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਦਰਿਆ ਅਣਵੰਡੇ ਪੰਜਾਬ ਦੇ ਪੰਜ ਦਰਿਆਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਸੀ?",
+      "options": [
+        "ਜਿਹਲਮ",
+        "ਘੱਗਰ",
+        "ਚਨਾਬ",
+        "ਰਾਵੀ"
+      ],
+      "explanation": "ਅਣਵੰਡੇ ਪੰਜਾਬ ਦੇ ਪੰਜ ਦਰਿਆ ਸਤਲੁਜ, ਬਿਆਸ, ਰਾਵੀ, ਚਨਾਬ ਤੇ ਜਿਹਲਮ ਸਨ। ਘੱਗਰ ਵੀ ਇਸ ਇਲਾਕੇ ਵਿੱਚ ਵਗਦੀ ਹੈ ਪਰ ਇਨ੍ਹਾਂ ਪੰਜਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਸੀ।"
+    }
+  },
+  {
+    "id": 124,
+    "ql": 1,
+    "difficulty": "Easy",
+    "key": "profile-24",
+    "sources": [
+      "etym"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "The name 'Punjab' comes from which language?",
+      "options": [
+        "Sanskrit",
+        "Greek",
+        "Persian",
+        "Turkish"
+      ],
+      "explanation": "The name comes from the Persian words panj (five) and āb (water)."
+    },
+    "hi": {
+      "stem": "'पंजाब' नाम किस भाषा से आया है?",
+      "options": [
+        "संस्कृत",
+        "यूनानी",
+        "फारसी",
+        "तुर्की"
+      ],
+      "explanation": "यह नाम फ़ारसी के दो शब्दों पंज (पाँच) और आब (पानी) से बना है।"
+    },
+    "pa": {
+      "stem": "'ਪੰਜਾਬ' ਨਾਂ ਕਿਹੜੀ ਭਾਸ਼ਾ ਤੋਂ ਆਇਆ ਹੈ?",
+      "options": [
+        "ਸੰਸਕ੍ਰਿਤ",
+        "ਯੂਨਾਨੀ",
+        "ਫ਼ਾਰਸੀ",
+        "ਤੁਰਕੀ"
+      ],
+      "explanation": "ਇਹ ਨਾਂ ਫ਼ਾਰਸੀ ਦੇ ਦੋ ਸ਼ਬਦਾਂ ‘ਪੰਜ’ ਤੇ ‘ਆਬ’ ਤੋਂ ਬਣਿਆ ਹੈ। ‘ਆਬ’ ਦਾ ਮਤਲਬ ਪਾਣੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 37,
+    "ql": 1,
+    "difficulty": "Medium",
+    "key": "hydaspes",
+    "sources": [
+      "greek"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "On which present-day river was the Battle of the Hydaspes fought?",
+      "options": [
+        "Chenab",
+        "Jhelum",
+        "Ravi",
+        "Beas"
+      ],
+      "explanation": "Hydaspes was the Greek name for the Jhelum, where Alexander fought Porus."
+    },
+    "hi": {
+      "stem": "हाइडेस्पीज़ का युद्ध आज किस नाम से जानी जाने वाली नदी के किनारे लड़ा गया था?",
+      "options": [
+        "चिनाब",
+        "झेलम",
+        "रावी",
+        "ब्यास"
+      ],
+      "explanation": "यूनानी झेलम को हाइडेस्पीज़ कहते थे। इसी नदी के किनारे सिकंदर और पोरस की लड़ाई हुई थी।"
+    },
+    "pa": {
+      "stem": "ਹਾਈਡੈਸਪੀਜ਼ ਦੀ ਲੜਾਈ ਜਿਸ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹੋਈ ਸੀ, ਉਸ ਦਾ ਅੱਜ ਕੀ ਨਾਂ ਹੈ?",
+      "options": [
+        "ਚਨਾਬ",
+        "ਜਿਹਲਮ",
+        "ਰਾਵੀ",
+        "ਬਿਆਸ"
+      ],
+      "explanation": "ਯੂਨਾਨੀ ਜਿਹਲਮ ਨੂੰ ਹਾਈਡੈਸਪੀਜ਼ ਕਹਿੰਦੇ ਸਨ। ਇਸੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਸਿਕੰਦਰ ਤੇ ਪੋਰਸ ਵਿਚਕਾਰ ਲੜਾਈ ਹੋਈ ਸੀ।"
+    }
+  },
+  {
+    "id": 38,
+    "ql": 1,
+    "difficulty": "Medium",
+    "key": "hyphasis",
+    "sources": [
+      "greek"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which river of Punjab appears as the Hyphasis in Greek accounts of Alexander’s campaign?",
+      "options": [
+        "Jhelum",
+        "Ravi",
+        "Sutlej",
+        "Beas"
+      ],
+      "explanation": "Hyphasis was the Beas. Alexander’s army refused to march farther east from its banks."
+    },
+    "hi": {
+      "stem": "सिकंदर के अभियान के यूनानी विवरणों में पंजाब की किस नदी को हाइफेसिस कहा गया है?",
+      "options": [
+        "झेलम",
+        "रावी",
+        "सतलुज",
+        "ब्यास"
+      ],
+      "explanation": "हाइफेसिस ब्यास नदी का यूनानी नाम था। इसके किनारे सिकंदर की सेना ने आगे पूर्व की ओर बढ़ने से इनकार कर दिया था।"
+    },
+    "pa": {
+      "stem": "ਸਿਕੰਦਰ ਦੀ ਮੁਹਿੰਮ ਬਾਰੇ ਯੂਨਾਨੀ ਲਿਖਤਾਂ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਦਰਿਆ ਨੂੰ ਹਾਈਫ਼ੈਸਿਸ ਕਿਹਾ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਜਿਹਲਮ",
+        "ਰਾਵੀ",
+        "ਸਤਲੁਜ",
+        "ਬਿਆਸ"
+      ],
+      "explanation": "ਬਿਆਸ ਦਾ ਯੂਨਾਨੀ ਨਾਂ ਹਾਈਫ਼ੈਸਿਸ ਸੀ। ਇਸ ਦੇ ਕੰਢੇ ਪਹੁੰਚ ਕੇ ਸਿਕੰਦਰ ਦੀ ਫ਼ੌਜ ਨੇ ਹੋਰ ਅੱਗੇ ਜਾਣ ਤੋਂ ਇਨਕਾਰ ਕਰ ਦਿੱਤਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 39,
+    "ql": 1,
+    "difficulty": "Hard",
+    "key": "hydraotes",
+    "sources": [
+      "greek"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which pair of Greek river names corresponds to the Chenab and the Ravi, respectively?",
+      "options": [
+        "Acesines and Hydraotes",
+        "Hydaspes and Hyphasis",
+        "Hyphasis and Hydaspes",
+        "Hydraotes and Acesines"
+      ],
+      "explanation": "Acesines refers to the Chenab and Hydraotes to the Ravi. Hydaspes and Hyphasis denote the Jhelum and Beas."
+    },
+    "hi": {
+      "stem": "चिनाब और रावी के यूनानी नाम क्रमशः कौन-से थे?",
+      "options": [
+        "एसीनीज़ और हाइड्राओटीज़",
+        "हाइडेस्पीज़ और हाइफेसिस",
+        "हाइफेसिस और हाइडेस्पीज़",
+        "हाइड्राओटीज़ और एसीनीज़"
+      ],
+      "explanation": "एसीनीज़ चिनाब का और हाइड्राओटीज़ रावी का नाम था। हाइडेस्पीज़ और हाइफेसिस झेलम और ब्यास के नाम थे।"
+    },
+    "pa": {
+      "stem": "ਚਨਾਬ ਤੇ ਰਾਵੀ ਦੇ ਯੂਨਾਨੀ ਨਾਂ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਸਨ?",
+      "options": [
+        "ਐਸੀਨੀਜ਼ ਤੇ ਹਾਈਡਰਾਓਟੀਜ਼",
+        "ਹਾਈਡੈਸਪੀਜ਼ ਤੇ ਹਾਈਫ਼ੈਸਿਸ",
+        "ਹਾਈਫ਼ੈਸਿਸ ਤੇ ਹਾਈਡੈਸਪੀਜ਼",
+        "ਹਾਈਡਰਾਓਟੀਜ਼ ਤੇ ਐਸੀਨੀਜ਼"
+      ],
+      "explanation": "ਚਨਾਬ ਨੂੰ ਐਸੀਨੀਜ਼ ਤੇ ਰਾਵੀ ਨੂੰ ਹਾਈਡਰਾਓਟੀਜ਼ ਕਿਹਾ ਜਾਂਦਾ ਸੀ। ਹਾਈਡੈਸਪੀਜ਼ ਤੇ ਹਾਈਫ਼ੈਸਿਸ ਜਿਹਲਮ ਤੇ ਬਿਆਸ ਦੇ ਨਾਂ ਸਨ।"
+    }
+  },
+  {
+    "id": 40,
+    "ql": 1,
+    "difficulty": "Medium",
+    "key": "panjnad",
+    "sources": [
+      "pn"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "What is the combined stream of the five rivers of undivided Punjab called before it joins the Indus?",
+      "options": [
+        "Soan",
+        "Panjkora",
+        "Panjnad",
+        "Kurram"
+      ],
+      "explanation": "The rivers merge in stages. Their combined flow is called the Panjnad until it meets the Indus."
+    },
+    "hi": {
+      "stem": "सिंधु में मिलने से पहले अविभाजित पंजाब की पाँच नदियों की संयुक्त धारा को क्या कहते हैं?",
+      "options": [
+        "सोअन",
+        "पंजकोरा",
+        "पंजनद",
+        "कुर्रम"
+      ],
+      "explanation": "पाँचों नदियाँ अलग-अलग स्थानों पर एक-दूसरे से मिलती हैं। सिंधु में मिलने से पहले इनकी संयुक्त धारा को पंजनद कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਸਿੰਧ ਵਿੱਚ ਮਿਲਣ ਤੋਂ ਪਹਿਲਾਂ ਅਣਵੰਡੇ ਪੰਜਾਬ ਦੇ ਪੰਜ ਦਰਿਆਵਾਂ ਦੀ ਸਾਂਝੀ ਧਾਰਾ ਨੂੰ ਕੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਸੋਆਂ",
+        "ਪੰਜਕੋਰਾ",
+        "ਪੰਜਨਦ",
+        "ਕੁਰਮ"
+      ],
+      "explanation": "ਪੰਜੇ ਦਰਿਆ ਵੱਖ-ਵੱਖ ਥਾਵਾਂ ਉੱਤੇ ਆਪਸ ਵਿੱਚ ਮਿਲਦੇ ਹਨ। ਸਿੰਧ ਵਿੱਚ ਮਿਲਣ ਤੋਂ ਪਹਿਲਾਂ ਇਨ੍ਹਾਂ ਦੀ ਸਾਂਝੀ ਧਾਰਾ ਨੂੰ ਪੰਜਨਦ ਕਹਿੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 41,
+    "ql": 1,
+    "difficulty": "Hard",
+    "key": "river-order",
+    "sources": [
+      "river"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In the Punjab plains, which river lies between the Chenab and the Beas when moving from west to east?",
+      "options": [
+        "Jhelum",
+        "Sutlej",
+        "Indus",
+        "Ravi"
+      ],
+      "explanation": "The traditional five run in this order from west to east across the plains — Jhelum, Chenab, Ravi, Beas and Sutlej."
+    },
+    "hi": {
+      "stem": "पंजाब के मैदान में पश्चिम से पूर्व की ओर जाने पर चिनाब और ब्यास के बीच कौन-सी नदी पड़ती है?",
+      "options": [
+        "झेलम",
+        "सतलुज",
+        "सिंधु",
+        "रावी"
+      ],
+      "explanation": "पश्चिम से पूर्व की ओर पाँच नदियों का क्रम है झेलम, चिनाब, रावी, ब्यास और सतलुज। इसलिए चिनाब और ब्यास के बीच रावी है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਪੱਛਮ ਤੋਂ ਪੂਰਬ ਵੱਲ ਜਾਂਦਿਆਂ ਚਨਾਬ ਤੇ ਬਿਆਸ ਵਿਚਕਾਰ ਕਿਹੜਾ ਦਰਿਆ ਪੈਂਦਾ ਹੈ?",
+      "options": [
+        "ਜਿਹਲਮ",
+        "ਸਤਲੁਜ",
+        "ਸਿੰਧ",
+        "ਰਾਵੀ"
+      ],
+      "explanation": "ਪੱਛਮ ਤੋਂ ਪੂਰਬ ਵੱਲ ਕ੍ਰਮ ਹੈ ਜਿਹਲਮ, ਚਨਾਬ, ਰਾਵੀ, ਬਿਆਸ ਤੇ ਸਤਲੁਜ। ਇਸ ਲਈ ਚਨਾਬ ਤੇ ਬਿਆਸ ਵਿਚਕਾਰ ਰਾਵੀ ਪੈਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 42,
+    "ql": 1,
+    "difficulty": "Easy",
+    "key": "sapta",
+    "sources": [
+      "river"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In the Vedic expression ‘Sapta Sindhu’, how many rivers does ‘Sapta’ denote?",
+      "options": [
+        "Seven",
+        "Six",
+        "Five",
+        "Nine"
+      ],
+      "explanation": "Sapta means seven. The Vedic regional name has a different numerical meaning from Punjab, which refers to five rivers."
+    },
+    "hi": {
+      "stem": "वैदिक नाम ‘सप्त सिंधु’ में ‘सप्त’ कितनी नदियों का संकेत देता है?",
+      "options": [
+        "सात",
+        "छह",
+        "पाँच",
+        "नौ"
+      ],
+      "explanation": "‘सप्त’ का अर्थ सात है। ‘सप्त सिंधु’ सात नदियों के क्षेत्र का नाम था, जबकि पंजाब नाम पाँच नदियों की ओर संकेत करता है।"
+    },
+    "pa": {
+      "stem": "ਵੈਦਿਕ ਨਾਂ ‘ਸਪਤ ਸਿੰਧੂ’ ਵਿੱਚ ‘ਸਪਤ’ ਤੋਂ ਭਾਵ ਕਿੰਨੇ ਦਰਿਆ ਹਨ?",
+      "options": [
+        "ਸੱਤ",
+        "ਛੇ",
+        "ਪੰਜ",
+        "ਨੌਂ"
+      ],
+      "explanation": "‘ਸਪਤ’ ਦਾ ਅਰਥ ਸੱਤ ਹੈ। ‘ਸਪਤ ਸਿੰਧੂ’ ਸੱਤ ਦਰਿਆਵਾਂ ਵਾਲੇ ਇਲਾਕੇ ਦਾ ਨਾਂ ਸੀ, ਜਦਕਿ ਪੰਜਾਬ ਨਾਂ ਪੰਜ ਦਰਿਆਵਾਂ ਤੋਂ ਪਿਆ।"
+    }
+  },
+  {
+    "id": 76,
+    "ql": 1,
+    "difficulty": "Hard",
+    "key": "akbari",
+    "sources": [
+      "etym"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which two Mughal provinces did Abu’l Fazl associate with Punjab in the Ain-i-Akbari?",
+      "options": [
+        "Multan and Kabul",
+        "Lahore and Multan",
+        "Delhi and Ajmer",
+        "Lahore and Delhi"
+      ],
+      "explanation": "In the Ain-i-Akbari, Abu’l Fazl describes Punjab in terms of the two provinces of Lahore and Multan."
+    },
+    "hi": {
+      "stem": "अबुल फ़ज़ल ने आइन-ए-अकबरी में किन दो सूबों को पंजाब के अंतर्गत बताया है?",
+      "options": [
+        "मुल्तान और काबुल",
+        "लाहौर और मुल्तान",
+        "दिल्ली और अजमेर",
+        "लाहौर और दिल्ली"
+      ],
+      "explanation": "आइन-ए-अकबरी में अबुल फ़ज़ल ने पंजाब के क्षेत्र का वर्णन लाहौर और मुल्तान, इन दो सूबों के रूप में किया है।"
+    },
+    "pa": {
+      "stem": "ਅਬੁਲ ਫ਼ਜ਼ਲ ਨੇ ਆਇਨ-ਏ-ਅਕਬਰੀ ਵਿੱਚ ਕਿਹੜੇ ਦੋ ਸੂਬਿਆਂ ਨੂੰ ਪੰਜਾਬ ਦਾ ਹਿੱਸਾ ਦੱਸਿਆ ਹੈ?",
+      "options": [
+        "ਮੁਲਤਾਨ ਤੇ ਕਾਬੁਲ",
+        "ਲਾਹੌਰ ਤੇ ਮੁਲਤਾਨ",
+        "ਦਿੱਲੀ ਤੇ ਅਜਮੇਰ",
+        "ਲਾਹੌਰ ਤੇ ਦਿੱਲੀ"
+      ],
+      "explanation": "ਆਇਨ-ਏ-ਅਕਬਰੀ ਵਿੱਚ ਅਬੁਲ ਫ਼ਜ਼ਲ ਨੇ ਪੰਜਾਬ ਦੇ ਇਲਾਕੇ ਦਾ ਵੇਰਵਾ ਲਾਹੌਰ ਤੇ ਮੁਲਤਾਨ ਦੇ ਦੋ ਸੂਬਿਆਂ ਵਜੋਂ ਦਿੱਤਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 77,
+    "ql": 1,
+    "difficulty": "Medium",
+    "key": "traveller",
+    "sources": [
+      "etym"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which fourteenth-century traveller used the term Punjab in his account of the region?",
+      "options": [
+        "Ibn Battuta",
+        "François Bernier",
+        "Niccolò Manucci",
+        "Al-Biruni"
+      ],
+      "explanation": "Ibn Battuta visited the region in the fourteenth century. His travel account records the name Punjab well before the Mughal period."
+    },
+    "hi": {
+      "stem": "चौदहवीं सदी के किस यात्री ने अपने यात्रा-वृत्तांत में पंजाब नाम का उल्लेख किया है?",
+      "options": [
+        "इब्न बतूता",
+        "फ़्रांस्वा बर्नियर",
+        "निकोलाओ मनूची",
+        "अल-बिरूनी"
+      ],
+      "explanation": "इब्न बतूता ने चौदहवीं सदी में इस क्षेत्र की यात्रा की थी। उसके यात्रा-वृत्तांत में मुग़ल काल से पहले ही पंजाब नाम का उल्लेख मिलता है।"
+    },
+    "pa": {
+      "stem": "ਚੌਦ੍ਹਵੀਂ ਸਦੀ ਦੇ ਕਿਹੜੇ ਯਾਤਰੀ ਨੇ ਆਪਣੇ ਸਫ਼ਰਨਾਮੇ ਵਿੱਚ ਪੰਜਾਬ ਨਾਂ ਦਾ ਜ਼ਿਕਰ ਕੀਤਾ ਹੈ?",
+      "options": [
+        "ਇਬਨ ਬਤੂਤਾ",
+        "ਫ਼ਰਾਂਸਵਾ ਬਰਨੀਅਰ",
+        "ਨਿਕੋਲਾਓ ਮਨੂਚੀ",
+        "ਅਲ-ਬਿਰੂਨੀ"
+      ],
+      "explanation": "ਇਬਨ ਬਤੂਤਾ ਚੌਦ੍ਹਵੀਂ ਸਦੀ ਵਿੱਚ ਇਸ ਇਲਾਕੇ ਵਿੱਚ ਆਇਆ ਸੀ। ਉਸ ਦੇ ਸਫ਼ਰਨਾਮੇ ਵਿੱਚ ਮੁਗ਼ਲ ਰਾਜ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਪੰਜਾਬ ਨਾਂ ਦਾ ਜ਼ਿਕਰ ਮਿਲਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 78,
+    "ql": 1,
+    "difficulty": "Hard",
+    "key": "epic",
+    "sources": [
+      "etym"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which Sanskrit epic is the Punjab region referred to as Pancha-nada?",
+      "options": [
+        "Ramayana",
+        "Kumarasambhava",
+        "Mahabharata",
+        "Raghuvamsha"
+      ],
+      "explanation": "Pancha-nada in the Mahabharata refers to the country of five rivers. The name Punjab expresses the same idea in Persian."
+    },
+    "hi": {
+      "stem": "किस संस्कृत महाकाव्य में पंजाब क्षेत्र का उल्लेख पंचनद के रूप में मिलता है?",
+      "options": [
+        "रामायण",
+        "कुमारसंभव",
+        "महाभारत",
+        "रघुवंश"
+      ],
+      "explanation": "महाभारत में पंचनद का अर्थ पाँच नदियों वाला प्रदेश है। फ़ारसी में पंजाब नाम का भी यही भाव है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸੰਸਕ੍ਰਿਤ ਮਹਾਂਕਾਵਿ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਇਲਾਕੇ ਦਾ ਜ਼ਿਕਰ ਪੰਚਨਦ ਵਜੋਂ ਮਿਲਦਾ ਹੈ?",
+      "options": [
+        "ਰਾਮਾਇਣ",
+        "ਕੁਮਾਰਸੰਭਵ",
+        "ਮਹਾਂਭਾਰਤ",
+        "ਰਘੂਵੰਸ਼"
+      ],
+      "explanation": "ਮਹਾਂਭਾਰਤ ਵਿੱਚ ਪੰਚਨਦ ਤੋਂ ਭਾਵ ਪੰਜ ਦਰਿਆਵਾਂ ਵਾਲਾ ਇਲਾਕਾ ਹੈ। ਫ਼ਾਰਸੀ ਵਿੱਚ ਪੰਜਾਬ ਨਾਂ ਦਾ ਵੀ ਇਹੀ ਭਾਵ ਹੈ।"
+    }
+  },
+  {
+    "id": 104,
+    "ql": 2,
+    "difficulty": "Medium",
+    "key": "profile-4",
+    "sources": [
+      "pr"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Approximately what percentage of India’s geographical area lies in Punjab?",
+      "options": [
+        "3.0%",
+        "1.5%",
+        "0.5%",
+        "2.5%"
+      ],
+      "explanation": "Punjab covers 50,362 km². Dividing by India’s area of about 3,287,000 km² and multiplying by 100 gives 1.53%, or about 1.5%."
+    },
+    "hi": {
+      "stem": "भारत के कुल क्षेत्रफल का लगभग कितना भाग पंजाब में है?",
+      "options": [
+        "3.0%",
+        "1.5%",
+        "0.5%",
+        "2.5%"
+      ],
+      "explanation": "पंजाब का क्षेत्रफल 50,362 वर्ग किमी और भारत का लगभग 32,87,000 वर्ग किमी है। इसलिए पंजाब का हिस्सा (50,362 ÷ 32,87,000) × 100 ≈ 1.53% है।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਦੇ ਕੁੱਲ ਰਕਬੇ ਦਾ ਲਗਭਗ ਕਿੰਨਾ ਪ੍ਰਤੀਸ਼ਤ ਹਿੱਸਾ ਪੰਜਾਬ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "3.0%",
+        "1.5%",
+        "0.5%",
+        "2.5%"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦਾ ਰਕਬਾ 50,362 ਵਰਗ ਕਿਲੋਮੀਟਰ ਤੇ ਭਾਰਤ ਦਾ ਲਗਭਗ 32,87,000 ਵਰਗ ਕਿਲੋਮੀਟਰ ਹੈ। ਇਸ ਲਈ ਪੰਜਾਬ ਦਾ ਹਿੱਸਾ (50,362 ÷ 32,87,000) × 100 ≈ 1.53% ਬਣਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 107,
+    "ql": 2,
+    "difficulty": "Easy",
+    "key": "profile-7",
+    "sources": [
+      "pr"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What is the geographical area of Punjab?",
+      "options": [
+        "44,212 sq km",
+        "60,362 sq km",
+        "55,673 sq km",
+        "50,362 sq km"
+      ],
+      "explanation": "The Indian state of Punjab covers 50,362 km², about 1.53% of India’s geographical area."
+    },
+    "hi": {
+      "stem": "पंजाब का भौगोलिक क्षेत्रफल कितना है?",
+      "options": [
+        "44,212 वर्ग किमी",
+        "60,362 वर्ग किमी",
+        "55,673 वर्ग किमी",
+        "50,362 वर्ग किमी"
+      ],
+      "explanation": "भारतीय पंजाब का कुल क्षेत्रफल 50,362 वर्ग किलोमीटर है। यह भारत के कुल क्षेत्रफल का लगभग 1.53% है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਭੂਗੋਲਿਕ ਖੇਤਰਫਲ ਕਿੰਨਾ ਹੈ?",
+      "options": [
+        "44,212 ਵਰਗ ਕਿਲੋਮੀਟਰ",
+        "60,362 ਵਰਗ ਕਿਲੋਮੀਟਰ",
+        "55,673 ਵਰਗ ਕਿਲੋਮੀਟਰ",
+        "50,362 ਵਰਗ ਕਿਲੋਮੀਟਰ"
+      ],
+      "explanation": "ਭਾਰਤੀ ਪੰਜਾਬ ਦਾ ਕੁੱਲ ਰਕਬਾ 50,362 ਵਰਗ ਕਿਲੋਮੀਟਰ ਹੈ। ਇਹ ਭਾਰਤ ਦੇ ਕੁੱਲ ਰਕਬੇ ਦਾ ਲਗਭਗ 1.53% ਹੈ।"
+    }
+  },
+  {
+    "id": 108,
+    "ql": 2,
+    "difficulty": "Easy",
+    "key": "profile-8",
+    "sources": [
+      "pr"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which country shares an international border with the Indian state of Punjab?",
+      "options": [
+        "Pakistan",
+        "Bangladesh",
+        "Bhutan",
+        "Nepal"
+      ],
+      "explanation": "Punjab shares its western border with Pakistan. The border runs from the Pathankot area to Fazilka."
+    },
+    "hi": {
+      "stem": "भारतीय राज्य पंजाब की अंतरराष्ट्रीय सीमा किस देश से लगती है?",
+      "options": [
+        "पाकिस्तान",
+        "बांग्लादेश",
+        "भूटान",
+        "नेपाल"
+      ],
+      "explanation": "पंजाब की पश्चिमी सीमा पाकिस्तान से लगती है। यह पठानकोट से फ़ाज़िल्का तक फैली है।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤੀ ਪੰਜਾਬ ਦੀ ਕੌਮਾਂਤਰੀ ਸਰਹੱਦ ਕਿਹੜੇ ਦੇਸ਼ ਨਾਲ ਲੱਗਦੀ ਹੈ?",
+      "options": [
+        "ਪਾਕਿਸਤਾਨ",
+        "ਬੰਗਲਾਦੇਸ਼",
+        "ਭੂਟਾਨ",
+        "ਨੇਪਾਲ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੀ ਪੱਛਮੀ ਸਰਹੱਦ ਪਾਕਿਸਤਾਨ ਨਾਲ ਲੱਗਦੀ ਹੈ। ਇਹ ਪਠਾਨਕੋਟ ਤੋਂ ਫ਼ਾਜ਼ਿਲਕਾ ਤੱਕ ਫੈਲੀ ਹੋਈ ਹੈ।"
+    }
+  },
+  {
+    "id": 109,
+    "ql": 2,
+    "difficulty": "Medium",
+    "key": "profile-9",
+    "sources": [
+      "pr"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which territories border Punjab to the north and north-east, respectively?",
+      "options": [
+        "Rajasthan, Jammu and Kashmir",
+        "Haryana, Rajasthan",
+        "Jammu and Kashmir, Himachal Pradesh",
+        "Himachal Pradesh, Pakistan"
+      ],
+      "explanation": "Jammu and Kashmir lies to the north of Punjab, while Himachal Pradesh lies to its northeast."
+    },
+    "hi": {
+      "stem": "पंजाब के उत्तर और उत्तर-पूर्व में क्रमशः कौन-से क्षेत्र हैं?",
+      "options": [
+        "उत्तर — राजस्थान; उत्तर-पूर्व — जम्मू और कश्मीर",
+        "उत्तर — हरियाणा; उत्तर-पूर्व — राजस्थान",
+        "उत्तर — जम्मू और कश्मीर; उत्तर-पूर्व — हिमाचल प्रदेश",
+        "उत्तर — हिमाचल प्रदेश; उत्तर-पूर्व — पाकिस्तान"
+      ],
+      "explanation": "पंजाब के उत्तर में जम्मू और कश्मीर तथा उत्तर-पूर्व में हिमाचल प्रदेश स्थित है। दोनों दिशाओं का यह मिलान सही है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਉੱਤਰ ਅਤੇ ਉੱਤਰ-ਪੂਰਬ ਵੱਲ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਖੇਤਰ ਪੈਂਦੇ ਹਨ?",
+      "options": [
+        "ਉੱਤਰ — ਰਾਜਸਥਾਨ; ਉੱਤਰ-ਪੂਰਬ — ਜੰਮੂ ਅਤੇ ਕਸ਼ਮੀਰ",
+        "ਉੱਤਰ — ਹਰਿਆਣਾ; ਉੱਤਰ-ਪੂਰਬ — ਰਾਜਸਥਾਨ",
+        "ਉੱਤਰ — ਜੰਮੂ ਅਤੇ ਕਸ਼ਮੀਰ; ਉੱਤਰ-ਪੂਰਬ — ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+        "ਉੱਤਰ — ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼; ਉੱਤਰ-ਪੂਰਬ — ਪਾਕਿਸਤਾਨ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੇ ਉੱਤਰ ਵੱਲ ਜੰਮੂ ਅਤੇ ਕਸ਼ਮੀਰ ਹੈ ਅਤੇ ਉੱਤਰ-ਪੂਰਬ ਵੱਲ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਹੈ।"
+    }
+  },
+  {
+    "id": 110,
+    "ql": 2,
+    "difficulty": "Medium",
+    "key": "profile-10",
+    "sources": [
+      "pr"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which two states border Punjab along its southern side?",
+      "options": [
+        "Rajasthan and Gujarat",
+        "Haryana and Rajasthan",
+        "Himachal Pradesh and Rajasthan",
+        "Himachal Pradesh and Haryana"
+      ],
+      "explanation": "Rajasthan borders Punjab in the south-west and Haryana in the south and south-east."
+    },
+    "hi": {
+      "stem": "पंजाब की दक्षिणी सीमा किन दो राज्यों से लगती है?",
+      "options": [
+        "राजस्थान और गुजरात",
+        "हरियाणा और राजस्थान",
+        "हिमाचल प्रदेश और राजस्थान",
+        "हिमाचल प्रदेश और हरियाणा"
+      ],
+      "explanation": "पंजाब के दक्षिण-पश्चिम में राजस्थान और दक्षिण व दक्षिण-पूर्व में हरियाणा है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਦੱਖਣੀ ਸਰਹੱਦ ਕਿਹੜੇ ਦੋ ਰਾਜਾਂ ਨਾਲ ਲੱਗਦੀ ਹੈ?",
+      "options": [
+        "ਰਾਜਸਥਾਨ ਤੇ ਗੁਜਰਾਤ",
+        "ਹਰਿਆਣਾ ਤੇ ਰਾਜਸਥਾਨ",
+        "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਤੇ ਰਾਜਸਥਾਨ",
+        "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਤੇ ਹਰਿਆਣਾ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੇ ਦੱਖਣ-ਪੱਛਮ ਵੱਲ ਰਾਜਸਥਾਨ ਅਤੇ ਦੱਖਣ ਤੇ ਦੱਖਣ-ਪੂਰਬ ਵੱਲ ਹਰਿਆਣਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 111,
+    "ql": 2,
+    "difficulty": "Medium",
+    "key": "profile-11",
+    "sources": [
+      "co"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "According to Punjab’s RUSA state plan, what is the state’s approximate latitudinal extent?",
+      "options": [
+        "24°00′N and 27°00′N",
+        "33°55′N and 36°50′N",
+        "20°30′N and 23°32′N",
+        "29°30′N and 32°32′N"
+      ],
+      "explanation": "Punjab extends roughly from 29°30′N to 32°32′N latitude."
+    },
+    "hi": {
+      "stem": "पंजाब की रूसा (RUSA) राज्य योजना के अनुसार राज्य का अनुमानित अक्षांशीय विस्तार कितना है?",
+      "options": [
+        "24°00′ उत्तर और 27°00′ उत्तर",
+        "33°55′ उत्तर और 36°50′ उत्तर",
+        "20°30′ उत्तर और 23°32′ उत्तर",
+        "29°30′ उत्तर और 32°32′ उत्तर"
+      ],
+      "explanation": "पंजाब का अक्षांशीय विस्तार लगभग 29°30′ उत्तर से 32°32′ उत्तर तक है। यह राज्य की उत्तर-दक्षिण स्थिति बताता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਰੂਸਾ (RUSA) ਯੋਜਨਾ ਅਨੁਸਾਰ ਸੂਬਾ ਲਗਭਗ ਕਿਹੜੇ ਦੋ ਉੱਤਰੀ ਵਿਥਕਾਰਾਂ ਵਿਚਕਾਰ ਪੈਂਦਾ ਹੈ?",
+      "options": [
+        "24°00′ ਉੱਤਰ ਅਤੇ 27°00′ ਉੱਤਰ",
+        "33°55′ ਉੱਤਰ ਅਤੇ 36°50′ ਉੱਤਰ",
+        "20°30′ ਉੱਤਰ ਅਤੇ 23°32′ ਉੱਤਰ",
+        "29°30′ ਉੱਤਰ ਅਤੇ 32°32′ ਉੱਤਰ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦਾ ਵਿਸਤਾਰ ਦੱਖਣ ਤੋਂ ਉੱਤਰ ਵੱਲ ਲਗਭਗ 29°30′ ਉੱਤਰੀ ਵਿਥਕਾਰ ਤੋਂ 32°32′ ਉੱਤਰੀ ਵਿਥਕਾਰ ਤੱਕ ਹੈ।"
+    }
+  },
+  {
+    "id": 112,
+    "ql": 2,
+    "difficulty": "Medium",
+    "key": "profile-12",
+    "sources": [
+      "co"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which longitude range is given for Punjab in its RUSA state plan?",
+      "options": [
+        "73°55′E and 76°50′E",
+        "77°55′E and 80°50′E",
+        "82°00′E and 85°00′E",
+        "68°00′E and 71°00′E"
+      ],
+      "explanation": "Punjab extends roughly from 73°55′E to 76°50′E longitude."
+    },
+    "hi": {
+      "stem": "पंजाब की रूसा (RUSA) राज्य योजना में राज्य का देशांतरीय विस्तार कितना दिया गया है?",
+      "options": [
+        "73°55′ पूर्व और 76°50′ पूर्व",
+        "77°55′ पूर्व और 80°50′ पूर्व",
+        "82°00′ पूर्व और 85°00′ पूर्व",
+        "68°00′ पूर्व और 71°00′ पूर्व"
+      ],
+      "explanation": "पंजाब का देशांतरीय विस्तार लगभग 73°55′ पूर्व से 76°50′ पूर्व तक है। यह राज्य की पूर्व-पश्चिम स्थिति बताता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਰੂਸਾ (RUSA) ਯੋਜਨਾ ਅਨੁਸਾਰ ਸੂਬਾ ਲਗਭਗ ਕਿਹੜੇ ਦੋ ਪੂਰਬੀ ਲੰਬਕਾਰਾਂ ਵਿਚਕਾਰ ਪੈਂਦਾ ਹੈ?",
+      "options": [
+        "73°55′ ਪੂਰਬ ਅਤੇ 76°50′ ਪੂਰਬ",
+        "77°55′ ਪੂਰਬ ਅਤੇ 80°50′ ਪੂਰਬ",
+        "82°00′ ਪੂਰਬ ਅਤੇ 85°00′ ਪੂਰਬ",
+        "68°00′ ਪੂਰਬ ਅਤੇ 71°00′ ਪੂਰਬ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦਾ ਵਿਸਤਾਰ ਪੱਛਮ ਤੋਂ ਪੂਰਬ ਵੱਲ ਲਗਭਗ 73°55′ ਪੂਰਬੀ ਲੰਬਕਾਰ ਤੋਂ 76°50′ ਪੂਰਬੀ ਲੰਬਕਾਰ ਤੱਕ ਹੈ।"
+    }
+  },
+  {
+    "id": 118,
+    "ql": 2,
+    "difficulty": "Medium",
+    "key": "profile-18",
+    "sources": [
+      "p2"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "How long is the international border between the Indian state of Punjab and Pakistan?",
+      "options": [
+        "653 km",
+        "453 km",
+        "553 km",
+        "353 km"
+      ],
+      "explanation": "Punjab accounts for 553 km of the India–Pakistan border. This is the entire Punjab stretch, including riverine sections."
+    },
+    "hi": {
+      "stem": "भारतीय पंजाब और पाकिस्तान के बीच अंतरराष्ट्रीय सीमा की लंबाई कितनी है?",
+      "options": [
+        "653 किमी",
+        "453 किमी",
+        "553 किमी",
+        "353 किमी"
+      ],
+      "explanation": "भारत-पाकिस्तान सीमा का 553 किमी लंबा हिस्सा पंजाब में है। इसमें नदियों से होकर गुजरने वाली सीमा भी शामिल है।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤੀ ਪੰਜਾਬ ਅਤੇ ਪਾਕਿਸਤਾਨ ਵਿਚਕਾਰ ਕੌਮਾਂਤਰੀ ਸਰਹੱਦ ਦੀ ਲੰਬਾਈ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "653 ਕਿਲੋਮੀਟਰ",
+        "453 ਕਿਲੋਮੀਟਰ",
+        "553 ਕਿਲੋਮੀਟਰ",
+        "353 ਕਿਲੋਮੀਟਰ"
+      ],
+      "explanation": "ਭਾਰਤ ਤੇ ਪਾਕਿਸਤਾਨ ਵਿਚਕਾਰ ਸਰਹੱਦ ਦਾ 553 ਕਿਲੋਮੀਟਰ ਲੰਮਾ ਹਿੱਸਾ ਪੰਜਾਬ ਨਾਲ ਲੱਗਦਾ ਹੈ। ਇਸ ਵਿੱਚ ਦਰਿਆਵਾਂ ਵਾਲਾ ਹਿੱਸਾ ਵੀ ਸ਼ਾਮਲ ਹੈ।"
+    }
+  },
+  {
+    "id": 122,
+    "ql": 2,
+    "difficulty": "Medium",
+    "key": "profile-22",
+    "sources": [
+      "p2"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In 2022, how many districts of Punjab shared a border with Pakistan?",
+      "options": [
+        "10",
+        "6",
+        "8",
+        "4"
+      ],
+      "explanation": "They are Pathankot, Gurdaspur, Amritsar, Tarn Taran, Ferozepur and Fazilka."
+    },
+    "hi": {
+      "stem": "2022 में पंजाब के कितने ज़िलों की सीमा पाकिस्तान से लगती थी?",
+      "options": [
+        "10",
+        "6",
+        "8",
+        "4"
+      ],
+      "explanation": "ये हैं पठानकोट, गुरदासपुर, अमृतसर, तरनतारन, फिरोजपुर और फाजिल्का।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿੰਨੇ ਜ਼ਿਲ੍ਹਿਆਂ ਦੀ ਹੱਦ ਪਾਕਿਸਤਾਨ ਨਾਲ ਲੱਗਦੀ ਸੀ?",
+      "options": [
+        "10",
+        "6",
+        "8",
+        "4"
+      ],
+      "explanation": "ਇਹ ਹਨ ਪਠਾਨਕੋਟ, ਗੁਰਦਾਸਪੁਰ, ਅੰਮ੍ਰਿਤਸਰ, ਤਰਨ ਤਾਰਨ, ਫ਼ਿਰੋਜ਼ਪੁਰ ਅਤੇ ਫ਼ਾਜ਼ਿਲਕਾ।"
+    }
+  },
+  {
+    "id": 133,
+    "ql": 2,
+    "difficulty": "Easy",
+    "key": "profile-33",
+    "sources": [
+      "dist",
+      "pr"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which state shares Punjab’s south-western boundary?",
+      "options": [
+        "Uttarakhand",
+        "Haryana",
+        "Himachal Pradesh",
+        "Rajasthan"
+      ],
+      "explanation": "Punjab meets Rajasthan in the south-west, along districts such as Fazilka and Sri Muktsar Sahib."
+    },
+    "hi": {
+      "stem": "पंजाब की दक्षिण-पश्चिमी सीमा किस राज्य से लगती है?",
+      "options": [
+        "उत्तराखंड",
+        "हरियाणा",
+        "हिमाचल प्रदेश",
+        "राजस्थान"
+      ],
+      "explanation": "पंजाब के दक्षिण-पश्चिम में फ़ाज़िल्का और श्री मुक्तसर साहिब जैसे ज़िलों की सीमा राजस्थान से लगती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਦੱਖਣ-ਪੱਛਮੀ ਹੱਦ ਕਿਹੜੇ ਰਾਜ ਨਾਲ ਲੱਗਦੀ ਹੈ?",
+      "options": [
+        "ਉੱਤਰਾਖੰਡ",
+        "ਹਰਿਆਣਾ",
+        "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+        "ਰਾਜਸਥਾਨ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੇ ਦੱਖਣ-ਪੱਛਮ ਵੱਲ ਫ਼ਾਜ਼ਿਲਕਾ ਤੇ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਵਰਗੇ ਜ਼ਿਲ੍ਹਿਆਂ ਦੀ ਹੱਦ ਰਾਜਸਥਾਨ ਨਾਲ ਲੱਗਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 135,
+    "ql": 2,
+    "difficulty": "Easy",
+    "key": "profile-35",
+    "sources": [
+      "pr"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which of the following states does NOT share a boundary with Punjab?",
+      "options": [
+        "Uttarakhand",
+        "Haryana",
+        "Rajasthan",
+        "Himachal Pradesh"
+      ],
+      "explanation": "Punjab's neighbours in India are Jammu and Kashmir, Himachal Pradesh, Haryana, Rajasthan and Chandigarh."
+    },
+    "hi": {
+      "stem": "इनमें से किस राज्य की सीमा पंजाब से नहीं लगती?",
+      "options": [
+        "उत्तराखंड",
+        "हरियाणा",
+        "राजस्थान",
+        "हिमाचल प्रदेश"
+      ],
+      "explanation": "भारत में पंजाब के पड़ोसी जम्मू-कश्मीर, हिमाचल प्रदेश, हरियाणा, राजस्थान और चंडीगढ़ हैं।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਰਾਜ ਦੀ ਹੱਦ ਪੰਜਾਬ ਨਾਲ ਨਹੀਂ ਲੱਗਦੀ?",
+      "options": [
+        "ਉੱਤਰਾਖੰਡ",
+        "ਹਰਿਆਣਾ",
+        "ਰਾਜਸਥਾਨ",
+        "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼"
+      ],
+      "explanation": "ਭਾਰਤ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਗੁਆਂਢੀ ਜੰਮੂ-ਕਸ਼ਮੀਰ, ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼, ਹਰਿਆਣਾ, ਰਾਜਸਥਾਨ ਅਤੇ ਚੰਡੀਗੜ੍ਹ ਹਨ।"
+    }
+  },
+  {
+    "id": 43,
+    "ql": 2,
+    "difficulty": "Medium",
+    "key": "union-neighbours",
+    "sources": [
+      "limits",
+      "tricity"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which two Union Territories shared land boundaries with Punjab in 2022?",
+      "options": [
+        "Delhi and Chandigarh",
+        "Delhi and Jammu and Kashmir",
+        "Chandigarh and Jammu and Kashmir",
+        "Chandigarh and Ladakh"
+      ],
+      "explanation": "Chandigarh borders Punjab near Mohali. Jammu and Kashmir borders Punjab near Pathankot."
+    },
+    "hi": {
+      "stem": "2022 में किन दो केंद्र शासित प्रदेशों की सीमाएँ पंजाब से लगती थीं?",
+      "options": [
+        "दिल्ली और चंडीगढ़",
+        "दिल्ली और जम्मू-कश्मीर",
+        "चंडीगढ़ और जम्मू-कश्मीर",
+        "चंडीगढ़ और लद्दाख"
+      ],
+      "explanation": "मोहाली की ओर पंजाब की सीमा चंडीगढ़ से और पठानकोट की ओर जम्मू-कश्मीर से लगती है।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਕਿਹੜੇ ਦੋ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਦੀ ਹੱਦ ਪੰਜਾਬ ਨਾਲ ਲੱਗਦੀ ਸੀ?",
+      "options": [
+        "ਦਿੱਲੀ ਤੇ ਚੰਡੀਗੜ੍ਹ",
+        "ਦਿੱਲੀ ਤੇ ਜੰਮੂ-ਕਸ਼ਮੀਰ",
+        "ਚੰਡੀਗੜ੍ਹ ਤੇ ਜੰਮੂ-ਕਸ਼ਮੀਰ",
+        "ਚੰਡੀਗੜ੍ਹ ਤੇ ਲੱਦਾਖ"
+      ],
+      "explanation": "ਮੁਹਾਲੀ ਵੱਲ ਪੰਜਾਬ ਦੀ ਹੱਦ ਚੰਡੀਗੜ੍ਹ ਨਾਲ ਤੇ ਪਠਾਨਕੋਟ ਵੱਲ ਜੰਮੂ-ਕਸ਼ਮੀਰ ਨਾਲ ਲੱਗਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 44,
+    "ql": 2,
+    "difficulty": "Medium",
+    "key": "junction",
+    "sources": [
+      "city"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Punjab city lies near the meeting point of Punjab, Himachal Pradesh and Jammu and Kashmir?",
+      "options": [
+        "Rupnagar",
+        "Pathankot",
+        "Batala",
+        "Hoshiarpur"
+      ],
+      "explanation": "Pathankot lies near the routes into both Jammu and the Kangra valley of Himachal Pradesh."
+    },
+    "hi": {
+      "stem": "पंजाब, हिमाचल प्रदेश और जम्मू-कश्मीर की सीमाओं के मिलन स्थल के पास पंजाब का कौन-सा शहर है?",
+      "options": [
+        "रूपनगर",
+        "पठानकोट",
+        "बटाला",
+        "होशियारपुर"
+      ],
+      "explanation": "पठानकोट से एक रास्ता जम्मू की ओर और दूसरा हिमाचल प्रदेश की कांगड़ा घाटी की ओर जाता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ, ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਤੇ ਜੰਮੂ-ਕਸ਼ਮੀਰ ਦੀਆਂ ਹੱਦਾਂ ਜਿੱਥੇ ਮਿਲਦੀਆਂ ਹਨ, ਉਸ ਦੇ ਨੇੜੇ ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਸ਼ਹਿਰ ਹੈ?",
+      "options": [
+        "ਰੂਪਨਗਰ",
+        "ਪਠਾਨਕੋਟ",
+        "ਬਟਾਲਾ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ"
+      ],
+      "explanation": "ਪਠਾਨਕੋਟ ਤੋਂ ਇੱਕ ਰਾਹ ਜੰਮੂ ਵੱਲ ਤੇ ਦੂਜਾ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਦੀ ਕਾਂਗੜਾ ਘਾਟੀ ਵੱਲ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 45,
+    "ql": 2,
+    "difficulty": "Hard",
+    "key": "desert-border",
+    "sources": [
+      "dist"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Punjab district borders both Pakistan and Rajasthan?",
+      "options": [
+        "Sri Muktsar Sahib",
+        "Tarn Taran",
+        "Ferozepur",
+        "Fazilka"
+      ],
+      "explanation": "Fazilka lies at Punjab’s south-western edge, with Pakistan to its west and Rajasthan to its south."
+    },
+    "hi": {
+      "stem": "पंजाब के किस ज़िले की सीमा पाकिस्तान और राजस्थान दोनों से लगती है?",
+      "options": [
+        "श्री मुक्तसर साहिब",
+        "तरनतारन",
+        "फ़िरोज़पुर",
+        "फ़ाज़िल्का"
+      ],
+      "explanation": "पंजाब के दक्षिण-पश्चिम में स्थित फ़ाज़िल्का के पश्चिम में पाकिस्तान और दक्षिण में राजस्थान है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੀ ਹੱਦ ਪਾਕਿਸਤਾਨ ਤੇ ਰਾਜਸਥਾਨ ਦੋਵਾਂ ਨਾਲ ਲੱਗਦੀ ਹੈ?",
+      "options": [
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+        "ਤਰਨ ਤਾਰਨ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਫ਼ਾਜ਼ਿਲਕਾ"
+      ],
+      "explanation": "ਫ਼ਾਜ਼ਿਲਕਾ ਪੰਜਾਬ ਦੇ ਦੱਖਣ-ਪੱਛਮੀ ਸਿਰੇ ਉੱਤੇ ਹੈ। ਇਸ ਦੇ ਪੱਛਮ ਵੱਲ ਪਾਕਿਸਤਾਨ ਤੇ ਦੱਖਣ ਵੱਲ ਰਾਜਸਥਾਨ ਹੈ।"
+    }
+  },
+  {
+    "id": 46,
+    "ql": 2,
+    "difficulty": "Medium",
+    "key": "inland",
+    "sources": [
+      "p2"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which of these Punjab districts has no international boundary?",
+      "options": [
+        "Kapurthala",
+        "Gurdaspur",
+        "Ferozepur",
+        "Tarn Taran"
+      ],
+      "explanation": "Gurdaspur, Tarn Taran and Ferozepur border Pakistan. Kapurthala lies inland."
+    },
+    "hi": {
+      "stem": "पंजाब के किस ज़िले की कोई अंतरराष्ट्रीय सीमा नहीं है?",
+      "options": [
+        "कपूरथला",
+        "गुरदासपुर",
+        "फ़िरोज़पुर",
+        "तरनतारन"
+      ],
+      "explanation": "गुरदासपुर, तरनतारन और फ़िरोज़पुर की सीमा पाकिस्तान से लगती है। कपूरथला की सीमा पाकिस्तान से नहीं लगती।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੀ ਹੱਦ ਕਿਸੇ ਹੋਰ ਦੇਸ਼ ਨਾਲ ਨਹੀਂ ਲੱਗਦੀ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਤਰਨ ਤਾਰਨ"
+      ],
+      "explanation": "ਗੁਰਦਾਸਪੁਰ, ਤਰਨ ਤਾਰਨ ਤੇ ਫ਼ਿਰੋਜ਼ਪੁਰ ਦੀ ਹੱਦ ਪਾਕਿਸਤਾਨ ਨਾਲ ਲੱਗਦੀ ਹੈ। ਕਪੂਰਥਲਾ ਦੀ ਹੱਦ ਪਾਕਿਸਤਾਨ ਨਾਲ ਨਹੀਂ ਲੱਗਦੀ।"
+    }
+  },
+  {
+    "id": 113,
+    "ql": 3,
+    "difficulty": "Easy",
+    "key": "profile-13",
+    "sources": [
+      "rg"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Into which three broad regions is Punjab traditionally divided?",
+      "options": [
+        "Majha, Malwa and Kandi",
+        "Malwa, Doaba and Puadh",
+        "Doaba, Kandi and Puadh",
+        "Majha, Doaba and Malwa"
+      ],
+      "explanation": "Punjab is traditionally divided into Majha, Doaba and Malwa."
+    },
+    "hi": {
+      "stem": "पंजाब को पारंपरिक रूप से किन तीन प्रमुख क्षेत्रों में बाँटा जाता है?",
+      "options": [
+        "माझा, मालवा और कंडी",
+        "मालवा, दोआबा और पुआध",
+        "दोआबा, कंडी और पुआध",
+        "माझा, दोआबा और मालवा"
+      ],
+      "explanation": "पंजाब को पारंपरिक रूप से माझा, दोआबा और मालवा में बाँटा जाता है। ये राज्य के प्रमुख भौगोलिक-सांस्कृतिक क्षेत्र हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਨੂੰ ਰਵਾਇਤੀ ਤੌਰ ਉੱਤੇ ਕਿਹੜੇ ਤਿੰਨ ਮੁੱਖ ਖੇਤਰਾਂ ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਮਾਝਾ, ਮਾਲਵਾ ਤੇ ਕੰਢੀ",
+        "ਮਾਲਵਾ, ਦੁਆਬਾ ਤੇ ਪੁਆਧ",
+        "ਦੁਆਬਾ, ਕੰਢੀ ਤੇ ਪੁਆਧ",
+        "ਮਾਝਾ, ਦੁਆਬਾ ਤੇ ਮਾਲਵਾ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਨੂੰ ਰਵਾਇਤੀ ਤੌਰ ਉੱਤੇ ਮਾਝਾ, ਦੁਆਬਾ ਅਤੇ ਮਾਲਵਾ ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ। ਇਹ ਰਾਜ ਦੇ ਮੁੱਖ ਭੂਗੋਲਿਕ-ਸੱਭਿਆਚਾਰਕ ਖੇਤਰ ਹਨ।"
+    }
+  },
+  {
+    "id": 114,
+    "ql": 3,
+    "difficulty": "Easy",
+    "key": "profile-14",
+    "sources": [
+      "lang"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which language is the official language of the Indian state of Punjab?",
+      "options": [
+        "Hindi",
+        "Punjabi",
+        "Urdu",
+        "Sanskrit"
+      ],
+      "explanation": "Punjabi is the official language of Punjab. For official purposes, it is written in Gurmukhi."
+    },
+    "hi": {
+      "stem": "पंजाब की राजभाषा कौन-सी है?",
+      "options": [
+        "हिंदी",
+        "पंजाबी",
+        "उर्दू",
+        "संस्कृत"
+      ],
+      "explanation": "पंजाब की राजभाषा पंजाबी है। सरकारी कामकाज में इसे गुरमुखी लिपि में लिखा जाता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਸਰਕਾਰੀ ਭਾਸ਼ਾ ਕਿਹੜੀ ਹੈ?",
+      "options": [
+        "ਹਿੰਦੀ",
+        "ਪੰਜਾਬੀ",
+        "ਉਰਦੂ",
+        "ਸੰਸਕ੍ਰਿਤ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੀ ਸਰਕਾਰੀ ਭਾਸ਼ਾ ਪੰਜਾਬੀ ਹੈ। ਸਰਕਾਰੀ ਕੰਮਕਾਜ ਲਈ ਪੰਜਾਬੀ ਗੁਰਮੁਖੀ ਲਿਪੀ ਵਿੱਚ ਲਿਖੀ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 115,
+    "ql": 3,
+    "difficulty": "Easy",
+    "key": "profile-15",
+    "sources": [
+      "lang"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which script does the Punjab Official Language Act prescribe for Punjabi?",
+      "options": [
+        "Roman",
+        "Devanagari",
+        "Gurmukhi",
+        "Perso-Arabic"
+      ],
+      "explanation": "The Act defines Punjabi for official purposes as Punjabi written in Gurmukhi."
+    },
+    "hi": {
+      "stem": "पंजाब राजभाषा अधिनियम के अनुसार पंजाबी के लिए कौन-सी लिपि निर्धारित है?",
+      "options": [
+        "रोमन",
+        "देवनागरी",
+        "गुरमुखी",
+        "फारसी-अरबी"
+      ],
+      "explanation": "इस अधिनियम में पंजाबी से आशय गुरमुखी लिपि में लिखी गई पंजाबी से है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ ਅਨੁਸਾਰ ਸਰਕਾਰੀ ਕੰਮਕਾਜ ਲਈ ਪੰਜਾਬੀ ਕਿਸ ਲਿਪੀ ਵਿੱਚ ਲਿਖੀ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਰੋਮਨ",
+        "ਦੇਵਨਾਗਰੀ",
+        "ਗੁਰਮੁਖੀ",
+        "ਫ਼ਾਰਸੀ-ਅਰਬੀ"
+      ],
+      "explanation": "ਐਕਟ ਵਿੱਚ ਪੰਜਾਬੀ ਤੋਂ ਭਾਵ ਗੁਰਮੁਖੀ ਲਿਪੀ ਵਿੱਚ ਲਿਖੀ ਪੰਜਾਬੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 116,
+    "ql": 3,
+    "difficulty": "Easy",
+    "key": "profile-16",
+    "sources": [
+      "sh"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What is the capital of Punjab?",
+      "options": [
+        "Chandigarh",
+        "Patiala",
+        "Ludhiana",
+        "Amritsar"
+      ],
+      "explanation": "Chandigarh is the capital of both Punjab and Haryana. The city itself is a Union Territory."
+    },
+    "hi": {
+      "stem": "पंजाब की राजधानी क्या है?",
+      "options": [
+        "चंडीगढ़",
+        "पटियाला",
+        "लुधियाना",
+        "अमृतसर"
+      ],
+      "explanation": "चंडीगढ़ पंजाब की राजधानी है। यह हरियाणा की भी राजधानी है और स्वयं एक केंद्र शासित प्रदेश है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਹੈ?",
+      "options": [
+        "ਚੰਡੀਗੜ੍ਹ",
+        "ਪਟਿਆਲਾ",
+        "ਲੁਧਿਆਣਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਚੰਡੀਗੜ੍ਹ ਪੰਜਾਬ ਦੀ ਰਾਜਧਾਨੀ ਹੈ। ਇਹ ਹਰਿਆਣਾ ਦੀ ਵੀ ਰਾਜਧਾਨੀ ਹੈ ਅਤੇ ਖ਼ੁਦ ਇੱਕ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਹੈ।"
+    }
+  },
+  {
+    "id": 123,
+    "ql": 3,
+    "difficulty": "Medium",
+    "key": "profile-23",
+    "sources": [
+      "capital"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which city served as the temporary capital of Indian Punjab immediately before the move to Chandigarh?",
+      "options": [
+        "Patiala",
+        "Jalandhar",
+        "Shimla",
+        "Ambala"
+      ],
+      "explanation": "After Partition, Jalandhar briefly served as the temporary capital. The capital moved to Shimla and then to Chandigarh."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ में राजधानी स्थानांतरित होने से ठीक पहले भारतीय पंजाब की अस्थायी राजधानी कौन-सी थी?",
+      "options": [
+        "पटियाला",
+        "जालंधर",
+        "शिमला",
+        "अंबाला"
+      ],
+      "explanation": "विभाजन के बाद कुछ समय के लिए जालंधर अस्थायी राजधानी रहा। इसके बाद राजधानी शिमला और फिर चंडीगढ़ बनी।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਤੋਂ ਠੀਕ ਪਹਿਲਾਂ ਕਿਹੜਾ ਸ਼ਹਿਰ ਭਾਰਤੀ ਪੰਜਾਬ ਦੀ ਆਰਜ਼ੀ ਰਾਜਧਾਨੀ ਸੀ?",
+      "options": [
+        "ਪਟਿਆਲਾ",
+        "ਜਲੰਧਰ",
+        "ਸ਼ਿਮਲਾ",
+        "ਅੰਬਾਲਾ"
+      ],
+      "explanation": "ਵੰਡ ਮਗਰੋਂ ਕੁਝ ਸਮੇਂ ਲਈ ਜਲੰਧਰ ਆਰਜ਼ੀ ਰਾਜਧਾਨੀ ਸੀ। ਇਸ ਤੋਂ ਬਾਅਦ ਸ਼ਿਮਲਾ ਤੇ ਫਿਰ ਚੰਡੀਗੜ੍ਹ ਰਾਜਧਾਨੀ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 134,
+    "ql": 3,
+    "difficulty": "Medium",
+    "key": "profile-34",
+    "sources": [
+      "cap",
+      "tricity"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What is the area of the Union Territory of Chandigarh?",
+      "options": [
+        "124 km²",
+        "114 km²",
+        "144 km²",
+        "104 km²"
+      ],
+      "explanation": "The Union Territory covers 114 km². Neighbouring Mohali and Panchkula are outside this area."
+    },
+    "hi": {
+      "stem": "केंद्र शासित प्रदेश चंडीगढ़ का क्षेत्रफल कितना है?",
+      "options": [
+        "124 वर्ग किमी",
+        "114 वर्ग किमी",
+        "144 वर्ग किमी",
+        "104 वर्ग किमी"
+      ],
+      "explanation": "चंडीगढ़ केंद्र शासित प्रदेश का क्षेत्रफल 114 वर्ग किमी है। इसमें मोहाली और पंचकूला शामिल नहीं हैं।"
+    },
+    "pa": {
+      "stem": "ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਚੰਡੀਗੜ੍ਹ ਦਾ ਰਕਬਾ ਕਿੰਨਾ ਹੈ?",
+      "options": [
+        "124 ਵਰਗ ਕਿਲੋਮੀਟਰ",
+        "114 ਵਰਗ ਕਿਲੋਮੀਟਰ",
+        "144 ਵਰਗ ਕਿਲੋਮੀਟਰ",
+        "104 ਵਰਗ ਕਿਲੋਮੀਟਰ"
+      ],
+      "explanation": "ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਚੰਡੀਗੜ੍ਹ ਦਾ ਰਕਬਾ 114 ਵਰਗ ਕਿਲੋਮੀਟਰ ਹੈ। ਇਸ ਵਿੱਚ ਮੁਹਾਲੀ ਤੇ ਪੰਚਕੂਲਾ ਸ਼ਾਮਲ ਨਹੀਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 47,
+    "ql": 3,
+    "difficulty": "Easy",
+    "key": "chandi",
+    "sources": [
+      "cap"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Chandigarh takes its name from which nearby shrine?",
+      "options": [
+        "Naina Devi Temple",
+        "Mansa Devi Temple",
+        "Jwalamukhi Temple",
+        "Chandi Mandir"
+      ],
+      "explanation": "The city was named after Chandi Mandir, a shrine dedicated to Goddess Chandi near the chosen site."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ का नाम पास के किस मंदिर से पड़ा?",
+      "options": [
+        "नैना देवी मंदिर",
+        "मनसा देवी मंदिर",
+        "ज्वालामुखी मंदिर",
+        "चंडी मंदिर"
+      ],
+      "explanation": "शहर के लिए चुने गए स्थान के पास देवी चंडी का मंदिर था। इसी से चंडीगढ़ नाम पड़ा।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਦਾ ਨਾਂ ਨੇੜੇ ਦੇ ਕਿਹੜੇ ਮੰਦਰ ਤੋਂ ਪਿਆ?",
+      "options": [
+        "ਨੈਣਾ ਦੇਵੀ ਮੰਦਰ",
+        "ਮਨਸਾ ਦੇਵੀ ਮੰਦਰ",
+        "ਜਵਾਲਾਮੁਖੀ ਮੰਦਰ",
+        "ਚੰਡੀ ਮੰਦਰ"
+      ],
+      "explanation": "ਸ਼ਹਿਰ ਵਸਾਉਣ ਲਈ ਚੁਣੀ ਥਾਂ ਨੇੜੇ ਦੇਵੀ ਚੰਡੀ ਦਾ ਮੰਦਰ ਸੀ। ਇਸੇ ਤੋਂ ਸ਼ਹਿਰ ਦਾ ਨਾਂ ਚੰਡੀਗੜ੍ਹ ਪਿਆ।"
+    }
+  },
+  {
+    "id": 48,
+    "ql": 3,
+    "difficulty": "Easy",
+    "key": "hills",
+    "sources": [
+      "ch"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Chandigarh lies at the foot of which hill range?",
+      "options": [
+        "Shivalik",
+        "Zanskar",
+        "Pir Panjal",
+        "Dhauladhar"
+      ],
+      "explanation": "The Shivaliks are the outermost Himalayan range. Chandigarh lies at their foothills."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ किस पर्वत श्रेणी की तलहटी में स्थित है?",
+      "options": [
+        "शिवालिक",
+        "ज़ांस्कर",
+        "पीर पंजाल",
+        "धौलाधार"
+      ],
+      "explanation": "शिवालिक हिमालय की सबसे बाहरी श्रेणी है। चंडीगढ़ इसी की तलहटी में बसा है।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਕਿਹੜੀਆਂ ਪਹਾੜੀਆਂ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਵਸਿਆ ਹੈ?",
+      "options": [
+        "ਸ਼ਿਵਾਲਿਕ",
+        "ਜ਼ਾਂਸਕਰ",
+        "ਪੀਰ ਪੰਜਾਲ",
+        "ਧੌਲਾਧਾਰ"
+      ],
+      "explanation": "ਸ਼ਿਵਾਲਿਕ ਹਿਮਾਲਿਆ ਦੀ ਸਭ ਤੋਂ ਬਾਹਰਲੀ ਪਹਾੜੀ ਲੜੀ ਹੈ। ਚੰਡੀਗੜ੍ਹ ਇਨ੍ਹਾਂ ਪਹਾੜੀਆਂ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਵਸਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 49,
+    "ql": 3,
+    "difficulty": "Medium",
+    "key": "hand",
+    "sources": [
+      "cap2"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which monument in the Capitol Complex is the official emblem of Chandigarh?",
+      "options": [
+        "Martyrs’ Memorial",
+        "Tower of Shadows",
+        "Geometric Hill",
+        "Open Hand"
+      ],
+      "explanation": "The Open Hand represents a willingness both to give and to receive."
+    },
+    "hi": {
+      "stem": "कैपिटल कॉम्प्लेक्स का कौन-सा स्मारक चंडीगढ़ का आधिकारिक प्रतीक है?",
+      "options": [
+        "शहीद स्मारक",
+        "टावर ऑफ़ शैडोज़",
+        "ज्यामितीय पहाड़ी",
+        "खुला हाथ"
+      ],
+      "explanation": "खुला हाथ देने और लेने, दोनों के लिए तैयार रहने का प्रतीक है।"
+    },
+    "pa": {
+      "stem": "ਕੈਪੀਟਲ ਕੰਪਲੈਕਸ ਦੀ ਕਿਹੜੀ ਯਾਦਗਾਰ ਚੰਡੀਗੜ੍ਹ ਦਾ ਸਰਕਾਰੀ ਚਿੰਨ੍ਹ ਹੈ?",
+      "options": [
+        "ਸ਼ਹੀਦੀ ਯਾਦਗਾਰ",
+        "ਟਾਵਰ ਆਫ਼ ਸ਼ੈਡੋਜ਼",
+        "ਜਿਓਮੈਟ੍ਰਿਕ ਹਿੱਲ",
+        "ਖੁੱਲ੍ਹਾ ਹੱਥ"
+      ],
+      "explanation": "ਖੁੱਲ੍ਹਾ ਹੱਥ ਦੇਣ ਤੇ ਲੈਣ ਦੋਵਾਂ ਲਈ ਤਿਆਰ ਰਹਿਣ ਦਾ ਪ੍ਰਤੀਕ ਹੈ।"
+    }
+  },
+  {
+    "id": 50,
+    "ql": 3,
+    "difficulty": "Medium",
+    "key": "foothill-regions",
+    "sources": [
+      "rg"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which pair of Punjab cities lies in Majha?",
+      "options": [
+        "Gurdaspur and Bathinda",
+        "Amritsar and Jalandhar",
+        "Amritsar and Gurdaspur",
+        "Patiala and Ludhiana"
+      ],
+      "explanation": "Amritsar and Gurdaspur are in Majha. Jalandhar is in Doaba, while Patiala, Ludhiana and Bathinda are in Malwa."
+    },
+    "hi": {
+      "stem": "पंजाब के किन दो शहरों का संबंध माझा क्षेत्र से है?",
+      "options": [
+        "गुरदासपुर और बठिंडा",
+        "अमृतसर और जालंधर",
+        "अमृतसर और गुरदासपुर",
+        "पटियाला और लुधियाना"
+      ],
+      "explanation": "अमृतसर और गुरदासपुर माझा में हैं। जालंधर दोआबा में है, जबकि पटियाला, लुधियाना और बठिंडा मालवा में हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਜੋੜੀ ਦੇ ਦੋਵੇਂ ਸ਼ਹਿਰ ਮਾਝੇ ਵਿੱਚ ਪੈਂਦੇ ਹਨ?",
+      "options": [
+        "ਗੁਰਦਾਸਪੁਰ ਤੇ ਬਠਿੰਡਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਜਲੰਧਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਗੁਰਦਾਸਪੁਰ",
+        "ਪਟਿਆਲਾ ਤੇ ਲੁਧਿਆਣਾ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਗੁਰਦਾਸਪੁਰ ਮਾਝੇ ਵਿੱਚ ਹਨ। ਜਲੰਧਰ ਦੁਆਬੇ ਵਿੱਚ ਹੈ, ਜਦਕਿ ਪਟਿਆਲਾ, ਲੁਧਿਆਣਾ ਤੇ ਬਠਿੰਡਾ ਮਾਲਵੇ ਵਿੱਚ ਹਨ।"
+    }
+  },
+  {
+    "id": 51,
+    "ql": 3,
+    "difficulty": "Medium",
+    "key": "region-south",
+    "sources": [
+      "rg"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Punjab region occupies the plains south of the Sutlej, including Patiala and Bathinda?",
+      "options": [
+        "Kandi",
+        "Malwa",
+        "Majha",
+        "Doaba"
+      ],
+      "explanation": "The Sutlej separates the Malwa plains to its south from Doaba to its north in central Punjab."
+    },
+    "hi": {
+      "stem": "सतलुज के दक्षिण में पटियाला और बठिंडा वाला मैदानी भाग पंजाब के किस क्षेत्र में आता है?",
+      "options": [
+        "कंडी",
+        "मालवा",
+        "माझा",
+        "दोआबा"
+      ],
+      "explanation": "मध्य पंजाब में सतलुज के दक्षिण में मालवा और उत्तर में दोआबा है। पटियाला और बठिंडा मालवा में हैं।"
+    },
+    "pa": {
+      "stem": "ਸਤਲੁਜ ਦੇ ਦੱਖਣ ਵੱਲ ਪਟਿਆਲੇ ਤੇ ਬਠਿੰਡੇ ਵਾਲਾ ਮੈਦਾਨੀ ਇਲਾਕਾ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਖੇਤਰ ਵਿੱਚ ਪੈਂਦਾ ਹੈ?",
+      "options": [
+        "ਕੰਢੀ",
+        "ਮਾਲਵਾ",
+        "ਮਾਝਾ",
+        "ਦੁਆਬਾ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੇ ਵਿਚਕਾਰਲੇ ਹਿੱਸੇ ਵਿੱਚ ਸਤਲੁਜ ਦੇ ਦੱਖਣ ਵੱਲ ਮਾਲਵਾ ਤੇ ਉੱਤਰ ਵੱਲ ਦੁਆਬਾ ਹੈ। ਪਟਿਆਲਾ ਤੇ ਬਠਿੰਡਾ ਮਾਲਵੇ ਵਿੱਚ ਹਨ।"
+    }
+  },
+  {
+    "id": 75,
+    "ql": 3,
+    "difficulty": "Medium",
+    "key": "architect",
+    "sources": [
+      "ch"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which architect led the team that drew up the final master plan for Chandigarh?",
+      "options": [
+        "Le Corbusier",
+        "Herbert Baker",
+        "Edwin Lutyens",
+        "Charles Correa"
+      ],
+      "explanation": "Le Corbusier led the planning team and designed the major buildings of the Capitol Complex."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ में लागू किए गए मास्टर प्लान को तैयार करने वाली टीम का नेतृत्व किस वास्तुकार ने किया?",
+      "options": [
+        "ले कोर्बुज़िए",
+        "हर्बर्ट बेकर",
+        "एडविन लुटियंस",
+        "चार्ल्स कोरिया"
+      ],
+      "explanation": "ले कोर्बुज़िए ने नगर नियोजन टीम का नेतृत्व किया और कैपिटल कॉम्प्लेक्स की प्रमुख इमारतों के डिज़ाइन बनाए।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਦਾ ਜਿਹੜਾ ਮਾਸਟਰ ਪਲਾਨ ਲਾਗੂ ਹੋਇਆ, ਉਹ ਤਿਆਰ ਕਰਨ ਵਾਲੀ ਟੀਮ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਲੈ ਕੋਰਬੂਜ਼ੀਏ",
+        "ਹਰਬਰਟ ਬੇਕਰ",
+        "ਐਡਵਿਨ ਲੁਟੀਅਨਜ਼",
+        "ਚਾਰਲਸ ਕੋਰੀਆ"
+      ],
+      "explanation": "ਲੈ ਕੋਰਬੂਜ਼ੀਏ ਨੇ ਸ਼ਹਿਰ ਦੀ ਯੋਜਨਾ ਬਣਾਉਣ ਵਾਲੀ ਟੀਮ ਦੀ ਅਗਵਾਈ ਕੀਤੀ। ਕੈਪੀਟਲ ਕੰਪਲੈਕਸ ਦੀਆਂ ਮੁੱਖ ਇਮਾਰਤਾਂ ਦੇ ਨਕਸ਼ੇ ਵੀ ਉਸ ਨੇ ਬਣਾਏ।"
+    }
+  },
+  {
+    "id": 80,
+    "ql": 3,
+    "difficulty": "Hard",
+    "key": "capital-site",
+    "sources": [
+      "cap"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "When did the Punjab government, in consultation with the Union government, approve the site for the new capital at Chandigarh?",
+      "options": [
+        "January 1950",
+        "August 1947",
+        "November 1956",
+        "March 1948"
+      ],
+      "explanation": "The site in the Shivalik foothills was approved in March 1948. This decision preceded the planning and construction of the city."
+    },
+    "hi": {
+      "stem": "पंजाब सरकार ने केंद्र सरकार से परामर्श के बाद नई राजधानी चंडीगढ़ के लिए स्थान को कब मंज़ूरी दी?",
+      "options": [
+        "जनवरी 1950",
+        "अगस्त 1947",
+        "नवंबर 1956",
+        "मार्च 1948"
+      ],
+      "explanation": "शिवालिक की तलहटी में चुने गए स्थान को मार्च 1948 में मंज़ूरी मिली। इसके बाद शहर की योजना और निर्माण का काम हुआ।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਸਰਕਾਰ ਨੇ ਕੇਂਦਰ ਸਰਕਾਰ ਨਾਲ ਸਲਾਹ ਕਰ ਕੇ ਨਵੀਂ ਰਾਜਧਾਨੀ ਚੰਡੀਗੜ੍ਹ ਲਈ ਚੁਣੀ ਥਾਂ ਨੂੰ ਕਦੋਂ ਮਨਜ਼ੂਰੀ ਦਿੱਤੀ?",
+      "options": [
+        "ਜਨਵਰੀ 1950",
+        "ਅਗਸਤ 1947",
+        "ਨਵੰਬਰ 1956",
+        "ਮਾਰਚ 1948"
+      ],
+      "explanation": "ਸ਼ਿਵਾਲਿਕ ਦੀਆਂ ਪਹਾੜੀਆਂ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਚੁਣੀ ਥਾਂ ਨੂੰ ਮਾਰਚ 1948 ਵਿੱਚ ਮਨਜ਼ੂਰੀ ਮਿਲੀ। ਇਸ ਮਗਰੋਂ ਸ਼ਹਿਰ ਦੀ ਯੋਜਨਾ ਤੇ ਉਸਾਰੀ ਦਾ ਕੰਮ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 121,
+    "ql": 4,
+    "difficulty": "Medium",
+    "key": "profile-21",
+    "sources": [
+      "year"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "How many districts did Punjab have in 2022?",
+      "options": [
+        "25",
+        "23",
+        "22",
+        "20"
+      ],
+      "explanation": "Malerkotla was carved out of Sangrur in 2021, bringing Punjab’s district count to 23 by 2022."
+    },
+    "hi": {
+      "stem": "वर्ष 2022 में पंजाब में कितने ज़िले थे?",
+      "options": [
+        "25",
+        "23",
+        "22",
+        "20"
+      ],
+      "explanation": "2021 में संगरूर से अलग करके मलेरकोटला ज़िला बनाया गया। इस तरह 2022 में पंजाब में 23 ज़िले थे।"
+    },
+    "pa": {
+      "stem": "ਸਾਲ 2022 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿੰਨੇ ਜ਼ਿਲ੍ਹੇ ਸਨ?",
+      "options": [
+        "25",
+        "23",
+        "22",
+        "20"
+      ],
+      "explanation": "2021 ਵਿੱਚ ਸੰਗਰੂਰ ਨਾਲੋਂ ਵੱਖ ਕਰ ਕੇ ਮਾਲੇਰਕੋਟਲਾ ਜ਼ਿਲ੍ਹਾ ਬਣਾਇਆ ਗਿਆ। ਇਸ ਤਰ੍ਹਾਂ 2022 ਵਿੱਚ ਪੰਜਾਬ ਦੇ 23 ਜ਼ਿਲ੍ਹੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 52,
+    "ql": 4,
+    "difficulty": "Medium",
+    "key": "administrator",
+    "sources": [
+      "sh"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who assumed the additional charge of Administrator of Chandigarh on 1 June 1984?",
+      "options": [
+        "Governor of Punjab",
+        "Chief Minister of Punjab",
+        "Chief Commissioner of Delhi",
+        "Governor of Haryana"
+      ],
+      "explanation": "The Chief Commissioner headed the administration until 31 May 1984. The Governor of Punjab took charge the next day."
+    },
+    "hi": {
+      "stem": "1 जून 1984 को चंडीगढ़ के प्रशासक का अतिरिक्त प्रभार किसने संभाला?",
+      "options": [
+        "पंजाब के राज्यपाल",
+        "पंजाब के मुख्यमंत्री",
+        "दिल्ली के मुख्य आयुक्त",
+        "हरियाणा के राज्यपाल"
+      ],
+      "explanation": "31 मई 1984 तक मुख्य आयुक्त प्रशासन का प्रमुख था। अगले दिन पंजाब के राज्यपाल ने यह ज़िम्मेदारी संभाली।"
+    },
+    "pa": {
+      "stem": "1 ਜੂਨ 1984 ਨੂੰ ਚੰਡੀਗੜ੍ਹ ਦੇ ਪ੍ਰਸ਼ਾਸਕ ਦੀ ਵਾਧੂ ਜ਼ਿੰਮੇਵਾਰੀ ਕਿਸ ਨੇ ਸੰਭਾਲੀ?",
+      "options": [
+        "ਪੰਜਾਬ ਦੇ ਰਾਜਪਾਲ ਨੇ",
+        "ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਨੇ",
+        "ਦਿੱਲੀ ਦੇ ਮੁੱਖ ਕਮਿਸ਼ਨਰ ਨੇ",
+        "ਹਰਿਆਣਾ ਦੇ ਰਾਜਪਾਲ ਨੇ"
+      ],
+      "explanation": "31 ਮਈ 1984 ਤੱਕ ਮੁੱਖ ਕਮਿਸ਼ਨਰ ਚੰਡੀਗੜ੍ਹ ਦਾ ਪ੍ਰਸ਼ਾਸਨ ਚਲਾਉਂਦਾ ਸੀ। ਅਗਲੇ ਦਿਨ ਪੰਜਾਬ ਦੇ ਰਾਜਪਾਲ ਨੇ ਇਹ ਜ਼ਿੰਮੇਵਾਰੀ ਸੰਭਾਲੀ।"
+    }
+  },
+  {
+    "id": 53,
+    "ql": 4,
+    "difficulty": "Hard",
+    "key": "kharar",
+    "sources": [
+      "act"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "The areas that formed Chandigarh under Section 4 of the Punjab Reorganisation Act, 1966 belonged to which tehsil?",
+      "options": [
+        "Dera Bassi",
+        "Rajpura",
+        "Kharar",
+        "Kalka"
+      ],
+      "explanation": "Section 4 specified parts of the Manimajra and Manauli circles of Kharar tehsil in the then Ambala district."
+    },
+    "hi": {
+      "stem": "पंजाब पुनर्गठन अधिनियम, 1966 की धारा 4 के तहत चंडीगढ़ बनाने के लिए किस तहसील के क्षेत्र लिए गए थे?",
+      "options": [
+        "डेरा बस्सी",
+        "राजपुरा",
+        "खरड़",
+        "कालका"
+      ],
+      "explanation": "तत्कालीन अंबाला ज़िले की खरड़ तहसील के मनीमाजरा और मनौली सर्कलों के कुछ क्षेत्रों से चंडीगढ़ बनाया गया।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966 ਦੀ ਧਾਰਾ 4 ਤਹਿਤ ਚੰਡੀਗੜ੍ਹ ਬਣਾਉਣ ਲਈ ਕਿਹੜੀ ਤਹਿਸੀਲ ਦੇ ਇਲਾਕੇ ਲਏ ਗਏ ਸਨ?",
+      "options": [
+        "ਡੇਰਾ ਬੱਸੀ",
+        "ਰਾਜਪੁਰਾ",
+        "ਖਰੜ",
+        "ਕਾਲਕਾ"
+      ],
+      "explanation": "ਉਸ ਵੇਲੇ ਅੰਬਾਲਾ ਜ਼ਿਲ੍ਹੇ ਦੀ ਖਰੜ ਤਹਿਸੀਲ ਦੇ ਮਨੀਮਾਜਰਾ ਤੇ ਮਨੌਲੀ ਸਰਕਲਾਂ ਦੇ ਕੁਝ ਇਲਾਕਿਆਂ ਨੂੰ ਮਿਲਾ ਕੇ ਚੰਡੀਗੜ੍ਹ ਬਣਾਇਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 54,
+    "ql": 4,
+    "difficulty": "Hard",
+    "key": "una",
+    "sources": [
+      "act"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In 1966, Una tehsil was part of which Punjab district before the transfer of territory to Himachal Pradesh?",
+      "options": [
+        "Ambala",
+        "Hoshiarpur",
+        "Kangra",
+        "Gurdaspur"
+      ],
+      "explanation": "Section 5 identifies Una as a tehsil of Hoshiarpur. The transferred areas of Una were included in Kangra district."
+    },
+    "hi": {
+      "stem": "1966 में हिमाचल प्रदेश को क्षेत्र सौंपने से पहले ऊना तहसील पंजाब के किस ज़िले का हिस्सा थी?",
+      "options": [
+        "अंबाला",
+        "होशियारपुर",
+        "कांगड़ा",
+        "गुरदासपुर"
+      ],
+      "explanation": "पंजाब पुनर्गठन अधिनियम की धारा 5 में ऊना को होशियारपुर की तहसील बताया गया है। हस्तांतरित क्षेत्र कांगड़ा ज़िले में शामिल किए गए।"
+    },
+    "pa": {
+      "stem": "1966 ਵਿੱਚ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਨੂੰ ਇਲਾਕੇ ਸੌਂਪਣ ਤੋਂ ਪਹਿਲਾਂ ਊਨਾ ਤਹਿਸੀਲ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਅੰਬਾਲਾ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਕਾਂਗੜਾ",
+        "ਗੁਰਦਾਸਪੁਰ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ ਦੀ ਧਾਰਾ 5 ਵਿੱਚ ਊਨਾ ਨੂੰ ਹੁਸ਼ਿਆਰਪੁਰ ਦੀ ਤਹਿਸੀਲ ਦੱਸਿਆ ਗਿਆ ਹੈ। ਊਨੇ ਦੇ ਜਿਹੜੇ ਇਲਾਕੇ ਹਿਮਾਚਲ ਨੂੰ ਮਿਲੇ, ਉਹ ਕਾਂਗੜਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤੇ ਗਏ।"
+    }
+  },
+  {
+    "id": 55,
+    "ql": 4,
+    "difficulty": "Hard",
+    "key": "court-section",
+    "sources": [
+      "act"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which section of the Punjab Reorganisation Act, 1966 provided for a common High Court for Punjab, Haryana and Chandigarh?",
+      "options": [
+        "49",
+        "39",
+        "19",
+        "29"
+      ],
+      "explanation": "Section 29 established the common High Court. Section 30 deals with its jurisdiction."
+    },
+    "hi": {
+      "stem": "पंजाब पुनर्गठन अधिनियम, 1966 की किस धारा में पंजाब, हरियाणा और चंडीगढ़ के लिए साझा उच्च न्यायालय बनाने का प्रावधान था?",
+      "options": [
+        "49",
+        "39",
+        "19",
+        "29"
+      ],
+      "explanation": "धारा 29 में साझा उच्च न्यायालय की स्थापना और धारा 30 में उसके अधिकार क्षेत्र का प्रावधान है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966 ਦੀ ਕਿਹੜੀ ਧਾਰਾ ਵਿੱਚ ਪੰਜਾਬ, ਹਰਿਆਣਾ ਤੇ ਚੰਡੀਗੜ੍ਹ ਲਈ ਸਾਂਝੀ ਹਾਈ ਕੋਰਟ ਬਣਾਉਣ ਦੀ ਵਿਵਸਥਾ ਸੀ?",
+      "options": [
+        "49",
+        "39",
+        "19",
+        "29"
+      ],
+      "explanation": "ਧਾਰਾ 29 ਸਾਂਝੀ ਹਾਈ ਕੋਰਟ ਦੀ ਸਥਾਪਨਾ ਬਾਰੇ ਹੈ ਤੇ ਧਾਰਾ 30 ਉਸ ਦੇ ਅਧਿਕਾਰ ਖੇਤਰ ਬਾਰੇ ਹੈ।"
+    }
+  },
+  {
+    "id": 56,
+    "ql": 4,
+    "difficulty": "Medium",
+    "key": "projects",
+    "sources": [
+      "act"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Section 78 of the Punjab Reorganisation Act, 1966 dealt with rights and liabilities relating to which projects?",
+      "options": [
+        "Bhakra–Nangal and Beas",
+        "Ranjit Sagar and Shahpurkandi",
+        "Beas and Shahpurkandi",
+        "Bhakra–Nangal and Ranjit Sagar"
+      ],
+      "explanation": "Section 78 addressed how the former Punjab’s rights and liabilities in the Bhakra–Nangal and Beas projects would be shared."
+    },
+    "hi": {
+      "stem": "पंजाब पुनर्गठन अधिनियम, 1966 की धारा 78 किन परियोजनाओं से जुड़े अधिकारों और देनदारियों के बारे में थी?",
+      "options": [
+        "भाखड़ा–नंगल और ब्यास",
+        "रणजीत सागर और शाहपुरकंडी",
+        "ब्यास और शाहपुरकंडी",
+        "भाखड़ा–नंगल और रणजीत सागर"
+      ],
+      "explanation": "धारा 78 के तहत भाखड़ा–नंगल और ब्यास परियोजनाओं से जुड़े पुराने पंजाब के अधिकारों और देनदारियों का बँटवारा होना था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966 ਦੀ ਧਾਰਾ 78 ਕਿਹੜੇ ਪ੍ਰਾਜੈਕਟਾਂ ਨਾਲ ਜੁੜੇ ਹੱਕਾਂ ਤੇ ਦੇਣਦਾਰੀਆਂ ਬਾਰੇ ਸੀ?",
+      "options": [
+        "ਭਾਖੜਾ–ਨੰਗਲ ਤੇ ਬਿਆਸ",
+        "ਰਣਜੀਤ ਸਾਗਰ ਤੇ ਸ਼ਾਹਪੁਰਕੰਡੀ",
+        "ਬਿਆਸ ਤੇ ਸ਼ਾਹਪੁਰਕੰਡੀ",
+        "ਭਾਖੜਾ–ਨੰਗਲ ਤੇ ਰਣਜੀਤ ਸਾਗਰ"
+      ],
+      "explanation": "ਧਾਰਾ 78 ਤਹਿਤ ਪੁਰਾਣੇ ਪੰਜਾਬ ਦੇ ਭਾਖੜਾ–ਨੰਗਲ ਤੇ ਬਿਆਸ ਪ੍ਰਾਜੈਕਟਾਂ ਨਾਲ ਜੁੜੇ ਹੱਕਾਂ ਤੇ ਦੇਣਦਾਰੀਆਂ ਦੀ ਵੰਡ ਹੋਣੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 57,
+    "ql": 4,
+    "difficulty": "Hard",
+    "key": "schedule",
+    "sources": [
+      "act"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which schedule of the Punjab Reorganisation Act, 1966 lists the territories forming the Union Territory of Chandigarh?",
+      "options": [
+        "Fourth",
+        "Second",
+        "First",
+        "Third"
+      ],
+      "explanation": "Section 4 refers to the Second Schedule for the precise areas included in Chandigarh."
+    },
+    "hi": {
+      "stem": "पंजाब पुनर्गठन अधिनियम, 1966 की किस अनुसूची में चंडीगढ़ केंद्र शासित प्रदेश में शामिल क्षेत्रों की सूची है?",
+      "options": [
+        "चौथी",
+        "दूसरी",
+        "पहली",
+        "तीसरी"
+      ],
+      "explanation": "धारा 4 के अनुसार चंडीगढ़ में शामिल क्षेत्रों का विवरण दूसरी अनुसूची में दिया गया है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966 ਦੀ ਕਿਹੜੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਚੰਡੀਗੜ੍ਹ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤੇ ਇਲਾਕਿਆਂ ਦੀ ਸੂਚੀ ਹੈ?",
+      "options": [
+        "ਚੌਥੀ",
+        "ਦੂਜੀ",
+        "ਪਹਿਲੀ",
+        "ਤੀਜੀ"
+      ],
+      "explanation": "ਧਾਰਾ 4 ਅਨੁਸਾਰ ਚੰਡੀਗੜ੍ਹ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤੇ ਇਲਾਕਿਆਂ ਦਾ ਵੇਰਵਾ ਦੂਜੀ ਅਨੁਸੂਚੀ ਵਿੱਚ ਦਿੱਤਾ ਗਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 74,
+    "ql": 4,
+    "difficulty": "Hard",
+    "key": "chamba",
+    "sources": [
+      "act"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Under the Punjab Reorganisation Act, 1966, the specified areas of Dhar Kalan in Pathankot tehsil were transferred to which district of Himachal Pradesh?",
+      "options": [
+        "Shimla",
+        "Kullu",
+        "Chamba",
+        "Kangra"
+      ],
+      "explanation": "Section 5(4) placed these areas in Bhattiyat tehsil of Chamba district. Pathankot tehsil then belonged to Gurdaspur."
+    },
+    "hi": {
+      "stem": "पंजाब पुनर्गठन अधिनियम, 1966 के तहत पठानकोट तहसील के धार कलां के कुछ क्षेत्र हिमाचल प्रदेश के किस ज़िले में शामिल किए गए?",
+      "options": [
+        "शिमला",
+        "कुल्लू",
+        "चंबा",
+        "कांगड़ा"
+      ],
+      "explanation": "धारा 5(4) के अनुसार ये क्षेत्र चंबा ज़िले की भटियात तहसील में शामिल हुए। तब पठानकोट तहसील गुरदासपुर ज़िले में थी।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966 ਤਹਿਤ ਪਠਾਨਕੋਟ ਤਹਿਸੀਲ ਦੇ ਧਾਰ ਕਲਾਂ ਦੇ ਕੁਝ ਇਲਾਕੇ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤੇ ਗਏ?",
+      "options": [
+        "ਸ਼ਿਮਲਾ",
+        "ਕੁੱਲੂ",
+        "ਚੰਬਾ",
+        "ਕਾਂਗੜਾ"
+      ],
+      "explanation": "ਧਾਰਾ 5(4) ਅਨੁਸਾਰ ਇਹ ਇਲਾਕੇ ਚੰਬਾ ਜ਼ਿਲ੍ਹੇ ਦੀ ਭਟਿਆਤ ਤਹਿਸੀਲ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਏ। ਉਸ ਵੇਲੇ ਪਠਾਨਕੋਟ ਤਹਿਸੀਲ ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸੀ।"
+    }
+  },
+  {
+    "id": 81,
+    "ql": 4,
+    "difficulty": "Easy",
+    "key": "new-state",
+    "sources": [
+      "act"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which state was created from part of Punjab under the Punjab Reorganisation Act, 1966?",
+      "options": [
+        "Haryana",
+        "Uttarakhand",
+        "Rajasthan",
+        "Himachal Pradesh"
+      ],
+      "explanation": "Section 3 created Haryana. Himachal Pradesh already existed as a Union Territory and received additional areas."
+    },
+    "hi": {
+      "stem": "पंजाब पुनर्गठन अधिनियम, 1966 के तहत पंजाब का कुछ हिस्सा अलग करके कौन-सा राज्य बनाया गया?",
+      "options": [
+        "हरियाणा",
+        "उत्तराखंड",
+        "राजस्थान",
+        "हिमाचल प्रदेश"
+      ],
+      "explanation": "धारा 3 के तहत हरियाणा बना। हिमाचल प्रदेश पहले से केंद्र शासित प्रदेश था और उसे कुछ और क्षेत्र मिले।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966 ਤਹਿਤ ਪੰਜਾਬ ਦਾ ਕੁਝ ਹਿੱਸਾ ਵੱਖ ਕਰ ਕੇ ਕਿਹੜਾ ਸੂਬਾ ਬਣਾਇਆ ਗਿਆ?",
+      "options": [
+        "ਹਰਿਆਣਾ",
+        "ਉੱਤਰਾਖੰਡ",
+        "ਰਾਜਸਥਾਨ",
+        "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼"
+      ],
+      "explanation": "ਧਾਰਾ 3 ਤਹਿਤ ਹਰਿਆਣਾ ਬਣਿਆ। ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਪਹਿਲਾਂ ਹੀ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਸੀ ਤੇ ਉਸ ਨੂੰ ਕੁਝ ਹੋਰ ਇਲਾਕੇ ਮਿਲੇ।"
+    }
+  },
+  {
+    "id": 105,
+    "ql": 5,
+    "difficulty": "Easy",
+    "key": "profile-5",
+    "sources": [
+      "gl"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which flower is the state flower of Punjab?",
+      "options": [
+        "Rose",
+        "Lotus",
+        "Gladiolus",
+        "Marigold"
+      ],
+      "explanation": "Gladiolus is Punjab’s state flower. Its sword-shaped leaves give it the common name sword lily."
+    },
+    "hi": {
+      "stem": "पंजाब का राज्य पुष्प कौन-सा है?",
+      "options": [
+        "गुलाब",
+        "कमल",
+        "ग्लेडियोलस",
+        "गेंदा"
+      ],
+      "explanation": "पंजाब का राज्य पुष्प ग्लेडियोलस है। तलवार जैसी पत्तियों के कारण इसे सोर्ड लिली भी कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਰਾਜ ਫੁੱਲ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਗੁਲਾਬ",
+        "ਕਮਲ",
+        "ਗਲੈਡੀਓਲਸ",
+        "ਗੇਂਦਾ"
+      ],
+      "explanation": "ਗਲੈਡੀਓਲਸ ਪੰਜਾਬ ਦਾ ਰਾਜ ਫੁੱਲ ਹੈ। ਇਸ ਦੇ ਪੱਤੇ ਤਲਵਾਰ ਵਰਗੇ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਇਸ ਨੂੰ ਸੋਰਡ ਲਿਲੀ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 125,
+    "ql": 5,
+    "difficulty": "Easy",
+    "key": "profile-25",
+    "sources": [
+      "symbols"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which of the following is the state animal of Punjab?",
+      "options": [
+        "Spotted deer",
+        "Blackbuck",
+        "Chinkara",
+        "Sambar"
+      ],
+      "explanation": "The blackbuck is Punjab’s state animal. The Indus river dolphin is its state aquatic animal."
+    },
+    "hi": {
+      "stem": "पंजाब का राज्य पशु कौन-सा है?",
+      "options": [
+        "चीतल",
+        "कृष्णमृग",
+        "चिंकारा",
+        "सांभर"
+      ],
+      "explanation": "कृष्णमृग पंजाब का राज्य पशु है। इसे अंग्रेजी में ब्लैकबक कहा जाता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਰਾਜ ਪਸ਼ੂ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਚੀਤਲ",
+        "ਕਾਲਾ ਹਿਰਨ",
+        "ਚਿੰਕਾਰਾ",
+        "ਸਾਂਬਰ"
+      ],
+      "explanation": "ਕਾਲਾ ਹਿਰਨ ਪੰਜਾਬ ਦਾ ਰਾਜ ਪਸ਼ੂ ਹੈ। ਇਸ ਨੂੰ ਬਲੈਕਬਕ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 126,
+    "ql": 5,
+    "difficulty": "Easy",
+    "key": "profile-26",
+    "sources": [
+      "symbols",
+      "tree"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which tree is the state tree of Punjab?",
+      "options": [
+        "Deodar",
+        "Neem",
+        "Banyan",
+        "Shisham"
+      ],
+      "explanation": "Shisham is known as Tahli in Punjabi and Indian rosewood in English."
+    },
+    "hi": {
+      "stem": "पंजाब का राज्य वृक्ष कौन-सा है?",
+      "options": [
+        "देवदार",
+        "नीम",
+        "बरगद",
+        "शीशम"
+      ],
+      "explanation": "पंजाब के राज्य वृक्ष शीशम को पंजाबी में टाहली और अंग्रेज़ी में इंडियन रोज़वुड कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਰਾਜ ਰੁੱਖ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਦੇਵਦਾਰ",
+        "ਨੀਮ",
+        "ਬਰਗਦ",
+        "ਸ਼ੀਸ਼ਮ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦਾ ਰਾਜ ਰੁੱਖ ਸ਼ੀਸ਼ਮ ਹੈ। ਪੰਜਾਬੀ ਵਿੱਚ ਇਸ ਨੂੰ ਟਾਹਲੀ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 127,
+    "ql": 5,
+    "difficulty": "Medium",
+    "key": "profile-27",
+    "sources": [
+      "tree"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What is the botanical name of Punjab’s state tree?",
+      "options": [
+        "Dalbergia sissoo",
+        "Ficus religiosa",
+        "Azadirachta indica",
+        "Cedrus deodara"
+      ],
+      "explanation": "Punjab's state tree is Shisham or Indian Rosewood. Its scientific name is Dalbergia sissoo."
+    },
+    "hi": {
+      "stem": "पंजाब के राज्य वृक्ष का वानस्पतिक नाम क्या है?",
+      "options": [
+        "Dalbergia sissoo",
+        "Ficus religiosa",
+        "Azadirachta indica",
+        "Cedrus deodara"
+      ],
+      "explanation": "पंजाब का राज्य वृक्ष शीशम है। इसका वानस्पतिक नाम Dalbergia sissoo है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਰਾਜ ਰੁੱਖ ਦਾ ਵਿਗਿਆਨਕ ਨਾਂ ਕੀ ਹੈ?",
+      "options": [
+        "Dalbergia sissoo",
+        "Ficus religiosa",
+        "Azadirachta indica",
+        "Cedrus deodara"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦਾ ਰਾਜ ਰੁੱਖ ਟਾਹਲੀ ਹੈ। ਇਸ ਦਾ ਵਿਗਿਆਨਕ ਨਾਂ Dalbergia sissoo ਹੈ।"
+    }
+  },
+  {
+    "id": 128,
+    "ql": 5,
+    "difficulty": "Easy",
+    "key": "profile-28",
+    "sources": [
+      "symbols"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which bird is the state bird of Punjab?",
+      "options": [
+        "Great Hornbill",
+        "Northern Goshawk",
+        "Indian Roller",
+        "Sarus Crane"
+      ],
+      "explanation": "Punjab’s state bird is the Northern Goshawk, locally called Baaz."
+    },
+    "hi": {
+      "stem": "पंजाब का राज्य पक्षी कौन-सा है?",
+      "options": [
+        "ग्रेट हॉर्नबिल",
+        "नॉर्दर्न गोशॉक",
+        "नीलकंठ",
+        "सारस"
+      ],
+      "explanation": "पंजाब का राज्य पक्षी नॉर्दर्न गोशॉक है। इसे स्थानीय रूप से बाज़ कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਰਾਜ ਪੰਛੀ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਗ੍ਰੇਟ ਹਾਰਨਬਿਲ",
+        "ਬਾਜ਼ (ਨਾਰਦਰਨ ਗੋਸ਼ਾਕ)",
+        "ਨੀਲਕੰਠ",
+        "ਸਾਰਸ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦਾ ਰਾਜ ਪੰਛੀ ਬਾਜ਼ ਹੈ। ਇਸ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਨਾਰਦਰਨ ਗੋਸ਼ਾਕ ਕਹਿੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 129,
+    "ql": 5,
+    "difficulty": "Medium",
+    "key": "profile-29",
+    "sources": [
+      "dol"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which is Punjab's state aquatic animal?",
+      "options": [
+        "Ganges River dolphin",
+        "Gharial",
+        "Indus River dolphin",
+        "Smooth-coated otter"
+      ],
+      "explanation": "The Indus river dolphin is Punjab’s state aquatic animal. In India, this species survives in the Beas."
+    },
+    "hi": {
+      "stem": "पंजाब का राज्य जलीय जीव कौन-सा है?",
+      "options": [
+        "गंगा नदी डॉल्फिन",
+        "घड़ियाल",
+        "सिंधु नदी डॉल्फिन",
+        "चिकनी खाल वाला ऊदबिलाव"
+      ],
+      "explanation": "सिंधु नदी की डॉल्फिन पंजाब का राज्य जलीय जीव है। भारत में यह ब्यास नदी में पाई जाती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਰਾਜ ਜਲ ਜੀਵ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਗੰਗਾ ਦਰਿਆ ਦੀ ਡੌਲਫਿਨ",
+        "ਘੜਿਆਲ",
+        "ਸਿੰਧੂ ਦਰਿਆ ਦੀ ਡੌਲਫਿਨ",
+        "ਚਿਕਣੀ ਖਾਲ ਵਾਲਾ ਊਦਬਿਲਾਵ"
+      ],
+      "explanation": "ਸਿੰਧੂ ਦਰਿਆ ਦੀ ਡੌਲਫਿਨ ਪੰਜਾਬ ਦਾ ਰਾਜ ਜਲ ਜੀਵ ਹੈ। ਭਾਰਤ ਵਿੱਚ ਇਹ ਬਿਆਸ ਦਰਿਆ ਵਿੱਚ ਮਿਲਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 130,
+    "ql": 5,
+    "difficulty": "Medium",
+    "key": "profile-30",
+    "sources": [
+      "tree"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which of Punjab’s state symbols is correctly matched with its English name?",
+      "options": [
+        "State aquatic animal — Ganges river dolphin",
+        "State bird — Peregrine falcon",
+        "State animal — Chinkara",
+        "State tree — Indian rosewood"
+      ],
+      "explanation": "Indian rosewood is Shisham. The other three symbols are the blackbuck, Indus river dolphin and Northern Goshawk."
+    },
+    "hi": {
+      "stem": "पंजाब के किस राजकीय प्रतीक का अंग्रेज़ी नाम सही दिया गया है?",
+      "options": [
+        "राज्य जलीय जीव — Ganges river dolphin",
+        "राज्य पक्षी — Peregrine falcon",
+        "राज्य पशु — Chinkara",
+        "राज्य वृक्ष — Indian rosewood"
+      ],
+      "explanation": "इंडियन रोज़वुड शीशम का अंग्रेज़ी नाम है। अन्य तीन प्रतीक कृष्णमृग, सिंधु नदी की डॉल्फिन और नॉर्दर्न गोशॉक हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਰਾਜ ਪ੍ਰਤੀਕ ਦਾ ਅੰਗਰੇਜ਼ੀ ਨਾਂ ਸਹੀ ਦਿੱਤਾ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਰਾਜ ਜਲ ਜੀਵ — Ganges river dolphin",
+        "ਰਾਜ ਪੰਛੀ — Peregrine falcon",
+        "ਰਾਜ ਪਸ਼ੂ — Chinkara",
+        "ਰਾਜ ਰੁੱਖ — Indian rosewood"
+      ],
+      "explanation": "ਟਾਹਲੀ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਇੰਡੀਅਨ ਰੋਜ਼ਵੁੱਡ ਕਹਿੰਦੇ ਹਨ। ਬਾਕੀ ਤਿੰਨ ਪ੍ਰਤੀਕ ਕਾਲਾ ਹਿਰਨ, ਸਿੰਧੂ ਦਰਿਆ ਦੀ ਡੌਲਫਿਨ ਤੇ ਬਾਜ਼ ਹਨ।"
+    }
+  },
+  {
+    "id": 58,
+    "ql": 5,
+    "difficulty": "Medium",
+    "key": "blackbuck-name",
+    "sources": [
+      "ba"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What is the scientific name of Punjab’s state animal?",
+      "options": [
+        "Antilope cervicapra",
+        "Axis axis",
+        "Rusa unicolor",
+        "Gazella bennettii"
+      ],
+      "explanation": "The blackbuck is Antilope cervicapra. Axis axis is the spotted deer, while Gazella bennettii is the chinkara."
+    },
+    "hi": {
+      "stem": "पंजाब के राज्य पशु का वैज्ञानिक नाम क्या है?",
+      "options": [
+        "Antilope cervicapra",
+        "Axis axis",
+        "Rusa unicolor",
+        "Gazella bennettii"
+      ],
+      "explanation": "कृष्णमृग का वैज्ञानिक नाम Antilope cervicapra है। Axis axis चीतल और Gazella bennettii चिंकारा है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਰਾਜ ਪਸ਼ੂ ਦਾ ਵਿਗਿਆਨਕ ਨਾਂ ਕੀ ਹੈ?",
+      "options": [
+        "Antilope cervicapra",
+        "Axis axis",
+        "Rusa unicolor",
+        "Gazella bennettii"
+      ],
+      "explanation": "ਕਾਲੇ ਹਿਰਨ ਦਾ ਵਿਗਿਆਨਕ ਨਾਂ Antilope cervicapra ਹੈ। Axis axis ਚਿਤਲ ਦਾ ਤੇ Gazella bennettii ਚਿੰਕਾਰੇ ਦਾ ਨਾਂ ਹੈ।"
+    }
+  },
+  {
+    "id": 59,
+    "ql": 5,
+    "difficulty": "Medium",
+    "key": "antelope",
+    "sources": [
+      "ba"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Although often called kala hiran, Punjab’s state animal belongs to which group?",
+      "options": [
+        "Wild pigs",
+        "True deer",
+        "Wild horses",
+        "Antelopes"
+      ],
+      "explanation": "The blackbuck belongs to the family Bovidae, which includes antelopes. True deer belong to Cervidae."
+    },
+    "hi": {
+      "stem": "‘काला हिरन’ के नाम से प्रसिद्ध पंजाब का राज्य पशु किस समूह में आता है?",
+      "options": [
+        "जंगली सूअर",
+        "हिरन कुल के जीव",
+        "जंगली घोड़े",
+        "ऐंटीलोप"
+      ],
+      "explanation": "कृष्णमृग बोविडी कुल का ऐंटीलोप है। चीतल और सांभर जैसे हिरन सर्विडी कुल के होते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਰਾਜ ਪਸ਼ੂ ਨੂੰ ਕਾਲਾ ਹਿਰਨ ਕਿਹਾ ਜਾਂਦਾ ਹੈ। ਜੀਵ ਵਿਗਿਆਨ ਅਨੁਸਾਰ ਇਹ ਕਿਸ ਸਮੂਹ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਜੰਗਲੀ ਸੂਰ",
+        "ਹਿਰਨ ਕੁਲ ਦੇ ਜੀਵ",
+        "ਜੰਗਲੀ ਘੋੜੇ",
+        "ਐਂਟੀਲੋਪ"
+      ],
+      "explanation": "ਕਾਲਾ ਹਿਰਨ ਬੋਵਿਡੀ ਕੁਲ ਦਾ ਐਂਟੀਲੋਪ ਹੈ। ਚਿਤਲ ਤੇ ਸਾਂਬਰ ਵਰਗੇ ਹਿਰਨ ਸਰਵਿਡੀ ਕੁਲ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 60,
+    "ql": 5,
+    "difficulty": "Medium",
+    "key": "dolphin-name",
+    "sources": [
+      "dol"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which scientific name does the National Fisheries Development Board list for Punjab’s state aquatic animal?",
+      "options": [
+        "Orcaella brevirostris",
+        "Delphinus delphis",
+        "Platanista minor",
+        "Platanista gangetica"
+      ],
+      "explanation": "The Board lists the Indus river dolphin as Platanista minor. Platanista gangetica refers to the Ganges river dolphin."
+    },
+    "hi": {
+      "stem": "राष्ट्रीय मत्स्यिकी विकास बोर्ड ने पंजाब के राज्य जलीय जीव का कौन-सा वैज्ञानिक नाम दिया है?",
+      "options": [
+        "Orcaella brevirostris",
+        "Delphinus delphis",
+        "Platanista minor",
+        "Platanista gangetica"
+      ],
+      "explanation": "बोर्ड के अनुसार सिंधु नदी की डॉल्फिन का नाम Platanista minor है। Platanista gangetica गंगा नदी की डॉल्फिन है।"
+    },
+    "pa": {
+      "stem": "ਕੌਮੀ ਮੱਛੀ ਪਾਲਣ ਵਿਕਾਸ ਬੋਰਡ ਨੇ ਪੰਜਾਬ ਦੇ ਰਾਜ ਜਲ ਜੀਵ ਦਾ ਕਿਹੜਾ ਵਿਗਿਆਨਕ ਨਾਂ ਦਿੱਤਾ ਹੈ?",
+      "options": [
+        "Orcaella brevirostris",
+        "Delphinus delphis",
+        "Platanista minor",
+        "Platanista gangetica"
+      ],
+      "explanation": "ਬੋਰਡ ਅਨੁਸਾਰ ਸਿੰਧੂ ਦਰਿਆ ਦੀ ਡੌਲਫਿਨ ਦਾ ਨਾਂ Platanista minor ਹੈ। Platanista gangetica ਗੰਗਾ ਦਰਿਆ ਦੀ ਡੌਲਫਿਨ ਹੈ।"
+    }
+  },
+  {
+    "id": 61,
+    "ql": 5,
+    "difficulty": "Medium",
+    "key": "dolphin-year",
+    "sources": [
+      "dol"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which year did Punjab declare the Indus river dolphin its state aquatic animal?",
+      "options": [
+        "2021",
+        "2019",
+        "2015",
+        "2017"
+      ],
+      "explanation": "Punjab declared the Indus river dolphin its state aquatic animal in 2019. In India, the species survives in the Beas."
+    },
+    "hi": {
+      "stem": "पंजाब ने सिंधु नदी की डॉल्फिन को किस वर्ष राज्य जलीय जीव घोषित किया?",
+      "options": [
+        "2021",
+        "2019",
+        "2015",
+        "2017"
+      ],
+      "explanation": "पंजाब ने 2019 में यह घोषणा की। भारत में इस डॉल्फिन की आबादी ब्यास नदी में पाई जाती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਨੇ ਸਿੰਧੂ ਦਰਿਆ ਦੀ ਡੌਲਫਿਨ ਨੂੰ ਕਿਸ ਸਾਲ ਰਾਜ ਜਲ ਜੀਵ ਐਲਾਨਿਆ ਸੀ?",
+      "options": [
+        "2021",
+        "2019",
+        "2015",
+        "2017"
+      ],
+      "explanation": "ਪੰਜਾਬ ਨੇ ਇਹ ਐਲਾਨ 2019 ਵਿੱਚ ਕੀਤਾ ਸੀ। ਭਾਰਤ ਵਿੱਚ ਇਹ ਡੌਲਫਿਨ ਬਿਆਸ ਦਰਿਆ ਵਿੱਚ ਮਿਲਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 62,
+    "ql": 5,
+    "difficulty": "Hard",
+    "key": "bhulan",
+    "sources": [
+      "dol"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "The local name ‘Bhulan’ refers to which animal found in the Beas?",
+      "options": [
+        "Indus river dolphin",
+        "Gharial",
+        "Smooth-coated otter",
+        "Golden mahseer"
+      ],
+      "explanation": "Bhulan is a local name for the Indus river dolphin. Despite the name Bhulan Machi, it is a mammal."
+    },
+    "hi": {
+      "stem": "ब्यास नदी में पाए जाने वाले किस जीव को स्थानीय भाषा में ‘भुलन’ कहते हैं?",
+      "options": [
+        "सिंधु नदी की डॉल्फिन",
+        "घड़ियाल",
+        "चिकनी खाल वाला ऊदबिलाव",
+        "सुनहरी महाशीर"
+      ],
+      "explanation": "सिंधु नदी की डॉल्फिन को भुलन या भुलन मछली कहते हैं। नाम में मछली होने के बावजूद यह स्तनधारी है।"
+    },
+    "pa": {
+      "stem": "ਬਿਆਸ ਦਰਿਆ ਵਿੱਚ ਮਿਲਦੇ ਕਿਹੜੇ ਜੀਵ ਨੂੰ ਸਥਾਨਕ ਬੋਲੀ ਵਿੱਚ ‘ਭੁਲਣ’ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਸਿੰਧੂ ਦਰਿਆ ਦੀ ਡੌਲਫਿਨ",
+        "ਘੜਿਆਲ",
+        "ਮੁਲਾਇਮ ਖੱਲ ਵਾਲਾ ਊਦਬਿਲਾਵ",
+        "ਸੁਨਹਿਰੀ ਮਹਾਸ਼ੀਰ"
+      ],
+      "explanation": "ਸਿੰਧੂ ਦਰਿਆ ਦੀ ਡੌਲਫਿਨ ਨੂੰ ਭੁਲਣ ਜਾਂ ਭੁਲਣ ਮੱਛੀ ਕਹਿੰਦੇ ਹਨ। ਨਾਂ ਵਿੱਚ ਮੱਛੀ ਆਉਣ ਦੇ ਬਾਵਜੂਦ ਇਹ ਆਪਣੇ ਬੱਚਿਆਂ ਨੂੰ ਦੁੱਧ ਪਿਲਾਉਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 79,
+    "ql": 5,
+    "difficulty": "Medium",
+    "key": "male-horns",
+    "sources": [
+      "ba"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which feature helps identify an adult male blackbuck in Punjab’s grasslands?",
+      "options": [
+        "Broad, flattened antlers",
+        "A single nasal horn",
+        "Short, forked antlers",
+        "Long, spirally twisted horns"
+      ],
+      "explanation": "The adult male typically has long spiral horns. Unlike the antlers of deer, these horns do not branch."
+    },
+    "hi": {
+      "stem": "पंजाब के घास के मैदानों में वयस्क नर कृष्णमृग की पहचान किस विशेषता से होती है?",
+      "options": [
+        "चौड़े, चपटे मृगश्रृंग",
+        "नाक पर एक सींग",
+        "छोटे, दो शाखाओं वाले सींग",
+        "लंबे, सर्पिल सींग"
+      ],
+      "explanation": "वयस्क नर कृष्णमृग के सींग लंबे और घुमावदार होते हैं। चीतल के सींगों की तरह इनमें शाखाएँ नहीं होतीं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਘਾਹ ਵਾਲੇ ਮੈਦਾਨਾਂ ਵਿੱਚ ਬਾਲਗ ਨਰ ਕਾਲੇ ਹਿਰਨ ਦੀ ਪਛਾਣ ਕਿਹੜੀ ਨਿਸ਼ਾਨੀ ਤੋਂ ਹੁੰਦੀ ਹੈ?",
+      "options": [
+        "ਚੌੜੇ ਚਪਟੇ ਸਿੰਗ",
+        "ਨੱਕ ਉੱਤੇ ਇੱਕ ਸਿੰਗ",
+        "ਦੋ ਟਾਹਣੀਆਂ ਵਾਲੇ ਛੋਟੇ ਸਿੰਗ",
+        "ਲੰਮੇ ਵਲਦਾਰ ਸਿੰਗ"
+      ],
+      "explanation": "ਨਰ ਕਾਲੇ ਹਿਰਨ ਦੇ ਸਿੰਗ ਲੰਮੇ ਤੇ ਵਲਦਾਰ ਹੁੰਦੇ ਹਨ। ਚਿਤਲ ਦੇ ਸਿੰਗਾਂ ਵਾਂਗ ਇਨ੍ਹਾਂ ਦੀਆਂ ਟਾਹਣੀਆਂ ਨਹੀਂ ਹੁੰਦੀਆਂ।"
+    }
+  },
+  {
+    "id": 63,
+    "ql": 6,
+    "difficulty": "Hard",
+    "key": "territories",
+    "sources": [
+      "act"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Consider these districts and the territories to which they were assigned in 1966.\nI. Karnal — Haryana\nII. Kullu — Himachal Pradesh\nIII. Kangra — Haryana\nWhich of the above are correct?",
+      "options": [
+        "All three",
+        "Only II and III",
+        "Only I and II",
+        "Only I and III"
+      ],
+      "explanation": "Karnal went to Haryana. Both Kullu and Kangra went to Himachal Pradesh, so III is incorrect."
+    },
+    "hi": {
+      "stem": "1966 में ज़िलों के बँटवारे से जुड़े इन युग्मों पर विचार कीजिए।\nI. करनाल — हरियाणा\nII. कुल्लू — हिमाचल प्रदेश\nIII. कांगड़ा — हरियाणा\nइनमें से कौन-से सही हैं?",
+      "options": [
+        "तीनों",
+        "केवल II और III",
+        "केवल I और II",
+        "केवल I और III"
+      ],
+      "explanation": "करनाल हरियाणा में गया। कुल्लू और कांगड़ा दोनों हिमाचल प्रदेश में गए, इसलिए तीसरा युग्म गलत है।"
+    },
+    "pa": {
+      "stem": "1966 ਵਿੱਚ ਜ਼ਿਲ੍ਹਿਆਂ ਦੀ ਵੰਡ ਬਾਰੇ ਇਹ ਜੋੜੀਆਂ ਵੇਖੋ।\nI. ਕਰਨਾਲ — ਹਰਿਆਣਾ\nII. ਕੁੱਲੂ — ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼\nIII. ਕਾਂਗੜਾ — ਹਰਿਆਣਾ\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਤਿੰਨੇ",
+        "ਸਿਰਫ਼ II ਤੇ III",
+        "ਸਿਰਫ਼ I ਤੇ II",
+        "ਸਿਰਫ਼ I ਤੇ III"
+      ],
+      "explanation": "ਕਰਨਾਲ ਹਰਿਆਣਾ ਵਿੱਚ ਗਿਆ। ਕੁੱਲੂ ਤੇ ਕਾਂਗੜਾ ਦੋਵੇਂ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਗਏ, ਇਸ ਲਈ ਤੀਜੀ ਜੋੜੀ ਗ਼ਲਤ ਹੈ।"
+    }
+  },
+  {
+    "id": 64,
+    "ql": 6,
+    "difficulty": "Hard",
+    "key": "sections",
+    "sources": [
+      "act"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Consider these sections of the Punjab Reorganisation Act, 1966 and their subjects.\nI. Section 3 — Formation of Haryana\nII. Section 4 — Transfer of territory to Himachal Pradesh\nIII. Section 5 — Transfer of territory to Himachal Pradesh\nWhich of the above are correct?",
+      "options": [
+        "Only II and III",
+        "Only I and III",
+        "Only I and II",
+        "All three"
+      ],
+      "explanation": "Section 3 created Haryana. Section 4 formed Chandigarh as a Union Territory. The transfer to Himachal Pradesh falls under Section 5."
+    },
+    "hi": {
+      "stem": "पंजाब पुनर्गठन अधिनियम, 1966 की धाराओं और उनके विषयों के इन युग्मों पर विचार कीजिए।\nI. धारा 3 — हरियाणा का गठन\nII. धारा 4 — हिमाचल प्रदेश को क्षेत्र सौंपना\nIII. धारा 5 — हिमाचल प्रदेश को क्षेत्र सौंपना\nइनमें से कौन-से सही हैं?",
+      "options": [
+        "केवल II और III",
+        "केवल I और III",
+        "केवल I और II",
+        "तीनों"
+      ],
+      "explanation": "धारा 3 हरियाणा के गठन और धारा 4 चंडीगढ़ केंद्र शासित प्रदेश के गठन से संबंधित है। हिमाचल प्रदेश को क्षेत्र सौंपने की व्यवस्था धारा 5 में है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966 ਦੀਆਂ ਧਾਰਾਵਾਂ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਵਿਸ਼ਿਆਂ ਦੀਆਂ ਇਹ ਜੋੜੀਆਂ ਵੇਖੋ।\nI. ਧਾਰਾ 3 — ਹਰਿਆਣਾ ਬਣਾਉਣਾ\nII. ਧਾਰਾ 4 — ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਨੂੰ ਇਲਾਕੇ ਸੌਂਪਣਾ\nIII. ਧਾਰਾ 5 — ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਨੂੰ ਇਲਾਕੇ ਸੌਂਪਣਾ\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ II ਤੇ III",
+        "ਸਿਰਫ਼ I ਤੇ III",
+        "ਸਿਰਫ਼ I ਤੇ II",
+        "ਤਿੰਨੇ"
+      ],
+      "explanation": "ਧਾਰਾ 3 ਹਰਿਆਣਾ ਬਣਾਉਣ ਬਾਰੇ ਤੇ ਧਾਰਾ 4 ਚੰਡੀਗੜ੍ਹ ਨੂੰ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਬਣਾਉਣ ਬਾਰੇ ਹੈ। ਹਿਮਾਚਲ ਨੂੰ ਇਲਾਕੇ ਸੌਂਪਣ ਦਾ ਜ਼ਿਕਰ ਧਾਰਾ 5 ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 65,
+    "ql": 6,
+    "difficulty": "Medium",
+    "key": "capitol",
+    "sources": [
+      "cap2"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Consider the following buildings listed as part of Chandigarh’s Capitol Complex.\nI. High Court\nII. Secretariat\nIII. Legislative Assembly\nWhich of the above are correct?",
+      "options": [
+        "All three",
+        "Only II and III",
+        "Only I and II",
+        "Only I and III"
+      ],
+      "explanation": "The High Court, Secretariat and Legislative Assembly are the three principal government buildings of the complex."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ के कैपिटल कॉम्प्लेक्स में शामिल भवनों की इस सूची पर विचार कीजिए।\nI. उच्च न्यायालय\nII. सचिवालय\nIII. विधानसभा\nइनमें से कौन-से सही हैं?",
+      "options": [
+        "तीनों",
+        "केवल II और III",
+        "केवल I और II",
+        "केवल I और III"
+      ],
+      "explanation": "उच्च न्यायालय, सचिवालय और विधानसभा तीनों कैपिटल कॉम्प्लेक्स के प्रमुख सरकारी भवन हैं।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਦੇ ਕੈਪੀਟਲ ਕੰਪਲੈਕਸ ਦੀਆਂ ਇਮਾਰਤਾਂ ਦੀ ਇਹ ਸੂਚੀ ਵੇਖੋ।\nI. ਹਾਈ ਕੋਰਟ\nII. ਸਕੱਤਰੇਤ\nIII. ਵਿਧਾਨ ਸਭਾ\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਤਿੰਨੇ",
+        "ਸਿਰਫ਼ II ਤੇ III",
+        "ਸਿਰਫ਼ I ਤੇ II",
+        "ਸਿਰਫ਼ I ਤੇ III"
+      ],
+      "explanation": "ਹਾਈ ਕੋਰਟ, ਸਕੱਤਰੇਤ ਤੇ ਵਿਧਾਨ ਸਭਾ ਤਿੰਨੇ ਕੈਪੀਟਲ ਕੰਪਲੈਕਸ ਦੀਆਂ ਮੁੱਖ ਸਰਕਾਰੀ ਇਮਾਰਤਾਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 66,
+    "ql": 6,
+    "difficulty": "Hard",
+    "key": "border-order",
+    "sources": [
+      "p2"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Consider these pairs of Punjab districts. In each pair, both districts must border Pakistan.\nI. Amritsar and Kapurthala\nII. Pathankot and Gurdaspur\nIII. Tarn Taran and Fazilka\nWhich of the above are correct?",
+      "options": [
+        "Only I and II",
+        "Only I and III",
+        "All three",
+        "Only II and III"
+      ],
+      "explanation": "Kapurthala does not border Pakistan. Both districts in each of the other two pairs do."
+    },
+    "hi": {
+      "stem": "हर युग्म में दोनों ज़िलों की सीमा पाकिस्तान से लगनी चाहिए।\nI. अमृतसर और कपूरथला\nII. पठानकोट और गुरदासपुर\nIII. तरनतारन और फ़ाज़िल्का\nइनमें से कौन-से सही हैं?",
+      "options": [
+        "केवल I और II",
+        "केवल I और III",
+        "तीनों",
+        "केवल II और III"
+      ],
+      "explanation": "कपूरथला की सीमा पाकिस्तान से नहीं लगती। दूसरे और तीसरे युग्म के सभी ज़िले पाकिस्तान की सीमा पर हैं।"
+    },
+    "pa": {
+      "stem": "ਹਰ ਜੋੜੀ ਦੇ ਦੋਵਾਂ ਜ਼ਿਲ੍ਹਿਆਂ ਦੀ ਹੱਦ ਪਾਕਿਸਤਾਨ ਨਾਲ ਲੱਗਣੀ ਚਾਹੀਦੀ ਹੈ।\nI. ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਕਪੂਰਥਲਾ\nII. ਪਠਾਨਕੋਟ ਤੇ ਗੁਰਦਾਸਪੁਰ\nIII. ਤਰਨ ਤਾਰਨ ਤੇ ਫ਼ਾਜ਼ਿਲਕਾ\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ I ਤੇ II",
+        "ਸਿਰਫ਼ I ਤੇ III",
+        "ਤਿੰਨੇ",
+        "ਸਿਰਫ਼ II ਤੇ III"
+      ],
+      "explanation": "ਕਪੂਰਥਲੇ ਦੀ ਹੱਦ ਪਾਕਿਸਤਾਨ ਨਾਲ ਨਹੀਂ ਲੱਗਦੀ। ਦੂਜੀ ਤੇ ਤੀਜੀ ਜੋੜੀ ਦੇ ਚਾਰੇ ਜ਼ਿਲ੍ਹਿਆਂ ਦੀ ਹੱਦ ਪਾਕਿਸਤਾਨ ਨਾਲ ਲੱਗਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 67,
+    "ql": 6,
+    "difficulty": "Medium",
+    "key": "regions",
+    "sources": [
+      "rg"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Consider the following city–region pairs in Punjab.\nI. Patiala — Malwa\nII. Pathankot — Majha\nIII. Ludhiana — Doaba\nWhich of the above are correct?",
+      "options": [
+        "All three",
+        "Only I and II",
+        "Only I and III",
+        "Only II and III"
+      ],
+      "explanation": "Ludhiana and Patiala lie in Malwa, south of the Sutlej. Pathankot lies in Majha."
+    },
+    "hi": {
+      "stem": "पंजाब के इन शहरों और उनके क्षेत्रों के युग्मों पर विचार कीजिए।\nI. पटियाला — मालवा\nII. पठानकोट — माझा\nIII. लुधियाना — दोआबा\nइनमें से कौन-से सही हैं?",
+      "options": [
+        "तीनों",
+        "केवल I और II",
+        "केवल I और III",
+        "केवल II और III"
+      ],
+      "explanation": "लुधियाना और पटियाला सतलुज के दक्षिण में मालवा में हैं। पठानकोट माझा में है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਸ਼ਹਿਰਾਂ ਤੇ ਖੇਤਰਾਂ ਦੀਆਂ ਇਹ ਜੋੜੀਆਂ ਵੇਖੋ।\nI. ਪਟਿਆਲਾ — ਮਾਲਵਾ\nII. ਪਠਾਨਕੋਟ — ਮਾਝਾ\nIII. ਲੁਧਿਆਣਾ — ਦੁਆਬਾ\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਤਿੰਨੇ",
+        "ਸਿਰਫ਼ I ਤੇ II",
+        "ਸਿਰਫ਼ I ਤੇ III",
+        "ਸਿਰਫ਼ II ਤੇ III"
+      ],
+      "explanation": "ਲੁਧਿਆਣਾ ਤੇ ਪਟਿਆਲਾ ਸਤਲੁਜ ਦੇ ਦੱਖਣ ਵੱਲ ਮਾਲਵੇ ਵਿੱਚ ਹਨ। ਪਠਾਨਕੋਟ ਮਾਝੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 68,
+    "ql": 6,
+    "difficulty": "Hard",
+    "key": "symbols",
+    "sources": [
+      "dol",
+      "ba"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Consider the following statements about Punjab’s state symbols.\nI. The state animal belongs to the antelope group.\nII. The state aquatic animal is a fish.\nIII. Both these animals feed their young with milk.\nWhich of the above are correct?",
+      "options": [
+        "Only II and III",
+        "Only I and II",
+        "Only I and III",
+        "All three"
+      ],
+      "explanation": "The blackbuck and the Indus river dolphin are mammals. The dolphin is not a fish, so II is incorrect."
+    },
+    "hi": {
+      "stem": "पंजाब के राजकीय प्रतीकों के बारे में इन कथनों पर विचार कीजिए।\nI. राज्य पशु ऐंटीलोप समूह का है।\nII. राज्य जलीय जीव एक मछली है।\nIII. ये दोनों जीव अपने बच्चों को दूध पिलाते हैं।\nइनमें से कौन-से सही हैं?",
+      "options": [
+        "केवल II और III",
+        "केवल I और II",
+        "केवल I और III",
+        "तीनों"
+      ],
+      "explanation": "कृष्णमृग और सिंधु नदी की डॉल्फिन दोनों स्तनधारी हैं। डॉल्फिन मछली नहीं है, इसलिए दूसरा कथन गलत है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਰਾਜ ਪ੍ਰਤੀਕਾਂ ਬਾਰੇ ਇਹ ਕਥਨ ਪੜ੍ਹੋ।\nI. ਰਾਜ ਪਸ਼ੂ ਐਂਟੀਲੋਪ ਸਮੂਹ ਦਾ ਜੀਵ ਹੈ।\nII. ਰਾਜ ਜਲ ਜੀਵ ਇੱਕ ਮੱਛੀ ਹੈ।\nIII. ਇਹ ਦੋਵੇਂ ਜੀਵ ਆਪਣੇ ਬੱਚਿਆਂ ਨੂੰ ਦੁੱਧ ਪਿਲਾਉਂਦੇ ਹਨ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ II ਤੇ III",
+        "ਸਿਰਫ਼ I ਤੇ II",
+        "ਸਿਰਫ਼ I ਤੇ III",
+        "ਤਿੰਨੇ"
+      ],
+      "explanation": "ਕਾਲਾ ਹਿਰਨ ਤੇ ਸਿੰਧੂ ਦਰਿਆ ਦੀ ਡੌਲਫਿਨ ਦੋਵੇਂ ਥਣਧਾਰੀ ਜੀਵ ਹਨ। ਡੌਲਫਿਨ ਮੱਛੀ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਦੂਜਾ ਕਥਨ ਗ਼ਲਤ ਹੈ।"
+    }
+  },
+  {
+    "id": 69,
+    "ql": 6,
+    "difficulty": "Hard",
+    "key": "fazilka",
+    "sources": [
+      "dist"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Consider these neighbours of Fazilka district and the directions in which they lie.\nI. Rajasthan — East\nII. Ferozepur — North\nIII. Sri Muktsar Sahib — East\nWhich of the above are correct?",
+      "options": [
+        "Only II and III",
+        "Only I and III",
+        "Only I and II",
+        "All three"
+      ],
+      "explanation": "Rajasthan lies to the south of Fazilka. Ferozepur is to its north and Sri Muktsar Sahib to its east."
+    },
+    "hi": {
+      "stem": "फ़ाज़िल्का ज़िले के पड़ोसी क्षेत्रों और उनकी दिशाओं के इन युग्मों पर विचार कीजिए।\nI. राजस्थान — पूर्व\nII. फ़िरोज़पुर — उत्तर\nIII. श्री मुक्तसर साहिब — पूर्व\nइनमें से कौन-से सही हैं?",
+      "options": [
+        "केवल II और III",
+        "केवल I और III",
+        "केवल I और II",
+        "तीनों"
+      ],
+      "explanation": "राजस्थान फ़ाज़िल्का के दक्षिण में है। फ़िरोज़पुर उत्तर में और श्री मुक्तसर साहिब पूर्व में है।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਾਜ਼ਿਲਕਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਗੁਆਂਢੀ ਇਲਾਕਿਆਂ ਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਦਿਸ਼ਾਵਾਂ ਦੀਆਂ ਇਹ ਜੋੜੀਆਂ ਵੇਖੋ।\nI. ਰਾਜਸਥਾਨ — ਪੂਰਬ\nII. ਫ਼ਿਰੋਜ਼ਪੁਰ — ਉੱਤਰ\nIII. ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ — ਪੂਰਬ\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ II ਤੇ III",
+        "ਸਿਰਫ਼ I ਤੇ III",
+        "ਸਿਰਫ਼ I ਤੇ II",
+        "ਤਿੰਨੇ"
+      ],
+      "explanation": "ਰਾਜਸਥਾਨ ਫ਼ਾਜ਼ਿਲਕਾ ਦੇ ਦੱਖਣ ਵੱਲ ਹੈ। ਫ਼ਿਰੋਜ਼ਪੁਰ ਉੱਤਰ ਵੱਲ ਤੇ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਪੂਰਬ ਵੱਲ ਹੈ।"
+    }
+  },
+  {
+    "id": 70,
+    "ql": 6,
+    "difficulty": "Hard",
+    "key": "river-ancient",
+    "sources": [
+      "river"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Consider these Vedic names of Punjab’s rivers.\nI. Jhelum — Vitasta\nII. Chenab — Asikni\nIII. Ravi — Parushni\nWhich of the above are correct?",
+      "options": [
+        "Only I and II",
+        "Only I and III",
+        "Only II and III",
+        "All three"
+      ],
+      "explanation": "Vitasta, Asikni and Parushni correspond respectively to the Jhelum, Chenab and Ravi. All three pairs are correct."
+    },
+    "hi": {
+      "stem": "पंजाब की नदियों और उनके वैदिक नामों के इन युग्मों पर विचार कीजिए।\nI. झेलम — वितस्ता\nII. चिनाब — असिक्नी\nIII. रावी — परुष्णी\nइनमें से कौन-से सही हैं?",
+      "options": [
+        "केवल I और II",
+        "केवल I और III",
+        "केवल II और III",
+        "तीनों"
+      ],
+      "explanation": "वितस्ता, असिक्नी और परुष्णी क्रमशः झेलम, चिनाब और रावी के वैदिक नाम हैं। तीनों युग्म सही हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਦਰਿਆਵਾਂ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਵੈਦਿਕ ਨਾਵਾਂ ਦੀਆਂ ਇਹ ਜੋੜੀਆਂ ਵੇਖੋ।\nI. ਜਿਹਲਮ — ਵਿਤਸਤਾ\nII. ਚਨਾਬ — ਅਸਿਕਨੀ\nIII. ਰਾਵੀ — ਪਰੁਸ਼ਣੀ\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ I ਤੇ II",
+        "ਸਿਰਫ਼ I ਤੇ III",
+        "ਸਿਰਫ਼ II ਤੇ III",
+        "ਤਿੰਨੇ"
+      ],
+      "explanation": "ਵਿਤਸਤਾ, ਅਸਿਕਨੀ ਤੇ ਪਰੁਸ਼ਣੀ ਕ੍ਰਮਵਾਰ ਜਿਹਲਮ, ਚਨਾਬ ਤੇ ਰਾਵੀ ਦੇ ਵੈਦਿਕ ਨਾਂ ਹਨ। ਤਿੰਨੇ ਜੋੜੀਆਂ ਸਹੀ ਹਨ।"
+    }
+  },
+  {
+    "id": 71,
+    "ql": 6,
+    "difficulty": "Hard",
+    "key": "chronology",
+    "sources": [
+      "act",
+      "lang",
+      "sh"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Arrange these events from earliest to latest.\nI. Punjab’s Governor takes charge as Chandigarh’s Administrator\nII. Enactment of the Punjab Official Language Act\nIII. Formation of Haryana",
+      "options": [
+        "III, I, II",
+        "III, II, I",
+        "II, III, I",
+        "I, III, II"
+      ],
+      "explanation": "Haryana was formed in 1966. The language law followed in 1967. Punjab’s Governor took charge as Administrator in 1984."
+    },
+    "hi": {
+      "stem": "इन घटनाओं को सबसे पहले से सबसे बाद के क्रम में रखिए।\nI. पंजाब के राज्यपाल ने चंडीगढ़ के प्रशासक का पद संभाला\nII. पंजाब राजभाषा अधिनियम बना\nIII. हरियाणा का गठन हुआ",
+      "options": [
+        "III, I, II",
+        "III, II, I",
+        "II, III, I",
+        "I, III, II"
+      ],
+      "explanation": "हरियाणा 1966 में बना और राजभाषा अधिनियम 1967 में आया। पंजाब के राज्यपाल ने 1984 में चंडीगढ़ के प्रशासक का पद संभाला।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲੀ ਤੋਂ ਆਖ਼ਰੀ ਤੱਕ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\nI. ਪੰਜਾਬ ਦੇ ਰਾਜਪਾਲ ਨੇ ਚੰਡੀਗੜ੍ਹ ਦੇ ਪ੍ਰਸ਼ਾਸਕ ਦਾ ਅਹੁਦਾ ਸੰਭਾਲਿਆ\nII. ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ ਬਣਿਆ\nIII. ਹਰਿਆਣਾ ਬਣਿਆ",
+      "options": [
+        "III, I, II",
+        "III, II, I",
+        "II, III, I",
+        "I, III, II"
+      ],
+      "explanation": "ਹਰਿਆਣਾ 1966 ਵਿੱਚ ਬਣਿਆ ਤੇ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ 1967 ਵਿੱਚ ਆਇਆ। ਪੰਜਾਬ ਦੇ ਰਾਜਪਾਲ ਨੇ 1984 ਵਿੱਚ ਚੰਡੀਗੜ੍ਹ ਦੇ ਪ੍ਰਸ਼ਾਸਕ ਦਾ ਅਹੁਦਾ ਸੰਭਾਲਿਆ।"
+    }
+  },
+  {
+    "id": 72,
+    "ql": 6,
+    "difficulty": "Hard",
+    "key": "match-law",
+    "sources": [
+      "act"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Match the provisions of the Punjab Reorganisation Act, 1966 with the sections.\nA. Common High Court  B. Bhakra Management Board  C. Formation of Haryana\n1. Section 3  2. Section 29  3. Section 79",
+      "options": [
+        "A–3, B–2, C–1",
+        "A–2, B–1, C–3",
+        "A–2, B–3, C–1",
+        "A–1, B–3, C–2"
+      ],
+      "explanation": "Section 29 provides for the common High Court, Section 79 for the Bhakra Management Board and Section 3 for the formation of Haryana."
+    },
+    "hi": {
+      "stem": "पंजाब पुनर्गठन अधिनियम, 1966 के प्रावधानों का धाराओं से मिलान कीजिए।\nA. साझा उच्च न्यायालय  B. भाखड़ा प्रबंधन बोर्ड  C. हरियाणा का गठन\n1. धारा 3  2. धारा 29  3. धारा 79",
+      "options": [
+        "A–3, B–2, C–1",
+        "A–2, B–1, C–3",
+        "A–2, B–3, C–1",
+        "A–1, B–3, C–2"
+      ],
+      "explanation": "साझा उच्च न्यायालय धारा 29, भाखड़ा प्रबंधन बोर्ड धारा 79 और हरियाणा का गठन धारा 3 से संबंधित है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966 ਦੇ ਵਿਸ਼ਿਆਂ ਨੂੰ ਸਹੀ ਧਾਰਾਵਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਸਾਂਝੀ ਹਾਈ ਕੋਰਟ  B. ਭਾਖੜਾ ਪ੍ਰਬੰਧਨ ਬੋਰਡ  C. ਹਰਿਆਣਾ ਬਣਾਉਣਾ\n1. ਧਾਰਾ 3  2. ਧਾਰਾ 29  3. ਧਾਰਾ 79",
+      "options": [
+        "A–3, B–2, C–1",
+        "A–2, B–1, C–3",
+        "A–2, B–3, C–1",
+        "A–1, B–3, C–2"
+      ],
+      "explanation": "ਸਾਂਝੀ ਹਾਈ ਕੋਰਟ ਦਾ ਜ਼ਿਕਰ ਧਾਰਾ 29 ਵਿੱਚ, ਭਾਖੜਾ ਪ੍ਰਬੰਧਨ ਬੋਰਡ ਦਾ ਧਾਰਾ 79 ਵਿੱਚ ਤੇ ਹਰਿਆਣਾ ਬਣਾਉਣ ਦਾ ਧਾਰਾ 3 ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 73,
+    "ql": 6,
+    "difficulty": "Hard",
+    "key": "retained",
+    "sources": [
+      "act"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which pair of districts remained in Punjab after the 1966 reorganisation?",
+      "options": [
+        "Kangra and Kullu",
+        "Karnal and Rohtak",
+        "Ludhiana and Karnal",
+        "Amritsar and Ludhiana"
+      ],
+      "explanation": "Amritsar and Ludhiana remained in Punjab. Karnal and Rohtak went to Haryana, while Kangra and Kullu went to Himachal Pradesh."
+    },
+    "hi": {
+      "stem": "1966 के पुनर्गठन के बाद किस युग्म के दोनों ज़िले पंजाब में ही रहे?",
+      "options": [
+        "कांगड़ा और कुल्लू",
+        "करनाल और रोहतक",
+        "लुधियाना और करनाल",
+        "अमृतसर और लुधियाना"
+      ],
+      "explanation": "अमृतसर और लुधियाना पंजाब में रहे। करनाल और रोहतक हरियाणा में और कांगड़ा और कुल्लू हिमाचल प्रदेश में चले गए।"
+    },
+    "pa": {
+      "stem": "1966 ਦੀ ਵੰਡ ਮਗਰੋਂ ਕਿਹੜੀ ਜੋੜੀ ਦੇ ਦੋਵੇਂ ਜ਼ਿਲ੍ਹੇ ਪੰਜਾਬ ਵਿੱਚ ਹੀ ਰਹੇ?",
+      "options": [
+        "ਕਾਂਗੜਾ ਤੇ ਕੁੱਲੂ",
+        "ਕਰਨਾਲ ਤੇ ਰੋਹਤਕ",
+        "ਲੁਧਿਆਣਾ ਤੇ ਕਰਨਾਲ",
+        "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਲੁਧਿਆਣਾ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਲੁਧਿਆਣਾ ਪੰਜਾਬ ਵਿੱਚ ਰਹੇ। ਕਰਨਾਲ ਤੇ ਰੋਹਤਕ ਹਰਿਆਣਾ ਵਿੱਚ ਅਤੇ ਕਾਂਗੜਾ ਤੇ ਕੁੱਲੂ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਚਲੇ ਗਏ।"
+    }
+  },
+  {
+    "id": 82,
+    "ql": 6,
+    "difficulty": "Easy",
+    "key": "city-state",
+    "sources": [
+      "tricity"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which pair is the first city in Punjab and the second in Haryana?",
+      "options": [
+        "Mohali and Panchkula",
+        "Ambala and Patiala",
+        "Panchkula and Mohali",
+        "Mohali and Patiala"
+      ],
+      "explanation": "Mohali is in Punjab and Panchkula is in Haryana. Together with Chandigarh, they form the Tricity."
+    },
+    "hi": {
+      "stem": "किस जोड़ी का पहला शहर पंजाब में और दूसरा हरियाणा में है?",
+      "options": [
+        "मोहाली और पंचकूला",
+        "अंबाला और पटियाला",
+        "पंचकूला और मोहाली",
+        "मोहाली और पटियाला"
+      ],
+      "explanation": "मोहाली पंजाब में है और पंचकूला हरियाणा में। चंडीगढ़ के साथ इन दोनों शहरों को ट्राइसिटी कहा जाता है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਜੋੜੀ ਦਾ ਪਹਿਲਾ ਸ਼ਹਿਰ ਪੰਜਾਬ ਵਿੱਚ ਤੇ ਦੂਜਾ ਹਰਿਆਣਾ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਮੁਹਾਲੀ ਤੇ ਪੰਚਕੂਲਾ",
+        "ਅੰਬਾਲਾ ਤੇ ਪਟਿਆਲਾ",
+        "ਪੰਚਕੂਲਾ ਤੇ ਮੁਹਾਲੀ",
+        "ਮੁਹਾਲੀ ਤੇ ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਮੁਹਾਲੀ ਪੰਜਾਬ ਵਿੱਚ ਹੈ ਤੇ ਪੰਚਕੂਲਾ ਹਰਿਆਣਾ ਵਿੱਚ। ਚੰਡੀਗੜ੍ਹ ਨਾਲ ਮਿਲਾ ਕੇ ਇਨ੍ਹਾਂ ਤਿੰਨ ਸ਼ਹਿਰਾਂ ਨੂੰ ਟ੍ਰਾਈਸਿਟੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+    }
+  }
+]

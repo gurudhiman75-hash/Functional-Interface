@@ -892,7 +892,7 @@ router.post(
       };
 
       const pgkConflictIds = packageId === "PGK-001" && seed === runId
-        ? (await import("../question-studio/engines/knowledge-v1-pgk001-adapter-v1")).pgkConflictingIds(
+        ? (await import("../question-studio/engines/knowledge-v1-pgk001-adapter-v1")).pgkWriteConflictIds(
             new Set(generatedQuestions.map(q => String(q.questionId))), generationRequest.language!)
         : undefined;
       const model = quantPlan ? "quant-v4-exam-profile" : selectedEngineId;
