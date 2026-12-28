@@ -5,7 +5,7 @@ import { punKey, checkPunBatch } from "../../../../../question-studio/pun-select
 
 const limits: Record<string, number> = getCP003BreadthReport().capacities;
 const families = [...CP003_FAMILIES, ...addedFamilies("CP003")];
-assert.equal(families.length, 13);
+assert.equal(families.length, 20);
 let count = 0;
 for (const family of families) {
   const id = family.familyId;
@@ -17,7 +17,7 @@ for (const family of families) {
     const draw = (s: number) => family.generate(s, family.targetDifficulties[0]!);
     const q = draw(seed);
     assert.equal(new Set(q.options).size, 4);
-    if (["F09", "F10", "F11"].includes(id)) {
+    if (["F09", "F10", "F11", "F18", "F19", "F20"].includes(id)) {
       for (const side of [0, 1]) {
         const values = q.options.map(o => o.split(" — ")[side]);
         assert.equal(new Set(values).size, 2);

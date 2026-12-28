@@ -31,9 +31,9 @@ assert.equal(metadata.approvedCombinedContentTip, "b1c416e0463dd16c4e388864ba758
 assert.equal(metadata.finalGapClosureMergeCommit, "b1c416e0463dd16c4e388864ba75877e0c727934");
 assert.equal(metadata.finalClosureDate, "2026-09-24");
 assert.equal(metadata.chapterFreezeStatus, "CP001_023_EDITORIAL_REVIEW_PENDING");
-assert.equal(metadata.atomicAuthorityCount, 7415);
-assert.equal(metadata.questionFamilyCount, 310);
-assert.equal(metadata.aggregateSemanticCapacity, 7976108080573);
+assert.equal(metadata.atomicAuthorityCount, 7597);
+assert.equal(metadata.questionFamilyCount, 317);
+assert.equal(metadata.aggregateSemanticCapacity, 7976108090645);
 
 const compositePackage = languageV1QuestionStudioAdapter
   .listPackages()
@@ -140,7 +140,7 @@ for (const question of chapter.questions) {
 // These checks use the same public adapter as Question Studio, not private generators.
 for (const [selector, expected, forbidden] of [
   ["PUN-001-CP003-F04", "ਹੇਠਾਂ ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ", "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ"],
-  ["PUN-001-CP003-F06", "ਹੇਠਾਂ ਦਿੱਤੇ ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ", "ਪੜਨਾਂਵ ਪੜਨਾਂਵ"],
+  ["PUN-001-CP003-F06", "ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ ਉਧਰਣ ਚਿੰਨ੍ਹਾਂ", "ਪੜਨਾਂਵ ਪੜਨਾਂਵ"],
   ["PUN-001-CP004-F07", "ਦੇ ਅਨੁਸਾਰ", "ਦਾ ਸਹੀ ਮਿਲਾਪ"],
 ] as const) {
   const result = await languageV1Pun001QuestionStudioAdapterV1.generate({

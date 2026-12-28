@@ -22,23 +22,31 @@ const add = (familyId: string, difficulty: PunjabiDifficulty, count: number) => 
   for (const seed of spreadSeeds(count, capacity)) rows.push({ difficulty, question: f.generate(seed, difficulty) });
 };
 
-add("F01", "Easy", 32);
-add("F02", "Easy", 32);
+add("F01", "Easy", 16);
+add("F02", "Easy", 16);
+add("F14", "Easy", 16);
+add("F15", "Easy", 16);
 const practice = addedFamilies("CP003").find(f => f.familyId === "F13")!;
 for (let seed = 1; seed <= 12; seed++) rows.push({ difficulty: "Easy", question: practice.generate(seed, "Easy") });
 add("F03", "Easy", 4);
 
-add("F04", "Medium", 16);
-add("F05", "Medium", 20);
-add("F06", "Medium", 16);
-add("F07", "Medium", 14);
-add("F08", "Medium", 14);
+add("F04", "Medium", 12);
+add("F05", "Medium", 12);
+add("F06", "Medium", 12);
+add("F07", "Medium", 12);
+add("F08", "Medium", 12);
 
-add("F09", "Hard", 20);
-add("F10", "Hard", 20);
-add("F11", "Hard", 20);
-add("F12", "Hard", 20);
+add("F09", "Hard", 11);
+add("F10", "Hard", 11);
+add("F11", "Hard", 11);
+add("F12", "Hard", 11);
 
+add("F16", "Medium", 10);
+add("F17", "Medium", 10);
+add("F18", "Hard", 12);
+add("F19", "Hard", 12);
+add("F20", "Hard", 12);
+rows.sort((a,b) => ["Easy","Medium","Hard"].indexOf(a.difficulty) - ["Easy","Medium","Hard"].indexOf(b.difficulty));
 if (rows.length !== 240) throw new Error(`Expected 240 CP003 review questions, got ${rows.length}`);
 const fingerprints = new Set(rows.map((row) => row.question.metadata.fingerprint));
 if (fingerprints.size !== rows.length) throw new Error("CP003 review pack contains duplicate semantic fingerprints");
@@ -56,7 +64,7 @@ const out: string[] = [
   "",
   "Distribution: **80 Easy / 80 Medium / 80 Hard**",
   "",
-  `Core authorities: **${breadth.totalAtomicAuthorities}** = ${breadth.nounAuthorityCount} noun + ${breadth.pronounContextAuthorityCount} contextual pronoun + ${breadth.pronounInflectionAuthorityCount} pronoun-inflection relations`,
+  `Core authorities: **${breadth.totalAtomicAuthorities}** = ${breadth.nounAuthorityCount} noun + ${breadth.pronounContextAuthorityCount} contextual pronoun + ${breadth.pronounInflectionAuthorityCount} pronoun-inflection relations + 182 authored contexts`,
   "",
   `Taxonomy: **${breadth.nounCategoryCount} noun classes · ${breadth.pronounCategoryCount} pronoun classes · ${breadth.familyCount} core families plus F13 practice**`,
   "",
