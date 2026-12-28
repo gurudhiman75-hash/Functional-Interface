@@ -93,7 +93,7 @@ const groups: readonly [ExtendedSpellingCategory,string][] = [
 ਪ੍ਰਤੀਸ਼ਤ ਪ੍ਰਤਿਸ਼ਤ ਪ੍ਰਤੀਸ਼ਥ ਪ੍ਰਤੀਸਤ ਇਸ ਸਾਲ ਪਾਸ ਹੋਣ ਵਾਲੇ ਵਿਦਿਆਰਥੀਆਂ ਦਾ ਪ੍ਰਤੀਸ਼ਤ ਵਧਿਆ।
 ਪ੍ਰਚਾਰ ਪ੍ਰਚਾੜ ਪ੍ਰਚਰ ਪ੍ਰਛਾਰ ਸਕੂਲ ਨੇ ਰੁੱਖ ਲਾਉਣ ਦੀ ਮੁਹਿੰਮ ਦਾ ਪ੍ਰਚਾਰ ਕੀਤਾ।
 ਪ੍ਰਸਤੁਤੀ ਪ੍ਰਸਤੂਤੀ ਪ੍ਰਸਤੁਤਿ ਪ੍ਰਸਥੁਤੀ ਗਾਇਕ ਦੀ ਪ੍ਰਸਤੁਤੀ ਨੇ ਸਰੋਤਿਆਂ ਦਾ ਮਨ ਮੋਹ ਲਿਆ।
-ਪ੍ਰਸ਼ਿਕਸ਼ਣ ਪ੍ਰਸ਼ੀਕਸ਼ਣ ਪ੍ਰਸ਼ਿਕਸ਼ਨ ਪ੍ਰਸ਼ੀਕਸ਼ਨ ਖਿਡਾਰੀਆਂ ਦਾ ਪ੍ਰਸ਼ਿਕਸ਼ਣ ਕੱਲ੍ਹ ਤੋਂ ਸ਼ੁਰੂ ਹੋਵੇਗਾ।
+ਪ੍ਰਮਾਣਿਕਤਾ ਪ੍ਰਮਾਣੀਕਤਾ ਪ੍ਰਮਾਨਿਕਤਾ ਪ੍ਰਮਾਨੀਕਤਾ ਅਧਿਕਾਰੀ ਨੇ ਦਸਤਾਵੇਜ਼ ਦੀ ਪ੍ਰਮਾਣਿਕਤਾ ਦੀ ਜਾਂਚ ਕੀਤੀ।
 ਪ੍ਰਸ਼ਨਾਵਲੀ ਪ੍ਰਸ਼ਣਾਵਲੀ ਪ੍ਰਸ਼ਨਾਵਲਿ ਪ੍ਰਸ਼ਣਾਵਲਿ ਟੀਮ ਨੇ ਸਰਵੇਖਣ ਲਈ ਪ੍ਰਸ਼ਨਾਵਲੀ ਬਣਾਈ।
 ਕ੍ਰਮਵਾਰ ਕ੍ਰਮਵਾੜ ਕ੍ਰੰਮਵਾਰ ਕ੍ਰਮਵਰ ਸਾਰੇ ਨਾਂ ਕ੍ਰਮਵਾਰ ਲਿਖੋ।
 ਗ੍ਰਹਿਣ ਗ੍ਰਹਿਨ ਗ੍ਰਹੀਣ ਗ੍ਰਹੀਨ ਵਿਦਿਆਰਥੀਆਂ ਨੇ ਸੂਰਜ ਗ੍ਰਹਿਣ ਦਾ ਮਾਡਲ ਬਣਾਇਆ।
@@ -102,7 +102,7 @@ const groups: readonly [ExtendedSpellingCategory,string][] = [
 export const practice: EditorialSpellingAuthority[]=groups.flatMap(([category,data],g)=>
  data.trim().split("\n").map((line,i)=>{
  const [correct,a,b,c,...sentence]=line.normalize("NFC").split(" ");
- return {id:`CP002-P${g+1}-${i+1}`,category,correct:correct!,incorrect:[a!,b!,c!] as const,
+ return {id:correct==="ਪ੍ਰਮਾਣਿਕਤਾ" ? "CP002-R-001" : `CP002-P${g+1}-${i+1}`,category,correct:correct!,incorrect:[a!,b!,c!] as const,
  contextPa:sentence.join(" "),explanationPa:`ਸਹੀ ਸ਼ਬਦ-ਜੋੜ ‘${correct}’ ਹੈ।`,
  provenance:"EDITORIAL_CURATED" as const,sourceStatus:"REVIEW_PENDING" as const};
  }));

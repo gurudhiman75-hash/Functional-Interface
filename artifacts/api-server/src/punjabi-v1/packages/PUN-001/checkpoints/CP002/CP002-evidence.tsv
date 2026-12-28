@@ -1,0 +1,2001 @@
+word	practiceBand	sourceMatches	paperMatches	cohort
+ਅਕਤੂਬਰ	Medium	de	p1	added
+ਅਕਸਰ	Easy	g2,de		added
+ਅਕਾਦਮਿਕ	Hard	du,g0,g2	p5	added
+ਅਕਾਦਮੀ	Medium	du,g2	p1	added
+ਅਕਾਲ	Easy	g0	p2,p5	added
+ਅਕੁਸ਼ਲ	Hard	g0,g3		added
+ਅਖ਼ਬਾਰ	Medium	du,g0,de	p1	existing
+ਅਖਾਣ	Easy	du,g2	p1,p2,p3,p5	added
+ਅਖਾੜਾ	Medium	du	p5	added
+ਅਖੰਡ	Medium	g0,g2	p5	added
+ਅਖੰਡਤਾ	Hard	g0		added
+ਅਗਲਾ	Easy	g2,de	p1	added
+ਅਗਵਾਈ	Medium	du,g0,g3,g2	p1,p3,p5	added
+ਅਗਵਾਕਾਰ	Hard	du		added
+ਅਗਸਤ	Easy	de	p1,p4	added
+ਅਗਾਊਂ	Medium	g0,g3,g2		added
+ਅਗਿਆਤ	Medium	g0		added
+ਅਗਿਆਨਤਾ	Hard	g0		added
+ਅਗੇਤਰ	Easy	du,g0	p1,p3,p6	added
+ਅਚਨਚੇਤ	Medium	g0,g3,g5,de		added
+ਅਚਨਚੇਤੀ	Hard	g0,g3		added
+ਅਚਾਨਕ	Easy	du,g0,g5		added
+ਅਜੀਬ	Medium	du,g0		added
+ਅਟਕਲ	Easy	g0		added
+ਅਟਕਾਅ	Medium	du,g0		added
+ਅਟੱਲ	Easy	g0,g2	p5	added
+ਅਣਗਹਿਲੀ	Hard	g0		added
+ਅਣਡਿੱਠ	Hard	du,g0		added
+ਅਣਦੇਖੀ	Hard	g0		added
+ਅਤਿਆਚਾਰ	Hard	du,g0		added
+ਅਥਾਰਟੀ	Medium	g0	p3	added
+ਅਥਾਹ	Easy	du		added
+ਅਦਾਇਗੀ	Medium	g0,g3	p5	added
+ਅਦਾਲਤ	Easy	du,g0	p1,p5	added
+ਅਦਾਲਤੀ	Medium	du,g0	p2	added
+ਅਦੁੱਤੀ	Hard	g0		added
+ਅਦ੍ਰਿਸ਼	Hard	g3		added
+ਅਧਿਆਇ	Medium	du,g0		added
+ਅਧਿਆਤਮਿਕ	Hard	du		added
+ਅਧਿਆਦੇਸ਼	Hard	g0		added
+ਅਧਿਆਪਕ	Medium	g0		added
+ਅਧਿਆਪਿਕਾ	Hard	pc		existing
+ਅਧਿਐਨ	Medium	du,g0,g3,g2	p1,p5	added
+ਅਧਿਕਤਮ	Medium	g0,g3,g5	p5	added
+ਅਧਿਕਾਰ	Medium	right,du,g0,g3,g2,g5	p1,p4,p5	added
+ਅਧਿਕਾਰਤ	Hard	g0	p5	added
+ਅਧਿਕਾਰੀ	Hard	du,g0,g2,g5		existing
+ਅਧਿਗ੍ਰਹਿਣ	Hard	g0		added
+ਅਧਿਨਿਯਮ	Hard	g0,g3,g2,g5		added
+ਅਧਿਵੇਸ਼ਨ	Hard	g0		added
+ਅਧੂਰਾ	Medium	g0		added
+ਅਨਪੜ੍ਹਤਾ	Hard	g0		added
+ਅਨਾਚਾਰ	Medium	g0		added
+ਅਨਾਦਰ	Medium	du,g0		added
+ਅਨਿਯਮਿਤ	Hard	g0,g2		added
+ਅਨਿਯਮਿਤਤਾ	Hard	g0		added
+ਅਨਿਸ਼ਚਿਤ	Hard	du,g0		added
+ਅਨੁਕੂਲ	Hard	du,g0,g3		added
+ਅਨੁਕੂਲਤਾ	Hard	du,g0,g2,g5		added
+ਅਨੁਕ੍ਰਮ	Hard	g0,g2	p4	added
+ਅਨੁਚਿਤ	Hard	g0,g3,g2		added
+ਅਨੁਦਾਨ	Hard	g0,g3,g2		added
+ਅਨੁਪਾਤ	Medium	g0,g3,g2,g5	p2,p3,p4,p5	added
+ਅਨੁਭਵ	Medium	g0,g2		existing
+ਅਨੁਭਵੀ	Hard	g3		added
+ਅਨੁਮਾਨ	Hard	du,g0,g3,g5		added
+ਅਨੁਯਾਈ	Hard	du,g0		added
+ਅਨੁਵਾਦ	Medium	g0,g2,de	p2,p5	added
+ਅਨੁਵਾਦਕ	Hard	g2		added
+ਅਨੁਸਰਣ	Medium	g0	p1	added
+ਅਨੁਸ਼ਾਸਨ	Hard	g0,g3		existing
+ਅਨੁਸ਼ਾਸਿਤ	Hard	g2		added
+ਅਨੁਸੂਚੀ	Hard	g3,g2	p5	added
+ਅਨੈਤਿਕ	Hard	g0		added
+ਅਨੋਖਾ	Medium	g0		added
+ਅਪਣਾਉਣਾ	Hard	du		added
+ਅਪਮਾਨ	Medium	du,g0,g3		added
+ਅਪਮਾਨਜਨਕ	Hard	g0		added
+ਅਪਰਾਧ	Medium	du,g0		added
+ਅਪਰਾਧੀ	Hard	du,g0		added
+ਅਪਵਾਦ	Medium	g0		added
+ਅਪਹਰਨ	Medium	du		added
+ਅਪਾਦਾਨ	Medium	du		added
+ਅਪੀਲ	Medium	g0		added
+ਅਪੁਸ਼ਟ	Hard	g0		added
+ਅਪੂਰਨ	Easy	g0,g3	p1,p2	added
+ਅਪ੍ਰਤੱਖ	Hard	g0,g3,g2		added
+ਅਪ੍ਰੈਲ	Hard	de	p4,p5	added
+ਅਪੰਗਤਾ	Hard	g0		added
+ਅਭਿਨੰਦਨ	Hard	du,g0,g2		added
+ਅਭਿਲੇਖ	Hard	g0,g2		added
+ਅਭਿਵਿਅਕਤੀ	Hard	g0,g2		added
+ਅਮਲਾ	Easy	g0,g2	p3	added
+ਅਮੂਰਤ	Medium	du,g3,g2		added
+ਅਯੋਗ	Easy	g0		added
+ਅਯੋਗਤਾ	Medium	du,g0	p2	added
+ਅਰਜ਼ੀ	Medium	g0		existing
+ਅਰਥਪੂਰਨ	Hard	du	p2,p5	added
+ਅਰਥਵਿਵਸਥਾ	Hard	g3,g2	p1,p2	added
+ਅਰਥਸ਼ਾਸਤਰ	Hard	g3,g2		added
+ਅਰਬੀ	Medium	g2		added
+ਅਲਪਮਤ	Medium	g0		added
+ਅਲਮਾਰੀ	Medium	g5,de		added
+ਅਲਵਿਦਾ	Hard	du,g0		added
+ਅਲਾਟਮੈਂਟ	Hard	g0	p4	added
+ਅਲਾਰਮ	Medium	g0		added
+ਅਲੱਗ	Easy	du,g0,g2	p2	added
+ਅਵਧੀ	Medium	g0,g3,g5	p4	added
+ਅਵਲੋਕਨ	Medium	g0		added
+ਅਵਸਥਾ	Easy	du,g0,g3,g5		added
+ਅਵਿਵਸਥਾ	Hard	g0		added
+ਅਸਤਿਤਵ	Medium	g0	p5	added
+ਅਸਥਾਈ	Medium	du,g0,g3,g2	p4	added
+ਅਸਥਾਨ	Medium	du	p3	added
+ਅਸਥਿਰ	Medium	g0,g3		added
+ਅਸਥਿਰਤਾ	Hard	g3		added
+ਅਸਧਾਰਨ	Medium	du,g0		added
+ਅਸਪਸ਼ਟ	Medium	du,g0,g2		added
+ਅਸਫਲਤਾ	Medium	g5		added
+ਅਸਮਰੱਥ	Medium	g0,g3		added
+ਅਸਮਾਨ	Easy	de		added
+ਅਸਮਾਨਤਾ	Hard	g0,g3		added
+ਅਸਲੀ	Medium	du,g0		added
+ਅਸਲੀਅਤ	Medium	du,g0		added
+ਅਸਹਿਮਤੀ	Hard	g0	p4	added
+ਅਸ਼ਾਂਤੀ	Hard	g0		added
+ਅਸ਼ੁੱਧ	Hard	du,g3		added
+ਅਸ਼ੁੱਧੀ	Hard	g2,g5		added
+ਅਸਾਧਾਰਨ	Hard	du,g0		added
+ਅਸਾਮੀ	Medium	g3		added
+ਅਸਾਵਧਾਨੀ	Hard	g0		added
+ਅਸੀਸ	Easy	du	p3	added
+ਅਸੁਰੱਖਿਅਤ	Hard	g0		added
+ਅਸੈਂਬਲੀ	Hard	g0,g5	p5	added
+ਅਸੰਗਤੀ	Medium	du,g0	p5	added
+ਅਸੰਤੁਲਨ	Hard	g0,g3		added
+ਅਸੰਤੋਸ਼ਜਨਕ	Hard	g0		added
+ਅਸੰਭਵ	Medium	g5	p2	added
+ਅਸੰਵਿਧਾਨਕ	Hard	g0		added
+ਅਹਿਮ	Easy	g0,g3	p5	existing
+ਅਹਿਮੀਅਤ	Hard	pp		existing
+ਅਹਿਸਾਨ	Hard	g0		added
+ਅਹਿਸਾਸ	Medium	g0		existing
+ਅਹੁਦਾ	Medium	g0	p1	added
+ਅਹੁਦੇਦਾਰ	Hard	du,g0,g2		added
+ਅੜਚਣ	Easy	g0,g3		added
+ਅੰਕ	Easy	du,g0,g3,g2,g5	p1,p2,p3,p4,p5	existing
+ਅੰਕਣ	Medium	g0,g3,g2		added
+ਅੰਕਪੱਤਰ	Hard	g0		added
+ਅੰਕਿਤ	Medium	du,g0,g3,g2		added
+ਅੰਕੁਰ	Medium	du	p1	added
+ਅੰਕੜਾ	Medium	g3,g2,g5	p2,p5	added
+ਅੰਕੜੇ	Medium	du,g0,g3,g2,g5		added
+ਅੰਗ	Easy	du,g0,g2	p1,p2,p5	existing
+ਅੰਗਰੇਜ਼ੀ	Hard	du,g2,de	p1,p3,p5	existing
+ਅੰਗੂਠਾ	Hard	g0	p5	existing
+ਅੰਜੀਰ	Medium	du		added
+ਅੰਡਾ	Medium	de		added
+ਅੰਡਾਕਾਰ	Hard	g2,g5		added
+ਅੰਤ	Easy	du,g0,g3,g2,g5	p1,p2,p3,p5	existing
+ਅੰਤਰ	Easy	g0,g3,g2,g5	p1,p2,p3,p4,p5	existing
+ਅੰਤਰਰਾਸ਼ਟਰੀ	Hard	g0,g3,g2	p2,p3,p5	added
+ਅੰਤਰਾਲ	Medium	g0,g3,g2,g5	p5	added
+ਅੰਤਰਿਮ	Hard	g0,g3		added
+ਅੰਤਿਮ	Medium	g0,g3,g2,g5	p5	added
+ਅੰਦਰ	Easy	du,g0,g3,g2,g5,de	p1,p2,p4,p5	existing
+ਅੰਦਰਲਾ	Medium	du,g0,g5		added
+ਅੰਦਰੂਨੀ	Hard	g0,g3,g2,g5	p4	added
+ਅੰਦਾਜ਼	Hard	du,g0		added
+ਅੰਦਾਜ਼ਾ	Hard	g0,g3,de	p2	added
+ਅੰਦੋਲਨ	Medium	g0,g3,g2	p1,p2,p4	added
+ਅੰਬਾਰ	Medium	du,g0		added
+ਅੰਮ੍ਰਿਤ	Hard	pp	p1	existing
+ਅੰਮ੍ਰਿਤਸਰ	Hard	de	p1,p2,p3,p4,p5	existing
+ਅੰਸ਼	Medium	g0,g3,g2,g5		added
+ਅੱਖਰ	Easy	du,g0,g2,g5,de	p1,p2,p3,p5	added
+ਅੱਜ	Easy	de	p4,p5	existing
+ਅੱਠ	Easy	g2,de	p1,p2,p3,p4	existing
+ਅੱਡਾ	Medium	du,g0,g5		added
+ਅੱਧਾ	Easy	g0,de	p4,p5	existing
+ਅੱਧੀ	Medium	g0,de	p5	added
+ਆਇਤਾਕਾਰ	Hard	g2	p4	added
+ਆਉਣਾ	Easy	du,g0,de	p5	existing
+ਆਕਰਸ਼ਕ	Hard	g0		added
+ਆਕਸੀਜਨ	Medium	du,g5	p2,p5	added
+ਆਕਾਰ	Easy	du,g3,g2,g5	p1,p2	added
+ਆਖ਼ਰੀ	Medium	g2		added
+ਆਗਿਆ	Easy	du,g0,g5	p1,p3,p5	existing
+ਆਗਿਆਕਾਰੀ	Hard	du	p3	added
+ਆਚਰਨ	Easy	du,g0,g3		added
+ਆਜ਼ਾਦ	Medium	du,g0		added
+ਆਤਮਕਥਾ	Medium	du,g2		added
+ਆਤਮਾ	Easy	du,g2		added
+ਆਦਮੀ	Easy	du,g0,de	p1,p2,p3,p4,p5	added
+ਆਦਰਸ਼	Medium	g0,g3,g2		added
+ਆਦੇਸ਼	Medium	g0,g3,g2,g5	p3,p5	added
+ਆਧਾਰ	Easy	du,g0,g3,g2,g5	p1,p4,p5	added
+ਆਧਾਰਭੂਤ	Hard	g0,g3		added
+ਆਧਾਰਿਤ	Medium	du,g3,g2	p1	added
+ਆਫ਼ਤ	Medium	g0		added
+ਆਬਕਾਰੀ	Medium	g3	p1	added
+ਆਬਾਦੀ	Medium	g3,g5	p1,p2,p5	added
+ਆਮਦਨ	Easy	du,g0,g3,g5	p2	added
+ਆਯਾਤ	Easy	g0,g3		added
+ਆਯੋਜਕ	Medium	g0,g3		added
+ਆਯੋਜਨ	Medium	g0,g3,g5		added
+ਆਰਜ਼ੀ	Medium	du,g0,g3		added
+ਆਰਥਿਕ	Medium	du,g0,g3,g5	p1	added
+ਆਰਾਮ	Easy	g0		added
+ਆਰੰਭ	Easy	g0,g5	p4,p5	added
+ਆਲੋਚਨਾ	Medium	g0		added
+ਆਲ੍ਹਣਾ	Hard	pp		existing
+ਆਵਾਜ਼	Medium	du,g0,g5		added
+ਆਵਾਜਾਈ	Medium	g0,g3,g5		added
+ਆਵਾਸ	Easy	g0,g2		added
+ਆਸਮਾਨ	Medium	du		added
+ਆਸਰਾ	Easy	du,g0	p5	added
+ਇਕਪੱਖੀ	Hard	g0,g3		added
+ਇਕਮਤ	Easy	du,g0		added
+ਇਕਰਾਰ	Medium	g0,g3		added
+ਇਕਰਾਰਨਾਮਾ	Hard	du,g0,g2		added
+ਇਕਸਾਰ	Medium	du,g2,g5		added
+ਇਕਾਈ	Easy	du,g0,g3,g2,g5	p1,p3	added
+ਇਕੱਠ	Easy	du,g5		added
+ਇਕੱਠੀ	Medium	du,g2		added
+ਇਕੱਲਾ	Easy	g3	p4,p5	added
+ਇਜਾਜ਼ਤ	Medium	g0	p1	added
+ਇਤਰਾਜ਼	Hard	g0		added
+ਇਤਿਹਾਸ	Medium	du,g2		existing
+ਇਤਿਹਾਸਕ	Hard	du	p2,p3,p5	added
+ਇਨਕਾਰ	Easy	du,g0	p5	added
+ਇਨਾਮ	Easy	g0,g3		added
+ਇਮਤਿਹਾਨ	Hard	g0	p1,p5	added
+ਇਮਾਨਦਾਰ	Medium	du,g0	p1	added
+ਇਮਾਨਦਾਰੀ	Hard	g0		added
+ਇਮਾਰਤ	Easy	du,g0		existing
+ਇਲਜ਼ਾਮ	Hard	du,g0		added
+ਇਲਾਕਾ	Medium	du,g0,g3		added
+ਇਲਾਜ	Easy	du	p2	added
+ਇਲੈਕਟ੍ਰਾਨਿਕ	Hard	g0,g2	p1,p5	added
+ਇਸਤਰੀ	Easy	du,g0,g3,de	p1,p6	added
+ਇਸ਼ਤਿਹਾਰ	Hard	g0,g5		added
+ਇਸ਼ਨਾਨ	Hard	du		existing
+ਇਸ਼ਾਰਾ	Medium	du	p5	added
+ਇੰਜਣ	Medium	du,g2,g5		added
+ਇੰਤਜ਼ਾਮ	Hard	g0		existing
+ਇੱਛਾ	Easy	du,g3	p5	added
+ਇੱਜ਼ਤ	Medium	pp		existing
+ਇੱਥੋਂ	Medium	de		added
+ਈਰਖਾ	Easy	du		added
+ਉਂਗਲੀ	Medium	g0,g5		added
+ਉਗਰਾਹੀ	Hard	g0		added
+ਉਚਾਈ	Easy	g5		added
+ਉਚਾਰਨ	Easy	du	p3	added
+ਉਚਿਤ	Easy	g0,g3,g2,g5		added
+ਉਜਰਤ	Easy	g0,g3		added
+ਉਠਾਉਣਾ	Medium	du		added
+ਉਡਾਉਣਾ	Medium	du		added
+ਉਡਾਣ	Easy	du,g5	p1	added
+ਉਡੀਕ	Easy	g5		added
+ਉਤਪਾਦ	Easy	g0,g3,g2,g5	p4	added
+ਉਤਪਾਦਕ	Medium	g3,g5	p2	added
+ਉਤਪਾਦਕਤਾ	Hard	g0,g3		added
+ਉਤਪਾਦਨ	Medium	g0,g3,g2,g5	p1,p2,p4,p5	added
+ਉਤਪੱਤੀ	Hard	du,g0,g2		added
+ਉਤਸਵ	Easy	g0	p5	added
+ਉਤਸ਼ਾਹ	Medium	du		added
+ਉਤਸ਼ਾਹਿਤ	Hard	du	p1,p2	added
+ਉਤਸੁਕਤਾ	Hard	g0		added
+ਉਤਾਰਨਾ	Medium	du,g0,g2,g5		added
+ਉਤਾਰਾ	Medium	g0,g5	p1,p2,p3	added
+ਉਦਘਾਟਨੀ	Hard	g2	p2	added
+ਉਦਯੋਗ	Medium	du,g0,g3,g2,g5	p2,p3,p5	added
+ਉਦਯੋਗਿਕ	Hard	g0,g3,g5	p1,p2	added
+ਉਦਾਰਤਾ	Medium	du,g0		added
+ਉਦਾਸੀ	Medium	du	p5	added
+ਉਦਾਸੀਨ	Medium	g0	p2	added
+ਉਦਾਹਰਨ	Medium	g0	p2,p3,p4,p5	existing
+ਉਦੇਸ਼	Medium	du,g0,g3,g2,g5	p3,p5	added
+ਉਧਾਰ	Easy	g0,g3,g2	p5	added
+ਉਪਕਾਰ	Medium	du,g0		added
+ਉਪਚਾਰ	Medium	g0,g2,g5	p4	added
+ਉਪਨਾਮ	Medium	du,g0,g2		added
+ਉਪਭਾਸ਼ਾ	Medium	g2	p2	added
+ਉਪਭੋਗਤਾ	Hard	g0,g3,g2		added
+ਉਪਯੋਗ	Medium	g0,g3,g2	p5	added
+ਉਪਯੋਗੀ	Hard	du,g0,g3,g5		added
+ਉਪਰੰਤ	Medium	g0,g3,g5	p3,p4	added
+ਉਪਲਬਧ	Medium	du,g0,g2	p3	added
+ਉਪਲਬਧਤਾ	Hard	du		added
+ਉਪਲਬਧੀ	Hard	du,g0		added
+ਉਪਲੱਬਧ	Medium	g5	p3	existing
+ਉਪਹਾਰ	Medium	g0,g3,g2		added
+ਉਪਾਅ	Easy	g0,g3		added
+ਉਪਾਧੀ	Medium	g0,g2		added
+ਉਪਾਸਨਾ	Medium	du	p2	added
+ਉਮੀਦ	Easy	g3,de	p1	added
+ਉਮੀਦਵਾਰ	Hard	g0	p5	added
+ਉਲੰਘਣਾ	Hard	g0,g5		added
+ਉਸਤਤ	Easy	du	p3	added
+ਉਸਤਾਦ	Medium	de		added
+ਉਸਾਰੀ	Medium	g0,g5	p5	added
+ਉੱਚਾ	Easy	du,de	p3	added
+ਉੱਠਣਾ	Medium	du,g0,de		added
+ਉੱਤਮ	Easy	g0,g3	p2	existing
+ਉੱਤਰ	Easy	g0	p1,p2,p4,p5	existing
+ਉੱਤਰੀ	Medium	du	p1	added
+ਉੱਦਮ	Easy	g0		existing
+ਉੱਦਮੀ	Medium	g0		added
+ਉੱਨਤੀ	Medium	du,g0		existing
+ਉੱਪਰ	Easy	du,g0,g3	p3,p5	existing
+ਊਰਜਾ	Easy	g3,g2,g5		added
+ਏਕਤਾ	Easy	g0	p2,p5	added
+ਏਕਾਧਿਕਾਰ	Hard	g0,g3		added
+ਏਕੀਕਰਨ	Hard	g0,g3,g2		added
+ਏਜੰਸੀ	Medium	g0,g3,g2		added
+ਐਤਵਾਰ	Medium	de		added
+ਐਲਾਨ	Easy	du,g0		added
+ਔਜ਼ਾਰ	Medium	g0,g5		added
+ਕਚਹਿਰੀ	Hard	du,g0		added
+ਕਟੋਰਾ	Medium	du,g5	p1	added
+ਕਟੌਤੀ	Medium	du,g0,g3		added
+ਕਠੋਰ	Easy	du,g0		added
+ਕਠੋਰਤਾ	Medium	g0,g5		added
+ਕਣਕ	Easy	pp	p4,p5	existing
+ਕਤਾਰ	Easy	g3,g2,g5	p1,p2,p3,p4	added
+ਕਪਤਾਨ	Medium	du	p2,p4,p5	added
+ਕਪਾਹ	Easy	g5	p2,p4,p5	added
+ਕਪੂਰ	Medium	du	p1	added
+ਕਬਜ਼ਾ	Medium	g0,g3,g2,g5		added
+ਕਬਾੜ	Easy	g0		added
+ਕਬੂਤਰ	Medium	pp		existing
+ਕਮਜ਼ੋਰ	Medium	du,g0		added
+ਕਮਜ਼ੋਰੀ	Hard	du		added
+ਕਮਰਬੰਦ	Hard	du		added
+ਕਮਰਾ	Easy	du,g0,g2,g5		added
+ਕਮਾਈ	Easy	g0,g3	p5	added
+ਕਮਾਨ	Easy	du,g0,g5	p1	added
+ਕਮਿਸ਼ਨ	Hard	g0	p2	added
+ਕਰਜ਼ਦਾਰ	Hard	g0		added
+ਕਰਜ਼ਾ	Medium	g0,g3	p1,p2	added
+ਕਰਤਾ	Easy	du,g0,g3,g2,g5	p1	added
+ਕਰਤੱਵ	Medium	du,g0		added
+ਕਰਮਚਾਰੀ	Hard	g0,g3,g2	p5	existing
+ਕਰਵਾਉਣਾ	Medium	du,g0		added
+ਕਰਾਰ	Easy	g0,g3		added
+ਕਰੰਸੀ	Medium	g3	p3	added
+ਕਲਪਨਾ	Medium	du,g0		added
+ਕਲਰਕ	Easy	g0		added
+ਕਲਾਸ	Easy	g0,g2	p2	added
+ਕਲਿਆਣ	Medium	du,g0,g3		added
+ਕਲਿਆਣਕਾਰੀ	Hard	du,g0		added
+ਕਲੰਕ	Medium	du,g0		added
+ਕਵਿਤਾ	Easy	du	p1,p5	added
+ਕਵੀ	Easy	pp	p1,p2,p3,p4,p5	existing
+ਕਸ਼ਟ	Medium	du,g0		added
+ਕਹਾਣੀ	Easy	de	p5	existing
+ਕਹਾਵਤ	Medium	du		existing
+ਕਹਿਣਾ	Medium	du,g0		existing
+ਕਹਿਰ	Medium	pp		existing
+ਕਾਂਡ	Medium	du,g0	p1	added
+ਕਾਇਮ	Easy	du,g0,g3		added
+ਕਾਗ਼ਜ਼	Hard	pp		existing
+ਕਾਨੂੰਨ	Medium	du,g0,g3,g2	p1,p4,p5	existing
+ਕਾਨੂੰਨੀ	Hard	g0,g3,g2	p5	existing
+ਕਾਪੀ	Easy	du,g0,g2,g5	p4	added
+ਕਾਫ਼ੀ	Medium	du,g0,g3		existing
+ਕਾਬਲ	Easy	du,g0		added
+ਕਾਬਲੀਅਤ	Hard	du,g0		added
+ਕਾਬੂ	Medium	du		added
+ਕਾਮਯਾਬੀ	Hard	pp		existing
+ਕਾਮਾ	Easy	g0,g3	p1	added
+ਕਾਰਕ	Easy	du,g0,g3,g2,g5	p1,p2	added
+ਕਾਰਖ਼ਾਨਾ	Hard	pp		existing
+ਕਾਰਜ	Easy	du,g0,g3,g2	p3,p4,p5	added
+ਕਾਰਜਕਾਰੀ	Hard	g0,g3,g2	p5	added
+ਕਾਰਜਕ੍ਰਮ	Hard	g0,g2		added
+ਕਾਰਜਭਾਰ	Hard	g0,g3		added
+ਕਾਰਜਵਿਧੀ	Hard	g0,g3,g2		added
+ਕਾਰਡ	Easy	g0,g2,g5	p1,p5	added
+ਕਾਰਨ	Easy	du,g0	p2,p3,p4,p5	added
+ਕਾਰਬਨ	Medium	du,g5	p2,p4,p5	added
+ਕਾਰਵਾਈ	Medium	du,g0,g3,g2,g5	p2,p5	added
+ਕਾਰੀਗਰ	Medium	g3		added
+ਕਾਰੋਬਾਰ	Medium	g0	p5	added
+ਕਾਲਜ	Easy	du,g0	p4	added
+ਕਾਲਮ	Easy	g0	p4,p5	added
+ਕਾਵਿ	Easy	du	p2	added
+ਕਾਸ਼ਤਕਾਰ	Hard	g0,g3	p2	added
+ਕਾਸ਼ਤਕਾਰੀ	Hard	du,g0,g3		added
+ਕਾਹਲੀ	Medium	g5		added
+ਕਿਤਾਬ	Easy	du,g0,g2,de	p2	added
+ਕਿਤਾਬਚਾ	Hard	du,g2		added
+ਕਿਤਾਬੀ	Hard	du,g2		added
+ਕਿਰਤ	Easy	g0,g3		existing
+ਕਿਰਤੀ	Medium	g0,g3		added
+ਕਿਰਨ	Easy	du,g5	p5	added
+ਕਿਰਪਾ	Easy	du,g0	p5	added
+ਕਿਰਾਇਆ	Medium	g0,g3,de		added
+ਕਿਰਿਆਸ਼ੀਲ	Hard	du,g3,g2,g5		added
+ਕਿਸਮ	Easy	du,g0,g3,g5	p2,p3,p4	added
+ਕਿਸ਼ਤੀ	Hard	du,g0		added
+ਕਿਸਾਨ	Easy	du,g3	p1,p2,p4,p5	existing
+ਕਿਸਾਨੀ	Hard	du,g0,g3		added
+ਕਿੱਤਾ	Medium	g0,g3	p5	existing
+ਕਿੱਸਾ	Medium	pp	p2	existing
+ਕੀਮਤ	Easy	g0,g3,g2	p2,p4,p5,p6	added
+ਕੀੜਾ	Easy	du,g2	p5	added
+ਕੁਦਰਤ	Medium	du		existing
+ਕੁਦਰਤੀ	Medium	du,g0,g3,g2	p5	added
+ਕੁਰਬਾਨੀ	Hard	pp		existing
+ਕੁਰਸੀ	Medium	du	p2,p5	existing
+ਕੁਸ਼ਲ	Medium	g0,g3,g5	p5	added
+ਕੁਸ਼ਲਤਾ	Hard	g0,g3,g5		added
+ਕੁੰਜੀ	Medium	g0,g2	p3	added
+ਕੁੰਡੀ	Hard	du,g5		added
+ਕੁੱਕੜ	Medium	du		added
+ਕੁੱਤਾ	Medium	du		existing
+ਕੁੱਲ	Easy	g0,g3,g5	p1,p2,p3,p4,p5	added
+ਕੇਂਦਰ	Medium	du,g0,g2,g5	p2,p4,p5	added
+ਕੇਂਦਰੀ	Medium	g0,g3,g2,g5	p1,p2,p5	added
+ਕੈਂਪਸ	Medium	du,g0		added
+ਕੈਦੀ	Easy	g0	p4	added
+ਕੈਮਰਾ	Medium	du,g5		added
+ਕੈਲੰਡਰ	Medium	du,g2	p2	added
+ਕੋਟਾ	Easy	g0,g3		added
+ਕੋਠੀ	Medium	du		added
+ਕੋਠੜੀ	Medium	du,g5		added
+ਕੋਨਾ	Easy	du,g2		added
+ਕੋਮਲ	Easy	du		added
+ਕੋਰਾ	Easy	g0,g3		added
+ਕੋਸ਼	Medium	du,g0,g3,g2,g5		added
+ਕੋਸ਼ਿਸ਼	Hard	du,g0,de		added
+ਕੌਂਸਲ	Medium	g0		added
+ਕੌੜਾ	Easy	du		added
+ਕ੍ਰਮ	Easy	g0,g3,g2,g5	p1,p2,p3,p5	added
+ਕ੍ਰਮਬੱਧ	Hard	g0,g5	p2	added
+ਕ੍ਰਮਵਾਰ	Hard	g0,g3,g2	p3,p4	existing
+ਕ੍ਰਾਂਤੀ	Hard	g0,g3,g2,g5	p1,p4	existing
+ਕ੍ਰੋਧ	Medium	du		added
+ਕੰਘੀ	Medium	g2		existing
+ਕੰਡਾ	Easy	du	p3	added
+ਕੰਡੇਦਾਰ	Hard	du,g5	p3	added
+ਕੰਢਾ	Medium	du		added
+ਕੰਧ	Easy	du,g5	p5	existing
+ਕੰਪਨੀ	Medium	du,g0,g3,de	p5	added
+ਕੰਪਿਊਟਰ	Hard	du,g0,g2,g5	p1,p2,p3,p4,p5	added
+ਕੰਬਲ	Medium	du		added
+ਕੰਮਕਾਜ	Medium	du		added
+ਕੱਚਾ	Easy	du,g0,g3	p3,p5	existing
+ਕੱਟਣਾ	Medium	du,g0,de		existing
+ਕੱਢਣਾ	Medium	du,g0	p2	added
+ਕੱਲ੍ਹ	Medium	pp	p2,p3,p4	existing
+ਖਰਗੋਸ਼	Hard	du		added
+ਖਰੜਾ	Easy	g0,g5		added
+ਖ਼ਤ	Easy	pp		existing
+ਖ਼ਤਰਾ	Medium	pp		existing
+ਖ਼ਬਰ	Easy	g0		existing
+ਖ਼ਰਾਬ	Medium	g5		added
+ਖ਼ਰੀਦ	Medium	pp		existing
+ਖ਼ਾਸ	Easy	du		existing
+ਖ਼ਿਆਲ	Medium	pp		existing
+ਖ਼ੁਸ਼	Medium	pp		existing
+ਖ਼ੁਸ਼ੀ	Hard	g5		existing
+ਖ਼ੂਬਸੂਰਤ	Hard	pp		existing
+ਖਾਣਾ	Easy	du	p3	existing
+ਖਾਤਮਾ	Medium	g0,g3,g2	p5	added
+ਖਾਤਾ	Easy	du,g0,g3,g2		added
+ਖਿਡਾਰੀ	Medium	du,g0		added
+ਖਿਮਾ	Medium	du,g0		added
+ਖਿੜਕੀ	Medium	g0,g5		added
+ਖਿੜਨਾ	Medium	du		added
+ਖਿੱਚਣਾ	Hard	du,g0,g5		added
+ਖੁਦਾਈ	Medium	g0,g2,g5		added
+ਖੁਰਦਰਾ	Hard	du,g0		added
+ਖੁਸ਼ਹਾਲੀ	Hard	g0,g3		added
+ਖੁੱਲ੍ਹਾ	Hard	du,g0,g3,g2	p4	added
+ਖੇਡਣਾ	Easy	du	p2,p3	existing
+ਖੇਤਰ	Easy	g0,g3,g2,g5	p1,p2,p3,p4,p5	added
+ਖੇਤਰਫਲ	Medium	g0,g3	p2,p3,p4	added
+ਖੇਤਰੀ	Medium	g0,g3,g2,g5	p1,p2	added
+ਖੇਤੀ	Easy	du,g0,g3	p2,p5	added
+ਖੇਤੀਬਾੜੀ	Hard	du,g0,g3,g2	p2	added
+ਖੋਪੜੀ	Medium	du	p2	added
+ਖੰਡਨ	Medium	g0,g5		added
+ਖੱਟਾ	Easy	du		added
+ਖੱਡੀ	Medium	g0		added
+ਖੱਬੇ	Easy	du	p1,p2,p3,p4,p5	added
+ਗਠਜੋੜ	Medium	g0	p2	added
+ਗਣਨਾ	Easy	g0,g3,g2	p2,p5	added
+ਗਣਿਤ	Easy	g2,g5	p5	existing
+ਗਣਿਤਕ	Medium	du,g3		added
+ਗਤੀਰੋਧ	Hard	g0,g3		added
+ਗਤੀਵਿਧੀ	Hard	g3,g2		existing
+ਗਤੀਸ਼ੀਲਤਾ	Hard	g0,g3,g5		added
+ਗਰਮੀ	Easy	du,g5	p1	added
+ਗਰੁੱਪ	Medium	du,g3	p3	added
+ਗਵਾਹ	Easy	g0		added
+ਗਵਾਹੀ	Medium	g0	p2,p5	added
+ਗਸ਼ਤੀ	Medium	g0,g2		added
+ਗਹਿਣਾ	Medium	pp		existing
+ਗਹਿਰਾਈ	Hard	pp		existing
+ਗ਼ਰੀਬ	Medium	pp		existing
+ਗ਼ਲਤ	Easy	du		existing
+ਗ਼ੁਲਾਮ	Hard	pp		existing
+ਗਾਂ	Easy	du		existing
+ਗਾਇਕ	Easy	du	p5	added
+ਗਾਈਡ	Easy	g0,g5		added
+ਗਾਣਾ	Easy	pp		existing
+ਗਾਰਡ	Easy	g0,g2		added
+ਗਾਰੰਟੀ	Hard	g0,g3		added
+ਗਾਹਕ	Easy	du,g0,g3,g2		added
+ਗਿਆਨ	Easy	du,g0,g3,g2	p2	existing
+ਗਿਆਪਨ	Medium	g0,g2		added
+ਗਿਣਤੀ	Medium	du,g0,g3,g2	p1,p2,p3,p5	existing
+ਗਿਣਤੀਆਂ	Hard	pp		existing
+ਗਿਰਾਵਟ	Hard	g0,g5		added
+ਗੁਜ਼ਾਰਾ	Hard	du,g0,g3		added
+ਗੁਣ	Easy	g0,g3,g2,g5	p2	existing
+ਗੁਣਵਾਨ	Medium	g0	p5	added
+ਗੁਣਵੱਤਾ	Hard	g3,g2,g5		existing
+ਗੁਣਾ	Easy	du,g5	p2,p3,p4,p5	added
+ਗੁਣੀ	Medium	du,g0		added
+ਗੁਪਤ	Easy	du,g0,g2,g5		added
+ਗੁਪਤਚਰ	Hard	du		added
+ਗੁਪਤਤਾ	Medium	g0	p2	added
+ਗੁਬਾਰਾ	Hard	du,g5		added
+ਗੁਰੂ	Easy	pp	p1,p2,p3,p4,p5	existing
+ਗੁੰਜਾਇਸ਼	Hard	du,g0		added
+ਗੁੰਬਦ	Medium	du,g5		added
+ਗੁੰਮਨਾਮ	Hard	du,g0,g3		added
+ਗੁੱਛਾ	Medium	du,g2		added
+ਗੁੱਟ	Medium	du,g3		added
+ਗੁੱਸਾ	Medium	du		existing
+ਗੂੜ੍ਹਾ	Hard	du		added
+ਗੂੰਦ	Medium	du,g5		added
+ਗੇਂਦ	Easy	du		added
+ਗੇਂਦਬਾਜ਼ੀ	Hard	du		added
+ਗੈਰਕਾਨੂੰਨੀ	Hard	g0,g3		added
+ਗੈਰਹਾਜ਼ਰੀ	Hard	du,g0		added
+ਗੈਲਰੀ	Medium	g0,g5		added
+ਗੋਦਾਮ	Medium	g0,g3,g2		added
+ਗੋਦੀ	Medium	du,g5		added
+ਗੋਭੀ	Medium	du		added
+ਗੋਲਾ	Easy	du,g0,g5		added
+ਗੋਲੀ	Medium	du,g0		added
+ਗੋਸ਼ਟੀ	Hard	g0,g2		added
+ਗ੍ਰਹਿ	Medium	du,g0,g3,g2	p3,p5	existing
+ਗ੍ਰਹਿਣ	Hard	du,g0,g3	p4	existing
+ਗ੍ਰਾਫ	Medium	g0	p1,p5	added
+ਗ੍ਰੰਥ	Medium	du,g2	p1,p2,p3,p5	existing
+ਗੜਬੜ	Easy	du,g0		added
+ਗੰਢ	Easy	du,g0		existing
+ਗੰਨਾ	Easy	pp	p4	existing
+ਗੰਭੀਰ	Medium	g0,g5		existing
+ਗੱਡੀ	Easy	du,g2	p5	added
+ਗੱਤਾ	Medium	g0,g2		added
+ਗੱਦਾ	Medium	g5		added
+ਗੱਲਬਾਤ	Medium	g0		added
+ਘਟਨਾ	Easy	du,g2,g5	p1	existing
+ਘਟਾਉਣਾ	Medium	du,g0	p2	added
+ਘਣਤਾ	Easy	g3,g2,g5		added
+ਘਬਰਾਹਟ	Medium	du		added
+ਘਰੇਲੂ	Medium	du,g0,g3,g2	p2	added
+ਘਾਟਾ	Easy	g0,g3,g5	p2,p5	added
+ਘੇਰਾ	Easy	du,g5	p4	added
+ਘੋਸ਼ਣਾ	Hard	du,g0,g2		added
+ਘੋੜਾ	Easy	du		added
+ਘੰਟੀ	Easy	du,g5		existing
+ਚਤੁਰ	Medium	g0		added
+ਚਤੁਰਾਈ	Hard	g0		added
+ਚਮਕਦਾਰ	Medium	du,g5		added
+ਚਮਕਾਉਣਾ	Hard	du,g5		added
+ਚਮਕੀਲਾ	Hard	du		added
+ਚਰਚਾ	Easy	g0	p5	added
+ਚਰਿੱਤਰ	Hard	du,g0		added
+ਚਲਾਉਣਾ	Medium	du,g0,g5	p5	added
+ਚਲਾਕ	Easy	du		added
+ਚਲਾਨ	Easy	g0,g2		added
+ਚਾਂਦੀ	Medium	du,g3		added
+ਚਾਨਣ	Easy	du,g5		added
+ਚਾਲੀ	Easy	du	p1,p3	added
+ਚਾਲੂ	Easy	g0,g3,g2,g5	p5	added
+ਚਿਕਿਤਸਾ	Hard	du,g0		added
+ਚਿਹਰਾ	Medium	du		existing
+ਚਿੰਤਾ	Medium	du,g0	p2	existing
+ਚਿੰਨ੍ਹ	Hard	du,g0,g3,g2,g5	p1,p2,p3,p5	existing
+ਚਿੱਟਾ	Medium	du,g0		added
+ਚਿੱਠੀ	Medium	g0		existing
+ਚਿੱਤਰਕਾਰ	Hard	du,g2		added
+ਚੀਜ਼	Easy	du,g0	p1,p6	added
+ਚੁਕਾਉਣਾ	Hard	du		added
+ਚੁਣੌਤੀ	Hard	g0		added
+ਚੁਸਤ	Medium	du,g0		added
+ਚੁੰਝ	Medium	du		added
+ਚੁੱਕਣਾ	Medium	du		existing
+ਚੁੱਲ੍ਹਾ	Hard	du		added
+ਚੂਹਾ	Easy	pp	p1	existing
+ਚੂੜੀ	Medium	du		existing
+ਚੇਤਨਾ	Medium	du,g3		added
+ਚੇਤਾਵਨੀ	Hard	g0		added
+ਚੈੱਕ	Medium	du,g0,g3		added
+ਚੋਟੀ	Medium	du,g5		added
+ਚੋਣ	Easy	g0,g3,g2,g5	p2,p4,p5	existing
+ਚੌਕਸ	Easy	du		added
+ਚੌਕਸੀ	Medium	du,g0		added
+ਚੌਕੀ	Medium	g0		added
+ਚੌਕੀਦਾਰ	Hard	g0		added
+ਚੌੜਾ	Easy	du	p4	added
+ਚੌੜਾਈ	Medium	du	p3,p4	added
+ਚੜ੍ਹਨਾ	Hard	g5		existing
+ਚੜ੍ਹਾਅ	Hard	du,g0,g3,g2,g5		added
+ਚੜ੍ਹਾਈ	Hard	du		existing
+ਚੰਦਾ	Medium	g0,g3,g2		added
+ਚੰਨ	Easy	pp	p5	existing
+ਚੱਲਣਾ	Medium	du	p5	added
+ਛਪਾਈ	Easy	g0,g2,g5	p5	added
+ਛਾਂਟੀ	Medium	g0,g2,g5		added
+ਛੁਟਕਾਰਾ	Hard	g0,g3		added
+ਛੁੱਟੀ	Medium	g0,g3		existing
+ਛੇਤੀ	Easy	du,g0		added
+ਛੋਟਾ	Easy	du,g0,g3,g2	p1,p5	added
+ਛੱਡਣਾ	Medium	du,g0,g5	p2,p5	added
+ਛੱਤ	Easy	g5	p4	existing
+ਜਗ੍ਹਾ	Medium	g0,g2,g5	p3,p5	added
+ਜਟਿਲ	Medium	du,g0,g2,g5		added
+ਜਨਤਕ	Easy	g2	p4	added
+ਜਨਤਾ	Easy	g0	p2,p3	added
+ਜਨਵਰੀ	Medium	year	p1,p5	added
+ਜਮਾਖੋਰੀ	Hard	g0,g3		added
+ਜਮਾਤ	Easy	g0,g2	p2,p5	added
+ਜਮ੍ਹਾ	Medium	du,g0,g3		added
+ਜਰਨਲ	Easy	g0,g2		added
+ਜਲਦੀ	Easy	g2	p2	added
+ਜਲੂਸ	Medium	g0		added
+ਜਵਾਬ	Easy	g0,g5	p1	added
+ਜਵਾਬਦੇਹੀ	Hard	g0,g3,g2	p5	added
+ਜਵਾਬੀ	Medium	du,g0		added
+ਜਹਾਜ਼	Medium	du,g0,g5		added
+ਜ਼ਖ਼ਮ	Medium	du		existing
+ਜ਼ਬਤ	Medium	du,g0		added
+ਜ਼ਬਾਨ	Medium	pp		existing
+ਜ਼ਬਾਨੀ	Hard	du,g0		added
+ਜ਼ਮਾਨਤ	Medium	g0,g3		added
+ਜ਼ਮਾਨਾ	Hard	du		existing
+ਜ਼ਮੀਨ	Medium	du,g0,g3,g5	p2	existing
+ਜ਼ਮੀਨੀ	Hard	g0,g5	p2,p5	added
+ਜ਼ਰੂਰ	Medium	pp		existing
+ਜ਼ਰੂਰਤ	Hard	pp	p5	existing
+ਜ਼ਰੂਰਤਮੰਦ	Hard	pp		existing
+ਜ਼ਰੂਰੀ	Medium	du,g0,g3,g2	p1,p2,p4,p5	existing
+ਜ਼ਹਿਰ	Medium	pp		existing
+ਜ਼ਾਲਮ	Medium	du		added
+ਜ਼ਿਆਦਾ	Medium	du,g0,g3,g2	p4,p5	existing
+ਜ਼ਿਮੀਂਦਾਰ	Hard	g3	p2	added
+ਜ਼ਿਲ੍ਹਾ	Hard	du,g0,g2,g5	p3,p5	existing
+ਜ਼ਿੰਦਗੀ	Hard	du,g2		existing
+ਜ਼ਿੰਦਾ	Hard	sk		existing
+ਜ਼ਿੰਮੇਵਾਰ	Hard	du,g0	p2	added
+ਜ਼ਿੰਮੇਵਾਰੀ	Hard	du,g0		existing
+ਜ਼ਿੱਦੀ	Hard	g0		added
+ਜ਼ੁਲਮ	Medium	du	p3	added
+ਜ਼ੋਰ	Easy	du,g0		existing
+ਜਾਂਚ	Easy	du,g0,g3,g2,g5	p5	added
+ਜਾਂਚਣਾ	Hard	g0		added
+ਜਾਂਬਾਜ਼	Hard	du		added
+ਜਾਇਜ਼	Medium	g0		added
+ਜਾਇਦਾਦ	Medium	du,g0,g3		added
+ਜਾਗਣਾ	Medium	du		added
+ਜਾਗਰੂਕ	Hard	du		added
+ਜਾਗਰੂਕਤਾ	Hard	g0,g2	p5	added
+ਜਾਣਕਾਰ	Medium	g0		added
+ਜਾਣਕਾਰੀ	Medium	du,g0,g3,g2,g5	p1,p4,p5	existing
+ਜਾਣਾ	Easy	du,g0,g2,g5,de	p1,p2,p3,p4,p5	existing
+ਜਾਣੂ	Medium	du,g0		added
+ਜਾਰੀ	Easy	du,g0,g3,g2	p2,p3,p4,p5	added
+ਜਾਲਸਾਜ਼ੀ	Hard	g0,g2		added
+ਜਿਊਣਾ	Medium	pc		existing
+ਜਿਲਦਸਾਜ਼ੀ	Hard	du,g0,g2		added
+ਜਿੱਤ	Easy	du,g0	p4	added
+ਜਿੱਤਣਾ	Medium	du	p5	added
+ਜੀਵਨੀ	Medium	g2	p6	existing
+ਜੀਵੰਤ	Medium	du		added
+ਜੁਰਮ	Easy	du,g0,g2		added
+ਜੁਰਮਾਨਾ	Medium	g0,g2		added
+ਜੁੜਨਾ	Medium	du,g0		added
+ਜੁੱਤੀ	Medium	du		added
+ਜੈਵਿਕ	Medium	g5	p2	added
+ਜੋਖਮ	Easy	du,g0,g3		added
+ਜੋਸ਼	Medium	du,g0		added
+ਜੋੜਨਾ	Easy	du,g0,g2,g5		added
+ਜੋੜਾ	Easy	g5	p1,p3,p5	added
+ਜੋੜੀ	Easy	g0	p5	added
+ਜੜ੍ਹ	Medium	du		added
+ਜੰਗਲ	Easy	g3	p1,p2	added
+ਜੰਗਲੀ	Medium	du	p3	added
+ਜੰਜੀਰ	Medium	g0		added
+ਜੰਤਰ	Medium	g0,g3,g2		added
+ਜੰਤਰੀ	Medium	du,g0,g2		added
+ਜੰਤੂ	Medium	du	p5	added
+ਝਗੜਾ	Easy	g0		added
+ਝਟਕਾ	Easy	du,g5		added
+ਝੁਕਾਅ	Medium	du,g0,g5		added
+ਝੁੰਡ	Medium	du	p4	added
+ਝੂਠਾ	Medium	du		added
+ਝੂਠੀ	Medium	g0,g2		added
+ਝੂਲਾ	Easy	pp	p5	existing
+ਝੌਂਪੜੀ	Hard	du		added
+ਝੰਡਾ	Medium	du,g0		existing
+ਟਾਲਣਾ	Medium	du,g0		added
+ਟਿਕਟ	Medium	du,g0,g2,de		added
+ਟਿਕਾਣਾ	Hard	g0,g5		existing
+ਟਿੱਪਣੀ	Hard	g0,g2		added
+ਟਿੱਪੀ	Medium	g2	p1	added
+ਟਿੱਬਾ	Medium	du		added
+ਟੀਕਾ	Easy	g0	p5	added
+ਟੀਚਾ	Easy	du,g5	p5	added
+ਟੁਕੜਾ	Medium	g2,g5		added
+ਟੇਢਾ	Easy	du	p2	added
+ਟੈਂਕ	Medium	g5	p4	added
+ਟੈਂਕੀ	Medium	g5		added
+ਟੈਂਡਰ	Medium	g0,g3		added
+ਟੈਕਸ	Easy	du,g0,g3	p2,p3	added
+ਟੈਸਟ	Easy	g5	p4,p5	added
+ਟੋਕਨ	Easy	g0		added
+ਟੋਕਰੀ	Medium	g0		added
+ਟੋਪੀ	Medium	du,g5,de		added
+ਟੋਲੀ	Easy	du,g0,g3	p3	added
+ਟੱਕਰ	Easy	g5	p1	added
+ਟੱਪਾ	Medium	du	p1	added
+ਟੱਬਰ	Medium	g0		added
+ਠਹਿਰਨਾ	Hard	du,g0		added
+ਠਾਣੇਦਾਰ	Hard	pp		existing
+ਠੇਕਾ	Easy	du,g0,g3,g2		added
+ਠੰਢ	Easy	du		existing
+ਠੰਢਾ	Easy	du		added
+ਠੱਗੀ	Medium	du		added
+ਡਰਾਈਵਰ	Medium	du,de	p5	added
+ਡਾਇਰੀ	Medium	g0		added
+ਡਾਕਟਰ	Easy	g0,de	p2,p4	added
+ਡਾਕਟਰੀ	Hard	du,g0,g2		added
+ਡਿਊਟੀ	Medium	g0,g3,de	p5	added
+ਡਿਗਰੀ	Medium	du,g0		added
+ਡਿਸਕ	Medium	g0,g2,g5	p2,p4,p5	added
+ਡੂੰਘਾ	Medium	du,g5		added
+ਡੈਸ਼	Easy	g2	p3	added
+ਡੋਰੀ	Medium	du,g5		added
+ਡੰਡਾ	Medium	du		added
+ਡੰਡੀ	Easy	du	p3	added
+ਡੱਬਾ	Easy	du		added
+ਢਲਾਣ	Easy	g3,g2,g5		added
+ਢਾਂਚਾ	Medium	g0,g3,g2,g5	p1	added
+ਢਿੱਡ	Medium	du	p1	added
+ਢਿੱਲ	Medium	g0		added
+ਢੁਆਈ	Medium	g0,g5		added
+ਢੱਕਣ	Medium	du,g2,g5		added
+ਤਕਨਾਲੋਜੀ	Hard	g2		added
+ਤਕਨੀਕ	Medium	g0,g3,g2,g5	p5	existing
+ਤਕਨੀਕੀ	Medium	g0,g3,g2,g5	p5	added
+ਤਕਰਾਰ	Medium	g0		added
+ਤਕੜਾ	Easy	du,g0		added
+ਤਣਾਅ	Easy	g0,g5		added
+ਤਨਖ਼ਾਹ	Medium	g0,g3		added
+ਤਬਦੀਲ	Medium	du,g3,g2		added
+ਤਬਦੀਲੀ	Medium	du,g0,g3,g5	p2,p5	existing
+ਤਬਾਦਲਾ	Medium	g0,g3,g5	p4	added
+ਤਬਾਹੀ	Medium	du,g0		added
+ਤਮਾਸ਼ਾ	Medium	du	p2	added
+ਤਰਕੀਬ	Medium	g0,g2		added
+ਤਰਜੀਹ	Medium	g0,g3		added
+ਤਰਤੀਬ	Medium	du,g0,g2	p5	added
+ਤਰਤੀਬਵਾਰ	Hard	g0	p2,p5	added
+ਤਰਨਾ	Easy	du		added
+ਤਰੀਕਾ	Medium	du,g0,g3,g2,g5		added
+ਤਰੁੱਟੀ	Hard	g0,g3,g2	p1,p5	added
+ਤਰੰਗ	Medium	du,g5	p5	added
+ਤਰੱਕੀ	Medium	g0,g3,g5		existing
+ਤਲਵਾਰ	Medium	du		added
+ਤਸਦੀਕ	Medium	du,g0		added
+ਤਸਵੀਰ	Easy	g0,g2	p3	added
+ਤਸੱਲੀ	Medium	du,g0		added
+ਤਹਿਸੀਲ	Hard	pp		existing
+ਤਾਕਤ	Easy	g5		added
+ਤਾਜ਼ਾ	Medium	du,g2		added
+ਤਾਨਾਸ਼ਾਹੀ	Hard	du		added
+ਤਾਰਾ	Easy	g0,g2	p2	added
+ਤਾਰੀਖ਼	Medium	pp		existing
+ਤਾਲਮੇਲ	Medium	g0,g3,g2,g5		added
+ਤਾਲਾਬੰਦੀ	Hard	g0,g3		added
+ਤਾਲਿਕਾ	Hard	g0,g2,g5		added
+ਤਿਆਗ	Medium	du,g0,g3		added
+ਤਿਆਗਣਾ	Hard	du,g0		added
+ਤਿਆਰ	Easy	du,g0,g3	p1,p2,p5	added
+ਤਿਆਰੀ	Medium	g2	p5	existing
+ਤਿਉਹਾਰ	Medium	pp	p5	existing
+ਤਿਕੋਣ	Medium	du,g5	p4	added
+ਤਿਜੋਰੀ	Hard	g0,g3		added
+ਤਿੰਨ	Easy	du,g0,g5,de	p1,p2,p3,p4,p5	added
+ਤਿੱਖੀ	Medium	du		added
+ਤੀਜਾ	Easy	g0	p2	added
+ਤੀਬਰ	Medium	du,g0		added
+ਤੀਬਰਤਾ	Medium	du,g0,g5		added
+ਤੁਪਕਾ	Medium	du	p5	added
+ਤੁਰਨਾ	Medium	du		added
+ਤੁਰੰਤ	Medium	g0,g3,g5	p1,p2	added
+ਤੁਲਨਾ	Medium	g0,g3,g2		added
+ਤੇਜ਼	Easy	du,g0,g2		added
+ਤੇਜ਼ੀ	Medium	du,g3,g2		added
+ਤੈਅ	Easy	pp	p3,p5	existing
+ਤੋਲਣਾ	Medium	g0	p5	added
+ਤੋੜਨਾ	Medium	du,g0,g3,g5		added
+ਤ੍ਰਿਕੋਣ	Hard	pp		existing
+ਤ੍ਰਿਭੁਜ	Hard	pp		existing
+ਤੰਗੀ	Medium	g0		added
+ਤੰਤਰ	Medium	g0,g3,g2,g5		added
+ਤੰਦਰੁਸਤ	Hard	du,g0	p2	added
+ਤੰਦਰੁਸਤੀ	Hard	g0		added
+ਤੱਕੜੀ	Medium	du		added
+ਤੱਥ	Easy	g0,g2		existing
+ਥਕਾਵਟ	Medium	g0		added
+ਥੱਲੇ	Medium	du,g0		added
+ਦਫ਼ਤਰ	Medium	g0,g3,g2		existing
+ਦਬਾਅ	Easy	du,g0,g5	p2	added
+ਦਰਖ਼ਤ	Medium	du		added
+ਦਰਖ਼ਾਸਤ	Hard	pp		existing
+ਦਰਜਾ	Easy	g0,g3,g2	p1,p5	added
+ਦਰਜਾਬੰਦੀ	Hard	g0,g5		added
+ਦਰਵਾਜ਼ਾ	Medium	g5	p5	added
+ਦਰਸ਼ਕ	Medium	du,g0,g2		added
+ਦਰਸ਼ਨ	Medium	du,g0		existing
+ਦਰਿਆ	Easy	du	p3,p5	added
+ਦਰੁਸਤ	Medium	du,g0		added
+ਦਲਾਲ	Easy	g0,g3,g2	p1	added
+ਦਲੀਲ	Medium	g0		added
+ਦਲੇਰ	Easy	du		added
+ਦਵਾਈ	Easy	du,g0	p5	added
+ਦਸਤਾਵੇਜ਼	Hard	g0,g3,g2	p1,p2,p4,p5	added
+ਦਸ਼ਮਲਵ	Medium	g2,g5	p5	added
+ਦਸ਼ਾ	Medium	g0,g2,g5		added
+ਦਾਅਵਾ	Medium	g0,g3		added
+ਦਾਅਵੇਦਾਰ	Hard	g0,g3		added
+ਦਾਇਰਾ	Medium	g0,g2,g5		added
+ਦਾਖ਼ਲ	Medium	g0		added
+ਦਾਗ਼	Medium	du		added
+ਦਾਣਾ	Easy	pp		existing
+ਦਾਤਾ	Easy	du,g0,g3	p2	added
+ਦਾਵਤ	Easy	du,g0		added
+ਦਾੜ੍ਹੀ	Hard	du		added
+ਦਿਆਲੂ	Medium	du,g0		added
+ਦਿਵਸ	Easy	g0	p3,p4,p5	added
+ਦਿਸ਼ਾ	Medium	g0,g2,g5	p1,p2,p4,p5	added
+ਦਿਹਾੜਾ	Hard	g3,g2		added
+ਦੀਵਾਰ	Medium	du,g5		added
+ਦੁਆਰ	Medium	g0,g3,g2,g5	p2	added
+ਦੁਕਾਨ	Medium	du,g3,g2		existing
+ਦੁਕਾਨਦਾਰ	Hard	pp	p5	existing
+ਦੁਨੀਆ	Medium	pp	p4,p5	existing
+ਦੁਪਹਿਰ	Medium	g0	p2,p4	existing
+ਦੁਪਹਿਰੇ	Hard	pp		existing
+ਦੁਰਉਪਯੋਗ	Hard	du,g0		added
+ਦੁਰਗੰਧ	Hard	du		added
+ਦੁਰਘਟਨਾ	Hard	du,g0,g5		added
+ਦੁਰਲੱਭ	Hard	g0,g3		added
+ਦੁਰਵਿਹਾਰ	Hard	du,g0		added
+ਦੁਹਰਾਈ	Medium	g0,g2		added
+ਦੁਹਰਾਉਣਾ	Hard	g0		existing
+ਦੁੱਖ	Easy	du,g0	p5	added
+ਦੂਜਾ	Easy	du	p1,p2,p3,p5	added
+ਦੂਰ	Easy	du,g0	p3,p5	existing
+ਦੂਰਦਰਸ਼ਨ	Hard	g2		existing
+ਦੂਰੀ	Easy	g0,g2,g5	p2,p3	existing
+ਦੇਖਣਾ	Easy	du		added
+ਦੇਖਭਾਲ	Medium	g0		added
+ਦੇਣਦਾਰ	Medium	g0,g3		added
+ਦੇਣਾ	Easy	du,g0,g3,g2,g5	p1,p3	existing
+ਦੇਰੀ	Medium	g0,g2,g5		added
+ਦੇਸੀ	Easy	du,g0,g3,g2	p1	added
+ਦੋਸਤ	Easy	du	p5	added
+ਦੋਸਤੀ	Medium	g0		added
+ਦੋਸ਼	Easy	du,g0,g5	p5	added
+ਦੋਸ਼ੀ	Medium	du,g0		added
+ਦੋਹਰਾ	Medium	g0,g3,g2		added
+ਦ੍ਰਿਸ਼	Hard	du,g0,g3	p5	existing
+ਦ੍ਰਿਸ਼ਟੀ	Hard	g0,g2,g5		existing
+ਦ੍ਰਿਸ਼ਟੀਕੋਣ	Hard	g0		existing
+ਦ੍ਰਿੜ੍ਹ	Hard	pp	p1	existing
+ਦੱਸਣਾ	Easy	du,g0	p3	existing
+ਧਮਾਕਾ	Medium	du,g0,g2		added
+ਧਰਮ	Easy	du	p2,p5	existing
+ਧਾਗਾ	Easy	g5		added
+ਧਾਤੂ	Medium	g3,g5		added
+ਧਾਰਨਾ	Medium	du,g0,g3,g2	p2	added
+ਧਾਰਮਿਕ	Medium	du,g0,g2	p2,p4	added
+ਧਾਰਾ	Easy	du,g0,g5	p2,p3,p5	added
+ਧਿਆਨ	Easy	du,g0	p2,p4,p5	existing
+ਧੁਨੀ	Easy	du,g5	p5	added
+ਧੁਰਾ	Medium	du,g2,g5		added
+ਧੁੰਦ	Medium	g5		added
+ਧੁੱਪ	Easy	du	p3	existing
+ਧੂੜ	Easy	g2,g5		existing
+ਧੋਖਾ	Easy	du		added
+ਧੋਬੀ	Easy	de		existing
+ਧੰਨਵਾਦ	Medium	g0		existing
+ਧੱਕਾ	Medium	g3		existing
+ਧੱਬਾ	Medium	du,g3		added
+ਨਕਦੀ	Medium	g0,g3		added
+ਨਕਲੀ	Easy	g0,g2	p3	added
+ਨਕਸ਼ਾ	Medium	g0,g2,g5		added
+ਨਕਾਰਾਤਮਕ	Hard	g0	p2	added
+ਨਗਰਪਾਲਿਕਾ	Hard	g0		added
+ਨਜ਼ਰ	Easy	du,g0,de	p5	added
+ਨਤੀਜਾ	Easy	g2	p2	existing
+ਨਦੀ	Easy	du	p1,p2,p3,p5	existing
+ਨਫ਼ਰਤ	Medium	du	p3	added
+ਨਫ਼ਾ	Medium	du	p2,p5	added
+ਨਮੂਨਾ	Medium	g0,g3,g2,g5		added
+ਨਰਮੀ	Medium	du,g0		added
+ਨਵਾਂ	Easy	du,g0,g3	p1,p3,p4	added
+ਨਵੀਨਤਮ	Hard	g0,g2		added
+ਨਹਿਰ	Easy	pp	p5	existing
+ਨਾਂਵ	Easy	du	p2,p3,p4	added
+ਨਾਂਹ	Easy	g0		added
+ਨਾਗਰਿਕ	Medium	du,g0	p5	existing
+ਨਾਜਾਇਜ਼	Hard	du,g0		added
+ਨਾਮਕਰਨ	Medium	du,g0	p2	added
+ਨਾਰਾਜ਼ਗੀ	Hard	g0		added
+ਨਾਲਾ	Easy	du,g5		added
+ਨਾਲੀ	Medium	du,g5		added
+ਨਾਸ਼ਤਾ	Medium	g0	p2	added
+ਨਿਕਾਸ	Medium	du,g0,g3,g2,g5	p2	added
+ਨਿਕਾਸੀ	Hard	g0,g3,g5		added
+ਨਿਕੰਮਾ	Hard	du,g0		added
+ਨਿਗਮ	Medium	g0,g3,g2	p5	added
+ਨਿਗਰਾਨ	Medium	g0	p5	added
+ਨਿਗਰਾਨੀ	Hard	g0,g2		added
+ਨਿਚੋੜ	Medium	du,g0		added
+ਨਿਡਰ	Easy	g0		added
+ਨਿਪਟਾਰਾ	Hard	g0,g3,g5		added
+ਨਿਪੁੰਨ	Hard	du,g0,g2		added
+ਨਿਪੁੰਨਤਾ	Hard	g0,g2		added
+ਨਿਭਾਉਣਾ	Hard	du,g0		added
+ਨਿਮਰ	Medium	du,g0		added
+ਨਿਮਰਤਾ	Medium	g0		existing
+ਨਿਯਤ	Medium	g0,g3		added
+ਨਿਯਮ	Easy	du,g0,g3,g2,g5	p1,p5	existing
+ਨਿਯਮਾਵਲੀ	Hard	du,g0,g2,g5		added
+ਨਿਯਮਿਤ	Medium	g0,g3		added
+ਨਿਯੁਕਤ	Hard	g0	p1,p5	added
+ਨਿਯੁਕਤੀ	Hard	g0		existing
+ਨਿਯੰਤਰਣ	Hard	g0,g3,g2,g5		added
+ਨਿਰਜੀਵ	Hard	du	p2	added
+ਨਿਰਣਾ	Medium	g0,g3		existing
+ਨਿਰਦਈ	Medium	du		added
+ਨਿਰਦੇਸ਼	Hard	g0,g3,g2,g5	p2,p4,p5	added
+ਨਿਰਦੇਸ਼ਕ	Hard	du,g0,g5		added
+ਨਿਰਦੇਸ਼ਨ	Hard	g0,g2,g5		added
+ਨਿਰਦੇਸ਼ਿਕਾ	Hard	g0,g2		added
+ਨਿਰਧਾਰਣ	Hard	g0,g3,g2,g5		added
+ਨਿਰਧਾਰਤ	Medium	g0	p1,p3,p5	added
+ਨਿਰਪੇਖ	Hard	du,g0,g3,g2		added
+ਨਿਰਪੱਖ	Hard	g0,g3,g5		added
+ਨਿਰਪੱਖਤਾ	Hard	g0,g2		added
+ਨਿਰਬਲ	Medium	du	p2	added
+ਨਿਰਭਰ	Medium	du,g5	p2	added
+ਨਿਰਮਾਣ	Medium	du,g0,g3,g2,g5	p3,p4	existing
+ਨਿਰਮਾਤਾ	Hard	du,g5		added
+ਨਿਰਯਾਤ	Medium	g0,g3	p1,p5	added
+ਨਿਰਾਦਰ	Medium	du,g0		added
+ਨਿਰੀਖਣ	Hard	g0,g2,g5		added
+ਨਿਰੰਤਰ	Medium	du,g0,g3	p4	existing
+ਨਿਰੰਤਰਤਾ	Hard	g0,g3,g2		added
+ਨਿਲਾਮੀ	Hard	g3		added
+ਨਿਵਾਰਣ	Hard	g0,g5		added
+ਨਿਵਾਸ	Medium	du,g0		existing
+ਨਿਵਾਸੀ	Hard	du,g0,g3		added
+ਨਿਵੇਕਲਾ	Hard	g0,g2		added
+ਨਿਵੇਸ਼	Hard	g0,g3,g2,g5	p2,p3,p4,p5	added
+ਨਿਸ਼ਚਿਤ	Hard	du,g0,g3,g2	p3,p5	added
+ਨਿਸ਼ਾਨਾ	Hard	du,g0		added
+ਨਿੰਦਾ	Medium	du,g0		added
+ਨਿੱਕਾ	Medium	g0	p6	added
+ਨਿੱਜੀ	Medium	du,g0,g3	p4,p5	added
+ਨੀਤੀ	Easy	g0,g3,g2,g5	p1,p3	added
+ਨੁਕਸਾਨ	Medium	g0,g3,g5	p2,p5	existing
+ਨੁਮਾਇਸ਼	Hard	g0,g2		added
+ਨੁਮਾਇੰਦਗੀ	Hard	du	p2	added
+ਨੂੰਹ	Medium	de	p2,p5	added
+ਨੇਤਾ	Easy	du,g0	p3,p5	added
+ਨੇੜੇ	Easy	du,g0	p1,p2,p3	added
+ਨੈਤਿਕ	Medium	g0,g3		added
+ਨੈੱਟਵਰਕ	Hard	g5	p4,p5	added
+ਨੋਟਿਸ	Medium	g0		added
+ਨੌਕਰ	Easy	du,g0	p1,p3	added
+ਨੌਕਰਾਣੀ	Hard	de	p3	added
+ਨੌਕਰੀ	Medium	g0,g3,de	p3	added
+ਨੱਥੀ	Medium	g0	p5	added
+ਨੱਬੇ	Medium	pp		existing
+ਪਛਤਾਵਾ	Medium	du	p1	added
+ਪਛਾਣ	Easy	g0,g2,de	p2,p5	existing
+ਪਤਲਾ	Easy	du,g2		added
+ਪਦਵੀ	Easy	du,g0,g2	p5	added
+ਪਦਾਰਥ	Easy	du,g0,g3,g5	p2	added
+ਪਰਉਪਕਾਰ	Hard	g2		added
+ਪਰਉਪਕਾਰੀ	Hard	du,g2		added
+ਪਰਖਣਾ	Medium	du		added
+ਪਰਚੀ	Medium	g0,g2		added
+ਪਰਦਾ	Easy	du,g3,g2,g5	p4	added
+ਪਰਦੇਸ	Medium	du		added
+ਪਰਮਾਣੂ	Medium	du,g0	p2	added
+ਪਰਮਿਟ	Medium	g0,g3		added
+ਪਰਵਾਸੀ	Hard	g0,g3		added
+ਪਰਵਾਹ	Medium	du,g0,g3,g2,g5		added
+ਪਰਹੇਜ਼	Medium	du	p3	added
+ਪਰਿਕਲਪਨਾ	Hard	g0,g3,g2,g5		added
+ਪਰਿਭਾਸ਼ਾ	Hard	g0,g2		added
+ਪਰਿਮਾਣ	Medium	g0,g3	p4	added
+ਪਰਿਯੋਜਨਾ	Hard	g0,g3,g2,g5	p1	added
+ਪਰਿਵਰਤਨ	Hard	du,g0,g3,g2,g5		added
+ਪਰਿਵਾਰ	Medium	du,g0,g3	p3,p5	existing
+ਪਰਿਵੇਸ਼	Hard	g0,g5		added
+ਪਰਿਸ਼ਦ	Hard	g0,g3,g5	p5	added
+ਪਰੇਡ	Easy	du		added
+ਪਰੇਸ਼ਾਨੀ	Hard	du,g0		added
+ਪਰੰਪਰਾ	Medium	g0,g5	p2,p5	existing
+ਪਰੰਪਰਾਗਤ	Hard	g0,g3		added
+ਪਲਟਣਾ	Medium	du,g3		added
+ਪਲਾਂਟ	Medium	g5	p1	added
+ਪਲੇਟ	Easy	g2,g5		added
+ਪਸ਼ੂ	Medium	du,g3		added
+ਪਸਾਰ	Easy	g0,g3,g5		added
+ਪਹਾੜ	Easy	du	p5,p6	existing
+ਪਹਾੜੀ	Medium	du	p2,p3,p6	added
+ਪਹਿਚਾਣ	Medium	pc	p1,p4,p5	existing
+ਪਹਿਨਣਾ	Medium	du		existing
+ਪਹਿਰਾ	Medium	g0		existing
+ਪਹਿਰਾਵਾ	Hard	pp		existing
+ਪਹਿਲ	Easy	g2		added
+ਪਹਿਲਵਾਨ	Hard	du	p5	added
+ਪਹਿਲਾ	Easy	du,g0,g2,g5,de	p1,p2,p3,p4,p5	added
+ਪਹੁੰਚ	Medium	du,g0,g2,g5	p1	added
+ਪਹੁੰਚਣਾ	Hard	du,g0		existing
+ਪਹੁੰਚਾਉਣਾ	Hard	du		added
+ਪਾਇਲ	Easy	du,g5		added
+ਪਾਈਪ	Easy	du,g5		added
+ਪਾਉਣਾ	Easy	du,g0,g3,g2,g5	p5	added
+ਪਾਠਕ	Easy	g2		added
+ਪਾਣੀ	Easy	du,g5	p2,p3,p4,p5	existing
+ਪਾਬੰਦ	Medium	du,g0		added
+ਪਾਬੰਦੀ	Hard	g0,de		added
+ਪਾਰਕ	Easy	du,g5		added
+ਪਾਰਕਿੰਗ	Hard	g5		added
+ਪਾਰਟੀ	Medium	g0	p1,p2,p5	added
+ਪਾਰੀ	Medium	g0,g3		added
+ਪਾਲਣਾ	Easy	du,g0	p1,p5	added
+ਪਾਲਾ	Easy	du	p1	added
+ਪਾਸਾ	Easy	g2,g5	p2,p4	added
+ਪਿਆਰ	Easy	du	p2,p5	added
+ਪਿਆਲਾ	Medium	du,g5		added
+ਪਿਛਲਾ	Medium	du,g0,g2,g5		added
+ਪਿਛਾਂਹ	Hard	du,g5		added
+ਪਿਛੇਤਰ	Medium	g0	p1,p3	added
+ਪਿਛੋਕੜ	Hard	du,g2		added
+ਪਿਤਾ	Easy	g0	p1,p3,p5	added
+ਪਿੰਡ	Easy	du,g0,g5,de	p2,p5	added
+ਪਿੰਨ	Medium	du,g0,g5		added
+ਪਿੱਛੇ	Medium	du,g0,g5,de	p2,p4	added
+ਪਿੱਠ	Medium	du,g0,g2,g5		added
+ਪਿੱਤਲ	Medium	du,g5		added
+ਪੀਣਾ	Easy	g0		added
+ਪੀਲਾ	Easy	du,g3	p2	added
+ਪੀੜਾ	Medium	du,g0		added
+ਪੀੜ੍ਹੀ	Hard	g0,g2	p5	added
+ਪੁਰਸਕਾਰ	Hard	g0,g3	p1,p3,p5	added
+ਪੁਰਾਣਾ	Medium	du,g0	p4	existing
+ਪੁਰਾਤਨ	Medium	du,g0,g2	p5	added
+ਪੁਰਾਲੇਖ	Hard	g0,g2		added
+ਪੁਸਤਕ	Easy	du,g0,g2	p3	existing
+ਪੁਸਤਕਾਲਾ	Hard	g0,g2		added
+ਪੁਸ਼ਟੀ	Hard	du,g0	p1	added
+ਪੁੱਛਗਿੱਛ	Hard	g0		added
+ਪੂਜਾ	Easy	du	p2	existing
+ਪੂਰਕ	Easy	g0,g3,g2,g5	p1	added
+ਪੂਰਨ	Easy	du,g0,g3,g2,g5	p2,p3,p5	existing
+ਪੂਰਬ	Easy	pp	p1,p2,p3,p5	existing
+ਪੂਰਬੀ	Medium	du,g5	p5	added
+ਪੂਰਵਅਨੁਮਾਨ	Hard	g0,g3		added
+ਪੂਰਾ	Easy	du,g0,g2	p1,p2,p3,p5,p6	existing
+ਪੂੰਜੀ	Medium	du,g0,g3,g5		added
+ਪੂੰਜੀਵਾਦ	Hard	du,g3		added
+ਪੇਂਡੂ	Medium	du,g3	p2,p5	added
+ਪੇਟੀ	Medium	du,g0,g2,g5		added
+ਪੇਟੈਂਟ	Hard	g0,g3,g2		added
+ਪੇਸ਼ਗੀ	Hard	g0,g3,g5	p5	added
+ਪੇਸ਼ਾ	Medium	du,g0,g3,g2		added
+ਪੈਕਿੰਗ	Medium	g0,g2		added
+ਪੈਦਲ	Easy	du,g0		added
+ਪੈਦਾਵਾਰ	Hard	g0,g3,g5		added
+ਪੈਨਸ਼ਨ	Medium	g0,g3		added
+ਪੈਮਾਨਾ	Medium	du,g0,g3,g5		added
+ਪੈਰਾ	Easy	g0,g2	p5	added
+ਪੈਰਾਗ੍ਰਾਫ	Hard	g0,g2		added
+ਪੋਸ਼ਕ	Medium	g0,g3	p4	added
+ਪੋਸ਼ਣ	Medium	du,g0,g3		added
+ਪੌਦਾ	Easy	du		added
+ਪ੍ਰਕਾਰ	Medium	du,g0,g2	p3,p4,p5	existing
+ਪ੍ਰਕਾਸ਼	Hard	du,g2,g5	p1,p5	existing
+ਪ੍ਰਕਾਸ਼ਕ	Hard	du,g2		added
+ਪ੍ਰਕਾਸ਼ਨ	Hard	du,g0,g2		added
+ਪ੍ਰਕਿਰਤੀ	Hard	g0	p5	existing
+ਪ੍ਰਕਿਰਿਆ	Hard	du,g0,g3,g2,g5	p1,p4,p5	existing
+ਪ੍ਰਗਟ	Medium	du,g0	p3,p4,p5	existing
+ਪ੍ਰਗਟਾਵਾ	Hard	g0,g2	p5	added
+ਪ੍ਰਗਤੀ	Hard	g0		existing
+ਪ੍ਰਚਲਿਤ	Hard	g0,g3		added
+ਪ੍ਰਚਾਰ	Hard	du,g0,g3,g2	p5	existing
+ਪ੍ਰਣਾਲੀ	Hard	du,g0,g3,g2,g5	p2,p5	added
+ਪ੍ਰਤਿਕੂਲ	Hard	g0,g3		added
+ਪ੍ਰਤਿਨਿਧੀ	Hard	g0,g3,g2		added
+ਪ੍ਰਤਿਭਾ	Hard	g0,g5		added
+ਪ੍ਰਤਿਸ਼ਠਾ	Hard	g0,g3		added
+ਪ੍ਰਤੀ	Hard	du,g0,g3,g2	p3,p4,p5	added
+ਪ੍ਰਤੀਕ	Hard	g0,g3,g2,g5		existing
+ਪ੍ਰਤੀਨਿਧੀ	Hard	g0		existing
+ਪ੍ਰਤੀਬਿੰਬ	Hard	g5	p2,p5	added
+ਪ੍ਰਤੀਯੋਗੀ	Hard	sk		existing
+ਪ੍ਰਤੀਰੋਧ	Hard	g5	p1	added
+ਪ੍ਰਤੀਸ਼ਤ	Hard	pp	p1,p2,p5	existing
+ਪ੍ਰਤੱਖ	Hard	g0,g3	p3,p5	existing
+ਪ੍ਰਥਾ	Medium	g0,g3	p3,p4	added
+ਪ੍ਰਦਰਸ਼ਨ	Hard	g0,g2,g5	p4	existing
+ਪ੍ਰਦਰਸ਼ਨੀ	Hard	pp		existing
+ਪ੍ਰਦੂਸ਼ਣ	Hard	g0,g5	p2	existing
+ਪ੍ਰਦੇਸ਼	Hard	du,g0,g3	p1,p2,p4,p5	existing
+ਪ੍ਰਧਾਨ	Medium	g0,g3,g2	p1,p5	existing
+ਪ੍ਰਧਾਨਗੀ	Hard	g0	p2	existing
+ਪ੍ਰਬੰਧ	Hard	g0,g3,g2,g5		existing
+ਪ੍ਰਬੰਧਕ	Hard	du,g0,g3,g2,g5		existing
+ਪ੍ਰਬੰਧਕੀ	Hard	g0		existing
+ਪ੍ਰਬੰਧਨ	Hard	du,g0,g3,g2,g5	p5	existing
+ਪ੍ਰਭਾਵ	Medium	du,g0,g3,g2,g5	p5	existing
+ਪ੍ਰਭਾਵੀ	Hard	g0,g3,g2,g5		added
+ਪ੍ਰਮਾਣ	Hard	du,g0,g3	p5	existing
+ਪ੍ਰਮਾਣਿਕ	Hard	du,g0	p5	added
+ਪ੍ਰਮਾਣਿਕਤਾ	Hard	du		replacement
+ਪ੍ਰਮਾਣੀਕਰਨ	Hard	du,g0		added
+ਪ੍ਰਮੁੱਖ	Hard	du,g0,g3		existing
+ਪ੍ਰਯਾਸ	Hard	pp		existing
+ਪ੍ਰਯੋਗ	Hard	du,g0,g5		existing
+ਪ੍ਰਯੋਜਨ	Hard	du,g0		added
+ਪ੍ਰਵਾਨਗੀ	Hard	du,g0,g2,g5		added
+ਪ੍ਰਵਿਰਤੀ	Hard	du,g0,g3,g5		added
+ਪ੍ਰਵੀਣਤਾ	Hard	du,g0,g5		added
+ਪ੍ਰਵੇਸ਼	Hard	du,g0,g3,g2,g5		existing
+ਪ੍ਰਸਤਾਵ	Hard	du,g0		existing
+ਪ੍ਰਸਤੁਤੀ	Hard	pp		existing
+ਪ੍ਰਸ਼ਨ	Medium	g0,g2	p1,p2,p3,p4,p5	existing
+ਪ੍ਰਸ਼ਨਾਵਲੀ	Hard	g0,g3,g2		existing
+ਪ੍ਰਸ਼ਾਸਕ	Hard	g0,g2		added
+ਪ੍ਰਸ਼ਾਸਕੀ	Hard	g0	p5	existing
+ਪ੍ਰਸ਼ਾਸਨ	Hard	g0,g2	p2	existing
+ਪ੍ਰਸ਼ਾਸਨਿਕ	Hard	g0,g3,g2,g5		added
+ਪ੍ਰਸ਼ੰਸਾ	Hard	du,g0	p2,p3	added
+ਪ੍ਰਸਾਰਣ	Hard	g0,g3,g5		added
+ਪ੍ਰਸਿੱਧ	Hard	du,g0	p4,p5	existing
+ਪ੍ਰਸਿੱਧੀ	Hard	g0		added
+ਪ੍ਰਸੰਗ	Hard	g0,g2		existing
+ਪ੍ਰਾਚੀਨ	Hard	du,g0	p1,p2,p3	existing
+ਪ੍ਰਾਣ	Medium	du		existing
+ਪ੍ਰਾਪਤ	Medium	du,g0,g3,g5	p1,p2,p4,p5	existing
+ਪ੍ਰਾਪਤੀ	Hard	du,g0,g3,g2,g5	p3	existing
+ਪ੍ਰਿੰਟਰ	Hard	g2	p4	added
+ਪ੍ਰਿੰਸੀਪਲ	Hard	g0		added
+ਪ੍ਰੀਖਿਆ	Hard	g0,g3	p1,p5	existing
+ਪ੍ਰੀਮੀਅਮ	Hard	g0,g3		added
+ਪ੍ਰੇਮ	Medium	du		existing
+ਪ੍ਰੇਰਕ	Hard	g3,g5		added
+ਪ੍ਰੇਰਣਾ	Hard	g3,g2,g5		existing
+ਪ੍ਰੋਗਰਾਮ	Hard	g0,g3,g2,g5	p2,p4,p5	existing
+ਪ੍ਰੋਜੈਕਟ	Hard	g3,g5	p1	added
+ਪ੍ਰੋਤਸਾਹਨ	Hard	g0,g3,g5		added
+ਪੜਤਾਲ	Medium	du,g0,g3,g2		existing
+ਪੜਾਅ	Easy	g0,g3,g2,g5	p5	added
+ਪੜ੍ਹਨ	Medium	du,g0,g2	p1,p5	existing
+ਪੜ੍ਹਨਾ	Medium	g0	p5	existing
+ਪੜ੍ਹਾਈ	Medium	g0,de	p5	existing
+ਪੰਕਤੀ	Medium	du,g0,g2		added
+ਪੰਚਾਇਤ	Medium	pp	p5	existing
+ਪੰਜਾਬ	Easy	pp	p1,p2,p3,p4,p5	existing
+ਪੰਜਾਬੀ	Medium	g0,g3,g2,g5,de	p1,p2,p3,p5	existing
+ਪੰਜੀਕਰਨ	Hard	g0,g2		added
+ਪੰਦਰਵਾੜਾ	Hard	g0		added
+ਪੰਨਾ	Easy	g0,g2	p2	existing
+ਪੱਕਾ	Easy	du,g0,g3,g2,de	p2,p4	existing
+ਪੱਖਪਾਤ	Medium	du,g0	p2	added
+ਪੱਖਾ	Medium	g5		added
+ਪੱਛਮੀ	Medium	du	p1,p2,p5	added
+ਪੱਟੀ	Medium	du,g0,g3,g2,g5	p2	added
+ਪੱਤਰ	Easy	du,g0,g3,g2	p1,p5	existing
+ਪੱਤਰਕਾਰ	Hard	g0		added
+ਪੱਤਾ	Easy	du,g2		added
+ਪੱਥਰ	Easy	du,g5	p2,p3,p5	added
+ਪੱਧਤੀ	Medium	du,g0,g2,g5		added
+ਪੱਧਰ	Easy	du,g0,g3,g2,g5	p2,p5	added
+ਫ਼ਕੀਰ	Medium	pp		existing
+ਫ਼ਰਕ	Easy	pp		existing
+ਫ਼ਰਜ਼	Medium	pp		existing
+ਫ਼ਰਵਰੀ	Hard	pp		existing
+ਫ਼ਸਲ	Easy	pp	p5	existing
+ਫ਼ਾਇਦਾ	Medium	pp		existing
+ਫ਼ਾਇਦੇਮੰਦ	Hard	pp		existing
+ਫ਼ਿਲਮ	Medium	pp		existing
+ਫ਼ੀਸ	Medium	du		existing
+ਫ਼ੈਸਲਾ	Medium	pp		existing
+ਫ਼ੌਜ	Medium	pp		existing
+ਫਾਰਮ	Easy	g0,g3,g2	p1	added
+ਫਾਰਮੂਲਾ	Hard	g5	p3	added
+ਫਾਰਮੈਟ	Medium	g0,g2	p3	added
+ਫੀਤਾ	Medium	du,g0		added
+ਫੁਟਬਾਲ	Medium	du	p3	added
+ਫੁਰਸਤ	Medium	g0,g3		added
+ਫੁੱਲ	Easy	du,g2		added
+ਫੇਰੀ	Medium	g0		added
+ਫੈਕਟਰੀ	Hard	g0,g3,g5		added
+ਫੈਲਾਅ	Medium	du,g5		added
+ਫੈਲਾਉਣਾ	Hard	du,g5		added
+ਫੋਟੋ	Easy	du,g0		added
+ਬਕਾਇਆ	Medium	g0,g3,g2		added
+ਬਚਣਾ	Easy	du,g0,g3		added
+ਬਚਾਅ	Easy	du		added
+ਬਚਾਉਣਾ	Medium	du		added
+ਬਜ਼ੁਰਗ	Hard	du		added
+ਬਣਤਰ	Easy	g0,g3,g2,g5		added
+ਬਣਾਉਣਾ	Medium	du,g0,g3,g2,g5	p2	existing
+ਬਦਨਾਮੀ	Medium	du,g0		added
+ਬਦਲਣਾ	Medium	du,g0		added
+ਬਦਲਾਅ	Medium	g0,g2		added
+ਬਦਲੀ	Medium	du,g0,g3,g2		added
+ਬਨਸਪਤੀ	Medium	g5	p3	added
+ਬਰਤਨ	Easy	g0		added
+ਬਰਫ਼	Easy	du		added
+ਬਰਬਾਦੀ	Medium	du,g0,g3		added
+ਬਰਾਬਰ	Easy	du	p2,p3,p4,p5	added
+ਬਰਾਬਰੀ	Medium	du,g0,g2	p1,p4	added
+ਬਰੀਕ	Medium	du,g5		added
+ਬਸਤੀ	Medium	g0		added
+ਬਹਾਦਰ	Easy	du	p1,p2,p3	existing
+ਬਹਾਨਾ	Medium	g0		added
+ਬਹਿਣਾ	Medium	pc		existing
+ਬਹਿਸ	Medium	g0		existing
+ਬਹੁਮਤ	Medium	g0	p2	added
+ਬਹੁਵਚਨ	Medium	du	p2	added
+ਬਾਈਕਾਟ	Medium	du,g0		added
+ਬਾਕੀ	Easy	du,g0,g3	p2,p3,p5	added
+ਬਾਣੀ	Easy	pp	p1,p2,p3	existing
+ਬਾਰਿਸ਼	Hard	g5		added
+ਬਾਲਣ	Easy	g0,g5		added
+ਬਾਲਪਣ	Medium	g0,g2		added
+ਬਾਹਰ	Easy	du,g0,g2	p1,p3	added
+ਬਾਹਰੀ	Medium	du,g0,g3,g2,g5	p1,p4	added
+ਬਿਆਨ	Easy	g0,g2		added
+ਬਿਜਲੀ	Medium	du,g0,g3,g2,g5	p2,p5	existing
+ਬਿਮਾਰ	Easy	du	p2	added
+ਬਿਮਾਰੀ	Medium	g0	p2,p5	added
+ਬਿਰਖ	Medium	du,g2		added
+ਬਿਰਤਾਂਤ	Hard	g0	p5	added
+ਬਿਲਕੁਲ	Medium	du,g0	p1,p2,p3	added
+ਬਿੰਦੀ	Medium	g2	p1	added
+ਬਿੰਦੂ	Medium	du,g3,g2,g5	p1,p5	added
+ਬਿੱਲੀ	Medium	du		existing
+ਬੀਮਾ	Easy	g0,g3	p2	added
+ਬੁਢਾਪਾ	Medium	du		added
+ਬੁਣਾਈ	Medium	g5		existing
+ਬੁਨਿਆਦੀ	Hard	g0,g3,g2	p1,p5	added
+ਬੁਰਾਈ	Medium	du		added
+ਬੁਲਾਉਣਾ	Hard	du,g0		added
+ਬੁੱਧੀ	Medium	du,g2	p1,p3	existing
+ਬੁੱਧੀਮਾਨ	Hard	du	p1	existing
+ਬੂਟਾ	Medium	du,g0,g5		added
+ਬੂੰਦ	Medium	du,g5		added
+ਬੇਈਮਾਨੀ	Hard	du		added
+ਬੇਕਦਰੀ	Hard	du		added
+ਬੇਕਾਰ	Medium	g0,g3		added
+ਬੇਤਰਤੀਬੀ	Hard	du,g0,g3,g2		added
+ਬੇਤੁਕਾ	Hard	du,g0		added
+ਬੇਧਿਆਨੀ	Hard	du		added
+ਬੇਨਤੀ	Easy	g0	p4	added
+ਬੇਪਰਵਾਹੀ	Hard	du		added
+ਬੇਰੁਜ਼ਗਾਰੀ	Hard	g0,g3		added
+ਬੇਲੋੜਾ	Medium	g0,g5		added
+ਬੇੜਾ	Easy	g0,g3		added
+ਬੇੜੀ	Easy	du,g0		added
+ਬੈਂਕ	Easy	du,g0,g3,g2	p1,p3,p4,p5	added
+ਬੈਂਕਿੰਗ	Hard	du,g0,g3		added
+ਬੈਂਚ	Medium	du,g0		added
+ਬੈਠਕ	Easy	g0		added
+ਬੋਤਲ	Easy	du,de		added
+ਬੋਨਸ	Easy	g0,g3		added
+ਬੋਲਣਾ	Easy	du,g0		existing
+ਬੋਹੜ	Easy	du		added
+ਬ੍ਰਹਿਮੰਡ	Hard	pp		existing
+ਬੰਜਰ	Medium	g0,g3		added
+ਬੰਦ	Easy	du,g0,g2,g5	p1,p2	existing
+ਬੰਦਰਗਾਹ	Hard	du,g0,g3		added
+ਬੰਦਾ	Easy	du,de	p1,p2,p3,p6	existing
+ਬੰਦੂਕ	Medium	du,g0		existing
+ਬੰਦੋਬਸਤ	Hard	g0,g3		added
+ਬੰਧਨ	Medium	du,g0,g3,g5		added
+ਬੰਨ੍ਹ	Hard	du		added
+ਬੰਨ੍ਹਣਾ	Hard	du,g0		added
+ਬੱਚਤ	Medium	g0,g3		existing
+ਬੱਚਾ	Easy	pp		existing
+ਭਟਕਣਾ	Medium	du		added
+ਭਰਤੀ	Medium	du,g0		added
+ਭਰਨਾ	Easy	du,g0,g3,g5	p2	added
+ਭਰਪਾਈ	Medium	g0,g3		added
+ਭਰਪੂਰ	Medium	du,g0		added
+ਭਰੋਸਾ	Medium	du,g0		added
+ਭਰੋਸੇਯੋਗ	Hard	du,g0	p5	added
+ਭਲਾਈ	Easy	du,g0,g3		added
+ਭਵਿੱਖ	Medium	g0,g3	p2	added
+ਭਾਂਡਾ	Medium	du,g0,g5		added
+ਭਾਈਵਾਲ	Medium	du,g0,g3		added
+ਭਾਫ਼	Medium	du,g5		added
+ਭਾਰਤੀ	Medium	du,g0,g2	p1,p2,p3,p4,p5	added
+ਭਾਰੀ	Easy	du,g0,g3		added
+ਭਾਲੂ	Medium	du,g5		added
+ਭਾਵਨਾ	Medium	g0,g2		added
+ਭਾਸ਼ਣ	Medium	du,g0		added
+ਭਾਸ਼ਾ	Easy	du,g0,g2	p1,p2,p3,p5	added
+ਭਾੜਾ	Easy	g0,g3	p1	added
+ਭਿੰਨ	Medium	g0,g5	p5	added
+ਭਿੰਨਤਾ	Hard	du,g0,g3,g2,g5		added
+ਭੁਗਤਾਨ	Medium	g0,g3,g2	p1,p5	added
+ਭੁਜਾ	Medium	g5	p2,p5	added
+ਭੁੱਖ	Medium	g0		added
+ਭੁੱਲ	Easy	du,g0	p1,p2	added
+ਭੂਗੋਲ	Medium	pp		existing
+ਭੂਗੋਲਿਕ	Hard	g3,g2		added
+ਭੂਚਾਲ	Medium	du		existing
+ਭੂਮਿਕਾ	Medium	g0,g2	p2,p5	existing
+ਭੂਮੀ	Medium	du,g0,g3,g2,g5	p4,p5	existing
+ਭੇਜਣਾ	Medium	g0,g3,g2		added
+ਭੈੜਾ	Easy	du,g0		added
+ਭੋਜਨ	Easy	du,g0		existing
+ਭ੍ਰਿਸ਼ਟਾਚਾਰ	Hard	g0,g3		added
+ਭੰਡਾਰ	Medium	du,g0,g3,g2,g5		added
+ਭੰਡਾਰਨ	Hard	g3,g2,g5		added
+ਭੱਠੀ	Medium	g0,g5		existing
+ਭੱਤਾ	Easy	du,g0,g3		added
+ਮਕਸਦ	Easy	du,g5		added
+ਮਕਾਨ	Easy	du,g0,g3		added
+ਮਖੌਲ	Easy	du	p3	added
+ਮਛੇਰਾ	Medium	du		added
+ਮਜਬੂਰੀ	Hard	g0		added
+ਮਜ਼ਦੂਰ	Medium	g0,g3		existing
+ਮਜ਼ਦੂਰੀ	Hard	g0,g3		added
+ਮਜ਼ਬੂਤ	Medium	du,g0,g3		added
+ਮਜ਼ਬੂਤੀ	Hard	du,g0		added
+ਮਤਲਬ	Easy	g0	p4	added
+ਮਧਾਣੀ	Medium	pp		existing
+ਮਨਜ਼ੂਰ	Hard	du,g0		existing
+ਮਨਜ਼ੂਰੀ	Hard	g0,de	p4	added
+ਮਨਾਉਣਾ	Medium	g0		added
+ਮਨੁੱਖ	Medium	du,g0,g3	p3,p5	existing
+ਮਨੋਬਲ	Medium	g0		added
+ਮਨੋਰਥ	Medium	du,g3		added
+ਮਨੋਰੰਜਨ	Hard	du,g0,g3		added
+ਮਨੋਹਰ	Medium	du		added
+ਮਰਜ਼ੀ	Medium	du,de		added
+ਮਲਕੀਅਤ	Hard	g0,g3		added
+ਮਸਲਾ	Easy	g0		added
+ਮਸ਼ਵਰਾ	Medium	g0	p2	added
+ਮਸ਼ਹੂਰ	Hard	pp	p3,p5	existing
+ਮਸ਼ਾਲ	Medium	du		added
+ਮਸ਼ੀਨ	Medium	du,g0,g2,g5	p5	added
+ਮਹਾਸਭਾ	Medium	g0	p1	added
+ਮਹਿਕ	Medium	du		existing
+ਮਹਿਕਮਾ	Hard	g0		existing
+ਮਹਿਮਾਨ	Medium	g0	p1	existing
+ਮਹਿਲਾ	Medium	du	p1,p5	added
+ਮਹਿਸੂਸ	Hard	du,g0		existing
+ਮਹਿੰਗਾ	Medium	pp		existing
+ਮਹਿੰਗਾਈ	Hard	g0,g3,g5		added
+ਮਹੀਨਾ	Medium	pp	p1	existing
+ਮਹੀਨਾਵਾਰ	Hard	g0		added
+ਮਹੱਤਤਾ	Medium	pp		existing
+ਮਹੱਤਵ	Easy	g0	p2	existing
+ਮਹੱਤਵਪੂਰਨ	Hard	g0	p2,p4,p5	existing
+ਮਾਝੀ	Easy	de	p2	added
+ਮਾਡਲ	Easy	g0,g5		added
+ਮਾਣ	Easy	du,g0,de	p5,p6	existing
+ਮਾਤਰਾ	Easy	g0,g3,g2,g5	p1,p5	added
+ਮਾਤਾ	Easy	g0,g5	p2,p5	added
+ਮਾਧਿਅਮ	Medium	g0,g3,g2	p5	added
+ਮਾਨਕ	Easy	g0,g3,g2,g5		added
+ਮਾਨਕੀਕਰਨ	Hard	g0,g3		added
+ਮਾਨਤਾ	Medium	du,g0,g3,g2	p2,p5	added
+ਮਾਨਸਿਕ	Medium	du,g0,g2	p5	added
+ਮਾਪਦੰਡ	Hard	g3,g2		added
+ਮਾਮਲਾ	Medium	du,g0		added
+ਮਾਰਗ	Easy	du,g0,g2,g5	p2	added
+ਮਾਲਕ	Easy	g0,g3	p1,p3,p5	added
+ਮਾਲੀ	Easy	g0		added
+ਮਾਲੀਆ	Medium	g0,g3	p2,p5	added
+ਮਾਸਿਕ	Medium	du,g0		added
+ਮਾਹਰ	Easy	du,g2		added
+ਮਾਹੌਲ	Medium	du,g0		added
+ਮਾੜਾ	Easy	du		added
+ਮਿਆਦ	Easy	du,g0,g3,g5	p1,p5	added
+ਮਿਆਰ	Medium	g0,g3,g5		added
+ਮਿਆਰੀ	Medium	g0,g3,g2		added
+ਮਿਟਾਉਣਾ	Hard	g2	p4	added
+ਮਿਣਤੀ	Medium	du,g2		added
+ਮਿਤੀ	Medium	g0,g3,g2		added
+ਮਿਲਣਾ	Medium	du,g0	p5	added
+ਮਿਲਾਉਣਾ	Hard	du,g5	p5	added
+ਮਿਲਾਵਟ	Hard	du,g0,g5		added
+ਮਿਸਤਰੀ	Medium	du,g0,g5	p3	added
+ਮਿਸਲ	Medium	g0,g2	p1,p3	added
+ਮਿਸ਼ਰਣ	Hard	du,g5		added
+ਮਿਸਾਲ	Medium	du		existing
+ਮਿਹਨਤ	Medium	g0		existing
+ਮਿਹਨਤਾਨਾ	Hard	g0,g3		added
+ਮਿਹਨਤੀ	Medium	g0	p1	added
+ਮਿੰਟ	Easy	g0,g3	p1,p2,p3,p4,p5	added
+ਮਿੱਟੀ	Medium	du,g5	p2,p4,p5	existing
+ਮਿੱਠਾ	Medium	pp		existing
+ਮਿੱਤਰਤਾ	Hard	du,g0		existing
+ਮੀਟਰ	Easy	g5	p1,p2,p3,p4	added
+ਮੀਡੀਆ	Medium	g0,g2		added
+ਮੁਅੱਤਲੀ	Hard	g0		added
+ਮੁਆਫ਼ੀ	Hard	du		existing
+ਮੁਆਵਜ਼ਾ	Hard	g0,g3,g5	p1	added
+ਮੁਕਤੀ	Medium	g0,g3		added
+ਮੁਕਾਬਲਾ	Medium	du,g0,g3,g5	p5	existing
+ਮੁਕੰਮਲ	Medium	g5	p5	added
+ਮੁਕੱਦਮਾ	Hard	g0		existing
+ਮੁਖੀ	Medium	g0,g3,g2	p1,p5	added
+ਮੁਦਰਾ	Medium	du,g0,g3	p1	added
+ਮੁਨਸ਼ੀ	Hard	du		added
+ਮੁਨਾਫ਼ਾ	Hard	g3	p2	added
+ਮੁਨੀਮ	Medium	du,g0		added
+ਮੁਫ਼ਤ	Medium	g3,de		added
+ਮੁਰੰਮਤ	Medium	g0,g2		added
+ਮੁਲਜ਼ਮ	Medium	du		added
+ਮੁਲਤਵੀ	Hard	g0,g3		added
+ਮੁਲਾਂਕਣ	Hard	g0,g3,g2,g5	p2,p3	existing
+ਮੁਲਾਕਾਤ	Hard	g0,g2		existing
+ਮੁਲਾਜ਼ਮ	Hard	g0		added
+ਮੁਸ਼ਕਲ	Medium	du,g0,g5		added
+ਮੁਸੀਬਤ	Medium	g0	p1	added
+ਮੁਹਾਵਰਾ	Hard	du,g2	p1,p2,p3,p5,p6	added
+ਮੁਹੱਬਤ	Hard	pp		existing
+ਮੁੜਨਾ	Medium	du,g0		added
+ਮੁੰਡਾ	Medium	du		added
+ਮੁੱਖ	Easy	du,g0,g2,g5	p1,p2,p3,p4,p5	added
+ਮੁੱਠੀ	Hard	g3		added
+ਮੁੱਢਲਾ	Hard	du,g3		existing
+ਮੁੱਢਲੀ	Hard	g0	p3,p5	added
+ਮੁੱਦਾ	Medium	g0,g2		added
+ਮੁੱਲ	Easy	g0,g3,g2,g5,de	p4,p5,p6	added
+ਮੂਰਖ	Easy	du	p3	existing
+ਮੂਰਤ	Medium	g0,g3		existing
+ਮੂਰਤੀ	Medium	du,g5		existing
+ਮੂਲ	Easy	du,g0,g3,g2,g5	p1,p2,p3,p5	existing
+ਮੇਜ਼	Easy	g0,g2	p5	added
+ਮੇਲਾ	Easy	g0	p1,p2,p5	added
+ਮੈਂਬਰ	Medium	du,g0,g2,g5	p2,p5	added
+ਮੈਂਬਰਸ਼ਿਪ	Hard	g3,g2		added
+ਮੈਦਾਨ	Easy	du,g5	p4	added
+ਮੈਨੇਜਰ	Medium	du	p4	added
+ਮੋਟਾਈ	Medium	g5	p4	added
+ਮੋਢਾ	Easy	du		added
+ਮੋਮਬੱਤੀ	Hard	du,g5		added
+ਮੋਰੀ	Medium	du,g2,g5		added
+ਮੋਹਰ	Easy	g0,g2,g5		added
+ਮੋਹਰੀ	Medium	du,g0,g3	p1	added
+ਮੋੜਨਾ	Medium	du,g0,g5		added
+ਮੌਖਿਕ	Medium	g0		added
+ਮੌਜੂਦ	Medium	du	p1,p5	existing
+ਮੌਜੂਦਾ	Medium	g0,g2,g5	p2,p3	added
+ਮੌਲਿਕ	Medium	du,g0,g2	p4,p5	existing
+ਮੌਸਮ	Easy	du,g0	p4	added
+ਮੰਗ	Easy	du,g0,g3,g5,de	p2,p4	existing
+ਮੰਗਣਾ	Medium	du,g0		added
+ਮੰਜ਼ਿਲ	Hard	g0,g2,g5		existing
+ਮੰਡਲ	Easy	du,g0,g3,g2,g5	p2,p3	added
+ਮੰਡਲੀ	Medium	du		added
+ਮੰਡੀ	Easy	g3		added
+ਮੰਤਰੀ	Medium	g0	p5	existing
+ਮੰਤਵ	Medium	du,g0,g3,g2		added
+ਮੰਦੀ	Medium	g0,g3		added
+ਮੰਨਣਾ	Medium	du,g0	p5	added
+ਮੱਕੀ	Medium	du	p4,p5	existing
+ਮੱਖਣ	Medium	du		added
+ਮੱਛੀ	Medium	du,g0	p1	existing
+ਮੱਠਾ	Medium	du		added
+ਮੱਥਾ	Easy	du		added
+ਮੱਧਮ	Medium	du,g5		added
+ਯਕੀਨ	Medium	g0		added
+ਯਾਤਰਾ	Easy	du,g0,g5	p5	added
+ਯਾਤਰੀ	Medium	g0		added
+ਯਾਦਦਾਸ਼ਤ	Hard	du,g2		added
+ਯੁੱਧ	Medium	g0,g3	p2,p3,p5	added
+ਯੂਨੀਅਨ	Hard	g0,g3	p2,p3,p5	added
+ਯੂਨੀਵਰਸਿਟੀ	Hard	du,g0	p5	added
+ਯੋਗਤਾ	Easy	du,g0,g3,g5	p5	added
+ਯੋਗਦਾਨ	Medium	g0	p1,p2,p3,p5	added
+ਯੋਜਨਾ	Easy	du,g0,g3,g2,g5	p4,p5	added
+ਯੋਧਾ	Easy	du	p2,p5	added
+ਯੰਤਰ	Medium	du,g2,g5		added
+ਰਖਵਾਲੀ	Hard	du,g0		added
+ਰਚਨਾ	Easy	du,g0,g3,g2,g5	p1,p2,p3,p5	existing
+ਰਜ਼ਾਮੰਦੀ	Hard	du,g0,g3		existing
+ਰਜਿਸਟਰ	Medium	du,g0,g2,g5	p4	added
+ਰਜਿਸਟਰੀ	Hard	g0		added
+ਰਣਨੀਤੀ	Hard	g0		added
+ਰਫ਼ਤਾਰ	Medium	g2		added
+ਰਮਣੀਕ	Medium	du		added
+ਰਵਾਨਗੀ	Medium	g0		added
+ਰਵਾਨਾ	Easy	g2	p2	added
+ਰਵੱਈਆ	Medium	du,g0,g2		added
+ਰਸਤਾ	Easy	du,g0,g2,g5	p3,p4	added
+ਰਸਾਲਾ	Medium	g0,g2		added
+ਰਸੀਦ	Easy	du,g0		added
+ਰਹਿਣਯੋਗ	Hard	g0,g3		added
+ਰਹਿਣਾ	Easy	du,g0,g5	p2	existing
+ਰਹਿਨੁਮਾਈ	Hard	du,g0		added
+ਰਹਿਮ	Medium	g0		existing
+ਰਾਖਵਾਂਕਰਨ	Hard	g0		added
+ਰਾਜਧਾਨੀ	Hard	du,g0	p5	added
+ਰਾਜਨੀਤਿਕ	Hard	du,g0	p2,p5	added
+ਰਾਜਨੀਤੀ	Hard	g0	p2	added
+ਰਾਣੀ	Medium	pp		existing
+ਰਾਸ਼ਟਰ	Medium	g0,g3	p1	added
+ਰਾਸ਼ਟਰਪਤੀ	Hard	g0	p3,p4,p5	added
+ਰਾਸ਼ਟਰੀ	Hard	g0,g3,g2	p1,p2	added
+ਰਾਸ਼ੀ	Medium	du,g0,g3	p3,p5	added
+ਰਾਹਤ	Easy	g0,g3	p5	added
+ਰਿਆਇਤ	Medium	g0,g3		added
+ਰਿਆਸਤ	Medium	du	p3,p5	added
+ਰਿਕਾਰਡ	Medium	du,g0,g2,g5	p5	added
+ਰਿਪੋਰਟ	Medium	g0,g2,g5	p2	added
+ਰਿਸ਼ਤੇਦਾਰ	Hard	g0	p1	added
+ਰਿਸ਼ਵਤ	Hard	g0		added
+ਰਿਹਾਇਸ਼	Hard	g0		added
+ਰਿਹਾਇਸ਼ੀ	Hard	g0		added
+ਰੁਕਾਵਟ	Medium	du,g0,g5	p5	added
+ਰੁਚੀ	Medium	du		added
+ਰੁਜ਼ਗਾਰ	Hard	g0,g3	p5	added
+ਰੁੱਖ	Easy	du,g5		added
+ਰੁੱਖਾ	Medium	du,g0		added
+ਰੁੱਤ	Medium	du		added
+ਰੂਪ	Easy	du,g0,g3,g2,g5	p1,p2,p3,p4,p5	existing
+ਰੂਪਰੇਖਾ	Hard	g0,g2		existing
+ਰੂਹ	Easy	pp	p4	existing
+ਰੇਖਾ	Easy	g0,g3,g2,g5	p5	added
+ਰੋਕਣਾ	Medium	du,g0,g5		added
+ਰੋਗਾਣੂ	Medium	du,g5	p5	added
+ਰੋਜ਼ਗਾਰ	Medium	g0,g3	p5	existing
+ਰੋਜ਼ਾਨਾ	Medium	g3	p5	added
+ਰੌਣਕ	Easy	du		added
+ਰੰਗ	Easy	du,g0,g2,g5	p2,p3,p5	existing
+ਰੰਗੀਨ	Medium	du,g2		added
+ਰੱਖਣਾ	Easy	du,g0,g3	p3,p4	existing
+ਰੱਖਿਅਕ	Hard	du,g0,g5		added
+ਰੱਸਾ	Medium	du,g5		added
+ਲਗਾਉਣਾ	Medium	du,g0,g3,g2		added
+ਲਗਾਤਾਰ	Medium	g0,g2	p4	added
+ਲਹਿਜ਼ਾ	Hard	du		existing
+ਲਹਿਰ	Easy	du,g2,g5	p1,p2,p4,p5	existing
+ਲਾਇਬ੍ਰੇਰੀ	Hard	g2		existing
+ਲਾਇਸੈਂਸ	Hard	g0,g3		added
+ਲਾਗਤ	Easy	g0,g3,g2,g5	p4,p5	added
+ਲਾਜ਼ਮੀ	Medium	du,g0,g3,g2	p4	added
+ਲਾਪਰਵਾਹ	Hard	g0		added
+ਲਾਪਰਵਾਹੀ	Hard	g0		existing
+ਲਾਭਕਾਰੀ	Medium	g0,g3		added
+ਲਾਲਚ	Easy	g0		added
+ਲਿਆਉਣਾ	Medium	du,g0		added
+ਲਿਆਕਤ	Medium	du	p4	added
+ਲਿਖਣ	Easy	du,g0	p1	added
+ਲਿਖਣਾ	Medium	du,g0	p5	existing
+ਲਿਖਤ	Easy	du,g0,g3,g2	p1,p3,p5	added
+ਲਿਖਤੀ	Medium	g0		added
+ਲਿਖਾਈ	Medium	pp		existing
+ਲਿਖਾਰੀ	Hard	du,g0		added
+ਲਿਖਾਵਟ	Hard	g0		added
+ਲਿਪੀ	Easy	g2	p3	added
+ਲਿੰਗ	Easy	g0	p1,p3,p6	added
+ਲੁੱਟ	Medium	g0		added
+ਲੇਖਕ	Easy	du,g2	p3	added
+ਲੇਖਨ	Easy	g0,g2		added
+ਲੇਖਾਕਾਰ	Hard	du,g0		added
+ਲੇਖਾਕਾਰੀ	Hard	du,g5		added
+ਲੇਖਿਕਾ	Hard	du,g2		added
+ਲੈਣਾ	Easy	du,g0,g3,g2	p1,p3	existing
+ਲੋਹਾ	Easy	g5	p4	added
+ਲੋੜੀਂਦਾ	Hard	pp		existing
+ਲੰਗਰ	Medium	du		existing
+ਲੰਘਣਾ	Medium	g0		added
+ਲੰਬਾਈ	Medium	du,g2,g5	p3,p4,p5	added
+ਲੰਬੀ	Medium	du	p2,p3,p5	added
+ਲੰਮਾ	Easy	du		existing
+ਲੱਕੜ	Easy	du,g5		existing
+ਲੱਛਣ	Easy	g0,g2,g5		existing
+ਲੱਭਣਾ	Medium	du,g2		existing
+ਵਕੀਲ	Easy	g0		added
+ਵਜ਼ਨ	Medium	du,g0		added
+ਵਜ਼ੀਫ਼ਾ	Hard	du		added
+ਵਜ਼ੀਰ	Medium	pp		existing
+ਵਜਾਉਣਾ	Medium	du		added
+ਵਟਾਂਦਰਾ	Hard	g0,g3,g2,g5		added
+ਵਡਿਆਈ	Medium	du,g0	p1,p2,p3	added
+ਵਧਾਈ	Easy	g0		added
+ਵਧਾਉਣਾ	Medium	du,g0		added
+ਵਧੀਆ	Easy	du,g5	p2	added
+ਵਧੀਕ	Medium	g0,g3,g2,g5		added
+ਵਪਾਰ	Easy	du,g0,g3,g2	p1,p2,p3,p4,p5	added
+ਵਪਾਰੀ	Medium	du,g0,g3,g2	p2,p5	existing
+ਵਫ਼ਾਦਾਰ	Hard	g0		added
+ਵਰਖਾ	Easy	g5	p4	added
+ਵਰਗਾਕਾਰ	Hard	du,g5	p2,p4	added
+ਵਰਗੀਕਰਨ	Hard	g0,g3,g2	p5	added
+ਵਰਜਿਤ	Medium	g0,g3,g2		added
+ਵਰਣਨ	Easy	du,g0,g2	p3,p5	existing
+ਵਰਣਮਾਲਾ	Hard	du,g2	p3	added
+ਵਰਤਣਾ	Easy	du,g0		added
+ਵਰਤਮਾਨ	Medium	du,g3,g2	p5	existing
+ਵਰਤੋਂ	Easy	du,g0,g3,g2,g5	p1,p2,p3,p4,p5	added
+ਵਰਦੀ	Medium	g0,de		added
+ਵਸਤੂ	Easy	du,g0,g3,g2,g5	p2,p3,p4,p5	added
+ਵਸੀਅਤ	Medium	g0,g3		added
+ਵਸੂਲੀ	Medium	g0,g3,g2		added
+ਵਹਿਣਾ	Medium	pc		existing
+ਵਹਿਮ	Medium	pp		existing
+ਵਹੁਟੀ	Medium	pp		existing
+ਵਾਜਬ	Easy	g0		added
+ਵਾਤਾਵਰਨ	Medium	du,g0,g3,g2	p3,p5	added
+ਵਾਧੂ	Easy	g0,g3,g2		added
+ਵਾਪਸੀ	Medium	g0,g3,g2,g5		added
+ਵਾਯੂਮੰਡਲ	Hard	du	p2	added
+ਵਾਰਿਸ	Easy	g0	p1,p4	added
+ਵਾਹਨ	Easy	g0,g2		added
+ਵਿਅਕਤੀਗਤ	Hard	g0,g3,g2		added
+ਵਿਅੰਗ	Medium	du		added
+ਵਿਆਖਿਆ	Medium	du,g0,g2		added
+ਵਿਆਜ	Easy	g0,g3	p1,p2,p3,p4,p5	added
+ਵਿਆਪਕ	Medium	g0,g3,g2,g5		added
+ਵਿਆਸ	Medium	g5	p2,p4	added
+ਵਿਆਹ	Easy	du,g0,de	p2,p3,p5	added
+ਵਿਉਂਤ	Medium	g0,g3		added
+ਵਿਕਰੀ	Medium	g0,g3,g5		added
+ਵਿਕਰੇਤਾ	Hard	g3,g2		added
+ਵਿਕਲਪ	Easy	g0,g3,g2	p1,p2,p3,p5	existing
+ਵਿਕਲਪਕ	Medium	g2	p1	added
+ਵਿਕਾਸ	Medium	du,g0,g3,g2,g5	p5	existing
+ਵਿਗਾੜ	Medium	du,g0		added
+ਵਿਗਿਆਨ	Medium	du,g0,g3,g2,g5	p5	existing
+ਵਿਗਿਆਨਕ	Medium	g2,g5		added
+ਵਿਗਿਆਨੀ	Hard	du		added
+ਵਿਗਿਆਪਨ	Hard	g0,g2		added
+ਵਿਘਨ	Medium	du,g0		added
+ਵਿਚਕਾਰਲਾ	Hard	du,g0		added
+ਵਿਛੋੜਾ	Hard	du,g0		added
+ਵਿਤਕਰਾ	Hard	g0,g3		added
+ਵਿਤਰਣ	Medium	g0,g3,g2,g5		added
+ਵਿਦਵਾਨ	Medium	du,g2		added
+ਵਿਦਿਅਕ	Medium	du,g0,g2	p5	added
+ਵਿਦਿਆਰਥੀ	Hard	du,g0	p2,p5	existing
+ਵਿਦਿਆਲਾ	Hard	g0		existing
+ਵਿਦੇਸ਼ੀ	Hard	du,g0,g3,g2,g5	p1,p2	existing
+ਵਿਧਾ	Medium	g0,g5		added
+ਵਿਧਾਨ	Medium	du,g0,g3,g2,g5	p4,p5	existing
+ਵਿਧਾਨਕ	Medium	g0	p5	added
+ਵਿਧੀ	Medium	du,g0,g3,g2,g5	p5	added
+ਵਿਭਾਗ	Medium	g0,g3,g2,g5	p1,p4	existing
+ਵਿਭਾਗੀ	Hard	g0,g2,g5		added
+ਵਿਭਿੰਨਤਾ	Hard	du,g3,g2,g5		added
+ਵਿਰਸਾ	Medium	g0		added
+ਵਿਰਾਸਤ	Medium	g0	p4,p5	added
+ਵਿਰੋਧ	Easy	du,g0,g3,g5	p4	added
+ਵਿਵਸਥਾ	Medium	du,g0,g3,g2,g5	p3,p5	existing
+ਵਿਵਾਦ	Medium	g0,g3,g2		added
+ਵਿਸਤ੍ਰਿਤ	Hard	du,g3,g2	p3	added
+ਵਿਸਫੋਟ	Hard	du,g0,g3,g2,g5		added
+ਵਿਸ਼ਲੇਸ਼ਕ	Hard	du,g2,g5		added
+ਵਿਸ਼ਲੇਸ਼ਣ	Hard	du,g0,g3,g2,g5	p5	existing
+ਵਿਸ਼ਵਾਸ	Hard	du,g0	p4,p5,p6	existing
+ਵਿਸ਼ਵਾਸਯੋਗ	Hard	du,g0		added
+ਵਿਸ਼ਾ	Medium	g0,g2	p3,p4,p5	added
+ਵਿਸ਼ਾਲ	Hard	du,g0,g2		existing
+ਵਿਸ਼ੇਸ਼	Hard	du,g0,g3,g2	p1,p2,p4,p5	existing
+ਵਿਸ਼ੇਸ਼ਣ	Hard	du	p1,p2,p6	added
+ਵਿਸ਼ੇਸ਼ਤਾ	Hard	du,g0,g3,g5		existing
+ਵਿਹਾਰ	Medium	du,g0,g3,g5		existing
+ਵਿਹਾਰਕ	Hard	g0,g3,g2		added
+ਵਿਹੜਾ	Medium	pp		existing
+ਵਿੱਤ	Medium	g0,g3,g5		added
+ਵਿੱਤੀ	Medium	g0,g3,g5	p1,p2	added
+ਵੀਡੀਓ	Medium	du,g0	p5	added
+ਵੀਣਾ	Medium	pp		existing
+ਵੀਰਵਾਰ	Medium	de	p1,p4,p5	added
+ਵੇਖਣਾ	Easy	du,g0		added
+ਵੇਦਨਾ	Medium	du		added
+ਵੰਡਣਾ	Medium	du,g0,g3		added
+ਵੱਖਰਾ	Easy	g0,g2,g5	p1,p2,p3	added
+ਵੱਟਣਾ	Medium	pc		existing
+ਵੱਡਾ	Easy	du,g0,g2,de	p2,p4,p5	existing
+ਸਕਾਰਾਤਮਕ	Hard	g0	p2	added
+ਸਕੀਮ	Medium	g3	p2,p5	added
+ਸਕੂਲ	Easy	du,g0,g3,g2,de	p2,p5	existing
+ਸਖ਼ਤ	Easy	du,g0		added
+ਸਜ਼ਾ	Easy	du,g0		added
+ਸਜਾਵਟ	Medium	du,g0,g2,g5		added
+ਸਟੇਜ	Easy	du	p4	added
+ਸਤੰਬਰ	Medium	de	p1,p3	added
+ਸਥਾਈ	Easy	du,g0,g3	p5	added
+ਸਥਾਨਕ	Easy	g0	p5	added
+ਸਥਾਪਨਾ	Medium	g0,g3,g2,g5	p1,p3,p5	added
+ਸਥਿਤੀ	Medium	du,g0,g3,g2,g5	p1,p2,p3,p5	existing
+ਸਥਿਰ	Easy	du,g0,g3,g2,g5	p5	added
+ਸਥਿਰਤਾ	Hard	g0,g3,g5		added
+ਸਧਾਰਨ	Easy	g0,g3,g2,g5	p5	added
+ਸਨਅਤੀ	Medium	g0		added
+ਸਪਲਾਈ	Medium	g0	p1	added
+ਸਪਸ਼ਟ	Easy	du,g0,g3,g2,g5	p1,p3,p5	added
+ਸਫਲਤਾ	Easy	du		added
+ਸਫ਼ਰ	Easy	pp		existing
+ਸਫ਼ਾਈ	Easy	g0	p5	added
+ਸਬੂਤ	Easy	g0,g2	p2	existing
+ਸਮਕਾਲੀ	Medium	g0		added
+ਸਮਝਣਾ	Medium	du,g0,de		added
+ਸਮਝਦਾਰੀ	Hard	g0		added
+ਸਮਝਾਉਣਾ	Hard	g0		added
+ਸਮਝੌਤਾ	Medium	du,g0,g3,g5	p4	added
+ਸਮਰਥਨ	Medium	du,g0,g3	p2	added
+ਸਮਰਪਣ	Medium	du,g0,g3,g2,g5		added
+ਸਮਰੱਥ	Medium	du,g0,g5		added
+ਸਮਰੱਥਾ	Medium	du,g0,g3,g5	p4	added
+ਸਮਾਚਾਰ	Medium	g0,g2		added
+ਸਮਾਜ	Easy	du,g0,g3,g2	p1,p5	added
+ਸਮਾਜਿਕ	Medium	du,g2	p2	added
+ਸਮਾਨਤਾ	Medium	du,g0,g3,g2	p5	added
+ਸਮਾਪਤੀ	Medium	g0,g3,g2,g5		added
+ਸਮਾਰਕ	Medium	g0		added
+ਸਮਾਰੋਹ	Medium	g0		added
+ਸਮਿਤੀ	Medium	g0,g2	p5	existing
+ਸਮੀਕਰਨ	Medium	g3,g5	p1,p3	added
+ਸਮੀਖਿਆ	Medium	g0,g2	p3	existing
+ਸਮੁੰਦਰ	Medium	du	p5	added
+ਸਮੁੰਦਰੀ	Hard	du,g0,g3,g5		added
+ਸਮੁੱਚਾ	Hard	g0,g3		added
+ਸਮੂਹ	Easy	du,g0,g3,g2,g5	p1,p2,p5	added
+ਸਮੂਹਿਕ	Hard	g0,g3,g2,g5	p5	added
+ਸਮੱਗਰੀ	Medium	du,g0,g3,g2,g5	p4	added
+ਸਮੱਸਿਆ	Medium	g5	p5	existing
+ਸਰਕਾਰ	Easy	du,g0	p1,p2,p3,p4,p5	added
+ਸਰਕਾਰੀ	Medium	du,g0,g3,g2	p1,p3	existing
+ਸਰਗਰਮ	Medium	du,g0,g5		added
+ਸਰਦੀ	Easy	de	p1	added
+ਸਰਪ੍ਰਸਤ	Hard	du,g0,g2		added
+ਸਰਵੇਖਣ	Medium	g0,g2,g5	p1	added
+ਸਰਵੋਤਮ	Medium	g2	p2	added
+ਸਰੀਰਕ	Medium	du,g0,g3	p4	added
+ਸਰੋਤ	Easy	g0,g3,g2,g5	p4	added
+ਸਰੋਤਾ	Medium	g0		added
+ਸਲਾਘਾ	Medium	du	p2	added
+ਸਲਾਹ	Easy	g0,g2	p2	added
+ਸਲਾਹਕਾਰ	Hard	g0,g2,g5	p4	added
+ਸਲੇਟ	Easy	du,g5		added
+ਸਵਾਲ	Easy	g0	p1,p2,p5	added
+ਸਵੇਰ	Easy	de	p2	added
+ਸਵੈਜੀਵਨੀ	Hard	du		added
+ਸਵੈਸੇਵਕ	Hard	g0		added
+ਸਹਾਇਤਾ	Medium	du,g0,g3,g2	p5	added
+ਸਹਾਰਾ	Easy	du,g0	p5	added
+ਸਹਿਕਰਮੀ	Hard	g0		added
+ਸਹਿਕਾਰਤਾ	Hard	g0,g3		added
+ਸਹਿਕਾਰੀ	Hard	g0,g3,g2		existing
+ਸਹਿਣਸ਼ੀਲਤਾ	Hard	du		existing
+ਸਹਿਣਾ	Medium	du,g0		existing
+ਸਹਿਮਤੀ	Medium	du,g0,g2		existing
+ਸਹਿਯੋਗ	Medium	g0,g3		existing
+ਸਹਿਯੋਗੀ	Hard	g0,g3,g2		added
+ਸਹੀ	Easy	du,g0,g2	p1,p2,p3,p4,p5,p6	existing
+ਸਹੁਰਾ	Medium	de		existing
+ਸਹੁੰ	Medium	du,g0	p1	added
+ਸਹੂਲਤ	Medium	g0		added
+ਸ਼ਕਤੀ	Medium	du,g0,g3,g5	p4,p5	added
+ਸ਼ਬਦ	Easy	du,g0,g2,g5,de	p1,p2,p3,p4,p5,p6	added
+ਸ਼ਬਦਕੋਸ਼	Hard	g2	p1	added
+ਸ਼ਬਦਾਵਲੀ	Hard	g0,g2,g5	p3	added
+ਸ਼ਰਤ	Easy	du,g0,g3		added
+ਸ਼ਰਧਾਂਜਲੀ	Hard	g0		existing
+ਸ਼ਰਧਾਲੂ	Hard	du		existing
+ਸ਼ਰਬਤ	Medium	du		added
+ਸ਼ਰਮਿੰਦਾ	Hard	du		existing
+ਸ਼ਰਾਰਤ	Hard	g0		added
+ਸ਼ਹਾਦਤ	Hard	g0		added
+ਸ਼ਹਿਦ	Medium	pp		existing
+ਸ਼ਹਿਰ	Medium	du,g0,de	p1,p2,p3,p5	existing
+ਸ਼ਹਿਰੀ	Hard	du,g2	p2,p5	added
+ਸ਼ਾਂਤ	Medium	du,g0		added
+ਸ਼ਾਂਤੀ	Hard	du,g0		added
+ਸ਼ਾਖਾ	Medium	g0,g3,g2		added
+ਸ਼ਾਨਦਾਰ	Hard	g0		added
+ਸ਼ਾਸਕ	Medium	du,g0	p3	added
+ਸ਼ਾਸਤਰੀ	Hard	g0,g2	p5	added
+ਸ਼ਾਸਨ	Medium	du,g0,g5	p2,p5	added
+ਸ਼ਿਕਾਇਤ	Hard	g0		existing
+ਸ਼ਿਸ਼ਟਾਚਾਰ	Hard	g0		added
+ਸ਼ੁਰੂਆਤ	Hard	g2,g5	p1,p2,p5	added
+ਸ਼ੁਰੂਆਤੀ	Hard	g0,g2,g5	p1,p5	added
+ਸ਼ੁੱਕਰਵਾਰ	Hard	weekday	p3,p4,p5	added
+ਸ਼ੁੱਧਤਾ	Hard	du		added
+ਸ਼ੈਲੀ	Medium	du,g0,g2	p2	added
+ਸ਼ੋਰ	Medium	du,g0,g5		added
+ਸ਼ੋਸ਼ਣ	Hard	g0,g3,g2		added
+ਸ਼੍ਰੇਣੀ	Hard	g0,g3,g2,g5	p2,p3,p4	existing
+ਸ਼੍ਰੋਮਣੀ	Hard	pp	p5	existing
+ਸ਼ੱਕ	Medium	g0		added
+ਸ਼ੱਕਰ	Medium	du		added
+ਸਾਂਖਿਅਕੀ	Hard	g0,g3		added
+ਸਾਂਝ	Easy	du,g0,g2		added
+ਸਾਂਝੀਦਾਰ	Hard	g0,g3		added
+ਸਾਂਝੇਦਾਰੀ	Hard	g0,g3		added
+ਸਾਖਰਤਾ	Medium	g0	p4,p5	added
+ਸਾਖੀ	Medium	g0	p3	added
+ਸਾਜ਼	Medium	du,g0,g2		added
+ਸਾਥੀ	Easy	g0		added
+ਸਾਧਨ	Easy	du,g0,g3,g2,g5		added
+ਸਾਫ਼	Easy	du,g0	p2	added
+ਸਾਮਰਾਜ	Medium	du	p1,p3	added
+ਸਾਰਣੀ	Medium	du,g0,g2,g5		added
+ਸਾਰਥਕ	Medium	g0	p3	added
+ਸਾਲਾਨਾ	Medium	g0,g3,g2	p2,p4,p5	added
+ਸਾਵਧਾਨੀ	Hard	du,g0,g5		added
+ਸਾਹਿਤ	Medium	g2	p1,p5	added
+ਸਾਹਿਤਕਾਰ	Hard	du		added
+ਸਿਆਣਪ	Medium	du,g0		added
+ਸਿਆਣਾ	Easy	du,g0	p2,p6	existing
+ਸਿਆਸੀ	Medium	du		added
+ਸਿਆਹੀ	Medium	du,g2,g5		added
+ਸਿਖਰ	Easy	du,g0,g3,g2	p5	added
+ਸਿਖਲਾਈ	Medium	g0,g3,g2,g5	p5	added
+ਸਿਖਿਆਰਥੀ	Hard	g0,g3		added
+ਸਿਗਨਲ	Medium	du,g5	p5	added
+ਸਿਧਾਂਤ	Hard	du,g0,g3,g2,g5	p5	existing
+ਸਿਨੇਮਾ	Medium	g0	p2	added
+ਸਿਪਾਹੀ	Medium	du		added
+ਸਿਫ਼ਾਰਸ਼	Hard	pp		existing
+ਸਿਰਲੇਖ	Medium	g0,g2	p5	added
+ਸਿਹਤ	Easy	g0,g5	p5	added
+ਸਿਹਤਮੰਦ	Hard	du		added
+ਸਿੱਕਾ	Medium	du,g3		added
+ਸਿੱਖਣਾ	Medium	du,g0		added
+ਸਿੱਖਿਆ	Medium	du,g0,g2	p2,p3,p5	existing
+ਸੀਮਾ	Easy	du,g0,g3,g5	p2,p3,p5	added
+ਸੁਗੰਧ	Medium	du		added
+ਸੁਝਾਅ	Medium	du,g0		added
+ਸੁਣਨਾ	Medium	g0		existing
+ਸੁਣਵਾਈ	Medium	g0		added
+ਸੁਤੰਤਰ	Medium	g0,g3,g5		existing
+ਸੁਤੰਤਰਤਾ	Hard	g3,g5	p1,p5	added
+ਸੁਧਾਰ	Medium	du,g0,g3,g2,g5	p2,p3	existing
+ਸੁਧਾਰਨਾ	Hard	du,g0		added
+ਸੁਨਹਿਰੀ	Hard	du,g0		existing
+ਸੁਨੇਹਾ	Medium	g0,g2		added
+ਸੁਭਾਅ	Easy	du,g0	p5	added
+ਸੁਰੱਖਿਅਤ	Hard	du,g0,g3,g2,g5	p2	added
+ਸੁਰੱਖਿਆ	Hard	du,g0,g3,g2,g5	p4,p5	existing
+ਸੁਲ੍ਹਾ	Hard	du,g3		added
+ਸੁਵਿਧਾ	Hard	g0,g3		existing
+ਸੁਵਿਧਾਜਨਕ	Hard	g0		added
+ਸੁਸਤੀ	Medium	g0,g3		added
+ਸੁਹਾਵਣਾ	Hard	pp		existing
+ਸੁੰਦਰ	Medium	du	p1,p2,p5,p6	existing
+ਸੁੰਦਰਤਾ	Hard	du		added
+ਸੁੱਕਾ	Medium	du		added
+ਸੁੱਟਣਾ	Hard	du,g0		existing
+ਸੂਖਮ	Easy	du,g2,g5	p4	added
+ਸੂਚਕ	Easy	du,g0,g3,g2,g5		added
+ਸੂਚਕਾਂਕ	Hard	g5		existing
+ਸੂਚਨਾ	Medium	du,g0,g2	p3	existing
+ਸੂਚੀ	Easy	du,g0,g3,g2,g5	p1,p2,p4,p5	existing
+ਸੂਤਰ	Medium	du,g0,g2,g5		existing
+ਸੂਤੀ	Medium	du,g0		added
+ਸੂਬਾ	Medium	du		existing
+ਸੂਰਜ	Easy	du,g3	p2,p5	existing
+ਸੂਰਤ	Easy	g0	p4	existing
+ਸੂਰਮਾ	Medium	pp		existing
+ਸੇਵਾਦਾਰ	Hard	du,g2		added
+ਸੋਧਣਾ	Medium	du,g0		added
+ਸੋਨਾ	Easy	du,g3	p3	added
+ਸੋਹਣਾ	Easy	du		existing
+ਸੌਂਪਣਾ	Hard	du,g0,g2		added
+ਸੌਖਾ	Easy	du,g0,g5	p5	added
+ਸੌਦਾ	Easy	g0,g3		added
+ਸੰਕਟ	Easy	du,g0,g3		existing
+ਸੰਕਲਨ	Medium	g0,g2		added
+ਸੰਕਲਪ	Medium	du,g0,g2	p5	added
+ਸੰਕੇਤ	Medium	du,g0,g2,g5		added
+ਸੰਕੋਚ	Medium	g3,g5		existing
+ਸੰਖਿਆ	Medium	du,g0,g3,g2,g5	p1,p2,p5,p6	existing
+ਸੰਖਿਪਤ	Hard	du,g0,g2		added
+ਸੰਖੇਪ	Medium	du,g0,g3,g2	p1	existing
+ਸੰਗੀਤ	Medium	du	p1,p3,p5	existing
+ਸੰਗ੍ਰਹਿ	Hard	du,g0,g3,g2		existing
+ਸੰਘਣੀ	Medium	g3		added
+ਸੰਘਰਸ਼	Medium	g0,g3	p2,p4	existing
+ਸੰਘਵਾਦ	Medium	g0,g3	p5	added
+ਸੰਚਾਰ	Medium	du,g0,g3,g2,g5	p5	added
+ਸੰਚਾਲਕ	Medium	g0,g2	p2	added
+ਸੰਚਾਲਨ	Hard	g0,g3,g2,g5		added
+ਸੰਜਮ	Easy	du,g3		added
+ਸੰਜੋਗ	Medium	g0,g5		added
+ਸੰਤ	Easy	pp	p1,p3	existing
+ਸੰਤੁਲਨ	Medium	du,g0,g3,g5	p2	existing
+ਸੰਤੁਲਿਤ	Hard	g0,g3,g5	p2	added
+ਸੰਤੁਸ਼ਟੀ	Hard	g0,g3		added
+ਸੰਦਰਭ	Medium	du,g0,g3,g2	p4,p5	added
+ਸੰਦੂਕ	Medium	g0		existing
+ਸੰਦੇਸ਼	Hard	du,g0,g2,g5		existing
+ਸੰਦੇਹ	Medium	g0,g5		added
+ਸੰਧੀ	Medium	du,g0,g3	p1,p3	added
+ਸੰਪਤੀ	Medium	g0,g3,g5		existing
+ਸੰਪਰਕ	Medium	g0,g5		existing
+ਸੰਪਾਦਕ	Medium	g2		existing
+ਸੰਪਾਦਕੀ	Hard	g0,g2		added
+ਸੰਪਾਦਨ	Hard	g0,g2		existing
+ਸੰਪੂਰਨ	Hard	du,g0,g3,g2		added
+ਸੰਬੋਧਨ	Medium	g0		added
+ਸੰਬੰਧ	Easy	du,g0,g3,g2,g5	p1,p2,p3,p4,p5	added
+ਸੰਭਵ	Easy	g5	p2	existing
+ਸੰਭਾਲ	Easy	du,g2	p2	existing
+ਸੰਭਾਲਣਾ	Hard	du,g0		added
+ਸੰਭਾਵਨਾ	Hard	du,g0,g3,g5	p5	existing
+ਸੰਮੇਲਨ	Hard	g0,g2		added
+ਸੰਯੁਕਤ	Medium	du,g0,g3,g2,g5	p1,p2	added
+ਸੰਰਚਨਾ	Hard	g3,g2,g5		added
+ਸੰਵਿਧਾਨ	Hard	g0	p2,p4,p5	existing
+ਸੰਸਕਰਣ	Medium	g0,g2	p1,p5	added
+ਸੰਸਕਾਰ	Medium	du,g5	p5	added
+ਸੰਸਕ੍ਰਿਤ	Hard	du	p2,p3	added
+ਸੰਸਕ੍ਰਿਤੀ	Hard	g0	p5	existing
+ਸੰਸਥਾ	Medium	du,g0,g3,g2		existing
+ਸੰਸਦ	Easy	du,g0	p2,p5	added
+ਸੰਸ਼ਲੇਸ਼ਣ	Hard	g0,g2		added
+ਸੰਸਾਰ	Medium	du		existing
+ਸੱਚਾ	Easy	du,g0,de		existing
+ਸੱਚਾਈ	Medium	pp	p2	existing
+ਸੱਜਾ	Easy	g0,g2,de	p2	added
+ਸੱਤ	Easy	de	p1,p2	existing
+ਸੱਦਾ	Medium	g0,de		added
+ਸੱਭਿਆਚਾਰ	Hard	pp		existing
+ਹਟਾਉਣਾ	Medium	du,g0,g3		added
+ਹਥਿਆਰ	Medium	du		added
+ਹਦਾਇਤ	Medium	g2	p5	added
+ਹਨੇਰਾ	Easy	du	p3	added
+ਹਨੇਰੀ	Medium	du		added
+ਹਮਦਰਦੀ	Medium	g0		added
+ਹਮਲਾ	Easy	du,g0		added
+ਹਰਕਤ	Easy	du		added
+ਹਵਾਈ	Easy	du,g5	p3	added
+ਹਵਾਲਾ	Medium	g0,g3,g2,g5	p5	added
+ਹਵਾਲਾਤ	Medium	g0		added
+ਹਸਪਤਾਲ	Medium	g0,g2	p5	added
+ਹਾਕਮ	Easy	du,g0		added
+ਹਾਕੀ	Medium	du	p3	added
+ਹਾਜ਼ਰ	Medium	du,g3	p1,p5	added
+ਹਾਜ਼ਰੀ	Medium	g0,g3		existing
+ਹਾਥੀ	Easy	g2	p3	added
+ਹਾਦਸਾ	Medium	du,g0		added
+ਹਾਨੀ	Easy	g0,g3,g5	p5	added
+ਹਾਨੀਕਾਰਕ	Hard	du,g0	p5	added
+ਹਾਲਾਤ	Medium	g0		added
+ਹਿਮਾਇਤ	Hard	g0		added
+ਹਿਰਨੀ	Medium	du		added
+ਹਿਸਾਬ	Medium	du,g0,g3	p4	added
+ਹਿੰਦੀ	Medium	du,g0,g2	p3,p5	added
+ਹਿੰਮਤ	Medium	du		added
+ਹਿੱਸਾ	Medium	du,g0,g3,g2,g5	p1,p2,p3,p4,p5	existing
+ਹਿੱਸੇਦਾਰ	Hard	g0,g3		added
+ਹੁਕਮ	Easy	g0,g2	p3,p5	added
+ਹੁਨਰ	Easy	du,g0	p5	added
+ਹੁਸ਼ਿਆਰ	Hard	du,de		added
+ਹੈਰਾਨੀ	Medium	de	p3	added
+ਹੋਂਦ	Easy	du		added
+ਹੌਲੀ	Easy	g0	p5	added
+ਹੌਸਲਾ	Easy	du,g0,g3	p3	added
+ਹੜਤਾਲ	Medium	g0,g3		added
+ਹੜ੍ਹ	Medium	du,g0,g3		added
+ਹੰਕਾਰ	Medium	du,g0		added
+ਹੰਢਣਸਾਰ	Hard	g3,g2	p4	added
+ਹੱਕ	Easy	du,g0,g2		existing
+ਹੱਕਦਾਰ	Medium	g0,g2		added
+ਹੱਡੀ	Medium	du,g5	p5	added
+ਹੱਥ	Easy	du,g0,g3,g2,g5,de	p2,p3,p5	existing
+ਹੱਦਬੰਦੀ	Hard	du,g3,g5	p2	added
