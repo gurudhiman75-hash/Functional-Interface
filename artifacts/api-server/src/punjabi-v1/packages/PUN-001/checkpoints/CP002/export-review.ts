@@ -1,7 +1,10 @@
+import { addedFamilies, extraLimits } from "../expansion";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import type { PunjabiGeneratedQuestion } from "../../../../core/types";
 import {
+  balancedDiagnosisSeed,
+  spellingDrawSeed,
   generateCP002F01,
   generateCP002F02,
   generateCP002F03,
@@ -34,15 +37,20 @@ for (const seed of spreadSeeds(80, breadth.capacities.F01)) {
 }
 
 // Medium: sentence correction and completion traverse the full contextual pool;
-// F06 samples the whole quartet-combination space rather than low-ranked quartets.
-for (const seed of spreadSeeds(40, breadth.capacities.F02, 0.31)) {
-  rows.push({ difficulty: "Medium", question: generateCP002F02(seed, "Medium") });
+// F06 samples by tested word. F08 covers the complementary sentence bank.
+for (const seed of spreadSeeds(20, breadth.contextualAuthorityCount, 0.31)) {
+  rows.push({ difficulty: "Medium", question: generateCP002F02(seed + (seed % 3)*breadth.contextualAuthorityCount, "Medium") });
 }
 for (const seed of spreadSeeds(20, breadth.capacities.F03, 0.67)) {
   rows.push({ difficulty: "Medium", question: generateCP002F03(seed, "Medium") });
 }
-for (const seed of spreadSeeds(20, breadth.capacities.F06, 0.43)) {
-  rows.push({ difficulty: "Medium", question: generateCP002F06(seed, "Medium") });
+for (const seed of spreadSeeds(20, breadth.authorityCount, 0.43)) {
+  rows.push({ difficulty: "Medium", question: generateCP002F06(spellingDrawSeed("F06",seed,0), "Medium") });
+}
+
+const completion = addedFamilies("CP002").find(f => f.familyId === "F08")!;
+for (const seed of spreadSeeds(20, extraLimits.get("PUN-001-CP002-F08")!)) {
+  rows.push({ difficulty: "Medium", question: completion.generate(seed, "Medium") });
 }
 
 // Hard: spread across the complete pair/state spaces for all three operations.
@@ -52,8 +60,8 @@ for (const seed of spreadSeeds(30, breadth.capacities.F04, 0.23)) {
 for (const seed of spreadSeeds(30, breadth.capacities.F05, 0.59)) {
   rows.push({ difficulty: "Hard", question: generateCP002F05(seed, "Hard") });
 }
-for (const seed of spreadSeeds(20, breadth.capacities.F07, 0.79)) {
-  rows.push({ difficulty: "Hard", question: generateCP002F07(seed, "Hard") });
+for (const [index,seed] of spreadSeeds(20, breadth.capacities.F07, 0.79).entries()) {
+  rows.push({ difficulty: "Hard", question: generateCP002F07(balancedDiagnosisSeed(seed,"review",index), "Hard") });
 }
 
 if (rows.length !== 240) throw new Error(`Expected 240 review questions, got ${rows.length}`);
@@ -63,17 +71,17 @@ if (fingerprints.size !== rows.length) throw new Error("Review pack contains dup
 const reviewedAuthorityIds = new Set(rows.flatMap((row) => [...row.question.metadata.authorityIds]));
 const letters = ["A", "B", "C", "D"] as const;
 const out: string[] = [
-  "# PUN-001 CP002 — Exhaustive-Breadth Forward-Port Review Pack",
+  "# PUN-001 CP002 — Spelling Review Pack",
   "",
-  "> REVIEW ONLY — checkpoint HUMAN_APPROVED; authority provenance flags remain REVIEW_PENDING. Question Bank/test/mock/public eligibility stays closed.",
+  "> REVIEW ONLY — Manual editorial approval is required before use.",
   "",
   "Distribution: **80 Easy / 80 Medium / 80 Hard**",
   "",
-  `Active authorities: **${breadth.authorityCount}** · Contextual authorities: **${breadth.contextualAuthorityCount}** · Orthographic categories: **${breadth.categoryCount}** · Semantic families: **7**`,
+  `Active authorities: **${breadth.authorityCount}** · Contextual authorities: **${breadth.contextualAuthorityCount}** · Orthographic categories: **${breadth.categoryCount}** · Additional F08 contexts: **${extraLimits.get("PUN-001-CP002-F08")}** · Families: **8**`,
   "",
-  `Computed semantic capacity: **${breadth.totalSemanticCapacity.toLocaleString("en-US")}** content combinations (option-order permutations excluded).`,
+  `F01–F07 including spelling variants: **${breadth.totalSemanticCapacity.toLocaleString("en-US")}** content combinations (option-order permutations excluded).`,
   "",
-  `Reviewer sampling: **stratified across each family's full semantic capacity** · Authorities touched in this pack: **${reviewedAuthorityIds.size}**`,
+  `Reviewer sampling: **stratified across all eight families** · Authorities touched in this pack: **${reviewedAuthorityIds.size}**`,
   "",
 ];
 
