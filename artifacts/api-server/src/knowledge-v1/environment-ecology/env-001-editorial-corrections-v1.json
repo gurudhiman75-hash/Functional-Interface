@@ -767,6 +767,38 @@
    "explanation": "ਇਹ ਪਾਣੀ ਰੋਕਦਾ ਹੈ ਅਤੇ ਹੌਲੀ-ਹੌਲੀ ਪੋਸ਼ਕ ਤੱਤ ਦਿੰਦਾ ਹੈ।"
   }
  },
+ "ENV-CP003-V1-001": {
+  "en": {
+   "stem": "In a food chain, energy flows",
+   "options": [
+    "in one direction only",
+    "in both directions",
+    "in a closed circle",
+    "from consumers to producers"
+   ],
+   "explanation": "It moves from producers to consumers and is finally lost as heat."
+  },
+  "hi": {
+   "stem": "आहार शृंखला में ऊर्जा का प्रवाह कैसा होता है?",
+   "options": [
+    "केवल एक दिशा में",
+    "दोनों दिशाओं में",
+    "बंद चक्र में",
+    "उपभोक्ता से उत्पादक की ओर"
+   ],
+   "explanation": "यह उत्पादकों से उपभोक्ताओं की ओर जाती है और अंत में ऊष्मा के रूप में नष्ट होती है।"
+  },
+  "pa": {
+   "stem": "ਭੋਜਨ ਲੜੀ ਵਿੱਚ ਊਰਜਾ ਦਾ ਵਹਾਅ ਕਿਵੇਂ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ ਦਿਸ਼ਾ ਵਿੱਚ",
+    "ਦੋਵਾਂ ਦਿਸ਼ਾਵਾਂ ਵਿੱਚ",
+    "ਬੰਦ ਚੱਕਰ ਵਿੱਚ",
+    "ਖਪਤਕਾਰ ਤੋਂ ਉਤਪਾਦਕ ਵੱਲ"
+   ],
+   "explanation": "ਇਹ ਉਤਪਾਦਕਾਂ ਤੋਂ ਖਪਤਕਾਰਾਂ ਵੱਲ ਜਾਂਦੀ ਹੈ ਅਤੇ ਅੰਤ ਵਿੱਚ ਤਾਪ ਬਣ ਕੇ ਗੁਆਚ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
  "ENV-CP003-V1-034": {
   "en": {
    "stem": "Who gave the 10 per cent law of energy transfer in 1942?",
@@ -1149,6 +1181,38 @@
     "ਮੁਕਾਬਲਾ"
    ],
    "explanation": "ਡੰਗ ਵਾਲੇ ਰੇਸ਼ੇ ਮੱਛੀ ਨੂੰ ਦੁਸ਼ਮਣਾਂ ਤੋਂ ਬਚਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP004-V1-015": {
+  "en": {
+   "stem": "Most of the oxygen in the atmosphere was produced by",
+   "options": [
+    "respiration",
+    "combustion",
+    "photosynthesis",
+    "volcanic eruptions"
+   ],
+   "explanation": "Respiration and combustion use up oxygen."
+  },
+  "hi": {
+   "stem": "वायुमंडल की अधिकांश ऑक्सीजन किससे बनी है?",
+   "options": [
+    "श्वसन",
+    "दहन",
+    "प्रकाश संश्लेषण",
+    "ज्वालामुखी उद्गार"
+   ],
+   "explanation": "श्वसन और दहन में ऑक्सीजन खर्च होती है।"
+  },
+  "pa": {
+   "stem": "ਵਾਯੂਮੰਡਲ ਦੀ ਬਹੁਤੀ ਆਕਸੀਜਨ ਕਿਸ ਤੋਂ ਬਣੀ ਹੈ?",
+   "options": [
+    "ਸਾਹ ਕਿਰਿਆ",
+    "ਦਹਨ",
+    "ਪ੍ਰਕਾਸ਼ ਸੰਸ਼ਲੇਸ਼ਣ",
+    "ਜਵਾਲਾਮੁਖੀ ਫਟਣਾ"
+   ],
+   "explanation": "ਸਾਹ ਕਿਰਿਆ ਅਤੇ ਦਹਨ ਵਿੱਚ ਆਕਸੀਜਨ ਖ਼ਰਚ ਹੁੰਦੀ ਹੈ।"
   }
  },
  "ENV-CP004-V1-033": {
@@ -1919,6 +1983,70 @@
    "explanation": "ਕੋਨ ਵਾਲੇ ਰੁੱਖਾਂ ਦੀ ਇਹ ਪੱਟੀ ਕੈਨੇਡਾ, ਸਕੈਂਡੀਨੇਵੀਆ ਅਤੇ ਰੂਸ ਵਿੱਚ ਫੈਲੀ ਹੈ।"
   }
  },
+ "ENV-CP006-V1-007": {
+  "en": {
+   "stem": "The many varieties of rice grown in India are an example of",
+   "options": [
+    "species diversity",
+    "ecosystem diversity",
+    "genetic diversity",
+    "habitat diversity"
+   ],
+   "explanation": "They all belong to one species, Oryza sativa, but differ in genes."
+  },
+  "hi": {
+   "stem": "भारत में उगाई जाने वाली चावल की अनेक किस्में किसका उदाहरण हैं?",
+   "options": [
+    "प्रजाति विविधता",
+    "पारितंत्र विविधता",
+    "आनुवंशिक विविधता",
+    "आवास विविधता"
+   ],
+   "explanation": "ये सभी एक ही प्रजाति ओराइजा सैटाइवा की हैं, पर इनके जीन भिन्न हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਉਗਾਈਆਂ ਜਾਂਦੀਆਂ ਚੌਲਾਂ ਦੀਆਂ ਕਈ ਕਿਸਮਾਂ ਕਿਸ ਦੀ ਉਦਾਹਰਨ ਹਨ?",
+   "options": [
+    "ਪ੍ਰਜਾਤੀ ਵਿਭਿੰਨਤਾ",
+    "ਪਰਿਸਥਿਤਿਕ ਤੰਤਰ ਵਿਭਿੰਨਤਾ",
+    "ਜੈਨੇਟਿਕ ਵਿਭਿੰਨਤਾ",
+    "ਨਿਵਾਸ ਸਥਾਨ ਵਿਭਿੰਨਤਾ"
+   ],
+   "explanation": "ਇਹ ਸਾਰੀਆਂ ਇੱਕੋ ਪ੍ਰਜਾਤੀ ਓਰਾਈਜ਼ਾ ਸੈਟਾਈਵਾ ਦੀਆਂ ਹਨ, ਪਰ ਇਨ੍ਹਾਂ ਦੇ ਜੀਨ ਵੱਖਰੇ ਹਨ।"
+  }
+ },
+ "ENV-CP006-V1-016": {
+  "en": {
+   "stem": "Which group of animals has the largest number of known species?",
+   "options": [
+    "Mammals",
+    "Birds",
+    "Fishes",
+    "Insects"
+   ],
+   "explanation": "More than half of all known species on the Earth are insects."
+  },
+  "hi": {
+   "stem": "जंतुओं के किस समूह में ज्ञात प्रजातियों की संख्या सर्वाधिक है?",
+   "options": [
+    "स्तनधारी",
+    "पक्षी",
+    "मछलियाँ",
+    "कीट"
+   ],
+   "explanation": "पृथ्वी की आधी से अधिक ज्ञात प्रजातियाँ कीट हैं।"
+  },
+  "pa": {
+   "stem": "ਜਾਨਵਰਾਂ ਦੇ ਕਿਸ ਸਮੂਹ ਵਿੱਚ ਜਾਣੀਆਂ ਗਈਆਂ ਪ੍ਰਜਾਤੀਆਂ ਸਭ ਤੋਂ ਵੱਧ ਹਨ?",
+   "options": [
+    "ਥਣਧਾਰੀ",
+    "ਪੰਛੀ",
+    "ਮੱਛੀਆਂ",
+    "ਕੀੜੇ-ਮਕੌੜੇ"
+   ],
+   "explanation": "ਧਰਤੀ ਦੀਆਂ ਅੱਧੀਆਂ ਤੋਂ ਵੱਧ ਜਾਣੀਆਂ ਗਈਆਂ ਪ੍ਰਜਾਤੀਆਂ ਕੀੜੇ-ਮਕੌੜੇ ਹਨ।"
+  }
+ },
  "ENV-CP006-V1-022": {
   "en": {
    "stem": "Who coined the word 'biodiversity' in 1985?",
@@ -2301,6 +2429,38 @@
     "ਡੁਗੌਂਗ"
    ],
    "explanation": "ਇਹ 2009 ਵਿੱਚ ਐਲਾਨਿਆ ਗਿਆ। ਹਾਥੀ ਰਾਸ਼ਟਰੀ ਵਿਰਾਸਤੀ ਪਸ਼ੂ ਹੈ।"
+  }
+ },
+ "ENV-CP007-V2-003": {
+  "en": {
+   "stem": "How many of the world's biodiversity hotspots extend into India?",
+   "options": [
+    "Two",
+    "Six",
+    "Four",
+    "Eight"
+   ],
+   "explanation": "They are the Himalaya, Indo-Burma, Western Ghats–Sri Lanka and Sundaland."
+  },
+  "hi": {
+   "stem": "विश्व के कितने जैव विविधता हॉटस्पॉट भारत तक फैले हैं?",
+   "options": [
+    "दो",
+    "छह",
+    "चार",
+    "आठ"
+   ],
+   "explanation": "ये हिमालय, इंडो-बर्मा, पश्चिमी घाट–श्रीलंका और सुंडालैंड हैं।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਦੇ ਕਿੰਨੇ ਜੈਵ ਵਿਭਿੰਨਤਾ ਹਾਟਸਪਾਟ ਭਾਰਤ ਤੱਕ ਫੈਲੇ ਹਨ?",
+   "options": [
+    "ਦੋ",
+    "ਛੇ",
+    "ਚਾਰ",
+    "ਅੱਠ"
+   ],
+   "explanation": "ਇਹ ਹਿਮਾਲਿਆ, ਇੰਡੋ-ਬਰਮਾ, ਪੱਛਮੀ ਘਾਟ–ਸ੍ਰੀਲੰਕਾ ਅਤੇ ਸੁੰਡਾਲੈਂਡ ਹਨ।"
   }
  },
  "ENV-CP007-V2-019": {
@@ -2719,6 +2879,38 @@
    "explanation": "ਕੂਨੋ ਮੱਧ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਹੈ। ਪਹਿਲੇ ਅੱਠ ਚੀਤੇ ਨਾਮੀਬੀਆ ਤੋਂ ਆਏ ਸਨ।"
   }
  },
+ "ENV-CP008-V1-004": {
+  "en": {
+   "stem": "The IUCN's list of species at risk of extinction is commonly known as the",
+   "options": [
+    "Green Book",
+    "Blue Book",
+    "White Paper",
+    "Red Data Book"
+   ],
+   "explanation": "It has been kept since 1964."
+  },
+  "hi": {
+   "stem": "विलुप्ति के खतरे वाली प्रजातियों की IUCN सूची सामान्यतः किस नाम से जानी जाती है?",
+   "options": [
+    "ग्रीन बुक",
+    "ब्लू बुक",
+    "श्वेत पत्र",
+    "रेड डाटा बुक"
+   ],
+   "explanation": "यह 1964 से तैयार की जा रही है।"
+  },
+  "pa": {
+   "stem": "ਲੁਪਤ ਹੋਣ ਦੇ ਖ਼ਤਰੇ ਵਾਲੀਆਂ ਪ੍ਰਜਾਤੀਆਂ ਦੀ IUCN ਸੂਚੀ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਗ੍ਰੀਨ ਬੁੱਕ",
+    "ਬਲੂ ਬੁੱਕ",
+    "ਵ੍ਹਾਈਟ ਪੇਪਰ",
+    "ਰੈੱਡ ਡਾਟਾ ਬੁੱਕ"
+   ],
+   "explanation": "ਇਹ 1964 ਤੋਂ ਤਿਆਰ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ।"
+  }
+ },
  "ENV-CP008-V1-008": {
   "en": {
    "stem": "World Wildlife Day is observed every year on",
@@ -2781,6 +2973,38 @@
     "ਮੱਧ ਪ੍ਰਦੇਸ਼"
    ],
    "explanation": "ਇਹ ਅਤਿ ਗੰਭੀਰ ਖ਼ਤਰੇ ਵਿੱਚ ਹੈ। ਇਸ ਦਾ ਸਥਾਨਕ ਨਾਂ ਗੋਡਾਵਣ ਹੈ।"
+  }
+ },
+ "ENV-CP008-V1-020": {
+  "en": {
+   "stem": "Common animals such as the house crow fall in which IUCN category?",
+   "options": [
+    "Vulnerable",
+    "Endangered",
+    "Data Deficient",
+    "Least Concern"
+   ],
+   "explanation": "Their numbers are large and they are not near any threatened category."
+  },
+  "hi": {
+   "stem": "घरेलू कौए जैसे सामान्य जीव IUCN की किस श्रेणी में आते हैं?",
+   "options": [
+    "असुरक्षित",
+    "संकटग्रस्त",
+    "आँकड़ों का अभाव",
+    "कम चिंताजनक"
+   ],
+   "explanation": "इनकी संख्या अधिक है और ये किसी संकटग्रस्त श्रेणी के निकट नहीं हैं।"
+  },
+  "pa": {
+   "stem": "ਘਰੇਲੂ ਕਾਂ ਵਰਗੇ ਆਮ ਜੀਵ IUCN ਦੀ ਕਿਸ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਅਸੁਰੱਖਿਅਤ",
+    "ਖ਼ਤਰੇ ਵਿੱਚ",
+    "ਨਾਕਾਫ਼ੀ ਅੰਕੜੇ",
+    "ਘੱਟ ਚਿੰਤਾ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਬਹੁਤ ਹੈ ਅਤੇ ਇਹ ਕਿਸੇ ਖ਼ਤਰੇ ਵਾਲੀ ਸ਼੍ਰੇਣੀ ਦੇ ਨੇੜੇ ਨਹੀਂ ਹਨ।"
   }
  },
  "ENV-CP008-V1-024": {
@@ -2975,6 +3199,38 @@
    "explanation": "ਇਸ ਦਾ ਐਲਾਨ 15 ਅਗਸਤ ਨੂੰ ਹੋਇਆ। ਇਸ ਵਿੱਚ ਦਰਿਆ ਅਤੇ ਸਮੁੰਦਰ ਦੋਵਾਂ ਦੀਆਂ ਡੌਲਫਿਨਾਂ ਸ਼ਾਮਲ ਹਨ।"
   }
  },
+ "ENV-CP008-V1-040": {
+  "en": {
+   "stem": "Which of these is an example of in-situ conservation?",
+   "options": [
+    "Zoo",
+    "Seed bank",
+    "Botanical garden",
+    "National park"
+   ],
+   "explanation": "The other three keep species away from their natural habitat."
+  },
+  "hi": {
+   "stem": "इनमें से इन-सीटू (स्वस्थाने) संरक्षण का उदाहरण कौन-सा है?",
+   "options": [
+    "चिड़ियाघर",
+    "बीज बैंक",
+    "वानस्पतिक उद्यान",
+    "राष्ट्रीय उद्यान"
+   ],
+   "explanation": "अन्य तीन में प्रजातियाँ अपने प्राकृतिक आवास से बाहर रखी जाती हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇਨ-ਸੀਟੂ ਸੰਭਾਲ ਦੀ ਉਦਾਹਰਨ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਚਿੜੀਆਘਰ",
+    "ਬੀਜ ਬੈਂਕ",
+    "ਬਨਸਪਤੀ ਬਾਗ਼",
+    "ਨੈਸ਼ਨਲ ਪਾਰਕ"
+   ],
+   "explanation": "ਬਾਕੀ ਤਿੰਨਾਂ ਵਿੱਚ ਪ੍ਰਜਾਤੀਆਂ ਨੂੰ ਕੁਦਰਤੀ ਨਿਵਾਸ ਸਥਾਨ ਤੋਂ ਬਾਹਰ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
  "ENV-CP008-V1-042": {
   "en": {
    "stem": "Which of these Indian animals is listed as Critically Endangered by the IUCN?",
@@ -3103,6 +3359,38 @@
    "explanation": "ਭਾਰਤ ਦੇ 22,446 ਹਾਥੀਆਂ ਵਿੱਚੋਂ ਲਗਭਗ 6,000 ਕਰਨਾਟਕ ਵਿੱਚ ਹਨ। ਅਸਾਮ ਦੂਜੇ ਸਥਾਨ ਉੱਤੇ ਹੈ।"
   }
  },
+ "ENV-CP008-V2-060": {
+  "en": {
+   "stem": "The MIKE programme, linked with CITES, monitors the illegal killing of",
+   "options": [
+    "tigers",
+    "rhinoceroses",
+    "vultures",
+    "elephants"
+   ],
+   "explanation": "The name stands for Monitoring the Illegal Killing of Elephants."
+  },
+  "hi": {
+   "stem": "CITES से जुड़ा MIKE कार्यक्रम किसकी अवैध हत्या पर निगरानी रखता है?",
+   "options": [
+    "बाघ",
+    "गैंडा",
+    "गिद्ध",
+    "हाथी"
+   ],
+   "explanation": "इसका पूरा नाम 'मॉनिटरिंग द इलीगल किलिंग ऑफ एलिफेंट्स' है।"
+  },
+  "pa": {
+   "stem": "CITES ਨਾਲ ਜੁੜਿਆ MIKE ਪ੍ਰੋਗਰਾਮ ਕਿਸ ਦੀ ਗੈਰ-ਕਾਨੂੰਨੀ ਹੱਤਿਆ ਉੱਤੇ ਨਜ਼ਰ ਰੱਖਦਾ ਹੈ?",
+   "options": [
+    "ਬਾਘ",
+    "ਗੈਂਡਾ",
+    "ਗਿਰਝ",
+    "ਹਾਥੀ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਪੂਰਾ ਨਾਂ 'ਮੌਨੀਟਰਿੰਗ ਦਿ ਇਲੀਗਲ ਕਿਲਿੰਗ ਆਫ ਐਲੀਫੈਂਟਸ' ਹੈ।"
+  }
+ },
  "ENV-CP009-V1-004": {
   "en": {
    "stem": "Which is India's first biosphere reserve, set up in 1986?",
@@ -3197,6 +3485,38 @@
     "ਹੇਮਿਸ"
    ],
    "explanation": "ਇਹ ਲੱਦਾਖ ਵਿੱਚ ਹੈ ਅਤੇ ਲਗਭਗ 4,400 ਵਰਗ ਕਿਲੋਮੀਟਰ ਵਿੱਚ ਫੈਲਿਆ ਹੈ।"
+  }
+ },
+ "ENV-CP009-V1-021": {
+  "en": {
+   "stem": "Conservation reserves and community reserves were added to the Wild Life (Protection) Act by the amendment of",
+   "options": [
+    "2002",
+    "1991",
+    "2006",
+    "2022"
+   ],
+   "explanation": "The change came into force in 2003."
+  },
+  "hi": {
+   "stem": "संरक्षण रिजर्व और सामुदायिक रिजर्व वन्यजीव (संरक्षण) अधिनियम में किस वर्ष के संशोधन से जोड़े गए?",
+   "options": [
+    "2002",
+    "1991",
+    "2006",
+    "2022"
+   ],
+   "explanation": "यह परिवर्तन 2003 में लागू हुआ।"
+  },
+  "pa": {
+   "stem": "ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ ਅਤੇ ਕਮਿਊਨਿਟੀ ਰਿਜ਼ਰਵ ਜੰਗਲੀ ਜੀਵ (ਸੁਰੱਖਿਆ) ਐਕਟ ਵਿੱਚ ਕਿਸ ਸਾਲ ਦੀ ਸੋਧ ਨਾਲ ਜੋੜੇ ਗਏ?",
+   "options": [
+    "2002",
+    "1991",
+    "2006",
+    "2022"
+   ],
+   "explanation": "ਇਹ ਤਬਦੀਲੀ 2003 ਵਿੱਚ ਲਾਗੂ ਹੋਈ।"
   }
  },
  "ENV-CP009-V1-028": {
@@ -3389,6 +3709,38 @@
     "ਅਗਸਤਿਆਮਲਾਈ"
    ],
    "explanation": "ਇਹ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਹੈ ਅਤੇ ਭਾਰਤ ਦਾ 13ਵਾਂ ਖੇਤਰ ਹੈ।"
+  }
+ },
+ "ENV-CP009-V1-039": {
+  "en": {
+   "stem": "Grazing by livestock is completely prohibited in a",
+   "options": [
+    "conservation reserve",
+    "community reserve",
+    "national park",
+    "reserved forest"
+   ],
+   "explanation": "In a sanctuary it may be allowed under rules."
+  },
+  "hi": {
+   "stem": "पशुओं की चराई किसमें पूर्णतः प्रतिबंधित है?",
+   "options": [
+    "संरक्षण रिजर्व",
+    "सामुदायिक रिजर्व",
+    "राष्ट्रीय उद्यान",
+    "आरक्षित वन"
+   ],
+   "explanation": "अभयारण्य में नियमों के अंतर्गत इसकी अनुमति दी जा सकती है।"
+  },
+  "pa": {
+   "stem": "ਪਸ਼ੂਆਂ ਦੇ ਚਰਨ ਉੱਤੇ ਪੂਰੀ ਪਾਬੰਦੀ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ",
+    "ਕਮਿਊਨਿਟੀ ਰਿਜ਼ਰਵ",
+    "ਨੈਸ਼ਨਲ ਪਾਰਕ",
+    "ਰਾਖਵਾਂ ਜੰਗਲ"
+   ],
+   "explanation": "ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਵਿੱਚ ਨਿਯਮਾਂ ਅਧੀਨ ਇਸ ਦੀ ਇਜਾਜ਼ਤ ਮਿਲ ਸਕਦੀ ਹੈ।"
   }
  },
  "ENV-CP009-V1-040": {
@@ -3999,6 +4351,38 @@
    "explanation": "ਪਲਾਸਟਿਕ ਦੀਆਂ ਸਟ੍ਰਾਅ, ਪਲੇਟਾਂ, ਕੱਪ ਅਤੇ ਚਮਚੇ ਸੂਚੀ ਵਿੱਚ ਹਨ।"
   }
  },
+ "ENV-CP011-V1-013": {
+  "en": {
+   "stem": "Which of these wastes is non-biodegradable?",
+   "options": [
+    "Polythene",
+    "Paper",
+    "Vegetable peels",
+    "Cotton cloth"
+   ],
+   "explanation": "Microbes cannot easily break it down, so it stays in the soil for hundreds of years."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सा अपशिष्ट जैव-अनिम्नीकरणीय है?",
+   "options": [
+    "पॉलिथीन",
+    "कागज",
+    "सब्जी के छिलके",
+    "सूती कपड़ा"
+   ],
+   "explanation": "सूक्ष्मजीव इसे सरलता से नहीं तोड़ सकते, इसलिए यह सैकड़ों वर्ष मिट्टी में रहता है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਕੂੜਾ ਗਲਦਾ-ਸੜਦਾ ਨਹੀਂ?",
+   "options": [
+    "ਪੌਲੀਥੀਨ",
+    "ਕਾਗਜ਼",
+    "ਸਬਜ਼ੀਆਂ ਦੇ ਛਿਲਕੇ",
+    "ਸੂਤੀ ਕੱਪੜਾ"
+   ],
+   "explanation": "ਸੂਖਮ ਜੀਵ ਇਸ ਨੂੰ ਸੌਖਿਆਂ ਨਹੀਂ ਤੋੜ ਸਕਦੇ, ਇਸ ਲਈ ਇਹ ਸੈਂਕੜੇ ਸਾਲ ਮਿੱਟੀ ਵਿੱਚ ਪਿਆ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
  "ENV-CP011-V1-016": {
   "en": {
    "stem": "How many categories does India's Air Quality Index (AQI) have?",
@@ -4029,6 +4413,38 @@
     "ਛੇ"
    ],
    "explanation": "ਇਹ ਚੰਗੀ (0–50) ਤੋਂ ਗੰਭੀਰ (401–500) ਤੱਕ ਹਨ।"
+  }
+ },
+ "ENV-CP011-V1-018": {
+  "en": {
+   "stem": "The National Clean Air Programme (NCAP) was launched in",
+   "options": [
+    "2009",
+    "2019",
+    "2014",
+    "2022"
+   ],
+   "explanation": "It aims to lower particulate pollution in more than 100 cities."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय स्वच्छ वायु कार्यक्रम (NCAP) कब शुरू हुआ?",
+   "options": [
+    "2009",
+    "2019",
+    "2014",
+    "2022"
+   ],
+   "explanation": "इसका उद्देश्य 100 से अधिक शहरों में कणीय प्रदूषण घटाना है।"
+  },
+  "pa": {
+   "stem": "ਰਾਸ਼ਟਰੀ ਸਾਫ਼ ਹਵਾ ਪ੍ਰੋਗਰਾਮ (NCAP) ਕਦੋਂ ਸ਼ੁਰੂ ਹੋਇਆ?",
+   "options": [
+    "2009",
+    "2019",
+    "2014",
+    "2022"
+   ],
+   "explanation": "ਇਸ ਦਾ ਉਦੇਸ਼ 100 ਤੋਂ ਵੱਧ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਹਵਾ ਦੇ ਧੂੜ-ਕਣ ਘਟਾਉਣਾ ਹੈ।"
   }
  },
  "ENV-CP011-V1-020": {
@@ -4095,6 +4511,38 @@
    "explanation": "ਭਾਰਤ BS-IV ਤੋਂ ਸਿੱਧਾ BS-VI ਉੱਤੇ ਆਇਆ।"
   }
  },
+ "ENV-CP011-V1-027": {
+  "en": {
+   "stem": "Which of these is a secondary pollutant?",
+   "options": [
+    "Carbon monoxide",
+    "Sulphur dioxide",
+    "Ozone",
+    "Lead"
+   ],
+   "explanation": "It forms near the ground when nitrogen oxides and hydrocarbons react in sunlight."
+  },
+  "hi": {
+   "stem": "इनमें से द्वितीयक प्रदूषक कौन-सा है?",
+   "options": [
+    "कार्बन मोनोऑक्साइड",
+    "सल्फर डाइऑक्साइड",
+    "ओजोन",
+    "सीसा"
+   ],
+   "explanation": "यह भूमि के निकट सूर्य के प्रकाश में नाइट्रोजन ऑक्साइड और हाइड्रोकार्बन की अभिक्रिया से बनती है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਸੈਕੰਡਰੀ ਪ੍ਰਦੂਸ਼ਕ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਕਾਰਬਨ ਮੋਨੋਆਕਸਾਈਡ",
+    "ਸਲਫਰ ਡਾਈਆਕਸਾਈਡ",
+    "ਓਜ਼ੋਨ",
+    "ਸਿੱਕਾ"
+   ],
+   "explanation": "ਇਹ ਜ਼ਮੀਨ ਨੇੜੇ ਧੁੱਪ ਵਿੱਚ ਨਾਈਟ੍ਰੋਜਨ ਆਕਸਾਈਡਾਂ ਅਤੇ ਹਾਈਡ੍ਰੋਕਾਰਬਨਾਂ ਦੀ ਕਿਰਿਆ ਨਾਲ ਬਣਦੀ ਹੈ।"
+  }
+ },
  "ENV-CP011-V1-028": {
   "en": {
    "stem": "Plastic pieces smaller than what size are called microplastics?",
@@ -4157,6 +4605,38 @@
     "ਛੇ"
    ],
    "explanation": "ਇਹ ਗਿੱਲਾ, ਸੁੱਕਾ, ਸੈਨੇਟਰੀ ਅਤੇ ਖ਼ਾਸ ਸੰਭਾਲ ਵਾਲਾ ਕੂੜਾ ਹਨ।"
+  }
+ },
+ "ENV-CP011-V1-039": {
+  "en": {
+   "stem": "The Graded Response Action Plan (GRAP) deals with air pollution in",
+   "options": [
+    "Mumbai",
+    "Kolkata",
+    "Delhi-NCR",
+    "Bengaluru"
+   ],
+   "explanation": "Stricter steps are taken as the Air Quality Index gets worse."
+  },
+  "hi": {
+   "stem": "ग्रेडेड रिस्पांस एक्शन प्लान (GRAP) कहाँ के वायु प्रदूषण से संबंधित है?",
+   "options": [
+    "मुंबई",
+    "कोलकाता",
+    "दिल्ली-NCR",
+    "बेंगलुरु"
+   ],
+   "explanation": "वायु गुणवत्ता सूचकांक बिगड़ने पर अधिक कड़े कदम उठाए जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਗ੍ਰੇਡਿਡ ਰਿਸਪਾਂਸ ਐਕਸ਼ਨ ਪਲਾਨ (GRAP) ਕਿੱਥੋਂ ਦੇ ਹਵਾ ਪ੍ਰਦੂਸ਼ਣ ਬਾਰੇ ਹੈ?",
+   "options": [
+    "ਮੁੰਬਈ",
+    "ਕੋਲਕਾਤਾ",
+    "ਦਿੱਲੀ-NCR",
+    "ਬੈਂਗਲੁਰੂ"
+   ],
+   "explanation": "ਹਵਾ ਗੁਣਵੱਤਾ ਸੂਚਕ ਅੰਕ ਵਿਗੜਨ ਉੱਤੇ ਹੋਰ ਸਖ਼ਤ ਕਦਮ ਚੁੱਕੇ ਜਾਂਦੇ ਹਨ।"
   }
  },
  "ENV-CP011-V1-040": {
@@ -4511,6 +4991,38 @@
    "explanation": "ਇਸ ਨਾਲ ਖ਼ੂਨ ਘੱਟ ਆਕਸੀਜਨ ਲਿਜਾਂਦਾ ਹੈ ਅਤੇ ਚਮੜੀ ਨੀਲੀ ਪੈ ਜਾਂਦੀ ਹੈ।"
   }
  },
+ "ENV-CP012-V1-027": {
+  "en": {
+   "stem": "Lead poisoning is also known as",
+   "options": [
+    "fluorosis",
+    "silicosis",
+    "plumbism",
+    "goitre"
+   ],
+   "explanation": "The name comes from plumbum, the Latin word for lead."
+  },
+  "hi": {
+   "stem": "सीसा विषाक्तता को और किस नाम से जानते हैं?",
+   "options": [
+    "फ्लोरोसिस",
+    "सिलिकोसिस",
+    "प्लंबिज्म",
+    "घेंघा"
+   ],
+   "explanation": "यह नाम सीसे के लैटिन शब्द 'प्लंबम' से आया है।"
+  },
+  "pa": {
+   "stem": "ਸਿੱਕੇ ਦੇ ਜ਼ਹਿਰ ਦੇ ਅਸਰ ਨੂੰ ਹੋਰ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣਦੇ ਹਨ?",
+   "options": [
+    "ਫਲੋਰੋਸਿਸ",
+    "ਸਿਲੀਕੋਸਿਸ",
+    "ਪਲੰਬਿਜ਼ਮ",
+    "ਗਿੱਲ੍ਹੜ"
+   ],
+   "explanation": "ਇਹ ਨਾਂ ਸਿੱਕੇ ਦੇ ਲਾਤੀਨੀ ਸ਼ਬਦ 'ਪਲੰਬਮ' ਤੋਂ ਆਇਆ ਹੈ।"
+  }
+ },
  "ENV-CP012-V1-028": {
   "en": {
    "stem": "Yellow, stained teeth and stiff bones from drinking water are signs of excess",
@@ -4605,6 +5117,38 @@
     "ਆਰਸੈਨਿਕ"
    ],
    "explanation": "ਪੱਛਮੀ ਬੰਗਾਲ ਅਤੇ ਬਿਹਾਰ ਵਿੱਚ ਆਰਸੈਨਿਕ ਗੰਭੀਰ ਸਮੱਸਿਆ ਹੈ।"
+  }
+ },
+ "ENV-CP012-V1-037": {
+  "en": {
+   "stem": "Breathing in asbestos fibres can cause",
+   "options": [
+    "asbestosis",
+    "malaria",
+    "scurvy",
+    "cholera"
+   ],
+   "explanation": "It scars the lungs and can also lead to lung cancer."
+  },
+  "hi": {
+   "stem": "एस्बेस्टस के रेशे साँस में जाने से क्या हो सकता है?",
+   "options": [
+    "एस्बेस्टोसिस",
+    "मलेरिया",
+    "स्कर्वी",
+    "हैजा"
+   ],
+   "explanation": "इससे फेफड़ों में घाव के निशान बनते हैं और फेफड़ों का कैंसर भी हो सकता है।"
+  },
+  "pa": {
+   "stem": "ਐਸਬੈਸਟਸ ਦੇ ਰੇਸ਼ੇ ਸਾਹ ਰਾਹੀਂ ਅੰਦਰ ਜਾਣ ਨਾਲ ਕੀ ਹੋ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "ਐਸਬੈਸਟੋਸਿਸ",
+    "ਮਲੇਰੀਆ",
+    "ਸਕਰਵੀ",
+    "ਹੈਜ਼ਾ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਫੇਫੜਿਆਂ ਉੱਤੇ ਦਾਗ਼ ਪੈਂਦੇ ਹਨ ਅਤੇ ਫੇਫੜਿਆਂ ਦਾ ਕੈਂਸਰ ਵੀ ਹੋ ਸਕਦਾ ਹੈ।"
   }
  },
  "ENV-CP012-V1-038": {
@@ -5439,6 +5983,38 @@
    "explanation": "ਹੱਦ ਤੋਂ ਘੱਟ ਨਿਕਾਸ ਕਰਨ ਵਾਲੇ ਇਹ ਕ੍ਰੈਡਿਟ ਵੇਚ ਸਕਦੇ ਹਨ।"
   }
  },
+ "ENV-CP014-V1-027": {
+  "en": {
+   "stem": "The five climate promises made by India at COP26 in Glasgow are called",
+   "options": [
+    "Panchsheel",
+    "Panchayat",
+    "Panchamrit",
+    "Panchtatva"
+   ],
+   "explanation": "They include net zero by 2070 and 500 GW of non-fossil capacity by 2030."
+  },
+  "hi": {
+   "stem": "ग्लासगो के COP26 में भारत द्वारा किए गए पाँच जलवायु वादे क्या कहलाते हैं?",
+   "options": [
+    "पंचशील",
+    "पंचायत",
+    "पंचामृत",
+    "पंचतत्व"
+   ],
+   "explanation": "इनमें 2070 तक नेट जीरो और 2030 तक 500 GW गैर-जीवाश्म क्षमता शामिल हैं।"
+  },
+  "pa": {
+   "stem": "ਗਲਾਸਗੋ ਦੇ COP26 ਵਿੱਚ ਭਾਰਤ ਵੱਲੋਂ ਕੀਤੇ ਪੰਜ ਜਲਵਾਯੂ ਵਾਅਦੇ ਕੀ ਕਹਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਪੰਚਸ਼ੀਲ",
+    "ਪੰਚਾਇਤ",
+    "ਪੰਚਅੰਮ੍ਰਿਤ",
+    "ਪੰਜ ਤੱਤ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚ 2070 ਤੱਕ ਨੈੱਟ ਜ਼ੀਰੋ ਅਤੇ 2030 ਤੱਕ 500 GW ਗੈਰ-ਜੀਵਾਸ਼ਮ ਸਮਰੱਥਾ ਸ਼ਾਮਲ ਹਨ।"
+  }
+ },
  "ENV-CP014-V1-028": {
   "en": {
    "stem": "The National Green Hydrogen Mission aims to produce how much green hydrogen a year by 2030?",
@@ -5469,6 +6045,38 @@
     "50 ਲੱਖ ਟਨ"
    ],
    "explanation": "ਹਰੀ ਹਾਈਡ੍ਰੋਜਨ ਨਵਿਆਉਣਯੋਗ ਬਿਜਲੀ ਨਾਲ ਪਾਣੀ ਨੂੰ ਤੋੜ ਕੇ ਬਣਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP014-V1-033": {
+  "en": {
+   "stem": "Building sea walls against a rising sea is an example of climate",
+   "options": [
+    "adaptation",
+    "mitigation",
+    "compensation",
+    "monitoring"
+   ],
+   "explanation": "Mitigation means cutting emissions or storing more carbon."
+  },
+  "hi": {
+   "stem": "बढ़ते समुद्र से बचने के लिए समुद्री दीवार बनाना जलवायु के संदर्भ में क्या है?",
+   "options": [
+    "अनुकूलन",
+    "शमन",
+    "क्षतिपूर्ति",
+    "निगरानी"
+   ],
+   "explanation": "शमन का अर्थ उत्सर्जन घटाना या अधिक कार्बन संचित करना है।"
+  },
+  "pa": {
+   "stem": "ਵਧਦੇ ਸਮੁੰਦਰ ਤੋਂ ਬਚਣ ਲਈ ਕੰਧ ਬਣਾਉਣਾ ਜਲਵਾਯੂ ਦੇ ਪੱਖੋਂ ਕੀ ਹੈ?",
+   "options": [
+    "ਅਨੁਕੂਲਨ",
+    "ਮਿਟੀਗੇਸ਼ਨ",
+    "ਮੁਆਵਜ਼ਾ",
+    "ਨਿਗਰਾਨੀ"
+   ],
+   "explanation": "ਮਿਟੀਗੇਸ਼ਨ ਦਾ ਅਰਥ ਨਿਕਾਸ ਘਟਾਉਣਾ ਜਾਂ ਵੱਧ ਕਾਰਬਨ ਜਮ੍ਹਾਂ ਕਰਨਾ ਹੈ।"
   }
  },
  "ENV-CP014-V1-041": {
@@ -5663,6 +6271,70 @@
    "explanation": "ਇਹ ਇੰਚਿਓਨ ਦੇ ਸੌਂਗਡੋ ਵਿੱਚ ਹੈ ਅਤੇ ਵਿਕਾਸਸ਼ੀਲ ਦੇਸ਼ਾਂ ਦੀ ਮਦਦ ਕਰਦਾ ਹੈ।"
   }
  },
+ "ENV-CP014-V2-059": {
+  "en": {
+   "stem": "India's Green Credit Programme, notified in 2023, rewards",
+   "options": [
+    "early payment of bank loans",
+    "purchase of imported cars",
+    "voluntary environment-friendly actions",
+    "use of cash payments"
+   ],
+   "explanation": "Tree planting is one such action."
+  },
+  "hi": {
+   "stem": "2023 में अधिसूचित भारत का ग्रीन क्रेडिट कार्यक्रम किसे पुरस्कृत करता है?",
+   "options": [
+    "बैंक ऋण का शीघ्र भुगतान",
+    "आयातित कार की खरीद",
+    "स्वैच्छिक पर्यावरण हितैषी कार्य",
+    "नकद भुगतान का उपयोग"
+   ],
+   "explanation": "वृक्षारोपण ऐसा ही एक कार्य है।"
+  },
+  "pa": {
+   "stem": "2023 ਵਿੱਚ ਐਲਾਨਿਆ ਭਾਰਤ ਦਾ ਗ੍ਰੀਨ ਕ੍ਰੈਡਿਟ ਪ੍ਰੋਗਰਾਮ ਕਿਸ ਲਈ ਇਨਾਮ ਦਿੰਦਾ ਹੈ?",
+   "options": [
+    "ਬੈਂਕ ਕਰਜ਼ੇ ਦੀ ਛੇਤੀ ਅਦਾਇਗੀ",
+    "ਵਿਦੇਸ਼ੀ ਕਾਰਾਂ ਦੀ ਖ਼ਰੀਦ",
+    "ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਕੀਤੇ ਵਾਤਾਵਰਨ-ਪੱਖੀ ਕੰਮ",
+    "ਨਕਦ ਭੁਗਤਾਨ ਦੀ ਵਰਤੋਂ"
+   ],
+   "explanation": "ਰੁੱਖ ਲਾਉਣਾ ਅਜਿਹਾ ਹੀ ਇੱਕ ਕੰਮ ਹੈ।"
+  }
+ },
+ "ENV-CP015-V1-011": {
+  "en": {
+   "stem": "The Central Pollution Control Board was set up in",
+   "options": [
+    "1962",
+    "1986",
+    "1974",
+    "2010"
+   ],
+   "explanation": "It was formed under the Water Act and later given work under the Air Act."
+  },
+  "hi": {
+   "stem": "केंद्रीय प्रदूषण नियंत्रण बोर्ड की स्थापना कब हुई?",
+   "options": [
+    "1962",
+    "1986",
+    "1974",
+    "2010"
+   ],
+   "explanation": "यह जल अधिनियम के अंतर्गत बना और बाद में इसे वायु अधिनियम का कार्य भी मिला।"
+  },
+  "pa": {
+   "stem": "ਕੇਂਦਰੀ ਪ੍ਰਦੂਸ਼ਣ ਕੰਟਰੋਲ ਬੋਰਡ ਕਦੋਂ ਬਣਿਆ?",
+   "options": [
+    "1962",
+    "1986",
+    "1974",
+    "2010"
+   ],
+   "explanation": "ਇਹ ਜਲ ਐਕਟ ਅਧੀਨ ਬਣਿਆ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਇਸ ਨੂੰ ਹਵਾ ਐਕਟ ਦਾ ਕੰਮ ਵੀ ਮਿਲਿਆ।"
+  }
+ },
  "ENV-CP015-V1-012": {
   "en": {
    "stem": "Within how many months should the National Green Tribunal try to decide a case?",
@@ -5727,6 +6399,38 @@
    "explanation": "ਇਹ 1976 ਵਿੱਚ ਪਾਸ ਹੋਈ।"
   }
  },
+ "ENV-CP015-V1-020": {
+  "en": {
+   "stem": "By which amendment were forests and wildlife moved from the State List to the Concurrent List?",
+   "options": [
+    "44th",
+    "61st",
+    "91st",
+    "42nd"
+   ],
+   "explanation": "Since 1976 both Parliament and State legislatures can make laws on them."
+  },
+  "hi": {
+   "stem": "किस संशोधन से वन और वन्यजीव राज्य सूची से समवर्ती सूची में लाए गए?",
+   "options": [
+    "44वाँ",
+    "61वाँ",
+    "91वाँ",
+    "42वाँ"
+   ],
+   "explanation": "1976 से इन पर संसद और राज्य विधानमंडल दोनों कानून बना सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਸੋਧ ਨਾਲ ਜੰਗਲ ਅਤੇ ਜੰਗਲੀ ਜੀਵ ਰਾਜ ਸੂਚੀ ਤੋਂ ਸਮਵਰਤੀ ਸੂਚੀ ਵਿੱਚ ਲਿਆਂਦੇ ਗਏ?",
+   "options": [
+    "44ਵੀਂ",
+    "61ਵੀਂ",
+    "91ਵੀਂ",
+    "42ਵੀਂ"
+   ],
+   "explanation": "1976 ਤੋਂ ਇਨ੍ਹਾਂ ਉੱਤੇ ਸੰਸਦ ਅਤੇ ਰਾਜ ਵਿਧਾਨ ਮੰਡਲ ਦੋਵੇਂ ਕਾਨੂੰਨ ਬਣਾ ਸਕਦੇ ਹਨ।"
+  }
+ },
  "ENV-CP015-V1-024": {
   "en": {
    "stem": "Coastal Regulation Zone (CRZ) rules are issued under which Act?",
@@ -5757,6 +6461,38 @@
     "ਵਾਤਾਵਰਨ (ਸੁਰੱਖਿਆ) ਐਕਟ, 1986"
    ],
    "explanation": "ਇਹ ਸਮੁੰਦਰੀ ਕੰਢੇ ਨੇੜੇ ਉਸਾਰੀ ਅਤੇ ਉਦਯੋਗਾਂ ਨੂੰ ਕੰਟਰੋਲ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP015-V1-026": {
+  "en": {
+   "stem": "The National Green Tribunal started on",
+   "options": [
+    "5 June 1986",
+    "18 October 2010",
+    "26 January 2002",
+    "2 October 2014"
+   ],
+   "explanation": "India was among the first countries to set up a special environment court."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय हरित अधिकरण की स्थापना कब हुई?",
+   "options": [
+    "5 जून 1986",
+    "18 अक्टूबर 2010",
+    "26 जनवरी 2002",
+    "2 अक्टूबर 2014"
+   ],
+   "explanation": "भारत विशेष पर्यावरण न्यायालय बनाने वाले पहले देशों में है।"
+  },
+  "pa": {
+   "stem": "ਨੈਸ਼ਨਲ ਗ੍ਰੀਨ ਟ੍ਰਿਬਿਊਨਲ ਕਦੋਂ ਬਣਿਆ?",
+   "options": [
+    "5 ਜੂਨ 1986",
+    "18 ਅਕਤੂਬਰ 2010",
+    "26 ਜਨਵਰੀ 2002",
+    "2 ਅਕਤੂਬਰ 2014"
+   ],
+   "explanation": "ਭਾਰਤ ਖ਼ਾਸ ਵਾਤਾਵਰਨ ਅਦਾਲਤ ਬਣਾਉਣ ਵਾਲੇ ਪਹਿਲੇ ਦੇਸ਼ਾਂ ਵਿੱਚ ਹੈ।"
   }
  },
  "ENV-CP015-V1-030": {
@@ -5791,6 +6527,38 @@
    "explanation": "ਇਹ 1976 ਵਿੱਚ ਜੋੜਿਆ ਗਿਆ ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਹੈ।"
   }
  },
+ "ENV-CP015-V1-032": {
+  "en": {
+   "stem": "Orders of the National Green Tribunal can be appealed directly in the",
+   "options": [
+    "High Court",
+    "District Court",
+    "Lok Adalat",
+    "Supreme Court"
+   ],
+   "explanation": "The appeal must be filed within 90 days."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय हरित अधिकरण के आदेश के विरुद्ध सीधी अपील कहाँ की जाती है?",
+   "options": [
+    "उच्च न्यायालय",
+    "जिला न्यायालय",
+    "लोक अदालत",
+    "सर्वोच्च न्यायालय"
+   ],
+   "explanation": "अपील 90 दिनों के भीतर करनी होती है।"
+  },
+  "pa": {
+   "stem": "ਨੈਸ਼ਨਲ ਗ੍ਰੀਨ ਟ੍ਰਿਬਿਊਨਲ ਦੇ ਹੁਕਮ ਵਿਰੁੱਧ ਸਿੱਧੀ ਅਪੀਲ ਕਿੱਥੇ ਕੀਤੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਹਾਈ ਕੋਰਟ",
+    "ਜ਼ਿਲ੍ਹਾ ਅਦਾਲਤ",
+    "ਲੋਕ ਅਦਾਲਤ",
+    "ਸੁਪਰੀਮ ਕੋਰਟ"
+   ],
+   "explanation": "ਅਪੀਲ 90 ਦਿਨਾਂ ਦੇ ਅੰਦਰ ਕਰਨੀ ਪੈਂਦੀ ਹੈ।"
+  }
+ },
  "ENV-CP015-V1-035": {
   "en": {
    "stem": "Courts have read the right to a clean environment into which Fundamental Right?",
@@ -5821,6 +6589,38 @@
     "ਅਨੁਛੇਦ 29"
    ],
    "explanation": "ਸੁਪਰੀਮ ਕੋਰਟ ਇਸ ਨੂੰ ਜੀਵਨ ਦੇ ਅਧਿਕਾਰ ਦਾ ਹਿੱਸਾ ਮੰਨਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP015-V1-036": {
+  "en": {
+   "stem": "Which of these environmental laws was passed first?",
+   "options": [
+    "Water (Pollution) Act",
+    "Air (Pollution) Act",
+    "Environment (Protection) Act",
+    "Wild Life (Protection) Act"
+   ],
+   "explanation": "It is of 1972. The others are of 1974, 1981 and 1986."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सा पर्यावरण कानून सबसे पहले पारित हुआ?",
+   "options": [
+    "जल (प्रदूषण) अधिनियम",
+    "वायु (प्रदूषण) अधिनियम",
+    "पर्यावरण (संरक्षण) अधिनियम",
+    "वन्यजीव (संरक्षण) अधिनियम"
+   ],
+   "explanation": "यह 1972 का है। अन्य 1974, 1981 और 1986 के हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਵਾਤਾਵਰਨ ਕਾਨੂੰਨ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਪਾਸ ਹੋਇਆ?",
+   "options": [
+    "ਜਲ (ਪ੍ਰਦੂਸ਼ਣ) ਐਕਟ",
+    "ਹਵਾ (ਪ੍ਰਦੂਸ਼ਣ) ਐਕਟ",
+    "ਵਾਤਾਵਰਨ (ਸੁਰੱਖਿਆ) ਐਕਟ",
+    "ਜੰਗਲੀ ਜੀਵ (ਸੁਰੱਖਿਆ) ਐਕਟ"
+   ],
+   "explanation": "ਇਹ 1972 ਦਾ ਹੈ। ਬਾਕੀ 1974, 1981 ਅਤੇ 1986 ਦੇ ਹਨ।"
   }
  },
  "ENV-CP015-V1-037": {
@@ -6015,6 +6815,166 @@
    "explanation": "ਅਜਿਹੇ ਪਦਾਰਥ ਰੱਖਣ ਵਾਲੇ ਮਾਲਕਾਂ ਨੂੰ ਬੀਮਾ ਕਰਵਾਉਣਾ ਪੈਂਦਾ ਹੈ।"
   }
  },
+ "ENV-CP015-V2-049": {
+  "en": {
+   "stem": "In environmental law, EIA stands for",
+   "options": [
+    "Environmental Impact Assessment",
+    "Environmental Income Account",
+    "Energy Investment Agreement",
+    "Ecological Inspection Authority"
+   ],
+   "explanation": "It studies the likely effects of a project before it is approved."
+  },
+  "hi": {
+   "stem": "पर्यावरण कानून में EIA का पूरा रूप क्या है?",
+   "options": [
+    "एनवायरनमेंटल इम्पैक्ट असेसमेंट",
+    "एनवायरनमेंटल इनकम अकाउंट",
+    "एनर्जी इन्वेस्टमेंट एग्रीमेंट",
+    "इकोलॉजिकल इंस्पेक्शन अथॉरिटी"
+   ],
+   "explanation": "इसमें परियोजना की स्वीकृति से पहले उसके संभावित प्रभाव देखे जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਵਾਤਾਵਰਨ ਕਾਨੂੰਨ ਵਿੱਚ EIA ਦਾ ਪੂਰਾ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "ਐਨਵਾਇਰਨਮੈਂਟਲ ਇੰਪੈਕਟ ਅਸੈੱਸਮੈਂਟ",
+    "ਐਨਵਾਇਰਨਮੈਂਟਲ ਇਨਕਮ ਅਕਾਊਂਟ",
+    "ਐਨਰਜੀ ਇਨਵੈਸਟਮੈਂਟ ਐਗਰੀਮੈਂਟ",
+    "ਈਕੋਲੋਜੀਕਲ ਇੰਸਪੈਕਸ਼ਨ ਅਥਾਰਟੀ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਪ੍ਰੋਜੈਕਟ ਦੀ ਮਨਜ਼ੂਰੀ ਤੋਂ ਪਹਿਲਾਂ ਉਸ ਦੇ ਸੰਭਾਵੀ ਅਸਰ ਦੇਖੇ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP015-V2-050": {
+  "en": {
+   "stem": "EIA is done at which stage of a project?",
+   "options": [
+    "After an accident",
+    "Before approval",
+    "After closure",
+    "During annual audit"
+   ],
+   "explanation": "Its findings help decide whether the project should be cleared."
+  },
+  "hi": {
+   "stem": "परियोजना के किस चरण में EIA किया जाता है?",
+   "options": [
+    "दुर्घटना के बाद",
+    "स्वीकृति से पहले",
+    "बंद होने के बाद",
+    "वार्षिक लेखापरीक्षा में"
+   ],
+   "explanation": "इसके निष्कर्ष से तय होता है कि परियोजना को स्वीकृति दी जाए या नहीं।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੋਜੈਕਟ ਦੇ ਕਿਸ ਪੜਾਅ ਉੱਤੇ EIA ਕੀਤਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਹਾਦਸੇ ਤੋਂ ਬਾਅਦ",
+    "ਮਨਜ਼ੂਰੀ ਤੋਂ ਪਹਿਲਾਂ",
+    "ਬੰਦ ਹੋਣ ਤੋਂ ਬਾਅਦ",
+    "ਸਾਲਾਨਾ ਆਡਿਟ ਵੇਲੇ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਨਤੀਜਿਆਂ ਤੋਂ ਤੈਅ ਹੁੰਦਾ ਹੈ ਕਿ ਪ੍ਰੋਜੈਕਟ ਨੂੰ ਮਨਜ਼ੂਰੀ ਦਿੱਤੀ ਜਾਵੇ ਜਾਂ ਨਹੀਂ।"
+  }
+ },
+ "ENV-CP015-V2-051": {
+  "en": {
+   "stem": "Under the EIA Notification, 2006, Category A projects are cleared by the",
+   "options": [
+    "Gram Panchayat",
+    "District Collector",
+    "Central Government",
+    "Municipal corporation"
+   ],
+   "explanation": "Category B projects are handled at the State level."
+  },
+  "hi": {
+   "stem": "EIA अधिसूचना, 2006 के अंतर्गत श्रेणी A की परियोजनाओं को स्वीकृति कौन देता है?",
+   "options": [
+    "ग्राम पंचायत",
+    "जिला कलेक्टर",
+    "केंद्र सरकार",
+    "नगर निगम"
+   ],
+   "explanation": "श्रेणी B की परियोजनाएँ राज्य स्तर पर देखी जाती हैं।"
+  },
+  "pa": {
+   "stem": "EIA ਨੋਟੀਫਿਕੇਸ਼ਨ, 2006 ਅਧੀਨ ਸ਼੍ਰੇਣੀ A ਦੇ ਪ੍ਰੋਜੈਕਟਾਂ ਨੂੰ ਮਨਜ਼ੂਰੀ ਕੌਣ ਦਿੰਦਾ ਹੈ?",
+   "options": [
+    "ਗ੍ਰਾਮ ਪੰਚਾਇਤ",
+    "ਜ਼ਿਲ੍ਹਾ ਕਲੈਕਟਰ",
+    "ਕੇਂਦਰ ਸਰਕਾਰ",
+    "ਨਗਰ ਨਿਗਮ"
+   ],
+   "explanation": "ਸ਼੍ਰੇਣੀ B ਦੇ ਪ੍ਰੋਜੈਕਟ ਰਾਜ ਪੱਧਰ ਉੱਤੇ ਦੇਖੇ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP015-V2-052": {
+  "en": {
+   "stem": "In which stage of EIA are local people allowed to give their views?",
+   "options": [
+    "Screening",
+    "Scoping",
+    "Appraisal",
+    "Public consultation"
+   ],
+   "explanation": "Screening decides whether an EIA is needed and scoping decides what it should cover."
+  },
+  "hi": {
+   "stem": "EIA के किस चरण में स्थानीय लोग अपने विचार रख सकते हैं?",
+   "options": [
+    "स्क्रीनिंग",
+    "स्कोपिंग",
+    "मूल्यांकन",
+    "जन परामर्श"
+   ],
+   "explanation": "स्क्रीनिंग तय करती है कि EIA आवश्यक है या नहीं और स्कोपिंग उसका दायरा तय करती है।"
+  },
+  "pa": {
+   "stem": "EIA ਦੇ ਕਿਸ ਪੜਾਅ ਵਿੱਚ ਸਥਾਨਕ ਲੋਕ ਆਪਣੇ ਵਿਚਾਰ ਦੇ ਸਕਦੇ ਹਨ?",
+   "options": [
+    "ਸਕਰੀਨਿੰਗ",
+    "ਸਕੋਪਿੰਗ",
+    "ਅੰਤਿਮ ਪੜਤਾਲ",
+    "ਲੋਕ ਸਲਾਹ-ਮਸ਼ਵਰਾ"
+   ],
+   "explanation": "ਸਕਰੀਨਿੰਗ ਤੈਅ ਕਰਦੀ ਹੈ ਕਿ EIA ਦੀ ਲੋੜ ਹੈ ਜਾਂ ਨਹੀਂ ਅਤੇ ਸਕੋਪਿੰਗ ਉਸ ਦਾ ਦਾਇਰਾ ਤੈਅ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP015-V2-054": {
+  "en": {
+   "stem": "The EIA Notification, 2006 was issued under which Act?",
+   "options": [
+    "Water Act, 1974",
+    "Environment (Protection) Act, 1986",
+    "Air Act, 1981",
+    "Biological Diversity Act, 2002"
+   ],
+   "explanation": "The first EIA notification under this Act came in 1994."
+  },
+  "hi": {
+   "stem": "EIA अधिसूचना, 2006 किस अधिनियम के अंतर्गत जारी हुई?",
+   "options": [
+    "जल अधिनियम, 1974",
+    "पर्यावरण (संरक्षण) अधिनियम, 1986",
+    "वायु अधिनियम, 1981",
+    "जैव विविधता अधिनियम, 2002"
+   ],
+   "explanation": "इस अधिनियम के अंतर्गत पहली EIA अधिसूचना 1994 में आई थी।"
+  },
+  "pa": {
+   "stem": "EIA ਨੋਟੀਫਿਕੇਸ਼ਨ, 2006 ਕਿਸ ਐਕਟ ਅਧੀਨ ਜਾਰੀ ਹੋਇਆ?",
+   "options": [
+    "ਜਲ ਐਕਟ, 1974",
+    "ਵਾਤਾਵਰਨ (ਸੁਰੱਖਿਆ) ਐਕਟ, 1986",
+    "ਹਵਾ ਐਕਟ, 1981",
+    "ਜੈਵ ਵਿਭਿੰਨਤਾ ਐਕਟ, 2002"
+   ],
+   "explanation": "ਇਸ ਐਕਟ ਅਧੀਨ ਪਹਿਲਾ EIA ਨੋਟੀਫਿਕੇਸ਼ਨ 1994 ਵਿੱਚ ਆਇਆ ਸੀ।"
+  }
+ },
  "ENV-CP015-V2-056": {
   "en": {
    "stem": "Which principle says that lack of full scientific proof is no reason to delay steps against serious harm?",
@@ -6109,6 +7069,70 @@
     "ਵਣ ਅਧਿਕਾਰੀ"
    ],
    "explanation": "ਉਨ੍ਹਾਂ ਦੇ ਮੁਕੱਦਮੇ ਤਾਜ ਮਹਿਲ, ਗੰਗਾ ਅਤੇ ਦਿੱਲੀ ਦੇ ਵਾਹਨ ਪ੍ਰਦੂਸ਼ਣ ਬਾਰੇ ਸਨ।"
+  }
+ },
+ "ENV-CP015-V2-060": {
+  "en": {
+   "stem": "Which is the correct order of stages in the EIA process?",
+   "options": [
+    "Appraisal → Screening → Scoping → Public consultation",
+    "Scoping → Appraisal → Public consultation → Screening",
+    "Public consultation → Appraisal → Screening → Scoping",
+    "Screening → Scoping → Public consultation → Appraisal"
+   ],
+   "explanation": "These four stages are given in the EIA Notification, 2006."
+  },
+  "hi": {
+   "stem": "EIA प्रक्रिया के चरणों का सही क्रम कौन-सा है?",
+   "options": [
+    "मूल्यांकन → स्क्रीनिंग → स्कोपिंग → जन परामर्श",
+    "स्कोपिंग → मूल्यांकन → जन परामर्श → स्क्रीनिंग",
+    "जन परामर्श → मूल्यांकन → स्क्रीनिंग → स्कोपिंग",
+    "स्क्रीनिंग → स्कोपिंग → जन परामर्श → मूल्यांकन"
+   ],
+   "explanation": "ये चार चरण EIA अधिसूचना, 2006 में दिए गए हैं।"
+  },
+  "pa": {
+   "stem": "EIA ਪ੍ਰਕਿਰਿਆ ਦੇ ਪੜਾਵਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਅੰਤਿਮ ਪੜਤਾਲ → ਸਕਰੀਨਿੰਗ → ਸਕੋਪਿੰਗ → ਲੋਕ ਸਲਾਹ-ਮਸ਼ਵਰਾ",
+    "ਸਕੋਪਿੰਗ → ਅੰਤਿਮ ਪੜਤਾਲ → ਲੋਕ ਸਲਾਹ-ਮਸ਼ਵਰਾ → ਸਕਰੀਨਿੰਗ",
+    "ਲੋਕ ਸਲਾਹ-ਮਸ਼ਵਰਾ → ਅੰਤਿਮ ਪੜਤਾਲ → ਸਕਰੀਨਿੰਗ → ਸਕੋਪਿੰਗ",
+    "ਸਕਰੀਨਿੰਗ → ਸਕੋਪਿੰਗ → ਲੋਕ ਸਲਾਹ-ਮਸ਼ਵਰਾ → ਅੰਤਿਮ ਪੜਤਾਲ"
+   ],
+   "explanation": "ਇਹ ਚਾਰ ਪੜਾਅ EIA ਨੋਟੀਫਿਕੇਸ਼ਨ, 2006 ਵਿੱਚ ਦਿੱਤੇ ਗਏ ਹਨ।"
+  }
+ },
+ "ENV-CP016-V1-007": {
+  "en": {
+   "stem": "The Indian Institute of Forest Management is located at",
+   "options": [
+    "Dehradun",
+    "Coimbatore",
+    "Bhopal",
+    "Nagpur"
+   ],
+   "explanation": "The Forest Research Institute is at Dehradun."
+  },
+  "hi": {
+   "stem": "भारतीय वन प्रबंधन संस्थान कहाँ है?",
+   "options": [
+    "देहरादून",
+    "कोयंबटूर",
+    "भोपाल",
+    "नागपुर"
+   ],
+   "explanation": "वन अनुसंधान संस्थान देहरादून में है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤੀ ਵਣ ਪ੍ਰਬੰਧ ਸੰਸਥਾਨ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਦੇਹਰਾਦੂਨ",
+    "ਕੋਇੰਬਟੂਰ",
+    "ਭੋਪਾਲ",
+    "ਨਾਗਪੁਰ"
+   ],
+   "explanation": "ਵਣ ਖੋਜ ਸੰਸਥਾਨ ਦੇਹਰਾਦੂਨ ਵਿੱਚ ਹੈ।"
   }
  },
  "ENV-CP016-V1-010": {
@@ -6431,6 +7455,38 @@
    "explanation": "ਰਾਜਸਥਾਨ ਵਿੱਚ ਜੋਧਪੁਰ ਨੇੜੇ ਉੱਥੇ 363 ਬਿਸ਼ਨੋਈਆਂ ਨੇ ਕੁਰਬਾਨੀ ਦਿੱਤੀ।"
   }
  },
+ "ENV-CP016-V2-053": {
+  "en": {
+   "stem": "The Save Silent Valley movement opposed a",
+   "options": [
+    "hydroelectric dam",
+    "coal mine",
+    "nuclear plant",
+    "new highway"
+   ],
+   "explanation": "The dam on the Kunthipuzha was dropped and the area became a national park."
+  },
+  "hi": {
+   "stem": "साइलेंट वैली बचाओ आंदोलन ने किसका विरोध किया?",
+   "options": [
+    "जलविद्युत बाँध",
+    "कोयला खदान",
+    "परमाणु संयंत्र",
+    "नया राजमार्ग"
+   ],
+   "explanation": "कुंतीपुझा पर बाँध की योजना छोड़ दी गई और यह क्षेत्र राष्ट्रीय उद्यान बना।"
+  },
+  "pa": {
+   "stem": "ਸਾਇਲੈਂਟ ਵੈਲੀ ਬਚਾਓ ਅੰਦੋਲਨ ਨੇ ਕਿਸ ਦਾ ਵਿਰੋਧ ਕੀਤਾ?",
+   "options": [
+    "ਪਣ-ਬਿਜਲੀ ਡੈਮ",
+    "ਕੋਲੇ ਦੀ ਖਾਣ",
+    "ਪਰਮਾਣੂ ਪਲਾਂਟ",
+    "ਨਵੀਂ ਸੜਕ"
+   ],
+   "explanation": "ਕੁੰਤੀਪੁਝਾ ਉੱਤੇ ਡੈਮ ਦੀ ਯੋਜਨਾ ਛੱਡ ਦਿੱਤੀ ਗਈ ਅਤੇ ਇਹ ਖੇਤਰ ਨੈਸ਼ਨਲ ਪਾਰਕ ਬਣਿਆ।"
+  }
+ },
  "ENV-CP016-V2-056": {
   "en": {
    "stem": "Baba Balbir Singh Seechewal is known for cleaning which river of Punjab?",
@@ -6687,6 +7743,38 @@
    "explanation": "21 ਦਾ ਅਰਥ 21ਵੀਂ ਸਦੀ ਹੈ।"
   }
  },
+ "ENV-CP017-V1-020": {
+  "en": {
+   "stem": "The secretariat of the UNFCCC is located in",
+   "options": [
+    "Montreal",
+    "Gland",
+    "New York",
+    "Bonn"
+   ],
+   "explanation": "The secretariat of the CBD is in Montreal."
+  },
+  "hi": {
+   "stem": "UNFCCC का सचिवालय कहाँ है?",
+   "options": [
+    "मॉन्ट्रियल",
+    "ग्लैंड",
+    "न्यूयॉर्क",
+    "बॉन"
+   ],
+   "explanation": "CBD का सचिवालय मॉन्ट्रियल में है।"
+  },
+  "pa": {
+   "stem": "UNFCCC ਦਾ ਸਕੱਤਰੇਤ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਮੌਂਟਰੀਅਲ",
+    "ਗਲੈਂਡ",
+    "ਨਿਊਯਾਰਕ",
+    "ਬੌਨ"
+   ],
+   "explanation": "CBD ਦਾ ਸਕੱਤਰੇਤ ਮੌਂਟਰੀਅਲ ਵਿੱਚ ਹੈ।"
+  }
+ },
  "ENV-CP017-V1-022": {
   "en": {
    "stem": "The UNCCD, adopted in 1994, deals with",
@@ -6749,6 +7837,38 @@
     "ਪਲਾਸਟਿਕ ਦੀਆਂ ਚੀਜ਼ਾਂ"
    ],
    "explanation": "ਇਹ WWF ਅਤੇ IUCN ਨੇ ਬਣਾਈ।"
+  }
+ },
+ "ENV-CP017-V1-028": {
+  "en": {
+   "stem": "The Paris Agreement aims to hold global warming well below",
+   "options": [
+    "3°C",
+    "4°C",
+    "5°C",
+    "2°C"
+   ],
+   "explanation": "It also asks for efforts to limit warming to 1.5°C above pre-industrial levels."
+  },
+  "hi": {
+   "stem": "पेरिस समझौते का लक्ष्य वैश्विक तापन को कितने से काफी नीचे रखना है?",
+   "options": [
+    "3°C",
+    "4°C",
+    "5°C",
+    "2°C"
+   ],
+   "explanation": "यह तापन को पूर्व-औद्योगिक स्तर से 1.5°C तक सीमित रखने के प्रयास की भी बात करता है।"
+  },
+  "pa": {
+   "stem": "ਪੈਰਿਸ ਸਮਝੌਤੇ ਦਾ ਟੀਚਾ ਵਿਸ਼ਵ ਤਪਸ਼ ਨੂੰ ਕਿੰਨੇ ਤੋਂ ਕਾਫ਼ੀ ਹੇਠਾਂ ਰੱਖਣਾ ਹੈ?",
+   "options": [
+    "3°C",
+    "4°C",
+    "5°C",
+    "2°C"
+   ],
+   "explanation": "ਇਹ ਤਪਸ਼ ਨੂੰ ਉਦਯੋਗਿਕ ਯੁੱਗ ਤੋਂ ਪਹਿਲਾਂ ਦੇ ਪੱਧਰ ਤੋਂ 1.5°C ਤੱਕ ਸੀਮਿਤ ਰੱਖਣ ਦੇ ਯਤਨ ਲਈ ਵੀ ਕਹਿੰਦਾ ਹੈ।"
   }
  },
  "ENV-CP017-V1-035": {
@@ -7071,6 +8191,38 @@
    "explanation": "ਇਸ ਵਿੱਚ ਬਾਘਾਂ ਵਾਲੇ ਤੇਰਾਂ ਦੇਸ਼ ਸ਼ਾਮਲ ਹੋਏ।"
   }
  },
+ "ENV-CP018-V1-020": {
+  "en": {
+   "stem": "Who headed the Tiger Task Force set up by the Government of India in 2005?",
+   "options": [
+    "Valmik Thapar",
+    "Ullas Karanth",
+    "Belinda Wright",
+    "Sunita Narain"
+   ],
+   "explanation": "She is from the Centre for Science and Environment. The report was called 'Joining the Dots'."
+  },
+  "hi": {
+   "stem": "2005 में भारत सरकार द्वारा गठित टाइगर टास्क फोर्स का प्रमुख कौन था?",
+   "options": [
+    "वाल्मीक थापर",
+    "उल्लास कारंत",
+    "बेलिंडा राइट",
+    "सुनीता नारायण"
+   ],
+   "explanation": "वे सेंटर फॉर साइंस एंड एनवायरनमेंट से हैं। इस रिपोर्ट का नाम 'जॉइनिंग द डॉट्स' था।"
+  },
+  "pa": {
+   "stem": "2005 ਵਿੱਚ ਭਾਰਤ ਸਰਕਾਰ ਵੱਲੋਂ ਬਣਾਈ ਟਾਈਗਰ ਟਾਸਕ ਫੋਰਸ ਦਾ ਮੁਖੀ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਵਾਲਮੀਕ ਥਾਪਰ",
+    "ਉਲਾਸ ਕਾਰੰਤ",
+    "ਬੇਲਿੰਡਾ ਰਾਈਟ",
+    "ਸੁਨੀਤਾ ਨਾਰਾਇਣ"
+   ],
+   "explanation": "ਉਹ ਸੈਂਟਰ ਫਾਰ ਸਾਇੰਸ ਐਂਡ ਐਨਵਾਇਰਨਮੈਂਟ ਤੋਂ ਹਨ। ਇਸ ਰਿਪੋਰਟ ਦਾ ਨਾਂ 'ਜੌਇਨਿੰਗ ਦਿ ਡੌਟਸ' ਸੀ।"
+  }
+ },
  "ENV-CP018-V1-026": {
   "en": {
    "stem": "Which State has the most tigers as per the 2022 estimate?",
@@ -7101,6 +8253,38 @@
     "ਮਹਾਰਾਸ਼ਟਰ"
    ],
    "explanation": "ਇੱਥੇ 785 ਬਾਘ ਹਨ। ਕਰਨਾਟਕ ਵਿੱਚ 563 ਅਤੇ ਉੱਤਰਾਖੰਡ ਵਿੱਚ 560 ਹਨ।"
+  }
+ },
+ "ENV-CP018-V1-027": {
+  "en": {
+   "stem": "How many tiger reserves does India have as of 2026?",
+   "options": [
+    "50",
+    "54",
+    "58",
+    "65"
+   ],
+   "explanation": "They are spread over 18 States."
+  },
+  "hi": {
+   "stem": "2026 तक भारत में कितने बाघ आरक्षित क्षेत्र हैं?",
+   "options": [
+    "50",
+    "54",
+    "58",
+    "65"
+   ],
+   "explanation": "ये 18 राज्यों में फैले हैं।"
+  },
+  "pa": {
+   "stem": "2026 ਤੱਕ ਭਾਰਤ ਵਿੱਚ ਕਿੰਨੇ ਬਾਘ ਰਾਖਵੇਂ ਖੇਤਰ ਹਨ?",
+   "options": [
+    "50",
+    "54",
+    "58",
+    "65"
+   ],
+   "explanation": "ਇਹ 18 ਰਾਜਾਂ ਵਿੱਚ ਫੈਲੇ ਹਨ।"
   }
  },
  "ENV-CP018-V1-029": {
@@ -7165,6 +8349,38 @@
     "ਸਿਮਲੀਪਾਲ"
    ],
    "explanation": "ਇਹ ਰਾਖਵਾਂ ਖੇਤਰ ਓਡੀਸ਼ਾ ਦੇ ਮਯੂਰਭੰਜ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "ENV-CP018-V1-039": {
+  "en": {
+   "stem": "Tadoba-Andhari, a well-known tiger reserve, is in which State?",
+   "options": [
+    "Madhya Pradesh",
+    "Karnataka",
+    "Maharashtra",
+    "Telangana"
+   ],
+   "explanation": "It is in Chandrapur district."
+  },
+  "hi": {
+   "stem": "प्रसिद्ध बाघ आरक्षित क्षेत्र ताडोबा-अंधारी किस राज्य में है?",
+   "options": [
+    "मध्य प्रदेश",
+    "कर्नाटक",
+    "महाराष्ट्र",
+    "तेलंगाना"
+   ],
+   "explanation": "यह चंद्रपुर जिले में है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਸਿੱਧ ਬਾਘ ਰਾਖਵਾਂ ਖੇਤਰ ਤਾਡੋਬਾ-ਅੰਧਾਰੀ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+    "ਕਰਨਾਟਕ",
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਤੇਲੰਗਾਨਾ"
+   ],
+   "explanation": "ਇਹ ਚੰਦਰਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
   }
  },
  "ENV-CP018-V1-040": {
@@ -7743,6 +8959,38 @@
    "explanation": "ਹਰੀਕੇ, ਕਾਂਜਲੀ, ਰੋਪੜ, ਬਿਆਸ, ਕੇਸ਼ੋਪੁਰ-ਮਿਆਣੀ ਅਤੇ ਨੰਗਲ।"
   }
  },
+ "ENV-CP019-V1-048": {
+  "en": {
+   "stem": "Which Ramsar Site has the longest lake in India?",
+   "options": [
+    "Chilika",
+    "Loktak",
+    "Sambhar",
+    "Vembanad-Kol"
+   ],
+   "explanation": "Vembanad Lake in Kerala is about 96 km long. The Nehru Trophy boat race is held there."
+  },
+  "hi": {
+   "stem": "भारत की सबसे लंबी झील किस रामसर स्थल में है?",
+   "options": [
+    "चिलिका",
+    "लोकटक",
+    "सांभर",
+    "वेम्बनाड-कोल"
+   ],
+   "explanation": "केरल की वेम्बनाड झील लगभग 96 किमी लंबी है। यहाँ नेहरू ट्रॉफी नौका दौड़ होती है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੀ ਸਭ ਤੋਂ ਲੰਮੀ ਝੀਲ ਕਿਸ ਰਾਮਸਰ ਸਥਾਨ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਚਿਲਿਕਾ",
+    "ਲੋਕਟਕ",
+    "ਸਾਂਭਰ",
+    "ਵੇਂਬਨਾਡ-ਕੋਲ"
+   ],
+   "explanation": "ਕੇਰਲ ਦੀ ਵੇਂਬਨਾਡ ਝੀਲ ਲਗਭਗ 96 ਕਿਲੋਮੀਟਰ ਲੰਮੀ ਹੈ। ਇੱਥੇ ਨਹਿਰੂ ਟਰਾਫੀ ਕਿਸ਼ਤੀ ਦੌੜ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
  "ENV-CP020-V2-002": {
   "en": {
    "stem": "Earth Day is observed every year on",
@@ -8063,6 +9311,38 @@
    "explanation": "ਵਿਸ਼ਾ ਜਲਵਾਯੂ ਕਾਰਵਾਈ ਸੀ। 2025 ਵਿੱਚ ਦੱਖਣੀ ਕੋਰੀਆ ਮੇਜ਼ਬਾਨ ਸੀ।"
   }
  },
+ "ENV-CP020-V2-024": {
+  "en": {
+   "stem": "Which Sustainable Development Goal is about life below water?",
+   "options": [
+    "SDG 6",
+    "SDG 13",
+    "SDG 15",
+    "SDG 14"
+   ],
+   "explanation": "It covers oceans and seas. The 17 goals were adopted by the UN in 2015 for 2030."
+  },
+  "hi": {
+   "stem": "'जल के नीचे जीवन' किस सतत विकास लक्ष्य का विषय है?",
+   "options": [
+    "SDG 6",
+    "SDG 13",
+    "SDG 15",
+    "SDG 14"
+   ],
+   "explanation": "इसमें महासागर और समुद्र आते हैं। संयुक्त राष्ट्र ने 2030 के लिए 17 लक्ष्य 2015 में अपनाए।"
+  },
+  "pa": {
+   "stem": "'ਪਾਣੀ ਹੇਠਲਾ ਜੀਵਨ' ਕਿਸ ਟਿਕਾਊ ਵਿਕਾਸ ਟੀਚੇ ਦਾ ਵਿਸ਼ਾ ਹੈ?",
+   "options": [
+    "SDG 6",
+    "SDG 13",
+    "SDG 15",
+    "SDG 14"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਮਹਾਂਸਾਗਰ ਅਤੇ ਸਮੁੰਦਰ ਆਉਂਦੇ ਹਨ। ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਨੇ 2030 ਲਈ 17 ਟੀਚੇ 2015 ਵਿੱਚ ਅਪਣਾਏ।"
+  }
+ },
  "ENV-CP020-V2-026": {
   "en": {
    "stem": "Van Mahotsav, India's tree-planting festival, was started in 1950 by",
@@ -8253,6 +9533,38 @@
     "ਓਡੀਸ਼ਾ"
    ],
    "explanation": "ISFR 2023 ਵਿੱਚ ਇਸ ਤੋਂ ਬਾਅਦ ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼ ਅਤੇ ਛੱਤੀਸਗੜ੍ਹ ਹਨ।"
+  }
+ },
+ "ENV-CP020-V2-044": {
+  "en": {
+   "stem": "The Champions of the Earth award is given by",
+   "options": [
+    "UNESCO",
+    "WWF",
+    "the World Bank",
+    "UNEP"
+   ],
+   "explanation": "It is the highest environmental honour of the United Nations."
+  },
+  "hi": {
+   "stem": "'चैंपियंस ऑफ द अर्थ' पुरस्कार कौन देता है?",
+   "options": [
+    "UNESCO",
+    "WWF",
+    "विश्व बैंक",
+    "UNEP"
+   ],
+   "explanation": "यह संयुक्त राष्ट्र का सर्वोच्च पर्यावरण सम्मान है।"
+  },
+  "pa": {
+   "stem": "'ਚੈਂਪੀਅਨਜ਼ ਆਫ ਦਿ ਅਰਥ' ਪੁਰਸਕਾਰ ਕੌਣ ਦਿੰਦਾ ਹੈ?",
+   "options": [
+    "UNESCO",
+    "WWF",
+    "ਵਿਸ਼ਵ ਬੈਂਕ",
+    "UNEP"
+   ],
+   "explanation": "ਇਹ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦਾ ਸਭ ਤੋਂ ਉੱਚਾ ਵਾਤਾਵਰਨ ਸਨਮਾਨ ਹੈ।"
   }
  },
  "ENV-CP020-V2-045": {
