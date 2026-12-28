@@ -3487,6 +3487,2470 @@
    "explanation": "ਇਹ 2010 ਵਿੱਚ ਰਾਜ ਬਿਜਲੀ ਬੋਰਡ ਦੀ ਵੰਡ ਹੋਣ ਉੱਤੇ ਬਣੀ।"
   }
  },
+ "PGK-001-CP010-Q010": {
+  "en": {
+   "stem": "In which district of Pakistan's Punjab is the ancient city of Harappa?",
+   "options": [
+    "Rawalpindi",
+    "Sahiwal",
+    "Sialkot",
+    "Multan"
+   ],
+   "explanation": "It was the first Indus city to be excavated."
+  },
+  "hi": {
+   "stem": "प्राचीन नगर हड़प्पा पाकिस्तानी पंजाब के किस जिले में है?",
+   "options": [
+    "रावलपिंडी",
+    "साहीवाल",
+    "सियालकोट",
+    "मुल्तान"
+   ],
+   "explanation": "सिंधु सभ्यता के नगरों में सबसे पहले इसी की खुदाई हुई।"
+  },
+  "pa": {
+   "stem": "ਪੁਰਾਤਨ ਸ਼ਹਿਰ ਹੜੱਪਾ ਪਾਕਿਸਤਾਨੀ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਰਾਵਲਪਿੰਡੀ",
+    "ਸਾਹੀਵਾਲ",
+    "ਸਿਆਲਕੋਟ",
+    "ਮੁਲਤਾਨ"
+   ],
+   "explanation": "ਸਿੰਧ ਘਾਟੀ ਦੇ ਸ਼ਹਿਰਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਇਸੇ ਦੀ ਖੁਦਾਈ ਹੋਈ।"
+  }
+ },
+ "PGK-001-CP010-Q011": {
+  "en": {
+   "stem": "Dholbaha, known for its old stone sculptures, is in which district of Punjab?",
+   "options": [
+    "Mansa",
+    "Moga",
+    "Tarn Taran",
+    "Hoshiarpur"
+   ],
+   "explanation": "The village lies in the Shivalik foothills."
+  },
+  "hi": {
+   "stem": "पुरानी पत्थर की मूर्तियों के लिए प्रसिद्ध ढोलबाहा पंजाब के किस जिले में है?",
+   "options": [
+    "मानसा",
+    "मोगा",
+    "तरनतारन",
+    "होशियारपुर"
+   ],
+   "explanation": "यह गाँव शिवालिक की तलहटी में है।"
+  },
+  "pa": {
+   "stem": "ਪੱਥਰ ਦੀਆਂ ਪੁਰਾਣੀਆਂ ਮੂਰਤੀਆਂ ਲਈ ਮਸ਼ਹੂਰ ਢੋਲਬਾਹਾ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮਾਨਸਾ",
+    "ਮੋਗਾ",
+    "ਤਰਨ ਤਾਰਨ",
+    "ਹੁਸ਼ਿਆਰਪੁਰ"
+   ],
+   "explanation": "ਇਹ ਪਿੰਡ ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-CP010-Q017": {
+  "en": {
+   "stem": "Which people of Punjab fought Alexander from their fortified town of Sangala?",
+   "options": [
+    "Licchavis",
+    "Kathaians",
+    "Shakyas",
+    "Cholas"
+   ],
+   "explanation": "They were famous for their courage."
+  },
+  "hi": {
+   "stem": "पंजाब के किन लोगों ने अपने किलेबंद नगर संगल से सिकंदर का मुकाबला किया?",
+   "options": [
+    "लिच्छवि",
+    "कठ",
+    "शाक्य",
+    "चोल"
+   ],
+   "explanation": "वे अपनी वीरता के लिए प्रसिद्ध थे।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਲੋਕਾਂ ਨੇ ਆਪਣੇ ਕਿਲ੍ਹੇਬੰਦ ਸ਼ਹਿਰ ਸੰਗਲ ਤੋਂ ਸਿਕੰਦਰ ਦਾ ਟਾਕਰਾ ਕੀਤਾ?",
+   "options": [
+    "ਲਿੱਛਵੀ",
+    "ਕਠ",
+    "ਸ਼ਾਕਿਆ",
+    "ਚੋਲ"
+   ],
+   "explanation": "ਉਹ ਆਪਣੀ ਬਹਾਦਰੀ ਲਈ ਮਸ਼ਹੂਰ ਸਨ।"
+  }
+ },
+ "PGK-001-CP010-Q018": {
+  "en": {
+   "stem": "The Harappan site of Ropar stands on the bank of which river?",
+   "options": [
+    "Ravi",
+    "Ghaggar",
+    "Sutlej",
+    "Beas"
+   ],
+   "explanation": "It was the first Harappan site dug in free India."
+  },
+  "hi": {
+   "stem": "रोपड़ का हड़प्पा स्थल किस नदी के किनारे है?",
+   "options": [
+    "रावी",
+    "घग्गर",
+    "सतलुज",
+    "ब्यास"
+   ],
+   "explanation": "यह स्वतंत्र भारत में खोदा गया पहला हड़प्पा स्थल था।"
+  },
+  "pa": {
+   "stem": "ਰੋਪੜ ਦੀ ਹੜੱਪਾ ਕਾਲ ਦੀ ਥਾਂ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹੈ?",
+   "options": [
+    "ਰਾਵੀ",
+    "ਘੱਗਰ",
+    "ਸਤਲੁਜ",
+    "ਬਿਆਸ"
+   ],
+   "explanation": "ਇਹ ਆਜ਼ਾਦ ਭਾਰਤ ਵਿੱਚ ਪੁੱਟੀ ਗਈ ਪਹਿਲੀ ਹੜੱਪਾ ਥਾਂ ਸੀ।"
+  }
+ },
+ "PGK-001-CP010-Q021": {
+  "en": {
+   "stem": "How did the defeated Porus ask Alexander to treat him?",
+   "options": [
+    "As a friend",
+    "As a soldier",
+    "As a king",
+    "As a brother"
+   ],
+   "explanation": "Alexander gave him back his kingdom."
+  },
+  "hi": {
+   "stem": "पराजित पोरस ने सिकंदर से कैसा व्यवहार करने को कहा?",
+   "options": [
+    "मित्र जैसा",
+    "सैनिक जैसा",
+    "राजा जैसा",
+    "भाई जैसा"
+   ],
+   "explanation": "सिकंदर ने उसका राज्य लौटा दिया।"
+  },
+  "pa": {
+   "stem": "ਹਾਰੇ ਹੋਏ ਪੋਰਸ ਨੇ ਸਿਕੰਦਰ ਨੂੰ ਕਿਹੋ ਜਿਹਾ ਸਲੂਕ ਕਰਨ ਲਈ ਕਿਹਾ?",
+   "options": [
+    "ਦੋਸਤਾਂ ਵਾਲਾ",
+    "ਸਿਪਾਹੀਆਂ ਵਾਲਾ",
+    "ਰਾਜਿਆਂ ਵਾਲਾ",
+    "ਭਰਾਵਾਂ ਵਾਲਾ"
+   ],
+   "explanation": "ਸਿਕੰਦਰ ਨੇ ਉਸ ਦਾ ਰਾਜ ਮੋੜ ਦਿੱਤਾ।"
+  }
+ },
+ "PGK-001-CP010-Q024": {
+  "en": {
+   "stem": "Which strong eastern kingdom did Alexander's tired soldiers fear when they stopped at the Beas?",
+   "options": [
+    "Cholas of Tanjore",
+    "Nandas of Magadha",
+    "Mauryas of Kalinga",
+    "Guptas of Prayag"
+   ],
+   "explanation": "The army refused to march any further in 326 BCE."
+  },
+  "hi": {
+   "stem": "ब्यास पर रुके सिकंदर के थके सैनिक पूर्व के किस शक्तिशाली राज्य से डरते थे?",
+   "options": [
+    "तंजौर के चोल",
+    "मगध के नंद",
+    "कलिंग के मौर्य",
+    "प्रयाग के गुप्त"
+   ],
+   "explanation": "326 ईसा पूर्व में सेना ने आगे बढ़ने से इनकार कर दिया।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਸ ਉੱਤੇ ਰੁਕੇ ਸਿਕੰਦਰ ਦੇ ਥੱਕੇ ਹੋਏ ਸਿਪਾਹੀ ਪੂਰਬ ਦੇ ਕਿਹੜੇ ਤਾਕਤਵਰ ਰਾਜ ਤੋਂ ਡਰਦੇ ਸਨ?",
+   "options": [
+    "ਤੰਜੌਰ ਦੇ ਚੋਲ",
+    "ਮਗਧ ਦੇ ਨੰਦ",
+    "ਕਲਿੰਗ ਦੇ ਮੌਰੀਆ",
+    "ਪ੍ਰਯਾਗ ਦੇ ਗੁਪਤ"
+   ],
+   "explanation": "326 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਫ਼ੌਜ ਨੇ ਅੱਗੇ ਜਾਣ ਤੋਂ ਨਾਂਹ ਕਰ ਦਿੱਤੀ।"
+  }
+ },
+ "PGK-001-CP010-Q030": {
+  "en": {
+   "stem": "Charaka, the famous physician, is linked with the court of which king?",
+   "options": [
+    "Kanishka",
+    "Porus",
+    "Ambhi",
+    "Ashoka"
+   ],
+   "explanation": "His medical book is the Charaka Samhita."
+  },
+  "hi": {
+   "stem": "प्रसिद्ध वैद्य चरक का संबंध किस राजा के दरबार से माना जाता है?",
+   "options": [
+    "कनिष्क",
+    "पोरस",
+    "आंभी",
+    "अशोक"
+   ],
+   "explanation": "उनका चिकित्सा ग्रंथ चरक संहिता है।"
+  },
+  "pa": {
+   "stem": "ਮਸ਼ਹੂਰ ਵੈਦ ਚਰਕ ਦਾ ਸੰਬੰਧ ਕਿਹੜੇ ਰਾਜੇ ਦੇ ਦਰਬਾਰ ਨਾਲ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਕਨਿਸ਼ਕ",
+    "ਪੋਰਸ",
+    "ਆਂਭੀ",
+    "ਅਸ਼ੋਕ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਦਾ ਵੈਦਗੀ ਦਾ ਗ੍ਰੰਥ ਚਰਕ ਸੰਹਿਤਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP010-Q035": {
+  "en": {
+   "stem": "Which Buddhist Council was held under Kanishka?",
+   "options": [
+    "First",
+    "Second",
+    "Third",
+    "Fourth"
+   ],
+   "explanation": "It is usually placed at Kundalvana in Kashmir."
+  },
+  "hi": {
+   "stem": "कनिष्क के समय कौन-सी बौद्ध संगीति हुई?",
+   "options": [
+    "पहली",
+    "दूसरी",
+    "तीसरी",
+    "चौथी"
+   ],
+   "explanation": "इसका स्थान प्रायः कश्मीर का कुंडलवन माना जाता है।"
+  },
+  "pa": {
+   "stem": "ਕਨਿਸ਼ਕ ਦੇ ਸਮੇਂ ਕਿਹੜੀ ਬੋਧੀ ਸਭਾ ਹੋਈ?",
+   "options": [
+    "ਪਹਿਲੀ",
+    "ਦੂਜੀ",
+    "ਤੀਜੀ",
+    "ਚੌਥੀ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਥਾਂ ਆਮ ਤੌਰ ਉੱਤੇ ਕਸ਼ਮੀਰ ਦਾ ਕੁੰਡਲਵਣ ਮੰਨੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP010-Q036": {
+  "en": {
+   "stem": "The Late Harappan 'Bara culture' is named after a site near which Punjab town?",
+   "options": [
+    "Bathinda",
+    "Batala",
+    "Barnala",
+    "Rupnagar"
+   ],
+   "explanation": "Its painted pottery was found there in the 1950s."
+  },
+  "hi": {
+   "stem": "उत्तर हड़प्पा काल की 'बाड़ा संस्कृति' का नाम पंजाब के किस नगर के पास के स्थल पर है?",
+   "options": [
+    "बठिंडा",
+    "बटाला",
+    "बरनाला",
+    "रूपनगर"
+   ],
+   "explanation": "वहाँ 1950 के दशक में इसके चित्रित बर्तन मिले।"
+  },
+  "pa": {
+   "stem": "ਪਿਛਲੇ ਹੜੱਪਾ ਕਾਲ ਦੇ 'ਬਾੜਾ ਸੱਭਿਆਚਾਰ' ਦਾ ਨਾਂ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੇੜਲੀ ਥਾਂ ਉੱਤੇ ਹੈ?",
+   "options": [
+    "ਬਠਿੰਡਾ",
+    "ਬਟਾਲਾ",
+    "ਬਰਨਾਲਾ",
+    "ਰੂਪਨਗਰ"
+   ],
+   "explanation": "ਉੱਥੇ 1950 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਇਸ ਦੇ ਚਿੱਤਰਾਂ ਵਾਲੇ ਭਾਂਡੇ ਮਿਲੇ।"
+  }
+ },
+ "PGK-001-CP010-Q038": {
+  "en": {
+   "stem": "How were old Punjab tribes such as the Yaudheyas and the Malavas mostly governed?",
+   "options": [
+    "By one hereditary king",
+    "By Buddhist monks",
+    "By an assembly of chiefs",
+    "By Greek governors"
+   ],
+   "explanation": "Such republics were called ganas or sanghas."
+  },
+  "hi": {
+   "stem": "यौधेय और मालव जैसे पंजाब के प्राचीन कबीलों का शासन प्रायः कैसे चलता था?",
+   "options": [
+    "एक वंशानुगत राजा से",
+    "बौद्ध भिक्षुओं से",
+    "मुखियों की सभा से",
+    "यूनानी राज्यपालों से"
+   ],
+   "explanation": "ऐसे गणराज्यों को गण या संघ कहते थे।"
+  },
+  "pa": {
+   "stem": "ਯੌਧੇਯ ਅਤੇ ਮਾਲਵ ਵਰਗੇ ਪੰਜਾਬ ਦੇ ਪੁਰਾਤਨ ਕਬੀਲਿਆਂ ਦਾ ਰਾਜ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਵੇਂ ਚੱਲਦਾ ਸੀ?",
+   "options": [
+    "ਇੱਕ ਖ਼ਾਨਦਾਨੀ ਰਾਜੇ ਨਾਲ",
+    "ਬੋਧੀ ਭਿਕਸ਼ੂਆਂ ਨਾਲ",
+    "ਮੁਖੀਆਂ ਦੀ ਸਭਾ ਨਾਲ",
+    "ਯੂਨਾਨੀ ਗਵਰਨਰਾਂ ਨਾਲ"
+   ],
+   "explanation": "ਅਜਿਹੇ ਗਣਰਾਜਾਂ ਨੂੰ ਗਣ ਜਾਂ ਸੰਘ ਕਹਿੰਦੇ ਸਨ।"
+  }
+ },
+ "PGK-001-CP010-Q041": {
+  "en": {
+   "stem": "Which dynasty of north-west Punjab issued the 'bull and horseman' silver coins?",
+   "options": [
+    "Maurya",
+    "Chola",
+    "Gahadavala",
+    "Hindu Shahi"
+   ],
+   "explanation": "Mahmud of Ghazni ended this dynasty."
+  },
+  "hi": {
+   "stem": "उत्तर-पश्चिमी पंजाब के किस वंश ने 'बैल और घुड़सवार' वाले चाँदी के सिक्के चलाए?",
+   "options": [
+    "मौर्य",
+    "चोल",
+    "गहड़वाल",
+    "हिंदू शाही"
+   ],
+   "explanation": "महमूद गजनवी ने इस वंश का अंत किया।"
+  },
+  "pa": {
+   "stem": "ਉੱਤਰ-ਪੱਛਮੀ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਵੰਸ਼ ਨੇ 'ਬਲਦ ਅਤੇ ਘੋੜਸਵਾਰ' ਵਾਲੇ ਚਾਂਦੀ ਦੇ ਸਿੱਕੇ ਚਲਾਏ?",
+   "options": [
+    "ਮੌਰੀਆ",
+    "ਚੋਲ",
+    "ਗਹੜਵਾਲ",
+    "ਹਿੰਦੂ ਸ਼ਾਹੀ"
+   ],
+   "explanation": "ਮਹਿਮੂਦ ਗ਼ਜ਼ਨਵੀ ਨੇ ਇਸ ਵੰਸ਼ ਦਾ ਅੰਤ ਕੀਤਾ।"
+  }
+ },
+ "PGK-001-CP011-Q004": {
+  "en": {
+   "stem": "Which ruler first added Lahore to the Ghaznavid Empire?",
+   "options": [
+    "Muhammad Ghori",
+    "Timur",
+    "Mahmud of Ghazni",
+    "Babur"
+   ],
+   "explanation": "He did this after defeating the Hindu Shahis."
+  },
+  "hi": {
+   "stem": "लाहौर को गजनवी साम्राज्य में सबसे पहले किसने मिलाया?",
+   "options": [
+    "मुहम्मद गौरी",
+    "तैमूर",
+    "महमूद गजनवी",
+    "बाबर"
+   ],
+   "explanation": "उसने हिंदू शाही राजाओं को हराने के बाद ऐसा किया।"
+  },
+  "pa": {
+   "stem": "ਲਾਹੌਰ ਨੂੰ ਗ਼ਜ਼ਨਵੀ ਸਾਮਰਾਜ ਵਿੱਚ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸ ਨੇ ਰਲਾਇਆ?",
+   "options": [
+    "ਮੁਹੰਮਦ ਗੌਰੀ",
+    "ਤੈਮੂਰ",
+    "ਮਹਿਮੂਦ ਗ਼ਜ਼ਨਵੀ",
+    "ਬਾਬਰ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਹਿੰਦੂ ਸ਼ਾਹੀ ਰਾਜਿਆਂ ਨੂੰ ਹਰਾਉਣ ਤੋਂ ਬਾਅਦ ਅਜਿਹਾ ਕੀਤਾ।"
+  }
+ },
+ "PGK-001-CP011-Q005": {
+  "en": {
+   "stem": "Which favourite of Mahmud of Ghazni governed Lahore and is said to have rebuilt it?",
+   "options": [
+    "Malik Ayaz",
+    "Malik Kafur",
+    "Malik Altunia",
+    "Khizr Khan"
+   ],
+   "explanation": "His tomb is in the old city of Lahore."
+  },
+  "hi": {
+   "stem": "महमूद गजनवी के किस प्रिय व्यक्ति ने लाहौर पर शासन किया और कहते हैं कि उसे फिर बसाया?",
+   "options": [
+    "मलिक अयाज",
+    "मलिक काफूर",
+    "मलिक अल्तूनिया",
+    "खिज्र खान"
+   ],
+   "explanation": "उसका मकबरा लाहौर के पुराने नगर में है।"
+  },
+  "pa": {
+   "stem": "ਮਹਿਮੂਦ ਗ਼ਜ਼ਨਵੀ ਦੇ ਕਿਹੜੇ ਚਹੇਤੇ ਨੇ ਲਾਹੌਰ ਦਾ ਰਾਜ-ਪ੍ਰਬੰਧ ਚਲਾਇਆ ਅਤੇ ਕਿਹਾ ਜਾਂਦਾ ਹੈ ਕਿ ਇਸ ਨੂੰ ਮੁੜ ਵਸਾਇਆ?",
+   "options": [
+    "ਮਲਿਕ ਅਯਾਜ਼",
+    "ਮਲਿਕ ਕਾਫ਼ੂਰ",
+    "ਮਲਿਕ ਅਲਤੂਨੀਆ",
+    "ਖ਼ਿਜ਼ਰ ਖ਼ਾਨ"
+   ],
+   "explanation": "ਉਸ ਦਾ ਮਕਬਰਾ ਲਾਹੌਰ ਦੇ ਪੁਰਾਣੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-CP011-Q011": {
+  "en": {
+   "stem": "Whom did Akbar's army defeat in the Second Battle of Panipat in 1556?",
+   "options": [
+    "Ibrahim Lodi",
+    "Hemu",
+    "Rana Sanga",
+    "Sikandar Shah Sur"
+   ],
+   "explanation": "Akbar had been crowned at Kalanaur in Punjab earlier that year."
+  },
+  "hi": {
+   "stem": "1556 में पानीपत की दूसरी लड़ाई में अकबर की सेना ने किसे हराया?",
+   "options": [
+    "इब्राहिम लोदी",
+    "हेमू",
+    "राणा सांगा",
+    "सिकंदर शाह सूर"
+   ],
+   "explanation": "उसी वर्ष अकबर का राज्याभिषेक पंजाब के कलानौर में हुआ था।"
+  },
+  "pa": {
+   "stem": "1556 ਵਿੱਚ ਪਾਣੀਪਤ ਦੀ ਦੂਜੀ ਲੜਾਈ ਵਿੱਚ ਅਕਬਰ ਦੀ ਫ਼ੌਜ ਨੇ ਕਿਸ ਨੂੰ ਹਰਾਇਆ?",
+   "options": [
+    "ਇਬਰਾਹੀਮ ਲੋਧੀ",
+    "ਹੇਮੂ",
+    "ਰਾਣਾ ਸਾਂਗਾ",
+    "ਸਿਕੰਦਰ ਸ਼ਾਹ ਸੂਰ"
+   ],
+   "explanation": "ਉਸੇ ਸਾਲ ਅਕਬਰ ਦੀ ਤਾਜਪੋਸ਼ੀ ਪੰਜਾਬ ਦੇ ਕਲਾਨੌਰ ਵਿੱਚ ਹੋਈ ਸੀ।"
+  }
+ },
+ "PGK-001-CP011-Q018": {
+  "en": {
+   "stem": "Who defeated the Marathas in the Third Battle of Panipat in 1761?",
+   "options": [
+    "Nadir Shah",
+    "Ahmad Shah Abdali",
+    "Zaman Shah",
+    "Shah Alam II"
+   ],
+   "explanation": "Maratha power in Punjab ended after this battle."
+  },
+  "hi": {
+   "stem": "1761 में पानीपत की तीसरी लड़ाई में मराठों को किसने हराया?",
+   "options": [
+    "नादिर शाह",
+    "अहमद शाह अब्दाली",
+    "जमान शाह",
+    "शाह आलम द्वितीय"
+   ],
+   "explanation": "इस लड़ाई के बाद पंजाब में मराठों की शक्ति समाप्त हो गई।"
+  },
+  "pa": {
+   "stem": "1761 ਵਿੱਚ ਪਾਣੀਪਤ ਦੀ ਤੀਜੀ ਲੜਾਈ ਵਿੱਚ ਮਰਾਠਿਆਂ ਨੂੰ ਕਿਸ ਨੇ ਹਰਾਇਆ?",
+   "options": [
+    "ਨਾਦਰ ਸ਼ਾਹ",
+    "ਅਹਿਮਦ ਸ਼ਾਹ ਅਬਦਾਲੀ",
+    "ਜ਼ਮਾਨ ਸ਼ਾਹ",
+    "ਸ਼ਾਹ ਆਲਮ ਦੂਜਾ"
+   ],
+   "explanation": "ਇਸ ਲੜਾਈ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਵਿੱਚ ਮਰਾਠਿਆਂ ਦੀ ਤਾਕਤ ਖ਼ਤਮ ਹੋ ਗਈ।"
+  }
+ },
+ "PGK-001-CP011-Q020": {
+  "en": {
+   "stem": "Which Central Asian invader crossed Punjab and sacked Delhi in 1398?",
+   "options": [
+    "Genghis Khan",
+    "Babur",
+    "Nadir Shah",
+    "Timur"
+   ],
+   "explanation": "The Tughlaqs were then ruling Delhi."
+  },
+  "hi": {
+   "stem": "1398 में मध्य एशिया का कौन-सा आक्रमणकारी पंजाब पार करके दिल्ली को लूट गया?",
+   "options": [
+    "चंगेज खान",
+    "बाबर",
+    "नादिर शाह",
+    "तैमूर"
+   ],
+   "explanation": "उस समय दिल्ली पर तुगलक शासन कर रहे थे।"
+  },
+  "pa": {
+   "stem": "1398 ਵਿੱਚ ਮੱਧ ਏਸ਼ੀਆ ਦਾ ਕਿਹੜਾ ਹਮਲਾਵਰ ਪੰਜਾਬ ਲੰਘ ਕੇ ਦਿੱਲੀ ਨੂੰ ਲੁੱਟ ਗਿਆ?",
+   "options": [
+    "ਚੰਗੇਜ਼ ਖ਼ਾਨ",
+    "ਬਾਬਰ",
+    "ਨਾਦਰ ਸ਼ਾਹ",
+    "ਤੈਮੂਰ"
+   ],
+   "explanation": "ਉਸ ਵੇਲੇ ਦਿੱਲੀ ਉੱਤੇ ਤੁਗ਼ਲਕਾਂ ਦਾ ਰਾਜ ਸੀ।"
+  }
+ },
+ "PGK-001-CP011-Q021": {
+  "en": {
+   "stem": "Which governor of Punjab invited Babur to attack Ibrahim Lodi?",
+   "options": [
+    "Adina Beg Khan",
+    "Zakariya Khan",
+    "Khizr Khan",
+    "Daulat Khan Lodi"
+   ],
+   "explanation": "He later turned against Babur."
+  },
+  "hi": {
+   "stem": "पंजाब के किस सूबेदार ने बाबर को इब्राहिम लोदी पर हमले का न्योता दिया?",
+   "options": [
+    "अदीना बेग खान",
+    "जकरिया खान",
+    "खिज्र खान",
+    "दौलत खान लोदी"
+   ],
+   "explanation": "बाद में वह बाबर के विरुद्ध हो गया।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸੂਬੇਦਾਰ ਨੇ ਬਾਬਰ ਨੂੰ ਇਬਰਾਹੀਮ ਲੋਧੀ ਉੱਤੇ ਹਮਲੇ ਦਾ ਸੱਦਾ ਦਿੱਤਾ?",
+   "options": [
+    "ਅਦੀਨਾ ਬੇਗ ਖ਼ਾਨ",
+    "ਜ਼ਕਰੀਆ ਖ਼ਾਨ",
+    "ਖ਼ਿਜ਼ਰ ਖ਼ਾਨ",
+    "ਦੌਲਤ ਖ਼ਾਨ ਲੋਧੀ"
+   ],
+   "explanation": "ਬਾਅਦ ਵਿੱਚ ਉਹ ਬਾਬਰ ਦੇ ਵਿਰੁੱਧ ਹੋ ਗਿਆ।"
+  }
+ },
+ "PGK-001-CP011-Q022": {
+  "en": {
+   "stem": "Which folk hero of Punjab rebelled against Akbar's rule and was hanged at Lahore?",
+   "options": [
+    "Dulla Bhatti",
+    "Jagga Jatt",
+    "Jeona Morh",
+    "Sucha Singh Surma"
+   ],
+   "explanation": "People remember him in songs as a helper of the poor."
+  },
+  "hi": {
+   "stem": "पंजाब के किस लोक नायक ने अकबर के शासन के विरुद्ध विद्रोह किया और लाहौर में फाँसी चढ़ा?",
+   "options": [
+    "दुल्ला भट्टी",
+    "जग्गा जट्ट",
+    "जीऊणा मौड़",
+    "सुच्चा सिंह सूरमा"
+   ],
+   "explanation": "लोग उसे गीतों में गरीबों के सहायक के रूप में याद करते हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਲੋਕ ਨਾਇਕ ਨੇ ਅਕਬਰ ਦੇ ਰਾਜ ਵਿਰੁੱਧ ਬਗ਼ਾਵਤ ਕੀਤੀ ਅਤੇ ਲਾਹੌਰ ਵਿੱਚ ਫਾਂਸੀ ਚੜ੍ਹਿਆ?",
+   "options": [
+    "ਦੁੱਲਾ ਭੱਟੀ",
+    "ਜੱਗਾ ਜੱਟ",
+    "ਜਿਊਣਾ ਮੌੜ",
+    "ਸੁੱਚਾ ਸਿੰਘ ਸੂਰਮਾ"
+   ],
+   "explanation": "ਲੋਕ ਉਸ ਨੂੰ ਗੀਤਾਂ ਵਿੱਚ ਗ਼ਰੀਬਾਂ ਦੇ ਮਦਦਗਾਰ ਵਜੋਂ ਯਾਦ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ "PGK-001-CP011-Q023": {
+  "en": {
+   "stem": "Muin-ul-Mulk, governor of Lahore from 1748, is better known by what name?",
+   "options": [
+    "Massa Ranghar",
+    "Mir Mannu",
+    "Adina Beg",
+    "Jahan Khan"
+   ],
+   "explanation": "He is remembered for his harsh treatment of the Sikhs."
+  },
+  "hi": {
+   "stem": "1748 से लाहौर के सूबेदार रहे मुईन-उल-मुल्क किस नाम से अधिक जाने जाते हैं?",
+   "options": [
+    "मस्सा रंघड़",
+    "मीर मन्नू",
+    "अदीना बेग",
+    "जहान खान"
+   ],
+   "explanation": "वह सिखों पर अत्याचार के लिए याद किया जाता है।"
+  },
+  "pa": {
+   "stem": "1748 ਤੋਂ ਲਾਹੌਰ ਦਾ ਸੂਬੇਦਾਰ ਮੁਈਨ-ਉਲ-ਮੁਲਕ ਕਿਹੜੇ ਨਾਂ ਨਾਲ ਵੱਧ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਮੱਸਾ ਰੰਘੜ",
+    "ਮੀਰ ਮੰਨੂ",
+    "ਅਦੀਨਾ ਬੇਗ",
+    "ਜਹਾਨ ਖ਼ਾਨ"
+   ],
+   "explanation": "ਉਹ ਸਿੱਖਾਂ ਉੱਤੇ ਜ਼ੁਲਮਾਂ ਲਈ ਯਾਦ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP011-Q024": {
+  "en": {
+   "stem": "Near which town did Nadir Shah defeat the Mughal army in February 1739?",
+   "options": [
+    "Panipat",
+    "Sirhind",
+    "Karnal",
+    "Bathinda"
+   ],
+   "explanation": "He had marched there through Lahore."
+  },
+  "hi": {
+   "stem": "फरवरी 1739 में नादिर शाह ने मुगल सेना को किस नगर के पास हराया?",
+   "options": [
+    "पानीपत",
+    "सरहिंद",
+    "करनाल",
+    "बठिंडा"
+   ],
+   "explanation": "वह लाहौर होकर वहाँ पहुँचा था।"
+  },
+  "pa": {
+   "stem": "ਫ਼ਰਵਰੀ 1739 ਵਿੱਚ ਨਾਦਰ ਸ਼ਾਹ ਨੇ ਮੁਗ਼ਲ ਫ਼ੌਜ ਨੂੰ ਕਿਹੜੇ ਸ਼ਹਿਰ ਦੇ ਨੇੜੇ ਹਰਾਇਆ?",
+   "options": [
+    "ਪਾਣੀਪਤ",
+    "ਸਰਹਿੰਦ",
+    "ਕਰਨਾਲ",
+    "ਬਠਿੰਡਾ"
+   ],
+   "explanation": "ਉਹ ਲਾਹੌਰ ਵਿੱਚੋਂ ਲੰਘ ਕੇ ਉੱਥੇ ਪਹੁੰਚਿਆ ਸੀ।"
+  }
+ },
+ "PGK-001-CP011-Q029": {
+  "en": {
+   "stem": "The British later gave which name to Sher Shah's great road through Punjab?",
+   "options": [
+    "Grand Trunk Road",
+    "Silk Road",
+    "Mall Road",
+    "Great Salt Road"
+   ],
+   "explanation": "In Punjabi it is called Jarnaili Sarak."
+  },
+  "hi": {
+   "stem": "शेरशाह की पंजाब से गुजरने वाली बड़ी सड़क को अंग्रेजों ने बाद में क्या नाम दिया?",
+   "options": [
+    "ग्रैंड ट्रंक रोड",
+    "रेशम मार्ग",
+    "माल रोड",
+    "ग्रेट साल्ट रोड"
+   ],
+   "explanation": "पंजाबी में इसे जरनैली सड़क कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚੋਂ ਲੰਘਦੀ ਸ਼ੇਰ ਸ਼ਾਹ ਦੀ ਵੱਡੀ ਸੜਕ ਨੂੰ ਅੰਗਰੇਜ਼ਾਂ ਨੇ ਬਾਅਦ ਵਿੱਚ ਕੀ ਨਾਂ ਦਿੱਤਾ?",
+   "options": [
+    "ਗ੍ਰੈਂਡ ਟਰੰਕ ਰੋਡ",
+    "ਰੇਸ਼ਮ ਮਾਰਗ",
+    "ਮਾਲ ਰੋਡ",
+    "ਗ੍ਰੇਟ ਸਾਲਟ ਰੋਡ"
+   ],
+   "explanation": "ਪੰਜਾਬੀ ਵਿੱਚ ਇਸ ਨੂੰ ਜਰਨੈਲੀ ਸੜਕ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "PGK-001-CP011-Q035": {
+  "en": {
+   "stem": "Under Akbar, the Punjab region was mainly covered by which two subas?",
+   "options": [
+    "Agra and Awadh",
+    "Lahore and Multan",
+    "Malwa and Gujarat",
+    "Kabul and Ajmer"
+   ],
+   "explanation": "A suba was a Mughal province."
+  },
+  "hi": {
+   "stem": "अकबर के समय पंजाब क्षेत्र मुख्यतः किन दो सूबों में था?",
+   "options": [
+    "आगरा और अवध",
+    "लाहौर और मुल्तान",
+    "मालवा और गुजरात",
+    "काबुल और अजमेर"
+   ],
+   "explanation": "सूबा मुगल प्रांत को कहते थे।"
+  },
+  "pa": {
+   "stem": "ਅਕਬਰ ਵੇਲੇ ਪੰਜਾਬ ਦਾ ਇਲਾਕਾ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਹੜੇ ਦੋ ਸੂਬਿਆਂ ਵਿੱਚ ਸੀ?",
+   "options": [
+    "ਆਗਰਾ ਅਤੇ ਅਵਧ",
+    "ਲਾਹੌਰ ਅਤੇ ਮੁਲਤਾਨ",
+    "ਮਾਲਵਾ ਅਤੇ ਗੁਜਰਾਤ",
+    "ਕਾਬੁਲ ਅਤੇ ਅਜਮੇਰ"
+   ],
+   "explanation": "ਮੁਗ਼ਲ ਰਾਜ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਨੂੰ ਸੂਬਾ ਕਹਿੰਦੇ ਸਨ।"
+  }
+ },
+ "PGK-001-CP011-Q036": {
+  "en": {
+   "stem": "Along with the Koh-i-Noor, which famous seat did Nadir Shah carry away from Delhi?",
+   "options": [
+    "Golden Throne of Lahore",
+    "Marble Throne of Agra",
+    "Peacock Throne",
+    "Black Throne"
+   ],
+   "explanation": "It had been made for Shah Jahan."
+  },
+  "hi": {
+   "stem": "कोहिनूर के साथ नादिर शाह दिल्ली से कौन-सा प्रसिद्ध सिंहासन ले गया?",
+   "options": [
+    "लाहौर का स्वर्ण सिंहासन",
+    "आगरा का संगमरमर सिंहासन",
+    "तख्त-ए-ताऊस",
+    "काला सिंहासन"
+   ],
+   "explanation": "यह शाहजहाँ के लिए बना था।"
+  },
+  "pa": {
+   "stem": "ਕੋਹਿਨੂਰ ਦੇ ਨਾਲ ਨਾਦਰ ਸ਼ਾਹ ਦਿੱਲੀ ਤੋਂ ਕਿਹੜਾ ਮਸ਼ਹੂਰ ਤਖ਼ਤ ਲੈ ਗਿਆ?",
+   "options": [
+    "ਲਾਹੌਰ ਦਾ ਸੋਨੇ ਦਾ ਤਖ਼ਤ",
+    "ਆਗਰੇ ਦਾ ਸੰਗਮਰਮਰ ਦਾ ਤਖ਼ਤ",
+    "ਤਖ਼ਤ-ਏ-ਤਾਊਸ",
+    "ਕਾਲਾ ਤਖ਼ਤ"
+   ],
+   "explanation": "ਇਹ ਸ਼ਾਹ ਜਹਾਨ ਲਈ ਬਣਿਆ ਸੀ।"
+  }
+ },
+ "PGK-001-CP011-Q038": {
+  "en": {
+   "stem": "In which Punjab town are the Mughal tombs called 'Ustad' and 'Shagird'?",
+   "options": [
+    "Abohar",
+    "Moga",
+    "Barnala",
+    "Nakodar"
+   ],
+   "explanation": "They were built in the reigns of Jahangir and Shah Jahan."
+  },
+  "hi": {
+   "stem": "'उस्ताद' और 'शागिर्द' कहलाने वाले मुगलकालीन मकबरे पंजाब के किस नगर में हैं?",
+   "options": [
+    "अबोहर",
+    "मोगा",
+    "बरनाला",
+    "नकोदर"
+   ],
+   "explanation": "ये जहाँगीर और शाहजहाँ के समय बने।"
+  },
+  "pa": {
+   "stem": "'ਉਸਤਾਦ' ਅਤੇ 'ਸ਼ਾਗਿਰਦ' ਕਹਾਉਣ ਵਾਲੇ ਮੁਗ਼ਲ ਮਕਬਰੇ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹਨ?",
+   "options": [
+    "ਅਬੋਹਰ",
+    "ਮੋਗਾ",
+    "ਬਰਨਾਲਾ",
+    "ਨਕੋਦਰ"
+   ],
+   "explanation": "ਇਹ ਜਹਾਂਗੀਰ ਅਤੇ ਸ਼ਾਹ ਜਹਾਨ ਦੇ ਸਮੇਂ ਬਣੇ।"
+  }
+ },
+ "PGK-001-CP011-Q041": {
+  "en": {
+   "stem": "Which Delhi Sultan had canals dug from the Sutlej and the Yamuna?",
+   "options": [
+    "Balban",
+    "Iltutmish",
+    "Firuz Shah Tughlaq",
+    "Alauddin Khalji"
+   ],
+   "explanation": "He wanted to water dry land for farming."
+  },
+  "hi": {
+   "stem": "दिल्ली के किस सुल्तान ने सतलुज और यमुना से नहरें खुदवाईं?",
+   "options": [
+    "बलबन",
+    "इल्तुतमिश",
+    "फिरोज शाह तुगलक",
+    "अलाउद्दीन खिलजी"
+   ],
+   "explanation": "वह सूखी भूमि को खेती के लिए सींचना चाहता था।"
+  },
+  "pa": {
+   "stem": "ਦਿੱਲੀ ਦੇ ਕਿਹੜੇ ਸੁਲਤਾਨ ਨੇ ਸਤਲੁਜ ਅਤੇ ਜਮੁਨਾ ਤੋਂ ਨਹਿਰਾਂ ਪੁਟਵਾਈਆਂ?",
+   "options": [
+    "ਬਲਬਨ",
+    "ਇਲਤੁਤਮਿਸ਼",
+    "ਫ਼ਿਰੋਜ਼ ਸ਼ਾਹ ਤੁਗ਼ਲਕ",
+    "ਅਲਾਉੱਦੀਨ ਖ਼ਲਜੀ"
+   ],
+   "explanation": "ਉਹ ਸੁੱਕੀ ਜ਼ਮੀਨ ਨੂੰ ਖੇਤੀ ਲਈ ਸਿੰਜਣਾ ਚਾਹੁੰਦਾ ਸੀ।"
+  }
+ },
+ "PGK-001-CP012-Q014": {
+  "en": {
+   "stem": "How many Takhts do Sikhs recognise?",
+   "options": [
+    "5",
+    "3",
+    "7",
+    "10"
+   ],
+   "explanation": "Three are in Punjab, one in Bihar and one in Maharashtra."
+  },
+  "hi": {
+   "stem": "सिख कितने तख्त मानते हैं?",
+   "options": [
+    "5",
+    "3",
+    "7",
+    "10"
+   ],
+   "explanation": "तीन पंजाब में, एक बिहार में और एक महाराष्ट्र में है।"
+  },
+  "pa": {
+   "stem": "ਸਿੱਖ ਕਿੰਨੇ ਤਖ਼ਤ ਮੰਨਦੇ ਹਨ?",
+   "options": [
+    "5",
+    "3",
+    "7",
+    "10"
+   ],
+   "explanation": "ਤਿੰਨ ਪੰਜਾਬ ਵਿੱਚ, ਇੱਕ ਬਿਹਾਰ ਵਿੱਚ ਅਤੇ ਇੱਕ ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-CP012-Q024": {
+  "en": {
+   "stem": "The corridor to Gurdwara Darbar Sahib, Kartarpur, opened in 2019 from which Indian town?",
+   "options": [
+    "Dera Baba Nanak",
+    "Attari",
+    "Hussainiwala",
+    "Fazilka"
+   ],
+   "explanation": "The gurdwara is in Pakistan, close to the Ravi."
+  },
+  "hi": {
+   "stem": "2019 में खुला करतारपुर के गुरुद्वारा दरबार साहिब का गलियारा भारत के किस नगर से जाता है?",
+   "options": [
+    "डेरा बाबा नानक",
+    "अटारी",
+    "हुसैनीवाला",
+    "फाजिल्का"
+   ],
+   "explanation": "यह गुरुद्वारा पाकिस्तान में रावी के पास है।"
+  },
+  "pa": {
+   "stem": "2019 ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ ਕਰਤਾਰਪੁਰ ਦੇ ਗੁਰਦੁਆਰਾ ਦਰਬਾਰ ਸਾਹਿਬ ਦਾ ਲਾਂਘਾ ਭਾਰਤ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਤੋਂ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਡੇਰਾ ਬਾਬਾ ਨਾਨਕ",
+    "ਅਟਾਰੀ",
+    "ਹੁਸੈਨੀਵਾਲਾ",
+    "ਫ਼ਾਜ਼ਿਲਕਾ"
+   ],
+   "explanation": "ਇਹ ਗੁਰਦੁਆਰਾ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਰਾਵੀ ਦੇ ਕੋਲ ਹੈ।"
+  }
+ },
+ "PGK-001-CP012-Q036": {
+  "en": {
+   "stem": "Which gurdwara stands at the birthplace of Guru Nanak Dev?",
+   "options": [
+    "Ber Sahib",
+    "Panja Sahib",
+    "Janam Asthan",
+    "Dehra Sahib"
+   ],
+   "explanation": "It is at Nankana Sahib in Pakistan."
+  },
+  "hi": {
+   "stem": "गुरु नानक देव के जन्मस्थान पर कौन-सा गुरुद्वारा है?",
+   "options": [
+    "बेर साहिब",
+    "पंजा साहिब",
+    "जन्म अस्थान",
+    "डेहरा साहिब"
+   ],
+   "explanation": "यह पाकिस्तान के ननकाना साहिब में है।"
+  },
+  "pa": {
+   "stem": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਜਨਮ ਅਸਥਾਨ ਉੱਤੇ ਕਿਹੜਾ ਗੁਰਦੁਆਰਾ ਹੈ?",
+   "options": [
+    "ਬੇਰ ਸਾਹਿਬ",
+    "ਪੰਜਾ ਸਾਹਿਬ",
+    "ਜਨਮ ਅਸਥਾਨ",
+    "ਡੇਹਰਾ ਸਾਹਿਬ"
+   ],
+   "explanation": "ਇਹ ਪਾਕਿਸਤਾਨ ਦੇ ਨਨਕਾਣਾ ਸਾਹਿਬ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-CP012-Q039": {
+  "en": {
+   "stem": "Which Sikh Guru is called 'Hind di Chadar'?",
+   "options": [
+    "Guru Arjan Dev",
+    "Guru Hargobind",
+    "Guru Tegh Bahadur",
+    "Guru Har Rai"
+   ],
+   "explanation": "He gave his life for the religious freedom of others."
+  },
+  "hi": {
+   "stem": "किस सिख गुरु को 'हिंद की चादर' कहा जाता है?",
+   "options": [
+    "गुरु अर्जन देव",
+    "गुरु हरगोबिंद",
+    "गुरु तेग बहादुर",
+    "गुरु हरराय"
+   ],
+   "explanation": "उन्होंने दूसरों की धार्मिक स्वतंत्रता के लिए अपना जीवन दिया।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਸਿੱਖ ਗੁਰੂ ਨੂੰ 'ਹਿੰਦ ਦੀ ਚਾਦਰ' ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ",
+    "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਜੀ",
+    "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ",
+    "ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਦੂਜਿਆਂ ਦੀ ਧਾਰਮਿਕ ਆਜ਼ਾਦੀ ਲਈ ਆਪਣੀ ਜਾਨ ਦਿੱਤੀ।"
+  }
+ },
+ "PGK-001-CP012-Q042": {
+  "en": {
+   "stem": "On which day is Guru Nanak Dev's Gurpurab celebrated?",
+   "options": [
+    "Magh new moon",
+    "Kartik full moon",
+    "Phagun full moon",
+    "Chet new moon"
+   ],
+   "explanation": "It usually falls in November."
+  },
+  "hi": {
+   "stem": "गुरु नानक देव का गुरपर्व किस दिन मनाया जाता है?",
+   "options": [
+    "माघ अमावस्या",
+    "कार्तिक पूर्णिमा",
+    "फागुन पूर्णिमा",
+    "चैत्र अमावस्या"
+   ],
+   "explanation": "यह प्रायः नवंबर में आता है।"
+  },
+  "pa": {
+   "stem": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦਾ ਗੁਰਪੁਰਬ ਕਿਹੜੇ ਦਿਨ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਮਾਘ ਦੀ ਮੱਸਿਆ",
+    "ਕੱਤਕ ਦੀ ਪੂਰਨਮਾਸ਼ੀ",
+    "ਫੱਗਣ ਦੀ ਪੂਰਨਮਾਸ਼ੀ",
+    "ਚੇਤ ਦੀ ਮੱਸਿਆ"
+   ],
+   "explanation": "ਇਹ ਆਮ ਤੌਰ ਉੱਤੇ ਨਵੰਬਰ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP013-Q011": {
+  "en": {
+   "stem": "Which new greeting did Banda Singh Bahadur introduce for a time?",
+   "options": [
+    "Sat Sri Akal",
+    "Jai Hind",
+    "Adab",
+    "Fateh Darshan"
+   ],
+   "explanation": "Many Sikhs objected, as the Khalsa already had its own greeting."
+  },
+  "hi": {
+   "stem": "बंदा सिंह बहादुर ने कुछ समय के लिए कौन-सा नया अभिवादन चलाया?",
+   "options": [
+    "सत श्री अकाल",
+    "जय हिंद",
+    "आदाब",
+    "फतेह दर्शन"
+   ],
+   "explanation": "कई सिखों ने विरोध किया क्योंकि खालसा का अपना अभिवादन पहले से था।"
+  },
+  "pa": {
+   "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਕੁਝ ਸਮੇਂ ਲਈ ਮਿਲਣ ਵੇਲੇ ਦਾ ਕਿਹੜਾ ਨਵਾਂ ਬੋਲਾ ਚਲਾਇਆ?",
+   "options": [
+    "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ",
+    "ਜੈ ਹਿੰਦ",
+    "ਆਦਾਬ",
+    "ਫ਼ਤਹਿ ਦਰਸ਼ਨ"
+   ],
+   "explanation": "ਕਈ ਸਿੱਖਾਂ ਨੇ ਵਿਰੋਧ ਕੀਤਾ ਕਿਉਂਕਿ ਖ਼ਾਲਸੇ ਦਾ ਆਪਣਾ ਬੋਲਾ ਪਹਿਲਾਂ ਹੀ ਸੀ।"
+  }
+ },
+ "PGK-001-CP013-Q012": {
+  "en": {
+   "stem": "What is the victory tower at Chappar Chiri called?",
+   "options": [
+    "Fateh Burj",
+    "Qutb Minar",
+    "Thanda Burj",
+    "Vijay Stambh"
+   ],
+   "explanation": "It opened in 2011 and is about 328 feet high."
+  },
+  "hi": {
+   "stem": "चप्पड़चिड़ी में बने विजय स्तंभ का नाम क्या है?",
+   "options": [
+    "फतेह बुर्ज",
+    "कुतुब मीनार",
+    "ठंडा बुर्ज",
+    "विजय स्तंभ"
+   ],
+   "explanation": "यह 2011 में खुला और लगभग 328 फुट ऊँचा है।"
+  },
+  "pa": {
+   "stem": "ਚੱਪੜਚਿੜੀ ਵਿੱਚ ਬਣੇ ਜਿੱਤ ਦੇ ਬੁਰਜ ਦਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "ਫ਼ਤਹਿ ਬੁਰਜ",
+    "ਕੁਤਬ ਮੀਨਾਰ",
+    "ਠੰਢਾ ਬੁਰਜ",
+    "ਜਿੱਤ ਥੰਮ੍ਹ"
+   ],
+   "explanation": "ਇਹ 2011 ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ ਅਤੇ ਲਗਭਗ 328 ਫੁੱਟ ਉੱਚਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP013-Q024": {
+  "en": {
+   "stem": "Chappar Chiri, where Wazir Khan was defeated, is in which present-day district?",
+   "options": [
+    "Fatehgarh Sahib",
+    "Patiala",
+    "Rupnagar",
+    "SAS Nagar (Mohali)"
+   ],
+   "explanation": "The village lies close to Mohali city."
+  },
+  "hi": {
+   "stem": "चप्पड़चिड़ी, जहाँ वजीर खान की हार हुई, आज किस जिले में है?",
+   "options": [
+    "फतेहगढ़ साहिब",
+    "पटियाला",
+    "रूपनगर",
+    "एसएएस नगर (मोहाली)"
+   ],
+   "explanation": "यह गाँव मोहाली शहर के पास है।"
+  },
+  "pa": {
+   "stem": "ਚੱਪੜਚਿੜੀ, ਜਿੱਥੇ ਵਜ਼ੀਰ ਖ਼ਾਨ ਹਾਰਿਆ, ਅੱਜ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+    "ਪਟਿਆਲਾ",
+    "ਰੂਪਨਗਰ",
+    "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ (ਮੋਹਾਲੀ)"
+   ],
+   "explanation": "ਇਹ ਪਿੰਡ ਮੋਹਾਲੀ ਸ਼ਹਿਰ ਦੇ ਕੋਲ ਹੈ।"
+  }
+ },
+ "PGK-001-CP013-Q026": {
+  "en": {
+   "stem": "About how many Sikhs were taken as prisoners to Delhi with Banda Singh Bahadur?",
+   "options": [
+    "40",
+    "2,400",
+    "740",
+    "10,000"
+   ],
+   "explanation": "They were executed there in 1716."
+  },
+  "hi": {
+   "stem": "बंदा सिंह बहादुर के साथ लगभग कितने सिख बंदी बनाकर दिल्ली ले जाए गए?",
+   "options": [
+    "40",
+    "2,400",
+    "740",
+    "10,000"
+   ],
+   "explanation": "उन्हें 1716 में वहाँ शहीद किया गया।"
+  },
+  "pa": {
+   "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨਾਲ ਲਗਭਗ ਕਿੰਨੇ ਸਿੱਖ ਕੈਦੀ ਬਣਾ ਕੇ ਦਿੱਲੀ ਲਿਜਾਏ ਗਏ?",
+   "options": [
+    "40",
+    "2,400",
+    "740",
+    "10,000"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੂੰ 1716 ਵਿੱਚ ਉੱਥੇ ਸ਼ਹੀਦ ਕੀਤਾ ਗਿਆ।"
+  }
+ },
+ "PGK-001-CP013-Q030": {
+  "en": {
+   "stem": "What was the name of Banda Singh Bahadur's young son who was killed before him in Delhi?",
+   "options": [
+    "Ranjit Singh",
+    "Ajai Singh",
+    "Zorawar Singh",
+    "Baj Singh"
+   ],
+   "explanation": "The boy was about four years old."
+  },
+  "hi": {
+   "stem": "दिल्ली में बंदा सिंह बहादुर के सामने मारे गए उनके छोटे पुत्र का नाम क्या था?",
+   "options": [
+    "रणजीत सिंह",
+    "अजय सिंह",
+    "जोरावर सिंह",
+    "बाज सिंह"
+   ],
+   "explanation": "वह लगभग चार वर्ष का था।"
+  },
+  "pa": {
+   "stem": "ਦਿੱਲੀ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੇ ਸਾਹਮਣੇ ਸ਼ਹੀਦ ਕੀਤੇ ਉਨ੍ਹਾਂ ਦੇ ਛੋਟੇ ਪੁੱਤਰ ਦਾ ਨਾਂ ਕੀ ਸੀ?",
+   "options": [
+    "ਰਣਜੀਤ ਸਿੰਘ",
+    "ਅਜੈ ਸਿੰਘ",
+    "ਜ਼ੋਰਾਵਰ ਸਿੰਘ",
+    "ਬਾਜ ਸਿੰਘ"
+   ],
+   "explanation": "ਉਹ ਲਗਭਗ ਚਾਰ ਸਾਲ ਦਾ ਸੀ।"
+  }
+ },
+ "PGK-001-CP013-Q038": {
+  "en": {
+   "stem": "In which month of 1716 was Banda Singh Bahadur martyred?",
+   "options": [
+    "March",
+    "September",
+    "December",
+    "June"
+   ],
+   "explanation": "The date is given as 9 June 1716."
+  },
+  "hi": {
+   "stem": "1716 के किस महीने में बंदा सिंह बहादुर शहीद हुए?",
+   "options": [
+    "मार्च",
+    "सितंबर",
+    "दिसंबर",
+    "जून"
+   ],
+   "explanation": "यह तिथि 9 जून 1716 मानी जाती है।"
+  },
+  "pa": {
+   "stem": "1716 ਦੇ ਕਿਹੜੇ ਮਹੀਨੇ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਸ਼ਹੀਦ ਹੋਏ?",
+   "options": [
+    "ਮਾਰਚ",
+    "ਸਤੰਬਰ",
+    "ਦਸੰਬਰ",
+    "ਜੂਨ"
+   ],
+   "explanation": "ਇਹ ਤਾਰੀਖ਼ 9 ਜੂਨ 1716 ਮੰਨੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP013-Q040": {
+  "en": {
+   "stem": "Which poet wrote the Bengali poem 'Bandi Bir' on Banda Singh Bahadur?",
+   "options": [
+    "Bankim Chandra Chatterji",
+    "Kazi Nazrul Islam",
+    "Rabindranath Tagore",
+    "Sarojini Naidu"
+   ],
+   "explanation": "The title means 'the captive hero'."
+  },
+  "hi": {
+   "stem": "बंदा सिंह बहादुर पर बांग्ला कविता 'बंदी बीर' किसने लिखी?",
+   "options": [
+    "बंकिमचंद्र चटर्जी",
+    "काजी नजरुल इस्लाम",
+    "रवींद्रनाथ टैगोर",
+    "सरोजिनी नायडू"
+   ],
+   "explanation": "इस शीर्षक का अर्थ 'कैदी वीर' है।"
+  },
+  "pa": {
+   "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਬਾਰੇ ਬੰਗਾਲੀ ਕਵਿਤਾ 'ਬੰਦੀ ਬੀਰ' ਕਿਸ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਬੰਕਿਮ ਚੰਦਰ ਚੈਟਰਜੀ",
+    "ਕਾਜ਼ੀ ਨਜ਼ਰੁਲ ਇਸਲਾਮ",
+    "ਰਬਿੰਦਰਨਾਥ ਟੈਗੋਰ",
+    "ਸਰੋਜਨੀ ਨਾਇਡੂ"
+   ],
+   "explanation": "ਇਸ ਸਿਰਲੇਖ ਦਾ ਅਰਥ 'ਕੈਦੀ ਸੂਰਮਾ' ਹੈ।"
+  }
+ },
+ "PGK-001-CP013-Q041": {
+  "en": {
+   "stem": "Which Sikh martyr had his scalp removed at Lahore in 1745 for refusing to cut his hair?",
+   "options": [
+    "Bhai Mani Singh",
+    "Bhai Taru Singh",
+    "Bhai Mati Das",
+    "Baba Deep Singh"
+   ],
+   "explanation": "Zakariya Khan was then governor of Lahore."
+  },
+  "hi": {
+   "stem": "केश कटवाने से इनकार करने पर 1745 में लाहौर में किस सिख शहीद की खोपड़ी उतारी गई?",
+   "options": [
+    "भाई मनी सिंह",
+    "भाई तारू सिंह",
+    "भाई मति दास",
+    "बाबा दीप सिंह"
+   ],
+   "explanation": "उस समय जकरिया खान लाहौर का सूबेदार था।"
+  },
+  "pa": {
+   "stem": "ਕੇਸ ਕਟਵਾਉਣ ਤੋਂ ਇਨਕਾਰ ਕਰਨ ਉੱਤੇ 1745 ਵਿੱਚ ਲਾਹੌਰ ਵਿੱਚ ਕਿਹੜੇ ਸਿੱਖ ਸ਼ਹੀਦ ਦੀ ਖੋਪਰੀ ਲਾਹੀ ਗਈ?",
+   "options": [
+    "ਭਾਈ ਮਨੀ ਸਿੰਘ",
+    "ਭਾਈ ਤਾਰੂ ਸਿੰਘ",
+    "ਭਾਈ ਮਤੀ ਦਾਸ",
+    "ਬਾਬਾ ਦੀਪ ਸਿੰਘ"
+   ],
+   "explanation": "ਉਸ ਵੇਲੇ ਜ਼ਕਰੀਆ ਖ਼ਾਨ ਲਾਹੌਰ ਦਾ ਸੂਬੇਦਾਰ ਸੀ।"
+  }
+ },
+ "PGK-001-CP014-Q006": {
+  "en": {
+   "stem": "Which Sikh leader died in 1757 while marching to free Harmandir Sahib from the Afghans?",
+   "options": [
+    "Baba Ala Singh",
+    "Baba Deep Singh",
+    "Nawab Kapur Singh",
+    "Charat Singh"
+   ],
+   "explanation": "He was then in his seventies."
+  },
+  "hi": {
+   "stem": "1757 में हरिमंदिर साहिब को अफगानों से मुक्त कराने जाते हुए कौन-से सिख नेता शहीद हुए?",
+   "options": [
+    "बाबा आला सिंह",
+    "बाबा दीप सिंह",
+    "नवाब कपूर सिंह",
+    "चढ़त सिंह"
+   ],
+   "explanation": "उस समय वे सत्तर वर्ष से अधिक के थे।"
+  },
+  "pa": {
+   "stem": "1757 ਵਿੱਚ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਨੂੰ ਅਫ਼ਗਾਨਾਂ ਤੋਂ ਛੁਡਾਉਣ ਜਾਂਦਿਆਂ ਕਿਹੜੇ ਸਿੱਖ ਆਗੂ ਸ਼ਹੀਦ ਹੋਏ?",
+   "options": [
+    "ਬਾਬਾ ਆਲਾ ਸਿੰਘ",
+    "ਬਾਬਾ ਦੀਪ ਸਿੰਘ",
+    "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ",
+    "ਚੜ੍ਹਤ ਸਿੰਘ"
+   ],
+   "explanation": "ਉਸ ਵੇਲੇ ਉਨ੍ਹਾਂ ਦੀ ਉਮਰ ਸੱਤਰ ਸਾਲ ਤੋਂ ਵੱਧ ਸੀ।"
+  }
+ },
+ "PGK-001-CP014-Q016": {
+  "en": {
+   "stem": "Who blew up Harmandir Sahib with gunpowder in 1762?",
+   "options": [
+    "Nadir Shah",
+    "Mir Mannu",
+    "Ahmad Shah Abdali",
+    "Aurangzeb"
+   ],
+   "explanation": "The Sikhs soon rebuilt it."
+  },
+  "hi": {
+   "stem": "1762 में हरिमंदिर साहिब को बारूद से किसने उड़ाया?",
+   "options": [
+    "नादिर शाह",
+    "मीर मन्नू",
+    "अहमद शाह अब्दाली",
+    "औरंगजेब"
+   ],
+   "explanation": "सिखों ने इसे जल्द ही फिर बनाया।"
+  },
+  "pa": {
+   "stem": "1762 ਵਿੱਚ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਨੂੰ ਬਾਰੂਦ ਨਾਲ ਕਿਸ ਨੇ ਉਡਾਇਆ?",
+   "options": [
+    "ਨਾਦਰ ਸ਼ਾਹ",
+    "ਮੀਰ ਮੰਨੂ",
+    "ਅਹਿਮਦ ਸ਼ਾਹ ਅਬਦਾਲੀ",
+    "ਔਰੰਗਜ਼ੇਬ"
+   ],
+   "explanation": "ਸਿੱਖਾਂ ਨੇ ਇਸ ਨੂੰ ਜਲਦੀ ਹੀ ਮੁੜ ਉਸਾਰ ਲਿਆ।"
+  }
+ },
+ "PGK-001-CP014-Q017": {
+  "en": {
+   "stem": "What does the Arabic word 'misl' mean?",
+   "options": [
+    "Fort",
+    "Equal",
+    "Sword",
+    "Horse"
+   ],
+   "explanation": "The misls were treated as equal partners."
+  },
+  "hi": {
+   "stem": "अरबी शब्द 'मिसल' का अर्थ क्या है?",
+   "options": [
+    "किला",
+    "बराबर",
+    "तलवार",
+    "घोड़ा"
+   ],
+   "explanation": "सभी मिसलें बराबर की मानी जाती थीं।"
+  },
+  "pa": {
+   "stem": "ਅਰਬੀ ਸ਼ਬਦ 'ਮਿਸਲ' ਦਾ ਅਰਥ ਕੀ ਹੈ?",
+   "options": [
+    "ਕਿਲ੍ਹਾ",
+    "ਬਰਾਬਰ",
+    "ਤਲਵਾਰ",
+    "ਘੋੜਾ"
+   ],
+   "explanation": "ਸਾਰੀਆਂ ਮਿਸਲਾਂ ਬਰਾਬਰ ਮੰਨੀਆਂ ਜਾਂਦੀਆਂ ਸਨ।"
+  }
+ },
+ "PGK-001-CP014-Q018": {
+  "en": {
+   "stem": "What does the word 'Ghallughara' mean in Sikh history?",
+   "options": [
+    "Great victory",
+    "Royal wedding",
+    "Great killing",
+    "Harvest fair"
+   ],
+   "explanation": "The two such events took place in 1746 and 1762."
+  },
+  "hi": {
+   "stem": "सिख इतिहास में 'घल्लूघारा' शब्द का अर्थ क्या है?",
+   "options": [
+    "बड़ी जीत",
+    "शाही विवाह",
+    "भारी नरसंहार",
+    "फसल का मेला"
+   ],
+   "explanation": "ऐसी दो घटनाएँ 1746 और 1762 में हुईं।"
+  },
+  "pa": {
+   "stem": "ਸਿੱਖ ਇਤਿਹਾਸ ਵਿੱਚ 'ਘੱਲੂਘਾਰਾ' ਸ਼ਬਦ ਦਾ ਅਰਥ ਕੀ ਹੈ?",
+   "options": [
+    "ਵੱਡੀ ਜਿੱਤ",
+    "ਸ਼ਾਹੀ ਵਿਆਹ",
+    "ਵੱਡਾ ਕਤਲੇਆਮ",
+    "ਫ਼ਸਲ ਦਾ ਮੇਲਾ"
+   ],
+   "explanation": "ਅਜਿਹੀਆਂ ਦੋ ਘਟਨਾਵਾਂ 1746 ਅਤੇ 1762 ਵਿੱਚ ਹੋਈਆਂ।"
+  }
+ },
+ "PGK-001-CP014-Q032": {
+  "en": {
+   "stem": "Who founded the princely state of Patiala?",
+   "options": [
+    "Baba Ala Singh",
+    "Nawab Kapur Singh",
+    "Jassa Singh Ahluwalia",
+    "Gajpat Singh"
+   ],
+   "explanation": "He belonged to the Phulkian family."
+  },
+  "hi": {
+   "stem": "पटियाला रियासत की स्थापना किसने की?",
+   "options": [
+    "बाबा आला सिंह",
+    "नवाब कपूर सिंह",
+    "जस्सा सिंह अहलूवालिया",
+    "गजपत सिंह"
+   ],
+   "explanation": "वे फुलकियाँ परिवार से थे।"
+  },
+  "pa": {
+   "stem": "ਪਟਿਆਲਾ ਰਿਆਸਤ ਕਿਸ ਨੇ ਕਾਇਮ ਕੀਤੀ?",
+   "options": [
+    "ਬਾਬਾ ਆਲਾ ਸਿੰਘ",
+    "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ",
+    "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+    "ਗਜਪਤ ਸਿੰਘ"
+   ],
+   "explanation": "ਉਹ ਫੁਲਕੀਆਂ ਘਰਾਣੇ ਵਿੱਚੋਂ ਸਨ।"
+  }
+ },
+ "PGK-001-CP014-Q035": {
+  "en": {
+   "stem": "Under which ruler was the last Gurmata adopted in 1805?",
+   "options": [
+    "Baba Ala Singh",
+    "Kharak Singh",
+    "Sher Singh",
+    "Ranjit Singh"
+   ],
+   "explanation": "After this he took major decisions himself."
+  },
+  "hi": {
+   "stem": "1805 में अंतिम गुरमता किस शासक के समय पारित हुआ?",
+   "options": [
+    "बाबा आला सिंह",
+    "खड़क सिंह",
+    "शेर सिंह",
+    "रणजीत सिंह"
+   ],
+   "explanation": "इसके बाद बड़े निर्णय वे स्वयं लेने लगे।"
+  },
+  "pa": {
+   "stem": "1805 ਵਿੱਚ ਆਖ਼ਰੀ ਗੁਰਮਤਾ ਕਿਹੜੇ ਹਾਕਮ ਦੇ ਸਮੇਂ ਹੋਇਆ?",
+   "options": [
+    "ਬਾਬਾ ਆਲਾ ਸਿੰਘ",
+    "ਖੜਕ ਸਿੰਘ",
+    "ਸ਼ੇਰ ਸਿੰਘ",
+    "ਰਣਜੀਤ ਸਿੰਘ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਵੱਡੇ ਫ਼ੈਸਲੇ ਉਹ ਆਪ ਲੈਣ ਲੱਗੇ।"
+  }
+ },
+ "PGK-001-CP014-Q036": {
+  "en": {
+   "stem": "Which woman led the Kanhaiya Misl and helped Ranjit Singh win Lahore?",
+   "options": [
+    "Jind Kaur",
+    "Sahib Kaur",
+    "Sada Kaur",
+    "Chand Kaur"
+   ],
+   "explanation": "She was Ranjit Singh's mother-in-law."
+  },
+  "hi": {
+   "stem": "किस महिला ने कन्हैया मिसल का नेतृत्व किया और लाहौर जीतने में रणजीत सिंह की सहायता की?",
+   "options": [
+    "जिंद कौर",
+    "साहिब कौर",
+    "सदा कौर",
+    "चंद कौर"
+   ],
+   "explanation": "वे रणजीत सिंह की सास थीं।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀ ਔਰਤ ਨੇ ਕਨ੍ਹਈਆ ਮਿਸਲ ਦੀ ਅਗਵਾਈ ਕੀਤੀ ਅਤੇ ਲਾਹੌਰ ਜਿੱਤਣ ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਮਦਦ ਕੀਤੀ?",
+   "options": [
+    "ਜਿੰਦ ਕੌਰ",
+    "ਸਾਹਿਬ ਕੌਰ",
+    "ਸਦਾ ਕੌਰ",
+    "ਚੰਦ ਕੌਰ"
+   ],
+   "explanation": "ਉਹ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਸੱਸ ਸੀ।"
+  }
+ },
+ "PGK-001-CP014-Q038": {
+  "en": {
+   "stem": "Which misl held Lahore before Ranjit Singh took it in 1799?",
+   "options": [
+    "Nakai",
+    "Dallewalia",
+    "Bhangi",
+    "Shahid"
+   ],
+   "explanation": "It was once the most powerful misl."
+  },
+  "hi": {
+   "stem": "1799 में रणजीत सिंह के अधिकार से पहले लाहौर किस मिसल के पास था?",
+   "options": [
+    "नकई",
+    "डल्लेवालिया",
+    "भंगी",
+    "शहीद"
+   ],
+   "explanation": "यह कभी सबसे शक्तिशाली मिसल थी।"
+  },
+  "pa": {
+   "stem": "1799 ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਕਬਜ਼ੇ ਤੋਂ ਪਹਿਲਾਂ ਲਾਹੌਰ ਕਿਹੜੀ ਮਿਸਲ ਕੋਲ ਸੀ?",
+   "options": [
+    "ਨਕਈ",
+    "ਡੱਲੇਵਾਲੀਆ",
+    "ਭੰਗੀ",
+    "ਸ਼ਹੀਦ"
+   ],
+   "explanation": "ਇਹ ਕਦੇ ਸਭ ਤੋਂ ਤਾਕਤਵਰ ਮਿਸਲ ਸੀ।"
+  }
+ },
+ "PGK-001-CP015-Q012": {
+  "en": {
+   "stem": "What was Maharaja Ranjit Singh's government called?",
+   "options": [
+    "Dal Khalsa",
+    "Sarbat Khalsa",
+    "Sarkar-i-Khalsa",
+    "Raj Karega"
+   ],
+   "explanation": "He did not place his own name on it."
+  },
+  "hi": {
+   "stem": "महाराजा रणजीत सिंह की सरकार क्या कहलाती थी?",
+   "options": [
+    "दल खालसा",
+    "सरबत खालसा",
+    "सरकार-ए-खालसा",
+    "राज करेगा"
+   ],
+   "explanation": "उन्होंने इसे अपना नाम नहीं दिया।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਸਰਕਾਰ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਸਨ?",
+   "options": [
+    "ਦਲ ਖ਼ਾਲਸਾ",
+    "ਸਰਬੱਤ ਖ਼ਾਲਸਾ",
+    "ਸਰਕਾਰ-ਏ-ਖ਼ਾਲਸਾ",
+    "ਰਾਜ ਕਰੇਗਾ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਇਸ ਨੂੰ ਆਪਣਾ ਨਾਂ ਨਹੀਂ ਦਿੱਤਾ।"
+  }
+ },
+ "PGK-001-CP015-Q024": {
+  "en": {
+   "stem": "Which disease in childhood cost Ranjit Singh the sight of his left eye?",
+   "options": [
+    "Cholera",
+    "Smallpox",
+    "Malaria",
+    "Plague"
+   ],
+   "explanation": "It also left marks on his face."
+  },
+  "hi": {
+   "stem": "बचपन में किस रोग से रणजीत सिंह की बाईं आँख की रोशनी चली गई?",
+   "options": [
+    "हैजा",
+    "चेचक",
+    "मलेरिया",
+    "प्लेग"
+   ],
+   "explanation": "इससे उनके चेहरे पर निशान भी रह गए।"
+  },
+  "pa": {
+   "stem": "ਬਚਪਨ ਵਿੱਚ ਕਿਹੜੀ ਬਿਮਾਰੀ ਨਾਲ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਖੱਬੀ ਅੱਖ ਦੀ ਰੋਸ਼ਨੀ ਚਲੀ ਗਈ?",
+   "options": [
+    "ਹੈਜ਼ਾ",
+    "ਚੇਚਕ",
+    "ਮਲੇਰੀਆ",
+    "ਪਲੇਗ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਉਨ੍ਹਾਂ ਦੇ ਚਿਹਰੇ ਉੱਤੇ ਦਾਗ਼ ਵੀ ਰਹਿ ਗਏ।"
+  }
+ },
+ "PGK-001-CP015-Q030": {
+  "en": {
+   "stem": "By which popular title is Maharaja Ranjit Singh known?",
+   "options": [
+    "Punjab Kesari",
+    "Sultan-ul-Qaum",
+    "Sher-e-Punjab",
+    "Ganj Bakhsh"
+   ],
+   "explanation": "It means the Lion of Punjab."
+  },
+  "hi": {
+   "stem": "महाराजा रणजीत सिंह किस लोकप्रिय उपाधि से जाने जाते हैं?",
+   "options": [
+    "पंजाब केसरी",
+    "सुल्तान-उल-कौम",
+    "शेर-ए-पंजाब",
+    "गंज बख्श"
+   ],
+   "explanation": "इसका अर्थ पंजाब का शेर है।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਕਿਹੜੇ ਮਸ਼ਹੂਰ ਖ਼ਿਤਾਬ ਨਾਲ ਜਾਣੇ ਜਾਂਦੇ ਹਨ?",
+   "options": [
+    "ਪੰਜਾਬ ਕੇਸਰੀ",
+    "ਸੁਲਤਾਨ-ਉਲ-ਕੌਮ",
+    "ਸ਼ੇਰ-ਏ-ਪੰਜਾਬ",
+    "ਗੰਜ ਬਖ਼ਸ਼"
+   ],
+   "explanation": "ਇਸ ਦਾ ਅਰਥ ਪੰਜਾਬ ਦਾ ਸ਼ੇਰ ਹੈ।"
+  }
+ },
+ "PGK-001-CP015-Q038": {
+  "en": {
+   "stem": "Where is the samadhi of Maharaja Ranjit Singh?",
+   "options": [
+    "Amritsar",
+    "Gujranwala",
+    "Lahore",
+    "Peshawar"
+   ],
+   "explanation": "It stands near Lahore Fort and the Badshahi Mosque."
+  },
+  "hi": {
+   "stem": "महाराजा रणजीत सिंह की समाधि कहाँ है?",
+   "options": [
+    "अमृतसर",
+    "गुजराँवाला",
+    "लाहौर",
+    "पेशावर"
+   ],
+   "explanation": "यह लाहौर किले और बादशाही मस्जिद के पास है।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਸਮਾਧ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਗੁਜਰਾਂਵਾਲਾ",
+    "ਲਾਹੌਰ",
+    "ਪਿਸ਼ਾਵਰ"
+   ],
+   "explanation": "ਇਹ ਲਾਹੌਰ ਦੇ ਕਿਲ੍ਹੇ ਅਤੇ ਬਾਦਸ਼ਾਹੀ ਮਸਜਿਦ ਦੇ ਕੋਲ ਹੈ।"
+  }
+ },
+ "PGK-001-CP015-Q041": {
+  "en": {
+   "stem": "What was the name of Maharaja Ranjit Singh's most prized horse?",
+   "options": [
+    "Chetak",
+    "Laili",
+    "Bakki",
+    "Badal"
+   ],
+   "explanation": "He fought hard to obtain it from Peshawar's rulers."
+  },
+  "hi": {
+   "stem": "महाराजा रणजीत सिंह के सबसे प्रिय घोड़े का नाम क्या था?",
+   "options": [
+    "चेतक",
+    "लैली",
+    "बक्की",
+    "बादल"
+   ],
+   "explanation": "इसे पेशावर के शासकों से पाने के लिए उन्होंने बहुत प्रयास किया।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਸਭ ਤੋਂ ਪਿਆਰੇ ਘੋੜੇ ਦਾ ਨਾਂ ਕੀ ਸੀ?",
+   "options": [
+    "ਚੇਤਕ",
+    "ਲੈਲੀ",
+    "ਬੱਕੀ",
+    "ਬਾਦਲ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਪਿਸ਼ਾਵਰ ਦੇ ਹਾਕਮਾਂ ਤੋਂ ਲੈਣ ਲਈ ਉਨ੍ਹਾਂ ਨੇ ਬਹੁਤ ਜ਼ੋਰ ਲਾਇਆ।"
+  }
+ },
+ "PGK-001-CP015-Q042": {
+  "en": {
+   "stem": "Outside which museum does the Zamzama gun stand today?",
+   "options": [
+    "Partition Museum, Amritsar",
+    "Sanghol Museum",
+    "Victoria Memorial, Kolkata",
+    "Lahore Museum"
+   ],
+   "explanation": "Rudyard Kipling wrote about it in his novel Kim."
+  },
+  "hi": {
+   "stem": "जमजमा तोप आज किस संग्रहालय के बाहर रखी है?",
+   "options": [
+    "विभाजन संग्रहालय, अमृतसर",
+    "संघोल संग्रहालय",
+    "विक्टोरिया मेमोरियल, कोलकाता",
+    "लाहौर संग्रहालय"
+   ],
+   "explanation": "रुडयार्ड किपलिंग ने अपने उपन्यास किम में इसका उल्लेख किया।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮਜ਼ਮਾ ਤੋਪ ਅੱਜ ਕਿਹੜੇ ਅਜਾਇਬ ਘਰ ਦੇ ਬਾਹਰ ਰੱਖੀ ਹੈ?",
+   "options": [
+    "ਵੰਡ ਅਜਾਇਬ ਘਰ, ਅੰਮ੍ਰਿਤਸਰ",
+    "ਸੰਘੋਲ ਅਜਾਇਬ ਘਰ",
+    "ਵਿਕਟੋਰੀਆ ਮੈਮੋਰੀਅਲ, ਕੋਲਕਾਤਾ",
+    "ਲਾਹੌਰ ਅਜਾਇਬ ਘਰ"
+   ],
+   "explanation": "ਰੁਡਯਾਰਡ ਕਿਪਲਿੰਗ ਨੇ ਆਪਣੇ ਨਾਵਲ ਕਿਮ ਵਿੱਚ ਇਸ ਦਾ ਜ਼ਿਕਰ ਕੀਤਾ।"
+  }
+ },
+ "PGK-001-CP016-Q006": {
+  "en": {
+   "stem": "Which Punjabi poet wrote a 'Jangnama' on the First Anglo-Sikh War?",
+   "options": [
+    "Waris Shah",
+    "Bulleh Shah",
+    "Qadaryar",
+    "Shah Mohammad"
+   ],
+   "explanation": "He mourned the fall of the kingdom of Ranjit Singh."
+  },
+  "hi": {
+   "stem": "पहले अंग्रेज-सिख युद्ध पर 'जंगनामा' किस पंजाबी कवि ने लिखा?",
+   "options": [
+    "वारिस शाह",
+    "बुल्ले शाह",
+    "कादरयार",
+    "शाह मुहम्मद"
+   ],
+   "explanation": "उन्होंने रणजीत सिंह के राज्य के पतन पर शोक किया।"
+  },
+  "pa": {
+   "stem": "ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਬਾਰੇ 'ਜੰਗਨਾਮਾ' ਕਿਹੜੇ ਪੰਜਾਬੀ ਕਵੀ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਵਾਰਿਸ ਸ਼ਾਹ",
+    "ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ",
+    "ਕਾਦਰਯਾਰ",
+    "ਸ਼ਾਹ ਮੁਹੰਮਦ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਰਣਜੀਤ ਸਿੰਘ ਦਾ ਰਾਜ ਢਹਿਣ ਦਾ ਦੁੱਖ ਬਿਆਨਿਆ।"
+  }
+ },
+ "PGK-001-CP016-Q018": {
+  "en": {
+   "stem": "In which city did Maharaja Duleep Singh die in 1893?",
+   "options": [
+    "London",
+    "Paris",
+    "Lahore",
+    "Nairobi"
+   ],
+   "explanation": "He was buried at Elveden in England."
+  },
+  "hi": {
+   "stem": "1893 में महाराजा दलीप सिंह की मृत्यु किस नगर में हुई?",
+   "options": [
+    "लंदन",
+    "पेरिस",
+    "लाहौर",
+    "नैरोबी"
+   ],
+   "explanation": "उन्हें इंग्लैंड के एल्वेडन में दफनाया गया।"
+  },
+  "pa": {
+   "stem": "1893 ਵਿੱਚ ਮਹਾਰਾਜਾ ਦਲੀਪ ਸਿੰਘ ਦੀ ਮੌਤ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੋਈ?",
+   "options": [
+    "ਲੰਡਨ",
+    "ਪੈਰਿਸ",
+    "ਲਾਹੌਰ",
+    "ਨੈਰੋਬੀ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੂੰ ਇੰਗਲੈਂਡ ਦੇ ਐਲਵੇਡਨ ਵਿੱਚ ਦਫ਼ਨਾਇਆ ਗਿਆ।"
+  }
+ },
+ "PGK-001-CP016-Q021": {
+  "en": {
+   "stem": "Which two Sikh commanders are blamed for secretly helping the British in the First Anglo-Sikh War?",
+   "options": [
+    "Sham Singh and Sher Singh",
+    "Lal Singh and Tej Singh",
+    "Chattar Singh and Mulraj",
+    "Dhian Singh and Hira Singh"
+   ],
+   "explanation": "Many ordinary soldiers fought bravely without good leaders."
+  },
+  "hi": {
+   "stem": "पहले अंग्रेज-सिख युद्ध में अंग्रेजों की गुप्त सहायता का आरोप किन दो सिख सेनापतियों पर है?",
+   "options": [
+    "शाम सिंह और शेर सिंह",
+    "लाल सिंह और तेज सिंह",
+    "चतर सिंह और मूलराज",
+    "ध्यान सिंह और हीरा सिंह"
+   ],
+   "explanation": "साधारण सैनिक अच्छे नेतृत्व के बिना भी वीरता से लड़े।"
+  },
+  "pa": {
+   "stem": "ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਵਿੱਚ ਅੰਗਰੇਜ਼ਾਂ ਦੀ ਗੁਪਤ ਮਦਦ ਦਾ ਦੋਸ਼ ਕਿਹੜੇ ਦੋ ਸਿੱਖ ਸੈਨਾਪਤੀਆਂ ਉੱਤੇ ਹੈ?",
+   "options": [
+    "ਸ਼ਾਮ ਸਿੰਘ ਅਤੇ ਸ਼ੇਰ ਸਿੰਘ",
+    "ਲਾਲ ਸਿੰਘ ਅਤੇ ਤੇਜ ਸਿੰਘ",
+    "ਚਤਰ ਸਿੰਘ ਅਤੇ ਮੂਲਰਾਜ",
+    "ਧਿਆਨ ਸਿੰਘ ਅਤੇ ਹੀਰਾ ਸਿੰਘ"
+   ],
+   "explanation": "ਆਮ ਸਿਪਾਹੀ ਚੰਗੇ ਆਗੂਆਂ ਤੋਂ ਬਿਨਾਂ ਵੀ ਬਹਾਦਰੀ ਨਾਲ ਲੜੇ।"
+  }
+ },
+ "PGK-001-CP016-Q023": {
+  "en": {
+   "stem": "In which district is the Anglo-Sikh War Memorial of Punjab?",
+   "options": [
+    "Ferozepur",
+    "Pathankot",
+    "Kapurthala",
+    "Mansa"
+   ],
+   "explanation": "Mudki, Ferozeshah and Sobraon are all in this area."
+  },
+  "hi": {
+   "stem": "पंजाब का अंग्रेज-सिख युद्ध स्मारक किस जिले में है?",
+   "options": [
+    "फिरोजपुर",
+    "पठानकोट",
+    "कपूरथला",
+    "मानसा"
+   ],
+   "explanation": "मुदकी, फिरोजशाह और सभराओं इसी क्षेत्र में हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗਾਂ ਦੀ ਯਾਦਗਾਰ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+    "ਪਠਾਨਕੋਟ",
+    "ਕਪੂਰਥਲਾ",
+    "ਮਾਨਸਾ"
+   ],
+   "explanation": "ਮੁਦਕੀ, ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ ਅਤੇ ਸਭਰਾਉਂ ਇਸੇ ਇਲਾਕੇ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ "PGK-001-CP016-Q030": {
+  "en": {
+   "stem": "Which battle of 1849 is called the 'Battle of Guns'?",
+   "options": [
+    "Aliwal",
+    "Mudki",
+    "Gujrat",
+    "Ramnagar"
+   ],
+   "explanation": "Heavy cannon fire decided the result."
+  },
+  "hi": {
+   "stem": "1849 की किस लड़ाई को 'तोपों की लड़ाई' कहते हैं?",
+   "options": [
+    "अलीवाल",
+    "मुदकी",
+    "गुजरात",
+    "रामनगर"
+   ],
+   "explanation": "तोपों की भारी गोलाबारी ने इसका फैसला किया।"
+  },
+  "pa": {
+   "stem": "1849 ਦੀ ਕਿਹੜੀ ਲੜਾਈ ਨੂੰ 'ਤੋਪਾਂ ਦੀ ਲੜਾਈ' ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਆਲੀਵਾਲ",
+    "ਮੁਦਕੀ",
+    "ਗੁਜਰਾਤ",
+    "ਰਾਮਨਗਰ"
+   ],
+   "explanation": "ਤੋਪਾਂ ਦੀ ਭਾਰੀ ਗੋਲਾਬਾਰੀ ਨੇ ਇਸ ਦਾ ਫ਼ੈਸਲਾ ਕੀਤਾ।"
+  }
+ },
+ "PGK-001-CP016-Q039": {
+  "en": {
+   "stem": "Where is the Koh-i-Noor diamond kept today?",
+   "options": [
+    "Tower of London",
+    "Lahore Fort",
+    "Louvre, Paris",
+    "National Museum, New Delhi"
+   ],
+   "explanation": "It is set in a British royal crown."
+  },
+  "hi": {
+   "stem": "कोहिनूर हीरा आज कहाँ रखा है?",
+   "options": [
+    "टावर ऑफ लंदन",
+    "लाहौर किला",
+    "लूव्र, पेरिस",
+    "राष्ट्रीय संग्रहालय, नई दिल्ली"
+   ],
+   "explanation": "यह ब्रिटिश राजपरिवार के एक मुकुट में जड़ा है।"
+  },
+  "pa": {
+   "stem": "ਕੋਹਿਨੂਰ ਹੀਰਾ ਅੱਜ ਕਿੱਥੇ ਰੱਖਿਆ ਹੈ?",
+   "options": [
+    "ਟਾਵਰ ਆਫ਼ ਲੰਡਨ",
+    "ਲਾਹੌਰ ਦਾ ਕਿਲ੍ਹਾ",
+    "ਲੂਵਰ, ਪੈਰਿਸ",
+    "ਕੌਮੀ ਅਜਾਇਬ ਘਰ, ਨਵੀਂ ਦਿੱਲੀ"
+   ],
+   "explanation": "ਇਹ ਬਰਤਾਨਵੀ ਸ਼ਾਹੀ ਘਰਾਣੇ ਦੇ ਇੱਕ ਤਾਜ ਵਿੱਚ ਜੜਿਆ ਹੈ।"
+  }
+ },
+ "PGK-001-CP016-Q040": {
+  "en": {
+   "stem": "Princess Sophia, a daughter of Maharaja Duleep Singh, is remembered in Britain for which cause?",
+   "options": [
+    "Votes for women",
+    "Cotton trade",
+    "Railway building",
+    "Polar travel"
+   ],
+   "explanation": "She was a noted suffragette."
+  },
+  "hi": {
+   "stem": "महाराजा दलीप सिंह की पुत्री राजकुमारी सोफिया ब्रिटेन में किस काम के लिए याद की जाती हैं?",
+   "options": [
+    "महिलाओं का मताधिकार",
+    "कपास का व्यापार",
+    "रेलवे निर्माण",
+    "ध्रुवीय यात्रा"
+   ],
+   "explanation": "वे महिला मताधिकार आंदोलन की प्रमुख सदस्य थीं।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਰਾਜਾ ਦਲੀਪ ਸਿੰਘ ਦੀ ਧੀ ਰਾਜਕੁਮਾਰੀ ਸੋਫ਼ੀਆ ਬਰਤਾਨੀਆ ਵਿੱਚ ਕਿਹੜੇ ਕੰਮ ਲਈ ਯਾਦ ਕੀਤੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਔਰਤਾਂ ਦਾ ਵੋਟ ਅਧਿਕਾਰ",
+    "ਕਪਾਹ ਦਾ ਵਪਾਰ",
+    "ਰੇਲਵੇ ਦੀ ਉਸਾਰੀ",
+    "ਧਰੁਵੀ ਯਾਤਰਾ"
+   ],
+   "explanation": "ਉਹ ਔਰਤਾਂ ਦੇ ਵੋਟ ਅਧਿਕਾਰ ਦੀ ਲਹਿਰ ਦੀ ਮੁੱਖ ਮੈਂਬਰ ਸੀ।"
+  }
+ },
+ "PGK-001-CP017-Q008": {
+  "en": {
+   "stem": "In which year was the Shiromani Gurdwara Parbandhak Committee (SGPC) formed?",
+   "options": [
+    "1905",
+    "1935",
+    "1920",
+    "1947"
+   ],
+   "explanation": "The Shiromani Akali Dal was formed in the same year."
+  },
+  "hi": {
+   "stem": "शिरोमणि गुरुद्वारा प्रबंधक कमेटी (एसजीपीसी) किस वर्ष बनी?",
+   "options": [
+    "1905",
+    "1935",
+    "1920",
+    "1947"
+   ],
+   "explanation": "शिरोमणि अकाली दल भी उसी वर्ष बना।"
+  },
+  "pa": {
+   "stem": "ਸ਼੍ਰੋਮਣੀ ਗੁਰਦੁਆਰਾ ਪ੍ਰਬੰਧਕ ਕਮੇਟੀ ਕਿਹੜੇ ਸਾਲ ਬਣੀ?",
+   "options": [
+    "1905",
+    "1935",
+    "1920",
+    "1947"
+   ],
+   "explanation": "ਸ਼੍ਰੋਮਣੀ ਅਕਾਲੀ ਦਲ ਵੀ ਉਸੇ ਸਾਲ ਬਣਿਆ।"
+  }
+ },
+ "PGK-001-CP017-Q011": {
+  "en": {
+   "stem": "How were Kuka prisoners executed at Malerkotla in January 1872?",
+   "options": [
+    "Hanged at night",
+    "Blown from cannons",
+    "Drowned in the Sutlej",
+    "Shot in a garden"
+   ],
+   "explanation": "About 66 Kukas were killed."
+  },
+  "hi": {
+   "stem": "जनवरी 1872 में मलेरकोटला में कूका बंदियों को कैसे शहीद किया गया?",
+   "options": [
+    "रात में फाँसी देकर",
+    "तोपों से उड़ाकर",
+    "सतलुज में डुबोकर",
+    "बाग में गोली मारकर"
+   ],
+   "explanation": "लगभग 66 कूके शहीद हुए।"
+  },
+  "pa": {
+   "stem": "ਜਨਵਰੀ 1872 ਵਿੱਚ ਮਾਲੇਰਕੋਟਲਾ ਵਿੱਚ ਕੂਕਾ ਕੈਦੀਆਂ ਨੂੰ ਕਿਵੇਂ ਸ਼ਹੀਦ ਕੀਤਾ ਗਿਆ?",
+   "options": [
+    "ਰਾਤ ਨੂੰ ਫਾਂਸੀ ਦੇ ਕੇ",
+    "ਤੋਪਾਂ ਨਾਲ ਉਡਾ ਕੇ",
+    "ਸਤਲੁਜ ਵਿੱਚ ਡੋਬ ਕੇ",
+    "ਬਾਗ਼ ਵਿੱਚ ਗੋਲੀ ਮਾਰ ਕੇ"
+   ],
+   "explanation": "ਲਗਭਗ 66 ਕੂਕੇ ਸ਼ਹੀਦ ਹੋਏ।"
+  }
+ },
+ "PGK-001-CP017-Q018": {
+  "en": {
+   "stem": "In which village of Lyallpur district was Bhagat Singh born in 1907?",
+   "options": [
+    "Khatkar Kalan",
+    "Sarabha",
+    "Banga",
+    "Dhudike"
+   ],
+   "explanation": "His family's older village is Khatkar Kalan."
+  },
+  "hi": {
+   "stem": "1907 में भगत सिंह का जन्म लायलपुर जिले के किस गाँव में हुआ?",
+   "options": [
+    "खटकड़ कलां",
+    "सराभा",
+    "बंगा",
+    "ढुडीके"
+   ],
+   "explanation": "उनके परिवार का पुराना गाँव खटकड़ कलां है।"
+  },
+  "pa": {
+   "stem": "1907 ਵਿੱਚ ਭਗਤ ਸਿੰਘ ਦਾ ਜਨਮ ਲਾਇਲਪੁਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਕਿਹੜੇ ਪਿੰਡ ਵਿੱਚ ਹੋਇਆ?",
+   "options": [
+    "ਖਟਕੜ ਕਲਾਂ",
+    "ਸਰਾਭਾ",
+    "ਬੰਗਾ",
+    "ਢੁੱਡੀਕੇ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਦੇ ਪਰਿਵਾਰ ਦਾ ਜੱਦੀ ਪਿੰਡ ਖਟਕੜ ਕਲਾਂ ਹੈ।"
+  }
+ },
+ "PGK-001-CP017-Q022": {
+  "en": {
+   "stem": "What does the word 'Ghadar' mean?",
+   "options": [
+    "Freedom",
+    "Unity",
+    "Revolt",
+    "Justice"
+   ],
+   "explanation": "It was also the name of the party's newspaper."
+  },
+  "hi": {
+   "stem": "'गदर' शब्द का अर्थ क्या है?",
+   "options": [
+    "स्वतंत्रता",
+    "एकता",
+    "विद्रोह",
+    "न्याय"
+   ],
+   "explanation": "यह पार्टी के अखबार का नाम भी था।"
+  },
+  "pa": {
+   "stem": "'ਗ਼ਦਰ' ਸ਼ਬਦ ਦਾ ਅਰਥ ਕੀ ਹੈ?",
+   "options": [
+    "ਆਜ਼ਾਦੀ",
+    "ਏਕਤਾ",
+    "ਬਗ਼ਾਵਤ",
+    "ਇਨਸਾਫ਼"
+   ],
+   "explanation": "ਇਹ ਪਾਰਟੀ ਦੇ ਅਖ਼ਬਾਰ ਦਾ ਨਾਂ ਵੀ ਸੀ।"
+  }
+ },
+ "PGK-001-CP017-Q038": {
+  "en": {
+   "stem": "Which name did Udham Singh give after his arrest in London?",
+   "options": [
+    "Sher Singh",
+    "Ram Mohammad Singh Azad",
+    "Ranjit Singh",
+    "Chandra Shekhar Azad"
+   ],
+   "explanation": "It showed the unity of India's religions."
+  },
+  "hi": {
+   "stem": "लंदन में गिरफ्तारी के बाद ऊधम सिंह ने अपना क्या नाम बताया?",
+   "options": [
+    "शेर सिंह",
+    "राम मोहम्मद सिंह आजाद",
+    "रणजीत सिंह",
+    "चंद्रशेखर आजाद"
+   ],
+   "explanation": "यह भारत के धर्मों की एकता दिखाता था।"
+  },
+  "pa": {
+   "stem": "ਲੰਡਨ ਵਿੱਚ ਗ੍ਰਿਫ਼ਤਾਰੀ ਤੋਂ ਬਾਅਦ ਊਧਮ ਸਿੰਘ ਨੇ ਆਪਣਾ ਕੀ ਨਾਂ ਦੱਸਿਆ?",
+   "options": [
+    "ਸ਼ੇਰ ਸਿੰਘ",
+    "ਰਾਮ ਮੁਹੰਮਦ ਸਿੰਘ ਆਜ਼ਾਦ",
+    "ਰਣਜੀਤ ਸਿੰਘ",
+    "ਚੰਦਰ ਸ਼ੇਖਰ ਆਜ਼ਾਦ"
+   ],
+   "explanation": "ਇਹ ਭਾਰਤ ਦੇ ਧਰਮਾਂ ਦੀ ਏਕਤਾ ਦੱਸਦਾ ਸੀ।"
+  }
+ },
+ "PGK-001-CP017-Q039": {
+  "en": {
+   "stem": "Which freedom fighter is known as 'Punjab Kesari'?",
+   "options": [
+    "Ajit Singh",
+    "Lala Lajpat Rai",
+    "Bhagat Singh",
+    "Saifuddin Kitchlew"
+   ],
+   "explanation": "He died in November 1928."
+  },
+  "hi": {
+   "stem": "'पंजाब केसरी' के नाम से कौन-से स्वतंत्रता सेनानी जाने जाते हैं?",
+   "options": [
+    "अजीत सिंह",
+    "लाला लाजपत राय",
+    "भगत सिंह",
+    "सैफुद्दीन किचलू"
+   ],
+   "explanation": "उनका निधन नवंबर 1928 में हुआ।"
+  },
+  "pa": {
+   "stem": "'ਪੰਜਾਬ ਕੇਸਰੀ' ਦੇ ਨਾਂ ਨਾਲ ਕਿਹੜੇ ਆਜ਼ਾਦੀ ਘੁਲਾਟੀਏ ਜਾਣੇ ਜਾਂਦੇ ਹਨ?",
+   "options": [
+    "ਅਜੀਤ ਸਿੰਘ",
+    "ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ",
+    "ਭਗਤ ਸਿੰਘ",
+    "ਸੈਫ਼ੁੱਦੀਨ ਕਿਚਲੂ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਦਾ ਦੇਹਾਂਤ ਨਵੰਬਰ 1928 ਵਿੱਚ ਹੋਇਆ।"
+  }
+ },
+ "PGK-001-CP017-Q040": {
+  "en": {
+   "stem": "Which body was formed at Amritsar in 1902 to unite the Singh Sabhas?",
+   "options": [
+    "Naujawan Bharat Sabha",
+    "Unionist Party",
+    "Praja Mandal",
+    "Chief Khalsa Diwan"
+   ],
+   "explanation": "It still runs many schools."
+  },
+  "hi": {
+   "stem": "सिंह सभाओं को एक करने के लिए 1902 में अमृतसर में कौन-सी संस्था बनी?",
+   "options": [
+    "नौजवान भारत सभा",
+    "यूनियनिस्ट पार्टी",
+    "प्रजा मंडल",
+    "चीफ खालसा दीवान"
+   ],
+   "explanation": "यह आज भी कई स्कूल चलाती है।"
+  },
+  "pa": {
+   "stem": "ਸਿੰਘ ਸਭਾਵਾਂ ਨੂੰ ਇਕੱਠਾ ਕਰਨ ਲਈ 1902 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਕਿਹੜੀ ਸੰਸਥਾ ਬਣੀ?",
+   "options": [
+    "ਨੌਜਵਾਨ ਭਾਰਤ ਸਭਾ",
+    "ਯੂਨੀਅਨਿਸਟ ਪਾਰਟੀ",
+    "ਪਰਜਾ ਮੰਡਲ",
+    "ਚੀਫ਼ ਖ਼ਾਲਸਾ ਦੀਵਾਨ"
+   ],
+   "explanation": "ਇਹ ਅੱਜ ਵੀ ਕਈ ਸਕੂਲ ਚਲਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP017-Q042": {
+  "en": {
+   "stem": "Which essay did Bhagat Singh write in Lahore jail in 1930?",
+   "options": [
+    "Why I Am an Atheist",
+    "Hind Swaraj",
+    "Unhappy India",
+    "My Experiments with Truth"
+   ],
+   "explanation": "In it he explained his views on religion."
+  },
+  "hi": {
+   "stem": "1930 में लाहौर जेल में भगत सिंह ने कौन-सा निबंध लिखा?",
+   "options": [
+    "मैं नास्तिक क्यों हूँ",
+    "हिंद स्वराज",
+    "दुखी भारत",
+    "सत्य के प्रयोग"
+   ],
+   "explanation": "इसमें उन्होंने धर्म पर अपने विचार बताए।"
+  },
+  "pa": {
+   "stem": "1930 ਵਿੱਚ ਲਾਹੌਰ ਜੇਲ੍ਹ ਵਿੱਚ ਭਗਤ ਸਿੰਘ ਨੇ ਕਿਹੜਾ ਲੇਖ ਲਿਖਿਆ?",
+   "options": [
+    "ਮੈਂ ਨਾਸਤਿਕ ਕਿਉਂ ਹਾਂ",
+    "ਹਿੰਦ ਸਵਰਾਜ",
+    "ਦੁਖੀ ਭਾਰਤ",
+    "ਸੱਚ ਦੇ ਤਜਰਬੇ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੇ ਧਰਮ ਬਾਰੇ ਆਪਣੇ ਵਿਚਾਰ ਦੱਸੇ।"
+  }
+ },
+ "PGK-001-CP018-Q004": {
+  "en": {
+   "stem": "Which President inaugurated Chandigarh in October 1953?",
+   "options": [
+    "S. Radhakrishnan",
+    "Rajendra Prasad",
+    "Zakir Husain",
+    "V. V. Giri"
+   ],
+   "explanation": "It then became the working capital of Punjab."
+  },
+  "hi": {
+   "stem": "अक्टूबर 1953 में चंडीगढ़ का उद्घाटन किस राष्ट्रपति ने किया?",
+   "options": [
+    "एस. राधाकृष्णन",
+    "राजेंद्र प्रसाद",
+    "जाकिर हुसैन",
+    "वी. वी. गिरि"
+   ],
+   "explanation": "इसके बाद यह पंजाब की राजधानी के रूप में काम करने लगा।"
+  },
+  "pa": {
+   "stem": "ਅਕਤੂਬਰ 1953 ਵਿੱਚ ਚੰਡੀਗੜ੍ਹ ਦਾ ਉਦਘਾਟਨ ਕਿਹੜੇ ਰਾਸ਼ਟਰਪਤੀ ਨੇ ਕੀਤਾ?",
+   "options": [
+    "ਐੱਸ. ਰਾਧਾਕ੍ਰਿਸ਼ਨਨ",
+    "ਰਾਜਿੰਦਰ ਪ੍ਰਸਾਦ",
+    "ਜ਼ਾਕਿਰ ਹੁਸੈਨ",
+    "ਵੀ. ਵੀ. ਗਿਰੀ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਇੱਥੋਂ ਪੰਜਾਬ ਦੀ ਰਾਜਧਾਨੀ ਦਾ ਕੰਮ ਚੱਲਣ ਲੱਗਾ।"
+  }
+ },
+ "PGK-001-CP018-Q006": {
+  "en": {
+   "stem": "In which 1965 battle near Khemkaran did India destroy many Pakistani Patton tanks?",
+   "options": [
+    "Longewala",
+    "Haji Pir",
+    "Dograi",
+    "Asal Uttar"
+   ],
+   "explanation": "Abdul Hamid won the Param Vir Chakra there."
+  },
+  "hi": {
+   "stem": "1965 में खेमकरण के पास किस लड़ाई में भारत ने कई पाकिस्तानी पैटन टैंक नष्ट किए?",
+   "options": [
+    "लोंगेवाला",
+    "हाजी पीर",
+    "डोगराई",
+    "असल उत्तर"
+   ],
+   "explanation": "अब्दुल हमीद को वहाँ की वीरता के लिए परमवीर चक्र मिला।"
+  },
+  "pa": {
+   "stem": "1965 ਵਿੱਚ ਖੇਮਕਰਨ ਨੇੜੇ ਕਿਹੜੀ ਲੜਾਈ ਵਿੱਚ ਭਾਰਤ ਨੇ ਪਾਕਿਸਤਾਨ ਦੇ ਕਈ ਪੈਟਨ ਟੈਂਕ ਤਬਾਹ ਕੀਤੇ?",
+   "options": [
+    "ਲੌਂਗੇਵਾਲਾ",
+    "ਹਾਜੀ ਪੀਰ",
+    "ਡੋਗਰਾਈ",
+    "ਅਸਲ ਉਤਾੜ"
+   ],
+   "explanation": "ਅਬਦੁਲ ਹਮੀਦ ਨੂੰ ਉੱਥੋਂ ਦੀ ਬਹਾਦਰੀ ਲਈ ਪਰਮਵੀਰ ਚੱਕਰ ਮਿਲਿਆ।"
+  }
+ },
+ "PGK-001-CP018-Q011": {
+  "en": {
+   "stem": "Who created the Rock Garden of Chandigarh from waste material?",
+   "options": [
+    "Le Corbusier",
+    "M. S. Randhawa",
+    "Nek Chand",
+    "Pierre Jeanneret"
+   ],
+   "explanation": "He was a road inspector and worked on it in secret for years."
+  },
+  "hi": {
+   "stem": "चंडीगढ़ का रॉक गार्डन बेकार सामग्री से किसने बनाया?",
+   "options": [
+    "ले कोर्बुजिए",
+    "एम. एस. रंधावा",
+    "नेक चंद",
+    "पियरे जेनेरे"
+   ],
+   "explanation": "वे सड़क निरीक्षक थे और वर्षों तक चुपचाप इस पर काम करते रहे।"
+  },
+  "pa": {
+   "stem": "ਚੰਡੀਗੜ੍ਹ ਦਾ ਰੌਕ ਗਾਰਡਨ ਬੇਕਾਰ ਚੀਜ਼ਾਂ ਤੋਂ ਕਿਸ ਨੇ ਬਣਾਇਆ?",
+   "options": [
+    "ਲੇ ਕਾਰਬੂਜ਼ੀਏ",
+    "ਐੱਮ. ਐੱਸ. ਰੰਧਾਵਾ",
+    "ਨੇਕ ਚੰਦ",
+    "ਪੀਅਰ ਜੈਨਰੇ"
+   ],
+   "explanation": "ਉਹ ਸੜਕ ਇੰਸਪੈਕਟਰ ਸਨ ਅਤੇ ਸਾਲਾਂ ਤੱਕ ਚੁੱਪ-ਚਾਪ ਇਸ ਉੱਤੇ ਕੰਮ ਕਰਦੇ ਰਹੇ।"
+  }
+ },
+ "PGK-001-CP018-Q015": {
+  "en": {
+   "stem": "Which monument is the official emblem of Chandigarh?",
+   "options": [
+    "Gandhi Bhawan",
+    "Tower of Shadows",
+    "Open Hand",
+    "Martyrs' Memorial"
+   ],
+   "explanation": "Le Corbusier designed it as a sign of peace."
+  },
+  "hi": {
+   "stem": "चंडीगढ़ का आधिकारिक प्रतीक चिह्न कौन-सा स्मारक है?",
+   "options": [
+    "गांधी भवन",
+    "छाया मीनार",
+    "खुला हाथ",
+    "शहीद स्मारक"
+   ],
+   "explanation": "ले कोर्बुजिए ने इसे शांति के चिह्न के रूप में बनाया।"
+  },
+  "pa": {
+   "stem": "ਚੰਡੀਗੜ੍ਹ ਦਾ ਸਰਕਾਰੀ ਚਿੰਨ੍ਹ ਕਿਹੜੀ ਯਾਦਗਾਰ ਹੈ?",
+   "options": [
+    "ਗਾਂਧੀ ਭਵਨ",
+    "ਪਰਛਾਵਿਆਂ ਦਾ ਬੁਰਜ",
+    "ਖੁੱਲ੍ਹਾ ਹੱਥ",
+    "ਸ਼ਹੀਦੀ ਯਾਦਗਾਰ"
+   ],
+   "explanation": "ਲੇ ਕਾਰਬੂਜ਼ੀਏ ਨੇ ਇਸ ਨੂੰ ਅਮਨ ਦੀ ਨਿਸ਼ਾਨੀ ਵਜੋਂ ਬਣਾਇਆ।"
+  }
+ },
+ "PGK-001-CP018-Q023": {
+  "en": {
+   "stem": "Which man-made lake was built in Chandigarh in 1958?",
+   "options": [
+    "Gobind Sagar",
+    "Sukhna",
+    "Kanjli",
+    "Tilyar"
+   ],
+   "explanation": "It was made by damming a seasonal stream from the Shivaliks."
+  },
+  "hi": {
+   "stem": "1958 में चंडीगढ़ में कौन-सी कृत्रिम झील बनी?",
+   "options": [
+    "गोबिंद सागर",
+    "सुखना",
+    "कांजली",
+    "तिलयार"
+   ],
+   "explanation": "यह शिवालिक से आने वाले बरसाती नाले को रोककर बनाई गई।"
+  },
+  "pa": {
+   "stem": "1958 ਵਿੱਚ ਚੰਡੀਗੜ੍ਹ ਵਿੱਚ ਕਿਹੜੀ ਬਣਾਉਟੀ ਝੀਲ ਬਣੀ?",
+   "options": [
+    "ਗੋਬਿੰਦ ਸਾਗਰ",
+    "ਸੁਖਨਾ",
+    "ਕਾਂਜਲੀ",
+    "ਤਿਲਯਾਰ"
+   ],
+   "explanation": "ਇਹ ਸ਼ਿਵਾਲਿਕ ਤੋਂ ਆਉਂਦੇ ਬਰਸਾਤੀ ਚੋਅ ਨੂੰ ਬੰਨ੍ਹ ਮਾਰ ਕੇ ਬਣਾਈ ਗਈ।"
+  }
+ },
+ "PGK-001-CP018-Q031": {
+  "en": {
+   "stem": "Chandigarh's rose garden is named after which President of India?",
+   "options": [
+    "Rajendra Prasad",
+    "Zail Singh",
+    "Zakir Husain",
+    "Fakhruddin Ali Ahmed"
+   ],
+   "explanation": "It is one of the largest rose gardens in Asia."
+  },
+  "hi": {
+   "stem": "चंडीगढ़ का गुलाब उद्यान भारत के किस राष्ट्रपति के नाम पर है?",
+   "options": [
+    "राजेंद्र प्रसाद",
+    "जैल सिंह",
+    "जाकिर हुसैन",
+    "फखरुद्दीन अली अहमद"
+   ],
+   "explanation": "यह एशिया के सबसे बड़े गुलाब उद्यानों में से है।"
+  },
+  "pa": {
+   "stem": "ਚੰਡੀਗੜ੍ਹ ਦਾ ਗੁਲਾਬ ਬਾਗ਼ ਭਾਰਤ ਦੇ ਕਿਹੜੇ ਰਾਸ਼ਟਰਪਤੀ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ?",
+   "options": [
+    "ਰਾਜਿੰਦਰ ਪ੍ਰਸਾਦ",
+    "ਜ਼ੈਲ ਸਿੰਘ",
+    "ਜ਼ਾਕਿਰ ਹੁਸੈਨ",
+    "ਫ਼ਖ਼ਰੁੱਦੀਨ ਅਲੀ ਅਹਿਮਦ"
+   ],
+   "explanation": "ਇਹ ਏਸ਼ੀਆ ਦੇ ਸਭ ਤੋਂ ਵੱਡੇ ਗੁਲਾਬ ਬਾਗ਼ਾਂ ਵਿੱਚੋਂ ਹੈ।"
+  }
+ },
+ "PGK-001-CP018-Q034": {
+  "en": {
+   "stem": "In which year did UNESCO list Chandigarh's Capitol Complex as World Heritage?",
+   "options": [
+    "1996",
+    "2016",
+    "2006",
+    "2021"
+   ],
+   "explanation": "It is part of the listed work of Le Corbusier."
+  },
+  "hi": {
+   "stem": "यूनेस्को ने चंडीगढ़ के कैपिटल कॉम्प्लेक्स को किस वर्ष विश्व धरोहर माना?",
+   "options": [
+    "1996",
+    "2016",
+    "2006",
+    "2021"
+   ],
+   "explanation": "यह ले कोर्बुजिए के सूचीबद्ध कार्यों का भाग है।"
+  },
+  "pa": {
+   "stem": "ਯੂਨੈਸਕੋ ਨੇ ਚੰਡੀਗੜ੍ਹ ਦੇ ਕੈਪੀਟਲ ਕੰਪਲੈਕਸ ਨੂੰ ਕਿਹੜੇ ਸਾਲ ਵਿਸ਼ਵ ਵਿਰਾਸਤ ਮੰਨਿਆ?",
+   "options": [
+    "1996",
+    "2016",
+    "2006",
+    "2021"
+   ],
+   "explanation": "ਇਹ ਲੇ ਕਾਰਬੂਜ਼ੀਏ ਦੇ ਸੂਚੀ ਵਿੱਚ ਦਰਜ ਕੰਮਾਂ ਦਾ ਹਿੱਸਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP018-Q035": {
+  "en": {
+   "stem": "Who was India's Prime Minister when Punjab was reorganised in 1966?",
+   "options": [
+    "Jawaharlal Nehru",
+    "Lal Bahadur Shastri",
+    "Indira Gandhi",
+    "Morarji Desai"
+   ],
+   "explanation": "She had taken office in January that year."
+  },
+  "hi": {
+   "stem": "1966 में पंजाब के पुनर्गठन के समय भारत के प्रधानमंत्री कौन थे?",
+   "options": [
+    "जवाहरलाल नेहरू",
+    "लाल बहादुर शास्त्री",
+    "इंदिरा गांधी",
+    "मोरारजी देसाई"
+   ],
+   "explanation": "उन्होंने उसी वर्ष जनवरी में पद संभाला था।"
+  },
+  "pa": {
+   "stem": "1966 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਪੁਨਰਗਠਨ ਵੇਲੇ ਭਾਰਤ ਦਾ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ",
+    "ਲਾਲ ਬਹਾਦਰ ਸ਼ਾਸਤਰੀ",
+    "ਇੰਦਰਾ ਗਾਂਧੀ",
+    "ਮੋਰਾਰਜੀ ਦੇਸਾਈ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਉਸੇ ਸਾਲ ਜਨਵਰੀ ਵਿੱਚ ਅਹੁਦਾ ਸੰਭਾਲਿਆ ਸੀ।"
+  }
+ },
+ "PGK-001-CP018-Q038": {
+  "en": {
+   "stem": "In which year did the Akali Dal adopt the Anandpur Sahib Resolution?",
+   "options": [
+    "1956",
+    "1966",
+    "1990",
+    "1973"
+   ],
+   "explanation": "It asked for more powers for the States."
+  },
+  "hi": {
+   "stem": "अकाली दल ने आनंदपुर साहिब प्रस्ताव किस वर्ष पारित किया?",
+   "options": [
+    "1956",
+    "1966",
+    "1990",
+    "1973"
+   ],
+   "explanation": "इसमें राज्यों के लिए अधिक अधिकार माँगे गए।"
+  },
+  "pa": {
+   "stem": "ਅਕਾਲੀ ਦਲ ਨੇ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਦਾ ਮਤਾ ਕਿਹੜੇ ਸਾਲ ਪਾਸ ਕੀਤਾ?",
+   "options": [
+    "1956",
+    "1966",
+    "1990",
+    "1973"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਰਾਜਾਂ ਲਈ ਵੱਧ ਅਧਿਕਾਰ ਮੰਗੇ ਗਏ।"
+  }
+ },
+ "PGK-001-CP018-Q041": {
+  "en": {
+   "stem": "Which city was the capital of PEPSU?",
+   "options": [
+    "Kapurthala",
+    "Nabha",
+    "Patiala",
+    "Sangrur"
+   ],
+   "explanation": "The Maharaja of Patiala was its Rajpramukh."
+  },
+  "hi": {
+   "stem": "पेप्सू की राजधानी कौन-सा नगर था?",
+   "options": [
+    "कपूरथला",
+    "नाभा",
+    "पटियाला",
+    "संगरूर"
+   ],
+   "explanation": "पटियाला के महाराजा इसके राजप्रमुख थे।"
+  },
+  "pa": {
+   "stem": "ਪੈਪਸੂ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜਾ ਸ਼ਹਿਰ ਸੀ?",
+   "options": [
+    "ਕਪੂਰਥਲਾ",
+    "ਨਾਭਾ",
+    "ਪਟਿਆਲਾ",
+    "ਸੰਗਰੂਰ"
+   ],
+   "explanation": "ਪਟਿਆਲਾ ਦੇ ਮਹਾਰਾਜਾ ਇਸ ਦੇ ਰਾਜਪ੍ਰਮੁੱਖ ਸਨ।"
+  }
+ },
  "PGK-001-GAP-038": {
   "en": {
    "stem": "At which place does the Sutlej enter the plains of Punjab?",
@@ -3839,6 +6303,102 @@
    "explanation": "ਇਹ ਫਲਾਂ, ਸਬਜ਼ੀਆਂ ਅਤੇ ਅਨਾਜ ਤੋਂ ਖਾਣ ਦੀਆਂ ਚੀਜ਼ਾਂ ਬਣਾਉਣ ਲਈ ਕਾਇਮ ਕੀਤਾ ਗਿਆ।"
   }
  },
+ "PGK-001-GAP-1234": {
+  "en": {
+   "stem": "In which village of present-day Moga district was Lala Lajpat Rai born?",
+   "options": [
+    "Sarabha",
+    "Dhudike",
+    "Sunam",
+    "Sansarpur"
+   ],
+   "explanation": "He was born there in 1865."
+  },
+  "hi": {
+   "stem": "लाला लाजपत राय का जन्म आज के मोगा जिले के किस गाँव में हुआ?",
+   "options": [
+    "सराभा",
+    "ढुडीके",
+    "सुनाम",
+    "संसारपुर"
+   ],
+   "explanation": "उनका जन्म वहाँ 1865 में हुआ।"
+  },
+  "pa": {
+   "stem": "ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ ਦਾ ਜਨਮ ਅੱਜ ਦੇ ਮੋਗਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਕਿਹੜੇ ਪਿੰਡ ਵਿੱਚ ਹੋਇਆ?",
+   "options": [
+    "ਸਰਾਭਾ",
+    "ਢੁੱਡੀਕੇ",
+    "ਸੁਨਾਮ",
+    "ਸੰਸਾਰਪੁਰ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਦਾ ਜਨਮ ਉੱਥੇ 1865 ਵਿੱਚ ਹੋਇਆ।"
+  }
+ },
+ "PGK-001-GAP-1240": {
+  "en": {
+   "stem": "Which writer survived the Jallianwala Bagh firing and wrote the poem 'Khooni Vaisakhi'?",
+   "options": [
+    "Bhai Vir Singh",
+    "Nanak Singh",
+    "Shiv Kumar Batalvi",
+    "Mohan Singh"
+   ],
+   "explanation": "The British banned the book in 1920."
+  },
+  "hi": {
+   "stem": "जलियाँवाला बाग की गोलीबारी से बचकर 'खूनी वैसाखी' कविता किस लेखक ने लिखी?",
+   "options": [
+    "भाई वीर सिंह",
+    "नानक सिंह",
+    "शिव कुमार बटालवी",
+    "मोहन सिंह"
+   ],
+   "explanation": "अंग्रेजों ने 1920 में इस पुस्तक पर रोक लगा दी।"
+  },
+  "pa": {
+   "stem": "ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ ਦੀ ਗੋਲੀਬਾਰੀ ਵਿੱਚੋਂ ਬਚ ਕੇ 'ਖ਼ੂਨੀ ਵਿਸਾਖੀ' ਕਵਿਤਾ ਕਿਹੜੇ ਲੇਖਕ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਭਾਈ ਵੀਰ ਸਿੰਘ",
+    "ਨਾਨਕ ਸਿੰਘ",
+    "ਸ਼ਿਵ ਕੁਮਾਰ ਬਟਾਲਵੀ",
+    "ਮੋਹਨ ਸਿੰਘ"
+   ],
+   "explanation": "ਅੰਗਰੇਜ਼ਾਂ ਨੇ 1920 ਵਿੱਚ ਇਸ ਕਿਤਾਬ ਉੱਤੇ ਰੋਕ ਲਾ ਦਿੱਤੀ।"
+  }
+ },
+ "PGK-001-GAP-1267": {
+  "en": {
+   "stem": "Which branch of Ranjit Singh's army did General Allard train?",
+   "options": [
+    "Artillery",
+    "Navy",
+    "Camel corps",
+    "Cavalry"
+   ],
+   "explanation": "Allard had earlier served under Napoleon."
+  },
+  "hi": {
+   "stem": "जनरल अलार्ड ने रणजीत सिंह की सेना की किस शाखा को प्रशिक्षण दिया?",
+   "options": [
+    "तोपखाना",
+    "नौसेना",
+    "ऊँट दस्ता",
+    "घुड़सवार सेना"
+   ],
+   "explanation": "अलार्ड पहले नेपोलियन की सेना में थे।"
+  },
+  "pa": {
+   "stem": "ਜਨਰਲ ਅਲਾਰਡ ਨੇ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਫ਼ੌਜ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਨੂੰ ਸਿਖਲਾਈ ਦਿੱਤੀ?",
+   "options": [
+    "ਤੋਪਖ਼ਾਨਾ",
+    "ਜਲ ਸੈਨਾ",
+    "ਊਠ ਦਸਤਾ",
+    "ਘੋੜਸਵਾਰ ਫ਼ੌਜ"
+   ],
+   "explanation": "ਅਲਾਰਡ ਪਹਿਲਾਂ ਨੈਪੋਲੀਅਨ ਦੀ ਫ਼ੌਜ ਵਿੱਚ ਸੀ।"
+  }
+ },
  "PGK-001-GAP-1273": {
   "en": {
    "stem": "Which district of Punjab has the ancient name Trigarta linked with it in history books?",
@@ -3871,6 +6431,38 @@
    "explanation": "ਪੁਰਾਣੇ ਤ੍ਰਿਗਰਤ ਰਾਜ ਵਿੱਚ ਜਲੰਧਰ ਅਤੇ ਕਾਂਗੜਾ ਦੇ ਇਲਾਕੇ ਸਨ।"
   }
  },
+ "PGK-001-GAP-1311": {
+  "en": {
+   "stem": "About how old was Duleep Singh when he became Maharaja in 1843?",
+   "options": [
+    "12",
+    "16",
+    "21",
+    "5"
+   ],
+   "explanation": "His mother Rani Jindan ruled for him."
+  },
+  "hi": {
+   "stem": "1843 में महाराजा बनते समय दलीप सिंह की आयु लगभग कितनी थी?",
+   "options": [
+    "12",
+    "16",
+    "21",
+    "5"
+   ],
+   "explanation": "उनकी माता रानी जिंदां ने उनकी ओर से शासन किया।"
+  },
+  "pa": {
+   "stem": "1843 ਵਿੱਚ ਮਹਾਰਾਜਾ ਬਣਨ ਵੇਲੇ ਦਲੀਪ ਸਿੰਘ ਦੀ ਉਮਰ ਲਗਭਗ ਕਿੰਨੇ ਸਾਲ ਸੀ?",
+   "options": [
+    "12",
+    "16",
+    "21",
+    "5"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਦੀ ਮਾਤਾ ਰਾਣੀ ਜਿੰਦਾਂ ਨੇ ਉਨ੍ਹਾਂ ਵੱਲੋਂ ਰਾਜ ਚਲਾਇਆ।"
+  }
+ },
  "PGK-001-GAP-1336": {
   "en": {
    "stem": "Which old royal city of Punjab is known for its trade in Punjabi juttis?",
@@ -3901,6 +6493,710 @@
     "ਮੋਗਾ"
    ],
    "explanation": "ਪਟਿਆਲਾ ਆਪਣੇ ਪਰਾਂਦੇ ਅਤੇ ਸਲਵਾਰ ਲਈ ਵੀ ਮਸ਼ਹੂਰ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-332": {
+  "en": {
+   "stem": "Which Sikh Guru had the longest guruship after Guru Nanak Dev?",
+   "options": [
+    "Guru Arjan Dev",
+    "Guru Hargobind",
+    "Guru Amar Das",
+    "Guru Tegh Bahadur"
+   ],
+   "explanation": "He was Guru for about 38 years, from 1606 to 1644."
+  },
+  "hi": {
+   "stem": "गुरु नानक देव के बाद किस सिख गुरु की गुरुगद्दी सबसे लंबी रही?",
+   "options": [
+    "गुरु अर्जन देव",
+    "गुरु हरगोबिंद",
+    "गुरु अमरदास",
+    "गुरु तेग बहादुर"
+   ],
+   "explanation": "वे 1606 से 1644 तक लगभग 38 वर्ष गुरु रहे।"
+  },
+  "pa": {
+   "stem": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਤੋਂ ਬਾਅਦ ਕਿਹੜੇ ਗੁਰੂ ਸਾਹਿਬ ਸਭ ਤੋਂ ਲੰਮਾ ਸਮਾਂ ਗੁਰਗੱਦੀ ਉੱਤੇ ਰਹੇ?",
+   "options": [
+    "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ",
+    "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਜੀ",
+    "ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ",
+    "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ"
+   ],
+   "explanation": "ਉਹ 1606 ਤੋਂ 1644 ਤੱਕ ਲਗਭਗ 38 ਸਾਲ ਗੁਰੂ ਰਹੇ।"
+  }
+ },
+ "PGK-001-GAP-389": {
+  "en": {
+   "stem": "Sweet cold water (chhabeel) is served to recall the martyrdom of which Guru?",
+   "options": [
+    "Guru Tegh Bahadur",
+    "Guru Har Krishan",
+    "Guru Arjan Dev",
+    "Guru Angad Dev"
+   ],
+   "explanation": "The day falls in the summer heat of May or June."
+  },
+  "hi": {
+   "stem": "मीठे ठंडे पानी की छबील किस गुरु की शहीदी की याद में लगती है?",
+   "options": [
+    "गुरु तेग बहादुर",
+    "गुरु हरकृष्ण",
+    "गुरु अर्जन देव",
+    "गुरु अंगद देव"
+   ],
+   "explanation": "यह दिन मई या जून की गर्मी में आता है।"
+  },
+  "pa": {
+   "stem": "ਮਿੱਠੇ ਠੰਢੇ ਪਾਣੀ ਦੀ ਛਬੀਲ ਕਿਹੜੇ ਗੁਰੂ ਸਾਹਿਬ ਦੀ ਸ਼ਹੀਦੀ ਦੀ ਯਾਦ ਵਿੱਚ ਲੱਗਦੀ ਹੈ?",
+   "options": [
+    "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ",
+    "ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ",
+    "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ",
+    "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ"
+   ],
+   "explanation": "ਇਹ ਦਿਨ ਮਈ ਜਾਂ ਜੂਨ ਦੀ ਗਰਮੀ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-408": {
+  "en": {
+   "stem": "With which words does Sri Guru Granth Sahib begin?",
+   "options": [
+    "Ik Onkar",
+    "Waheguru",
+    "Sat Sri Akal",
+    "Deh Shiva"
+   ],
+   "explanation": "They mean that God is one."
+  },
+  "hi": {
+   "stem": "श्री गुरु ग्रंथ साहिब का आरंभ किन शब्दों से होता है?",
+   "options": [
+    "इक ओंकार",
+    "वाहेगुरु",
+    "सत श्री अकाल",
+    "देह शिवा"
+   ],
+   "explanation": "इनका अर्थ है कि परमात्मा एक है।"
+  },
+  "pa": {
+   "stem": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਕਿਹੜੇ ਸ਼ਬਦਾਂ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਇੱਕ ਓਅੰਕਾਰ",
+    "ਵਾਹਿਗੁਰੂ",
+    "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ",
+    "ਦੇਹ ਸਿਵਾ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਦਾ ਅਰਥ ਹੈ ਕਿ ਪਰਮਾਤਮਾ ਇੱਕ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-412": {
+  "en": {
+   "stem": "Which bani comes first in Sri Guru Granth Sahib?",
+   "options": [
+    "Anand Sahib",
+    "Japji Sahib",
+    "Sukhmani Sahib",
+    "Asa di Var"
+   ],
+   "explanation": "It was composed by Guru Nanak Dev."
+  },
+  "hi": {
+   "stem": "श्री गुरु ग्रंथ साहिब में सबसे पहले कौन-सी बाणी है?",
+   "options": [
+    "आनंद साहिब",
+    "जपुजी साहिब",
+    "सुखमनी साहिब",
+    "आसा दी वार"
+   ],
+   "explanation": "इसकी रचना गुरु नानक देव ने की।"
+  },
+  "pa": {
+   "stem": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੀ ਬਾਣੀ ਹੈ?",
+   "options": [
+    "ਅਨੰਦ ਸਾਹਿਬ",
+    "ਜਪੁਜੀ ਸਾਹਿਬ",
+    "ਸੁਖਮਨੀ ਸਾਹਿਬ",
+    "ਆਸਾ ਦੀ ਵਾਰ"
+   ],
+   "explanation": "ਇਹ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਰਚਨਾ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-415": {
+  "en": {
+   "stem": "What does the word 'Sikh' mean?",
+   "options": [
+    "Soldier",
+    "Learner",
+    "Traveller",
+    "Farmer"
+   ],
+   "explanation": "It is related to the Sanskrit word shishya."
+  },
+  "hi": {
+   "stem": "'सिख' शब्द का अर्थ क्या है?",
+   "options": [
+    "सैनिक",
+    "सीखने वाला",
+    "यात्री",
+    "किसान"
+   ],
+   "explanation": "इसका संबंध संस्कृत के शिष्य शब्द से है।"
+  },
+  "pa": {
+   "stem": "'ਸਿੱਖ' ਸ਼ਬਦ ਦਾ ਅਰਥ ਕੀ ਹੈ?",
+   "options": [
+    "ਸਿਪਾਹੀ",
+    "ਸਿੱਖਣ ਵਾਲਾ",
+    "ਯਾਤਰੀ",
+    "ਕਿਸਾਨ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਸੰਬੰਧ ਸੰਸਕ੍ਰਿਤ ਦੇ ਸ਼ਿਸ਼ ਸ਼ਬਦ ਨਾਲ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-431": {
+  "en": {
+   "stem": "What name did Guru Gobind Singh give to women of the Khalsa?",
+   "options": [
+    "Devi",
+    "Bai",
+    "Kaur",
+    "Rani"
+   ],
+   "explanation": "Men of the Khalsa took the name Singh."
+  },
+  "hi": {
+   "stem": "गुरु गोबिंद सिंह ने खालसा की महिलाओं को कौन-सा नाम दिया?",
+   "options": [
+    "देवी",
+    "बाई",
+    "कौर",
+    "रानी"
+   ],
+   "explanation": "खालसा के पुरुषों को सिंह नाम मिला।"
+  },
+  "pa": {
+   "stem": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਖ਼ਾਲਸੇ ਦੀਆਂ ਔਰਤਾਂ ਨੂੰ ਕਿਹੜਾ ਨਾਂ ਦਿੱਤਾ?",
+   "options": [
+    "ਦੇਵੀ",
+    "ਬਾਈ",
+    "ਕੌਰ",
+    "ਰਾਣੀ"
+   ],
+   "explanation": "ਖ਼ਾਲਸੇ ਦੇ ਮਰਦਾਂ ਨੂੰ ਸਿੰਘ ਨਾਂ ਮਿਲਿਆ।"
+  }
+ },
+ "PGK-001-GAP-477": {
+  "en": {
+   "stem": "Which Guru composed the largest number of hymns in Sri Guru Granth Sahib?",
+   "options": [
+    "Guru Arjan Dev",
+    "Guru Nanak Dev",
+    "Guru Ram Das",
+    "Guru Angad Dev"
+   ],
+   "explanation": "He composed more than 2,200 hymns."
+  },
+  "hi": {
+   "stem": "श्री गुरु ग्रंथ साहिब में सबसे अधिक शबद किस गुरु के हैं?",
+   "options": [
+    "गुरु अर्जन देव",
+    "गुरु नानक देव",
+    "गुरु रामदास",
+    "गुरु अंगद देव"
+   ],
+   "explanation": "उनके 2,200 से अधिक शबद हैं।"
+  },
+  "pa": {
+   "stem": "ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਸ਼ਬਦ ਕਿਹੜੇ ਗੁਰੂ ਸਾਹਿਬ ਦੇ ਹਨ?",
+   "options": [
+    "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ",
+    "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ",
+    "ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ",
+    "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਦੇ 2,200 ਤੋਂ ਵੱਧ ਸ਼ਬਦ ਹਨ।"
+  }
+ },
+ "PGK-001-GAP-483": {
+  "en": {
+   "stem": "What was Guru Gobind Singh's great war drum at Anandpur called?",
+   "options": [
+    "Zamzama",
+    "Degh Tegh",
+    "Nishan Sahib",
+    "Ranjit Nagara"
+   ],
+   "explanation": "Its loud beat worried the nearby hill rulers."
+  },
+  "hi": {
+   "stem": "आनंदपुर में गुरु गोबिंद सिंह के बड़े युद्ध नगाड़े का नाम क्या था?",
+   "options": [
+    "जमजमा",
+    "देग तेग",
+    "निशान साहिब",
+    "रणजीत नगाड़ा"
+   ],
+   "explanation": "इसकी गूँज से आसपास के पहाड़ी राजा चिंतित हुए।"
+  },
+  "pa": {
+   "stem": "ਅਨੰਦਪੁਰ ਵਿੱਚ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਵੱਡੇ ਜੰਗੀ ਨਗਾਰੇ ਦਾ ਨਾਂ ਕੀ ਸੀ?",
+   "options": [
+    "ਜ਼ਮਜ਼ਮਾ",
+    "ਦੇਗ ਤੇਗ",
+    "ਨਿਸ਼ਾਨ ਸਾਹਿਬ",
+    "ਰਣਜੀਤ ਨਗਾਰਾ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਗੂੰਜ ਤੋਂ ਨੇੜਲੇ ਪਹਾੜੀ ਰਾਜੇ ਫ਼ਿਕਰਮੰਦ ਹੋਏ।"
+  }
+ },
+ "PGK-001-GAP-500": {
+  "en": {
+   "stem": "What are the traditional life stories of Guru Nanak Dev called?",
+   "options": [
+    "Hukamnamas",
+    "Janamsakhis",
+    "Rahitnamas",
+    "Qissas"
+   ],
+   "explanation": "The Bala and Puratan versions are well known."
+  },
+  "hi": {
+   "stem": "गुरु नानक देव की परंपरागत जीवन कथाएँ क्या कहलाती हैं?",
+   "options": [
+    "हुक्मनामे",
+    "जन्मसाखियाँ",
+    "रहितनामे",
+    "किस्से"
+   ],
+   "explanation": "इनमें बाला और पुरातन रूप प्रसिद्ध हैं।"
+  },
+  "pa": {
+   "stem": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਜੀਵਨ ਦੀਆਂ ਰਵਾਇਤੀ ਕਥਾਵਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਹੁਕਮਨਾਮੇ",
+    "ਜਨਮਸਾਖੀਆਂ",
+    "ਰਹਿਤਨਾਮੇ",
+    "ਕਿੱਸੇ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਬਾਲਾ ਅਤੇ ਪੁਰਾਤਨ ਰੂਪ ਮਸ਼ਹੂਰ ਹਨ।"
+  }
+ },
+ "PGK-001-GAP-502": {
+  "en": {
+   "stem": "How many Vars did Bhai Gurdas write in Punjabi?",
+   "options": [
+    "22",
+    "31",
+    "52",
+    "40"
+   ],
+   "explanation": "They are called the key to Sri Guru Granth Sahib."
+  },
+  "hi": {
+   "stem": "भाई गुरदास ने पंजाबी में कितनी वारें लिखीं?",
+   "options": [
+    "22",
+    "31",
+    "52",
+    "40"
+   ],
+   "explanation": "इन्हें श्री गुरु ग्रंथ साहिब की कुंजी कहा जाता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਨੇ ਪੰਜਾਬੀ ਵਿੱਚ ਕਿੰਨੀਆਂ ਵਾਰਾਂ ਲਿਖੀਆਂ?",
+   "options": [
+    "22",
+    "31",
+    "52",
+    "40"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਨੂੰ ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦੀ ਕੁੰਜੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-504": {
+  "en": {
+   "stem": "By tradition, how many poets served at Guru Gobind Singh's court?",
+   "options": [
+    "11",
+    "22",
+    "101",
+    "52"
+   ],
+   "explanation": "They worked mainly at Paonta Sahib and Anandpur Sahib."
+  },
+  "hi": {
+   "stem": "परंपरा के अनुसार गुरु गोबिंद सिंह के दरबार में कितने कवि थे?",
+   "options": [
+    "11",
+    "22",
+    "101",
+    "52"
+   ],
+   "explanation": "वे मुख्यतः पाउंटा साहिब और आनंदपुर साहिब में रहे।"
+  },
+  "pa": {
+   "stem": "ਰਵਾਇਤ ਅਨੁਸਾਰ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਦਰਬਾਰ ਵਿੱਚ ਕਿੰਨੇ ਕਵੀ ਸਨ?",
+   "options": [
+    "11",
+    "22",
+    "101",
+    "52"
+   ],
+   "explanation": "ਉਹ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਪਾਉਂਟਾ ਸਾਹਿਬ ਅਤੇ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਵਿੱਚ ਰਹੇ।"
+  }
+ },
+ "PGK-001-GAP-517": {
+  "en": {
+   "stem": "Who killed Massa Ranghar in 1740 for dishonouring Harmandir Sahib?",
+   "options": [
+    "Mehtab Singh and Sukha Singh",
+    "Baj Singh and Fateh Singh",
+    "Bota Singh and Garja Singh",
+    "Mati Das and Sati Das"
+   ],
+   "explanation": "They came from Bikaner disguised as tax payers."
+  },
+  "hi": {
+   "stem": "हरिमंदिर साहिब का अपमान करने पर 1740 में मस्सा रंघड़ को किसने मारा?",
+   "options": [
+    "मेहताब सिंह और सुक्खा सिंह",
+    "बाज सिंह और फतेह सिंह",
+    "बोता सिंह और गरजा सिंह",
+    "मति दास और सती दास"
+   ],
+   "explanation": "वे बीकानेर से कर चुकाने वालों के वेश में आए थे।"
+  },
+  "pa": {
+   "stem": "ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਦੀ ਬੇਅਦਬੀ ਕਰਨ ਉੱਤੇ 1740 ਵਿੱਚ ਮੱਸਾ ਰੰਘੜ ਨੂੰ ਕਿਸ ਨੇ ਮਾਰਿਆ?",
+   "options": [
+    "ਮਹਿਤਾਬ ਸਿੰਘ ਅਤੇ ਸੁੱਖਾ ਸਿੰਘ",
+    "ਬਾਜ ਸਿੰਘ ਅਤੇ ਫ਼ਤਹਿ ਸਿੰਘ",
+    "ਬੋਤਾ ਸਿੰਘ ਅਤੇ ਗਰਜਾ ਸਿੰਘ",
+    "ਮਤੀ ਦਾਸ ਅਤੇ ਸਤੀ ਦਾਸ"
+   ],
+   "explanation": "ਉਹ ਬੀਕਾਨੇਰ ਤੋਂ ਮਾਲੀਆ ਤਾਰਨ ਵਾਲਿਆਂ ਦੇ ਭੇਸ ਵਿੱਚ ਆਏ ਸਨ।"
+  }
+ },
+ "PGK-001-GAP-518": {
+  "en": {
+   "stem": "Which Sikh scholar was martyred at Lahore in 1734 by cutting his body joint by joint?",
+   "options": [
+    "Bhai Gurdas",
+    "Bhai Nand Lal",
+    "Bhai Taru Singh",
+    "Bhai Mani Singh"
+   ],
+   "explanation": "He was the head granthi of Harmandir Sahib."
+  },
+  "hi": {
+   "stem": "1734 में लाहौर में किस सिख विद्वान को अंग-अंग काटकर शहीद किया गया?",
+   "options": [
+    "भाई गुरदास",
+    "भाई नंद लाल",
+    "भाई तारू सिंह",
+    "भाई मनी सिंह"
+   ],
+   "explanation": "वे हरिमंदिर साहिब के मुख्य ग्रंथी थे।"
+  },
+  "pa": {
+   "stem": "1734 ਵਿੱਚ ਲਾਹੌਰ ਵਿੱਚ ਕਿਹੜੇ ਸਿੱਖ ਵਿਦਵਾਨ ਨੂੰ ਬੰਦ-ਬੰਦ ਕੱਟ ਕੇ ਸ਼ਹੀਦ ਕੀਤਾ ਗਿਆ?",
+   "options": [
+    "ਭਾਈ ਗੁਰਦਾਸ",
+    "ਭਾਈ ਨੰਦ ਲਾਲ",
+    "ਭਾਈ ਤਾਰੂ ਸਿੰਘ",
+    "ਭਾਈ ਮਨੀ ਸਿੰਘ"
+   ],
+   "explanation": "ਉਹ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਦੇ ਮੁੱਖ ਗ੍ਰੰਥੀ ਸਨ।"
+  }
+ },
+ "PGK-001-GAP-535": {
+  "en": {
+   "stem": "Rani Sahib Kaur, who led troops against the Marathas in 1794, belonged to which state?",
+   "options": [
+    "Kapurthala",
+    "Faridkot",
+    "Malerkotla",
+    "Patiala"
+   ],
+   "explanation": "She was the sister of Raja Sahib Singh."
+  },
+  "hi": {
+   "stem": "1794 में मराठों के विरुद्ध सेना का नेतृत्व करने वाली रानी साहिब कौर किस रियासत की थीं?",
+   "options": [
+    "कपूरथला",
+    "फरीदकोट",
+    "मलेरकोटला",
+    "पटियाला"
+   ],
+   "explanation": "वे राजा साहिब सिंह की बहन थीं।"
+  },
+  "pa": {
+   "stem": "1794 ਵਿੱਚ ਮਰਾਠਿਆਂ ਵਿਰੁੱਧ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਕਰਨ ਵਾਲੀ ਰਾਣੀ ਸਾਹਿਬ ਕੌਰ ਕਿਹੜੀ ਰਿਆਸਤ ਦੀ ਸੀ?",
+   "options": [
+    "ਕਪੂਰਥਲਾ",
+    "ਫ਼ਰੀਦਕੋਟ",
+    "ਮਾਲੇਰਕੋਟਲਾ",
+    "ਪਟਿਆਲਾ"
+   ],
+   "explanation": "ਉਹ ਰਾਜਾ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਭੈਣ ਸੀ।"
+  }
+ },
+ "PGK-001-GAP-548": {
+  "en": {
+   "stem": "Which language was used for official work at Ranjit Singh's court?",
+   "options": [
+    "Persian",
+    "Punjabi",
+    "English",
+    "Sanskrit"
+   ],
+   "explanation": "Most court papers of the time are in this language."
+  },
+  "hi": {
+   "stem": "रणजीत सिंह के दरबार में सरकारी काम किस भाषा में होता था?",
+   "options": [
+    "फारसी",
+    "पंजाबी",
+    "अंग्रेजी",
+    "संस्कृत"
+   ],
+   "explanation": "उस समय के अधिकांश दरबारी कागज इसी भाषा में हैं।"
+  },
+  "pa": {
+   "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਦਰਬਾਰ ਵਿੱਚ ਸਰਕਾਰੀ ਕੰਮ ਕਿਹੜੀ ਭਾਸ਼ਾ ਵਿੱਚ ਹੁੰਦਾ ਸੀ?",
+   "options": [
+    "ਫ਼ਾਰਸੀ",
+    "ਪੰਜਾਬੀ",
+    "ਅੰਗਰੇਜ਼ੀ",
+    "ਸੰਸਕ੍ਰਿਤ"
+   ],
+   "explanation": "ਉਸ ਸਮੇਂ ਦੇ ਬਹੁਤੇ ਦਰਬਾਰੀ ਕਾਗ਼ਜ਼ ਇਸੇ ਭਾਸ਼ਾ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ "PGK-001-GAP-553": {
+  "en": {
+   "stem": "In which city's museum is Ranjit Singh's golden throne kept today?",
+   "options": [
+    "London",
+    "Paris",
+    "New Delhi",
+    "Lahore"
+   ],
+   "explanation": "It is in the Victoria and Albert Museum."
+  },
+  "hi": {
+   "stem": "रणजीत सिंह का स्वर्ण सिंहासन आज किस नगर के संग्रहालय में है?",
+   "options": [
+    "लंदन",
+    "पेरिस",
+    "नई दिल्ली",
+    "लाहौर"
+   ],
+   "explanation": "यह विक्टोरिया एंड अल्बर्ट संग्रहालय में है।"
+  },
+  "pa": {
+   "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦਾ ਸੋਨੇ ਦਾ ਤਖ਼ਤ ਅੱਜ ਕਿਹੜੇ ਸ਼ਹਿਰ ਦੇ ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਲੰਡਨ",
+    "ਪੈਰਿਸ",
+    "ਨਵੀਂ ਦਿੱਲੀ",
+    "ਲਾਹੌਰ"
+   ],
+   "explanation": "ਇਹ ਵਿਕਟੋਰੀਆ ਐਂਡ ਐਲਬਰਟ ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-601": {
+  "en": {
+   "stem": "Which slogan did Bhagat Singh and his friends make famous?",
+   "options": [
+    "Inquilab Zindabad",
+    "Vande Mataram",
+    "Do or Die",
+    "Quit India"
+   ],
+   "explanation": "It means 'long live the revolution'."
+  },
+  "hi": {
+   "stem": "भगत सिंह और उनके साथियों ने किस नारे को प्रसिद्ध किया?",
+   "options": [
+    "इंकलाब जिंदाबाद",
+    "वंदे मातरम",
+    "करो या मरो",
+    "भारत छोड़ो"
+   ],
+   "explanation": "इसका अर्थ है 'क्रांति अमर रहे'।"
+  },
+  "pa": {
+   "stem": "ਭਗਤ ਸਿੰਘ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਸਾਥੀਆਂ ਨੇ ਕਿਹੜਾ ਨਾਅਰਾ ਮਸ਼ਹੂਰ ਕੀਤਾ?",
+   "options": [
+    "ਇਨਕਲਾਬ ਜ਼ਿੰਦਾਬਾਦ",
+    "ਵੰਦੇ ਮਾਤਰਮ",
+    "ਕਰੋ ਜਾਂ ਮਰੋ",
+    "ਭਾਰਤ ਛੱਡੋ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਅਰਥ ਹੈ ਕਿ ਇਨਕਲਾਬ ਸਦਾ ਜਿਊਂਦਾ ਰਹੇ।"
+  }
+ },
+ "PGK-001-GAP-612": {
+  "en": {
+   "stem": "How old was Kartar Singh Sarabha when he was hanged in 1915?",
+   "options": [
+    "19",
+    "23",
+    "27",
+    "31"
+   ],
+   "explanation": "Bhagat Singh regarded him as his hero."
+  },
+  "hi": {
+   "stem": "1915 में फाँसी के समय करतार सिंह सराभा की आयु कितनी थी?",
+   "options": [
+    "19",
+    "23",
+    "27",
+    "31"
+   ],
+   "explanation": "भगत सिंह उन्हें अपना आदर्श मानते थे।"
+  },
+  "pa": {
+   "stem": "1915 ਵਿੱਚ ਫਾਂਸੀ ਵੇਲੇ ਕਰਤਾਰ ਸਿੰਘ ਸਰਾਭਾ ਦੀ ਉਮਰ ਕਿੰਨੇ ਸਾਲ ਸੀ?",
+   "options": [
+    "19",
+    "23",
+    "27",
+    "31"
+   ],
+   "explanation": "ਭਗਤ ਸਿੰਘ ਉਨ੍ਹਾਂ ਨੂੰ ਆਪਣਾ ਆਦਰਸ਼ ਮੰਨਦੇ ਸਨ।"
+  }
+ },
+ "PGK-001-GAP-635": {
+  "en": {
+   "stem": "Which national leader was arrested during the Jaito Morcha in 1923?",
+   "options": [
+    "Jawaharlal Nehru",
+    "Mahatma Gandhi",
+    "Subhas Chandra Bose",
+    "Vallabhbhai Patel"
+   ],
+   "explanation": "He was kept in Nabha jail for some days."
+  },
+  "hi": {
+   "stem": "1923 में जैतो मोर्चे के दौरान कौन-से राष्ट्रीय नेता गिरफ्तार हुए?",
+   "options": [
+    "जवाहरलाल नेहरू",
+    "महात्मा गांधी",
+    "सुभाष चंद्र बोस",
+    "वल्लभभाई पटेल"
+   ],
+   "explanation": "उन्हें कुछ दिन नाभा जेल में रखा गया।"
+  },
+  "pa": {
+   "stem": "1923 ਵਿੱਚ ਜੈਤੋ ਦੇ ਮੋਰਚੇ ਦੌਰਾਨ ਕਿਹੜੇ ਕੌਮੀ ਆਗੂ ਗ੍ਰਿਫ਼ਤਾਰ ਹੋਏ?",
+   "options": [
+    "ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ",
+    "ਮਹਾਤਮਾ ਗਾਂਧੀ",
+    "ਸੁਭਾਸ਼ ਚੰਦਰ ਬੋਸ",
+    "ਵੱਲਭਭਾਈ ਪਟੇਲ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੂੰ ਕੁਝ ਦਿਨ ਨਾਭਾ ਜੇਲ੍ਹ ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ।"
+  }
+ },
+ "PGK-001-GAP-650": {
+  "en": {
+   "stem": "Who formed a non-Congress government in PEPSU in 1952?",
+   "options": [
+    "Gian Singh Rarewala",
+    "Partap Singh Kairon",
+    "Bhim Sen Sachar",
+    "Gopi Chand Bhargava"
+   ],
+   "explanation": "It was one of the first non-Congress governments in India."
+  },
+  "hi": {
+   "stem": "1952 में पेप्सू में गैर-कांग्रेसी सरकार किसने बनाई?",
+   "options": [
+    "ज्ञान सिंह राड़ेवाला",
+    "प्रताप सिंह कैरों",
+    "भीमसेन सच्चर",
+    "गोपीचंद भार्गव"
+   ],
+   "explanation": "यह भारत की पहली गैर-कांग्रेसी सरकारों में से थी।"
+  },
+  "pa": {
+   "stem": "1952 ਵਿੱਚ ਪੈਪਸੂ ਵਿੱਚ ਗ਼ੈਰ-ਕਾਂਗਰਸੀ ਸਰਕਾਰ ਕਿਸ ਨੇ ਬਣਾਈ?",
+   "options": [
+    "ਗਿਆਨ ਸਿੰਘ ਰਾੜੇਵਾਲਾ",
+    "ਪ੍ਰਤਾਪ ਸਿੰਘ ਕੈਰੋਂ",
+    "ਭੀਮ ਸੈਨ ਸੱਚਰ",
+    "ਗੋਪੀ ਚੰਦ ਭਾਰਗਵ"
+   ],
+   "explanation": "ਇਹ ਭਾਰਤ ਦੀਆਂ ਪਹਿਲੀਆਂ ਗ਼ੈਰ-ਕਾਂਗਰਸੀ ਸਰਕਾਰਾਂ ਵਿੱਚੋਂ ਸੀ।"
+  }
+ },
+ "PGK-001-GAP-670": {
+  "en": {
+   "stem": "Since 1959, which daily ceremony has been held at the Attari-Wagah border?",
+   "options": [
+    "Trooping the Colour",
+    "Ganga Aarti",
+    "Palki Sahib",
+    "Beating Retreat"
+   ],
+   "explanation": "The BSF and the Pakistan Rangers take part in it."
+  },
+  "hi": {
+   "stem": "1959 से अटारी-वाघा सीमा पर रोज कौन-सा समारोह होता है?",
+   "options": [
+    "ट्रूपिंग द कलर",
+    "गंगा आरती",
+    "पालकी साहिब",
+    "बीटिंग रिट्रीट"
+   ],
+   "explanation": "इसमें सीमा सुरक्षा बल और पाकिस्तान रेंजर्स भाग लेते हैं।"
+  },
+  "pa": {
+   "stem": "1959 ਤੋਂ ਅਟਾਰੀ-ਵਾਹਗਾ ਸਰਹੱਦ ਉੱਤੇ ਰੋਜ਼ ਕਿਹੜੀ ਰਸਮ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਟਰੂਪਿੰਗ ਦ ਕਲਰ",
+    "ਗੰਗਾ ਆਰਤੀ",
+    "ਪਾਲਕੀ ਸਾਹਿਬ",
+    "ਬੀਟਿੰਗ ਰੀਟਰੀਟ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਸੀਮਾ ਸੁਰੱਖਿਆ ਬਲ ਅਤੇ ਪਾਕਿਸਤਾਨ ਰੇਂਜਰਜ਼ ਹਿੱਸਾ ਲੈਂਦੇ ਹਨ।"
+  }
+ },
+ "PGK-001-GAP-671": {
+  "en": {
+   "stem": "In which year were the three farm laws repealed after protests led by Punjab's farmers?",
+   "options": [
+    "2019",
+    "2020",
+    "2021",
+    "2023"
+   ],
+   "explanation": "The protests at Delhi's borders had begun in 2020."
+  },
+  "hi": {
+   "stem": "पंजाब के किसानों की अगुवाई वाले आंदोलन के बाद तीन कृषि कानून किस वर्ष रद्द हुए?",
+   "options": [
+    "2019",
+    "2020",
+    "2021",
+    "2023"
+   ],
+   "explanation": "दिल्ली की सीमाओं पर आंदोलन 2020 में शुरू हुआ था।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਕਿਸਾਨਾਂ ਦੀ ਅਗਵਾਈ ਵਾਲੇ ਅੰਦੋਲਨ ਤੋਂ ਬਾਅਦ ਤਿੰਨ ਖੇਤੀ ਕਾਨੂੰਨ ਕਿਹੜੇ ਸਾਲ ਰੱਦ ਹੋਏ?",
+   "options": [
+    "2019",
+    "2020",
+    "2021",
+    "2023"
+   ],
+   "explanation": "ਦਿੱਲੀ ਦੀਆਂ ਹੱਦਾਂ ਉੱਤੇ ਅੰਦੋਲਨ 2020 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ ਸੀ।"
   }
  },
  "PGK-001-GAP-711": {
@@ -4029,6 +7325,166 @@
     "ਐਡਵਿਨ ਮੀਡ"
    ],
    "explanation": "ਉਨ੍ਹਾਂ ਨੂੰ 1970 ਵਿੱਚ ਨੋਬੇਲ ਸ਼ਾਂਤੀ ਪੁਰਸਕਾਰ ਮਿਲਿਆ।"
+  }
+ },
+ "PGK-001-GAP-896": {
+  "en": {
+   "stem": "In which Punjab town is the shrine of the Sufi saint Baba Haider Sheikh?",
+   "options": [
+    "Malerkotla",
+    "Phillaur",
+    "Ropar",
+    "Fazilka"
+   ],
+   "explanation": "He is regarded as the founder of the town's ruling family."
+  },
+  "hi": {
+   "stem": "सूफी संत बाबा हैदर शेख की दरगाह पंजाब के किस नगर में है?",
+   "options": [
+    "मलेरकोटला",
+    "फिल्लौर",
+    "रोपड़",
+    "फाजिल्का"
+   ],
+   "explanation": "उन्हें वहाँ के शासक परिवार का संस्थापक माना जाता है।"
+  },
+  "pa": {
+   "stem": "ਸੂਫ਼ੀ ਸੰਤ ਬਾਬਾ ਹੈਦਰ ਸ਼ੇਖ਼ ਦੀ ਦਰਗਾਹ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮਾਲੇਰਕੋਟਲਾ",
+    "ਫਿਲੌਰ",
+    "ਰੋਪੜ",
+    "ਫ਼ਾਜ਼ਿਲਕਾ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੂੰ ਉੱਥੋਂ ਦੇ ਰਾਜ ਘਰਾਣੇ ਦਾ ਮੋਢੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-899": {
+  "en": {
+   "stem": "By popular tradition, which Sufi saint laid the foundation stone of Harmandir Sahib?",
+   "options": [
+    "Baba Farid",
+    "Mian Mir",
+    "Bulleh Shah",
+    "Sultan Bahu"
+   ],
+   "explanation": "He was a friend of Guru Arjan Dev."
+  },
+  "hi": {
+   "stem": "लोक परंपरा के अनुसार हरिमंदिर साहिब की नींव किस सूफी संत ने रखी?",
+   "options": [
+    "बाबा फरीद",
+    "मियां मीर",
+    "बुल्ले शाह",
+    "सुल्तान बाहू"
+   ],
+   "explanation": "वे गुरु अर्जन देव के मित्र थे।"
+  },
+  "pa": {
+   "stem": "ਲੋਕ ਰਵਾਇਤ ਅਨੁਸਾਰ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਦੀ ਨੀਂਹ ਕਿਹੜੇ ਸੂਫ਼ੀ ਸੰਤ ਨੇ ਰੱਖੀ?",
+   "options": [
+    "ਬਾਬਾ ਫ਼ਰੀਦ",
+    "ਸਾਈਂ ਮੀਆਂ ਮੀਰ",
+    "ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ",
+    "ਸੁਲਤਾਨ ਬਾਹੂ"
+   ],
+   "explanation": "ਉਹ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਮਿੱਤਰ ਸਨ।"
+  }
+ },
+ "PGK-001-GAP-905": {
+  "en": {
+   "stem": "Qawwali singing in India is most closely linked with which Sufi order?",
+   "options": [
+    "Naqshbandi",
+    "Chishti",
+    "Qadiri",
+    "Suhrawardi"
+   ],
+   "explanation": "This order allowed music at its gatherings."
+  },
+  "hi": {
+   "stem": "भारत में कव्वाली का सबसे गहरा संबंध किस सूफी सिलसिले से है?",
+   "options": [
+    "नक्शबंदी",
+    "चिश्ती",
+    "कादरी",
+    "सुहरावर्दी"
+   ],
+   "explanation": "इस सिलसिले में सभाओं में संगीत की अनुमति थी।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਕੱਵਾਲੀ ਦਾ ਸਭ ਤੋਂ ਗੂੜ੍ਹਾ ਸੰਬੰਧ ਕਿਹੜੇ ਸੂਫ਼ੀ ਸਿਲਸਿਲੇ ਨਾਲ ਹੈ?",
+   "options": [
+    "ਨਕਸ਼ਬੰਦੀ",
+    "ਚਿਸ਼ਤੀ",
+    "ਕਾਦਰੀ",
+    "ਸੁਹਰਾਵਰਦੀ"
+   ],
+   "explanation": "ਇਸ ਸਿਲਸਿਲੇ ਵਿੱਚ ਇਕੱਠਾਂ ਵਿੱਚ ਸੰਗੀਤ ਦੀ ਖੁੱਲ੍ਹ ਸੀ।"
+  }
+ },
+ "PGK-001-GAP-912": {
+  "en": {
+   "stem": "The word 'Sufi' is most often linked with an Arabic word for what?",
+   "options": [
+    "Wool",
+    "Water",
+    "Light",
+    "Bread"
+   ],
+   "explanation": "Early Sufis wore rough woollen clothes."
+  },
+  "hi": {
+   "stem": "'सूफी' शब्द को प्रायः किस अर्थ वाले अरबी शब्द से जोड़ा जाता है?",
+   "options": [
+    "ऊन",
+    "पानी",
+    "प्रकाश",
+    "रोटी"
+   ],
+   "explanation": "आरंभिक सूफी मोटे ऊनी कपड़े पहनते थे।"
+  },
+  "pa": {
+   "stem": "'ਸੂਫ਼ੀ' ਸ਼ਬਦ ਨੂੰ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜੇ ਅਰਥ ਵਾਲੇ ਅਰਬੀ ਸ਼ਬਦ ਨਾਲ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਉੱਨ",
+    "ਪਾਣੀ",
+    "ਚਾਨਣ",
+    "ਰੋਟੀ"
+   ],
+   "explanation": "ਮੁੱਢਲੇ ਸੂਫ਼ੀ ਮੋਟੇ ਊਨੀ ਕੱਪੜੇ ਪਾਉਂਦੇ ਸਨ।"
+  }
+ },
+ "PGK-001-GAP-922": {
+  "en": {
+   "stem": "Dera Sachkhand Ballan near Jalandhar follows the teachings of which saint?",
+   "options": [
+    "Kabir",
+    "Namdev",
+    "Guru Ravidas",
+    "Tukaram"
+   ],
+   "explanation": "It is a major centre of the Ravidassia community."
+  },
+  "hi": {
+   "stem": "जालंधर के पास डेरा सचखंड बल्लां किस संत की शिक्षाओं को मानता है?",
+   "options": [
+    "कबीर",
+    "नामदेव",
+    "गुरु रविदास",
+    "तुकाराम"
+   ],
+   "explanation": "यह रविदासिया समुदाय का मुख्य केंद्र है।"
+  },
+  "pa": {
+   "stem": "ਜਲੰਧਰ ਨੇੜੇ ਡੇਰਾ ਸੱਚਖੰਡ ਬੱਲਾਂ ਕਿਹੜੇ ਸੰਤ ਦੀਆਂ ਸਿੱਖਿਆਵਾਂ ਨੂੰ ਮੰਨਦਾ ਹੈ?",
+   "options": [
+    "ਕਬੀਰ ਜੀ",
+    "ਨਾਮਦੇਵ ਜੀ",
+    "ਗੁਰੂ ਰਵਿਦਾਸ ਜੀ",
+    "ਤੁਕਾਰਾਮ ਜੀ"
+   ],
+   "explanation": "ਇਹ ਰਵਿਦਾਸੀਆ ਭਾਈਚਾਰੇ ਦਾ ਮੁੱਖ ਕੇਂਦਰ ਹੈ।"
   }
  }
 }
