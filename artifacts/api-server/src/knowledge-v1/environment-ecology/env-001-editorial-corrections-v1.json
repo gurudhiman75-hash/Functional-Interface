@@ -1,0 +1,2690 @@
+{
+ "ENV-CP001-V4-028": {
+  "en": {
+   "stem": "Who coined the word 'ecology' in 1866?",
+   "options": [
+    "Charles Darwin",
+    "Eugene Odum",
+    "Carl Linnaeus",
+    "Ernst Haeckel"
+   ],
+   "explanation": "The German biologist formed it from the Greek 'oikos', meaning house."
+  },
+  "hi": {
+   "stem": "1866 में 'इकोलॉजी' (पारिस्थितिकी) शब्द किसने दिया?",
+   "options": [
+    "चार्ल्स डार्विन",
+    "यूजीन ओडम",
+    "कार्ल लिनियस",
+    "अर्न्स्ट हेकल"
+   ],
+   "explanation": "जर्मन जीवविज्ञानी ने इसे ग्रीक शब्द 'ओइकोस' (घर) से बनाया।"
+  },
+  "pa": {
+   "stem": "1866 ਵਿੱਚ 'ਈਕੋਲੋਜੀ' (ਪਰਿਸਥਿਤਿਕੀ) ਸ਼ਬਦ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਚਾਰਲਸ ਡਾਰਵਿਨ",
+    "ਯੂਜੀਨ ਓਡਮ",
+    "ਕਾਰਲ ਲਿਨੀਅਸ",
+    "ਅਰਨਸਟ ਹੈਕਲ"
+   ],
+   "explanation": "ਜਰਮਨ ਜੀਵ ਵਿਗਿਆਨੀ ਨੇ ਇਹ ਯੂਨਾਨੀ ਸ਼ਬਦ 'ਓਇਕੋਸ' (ਘਰ) ਤੋਂ ਬਣਾਇਆ।"
+  }
+ },
+ "ENV-CP001-V4-029": {
+  "en": {
+   "stem": "Who introduced the term 'ecosystem' in 1935?",
+   "options": [
+    "A. G. Tansley",
+    "Ernst Haeckel",
+    "Rachel Carson",
+    "Norman Myers"
+   ],
+   "explanation": "Tansley was a British botanist."
+  },
+  "hi": {
+   "stem": "1935 में 'इकोसिस्टम' (पारितंत्र) शब्द किसने दिया?",
+   "options": [
+    "ए. जी. टैन्सले",
+    "अर्न्स्ट हेकल",
+    "रेचल कार्सन",
+    "नॉर्मन मायर्स"
+   ],
+   "explanation": "टैन्सले ब्रिटिश वनस्पति वैज्ञानिक थे।"
+  },
+  "pa": {
+   "stem": "1935 ਵਿੱਚ 'ਈਕੋਸਿਸਟਮ' (ਪਰਿਸਥਿਤਿਕ ਤੰਤਰ) ਸ਼ਬਦ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਏ. ਜੀ. ਟੈਂਸਲੇ",
+    "ਅਰਨਸਟ ਹੈਕਲ",
+    "ਰੇਚਲ ਕਾਰਸਨ",
+    "ਨੌਰਮਨ ਮਾਇਰਜ਼"
+   ],
+   "explanation": "ਟੈਂਸਲੇ ਬਰਤਾਨਵੀ ਬਨਸਪਤੀ ਵਿਗਿਆਨੀ ਸਨ।"
+  }
+ },
+ "ENV-CP001-V4-031": {
+  "en": {
+   "stem": "Who is known as the father of ecology in India?",
+   "options": [
+    "Salim Ali",
+    "Birbal Sahni",
+    "Ramdeo Misra",
+    "M. S. Swaminathan"
+   ],
+   "explanation": "He taught at Banaras Hindu University. Salim Ali is known for his work on birds."
+  },
+  "hi": {
+   "stem": "भारत में पारिस्थितिकी का जनक किसे कहा जाता है?",
+   "options": [
+    "सालिम अली",
+    "बीरबल साहनी",
+    "रामदेव मिश्रा",
+    "एम. एस. स्वामीनाथन"
+   ],
+   "explanation": "उन्होंने बनारस हिंदू विश्वविद्यालय में पढ़ाया। सालिम अली पक्षियों पर अपने कार्य के लिए प्रसिद्ध हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਪਰਿਸਥਿਤਿਕੀ ਦਾ ਪਿਤਾ ਕਿਸ ਨੂੰ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਾਲਿਮ ਅਲੀ",
+    "ਬੀਰਬਲ ਸਾਹਨੀ",
+    "ਰਾਮਦੇਵ ਮਿਸ਼ਰਾ",
+    "ਐੱਮ. ਐੱਸ. ਸਵਾਮੀਨਾਥਨ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਬਨਾਰਸ ਹਿੰਦੂ ਯੂਨੀਵਰਸਿਟੀ ਵਿੱਚ ਪੜ੍ਹਾਇਆ। ਸਾਲਿਮ ਅਲੀ ਪੰਛੀਆਂ ਬਾਰੇ ਆਪਣੇ ਕੰਮ ਲਈ ਪ੍ਰਸਿੱਧ ਹਨ।"
+  }
+ },
+ "ENV-CP001-V4-032": {
+  "en": {
+   "stem": "The study of a single species in relation to its environment is called",
+   "options": [
+    "synecology",
+    "phenology",
+    "ethology",
+    "autecology"
+   ],
+   "explanation": "Synecology is the study of whole communities."
+  },
+  "hi": {
+   "stem": "किसी एक प्रजाति का उसके पर्यावरण के संबंध में अध्ययन क्या कहलाता है?",
+   "options": [
+    "सिनेकोलॉजी (समुदाय पारिस्थितिकी)",
+    "फीनोलॉजी",
+    "इथोलॉजी",
+    "ऑटोकोलॉजी (स्वपारिस्थितिकी)"
+   ],
+   "explanation": "पूरे समुदाय का अध्ययन सिनेकोलॉजी है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਇੱਕ ਪ੍ਰਜਾਤੀ ਦਾ ਉਸ ਦੇ ਵਾਤਾਵਰਨ ਦੇ ਸੰਬੰਧ ਵਿੱਚ ਅਧਿਐਨ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਿਨਈਕੋਲੋਜੀ",
+    "ਫੀਨੋਲੋਜੀ",
+    "ਈਥੋਲੋਜੀ",
+    "ਔਟਈਕੋਲੋਜੀ"
+   ],
+   "explanation": "ਪੂਰੇ ਸਮੁਦਾਇ ਦਾ ਅਧਿਐਨ ਸਿਨਈਕੋਲੋਜੀ ਹੈ।"
+  }
+ },
+ "ENV-CP001-V4-034": {
+  "en": {
+   "stem": "The largest population that an area can support for a long time is its",
+   "options": [
+    "standing crop",
+    "carrying capacity",
+    "species richness",
+    "birth rate"
+   ],
+   "explanation": "Food, water and space decide this limit."
+  },
+  "hi": {
+   "stem": "किसी क्षेत्र द्वारा लंबे समय तक पोषित की जा सकने वाली अधिकतम जनसंख्या क्या कहलाती है?",
+   "options": [
+    "स्थित शस्य",
+    "वहन क्षमता",
+    "प्रजाति समृद्धि",
+    "जन्म दर"
+   ],
+   "explanation": "भोजन, जल और स्थान इस सीमा को तय करते हैं।"
+  },
+  "pa": {
+   "stem": "ਕੋਈ ਖੇਤਰ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਜਿੰਨੀ ਵੱਧ ਤੋਂ ਵੱਧ ਅਬਾਦੀ ਪਾਲ ਸਕਦਾ ਹੈ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਖੜ੍ਹਾ ਜੀਵ-ਪੁੰਜ",
+    "ਧਾਰਨ ਸਮਰੱਥਾ",
+    "ਪ੍ਰਜਾਤੀ ਭਰਪੂਰਤਾ",
+    "ਜਨਮ ਦਰ"
+   ],
+   "explanation": "ਭੋਜਨ, ਪਾਣੀ ਅਤੇ ਥਾਂ ਇਹ ਹੱਦ ਤੈਅ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP001-V4-035": {
+  "en": {
+   "stem": "Rachel Carson's book 'Silent Spring' (1962) warned about the harm caused by",
+   "options": [
+    "nuclear tests",
+    "plastic waste",
+    "pesticides such as DDT",
+    "coal smoke"
+   ],
+   "explanation": "It helped start the modern environmental movement."
+  },
+  "hi": {
+   "stem": "रेचल कार्सन की पुस्तक 'साइलेंट स्प्रिंग' (1962) ने किससे होने वाली हानि के प्रति सचेत किया?",
+   "options": [
+    "परमाणु परीक्षण",
+    "प्लास्टिक कचरा",
+    "DDT जैसे कीटनाशक",
+    "कोयले का धुआँ"
+   ],
+   "explanation": "इससे आधुनिक पर्यावरण आंदोलन को बल मिला।"
+  },
+  "pa": {
+   "stem": "ਰੇਚਲ ਕਾਰਸਨ ਦੀ ਕਿਤਾਬ 'ਸਾਇਲੈਂਟ ਸਪਰਿੰਗ' (1962) ਨੇ ਕਿਸ ਦੇ ਨੁਕਸਾਨ ਬਾਰੇ ਸੁਚੇਤ ਕੀਤਾ?",
+   "options": [
+    "ਪਰਮਾਣੂ ਪਰਖਾਂ",
+    "ਪਲਾਸਟਿਕ ਕੂੜਾ",
+    "DDT ਵਰਗੇ ਕੀਟਨਾਸ਼ਕ",
+    "ਕੋਲੇ ਦਾ ਧੂੰਆਂ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਆਧੁਨਿਕ ਵਾਤਾਵਰਨ ਲਹਿਰ ਨੂੰ ਬਲ ਮਿਲਿਆ।"
+  }
+ },
+ "ENV-CP001-V4-036": {
+  "en": {
+   "stem": "Which geologist first used the term 'biosphere' in 1875?",
+   "options": [
+    "Alfred Wegener",
+    "Charles Lyell",
+    "James Hutton",
+    "Eduard Suess"
+   ],
+   "explanation": "He was an Austrian geologist. Vladimir Vernadsky later developed the idea."
+  },
+  "hi": {
+   "stem": "1875 में 'बायोस्फीयर' (जैवमंडल) शब्द का पहला प्रयोग किस भूवैज्ञानिक ने किया?",
+   "options": [
+    "अल्फ्रेड वेगनर",
+    "चार्ल्स लायल",
+    "जेम्स हटन",
+    "एडुअर्ड सुएस"
+   ],
+   "explanation": "वे ऑस्ट्रियाई भूवैज्ञानिक थे। बाद में व्लादिमीर वर्नाडस्की ने इस विचार को विकसित किया।"
+  },
+  "pa": {
+   "stem": "1875 ਵਿੱਚ 'ਬਾਇਓਸਫੀਅਰ' (ਜੀਵ-ਮੰਡਲ) ਸ਼ਬਦ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸ ਭੂ-ਵਿਗਿਆਨੀ ਨੇ ਵਰਤਿਆ?",
+   "options": [
+    "ਅਲਫ੍ਰੈਡ ਵੇਗਨਰ",
+    "ਚਾਰਲਸ ਲਾਇਲ",
+    "ਜੇਮਜ਼ ਹਟਨ",
+    "ਐਡੁਆਰਡ ਸੂਐਸ"
+   ],
+   "explanation": "ਉਹ ਆਸਟਰੀਆ ਦੇ ਭੂ-ਵਿਗਿਆਨੀ ਸਨ। ਬਾਅਦ ਵਿੱਚ ਵਲਾਦੀਮੀਰ ਵਰਨਾਡਸਕੀ ਨੇ ਇਹ ਵਿਚਾਰ ਅੱਗੇ ਵਧਾਇਆ।"
+  }
+ },
+ "ENV-CP001-V4-042": {
+  "en": {
+   "stem": "Liebig's law of the minimum says that growth is controlled by the",
+   "options": [
+    "nutrient present in excess",
+    "nutrient in shortest supply",
+    "total of all nutrients",
+    "age of the plant"
+   ],
+   "explanation": "Adding more of the other nutrients does not help until the scarce one is supplied."
+  },
+  "hi": {
+   "stem": "लीबिग के न्यूनतम नियम के अनुसार वृद्धि किससे नियंत्रित होती है?",
+   "options": [
+    "सबसे अधिक उपलब्ध पोषक तत्व",
+    "सबसे कम उपलब्ध पोषक तत्व",
+    "सभी पोषक तत्वों का योग",
+    "पौधे की आयु"
+   ],
+   "explanation": "कम पड़ने वाला तत्व दिए बिना अन्य तत्व बढ़ाने से लाभ नहीं होता।"
+  },
+  "pa": {
+   "stem": "ਲੀਬਿਗ ਦੇ ਘੱਟੋ-ਘੱਟ ਨਿਯਮ ਅਨੁਸਾਰ ਵਾਧਾ ਕਿਸ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਸਭ ਤੋਂ ਵੱਧ ਮਿਲਣ ਵਾਲਾ ਪੋਸ਼ਕ ਤੱਤ",
+    "ਸਭ ਤੋਂ ਘੱਟ ਮਿਲਣ ਵਾਲਾ ਪੋਸ਼ਕ ਤੱਤ",
+    "ਸਾਰੇ ਪੋਸ਼ਕ ਤੱਤਾਂ ਦਾ ਜੋੜ",
+    "ਪੌਦੇ ਦੀ ਉਮਰ"
+   ],
+   "explanation": "ਘੱਟ ਪੈਣ ਵਾਲਾ ਤੱਤ ਦਿੱਤੇ ਬਿਨਾਂ ਬਾਕੀ ਤੱਤ ਵਧਾਉਣ ਦਾ ਲਾਭ ਨਹੀਂ ਹੁੰਦਾ।"
+  }
+ },
+ "ENV-CP001-V4-045": {
+  "en": {
+   "stem": "Two species with exactly the same niche cannot live together for long. Whose principle is this?",
+   "options": [
+    "G. F. Gause",
+    "Gregor Mendel",
+    "Thomas Malthus",
+    "Justus von Liebig"
+   ],
+   "explanation": "It is called the competitive exclusion principle."
+  },
+  "hi": {
+   "stem": "एक जैसे निकेत वाली दो प्रजातियाँ लंबे समय तक साथ नहीं रह सकतीं। यह सिद्धांत किसका है?",
+   "options": [
+    "जी. एफ. गॉस",
+    "ग्रेगर मेंडल",
+    "थॉमस माल्थस",
+    "जस्टस वॉन लीबिग"
+   ],
+   "explanation": "इसे प्रतिस्पर्धी अपवर्जन सिद्धांत कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਲਕੁਲ ਇੱਕੋ ਨਿਚ ਵਾਲੀਆਂ ਦੋ ਪ੍ਰਜਾਤੀਆਂ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਇਕੱਠੀਆਂ ਨਹੀਂ ਰਹਿ ਸਕਦੀਆਂ। ਇਹ ਸਿਧਾਂਤ ਕਿਸ ਦਾ ਹੈ?",
+   "options": [
+    "ਜੀ. ਐੱਫ. ਗੌਸ",
+    "ਗ੍ਰੇਗਰ ਮੈਂਡਲ",
+    "ਥਾਮਸ ਮਾਲਥਸ",
+    "ਜਸਟਸ ਵੌਨ ਲੀਬਿਗ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਮੁਕਾਬਲੇ ਰਾਹੀਂ ਬਾਹਰ ਹੋਣ ਦਾ ਸਿਧਾਂਤ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP001-V4-046": {
+  "en": {
+   "stem": "Which of these is a regulating service of a forest ecosystem?",
+   "options": [
+    "Supply of timber",
+    "Climate control",
+    "Supply of honey",
+    "Place for tourism"
+   ],
+   "explanation": "Timber and honey are provisioning services. Tourism is a cultural service."
+  },
+  "hi": {
+   "stem": "इनमें से वन पारितंत्र की नियामक सेवा कौन-सी है?",
+   "options": [
+    "लकड़ी की आपूर्ति",
+    "जलवायु नियंत्रण",
+    "शहद की आपूर्ति",
+    "पर्यटन स्थल"
+   ],
+   "explanation": "लकड़ी और शहद प्रावधान सेवाएँ हैं। पर्यटन सांस्कृतिक सेवा है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਜੰਗਲ ਦੇ ਪਰਿਸਥਿਤਿਕ ਤੰਤਰ ਦੀ ਨਿਯਮਿਤ ਕਰਨ ਵਾਲੀ ਸੇਵਾ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਲੱਕੜ ਦੀ ਪੂਰਤੀ",
+    "ਜਲਵਾਯੂ ਕੰਟਰੋਲ",
+    "ਸ਼ਹਿਦ ਦੀ ਪੂਰਤੀ",
+    "ਸੈਰ-ਸਪਾਟੇ ਦੀ ਥਾਂ"
+   ],
+   "explanation": "ਲੱਕੜ ਅਤੇ ਸ਼ਹਿਦ ਪੂਰਤੀ ਸੇਵਾਵਾਂ ਹਨ। ਸੈਰ-ਸਪਾਟਾ ਸੱਭਿਆਚਾਰਕ ਸੇਵਾ ਹੈ।"
+  }
+ },
+ "ENV-CP001-V4-047": {
+  "en": {
+   "stem": "A mangrove belt between land and sea is a good example of an",
+   "options": [
+    "ecotype",
+    "ecological niche",
+    "ecotone",
+    "biome"
+   ],
+   "explanation": "It has species of both land and sea and some of its own."
+  },
+  "hi": {
+   "stem": "स्थल और समुद्र के बीच की मैंग्रोव पट्टी किसका अच्छा उदाहरण है?",
+   "options": [
+    "इकोटाइप",
+    "पारिस्थितिक निकेत",
+    "इकोटोन",
+    "बायोम"
+   ],
+   "explanation": "इसमें स्थल और समुद्र दोनों की तथा कुछ अपनी प्रजातियाँ होती हैं।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਅਤੇ ਸਮੁੰਦਰ ਵਿਚਕਾਰਲੀ ਮੈਂਗਰੋਵ ਪੱਟੀ ਕਿਸ ਦੀ ਚੰਗੀ ਉਦਾਹਰਨ ਹੈ?",
+   "options": [
+    "ਇਕੋਟਾਈਪ",
+    "ਪਰਿਸਥਿਤਿਕ ਨਿਚ",
+    "ਇਕੋਟੋਨ",
+    "ਬਾਇਓਮ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਜ਼ਮੀਨ ਅਤੇ ਸਮੁੰਦਰ ਦੋਵਾਂ ਦੀਆਂ ਅਤੇ ਕੁਝ ਆਪਣੀਆਂ ਪ੍ਰਜਾਤੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।"
+  }
+ },
+ "ENV-CP001-V4-048": {
+  "en": {
+   "stem": "The power of an ecosystem to keep its balance after small changes is called",
+   "options": [
+    "succession",
+    "speciation",
+    "eutrophication",
+    "homeostasis"
+   ],
+   "explanation": "A very large disturbance can go beyond this limit."
+  },
+  "hi": {
+   "stem": "छोटे परिवर्तनों के बाद पारितंत्र की संतुलन बनाए रखने की क्षमता क्या कहलाती है?",
+   "options": [
+    "अनुक्रमण",
+    "प्रजाति-उद्भवन",
+    "सुपोषण",
+    "समस्थापन (होमियोस्टेसिस)"
+   ],
+   "explanation": "बहुत बड़ा विक्षोभ इस सीमा को पार कर सकता है।"
+  },
+  "pa": {
+   "stem": "ਛੋਟੀਆਂ ਤਬਦੀਲੀਆਂ ਤੋਂ ਬਾਅਦ ਪਰਿਸਥਿਤਿਕ ਤੰਤਰ ਦੀ ਸੰਤੁਲਨ ਬਣਾਈ ਰੱਖਣ ਦੀ ਸਮਰੱਥਾ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਅਨੁਕ੍ਰਮਣ",
+    "ਨਵੀਂ ਪ੍ਰਜਾਤੀ ਬਣਨਾ",
+    "ਯੂਟ੍ਰੋਫਿਕੇਸ਼ਨ",
+    "ਹੋਮੀਓਸਟੇਸਿਸ"
+   ],
+   "explanation": "ਬਹੁਤ ਵੱਡੀ ਗੜਬੜ ਇਸ ਹੱਦ ਤੋਂ ਪਾਰ ਹੋ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP002-V1-029": {
+  "en": {
+   "stem": "Which organisms are usually the first to grow on bare rock?",
+   "options": [
+    "Ferns",
+    "Lichens",
+    "Shrubs",
+    "Grasses"
+   ],
+   "explanation": "Their acids help break the rock into soil, so they are pioneer species."
+  },
+  "hi": {
+   "stem": "नग्न चट्टान पर सामान्यतः सबसे पहले कौन-से जीव उगते हैं?",
+   "options": [
+    "फर्न",
+    "लाइकेन",
+    "झाड़ियाँ",
+    "घास"
+   ],
+   "explanation": "इनके अम्ल चट्टान को तोड़कर मिट्टी बनाने में सहायता करते हैं, इसलिए ये अग्रगामी प्रजाति हैं।"
+  },
+  "pa": {
+   "stem": "ਨੰਗੀ ਚੱਟਾਨ ਉੱਤੇ ਆਮ ਤੌਰ ਉੱਤੇ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੇ ਜੀਵ ਉੱਗਦੇ ਹਨ?",
+   "options": [
+    "ਫਰਨ",
+    "ਲਾਈਕੇਨ",
+    "ਝਾੜੀਆਂ",
+    "ਘਾਹ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਦੇ ਤੇਜ਼ਾਬ ਚੱਟਾਨ ਤੋੜ ਕੇ ਮਿੱਟੀ ਬਣਾਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ, ਇਸ ਲਈ ਇਹ ਮੋਢੀ ਪ੍ਰਜਾਤੀ ਹਨ।"
+  }
+ },
+ "ENV-CP002-V1-030": {
+  "en": {
+   "stem": "Succession that begins in a pond or lake is called",
+   "options": [
+    "xerarch succession",
+    "secondary succession",
+    "retrogression",
+    "hydrarch succession"
+   ],
+   "explanation": "The water body slowly fills up and may finally become a forest."
+  },
+  "hi": {
+   "stem": "तालाब या झील से शुरू होने वाला अनुक्रमण क्या कहलाता है?",
+   "options": [
+    "शुष्कतारंभी (जेरार्क) अनुक्रमण",
+    "द्वितीयक अनुक्रमण",
+    "प्रतिगमन",
+    "जलारंभी (हाइड्रार्क) अनुक्रमण"
+   ],
+   "explanation": "जलाशय धीरे-धीरे भरता है और अंत में वन बन सकता है।"
+  },
+  "pa": {
+   "stem": "ਤਲਾਬ ਜਾਂ ਝੀਲ ਤੋਂ ਸ਼ੁਰੂ ਹੋਣ ਵਾਲਾ ਅਨੁਕ੍ਰਮਣ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਜ਼ੇਰਾਰਕ ਅਨੁਕ੍ਰਮਣ",
+    "ਸੈਕੰਡਰੀ ਅਨੁਕ੍ਰਮਣ",
+    "ਪਿਛਾਂਹ ਮੁੜਨਾ",
+    "ਹਾਈਡ੍ਰਾਰਕ ਅਨੁਕ੍ਰਮਣ"
+   ],
+   "explanation": "ਪਾਣੀ ਵਾਲੀ ਥਾਂ ਹੌਲੀ-ਹੌਲੀ ਭਰਦੀ ਹੈ ਅਤੇ ਅੰਤ ਵਿੱਚ ਜੰਗਲ ਬਣ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP002-V1-031": {
+  "en": {
+   "stem": "Net primary productivity is equal to gross primary productivity minus",
+   "options": [
+    "respiration by plants",
+    "food eaten by herbivores",
+    "water lost by leaves",
+    "dead leaves on the ground"
+   ],
+   "explanation": "It is the food left for the consumers."
+  },
+  "hi": {
+   "stem": "निवल प्राथमिक उत्पादकता = सकल प्राथमिक उत्पादकता में से क्या घटाने पर मिलती है?",
+   "options": [
+    "पौधों का श्वसन",
+    "शाकाहारियों का भोजन",
+    "पत्तियों से जल हानि",
+    "भूमि पर सूखी पत्तियाँ"
+   ],
+   "explanation": "यही भोजन उपभोक्ताओं के लिए बचता है।"
+  },
+  "pa": {
+   "stem": "ਕੁੱਲ ਪ੍ਰਾਇਮਰੀ ਉਤਪਾਦਕਤਾ ਵਿੱਚੋਂ ਕੀ ਘਟਾਉਣ ਉੱਤੇ ਸ਼ੁੱਧ ਪ੍ਰਾਇਮਰੀ ਉਤਪਾਦਕਤਾ ਮਿਲਦੀ ਹੈ?",
+   "options": [
+    "ਪੌਦਿਆਂ ਦੀ ਸਾਹ ਕਿਰਿਆ",
+    "ਸ਼ਾਕਾਹਾਰੀਆਂ ਦਾ ਭੋਜਨ",
+    "ਪੱਤਿਆਂ ਤੋਂ ਪਾਣੀ ਦਾ ਨੁਕਸਾਨ",
+    "ਜ਼ਮੀਨ ਉੱਤੇ ਸੁੱਕੇ ਪੱਤੇ"
+   ],
+   "explanation": "ਇਹੀ ਭੋਜਨ ਖਪਤਕਾਰਾਂ ਲਈ ਬਚਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP002-V1-032": {
+  "en": {
+   "stem": "The mass of living matter at a trophic level at a given time is its",
+   "options": [
+    "carrying capacity",
+    "net productivity",
+    "standing crop",
+    "niche width"
+   ],
+   "explanation": "It is measured as biomass or as the number of organisms in an area."
+  },
+  "hi": {
+   "stem": "किसी समय एक पोषण स्तर पर उपस्थित जीवित पदार्थ का द्रव्यमान क्या कहलाता है?",
+   "options": [
+    "वहन क्षमता",
+    "निवल उत्पादकता",
+    "स्थित शस्य (स्टैंडिंग क्रॉप)",
+    "निकेत विस्तार"
+   ],
+   "explanation": "इसे जैवभार या इकाई क्षेत्र में जीवों की संख्या से मापते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਸਮੇਂ ਇੱਕ ਪੋਸ਼ੀ ਪੱਧਰ ਉੱਤੇ ਮੌਜੂਦ ਜਿਊਂਦੇ ਪਦਾਰਥ ਦਾ ਪੁੰਜ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਧਾਰਨ ਸਮਰੱਥਾ",
+    "ਸ਼ੁੱਧ ਉਤਪਾਦਕਤਾ",
+    "ਸਟੈਂਡਿੰਗ ਕਰਾਪ",
+    "ਨਿਚ ਦਾ ਫੈਲਾਅ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਜੀਵ-ਪੁੰਜ ਜਾਂ ਖੇਤਰ ਵਿੱਚ ਜੀਵਾਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਮਾਪਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP002-V1-034": {
+  "en": {
+   "stem": "The shallow zone of a lake near the shore, where rooted plants grow, is the",
+   "options": [
+    "profundal zone",
+    "limnetic zone",
+    "aphotic zone",
+    "littoral zone"
+   ],
+   "explanation": "The deep dark zone is the profundal zone."
+  },
+  "hi": {
+   "stem": "झील का किनारे के पास का उथला क्षेत्र, जहाँ जड़ वाले पौधे उगते हैं, क्या कहलाता है?",
+   "options": [
+    "प्रोफंडल क्षेत्र",
+    "लिम्नेटिक क्षेत्र",
+    "अप्रकाशी क्षेत्र",
+    "वेलांचली (लिटोरल) क्षेत्र"
+   ],
+   "explanation": "गहरा अँधेरा क्षेत्र प्रोफंडल क्षेत्र है।"
+  },
+  "pa": {
+   "stem": "ਝੀਲ ਦਾ ਕੰਢੇ ਨੇੜਲਾ ਘੱਟ ਡੂੰਘਾ ਖੇਤਰ, ਜਿੱਥੇ ਜੜ੍ਹਾਂ ਵਾਲੇ ਪੌਦੇ ਉੱਗਦੇ ਹਨ, ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪ੍ਰੋਫੰਡਲ ਖੇਤਰ",
+    "ਲਿਮਨੈਟਿਕ ਖੇਤਰ",
+    "ਐਫੋਟਿਕ ਖੇਤਰ",
+    "ਲਿਟੋਰਲ ਖੇਤਰ"
+   ],
+   "explanation": "ਡੂੰਘਾ ਹਨੇਰਾ ਖੇਤਰ ਪ੍ਰੋਫੰਡਲ ਖੇਤਰ ਹੈ।"
+  }
+ },
+ "ENV-CP002-V1-035": {
+  "en": {
+   "stem": "Tiny organisms that drift with the water current are called",
+   "options": [
+    "plankton",
+    "nekton",
+    "benthos",
+    "neuston"
+   ],
+   "explanation": "Nekton swim freely and benthos live at the bottom."
+  },
+  "hi": {
+   "stem": "जल धारा के साथ बहने वाले सूक्ष्म जीव क्या कहलाते हैं?",
+   "options": [
+    "प्लवक (प्लैंक्टन)",
+    "तरणक (नेक्टन)",
+    "नितलक (बेंथोस)",
+    "न्यूस्टन"
+   ],
+   "explanation": "नेक्टन स्वतंत्र रूप से तैरते हैं और बेंथोस तल पर रहते हैं।"
+  },
+  "pa": {
+   "stem": "ਪਾਣੀ ਦੇ ਵਹਾਅ ਨਾਲ ਤੈਰਨ ਵਾਲੇ ਬਰੀਕ ਜੀਵ ਕੀ ਕਹਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਪਲੈਂਕਟਨ",
+    "ਨੈਕਟਨ",
+    "ਬੈਂਥੋਸ",
+    "ਨਿਊਸਟਨ"
+   ],
+   "explanation": "ਨੈਕਟਨ ਆਪਣੀ ਤਾਕਤ ਨਾਲ ਤੈਰਦੇ ਹਨ ਅਤੇ ਬੈਂਥੋਸ ਤਲ ਉੱਤੇ ਰਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP002-V1-036": {
+  "en": {
+   "stem": "Which of these is a man-made ecosystem?",
+   "options": [
+    "Grassland",
+    "Coral reef",
+    "Paddy field",
+    "Desert"
+   ],
+   "explanation": "Crop fields and aquariums need human care to continue."
+  },
+  "hi": {
+   "stem": "इनमें से मानव निर्मित पारितंत्र कौन-सा है?",
+   "options": [
+    "घासभूमि",
+    "प्रवाल भित्ति",
+    "धान का खेत",
+    "मरुस्थल"
+   ],
+   "explanation": "फसल के खेत और एक्वेरियम मनुष्य की देखभाल से चलते हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਮਨੁੱਖ ਦਾ ਬਣਾਇਆ ਪਰਿਸਥਿਤਿਕ ਤੰਤਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਘਾਹ ਦਾ ਮੈਦਾਨ",
+    "ਮੂੰਗੇ ਦੀ ਚੱਟਾਨ",
+    "ਝੋਨੇ ਦਾ ਖੇਤ",
+    "ਮਾਰੂਥਲ"
+   ],
+   "explanation": "ਫ਼ਸਲਾਂ ਦੇ ਖੇਤ ਅਤੇ ਐਕੁਏਰੀਅਮ ਮਨੁੱਖ ਦੀ ਦੇਖਭਾਲ ਨਾਲ ਚੱਲਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP002-V1-042": {
+  "en": {
+   "stem": "Organisms that live on or in the bottom of a lake or sea are called",
+   "options": [
+    "plankton",
+    "nekton",
+    "pleuston",
+    "benthos"
+   ],
+   "explanation": "Crabs, starfish and many worms are examples."
+  },
+  "hi": {
+   "stem": "झील या समुद्र के तल पर या उसके भीतर रहने वाले जीव क्या कहलाते हैं?",
+   "options": [
+    "प्लैंक्टन",
+    "नेक्टन",
+    "प्ल्यूस्टन",
+    "बेंथोस"
+   ],
+   "explanation": "केकड़े, तारामछली और अनेक कृमि इसके उदाहरण हैं।"
+  },
+  "pa": {
+   "stem": "ਝੀਲ ਜਾਂ ਸਮੁੰਦਰ ਦੇ ਤਲ ਉੱਤੇ ਜਾਂ ਉਸ ਦੇ ਅੰਦਰ ਰਹਿਣ ਵਾਲੇ ਜੀਵ ਕੀ ਕਹਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਪਲੈਂਕਟਨ",
+    "ਨੈਕਟਨ",
+    "ਪਲਿਊਸਟਨ",
+    "ਬੈਂਥੋਸ"
+   ],
+   "explanation": "ਕੇਕੜੇ, ਤਾਰਾ ਮੱਛੀ ਅਤੇ ਕਈ ਕੀੜੇ ਇਸ ਦੀਆਂ ਉਦਾਹਰਨਾਂ ਹਨ।"
+  }
+ },
+ "ENV-CP002-V1-043": {
+  "en": {
+   "stem": "Trees, shrubs and herbs growing in layers in a forest show",
+   "options": [
+    "stratification",
+    "succession",
+    "zonation by depth",
+    "biomagnification"
+   ],
+   "explanation": "Each layer gets a different amount of light."
+  },
+  "hi": {
+   "stem": "वन में वृक्षों, झाड़ियों और शाकों का परतों में उगना क्या दर्शाता है?",
+   "options": [
+    "स्तरीकरण",
+    "अनुक्रमण",
+    "गहराई के अनुसार क्षेत्रीकरण",
+    "जैव आवर्धन"
+   ],
+   "explanation": "प्रत्येक परत को अलग मात्रा में प्रकाश मिलता है।"
+  },
+  "pa": {
+   "stem": "ਜੰਗਲ ਵਿੱਚ ਰੁੱਖਾਂ, ਝਾੜੀਆਂ ਅਤੇ ਬੂਟੀਆਂ ਦਾ ਪਰਤਾਂ ਵਿੱਚ ਉੱਗਣਾ ਕੀ ਦਰਸਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪਰਤਬੰਦੀ",
+    "ਅਨੁਕ੍ਰਮਣ",
+    "ਡੂੰਘਾਈ ਅਨੁਸਾਰ ਵੰਡ",
+    "ਬਾਇਓਮੈਗਨੀਫਿਕੇਸ਼ਨ"
+   ],
+   "explanation": "ਹਰ ਪਰਤ ਨੂੰ ਵੱਖਰੀ ਮਾਤਰਾ ਵਿੱਚ ਰੌਸ਼ਨੀ ਮਿਲਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP002-V1-044": {
+  "en": {
+   "stem": "Which land ecosystem has the highest primary productivity per unit area?",
+   "options": [
+    "Temperate grassland",
+    "Tundra",
+    "Tropical rainforest",
+    "Hot desert"
+   ],
+   "explanation": "Warmth, rain and sunlight are available all year."
+  },
+  "hi": {
+   "stem": "प्रति इकाई क्षेत्र सर्वाधिक प्राथमिक उत्पादकता किस स्थलीय पारितंत्र की है?",
+   "options": [
+    "शीतोष्ण घासभूमि",
+    "टुंड्रा",
+    "उष्णकटिबंधीय वर्षावन",
+    "गर्म मरुस्थल"
+   ],
+   "explanation": "यहाँ वर्ष भर गर्मी, वर्षा और सूर्य का प्रकाश मिलता है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਤੀ ਇਕਾਈ ਖੇਤਰ ਸਭ ਤੋਂ ਵੱਧ ਪ੍ਰਾਇਮਰੀ ਉਤਪਾਦਕਤਾ ਕਿਸ ਜ਼ਮੀਨੀ ਪਰਿਸਥਿਤਿਕ ਤੰਤਰ ਦੀ ਹੈ?",
+   "options": [
+    "ਸੀਤ-ਉਸ਼ਣ ਘਾਹ ਦੇ ਮੈਦਾਨ",
+    "ਟੁੰਡਰਾ",
+    "ਗਰਮ ਖੰਡੀ ਵਰਖਾ ਜੰਗਲ",
+    "ਗਰਮ ਮਾਰੂਥਲ"
+   ],
+   "explanation": "ਇੱਥੇ ਸਾਰਾ ਸਾਲ ਗਰਮੀ, ਮੀਂਹ ਅਤੇ ਧੁੱਪ ਮਿਲਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP002-V2-056": {
+  "en": {
+   "stem": "Succession on bare rock in a dry place is called",
+   "options": [
+    "hydrarch succession",
+    "secondary succession",
+    "seasonal change",
+    "xerarch succession"
+   ],
+   "explanation": "It ends in a community that needs a medium amount of water."
+  },
+  "hi": {
+   "stem": "शुष्क स्थान की नग्न चट्टान पर होने वाला अनुक्रमण क्या कहलाता है?",
+   "options": [
+    "जलारंभी (हाइड्रार्क) अनुक्रमण",
+    "द्वितीयक अनुक्रमण",
+    "ऋतु परिवर्तन",
+    "शुष्कतारंभी (जेरार्क) अनुक्रमण"
+   ],
+   "explanation": "इसका अंत मध्यम जल चाहने वाले समुदाय में होता है।"
+  },
+  "pa": {
+   "stem": "ਖੁਸ਼ਕ ਥਾਂ ਦੀ ਨੰਗੀ ਚੱਟਾਨ ਉੱਤੇ ਹੋਣ ਵਾਲਾ ਅਨੁਕ੍ਰਮਣ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਹਾਈਡ੍ਰਾਰਕ ਅਨੁਕ੍ਰਮਣ",
+    "ਸੈਕੰਡਰੀ ਅਨੁਕ੍ਰਮਣ",
+    "ਰੁੱਤਾਂ ਦਾ ਬਦਲਣਾ",
+    "ਜ਼ੇਰਾਰਕ ਅਨੁਕ੍ਰਮਣ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਅੰਤ ਦਰਮਿਆਨਾ ਪਾਣੀ ਚਾਹੁਣ ਵਾਲੇ ਸਮੁਦਾਇ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP002-V2-059": {
+  "en": {
+   "stem": "The dark, partly decomposed organic matter in soil is called",
+   "options": [
+    "loam",
+    "lichen",
+    "humus",
+    "peat gas"
+   ],
+   "explanation": "It holds water and slowly releases nutrients."
+  },
+  "hi": {
+   "stem": "मिट्टी में गहरे रंग का आंशिक रूप से अपघटित जैविक पदार्थ क्या कहलाता है?",
+   "options": [
+    "दोमट",
+    "लाइकेन",
+    "ह्यूमस",
+    "पीट गैस"
+   ],
+   "explanation": "यह जल को रोकता है और धीरे-धीरे पोषक तत्व देता है।"
+  },
+  "pa": {
+   "stem": "ਮਿੱਟੀ ਵਿੱਚ ਗੂੜ੍ਹੇ ਰੰਗ ਦਾ ਅੱਧਾ-ਗਲਿਆ ਜੈਵਿਕ ਪਦਾਰਥ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਮੈਰਾ ਮਿੱਟੀ",
+    "ਲਾਈਕੇਨ",
+    "ਹਿਊਮਸ",
+    "ਪੀਟ ਗੈਸ"
+   ],
+   "explanation": "ਇਹ ਪਾਣੀ ਰੋਕਦਾ ਹੈ ਅਤੇ ਹੌਲੀ-ਹੌਲੀ ਪੋਸ਼ਕ ਤੱਤ ਦਿੰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP003-V1-034": {
+  "en": {
+   "stem": "Who gave the 10 per cent law of energy transfer in 1942?",
+   "options": [
+    "Charles Elton",
+    "Raymond Lindeman",
+    "Ernst Haeckel",
+    "Eugene Odum"
+   ],
+   "explanation": "About one-tenth of the energy passes to the next trophic level."
+  },
+  "hi": {
+   "stem": "1942 में ऊर्जा स्थानांतरण का 10 प्रतिशत नियम किसने दिया?",
+   "options": [
+    "चार्ल्स एल्टन",
+    "रेमंड लिंडेमान",
+    "अर्न्स्ट हेकल",
+    "यूजीन ओडम"
+   ],
+   "explanation": "लगभग दसवाँ भाग ऊर्जा अगले पोषण स्तर तक पहुँचती है।"
+  },
+  "pa": {
+   "stem": "1942 ਵਿੱਚ ਊਰਜਾ ਦੇ ਤਬਾਦਲੇ ਦਾ 10 ਫ਼ੀਸਦੀ ਨਿਯਮ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਚਾਰਲਸ ਐਲਟਨ",
+    "ਰੇਮੰਡ ਲਿੰਡੇਮੈਨ",
+    "ਅਰਨਸਟ ਹੈਕਲ",
+    "ਯੂਜੀਨ ਓਡਮ"
+   ],
+   "explanation": "ਲਗਭਗ ਦਸਵਾਂ ਹਿੱਸਾ ਊਰਜਾ ਅਗਲੇ ਪੋਸ਼ੀ ਪੱਧਰ ਤੱਕ ਪਹੁੰਚਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP003-V1-035": {
+  "en": {
+   "stem": "Bees taking nectar and pollinating flowers is an example of",
+   "options": [
+    "parasitism",
+    "commensalism",
+    "mutualism",
+    "predation"
+   ],
+   "explanation": "Both the bee and the plant gain."
+  },
+  "hi": {
+   "stem": "मधुमक्खी का मकरंद लेना और फूलों का परागण करना किसका उदाहरण है?",
+   "options": [
+    "परजीविता",
+    "सहभोजिता",
+    "सहोपकारिता",
+    "परभक्षण"
+   ],
+   "explanation": "मधुमक्खी और पौधा दोनों को लाभ होता है।"
+  },
+  "pa": {
+   "stem": "ਮਧੂ-ਮੱਖੀ ਦਾ ਫੁੱਲਾਂ ਦਾ ਰਸ ਲੈਣਾ ਅਤੇ ਪਰਾਗਣ ਕਰਨਾ ਕਿਸ ਦੀ ਉਦਾਹਰਨ ਹੈ?",
+   "options": [
+    "ਪਰਜੀਵਤਾ",
+    "ਇੱਕ-ਪਾਸੜ ਲਾਭ (ਕੌਮੈਂਸਲਿਜ਼ਮ)",
+    "ਆਪਸੀ ਲਾਭ (ਮਿਊਚੁਅਲਿਜ਼ਮ)",
+    "ਸ਼ਿਕਾਰਖੋਰੀ"
+   ],
+   "explanation": "ਮਧੂ-ਮੱਖੀ ਅਤੇ ਪੌਦਾ ਦੋਵਾਂ ਨੂੰ ਲਾਭ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP003-V1-036": {
+  "en": {
+   "stem": "An orchid growing on a mango branch without harming it shows",
+   "options": [
+    "parasitism",
+    "mutualism",
+    "competition",
+    "commensalism"
+   ],
+   "explanation": "The orchid gets support, while the mango tree is not affected."
+  },
+  "hi": {
+   "stem": "आम की शाखा पर उसे हानि पहुँचाए बिना उगने वाला ऑर्किड क्या दर्शाता है?",
+   "options": [
+    "परजीविता",
+    "सहोपकारिता",
+    "प्रतिस्पर्धा",
+    "सहभोजिता"
+   ],
+   "explanation": "ऑर्किड को सहारा मिलता है, आम के पेड़ पर प्रभाव नहीं पड़ता।"
+  },
+  "pa": {
+   "stem": "ਅੰਬ ਦੀ ਟਾਹਣੀ ਉੱਤੇ ਉਸ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਏ ਬਿਨਾਂ ਉੱਗਣ ਵਾਲਾ ਔਰਕਿਡ ਕੀ ਦਰਸਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪਰਜੀਵਤਾ",
+    "ਆਪਸੀ ਲਾਭ (ਮਿਊਚੁਅਲਿਜ਼ਮ)",
+    "ਮੁਕਾਬਲਾ",
+    "ਇੱਕ-ਪਾਸੜ ਲਾਭ (ਕੌਮੈਂਸਲਿਜ਼ਮ)"
+   ],
+   "explanation": "ਔਰਕਿਡ ਨੂੰ ਸਹਾਰਾ ਮਿਲਦਾ ਹੈ, ਅੰਬ ਦੇ ਰੁੱਖ ਉੱਤੇ ਅਸਰ ਨਹੀਂ ਪੈਂਦਾ।"
+  }
+ },
+ "ENV-CP003-V1-037": {
+  "en": {
+   "stem": "The koel laying its eggs in a crow's nest is an example of",
+   "options": [
+    "brood parasitism",
+    "mutualism",
+    "amensalism",
+    "commensalism"
+   ],
+   "explanation": "The crow hatches the eggs and feeds the young koel."
+  },
+  "hi": {
+   "stem": "कोयल का कौए के घोंसले में अंडे देना किसका उदाहरण है?",
+   "options": [
+    "अंड परजीविता",
+    "सहोपकारिता",
+    "अमेंसलिज्म",
+    "सहभोजिता"
+   ],
+   "explanation": "कौआ अंडे सेता है और कोयल के बच्चों को खिलाता है।"
+  },
+  "pa": {
+   "stem": "ਕੋਇਲ ਦਾ ਕਾਂ ਦੇ ਆਲ੍ਹਣੇ ਵਿੱਚ ਆਂਡੇ ਦੇਣਾ ਕਿਸ ਦੀ ਉਦਾਹਰਨ ਹੈ?",
+   "options": [
+    "ਆਂਡਾ ਪਰਜੀਵਤਾ",
+    "ਆਪਸੀ ਲਾਭ",
+    "ਅਮੈਂਸਲਿਜ਼ਮ",
+    "ਇੱਕ-ਪਾਸੜ ਲਾਭ"
+   ],
+   "explanation": "ਕਾਂ ਆਂਡੇ ਸੇਂਦਾ ਹੈ ਅਤੇ ਕੋਇਲ ਦੇ ਬੱਚਿਆਂ ਨੂੰ ਖੁਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP003-V1-038": {
+  "en": {
+   "stem": "Penicillium killing nearby bacteria without any gain or loss to itself is called",
+   "options": [
+    "mutualism",
+    "amensalism",
+    "commensalism",
+    "parasitism"
+   ],
+   "explanation": "One species is harmed and the other is not affected."
+  },
+  "hi": {
+   "stem": "पेनिसिलियम का बिना अपने लाभ-हानि के आसपास के जीवाणुओं को मारना क्या कहलाता है?",
+   "options": [
+    "सहोपकारिता",
+    "अंतरजातीय अपकारिता (अमेंसलिज्म)",
+    "सहभोजिता",
+    "परजीविता"
+   ],
+   "explanation": "एक प्रजाति को हानि होती है और दूसरी अप्रभावित रहती है।"
+  },
+  "pa": {
+   "stem": "ਪੈਨਿਸਿਲੀਅਮ ਦਾ ਆਪਣੇ ਲਾਭ ਜਾਂ ਨੁਕਸਾਨ ਤੋਂ ਬਿਨਾਂ ਨੇੜਲੇ ਬੈਕਟੀਰੀਆ ਨੂੰ ਮਾਰਨਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਆਪਸੀ ਲਾਭ (ਮਿਊਚੁਅਲਿਜ਼ਮ)",
+    "ਅਮੈਂਸਲਿਜ਼ਮ",
+    "ਇੱਕ-ਪਾਸੜ ਲਾਭ (ਕੌਮੈਂਸਲਿਜ਼ਮ)",
+    "ਪਰਜੀਵਤਾ"
+   ],
+   "explanation": "ਇੱਕ ਪ੍ਰਜਾਤੀ ਨੂੰ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ ਅਤੇ ਦੂਜੀ ਉੱਤੇ ਅਸਰ ਨਹੀਂ ਪੈਂਦਾ।"
+  }
+ },
+ "ENV-CP003-V1-039": {
+  "en": {
+   "stem": "For insects and birds living on one big tree, the pyramid of numbers starts with",
+   "options": [
+    "a very wide base",
+    "no base",
+    "a narrow base",
+    "equal levels"
+   ],
+   "explanation": "A single tree feeds many insects, so the base has only one producer."
+  },
+  "hi": {
+   "stem": "एक बड़े वृक्ष पर रहने वाले कीटों और पक्षियों के लिए संख्या पिरामिड का आधार कैसा होता है?",
+   "options": [
+    "बहुत चौड़ा",
+    "आधार नहीं होता",
+    "सँकरा",
+    "सभी स्तर समान"
+   ],
+   "explanation": "एक वृक्ष अनेक कीटों को पोषित करता है, इसलिए आधार पर केवल एक उत्पादक होता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਵੱਡੇ ਰੁੱਖ ਉੱਤੇ ਰਹਿਣ ਵਾਲੇ ਕੀੜਿਆਂ ਅਤੇ ਪੰਛੀਆਂ ਲਈ ਗਿਣਤੀ ਦੇ ਪਿਰਾਮਿਡ ਦਾ ਆਧਾਰ ਕਿਹੋ ਜਿਹਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਬਹੁਤ ਚੌੜਾ",
+    "ਆਧਾਰ ਨਹੀਂ ਹੁੰਦਾ",
+    "ਤੰਗ",
+    "ਸਾਰੇ ਪੱਧਰ ਬਰਾਬਰ"
+   ],
+   "explanation": "ਇੱਕ ਰੁੱਖ ਕਈ ਕੀੜਿਆਂ ਨੂੰ ਪਾਲਦਾ ਹੈ, ਇਸ ਲਈ ਆਧਾਰ ਉੱਤੇ ਸਿਰਫ਼ ਇੱਕ ਉਤਪਾਦਕ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP003-V1-040": {
+  "en": {
+   "stem": "Ecological pyramids are also called Eltonian pyramids after",
+   "options": [
+    "Raymond Lindeman",
+    "Arthur Tansley",
+    "G. F. Gause",
+    "Charles Elton"
+   ],
+   "explanation": "The British ecologist proposed them in 1927."
+  },
+  "hi": {
+   "stem": "पारिस्थितिक पिरामिडों को किसके नाम पर एल्टोनियन पिरामिड भी कहते हैं?",
+   "options": [
+    "रेमंड लिंडेमान",
+    "आर्थर टैन्सले",
+    "जी. एफ. गॉस",
+    "चार्ल्स एल्टन"
+   ],
+   "explanation": "ब्रिटिश पारिस्थितिकीविद् ने इन्हें 1927 में प्रस्तुत किया।"
+  },
+  "pa": {
+   "stem": "ਪਰਿਸਥਿਤਿਕ ਪਿਰਾਮਿਡਾਂ ਨੂੰ ਕਿਸ ਦੇ ਨਾਂ ਉੱਤੇ ਐਲਟੋਨੀਅਨ ਪਿਰਾਮਿਡ ਵੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਰੇਮੰਡ ਲਿੰਡੇਮੈਨ",
+    "ਆਰਥਰ ਟੈਂਸਲੇ",
+    "ਜੀ. ਐੱਫ. ਗੌਸ",
+    "ਚਾਰਲਸ ਐਲਟਨ"
+   ],
+   "explanation": "ਬਰਤਾਨਵੀ ਪਰਿਸਥਿਤਿਕੀ ਵਿਗਿਆਨੀ ਨੇ ਇਹ 1927 ਵਿੱਚ ਪੇਸ਼ ਕੀਤੇ।"
+  }
+ },
+ "ENV-CP003-V1-041": {
+  "en": {
+   "stem": "Producers hold 10,000 J of energy. By the 10% law, how much reaches the secondary consumers?",
+   "options": [
+    "100 J",
+    "1,000 J",
+    "10 J",
+    "9,000 J"
+   ],
+   "explanation": "Primary consumers get 1,000 J and secondary consumers get 100 J."
+  },
+  "hi": {
+   "stem": "उत्पादकों में 10,000 J ऊर्जा है। 10% नियम के अनुसार द्वितीयक उपभोक्ताओं तक कितनी पहुँचेगी?",
+   "options": [
+    "100 J",
+    "1,000 J",
+    "10 J",
+    "9,000 J"
+   ],
+   "explanation": "प्राथमिक उपभोक्ताओं को 1,000 J और द्वितीयक उपभोक्ताओं को 100 J मिलती है।"
+  },
+  "pa": {
+   "stem": "ਉਤਪਾਦਕਾਂ ਵਿੱਚ 10,000 J ਊਰਜਾ ਹੈ। 10% ਨਿਯਮ ਅਨੁਸਾਰ ਸੈਕੰਡਰੀ ਖਪਤਕਾਰਾਂ ਤੱਕ ਕਿੰਨੀ ਪਹੁੰਚੇਗੀ?",
+   "options": [
+    "100 J",
+    "1,000 J",
+    "10 J",
+    "9,000 J"
+   ],
+   "explanation": "ਪ੍ਰਾਇਮਰੀ ਖਪਤਕਾਰਾਂ ਨੂੰ 1,000 J ਅਤੇ ਸੈਕੰਡਰੀ ਖਪਤਕਾਰਾਂ ਨੂੰ 100 J ਮਿਲਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP003-V1-042": {
+  "en": {
+   "stem": "The partnership between fungi and the roots of higher plants is called",
+   "options": [
+    "lichen",
+    "mycorrhiza",
+    "root nodule",
+    "haustorium"
+   ],
+   "explanation": "The fungus supplies phosphorus and water, and the plant gives it food."
+  },
+  "hi": {
+   "stem": "कवक और उच्च पादपों की जड़ों का सहजीवन क्या कहलाता है?",
+   "options": [
+    "लाइकेन",
+    "माइकोराइजा (कवकमूल)",
+    "मूल ग्रंथिका",
+    "चूषकांग"
+   ],
+   "explanation": "कवक फॉस्फोरस और जल देता है तथा पौधा उसे भोजन देता है।"
+  },
+  "pa": {
+   "stem": "ਉੱਲੀ ਅਤੇ ਉੱਚੇ ਪੌਦਿਆਂ ਦੀਆਂ ਜੜ੍ਹਾਂ ਦੀ ਸਾਂਝ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਲਾਈਕੇਨ",
+    "ਮਾਈਕੋਰਾਈਜ਼ਾ",
+    "ਜੜ੍ਹ ਦੀ ਗੰਢ",
+    "ਹੌਸਟੋਰੀਅਮ"
+   ],
+   "explanation": "ਉੱਲੀ ਫਾਸਫੋਰਸ ਅਤੇ ਪਾਣੀ ਦਿੰਦੀ ਹੈ ਅਤੇ ਪੌਦਾ ਉਸ ਨੂੰ ਭੋਜਨ ਦਿੰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP003-V1-043": {
+  "en": {
+   "stem": "Why do food chains rarely have more than four or five links?",
+   "options": [
+    "Too much energy is left",
+    "Decomposers block them",
+    "Too little energy is left",
+    "Plants stop growing"
+   ],
+   "explanation": "Most of the energy is lost as heat at every step."
+  },
+  "hi": {
+   "stem": "आहार शृंखला में प्रायः चार-पाँच से अधिक कड़ियाँ क्यों नहीं होतीं?",
+   "options": [
+    "बहुत अधिक ऊर्जा बचती है",
+    "अपघटक इन्हें रोकते हैं",
+    "बहुत कम ऊर्जा बचती है",
+    "पौधे बढ़ना बंद कर देते हैं"
+   ],
+   "explanation": "प्रत्येक चरण पर अधिकांश ऊर्जा ऊष्मा के रूप में नष्ट होती है।"
+  },
+  "pa": {
+   "stem": "ਭੋਜਨ ਲੜੀ ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਚਾਰ-ਪੰਜ ਤੋਂ ਵੱਧ ਕੜੀਆਂ ਕਿਉਂ ਨਹੀਂ ਹੁੰਦੀਆਂ?",
+   "options": [
+    "ਬਹੁਤ ਵੱਧ ਊਰਜਾ ਬਚਦੀ ਹੈ",
+    "ਨਿਖੇੜਕ ਇਨ੍ਹਾਂ ਨੂੰ ਰੋਕਦੇ ਹਨ",
+    "ਬਹੁਤ ਘੱਟ ਊਰਜਾ ਬਚਦੀ ਹੈ",
+    "ਪੌਦੇ ਵਧਣਾ ਬੰਦ ਕਰ ਦਿੰਦੇ ਹਨ"
+   ],
+   "explanation": "ਹਰ ਪੜਾਅ ਉੱਤੇ ਬਹੁਤੀ ਊਰਜਾ ਤਾਪ ਵਜੋਂ ਗੁਆਚ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP003-V1-044": {
+  "en": {
+   "stem": "If all tigers are removed from a forest, what is likely to happen first?",
+   "options": [
+    "Deer die out",
+    "Trees grow faster",
+    "Decomposers disappear",
+    "Deer increase and overgraze"
+   ],
+   "explanation": "Fewer predators mean more herbivores, which then damage the plants."
+  },
+  "hi": {
+   "stem": "यदि किसी वन से सभी बाघ हटा दिए जाएँ तो पहले क्या होने की संभावना है?",
+   "options": [
+    "हिरण समाप्त हो जाएँगे",
+    "वृक्ष तेजी से बढ़ेंगे",
+    "अपघटक समाप्त हो जाएँगे",
+    "हिरण बढ़ेंगे और अतिचारण होगा"
+   ],
+   "explanation": "परभक्षी घटने से शाकाहारी बढ़ते हैं और पौधों को हानि पहुँचाते हैं।"
+  },
+  "pa": {
+   "stem": "ਜੇ ਕਿਸੇ ਜੰਗਲ ਵਿੱਚੋਂ ਸਾਰੇ ਬਾਘ ਹਟਾ ਦਿੱਤੇ ਜਾਣ ਤਾਂ ਪਹਿਲਾਂ ਕੀ ਹੋਣ ਦੀ ਸੰਭਾਵਨਾ ਹੈ?",
+   "options": [
+    "ਹਿਰਨ ਖ਼ਤਮ ਹੋ ਜਾਣਗੇ",
+    "ਰੁੱਖ ਤੇਜ਼ੀ ਨਾਲ ਵਧਣਗੇ",
+    "ਨਿਖੇੜਕ ਖ਼ਤਮ ਹੋ ਜਾਣਗੇ",
+    "ਹਿਰਨ ਵਧਣਗੇ ਅਤੇ ਬਹੁਤ ਚਰਨਗੇ"
+   ],
+   "explanation": "ਸ਼ਿਕਾਰੀ ਘਟਣ ਨਾਲ ਸ਼ਾਕਾਹਾਰੀ ਵਧਦੇ ਹਨ ਅਤੇ ਪੌਦਿਆਂ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP003-V1-047": {
+  "en": {
+   "stem": "A clownfish living safely among sea anemones, with the anemone unaffected, is an example of",
+   "options": [
+    "predation",
+    "amensalism",
+    "commensalism",
+    "competition"
+   ],
+   "explanation": "The stinging tentacles protect the fish from its enemies."
+  },
+  "hi": {
+   "stem": "समुद्री एनीमोन के बीच सुरक्षित रहने वाली क्लाउनफिश, जिससे एनीमोन अप्रभावित रहता है, किसका उदाहरण है?",
+   "options": [
+    "परभक्षण",
+    "अमेंसलिज्म",
+    "सहभोजिता",
+    "प्रतिस्पर्धा"
+   ],
+   "explanation": "दंश वाले स्पर्शक मछली को शत्रुओं से बचाते हैं।"
+  },
+  "pa": {
+   "stem": "ਸਮੁੰਦਰੀ ਐਨੀਮੋਨ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਰਹਿਣ ਵਾਲੀ ਕਲਾਊਨਫਿਸ਼, ਜਿਸ ਨਾਲ ਐਨੀਮੋਨ ਉੱਤੇ ਅਸਰ ਨਹੀਂ ਪੈਂਦਾ, ਕਿਸ ਦੀ ਉਦਾਹਰਨ ਹੈ?",
+   "options": [
+    "ਸ਼ਿਕਾਰਖੋਰੀ",
+    "ਅਮੈਂਸਲਿਜ਼ਮ",
+    "ਇੱਕ-ਪਾਸੜ ਲਾਭ (ਕੌਮੈਂਸਲਿਜ਼ਮ)",
+    "ਮੁਕਾਬਲਾ"
+   ],
+   "explanation": "ਡੰਗ ਵਾਲੇ ਰੇਸ਼ੇ ਮੱਛੀ ਨੂੰ ਦੁਸ਼ਮਣਾਂ ਤੋਂ ਬਚਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP004-V1-033": {
+  "en": {
+   "stem": "Which bacterium fixes nitrogen in the root nodules of pulse crops?",
+   "options": [
+    "Rhizobium",
+    "Nitrobacter",
+    "Pseudomonas",
+    "Lactobacillus"
+   ],
+   "explanation": "This is why growing pulses improves the soil."
+  },
+  "hi": {
+   "stem": "दलहनी फसलों की मूल ग्रंथियों में नाइट्रोजन स्थिरीकरण कौन-सा जीवाणु करता है?",
+   "options": [
+    "राइजोबियम",
+    "नाइट्रोबैक्टर",
+    "स्यूडोमोनास",
+    "लैक्टोबैसिलस"
+   ],
+   "explanation": "इसी कारण दलहन उगाने से मिट्टी सुधरती है।"
+  },
+  "pa": {
+   "stem": "ਦਾਲਾਂ ਵਾਲੀਆਂ ਫ਼ਸਲਾਂ ਦੀਆਂ ਜੜ੍ਹਾਂ ਦੀਆਂ ਗੰਢਾਂ ਵਿੱਚ ਨਾਈਟ੍ਰੋਜਨ ਸਥਿਰੀਕਰਨ ਕਿਹੜਾ ਬੈਕਟੀਰੀਆ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਰਾਈਜ਼ੋਬੀਅਮ",
+    "ਨਾਈਟ੍ਰੋਬੈਕਟਰ",
+    "ਸੂਡੋਮੋਨਾਸ",
+    "ਲੈਕਟੋਬੈਸਿਲਸ"
+   ],
+   "explanation": "ਇਸੇ ਲਈ ਦਾਲਾਂ ਉਗਾਉਣ ਨਾਲ ਮਿੱਟੀ ਸੁਧਰਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP004-V1-034": {
+  "en": {
+   "stem": "Which bacterium converts nitrite into nitrate in the soil?",
+   "options": [
+    "Nitrosomonas",
+    "Nitrobacter",
+    "Rhizobium",
+    "Azotobacter"
+   ],
+   "explanation": "Nitrosomonas first changes ammonia into nitrite."
+  },
+  "hi": {
+   "stem": "मिट्टी में नाइट्राइट को नाइट्रेट में कौन-सा जीवाणु बदलता है?",
+   "options": [
+    "नाइट्रोसोमोनास",
+    "नाइट्रोबैक्टर",
+    "राइजोबियम",
+    "एजोटोबैक्टर"
+   ],
+   "explanation": "नाइट्रोसोमोनास पहले अमोनिया को नाइट्राइट में बदलता है।"
+  },
+  "pa": {
+   "stem": "ਮਿੱਟੀ ਵਿੱਚ ਨਾਈਟ੍ਰਾਈਟ ਨੂੰ ਨਾਈਟ੍ਰੇਟ ਵਿੱਚ ਕਿਹੜਾ ਬੈਕਟੀਰੀਆ ਬਦਲਦਾ ਹੈ?",
+   "options": [
+    "ਨਾਈਟ੍ਰੋਸੋਮੋਨਾਸ",
+    "ਨਾਈਟ੍ਰੋਬੈਕਟਰ",
+    "ਰਾਈਜ਼ੋਬੀਅਮ",
+    "ਐਜ਼ੋਟੋਬੈਕਟਰ"
+   ],
+   "explanation": "ਨਾਈਟ੍ਰੋਸੋਮੋਨਾਸ ਪਹਿਲਾਂ ਅਮੋਨੀਆ ਨੂੰ ਨਾਈਟ੍ਰਾਈਟ ਵਿੱਚ ਬਦਲਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP004-V1-035": {
+  "en": {
+   "stem": "Which is a free-living nitrogen-fixing bacterium of the soil?",
+   "options": [
+    "Rhizobium",
+    "Nitrosomonas",
+    "Azotobacter",
+    "Escherichia coli"
+   ],
+   "explanation": "Rhizobium works only inside root nodules."
+  },
+  "hi": {
+   "stem": "मिट्टी का मुक्तजीवी नाइट्रोजन स्थिरीकारक जीवाणु कौन-सा है?",
+   "options": [
+    "राइजोबियम",
+    "नाइट्रोसोमोनास",
+    "एजोटोबैक्टर",
+    "ई. कोलाई"
+   ],
+   "explanation": "राइजोबियम केवल मूल ग्रंथियों में कार्य करता है।"
+  },
+  "pa": {
+   "stem": "ਮਿੱਟੀ ਵਿੱਚ ਆਜ਼ਾਦ ਰਹਿ ਕੇ ਨਾਈਟ੍ਰੋਜਨ ਸਥਿਰੀਕਰਨ ਕਰਨ ਵਾਲਾ ਬੈਕਟੀਰੀਆ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਰਾਈਜ਼ੋਬੀਅਮ",
+    "ਨਾਈਟ੍ਰੋਸੋਮੋਨਾਸ",
+    "ਐਜ਼ੋਟੋਬੈਕਟਰ",
+    "ਈ. ਕੋਲਾਈ"
+   ],
+   "explanation": "ਰਾਈਜ਼ੋਬੀਅਮ ਸਿਰਫ਼ ਜੜ੍ਹਾਂ ਦੀਆਂ ਗੰਢਾਂ ਵਿੱਚ ਕੰਮ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP004-V1-036": {
+  "en": {
+   "stem": "Which natural event fixes some atmospheric nitrogen without living organisms?",
+   "options": [
+    "Earthquake",
+    "Dew formation",
+    "Snowfall",
+    "Lightning"
+   ],
+   "explanation": "The high heat joins nitrogen and oxygen, and rain carries the nitrates to the soil."
+  },
+  "hi": {
+   "stem": "कौन-सी प्राकृतिक घटना बिना जीवों के कुछ वायुमंडलीय नाइट्रोजन का स्थिरीकरण करती है?",
+   "options": [
+    "भूकंप",
+    "ओस बनना",
+    "हिमपात",
+    "तड़ित (बिजली कड़कना)"
+   ],
+   "explanation": "उच्च ताप नाइट्रोजन और ऑक्सीजन को जोड़ता है तथा वर्षा नाइट्रेट को मिट्टी में लाती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀ ਕੁਦਰਤੀ ਘਟਨਾ ਜੀਵਾਂ ਤੋਂ ਬਿਨਾਂ ਵਾਯੂਮੰਡਲ ਦੀ ਕੁਝ ਨਾਈਟ੍ਰੋਜਨ ਦਾ ਸਥਿਰੀਕਰਨ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "ਭੂਚਾਲ",
+    "ਤ੍ਰੇਲ ਪੈਣਾ",
+    "ਬਰਫ਼ਬਾਰੀ",
+    "ਅਸਮਾਨੀ ਬਿਜਲੀ"
+   ],
+   "explanation": "ਬਹੁਤ ਤਾਪ ਨਾਈਟ੍ਰੋਜਨ ਅਤੇ ਆਕਸੀਜਨ ਨੂੰ ਜੋੜਦਾ ਹੈ ਅਤੇ ਮੀਂਹ ਨਾਈਟ੍ਰੇਟ ਨੂੰ ਮਿੱਟੀ ਵਿੱਚ ਲਿਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP004-V1-037": {
+  "en": {
+   "stem": "Where is most of the Earth's carbon stored?",
+   "options": [
+    "Rocks and sediments",
+    "Atmosphere",
+    "Living plants",
+    "Animals"
+   ],
+   "explanation": "Limestone and other sediments hold far more carbon than the oceans or the air."
+  },
+  "hi": {
+   "stem": "पृथ्वी का अधिकांश कार्बन कहाँ संचित है?",
+   "options": [
+    "चट्टानें और अवसाद",
+    "वायुमंडल",
+    "जीवित पौधे",
+    "जंतु"
+   ],
+   "explanation": "चूना पत्थर और अन्य अवसादों में महासागरों या वायु से कहीं अधिक कार्बन है।"
+  },
+  "pa": {
+   "stem": "ਧਰਤੀ ਦਾ ਬਹੁਤਾ ਕਾਰਬਨ ਕਿੱਥੇ ਜਮ੍ਹਾਂ ਹੈ?",
+   "options": [
+    "ਚੱਟਾਨਾਂ ਅਤੇ ਤਲਛੱਟ",
+    "ਵਾਯੂਮੰਡਲ",
+    "ਜਿਊਂਦੇ ਪੌਦੇ",
+    "ਜਾਨਵਰ"
+   ],
+   "explanation": "ਚੂਨੇ ਦੇ ਪੱਥਰ ਅਤੇ ਹੋਰ ਤਲਛੱਟ ਵਿੱਚ ਮਹਾਂਸਾਗਰਾਂ ਜਾਂ ਹਵਾ ਨਾਲੋਂ ਬਹੁਤ ਵੱਧ ਕਾਰਬਨ ਹੈ।"
+  }
+ },
+ "ENV-CP004-V1-038": {
+  "en": {
+   "stem": "Used water from baths, sinks and washing machines is called",
+   "options": [
+    "black water",
+    "grey water",
+    "blue water",
+    "green water"
+   ],
+   "explanation": "Black water comes from toilets."
+  },
+  "hi": {
+   "stem": "स्नानघर, सिंक और वॉशिंग मशीन का प्रयुक्त जल क्या कहलाता है?",
+   "options": [
+    "ब्लैक वाटर",
+    "ग्रे वाटर",
+    "ब्लू वाटर",
+    "ग्रीन वाटर"
+   ],
+   "explanation": "शौचालय से आने वाला जल ब्लैक वाटर है।"
+  },
+  "pa": {
+   "stem": "ਗੁਸਲਖਾਨੇ, ਸਿੰਕ ਅਤੇ ਕੱਪੜੇ ਧੋਣ ਵਾਲੀ ਮਸ਼ੀਨ ਦਾ ਵਰਤਿਆ ਪਾਣੀ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਬਲੈਕ ਵਾਟਰ",
+    "ਗ੍ਰੇ ਵਾਟਰ",
+    "ਬਲੂ ਵਾਟਰ",
+    "ਗ੍ਰੀਨ ਵਾਟਰ"
+   ],
+   "explanation": "ਪਖਾਨਿਆਂ ਤੋਂ ਆਉਣ ਵਾਲਾ ਪਾਣੀ ਬਲੈਕ ਵਾਟਰ ਹੈ।"
+  }
+ },
+ "ENV-CP004-V1-039": {
+  "en": {
+   "stem": "Carbon stored by mangroves, seagrasses and salt marshes is called",
+   "options": [
+    "green carbon",
+    "black carbon",
+    "blue carbon",
+    "brown carbon"
+   ],
+   "explanation": "Green carbon is stored by forests and other land plants."
+  },
+  "hi": {
+   "stem": "मैंग्रोव, समुद्री घास और लवणीय दलदल में संचित कार्बन क्या कहलाता है?",
+   "options": [
+    "हरित कार्बन",
+    "काला कार्बन",
+    "नीला कार्बन (ब्लू कार्बन)",
+    "भूरा कार्बन"
+   ],
+   "explanation": "हरित कार्बन वनों और अन्य स्थलीय पौधों में संचित होता है।"
+  },
+  "pa": {
+   "stem": "ਮੈਂਗਰੋਵ, ਸਮੁੰਦਰੀ ਘਾਹ ਅਤੇ ਖਾਰੀਆਂ ਦਲਦਲਾਂ ਵਿੱਚ ਜਮ੍ਹਾਂ ਕਾਰਬਨ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਹਰਾ ਕਾਰਬਨ",
+    "ਕਾਲਾ ਕਾਰਬਨ",
+    "ਨੀਲਾ ਕਾਰਬਨ (ਬਲੂ ਕਾਰਬਨ)",
+    "ਭੂਰਾ ਕਾਰਬਨ"
+   ],
+   "explanation": "ਹਰਾ ਕਾਰਬਨ ਜੰਗਲਾਂ ਅਤੇ ਜ਼ਮੀਨ ਦੇ ਹੋਰ ਪੌਦਿਆਂ ਵਿੱਚ ਜਮ੍ਹਾਂ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP004-V1-040": {
+  "en": {
+   "stem": "Soot from burning diesel, wood and crop residue is known as",
+   "options": [
+    "blue carbon",
+    "grey water",
+    "white carbon",
+    "black carbon"
+   ],
+   "explanation": "It absorbs sunlight and speeds up the melting of glaciers."
+  },
+  "hi": {
+   "stem": "डीजल, लकड़ी और पराली जलने से निकलने वाली कालिख क्या कहलाती है?",
+   "options": [
+    "नीला कार्बन",
+    "ग्रे वाटर",
+    "सफेद कार्बन",
+    "काला कार्बन (ब्लैक कार्बन)"
+   ],
+   "explanation": "यह सूर्य का प्रकाश सोखकर हिमनदों के पिघलने को तेज करता है।"
+  },
+  "pa": {
+   "stem": "ਡੀਜ਼ਲ, ਲੱਕੜ ਅਤੇ ਪਰਾਲੀ ਸੜਨ ਨਾਲ ਨਿਕਲਣ ਵਾਲੀ ਕਾਲਖ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਨੀਲਾ ਕਾਰਬਨ",
+    "ਗ੍ਰੇ ਵਾਟਰ",
+    "ਚਿੱਟਾ ਕਾਰਬਨ",
+    "ਕਾਲਾ ਕਾਰਬਨ (ਬਲੈਕ ਕਾਰਬਨ)"
+   ],
+   "explanation": "ਇਹ ਧੁੱਪ ਸੋਖ ਕੇ ਗਲੇਸ਼ੀਅਰਾਂ ਦਾ ਪਿਘਲਣਾ ਤੇਜ਼ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP004-V1-041": {
+  "en": {
+   "stem": "About what share of all water on the Earth is fresh water?",
+   "options": [
+    "2.5%",
+    "10%",
+    "25%",
+    "50%"
+   ],
+   "explanation": "The rest is salt water, mostly in the oceans."
+  },
+  "hi": {
+   "stem": "पृथ्वी के कुल जल में मीठे जल का भाग लगभग कितना है?",
+   "options": [
+    "2.5%",
+    "10%",
+    "25%",
+    "50%"
+   ],
+   "explanation": "शेष खारा जल है, जो अधिकतर महासागरों में है।"
+  },
+  "pa": {
+   "stem": "ਧਰਤੀ ਦੇ ਕੁੱਲ ਪਾਣੀ ਵਿੱਚ ਮਿੱਠੇ ਪਾਣੀ ਦਾ ਹਿੱਸਾ ਲਗਭਗ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "2.5%",
+    "10%",
+    "25%",
+    "50%"
+   ],
+   "explanation": "ਬਾਕੀ ਖਾਰਾ ਪਾਣੀ ਹੈ, ਜੋ ਬਹੁਤਾ ਮਹਾਂਸਾਗਰਾਂ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "ENV-CP004-V1-042": {
+  "en": {
+   "stem": "The largest store of fresh water on the Earth is in",
+   "options": [
+    "rivers",
+    "ice caps and glaciers",
+    "lakes",
+    "the atmosphere"
+   ],
+   "explanation": "Groundwater is the second largest store."
+  },
+  "hi": {
+   "stem": "पृथ्वी पर मीठे जल का सबसे बड़ा भंडार कहाँ है?",
+   "options": [
+    "नदियाँ",
+    "हिम टोपियाँ और हिमनद",
+    "झीलें",
+    "वायुमंडल"
+   ],
+   "explanation": "भूजल दूसरा सबसे बड़ा भंडार है।"
+  },
+  "pa": {
+   "stem": "ਧਰਤੀ ਉੱਤੇ ਮਿੱਠੇ ਪਾਣੀ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਭੰਡਾਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਦਰਿਆ",
+    "ਬਰਫ਼ ਦੀਆਂ ਚਾਦਰਾਂ ਅਤੇ ਗਲੇਸ਼ੀਅਰ",
+    "ਝੀਲਾਂ",
+    "ਵਾਯੂਮੰਡਲ"
+   ],
+   "explanation": "ਧਰਤੀ ਹੇਠਲਾ ਪਾਣੀ ਦੂਜਾ ਸਭ ਤੋਂ ਵੱਡਾ ਭੰਡਾਰ ਹੈ।"
+  }
+ },
+ "ENV-CP004-V1-043": {
+  "en": {
+   "stem": "Which bacterium returns nitrogen from nitrates to the air?",
+   "options": [
+    "Nitrobacter",
+    "Azotobacter",
+    "Pseudomonas",
+    "Rhizobium"
+   ],
+   "explanation": "It carries out denitrification in soils with little oxygen."
+  },
+  "hi": {
+   "stem": "नाइट्रेट से नाइट्रोजन को वायु में कौन-सा जीवाणु लौटाता है?",
+   "options": [
+    "नाइट्रोबैक्टर",
+    "एजोटोबैक्टर",
+    "स्यूडोमोनास",
+    "राइजोबियम"
+   ],
+   "explanation": "यह कम ऑक्सीजन वाली मिट्टी में विनाइट्रीकरण करता है।"
+  },
+  "pa": {
+   "stem": "ਨਾਈਟ੍ਰੇਟ ਤੋਂ ਨਾਈਟ੍ਰੋਜਨ ਨੂੰ ਹਵਾ ਵਿੱਚ ਕਿਹੜਾ ਬੈਕਟੀਰੀਆ ਮੋੜਦਾ ਹੈ?",
+   "options": [
+    "ਨਾਈਟ੍ਰੋਬੈਕਟਰ",
+    "ਐਜ਼ੋਟੋਬੈਕਟਰ",
+    "ਸੂਡੋਮੋਨਾਸ",
+    "ਰਾਈਜ਼ੋਬੀਅਮ"
+   ],
+   "explanation": "ਇਹ ਘੱਟ ਆਕਸੀਜਨ ਵਾਲੀ ਮਿੱਟੀ ਵਿੱਚ ਡੀਨਾਈਟ੍ਰੀਫਿਕੇਸ਼ਨ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP004-V1-044": {
+  "en": {
+   "stem": "Guano, the droppings of sea birds, is a rich natural source of",
+   "options": [
+    "carbon",
+    "sodium",
+    "iron",
+    "phosphorus"
+   ],
+   "explanation": "It returns phosphorus from the sea to the land."
+  },
+  "hi": {
+   "stem": "समुद्री पक्षियों की बीट 'गुआनो' किसका समृद्ध प्राकृतिक स्रोत है?",
+   "options": [
+    "कार्बन",
+    "सोडियम",
+    "लोहा",
+    "फॉस्फोरस"
+   ],
+   "explanation": "यह फॉस्फोरस को समुद्र से स्थल पर लौटाती है।"
+  },
+  "pa": {
+   "stem": "ਸਮੁੰਦਰੀ ਪੰਛੀਆਂ ਦੀ ਬਿੱਠ 'ਗੁਆਨੋ' ਕਿਸ ਦਾ ਭਰਪੂਰ ਕੁਦਰਤੀ ਸਰੋਤ ਹੈ?",
+   "options": [
+    "ਕਾਰਬਨ",
+    "ਸੋਡੀਅਮ",
+    "ਲੋਹਾ",
+    "ਫਾਸਫੋਰਸ"
+   ],
+   "explanation": "ਇਹ ਫਾਸਫੋਰਸ ਨੂੰ ਸਮੁੰਦਰ ਤੋਂ ਜ਼ਮੀਨ ਉੱਤੇ ਮੋੜਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP005-V1-033": {
+  "en": {
+   "stem": "The temperate grasslands of North America are called",
+   "options": [
+    "Prairies",
+    "Pampas",
+    "Steppes",
+    "Veld"
+   ],
+   "explanation": "Pampas are in South America, Steppes in Eurasia and Veld in South Africa."
+  },
+  "hi": {
+   "stem": "उत्तरी अमेरिका की शीतोष्ण घासभूमियाँ क्या कहलाती हैं?",
+   "options": [
+    "प्रेयरी",
+    "पम्पास",
+    "स्टेपी",
+    "वेल्ड"
+   ],
+   "explanation": "पम्पास दक्षिण अमेरिका, स्टेपी यूरेशिया और वेल्ड दक्षिण अफ्रीका में हैं।"
+  },
+  "pa": {
+   "stem": "ਉੱਤਰੀ ਅਮਰੀਕਾ ਦੇ ਸੀਤ-ਉਸ਼ਣ ਘਾਹ ਦੇ ਮੈਦਾਨ ਕੀ ਕਹਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਪ੍ਰੇਅਰੀ",
+    "ਪੰਪਾਸ",
+    "ਸਟੈਪੀ",
+    "ਵੈਲਡ"
+   ],
+   "explanation": "ਪੰਪਾਸ ਦੱਖਣੀ ਅਮਰੀਕਾ, ਸਟੈਪੀ ਯੂਰੇਸ਼ੀਆ ਅਤੇ ਵੈਲਡ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ "ENV-CP005-V1-034": {
+  "en": {
+   "stem": "Tropical grassland with scattered trees, as in East Africa, is called",
+   "options": [
+    "tundra",
+    "savanna",
+    "taiga",
+    "chaparral"
+   ],
+   "explanation": "Lions, zebras and giraffes live there."
+  },
+  "hi": {
+   "stem": "पूर्वी अफ्रीका जैसी बिखरे वृक्षों वाली उष्णकटिबंधीय घासभूमि क्या कहलाती है?",
+   "options": [
+    "टुंड्रा",
+    "सवाना",
+    "टैगा",
+    "चैपेरल"
+   ],
+   "explanation": "यहाँ शेर, जेब्रा और जिराफ रहते हैं।"
+  },
+  "pa": {
+   "stem": "ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਵਰਗੇ ਵਿਰਲੇ ਰੁੱਖਾਂ ਵਾਲੇ ਗਰਮ ਖੰਡੀ ਘਾਹ ਦੇ ਮੈਦਾਨ ਕੀ ਕਹਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਟੁੰਡਰਾ",
+    "ਸਵਾਨਾ",
+    "ਟਾਈਗਾ",
+    "ਚੈਪਰਲ"
+   ],
+   "explanation": "ਇੱਥੇ ਸ਼ੇਰ, ਜ਼ੈਬਰਾ ਅਤੇ ਜਿਰਾਫ਼ ਰਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP005-V1-035": {
+  "en": {
+   "stem": "Why do mangroves have roots that grow upward out of the mud?",
+   "options": [
+    "To store food",
+    "To catch insects",
+    "To breathe air",
+    "To climb trees"
+   ],
+   "explanation": "These breathing roots are called pneumatophores."
+  },
+  "hi": {
+   "stem": "मैंग्रोव की जड़ें कीचड़ से ऊपर की ओर क्यों निकलती हैं?",
+   "options": [
+    "भोजन संचय के लिए",
+    "कीट पकड़ने के लिए",
+    "श्वसन के लिए",
+    "वृक्षों पर चढ़ने के लिए"
+   ],
+   "explanation": "इन श्वसन जड़ों को न्यूमेटोफोर कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਮੈਂਗਰੋਵ ਦੀਆਂ ਜੜ੍ਹਾਂ ਚਿੱਕੜ ਵਿੱਚੋਂ ਉੱਪਰ ਵੱਲ ਕਿਉਂ ਨਿਕਲਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਭੋਜਨ ਜਮ੍ਹਾਂ ਕਰਨ ਲਈ",
+    "ਕੀੜੇ ਫੜਨ ਲਈ",
+    "ਸਾਹ ਲੈਣ ਲਈ",
+    "ਰੁੱਖਾਂ ਉੱਤੇ ਚੜ੍ਹਨ ਲਈ"
+   ],
+   "explanation": "ਸਾਹ ਲੈਣ ਵਾਲੀਆਂ ਇਨ੍ਹਾਂ ਜੜ੍ਹਾਂ ਨੂੰ ਨਿਊਮੈਟੋਫੋਰ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP005-V1-036": {
+  "en": {
+   "stem": "The algae that live inside corals and give them food and colour are",
+   "options": [
+    "diatoms",
+    "spirogyra",
+    "cyanobacteria",
+    "zooxanthellae"
+   ],
+   "explanation": "Corals turn white when these algae leave."
+  },
+  "hi": {
+   "stem": "प्रवालों के भीतर रहकर उन्हें भोजन और रंग देने वाले शैवाल कौन-से हैं?",
+   "options": [
+    "डायटम",
+    "स्पाइरोगाइरा",
+    "साइनोबैक्टीरिया",
+    "जूजैंथेली"
+   ],
+   "explanation": "इन शैवालों के निकल जाने पर प्रवाल सफेद हो जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਮੂੰਗਿਆਂ ਦੇ ਅੰਦਰ ਰਹਿ ਕੇ ਉਨ੍ਹਾਂ ਨੂੰ ਭੋਜਨ ਅਤੇ ਰੰਗ ਦੇਣ ਵਾਲੀ ਐਲਗੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਡਾਇਟਮ",
+    "ਸਪਾਈਰੋਗਾਇਰਾ",
+    "ਸਾਇਨੋਬੈਕਟੀਰੀਆ",
+    "ਜ਼ੂਜ਼ੈਂਥੇਲੀ"
+   ],
+   "explanation": "ਇਹ ਐਲਗੀ ਨਿਕਲ ਜਾਣ ਉੱਤੇ ਮੂੰਗੇ ਚਿੱਟੇ ਹੋ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP005-V1-037": {
+  "en": {
+   "stem": "The place where a river meets the sea and fresh water mixes with salt water is an",
+   "options": [
+    "estuary",
+    "oasis",
+    "aquifer",
+    "atoll"
+   ],
+   "explanation": "It is a nursery for many fish."
+  },
+  "hi": {
+   "stem": "जहाँ नदी समुद्र से मिलती है और मीठा जल खारे जल में मिलता है, वह स्थान क्या कहलाता है?",
+   "options": [
+    "ज्वारनदमुख (एस्चुअरी)",
+    "मरूद्यान",
+    "जलभृत",
+    "एटॉल"
+   ],
+   "explanation": "यह अनेक मछलियों की नर्सरी है।"
+  },
+  "pa": {
+   "stem": "ਜਿੱਥੇ ਦਰਿਆ ਸਮੁੰਦਰ ਵਿੱਚ ਮਿਲਦਾ ਹੈ ਅਤੇ ਮਿੱਠਾ ਪਾਣੀ ਖਾਰੇ ਪਾਣੀ ਵਿੱਚ ਰਲਦਾ ਹੈ, ਉਹ ਥਾਂ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਮੁਹਾਣਾ (ਐਸਚੁਅਰੀ)",
+    "ਨਖ਼ਲਿਸਤਾਨ",
+    "ਪਾਣੀ ਵਾਲੀ ਪਰਤ",
+    "ਐਟੋਲ"
+   ],
+   "explanation": "ਇਹ ਕਈ ਮੱਛੀਆਂ ਦੇ ਬੱਚੇ ਪਲਣ ਦੀ ਥਾਂ ਹੈ।"
+  }
+ },
+ "ENV-CP005-V1-038": {
+  "en": {
+   "stem": "Which of these is a cold desert in India?",
+   "options": [
+    "Thar",
+    "Spiti",
+    "Rann of Kachchh",
+    "Chilika"
+   ],
+   "explanation": "Spiti in Himachal Pradesh and Ladakh get very little rain or snow."
+  },
+  "hi": {
+   "stem": "इनमें से भारत का शीत मरुस्थल कौन-सा है?",
+   "options": [
+    "थार",
+    "स्पीति",
+    "कच्छ का रण",
+    "चिलिका"
+   ],
+   "explanation": "हिमाचल प्रदेश के स्पीति और लद्दाख में वर्षा और हिमपात बहुत कम होता है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਭਾਰਤ ਦਾ ਠੰਢਾ ਮਾਰੂਥਲ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਥਾਰ",
+    "ਸਪੀਤੀ",
+    "ਕੱਛ ਦਾ ਰਣ",
+    "ਚਿਲਿਕਾ"
+   ],
+   "explanation": "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਦੇ ਸਪੀਤੀ ਅਤੇ ਲੱਦਾਖ ਵਿੱਚ ਮੀਂਹ ਅਤੇ ਬਰਫ਼ ਬਹੁਤ ਘੱਟ ਪੈਂਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP005-V1-039": {
+  "en": {
+   "stem": "Shola forests are found in the",
+   "options": [
+    "Himalayas",
+    "Aravallis",
+    "Western Ghats",
+    "Sundarbans"
+   ],
+   "explanation": "They are evergreen patches in high valleys, with grassland around them."
+  },
+  "hi": {
+   "stem": "शोला वन कहाँ पाए जाते हैं?",
+   "options": [
+    "हिमालय",
+    "अरावली",
+    "पश्चिमी घाट",
+    "सुंदरबन"
+   ],
+   "explanation": "ये ऊँची घाटियों में घासभूमि से घिरे सदाबहार वन खंड हैं।"
+  },
+  "pa": {
+   "stem": "ਸ਼ੋਲਾ ਜੰਗਲ ਕਿੱਥੇ ਮਿਲਦੇ ਹਨ?",
+   "options": [
+    "ਹਿਮਾਲਿਆ",
+    "ਅਰਾਵਲੀ",
+    "ਪੱਛਮੀ ਘਾਟ",
+    "ਸੁੰਦਰਬਨ"
+   ],
+   "explanation": "ਇਹ ਉੱਚੀਆਂ ਘਾਟੀਆਂ ਵਿੱਚ ਘਾਹ ਦੇ ਮੈਦਾਨਾਂ ਨਾਲ ਘਿਰੇ ਸਦਾਬਹਾਰ ਜੰਗਲ ਹਨ।"
+  }
+ },
+ "ENV-CP005-V1-040": {
+  "en": {
+   "stem": "Which is the largest coral reef system in the world?",
+   "options": [
+    "Red Sea reefs",
+    "Lakshadweep reefs",
+    "Belize Barrier Reef",
+    "Great Barrier Reef"
+   ],
+   "explanation": "It lies off the coast of Queensland, Australia."
+  },
+  "hi": {
+   "stem": "विश्व का सबसे बड़ा प्रवाल भित्ति तंत्र कौन-सा है?",
+   "options": [
+    "लाल सागर की भित्तियाँ",
+    "लक्षद्वीप की भित्तियाँ",
+    "बेलीज बैरियर रीफ",
+    "ग्रेट बैरियर रीफ"
+   ],
+   "explanation": "यह ऑस्ट्रेलिया के क्वींसलैंड तट के पास है।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਮੂੰਗਾ ਚੱਟਾਨ ਤੰਤਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਲਾਲ ਸਾਗਰ ਦੀਆਂ ਰੀਫਾਂ",
+    "ਲਕਸ਼ਦੀਪ ਦੀਆਂ ਰੀਫਾਂ",
+    "ਬੇਲੀਜ਼ ਬੈਰੀਅਰ ਰੀਫ",
+    "ਗ੍ਰੇਟ ਬੈਰੀਅਰ ਰੀਫ"
+   ],
+   "explanation": "ਇਹ ਆਸਟ੍ਰੇਲੀਆ ਦੇ ਕੁਈਨਜ਼ਲੈਂਡ ਤੱਟ ਨੇੜੇ ਹੈ।"
+  }
+ },
+ "ENV-CP005-V1-041": {
+  "en": {
+   "stem": "What is the main cause of mass coral bleaching?",
+   "options": [
+    "Rise in sea temperature",
+    "Fall in sea level",
+    "Too many fish",
+    "Loss of tides"
+   ],
+   "explanation": "Heat stress makes corals push out the algae living in them."
+  },
+  "hi": {
+   "stem": "बड़े पैमाने पर प्रवाल विरंजन का मुख्य कारण क्या है?",
+   "options": [
+    "समुद्री तापमान में वृद्धि",
+    "समुद्र तल का गिरना",
+    "मछलियों की अधिकता",
+    "ज्वार का रुकना"
+   ],
+   "explanation": "ताप के तनाव से प्रवाल अपने भीतर के शैवाल को बाहर निकाल देते हैं।"
+  },
+  "pa": {
+   "stem": "ਵੱਡੇ ਪੱਧਰ ਉੱਤੇ ਮੂੰਗਿਆਂ ਦੇ ਚਿੱਟੇ ਪੈਣ (ਬਲੀਚਿੰਗ) ਦਾ ਮੁੱਖ ਕਾਰਨ ਕੀ ਹੈ?",
+   "options": [
+    "ਸਮੁੰਦਰ ਦਾ ਤਾਪਮਾਨ ਵਧਣਾ",
+    "ਸਮੁੰਦਰ ਦਾ ਪੱਧਰ ਘਟਣਾ",
+    "ਮੱਛੀਆਂ ਦਾ ਵੱਧ ਹੋਣਾ",
+    "ਜਵਾਰ-ਭਾਟੇ ਦਾ ਰੁਕਣਾ"
+   ],
+   "explanation": "ਗਰਮੀ ਦੇ ਦਬਾਅ ਨਾਲ ਮੂੰਗੇ ਆਪਣੇ ਅੰਦਰਲੀ ਐਲਗੀ ਬਾਹਰ ਕੱਢ ਦਿੰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP005-V1-042": {
+  "en": {
+   "stem": "Which type of forest covers the largest area in India?",
+   "options": [
+    "Tropical evergreen",
+    "Tropical deciduous",
+    "Mangrove",
+    "Alpine"
+   ],
+   "explanation": "They are also called monsoon forests. Sal and teak are the main trees."
+  },
+  "hi": {
+   "stem": "भारत में सर्वाधिक क्षेत्र में किस प्रकार के वन हैं?",
+   "options": [
+    "उष्णकटिबंधीय सदाबहार",
+    "उष्णकटिबंधीय पर्णपाती",
+    "मैंग्रोव",
+    "अल्पाइन"
+   ],
+   "explanation": "इन्हें मानसूनी वन भी कहते हैं। साल और सागौन मुख्य वृक्ष हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਖੇਤਰ ਵਿੱਚ ਕਿਸ ਕਿਸਮ ਦੇ ਜੰਗਲ ਹਨ?",
+   "options": [
+    "ਗਰਮ ਖੰਡੀ ਸਦਾਬਹਾਰ",
+    "ਗਰਮ ਖੰਡੀ ਪਤਝੜੀ",
+    "ਮੈਂਗਰੋਵ",
+    "ਐਲਪਾਈਨ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਨੂੰ ਮਾਨਸੂਨੀ ਜੰਗਲ ਵੀ ਕਹਿੰਦੇ ਹਨ। ਸਾਲ ਅਤੇ ਸਾਗਵਾਨ ਮੁੱਖ ਰੁੱਖ ਹਨ।"
+  }
+ },
+ "ENV-CP005-V1-043": {
+  "en": {
+   "stem": "Why is the soil of tropical rainforests poor in nutrients?",
+   "options": [
+    "There are no decomposers",
+    "The soil is frozen",
+    "Heavy rain washes them away",
+    "Leaves never fall"
+   ],
+   "explanation": "Most nutrients stay in the living plants, not in the soil."
+  },
+  "hi": {
+   "stem": "उष्णकटिबंधीय वर्षावनों की मिट्टी में पोषक तत्व कम क्यों होते हैं?",
+   "options": [
+    "वहाँ अपघटक नहीं होते",
+    "मिट्टी जमी रहती है",
+    "भारी वर्षा इन्हें बहा देती है",
+    "पत्तियाँ नहीं गिरतीं"
+   ],
+   "explanation": "अधिकांश पोषक तत्व मिट्टी में नहीं, जीवित पौधों में रहते हैं।"
+  },
+  "pa": {
+   "stem": "ਗਰਮ ਖੰਡੀ ਵਰਖਾ ਜੰਗਲਾਂ ਦੀ ਮਿੱਟੀ ਵਿੱਚ ਪੋਸ਼ਕ ਤੱਤ ਘੱਟ ਕਿਉਂ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "ਉੱਥੇ ਨਿਖੇੜਕ ਨਹੀਂ ਹੁੰਦੇ",
+    "ਮਿੱਟੀ ਜੰਮੀ ਰਹਿੰਦੀ ਹੈ",
+    "ਭਾਰੀ ਮੀਂਹ ਇਨ੍ਹਾਂ ਨੂੰ ਵਹਾ ਲੈਂਦਾ ਹੈ",
+    "ਪੱਤੇ ਨਹੀਂ ਡਿੱਗਦੇ"
+   ],
+   "explanation": "ਬਹੁਤੇ ਪੋਸ਼ਕ ਤੱਤ ਮਿੱਟੀ ਵਿੱਚ ਨਹੀਂ, ਜਿਊਂਦੇ ਪੌਦਿਆਂ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP005-V1-044": {
+  "en": {
+   "stem": "Which biome is the largest on land?",
+   "options": [
+    "Tundra",
+    "Savanna",
+    "Temperate grassland",
+    "Taiga"
+   ],
+   "explanation": "This belt of conifers runs across Canada, Scandinavia and Russia."
+  },
+  "hi": {
+   "stem": "स्थल का सबसे बड़ा बायोम कौन-सा है?",
+   "options": [
+    "टुंड्रा",
+    "सवाना",
+    "शीतोष्ण घासभूमि",
+    "टैगा"
+   ],
+   "explanation": "शंकुधारी वनों की यह पट्टी कनाडा, स्कैंडिनेविया और रूस में फैली है।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਬਾਇਓਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਟੁੰਡਰਾ",
+    "ਸਵਾਨਾ",
+    "ਸੀਤ-ਉਸ਼ਣ ਘਾਹ ਦੇ ਮੈਦਾਨ",
+    "ਟਾਈਗਾ"
+   ],
+   "explanation": "ਕੋਨ ਵਾਲੇ ਰੁੱਖਾਂ ਦੀ ਇਹ ਪੱਟੀ ਕੈਨੇਡਾ, ਸਕੈਂਡੀਨੇਵੀਆ ਅਤੇ ਰੂਸ ਵਿੱਚ ਫੈਲੀ ਹੈ।"
+  }
+ },
+ "ENV-CP006-V1-022": {
+  "en": {
+   "stem": "Who coined the word 'biodiversity' in 1985?",
+   "options": [
+    "E. O. Wilson",
+    "Walter G. Rosen",
+    "Norman Myers",
+    "Arthur Tansley"
+   ],
+   "explanation": "E. O. Wilson later made the term popular through his book."
+  },
+  "hi": {
+   "stem": "1985 में 'बायोडाइवर्सिटी' (जैव विविधता) शब्द किसने दिया?",
+   "options": [
+    "ई. ओ. विल्सन",
+    "वाल्टर जी. रोसेन",
+    "नॉर्मन मायर्स",
+    "आर्थर टैन्सले"
+   ],
+   "explanation": "बाद में ई. ओ. विल्सन ने अपनी पुस्तक से इस शब्द को लोकप्रिय बनाया।"
+  },
+  "pa": {
+   "stem": "1985 ਵਿੱਚ 'ਬਾਇਓਡਾਇਵਰਸਿਟੀ' (ਜੈਵ ਵਿਭਿੰਨਤਾ) ਸ਼ਬਦ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਈ. ਓ. ਵਿਲਸਨ",
+    "ਵਾਲਟਰ ਜੀ. ਰੋਜ਼ਨ",
+    "ਨੌਰਮਨ ਮਾਇਰਜ਼",
+    "ਆਰਥਰ ਟੈਂਸਲੇ"
+   ],
+   "explanation": "ਬਾਅਦ ਵਿੱਚ ਈ. ਓ. ਵਿਲਸਨ ਨੇ ਆਪਣੀ ਕਿਤਾਬ ਰਾਹੀਂ ਇਸ ਸ਼ਬਦ ਨੂੰ ਪ੍ਰਚਲਿਤ ਕੀਤਾ।"
+  }
+ },
+ "ENV-CP006-V1-028": {
+  "en": {
+   "stem": "Which invasive water plant is called the 'Terror of Bengal'?",
+   "options": [
+    "Lotus",
+    "Hydrilla",
+    "Azolla",
+    "Water hyacinth"
+   ],
+   "explanation": "It came from South America and chokes ponds and canals."
+  },
+  "hi": {
+   "stem": "किस आक्रामक जलीय पौधे को 'बंगाल का आतंक' कहते हैं?",
+   "options": [
+    "कमल",
+    "हाइड्रिला",
+    "एजोला",
+    "जलकुंभी"
+   ],
+   "explanation": "यह दक्षिण अमेरिका से आया और तालाबों तथा नहरों को ढक देता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਹਮਲਾਵਰ ਜਲ-ਪੌਦੇ ਨੂੰ 'ਬੰਗਾਲ ਦਾ ਆਤੰਕ' ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਕੰਵਲ",
+    "ਹਾਈਡ੍ਰਿਲਾ",
+    "ਅਜ਼ੋਲਾ",
+    "ਜਲ-ਕੁੰਭੀ"
+   ],
+   "explanation": "ਇਹ ਦੱਖਣੀ ਅਮਰੀਕਾ ਤੋਂ ਆਇਆ ਅਤੇ ਤਲਾਬਾਂ ਤੇ ਨਹਿਰਾਂ ਨੂੰ ਢੱਕ ਲੈਂਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP006-V1-032": {
+  "en": {
+   "stem": "Protecting a species that needs a large area also protects many others. Such a species is an",
+   "options": [
+    "indicator species",
+    "alien species",
+    "endemic species",
+    "umbrella species"
+   ],
+   "explanation": "The tiger is a common example."
+  },
+  "hi": {
+   "stem": "बड़े क्षेत्र की आवश्यकता वाली जिस प्रजाति को बचाने से अनेक अन्य प्रजातियाँ भी बचती हैं, वह क्या कहलाती है?",
+   "options": [
+    "सूचक प्रजाति",
+    "विदेशी प्रजाति",
+    "स्थानिक प्रजाति",
+    "अंब्रेला प्रजाति"
+   ],
+   "explanation": "बाघ इसका सामान्य उदाहरण है।"
+  },
+  "pa": {
+   "stem": "ਵੱਡੇ ਖੇਤਰ ਦੀ ਲੋੜ ਵਾਲੀ ਜਿਸ ਪ੍ਰਜਾਤੀ ਨੂੰ ਬਚਾਉਣ ਨਾਲ ਕਈ ਹੋਰ ਪ੍ਰਜਾਤੀਆਂ ਵੀ ਬਚਦੀਆਂ ਹਨ, ਉਹ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਸੂਚਕ ਪ੍ਰਜਾਤੀ",
+    "ਵਿਦੇਸ਼ੀ ਪ੍ਰਜਾਤੀ",
+    "ਸਥਾਨਕ ਪ੍ਰਜਾਤੀ",
+    "ਅੰਬਰੇਲਾ ਪ੍ਰਜਾਤੀ"
+   ],
+   "explanation": "ਬਾਘ ਇਸ ਦੀ ਆਮ ਉਦਾਹਰਨ ਹੈ।"
+  }
+ },
+ "ENV-CP006-V1-037": {
+  "en": {
+   "stem": "India is one of how many megadiverse countries?",
+   "options": [
+    "17",
+    "10",
+    "36",
+    "50"
+   ],
+   "explanation": "India has about 2.4% of the world's land but 7–8% of its recorded species."
+  },
+  "hi": {
+   "stem": "भारत कितने महाविविध (मेगाडाइवर्स) देशों में से एक है?",
+   "options": [
+    "17",
+    "10",
+    "36",
+    "50"
+   ],
+   "explanation": "भारत के पास विश्व की लगभग 2.4% भूमि, पर 7–8% अभिलिखित प्रजातियाँ हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਕਿੰਨੇ ਮਹਾਂ-ਵਿਭਿੰਨਤਾ (ਮੈਗਾਡਾਇਵਰਸ) ਵਾਲੇ ਦੇਸ਼ਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ?",
+   "options": [
+    "17",
+    "10",
+    "36",
+    "50"
+   ],
+   "explanation": "ਭਾਰਤ ਕੋਲ ਦੁਨੀਆ ਦੀ ਲਗਭਗ 2.4% ਜ਼ਮੀਨ, ਪਰ 7–8% ਦਰਜ ਪ੍ਰਜਾਤੀਆਂ ਹਨ।"
+  }
+ },
+ "ENV-CP006-V1-038": {
+  "en": {
+   "stem": "The lion-tailed macaque is endemic to the",
+   "options": [
+    "Himalayas",
+    "Western Ghats",
+    "Sundarbans",
+    "Thar Desert"
+   ],
+   "explanation": "It lives in the evergreen forests of Karnataka, Kerala and Tamil Nadu."
+  },
+  "hi": {
+   "stem": "शेर-पूँछ बंदर (लायन-टेल्ड मकाक) कहाँ की स्थानिक प्रजाति है?",
+   "options": [
+    "हिमालय",
+    "पश्चिमी घाट",
+    "सुंदरबन",
+    "थार मरुस्थल"
+   ],
+   "explanation": "यह कर्नाटक, केरल और तमिलनाडु के सदाबहार वनों में रहता है।"
+  },
+  "pa": {
+   "stem": "ਸ਼ੇਰ-ਪੂਛ ਬਾਂਦਰ (ਲਾਇਨ-ਟੇਲਡ ਮਕਾਕ) ਕਿੱਥੋਂ ਦੀ ਸਥਾਨਕ ਪ੍ਰਜਾਤੀ ਹੈ?",
+   "options": [
+    "ਹਿਮਾਲਿਆ",
+    "ਪੱਛਮੀ ਘਾਟ",
+    "ਸੁੰਦਰਬਨ",
+    "ਥਾਰ ਮਾਰੂਥਲ"
+   ],
+   "explanation": "ਇਹ ਕਰਨਾਟਕ, ਕੇਰਲ ਅਤੇ ਤਾਮਿਲਨਾਡੂ ਦੇ ਸਦਾਬਹਾਰ ਜੰਗਲਾਂ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP006-V1-039": {
+  "en": {
+   "stem": "The International Day for Biological Diversity is observed on",
+   "options": [
+    "5 June",
+    "22 April",
+    "22 May",
+    "3 March"
+   ],
+   "explanation": "3 March is World Wildlife Day."
+  },
+  "hi": {
+   "stem": "अंतरराष्ट्रीय जैव विविधता दिवस कब मनाया जाता है?",
+   "options": [
+    "5 जून",
+    "22 अप्रैल",
+    "22 मई",
+    "3 मार्च"
+   ],
+   "explanation": "3 मार्च विश्व वन्यजीव दिवस है।"
+  },
+  "pa": {
+   "stem": "ਕੌਮਾਂਤਰੀ ਜੈਵ ਵਿਭਿੰਨਤਾ ਦਿਵਸ ਕਦੋਂ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "5 ਜੂਨ",
+    "22 ਅਪ੍ਰੈਲ",
+    "22 ਮਈ",
+    "3 ਮਾਰਚ"
+   ],
+   "explanation": "3 ਮਾਰਚ ਵਿਸ਼ਵ ਜੰਗਲੀ ਜੀਵ ਦਿਵਸ ਹੈ।"
+  }
+ },
+ "ENV-CP006-V1-040": {
+  "en": {
+   "stem": "Which of these plants is an invasive alien species in India?",
+   "options": [
+    "Neem",
+    "Banyan",
+    "Sal",
+    "Lantana camara"
+   ],
+   "explanation": "It came from tropical America and has spread through many Indian forests."
+  },
+  "hi": {
+   "stem": "इनमें से भारत की आक्रामक विदेशी पादप प्रजाति कौन-सी है?",
+   "options": [
+    "नीम",
+    "बरगद",
+    "साल",
+    "लैंटाना कैमरा"
+   ],
+   "explanation": "यह उष्णकटिबंधीय अमेरिका से आया और अनेक भारतीय वनों में फैल गया है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਭਾਰਤ ਦੀ ਹਮਲਾਵਰ ਵਿਦੇਸ਼ੀ ਪੌਦਾ ਪ੍ਰਜਾਤੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਨਿੰਮ",
+    "ਬੋਹੜ",
+    "ਸਾਲ",
+    "ਲੈਂਟਾਨਾ ਕੈਮਰਾ"
+   ],
+   "explanation": "ਇਹ ਗਰਮ ਖੰਡੀ ਅਮਰੀਕਾ ਤੋਂ ਆਇਆ ਅਤੇ ਭਾਰਤ ਦੇ ਕਈ ਜੰਗਲਾਂ ਵਿੱਚ ਫੈਲ ਗਿਆ ਹੈ।"
+  }
+ },
+ "ENV-CP006-V1-041": {
+  "en": {
+   "stem": "Diversity of species within a single habitat is called",
+   "options": [
+    "alpha diversity",
+    "beta diversity",
+    "gamma diversity",
+    "genetic diversity"
+   ],
+   "explanation": "Beta diversity compares two habitats and gamma diversity covers a whole region."
+  },
+  "hi": {
+   "stem": "एक ही आवास के भीतर प्रजातियों की विविधता क्या कहलाती है?",
+   "options": [
+    "अल्फा विविधता",
+    "बीटा विविधता",
+    "गामा विविधता",
+    "आनुवंशिक विविधता"
+   ],
+   "explanation": "बीटा विविधता दो आवासों की तुलना है और गामा विविधता पूरे क्षेत्र की।"
+  },
+  "pa": {
+   "stem": "ਇੱਕੋ ਨਿਵਾਸ ਸਥਾਨ ਦੇ ਅੰਦਰ ਪ੍ਰਜਾਤੀਆਂ ਦੀ ਵਿਭਿੰਨਤਾ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਅਲਫਾ ਵਿਭਿੰਨਤਾ",
+    "ਬੀਟਾ ਵਿਭਿੰਨਤਾ",
+    "ਗਾਮਾ ਵਿਭਿੰਨਤਾ",
+    "ਜੈਨੇਟਿਕ ਵਿਭਿੰਨਤਾ"
+   ],
+   "explanation": "ਬੀਟਾ ਵਿਭਿੰਨਤਾ ਦੋ ਨਿਵਾਸ ਸਥਾਨਾਂ ਦੀ ਤੁਲਨਾ ਹੈ ਅਤੇ ਗਾਮਾ ਵਿਭਿੰਨਤਾ ਪੂਰੇ ਖੇਤਰ ਦੀ।"
+  }
+ },
+ "ENV-CP006-V1-042": {
+  "en": {
+   "stem": "Which is the most important cause of species loss in the world today?",
+   "options": [
+    "Natural floods",
+    "Habitat loss",
+    "Volcanoes",
+    "Seed dispersal"
+   ],
+   "explanation": "Other causes are over-use, alien species and pollution."
+  },
+  "hi": {
+   "stem": "आज विश्व में प्रजातियों के लुप्त होने का सबसे प्रमुख कारण क्या है?",
+   "options": [
+    "प्राकृतिक बाढ़",
+    "आवास का नष्ट होना",
+    "ज्वालामुखी",
+    "बीज प्रकीर्णन"
+   ],
+   "explanation": "अन्य कारण अति-दोहन, विदेशी प्रजातियाँ और प्रदूषण हैं।"
+  },
+  "pa": {
+   "stem": "ਅੱਜ ਦੁਨੀਆ ਵਿੱਚ ਪ੍ਰਜਾਤੀਆਂ ਦੇ ਲੁਪਤ ਹੋਣ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਕਾਰਨ ਕੀ ਹੈ?",
+   "options": [
+    "ਕੁਦਰਤੀ ਹੜ੍ਹ",
+    "ਨਿਵਾਸ ਸਥਾਨ ਦਾ ਨਸ਼ਟ ਹੋਣਾ",
+    "ਜਵਾਲਾਮੁਖੀ",
+    "ਬੀਜਾਂ ਦਾ ਖਿਲਾਰ"
+   ],
+   "explanation": "ਹੋਰ ਕਾਰਨ ਲੋੜੋਂ ਵੱਧ ਵਰਤੋਂ, ਵਿਦੇਸ਼ੀ ਪ੍ਰਜਾਤੀਆਂ ਅਤੇ ਪ੍ਰਦੂਸ਼ਣ ਹਨ।"
+  }
+ },
+ "ENV-CP006-V1-043": {
+  "en": {
+   "stem": "As we move from the equator towards the poles, the number of species generally",
+   "options": [
+    "increases",
+    "stays the same",
+    "decreases",
+    "first falls and then rises"
+   ],
+   "explanation": "The tropics are warm, wet and stable, so they have the most species."
+  },
+  "hi": {
+   "stem": "विषुवत रेखा से ध्रुवों की ओर जाने पर प्रजातियों की संख्या सामान्यतः कैसे बदलती है?",
+   "options": [
+    "बढ़ती है",
+    "समान रहती है",
+    "घटती है",
+    "पहले घटती, फिर बढ़ती है"
+   ],
+   "explanation": "उष्णकटिबंध गर्म, नम और स्थिर हैं, इसलिए वहाँ सर्वाधिक प्रजातियाँ हैं।"
+  },
+  "pa": {
+   "stem": "ਭੂ-ਮੱਧ ਰੇਖਾ ਤੋਂ ਧਰੁਵਾਂ ਵੱਲ ਜਾਣ ਉੱਤੇ ਪ੍ਰਜਾਤੀਆਂ ਦੀ ਗਿਣਤੀ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਵੇਂ ਬਦਲਦੀ ਹੈ?",
+   "options": [
+    "ਵਧਦੀ ਹੈ",
+    "ਇੱਕੋ ਜਿਹੀ ਰਹਿੰਦੀ ਹੈ",
+    "ਘਟਦੀ ਹੈ",
+    "ਪਹਿਲਾਂ ਘਟਦੀ, ਫਿਰ ਵਧਦੀ ਹੈ"
+   ],
+   "explanation": "ਗਰਮ ਖੰਡ ਨਿੱਘੇ, ਸਿੱਲ੍ਹੇ ਅਤੇ ਸਥਿਰ ਹਨ, ਇਸ ਲਈ ਉੱਥੇ ਸਭ ਤੋਂ ਵੱਧ ਪ੍ਰਜਾਤੀਆਂ ਹਨ।"
+  }
+ },
+ "ENV-CP006-V1-044": {
+  "en": {
+   "stem": "The Nile perch introduced into which lake wiped out many native cichlid fishes?",
+   "options": [
+    "Lake Baikal",
+    "Lake Superior",
+    "Lake Titicaca",
+    "Lake Victoria"
+   ],
+   "explanation": "It is a well-known example of harm by an alien species."
+  },
+  "hi": {
+   "stem": "किस झील में लाई गई नील पर्च मछली से अनेक देशी सिक्लिड मछलियाँ लुप्त हो गईं?",
+   "options": [
+    "बैकाल झील",
+    "सुपीरियर झील",
+    "टिटिकाका झील",
+    "विक्टोरिया झील"
+   ],
+   "explanation": "यह विदेशी प्रजाति से हानि का प्रसिद्ध उदाहरण है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਝੀਲ ਵਿੱਚ ਲਿਆਂਦੀ ਗਈ ਨਾਈਲ ਪਰਚ ਮੱਛੀ ਨਾਲ ਕਈ ਦੇਸੀ ਸਿਕਲਿਡ ਮੱਛੀਆਂ ਲੁਪਤ ਹੋ ਗਈਆਂ?",
+   "options": [
+    "ਬੈਕਾਲ ਝੀਲ",
+    "ਸੁਪੀਰੀਅਰ ਝੀਲ",
+    "ਟਿਟੀਕਾਕਾ ਝੀਲ",
+    "ਵਿਕਟੋਰੀਆ ਝੀਲ"
+   ],
+   "explanation": "ਇਹ ਵਿਦੇਸ਼ੀ ਪ੍ਰਜਾਤੀ ਨਾਲ ਹੋਏ ਨੁਕਸਾਨ ਦੀ ਪ੍ਰਸਿੱਧ ਉਦਾਹਰਨ ਹੈ।"
+  }
+ },
+ "ENV-CP006-V1-047": {
+  "en": {
+   "stem": "Which is India's national aquatic animal?",
+   "options": [
+    "Gharial",
+    "Olive ridley turtle",
+    "Ganges river dolphin",
+    "Dugong"
+   ],
+   "explanation": "It was declared in 2009. The elephant is the national heritage animal."
+  },
+  "hi": {
+   "stem": "भारत का राष्ट्रीय जलीय जीव कौन-सा है?",
+   "options": [
+    "घड़ियाल",
+    "ऑलिव रिडले कछुआ",
+    "गंगा डॉल्फिन",
+    "डुगोंग"
+   ],
+   "explanation": "इसे 2009 में घोषित किया गया। हाथी राष्ट्रीय धरोहर पशु है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦਾ ਰਾਸ਼ਟਰੀ ਜਲ-ਜੀਵ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਘੜਿਆਲ",
+    "ਓਲਿਵ ਰਿਡਲੇ ਕੱਛੂ",
+    "ਗੰਗਾ ਡੌਲਫਿਨ",
+    "ਡੁਗੌਂਗ"
+   ],
+   "explanation": "ਇਹ 2009 ਵਿੱਚ ਐਲਾਨਿਆ ਗਿਆ। ਹਾਥੀ ਰਾਸ਼ਟਰੀ ਵਿਰਾਸਤੀ ਪਸ਼ੂ ਹੈ।"
+  }
+ },
+ "ENV-CP007-V2-019": {
+  "en": {
+   "stem": "Who gave the concept of biodiversity hotspots in 1988?",
+   "options": [
+    "E. O. Wilson",
+    "Walter Rosen",
+    "Norman Myers",
+    "Paul Ehrlich"
+   ],
+   "explanation": "He was a British ecologist."
+  },
+  "hi": {
+   "stem": "1988 में जैव विविधता हॉटस्पॉट की अवधारणा किसने दी?",
+   "options": [
+    "ई. ओ. विल्सन",
+    "वाल्टर रोसेन",
+    "नॉर्मन मायर्स",
+    "पॉल एर्लिक"
+   ],
+   "explanation": "वे ब्रिटिश पारिस्थितिकीविद् थे।"
+  },
+  "pa": {
+   "stem": "1988 ਵਿੱਚ ਜੈਵ ਵਿਭਿੰਨਤਾ ਹਾਟਸਪਾਟ ਦਾ ਵਿਚਾਰ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਈ. ਓ. ਵਿਲਸਨ",
+    "ਵਾਲਟਰ ਰੋਜ਼ਨ",
+    "ਨੌਰਮਨ ਮਾਇਰਜ਼",
+    "ਪਾਲ ਅਰਲਿਕ"
+   ],
+   "explanation": "ਉਹ ਬਰਤਾਨਵੀ ਪਰਿਸਥਿਤਿਕੀ ਵਿਗਿਆਨੀ ਸਨ।"
+  }
+ },
+ "ENV-CP007-V2-024": {
+  "en": {
+   "stem": "How many biodiversity hotspots are recognised in the world?",
+   "options": [
+    "17",
+    "25",
+    "50",
+    "36"
+   ],
+   "explanation": "Four of them extend into India."
+  },
+  "hi": {
+   "stem": "विश्व में कितने जैव विविधता हॉटस्पॉट मान्य हैं?",
+   "options": [
+    "17",
+    "25",
+    "50",
+    "36"
+   ],
+   "explanation": "इनमें से चार भारत तक फैले हैं।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਵਿੱਚ ਕਿੰਨੇ ਜੈਵ ਵਿਭਿੰਨਤਾ ਹਾਟਸਪਾਟ ਮੰਨੇ ਗਏ ਹਨ?",
+   "options": [
+    "17",
+    "25",
+    "50",
+    "36"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਚਾਰ ਭਾਰਤ ਤੱਕ ਫੈਲੇ ਹਨ।"
+  }
+ },
+ "ENV-CP007-V2-028": {
+  "en": {
+   "stem": "In which year were the Western Ghats made a UNESCO World Heritage Site?",
+   "options": [
+    "1987",
+    "2002",
+    "2020",
+    "2012"
+   ],
+   "explanation": "The site has 39 separate parts in Kerala, Karnataka, Tamil Nadu and Maharashtra."
+  },
+  "hi": {
+   "stem": "पश्चिमी घाट को यूनेस्को विश्व धरोहर स्थल कब बनाया गया?",
+   "options": [
+    "1987",
+    "2002",
+    "2020",
+    "2012"
+   ],
+   "explanation": "इस स्थल के केरल, कर्नाटक, तमिलनाडु और महाराष्ट्र में 39 अलग भाग हैं।"
+  },
+  "pa": {
+   "stem": "ਪੱਛਮੀ ਘਾਟ ਨੂੰ ਯੂਨੈਸਕੋ ਵਿਸ਼ਵ ਵਿਰਾਸਤ ਸਥਾਨ ਕਦੋਂ ਬਣਾਇਆ ਗਿਆ?",
+   "options": [
+    "1987",
+    "2002",
+    "2020",
+    "2012"
+   ],
+   "explanation": "ਇਸ ਸਥਾਨ ਦੇ ਕੇਰਲ, ਕਰਨਾਟਕ, ਤਾਮਿਲਨਾਡੂ ਅਤੇ ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ 39 ਵੱਖਰੇ ਹਿੱਸੇ ਹਨ।"
+  }
+ },
+ "ENV-CP007-V2-031": {
+  "en": {
+   "stem": "The Andaman Islands belong to which biodiversity hotspot?",
+   "options": [
+    "Sundaland",
+    "Himalaya",
+    "Indo-Burma",
+    "Western Ghats–Sri Lanka"
+   ],
+   "explanation": "The Nicobar Islands, farther south, belong to Sundaland."
+  },
+  "hi": {
+   "stem": "अंडमान द्वीप समूह किस जैव विविधता हॉटस्पॉट में आता है?",
+   "options": [
+    "सुंडालैंड",
+    "हिमालय",
+    "इंडो-बर्मा",
+    "पश्चिमी घाट–श्रीलंका"
+   ],
+   "explanation": "और दक्षिण में स्थित निकोबार द्वीप समूह सुंडालैंड में आता है।"
+  },
+  "pa": {
+   "stem": "ਅੰਡੇਮਾਨ ਟਾਪੂ ਕਿਸ ਜੈਵ ਵਿਭਿੰਨਤਾ ਹਾਟਸਪਾਟ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਸੁੰਡਾਲੈਂਡ",
+    "ਹਿਮਾਲਿਆ",
+    "ਇੰਡੋ-ਬਰਮਾ",
+    "ਪੱਛਮੀ ਘਾਟ–ਸ੍ਰੀਲੰਕਾ"
+   ],
+   "explanation": "ਹੋਰ ਦੱਖਣ ਵੱਲ ਪੈਂਦੇ ਨਿਕੋਬਾਰ ਟਾਪੂ ਸੁੰਡਾਲੈਂਡ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP007-V2-035": {
+  "en": {
+   "stem": "Kaas Plateau, famous for its wild flowers, is in which State?",
+   "options": [
+    "Kerala",
+    "Assam",
+    "Maharashtra",
+    "Uttarakhand"
+   ],
+   "explanation": "It is near Satara in the Western Ghats."
+  },
+  "hi": {
+   "stem": "जंगली फूलों के लिए प्रसिद्ध कास पठार किस राज्य में है?",
+   "options": [
+    "केरल",
+    "असम",
+    "महाराष्ट्र",
+    "उत्तराखंड"
+   ],
+   "explanation": "यह पश्चिमी घाट में सतारा के पास है।"
+  },
+  "pa": {
+   "stem": "ਜੰਗਲੀ ਫੁੱਲਾਂ ਲਈ ਪ੍ਰਸਿੱਧ ਕਾਸ ਪਠਾਰ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਕੇਰਲ",
+    "ਅਸਾਮ",
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਉੱਤਰਾਖੰਡ"
+   ],
+   "explanation": "ਇਹ ਪੱਛਮੀ ਘਾਟ ਵਿੱਚ ਸਤਾਰਾ ਨੇੜੇ ਹੈ।"
+  }
+ },
+ "ENV-CP007-V2-036": {
+  "en": {
+   "stem": "The Nilgiri tahr, a mountain goat of the Western Ghats, is the State animal of",
+   "options": [
+    "Kerala",
+    "Karnataka",
+    "Goa",
+    "Tamil Nadu"
+   ],
+   "explanation": "Eravikulam National Park in Kerala has its largest population."
+  },
+  "hi": {
+   "stem": "पश्चिमी घाट का पर्वतीय बकरा नीलगिरि तहर किस राज्य का राज्य पशु है?",
+   "options": [
+    "केरल",
+    "कर्नाटक",
+    "गोवा",
+    "तमिलनाडु"
+   ],
+   "explanation": "इसकी सबसे बड़ी आबादी केरल के एराविकुलम राष्ट्रीय उद्यान में है।"
+  },
+  "pa": {
+   "stem": "ਪੱਛਮੀ ਘਾਟ ਦੀ ਪਹਾੜੀ ਬੱਕਰੀ ਨੀਲਗਿਰੀ ਤਾਹਰ ਕਿਸ ਰਾਜ ਦਾ ਰਾਜ ਪਸ਼ੂ ਹੈ?",
+   "options": [
+    "ਕੇਰਲ",
+    "ਕਰਨਾਟਕ",
+    "ਗੋਆ",
+    "ਤਾਮਿਲਨਾਡੂ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਅਬਾਦੀ ਕੇਰਲ ਦੇ ਏਰਾਵਿਕੁਲਮ ਨੈਸ਼ਨਲ ਪਾਰਕ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "ENV-CP007-V2-040": {
+  "en": {
+   "stem": "Together, the world's hotspots now cover about what share of the Earth's land?",
+   "options": [
+    "10%",
+    "25%",
+    "40%",
+    "2.5%"
+   ],
+   "explanation": "This small area holds more than half of all plant species as endemics."
+  },
+  "hi": {
+   "stem": "विश्व के सभी हॉटस्पॉट मिलकर अब पृथ्वी की लगभग कितनी भूमि पर हैं?",
+   "options": [
+    "10%",
+    "25%",
+    "40%",
+    "2.5%"
+   ],
+   "explanation": "इस छोटे क्षेत्र में आधे से अधिक पादप प्रजातियाँ स्थानिक रूप से मिलती हैं।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਦੇ ਸਾਰੇ ਹਾਟਸਪਾਟ ਮਿਲ ਕੇ ਹੁਣ ਧਰਤੀ ਦੀ ਲਗਭਗ ਕਿੰਨੀ ਜ਼ਮੀਨ ਉੱਤੇ ਹਨ?",
+   "options": [
+    "10%",
+    "25%",
+    "40%",
+    "2.5%"
+   ],
+   "explanation": "ਇਸ ਛੋਟੇ ਖੇਤਰ ਵਿੱਚ ਅੱਧੀਆਂ ਤੋਂ ਵੱਧ ਪੌਦਾ ਪ੍ਰਜਾਤੀਆਂ ਸਥਾਨਕ ਰੂਪ ਵਿੱਚ ਮਿਲਦੀਆਂ ਹਨ।"
+  }
+ },
+ "ENV-CP007-V2-041": {
+  "en": {
+   "stem": "Who headed the Western Ghats Ecology Expert Panel (2010–11)?",
+   "options": [
+    "Madhav Gadgil",
+    "K. Kasturirangan",
+    "Salim Ali",
+    "Sunita Narain"
+   ],
+   "explanation": "K. Kasturirangan headed the later High Level Working Group."
+  },
+  "hi": {
+   "stem": "पश्चिमी घाट पारिस्थितिकी विशेषज्ञ पैनल (2010–11) के अध्यक्ष कौन थे?",
+   "options": [
+    "माधव गाडगिल",
+    "के. कस्तूरीरंगन",
+    "सालिम अली",
+    "सुनीता नारायण"
+   ],
+   "explanation": "बाद के उच्च स्तरीय कार्य समूह के अध्यक्ष के. कस्तूरीरंगन थे।"
+  },
+  "pa": {
+   "stem": "ਪੱਛਮੀ ਘਾਟ ਪਰਿਸਥਿਤਿਕੀ ਮਾਹਿਰ ਪੈਨਲ (2010–11) ਦੇ ਮੁਖੀ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਮਾਧਵ ਗਾਡਗਿਲ",
+    "ਕੇ. ਕਸਤੂਰੀਰੰਗਨ",
+    "ਸਾਲਿਮ ਅਲੀ",
+    "ਸੁਨੀਤਾ ਨਾਰਾਇਣ"
+   ],
+   "explanation": "ਬਾਅਦ ਦੇ ਉੱਚ ਪੱਧਰੀ ਕਾਰਜ ਸਮੂਹ ਦੇ ਮੁਖੀ ਕੇ. ਕਸਤੂਰੀਰੰਗਨ ਸਨ।"
+  }
+ },
+ "ENV-CP007-V2-044": {
+  "en": {
+   "stem": "Through how many States do the Western Ghats run?",
+   "options": [
+    "Three",
+    "Four",
+    "Eight",
+    "Six"
+   ],
+   "explanation": "Gujarat, Maharashtra, Goa, Karnataka, Kerala and Tamil Nadu."
+  },
+  "hi": {
+   "stem": "पश्चिमी घाट कितने राज्यों से होकर गुजरता है?",
+   "options": [
+    "तीन",
+    "चार",
+    "आठ",
+    "छह"
+   ],
+   "explanation": "गुजरात, महाराष्ट्र, गोवा, कर्नाटक, केरल और तमिलनाडु।"
+  },
+  "pa": {
+   "stem": "ਪੱਛਮੀ ਘਾਟ ਕਿੰਨੇ ਰਾਜਾਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ?",
+   "options": [
+    "ਤਿੰਨ",
+    "ਚਾਰ",
+    "ਅੱਠ",
+    "ਛੇ"
+   ],
+   "explanation": "ਗੁਜਰਾਤ, ਮਹਾਰਾਸ਼ਟਰ, ਗੋਆ, ਕਰਨਾਟਕ, ਕੇਰਲ ਅਤੇ ਤਾਮਿਲਨਾਡੂ।"
+  }
+ },
+ "ENV-CP007-V2-045": {
+  "en": {
+   "stem": "Which organisation maintains the list of global biodiversity hotspots with its partners?",
+   "options": [
+    "Conservation International",
+    "World Trade Organization",
+    "Greenpeace",
+    "Red Cross"
+   ],
+   "explanation": "It adopted Myers' hotspot idea in 1989 and is based in the USA."
+  },
+  "hi": {
+   "stem": "वैश्विक जैव विविधता हॉटस्पॉट की सूची अपने सहयोगियों के साथ कौन-सा संगठन रखता है?",
+   "options": [
+    "कंजर्वेशन इंटरनेशनल",
+    "विश्व व्यापार संगठन",
+    "ग्रीनपीस",
+    "रेड क्रॉस"
+   ],
+   "explanation": "इसने 1989 में मायर्स का हॉटस्पॉट विचार अपनाया। यह अमेरिका में स्थित है।"
+  },
+  "pa": {
+   "stem": "ਵਿਸ਼ਵ ਦੇ ਜੈਵ ਵਿਭਿੰਨਤਾ ਹਾਟਸਪਾਟਾਂ ਦੀ ਸੂਚੀ ਆਪਣੇ ਸਾਥੀਆਂ ਨਾਲ ਕਿਹੜੀ ਸੰਸਥਾ ਰੱਖਦੀ ਹੈ?",
+   "options": [
+    "ਕੰਜ਼ਰਵੇਸ਼ਨ ਇੰਟਰਨੈਸ਼ਨਲ",
+    "ਵਿਸ਼ਵ ਵਪਾਰ ਸੰਗਠਨ",
+    "ਗ੍ਰੀਨਪੀਸ",
+    "ਰੈੱਡ ਕਰਾਸ"
+   ],
+   "explanation": "ਇਸ ਨੇ 1989 ਵਿੱਚ ਮਾਇਰਜ਼ ਦਾ ਹਾਟਸਪਾਟ ਵਿਚਾਰ ਅਪਣਾਇਆ। ਇਹ ਅਮਰੀਕਾ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "ENV-CP007-V2-047": {
+  "en": {
+   "stem": "The red panda is found in which hotspot region of India?",
+   "options": [
+    "Western Ghats",
+    "Nicobar Islands",
+    "Eastern Himalaya",
+    "Thar Desert"
+   ],
+   "explanation": "It is the State animal of Sikkim and lives in cool bamboo forests."
+  },
+  "hi": {
+   "stem": "लाल पांडा भारत के किस हॉटस्पॉट क्षेत्र में पाया जाता है?",
+   "options": [
+    "पश्चिमी घाट",
+    "निकोबार द्वीप समूह",
+    "पूर्वी हिमालय",
+    "थार मरुस्थल"
+   ],
+   "explanation": "यह सिक्किम का राज्य पशु है और ठंडे बाँस वनों में रहता है।"
+  },
+  "pa": {
+   "stem": "ਲਾਲ ਪਾਂਡਾ ਭਾਰਤ ਦੇ ਕਿਸ ਹਾਟਸਪਾਟ ਖੇਤਰ ਵਿੱਚ ਮਿਲਦਾ ਹੈ?",
+   "options": [
+    "ਪੱਛਮੀ ਘਾਟ",
+    "ਨਿਕੋਬਾਰ ਟਾਪੂ",
+    "ਪੂਰਬੀ ਹਿਮਾਲਿਆ",
+    "ਥਾਰ ਮਾਰੂਥਲ"
+   ],
+   "explanation": "ਇਹ ਸਿੱਕਮ ਦਾ ਰਾਜ ਪਸ਼ੂ ਹੈ ਅਤੇ ਠੰਢੇ ਬਾਂਸ ਦੇ ਜੰਗਲਾਂ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP007-V2-048": {
+  "en": {
+   "stem": "Namdapha National Park, in the Eastern Himalayan region, is in",
+   "options": [
+    "Sikkim",
+    "Assam",
+    "Himachal Pradesh",
+    "Arunachal Pradesh"
+   ],
+   "explanation": "It has four big cats: tiger, leopard, snow leopard and clouded leopard."
+  },
+  "hi": {
+   "stem": "पूर्वी हिमालयी क्षेत्र का नामदफा राष्ट्रीय उद्यान कहाँ है?",
+   "options": [
+    "सिक्किम",
+    "असम",
+    "हिमाचल प्रदेश",
+    "अरुणाचल प्रदेश"
+   ],
+   "explanation": "यहाँ चार बड़ी बिल्लियाँ हैं: बाघ, तेंदुआ, हिम तेंदुआ और धूमिल तेंदुआ।"
+  },
+  "pa": {
+   "stem": "ਪੂਰਬੀ ਹਿਮਾਲਿਆ ਖੇਤਰ ਦਾ ਨਾਮਦਾਫਾ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਸਿੱਕਮ",
+    "ਅਸਾਮ",
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇੱਥੇ ਚਾਰ ਵੱਡੀਆਂ ਬਿੱਲੀਆਂ ਹਨ: ਬਾਘ, ਤੇਂਦੂਆ, ਬਰਫ਼ੀਲਾ ਤੇਂਦੂਆ ਅਤੇ ਧੱਬੇਦਾਰ (ਕਲਾਊਡਿਡ) ਤੇਂਦੂਆ।"
+  }
+ }
+}

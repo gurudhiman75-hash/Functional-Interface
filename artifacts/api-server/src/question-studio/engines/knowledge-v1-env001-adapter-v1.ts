@@ -1,4 +1,5 @@
 import { deterministicShuffle } from "../../knowledge-v1/deterministic";
+import { applyEnvEditorialV1 } from "../../knowledge-v1/environment-ecology/env-001-editorial-corrections-v1";
 import * as envLocalization from "../../knowledge-v1/environment-ecology/localization-v1/env-localization-generator-v1";
 import type {
   EnvLocaleV1,
@@ -36,7 +37,7 @@ const locales: Record<EnvLocaleV1, string> = {
 };
 
 function materialize(locale: EnvLocaleV1): readonly EnvLocalizedQuestionV1[] {
-  return Object.freeze(generators.flatMap((generate) => generate(locale)));
+  return Object.freeze(generators.flatMap((generate) => generate(locale)).map(applyEnvEditorialV1));
 }
 
 const corpusByLanguage: Readonly<Record<EnvLocaleV1, readonly EnvLocalizedQuestionV1[]>> =
