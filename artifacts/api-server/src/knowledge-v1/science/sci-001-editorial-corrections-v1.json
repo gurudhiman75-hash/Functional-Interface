@@ -4094,5 +4094,3621 @@
    ],
    "explanation": "ਦਬਾਅ ਨਾਲ ਬਰਫ਼ ਦਾ ਪਿਘਲਣ ਅੰਕ ਘਟਦਾ ਹੈ। ਇਸੇ ਕਰਕੇ ਦਬਾਉਣ ਉੱਤੇ ਬਰਫ਼ ਦੇ ਦੋ ਟੁਕੜੇ ਜੁੜ ਜਾਂਦੇ ਹਨ।"
   }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A01-A20": {
+  "en": {
+   "stem": "In humans, sound is produced by the vibration of the",
+   "options": [
+    "tongue",
+    "windpipe",
+    "vocal cords",
+    "lungs"
+   ],
+   "explanation": "The vocal cords lie in the larynx, and air from the lungs makes them vibrate."
+  },
+  "hi": {
+   "stem": "मनुष्य में ध्वनि किसके कंपन से उत्पन्न होती है?",
+   "options": [
+    "जीभ",
+    "श्वासनली",
+    "वाक् तंतु",
+    "फेफड़े"
+   ],
+   "explanation": "वाक् तंतु कंठ में होते हैं और फेफड़ों से आती वायु उन्हें कंपित करती है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖ ਵਿੱਚ ਧੁਨੀ ਕਿਸ ਦੇ ਕੰਪਨ ਨਾਲ ਪੈਦਾ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਜੀਭ",
+    "ਸਾਹ ਨਲੀ",
+    "ਸੁਰ ਤੰਦਾਂ",
+    "ਫੇਫੜੇ"
+   ],
+   "explanation": "ਸੁਰ ਤੰਦਾਂ ਕੰਠ ਵਿੱਚ ਹੁੰਦੀਆਂ ਹਨ ਅਤੇ ਫੇਫੜਿਆਂ ਤੋਂ ਆਉਂਦੀ ਹਵਾ ਉਨ੍ਹਾਂ ਨੂੰ ਕੰਬਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A01-A23": {
+  "en": {
+   "stem": "In a flute, sound is produced by the vibration of the",
+   "options": [
+    "wooden body",
+    "air column",
+    "player's fingers",
+    "stretched strings"
+   ],
+   "explanation": "Blowing sets the air inside the flute vibrating. In a sitar, strings vibrate; in a tabla, a stretched membrane."
+  },
+  "hi": {
+   "stem": "बाँसुरी में ध्वनि किसके कंपन से उत्पन्न होती है?",
+   "options": [
+    "लकड़ी का ढाँचा",
+    "वायु स्तंभ",
+    "वादक की उँगलियाँ",
+    "तने हुए तार"
+   ],
+   "explanation": "फूँकने से बाँसुरी के अंदर की वायु कंपन करती है। सितार में तार और तबले में तनी हुई झिल्ली कंपन करती है।"
+  },
+  "pa": {
+   "stem": "ਬੰਸਰੀ ਵਿੱਚ ਧੁਨੀ ਕਿਸ ਦੇ ਕੰਪਨ ਨਾਲ ਪੈਦਾ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਲੱਕੜ ਦਾ ਢਾਂਚਾ",
+    "ਹਵਾ ਦਾ ਥੰਮ੍ਹ",
+    "ਵਜਾਉਣ ਵਾਲੇ ਦੀਆਂ ਉਂਗਲਾਂ",
+    "ਤਣੀਆਂ ਤਾਰਾਂ"
+   ],
+   "explanation": "ਫੂਕ ਮਾਰਨ ਨਾਲ ਬੰਸਰੀ ਅੰਦਰਲੀ ਹਵਾ ਕੰਬਦੀ ਹੈ। ਸਿਤਾਰ ਵਿੱਚ ਤਾਰਾਂ ਅਤੇ ਤਬਲੇ ਵਿੱਚ ਤਣੀ ਝਿੱਲੀ ਕੰਬਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A03-A23": {
+  "en": {
+   "stem": "Astronauts on the Moon cannot hear each other directly because",
+   "options": [
+    "there is no air",
+    "gravity is low",
+    "it is very cold",
+    "light is weak"
+   ],
+   "explanation": "Sound is a mechanical wave and needs a medium, so they talk by radio."
+  },
+  "hi": {
+   "stem": "चंद्रमा पर अंतरिक्ष यात्री एक-दूसरे की आवाज सीधे क्यों नहीं सुन सकते?",
+   "options": [
+    "वहाँ ध्वनि के लिए वायु नहीं है",
+    "वहाँ गुरुत्व कम है",
+    "वहाँ बहुत ठंड है",
+    "वहाँ प्रकाश कम है"
+   ],
+   "explanation": "ध्वनि यांत्रिक तरंग है और उसे माध्यम चाहिए, इसलिए वे रेडियो से बात करते हैं।"
+  },
+  "pa": {
+   "stem": "ਚੰਦਰਮਾ ਉੱਤੇ ਪੁਲਾੜ ਯਾਤਰੀ ਇੱਕ-ਦੂਜੇ ਦੀ ਆਵਾਜ਼ ਸਿੱਧੀ ਕਿਉਂ ਨਹੀਂ ਸੁਣ ਸਕਦੇ?",
+   "options": [
+    "ਉੱਥੇ ਧੁਨੀ ਲਈ ਹਵਾ ਨਹੀਂ ਹੈ",
+    "ਉੱਥੇ ਗੁਰੂਤਾ ਘੱਟ ਹੈ",
+    "ਉੱਥੇ ਬਹੁਤ ਠੰਢ ਹੈ",
+    "ਉੱਥੇ ਰੌਸ਼ਨੀ ਘੱਟ ਹੈ"
+   ],
+   "explanation": "ਧੁਨੀ ਯਾਂਤ੍ਰਿਕ ਤਰੰਗ ਹੈ ਅਤੇ ਉਸ ਨੂੰ ਮਾਧਿਅਮ ਚਾਹੀਦਾ ਹੈ, ਇਸ ਲਈ ਉਹ ਰੇਡੀਓ ਰਾਹੀਂ ਗੱਲ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A04-A23": {
+  "en": {
+   "stem": "Which of these is a transverse wave?",
+   "options": [
+    "Light wave",
+    "Sound wave in air",
+    "Ultrasound in water",
+    "Compression wave in a spring"
+   ],
+   "explanation": "In a transverse wave the vibration is at right angles to the direction of travel."
+  },
+  "hi": {
+   "stem": "इनमें से अनुप्रस्थ तरंग कौन-सी है?",
+   "options": [
+    "प्रकाश तरंग",
+    "वायु में ध्वनि तरंग",
+    "पानी में पराध्वनि",
+    "स्प्रिंग में संपीडन तरंग"
+   ],
+   "explanation": "अनुप्रस्थ तरंग में कंपन तरंग की दिशा के लंबवत होता है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਅਨੁਪ੍ਰਸਥ ਤਰੰਗ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਪ੍ਰਕਾਸ਼ ਤਰੰਗ",
+    "ਹਵਾ ਵਿੱਚ ਧੁਨੀ ਤਰੰਗ",
+    "ਪਾਣੀ ਵਿੱਚ ਪਰਾ-ਧੁਨੀ",
+    "ਸਪ੍ਰਿੰਗ ਵਿੱਚ ਸੰਪੀੜਨ ਤਰੰਗ"
+   ],
+   "explanation": "ਅਨੁਪ੍ਰਸਥ ਤਰੰਗ ਵਿੱਚ ਕੰਪਨ ਤਰੰਗ ਦੀ ਦਿਸ਼ਾ ਦੇ ਲੰਬ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A06-A20": {
+  "en": {
+   "stem": "Two instruments play the same note equally loudly. What lets us tell them apart?",
+   "options": [
+    "Pitch",
+    "Loudness",
+    "Quality (timbre)",
+    "Speed"
+   ],
+   "explanation": "Different overtones give each instrument its own wave shape."
+  },
+  "hi": {
+   "stem": "दो वाद्य समान सुर समान प्रबलता से बजाते हैं। उन्हें अलग पहचानना किससे संभव है?",
+   "options": [
+    "तारत्व",
+    "प्रबलता",
+    "गुणता",
+    "चाल"
+   ],
+   "explanation": "अलग-अलग अधिस्वरक प्रत्येक वाद्य को अलग तरंग रूप देते हैं।"
+  },
+  "pa": {
+   "stem": "ਦੋ ਸਾਜ਼ ਇੱਕੋ ਸੁਰ ਇੱਕੋ ਜਿੰਨੀ ਉੱਚੀ ਵਜਾਉਂਦੇ ਹਨ। ਉਨ੍ਹਾਂ ਨੂੰ ਵੱਖ ਪਛਾਣਨਾ ਕਿਸ ਨਾਲ ਸੰਭਵ ਹੈ?",
+   "options": [
+    "ਪਿੱਚ",
+    "ਪ੍ਰਬਲਤਾ",
+    "ਗੁਣਤਾ",
+    "ਚਾਲ"
+   ],
+   "explanation": "ਵੱਖ-ਵੱਖ ਅਧਿ-ਸੁਰ ਹਰ ਸਾਜ਼ ਨੂੰ ਵੱਖਰਾ ਤਰੰਗ ਰੂਪ ਦਿੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A06-A23": {
+  "en": {
+   "stem": "A woman's voice is usually shriller than a man's because it has a",
+   "options": [
+    "larger amplitude",
+    "higher frequency",
+    "lower frequency",
+    "lower speed"
+   ],
+   "explanation": "Shorter and thinner vocal cords vibrate faster and give a higher pitch."
+  },
+  "hi": {
+   "stem": "महिला की आवाज सामान्यतः पुरुष की आवाज से पतली क्यों होती है?",
+   "options": [
+    "आयाम बड़ा होता है",
+    "आवृत्ति अधिक होती है",
+    "आवृत्ति कम होती है",
+    "चाल कम होती है"
+   ],
+   "explanation": "छोटे और पतले वाक् तंतु तेज कंपन करते हैं, जिससे तारत्व ऊँचा होता है।"
+  },
+  "pa": {
+   "stem": "ਔਰਤ ਦੀ ਆਵਾਜ਼ ਆਮ ਤੌਰ ਉੱਤੇ ਮਰਦ ਦੀ ਆਵਾਜ਼ ਤੋਂ ਪਤਲੀ ਕਿਉਂ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਆਯਾਮ ਵੱਡਾ ਹੁੰਦਾ ਹੈ",
+    "ਆਵਿਰਤੀ ਵੱਧ ਹੁੰਦੀ ਹੈ",
+    "ਆਵਿਰਤੀ ਘੱਟ ਹੁੰਦੀ ਹੈ",
+    "ਚਾਲ ਘੱਟ ਹੁੰਦੀ ਹੈ"
+   ],
+   "explanation": "ਛੋਟੀਆਂ ਅਤੇ ਪਤਲੀਆਂ ਸੁਰ ਤੰਦਾਂ ਤੇਜ਼ ਕੰਬਦੀਆਂ ਹਨ, ਜਿਸ ਨਾਲ ਪਿੱਚ ਉੱਚੀ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A07-A20": {
+  "en": {
+   "stem": "If the amplitude of a sound wave is doubled, its intensity becomes",
+   "options": [
+    "double",
+    "half",
+    "eight times",
+    "four times"
+   ],
+   "explanation": "Intensity is proportional to the square of the amplitude."
+  },
+  "hi": {
+   "stem": "यदि ध्वनि तरंग का आयाम दोगुना कर दिया जाए, तो उसकी तीव्रता कितनी होगी?",
+   "options": [
+    "दोगुनी",
+    "आधी",
+    "आठ गुनी",
+    "चार गुनी"
+   ],
+   "explanation": "तीव्रता आयाम के वर्ग के समानुपाती होती है।"
+  },
+  "pa": {
+   "stem": "ਜੇ ਧੁਨੀ ਤਰੰਗ ਦਾ ਆਯਾਮ ਦੁੱਗਣਾ ਕਰ ਦਿੱਤਾ ਜਾਵੇ, ਤਾਂ ਉਸ ਦੀ ਤੀਬਰਤਾ ਕਿੰਨੀ ਹੋਵੇਗੀ?",
+   "options": [
+    "ਦੁੱਗਣੀ",
+    "ਅੱਧੀ",
+    "ਅੱਠ ਗੁਣਾ",
+    "ਚਾਰ ਗੁਣਾ"
+   ],
+   "explanation": "ਤੀਬਰਤਾ ਆਯਾਮ ਦੇ ਵਰਗ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A07-A23": {
+  "en": {
+   "stem": "What is the usual sound level of normal conversation?",
+   "options": [
+    "About 10 dB",
+    "About 110 dB",
+    "About 60 dB",
+    "About 140 dB"
+   ],
+   "explanation": "Long exposure above 85 dB can harm hearing. A jet taking off nearby is about 140 dB."
+  },
+  "hi": {
+   "stem": "सामान्य बातचीत का ध्वनि स्तर प्रायः कितना होता है?",
+   "options": [
+    "लगभग 10 डेसिबल",
+    "लगभग 110 डेसिबल",
+    "लगभग 60 डेसिबल",
+    "लगभग 140 डेसिबल"
+   ],
+   "explanation": "85 डेसिबल से अधिक शोर में लंबे समय रहने से श्रवण को हानि होती है। पास से उड़ान भरते जेट का शोर लगभग 140 डेसिबल होता है।"
+  },
+  "pa": {
+   "stem": "ਆਮ ਗੱਲਬਾਤ ਦਾ ਧੁਨੀ ਪੱਧਰ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਲਗਭਗ 10 ਡੈਸੀਬਲ",
+    "ਲਗਭਗ 110 ਡੈਸੀਬਲ",
+    "ਲਗਭਗ 60 ਡੈਸੀਬਲ",
+    "ਲਗਭਗ 140 ਡੈਸੀਬਲ"
+   ],
+   "explanation": "85 ਡੈਸੀਬਲ ਤੋਂ ਵੱਧ ਸ਼ੋਰ ਵਿੱਚ ਲੰਮਾ ਸਮਾਂ ਰਹਿਣ ਨਾਲ ਸੁਣਨ ਸ਼ਕਤੀ ਨੂੰ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ। ਨੇੜਿਓਂ ਉੱਡਦੇ ਜੈੱਟ ਦਾ ਸ਼ੋਰ ਲਗਭਗ 140 ਡੈਸੀਬਲ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A08-A23": {
+  "en": {
+   "stem": "A wave has a time period of 0.02 s. Its frequency is",
+   "options": [
+    "20 Hz",
+    "200 Hz",
+    "50 Hz",
+    "500 Hz"
+   ],
+   "explanation": "f = 1/T = 1 ÷ 0.02 = 50 Hz."
+  },
+  "hi": {
+   "stem": "एक तरंग का आवर्तकाल 0.02 s है। उसकी आवृत्ति कितनी है?",
+   "options": [
+    "20 Hz",
+    "200 Hz",
+    "50 Hz",
+    "500 Hz"
+   ],
+   "explanation": "f = 1/T = 1 ÷ 0.02 = 50 Hz।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਤਰੰਗ ਦਾ ਆਵਰਤ ਕਾਲ 0.02 s ਹੈ। ਉਸ ਦੀ ਆਵਿਰਤੀ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "20 Hz",
+    "200 Hz",
+    "50 Hz",
+    "500 Hz"
+   ],
+   "explanation": "f = 1/T = 1 ÷ 0.02 = 50 Hz।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A09-A20": {
+  "en": {
+   "stem": "When sound passes from air into water, which quantity does not change?",
+   "options": [
+    "Speed",
+    "Wavelength",
+    "Frequency",
+    "Intensity"
+   ],
+   "explanation": "Frequency depends only on the source, while speed and wavelength both increase in water."
+  },
+  "hi": {
+   "stem": "ध्वनि के वायु से पानी में जाने पर कौन-सी राशि नहीं बदलती?",
+   "options": [
+    "चाल",
+    "तरंगदैर्घ्य",
+    "आवृत्ति",
+    "तीव्रता"
+   ],
+   "explanation": "आवृत्ति केवल स्रोत पर निर्भर करती है, जबकि पानी में चाल और तरंगदैर्घ्य दोनों बढ़ती हैं।"
+  },
+  "pa": {
+   "stem": "ਧੁਨੀ ਦੇ ਹਵਾ ਤੋਂ ਪਾਣੀ ਵਿੱਚ ਜਾਣ ਉੱਤੇ ਕਿਹੜੀ ਰਾਸ਼ੀ ਨਹੀਂ ਬਦਲਦੀ?",
+   "options": [
+    "ਚਾਲ",
+    "ਤਰੰਗ-ਲੰਬਾਈ",
+    "ਆਵਿਰਤੀ",
+    "ਤੀਬਰਤਾ"
+   ],
+   "explanation": "ਆਵਿਰਤੀ ਸਿਰਫ਼ ਸਰੋਤ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ, ਜਦਕਿ ਪਾਣੀ ਵਿੱਚ ਚਾਲ ਅਤੇ ਤਰੰਗ-ਲੰਬਾਈ ਦੋਵੇਂ ਵਧਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A09-A23": {
+  "en": {
+   "stem": "A sound of 680 Hz travels at 340 m/s. Its wavelength is",
+   "options": [
+    "2 m",
+    "0.5 m",
+    "0.2 m",
+    "5 m"
+   ],
+   "explanation": "λ = v ÷ f = 340 ÷ 680 = 0.5 m."
+  },
+  "hi": {
+   "stem": "680 Hz की ध्वनि 340 m/s से चलती है। उसकी तरंगदैर्घ्य कितनी है?",
+   "options": [
+    "2 m",
+    "0.5 m",
+    "0.2 m",
+    "5 m"
+   ],
+   "explanation": "λ = v ÷ f = 340 ÷ 680 = 0.5 m।"
+  },
+  "pa": {
+   "stem": "680 Hz ਦੀ ਧੁਨੀ 340 m/s ਨਾਲ ਚੱਲਦੀ ਹੈ। ਉਸ ਦੀ ਤਰੰਗ-ਲੰਬਾਈ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "2 m",
+    "0.5 m",
+    "0.2 m",
+    "5 m"
+   ],
+   "explanation": "λ = v ÷ f = 340 ÷ 680 = 0.5 m।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A10-A19": {
+  "en": {
+   "stem": "Lightning is seen before thunder is heard because",
+   "options": [
+    "lightning occurs first",
+    "sound is absorbed by clouds",
+    "eyes are sharper than ears",
+    "light travels faster than sound"
+   ],
+   "explanation": "Light travels at 3 × 10⁸ m/s, while sound in air travels at about 340 m/s."
+  },
+  "hi": {
+   "stem": "बिजली की चमक गर्जन से पहले क्यों दिखाई देती है?",
+   "options": [
+    "चमक पहले उत्पन्न होती है",
+    "बादल ध्वनि सोख लेते हैं",
+    "आँखें कानों से तेज होती हैं",
+    "प्रकाश की चाल ध्वनि से अधिक है"
+   ],
+   "explanation": "प्रकाश की चाल 3 × 10⁸ m/s है, जबकि वायु में ध्वनि की चाल लगभग 340 m/s है।"
+  },
+  "pa": {
+   "stem": "ਬਿਜਲੀ ਦੀ ਚਮਕ ਗਰਜ ਤੋਂ ਪਹਿਲਾਂ ਕਿਉਂ ਦਿਸਦੀ ਹੈ?",
+   "options": [
+    "ਚਮਕ ਪਹਿਲਾਂ ਪੈਦਾ ਹੁੰਦੀ ਹੈ",
+    "ਬੱਦਲ ਧੁਨੀ ਸੋਖ ਲੈਂਦੇ ਹਨ",
+    "ਅੱਖਾਂ ਕੰਨਾਂ ਤੋਂ ਤੇਜ਼ ਹੁੰਦੀਆਂ ਹਨ",
+    "ਪ੍ਰਕਾਸ਼ ਦੀ ਚਾਲ ਧੁਨੀ ਤੋਂ ਵੱਧ ਹੈ"
+   ],
+   "explanation": "ਪ੍ਰਕਾਸ਼ ਦੀ ਚਾਲ 3 × 10⁸ m/s ਹੈ, ਜਦਕਿ ਹਵਾ ਵਿੱਚ ਧੁਨੀ ਦੀ ਚਾਲ ਲਗਭਗ 340 m/s ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A10-A20": {
+  "en": {
+   "stem": "Which of these does not affect the speed of sound in air?",
+   "options": [
+    "Pressure at constant temperature",
+    "Temperature",
+    "Humidity",
+    "Density at constant pressure"
+   ],
+   "explanation": "A change in pressure alone changes density in the same ratio, so the speed stays the same."
+  },
+  "hi": {
+   "stem": "इनमें से कौन वायु में ध्वनि की चाल को प्रभावित नहीं करता?",
+   "options": [
+    "नियत ताप पर दाब",
+    "ताप",
+    "आर्द्रता",
+    "नियत दाब पर घनत्व"
+   ],
+   "explanation": "केवल दाब बदलने पर घनत्व भी उसी अनुपात में बदलता है, इसलिए चाल वही रहती है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਹਵਾ ਵਿੱਚ ਧੁਨੀ ਦੀ ਚਾਲ ਉੱਤੇ ਅਸਰ ਨਹੀਂ ਪਾਉਂਦਾ?",
+   "options": [
+    "ਸਥਿਰ ਤਾਪਮਾਨ ਉੱਤੇ ਦਬਾਅ",
+    "ਤਾਪਮਾਨ",
+    "ਨਮੀ",
+    "ਸਥਿਰ ਦਬਾਅ ਉੱਤੇ ਘਣਤਾ"
+   ],
+   "explanation": "ਸਿਰਫ਼ ਦਬਾਅ ਬਦਲਣ ਉੱਤੇ ਘਣਤਾ ਵੀ ਓਸੇ ਅਨੁਪਾਤ ਵਿੱਚ ਬਦਲਦੀ ਹੈ, ਇਸ ਲਈ ਚਾਲ ਓਨੀ ਹੀ ਰਹਿੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A10-A23": {
+  "en": {
+   "stem": "How does the speed of sound in air change when temperature rises?",
+   "options": [
+    "It decreases",
+    "It stays the same",
+    "It becomes zero",
+    "It increases"
+   ],
+   "explanation": "It rises by about 0.6 m/s for each 1 °C."
+  },
+  "hi": {
+   "stem": "ताप बढ़ने पर वायु में ध्वनि की चाल कैसे बदलती है?",
+   "options": [
+    "घटती है",
+    "वही रहती है",
+    "शून्य हो जाती है",
+    "बढ़ती है"
+   ],
+   "explanation": "प्रत्येक 1 °C पर यह लगभग 0.6 m/s बढ़ती है।"
+  },
+  "pa": {
+   "stem": "ਤਾਪਮਾਨ ਵਧਣ ਉੱਤੇ ਹਵਾ ਵਿੱਚ ਧੁਨੀ ਦੀ ਚਾਲ ਕਿਵੇਂ ਬਦਲਦੀ ਹੈ?",
+   "options": [
+    "ਘਟਦੀ ਹੈ",
+    "ਓਨੀ ਹੀ ਰਹਿੰਦੀ ਹੈ",
+    "ਸਿਫ਼ਰ ਹੋ ਜਾਂਦੀ ਹੈ",
+    "ਵਧਦੀ ਹੈ"
+   ],
+   "explanation": "ਹਰ 1 °C ਉੱਤੇ ਇਹ ਲਗਭਗ 0.6 m/s ਵਧਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A12-A23": {
+  "en": {
+   "stem": "Which animals are known to communicate with infrasonic sounds?",
+   "options": [
+    "Elephants",
+    "Bats",
+    "Dogs",
+    "Mosquitoes"
+   ],
+   "explanation": "Elephants and whales use sounds below 20 Hz, which travel long distances."
+  },
+  "hi": {
+   "stem": "कौन-से जीव अवश्रव्य ध्वनि से संवाद करते हैं?",
+   "options": [
+    "हाथी",
+    "चमगादड़",
+    "कुत्ते",
+    "मच्छर"
+   ],
+   "explanation": "हाथी और व्हेल 20 Hz से कम आवृत्ति की ध्वनि का प्रयोग करते हैं, जो दूर तक जाती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਜੀਵ ਨੀਮ-ਧੁਨੀ ਨਾਲ ਆਪਸ ਵਿੱਚ ਸੰਚਾਰ ਕਰਦੇ ਹਨ?",
+   "options": [
+    "ਹਾਥੀ",
+    "ਚਮਗਿੱਦੜ",
+    "ਕੁੱਤੇ",
+    "ਮੱਛਰ"
+   ],
+   "explanation": "ਹਾਥੀ ਅਤੇ ਵ੍ਹੇਲ 20 Hz ਤੋਂ ਘੱਟ ਆਵਿਰਤੀ ਦੀ ਧੁਨੀ ਵਰਤਦੇ ਹਨ, ਜੋ ਦੂਰ ਤੱਕ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A13-A20": {
+  "en": {
+   "stem": "An aircraft flying at Mach 2 moves at",
+   "options": [
+    "twice the speed of sound",
+    "half the speed of sound",
+    "the speed of sound",
+    "twice the speed of light"
+   ],
+   "explanation": "Mach number is the ratio of an object's speed to the speed of sound. Above Mach 1 is supersonic."
+  },
+  "hi": {
+   "stem": "मैक 2 पर उड़ते विमान की चाल कितनी होती है?",
+   "options": [
+    "ध्वनि की चाल की दोगुनी",
+    "ध्वनि की चाल की आधी",
+    "ध्वनि की चाल के बराबर",
+    "प्रकाश की चाल की दोगुनी"
+   ],
+   "explanation": "मैक संख्या पिंड की चाल और ध्वनि की चाल का अनुपात है। मैक 1 से अधिक चाल पराध्वनिक होती है।"
+  },
+  "pa": {
+   "stem": "ਮੈਕ 2 ਉੱਤੇ ਉੱਡਦੇ ਜਹਾਜ਼ ਦੀ ਚਾਲ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਧੁਨੀ ਦੀ ਚਾਲ ਤੋਂ ਦੁੱਗਣੀ",
+    "ਧੁਨੀ ਦੀ ਚਾਲ ਤੋਂ ਅੱਧੀ",
+    "ਧੁਨੀ ਦੀ ਚਾਲ ਦੇ ਬਰਾਬਰ",
+    "ਪ੍ਰਕਾਸ਼ ਦੀ ਚਾਲ ਤੋਂ ਦੁੱਗਣੀ"
+   ],
+   "explanation": "ਮੈਕ ਅੰਕ ਪਿੰਡ ਦੀ ਚਾਲ ਅਤੇ ਧੁਨੀ ਦੀ ਚਾਲ ਦਾ ਅਨੁਪਾਤ ਹੈ। ਮੈਕ 1 ਤੋਂ ਵੱਧ ਚਾਲ ਸੁਪਰਸੋਨਿਕ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A13-A23": {
+  "en": {
+   "stem": "Bats find their way in the dark with the help of",
+   "options": [
+    "infrasonic waves",
+    "infrared rays",
+    "radio waves",
+    "ultrasonic waves"
+   ],
+   "explanation": "They send out ultrasound and listen to its echo. This is echolocation."
+  },
+  "hi": {
+   "stem": "चमगादड़ अँधेरे में किसकी सहायता से रास्ता पहचानते हैं?",
+   "options": [
+    "अवश्रव्य तरंगें",
+    "अवरक्त किरणें",
+    "रेडियो तरंगें",
+    "पराश्रव्य तरंगें"
+   ],
+   "explanation": "वे पराश्रव्य ध्वनि छोड़कर उसकी प्रतिध्वनि सुनते हैं। इसे प्रतिध्वनि निर्धारण कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਚਮਗਿੱਦੜ ਹਨੇਰੇ ਵਿੱਚ ਕਿਸ ਦੀ ਮਦਦ ਨਾਲ ਰਾਹ ਪਛਾਣਦੇ ਹਨ?",
+   "options": [
+    "ਨੀਮ-ਧੁਨੀ ਤਰੰਗਾਂ",
+    "ਅਵਰਕਤ ਕਿਰਨਾਂ",
+    "ਰੇਡੀਓ ਤਰੰਗਾਂ",
+    "ਪਰਾ-ਧੁਨੀ ਤਰੰਗਾਂ"
+   ],
+   "explanation": "ਉਹ ਪਰਾ-ਧੁਨੀ ਛੱਡ ਕੇ ਉਸ ਦੀ ਗੂੰਜ ਸੁਣਦੇ ਹਨ ਅਤੇ ਰੁਕਾਵਟ ਦੀ ਦੂਰੀ ਜਾਣ ਲੈਂਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A14-A23": {
+  "en": {
+   "stem": "To hear a clear echo in air, the reflecting surface should be at least",
+   "options": [
+    "5 m away",
+    "17 m away",
+    "10 m away",
+    "34 cm away"
+   ],
+   "explanation": "The ear needs a gap of 0.1 s, in which sound covers 34 m, that is 17 m each way."
+  },
+  "hi": {
+   "stem": "वायु में स्पष्ट प्रतिध्वनि सुनने के लिए परावर्तक सतह कम से कम कितनी दूर होनी चाहिए?",
+   "options": [
+    "5 m",
+    "17 m",
+    "10 m",
+    "34 cm"
+   ],
+   "explanation": "कान को 0.1 s का अंतर चाहिए, जिसमें ध्वनि 34 m चलती है, यानी एक ओर 17 m।"
+  },
+  "pa": {
+   "stem": "ਹਵਾ ਵਿੱਚ ਸਾਫ਼ ਗੂੰਜ ਸੁਣਨ ਲਈ ਪਰਾਵਰਤਕ ਸਤ੍ਹਾ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੀ ਦੂਰ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ?",
+   "options": [
+    "5 m",
+    "17 m",
+    "10 m",
+    "34 cm"
+   ],
+   "explanation": "ਕੰਨ ਨੂੰ 0.1 s ਦਾ ਫ਼ਰਕ ਚਾਹੀਦਾ ਹੈ, ਜਿਸ ਵਿੱਚ ਧੁਨੀ 34 m ਚੱਲਦੀ ਹੈ, ਯਾਨੀ ਇੱਕ ਪਾਸੇ 17 m।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A15-A20": {
+  "en": {
+   "stem": "What is the full form of SONAR?",
+   "options": [
+    "Sound Navigation and Recording",
+    "Sonic Noise and Ranging",
+    "Solar Navigation and Ranging",
+    "Sound Navigation and Ranging"
+   ],
+   "explanation": "It uses ultrasound to find the depth of the sea and to locate submarines."
+  },
+  "hi": {
+   "stem": "सोनार का पूरा रूप क्या है?",
+   "options": [
+    "साउंड नेविगेशन एंड रिकॉर्डिंग",
+    "सोनिक नॉइज एंड रेंजिंग",
+    "सोलर नेविगेशन एंड रेंजिंग",
+    "साउंड नेविगेशन एंड रेंजिंग"
+   ],
+   "explanation": "यह पराश्रव्य ध्वनि से समुद्र की गहराई और पनडुब्बियों का पता लगाता है।"
+  },
+  "pa": {
+   "stem": "ਸੋਨਾਰ ਦਾ ਪੂਰਾ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "ਸਾਊਂਡ ਨੈਵੀਗੇਸ਼ਨ ਐਂਡ ਰਿਕਾਰਡਿੰਗ",
+    "ਸੋਨਿਕ ਨੌਇਜ਼ ਐਂਡ ਰੇਂਜਿੰਗ",
+    "ਸੋਲਰ ਨੈਵੀਗੇਸ਼ਨ ਐਂਡ ਰੇਂਜਿੰਗ",
+    "ਸਾਊਂਡ ਨੈਵੀਗੇਸ਼ਨ ਐਂਡ ਰੇਂਜਿੰਗ"
+   ],
+   "explanation": "ਇਹ ਪਰਾ-ਧੁਨੀ ਨਾਲ ਸਮੁੰਦਰ ਦੀ ਡੂੰਘਾਈ ਅਤੇ ਪਣਡੁੱਬੀਆਂ ਦਾ ਪਤਾ ਲਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A15-A23": {
+  "en": {
+   "stem": "A ship's sonar signal returns from the sea bed in 4 s. If sound travels at 1500 m/s in sea water, the depth is",
+   "options": [
+    "6000 m",
+    "1500 m",
+    "3000 m",
+    "750 m"
+   ],
+   "explanation": "Depth = v × t ÷ 2 = 1500 × 4 ÷ 2 = 3000 m."
+  },
+  "hi": {
+   "stem": "जहाज का सोनार संकेत समुद्र तल से 4 s में लौटता है। समुद्री पानी में ध्वनि की चाल 1500 m/s है, तो गहराई कितनी है?",
+   "options": [
+    "6000 m",
+    "1500 m",
+    "3000 m",
+    "750 m"
+   ],
+   "explanation": "गहराई = v × t ÷ 2 = 1500 × 4 ÷ 2 = 3000 m।"
+  },
+  "pa": {
+   "stem": "ਜਹਾਜ਼ ਦਾ ਸੋਨਾਰ ਸੰਕੇਤ ਸਮੁੰਦਰ ਦੇ ਥੱਲੇ ਤੋਂ 4 s ਵਿੱਚ ਮੁੜਦਾ ਹੈ। ਸਮੁੰਦਰੀ ਪਾਣੀ ਵਿੱਚ ਧੁਨੀ ਦੀ ਚਾਲ 1500 m/s ਹੈ, ਤਾਂ ਡੂੰਘਾਈ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "6000 m",
+    "1500 m",
+    "3000 m",
+    "750 m"
+   ],
+   "explanation": "ਡੂੰਘਾਈ = v × t ÷ 2 = 1500 × 4 ÷ 2 = 3000 m।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A16-A23": {
+  "en": {
+   "stem": "Kidney stones can be broken into small pieces using",
+   "options": [
+    "infrared rays",
+    "radio waves",
+    "ultrasound",
+    "visible light"
+   ],
+   "explanation": "The fine grains then pass out with urine. This treatment is called lithotripsy."
+  },
+  "hi": {
+   "stem": "गुर्दे की पथरी को छोटे टुकड़ों में किससे तोड़ा जा सकता है?",
+   "options": [
+    "अवरक्त किरणें",
+    "रेडियो तरंगें",
+    "पराश्रव्य ध्वनि",
+    "दृश्य प्रकाश"
+   ],
+   "explanation": "महीन कण मूत्र के साथ बाहर निकल जाते हैं। इस उपचार को लिथोट्रिप्सी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਗੁਰਦੇ ਦੀ ਪੱਥਰੀ ਨੂੰ ਛੋਟੇ ਟੁਕੜਿਆਂ ਵਿੱਚ ਕਿਸ ਨਾਲ ਤੋੜਿਆ ਜਾ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "ਅਵਰਕਤ ਕਿਰਨਾਂ",
+    "ਰੇਡੀਓ ਤਰੰਗਾਂ",
+    "ਪਰਾ-ਧੁਨੀ",
+    "ਦਿਸਦਾ ਪ੍ਰਕਾਸ਼"
+   ],
+   "explanation": "ਬਰੀਕ ਕਣ ਪਿਸ਼ਾਬ ਨਾਲ ਬਾਹਰ ਨਿਕਲ ਜਾਂਦੇ ਹਨ। ਇਸ ਇਲਾਜ ਨੂੰ ਲਿਥੋਟ੍ਰਿਪਸੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A21-A24": {
+  "en": {
+   "stem": "Soldiers are told to break step while crossing a bridge to avoid",
+   "options": [
+    "resonance",
+    "echo",
+    "friction",
+    "beats"
+   ],
+   "explanation": "Marching in step at the bridge's natural frequency could make it swing dangerously."
+  },
+  "hi": {
+   "stem": "पुल पार करते समय सैनिकों को कदम मिलाकर न चलने को क्यों कहा जाता है?",
+   "options": [
+    "अनुनाद से बचने के लिए",
+    "प्रतिध्वनि से बचने के लिए",
+    "घर्षण से बचने के लिए",
+    "विस्पंद से बचने के लिए"
+   ],
+   "explanation": "पुल की स्वाभाविक आवृत्ति पर कदमताल से पुल खतरनाक रूप से हिल सकता है।"
+  },
+  "pa": {
+   "stem": "ਪੁਲ ਪਾਰ ਕਰਦੇ ਸਮੇਂ ਫ਼ੌਜੀਆਂ ਨੂੰ ਕਦਮ ਮਿਲਾ ਕੇ ਨਾ ਚੱਲਣ ਲਈ ਕਿਉਂ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਅਨੁਨਾਦ ਤੋਂ ਬਚਣ ਲਈ",
+    "ਗੂੰਜ ਤੋਂ ਬਚਣ ਲਈ",
+    "ਰਗੜ ਤੋਂ ਬਚਣ ਲਈ",
+    "ਬੀਟਸ ਤੋਂ ਬਚਣ ਲਈ"
+   ],
+   "explanation": "ਪੁਲ ਦੀ ਕੁਦਰਤੀ ਆਵਿਰਤੀ ਉੱਤੇ ਕਦਮਤਾਲ ਨਾਲ ਪੁਲ ਖ਼ਤਰਨਾਕ ਢੰਗ ਨਾਲ ਹਿੱਲ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-006-PAIR-A22-A24": {
+  "en": {
+   "stem": "The whistle of an approaching train sounds",
+   "options": [
+    "lower in pitch",
+    "unchanged in pitch",
+    "higher in pitch",
+    "slower in speed"
+   ],
+   "explanation": "Sound waves are pressed together in front of a moving source, so the heard frequency is higher."
+  },
+  "hi": {
+   "stem": "पास आती ट्रेन की सीटी का तारत्व कैसा सुनाई देता है?",
+   "options": [
+    "नीचा",
+    "अपरिवर्तित",
+    "ऊँचा",
+    "पहले नीचा फिर शून्य"
+   ],
+   "explanation": "गतिमान स्रोत के आगे तरंगें पास-पास आ जाती हैं, इसलिए सुनी गई आवृत्ति अधिक होती है।"
+  },
+  "pa": {
+   "stem": "ਨੇੜੇ ਆਉਂਦੀ ਰੇਲਗੱਡੀ ਦੀ ਸੀਟੀ ਦੀ ਪਿੱਚ ਕਿਹੋ ਜਿਹੀ ਸੁਣਾਈ ਦਿੰਦੀ ਹੈ?",
+   "options": [
+    "ਨੀਵੀਂ",
+    "ਓਨੀ ਹੀ",
+    "ਉੱਚੀ",
+    "ਪਹਿਲਾਂ ਨੀਵੀਂ ਫਿਰ ਸਿਫ਼ਰ"
+   ],
+   "explanation": "ਚੱਲਦੇ ਸਰੋਤ ਦੇ ਅੱਗੇ ਤਰੰਗਾਂ ਨੇੜੇ-ਨੇੜੇ ਆ ਜਾਂਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਸੁਣੀ ਗਈ ਆਵਿਰਤੀ ਵੱਧ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A01-A23": {
+  "en": {
+   "stem": "A ray strikes a plane mirror at 30° to its surface. The angle of reflection is",
+   "options": [
+    "30°",
+    "60°",
+    "90°",
+    "120°"
+   ],
+   "explanation": "Angles are measured from the normal: 90° − 30° = 60°."
+  },
+  "hi": {
+   "stem": "प्रकाश की किरण समतल दर्पण की सतह से 30° का कोण बनाकर पड़ती है। परावर्तन कोण कितना है?",
+   "options": [
+    "30°",
+    "60°",
+    "90°",
+    "120°"
+   ],
+   "explanation": "कोण अभिलंब से मापे जाते हैं: 90° − 30° = 60°।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਕਾਸ਼ ਦੀ ਕਿਰਨ ਸਮਤਲ ਦਰਪਣ ਦੀ ਸਤ੍ਹਾ ਨਾਲ 30° ਦਾ ਕੋਣ ਬਣਾ ਕੇ ਪੈਂਦੀ ਹੈ। ਪਰਾਵਰਤਨ ਕੋਣ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "30°",
+    "60°",
+    "90°",
+    "120°"
+   ],
+   "explanation": "ਕੋਣ ਅਭਿਲੰਬ ਤੋਂ ਮਾਪੇ ਜਾਂਦੇ ਹਨ: 90° − 30° = 60°।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A02-A21": {
+  "en": {
+   "stem": "The focal length of a plane mirror is",
+   "options": [
+    "zero",
+    "infinite",
+    "25 cm",
+    "equal to its height"
+   ],
+   "explanation": "Its radius of curvature is infinite, so its focal length is infinite and its power is zero."
+  },
+  "hi": {
+   "stem": "समतल दर्पण की फोकस दूरी कितनी होती है?",
+   "options": [
+    "शून्य",
+    "अनंत",
+    "25 cm",
+    "ऊँचाई के बराबर"
+   ],
+   "explanation": "इसकी वक्रता त्रिज्या अनंत होती है, इसलिए फोकस दूरी अनंत और क्षमता शून्य होती है।"
+  },
+  "pa": {
+   "stem": "ਸਮਤਲ ਦਰਪਣ ਦੀ ਫੋਕਸ ਦੂਰੀ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਸਿਫ਼ਰ",
+    "ਅਨੰਤ",
+    "25 cm",
+    "ਉਚਾਈ ਦੇ ਬਰਾਬਰ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਵਕਰਤਾ ਅਰਧ ਵਿਆਸ ਅਨੰਤ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਫੋਕਸ ਦੂਰੀ ਅਨੰਤ ਅਤੇ ਸਮਰੱਥਾ ਸਿਫ਼ਰ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A02-A22": {
+  "en": {
+   "stem": "Two plane mirrors are placed at 60° to each other. How many images of an object are formed?",
+   "options": [
+    "6",
+    "3",
+    "5",
+    "7"
+   ],
+   "explanation": "Number of images = 360 ÷ 60 − 1 = 5."
+  },
+  "hi": {
+   "stem": "दो समतल दर्पण एक-दूसरे से 60° पर रखे हैं। वस्तु के कितने प्रतिबिंब बनेंगे?",
+   "options": [
+    "6",
+    "3",
+    "5",
+    "7"
+   ],
+   "explanation": "प्रतिबिंबों की संख्या = 360 ÷ 60 − 1 = 5।"
+  },
+  "pa": {
+   "stem": "ਦੋ ਸਮਤਲ ਦਰਪਣ ਇੱਕ-ਦੂਜੇ ਨਾਲ 60° ਉੱਤੇ ਰੱਖੇ ਹਨ। ਵਸਤੂ ਦੇ ਕਿੰਨੇ ਪ੍ਰਤਿਬਿੰਬ ਬਣਨਗੇ?",
+   "options": [
+    "6",
+    "3",
+    "5",
+    "7"
+   ],
+   "explanation": "ਪ੍ਰਤਿਬਿੰਬਾਂ ਦੀ ਗਿਣਤੀ = 360 ÷ 60 − 1 = 5।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A02-A23": {
+  "en": {
+   "stem": "What is the least height of a plane mirror in which a man 180 cm tall can see his full image?",
+   "options": [
+    "180 cm",
+    "60 cm",
+    "45 cm",
+    "90 cm"
+   ],
+   "explanation": "The mirror needs to be only half the height of the person."
+  },
+  "hi": {
+   "stem": "180 cm ऊँचे व्यक्ति को अपना पूरा प्रतिबिंब देखने के लिए समतल दर्पण की न्यूनतम ऊँचाई कितनी चाहिए?",
+   "options": [
+    "180 cm",
+    "60 cm",
+    "45 cm",
+    "90 cm"
+   ],
+   "explanation": "दर्पण की ऊँचाई व्यक्ति की ऊँचाई की आधी होनी चाहिए।"
+  },
+  "pa": {
+   "stem": "180 cm ਉੱਚੇ ਵਿਅਕਤੀ ਨੂੰ ਆਪਣਾ ਪੂਰਾ ਪ੍ਰਤਿਬਿੰਬ ਵੇਖਣ ਲਈ ਸਮਤਲ ਦਰਪਣ ਦੀ ਘੱਟੋ-ਘੱਟ ਉਚਾਈ ਕਿੰਨੀ ਚਾਹੀਦੀ ਹੈ?",
+   "options": [
+    "180 cm",
+    "60 cm",
+    "45 cm",
+    "90 cm"
+   ],
+   "explanation": "ਦਰਪਣ ਦੀ ਉਚਾਈ ਵਿਅਕਤੀ ਦੀ ਉਚਾਈ ਤੋਂ ਅੱਧੀ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A03-A23": {
+  "en": {
+   "stem": "The word AMBULANCE is written in reverse on the vehicle so that drivers ahead",
+   "options": [
+    "read it in the mirror",
+    "notice its colour",
+    "read it at night",
+    "read it from far away"
+   ],
+   "explanation": "A mirror shows left and right reversed, which sets the word right."
+  },
+  "hi": {
+   "stem": "एम्बुलेंस वाहन पर यह शब्द उलटा क्यों लिखा जाता है?",
+   "options": [
+    "आगे के चालक इसे पश्च दृश्य दर्पण में सीधा पढ़ें",
+    "आगे के चालक इसका रंग देखें",
+    "यह रात में पढ़ा जाए",
+    "यह दूर से पढ़ा जाए"
+   ],
+   "explanation": "दर्पण बाएँ और दाएँ को उलट देता है, जिससे शब्द सीधा दिखता है।"
+  },
+  "pa": {
+   "stem": "ਐਂਬੂਲੈਂਸ ਗੱਡੀ ਉੱਤੇ ਇਹ ਸ਼ਬਦ ਉਲਟਾ ਕਿਉਂ ਲਿਖਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਅਗਲੇ ਚਾਲਕ ਇਸ ਨੂੰ ਪਿੱਛੇ ਵੇਖਣ ਵਾਲੇ ਸ਼ੀਸ਼ੇ ਵਿੱਚ ਸਿੱਧਾ ਪੜ੍ਹਨ",
+    "ਅਗਲੇ ਚਾਲਕ ਇਸ ਦਾ ਰੰਗ ਵੇਖਣ",
+    "ਇਹ ਰਾਤ ਨੂੰ ਪੜ੍ਹਿਆ ਜਾਵੇ",
+    "ਇਹ ਦੂਰੋਂ ਪੜ੍ਹਿਆ ਜਾਵੇ"
+   ],
+   "explanation": "ਸ਼ੀਸ਼ਾ ਖੱਬੇ ਅਤੇ ਸੱਜੇ ਨੂੰ ਉਲਟਾ ਦਿੰਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਸ਼ਬਦ ਸਿੱਧਾ ਦਿਸਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A04-A22": {
+  "en": {
+   "stem": "A spherical mirror has a radius of curvature of 40 cm. Its focal length is",
+   "options": [
+    "40 cm",
+    "80 cm",
+    "10 cm",
+    "20 cm"
+   ],
+   "explanation": "f = R/2 = 40 ÷ 2 = 20 cm."
+  },
+  "hi": {
+   "stem": "एक गोलीय दर्पण की वक्रता त्रिज्या 40 cm है। उसकी फोकस दूरी कितनी है?",
+   "options": [
+    "40 cm",
+    "80 cm",
+    "10 cm",
+    "20 cm"
+   ],
+   "explanation": "f = R/2 = 40 ÷ 2 = 20 cm।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਗੋਲਾਕਾਰ ਦਰਪਣ ਦਾ ਵਕਰਤਾ ਅਰਧ ਵਿਆਸ 40 cm ਹੈ। ਉਸ ਦੀ ਫੋਕਸ ਦੂਰੀ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "40 cm",
+    "80 cm",
+    "10 cm",
+    "20 cm"
+   ],
+   "explanation": "f = R/2 = 40 ÷ 2 = 20 cm।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A04-A23": {
+  "en": {
+   "stem": "Which mirror is used in car headlights to give a parallel beam?",
+   "options": [
+    "Concave mirror",
+    "Convex mirror",
+    "Plane mirror",
+    "Cylindrical mirror"
+   ],
+   "explanation": "The bulb is placed at the focus of the concave reflector."
+  },
+  "hi": {
+   "stem": "कार की हेडलाइट में समांतर प्रकाश पुंज के लिए कौन-सा दर्पण लगता है?",
+   "options": [
+    "अवतल दर्पण",
+    "उत्तल दर्पण",
+    "समतल दर्पण",
+    "बेलनाकार दर्पण"
+   ],
+   "explanation": "बल्ब अवतल परावर्तक के फोकस पर रखा जाता है।"
+  },
+  "pa": {
+   "stem": "ਕਾਰ ਦੀ ਹੈੱਡਲਾਈਟ ਵਿੱਚ ਸਮਾਂਤਰ ਕਿਰਨਾਂ ਲਈ ਕਿਹੜਾ ਦਰਪਣ ਲੱਗਦਾ ਹੈ?",
+   "options": [
+    "ਅਵਤਲ ਦਰਪਣ",
+    "ਉੱਤਲ ਦਰਪਣ",
+    "ਸਮਤਲ ਦਰਪਣ",
+    "ਵੇਲਣਾਕਾਰ ਦਰਪਣ"
+   ],
+   "explanation": "ਬਲਬ ਅਵਤਲ ਪਰਾਵਰਤਕ ਦੇ ਫੋਕਸ ਉੱਤੇ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A05-A23": {
+  "en": {
+   "stem": "The image formed by a convex mirror is always",
+   "options": [
+    "real, inverted and magnified",
+    "virtual, erect and magnified",
+    "real, erect and diminished",
+    "virtual, erect and diminished"
+   ],
+   "explanation": "The image lies between the pole and the focus, behind the mirror."
+  },
+  "hi": {
+   "stem": "उत्तल दर्पण से बना प्रतिबिंब सदैव कैसा होता है?",
+   "options": [
+    "वास्तविक, उलटा और बड़ा",
+    "आभासी, सीधा और बड़ा",
+    "वास्तविक, सीधा और छोटा",
+    "आभासी, सीधा और छोटा"
+   ],
+   "explanation": "प्रतिबिंब दर्पण के पीछे ध्रुव और फोकस के बीच बनता है।"
+  },
+  "pa": {
+   "stem": "ਉੱਤਲ ਦਰਪਣ ਨਾਲ ਬਣਿਆ ਪ੍ਰਤਿਬਿੰਬ ਹਮੇਸ਼ਾ ਕਿਹੋ ਜਿਹਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਵਾਸਤਵਿਕ, ਉਲਟਾ ਅਤੇ ਵੱਡਾ",
+    "ਆਭਾਸੀ, ਸਿੱਧਾ ਅਤੇ ਵੱਡਾ",
+    "ਵਾਸਤਵਿਕ, ਸਿੱਧਾ ਅਤੇ ਛੋਟਾ",
+    "ਆਭਾਸੀ, ਸਿੱਧਾ ਅਤੇ ਛੋਟਾ"
+   ],
+   "explanation": "ਪ੍ਰਤਿਬਿੰਬ ਦਰਪਣ ਦੇ ਪਿੱਛੇ ਧਰੁਵ ਅਤੇ ਫੋਕਸ ਦੇ ਵਿਚਕਾਰ ਬਣਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A07-A21": {
+  "en": {
+   "stem": "Due to atmospheric refraction, the Sun is visible before actual sunrise by about",
+   "options": [
+    "2 minutes",
+    "8 minutes",
+    "4 seconds",
+    "15 minutes"
+   ],
+   "explanation": "It also stays visible about 2 minutes after sunset, so the day is longer by about 4 minutes."
+  },
+  "hi": {
+   "stem": "वायुमंडलीय अपवर्तन के कारण सूर्य वास्तविक सूर्योदय से लगभग कितना पहले दिखाई देता है?",
+   "options": [
+    "2 मिनट",
+    "8 मिनट",
+    "4 सेकंड",
+    "15 मिनट"
+   ],
+   "explanation": "सूर्यास्त के बाद भी वह लगभग 2 मिनट दिखता है, इसलिए दिन लगभग 4 मिनट लंबा हो जाता है।"
+  },
+  "pa": {
+   "stem": "ਵਾਯੂਮੰਡਲੀ ਅਪਵਰਤਨ ਕਰਕੇ ਸੂਰਜ ਅਸਲ ਸੂਰਜ ਚੜ੍ਹਨ ਤੋਂ ਲਗਭਗ ਕਿੰਨਾ ਪਹਿਲਾਂ ਦਿਸਦਾ ਹੈ?",
+   "options": [
+    "2 ਮਿੰਟ",
+    "8 ਮਿੰਟ",
+    "4 ਸਕਿੰਟ",
+    "15 ਮਿੰਟ"
+   ],
+   "explanation": "ਸੂਰਜ ਡੁੱਬਣ ਤੋਂ ਬਾਅਦ ਵੀ ਉਹ ਲਗਭਗ 2 ਮਿੰਟ ਦਿਸਦਾ ਹੈ, ਇਸ ਲਈ ਦਿਨ ਲਗਭਗ 4 ਮਿੰਟ ਲੰਮਾ ਹੋ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A07-A22": {
+  "en": {
+   "stem": "Stars twinkle because of",
+   "options": [
+    "reflection by the Moon",
+    "refraction of light by the atmosphere",
+    "their changing size",
+    "scattering by dust in space"
+   ],
+   "explanation": "Air layers of changing density keep bending starlight by different amounts."
+  },
+  "hi": {
+   "stem": "तारे क्यों टिमटिमाते हैं?",
+   "options": [
+    "चंद्रमा से परावर्तन के कारण",
+    "वायुमंडल द्वारा प्रकाश के अपवर्तन से",
+    "उनका आकार बदलने से",
+    "अंतरिक्ष की धूल से प्रकीर्णन के कारण"
+   ],
+   "explanation": "बदलते घनत्व वाली वायु की परतें तारे के प्रकाश को लगातार अलग-अलग मोड़ती हैं।"
+  },
+  "pa": {
+   "stem": "ਤਾਰੇ ਕਿਉਂ ਟਿਮਟਿਮਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਚੰਦਰਮਾ ਤੋਂ ਪਰਾਵਰਤਨ ਕਰਕੇ",
+    "ਵਾਯੂਮੰਡਲ ਵੱਲੋਂ ਪ੍ਰਕਾਸ਼ ਦੇ ਅਪਵਰਤਨ ਕਰਕੇ",
+    "ਉਨ੍ਹਾਂ ਦਾ ਆਕਾਰ ਬਦਲਣ ਕਰਕੇ",
+    "ਪੁਲਾੜ ਦੀ ਧੂੜ ਤੋਂ ਪ੍ਰਕੀਰਨ ਕਰਕੇ"
+   ],
+   "explanation": "ਬਦਲਦੀ ਘਣਤਾ ਵਾਲੀਆਂ ਹਵਾ ਦੀਆਂ ਪਰਤਾਂ ਤਾਰੇ ਦੇ ਪ੍ਰਕਾਸ਼ ਨੂੰ ਲਗਾਤਾਰ ਵੱਖ-ਵੱਖ ਮੋੜਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A07-A23": {
+  "en": {
+   "stem": "A pencil partly dipped in water looks bent because of",
+   "options": [
+    "reflection",
+    "dispersion",
+    "refraction",
+    "diffraction"
+   ],
+   "explanation": "Light changes direction as it passes from water into air."
+  },
+  "hi": {
+   "stem": "पानी में आंशिक रूप से डूबी पेंसिल मुड़ी हुई क्यों दिखती है?",
+   "options": [
+    "परावर्तन के कारण",
+    "वर्ण विक्षेपण के कारण",
+    "अपवर्तन के कारण",
+    "विवर्तन के कारण"
+   ],
+   "explanation": "पानी से वायु में जाते समय प्रकाश की दिशा बदल जाती है।"
+  },
+  "pa": {
+   "stem": "ਪਾਣੀ ਵਿੱਚ ਅੱਧੀ ਡੁੱਬੀ ਪੈਨਸਿਲ ਮੁੜੀ ਹੋਈ ਕਿਉਂ ਦਿਸਦੀ ਹੈ?",
+   "options": [
+    "ਪਰਾਵਰਤਨ ਕਰਕੇ",
+    "ਵਰਣ-ਵਿਖੇਪਣ ਕਰਕੇ",
+    "ਅਪਵਰਤਨ ਕਰਕੇ",
+    "ਵਿਵਰਤਨ ਕਰਕੇ"
+   ],
+   "explanation": "ਪਾਣੀ ਤੋਂ ਹਵਾ ਵਿੱਚ ਜਾਂਦੇ ਸਮੇਂ ਪ੍ਰਕਾਸ਼ ਦੀ ਦਿਸ਼ਾ ਬਦਲ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A08-A22": {
+  "en": {
+   "stem": "The refractive index of a glass is 1.5. The speed of light in it is",
+   "options": [
+    "3 × 10⁸ m/s",
+    "2 × 10⁸ m/s",
+    "4.5 × 10⁸ m/s",
+    "1.5 × 10⁸ m/s"
+   ],
+   "explanation": "v = c ÷ n = 3 × 10⁸ ÷ 1.5 = 2 × 10⁸ m/s."
+  },
+  "hi": {
+   "stem": "किसी काँच का अपवर्तनांक 1.5 है। उसमें प्रकाश की चाल कितनी है?",
+   "options": [
+    "3 × 10⁸ m/s",
+    "2 × 10⁸ m/s",
+    "4.5 × 10⁸ m/s",
+    "1.5 × 10⁸ m/s"
+   ],
+   "explanation": "v = c ÷ n = 3 × 10⁸ ÷ 1.5 = 2 × 10⁸ m/s।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਕੱਚ ਦਾ ਅਪਵਰਤਨਾਂਕ 1.5 ਹੈ। ਉਸ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ ਦੀ ਚਾਲ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "3 × 10⁸ m/s",
+    "2 × 10⁸ m/s",
+    "4.5 × 10⁸ m/s",
+    "1.5 × 10⁸ m/s"
+   ],
+   "explanation": "v = c ÷ n = 3 × 10⁸ ÷ 1.5 = 2 × 10⁸ m/s।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A08-A23": {
+  "en": {
+   "stem": "Which of these has the highest refractive index?",
+   "options": [
+    "Glass",
+    "Water",
+    "Diamond",
+    "Ice"
+   ],
+   "explanation": "Diamond has a refractive index of about 2.42, glass about 1.5 and water 1.33."
+  },
+  "hi": {
+   "stem": "इनमें से किसका अपवर्तनांक सबसे अधिक है?",
+   "options": [
+    "काँच",
+    "पानी",
+    "हीरा",
+    "बर्फ"
+   ],
+   "explanation": "हीरे का अपवर्तनांक लगभग 2.42, काँच का लगभग 1.5 और पानी का 1.33 है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਸ ਦਾ ਅਪਵਰਤਨਾਂਕ ਸਭ ਤੋਂ ਵੱਧ ਹੈ?",
+   "options": [
+    "ਕੱਚ",
+    "ਪਾਣੀ",
+    "ਹੀਰਾ",
+    "ਬਰਫ਼"
+   ],
+   "explanation": "ਹੀਰੇ ਦਾ ਅਪਵਰਤਨਾਂਕ ਲਗਭਗ 2.42, ਕੱਚ ਦਾ ਲਗਭਗ 1.5 ਅਤੇ ਪਾਣੀ ਦਾ 1.33 ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A10-A22": {
+  "en": {
+   "stem": "A mirage in a desert is caused by",
+   "options": [
+    "reflection from hot sand",
+    "scattering by dust",
+    "total internal reflection of light",
+    "dispersion of sunlight"
+   ],
+   "explanation": "Air near the ground is hotter and rarer, so light from the sky bends up and looks like water."
+  },
+  "hi": {
+   "stem": "मरुस्थल में मरीचिका किस कारण बनती है?",
+   "options": [
+    "रेत से परावर्तन के कारण",
+    "धूल से प्रकीर्णन के कारण",
+    "गर्म वायु की परतों में पूर्ण आंतरिक परावर्तन से",
+    "सूर्य के प्रकाश के वर्ण विक्षेपण से"
+   ],
+   "explanation": "भूमि के पास की वायु गर्म और विरल होती है, इसलिए आकाश का प्रकाश ऊपर मुड़कर पानी जैसा दिखता है।"
+  },
+  "pa": {
+   "stem": "ਮਾਰੂਥਲ ਵਿੱਚ ਮ੍ਰਿਗ-ਤ੍ਰਿਸ਼ਨਾ ਕਿਸ ਕਾਰਨ ਬਣਦੀ ਹੈ?",
+   "options": [
+    "ਰੇਤ ਤੋਂ ਪਰਾਵਰਤਨ ਕਰਕੇ",
+    "ਧੂੜ ਤੋਂ ਪ੍ਰਕੀਰਨ ਕਰਕੇ",
+    "ਗਰਮ ਹਵਾ ਦੀਆਂ ਪਰਤਾਂ ਵਿੱਚ ਪੂਰਨ ਅੰਦਰੂਨੀ ਪਰਾਵਰਤਨ ਕਰਕੇ",
+    "ਸੂਰਜੀ ਪ੍ਰਕਾਸ਼ ਦੇ ਵਰਣ-ਵਿਖੇਪਣ ਕਰਕੇ"
+   ],
+   "explanation": "ਧਰਤੀ ਨੇੜਲੀ ਹਵਾ ਗਰਮ ਅਤੇ ਵਿਰਲੀ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਅਸਮਾਨ ਦਾ ਪ੍ਰਕਾਸ਼ ਉੱਪਰ ਮੁੜ ਕੇ ਪਾਣੀ ਵਰਗਾ ਦਿਸਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A10-A23": {
+  "en": {
+   "stem": "A diamond sparkles mainly because of",
+   "options": [
+    "dispersion only",
+    "interference",
+    "scattering",
+    "total internal reflection"
+   ],
+   "explanation": "Its critical angle is only about 24°, so light is reflected inside many times."
+  },
+  "hi": {
+   "stem": "हीरा मुख्यतः किस कारण चमकता है?",
+   "options": [
+    "केवल वर्ण विक्षेपण",
+    "व्यतिकरण",
+    "प्रकीर्णन",
+    "पूर्ण आंतरिक परावर्तन"
+   ],
+   "explanation": "इसका क्रांतिक कोण लगभग 24° ही है, इसलिए प्रकाश अंदर कई बार परावर्तित होता है।"
+  },
+  "pa": {
+   "stem": "ਹੀਰਾ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਸ ਕਾਰਨ ਚਮਕਦਾ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ ਵਰਣ-ਵਿਖੇਪਣ",
+    "ਵਿਅਤੀਕਰਨ",
+    "ਪ੍ਰਕੀਰਨ",
+    "ਪੂਰਨ ਅੰਦਰੂਨੀ ਪਰਾਵਰਤਨ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਕ੍ਰਾਂਤਿਕ ਕੋਣ ਲਗਭਗ 24° ਹੀ ਹੈ, ਇਸ ਲਈ ਪ੍ਰਕਾਸ਼ ਅੰਦਰ ਕਈ ਵਾਰ ਪਰਾਵਰਤਿਤ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A12-A23": {
+  "en": {
+   "stem": "For a convex lens, an object placed at 2F forms an image that is",
+   "options": [
+    "real, inverted and of the same size",
+    "virtual, erect and magnified",
+    "real, inverted and magnified",
+    "virtual, erect and diminished"
+   ],
+   "explanation": "The image forms at 2F on the other side of the lens."
+  },
+  "hi": {
+   "stem": "उत्तल लेंस में 2F पर रखी वस्तु का प्रतिबिंब कैसा बनता है?",
+   "options": [
+    "वास्तविक, उलटा और समान आकार का",
+    "आभासी, सीधा और बड़ा",
+    "वास्तविक, उलटा और बड़ा",
+    "आभासी, सीधा और छोटा"
+   ],
+   "explanation": "प्रतिबिंब लेंस के दूसरी ओर 2F पर बनता है।"
+  },
+  "pa": {
+   "stem": "ਉੱਤਲ ਲੈਂਸ ਵਿੱਚ 2F ਉੱਤੇ ਰੱਖੀ ਵਸਤੂ ਦਾ ਪ੍ਰਤਿਬਿੰਬ ਕਿਹੋ ਜਿਹਾ ਬਣਦਾ ਹੈ?",
+   "options": [
+    "ਵਾਸਤਵਿਕ, ਉਲਟਾ ਅਤੇ ਓਨੇ ਹੀ ਆਕਾਰ ਦਾ",
+    "ਆਭਾਸੀ, ਸਿੱਧਾ ਅਤੇ ਵੱਡਾ",
+    "ਵਾਸਤਵਿਕ, ਉਲਟਾ ਅਤੇ ਵੱਡਾ",
+    "ਆਭਾਸੀ, ਸਿੱਧਾ ਅਤੇ ਛੋਟਾ"
+   ],
+   "explanation": "ਪ੍ਰਤਿਬਿੰਬ ਲੈਂਸ ਦੇ ਦੂਜੇ ਪਾਸੇ 2F ਉੱਤੇ ਬਣਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A14-A23": {
+  "en": {
+   "stem": "Two thin lenses of power +3 D and −1 D are placed in contact. Their combined power is",
+   "options": [
+    "+4 D",
+    "+2 D",
+    "−3 D",
+    "−2 D"
+   ],
+   "explanation": "Powers add algebraically: 3 + (−1) = +2 D."
+  },
+  "hi": {
+   "stem": "+3 D और −1 D क्षमता के दो पतले लेंस संपर्क में रखे हैं। संयुक्त क्षमता कितनी है?",
+   "options": [
+    "+4 D",
+    "+2 D",
+    "−3 D",
+    "−2 D"
+   ],
+   "explanation": "क्षमताएँ चिह्न सहित जुड़ती हैं: 3 + (−1) = +2 D।"
+  },
+  "pa": {
+   "stem": "+3 D ਅਤੇ −1 D ਸਮਰੱਥਾ ਦੇ ਦੋ ਪਤਲੇ ਲੈਂਸ ਜੋੜ ਕੇ ਰੱਖੇ ਹਨ। ਸਾਂਝੀ ਸਮਰੱਥਾ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "+4 D",
+    "+2 D",
+    "−3 D",
+    "−2 D"
+   ],
+   "explanation": "ਸਮਰੱਥਾਵਾਂ ਚਿੰਨ੍ਹ ਸਮੇਤ ਜੁੜਦੀਆਂ ਹਨ: 3 + (−1) = +2 D।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A15-A23": {
+  "en": {
+   "stem": "Astigmatism is corrected by using a",
+   "options": [
+    "concave lens",
+    "convex lens",
+    "cylindrical lens",
+    "plane glass"
+   ],
+   "explanation": "The cornea is unevenly curved, so lines in one direction look blurred."
+  },
+  "hi": {
+   "stem": "दृष्टिवैषम्य दूर करने के लिए कौन-सा लेंस प्रयुक्त होता है?",
+   "options": [
+    "अवतल लेंस",
+    "उत्तल लेंस",
+    "बेलनाकार लेंस",
+    "समतल काँच"
+   ],
+   "explanation": "कॉर्निया की वक्रता असमान होती है, इसलिए एक दिशा की रेखाएँ धुंधली दिखती हैं।"
+  },
+  "pa": {
+   "stem": "ਐਸਟਿਗਮੈਟਿਜ਼ਮ ਨਜ਼ਰ-ਦੋਸ਼ ਠੀਕ ਕਰਨ ਲਈ ਕਿਹੜਾ ਲੈਂਸ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਅਵਤਲ ਲੈਂਸ",
+    "ਉੱਤਲ ਲੈਂਸ",
+    "ਵੇਲਣਾਕਾਰ ਲੈਂਸ",
+    "ਸਮਤਲ ਕੱਚ"
+   ],
+   "explanation": "ਕੋਰਨੀਆ ਦੀ ਗੋਲਾਈ ਇੱਕੋ ਜਿਹੀ ਨਹੀਂ ਹੁੰਦੀ, ਇਸ ਲਈ ਇੱਕ ਦਿਸ਼ਾ ਦੀਆਂ ਰੇਖਾਵਾਂ ਧੁੰਦਲੀਆਂ ਦਿਸਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A16-A23": {
+  "en": {
+   "stem": "The least distance of distinct vision for a normal eye is",
+   "options": [
+    "10 cm",
+    "50 cm",
+    "25 cm",
+    "1 m"
+   ],
+   "explanation": "Objects held closer than this look blurred. The far point is infinity."
+  },
+  "hi": {
+   "stem": "सामान्य नेत्र के लिए स्पष्ट दृष्टि की न्यूनतम दूरी कितनी है?",
+   "options": [
+    "10 cm",
+    "50 cm",
+    "25 cm",
+    "1 m"
+   ],
+   "explanation": "इससे पास की वस्तुएँ धुंधली दिखती हैं। दूर बिंदु अनंत पर होता है।"
+  },
+  "pa": {
+   "stem": "ਆਮ ਅੱਖ ਲਈ ਸਾਫ਼ ਨਜ਼ਰ ਦੀ ਘੱਟੋ-ਘੱਟ ਦੂਰੀ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "10 cm",
+    "50 cm",
+    "25 cm",
+    "1 m"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਨੇੜੇ ਦੀਆਂ ਵਸਤੂਆਂ ਧੁੰਦਲੀਆਂ ਦਿਸਦੀਆਂ ਹਨ। ਦੂਰ ਬਿੰਦੂ ਅਨੰਤ ਉੱਤੇ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A18-A21": {
+  "en": {
+   "stem": "A red rose seen in green light appears",
+   "options": [
+    "red",
+    "black",
+    "green",
+    "white"
+   ],
+   "explanation": "It absorbs green light and there is no red light to reflect."
+  },
+  "hi": {
+   "stem": "हरे प्रकाश में लाल गुलाब कैसा दिखाई देता है?",
+   "options": [
+    "लाल",
+    "काला",
+    "हरा",
+    "सफेद"
+   ],
+   "explanation": "वह हरा प्रकाश सोख लेता है और परावर्तित करने के लिए लाल प्रकाश नहीं होता।"
+  },
+  "pa": {
+   "stem": "ਹਰੇ ਪ੍ਰਕਾਸ਼ ਵਿੱਚ ਲਾਲ ਗੁਲਾਬ ਕਿਹੋ ਜਿਹਾ ਦਿਸਦਾ ਹੈ?",
+   "options": [
+    "ਲਾਲ",
+    "ਕਾਲਾ",
+    "ਹਰਾ",
+    "ਚਿੱਟਾ"
+   ],
+   "explanation": "ਉਹ ਹਰਾ ਪ੍ਰਕਾਸ਼ ਸੋਖ ਲੈਂਦਾ ਹੈ ਅਤੇ ਪਰਾਵਰਤਿਤ ਕਰਨ ਲਈ ਲਾਲ ਪ੍ਰਕਾਸ਼ ਨਹੀਂ ਹੁੰਦਾ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A18-A22": {
+  "en": {
+   "stem": "Which are the primary colours of light?",
+   "options": [
+    "Red, yellow and blue",
+    "Cyan, magenta and yellow",
+    "Red, green and blue",
+    "Red, orange and violet"
+   ],
+   "explanation": "Mixed equally, they give white light. Television and phone screens use them."
+  },
+  "hi": {
+   "stem": "प्रकाश के प्राथमिक रंग कौन-से हैं?",
+   "options": [
+    "लाल, पीला और नीला",
+    "सियान, मैजेंटा और पीला",
+    "लाल, हरा और नीला",
+    "लाल, नारंगी और बैंगनी"
+   ],
+   "explanation": "समान मात्रा में मिलाने पर ये श्वेत प्रकाश देते हैं। टीवी और फोन की स्क्रीन में इनका प्रयोग होता है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਕਾਸ਼ ਦੇ ਮੁੱਢਲੇ ਰੰਗ ਕਿਹੜੇ ਹਨ?",
+   "options": [
+    "ਲਾਲ, ਪੀਲਾ ਅਤੇ ਨੀਲਾ",
+    "ਸਾਇਆਨ, ਮਜੈਂਟਾ ਅਤੇ ਪੀਲਾ",
+    "ਲਾਲ, ਹਰਾ ਅਤੇ ਨੀਲਾ",
+    "ਲਾਲ, ਸੰਤਰੀ ਅਤੇ ਜਾਮਨੀ"
+   ],
+   "explanation": "ਬਰਾਬਰ ਮਿਲਾਉਣ ਉੱਤੇ ਇਹ ਚਿੱਟਾ ਪ੍ਰਕਾਸ਼ ਦਿੰਦੇ ਹਨ। ਟੀ.ਵੀ. ਅਤੇ ਫ਼ੋਨ ਦੀ ਸਕਰੀਨ ਵਿੱਚ ਇਹ ਵਰਤੇ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A18-A23": {
+  "en": {
+   "stem": "When white light passes through a prism, which colour bends the most?",
+   "options": [
+    "Red",
+    "Yellow",
+    "Green",
+    "Violet"
+   ],
+   "explanation": "Violet has the shortest wavelength. Red bends the least."
+  },
+  "hi": {
+   "stem": "प्रिज्म से गुजरने पर श्वेत प्रकाश का कौन-सा रंग सबसे अधिक मुड़ता है?",
+   "options": [
+    "लाल",
+    "पीला",
+    "हरा",
+    "बैंगनी"
+   ],
+   "explanation": "बैंगनी की तरंगदैर्घ्य सबसे कम होती है। लाल सबसे कम मुड़ता है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਿਜ਼ਮ ਵਿੱਚੋਂ ਲੰਘਣ ਉੱਤੇ ਚਿੱਟੇ ਪ੍ਰਕਾਸ਼ ਦਾ ਕਿਹੜਾ ਰੰਗ ਸਭ ਤੋਂ ਵੱਧ ਮੁੜਦਾ ਹੈ?",
+   "options": [
+    "ਲਾਲ",
+    "ਪੀਲਾ",
+    "ਹਰਾ",
+    "ਜਾਮਨੀ"
+   ],
+   "explanation": "ਜਾਮਨੀ ਦੀ ਤਰੰਗ-ਲੰਬਾਈ ਸਭ ਤੋਂ ਘੱਟ ਹੁੰਦੀ ਹੈ। ਲਾਲ ਸਭ ਤੋਂ ਘੱਟ ਮੁੜਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A20-A23": {
+  "en": {
+   "stem": "Colours seen in a soap bubble are due to",
+   "options": [
+    "interference of light",
+    "dispersion",
+    "total internal reflection",
+    "scattering"
+   ],
+   "explanation": "Light reflected from the two surfaces of the thin film combines."
+  },
+  "hi": {
+   "stem": "साबुन के बुलबुले में रंग किस कारण दिखाई देते हैं?",
+   "options": [
+    "प्रकाश का व्यतिकरण",
+    "वर्ण विक्षेपण",
+    "पूर्ण आंतरिक परावर्तन",
+    "प्रकीर्णन"
+   ],
+   "explanation": "पतली झिल्ली की दोनों सतहों से परावर्तित प्रकाश आपस में मिलता है।"
+  },
+  "pa": {
+   "stem": "ਸਾਬਣ ਦੇ ਬੁਲਬੁਲੇ ਵਿੱਚ ਰੰਗ ਕਿਸ ਕਾਰਨ ਦਿਸਦੇ ਹਨ?",
+   "options": [
+    "ਪ੍ਰਕਾਸ਼ ਦਾ ਵਿਅਤੀਕਰਨ",
+    "ਵਰਣ-ਵਿਖੇਪਣ",
+    "ਪੂਰਨ ਅੰਦਰੂਨੀ ਪਰਾਵਰਤਨ",
+    "ਪ੍ਰਕੀਰਨ"
+   ],
+   "explanation": "ਪਤਲੀ ਝਿੱਲੀ ਦੀਆਂ ਦੋਵਾਂ ਸਤ੍ਹਾਵਾਂ ਤੋਂ ਪਰਾਵਰਤਿਤ ਪ੍ਰਕਾਸ਼ ਆਪਸ ਵਿੱਚ ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-007-PAIR-A20-A24": {
+  "en": {
+   "stem": "Danger signals are red because red light is",
+   "options": [
+    "scattered the most",
+    "scattered the least",
+    "the fastest in air",
+    "of the shortest wavelength"
+   ],
+   "explanation": "Red has the longest visible wavelength, so it can be seen from far away even in fog."
+  },
+  "hi": {
+   "stem": "खतरे के संकेत लाल क्यों होते हैं?",
+   "options": [
+    "लाल प्रकाश का प्रकीर्णन सबसे अधिक होता है",
+    "लाल प्रकाश का प्रकीर्णन सबसे कम होता है",
+    "लाल प्रकाश वायु में सबसे तेज है",
+    "लाल की तरंगदैर्घ्य सबसे कम है"
+   ],
+   "explanation": "दृश्य प्रकाश में लाल की तरंगदैर्घ्य सबसे अधिक है, इसलिए वह कोहरे में भी दूर से दिखता है।"
+  },
+  "pa": {
+   "stem": "ਖ਼ਤਰੇ ਦੇ ਸੰਕੇਤ ਲਾਲ ਕਿਉਂ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "ਲਾਲ ਪ੍ਰਕਾਸ਼ ਦਾ ਪ੍ਰਕੀਰਨ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ",
+    "ਲਾਲ ਪ੍ਰਕਾਸ਼ ਦਾ ਪ੍ਰਕੀਰਨ ਸਭ ਤੋਂ ਘੱਟ ਹੁੰਦਾ ਹੈ",
+    "ਲਾਲ ਪ੍ਰਕਾਸ਼ ਹਵਾ ਵਿੱਚ ਸਭ ਤੋਂ ਤੇਜ਼ ਹੈ",
+    "ਲਾਲ ਦੀ ਤਰੰਗ-ਲੰਬਾਈ ਸਭ ਤੋਂ ਘੱਟ ਹੈ"
+   ],
+   "explanation": "ਦਿਸਦੇ ਪ੍ਰਕਾਸ਼ ਵਿੱਚ ਲਾਲ ਦੀ ਤਰੰਗ-ਲੰਬਾਈ ਸਭ ਤੋਂ ਵੱਧ ਹੈ, ਇਸ ਲਈ ਉਹ ਧੁੰਦ ਵਿੱਚ ਵੀ ਦੂਰੋਂ ਦਿਸਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A01-A21": {
+  "en": {
+   "stem": "When a glass rod is rubbed with silk, the glass rod becomes",
+   "options": [
+    "negatively charged",
+    "neutral",
+    "magnetised",
+    "positively charged"
+   ],
+   "explanation": "Electrons move from the glass to the silk."
+  },
+  "hi": {
+   "stem": "काँच की छड़ को रेशम से रगड़ने पर छड़ पर क्या प्रभाव होता है?",
+   "options": [
+    "वह ऋणावेशित हो जाती है",
+    "वह उदासीन रहती है",
+    "वह चुंबक बन जाती है",
+    "वह धनावेशित हो जाती है"
+   ],
+   "explanation": "इलेक्ट्रॉन काँच से रेशम पर चले जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਕੱਚ ਦੀ ਛੜ ਨੂੰ ਰੇਸ਼ਮ ਨਾਲ ਰਗੜਨ ਉੱਤੇ ਛੜ ਉੱਤੇ ਕੀ ਅਸਰ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਉਸ ਉੱਤੇ ਰਿਣ ਚਾਰਜ ਆ ਜਾਂਦਾ ਹੈ",
+    "ਉਹ ਉਦਾਸੀਨ ਰਹਿੰਦੀ ਹੈ",
+    "ਉਹ ਚੁੰਬਕ ਬਣ ਜਾਂਦੀ ਹੈ",
+    "ਉਸ ਉੱਤੇ ਧਨ ਚਾਰਜ ਆ ਜਾਂਦਾ ਹੈ"
+   ],
+   "explanation": "ਇਲੈਕਟ੍ਰਾਨ ਕੱਚ ਤੋਂ ਰੇਸ਼ਮ ਉੱਤੇ ਚਲੇ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A01-A22": {
+  "en": {
+   "stem": "The charge on one electron is",
+   "options": [
+    "−1.6 × 10⁻¹⁹ C",
+    "−9.1 × 10⁻³¹ C",
+    "+1.6 × 10⁻¹⁹ C",
+    "−6.25 × 10¹⁸ C"
+   ],
+   "explanation": "A proton has an equal positive charge."
+  },
+  "hi": {
+   "stem": "एक इलेक्ट्रॉन पर आवेश कितना होता है?",
+   "options": [
+    "−1.6 × 10⁻¹⁹ C",
+    "−9.1 × 10⁻³¹ C",
+    "+1.6 × 10⁻¹⁹ C",
+    "−6.25 × 10¹⁸ C"
+   ],
+   "explanation": "प्रोटॉन पर इतना ही धनावेश होता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਇਲੈਕਟ੍ਰਾਨ ਉੱਤੇ ਕਿੰਨਾ ਚਾਰਜ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "−1.6 × 10⁻¹⁹ C",
+    "−9.1 × 10⁻³¹ C",
+    "+1.6 × 10⁻¹⁹ C",
+    "−6.25 × 10¹⁸ C"
+   ],
+   "explanation": "ਪ੍ਰੋਟਾਨ ਉੱਤੇ ਏਨਾ ਹੀ ਧਨ ਚਾਰਜ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A02-A21": {
+  "en": {
+   "stem": "Electric current in a metal wire is due to the flow of",
+   "options": [
+    "protons",
+    "free electrons",
+    "neutrons",
+    "positive ions"
+   ],
+   "explanation": "Conventional current is taken in the direction opposite to electron flow."
+  },
+  "hi": {
+   "stem": "धातु के तार में विद्युत धारा किसके प्रवाह से होती है?",
+   "options": [
+    "प्रोटॉन",
+    "मुक्त इलेक्ट्रॉन",
+    "न्यूट्रॉन",
+    "धन आयन"
+   ],
+   "explanation": "पारंपरिक धारा की दिशा इलेक्ट्रॉनों के प्रवाह के विपरीत मानी जाती है।"
+  },
+  "pa": {
+   "stem": "ਧਾਤ ਦੀ ਤਾਰ ਵਿੱਚ ਬਿਜਲਈ ਧਾਰਾ ਕਿਸ ਦੇ ਵਹਾਅ ਨਾਲ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਪ੍ਰੋਟਾਨ",
+    "ਮੁਕਤ ਇਲੈਕਟ੍ਰਾਨ",
+    "ਨਿਊਟ੍ਰਾਨ",
+    "ਧਨ ਆਇਨ"
+   ],
+   "explanation": "ਰਵਾਇਤੀ ਧਾਰਾ ਦੀ ਦਿਸ਼ਾ ਇਲੈਕਟ੍ਰਾਨਾਂ ਦੇ ਵਹਾਅ ਤੋਂ ਉਲਟ ਮੰਨੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A02-A22": {
+  "en": {
+   "stem": "A charge of 60 C flows through a wire in 2 minutes. The current is",
+   "options": [
+    "30 A",
+    "120 A",
+    "0.5 A",
+    "2 A"
+   ],
+   "explanation": "I = Q ÷ t = 60 ÷ 120 = 0.5 A."
+  },
+  "hi": {
+   "stem": "किसी तार से 2 मिनट में 60 C आवेश बहता है। धारा कितनी है?",
+   "options": [
+    "30 A",
+    "120 A",
+    "0.5 A",
+    "2 A"
+   ],
+   "explanation": "I = Q ÷ t = 60 ÷ 120 = 0.5 A।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਤਾਰ ਵਿੱਚੋਂ 2 ਮਿੰਟ ਵਿੱਚ 60 C ਚਾਰਜ ਵਹਿੰਦਾ ਹੈ। ਧਾਰਾ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "30 A",
+    "120 A",
+    "0.5 A",
+    "2 A"
+   ],
+   "explanation": "I = Q ÷ t = 60 ÷ 120 = 0.5 A।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A03-A21": {
+  "en": {
+   "stem": "During a thunderstorm it is safer to sit inside a car because",
+   "options": [
+    "rubber tyres attract lightning",
+    "glass conducts charge",
+    "charge stays on its metal body",
+    "the car is negatively charged"
+   ],
+   "explanation": "The electric field inside a closed metal shell is zero. This is electrostatic shielding."
+  },
+  "hi": {
+   "stem": "बिजली कड़कते समय कार के अंदर बैठना अधिक सुरक्षित क्यों है?",
+   "options": [
+    "रबड़ के टायर बिजली को आकर्षित करते हैं",
+    "काँच आवेश का चालन करता है",
+    "आवेश उसके धातु ढाँचे पर ही रहता है",
+    "कार ऋणावेशित होती है"
+   ],
+   "explanation": "बंद धातु खोल के अंदर विद्युत क्षेत्र शून्य होता है। इसे स्थिरवैद्युत परिरक्षण कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਅਸਮਾਨੀ ਬਿਜਲੀ ਵੇਲੇ ਕਾਰ ਦੇ ਅੰਦਰ ਬੈਠਣਾ ਵੱਧ ਸੁਰੱਖਿਅਤ ਕਿਉਂ ਹੈ?",
+   "options": [
+    "ਰਬੜ ਦੇ ਟਾਇਰ ਬਿਜਲੀ ਨੂੰ ਖਿੱਚਦੇ ਹਨ",
+    "ਕੱਚ ਚਾਰਜ ਦਾ ਚਾਲਨ ਕਰਦਾ ਹੈ",
+    "ਚਾਰਜ ਉਸ ਦੇ ਧਾਤ ਦੇ ਢਾਂਚੇ ਉੱਤੇ ਹੀ ਰਹਿੰਦਾ ਹੈ",
+    "ਕਾਰ ਉੱਤੇ ਰਿਣ ਚਾਰਜ ਹੁੰਦਾ ਹੈ"
+   ],
+   "explanation": "ਬੰਦ ਧਾਤ ਦੇ ਖੋਲ ਅੰਦਰ ਬਿਜਲਈ ਖੇਤਰ ਸਿਫ਼ਰ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A03-A22": {
+  "en": {
+   "stem": "The force between two electric charges is given by",
+   "options": [
+    "Ohm's law",
+    "Faraday's law",
+    "Ampere's law",
+    "Coulomb's law"
+   ],
+   "explanation": "The force is proportional to the product of the charges and falls as the square of distance."
+  },
+  "hi": {
+   "stem": "दो विद्युत आवेशों के बीच का बल किस नियम से ज्ञात होता है?",
+   "options": [
+    "ओम का नियम",
+    "फैराडे का नियम",
+    "एम्पियर का नियम",
+    "कूलॉम का नियम"
+   ],
+   "explanation": "बल आवेशों के गुणनफल के समानुपाती और दूरी के वर्ग के व्युत्क्रमानुपाती होता है।"
+  },
+  "pa": {
+   "stem": "ਦੋ ਬਿਜਲਈ ਚਾਰਜਾਂ ਵਿਚਕਾਰਲਾ ਬਲ ਕਿਸ ਨਿਯਮ ਨਾਲ ਪਤਾ ਲੱਗਦਾ ਹੈ?",
+   "options": [
+    "ਓਮ ਦਾ ਨਿਯਮ",
+    "ਫੈਰਾਡੇ ਦਾ ਨਿਯਮ",
+    "ਐਂਪੀਅਰ ਦਾ ਨਿਯਮ",
+    "ਕੂਲਾਮ ਦਾ ਨਿਯਮ"
+   ],
+   "explanation": "ਬਲ ਚਾਰਜਾਂ ਦੇ ਗੁਣਨਫਲ ਨਾਲ ਵਧਦਾ ਹੈ ਅਤੇ ਦੂਰੀ ਦੇ ਵਰਗ ਅਨੁਸਾਰ ਘਟਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A04-A22": {
+  "en": {
+   "stem": "How much work is done in moving 3 C of charge through 12 V?",
+   "options": [
+    "4 J",
+    "15 J",
+    "9 J",
+    "36 J"
+   ],
+   "explanation": "W = QV = 3 × 12 = 36 J."
+  },
+  "hi": {
+   "stem": "3 C आवेश को 12 V के विभवांतर से ले जाने में कितना कार्य होता है?",
+   "options": [
+    "4 J",
+    "15 J",
+    "9 J",
+    "36 J"
+   ],
+   "explanation": "W = QV = 3 × 12 = 36 J।"
+  },
+  "pa": {
+   "stem": "3 C ਚਾਰਜ ਨੂੰ 12 V ਦੇ ਵਿਭਵ ਅੰਤਰ ਵਿੱਚੋਂ ਲਿਜਾਣ ਵਿੱਚ ਕਿੰਨਾ ਕੰਮ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "4 J",
+    "15 J",
+    "9 J",
+    "36 J"
+   ],
+   "explanation": "W = QV = 3 × 12 = 36 J।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A05-A22": {
+  "en": {
+   "stem": "An ideal ammeter should have a resistance of",
+   "options": [
+    "infinity",
+    "1 ohm",
+    "zero",
+    "100 ohm"
+   ],
+   "explanation": "It is in series, so it must not reduce the current. An ideal voltmeter has infinite resistance."
+  },
+  "hi": {
+   "stem": "आदर्श अमीटर का प्रतिरोध कितना होना चाहिए?",
+   "options": [
+    "अनंत",
+    "1 ओम",
+    "शून्य",
+    "100 ओम"
+   ],
+   "explanation": "यह श्रेणी क्रम में जुड़ता है, इसलिए धारा कम नहीं करनी चाहिए। आदर्श वोल्टमीटर का प्रतिरोध अनंत होता है।"
+  },
+  "pa": {
+   "stem": "ਆਦਰਸ਼ ਐਮੀਟਰ ਦਾ ਪ੍ਰਤੀਰੋਧ ਕਿੰਨਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?",
+   "options": [
+    "ਅਨੰਤ",
+    "1 ਓਮ",
+    "ਸਿਫ਼ਰ",
+    "100 ਓਮ"
+   ],
+   "explanation": "ਇਹ ਲੜੀਵਾਰ ਜੁੜਦਾ ਹੈ, ਇਸ ਲਈ ਇਸ ਨੂੰ ਧਾਰਾ ਘਟਾਉਣੀ ਨਹੀਂ ਚਾਹੀਦੀ। ਆਦਰਸ਼ ਵੋਲਟਮੀਟਰ ਦਾ ਪ੍ਰਤੀਰੋਧ ਅਨੰਤ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A08-A22": {
+  "en": {
+   "stem": "The reciprocal of resistance is called",
+   "options": [
+    "resistivity",
+    "conductance",
+    "capacitance",
+    "inductance"
+   ],
+   "explanation": "Its SI unit is siemens (S), also called mho."
+  },
+  "hi": {
+   "stem": "प्रतिरोध के व्युत्क्रम को क्या कहते हैं?",
+   "options": [
+    "प्रतिरोधकता",
+    "चालकता (कंडक्टेंस)",
+    "धारिता",
+    "प्रेरकत्व"
+   ],
+   "explanation": "इसकी SI इकाई सीमेंस (S) है, जिसे म्हो भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਤੀਰੋਧ ਦੇ ਉਲਟਕ੍ਰਮ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਪ੍ਰਤੀਰੋਧਕਤਾ",
+    "ਚਾਲਕਤਾ (ਕੰਡਕਟੈਂਸ)",
+    "ਧਾਰਕਤਾ",
+    "ਪ੍ਰੇਰਕਤਾ"
+   ],
+   "explanation": "ਇਸ ਦੀ SI ਇਕਾਈ ਸੀਮਨਜ਼ (S) ਹੈ, ਜਿਸ ਨੂੰ ਮਹੋ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A09-A22": {
+  "en": {
+   "stem": "A wire of resistance R is stretched to double its length. Its new resistance is",
+   "options": [
+    "4R",
+    "2R",
+    "R/2",
+    "R/4"
+   ],
+   "explanation": "Length doubles and area becomes half, so R becomes 2 × 2 = 4 times."
+  },
+  "hi": {
+   "stem": "R प्रतिरोध के तार को खींचकर उसकी लंबाई दोगुनी की जाती है। नया प्रतिरोध कितना होगा?",
+   "options": [
+    "4R",
+    "2R",
+    "R/2",
+    "R/4"
+   ],
+   "explanation": "लंबाई दोगुनी और क्षेत्रफल आधा होता है, इसलिए R 2 × 2 = 4 गुना होता है।"
+  },
+  "pa": {
+   "stem": "R ਪ੍ਰਤੀਰੋਧ ਵਾਲੀ ਤਾਰ ਨੂੰ ਖਿੱਚ ਕੇ ਉਸ ਦੀ ਲੰਬਾਈ ਦੁੱਗਣੀ ਕੀਤੀ ਜਾਂਦੀ ਹੈ। ਨਵਾਂ ਪ੍ਰਤੀਰੋਧ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+   "options": [
+    "4R",
+    "2R",
+    "R/2",
+    "R/4"
+   ],
+   "explanation": "ਲੰਬਾਈ ਦੁੱਗਣੀ ਅਤੇ ਖੇਤਰਫਲ ਅੱਧਾ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ R 2 × 2 = 4 ਗੁਣਾ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A11-A20": {
+  "en": {
+   "stem": "At very low temperatures some materials lose all electrical resistance. This is called",
+   "options": [
+    "semiconductivity",
+    "superconductivity",
+    "electrolysis",
+    "polarisation"
+   ],
+   "explanation": "Mercury showed it first, at about 4.2 K, in the work of Kamerlingh Onnes in 1911."
+  },
+  "hi": {
+   "stem": "बहुत कम ताप पर कुछ पदार्थों का विद्युत प्रतिरोध शून्य हो जाता है। इसे क्या कहते हैं?",
+   "options": [
+    "अर्धचालकता",
+    "अतिचालकता",
+    "विद्युत अपघटन",
+    "ध्रुवण"
+   ],
+   "explanation": "कैमरलिंग ओन्स ने 1911 में पारे में लगभग 4.2 K पर इसे पहली बार देखा।"
+  },
+  "pa": {
+   "stem": "ਬਹੁਤ ਘੱਟ ਤਾਪਮਾਨ ਉੱਤੇ ਕੁਝ ਪਦਾਰਥਾਂ ਦਾ ਬਿਜਲਈ ਪ੍ਰਤੀਰੋਧ ਸਿਫ਼ਰ ਹੋ ਜਾਂਦਾ ਹੈ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਅਰਧਚਾਲਕਤਾ",
+    "ਅਤਿਚਾਲਕਤਾ",
+    "ਬਿਜਲਈ ਅਪਘਟਨ",
+    "ਧਰੁਵੀਕਰਨ"
+   ],
+   "explanation": "ਕੈਮਰਲਿੰਗ ਓਨਸ ਨੇ 1911 ਵਿੱਚ ਪਾਰੇ ਵਿੱਚ ਲਗਭਗ 4.2 K ਉੱਤੇ ਇਹ ਪਹਿਲੀ ਵਾਰ ਵੇਖਿਆ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A11-A21": {
+  "en": {
+   "stem": "The filament of an electric bulb is made of",
+   "options": [
+    "copper",
+    "nichrome",
+    "tungsten",
+    "aluminium"
+   ],
+   "explanation": "Tungsten has a very high melting point of about 3400 °C."
+  },
+  "hi": {
+   "stem": "विद्युत बल्ब का फिलामेंट किससे बनता है?",
+   "options": [
+    "ताँबा",
+    "नाइक्रोम",
+    "टंगस्टन",
+    "एल्युमिनियम"
+   ],
+   "explanation": "टंगस्टन का गलनांक बहुत अधिक, लगभग 3400 °C होता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਜਲੀ ਦੇ ਬਲਬ ਦਾ ਫਿਲਾਮੈਂਟ ਕਿਸ ਦਾ ਬਣਦਾ ਹੈ?",
+   "options": [
+    "ਤਾਂਬਾ",
+    "ਨਾਈਕ੍ਰੋਮ",
+    "ਟੰਗਸਟਨ",
+    "ਐਲੂਮੀਨੀਅਮ"
+   ],
+   "explanation": "ਟੰਗਸਟਨ ਦਾ ਪਿਘਲਣ ਅੰਕ ਬਹੁਤ ਉੱਚਾ, ਲਗਭਗ 3400 °C ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A11-A22": {
+  "en": {
+   "stem": "When a metal is heated, its electrical resistance",
+   "options": [
+    "decreases",
+    "stays the same",
+    "becomes zero",
+    "increases"
+   ],
+   "explanation": "In semiconductors the opposite happens: resistance falls on heating."
+  },
+  "hi": {
+   "stem": "गर्म करने पर धातु का विद्युत प्रतिरोध कैसे बदलता है?",
+   "options": [
+    "घटता है",
+    "वही रहता है",
+    "शून्य हो जाता है",
+    "बढ़ता है"
+   ],
+   "explanation": "अर्धचालकों में इसका उलटा होता है: गर्म करने पर प्रतिरोध घटता है।"
+  },
+  "pa": {
+   "stem": "ਗਰਮ ਕਰਨ ਉੱਤੇ ਧਾਤ ਦਾ ਬਿਜਲਈ ਪ੍ਰਤੀਰੋਧ ਕਿਵੇਂ ਬਦਲਦਾ ਹੈ?",
+   "options": [
+    "ਘਟਦਾ ਹੈ",
+    "ਓਨਾ ਹੀ ਰਹਿੰਦਾ ਹੈ",
+    "ਸਿਫ਼ਰ ਹੋ ਜਾਂਦਾ ਹੈ",
+    "ਵਧਦਾ ਹੈ"
+   ],
+   "explanation": "ਅਰਧਚਾਲਕਾਂ ਵਿੱਚ ਇਸ ਦਾ ਉਲਟ ਹੁੰਦਾ ਹੈ: ਗਰਮ ਕਰਨ ਉੱਤੇ ਪ੍ਰਤੀਰੋਧ ਘਟਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A13-A22": {
+  "en": {
+   "stem": "Resistors of 2 Ω, 3 Ω and 5 Ω are joined in series. The total resistance is",
+   "options": [
+    "30 Ω",
+    "1 Ω",
+    "10 Ω",
+    "5 Ω"
+   ],
+   "explanation": "In series, R = 2 + 3 + 5 = 10 Ω."
+  },
+  "hi": {
+   "stem": "2 Ω, 3 Ω और 5 Ω के प्रतिरोधक श्रेणी क्रम में जुड़े हैं। कुल प्रतिरोध कितना है?",
+   "options": [
+    "30 Ω",
+    "1 Ω",
+    "10 Ω",
+    "5 Ω"
+   ],
+   "explanation": "श्रेणी क्रम में R = 2 + 3 + 5 = 10 Ω।"
+  },
+  "pa": {
+   "stem": "2 Ω, 3 Ω ਅਤੇ 5 Ω ਦੇ ਪ੍ਰਤੀਰੋਧਕ ਲੜੀਵਾਰ ਜੁੜੇ ਹਨ। ਕੁੱਲ ਪ੍ਰਤੀਰੋਧ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "30 Ω",
+    "1 Ω",
+    "10 Ω",
+    "5 Ω"
+   ],
+   "explanation": "ਲੜੀਵਾਰ ਜੋੜ ਵਿੱਚ R = 2 + 3 + 5 = 10 Ω।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A15-A24": {
+  "en": {
+   "stem": "Resistors of 6 Ω and 3 Ω are joined in parallel. The equivalent resistance is",
+   "options": [
+    "9 Ω",
+    "4.5 Ω",
+    "18 Ω",
+    "2 Ω"
+   ],
+   "explanation": "R = (6 × 3) ÷ (6 + 3) = 18 ÷ 9 = 2 Ω."
+  },
+  "hi": {
+   "stem": "6 Ω और 3 Ω के प्रतिरोधक समांतर क्रम में जुड़े हैं। तुल्य प्रतिरोध कितना है?",
+   "options": [
+    "9 Ω",
+    "4.5 Ω",
+    "18 Ω",
+    "2 Ω"
+   ],
+   "explanation": "R = (6 × 3) ÷ (6 + 3) = 18 ÷ 9 = 2 Ω।"
+  },
+  "pa": {
+   "stem": "6 Ω ਅਤੇ 3 Ω ਦੇ ਪ੍ਰਤੀਰੋਧਕ ਸਮਾਂਤਰ ਜੁੜੇ ਹਨ। ਤੁਲ ਪ੍ਰਤੀਰੋਧ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "9 Ω",
+    "4.5 Ω",
+    "18 Ω",
+    "2 Ω"
+   ],
+   "explanation": "R = (6 × 3) ÷ (6 + 3) = 18 ÷ 9 = 2 Ω।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A16-A24": {
+  "en": {
+   "stem": "What is the resistance of a 100 W, 220 V bulb?",
+   "options": [
+    "220 Ω",
+    "2.2 Ω",
+    "44 Ω",
+    "484 Ω"
+   ],
+   "explanation": "R = V² ÷ P = 220 × 220 ÷ 100 = 484 Ω."
+  },
+  "hi": {
+   "stem": "100 W, 220 V के बल्ब का प्रतिरोध कितना है?",
+   "options": [
+    "220 Ω",
+    "2.2 Ω",
+    "44 Ω",
+    "484 Ω"
+   ],
+   "explanation": "R = V² ÷ P = 220 × 220 ÷ 100 = 484 Ω।"
+  },
+  "pa": {
+   "stem": "100 W, 220 V ਦੇ ਬਲਬ ਦਾ ਪ੍ਰਤੀਰੋਧ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "220 Ω",
+    "2.2 Ω",
+    "44 Ω",
+    "484 Ω"
+   ],
+   "explanation": "R = V² ÷ P = 220 × 220 ÷ 100 = 484 Ω।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A17-A24": {
+  "en": {
+   "stem": "A 2000 W heater runs for 3 hours a day. How many units does it use in 30 days?",
+   "options": [
+    "60 units",
+    "6 units",
+    "180 units",
+    "1800 units"
+   ],
+   "explanation": "Energy = 2 kW × 3 h × 30 = 180 kWh, and 1 kWh is one unit."
+  },
+  "hi": {
+   "stem": "2000 W का हीटर प्रतिदिन 3 घंटे चलता है। 30 दिन में कितनी यूनिट खर्च होंगी?",
+   "options": [
+    "60 यूनिट",
+    "6 यूनिट",
+    "180 यूनिट",
+    "1800 यूनिट"
+   ],
+   "explanation": "ऊर्जा = 2 kW × 3 h × 30 = 180 kWh और 1 kWh एक यूनिट है।"
+  },
+  "pa": {
+   "stem": "2000 W ਦਾ ਹੀਟਰ ਰੋਜ਼ 3 ਘੰਟੇ ਚੱਲਦਾ ਹੈ। 30 ਦਿਨਾਂ ਵਿੱਚ ਕਿੰਨੇ ਯੂਨਿਟ ਖ਼ਰਚ ਹੋਣਗੇ?",
+   "options": [
+    "60 ਯੂਨਿਟ",
+    "6 ਯੂਨਿਟ",
+    "180 ਯੂਨਿਟ",
+    "1800 ਯੂਨਿਟ"
+   ],
+   "explanation": "ਊਰਜਾ = 2 kW × 3 h × 30 = 180 kWh ਅਤੇ 1 kWh ਇੱਕ ਯੂਨਿਟ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A18-A22": {
+  "en": {
+   "stem": "The heating element of an electric iron is made of",
+   "options": [
+    "copper",
+    "tungsten",
+    "nichrome",
+    "silver"
+   ],
+   "explanation": "Nichrome has high resistivity and does not oxidise easily when red hot."
+  },
+  "hi": {
+   "stem": "विद्युत इस्तरी का तापन अवयव किससे बनता है?",
+   "options": [
+    "ताँबा",
+    "टंगस्टन",
+    "नाइक्रोम",
+    "चाँदी"
+   ],
+   "explanation": "नाइक्रोम की प्रतिरोधकता अधिक है और वह लाल गर्म होने पर भी आसानी से ऑक्सीकृत नहीं होता।"
+  },
+  "pa": {
+   "stem": "ਬਿਜਲੀ ਦੀ ਪ੍ਰੈੱਸ ਦਾ ਗਰਮ ਹੋਣ ਵਾਲਾ ਹਿੱਸਾ ਕਿਸ ਦਾ ਬਣਦਾ ਹੈ?",
+   "options": [
+    "ਤਾਂਬਾ",
+    "ਟੰਗਸਟਨ",
+    "ਨਾਈਕ੍ਰੋਮ",
+    "ਚਾਂਦੀ"
+   ],
+   "explanation": "ਨਾਈਕ੍ਰੋਮ ਦੀ ਪ੍ਰਤੀਰੋਧਕਤਾ ਵੱਧ ਹੈ ਅਤੇ ਲਾਲ ਗਰਮ ਹੋਣ ਉੱਤੇ ਵੀ ਇਸ ਦਾ ਆਕਸੀਕਰਨ ਸੌਖਾ ਨਹੀਂ ਹੁੰਦਾ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A19-A22": {
+  "en": {
+   "stem": "A fuse wire should have",
+   "options": [
+    "high melting point and low resistance",
+    "high melting point and high resistance",
+    "low melting point and zero resistance",
+    "low melting point and high resistance"
+   ],
+   "explanation": "It is usually an alloy of tin and lead, so it melts quickly when the current is too large."
+  },
+  "hi": {
+   "stem": "फ्यूज तार में कौन-से गुण होने चाहिए?",
+   "options": [
+    "अधिक गलनांक और कम प्रतिरोध",
+    "अधिक गलनांक और अधिक प्रतिरोध",
+    "कम गलनांक और शून्य प्रतिरोध",
+    "कम गलनांक और अधिक प्रतिरोध"
+   ],
+   "explanation": "यह प्रायः टिन और सीसे की मिश्रधातु होता है, इसलिए अधिक धारा पर तुरंत पिघलता है।"
+  },
+  "pa": {
+   "stem": "ਫਿਊਜ਼ ਤਾਰ ਵਿੱਚ ਕਿਹੜੇ ਗੁਣ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ?",
+   "options": [
+    "ਵੱਧ ਪਿਘਲਣ ਅੰਕ ਅਤੇ ਘੱਟ ਪ੍ਰਤੀਰੋਧ",
+    "ਵੱਧ ਪਿਘਲਣ ਅੰਕ ਅਤੇ ਵੱਧ ਪ੍ਰਤੀਰੋਧ",
+    "ਘੱਟ ਪਿਘਲਣ ਅੰਕ ਅਤੇ ਸਿਫ਼ਰ ਪ੍ਰਤੀਰੋਧ",
+    "ਘੱਟ ਪਿਘਲਣ ਅੰਕ ਅਤੇ ਵੱਧ ਪ੍ਰਤੀਰੋਧ"
+   ],
+   "explanation": "ਇਹ ਆਮ ਤੌਰ ਉੱਤੇ ਟਿਨ ਅਤੇ ਸਿੱਕੇ ਦੀ ਮਿਸ਼ਰਤ ਧਾਤ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਵੱਧ ਧਾਰਾ ਉੱਤੇ ਤੁਰੰਤ ਪਿਘਲਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A21-A24": {
+  "en": {
+   "stem": "In the old Indian wiring colour code, which wire is green?",
+   "options": [
+    "Earth wire",
+    "Live wire",
+    "Neutral wire",
+    "Return wire"
+   ],
+   "explanation": "In this code the live wire is red and the neutral wire is black."
+  },
+  "hi": {
+   "stem": "भारत के पुराने घरेलू तार रंग कोड में हरा तार कौन-सा है?",
+   "options": [
+    "भूसंपर्क तार",
+    "विद्युन्मय तार",
+    "उदासीन तार",
+    "वापसी तार"
+   ],
+   "explanation": "इस कोड में विद्युन्मय तार लाल और उदासीन तार काला होता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਪੁਰਾਣੇ ਘਰੇਲੂ ਤਾਰ ਰੰਗ ਕੋਡ ਵਿੱਚ ਹਰੀ ਤਾਰ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਅਰਥ ਤਾਰ",
+    "ਲਾਈਵ ਤਾਰ",
+    "ਨਿਊਟਰਲ ਤਾਰ",
+    "ਵਾਪਸੀ ਤਾਰ"
+   ],
+   "explanation": "ਇਸ ਕੋਡ ਵਿੱਚ ਲਾਈਵ ਤਾਰ ਲਾਲ ਅਤੇ ਨਿਊਟਰਲ ਤਾਰ ਕਾਲੀ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-008-PAIR-A22-A24": {
+  "en": {
+   "stem": "What is the frequency of household AC supply in India?",
+   "options": [
+    "60 Hz",
+    "100 Hz",
+    "50 Hz",
+    "220 Hz"
+   ],
+   "explanation": "The supply is about 230 V, and the current changes direction 100 times a second."
+  },
+  "hi": {
+   "stem": "भारत में घरेलू प्रत्यावर्ती धारा की आवृत्ति कितनी है?",
+   "options": [
+    "60 Hz",
+    "100 Hz",
+    "50 Hz",
+    "220 Hz"
+   ],
+   "explanation": "आपूर्ति लगभग 230 V की है और धारा प्रति सेकंड 100 बार दिशा बदलती है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਘਰੇਲੂ ਪ੍ਰਤਿਵਰਤੀ ਧਾਰਾ ਦੀ ਆਵਿਰਤੀ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "60 Hz",
+    "100 Hz",
+    "50 Hz",
+    "220 Hz"
+   ],
+   "explanation": "ਸਪਲਾਈ ਲਗਭਗ 230 V ਦੀ ਹੈ ਅਤੇ ਧਾਰਾ ਇੱਕ ਸਕਿੰਟ ਵਿੱਚ 100 ਵਾਰ ਦਿਸ਼ਾ ਬਦਲਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A01-A21": {
+  "en": {
+   "stem": "Which of these is a natural magnet?",
+   "options": [
+    "Alnico",
+    "Soft iron",
+    "Steel needle",
+    "Lodestone"
+   ],
+   "explanation": "Lodestone is the iron ore magnetite, Fe₃O₄. Alnico is an alloy used for artificial magnets."
+  },
+  "hi": {
+   "stem": "इनमें से प्राकृतिक चुंबक कौन-सा है?",
+   "options": [
+    "एल्निको",
+    "नरम लोहा",
+    "इस्पात की सुई",
+    "चुंबक पत्थर"
+   ],
+   "explanation": "चुंबक पत्थर लौह अयस्क मैग्नेटाइट, Fe₃O₄, है। एल्निको कृत्रिम चुंबक की मिश्रधातु है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੁਦਰਤੀ ਚੁੰਬਕ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਐਲਨੀਕੋ",
+    "ਨਰਮ ਲੋਹਾ",
+    "ਸਟੀਲ ਦੀ ਸੂਈ",
+    "ਚੁੰਬਕ ਪੱਥਰ"
+   ],
+   "explanation": "ਚੁੰਬਕ ਪੱਥਰ ਲੋਹੇ ਦੀ ਕੱਚੀ ਧਾਤ ਮੈਗਨੇਟਾਈਟ, Fe₃O₄, ਹੈ। ਐਲਨੀਕੋ ਬਣਾਉਟੀ ਚੁੰਬਕਾਂ ਦੀ ਮਿਸ਼ਰਤ ਧਾਤ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A01-A22": {
+  "en": {
+   "stem": "Which is the surest test of a magnet?",
+   "options": [
+    "Repulsion",
+    "Attraction",
+    "Its weight",
+    "Its colour"
+   ],
+   "explanation": "A magnet attracts plain iron too, but only another magnet can be repelled."
+  },
+  "hi": {
+   "stem": "चुंबक की सबसे विश्वसनीय पहचान क्या है?",
+   "options": [
+    "प्रतिकर्षण",
+    "आकर्षण",
+    "उसका भार",
+    "उसका रंग"
+   ],
+   "explanation": "चुंबक साधारण लोहे को भी आकर्षित करता है, पर प्रतिकर्षण केवल दूसरे चुंबक से होता है।"
+  },
+  "pa": {
+   "stem": "ਚੁੰਬਕ ਦੀ ਸਭ ਤੋਂ ਪੱਕੀ ਪਛਾਣ ਕੀ ਹੈ?",
+   "options": [
+    "ਧੱਕਣਾ (ਵਿਕਰਸ਼ਣ)",
+    "ਖਿੱਚਣਾ (ਆਕਰਸ਼ਣ)",
+    "ਉਸ ਦਾ ਭਾਰ",
+    "ਉਸ ਦਾ ਰੰਗ"
+   ],
+   "explanation": "ਚੁੰਬਕ ਆਮ ਲੋਹੇ ਨੂੰ ਵੀ ਖਿੱਚਦਾ ਹੈ, ਪਰ ਧੱਕਦਾ ਸਿਰਫ਼ ਦੂਜੇ ਚੁੰਬਕ ਨੂੰ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A01-A23": {
+  "en": {
+   "stem": "If a bar magnet is cut into two equal halves across its length, each piece will have",
+   "options": [
+    "only a north pole",
+    "both north and south poles",
+    "only a south pole",
+    "no magnetism"
+   ],
+   "explanation": "Magnetic poles always occur in pairs, so a single pole cannot be obtained."
+  },
+  "hi": {
+   "stem": "एक छड़ चुंबक को बीच से दो बराबर भागों में काटने पर प्रत्येक भाग में क्या होगा?",
+   "options": [
+    "केवल उत्तर ध्रुव",
+    "उत्तर और दक्षिण दोनों ध्रुव",
+    "केवल दक्षिण ध्रुव",
+    "कोई चुंबकत्व नहीं"
+   ],
+   "explanation": "चुंबकीय ध्रुव सदैव जोड़े में होते हैं, इसलिए अकेला ध्रुव नहीं मिल सकता।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਛੜ ਚੁੰਬਕ ਨੂੰ ਵਿਚਕਾਰੋਂ ਦੋ ਬਰਾਬਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਕੱਟਣ ਉੱਤੇ ਹਰ ਹਿੱਸੇ ਵਿੱਚ ਕੀ ਹੋਵੇਗਾ?",
+   "options": [
+    "ਸਿਰਫ਼ ਉੱਤਰੀ ਧਰੁਵ",
+    "ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਦੋਵੇਂ ਧਰੁਵ",
+    "ਸਿਰਫ਼ ਦੱਖਣੀ ਧਰੁਵ",
+    "ਕੋਈ ਚੁੰਬਕਤਾ ਨਹੀਂ"
+   ],
+   "explanation": "ਚੁੰਬਕੀ ਧਰੁਵ ਹਮੇਸ਼ਾ ਜੋੜੇ ਵਿੱਚ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਇਕੱਲਾ ਧਰੁਵ ਨਹੀਂ ਮਿਲ ਸਕਦਾ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A02-A23": {
+  "en": {
+   "stem": "Two magnetic field lines never cross each other because",
+   "options": [
+    "they repel each other",
+    "they are always straight",
+    "they carry charge",
+    "a field has one direction at a point"
+   ],
+   "explanation": "If they crossed, a compass there would have to point in two directions at once."
+  },
+  "hi": {
+   "stem": "दो चुंबकीय क्षेत्र रेखाएँ एक-दूसरे को क्यों नहीं काटतीं?",
+   "options": [
+    "वे एक-दूसरे को प्रतिकर्षित करती हैं",
+    "वे सदैव सीधी होती हैं",
+    "उनमें आवेश होता है",
+    "एक बिंदु पर क्षेत्र की एक ही दिशा होती है"
+   ],
+   "explanation": "काटने पर वहाँ रखी कंपास सुई को एक साथ दो दिशाएँ दिखानी पड़तीं।"
+  },
+  "pa": {
+   "stem": "ਦੋ ਚੁੰਬਕੀ ਖੇਤਰ ਰੇਖਾਵਾਂ ਇੱਕ-ਦੂਜੇ ਨੂੰ ਕਿਉਂ ਨਹੀਂ ਕੱਟਦੀਆਂ?",
+   "options": [
+    "ਉਹ ਇੱਕ-ਦੂਜੇ ਨੂੰ ਧੱਕਦੀਆਂ ਹਨ",
+    "ਉਹ ਹਮੇਸ਼ਾ ਸਿੱਧੀਆਂ ਹੁੰਦੀਆਂ ਹਨ",
+    "ਉਨ੍ਹਾਂ ਵਿੱਚ ਚਾਰਜ ਹੁੰਦਾ ਹੈ",
+    "ਇੱਕ ਬਿੰਦੂ ਉੱਤੇ ਖੇਤਰ ਦੀ ਇੱਕੋ ਦਿਸ਼ਾ ਹੁੰਦੀ ਹੈ"
+   ],
+   "explanation": "ਕੱਟਣ ਉੱਤੇ ਉੱਥੇ ਰੱਖੀ ਕੰਪਾਸ ਸੂਈ ਨੂੰ ਇੱਕੋ ਵੇਲੇ ਦੋ ਦਿਸ਼ਾਵਾਂ ਵਿਖਾਉਣੀਆਂ ਪੈਂਦੀਆਂ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A03-A22": {
+  "en": {
+   "stem": "What is the SI unit of magnetic field strength (flux density)?",
+   "options": [
+    "weber",
+    "gauss",
+    "ampere",
+    "tesla"
+   ],
+   "explanation": "Gauss is the CGS unit: 1 tesla = 10⁴ gauss."
+  },
+  "hi": {
+   "stem": "चुंबकीय क्षेत्र (फ्लक्स घनत्व) की SI इकाई क्या है?",
+   "options": [
+    "वेबर",
+    "गॉस",
+    "एम्पियर",
+    "टेस्ला"
+   ],
+   "explanation": "गॉस CGS इकाई है: 1 टेस्ला = 10⁴ गॉस।"
+  },
+  "pa": {
+   "stem": "ਚੁੰਬਕੀ ਖੇਤਰ (ਫਲਕਸ ਘਣਤਾ) ਦੀ SI ਇਕਾਈ ਕੀ ਹੈ?",
+   "options": [
+    "ਵੈਬਰ",
+    "ਗੌਸ",
+    "ਐਂਪੀਅਰ",
+    "ਟੈਸਲਾ"
+   ],
+   "explanation": "ਗੌਸ CGS ਇਕਾਈ ਹੈ: 1 ਟੈਸਲਾ = 10⁴ ਗੌਸ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A03-A23": {
+  "en": {
+   "stem": "Where is the magnetic field of a bar magnet strongest?",
+   "options": [
+    "At its poles",
+    "At its centre",
+    "Midway above it",
+    "Equal everywhere"
+   ],
+   "explanation": "Field lines are closest together near the poles."
+  },
+  "hi": {
+   "stem": "छड़ चुंबक का चुंबकीय क्षेत्र कहाँ सबसे प्रबल होता है?",
+   "options": [
+    "ध्रुवों पर",
+    "केंद्र पर",
+    "बीच में ऊपर",
+    "हर जगह समान"
+   ],
+   "explanation": "ध्रुवों के पास क्षेत्र रेखाएँ सबसे पास-पास होती हैं।"
+  },
+  "pa": {
+   "stem": "ਛੜ ਚੁੰਬਕ ਦਾ ਚੁੰਬਕੀ ਖੇਤਰ ਕਿੱਥੇ ਸਭ ਤੋਂ ਤਕੜਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਧਰੁਵਾਂ ਉੱਤੇ",
+    "ਕੇਂਦਰ ਉੱਤੇ",
+    "ਵਿਚਕਾਰ ਉੱਪਰ ਵੱਲ",
+    "ਹਰ ਥਾਂ ਇੱਕੋ ਜਿਹਾ"
+   ],
+   "explanation": "ਧਰੁਵਾਂ ਨੇੜੇ ਖੇਤਰ ਰੇਖਾਵਾਂ ਸਭ ਤੋਂ ਨੇੜੇ-ਨੇੜੇ ਹੁੰਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A04-A22": {
+  "en": {
+   "stem": "What is the angle of dip at the Earth's magnetic poles?",
+   "options": [
+    "0°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "explanation": "A free needle stands vertical at the poles. At the magnetic equator the dip is 0°."
+  },
+  "hi": {
+   "stem": "पृथ्वी के चुंबकीय ध्रुवों पर नति कोण कितना होता है?",
+   "options": [
+    "0°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "explanation": "ध्रुवों पर स्वतंत्र सुई ऊर्ध्वाधर रहती है। चुंबकीय भूमध्य रेखा पर नति 0° होती है।"
+  },
+  "pa": {
+   "stem": "ਧਰਤੀ ਦੇ ਚੁੰਬਕੀ ਧਰੁਵਾਂ ਉੱਤੇ ਝੁਕਾਅ ਕੋਣ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "0°",
+    "45°",
+    "60°",
+    "90°"
+   ],
+   "explanation": "ਧਰੁਵਾਂ ਉੱਤੇ ਖੁੱਲ੍ਹੀ ਸੂਈ ਸਿੱਧੀ ਖੜ੍ਹੀ ਰਹਿੰਦੀ ਹੈ। ਚੁੰਬਕੀ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਝੁਕਾਅ 0° ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A04-A23": {
+  "en": {
+   "stem": "The angle between true north and magnetic north at a place is called",
+   "options": [
+    "magnetic declination",
+    "angle of dip",
+    "latitude",
+    "critical angle"
+   ],
+   "explanation": "The angle of dip is the tilt of the Earth's field from the horizontal."
+  },
+  "hi": {
+   "stem": "किसी स्थान पर भौगोलिक उत्तर और चुंबकीय उत्तर के बीच का कोण क्या कहलाता है?",
+   "options": [
+    "चुंबकीय दिक्पात",
+    "नति कोण",
+    "अक्षांश",
+    "क्रांतिक कोण"
+   ],
+   "explanation": "नति कोण पृथ्वी के क्षेत्र का क्षैतिज से झुकाव है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਥਾਂ ਉੱਤੇ ਭੂਗੋਲਿਕ ਉੱਤਰ ਅਤੇ ਚੁੰਬਕੀ ਉੱਤਰ ਵਿਚਕਾਰਲਾ ਕੋਣ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਚੁੰਬਕੀ ਦਿਕਪਾਤ",
+    "ਝੁਕਾਅ ਕੋਣ (ਡਿਪ)",
+    "ਅਕਸ਼ਾਂਸ਼",
+    "ਕ੍ਰਾਂਤਿਕ ਕੋਣ"
+   ],
+   "explanation": "ਝੁਕਾਅ ਕੋਣ ਧਰਤੀ ਦੇ ਖੇਤਰ ਦਾ ਲੇਟਵੀਂ ਦਿਸ਼ਾ ਤੋਂ ਝੁਕਾਅ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A05-A21": {
+  "en": {
+   "stem": "Which of these substances is diamagnetic?",
+   "options": [
+    "Iron",
+    "Bismuth",
+    "Nickel",
+    "Aluminium"
+   ],
+   "explanation": "A diamagnetic substance is weakly repelled by a magnet. Aluminium is paramagnetic."
+  },
+  "hi": {
+   "stem": "इनमें से प्रतिचुंबकीय पदार्थ कौन-सा है?",
+   "options": [
+    "लोहा",
+    "बिस्मथ",
+    "निकल",
+    "एल्युमिनियम"
+   ],
+   "explanation": "प्रतिचुंबकीय पदार्थ चुंबक से हल्का प्रतिकर्षित होता है। एल्युमिनियम अनुचुंबकीय है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਪ੍ਰਤੀ-ਚੁੰਬਕੀ ਪਦਾਰਥ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਲੋਹਾ",
+    "ਬਿਸਮਥ",
+    "ਨਿਕਲ",
+    "ਐਲੂਮੀਨੀਅਮ"
+   ],
+   "explanation": "ਪ੍ਰਤੀ-ਚੁੰਬਕੀ ਪਦਾਰਥ ਨੂੰ ਚੁੰਬਕ ਹਲਕਾ ਜਿਹਾ ਧੱਕਦਾ ਹੈ। ਐਲੂਮੀਨੀਅਮ ਅਨੁ-ਚੁੰਬਕੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A05-A22": {
+  "en": {
+   "stem": "The temperature above which a ferromagnetic material loses its strong magnetism is the",
+   "options": [
+    "critical temperature",
+    "boiling point",
+    "Curie temperature",
+    "absolute zero"
+   ],
+   "explanation": "For iron it is about 770 °C."
+  },
+  "hi": {
+   "stem": "जिस ताप से ऊपर लौहचुंबकीय पदार्थ अपना प्रबल चुंबकत्व खो देता है, उसे क्या कहते हैं?",
+   "options": [
+    "क्रांतिक ताप",
+    "क्वथनांक",
+    "क्यूरी ताप",
+    "परम शून्य"
+   ],
+   "explanation": "लोहे के लिए यह लगभग 770 °C है।"
+  },
+  "pa": {
+   "stem": "ਜਿਸ ਤਾਪਮਾਨ ਤੋਂ ਉੱਪਰ ਲੋਹ-ਚੁੰਬਕੀ ਪਦਾਰਥ ਆਪਣੀ ਤਕੜੀ ਚੁੰਬਕਤਾ ਗੁਆ ਦਿੰਦਾ ਹੈ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਕ੍ਰਾਂਤਿਕ ਤਾਪਮਾਨ",
+    "ਉਬਾਲ ਅੰਕ",
+    "ਕਿਊਰੀ ਤਾਪਮਾਨ",
+    "ਪਰਮ ਸਿਫ਼ਰ"
+   ],
+   "explanation": "ਲੋਹੇ ਲਈ ਇਹ ਲਗਭਗ 770 °C ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A05-A23": {
+  "en": {
+   "stem": "Which group contains only ferromagnetic metals?",
+   "options": [
+    "Iron, copper, zinc",
+    "Aluminium, nickel, lead",
+    "Gold, silver, copper",
+    "Iron, cobalt, nickel"
+   ],
+   "explanation": "They are strongly attracted by a magnet and can be made into magnets."
+  },
+  "hi": {
+   "stem": "किस समूह में केवल लौहचुंबकीय धातुएँ हैं?",
+   "options": [
+    "लोहा, ताँबा, जस्ता",
+    "एल्युमिनियम, निकल, सीसा",
+    "सोना, चाँदी, ताँबा",
+    "लोहा, कोबाल्ट, निकल"
+   ],
+   "explanation": "चुंबक इन्हें प्रबलता से आकर्षित करता है और इनसे चुंबक बनाए जा सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਸਮੂਹ ਵਿੱਚ ਸਿਰਫ਼ ਲੋਹ-ਚੁੰਬਕੀ ਧਾਤਾਂ ਹਨ?",
+   "options": [
+    "ਲੋਹਾ, ਤਾਂਬਾ, ਜ਼ਿੰਕ",
+    "ਐਲੂਮੀਨੀਅਮ, ਨਿਕਲ, ਸਿੱਕਾ",
+    "ਸੋਨਾ, ਚਾਂਦੀ, ਤਾਂਬਾ",
+    "ਲੋਹਾ, ਕੋਬਾਲਟ, ਨਿਕਲ"
+   ],
+   "explanation": "ਚੁੰਬਕ ਇਨ੍ਹਾਂ ਨੂੰ ਜ਼ੋਰ ਨਾਲ ਖਿੱਚਦਾ ਹੈ ਅਤੇ ਇਨ੍ਹਾਂ ਤੋਂ ਚੁੰਬਕ ਬਣਾਏ ਜਾ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A06-A23": {
+  "en": {
+   "stem": "Permanent magnets are usually made of",
+   "options": [
+    "soft iron",
+    "steel or alnico",
+    "copper",
+    "aluminium"
+   ],
+   "explanation": "These keep their magnetism for a long time, unlike soft iron."
+  },
+  "hi": {
+   "stem": "स्थायी चुंबक सामान्यतः किससे बनाए जाते हैं?",
+   "options": [
+    "नरम लोहा",
+    "इस्पात या एल्निको",
+    "ताँबा",
+    "एल्युमिनियम"
+   ],
+   "explanation": "नरम लोहे के विपरीत इनका चुंबकत्व लंबे समय तक बना रहता है।"
+  },
+  "pa": {
+   "stem": "ਸਥਾਈ ਚੁੰਬਕ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸ ਦੇ ਬਣਾਏ ਜਾਂਦੇ ਹਨ?",
+   "options": [
+    "ਨਰਮ ਲੋਹਾ",
+    "ਸਟੀਲ ਜਾਂ ਐਲਨੀਕੋ",
+    "ਤਾਂਬਾ",
+    "ਐਲੂਮੀਨੀਅਮ"
+   ],
+   "explanation": "ਨਰਮ ਲੋਹੇ ਤੋਂ ਉਲਟ ਇਨ੍ਹਾਂ ਦੀ ਚੁੰਬਕਤਾ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਰਹਿੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A07-A23": {
+  "en": {
+   "stem": "If the current in a straight wire is doubled, the magnetic field at a fixed point near it becomes",
+   "options": [
+    "half",
+    "four times",
+    "double",
+    "unchanged"
+   ],
+   "explanation": "The field is proportional to the current and falls as distance from the wire increases."
+  },
+  "hi": {
+   "stem": "सीधे तार में धारा दोगुनी करने पर उसके पास किसी निश्चित बिंदु पर चुंबकीय क्षेत्र कितना होगा?",
+   "options": [
+    "आधा",
+    "चार गुना",
+    "दोगुना",
+    "अपरिवर्तित"
+   ],
+   "explanation": "क्षेत्र धारा के समानुपाती होता है और तार से दूरी बढ़ने पर घटता है।"
+  },
+  "pa": {
+   "stem": "ਸਿੱਧੀ ਤਾਰ ਵਿੱਚ ਧਾਰਾ ਦੁੱਗਣੀ ਕਰਨ ਉੱਤੇ ਉਸ ਨੇੜਲੇ ਕਿਸੇ ਪੱਕੇ ਬਿੰਦੂ ਉੱਤੇ ਚੁੰਬਕੀ ਖੇਤਰ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+   "options": [
+    "ਅੱਧਾ",
+    "ਚਾਰ ਗੁਣਾ",
+    "ਦੁੱਗਣਾ",
+    "ਓਨਾ ਹੀ"
+   ],
+   "explanation": "ਖੇਤਰ ਧਾਰਾ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਤਾਰ ਤੋਂ ਦੂਰੀ ਵਧਣ ਉੱਤੇ ਘਟਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A09-A23": {
+  "en": {
+   "stem": "The magnetic field inside a long current-carrying solenoid is",
+   "options": [
+    "zero",
+    "uniform",
+    "strongest at one end only",
+    "circular"
+   ],
+   "explanation": "Field lines inside it are parallel and evenly spaced."
+  },
+  "hi": {
+   "stem": "लंबी धारावाही परिनालिका के अंदर चुंबकीय क्षेत्र कैसा होता है?",
+   "options": [
+    "शून्य",
+    "एकसमान",
+    "केवल एक सिरे पर प्रबल",
+    "वृत्ताकार"
+   ],
+   "explanation": "इसके अंदर क्षेत्र रेखाएँ समांतर और समान दूरी पर होती हैं।"
+  },
+  "pa": {
+   "stem": "ਲੰਮੇ ਧਾਰਾ ਵਾਲੇ ਸੋਲੀਨਾਇਡ ਦੇ ਅੰਦਰ ਚੁੰਬਕੀ ਖੇਤਰ ਕਿਹੋ ਜਿਹਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਸਿਫ਼ਰ",
+    "ਇਕਸਾਰ",
+    "ਸਿਰਫ਼ ਇੱਕ ਸਿਰੇ ਉੱਤੇ ਤਕੜਾ",
+    "ਗੋਲ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਅੰਦਰ ਖੇਤਰ ਰੇਖਾਵਾਂ ਸਮਾਂਤਰ ਅਤੇ ਬਰਾਬਰ ਦੂਰੀ ਉੱਤੇ ਹੁੰਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A10-A23": {
+  "en": {
+   "stem": "Which change will not make an electromagnet stronger?",
+   "options": [
+    "Increasing the current",
+    "Increasing the number of turns",
+    "Using a soft iron core",
+    "Replacing the iron core with wood"
+   ],
+   "explanation": "Wood is not magnetic, so the field becomes much weaker."
+  },
+  "hi": {
+   "stem": "कौन-सा बदलाव विद्युत चुंबक को अधिक प्रबल नहीं बनाता?",
+   "options": [
+    "धारा बढ़ाना",
+    "फेरों की संख्या बढ़ाना",
+    "नरम लोहे का क्रोड",
+    "लोहे की जगह लकड़ी का क्रोड"
+   ],
+   "explanation": "लकड़ी चुंबकीय नहीं है, इसलिए क्षेत्र बहुत कमजोर हो जाता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਬਦਲਾਅ ਬਿਜਲਈ ਚੁੰਬਕ ਨੂੰ ਵੱਧ ਤਕੜਾ ਨਹੀਂ ਬਣਾਉਂਦਾ?",
+   "options": [
+    "ਧਾਰਾ ਵਧਾਉਣਾ",
+    "ਫੇਰਿਆਂ ਦੀ ਗਿਣਤੀ ਵਧਾਉਣਾ",
+    "ਨਰਮ ਲੋਹੇ ਦੀ ਕੋਰ",
+    "ਲੋਹੇ ਦੀ ਥਾਂ ਲੱਕੜ ਦੀ ਕੋਰ"
+   ],
+   "explanation": "ਲੱਕੜ ਚੁੰਬਕੀ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਖੇਤਰ ਬਹੁਤ ਕਮਜ਼ੋਰ ਹੋ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A11-A23": {
+  "en": {
+   "stem": "Large electromagnets are used in scrap yards to",
+   "options": [
+    "lift heavy iron scrap",
+    "melt the iron scrap",
+    "weigh copper wires",
+    "generate power"
+   ],
+   "explanation": "The load is dropped simply by switching off the current."
+  },
+  "hi": {
+   "stem": "कबाड़ गोदामों में बड़े विद्युत चुंबक किस काम आते हैं?",
+   "options": [
+    "लोहे का कबाड़ उठाने और अलग करने में",
+    "लोहा पिघलाने में",
+    "ताँबा तौलने में",
+    "विद्युत उत्पादन में"
+   ],
+   "explanation": "धारा बंद करते ही भार छूट जाता है।"
+  },
+  "pa": {
+   "stem": "ਕਬਾੜ ਦੇ ਗੋਦਾਮਾਂ ਵਿੱਚ ਵੱਡੇ ਬਿਜਲਈ ਚੁੰਬਕ ਕਿਸ ਕੰਮ ਆਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਲੋਹੇ ਦਾ ਕਬਾੜ ਚੁੱਕਣ ਅਤੇ ਵੱਖ ਕਰਨ ਲਈ",
+    "ਲੋਹਾ ਪਿਘਲਾਉਣ ਲਈ",
+    "ਤਾਂਬਾ ਤੋਲਣ ਲਈ",
+    "ਬਿਜਲੀ ਬਣਾਉਣ ਲਈ"
+   ],
+   "explanation": "ਧਾਰਾ ਬੰਦ ਕਰਦੇ ਹੀ ਭਾਰ ਛੁੱਟ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A12-A22": {
+  "en": {
+   "stem": "The force between two parallel wires carrying current in the same direction is",
+   "options": [
+    "repulsive",
+    "zero",
+    "first attractive, then repulsive",
+    "attractive"
+   ],
+   "explanation": "Wires with currents in opposite directions repel each other."
+  },
+  "hi": {
+   "stem": "एक ही दिशा में धारा ले जाने वाले दो समांतर तारों के बीच कैसा बल लगता है?",
+   "options": [
+    "प्रतिकर्षण",
+    "शून्य",
+    "पहले आकर्षण, फिर प्रतिकर्षण",
+    "आकर्षण"
+   ],
+   "explanation": "विपरीत दिशा की धाराओं वाले तार एक-दूसरे को प्रतिकर्षित करते हैं।"
+  },
+  "pa": {
+   "stem": "ਇੱਕੋ ਦਿਸ਼ਾ ਵਿੱਚ ਧਾਰਾ ਵਾਲੀਆਂ ਦੋ ਸਮਾਂਤਰ ਤਾਰਾਂ ਵਿਚਕਾਰ ਕਿਹੋ ਜਿਹਾ ਬਲ ਲੱਗਦਾ ਹੈ?",
+   "options": [
+    "ਧੱਕਣ ਦਾ ਬਲ",
+    "ਕੋਈ ਬਲ ਨਹੀਂ",
+    "ਪਹਿਲਾਂ ਖਿੱਚ, ਫਿਰ ਧੱਕਣ ਦਾ ਬਲ",
+    "ਖਿੱਚ ਦਾ ਬਲ"
+   ],
+   "explanation": "ਉਲਟ ਦਿਸ਼ਾ ਦੀ ਧਾਰਾ ਵਾਲੀਆਂ ਤਾਰਾਂ ਇੱਕ-ਦੂਜੇ ਨੂੰ ਧੱਕਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A12-A23": {
+  "en": {
+   "stem": "The force on a current-carrying wire in a magnetic field is maximum when the wire is",
+   "options": [
+    "at right angles to the field",
+    "parallel to the field",
+    "at 30° to the field",
+    "at 45° to the field"
+   ],
+   "explanation": "F = BIl sin θ, so the force is zero when the wire is parallel to the field."
+  },
+  "hi": {
+   "stem": "चुंबकीय क्षेत्र में धारावाही तार पर बल कब अधिकतम होता है?",
+   "options": [
+    "तार क्षेत्र के लंबवत हो",
+    "तार क्षेत्र के समांतर हो",
+    "तार क्षेत्र से 30° पर हो",
+    "तार क्षेत्र से 45° पर हो"
+   ],
+   "explanation": "F = BIl sin θ, इसलिए तार के समांतर होने पर बल शून्य होता है।"
+  },
+  "pa": {
+   "stem": "ਚੁੰਬਕੀ ਖੇਤਰ ਵਿੱਚ ਧਾਰਾ ਵਾਲੀ ਤਾਰ ਉੱਤੇ ਬਲ ਕਦੋਂ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਤਾਰ ਖੇਤਰ ਦੇ ਲੰਬ ਹੋਵੇ",
+    "ਤਾਰ ਖੇਤਰ ਦੇ ਸਮਾਂਤਰ ਹੋਵੇ",
+    "ਤਾਰ ਖੇਤਰ ਨਾਲ 30° ਉੱਤੇ ਹੋਵੇ",
+    "ਤਾਰ ਖੇਤਰ ਨਾਲ 45° ਉੱਤੇ ਹੋਵੇ"
+   ],
+   "explanation": "F = BIl sin θ, ਇਸ ਲਈ ਤਾਰ ਦੇ ਸਮਾਂਤਰ ਹੋਣ ਉੱਤੇ ਬਲ ਸਿਫ਼ਰ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A13-A23": {
+  "en": {
+   "stem": "In Fleming's left-hand rule, the forefinger shows the direction of the",
+   "options": [
+    "current",
+    "force",
+    "velocity of electrons",
+    "magnetic field"
+   ],
+   "explanation": "The middle finger shows the current and the thumb shows the force."
+  },
+  "hi": {
+   "stem": "फ्लेमिंग के वामहस्त नियम में तर्जनी किसकी दिशा दर्शाती है?",
+   "options": [
+    "धारा",
+    "बल",
+    "इलेक्ट्रॉनों का वेग",
+    "चुंबकीय क्षेत्र"
+   ],
+   "explanation": "मध्यमा धारा की और अँगूठा बल की दिशा दर्शाता है।"
+  },
+  "pa": {
+   "stem": "ਫਲੇਮਿੰਗ ਦੇ ਖੱਬੇ ਹੱਥ ਦੇ ਨਿਯਮ ਵਿੱਚ ਤਰਜਨੀ ਕਿਸ ਦੀ ਦਿਸ਼ਾ ਦੱਸਦੀ ਹੈ?",
+   "options": [
+    "ਧਾਰਾ",
+    "ਬਲ",
+    "ਇਲੈਕਟ੍ਰਾਨਾਂ ਦਾ ਵੇਗ",
+    "ਚੁੰਬਕੀ ਖੇਤਰ"
+   ],
+   "explanation": "ਵਿਚਲੀ ਉਂਗਲ ਧਾਰਾ ਦੀ ਅਤੇ ਅੰਗੂਠਾ ਬਲ ਦੀ ਦਿਸ਼ਾ ਦੱਸਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A14-A23": {
+  "en": {
+   "stem": "In a DC motor, which part reverses the direction of current in the coil after every half turn?",
+   "options": [
+    "Carbon brush",
+    "Split-ring commutator",
+    "Slip ring",
+    "Field magnet"
+   ],
+   "explanation": "This keeps the coil turning in the same direction."
+  },
+  "hi": {
+   "stem": "डीसी मोटर में प्रत्येक आधे चक्कर के बाद कुंडली में धारा की दिशा कौन-सा भाग उलटता है?",
+   "options": [
+    "कार्बन ब्रुश",
+    "विभक्त वलय दिक्परिवर्तक",
+    "सर्पी वलय",
+    "क्षेत्र चुंबक"
+   ],
+   "explanation": "इससे कुंडली एक ही दिशा में घूमती रहती है।"
+  },
+  "pa": {
+   "stem": "ਡੀ.ਸੀ. ਮੋਟਰ ਵਿੱਚ ਹਰ ਅੱਧੇ ਚੱਕਰ ਮਗਰੋਂ ਕੁੰਡਲੀ ਵਿੱਚ ਧਾਰਾ ਦੀ ਦਿਸ਼ਾ ਕਿਹੜਾ ਹਿੱਸਾ ਉਲਟਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਕਾਰਬਨ ਬੁਰਸ਼",
+    "ਸਪਲਿਟ ਰਿੰਗ ਕਮਿਊਟੇਟਰ",
+    "ਸਲਿੱਪ ਰਿੰਗ",
+    "ਖੇਤਰ ਚੁੰਬਕ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਕੁੰਡਲੀ ਇੱਕੋ ਦਿਸ਼ਾ ਵਿੱਚ ਘੁੰਮਦੀ ਰਹਿੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A15-A23": {
+  "en": {
+   "stem": "Which law states that an induced current always opposes the change that produces it?",
+   "options": [
+    "Ohm's law",
+    "Coulomb's law",
+    "Lenz's law",
+    "Joule's law"
+   ],
+   "explanation": "Lenz's law follows from the conservation of energy."
+  },
+  "hi": {
+   "stem": "किस नियम के अनुसार प्रेरित धारा सदैव उस परिवर्तन का विरोध करती है जिससे वह उत्पन्न होती है?",
+   "options": [
+    "ओम का नियम",
+    "कूलॉम का नियम",
+    "लेंज का नियम",
+    "जूल का नियम"
+   ],
+   "explanation": "लेंज का नियम ऊर्जा संरक्षण पर आधारित है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਨਿਯਮ ਅਨੁਸਾਰ ਪ੍ਰੇਰਿਤ ਧਾਰਾ ਹਮੇਸ਼ਾ ਉਸ ਬਦਲਾਅ ਦਾ ਵਿਰੋਧ ਕਰਦੀ ਹੈ ਜਿਸ ਤੋਂ ਉਹ ਪੈਦਾ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਓਮ ਦਾ ਨਿਯਮ",
+    "ਕੂਲਾਮ ਦਾ ਨਿਯਮ",
+    "ਲੈਂਜ਼ ਦਾ ਨਿਯਮ",
+    "ਜੂਲ ਦਾ ਨਿਯਮ"
+   ],
+   "explanation": "ਲੈਂਜ਼ ਦਾ ਨਿਯਮ ਊਰਜਾ ਦੀ ਸੰਭਾਲ ਉੱਤੇ ਅਧਾਰਿਤ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A18-A23": {
+  "en": {
+   "stem": "Which device changes alternating current into direct current?",
+   "options": [
+    "Inverter",
+    "Transformer",
+    "Alternator",
+    "Rectifier"
+   ],
+   "explanation": "An inverter does the reverse, from DC to AC."
+  },
+  "hi": {
+   "stem": "कौन-सा उपकरण प्रत्यावर्ती धारा को दिष्ट धारा में बदलता है?",
+   "options": [
+    "इन्वर्टर",
+    "ट्रांसफॉर्मर",
+    "अल्टरनेटर",
+    "दिष्टकारी (रेक्टिफायर)"
+   ],
+   "explanation": "इन्वर्टर इसका उलटा कार्य करता है, यानी दिष्ट धारा को प्रत्यावर्ती धारा में बदलता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਯੰਤਰ ਪ੍ਰਤਿਵਰਤੀ ਧਾਰਾ ਨੂੰ ਸਿੱਧੀ ਧਾਰਾ ਵਿੱਚ ਬਦਲਦਾ ਹੈ?",
+   "options": [
+    "ਇਨਵਰਟਰ",
+    "ਟ੍ਰਾਂਸਫਾਰਮਰ",
+    "ਅਲਟਰਨੇਟਰ",
+    "ਰੈਕਟੀਫਾਇਰ"
+   ],
+   "explanation": "ਇਨਵਰਟਰ ਇਸ ਦਾ ਉਲਟ ਕੰਮ ਕਰਦਾ ਹੈ, ਯਾਨੀ ਸਿੱਧੀ ਧਾਰਾ ਨੂੰ ਪ੍ਰਤਿਵਰਤੀ ਧਾਰਾ ਵਿੱਚ ਬਦਲਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A20-A22": {
+  "en": {
+   "stem": "The core of a transformer is laminated to reduce",
+   "options": [
+    "copper loss",
+    "voltage",
+    "frequency",
+    "eddy current loss"
+   ],
+   "explanation": "Thin insulated sheets stop large circular currents from flowing and heating the core."
+  },
+  "hi": {
+   "stem": "ट्रांसफॉर्मर का क्रोड पटलित क्यों बनाया जाता है?",
+   "options": [
+    "ताम्र हानि घटाने के लिए",
+    "वोल्टता घटाने के लिए",
+    "आवृत्ति घटाने के लिए",
+    "भँवर धारा हानि घटाने के लिए"
+   ],
+   "explanation": "पतली विद्युतरोधी चादरें क्रोड में बड़ी भँवर धाराएँ बनने और ताप बढ़ने से रोकती हैं।"
+  },
+  "pa": {
+   "stem": "ਟ੍ਰਾਂਸਫਾਰਮਰ ਦੀ ਕੋਰ ਪਤਲੀਆਂ ਪੱਤਰੀਆਂ ਦੀ ਕਿਉਂ ਬਣਾਈ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਤਾਂਬੇ ਦਾ ਨੁਕਸਾਨ ਘਟਾਉਣ ਲਈ",
+    "ਵੋਲਟੇਜ ਘਟਾਉਣ ਲਈ",
+    "ਆਵਿਰਤੀ ਘਟਾਉਣ ਲਈ",
+    "ਭੰਵਰ ਧਾਰਾ ਦਾ ਨੁਕਸਾਨ ਘਟਾਉਣ ਲਈ"
+   ],
+   "explanation": "ਪਤਲੀਆਂ ਰੋਧੀ ਪੱਤਰੀਆਂ ਕੋਰ ਵਿੱਚ ਵੱਡੀਆਂ ਭੰਵਰ ਧਾਰਾਵਾਂ ਬਣਨ ਅਤੇ ਤਾਪ ਵਧਣ ਤੋਂ ਰੋਕਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-009-PAIR-A20-A23": {
+  "en": {
+   "stem": "A transformer has 100 primary turns and 500 secondary turns. If the input is 40 V, the output is",
+   "options": [
+    "200 V",
+    "8 V",
+    "400 V",
+    "20 V"
+   ],
+   "explanation": "Vs = Vp × Ns ÷ Np = 40 × 500 ÷ 100 = 200 V."
+  },
+  "hi": {
+   "stem": "एक ट्रांसफॉर्मर में 100 प्राथमिक और 500 द्वितीयक फेरे हैं। निवेश 40 V है, तो निर्गत कितना होगा?",
+   "options": [
+    "200 V",
+    "8 V",
+    "400 V",
+    "20 V"
+   ],
+   "explanation": "Vs = Vp × Ns ÷ Np = 40 × 500 ÷ 100 = 200 V।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਟ੍ਰਾਂਸਫਾਰਮਰ ਵਿੱਚ 100 ਪ੍ਰਾਇਮਰੀ ਅਤੇ 500 ਸੈਕੰਡਰੀ ਫੇਰੇ ਹਨ। ਇਨਪੁੱਟ 40 V ਹੈ, ਤਾਂ ਆਊਟਪੁੱਟ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+   "options": [
+    "200 V",
+    "8 V",
+    "400 V",
+    "20 V"
+   ],
+   "explanation": "Vs = Vp × Ns ÷ Np = 40 × 500 ÷ 100 = 200 V।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A01-A20": {
+  "en": {
+   "stem": "Which relation expresses the equivalence of mass and energy?",
+   "options": [
+    "E = ½mv²",
+    "E = hf",
+    "E = mc²",
+    "E = mgh"
+   ],
+   "explanation": "Einstein gave it in 1905. It explains the energy released in nuclear reactions."
+  },
+  "hi": {
+   "stem": "द्रव्यमान और ऊर्जा की तुल्यता कौन-सा सूत्र बताता है?",
+   "options": [
+    "E = ½mv²",
+    "E = hf",
+    "E = mc²",
+    "E = mgh"
+   ],
+   "explanation": "आइंस्टीन ने इसे 1905 में दिया। इससे नाभिकीय अभिक्रियाओं में निकली ऊर्जा की व्याख्या होती है।"
+  },
+  "pa": {
+   "stem": "ਪੁੰਜ ਅਤੇ ਊਰਜਾ ਦੀ ਬਰਾਬਰੀ ਕਿਹੜਾ ਸੂਤਰ ਦੱਸਦਾ ਹੈ?",
+   "options": [
+    "E = ½mv²",
+    "E = hf",
+    "E = mc²",
+    "E = mgh"
+   ],
+   "explanation": "ਆਈਨਸਟਾਈਨ ਨੇ ਇਹ 1905 ਵਿੱਚ ਦਿੱਤਾ। ਇਸ ਨਾਲ ਨਾਭਿਕੀ ਕਿਰਿਆਵਾਂ ਵਿੱਚ ਨਿਕਲੀ ਊਰਜਾ ਸਮਝਾਈ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A01-A21": {
+  "en": {
+   "stem": "Cathode rays are streams of",
+   "options": [
+    "protons",
+    "neutrons",
+    "photons",
+    "electrons"
+   ],
+   "explanation": "They travel in straight lines and are deflected by electric and magnetic fields."
+  },
+  "hi": {
+   "stem": "कैथोड किरणें किसकी धारा होती हैं?",
+   "options": [
+    "प्रोटॉन",
+    "न्यूट्रॉन",
+    "फोटॉन",
+    "इलेक्ट्रॉन"
+   ],
+   "explanation": "ये सीधी रेखा में चलती हैं और विद्युत व चुंबकीय क्षेत्र से विक्षेपित होती हैं।"
+  },
+  "pa": {
+   "stem": "ਕੈਥੋਡ ਕਿਰਨਾਂ ਕਿਸ ਦੀ ਧਾਰਾ ਹੁੰਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਪ੍ਰੋਟਾਨ",
+    "ਨਿਊਟ੍ਰਾਨ",
+    "ਫੋਟਾਨ",
+    "ਇਲੈਕਟ੍ਰਾਨ"
+   ],
+   "explanation": "ਇਹ ਸਿੱਧੀ ਰੇਖਾ ਵਿੱਚ ਚੱਲਦੀਆਂ ਹਨ ਅਤੇ ਬਿਜਲਈ ਅਤੇ ਚੁੰਬਕੀ ਖੇਤਰ ਨਾਲ ਮੁੜਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A01-A22": {
+  "en": {
+   "stem": "What is the ratio of the mass of a proton to that of an electron, approximately?",
+   "options": [
+    "1836",
+    "100",
+    "1",
+    "9000"
+   ],
+   "explanation": "A proton is about 1836 times heavier than an electron."
+  },
+  "hi": {
+   "stem": "प्रोटॉन और इलेक्ट्रॉन के द्रव्यमान का अनुपात लगभग कितना है?",
+   "options": [
+    "1836",
+    "100",
+    "1",
+    "9000"
+   ],
+   "explanation": "प्रोटॉन इलेक्ट्रॉन से लगभग 1836 गुना भारी होता है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੋਟਾਨ ਅਤੇ ਇਲੈਕਟ੍ਰਾਨ ਦੇ ਪੁੰਜ ਦਾ ਅਨੁਪਾਤ ਲਗਭਗ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "1836",
+    "100",
+    "1",
+    "9000"
+   ],
+   "explanation": "ਪ੍ਰੋਟਾਨ ਇਲੈਕਟ੍ਰਾਨ ਤੋਂ ਲਗਭਗ 1836 ਗੁਣਾ ਭਾਰਾ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A02-A21": {
+  "en": {
+   "stem": "Which logic gate gives output 1 only when all its inputs are 1?",
+   "options": [
+    "OR",
+    "AND",
+    "NOT",
+    "NOR"
+   ],
+   "explanation": "An OR gate gives 1 if any one input is 1."
+  },
+  "hi": {
+   "stem": "कौन-सा तर्क द्वार तभी 1 निर्गत देता है जब सभी निवेश 1 हों?",
+   "options": [
+    "ऑर द्वार",
+    "ऐंड द्वार",
+    "नॉट द्वार",
+    "नॉर द्वार"
+   ],
+   "explanation": "ऑर द्वार में किसी एक निवेश के 1 होने पर भी निर्गत 1 होता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਲੌਜਿਕ ਗੇਟ ਉਦੋਂ ਹੀ 1 ਆਊਟਪੁੱਟ ਦਿੰਦਾ ਹੈ ਜਦੋਂ ਸਾਰੇ ਇਨਪੁੱਟ 1 ਹੋਣ?",
+   "options": [
+    "ਔਰ ਗੇਟ",
+    "ਐਂਡ ਗੇਟ",
+    "ਨੌਟ ਗੇਟ",
+    "ਨੌਰ ਗੇਟ"
+   ],
+   "explanation": "ਔਰ ਗੇਟ ਵਿੱਚ ਕਿਸੇ ਇੱਕ ਇਨਪੁੱਟ ਦੇ 1 ਹੋਣ ਉੱਤੇ ਵੀ ਆਊਟਪੁੱਟ 1 ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A02-A22": {
+  "en": {
+   "stem": "Which element is most widely used to make electronic chips?",
+   "options": [
+    "Copper",
+    "Carbon",
+    "Silicon",
+    "Aluminium"
+   ],
+   "explanation": "Silicon is a cheap and stable semiconductor obtained from sand."
+  },
+  "hi": {
+   "stem": "इलेक्ट्रॉनिक चिप बनाने में सबसे अधिक कौन-सा तत्व प्रयुक्त होता है?",
+   "options": [
+    "ताँबा",
+    "कार्बन",
+    "सिलिकॉन",
+    "एल्युमिनियम"
+   ],
+   "explanation": "सिलिकॉन रेत से मिलने वाला सस्ता और स्थिर अर्धचालक है।"
+  },
+  "pa": {
+   "stem": "ਇਲੈਕਟ੍ਰਾਨਿਕ ਚਿੱਪ ਬਣਾਉਣ ਲਈ ਸਭ ਤੋਂ ਵੱਧ ਕਿਹੜਾ ਤੱਤ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਤਾਂਬਾ",
+    "ਕਾਰਬਨ",
+    "ਸਿਲਿਕਾਨ",
+    "ਐਲੂਮੀਨੀਅਮ"
+   ],
+   "explanation": "ਸਿਲਿਕਾਨ ਰੇਤ ਤੋਂ ਮਿਲਣ ਵਾਲਾ ਸਸਤਾ ਅਤੇ ਸਥਿਰ ਅਰਧਚਾਲਕ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A03-A21": {
+  "en": {
+   "stem": "Which isotope is widely used in the radiation treatment of cancer?",
+   "options": [
+    "Carbon-14",
+    "Uranium-238",
+    "Cobalt-60",
+    "Carbon-12"
+   ],
+   "explanation": "Its gamma rays destroy cancer cells. Iodine-131 is used for the thyroid gland."
+  },
+  "hi": {
+   "stem": "कैंसर के विकिरण उपचार में कौन-सा समस्थानिक व्यापक रूप से प्रयुक्त होता है?",
+   "options": [
+    "कार्बन-14",
+    "यूरेनियम-238",
+    "कोबाल्ट-60",
+    "कार्बन-12"
+   ],
+   "explanation": "इसकी गामा किरणें कैंसर कोशिकाओं को नष्ट करती हैं। आयोडीन-131 थायरॉइड ग्रंथि के लिए प्रयुक्त होता है।"
+  },
+  "pa": {
+   "stem": "ਕੈਂਸਰ ਦੇ ਵਿਕਿਰਨ ਇਲਾਜ ਵਿੱਚ ਕਿਹੜਾ ਸਮਸਥਾਨਿਕ ਆਮ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਕਾਰਬਨ-14",
+    "ਯੂਰੇਨੀਅਮ-238",
+    "ਕੋਬਾਲਟ-60",
+    "ਕਾਰਬਨ-12"
+   ],
+   "explanation": "ਇਸ ਦੀਆਂ ਗਾਮਾ ਕਿਰਨਾਂ ਕੈਂਸਰ ਸੈੱਲਾਂ ਨੂੰ ਨਸ਼ਟ ਕਰਦੀਆਂ ਹਨ। ਆਇਓਡੀਨ-131 ਥਾਇਰਾਇਡ ਗ੍ਰੰਥੀ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A03-A22": {
+  "en": {
+   "stem": "Which isotope is used to find the age of ancient plant and animal remains?",
+   "options": [
+    "Cobalt-60",
+    "Iodine-131",
+    "Uranium-235",
+    "Carbon-14"
+   ],
+   "explanation": "Its half-life is about 5730 years."
+  },
+  "hi": {
+   "stem": "प्राचीन पौधों और जंतुओं के अवशेषों की आयु ज्ञात करने में कौन-सा समस्थानिक प्रयुक्त होता है?",
+   "options": [
+    "कोबाल्ट-60",
+    "आयोडीन-131",
+    "यूरेनियम-235",
+    "कार्बन-14"
+   ],
+   "explanation": "इसकी अर्ध-आयु लगभग 5730 वर्ष है।"
+  },
+  "pa": {
+   "stem": "ਪੁਰਾਤਨ ਪੌਦਿਆਂ ਅਤੇ ਜਾਨਵਰਾਂ ਦੇ ਅਵਸ਼ੇਸ਼ਾਂ ਦੀ ਉਮਰ ਪਤਾ ਕਰਨ ਲਈ ਕਿਹੜਾ ਸਮਸਥਾਨਿਕ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਕੋਬਾਲਟ-60",
+    "ਆਇਓਡੀਨ-131",
+    "ਯੂਰੇਨੀਅਮ-235",
+    "ਕਾਰਬਨ-14"
+   ],
+   "explanation": "ਇਸ ਦੀ ਅਰਧ-ਆਯੂ ਲਗਭਗ 5730 ਸਾਲ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A04-A22": {
+  "en": {
+   "stem": "Who discovered the radioactive elements radium and polonium?",
+   "options": [
+    "Henri Becquerel",
+    "Ernest Rutherford",
+    "James Chadwick",
+    "Marie and Pierre Curie"
+   ],
+   "explanation": "They discovered both in 1898. Polonium is named after Poland, Marie Curie's home country."
+  },
+  "hi": {
+   "stem": "रेडियोधर्मी तत्व रेडियम और पोलोनियम की खोज किसने की?",
+   "options": [
+    "हेनरी बेकरेल",
+    "अर्नेस्ट रदरफोर्ड",
+    "जेम्स चैडविक",
+    "मैरी और पियरे क्यूरी"
+   ],
+   "explanation": "दोनों की खोज 1898 में हुई। पोलोनियम का नाम मैरी क्यूरी के देश पोलैंड पर है।"
+  },
+  "pa": {
+   "stem": "ਰੇਡੀਓਧਰਮੀ ਤੱਤ ਰੇਡੀਅਮ ਅਤੇ ਪੋਲੋਨੀਅਮ ਦੀ ਖੋਜ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਹੈਨਰੀ ਬੈਕਰੈਲ",
+    "ਅਰਨੈਸਟ ਰਦਰਫੋਰਡ",
+    "ਜੇਮਜ਼ ਚੈਡਵਿਕ",
+    "ਮੈਰੀ ਅਤੇ ਪੀਅਰ ਕਿਊਰੀ"
+   ],
+   "explanation": "ਦੋਵਾਂ ਦੀ ਖੋਜ 1898 ਵਿੱਚ ਹੋਈ। ਪੋਲੋਨੀਅਮ ਦਾ ਨਾਂ ਮੈਰੀ ਕਿਊਰੀ ਦੇ ਦੇਸ਼ ਪੋਲੈਂਡ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A05-A22": {
+  "en": {
+   "stem": "When a nucleus emits an alpha particle, its mass number decreases by",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "0"
+   ],
+   "explanation": "The atomic number falls by 2 at the same time, as an alpha particle is ₂He⁴."
+  },
+  "hi": {
+   "stem": "नाभिक से एक अल्फा कण निकलने पर उसकी द्रव्यमान संख्या कितनी घटती है?",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "0"
+   ],
+   "explanation": "साथ ही परमाणु क्रमांक 2 घटता है, क्योंकि अल्फा कण ₂He⁴ है।"
+  },
+  "pa": {
+   "stem": "ਨਾਭਿਕ ਵਿੱਚੋਂ ਇੱਕ ਅਲਫਾ ਕਣ ਨਿਕਲਣ ਉੱਤੇ ਉਸ ਦਾ ਪੁੰਜ ਅੰਕ ਕਿੰਨਾ ਘਟਦਾ ਹੈ?",
+   "options": [
+    "2",
+    "1",
+    "4",
+    "0"
+   ],
+   "explanation": "ਨਾਲ ਹੀ ਪਰਮਾਣੂ ਅੰਕ 2 ਘਟਦਾ ਹੈ, ਕਿਉਂਕਿ ਅਲਫਾ ਕਣ ₂He⁴ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A06-A22": {
+  "en": {
+   "stem": "In beta-minus decay, the atomic number of the nucleus",
+   "options": [
+    "increases by 1",
+    "decreases by 1",
+    "decreases by 2",
+    "stays the same"
+   ],
+   "explanation": "A neutron changes into a proton and an electron, while the mass number is unchanged."
+  },
+  "hi": {
+   "stem": "बीटा-ऋण क्षय में नाभिक का परमाणु क्रमांक कैसे बदलता है?",
+   "options": [
+    "1 बढ़ता है",
+    "1 घटता है",
+    "2 घटता है",
+    "वही रहता है"
+   ],
+   "explanation": "एक न्यूट्रॉन प्रोटॉन और इलेक्ट्रॉन में बदलता है, जबकि द्रव्यमान संख्या वही रहती है।"
+  },
+  "pa": {
+   "stem": "ਬੀਟਾ-ਮਾਇਨਸ ਵਿਘਟਨ ਵਿੱਚ ਨਾਭਿਕ ਦਾ ਪਰਮਾਣੂ ਅੰਕ ਕਿਵੇਂ ਬਦਲਦਾ ਹੈ?",
+   "options": [
+    "1 ਵਧਦਾ ਹੈ",
+    "1 ਘਟਦਾ ਹੈ",
+    "2 ਘਟਦਾ ਹੈ",
+    "ਓਨਾ ਹੀ ਰਹਿੰਦਾ ਹੈ"
+   ],
+   "explanation": "ਇੱਕ ਨਿਊਟ੍ਰਾਨ ਪ੍ਰੋਟਾਨ ਅਤੇ ਇਲੈਕਟ੍ਰਾਨ ਵਿੱਚ ਬਦਲਦਾ ਹੈ, ਜਦਕਿ ਪੁੰਜ ਅੰਕ ਓਨਾ ਹੀ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A07-A22": {
+  "en": {
+   "stem": "Which radiation is not deflected by electric or magnetic fields?",
+   "options": [
+    "Alpha rays",
+    "Gamma rays",
+    "Beta rays",
+    "Cathode rays"
+   ],
+   "explanation": "Gamma rays carry no charge, while the other three are streams of charged particles."
+  },
+  "hi": {
+   "stem": "कौन-सा विकिरण विद्युत या चुंबकीय क्षेत्र से विक्षेपित नहीं होता?",
+   "options": [
+    "अल्फा किरणें",
+    "गामा किरणें",
+    "बीटा किरणें",
+    "कैथोड किरणें"
+   ],
+   "explanation": "गामा किरणों पर आवेश नहीं होता, जबकि शेष तीनों आवेशित कणों की धारा हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਵਿਕਿਰਨ ਬਿਜਲਈ ਜਾਂ ਚੁੰਬਕੀ ਖੇਤਰ ਨਾਲ ਨਹੀਂ ਮੁੜਦਾ?",
+   "options": [
+    "ਅਲਫਾ ਕਿਰਨਾਂ",
+    "ਗਾਮਾ ਕਿਰਨਾਂ",
+    "ਬੀਟਾ ਕਿਰਨਾਂ",
+    "ਕੈਥੋਡ ਕਿਰਨਾਂ"
+   ],
+   "explanation": "ਗਾਮਾ ਕਿਰਨਾਂ ਉੱਤੇ ਚਾਰਜ ਨਹੀਂ ਹੁੰਦਾ, ਜਦਕਿ ਬਾਕੀ ਤਿੰਨੇ ਚਾਰਜ ਵਾਲੇ ਕਣਾਂ ਦੀ ਧਾਰਾ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A09-A22": {
+  "en": {
+   "stem": "A radioactive sample has a half-life of 10 days. What fraction remains after 30 days?",
+   "options": [
+    "1/8",
+    "1/3",
+    "1/4",
+    "1/6"
+   ],
+   "explanation": "30 days are 3 half-lives, so (1/2)³ = 1/8 remains."
+  },
+  "hi": {
+   "stem": "एक रेडियोधर्मी नमूने की अर्ध-आयु 10 दिन है। 30 दिन बाद कितना भाग शेष रहेगा?",
+   "options": [
+    "1/8",
+    "1/3",
+    "1/4",
+    "1/6"
+   ],
+   "explanation": "30 दिन 3 अर्ध-आयु हैं, इसलिए (1/2)³ = 1/8 भाग शेष रहता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਰੇਡੀਓਧਰਮੀ ਨਮੂਨੇ ਦੀ ਅਰਧ-ਆਯੂ 10 ਦਿਨ ਹੈ। 30 ਦਿਨਾਂ ਬਾਅਦ ਕਿੰਨਾ ਹਿੱਸਾ ਬਚੇਗਾ?",
+   "options": [
+    "1/8",
+    "1/3",
+    "1/4",
+    "1/6"
+   ],
+   "explanation": "30 ਦਿਨ 3 ਅਰਧ-ਆਯੂ ਹਨ, ਇਸ ਲਈ (1/2)³ = 1/8 ਹਿੱਸਾ ਬਚਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A10-A22": {
+  "en": {
+   "stem": "The atom bomb works on the principle of",
+   "options": [
+    "controlled nuclear fission",
+    "nuclear fusion",
+    "uncontrolled nuclear fission",
+    "radioactive decay"
+   ],
+   "explanation": "A reactor uses a controlled chain reaction, while a hydrogen bomb uses fusion."
+  },
+  "hi": {
+   "stem": "परमाणु बम किस सिद्धांत पर कार्य करता है?",
+   "options": [
+    "नियंत्रित नाभिकीय विखंडन",
+    "नाभिकीय संलयन",
+    "अनियंत्रित नाभिकीय विखंडन",
+    "रेडियोधर्मी क्षय"
+   ],
+   "explanation": "रिएक्टर में नियंत्रित शृंखला अभिक्रिया होती है, जबकि हाइड्रोजन बम संलयन पर आधारित है।"
+  },
+  "pa": {
+   "stem": "ਪਰਮਾਣੂ ਬੰਬ ਕਿਸ ਸਿਧਾਂਤ ਉੱਤੇ ਕੰਮ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਕਾਬੂ ਵਾਲਾ ਨਾਭਿਕੀ ਵਿਖੰਡਨ",
+    "ਨਾਭਿਕੀ ਸੰਲਯਨ",
+    "ਬੇਕਾਬੂ ਨਾਭਿਕੀ ਵਿਖੰਡਨ",
+    "ਰੇਡੀਓਧਰਮੀ ਵਿਘਟਨ"
+   ],
+   "explanation": "ਰਿਐਕਟਰ ਵਿੱਚ ਕਾਬੂ ਵਾਲੀ ਲੜੀ ਕਿਰਿਆ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ ਹਾਈਡ੍ਰੋਜਨ ਬੰਬ ਸੰਲਯਨ ਉੱਤੇ ਅਧਾਰਿਤ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A11-A22": {
+  "en": {
+   "stem": "The energy of the Sun is produced mainly by the fusion of",
+   "options": [
+    "helium into hydrogen",
+    "uranium into lead",
+    "carbon into oxygen",
+    "hydrogen into helium"
+   ],
+   "explanation": "Four hydrogen nuclei finally form one helium nucleus and release energy."
+  },
+  "hi": {
+   "stem": "सूर्य की ऊर्जा मुख्यतः किसके संलयन से उत्पन्न होती है?",
+   "options": [
+    "हीलियम के हाइड्रोजन में बदलने से",
+    "यूरेनियम के सीसे में बदलने से",
+    "कार्बन के ऑक्सीजन में बदलने से",
+    "हाइड्रोजन के हीलियम में बदलने से"
+   ],
+   "explanation": "अंततः चार हाइड्रोजन नाभिक मिलकर एक हीलियम नाभिक बनाते हैं और ऊर्जा निकलती है।"
+  },
+  "pa": {
+   "stem": "ਸੂਰਜ ਦੀ ਊਰਜਾ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਸ ਸੰਲਯਨ ਤੋਂ ਪੈਦਾ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਹੀਲੀਅਮ ਦੇ ਹਾਈਡ੍ਰੋਜਨ ਬਣਨ ਤੋਂ",
+    "ਯੂਰੇਨੀਅਮ ਦੇ ਸਿੱਕਾ ਬਣਨ ਤੋਂ",
+    "ਕਾਰਬਨ ਦੇ ਆਕਸੀਜਨ ਬਣਨ ਤੋਂ",
+    "ਹਾਈਡ੍ਰੋਜਨ ਦੇ ਹੀਲੀਅਮ ਬਣਨ ਤੋਂ"
+   ],
+   "explanation": "ਅੰਤ ਵਿੱਚ ਚਾਰ ਹਾਈਡ੍ਰੋਜਨ ਨਾਭਿਕ ਮਿਲ ਕੇ ਇੱਕ ਹੀਲੀਅਮ ਨਾਭਿਕ ਬਣਾਉਂਦੇ ਹਨ ਅਤੇ ਊਰਜਾ ਨਿਕਲਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A12-A21": {
+  "en": {
+   "stem": "Which isotope is the main fuel in most nuclear power reactors?",
+   "options": [
+    "Uranium-238",
+    "Cobalt-60",
+    "Uranium-235",
+    "Lead-206"
+   ],
+   "explanation": "Slow neutrons easily split U-235, which is only about 0.7% of natural uranium."
+  },
+  "hi": {
+   "stem": "अधिकांश परमाणु विद्युत रिएक्टरों में मुख्य ईंधन कौन-सा समस्थानिक है?",
+   "options": [
+    "यूरेनियम-238",
+    "कोबाल्ट-60",
+    "यूरेनियम-235",
+    "सीसा-206"
+   ],
+   "explanation": "मंद न्यूट्रॉन U-235 को आसानी से विखंडित करते हैं, जो प्राकृतिक यूरेनियम का केवल लगभग 0.7% है।"
+  },
+  "pa": {
+   "stem": "ਬਹੁਤੇ ਪਰਮਾਣੂ ਬਿਜਲੀ ਰਿਐਕਟਰਾਂ ਵਿੱਚ ਮੁੱਖ ਬਾਲਣ ਕਿਹੜਾ ਸਮਸਥਾਨਿਕ ਹੈ?",
+   "options": [
+    "ਯੂਰੇਨੀਅਮ-238",
+    "ਕੋਬਾਲਟ-60",
+    "ਯੂਰੇਨੀਅਮ-235",
+    "ਸਿੱਕਾ-206"
+   ],
+   "explanation": "ਹੌਲੇ ਨਿਊਟ੍ਰਾਨ U-235 ਨੂੰ ਸੌਖਿਆਂ ਤੋੜਦੇ ਹਨ, ਜੋ ਕੁਦਰਤੀ ਯੂਰੇਨੀਅਮ ਦਾ ਸਿਰਫ਼ ਲਗਭਗ 0.7% ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A12-A22": {
+  "en": {
+   "stem": "Which substance is used as a moderator in many Indian nuclear reactors?",
+   "options": [
+    "Cadmium",
+    "Boron",
+    "Liquid sodium",
+    "Heavy water"
+   ],
+   "explanation": "Heavy water (D₂O) slows down neutrons. Cadmium and boron are used in control rods."
+  },
+  "hi": {
+   "stem": "भारत के कई परमाणु रिएक्टरों में मंदक के रूप में क्या प्रयुक्त होता है?",
+   "options": [
+    "कैडमियम",
+    "बोरॉन",
+    "द्रव सोडियम",
+    "भारी जल"
+   ],
+   "explanation": "भारी जल (D₂O) न्यूट्रॉनों को धीमा करता है। कैडमियम और बोरॉन नियंत्रक छड़ों में लगते हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਕਈ ਪਰਮਾਣੂ ਰਿਐਕਟਰਾਂ ਵਿੱਚ ਮਾਡਰੇਟਰ ਵਜੋਂ ਕੀ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਕੈਡਮੀਅਮ",
+    "ਬੋਰਾਨ",
+    "ਤਰਲ ਸੋਡੀਅਮ",
+    "ਭਾਰੀ ਪਾਣੀ"
+   ],
+   "explanation": "ਭਾਰੀ ਪਾਣੀ (D₂O) ਨਿਊਟ੍ਰਾਨਾਂ ਨੂੰ ਹੌਲਾ ਕਰਦਾ ਹੈ। ਕੈਡਮੀਅਮ ਅਤੇ ਬੋਰਾਨ ਕੰਟਰੋਲ ਛੜਾਂ ਵਿੱਚ ਵਰਤੇ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A14-A21": {
+  "en": {
+   "stem": "What is the wavelength range of visible light?",
+   "options": [
+    "40 nm to 70 nm",
+    "700 nm to 1400 nm",
+    "4 nm to 7 nm",
+    "400 nm to 700 nm"
+   ],
+   "explanation": "Violet is near 400 nm and red is near 700 nm."
+  },
+  "hi": {
+   "stem": "दृश्य प्रकाश की तरंगदैर्घ्य का परास कितना है?",
+   "options": [
+    "40 nm से 70 nm",
+    "700 nm से 1400 nm",
+    "4 nm से 7 nm",
+    "400 nm से 700 nm"
+   ],
+   "explanation": "बैंगनी 400 nm के पास और लाल 700 nm के पास होता है।"
+  },
+  "pa": {
+   "stem": "ਦਿਸਦੇ ਪ੍ਰਕਾਸ਼ ਦੀ ਤਰੰਗ-ਲੰਬਾਈ ਦੀ ਸੀਮਾ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "40 nm ਤੋਂ 70 nm",
+    "700 nm ਤੋਂ 1400 nm",
+    "4 nm ਤੋਂ 7 nm",
+    "400 nm ਤੋਂ 700 nm"
+   ],
+   "explanation": "ਜਾਮਨੀ 400 nm ਦੇ ਨੇੜੇ ਅਤੇ ਲਾਲ 700 nm ਦੇ ਨੇੜੇ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A14-A22": {
+  "en": {
+   "stem": "Which electromagnetic waves have the shortest wavelength?",
+   "options": [
+    "Gamma rays",
+    "X-rays",
+    "Ultraviolet rays",
+    "Radio waves"
+   ],
+   "explanation": "They also have the highest frequency and energy."
+  },
+  "hi": {
+   "stem": "किस विद्युत चुंबकीय तरंग की तरंगदैर्घ्य सबसे कम होती है?",
+   "options": [
+    "गामा किरणें",
+    "एक्स-किरणें",
+    "पराबैंगनी किरणें",
+    "रेडियो तरंगें"
+   ],
+   "explanation": "इनकी आवृत्ति और ऊर्जा सबसे अधिक होती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਬਿਜਲ-ਚੁੰਬਕੀ ਤਰੰਗ ਦੀ ਤਰੰਗ-ਲੰਬਾਈ ਸਭ ਤੋਂ ਘੱਟ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਗਾਮਾ ਕਿਰਨਾਂ",
+    "ਐਕਸ-ਕਿਰਨਾਂ",
+    "ਪਰਾਬੈਂਗਣੀ ਕਿਰਨਾਂ",
+    "ਰੇਡੀਓ ਤਰੰਗਾਂ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਦੀ ਆਵਿਰਤੀ ਅਤੇ ਊਰਜਾ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A16-A22": {
+  "en": {
+   "stem": "A television remote control generally uses",
+   "options": [
+    "ultraviolet rays",
+    "infrared rays",
+    "X-rays",
+    "ultrasonic waves"
+   ],
+   "explanation": "Infrared is invisible, harmless and does not pass through walls."
+  },
+  "hi": {
+   "stem": "टेलीविजन रिमोट कंट्रोल में सामान्यतः क्या प्रयुक्त होता है?",
+   "options": [
+    "पराबैंगनी किरणें",
+    "अवरक्त किरणें",
+    "एक्स-किरणें",
+    "पराश्रव्य तरंगें"
+   ],
+   "explanation": "अवरक्त किरणें अदृश्य और हानिरहित हैं तथा दीवार के पार नहीं जातीं।"
+  },
+  "pa": {
+   "stem": "ਟੈਲੀਵਿਜ਼ਨ ਦੇ ਰਿਮੋਟ ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਕੀ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਪਰਾਬੈਂਗਣੀ ਕਿਰਨਾਂ",
+    "ਅਵਰਕਤ ਕਿਰਨਾਂ",
+    "ਐਕਸ-ਕਿਰਨਾਂ",
+    "ਪਰਾ-ਧੁਨੀ ਤਰੰਗਾਂ"
+   ],
+   "explanation": "ਅਵਰਕਤ ਕਿਰਨਾਂ ਦਿਸਦੀਆਂ ਨਹੀਂ, ਨੁਕਸਾਨ ਨਹੀਂ ਕਰਦੀਆਂ ਅਤੇ ਕੰਧ ਦੇ ਪਾਰ ਨਹੀਂ ਜਾਂਦੀਆਂ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A19-A22": {
+  "en": {
+   "stem": "Adding a small amount of impurity to a pure semiconductor is called",
+   "options": [
+    "annealing",
+    "rectification",
+    "polarisation",
+    "doping"
+   ],
+   "explanation": "Doping silicon with phosphorus gives n-type and with boron gives p-type."
+  },
+  "hi": {
+   "stem": "शुद्ध अर्धचालक में थोड़ी अशुद्धि मिलाना क्या कहलाता है?",
+   "options": [
+    "तापानुशीतन",
+    "दिष्टकरण",
+    "ध्रुवण",
+    "डोपिंग"
+   ],
+   "explanation": "सिलिकॉन में फॉस्फोरस मिलाने से n-प्रकार और बोरॉन मिलाने से p-प्रकार बनता है।"
+  },
+  "pa": {
+   "stem": "ਸ਼ੁੱਧ ਅਰਧਚਾਲਕ ਵਿੱਚ ਥੋੜ੍ਹੀ ਅਸ਼ੁੱਧੀ ਮਿਲਾਉਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਐਨੀਲਿੰਗ",
+    "ਰੈਕਟੀਫਿਕੇਸ਼ਨ",
+    "ਧਰੁਵੀਕਰਨ",
+    "ਡੋਪਿੰਗ"
+   ],
+   "explanation": "ਸਿਲਿਕਾਨ ਵਿੱਚ ਫਾਸਫੋਰਸ ਮਿਲਾਉਣ ਨਾਲ n-ਕਿਸਮ ਅਤੇ ਬੋਰਾਨ ਮਿਲਾਉਣ ਨਾਲ p-ਕਿਸਮ ਬਣਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-010-PAIR-A23-A24": {
+  "en": {
+   "stem": "For which work did Albert Einstein receive the Nobel Prize in Physics for 1921?",
+   "options": [
+    "Theory of relativity",
+    "Brownian motion",
+    "Mass–energy relation",
+    "Photoelectric effect"
+   ],
+   "explanation": "He explained that light falls on a metal as packets of energy called photons."
+  },
+  "hi": {
+   "stem": "अल्बर्ट आइंस्टीन को 1921 का भौतिकी नोबेल पुरस्कार किस कार्य के लिए मिला?",
+   "options": [
+    "सापेक्षता सिद्धांत",
+    "ब्राउनी गति",
+    "द्रव्यमान–ऊर्जा संबंध",
+    "प्रकाश विद्युत प्रभाव"
+   ],
+   "explanation": "उन्होंने समझाया कि प्रकाश धातु पर ऊर्जा के पैकेटों यानी फोटॉनों के रूप में पड़ता है।"
+  },
+  "pa": {
+   "stem": "ਐਲਬਰਟ ਆਈਨਸਟਾਈਨ ਨੂੰ 1921 ਦਾ ਭੌਤਿਕ ਵਿਗਿਆਨ ਨੋਬੇਲ ਪੁਰਸਕਾਰ ਕਿਸ ਕੰਮ ਲਈ ਮਿਲਿਆ?",
+   "options": [
+    "ਸਾਪੇਖਤਾ ਸਿਧਾਂਤ",
+    "ਬ੍ਰਾਊਨੀ ਗਤੀ",
+    "ਪੁੰਜ–ਊਰਜਾ ਸੰਬੰਧ",
+    "ਪ੍ਰਕਾਸ਼-ਬਿਜਲਈ ਪ੍ਰਭਾਵ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਸਮਝਾਇਆ ਕਿ ਪ੍ਰਕਾਸ਼ ਧਾਤ ਉੱਤੇ ਊਰਜਾ ਦੇ ਪੈਕਟਾਂ ਯਾਨੀ ਫੋਟਾਨਾਂ ਵਜੋਂ ਪੈਂਦਾ ਹੈ।"
+  }
  }
 }
