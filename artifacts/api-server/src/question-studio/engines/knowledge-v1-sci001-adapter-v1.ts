@@ -7,6 +7,7 @@ import {
 } from "../../knowledge-v1/science/science-final-multilingual-corpus-v1";
 import {
   applySciEditorialV1,
+  isRetiredSciPhysicsPairV1,
   SCI_001_ADDED_TOPIC_SOURCE_ID_V1,
 } from "../../knowledge-v1/science/sci-001-editorial-corrections-v1";
 import type {
@@ -31,8 +32,15 @@ const locales: Readonly<Record<ScienceLocaleV1, string>> = Object.freeze({
   pa: "pa-IN",
 });
 
+/** 5,280 authored questions less the retired physics two-statement questions. */
+const SERVED_QUESTIONS_PER_LANGUAGE = 2945;
+
 function materialize(locale: ScienceLocaleV1): readonly ScienceFinalLocalizedQuestionV1[] {
-  return Object.freeze(generateScienceFinalLocalizedCorpusV1(locale).map(applySciEditorialV1));
+  return Object.freeze(
+    generateScienceFinalLocalizedCorpusV1(locale)
+      .filter((q) => !isRetiredSciPhysicsPairV1(q.englishQuestionId))
+      .map(applySciEditorialV1),
+  );
 }
 
 export const SCI_001_QUESTION_STUDIO_CORPUS_V1: Readonly<
@@ -49,8 +57,8 @@ const qlIds = [...new Set(english.map((q) => q.qlId))].sort();
 
 for (const locale of languages) {
   const corpus = SCI_001_QUESTION_STUDIO_CORPUS_V1[locale];
-  if (corpus.length !== 5280) {
-    throw new Error(`SCI-001 ${locale} Question Studio corpus must contain 5280 questions; found ${corpus.length}`);
+  if (corpus.length !== SERVED_QUESTIONS_PER_LANGUAGE) {
+    throw new Error(`SCI-001 ${locale} Question Studio corpus must contain ${SERVED_QUESTIONS_PER_LANGUAGE} questions; found ${corpus.length}`);
   }
   if (new Set(corpus.map((q) => q.questionId)).size !== corpus.length) {
     throw new Error(`SCI-001 ${locale} corpus contains duplicate question IDs`);
@@ -227,7 +235,9 @@ export const SCI_001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefin
     cpCount: cpIds.length,
     questionsPerLanguage: english.length,
     multilingualSurfaceCount: english.length * languages.length,
-    physicsQuestionsPerCp: 348,
+    physicsQuestionsPerCp: Object.fromEntries(
+      cpIds.slice(0, 10).map((cpId) => [cpId, english.filter((q) => q.cpId === cpId).length]),
+    ),
     cp011ToCp040QuestionsPerCp: 60,
     supportedDifficulties: [...supportedDifficulties],
     productionDifficultyClaimsAuthorized: false,

@@ -1,5 +1,6 @@
 import punjabiReviewedJson from "./sci-001-punjabi-reviewed-text-v1.json";
 import correctionsJson from "./sci-001-editorial-corrections-v1.json";
+import keptPairsJson from "./sci-001-kept-physics-pairs-v1.json";
 import { applySciHindiWordingV1, applySciPunjabiVocabularyV1 } from "./sci-001-punjabi-vocabulary-v1";
 import type { ScienceFinalLocalizedQuestionV1, ScienceLocaleV1 } from "./science-final-multilingual-corpus-v1";
 
@@ -60,4 +61,19 @@ export function applySciEditorialV1(question: ScienceFinalLocalizedQuestionV1): 
         }
       : {}),
   });
+}
+
+/**
+ * Physics "two statements" questions still served. The rest paired unrelated or already used
+ * facts, so they were retired on 28 Dec 2026. In each section a fact is used at most twice.
+ */
+export const SCI_001_KEPT_PHYSICS_PAIR_IDS_V1: ReadonlySet<string> = new Set(keptPairsJson);
+
+/** True for a physics two-statement question that was neither rewritten nor kept. */
+export function isRetiredSciPhysicsPairV1(englishQuestionId: string): boolean {
+  return (
+    englishQuestionId.startsWith("SCI-PHYS-V2-") &&
+    !(englishQuestionId in SCI_001_EDITORIAL_CORRECTIONS_V1) &&
+    !SCI_001_KEPT_PHYSICS_PAIR_IDS_V1.has(englishQuestionId)
+  );
 }

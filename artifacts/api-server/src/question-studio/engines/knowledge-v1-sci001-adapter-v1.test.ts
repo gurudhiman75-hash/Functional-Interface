@@ -29,14 +29,14 @@ assert.equal(pkg.publiclyPublishable, false);
 assert.equal(pkg.automaticStudentPublication, false);
 assert.equal(pkg.productionReleaseAuthorized, false);
 assert.equal(pkg.metadata?.cpCount, 40);
-assert.equal(pkg.metadata?.questionsPerLanguage, 5280);
-assert.equal(pkg.metadata?.multilingualSurfaceCount, 15840);
+assert.equal(pkg.metadata?.questionsPerLanguage, 2945);
+assert.equal(pkg.metadata?.multilingualSurfaceCount, 8835);
 assert.ok(Number(pkg.metadata?.qlCount) > 0);
 
 for (const language of ["en", "hi", "pa"] as const) {
   const corpus = SCI_001_QUESTION_STUDIO_CORPUS_V1[language];
-  assert.equal(corpus.length, 5280, `${language}: corpus count`);
-  assert.equal(new Set(corpus.map((q) => q.questionId)).size, 5280, `${language}: unique ids`);
+  assert.equal(corpus.length, 2945, `${language}: corpus count`);
+  assert.equal(new Set(corpus.map((q) => q.questionId)).size, 2945, `${language}: unique ids`);
   assert.equal(new Set(corpus.map((q) => q.cpId)).size, 40, `${language}: CP count`);
 }
 
@@ -167,4 +167,4 @@ await assert.rejects(
   /only supports review-only runtime/i,
 );
 
-console.log("[SCI-001-QUESTION-STUDIO] PASS CPs=40 questionsPerLanguage=5280 languages=en,hi,pa review-only");
+console.log("[SCI-001-QUESTION-STUDIO] PASS CPs=40 questionsPerLanguage=2945 languages=en,hi,pa review-only");
