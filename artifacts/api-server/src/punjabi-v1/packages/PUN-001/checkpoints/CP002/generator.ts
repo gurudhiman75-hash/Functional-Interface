@@ -120,12 +120,17 @@ function spellingNote(t: ActiveSpellingAuthority, wrong = t.incorrect[0]!): stri
   }
   const from = other.slice(start, other.length - end).join("");
   const to = right.slice(start, right.length - end).join("");
-  const place = !start ? "ਸ਼ੁਰੂ" : !end ? "ਅੰਤ" : "ਵਿਚਕਾਰ";
+  const correction = `‘${wrong}’ ਦੀ ਥਾਂ ‘${t.correct}’ ਲਿਖੋ।`;
+  if (!start && !end) return correction;
+  const place = !start ? "ਸ਼ੁਰੂ ਵਿੱਚ" : !end ? "ਅੰਤ ਵਿੱਚ" : "ਵਿਚਕਾਰ";
   const marks = [["ੱ","ਅੱਧਕ"], ["ੰ","ਟਿੱਪੀ"], ["ਂ","ਬਿੰਦੀ"], ["ਿ","ਸਿਹਾਰੀ"], ["ੀ","ਬਿਹਾਰੀ"],
     ["ੁ","ਔਂਕੜ"], ["ੂ","ਦੁਲੈਂਕੜ"], ["ੇ","ਲਾਂ"], ["ੈ","ਦੁਲਾਵਾਂ"], ["ੋ","ਹੋੜਾ"], ["ੌ","ਕਨੌੜਾ"], ["ਾ","ਕੰਨਾ"]] as const;
   const sign = marks.find(([symbol]) => to.includes(symbol) && !from.includes(symbol));
-  if (sign) return `‘${t.correct}’ ${place === "ਵਿਚਕਾਰ" ? "ਦੇ ਵਿਚਕਾਰ" : `ਦੇ ${place} ਵਿੱਚ`} ‘${to}’ ਲਿਖਦੇ ਹਾਂ। ਇੱਥੇ ${sign[1]} ਦੀ ਵਰਤੋਂ ਹੁੰਦੀ ਹੈ।`;
-  return `‘${t.correct}’ ${place === "ਵਿਚਕਾਰ" ? "ਦੇ ਵਿਚਕਾਰ" : `ਦੇ ${place} ਵਿੱਚ`} ‘${from}’ ਦੀ ਥਾਂ ‘${to}’ ਲਿਖਦੇ ਹਾਂ।`;
+  if (sign) {
+    const name = sign[1].replace(/ਾ$/u,"ੇ");
+    return `${correction} ‘${to}’ ਵਿੱਚ ${name} ਦੀ ਵਰਤੋਂ ਹੁੰਦੀ ਹੈ।`;
+  }
+  return `‘${t.correct}’ ਦੇ ${place} ‘${from}’ ਦੀ ਥਾਂ ‘${to}’ ਲਿਖਦੇ ਹਾਂ।`;
 }
 
 function guide(t: ActiveSpellingAuthority): string {
@@ -168,7 +173,7 @@ export function generateCP002F02(seed: number, difficulty: PunjabiDifficulty): P
     difficulty,
     familyId: "F02",
     subtype: "SENTENCE_ERROR_CORRECTION",
-    stem: `ਵਾਕ “${sentence}” ਵਿੱਚ ਗ਼ਲਤ ਲਿਖੇ ਸ਼ਬਦ ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
+    stem: `“${sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਗ਼ਲਤ ਲਿਖੇ ਸ਼ਬਦ ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
     correctAnswer: target.correct,
     distractors: target.incorrect,
     explanation: `ਸ਼ੁੱਧ ਵਾਕ ਹੈ “${target.contextPa}” ${spellingNote(target, wrong)}`,
@@ -185,7 +190,7 @@ export function generateCP002F03(seed: number, difficulty: PunjabiDifficulty): P
     difficulty,
     familyId: "F03",
     subtype: "CONTEXTUAL_COMPLETION",
-    stem: `ਵਾਕ “${blanked}” ਦੀ ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ-ਜੋੜ ਚੁਣੋ।`,
+    stem: `“${blanked}”\nਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸ਼ੁੱਧ ਸ਼ਬਦ ਚੁਣੋ।`,
     correctAnswer: target.correct,
     distractors: target.incorrect,
     explanation: `“${target.contextPa}” ${guide(target)}`,
@@ -204,7 +209,7 @@ export function generateCP002F04(seed: number, difficulty: PunjabiDifficulty): P
   const variantB = variation % 3;
   const wrongA = a.incorrect[variantA]!;
   const wrongB = b.incorrect[variantB]!;
-  const broken = `${a.contextPa!.replace(a.correct, wrongA)} ${b.contextPa!.replace(b.correct, wrongB)}`;
+  const broken = `1. ${a.contextPa!.replace(a.correct, wrongA)}\n2. ${b.contextPa!.replace(b.correct, wrongB)}`;
   const correct = `${a.contextPa} ${b.contextPa}`;
   const d1 = `${a.contextPa!.replace(a.correct, wrongA)} ${b.contextPa}`;
   const d2 = `${a.contextPa} ${b.contextPa!.replace(b.correct, wrongB)}`;
@@ -214,10 +219,10 @@ export function generateCP002F04(seed: number, difficulty: PunjabiDifficulty): P
     difficulty,
     familyId: "F04",
     subtype: "MULTI_ERROR_SENTENCE_REPAIR",
-    stem: `“${broken}”\nਇਹਨਾਂ ਵਿੱਚੋਂ ਹਰੇਕ ਵਾਕ ਵਿੱਚ ਇੱਕ ਸ਼ਬਦ ਗ਼ਲਤ ਲਿਖਿਆ ਹੈ। ਕਿਸ ਵਿਕਲਪ ਵਿੱਚ ਦੋਵੇਂ ਗ਼ਲਤੀਆਂ ਸੁਧਾਰੀਆਂ ਗਈਆਂ ਹਨ?`,
+    stem: `${broken}\nਹਰੇਕ ਵਾਕ ਵਿੱਚ ਇੱਕ ਸ਼ਬਦ ਗ਼ਲਤ ਲਿਖਿਆ ਹੈ। ਕਿਸ ਵਿਕਲਪ ਵਿੱਚ ਦੋਵੇਂ ਗ਼ਲਤੀਆਂ ਸੁਧਾਰੀਆਂ ਗਈਆਂ ਹਨ?`,
     correctAnswer: correct,
     distractors: [d1, d2, d3],
-    explanation: `${spellingNote(a, wrongA)} ${spellingNote(b, wrongB)}`,
+    explanation: `1. ${spellingNote(a, wrongA)}\n2. ${spellingNote(b, wrongB)}`,
     authorityIds: [a.id, b.id],
   });
 }
@@ -234,7 +239,7 @@ export function generateCP002F05(seed: number, difficulty: PunjabiDifficulty): P
   const correct = `${a.correct} — ${b.correct}`;
   const d1 = `${a.incorrect[variantA]} — ${b.correct}`;
   const d2 = `${a.correct} — ${b.incorrect[variantB]}`;
-  const d3 = `${a.incorrect[(variantA + 1) % 3]} — ${b.incorrect[(variantB + 1) % 3]}`;
+  const d3 = `${a.incorrect[variantA]} — ${b.incorrect[variantB]}`;
   return assemble({
     seed,
     difficulty,
@@ -269,7 +274,7 @@ export function generateCP002F06(seed: number, difficulty: PunjabiDifficulty): P
     stem: ["ਕਿਹੜੇ ਸ਼ਬਦ ਦੇ ਜੋੜ ਗ਼ਲਤ ਹਨ?","ਅਸ਼ੁੱਧ ਸ਼ਬਦ ਪਛਾਣੋ।","ਕਿਹੜੇ ਸ਼ਬਦ ਦੇ ਜੋੜ ਸੁਧਾਰਨ ਦੀ ਲੋੜ ਹੈ?"][ordinal(seed,3)]!,
     correctAnswer: wrong,
     distractors,
-    explanation: `‘${wrong}’ ਨੂੰ ‘${target.correct}’ ਲਿਖਣਾ ਚਾਹੀਦਾ ਹੈ। ${spellingNote(target, wrong)}`,
+    explanation: spellingNote(target, wrong),
     authorityIds: quartet.map((x) => x.id),
   });
 }
@@ -315,7 +320,7 @@ export function generateCP002F07(seed: number, difficulty: PunjabiDifficulty): P
     sentenceA = sentenceA.replace(a.correct, wrongA);
     sentenceB = sentenceB.replace(b.correct, wrongB);
     correctAnswer = "ਦੋਵੇਂ ਵਾਕ ਅਸ਼ੁੱਧ ਹਨ।";
-    explanation = `${spellingNote(a, wrongA)} ${spellingNote(b, wrongB)}`;
+    explanation = `1. ${spellingNote(a, wrongA)}\n2. ${spellingNote(b, wrongB)}`;
   }
 
   return assemble({
@@ -323,7 +328,7 @@ export function generateCP002F07(seed: number, difficulty: PunjabiDifficulty): P
     difficulty,
     familyId: "F07",
     subtype: "TWO_SENTENCE_SPELLING_DIAGNOSIS",
-    stem: `ਹੇਠ ਲਿਖੇ ਵਾਕ ਪੜ੍ਹੋ:\n1. ${sentenceA}\n2. ${sentenceB}\nਸ਼ਬਦ-ਜੋੜਾਂ ਪੱਖੋਂ ਕਿਹੜੇ ਵਾਕ ਸ਼ੁੱਧ ਹਨ?`,
+    stem: `1. ${sentenceA}\n2. ${sentenceB}\nਸ਼ਬਦ-ਜੋੜਾਂ ਪੱਖੋਂ ਕਿਹੜੇ ਵਾਕ ਸ਼ੁੱਧ ਹਨ?`,
     correctAnswer,
     distractors: [
       "ਕੇਵਲ ਵਾਕ 1 ਸ਼ੁੱਧ ਹੈ।",
@@ -334,6 +339,38 @@ export function generateCP002F07(seed: number, difficulty: PunjabiDifficulty): P
     explanation,
     authorityIds: [a.id, b.id],
   });
+}
+
+// Walk targets, not spelling variants. Keep the original generator seed for replay.
+const words = CP002_ACTIVE_AUTHORITIES.length;
+const contexts = CP002_CONTEXT_AUTHORITIES.length;
+export const spellingTargets: Readonly<Record<string, number>> = {
+  F01: words, F02: contexts, F03: contexts, F04: choose(contexts, 2),
+  F05: choose(words, 2), F06: words, F07: choose(contexts, 2),
+};
+
+export function spellingDrawSeed(familyId: string, start: number, step: number): number {
+  switch (familyId) {
+    case "F02": return 1 + Math.floor((start-1)/contexts)%3 * contexts + ordinal(start+step, contexts);
+    case "F04":
+    case "F05": return start + 9 * step;
+    case "F07": return start + 16 * step;
+    case "F06": {
+      // A 32-bit draw cannot reach all quartet ranks. Pick the tested word
+      // first, then rank its quartet back into the existing replay format.
+      const target = ordinal(start + step, words);
+      const rng = createRng("CP002:quartet:" + start + ":" + step);
+      const peers = rng.pickDistinct(Array.from({length:words},(_,i)=>i).filter(i=>i!==target),3);
+      const indices = [target,...peers].sort((a,b)=>a-b);
+      let rank = 0, next = 0;
+      for (const [i,index] of indices.entries()) {
+        for (; next < index; next++) rank += choose(words - next - 1, 3 - i);
+        next = index + 1;
+      }
+      return 1 + rank * 12 + indices.indexOf(target) * 3 + rng.nextInt(0,2);
+    }
+    default: return start + step;
+  }
 }
 
 export function getCP002BreadthReport() {

@@ -6,7 +6,7 @@ import type {
   PunjabiGeneratedQuestion,
 } from "../../punjabi-v1/core/types";
 import { CP001_FAMILIES, CP001_ADDED_CAPACITY, CP001_ADDED_WORDS, getCP001BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP001";
-import { CP002_FAMILIES, balancedDiagnosisSeed } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP002";
+import { CP002_FAMILIES, balancedDiagnosisSeed, spellingDrawSeed, spellingTargets } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP002";
 import { CP003_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP003";
 import { CP004_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP004";
 import { CP005_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP005";
@@ -388,7 +388,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       let generationSeed = stableSeed(
         `${baseSeed}:${index}:${cp.cpId}:${family.familyId}:${difficulty}`,
       );
-      if(cp.cpId==="PUN-001-CP002" && family.familyId==="F07"){
+      if(!used && cp.cpId==="PUN-001-CP002" && family.familyId==="F07"){
         generationSeed=balancedDiagnosisSeed(generationSeed,baseSeed,spellingIndex++);
       }
       let question = family.generate(generationSeed, difficulty);
@@ -430,6 +430,39 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         if (!found) throw Object.assign(new Error(
           `No unused ${difficulty} questions remain for ${selection.familyId ?? cp.cpId}. Reduce the count or change the selection.`),
           { statusCode: 409 });
+      } else if (cp.cpId === "PUN-001-CP002" && used) {
+        const mixed = requestedDifficulty === "Mixed" && !selection.familyId && !!selection.cpId;
+        const eligible = selection.familyId ? [family] : cp.families.filter(f =>
+          mixed || f.targetDifficulties.includes(difficulty));
+        const offset = (preliminarySeed - 1) % eligible.length;
+        const countFor = (f: PunjabiFamily) => familyCounts.get("CP002-" + f.familyId) ?? 0;
+        const ordered = eligible.map((_,i) => at(eligible, offset+i)).sort((a,b) => countFor(a)-countFor(b));
+        let found = false;
+        for (const candidate of ordered) {
+          family = candidate;
+          if (mixed) difficulty = family.targetDifficulties[0]!;
+          const id = family.familyId;
+          const size = spellingTargets[id] ?? batchLimits.get(cp.cpId + "-" + id);
+          if (!size) throw new Error("Missing spelling pool for " + id);
+          const draw = stableSeed(`${baseSeed}:${index}:${cp.cpId}:${id}:${difficulty}`);
+          const start = id === "F07" ? balancedDiagnosisSeed(draw, baseSeed, spellingIndex) : draw;
+          for (let step=0; step<Math.min(size,used.size+1); step++) {
+            generationSeed = spellingDrawSeed(id,start,step);
+            question = family.generate(generationSeed,difficulty);
+            const key = punKey(question.stem, question.options, question.id, question.correctIndex,
+              question.metadata.authorityIds, generationSeed);
+            if (used.has(key)) continue;
+            used.add(key);
+            familyCounts.set("CP002-" + id, countFor(family)+1);
+            if (id === "F07") spellingIndex++;
+            found = true;
+            break;
+          }
+          if (found) break;
+        }
+        if (!found) throw Object.assign(new Error(
+          `No unused spelling tasks remain for ${selection.familyId ?? cp.cpId}. Reduce the count or change the selection.`),
+          { statusCode: 409 });
       } else if (finiteSelectors.has(selector) || (!selection.familyId && cp.cpId==="PUN-001-CP018")) {
         // Scan every permitted question before reporting exhaustion. Keep CP and difficulty fixed.
         const eligible = selection.familyId ? [family] : cp.families.filter(f =>
@@ -461,9 +494,6 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         for (let retry = 1; used.has(key) && retry <= 256; retry++) {
           family = chooseFamily(cp, difficulty, selection.familyId, preliminarySeed + retry);
           generationSeed = stableSeed(`${baseSeed}:${index}:${cp.cpId}:${family.familyId}:${difficulty}:retry:${retry}`);
-          if (cp.cpId === "PUN-001-CP002" && family.familyId === "F07") {
-            generationSeed = balancedDiagnosisSeed(generationSeed, baseSeed, spellingIndex++);
-          }
           question = family.generate(generationSeed, difficulty);
           key = punKey(question.stem, question.options);
         }

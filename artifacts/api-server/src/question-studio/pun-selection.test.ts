@@ -4,7 +4,7 @@ import { checkPunBatch, punKey } from "./pun-selection";
 import { languageV1Pun001QuestionStudioAdapterV1 as adapter } from "./engines/language-v1-pun001-adapter-v1";
 
 const request = { packageId: "PUN-001", language: "pa" as const, count: 25, difficulty: "Medium" };
-const key = (q: Record<string, unknown>) => punKey(q.stem, q.options, q.questionId, q.correctIndex);
+const key = (q: Record<string, unknown>) => punKey(q.stem, q.options, q.questionId, q.correctIndex, q.authorityIds, q.generationSeed);
 
 test("fresh batches avoid previous questions even with a repeated seed", async () => {
   const history: string[] = [];
@@ -105,4 +105,43 @@ test("CP001 saved keys survive changed distractors and shuffled ordering exercis
   const example = {...q,questionId:"PUN-001-CP001-F38-example",stem:"ਸਾਂਝਾ ਲਗਾਖਰ?",options:["ਕੱਦ","ਸੱਟ","ਜਲ","ਫਲ"]};
   assert.notEqual(key(example),key({...example,correctIndex:0}));
   assert.equal(key(example),key({...example,options:["ਸੱਟ","ਘਰ","ਕਰਮ","ਕਮਲ"],correctIndex:0}));
+});
+
+test("CP002 fresh mixed runs rotate all eight families with deterministic replay", async () => {
+  const history:string[]=[];
+  for(let i=0;i<10;i++) {
+    const req={...request,canonicalProblemId:"PUN-001-CP002",difficulty:"Mixed",seed:"history-"+i,punExcludedKeys:[...history]};
+    const batch=await adapter.generate(req);
+    assert.deepEqual(batch,await adapter.generate(req));
+    const counts=new Map<string,number>();
+    for (const q of batch.questions) {
+      const id=String(q.familyId);
+      counts.set(id,(counts.get(id)??0)+1);
+    }
+    assert.equal(counts.size,8);
+    assert.equal(Math.min(...counts.values()),3);
+    assert.equal(Math.max(...counts.values()),4);
+    checkPunBatch(history,batch.questions);
+    history.push(...batch.questions.map(key));
+  }
+  assert.equal(new Set(history).size,250);
+});
+
+test("CP002 rewording a target or changing its distractors cannot refuel a family",async()=>{
+  for(const [family,difficulty,size] of [["F01","Easy",375],["F02","Medium",252],["F03","Medium",252],["F06","Medium",375],["F08","Medium",123]] as const) {
+    const history:string[]=[];
+    const req={...request,canonicalProblemId:"PUN-001-CP002-"+family,difficulty,seed:"finite",punExcludedKeys:history};
+    while(history.length<size) {
+      const {questions}=await adapter.generate({...req,count:Math.min(50,size-history.length)});
+      checkPunBatch(history,questions);
+      history.push(...questions.map(key));
+    }
+    assert.equal(new Set(history).size,size);
+    await assert.rejects(adapter.generate({...req,count:1}),{statusCode:409});
+  }
+});
+
+test("CP002 preserves a spelling pair across verdicts and detects a concurrent edit",()=>{
+  const q={questionId:"PUN-001-CP002-F07-x",authorityIds:["a","b"],stem:"1",generationSeed:1};
+  assert.throws(()=>checkPunBatch([key(q)],[{...q,authorityIds:["b","a"],stem:"2",generationSeed:10}]),{statusCode:409});
 });

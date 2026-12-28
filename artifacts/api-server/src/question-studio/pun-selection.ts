@@ -1,8 +1,20 @@
 import { createHash } from "node:crypto";
 
 // Generic matching prompts can have different sets of pairs. Ignore option order.
-export function punKey(stem: unknown, options: unknown, providerId?: unknown, correctIndex?: unknown): string {
+export function punKey(stem: unknown, options: unknown, providerId?: unknown, correctIndex?: unknown, authorityIds?: unknown, generationSeed?: unknown): string {
   const clean = (v: unknown) => String(v).normalize("NFC").trim().replace(/\s+/gu, " ");
+  const spelling = /^PUN-001-CP002-(F0[1-8])(?:-|$)/.exec(String(providerId))?.[1];
+  if (spelling && Array.isArray(authorityIds) && authorityIds.length) {
+    // F06 stores the quartet in corpus order. Its seed encodes the tested slot
+    // (three variants per slot), independently of the shuffled answer position.
+    const seed = Number(generationSeed);
+    const ids = spelling === "F06"
+      ? [authorityIds[Math.floor(((seed - 1) % 12) / 3)]]
+      : [...authorityIds].sort();
+    if (ids.every(id => typeof id === "string" && id.length > 0)) {
+      return createHash("sha256").update(JSON.stringify(["CP002", spelling, ids])).digest("base64url");
+    }
+  }
   const family = /^PUN-001-CP001-(F\d{2})(?:-|$)/.exec(String(providerId))?.[1];
   if (family) {
     // Reordering the supplied letters or words doesn't change an ordering task.
@@ -22,7 +34,7 @@ export function punKey(stem: unknown, options: unknown, providerId?: unknown, co
 export function checkPunBatch(history: readonly string[], questions: Record<string, unknown>[]) {
   const seen = new Set(history);
   for (const q of questions) {
-    const key = punKey(q.stem, q.options, q.questionId, q.correctIndex);
+    const key = punKey(q.stem, q.options, q.questionId, q.correctIndex, q.authorityIds, q.generationSeed);
     if (seen.has(key)) {
       throw Object.assign(new Error("Punjabi Grammar question already used. Generate again or change the selection."), { statusCode: 409 });
     }
