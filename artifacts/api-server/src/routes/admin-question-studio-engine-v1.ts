@@ -31,11 +31,12 @@ const router = Router();
 
 async function punHistory(sql: typeof sqlClient | TransactionSql) {
   const rows = await sql`
-    SELECT DISTINCT payload->>'stem' AS stem, payload->'options' AS options
+    SELECT DISTINCT provider_item_id, payload->>'stem' AS stem, payload->'options' AS options,
+           payload->>'correctIndex' AS answer_index
     FROM content.generation_item_versions
     WHERE provider_item_id LIKE 'PUN-001-%'
   `;
-  return rows.map(row => punKey(row.stem, row.options));
+  return rows.map(row => punKey(row.stem, row.options, row.provider_item_id, row.answer_index));
 }
 
 const LANGUAGES = new Set(["en", "hi", "pa"]);
