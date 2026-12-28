@@ -1,0 +1,2102 @@
+[
+  {
+    "questionId": "WHI-CP015-Q001-PA",
+    "englishQuestionId": "WHI-CP015-Q001",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਸੋਵੀਅਤ ਸੰਘ ਦਾ ਆਖ਼ਰੀ ਆਗੂ ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮਿਖਾਈਲ ਗੋਰਬਾਚੋਵ"
+      },
+      {
+        "key": "B",
+        "text": "ਬੋਰਿਸ ਯੇਲਤਸਿਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਲਿਓਨਿਦ ਬ੍ਰੈਜ਼ਨੇਵ"
+      },
+      {
+        "key": "D",
+        "text": "ਵਲਾਦੀਮੀਰ ਪੁਤਿਨ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਉਸ ਨੇ 25 ਦਸੰਬਰ 1991 ਨੂੰ ਅਸਤੀਫ਼ਾ ਦਿੱਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F001"
+  },
+  {
+    "questionId": "WHI-CP015-Q002-PA",
+    "englishQuestionId": "WHI-CP015-Q002",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਬਰਲਿਨ ਦੀ ਕੰਧ ਕਦੋਂ ਡਿੱਗੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1961"
+      },
+      {
+        "key": "B",
+        "text": "1991"
+      },
+      {
+        "key": "C",
+        "text": "1989"
+      },
+      {
+        "key": "D",
+        "text": "1985"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "9 ਨਵੰਬਰ ਨੂੰ ਪੂਰਬੀ ਅਤੇ ਪੱਛਮੀ ਬਰਲਿਨ ਦੇ ਲੋਕਾਂ ਨੇ ਇਸ ਨੂੰ ਤੋੜਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F002"
+  },
+  {
+    "questionId": "WHI-CP015-Q003-PA",
+    "englishQuestionId": "WHI-CP015-Q003",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਸੋਵੀਅਤ ਸ਼ਬਦ ‘ਗਲਾਸਨੋਸਤ’ ਦਾ ਅਰਥ ਕੀ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮੁੜ-ਉਸਾਰੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਖੁੱਲ੍ਹਾਪਣ"
+      },
+      {
+        "key": "C",
+        "text": "ਦੋਸਤੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਜਿੱਤ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "‘ਪੇਰੇਸਤ੍ਰੋਇਕਾ’ ਦਾ ਅਰਥ ਮੁੜ-ਉਸਾਰੀ ਹੈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F003"
+  },
+  {
+    "questionId": "WHI-CP015-Q004-PA",
+    "englishQuestionId": "WHI-CP015-Q004",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘ਪੇਰੇਸਤ੍ਰੋਇਕਾ’ ਕਿਸ ਦੇਸ਼ ਦੀ ਸੁਧਾਰ ਨੀਤੀ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਚੀਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਪੋਲੈਂਡ"
+      },
+      {
+        "key": "C",
+        "text": "ਪੂਰਬੀ ਜਰਮਨੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਸੋਵੀਅਤ ਸੰਘ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਗੋਰਬਾਚੋਵ ਨੇ ਇਹ ਅਰਥਚਾਰੇ ਦੀ ਮੁੜ-ਉਸਾਰੀ ਲਈ ਅਪਣਾਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F004"
+  },
+  {
+    "questionId": "WHI-CP015-Q005-PA",
+    "englishQuestionId": "WHI-CP015-Q005",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਪੂਰਬੀ ਅਤੇ ਪੱਛਮੀ ਜਰਮਨੀ ਮੁੜ ਇੱਕ ਕਦੋਂ ਹੋਏ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1989"
+      },
+      {
+        "key": "B",
+        "text": "1991"
+      },
+      {
+        "key": "C",
+        "text": "1949"
+      },
+      {
+        "key": "D",
+        "text": "1990"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਜਰਮਨ ਏਕਤਾ ਦਿਵਸ 3 ਅਕਤੂਬਰ ਹੈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F005"
+  },
+  {
+    "questionId": "WHI-CP015-Q006-PA",
+    "englishQuestionId": "WHI-CP015-Q006",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਰੂਸੀ ਸੰਘ ਦਾ ਪਹਿਲਾ ਰਾਸ਼ਟਰਪਤੀ ਕੌਣ ਬਣਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵਲਾਦੀਮੀਰ ਪੁਤਿਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਬੋਰਿਸ ਯੇਲਤਸਿਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਮਿਖਾਈਲ ਗੋਰਬਾਚੋਵ"
+      },
+      {
+        "key": "D",
+        "text": "ਦਮਿਤਰੀ ਮੇਦਵੇਦੇਵ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਅਗਸਤ 1991 ਦੇ ਤਖ਼ਤਾ ਪਲਟ ਦੇ ਵਿਰੋਧ ਵਿੱਚ ਉਹ ਟੈਂਕ ਉੱਤੇ ਖੜ੍ਹਾ ਹੋਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F006"
+  },
+  {
+    "questionId": "WHI-CP015-Q007-PA",
+    "englishQuestionId": "WHI-CP015-Q007",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਲੇਖ ਵਾਲੇਸਾ ਦੀ ਅਗਵਾਈ ਵਾਲੀ ਮਜ਼ਦੂਰ ਯੂਨੀਅਨ ‘ਸੌਲਿਡੈਰਿਟੀ’ ਕਿਸ ਦੇਸ਼ ਵਿੱਚ ਬਣੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਹੰਗਰੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਰੋਮਾਨੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਪੋਲੈਂਡ"
+      },
+      {
+        "key": "D",
+        "text": "ਰੂਸ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਵਾਲੇਸਾ ਬਾਅਦ ਵਿੱਚ ਆਪਣੇ ਦੇਸ਼ ਦਾ ਰਾਸ਼ਟਰਪਤੀ ਬਣਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F007"
+  },
+  {
+    "questionId": "WHI-CP015-Q008-PA",
+    "englishQuestionId": "WHI-CP015-Q008",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਸੋਵੀਅਤ ਸੰਘ ਕਿੰਨੇ ਆਜ਼ਾਦ ਦੇਸ਼ਾਂ ਵਿੱਚ ਟੁੱਟਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "15"
+      },
+      {
+        "key": "B",
+        "text": "12"
+      },
+      {
+        "key": "C",
+        "text": "10"
+      },
+      {
+        "key": "D",
+        "text": "20"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਰੂਸ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਵੱਡਾ ਹੈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F008"
+  },
+  {
+    "questionId": "WHI-CP015-Q009-PA",
+    "englishQuestionId": "WHI-CP015-Q009",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਸੋਵੀਅਤ ਸੰਘ ਕਿਹੜੇ ਸਾਲ ਟੁੱਟਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1989"
+      },
+      {
+        "key": "B",
+        "text": "1991"
+      },
+      {
+        "key": "C",
+        "text": "1985"
+      },
+      {
+        "key": "D",
+        "text": "1993"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "25 ਦਸੰਬਰ ਨੂੰ ਕ੍ਰੈਮਲਿਨ ਤੋਂ ਉਸ ਦਾ ਝੰਡਾ ਉਤਾਰਿਆ ਗਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F009"
+  },
+  {
+    "questionId": "WHI-CP015-Q010-PA",
+    "englishQuestionId": "WHI-CP015-Q010",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਕਿਹੜੇ ਤਿੰਨ ਦੇਸ਼ ਬਾਲਟਿਕ ਰਾਜ ਕਹਾਉਂਦੇ ਹਨ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਨਾਰਵੇ, ਸਵੀਡਨ, ਡੈਨਮਾਰਕ"
+      },
+      {
+        "key": "B",
+        "text": "ਪੋਲੈਂਡ, ਹੰਗਰੀ, ਰੋਮਾਨੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਜਾਰਜੀਆ, ਆਰਮੇਨੀਆ, ਅਜ਼ਰਬਾਈਜਾਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਇਸਤੋਨੀਆ, ਲਾਤਵੀਆ, ਲਿਥੁਆਨੀਆ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਨ੍ਹਾਂ ਨੇ 1991 ਵਿੱਚ ਸੋਵੀਅਤ ਸੰਘ ਤੋਂ ਮੁੜ ਆਜ਼ਾਦੀ ਲਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F010"
+  },
+  {
+    "questionId": "WHI-CP015-Q011-PA",
+    "englishQuestionId": "WHI-CP015-Q011",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਦਸੰਬਰ 1991 ਵਿੱਚ ਬਣੇ ਸੀਆਈਐੱਸ ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਆਜ਼ਾਦ ਰਾਜਾਂ ਦਾ ਰਾਸ਼ਟਰਮੰਡਲ"
+      },
+      {
+        "key": "B",
+        "text": "ਕੌਮਾਂਤਰੀ ਸੁਰੱਖਿਆ ਕੌਂਸਲ"
+      },
+      {
+        "key": "C",
+        "text": "ਆਜ਼ਾਦ ਸੋਵੀਅਤਾਂ ਦੀ ਕਮੇਟੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਉਦਯੋਗਕ ਰਾਜਾਂ ਦੀ ਕਾਂਗਰਸ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਸ ਨੂੰ ਸਾਬਕਾ ਸੋਵੀਅਤ ਗਣਰਾਜਾਂ ਨੇ ਬਣਾਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F011"
+  },
+  {
+    "questionId": "WHI-CP015-Q012-PA",
+    "englishQuestionId": "WHI-CP015-Q012",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਸੋਵੀਅਤ ਸੰਘ ਦੇ ਟੁੱਟਣ ਵੇਲੇ ਅਮਰੀਕਾ ਦਾ ਰਾਸ਼ਟਰਪਤੀ ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰੋਨਾਲਡ ਰੀਗਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਬਿੱਲ ਕਲਿੰਟਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਜਾਰਜ ਐੱਚ. ਡਬਲਿਊ. ਬੁਸ਼"
+      },
+      {
+        "key": "D",
+        "text": "ਜਿਮੀ ਕਾਰਟਰ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "1991 ਦੀ ਖਾੜੀ ਜੰਗ ਵਿੱਚ ਗੱਠਜੋੜ ਦੀ ਅਗਵਾਈ ਵੀ ਉਸ ਨੇ ਕੀਤੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F012"
+  },
+  {
+    "questionId": "WHI-CP015-Q013-PA",
+    "englishQuestionId": "WHI-CP015-Q013",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1991 ਦੀ ਖਾੜੀ ਜੰਗ ਇਰਾਕ ਦੇ ਕਿਸ ਦੇਸ਼ ਉੱਤੇ ਕਬਜ਼ੇ ਤੋਂ ਬਾਅਦ ਸ਼ੁਰੂ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਈਰਾਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਾਊਦੀ ਅਰਬ"
+      },
+      {
+        "key": "C",
+        "text": "ਕੁਵੈਤ"
+      },
+      {
+        "key": "D",
+        "text": "ਸੀਰੀਆ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਸੱਦਾਮ ਹੁਸੈਨ ਇਰਾਕ ਦਾ ਹਾਕਮ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F013"
+  },
+  {
+    "questionId": "WHI-CP015-Q014-PA",
+    "englishQuestionId": "WHI-CP015-Q014",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1989 ਵਿੱਚ ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਵਿਰੋਧ ਵਾਲਾ ਤੀਆਨਮਿਨ ਚੌਕ ਕਿੱਥੇ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬੀਜਿੰਗ"
+      },
+      {
+        "key": "B",
+        "text": "ਸ਼ੰਘਾਈ"
+      },
+      {
+        "key": "C",
+        "text": "ਹਾਂਗਕਾਂਗ"
+      },
+      {
+        "key": "D",
+        "text": "ਤਾਈਪੇ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਫ਼ੌਜ ਨੇ 4 ਜੂਨ ਨੂੰ ਵਿਰੋਧ ਕੁਚਲ ਦਿੱਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F014"
+  },
+  {
+    "questionId": "WHI-CP015-Q015-PA",
+    "englishQuestionId": "WHI-CP015-Q015",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1993 ਵਿੱਚ ਚੈਕੋਸਲੋਵਾਕੀਆ ਅਮਨ ਨਾਲ ਚੈੱਕ ਗਣਰਾਜ ਅਤੇ ਕਿਸ ਦੇਸ਼ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸਲੋਵੇਨੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਕਰੋਏਸ਼ੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਹੰਗਰੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਸਲੋਵਾਕੀਆ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਸ ਵੰਡ ਨੂੰ ‘ਵੈਲਵੇਟ ਡਾਇਵੋਰਸ’ ਕਹਿੰਦੇ ਹਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F015"
+  },
+  {
+    "questionId": "WHI-CP015-Q016-PA",
+    "englishQuestionId": "WHI-CP015-Q016",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "11 ਸਤੰਬਰ 2001 ਨੂੰ ਅੱਤਵਾਦੀਆਂ ਨੇ ਨਿਊਯਾਰਕ ਦੀ ਕਿਹੜੀ ਇਮਾਰਤ ਤਬਾਹ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਐਂਪਾਇਰ ਸਟੇਟ ਬਿਲਡਿੰਗ"
+      },
+      {
+        "key": "B",
+        "text": "ਵਰਲਡ ਟ੍ਰੇਡ ਸੈਂਟਰ"
+      },
+      {
+        "key": "C",
+        "text": "ਸਟੈਚੂ ਆਫ਼ ਲਿਬਰਟੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਵ੍ਹਾਈਟ ਹਾਊਸ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਵਾਸ਼ਿੰਗਟਨ ਨੇੜੇ ਪੈਂਟਾਗਨ ਉੱਤੇ ਵੀ ਹਮਲਾ ਹੋਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F016"
+  },
+  {
+    "questionId": "WHI-CP015-Q017-PA",
+    "englishQuestionId": "WHI-CP015-Q017",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਗੋਰਬਾਚੋਵ ਨੂੰ ਨੋਬਲ ਸ਼ਾਂਤੀ ਇਨਾਮ ਕਦੋਂ ਮਿਲਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1990"
+      },
+      {
+        "key": "B",
+        "text": "1985"
+      },
+      {
+        "key": "C",
+        "text": "1991"
+      },
+      {
+        "key": "D",
+        "text": "1995"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਹ ਠੰਢੀ ਜੰਗ ਖ਼ਤਮ ਕਰਨ ਵਿੱਚ ਉਸ ਦੀ ਭੂਮਿਕਾ ਲਈ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F017"
+  },
+  {
+    "questionId": "WHI-CP015-Q018-PA",
+    "englishQuestionId": "WHI-CP015-Q018",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਬਰਲਿਨ ਦੀ ਕੰਧ ਕਦੋਂ ਬਣੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1945"
+      },
+      {
+        "key": "B",
+        "text": "1949"
+      },
+      {
+        "key": "C",
+        "text": "1961"
+      },
+      {
+        "key": "D",
+        "text": "1989"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਪੂਰਬੀ ਜਰਮਨੀ ਨੇ ਲੋਕਾਂ ਨੂੰ ਪੱਛਮ ਵੱਲ ਭੱਜਣ ਤੋਂ ਰੋਕਣ ਲਈ ਇਹ ਬਣਾਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F018"
+  },
+  {
+    "questionId": "WHI-CP015-Q019-PA",
+    "englishQuestionId": "WHI-CP015-Q019",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਗੋਰਬਾਚੋਵ ਸੋਵੀਅਤ ਕਮਿਊਨਿਸਟ ਪਾਰਟੀ ਦਾ ਜਨਰਲ ਸਕੱਤਰ ਕਦੋਂ ਬਣਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1979"
+      },
+      {
+        "key": "B",
+        "text": "1985"
+      },
+      {
+        "key": "C",
+        "text": "1989"
+      },
+      {
+        "key": "D",
+        "text": "1991"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਉਸ ਤੋਂ ਪਹਿਲਾਂ ਇਸ ਅਹੁਦੇ ਉੱਤੇ ਕੌਨਸਤਾਂਤਿਨ ਚੇਰਨੈਂਕੋ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F019"
+  },
+  {
+    "questionId": "WHI-CP015-Q020-PA",
+    "englishQuestionId": "WHI-CP015-Q020",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1986 ਦਾ ਚੇਰਨੋਬਿਲ ਪਰਮਾਣੂ ਹਾਦਸਾ ਅੱਜ ਦੇ ਕਿਸ ਦੇਸ਼ ਵਿੱਚ ਹੋਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰੂਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਬੇਲਾਰੂਸ"
+      },
+      {
+        "key": "C",
+        "text": "ਲਿਥੁਆਨੀਆ"
+      },
+      {
+        "key": "D",
+        "text": "ਯੂਕਰੇਨ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਹ ਉਦੋਂ ਸੋਵੀਅਤ ਸੰਘ ਦਾ ਹਿੱਸਾ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F020"
+  },
+  {
+    "questionId": "WHI-CP015-Q021-PA",
+    "englishQuestionId": "WHI-CP015-Q021",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1989 ਵਿੱਚ ਚੈਕੋਸਲੋਵਾਕੀਆ ਵਿੱਚ ਕਮਿਊਨਿਸਟ ਰਾਜ ਦੇ ਅਮਨ ਵਾਲੇ ਅੰਤ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਔਰੇਂਜ ਇਨਕਲਾਬ"
+      },
+      {
+        "key": "B",
+        "text": "ਰੋਜ਼ ਇਨਕਲਾਬ"
+      },
+      {
+        "key": "C",
+        "text": "ਪ੍ਰਾਗ ਸਪਰਿੰਗ"
+      },
+      {
+        "key": "D",
+        "text": "ਵੈਲਵੇਟ ਇਨਕਲਾਬ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਲੇਖਕ ਵਾਸਲਾਵ ਹਾਵੇਲ ਰਾਸ਼ਟਰਪਤੀ ਬਣਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F021"
+  },
+  {
+    "questionId": "WHI-CP015-Q022-PA",
+    "englishQuestionId": "WHI-CP015-Q022",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਦਸੰਬਰ 1989 ਵਿੱਚ ਕਿਸ ਕਮਿਊਨਿਸਟ ਹਾਕਮ ਨੂੰ ਮੌਤ ਦੀ ਸਜ਼ਾ ਦਿੱਤੀ ਗਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਏਰਿਕ ਹੋਨੇਕਰ"
+      },
+      {
+        "key": "B",
+        "text": "ਨਿਕੋਲਾਏ ਚਾਊਸ਼ੈਸਕੂ"
+      },
+      {
+        "key": "C",
+        "text": "ਤੋਦੋਰ ਜ਼ਿਵਕੋਵ"
+      },
+      {
+        "key": "D",
+        "text": "ਜੋਸਿਪ ਟੀਟੋ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਉਹ 1965 ਤੋਂ ਰੋਮਾਨੀਆ ਦਾ ਹਾਕਮ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F022"
+  },
+  {
+    "questionId": "WHI-CP015-Q023-PA",
+    "englishQuestionId": "WHI-CP015-Q023",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਜਰਮਨੀ ਦੇ ਮੁੜ ਇੱਕ ਹੋਣ ਵੇਲੇ ਪੱਛਮੀ ਜਰਮਨੀ ਦਾ ਚਾਂਸਲਰ ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵਿਲੀ ਬ੍ਰਾਂਟ"
+      },
+      {
+        "key": "B",
+        "text": "ਕੋਨਰਾਡ ਐਡੇਨਾਵਰ"
+      },
+      {
+        "key": "C",
+        "text": "ਹੈਲਮਟ ਕੋਹਲ"
+      },
+      {
+        "key": "D",
+        "text": "ਐਂਜੇਲਾ ਮਰਕਲ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਉਹ 1998 ਤੱਕ ਅਹੁਦੇ ਉੱਤੇ ਰਿਹਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F023"
+  },
+  {
+    "questionId": "WHI-CP015-Q024-PA",
+    "englishQuestionId": "WHI-CP015-Q024",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਸੋਵੀਅਤ ਫ਼ੌਜ ਅਫ਼ਗਾਨਿਸਤਾਨ ਵਿੱਚੋਂ ਪੂਰੀ ਤਰ੍ਹਾਂ ਕਦੋਂ ਨਿਕਲੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1989"
+      },
+      {
+        "key": "B",
+        "text": "1979"
+      },
+      {
+        "key": "C",
+        "text": "1985"
+      },
+      {
+        "key": "D",
+        "text": "1991"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਉਹ ਦਸੰਬਰ 1979 ਵਿੱਚ ਉੱਥੇ ਦਾਖ਼ਲ ਹੋਈ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F024"
+  },
+  {
+    "questionId": "WHI-CP015-Q025-PA",
+    "englishQuestionId": "WHI-CP015-Q025",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1987 ਦੀ ਆਈਐੱਨਐੱਫ ਸੰਧੀ ਉੱਤੇ ਗੋਰਬਾਚੋਵ ਅਤੇ ਕਿਸ ਨੇ ਦਸਤਖ਼ਤ ਕੀਤੇ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰਿਚਰਡ ਨਿਕਸਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਰੋਨਾਲਡ ਰੀਗਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਜਿਮੀ ਕਾਰਟਰ"
+      },
+      {
+        "key": "D",
+        "text": "ਜਾਰਜ ਐੱਚ. ਡਬਲਿਊ. ਬੁਸ਼"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਸ ਨਾਲ ਯੂਰਪ ਵਿੱਚੋਂ ਦਰਮਿਆਨੀ ਦੂਰੀ ਦੀਆਂ ਪਰਮਾਣੂ ਮਿਜ਼ਾਈਲਾਂ ਹਟੀਆਂ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F025"
+  },
+  {
+    "questionId": "WHI-CP015-Q026-PA",
+    "englishQuestionId": "WHI-CP015-Q026",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਵਾਰਸਾ ਸੰਧੀ ਸੰਗਠਨ ਕਦੋਂ ਭੰਗ ਹੋਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1989"
+      },
+      {
+        "key": "B",
+        "text": "1985"
+      },
+      {
+        "key": "C",
+        "text": "1955"
+      },
+      {
+        "key": "D",
+        "text": "1991"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਨਾਟੋ ਬਣਿਆ ਰਿਹਾ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਇਸ ਦੇ ਕਈ ਮੈਂਬਰ ਉਸ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਏ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F026"
+  },
+  {
+    "questionId": "WHI-CP015-Q027-PA",
+    "englishQuestionId": "WHI-CP015-Q027",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਮਾਰਚ 1990 ਵਿੱਚ ਆਜ਼ਾਦੀ ਦਾ ਐਲਾਨ ਕਰਨ ਵਾਲਾ ਪਹਿਲਾ ਸੋਵੀਅਤ ਗਣਰਾਜ ਕਿਹੜਾ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਲਿਥੁਆਨੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਯੂਕਰੇਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਜਾਰਜੀਆ"
+      },
+      {
+        "key": "D",
+        "text": "ਕਜ਼ਾਖ਼ਸਤਾਨ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਇਸਤੋਨੀਆ ਅਤੇ ਲਾਤਵੀਆ ਨੇ ਐਲਾਨ ਕੀਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F027"
+  },
+  {
+    "questionId": "WHI-CP015-Q028-PA",
+    "englishQuestionId": "WHI-CP015-Q028",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਦਸੰਬਰ 1991 ਵਿੱਚ ਰੂਸ, ਯੂਕਰੇਨ ਅਤੇ ਕਿਸ ਗਣਰਾਜ ਦੇ ਆਗੂਆਂ ਨੇ ਸੋਵੀਅਤ ਸੰਘ ਦੇ ਅੰਤ ਦਾ ਐਲਾਨ ਕੀਤਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਕਜ਼ਾਖ਼ਸਤਾਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਜਾਰਜੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਬੇਲਾਰੂਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਮੋਲਦੋਵਾ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਬੇਲਾਵੇਜ਼ਾ ਸਮਝੌਤਾ ਕੀਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F028"
+  },
+  {
+    "questionId": "WHI-CP015-Q029-PA",
+    "englishQuestionId": "WHI-CP015-Q029",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਸੁਰੱਖਿਆ ਕੌਂਸਲ ਵਿੱਚ ਸੋਵੀਅਤ ਸੰਘ ਦੀ ਸਥਾਈ ਸੀਟ ਕਿਸ ਦੇਸ਼ ਨੂੰ ਮਿਲੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਯੂਕਰੇਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਬੇਲਾਰੂਸ"
+      },
+      {
+        "key": "C",
+        "text": "ਰੂਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਕਜ਼ਾਖ਼ਸਤਾਨ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਸੋਵੀਅਤ ਪਰਮਾਣੂ ਹਥਿਆਰ ਵੀ ਰੂਸ ਕੋਲ ਗਏ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F029"
+  },
+  {
+    "questionId": "WHI-CP015-Q030-PA",
+    "englishQuestionId": "WHI-CP015-Q030",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਦੂਜੀ ਵਿਸ਼ਵ ਜੰਗ ਦੇ ਅੰਤ ਤੋਂ 1980 ਤੱਕ ਯੂਗੋਸਲਾਵੀਆ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜੋਸਿਪ ਬਰੋਜ਼ ਟੀਟੋ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਲੋਬੋਦਾਨ ਮਿਲੋਸ਼ੇਵਿਚ"
+      },
+      {
+        "key": "C",
+        "text": "ਨਿਕੋਲਾਏ ਚਾਊਸ਼ੈਸਕੂ"
+      },
+      {
+        "key": "D",
+        "text": "ਅਨਵਰ ਹੋਜਾ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਉਹ ਗੁੱਟ-ਨਿਰਪੱਖ ਲਹਿਰ ਦੇ ਮੋਢੀਆਂ ਵਿੱਚੋਂ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F030"
+  },
+  {
+    "questionId": "WHI-CP015-Q031-PA",
+    "englishQuestionId": "WHI-CP015-Q031",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1995 ਦੇ ਕਿਸ ਸਮਝੌਤੇ ਨਾਲ ਬੋਸਨੀਆ ਦੀ ਜੰਗ ਖ਼ਤਮ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਓਸਲੋ ਸਮਝੌਤਾ"
+      },
+      {
+        "key": "B",
+        "text": "ਕੈਂਪ ਡੇਵਿਡ ਸਮਝੌਤਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਗੁੱਡ ਫ੍ਰਾਈਡੇ ਸਮਝੌਤਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਡੇਟਨ ਸਮਝੌਤਾ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਹ ਅਮਰੀਕਾ ਦੇ ਓਹਾਇਓ ਦੇ ਇੱਕ ਹਵਾਈ ਅੱਡੇ ਉੱਤੇ ਹੋਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F031"
+  },
+  {
+    "questionId": "WHI-CP015-Q032-PA",
+    "englishQuestionId": "WHI-CP015-Q032",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1998 ਦੇ ਗੁੱਡ ਫ੍ਰਾਈਡੇ ਸਮਝੌਤੇ ਨਾਲ ਕਿੱਥੇ ਅਮਨ ਆਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬੋਸਨੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਉੱਤਰੀ ਆਇਰਲੈਂਡ"
+      },
+      {
+        "key": "C",
+        "text": "ਫ਼ਲਸਤੀਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਕੋਸੋਵੋ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਸ ਉੱਤੇ ਬ੍ਰਿਟੇਨ, ਆਇਰਲੈਂਡ ਅਤੇ ਸਥਾਨਕ ਪਾਰਟੀਆਂ ਨੇ ਦਸਤਖ਼ਤ ਕੀਤੇ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F032"
+  },
+  {
+    "questionId": "WHI-CP015-Q033-PA",
+    "englishQuestionId": "WHI-CP015-Q033",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1993 ਦੇ ਓਸਲੋ ਸਮਝੌਤੇ ਇਜ਼ਰਾਈਲ ਅਤੇ ਕਿਸ ਵਿਚਕਾਰ ਹੋਏ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਪੀਐੱਲਓ"
+      },
+      {
+        "key": "B",
+        "text": "ਮਿਸਰ"
+      },
+      {
+        "key": "C",
+        "text": "ਜਾਰਡਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਸੀਰੀਆ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਯਿਤਜ਼ਾਕ ਰਾਬਿਨ ਅਤੇ ਯਾਸਰ ਅਰਾਫ਼ਾਤ ਨੇ ਵ੍ਹਾਈਟ ਹਾਊਸ ਵਿੱਚ ਹੱਥ ਮਿਲਾਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F033"
+  },
+  {
+    "questionId": "WHI-CP015-Q034-PA",
+    "englishQuestionId": "WHI-CP015-Q034",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਯੂਰਪੀ ਸੰਘ ਕਿਸ ਸੰਧੀ ਨਾਲ ਬਣਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰੋਮ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਲਿਸਬਨ ਸੰਧੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਮਾਸਟ੍ਰਿਖ਼ਟ ਸੰਧੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਪੈਰਿਸ ਦੀ ਸੰਧੀ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਹ 1992 ਵਿੱਚ ਹੋਈ ਅਤੇ 1993 ਵਿੱਚ ਲਾਗੂ ਹੋਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F034"
+  },
+  {
+    "questionId": "WHI-CP015-Q035-PA",
+    "englishQuestionId": "WHI-CP015-Q035",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1994 ਵਿੱਚ ਕਿਸ ਅਫ਼ਰੀਕੀ ਦੇਸ਼ ਵਿੱਚ ਤੁਤਸੀ ਲੋਕਾਂ ਦੀ ਨਸਲਕੁਸ਼ੀ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬੁਰੁੰਡੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਰਵਾਂਡਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਯੂਗਾਂਡਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਕਾਂਗੋ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "100 ਦਿਨਾਂ ਵਿੱਚ ਲਗਭਗ ਅੱਠ ਲੱਖ ਲੋਕ ਮਾਰੇ ਗਏ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F035"
+  },
+  {
+    "questionId": "WHI-CP015-Q036-PA",
+    "englishQuestionId": "WHI-CP015-Q036",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਪੂਰਬੀ ਤਿਮੋਰ 2002 ਵਿੱਚ ਆਜ਼ਾਦ ਹੋਇਆ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਉਸ ਉੱਤੇ ਕਿਸ ਦਾ ਰਾਜ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮਲੇਸ਼ੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਫਿਲੀਪੀਨਜ਼"
+      },
+      {
+        "key": "C",
+        "text": "ਆਸਟ੍ਰੇਲੀਆ"
+      },
+      {
+        "key": "D",
+        "text": "ਇੰਡੋਨੇਸ਼ੀਆ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਹ 1975 ਤੱਕ ਪੁਰਤਗਾਲੀ ਬਸਤੀ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F036"
+  },
+  {
+    "questionId": "WHI-CP015-Q037-PA",
+    "englishQuestionId": "WHI-CP015-Q037",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "2011 ਵਿੱਚ ਆਜ਼ਾਦ ਹੋਇਆ ਦੱਖਣੀ ਸੂਡਾਨ ਕਿਸ ਦੇਸ਼ ਤੋਂ ਵੱਖ ਹੋਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਇਥੋਪੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਕੀਨੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਯੂਗਾਂਡਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਸੂਡਾਨ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਸ ਦੀ ਰਾਜਧਾਨੀ ਜੂਬਾ ਹੈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F037"
+  },
+  {
+    "questionId": "WHI-CP015-Q038-PA",
+    "englishQuestionId": "WHI-CP015-Q038",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘ਅਰਬ ਸਪਰਿੰਗ’ ਲਹਿਰ ਦਸੰਬਰ 2010 ਵਿੱਚ ਕਿਸ ਦੇਸ਼ ਤੋਂ ਸ਼ੁਰੂ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮਿਸਰ"
+      },
+      {
+        "key": "B",
+        "text": "ਟਿਊਨੀਸ਼ੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਲੀਬੀਆ"
+      },
+      {
+        "key": "D",
+        "text": "ਸੀਰੀਆ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਰਾਸ਼ਟਰਪਤੀ ਬਿਨ ਅਲੀ ਨੂੰ ਜਨਵਰੀ 2011 ਵਿੱਚ ਦੇਸ਼ ਛੱਡਣਾ ਪਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F038"
+  },
+  {
+    "questionId": "WHI-CP015-Q039-PA",
+    "englishQuestionId": "WHI-CP015-Q039",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "2011 ਵਿੱਚ ਮਾਰੇ ਜਾਣ ਤੱਕ ਲੀਬੀਆ ਦਾ ਹਾਕਮ ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਹੋਸਨੀ ਮੁਬਾਰਕ"
+      },
+      {
+        "key": "B",
+        "text": "ਬਸ਼ਰ ਅਲ-ਅਸਦ"
+      },
+      {
+        "key": "C",
+        "text": "ਮੁਅੱਮਰ ਗੱਦਾਫ਼ੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਸੱਦਾਮ ਹੁਸੈਨ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਉਸ ਨੇ 1969 ਵਿੱਚ ਸੱਤਾ ਲਈ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F039"
+  },
+  {
+    "questionId": "WHI-CP015-Q040-PA",
+    "englishQuestionId": "WHI-CP015-Q040",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਸੱਦਾਮ ਹੁਸੈਨ ਨੂੰ ਹਟਾਉਣ ਵਾਲਾ ਇਰਾਕ ਉੱਤੇ ਅਮਰੀਕੀ ਅਗਵਾਈ ਵਾਲਾ ਹਮਲਾ ਕਦੋਂ ਹੋਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "2003"
+      },
+      {
+        "key": "B",
+        "text": "1991"
+      },
+      {
+        "key": "C",
+        "text": "2001"
+      },
+      {
+        "key": "D",
+        "text": "2011"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਸ ਦਾ ਗੁਪਤ ਨਾਂ ‘ਆਪਰੇਸ਼ਨ ਇਰਾਕੀ ਫ੍ਰੀਡਮ’ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F040"
+  },
+  {
+    "questionId": "WHI-CP015-Q041-PA",
+    "englishQuestionId": "WHI-CP015-Q041",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1979 ਦੇ ਈਰਾਨੀ ਇਨਕਲਾਬ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰਜ਼ਾ ਸ਼ਾਹ"
+      },
+      {
+        "key": "B",
+        "text": "ਆਇਤੁੱਲਾ ਖ਼ੁਮੈਨੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਮੁਹੰਮਦ ਮੁਸੱਦਿਕ"
+      },
+      {
+        "key": "D",
+        "text": "ਅਲੀ ਖ਼ਾਮੇਨੇਈ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਸ ਨੇ ਸ਼ਾਹ ਦਾ ਰਾਜ ਖ਼ਤਮ ਕਰ ਕੇ ਈਰਾਨ ਨੂੰ ਇਸਲਾਮੀ ਗਣਰਾਜ ਬਣਾਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F041"
+  },
+  {
+    "questionId": "WHI-CP015-Q042-PA",
+    "englishQuestionId": "WHI-CP015-Q042",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1980 ਤੋਂ 1988 ਤੱਕ ਕਿਹੜੇ ਦੋ ਦੇਸ਼ਾਂ ਵਿਚਕਾਰ ਜੰਗ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਇਰਾਕ ਅਤੇ ਕੁਵੈਤ"
+      },
+      {
+        "key": "B",
+        "text": "ਇਜ਼ਰਾਈਲ ਅਤੇ ਮਿਸਰ"
+      },
+      {
+        "key": "C",
+        "text": "ਭਾਰਤ ਅਤੇ ਚੀਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਈਰਾਨ ਅਤੇ ਇਰਾਕ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਪਹਿਲਾ ਹਮਲਾ ਇਰਾਕ ਨੇ ਸਤੰਬਰ 1980 ਵਿੱਚ ਕੀਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F042"
+  },
+  {
+    "questionId": "WHI-CP015-Q043-PA",
+    "englishQuestionId": "WHI-CP015-Q043",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1982 ਵਿੱਚ ਅਰਜਨਟੀਨਾ ਅਤੇ ਬ੍ਰਿਟੇਨ ਕਿਸ ਲਈ ਲੜੇ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਫਾਕਲੈਂਡ ਟਾਪੂ"
+      },
+      {
+        "key": "B",
+        "text": "ਕੈਨਰੀ ਟਾਪੂ"
+      },
+      {
+        "key": "C",
+        "text": "ਬਹਾਮਾਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਬਰਮੂਡਾ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਅਰਜਨਟੀਨਾ ਇਨ੍ਹਾਂ ਨੂੰ ਮਾਲਵੀਨਾਸ ਕਹਿੰਦਾ ਹੈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F043"
+  },
+  {
+    "questionId": "WHI-CP015-Q044-PA",
+    "englishQuestionId": "WHI-CP015-Q044",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਕਿਸ ਬਰਤਾਨਵੀ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੂੰ ‘ਆਇਰਨ ਲੇਡੀ’ ਕਿਹਾ ਜਾਂਦਾ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਥੇਰੇਸਾ ਮੇਅ"
+      },
+      {
+        "key": "B",
+        "text": "ਗੋਲਡਾ ਮੇਅਰ"
+      },
+      {
+        "key": "C",
+        "text": "ਮਾਰਗਰੇਟ ਥੈਚਰ"
+      },
+      {
+        "key": "D",
+        "text": "ਲਿਜ਼ ਟਰੱਸ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਉਹ 1979 ਤੋਂ 1990 ਤੱਕ ਅਹੁਦੇ ਉੱਤੇ ਰਹੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F044"
+  },
+  {
+    "questionId": "WHI-CP015-Q045-PA",
+    "englishQuestionId": "WHI-CP015-Q045",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1978 ਵਿੱਚ ਚੀਨ ਦੇ ਆਰਥਿਕ ਸੁਧਾਰਾਂ ਦੀ ਸ਼ੁਰੂਆਤ ਕਿਸ ਨੇ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮਾਓ ਜ਼ੇਦੋਂਗ"
+      },
+      {
+        "key": "B",
+        "text": "ਚਾਊ ਐਨ-ਲਾਈ"
+      },
+      {
+        "key": "C",
+        "text": "ਦੇਂਗ ਸ਼ਿਆਓਪਿੰਗ"
+      },
+      {
+        "key": "D",
+        "text": "ਸ਼ੀ ਜਿਨਪਿੰਗ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਸ਼ੇਨਜ਼ੇਨ ਵਰਗੇ ਖ਼ਾਸ ਆਰਥਿਕ ਖੇਤਰ ਬਣਾਏ ਗਏ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F045"
+  },
+  {
+    "questionId": "WHI-CP015-Q046-PA",
+    "englishQuestionId": "WHI-CP015-Q046",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1999 ਵਿੱਚ ਮਕਾਊ ਚੀਨ ਨੂੰ ਕਿਸ ਨੇ ਵਾਪਸ ਕੀਤਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਪੁਰਤਗਾਲ"
+      },
+      {
+        "key": "B",
+        "text": "ਬ੍ਰਿਟੇਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਸਪੇਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਨੀਦਰਲੈਂਡ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਹ 1550 ਦੇ ਦਹਾਕੇ ਤੋਂ ਪੁਰਤਗਾਲੀ ਬਸਤੀ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F046"
+  },
+  {
+    "questionId": "WHI-CP015-Q047-PA",
+    "englishQuestionId": "WHI-CP015-Q047",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "2011 ਵਿੱਚ ਅਮਰੀਕੀ ਫ਼ੌਜ ਨੇ ਓਸਾਮਾ ਬਿਨ ਲਾਦੇਨ ਨੂੰ ਐਬਟਾਬਾਦ ਵਿੱਚ ਮਾਰਿਆ। ਇਹ ਕਿਸ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਫ਼ਗਾਨਿਸਤਾਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਇਰਾਕ"
+      },
+      {
+        "key": "C",
+        "text": "ਯਮਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਪਾਕਿਸਤਾਨ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਉਹ ਅਲ-ਕਾਇਦਾ ਦਾ ਮੁਖੀ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F047"
+  },
+  {
+    "questionId": "WHI-CP015-Q048-PA",
+    "englishQuestionId": "WHI-CP015-Q048",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1989 ਵਿੱਚ ਵਰਲਡ ਵਾਈਡ ਵੈੱਬ ਦੀ ਕਾਢ ਕਿਸ ਨੇ ਕੱਢੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬਿੱਲ ਗੇਟਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਟਿਮ ਬਰਨਰਜ਼-ਲੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਸਟੀਵ ਜੌਬਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਮਾਰਕ ਜ਼ੁਕਰਬਰਗ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਉਹ ਸਵਿਟਜ਼ਰਲੈਂਡ ਵਿੱਚ ਸਰਨ ਵਿਖੇ ਕੰਮ ਕਰ ਰਿਹਾ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F048"
+  },
+  {
+    "questionId": "WHI-CP015-Q049-PA",
+    "englishQuestionId": "WHI-CP015-Q049",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਯੂਗੋਸਲਾਵੀਆ ਦੇ ਛੇ ਗਣਰਾਜਾਂ ਵਿੱਚ ਨਹੀਂ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਕੋਸੋਵੋ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਲੋਵੇਨੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਮੌਂਟੇਨੇਗਰੋ"
+      },
+      {
+        "key": "D",
+        "text": "ਮੈਸੇਡੋਨੀਆ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਕੋਸੋਵੋ ਸਰਬੀਆ ਦਾ ਇੱਕ ਸੂਬਾ ਸੀ। ਬਾਕੀ ਤਿੰਨਾਂ ਨਾਲ ਸਰਬੀਆ, ਕਰੋਏਸ਼ੀਆ ਅਤੇ ਬੋਸਨੀਆ ਮਿਲ ਕੇ ਛੇ ਸਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F049"
+  },
+  {
+    "questionId": "WHI-CP015-Q050-PA",
+    "englishQuestionId": "WHI-CP015-Q050",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਠੰਢੀ ਜੰਗ ਦੇ ਅੰਤ ਉੱਤੇ ‘ਦਿ ਐਂਡ ਆਫ਼ ਹਿਸਟਰੀ’ ਕਿਸ ਅਮਰੀਕੀ ਵਿਚਾਰਕ ਨੇ ਲਿਖੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸੈਮੂਅਲ ਹੰਟਿੰਗਟਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਹੈਨਰੀ ਕਿਸਿੰਜਰ"
+      },
+      {
+        "key": "C",
+        "text": "ਫਰਾਂਸਿਸ ਫੁਕੂਯਾਮਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਨੋਮ ਚੌਮਸਕੀ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਹੰਟਿੰਗਟਨ ਨੇ ‘ਦਿ ਕਲੈਸ਼ ਆਫ਼ ਸਿਵਲਾਈਜ਼ੇਸ਼ਨਜ਼’ ਲਿਖੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F050"
+  },
+  {
+    "questionId": "WHI-CP015-Q051-PA",
+    "englishQuestionId": "WHI-CP015-Q051",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਦਸੰਬਰ 1989 ਦੇ ਕਿਸ ਸਿਖਰ ਸੰਮੇਲਨ ਵਿੱਚ ਬੁਸ਼ ਅਤੇ ਗੋਰਬਾਚੋਵ ਨੇ ਠੰਢੀ ਜੰਗ ਦੇ ਅੰਤ ਦਾ ਸੰਕੇਤ ਦਿੱਤਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰੇਕਿਆਵਿਕ ਸਿਖਰ ਸੰਮੇਲਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਮਾਲਟਾ ਸਿਖਰ ਸੰਮੇਲਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਯਾਲਟਾ ਕਾਨਫ਼ਰੰਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਜਨੇਵਾ ਸਿਖਰ ਸੰਮੇਲਨ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਹ ਬਰਲਿਨ ਦੀ ਕੰਧ ਡਿੱਗਣ ਤੋਂ ਕੁਝ ਹਫ਼ਤੇ ਬਾਅਦ ਜਹਾਜ਼ਾਂ ਉੱਤੇ ਹੋਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F051"
+  },
+  {
+    "questionId": "WHI-CP015-Q052-PA",
+    "englishQuestionId": "WHI-CP015-Q052",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "25 ਜੂਨ 1991 ਨੂੰ ਯੂਗੋਸਲਾਵੀਆ ਤੋਂ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੇ ਦੋ ਗਣਰਾਜ ਵੱਖ ਹੋਏ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬੋਸਨੀਆ ਅਤੇ ਮੈਸੇਡੋਨੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਰਬੀਆ ਅਤੇ ਮੌਂਟੇਨੇਗਰੋ"
+      },
+      {
+        "key": "C",
+        "text": "ਕੋਸੋਵੋ ਅਤੇ ਵੋਇਵੋਦੀਨਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਸਲੋਵੇਨੀਆ ਅਤੇ ਕਰੋਏਸ਼ੀਆ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਸ ਤੋਂ ਛੇਤੀ ਬਾਅਦ ਕਰੋਏਸ਼ੀਆ ਵਿੱਚ ਜੰਗ ਛਿੜੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F052"
+  },
+  {
+    "questionId": "WHI-CP015-Q053-PA",
+    "englishQuestionId": "WHI-CP015-Q053",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1993 ਵਿੱਚ ਬਣੀ ਕਿਸ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਅਦਾਲਤ ਨੇ ਸਾਬਕਾ ਯੂਗੋਸਲਾਵੀਆ ਦੇ ਜੁਰਮਾਂ ਦੀ ਸੁਣਵਾਈ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਆਈਸੀਜੇ"
+      },
+      {
+        "key": "B",
+        "text": "ਆਈਸੀਸੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਆਈਸੀਟੀਆਰ"
+      },
+      {
+        "key": "D",
+        "text": "ਆਈਸੀਟੀਵਾਈ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਹ ਹੇਗ ਵਿੱਚ ਸੀ। ਆਈਸੀਟੀਆਰ ਰਵਾਂਡਾ ਨਾਲ ਸਬੰਧਤ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F053"
+  },
+  {
+    "questionId": "WHI-CP015-Q054-PA",
+    "englishQuestionId": "WHI-CP015-Q054",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬਰਲਿਨ ਦੀ ਕੰਧ ਡਿੱਗਣੀ → ਚੇਰਨੋਬਿਲ ਹਾਦਸਾ → ਸੋਵੀਅਤ ਸੰਘ ਦਾ ਅੰਤ → ਜਰਮਨੀ ਦਾ ਮੁੜ ਏਕੀਕਰਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਚੇਰਨੋਬਿਲ ਹਾਦਸਾ → ਬਰਲਿਨ ਦੀ ਕੰਧ ਡਿੱਗਣੀ → ਜਰਮਨੀ ਦਾ ਮੁੜ ਏਕੀਕਰਨ → ਸੋਵੀਅਤ ਸੰਘ ਦਾ ਅੰਤ"
+      },
+      {
+        "key": "C",
+        "text": "ਚੇਰਨੋਬਿਲ ਹਾਦਸਾ → ਜਰਮਨੀ ਦਾ ਮੁੜ ਏਕੀਕਰਨ → ਬਰਲਿਨ ਦੀ ਕੰਧ ਡਿੱਗਣੀ → ਸੋਵੀਅਤ ਸੰਘ ਦਾ ਅੰਤ"
+      },
+      {
+        "key": "D",
+        "text": "ਸੋਵੀਅਤ ਸੰਘ ਦਾ ਅੰਤ → ਚੇਰਨੋਬਿਲ ਹਾਦਸਾ → ਬਰਲਿਨ ਦੀ ਕੰਧ ਡਿੱਗਣੀ → ਜਰਮਨੀ ਦਾ ਮੁੜ ਏਕੀਕਰਨ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਸਾਲ 1986, 1989, 1990 ਅਤੇ 1991 ਹਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F054"
+  },
+  {
+    "questionId": "WHI-CP015-Q055-PA",
+    "englishQuestionId": "WHI-CP015-Q055",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਜਰਮਨੀ ਬਾਰੇ 1990 ਦੀ ‘ਟੂ ਪਲੱਸ ਫੋਰ’ ਸੰਧੀ ਦੋਵਾਂ ਜਰਮਨ ਰਾਜਾਂ ਅਤੇ ਕਿਨ੍ਹਾਂ ਵਿਚਕਾਰ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਮਰੀਕਾ, ਸੋਵੀਅਤ ਸੰਘ, ਚੀਨ, ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਬ੍ਰਿਟੇਨ, ਫ਼ਰਾਂਸ, ਇਟਲੀ, ਪੋਲੈਂਡ"
+      },
+      {
+        "key": "C",
+        "text": "ਅਮਰੀਕਾ, ਸੋਵੀਅਤ ਸੰਘ, ਬ੍ਰਿਟੇਨ, ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਅਮਰੀਕਾ, ਬ੍ਰਿਟੇਨ, ਕੈਨੇਡਾ, ਫ਼ਰਾਂਸ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਨ੍ਹਾਂ ਹੀ ਚਾਰ ਤਾਕਤਾਂ ਨੇ 1945 ਵਿੱਚ ਜਰਮਨੀ ਉੱਤੇ ਕਬਜ਼ਾ ਕੀਤਾ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F055"
+  },
+  {
+    "questionId": "WHI-CP015-Q056-PA",
+    "englishQuestionId": "WHI-CP015-Q056",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਦਸੰਬਰ 1991 ਵਿੱਚ ਆਜ਼ਾਦੀ ਦਾ ਐਲਾਨ ਕਰਨ ਵਾਲਾ ਆਖ਼ਰੀ ਸੋਵੀਅਤ ਗਣਰਾਜ ਕਿਹੜਾ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਕਜ਼ਾਖ਼ਸਤਾਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਯੂਕਰੇਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਉਜ਼ਬੇਕਿਸਤਾਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਤਾਜਿਕਿਸਤਾਨ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਉਸ ਨੇ 16 ਦਸੰਬਰ ਨੂੰ ਇਹ ਐਲਾਨ ਕੀਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F056"
+  },
+  {
+    "questionId": "WHI-CP015-Q057-PA",
+    "englishQuestionId": "WHI-CP015-Q057",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਰੀਗਨ ਦੀ 1983 ਦੀ ਪੁਲਾੜ ਆਧਾਰਿਤ ਮਿਜ਼ਾਈਲ ਰੱਖਿਆ ਯੋਜਨਾ ਕਿਸ ਨਾਂ ਨਾਲ ਪ੍ਰਸਿੱਧ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਪੋਲੋ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਟਾਰ ਵਾਰਜ਼"
+      },
+      {
+        "key": "C",
+        "text": "ਡੈਜ਼ਰਟ ਸਟੌਰਮ"
+      },
+      {
+        "key": "D",
+        "text": "ਮੂਨਰੇਕਰ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਸ ਦਾ ਸਰਕਾਰੀ ਨਾਂ ‘ਸਟ੍ਰੈਟਜਿਕ ਡਿਫੈਂਸ ਇਨੀਸ਼ੀਏਟਿਵ’ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F057"
+  },
+  {
+    "questionId": "WHI-CP015-Q058-PA",
+    "englishQuestionId": "WHI-CP015-Q058",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1989 ਵਿੱਚ ਕਿਸ ਦੇਸ਼ ਨੇ ਆਸਟਰੀਆ ਨਾਲ ਲੱਗਦੀ ਹੱਦ ਖੋਲ੍ਹ ਕੇ ਪੂਰਬੀ ਜਰਮਨਾਂ ਨੂੰ ਪੱਛਮ ਜਾਣ ਦਿੱਤਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਪੋਲੈਂਡ"
+      },
+      {
+        "key": "B",
+        "text": "ਰੋਮਾਨੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਬੁਲਗਾਰੀਆ"
+      },
+      {
+        "key": "D",
+        "text": "ਹੰਗਰੀ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "‘ਲੋਹ ਪਰਦੇ’ ਵਿੱਚ ਇਸ ਤਰੇੜ ਨਾਲ ਪੂਰਬੀ ਜਰਮਨੀ ਕਮਜ਼ੋਰ ਹੋਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F058"
+  },
+  {
+    "questionId": "WHI-CP015-Q059-PA",
+    "englishQuestionId": "WHI-CP015-Q059",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਕੋਸੋਵੋ ਨੇ 2008 ਵਿੱਚ ਕਿਸ ਦੇਸ਼ ਤੋਂ ਆਜ਼ਾਦੀ ਦਾ ਐਲਾਨ ਕੀਤਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸਰਬੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਅਲਬਾਨੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਕਰੋਏਸ਼ੀਆ"
+      },
+      {
+        "key": "D",
+        "text": "ਮੈਸੇਡੋਨੀਆ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਭਾਰਤ ਇਸ ਨੂੰ ਵੱਖਰੇ ਦੇਸ਼ ਵਜੋਂ ਮਾਨਤਾ ਨਹੀਂ ਦਿੰਦਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F059"
+  },
+  {
+    "questionId": "WHI-CP015-Q060-PA",
+    "englishQuestionId": "WHI-CP015-Q060",
+    "checkpointId": "WHI-001-CP015",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1989 ਵਿੱਚ ਸੰਕਟ ਸ਼ੁਰੂ ਹੋਣ ਵੇਲੇ ਪੂਰਬੀ ਜਰਮਨੀ ਦਾ ਆਗੂ ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵਾਲਟਰ ਉਲਬ੍ਰਿਖ਼ਤ"
+      },
+      {
+        "key": "B",
+        "text": "ਹੈਲਮਟ ਕੋਹਲ"
+      },
+      {
+        "key": "C",
+        "text": "ਏਰਿਕ ਹੋਨੇਕਰ"
+      },
+      {
+        "key": "D",
+        "text": "ਵੋਇਚੇਖ਼ ਯਾਰੂਜ਼ੈਲਸਕੀ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਕੰਧ ਡਿੱਗਣ ਤੋਂ ਕੁਝ ਹਫ਼ਤੇ ਪਹਿਲਾਂ ਅਕਤੂਬਰ 1989 ਵਿੱਚ ਉਸ ਨੂੰ ਹਟਾ ਦਿੱਤਾ ਗਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP015-F060"
+  }
+]

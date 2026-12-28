@@ -26,6 +26,9 @@ import cp013Pa from "../../knowledge-v1/world-history-cp013-pa-v1.json";
 import cp014En from "../../knowledge-v1/world-history-cp014-en-v1.json";
 import cp014Hi from "../../knowledge-v1/world-history-cp014-hi-v1.json";
 import cp014Pa from "../../knowledge-v1/world-history-cp014-pa-v1.json";
+import cp015En from "../../knowledge-v1/world-history-cp015-en-v2.json";
+import cp015Hi from "../../knowledge-v1/world-history-cp015-hi-v2.json";
+import cp015Pa from "../../knowledge-v1/world-history-cp015-pa-v2.json";
 import { applyWhiEditorialV1 } from "../../knowledge-v1/world-history/whi-001-editorial-corrections-v1";
 import type {
   QuestionStudioEngineAdapter,
@@ -93,6 +96,7 @@ const checkpointSpecs: readonly Checkpoint[] = [
   { cp: "012", title: "Decolonization in Asia and the Middle East", en: cp012En, hi: cp012Hi, pa: cp012Pa },
   { cp: "013", title: "Decolonization in Africa", en: cp013En, hi: cp013Hi, pa: cp013Pa },
   { cp: "014", title: "Cold War: Rivalry, Alliances, and Crises", en: cp014En, hi: cp014Hi, pa: cp014Pa },
+  { cp: "015", title: "End of the Cold War and the Soviet Breakup", en: cp015En, hi: cp015Hi, pa: cp015Pa },
 ];
 const packageId = (cp: string) => `WHI-001-CP${cp}`;
 const cpId = (cp: string) => `WHI-001-CP${cp}`;
