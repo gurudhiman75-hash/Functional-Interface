@@ -1,3 +1,4 @@
+import { cpTitles, supplements, capacities, addedCapacity, addedSources } from "../../punjabi-v1/packages/PUN-001/checkpoints/supplement";
 import { punKey } from "../pun-selection";
 import {addedFamilies, extraCapacity, extraLimits} from "../../punjabi-v1/packages/PUN-001/checkpoints/expansion";
 import type {
@@ -69,8 +70,9 @@ const baseDefinitions: readonly CpDefinition[] = [
 ];
 
 const cpDefinitions: readonly CpDefinition[] = baseDefinitions.map(cp=>({
-  ...cp, families:[...cp.families,...addedFamilies(cp.cpId.slice(-5))],
-}));
+  ...cp, families:[...cp.families,...addedFamilies(cp.cpId.slice(-5)),
+    ...supplements.filter(set=>set.cpId===cp.cpId).flatMap(set=>set.families)],
+})).concat(supplements.filter(set=>!baseDefinitions.some(cp=>cp.cpId===set.cpId)));
 
 export const PUN_001_QUESTION_STUDIO_CP_IDS_V1 = Object.freeze(
   cpDefinitions.map((definition) => definition.cpId),
@@ -82,7 +84,10 @@ const reading = getCP014BreadthReport();
 // Frozen totals for the checkpoints whose corpora have not changed since closure.
 const FIXED_AUTHORITIES = 3024;
 const FIXED_CAPACITY = 9755410957;
-const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...CP018_BATCH_LIMITS]);
+const finiteSelectors = new Set<string>([
+  ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...capacities.keys(),
+]);
+const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...CP018_BATCH_LIMITS, ...capacities]);
 const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
 // The chapter runtime generates review candidates. Only an approved version
 // receives the release permissions in admin-question-conversion.
@@ -158,7 +163,7 @@ type Selection = Readonly<{
 
 function parseSelector(value: string): Selection | null {
   if (value === PUN_001_QUESTION_STUDIO_PACKAGE_ID_V1) return {};
-  const match = value.match(/^PUN-001-CP(00[1-9]|01[0-8])(?:-(F\d{2}))?$/);
+  const match = value.match(/^PUN-001-CP(00[1-9]|01[0-9]|02[0-3])(?:-(F\d{2}))?$/);
   if (!match) return null;
   return {
     cpId: `PUN-001-CP${match[1]}`,
@@ -249,7 +254,7 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
   subject: "Punjabi",
   topic: "Punjabi Grammar",
   subtopic: "Complete Chapter",
-  label: "Punjabi · Grammar · PUN-001 · CP001–CP018",
+  label: "Punjabi · Grammar · PUN-001 · CP001–CP023",
   enabled: true,
   cpIds: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
   supportedLanguages: ["pa"],
@@ -276,15 +281,16 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
     approvedCombinedContentTip: "b1c416e0463dd16c4e388864ba75877e0c727934",
     finalGapClosureMergeCommit: "b1c416e0463dd16c4e388864ba75877e0c727934",
     finalClosureDate: "2026-09-24",
-    chapterFreezeStatus: "CP001_018_EDITORIAL_REVIEW_PENDING",
+    chapterFreezeStatus: "CP001_023_EDITORIAL_REVIEW_PENDING",
+    cpTitles,
     pendingEditorialCheckpoints: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
     atomicAuthorityCount: FIXED_AUTHORITIES + idioms.totalAtomicAuthorities + proverbs.totalAtomicAuthorities
       + reading.totalAtomicAuthorities
-      + CP015_AUTHORITY_COUNT + CP016_AUTHORITY_COUNT + CP017_AUTHORITY_COUNT + CP018_AUTHORITY_COUNT + extraCapacity,
+      + CP015_AUTHORITY_COUNT + CP016_AUTHORITY_COUNT + CP017_AUTHORITY_COUNT + CP018_AUTHORITY_COUNT + extraCapacity + addedSources,
     questionFamilyCount: cpDefinitions.reduce((n, cp) => n + cp.families.length, 0),
     aggregateSemanticCapacity: FIXED_CAPACITY + idioms.totalSemanticCapacity + proverbs.totalSemanticCapacity
       + reading.totalSemanticCapacity
-      + CP015_CAPACITY + CP016_CAPACITY + CP017_CAPACITY + CP018_CAPACITY + CP001_ADDED_CAPACITY + extraCapacity,
+      + CP015_CAPACITY + CP016_CAPACITY + CP017_CAPACITY + CP018_CAPACITY + CP001_ADDED_CAPACITY + extraCapacity + addedCapacity,
     humanReviewApproved: false,
     chapterContentComplete: true,
     reviewOnly: false,
@@ -348,6 +354,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
     const cpOffset = stableSeed(`${baseSeed}:cp`) - 1;
     const questions: Record<string, unknown>[] = [];
     const used = request.punExcludedKeys ? new Set(request.punExcludedKeys) : undefined;
+    const batchKeys = new Set<string>();
     let spellingIndex = 0;
     const seenByFamily = new Map<string, Set<string>>();
 
@@ -386,7 +393,31 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       let question = family.generate(generationSeed, difficulty);
       const selector = cp.cpId + "-" + family.familyId;
       const limit = cp.cpId === "PUN-001-CP001" ? cp001Capacity[family.familyId] : batchLimits.get(selector);
-      if (used) {
+      if (finiteSelectors.has(selector) || (!selection.familyId && cp.cpId==="PUN-001-CP018")) {
+        // Scan every permitted question before reporting exhaustion. Keep CP and difficulty fixed.
+        const eligible = selection.familyId ? [family] : cp.families.filter(f =>
+          f.targetDifficulties.includes(difficulty));
+        const offset = eligible.indexOf(family);
+        const start = generationSeed;
+        let found = false;
+        for(let k=0; k<eligible.length && !found; k++){
+          family = at(eligible,offset+k);
+          const length = batchLimits.get(cp.cpId+"-"+family.familyId)!;
+          for (let step=0; step<length; step++) {
+            generationSeed = start+step;
+            question = family.generate(generationSeed,difficulty);
+            const key = punKey(question.stem,question.options);
+            if (used?.has(key) || batchKeys.has(key)) continue;
+            batchKeys.add(key);
+            used?.add(key);
+            found = true;
+            break;
+          }
+        }
+        if (!found) throw Object.assign(new Error(
+          `No unused ${difficulty} questions remain for ${cp.cpId}. Reduce the count or change the selection.`),
+          { statusCode: 409 });
+      } else if (used) {
         // Stay in the selected checkpoint and difficulty. Rotate eligible families
         // when a small family runs out, without widening an explicit selector.
         let key = punKey(question.stem, question.options);

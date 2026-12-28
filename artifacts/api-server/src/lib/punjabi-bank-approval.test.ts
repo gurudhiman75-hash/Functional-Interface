@@ -7,12 +7,12 @@ import { getPublicationIssues } from "./admin-question-management";
 
 const context = { itemId: "item", generationRunCode: "run" };
 const batch = () => adapter.generate({
-  packageId: "PUN-001", language: "pa", count: 18, seed: "punjabi-approval",
+  packageId: "PUN-001", language: "pa", count: 23, seed: "punjabi-approval",
 });
 
 test("manual approval permits Punjabi tests, mocks and publication across all checkpoints", async () => {
   const { questions, generationContext } = await batch();
-  assert.equal(new Set(questions.map(q => q.cpId)).size, 18);
+  assert.equal(new Set(questions.map(q => q.cpId)).size, 23);
   for (const q of questions) {
     const payload = { ...q, generationContext };
     assert.equal(q.questionBankAcceptanceMode, "FULL_RELEASE");

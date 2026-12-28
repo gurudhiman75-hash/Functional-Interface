@@ -28,6 +28,7 @@ import { CP018_FAMILIES } from "./packages/PUN-001/checkpoints/CP018";
 import { CP001_WORD_AUTHORITIES } from "./packages/PUN-001/checkpoints/CP001/CP001-word-corpus";
 import { CP002_ACTIVE_AUTHORITIES } from "./packages/PUN-001/checkpoints/CP002/CP002-authority-pool";
 
+import { supplements } from "./packages/PUN-001/checkpoints/supplement";
 const cpFamilies = [
  CP001_FAMILIES,CP002_FAMILIES,CP003_FAMILIES,CP004_FAMILIES,
  CP005_FAMILIES,CP006_FAMILIES,CP007_FAMILIES,CP008_FAMILIES,
@@ -35,9 +36,10 @@ const cpFamilies = [
  CP013_FAMILIES,CP014_FAMILIES,CP015_FAMILIES,CP016_FAMILIES,
  CP017_FAMILIES,
  CP018_FAMILIES,
+ ...supplements.filter(set=>set.cpId >= "PUN-001-CP019").map(set=>set.families),
 ] as const;
 const report = {
-  scope:"PUN-001 CP001-CP018",
+  scope:"PUN-001 CP001-CP023",
   classification:"TECHNICAL_SCREEN_NOT_HUMAN_LINGUISTIC_APPROVAL",
   checkedFamilies:0,
   checkedGeneratedQuestions:0,
@@ -76,7 +78,8 @@ function checkStemLayout(id:string,stem:string){
 }
 for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
  const cp="CP"+String(cpIdx+1).padStart(3,"0");
- const families=[...cpFamilies[cpIdx]!,...addedFamilies(cp)];
+ const families=[...cpFamilies[cpIdx]!,...addedFamilies(cp),
+   ...supplements.filter(set=>cpIdx<18 && set.cpId==="PUN-001-"+cp).flatMap(set=>set.families)];
  for(const family of families) {
    report.checkedFamilies++;
    for(const difficulty of family.targetDifficulties) {
@@ -98,7 +101,7 @@ for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
    }
  }
 }
-assert.equal(report.checkedFamilies,205,"All 205 PUN-001 families must be scanned");
+assert.equal(report.checkedFamilies,225,"All 225 PUN-001 families must be scanned");
 for(const a of CP001_WORD_AUTHORITIES) {
  report.checkedCp001Words++;
  if(a.kind!=="LAGA" || a.targetNamePa!=="ਮੁਕਤਾ")
@@ -137,6 +140,7 @@ for(let i=1;i<=18;i++){
  scanSourceDir(join("src/punjabi-v1/packages/PUN-001/checkpoints",cp),cp);
 }
 scanSourceDir("src/punjabi-v1/packages/PUN-001/checkpoints/expansion","EXPANSION");
+scanSourceDir("src/punjabi-v1/packages/PUN-001/checkpoints/supplement","SUPPLEMENT");
 mkdirSync("dist/punjabi-v1",{recursive:true});
 writeFileSync("dist/punjabi-v1/pun001-orthography-audit.json",JSON.stringify(report,null,2)+"\n");
 console.log(JSON.stringify({families:report.checkedFamilies,generatedQuestions:report.checkedGeneratedQuestions,cp001Words:report.checkedCp001Words,cp002CanonicalWords:report.checkedCp002CanonicalWords,sourceFiles:report.scannedSourceFiles,sourceBytes:report.scannedSourceBytes,warningCount:report.warnings.length},null,2));
