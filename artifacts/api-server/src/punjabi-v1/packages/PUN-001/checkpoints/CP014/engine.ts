@@ -10,6 +10,7 @@ import {
 import { CP014_ALL_PASSAGES } from "./CP014-passages";
 import { CP014_VOCABULARY_AUTHORITIES,CP014_SUPPORT_AUTHORITIES } from "./CP014-context-authorities";
 import { CP014_TRANSLATION_AUTHORITIES,type CP014TranslationAuthority } from "./CP014-translation-authorities";
+import { CP014_LOOKALIKES,CP014_WORDS } from "./CP014-word-authorities";
 
 function norm(v:string){return v.normalize("NFC").trim();}
 function ord(seed:number,cap:number){const n=Math.trunc(seed)-1;return ((n%cap)+cap)%cap;}
@@ -347,6 +348,54 @@ export function generateCP014F13(seed:number,difficulty:PunjabiDifficulty){
  });
 }
 
+/** Three words of the same kind, walking the group so that repeats are spread out. */
+function wordPeers(i:number){
+ const word=CP014_WORDS[i]!,group=CP014_WORDS.filter(x=>x.group===word.group),at=group.indexOf(word);
+ return [1,3,5,7].map(k=>group[(at+k)%group.length]!);
+}
+const wordNote=(en:string,pa:string)=>`‘${en}’ ਨੂੰ ਪੰਜਾਬੀ ਵਿੱਚ ‘${pa}’ ਕਹਿੰਦੇ ਹਨ।`;
+export function generateCP014F15(seed:number,difficulty:PunjabiDifficulty){
+ requireDiff(difficulty,["Easy"],"F15");
+ const i=ord(seed,CP014_WORDS.length),a=CP014_WORDS[i]!;
+ return assemble({
+  seed,difficulty,familyId:"F15",subtype:"ENGLISH_WORD_TO_PUNJABI",
+  stem:pickVariant([
+   `ਅੰਗਰੇਜ਼ੀ ਸ਼ਬਦ ‘${a.english}’ ਦਾ ਸਹੀ ਪੰਜਾਬੀ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
+   `‘${a.english}’ ਲਈ ਪੰਜਾਬੀ ਵਿੱਚ ਕਿਹੜਾ ਸ਼ਬਦ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?`,
+   `ਕਿਹੜਾ ਪੰਜਾਬੀ ਸ਼ਬਦ ‘${a.english}’ ਦਾ ਅਰਥ ਦਿੰਦਾ ਹੈ?`
+  ],i),
+  correctAnswer:a.punjabi,distractors:wordPeers(i).map(x=>x.punjabi),explanation:wordNote(a.english,a.punjabi),authorityIds:[a.id]
+ });
+}
+export function generateCP014F16(seed:number,difficulty:PunjabiDifficulty){
+ requireDiff(difficulty,["Medium"],"F16");
+ const i=ord(seed,CP014_WORDS.length),a=CP014_WORDS[i]!;
+ return assemble({
+  seed,difficulty,familyId:"F16",subtype:"PUNJABI_WORD_TO_ENGLISH",
+  stem:pickVariant([
+   `‘${a.punjabi}’ ਲਈ ਅੰਗਰੇਜ਼ੀ ਦਾ ਕਿਹੜਾ ਸ਼ਬਦ ਢੁਕਵਾਂ ਹੈ?`,
+   `‘${a.punjabi}’ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਕੀ ਕਹਿੰਦੇ ਹਨ?`
+  ],i),
+  correctAnswer:a.english,distractors:wordPeers(i).map(x=>x.english),explanation:wordNote(a.english,a.punjabi),authorityIds:[a.id]
+ });
+}
+export function generateCP014F17(seed:number,difficulty:PunjabiDifficulty){
+ requireDiff(difficulty,["Medium"],"F17");
+ const i=ord(seed,CP014_LOOKALIKES.length),a=CP014_LOOKALIKES[i]!;
+ return assemble({
+  seed,difficulty,familyId:"F17",subtype:"LOOKALIKE_ENGLISH_WORD",
+  stem:pickVariant([
+   `‘${a.punjabi}’ ਕਿਹੜੇ ਅੰਗਰੇਜ਼ੀ ਸ਼ਬਦ ਦਾ ਪੰਜਾਬੀ ਰੂਪ ਹੈ?`,
+   `‘${a.punjabi}’ ਲਈ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?`
+  ],i),
+  correctAnswer:a.english,distractors:a.wrong,explanation:wordNote(a.english,a.punjabi),authorityIds:[a.id]
+ });
+}
+/** Distinct questions per word family inside one batch. */
+export const CP014_BATCH_LIMITS=new Map<string,number>([
+ ["PUN-001-CP014-F15",CP014_WORDS.length],["PUN-001-CP014-F16",CP014_WORDS.length],["PUN-001-CP014-F17",CP014_LOOKALIKES.length],
+]);
+
 export const CP014_FAMILIES=[
  {familyId:"F01",subtype:"FACTUAL_PASSAGE_RETRIEVAL",targetDifficulties:["Easy"] as PunjabiDifficulty[],semanticCapacity:FACTUAL.length,generate:generateCP014F01},
  {familyId:"F02",subtype:"INFERENTIAL_COMPREHENSION",targetDifficulties:["Medium"] as PunjabiDifficulty[],semanticCapacity:INFERENTIAL.length,generate:generateCP014F02},
@@ -361,6 +410,10 @@ export const CP014_FAMILIES=[
  {familyId:"F11",subtype:"CONTROLLED_ENGLISH_TO_PUNJABI_SENTENCE",targetDifficulties:["Easy"] as PunjabiDifficulty[],semanticCapacity:CP014_TRANSLATION_AUTHORITIES.length,generate:generateCP014F11},
  {familyId:"F12",subtype:"CONTROLLED_PUNJABI_TO_ENGLISH_SENTENCE",targetDifficulties:["Medium"] as PunjabiDifficulty[],semanticCapacity:CP014_TRANSLATION_AUTHORITIES.length,generate:generateCP014F12},
  {familyId:"F13",subtype:"MEANING_CHANGING_TRANSLATION_ERROR",targetDifficulties:["Hard"] as PunjabiDifficulty[],semanticCapacity:CP014_TRANSLATION_AUTHORITIES.length*3,generate:generateCP014F13},
+ // F14 is the hand-written everyday translation family in ../expansion.
+ {familyId:"F15",subtype:"ENGLISH_WORD_TO_PUNJABI",targetDifficulties:["Easy"] as PunjabiDifficulty[],semanticCapacity:CP014_WORDS.length,generate:generateCP014F15},
+ {familyId:"F16",subtype:"PUNJABI_WORD_TO_ENGLISH",targetDifficulties:["Medium"] as PunjabiDifficulty[],semanticCapacity:CP014_WORDS.length,generate:generateCP014F16},
+ {familyId:"F17",subtype:"LOOKALIKE_ENGLISH_WORD",targetDifficulties:["Medium"] as PunjabiDifficulty[],semanticCapacity:CP014_LOOKALIKES.length,generate:generateCP014F17},
 ] as const;
 
 export function generateCP014Question(seed:number,difficulty:PunjabiDifficulty="Medium",requestedFamilyId?:string){
@@ -379,8 +432,9 @@ export function getCP014BreadthReport(){
   administrativeAuthorities:CP014_ADMIN_TERMS.length,
   vocabularyAuthorities:CP014_VOCABULARY_AUTHORITIES.length,
   supportedStatementAuthorities:CP014_SUPPORT_AUTHORITIES.length,
+  wordAuthorities:CP014_WORDS.length+CP014_LOOKALIKES.length,
   sentenceTranslationAuthorities:CP014_TRANSLATION_AUTHORITIES.length,
-  totalAtomicAuthorities:CP014_ALL_PASSAGES.reduce((n,p)=>n+p.questions.length,0)+CP014_ADMIN_TERMS.length+CP014_VOCABULARY_AUTHORITIES.length+CP014_SUPPORT_AUTHORITIES.length+CP014_TRANSLATION_AUTHORITIES.length,
+  totalAtomicAuthorities:CP014_ALL_PASSAGES.reduce((n,p)=>n+p.questions.length,0)+CP014_ADMIN_TERMS.length+CP014_VOCABULARY_AUTHORITIES.length+CP014_SUPPORT_AUTHORITIES.length+CP014_TRANSLATION_AUTHORITIES.length+CP014_WORDS.length+CP014_LOOKALIKES.length,
   totalSemanticCapacity:CP014_FAMILIES.reduce((n,f)=>n+f.semanticCapacity,0),
   capacities
  };

@@ -31,9 +31,9 @@ assert.equal(metadata.approvedCombinedContentTip, "b1c416e0463dd16c4e388864ba758
 assert.equal(metadata.finalGapClosureMergeCommit, "b1c416e0463dd16c4e388864ba75877e0c727934");
 assert.equal(metadata.finalClosureDate, "2026-09-24");
 assert.equal(metadata.chapterFreezeStatus, "CP001_017_EDITORIAL_REVIEW_PENDING");
-assert.equal(metadata.atomicAuthorityCount, 4504);
-assert.equal(metadata.questionFamilyCount, 188);
-assert.equal(metadata.aggregateSemanticCapacity, 9755729644);
+assert.equal(metadata.atomicAuthorityCount, 4612);
+assert.equal(metadata.questionFamilyCount, 191);
+assert.equal(metadata.aggregateSemanticCapacity, 9755729840);
 
 const compositePackage = languageV1QuestionStudioAdapter
   .listPackages()
