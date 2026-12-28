@@ -9,12 +9,12 @@ type Rules = ReadonlyArray<readonly [string, string]>;
 
 /** [name in the source, Hindi, Punjabi] — longer names first. */
 const NAMES: ReadonlyArray<readonly [string, string, string]> = [
-  ["De humani corporis fabrica", "डी ह्यूमानी कॉर्पोरिस फैब्रिका", "ਦੇ ਹਿਊਮਾਨੀ ਕਾਰਪੋਰਿਸ ਫੈਬਰੀਕਾ"],
-  ["De revolutionibus orbium coelestium", "डी रेवोल्यूशनिबस", "ਦੇ ਰੈਵੋਲੂਸ਼ਨੀਬਸ"],
-  ["De revolutionibus", "डी रेवोल्यूशनिबस", "ਦੇ ਰੈਵੋਲੂਸ਼ਨੀਬਸ"],
-  ["De motu cordis", "डी मोटू कॉर्डिस", "ਦੇ ਮੋਟੂ ਕਾਰਡਿਸ"],
-  ["Principia Mathematica", "प्रिंसिपिया मैथेमेटिका", "ਪ੍ਰਿੰਸੀਪੀਆ ਮੈਥੇਮੈਟਿਕਾ"],
-  ["Principia", "प्रिंसिपिया", "ਪ੍ਰਿੰਸੀਪੀਆ"],
+  ["De humani corporis fabrica", "‘डी ह्यूमानी कॉर्पोरिस फैब्रिका’", "‘ਦੇ ਹਿਊਮਾਨੀ ਕਾਰਪੋਰਿਸ ਫੈਬਰੀਕਾ’"],
+  ["De revolutionibus orbium coelestium", "‘डी रेवोल्यूशनिबस’", "‘ਦੇ ਰੈਵੋਲੂਸ਼ਨੀਬਸ’"],
+  ["De revolutionibus", "‘डी रेवोल्यूशनिबस’", "‘ਦੇ ਰੈਵੋਲੂਸ਼ਨੀਬਸ’"],
+  ["De motu cordis", "‘डी मोटू कॉर्डिस’", "‘ਦੇ ਮੋਟੂ ਕਾਰਡਿਸ’"],
+  ["Principia Mathematica", "‘प्रिंसिपिया मैथेमेटिका’", "‘ਪ੍ਰਿੰਸੀਪੀਆ ਮੈਥੇਮੈਟਿਕਾ’"],
+  ["Principia", "‘प्रिंसिपिया’", "‘ਪ੍ਰਿੰਸੀਪੀਆ’"],
   ["Treaty of Tordesillas", "टोर्डेसिलास की संधि", "ਟੋਰਡੇਸੀਲਾਸ ਦੀ ਸੰਧੀ"],
   ["Tordesillas", "टोर्डेसिलास", "ਟੋਰਡੇਸੀਲਾਸ"],
   ["Cape of Good Hope", "केप ऑफ गुड होप", "ਕੇਪ ਆਫ਼ ਗੁੱਡ ਹੋਪ"],
@@ -24,17 +24,17 @@ const NAMES: ReadonlyArray<readonly [string, string, string]> = [
   ["Council of Clermont", "क्लेरमोंट की परिषद", "ਕਲੇਰਮੋਂ ਦੀ ਸਭਾ"],
   ["Council of Nicaea", "नाइसिया की परिषद", "ਨਾਈਸੀਆ ਦੀ ਸਭਾ"],
   ["Council of Trent", "ट्रेंट की परिषद", "ਟ੍ਰੈਂਟ ਦੀ ਸਭਾ"],
-  ["In Praise of Folly", "इन प्रेज ऑफ फॉली", "ਇਨ ਪ੍ਰੇਜ਼ ਆਫ਼ ਫੌਲੀ"],
+  ["In Praise of Folly", "‘इन प्रेज ऑफ फॉली’", "‘ਇਨ ਪ੍ਰੇਜ਼ ਆਫ਼ ਫੌਲੀ’"],
   ["Ninety-five Theses", "95 थीसिस", "95 ਥੀਸਿਸ"],
-  ["The Birth of Venus", "द बर्थ ऑफ वीनस", "ਦਿ ਬਰਥ ਆਫ਼ ਵੀਨਸ"],
-  ["The Divine Comedy", "द डिवाइन कॉमेडी", "ਦਿ ਡਿਵਾਈਨ ਕਾਮੇਡੀ"],
-  ["The Last Supper", "द लास्ट सपर", "ਦਿ ਲਾਸਟ ਸਪਰ"],
-  ["The School of Athens", "द स्कूल ऑफ एथेंस", "ਦਿ ਸਕੂਲ ਆਫ਼ ਐਥਨਜ਼"],
-  ["The Prince", "द प्रिंस", "ਦਿ ਪ੍ਰਿੰਸ"],
+  ["The Birth of Venus", "‘द बर्थ ऑफ वीनस’", "‘ਦਿ ਬਰਥ ਆਫ਼ ਵੀਨਸ’"],
+  ["The Divine Comedy", "‘द डिवाइन कॉमेडी’", "‘ਦਿ ਡਿਵਾਈਨ ਕਾਮੇਡੀ’"],
+  ["The Last Supper", "‘द लास्ट सपर’", "‘ਦਿ ਲਾਸਟ ਸਪਰ’"],
+  ["The School of Athens", "‘द स्कूल ऑफ एथेंस’", "‘ਦਿ ਸਕੂਲ ਆਫ਼ ਐਥਨਜ਼’"],
+  ["The Prince", "‘द प्रिंस’", "‘ਦਿ ਪ੍ਰਿੰਸ’"],
   ["Sistine Chapel", "सिस्टीन चैपल", "ਸਿਸਟੀਨ ਚੈਪਲ"],
-  ["Mona Lisa", "मोना लिसा", "ਮੋਨਾ ਲੀਸਾ"],
+  ["Mona Lisa", "‘मोना लिसा’", "‘ਮੋਨਾ ਲੀਸਾ’"],
   ["David", "डेविड", "ਡੇਵਿਡ"],
-  ["Utopia", "यूटोपिया", "ਯੂਟੋਪੀਆ"],
+  ["Utopia", "‘यूटोपिया’", "‘ਯੂਟੋਪੀਆ’"],
   ["Leonardo da Vinci", "लियोनार्डो दा विंची", "ਲਿਓਨਾਰਦੋ ਦਾ ਵਿੰਚੀ"],
   ["Martin Luther", "मार्टिन लूथर", "ਮਾਰਟਿਨ ਲੂਥਰ"],
   ["Luther", "लूथर", "ਲੂਥਰ"],
@@ -73,6 +73,14 @@ const HI: Rules = [
   ["इसाम्बार्ड", "इसामबार्ड"],
   ["माइंज", "मेंज"],
   ["बोलीवार", "बोलीवर"],
+  ["वारसा", "वारसॉ"],
+  ["कैनेडी", "केनेडी"],
+  ["टैनेनबर्ग", "टैननबर्ग"],
+  ["ब्लिट्जक्रिग", "ब्लिट्जक्रीग"],
+  ["फ्रांको", "फ्रैंको"],
+  ["बर्गेन", "बर्गन"],
+  ["इन्फ्लुएंजा", "इन्फ्लूएंजा"],
+  ["नूर्नबर्ग|नूरेमबर्ग|नुरेमबर्ग|न्यूरेम्बर्ग", "न्यूरेमबर्ग"],
   ["प्रबोधनकालीन", "ज्ञानोदय काल के"],
   ["प्रबोधन", "ज्ञानोदय"],
 ];
@@ -116,7 +124,13 @@ const PA: Rules = [
   ["ਫਰਵਰੀ", "ਫ਼ਰਵਰੀ"],
   ["ਫ਼ਰੈਂਕਲਿਨ|ਫ਼੍ਰੈਂਕਲਿਨ", "ਫਰੈਂਕਲਿਨ"],
   ["ਖਰਚ", "ਖ਼ਰਚ"],
-  ["ਦ ਸੋਸ਼ਲ ਕੰਟਰੈਕਟ", "ਦਿ ਸੋਸ਼ਲ ਕੰਟਰੈਕਟ"],
+  ["ਖੂਨ", "ਖ਼ੂਨ"],
+  ["ਆੰਦਰਿਆਸ", "ਆਂਦਰਿਆਸ"],
+  ["ਸੈਨ ਸਟੇਫਾਨੋ", "ਸਾਨ ਸਟੇਫਾਨੋ"],
+  ["ਦ (ਸੋਸ਼ਲ ਕੰਟਰੈਕਟ|ਵੈਲਥ ਆਫ਼ ਨੇਸ਼ਨਜ਼)", "ਦਿ $1"],
+  ["ਡਾਖਾਊ", "ਡਾਖ਼ਾਊ"],
+  ["ਸ਼ਲੀਫ਼ਨ", "ਸ਼ਲੀਫ਼ੇਨ"],
+  ["ਕੌਮੀਵਾਦੀ", "ਕੌਮਵਾਦੀ"],
   // names of places and peoples
   ["ਵਿਯੇਨਾ", "ਵੀਆਨਾ"],
   ["ਵਿਅਤਨਾਮ", "ਵੀਅਤਨਾਮ"],
@@ -186,6 +200,7 @@ const PA: Rules = [
   ["ਸ਼ੁਰੂ ਹੋਇਆ ਅਭਿਆਨ", "ਸ਼ੁਰੂ ਹੋਈ ਮੁਹਿੰਮ"],
   ["ਵਾਲੇ ਅਭਿਆਨ", "ਵਾਲੀ ਮੁਹਿੰਮ"],
   ["ਅਭਿਆਨ", "ਮੁਹਿੰਮ"],
+  ["ਪੁਨਰਜਾਗਰਣੀ ਮਨੁੱਖਵਾਦੀ ਲਿਖਤਾਂ", "ਪੁਨਰ-ਜਾਗਰਨ ਦੀਆਂ ਮਨੁੱਖਵਾਦੀ ਲਿਖਤਾਂ"],
   ["ਪੁਨਰਜਾਗਰਣੀ", "ਪੁਨਰ-ਜਾਗਰਨ ਦੀ"],
   ["ਪੁਨਰਜਾਗਰਣ", "ਪੁਨਰ-ਜਾਗਰਨ"],
   ["ਸਰਬਭੌਮਤਾ", "ਪ੍ਰਭੂਸੱਤਾ"],
@@ -205,6 +220,7 @@ const PA: Rules = [
   ["ਉੱਤਰਾਧਿਕਾਰੀ", "ਵਾਰਸ"],
   ["ਮਹੱਤਵ", "ਅਹਿਮੀਅਤ"],
   ["ਕਾਲਕ੍ਰਮ", "ਕ੍ਰਮ"],
+  ["ਦੇ ਇਨ੍ਹਾਂ ਘਟਨਾਕ੍ਰਮਾਂ", "ਦੀਆਂ ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ"],
   ["ਘਟਨਾਕ੍ਰਮਾਂ", "ਘਟਨਾਵਾਂ"],
   ["ਕਥਨ", "ਬਿਆਨ"],
   ["ਕਥਨਾਂ", "ਬਿਆਨਾਂ"],
@@ -226,6 +242,9 @@ const PA_NAMES = names(2);
 const run = (text: string, rules: ReadonlyArray<readonly [RegExp, string]>) =>
   rules.reduce((value, [pattern, to]) => value.replace(pattern, to), text);
 
+/** A title that was already quoted must not get a second pair of quotes. */
+const singleQuotes = (text: string) => text.replace(/[‘“]‘/gu, "‘").replace(/’[’”]/gu, "’");
+
 /** Remove markup and internal checkpoint names that reached the question text. */
 export function cleanWhiTextV1(text: string): string {
   return text
@@ -237,10 +256,10 @@ export function cleanWhiTextV1(text: string): string {
 /** Static GK Hindi is set without the optional nukta under क, ख, ग, ज and फ. */
 export function applyWhiHindiWordingV1(text: string): string {
   const plain = text.normalize("NFD").replace(/([कखगजफ])\u093C/gu, "$1").normalize("NFC");
-  return run(run(plain, HI_NAMES), HI_RULES);
+  return singleQuotes(run(run(plain, HI_NAMES), HI_RULES));
 }
 
 export function applyWhiPunjabiWordingV1(text: string): string {
   const native = run(run(text.normalize("NFC"), PA_NAMES), PA_RULES);
-  return native.replace(/ ?[’']ਤੇ(?![\u0A00-\u0A7F])/gu, " ਉੱਤੇ");
+  return singleQuotes(native).replace(/ ?[’']ਤੇ(?![\u0A00-\u0A7F])/gu, " ਉੱਤੇ");
 }

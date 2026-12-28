@@ -1,0 +1,2102 @@
+[
+  {
+    "questionId": "WHI-CP007-Q001",
+    "englishQuestionId": "WHI-CP007-Q001",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Berlin Conference of 1884–85 was held to settle rival claims in",
+    "options": [
+      {
+        "key": "A",
+        "text": "Africa"
+      },
+      {
+        "key": "B",
+        "text": "China"
+      },
+      {
+        "key": "C",
+        "text": "India"
+      },
+      {
+        "key": "D",
+        "text": "the Balkans"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "No African ruler was invited to it.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F001"
+  },
+  {
+    "questionId": "WHI-CP007-Q002",
+    "englishQuestionId": "WHI-CP007-Q002",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which continent was called the ‘Dark Continent’?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Asia"
+      },
+      {
+        "key": "B",
+        "text": "Australia"
+      },
+      {
+        "key": "C",
+        "text": "Africa"
+      },
+      {
+        "key": "D",
+        "text": "South America"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Europeans knew very little about its interior before the 19th century.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F002"
+  },
+  {
+    "questionId": "WHI-CP007-Q003",
+    "englishQuestionId": "WHI-CP007-Q003",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Congo Free State was the personal property of the king of",
+    "options": [
+      {
+        "key": "A",
+        "text": "Germany"
+      },
+      {
+        "key": "B",
+        "text": "Belgium"
+      },
+      {
+        "key": "C",
+        "text": "Italy"
+      },
+      {
+        "key": "D",
+        "text": "Portugal"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Leopold II held it until 1908.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F003"
+  },
+  {
+    "questionId": "WHI-CP007-Q004",
+    "englishQuestionId": "WHI-CP007-Q004",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Opium Wars were fought between Britain and",
+    "options": [
+      {
+        "key": "A",
+        "text": "Japan"
+      },
+      {
+        "key": "B",
+        "text": "India"
+      },
+      {
+        "key": "C",
+        "text": "Burma"
+      },
+      {
+        "key": "D",
+        "text": "China"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "China had tried to stop the opium trade.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F004"
+  },
+  {
+    "questionId": "WHI-CP007-Q005",
+    "englishQuestionId": "WHI-CP007-Q005",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which place did China give to Britain after the First Opium War?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Macau"
+      },
+      {
+        "key": "B",
+        "text": "Shanghai"
+      },
+      {
+        "key": "C",
+        "text": "Taiwan"
+      },
+      {
+        "key": "D",
+        "text": "Hong Kong"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "It was returned to China in 1997.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F005"
+  },
+  {
+    "questionId": "WHI-CP007-Q006",
+    "englishQuestionId": "WHI-CP007-Q006",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Boxer Rebellion of 1899–1901 took place in",
+    "options": [
+      {
+        "key": "A",
+        "text": "Japan"
+      },
+      {
+        "key": "B",
+        "text": "China"
+      },
+      {
+        "key": "C",
+        "text": "Korea"
+      },
+      {
+        "key": "D",
+        "text": "South Africa"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The rebels attacked foreigners and Christian missions.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F006"
+  },
+  {
+    "questionId": "WHI-CP007-Q007",
+    "englishQuestionId": "WHI-CP007-Q007",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which African country defeated Italy at the Battle of Adwa in 1896?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Libya"
+      },
+      {
+        "key": "B",
+        "text": "Somalia"
+      },
+      {
+        "key": "C",
+        "text": "Ethiopia"
+      },
+      {
+        "key": "D",
+        "text": "Egypt"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "It stayed independent when most of Africa was colonised.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F007"
+  },
+  {
+    "questionId": "WHI-CP007-Q008",
+    "englishQuestionId": "WHI-CP007-Q008",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Dutch East Indies is now called",
+    "options": [
+      {
+        "key": "A",
+        "text": "Indonesia"
+      },
+      {
+        "key": "B",
+        "text": "Malaysia"
+      },
+      {
+        "key": "C",
+        "text": "Philippines"
+      },
+      {
+        "key": "D",
+        "text": "Sri Lanka"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "It was ruled by the Netherlands and was known for its spices.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F008"
+  },
+  {
+    "questionId": "WHI-CP007-Q009",
+    "englishQuestionId": "WHI-CP007-Q009",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who led the Chinese Revolution of 1911?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mao Zedong"
+      },
+      {
+        "key": "B",
+        "text": "Sun Yat-sen"
+      },
+      {
+        "key": "C",
+        "text": "Chiang Kai-shek"
+      },
+      {
+        "key": "D",
+        "text": "Zhou Enlai"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "He became the first provisional president of the Republic of China.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F009"
+  },
+  {
+    "questionId": "WHI-CP007-Q010",
+    "englishQuestionId": "WHI-CP007-Q010",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which dynasty ruled China until 1912?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ming"
+      },
+      {
+        "key": "B",
+        "text": "Han"
+      },
+      {
+        "key": "C",
+        "text": "Yuan"
+      },
+      {
+        "key": "D",
+        "text": "Qing (Manchu)"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Puyi was the last emperor.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F010"
+  },
+  {
+    "questionId": "WHI-CP007-Q011",
+    "englishQuestionId": "WHI-CP007-Q011",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which country defeated Russia in the war of 1904–05?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Japan"
+      },
+      {
+        "key": "B",
+        "text": "China"
+      },
+      {
+        "key": "C",
+        "text": "Germany"
+      },
+      {
+        "key": "D",
+        "text": "Turkey"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "It was the first time in modern history that an Asian power beat a European one.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F011"
+  },
+  {
+    "questionId": "WHI-CP007-Q012",
+    "englishQuestionId": "WHI-CP007-Q012",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The phrase ‘the empire on which the sun never sets’ was used for the",
+    "options": [
+      {
+        "key": "A",
+        "text": "Roman Empire"
+      },
+      {
+        "key": "B",
+        "text": "Ottoman Empire"
+      },
+      {
+        "key": "C",
+        "text": "British Empire"
+      },
+      {
+        "key": "D",
+        "text": "Mongol Empire"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Its colonies were spread over every continent.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F012"
+  },
+  {
+    "questionId": "WHI-CP007-Q013",
+    "englishQuestionId": "WHI-CP007-Q013",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Philippines was a colony of which country before 1898?",
+    "options": [
+      {
+        "key": "A",
+        "text": "USA"
+      },
+      {
+        "key": "B",
+        "text": "Portugal"
+      },
+      {
+        "key": "C",
+        "text": "Spain"
+      },
+      {
+        "key": "D",
+        "text": "Netherlands"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "The USA took it after the war of 1898.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F013"
+  },
+  {
+    "questionId": "WHI-CP007-Q014",
+    "englishQuestionId": "WHI-CP007-Q014",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Vietnam, Laos and Cambodia were colonies of",
+    "options": [
+      {
+        "key": "A",
+        "text": "France"
+      },
+      {
+        "key": "B",
+        "text": "Britain"
+      },
+      {
+        "key": "C",
+        "text": "Netherlands"
+      },
+      {
+        "key": "D",
+        "text": "Spain"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Together they were called French Indochina.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F014"
+  },
+  {
+    "questionId": "WHI-CP007-Q015",
+    "englishQuestionId": "WHI-CP007-Q015",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which South-East Asian country was never colonised by a European power?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Myanmar"
+      },
+      {
+        "key": "B",
+        "text": "Malaysia"
+      },
+      {
+        "key": "C",
+        "text": "Vietnam"
+      },
+      {
+        "key": "D",
+        "text": "Thailand"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "It was earlier called Siam.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F015"
+  },
+  {
+    "questionId": "WHI-CP007-Q016",
+    "englishQuestionId": "WHI-CP007-Q016",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who explored central Africa and named the Victoria Falls?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Vasco da Gama"
+      },
+      {
+        "key": "B",
+        "text": "David Livingstone"
+      },
+      {
+        "key": "C",
+        "text": "James Cook"
+      },
+      {
+        "key": "D",
+        "text": "Marco Polo"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "He was a Scottish missionary.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F016"
+  },
+  {
+    "questionId": "WHI-CP007-Q017",
+    "englishQuestionId": "WHI-CP007-Q017",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Rhodesia was named after",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cecil Rhodes"
+      },
+      {
+        "key": "B",
+        "text": "David Livingstone"
+      },
+      {
+        "key": "C",
+        "text": "Henry Stanley"
+      },
+      {
+        "key": "D",
+        "text": "Leopold II"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "It is now Zimbabwe. Rhodes made his fortune in diamonds.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F017"
+  },
+  {
+    "questionId": "WHI-CP007-Q018",
+    "englishQuestionId": "WHI-CP007-Q018",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Britain occupied Egypt in 1882 mainly to protect the",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pyramids"
+      },
+      {
+        "key": "B",
+        "text": "Aswan Dam"
+      },
+      {
+        "key": "C",
+        "text": "Suez Canal"
+      },
+      {
+        "key": "D",
+        "text": "Red Sea ports"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "The canal was its shortest sea route to India.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F018"
+  },
+  {
+    "questionId": "WHI-CP007-Q019",
+    "englishQuestionId": "WHI-CP007-Q019",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which treaty ended the First Opium War in 1842?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Treaty of Tientsin"
+      },
+      {
+        "key": "B",
+        "text": "Treaty of Nanking"
+      },
+      {
+        "key": "C",
+        "text": "Treaty of Shimonoseki"
+      },
+      {
+        "key": "D",
+        "text": "Treaty of Portsmouth"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "China opened five ports to British trade.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F019"
+  },
+  {
+    "questionId": "WHI-CP007-Q020",
+    "englishQuestionId": "WHI-CP007-Q020",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Taiping Rebellion (1850–64) was led by",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sun Yat-sen"
+      },
+      {
+        "key": "B",
+        "text": "Puyi"
+      },
+      {
+        "key": "C",
+        "text": "Yuan Shikai"
+      },
+      {
+        "key": "D",
+        "text": "Hong Xiuquan"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "He claimed to be the younger brother of Jesus Christ.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F020"
+  },
+  {
+    "questionId": "WHI-CP007-Q021",
+    "englishQuestionId": "WHI-CP007-Q021",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The ‘Open Door’ policy towards China was proposed in 1899 by",
+    "options": [
+      {
+        "key": "A",
+        "text": "Britain"
+      },
+      {
+        "key": "B",
+        "text": "Russia"
+      },
+      {
+        "key": "C",
+        "text": "Japan"
+      },
+      {
+        "key": "D",
+        "text": "USA"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Secretary of State John Hay asked for equal trading rights for all powers.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F021"
+  },
+  {
+    "questionId": "WHI-CP007-Q022",
+    "englishQuestionId": "WHI-CP007-Q022",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which treaty ended the Russo-Japanese War in 1905?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Treaty of Nanking"
+      },
+      {
+        "key": "B",
+        "text": "Treaty of Portsmouth"
+      },
+      {
+        "key": "C",
+        "text": "Treaty of Shimonoseki"
+      },
+      {
+        "key": "D",
+        "text": "Treaty of Paris"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "US President Theodore Roosevelt won the Nobel Peace Prize for it.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F022"
+  },
+  {
+    "questionId": "WHI-CP007-Q023",
+    "englishQuestionId": "WHI-CP007-Q023",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Japan gained Taiwan (Formosa) after defeating China in the war of",
+    "options": [
+      {
+        "key": "A",
+        "text": "1904–05"
+      },
+      {
+        "key": "B",
+        "text": "1839–42"
+      },
+      {
+        "key": "C",
+        "text": "1894–95"
+      },
+      {
+        "key": "D",
+        "text": "1937–45"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "The Treaty of Shimonoseki ended this war.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F023"
+  },
+  {
+    "questionId": "WHI-CP007-Q024",
+    "englishQuestionId": "WHI-CP007-Q024",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Korea was annexed in 1910 by",
+    "options": [
+      {
+        "key": "A",
+        "text": "Japan"
+      },
+      {
+        "key": "B",
+        "text": "China"
+      },
+      {
+        "key": "C",
+        "text": "Russia"
+      },
+      {
+        "key": "D",
+        "text": "USA"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "It stayed under this rule until 1945.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F024"
+  },
+  {
+    "questionId": "WHI-CP007-Q025",
+    "englishQuestionId": "WHI-CP007-Q025",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Boer War of 1899–1902 was fought in",
+    "options": [
+      {
+        "key": "A",
+        "text": "Egypt"
+      },
+      {
+        "key": "B",
+        "text": "South Africa"
+      },
+      {
+        "key": "C",
+        "text": "Kenya"
+      },
+      {
+        "key": "D",
+        "text": "Nigeria"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The Boers were settlers of Dutch origin. Gandhiji raised an ambulance corps in it.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F025"
+  },
+  {
+    "questionId": "WHI-CP007-Q026",
+    "englishQuestionId": "WHI-CP007-Q026",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which two African countries were not under European rule in 1914?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Egypt and Sudan"
+      },
+      {
+        "key": "B",
+        "text": "Kenya and Uganda"
+      },
+      {
+        "key": "C",
+        "text": "Nigeria and Ghana"
+      },
+      {
+        "key": "D",
+        "text": "Ethiopia and Liberia"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Liberia had been settled by freed slaves from the USA.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F026"
+  },
+  {
+    "questionId": "WHI-CP007-Q027",
+    "englishQuestionId": "WHI-CP007-Q027",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which emperor led Ethiopia to victory at Adwa?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menelik II"
+      },
+      {
+        "key": "B",
+        "text": "Haile Selassie"
+      },
+      {
+        "key": "C",
+        "text": "Tewodros II"
+      },
+      {
+        "key": "D",
+        "text": "Yohannes IV"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "The victory made Ethiopia a symbol of African freedom.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F027"
+  },
+  {
+    "questionId": "WHI-CP007-Q028",
+    "englishQuestionId": "WHI-CP007-Q028",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which product was collected by forced labour in the Congo Free State?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tea"
+      },
+      {
+        "key": "B",
+        "text": "Coffee"
+      },
+      {
+        "key": "C",
+        "text": "Rubber"
+      },
+      {
+        "key": "D",
+        "text": "Cotton"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Reports of cruelty led Belgium to take over the territory in 1908.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F028"
+  },
+  {
+    "questionId": "WHI-CP007-Q029",
+    "englishQuestionId": "WHI-CP007-Q029",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Maji Maji uprising (1905–07) was against which colonial power?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Britain"
+      },
+      {
+        "key": "B",
+        "text": "France"
+      },
+      {
+        "key": "C",
+        "text": "Germany"
+      },
+      {
+        "key": "D",
+        "text": "Belgium"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "It took place in German East Africa, now mostly Tanzania.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F029"
+  },
+  {
+    "questionId": "WHI-CP007-Q030",
+    "englishQuestionId": "WHI-CP007-Q030",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The phrase ‘White Man’s Burden’ comes from a poem by",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rudyard Kipling"
+      },
+      {
+        "key": "B",
+        "text": "Lord Byron"
+      },
+      {
+        "key": "C",
+        "text": "William Wordsworth"
+      },
+      {
+        "key": "D",
+        "text": "T. S. Eliot"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "He was born in Bombay in 1865.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F030"
+  },
+  {
+    "questionId": "WHI-CP007-Q031",
+    "englishQuestionId": "WHI-CP007-Q031",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The book ‘Imperialism, the Highest Stage of Capitalism’ was written by",
+    "options": [
+      {
+        "key": "A",
+        "text": "Karl Marx"
+      },
+      {
+        "key": "B",
+        "text": "Stalin"
+      },
+      {
+        "key": "C",
+        "text": "Trotsky"
+      },
+      {
+        "key": "D",
+        "text": "Lenin"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "He wrote it in 1916.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F031"
+  },
+  {
+    "questionId": "WHI-CP007-Q032",
+    "englishQuestionId": "WHI-CP007-Q032",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which country gave up the Philippines, Guam and Puerto Rico in 1898?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Portugal"
+      },
+      {
+        "key": "B",
+        "text": "Spain"
+      },
+      {
+        "key": "C",
+        "text": "France"
+      },
+      {
+        "key": "D",
+        "text": "Germany"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "It lost the war against the USA.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F032"
+  },
+  {
+    "questionId": "WHI-CP007-Q033",
+    "englishQuestionId": "WHI-CP007-Q033",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which national hero of the Philippines was executed by Spain in 1896?",
+    "options": [
+      {
+        "key": "A",
+        "text": "José Rizal"
+      },
+      {
+        "key": "B",
+        "text": "Emilio Aguinaldo"
+      },
+      {
+        "key": "C",
+        "text": "Ferdinand Marcos"
+      },
+      {
+        "key": "D",
+        "text": "Andrés Bonifacio"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "He was a doctor and a novelist.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F033"
+  },
+  {
+    "questionId": "WHI-CP007-Q034",
+    "englishQuestionId": "WHI-CP007-Q034",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The ‘Three Principles of the People’ were given by",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mao Zedong"
+      },
+      {
+        "key": "B",
+        "text": "Ho Chi Minh"
+      },
+      {
+        "key": "C",
+        "text": "Sun Yat-sen"
+      },
+      {
+        "key": "D",
+        "text": "Sukarno"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "They are nationalism, democracy and people’s livelihood.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F034"
+  },
+  {
+    "questionId": "WHI-CP007-Q035",
+    "englishQuestionId": "WHI-CP007-Q035",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Guomindang (Kuomintang) party was founded in",
+    "options": [
+      {
+        "key": "A",
+        "text": "Japan"
+      },
+      {
+        "key": "B",
+        "text": "China"
+      },
+      {
+        "key": "C",
+        "text": "Vietnam"
+      },
+      {
+        "key": "D",
+        "text": "Korea"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Chiang Kai-shek led it after Sun Yat-sen.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F035"
+  },
+  {
+    "questionId": "WHI-CP007-Q036",
+    "englishQuestionId": "WHI-CP007-Q036",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "China’s May Fourth Movement of 1919 began as a protest against the",
+    "options": [
+      {
+        "key": "A",
+        "text": "Opium trade"
+      },
+      {
+        "key": "B",
+        "text": "Japanese invasion of 1937"
+      },
+      {
+        "key": "C",
+        "text": "Boxer Rebellion"
+      },
+      {
+        "key": "D",
+        "text": "Treaty of Versailles"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "The treaty gave German rights in Shandong to Japan.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F036"
+  },
+  {
+    "questionId": "WHI-CP007-Q037",
+    "englishQuestionId": "WHI-CP007-Q037",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which ruling house held real power in Japan before 1868?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meiji emperors"
+      },
+      {
+        "key": "B",
+        "text": "Qing emperors"
+      },
+      {
+        "key": "C",
+        "text": "Ming emperors"
+      },
+      {
+        "key": "D",
+        "text": "Tokugawa shoguns"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "The emperor lived in Kyoto with little power.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F037"
+  },
+  {
+    "questionId": "WHI-CP007-Q038",
+    "englishQuestionId": "WHI-CP007-Q038",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Tokyo, the capital of Japan, was earlier called",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kyoto"
+      },
+      {
+        "key": "B",
+        "text": "Edo"
+      },
+      {
+        "key": "C",
+        "text": "Osaka"
+      },
+      {
+        "key": "D",
+        "text": "Nara"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "It was renamed in 1868.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F038"
+  },
+  {
+    "questionId": "WHI-CP007-Q039",
+    "englishQuestionId": "WHI-CP007-Q039",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which country ruled Algeria from 1830?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Italy"
+      },
+      {
+        "key": "B",
+        "text": "Spain"
+      },
+      {
+        "key": "C",
+        "text": "France"
+      },
+      {
+        "key": "D",
+        "text": "Britain"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "French rule lasted until 1962.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F039"
+  },
+  {
+    "questionId": "WHI-CP007-Q040",
+    "englishQuestionId": "WHI-CP007-Q040",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Italy took Libya in 1911–12 from the",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ottoman Empire"
+      },
+      {
+        "key": "B",
+        "text": "British Empire"
+      },
+      {
+        "key": "C",
+        "text": "French Empire"
+      },
+      {
+        "key": "D",
+        "text": "Spanish Empire"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Omar al-Mukhtar later led the Libyan resistance.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F040"
+  },
+  {
+    "questionId": "WHI-CP007-Q041",
+    "englishQuestionId": "WHI-CP007-Q041",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which people defeated a British army at Isandlwana in 1879?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Boers"
+      },
+      {
+        "key": "B",
+        "text": "Zulus"
+      },
+      {
+        "key": "C",
+        "text": "Ashanti"
+      },
+      {
+        "key": "D",
+        "text": "Maoris"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Their king was Cetshwayo.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F041"
+  },
+  {
+    "questionId": "WHI-CP007-Q042",
+    "englishQuestionId": "WHI-CP007-Q042",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The first British settlement in Australia (1788) was made up mostly of",
+    "options": [
+      {
+        "key": "A",
+        "text": "farmers"
+      },
+      {
+        "key": "B",
+        "text": "gold miners"
+      },
+      {
+        "key": "C",
+        "text": "soldiers"
+      },
+      {
+        "key": "D",
+        "text": "convicts"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "It began near present-day Sydney.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F042"
+  },
+  {
+    "questionId": "WHI-CP007-Q043",
+    "englishQuestionId": "WHI-CP007-Q043",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The British ruled Burma as a province of India until",
+    "options": [
+      {
+        "key": "A",
+        "text": "1937"
+      },
+      {
+        "key": "B",
+        "text": "1886"
+      },
+      {
+        "key": "C",
+        "text": "1948"
+      },
+      {
+        "key": "D",
+        "text": "1911"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Burma then became a separate colony.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F043"
+  },
+  {
+    "questionId": "WHI-CP007-Q044",
+    "englishQuestionId": "WHI-CP007-Q044",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Singapore was founded as a British trading post in 1819 by",
+    "options": [
+      {
+        "key": "A",
+        "text": "Robert Clive"
+      },
+      {
+        "key": "B",
+        "text": "Cecil Rhodes"
+      },
+      {
+        "key": "C",
+        "text": "Stamford Raffles"
+      },
+      {
+        "key": "D",
+        "text": "James Cook"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "He was an official of the East India Company.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F044"
+  },
+  {
+    "questionId": "WHI-CP007-Q045",
+    "englishQuestionId": "WHI-CP007-Q045",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Dutch East India Company was founded in",
+    "options": [
+      {
+        "key": "A",
+        "text": "1600"
+      },
+      {
+        "key": "B",
+        "text": "1498"
+      },
+      {
+        "key": "C",
+        "text": "1602"
+      },
+      {
+        "key": "D",
+        "text": "1664"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "The English company was older by two years.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F045"
+  },
+  {
+    "questionId": "WHI-CP007-Q046",
+    "englishQuestionId": "WHI-CP007-Q046",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "A sphere of influence is an area where a foreign power has",
+    "options": [
+      {
+        "key": "A",
+        "text": "special trading rights"
+      },
+      {
+        "key": "B",
+        "text": "full ownership"
+      },
+      {
+        "key": "C",
+        "text": "no contact"
+      },
+      {
+        "key": "D",
+        "text": "a joint parliament"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "China was divided into such spheres in the 1890s.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F046"
+  },
+  {
+    "questionId": "WHI-CP007-Q047",
+    "englishQuestionId": "WHI-CP007-Q047",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which country was the first to give women the vote in national elections, in 1893?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Britain"
+      },
+      {
+        "key": "B",
+        "text": "USA"
+      },
+      {
+        "key": "C",
+        "text": "France"
+      },
+      {
+        "key": "D",
+        "text": "New Zealand"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Britain gave the vote to some women in 1918 and to all adults in 1928.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F047"
+  },
+  {
+    "questionId": "WHI-CP007-Q048",
+    "englishQuestionId": "WHI-CP007-Q048",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which Pacific island group was annexed by the USA in 1898?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Fiji"
+      },
+      {
+        "key": "B",
+        "text": "Hawaii"
+      },
+      {
+        "key": "C",
+        "text": "Samoa"
+      },
+      {
+        "key": "D",
+        "text": "Tahiti"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "It became the 50th State of the USA in 1959.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F048"
+  },
+  {
+    "questionId": "WHI-CP007-Q049",
+    "englishQuestionId": "WHI-CP007-Q049",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Who found the missing explorer Livingstone near Lake Tanganyika in 1871?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Henry Stanley"
+      },
+      {
+        "key": "B",
+        "text": "Richard Burton"
+      },
+      {
+        "key": "C",
+        "text": "Cecil Rhodes"
+      },
+      {
+        "key": "D",
+        "text": "Mungo Park"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "He was a journalist and later worked for Leopold II in the Congo.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F049"
+  },
+  {
+    "questionId": "WHI-CP007-Q050",
+    "englishQuestionId": "WHI-CP007-Q050",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "The Fashoda incident of 1898 brought which two powers close to war?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Germany and France"
+      },
+      {
+        "key": "B",
+        "text": "Britain and Russia"
+      },
+      {
+        "key": "C",
+        "text": "Britain and France"
+      },
+      {
+        "key": "D",
+        "text": "Italy and Turkey"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Fashoda was in Sudan, on the White Nile.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F050"
+  },
+  {
+    "questionId": "WHI-CP007-Q051",
+    "englishQuestionId": "WHI-CP007-Q051",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which Chinese official destroyed British opium at Canton in 1839?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Li Hongzhang"
+      },
+      {
+        "key": "B",
+        "text": "Lin Zexu"
+      },
+      {
+        "key": "C",
+        "text": "Yuan Shikai"
+      },
+      {
+        "key": "D",
+        "text": "Zeng Guofan"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "His action led to the First Opium War.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F051"
+  },
+  {
+    "questionId": "WHI-CP007-Q052",
+    "englishQuestionId": "WHI-CP007-Q052",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "The Sykes–Picot Agreement of 1916 secretly divided which lands between Britain and France?",
+    "options": [
+      {
+        "key": "A",
+        "text": "German African colonies"
+      },
+      {
+        "key": "B",
+        "text": "Chinese ports"
+      },
+      {
+        "key": "C",
+        "text": "Balkan States"
+      },
+      {
+        "key": "D",
+        "text": "Ottoman Arab lands"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Russia made it public after the 1917 revolution.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F052"
+  },
+  {
+    "questionId": "WHI-CP007-Q053",
+    "englishQuestionId": "WHI-CP007-Q053",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which Declaration of 1917 supported a national home for the Jewish people in Palestine?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cairo Declaration"
+      },
+      {
+        "key": "B",
+        "text": "Monroe Declaration"
+      },
+      {
+        "key": "C",
+        "text": "Potsdam Declaration"
+      },
+      {
+        "key": "D",
+        "text": "Balfour Declaration"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "It was a letter from the British Foreign Secretary.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F053"
+  },
+  {
+    "questionId": "WHI-CP007-Q054",
+    "englishQuestionId": "WHI-CP007-Q054",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "The Anglo-Russian Convention of 1907 divided which country into zones of influence?",
+    "options": [
+      {
+        "key": "A",
+        "text": "China"
+      },
+      {
+        "key": "B",
+        "text": "Persia"
+      },
+      {
+        "key": "C",
+        "text": "Turkey"
+      },
+      {
+        "key": "D",
+        "text": "Afghanistan"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The north went to Russia and the south-east to Britain.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F054"
+  },
+  {
+    "questionId": "WHI-CP007-Q055",
+    "englishQuestionId": "WHI-CP007-Q055",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which is the correct order of these events?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meiji Restoration → First Opium War → Boxer Rebellion → Berlin Conference"
+      },
+      {
+        "key": "B",
+        "text": "Berlin Conference → First Opium War → Meiji Restoration → Boxer Rebellion"
+      },
+      {
+        "key": "C",
+        "text": "First Opium War → Meiji Restoration → Berlin Conference → Boxer Rebellion"
+      },
+      {
+        "key": "D",
+        "text": "First Opium War → Berlin Conference → Meiji Restoration → Boxer Rebellion"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "They began in 1839, 1868, 1884 and 1899.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F055"
+  },
+  {
+    "questionId": "WHI-CP007-Q056",
+    "englishQuestionId": "WHI-CP007-Q056",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which journalist helped expose the cruelty of Leopold’s rule in the Congo?",
+    "options": [
+      {
+        "key": "A",
+        "text": "E. D. Morel"
+      },
+      {
+        "key": "B",
+        "text": "Henry Stanley"
+      },
+      {
+        "key": "C",
+        "text": "Rudyard Kipling"
+      },
+      {
+        "key": "D",
+        "text": "Winston Churchill"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "He started the Congo Reform Association in 1904.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F056"
+  },
+  {
+    "questionId": "WHI-CP007-Q057",
+    "englishQuestionId": "WHI-CP007-Q057",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "The Mahdi led a revolt against Egyptian and British rule in",
+    "options": [
+      {
+        "key": "A",
+        "text": "Libya"
+      },
+      {
+        "key": "B",
+        "text": "Sudan"
+      },
+      {
+        "key": "C",
+        "text": "Morocco"
+      },
+      {
+        "key": "D",
+        "text": "Somalia"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "His forces killed General Gordon at Khartoum in 1885.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F057"
+  },
+  {
+    "questionId": "WHI-CP007-Q058",
+    "englishQuestionId": "WHI-CP007-Q058",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which two powers clashed in the Moroccan crises of 1905 and 1911?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Britain and Spain"
+      },
+      {
+        "key": "B",
+        "text": "Italy and Turkey"
+      },
+      {
+        "key": "C",
+        "text": "Russia and Austria"
+      },
+      {
+        "key": "D",
+        "text": "France and Germany"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "The crises brought Britain and France closer.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F058"
+  },
+  {
+    "questionId": "WHI-CP007-Q059",
+    "englishQuestionId": "WHI-CP007-Q059",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Who led the Long March of the Chinese Communists in 1934–35?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mao Zedong"
+      },
+      {
+        "key": "B",
+        "text": "Sun Yat-sen"
+      },
+      {
+        "key": "C",
+        "text": "Chiang Kai-shek"
+      },
+      {
+        "key": "D",
+        "text": "Puyi"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "The Red Army walked about 6,000 miles to Yan’an.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F059"
+  },
+  {
+    "questionId": "WHI-CP007-Q060",
+    "englishQuestionId": "WHI-CP007-Q060",
+    "checkpointId": "WHI-001-CP007",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Under the ‘Culture System’, Dutch rulers made farmers in Java grow",
+    "options": [
+      {
+        "key": "A",
+        "text": "only rice"
+      },
+      {
+        "key": "B",
+        "text": "opium"
+      },
+      {
+        "key": "C",
+        "text": "export crops"
+      },
+      {
+        "key": "D",
+        "text": "rubber trees only"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Coffee, sugar cane and indigo were the main crops.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F060"
+  }
+]

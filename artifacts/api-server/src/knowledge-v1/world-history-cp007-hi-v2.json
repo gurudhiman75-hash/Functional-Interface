@@ -1,0 +1,2102 @@
+[
+  {
+    "questionId": "WHI-CP007-Q001-HI",
+    "englishQuestionId": "WHI-CP007-Q001",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1884–85 का बर्लिन सम्मेलन किस क्षेत्र के दावे निपटाने के लिए हुआ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "अफ्रीका"
+      },
+      {
+        "key": "B",
+        "text": "चीन"
+      },
+      {
+        "key": "C",
+        "text": "भारत"
+      },
+      {
+        "key": "D",
+        "text": "बाल्कन"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "इसमें किसी अफ्रीकी शासक को नहीं बुलाया गया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F001"
+  },
+  {
+    "questionId": "WHI-CP007-Q002-HI",
+    "englishQuestionId": "WHI-CP007-Q002",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "किस महाद्वीप को ‘अंध महाद्वीप’ कहा जाता था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "एशिया"
+      },
+      {
+        "key": "B",
+        "text": "ऑस्ट्रेलिया"
+      },
+      {
+        "key": "C",
+        "text": "अफ्रीका"
+      },
+      {
+        "key": "D",
+        "text": "दक्षिण अमेरिका"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "19वीं सदी से पहले यूरोपीय इसके भीतरी भाग के बारे में बहुत कम जानते थे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F002"
+  },
+  {
+    "questionId": "WHI-CP007-Q003-HI",
+    "englishQuestionId": "WHI-CP007-Q003",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "कांगो फ्री स्टेट किस देश के राजा की निजी संपत्ति था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "जर्मनी"
+      },
+      {
+        "key": "B",
+        "text": "बेल्जियम"
+      },
+      {
+        "key": "C",
+        "text": "इटली"
+      },
+      {
+        "key": "D",
+        "text": "पुर्तगाल"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "1908 तक यह लियोपोल्ड द्वितीय के पास रहा।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F003"
+  },
+  {
+    "questionId": "WHI-CP007-Q004-HI",
+    "englishQuestionId": "WHI-CP007-Q004",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "अफीम युद्ध ब्रिटेन और किसके बीच हुए?",
+    "options": [
+      {
+        "key": "A",
+        "text": "जापान"
+      },
+      {
+        "key": "B",
+        "text": "भारत"
+      },
+      {
+        "key": "C",
+        "text": "बर्मा"
+      },
+      {
+        "key": "D",
+        "text": "चीन"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "चीन ने अफीम का व्यापार रोकने का प्रयास किया था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F004"
+  },
+  {
+    "questionId": "WHI-CP007-Q005-HI",
+    "englishQuestionId": "WHI-CP007-Q005",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "प्रथम अफीम युद्ध के बाद चीन ने ब्रिटेन को कौन-सा स्थान दिया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "मकाऊ"
+      },
+      {
+        "key": "B",
+        "text": "शंघाई"
+      },
+      {
+        "key": "C",
+        "text": "ताइवान"
+      },
+      {
+        "key": "D",
+        "text": "हांगकांग"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "यह 1997 में चीन को लौटाया गया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F005"
+  },
+  {
+    "questionId": "WHI-CP007-Q006-HI",
+    "englishQuestionId": "WHI-CP007-Q006",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1899–1901 का बॉक्सर विद्रोह कहाँ हुआ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "जापान"
+      },
+      {
+        "key": "B",
+        "text": "चीन"
+      },
+      {
+        "key": "C",
+        "text": "कोरिया"
+      },
+      {
+        "key": "D",
+        "text": "दक्षिण अफ्रीका"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "विद्रोहियों ने विदेशियों और ईसाई मिशनों पर हमले किए।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F006"
+  },
+  {
+    "questionId": "WHI-CP007-Q007-HI",
+    "englishQuestionId": "WHI-CP007-Q007",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1896 में अडोवा के युद्ध में किस अफ्रीकी देश ने इटली को हराया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "लीबिया"
+      },
+      {
+        "key": "B",
+        "text": "सोमालिया"
+      },
+      {
+        "key": "C",
+        "text": "इथियोपिया"
+      },
+      {
+        "key": "D",
+        "text": "मिस्र"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "जब अधिकांश अफ्रीका उपनिवेश बना, तब भी यह स्वतंत्र रहा।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F007"
+  },
+  {
+    "questionId": "WHI-CP007-Q008-HI",
+    "englishQuestionId": "WHI-CP007-Q008",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "डच ईस्ट इंडीज आज किस नाम से जाना जाता है?",
+    "options": [
+      {
+        "key": "A",
+        "text": "इंडोनेशिया"
+      },
+      {
+        "key": "B",
+        "text": "मलेशिया"
+      },
+      {
+        "key": "C",
+        "text": "फिलीपींस"
+      },
+      {
+        "key": "D",
+        "text": "श्रीलंका"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "इस पर नीदरलैंड का शासन था और यह मसालों के लिए प्रसिद्ध था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F008"
+  },
+  {
+    "questionId": "WHI-CP007-Q009-HI",
+    "englishQuestionId": "WHI-CP007-Q009",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1911 की चीनी क्रांति का नेतृत्व किसने किया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "माओ त्से-तुंग"
+      },
+      {
+        "key": "B",
+        "text": "सुन यात-सेन"
+      },
+      {
+        "key": "C",
+        "text": "च्यांग काई-शेक"
+      },
+      {
+        "key": "D",
+        "text": "चाउ एन-लाई"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "वे चीन गणराज्य के पहले अस्थायी राष्ट्रपति बने।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F009"
+  },
+  {
+    "questionId": "WHI-CP007-Q010-HI",
+    "englishQuestionId": "WHI-CP007-Q010",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1912 तक चीन पर किस वंश का शासन था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "मिंग"
+      },
+      {
+        "key": "B",
+        "text": "हान"
+      },
+      {
+        "key": "C",
+        "text": "युआन"
+      },
+      {
+        "key": "D",
+        "text": "छिंग (मंचू)"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "पुयी अंतिम सम्राट थे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F010"
+  },
+  {
+    "questionId": "WHI-CP007-Q011-HI",
+    "englishQuestionId": "WHI-CP007-Q011",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1904–05 के युद्ध में किस देश ने रूस को हराया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "जापान"
+      },
+      {
+        "key": "B",
+        "text": "चीन"
+      },
+      {
+        "key": "C",
+        "text": "जर्मनी"
+      },
+      {
+        "key": "D",
+        "text": "तुर्की"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "आधुनिक इतिहास में पहली बार एशियाई शक्ति ने यूरोपीय शक्ति को हराया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F011"
+  },
+  {
+    "questionId": "WHI-CP007-Q012-HI",
+    "englishQuestionId": "WHI-CP007-Q012",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘जिस साम्राज्य में सूर्य कभी नहीं डूबता’ किसके लिए कहा गया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "रोमन साम्राज्य"
+      },
+      {
+        "key": "B",
+        "text": "उस्मानी साम्राज्य"
+      },
+      {
+        "key": "C",
+        "text": "ब्रिटिश साम्राज्य"
+      },
+      {
+        "key": "D",
+        "text": "मंगोल साम्राज्य"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "इसके उपनिवेश हर महाद्वीप में फैले थे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F012"
+  },
+  {
+    "questionId": "WHI-CP007-Q013-HI",
+    "englishQuestionId": "WHI-CP007-Q013",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1898 से पहले फिलीपींस किस देश का उपनिवेश था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "अमेरिका"
+      },
+      {
+        "key": "B",
+        "text": "पुर्तगाल"
+      },
+      {
+        "key": "C",
+        "text": "स्पेन"
+      },
+      {
+        "key": "D",
+        "text": "नीदरलैंड"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "1898 के युद्ध के बाद अमेरिका ने इसे ले लिया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F013"
+  },
+  {
+    "questionId": "WHI-CP007-Q014-HI",
+    "englishQuestionId": "WHI-CP007-Q014",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "वियतनाम, लाओस और कंबोडिया किसके उपनिवेश थे?",
+    "options": [
+      {
+        "key": "A",
+        "text": "फ्रांस"
+      },
+      {
+        "key": "B",
+        "text": "ब्रिटेन"
+      },
+      {
+        "key": "C",
+        "text": "नीदरलैंड"
+      },
+      {
+        "key": "D",
+        "text": "स्पेन"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "इन्हें मिलाकर फ्रांसीसी इंडोचीन कहा जाता था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F014"
+  },
+  {
+    "questionId": "WHI-CP007-Q015-HI",
+    "englishQuestionId": "WHI-CP007-Q015",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "दक्षिण-पूर्व एशिया का कौन-सा देश कभी यूरोपीय उपनिवेश नहीं बना?",
+    "options": [
+      {
+        "key": "A",
+        "text": "म्यांमार"
+      },
+      {
+        "key": "B",
+        "text": "मलेशिया"
+      },
+      {
+        "key": "C",
+        "text": "वियतनाम"
+      },
+      {
+        "key": "D",
+        "text": "थाईलैंड"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "इसका पुराना नाम स्याम था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F015"
+  },
+  {
+    "questionId": "WHI-CP007-Q016-HI",
+    "englishQuestionId": "WHI-CP007-Q016",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "मध्य अफ्रीका की खोज कर विक्टोरिया जलप्रपात का नाम किसने रखा?",
+    "options": [
+      {
+        "key": "A",
+        "text": "वास्को द गामा"
+      },
+      {
+        "key": "B",
+        "text": "डेविड लिविंगस्टन"
+      },
+      {
+        "key": "C",
+        "text": "जेम्स कुक"
+      },
+      {
+        "key": "D",
+        "text": "मार्को पोलो"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "वे स्कॉटलैंड के मिशनरी थे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F016"
+  },
+  {
+    "questionId": "WHI-CP007-Q017-HI",
+    "englishQuestionId": "WHI-CP007-Q017",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "रोडेशिया का नाम किसके नाम पर पड़ा?",
+    "options": [
+      {
+        "key": "A",
+        "text": "सेसिल रोड्स"
+      },
+      {
+        "key": "B",
+        "text": "डेविड लिविंगस्टन"
+      },
+      {
+        "key": "C",
+        "text": "हेनरी स्टेनली"
+      },
+      {
+        "key": "D",
+        "text": "लियोपोल्ड द्वितीय"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "यह अब जिम्बाब्वे है। रोड्स ने हीरों से धन कमाया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F017"
+  },
+  {
+    "questionId": "WHI-CP007-Q018-HI",
+    "englishQuestionId": "WHI-CP007-Q018",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ब्रिटेन ने 1882 में मिस्र पर अधिकार मुख्यतः किसकी रक्षा के लिए किया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "पिरामिड"
+      },
+      {
+        "key": "B",
+        "text": "अस्वान बाँध"
+      },
+      {
+        "key": "C",
+        "text": "स्वेज नहर"
+      },
+      {
+        "key": "D",
+        "text": "लाल सागर के बंदरगाह"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "यह नहर भारत का सबसे छोटा समुद्री मार्ग थी।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F018"
+  },
+  {
+    "questionId": "WHI-CP007-Q019-HI",
+    "englishQuestionId": "WHI-CP007-Q019",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1842 में प्रथम अफीम युद्ध किस संधि से समाप्त हुआ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "तियानजिन की संधि"
+      },
+      {
+        "key": "B",
+        "text": "नानकिंग की संधि"
+      },
+      {
+        "key": "C",
+        "text": "शिमोनोसेकी की संधि"
+      },
+      {
+        "key": "D",
+        "text": "पोर्ट्समाउथ की संधि"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "चीन ने पाँच बंदरगाह ब्रिटिश व्यापार के लिए खोले।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F019"
+  },
+  {
+    "questionId": "WHI-CP007-Q020-HI",
+    "englishQuestionId": "WHI-CP007-Q020",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ताइपिंग विद्रोह (1850–64) का नेता कौन था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "सुन यात-सेन"
+      },
+      {
+        "key": "B",
+        "text": "पुयी"
+      },
+      {
+        "key": "C",
+        "text": "युआन शिकाई"
+      },
+      {
+        "key": "D",
+        "text": "होंग शिउछुआन"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "वह स्वयं को ईसा मसीह का छोटा भाई बताता था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F020"
+  },
+  {
+    "questionId": "WHI-CP007-Q021-HI",
+    "englishQuestionId": "WHI-CP007-Q021",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1899 में चीन के प्रति ‘मुक्त द्वार’ नीति किसने रखी?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ब्रिटेन"
+      },
+      {
+        "key": "B",
+        "text": "रूस"
+      },
+      {
+        "key": "C",
+        "text": "जापान"
+      },
+      {
+        "key": "D",
+        "text": "अमेरिका"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "विदेश मंत्री जॉन हे ने सभी शक्तियों के लिए समान व्यापार अधिकार माँगे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F021"
+  },
+  {
+    "questionId": "WHI-CP007-Q022-HI",
+    "englishQuestionId": "WHI-CP007-Q022",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1905 में रूस-जापान युद्ध किस संधि से समाप्त हुआ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "नानकिंग की संधि"
+      },
+      {
+        "key": "B",
+        "text": "पोर्ट्समाउथ की संधि"
+      },
+      {
+        "key": "C",
+        "text": "शिमोनोसेकी की संधि"
+      },
+      {
+        "key": "D",
+        "text": "पेरिस की संधि"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "इसके लिए अमेरिकी राष्ट्रपति थियोडोर रूजवेल्ट को नोबेल शांति पुरस्कार मिला।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F022"
+  },
+  {
+    "questionId": "WHI-CP007-Q023-HI",
+    "englishQuestionId": "WHI-CP007-Q023",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "किस युद्ध में चीन को हराकर जापान को ताइवान (फॉर्मोसा) मिला?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1904–05"
+      },
+      {
+        "key": "B",
+        "text": "1839–42"
+      },
+      {
+        "key": "C",
+        "text": "1894–95"
+      },
+      {
+        "key": "D",
+        "text": "1937–45"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "यह युद्ध शिमोनोसेकी की संधि से समाप्त हुआ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F023"
+  },
+  {
+    "questionId": "WHI-CP007-Q024-HI",
+    "englishQuestionId": "WHI-CP007-Q024",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1910 में कोरिया को किसने अपने में मिला लिया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "जापान"
+      },
+      {
+        "key": "B",
+        "text": "चीन"
+      },
+      {
+        "key": "C",
+        "text": "रूस"
+      },
+      {
+        "key": "D",
+        "text": "अमेरिका"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "1945 तक यह इसी शासन में रहा।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F024"
+  },
+  {
+    "questionId": "WHI-CP007-Q025-HI",
+    "englishQuestionId": "WHI-CP007-Q025",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1899–1902 का बोअर युद्ध कहाँ हुआ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "मिस्र"
+      },
+      {
+        "key": "B",
+        "text": "दक्षिण अफ्रीका"
+      },
+      {
+        "key": "C",
+        "text": "केन्या"
+      },
+      {
+        "key": "D",
+        "text": "नाइजीरिया"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "बोअर डच मूल के बसने वाले थे। गांधीजी ने इसमें एम्बुलेंस दल बनाया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F025"
+  },
+  {
+    "questionId": "WHI-CP007-Q026-HI",
+    "englishQuestionId": "WHI-CP007-Q026",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1914 में कौन-से दो अफ्रीकी देश यूरोपीय शासन में नहीं थे?",
+    "options": [
+      {
+        "key": "A",
+        "text": "मिस्र और सूडान"
+      },
+      {
+        "key": "B",
+        "text": "केन्या और युगांडा"
+      },
+      {
+        "key": "C",
+        "text": "नाइजीरिया और घाना"
+      },
+      {
+        "key": "D",
+        "text": "इथियोपिया और लाइबेरिया"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "लाइबेरिया को अमेरिका से आए मुक्त दासों ने बसाया था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F026"
+  },
+  {
+    "questionId": "WHI-CP007-Q027-HI",
+    "englishQuestionId": "WHI-CP007-Q027",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "अडोवा में इथियोपिया को किस सम्राट ने विजय दिलाई?",
+    "options": [
+      {
+        "key": "A",
+        "text": "मेनेलिक द्वितीय"
+      },
+      {
+        "key": "B",
+        "text": "हेल सेलासी"
+      },
+      {
+        "key": "C",
+        "text": "तेवोड्रोस द्वितीय"
+      },
+      {
+        "key": "D",
+        "text": "योहानेस चतुर्थ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "इस विजय ने इथियोपिया को अफ्रीकी स्वतंत्रता का प्रतीक बना दिया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F027"
+  },
+  {
+    "questionId": "WHI-CP007-Q028-HI",
+    "englishQuestionId": "WHI-CP007-Q028",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "कांगो फ्री स्टेट में जबरन श्रम से कौन-सी वस्तु एकत्र की जाती थी?",
+    "options": [
+      {
+        "key": "A",
+        "text": "चाय"
+      },
+      {
+        "key": "B",
+        "text": "कॉफी"
+      },
+      {
+        "key": "C",
+        "text": "रबर"
+      },
+      {
+        "key": "D",
+        "text": "कपास"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "क्रूरता की खबरों के बाद बेल्जियम ने 1908 में यह क्षेत्र ले लिया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F028"
+  },
+  {
+    "questionId": "WHI-CP007-Q029-HI",
+    "englishQuestionId": "WHI-CP007-Q029",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "माजी-माजी विद्रोह (1905–07) किस औपनिवेशिक शक्ति के विरुद्ध था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ब्रिटेन"
+      },
+      {
+        "key": "B",
+        "text": "फ्रांस"
+      },
+      {
+        "key": "C",
+        "text": "जर्मनी"
+      },
+      {
+        "key": "D",
+        "text": "बेल्जियम"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "यह जर्मन पूर्वी अफ्रीका (अब मुख्यतः तंजानिया) में हुआ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F029"
+  },
+  {
+    "questionId": "WHI-CP007-Q030-HI",
+    "englishQuestionId": "WHI-CP007-Q030",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘व्हाइट मैन्स बर्डन’ (श्वेत लोगों का भार) पद किसकी कविता से आया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "रुडयार्ड किपलिंग"
+      },
+      {
+        "key": "B",
+        "text": "लॉर्ड बायरन"
+      },
+      {
+        "key": "C",
+        "text": "विलियम वर्ड्सवर्थ"
+      },
+      {
+        "key": "D",
+        "text": "टी. एस. एलियट"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "उनका जन्म 1865 में बंबई में हुआ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F030"
+  },
+  {
+    "questionId": "WHI-CP007-Q031-HI",
+    "englishQuestionId": "WHI-CP007-Q031",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘साम्राज्यवाद, पूँजीवाद की चरम अवस्था’ पुस्तक किसने लिखी?",
+    "options": [
+      {
+        "key": "A",
+        "text": "कार्ल मार्क्स"
+      },
+      {
+        "key": "B",
+        "text": "स्टालिन"
+      },
+      {
+        "key": "C",
+        "text": "ट्रॉट्स्की"
+      },
+      {
+        "key": "D",
+        "text": "लेनिन"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "उन्होंने यह 1916 में लिखी।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F031"
+  },
+  {
+    "questionId": "WHI-CP007-Q032-HI",
+    "englishQuestionId": "WHI-CP007-Q032",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1898 में किस देश ने फिलीपींस, गुआम और प्यूर्टो रिको छोड़े?",
+    "options": [
+      {
+        "key": "A",
+        "text": "पुर्तगाल"
+      },
+      {
+        "key": "B",
+        "text": "स्पेन"
+      },
+      {
+        "key": "C",
+        "text": "फ्रांस"
+      },
+      {
+        "key": "D",
+        "text": "जर्मनी"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "वह अमेरिका से युद्ध हार गया था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F032"
+  },
+  {
+    "questionId": "WHI-CP007-Q033-HI",
+    "englishQuestionId": "WHI-CP007-Q033",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "फिलीपींस के किस राष्ट्रीय नायक को 1896 में स्पेन ने मृत्युदंड दिया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "जोस रिजाल"
+      },
+      {
+        "key": "B",
+        "text": "एमिलियो अगुइनाल्डो"
+      },
+      {
+        "key": "C",
+        "text": "फर्डिनेंड मार्कोस"
+      },
+      {
+        "key": "D",
+        "text": "आंद्रेस बोनिफासियो"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "वे चिकित्सक और उपन्यासकार थे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F033"
+  },
+  {
+    "questionId": "WHI-CP007-Q034-HI",
+    "englishQuestionId": "WHI-CP007-Q034",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘जनता के तीन सिद्धांत’ किसने दिए?",
+    "options": [
+      {
+        "key": "A",
+        "text": "माओ त्से-तुंग"
+      },
+      {
+        "key": "B",
+        "text": "हो ची मिन्ह"
+      },
+      {
+        "key": "C",
+        "text": "सुन यात-सेन"
+      },
+      {
+        "key": "D",
+        "text": "सुकर्णो"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ये राष्ट्रवाद, लोकतंत्र और जनता की आजीविका हैं।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F034"
+  },
+  {
+    "questionId": "WHI-CP007-Q035-HI",
+    "englishQuestionId": "WHI-CP007-Q035",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "गुओमिनदांग (कुओमिनतांग) दल किस देश में बना?",
+    "options": [
+      {
+        "key": "A",
+        "text": "जापान"
+      },
+      {
+        "key": "B",
+        "text": "चीन"
+      },
+      {
+        "key": "C",
+        "text": "वियतनाम"
+      },
+      {
+        "key": "D",
+        "text": "कोरिया"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "सुन यात-सेन के बाद च्यांग काई-शेक इसके नेता बने।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F035"
+  },
+  {
+    "questionId": "WHI-CP007-Q036-HI",
+    "englishQuestionId": "WHI-CP007-Q036",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1919 का चीन का चार मई आंदोलन किसके विरोध में शुरू हुआ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "अफीम का व्यापार"
+      },
+      {
+        "key": "B",
+        "text": "1937 का जापानी हमला"
+      },
+      {
+        "key": "C",
+        "text": "बॉक्सर विद्रोह"
+      },
+      {
+        "key": "D",
+        "text": "वर्साय की संधि"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "इस संधि ने शांदोंग के जर्मन अधिकार जापान को दे दिए।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F036"
+  },
+  {
+    "questionId": "WHI-CP007-Q037-HI",
+    "englishQuestionId": "WHI-CP007-Q037",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1868 से पहले जापान में वास्तविक सत्ता किसके पास थी?",
+    "options": [
+      {
+        "key": "A",
+        "text": "मेइजी सम्राट"
+      },
+      {
+        "key": "B",
+        "text": "छिंग सम्राट"
+      },
+      {
+        "key": "C",
+        "text": "मिंग सम्राट"
+      },
+      {
+        "key": "D",
+        "text": "तोकुगावा शोगुन"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "सम्राट क्योटो में रहते थे और उनके पास बहुत कम सत्ता थी।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F037"
+  },
+  {
+    "questionId": "WHI-CP007-Q038-HI",
+    "englishQuestionId": "WHI-CP007-Q038",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "जापान की राजधानी टोक्यो का पुराना नाम क्या था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "क्योटो"
+      },
+      {
+        "key": "B",
+        "text": "एदो"
+      },
+      {
+        "key": "C",
+        "text": "ओसाका"
+      },
+      {
+        "key": "D",
+        "text": "नारा"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "1868 में इसका नाम बदला गया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F038"
+  },
+  {
+    "questionId": "WHI-CP007-Q039-HI",
+    "englishQuestionId": "WHI-CP007-Q039",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1830 से अल्जीरिया पर किस देश का शासन रहा?",
+    "options": [
+      {
+        "key": "A",
+        "text": "इटली"
+      },
+      {
+        "key": "B",
+        "text": "स्पेन"
+      },
+      {
+        "key": "C",
+        "text": "फ्रांस"
+      },
+      {
+        "key": "D",
+        "text": "ब्रिटेन"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "फ्रांसीसी शासन 1962 तक चला।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F039"
+  },
+  {
+    "questionId": "WHI-CP007-Q040-HI",
+    "englishQuestionId": "WHI-CP007-Q040",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1911–12 में इटली ने लीबिया किससे लिया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "उस्मानी साम्राज्य"
+      },
+      {
+        "key": "B",
+        "text": "ब्रिटिश साम्राज्य"
+      },
+      {
+        "key": "C",
+        "text": "फ्रांसीसी साम्राज्य"
+      },
+      {
+        "key": "D",
+        "text": "स्पेनी साम्राज्य"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "बाद में उमर अल-मुख्तार ने लीबिया के प्रतिरोध का नेतृत्व किया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F040"
+  },
+  {
+    "questionId": "WHI-CP007-Q041-HI",
+    "englishQuestionId": "WHI-CP007-Q041",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1879 में इसांडलवाना में किसने ब्रिटिश सेना को हराया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "बोअर"
+      },
+      {
+        "key": "B",
+        "text": "जुलू"
+      },
+      {
+        "key": "C",
+        "text": "अशांति"
+      },
+      {
+        "key": "D",
+        "text": "माओरी"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "उनके राजा सेत्शवायो थे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F041"
+  },
+  {
+    "questionId": "WHI-CP007-Q042-HI",
+    "englishQuestionId": "WHI-CP007-Q042",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ऑस्ट्रेलिया की पहली ब्रिटिश बस्ती (1788) में अधिकतर कौन थे?",
+    "options": [
+      {
+        "key": "A",
+        "text": "किसान"
+      },
+      {
+        "key": "B",
+        "text": "सोना खोदने वाले"
+      },
+      {
+        "key": "C",
+        "text": "सैनिक"
+      },
+      {
+        "key": "D",
+        "text": "सजायाफ्ता कैदी"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "यह आज के सिडनी के पास बसी।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F042"
+  },
+  {
+    "questionId": "WHI-CP007-Q043-HI",
+    "englishQuestionId": "WHI-CP007-Q043",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ब्रिटिश शासन में बर्मा कब तक भारत का एक प्रांत रहा?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1937"
+      },
+      {
+        "key": "B",
+        "text": "1886"
+      },
+      {
+        "key": "C",
+        "text": "1948"
+      },
+      {
+        "key": "D",
+        "text": "1911"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "इसके बाद बर्मा अलग उपनिवेश बना।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F043"
+  },
+  {
+    "questionId": "WHI-CP007-Q044-HI",
+    "englishQuestionId": "WHI-CP007-Q044",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1819 में सिंगापुर को ब्रिटिश व्यापारिक केंद्र के रूप में किसने बसाया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "रॉबर्ट क्लाइव"
+      },
+      {
+        "key": "B",
+        "text": "सेसिल रोड्स"
+      },
+      {
+        "key": "C",
+        "text": "स्टैमफर्ड रैफल्स"
+      },
+      {
+        "key": "D",
+        "text": "जेम्स कुक"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "वे ईस्ट इंडिया कंपनी के अधिकारी थे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F044"
+  },
+  {
+    "questionId": "WHI-CP007-Q045-HI",
+    "englishQuestionId": "WHI-CP007-Q045",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "डच ईस्ट इंडिया कंपनी की स्थापना कब हुई?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1600"
+      },
+      {
+        "key": "B",
+        "text": "1498"
+      },
+      {
+        "key": "C",
+        "text": "1602"
+      },
+      {
+        "key": "D",
+        "text": "1664"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "अंग्रेजी कंपनी इससे दो वर्ष पुरानी थी।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F045"
+  },
+  {
+    "questionId": "WHI-CP007-Q046-HI",
+    "englishQuestionId": "WHI-CP007-Q046",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘प्रभाव क्षेत्र’ में किसी विदेशी शक्ति के पास क्या होता है?",
+    "options": [
+      {
+        "key": "A",
+        "text": "विशेष व्यापारिक अधिकार"
+      },
+      {
+        "key": "B",
+        "text": "पूर्ण स्वामित्व"
+      },
+      {
+        "key": "C",
+        "text": "कोई संपर्क नहीं"
+      },
+      {
+        "key": "D",
+        "text": "संयुक्त संसद"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "1890 के दशक में चीन ऐसे क्षेत्रों में बँट गया था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F046"
+  },
+  {
+    "questionId": "WHI-CP007-Q047-HI",
+    "englishQuestionId": "WHI-CP007-Q047",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1893 में राष्ट्रीय चुनावों में महिलाओं को मताधिकार देने वाला पहला देश कौन था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ब्रिटेन"
+      },
+      {
+        "key": "B",
+        "text": "अमेरिका"
+      },
+      {
+        "key": "C",
+        "text": "फ्रांस"
+      },
+      {
+        "key": "D",
+        "text": "न्यूजीलैंड"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ब्रिटेन ने 1918 में कुछ महिलाओं को और 1928 में सभी वयस्कों को मताधिकार दिया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F047"
+  },
+  {
+    "questionId": "WHI-CP007-Q048-HI",
+    "englishQuestionId": "WHI-CP007-Q048",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1898 में अमेरिका ने प्रशांत महासागर के किस द्वीप समूह को अपने में मिलाया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "फिजी"
+      },
+      {
+        "key": "B",
+        "text": "हवाई"
+      },
+      {
+        "key": "C",
+        "text": "समोआ"
+      },
+      {
+        "key": "D",
+        "text": "ताहिती"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "यह 1959 में अमेरिका का 50वाँ राज्य बना।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F048"
+  },
+  {
+    "questionId": "WHI-CP007-Q049-HI",
+    "englishQuestionId": "WHI-CP007-Q049",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1871 में लापता खोजी लिविंगस्टन को टांगानिका झील के पास किसने खोजा?",
+    "options": [
+      {
+        "key": "A",
+        "text": "हेनरी स्टेनली"
+      },
+      {
+        "key": "B",
+        "text": "रिचर्ड बर्टन"
+      },
+      {
+        "key": "C",
+        "text": "सेसिल रोड्स"
+      },
+      {
+        "key": "D",
+        "text": "मुंगो पार्क"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "वे पत्रकार थे और बाद में कांगो में लियोपोल्ड द्वितीय के लिए काम किया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F049"
+  },
+  {
+    "questionId": "WHI-CP007-Q050-HI",
+    "englishQuestionId": "WHI-CP007-Q050",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1898 की फशोदा घटना से कौन-सी दो शक्तियाँ युद्ध के निकट पहुँचीं?",
+    "options": [
+      {
+        "key": "A",
+        "text": "जर्मनी और फ्रांस"
+      },
+      {
+        "key": "B",
+        "text": "ब्रिटेन और रूस"
+      },
+      {
+        "key": "C",
+        "text": "ब्रिटेन और फ्रांस"
+      },
+      {
+        "key": "D",
+        "text": "इटली और तुर्की"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "फशोदा सूडान में श्वेत नील पर था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F050"
+  },
+  {
+    "questionId": "WHI-CP007-Q051-HI",
+    "englishQuestionId": "WHI-CP007-Q051",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1839 में कैंटन में ब्रिटिश अफीम किस चीनी अधिकारी ने नष्ट करवाई?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ली होंगजांग"
+      },
+      {
+        "key": "B",
+        "text": "लिन जेशू"
+      },
+      {
+        "key": "C",
+        "text": "युआन शिकाई"
+      },
+      {
+        "key": "D",
+        "text": "जेंग गुओफान"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "इसी कार्रवाई से प्रथम अफीम युद्ध छिड़ा।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F051"
+  },
+  {
+    "questionId": "WHI-CP007-Q052-HI",
+    "englishQuestionId": "WHI-CP007-Q052",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1916 के साइक्स-पिको समझौते ने ब्रिटेन और फ्रांस के बीच कौन-से क्षेत्र गुप्त रूप से बाँटे?",
+    "options": [
+      {
+        "key": "A",
+        "text": "जर्मन अफ्रीकी उपनिवेश"
+      },
+      {
+        "key": "B",
+        "text": "चीनी बंदरगाह"
+      },
+      {
+        "key": "C",
+        "text": "बाल्कन राज्य"
+      },
+      {
+        "key": "D",
+        "text": "उस्मानी अरब क्षेत्र"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "1917 की क्रांति के बाद रूस ने इसे सार्वजनिक किया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F052"
+  },
+  {
+    "questionId": "WHI-CP007-Q053-HI",
+    "englishQuestionId": "WHI-CP007-Q053",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1917 की किस घोषणा ने फिलिस्तीन में यहूदियों के राष्ट्रीय घर का समर्थन किया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "काहिरा घोषणा"
+      },
+      {
+        "key": "B",
+        "text": "मुनरो घोषणा"
+      },
+      {
+        "key": "C",
+        "text": "पॉट्सडैम घोषणा"
+      },
+      {
+        "key": "D",
+        "text": "बाल्फोर घोषणा"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "यह ब्रिटिश विदेश मंत्री का एक पत्र था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F053"
+  },
+  {
+    "questionId": "WHI-CP007-Q054-HI",
+    "englishQuestionId": "WHI-CP007-Q054",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1907 के आंग्ल-रूसी समझौते ने किस देश को प्रभाव क्षेत्रों में बाँटा?",
+    "options": [
+      {
+        "key": "A",
+        "text": "चीन"
+      },
+      {
+        "key": "B",
+        "text": "फारस (ईरान)"
+      },
+      {
+        "key": "C",
+        "text": "तुर्की"
+      },
+      {
+        "key": "D",
+        "text": "अफगानिस्तान"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "उत्तर रूस के और दक्षिण-पूर्व ब्रिटेन के हिस्से आया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F054"
+  },
+  {
+    "questionId": "WHI-CP007-Q055-HI",
+    "englishQuestionId": "WHI-CP007-Q055",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "इन घटनाओं का सही क्रम कौन-सा है?",
+    "options": [
+      {
+        "key": "A",
+        "text": "मेइजी पुनर्स्थापना → प्रथम अफीम युद्ध → बॉक्सर विद्रोह → बर्लिन सम्मेलन"
+      },
+      {
+        "key": "B",
+        "text": "बर्लिन सम्मेलन → प्रथम अफीम युद्ध → मेइजी पुनर्स्थापना → बॉक्सर विद्रोह"
+      },
+      {
+        "key": "C",
+        "text": "प्रथम अफीम युद्ध → मेइजी पुनर्स्थापना → बर्लिन सम्मेलन → बॉक्सर विद्रोह"
+      },
+      {
+        "key": "D",
+        "text": "प्रथम अफीम युद्ध → बर्लिन सम्मेलन → मेइजी पुनर्स्थापना → बॉक्सर विद्रोह"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ये 1839, 1868, 1884 और 1899 में शुरू हुईं।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F055"
+  },
+  {
+    "questionId": "WHI-CP007-Q056-HI",
+    "englishQuestionId": "WHI-CP007-Q056",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "कांगो में लियोपोल्ड के शासन की क्रूरता उजागर करने में किस पत्रकार ने सहायता की?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ई. डी. मोरेल"
+      },
+      {
+        "key": "B",
+        "text": "हेनरी स्टेनली"
+      },
+      {
+        "key": "C",
+        "text": "रुडयार्ड किपलिंग"
+      },
+      {
+        "key": "D",
+        "text": "विंस्टन चर्चिल"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "उन्होंने 1904 में कांगो सुधार संघ शुरू किया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F056"
+  },
+  {
+    "questionId": "WHI-CP007-Q057-HI",
+    "englishQuestionId": "WHI-CP007-Q057",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "महदी ने मिस्री और ब्रिटिश शासन के विरुद्ध कहाँ विद्रोह का नेतृत्व किया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "लीबिया"
+      },
+      {
+        "key": "B",
+        "text": "सूडान"
+      },
+      {
+        "key": "C",
+        "text": "मोरक्को"
+      },
+      {
+        "key": "D",
+        "text": "सोमालिया"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "उनकी सेना ने 1885 में खार्तूम में जनरल गॉर्डन को मार डाला।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F057"
+  },
+  {
+    "questionId": "WHI-CP007-Q058-HI",
+    "englishQuestionId": "WHI-CP007-Q058",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1905 और 1911 के मोरक्को संकटों में कौन-सी दो शक्तियाँ टकराईं?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ब्रिटेन और स्पेन"
+      },
+      {
+        "key": "B",
+        "text": "इटली और तुर्की"
+      },
+      {
+        "key": "C",
+        "text": "रूस और ऑस्ट्रिया"
+      },
+      {
+        "key": "D",
+        "text": "फ्रांस और जर्मनी"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "इन संकटों से ब्रिटेन और फ्रांस निकट आए।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F058"
+  },
+  {
+    "questionId": "WHI-CP007-Q059-HI",
+    "englishQuestionId": "WHI-CP007-Q059",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1934–35 में चीनी साम्यवादियों के ‘लॉन्ग मार्च’ का नेतृत्व किसने किया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "माओ त्से-तुंग"
+      },
+      {
+        "key": "B",
+        "text": "सुन यात-सेन"
+      },
+      {
+        "key": "C",
+        "text": "च्यांग काई-शेक"
+      },
+      {
+        "key": "D",
+        "text": "पुयी"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "लाल सेना लगभग 6,000 मील चलकर येनान पहुँची।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F059"
+  },
+  {
+    "questionId": "WHI-CP007-Q060-HI",
+    "englishQuestionId": "WHI-CP007-Q060",
+    "checkpointId": "WHI-001-CP007",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "‘कल्चर सिस्टम’ में डच शासक जावा के किसानों से क्या उगवाते थे?",
+    "options": [
+      {
+        "key": "A",
+        "text": "केवल चावल"
+      },
+      {
+        "key": "B",
+        "text": "अफीम"
+      },
+      {
+        "key": "C",
+        "text": "निर्यात की फसलें"
+      },
+      {
+        "key": "D",
+        "text": "केवल रबर के पेड़"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "कॉफी, गन्ना और नील मुख्य फसलें थीं।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F060"
+  }
+]

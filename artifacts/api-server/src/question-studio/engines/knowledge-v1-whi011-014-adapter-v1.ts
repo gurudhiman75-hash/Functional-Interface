@@ -2,6 +2,18 @@ import { deterministicShuffle } from "../../knowledge-v1/deterministic";
 import cp006En from "../../knowledge-v1/world-history-cp006-en-v2.json";
 import cp006Hi from "../../knowledge-v1/world-history-cp006-hi-v2.json";
 import cp006Pa from "../../knowledge-v1/world-history-cp006-pa-v2.json";
+import cp007En from "../../knowledge-v1/world-history-cp007-en-v2.json";
+import cp007Hi from "../../knowledge-v1/world-history-cp007-hi-v2.json";
+import cp007Pa from "../../knowledge-v1/world-history-cp007-pa-v2.json";
+import cp008En from "../../knowledge-v1/world-history-cp008-en-v2.json";
+import cp008Hi from "../../knowledge-v1/world-history-cp008-hi-v2.json";
+import cp008Pa from "../../knowledge-v1/world-history-cp008-pa-v2.json";
+import cp009En from "../../knowledge-v1/world-history-cp009-en-v1.json";
+import cp009Hi from "../../knowledge-v1/world-history-cp009-hi-v1.json";
+import cp009Pa from "../../knowledge-v1/world-history-cp009-pa-v1.json";
+import cp010En from "../../knowledge-v1/world-history-cp010-en-v1.json";
+import cp010Hi from "../../knowledge-v1/world-history-cp010-hi-v1.json";
+import cp010Pa from "../../knowledge-v1/world-history-cp010-pa-v1.json";
 import cp011En from "../../knowledge-v1/world-history-cp011-en-v1.json";
 import cp011Hi from "../../knowledge-v1/world-history-cp011-hi-v1.json";
 import cp011Pa from "../../knowledge-v1/world-history-cp011-pa-v1.json";
@@ -73,6 +85,10 @@ type Question = {
 
 const checkpointSpecs: readonly Checkpoint[] = [
   { cp: "006", title: "Nationalism in Europe and the American Civil War", en: cp006En, hi: cp006Hi, pa: cp006Pa },
+  { cp: "007", title: "Imperialism in Africa and Asia", en: cp007En, hi: cp007Hi, pa: cp007Pa },
+  { cp: "008", title: "First World War and the Russian Revolution", en: cp008En, hi: cp008Hi, pa: cp008Pa },
+  { cp: "009", title: "Interwar Years and the Rise of Dictators", en: cp009En, hi: cp009Hi, pa: cp009Pa },
+  { cp: "010", title: "Second World War", en: cp010En, hi: cp010Hi, pa: cp010Pa },
   { cp: "011", title: "United Nations and Post-war Institutions", en: cp011En, hi: cp011Hi, pa: cp011Pa },
   { cp: "012", title: "Decolonization in Asia and the Middle East", en: cp012En, hi: cp012Hi, pa: cp012Pa },
   { cp: "013", title: "Decolonization in Africa", en: cp013En, hi: cp013Hi, pa: cp013Pa },

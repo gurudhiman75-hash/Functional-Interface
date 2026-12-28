@@ -4254,5 +4254,1989 @@
    ],
    "explanation": "ਇਸ ਨਾਲ ਕਈ ਬੇਜ਼ਮੀਨੇ ਪੇਂਡੂ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਚਲੇ ਗਏ।"
   }
+ },
+ "WHI-CP009-Q001": {
+  "en": {
+   "stem": "Who wrote ‘Mein Kampf’?",
+   "options": [
+    "Adolf Hitler",
+    "Benito Mussolini",
+    "Karl Marx",
+    "Joseph Goebbels"
+   ],
+   "explanation": "He wrote it in prison after the failed Munich revolt of 1923."
+  },
+  "hi": {
+   "stem": "‘माइन काम्फ’ किसने लिखी?",
+   "options": [
+    "एडॉल्फ हिटलर",
+    "बेनिटो मुसोलिनी",
+    "कार्ल मार्क्स",
+    "जोसेफ गोएबल्स"
+   ],
+   "explanation": "1923 के विफल म्यूनिख विद्रोह के बाद उसने इसे जेल में लिखा।"
+  },
+  "pa": {
+   "stem": "‘ਮਾਈਨ ਕਾਂਫ’ ਕਿਸ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਅਡੋਲਫ਼ ਹਿਟਲਰ",
+    "ਬੇਨੀਤੋ ਮੁਸੋਲਿਨੀ",
+    "ਕਾਰਲ ਮਾਰਕਸ",
+    "ਜੋਸਫ਼ ਗੋਇਬਲਜ਼"
+   ],
+   "explanation": "1923 ਦੀ ਨਾਕਾਮ ਮਿਊਨਿਖ ਬਗ਼ਾਵਤ ਤੋਂ ਬਾਅਦ ਉਸ ਨੇ ਇਹ ਜੇਲ੍ਹ ਵਿੱਚ ਲਿਖੀ।"
+  }
+ },
+ "WHI-CP009-Q003": {
+  "en": {
+   "stem": "The Wall Street crash of October 1929 took place in which city?",
+   "options": [
+    "London",
+    "Berlin",
+    "New York",
+    "Chicago"
+   ],
+   "explanation": "It started the Great Depression."
+  },
+  "hi": {
+   "stem": "अक्टूबर 1929 की वॉल स्ट्रीट गिरावट किस शहर में हुई?",
+   "options": [
+    "लंदन",
+    "बर्लिन",
+    "न्यूयॉर्क",
+    "शिकागो"
+   ],
+   "explanation": "इससे महामंदी शुरू हुई।"
+  },
+  "pa": {
+   "stem": "ਅਕਤੂਬਰ 1929 ਦੀ ਵਾਲ ਸਟ੍ਰੀਟ ਗਿਰਾਵਟ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਆਈ?",
+   "options": [
+    "ਲੰਡਨ",
+    "ਬਰਲਿਨ",
+    "ਨਿਊਯਾਰਕ",
+    "ਸ਼ਿਕਾਗੋ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਮਹਾਂਮੰਦੀ ਸ਼ੁਰੂ ਹੋਈ।"
+  }
+ },
+ "WHI-CP009-Q005": {
+  "en": {
+   "stem": "Which US President started the ‘New Deal’ to fight the Great Depression?",
+   "options": [
+    "Franklin D. Roosevelt",
+    "Herbert Hoover",
+    "Woodrow Wilson",
+    "Harry Truman"
+   ],
+   "explanation": "He took office in 1933."
+  },
+  "hi": {
+   "stem": "महामंदी से निपटने के लिए ‘न्यू डील’ किस अमेरिकी राष्ट्रपति ने शुरू की?",
+   "options": [
+    "फ्रैंकलिन डी. रूजवेल्ट",
+    "हर्बर्ट हूवर",
+    "वुडरो विल्सन",
+    "हैरी ट्रूमैन"
+   ],
+   "explanation": "उन्होंने 1933 में पद संभाला।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਂਮੰਦੀ ਨਾਲ ਨਜਿੱਠਣ ਲਈ ‘ਨਿਊ ਡੀਲ’ ਕਿਸ ਅਮਰੀਕੀ ਰਾਸ਼ਟਰਪਤੀ ਨੇ ਸ਼ੁਰੂ ਕੀਤੀ?",
+   "options": [
+    "ਫਰੈਂਕਲਿਨ ਡੀ. ਰੂਜ਼ਵੈਲਟ",
+    "ਹਰਬਰਟ ਹੂਵਰ",
+    "ਵੁਡਰੋ ਵਿਲਸਨ",
+    "ਹੈਰੀ ਟਰੂਮੈਨ"
+   ],
+   "explanation": "ਉਸ ਨੇ 1933 ਵਿੱਚ ਅਹੁਦਾ ਸੰਭਾਲਿਆ।"
+  }
+ },
+ "WHI-CP009-Q006": {
+  "en": {
+   "stem": "‘Il Duce’ was the title used by",
+   "options": [
+    "Adolf Hitler",
+    "Benito Mussolini",
+    "Francisco Franco",
+    "Joseph Stalin"
+   ],
+   "explanation": "It means ‘the leader’ in Italian. Hitler was called ‘Führer’."
+  },
+  "hi": {
+   "stem": "‘इल दूचे’ उपाधि किसकी थी?",
+   "options": [
+    "एडॉल्फ हिटलर",
+    "बेनिटो मुसोलिनी",
+    "फ्रांसिस्को फ्रैंको",
+    "जोसेफ स्टालिन"
+   ],
+   "explanation": "इतालवी में इसका अर्थ ‘नेता’ है। हिटलर को ‘फ्यूरर’ कहा जाता था।"
+  },
+  "pa": {
+   "stem": "‘ਇਲ ਦੂਚੇ’ ਖ਼ਿਤਾਬ ਕਿਸ ਦਾ ਸੀ?",
+   "options": [
+    "ਅਡੋਲਫ਼ ਹਿਟਲਰ",
+    "ਬੇਨੀਤੋ ਮੁਸੋਲਿਨੀ",
+    "ਫਰਾਂਸਿਸਕੋ ਫ਼ਰਾਂਕੋ",
+    "ਜੋਸਫ਼ ਸਟਾਲਿਨ"
+   ],
+   "explanation": "ਇਤਾਲਵੀ ਵਿੱਚ ਇਸ ਦਾ ਅਰਥ ‘ਆਗੂ’ ਹੈ। ਹਿਟਲਰ ਨੂੰ ‘ਫਿਊਰਰ’ ਕਿਹਾ ਜਾਂਦਾ ਸੀ।"
+  }
+ },
+ "WHI-CP009-Q012": {
+  "en": {
+   "stem": "Who was Hitler’s minister of propaganda?",
+   "options": [
+    "Heinrich Himmler",
+    "Hermann Göring",
+    "Rudolf Hess",
+    "Joseph Goebbels"
+   ],
+   "explanation": "He controlled the press, radio and films."
+  },
+  "hi": {
+   "stem": "हिटलर का प्रचार मंत्री कौन था?",
+   "options": [
+    "हेनरिक हिमलर",
+    "हरमन गोरिंग",
+    "रुडोल्फ हेस",
+    "जोसेफ गोएबल्स"
+   ],
+   "explanation": "अखबार, रेडियो और फिल्में उसके नियंत्रण में थीं।"
+  },
+  "pa": {
+   "stem": "ਹਿਟਲਰ ਦਾ ਪ੍ਰਚਾਰ ਮੰਤਰੀ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਹੈਨਰਿਕ ਹਿਮਲਰ",
+    "ਹਰਮਨ ਗੋਰਿੰਗ",
+    "ਰੁਡੋਲਫ਼ ਹੈੱਸ",
+    "ਜੋਸਫ਼ ਗੋਇਬਲਜ਼"
+   ],
+   "explanation": "ਅਖ਼ਬਾਰ, ਰੇਡੀਓ ਅਤੇ ਫ਼ਿਲਮਾਂ ਉਸ ਦੇ ਕੰਟਰੋਲ ਵਿੱਚ ਸਨ।"
+  }
+ },
+ "WHI-CP009-Q013": {
+  "en": {
+   "stem": "The secret State police of Nazi Germany was the",
+   "options": [
+    "Gestapo",
+    "KGB",
+    "Cheka",
+    "Stasi"
+   ],
+   "explanation": "The KGB and the Cheka were Soviet bodies."
+  },
+  "hi": {
+   "stem": "नाजी जर्मनी की गुप्त राज्य पुलिस क्या कहलाती थी?",
+   "options": [
+    "गेस्टापो",
+    "केजीबी",
+    "चेका",
+    "स्टासी"
+   ],
+   "explanation": "केजीबी और चेका सोवियत संस्थाएँ थीं।"
+  },
+  "pa": {
+   "stem": "ਨਾਜ਼ੀ ਜਰਮਨੀ ਦੀ ਗੁਪਤ ਪੁਲਿਸ ਕੀ ਕਹਾਉਂਦੀ ਸੀ?",
+   "options": [
+    "ਗੈਸਟਾਪੋ",
+    "ਕੇਜੀਬੀ",
+    "ਚੇਕਾ",
+    "ਸਟਾਸੀ"
+   ],
+   "explanation": "ਕੇਜੀਬੀ ਅਤੇ ਚੇਕਾ ਸੋਵੀਅਤ ਸੰਸਥਾਵਾਂ ਸਨ।"
+  }
+ },
+ "WHI-CP009-Q014": {
+  "en": {
+   "stem": "Which laws of 1935 took away the citizenship of German Jews?",
+   "options": [
+    "Munich Laws",
+    "Nuremberg Laws",
+    "Weimar Laws",
+    "Berlin Laws"
+   ],
+   "explanation": "They also banned marriage between Jews and other Germans."
+  },
+  "hi": {
+   "stem": "1935 के किन कानूनों ने जर्मन यहूदियों की नागरिकता छीनी?",
+   "options": [
+    "म्यूनिख कानून",
+    "न्यूरेमबर्ग कानून",
+    "वाइमर कानून",
+    "बर्लिन कानून"
+   ],
+   "explanation": "इनसे यहूदियों और अन्य जर्मनों के विवाह पर भी रोक लगी।"
+  },
+  "pa": {
+   "stem": "1935 ਦੇ ਕਿਹੜੇ ਕਾਨੂੰਨਾਂ ਨੇ ਜਰਮਨ ਯਹੂਦੀਆਂ ਦੀ ਨਾਗਰਿਕਤਾ ਖੋਹੀ?",
+   "options": [
+    "ਮਿਊਨਿਖ ਕਾਨੂੰਨ",
+    "ਨੂਰਨਬਰਗ ਕਾਨੂੰਨ",
+    "ਵਾਈਮਰ ਕਾਨੂੰਨ",
+    "ਬਰਲਿਨ ਕਾਨੂੰਨ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਨਾਲ ਯਹੂਦੀਆਂ ਅਤੇ ਹੋਰ ਜਰਮਨਾਂ ਦੇ ਵਿਆਹ ਉੱਤੇ ਵੀ ਰੋਕ ਲੱਗੀ।"
+  }
+ },
+ "WHI-CP009-Q015": {
+  "en": {
+   "stem": "Adolf Hitler was born in",
+   "options": [
+    "Germany",
+    "Poland",
+    "Austria",
+    "Hungary"
+   ],
+   "explanation": "He was born at Braunau in 1889 and became a German citizen in 1932."
+  },
+  "hi": {
+   "stem": "एडॉल्फ हिटलर का जन्म किस देश में हुआ?",
+   "options": [
+    "जर्मनी",
+    "पोलैंड",
+    "ऑस्ट्रिया",
+    "हंगरी"
+   ],
+   "explanation": "उसका जन्म 1889 में ब्राउनाउ में हुआ और वह 1932 में जर्मन नागरिक बना।"
+  },
+  "pa": {
+   "stem": "ਅਡੋਲਫ਼ ਹਿਟਲਰ ਦਾ ਜਨਮ ਕਿਸ ਦੇਸ਼ ਵਿੱਚ ਹੋਇਆ?",
+   "options": [
+    "ਜਰਮਨੀ",
+    "ਪੋਲੈਂਡ",
+    "ਆਸਟਰੀਆ",
+    "ਹੰਗਰੀ"
+   ],
+   "explanation": "ਉਸ ਦਾ ਜਨਮ 1889 ਵਿੱਚ ਬਰਾਊਨਾਊ ਵਿੱਚ ਹੋਇਆ ਅਤੇ ਉਹ 1932 ਵਿੱਚ ਜਰਮਨ ਨਾਗਰਿਕ ਬਣਿਆ।"
+  }
+ },
+ "WHI-CP009-Q016": {
+  "en": {
+   "stem": "Which Black American athlete won four gold medals at the Berlin Olympics of 1936?",
+   "options": [
+    "Carl Lewis",
+    "Usain Bolt",
+    "Muhammad Ali",
+    "Jesse Owens"
+   ],
+   "explanation": "His success hurt the Nazi idea of racial superiority."
+  },
+  "hi": {
+   "stem": "1936 के बर्लिन ओलंपिक में किस अश्वेत अमेरिकी खिलाड़ी ने चार स्वर्ण पदक जीते?",
+   "options": [
+    "कार्ल लुईस",
+    "उसैन बोल्ट",
+    "मुहम्मद अली",
+    "जेसी ओवेन्स"
+   ],
+   "explanation": "उनकी सफलता ने नाजियों के नस्ली श्रेष्ठता के दावे को झुठलाया।"
+  },
+  "pa": {
+   "stem": "1936 ਦੀਆਂ ਬਰਲਿਨ ਓਲੰਪਿਕ ਵਿੱਚ ਕਿਸ ਕਾਲੇ ਅਮਰੀਕੀ ਖਿਡਾਰੀ ਨੇ ਚਾਰ ਸੋਨ ਤਗ਼ਮੇ ਜਿੱਤੇ?",
+   "options": [
+    "ਕਾਰਲ ਲੂਈਸ",
+    "ਉਸੈਨ ਬੋਲਟ",
+    "ਮੁਹੰਮਦ ਅਲੀ",
+    "ਜੈਸੀ ਓਵਨਜ਼"
+   ],
+   "explanation": "ਉਸ ਦੀ ਜਿੱਤ ਨੇ ਨਾਜ਼ੀਆਂ ਦੇ ਨਸਲੀ ਉੱਚਤਾ ਦੇ ਦਾਅਵੇ ਨੂੰ ਝੁਠਲਾਇਆ।"
+  }
+ },
+ "WHI-CP009-Q022": {
+  "en": {
+   "stem": "The Locarno Treaties of 1925 confirmed Germany’s western borders with",
+   "options": [
+    "Poland and Russia",
+    "France and Belgium",
+    "Italy and Austria",
+    "Denmark and Norway"
+   ],
+   "explanation": "Germany joined the League of Nations in 1926."
+  },
+  "hi": {
+   "stem": "1925 की लोकार्नो संधियों ने जर्मनी की किन देशों से लगी पश्चिमी सीमाओं की पुष्टि की?",
+   "options": [
+    "पोलैंड और रूस",
+    "फ्रांस और बेल्जियम",
+    "इटली और ऑस्ट्रिया",
+    "डेनमार्क और नॉर्वे"
+   ],
+   "explanation": "जर्मनी 1926 में राष्ट्र संघ में शामिल हुआ।"
+  },
+  "pa": {
+   "stem": "1925 ਦੀਆਂ ਲੋਕਾਰਨੋ ਸੰਧੀਆਂ ਨੇ ਜਰਮਨੀ ਦੀਆਂ ਕਿਹੜੇ ਦੇਸ਼ਾਂ ਨਾਲ ਲੱਗਦੀਆਂ ਪੱਛਮੀ ਹੱਦਾਂ ਪੱਕੀਆਂ ਕੀਤੀਆਂ?",
+   "options": [
+    "ਪੋਲੈਂਡ ਅਤੇ ਰੂਸ",
+    "ਫ਼ਰਾਂਸ ਅਤੇ ਬੈਲਜੀਅਮ",
+    "ਇਟਲੀ ਅਤੇ ਆਸਟਰੀਆ",
+    "ਡੈਨਮਾਰਕ ਅਤੇ ਨਾਰਵੇ"
+   ],
+   "explanation": "ਜਰਮਨੀ 1926 ਵਿੱਚ ਰਾਸ਼ਟਰ ਸੰਘ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਇਆ।"
+  }
+ },
+ "WHI-CP009-Q024": {
+  "en": {
+   "stem": "Which pact of 1928 asked nations to give up war as a tool of policy?",
+   "options": [
+    "Warsaw Pact",
+    "Tripartite Pact",
+    "Anti-Comintern Pact",
+    "Kellogg–Briand Pact"
+   ],
+   "explanation": "It was named after the American and French foreign ministers."
+  },
+  "hi": {
+   "stem": "1928 के किस समझौते में राष्ट्रों से युद्ध को नीति का साधन न बनाने को कहा गया?",
+   "options": [
+    "वारसॉ संधि",
+    "त्रिपक्षीय समझौता",
+    "कॉमिन्टर्न विरोधी समझौता",
+    "केलॉग-ब्रियां समझौता"
+   ],
+   "explanation": "इसका नाम अमेरिकी और फ्रांसीसी विदेश मंत्रियों के नाम पर है।"
+  },
+  "pa": {
+   "stem": "1928 ਦੇ ਕਿਸ ਸਮਝੌਤੇ ਵਿੱਚ ਦੇਸ਼ਾਂ ਨੂੰ ਜੰਗ ਨੂੰ ਨੀਤੀ ਦਾ ਸਾਧਨ ਨਾ ਬਣਾਉਣ ਲਈ ਕਿਹਾ ਗਿਆ?",
+   "options": [
+    "ਵਾਰਸਾ ਸੰਧੀ",
+    "ਤਿੰਨ-ਧਿਰੀ ਸਮਝੌਤਾ",
+    "ਕੌਮਿਨਟਰਨ ਵਿਰੋਧੀ ਸਮਝੌਤਾ",
+    "ਕੈਲੌਗ-ਬਰੀਆਂ ਸਮਝੌਤਾ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਨਾਂ ਅਮਰੀਕੀ ਅਤੇ ਫ਼ਰਾਂਸੀਸੀ ਵਿਦੇਸ਼ ਮੰਤਰੀਆਂ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ "WHI-CP009-Q026": {
+  "en": {
+   "stem": "The attack on Jewish homes and shops in Germany in November 1938 is called",
+   "options": [
+    "Anschluss",
+    "Kristallnacht",
+    "Blitzkrieg",
+    "Lebensraum"
+   ],
+   "explanation": "The name means ‘Night of Broken Glass’."
+  },
+  "hi": {
+   "stem": "नवंबर 1938 में जर्मनी में यहूदी घरों और दुकानों पर हुए हमले को क्या कहते हैं?",
+   "options": [
+    "आंशलुस",
+    "क्रिस्टालनाख्त",
+    "ब्लिट्जक्रीग",
+    "लेबेन्सराउम"
+   ],
+   "explanation": "इसका अर्थ है ‘टूटे काँच की रात’।"
+  },
+  "pa": {
+   "stem": "ਨਵੰਬਰ 1938 ਵਿੱਚ ਜਰਮਨੀ ਵਿੱਚ ਯਹੂਦੀ ਘਰਾਂ ਅਤੇ ਦੁਕਾਨਾਂ ਉੱਤੇ ਹੋਏ ਹਮਲੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਆਨਸ਼ਲੁਸ",
+    "ਕ੍ਰਿਸਟਾਲਨਾਖ਼ਤ",
+    "ਬਲਿਟਜ਼ਕ੍ਰੀਗ",
+    "ਲੇਬੈਂਸਰਾਊਮ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਅਰਥ ਹੈ ‘ਟੁੱਟੇ ਕੱਚ ਦੀ ਰਾਤ’।"
+  }
+ },
+ "WHI-CP009-Q028": {
+  "en": {
+   "stem": "Which treaty of 1929 made Vatican City an independent State?",
+   "options": [
+    "Treaty of Rome",
+    "Locarno Treaty",
+    "Treaty of Lausanne",
+    "Lateran Treaty"
+   ],
+   "explanation": "Mussolini’s government signed it with the Pope."
+  },
+  "hi": {
+   "stem": "1929 की किस संधि से वेटिकन सिटी स्वतंत्र राज्य बना?",
+   "options": [
+    "रोम की संधि",
+    "लोकार्नो संधि",
+    "लोजान की संधि",
+    "लैटरन संधि"
+   ],
+   "explanation": "यह मुसोलिनी की सरकार और पोप के बीच हुई।"
+  },
+  "pa": {
+   "stem": "1929 ਦੀ ਕਿਸ ਸੰਧੀ ਨਾਲ ਵੈਟੀਕਨ ਸਿਟੀ ਆਜ਼ਾਦ ਰਾਜ ਬਣਿਆ?",
+   "options": [
+    "ਰੋਮ ਦੀ ਸੰਧੀ",
+    "ਲੋਕਾਰਨੋ ਸੰਧੀ",
+    "ਲੋਜ਼ਾਨ ਦੀ ਸੰਧੀ",
+    "ਲੈਟਰਨ ਸੰਧੀ"
+   ],
+   "explanation": "ਇਹ ਮੁਸੋਲਿਨੀ ਦੀ ਸਰਕਾਰ ਅਤੇ ਪੋਪ ਵਿਚਕਾਰ ਹੋਈ।"
+  }
+ },
+ "WHI-CP009-Q029": {
+  "en": {
+   "stem": "The first Nazi concentration camp, opened in 1933, was at",
+   "options": [
+    "Dachau",
+    "Auschwitz",
+    "Treblinka",
+    "Warsaw"
+   ],
+   "explanation": "It is near Munich in Germany."
+  },
+  "hi": {
+   "stem": "1933 में खुला पहला नाजी यातना शिविर कहाँ था?",
+   "options": [
+    "डखाऊ",
+    "आउशवित्ज",
+    "ट्रेबलिंका",
+    "वारसॉ"
+   ],
+   "explanation": "यह जर्मनी में म्यूनिख के पास है।"
+  },
+  "pa": {
+   "stem": "1933 ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ ਪਹਿਲਾ ਨਾਜ਼ੀ ਤਸੀਹਾ ਕੈਂਪ ਕਿੱਥੇ ਸੀ?",
+   "options": [
+    "ਡਾਖ਼ਾਊ",
+    "ਆਸ਼ਵਿਟਜ਼",
+    "ਟ੍ਰੈਬਲਿੰਕਾ",
+    "ਵਾਰਸਾ"
+   ],
+   "explanation": "ਇਹ ਜਰਮਨੀ ਵਿੱਚ ਮਿਊਨਿਖ ਨੇੜੇ ਹੈ।"
+  }
+ },
+ "WHI-CP009-Q036": {
+  "en": {
+   "stem": "In the ‘Night of the Long Knives’ (1934), Hitler had the leaders of which body killed?",
+   "options": [
+    "SS",
+    "Gestapo",
+    "Reichstag police",
+    "SA (Brown Shirts)"
+   ],
+   "explanation": "Ernst Röhm, the SA chief, was among them."
+  },
+  "hi": {
+   "stem": "‘लंबे चाकुओं की रात’ (1934) में हिटलर ने किस संगठन के नेताओं को मरवाया?",
+   "options": [
+    "एसएस",
+    "गेस्टापो",
+    "राइखस्टाग पुलिस",
+    "एसए (भूरी कुर्ती)"
+   ],
+   "explanation": "इनमें एसए प्रमुख अर्न्स्ट रोह्म भी था।"
+  },
+  "pa": {
+   "stem": "‘ਲੰਮੇ ਚਾਕੂਆਂ ਦੀ ਰਾਤ’ (1934) ਵਿੱਚ ਹਿਟਲਰ ਨੇ ਕਿਸ ਜਥੇਬੰਦੀ ਦੇ ਆਗੂ ਮਰਵਾਏ?",
+   "options": [
+    "ਐੱਸਐੱਸ",
+    "ਗੈਸਟਾਪੋ",
+    "ਰਾਈਖਸਟਾਗ ਪੁਲਿਸ",
+    "ਐੱਸਏ (ਭੂਰੀਆਂ ਕਮੀਜ਼ਾਂ)"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚ ਐੱਸਏ ਮੁਖੀ ਅਰਨਸਟ ਰੋਮ ਵੀ ਸੀ।"
+  }
+ },
+ "WHI-CP009-Q040": {
+  "en": {
+   "stem": "Who was the first President of the Weimar Republic?",
+   "options": [
+    "Paul von Hindenburg",
+    "Gustav Stresemann",
+    "Adolf Hitler",
+    "Friedrich Ebert"
+   ],
+   "explanation": "He held office from 1919 to 1925."
+  },
+  "hi": {
+   "stem": "वाइमर गणराज्य के पहले राष्ट्रपति कौन थे?",
+   "options": [
+    "पॉल वॉन हिंडनबर्ग",
+    "गुस्ताव स्ट्रेसेमन",
+    "एडॉल्फ हिटलर",
+    "फ्रेडरिक एबर्ट"
+   ],
+   "explanation": "वे 1919 से 1925 तक पद पर रहे।"
+  },
+  "pa": {
+   "stem": "ਵਾਈਮਰ ਗਣਰਾਜ ਦਾ ਪਹਿਲਾ ਰਾਸ਼ਟਰਪਤੀ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਪਾਲ ਵਾਨ ਹਿੰਡਨਬਰਗ",
+    "ਗੁਸਤਾਵ ਸਟਰੇਜ਼ਮਾਨ",
+    "ਅਡੋਲਫ਼ ਹਿਟਲਰ",
+    "ਫ੍ਰੈਡਰਿਕ ਏਬਰਟ"
+   ],
+   "explanation": "ਉਹ 1919 ਤੋਂ 1925 ਤੱਕ ਅਹੁਦੇ ਉੱਤੇ ਰਿਹਾ।"
+  }
+ },
+ "WHI-CP009-Q041": {
+  "en": {
+   "stem": "Hitler’s failed revolt of 1923, the ‘Beer Hall Putsch’, took place in",
+   "options": [
+    "Munich",
+    "Berlin",
+    "Vienna",
+    "Nuremberg"
+   ],
+   "explanation": "He was jailed for it but served less than a year."
+  },
+  "hi": {
+   "stem": "1923 में हिटलर का विफल ‘बीयर हॉल पुत्श’ विद्रोह कहाँ हुआ?",
+   "options": [
+    "म्यूनिख",
+    "बर्लिन",
+    "वियना",
+    "न्यूरेमबर्ग"
+   ],
+   "explanation": "उसे जेल हुई, पर वह एक वर्ष से कम समय ही रहा।"
+  },
+  "pa": {
+   "stem": "1923 ਵਿੱਚ ਹਿਟਲਰ ਦੀ ਨਾਕਾਮ ‘ਬੀਅਰ ਹਾਲ’ ਬਗ਼ਾਵਤ ਕਿੱਥੇ ਹੋਈ?",
+   "options": [
+    "ਮਿਊਨਿਖ",
+    "ਬਰਲਿਨ",
+    "ਵੀਆਨਾ",
+    "ਨੂਰਨਬਰਗ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਕੈਦ ਹੋਈ, ਪਰ ਉਹ ਇੱਕ ਸਾਲ ਤੋਂ ਘੱਟ ਸਮਾਂ ਹੀ ਰਿਹਾ।"
+  }
+ },
+ "WHI-CP009-Q042": {
+  "en": {
+   "stem": "The word ‘Fascism’ comes from ‘fasces’, which means",
+   "options": [
+    "a guard in a black shirt",
+    "a bundle of rods with an axe",
+    "an arm raised in salute",
+    "an eagle on a flag"
+   ],
+   "explanation": "It was a sign of power in ancient Rome."
+  },
+  "hi": {
+   "stem": "‘फासीवाद’ शब्द ‘फासेस’ से बना है, जिसका अर्थ क्या है?",
+   "options": [
+    "काली कुर्ती वाला पहरेदार",
+    "कुल्हाड़ी सहित छड़ों का गट्ठर",
+    "सलामी में उठा हाथ",
+    "झंडे पर बना गरुड़"
+   ],
+   "explanation": "यह प्राचीन रोम में सत्ता का चिह्न था।"
+  },
+  "pa": {
+   "stem": "‘ਫਾਸ਼ੀਵਾਦ’ ਸ਼ਬਦ ‘ਫਾਸੇਸ’ ਤੋਂ ਬਣਿਆ ਹੈ, ਜਿਸ ਦਾ ਅਰਥ ਕੀ ਹੈ?",
+   "options": [
+    "ਕਾਲੀ ਕਮੀਜ਼ ਵਾਲਾ ਪਹਿਰੇਦਾਰ",
+    "ਕੁਹਾੜੀ ਸਮੇਤ ਸੋਟੀਆਂ ਦਾ ਗੱਠਾ",
+    "ਸਲਾਮੀ ਲਈ ਉੱਠੀ ਬਾਂਹ",
+    "ਝੰਡੇ ਉੱਤੇ ਬਣਿਆ ਬਾਜ਼"
+   ],
+   "explanation": "ਇਹ ਪੁਰਾਤਨ ਰੋਮ ਵਿੱਚ ਤਾਕਤ ਦਾ ਨਿਸ਼ਾਨ ਸੀ।"
+  }
+ },
+ "WHI-CP009-Q043": {
+  "en": {
+   "stem": "Which country invaded Manchuria in 1931?",
+   "options": [
+    "Russia",
+    "Germany",
+    "Japan",
+    "Britain"
+   ],
+   "explanation": "It set up the puppet State of Manchukuo there."
+  },
+  "hi": {
+   "stem": "1931 में मंचूरिया पर किस देश ने हमला किया?",
+   "options": [
+    "रूस",
+    "जर्मनी",
+    "जापान",
+    "ब्रिटेन"
+   ],
+   "explanation": "उसने वहाँ मंचूकुओ नामक कठपुतली राज्य बनाया।"
+  },
+  "pa": {
+   "stem": "1931 ਵਿੱਚ ਮੰਚੂਰੀਆ ਉੱਤੇ ਕਿਸ ਦੇਸ਼ ਨੇ ਹਮਲਾ ਕੀਤਾ?",
+   "options": [
+    "ਰੂਸ",
+    "ਜਰਮਨੀ",
+    "ਜਪਾਨ",
+    "ਬ੍ਰਿਟੇਨ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਉੱਥੇ ਮੰਚੂਕੁਓ ਨਾਂ ਦਾ ਕਠਪੁਤਲੀ ਰਾਜ ਬਣਾਇਆ।"
+  }
+ },
+ "WHI-CP009-Q044": {
+  "en": {
+   "stem": "Who was made the ruler of the puppet State of Manchukuo?",
+   "options": [
+    "Chiang Kai-shek",
+    "Hirohito",
+    "Wang Jingwei",
+    "Puyi"
+   ],
+   "explanation": "He had been the last emperor of China."
+  },
+  "hi": {
+   "stem": "कठपुतली राज्य मंचूकुओ का शासक किसे बनाया गया?",
+   "options": [
+    "च्यांग काई-शेक",
+    "हिरोहितो",
+    "वांग जिंगवेई",
+    "पुयी"
+   ],
+   "explanation": "वह चीन का अंतिम सम्राट रह चुका था।"
+  },
+  "pa": {
+   "stem": "ਕਠਪੁਤਲੀ ਰਾਜ ਮੰਚੂਕੁਓ ਦਾ ਹਾਕਮ ਕਿਸ ਨੂੰ ਬਣਾਇਆ ਗਿਆ?",
+   "options": [
+    "ਚਿਆਂਗ ਕਾਈ-ਸ਼ੇਕ",
+    "ਹੀਰੋਹੀਤੋ",
+    "ਵਾਂਗ ਜਿੰਗਵੇਈ",
+    "ਪੁਯੀ"
+   ],
+   "explanation": "ਉਹ ਚੀਨ ਦਾ ਆਖ਼ਰੀ ਬਾਦਸ਼ਾਹ ਰਹਿ ਚੁੱਕਾ ਸੀ।"
+  }
+ },
+ "WHI-CP009-Q045": {
+  "en": {
+   "stem": "Which African country did Italy invade in October 1935?",
+   "options": [
+    "Ethiopia",
+    "Libya",
+    "Egypt",
+    "Somalia"
+   ],
+   "explanation": "Emperor Haile Selassie appealed to the League of Nations."
+  },
+  "hi": {
+   "stem": "अक्टूबर 1935 में इटली ने किस अफ्रीकी देश पर हमला किया?",
+   "options": [
+    "इथियोपिया",
+    "लीबिया",
+    "मिस्र",
+    "सोमालिया"
+   ],
+   "explanation": "सम्राट हेल सेलासी ने राष्ट्र संघ से अपील की।"
+  },
+  "pa": {
+   "stem": "ਅਕਤੂਬਰ 1935 ਵਿੱਚ ਇਟਲੀ ਨੇ ਕਿਸ ਅਫ਼ਰੀਕੀ ਦੇਸ਼ ਉੱਤੇ ਹਮਲਾ ਕੀਤਾ?",
+   "options": [
+    "ਇਥੋਪੀਆ",
+    "ਲੀਬੀਆ",
+    "ਮਿਸਰ",
+    "ਸੋਮਾਲੀਆ"
+   ],
+   "explanation": "ਬਾਦਸ਼ਾਹ ਹੇਲ ਸੇਲਾਸੀ ਨੇ ਰਾਸ਼ਟਰ ਸੰਘ ਨੂੰ ਅਪੀਲ ਕੀਤੀ।"
+  }
+ },
+ "WHI-CP009-Q046": {
+  "en": {
+   "stem": "Who won the Spanish Civil War of 1936–39?",
+   "options": [
+    "The Republicans",
+    "General Franco",
+    "The Communists",
+    "King Alfonso XIII"
+   ],
+   "explanation": "Germany and Italy helped him. He ruled Spain until 1975."
+  },
+  "hi": {
+   "stem": "1936–39 का स्पेनी गृहयुद्ध किसने जीता?",
+   "options": [
+    "गणतंत्रवादी",
+    "जनरल फ्रैंको",
+    "साम्यवादी",
+    "राजा अल्फोंसो तेरहवाँ"
+   ],
+   "explanation": "जर्मनी और इटली ने उसकी सहायता की। उसने 1975 तक शासन किया।"
+  },
+  "pa": {
+   "stem": "1936–39 ਦੀ ਸਪੇਨੀ ਘਰੇਲੂ ਜੰਗ ਕਿਸ ਨੇ ਜਿੱਤੀ?",
+   "options": [
+    "ਗਣਰਾਜੀ",
+    "ਜਨਰਲ ਫ਼ਰਾਂਕੋ",
+    "ਕਮਿਊਨਿਸਟ",
+    "ਰਾਜਾ ਅਲਫੌਂਸੋ ਤੇਰ੍ਹਵਾਂ"
+   ],
+   "explanation": "ਜਰਮਨੀ ਅਤੇ ਇਟਲੀ ਨੇ ਉਸ ਦੀ ਮਦਦ ਕੀਤੀ। ਉਸ ਨੇ 1975 ਤੱਕ ਰਾਜ ਕੀਤਾ।"
+  }
+ },
+ "WHI-CP009-Q047": {
+  "en": {
+   "stem": "Picasso’s painting ‘Guernica’ shows the bombing of a town in the",
+   "options": [
+    "First World War",
+    "Second World War",
+    "Spanish Civil War",
+    "Boer War"
+   ],
+   "explanation": "German planes bombed the town in April 1937."
+  },
+  "hi": {
+   "stem": "पिकासो का चित्र ‘गुएर्निका’ किस युद्ध की बमबारी दिखाता है?",
+   "options": [
+    "प्रथम विश्व युद्ध",
+    "द्वितीय विश्व युद्ध",
+    "स्पेनी गृहयुद्ध",
+    "बोअर युद्ध"
+   ],
+   "explanation": "जर्मन विमानों ने अप्रैल 1937 में इस नगर पर बम गिराए।"
+  },
+  "pa": {
+   "stem": "ਪਿਕਾਸੋ ਦਾ ਚਿੱਤਰ ‘ਗੁਏਰਨੀਕਾ’ ਕਿਸ ਜੰਗ ਦੀ ਬੰਬਾਰੀ ਵਿਖਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ",
+    "ਦੂਜੀ ਵਿਸ਼ਵ ਜੰਗ",
+    "ਸਪੇਨੀ ਘਰੇਲੂ ਜੰਗ",
+    "ਬੋਅਰ ਜੰਗ"
+   ],
+   "explanation": "ਜਰਮਨ ਜਹਾਜ਼ਾਂ ਨੇ ਅਪ੍ਰੈਲ 1937 ਵਿੱਚ ਇਸ ਸ਼ਹਿਰ ਉੱਤੇ ਬੰਬ ਸੁੱਟੇ।"
+  }
+ },
+ "WHI-CP009-Q048": {
+  "en": {
+   "stem": "Which two powers signed the Anti-Comintern Pact in November 1936?",
+   "options": [
+    "Germany and USSR",
+    "Italy and Spain",
+    "Britain and France",
+    "Germany and Japan"
+   ],
+   "explanation": "Italy joined it in 1937."
+  },
+  "hi": {
+   "stem": "नवंबर 1936 में कॉमिन्टर्न विरोधी समझौता किन दो शक्तियों ने किया?",
+   "options": [
+    "जर्मनी और सोवियत संघ",
+    "इटली और स्पेन",
+    "ब्रिटेन और फ्रांस",
+    "जर्मनी और जापान"
+   ],
+   "explanation": "इटली 1937 में इसमें शामिल हुआ।"
+  },
+  "pa": {
+   "stem": "ਨਵੰਬਰ 1936 ਵਿੱਚ ਕੌਮਿਨਟਰਨ ਵਿਰੋਧੀ ਸਮਝੌਤਾ ਕਿਹੜੀਆਂ ਦੋ ਤਾਕਤਾਂ ਨੇ ਕੀਤਾ?",
+   "options": [
+    "ਜਰਮਨੀ ਅਤੇ ਸੋਵੀਅਤ ਸੰਘ",
+    "ਇਟਲੀ ਅਤੇ ਸਪੇਨ",
+    "ਬ੍ਰਿਟੇਨ ਅਤੇ ਫ਼ਰਾਂਸ",
+    "ਜਰਮਨੀ ਅਤੇ ਜਪਾਨ"
+   ],
+   "explanation": "ਇਟਲੀ 1937 ਵਿੱਚ ਇਸ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਇਆ।"
+  }
+ },
+ "WHI-CP009-Q049": {
+  "en": {
+   "stem": "Which country did Germany annex in March 1938?",
+   "options": [
+    "Austria",
+    "Poland",
+    "Hungary",
+    "Denmark"
+   ],
+   "explanation": "This union is known by the German word ‘Anschluss’."
+  },
+  "hi": {
+   "stem": "मार्च 1938 में जर्मनी ने किस देश को अपने में मिलाया?",
+   "options": [
+    "ऑस्ट्रिया",
+    "पोलैंड",
+    "हंगरी",
+    "डेनमार्क"
+   ],
+   "explanation": "इस विलय को जर्मन शब्द ‘आंशलुस’ से जाना जाता है।"
+  },
+  "pa": {
+   "stem": "ਮਾਰਚ 1938 ਵਿੱਚ ਜਰਮਨੀ ਨੇ ਕਿਸ ਦੇਸ਼ ਨੂੰ ਆਪਣੇ ਵਿੱਚ ਮਿਲਾਇਆ?",
+   "options": [
+    "ਆਸਟਰੀਆ",
+    "ਪੋਲੈਂਡ",
+    "ਹੰਗਰੀ",
+    "ਡੈਨਮਾਰਕ"
+   ],
+   "explanation": "ਇਸ ਮੇਲ ਨੂੰ ਜਰਮਨ ਸ਼ਬਦ ‘ਆਨਸ਼ਲੁਸ’ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "WHI-CP009-Q050": {
+  "en": {
+   "stem": "Which British Prime Minister is linked with the policy of appeasement?",
+   "options": [
+    "Winston Churchill",
+    "Neville Chamberlain",
+    "Clement Attlee",
+    "Lloyd George"
+   ],
+   "explanation": "After Munich in 1938 he spoke of ‘peace for our time’."
+  },
+  "hi": {
+   "stem": "तुष्टीकरण की नीति किस ब्रिटिश प्रधानमंत्री से जुड़ी है?",
+   "options": [
+    "विंस्टन चर्चिल",
+    "नेविल चेम्बरलेन",
+    "क्लेमेंट एटली",
+    "लॉयड जॉर्ज"
+   ],
+   "explanation": "1938 में म्यूनिख के बाद उन्होंने ‘हमारे समय के लिए शांति’ की बात कही।"
+  },
+  "pa": {
+   "stem": "ਤੁਸ਼ਟੀਕਰਨ (ਖ਼ੁਸ਼ ਰੱਖਣ) ਦੀ ਨੀਤੀ ਕਿਸ ਬਰਤਾਨਵੀ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨਾਲ ਜੁੜੀ ਹੈ?",
+   "options": [
+    "ਵਿੰਸਟਨ ਚਰਚਿਲ",
+    "ਨੇਵਿਲ ਚੈਂਬਰਲੇਨ",
+    "ਕਲੇਮੈਂਟ ਐਟਲੀ",
+    "ਲੌਇਡ ਜਾਰਜ"
+   ],
+   "explanation": "1938 ਵਿੱਚ ਮਿਊਨਿਖ ਤੋਂ ਬਾਅਦ ਉਸ ਨੇ ‘ਸਾਡੇ ਸਮੇਂ ਲਈ ਅਮਨ’ ਦੀ ਗੱਲ ਕਹੀ।"
+  }
+ },
+ "WHI-CP009-Q051": {
+  "en": {
+   "stem": "The Munich Agreement of 1938 gave Germany which part of Czechoslovakia?",
+   "options": [
+    "Rhineland",
+    "Saarland",
+    "Sudetenland",
+    "Danzig"
+   ],
+   "explanation": "About three million German speakers lived there."
+  },
+  "hi": {
+   "stem": "1938 के म्यूनिख समझौते से जर्मनी को चेकोस्लोवाकिया का कौन-सा भाग मिला?",
+   "options": [
+    "राइनलैंड",
+    "सारलैंड",
+    "सुडेटनलैंड",
+    "डांजिग"
+   ],
+   "explanation": "वहाँ लगभग तीस लाख जर्मन भाषी रहते थे।"
+  },
+  "pa": {
+   "stem": "1938 ਦੇ ਮਿਊਨਿਖ ਸਮਝੌਤੇ ਨਾਲ ਜਰਮਨੀ ਨੂੰ ਚੈਕੋਸਲੋਵਾਕੀਆ ਦਾ ਕਿਹੜਾ ਹਿੱਸਾ ਮਿਲਿਆ?",
+   "options": [
+    "ਰਾਈਨਲੈਂਡ",
+    "ਸਾਰਲੈਂਡ",
+    "ਸੂਡੇਟਨਲੈਂਡ",
+    "ਡਾਂਜ਼ਿਗ"
+   ],
+   "explanation": "ਉੱਥੇ ਲਗਭਗ ਤੀਹ ਲੱਖ ਜਰਮਨ ਬੋਲਣ ਵਾਲੇ ਰਹਿੰਦੇ ਸਨ।"
+  }
+ },
+ "WHI-CP009-Q052": {
+  "en": {
+   "stem": "Which German region, meant to stay free of troops, did Hitler’s army enter in March 1936?",
+   "options": [
+    "Bavaria",
+    "Saxony",
+    "Prussia",
+    "Rhineland"
+   ],
+   "explanation": "This broke the Treaty of Versailles."
+  },
+  "hi": {
+   "stem": "मार्च 1936 में हिटलर की सेना किस सेना-रहित जर्मन क्षेत्र में घुसी?",
+   "options": [
+    "बवेरिया",
+    "सैक्सनी",
+    "प्रशा",
+    "राइनलैंड"
+   ],
+   "explanation": "इससे वर्साय की संधि टूटी।"
+  },
+  "pa": {
+   "stem": "ਮਾਰਚ 1936 ਵਿੱਚ ਹਿਟਲਰ ਦੀ ਫ਼ੌਜ ਕਿਸ ਫ਼ੌਜ-ਰਹਿਤ ਜਰਮਨ ਇਲਾਕੇ ਵਿੱਚ ਦਾਖ਼ਲ ਹੋਈ?",
+   "options": [
+    "ਬਵੇਰੀਆ",
+    "ਸੈਕਸਨੀ",
+    "ਪ੍ਰਸ਼ੀਆ",
+    "ਰਾਈਨਲੈਂਡ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਵਰਸਾਈ ਦੀ ਸੰਧੀ ਟੁੱਟੀ।"
+  }
+ },
+ "WHI-CP009-Q053": {
+  "en": {
+   "stem": "Which four powers signed the Munich Agreement in September 1938?",
+   "options": [
+    "Germany, Italy, Britain, France",
+    "Germany, USSR, Britain, France",
+    "Germany, Italy, Japan, Spain",
+    "Britain, France, USA, USSR"
+   ],
+   "explanation": "Czechoslovakia itself was not invited to the talks."
+  },
+  "hi": {
+   "stem": "सितंबर 1938 का म्यूनिख समझौता किन चार शक्तियों ने किया?",
+   "options": [
+    "जर्मनी, इटली, ब्रिटेन, फ्रांस",
+    "जर्मनी, सोवियत संघ, ब्रिटेन, फ्रांस",
+    "जर्मनी, इटली, जापान, स्पेन",
+    "ब्रिटेन, फ्रांस, अमेरिका, सोवियत संघ"
+   ],
+   "explanation": "स्वयं चेकोस्लोवाकिया को वार्ता में नहीं बुलाया गया।"
+  },
+  "pa": {
+   "stem": "ਸਤੰਬਰ 1938 ਦਾ ਮਿਊਨਿਖ ਸਮਝੌਤਾ ਕਿਹੜੀਆਂ ਚਾਰ ਤਾਕਤਾਂ ਨੇ ਕੀਤਾ?",
+   "options": [
+    "ਜਰਮਨੀ, ਇਟਲੀ, ਬ੍ਰਿਟੇਨ, ਫ਼ਰਾਂਸ",
+    "ਜਰਮਨੀ, ਸੋਵੀਅਤ ਸੰਘ, ਬ੍ਰਿਟੇਨ, ਫ਼ਰਾਂਸ",
+    "ਜਰਮਨੀ, ਇਟਲੀ, ਜਪਾਨ, ਸਪੇਨ",
+    "ਬ੍ਰਿਟੇਨ, ਫ਼ਰਾਂਸ, ਅਮਰੀਕਾ, ਸੋਵੀਅਤ ਸੰਘ"
+   ],
+   "explanation": "ਚੈਕੋਸਲੋਵਾਕੀਆ ਨੂੰ ਆਪ ਗੱਲਬਾਤ ਵਿੱਚ ਨਹੀਂ ਸੱਦਿਆ ਗਿਆ।"
+  }
+ },
+ "WHI-CP009-Q054": {
+  "en": {
+   "stem": "Which is the correct order of these events?",
+   "options": [
+    "Wall Street crash → March on Rome → Anschluss → Hitler becomes Chancellor",
+    "March on Rome → Wall Street crash → Hitler becomes Chancellor → Anschluss",
+    "Hitler becomes Chancellor → March on Rome → Wall Street crash → Anschluss",
+    "March on Rome → Hitler becomes Chancellor → Wall Street crash → Anschluss"
+   ],
+   "explanation": "The years are 1922, 1929, 1933 and 1938."
+  },
+  "hi": {
+   "stem": "इन घटनाओं का सही क्रम कौन-सा है?",
+   "options": [
+    "वॉल स्ट्रीट गिरावट → रोम मार्च → आंशलुस → हिटलर चांसलर बना",
+    "रोम मार्च → वॉल स्ट्रीट गिरावट → हिटलर चांसलर बना → आंशलुस",
+    "हिटलर चांसलर बना → रोम मार्च → वॉल स्ट्रीट गिरावट → आंशलुस",
+    "रोम मार्च → हिटलर चांसलर बना → वॉल स्ट्रीट गिरावट → आंशलुस"
+   ],
+   "explanation": "वर्ष 1922, 1929, 1933 और 1938 हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਵਾਲ ਸਟ੍ਰੀਟ ਗਿਰਾਵਟ → ਰੋਮ ਵੱਲ ਮਾਰਚ → ਆਨਸ਼ਲੁਸ → ਹਿਟਲਰ ਚਾਂਸਲਰ ਬਣਿਆ",
+    "ਰੋਮ ਵੱਲ ਮਾਰਚ → ਵਾਲ ਸਟ੍ਰੀਟ ਗਿਰਾਵਟ → ਹਿਟਲਰ ਚਾਂਸਲਰ ਬਣਿਆ → ਆਨਸ਼ਲੁਸ",
+    "ਹਿਟਲਰ ਚਾਂਸਲਰ ਬਣਿਆ → ਰੋਮ ਵੱਲ ਮਾਰਚ → ਵਾਲ ਸਟ੍ਰੀਟ ਗਿਰਾਵਟ → ਆਨਸ਼ਲੁਸ",
+    "ਰੋਮ ਵੱਲ ਮਾਰਚ → ਹਿਟਲਰ ਚਾਂਸਲਰ ਬਣਿਆ → ਵਾਲ ਸਟ੍ਰੀਟ ਗਿਰਾਵਟ → ਆਨਸ਼ਲੁਸ"
+   ],
+   "explanation": "ਸਾਲ 1922, 1929, 1933 ਅਤੇ 1938 ਹਨ।"
+  }
+ },
+ "WHI-CP009-Q055": {
+  "en": {
+   "stem": "The Nazi–Soviet Pact of August 1939 was signed by Ribbentrop and",
+   "options": [
+    "Stalin",
+    "Trotsky",
+    "Molotov",
+    "Zhukov"
+   ],
+   "explanation": "Its secret part divided Eastern Europe between the two."
+  },
+  "hi": {
+   "stem": "अगस्त 1939 के नाजी-सोवियत समझौते पर रिबेनट्रोप और किसने हस्ताक्षर किए?",
+   "options": [
+    "स्टालिन",
+    "ट्रॉट्स्की",
+    "मोलोतोव",
+    "जुकोव"
+   ],
+   "explanation": "इसके गुप्त भाग में पूर्वी यूरोप को दोनों में बाँटा गया।"
+  },
+  "pa": {
+   "stem": "ਅਗਸਤ 1939 ਦੇ ਨਾਜ਼ੀ-ਸੋਵੀਅਤ ਸਮਝੌਤੇ ਉੱਤੇ ਰਿਬੈਂਟਰੋਪ ਅਤੇ ਕਿਸ ਨੇ ਦਸਤਖ਼ਤ ਕੀਤੇ?",
+   "options": [
+    "ਸਟਾਲਿਨ",
+    "ਟ੍ਰਾਟਸਕੀ",
+    "ਮੋਲੋਟੋਵ",
+    "ਜ਼ੂਕੋਵ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਗੁਪਤ ਹਿੱਸੇ ਵਿੱਚ ਪੂਰਬੀ ਯੂਰਪ ਦੋਵਾਂ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ।"
+  }
+ },
+ "WHI-CP009-Q056": {
+  "en": {
+   "stem": "Which Chinese city suffered a massacre by Japanese troops in December 1937?",
+   "options": [
+    "Shanghai",
+    "Beijing",
+    "Canton",
+    "Nanjing (Nanking)"
+   ],
+   "explanation": "It was then the capital of China."
+  },
+  "hi": {
+   "stem": "दिसंबर 1937 में जापानी सैनिकों ने किस चीनी नगर में नरसंहार किया?",
+   "options": [
+    "शंघाई",
+    "बीजिंग",
+    "कैंटन",
+    "नानजिंग (नानकिंग)"
+   ],
+   "explanation": "यह उस समय चीन की राजधानी थी।"
+  },
+  "pa": {
+   "stem": "ਦਸੰਬਰ 1937 ਵਿੱਚ ਜਪਾਨੀ ਫ਼ੌਜੀਆਂ ਨੇ ਕਿਸ ਚੀਨੀ ਸ਼ਹਿਰ ਵਿੱਚ ਕਤਲੇਆਮ ਕੀਤਾ?",
+   "options": [
+    "ਸ਼ੰਘਾਈ",
+    "ਬੀਜਿੰਗ",
+    "ਕੈਂਟਨ",
+    "ਨਾਨਜਿੰਗ (ਨਾਨਕਿੰਗ)"
+   ],
+   "explanation": "ਇਹ ਉਦੋਂ ਚੀਨ ਦੀ ਰਾਜਧਾਨੀ ਸੀ।"
+  }
+ },
+ "WHI-CP009-Q057": {
+  "en": {
+   "stem": "Which two members left the League of Nations in 1933?",
+   "options": [
+    "Japan and Germany",
+    "Italy and USSR",
+    "Britain and France",
+    "USA and Spain"
+   ],
+   "explanation": "Italy left in 1937."
+  },
+  "hi": {
+   "stem": "1933 में किन दो सदस्यों ने राष्ट्र संघ छोड़ा?",
+   "options": [
+    "जापान और जर्मनी",
+    "इटली और सोवियत संघ",
+    "ब्रिटेन और फ्रांस",
+    "अमेरिका और स्पेन"
+   ],
+   "explanation": "इटली ने 1937 में इसे छोड़ा।"
+  },
+  "pa": {
+   "stem": "1933 ਵਿੱਚ ਕਿਹੜੇ ਦੋ ਮੈਂਬਰਾਂ ਨੇ ਰਾਸ਼ਟਰ ਸੰਘ ਛੱਡਿਆ?",
+   "options": [
+    "ਜਪਾਨ ਅਤੇ ਜਰਮਨੀ",
+    "ਇਟਲੀ ਅਤੇ ਸੋਵੀਅਤ ਸੰਘ",
+    "ਬ੍ਰਿਟੇਨ ਅਤੇ ਫ਼ਰਾਂਸ",
+    "ਅਮਰੀਕਾ ਅਤੇ ਸਪੇਨ"
+   ],
+   "explanation": "ਇਟਲੀ ਨੇ 1937 ਵਿੱਚ ਇਸ ਨੂੰ ਛੱਡਿਆ।"
+  }
+ },
+ "WHI-CP009-Q058": {
+  "en": {
+   "stem": "Hitler became the Chancellor of Germany in",
+   "options": [
+    "March 1938",
+    "January 1933",
+    "November 1923",
+    "September 1939"
+   ],
+   "explanation": "He took the title of Führer after Hindenburg died in 1934."
+  },
+  "hi": {
+   "stem": "हिटलर जर्मनी का चांसलर कब बना?",
+   "options": [
+    "मार्च 1938",
+    "जनवरी 1933",
+    "नवंबर 1923",
+    "सितंबर 1939"
+   ],
+   "explanation": "1934 में हिंडनबर्ग की मृत्यु के बाद उसने ‘फ्यूरर’ की उपाधि ली।"
+  },
+  "pa": {
+   "stem": "ਹਿਟਲਰ ਜਰਮਨੀ ਦਾ ਚਾਂਸਲਰ ਕਦੋਂ ਬਣਿਆ?",
+   "options": [
+    "ਮਾਰਚ 1938",
+    "ਜਨਵਰੀ 1933",
+    "ਨਵੰਬਰ 1923",
+    "ਸਤੰਬਰ 1939"
+   ],
+   "explanation": "1934 ਵਿੱਚ ਹਿੰਡਨਬਰਗ ਦੀ ਮੌਤ ਤੋਂ ਬਾਅਦ ਉਸ ਨੇ ‘ਫਿਊਰਰ’ ਦਾ ਖ਼ਿਤਾਬ ਲਿਆ।"
+  }
+ },
+ "WHI-CP009-Q059": {
+  "en": {
+   "stem": "Whose idea was it that governments should spend more to end a depression?",
+   "options": [
+    "Adam Smith",
+    "David Ricardo",
+    "J. M. Keynes",
+    "Karl Marx"
+   ],
+   "explanation": "He explained it in his ‘General Theory’ of 1936."
+  },
+  "hi": {
+   "stem": "मंदी दूर करने के लिए सरकार को अधिक खर्च करना चाहिए, यह विचार किसका था?",
+   "options": [
+    "एडम स्मिथ",
+    "डेविड रिकार्डो",
+    "जे. एम. कीन्स",
+    "कार्ल मार्क्स"
+   ],
+   "explanation": "उन्होंने 1936 की ‘जनरल थ्योरी’ में इसे समझाया।"
+  },
+  "pa": {
+   "stem": "ਮੰਦੀ ਦੂਰ ਕਰਨ ਲਈ ਸਰਕਾਰ ਨੂੰ ਵੱਧ ਖ਼ਰਚ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ, ਇਹ ਵਿਚਾਰ ਕਿਸ ਦਾ ਸੀ?",
+   "options": [
+    "ਐਡਮ ਸਮਿਥ",
+    "ਡੇਵਿਡ ਰਿਕਾਰਡੋ",
+    "ਜੇ. ਐੱਮ. ਕੇਂਜ਼",
+    "ਕਾਰਲ ਮਾਰਕਸ"
+   ],
+   "explanation": "ਉਸ ਨੇ 1936 ਦੀ ‘ਜਨਰਲ ਥਿਊਰੀ’ ਵਿੱਚ ਇਸ ਨੂੰ ਸਮਝਾਇਆ।"
+  }
+ },
+ "WHI-CP009-Q060": {
+  "en": {
+   "stem": "Which free city on the Baltic did Hitler demand from Poland in 1939?",
+   "options": [
+    "Warsaw",
+    "Memel",
+    "Krakow",
+    "Danzig"
+   ],
+   "explanation": "It is now Gdansk in Poland."
+  },
+  "hi": {
+   "stem": "1939 में हिटलर ने पोलैंड से बाल्टिक तट का कौन-सा स्वतंत्र नगर माँगा?",
+   "options": [
+    "वारसॉ",
+    "मेमेल",
+    "क्राकोव",
+    "डांजिग"
+   ],
+   "explanation": "यह अब पोलैंड का ग्दांस्क है।"
+  },
+  "pa": {
+   "stem": "1939 ਵਿੱਚ ਹਿਟਲਰ ਨੇ ਪੋਲੈਂਡ ਤੋਂ ਬਾਲਟਿਕ ਤੱਟ ਦਾ ਕਿਹੜਾ ਆਜ਼ਾਦ ਸ਼ਹਿਰ ਮੰਗਿਆ?",
+   "options": [
+    "ਵਾਰਸਾ",
+    "ਮੇਮਲ",
+    "ਕਰਾਕੋਵ",
+    "ਡਾਂਜ਼ਿਗ"
+   ],
+   "explanation": "ਇਹ ਹੁਣ ਪੋਲੈਂਡ ਦਾ ਗਡਾਂਸਕ ਹੈ।"
+  }
+ },
+ "WHI-CP010-Q010": {
+  "en": {
+   "stem": "Allied troops were rescued by sea in May–June 1940 from",
+   "options": [
+    "Normandy",
+    "Dunkirk",
+    "Gallipoli",
+    "Calais"
+   ],
+   "explanation": "Over 3,30,000 soldiers were taken to Britain."
+  },
+  "hi": {
+   "stem": "मई–जून 1940 में मित्र सैनिकों को समुद्र के रास्ते कहाँ से बचाया गया?",
+   "options": [
+    "नॉरमंडी",
+    "डनकर्क",
+    "गैलीपोली",
+    "कैले"
+   ],
+   "explanation": "3,30,000 से अधिक सैनिक ब्रिटेन पहुँचाए गए।"
+  },
+  "pa": {
+   "stem": "ਮਈ–ਜੂਨ 1940 ਵਿੱਚ ਮਿੱਤਰ ਫ਼ੌਜੀਆਂ ਨੂੰ ਸਮੁੰਦਰ ਰਾਹੀਂ ਕਿੱਥੋਂ ਬਚਾਇਆ ਗਿਆ?",
+   "options": [
+    "ਨੌਰਮੰਡੀ",
+    "ਡਨਕਰਕ",
+    "ਗੈਲੀਪੋਲੀ",
+    "ਕੈਲੇ"
+   ],
+   "explanation": "3,30,000 ਤੋਂ ਵੱਧ ਫ਼ੌਜੀ ਬ੍ਰਿਟੇਨ ਪਹੁੰਚਾਏ ਗਏ।"
+  }
+ },
+ "WHI-CP010-Q012": {
+  "en": {
+   "stem": "Who was the British Prime Minister during most of the Second World War?",
+   "options": [
+    "Neville Chamberlain",
+    "Clement Attlee",
+    "Anthony Eden",
+    "Winston Churchill"
+   ],
+   "explanation": "He took office in May 1940. Attlee replaced him in July 1945."
+  },
+  "hi": {
+   "stem": "द्वितीय विश्व युद्ध के अधिकांश समय ब्रिटेन के प्रधानमंत्री कौन थे?",
+   "options": [
+    "नेविल चेम्बरलेन",
+    "क्लेमेंट एटली",
+    "एंथनी ईडन",
+    "विंस्टन चर्चिल"
+   ],
+   "explanation": "वे मई 1940 में प्रधानमंत्री बने। जुलाई 1945 में एटली ने उनकी जगह ली।"
+  },
+  "pa": {
+   "stem": "ਦੂਜੀ ਵਿਸ਼ਵ ਜੰਗ ਦੇ ਬਹੁਤੇ ਸਮੇਂ ਬ੍ਰਿਟੇਨ ਦਾ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਨੇਵਿਲ ਚੈਂਬਰਲੇਨ",
+    "ਕਲੇਮੈਂਟ ਐਟਲੀ",
+    "ਐਂਥਨੀ ਈਡਨ",
+    "ਵਿੰਸਟਨ ਚਰਚਿਲ"
+   ],
+   "explanation": "ਉਹ ਮਈ 1940 ਵਿੱਚ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਬਣਿਆ। ਜੁਲਾਈ 1945 ਵਿੱਚ ਐਟਲੀ ਨੇ ਉਸ ਦੀ ਥਾਂ ਲਈ।"
+  }
+ },
+ "WHI-CP010-Q013": {
+  "en": {
+   "stem": "Hitler killed himself on 30 April 1945 in which city?",
+   "options": [
+    "Berlin",
+    "Munich",
+    "Vienna",
+    "Nuremberg"
+   ],
+   "explanation": "Germany surrendered about a week later."
+  },
+  "hi": {
+   "stem": "हिटलर ने 30 अप्रैल 1945 को किस शहर में आत्महत्या की?",
+   "options": [
+    "बर्लिन",
+    "म्यूनिख",
+    "वियना",
+    "न्यूरेमबर्ग"
+   ],
+   "explanation": "लगभग एक सप्ताह बाद जर्मनी ने आत्मसमर्पण कर दिया।"
+  },
+  "pa": {
+   "stem": "ਹਿਟਲਰ ਨੇ 30 ਅਪ੍ਰੈਲ 1945 ਨੂੰ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਖ਼ੁਦਕੁਸ਼ੀ ਕੀਤੀ?",
+   "options": [
+    "ਬਰਲਿਨ",
+    "ਮਿਊਨਿਖ",
+    "ਵੀਆਨਾ",
+    "ਨੂਰਨਬਰਗ"
+   ],
+   "explanation": "ਲਗਭਗ ਇੱਕ ਹਫ਼ਤੇ ਬਾਅਦ ਜਰਮਨੀ ਨੇ ਹਥਿਆਰ ਸੁੱਟ ਦਿੱਤੇ।"
+  }
+ },
+ "WHI-CP010-Q016": {
+  "en": {
+   "stem": "Which German general was called the ‘Desert Fox’?",
+   "options": [
+    "Heinz Guderian",
+    "Erich von Manstein",
+    "Friedrich Paulus",
+    "Erwin Rommel"
+   ],
+   "explanation": "He led the Afrika Korps in North Africa."
+  },
+  "hi": {
+   "stem": "किस जर्मन जनरल को ‘डेजर्ट फॉक्स’ (रेगिस्तानी लोमड़ी) कहा जाता था?",
+   "options": [
+    "हाइंज गुडेरियन",
+    "एरिक वॉन मैनस्टीन",
+    "फ्रेडरिक पॉलुस",
+    "इरविन रोमेल"
+   ],
+   "explanation": "उन्होंने उत्तरी अफ्रीका में अफ्रीका कोर का नेतृत्व किया।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਜਰਮਨ ਜਰਨੈਲ ਨੂੰ ‘ਡੈਜ਼ਰਟ ਫੌਕਸ’ (ਮਾਰੂਥਲੀ ਲੂੰਬੜ) ਕਿਹਾ ਜਾਂਦਾ ਸੀ?",
+   "options": [
+    "ਹਾਈਂਜ਼ ਗੁਡੇਰੀਅਨ",
+    "ਏਰਿਕ ਵਾਨ ਮੈਨਸਟਾਈਨ",
+    "ਫ੍ਰੈਡਰਿਕ ਪਾਊਲਸ",
+    "ਏਰਵਿਨ ਰੋਮੇਲ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਉੱਤਰੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਅਫ਼ਰੀਕਾ ਕੋਰ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।"
+  }
+ },
+ "WHI-CP010-Q021": {
+  "en": {
+   "stem": "Which US President ordered the use of the atom bomb on Japan?",
+   "options": [
+    "Harry S. Truman",
+    "Franklin D. Roosevelt",
+    "Dwight Eisenhower",
+    "John F. Kennedy"
+   ],
+   "explanation": "Roosevelt had died in April 1945."
+  },
+  "hi": {
+   "stem": "जापान पर परमाणु बम के प्रयोग का आदेश किस अमेरिकी राष्ट्रपति ने दिया?",
+   "options": [
+    "हैरी एस. ट्रूमैन",
+    "फ्रैंकलिन डी. रूजवेल्ट",
+    "ड्वाइट आइजनहावर",
+    "जॉन एफ. केनेडी"
+   ],
+   "explanation": "रूजवेल्ट की मृत्यु अप्रैल 1945 में हो चुकी थी।"
+  },
+  "pa": {
+   "stem": "ਜਪਾਨ ਉੱਤੇ ਪਰਮਾਣੂ ਬੰਬ ਵਰਤਣ ਦਾ ਹੁਕਮ ਕਿਸ ਅਮਰੀਕੀ ਰਾਸ਼ਟਰਪਤੀ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਹੈਰੀ ਐੱਸ. ਟਰੂਮੈਨ",
+    "ਫਰੈਂਕਲਿਨ ਡੀ. ਰੂਜ਼ਵੈਲਟ",
+    "ਡਵਾਈਟ ਆਈਜ਼ਨਹਾਵਰ",
+    "ਜੌਨ ਐੱਫ. ਕੈਨੇਡੀ"
+   ],
+   "explanation": "ਰੂਜ਼ਵੈਲਟ ਦੀ ਮੌਤ ਅਪ੍ਰੈਲ 1945 ਵਿੱਚ ਹੋ ਚੁੱਕੀ ਸੀ।"
+  }
+ },
+ "WHI-CP010-Q022": {
+  "en": {
+   "stem": "The atom bomb dropped on Hiroshima was code-named",
+   "options": [
+    "Fat Man",
+    "Little Boy",
+    "Trinity",
+    "Big Bertha"
+   ],
+   "explanation": "‘Fat Man’ was dropped on Nagasaki three days later."
+  },
+  "hi": {
+   "stem": "हिरोशिमा पर गिराए गए परमाणु बम का गुप्त नाम क्या था?",
+   "options": [
+    "फैट मैन",
+    "लिटिल बॉय",
+    "ट्रिनिटी",
+    "बिग बर्था"
+   ],
+   "explanation": "तीन दिन बाद नागासाकी पर ‘फैट मैन’ गिराया गया।"
+  },
+  "pa": {
+   "stem": "ਹੀਰੋਸ਼ੀਮਾ ਉੱਤੇ ਸੁੱਟੇ ਪਰਮਾਣੂ ਬੰਬ ਦਾ ਗੁਪਤ ਨਾਂ ਕੀ ਸੀ?",
+   "options": [
+    "ਫੈਟ ਮੈਨ",
+    "ਲਿਟਲ ਬੁਆਏ",
+    "ਟ੍ਰਿਨਿਟੀ",
+    "ਬਿੱਗ ਬਰਥਾ"
+   ],
+   "explanation": "ਤਿੰਨ ਦਿਨ ਬਾਅਦ ਨਾਗਾਸਾਕੀ ਉੱਤੇ ‘ਫੈਟ ਮੈਨ’ ਸੁੱਟਿਆ ਗਿਆ।"
+  }
+ },
+ "WHI-CP010-Q024": {
+  "en": {
+   "stem": "The Tripartite Pact of September 1940 was signed by",
+   "options": [
+    "Britain, France, Poland",
+    "USA, Britain, USSR",
+    "Germany, USSR, Japan",
+    "Germany, Italy, Japan"
+   ],
+   "explanation": "It formally joined the three Axis powers."
+  },
+  "hi": {
+   "stem": "सितंबर 1940 का त्रिपक्षीय समझौता किन देशों ने किया?",
+   "options": [
+    "ब्रिटेन, फ्रांस, पोलैंड",
+    "अमेरिका, ब्रिटेन, सोवियत संघ",
+    "जर्मनी, सोवियत संघ, जापान",
+    "जर्मनी, इटली, जापान"
+   ],
+   "explanation": "इससे तीनों धुरी शक्तियाँ औपचारिक रूप से जुड़ीं।"
+  },
+  "pa": {
+   "stem": "ਸਤੰਬਰ 1940 ਦਾ ਤਿੰਨ-ਧਿਰੀ ਸਮਝੌਤਾ ਕਿਹੜੇ ਦੇਸ਼ਾਂ ਨੇ ਕੀਤਾ?",
+   "options": [
+    "ਬ੍ਰਿਟੇਨ, ਫ਼ਰਾਂਸ, ਪੋਲੈਂਡ",
+    "ਅਮਰੀਕਾ, ਬ੍ਰਿਟੇਨ, ਸੋਵੀਅਤ ਸੰਘ",
+    "ਜਰਮਨੀ, ਸੋਵੀਅਤ ਸੰਘ, ਜਪਾਨ",
+    "ਜਰਮਨੀ, ਇਟਲੀ, ਜਪਾਨ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਤਿੰਨੇ ਧੁਰੀ ਤਾਕਤਾਂ ਰਸਮੀ ਤੌਰ ਉੱਤੇ ਜੁੜੀਆਂ।"
+  }
+ },
+ "WHI-CP010-Q026": {
+  "en": {
+   "stem": "Who commanded the Allied landings in Normandy on D-Day?",
+   "options": [
+    "Douglas MacArthur",
+    "Dwight Eisenhower",
+    "George Patton",
+    "Charles de Gaulle"
+   ],
+   "explanation": "He later became the President of the USA."
+  },
+  "hi": {
+   "stem": "डी-डे पर नॉरमंडी में उतरी मित्र सेना का सर्वोच्च सेनापति कौन था?",
+   "options": [
+    "डगलस मैकआर्थर",
+    "ड्वाइट आइजनहावर",
+    "जॉर्ज पैटन",
+    "चार्ल्स डी गॉल"
+   ],
+   "explanation": "वे बाद में अमेरिका के राष्ट्रपति बने।"
+  },
+  "pa": {
+   "stem": "ਡੀ-ਡੇਅ ਨੂੰ ਨੌਰਮੰਡੀ ਵਿੱਚ ਉਤਰੀ ਮਿੱਤਰ ਫ਼ੌਜ ਦਾ ਸਰਬਉੱਚ ਕਮਾਂਡਰ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਡਗਲਸ ਮੈਕਆਰਥਰ",
+    "ਡਵਾਈਟ ਆਈਜ਼ਨਹਾਵਰ",
+    "ਜਾਰਜ ਪੈਟਨ",
+    "ਸ਼ਾਰਲ ਦ ਗੌਲ"
+   ],
+   "explanation": "ਉਹ ਬਾਅਦ ਵਿੱਚ ਅਮਰੀਕਾ ਦਾ ਰਾਸ਼ਟਰਪਤੀ ਬਣਿਆ।"
+  }
+ },
+ "WHI-CP010-Q027": {
+  "en": {
+   "stem": "The secret American programme to build the atom bomb was the",
+   "options": [
+    "Apollo Programme",
+    "Operation Overlord",
+    "Manhattan Project",
+    "Marshall Plan"
+   ],
+   "explanation": "J. Robert Oppenheimer led its laboratory at Los Alamos."
+  },
+  "hi": {
+   "stem": "परमाणु बम बनाने का गुप्त अमेरिकी कार्यक्रम क्या कहलाता था?",
+   "options": [
+    "अपोलो कार्यक्रम",
+    "ऑपरेशन ओवरलॉर्ड",
+    "मैनहट्टन परियोजना",
+    "मार्शल योजना"
+   ],
+   "explanation": "जे. रॉबर्ट ओपेनहाइमर ने लॉस एलामोस प्रयोगशाला का नेतृत्व किया।"
+  },
+  "pa": {
+   "stem": "ਪਰਮਾਣੂ ਬੰਬ ਬਣਾਉਣ ਦਾ ਗੁਪਤ ਅਮਰੀਕੀ ਪ੍ਰੋਗਰਾਮ ਕੀ ਕਹਾਉਂਦਾ ਸੀ?",
+   "options": [
+    "ਅਪੋਲੋ ਪ੍ਰੋਗਰਾਮ",
+    "ਆਪਰੇਸ਼ਨ ਓਵਰਲਾਰਡ",
+    "ਮੈਨਹਟਨ ਪ੍ਰੋਜੈਕਟ",
+    "ਮਾਰਸ਼ਲ ਯੋਜਨਾ"
+   ],
+   "explanation": "ਜੇ. ਰਾਬਰਟ ਓਪਨਹਾਈਮਰ ਨੇ ਲੌਸ ਅਲਾਮੋਸ ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।"
+  }
+ },
+ "WHI-CP010-Q029": {
+  "en": {
+   "stem": "Japanese pilots who crashed their planes into enemy ships were called",
+   "options": [
+    "Kamikaze",
+    "Samurai",
+    "Shogun",
+    "Ninja"
+   ],
+   "explanation": "The word means ‘divine wind’."
+  },
+  "hi": {
+   "stem": "शत्रु जहाजों से अपना विमान टकराने वाले जापानी पायलट क्या कहलाते थे?",
+   "options": [
+    "कामिकेज",
+    "समुराई",
+    "शोगुन",
+    "निंजा"
+   ],
+   "explanation": "इस शब्द का अर्थ ‘दैवी हवा’ है।"
+  },
+  "pa": {
+   "stem": "ਦੁਸ਼ਮਣ ਦੇ ਜਹਾਜ਼ਾਂ ਨਾਲ ਆਪਣਾ ਜਹਾਜ਼ ਟਕਰਾਉਣ ਵਾਲੇ ਜਪਾਨੀ ਪਾਇਲਟ ਕੀ ਕਹਾਉਂਦੇ ਸਨ?",
+   "options": [
+    "ਕਾਮੀਕਾਜ਼ੇ",
+    "ਸਮੁਰਾਈ",
+    "ਸ਼ੋਗੁਨ",
+    "ਨਿੰਜਾ"
+   ],
+   "explanation": "ਇਸ ਸ਼ਬਦ ਦਾ ਅਰਥ ‘ਰੱਬੀ ਹਵਾ’ ਹੈ।"
+  }
+ },
+ "WHI-CP010-Q036": {
+  "en": {
+   "stem": "Which Jewish girl wrote a famous diary while hiding in Amsterdam?",
+   "options": [
+    "Hannah Arendt",
+    "Rosa Luxemburg",
+    "Golda Meir",
+    "Anne Frank"
+   ],
+   "explanation": "She died in the Bergen-Belsen camp in 1945."
+  },
+  "hi": {
+   "stem": "एम्स्टर्डम में छिपकर प्रसिद्ध डायरी लिखने वाली यहूदी लड़की कौन थी?",
+   "options": [
+    "हाना आरेंट",
+    "रोजा लक्जमबर्ग",
+    "गोल्डा मेयर",
+    "ऐनी फ्रैंक"
+   ],
+   "explanation": "1945 में बर्गन-बेल्सन शिविर में उनकी मृत्यु हुई।"
+  },
+  "pa": {
+   "stem": "ਐਮਸਟਰਡੈਮ ਵਿੱਚ ਲੁਕ ਕੇ ਪ੍ਰਸਿੱਧ ਡਾਇਰੀ ਲਿਖਣ ਵਾਲੀ ਯਹੂਦੀ ਕੁੜੀ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਹਾਨਾ ਆਰੈਂਟ",
+    "ਰੋਜ਼ਾ ਲਕਜ਼ਮਬਰਗ",
+    "ਗੋਲਡਾ ਮੇਅਰ",
+    "ਐਨ ਫਰੈਂਕ"
+   ],
+   "explanation": "1945 ਵਿੱਚ ਬਰਗਨ-ਬੈਲਸਨ ਕੈਂਪ ਵਿੱਚ ਉਸ ਦੀ ਮੌਤ ਹੋਈ।"
+  }
+ },
+ "WHI-CP010-Q037": {
+  "en": {
+   "stem": "Which British commander defeated Rommel at El Alamein in 1942?",
+   "options": [
+    "Bernard Montgomery",
+    "Louis Mountbatten",
+    "Claude Auchinleck",
+    "William Slim"
+   ],
+   "explanation": "He led the British Eighth Army."
+  },
+  "hi": {
+   "stem": "1942 में अल अलामीन में रोमेल को किस ब्रिटिश सेनापति ने हराया?",
+   "options": [
+    "बर्नार्ड मोंटगोमरी",
+    "लुई माउंटबेटन",
+    "क्लाउड ऑचिनलेक",
+    "विलियम स्लिम"
+   ],
+   "explanation": "उन्होंने ब्रिटिश आठवीं सेना का नेतृत्व किया।"
+  },
+  "pa": {
+   "stem": "1942 ਵਿੱਚ ਅਲ ਅਲਾਮੇਨ ਵਿਖੇ ਰੋਮੇਲ ਨੂੰ ਕਿਸ ਬਰਤਾਨਵੀ ਜਰਨੈਲ ਨੇ ਹਰਾਇਆ?",
+   "options": [
+    "ਬਰਨਾਰਡ ਮੌਂਟਗੋਮਰੀ",
+    "ਲੂਈ ਮਾਊਂਟਬੈਟਨ",
+    "ਕਲਾਡ ਔਕਿਨਲੈੱਕ",
+    "ਵਿਲੀਅਮ ਸਲਿਮ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਬਰਤਾਨਵੀ ਅੱਠਵੀਂ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।"
+  }
+ },
+ "WHI-CP010-Q039": {
+  "en": {
+   "stem": "Who was the emperor of Japan during the Second World War?",
+   "options": [
+    "Meiji",
+    "Akihito",
+    "Hirohito",
+    "Hideki Tojo"
+   ],
+   "explanation": "Tojo was the Prime Minister for most of the war."
+  },
+  "hi": {
+   "stem": "द्वितीय विश्व युद्ध के समय जापान के सम्राट कौन थे?",
+   "options": [
+    "मेइजी",
+    "अकिहितो",
+    "हिरोहितो",
+    "हिदेकी तोजो"
+   ],
+   "explanation": "तोजो युद्ध के अधिकांश समय प्रधानमंत्री थे।"
+  },
+  "pa": {
+   "stem": "ਦੂਜੀ ਵਿਸ਼ਵ ਜੰਗ ਵੇਲੇ ਜਪਾਨ ਦਾ ਬਾਦਸ਼ਾਹ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਮੇਈਜੀ",
+    "ਅਕੀਹੀਤੋ",
+    "ਹੀਰੋਹੀਤੋ",
+    "ਹਿਦੇਕੀ ਤੋਜੋ"
+   ],
+   "explanation": "ਤੋਜੋ ਜੰਗ ਦੇ ਬਹੁਤੇ ਸਮੇਂ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸੀ।"
+  }
+ },
+ "WHI-CP010-Q040": {
+  "en": {
+   "stem": "The Japanese advance into India was stopped in 1944 at",
+   "options": [
+    "Kolkata and Dhaka",
+    "Shillong and Guwahati",
+    "Agartala and Aizawl",
+    "Kohima and Imphal"
+   ],
+   "explanation": "The Indian National Army fought beside the Japanese there."
+  },
+  "hi": {
+   "stem": "1944 में भारत की ओर जापानी बढ़त कहाँ रोकी गई?",
+   "options": [
+    "कोलकाता और ढाका",
+    "शिलांग और गुवाहाटी",
+    "अगरतला और आइजोल",
+    "कोहिमा और इंफाल"
+   ],
+   "explanation": "वहाँ आजाद हिंद फौज जापानियों के साथ लड़ी।"
+  },
+  "pa": {
+   "stem": "1944 ਵਿੱਚ ਭਾਰਤ ਵੱਲ ਜਪਾਨੀ ਫ਼ੌਜ ਨੂੰ ਕਿੱਥੇ ਰੋਕਿਆ ਗਿਆ?",
+   "options": [
+    "ਕੋਲਕਾਤਾ ਅਤੇ ਢਾਕਾ",
+    "ਸ਼ਿਲਾਂਗ ਅਤੇ ਗੁਹਾਟੀ",
+    "ਅਗਰਤਲਾ ਅਤੇ ਆਈਜ਼ੋਲ",
+    "ਕੋਹਿਮਾ ਅਤੇ ਇੰਫਾਲ"
+   ],
+   "explanation": "ਉੱਥੇ ਆਜ਼ਾਦ ਹਿੰਦ ਫ਼ੌਜ ਜਪਾਨੀਆਂ ਨਾਲ ਮਿਲ ਕੇ ਲੜੀ।"
+  }
+ },
+ "WHI-CP010-Q043": {
+  "en": {
+   "stem": "Which Soviet marshal led the capture of Berlin in 1945?",
+   "options": [
+    "Vyacheslav Molotov",
+    "Leon Trotsky",
+    "Georgy Zhukov",
+    "Nikita Khrushchev"
+   ],
+   "explanation": "He had also planned the Soviet attack at Stalingrad."
+  },
+  "hi": {
+   "stem": "1945 में बर्लिन पर अधिकार करने वाली सेना का नेतृत्व किस सोवियत मार्शल ने किया?",
+   "options": [
+    "व्याचेस्लाव मोलोतोव",
+    "लियोन ट्रॉट्स्की",
+    "जॉर्जी जुकोव",
+    "निकिता ख्रुश्चेव"
+   ],
+   "explanation": "उन्होंने स्टालिनग्राद में सोवियत हमले की योजना भी बनाई थी।"
+  },
+  "pa": {
+   "stem": "1945 ਵਿੱਚ ਬਰਲਿਨ ਉੱਤੇ ਕਬਜ਼ਾ ਕਰਨ ਵਾਲੀ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਕਿਸ ਸੋਵੀਅਤ ਮਾਰਸ਼ਲ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਵਿਆਚੇਸਲਾਵ ਮੋਲੋਟੋਵ",
+    "ਲਿਓਨ ਟ੍ਰਾਟਸਕੀ",
+    "ਜਿਓਰਗੀ ਜ਼ੂਕੋਵ",
+    "ਨਿਕੀਤਾ ਖ਼ਰੁਸ਼ਚੇਵ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਸਟਾਲਿਨਗਰਾਦ ਵਿੱਚ ਸੋਵੀਅਤ ਹਮਲੇ ਦੀ ਯੋਜਨਾ ਵੀ ਬਣਾਈ ਸੀ।"
+  }
+ },
+ "WHI-CP010-Q044": {
+  "en": {
+   "stem": "Who led the ‘Free French’ from London after France fell in 1940?",
+   "options": [
+    "Philippe Pétain",
+    "Pierre Laval",
+    "Ferdinand Foch",
+    "Charles de Gaulle"
+   ],
+   "explanation": "Pétain headed the Vichy government that worked with Germany."
+  },
+  "hi": {
+   "stem": "1940 में फ्रांस की हार के बाद लंदन से ‘स्वतंत्र फ्रांस’ का नेतृत्व किसने किया?",
+   "options": [
+    "फिलिप पेतां",
+    "पियरे लावाल",
+    "फर्डिनेंड फॉश",
+    "चार्ल्स डी गॉल"
+   ],
+   "explanation": "पेतां जर्मनी से सहयोग करने वाली विशी सरकार के प्रमुख थे।"
+  },
+  "pa": {
+   "stem": "1940 ਵਿੱਚ ਫ਼ਰਾਂਸ ਦੀ ਹਾਰ ਤੋਂ ਬਾਅਦ ਲੰਡਨ ਤੋਂ ‘ਆਜ਼ਾਦ ਫ਼ਰਾਂਸ’ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਫਿਲਿਪ ਪੇਤਾਂ",
+    "ਪੀਅਰ ਲਾਵਾਲ",
+    "ਫਰਡੀਨੈਂਡ ਫੌਸ਼",
+    "ਸ਼ਾਰਲ ਦ ਗੌਲ"
+   ],
+   "explanation": "ਪੇਤਾਂ ਜਰਮਨੀ ਦਾ ਸਾਥ ਦੇਣ ਵਾਲੀ ਵਿਸ਼ੀ ਸਰਕਾਰ ਦਾ ਮੁਖੀ ਸੀ।"
+  }
+ },
+ "WHI-CP010-Q045": {
+  "en": {
+   "stem": "Which Soviet city was under German siege for about 900 days?",
+   "options": [
+    "Leningrad",
+    "Moscow",
+    "Stalingrad",
+    "Kiev"
+   ],
+   "explanation": "The siege lasted from September 1941 to January 1944."
+  },
+  "hi": {
+   "stem": "कौन-सा सोवियत नगर लगभग 900 दिन जर्मन घेरे में रहा?",
+   "options": [
+    "लेनिनग्राद",
+    "मॉस्को",
+    "स्टालिनग्राद",
+    "कीव"
+   ],
+   "explanation": "यह घेरा सितंबर 1941 से जनवरी 1944 तक रहा।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਸੋਵੀਅਤ ਸ਼ਹਿਰ ਲਗਭਗ 900 ਦਿਨ ਜਰਮਨ ਘੇਰੇ ਵਿੱਚ ਰਿਹਾ?",
+   "options": [
+    "ਲੈਨਿਨਗਰਾਦ",
+    "ਮਾਸਕੋ",
+    "ਸਟਾਲਿਨਗਰਾਦ",
+    "ਕੀਵ"
+   ],
+   "explanation": "ਇਹ ਘੇਰਾ ਸਤੰਬਰ 1941 ਤੋਂ ਜਨਵਰੀ 1944 ਤੱਕ ਰਿਹਾ।"
+  }
+ },
+ "WHI-CP010-Q046": {
+  "en": {
+   "stem": "The line of French forts along the German border was the",
+   "options": [
+    "Siegfried Line",
+    "Maginot Line",
+    "Curzon Line",
+    "Radcliffe Line"
+   ],
+   "explanation": "The German army went around it in 1940."
+  },
+  "hi": {
+   "stem": "जर्मन सीमा पर फ्रांसीसी किलों की कतार क्या कहलाती थी?",
+   "options": [
+    "सीगफ्रीड रेखा",
+    "मैजिनो रेखा",
+    "कर्जन रेखा",
+    "रैडक्लिफ रेखा"
+   ],
+   "explanation": "1940 में जर्मन सेना इसका चक्कर लगाकर निकल गई।"
+  },
+  "pa": {
+   "stem": "ਜਰਮਨ ਹੱਦ ਉੱਤੇ ਫ਼ਰਾਂਸੀਸੀ ਕਿਲ੍ਹਿਆਂ ਦੀ ਕਤਾਰ ਕੀ ਕਹਾਉਂਦੀ ਸੀ?",
+   "options": [
+    "ਸੀਗਫਰੀਡ ਰੇਖਾ",
+    "ਮੈਜੀਨੋ ਰੇਖਾ",
+    "ਕਰਜ਼ਨ ਰੇਖਾ",
+    "ਰੈਡਕਲਿਫ਼ ਰੇਖਾ"
+   ],
+   "explanation": "1940 ਵਿੱਚ ਜਰਮਨ ਫ਼ੌਜ ਇਸ ਦੇ ਪਾਸੇ ਤੋਂ ਲੰਘ ਗਈ।"
+  }
+ },
+ "WHI-CP010-Q048": {
+  "en": {
+   "stem": "Pearl Harbor, attacked by Japan on 7 December 1941, is in",
+   "options": [
+    "California",
+    "Philippines",
+    "Alaska",
+    "Hawaii"
+   ],
+   "explanation": "It was the base of the US Pacific Fleet."
+  },
+  "hi": {
+   "stem": "7 दिसंबर 1941 को जापान के हमले का शिकार पर्ल हार्बर कहाँ है?",
+   "options": [
+    "कैलिफोर्निया",
+    "फिलीपींस",
+    "अलास्का",
+    "हवाई"
+   ],
+   "explanation": "यह अमेरिकी प्रशांत बेड़े का अड्डा था।"
+  },
+  "pa": {
+   "stem": "7 ਦਸੰਬਰ 1941 ਨੂੰ ਜਪਾਨ ਦੇ ਹਮਲੇ ਦਾ ਸ਼ਿਕਾਰ ਪਰਲ ਹਾਰਬਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਕੈਲੀਫੋਰਨੀਆ",
+    "ਫਿਲੀਪੀਨਜ਼",
+    "ਅਲਾਸਕਾ",
+    "ਹਵਾਈ"
+   ],
+   "explanation": "ਇਹ ਅਮਰੀਕੀ ਪ੍ਰਸ਼ਾਂਤ ਬੇੜੇ ਦਾ ਅੱਡਾ ਸੀ।"
+  }
+ },
+ "WHI-CP010-Q049": {
+  "en": {
+   "stem": "The ‘Winter War’ of 1939–40 was fought between the Soviet Union and",
+   "options": [
+    "Finland",
+    "Poland",
+    "Norway",
+    "Sweden"
+   ],
+   "explanation": "The League of Nations expelled the USSR for this attack."
+  },
+  "hi": {
+   "stem": "1939–40 का ‘शीतकालीन युद्ध’ सोवियत संघ और किसके बीच हुआ?",
+   "options": [
+    "फिनलैंड",
+    "पोलैंड",
+    "नॉर्वे",
+    "स्वीडन"
+   ],
+   "explanation": "इस हमले के कारण राष्ट्र संघ ने सोवियत संघ को निकाल दिया।"
+  },
+  "pa": {
+   "stem": "1939–40 ਦੀ ‘ਸਰਦੀਆਂ ਦੀ ਜੰਗ’ ਸੋਵੀਅਤ ਸੰਘ ਅਤੇ ਕਿਸ ਵਿਚਕਾਰ ਹੋਈ?",
+   "options": [
+    "ਫਿਨਲੈਂਡ",
+    "ਪੋਲੈਂਡ",
+    "ਨਾਰਵੇ",
+    "ਸਵੀਡਨ"
+   ],
+   "explanation": "ਇਸ ਹਮਲੇ ਕਾਰਨ ਰਾਸ਼ਟਰ ਸੰਘ ਨੇ ਸੋਵੀਅਤ ਸੰਘ ਨੂੰ ਕੱਢ ਦਿੱਤਾ।"
+  }
+ },
+ "WHI-CP010-Q050": {
+  "en": {
+   "stem": "The word ‘quisling’ for a traitor comes from a politician of",
+   "options": [
+    "Denmark",
+    "Norway",
+    "Belgium",
+    "Finland"
+   ],
+   "explanation": "Vidkun Quisling headed the pro-Nazi government there."
+  },
+  "hi": {
+   "stem": "गद्दार के लिए ‘क्विसलिंग’ शब्द किस देश के नेता के नाम से आया?",
+   "options": [
+    "डेनमार्क",
+    "नॉर्वे",
+    "बेल्जियम",
+    "फिनलैंड"
+   ],
+   "explanation": "विद्कुन क्विसलिंग वहाँ की नाजी समर्थक सरकार का प्रमुख था।"
+  },
+  "pa": {
+   "stem": "ਗ਼ੱਦਾਰ ਲਈ ‘ਕੁਇਜ਼ਲਿੰਗ’ ਸ਼ਬਦ ਕਿਸ ਦੇਸ਼ ਦੇ ਆਗੂ ਦੇ ਨਾਂ ਤੋਂ ਆਇਆ?",
+   "options": [
+    "ਡੈਨਮਾਰਕ",
+    "ਨਾਰਵੇ",
+    "ਬੈਲਜੀਅਮ",
+    "ਫਿਨਲੈਂਡ"
+   ],
+   "explanation": "ਵਿਦਕੁਨ ਕੁਇਜ਼ਲਿੰਗ ਉੱਥੋਂ ਦੀ ਨਾਜ਼ੀ-ਪੱਖੀ ਸਰਕਾਰ ਦਾ ਮੁਖੀ ਸੀ।"
+  }
+ },
+ "WHI-CP010-Q053": {
+  "en": {
+   "stem": "The American plane that dropped the atom bomb on Hiroshima was the",
+   "options": [
+    "Enola Gay",
+    "Bockscar",
+    "Spirit of St. Louis",
+    "Memphis Belle"
+   ],
+   "explanation": "Bockscar carried the Nagasaki bomb."
+  },
+  "hi": {
+   "stem": "हिरोशिमा पर परमाणु बम गिराने वाला अमेरिकी विमान कौन-सा था?",
+   "options": [
+    "एनोला गे",
+    "बॉक्सकार",
+    "स्पिरिट ऑफ सेंट लुइस",
+    "मेम्फिस बेल"
+   ],
+   "explanation": "नागासाकी का बम बॉक्सकार ले गया।"
+  },
+  "pa": {
+   "stem": "ਹੀਰੋਸ਼ੀਮਾ ਉੱਤੇ ਪਰਮਾਣੂ ਬੰਬ ਸੁੱਟਣ ਵਾਲਾ ਅਮਰੀਕੀ ਜਹਾਜ਼ ਕਿਹੜਾ ਸੀ?",
+   "options": [
+    "ਐਨੋਲਾ ਗੇਅ",
+    "ਬੌਕਸਕਾਰ",
+    "ਸਪਿਰਿਟ ਆਫ਼ ਸੇਂਟ ਲੂਈਸ",
+    "ਮੈਂਫਿਸ ਬੈੱਲ"
+   ],
+   "explanation": "ਨਾਗਾਸਾਕੀ ਦਾ ਬੰਬ ਬੌਕਸਕਾਰ ਲੈ ਕੇ ਗਿਆ।"
+  }
+ },
+ "WHI-CP010-Q057": {
+  "en": {
+   "stem": "Which is the correct order of these events?",
+   "options": [
+    "Fall of France → Pearl Harbor → D-Day → Hiroshima",
+    "Pearl Harbor → Fall of France → Hiroshima → D-Day",
+    "D-Day → Pearl Harbor → Fall of France → Hiroshima",
+    "Fall of France → D-Day → Pearl Harbor → Hiroshima"
+   ],
+   "explanation": "The years are 1940, 1941, 1944 and 1945."
+  },
+  "hi": {
+   "stem": "इन घटनाओं का सही क्रम कौन-सा है?",
+   "options": [
+    "फ्रांस की हार → पर्ल हार्बर → डी-डे → हिरोशिमा",
+    "पर्ल हार्बर → फ्रांस की हार → हिरोशिमा → डी-डे",
+    "डी-डे → पर्ल हार्बर → फ्रांस की हार → हिरोशिमा",
+    "फ्रांस की हार → डी-डे → पर्ल हार्बर → हिरोशिमा"
+   ],
+   "explanation": "वर्ष 1940, 1941, 1944 और 1945 हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਫ਼ਰਾਂਸ ਦੀ ਹਾਰ → ਪਰਲ ਹਾਰਬਰ → ਡੀ-ਡੇਅ → ਹੀਰੋਸ਼ੀਮਾ",
+    "ਪਰਲ ਹਾਰਬਰ → ਫ਼ਰਾਂਸ ਦੀ ਹਾਰ → ਹੀਰੋਸ਼ੀਮਾ → ਡੀ-ਡੇਅ",
+    "ਡੀ-ਡੇਅ → ਪਰਲ ਹਾਰਬਰ → ਫ਼ਰਾਂਸ ਦੀ ਹਾਰ → ਹੀਰੋਸ਼ੀਮਾ",
+    "ਫ਼ਰਾਂਸ ਦੀ ਹਾਰ → ਡੀ-ਡੇਅ → ਪਰਲ ਹਾਰਬਰ → ਹੀਰੋਸ਼ੀਮਾ"
+   ],
+   "explanation": "ਸਾਲ 1940, 1941, 1944 ਅਤੇ 1945 ਹਨ।"
+  }
+ },
+ "WHI-CP010-Q058": {
+  "en": {
+   "stem": "Which American general accepted Japan’s surrender on the ship USS Missouri?",
+   "options": [
+    "Dwight Eisenhower",
+    "Douglas MacArthur",
+    "George Marshall",
+    "Chester Nimitz"
+   ],
+   "explanation": "He then governed occupied Japan."
+  },
+  "hi": {
+   "stem": "यूएसएस मिसौरी जहाज पर जापान का आत्मसमर्पण किस अमेरिकी जनरल ने स्वीकार किया?",
+   "options": [
+    "ड्वाइट आइजनहावर",
+    "डगलस मैकआर्थर",
+    "जॉर्ज मार्शल",
+    "चेस्टर निमित्ज"
+   ],
+   "explanation": "इसके बाद उन्होंने अधिकृत जापान का शासन चलाया।"
+  },
+  "pa": {
+   "stem": "ਯੂਐੱਸਐੱਸ ਮਿਸੂਰੀ ਜਹਾਜ਼ ਉੱਤੇ ਜਪਾਨ ਦਾ ਸਮਰਪਣ ਕਿਸ ਅਮਰੀਕੀ ਜਰਨੈਲ ਨੇ ਲਿਆ?",
+   "options": [
+    "ਡਵਾਈਟ ਆਈਜ਼ਨਹਾਵਰ",
+    "ਡਗਲਸ ਮੈਕਆਰਥਰ",
+    "ਜਾਰਜ ਮਾਰਸ਼ਲ",
+    "ਚੈਸਟਰ ਨਿਮਿਟਜ਼"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਉਸ ਨੇ ਕਬਜ਼ੇ ਹੇਠਲੇ ਜਪਾਨ ਦਾ ਪ੍ਰਬੰਧ ਚਲਾਇਆ।"
+  }
+ },
+ "WHI-CP010-Q059": {
+  "en": {
+   "stem": "How did Mussolini die in April 1945?",
+   "options": [
+    "Killed in an air raid",
+    "Suicide in Rome",
+    "Shot by Italian partisans",
+    "Hanged at Nuremberg"
+   ],
+   "explanation": "He was caught near Lake Como while trying to escape."
+  },
+  "hi": {
+   "stem": "अप्रैल 1945 में मुसोलिनी की मृत्यु कैसे हुई?",
+   "options": [
+    "हवाई हमले में मारा गया",
+    "रोम में आत्महत्या की",
+    "इतालवी छापामारों ने गोली मारी",
+    "न्यूरेमबर्ग में फाँसी हुई"
+   ],
+   "explanation": "भागने का प्रयास करते हुए वह कोमो झील के पास पकड़ा गया।"
+  },
+  "pa": {
+   "stem": "ਅਪ੍ਰੈਲ 1945 ਵਿੱਚ ਮੁਸੋਲਿਨੀ ਦੀ ਮੌਤ ਕਿਵੇਂ ਹੋਈ?",
+   "options": [
+    "ਹਵਾਈ ਹਮਲੇ ਵਿੱਚ ਮਾਰਿਆ ਗਿਆ",
+    "ਰੋਮ ਵਿੱਚ ਖ਼ੁਦਕੁਸ਼ੀ ਕੀਤੀ",
+    "ਇਤਾਲਵੀ ਛਾਪਾਮਾਰਾਂ ਨੇ ਗੋਲੀ ਮਾਰੀ",
+    "ਨੂਰਨਬਰਗ ਵਿੱਚ ਫਾਂਸੀ ਹੋਈ"
+   ],
+   "explanation": "ਭੱਜਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਦਿਆਂ ਉਹ ਕੋਮੋ ਝੀਲ ਨੇੜੇ ਫੜਿਆ ਗਿਆ।"
+  }
+ },
+ "WHI-CP010-Q060": {
+  "en": {
+   "stem": "At Yalta in 1945, the ‘Big Three’ were Churchill, Stalin and",
+   "options": [
+    "Harry S. Truman",
+    "Charles de Gaulle",
+    "Chiang Kai-shek",
+    "Franklin D. Roosevelt"
+   ],
+   "explanation": "Truman took his place at Potsdam in July."
+  },
+  "hi": {
+   "stem": "1945 में याल्टा में ‘तीन बड़े’ नेता चर्चिल, स्टालिन और कौन थे?",
+   "options": [
+    "हैरी एस. ट्रूमैन",
+    "चार्ल्स डी गॉल",
+    "च्यांग काई-शेक",
+    "फ्रैंकलिन डी. रूजवेल्ट"
+   ],
+   "explanation": "जुलाई में पॉट्सडैम में ट्रूमैन ने उनकी जगह ली।"
+  },
+  "pa": {
+   "stem": "1945 ਵਿੱਚ ਯਾਲਟਾ ਵਿਖੇ ‘ਤਿੰਨ ਵੱਡੇ’ ਆਗੂ ਚਰਚਿਲ, ਸਟਾਲਿਨ ਅਤੇ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਹੈਰੀ ਐੱਸ. ਟਰੂਮੈਨ",
+    "ਸ਼ਾਰਲ ਦ ਗੌਲ",
+    "ਚਿਆਂਗ ਕਾਈ-ਸ਼ੇਕ",
+    "ਫਰੈਂਕਲਿਨ ਡੀ. ਰੂਜ਼ਵੈਲਟ"
+   ],
+   "explanation": "ਜੁਲਾਈ ਵਿੱਚ ਪੌਟਸਡੈਮ ਵਿਖੇ ਟਰੂਮੈਨ ਨੇ ਉਸ ਦੀ ਥਾਂ ਲਈ।"
+  }
  }
 }
