@@ -354,6 +354,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
     const cpOffset = stableSeed(`${baseSeed}:cp`) - 1;
     const questions: Record<string, unknown>[] = [];
     const used = request.punExcludedKeys ? new Set(request.punExcludedKeys) : undefined;
+    const familyCounts = new Map<string, number>();
     const batchKeys = new Set<string>();
     let spellingIndex = 0;
     const seenByFamily = new Map<string, Set<string>>();
@@ -373,7 +374,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         throw new Error(`${cp.cpId} has no family ${selection.familyId}`);
       }
 
-      const difficulty = chooseDifficulty(
+      let difficulty = chooseDifficulty(
         requestedDifficulty,
         explicitFamily,
         requestedDifficulty === "Mixed" && !explicitFamily ? index + 1 : preliminarySeed,
@@ -395,22 +396,31 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       const limit = batchLimits.get(selector);
       if (cp.cpId === "PUN-001-CP001") {
         // A different set of choices does not make a repeated prompt fresh.
+        const mixed = requestedDifficulty === "Mixed" && !selection.familyId && !!selection.cpId && !!used;
         const eligible = selection.familyId ? [family] : cp.families.filter(f =>
-          f.targetDifficulties.includes(difficulty));
-        const offset = eligible.indexOf(family);
+          mixed || f.targetDifficulties.includes(difficulty));
+        const offset = mixed ? (preliminarySeed - 1) % eligible.length : eligible.indexOf(family);
+        const ordered = eligible.map((_, i) => at(eligible, offset + i));
+        // Fresh draws cover eligible families before revisiting them. Keep
+        // seeded replay order and the whole-chapter difficulty cycle intact.
+        if (used) ordered.sort((a,b) =>
+          (familyCounts.get(a.familyId) ?? 0) - (familyCounts.get(b.familyId) ?? 0));
         const firstSeed = generationSeed;
         let found = false;
-        for (let k = 0; k < eligible.length && !found; k++) {
-          family = at(eligible,offset+k);
+        for (const candidate of ordered) {
+          if (found) break;
+          family = candidate;
+          if (mixed) difficulty = candidate.targetDifficulties[0]!;
           const capacity = cp001Capacity[family.familyId]!;
           const attempts = Math.min(capacity, batchKeys.size + (used?.size ?? 0) + 1);
           for (let step = 0; step < attempts; step++) {
             generationSeed = firstSeed + step;
-            if (step || k) question = family.generate(generationSeed,difficulty);
+            question = family.generate(generationSeed, difficulty);
             const stem = question.stem.normalize("NFC").trim();
             if (batchKeys.has(stem)) continue;
-            const key = punKey(stem,question.options);
+            const key = punKey(stem, question.options, question.id, question.correctIndex);
             if (used?.has(key)) continue;
+            familyCounts.set(family.familyId, (familyCounts.get(family.familyId) ?? 0) + 1);
             batchKeys.add(stem);
             used?.add(key);
             found = true;
