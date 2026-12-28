@@ -1,3 +1,4 @@
+import { attachDiReview } from "../question-studio/di-review";
 import { Router } from "express";
 
 import { sqlClient } from "../lib/db";
@@ -512,6 +513,8 @@ router.get("/review-page", requireAdminPermission("content.generation.read"), as
               'seed', v.payload -> 'seed',
               'qlId', v.payload -> 'qlId',
               'qlName', v.payload -> 'qlName',
+              'diSource', CASE WHEN COALESCE(v.payload ->> 'packageId', v.payload ->> 'patternId') LIKE 'DI-%'
+                THEN v.payload -> 'stimulus' END,
               'stimulusSvgs', v.payload -> 'stimulusSvgs',
               'optionSvgs', v.payload -> 'optionSvgs',
               'explanationSvgs', v.payload -> 'explanationSvgs',
@@ -557,6 +560,7 @@ router.get("/review-page", requireAdminPermission("content.generation.read"), as
       const runId = String(item.generationRunId);
       const bucket = itemsByRun.get(runId) ?? [];
       const payload = item.payload as Record<string, unknown> | null;
+      if (payload) attachDiReview(payload);
       const saved = payload && readPersistedNativeSnapshot({
         ...payload, nativeReviewSnapshot: item.savedNativeReview,
       });
