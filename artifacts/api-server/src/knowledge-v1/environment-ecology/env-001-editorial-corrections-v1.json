@@ -5662,5 +5662,2693 @@
    ],
    "explanation": "ਇਹ ਇੰਚਿਓਨ ਦੇ ਸੌਂਗਡੋ ਵਿੱਚ ਹੈ ਅਤੇ ਵਿਕਾਸਸ਼ੀਲ ਦੇਸ਼ਾਂ ਦੀ ਮਦਦ ਕਰਦਾ ਹੈ।"
   }
+ },
+ "ENV-CP015-V1-012": {
+  "en": {
+   "stem": "Within how many months should the National Green Tribunal try to decide a case?",
+   "options": [
+    "Two",
+    "Twelve",
+    "Twenty-four",
+    "Six"
+   ],
+   "explanation": "The period is counted from the date of filing."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय हरित अधिकरण को किसी मामले का निपटारा कितने महीनों में करने का प्रयास करना होता है?",
+   "options": [
+    "दो",
+    "बारह",
+    "चौबीस",
+    "छह"
+   ],
+   "explanation": "यह अवधि मामला दायर होने की तिथि से गिनी जाती है।"
+  },
+  "pa": {
+   "stem": "ਨੈਸ਼ਨਲ ਗ੍ਰੀਨ ਟ੍ਰਿਬਿਊਨਲ ਨੇ ਕਿਸੇ ਮਾਮਲੇ ਦਾ ਨਿਪਟਾਰਾ ਕਿੰਨੇ ਮਹੀਨਿਆਂ ਵਿੱਚ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਨੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਦੋ",
+    "ਬਾਰਾਂ",
+    "ਚੌਵੀ",
+    "ਛੇ"
+   ],
+   "explanation": "ਇਹ ਸਮਾਂ ਮਾਮਲਾ ਦਾਇਰ ਹੋਣ ਦੀ ਤਾਰੀਖ਼ ਤੋਂ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP015-V1-015": {
+  "en": {
+   "stem": "Articles 48A and 51A(g) on the environment were added by which Constitutional Amendment?",
+   "options": [
+    "44th",
+    "73rd",
+    "42nd",
+    "86th"
+   ],
+   "explanation": "It was passed in 1976."
+  },
+  "hi": {
+   "stem": "पर्यावरण संबंधी अनुच्छेद 48A और 51A(g) किस संविधान संशोधन से जोड़े गए?",
+   "options": [
+    "44वाँ",
+    "73वाँ",
+    "42वाँ",
+    "86वाँ"
+   ],
+   "explanation": "यह 1976 में पारित हुआ।"
+  },
+  "pa": {
+   "stem": "ਵਾਤਾਵਰਨ ਬਾਰੇ ਅਨੁਛੇਦ 48A ਅਤੇ 51A(g) ਕਿਸ ਸੰਵਿਧਾਨਕ ਸੋਧ ਨਾਲ ਜੋੜੇ ਗਏ?",
+   "options": [
+    "44ਵੀਂ",
+    "73ਵੀਂ",
+    "42ਵੀਂ",
+    "86ਵੀਂ"
+   ],
+   "explanation": "ਇਹ 1976 ਵਿੱਚ ਪਾਸ ਹੋਈ।"
+  }
+ },
+ "ENV-CP015-V1-024": {
+  "en": {
+   "stem": "Coastal Regulation Zone (CRZ) rules are issued under which Act?",
+   "options": [
+    "Water Act, 1974",
+    "Indian Forest Act, 1927",
+    "Biological Diversity Act, 2002",
+    "Environment (Protection) Act, 1986"
+   ],
+   "explanation": "They control construction and industry near the sea shore."
+  },
+  "hi": {
+   "stem": "तटीय विनियमन क्षेत्र (CRZ) के नियम किस अधिनियम के अंतर्गत जारी होते हैं?",
+   "options": [
+    "जल अधिनियम, 1974",
+    "भारतीय वन अधिनियम, 1927",
+    "जैव विविधता अधिनियम, 2002",
+    "पर्यावरण (संरक्षण) अधिनियम, 1986"
+   ],
+   "explanation": "ये समुद्र तट के पास निर्माण और उद्योग को नियंत्रित करते हैं।"
+  },
+  "pa": {
+   "stem": "ਤੱਟੀ ਨਿਯਮ ਖੇਤਰ (CRZ) ਦੇ ਨਿਯਮ ਕਿਸ ਐਕਟ ਅਧੀਨ ਜਾਰੀ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "ਜਲ ਐਕਟ, 1974",
+    "ਭਾਰਤੀ ਵਣ ਐਕਟ, 1927",
+    "ਜੈਵ ਵਿਭਿੰਨਤਾ ਐਕਟ, 2002",
+    "ਵਾਤਾਵਰਨ (ਸੁਰੱਖਿਆ) ਐਕਟ, 1986"
+   ],
+   "explanation": "ਇਹ ਸਮੁੰਦਰੀ ਕੰਢੇ ਨੇੜੇ ਉਸਾਰੀ ਅਤੇ ਉਦਯੋਗਾਂ ਨੂੰ ਕੰਟਰੋਲ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP015-V1-030": {
+  "en": {
+   "stem": "Which Article of the Constitution directs the State to protect the environment, forests and wildlife?",
+   "options": [
+    "Article 21",
+    "Article 48A",
+    "Article 44",
+    "Article 50"
+   ],
+   "explanation": "It is a Directive Principle added in 1976."
+  },
+  "hi": {
+   "stem": "संविधान का कौन-सा अनुच्छेद राज्य को पर्यावरण, वन और वन्यजीव की रक्षा का निर्देश देता है?",
+   "options": [
+    "अनुच्छेद 21",
+    "अनुच्छेद 48A",
+    "अनुच्छेद 44",
+    "अनुच्छेद 50"
+   ],
+   "explanation": "यह 1976 में जोड़ा गया नीति निदेशक तत्व है।"
+  },
+  "pa": {
+   "stem": "ਸੰਵਿਧਾਨ ਦਾ ਕਿਹੜਾ ਅਨੁਛੇਦ ਰਾਜ ਨੂੰ ਵਾਤਾਵਰਨ, ਜੰਗਲਾਂ ਅਤੇ ਜੰਗਲੀ ਜੀਵਾਂ ਦੀ ਰਾਖੀ ਦਾ ਨਿਰਦੇਸ਼ ਦਿੰਦਾ ਹੈ?",
+   "options": [
+    "ਅਨੁਛੇਦ 21",
+    "ਅਨੁਛੇਦ 48A",
+    "ਅਨੁਛੇਦ 44",
+    "ਅਨੁਛੇਦ 50"
+   ],
+   "explanation": "ਇਹ 1976 ਵਿੱਚ ਜੋੜਿਆ ਗਿਆ ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਹੈ।"
+  }
+ },
+ "ENV-CP015-V1-035": {
+  "en": {
+   "stem": "Courts have read the right to a clean environment into which Fundamental Right?",
+   "options": [
+    "Article 14",
+    "Article 25",
+    "Article 21",
+    "Article 29"
+   ],
+   "explanation": "The Supreme Court treats it as a part of the right to life."
+  },
+  "hi": {
+   "stem": "न्यायालयों ने स्वच्छ पर्यावरण के अधिकार को किस मूल अधिकार का भाग माना है?",
+   "options": [
+    "अनुच्छेद 14",
+    "अनुच्छेद 25",
+    "अनुच्छेद 21",
+    "अनुच्छेद 29"
+   ],
+   "explanation": "सर्वोच्च न्यायालय इसे जीवन के अधिकार का अंग मानता है।"
+  },
+  "pa": {
+   "stem": "ਅਦਾਲਤਾਂ ਨੇ ਸਾਫ਼ ਵਾਤਾਵਰਨ ਦੇ ਹੱਕ ਨੂੰ ਕਿਸ ਮੂਲ ਅਧਿਕਾਰ ਦਾ ਹਿੱਸਾ ਮੰਨਿਆ ਹੈ?",
+   "options": [
+    "ਅਨੁਛੇਦ 14",
+    "ਅਨੁਛੇਦ 25",
+    "ਅਨੁਛੇਦ 21",
+    "ਅਨੁਛੇਦ 29"
+   ],
+   "explanation": "ਸੁਪਰੀਮ ਕੋਰਟ ਇਸ ਨੂੰ ਜੀਵਨ ਦੇ ਅਧਿਕਾਰ ਦਾ ਹਿੱਸਾ ਮੰਨਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP015-V1-037": {
+  "en": {
+   "stem": "Under which Article is protecting the natural environment a duty of every citizen?",
+   "options": [
+    "Article 51A(g)",
+    "Article 19(1)(g)",
+    "Article 48A",
+    "Article 32"
+   ],
+   "explanation": "It is one of the Fundamental Duties."
+  },
+  "hi": {
+   "stem": "प्राकृतिक पर्यावरण की रक्षा करना किस अनुच्छेद के अंतर्गत प्रत्येक नागरिक का कर्तव्य है?",
+   "options": [
+    "अनुच्छेद 51A(g)",
+    "अनुच्छेद 19(1)(g)",
+    "अनुच्छेद 48A",
+    "अनुच्छेद 32"
+   ],
+   "explanation": "यह मूल कर्तव्यों में से एक है।"
+  },
+  "pa": {
+   "stem": "ਕੁਦਰਤੀ ਵਾਤਾਵਰਨ ਦੀ ਰਾਖੀ ਕਰਨਾ ਕਿਸ ਅਨੁਛੇਦ ਅਧੀਨ ਹਰ ਨਾਗਰਿਕ ਦਾ ਫ਼ਰਜ਼ ਹੈ?",
+   "options": [
+    "ਅਨੁਛੇਦ 51A(g)",
+    "ਅਨੁਛੇਦ 19(1)(g)",
+    "ਅਨੁਛੇਦ 48A",
+    "ਅਨੁਛੇਦ 32"
+   ],
+   "explanation": "ਇਹ ਮੂਲ ਫ਼ਰਜ਼ਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+  }
+ },
+ "ENV-CP015-V1-041": {
+  "en": {
+   "stem": "Where is the principal bench of the National Green Tribunal?",
+   "options": [
+    "New Delhi",
+    "Bhopal",
+    "Chennai",
+    "Kolkata"
+   ],
+   "explanation": "The other benches are at Bhopal, Pune, Kolkata and Chennai."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय हरित अधिकरण की प्रधान पीठ कहाँ है?",
+   "options": [
+    "नई दिल्ली",
+    "भोपाल",
+    "चेन्नई",
+    "कोलकाता"
+   ],
+   "explanation": "अन्य पीठें भोपाल, पुणे, कोलकाता और चेन्नई में हैं।"
+  },
+  "pa": {
+   "stem": "ਨੈਸ਼ਨਲ ਗ੍ਰੀਨ ਟ੍ਰਿਬਿਊਨਲ ਦਾ ਮੁੱਖ ਬੈਂਚ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਨਵੀਂ ਦਿੱਲੀ",
+    "ਭੋਪਾਲ",
+    "ਚੇਨਈ",
+    "ਕੋਲਕਾਤਾ"
+   ],
+   "explanation": "ਹੋਰ ਬੈਂਚ ਭੋਪਾਲ, ਪੁਣੇ, ਕੋਲਕਾਤਾ ਅਤੇ ਚੇਨਈ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ "ENV-CP015-V1-042": {
+  "en": {
+   "stem": "The law recognising the forest rights of Scheduled Tribes and other forest dwellers was passed in",
+   "options": [
+    "1980",
+    "2006",
+    "1996",
+    "2013"
+   ],
+   "explanation": "It is known as the Forest Rights Act."
+  },
+  "hi": {
+   "stem": "अनुसूचित जनजातियों और अन्य वनवासियों के वन अधिकारों को मान्यता देने वाला कानून कब पारित हुआ?",
+   "options": [
+    "1980",
+    "2006",
+    "1996",
+    "2013"
+   ],
+   "explanation": "इसे वन अधिकार अधिनियम कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਅਨੁਸੂਚਿਤ ਕਬੀਲਿਆਂ ਅਤੇ ਹੋਰ ਜੰਗਲ ਵਾਸੀਆਂ ਦੇ ਜੰਗਲ ਅਧਿਕਾਰਾਂ ਨੂੰ ਮਾਨਤਾ ਦੇਣ ਵਾਲਾ ਕਾਨੂੰਨ ਕਦੋਂ ਪਾਸ ਹੋਇਆ?",
+   "options": [
+    "1980",
+    "2006",
+    "1996",
+    "2013"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਜੰਗਲ ਅਧਿਕਾਰ ਐਕਟ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP015-V1-044": {
+  "en": {
+   "stem": "The CAMPA Act, 2016 manages money collected for",
+   "options": [
+    "coal mining royalty",
+    "vehicle insurance",
+    "tiger safaris",
+    "compensatory afforestation"
+   ],
+   "explanation": "Those who divert forest land for other uses must pay into this fund."
+  },
+  "hi": {
+   "stem": "CAMPA अधिनियम, 2016 किसके लिए एकत्र धन का प्रबंधन करता है?",
+   "options": [
+    "कोयला खनन रॉयल्टी",
+    "वाहन बीमा",
+    "बाघ सफारी",
+    "प्रतिपूरक वनीकरण"
+   ],
+   "explanation": "वन भूमि को अन्य उपयोग में लेने वालों को इस कोष में राशि देनी होती है।"
+  },
+  "pa": {
+   "stem": "CAMPA ਐਕਟ, 2016 ਕਿਸ ਲਈ ਇਕੱਠੇ ਕੀਤੇ ਪੈਸੇ ਦਾ ਪ੍ਰਬੰਧ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਕੋਲਾ ਖਣਨ ਦੀ ਰਾਇਲਟੀ",
+    "ਵਾਹਨ ਬੀਮਾ",
+    "ਬਾਘ ਸਫਾਰੀ",
+    "ਕੱਟੇ ਜੰਗਲ ਬਦਲੇ ਨਵੇਂ ਰੁੱਖ ਲਾਉਣਾ"
+   ],
+   "explanation": "ਜੰਗਲ ਦੀ ਜ਼ਮੀਨ ਹੋਰ ਕੰਮ ਲਈ ਵਰਤਣ ਵਾਲਿਆਂ ਨੂੰ ਇਸ ਫੰਡ ਵਿੱਚ ਪੈਸੇ ਦੇਣੇ ਪੈਂਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP015-V1-045": {
+  "en": {
+   "stem": "Making the person who causes pollution pay for the damage is called the",
+   "options": [
+    "polluter pays principle",
+    "precautionary principle",
+    "public trust doctrine",
+    "doctrine of severability"
+   ],
+   "explanation": "The National Green Tribunal applies it in its orders."
+  },
+  "hi": {
+   "stem": "प्रदूषण करने वाले से ही हानि की भरपाई कराना क्या कहलाता है?",
+   "options": [
+    "प्रदूषक भुगतान सिद्धांत",
+    "एहतियाती सिद्धांत",
+    "लोक न्यास सिद्धांत",
+    "पृथक्करणीयता का सिद्धांत"
+   ],
+   "explanation": "राष्ट्रीय हरित अधिकरण अपने आदेशों में इसे लागू करता है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਦੂਸ਼ਣ ਕਰਨ ਵਾਲੇ ਤੋਂ ਹੀ ਨੁਕਸਾਨ ਦੀ ਭਰਪਾਈ ਕਰਵਾਉਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪ੍ਰਦੂਸ਼ਕ ਵੱਲੋਂ ਭੁਗਤਾਨ ਦਾ ਸਿਧਾਂਤ",
+    "ਅਗਾਊਂ ਸਾਵਧਾਨੀ ਦਾ ਸਿਧਾਂਤ",
+    "ਲੋਕ ਅਮਾਨਤ ਦਾ ਸਿਧਾਂਤ",
+    "ਵੱਖ ਕਰਨ ਯੋਗਤਾ ਦਾ ਸਿਧਾਂਤ"
+   ],
+   "explanation": "ਨੈਸ਼ਨਲ ਗ੍ਰੀਨ ਟ੍ਰਿਬਿਊਨਲ ਆਪਣੇ ਹੁਕਮਾਂ ਵਿੱਚ ਇਸ ਨੂੰ ਲਾਗੂ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP015-V1-047": {
+  "en": {
+   "stem": "The Public Liability Insurance Act, 1991 gives quick relief to victims of accidents involving",
+   "options": [
+    "road vehicles",
+    "railways",
+    "hazardous substances",
+    "earthquakes"
+   ],
+   "explanation": "Owners who handle such substances must take out insurance."
+  },
+  "hi": {
+   "stem": "लोक दायित्व बीमा अधिनियम, 1991 किससे जुड़ी दुर्घटनाओं के पीड़ितों को शीघ्र राहत देता है?",
+   "options": [
+    "सड़क वाहन",
+    "रेलवे",
+    "खतरनाक पदार्थ",
+    "भूकंप"
+   ],
+   "explanation": "ऐसे पदार्थ रखने वाले मालिकों को बीमा कराना होता है।"
+  },
+  "pa": {
+   "stem": "ਲੋਕ ਦੇਣਦਾਰੀ ਬੀਮਾ ਐਕਟ, 1991 ਕਿਸ ਨਾਲ ਜੁੜੇ ਹਾਦਸਿਆਂ ਦੇ ਪੀੜਤਾਂ ਨੂੰ ਛੇਤੀ ਰਾਹਤ ਦਿੰਦਾ ਹੈ?",
+   "options": [
+    "ਸੜਕੀ ਵਾਹਨ",
+    "ਰੇਲਵੇ",
+    "ਖ਼ਤਰਨਾਕ ਪਦਾਰਥ",
+    "ਭੂਚਾਲ"
+   ],
+   "explanation": "ਅਜਿਹੇ ਪਦਾਰਥ ਰੱਖਣ ਵਾਲੇ ਮਾਲਕਾਂ ਨੂੰ ਬੀਮਾ ਕਰਵਾਉਣਾ ਪੈਂਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP015-V2-056": {
+  "en": {
+   "stem": "Which principle says that lack of full scientific proof is no reason to delay steps against serious harm?",
+   "options": [
+    "Polluter pays principle",
+    "Public trust doctrine",
+    "Absolute liability",
+    "Precautionary principle"
+   ],
+   "explanation": "It is Principle 15 of the Rio Declaration, 1992."
+  },
+  "hi": {
+   "stem": "कौन-सा सिद्धांत कहता है कि पूर्ण वैज्ञानिक प्रमाण न होना गंभीर हानि रोकने में देरी का कारण नहीं है?",
+   "options": [
+    "प्रदूषक भुगतान सिद्धांत",
+    "लोक न्यास सिद्धांत",
+    "पूर्ण दायित्व",
+    "एहतियाती सिद्धांत"
+   ],
+   "explanation": "यह रियो घोषणा, 1992 का सिद्धांत 15 है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਸਿਧਾਂਤ ਕਹਿੰਦਾ ਹੈ ਕਿ ਪੂਰਾ ਵਿਗਿਆਨਕ ਸਬੂਤ ਨਾ ਹੋਣਾ ਗੰਭੀਰ ਨੁਕਸਾਨ ਰੋਕਣ ਵਿੱਚ ਦੇਰੀ ਦਾ ਕਾਰਨ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਪ੍ਰਦੂਸ਼ਕ ਵੱਲੋਂ ਭੁਗਤਾਨ ਦਾ ਸਿਧਾਂਤ",
+    "ਲੋਕ ਅਮਾਨਤ ਦਾ ਸਿਧਾਂਤ",
+    "ਪੂਰੀ ਦੇਣਦਾਰੀ",
+    "ਅਗਾਊਂ ਸਾਵਧਾਨੀ ਦਾ ਸਿਧਾਂਤ"
+   ],
+   "explanation": "ਇਹ ਰੀਓ ਐਲਾਨਨਾਮੇ, 1992 ਦਾ ਸਿਧਾਂਤ 15 ਹੈ।"
+  }
+ },
+ "ENV-CP015-V2-058": {
+  "en": {
+   "stem": "The Environment (Protection) Act, 1986 was passed after which disaster?",
+   "options": [
+    "Chernobyl accident",
+    "Bhopal gas tragedy",
+    "Uttarkashi earthquake",
+    "Latur earthquake"
+   ],
+   "explanation": "The gas leak took place in December 1984."
+  },
+  "hi": {
+   "stem": "पर्यावरण (संरक्षण) अधिनियम, 1986 किस आपदा के बाद पारित हुआ?",
+   "options": [
+    "चेर्नोबिल दुर्घटना",
+    "भोपाल गैस त्रासदी",
+    "उत्तरकाशी भूकंप",
+    "लातूर भूकंप"
+   ],
+   "explanation": "गैस रिसाव दिसंबर 1984 में हुआ था।"
+  },
+  "pa": {
+   "stem": "ਵਾਤਾਵਰਨ (ਸੁਰੱਖਿਆ) ਐਕਟ, 1986 ਕਿਸ ਆਫ਼ਤ ਤੋਂ ਬਾਅਦ ਪਾਸ ਹੋਇਆ?",
+   "options": [
+    "ਚਰਨੋਬਿਲ ਹਾਦਸਾ",
+    "ਭੋਪਾਲ ਗੈਸ ਕਾਂਡ",
+    "ਉੱਤਰਕਾਸ਼ੀ ਭੂਚਾਲ",
+    "ਲਾਤੂਰ ਭੂਚਾਲ"
+   ],
+   "explanation": "ਗੈਸ ਦਸੰਬਰ 1984 ਵਿੱਚ ਲੀਕ ਹੋਈ ਸੀ।"
+  }
+ },
+ "ENV-CP015-V2-059": {
+  "en": {
+   "stem": "M. C. Mehta is well known in India as",
+   "options": [
+    "a wildlife photographer",
+    "an ornithologist",
+    "an environmental lawyer",
+    "a forest officer"
+   ],
+   "explanation": "His cases dealt with the Taj Mahal, the Ganga and vehicle pollution in Delhi."
+  },
+  "hi": {
+   "stem": "एम. सी. मेहता भारत में किस रूप में प्रसिद्ध हैं?",
+   "options": [
+    "वन्यजीव छायाकार",
+    "पक्षी विज्ञानी",
+    "पर्यावरण अधिवक्ता",
+    "वन अधिकारी"
+   ],
+   "explanation": "उनके मुकदमे ताजमहल, गंगा और दिल्ली के वाहन प्रदूषण से जुड़े थे।"
+  },
+  "pa": {
+   "stem": "ਐੱਮ. ਸੀ. ਮਹਿਤਾ ਭਾਰਤ ਵਿੱਚ ਕਿਸ ਵਜੋਂ ਪ੍ਰਸਿੱਧ ਹਨ?",
+   "options": [
+    "ਜੰਗਲੀ ਜੀਵਾਂ ਦੇ ਫੋਟੋਗ੍ਰਾਫਰ",
+    "ਪੰਛੀ ਵਿਗਿਆਨੀ",
+    "ਵਾਤਾਵਰਨ ਦੇ ਵਕੀਲ",
+    "ਵਣ ਅਧਿਕਾਰੀ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਦੇ ਮੁਕੱਦਮੇ ਤਾਜ ਮਹਿਲ, ਗੰਗਾ ਅਤੇ ਦਿੱਲੀ ਦੇ ਵਾਹਨ ਪ੍ਰਦੂਸ਼ਣ ਬਾਰੇ ਸਨ।"
+  }
+ },
+ "ENV-CP016-V1-010": {
+  "en": {
+   "stem": "The National Biodiversity Authority has its headquarters in",
+   "options": [
+    "Dehradun",
+    "Chennai",
+    "New Delhi",
+    "Kolkata"
+   ],
+   "explanation": "It was set up in 2003 under the Biological Diversity Act."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय जैव विविधता प्राधिकरण का मुख्यालय कहाँ है?",
+   "options": [
+    "देहरादून",
+    "चेन्नई",
+    "नई दिल्ली",
+    "कोलकाता"
+   ],
+   "explanation": "यह जैव विविधता अधिनियम के अंतर्गत 2003 में स्थापित हुआ।"
+  },
+  "pa": {
+   "stem": "ਰਾਸ਼ਟਰੀ ਜੈਵ ਵਿਭਿੰਨਤਾ ਅਥਾਰਟੀ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਦੇਹਰਾਦੂਨ",
+    "ਚੇਨਈ",
+    "ਨਵੀਂ ਦਿੱਲੀ",
+    "ਕੋਲਕਾਤਾ"
+   ],
+   "explanation": "ਇਹ ਜੈਵ ਵਿਭਿੰਨਤਾ ਐਕਟ ਅਧੀਨ 2003 ਵਿੱਚ ਬਣੀ।"
+  }
+ },
+ "ENV-CP016-V1-016": {
+  "en": {
+   "stem": "NEERI, the national institute for environmental engineering research, is located at",
+   "options": [
+    "Bhopal",
+    "Dehradun",
+    "Roorkee",
+    "Nagpur"
+   ],
+   "explanation": "It works under the CSIR."
+  },
+  "hi": {
+   "stem": "पर्यावरण अभियांत्रिकी अनुसंधान का राष्ट्रीय संस्थान NEERI कहाँ स्थित है?",
+   "options": [
+    "भोपाल",
+    "देहरादून",
+    "रुड़की",
+    "नागपुर"
+   ],
+   "explanation": "यह CSIR के अंतर्गत कार्य करता है।"
+  },
+  "pa": {
+   "stem": "ਵਾਤਾਵਰਨ ਇੰਜੀਨੀਅਰਿੰਗ ਖੋਜ ਦਾ ਰਾਸ਼ਟਰੀ ਸੰਸਥਾਨ NEERI ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਭੋਪਾਲ",
+    "ਦੇਹਰਾਦੂਨ",
+    "ਰੁੜਕੀ",
+    "ਨਾਗਪੁਰ"
+   ],
+   "explanation": "ਇਹ CSIR ਅਧੀਨ ਕੰਮ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP016-V1-026": {
+  "en": {
+   "stem": "Who is the ex-officio chairperson of the National Board for Wildlife?",
+   "options": [
+    "President",
+    "Prime Minister",
+    "Environment Minister",
+    "Chief Justice of India"
+   ],
+   "explanation": "The Environment Minister is its vice-chairperson."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय वन्यजीव बोर्ड का पदेन अध्यक्ष कौन होता है?",
+   "options": [
+    "राष्ट्रपति",
+    "प्रधानमंत्री",
+    "पर्यावरण मंत्री",
+    "भारत के मुख्य न्यायाधीश"
+   ],
+   "explanation": "पर्यावरण मंत्री इसके उपाध्यक्ष होते हैं।"
+  },
+  "pa": {
+   "stem": "ਰਾਸ਼ਟਰੀ ਜੰਗਲੀ ਜੀਵ ਬੋਰਡ ਦਾ ਅਹੁਦੇ ਕਾਰਨ ਚੇਅਰਮੈਨ ਕੌਣ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਰਾਸ਼ਟਰਪਤੀ",
+    "ਪ੍ਰਧਾਨ ਮੰਤਰੀ",
+    "ਵਾਤਾਵਰਨ ਮੰਤਰੀ",
+    "ਭਾਰਤ ਦਾ ਮੁੱਖ ਜੱਜ"
+   ],
+   "explanation": "ਵਾਤਾਵਰਨ ਮੰਤਰੀ ਇਸ ਦਾ ਉਪ-ਚੇਅਰਮੈਨ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP016-V1-032": {
+  "en": {
+   "stem": "Gaura Devi is remembered for leading village women to save trees in 1974 at",
+   "options": [
+    "Khejarli, Jodhpur",
+    "Sirsi, Karnataka",
+    "Silent Valley, Kerala",
+    "Reni, Chamoli"
+   ],
+   "explanation": "It was a major event of the Chipko movement."
+  },
+  "hi": {
+   "stem": "गौरा देवी 1974 में कहाँ की ग्रामीण महिलाओं के साथ वृक्ष बचाने के लिए याद की जाती हैं?",
+   "options": [
+    "खेजड़ली, जोधपुर",
+    "सिरसी, कर्नाटक",
+    "साइलेंट वैली, केरल",
+    "रैणी, चमोली"
+   ],
+   "explanation": "यह चिपको आंदोलन की प्रमुख घटना थी।"
+  },
+  "pa": {
+   "stem": "ਗੌਰਾ ਦੇਵੀ 1974 ਵਿੱਚ ਕਿੱਥੋਂ ਦੀਆਂ ਪੇਂਡੂ ਔਰਤਾਂ ਨਾਲ ਰੁੱਖ ਬਚਾਉਣ ਲਈ ਯਾਦ ਕੀਤੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਖੇਜੜਲੀ, ਜੋਧਪੁਰ",
+    "ਸਿਰਸੀ, ਕਰਨਾਟਕ",
+    "ਸਾਇਲੈਂਟ ਵੈਲੀ, ਕੇਰਲ",
+    "ਰੈਣੀ, ਚਮੋਲੀ"
+   ],
+   "explanation": "ਇਹ ਚਿਪਕੋ ਅੰਦੋਲਨ ਦੀ ਵੱਡੀ ਘਟਨਾ ਸੀ।"
+  }
+ },
+ "ENV-CP016-V1-038": {
+  "en": {
+   "stem": "Which animal is on the logo of the World Wide Fund for Nature (WWF)?",
+   "options": [
+    "Tiger",
+    "Giant panda",
+    "Red panda",
+    "Polar bear"
+   ],
+   "explanation": "WWF was founded in 1961."
+  },
+  "hi": {
+   "stem": "वर्ल्ड वाइड फंड फॉर नेचर (WWF) के प्रतीक चिह्न पर कौन-सा जीव है?",
+   "options": [
+    "बाघ",
+    "विशाल पांडा",
+    "लाल पांडा",
+    "ध्रुवीय भालू"
+   ],
+   "explanation": "WWF की स्थापना 1961 में हुई।"
+  },
+  "pa": {
+   "stem": "ਵਰਲਡ ਵਾਈਡ ਫੰਡ ਫਾਰ ਨੇਚਰ (WWF) ਦੇ ਨਿਸ਼ਾਨ ਉੱਤੇ ਕਿਹੜਾ ਜਾਨਵਰ ਹੈ?",
+   "options": [
+    "ਬਾਘ",
+    "ਜਾਇੰਟ ਪਾਂਡਾ",
+    "ਲਾਲ ਪਾਂਡਾ",
+    "ਧਰੁਵੀ ਰਿੱਛ"
+   ],
+   "explanation": "WWF 1961 ਵਿੱਚ ਬਣੀ।"
+  }
+ },
+ "ENV-CP016-V1-043": {
+  "en": {
+   "stem": "The headquarters of the UN Environment Programme (UNEP) is in",
+   "options": [
+    "Geneva",
+    "New York",
+    "Nairobi",
+    "Paris"
+   ],
+   "explanation": "Nairobi is the capital of Kenya."
+  },
+  "hi": {
+   "stem": "संयुक्त राष्ट्र पर्यावरण कार्यक्रम (UNEP) का मुख्यालय कहाँ है?",
+   "options": [
+    "जिनेवा",
+    "न्यूयॉर्क",
+    "नैरोबी",
+    "पेरिस"
+   ],
+   "explanation": "नैरोबी केन्या की राजधानी है।"
+  },
+  "pa": {
+   "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਵਾਤਾਵਰਨ ਪ੍ਰੋਗਰਾਮ (UNEP) ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਜਨੇਵਾ",
+    "ਨਿਊਯਾਰਕ",
+    "ਨੈਰੋਬੀ",
+    "ਪੈਰਿਸ"
+   ],
+   "explanation": "ਨੈਰੋਬੀ ਕੀਨੀਆ ਦੀ ਰਾਜਧਾਨੀ ਹੈ।"
+  }
+ },
+ "ENV-CP016-V1-045": {
+  "en": {
+   "stem": "Who is known as the 'Waterman of India'?",
+   "options": [
+    "Rajendra Singh",
+    "Anna Hazare",
+    "Sunderlal Bahuguna",
+    "Baba Amte"
+   ],
+   "explanation": "He revived small dams called johads and rivers in Rajasthan."
+  },
+  "hi": {
+   "stem": "'भारत का जलपुरुष' किसे कहा जाता है?",
+   "options": [
+    "राजेंद्र सिंह",
+    "अन्ना हजारे",
+    "सुंदरलाल बहुगुणा",
+    "बाबा आमटे"
+   ],
+   "explanation": "उन्होंने राजस्थान में जोहड़ों और नदियों को पुनर्जीवित किया।"
+  },
+  "pa": {
+   "stem": "'ਭਾਰਤ ਦਾ ਵਾਟਰਮੈਨ' ਕਿਸ ਨੂੰ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਰਾਜਿੰਦਰ ਸਿੰਘ",
+    "ਅੰਨਾ ਹਜ਼ਾਰੇ",
+    "ਸੁੰਦਰਲਾਲ ਬਹੁਗੁਣਾ",
+    "ਬਾਬਾ ਆਮਟੇ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਰਾਜਸਥਾਨ ਵਿੱਚ ਜੋਹੜ ਅਤੇ ਦਰਿਆ ਮੁੜ ਸੁਰਜੀਤ ਕੀਤੇ।"
+  }
+ },
+ "ENV-CP016-V1-046": {
+  "en": {
+   "stem": "The Bombay Natural History Society, linked with Salim Ali, was founded in",
+   "options": [
+    "1916",
+    "1883",
+    "1947",
+    "1972"
+   ],
+   "explanation": "Its logo shows the great hornbill."
+  },
+  "hi": {
+   "stem": "सालिम अली से जुड़ी बॉम्बे नेचुरल हिस्ट्री सोसाइटी की स्थापना कब हुई?",
+   "options": [
+    "1916",
+    "1883",
+    "1947",
+    "1972"
+   ],
+   "explanation": "इसके प्रतीक चिह्न पर ग्रेट हॉर्नबिल है।"
+  },
+  "pa": {
+   "stem": "ਸਾਲਿਮ ਅਲੀ ਨਾਲ ਜੁੜੀ ਬੰਬੇ ਨੈਚੁਰਲ ਹਿਸਟਰੀ ਸੋਸਾਇਟੀ ਕਦੋਂ ਬਣੀ?",
+   "options": [
+    "1916",
+    "1883",
+    "1947",
+    "1972"
+   ],
+   "explanation": "ਇਸ ਦੇ ਨਿਸ਼ਾਨ ਉੱਤੇ ਗ੍ਰੇਟ ਹੌਰਨਬਿਲ ਪੰਛੀ ਹੈ।"
+  }
+ },
+ "ENV-CP016-V1-048": {
+  "en": {
+   "stem": "Where is the headquarters of the IUCN?",
+   "options": [
+    "Nairobi, Kenya",
+    "Bonn, Germany",
+    "Montreal, Canada",
+    "Gland, Switzerland"
+   ],
+   "explanation": "It was founded in 1948. WWF International is also based in Gland."
+  },
+  "hi": {
+   "stem": "IUCN का मुख्यालय कहाँ है?",
+   "options": [
+    "नैरोबी, केन्या",
+    "बॉन, जर्मनी",
+    "मॉन्ट्रियल, कनाडा",
+    "ग्लैंड, स्विट्जरलैंड"
+   ],
+   "explanation": "इसकी स्थापना 1948 में हुई। WWF इंटरनेशनल भी ग्लैंड में है।"
+  },
+  "pa": {
+   "stem": "IUCN ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਨੈਰੋਬੀ, ਕੀਨੀਆ",
+    "ਬੌਨ, ਜਰਮਨੀ",
+    "ਮੌਂਟਰੀਅਲ, ਕੈਨੇਡਾ",
+    "ਗਲੈਂਡ, ਸਵਿਟਜ਼ਰਲੈਂਡ"
+   ],
+   "explanation": "ਇਹ 1948 ਵਿੱਚ ਬਣੀ। WWF ਇੰਟਰਨੈਸ਼ਨਲ ਵੀ ਗਲੈਂਡ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "ENV-CP016-V2-052": {
+  "en": {
+   "stem": "Amrita Devi Bishnoi, who died saving khejri trees in 1730, belonged to which village?",
+   "options": [
+    "Reni",
+    "Gopeshwar",
+    "Pipalantri",
+    "Khejarli"
+   ],
+   "explanation": "A total of 363 Bishnois gave their lives there, near Jodhpur in Rajasthan."
+  },
+  "hi": {
+   "stem": "1730 में खेजड़ी वृक्ष बचाते हुए बलिदान देने वाली अमृता देवी बिश्नोई किस गाँव की थीं?",
+   "options": [
+    "रैणी",
+    "गोपेश्वर",
+    "पिपलांत्री",
+    "खेजड़ली"
+   ],
+   "explanation": "राजस्थान में जोधपुर के पास वहाँ 363 बिश्नोइयों ने बलिदान दिया।"
+  },
+  "pa": {
+   "stem": "1730 ਵਿੱਚ ਖੇਜੜੀ ਦੇ ਰੁੱਖ ਬਚਾਉਂਦਿਆਂ ਜਾਨ ਦੇਣ ਵਾਲੀ ਅੰਮ੍ਰਿਤਾ ਦੇਵੀ ਬਿਸ਼ਨੋਈ ਕਿਸ ਪਿੰਡ ਦੀ ਸੀ?",
+   "options": [
+    "ਰੈਣੀ",
+    "ਗੋਪੇਸ਼ਵਰ",
+    "ਪਿਪਲਾਂਤਰੀ",
+    "ਖੇਜੜਲੀ"
+   ],
+   "explanation": "ਰਾਜਸਥਾਨ ਵਿੱਚ ਜੋਧਪੁਰ ਨੇੜੇ ਉੱਥੇ 363 ਬਿਸ਼ਨੋਈਆਂ ਨੇ ਕੁਰਬਾਨੀ ਦਿੱਤੀ।"
+  }
+ },
+ "ENV-CP016-V2-056": {
+  "en": {
+   "stem": "Baba Balbir Singh Seechewal is known for cleaning which river of Punjab?",
+   "options": [
+    "Ghaggar",
+    "Ravi",
+    "Satluj",
+    "Kali Bein"
+   ],
+   "explanation": "Volunteers cleaned this stream, sacred to Sikhs, at Sultanpur Lodhi."
+  },
+  "hi": {
+   "stem": "बाबा बलबीर सिंह सीचेवाल पंजाब की किस नदी को स्वच्छ करने के लिए जाने जाते हैं?",
+   "options": [
+    "घग्गर",
+    "रावी",
+    "सतलुज",
+    "काली बेईं"
+   ],
+   "explanation": "सिखों के लिए पवित्र इस नदी को सुल्तानपुर लोधी में स्वयंसेवकों ने साफ किया।"
+  },
+  "pa": {
+   "stem": "ਬਾਬਾ ਬਲਬੀਰ ਸਿੰਘ ਸੀਚੇਵਾਲ ਪੰਜਾਬ ਦੀ ਕਿਸ ਨਦੀ ਨੂੰ ਸਾਫ਼ ਕਰਨ ਲਈ ਜਾਣੇ ਜਾਂਦੇ ਹਨ?",
+   "options": [
+    "ਘੱਗਰ",
+    "ਰਾਵੀ",
+    "ਸਤਲੁਜ",
+    "ਕਾਲੀ ਵੇਈਂ"
+   ],
+   "explanation": "ਸਿੱਖਾਂ ਲਈ ਪਵਿੱਤਰ ਇਸ ਨਦੀ ਨੂੰ ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ ਵਿਖੇ ਸੇਵਾਦਾਰਾਂ ਨੇ ਸਾਫ਼ ਕੀਤਾ।"
+  }
+ },
+ "ENV-CP016-V2-057": {
+  "en": {
+   "stem": "Which environmentalist led the Chipko movement and later opposed the Tehri Dam?",
+   "options": [
+    "Sunderlal Bahuguna",
+    "Baba Amte",
+    "Medha Patkar",
+    "Salim Ali"
+   ],
+   "explanation": "His slogan was 'Ecology is permanent economy'."
+  },
+  "hi": {
+   "stem": "किस पर्यावरणविद् ने चिपको आंदोलन का नेतृत्व किया और बाद में टिहरी बाँध का विरोध किया?",
+   "options": [
+    "सुंदरलाल बहुगुणा",
+    "बाबा आमटे",
+    "मेधा पाटकर",
+    "सालिम अली"
+   ],
+   "explanation": "उनका नारा था कि पारिस्थितिकी ही स्थायी अर्थव्यवस्था है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਵਾਤਾਵਰਨ ਪ੍ਰੇਮੀ ਨੇ ਚਿਪਕੋ ਅੰਦੋਲਨ ਦੀ ਅਗਵਾਈ ਕੀਤੀ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਟੀਹਰੀ ਡੈਮ ਦਾ ਵਿਰੋਧ ਕੀਤਾ?",
+   "options": [
+    "ਸੁੰਦਰਲਾਲ ਬਹੁਗੁਣਾ",
+    "ਬਾਬਾ ਆਮਟੇ",
+    "ਮੇਧਾ ਪਾਟਕਰ",
+    "ਸਾਲਿਮ ਅਲੀ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਦਾ ਨਾਅਰਾ ਸੀ ਕਿ ਪਰਿਸਥਿਤਿਕੀ ਹੀ ਪੱਕੀ ਅਰਥਵਿਵਸਥਾ ਹੈ।"
+  }
+ },
+ "ENV-CP016-V2-058": {
+  "en": {
+   "stem": "Medha Patkar is associated with which movement?",
+   "options": [
+    "Appiko movement",
+    "Narmada Bachao Andolan",
+    "Silent Valley movement",
+    "Jungle Bachao Andolan"
+   ],
+   "explanation": "It opposed the displacement of people by the Sardar Sarovar Dam."
+  },
+  "hi": {
+   "stem": "मेधा पाटकर किस आंदोलन से जुड़ी हैं?",
+   "options": [
+    "अप्पिको आंदोलन",
+    "नर्मदा बचाओ आंदोलन",
+    "साइलेंट वैली आंदोलन",
+    "जंगल बचाओ आंदोलन"
+   ],
+   "explanation": "इसने सरदार सरोवर बाँध से लोगों के विस्थापन का विरोध किया।"
+  },
+  "pa": {
+   "stem": "ਮੇਧਾ ਪਾਟਕਰ ਕਿਸ ਅੰਦੋਲਨ ਨਾਲ ਜੁੜੀ ਹੈ?",
+   "options": [
+    "ਅੱਪੀਕੋ ਅੰਦੋਲਨ",
+    "ਨਰਮਦਾ ਬਚਾਓ ਅੰਦੋਲਨ",
+    "ਸਾਇਲੈਂਟ ਵੈਲੀ ਅੰਦੋਲਨ",
+    "ਜੰਗਲ ਬਚਾਓ ਅੰਦੋਲਨ"
+   ],
+   "explanation": "ਇਸ ਨੇ ਸਰਦਾਰ ਸਰੋਵਰ ਡੈਮ ਕਾਰਨ ਲੋਕਾਂ ਦੇ ਉਜਾੜੇ ਦਾ ਵਿਰੋਧ ਕੀਤਾ।"
+  }
+ },
+ "ENV-CP016-V2-059": {
+  "en": {
+   "stem": "Jadav Payeng, the 'Forest Man of India', grew a forest on a sandbar of which river?",
+   "options": [
+    "Ganga",
+    "Godavari",
+    "Brahmaputra",
+    "Mahanadi"
+   ],
+   "explanation": "Molai forest is in the Jorhat area of Assam."
+  },
+  "hi": {
+   "stem": "'भारत के फॉरेस्ट मैन' जादव पायेंग ने किस नदी के रेतीले टापू पर वन उगाया?",
+   "options": [
+    "गंगा",
+    "गोदावरी",
+    "ब्रह्मपुत्र",
+    "महानदी"
+   ],
+   "explanation": "मोलाई वन असम के जोरहाट क्षेत्र में है।"
+  },
+  "pa": {
+   "stem": "'ਭਾਰਤ ਦੇ ਫੌਰੈਸਟ ਮੈਨ' ਜਾਦਵ ਪਾਯੇਂਗ ਨੇ ਕਿਸ ਦਰਿਆ ਦੇ ਰੇਤਲੇ ਟਾਪੂ ਉੱਤੇ ਜੰਗਲ ਉਗਾਇਆ?",
+   "options": [
+    "ਗੰਗਾ",
+    "ਗੋਦਾਵਰੀ",
+    "ਬ੍ਰਹਮਪੁੱਤਰ",
+    "ਮਹਾਨਦੀ"
+   ],
+   "explanation": "ਮੋਲਾਈ ਜੰਗਲ ਅਸਾਮ ਦੇ ਜੋਰਹਾਟ ਇਲਾਕੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "ENV-CP016-V2-060": {
+  "en": {
+   "stem": "Saalumarada Thimmakka of Karnataka became famous for planting rows of",
+   "options": [
+    "teak trees",
+    "mango trees",
+    "sandalwood trees",
+    "banyan trees"
+   ],
+   "explanation": "She and her husband raised about 385 of them along a highway. She received the Padma Shri in 2019."
+  },
+  "hi": {
+   "stem": "कर्नाटक की सालुमरदा तिम्मक्का किसकी कतारें लगाने के लिए प्रसिद्ध हुईं?",
+   "options": [
+    "सागौन के वृक्ष",
+    "आम के वृक्ष",
+    "चंदन के वृक्ष",
+    "बरगद के वृक्ष"
+   ],
+   "explanation": "उन्होंने पति के साथ राजमार्ग के किनारे लगभग 385 बरगद लगाए। उन्हें 2019 में पद्म श्री मिला।"
+  },
+  "pa": {
+   "stem": "ਕਰਨਾਟਕ ਦੀ ਸਾਲੂਮਰਦਾ ਤਿੰਮੱਕਾ ਕਿਸ ਦੀਆਂ ਕਤਾਰਾਂ ਲਾਉਣ ਲਈ ਪ੍ਰਸਿੱਧ ਹੋਈ?",
+   "options": [
+    "ਸਾਗਵਾਨ ਦੇ ਰੁੱਖ",
+    "ਅੰਬ ਦੇ ਰੁੱਖ",
+    "ਚੰਦਨ ਦੇ ਰੁੱਖ",
+    "ਬੋਹੜ ਦੇ ਰੁੱਖ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਆਪਣੇ ਪਤੀ ਨਾਲ ਮਿਲ ਕੇ ਸੜਕ ਕੰਢੇ ਲਗਭਗ 385 ਬੋਹੜ ਲਾਏ। ਉਸ ਨੂੰ 2019 ਵਿੱਚ ਪਦਮ ਸ੍ਰੀ ਮਿਲਿਆ।"
+  }
+ },
+ "ENV-CP017-V1-008": {
+  "en": {
+   "stem": "The High Seas (BBNJ) Treaty, which came into force in January 2026, protects marine life",
+   "options": [
+    "within 12 nautical miles",
+    "only in the Arctic",
+    "only in rivers",
+    "beyond national waters"
+   ],
+   "explanation": "It was adopted under the UN Convention on the Law of the Sea."
+  },
+  "hi": {
+   "stem": "जनवरी 2026 में लागू हुई उच्च सागर (BBNJ) संधि कहाँ के समुद्री जीवन की रक्षा करती है?",
+   "options": [
+    "12 समुद्री मील के भीतर",
+    "केवल आर्कटिक में",
+    "केवल नदियों में",
+    "राष्ट्रीय जल सीमा से बाहर"
+   ],
+   "explanation": "इसे संयुक्त राष्ट्र समुद्री कानून अभिसमय के अंतर्गत अपनाया गया।"
+  },
+  "pa": {
+   "stem": "ਜਨਵਰੀ 2026 ਵਿੱਚ ਲਾਗੂ ਹੋਈ ਖੁੱਲ੍ਹੇ ਸਮੁੰਦਰਾਂ ਦੀ ਸੰਧੀ (BBNJ) ਕਿੱਥੋਂ ਦੇ ਸਮੁੰਦਰੀ ਜੀਵਨ ਦੀ ਰਾਖੀ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "12 ਸਮੁੰਦਰੀ ਮੀਲ ਦੇ ਅੰਦਰ",
+    "ਸਿਰਫ਼ ਆਰਕਟਿਕ ਵਿੱਚ",
+    "ਸਿਰਫ਼ ਦਰਿਆਵਾਂ ਵਿੱਚ",
+    "ਦੇਸ਼ਾਂ ਦੀ ਜਲ-ਸੀਮਾ ਤੋਂ ਬਾਹਰ"
+   ],
+   "explanation": "ਇਹ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦੀ ਸਮੁੰਦਰੀ ਕਾਨੂੰਨ ਸੰਧੀ ਅਧੀਨ ਅਪਣਾਈ ਗਈ।"
+  }
+ },
+ "ENV-CP017-V1-010": {
+  "en": {
+   "stem": "The first UN Conference on the Human Environment was held in 1972 at",
+   "options": [
+    "Rio de Janeiro",
+    "Stockholm",
+    "Nairobi",
+    "Paris"
+   ],
+   "explanation": "It led to the creation of UNEP. World Environment Day marks its opening."
+  },
+  "hi": {
+   "stem": "मानव पर्यावरण पर पहला संयुक्त राष्ट्र सम्मेलन 1972 में कहाँ हुआ?",
+   "options": [
+    "रियो डी जेनेरियो",
+    "स्टॉकहोम",
+    "नैरोबी",
+    "पेरिस"
+   ],
+   "explanation": "इससे UNEP की स्थापना हुई। विश्व पर्यावरण दिवस इसके आरंभ की याद में है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਵਾਤਾਵਰਨ ਬਾਰੇ ਪਹਿਲਾ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਸੰਮੇਲਨ 1972 ਵਿੱਚ ਕਿੱਥੇ ਹੋਇਆ?",
+   "options": [
+    "ਰੀਓ ਡੀ ਜਨੇਰੀਓ",
+    "ਸਟਾਕਹੋਮ",
+    "ਨੈਰੋਬੀ",
+    "ਪੈਰਿਸ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ UNEP ਬਣਿਆ। ਵਿਸ਼ਵ ਵਾਤਾਵਰਨ ਦਿਵਸ ਇਸ ਦੇ ਸ਼ੁਰੂ ਹੋਣ ਦੀ ਯਾਦ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "ENV-CP017-V1-014": {
+  "en": {
+   "stem": "Agenda 21, a plan for sustainable development, was adopted at which conference?",
+   "options": [
+    "Stockholm Conference, 1972",
+    "Rio Earth Summit, 1992",
+    "Kyoto Conference, 1997",
+    "Paris Conference, 2015"
+   ],
+   "explanation": "The number stands for the 21st century."
+  },
+  "hi": {
+   "stem": "सतत विकास की योजना 'एजेंडा 21' किस सम्मेलन में अपनाई गई?",
+   "options": [
+    "स्टॉकहोम सम्मेलन, 1972",
+    "रियो पृथ्वी सम्मेलन, 1992",
+    "क्योटो सम्मेलन, 1997",
+    "पेरिस सम्मेलन, 2015"
+   ],
+   "explanation": "21 का अर्थ 21वीं सदी है।"
+  },
+  "pa": {
+   "stem": "ਟਿਕਾਊ ਵਿਕਾਸ ਦੀ ਯੋਜਨਾ 'ਏਜੰਡਾ 21' ਕਿਸ ਸੰਮੇਲਨ ਵਿੱਚ ਅਪਣਾਈ ਗਈ?",
+   "options": [
+    "ਸਟਾਕਹੋਮ ਸੰਮੇਲਨ, 1972",
+    "ਰੀਓ ਧਰਤੀ ਸੰਮੇਲਨ, 1992",
+    "ਕਿਓਟੋ ਸੰਮੇਲਨ, 1997",
+    "ਪੈਰਿਸ ਸੰਮੇਲਨ, 2015"
+   ],
+   "explanation": "21 ਦਾ ਅਰਥ 21ਵੀਂ ਸਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP017-V1-022": {
+  "en": {
+   "stem": "The UNCCD, adopted in 1994, deals with",
+   "options": [
+    "ozone depletion",
+    "desertification",
+    "wildlife trade",
+    "whaling"
+   ],
+   "explanation": "It is one of the three Rio Conventions, with the UNFCCC and the CBD."
+  },
+  "hi": {
+   "stem": "1994 में अपनाया गया UNCCD किससे संबंधित है?",
+   "options": [
+    "ओजोन क्षय",
+    "मरुस्थलीकरण",
+    "वन्यजीव व्यापार",
+    "ह्वेल शिकार"
+   ],
+   "explanation": "UNFCCC और CBD के साथ यह तीन रियो अभिसमयों में से एक है।"
+  },
+  "pa": {
+   "stem": "1994 ਵਿੱਚ ਅਪਣਾਇਆ ਗਿਆ UNCCD ਕਿਸ ਬਾਰੇ ਹੈ?",
+   "options": [
+    "ਓਜ਼ੋਨ ਦਾ ਘਟਣਾ",
+    "ਜ਼ਮੀਨ ਦਾ ਮਾਰੂਥਲ ਬਣਨਾ",
+    "ਜੰਗਲੀ ਜੀਵ ਵਪਾਰ",
+    "ਵ੍ਹੇਲ ਦਾ ਸ਼ਿਕਾਰ"
+   ],
+   "explanation": "UNFCCC ਅਤੇ CBD ਦੇ ਨਾਲ ਇਹ ਤਿੰਨ ਰੀਓ ਸੰਧੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+  }
+ },
+ "ENV-CP017-V1-026": {
+  "en": {
+   "stem": "TRAFFIC is an organisation that monitors trade in",
+   "options": [
+    "hazardous waste",
+    "wild animals and plants",
+    "fossil fuels",
+    "plastic goods"
+   ],
+   "explanation": "It was set up by WWF and IUCN."
+  },
+  "hi": {
+   "stem": "TRAFFIC संगठन किसके व्यापार पर निगरानी रखता है?",
+   "options": [
+    "खतरनाक अपशिष्ट",
+    "वन्य जीव और पौधे",
+    "जीवाश्म ईंधन",
+    "प्लास्टिक वस्तुएँ"
+   ],
+   "explanation": "इसे WWF और IUCN ने बनाया।"
+  },
+  "pa": {
+   "stem": "TRAFFIC ਸੰਸਥਾ ਕਿਸ ਦੇ ਵਪਾਰ ਉੱਤੇ ਨਜ਼ਰ ਰੱਖਦੀ ਹੈ?",
+   "options": [
+    "ਖ਼ਤਰਨਾਕ ਕੂੜਾ",
+    "ਜੰਗਲੀ ਜੀਵ ਅਤੇ ਪੌਦੇ",
+    "ਜੀਵਾਸ਼ਮ ਬਾਲਣ",
+    "ਪਲਾਸਟਿਕ ਦੀਆਂ ਚੀਜ਼ਾਂ"
+   ],
+   "explanation": "ਇਹ WWF ਅਤੇ IUCN ਨੇ ਬਣਾਈ।"
+  }
+ },
+ "ENV-CP017-V1-035": {
+  "en": {
+   "stem": "The Cartagena Protocol deals with the safe movement of",
+   "options": [
+    "nuclear waste",
+    "crude oil",
+    "living modified organisms",
+    "migratory birds"
+   ],
+   "explanation": "It is a biosafety agreement under the CBD."
+  },
+  "hi": {
+   "stem": "कार्टाजेना प्रोटोकॉल किसके सुरक्षित आवागमन से संबंधित है?",
+   "options": [
+    "परमाणु अपशिष्ट",
+    "कच्चा तेल",
+    "सजीव रूपांतरित जीव",
+    "प्रवासी पक्षी"
+   ],
+   "explanation": "यह CBD के अंतर्गत जैव सुरक्षा समझौता है।"
+  },
+  "pa": {
+   "stem": "ਕਾਰਟਾਜੇਨਾ ਪ੍ਰੋਟੋਕੋਲ ਕਿਸ ਨੂੰ ਸੁਰੱਖਿਅਤ ਢੰਗ ਨਾਲ ਲਿਆਉਣ-ਲਿਜਾਣ ਬਾਰੇ ਹੈ?",
+   "options": [
+    "ਪਰਮਾਣੂ ਕੂੜਾ",
+    "ਕੱਚਾ ਤੇਲ",
+    "ਜੀਨ ਬਦਲੇ ਜਿਊਂਦੇ ਜੀਵ (LMO)",
+    "ਪਰਵਾਸੀ ਪੰਛੀ"
+   ],
+   "explanation": "ਇਹ CBD ਅਧੀਨ ਜੈਵ ਸੁਰੱਖਿਆ ਸਮਝੌਤਾ ਹੈ।"
+  }
+ },
+ "ENV-CP017-V1-036": {
+  "en": {
+   "stem": "The Rotterdam Convention is based on which rule for trade in hazardous chemicals?",
+   "options": [
+    "Most favoured nation",
+    "Free transit",
+    "Equal quota",
+    "Prior informed consent"
+   ],
+   "explanation": "The importing country must agree before the chemical is sent."
+  },
+  "hi": {
+   "stem": "रॉटरडैम अभिसमय खतरनाक रसायनों के व्यापार में किस नियम पर आधारित है?",
+   "options": [
+    "सर्वाधिक अनुकूल राष्ट्र",
+    "मुक्त पारगमन",
+    "समान कोटा",
+    "पूर्व सूचित सहमति"
+   ],
+   "explanation": "रसायन भेजने से पहले आयातक देश की सहमति आवश्यक है।"
+  },
+  "pa": {
+   "stem": "ਰੌਟਰਡੈਮ ਸੰਧੀ ਖ਼ਤਰਨਾਕ ਰਸਾਇਣਾਂ ਦੇ ਵਪਾਰ ਵਿੱਚ ਕਿਸ ਨਿਯਮ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ?",
+   "options": [
+    "ਸਭ ਤੋਂ ਤਰਜੀਹੀ ਦੇਸ਼",
+    "ਖੁੱਲ੍ਹੀ ਆਵਾਜਾਈ",
+    "ਬਰਾਬਰ ਕੋਟਾ",
+    "ਪਹਿਲਾਂ ਜਾਣਕਾਰੀ ਦੇ ਕੇ ਸਹਿਮਤੀ ਲੈਣਾ"
+   ],
+   "explanation": "ਰਸਾਇਣ ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਮੰਗਵਾਉਣ ਵਾਲੇ ਦੇਸ਼ ਦੀ ਸਹਿਮਤੀ ਜ਼ਰੂਰੀ ਹੈ।"
+  }
+ },
+ "ENV-CP017-V1-040": {
+  "en": {
+   "stem": "The '30 by 30' target of the Kunming-Montreal framework is to protect",
+   "options": [
+    "30 species by 2030",
+    "30 forests in each country",
+    "30% of rivers by 2050",
+    "30% of land and sea by 2030"
+   ],
+   "explanation": "The framework was adopted in December 2022."
+  },
+  "hi": {
+   "stem": "कुनमिंग-मॉन्ट्रियल रूपरेखा का '30 by 30' लक्ष्य किसकी रक्षा करना है?",
+   "options": [
+    "2030 तक 30 प्रजातियाँ",
+    "प्रत्येक देश के 30 वन",
+    "2050 तक 30% नदियाँ",
+    "2030 तक 30% भूमि और समुद्र"
+   ],
+   "explanation": "यह रूपरेखा दिसंबर 2022 में अपनाई गई।"
+  },
+  "pa": {
+   "stem": "ਕੁਨਮਿੰਗ-ਮੌਂਟਰੀਅਲ ਢਾਂਚੇ ਦਾ '30 by 30' ਟੀਚਾ ਕਿਸ ਦੀ ਰਾਖੀ ਕਰਨਾ ਹੈ?",
+   "options": [
+    "2030 ਤੱਕ 30 ਪ੍ਰਜਾਤੀਆਂ",
+    "ਹਰ ਦੇਸ਼ ਦੇ 30 ਜੰਗਲ",
+    "2050 ਤੱਕ 30% ਦਰਿਆ",
+    "2030 ਤੱਕ 30% ਜ਼ਮੀਨ ਅਤੇ ਸਮੁੰਦਰ"
+   ],
+   "explanation": "ਇਹ ਢਾਂਚਾ ਦਸੰਬਰ 2022 ਵਿੱਚ ਅਪਣਾਇਆ ਗਿਆ।"
+  }
+ },
+ "ENV-CP017-V1-044": {
+  "en": {
+   "stem": "The Global Environment Facility (GEF) has its headquarters in",
+   "options": [
+    "Geneva",
+    "Nairobi",
+    "Seoul",
+    "Washington, D.C."
+   ],
+   "explanation": "It was set up in 1991 and gives grants to developing countries."
+  },
+  "hi": {
+   "stem": "वैश्विक पर्यावरण सुविधा (GEF) का मुख्यालय कहाँ है?",
+   "options": [
+    "जिनेवा",
+    "नैरोबी",
+    "सियोल",
+    "वाशिंगटन डी.सी."
+   ],
+   "explanation": "यह 1991 में बनी और विकासशील देशों को अनुदान देती है।"
+  },
+  "pa": {
+   "stem": "ਗਲੋਬਲ ਐਨਵਾਇਰਨਮੈਂਟ ਫੈਸਿਲਿਟੀ (GEF) ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਜਨੇਵਾ",
+    "ਨੈਰੋਬੀ",
+    "ਸਿਓਲ",
+    "ਵਾਸ਼ਿੰਗਟਨ ਡੀ.ਸੀ."
+   ],
+   "explanation": "ਇਹ 1991 ਵਿੱਚ ਬਣੀ ਅਤੇ ਵਿਕਾਸਸ਼ੀਲ ਦੇਸ਼ਾਂ ਨੂੰ ਗ੍ਰਾਂਟ ਦਿੰਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP017-V1-045": {
+  "en": {
+   "stem": "The Nagoya Protocol (2010) is about",
+   "options": [
+    "sharing benefits from genetic resources",
+    "limits on greenhouse gas emissions",
+    "a worldwide ban on whaling",
+    "protection of coastal wetlands"
+   ],
+   "explanation": "It is a protocol of the Convention on Biological Diversity."
+  },
+  "hi": {
+   "stem": "नागोया प्रोटोकॉल (2010) किससे संबंधित है?",
+   "options": [
+    "आनुवंशिक संसाधनों के लाभ का बँटवारा",
+    "ग्रीनहाउस गैस घटाना",
+    "ह्वेल शिकार पर रोक",
+    "आर्द्रभूमि संरक्षण"
+   ],
+   "explanation": "यह जैव विविधता अभिसमय का प्रोटोकॉल है।"
+  },
+  "pa": {
+   "stem": "ਨਾਗੋਯਾ ਪ੍ਰੋਟੋਕੋਲ (2010) ਕਿਸ ਬਾਰੇ ਹੈ?",
+   "options": [
+    "ਜੈਨੇਟਿਕ ਸਰੋਤਾਂ ਦੇ ਲਾਭ ਦੀ ਵੰਡ",
+    "ਗ੍ਰੀਨਹਾਊਸ ਗੈਸਾਂ ਘਟਾਉਣਾ",
+    "ਵ੍ਹੇਲ ਦੇ ਸ਼ਿਕਾਰ ਉੱਤੇ ਰੋਕ",
+    "ਜਲਗਾਹਾਂ ਦੀ ਸੰਭਾਲ"
+   ],
+   "explanation": "ਇਹ ਜੈਵ ਵਿਭਿੰਨਤਾ ਸੰਧੀ ਦਾ ਪ੍ਰੋਟੋਕੋਲ ਹੈ।"
+  }
+ },
+ "ENV-CP017-V1-046": {
+  "en": {
+   "stem": "Where was the UN biodiversity conference (CBD COP17) held in October 2026?",
+   "options": [
+    "Cali, Colombia",
+    "Yerevan, Armenia",
+    "Montreal, Canada",
+    "Kunming, China"
+   ],
+   "explanation": "It made the first global review of the Kunming-Montreal framework. COP16 was in Cali."
+  },
+  "hi": {
+   "stem": "अक्टूबर 2026 में संयुक्त राष्ट्र जैव विविधता सम्मेलन (CBD COP17) कहाँ हुआ?",
+   "options": [
+    "काली, कोलंबिया",
+    "येरेवान, आर्मेनिया",
+    "मॉन्ट्रियल, कनाडा",
+    "कुनमिंग, चीन"
+   ],
+   "explanation": "इसमें कुनमिंग-मॉन्ट्रियल रूपरेखा की पहली वैश्विक समीक्षा हुई। COP16 काली में हुआ था।"
+  },
+  "pa": {
+   "stem": "ਅਕਤੂਬਰ 2026 ਵਿੱਚ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਜੈਵ ਵਿਭਿੰਨਤਾ ਸੰਮੇਲਨ (CBD COP17) ਕਿੱਥੇ ਹੋਇਆ?",
+   "options": [
+    "ਕਾਲੀ, ਕੋਲੰਬੀਆ",
+    "ਯੇਰੇਵਾਨ, ਆਰਮੀਨੀਆ",
+    "ਮੌਂਟਰੀਅਲ, ਕੈਨੇਡਾ",
+    "ਕੁਨਮਿੰਗ, ਚੀਨ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਕੁਨਮਿੰਗ-ਮੌਂਟਰੀਅਲ ਢਾਂਚੇ ਦੀ ਪਹਿਲੀ ਵਿਸ਼ਵ ਪੜਤਾਲ ਹੋਈ। COP16 ਕਾਲੀ ਵਿੱਚ ਹੋਇਆ ਸੀ।"
+  }
+ },
+ "ENV-CP017-V1-048": {
+  "en": {
+   "stem": "The Bonn Challenge, launched in 2011, is a global effort to",
+   "options": [
+    "ban plastic bags",
+    "reduce whaling",
+    "repair the ozone layer",
+    "restore degraded forests and land"
+   ],
+   "explanation": "Its goal is 350 million hectares by 2030."
+  },
+  "hi": {
+   "stem": "2011 में शुरू 'बॉन चैलेंज' किसका वैश्विक प्रयास है?",
+   "options": [
+    "प्लास्टिक थैलियों पर रोक",
+    "ह्वेल शिकार घटाना",
+    "ओजोन परत की मरम्मत",
+    "क्षतिग्रस्त वन और भूमि की पुनर्स्थापना"
+   ],
+   "explanation": "इसका लक्ष्य 2030 तक 35 करोड़ हेक्टेयर है।"
+  },
+  "pa": {
+   "stem": "2011 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ 'ਬੌਨ ਚੈਲੰਜ' ਕਿਸ ਦਾ ਵਿਸ਼ਵ ਪੱਧਰੀ ਯਤਨ ਹੈ?",
+   "options": [
+    "ਪਲਾਸਟਿਕ ਲਿਫ਼ਾਫ਼ਿਆਂ ਉੱਤੇ ਰੋਕ",
+    "ਵ੍ਹੇਲ ਦਾ ਸ਼ਿਕਾਰ ਘਟਾਉਣਾ",
+    "ਓਜ਼ੋਨ ਪਰਤ ਦੀ ਮੁਰੰਮਤ",
+    "ਖ਼ਰਾਬ ਹੋਏ ਜੰਗਲਾਂ ਅਤੇ ਜ਼ਮੀਨ ਦੀ ਬਹਾਲੀ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਟੀਚਾ 2030 ਤੱਕ 35 ਕਰੋੜ ਹੈਕਟੇਅਰ ਹੈ।"
+  }
+ },
+ "ENV-CP018-V1-006": {
+  "en": {
+   "stem": "International Tiger Day is observed on",
+   "options": [
+    "3 March",
+    "29 July",
+    "12 August",
+    "22 May"
+   ],
+   "explanation": "It began with the St Petersburg tiger summit of 2010."
+  },
+  "hi": {
+   "stem": "अंतरराष्ट्रीय बाघ दिवस कब मनाया जाता है?",
+   "options": [
+    "3 मार्च",
+    "29 जुलाई",
+    "12 अगस्त",
+    "22 मई"
+   ],
+   "explanation": "इसकी शुरुआत 2010 के सेंट पीटर्सबर्ग बाघ सम्मेलन से हुई।"
+  },
+  "pa": {
+   "stem": "ਕੌਮਾਂਤਰੀ ਬਾਘ ਦਿਵਸ ਕਦੋਂ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "3 ਮਾਰਚ",
+    "29 ਜੁਲਾਈ",
+    "12 ਅਗਸਤ",
+    "22 ਮਈ"
+   ],
+   "explanation": "ਇਹ 2010 ਦੇ ਸੇਂਟ ਪੀਟਰਸਬਰਗ ਬਾਘ ਸੰਮੇਲਨ ਤੋਂ ਸ਼ੁਰੂ ਹੋਇਆ।"
+  }
+ },
+ "ENV-CP018-V1-011": {
+  "en": {
+   "stem": "Madhav, notified in 2025 as India's 58th tiger reserve, is in",
+   "options": [
+    "Rajasthan",
+    "Chhattisgarh",
+    "Madhya Pradesh",
+    "Uttar Pradesh"
+   ],
+   "explanation": "It is in Shivpuri district."
+  },
+  "hi": {
+   "stem": "2025 में भारत का 58वाँ बाघ आरक्षित क्षेत्र बना माधव कहाँ है?",
+   "options": [
+    "राजस्थान",
+    "छत्तीसगढ़",
+    "मध्य प्रदेश",
+    "उत्तर प्रदेश"
+   ],
+   "explanation": "यह शिवपुरी जिले में है।"
+  },
+  "pa": {
+   "stem": "2025 ਵਿੱਚ ਭਾਰਤ ਦਾ 58ਵਾਂ ਬਾਘ ਰਾਖਵਾਂ ਖੇਤਰ ਬਣਿਆ ਮਾਧਵ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਰਾਜਸਥਾਨ",
+    "ਛੱਤੀਸਗੜ੍ਹ",
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਸ਼ਿਵਪੁਰੀ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "ENV-CP018-V1-012": {
+  "en": {
+   "stem": "The TX2 goal of the 2010 St Petersburg Declaration was to",
+   "options": [
+    "double tiger reserves by 2030",
+    "ban zoos by 2020",
+    "move tigers to two countries",
+    "double wild tigers by 2022"
+   ],
+   "explanation": "Thirteen tiger range countries took part."
+  },
+  "hi": {
+   "stem": "2010 की सेंट पीटर्सबर्ग घोषणा का TX2 लक्ष्य क्या था?",
+   "options": [
+    "2030 तक बाघ आरक्षित क्षेत्र दोगुने करना",
+    "2020 तक चिड़ियाघर बंद करना",
+    "बाघों को दो देशों में भेजना",
+    "2022 तक जंगली बाघ दोगुने करना"
+   ],
+   "explanation": "इसमें बाघ वाले तेरह देशों ने भाग लिया।"
+  },
+  "pa": {
+   "stem": "2010 ਦੇ ਸੇਂਟ ਪੀਟਰਸਬਰਗ ਐਲਾਨਨਾਮੇ ਦਾ TX2 ਟੀਚਾ ਕੀ ਸੀ?",
+   "options": [
+    "2030 ਤੱਕ ਬਾਘ ਰਾਖਵੇਂ ਖੇਤਰ ਦੁੱਗਣੇ ਕਰਨਾ",
+    "2020 ਤੱਕ ਚਿੜੀਆਘਰ ਬੰਦ ਕਰਨਾ",
+    "ਬਾਘਾਂ ਨੂੰ ਦੋ ਦੇਸ਼ਾਂ ਵਿੱਚ ਭੇਜਣਾ",
+    "2022 ਤੱਕ ਜੰਗਲੀ ਬਾਘ ਦੁੱਗਣੇ ਕਰਨਾ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਬਾਘਾਂ ਵਾਲੇ ਤੇਰਾਂ ਦੇਸ਼ ਸ਼ਾਮਲ ਹੋਏ।"
+  }
+ },
+ "ENV-CP018-V1-026": {
+  "en": {
+   "stem": "Which State has the most tigers as per the 2022 estimate?",
+   "options": [
+    "Karnataka",
+    "Madhya Pradesh",
+    "Uttarakhand",
+    "Maharashtra"
+   ],
+   "explanation": "It has 785 tigers. Karnataka has 563 and Uttarakhand has 560."
+  },
+  "hi": {
+   "stem": "2022 के आकलन के अनुसार सर्वाधिक बाघ किस राज्य में हैं?",
+   "options": [
+    "कर्नाटक",
+    "मध्य प्रदेश",
+    "उत्तराखंड",
+    "महाराष्ट्र"
+   ],
+   "explanation": "यहाँ 785 बाघ हैं। कर्नाटक में 563 और उत्तराखंड में 560 हैं।"
+  },
+  "pa": {
+   "stem": "2022 ਦੇ ਅਨੁਮਾਨ ਅਨੁਸਾਰ ਸਭ ਤੋਂ ਵੱਧ ਬਾਘ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹਨ?",
+   "options": [
+    "ਕਰਨਾਟਕ",
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+    "ਉੱਤਰਾਖੰਡ",
+    "ਮਹਾਰਾਸ਼ਟਰ"
+   ],
+   "explanation": "ਇੱਥੇ 785 ਬਾਘ ਹਨ। ਕਰਨਾਟਕ ਵਿੱਚ 563 ਅਤੇ ਉੱਤਰਾਖੰਡ ਵਿੱਚ 560 ਹਨ।"
+  }
+ },
+ "ENV-CP018-V1-029": {
+  "en": {
+   "stem": "How many tigers does India have as per the 2022 national estimate?",
+   "options": [
+    "3,682",
+    "2,967",
+    "1,411",
+    "5,210"
+   ],
+   "explanation": "The count was 1,411 in 2006 and 2,967 in 2018."
+  },
+  "hi": {
+   "stem": "2022 के राष्ट्रीय आकलन के अनुसार भारत में कितने बाघ हैं?",
+   "options": [
+    "3,682",
+    "2,967",
+    "1,411",
+    "5,210"
+   ],
+   "explanation": "यह संख्या 2006 में 1,411 और 2018 में 2,967 थी।"
+  },
+  "pa": {
+   "stem": "2022 ਦੇ ਰਾਸ਼ਟਰੀ ਅਨੁਮਾਨ ਅਨੁਸਾਰ ਭਾਰਤ ਵਿੱਚ ਕਿੰਨੇ ਬਾਘ ਹਨ?",
+   "options": [
+    "3,682",
+    "2,967",
+    "1,411",
+    "5,210"
+   ],
+   "explanation": "ਇਹ ਗਿਣਤੀ 2006 ਵਿੱਚ 1,411 ਅਤੇ 2018 ਵਿੱਚ 2,967 ਸੀ।"
+  }
+ },
+ "ENV-CP018-V1-036": {
+  "en": {
+   "stem": "Naturally occurring black (pseudo-melanistic) tigers are found in",
+   "options": [
+    "Corbett",
+    "Periyar",
+    "Panna",
+    "Similipal"
+   ],
+   "explanation": "The reserve is in Mayurbhanj district of Odisha."
+  },
+  "hi": {
+   "stem": "प्राकृतिक रूप से काले (स्यूडो-मेलानिस्टिक) बाघ कहाँ पाए जाते हैं?",
+   "options": [
+    "कॉर्बेट",
+    "पेरियार",
+    "पन्ना",
+    "सिमिलिपाल"
+   ],
+   "explanation": "यह आरक्षित क्षेत्र ओडिशा के मयूरभंज जिले में है।"
+  },
+  "pa": {
+   "stem": "ਕੁਦਰਤੀ ਤੌਰ ਉੱਤੇ ਕਾਲੇ (ਸੂਡੋ-ਮੈਲਾਨਿਸਟਿਕ) ਬਾਘ ਕਿੱਥੇ ਮਿਲਦੇ ਹਨ?",
+   "options": [
+    "ਕਾਰਬੈਟ",
+    "ਪੇਰੀਆਰ",
+    "ਪੰਨਾ",
+    "ਸਿਮਲੀਪਾਲ"
+   ],
+   "explanation": "ਇਹ ਰਾਖਵਾਂ ਖੇਤਰ ਓਡੀਸ਼ਾ ਦੇ ਮਯੂਰਭੰਜ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "ENV-CP018-V1-040": {
+  "en": {
+   "stem": "The loss of all tigers in which reserve around 2005 led to the Tiger Task Force and the NTCA?",
+   "options": [
+    "Kanha",
+    "Bandipur",
+    "Manas",
+    "Sariska"
+   ],
+   "explanation": "Poaching had wiped out its tigers. The NTCA was set up in 2005–06."
+  },
+  "hi": {
+   "stem": "लगभग 2005 में किस क्षेत्र के सभी बाघ समाप्त होने से टाइगर टास्क फोर्स और NTCA बने?",
+   "options": [
+    "कान्हा",
+    "बांदीपुर",
+    "मानस",
+    "सरिस्का"
+   ],
+   "explanation": "अवैध शिकार से वहाँ बाघ समाप्त हो गए थे। NTCA 2005–06 में बना।"
+  },
+  "pa": {
+   "stem": "ਲਗਭਗ 2005 ਵਿੱਚ ਕਿਸ ਖੇਤਰ ਦੇ ਸਾਰੇ ਬਾਘ ਖ਼ਤਮ ਹੋਣ ਕਾਰਨ ਟਾਈਗਰ ਟਾਸਕ ਫੋਰਸ ਅਤੇ NTCA ਬਣੇ?",
+   "options": [
+    "ਕਾਨ੍ਹਾ",
+    "ਬਾਂਦੀਪੁਰ",
+    "ਮਾਨਸ",
+    "ਸਰਿਸਕਾ"
+   ],
+   "explanation": "ਨਾਜਾਇਜ਼ ਸ਼ਿਕਾਰ ਨਾਲ ਉੱਥੇ ਬਾਘ ਖ਼ਤਮ ਹੋ ਗਏ ਸਨ। NTCA 2005–06 ਵਿੱਚ ਬਣੀ।"
+  }
+ },
+ "ENV-CP018-V1-042": {
+  "en": {
+   "stem": "Which is the largest tiger reserve in India by area?",
+   "options": [
+    "Corbett",
+    "Nagarjunsagar-Srisailam",
+    "Kanha",
+    "Sundarbans"
+   ],
+   "explanation": "It covers about 3,296 sq km, mainly in Andhra Pradesh."
+  },
+  "hi": {
+   "stem": "क्षेत्रफल में भारत का सबसे बड़ा बाघ आरक्षित क्षेत्र कौन-सा है?",
+   "options": [
+    "कॉर्बेट",
+    "नागार्जुनसागर-श्रीशैलम",
+    "कान्हा",
+    "सुंदरबन"
+   ],
+   "explanation": "यह लगभग 3,296 वर्ग किमी में, मुख्यतः आंध्र प्रदेश में है।"
+  },
+  "pa": {
+   "stem": "ਖੇਤਰਫਲ ਪੱਖੋਂ ਭਾਰਤ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਬਾਘ ਰਾਖਵਾਂ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਕਾਰਬੈਟ",
+    "ਨਾਗਾਰਜੁਨਸਾਗਰ-ਸ੍ਰੀਸੈਲਮ",
+    "ਕਾਨ੍ਹਾ",
+    "ਸੁੰਦਰਬਨ"
+   ],
+   "explanation": "ਇਹ ਲਗਭਗ 3,296 ਵਰਗ ਕਿਲੋਮੀਟਰ ਵਿੱਚ, ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "ENV-CP018-V1-043": {
+  "en": {
+   "stem": "Which tiger reserve had the most tigers in the 2022 estimate?",
+   "options": [
+    "Bandipur",
+    "Kaziranga",
+    "Corbett",
+    "Tadoba-Andhari"
+   ],
+   "explanation": "Corbett had about 260 tigers and Bandipur was second with 150."
+  },
+  "hi": {
+   "stem": "2022 के आकलन में सर्वाधिक बाघ किस बाघ आरक्षित क्षेत्र में थे?",
+   "options": [
+    "बांदीपुर",
+    "काजीरंगा",
+    "कॉर्बेट",
+    "ताडोबा-अंधारी"
+   ],
+   "explanation": "कॉर्बेट में लगभग 260 बाघ थे। 150 के साथ बांदीपुर दूसरे स्थान पर था।"
+  },
+  "pa": {
+   "stem": "2022 ਦੇ ਅਨੁਮਾਨ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਬਾਘ ਕਿਸ ਬਾਘ ਰਾਖਵੇਂ ਖੇਤਰ ਵਿੱਚ ਸਨ?",
+   "options": [
+    "ਬਾਂਦੀਪੁਰ",
+    "ਕਾਜ਼ੀਰੰਗਾ",
+    "ਕਾਰਬੈਟ",
+    "ਤਾਡੋਬਾ-ਅੰਧਾਰੀ"
+   ],
+   "explanation": "ਕਾਰਬੈਟ ਵਿੱਚ ਲਗਭਗ 260 ਬਾਘ ਸਨ। 150 ਬਾਘਾਂ ਨਾਲ ਬਾਂਦੀਪੁਰ ਦੂਜੇ ਸਥਾਨ ਉੱਤੇ ਸੀ।"
+  }
+ },
+ "ENV-CP018-V1-045": {
+  "en": {
+   "stem": "Who was the first director of Project Tiger, known as the 'Tiger Man of India'?",
+   "options": [
+    "Kailash Sankhala",
+    "Jim Corbett",
+    "Salim Ali",
+    "Valmik Thapar"
+   ],
+   "explanation": "He was an Indian forest officer from Rajasthan."
+  },
+  "hi": {
+   "stem": "प्रोजेक्ट टाइगर के पहले निदेशक, जिन्हें 'भारत का टाइगर मैन' कहते हैं, कौन थे?",
+   "options": [
+    "कैलाश सांखला",
+    "जिम कॉर्बेट",
+    "सालिम अली",
+    "वाल्मीक थापर"
+   ],
+   "explanation": "वे राजस्थान के वन अधिकारी थे।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੋਜੈਕਟ ਟਾਈਗਰ ਦੇ ਪਹਿਲੇ ਡਾਇਰੈਕਟਰ, ਜਿਨ੍ਹਾਂ ਨੂੰ 'ਭਾਰਤ ਦਾ ਟਾਈਗਰ ਮੈਨ' ਕਹਿੰਦੇ ਹਨ, ਕੌਣ ਸਨ?",
+   "options": [
+    "ਕੈਲਾਸ਼ ਸਾਂਖਲਾ",
+    "ਜਿਮ ਕਾਰਬੈਟ",
+    "ਸਾਲਿਮ ਅਲੀ",
+    "ਵਾਲਮੀਕ ਥਾਪਰ"
+   ],
+   "explanation": "ਉਹ ਰਾਜਸਥਾਨ ਦੇ ਵਣ ਅਧਿਕਾਰੀ ਸਨ।"
+  }
+ },
+ "ENV-CP018-V1-046": {
+  "en": {
+   "stem": "How many big cat species does the International Big Cat Alliance, started by India, cover?",
+   "options": [
+    "Five",
+    "Seven",
+    "Four",
+    "Ten"
+   ],
+   "explanation": "Tiger, lion, leopard, snow leopard, cheetah, jaguar and puma."
+  },
+  "hi": {
+   "stem": "भारत द्वारा शुरू अंतरराष्ट्रीय बिग कैट गठबंधन में कितनी बड़ी बिल्ली प्रजातियाँ शामिल हैं?",
+   "options": [
+    "पाँच",
+    "सात",
+    "चार",
+    "दस"
+   ],
+   "explanation": "बाघ, शेर, तेंदुआ, हिम तेंदुआ, चीता, जगुआर और प्यूमा।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵੱਲੋਂ ਸ਼ੁਰੂ ਕੀਤੇ ਕੌਮਾਂਤਰੀ ਬਿਗ ਕੈਟ ਗੱਠਜੋੜ ਵਿੱਚ ਵੱਡੀਆਂ ਬਿੱਲੀਆਂ ਦੀਆਂ ਕਿੰਨੀਆਂ ਪ੍ਰਜਾਤੀਆਂ ਸ਼ਾਮਲ ਹਨ?",
+   "options": [
+    "ਪੰਜ",
+    "ਸੱਤ",
+    "ਚਾਰ",
+    "ਦਸ"
+   ],
+   "explanation": "ਬਾਘ, ਸ਼ੇਰ, ਤੇਂਦੂਆ, ਬਰਫ਼ੀਲਾ ਤੇਂਦੂਆ, ਚੀਤਾ, ਜੈਗੁਆਰ ਅਤੇ ਪਿਊਮਾ।"
+  }
+ },
+ "ENV-CP018-V1-048": {
+  "en": {
+   "stem": "From which place was Project Tiger formally launched on 1 April 1973?",
+   "options": [
+    "Kanha",
+    "Ranthambore",
+    "Sundarbans",
+    "Corbett"
+   ],
+   "explanation": "It began with nine tiger reserves."
+  },
+  "hi": {
+   "stem": "1 अप्रैल 1973 को प्रोजेक्ट टाइगर औपचारिक रूप से कहाँ से शुरू हुआ?",
+   "options": [
+    "कान्हा",
+    "रणथंभौर",
+    "सुंदरबन",
+    "कॉर्बेट"
+   ],
+   "explanation": "यह नौ बाघ आरक्षित क्षेत्रों से आरंभ हुआ।"
+  },
+  "pa": {
+   "stem": "1 ਅਪ੍ਰੈਲ 1973 ਨੂੰ ਪ੍ਰੋਜੈਕਟ ਟਾਈਗਰ ਰਸਮੀ ਤੌਰ ਉੱਤੇ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਹੋਇਆ?",
+   "options": [
+    "ਕਾਨ੍ਹਾ",
+    "ਰਣਥੰਭੌਰ",
+    "ਸੁੰਦਰਬਨ",
+    "ਕਾਰਬੈਟ"
+   ],
+   "explanation": "ਇਹ ਨੌਂ ਬਾਘ ਰਾਖਵੇਂ ਖੇਤਰਾਂ ਨਾਲ ਸ਼ੁਰੂ ਹੋਇਆ।"
+  }
+ },
+ "ENV-CP019-V1-008": {
+  "en": {
+   "stem": "Which wetland became Goa's first Ramsar Site in 2022?",
+   "options": [
+    "Rudrasagar Lake",
+    "Renuka Wetland",
+    "Ashtamudi",
+    "Nanda Lake"
+   ],
+   "explanation": "It is a freshwater marsh in Curchorem in South Goa."
+  },
+  "hi": {
+   "stem": "2022 में गोवा का पहला रामसर स्थल कौन-सी आर्द्रभूमि बनी?",
+   "options": [
+    "रुद्रसागर झील",
+    "रेणुका आर्द्रभूमि",
+    "अष्टमुडी",
+    "नंदा झील"
+   ],
+   "explanation": "यह दक्षिण गोवा के कुरचोरेम में मीठे जल की दलदली झील है।"
+  },
+  "pa": {
+   "stem": "2022 ਵਿੱਚ ਗੋਆ ਦਾ ਪਹਿਲਾ ਰਾਮਸਰ ਸਥਾਨ ਕਿਹੜੀ ਜਲਗਾਹ ਬਣੀ?",
+   "options": [
+    "ਰੁਦਰਸਾਗਰ ਝੀਲ",
+    "ਰੇਣੁਕਾ ਜਲਗਾਹ",
+    "ਅਸ਼ਟਮੁਡੀ",
+    "ਨੰਦਾ ਝੀਲ"
+   ],
+   "explanation": "ਇਹ ਦੱਖਣੀ ਗੋਆ ਦੇ ਕੁਰਚੋਰੇਮ ਵਿੱਚ ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਦਲਦਲੀ ਝੀਲ ਹੈ।"
+  }
+ },
+ "ENV-CP019-V1-016": {
+  "en": {
+   "stem": "Which two Indian wetlands are now on the Montreux Record?",
+   "options": [
+    "Chilika and Wular",
+    "Harike and Sambhar",
+    "Bhoj and Tsomoriri",
+    "Keoladeo and Loktak"
+   ],
+   "explanation": "Chilika was taken off the list in 2002 after it recovered."
+  },
+  "hi": {
+   "stem": "कौन-सी दो भारतीय आर्द्रभूमियाँ अभी मॉन्ट्रो रिकॉर्ड में हैं?",
+   "options": [
+    "चिलिका और वुलर",
+    "हरिके और सांभर",
+    "भोज और त्सोमोरिरी",
+    "केवलादेव और लोकटक"
+   ],
+   "explanation": "सुधार के बाद 2002 में चिलिका को सूची से हटाया गया।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀਆਂ ਦੋ ਭਾਰਤੀ ਜਲਗਾਹਾਂ ਹੁਣ ਮੋਂਟ੍ਰੋ ਰਿਕਾਰਡ ਵਿੱਚ ਹਨ?",
+   "options": [
+    "ਚਿਲਿਕਾ ਅਤੇ ਵੁਲਰ",
+    "ਹਰੀਕੇ ਅਤੇ ਸਾਂਭਰ",
+    "ਭੋਜ ਅਤੇ ਤਸੋਮੋਰੀਰੀ",
+    "ਕੇਵਲਾਦੇਵ ਅਤੇ ਲੋਕਟਕ"
+   ],
+   "explanation": "ਸੁਧਾਰ ਤੋਂ ਬਾਅਦ 2002 ਵਿੱਚ ਚਿਲਿਕਾ ਨੂੰ ਸੂਚੀ ਵਿੱਚੋਂ ਹਟਾਇਆ ਗਿਆ।"
+  }
+ },
+ "ENV-CP019-V1-020": {
+  "en": {
+   "stem": "In India, the endangered Indus river dolphin is found in which Ramsar Site?",
+   "options": [
+    "Kanjli Wetland",
+    "Wular Lake",
+    "Loktak Lake",
+    "Beas Conservation Reserve"
+   ],
+   "explanation": "It is the State aquatic animal of Punjab."
+  },
+  "hi": {
+   "stem": "भारत में संकटग्रस्त सिंधु नदी डॉल्फिन किस रामसर स्थल में पाई जाती है?",
+   "options": [
+    "कांजली आर्द्रभूमि",
+    "वुलर झील",
+    "लोकटक झील",
+    "ब्यास संरक्षण रिजर्व"
+   ],
+   "explanation": "यह पंजाब का राज्य जलीय जीव है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਖ਼ਤਰੇ ਵਿੱਚ ਪਈ ਸਿੰਧ ਦਰਿਆ ਦੀ ਡੌਲਫਿਨ ਕਿਸ ਰਾਮਸਰ ਸਥਾਨ ਵਿੱਚ ਮਿਲਦੀ ਹੈ?",
+   "options": [
+    "ਕਾਂਜਲੀ ਜਲਗਾਹ",
+    "ਵੁਲਰ ਝੀਲ",
+    "ਲੋਕਟਕ ਝੀਲ",
+    "ਬਿਆਸ ਕੰਜ਼ਰਵੇਸ਼ਨ ਰਿਜ਼ਰਵ"
+   ],
+   "explanation": "ਇਹ ਪੰਜਾਬ ਦਾ ਰਾਜ ਜਲ-ਜੀਵ ਹੈ।"
+  }
+ },
+ "ENV-CP019-V1-022": {
+  "en": {
+   "stem": "World Wetlands Day is observed on",
+   "options": [
+    "3 March",
+    "2 February",
+    "22 March",
+    "22 April"
+   ],
+   "explanation": "The Ramsar Convention was signed on this date in 1971."
+  },
+  "hi": {
+   "stem": "विश्व आर्द्रभूमि दिवस कब मनाया जाता है?",
+   "options": [
+    "3 मार्च",
+    "2 फरवरी",
+    "22 मार्च",
+    "22 अप्रैल"
+   ],
+   "explanation": "1971 में इसी तिथि को रामसर अभिसमय पर हस्ताक्षर हुए थे।"
+  },
+  "pa": {
+   "stem": "ਵਿਸ਼ਵ ਜਲਗਾਹ ਦਿਵਸ ਕਦੋਂ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "3 ਮਾਰਚ",
+    "2 ਫਰਵਰੀ",
+    "22 ਮਾਰਚ",
+    "22 ਅਪ੍ਰੈਲ"
+   ],
+   "explanation": "1971 ਵਿੱਚ ਇਸੇ ਤਾਰੀਖ਼ ਨੂੰ ਰਾਮਸਰ ਸੰਧੀ ਉੱਤੇ ਦਸਤਖ਼ਤ ਹੋਏ ਸਨ।"
+  }
+ },
+ "ENV-CP019-V1-030": {
+  "en": {
+   "stem": "Which State has the largest number of Ramsar Sites in India?",
+   "options": [
+    "Uttar Pradesh",
+    "Tamil Nadu",
+    "Odisha",
+    "Punjab"
+   ],
+   "explanation": "It has 20 sites. Uttar Pradesh is second."
+  },
+  "hi": {
+   "stem": "भारत में सर्वाधिक रामसर स्थल किस राज्य में हैं?",
+   "options": [
+    "उत्तर प्रदेश",
+    "तमिलनाडु",
+    "ओडिशा",
+    "पंजाब"
+   ],
+   "explanation": "यहाँ 20 स्थल हैं। उत्तर प्रदेश दूसरे स्थान पर है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਰਾਮਸਰ ਸਥਾਨ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹਨ?",
+   "options": [
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਓਡੀਸ਼ਾ",
+    "ਪੰਜਾਬ"
+   ],
+   "explanation": "ਇੱਥੇ 20 ਸਥਾਨ ਹਨ। ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਦੂਜੇ ਨੰਬਰ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ "ENV-CP019-V1-031": {
+  "en": {
+   "stem": "Which is the largest Ramsar Site in India by area?",
+   "options": [
+    "Chilika Lake",
+    "Vembanad-Kol",
+    "Sundarban Wetland",
+    "Wular Lake"
+   ],
+   "explanation": "It is in West Bengal and covers about 4.23 lakh hectares."
+  },
+  "hi": {
+   "stem": "क्षेत्रफल में भारत का सबसे बड़ा रामसर स्थल कौन-सा है?",
+   "options": [
+    "चिलिका झील",
+    "वेम्बनाड-कोल",
+    "सुंदरबन आर्द्रभूमि",
+    "वुलर झील"
+   ],
+   "explanation": "यह पश्चिम बंगाल में है और लगभग 4.23 लाख हेक्टेयर में फैला है।"
+  },
+  "pa": {
+   "stem": "ਖੇਤਰਫਲ ਪੱਖੋਂ ਭਾਰਤ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਰਾਮਸਰ ਸਥਾਨ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਚਿਲਿਕਾ ਝੀਲ",
+    "ਵੇਂਬਨਾਡ-ਕੋਲ",
+    "ਸੁੰਦਰਬਨ ਜਲਗਾਹ",
+    "ਵੁਲਰ ਝੀਲ"
+   ],
+   "explanation": "ਇਹ ਪੱਛਮੀ ਬੰਗਾਲ ਵਿੱਚ ਹੈ ਅਤੇ ਲਗਭਗ 4.23 ਲੱਖ ਹੈਕਟੇਅਰ ਵਿੱਚ ਫੈਲਿਆ ਹੈ।"
+  }
+ },
+ "ENV-CP019-V1-038": {
+  "en": {
+   "stem": "How many Ramsar Sites does India have as of October 2026?",
+   "options": [
+    "75",
+    "103",
+    "85",
+    "120"
+   ],
+   "explanation": "It has the most in Asia. Sukhna Wetland and Sauj Jheel were the latest additions."
+  },
+  "hi": {
+   "stem": "अक्टूबर 2026 तक भारत में कितने रामसर स्थल हैं?",
+   "options": [
+    "75",
+    "103",
+    "85",
+    "120"
+   ],
+   "explanation": "एशिया में सर्वाधिक भारत में हैं। सुखना आर्द्रभूमि और सौज झील नवीनतम स्थल हैं।"
+  },
+  "pa": {
+   "stem": "ਅਕਤੂਬਰ 2026 ਤੱਕ ਭਾਰਤ ਵਿੱਚ ਕਿੰਨੇ ਰਾਮਸਰ ਸਥਾਨ ਹਨ?",
+   "options": [
+    "75",
+    "103",
+    "85",
+    "120"
+   ],
+   "explanation": "ਏਸ਼ੀਆ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਭਾਰਤ ਵਿੱਚ ਹਨ। ਸੁਖਨਾ ਜਲਗਾਹ ਅਤੇ ਸੌਜ ਝੀਲ ਸਭ ਤੋਂ ਨਵੇਂ ਹਨ।"
+  }
+ },
+ "ENV-CP019-V1-039": {
+  "en": {
+   "stem": "Sukhna, which became a Ramsar Site in October 2026, is in",
+   "options": [
+    "Punjab",
+    "Himachal Pradesh",
+    "Chandigarh",
+    "Delhi"
+   ],
+   "explanation": "It is a man-made lake built in 1958 at the foot of the Shivalik hills."
+  },
+  "hi": {
+   "stem": "अक्टूबर 2026 में रामसर स्थल बनी सुखना आर्द्रभूमि कहाँ है?",
+   "options": [
+    "पंजाब",
+    "हिमाचल प्रदेश",
+    "चंडीगढ़",
+    "दिल्ली"
+   ],
+   "explanation": "यह शिवालिक पहाड़ियों की तलहटी में 1958 में बनी मानव निर्मित झील है।"
+  },
+  "pa": {
+   "stem": "ਅਕਤੂਬਰ 2026 ਵਿੱਚ ਰਾਮਸਰ ਸਥਾਨ ਬਣੀ ਸੁਖਨਾ ਜਲਗਾਹ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਪੰਜਾਬ",
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਚੰਡੀਗੜ੍ਹ",
+    "ਦਿੱਲੀ"
+   ],
+   "explanation": "ਇਹ ਸ਼ਿਵਾਲਿਕ ਪਹਾੜੀਆਂ ਦੇ ਪੈਰਾਂ ਵਿੱਚ 1958 ਵਿੱਚ ਬਣੀ ਮਨੁੱਖ ਦੀ ਬਣਾਈ ਝੀਲ ਹੈ।"
+  }
+ },
+ "ENV-CP019-V1-040": {
+  "en": {
+   "stem": "Lonar Lake in Maharashtra, a Ramsar Site, was formed by",
+   "options": [
+    "a volcanic eruption",
+    "a river dam",
+    "a glacier",
+    "a meteorite impact"
+   ],
+   "explanation": "It is a salty and alkaline crater lake in Buldhana district."
+  },
+  "hi": {
+   "stem": "महाराष्ट्र की लोनार झील, जो रामसर स्थल है, कैसे बनी?",
+   "options": [
+    "ज्वालामुखी उद्गार से",
+    "नदी पर बाँध से",
+    "हिमनद से",
+    "उल्कापिंड के टकराने से"
+   ],
+   "explanation": "यह बुलढाणा जिले में खारी और क्षारीय क्रेटर झील है।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਰਾਸ਼ਟਰ ਦੀ ਲੋਨਾਰ ਝੀਲ, ਜੋ ਰਾਮਸਰ ਸਥਾਨ ਹੈ, ਕਿਵੇਂ ਬਣੀ?",
+   "options": [
+    "ਜਵਾਲਾਮੁਖੀ ਫਟਣ ਨਾਲ",
+    "ਦਰਿਆ ਉੱਤੇ ਡੈਮ ਨਾਲ",
+    "ਗਲੇਸ਼ੀਅਰ ਨਾਲ",
+    "ਉਲਕਾ ਪਿੰਡ ਦੇ ਟਕਰਾਉਣ ਨਾਲ"
+   ],
+   "explanation": "ਇਹ ਬੁਲਢਾਣਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਖਾਰੀ ਕ੍ਰੇਟਰ ਝੀਲ ਹੈ।"
+  }
+ },
+ "ENV-CP019-V1-044": {
+  "en": {
+   "stem": "Irrawaddy dolphins in India are best seen at",
+   "options": [
+    "Sambhar Lake",
+    "Wular Lake",
+    "Kolleru Lake",
+    "Chilika Lake"
+   ],
+   "explanation": "The lagoon joins the Bay of Bengal in Odisha."
+  },
+  "hi": {
+   "stem": "भारत में इरावदी डॉल्फिन सबसे अधिक कहाँ देखी जाती हैं?",
+   "options": [
+    "सांभर झील",
+    "वुलर झील",
+    "कोल्लेरू झील",
+    "चिलिका झील"
+   ],
+   "explanation": "यह लैगून ओडिशा में बंगाल की खाड़ी से मिलता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਇਰਾਵਦੀ ਡੌਲਫਿਨ ਸਭ ਤੋਂ ਵੱਧ ਕਿੱਥੇ ਦਿਸਦੀ ਹੈ?",
+   "options": [
+    "ਸਾਂਭਰ ਝੀਲ",
+    "ਵੁਲਰ ਝੀਲ",
+    "ਕੋਲੇਰੂ ਝੀਲ",
+    "ਚਿਲਿਕਾ ਝੀਲ"
+   ],
+   "explanation": "ਇਹ ਲੈਗੂਨ ਓਡੀਸ਼ਾ ਵਿੱਚ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਨਾਲ ਮਿਲਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP019-V1-045": {
+  "en": {
+   "stem": "Which were the first two Indian cities to get Ramsar 'Wetland City' status, in 2025?",
+   "options": [
+    "Indore and Udaipur",
+    "Bhopal and Jaipur",
+    "Kolkata and Kochi",
+    "Srinagar and Guwahati"
+   ],
+   "explanation": "The status is given to cities that protect their wetlands."
+  },
+  "hi": {
+   "stem": "2025 में रामसर 'वेटलैंड सिटी' का दर्जा पाने वाले पहले दो भारतीय शहर कौन-से हैं?",
+   "options": [
+    "इंदौर और उदयपुर",
+    "भोपाल और जयपुर",
+    "कोलकाता और कोच्चि",
+    "श्रीनगर और गुवाहाटी"
+   ],
+   "explanation": "यह दर्जा अपनी आर्द्रभूमियों की रक्षा करने वाले शहरों को मिलता है।"
+  },
+  "pa": {
+   "stem": "2025 ਵਿੱਚ ਰਾਮਸਰ 'ਵੈੱਟਲੈਂਡ ਸਿਟੀ' ਦਾ ਦਰਜਾ ਲੈਣ ਵਾਲੇ ਪਹਿਲੇ ਦੋ ਭਾਰਤੀ ਸ਼ਹਿਰ ਕਿਹੜੇ ਹਨ?",
+   "options": [
+    "ਇੰਦੌਰ ਅਤੇ ਉਦੈਪੁਰ",
+    "ਭੋਪਾਲ ਅਤੇ ਜੈਪੁਰ",
+    "ਕੋਲਕਾਤਾ ਅਤੇ ਕੋਚੀ",
+    "ਸ੍ਰੀਨਗਰ ਅਤੇ ਗੁਹਾਟੀ"
+   ],
+   "explanation": "ਇਹ ਦਰਜਾ ਆਪਣੀਆਂ ਜਲਗਾਹਾਂ ਦੀ ਰਾਖੀ ਕਰਨ ਵਾਲੇ ਸ਼ਹਿਰਾਂ ਨੂੰ ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP019-V1-046": {
+  "en": {
+   "stem": "How many Ramsar Sites are there in Punjab?",
+   "options": [
+    "Three",
+    "Six",
+    "Four",
+    "Ten"
+   ],
+   "explanation": "Harike, Kanjli, Ropar, Beas, Keshopur-Miani and Nangal."
+  },
+  "hi": {
+   "stem": "पंजाब में कितने रामसर स्थल हैं?",
+   "options": [
+    "तीन",
+    "छह",
+    "चार",
+    "दस"
+   ],
+   "explanation": "हरिके, कांजली, रोपड़, ब्यास, केशोपुर-मियानी और नंगल।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਕਿੰਨੇ ਰਾਮਸਰ ਸਥਾਨ ਹਨ?",
+   "options": [
+    "ਤਿੰਨ",
+    "ਛੇ",
+    "ਚਾਰ",
+    "ਦਸ"
+   ],
+   "explanation": "ਹਰੀਕੇ, ਕਾਂਜਲੀ, ਰੋਪੜ, ਬਿਆਸ, ਕੇਸ਼ੋਪੁਰ-ਮਿਆਣੀ ਅਤੇ ਨੰਗਲ।"
+  }
+ },
+ "ENV-CP020-V2-002": {
+  "en": {
+   "stem": "Earth Day is observed every year on",
+   "options": [
+    "5 June",
+    "22 April",
+    "22 March",
+    "16 September"
+   ],
+   "explanation": "It was first held in the USA in 1970."
+  },
+  "hi": {
+   "stem": "पृथ्वी दिवस प्रतिवर्ष कब मनाया जाता है?",
+   "options": [
+    "5 जून",
+    "22 अप्रैल",
+    "22 मार्च",
+    "16 सितंबर"
+   ],
+   "explanation": "यह पहली बार 1970 में अमेरिका में मनाया गया।"
+  },
+  "pa": {
+   "stem": "ਧਰਤੀ ਦਿਵਸ ਹਰ ਸਾਲ ਕਦੋਂ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "5 ਜੂਨ",
+    "22 ਅਪ੍ਰੈਲ",
+    "22 ਮਾਰਚ",
+    "16 ਸਤੰਬਰ"
+   ],
+   "explanation": "ਇਹ ਪਹਿਲੀ ਵਾਰ 1970 ਵਿੱਚ ਅਮਰੀਕਾ ਵਿੱਚ ਮਨਾਇਆ ਗਿਆ।"
+  }
+ },
+ "ENV-CP020-V2-003": {
+  "en": {
+   "stem": "The National Forest Policy, 1988 aims to keep what share of India's land under forest or tree cover?",
+   "options": [
+    "20%",
+    "25%",
+    "33%",
+    "50%"
+   ],
+   "explanation": "In hills and mountains the aim is two-thirds of the area."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय वन नीति, 1988 का लक्ष्य देश की कितनी भूमि को वन या वृक्ष आवरण में रखना है?",
+   "options": [
+    "20%",
+    "25%",
+    "33%",
+    "50%"
+   ],
+   "explanation": "पहाड़ी और पर्वतीय क्षेत्रों में लक्ष्य दो-तिहाई क्षेत्र का है।"
+  },
+  "pa": {
+   "stem": "ਰਾਸ਼ਟਰੀ ਵਣ ਨੀਤੀ, 1988 ਦਾ ਟੀਚਾ ਦੇਸ਼ ਦੀ ਕਿੰਨੀ ਜ਼ਮੀਨ ਜੰਗਲ ਜਾਂ ਰੁੱਖਾਂ ਹੇਠ ਰੱਖਣਾ ਹੈ?",
+   "options": [
+    "20%",
+    "25%",
+    "33%",
+    "50%"
+   ],
+   "explanation": "ਪਹਾੜੀ ਇਲਾਕਿਆਂ ਵਿੱਚ ਟੀਚਾ ਦੋ-ਤਿਹਾਈ ਖੇਤਰ ਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP020-V2-004": {
+  "en": {
+   "stem": "Joint Forest Management in India grew out of an experiment at Arabari in",
+   "options": [
+    "Rajasthan",
+    "Uttarakhand",
+    "Karnataka",
+    "West Bengal"
+   ],
+   "explanation": "Villagers protected the sal forest and shared its income."
+  },
+  "hi": {
+   "stem": "भारत में संयुक्त वन प्रबंधन अराबाड़ी के प्रयोग से विकसित हुआ। अराबाड़ी कहाँ है?",
+   "options": [
+    "राजस्थान",
+    "उत्तराखंड",
+    "कर्नाटक",
+    "पश्चिम बंगाल"
+   ],
+   "explanation": "ग्रामीणों ने साल वन की रक्षा की और उसकी आय में भाग पाया।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਸਾਂਝਾ ਵਣ ਪ੍ਰਬੰਧ (JFM) ਅਰਾਬਾੜੀ ਦੇ ਤਜਰਬੇ ਤੋਂ ਸ਼ੁਰੂ ਹੋਇਆ। ਅਰਾਬਾੜੀ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਰਾਜਸਥਾਨ",
+    "ਉੱਤਰਾਖੰਡ",
+    "ਕਰਨਾਟਕ",
+    "ਪੱਛਮੀ ਬੰਗਾਲ"
+   ],
+   "explanation": "ਪਿੰਡ ਵਾਸੀਆਂ ਨੇ ਸਾਲ ਦੇ ਜੰਗਲ ਦੀ ਰਾਖੀ ਕੀਤੀ ਅਤੇ ਉਸ ਦੀ ਆਮਦਨ ਵਿੱਚੋਂ ਹਿੱਸਾ ਲਿਆ।"
+  }
+ },
+ "ENV-CP020-V2-006": {
+  "en": {
+   "stem": "World Water Day is observed on",
+   "options": [
+    "21 March",
+    "22 March",
+    "7 April",
+    "5 December"
+   ],
+   "explanation": "21 March is the International Day of Forests."
+  },
+  "hi": {
+   "stem": "विश्व जल दिवस कब मनाया जाता है?",
+   "options": [
+    "21 मार्च",
+    "22 मार्च",
+    "7 अप्रैल",
+    "5 दिसंबर"
+   ],
+   "explanation": "21 मार्च अंतरराष्ट्रीय वन दिवस है।"
+  },
+  "pa": {
+   "stem": "ਵਿਸ਼ਵ ਜਲ ਦਿਵਸ ਕਦੋਂ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "21 ਮਾਰਚ",
+    "22 ਮਾਰਚ",
+    "7 ਅਪ੍ਰੈਲ",
+    "5 ਦਸੰਬਰ"
+   ],
+   "explanation": "21 ਮਾਰਚ ਕੌਮਾਂਤਰੀ ਜੰਗਲ ਦਿਵਸ ਹੈ।"
+  }
+ },
+ "ENV-CP020-V2-007": {
+  "en": {
+   "stem": "As per ISFR 2023, forest and tree cover together make up about what share of India's area?",
+   "options": [
+    "21.76%",
+    "33%",
+    "25.17%",
+    "15.5%"
+   ],
+   "explanation": "Forest cover alone is 21.76%."
+  },
+  "hi": {
+   "stem": "ISFR 2023 के अनुसार वन और वृक्ष आवरण मिलाकर भारत के क्षेत्र का लगभग कितना भाग है?",
+   "options": [
+    "21.76%",
+    "33%",
+    "25.17%",
+    "15.5%"
+   ],
+   "explanation": "केवल वन आवरण 21.76% है।"
+  },
+  "pa": {
+   "stem": "ISFR 2023 ਅਨੁਸਾਰ ਜੰਗਲ ਅਤੇ ਰੁੱਖ ਮਿਲਾ ਕੇ ਭਾਰਤ ਦੇ ਖੇਤਰ ਦਾ ਲਗਭਗ ਕਿੰਨਾ ਹਿੱਸਾ ਹਨ?",
+   "options": [
+    "21.76%",
+    "33%",
+    "25.17%",
+    "15.5%"
+   ],
+   "explanation": "ਇਕੱਲੇ ਜੰਗਲ 21.76% ਹਨ।"
+  }
+ },
+ "ENV-CP020-V2-008": {
+  "en": {
+   "stem": "Which report of 1987 made the term 'sustainable development' popular?",
+   "options": [
+    "Stern Review",
+    "Club of Rome Report",
+    "Mandal Report",
+    "Brundtland Report"
+   ],
+   "explanation": "It is also called 'Our Common Future'."
+  },
+  "hi": {
+   "stem": "1987 की किस रिपोर्ट ने 'सतत विकास' शब्द को लोकप्रिय बनाया?",
+   "options": [
+    "स्टर्न समीक्षा",
+    "क्लब ऑफ रोम रिपोर्ट",
+    "मंडल रिपोर्ट",
+    "ब्रंटलैंड रिपोर्ट"
+   ],
+   "explanation": "इसे 'हमारा साझा भविष्य' भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "1987 ਦੀ ਕਿਸ ਰਿਪੋਰਟ ਨੇ 'ਟਿਕਾਊ ਵਿਕਾਸ' ਸ਼ਬਦ ਨੂੰ ਪ੍ਰਚਲਿਤ ਕੀਤਾ?",
+   "options": [
+    "ਸਟਰਨ ਰੀਵਿਊ",
+    "ਕਲੱਬ ਆਫ ਰੋਮ ਰਿਪੋਰਟ",
+    "ਮੰਡਲ ਰਿਪੋਰਟ",
+    "ਬਰੁੰਟਲੈਂਡ ਰਿਪੋਰਟ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ 'ਸਾਡਾ ਸਾਂਝਾ ਭਵਿੱਖ' ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP020-V2-011": {
+  "en": {
+   "stem": "The Miyawaki method is used to",
+   "options": [
+    "purify drinking water",
+    "recycle plastic",
+    "grow dense small forests quickly",
+    "count tigers"
+   ],
+   "explanation": "It was developed by a Japanese botanist and uses native plants set close together."
+  },
+  "hi": {
+   "stem": "मियावाकी विधि का उपयोग किसके लिए होता है?",
+   "options": [
+    "पेयजल शुद्ध करना",
+    "प्लास्टिक पुनर्चक्रण",
+    "कम समय में घने छोटे वन उगाना",
+    "बाघों की गणना"
+   ],
+   "explanation": "इसे जापानी वनस्पति वैज्ञानिक ने विकसित किया। इसमें देशी पौधे पास-पास लगाए जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਮਿਆਵਾਕੀ ਵਿਧੀ ਕਿਸ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਪੀਣ ਵਾਲਾ ਪਾਣੀ ਸਾਫ਼ ਕਰਨਾ",
+    "ਪਲਾਸਟਿਕ ਮੁੜ ਵਰਤਣਾ",
+    "ਥੋੜ੍ਹੇ ਸਮੇਂ ਵਿੱਚ ਸੰਘਣੇ ਛੋਟੇ ਜੰਗਲ ਉਗਾਉਣਾ",
+    "ਬਾਘਾਂ ਦੀ ਗਿਣਤੀ"
+   ],
+   "explanation": "ਇਹ ਜਪਾਨੀ ਬਨਸਪਤੀ ਵਿਗਿਆਨੀ ਨੇ ਤਿਆਰ ਕੀਤੀ। ਇਸ ਵਿੱਚ ਦੇਸੀ ਪੌਦੇ ਨੇੜੇ-ਨੇੜੇ ਲਾਏ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP020-V2-012": {
+  "en": {
+   "stem": "The day by which people have used all the resources the Earth can renew in that year is called",
+   "options": [
+    "Earth Hour",
+    "World Ozone Day",
+    "Zero Waste Day",
+    "Earth Overshoot Day"
+   ],
+   "explanation": "It is worked out from humanity's ecological footprint."
+  },
+  "hi": {
+   "stem": "जिस दिन तक मनुष्य उस वर्ष पृथ्वी द्वारा पुनः बनाए जा सकने वाले सभी संसाधन उपयोग कर लेते हैं, उसे क्या कहते हैं?",
+   "options": [
+    "अर्थ आवर",
+    "विश्व ओजोन दिवस",
+    "शून्य अपशिष्ट दिवस",
+    "अर्थ ओवरशूट डे"
+   ],
+   "explanation": "इसकी गणना मानव के पारिस्थितिक पदचिह्न से होती है।"
+  },
+  "pa": {
+   "stem": "ਜਿਸ ਦਿਨ ਤੱਕ ਮਨੁੱਖ ਉਹ ਸਾਰੇ ਸਰੋਤ ਵਰਤ ਲੈਂਦੇ ਹਨ ਜੋ ਧਰਤੀ ਉਸ ਸਾਲ ਮੁੜ ਬਣਾ ਸਕਦੀ ਹੈ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਅਰਥ ਆਵਰ",
+    "ਵਿਸ਼ਵ ਓਜ਼ੋਨ ਦਿਵਸ",
+    "ਜ਼ੀਰੋ ਵੇਸਟ ਡੇ",
+    "ਅਰਥ ਓਵਰਸ਼ੂਟ ਡੇ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਹਿਸਾਬ ਮਨੁੱਖਤਾ ਦੇ ਪਰਿਸਥਿਤਿਕ ਪੈਰ-ਚਿੰਨ੍ਹ ਤੋਂ ਲਾਇਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP020-V2-020": {
+  "en": {
+   "stem": "Which ISO standard is meant for environmental management systems?",
+   "options": [
+    "ISO 9001",
+    "ISO 27001",
+    "ISO 45001",
+    "ISO 14001"
+   ],
+   "explanation": "ISO 9001 is for quality management."
+  },
+  "hi": {
+   "stem": "पर्यावरण प्रबंधन प्रणाली के लिए कौन-सा ISO मानक है?",
+   "options": [
+    "ISO 9001",
+    "ISO 27001",
+    "ISO 45001",
+    "ISO 14001"
+   ],
+   "explanation": "ISO 9001 गुणवत्ता प्रबंधन के लिए है।"
+  },
+  "pa": {
+   "stem": "ਵਾਤਾਵਰਨ ਪ੍ਰਬੰਧ ਪ੍ਰਣਾਲੀ ਲਈ ਕਿਹੜਾ ISO ਮਿਆਰ ਹੈ?",
+   "options": [
+    "ISO 9001",
+    "ISO 27001",
+    "ISO 45001",
+    "ISO 14001"
+   ],
+   "explanation": "ISO 9001 ਗੁਣਵੱਤਾ ਪ੍ਰਬੰਧ ਲਈ ਹੈ।"
+  }
+ },
+ "ENV-CP020-V2-022": {
+  "en": {
+   "stem": "Which country hosted World Environment Day in 2026?",
+   "options": [
+    "South Korea",
+    "Azerbaijan",
+    "India",
+    "Saudi Arabia"
+   ],
+   "explanation": "The theme was climate action. South Korea was the host in 2025."
+  },
+  "hi": {
+   "stem": "2026 में विश्व पर्यावरण दिवस का मेजबान देश कौन-सा था?",
+   "options": [
+    "दक्षिण कोरिया",
+    "अजरबैजान",
+    "भारत",
+    "सऊदी अरब"
+   ],
+   "explanation": "विषय जलवायु कार्रवाई था। 2025 में दक्षिण कोरिया मेजबान था।"
+  },
+  "pa": {
+   "stem": "2026 ਵਿੱਚ ਵਿਸ਼ਵ ਵਾਤਾਵਰਨ ਦਿਵਸ ਦਾ ਮੇਜ਼ਬਾਨ ਦੇਸ਼ ਕਿਹੜਾ ਸੀ?",
+   "options": [
+    "ਦੱਖਣੀ ਕੋਰੀਆ",
+    "ਅਜ਼ਰਬਾਈਜਾਨ",
+    "ਭਾਰਤ",
+    "ਸਾਊਦੀ ਅਰਬ"
+   ],
+   "explanation": "ਵਿਸ਼ਾ ਜਲਵਾਯੂ ਕਾਰਵਾਈ ਸੀ। 2025 ਵਿੱਚ ਦੱਖਣੀ ਕੋਰੀਆ ਮੇਜ਼ਬਾਨ ਸੀ।"
+  }
+ },
+ "ENV-CP020-V2-026": {
+  "en": {
+   "stem": "Van Mahotsav, India's tree-planting festival, was started in 1950 by",
+   "options": [
+    "Indira Gandhi",
+    "K. M. Munshi",
+    "Sunderlal Bahuguna",
+    "Rajendra Prasad"
+   ],
+   "explanation": "He was then the Union Minister for Food and Agriculture. It is held in the first week of July."
+  },
+  "hi": {
+   "stem": "भारत का वृक्षारोपण उत्सव 'वन महोत्सव' 1950 में किसने शुरू किया?",
+   "options": [
+    "इंदिरा गांधी",
+    "के. एम. मुंशी",
+    "सुंदरलाल बहुगुणा",
+    "राजेंद्र प्रसाद"
+   ],
+   "explanation": "वे तब केंद्रीय खाद्य और कृषि मंत्री थे। यह जुलाई के पहले सप्ताह में मनाया जाता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਰੁੱਖ ਲਾਉਣ ਦਾ ਤਿਉਹਾਰ 'ਵਣ ਮਹਾਂਉਤਸਵ' 1950 ਵਿੱਚ ਕਿਸ ਨੇ ਸ਼ੁਰੂ ਕੀਤਾ?",
+   "options": [
+    "ਇੰਦਰਾ ਗਾਂਧੀ",
+    "ਕੇ. ਐੱਮ. ਮੁਨਸ਼ੀ",
+    "ਸੁੰਦਰਲਾਲ ਬਹੁਗੁਣਾ",
+    "ਰਾਜਿੰਦਰ ਪ੍ਰਸਾਦ"
+   ],
+   "explanation": "ਉਹ ਉਦੋਂ ਕੇਂਦਰੀ ਖ਼ੁਰਾਕ ਅਤੇ ਖੇਤੀਬਾੜੀ ਮੰਤਰੀ ਸਨ। ਇਹ ਜੁਲਾਈ ਦੇ ਪਹਿਲੇ ਹਫ਼ਤੇ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP020-V2-028": {
+  "en": {
+   "stem": "What was the theme when India hosted World Environment Day in 2018?",
+   "options": [
+    "Only One Earth",
+    "Air Pollution",
+    "Connecting People to Nature",
+    "Beat Plastic Pollution"
+   ],
+   "explanation": "India was also the host in 2011, with a forest theme."
+  },
+  "hi": {
+   "stem": "2018 में भारत की मेजबानी में विश्व पर्यावरण दिवस का विषय क्या था?",
+   "options": [
+    "केवल एक पृथ्वी",
+    "वायु प्रदूषण",
+    "लोगों को प्रकृति से जोड़ना",
+    "प्लास्टिक प्रदूषण को हराएँ"
+   ],
+   "explanation": "भारत 2011 में भी मेजबान था, तब विषय वन था।"
+  },
+  "pa": {
+   "stem": "2018 ਵਿੱਚ ਭਾਰਤ ਦੀ ਮੇਜ਼ਬਾਨੀ ਵਿੱਚ ਵਿਸ਼ਵ ਵਾਤਾਵਰਨ ਦਿਵਸ ਦਾ ਵਿਸ਼ਾ ਕੀ ਸੀ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ ਧਰਤੀ",
+    "ਹਵਾ ਪ੍ਰਦੂਸ਼ਣ",
+    "ਲੋਕਾਂ ਨੂੰ ਕੁਦਰਤ ਨਾਲ ਜੋੜਨਾ",
+    "ਪਲਾਸਟਿਕ ਪ੍ਰਦੂਸ਼ਣ ਨੂੰ ਹਰਾਓ"
+   ],
+   "explanation": "ਭਾਰਤ 2011 ਵਿੱਚ ਵੀ ਮੇਜ਼ਬਾਨ ਸੀ, ਉਦੋਂ ਵਿਸ਼ਾ ਜੰਗਲ ਸੀ।"
+  }
+ },
+ "ENV-CP020-V2-031": {
+  "en": {
+   "stem": "Which State has the highest percentage of its area under forest cover?",
+   "options": [
+    "Kerala",
+    "Assam",
+    "Mizoram",
+    "Goa"
+   ],
+   "explanation": "It is about 85% in ISFR 2023. Among all States and UTs, Lakshadweep is first."
+  },
+  "hi": {
+   "stem": "किस राज्य के क्षेत्र का सर्वाधिक प्रतिशत वन आवरण में है?",
+   "options": [
+    "केरल",
+    "असम",
+    "मिजोरम",
+    "गोवा"
+   ],
+   "explanation": "ISFR 2023 में यह लगभग 85% है। सभी राज्यों और केंद्रशासित प्रदेशों में लक्षद्वीप प्रथम है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਰਾਜ ਦੇ ਖੇਤਰ ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਫ਼ੀਸਦੀ ਹਿੱਸਾ ਜੰਗਲਾਂ ਹੇਠ ਹੈ?",
+   "options": [
+    "ਕੇਰਲ",
+    "ਅਸਾਮ",
+    "ਮਿਜ਼ੋਰਮ",
+    "ਗੋਆ"
+   ],
+   "explanation": "ISFR 2023 ਵਿੱਚ ਇਹ ਲਗਭਗ 85% ਹੈ। ਸਾਰੇ ਰਾਜਾਂ ਅਤੇ ਕੇਂਦਰ ਸ਼ਾਸਤ ਪ੍ਰਦੇਸ਼ਾਂ ਵਿੱਚ ਲਕਸ਼ਦੀਪ ਪਹਿਲੇ ਨੰਬਰ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ "ENV-CP020-V2-034": {
+  "en": {
+   "stem": "'Ek Ped Maa Ke Naam', started in 2024, asks people to",
+   "options": [
+    "clean the river near home",
+    "plant a tree for their mother",
+    "adopt an animal in a zoo",
+    "stop using plastic bags"
+   ],
+   "explanation": "It was launched on World Environment Day."
+  },
+  "hi": {
+   "stem": "2024 में शुरू 'एक पेड़ माँ के नाम' अभियान लोगों से क्या करने को कहता है?",
+   "options": [
+    "नदी साफ करना",
+    "माँ के सम्मान में एक पेड़ लगाना",
+    "चिड़ियाघर का जीव गोद लेना",
+    "प्लास्टिक थैली छोड़ना"
+   ],
+   "explanation": "यह विश्व पर्यावरण दिवस पर शुरू हुआ।"
+  },
+  "pa": {
+   "stem": "2024 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ 'ਏਕ ਪੇੜ ਮਾਂ ਕੇ ਨਾਮ' ਮੁਹਿੰਮ ਲੋਕਾਂ ਨੂੰ ਕੀ ਕਰਨ ਲਈ ਕਹਿੰਦੀ ਹੈ?",
+   "options": [
+    "ਦਰਿਆ ਸਾਫ਼ ਕਰਨਾ",
+    "ਮਾਂ ਦੇ ਸਨਮਾਨ ਵਿੱਚ ਰੁੱਖ ਲਾਉਣਾ",
+    "ਚਿੜੀਆਘਰ ਦਾ ਜਾਨਵਰ ਗੋਦ ਲੈਣਾ",
+    "ਪਲਾਸਟਿਕ ਦੇ ਲਿਫ਼ਾਫ਼ੇ ਛੱਡਣਾ"
+   ],
+   "explanation": "ਇਹ ਵਿਸ਼ਵ ਵਾਤਾਵਰਨ ਦਿਵਸ ਉੱਤੇ ਸ਼ੁਰੂ ਹੋਈ।"
+  }
+ },
+ "ENV-CP020-V2-036": {
+  "en": {
+   "stem": "World Environment Day was first celebrated in 1974 with which theme?",
+   "options": [
+    "Beat Plastic Pollution",
+    "Green Cities",
+    "Time for Nature",
+    "Only One Earth"
+   ],
+   "explanation": "The day was fixed by the UN General Assembly in 1972."
+  },
+  "hi": {
+   "stem": "विश्व पर्यावरण दिवस पहली बार 1974 में किस विषय के साथ मनाया गया?",
+   "options": [
+    "प्लास्टिक प्रदूषण को हराएँ",
+    "हरित शहर",
+    "प्रकृति के लिए समय",
+    "केवल एक पृथ्वी"
+   ],
+   "explanation": "यह दिवस 1972 में संयुक्त राष्ट्र महासभा ने तय किया था।"
+  },
+  "pa": {
+   "stem": "ਵਿਸ਼ਵ ਵਾਤਾਵਰਨ ਦਿਵਸ ਪਹਿਲੀ ਵਾਰ 1974 ਵਿੱਚ ਕਿਸ ਵਿਸ਼ੇ ਨਾਲ ਮਨਾਇਆ ਗਿਆ?",
+   "options": [
+    "ਪਲਾਸਟਿਕ ਪ੍ਰਦੂਸ਼ਣ ਨੂੰ ਹਰਾਓ",
+    "ਹਰੇ ਸ਼ਹਿਰ",
+    "ਕੁਦਰਤ ਲਈ ਸਮਾਂ",
+    "ਸਿਰਫ਼ ਇੱਕ ਧਰਤੀ"
+   ],
+   "explanation": "ਇਹ ਦਿਵਸ 1972 ਵਿੱਚ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਮਹਾਂਸਭਾ ਨੇ ਤੈਅ ਕੀਤਾ ਸੀ।"
+  }
+ },
+ "ENV-CP020-V2-038": {
+  "en": {
+   "stem": "Which State has the largest forest cover by area in India?",
+   "options": [
+    "Arunachal Pradesh",
+    "Madhya Pradesh",
+    "Chhattisgarh",
+    "Odisha"
+   ],
+   "explanation": "Arunachal Pradesh and Chhattisgarh come next in ISFR 2023."
+  },
+  "hi": {
+   "stem": "क्षेत्रफल की दृष्टि से भारत में सर्वाधिक वन आवरण किस राज्य में है?",
+   "options": [
+    "अरुणाचल प्रदेश",
+    "मध्य प्रदेश",
+    "छत्तीसगढ़",
+    "ओडिशा"
+   ],
+   "explanation": "ISFR 2023 में इसके बाद अरुणाचल प्रदेश और छत्तीसगढ़ हैं।"
+  },
+  "pa": {
+   "stem": "ਖੇਤਰਫਲ ਪੱਖੋਂ ਭਾਰਤ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਜੰਗਲ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹਨ?",
+   "options": [
+    "ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+    "ਛੱਤੀਸਗੜ੍ਹ",
+    "ਓਡੀਸ਼ਾ"
+   ],
+   "explanation": "ISFR 2023 ਵਿੱਚ ਇਸ ਤੋਂ ਬਾਅਦ ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼ ਅਤੇ ਛੱਤੀਸਗੜ੍ਹ ਹਨ।"
+  }
+ },
+ "ENV-CP020-V2-045": {
+  "en": {
+   "stem": "The logo of India's Ecomark, given to eco-friendly products, is",
+   "options": [
+    "an earthen pot",
+    "a green leaf",
+    "a lotus",
+    "a peacock"
+   ],
+   "explanation": "The scheme began in 1991."
+  },
+  "hi": {
+   "stem": "पर्यावरण अनुकूल उत्पादों को दिए जाने वाले भारत के 'इकोमार्क' का प्रतीक क्या है?",
+   "options": [
+    "मिट्टी का घड़ा",
+    "हरी पत्ती",
+    "कमल",
+    "मोर"
+   ],
+   "explanation": "यह योजना 1991 में शुरू हुई।"
+  },
+  "pa": {
+   "stem": "ਵਾਤਾਵਰਨ-ਪੱਖੀ ਚੀਜ਼ਾਂ ਨੂੰ ਦਿੱਤੇ ਜਾਣ ਵਾਲੇ ਭਾਰਤ ਦੇ 'ਈਕੋਮਾਰਕ' ਦਾ ਨਿਸ਼ਾਨ ਕੀ ਹੈ?",
+   "options": [
+    "ਮਿੱਟੀ ਦਾ ਘੜਾ",
+    "ਹਰਾ ਪੱਤਾ",
+    "ਕੰਵਲ",
+    "ਮੋਰ"
+   ],
+   "explanation": "ਇਹ ਯੋਜਨਾ 1991 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ।"
+  }
+ },
+ "ENV-CP020-V2-046": {
+  "en": {
+   "stem": "Which State has the largest area of mangroves in India?",
+   "options": [
+    "Gujarat",
+    "West Bengal",
+    "Odisha",
+    "Andhra Pradesh"
+   ],
+   "explanation": "Most of them are in the Sundarbans. Gujarat comes second."
+  },
+  "hi": {
+   "stem": "भारत में मैंग्रोव का सबसे बड़ा क्षेत्र किस राज्य में है?",
+   "options": [
+    "गुजरात",
+    "पश्चिम बंगाल",
+    "ओडिशा",
+    "आंध्र प्रदेश"
+   ],
+   "explanation": "अधिकांश सुंदरबन में हैं। गुजरात दूसरे स्थान पर है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਮੈਂਗਰੋਵ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਖੇਤਰ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਗੁਜਰਾਤ",
+    "ਪੱਛਮੀ ਬੰਗਾਲ",
+    "ਓਡੀਸ਼ਾ",
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਬਹੁਤੇ ਸੁੰਦਰਬਨ ਵਿੱਚ ਹਨ। ਗੁਜਰਾਤ ਦੂਜੇ ਨੰਬਰ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ "ENV-CP020-V2-048": {
+  "en": {
+   "stem": "Which of these is one of the three Rio Conventions?",
+   "options": [
+    "CITES",
+    "Ramsar Convention",
+    "Basel Convention",
+    "UNFCCC"
+   ],
+   "explanation": "The other two are the CBD and the UNCCD."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सा तीन रियो अभिसमयों में से एक है?",
+   "options": [
+    "CITES",
+    "रामसर अभिसमय",
+    "बेसल अभिसमय",
+    "UNFCCC"
+   ],
+   "explanation": "अन्य दो CBD और UNCCD हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਤਿੰਨ ਰੀਓ ਸੰਧੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ?",
+   "options": [
+    "CITES",
+    "ਰਾਮਸਰ ਸੰਧੀ",
+    "ਬੇਜ਼ਲ ਸੰਧੀ",
+    "UNFCCC"
+   ],
+   "explanation": "ਬਾਕੀ ਦੋ CBD ਅਤੇ UNCCD ਹਨ।"
+  }
  }
 }
