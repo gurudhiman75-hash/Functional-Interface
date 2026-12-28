@@ -4,7 +4,7 @@ import { checkPunBatch, punKey } from "./pun-selection";
 import { languageV1Pun001QuestionStudioAdapterV1 as adapter } from "./engines/language-v1-pun001-adapter-v1";
 
 const request = { packageId: "PUN-001", language: "pa" as const, count: 25, difficulty: "Medium" };
-const key = (q: Record<string, unknown>) => punKey(q.stem, q.options);
+const key = (q: Record<string, unknown>) => punKey(q.stem, q.options, q.questionId, q.correctIndex);
 
 test("fresh batches avoid previous questions even with a repeated seed", async () => {
   const history: string[] = [];
@@ -95,3 +95,14 @@ test(cp+" selects each family without repeating stems and exhausts cleanly",asyn
   assert.equal(stems.size,Array.from<number>(capacities).reduce((total,n)=>total+n,0));
 });
 }
+
+
+test("CP001 saved keys survive changed distractors and shuffled ordering exercises", () => {
+  const q = { questionId:"PUN-001-CP001-F01-example", stem:"‘ੳ’ ਤੋਂ ਬਾਅਦ?", options:["ਖ","ਅ","ਹ","ਸ"], correctIndex:1 };
+  assert.throws(() => checkPunBatch([key(q)], [{...q,options:["ਕ","ਸ","ੲ","ਅ"],correctIndex:3}]), {statusCode:409});
+  const order = {...q,questionId:"PUN-001-CP001-F16-example"};
+  assert.equal(key({...order,stem:"‘ਕ, ਖ, ਗ, ਘ’"}),key({...order,stem:"‘ਗ, ਘ, ਕ, ਖ’"}));
+  const example = {...q,questionId:"PUN-001-CP001-F38-example",stem:"ਸਾਂਝਾ ਲਗਾਖਰ?",options:["ਕੱਦ","ਸੱਟ","ਜਲ","ਫਲ"]};
+  assert.notEqual(key(example),key({...example,correctIndex:0}));
+  assert.equal(key(example),key({...example,options:["ਸੱਟ","ਘਰ","ਕਰਮ","ਕਮਲ"],correctIndex:0}));
+});
