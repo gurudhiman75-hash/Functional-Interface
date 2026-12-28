@@ -1,3 +1,4 @@
+import { practiceWords } from "./practice-words";
 import assert from "node:assert/strict";
 import {
   CP001_ARTICULATION,
@@ -62,7 +63,9 @@ for (const authority of CP001_WORD_AUTHORITIES) {
   if (authority.kind === "LAGAKHAR") assert(authority.word.includes(authority.targetSymbol), `${authority.id}: lagakhar symbol missing`);
 }
 
+const allSizes: Record<string,number> = getCP001BreadthReport().capacities;
 const sampleSizes: Record<string, number> = {
+
   F01: 68,
   F02: 41,
   F03: 25,
@@ -70,8 +73,8 @@ const sampleSizes: Record<string, number> = {
   F05: 30,
   F06: 80,
   F07: 13,
-  F08: 30,
-  F09: 15,
+  F08: 40,
+  F09: 20,
   F10: 500,
   F11: 2000,
   F12: 1500,
@@ -82,7 +85,7 @@ const globalFingerprints = new Set<string>();
 for (const family of CP001_FAMILIES) {
   for (const difficulty of family.targetDifficulties) {
     const local = new Set<string>();
-    const size = sampleSizes[family.familyId]!;
+    const size = sampleSizes[family.familyId] ?? allSizes[family.familyId]!;
     for (let seed = 1; seed <= size; seed++) {
       const q = family.generate(seed, difficulty);
       assert.equal(q.options.length, 4, `${q.id}: exactly four options required`);
@@ -107,17 +110,22 @@ for (const family of CP001_FAMILIES) {
 
 const breadth = getCP001BreadthReport();
 assert.equal(breadth.systemAuthorityCount, 100);
-assert.equal(breadth.wordAuthorityCount, 125);
-assert.equal(breadth.totalAtomicAuthorities, 225);
+assert.equal(breadth.wordAuthorityCount, 588);
+assert.equal(breadth.totalAtomicAuthorities, 688);
 assert.equal(breadth.basicLetterCount, 35);
 assert.equal(breadth.supplementaryLetterCount, 6);
 assert.equal(breadth.vowelCarrierCount, 3);
 assert.equal(breadth.lagaCount, 10);
 assert.equal(breadth.lagakharCount, 3);
 assert.equal(breadth.duttCount, 3);
-assert.equal(breadth.familyCount, 19);
+assert.equal(breadth.familyCount, 40);
 assert(breadth.capacities.F11 > 9_600_000);
 assert(breadth.totalSemanticCapacity > 9_700_000);
 
 console.log(`CP001 exhaustive semantic gates passed: ${globalFingerprints.size} generated proof questions`);
 console.log(JSON.stringify(breadth, null, 2));
+
+const vocabularyRows = [...practiceWords,...CP001_WORD_AUTHORITIES];
+assert.equal(new Set(vocabularyRows.map(r=>r.word.normalize("NFC"))).size,breadth.wordAuthorityCount);
+assert.equal(new Set(vocabularyRows.map(r=>r.id)).size,breadth.wordAuthorityCount);
+assert.equal(breadth.totalSemanticCapacity,9809780);

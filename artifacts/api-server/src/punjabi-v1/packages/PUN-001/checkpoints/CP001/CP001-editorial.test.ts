@@ -18,6 +18,7 @@ for (const family of CP001_FAMILIES) {
   const capacity = capacities[id as keyof typeof capacities];
   const count = id === "F11" ? 51250 : capacity;
   test(`CP001 ${id} — ${count} distinct prompts and valid choices`, () => {
+    const ids = new Set<string>();
     const stems = new Set<string>();
     const positions = new Set<number>();
     for (let i = 0; i < count; i++) {
@@ -31,10 +32,13 @@ for (const family of CP001_FAMILIES) {
       assert.doesNotMatch([q.stem, q.explanation, ...q.options].join(" "), /undefined|NaN|[{}]|∅|\uFFFD/);
       assert.ok(!stems.has(q.stem), `${id} seed ${seed}`);
       stems.add(q.stem);
+      assert.ok(!ids.has(q.id), `Duplicate question ID at ${id} seed ${seed}`);
+      ids.add(q.id);
       positions.add(q.correctIndex);
       if (id === "F07") {
         const word = q.stem.split("‘")[1]!.split("’")[0]!;
-        const [mark, laga] = correct.split(" — ");
+        const laga = correct;
+        const mark = CP001_LAGAKHARS.find(x=>q.stem.includes(x.namePa))!.namePa;
         const symbol = CP001_LAGAKHARS.find(x => x.namePa === mark)!.symbol;
         const j = word.indexOf(symbol);
         assert.ok(j > 0);
@@ -49,7 +53,9 @@ for (const family of CP001_FAMILIES) {
           assert.ok(q.stem.includes(word!));
           if (row.kind === "LAGA") {
             const index = row.targetSymbol === "∅" ? 0 : row.word.indexOf(row.targetSymbol)-1;
-            assert.ok(q.stem.includes(`‘${word}’ ਵਿੱਚ ‘${row.word[index]}’`));
+            const consonant = row.word.slice(row.word[index] === "਼" ? index-1 : index,index+1);
+            const prefix = word==="ਵੇਰਵਾ" || word==="ਮੌਸਮ" ? "ਪਹਿਲੇ " : "";
+            assert.ok(q.stem.includes(`‘${word}’ ਵਿੱਚ ${prefix}‘${consonant}’`));
           }
         }
         for (const [index, pair] of matches.entries()) {
