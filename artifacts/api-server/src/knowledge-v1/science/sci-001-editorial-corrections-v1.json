@@ -7391,6 +7391,5222 @@
    "explanation": "ਇਸ ਨੂੰ ਪੁਨਰ-ਜਣਨ ਕਹਿੰਦੇ ਹਨ। ਕਿਰਲੀ ਸਿਰਫ਼ ਪੂਛ ਮੁੜ ਉਗਾ ਸਕਦੀ ਹੈ।"
   }
  },
+ "SCI-CP-028-REV-010": {
+  "en": {
+   "stem": "Which vitamin contains cobalt?",
+   "options": [
+    "Vitamin C",
+    "Vitamin B12",
+    "Vitamin D",
+    "Vitamin K"
+   ],
+   "explanation": "Its chemical name is cobalamin. Its lack causes pernicious anaemia."
+  },
+  "hi": {
+   "stem": "किस विटामिन में कोबाल्ट होता है?",
+   "options": [
+    "विटामिन C",
+    "विटामिन B12",
+    "विटामिन D",
+    "विटामिन K"
+   ],
+   "explanation": "इसका रासायनिक नाम कोबालामिन है। इसकी कमी से प्रणाशी रक्ताल्पता होती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਵਿਟਾਮਿਨ ਵਿੱਚ ਕੋਬਾਲਟ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਵਿਟਾਮਿਨ C",
+    "ਵਿਟਾਮਿਨ B12",
+    "ਵਿਟਾਮਿਨ D",
+    "ਵਿਟਾਮਿਨ K"
+   ],
+   "explanation": "ਇਸ ਦਾ ਰਸਾਇਣਕ ਨਾਂ ਕੋਬਾਲਾਮਿਨ ਹੈ। ਇਸ ਦੀ ਘਾਟ ਨਾਲ ਗੰਭੀਰ ਅਨੀਮੀਆ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-028-REV-018": {
+  "en": {
+   "stem": "How much energy does one gram of fat give?",
+   "options": [
+    "About 4 kcal",
+    "About 9 kcal",
+    "About 2 kcal",
+    "About 15 kcal"
+   ],
+   "explanation": "One gram of carbohydrate or protein gives about 4 kcal."
+  },
+  "hi": {
+   "stem": "एक ग्राम वसा से कितनी ऊर्जा मिलती है?",
+   "options": [
+    "लगभग 4 kcal",
+    "लगभग 9 kcal",
+    "लगभग 2 kcal",
+    "लगभग 15 kcal"
+   ],
+   "explanation": "एक ग्राम कार्बोहाइड्रेट या प्रोटीन से लगभग 4 kcal मिलती है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਗ੍ਰਾਮ ਚਰਬੀ ਤੋਂ ਕਿੰਨੀ ਊਰਜਾ ਮਿਲਦੀ ਹੈ?",
+   "options": [
+    "ਲਗਭਗ 4 kcal",
+    "ਲਗਭਗ 9 kcal",
+    "ਲਗਭਗ 2 kcal",
+    "ਲਗਭਗ 15 kcal"
+   ],
+   "explanation": "ਇੱਕ ਗ੍ਰਾਮ ਕਾਰਬੋਹਾਈਡਰੇਟ ਜਾਂ ਪ੍ਰੋਟੀਨ ਤੋਂ ਲਗਭਗ 4 kcal ਮਿਲਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-028-REV-024": {
+  "en": {
+   "stem": "Pellagra is caused by lack of which vitamin?",
+   "options": [
+    "Thiamine (B1)",
+    "Vitamin C",
+    "Vitamin D",
+    "Niacin (B3)"
+   ],
+   "explanation": "Its signs are skin rash, diarrhoea and mental confusion."
+  },
+  "hi": {
+   "stem": "पेलाग्रा किस विटामिन की कमी से होता है?",
+   "options": [
+    "थायमिन (B1)",
+    "विटामिन C",
+    "विटामिन D",
+    "नियासिन (B3)"
+   ],
+   "explanation": "इसके लक्षण त्वचा पर चकत्ते, दस्त और मानसिक भ्रम हैं।"
+  },
+  "pa": {
+   "stem": "ਪੈਲਾਗਰਾ ਕਿਸ ਵਿਟਾਮਿਨ ਦੀ ਘਾਟ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਥਾਇਆਮੀਨ (B1)",
+    "ਵਿਟਾਮਿਨ C",
+    "ਵਿਟਾਮਿਨ D",
+    "ਨਿਆਸਿਨ (B3)"
+   ],
+   "explanation": "ਇਸ ਦੇ ਲੱਛਣ ਚਮੜੀ ਉੱਤੇ ਧੱਫੜ, ਦਸਤ ਅਤੇ ਮਾਨਸਿਕ ਉਲਝਣ ਹਨ।"
+  }
+ },
+ "SCI-CP-028-REV-030": {
+  "en": {
+   "stem": "Which vitamin is given in early pregnancy to prevent spinal cord defects in the baby?",
+   "options": [
+    "Vitamin C",
+    "Folic acid",
+    "Vitamin K",
+    "Niacin"
+   ],
+   "explanation": "Folic acid is vitamin B9. Green leafy vegetables are a good source."
+  },
+  "hi": {
+   "stem": "शिशु के मेरुरज्जु दोष रोकने के लिए गर्भावस्था के आरंभ में कौन-सा विटामिन दिया जाता है?",
+   "options": [
+    "विटामिन C",
+    "फोलिक अम्ल",
+    "विटामिन K",
+    "नियासिन"
+   ],
+   "explanation": "फोलिक अम्ल विटामिन B9 है। हरी पत्तेदार सब्जियाँ इसका अच्छा स्रोत हैं।"
+  },
+  "pa": {
+   "stem": "ਬੱਚੇ ਦੀ ਸੁਖਮਨਾ ਨਾੜੀ ਦੇ ਨੁਕਸ ਰੋਕਣ ਲਈ ਗਰਭ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਕਿਹੜਾ ਵਿਟਾਮਿਨ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਵਿਟਾਮਿਨ C",
+    "ਫੋਲਿਕ ਐਸਿਡ",
+    "ਵਿਟਾਮਿਨ K",
+    "ਨਿਆਸਿਨ"
+   ],
+   "explanation": "ਫੋਲਿਕ ਐਸਿਡ ਵਿਟਾਮਿਨ B9 ਹੈ। ਹਰੀਆਂ ਪੱਤੇਦਾਰ ਸਬਜ਼ੀਆਂ ਇਸ ਦਾ ਚੰਗਾ ਸਰੋਤ ਹਨ।"
+  }
+ },
+ "SCI-CP-028-REV-038": {
+  "en": {
+   "stem": "Tocopherol is the chemical name of which vitamin?",
+   "options": [
+    "Vitamin A",
+    "Vitamin E",
+    "Vitamin K",
+    "Vitamin D"
+   ],
+   "explanation": "Vitamin A is retinol and vitamin D is calciferol."
+  },
+  "hi": {
+   "stem": "टोकोफेरॉल किस विटामिन का रासायनिक नाम है?",
+   "options": [
+    "विटामिन A",
+    "विटामिन E",
+    "विटामिन K",
+    "विटामिन D"
+   ],
+   "explanation": "विटामिन A रेटिनॉल और विटामिन D कैल्सिफेरॉल है।"
+  },
+  "pa": {
+   "stem": "ਟੋਕੋਫੈਰੋਲ ਕਿਸ ਵਿਟਾਮਿਨ ਦਾ ਰਸਾਇਣਕ ਨਾਂ ਹੈ?",
+   "options": [
+    "ਵਿਟਾਮਿਨ A",
+    "ਵਿਟਾਮਿਨ E",
+    "ਵਿਟਾਮਿਨ K",
+    "ਵਿਟਾਮਿਨ D"
+   ],
+   "explanation": "ਵਿਟਾਮਿਨ A ਰੈਟੀਨੋਲ ਅਤੇ ਵਿਟਾਮਿਨ D ਕੈਲਸੀਫੈਰੋਲ ਹੈ।"
+  }
+ },
+ "SCI-CP-028-REV-039": {
+  "en": {
+   "stem": "Which vitamin is most easily destroyed by cooking?",
+   "options": [
+    "Vitamin D",
+    "Vitamin K",
+    "Vitamin C",
+    "Vitamin E"
+   ],
+   "explanation": "Its chemical name is ascorbic acid. Amla is a rich source."
+  },
+  "hi": {
+   "stem": "पकाने से कौन-सा विटामिन सबसे आसानी से नष्ट होता है?",
+   "options": [
+    "विटामिन D",
+    "विटामिन K",
+    "विटामिन C",
+    "विटामिन E"
+   ],
+   "explanation": "इसका रासायनिक नाम एस्कॉर्बिक अम्ल है। आँवला इसका समृद्ध स्रोत है।"
+  },
+  "pa": {
+   "stem": "ਪਕਾਉਣ ਨਾਲ ਕਿਹੜਾ ਵਿਟਾਮਿਨ ਸਭ ਤੋਂ ਸੌਖਿਆਂ ਨਸ਼ਟ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਵਿਟਾਮਿਨ D",
+    "ਵਿਟਾਮਿਨ K",
+    "ਵਿਟਾਮਿਨ C",
+    "ਵਿਟਾਮਿਨ E"
+   ],
+   "explanation": "ਇਸ ਦਾ ਰਸਾਇਣਕ ਨਾਂ ਐਸਕੋਰਬਿਕ ਤੇਜ਼ਾਬ ਹੈ। ਔਲਾ ਇਸ ਦਾ ਭਰਪੂਰ ਸਰੋਤ ਹੈ।"
+  }
+ },
+ "SCI-CP-028-REV-040": {
+  "en": {
+   "stem": "Excess of which element in drinking water damages teeth and bones?",
+   "options": [
+    "Calcium",
+    "Iron",
+    "Sodium",
+    "Fluorine"
+   ],
+   "explanation": "The disease is fluorosis. A small amount of fluoride protects teeth."
+  },
+  "hi": {
+   "stem": "पेयजल में किस तत्व की अधिकता से दाँत और हड्डियाँ खराब होती हैं?",
+   "options": [
+    "कैल्शियम",
+    "लोहा",
+    "सोडियम",
+    "फ्लोरीन"
+   ],
+   "explanation": "यह रोग फ्लोरोसिस है। थोड़ी मात्रा में फ्लोराइड दाँतों की रक्षा करता है।"
+  },
+  "pa": {
+   "stem": "ਪੀਣ ਵਾਲੇ ਪਾਣੀ ਵਿੱਚ ਕਿਹੜਾ ਤੱਤ ਵੱਧ ਹੋਣ ਨਾਲ ਦੰਦ ਅਤੇ ਹੱਡੀਆਂ ਖ਼ਰਾਬ ਹੁੰਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਕੈਲਸ਼ੀਅਮ",
+    "ਲੋਹਾ",
+    "ਸੋਡੀਅਮ",
+    "ਫਲੋਰੀਨ"
+   ],
+   "explanation": "ਇਹ ਬਿਮਾਰੀ ਫਲੋਰੋਸਿਸ ਹੈ। ਥੋੜ੍ਹੀ ਮਾਤਰਾ ਵਿੱਚ ਫਲੋਰਾਈਡ ਦੰਦਾਂ ਨੂੰ ਬਚਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-028-REV-041": {
+  "en": {
+   "stem": "Cracks at the corners of the mouth are a sign of lack of",
+   "options": [
+    "riboflavin (B2)",
+    "vitamin K",
+    "vitamin D",
+    "iodine"
+   ],
+   "explanation": "Milk, eggs and green vegetables supply riboflavin."
+  },
+  "hi": {
+   "stem": "मुँह के कोनों का फटना किसकी कमी का लक्षण है?",
+   "options": [
+    "राइबोफ्लेविन (B2)",
+    "विटामिन K",
+    "विटामिन D",
+    "आयोडीन"
+   ],
+   "explanation": "दूध, अंडे और हरी सब्जियों से राइबोफ्लेविन मिलता है।"
+  },
+  "pa": {
+   "stem": "ਮੂੰਹ ਦੇ ਕੋਨਿਆਂ ਦਾ ਫਟਣਾ ਕਿਸ ਦੀ ਘਾਟ ਦਾ ਲੱਛਣ ਹੈ?",
+   "options": [
+    "ਰਾਈਬੋਫਲੇਵਿਨ (B2)",
+    "ਵਿਟਾਮਿਨ K",
+    "ਵਿਟਾਮਿਨ D",
+    "ਆਇਓਡੀਨ"
+   ],
+   "explanation": "ਦੁੱਧ, ਆਂਡਿਆਂ ਅਤੇ ਹਰੀਆਂ ਸਬਜ਼ੀਆਂ ਤੋਂ ਰਾਈਬੋਫਲੇਵਿਨ ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-028-REV-042": {
+  "en": {
+   "stem": "Who coined the term 'vitamine'?",
+   "options": [
+    "Louis Pasteur",
+    "Casimir Funk",
+    "Robert Koch",
+    "Alexander Fleming"
+   ],
+   "explanation": "He used it in 1912 while studying beriberi."
+  },
+  "hi": {
+   "stem": "'विटामिन' शब्द किसने दिया?",
+   "options": [
+    "लुई पाश्चर",
+    "कैसिमिर फंक",
+    "रॉबर्ट कॉख",
+    "अलेक्जेंडर फ्लेमिंग"
+   ],
+   "explanation": "उन्होंने 1912 में बेरीबेरी का अध्ययन करते हुए इसका प्रयोग किया।"
+  },
+  "pa": {
+   "stem": "'ਵਿਟਾਮਿਨ' ਸ਼ਬਦ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਲੂਈ ਪਾਸਚਰ",
+    "ਕੈਸੀਮੀਰ ਫੰਕ",
+    "ਰਾਬਰਟ ਕੋਖ",
+    "ਅਲੈਕਜ਼ੈਂਡਰ ਫਲੇਮਿੰਗ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ 1912 ਵਿੱਚ ਬੇਰੀਬੇਰੀ ਦਾ ਅਧਿਐਨ ਕਰਦਿਆਂ ਇਹ ਵਰਤਿਆ।"
+  }
+ },
+ "SCI-CP-028-REV-053": {
+  "en": {
+   "stem": "Which plant food has the highest protein content?",
+   "options": [
+    "Soybean",
+    "Rice",
+    "Potato",
+    "Banana"
+   ],
+   "explanation": "Dry soybean has about 40% protein."
+  },
+  "hi": {
+   "stem": "किस वनस्पति आहार में प्रोटीन सबसे अधिक होता है?",
+   "options": [
+    "सोयाबीन",
+    "चावल",
+    "आलू",
+    "केला"
+   ],
+   "explanation": "सूखे सोयाबीन में लगभग 40% प्रोटीन होता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਪੌਦਾ-ਭੋਜਨ ਵਿੱਚ ਪ੍ਰੋਟੀਨ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਸੋਇਆਬੀਨ",
+    "ਚੌਲ",
+    "ਆਲੂ",
+    "ਕੇਲਾ"
+   ],
+   "explanation": "ਸੁੱਕੀ ਸੋਇਆਬੀਨ ਵਿੱਚ ਲਗਭਗ 40% ਪ੍ਰੋਟੀਨ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-028-REV-056": {
+  "en": {
+   "stem": "Which vitamin is not found in eggs?",
+   "options": [
+    "Vitamin A",
+    "Vitamin D",
+    "Vitamin B12",
+    "Vitamin C"
+   ],
+   "explanation": "Eggs supply good protein and most other vitamins."
+  },
+  "hi": {
+   "stem": "अंडे में कौन-सा विटामिन नहीं पाया जाता?",
+   "options": [
+    "विटामिन A",
+    "विटामिन D",
+    "विटामिन B12",
+    "विटामिन C"
+   ],
+   "explanation": "अंडे से अच्छा प्रोटीन और अधिकांश अन्य विटामिन मिलते हैं।"
+  },
+  "pa": {
+   "stem": "ਆਂਡੇ ਵਿੱਚ ਕਿਹੜਾ ਵਿਟਾਮਿਨ ਨਹੀਂ ਹੁੰਦਾ?",
+   "options": [
+    "ਵਿਟਾਮਿਨ A",
+    "ਵਿਟਾਮਿਨ D",
+    "ਵਿਟਾਮਿਨ B12",
+    "ਵਿਟਾਮਿਨ C"
+   ],
+   "explanation": "ਆਂਡੇ ਤੋਂ ਚੰਗਾ ਪ੍ਰੋਟੀਨ ਅਤੇ ਬਾਕੀ ਬਹੁਤੇ ਵਿਟਾਮਿਨ ਮਿਲਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-028-REV-057": {
+  "en": {
+   "stem": "Body mass index (BMI) is calculated as",
+   "options": [
+    "weight in kg ÷ (height in m)²",
+    "height in m ÷ weight in kg",
+    "weight in kg × height in m",
+    "(weight in kg)² ÷ height in m"
+   ],
+   "explanation": "The WHO normal range for adults is 18.5 to 24.9."
+  },
+  "hi": {
+   "stem": "शरीर द्रव्यमान सूचकांक (BMI) कैसे निकाला जाता है?",
+   "options": [
+    "भार (kg) ÷ ऊँचाई² (m²)",
+    "ऊँचाई (m) ÷ भार (kg)",
+    "भार (kg) × ऊँचाई (m)",
+    "भार² (kg²) ÷ ऊँचाई (m)"
+   ],
+   "explanation": "WHO के अनुसार वयस्कों का सामान्य परास 18.5 से 24.9 है।"
+  },
+  "pa": {
+   "stem": "ਬਾਡੀ ਮਾਸ ਇੰਡੈਕਸ (BMI) ਕਿਵੇਂ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਭਾਰ (kg) ÷ ਕੱਦ² (m²)",
+    "ਕੱਦ (m) ÷ ਭਾਰ (kg)",
+    "ਭਾਰ (kg) × ਕੱਦ (m)",
+    "ਭਾਰ² (kg²) ÷ ਕੱਦ (m)"
+   ],
+   "explanation": "WHO ਅਨੁਸਾਰ ਬਾਲਗਾਂ ਦੀ ਆਮ ਸੀਮਾ 18.5 ਤੋਂ 24.9 ਹੈ।"
+  }
+ },
+ "SCI-CP-028-REV-059": {
+  "en": {
+   "stem": "Milk is a poor source of which nutrient?",
+   "options": [
+    "Calcium",
+    "Protein",
+    "Iron",
+    "Fat"
+   ],
+   "explanation": "Milk is also low in vitamin C."
+  },
+  "hi": {
+   "stem": "दूध में किस पोषक तत्व की मात्रा बहुत कम होती है?",
+   "options": [
+    "कैल्शियम",
+    "प्रोटीन",
+    "लोहा",
+    "वसा"
+   ],
+   "explanation": "दूध में विटामिन C भी कम होता है।"
+  },
+  "pa": {
+   "stem": "ਦੁੱਧ ਵਿੱਚ ਕਿਹੜਾ ਪੋਸ਼ਕ ਤੱਤ ਬਹੁਤ ਘੱਟ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਕੈਲਸ਼ੀਅਮ",
+    "ਪ੍ਰੋਟੀਨ",
+    "ਲੋਹਾ",
+    "ਚਰਬੀ"
+   ],
+   "explanation": "ਦੁੱਧ ਵਿੱਚ ਵਿਟਾਮਿਨ C ਵੀ ਘੱਟ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-028-REV-060": {
+  "en": {
+   "stem": "Industrial trans fats are formed mainly during",
+   "options": [
+    "boiling of milk",
+    "fermentation of sugar",
+    "drying of fruit",
+    "partial hydrogenation of vegetable oil"
+   ],
+   "explanation": "They raise bad cholesterol and the risk of heart disease."
+  },
+  "hi": {
+   "stem": "औद्योगिक ट्रांस वसा मुख्यतः कब बनती है?",
+   "options": [
+    "दूध उबालने में",
+    "शर्करा के किण्वन में",
+    "फल सुखाने में",
+    "वनस्पति तेल के आंशिक हाइड्रोजनीकरण में"
+   ],
+   "explanation": "यह हानिकारक कोलेस्ट्रॉल और हृदय रोग का खतरा बढ़ाती है।"
+  },
+  "pa": {
+   "stem": "ਉਦਯੋਗਿਕ ਟ੍ਰਾਂਸ ਫੈਟ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਦੋਂ ਬਣਦੀ ਹੈ?",
+   "options": [
+    "ਦੁੱਧ ਉਬਾਲਣ ਵਿੱਚ",
+    "ਖੰਡ ਦੇ ਫਰਮੈਂਟੇਸ਼ਨ ਵਿੱਚ",
+    "ਫਲ ਸੁਕਾਉਣ ਵਿੱਚ",
+    "ਬਨਸਪਤੀ ਤੇਲ ਦੇ ਅਧੂਰੇ ਹਾਈਡ੍ਰੋਜਨੀਕਰਨ ਵਿੱਚ"
+   ],
+   "explanation": "ਇਹ ਮਾੜਾ ਕੋਲੈਸਟ੍ਰੋਲ ਅਤੇ ਦਿਲ ਦੀ ਬਿਮਾਰੀ ਦਾ ਖ਼ਤਰਾ ਵਧਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-029-REV-018": {
+  "en": {
+   "stem": "The BCG vaccine protects against",
+   "options": [
+    "polio",
+    "tuberculosis",
+    "measles",
+    "cholera"
+   ],
+   "explanation": "It is given soon after birth. BCG stands for Bacillus Calmette–Guérin."
+  },
+  "hi": {
+   "stem": "BCG टीका किस रोग से बचाता है?",
+   "options": [
+    "पोलियो",
+    "क्षय रोग",
+    "खसरा",
+    "हैजा"
+   ],
+   "explanation": "यह जन्म के तुरंत बाद दिया जाता है। BCG का पूरा नाम बैसिलस कैल्मेट–गुएरिन है।"
+  },
+  "pa": {
+   "stem": "BCG ਦਾ ਟੀਕਾ ਕਿਸ ਬਿਮਾਰੀ ਤੋਂ ਬਚਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪੋਲੀਓ",
+    "ਟੀਬੀ (ਤਪਦਿਕ)",
+    "ਖਸਰਾ",
+    "ਹੈਜ਼ਾ"
+   ],
+   "explanation": "ਇਹ ਜਨਮ ਤੋਂ ਛੇਤੀ ਬਾਅਦ ਲਾਇਆ ਜਾਂਦਾ ਹੈ। BCG ਦਾ ਪੂਰਾ ਨਾਂ ਬੈਸਿਲਸ ਕੈਲਮੇਟ–ਗੁਏਰਿਨ ਹੈ।"
+  }
+ },
+ "SCI-CP-029-REV-029": {
+  "en": {
+   "stem": "Which insect spreads African sleeping sickness?",
+   "options": [
+    "Tsetse fly",
+    "Housefly",
+    "Sandfly",
+    "Female Anopheles"
+   ],
+   "explanation": "It is caused by the protozoan Trypanosoma."
+  },
+  "hi": {
+   "stem": "अफ्रीकी निद्रा रोग कौन-सा कीट फैलाता है?",
+   "options": [
+    "सी-सी मक्खी",
+    "घरेलू मक्खी",
+    "बालू मक्खी",
+    "मादा एनोफिलीज"
+   ],
+   "explanation": "यह ट्रिपैनोसोमा नामक प्रोटोजोआ से होता है।"
+  },
+  "pa": {
+   "stem": "ਅਫ਼ਰੀਕੀ ਨੀਂਦ ਰੋਗ ਕਿਹੜਾ ਕੀਟ ਫੈਲਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸੀ-ਸੀ ਮੱਖੀ",
+    "ਘਰੇਲੂ ਮੱਖੀ",
+    "ਰੇਤ ਮੱਖੀ",
+    "ਮਾਦਾ ਐਨੋਫਿਲੀਜ਼"
+   ],
+   "explanation": "ਇਹ ਟ੍ਰਿਪੈਨੋਸੋਮਾ ਨਾਂ ਦੇ ਪ੍ਰੋਟੋਜ਼ੋਆ ਨਾਲ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-029-REV-030": {
+  "en": {
+   "stem": "Kala-azar is spread by the bite of a",
+   "options": [
+    "housefly",
+    "sandfly",
+    "Culex mosquito",
+    "rat flea"
+   ],
+   "explanation": "It is caused by the protozoan Leishmania."
+  },
+  "hi": {
+   "stem": "कालाजार किसके काटने से फैलता है?",
+   "options": [
+    "घरेलू मक्खी",
+    "बालू मक्खी",
+    "क्यूलेक्स मच्छर",
+    "चूहे का पिस्सू"
+   ],
+   "explanation": "यह लीशमैनिया नामक प्रोटोजोआ से होता है।"
+  },
+  "pa": {
+   "stem": "ਕਾਲਾ-ਅਜ਼ਾਰ ਕਿਸ ਦੇ ਕੱਟਣ ਨਾਲ ਫੈਲਦਾ ਹੈ?",
+   "options": [
+    "ਘਰੇਲੂ ਮੱਖੀ",
+    "ਰੇਤ ਮੱਖੀ",
+    "ਕਿਊਲੈਕਸ ਮੱਛਰ",
+    "ਚੂਹੇ ਦਾ ਪਿੱਸੂ"
+   ],
+   "explanation": "ਇਹ ਲੀਸ਼ਮੈਨੀਆ ਨਾਂ ਦੇ ਪ੍ਰੋਟੋਜ਼ੋਆ ਨਾਲ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-029-REV-048": {
+  "en": {
+   "stem": "The DPT vaccine protects against diphtheria, tetanus and",
+   "options": [
+    "polio",
+    "typhoid",
+    "plague",
+    "whooping cough"
+   ],
+   "explanation": "P stands for pertussis, the medical name of whooping cough."
+  },
+  "hi": {
+   "stem": "DPT टीका डिप्थीरिया, टिटनेस और किस रोग से बचाता है?",
+   "options": [
+    "पोलियो",
+    "टाइफाइड",
+    "प्लेग",
+    "काली खाँसी"
+   ],
+   "explanation": "P का अर्थ पर्टुसिस है, जो काली खाँसी का चिकित्सीय नाम है।"
+  },
+  "pa": {
+   "stem": "DPT ਦਾ ਟੀਕਾ ਡਿਪਥੀਰੀਆ, ਟੈਟਨਸ ਅਤੇ ਕਿਸ ਬਿਮਾਰੀ ਤੋਂ ਬਚਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪੋਲੀਓ",
+    "ਟਾਈਫਾਈਡ",
+    "ਪਲੇਗ",
+    "ਕਾਲੀ ਖੰਘ"
+   ],
+   "explanation": "P ਦਾ ਅਰਥ ਪਰਟੂਸਿਸ ਹੈ, ਜੋ ਕਾਲੀ ਖੰਘ ਦਾ ਡਾਕਟਰੀ ਨਾਂ ਹੈ।"
+  }
+ },
+ "SCI-CP-029-REV-050": {
+  "en": {
+   "stem": "Rabies is caused by a",
+   "options": [
+    "bacterium",
+    "virus",
+    "fungus",
+    "protozoan"
+   ],
+   "explanation": "It spreads mostly through the bite of an infected dog. Wash the wound and get the vaccine at once."
+  },
+  "hi": {
+   "stem": "रेबीज किससे होता है?",
+   "options": [
+    "जीवाणु",
+    "विषाणु",
+    "कवक",
+    "प्रोटोजोआ"
+   ],
+   "explanation": "यह प्रायः संक्रमित कुत्ते के काटने से फैलता है। घाव धोकर तुरंत टीका लगवाना चाहिए।"
+  },
+  "pa": {
+   "stem": "ਹਲਕਾਅ (ਰੇਬੀਜ਼) ਕਿਸ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਬੈਕਟੀਰੀਆ",
+    "ਵਾਇਰਸ",
+    "ਉੱਲੀ",
+    "ਪ੍ਰੋਟੋਜ਼ੋਆ"
+   ],
+   "explanation": "ਇਹ ਆਮ ਤੌਰ ਉੱਤੇ ਹਲਕੇ ਕੁੱਤੇ ਦੇ ਵੱਢਣ ਨਾਲ ਫੈਲਦਾ ਹੈ। ਜ਼ਖ਼ਮ ਧੋ ਕੇ ਤੁਰੰਤ ਟੀਕਾ ਲਵਾਉਣਾ ਚਾਹੀਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-029-REV-053": {
+  "en": {
+   "stem": "Swine flu is caused by which virus?",
+   "options": [
+    "H1N1",
+    "HIV",
+    "Rubella virus",
+    "Poliovirus"
+   ],
+   "explanation": "Bird flu is commonly caused by H5N1."
+  },
+  "hi": {
+   "stem": "स्वाइन फ्लू किस विषाणु से होता है?",
+   "options": [
+    "H1N1",
+    "HIV",
+    "रूबेला विषाणु",
+    "पोलियो विषाणु"
+   ],
+   "explanation": "बर्ड फ्लू सामान्यतः H5N1 से होता है।"
+  },
+  "pa": {
+   "stem": "ਸਵਾਈਨ ਫਲੂ ਕਿਸ ਵਾਇਰਸ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "H1N1",
+    "HIV",
+    "ਰੂਬੇਲਾ ਵਾਇਰਸ",
+    "ਪੋਲੀਓ ਵਾਇਰਸ"
+   ],
+   "explanation": "ਬਰਡ ਫਲੂ ਆਮ ਤੌਰ ਉੱਤੇ H5N1 ਨਾਲ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-029-REV-054": {
+  "en": {
+   "stem": "Bubonic plague spreads to humans mainly through",
+   "options": [
+    "mosquitoes",
+    "rat fleas",
+    "houseflies",
+    "ticks"
+   ],
+   "explanation": "It is caused by the bacterium Yersinia pestis."
+  },
+  "hi": {
+   "stem": "ब्यूबोनिक प्लेग मनुष्यों में मुख्यतः किससे फैलता है?",
+   "options": [
+    "मच्छर",
+    "चूहे के पिस्सू",
+    "घरेलू मक्खियाँ",
+    "किलनी"
+   ],
+   "explanation": "यह यर्सिनिया पेस्टिस जीवाणु से होता है।"
+  },
+  "pa": {
+   "stem": "ਗਿਲਟੀ ਵਾਲੀ ਪਲੇਗ ਮਨੁੱਖਾਂ ਵਿੱਚ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਸ ਰਾਹੀਂ ਫੈਲਦੀ ਹੈ?",
+   "options": [
+    "ਮੱਛਰ",
+    "ਚੂਹੇ ਦੇ ਪਿੱਸੂ",
+    "ਘਰੇਲੂ ਮੱਖੀਆਂ",
+    "ਚਿੱਚੜ"
+   ],
+   "explanation": "ਇਹ ਯਰਸੀਨੀਆ ਪੈਸਟਿਸ ਬੈਕਟੀਰੀਆ ਨਾਲ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-029-REV-055": {
+  "en": {
+   "stem": "Elephantiasis is caused by",
+   "options": [
+    "a virus",
+    "a bacterium",
+    "filarial worms",
+    "lack of iodine"
+   ],
+   "explanation": "The Culex mosquito is the main carrier. The legs swell because lymph vessels get blocked."
+  },
+  "hi": {
+   "stem": "हाथीपाँव रोग किससे होता है?",
+   "options": [
+    "विषाणु",
+    "जीवाणु",
+    "फाइलेरिया कृमि",
+    "आयोडीन की कमी"
+   ],
+   "explanation": "क्यूलेक्स मच्छर इसका मुख्य वाहक है। लसीका वाहिकाएँ बंद होने से पैर सूज जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਹਾਥੀ-ਪੈਰ ਰੋਗ ਕਿਸ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਵਾਇਰਸ",
+    "ਬੈਕਟੀਰੀਆ",
+    "ਫਾਈਲੇਰੀਆ ਦੇ ਕੀੜੇ",
+    "ਆਇਓਡੀਨ ਦੀ ਘਾਟ"
+   ],
+   "explanation": "ਕਿਊਲੈਕਸ ਮੱਛਰ ਇਸ ਦਾ ਮੁੱਖ ਵਾਹਕ ਹੈ। ਲਸੀਕਾ ਨਾੜੀਆਂ ਬੰਦ ਹੋਣ ਨਾਲ ਲੱਤਾਂ ਸੁੱਜ ਜਾਂਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-CP-029-REV-056": {
+  "en": {
+   "stem": "Leprosy is also known as",
+   "options": [
+    "Addison's disease",
+    "Parkinson's disease",
+    "Weil's disease",
+    "Hansen's disease"
+   ],
+   "explanation": "It is caused by Mycobacterium leprae and can be cured with medicines."
+  },
+  "hi": {
+   "stem": "कुष्ठ रोग को और किस नाम से जाना जाता है?",
+   "options": [
+    "एडिसन रोग",
+    "पार्किंसन रोग",
+    "वेल रोग",
+    "हैनसेन रोग"
+   ],
+   "explanation": "यह माइकोबैक्टीरियम लेप्री से होता है और दवाओं से ठीक हो सकता है।"
+  },
+  "pa": {
+   "stem": "ਕੋੜ੍ਹ ਰੋਗ ਨੂੰ ਹੋਰ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਐਡਿਸਨ ਰੋਗ",
+    "ਪਾਰਕਿੰਸਨ ਰੋਗ",
+    "ਵੇਲ ਰੋਗ",
+    "ਹੈਨਸਨ ਰੋਗ"
+   ],
+   "explanation": "ਇਹ ਮਾਈਕੋਬੈਕਟੀਰੀਅਮ ਲੈਪਰੀ ਨਾਲ ਹੁੰਦਾ ਹੈ ਅਤੇ ਦਵਾਈਆਂ ਨਾਲ ਠੀਕ ਹੋ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-029-REV-057": {
+  "en": {
+   "stem": "Ringworm is caused by a",
+   "options": [
+    "fungus",
+    "worm",
+    "virus",
+    "bacterium"
+   ],
+   "explanation": "Athlete's foot is also a fungal infection."
+  },
+  "hi": {
+   "stem": "दाद (रिंगवर्म) किससे होता है?",
+   "options": [
+    "कवक",
+    "कृमि",
+    "विषाणु",
+    "जीवाणु"
+   ],
+   "explanation": "एथलीट फुट भी कवक संक्रमण है।"
+  },
+  "pa": {
+   "stem": "ਧੱਦਰ (ਰਿੰਗਵਰਮ) ਕਿਸ ਨਾਲ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਉੱਲੀ",
+    "ਕੀੜਾ",
+    "ਵਾਇਰਸ",
+    "ਬੈਕਟੀਰੀਆ"
+   ],
+   "explanation": "ਐਥਲੀਟ ਫੁੱਟ ਵੀ ਉੱਲੀ ਦੀ ਲਾਗ ਹੈ।"
+  }
+ },
+ "SCI-CP-029-REV-058": {
+  "en": {
+   "stem": "The ELISA test is commonly used to screen for",
+   "options": [
+    "diabetes",
+    "HIV infection",
+    "anaemia",
+    "colour blindness"
+   ],
+   "explanation": "It detects antibodies or antigens in the blood."
+  },
+  "hi": {
+   "stem": "ELISA जाँच सामान्यतः किसका पता लगाने के लिए की जाती है?",
+   "options": [
+    "मधुमेह",
+    "HIV संक्रमण",
+    "रक्ताल्पता",
+    "वर्णांधता"
+   ],
+   "explanation": "यह रक्त में प्रतिरक्षी या प्रतिजन का पता लगाती है।"
+  },
+  "pa": {
+   "stem": "ELISA ਜਾਂਚ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸ ਦਾ ਪਤਾ ਲਾਉਣ ਲਈ ਕੀਤੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਸ਼ੂਗਰ ਰੋਗ",
+    "HIV ਦੀ ਲਾਗ",
+    "ਅਨੀਮੀਆ",
+    "ਰੰਗ-ਅੰਨ੍ਹਾਪਣ"
+   ],
+   "explanation": "ਇਹ ਖ਼ੂਨ ਵਿੱਚ ਐਂਟੀਬਾਡੀਆਂ ਜਾਂ ਐਂਟੀਜਨ ਦਾ ਪਤਾ ਲਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-029-REV-059": {
+  "en": {
+   "stem": "Which human disease was the first to be eradicated from the world?",
+   "options": [
+    "Polio",
+    "Malaria",
+    "Smallpox",
+    "Measles"
+   ],
+   "explanation": "The WHO declared this in 1980."
+  },
+  "hi": {
+   "stem": "विश्व से पूरी तरह समाप्त होने वाला पहला मानव रोग कौन-सा है?",
+   "options": [
+    "पोलियो",
+    "मलेरिया",
+    "चेचक",
+    "खसरा"
+   ],
+   "explanation": "WHO ने इसकी घोषणा 1980 में की।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਵਿੱਚੋਂ ਪੂਰੀ ਤਰ੍ਹਾਂ ਖ਼ਤਮ ਹੋਣ ਵਾਲੀ ਪਹਿਲੀ ਮਨੁੱਖੀ ਬਿਮਾਰੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਪੋਲੀਓ",
+    "ਮਲੇਰੀਆ",
+    "ਚੇਚਕ",
+    "ਖਸਰਾ"
+   ],
+   "explanation": "WHO ਨੇ ਇਸ ਦਾ ਐਲਾਨ 1980 ਵਿੱਚ ਕੀਤਾ।"
+  }
+ },
+ "SCI-CP-029-REV-060": {
+  "en": {
+   "stem": "Hepatitis B mainly affects the",
+   "options": [
+    "lungs",
+    "kidneys",
+    "brain",
+    "liver"
+   ],
+   "explanation": "The virus spreads through infected blood and body fluids. A vaccine is available."
+  },
+  "hi": {
+   "stem": "हेपेटाइटिस B मुख्यतः किस अंग को प्रभावित करता है?",
+   "options": [
+    "फेफड़े",
+    "वृक्क",
+    "मस्तिष्क",
+    "यकृत"
+   ],
+   "explanation": "यह विषाणु संक्रमित रक्त और शारीरिक द्रवों से फैलता है। इसका टीका उपलब्ध है।"
+  },
+  "pa": {
+   "stem": "ਹੈਪੇਟਾਈਟਿਸ B ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਸ ਅੰਗ ਉੱਤੇ ਅਸਰ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਫੇਫੜੇ",
+    "ਗੁਰਦੇ",
+    "ਦਿਮਾਗ",
+    "ਜਿਗਰ"
+   ],
+   "explanation": "ਇਹ ਵਾਇਰਸ ਲਾਗ ਵਾਲੇ ਖ਼ੂਨ ਅਤੇ ਸਰੀਰ ਦੇ ਤਰਲਾਂ ਨਾਲ ਫੈਲਦਾ ਹੈ। ਇਸ ਦਾ ਟੀਕਾ ਮੌਜੂਦ ਹੈ।"
+  }
+ },
+ "SCI-CP-030-REV-030": {
+  "en": {
+   "stem": "Haemophilia, in which blood does not clot properly, is a",
+   "options": [
+    "deficiency disease",
+    "sex-linked disorder",
+    "bacterial disease",
+    "viral disease"
+   ],
+   "explanation": "The gene is on the X chromosome. Women are usually carriers and men are affected."
+  },
+  "hi": {
+   "stem": "हीमोफीलिया, जिसमें रक्त ठीक से नहीं जमता, कैसा रोग है?",
+   "options": [
+    "अभावजन्य रोग",
+    "लिंग-सहलग्न विकार",
+    "जीवाणु रोग",
+    "विषाणु रोग"
+   ],
+   "explanation": "इसका जीन X गुणसूत्र पर होता है। स्त्रियाँ प्रायः वाहक और पुरुष रोगी होते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੀਮੋਫੀਲੀਆ, ਜਿਸ ਵਿੱਚ ਖ਼ੂਨ ਠੀਕ ਤਰ੍ਹਾਂ ਨਹੀਂ ਜੰਮਦਾ, ਕਿਹੋ ਜਿਹਾ ਰੋਗ ਹੈ?",
+   "options": [
+    "ਘਾਟ ਵਾਲਾ ਰੋਗ",
+    "ਲਿੰਗ ਨਾਲ ਜੁੜਿਆ ਵਿਰਾਸਤੀ ਰੋਗ",
+    "ਬੈਕਟੀਰੀਆ ਦਾ ਰੋਗ",
+    "ਵਾਇਰਸ ਦਾ ਰੋਗ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਜੀਨ X ਗੁਣਸੂਤਰ ਉੱਤੇ ਹੁੰਦਾ ਹੈ। ਇਸਤਰੀਆਂ ਆਮ ਤੌਰ ਉੱਤੇ ਵਾਹਕ ਅਤੇ ਮਰਦ ਰੋਗੀ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-030-REV-036": {
+  "en": {
+   "stem": "Down syndrome is caused by an extra copy of chromosome",
+   "options": [
+    "11",
+    "18",
+    "23",
+    "21"
+   ],
+   "explanation": "The person has 47 chromosomes instead of 46."
+  },
+  "hi": {
+   "stem": "डाउन सिंड्रोम किस गुणसूत्र की अतिरिक्त प्रति से होता है?",
+   "options": [
+    "11",
+    "18",
+    "23",
+    "21"
+   ],
+   "explanation": "व्यक्ति में 46 के स्थान पर 47 गुणसूत्र होते हैं।"
+  },
+  "pa": {
+   "stem": "ਡਾਊਨ ਸਿੰਡਰੋਮ ਕਿਸ ਗੁਣਸੂਤਰ ਦੀ ਵਾਧੂ ਕਾਪੀ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "11",
+    "18",
+    "23",
+    "21"
+   ],
+   "explanation": "ਵਿਅਕਤੀ ਵਿੱਚ 46 ਦੀ ਥਾਂ 47 ਗੁਣਸੂਤਰ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-030-REV-042": {
+  "en": {
+   "stem": "Who gave the theory of use and disuse of organs?",
+   "options": [
+    "Charles Darwin",
+    "Jean-Baptiste Lamarck",
+    "Gregor Mendel",
+    "Hugo de Vries"
+   ],
+   "explanation": "He used the long neck of the giraffe as an example."
+  },
+  "hi": {
+   "stem": "अंगों के उपयोग और अनुपयोग का सिद्धांत किसने दिया?",
+   "options": [
+    "चार्ल्स डार्विन",
+    "जीन-बैप्टिस्ट लैमार्क",
+    "ग्रेगर मेंडल",
+    "ह्यूगो डी व्रीज"
+   ],
+   "explanation": "उन्होंने जिराफ की लंबी गर्दन का उदाहरण दिया।"
+  },
+  "pa": {
+   "stem": "ਅੰਗਾਂ ਦੀ ਵਰਤੋਂ ਅਤੇ ਨਾ-ਵਰਤੋਂ ਦਾ ਸਿਧਾਂਤ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਚਾਰਲਜ਼ ਡਾਰਵਿਨ",
+    "ਜੀਨ-ਬੈਪਟਿਸਟ ਲੈਮਾਰਕ",
+    "ਗ੍ਰੇਗਰ ਮੈਂਡਲ",
+    "ਹਿਊਗੋ ਡੀ ਵਰੀਜ਼"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਜਿਰਾਫ਼ ਦੀ ਲੰਮੀ ਧੌਣ ਦੀ ਉਦਾਹਰਨ ਦਿੱਤੀ।"
+  }
+ },
+ "SCI-CP-030-REV-046": {
+  "en": {
+   "stem": "Coelacanth, the horseshoe crab and Ginkgo are examples of",
+   "options": [
+    "extinct species",
+    "living fossils",
+    "hybrid species",
+    "parasites"
+   ],
+   "explanation": "They have changed very little over millions of years."
+  },
+  "hi": {
+   "stem": "सीलाकैंथ, हॉर्सशू केकड़ा और गिंको किसके उदाहरण हैं?",
+   "options": [
+    "विलुप्त प्रजातियाँ",
+    "जीवित जीवाश्म",
+    "संकर प्रजातियाँ",
+    "परजीवी"
+   ],
+   "explanation": "ये लाखों वर्षों में बहुत कम बदले हैं।"
+  },
+  "pa": {
+   "stem": "ਸੀਲਾਕੈਂਥ, ਹੌਰਸਸ਼ੂ ਕੇਕੜਾ ਅਤੇ ਗਿੰਕਗੋ ਕਿਸ ਦੀਆਂ ਉਦਾਹਰਨਾਂ ਹਨ?",
+   "options": [
+    "ਅਲੋਪ ਪ੍ਰਜਾਤੀਆਂ",
+    "ਜਿਊਂਦੇ ਜੀਵਾਸ਼ਮ",
+    "ਦੋਗਲੀਆਂ ਪ੍ਰਜਾਤੀਆਂ",
+    "ਪਰਜੀਵੀ"
+   ],
+   "explanation": "ਇਹ ਲੱਖਾਂ ਸਾਲਾਂ ਵਿੱਚ ਬਹੁਤ ਘੱਟ ਬਦਲੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-030-REV-048": {
+  "en": {
+   "stem": "In which year was Darwin's 'On the Origin of Species' published?",
+   "options": [
+    "1809",
+    "1901",
+    "1953",
+    "1859"
+   ],
+   "explanation": "It explained evolution by natural selection."
+  },
+  "hi": {
+   "stem": "डार्विन की पुस्तक 'ऑन द ओरिजिन ऑफ स्पीशीज' किस वर्ष प्रकाशित हुई?",
+   "options": [
+    "1809",
+    "1901",
+    "1953",
+    "1859"
+   ],
+   "explanation": "इसमें प्राकृतिक चयन द्वारा विकास की व्याख्या है।"
+  },
+  "pa": {
+   "stem": "ਡਾਰਵਿਨ ਦੀ ਕਿਤਾਬ 'ਔਨ ਦ ਓਰੀਜਿਨ ਆਫ਼ ਸਪੀਸ਼ੀਜ਼' ਕਿਸ ਸਾਲ ਛਪੀ?",
+   "options": [
+    "1809",
+    "1901",
+    "1953",
+    "1859"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਕੁਦਰਤੀ ਚੋਣ ਰਾਹੀਂ ਵਿਕਾਸ ਸਮਝਾਇਆ ਗਿਆ ਹੈ।"
+  }
+ },
+ "SCI-CP-030-REV-056": {
+  "en": {
+   "stem": "In sickle-cell anaemia, which cells change shape?",
+   "options": [
+    "White blood cells",
+    "Platelets",
+    "Nerve cells",
+    "Red blood cells"
+   ],
+   "explanation": "A changed haemoglobin gene makes them curved like a sickle."
+  },
+  "hi": {
+   "stem": "दात्र कोशिका अरक्तता (सिकल सेल एनीमिया) में किन कोशिकाओं का आकार बदल जाता है?",
+   "options": [
+    "श्वेत रक्त कोशिकाएँ",
+    "प्लेटलेट्स",
+    "तंत्रिका कोशिकाएँ",
+    "लाल रक्त कोशिकाएँ"
+   ],
+   "explanation": "हीमोग्लोबिन के बदले जीन से ये हँसिए जैसी मुड़ जाती हैं।"
+  },
+  "pa": {
+   "stem": "ਸਿਕਲ ਸੈੱਲ ਅਨੀਮੀਆ ਵਿੱਚ ਕਿਹੜੇ ਸੈੱਲਾਂ ਦੀ ਸ਼ਕਲ ਬਦਲ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਚਿੱਟੇ ਖ਼ੂਨ ਸੈੱਲ",
+    "ਪਲੇਟਲੈਟ",
+    "ਨਰਵ ਸੈੱਲ",
+    "ਲਾਲ ਖ਼ੂਨ ਸੈੱਲ"
+   ],
+   "explanation": "ਹੀਮੋਗਲੋਬਿਨ ਦੇ ਬਦਲੇ ਜੀਨ ਕਰਕੇ ਇਹ ਦਾਤੀ ਵਾਂਗ ਮੁੜ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-030-REV-058": {
+  "en": {
+   "stem": "What is Mendel's phenotypic ratio in the F2 generation of a dihybrid cross?",
+   "options": [
+    "3 : 1",
+    "9 : 3 : 3 : 1",
+    "1 : 2 : 1",
+    "1 : 1"
+   ],
+   "explanation": "A monohybrid cross gives 3 : 1."
+  },
+  "hi": {
+   "stem": "द्विसंकर संकरण की F2 पीढ़ी में मेंडल का लक्षणप्ररूपी अनुपात क्या है?",
+   "options": [
+    "3 : 1",
+    "9 : 3 : 3 : 1",
+    "1 : 2 : 1",
+    "1 : 1"
+   ],
+   "explanation": "एकसंकर संकरण में यह 3 : 1 होता है।"
+  },
+  "pa": {
+   "stem": "ਦੋ-ਗੁਣੀ (ਡਾਈਹਾਈਬ੍ਰਿਡ) ਕਰਾਸ ਦੀ F2 ਪੀੜ੍ਹੀ ਵਿੱਚ ਮੈਂਡਲ ਦਾ ਫੀਨੋਟਾਈਪ ਅਨੁਪਾਤ ਕੀ ਹੈ?",
+   "options": [
+    "3 : 1",
+    "9 : 3 : 3 : 1",
+    "1 : 2 : 1",
+    "1 : 1"
+   ],
+   "explanation": "ਇੱਕ-ਗੁਣੀ ਕਰਾਸ ਵਿੱਚ ਇਹ 3 : 1 ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-030-REV-059": {
+  "en": {
+   "stem": "Thalassaemia is an inherited disorder of",
+   "options": [
+    "insulin",
+    "bones",
+    "haemoglobin",
+    "eyesight"
+   ],
+   "explanation": "The body makes too little haemoglobin, so severe cases need regular blood transfusion."
+  },
+  "hi": {
+   "stem": "थैलेसीमिया किसका आनुवंशिक विकार है?",
+   "options": [
+    "इंसुलिन",
+    "हड्डियाँ",
+    "हीमोग्लोबिन",
+    "दृष्टि"
+   ],
+   "explanation": "शरीर बहुत कम हीमोग्लोबिन बनाता है, इसलिए गंभीर रोगी को नियमित रक्त चढ़ाना पड़ता है।"
+  },
+  "pa": {
+   "stem": "ਥੈਲੇਸੀਮੀਆ ਕਿਸ ਦਾ ਵਿਰਾਸਤੀ ਰੋਗ ਹੈ?",
+   "options": [
+    "ਇੰਸੁਲਿਨ",
+    "ਹੱਡੀਆਂ",
+    "ਹੀਮੋਗਲੋਬਿਨ",
+    "ਨਜ਼ਰ"
+   ],
+   "explanation": "ਸਰੀਰ ਬਹੁਤ ਘੱਟ ਹੀਮੋਗਲੋਬਿਨ ਬਣਾਉਂਦਾ ਹੈ, ਇਸ ਲਈ ਗੰਭੀਰ ਰੋਗੀ ਨੂੰ ਵਾਰ-ਵਾਰ ਖ਼ੂਨ ਚੜ੍ਹਾਉਣਾ ਪੈਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-030-REV-060": {
+  "en": {
+   "stem": "The fossil Archaeopteryx links which two groups?",
+   "options": [
+    "Fishes and amphibians",
+    "Birds and mammals",
+    "Amphibians and reptiles",
+    "Reptiles and birds"
+   ],
+   "explanation": "It had feathers and wings like a bird, but teeth and a long bony tail like a reptile."
+  },
+  "hi": {
+   "stem": "आर्कियोप्टेरिक्स जीवाश्म किन दो समूहों को जोड़ता है?",
+   "options": [
+    "मछलियाँ और उभयचर",
+    "पक्षी और स्तनधारी",
+    "उभयचर और सरीसृप",
+    "सरीसृप और पक्षी"
+   ],
+   "explanation": "इसमें पक्षी जैसे पंख, पर सरीसृप जैसे दाँत और लंबी हड्डीदार पूँछ थी।"
+  },
+  "pa": {
+   "stem": "ਆਰਕੀਓਪਟੈਰਿਕਸ ਜੀਵਾਸ਼ਮ ਕਿਹੜੇ ਦੋ ਸਮੂਹਾਂ ਨੂੰ ਜੋੜਦਾ ਹੈ?",
+   "options": [
+    "ਮੱਛੀਆਂ ਅਤੇ ਜਲ-ਥਲੀ ਜੀਵ",
+    "ਪੰਛੀ ਅਤੇ ਥਣਧਾਰੀ",
+    "ਜਲ-ਥਲੀ ਅਤੇ ਰੀਂਗਣ ਵਾਲੇ ਜੀਵ",
+    "ਰੀਂਗਣ ਵਾਲੇ ਜੀਵ ਅਤੇ ਪੰਛੀ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਪੰਛੀ ਵਰਗੇ ਖੰਭ, ਪਰ ਰੀਂਗਣ ਵਾਲੇ ਜੀਵਾਂ ਵਰਗੇ ਦੰਦ ਅਤੇ ਲੰਮੀ ਹੱਡੀ ਵਾਲੀ ਪੂਛ ਸੀ।"
+  }
+ },
+ "SCI-CP-031-REV-012": {
+  "en": {
+   "stem": "Which was the first virus to be discovered?",
+   "options": [
+    "HIV",
+    "Poliovirus",
+    "Influenza virus",
+    "Tobacco mosaic virus"
+   ],
+   "explanation": "Dmitri Ivanovsky showed in 1892 that it passes through a bacterial filter."
+  },
+  "hi": {
+   "stem": "सबसे पहले खोजा गया विषाणु कौन-सा था?",
+   "options": [
+    "HIV",
+    "पोलियो विषाणु",
+    "इन्फ्लुएंजा विषाणु",
+    "तंबाकू मोज़ेक विषाणु"
+   ],
+   "explanation": "दिमित्री इवानोव्स्की ने 1892 में दिखाया कि यह जीवाणु छन्ने से निकल जाता है।"
+  },
+  "pa": {
+   "stem": "ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਖੋਜਿਆ ਗਿਆ ਵਾਇਰਸ ਕਿਹੜਾ ਸੀ?",
+   "options": [
+    "HIV",
+    "ਪੋਲੀਓ ਵਾਇਰਸ",
+    "ਇਨਫਲੂਐਂਜ਼ਾ ਵਾਇਰਸ",
+    "ਤੰਬਾਕੂ ਮੋਜ਼ੇਕ ਵਾਇਰਸ"
+   ],
+   "explanation": "ਦਮਿੱਤਰੀ ਇਵਾਨੋਵਸਕੀ ਨੇ 1892 ਵਿੱਚ ਵਿਖਾਇਆ ਕਿ ਇਹ ਬੈਕਟੀਰੀਆ ਰੋਕਣ ਵਾਲੇ ਫਿਲਟਰ ਵਿੱਚੋਂ ਲੰਘ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-031-REV-023": {
+  "en": {
+   "stem": "Agar, used to grow microbes in laboratories, is obtained from",
+   "options": [
+    "fungi",
+    "bacteria",
+    "red algae",
+    "mosses"
+   ],
+   "explanation": "Gelidium is a common source."
+  },
+  "hi": {
+   "stem": "प्रयोगशाला में सूक्ष्मजीव उगाने वाला अगर किससे प्राप्त होता है?",
+   "options": [
+    "कवक",
+    "जीवाणु",
+    "लाल शैवाल",
+    "मॉस"
+   ],
+   "explanation": "जेलिडियम इसका सामान्य स्रोत है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਵਿੱਚ ਸੂਖਮਜੀਵ ਉਗਾਉਣ ਵਾਲਾ ਅਗਰ ਕਿਸ ਤੋਂ ਮਿਲਦਾ ਹੈ?",
+   "options": [
+    "ਉੱਲੀ",
+    "ਬੈਕਟੀਰੀਆ",
+    "ਲਾਲ ਐਲਗੀ",
+    "ਮੌਸ"
+   ],
+   "explanation": "ਜੈਲੀਡੀਅਮ ਇਸ ਦਾ ਆਮ ਸਰੋਤ ਹੈ।"
+  }
+ },
+ "SCI-CP-031-REV-024": {
+  "en": {
+   "stem": "Spirulina is valued as a food supplement because it is rich in",
+   "options": [
+    "starch",
+    "fat",
+    "cellulose",
+    "protein"
+   ],
+   "explanation": "It is a blue-green alga used as single-cell protein."
+  },
+  "hi": {
+   "stem": "स्पाइरुलिना किससे भरपूर होने के कारण पूरक आहार है?",
+   "options": [
+    "स्टार्च",
+    "वसा",
+    "सेलुलोज",
+    "प्रोटीन"
+   ],
+   "explanation": "यह नील-हरित शैवाल है, जिसे एकल कोशिका प्रोटीन के रूप में प्रयोग करते हैं।"
+  },
+  "pa": {
+   "stem": "ਸਪਾਈਰੂਲਿਨਾ ਕਿਸ ਨਾਲ ਭਰਪੂਰ ਹੋਣ ਕਰਕੇ ਪੂਰਕ ਭੋਜਨ ਹੈ?",
+   "options": [
+    "ਸਟਾਰਚ",
+    "ਚਰਬੀ",
+    "ਸੈਲੂਲੋਜ਼",
+    "ਪ੍ਰੋਟੀਨ"
+   ],
+   "explanation": "ਇਹ ਨੀਲੀ-ਹਰੀ ਐਲਗੀ ਹੈ, ਜਿਸ ਨੂੰ ਇਕਹਿਰੇ-ਸੈੱਲ ਪ੍ਰੋਟੀਨ ਵਜੋਂ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-031-REV-030": {
+  "en": {
+   "stem": "Mad cow disease is caused by",
+   "options": [
+    "bacteria",
+    "prions",
+    "fungi",
+    "viruses"
+   ],
+   "explanation": "Prions are infectious proteins with no DNA or RNA."
+  },
+  "hi": {
+   "stem": "मैड काउ रोग किससे होता है?",
+   "options": [
+    "जीवाणु",
+    "प्रायॉन",
+    "कवक",
+    "विषाणु"
+   ],
+   "explanation": "प्रायॉन संक्रामक प्रोटीन हैं, जिनमें DNA या RNA नहीं होता।"
+  },
+  "pa": {
+   "stem": "ਮੈਡ ਕਾਊ (ਪਾਗਲ ਗਾਂ) ਰੋਗ ਕਿਸ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਬੈਕਟੀਰੀਆ",
+    "ਪ੍ਰਾਇਓਨ",
+    "ਉੱਲੀ",
+    "ਵਾਇਰਸ"
+   ],
+   "explanation": "ਪ੍ਰਾਇਓਨ ਲਾਗ ਵਾਲੇ ਪ੍ਰੋਟੀਨ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ DNA ਜਾਂ RNA ਨਹੀਂ ਹੁੰਦਾ।"
+  }
+ },
+ "SCI-CP-031-REV-035": {
+  "en": {
+   "stem": "A lichen is a partnership between",
+   "options": [
+    "a fungus and a virus",
+    "two bacteria",
+    "a fungus and an alga",
+    "a moss and a fern"
+   ],
+   "explanation": "The alga makes food, while the fungus gives shelter and absorbs water."
+  },
+  "hi": {
+   "stem": "लाइकेन किनकी साझेदारी है?",
+   "options": [
+    "कवक और विषाणु",
+    "दो जीवाणु",
+    "कवक और शैवाल",
+    "मॉस और फर्न"
+   ],
+   "explanation": "शैवाल भोजन बनाता है, जबकि कवक आश्रय देता है और जल सोखता है।"
+  },
+  "pa": {
+   "stem": "ਲਾਈਕੇਨ ਕਿਨ੍ਹਾਂ ਦੀ ਭਾਈਵਾਲੀ ਹੈ?",
+   "options": [
+    "ਉੱਲੀ ਅਤੇ ਵਾਇਰਸ",
+    "ਦੋ ਬੈਕਟੀਰੀਆ",
+    "ਉੱਲੀ ਅਤੇ ਐਲਗੀ",
+    "ਮੌਸ ਅਤੇ ਫਰਨ"
+   ],
+   "explanation": "ਐਲਗੀ ਭੋਜਨ ਬਣਾਉਂਦੀ ਹੈ, ਜਦਕਿ ਉੱਲੀ ਆਸਰਾ ਦਿੰਦੀ ਹੈ ਅਤੇ ਪਾਣੀ ਸੋਖਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-031-REV-036": {
+  "en": {
+   "stem": "Lichens do not grow well in places where the air has much",
+   "options": [
+    "oxygen",
+    "nitrogen",
+    "water vapour",
+    "sulphur dioxide"
+   ],
+   "explanation": "So they are used as natural indicators of air pollution."
+  },
+  "hi": {
+   "stem": "जहाँ वायु में किसकी मात्रा अधिक हो, वहाँ लाइकेन ठीक से नहीं उगते?",
+   "options": [
+    "ऑक्सीजन",
+    "नाइट्रोजन",
+    "जलवाष्प",
+    "सल्फर डाइऑक्साइड"
+   ],
+   "explanation": "इसलिए ये वायु प्रदूषण के प्राकृतिक सूचक हैं।"
+  },
+  "pa": {
+   "stem": "ਜਿੱਥੇ ਹਵਾ ਵਿੱਚ ਕਿਹੜੀ ਗੈਸ ਵੱਧ ਹੋਵੇ, ਉੱਥੇ ਲਾਈਕੇਨ ਠੀਕ ਤਰ੍ਹਾਂ ਨਹੀਂ ਉੱਗਦੇ?",
+   "options": [
+    "ਆਕਸੀਜਨ",
+    "ਨਾਈਟ੍ਰੋਜਨ",
+    "ਜਲ ਵਾਸ਼ਪ",
+    "ਸਲਫਰ ਡਾਈਆਕਸਾਈਡ"
+   ],
+   "explanation": "ਇਸ ਲਈ ਇਹ ਹਵਾ ਪ੍ਰਦੂਸ਼ਣ ਦੇ ਕੁਦਰਤੀ ਸੂਚਕ ਹਨ।"
+  }
+ },
+ "SCI-CP-031-REV-039": {
+  "en": {
+   "stem": "The water fern Azolla enriches paddy fields because it lives with",
+   "options": [
+    "Rhizobium",
+    "Penicillium",
+    "Anabaena",
+    "Amoeba"
+   ],
+   "explanation": "This blue-green alga fixes nitrogen from the air."
+  },
+  "hi": {
+   "stem": "जलीय फर्न एजोला धान के खेत को उपजाऊ बनाता है क्योंकि इसके साथ कौन रहता है?",
+   "options": [
+    "राइजोबियम",
+    "पेनिसिलियम",
+    "एनाबीना",
+    "अमीबा"
+   ],
+   "explanation": "यह नील-हरित शैवाल वायु की नाइट्रोजन स्थिर करता है।"
+  },
+  "pa": {
+   "stem": "ਪਾਣੀ ਵਾਲੀ ਫਰਨ ਅਜ਼ੋਲਾ ਝੋਨੇ ਦੇ ਖੇਤ ਨੂੰ ਉਪਜਾਊ ਬਣਾਉਂਦੀ ਹੈ ਕਿਉਂਕਿ ਇਸ ਨਾਲ ਕੌਣ ਰਹਿੰਦਾ ਹੈ?",
+   "options": [
+    "ਰਾਈਜ਼ੋਬੀਅਮ",
+    "ਪੈਨੀਸੀਲੀਅਮ",
+    "ਐਨਾਬੀਨਾ",
+    "ਅਮੀਬਾ"
+   ],
+   "explanation": "ਇਹ ਨੀਲੀ-ਹਰੀ ਐਲਗੀ ਹਵਾ ਦੀ ਨਾਈਟ੍ਰੋਜਨ ਸਥਿਰ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-031-REV-042": {
+  "en": {
+   "stem": "In the common flash method, milk is pasteurised at about",
+   "options": [
+    "100 °C for 15 minutes",
+    "72 °C for 15 seconds",
+    "37 °C for 30 minutes",
+    "45 °C for 15 seconds"
+   ],
+   "explanation": "It is then cooled quickly. The slower method uses 63 °C for 30 minutes."
+  },
+  "hi": {
+   "stem": "सामान्य फ्लैश विधि में दूध का पाश्चुरीकरण लगभग किस ताप पर होता है?",
+   "options": [
+    "100 °C पर 15 मिनट",
+    "72 °C पर 15 सेकंड",
+    "37 °C पर 30 मिनट",
+    "45 °C पर 15 सेकंड"
+   ],
+   "explanation": "फिर इसे तेजी से ठंडा किया जाता है। धीमी विधि में 63 °C पर 30 मिनट लगते हैं।"
+  },
+  "pa": {
+   "stem": "ਆਮ ਫਲੈਸ਼ ਵਿਧੀ ਵਿੱਚ ਦੁੱਧ ਦਾ ਪਾਸਚਰੀਕਰਨ ਲਗਭਗ ਕਿਸ ਤਾਪਮਾਨ ਉੱਤੇ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "100 °C ਉੱਤੇ 15 ਮਿੰਟ",
+    "72 °C ਉੱਤੇ 15 ਸਕਿੰਟ",
+    "37 °C ਉੱਤੇ 30 ਮਿੰਟ",
+    "45 °C ਉੱਤੇ 15 ਸਕਿੰਟ"
+   ],
+   "explanation": "ਫਿਰ ਇਸ ਨੂੰ ਛੇਤੀ ਠੰਢਾ ਕੀਤਾ ਜਾਂਦਾ ਹੈ। ਹੌਲੀ ਵਿਧੀ ਵਿੱਚ 63 °C ਉੱਤੇ 30 ਮਿੰਟ ਲੱਗਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-031-REV-046": {
+  "en": {
+   "stem": "Which bacterium changes alcohol into vinegar?",
+   "options": [
+    "Lactobacillus",
+    "Acetobacter",
+    "Rhizobium",
+    "Clostridium"
+   ],
+   "explanation": "It oxidises ethanol to acetic acid."
+  },
+  "hi": {
+   "stem": "कौन-सा जीवाणु अल्कोहल को सिरके में बदलता है?",
+   "options": [
+    "लैक्टोबैसिलस",
+    "एसीटोबैक्टर",
+    "राइजोबियम",
+    "क्लॉस्ट्रिडियम"
+   ],
+   "explanation": "यह एथेनॉल को एसीटिक अम्ल में ऑक्सीकृत करता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਬੈਕਟੀਰੀਆ ਅਲਕੋਹਲ ਨੂੰ ਸਿਰਕੇ ਵਿੱਚ ਬਦਲਦਾ ਹੈ?",
+   "options": [
+    "ਲੈਕਟੋਬੈਸਿਲਸ",
+    "ਐਸੀਟੋਬੈਕਟਰ",
+    "ਰਾਈਜ਼ੋਬੀਅਮ",
+    "ਕਲੋਸਟ੍ਰੀਡੀਅਮ"
+   ],
+   "explanation": "ਇਹ ਈਥੈਨੋਲ ਨੂੰ ਐਸੀਟਿਕ ਤੇਜ਼ਾਬ ਵਿੱਚ ਬਦਲਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-031-REV-048": {
+  "en": {
+   "stem": "Streptomycin, the first effective medicine for tuberculosis, was obtained from a",
+   "options": [
+    "virus",
+    "plant",
+    "mould",
+    "bacterium"
+   ],
+   "explanation": "It comes from the soil bacterium Streptomyces griseus, studied in Selman Waksman's laboratory."
+  },
+  "hi": {
+   "stem": "क्षय रोग की पहली प्रभावी दवा स्ट्रेप्टोमाइसिन किससे प्राप्त हुई?",
+   "options": [
+    "विषाणु",
+    "पौधा",
+    "फफूँद",
+    "जीवाणु"
+   ],
+   "explanation": "यह मृदा जीवाणु स्ट्रेप्टोमाइसीज ग्रिसियस से मिली, जिसका अध्ययन सेलमन वैक्समैन की प्रयोगशाला में हुआ।"
+  },
+  "pa": {
+   "stem": "ਟੀਬੀ ਦੀ ਪਹਿਲੀ ਅਸਰਦਾਰ ਦਵਾਈ ਸਟ੍ਰੈਪਟੋਮਾਈਸਿਨ ਕਿਸ ਤੋਂ ਮਿਲੀ?",
+   "options": [
+    "ਵਾਇਰਸ",
+    "ਪੌਦਾ",
+    "ਉੱਲੀ",
+    "ਬੈਕਟੀਰੀਆ"
+   ],
+   "explanation": "ਇਹ ਮਿੱਟੀ ਦੇ ਬੈਕਟੀਰੀਆ ਸਟ੍ਰੈਪਟੋਮਾਈਸੀਜ਼ ਗ੍ਰੀਸੀਅਸ ਤੋਂ ਮਿਲੀ, ਜਿਸ ਦਾ ਅਧਿਐਨ ਸੈਲਮੈਨ ਵੈਕਸਮੈਨ ਦੀ ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਵਿੱਚ ਹੋਇਆ।"
+  }
+ },
+ "SCI-CP-031-REV-053": {
+  "en": {
+   "stem": "In a gobar gas plant, methane is produced by",
+   "options": [
+    "bacteria working without oxygen",
+    "yeast working with oxygen",
+    "green algae",
+    "viruses"
+   ],
+   "explanation": "These bacteria also live in the stomach of cattle. The leftover slurry is good manure."
+  },
+  "hi": {
+   "stem": "गोबर गैस संयंत्र में मीथेन कौन बनाता है?",
+   "options": [
+    "ऑक्सीजन के बिना कार्य करने वाले जीवाणु",
+    "ऑक्सीजन में कार्य करने वाला यीस्ट",
+    "हरे शैवाल",
+    "विषाणु"
+   ],
+   "explanation": "ये जीवाणु पशुओं के आमाशय में भी रहते हैं। बची हुई स्लरी अच्छी खाद है।"
+  },
+  "pa": {
+   "stem": "ਗੋਬਰ ਗੈਸ ਪਲਾਂਟ ਵਿੱਚ ਮੀਥੇਨ ਕੌਣ ਬਣਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਆਕਸੀਜਨ ਤੋਂ ਬਿਨਾਂ ਕੰਮ ਕਰਨ ਵਾਲੇ ਬੈਕਟੀਰੀਆ",
+    "ਆਕਸੀਜਨ ਵਿੱਚ ਕੰਮ ਕਰਨ ਵਾਲਾ ਯੀਸਟ",
+    "ਹਰੀ ਐਲਗੀ",
+    "ਵਾਇਰਸ"
+   ],
+   "explanation": "ਇਹ ਬੈਕਟੀਰੀਆ ਪਸ਼ੂਆਂ ਦੇ ਮਿਹਦੇ ਵਿੱਚ ਵੀ ਰਹਿੰਦੇ ਹਨ। ਬਚੀ ਹੋਈ ਸਲਰੀ ਚੰਗੀ ਖਾਦ ਹੈ।"
+  }
+ },
+ "SCI-CP-031-REV-060": {
+  "en": {
+   "stem": "Botulism, a serious food poisoning from badly canned food, is caused by",
+   "options": [
+    "Lactobacillus",
+    "Penicillium",
+    "Acetobacter",
+    "Clostridium botulinum"
+   ],
+   "explanation": "It grows without air and makes a very strong nerve poison."
+  },
+  "hi": {
+   "stem": "खराब डिब्बाबंद भोजन से होने वाला गंभीर विषाक्तन बोटुलिज्म किससे होता है?",
+   "options": [
+    "लैक्टोबैसिलस",
+    "पेनिसिलियम",
+    "एसीटोबैक्टर",
+    "क्लॉस्ट्रिडियम बोटुलिनम"
+   ],
+   "explanation": "यह वायु के बिना बढ़ता है और अत्यंत प्रबल तंत्रिका विष बनाता है।"
+  },
+  "pa": {
+   "stem": "ਖ਼ਰਾਬ ਡੱਬਾਬੰਦ ਭੋਜਨ ਤੋਂ ਹੋਣ ਵਾਲਾ ਗੰਭੀਰ ਰੋਗ ਬੌਟੂਲਿਜ਼ਮ ਕਿਸ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਲੈਕਟੋਬੈਸਿਲਸ",
+    "ਪੈਨੀਸੀਲੀਅਮ",
+    "ਐਸੀਟੋਬੈਕਟਰ",
+    "ਕਲੋਸਟ੍ਰੀਡੀਅਮ ਬੌਟੂਲੀਨਮ"
+   ],
+   "explanation": "ਇਹ ਹਵਾ ਤੋਂ ਬਿਨਾਂ ਵਧਦਾ ਹੈ ਅਤੇ ਨਾੜੀਆਂ ਉੱਤੇ ਅਸਰ ਕਰਨ ਵਾਲਾ ਬਹੁਤ ਤੇਜ਼ ਜ਼ਹਿਰ ਬਣਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-032-REV-012": {
+  "en": {
+   "stem": "Who is called the father of taxonomy?",
+   "options": [
+    "Charles Darwin",
+    "Robert Hooke",
+    "Gregor Mendel",
+    "Carl Linnaeus"
+   ],
+   "explanation": "He introduced the two-word scientific names of living things."
+  },
+  "hi": {
+   "stem": "वर्गीकरण विज्ञान का जनक किसे कहते हैं?",
+   "options": [
+    "चार्ल्स डार्विन",
+    "रॉबर्ट हुक",
+    "ग्रेगर मेंडल",
+    "कार्ल लिनियस"
+   ],
+   "explanation": "उन्होंने जीवों के दो शब्दों वाले वैज्ञानिक नाम प्रचलित किए।"
+  },
+  "pa": {
+   "stem": "ਵਰਗੀਕਰਨ ਵਿਗਿਆਨ ਦਾ ਪਿਤਾ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਚਾਰਲਜ਼ ਡਾਰਵਿਨ",
+    "ਰਾਬਰਟ ਹੁੱਕ",
+    "ਗ੍ਰੇਗਰ ਮੈਂਡਲ",
+    "ਕਾਰਲ ਲਿਨੀਅਸ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਜੀਵਾਂ ਦੇ ਦੋ ਸ਼ਬਦਾਂ ਵਾਲੇ ਵਿਗਿਆਨਕ ਨਾਂ ਚਲਾਏ।"
+  }
+ },
+ "SCI-CP-032-REV-017": {
+  "en": {
+   "stem": "Hydra, jellyfish and corals belong to the phylum",
+   "options": [
+    "Cnidaria (Coelenterata)",
+    "Porifera",
+    "Mollusca",
+    "Annelida"
+   ],
+   "explanation": "They have stinging cells around the mouth."
+  },
+  "hi": {
+   "stem": "हाइड्रा, जेलीफिश और मूँगा किस संघ में आते हैं?",
+   "options": [
+    "निडेरिया (सीलेन्ट्रेटा)",
+    "पोरीफेरा",
+    "मोलस्का",
+    "एनेलिडा"
+   ],
+   "explanation": "इनके मुख के चारों ओर दंश कोशिकाएँ होती हैं।"
+  },
+  "pa": {
+   "stem": "ਹਾਈਡਰਾ, ਜੈਲੀਫਿਸ਼ ਅਤੇ ਮੂੰਗਾ ਕਿਸ ਸੰਘ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਨਾਇਡੇਰੀਆ (ਸੀਲੈਂਟਰੇਟਾ)",
+    "ਪੋਰੀਫੇਰਾ",
+    "ਮੋਲਸਕਾ",
+    "ਐਨੇਲਿਡਾ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਦੇ ਮੂੰਹ ਦੁਆਲੇ ਡੰਗ ਮਾਰਨ ਵਾਲੇ ਸੈੱਲ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-032-REV-018": {
+  "en": {
+   "stem": "The tapeworm belongs to which phylum?",
+   "options": [
+    "Nematoda",
+    "Platyhelminthes",
+    "Annelida",
+    "Arthropoda"
+   ],
+   "explanation": "These are flatworms. Ascaris, a roundworm, belongs to Nematoda."
+  },
+  "hi": {
+   "stem": "फीताकृमि किस संघ में आता है?",
+   "options": [
+    "नेमेटोडा",
+    "प्लैटीहेल्मिन्थीज",
+    "एनेलिडा",
+    "आर्थ्रोपोडा"
+   ],
+   "explanation": "ये चपटे कृमि हैं। गोलकृमि एस्केरिस नेमेटोडा में आता है।"
+  },
+  "pa": {
+   "stem": "ਫੀਤਾ-ਕਿਰਮ (ਟੇਪਵਰਮ) ਕਿਸ ਸੰਘ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਨੇਮਾਟੋਡਾ",
+    "ਪਲੇਟੀਹੈਲਮਿੰਥੀਜ਼",
+    "ਐਨੇਲਿਡਾ",
+    "ਆਰਥਰੋਪੋਡਾ"
+   ],
+   "explanation": "ਇਹ ਚਪਟੇ ਕੀੜੇ ਹਨ। ਗੋਲ ਕੀੜਾ ਐਸਕੈਰਿਸ ਨੇਮਾਟੋਡਾ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-032-REV-024": {
+  "en": {
+   "stem": "Which is the largest phylum of the animal kingdom?",
+   "options": [
+    "Mollusca",
+    "Chordata",
+    "Annelida",
+    "Arthropoda"
+   ],
+   "explanation": "It includes insects, spiders, crabs and scorpions."
+  },
+  "hi": {
+   "stem": "जंतु जगत का सबसे बड़ा संघ कौन-सा है?",
+   "options": [
+    "मोलस्का",
+    "कॉर्डेटा",
+    "एनेलिडा",
+    "आर्थ्रोपोडा"
+   ],
+   "explanation": "इसमें कीट, मकड़ी, केकड़े और बिच्छू आते हैं।"
+  },
+  "pa": {
+   "stem": "ਜੰਤੂ ਜਗਤ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸੰਘ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਮੋਲਸਕਾ",
+    "ਕੋਰਡੇਟਾ",
+    "ਐਨੇਲਿਡਾ",
+    "ਆਰਥਰੋਪੋਡਾ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਕੀਟ, ਮੱਕੜੀਆਂ, ਕੇਕੜੇ ਅਤੇ ਬਿੱਛੂ ਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-032-REV-030": {
+  "en": {
+   "stem": "Which is the largest animal ever known to have lived?",
+   "options": [
+    "African elephant",
+    "Blue whale",
+    "Whale shark",
+    "Giraffe"
+   ],
+   "explanation": "It is a mammal and can be about 30 metres long. The whale shark is the largest fish."
+  },
+  "hi": {
+   "stem": "अब तक ज्ञात सबसे बड़ा जंतु कौन-सा है?",
+   "options": [
+    "अफ्रीकी हाथी",
+    "नीली ह्वेल",
+    "ह्वेल शार्क",
+    "जिराफ"
+   ],
+   "explanation": "यह स्तनधारी है और लगभग 30 मीटर लंबी हो सकती है। ह्वेल शार्क सबसे बड़ी मछली है।"
+  },
+  "pa": {
+   "stem": "ਹੁਣ ਤੱਕ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਜਾਨਵਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਅਫ਼ਰੀਕੀ ਹਾਥੀ",
+    "ਨੀਲੀ ਵ੍ਹੇਲ",
+    "ਵ੍ਹੇਲ ਸ਼ਾਰਕ",
+    "ਜਿਰਾਫ਼"
+   ],
+   "explanation": "ਇਹ ਥਣਧਾਰੀ ਹੈ ਅਤੇ ਲਗਭਗ 30 ਮੀਟਰ ਲੰਮੀ ਹੋ ਸਕਦੀ ਹੈ। ਵ੍ਹੇਲ ਸ਼ਾਰਕ ਸਭ ਤੋਂ ਵੱਡੀ ਮੱਛੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-032-REV-036": {
+  "en": {
+   "stem": "Which mammal lays eggs?",
+   "options": [
+    "Bat",
+    "Kangaroo",
+    "Whale",
+    "Platypus"
+   ],
+   "explanation": "The echidna also lays eggs. Both feed their young on milk."
+  },
+  "hi": {
+   "stem": "कौन-सा स्तनधारी अंडे देता है?",
+   "options": [
+    "चमगादड़",
+    "कंगारू",
+    "ह्वेल",
+    "प्लैटिपस"
+   ],
+   "explanation": "एकिडना भी अंडे देता है। दोनों बच्चों को दूध पिलाते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਥਣਧਾਰੀ ਆਂਡੇ ਦਿੰਦਾ ਹੈ?",
+   "options": [
+    "ਚਮਗਿੱਦੜ",
+    "ਕੰਗਾਰੂ",
+    "ਵ੍ਹੇਲ",
+    "ਪਲੈਟੀਪਸ"
+   ],
+   "explanation": "ਐਕਿਡਨਾ ਵੀ ਆਂਡੇ ਦਿੰਦਾ ਹੈ। ਦੋਵੇਂ ਬੱਚਿਆਂ ਨੂੰ ਦੁੱਧ ਪਿਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-032-REV-041": {
+  "en": {
+   "stem": "Which is the only mammal capable of true flight?",
+   "options": [
+    "Bat",
+    "Flying squirrel",
+    "Flying lemur",
+    "Penguin"
+   ],
+   "explanation": "The flying squirrel only glides, and the penguin is a bird."
+  },
+  "hi": {
+   "stem": "वास्तविक उड़ान भरने वाला एकमात्र स्तनधारी कौन-सा है?",
+   "options": [
+    "चमगादड़",
+    "उड़न गिलहरी",
+    "उड़न लेमूर",
+    "पेंगुइन"
+   ],
+   "explanation": "उड़न गिलहरी केवल विसर्पण करती है और पेंगुइन पक्षी है।"
+  },
+  "pa": {
+   "stem": "ਅਸਲ ਉਡਾਣ ਭਰਨ ਵਾਲਾ ਇੱਕੋ-ਇੱਕ ਥਣਧਾਰੀ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਚਮਗਿੱਦੜ",
+    "ਉੱਡਣੀ ਕਾਟੋ",
+    "ਉੱਡਣਾ ਲੀਮਰ",
+    "ਪੈਂਗੁਇਨ"
+   ],
+   "explanation": "ਉੱਡਣੀ ਕਾਟੋ ਸਿਰਫ਼ ਹਵਾ ਵਿੱਚ ਤਿਲਕਦੀ ਹੈ ਅਤੇ ਪੈਂਗੁਇਨ ਪੰਛੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-032-REV-042": {
+  "en": {
+   "stem": "Which organism makes its own food like a plant but can also feed like an animal?",
+   "options": [
+    "Amoeba",
+    "Euglena",
+    "Hydra",
+    "Paramecium"
+   ],
+   "explanation": "It has chlorophyll and also moves with a flagellum."
+  },
+  "hi": {
+   "stem": "कौन-सा जीव पौधे की तरह भोजन बनाता है और जंतु की तरह भोजन ग्रहण भी कर सकता है?",
+   "options": [
+    "अमीबा",
+    "यूग्लीना",
+    "हाइड्रा",
+    "पैरामीशियम"
+   ],
+   "explanation": "इसमें पर्णहरित होता है और यह कशाभिका से चलता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਜੀਵ ਪੌਦੇ ਵਾਂਗ ਭੋਜਨ ਬਣਾਉਂਦਾ ਹੈ ਅਤੇ ਜਾਨਵਰ ਵਾਂਗ ਭੋਜਨ ਲੈ ਵੀ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "ਅਮੀਬਾ",
+    "ਯੂਗਲੀਨਾ",
+    "ਹਾਈਡਰਾ",
+    "ਪੈਰਾਮੀਸ਼ੀਅਮ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਕਲੋਰੋਫਿਲ ਹੁੰਦਾ ਹੈ ਅਤੇ ਇਹ ਫਲੈਜੈਲਮ ਨਾਲ ਤੁਰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-032-REV-048": {
+  "en": {
+   "stem": "Which reptile has a four-chambered heart?",
+   "options": [
+    "Lizard",
+    "Snake",
+    "Tortoise",
+    "Crocodile"
+   ],
+   "explanation": "Most reptiles have a three-chambered heart."
+  },
+  "hi": {
+   "stem": "किस सरीसृप के हृदय में चार कक्ष होते हैं?",
+   "options": [
+    "छिपकली",
+    "साँप",
+    "कछुआ",
+    "मगरमच्छ"
+   ],
+   "explanation": "अधिकांश सरीसृपों का हृदय तीन कक्षों वाला होता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਰੀਂਗਣ ਵਾਲੇ ਜੀਵ ਦੇ ਦਿਲ ਵਿੱਚ ਚਾਰ ਖਾਨੇ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "ਕਿਰਲੀ",
+    "ਸੱਪ",
+    "ਕੱਛੂ",
+    "ਮਗਰਮੱਛ"
+   ],
+   "explanation": "ਬਹੁਤੇ ਰੀਂਗਣ ਵਾਲੇ ਜੀਵਾਂ ਦਾ ਦਿਲ ਤਿੰਨ ਖਾਨਿਆਂ ਵਾਲਾ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-032-REV-053": {
+  "en": {
+   "stem": "Ornithology is the study of",
+   "options": [
+    "birds",
+    "insects",
+    "fishes",
+    "snakes"
+   ],
+   "explanation": "Salim Ali is known as the 'Birdman of India'."
+  },
+  "hi": {
+   "stem": "ऑर्निथोलॉजी किसका अध्ययन है?",
+   "options": [
+    "पक्षी",
+    "कीट",
+    "मछलियाँ",
+    "साँप"
+   ],
+   "explanation": "सलीम अली को 'भारत का पक्षी पुरुष' कहा जाता है।"
+  },
+  "pa": {
+   "stem": "ਔਰਨੀਥੋਲੋਜੀ ਕਿਸ ਦਾ ਅਧਿਐਨ ਹੈ?",
+   "options": [
+    "ਪੰਛੀ",
+    "ਕੀਟ",
+    "ਮੱਛੀਆਂ",
+    "ਸੱਪ"
+   ],
+   "explanation": "ਸਲੀਮ ਅਲੀ ਨੂੰ 'ਭਾਰਤ ਦਾ ਪੰਛੀ ਪੁਰਸ਼' ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-032-REV-054": {
+  "en": {
+   "stem": "Entomology is the study of",
+   "options": [
+    "birds",
+    "insects",
+    "fossils",
+    "fungi"
+   ],
+   "explanation": "The study of fungi is mycology."
+  },
+  "hi": {
+   "stem": "एंटोमोलॉजी किसका अध्ययन है?",
+   "options": [
+    "पक्षी",
+    "कीट",
+    "जीवाश्म",
+    "कवक"
+   ],
+   "explanation": "कवक का अध्ययन माइकोलॉजी है।"
+  },
+  "pa": {
+   "stem": "ਐਂਟੋਮੋਲੋਜੀ ਕਿਸ ਦਾ ਅਧਿਐਨ ਹੈ?",
+   "options": [
+    "ਪੰਛੀ",
+    "ਕੀਟ",
+    "ਜੀਵਾਸ਼ਮ",
+    "ਉੱਲੀ"
+   ],
+   "explanation": "ਉੱਲੀ ਦਾ ਅਧਿਐਨ ਮਾਈਕੋਲੋਜੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-032-REV-057": {
+  "en": {
+   "stem": "Which of these is a true fish?",
+   "options": [
+    "Seahorse",
+    "Starfish",
+    "Jellyfish",
+    "Silverfish"
+   ],
+   "explanation": "It has gills, fins and a backbone. The silverfish is an insect."
+  },
+  "hi": {
+   "stem": "इनमें से वास्तविक मछली कौन-सी है?",
+   "options": [
+    "समुद्री घोड़ा (सीहॉर्स)",
+    "तारामछली",
+    "जेलीफिश",
+    "सिल्वरफिश"
+   ],
+   "explanation": "इसमें गलफड़े, पंख और रीढ़ होती है। सिल्वरफिश एक कीट है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਅਸਲ ਮੱਛੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਸਮੁੰਦਰੀ ਘੋੜਾ (ਸੀਹੌਰਸ)",
+    "ਤਾਰਾ ਮੱਛੀ",
+    "ਜੈਲੀਫਿਸ਼",
+    "ਸਿਲਵਰਫਿਸ਼"
+   ],
+   "explanation": "ਇਸ ਦੇ ਗਲਫੜੇ, ਖੰਭ (ਫਿਨ) ਅਤੇ ਰੀੜ੍ਹ ਹੁੰਦੀ ਹੈ। ਸਿਲਵਰਫਿਸ਼ ਇੱਕ ਕੀਟ ਹੈ।"
+  }
+ },
+ "SCI-CP-032-REV-058": {
+  "en": {
+   "stem": "What is the scientific name of the tiger?",
+   "options": [
+    "Panthera leo",
+    "Panthera tigris",
+    "Elephas maximus",
+    "Pavo cristatus"
+   ],
+   "explanation": "Panthera leo is the lion and Pavo cristatus is the Indian peacock."
+  },
+  "hi": {
+   "stem": "बाघ का वैज्ञानिक नाम क्या है?",
+   "options": [
+    "पैंथेरा लियो",
+    "पैंथेरा टाइग्रिस",
+    "एलिफस मैक्सिमस",
+    "पावो क्रिस्टेटस"
+   ],
+   "explanation": "पैंथेरा लियो शेर और पावो क्रिस्टेटस भारतीय मोर है।"
+  },
+  "pa": {
+   "stem": "ਬਾਘ ਦਾ ਵਿਗਿਆਨਕ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "ਪੈਂਥੇਰਾ ਲੀਓ",
+    "ਪੈਂਥੇਰਾ ਟਾਈਗ੍ਰਿਸ",
+    "ਐਲੀਫਸ ਮੈਕਸੀਮਸ",
+    "ਪਾਵੋ ਕ੍ਰਿਸਟੇਟਸ"
+   ],
+   "explanation": "ਪੈਂਥੇਰਾ ਲੀਓ ਸ਼ੇਰ ਅਤੇ ਪਾਵੋ ਕ੍ਰਿਸਟੇਟਸ ਭਾਰਤੀ ਮੋਰ ਹੈ।"
+  }
+ },
+ "SCI-CP-032-REV-059": {
+  "en": {
+   "stem": "Mangifera indica is the scientific name of",
+   "options": [
+    "banana",
+    "neem",
+    "mango",
+    "banyan"
+   ],
+   "explanation": "Wheat is Triticum aestivum and rice is Oryza sativa."
+  },
+  "hi": {
+   "stem": "मैंगीफेरा इंडिका किसका वैज्ञानिक नाम है?",
+   "options": [
+    "केला",
+    "नीम",
+    "आम",
+    "बरगद"
+   ],
+   "explanation": "गेहूँ ट्रिटिकम एस्टिवम और धान ओराइजा सैटाइवा है।"
+  },
+  "pa": {
+   "stem": "ਮੈਂਗੀਫੇਰਾ ਇੰਡੀਕਾ ਕਿਸ ਦਾ ਵਿਗਿਆਨਕ ਨਾਂ ਹੈ?",
+   "options": [
+    "ਕੇਲਾ",
+    "ਨਿੰਮ",
+    "ਅੰਬ",
+    "ਬੋਹੜ"
+   ],
+   "explanation": "ਕਣਕ ਟ੍ਰਿਟੀਕਮ ਐਸਟੀਵਮ ਅਤੇ ਝੋਨਾ ਓਰਾਈਜ਼ਾ ਸੈਟਾਈਵਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-032-REV-060": {
+  "en": {
+   "stem": "A spider is not an insect because it has",
+   "options": [
+    "six legs",
+    "two wings",
+    "a backbone",
+    "eight legs"
+   ],
+   "explanation": "Insects have six legs and three body parts. A spider has two body parts."
+  },
+  "hi": {
+   "stem": "मकड़ी कीट नहीं है क्योंकि इसमें क्या होता है?",
+   "options": [
+    "छह पैर",
+    "दो पंख",
+    "रीढ़",
+    "आठ पैर"
+   ],
+   "explanation": "कीटों में छह पैर और शरीर के तीन भाग होते हैं। मकड़ी के शरीर के दो भाग होते हैं।"
+  },
+  "pa": {
+   "stem": "ਮੱਕੜੀ ਕੀਟ ਨਹੀਂ ਹੈ ਕਿਉਂਕਿ ਇਸ ਦੇ ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਛੇ ਲੱਤਾਂ",
+    "ਦੋ ਖੰਭ",
+    "ਰੀੜ੍ਹ",
+    "ਅੱਠ ਲੱਤਾਂ"
+   ],
+   "explanation": "ਕੀਟਾਂ ਦੀਆਂ ਛੇ ਲੱਤਾਂ ਅਤੇ ਸਰੀਰ ਦੇ ਤਿੰਨ ਹਿੱਸੇ ਹੁੰਦੇ ਹਨ। ਮੱਕੜੀ ਦੇ ਸਰੀਰ ਦੇ ਦੋ ਹਿੱਸੇ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-033-REV-006": {
+  "en": {
+   "stem": "Who coined the term 'ecosystem'?",
+   "options": [
+    "Ernst Haeckel",
+    "A. G. Tansley",
+    "Charles Darwin",
+    "Rachel Carson"
+   ],
+   "explanation": "He used it in 1935. Haeckel had earlier defined ecology."
+  },
+  "hi": {
+   "stem": "'पारितंत्र' (इकोसिस्टम) शब्द किसने दिया?",
+   "options": [
+    "अर्न्स्ट हेकल",
+    "ए. जी. टैन्सले",
+    "चार्ल्स डार्विन",
+    "रेचल कार्सन"
+   ],
+   "explanation": "उन्होंने 1935 में इसका प्रयोग किया। हेकल ने इससे पहले पारिस्थितिकी को परिभाषित किया था।"
+  },
+  "pa": {
+   "stem": "'ਈਕੋਸਿਸਟਮ' (ਪਰਿਸਥਿਤਿਕ ਤੰਤਰ) ਸ਼ਬਦ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਅਰਨਸਟ ਹੈਕਲ",
+    "ਏ. ਜੀ. ਟੈਂਸਲੇ",
+    "ਚਾਰਲਜ਼ ਡਾਰਵਿਨ",
+    "ਰੇਚਲ ਕਾਰਸਨ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਇਹ 1935 ਵਿੱਚ ਵਰਤਿਆ। ਹੈਕਲ ਨੇ ਪਹਿਲਾਂ ਈਕੋਲੋਜੀ ਦੀ ਪਰਿਭਾਸ਼ਾ ਦਿੱਤੀ ਸੀ।"
+  }
+ },
+ "SCI-CP-033-REV-018": {
+  "en": {
+   "stem": "Which pyramid can never be inverted?",
+   "options": [
+    "Pyramid of numbers",
+    "Pyramid of energy",
+    "Pyramid of biomass",
+    "Pyramid of population"
+   ],
+   "explanation": "Some energy is always lost as heat at each step."
+  },
+  "hi": {
+   "stem": "कौन-सा पिरामिड कभी उलटा नहीं हो सकता?",
+   "options": [
+    "संख्या का पिरामिड",
+    "ऊर्जा का पिरामिड",
+    "जैवभार का पिरामिड",
+    "जनसंख्या का पिरामिड"
+   ],
+   "explanation": "प्रत्येक चरण पर कुछ ऊर्जा ऊष्मा के रूप में नष्ट होती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਪਿਰਾਮਿਡ ਕਦੇ ਉਲਟਾ ਨਹੀਂ ਹੋ ਸਕਦਾ?",
+   "options": [
+    "ਗਿਣਤੀ ਦਾ ਪਿਰਾਮਿਡ",
+    "ਊਰਜਾ ਦਾ ਪਿਰਾਮਿਡ",
+    "ਜੀਵ-ਪੁੰਜ ਦਾ ਪਿਰਾਮਿਡ",
+    "ਅਬਾਦੀ ਦਾ ਪਿਰਾਮਿਡ"
+   ],
+   "explanation": "ਹਰ ਪੜਾਅ ਉੱਤੇ ਕੁਝ ਊਰਜਾ ਤਾਪ ਵਜੋਂ ਗੁਆਚ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-033-REV-029": {
+  "en": {
+   "stem": "In which ecosystem is the pyramid of biomass usually inverted?",
+   "options": [
+    "Sea",
+    "Grassland",
+    "Forest",
+    "Desert"
+   ],
+   "explanation": "The tiny algae weigh less than the animals that feed on them, but they multiply very fast."
+  },
+  "hi": {
+   "stem": "किस पारितंत्र में जैवभार का पिरामिड प्रायः उलटा होता है?",
+   "options": [
+    "समुद्र",
+    "घासभूमि",
+    "वन",
+    "मरुस्थल"
+   ],
+   "explanation": "सूक्ष्म शैवाल का भार उन्हें खाने वाले जंतुओं से कम होता है, पर वे बहुत तेजी से बढ़ते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਪਰਿਸਥਿਤਿਕ ਤੰਤਰ ਵਿੱਚ ਜੀਵ-ਪੁੰਜ ਦਾ ਪਿਰਾਮਿਡ ਆਮ ਤੌਰ ਉੱਤੇ ਉਲਟਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਸਮੁੰਦਰ",
+    "ਘਾਹ ਦਾ ਮੈਦਾਨ",
+    "ਜੰਗਲ",
+    "ਮਾਰੂਥਲ"
+   ],
+   "explanation": "ਬਰੀਕ ਐਲਗੀ ਦਾ ਭਾਰ ਉਸ ਨੂੰ ਖਾਣ ਵਾਲੇ ਜੀਵਾਂ ਨਾਲੋਂ ਘੱਟ ਹੁੰਦਾ ਹੈ, ਪਰ ਉਹ ਬਹੁਤ ਤੇਜ਼ੀ ਨਾਲ ਵਧਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-033-REV-036": {
+  "en": {
+   "stem": "The transition zone between two ecosystems is called an",
+   "options": [
+    "ecotype",
+    "niche",
+    "biome",
+    "ecotone"
+   ],
+   "explanation": "A mangrove belt between land and sea is an example."
+  },
+  "hi": {
+   "stem": "दो पारितंत्रों के बीच का संक्रमण क्षेत्र क्या कहलाता है?",
+   "options": [
+    "इकोटाइप",
+    "निकेत",
+    "बायोम",
+    "इकोटोन"
+   ],
+   "explanation": "स्थल और समुद्र के बीच की मैंग्रोव पट्टी इसका उदाहरण है।"
+  },
+  "pa": {
+   "stem": "ਦੋ ਪਰਿਸਥਿਤਿਕ ਤੰਤਰਾਂ ਵਿਚਕਾਰਲਾ ਰਲਵਾਂ ਖੇਤਰ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਈਕੋਟਾਈਪ",
+    "ਨਿਚ",
+    "ਬਾਇਓਮ",
+    "ਈਕੋਟੋਨ"
+   ],
+   "explanation": "ਜ਼ਮੀਨ ਅਤੇ ਸਮੁੰਦਰ ਵਿਚਕਾਰਲੀ ਮੈਂਗਰੋਵ ਪੱਟੀ ਇਸ ਦੀ ਉਦਾਹਰਨ ਹੈ।"
+  }
+ },
+ "SCI-CP-033-REV-042": {
+  "en": {
+   "stem": "Which organisation publishes the Red List of threatened species?",
+   "options": [
+    "WHO",
+    "IUCN",
+    "UNESCO",
+    "WWF"
+   ],
+   "explanation": "IUCN is the International Union for Conservation of Nature. Its head office is in Gland, Switzerland."
+  },
+  "hi": {
+   "stem": "संकटग्रस्त प्रजातियों की रेड लिस्ट कौन-सा संगठन प्रकाशित करता है?",
+   "options": [
+    "WHO",
+    "IUCN",
+    "UNESCO",
+    "WWF"
+   ],
+   "explanation": "IUCN अंतरराष्ट्रीय प्रकृति संरक्षण संघ है। इसका मुख्यालय ग्लैंड, स्विट्जरलैंड में है।"
+  },
+  "pa": {
+   "stem": "ਖ਼ਤਰੇ ਵਿੱਚ ਪਈਆਂ ਪ੍ਰਜਾਤੀਆਂ ਦੀ ਰੈੱਡ ਲਿਸਟ ਕਿਹੜੀ ਸੰਸਥਾ ਛਾਪਦੀ ਹੈ?",
+   "options": [
+    "WHO",
+    "IUCN",
+    "UNESCO",
+    "WWF"
+   ],
+   "explanation": "IUCN ਕੁਦਰਤ ਦੀ ਸੰਭਾਲ ਲਈ ਕੌਮਾਂਤਰੀ ਸੰਘ ਹੈ। ਇਸ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਗਲੈਂਡ, ਸਵਿਟਜ਼ਰਲੈਂਡ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "SCI-CP-033-REV-044": {
+  "en": {
+   "stem": "An animal that eats both plants and animals is called",
+   "options": [
+    "a herbivore",
+    "a carnivore",
+    "a parasite",
+    "an omnivore"
+   ],
+   "explanation": "Crows, bears and humans are omnivores."
+  },
+  "hi": {
+   "stem": "पौधे और जंतु दोनों खाने वाला जीव क्या कहलाता है?",
+   "options": [
+    "शाकाहारी",
+    "मांसाहारी",
+    "परजीवी",
+    "सर्वाहारी"
+   ],
+   "explanation": "कौआ, भालू और मनुष्य सर्वाहारी हैं।"
+  },
+  "pa": {
+   "stem": "ਪੌਦੇ ਅਤੇ ਜਾਨਵਰ ਦੋਵੇਂ ਖਾਣ ਵਾਲਾ ਜੀਵ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸ਼ਾਕਾਹਾਰੀ",
+    "ਮਾਸਾਹਾਰੀ",
+    "ਪਰਜੀਵੀ",
+    "ਸਰਬ-ਆਹਾਰੀ"
+   ],
+   "explanation": "ਕਾਂ, ਰਿੱਛ ਅਤੇ ਮਨੁੱਖ ਸਰਬ-ਆਹਾਰੀ ਹਨ।"
+  }
+ },
+ "SCI-CP-033-REV-048": {
+  "en": {
+   "stem": "Which bacterium changes ammonia into nitrite in the soil?",
+   "options": [
+    "Rhizobium",
+    "Pseudomonas",
+    "Lactobacillus",
+    "Nitrosomonas"
+   ],
+   "explanation": "Nitrobacter then changes nitrite into nitrate. This is nitrification."
+  },
+  "hi": {
+   "stem": "मिट्टी में अमोनिया को नाइट्राइट में कौन-सा जीवाणु बदलता है?",
+   "options": [
+    "राइजोबियम",
+    "स्यूडोमोनास",
+    "लैक्टोबैसिलस",
+    "नाइट्रोसोमोनास"
+   ],
+   "explanation": "फिर नाइट्रोबैक्टर नाइट्राइट को नाइट्रेट में बदलता है। यह नाइट्रीकरण है।"
+  },
+  "pa": {
+   "stem": "ਮਿੱਟੀ ਵਿੱਚ ਅਮੋਨੀਆ ਨੂੰ ਨਾਈਟ੍ਰਾਈਟ ਵਿੱਚ ਕਿਹੜਾ ਬੈਕਟੀਰੀਆ ਬਦਲਦਾ ਹੈ?",
+   "options": [
+    "ਰਾਈਜ਼ੋਬੀਅਮ",
+    "ਸੂਡੋਮੋਨਾਸ",
+    "ਲੈਕਟੋਬੈਸਿਲਸ",
+    "ਨਾਈਟ੍ਰੋਸੋਮੋਨਾਸ"
+   ],
+   "explanation": "ਫਿਰ ਨਾਈਟ੍ਰੋਬੈਕਟਰ ਨਾਈਟ੍ਰਾਈਟ ਨੂੰ ਨਾਈਟ੍ਰੇਟ ਵਿੱਚ ਬਦਲਦਾ ਹੈ। ਇਹ ਨਾਈਟ੍ਰੀਕਰਨ ਹੈ।"
+  }
+ },
+ "SCI-CP-033-REV-054": {
+  "en": {
+   "stem": "In which zone of a biosphere reserve is human activity not allowed?",
+   "options": [
+    "Buffer zone",
+    "Core zone",
+    "Transition zone",
+    "Tourism zone"
+   ],
+   "explanation": "Limited research and education are allowed in the buffer zone."
+  },
+  "hi": {
+   "stem": "जैवमंडल आरक्षित क्षेत्र के किस भाग में मानव गतिविधि की अनुमति नहीं होती?",
+   "options": [
+    "बफर क्षेत्र",
+    "क्रोड क्षेत्र (कोर)",
+    "संक्रमण क्षेत्र",
+    "पर्यटन क्षेत्र"
+   ],
+   "explanation": "बफर क्षेत्र में सीमित शोध और शिक्षा की अनुमति होती है।"
+  },
+  "pa": {
+   "stem": "ਜੀਵ-ਮੰਡਲ ਰਾਖਵੇਂ ਖੇਤਰ ਦੇ ਕਿਸ ਹਿੱਸੇ ਵਿੱਚ ਮਨੁੱਖੀ ਸਰਗਰਮੀ ਦੀ ਆਗਿਆ ਨਹੀਂ ਹੁੰਦੀ?",
+   "options": [
+    "ਬਫ਼ਰ ਖੇਤਰ",
+    "ਕੋਰ ਖੇਤਰ",
+    "ਪਰਿਵਰਤਨ ਖੇਤਰ",
+    "ਸੈਰ-ਸਪਾਟਾ ਖੇਤਰ"
+   ],
+   "explanation": "ਬਫ਼ਰ ਖੇਤਰ ਵਿੱਚ ਸੀਮਿਤ ਖੋਜ ਅਤੇ ਸਿੱਖਿਆ ਦੀ ਆਗਿਆ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-033-REV-056": {
+  "en": {
+   "stem": "Cuscuta (dodder), which takes food from another living plant, is a",
+   "options": [
+    "saprophyte",
+    "producer",
+    "decomposer",
+    "parasite"
+   ],
+   "explanation": "It has no green leaves and winds around the host plant."
+  },
+  "hi": {
+   "stem": "अमरबेल (कस्कुटा), जो दूसरे जीवित पौधे से भोजन लेती है, क्या है?",
+   "options": [
+    "मृतजीवी",
+    "उत्पादक",
+    "अपघटक",
+    "परजीवी"
+   ],
+   "explanation": "इसमें हरी पत्तियाँ नहीं होतीं और यह पोषी पौधे से लिपटती है।"
+  },
+  "pa": {
+   "stem": "ਅਮਰ ਵੇਲ (ਕਸਕੂਟਾ), ਜੋ ਦੂਜੇ ਜਿਊਂਦੇ ਪੌਦੇ ਤੋਂ ਭੋਜਨ ਲੈਂਦੀ ਹੈ, ਕੀ ਹੈ?",
+   "options": [
+    "ਮ੍ਰਿਤਜੀਵੀ",
+    "ਉਤਪਾਦਕ",
+    "ਨਿਖੇੜਕ",
+    "ਪਰਜੀਵੀ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਹਰੇ ਪੱਤੇ ਨਹੀਂ ਹੁੰਦੇ ਅਤੇ ਇਹ ਦੂਜੇ ਪੌਦੇ ਦੁਆਲੇ ਲਿਪਟਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-034-REV-006": {
+  "en": {
+   "stem": "The build-up of DDT at higher levels of a food chain is called",
+   "options": [
+    "eutrophication",
+    "biomagnification",
+    "biodegradation",
+    "bioremediation"
+   ],
+   "explanation": "Top feeders such as eagles are harmed the most."
+  },
+  "hi": {
+   "stem": "खाद्य शृंखला के उच्च स्तरों पर DDT का बढ़ते जाना क्या कहलाता है?",
+   "options": [
+    "सुपोषण",
+    "जैव आवर्धन",
+    "जैव निम्नीकरण",
+    "जैव उपचारण"
+   ],
+   "explanation": "चील जैसे शीर्ष भक्षियों को सबसे अधिक हानि होती है।"
+  },
+  "pa": {
+   "stem": "ਭੋਜਨ ਲੜੀ ਦੇ ਉੱਪਰਲੇ ਪੱਧਰਾਂ ਉੱਤੇ DDT ਦਾ ਵਧਦੇ ਜਾਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਯੂਟ੍ਰੋਫਿਕੇਸ਼ਨ",
+    "ਜੈਵਿਕ ਵਧਾਅ (ਬਾਇਓਮੈਗਨੀਫਿਕੇਸ਼ਨ)",
+    "ਜੈਵਿਕ ਵਿਘਟਨ",
+    "ਜੈਵਿਕ ਸੁਧਾਰ"
+   ],
+   "explanation": "ਇੱਲ੍ਹ ਵਰਗੇ ਸਿਖਰਲੇ ਸ਼ਿਕਾਰੀਆਂ ਨੂੰ ਸਭ ਤੋਂ ਵੱਧ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-034-REV-012": {
+  "en": {
+   "stem": "The Montreal Protocol of 1987 deals with",
+   "options": [
+    "trade in wild animals",
+    "nuclear weapons",
+    "ocean fishing",
+    "substances that destroy ozone"
+   ],
+   "explanation": "16 September, the date it was signed, is World Ozone Day."
+  },
+  "hi": {
+   "stem": "1987 का मॉन्ट्रियल प्रोटोकॉल किससे संबंधित है?",
+   "options": [
+    "वन्य जीवों का व्यापार",
+    "परमाणु हथियार",
+    "समुद्री मत्स्यन",
+    "ओजोन नष्ट करने वाले पदार्थ"
+   ],
+   "explanation": "इस पर हस्ताक्षर की तिथि 16 सितंबर को विश्व ओजोन दिवस मनाते हैं।"
+  },
+  "pa": {
+   "stem": "1987 ਦਾ ਮਾਂਟਰੀਅਲ ਪ੍ਰੋਟੋਕੋਲ ਕਿਸ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ?",
+   "options": [
+    "ਜੰਗਲੀ ਜੀਵਾਂ ਦਾ ਵਪਾਰ",
+    "ਪਰਮਾਣੂ ਹਥਿਆਰ",
+    "ਸਮੁੰਦਰੀ ਮੱਛੀ ਫੜਨਾ",
+    "ਓਜ਼ੋਨ ਨਸ਼ਟ ਕਰਨ ਵਾਲੇ ਪਦਾਰਥ"
+   ],
+   "explanation": "ਇਸ ਉੱਤੇ ਦਸਤਖ਼ਤ ਦੀ ਤਾਰੀਖ਼ 16 ਸਤੰਬਰ ਨੂੰ ਵਿਸ਼ਵ ਓਜ਼ੋਨ ਦਿਵਸ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-034-REV-018": {
+  "en": {
+   "stem": "A high BOD value of river water shows that the water is",
+   "options": [
+    "very pure",
+    "polluted with organic waste",
+    "rich in oxygen",
+    "free of microbes"
+   ],
+   "explanation": "BOD is biochemical oxygen demand, the oxygen used by microbes to break down waste."
+  },
+  "hi": {
+   "stem": "नदी के जल का उच्च BOD मान क्या दर्शाता है?",
+   "options": [
+    "जल बहुत शुद्ध है",
+    "जल जैविक अपशिष्ट से प्रदूषित है",
+    "जल में ऑक्सीजन भरपूर है",
+    "जल में सूक्ष्मजीव नहीं हैं"
+   ],
+   "explanation": "BOD जैव रासायनिक ऑक्सीजन माँग है, यानी अपशिष्ट के अपघटन में सूक्ष्मजीवों द्वारा प्रयुक्त ऑक्सीजन।"
+  },
+  "pa": {
+   "stem": "ਦਰਿਆ ਦੇ ਪਾਣੀ ਦਾ ਵੱਧ BOD ਮੁੱਲ ਕੀ ਦੱਸਦਾ ਹੈ?",
+   "options": [
+    "ਪਾਣੀ ਬਹੁਤ ਸ਼ੁੱਧ ਹੈ",
+    "ਪਾਣੀ ਜੈਵਿਕ ਗੰਦਗੀ ਨਾਲ ਪ੍ਰਦੂਸ਼ਿਤ ਹੈ",
+    "ਪਾਣੀ ਵਿੱਚ ਆਕਸੀਜਨ ਭਰਪੂਰ ਹੈ",
+    "ਪਾਣੀ ਵਿੱਚ ਸੂਖਮਜੀਵ ਨਹੀਂ ਹਨ"
+   ],
+   "explanation": "BOD ਜੈਵ-ਰਸਾਇਣਕ ਆਕਸੀਜਨ ਮੰਗ ਹੈ, ਯਾਨੀ ਗੰਦਗੀ ਤੋੜਨ ਲਈ ਸੂਖਮਜੀਵਾਂ ਵੱਲੋਂ ਵਰਤੀ ਆਕਸੀਜਨ।"
+  }
+ },
+ "SCI-CP-034-REV-026": {
+  "en": {
+   "stem": "Which fuel gives only water when it burns?",
+   "options": [
+    "Petrol",
+    "Hydrogen",
+    "CNG",
+    "Coal"
+   ],
+   "explanation": "It gives no carbon dioxide, so it is seen as a clean fuel."
+  },
+  "hi": {
+   "stem": "किस ईंधन के जलने पर केवल जल बनता है?",
+   "options": [
+    "पेट्रोल",
+    "हाइड्रोजन",
+    "सीएनजी",
+    "कोयला"
+   ],
+   "explanation": "इससे कार्बन डाइऑक्साइड नहीं बनती, इसलिए इसे स्वच्छ ईंधन माना जाता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਬਾਲਣ ਦੇ ਬਲਣ ਉੱਤੇ ਸਿਰਫ਼ ਪਾਣੀ ਬਣਦਾ ਹੈ?",
+   "options": [
+    "ਪੈਟਰੋਲ",
+    "ਹਾਈਡ੍ਰੋਜਨ",
+    "ਸੀ.ਐੱਨ.ਜੀ.",
+    "ਕੋਲਾ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਨਹੀਂ ਬਣਦੀ, ਇਸ ਲਈ ਇਸ ਨੂੰ ਸਾਫ਼ ਬਾਲਣ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-034-REV-029": {
+  "en": {
+   "stem": "Minamata disease was caused by poisoning with",
+   "options": [
+    "mercury",
+    "lead",
+    "arsenic",
+    "cadmium"
+   ],
+   "explanation": "People in Minamata, Japan, ate fish polluted by a factory's waste."
+  },
+  "hi": {
+   "stem": "मिनामाता रोग किसकी विषाक्तता से हुआ?",
+   "options": [
+    "पारा",
+    "सीसा",
+    "आर्सेनिक",
+    "कैडमियम"
+   ],
+   "explanation": "जापान के मिनामाता में लोगों ने कारखाने के अपशिष्ट से दूषित मछलियाँ खाईं।"
+  },
+  "pa": {
+   "stem": "ਮਿਨਾਮਾਟਾ ਰੋਗ ਕਿਸ ਦੇ ਜ਼ਹਿਰ ਨਾਲ ਹੋਇਆ?",
+   "options": [
+    "ਪਾਰਾ",
+    "ਸਿੱਕਾ",
+    "ਆਰਸੈਨਿਕ",
+    "ਕੈਡਮੀਅਮ"
+   ],
+   "explanation": "ਜਪਾਨ ਦੇ ਮਿਨਾਮਾਟਾ ਵਿੱਚ ਲੋਕਾਂ ਨੇ ਕਾਰਖਾਨੇ ਦੀ ਗੰਦਗੀ ਨਾਲ ਦੂਸ਼ਿਤ ਮੱਛੀਆਂ ਖਾਧੀਆਂ।"
+  }
+ },
+ "SCI-CP-034-REV-030": {
+  "en": {
+   "stem": "Itai-itai disease is caused by long exposure to",
+   "options": [
+    "mercury",
+    "cadmium",
+    "fluoride",
+    "asbestos"
+   ],
+   "explanation": "It makes the bones soft and very painful. It was first seen in Japan."
+  },
+  "hi": {
+   "stem": "इटाई-इटाई रोग किसके लंबे संपर्क से होता है?",
+   "options": [
+    "पारा",
+    "कैडमियम",
+    "फ्लोराइड",
+    "एस्बेस्टस"
+   ],
+   "explanation": "इससे हड्डियाँ कमजोर और बहुत पीड़ादायक हो जाती हैं। यह पहले जापान में देखा गया।"
+  },
+  "pa": {
+   "stem": "ਇਤਾਈ-ਇਤਾਈ ਰੋਗ ਕਿਸ ਦੇ ਲੰਮੇ ਸੰਪਰਕ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਪਾਰਾ",
+    "ਕੈਡਮੀਅਮ",
+    "ਫਲੋਰਾਈਡ",
+    "ਐਸਬੈਸਟਸ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਹੱਡੀਆਂ ਕਮਜ਼ੋਰ ਅਤੇ ਬਹੁਤ ਪੀੜ ਵਾਲੀਆਂ ਹੋ ਜਾਂਦੀਆਂ ਹਨ। ਇਹ ਪਹਿਲਾਂ ਜਪਾਨ ਵਿੱਚ ਵੇਖਿਆ ਗਿਆ।"
+  }
+ },
+ "SCI-CP-034-REV-033": {
+  "en": {
+   "stem": "Which gas is released in large amounts by flooded paddy fields and cattle?",
+   "options": [
+    "Methane",
+    "Ozone",
+    "Sulphur dioxide",
+    "Carbon monoxide"
+   ],
+   "explanation": "It traps far more heat than the same mass of carbon dioxide."
+  },
+  "hi": {
+   "stem": "जलमग्न धान के खेत और पशु कौन-सी गैस अधिक मात्रा में छोड़ते हैं?",
+   "options": [
+    "मीथेन",
+    "ओजोन",
+    "सल्फर डाइऑक्साइड",
+    "कार्बन मोनोऑक्साइड"
+   ],
+   "explanation": "यह समान द्रव्यमान की कार्बन डाइऑक्साइड से कहीं अधिक ऊष्मा रोकती है।"
+  },
+  "pa": {
+   "stem": "ਪਾਣੀ ਨਾਲ ਭਰੇ ਝੋਨੇ ਦੇ ਖੇਤ ਅਤੇ ਪਸ਼ੂ ਕਿਹੜੀ ਗੈਸ ਵੱਧ ਮਾਤਰਾ ਵਿੱਚ ਛੱਡਦੇ ਹਨ?",
+   "options": [
+    "ਮੀਥੇਨ",
+    "ਓਜ਼ੋਨ",
+    "ਸਲਫਰ ਡਾਈਆਕਸਾਈਡ",
+    "ਕਾਰਬਨ ਮੋਨੋਆਕਸਾਈਡ"
+   ],
+   "explanation": "ਇਹ ਓਨੇ ਹੀ ਪੁੰਜ ਦੀ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਨਾਲੋਂ ਬਹੁਤ ਵੱਧ ਤਾਪ ਰੋਕਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-034-REV-036": {
+  "en": {
+   "stem": "The Kyoto Protocol of 1997 aimed to reduce",
+   "options": [
+    "plastic waste",
+    "noise pollution",
+    "use of DDT",
+    "greenhouse gas emissions"
+   ],
+   "explanation": "The Paris Agreement of 2015 is its successor."
+  },
+  "hi": {
+   "stem": "1997 के क्योटो प्रोटोकॉल का उद्देश्य क्या घटाना था?",
+   "options": [
+    "प्लास्टिक अपशिष्ट",
+    "ध्वनि प्रदूषण",
+    "DDT का उपयोग",
+    "ग्रीनहाउस गैसों का उत्सर्जन"
+   ],
+   "explanation": "इसके बाद 2015 का पेरिस समझौता आया।"
+  },
+  "pa": {
+   "stem": "1997 ਦੇ ਕਿਓਟੋ ਪ੍ਰੋਟੋਕੋਲ ਦਾ ਮਕਸਦ ਕੀ ਘਟਾਉਣਾ ਸੀ?",
+   "options": [
+    "ਪਲਾਸਟਿਕ ਕੂੜਾ",
+    "ਸ਼ੋਰ ਪ੍ਰਦੂਸ਼ਣ",
+    "DDT ਦੀ ਵਰਤੋਂ",
+    "ਗ੍ਰੀਨਹਾਊਸ ਗੈਸਾਂ ਦਾ ਨਿਕਾਸ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ 2015 ਦਾ ਪੈਰਿਸ ਸਮਝੌਤਾ ਆਇਆ।"
+  }
+ },
+ "SCI-CP-034-REV-042": {
+  "en": {
+   "stem": "The thickness of the ozone layer is measured in",
+   "options": [
+    "decibels",
+    "Dobson units",
+    "pascals",
+    "hertz"
+   ],
+   "explanation": "One Dobson unit equals 0.01 mm of pure ozone at standard conditions."
+  },
+  "hi": {
+   "stem": "ओजोन परत की मोटाई किसमें मापी जाती है?",
+   "options": [
+    "डेसीबल",
+    "डॉब्सन इकाई",
+    "पास्कल",
+    "हर्ट्ज"
+   ],
+   "explanation": "एक डॉब्सन इकाई मानक दशाओं में 0.01 mm शुद्ध ओजोन के बराबर है।"
+  },
+  "pa": {
+   "stem": "ਓਜ਼ੋਨ ਪਰਤ ਦੀ ਮੋਟਾਈ ਕਿਸ ਵਿੱਚ ਮਾਪੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਡੈਸੀਬਲ",
+    "ਡੌਬਸਨ ਇਕਾਈ",
+    "ਪਾਸਕਲ",
+    "ਹਰਟਜ਼"
+   ],
+   "explanation": "ਇੱਕ ਡੌਬਸਨ ਇਕਾਈ ਮਿਆਰੀ ਹਾਲਤਾਂ ਵਿੱਚ 0.01 mm ਸ਼ੁੱਧ ਓਜ਼ੋਨ ਦੇ ਬਰਾਬਰ ਹੈ।"
+  }
+ },
+ "SCI-CP-034-REV-048": {
+  "en": {
+   "stem": "A catalytic converter in a car reduces",
+   "options": [
+    "engine noise",
+    "fuel consumption",
+    "tyre wear",
+    "toxic exhaust gases"
+   ],
+   "explanation": "It changes carbon monoxide and nitrogen oxides into less harmful gases."
+  },
+  "hi": {
+   "stem": "कार में लगा उत्प्रेरक परिवर्तक (कैटेलिटिक कन्वर्टर) क्या घटाता है?",
+   "options": [
+    "इंजन का शोर",
+    "ईंधन की खपत",
+    "टायर का घिसना",
+    "धुएँ की विषैली गैसें"
+   ],
+   "explanation": "यह कार्बन मोनोऑक्साइड और नाइट्रोजन ऑक्साइड को कम हानिकारक गैसों में बदलता है।"
+  },
+  "pa": {
+   "stem": "ਕਾਰ ਵਿੱਚ ਲੱਗਿਆ ਕੈਟੇਲਿਟਿਕ ਕਨਵਰਟਰ ਕੀ ਘਟਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਇੰਜਣ ਦਾ ਸ਼ੋਰ",
+    "ਬਾਲਣ ਦੀ ਖਪਤ",
+    "ਟਾਇਰ ਦਾ ਘਸਣਾ",
+    "ਧੂੰਏਂ ਦੀਆਂ ਜ਼ਹਿਰੀਲੀਆਂ ਗੈਸਾਂ"
+   ],
+   "explanation": "ਇਹ ਕਾਰਬਨ ਮੋਨੋਆਕਸਾਈਡ ਅਤੇ ਨਾਈਟ੍ਰੋਜਨ ਆਕਸਾਈਡਾਂ ਨੂੰ ਘੱਟ ਨੁਕਸਾਨਦਾਇਕ ਗੈਸਾਂ ਵਿੱਚ ਬਦਲਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-034-REV-057": {
+  "en": {
+   "stem": "Which device removes dust and ash from factory smoke using electric charge?",
+   "options": [
+    "Electrostatic precipitator",
+    "Catalytic converter",
+    "Rectifier",
+    "Barometer"
+   ],
+   "explanation": "It is widely used in thermal power plants."
+  },
+  "hi": {
+   "stem": "कौन-सा यंत्र विद्युत आवेश से कारखाने के धुएँ की धूल और राख हटाता है?",
+   "options": [
+    "स्थिर वैद्युत अवक्षेपक",
+    "उत्प्रेरक परिवर्तक",
+    "दिष्टकारी",
+    "बैरोमीटर"
+   ],
+   "explanation": "इसका उपयोग तापीय बिजलीघरों में व्यापक रूप से होता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਯੰਤਰ ਬਿਜਲਈ ਚਾਰਜ ਨਾਲ ਕਾਰਖਾਨੇ ਦੇ ਧੂੰਏਂ ਵਿੱਚੋਂ ਧੂੜ ਅਤੇ ਸੁਆਹ ਹਟਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਇਲੈਕਟ੍ਰੋਸਟੈਟਿਕ ਪ੍ਰੈਸੀਪੀਟੇਟਰ",
+    "ਕੈਟੇਲਿਟਿਕ ਕਨਵਰਟਰ",
+    "ਰੈਕਟੀਫਾਇਰ",
+    "ਬੈਰੋਮੀਟਰ"
+   ],
+   "explanation": "ਇਹ ਥਰਮਲ ਬਿਜਲੀ ਘਰਾਂ ਵਿੱਚ ਆਮ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-034-REV-058": {
+  "en": {
+   "stem": "World Environment Day is observed on",
+   "options": [
+    "22 April",
+    "5 June",
+    "16 September",
+    "22 March"
+   ],
+   "explanation": "22 April is Earth Day and 22 March is World Water Day."
+  },
+  "hi": {
+   "stem": "विश्व पर्यावरण दिवस कब मनाया जाता है?",
+   "options": [
+    "22 अप्रैल",
+    "5 जून",
+    "16 सितंबर",
+    "22 मार्च"
+   ],
+   "explanation": "22 अप्रैल पृथ्वी दिवस और 22 मार्च विश्व जल दिवस है।"
+  },
+  "pa": {
+   "stem": "ਵਿਸ਼ਵ ਵਾਤਾਵਰਨ ਦਿਵਸ ਕਦੋਂ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "22 ਅਪ੍ਰੈਲ",
+    "5 ਜੂਨ",
+    "16 ਸਤੰਬਰ",
+    "22 ਮਾਰਚ"
+   ],
+   "explanation": "22 ਅਪ੍ਰੈਲ ਧਰਤੀ ਦਿਵਸ ਅਤੇ 22 ਮਾਰਚ ਵਿਸ਼ਵ ਜਲ ਦਿਵਸ ਹੈ।"
+  }
+ },
+ "SCI-CP-034-REV-059": {
+  "en": {
+   "stem": "Blue baby syndrome is caused by drinking water with too much",
+   "options": [
+    "calcium",
+    "iodine",
+    "nitrate",
+    "chlorine"
+   ],
+   "explanation": "Nitrate from fertilizers lowers the blood's ability to carry oxygen in infants."
+  },
+  "hi": {
+   "stem": "ब्लू बेबी सिंड्रोम जल में किसकी अधिकता से होता है?",
+   "options": [
+    "कैल्शियम",
+    "आयोडीन",
+    "नाइट्रेट",
+    "क्लोरीन"
+   ],
+   "explanation": "उर्वरकों का नाइट्रेट शिशुओं के रक्त की ऑक्सीजन वहन क्षमता घटाता है।"
+  },
+  "pa": {
+   "stem": "ਬਲੂ ਬੇਬੀ ਸਿੰਡਰੋਮ ਪਾਣੀ ਵਿੱਚ ਕੀ ਵੱਧ ਹੋਣ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਕੈਲਸ਼ੀਅਮ",
+    "ਆਇਓਡੀਨ",
+    "ਨਾਈਟ੍ਰੇਟ",
+    "ਕਲੋਰੀਨ"
+   ],
+   "explanation": "ਖਾਦਾਂ ਦਾ ਨਾਈਟ੍ਰੇਟ ਬੱਚਿਆਂ ਦੇ ਖ਼ੂਨ ਦੀ ਆਕਸੀਜਨ ਲਿਜਾਣ ਦੀ ਸਮਰੱਥਾ ਘਟਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-034-REV-060": {
+  "en": {
+   "stem": "Photochemical smog forms when sunlight acts on hydrocarbons and",
+   "options": [
+    "sulphur dioxide",
+    "carbon dioxide",
+    "methane",
+    "nitrogen oxides"
+   ],
+   "explanation": "It contains ozone and irritates the eyes. It is common in cities with heavy traffic."
+  },
+  "hi": {
+   "stem": "प्रकाश रासायनिक धूम-कोहरा हाइड्रोकार्बन और किस पर सूर्य के प्रकाश की क्रिया से बनता है?",
+   "options": [
+    "सल्फर डाइऑक्साइड",
+    "कार्बन डाइऑक्साइड",
+    "मीथेन",
+    "नाइट्रोजन ऑक्साइड"
+   ],
+   "explanation": "इसमें ओजोन होती है और यह आँखों में जलन करता है। यह अधिक यातायात वाले शहरों में सामान्य है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਕਾਸ਼-ਰਸਾਇਣਕ ਧੂੰਆਂਧੁੰਦ (ਸਮੌਗ) ਹਾਈਡ੍ਰੋਕਾਰਬਨ ਅਤੇ ਕਿਸ ਉੱਤੇ ਧੁੱਪ ਦੀ ਕਿਰਿਆ ਨਾਲ ਬਣਦੀ ਹੈ?",
+   "options": [
+    "ਸਲਫਰ ਡਾਈਆਕਸਾਈਡ",
+    "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ",
+    "ਮੀਥੇਨ",
+    "ਨਾਈਟ੍ਰੋਜਨ ਆਕਸਾਈਡ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਓਜ਼ੋਨ ਹੁੰਦੀ ਹੈ ਅਤੇ ਇਹ ਅੱਖਾਂ ਵਿੱਚ ਜਲਣ ਕਰਦੀ ਹੈ। ਇਹ ਵੱਧ ਆਵਾਜਾਈ ਵਾਲੇ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਆਮ ਹੈ।"
+  }
+ },
+ "SCI-CP-035-REV-012": {
+  "en": {
+   "stem": "What was Dolly, born in Scotland in 1996?",
+   "options": [
+    "The first test-tube baby",
+    "The first animal in space",
+    "The first GM plant",
+    "The first mammal cloned from an adult cell"
+   ],
+   "explanation": "Dolly was a sheep made at the Roslin Institute by Ian Wilmut's team."
+  },
+  "hi": {
+   "stem": "1996 में स्कॉटलैंड में जन्मी डॉली क्या थी?",
+   "options": [
+    "पहली टेस्ट ट्यूब बेबी",
+    "अंतरिक्ष में गया पहला जंतु",
+    "पहला GM पौधा",
+    "वयस्क कोशिका से क्लोन किया गया पहला स्तनधारी"
+   ],
+   "explanation": "डॉली एक भेड़ थी, जिसे रोसलिन संस्थान में इयान विल्मुट के दल ने बनाया।"
+  },
+  "pa": {
+   "stem": "1996 ਵਿੱਚ ਸਕਾਟਲੈਂਡ ਵਿੱਚ ਜਨਮੀ ਡੌਲੀ ਕੀ ਸੀ?",
+   "options": [
+    "ਪਹਿਲੀ ਟੈਸਟ ਟਿਊਬ ਬੇਬੀ",
+    "ਪੁਲਾੜ ਵਿੱਚ ਗਿਆ ਪਹਿਲਾ ਜਾਨਵਰ",
+    "ਪਹਿਲਾ GM ਪੌਦਾ",
+    "ਬਾਲਗ ਸੈੱਲ ਤੋਂ ਕਲੋਨ ਕੀਤਾ ਪਹਿਲਾ ਥਣਧਾਰੀ"
+   ],
+   "explanation": "ਡੌਲੀ ਇੱਕ ਭੇਡ ਸੀ, ਜਿਸ ਨੂੰ ਰੋਸਲਿਨ ਸੰਸਥਾ ਵਿੱਚ ਇਆਨ ਵਿਲਮਟ ਦੀ ਟੀਮ ਨੇ ਬਣਾਇਆ।"
+  }
+ },
+ "SCI-CP-035-REV-024": {
+  "en": {
+   "stem": "Which discovery won the 2020 Nobel Prize in Chemistry for Charpentier and Doudna?",
+   "options": [
+    "PCR",
+    "DNA double helix",
+    "Penicillin",
+    "CRISPR-Cas9 gene editing"
+   ],
+   "explanation": "It works like scissors that cut DNA at a chosen place."
+  },
+  "hi": {
+   "stem": "शार्पेंटिए और डाउडना को 2020 का रसायन नोबेल पुरस्कार किस खोज के लिए मिला?",
+   "options": [
+    "PCR",
+    "DNA द्विकुंडली",
+    "पेनिसिलिन",
+    "CRISPR-Cas9 जीन संपादन"
+   ],
+   "explanation": "यह कैंची की तरह DNA को चुने हुए स्थान पर काटता है।"
+  },
+  "pa": {
+   "stem": "ਸ਼ਾਰਪੈਂਟੀਏ ਅਤੇ ਡਾਊਡਨਾ ਨੂੰ 2020 ਦਾ ਰਸਾਇਣ ਵਿਗਿਆਨ ਨੋਬਲ ਪੁਰਸਕਾਰ ਕਿਸ ਖੋਜ ਲਈ ਮਿਲਿਆ?",
+   "options": [
+    "PCR",
+    "DNA ਦੋਹਰੀ ਕੁੰਡਲੀ",
+    "ਪੈਨਿਸਿਲਿਨ",
+    "CRISPR-Cas9 ਜੀਨ ਸੋਧ"
+   ],
+   "explanation": "ਇਹ ਕੈਂਚੀ ਵਾਂਗ DNA ਨੂੰ ਚੁਣੀ ਹੋਈ ਥਾਂ ਤੋਂ ਕੱਟਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-035-REV-036": {
+  "en": {
+   "stem": "Who is called the father of the Green Revolution in the world?",
+   "options": [
+    "M. S. Swaminathan",
+    "Verghese Kurien",
+    "Gregor Mendel",
+    "Norman Borlaug"
+   ],
+   "explanation": "He bred high-yield dwarf wheat and won the 1970 Nobel Peace Prize."
+  },
+  "hi": {
+   "stem": "विश्व में हरित क्रांति का जनक किसे कहते हैं?",
+   "options": [
+    "एम. एस. स्वामीनाथन",
+    "वर्गीज कुरियन",
+    "ग्रेगर मेंडल",
+    "नॉर्मन बोरलॉग"
+   ],
+   "explanation": "उन्होंने अधिक उपज वाला बौना गेहूँ विकसित किया और 1970 का नोबेल शांति पुरस्कार जीता।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਵਿੱਚ ਹਰੀ ਕ੍ਰਾਂਤੀ ਦਾ ਪਿਤਾ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਐੱਮ. ਐੱਸ. ਸਵਾਮੀਨਾਥਨ",
+    "ਵਰਗੀਜ਼ ਕੁਰੀਅਨ",
+    "ਗ੍ਰੇਗਰ ਮੈਂਡਲ",
+    "ਨੌਰਮਨ ਬੋਰਲੌਗ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਵੱਧ ਝਾੜ ਵਾਲੀ ਮਧਰੀ ਕਣਕ ਤਿਆਰ ਕੀਤੀ ਅਤੇ 1970 ਦਾ ਨੋਬਲ ਸ਼ਾਂਤੀ ਪੁਰਸਕਾਰ ਜਿੱਤਿਆ।"
+  }
+ },
+ "SCI-CP-035-REV-042": {
+  "en": {
+   "stem": "Triticale is a man-made cereal produced by crossing",
+   "options": [
+    "rice and maize",
+    "wheat and rye",
+    "wheat and barley",
+    "maize and oats"
+   ],
+   "explanation": "It joins the yield of wheat with the hardiness of rye."
+  },
+  "hi": {
+   "stem": "ट्रिटिकेल किनके संकरण से बना मानव निर्मित अनाज है?",
+   "options": [
+    "धान और मक्का",
+    "गेहूँ और राई",
+    "गेहूँ और जौ",
+    "मक्का और जई"
+   ],
+   "explanation": "इसमें गेहूँ की उपज और राई की सहनशीलता का मेल है।"
+  },
+  "pa": {
+   "stem": "ਟ੍ਰਿਟੀਕੇਲ ਕਿਨ੍ਹਾਂ ਦੇ ਮੇਲ ਤੋਂ ਬਣਿਆ ਮਨੁੱਖ ਦਾ ਬਣਾਇਆ ਅਨਾਜ ਹੈ?",
+   "options": [
+    "ਝੋਨਾ ਅਤੇ ਮੱਕੀ",
+    "ਕਣਕ ਅਤੇ ਰਾਈ (ਅਨਾਜ)",
+    "ਕਣਕ ਅਤੇ ਜੌਂ",
+    "ਮੱਕੀ ਅਤੇ ਜਵੀ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਕਣਕ ਦੇ ਝਾੜ ਅਤੇ ਰਾਈ ਅਨਾਜ ਦੀ ਸਹਿਣ ਸ਼ਕਤੀ ਦਾ ਮੇਲ ਹੈ।"
+  }
+ },
+ "SCI-CP-035-REV-047": {
+  "en": {
+   "stem": "Which plant part is used to grow virus-free plants by tissue culture?",
+   "options": [
+    "Old leaf",
+    "Bark",
+    "Shoot tip (meristem)",
+    "Dry seed coat"
+   ],
+   "explanation": "Viruses are usually absent from the fast-dividing tip."
+  },
+  "hi": {
+   "stem": "ऊतक संवर्धन से विषाणु-मुक्त पौधे उगाने के लिए पौधे का कौन-सा भाग प्रयुक्त होता है?",
+   "options": [
+    "पुरानी पत्ती",
+    "छाल",
+    "प्ररोह शीर्ष (विभज्योतक)",
+    "सूखा बीजावरण"
+   ],
+   "explanation": "तेजी से विभाजित होने वाले शीर्ष में विषाणु प्रायः नहीं होते।"
+  },
+  "pa": {
+   "stem": "ਟਿਸ਼ੂ ਕਲਚਰ ਰਾਹੀਂ ਵਾਇਰਸ-ਮੁਕਤ ਪੌਦੇ ਉਗਾਉਣ ਲਈ ਪੌਦੇ ਦਾ ਕਿਹੜਾ ਹਿੱਸਾ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਪੁਰਾਣਾ ਪੱਤਾ",
+    "ਛਿੱਲ",
+    "ਤਣੇ ਦਾ ਸਿਰਾ (ਮੇਰਿਸਟਮ)",
+    "ਬੀਜ ਦਾ ਸੁੱਕਾ ਛਿਲਕਾ"
+   ],
+   "explanation": "ਤੇਜ਼ੀ ਨਾਲ ਵੰਡ ਹੋ ਰਹੇ ਸਿਰੇ ਵਿੱਚ ਵਾਇਰਸ ਆਮ ਤੌਰ ਉੱਤੇ ਨਹੀਂ ਹੁੰਦੇ।"
+  }
+ },
+ "SCI-CP-035-REV-050": {
+  "en": {
+   "stem": "Who developed the technique of DNA fingerprinting?",
+   "options": [
+    "Kary Mullis",
+    "Alec Jeffreys",
+    "James Watson",
+    "Ian Wilmut"
+   ],
+   "explanation": "He developed it in 1984. Kary Mullis invented PCR."
+  },
+  "hi": {
+   "stem": "DNA फिंगरप्रिंटिंग की तकनीक किसने विकसित की?",
+   "options": [
+    "कैरी मुलिस",
+    "एलेक जेफ्रीज",
+    "जेम्स वॉटसन",
+    "इयान विल्मुट"
+   ],
+   "explanation": "उन्होंने इसे 1984 में विकसित किया। कैरी मुलिस ने PCR का आविष्कार किया।"
+  },
+  "pa": {
+   "stem": "DNA ਫਿੰਗਰਪ੍ਰਿੰਟਿੰਗ ਦੀ ਤਕਨੀਕ ਕਿਸ ਨੇ ਤਿਆਰ ਕੀਤੀ?",
+   "options": [
+    "ਕੈਰੀ ਮੁਲਿਸ",
+    "ਐਲਕ ਜੈਫਰੀਜ਼",
+    "ਜੇਮਜ਼ ਵਾਟਸਨ",
+    "ਇਆਨ ਵਿਲਮਟ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਇਹ 1984 ਵਿੱਚ ਤਿਆਰ ਕੀਤੀ। ਕੈਰੀ ਮੁਲਿਸ ਨੇ PCR ਦੀ ਕਾਢ ਕੱਢੀ।"
+  }
+ },
+ "SCI-CP-035-REV-053": {
+  "en": {
+   "stem": "The Human Genome Project was declared complete in",
+   "options": [
+    "2003",
+    "1953",
+    "1990",
+    "2015"
+   ],
+   "explanation": "It began in 1990 and read about 3 billion base pairs of human DNA."
+  },
+  "hi": {
+   "stem": "मानव जीनोम परियोजना कब पूर्ण घोषित की गई?",
+   "options": [
+    "2003",
+    "1953",
+    "1990",
+    "2015"
+   ],
+   "explanation": "यह 1990 में शुरू हुई और इसमें मानव DNA के लगभग 3 अरब क्षार युग्म पढ़े गए।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਜੀਨੋਮ ਪ੍ਰੋਜੈਕਟ ਕਦੋਂ ਪੂਰਾ ਐਲਾਨਿਆ ਗਿਆ?",
+   "options": [
+    "2003",
+    "1953",
+    "1990",
+    "2015"
+   ],
+   "explanation": "ਇਹ 1990 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ ਅਤੇ ਇਸ ਵਿੱਚ ਮਨੁੱਖੀ DNA ਦੇ ਲਗਭਗ 3 ਅਰਬ ਬੇਸ ਜੋੜੇ ਪੜ੍ਹੇ ਗਏ।"
+  }
+ },
+ "SCI-CP-035-REV-057": {
+  "en": {
+   "stem": "Treating a disease by placing a normal gene into the patient's cells is called",
+   "options": [
+    "gene therapy",
+    "chemotherapy",
+    "cloning",
+    "vaccination"
+   ],
+   "explanation": "It was first used in 1990 for a severe immune disorder (ADA deficiency)."
+  },
+  "hi": {
+   "stem": "रोगी की कोशिकाओं में सामान्य जीन डालकर उपचार करना क्या कहलाता है?",
+   "options": [
+    "जीन चिकित्सा",
+    "रसायन चिकित्सा",
+    "क्लोनिंग",
+    "टीकाकरण"
+   ],
+   "explanation": "इसका पहला प्रयोग 1990 में एक गंभीर प्रतिरक्षा विकार (ADA की कमी) के लिए हुआ।"
+  },
+  "pa": {
+   "stem": "ਰੋਗੀ ਦੇ ਸੈੱਲਾਂ ਵਿੱਚ ਠੀਕ ਜੀਨ ਪਾ ਕੇ ਇਲਾਜ ਕਰਨਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਜੀਨ ਥੈਰੇਪੀ",
+    "ਕੀਮੋਥੈਰੇਪੀ",
+    "ਕਲੋਨਿੰਗ",
+    "ਟੀਕਾਕਰਨ"
+   ],
+   "explanation": "ਇਹ ਪਹਿਲੀ ਵਾਰ 1990 ਵਿੱਚ ਰੋਗ-ਰੋਧਕ ਤੰਤਰ ਦੇ ਇੱਕ ਗੰਭੀਰ ਰੋਗ (ADA ਦੀ ਘਾਟ) ਲਈ ਵਰਤੀ ਗਈ।"
+  }
+ },
+ "SCI-CP-035-REV-058": {
+  "en": {
+   "stem": "The Taq polymerase used in PCR comes from a bacterium found in",
+   "options": [
+    "ice sheets",
+    "hot springs",
+    "human intestine",
+    "root nodules"
+   ],
+   "explanation": "It is Thermus aquaticus, so the enzyme is not destroyed by heat."
+  },
+  "hi": {
+   "stem": "PCR में प्रयुक्त Taq पॉलीमरेज कहाँ मिलने वाले जीवाणु से प्राप्त होता है?",
+   "options": [
+    "हिम चादर",
+    "गर्म जल के झरने",
+    "मानव आँत",
+    "जड़ ग्रंथिकाएँ"
+   ],
+   "explanation": "यह थर्मस एक्वाटिकस है, इसलिए एंजाइम ताप से नष्ट नहीं होता।"
+  },
+  "pa": {
+   "stem": "PCR ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ Taq ਪਾਲੀਮਰੇਜ਼ ਕਿੱਥੇ ਮਿਲਣ ਵਾਲੇ ਬੈਕਟੀਰੀਆ ਤੋਂ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਬਰਫ਼ ਦੀਆਂ ਚਾਦਰਾਂ",
+    "ਗਰਮ ਪਾਣੀ ਦੇ ਚਸ਼ਮੇ",
+    "ਮਨੁੱਖੀ ਆਂਦਰ",
+    "ਜੜ੍ਹਾਂ ਦੀਆਂ ਗੰਢਾਂ"
+   ],
+   "explanation": "ਇਹ ਥਰਮਸ ਐਕੁਆਟੀਕਸ ਹੈ, ਇਸ ਲਈ ਐਂਜ਼ਾਈਮ ਤਾਪ ਨਾਲ ਨਸ਼ਟ ਨਹੀਂ ਹੁੰਦਾ।"
+  }
+ },
+ "SCI-CP-035-REV-060": {
+  "en": {
+   "stem": "Which was the first genetically modified crop approved for farming in India?",
+   "options": [
+    "Bt brinjal",
+    "Golden Rice",
+    "GM mustard",
+    "Bt cotton"
+   ],
+   "explanation": "It was approved in 2002. It is protected from the bollworm."
+  },
+  "hi": {
+   "stem": "भारत में खेती के लिए स्वीकृत पहली आनुवंशिक रूप से संशोधित फसल कौन-सी थी?",
+   "options": [
+    "बीटी बैंगन",
+    "गोल्डन राइस",
+    "जीएम सरसों",
+    "बीटी कपास"
+   ],
+   "explanation": "इसे 2002 में स्वीकृति मिली। यह बॉलवर्म कीट से सुरक्षित रहती है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਖੇਤੀ ਲਈ ਮਨਜ਼ੂਰ ਪਹਿਲੀ ਜੈਨੇਟਿਕ ਤੌਰ ਉੱਤੇ ਬਦਲੀ ਫ਼ਸਲ ਕਿਹੜੀ ਸੀ?",
+   "options": [
+    "ਬੀਟੀ ਬੈਂਗਣ",
+    "ਗੋਲਡਨ ਰਾਈਸ",
+    "ਜੀਐੱਮ ਸਰ੍ਹੋਂ",
+    "ਬੀਟੀ ਨਰਮਾ (ਕਪਾਹ)"
+   ],
+   "explanation": "ਇਸ ਨੂੰ 2002 ਵਿੱਚ ਮਨਜ਼ੂਰੀ ਮਿਲੀ। ਇਹ ਸੁੰਡੀ (ਬੌਲਵਰਮ) ਤੋਂ ਬਚੀ ਰਹਿੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-036-REV-003": {
+  "en": {
+   "stem": "Which chemical paste is the electrolyte in an ordinary dry cell?",
+   "options": [
+    "Sodium chloride",
+    "Copper sulphate",
+    "Ammonium chloride",
+    "Calcium carbonate"
+   ],
+   "explanation": "The zinc case is the negative terminal and the carbon rod is the positive one."
+  },
+  "hi": {
+   "stem": "साधारण शुष्क सेल में विद्युत अपघट्य के रूप में किसका पेस्ट होता है?",
+   "options": [
+    "सोडियम क्लोराइड",
+    "कॉपर सल्फेट",
+    "अमोनियम क्लोराइड",
+    "कैल्शियम कार्बोनेट"
+   ],
+   "explanation": "जस्ते का पात्र ऋण सिरा और कार्बन छड़ धन सिरा होती है।"
+  },
+  "pa": {
+   "stem": "ਆਮ ਸੁੱਕੇ ਸੈੱਲ ਵਿੱਚ ਇਲੈਕਟ੍ਰੋਲਾਈਟ ਵਜੋਂ ਕਿਸ ਦਾ ਪੇਸਟ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਸੋਡੀਅਮ ਕਲੋਰਾਈਡ",
+    "ਕਾਪਰ ਸਲਫੇਟ",
+    "ਅਮੋਨੀਅਮ ਕਲੋਰਾਈਡ",
+    "ਕੈਲਸ਼ੀਅਮ ਕਾਰਬੋਨੇਟ"
+   ],
+   "explanation": "ਜ਼ਿੰਕ ਦਾ ਖੋਲ ਰਿਣ ਸਿਰਾ ਅਤੇ ਕਾਰਬਨ ਦੀ ਛੜ ਧਨ ਸਿਰਾ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-036-REV-005": {
+  "en": {
+   "stem": "What is added to LPG so that a leak can be smelt?",
+   "options": [
+    "Ethyl mercaptan",
+    "Methane",
+    "Ammonia",
+    "Chlorine"
+   ],
+   "explanation": "Propane and butane themselves have almost no smell."
+  },
+  "hi": {
+   "stem": "LPG के रिसाव का पता गंध से लगाने के लिए उसमें क्या मिलाया जाता है?",
+   "options": [
+    "एथिल मर्कैप्टन",
+    "मीथेन",
+    "अमोनिया",
+    "क्लोरीन"
+   ],
+   "explanation": "प्रोपेन और ब्यूटेन में स्वयं लगभग कोई गंध नहीं होती।"
+  },
+  "pa": {
+   "stem": "LPG ਦੀ ਲੀਕ ਦਾ ਪਤਾ ਗੰਧ ਤੋਂ ਲਾਉਣ ਲਈ ਉਸ ਵਿੱਚ ਕੀ ਮਿਲਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਈਥਾਈਲ ਮਰਕੈਪਟਨ",
+    "ਮੀਥੇਨ",
+    "ਅਮੋਨੀਆ",
+    "ਕਲੋਰੀਨ"
+   ],
+   "explanation": "ਪ੍ਰੋਪੇਨ ਅਤੇ ਬਿਊਟੇਨ ਵਿੱਚ ਆਪਣੀ ਕੋਈ ਖਾਸ ਗੰਧ ਨਹੀਂ ਹੁੰਦੀ।"
+  }
+ },
+ "SCI-CP-036-REV-006": {
+  "en": {
+   "stem": "Which acid is used in a car (lead–acid) battery?",
+   "options": [
+    "Nitric acid",
+    "Sulphuric acid",
+    "Hydrochloric acid",
+    "Acetic acid"
+   ],
+   "explanation": "Sulphuric acid is also called the king of chemicals."
+  },
+  "hi": {
+   "stem": "कार की (सीसा–अम्ल) बैटरी में कौन-सा अम्ल होता है?",
+   "options": [
+    "नाइट्रिक अम्ल",
+    "सल्फ्यूरिक अम्ल",
+    "हाइड्रोक्लोरिक अम्ल",
+    "एसीटिक अम्ल"
+   ],
+   "explanation": "सल्फ्यूरिक अम्ल को रसायनों का राजा भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਾਰ ਦੀ (ਸਿੱਕਾ–ਤੇਜ਼ਾਬ) ਬੈਟਰੀ ਵਿੱਚ ਕਿਹੜਾ ਤੇਜ਼ਾਬ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਨਾਈਟ੍ਰਿਕ ਤੇਜ਼ਾਬ",
+    "ਸਲਫਿਊਰਿਕ ਤੇਜ਼ਾਬ",
+    "ਹਾਈਡ੍ਰੋਕਲੋਰਿਕ ਤੇਜ਼ਾਬ",
+    "ਐਸੀਟਿਕ ਤੇਜ਼ਾਬ"
+   ],
+   "explanation": "ਸਲਫਿਊਰਿਕ ਤੇਜ਼ਾਬ ਨੂੰ ਰਸਾਇਣਾਂ ਦਾ ਰਾਜਾ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-036-REV-012": {
+  "en": {
+   "stem": "A fluorescent tube light contains the vapour of",
+   "options": [
+    "sodium",
+    "iodine",
+    "bromine",
+    "mercury"
+   ],
+   "explanation": "It gives ultraviolet light, which the phosphor coating turns into visible light."
+  },
+  "hi": {
+   "stem": "प्रतिदीप्त ट्यूबलाइट में किसकी वाष्प होती है?",
+   "options": [
+    "सोडियम",
+    "आयोडीन",
+    "ब्रोमीन",
+    "पारा"
+   ],
+   "explanation": "इससे पराबैंगनी प्रकाश निकलता है, जिसे फॉस्फर लेप दृश्य प्रकाश में बदलता है।"
+  },
+  "pa": {
+   "stem": "ਫਲੋਰੋਸੈਂਟ ਟਿਊਬਲਾਈਟ ਵਿੱਚ ਕਿਸ ਦੀ ਵਾਸ਼ਪ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਸੋਡੀਅਮ",
+    "ਆਇਓਡੀਨ",
+    "ਬ੍ਰੋਮੀਨ",
+    "ਪਾਰਾ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਪਰਾਬੈਂਗਣੀ ਪ੍ਰਕਾਸ਼ ਨਿਕਲਦਾ ਹੈ, ਜਿਸ ਨੂੰ ਫਾਸਫਰ ਦੀ ਪਰਤ ਦਿਸਦੇ ਪ੍ਰਕਾਸ਼ ਵਿੱਚ ਬਦਲਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-036-REV-028": {
+  "en": {
+   "stem": "Why is helium preferred to hydrogen for filling balloons?",
+   "options": [
+    "It is lighter than hydrogen",
+    "It has a bright colour",
+    "It is heavier than air",
+    "It does not catch fire"
+   ],
+   "explanation": "Hydrogen is lighter but burns explosively."
+  },
+  "hi": {
+   "stem": "गुब्बारों में हाइड्रोजन की जगह हीलियम भरना क्यों बेहतर है?",
+   "options": [
+    "यह हाइड्रोजन से हल्की है",
+    "इसका रंग चमकीला है",
+    "यह वायु से भारी है",
+    "यह आग नहीं पकड़ती"
+   ],
+   "explanation": "हाइड्रोजन हल्की है, पर विस्फोट के साथ जलती है।"
+  },
+  "pa": {
+   "stem": "ਗੁਬਾਰਿਆਂ ਵਿੱਚ ਹਾਈਡ੍ਰੋਜਨ ਦੀ ਥਾਂ ਹੀਲੀਅਮ ਭਰਨਾ ਕਿਉਂ ਚੰਗਾ ਹੈ?",
+   "options": [
+    "ਇਹ ਹਾਈਡ੍ਰੋਜਨ ਤੋਂ ਹਲਕੀ ਹੈ",
+    "ਇਸ ਦਾ ਰੰਗ ਗੂੜ੍ਹਾ ਹੈ",
+    "ਇਹ ਹਵਾ ਤੋਂ ਭਾਰੀ ਹੈ",
+    "ਇਹ ਅੱਗ ਨਹੀਂ ਫੜਦੀ"
+   ],
+   "explanation": "ਹਾਈਡ੍ਰੋਜਨ ਹਲਕੀ ਹੈ, ਪਰ ਧਮਾਕੇ ਨਾਲ ਬਲਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-036-REV-030": {
+  "en": {
+   "stem": "Traditional photochromic glasses darken in sunlight because they contain",
+   "options": [
+    "sodium chloride",
+    "silver chloride",
+    "iron oxide",
+    "calcium oxide"
+   ],
+   "explanation": "Light separates tiny silver particles, which join back in the shade."
+  },
+  "hi": {
+   "stem": "पारंपरिक फोटोक्रोमिक चश्मे धूप में किसके कारण गहरे हो जाते हैं?",
+   "options": [
+    "सोडियम क्लोराइड",
+    "सिल्वर क्लोराइड",
+    "आयरन ऑक्साइड",
+    "कैल्शियम ऑक्साइड"
+   ],
+   "explanation": "प्रकाश से चाँदी के सूक्ष्म कण अलग होते हैं, जो छाया में फिर मिल जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਰਵਾਇਤੀ ਫੋਟੋਕ੍ਰੋਮਿਕ ਐਨਕਾਂ ਧੁੱਪ ਵਿੱਚ ਕਿਸ ਕਰਕੇ ਗੂੜ੍ਹੀਆਂ ਹੋ ਜਾਂਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਸੋਡੀਅਮ ਕਲੋਰਾਈਡ",
+    "ਸਿਲਵਰ ਕਲੋਰਾਈਡ",
+    "ਆਇਰਨ ਆਕਸਾਈਡ",
+    "ਕੈਲਸ਼ੀਅਮ ਆਕਸਾਈਡ"
+   ],
+   "explanation": "ਪ੍ਰਕਾਸ਼ ਨਾਲ ਚਾਂਦੀ ਦੇ ਬਰੀਕ ਕਣ ਵੱਖ ਹੁੰਦੇ ਹਨ, ਜੋ ਛਾਂ ਵਿੱਚ ਫਿਰ ਮਿਲ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-036-REV-035": {
+  "en": {
+   "stem": "Why should water not be poured on burning oil?",
+   "options": [
+    "Water is itself a fuel",
+    "Water cannot cool oil",
+    "Oil floats on water and the fire spreads",
+    "Oil dissolves in water"
+   ],
+   "explanation": "Cover the fire to cut off air, or use a foam or powder extinguisher."
+  },
+  "hi": {
+   "stem": "जलते तेल पर पानी क्यों नहीं डालना चाहिए?",
+   "options": [
+    "पानी स्वयं ईंधन है",
+    "पानी तेल को ठंडा नहीं कर सकता",
+    "तेल पानी पर तैरता है और आग फैलती है",
+    "तेल पानी में घुल जाता है"
+   ],
+   "explanation": "आग को ढककर वायु रोकें या फोम अथवा पाउडर वाले अग्निशामक का प्रयोग करें।"
+  },
+  "pa": {
+   "stem": "ਬਲਦੇ ਤੇਲ ਉੱਤੇ ਪਾਣੀ ਕਿਉਂ ਨਹੀਂ ਪਾਉਣਾ ਚਾਹੀਦਾ?",
+   "options": [
+    "ਪਾਣੀ ਆਪ ਬਾਲਣ ਹੈ",
+    "ਪਾਣੀ ਤੇਲ ਨੂੰ ਠੰਢਾ ਨਹੀਂ ਕਰ ਸਕਦਾ",
+    "ਤੇਲ ਪਾਣੀ ਉੱਤੇ ਤੈਰਦਾ ਹੈ ਅਤੇ ਅੱਗ ਫੈਲਦੀ ਹੈ",
+    "ਤੇਲ ਪਾਣੀ ਵਿੱਚ ਘੁਲ ਜਾਂਦਾ ਹੈ"
+   ],
+   "explanation": "ਅੱਗ ਨੂੰ ਢੱਕ ਕੇ ਹਵਾ ਰੋਕੋ ਜਾਂ ਝੱਗ ਜਾਂ ਪਾਊਡਰ ਵਾਲਾ ਅੱਗ ਬੁਝਾਊ ਯੰਤਰ ਵਰਤੋ।"
+  }
+ },
+ "SCI-CP-036-REV-036": {
+  "en": {
+   "stem": "Cutting an onion brings tears because it releases a compound of",
+   "options": [
+    "chlorine",
+    "nitrogen",
+    "phosphorus",
+    "sulphur"
+   ],
+   "explanation": "The gas forms a weak acid in the moisture of the eyes. Chilling the onion reduces it."
+  },
+  "hi": {
+   "stem": "प्याज काटने पर आँसू किसके यौगिक के निकलने से आते हैं?",
+   "options": [
+    "क्लोरीन",
+    "नाइट्रोजन",
+    "फॉस्फोरस",
+    "गंधक"
+   ],
+   "explanation": "यह गैस आँखों की नमी में हल्का अम्ल बनाती है। प्याज ठंडा करने से यह कम होता है।"
+  },
+  "pa": {
+   "stem": "ਗੰਢਾ (ਪਿਆਜ਼) ਕੱਟਣ ਉੱਤੇ ਹੰਝੂ ਕਿਸ ਦੇ ਯੋਗਿਕ ਦੇ ਨਿਕਲਣ ਨਾਲ ਆਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਕਲੋਰੀਨ",
+    "ਨਾਈਟ੍ਰੋਜਨ",
+    "ਫਾਸਫੋਰਸ",
+    "ਗੰਧਕ"
+   ],
+   "explanation": "ਇਹ ਗੈਸ ਅੱਖਾਂ ਦੀ ਨਮੀ ਵਿੱਚ ਹਲਕਾ ਤੇਜ਼ਾਬ ਬਣਾਉਂਦੀ ਹੈ। ਗੰਢਾ ਠੰਢਾ ਕਰਨ ਨਾਲ ਇਹ ਘਟਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-036-REV-042": {
+  "en": {
+   "stem": "The light of a firefly is produced by the substance",
+   "options": [
+    "phosphorus",
+    "luciferin",
+    "radium",
+    "melanin"
+   ],
+   "explanation": "It reacts with oxygen, helped by the enzyme luciferase, and gives almost no heat."
+  },
+  "hi": {
+   "stem": "जुगनू का प्रकाश किस पदार्थ से उत्पन्न होता है?",
+   "options": [
+    "फॉस्फोरस",
+    "ल्यूसिफेरिन",
+    "रेडियम",
+    "मेलानिन"
+   ],
+   "explanation": "यह ल्यूसिफेरेज एंजाइम की सहायता से ऑक्सीजन से अभिक्रिया करता है और लगभग ऊष्मा नहीं देता।"
+  },
+  "pa": {
+   "stem": "ਜੁਗਨੂੰ ਦਾ ਪ੍ਰਕਾਸ਼ ਕਿਸ ਪਦਾਰਥ ਤੋਂ ਪੈਦਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਫਾਸਫੋਰਸ",
+    "ਲੂਸੀਫੈਰਿਨ",
+    "ਰੇਡੀਅਮ",
+    "ਮੇਲਾਨਿਨ"
+   ],
+   "explanation": "ਇਹ ਲੂਸੀਫੈਰੇਜ਼ ਐਂਜ਼ਾਈਮ ਦੀ ਮਦਦ ਨਾਲ ਆਕਸੀਜਨ ਨਾਲ ਕਿਰਿਆ ਕਰਦਾ ਹੈ ਅਤੇ ਲਗਭਗ ਕੋਈ ਤਾਪ ਨਹੀਂ ਦਿੰਦਾ।"
+  }
+ },
+ "SCI-CP-036-REV-045": {
+  "en": {
+   "stem": "Which strong fibre is used in bulletproof jackets?",
+   "options": [
+    "Kevlar",
+    "Rayon",
+    "Cotton",
+    "Wool"
+   ],
+   "explanation": "It is much stronger than steel of the same weight."
+  },
+  "hi": {
+   "stem": "बुलेटप्रूफ जैकेट में कौन-सा मजबूत रेशा प्रयुक्त होता है?",
+   "options": [
+    "केवलार",
+    "रेयॉन",
+    "कपास",
+    "ऊन"
+   ],
+   "explanation": "यह समान भार के इस्पात से बहुत अधिक मजबूत होता है।"
+  },
+  "pa": {
+   "stem": "ਬੁਲੇਟਪਰੂਫ ਜੈਕਟ ਵਿੱਚ ਕਿਹੜਾ ਮਜ਼ਬੂਤ ਰੇਸ਼ਾ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਕੈਵਲਾਰ",
+    "ਰੇਆਨ",
+    "ਸੂਤ",
+    "ਉੱਨ"
+   ],
+   "explanation": "ਇਹ ਓਨੇ ਹੀ ਭਾਰ ਦੇ ਸਟੀਲ ਨਾਲੋਂ ਬਹੁਤ ਵੱਧ ਮਜ਼ਬੂਤ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-036-REV-048": {
+  "en": {
+   "stem": "An RO water purifier removes dissolved salts by",
+   "options": [
+    "boiling",
+    "chlorination",
+    "sedimentation",
+    "reverse osmosis"
+   ],
+   "explanation": "Pressure pushes water through a semipermeable membrane."
+  },
+  "hi": {
+   "stem": "RO जल शोधक घुले लवणों को किस विधि से हटाता है?",
+   "options": [
+    "उबालना",
+    "क्लोरीनीकरण",
+    "अवसादन",
+    "उत्क्रम परासरण"
+   ],
+   "explanation": "दाब जल को अर्धपारगम्य झिल्ली से पार कराता है।"
+  },
+  "pa": {
+   "stem": "RO ਪਾਣੀ ਸ਼ੁੱਧ ਕਰਨ ਵਾਲਾ ਯੰਤਰ ਘੁਲੇ ਲੂਣਾਂ ਨੂੰ ਕਿਸ ਵਿਧੀ ਨਾਲ ਹਟਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਉਬਾਲਣਾ",
+    "ਕਲੋਰੀਨੀਕਰਨ",
+    "ਤਲਛੱਟੀਕਰਨ",
+    "ਉਲਟ ਪਰਾਸਰਨ (ਰਿਵਰਸ ਓਸਮੋਸਿਸ)"
+   ],
+   "explanation": "ਦਬਾਅ ਪਾਣੀ ਨੂੰ ਅਰਧ-ਪਾਰਗਮਯ ਝਿੱਲੀ ਵਿੱਚੋਂ ਲੰਘਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-036-REV-053": {
+  "en": {
+   "stem": "Mica is used in electric irons because it is",
+   "options": [
+    "a good insulator that allows heat to pass",
+    "a good conductor of electricity",
+    "a magnetic material",
+    "a cheap fuel"
+   ],
+   "explanation": "It keeps the heating element from touching the metal base electrically."
+  },
+  "hi": {
+   "stem": "विद्युत इस्तरी में अभ्रक का उपयोग क्यों होता है?",
+   "options": [
+    "यह विद्युतरोधी है, पर ऊष्मा जाने देता है",
+    "यह विद्युत का अच्छा चालक है",
+    "यह चुंबकीय पदार्थ है",
+    "यह सस्ता ईंधन है"
+   ],
+   "explanation": "यह तापन अवयव को धातु के आधार से विद्युत रूप से अलग रखता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਜਲੀ ਦੀ ਪ੍ਰੈੱਸ ਵਿੱਚ ਅਬਰਕ ਕਿਉਂ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਇਹ ਬਿਜਲੀ ਰੋਕਦਾ ਹੈ, ਪਰ ਤਾਪ ਲੰਘਣ ਦਿੰਦਾ ਹੈ",
+    "ਇਹ ਬਿਜਲੀ ਦਾ ਚੰਗਾ ਚਾਲਕ ਹੈ",
+    "ਇਹ ਚੁੰਬਕੀ ਪਦਾਰਥ ਹੈ",
+    "ਇਹ ਸਸਤਾ ਬਾਲਣ ਹੈ"
+   ],
+   "explanation": "ਇਹ ਗਰਮ ਹੋਣ ਵਾਲੀ ਤਾਰ ਨੂੰ ਧਾਤ ਦੇ ਤਲੇ ਤੋਂ ਬਿਜਲਈ ਤੌਰ ਉੱਤੇ ਵੱਖ ਰੱਖਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-037-REV-006": {
+  "en": {
+   "stem": "The Chandrasekhar limit, about 1.4 times the Sun's mass, is the maximum mass of a",
+   "options": [
+    "planet",
+    "white dwarf",
+    "comet",
+    "neutron star"
+   ],
+   "explanation": "Subrahmanyan Chandrasekhar shared the 1983 Nobel Prize in Physics."
+  },
+  "hi": {
+   "stem": "चंद्रशेखर सीमा, सूर्य के द्रव्यमान की लगभग 1.4 गुनी, किसका अधिकतम द्रव्यमान है?",
+   "options": [
+    "ग्रह",
+    "श्वेत वामन तारा",
+    "धूमकेतु",
+    "न्यूट्रॉन तारा"
+   ],
+   "explanation": "सुब्रह्मण्यम चंद्रशेखर को 1983 का भौतिकी नोबेल पुरस्कार साझा रूप से मिला।"
+  },
+  "pa": {
+   "stem": "ਚੰਦਰਸ਼ੇਖਰ ਸੀਮਾ, ਸੂਰਜ ਦੇ ਪੁੰਜ ਦੀ ਲਗਭਗ 1.4 ਗੁਣਾ, ਕਿਸ ਦਾ ਵੱਧ ਤੋਂ ਵੱਧ ਪੁੰਜ ਹੈ?",
+   "options": [
+    "ਗ੍ਰਹਿ",
+    "ਚਿੱਟਾ ਬੌਣਾ ਤਾਰਾ",
+    "ਪੂਛਲ ਤਾਰਾ",
+    "ਨਿਊਟ੍ਰਾਨ ਤਾਰਾ"
+   ],
+   "explanation": "ਸੁਬਰਾਮਨੀਅਮ ਚੰਦਰਸ਼ੇਖਰ ਨੂੰ 1983 ਦਾ ਭੌਤਿਕ ਵਿਗਿਆਨ ਨੋਬਲ ਪੁਰਸਕਾਰ ਸਾਂਝੇ ਤੌਰ ਉੱਤੇ ਮਿਲਿਆ।"
+  }
+ },
+ "SCI-CP-037-REV-012": {
+  "en": {
+   "stem": "Har Gobind Khorana shared the 1968 Nobel Prize for work on the",
+   "options": [
+    "Raman effect",
+    "structure of the atom",
+    "blood groups",
+    "genetic code"
+   ],
+   "explanation": "He was born in Raipur village in Multan, undivided Punjab."
+  },
+  "hi": {
+   "stem": "हरगोबिंद खुराना को 1968 का नोबेल पुरस्कार किस कार्य के लिए साझा रूप से मिला?",
+   "options": [
+    "रमन प्रभाव",
+    "परमाणु की संरचना",
+    "रक्त समूह",
+    "आनुवंशिक कूट"
+   ],
+   "explanation": "उनका जन्म अविभाजित पंजाब के मुल्तान के रायपुर गाँव में हुआ।"
+  },
+  "pa": {
+   "stem": "ਹਰਗੋਬਿੰਦ ਖੁਰਾਨਾ ਨੂੰ 1968 ਦਾ ਨੋਬਲ ਪੁਰਸਕਾਰ ਕਿਸ ਕੰਮ ਲਈ ਸਾਂਝੇ ਤੌਰ ਉੱਤੇ ਮਿਲਿਆ?",
+   "options": [
+    "ਰਮਨ ਪ੍ਰਭਾਵ",
+    "ਪਰਮਾਣੂ ਦੀ ਬਣਤਰ",
+    "ਖ਼ੂਨ ਸਮੂਹ",
+    "ਜੈਨੇਟਿਕ ਕੋਡ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਦਾ ਜਨਮ ਅਣਵੰਡੇ ਪੰਜਾਬ ਦੇ ਮੁਲਤਾਨ ਦੇ ਪਿੰਡ ਰਾਏਪੁਰ ਵਿੱਚ ਹੋਇਆ।"
+  }
+ },
+ "SCI-CP-037-REV-018": {
+  "en": {
+   "stem": "Who discovered the positron?",
+   "options": [
+    "James Chadwick",
+    "Carl Anderson",
+    "J. J. Thomson",
+    "Ernest Rutherford"
+   ],
+   "explanation": "He found it in 1932. It is the positively charged twin of the electron."
+  },
+  "hi": {
+   "stem": "पॉज़िट्रॉन की खोज किसने की?",
+   "options": [
+    "जेम्स चैडविक",
+    "कार्ल एंडरसन",
+    "जे. जे. थॉमसन",
+    "अर्नेस्ट रदरफोर्ड"
+   ],
+   "explanation": "उन्होंने इसे 1932 में खोजा। यह इलेक्ट्रॉन का धन आवेशित प्रतिकण है।"
+  },
+  "pa": {
+   "stem": "ਪੋਜ਼ਿਟ੍ਰਾਨ ਦੀ ਖੋਜ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਜੇਮਜ਼ ਚੈਡਵਿਕ",
+    "ਕਾਰਲ ਐਂਡਰਸਨ",
+    "ਜੇ. ਜੇ. ਥਾਮਸਨ",
+    "ਅਰਨੈਸਟ ਰਦਰਫੋਰਡ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਇਹ 1932 ਵਿੱਚ ਖੋਜਿਆ। ਇਹ ਇਲੈਕਟ੍ਰਾਨ ਦਾ ਧਨ ਚਾਰਜ ਵਾਲਾ ਜੋੜੀਦਾਰ ਕਣ ਹੈ।"
+  }
+ },
+ "SCI-CP-037-REV-030": {
+  "en": {
+   "stem": "Who developed the first successful injectable polio vaccine?",
+   "options": [
+    "Albert Sabin",
+    "Jonas Salk",
+    "Edward Jenner",
+    "Louis Pasteur"
+   ],
+   "explanation": "It came into use in 1955. Albert Sabin developed the oral drops."
+  },
+  "hi": {
+   "stem": "पहला सफल इंजेक्शन वाला पोलियो टीका किसने बनाया?",
+   "options": [
+    "अल्बर्ट सेबिन",
+    "जोनास साल्क",
+    "एडवर्ड जेनर",
+    "लुई पाश्चर"
+   ],
+   "explanation": "यह 1955 में प्रयोग में आया। अल्बर्ट सेबिन ने पिलाने वाली बूँदें बनाईं।"
+  },
+  "pa": {
+   "stem": "ਪਹਿਲਾ ਸਫਲ ਸੂਈ ਵਾਲਾ ਪੋਲੀਓ ਟੀਕਾ ਕਿਸ ਨੇ ਬਣਾਇਆ?",
+   "options": [
+    "ਐਲਬਰਟ ਸੇਬਿਨ",
+    "ਜੋਨਾਸ ਸਾਲਕ",
+    "ਐਡਵਰਡ ਜੈਨਰ",
+    "ਲੂਈ ਪਾਸਚਰ"
+   ],
+   "explanation": "ਇਹ 1955 ਵਿੱਚ ਵਰਤੋਂ ਵਿੱਚ ਆਇਆ। ਐਲਬਰਟ ਸੇਬਿਨ ਨੇ ਪਿਲਾਉਣ ਵਾਲੀਆਂ ਬੂੰਦਾਂ ਬਣਾਈਆਂ।"
+  }
+ },
+ "SCI-CP-037-REV-036": {
+  "en": {
+   "stem": "Who founded homoeopathy?",
+   "options": [
+    "Hippocrates",
+    "William Harvey",
+    "Joseph Lister",
+    "Samuel Hahnemann"
+   ],
+   "explanation": "He was a German physician. World Homoeopathy Day falls on his birthday, 10 April."
+  },
+  "hi": {
+   "stem": "होम्योपैथी के जनक कौन हैं?",
+   "options": [
+    "हिप्पोक्रेट्स",
+    "विलियम हार्वे",
+    "जोसेफ लिस्टर",
+    "सैमुअल हैनिमैन"
+   ],
+   "explanation": "वे जर्मन चिकित्सक थे। उनके जन्मदिन 10 अप्रैल को विश्व होम्योपैथी दिवस होता है।"
+  },
+  "pa": {
+   "stem": "ਹੋਮਿਓਪੈਥੀ ਦਾ ਮੋਢੀ ਕੌਣ ਹੈ?",
+   "options": [
+    "ਹਿੱਪੋਕ੍ਰੇਟਸ",
+    "ਵਿਲੀਅਮ ਹਾਰਵੇ",
+    "ਜੋਸਫ਼ ਲਿਸਟਰ",
+    "ਸੈਮੂਅਲ ਹੈਨੀਮੈਨ"
+   ],
+   "explanation": "ਉਹ ਜਰਮਨ ਡਾਕਟਰ ਸਨ। ਉਨ੍ਹਾਂ ਦੇ ਜਨਮ ਦਿਨ 10 ਅਪ੍ਰੈਲ ਨੂੰ ਵਿਸ਼ਵ ਹੋਮਿਓਪੈਥੀ ਦਿਵਸ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-037-REV-042": {
+  "en": {
+   "stem": "Who pioneered practical radar in Britain in 1935?",
+   "options": [
+    "Guglielmo Marconi",
+    "Robert Watson-Watt",
+    "John Logie Baird",
+    "Frank Whittle"
+   ],
+   "explanation": "Radar stands for radio detection and ranging. Frank Whittle developed the jet engine."
+  },
+  "hi": {
+   "stem": "1935 में ब्रिटेन में व्यावहारिक रडार का विकास किसने किया?",
+   "options": [
+    "गुग्लिएल्मो मार्कोनी",
+    "रॉबर्ट वॉटसन-वाट",
+    "जॉन लोगी बेयर्ड",
+    "फ्रैंक व्हिटल"
+   ],
+   "explanation": "रडार का पूरा नाम रेडियो डिटेक्शन एंड रेंजिंग है। फ्रैंक व्हिटल ने जेट इंजन विकसित किया।"
+  },
+  "pa": {
+   "stem": "1935 ਵਿੱਚ ਬਰਤਾਨੀਆ ਵਿੱਚ ਵਿਹਾਰਕ ਰਡਾਰ ਕਿਸ ਨੇ ਤਿਆਰ ਕੀਤਾ?",
+   "options": [
+    "ਗੁਗਲੀਏਲਮੋ ਮਾਰਕੋਨੀ",
+    "ਰਾਬਰਟ ਵਾਟਸਨ-ਵਾਟ",
+    "ਜੌਨ ਲੋਗੀ ਬੇਅਰਡ",
+    "ਫਰੈਂਕ ਵ੍ਹਿਟਲ"
+   ],
+   "explanation": "ਰਡਾਰ ਦਾ ਪੂਰਾ ਨਾਂ ਰੇਡੀਓ ਡਿਟੈਕਸ਼ਨ ਐਂਡ ਰੇਂਜਿੰਗ ਹੈ। ਫਰੈਂਕ ਵ੍ਹਿਟਲ ਨੇ ਜੈੱਟ ਇੰਜਣ ਬਣਾਇਆ।"
+  }
+ },
+ "SCI-CP-037-REV-048": {
+  "en": {
+   "stem": "Who invented the miner's safety lamp?",
+   "options": [
+    "Thomas Edison",
+    "James Watt",
+    "Alfred Nobel",
+    "Humphry Davy"
+   ],
+   "explanation": "Its wire gauze keeps the flame from igniting methane in the mine."
+  },
+  "hi": {
+   "stem": "खान श्रमिकों के सुरक्षा दीप का आविष्कार किसने किया?",
+   "options": [
+    "थॉमस एडिसन",
+    "जेम्स वाट",
+    "अल्फ्रेड नोबेल",
+    "हम्फ्री डेवी"
+   ],
+   "explanation": "इसकी तार जाली लौ से खान की मीथेन को जलने नहीं देती।"
+  },
+  "pa": {
+   "stem": "ਖਾਣ ਮਜ਼ਦੂਰਾਂ ਦੇ ਸੁਰੱਖਿਆ ਲੈਂਪ ਦੀ ਕਾਢ ਕਿਸ ਨੇ ਕੱਢੀ?",
+   "options": [
+    "ਥਾਮਸ ਐਡਿਸਨ",
+    "ਜੇਮਜ਼ ਵਾਟ",
+    "ਅਲਫ੍ਰੈਡ ਨੋਬਲ",
+    "ਹੰਫਰੀ ਡੇਵੀ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਤਾਰ ਦੀ ਜਾਲੀ ਲਾਟ ਨਾਲ ਖਾਣ ਦੀ ਮੀਥੇਨ ਨੂੰ ਬਲਣ ਨਹੀਂ ਦਿੰਦੀ।"
+  }
+ },
+ "SCI-CP-037-REV-053": {
+  "en": {
+   "stem": "Who is called the father of India's nuclear programme?",
+   "options": [
+    "Homi J. Bhabha",
+    "Vikram Sarabhai",
+    "A. P. J. Abdul Kalam",
+    "C. V. Raman"
+   ],
+   "explanation": "Vikram Sarabhai is called the father of the Indian space programme."
+  },
+  "hi": {
+   "stem": "भारत के परमाणु कार्यक्रम का जनक किसे कहते हैं?",
+   "options": [
+    "होमी जे. भाभा",
+    "विक्रम साराभाई",
+    "ए. पी. जे. अब्दुल कलाम",
+    "सी. वी. रमन"
+   ],
+   "explanation": "विक्रम साराभाई को भारतीय अंतरिक्ष कार्यक्रम का जनक कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਪਰਮਾਣੂ ਪ੍ਰੋਗਰਾਮ ਦਾ ਪਿਤਾ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਹੋਮੀ ਜੇ. ਭਾਭਾ",
+    "ਵਿਕਰਮ ਸਾਰਾਭਾਈ",
+    "ਏ. ਪੀ. ਜੇ. ਅਬਦੁਲ ਕਲਾਮ",
+    "ਸੀ. ਵੀ. ਰਮਨ"
+   ],
+   "explanation": "ਵਿਕਰਮ ਸਾਰਾਭਾਈ ਨੂੰ ਭਾਰਤੀ ਪੁਲਾੜ ਪ੍ਰੋਗਰਾਮ ਦਾ ਪਿਤਾ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-037-REV-054": {
+  "en": {
+   "stem": "Birbal Sahni is known for his study of",
+   "options": [
+    "stars",
+    "fossil plants",
+    "birds",
+    "blood groups"
+   ],
+   "explanation": "The palaeosciences institute named after him is in Lucknow. He was born in Bhera, Punjab."
+  },
+  "hi": {
+   "stem": "बीरबल साहनी किसके अध्ययन के लिए प्रसिद्ध हैं?",
+   "options": [
+    "तारे",
+    "जीवाश्म पौधे",
+    "पक्षी",
+    "रक्त समूह"
+   ],
+   "explanation": "उनके नाम का पुराविज्ञान संस्थान लखनऊ में है। उनका जन्म पंजाब के भेरा में हुआ।"
+  },
+  "pa": {
+   "stem": "ਬੀਰਬਲ ਸਾਹਨੀ ਕਿਸ ਦੇ ਅਧਿਐਨ ਲਈ ਪ੍ਰਸਿੱਧ ਹਨ?",
+   "options": [
+    "ਤਾਰੇ",
+    "ਜੀਵਾਸ਼ਮ ਪੌਦੇ",
+    "ਪੰਛੀ",
+    "ਖ਼ੂਨ ਸਮੂਹ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਦੇ ਨਾਂ ਵਾਲੀ ਪੁਰਾ-ਵਿਗਿਆਨ ਸੰਸਥਾ ਲਖਨਊ ਵਿੱਚ ਹੈ। ਉਨ੍ਹਾਂ ਦਾ ਜਨਮ ਪੰਜਾਬ ਦੇ ਭੇਰਾ ਵਿੱਚ ਹੋਇਆ।"
+  }
+ },
+ "SCI-CP-037-REV-055": {
+  "en": {
+   "stem": "Who made the first commercially successful electric bulb?",
+   "options": [
+    "Nikola Tesla",
+    "James Watt",
+    "Thomas Edison",
+    "Michael Faraday"
+   ],
+   "explanation": "He showed it in 1879. James Watt is known for the improved steam engine."
+  },
+  "hi": {
+   "stem": "पहला व्यावसायिक रूप से सफल विद्युत बल्ब किसने बनाया?",
+   "options": [
+    "निकोला टेस्ला",
+    "जेम्स वाट",
+    "थॉमस एडिसन",
+    "माइकल फैराडे"
+   ],
+   "explanation": "उन्होंने इसे 1879 में दिखाया। जेम्स वाट उन्नत भाप इंजन के लिए प्रसिद्ध हैं।"
+  },
+  "pa": {
+   "stem": "ਪਹਿਲਾ ਵਪਾਰਕ ਤੌਰ ਉੱਤੇ ਸਫਲ ਬਿਜਲੀ ਦਾ ਬਲਬ ਕਿਸ ਨੇ ਬਣਾਇਆ?",
+   "options": [
+    "ਨਿਕੋਲਾ ਟੈਸਲਾ",
+    "ਜੇਮਜ਼ ਵਾਟ",
+    "ਥਾਮਸ ਐਡਿਸਨ",
+    "ਮਾਈਕਲ ਫੈਰਾਡੇ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਇਹ 1879 ਵਿੱਚ ਵਿਖਾਇਆ। ਜੇਮਜ਼ ਵਾਟ ਸੁਧਰੇ ਭਾਫ਼ ਇੰਜਣ ਲਈ ਪ੍ਰਸਿੱਧ ਹਨ।"
+  }
+ },
+ "SCI-CP-037-REV-056": {
+  "en": {
+   "stem": "Which scientist is credited with publishing the discovery of oxygen first?",
+   "options": [
+    "Henry Cavendish",
+    "John Dalton",
+    "Humphry Davy",
+    "Joseph Priestley"
+   ],
+   "explanation": "He made it in 1774. Carl Scheele had found it independently, and Lavoisier gave it its name."
+  },
+  "hi": {
+   "stem": "ऑक्सीजन की खोज सबसे पहले प्रकाशित करने का श्रेय किसे है?",
+   "options": [
+    "हेनरी कैवेंडिश",
+    "जॉन डाल्टन",
+    "हम्फ्री डेवी",
+    "जोसेफ प्रीस्टले"
+   ],
+   "explanation": "उन्होंने इसे 1774 में बनाया। कार्ल शीले ने भी इसे स्वतंत्र रूप से खोजा था और नाम लैवॉज़िए ने दिया।"
+  },
+  "pa": {
+   "stem": "ਆਕਸੀਜਨ ਦੀ ਖੋਜ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਛਾਪਣ ਦਾ ਸਿਹਰਾ ਕਿਸ ਨੂੰ ਹੈ?",
+   "options": [
+    "ਹੈਨਰੀ ਕੈਵੈਂਡਿਸ਼",
+    "ਜੌਨ ਡਾਲਟਨ",
+    "ਹੰਫਰੀ ਡੇਵੀ",
+    "ਜੋਸਫ਼ ਪ੍ਰੀਸਟਲੇ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਇਹ 1774 ਵਿੱਚ ਬਣਾਈ। ਕਾਰਲ ਸ਼ੀਲੇ ਨੇ ਵੀ ਇਹ ਵੱਖਰੇ ਤੌਰ ਉੱਤੇ ਖੋਜੀ ਸੀ ਅਤੇ ਨਾਂ ਲਾਵੋਜ਼ੀਏ ਨੇ ਦਿੱਤਾ।"
+  }
+ },
+ "SCI-CP-037-REV-057": {
+  "en": {
+   "stem": "Who discovered hydrogen?",
+   "options": [
+    "Henry Cavendish",
+    "Joseph Priestley",
+    "Antoine Lavoisier",
+    "Robert Boyle"
+   ],
+   "explanation": "He described it as 'inflammable air' in 1766."
+  },
+  "hi": {
+   "stem": "हाइड्रोजन की खोज किसने की?",
+   "options": [
+    "हेनरी कैवेंडिश",
+    "जोसेफ प्रीस्टले",
+    "एंटोनी लैवॉज़िए",
+    "रॉबर्ट बॉयल"
+   ],
+   "explanation": "उन्होंने 1766 में इसे 'ज्वलनशील वायु' कहा।"
+  },
+  "pa": {
+   "stem": "ਹਾਈਡ੍ਰੋਜਨ ਦੀ ਖੋਜ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਹੈਨਰੀ ਕੈਵੈਂਡਿਸ਼",
+    "ਜੋਸਫ਼ ਪ੍ਰੀਸਟਲੇ",
+    "ਐਂਤੋਨੀ ਲਾਵੋਜ਼ੀਏ",
+    "ਰਾਬਰਟ ਬੌਇਲ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ 1766 ਵਿੱਚ ਇਸ ਨੂੰ 'ਬਲਣ ਵਾਲੀ ਹਵਾ' ਕਿਹਾ।"
+  }
+ },
+ "SCI-CP-037-REV-058": {
+  "en": {
+   "stem": "Who invented the stethoscope?",
+   "options": [
+    "William Harvey",
+    "René Laennec",
+    "Alexander Fleming",
+    "Willem Einthoven"
+   ],
+   "explanation": "He made it in 1816. Einthoven developed the ECG machine."
+  },
+  "hi": {
+   "stem": "स्टेथोस्कोप का आविष्कार किसने किया?",
+   "options": [
+    "विलियम हार्वे",
+    "रेने लैनेक",
+    "अलेक्जेंडर फ्लेमिंग",
+    "विलेम आइंथोवेन"
+   ],
+   "explanation": "उन्होंने इसे 1816 में बनाया। आइंथोवेन ने ECG यंत्र विकसित किया।"
+  },
+  "pa": {
+   "stem": "ਸਟੈਥੋਸਕੋਪ ਦੀ ਕਾਢ ਕਿਸ ਨੇ ਕੱਢੀ?",
+   "options": [
+    "ਵਿਲੀਅਮ ਹਾਰਵੇ",
+    "ਰੇਨੇ ਲੈਨੈੱਕ",
+    "ਅਲੈਕਜ਼ੈਂਡਰ ਫਲੇਮਿੰਗ",
+    "ਵਿਲਮ ਆਈਂਥੋਵਨ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਇਹ 1816 ਵਿੱਚ ਬਣਾਇਆ। ਆਈਂਥੋਵਨ ਨੇ ECG ਮਸ਼ੀਨ ਤਿਆਰ ਕੀਤੀ।"
+  }
+ },
+ "SCI-CP-037-REV-059": {
+  "en": {
+   "stem": "Who introduced antiseptic surgery using carbolic acid?",
+   "options": [
+    "Louis Pasteur",
+    "Robert Koch",
+    "Joseph Lister",
+    "Ronald Ross"
+   ],
+   "explanation": "He used it in 1867 to kill germs on wounds and instruments."
+  },
+  "hi": {
+   "stem": "कार्बोलिक अम्ल से रोगाणुरोधी शल्य चिकित्सा किसने शुरू की?",
+   "options": [
+    "लुई पाश्चर",
+    "रॉबर्ट कॉख",
+    "जोसेफ लिस्टर",
+    "रोनाल्ड रॉस"
+   ],
+   "explanation": "उन्होंने 1867 में घावों और उपकरणों के रोगाणु मारने के लिए इसका उपयोग किया।"
+  },
+  "pa": {
+   "stem": "ਕਾਰਬੋਲਿਕ ਤੇਜ਼ਾਬ ਨਾਲ ਰੋਗਾਣੂ-ਰਹਿਤ ਅਪਰੇਸ਼ਨ ਕਿਸ ਨੇ ਸ਼ੁਰੂ ਕੀਤੇ?",
+   "options": [
+    "ਲੂਈ ਪਾਸਚਰ",
+    "ਰਾਬਰਟ ਕੋਖ",
+    "ਜੋਸਫ਼ ਲਿਸਟਰ",
+    "ਰੋਨਾਲਡ ਰੌਸ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ 1867 ਵਿੱਚ ਜ਼ਖ਼ਮਾਂ ਅਤੇ ਸੰਦਾਂ ਦੇ ਰੋਗਾਣੂ ਮਾਰਨ ਲਈ ਇਹ ਵਰਤਿਆ।"
+  }
+ },
+ "SCI-CP-037-REV-060": {
+  "en": {
+   "stem": "Who won the Nobel Prize for showing that mosquitoes carry malaria?",
+   "options": [
+    "Robert Koch",
+    "Alexander Fleming",
+    "Karl Landsteiner",
+    "Ronald Ross"
+   ],
+   "explanation": "He made the discovery in Secunderabad, India, in 1897 and won the prize in 1902."
+  },
+  "hi": {
+   "stem": "मच्छर मलेरिया फैलाते हैं, यह सिद्ध करने पर नोबेल पुरस्कार किसे मिला?",
+   "options": [
+    "रॉबर्ट कॉख",
+    "अलेक्जेंडर फ्लेमिंग",
+    "कार्ल लैंडस्टीनर",
+    "रोनाल्ड रॉस"
+   ],
+   "explanation": "उन्होंने यह खोज 1897 में सिकंदराबाद, भारत में की और 1902 में पुरस्कार पाया।"
+  },
+  "pa": {
+   "stem": "ਮੱਛਰ ਮਲੇਰੀਆ ਫੈਲਾਉਂਦੇ ਹਨ, ਇਹ ਸਾਬਤ ਕਰਨ ਉੱਤੇ ਨੋਬਲ ਪੁਰਸਕਾਰ ਕਿਸ ਨੂੰ ਮਿਲਿਆ?",
+   "options": [
+    "ਰਾਬਰਟ ਕੋਖ",
+    "ਅਲੈਕਜ਼ੈਂਡਰ ਫਲੇਮਿੰਗ",
+    "ਕਾਰਲ ਲੈਂਡਸਟੀਨਰ",
+    "ਰੋਨਾਲਡ ਰੌਸ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਇਹ ਖੋਜ 1897 ਵਿੱਚ ਸਿਕੰਦਰਾਬਾਦ, ਭਾਰਤ ਵਿੱਚ ਕੀਤੀ ਅਤੇ 1902 ਵਿੱਚ ਪੁਰਸਕਾਰ ਲਿਆ।"
+  }
+ },
+ "SCI-CP-038-REV-006": {
+  "en": {
+   "stem": "The depth of the sea is measured with a",
+   "options": [
+    "altimeter",
+    "fathometer",
+    "hygrometer",
+    "manometer"
+   ],
+   "explanation": "It sends sound waves and times their echo."
+  },
+  "hi": {
+   "stem": "समुद्र की गहराई किससे मापी जाती है?",
+   "options": [
+    "अल्टीमीटर",
+    "फैदोमीटर",
+    "हाइग्रोमीटर",
+    "मैनोमीटर"
+   ],
+   "explanation": "यह ध्वनि तरंगें भेजकर प्रतिध्वनि का समय मापता है।"
+  },
+  "pa": {
+   "stem": "ਸਮੁੰਦਰ ਦੀ ਡੂੰਘਾਈ ਕਿਸ ਨਾਲ ਮਾਪੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਐਲਟੀਮੀਟਰ",
+    "ਫੈਦੋਮੀਟਰ",
+    "ਹਾਈਗ੍ਰੋਮੀਟਰ",
+    "ਮੈਨੋਮੀਟਰ"
+   ],
+   "explanation": "ਇਹ ਧੁਨੀ ਤਰੰਗਾਂ ਭੇਜ ਕੇ ਗੂੰਜ ਦਾ ਸਮਾਂ ਮਾਪਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-038-REV-012": {
+  "en": {
+   "stem": "The pressure of a gas in a container is measured with a",
+   "options": [
+    "hydrometer",
+    "anemometer",
+    "ammeter",
+    "manometer"
+   ],
+   "explanation": "Atmospheric pressure is measured with a barometer."
+  },
+  "hi": {
+   "stem": "पात्र में गैस का दाब किससे मापा जाता है?",
+   "options": [
+    "हाइड्रोमीटर",
+    "एनीमोमीटर",
+    "एमीटर",
+    "मैनोमीटर"
+   ],
+   "explanation": "वायुमंडलीय दाब बैरोमीटर से मापा जाता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਂਡੇ ਵਿੱਚ ਗੈਸ ਦਾ ਦਬਾਅ ਕਿਸ ਨਾਲ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਹਾਈਡ੍ਰੋਮੀਟਰ",
+    "ਐਨੀਮੋਮੀਟਰ",
+    "ਐਮੀਟਰ",
+    "ਮੈਨੋਮੀਟਰ"
+   ],
+   "explanation": "ਵਾਯੂਮੰਡਲ ਦਾ ਦਬਾਅ ਬੈਰੋਮੀਟਰ ਨਾਲ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-038-REV-024": {
+  "en": {
+   "stem": "A Geiger counter is used to detect",
+   "options": [
+    "earthquakes",
+    "sound",
+    "humidity",
+    "nuclear radiation"
+   ],
+   "explanation": "It counts alpha, beta and gamma radiation."
+  },
+  "hi": {
+   "stem": "गाइगर काउंटर किसका पता लगाता है?",
+   "options": [
+    "भूकंप",
+    "ध्वनि",
+    "आर्द्रता",
+    "नाभिकीय विकिरण"
+   ],
+   "explanation": "यह अल्फा, बीटा और गामा विकिरण गिनता है।"
+  },
+  "pa": {
+   "stem": "ਗਾਈਗਰ ਕਾਊਂਟਰ ਕਿਸ ਦਾ ਪਤਾ ਲਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਭੂਚਾਲ",
+    "ਧੁਨੀ",
+    "ਨਮੀ",
+    "ਨਾਭਿਕੀ ਵਿਕਿਰਨ"
+   ],
+   "explanation": "ਇਹ ਅਲਫਾ, ਬੀਟਾ ਅਤੇ ਗਾਮਾ ਵਿਕਿਰਨ ਗਿਣਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-038-REV-030": {
+  "en": {
+   "stem": "Which instrument keeps very accurate time on ships and helps find longitude?",
+   "options": [
+    "Tachometer",
+    "Chronometer",
+    "Barometer",
+    "Periscope"
+   ],
+   "explanation": "A difference of one hour equals 15° of longitude."
+  },
+  "hi": {
+   "stem": "जहाजों पर अत्यंत सटीक समय देकर देशांतर ज्ञात करने में कौन-सा यंत्र सहायक है?",
+   "options": [
+    "टैकोमीटर",
+    "क्रोनोमीटर",
+    "बैरोमीटर",
+    "पेरिस्कोप"
+   ],
+   "explanation": "एक घंटे का अंतर 15° देशांतर के बराबर है।"
+  },
+  "pa": {
+   "stem": "ਜਹਾਜ਼ਾਂ ਉੱਤੇ ਬਹੁਤ ਸਟੀਕ ਸਮਾਂ ਦੇ ਕੇ ਲੰਬਕਾਰ ਪਤਾ ਕਰਨ ਵਿੱਚ ਕਿਹੜਾ ਯੰਤਰ ਮਦਦ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਟੈਕੋਮੀਟਰ",
+    "ਕ੍ਰੋਨੋਮੀਟਰ",
+    "ਬੈਰੋਮੀਟਰ",
+    "ਪੈਰੀਸਕੋਪ"
+   ],
+   "explanation": "ਇੱਕ ਘੰਟੇ ਦਾ ਫ਼ਰਕ 15° ਲੰਬਕਾਰ ਦੇ ਬਰਾਬਰ ਹੈ।"
+  }
+ },
+ "SCI-CP-038-REV-036": {
+  "en": {
+   "stem": "An endoscope, used to see inside the body, works on the principle of",
+   "options": [
+    "dispersion",
+    "magnetism",
+    "radioactivity",
+    "total internal reflection"
+   ],
+   "explanation": "Light travels through its thin optical fibres."
+  },
+  "hi": {
+   "stem": "शरीर के अंदर देखने वाला एंडोस्कोप किस सिद्धांत पर कार्य करता है?",
+   "options": [
+    "वर्ण विक्षेपण",
+    "चुंबकत्व",
+    "रेडियोधर्मिता",
+    "पूर्ण आंतरिक परावर्तन"
+   ],
+   "explanation": "प्रकाश इसके पतले प्रकाशिक तंतुओं से होकर जाता है।"
+  },
+  "pa": {
+   "stem": "ਸਰੀਰ ਦੇ ਅੰਦਰ ਦੇਖਣ ਵਾਲਾ ਐਂਡੋਸਕੋਪ ਕਿਸ ਸਿਧਾਂਤ ਉੱਤੇ ਕੰਮ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਵਰਣ-ਵਿਖੇਪਣ",
+    "ਚੁੰਬਕਤਾ",
+    "ਰੇਡੀਓਧਰਮਿਤਾ",
+    "ਪੂਰਨ ਅੰਦਰੂਨੀ ਪਰਾਵਰਤਨ"
+   ],
+   "explanation": "ਪ੍ਰਕਾਸ਼ ਇਸ ਦੇ ਪਤਲੇ ਪ੍ਰਕਾਸ਼ੀ ਰੇਸ਼ਿਆਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-038-REV-042": {
+  "en": {
+   "stem": "The crescograph, invented by J. C. Bose, measures the",
+   "options": [
+    "speed of wind",
+    "growth of plants",
+    "depth of water",
+    "flow of blood"
+   ],
+   "explanation": "It magnified plant movements about 10,000 times."
+  },
+  "hi": {
+   "stem": "जे. सी. बोस द्वारा आविष्कृत क्रेस्कोग्राफ क्या मापता है?",
+   "options": [
+    "वायु की गति",
+    "पौधों की वृद्धि",
+    "जल की गहराई",
+    "रक्त का प्रवाह"
+   ],
+   "explanation": "यह पौधों की गतियों को लगभग 10,000 गुना बढ़ाकर दिखाता था।"
+  },
+  "pa": {
+   "stem": "ਜੇ. ਸੀ. ਬੋਸ ਦਾ ਬਣਾਇਆ ਕ੍ਰੈਸਕੋਗ੍ਰਾਫ ਕੀ ਮਾਪਦਾ ਹੈ?",
+   "options": [
+    "ਹਵਾ ਦੀ ਗਤੀ",
+    "ਪੌਦਿਆਂ ਦਾ ਵਾਧਾ",
+    "ਪਾਣੀ ਦੀ ਡੂੰਘਾਈ",
+    "ਖ਼ੂਨ ਦਾ ਵਹਾਅ"
+   ],
+   "explanation": "ਇਹ ਪੌਦਿਆਂ ਦੀ ਹਿਲਜੁਲ ਨੂੰ ਲਗਭਗ 10,000 ਗੁਣਾ ਵੱਡਾ ਕਰਕੇ ਵਿਖਾਉਂਦਾ ਸੀ।"
+  }
+ },
+ "SCI-CP-038-REV-048": {
+  "en": {
+   "stem": "A tachometer measures the",
+   "options": [
+    "speed of wind",
+    "distance travelled",
+    "depth of the sea",
+    "speed of rotation of a shaft"
+   ],
+   "explanation": "It shows engine speed in revolutions per minute (rpm)."
+  },
+  "hi": {
+   "stem": "टैकोमीटर क्या मापता है?",
+   "options": [
+    "वायु की गति",
+    "तय की गई दूरी",
+    "समुद्र की गहराई",
+    "शाफ्ट की घूर्णन गति"
+   ],
+   "explanation": "यह इंजन की गति प्रति मिनट चक्करों (rpm) में दिखाता है।"
+  },
+  "pa": {
+   "stem": "ਟੈਕੋਮੀਟਰ ਕੀ ਮਾਪਦਾ ਹੈ?",
+   "options": [
+    "ਹਵਾ ਦੀ ਗਤੀ",
+    "ਤੈਅ ਕੀਤੀ ਦੂਰੀ",
+    "ਸਮੁੰਦਰ ਦੀ ਡੂੰਘਾਈ",
+    "ਧੁਰੇ ਦੇ ਘੁੰਮਣ ਦੀ ਗਤੀ"
+   ],
+   "explanation": "ਇਹ ਇੰਜਣ ਦੀ ਗਤੀ ਪ੍ਰਤੀ ਮਿੰਟ ਚੱਕਰਾਂ (rpm) ਵਿੱਚ ਵਿਖਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-038-REV-055": {
+  "en": {
+   "stem": "Which instrument is used to view objects in three dimensions from two flat pictures?",
+   "options": [
+    "Stethoscope",
+    "Periscope",
+    "Stereoscope",
+    "Telescope"
+   ],
+   "explanation": "Each eye sees a slightly different picture, which gives a sense of depth."
+  },
+  "hi": {
+   "stem": "दो समतल चित्रों से वस्तु को त्रिविमीय रूप में कौन-सा यंत्र दिखाता है?",
+   "options": [
+    "स्टेथोस्कोप",
+    "पेरिस्कोप",
+    "स्टीरियोस्कोप",
+    "टेलीस्कोप"
+   ],
+   "explanation": "प्रत्येक आँख थोड़ा अलग चित्र देखती है, जिससे गहराई का आभास होता है।"
+  },
+  "pa": {
+   "stem": "ਦੋ ਸਮਤਲ ਤਸਵੀਰਾਂ ਤੋਂ ਵਸਤੂ ਨੂੰ ਤਿੰਨ-ਪਾਸਾਰੀ (3D) ਕਿਹੜਾ ਯੰਤਰ ਵਿਖਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਟੈਥੋਸਕੋਪ",
+    "ਪੈਰੀਸਕੋਪ",
+    "ਸਟੀਰੀਓਸਕੋਪ",
+    "ਟੈਲੀਸਕੋਪ"
+   ],
+   "explanation": "ਹਰ ਅੱਖ ਥੋੜ੍ਹੀ ਵੱਖਰੀ ਤਸਵੀਰ ਦੇਖਦੀ ਹੈ, ਜਿਸ ਨਾਲ ਡੂੰਘਾਈ ਦਾ ਅਹਿਸਾਸ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-038-REV-056": {
+  "en": {
+   "stem": "A lux meter measures the",
+   "options": [
+    "loudness of sound",
+    "purity of milk",
+    "speed of a ship",
+    "intensity of light on a surface"
+   ],
+   "explanation": "One lux is one lumen per square metre."
+  },
+  "hi": {
+   "stem": "लक्स मीटर क्या मापता है?",
+   "options": [
+    "ध्वनि की प्रबलता",
+    "दूध की शुद्धता",
+    "जहाज की गति",
+    "सतह पर प्रकाश की तीव्रता"
+   ],
+   "explanation": "एक लक्स एक ल्यूमेन प्रति वर्ग मीटर है।"
+  },
+  "pa": {
+   "stem": "ਲਕਸ ਮੀਟਰ ਕੀ ਮਾਪਦਾ ਹੈ?",
+   "options": [
+    "ਧੁਨੀ ਦੀ ਉੱਚਾਈ",
+    "ਦੁੱਧ ਦੀ ਸ਼ੁੱਧਤਾ",
+    "ਜਹਾਜ਼ ਦੀ ਗਤੀ",
+    "ਸਤ੍ਹਾ ਉੱਤੇ ਪ੍ਰਕਾਸ਼ ਦੀ ਤੀਬਰਤਾ"
+   ],
+   "explanation": "ਇੱਕ ਲਕਸ ਇੱਕ ਲੂਮੈਨ ਪ੍ਰਤੀ ਵਰਗ ਮੀਟਰ ਹੈ।"
+  }
+ },
+ "SCI-CP-038-REV-058": {
+  "en": {
+   "stem": "The heat given out or absorbed in a reaction is measured with a",
+   "options": [
+    "voltmeter",
+    "calorimeter",
+    "barometer",
+    "colorimeter"
+   ],
+   "explanation": "Heat is measured in joules or calories."
+  },
+  "hi": {
+   "stem": "अभिक्रिया में निकली या अवशोषित ऊष्मा किससे मापी जाती है?",
+   "options": [
+    "वोल्टमीटर",
+    "कैलोरीमीटर",
+    "बैरोमीटर",
+    "कलरीमीटर"
+   ],
+   "explanation": "ऊष्मा जूल या कैलोरी में मापी जाती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਰਿਆ ਵਿੱਚ ਨਿਕਲਿਆ ਜਾਂ ਸੋਖਿਆ ਤਾਪ ਕਿਸ ਨਾਲ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਵੋਲਟਮੀਟਰ",
+    "ਕੈਲੋਰੀਮੀਟਰ",
+    "ਬੈਰੋਮੀਟਰ",
+    "ਕਲਰੀਮੀਟਰ"
+   ],
+   "explanation": "ਤਾਪ ਜੂਲ ਜਾਂ ਕੈਲੋਰੀ ਵਿੱਚ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-038-REV-059": {
+  "en": {
+   "stem": "The magnitude of an earthquake is commonly given on the",
+   "options": [
+    "Beaufort scale",
+    "Mohs scale",
+    "Richter scale",
+    "Kelvin scale"
+   ],
+   "explanation": "The Beaufort scale is for wind and the Mohs scale is for the hardness of minerals."
+  },
+  "hi": {
+   "stem": "भूकंप का परिमाण सामान्यतः किस पैमाने पर बताया जाता है?",
+   "options": [
+    "ब्यूफोर्ट पैमाना",
+    "मोह्स पैमाना",
+    "रिक्टर पैमाना",
+    "केल्विन पैमाना"
+   ],
+   "explanation": "ब्यूफोर्ट पैमाना वायु के लिए और मोह्स पैमाना खनिजों की कठोरता के लिए है।"
+  },
+  "pa": {
+   "stem": "ਭੂਚਾਲ ਦੀ ਤੀਬਰਤਾ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸ ਪੈਮਾਨੇ ਉੱਤੇ ਦੱਸੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਬਿਊਫੋਰਟ ਪੈਮਾਨਾ",
+    "ਮੋਹਜ਼ ਪੈਮਾਨਾ",
+    "ਰਿਕਟਰ ਪੈਮਾਨਾ",
+    "ਕੈਲਵਿਨ ਪੈਮਾਨਾ"
+   ],
+   "explanation": "ਬਿਊਫੋਰਟ ਪੈਮਾਨਾ ਹਵਾ ਲਈ ਅਤੇ ਮੋਹਜ਼ ਪੈਮਾਨਾ ਖਣਿਜਾਂ ਦੀ ਸਖ਼ਤੀ ਲਈ ਹੈ।"
+  }
+ },
+ "SCI-CP-039-REV-002": {
+  "en": {
+   "stem": "Palaeontology is the study of",
+   "options": [
+    "rocks",
+    "fossils",
+    "stars",
+    "languages"
+   ],
+   "explanation": "The study of rocks is petrology."
+  },
+  "hi": {
+   "stem": "पुराजीव विज्ञान (पैलियंटोलॉजी) किसका अध्ययन है?",
+   "options": [
+    "चट्टानें",
+    "जीवाश्म",
+    "तारे",
+    "भाषाएँ"
+   ],
+   "explanation": "चट्टानों का अध्ययन पेट्रोलॉजी है।"
+  },
+  "pa": {
+   "stem": "ਪੁਰਾ-ਜੀਵ ਵਿਗਿਆਨ (ਪੈਲੀਅੰਟੋਲੋਜੀ) ਕਿਸ ਦਾ ਅਧਿਐਨ ਹੈ?",
+   "options": [
+    "ਚੱਟਾਨਾਂ",
+    "ਜੀਵਾਸ਼ਮ",
+    "ਤਾਰੇ",
+    "ਭਾਸ਼ਾਵਾਂ"
+   ],
+   "explanation": "ਚੱਟਾਨਾਂ ਦਾ ਅਧਿਐਨ ਪੈਟਰੋਲੋਜੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-039-REV-008": {
+  "en": {
+   "stem": "A dermatologist treats diseases of the",
+   "options": [
+    "heart",
+    "eyes",
+    "bones",
+    "skin"
+   ],
+   "explanation": "An ophthalmologist treats eyes and an orthopaedist treats bones."
+  },
+  "hi": {
+   "stem": "त्वचा रोग विशेषज्ञ (डर्मेटोलॉजिस्ट) किसका उपचार करता है?",
+   "options": [
+    "हृदय",
+    "आँखें",
+    "हड्डियाँ",
+    "त्वचा"
+   ],
+   "explanation": "ऑप्थैल्मोलॉजिस्ट आँखों का और ऑर्थोपेडिस्ट हड्डियों का उपचार करता है।"
+  },
+  "pa": {
+   "stem": "ਡਰਮਾਟੋਲੋਜਿਸਟ ਕਿਸ ਦੇ ਰੋਗਾਂ ਦਾ ਇਲਾਜ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਦਿਲ",
+    "ਅੱਖਾਂ",
+    "ਹੱਡੀਆਂ",
+    "ਚਮੜੀ"
+   ],
+   "explanation": "ਔਫਥੈਲਮੋਲੋਜਿਸਟ ਅੱਖਾਂ ਦਾ ਅਤੇ ਔਰਥੋਪੀਡਿਸਟ ਹੱਡੀਆਂ ਦਾ ਇਲਾਜ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-039-REV-010": {
+  "en": {
+   "stem": "Cardiology is the study of the",
+   "options": [
+    "kidneys",
+    "heart",
+    "brain",
+    "blood"
+   ],
+   "explanation": "Neurology deals with the nervous system and nephrology with the kidneys."
+  },
+  "hi": {
+   "stem": "कार्डियोलॉजी किसका अध्ययन है?",
+   "options": [
+    "वृक्क",
+    "हृदय",
+    "मस्तिष्क",
+    "रक्त"
+   ],
+   "explanation": "न्यूरोलॉजी तंत्रिका तंत्र और नेफ्रोलॉजी वृक्कों से संबंधित है।"
+  },
+  "pa": {
+   "stem": "ਕਾਰਡੀਓਲੋਜੀ ਕਿਸ ਦਾ ਅਧਿਐਨ ਹੈ?",
+   "options": [
+    "ਗੁਰਦੇ",
+    "ਦਿਲ",
+    "ਦਿਮਾਗ",
+    "ਖ਼ੂਨ"
+   ],
+   "explanation": "ਨਿਊਰੋਲੋਜੀ ਨਰਵ ਤੰਤਰ ਅਤੇ ਨੈਫਰੋਲੋਜੀ ਗੁਰਦਿਆਂ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ।"
+  }
+ },
+ "SCI-CP-039-REV-012": {
+  "en": {
+   "stem": "Mycology is the study of",
+   "options": [
+    "muscles",
+    "insects",
+    "algae",
+    "fungi"
+   ],
+   "explanation": "The study of algae is phycology."
+  },
+  "hi": {
+   "stem": "माइकोलॉजी किसका अध्ययन है?",
+   "options": [
+    "पेशियाँ",
+    "कीट",
+    "शैवाल",
+    "कवक"
+   ],
+   "explanation": "शैवालों का अध्ययन फाइकोलॉजी है।"
+  },
+  "pa": {
+   "stem": "ਮਾਈਕੋਲੋਜੀ ਕਿਸ ਦਾ ਅਧਿਐਨ ਹੈ?",
+   "options": [
+    "ਮਾਸਪੇਸ਼ੀਆਂ",
+    "ਕੀਟ",
+    "ਐਲਗੀ",
+    "ਉੱਲੀ"
+   ],
+   "explanation": "ਐਲਗੀ ਦਾ ਅਧਿਐਨ ਫਾਈਕੋਲੋਜੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-039-REV-013": {
+  "en": {
+   "stem": "Who is called the father of biology?",
+   "options": [
+    "Aristotle",
+    "Hippocrates",
+    "Charles Darwin",
+    "Gregor Mendel"
+   ],
+   "explanation": "He is also called the father of zoology."
+  },
+  "hi": {
+   "stem": "जीव विज्ञान का जनक किसे कहते हैं?",
+   "options": [
+    "अरस्तू",
+    "हिप्पोक्रेट्स",
+    "चार्ल्स डार्विन",
+    "ग्रेगर मेंडल"
+   ],
+   "explanation": "उन्हें जंतु विज्ञान का जनक भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਜੀਵ ਵਿਗਿਆਨ ਦਾ ਪਿਤਾ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਅਰਸਤੂ",
+    "ਹਿੱਪੋਕ੍ਰੇਟਸ",
+    "ਚਾਰਲਜ਼ ਡਾਰਵਿਨ",
+    "ਗ੍ਰੇਗਰ ਮੈਂਡਲ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਜੰਤੂ ਵਿਗਿਆਨ ਦਾ ਪਿਤਾ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-039-REV-015": {
+  "en": {
+   "stem": "Oncology is the study of",
+   "options": [
+    "ageing",
+    "blood",
+    "cancer",
+    "teeth"
+   ],
+   "explanation": "Haematology is the study of blood."
+  },
+  "hi": {
+   "stem": "ऑन्कोलॉजी किसका अध्ययन है?",
+   "options": [
+    "वृद्धावस्था",
+    "रक्त",
+    "कैंसर",
+    "दाँत"
+   ],
+   "explanation": "रक्त का अध्ययन हीमैटोलॉजी है।"
+  },
+  "pa": {
+   "stem": "ਔਨਕੋਲੋਜੀ ਕਿਸ ਦਾ ਅਧਿਐਨ ਹੈ?",
+   "options": [
+    "ਬੁਢਾਪਾ",
+    "ਖ਼ੂਨ",
+    "ਕੈਂਸਰ",
+    "ਦੰਦ"
+   ],
+   "explanation": "ਖ਼ੂਨ ਦਾ ਅਧਿਐਨ ਹੀਮੈਟੋਲੋਜੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-039-REV-027": {
+  "en": {
+   "stem": "Who is called the father of medicine?",
+   "options": [
+    "Aristotle",
+    "Galen",
+    "Hippocrates",
+    "Charaka"
+   ],
+   "explanation": "Doctors still take an oath named after him."
+  },
+  "hi": {
+   "stem": "चिकित्सा शास्त्र का जनक किसे कहते हैं?",
+   "options": [
+    "अरस्तू",
+    "गैलेन",
+    "हिप्पोक्रेट्स",
+    "चरक"
+   ],
+   "explanation": "डॉक्टर आज भी उनके नाम की शपथ लेते हैं।"
+  },
+  "pa": {
+   "stem": "ਡਾਕਟਰੀ ਵਿਗਿਆਨ ਦਾ ਪਿਤਾ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਅਰਸਤੂ",
+    "ਗੈਲਨ",
+    "ਹਿੱਪੋਕ੍ਰੇਟਸ",
+    "ਚਰਕ"
+   ],
+   "explanation": "ਡਾਕਟਰ ਅੱਜ ਵੀ ਉਸ ਦੇ ਨਾਂ ਦੀ ਸਹੁੰ ਚੁੱਕਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-039-REV-030": {
+  "en": {
+   "stem": "Ichthyology is the study of",
+   "options": [
+    "reptiles",
+    "fishes",
+    "birds",
+    "spiders"
+   ],
+   "explanation": "Herpetology is the study of reptiles and amphibians."
+  },
+  "hi": {
+   "stem": "इक्थियोलॉजी किसका अध्ययन है?",
+   "options": [
+    "सरीसृप",
+    "मछलियाँ",
+    "पक्षी",
+    "मकड़ियाँ"
+   ],
+   "explanation": "सरीसृपों और उभयचरों का अध्ययन हर्पेटोलॉजी है।"
+  },
+  "pa": {
+   "stem": "ਇਕਥੀਓਲੋਜੀ ਕਿਸ ਦਾ ਅਧਿਐਨ ਹੈ?",
+   "options": [
+    "ਰੀਂਗਣ ਵਾਲੇ ਜੀਵ",
+    "ਮੱਛੀਆਂ",
+    "ਪੰਛੀ",
+    "ਮੱਕੜੀਆਂ"
+   ],
+   "explanation": "ਰੀਂਗਣ ਵਾਲੇ ਅਤੇ ਜਲ-ਥਲੀ ਜੀਵਾਂ ਦਾ ਅਧਿਐਨ ਹਰਪੇਟੋਲੋਜੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-039-REV-031": {
+  "en": {
+   "stem": "Sericulture is the rearing of",
+   "options": [
+    "honeybees",
+    "fish",
+    "silkworms",
+    "earthworms"
+   ],
+   "explanation": "Silkworms feed mainly on mulberry leaves."
+  },
+  "hi": {
+   "stem": "सेरीकल्चर किसका पालन है?",
+   "options": [
+    "मधुमक्खी",
+    "मछली",
+    "रेशम कीट",
+    "केंचुआ"
+   ],
+   "explanation": "रेशम कीट मुख्यतः शहतूत की पत्तियाँ खाते हैं।"
+  },
+  "pa": {
+   "stem": "ਸੇਰੀਕਲਚਰ ਕਿਸ ਦਾ ਪਾਲਣ ਹੈ?",
+   "options": [
+    "ਮਧੂ-ਮੱਖੀਆਂ",
+    "ਮੱਛੀਆਂ",
+    "ਰੇਸ਼ਮ ਦੇ ਕੀੜੇ",
+    "ਗੰਡੋਏ"
+   ],
+   "explanation": "ਰੇਸ਼ਮ ਦੇ ਕੀੜੇ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਤੂਤ ਦੇ ਪੱਤੇ ਖਾਂਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-039-REV-033": {
+  "en": {
+   "stem": "Apiculture is the rearing of",
+   "options": [
+    "honeybees",
+    "silkworms",
+    "pigs",
+    "prawns"
+   ],
+   "explanation": "It gives honey and beeswax and also helps pollination."
+  },
+  "hi": {
+   "stem": "एपीकल्चर किसका पालन है?",
+   "options": [
+    "मधुमक्खी",
+    "रेशम कीट",
+    "सूअर",
+    "झींगा"
+   ],
+   "explanation": "इससे शहद और मोम मिलता है तथा परागण में भी सहायता होती है।"
+  },
+  "pa": {
+   "stem": "ਐਪੀਕਲਚਰ ਕਿਸ ਦਾ ਪਾਲਣ ਹੈ?",
+   "options": [
+    "ਮਧੂ-ਮੱਖੀਆਂ",
+    "ਰੇਸ਼ਮ ਦੇ ਕੀੜੇ",
+    "ਸੂਰ",
+    "ਝੀਂਗੇ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਸ਼ਹਿਦ ਅਤੇ ਮੋਮ ਮਿਲਦਾ ਹੈ ਅਤੇ ਪਰਾਗਣ ਵਿੱਚ ਵੀ ਮਦਦ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-039-REV-036": {
+  "en": {
+   "stem": "Pomology is the science of",
+   "options": [
+    "flowers",
+    "vegetables",
+    "forests",
+    "fruits"
+   ],
+   "explanation": "Floriculture is the growing of flowers and olericulture is the growing of vegetables."
+  },
+  "hi": {
+   "stem": "पोमोलॉजी किसका विज्ञान है?",
+   "options": [
+    "फूल",
+    "सब्जियाँ",
+    "वन",
+    "फल"
+   ],
+   "explanation": "फूलों की खेती फ्लोरीकल्चर और सब्जियों की खेती ओलेरीकल्चर है।"
+  },
+  "pa": {
+   "stem": "ਪੋਮੋਲੋਜੀ ਕਿਸ ਦਾ ਵਿਗਿਆਨ ਹੈ?",
+   "options": [
+    "ਫੁੱਲ",
+    "ਸਬਜ਼ੀਆਂ",
+    "ਜੰਗਲ",
+    "ਫਲ"
+   ],
+   "explanation": "ਫੁੱਲਾਂ ਦੀ ਖੇਤੀ ਫਲੋਰੀਕਲਚਰ ਅਤੇ ਸਬਜ਼ੀਆਂ ਦੀ ਖੇਤੀ ਓਲੈਰੀਕਲਚਰ ਹੈ।"
+  }
+ },
+ "SCI-CP-039-REV-045": {
+  "en": {
+   "stem": "Who is called the father of botany?",
+   "options": [
+    "Theophrastus",
+    "Aristotle",
+    "Carl Linnaeus",
+    "Robert Brown"
+   ],
+   "explanation": "He was a Greek scholar and a pupil of Aristotle."
+  },
+  "hi": {
+   "stem": "वनस्पति विज्ञान का जनक किसे कहते हैं?",
+   "options": [
+    "थियोफ्रेस्टस",
+    "अरस्तू",
+    "कार्ल लिनियस",
+    "रॉबर्ट ब्राउन"
+   ],
+   "explanation": "वे यूनानी विद्वान और अरस्तू के शिष्य थे।"
+  },
+  "pa": {
+   "stem": "ਬਨਸਪਤੀ ਵਿਗਿਆਨ ਦਾ ਪਿਤਾ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਥੀਓਫਰਾਸਟਸ",
+    "ਅਰਸਤੂ",
+    "ਕਾਰਲ ਲਿਨੀਅਸ",
+    "ਰਾਬਰਟ ਬ੍ਰਾਊਨ"
+   ],
+   "explanation": "ਉਹ ਯੂਨਾਨੀ ਵਿਦਵਾਨ ਅਤੇ ਅਰਸਤੂ ਦਾ ਚੇਲਾ ਸੀ।"
+  }
+ },
+ "SCI-CP-039-REV-053": {
+  "en": {
+   "stem": "Gerontology is the study of",
+   "options": [
+    "ageing",
+    "glands",
+    "children's diseases",
+    "genes"
+   ],
+   "explanation": "Paediatrics deals with the diseases of children."
+  },
+  "hi": {
+   "stem": "जेरोन्टोलॉजी किसका अध्ययन है?",
+   "options": [
+    "वृद्धावस्था",
+    "ग्रंथियाँ",
+    "बच्चों के रोग",
+    "जीन"
+   ],
+   "explanation": "बच्चों के रोगों का संबंध पीडियाट्रिक्स से है।"
+  },
+  "pa": {
+   "stem": "ਜੈਰੰਟੋਲੋਜੀ ਕਿਸ ਦਾ ਅਧਿਐਨ ਹੈ?",
+   "options": [
+    "ਬੁਢਾਪਾ",
+    "ਗ੍ਰੰਥੀਆਂ",
+    "ਬੱਚਿਆਂ ਦੇ ਰੋਗ",
+    "ਜੀਨ"
+   ],
+   "explanation": "ਬੱਚਿਆਂ ਦੇ ਰੋਗਾਂ ਦਾ ਸੰਬੰਧ ਪੀਡੀਐਟ੍ਰਿਕਸ ਨਾਲ ਹੈ।"
+  }
+ },
+ "SCI-CP-039-REV-054": {
+  "en": {
+   "stem": "The study of tissues is called",
+   "options": [
+    "cytology",
+    "histology",
+    "anatomy",
+    "osteology"
+   ],
+   "explanation": "Cytology is the study of cells and osteology is the study of bones."
+  },
+  "hi": {
+   "stem": "ऊतकों का अध्ययन क्या कहलाता है?",
+   "options": [
+    "साइटोलॉजी",
+    "हिस्टोलॉजी",
+    "एनाटॉमी",
+    "ऑस्टियोलॉजी"
+   ],
+   "explanation": "कोशिकाओं का अध्ययन साइटोलॉजी और हड्डियों का अध्ययन ऑस्टियोलॉजी है।"
+  },
+  "pa": {
+   "stem": "ਟਿਸ਼ੂਆਂ ਦਾ ਅਧਿਐਨ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਾਈਟੋਲੋਜੀ",
+    "ਹਿਸਟੋਲੋਜੀ",
+    "ਐਨਾਟੋਮੀ",
+    "ਔਸਟੀਓਲੋਜੀ"
+   ],
+   "explanation": "ਸੈੱਲਾਂ ਦਾ ਅਧਿਐਨ ਸਾਈਟੋਲੋਜੀ ਅਤੇ ਹੱਡੀਆਂ ਦਾ ਅਧਿਐਨ ਔਸਟੀਓਲੋਜੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-040-REV-009": {
+  "en": {
+   "stem": "What fat-storing part helps a camel live long without food?",
+   "options": [
+    "Hump",
+    "Tail",
+    "Hooves",
+    "Stomach"
+   ],
+   "explanation": "The hump stores fat, not water."
+  },
+  "hi": {
+   "stem": "ऊँट का वसा संचित करने वाला कौन-सा भाग उसे लंबे समय तक भोजन के बिना जीवित रखता है?",
+   "options": [
+    "कूबड़",
+    "पूँछ",
+    "खुर",
+    "आमाशय"
+   ],
+   "explanation": "कूबड़ में जल नहीं, वसा संचित होती है।"
+  },
+  "pa": {
+   "stem": "ਊਠ ਦਾ ਚਰਬੀ ਜਮ੍ਹਾਂ ਕਰਨ ਵਾਲਾ ਕਿਹੜਾ ਹਿੱਸਾ ਉਸ ਨੂੰ ਲੰਮਾ ਸਮਾਂ ਭੋਜਨ ਤੋਂ ਬਿਨਾਂ ਜਿਊਂਦਾ ਰੱਖਦਾ ਹੈ?",
+   "options": [
+    "ਕੁੱਬ",
+    "ਪੂਛ",
+    "ਖੁਰ",
+    "ਮਿਹਦਾ"
+   ],
+   "explanation": "ਕੁੱਬ ਵਿੱਚ ਪਾਣੀ ਨਹੀਂ, ਚਰਬੀ ਜਮ੍ਹਾਂ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-040-REV-024": {
+  "en": {
+   "stem": "Which land mammal has the longest pregnancy?",
+   "options": [
+    "Cow",
+    "Horse",
+    "Camel",
+    "Elephant"
+   ],
+   "explanation": "It lasts about 22 months."
+  },
+  "hi": {
+   "stem": "किस स्थलीय स्तनधारी की गर्भावधि सबसे लंबी होती है?",
+   "options": [
+    "गाय",
+    "घोड़ा",
+    "ऊँट",
+    "हाथी"
+   ],
+   "explanation": "यह लगभग 22 महीने होती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਜ਼ਮੀਨੀ ਥਣਧਾਰੀ ਦਾ ਗਰਭ ਕਾਲ ਸਭ ਤੋਂ ਲੰਮਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਗਾਂ",
+    "ਘੋੜਾ",
+    "ਊਠ",
+    "ਹਾਥੀ"
+   ],
+   "explanation": "ਇਹ ਲਗਭਗ 22 ਮਹੀਨੇ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-040-REV-029": {
+  "en": {
+   "stem": "Why is the blood of a cockroach colourless?",
+   "options": [
+    "It has no haemoglobin",
+    "It has no water",
+    "It has too much iron",
+    "It has no cells"
+   ],
+   "explanation": "Its blood, called haemolymph, does not carry oxygen. Air tubes (tracheae) do that."
+  },
+  "hi": {
+   "stem": "तिलचट्टे का रक्त रंगहीन क्यों होता है?",
+   "options": [
+    "इसमें हीमोग्लोबिन नहीं होता",
+    "इसमें जल नहीं होता",
+    "इसमें लोहा अधिक होता है",
+    "इसमें कोशिकाएँ नहीं होतीं"
+   ],
+   "explanation": "इसका रक्त (हीमोलिम्फ) ऑक्सीजन नहीं ले जाता। यह कार्य वायु नलिकाएँ (ट्रैकिया) करती हैं।"
+  },
+  "pa": {
+   "stem": "ਕਾਕਰੋਚ ਦਾ ਖ਼ੂਨ ਬੇਰੰਗ ਕਿਉਂ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਇਸ ਵਿੱਚ ਹੀਮੋਗਲੋਬਿਨ ਨਹੀਂ ਹੁੰਦਾ",
+    "ਇਸ ਵਿੱਚ ਪਾਣੀ ਨਹੀਂ ਹੁੰਦਾ",
+    "ਇਸ ਵਿੱਚ ਲੋਹਾ ਵੱਧ ਹੁੰਦਾ ਹੈ",
+    "ਇਸ ਵਿੱਚ ਸੈੱਲ ਨਹੀਂ ਹੁੰਦੇ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਖ਼ੂਨ (ਹੀਮੋਲਿੰਫ) ਆਕਸੀਜਨ ਨਹੀਂ ਲਿਜਾਂਦਾ। ਇਹ ਕੰਮ ਹਵਾ ਦੀਆਂ ਨਾਲੀਆਂ (ਟ੍ਰੈਕੀਆ) ਕਰਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-CP-040-REV-031": {
+  "en": {
+   "stem": "Which is the tallest land animal?",
+   "options": [
+    "Elephant",
+    "Camel",
+    "Giraffe",
+    "Ostrich"
+   ],
+   "explanation": "It can be over 5 metres tall, yet its neck has only seven bones, like ours."
+  },
+  "hi": {
+   "stem": "सबसे ऊँचा स्थलीय जंतु कौन-सा है?",
+   "options": [
+    "हाथी",
+    "ऊँट",
+    "जिराफ",
+    "शुतुरमुर्ग"
+   ],
+   "explanation": "यह 5 मीटर से अधिक ऊँचा हो सकता है, फिर भी हमारी तरह इसकी गर्दन में केवल सात हड्डियाँ होती हैं।"
+  },
+  "pa": {
+   "stem": "ਸਭ ਤੋਂ ਉੱਚਾ ਜ਼ਮੀਨੀ ਜਾਨਵਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਹਾਥੀ",
+    "ਊਠ",
+    "ਜਿਰਾਫ਼",
+    "ਸ਼ੁਤਰਮੁਰਗ"
+   ],
+   "explanation": "ਇਹ 5 ਮੀਟਰ ਤੋਂ ਵੱਧ ਉੱਚਾ ਹੋ ਸਕਦਾ ਹੈ, ਫਿਰ ਵੀ ਸਾਡੇ ਵਾਂਗ ਇਸ ਦੀ ਧੌਣ ਵਿੱਚ ਸਿਰਫ਼ ਸੱਤ ਹੱਡੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-CP-040-REV-032": {
+  "en": {
+   "stem": "Which is the fastest land animal?",
+   "options": [
+    "Lion",
+    "Horse",
+    "Deer",
+    "Cheetah"
+   ],
+   "explanation": "It can reach about 100 km/h for a short distance."
+  },
+  "hi": {
+   "stem": "सबसे तेज दौड़ने वाला स्थलीय जंतु कौन-सा है?",
+   "options": [
+    "शेर",
+    "घोड़ा",
+    "हिरण",
+    "चीता"
+   ],
+   "explanation": "यह थोड़ी दूरी तक लगभग 100 km/h की गति पा सकता है।"
+  },
+  "pa": {
+   "stem": "ਸਭ ਤੋਂ ਤੇਜ਼ ਦੌੜਨ ਵਾਲਾ ਜ਼ਮੀਨੀ ਜਾਨਵਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਸ਼ੇਰ",
+    "ਘੋੜਾ",
+    "ਹਿਰਨ",
+    "ਚੀਤਾ"
+   ],
+   "explanation": "ਇਹ ਥੋੜ੍ਹੀ ਦੂਰੀ ਤੱਕ ਲਗਭਗ 100 km/h ਦੀ ਗਤੀ ਫੜ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-040-REV-033": {
+  "en": {
+   "stem": "The long winter sleep of frogs and bears is called",
+   "options": [
+    "hibernation",
+    "aestivation",
+    "migration",
+    "moulting"
+   ],
+   "explanation": "Summer sleep in hot, dry conditions is aestivation."
+  },
+  "hi": {
+   "stem": "मेंढक और भालू की शीतकालीन लंबी निद्रा क्या कहलाती है?",
+   "options": [
+    "शीत निष्क्रियता",
+    "ग्रीष्म निष्क्रियता",
+    "प्रवास",
+    "निर्मोचन"
+   ],
+   "explanation": "गर्म और शुष्क दशाओं की निद्रा ग्रीष्म निष्क्रियता है।"
+  },
+  "pa": {
+   "stem": "ਡੱਡੂ ਅਤੇ ਰਿੱਛ ਦੀ ਸਰਦੀਆਂ ਦੀ ਲੰਮੀ ਨੀਂਦ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਸਰਦ-ਨੀਂਦ (ਹਾਈਬਰਨੇਸ਼ਨ)",
+    "ਗਰਮ-ਨੀਂਦ (ਐਸਟੀਵੇਸ਼ਨ)",
+    "ਪਰਵਾਸ",
+    "ਕੁੰਜ ਲਾਹੁਣਾ"
+   ],
+   "explanation": "ਗਰਮ ਅਤੇ ਖੁਸ਼ਕ ਹਾਲਤਾਂ ਦੀ ਨੀਂਦ ਗਰਮ-ਨੀਂਦ ਹੈ।"
+  }
+ },
+ "SCI-CP-040-REV-034": {
+  "en": {
+   "stem": "The blood of an octopus is blue because its oxygen carrier contains",
+   "options": [
+    "iron",
+    "copper",
+    "zinc",
+    "cobalt"
+   ],
+   "explanation": "This carrier is haemocyanin. Our haemoglobin contains iron."
+  },
+  "hi": {
+   "stem": "ऑक्टोपस का रक्त नीला होता है क्योंकि इसके ऑक्सीजन वाहक में कौन-सी धातु होती है?",
+   "options": [
+    "लोहा",
+    "ताँबा",
+    "जस्ता",
+    "कोबाल्ट"
+   ],
+   "explanation": "यह वाहक हीमोसायनिन है। हमारे हीमोग्लोबिन में लोहा होता है।"
+  },
+  "pa": {
+   "stem": "ਔਕਟੋਪਸ ਦਾ ਖ਼ੂਨ ਨੀਲਾ ਹੁੰਦਾ ਹੈ ਕਿਉਂਕਿ ਇਸ ਦੇ ਆਕਸੀਜਨ ਵਾਹਕ ਵਿੱਚ ਕਿਹੜੀ ਧਾਤ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਲੋਹਾ",
+    "ਤਾਂਬਾ",
+    "ਜ਼ਿੰਕ",
+    "ਕੋਬਾਲਟ"
+   ],
+   "explanation": "ਇਹ ਵਾਹਕ ਹੀਮੋਸਾਇਆਨਿਨ ਹੈ। ਸਾਡੇ ਹੀਮੋਗਲੋਬਿਨ ਵਿੱਚ ਲੋਹਾ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-040-REV-037": {
+  "en": {
+   "stem": "Which is the largest living bird?",
+   "options": [
+    "Ostrich",
+    "Peacock",
+    "Vulture",
+    "Penguin"
+   ],
+   "explanation": "It cannot fly but runs very fast. The hummingbird family has the smallest bird."
+  },
+  "hi": {
+   "stem": "सबसे बड़ा जीवित पक्षी कौन-सा है?",
+   "options": [
+    "शुतुरमुर्ग",
+    "मोर",
+    "गिद्ध",
+    "पेंगुइन"
+   ],
+   "explanation": "यह उड़ नहीं सकता, पर बहुत तेज दौड़ता है। सबसे छोटा पक्षी हमिंगबर्ड परिवार का है।"
+  },
+  "pa": {
+   "stem": "ਸਭ ਤੋਂ ਵੱਡਾ ਜੀਵਤ ਪੰਛੀ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਸ਼ੁਤਰਮੁਰਗ",
+    "ਮੋਰ",
+    "ਗਿਰਝ",
+    "ਪੈਂਗੁਇਨ"
+   ],
+   "explanation": "ਇਹ ਉੱਡ ਨਹੀਂ ਸਕਦਾ, ਪਰ ਬਹੁਤ ਤੇਜ਼ ਦੌੜਦਾ ਹੈ। ਸਭ ਤੋਂ ਛੋਟਾ ਪੰਛੀ ਹਮਿੰਗਬਰਡ ਪਰਿਵਾਰ ਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-040-REV-042": {
+  "en": {
+   "stem": "A mule is the offspring of a",
+   "options": [
+    "stallion and a cow",
+    "male donkey and a mare",
+    "male donkey and a cow",
+    "male camel and a mare"
+   ],
+   "explanation": "It is strong but nearly always sterile."
+  },
+  "hi": {
+   "stem": "खच्चर किनकी संतान है?",
+   "options": [
+    "घोड़ा और गाय",
+    "नर गधा और घोड़ी",
+    "नर गधा और गाय",
+    "नर ऊँट और घोड़ी"
+   ],
+   "explanation": "यह मजबूत होता है, पर लगभग सदैव बाँझ होता है।"
+  },
+  "pa": {
+   "stem": "ਖੱਚਰ ਕਿਨ੍ਹਾਂ ਦੀ ਔਲਾਦ ਹੈ?",
+   "options": [
+    "ਘੋੜਾ ਅਤੇ ਗਾਂ",
+    "ਨਰ ਗਧਾ ਅਤੇ ਘੋੜੀ",
+    "ਨਰ ਗਧਾ ਅਤੇ ਗਾਂ",
+    "ਨਰ ਊਠ ਅਤੇ ਘੋੜੀ"
+   ],
+   "explanation": "ਇਹ ਤਕੜੀ ਹੁੰਦੀ ਹੈ, ਪਰ ਲਗਭਗ ਹਮੇਸ਼ਾ ਬਾਂਝ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-040-REV-043": {
+  "en": {
+   "stem": "In a honeybee colony, which bee lays the eggs?",
+   "options": [
+    "Worker",
+    "Drone",
+    "Queen",
+    "All of them"
+   ],
+   "explanation": "Workers are sterile females that collect nectar. Drones are males."
+  },
+  "hi": {
+   "stem": "मधुमक्खी के छत्ते में अंडे कौन देती है?",
+   "options": [
+    "श्रमिक",
+    "ड्रोन",
+    "रानी",
+    "ये सभी"
+   ],
+   "explanation": "श्रमिक बाँझ मादाएँ हैं, जो मकरंद एकत्र करती हैं। ड्रोन नर होते हैं।"
+  },
+  "pa": {
+   "stem": "ਮਧੂ-ਮੱਖੀਆਂ ਦੇ ਛੱਤੇ ਵਿੱਚ ਆਂਡੇ ਕੌਣ ਦਿੰਦੀ ਹੈ?",
+   "options": [
+    "ਕਾਮਾ ਮੱਖੀ",
+    "ਡਰੋਨ",
+    "ਰਾਣੀ",
+    "ਇਹ ਸਾਰੀਆਂ"
+   ],
+   "explanation": "ਕਾਮਾ ਮੱਖੀਆਂ ਬਾਂਝ ਮਾਦਾ ਹਨ, ਜੋ ਫੁੱਲਾਂ ਦਾ ਰਸ ਇਕੱਠਾ ਕਰਦੀਆਂ ਹਨ। ਡਰੋਨ ਨਰ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-040-REV-048": {
+  "en": {
+   "stem": "Snake antivenom is usually made from the blood of",
+   "options": [
+    "snakes",
+    "dogs",
+    "frogs",
+    "horses"
+   ],
+   "explanation": "Small safe doses of venom make the horse produce antibodies."
+  },
+  "hi": {
+   "stem": "सर्पदंश की प्रतिविष दवा प्रायः किसके रक्त से बनाई जाती है?",
+   "options": [
+    "साँप",
+    "कुत्ता",
+    "मेंढक",
+    "घोड़ा"
+   ],
+   "explanation": "विष की छोटी सुरक्षित मात्रा से घोड़े में प्रतिरक्षी बनते हैं।"
+  },
+  "pa": {
+   "stem": "ਸੱਪ ਦੇ ਡੰਗ ਦੀ ਦਵਾਈ (ਐਂਟੀਵੈਨਮ) ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸ ਦੇ ਖ਼ੂਨ ਤੋਂ ਬਣਾਈ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਸੱਪ",
+    "ਕੁੱਤਾ",
+    "ਡੱਡੂ",
+    "ਘੋੜਾ"
+   ],
+   "explanation": "ਜ਼ਹਿਰ ਦੀ ਥੋੜ੍ਹੀ ਸੁਰੱਖਿਅਤ ਮਾਤਰਾ ਨਾਲ ਘੋੜੇ ਵਿੱਚ ਐਂਟੀਬਾਡੀਆਂ ਬਣਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-CP-040-REV-053": {
+  "en": {
+   "stem": "Natural pearls are formed inside",
+   "options": [
+    "oysters",
+    "crabs",
+    "corals",
+    "starfish"
+   ],
+   "explanation": "A layer of calcium carbonate slowly covers a particle that enters the shell."
+  },
+  "hi": {
+   "stem": "प्राकृतिक मोती किसके अंदर बनते हैं?",
+   "options": [
+    "सीप",
+    "केकड़े",
+    "मूँगे",
+    "तारामछली"
+   ],
+   "explanation": "खोल में घुसे कण पर धीरे-धीरे कैल्शियम कार्बोनेट की परतें चढ़ती हैं।"
+  },
+  "pa": {
+   "stem": "ਕੁਦਰਤੀ ਮੋਤੀ ਕਿਸ ਦੇ ਅੰਦਰ ਬਣਦੇ ਹਨ?",
+   "options": [
+    "ਸਿੱਪੀ",
+    "ਕੇਕੜਾ",
+    "ਮੂੰਗਾ",
+    "ਤਾਰਾ ਮੱਛੀ"
+   ],
+   "explanation": "ਖੋਲ ਵਿੱਚ ਵੜੇ ਕਣ ਉੱਤੇ ਹੌਲੀ-ਹੌਲੀ ਕੈਲਸ਼ੀਅਮ ਕਾਰਬੋਨੇਟ ਦੀਆਂ ਪਰਤਾਂ ਚੜ੍ਹਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-CP-040-REV-058": {
+  "en": {
+   "stem": "Which plant has the largest single flower in the world?",
+   "options": [
+    "Lotus",
+    "Rafflesia",
+    "Sunflower",
+    "Magnolia"
+   ],
+   "explanation": "It is a parasite found in South-East Asia and smells like rotting meat."
+  },
+  "hi": {
+   "stem": "विश्व का सबसे बड़ा एकल फूल किस पौधे का होता है?",
+   "options": [
+    "कमल",
+    "रैफ्लेसिया",
+    "सूरजमुखी",
+    "मैग्नोलिया"
+   ],
+   "explanation": "यह दक्षिण-पूर्व एशिया का परजीवी पौधा है और इसमें सड़े मांस जैसी गंध आती है।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਇਕਹਿਰਾ ਫੁੱਲ ਕਿਸ ਪੌਦੇ ਦਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਕੰਵਲ",
+    "ਰੈਫਲੇਸ਼ੀਆ",
+    "ਸੂਰਜਮੁਖੀ",
+    "ਮੈਗਨੋਲੀਆ"
+   ],
+   "explanation": "ਇਹ ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ ਦਾ ਪਰਜੀਵੀ ਪੌਦਾ ਹੈ ਅਤੇ ਇਸ ਵਿੱਚੋਂ ਸੜੇ ਮਾਸ ਵਰਗੀ ਬੋ ਆਉਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-040-REV-059": {
+  "en": {
+   "stem": "Which is the fastest-growing plant?",
+   "options": [
+    "Banyan",
+    "Teak",
+    "Bamboo",
+    "Mango"
+   ],
+   "explanation": "Bamboo is a grass, and some kinds can grow about 90 cm in a day."
+  },
+  "hi": {
+   "stem": "सबसे तेजी से बढ़ने वाला पौधा कौन-सा है?",
+   "options": [
+    "बरगद",
+    "सागौन",
+    "बाँस",
+    "आम"
+   ],
+   "explanation": "बाँस एक घास है और इसकी कुछ जातियाँ एक दिन में लगभग 90 cm बढ़ सकती हैं।"
+  },
+  "pa": {
+   "stem": "ਸਭ ਤੋਂ ਤੇਜ਼ੀ ਨਾਲ ਵਧਣ ਵਾਲਾ ਪੌਦਾ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਬੋਹੜ",
+    "ਸਾਗਵਾਨ",
+    "ਬਾਂਸ",
+    "ਅੰਬ"
+   ],
+   "explanation": "ਬਾਂਸ ਇੱਕ ਘਾਹ ਹੈ ਅਤੇ ਇਸ ਦੀਆਂ ਕੁਝ ਕਿਸਮਾਂ ਇੱਕ ਦਿਨ ਵਿੱਚ ਲਗਭਗ 90 cm ਵਧ ਸਕਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-CP-040-REV-060": {
+  "en": {
+   "stem": "Which is the smallest flowering plant?",
+   "options": [
+    "Azolla",
+    "Rose",
+    "Mustard",
+    "Wolffia"
+   ],
+   "explanation": "It floats on still water and is less than 1 mm long."
+  },
+  "hi": {
+   "stem": "सबसे छोटा पुष्पीय पौधा कौन-सा है?",
+   "options": [
+    "एजोला",
+    "गुलाब",
+    "सरसों",
+    "वुल्फिया"
+   ],
+   "explanation": "यह ठहरे जल पर तैरता है और 1 mm से भी छोटा होता है।"
+  },
+  "pa": {
+   "stem": "ਸਭ ਤੋਂ ਛੋਟਾ ਫੁੱਲਦਾਰ ਪੌਦਾ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਅਜ਼ੋਲਾ",
+    "ਗੁਲਾਬ",
+    "ਸਰ੍ਹੋਂ",
+    "ਵੁਲਫੀਆ"
+   ],
+   "explanation": "ਇਹ ਖੜ੍ਹੇ ਪਾਣੀ ਉੱਤੇ ਤੈਰਦਾ ਹੈ ਅਤੇ 1 mm ਤੋਂ ਵੀ ਛੋਟਾ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
  "SCI-PHYS-V2-SCI-CP-001-PAIR-A01-A21": {
   "en": {
    "stem": "The mole is the SI base unit of which quantity?",
