@@ -85,7 +85,7 @@ const reading = getCP014BreadthReport();
 const FIXED_AUTHORITIES = 3024;
 const FIXED_CAPACITY = 9755410957;
 const finiteSelectors = new Set<string>([
-  ...CP015_BATCH_LIMITS.keys(), ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...capacities.keys(),
+  ...CP015_BATCH_LIMITS.keys(), ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...CP018_BATCH_LIMITS.keys(), ...capacities.keys(),
 ]);
 const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...CP018_BATCH_LIMITS, ...capacities]);
 const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
@@ -430,7 +430,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         if (!found) throw Object.assign(new Error(
           `No unused ${difficulty} questions remain for ${selection.familyId ?? cp.cpId}. Reduce the count or change the selection.`),
           { statusCode: 409 });
-      } else if (finiteSelectors.has(selector) || (!selection.familyId && cp.cpId==="PUN-001-CP018")) {
+      } else if (finiteSelectors.has(selector)) {
         // Scan every permitted question before reporting exhaustion. Keep CP and difficulty fixed.
         const eligible = selection.familyId ? [family] : cp.families.filter(f =>
           f.targetDifficulties.includes(difficulty));

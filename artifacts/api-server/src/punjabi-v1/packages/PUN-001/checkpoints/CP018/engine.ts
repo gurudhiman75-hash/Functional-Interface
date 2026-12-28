@@ -1,7 +1,9 @@
+import { createRng } from "../../../../core/deterministic-rng";
+import { practice, objects, classes } from "./practice";
 import { assembleQuestion, ordinal, requireDifficulty, type QuestionDraft } from "../../../../core/assemble-question";
 import type { PunjabiDifficulty } from "../../../../core/types";
 import {
-  AUTHORS, BANI_COUNTS, BANIS, CP018_AUTHORITY_COUNT, ENDINGS, GENDER_FACTS, GENDER_WORDS, KIND_COUNTS,
+  AUTHORS, BANI_COUNTS, BANIS, CP018_AUTHORITY_COUNT as sourceCount, ENDINGS, GENDER_FACTS, GENDER_WORDS, KIND_COUNTS,
   KIND_GROUPS, LINES, PEOPLE, RAAG_COUNTS, type AuthorId, type CountFact, type GurbaniLine,
 } from "./CP018-authorities";
 
@@ -15,7 +17,13 @@ function family(familyId: string, subtype: string, difficulty: PunjabiDifficulty
     semanticCapacity,
     generate(seed: number, actual: PunjabiDifficulty) {
       requireDifficulty(actual, difficulty, `CP018 ${familyId}`);
-      return assembleQuestion("CP018", "1.0.0", { seed, difficulty, familyId, subtype, ...build(ordinal(seed, semanticCapacity)) });
+      const i=ordinal(seed,semanticCapacity);
+      // Repeated seeds for one ordinal must retain the same exclusion key.
+      const q=assembleQuestion("CP018","2.0.0",{seed:i+1,difficulty,familyId,subtype,...build(i)});
+      const correctIndex=createRng("CP018:"+familyId+":"+Math.floor(i/4)).shuffle([0,1,2,3])[i%4]!;
+      const options=[...q.options];
+      [options[q.correctIndex],options[correctIndex]]=[options[correctIndex]!,options[q.correctIndex]!];
+      return {...q,options,correctIndex,metadata:{...q.metadata,seed}};
     },
   };
 }
@@ -25,11 +33,12 @@ const facts = (rows: readonly CountFact[]): Build => (i) => {
 };
 
 const GURUS: readonly AuthorId[] = ["M1", "M2", "M3", "M4", "M5", "M9", "M10"];
-const BHAGATS: readonly AuthorId[] = ["KABIR", "RAVIDAS", "NAMDEV", "FARID", "GURDAS"];
+const OTHER_WRITERS: readonly AuthorId[] = ["KABIR", "RAVIDAS", "NAMDEV", "FARID", "GURDAS"];
 /** Wrong names come from the same side, so the answer does not stand out. */
-const otherAuthors = (x: AuthorId) => (GURUS.includes(x) ? GURUS : BHAGATS).filter((a) => a !== x).map((a) => AUTHORS[a]);
+const otherAuthors = (x: AuthorId) => (GURUS.includes(x) ? GURUS : OTHER_WRITERS).filter((a) => a !== x).map((a) => AUTHORS[a]);
 const quote = (x: GurbaniLine) => `“${x.textPa}”`;
-const credit = (x: GurbaniLine) => `${quote(x)} ${AUTHORS[x.author]} ਦੀ ਰਚਨਾ ਹੈ।`;
+const credit = (x: GurbaniLine) => `${quote(x)} ${AUTHORS[x.author]} ਦੀ ਰਚਨਾ ਹੈ।` +
+  (x.bani ? ` ਇਹ ਤੁਕ ‘${x.bani}’ ਵਿੱਚੋਂ ਹੈ।` : "");
 const FROM_BANI = LINES.filter((x) => x.bani);
 const GURU_LINES = LINES.filter((x) => GURUS.includes(x.author));
 const raags = (n: number) => `${n} ਰਾਗਾਂ ਵਿੱਚ`;
@@ -48,11 +57,15 @@ const DOINGS = [
   ["ਅੱਜ ਜਲਦੀ ਘਰ ਜਾਵੇਗਾ", "ਅੱਜ ਜਲਦੀ ਘਰ ਜਾਵੇਗੀ", "ਅੱਜ ਜਲਦੀ ਘਰ ਜਾਣਗੀਆਂ"],
   ["ਰੋਜ਼ ਸਵੇਰੇ ਸੈਰ ਕਰਦਾ ਹੈ", "ਰੋਜ਼ ਸਵੇਰੇ ਸੈਰ ਕਰਦੀ ਹੈ", "ਰੋਜ਼ ਸਵੇਰੇ ਸੈਰ ਕਰਦੀਆਂ ਹਨ"],
 ] as const;
-const ACTIONS = ["ਘਰ ਬੁਲਾਇਆ", "ਸਾਰੀ ਗੱਲ ਦੱਸੀ", "ਮੇਲੇ ਵਿੱਚ ਦੇਖਿਆ"] as const;
+const ACTIONS = ["ਘਰ ਬੁਲਾਇਆ", "ਸਾਰੀ ਗੱਲ ਦੱਸੀ", "ਮੇਲੇ ਵਿੱਚ ਦੇਖਿਆ", "ਚਾਹ ਪਿਲਾਈ", "ਚਿੱਠੀ ਲਿਖੀ", "ਰਾਹ ਦੱਸਿਆ", "ਵਧਾਈ ਦਿੱਤੀ", "ਫ਼ੋਨ ਕੀਤਾ", "ਕਿਤਾਬ ਦਿੱਤੀ", "ਸੁਨੇਹਾ ਭੇਜਿਆ", "ਸਵਾਲ ਪੁੱਛਿਆ", "ਸਟੇਸ਼ਨ ਉੱਤੇ ਮਿਲਣ ਲਈ ਬੁਲਾਇਆ"] as const;
 /** Every ordered pair of different people, where the second one is a woman in the question. */
 const MEETINGS = PEOPLE.flatMap((a) => PEOPLE.filter((b) => b !== a).map((b) => ({ a, b })));
 const ASK_CHANGE = ["ਵਾਕ ਦਾ ਲਿੰਗ ਬਦਲ ਕੇ ਬਣਨ ਵਾਲਾ ਸਹੀ ਵਾਕ ਕਿਹੜਾ ਹੈ?", "ਵਾਕ ਨੂੰ ਲਿੰਗ ਅਨੁਸਾਰ ਬਦਲੀਏ ਤਾਂ ਸਹੀ ਵਾਕ ਕਿਹੜਾ ਬਣੇਗਾ?"] as const;
 
+function alternatives<T>(key:T,pool:readonly T[],seed:string){
+  const rng=createRng("CP018-"+seed);
+  return rng.shuffle([key,...rng.pickDistinct([...pool],3)]);
+}
 export const CP018_FAMILIES = [
   family("F01", "RAAG_COUNT", "Easy", RAAG_COUNTS.length, (i) => {
     const r = RAAG_COUNTS[i]!;
@@ -81,18 +94,20 @@ export const CP018_FAMILIES = [
   }),
   family("F05", "AUTHOR_TO_LINE", "Medium", GURU_LINES.length, (i) => {
     const x = GURU_LINES[i]!;
+    const lines=alternatives(x,GURU_LINES.filter(y=>y.author!==x.author),x.id);
     return {
-      stem: i % 2 ? `ਕਿਹੜੀ ਤੁਕ ${AUTHORS[x.author]} ਦੀ ਹੈ?` : `ਇਹਨਾਂ ਵਿੱਚੋਂ ${AUTHORS[x.author]} ਦੀ ਰਚਨਾ ਕਿਹੜੀ ਹੈ?`,
-      correctAnswer: quote(x), distractors: GURU_LINES.filter((y) => y.author !== x.author).map(quote),
+      stem: `${lines.map((y,k)=>`${k+1}. ${quote(y)}`).join("\n")}\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਤੁਕ ${AUTHORS[x.author]} ਦੀ ਹੈ?`,
+      correctAnswer: "ਤੁਕ "+(lines.indexOf(x)+1), distractors: lines.map((_,j)=>"ਤੁਕ "+(j+1)),
       explanation: credit(x), authorityIds: [x.id],
     };
   }),
   family("F06", "HOW_MANY_KINDS", "Easy", KIND_COUNTS.length, facts(KIND_COUNTS)),
   family("F07", "NOT_A_KIND", "Medium", KIND_GROUPS.length * 3, (i) => {
     const group = KIND_GROUPS[i % KIND_GROUPS.length]!, [answer, home] = group.outsiders[Math.floor(i / KIND_GROUPS.length)]!;
+    const choices=alternatives(answer,group.kinds,"class"+i);
     return {
-      stem: `ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ${group.askPa} ਨਹੀਂ ਹੈ?`,
-      correctAnswer: answer, distractors: group.kinds,
+      stem: `${choices.join(", ")} — ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ${group.askPa} ਨਹੀਂ ਹੈ?`,
+      correctAnswer: answer, distractors: choices,
       explanation: `‘${answer}’ ${home} ਦੀ ਕਿਸਮ ਹੈ।`, authorityIds: [group.id],
     };
   }),
@@ -105,9 +120,10 @@ export const CP018_FAMILIES = [
   }),
   family("F09", "WORD_BY_FEMININE_ENDING", "Medium", ENDING_ROWS.length, (i) => {
     const { group, pair: [m, f] } = ENDING_ROWS[i]!;
+    const words=alternatives(m,ENDING_ROWS.filter(x=>x.group!==group).map(x=>x.pair[0]),"ending"+i);
     return {
-      stem: `ਕਿਸ ਸ਼ਬਦ ਦਾ ਇਸਤਰੀ ਲਿੰਗ ${group.askPa} ਬਣਦਾ ਹੈ?`,
-      correctAnswer: m, distractors: ENDING_ROWS.filter((x) => x.group !== group).map((x) => x.pair[0]),
+      stem: `${words.join(", ")} — ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਸ ਸ਼ਬਦ ਦਾ ਇਸਤਰੀ ਲਿੰਗ ${group.askPa} ਬਣਦਾ ਹੈ?`,
+      correctAnswer: m, distractors: words,
       explanation: `${group.notePa} ‘${m}’ ਤੋਂ ‘${f}’ ਬਣਦਾ ਹੈ।`, authorityIds: [`CP018-END-${group.id}-${m}`],
     };
   }),
@@ -117,17 +133,17 @@ export const CP018_FAMILIES = [
     return {
       stem: `“${p.m} ${him}।” ${ASK_CHANGE[i % 2]}`,
       correctAnswer: `${p.f} ${her}।`, distractors: [`${p.f} ${him}।`, `${p.m} ${her}।`, `${p.fPlural} ${them}।`],
-      explanation: `‘${p.m}’ ਦਾ ਇਸਤਰੀ ਲਿੰਗ ‘${p.f}’ ਹੈ ਅਤੇ ਕਿਰਿਆ ਵੀ ਨਾਲ ਬਦਲਦੀ ਹੈ। ਵਚਨ ਨਹੀਂ ਬਦਲਦਾ।`,
+      explanation: `‘${p.m}’ ਦਾ ਇਸਤਰੀ ਲਿੰਗ ‘${p.f}’ ਹੈ ਅਤੇ ਕਿਰਿਆ ਦਾ ਰੂਪ ‘${her}’ ਬਣਦਾ ਹੈ। ਵਚਨ ਇਕਵਚਨ ਹੀ ਰਹਿੰਦਾ ਹੈ।`,
       authorityIds: [`CP018-PPL-${p.m}`],
     };
   }),
-  family("F12", "TWO_PERSON_GENDER_CHANGE", "Hard", MEETINGS.length * ACTIONS.length, (i) => {
-    const { a, b } = MEETINGS[i % MEETINGS.length]!, action = ACTIONS[Math.floor(i / MEETINGS.length)]!;
+  family("F12", "TWO_PERSON_GENDER_CHANGE", "Hard", MEETINGS.length * 3, (i) => {
+    const { a, b } = MEETINGS[i % MEETINGS.length]!, action = ACTIONS[(i + 4 * Math.floor(i / MEETINGS.length)) % ACTIONS.length]!;
     const say = (x: string, y: string) => `${x} ਨੇ ${y} ਨੂੰ ${action}।`;
     return {
-      stem: `“${say(a.m, b.f)}” ${ASK_CHANGE[i % 2]}`,
+      stem: `“${say(a.m, b.f)}” ਨਾਂਵਾਂ ਦਾ ਕ੍ਰਮ ਉਹੀ ਰੱਖਦਿਆਂ ਦੋਵਾਂ ਵਿਅਕਤੀਆਂ ਦਾ ਲਿੰਗ ਬਦਲੋ।`,
       correctAnswer: say(a.f, b.m), distractors: [say(a.f, b.f), say(a.m, b.m), say(b.m, a.f)],
-      explanation: `‘${a.m}’ ਤੋਂ ‘${a.f}’ ਅਤੇ ‘${b.f}’ ਤੋਂ ‘${b.m}’ ਬਣਦਾ ਹੈ। ਵਾਕ ਦੇ ਦੋਵੇਂ ਨਾਂਵ ਬਦਲਣੇ ਜ਼ਰੂਰੀ ਹਨ।`,
+      explanation: `‘${a.m}’ ਤੋਂ ‘${a.f}’ ਅਤੇ ‘${b.f}’ ਤੋਂ ‘${b.m}’ ਬਣਦਾ ਹੈ। ‘ਨੇ’ ਤੋਂ ਪਹਿਲਾਂ ‘${a.f}’ ਅਤੇ ‘ਨੂੰ’ ਤੋਂ ਪਹਿਲਾਂ ‘${b.m}’ ਆਵੇਗਾ।`,
       authorityIds: [`CP018-PPL-${a.m}`, `CP018-PPL-${b.m}`],
     };
   }),
@@ -149,10 +165,11 @@ export const CP018_FAMILIES = [
       explanation: `1. ${credit(x)}\n2. ${raagNote(r)}`, authorityIds: [x.id, r.id],
     };
   }),
+  ...practice.map(([id,type,level,rows])=>family(id,type,level,rows.length,i=>rows[i]!)),
 ] as const;
 
 export const CP018_CAPACITY = CP018_FAMILIES.reduce((n, f) => n + f.semanticCapacity, 0);
 /** Distinct questions per family inside one batch. */
 export const CP018_BATCH_LIMITS = new Map(CP018_FAMILIES
   .map((f) => [`PUN-001-CP018-${f.familyId}`, f.semanticCapacity] as const));
-export { CP018_AUTHORITY_COUNT };
+export const CP018_AUTHORITY_COUNT=sourceCount+objects.length+classes.length*5;

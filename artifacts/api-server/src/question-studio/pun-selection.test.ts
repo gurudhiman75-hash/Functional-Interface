@@ -61,6 +61,7 @@ test("CP015 respects difficulty, exclusions and small family limits",async()=>{
 for(const [cp,capacities] of [
   ["PUN-001-CP016",[13,13,60,15,15,47,48,44,60,59,47,12,16,16,12,12,16,16,8,30,28,56]],
   ["PUN-001-CP017",[28,28,50,100,20,20,5,10,10,21,26,10,72,80,12,24,12,16,16,20,20,15,60,60,16,12,8,32,30,32,16,32]],
+  ["PUN-001-CP018",[4,14,44,15,37,14,12,10,20,6,36,216,6,176,64,64,64,64,64,40,40,40,44,15,14,20,20]],
 ] as const){
 test(cp+" selects each family without repeating stems and exhausts cleanly",async()=>{
   for(const difficulty of ["Easy","Medium","Hard","Mixed"]){
