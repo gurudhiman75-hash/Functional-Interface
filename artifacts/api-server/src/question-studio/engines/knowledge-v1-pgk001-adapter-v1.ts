@@ -9,6 +9,7 @@ import {
   generatePgk001LocalizedOverlayCorpusV1,
   type PgkNativeLocaleV1,
 } from "../../knowledge-v1/punjab-gk/localization-v1/pgk-all-localized-corpus-v1";
+import { applyPgkEditorialV1, PGK_001_ADDED_TOPIC_SOURCE_ID_V1, PGK_001_EDITORIAL_CORRECTIONS_V1 } from "../../knowledge-v1/punjab-gk/pgk-001-editorial-corrections-v1";
 import * as cp001 from "../../knowledge-v1/punjab-gk/pgk-001-cp001-review-batch-v1";
 import * as cp002 from "../../knowledge-v1/punjab-gk/pgk-001-cp002-review-batch-v3";
 import * as cp003 from "../../knowledge-v1/punjab-gk/pgk-001-cp003-review-batch-v2";
@@ -344,12 +345,23 @@ const optionOrders = studioOptionOrders(englishRegisteredCorpus);
 
 function orderForStudio(rows: readonly RegisteredPgkQuestion[]) {
   return Object.freeze(rows.map((row) => {
-    const order = optionOrders.get(row.englishQuestionId);
-    if (!order) return row;
-    return Object.freeze({
+    const id = row.englishQuestionId;
+    const order = optionOrders.get(id) ?? [0, 1, 2, 3];
+    const correctIndex = order.indexOf(row.correctIndex);
+    const served = applyPgkEditorialV1(id, row.language as PgkNativeLocaleV1 | "en", {
       ...row,
       options: Object.freeze(order.map((index) => row.options[index]!)),
-      correctIndex: order.indexOf(row.correctIndex),
+      correctIndex,
+    });
+    // A replaced question no longer rests on the frozen lesson facts of the old one.
+    const replaced = PGK_001_EDITORIAL_CORRECTIONS_V1[id]?.en.options !== undefined;
+    return Object.freeze({
+      ...served,
+      canonicalAnswer: served.options[correctIndex]!,
+      ...(replaced && {
+        sourceIds: Object.freeze([PGK_001_ADDED_TOPIC_SOURCE_ID_V1]),
+        sourceFactIds: Object.freeze([`${id}-ADDED-TOPIC`]),
+      }),
     });
   }));
 }
@@ -379,15 +391,11 @@ const pgkEquivalentFacts: readonly (readonly string[])[] = [
   ["CP002-Q008", "CP002-Q009"],
   ["CP004-Q005", "GAP-751"],
   ["CP004-Q014", "CP005-Q016", "CP007-Q019", "QL-181-R02"],
-  ["CP005-Q017", "CP005-Q019"],
   ["CP005-Q018", "CP005-Q020", "CP005-Q029"],
-  ["CP005-Q026", "CP005-Q027"],
   ["CP005-Q031", "QL-175-R04"],
   ["CP007-Q017", "CP007-Q025"],
   ["CP007-Q032", "CP007-Q035"],
-  ["CP008-Q019", "CP008-Q039"],
   ["CP008-Q025", "CP008-Q041"],
-  ["CP009-Q005", "CP009-Q025"],
   ["CP010-Q009", "CP010-Q011"],
   ["CP012-Q033", "QL-161-R04"],
   ["CP016-Q020", "CP016-Q023"],
@@ -399,8 +407,6 @@ const pgkEquivalentFacts: readonly (readonly string[])[] = [
   ["GAP-049", "GAP-971"],
   ["GAP-157", "GAP-251"],
   ["GAP-179", "GAP-332"],
-  ["GAP-1037", "GAP-1273"],
-  ["CP001-Q021", "CP001-Q022"],
   ["CP004-Q012", "GAP-750"],
   ["CP007-Q024", "GAP-972"],
   ["CP018-Q019", "CP018-Q021"],
