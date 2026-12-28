@@ -59,18 +59,35 @@ for (const paradigm of CP003_PRONOUN_PARADIGMS) {
   }
 }
 
-assert.equal(CP003_FAMILIES.length, 12);
+assert.equal(CP003_FAMILIES.length, 19);
 const sampleSizes: Record<string, number> = {
   F01: 225, F02: 60, F03: 4, F04: 225, F05: 1000, F06: 60,
-  F07: 40, F08: 32, F09: 1000, F10: 1000, F11: 1000, F12: 1000,
+  F07: 40, F08: 32, F09: 1000, F10: 1000, F11: 1000, F12: 1000, F14: 80, F15: 60, F16: 16, F17: 16, F18: 5400, F19: 3000, F20: 1500,
 };
 const globalFingerprints = new Set<string>();
 for (const family of CP003_FAMILIES) {
   for (const difficulty of family.targetDifficulties) {
     const local = new Set<string>();
+    const positions = [0, 0, 0, 0];
     const sampleSize = sampleSizes[family.familyId]!;
     for (let seed = 1; seed <= sampleSize; seed++) {
       const q = family.generate(seed, difficulty);
+      positions[q.correctIndex] = positions[q.correctIndex]! + 1;
+      if (family.familyId === "F12") {
+        const triples = q.options.map(option => option.split(" — "));
+        for (const triple of triples) assert.equal(new Set(triple).size, 3);
+        for (const column of [0,1,2]) {
+          const labels = triples.map(t => t[column]);
+          assert.equal(new Set(labels).size, 2);
+          assert.equal(labels.filter(v => v === labels[0]).length, 2);
+        }
+        const expected = q.metadata.authorityIds.map(id =>
+          CP003_NOUN_AUTHORITIES.find(n => n.id === id)!.categoryNamePa);
+        assert.equal(q.options[q.correctIndex], expected.join(" — "));
+      }
+      if (family.familyId === "F07" && /^PAR-0[5-8]-KARTA$/.test(q.metadata.authorityIds[0]!)) {
+        assert(q.options.includes("ਇਹ") && q.options.includes("ਉਹ"));
+      }
       assert.equal(q.options.length, 4, `${q.id}: expected four options`);
       assert.equal(new Set(q.options).size, 4, `${q.id}: options must be unique`);
       assert(q.correctIndex >= 0 && q.correctIndex < 4, `${q.id}: invalid correct index`);
@@ -90,6 +107,7 @@ for (const family of CP003_FAMILIES) {
       assert(!globalFingerprints.has(q.metadata.fingerprint), `${q.id}: cross-family semantic fingerprint collision`);
       globalFingerprints.add(q.metadata.fingerprint);
     }
+    assert(Math.max(...positions) - Math.min(...positions) <= 1, family.familyId);
     assert.equal(local.size, sampleSize, `${family.familyId}: semantic sample must be unique`);
   }
 }
@@ -107,12 +125,12 @@ const breadth = getCP003BreadthReport();
 assert.equal(breadth.nounAuthorityCount, 225);
 assert.equal(breadth.pronounContextAuthorityCount, 60);
 assert.equal(breadth.pronounInflectionAuthorityCount, 40);
-assert.equal(breadth.totalAtomicAuthorities, 325);
+assert.equal(breadth.totalAtomicAuthorities, 507);
 assert.equal(breadth.nounCategoryCount, 5);
 assert.equal(breadth.pronounCategoryCount, 6);
-assert.equal(breadth.familyCount, 12);
+assert.equal(breadth.familyCount, 19);
 assert.equal(breadth.capacities.F03, 4);
-assert.equal(breadth.totalSemanticCapacity, 13_702_846);
+assert.equal(breadth.totalSemanticCapacity, 13_712_918);
 
 console.log(`CP003 exhaustive semantic gates passed: ${globalFingerprints.size} generated proof questions`);
 console.log(JSON.stringify(breadth, null, 2));

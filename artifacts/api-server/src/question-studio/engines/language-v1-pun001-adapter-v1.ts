@@ -9,7 +9,7 @@ import type {
 } from "../../punjabi-v1/core/types";
 import { CP001_FAMILIES, CP001_ADDED_CAPACITY, CP001_ADDED_WORDS, getCP001BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP001";
 import { CP002_FAMILIES, CP002_LIMITS, getCP002BreadthReport, balancedDiagnosisSeed } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP002";
-import { CP003_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP003";
+import { CP003_FAMILIES, cp003RetryStride, getCP003BreadthReport, contextCount, contextCapacity } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP003";
 import { CP004_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP004";
 import { CP005_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP005";
 import { CP006_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP006";
@@ -87,12 +87,13 @@ const reading = getCP014BreadthReport();
 // Frozen totals for the checkpoints whose corpora have not changed since closure.
 // F08 is registered separately through expansion, including its 123 contexts.
 const spelling = getCP002BreadthReport();
-const FIXED_AUTHORITIES = 3024 - 375;
-const FIXED_CAPACITY = 9755410957 - 9731687658;
+const FIXED_AUTHORITIES = 3024 - 375 + contextCount;
+const FIXED_CAPACITY = 9755410957 - 9731687658 + contextCapacity;
 const finiteSelectors = new Set<string>([
   ...CP015_BATCH_LIMITS.keys(), ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...CP018_BATCH_LIMITS.keys(), ...capacities.keys(),
 ]);
 const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...CP018_BATCH_LIMITS, ...capacities]);
+const cp003Capacity: Record<string, number> = getCP003BreadthReport().capacities;
 const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
 // The chapter runtime generates review candidates. Only an approved version
 // receives the release permissions in admin-question-conversion.
@@ -439,7 +440,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         ({ family, difficulty, generationSeed, question } = selectOrigin(
           difficulty, mixed, selection.familyId, generationSeed, preliminarySeed - 1,
         ));
-      } else if (cp.cpId === "PUN-001-CP001") {
+      } else if (cp.cpId === "PUN-001-CP001" || cp.cpId === "PUN-001-CP003") {
         // A different set of choices does not make a repeated prompt fresh.
         const mixed = requestedDifficulty === "Mixed" && !selection.familyId && !!selection.cpId && !!used;
         const eligible = selection.familyId ? [family] : cp.families.filter(f =>
@@ -456,17 +457,21 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           if (found) break;
           family = candidate;
           if (mixed) difficulty = candidate.targetDifficulties[0]!;
-          const capacity = cp001Capacity[family.familyId]!;
+          const isCP3 = cp.cpId === "PUN-001-CP003";
+          const capacity = isCP3
+            ? cp003Capacity[family.familyId] ?? batchLimits.get(cp.cpId + "-" + family.familyId)!
+            : cp001Capacity[family.familyId]!;
+          const stride = isCP3 ? cp003RetryStride(capacity) : 1;
           const attempts = Math.min(capacity, batchKeys.size + (used?.size ?? 0) + 1);
           for (let step = 0; step < attempts; step++) {
-            generationSeed = firstSeed + step;
+            generationSeed = firstSeed + (step * stride) % capacity;
             question = family.generate(generationSeed, difficulty);
             const stem = question.stem.normalize("NFC").trim();
-            if (batchKeys.has(stem)) continue;
+            if (!isCP3 && batchKeys.has(stem)) continue;
             const key = punKey(stem, question.options, question.id, question.correctIndex);
-            if (used?.has(key)) continue;
+            if (used?.has(key) || (isCP3 && batchKeys.has(key))) continue;
             familyCounts.set(family.familyId, (familyCounts.get(family.familyId) ?? 0) + 1);
-            batchKeys.add(stem);
+            batchKeys.add(isCP3 ? key : stem);
             used?.add(key);
             found = true;
             break;
