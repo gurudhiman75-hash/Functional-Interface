@@ -17,7 +17,7 @@ import { CP010_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP
 import { CP011_FAMILIES, getCP011BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP011";
 import { CP012_FAMILIES, getCP012BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP012";
 import { CP013_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP013";
-import { CP014_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP014";
+import { CP014_BATCH_LIMITS, CP014_FAMILIES, getCP014BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP014";
 import { CP015_AUTHORITY_COUNT, CP015_BATCH_LIMITS, CP015_CAPACITY, CP015_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP015";
 import { CP016_AUTHORITY_COUNT, CP016_BATCH_LIMITS, CP016_CAPACITY, CP016_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP016";
 import { CP017_AUTHORITY_COUNT, CP017_BATCH_LIMITS, CP017_CAPACITY, CP017_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP017";
@@ -76,10 +76,11 @@ export const PUN_001_QUESTION_STUDIO_CP_IDS_V1 = Object.freeze(
 
 const idioms = getCP011BreadthReport();
 const proverbs = getCP012BreadthReport();
+const reading = getCP014BreadthReport();
 // Frozen totals for the checkpoints whose corpora have not changed since closure.
-const FIXED_AUTHORITIES = 3525;
-const FIXED_CAPACITY = 9755413432;
-const batchLimits = new Map<string, number>([...extraLimits, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS]);
+const FIXED_AUTHORITIES = 3024;
+const FIXED_CAPACITY = 9755410957;
+const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS]);
 const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
 // The chapter runtime generates review candidates. Only an approved version
 // receives the release permissions in admin-question-conversion.
@@ -276,9 +277,11 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
     chapterFreezeStatus: "CP001_017_EDITORIAL_REVIEW_PENDING",
     pendingEditorialCheckpoints: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
     atomicAuthorityCount: FIXED_AUTHORITIES + idioms.totalAtomicAuthorities + proverbs.totalAtomicAuthorities
+      + reading.totalAtomicAuthorities
       + CP015_AUTHORITY_COUNT + CP016_AUTHORITY_COUNT + CP017_AUTHORITY_COUNT + extraCapacity,
     questionFamilyCount: cpDefinitions.reduce((n, cp) => n + cp.families.length, 0),
     aggregateSemanticCapacity: FIXED_CAPACITY + idioms.totalSemanticCapacity + proverbs.totalSemanticCapacity
+      + reading.totalSemanticCapacity
       + CP015_CAPACITY + CP016_CAPACITY + CP017_CAPACITY + CP001_ADDED_CAPACITY + extraCapacity,
     humanReviewApproved: false,
     chapterContentComplete: true,

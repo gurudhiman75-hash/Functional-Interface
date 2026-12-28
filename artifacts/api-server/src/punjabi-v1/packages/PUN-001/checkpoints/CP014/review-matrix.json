@@ -1,6 +1,6 @@
 {
   "cpId": "PUN-001-CP014",
-  "status": "HUMAN_APPROVED",
+  "status": "AWAITING_HUMAN_REVIEW",
   "authorityInventory": {
     "passages": 50,
     "passageQuestions": 190,
@@ -8,13 +8,14 @@
     "vocabularyContext": 30,
     "supportedStatements": 30,
     "sentenceTranslations": 36,
-    "totalAtomic": 501
+    "totalAtomic": 609,
+    "words": 108
   },
-  "semanticCapacity": 2475,
-  "totalReviewQuestions": 120,
+  "semanticCapacity": 2671,
+  "totalReviewQuestions": 152,
   "difficulty": {
-    "Easy": 40,
-    "Medium": 40,
+    "Easy": 54,
+    "Medium": 58,
     "Hard": 40
   },
   "families": {
@@ -30,10 +31,13 @@
     "F10": 4,
     "F11": 16,
     "F12": 4,
-    "F13": 16
+    "F13": 16,
+    "F15": 14,
+    "F16": 8,
+    "F17": 10
   },
   "requirements": [
-    "all 13 families represented",
+    "all 16 families represented",
     "all 4 F08 truth outcomes represented",
     "all vocabulary tokens occur in their referenced passages",
     "all supported-statement authorities reference an existing passage",
@@ -46,5 +50,5 @@
     "REVIEW_ONLY lifecycle"
   ],
   "approvedReviewedSha": "20e78288f6e4e5ee8a5488a05ed3780ea6b79cc2",
-  "approvalDate": "2026-09-24"
+  "earlierApprovalDate": "2026-09-24"
 }

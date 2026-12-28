@@ -1,3 +1,4 @@
+import { CP014_WORDS } from "./CP014-word-authorities";
 import assert from "node:assert/strict";
 import { CP014_ADMIN_TERMS } from "./CP014-authorities";
 import { CP014_ALL_PASSAGES } from "./CP014-passages";
@@ -10,7 +11,7 @@ assert.equal(CP014_ADMIN_TERMS.length,215);
 assert.equal(CP014_VOCABULARY_AUTHORITIES.length,30);
 assert.equal(CP014_SUPPORT_AUTHORITIES.length,30);
 assert.equal(CP014_TRANSLATION_AUTHORITIES.length,36);
-assert.equal(CP014_FAMILIES.length,13);
+assert.equal(CP014_FAMILIES.length,16);
 
 const banned=/(ਟਕਸਾਲੀ|ਸਿੱਧੇ ਅਰਥ|ਪ੍ਰਮਾਣਿਤ|ਬਾਕੀ ਤਿੰਨ|ਬਾਕੀ ਵਿਕਲਪ|ਟ੍ਰਿਕ|ਸ਼ਾਰਟਕੱਟ)/u;
 const passageIds=new Set<string>(),qIds=new Set<string>();
@@ -88,6 +89,17 @@ for(const a of CP014_TRANSLATION_AUTHORITIES){
 assert.equal(translationGroups.size,9);
 for(const [group,count] of translationGroups)assert.equal(count,4,group+": translation group must contain four authorities");
 
+const wordsEn=new Set<string>(),wordsPa=new Set<string>();
+for(const w of CP014_WORDS){
+ assert(!wordsEn.has(w.english)&&!wordsPa.has(w.punjabi),w.id+": duplicate word");wordsEn.add(w.english);wordsPa.add(w.punjabi);
+ assert(!englishConcepts.has(normEn(w.english)),w.id+": already an administrative term");
+ assert(!/[A-Za-z]/.test(w.punjabi)&&w.punjabi===w.punjabi.normalize("NFC"),w.id);
+ assert(CP014_WORDS.filter(x=>x.group===w.group).length>=8,w.group+": group too small");
+}
+const term=(en:string)=>CP014_ADMIN_TERMS.find(x=>x.englishTerm===en)?.punjabiTerm;
+assert.equal(term("Plaintiff"),"ਮੁੱਦਈ".normalize("NFC"));
+assert.equal(term("Defendant"),"ਮੁੱਦਾਅਲਾ".normalize("NFC"));
+
 const breadth=getCP014BreadthReport();
 assert.equal(breadth.passageCount,50);
 assert.equal(breadth.passageQuestionAuthorities,190);
@@ -95,8 +107,8 @@ assert.equal(breadth.administrativeAuthorities,215);
 assert.equal(breadth.vocabularyAuthorities,30);
 assert.equal(breadth.supportedStatementAuthorities,30);
 assert.equal(breadth.sentenceTranslationAuthorities,36);
-assert.equal(breadth.totalAtomicAuthorities,501);
-assert.equal(breadth.totalSemanticCapacity,2475);
+assert.equal(breadth.totalAtomicAuthorities,609);
+assert.equal(breadth.totalSemanticCapacity,2671);
 
 const global=new Set<string>();
 const f08Outcomes=new Set<string>();
@@ -138,12 +150,14 @@ for(const family of CP014_FAMILIES){
   :family.familyId==="F07"?190
   :(family.familyId==="F04"||family.familyId==="F05"||family.familyId==="F06"||family.familyId==="F08")?215
   :(family.familyId==="F09"||family.familyId==="F10")?30
+  :(family.familyId==="F15"||family.familyId==="F16")?88
+  :family.familyId==="F17"?20
   :36;
  assert.equal(primaryCoverage.size,expected,family.familyId+": exhaustive primary authority coverage required");
  if(family.familyId==="F07")assert.equal(secondaryCoverage.size,190,"F07 must exercise all passage questions in second position");
  if(family.familyId==="F08")assert.equal(secondaryCoverage.size,215,"F08 must exercise all admin authorities in second position");
 }
-assert.equal(global.size,2475);
+assert.equal(global.size,2671);
 assert.equal(f08Outcomes.size,4,"F08 must expose all four truth outcomes");
 
 const easy=CP014_FAMILIES.find(x=>x.familyId==="F01")!.generate(1,"Easy");
