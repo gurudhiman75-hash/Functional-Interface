@@ -331,6 +331,7 @@ const RULES: ReadonlyArray<readonly [from: string, to: string]> = [
   ["ਖਰਚਿਆਂ", "ਖ਼ਰਚਿਆਂ"],
   ["ਕਾਲੇਜੀਅਮ", "ਕੌਲਿਜੀਅਮ"],
   ["ਰਾਸ਼ਟਰੀ ਨਿਆਂਇਕ", "ਕੌਮੀ ਨਿਆਂਇਕ"],
+  ["ਪ੍ਰਤੀਸ਼ਤ", "ਫ਼ੀਸਦੀ"],
 ];
 
 const escapeRegExp = (text: string) => text.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
