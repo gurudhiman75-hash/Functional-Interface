@@ -2303,6 +2303,38 @@
    "explanation": "ਤੇਰਾਂ ਵਿੱਚੋਂ ਬਾਰਾਂ ਬਸਤੀਆਂ ਨੇ ਨੁਮਾਇੰਦੇ ਭੇਜੇ।"
   }
  },
+ "WHI-CP003-Q055": {
+  "en": {
+   "stem": "Which is the correct match?",
+   "options": [
+    "Rousseau – Two Treatises of Government",
+    "Thomas Paine – Common Sense",
+    "John Locke – The Social Contract",
+    "Voltaire – The Spirit of the Laws"
+   ],
+   "explanation": "Rousseau wrote ‘The Social Contract’, Locke ‘Two Treatises of Government’ and Montesquieu ‘The Spirit of the Laws’."
+  },
+  "hi": {
+   "stem": "सही सुमेलित युग्म कौन-सा है?",
+   "options": [
+    "रूसो – टू ट्रीटीजेज ऑफ गवर्नमेंट",
+    "थॉमस पेन – कॉमन सेंस",
+    "जॉन लॉक – द सोशल कॉन्ट्रैक्ट",
+    "वाल्टेयर – द स्पिरिट ऑफ द लॉज"
+   ],
+   "explanation": "‘द सोशल कॉन्ट्रैक्ट’ रूसो ने, ‘टू ट्रीटीजेज ऑफ गवर्नमेंट’ लॉक ने और ‘द स्पिरिट ऑफ द लॉज’ मॉन्टेस्क्यू ने लिखी।"
+  },
+  "pa": {
+   "stem": "ਸਹੀ ਜੋੜਾ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਰੂਸੋ – ਟੂ ਟ੍ਰੀਟੀਜ਼ਜ਼ ਆਫ਼ ਗਵਰਨਮੈਂਟ",
+    "ਥਾਮਸ ਪੇਨ – ਕਾਮਨ ਸੈਂਸ",
+    "ਜੌਨ ਲੌਕ – ਦਿ ਸੋਸ਼ਲ ਕੰਟਰੈਕਟ",
+    "ਵੋਲਟੇਅਰ – ਦਿ ਸਪਿਰਿਟ ਆਫ਼ ਦਿ ਲਾਅਜ਼"
+   ],
+   "explanation": "‘ਦਿ ਸੋਸ਼ਲ ਕੰਟਰੈਕਟ’ ਰੂਸੋ ਨੇ, ‘ਟੂ ਟ੍ਰੀਟੀਜ਼ਜ਼ ਆਫ਼ ਗਵਰਨਮੈਂਟ’ ਲੌਕ ਨੇ ਅਤੇ ‘ਦਿ ਸਪਿਰਿਟ ਆਫ਼ ਦਿ ਲਾਅਜ਼’ ਮੋਂਤੇਸਕਿਊ ਨੇ ਲਿਖੀ।"
+  }
+ },
  "WHI-CP003-Q057": {
   "en": {
    "stem": "Which king ruled Britain when the American colonies became independent?",
@@ -6237,6 +6269,5190 @@
     "ਫਰੈਂਕਲਿਨ ਡੀ. ਰੂਜ਼ਵੈਲਟ"
    ],
    "explanation": "ਜੁਲਾਈ ਵਿੱਚ ਪੌਟਸਡੈਮ ਵਿਖੇ ਟਰੂਮੈਨ ਨੇ ਉਸ ਦੀ ਥਾਂ ਲਈ।"
+  }
+ },
+ "WHI-CP011-Q003": {
+  "en": {
+   "stem": "Where is the headquarters of the United Nations?",
+   "options": [
+    "Geneva",
+    "Washington, D.C.",
+    "New York",
+    "Paris"
+   ],
+   "explanation": "John D. Rockefeller Jr. gave the money for the land."
+  },
+  "hi": {
+   "stem": "संयुक्त राष्ट्र का मुख्यालय कहाँ है?",
+   "options": [
+    "जिनेवा",
+    "वॉशिंगटन डी.सी.",
+    "न्यूयॉर्क",
+    "पेरिस"
+   ],
+   "explanation": "इसकी भूमि के लिए धन जॉन डी. रॉकफेलर जूनियर ने दिया।"
+  },
+  "pa": {
+   "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਜਨੇਵਾ",
+    "ਵਾਸ਼ਿੰਗਟਨ ਡੀ.ਸੀ.",
+    "ਨਿਊਯਾਰਕ",
+    "ਪੈਰਿਸ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਜ਼ਮੀਨ ਲਈ ਪੈਸਾ ਜੌਨ ਡੀ. ਰੌਕਫੈਲਰ ਜੂਨੀਅਰ ਨੇ ਦਿੱਤਾ।"
+  }
+ },
+ "WHI-CP011-Q007": {
+  "en": {
+   "stem": "Who was the first Secretary-General of the United Nations?",
+   "options": [
+    "Dag Hammarskjöld",
+    "U Thant",
+    "Trygve Lie",
+    "Kofi Annan"
+   ],
+   "explanation": "He was from Norway and held office from 1946 to 1952."
+  },
+  "hi": {
+   "stem": "संयुक्त राष्ट्र के पहले महासचिव कौन थे?",
+   "options": [
+    "डैग हैमरशोल्ड",
+    "यू थांट",
+    "ट्रिग्वे ली",
+    "कोफी अन्नान"
+   ],
+   "explanation": "वे नॉर्वे के थे और 1946 से 1952 तक पद पर रहे।"
+  },
+  "pa": {
+   "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦਾ ਪਹਿਲਾ ਜਨਰਲ ਸਕੱਤਰ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਡਾਗ ਹੈਮਰਸ਼ੋਲਡ",
+    "ਯੂ ਥਾਂਟ",
+    "ਟ੍ਰਿਗਵੇ ਲੀ",
+    "ਕੋਫ਼ੀ ਅੰਨਾਨ"
+   ],
+   "explanation": "ਉਹ ਨਾਰਵੇ ਦਾ ਸੀ ਅਤੇ 1946 ਤੋਂ 1952 ਤੱਕ ਅਹੁਦੇ ਉੱਤੇ ਰਿਹਾ।"
+  }
+ },
+ "WHI-CP011-Q008": {
+  "en": {
+   "stem": "Human Rights Day is kept on 10 December because on that day in 1948 the UN adopted the",
+   "options": [
+    "UN Charter",
+    "Genocide Convention",
+    "Geneva Conventions",
+    "Universal Declaration of Human Rights"
+   ],
+   "explanation": "Eleanor Roosevelt headed the committee that drafted it."
+  },
+  "hi": {
+   "stem": "10 दिसंबर को मानवाधिकार दिवस इसलिए मनाते हैं कि 1948 में इस दिन संयुक्त राष्ट्र ने क्या अपनाया?",
+   "options": [
+    "संयुक्त राष्ट्र चार्टर",
+    "नरसंहार समझौता",
+    "जिनेवा समझौते",
+    "मानवाधिकारों की सार्वभौम घोषणा"
+   ],
+   "explanation": "इसका मसौदा बनाने वाली समिति की अध्यक्ष एलेनॉर रूजवेल्ट थीं।"
+  },
+  "pa": {
+   "stem": "10 ਦਸੰਬਰ ਨੂੰ ਮਨੁੱਖੀ ਹੱਕ ਦਿਵਸ ਇਸ ਲਈ ਮਨਾਉਂਦੇ ਹਨ ਕਿ 1948 ਵਿੱਚ ਇਸ ਦਿਨ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਨੇ ਕੀ ਅਪਣਾਇਆ?",
+   "options": [
+    "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਚਾਰਟਰ",
+    "ਨਸਲਕੁਸ਼ੀ ਸਮਝੌਤਾ",
+    "ਜਨੇਵਾ ਸਮਝੌਤੇ",
+    "ਮਨੁੱਖੀ ਹੱਕਾਂ ਦਾ ਸਰਬਵਿਆਪੀ ਐਲਾਨਨਾਮਾ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਖਰੜਾ ਬਣਾਉਣ ਵਾਲੀ ਕਮੇਟੀ ਦੀ ਮੁਖੀ ਐਲੇਨੋਰ ਰੂਜ਼ਵੈਲਟ ਸੀ।"
+  }
+ },
+ "WHI-CP011-Q009": {
+  "en": {
+   "stem": "The name ‘United Nations’ was suggested by",
+   "options": [
+    "Franklin D. Roosevelt",
+    "Winston Churchill",
+    "Woodrow Wilson",
+    "Joseph Stalin"
+   ],
+   "explanation": "It was first used in the Declaration of 1 January 1942."
+  },
+  "hi": {
+   "stem": "‘संयुक्त राष्ट्र’ (यूनाइटेड नेशंस) नाम किसने सुझाया?",
+   "options": [
+    "फ्रैंकलिन डी. रूजवेल्ट",
+    "विंस्टन चर्चिल",
+    "वुडरो विल्सन",
+    "जोसेफ स्टालिन"
+   ],
+   "explanation": "इसका पहला प्रयोग 1 जनवरी 1942 की घोषणा में हुआ।"
+  },
+  "pa": {
+   "stem": "‘ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ’ (ਯੂਨਾਈਟਿਡ ਨੇਸ਼ਨਜ਼) ਨਾਂ ਕਿਸ ਨੇ ਸੁਝਾਇਆ?",
+   "options": [
+    "ਫਰੈਂਕਲਿਨ ਡੀ. ਰੂਜ਼ਵੈਲਟ",
+    "ਵਿੰਸਟਨ ਚਰਚਿਲ",
+    "ਵੁਡਰੋ ਵਿਲਸਨ",
+    "ਜੋਸਫ਼ ਸਟਾਲਿਨ"
+   ],
+   "explanation": "ਇਹ ਪਹਿਲੀ ਵਾਰ 1 ਜਨਵਰੀ 1942 ਦੇ ਐਲਾਨਨਾਮੇ ਵਿੱਚ ਵਰਤਿਆ ਗਿਆ।"
+  }
+ },
+ "WHI-CP011-Q010": {
+  "en": {
+   "stem": "The International Court of Justice sits at",
+   "options": [
+    "Geneva",
+    "The Hague",
+    "New York",
+    "Vienna"
+   ],
+   "explanation": "It has 15 judges, each elected for nine years."
+  },
+  "hi": {
+   "stem": "अंतरराष्ट्रीय न्यायालय कहाँ स्थित है?",
+   "options": [
+    "जिनेवा",
+    "हेग",
+    "न्यूयॉर्क",
+    "वियना"
+   ],
+   "explanation": "इसमें 15 न्यायाधीश नौ वर्ष के लिए चुने जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਕੌਮਾਂਤਰੀ ਅਦਾਲਤ (ਇੰਟਰਨੈਸ਼ਨਲ ਕੋਰਟ ਆਫ਼ ਜਸਟਿਸ) ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਜਨੇਵਾ",
+    "ਹੇਗ",
+    "ਨਿਊਯਾਰਕ",
+    "ਵੀਆਨਾ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ 15 ਜੱਜ ਨੌਂ ਸਾਲ ਲਈ ਚੁਣੇ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ "WHI-CP011-Q011": {
+  "en": {
+   "stem": "How many official languages does the United Nations have?",
+   "options": [
+    "Five",
+    "Four",
+    "Six",
+    "Seven"
+   ],
+   "explanation": "They are English, French, Russian, Chinese, Spanish and Arabic."
+  },
+  "hi": {
+   "stem": "संयुक्त राष्ट्र की कितनी आधिकारिक भाषाएँ हैं?",
+   "options": [
+    "पाँच",
+    "चार",
+    "छह",
+    "सात"
+   ],
+   "explanation": "ये अंग्रेजी, फ्रेंच, रूसी, चीनी, स्पेनी और अरबी हैं।"
+  },
+  "pa": {
+   "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦੀਆਂ ਕਿੰਨੀਆਂ ਸਰਕਾਰੀ ਭਾਸ਼ਾਵਾਂ ਹਨ?",
+   "options": [
+    "ਪੰਜ",
+    "ਚਾਰ",
+    "ਛੇ",
+    "ਸੱਤ"
+   ],
+   "explanation": "ਇਹ ਅੰਗਰੇਜ਼ੀ, ਫ਼ਰਾਂਸੀਸੀ, ਰੂਸੀ, ਚੀਨੀ, ਸਪੇਨੀ ਅਤੇ ਅਰਬੀ ਹਨ।"
+  }
+ },
+ "WHI-CP011-Q023": {
+  "en": {
+   "stem": "When was the number of Security Council members raised from 11 to 15?",
+   "options": [
+    "1945",
+    "1971",
+    "1965",
+    "1991"
+   ],
+   "explanation": "The non-permanent seats went up from 6 to 10."
+  },
+  "hi": {
+   "stem": "सुरक्षा परिषद के सदस्यों की संख्या 11 से 15 कब की गई?",
+   "options": [
+    "1945",
+    "1971",
+    "1965",
+    "1991"
+   ],
+   "explanation": "अस्थायी सीटें 6 से बढ़कर 10 हुईं।"
+  },
+  "pa": {
+   "stem": "ਸੁਰੱਖਿਆ ਕੌਂਸਲ ਦੇ ਮੈਂਬਰਾਂ ਦੀ ਗਿਣਤੀ 11 ਤੋਂ 15 ਕਦੋਂ ਕੀਤੀ ਗਈ?",
+   "options": [
+    "1945",
+    "1971",
+    "1965",
+    "1991"
+   ],
+   "explanation": "ਅਸਥਾਈ ਸੀਟਾਂ 6 ਤੋਂ ਵਧ ਕੇ 10 ਹੋਈਆਂ।"
+  }
+ },
+ "WHI-CP011-Q026": {
+  "en": {
+   "stem": "The General Assembly admits a new member to the UN on the recommendation of the",
+   "options": [
+    "Secretariat",
+    "Security Council",
+    "International Court of Justice",
+    "Trusteeship Council"
+   ],
+   "explanation": "This is laid down in Article 4 of the UN Charter."
+  },
+  "hi": {
+   "stem": "महासभा किसकी सिफारिश पर संयुक्त राष्ट्र में नए सदस्य को प्रवेश देती है?",
+   "options": [
+    "सचिवालय",
+    "सुरक्षा परिषद",
+    "अंतरराष्ट्रीय न्यायालय",
+    "न्यासिता परिषद"
+   ],
+   "explanation": "यह संयुक्त राष्ट्र चार्टर के अनुच्छेद 4 में है।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਂਸਭਾ ਕਿਸ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਉੱਤੇ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਵਿੱਚ ਨਵਾਂ ਮੈਂਬਰ ਸ਼ਾਮਲ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "ਸਕੱਤਰੇਤ",
+    "ਸੁਰੱਖਿਆ ਕੌਂਸਲ",
+    "ਕੌਮਾਂਤਰੀ ਅਦਾਲਤ",
+    "ਟਰੱਸਟੀਸ਼ਿਪ ਕੌਂਸਲ"
+   ],
+   "explanation": "ਇਹ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਚਾਰਟਰ ਦੇ ਆਰਟੀਕਲ 4 ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "WHI-CP011-Q031": {
+  "en": {
+   "stem": "Where are the headquarters of both the IMF and the World Bank?",
+   "options": [
+    "New York",
+    "Geneva",
+    "Washington, D.C.",
+    "Paris"
+   ],
+   "explanation": "The WTO has its headquarters in Geneva."
+  },
+  "hi": {
+   "stem": "आईएमएफ और विश्व बैंक दोनों का मुख्यालय कहाँ है?",
+   "options": [
+    "न्यूयॉर्क",
+    "जिनेवा",
+    "वॉशिंगटन डी.सी.",
+    "पेरिस"
+   ],
+   "explanation": "डब्ल्यूटीओ का मुख्यालय जिनेवा में है।"
+  },
+  "pa": {
+   "stem": "ਆਈਐੱਮਐੱਫ਼ ਅਤੇ ਵਿਸ਼ਵ ਬੈਂਕ ਦੋਵਾਂ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਨਿਊਯਾਰਕ",
+    "ਜਨੇਵਾ",
+    "ਵਾਸ਼ਿੰਗਟਨ ਡੀ.ਸੀ.",
+    "ਪੈਰਿਸ"
+   ],
+   "explanation": "ਡਬਲਿਊਟੀਓ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਜਨੇਵਾ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "WHI-CP011-Q032": {
+  "en": {
+   "stem": "Who was the first Indian, and the first woman, to be President of the UN General Assembly?",
+   "options": [
+    "Sarojini Naidu",
+    "Indira Gandhi",
+    "Sucheta Kripalani",
+    "Vijaya Lakshmi Pandit"
+   ],
+   "explanation": "She was elected in 1953."
+  },
+  "hi": {
+   "stem": "संयुक्त राष्ट्र महासभा की पहली भारतीय और पहली महिला अध्यक्ष कौन थीं?",
+   "options": [
+    "सरोजिनी नायडू",
+    "इंदिरा गांधी",
+    "सुचेता कृपलानी",
+    "विजयलक्ष्मी पंडित"
+   ],
+   "explanation": "वे 1953 में चुनी गईं।"
+  },
+  "pa": {
+   "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਮਹਾਂਸਭਾ ਦੀ ਪਹਿਲੀ ਭਾਰਤੀ ਅਤੇ ਪਹਿਲੀ ਔਰਤ ਪ੍ਰਧਾਨ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਸਰੋਜਨੀ ਨਾਇਡੂ",
+    "ਇੰਦਰਾ ਗਾਂਧੀ",
+    "ਸੁਚੇਤਾ ਕ੍ਰਿਪਲਾਨੀ",
+    "ਵਿਜੈਲਕਸ਼ਮੀ ਪੰਡਿਤ"
+   ],
+   "explanation": "ਉਹ 1953 ਵਿੱਚ ਚੁਣੀ ਗਈ।"
+  }
+ },
+ "WHI-CP011-Q034": {
+  "en": {
+   "stem": "Which UN Secretary-General died in an air crash in Africa in 1961?",
+   "options": [
+    "Trygve Lie",
+    "Dag Hammarskjöld",
+    "U Thant",
+    "Kurt Waldheim"
+   ],
+   "explanation": "He was given the Nobel Peace Prize after his death."
+  },
+  "hi": {
+   "stem": "1961 में अफ्रीका में विमान दुर्घटना में किस संयुक्त राष्ट्र महासचिव की मृत्यु हुई?",
+   "options": [
+    "ट्रिग्वे ली",
+    "डैग हैमरशोल्ड",
+    "यू थांट",
+    "कुर्ट वाल्डहाइम"
+   ],
+   "explanation": "उन्हें मरणोपरांत नोबेल शांति पुरस्कार दिया गया।"
+  },
+  "pa": {
+   "stem": "1961 ਵਿੱਚ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਹਵਾਈ ਹਾਦਸੇ ਵਿੱਚ ਕਿਸ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਜਨਰਲ ਸਕੱਤਰ ਦੀ ਮੌਤ ਹੋਈ?",
+   "options": [
+    "ਟ੍ਰਿਗਵੇ ਲੀ",
+    "ਡਾਗ ਹੈਮਰਸ਼ੋਲਡ",
+    "ਯੂ ਥਾਂਟ",
+    "ਕੁਰਟ ਵਾਲਡਹਾਈਮ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਮੌਤ ਤੋਂ ਬਾਅਦ ਨੋਬਲ ਸ਼ਾਂਤੀ ਇਨਾਮ ਦਿੱਤਾ ਗਿਆ।"
+  }
+ },
+ "WHI-CP011-Q036": {
+  "en": {
+   "stem": "In 1971 the People’s Republic of China took the UN seat held until then by",
+   "options": [
+    "Hong Kong",
+    "Tibet",
+    "Mongolia",
+    "Taiwan (Republic of China)"
+   ],
+   "explanation": "General Assembly Resolution 2758 made the change."
+  },
+  "hi": {
+   "stem": "1971 में चीनी जनवादी गणराज्य ने संयुक्त राष्ट्र में किसकी सीट ली?",
+   "options": [
+    "हांगकांग",
+    "तिब्बत",
+    "मंगोलिया",
+    "ताइवान (चीन गणराज्य)"
+   ],
+   "explanation": "यह परिवर्तन महासभा के प्रस्ताव 2758 से हुआ।"
+  },
+  "pa": {
+   "stem": "1971 ਵਿੱਚ ਚੀਨ ਦੇ ਲੋਕ ਗਣਰਾਜ ਨੇ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਵਿੱਚ ਕਿਸ ਦੀ ਸੀਟ ਲਈ?",
+   "options": [
+    "ਹਾਂਗਕਾਂਗ",
+    "ਤਿੱਬਤ",
+    "ਮੰਗੋਲੀਆ",
+    "ਤਾਈਵਾਨ (ਚੀਨੀ ਗਣਰਾਜ)"
+   ],
+   "explanation": "ਇਹ ਤਬਦੀਲੀ ਮਹਾਂਸਭਾ ਦੇ ਮਤੇ 2758 ਨਾਲ ਹੋਈ।"
+  }
+ },
+ "WHI-CP011-Q038": {
+  "en": {
+   "stem": "Who was the first UN Secretary-General from Asia?",
+   "options": [
+    "Ban Ki-moon",
+    "U Thant",
+    "Kofi Annan",
+    "Boutros Boutros-Ghali"
+   ],
+   "explanation": "He was from Burma. Ban Ki-moon was from South Korea."
+  },
+  "hi": {
+   "stem": "एशिया से संयुक्त राष्ट्र के पहले महासचिव कौन थे?",
+   "options": [
+    "बान की-मून",
+    "यू थांट",
+    "कोफी अन्नान",
+    "बुतरस बुतरस-घाली"
+   ],
+   "explanation": "वे बर्मा के थे। बान की-मून दक्षिण कोरिया के थे।"
+  },
+  "pa": {
+   "stem": "ਏਸ਼ੀਆ ਤੋਂ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦਾ ਪਹਿਲਾ ਜਨਰਲ ਸਕੱਤਰ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਬਾਨ ਕੀ-ਮੂਨ",
+    "ਯੂ ਥਾਂਟ",
+    "ਕੋਫ਼ੀ ਅੰਨਾਨ",
+    "ਬੁਤਰੋਸ ਬੁਤਰੋਸ-ਘਾਲੀ"
+   ],
+   "explanation": "ਉਹ ਬਰਮਾ ਦਾ ਸੀ। ਬਾਨ ਕੀ-ਮੂਨ ਦੱਖਣੀ ਕੋਰੀਆ ਦਾ ਸੀ।"
+  }
+ },
+ "WHI-CP011-Q044": {
+  "en": {
+   "stem": "Who was appointed Caretaker Secretary-General of the UN from 1 January 2027?",
+   "options": [
+    "Rebeca Grynspan",
+    "Amina Mohammed",
+    "Michelle Bachelet",
+    "Catherine Pollard"
+   ],
+   "explanation": "She is from Guyana. António Guterres’s term ended on 31 December 2026."
+  },
+  "hi": {
+   "stem": "1 जनवरी 2027 से संयुक्त राष्ट्र की कार्यवाहक महासचिव किसे नियुक्त किया गया?",
+   "options": [
+    "रेबेका ग्रिन्सपैन",
+    "अमीना मोहम्मद",
+    "मिशेल बैचलेट",
+    "कैथरीन पोलार्ड"
+   ],
+   "explanation": "वे गुयाना की हैं। एंटोनियो गुटेरेस का कार्यकाल 31 दिसंबर 2026 को समाप्त हुआ।"
+  },
+  "pa": {
+   "stem": "1 ਜਨਵਰੀ 2027 ਤੋਂ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦੀ ਕਾਰਜਕਾਰੀ ਜਨਰਲ ਸਕੱਤਰ ਕਿਸ ਨੂੰ ਲਾਇਆ ਗਿਆ?",
+   "options": [
+    "ਰੇਬੇਕਾ ਗ੍ਰਿਨਸਪੈਨ",
+    "ਅਮੀਨਾ ਮੁਹੰਮਦ",
+    "ਮਿਸ਼ੇਲ ਬੈਚਲੇਟ",
+    "ਕੈਥਰੀਨ ਪੋਲਾਰਡ"
+   ],
+   "explanation": "ਉਹ ਗੁਆਨਾ ਦੀ ਹੈ। ਐਂਤੋਨੀਓ ਗੁਤੇਰੇਸ ਦਾ ਕਾਰਜਕਾਲ 31 ਦਸੰਬਰ 2026 ਨੂੰ ਖ਼ਤਮ ਹੋਇਆ।"
+  }
+ },
+ "WHI-CP011-Q045": {
+  "en": {
+   "stem": "Who was the Indian judge at the Tokyo war-crimes trial who gave a dissenting judgment?",
+   "options": [
+    "Radhabinod Pal",
+    "B. N. Rau",
+    "M. C. Setalvad",
+    "Nagendra Singh"
+   ],
+   "explanation": "He held that the accused were not guilty under the law of that time."
+  },
+  "hi": {
+   "stem": "टोक्यो युद्ध-अपराध मुकदमे में असहमति का निर्णय देने वाले भारतीय न्यायाधीश कौन थे?",
+   "options": [
+    "राधाबिनोद पाल",
+    "बी. एन. राव",
+    "एम. सी. सीतलवाड़",
+    "नागेंद्र सिंह"
+   ],
+   "explanation": "उनके अनुसार उस समय के कानून में अभियुक्त दोषी नहीं थे।"
+  },
+  "pa": {
+   "stem": "ਟੋਕੀਓ ਜੰਗੀ-ਜੁਰਮ ਮੁਕੱਦਮੇ ਵਿੱਚ ਅਸਹਿਮਤੀ ਦਾ ਫ਼ੈਸਲਾ ਦੇਣ ਵਾਲਾ ਭਾਰਤੀ ਜੱਜ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਰਾਧਾਬਿਨੋਦ ਪਾਲ",
+    "ਬੀ. ਐੱਨ. ਰਾਓ",
+    "ਐੱਮ. ਸੀ. ਸੀਤਲਵਾੜ",
+    "ਨਗਿੰਦਰ ਸਿੰਘ"
+   ],
+   "explanation": "ਉਸ ਮੁਤਾਬਕ ਉਸ ਸਮੇਂ ਦੇ ਕਾਨੂੰਨ ਵਿੱਚ ਮੁਲਜ਼ਮ ਦੋਸ਼ੀ ਨਹੀਂ ਸਨ।"
+  }
+ },
+ "WHI-CP011-Q047": {
+  "en": {
+   "stem": "For how long are the ten non-permanent members of the Security Council elected?",
+   "options": [
+    "1 year",
+    "3 years",
+    "2 years",
+    "5 years"
+   ],
+   "explanation": "Five of them are elected every year by the General Assembly."
+  },
+  "hi": {
+   "stem": "सुरक्षा परिषद के दस अस्थायी सदस्य कितने समय के लिए चुने जाते हैं?",
+   "options": [
+    "1 वर्ष",
+    "3 वर्ष",
+    "2 वर्ष",
+    "5 वर्ष"
+   ],
+   "explanation": "इनमें से पाँच हर वर्ष महासभा चुनती है।"
+  },
+  "pa": {
+   "stem": "ਸੁਰੱਖਿਆ ਕੌਂਸਲ ਦੇ ਦਸ ਅਸਥਾਈ ਮੈਂਬਰ ਕਿੰਨੇ ਸਮੇਂ ਲਈ ਚੁਣੇ ਜਾਂਦੇ ਹਨ?",
+   "options": [
+    "1 ਸਾਲ",
+    "3 ਸਾਲ",
+    "2 ਸਾਲ",
+    "5 ਸਾਲ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਪੰਜ ਹਰ ਸਾਲ ਮਹਾਂਸਭਾ ਚੁਣਦੀ ਹੈ।"
+  }
+ },
+ "WHI-CP011-Q048": {
+  "en": {
+   "stem": "Which was the last UN trust territory, becoming independent in 1994?",
+   "options": [
+    "Nauru",
+    "Samoa",
+    "Namibia",
+    "Palau"
+   ],
+   "explanation": "It is a small island country in the Pacific, once run by the USA."
+  },
+  "hi": {
+   "stem": "1994 में स्वतंत्र होने वाला अंतिम संयुक्त राष्ट्र न्यास क्षेत्र कौन-सा था?",
+   "options": [
+    "नाउरू",
+    "समोआ",
+    "नामीबिया",
+    "पालाऊ"
+   ],
+   "explanation": "यह प्रशांत का छोटा द्वीप देश है, जिसका प्रशासन पहले अमेरिका के पास था।"
+  },
+  "pa": {
+   "stem": "1994 ਵਿੱਚ ਆਜ਼ਾਦ ਹੋਣ ਵਾਲਾ ਆਖ਼ਰੀ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਟਰੱਸਟ ਇਲਾਕਾ ਕਿਹੜਾ ਸੀ?",
+   "options": [
+    "ਨੌਰੂ",
+    "ਸਮੋਆ",
+    "ਨਾਮੀਬੀਆ",
+    "ਪਾਲਾਊ"
+   ],
+   "explanation": "ਇਹ ਪ੍ਰਸ਼ਾਂਤ ਦਾ ਛੋਟਾ ਟਾਪੂ ਦੇਸ਼ ਹੈ, ਜਿਸ ਦਾ ਪ੍ਰਬੰਧ ਪਹਿਲਾਂ ਅਮਰੀਕਾ ਕੋਲ ਸੀ।"
+  }
+ },
+ "WHI-CP011-Q050": {
+  "en": {
+   "stem": "UNESCO has its headquarters in",
+   "options": [
+    "Geneva",
+    "Paris",
+    "Rome",
+    "Vienna"
+   ],
+   "explanation": "It works for education, science and culture and was founded in 1945."
+  },
+  "hi": {
+   "stem": "यूनेस्को का मुख्यालय कहाँ है?",
+   "options": [
+    "जिनेवा",
+    "पेरिस",
+    "रोम",
+    "वियना"
+   ],
+   "explanation": "यह शिक्षा, विज्ञान और संस्कृति के लिए काम करता है और 1945 में बना।"
+  },
+  "pa": {
+   "stem": "ਯੂਨੈਸਕੋ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਜਨੇਵਾ",
+    "ਪੈਰਿਸ",
+    "ਰੋਮ",
+    "ਵੀਆਨਾ"
+   ],
+   "explanation": "ਇਹ ਸਿੱਖਿਆ, ਵਿਗਿਆਨ ਅਤੇ ਸੱਭਿਆਚਾਰ ਲਈ ਕੰਮ ਕਰਦਾ ਹੈ ਅਤੇ 1945 ਵਿੱਚ ਬਣਿਆ।"
+  }
+ },
+ "WHI-CP011-Q052": {
+  "en": {
+   "stem": "Which UN agency is older than the UN itself, having been formed in 1919?",
+   "options": [
+    "WHO",
+    "UNICEF",
+    "FAO",
+    "ILO"
+   ],
+   "explanation": "It was set up by the Treaty of Versailles and won the Nobel Peace Prize in 1969."
+  },
+  "hi": {
+   "stem": "संयुक्त राष्ट्र की कौन-सी संस्था 1919 में बनी, यानी स्वयं संयुक्त राष्ट्र से पुरानी है?",
+   "options": [
+    "डब्ल्यूएचओ",
+    "यूनिसेफ",
+    "एफएओ",
+    "आईएलओ"
+   ],
+   "explanation": "यह वर्साय संधि से बनी और इसे 1969 में नोबेल शांति पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦੀ ਕਿਹੜੀ ਸੰਸਥਾ 1919 ਵਿੱਚ ਬਣੀ, ਭਾਵ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਤੋਂ ਵੀ ਪੁਰਾਣੀ ਹੈ?",
+   "options": [
+    "ਡਬਲਿਊਐੱਚਓ",
+    "ਯੂਨੀਸੈਫ਼",
+    "ਐੱਫਏਓ",
+    "ਆਈਐੱਲਓ"
+   ],
+   "explanation": "ਇਹ ਵਰਸਾਈ ਸੰਧੀ ਨਾਲ ਬਣੀ ਅਤੇ ਇਸ ਨੂੰ 1969 ਵਿੱਚ ਨੋਬਲ ਸ਼ਾਂਤੀ ਇਨਾਮ ਮਿਲਿਆ।"
+  }
+ },
+ "WHI-CP011-Q053": {
+  "en": {
+   "stem": "The first UN peacekeeping mission (UNTSO), set up in 1948, was sent to",
+   "options": [
+    "the Middle East",
+    "Korea",
+    "Congo",
+    "Cyprus"
+   ],
+   "explanation": "It watched the truce after the first Arab–Israeli war."
+  },
+  "hi": {
+   "stem": "1948 में बना संयुक्त राष्ट्र का पहला शांति मिशन (यूएनटीएसओ) कहाँ भेजा गया?",
+   "options": [
+    "मध्य पूर्व",
+    "कोरिया",
+    "कांगो",
+    "साइप्रस"
+   ],
+   "explanation": "इसने पहले अरब-इजराइल युद्ध के बाद युद्धविराम की निगरानी की।"
+  },
+  "pa": {
+   "stem": "1948 ਵਿੱਚ ਬਣਿਆ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦਾ ਪਹਿਲਾ ਸ਼ਾਂਤੀ ਮਿਸ਼ਨ (ਯੂਐੱਨਟੀਐੱਸਓ) ਕਿੱਥੇ ਭੇਜਿਆ ਗਿਆ?",
+   "options": [
+    "ਮੱਧ ਪੂਰਬ",
+    "ਕੋਰੀਆ",
+    "ਕਾਂਗੋ",
+    "ਸਾਈਪ੍ਰਸ"
+   ],
+   "explanation": "ਇਸ ਨੇ ਪਹਿਲੀ ਅਰਬ-ਇਜ਼ਰਾਈਲ ਜੰਗ ਤੋਂ ਬਾਅਦ ਜੰਗਬੰਦੀ ਦੀ ਨਿਗਰਾਨੀ ਕੀਤੀ।"
+  }
+ },
+ "WHI-CP011-Q054": {
+  "en": {
+   "stem": "Which country took over the permanent seat of the Soviet Union in the Security Council in 1991?",
+   "options": [
+    "Ukraine",
+    "Russia",
+    "Kazakhstan",
+    "Belarus"
+   ],
+   "explanation": "The seat of China had passed to the People’s Republic of China in 1971."
+  },
+  "hi": {
+   "stem": "1991 में सुरक्षा परिषद में सोवियत संघ की स्थायी सीट किस देश को मिली?",
+   "options": [
+    "यूक्रेन",
+    "रूस",
+    "कजाकिस्तान",
+    "बेलारूस"
+   ],
+   "explanation": "चीन की सीट 1971 में चीनी जनवादी गणराज्य को मिली थी।"
+  },
+  "pa": {
+   "stem": "1991 ਵਿੱਚ ਸੁਰੱਖਿਆ ਕੌਂਸਲ ਵਿੱਚ ਸੋਵੀਅਤ ਸੰਘ ਦੀ ਸਥਾਈ ਸੀਟ ਕਿਸ ਦੇਸ਼ ਨੂੰ ਮਿਲੀ?",
+   "options": [
+    "ਯੂਕਰੇਨ",
+    "ਰੂਸ",
+    "ਕਜ਼ਾਕਿਸਤਾਨ",
+    "ਬੇਲਾਰੂਸ"
+   ],
+   "explanation": "ਚੀਨ ਦੀ ਸੀਟ 1971 ਵਿੱਚ ਚੀਨੀ ਲੋਕ ਗਣਰਾਜ ਨੂੰ ਮਿਲੀ ਸੀ।"
+  }
+ },
+ "WHI-CP011-Q055": {
+  "en": {
+   "stem": "World Health Day, 7 April, marks the founding of the WHO in",
+   "options": [
+    "1945",
+    "1950",
+    "1948",
+    "1961"
+   ],
+   "explanation": "Its headquarters are in Geneva."
+  },
+  "hi": {
+   "stem": "7 अप्रैल का विश्व स्वास्थ्य दिवस डब्ल्यूएचओ की स्थापना की याद में है। यह कब बना?",
+   "options": [
+    "1945",
+    "1950",
+    "1948",
+    "1961"
+   ],
+   "explanation": "इसका मुख्यालय जिनेवा में है।"
+  },
+  "pa": {
+   "stem": "7 ਅਪ੍ਰੈਲ ਦਾ ਵਿਸ਼ਵ ਸਿਹਤ ਦਿਵਸ ਡਬਲਿਊਐੱਚਓ ਦੀ ਸਥਾਪਨਾ ਦੀ ਯਾਦ ਵਿੱਚ ਹੈ। ਇਹ ਕਦੋਂ ਬਣੀ?",
+   "options": [
+    "1945",
+    "1950",
+    "1948",
+    "1961"
+   ],
+   "explanation": "ਇਸ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਜਨੇਵਾ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "WHI-CP011-Q056": {
+  "en": {
+   "stem": "Which two States have the status of permanent observers at the UN?",
+   "options": [
+    "Taiwan and Kosovo",
+    "Switzerland and Monaco",
+    "Tibet and Cyprus",
+    "Vatican City and Palestine"
+   ],
+   "explanation": "Palestine got this status in 2012."
+  },
+  "hi": {
+   "stem": "संयुक्त राष्ट्र में स्थायी पर्यवेक्षक राज्य का दर्जा किन दो को है?",
+   "options": [
+    "ताइवान और कोसोवो",
+    "स्विट्जरलैंड और मोनाको",
+    "तिब्बत और साइप्रस",
+    "वेटिकन सिटी और फिलिस्तीन"
+   ],
+   "explanation": "फिलिस्तीन को यह दर्जा 2012 में मिला।"
+  },
+  "pa": {
+   "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਵਿੱਚ ਸਥਾਈ ਨਿਗਰਾਨ ਰਾਜ ਦਾ ਦਰਜਾ ਕਿਹੜੇ ਦੋ ਨੂੰ ਹੈ?",
+   "options": [
+    "ਤਾਈਵਾਨ ਅਤੇ ਕੋਸੋਵੋ",
+    "ਸਵਿਟਜ਼ਰਲੈਂਡ ਅਤੇ ਮੋਨਾਕੋ",
+    "ਤਿੱਬਤ ਅਤੇ ਸਾਈਪ੍ਰਸ",
+    "ਵੈਟੀਕਨ ਸਿਟੀ ਅਤੇ ਫ਼ਲਸਤੀਨ"
+   ],
+   "explanation": "ਫ਼ਲਸਤੀਨ ਨੂੰ ਇਹ ਦਰਜਾ 2012 ਵਿੱਚ ਮਿਲਿਆ।"
+  }
+ },
+ "WHI-CP011-Q057": {
+  "en": {
+   "stem": "Which agreement of 1947 on trade was replaced by the WTO in 1995?",
+   "options": [
+    "GATT",
+    "NAFTA",
+    "SAFTA",
+    "GATS"
+   ],
+   "explanation": "The WTO is based in Geneva."
+  },
+  "hi": {
+   "stem": "व्यापार के 1947 के किस समझौते की जगह 1995 में डब्ल्यूटीओ ने ली?",
+   "options": [
+    "गैट",
+    "नाफ्टा",
+    "साफ्टा",
+    "गैट्स"
+   ],
+   "explanation": "डब्ल्यूटीओ का मुख्यालय जिनेवा में है।"
+  },
+  "pa": {
+   "stem": "ਵਪਾਰ ਬਾਰੇ 1947 ਦੇ ਕਿਸ ਸਮਝੌਤੇ ਦੀ ਥਾਂ 1995 ਵਿੱਚ ਡਬਲਿਊਟੀਓ ਨੇ ਲਈ?",
+   "options": [
+    "ਗੈਟ",
+    "ਨਾਫ਼ਟਾ",
+    "ਸਾਫ਼ਟਾ",
+    "ਗੈਟਸ"
+   ],
+   "explanation": "ਡਬਲਿਊਟੀਓ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਜਨੇਵਾ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "WHI-CP011-Q058": {
+  "en": {
+   "stem": "Which country became the 193rd and newest member of the UN in 2011?",
+   "options": [
+    "Montenegro",
+    "South Sudan",
+    "Switzerland",
+    "East Timor"
+   ],
+   "explanation": "Montenegro had joined in 2006."
+  },
+  "hi": {
+   "stem": "2011 में संयुक्त राष्ट्र का 193वाँ और सबसे नया सदस्य कौन बना?",
+   "options": [
+    "मोंटेनेग्रो",
+    "दक्षिण सूडान",
+    "स्विट्जरलैंड",
+    "पूर्वी तिमोर"
+   ],
+   "explanation": "मोंटेनेग्रो 2006 में शामिल हुआ था।"
+  },
+  "pa": {
+   "stem": "2011 ਵਿੱਚ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦਾ 193ਵਾਂ ਅਤੇ ਸਭ ਤੋਂ ਨਵਾਂ ਮੈਂਬਰ ਕੌਣ ਬਣਿਆ?",
+   "options": [
+    "ਮੌਂਟੇਨੇਗਰੋ",
+    "ਦੱਖਣੀ ਸੂਡਾਨ",
+    "ਸਵਿਟਜ਼ਰਲੈਂਡ",
+    "ਪੂਰਬੀ ਤਿਮੋਰ"
+   ],
+   "explanation": "ਮੌਂਟੇਨੇਗਰੋ 2006 ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਇਆ ਸੀ।"
+  }
+ },
+ "WHI-CP011-Q059": {
+  "en": {
+   "stem": "How many countries were the founding members of the UN in 1945?",
+   "options": [
+    "50",
+    "45",
+    "51",
+    "26"
+   ],
+   "explanation": "India was one of them although it was not yet independent."
+  },
+  "hi": {
+   "stem": "1945 में संयुक्त राष्ट्र के संस्थापक सदस्य कितने देश थे?",
+   "options": [
+    "50",
+    "45",
+    "51",
+    "26"
+   ],
+   "explanation": "भारत स्वतंत्र न होते हुए भी इनमें से एक था।"
+  },
+  "pa": {
+   "stem": "1945 ਵਿੱਚ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦੇ ਮੋਢੀ ਮੈਂਬਰ ਕਿੰਨੇ ਦੇਸ਼ ਸਨ?",
+   "options": [
+    "50",
+    "45",
+    "51",
+    "26"
+   ],
+   "explanation": "ਭਾਰਤ ਆਜ਼ਾਦ ਨਾ ਹੁੰਦਿਆਂ ਵੀ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ।"
+  }
+ },
+ "WHI-CP011-Q060": {
+  "en": {
+   "stem": "The Geneva Conventions of 1949 deal with the",
+   "options": [
+    "law of the sea",
+    "ban on nuclear tests",
+    "protection of refugees",
+    "treatment of war victims"
+   ],
+   "explanation": "They protect the wounded, prisoners of war and civilians."
+  },
+  "hi": {
+   "stem": "1949 के जिनेवा समझौते किस विषय पर हैं?",
+   "options": [
+    "समुद्री कानून",
+    "परमाणु परीक्षण पर रोक",
+    "शरणार्थियों की सुरक्षा",
+    "युद्ध पीड़ितों से व्यवहार"
+   ],
+   "explanation": "ये घायलों, युद्धबंदियों और नागरिकों की रक्षा करते हैं।"
+  },
+  "pa": {
+   "stem": "1949 ਦੇ ਜਨੇਵਾ ਸਮਝੌਤੇ ਕਿਸ ਬਾਰੇ ਹਨ?",
+   "options": [
+    "ਸਮੁੰਦਰੀ ਕਾਨੂੰਨ",
+    "ਪਰਮਾਣੂ ਪਰਖਾਂ ਉੱਤੇ ਰੋਕ",
+    "ਸ਼ਰਨਾਰਥੀਆਂ ਦੀ ਸੁਰੱਖਿਆ",
+    "ਜੰਗ ਪੀੜਤਾਂ ਨਾਲ ਵਰਤਾਓ"
+   ],
+   "explanation": "ਇਹ ਜ਼ਖ਼ਮੀਆਂ, ਜੰਗੀ ਕੈਦੀਆਂ ਅਤੇ ਆਮ ਲੋਕਾਂ ਦੀ ਰਾਖੀ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ "WHI-CP012-Q001": {
+  "en": {
+   "stem": "Israel’s first Prime Minister was",
+   "options": [
+    "David Ben-Gurion",
+    "Golda Meir",
+    "Menachem Begin",
+    "Yitzhak Rabin"
+   ],
+   "explanation": "He read out the declaration of independence on 14 May 1948."
+  },
+  "hi": {
+   "stem": "इजराइल के पहले प्रधानमंत्री कौन थे?",
+   "options": [
+    "डेविड बेन-गुरियन",
+    "गोल्डा मेयर",
+    "मेनाखेम बेगिन",
+    "यित्जाक राबिन"
+   ],
+   "explanation": "उन्होंने 14 मई 1948 को स्वतंत्रता की घोषणा पढ़ी।"
+  },
+  "pa": {
+   "stem": "ਇਜ਼ਰਾਈਲ ਦਾ ਪਹਿਲਾ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਡੇਵਿਡ ਬੈਨ-ਗੁਰੀਅਨ",
+    "ਗੋਲਡਾ ਮੇਅਰ",
+    "ਮੇਨਾਖ਼ਮ ਬੇਗਿਨ",
+    "ਯਿਤਜ਼ਾਕ ਰਾਬਿਨ"
+   ],
+   "explanation": "ਉਸ ਨੇ 14 ਮਈ 1948 ਨੂੰ ਆਜ਼ਾਦੀ ਦਾ ਐਲਾਨਨਾਮਾ ਪੜ੍ਹਿਆ।"
+  }
+ },
+ "WHI-CP012-Q003": {
+  "en": {
+   "stem": "Who commanded the Viet Minh army that won at Dien Bien Phu in 1954?",
+   "options": [
+    "Ho Chi Minh",
+    "Ngo Dinh Diem",
+    "Vo Nguyen Giap",
+    "Le Duan"
+   ],
+   "explanation": "The French force surrendered on 7 May 1954."
+  },
+  "hi": {
+   "stem": "1954 में दिएन बिएन फू में विजयी वियत मिन्ह सेना का सेनापति कौन था?",
+   "options": [
+    "हो ची मिन्ह",
+    "न्गो दिन्ह दिएम",
+    "वो गुयेन जियाप",
+    "ले दुआन"
+   ],
+   "explanation": "फ्रांसीसी सेना ने 7 मई 1954 को आत्मसमर्पण किया।"
+  },
+  "pa": {
+   "stem": "1954 ਵਿੱਚ ਡਿਏਨ ਬਿਏਨ ਫੂ ਵਿਖੇ ਜੇਤੂ ਵੀਅਤ ਮਿਨ੍ਹ ਫ਼ੌਜ ਦਾ ਜਰਨੈਲ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਹੋ ਚੀ ਮਿਨ੍ਹ",
+    "ਨਗੋ ਦਿਨ੍ਹ ਦਿਏਮ",
+    "ਵੋ ਗੁਯੇਨ ਜਿਆਪ",
+    "ਲੇ ਦੁਆਨ"
+   ],
+   "explanation": "ਫ਼ਰਾਂਸੀਸੀ ਫ਼ੌਜ ਨੇ 7 ਮਈ 1954 ਨੂੰ ਹਥਿਆਰ ਸੁੱਟੇ।"
+  }
+ },
+ "WHI-CP012-Q005": {
+  "en": {
+   "stem": "Who was the first President of Indonesia?",
+   "options": [
+    "Sukarno",
+    "Suharto",
+    "Mohammad Hatta",
+    "Ho Chi Minh"
+   ],
+   "explanation": "He was also a founder of the Non-Aligned Movement."
+  },
+  "hi": {
+   "stem": "इंडोनेशिया के पहले राष्ट्रपति कौन थे?",
+   "options": [
+    "सुकर्णो",
+    "सुहार्तो",
+    "मोहम्मद हट्टा",
+    "हो ची मिन्ह"
+   ],
+   "explanation": "वे गुटनिरपेक्ष आंदोलन के संस्थापकों में भी थे।"
+  },
+  "pa": {
+   "stem": "ਇੰਡੋਨੇਸ਼ੀਆ ਦਾ ਪਹਿਲਾ ਰਾਸ਼ਟਰਪਤੀ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਸੁਕਾਰਨੋ",
+    "ਸੁਹਾਰਤੋ",
+    "ਮੁਹੰਮਦ ਹੱਟਾ",
+    "ਹੋ ਚੀ ਮਿਨ੍ਹ"
+   ],
+   "explanation": "ਉਹ ਗੁੱਟ-ਨਿਰਪੱਖ ਲਹਿਰ ਦੇ ਮੋਢੀਆਂ ਵਿੱਚੋਂ ਵੀ ਸੀ।"
+  }
+ },
+ "WHI-CP012-Q006": {
+  "en": {
+   "stem": "Who is known as the ‘Father of modern Myanmar (Burma)’?",
+   "options": [
+    "U Nu",
+    "Aung San",
+    "Ne Win",
+    "U Thant"
+   ],
+   "explanation": "He was killed in July 1947. Aung San Suu Kyi is his daughter."
+  },
+  "hi": {
+   "stem": "‘आधुनिक म्यांमार (बर्मा) का पिता’ किसे कहा जाता है?",
+   "options": [
+    "यू नू",
+    "आंग सान",
+    "ने विन",
+    "यू थांट"
+   ],
+   "explanation": "जुलाई 1947 में उनकी हत्या हुई। आंग सान सू की उनकी पुत्री हैं।"
+  },
+  "pa": {
+   "stem": "‘ਆਧੁਨਿਕ ਮਿਆਂਮਾਰ (ਬਰਮਾ) ਦਾ ਪਿਤਾ’ ਕਿਸ ਨੂੰ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਯੂ ਨੂ",
+    "ਆਂਗ ਸਾਨ",
+    "ਨੇ ਵਿਨ",
+    "ਯੂ ਥਾਂਟ"
+   ],
+   "explanation": "ਜੁਲਾਈ 1947 ਵਿੱਚ ਉਸ ਦਾ ਕਤਲ ਹੋਇਆ। ਆਂਗ ਸਾਨ ਸੂ ਕੀ ਉਸ ਦੀ ਧੀ ਹੈ।"
+  }
+ },
+ "WHI-CP012-Q007": {
+  "en": {
+   "stem": "The Yom Kippur War of October 1973 began when Israel was attacked by",
+   "options": [
+    "Jordan and Iraq",
+    "Iran and Iraq",
+    "Egypt and Syria",
+    "Lebanon and Turkey"
+   ],
+   "explanation": "Arab oil producers then cut supplies, causing the first oil crisis."
+  },
+  "hi": {
+   "stem": "अक्टूबर 1973 का योम किप्पुर युद्ध इजराइल पर किनके हमले से शुरू हुआ?",
+   "options": [
+    "जॉर्डन और इराक",
+    "ईरान और इराक",
+    "मिस्र और सीरिया",
+    "लेबनान और तुर्की"
+   ],
+   "explanation": "अरब तेल उत्पादकों ने आपूर्ति घटाई, जिससे पहला तेल संकट आया।"
+  },
+  "pa": {
+   "stem": "ਅਕਤੂਬਰ 1973 ਦੀ ਯੋਮ ਕਿੱਪੁਰ ਜੰਗ ਇਜ਼ਰਾਈਲ ਉੱਤੇ ਕਿਨ੍ਹਾਂ ਦੇ ਹਮਲੇ ਨਾਲ ਸ਼ੁਰੂ ਹੋਈ?",
+   "options": [
+    "ਜਾਰਡਨ ਅਤੇ ਇਰਾਕ",
+    "ਈਰਾਨ ਅਤੇ ਇਰਾਕ",
+    "ਮਿਸਰ ਅਤੇ ਸੀਰੀਆ",
+    "ਲਿਬਨਾਨ ਅਤੇ ਤੁਰਕੀ"
+   ],
+   "explanation": "ਅਰਬ ਤੇਲ ਉਤਪਾਦਕਾਂ ਨੇ ਸਪਲਾਈ ਘਟਾਈ, ਜਿਸ ਨਾਲ ਪਹਿਲਾ ਤੇਲ ਸੰਕਟ ਆਇਆ।"
+  }
+ },
+ "WHI-CP012-Q011": {
+  "en": {
+   "stem": "Which British Prime Minister’s government passed the Indian Independence Act of 1947?",
+   "options": [
+    "Winston Churchill",
+    "Anthony Eden",
+    "Clement Attlee",
+    "Harold Macmillan"
+   ],
+   "explanation": "He belonged to the Labour Party."
+  },
+  "hi": {
+   "stem": "1947 का भारतीय स्वतंत्रता अधिनियम किस ब्रिटिश प्रधानमंत्री की सरकार ने पारित कराया?",
+   "options": [
+    "विंस्टन चर्चिल",
+    "एंथनी ईडन",
+    "क्लेमेंट एटली",
+    "हैरल्ड मैकमिलन"
+   ],
+   "explanation": "वे लेबर पार्टी के थे।"
+  },
+  "pa": {
+   "stem": "1947 ਦਾ ਭਾਰਤੀ ਆਜ਼ਾਦੀ ਐਕਟ ਕਿਸ ਬਰਤਾਨਵੀ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਦੀ ਸਰਕਾਰ ਨੇ ਪਾਸ ਕਰਵਾਇਆ?",
+   "options": [
+    "ਵਿੰਸਟਨ ਚਰਚਿਲ",
+    "ਐਂਥਨੀ ਈਡਨ",
+    "ਕਲੇਮੈਂਟ ਐਟਲੀ",
+    "ਹੈਰੋਲਡ ਮੈਕਮਿਲਨ"
+   ],
+   "explanation": "ਉਹ ਲੇਬਰ ਪਾਰਟੀ ਦਾ ਸੀ।"
+  }
+ },
+ "WHI-CP012-Q012": {
+  "en": {
+   "stem": "The Philippines became independent in 1946 from",
+   "options": [
+    "Spain",
+    "Japan",
+    "Britain",
+    "USA"
+   ],
+   "explanation": "Spain had ruled it until 1898."
+  },
+  "hi": {
+   "stem": "फिलीपींस 1946 में किस देश से स्वतंत्र हुआ?",
+   "options": [
+    "स्पेन",
+    "जापान",
+    "ब्रिटेन",
+    "अमेरिका"
+   ],
+   "explanation": "1898 तक यहाँ स्पेन का शासन था।"
+  },
+  "pa": {
+   "stem": "ਫਿਲੀਪੀਨਜ਼ 1946 ਵਿੱਚ ਕਿਸ ਦੇਸ਼ ਤੋਂ ਆਜ਼ਾਦ ਹੋਇਆ?",
+   "options": [
+    "ਸਪੇਨ",
+    "ਜਪਾਨ",
+    "ਬ੍ਰਿਟੇਨ",
+    "ਅਮਰੀਕਾ"
+   ],
+   "explanation": "1898 ਤੱਕ ਇੱਥੇ ਸਪੇਨ ਦਾ ਰਾਜ ਸੀ।"
+  }
+ },
+ "WHI-CP012-Q017": {
+  "en": {
+   "stem": "Which Vietnamese city was renamed Ho Chi Minh City?",
+   "options": [
+    "Saigon",
+    "Hanoi",
+    "Hue",
+    "Da Nang"
+   ],
+   "explanation": "It was the capital of South Vietnam until 1975."
+  },
+  "hi": {
+   "stem": "वियतनाम के किस नगर का नाम हो ची मिन्ह सिटी रखा गया?",
+   "options": [
+    "साइगॉन",
+    "हनोई",
+    "ह्यू",
+    "दा नांग"
+   ],
+   "explanation": "यह 1975 तक दक्षिण वियतनाम की राजधानी थी।"
+  },
+  "pa": {
+   "stem": "ਵੀਅਤਨਾਮ ਦੇ ਕਿਸ ਸ਼ਹਿਰ ਦਾ ਨਾਂ ਹੋ ਚੀ ਮਿਨ੍ਹ ਸਿਟੀ ਰੱਖਿਆ ਗਿਆ?",
+   "options": [
+    "ਸਾਈਗੌਨ",
+    "ਹਨੋਈ",
+    "ਹਿਊ",
+    "ਦਾ ਨਾਂਗ"
+   ],
+   "explanation": "ਇਹ 1975 ਤੱਕ ਦੱਖਣੀ ਵੀਅਤਨਾਮ ਦੀ ਰਾਜਧਾਨੀ ਸੀ।"
+  }
+ },
+ "WHI-CP012-Q028": {
+  "en": {
+   "stem": "Mao’s plan of 1958 for rapid growth through communes was the",
+   "options": [
+    "Cultural Revolution",
+    "Long March",
+    "New Deal",
+    "Great Leap Forward"
+   ],
+   "explanation": "It failed and led to a huge famine."
+  },
+  "hi": {
+   "stem": "कम्यूनों द्वारा तीव्र विकास की माओ की 1958 की योजना क्या कहलाई?",
+   "options": [
+    "सांस्कृतिक क्रांति",
+    "लॉन्ग मार्च",
+    "न्यू डील",
+    "ग्रेट लीप फॉरवर्ड"
+   ],
+   "explanation": "यह विफल रही और भीषण अकाल पड़ा।"
+  },
+  "pa": {
+   "stem": "ਕਮਿਊਨਾਂ ਰਾਹੀਂ ਤੇਜ਼ ਵਿਕਾਸ ਦੀ ਮਾਓ ਦੀ 1958 ਦੀ ਯੋਜਨਾ ਕੀ ਕਹਾਈ?",
+   "options": [
+    "ਸੱਭਿਆਚਾਰਕ ਇਨਕਲਾਬ",
+    "ਲੌਂਗ ਮਾਰਚ",
+    "ਨਿਊ ਡੀਲ",
+    "ਗ੍ਰੇਟ ਲੀਪ ਫਾਰਵਰਡ"
+   ],
+   "explanation": "ਇਹ ਨਾਕਾਮ ਰਹੀ ਅਤੇ ਭਿਆਨਕ ਕਾਲ ਪਿਆ।"
+  }
+ },
+ "WHI-CP012-Q029": {
+  "en": {
+   "stem": "Singapore became a separate independent country in 1965 after leaving",
+   "options": [
+    "Malaysia",
+    "Indonesia",
+    "China",
+    "Thailand"
+   ],
+   "explanation": "Lee Kuan Yew was its first Prime Minister."
+  },
+  "hi": {
+   "stem": "1965 में सिंगापुर किससे अलग होकर स्वतंत्र देश बना?",
+   "options": [
+    "मलेशिया",
+    "इंडोनेशिया",
+    "चीन",
+    "थाईलैंड"
+   ],
+   "explanation": "ली कुआन यू इसके पहले प्रधानमंत्री थे।"
+  },
+  "pa": {
+   "stem": "1965 ਵਿੱਚ ਸਿੰਗਾਪੁਰ ਕਿਸ ਤੋਂ ਵੱਖ ਹੋ ਕੇ ਆਜ਼ਾਦ ਦੇਸ਼ ਬਣਿਆ?",
+   "options": [
+    "ਮਲੇਸ਼ੀਆ",
+    "ਇੰਡੋਨੇਸ਼ੀਆ",
+    "ਚੀਨ",
+    "ਥਾਈਲੈਂਡ"
+   ],
+   "explanation": "ਲੀ ਕੁਆਨ ਯੂ ਇਸ ਦਾ ਪਹਿਲਾ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸੀ।"
+  }
+ },
+ "WHI-CP012-Q034": {
+  "en": {
+   "stem": "The Cultural Revolution in China began in",
+   "options": [
+    "1949",
+    "1966",
+    "1958",
+    "1978"
+   ],
+   "explanation": "Young ‘Red Guards’ attacked old customs and party rivals of Mao."
+  },
+  "hi": {
+   "stem": "चीन में सांस्कृतिक क्रांति कब शुरू हुई?",
+   "options": [
+    "1949",
+    "1966",
+    "1958",
+    "1978"
+   ],
+   "explanation": "युवा ‘रेड गार्ड’ ने पुरानी परंपराओं और माओ के विरोधियों पर हमले किए।"
+  },
+  "pa": {
+   "stem": "ਚੀਨ ਵਿੱਚ ਸੱਭਿਆਚਾਰਕ ਇਨਕਲਾਬ ਕਦੋਂ ਸ਼ੁਰੂ ਹੋਇਆ?",
+   "options": [
+    "1949",
+    "1966",
+    "1958",
+    "1978"
+   ],
+   "explanation": "ਨੌਜਵਾਨ ‘ਰੈੱਡ ਗਾਰਡਾਂ’ ਨੇ ਪੁਰਾਣੀਆਂ ਰਵਾਇਤਾਂ ਅਤੇ ਮਾਓ ਦੇ ਵਿਰੋਧੀਆਂ ਉੱਤੇ ਹਮਲੇ ਕੀਤੇ।"
+  }
+ },
+ "WHI-CP012-Q036": {
+  "en": {
+   "stem": "Who led the Khmer Rouge government in Cambodia from 1975 to 1979?",
+   "options": [
+    "Norodom Sihanouk",
+    "Hun Sen",
+    "Lon Nol",
+    "Pol Pot"
+   ],
+   "explanation": "Around 17 lakh people died under his rule."
+  },
+  "hi": {
+   "stem": "1975 से 1979 तक कंबोडिया में खमेर रूज सरकार का नेता कौन था?",
+   "options": [
+    "नोरोदम सिहानुक",
+    "हुन सेन",
+    "लोन नोल",
+    "पोल पॉट"
+   ],
+   "explanation": "उसके शासन में लगभग 17 लाख लोग मारे गए।"
+  },
+  "pa": {
+   "stem": "1975 ਤੋਂ 1979 ਤੱਕ ਕੰਬੋਡੀਆ ਵਿੱਚ ਖ਼ਮੇਰ ਰੂਜ ਸਰਕਾਰ ਦਾ ਆਗੂ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਨੋਰੋਦਮ ਸਿਹਾਨੂਕ",
+    "ਹੁਨ ਸੇਨ",
+    "ਲੋਨ ਨੋਲ",
+    "ਪੋਲ ਪੋਟ"
+   ],
+   "explanation": "ਉਸ ਦੇ ਰਾਜ ਵਿੱਚ ਲਗਭਗ 17 ਲੱਖ ਲੋਕ ਮਾਰੇ ਗਏ।"
+  }
+ },
+ "WHI-CP012-Q040": {
+  "en": {
+   "stem": "Panchsheel, the five principles of 1954, was agreed between India and",
+   "options": [
+    "USSR",
+    "Indonesia",
+    "Egypt",
+    "China"
+   ],
+   "explanation": "It was signed with an agreement on trade with Tibet."
+  },
+  "hi": {
+   "stem": "1954 के पाँच सिद्धांत ‘पंचशील’ भारत और किसके बीच तय हुए?",
+   "options": [
+    "सोवियत संघ",
+    "इंडोनेशिया",
+    "मिस्र",
+    "चीन"
+   ],
+   "explanation": "यह तिब्बत के साथ व्यापार के समझौते का भाग था।"
+  },
+  "pa": {
+   "stem": "1954 ਦੇ ਪੰਜ ਅਸੂਲ ‘ਪੰਚਸ਼ੀਲ’ ਭਾਰਤ ਅਤੇ ਕਿਸ ਵਿਚਕਾਰ ਤੈਅ ਹੋਏ?",
+   "options": [
+    "ਸੋਵੀਅਤ ਸੰਘ",
+    "ਇੰਡੋਨੇਸ਼ੀਆ",
+    "ਮਿਸਰ",
+    "ਚੀਨ"
+   ],
+   "explanation": "ਇਹ ਤਿੱਬਤ ਨਾਲ ਵਪਾਰ ਦੇ ਸਮਝੌਤੇ ਦਾ ਹਿੱਸਾ ਸੀ।"
+  }
+ },
+ "WHI-CP012-Q041": {
+  "en": {
+   "stem": "Who nationalised the Suez Canal in 1956?",
+   "options": [
+    "Gamal Abdel Nasser",
+    "Anwar Sadat",
+    "King Farouk",
+    "Hosni Mubarak"
+   ],
+   "explanation": "Britain, France and Israel then attacked Egypt."
+  },
+  "hi": {
+   "stem": "1956 में स्वेज नहर का राष्ट्रीयकरण किसने किया?",
+   "options": [
+    "गमाल अब्देल नासिर",
+    "अनवर सादात",
+    "राजा फारूक",
+    "होस्नी मुबारक"
+   ],
+   "explanation": "इसके बाद ब्रिटेन, फ्रांस और इजराइल ने मिस्र पर हमला किया।"
+  },
+  "pa": {
+   "stem": "1956 ਵਿੱਚ ਸੁਏਜ਼ ਨਹਿਰ ਦਾ ਕੌਮੀਕਰਨ ਕਿਸ ਨੇ ਕੀਤਾ?",
+   "options": [
+    "ਗਮਾਲ ਅਬਦੁਲ ਨਾਸਿਰ",
+    "ਅਨਵਰ ਸਾਦਾਤ",
+    "ਰਾਜਾ ਫ਼ਾਰੂਕ",
+    "ਹੋਸਨੀ ਮੁਬਾਰਕ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਬ੍ਰਿਟੇਨ, ਫ਼ਰਾਂਸ ਅਤੇ ਇਜ਼ਰਾਈਲ ਨੇ ਮਿਸਰ ਉੱਤੇ ਹਮਲਾ ਕੀਤਾ।"
+  }
+ },
+ "WHI-CP012-Q042": {
+  "en": {
+   "stem": "ASEAN was formed in 1967 at",
+   "options": [
+    "Jakarta",
+    "Bangkok",
+    "Singapore",
+    "Manila"
+   ],
+   "explanation": "Its headquarters are now in Jakarta."
+  },
+  "hi": {
+   "stem": "आसियान की स्थापना 1967 में कहाँ हुई?",
+   "options": [
+    "जकार्ता",
+    "बैंकॉक",
+    "सिंगापुर",
+    "मनीला"
+   ],
+   "explanation": "इसका मुख्यालय अब जकार्ता में है।"
+  },
+  "pa": {
+   "stem": "ਆਸੀਆਨ ਦੀ ਸਥਾਪਨਾ 1967 ਵਿੱਚ ਕਿੱਥੇ ਹੋਈ?",
+   "options": [
+    "ਜਕਾਰਤਾ",
+    "ਬੈਂਕਾਕ",
+    "ਸਿੰਗਾਪੁਰ",
+    "ਮਨੀਲਾ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਹੁਣ ਜਕਾਰਤਾ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "WHI-CP012-Q048": {
+  "en": {
+   "stem": "The Camp David Accords of 1978 were signed by Israel and",
+   "options": [
+    "Syria",
+    "Jordan",
+    "Lebanon",
+    "Egypt"
+   ],
+   "explanation": "Sadat and Begin shared the Nobel Peace Prize that year."
+  },
+  "hi": {
+   "stem": "1978 के कैंप डेविड समझौते इजराइल और किसके बीच हुए?",
+   "options": [
+    "सीरिया",
+    "जॉर्डन",
+    "लेबनान",
+    "मिस्र"
+   ],
+   "explanation": "उस वर्ष सादात और बेगिन को नोबेल शांति पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "1978 ਦੇ ਕੈਂਪ ਡੇਵਿਡ ਸਮਝੌਤੇ ਇਜ਼ਰਾਈਲ ਅਤੇ ਕਿਸ ਵਿਚਕਾਰ ਹੋਏ?",
+   "options": [
+    "ਸੀਰੀਆ",
+    "ਜਾਰਡਨ",
+    "ਲਿਬਨਾਨ",
+    "ਮਿਸਰ"
+   ],
+   "explanation": "ਉਸ ਸਾਲ ਸਾਦਾਤ ਅਤੇ ਬੇਗਿਨ ਨੂੰ ਨੋਬਲ ਸ਼ਾਂਤੀ ਇਨਾਮ ਮਿਲਿਆ।"
+  }
+ },
+ "WHI-CP012-Q051": {
+  "en": {
+   "stem": "The Palestine Liberation Organization (PLO) was formed in",
+   "options": [
+    "1948",
+    "1973",
+    "1964",
+    "1987"
+   ],
+   "explanation": "Yasser Arafat led it from 1969."
+  },
+  "hi": {
+   "stem": "फिलिस्तीनी मुक्ति संगठन (पीएलओ) कब बना?",
+   "options": [
+    "1948",
+    "1973",
+    "1964",
+    "1987"
+   ],
+   "explanation": "यासर अराफात ने 1969 से इसका नेतृत्व किया।"
+  },
+  "pa": {
+   "stem": "ਫ਼ਲਸਤੀਨੀ ਮੁਕਤੀ ਸੰਗਠਨ (ਪੀਐੱਲਓ) ਕਦੋਂ ਬਣਿਆ?",
+   "options": [
+    "1948",
+    "1973",
+    "1964",
+    "1987"
+   ],
+   "explanation": "ਯਾਸਰ ਅਰਾਫ਼ਾਤ ਨੇ 1969 ਤੋਂ ਇਸ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।"
+  }
+ },
+ "WHI-CP012-Q053": {
+  "en": {
+   "stem": "The Six-Day War of June 1967 was won by",
+   "options": [
+    "Israel",
+    "Egypt",
+    "Syria",
+    "Jordan"
+   ],
+   "explanation": "It took the Sinai, Gaza, the West Bank and the Golan Heights."
+  },
+  "hi": {
+   "stem": "जून 1967 का छह दिवसीय युद्ध किसने जीता?",
+   "options": [
+    "इजराइल",
+    "मिस्र",
+    "सीरिया",
+    "जॉर्डन"
+   ],
+   "explanation": "उसने सिनाई, गाजा, वेस्ट बैंक और गोलान पहाड़ियाँ ले लीं।"
+  },
+  "pa": {
+   "stem": "ਜੂਨ 1967 ਦੀ ਛੇ ਦਿਨਾਂ ਦੀ ਜੰਗ ਕਿਸ ਨੇ ਜਿੱਤੀ?",
+   "options": [
+    "ਇਜ਼ਰਾਈਲ",
+    "ਮਿਸਰ",
+    "ਸੀਰੀਆ",
+    "ਜਾਰਡਨ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਸਿਨਾਈ, ਗਾਜ਼ਾ, ਪੱਛਮੀ ਕੰਢਾ ਅਤੇ ਗੋਲਾਨ ਪਹਾੜੀਆਂ ਲੈ ਲਈਆਂ।"
+  }
+ },
+ "WHI-CP012-Q054": {
+  "en": {
+   "stem": "The Arab League was formed in 1945 at",
+   "options": [
+    "Baghdad",
+    "Cairo",
+    "Riyadh",
+    "Damascus"
+   ],
+   "explanation": "It had seven member countries at first."
+  },
+  "hi": {
+   "stem": "अरब लीग की स्थापना 1945 में कहाँ हुई?",
+   "options": [
+    "बगदाद",
+    "काहिरा",
+    "रियाद",
+    "दमिश्क"
+   ],
+   "explanation": "शुरू में इसके सात सदस्य देश थे।"
+  },
+  "pa": {
+   "stem": "ਅਰਬ ਲੀਗ ਦੀ ਸਥਾਪਨਾ 1945 ਵਿੱਚ ਕਿੱਥੇ ਹੋਈ?",
+   "options": [
+    "ਬਗਦਾਦ",
+    "ਕਾਹਿਰਾ",
+    "ਰਿਆਧ",
+    "ਦਮਿਸ਼ਕ"
+   ],
+   "explanation": "ਸ਼ੁਰੂ ਵਿੱਚ ਇਸ ਦੇ ਸੱਤ ਮੈਂਬਰ ਦੇਸ਼ ਸਨ।"
+  }
+ },
+ "WHI-CP012-Q055": {
+  "en": {
+   "stem": "Which is the correct order of independence?",
+   "options": [
+    "India → Philippines → Singapore → Malaya",
+    "Malaya → India → Philippines → Singapore",
+    "Philippines → India → Malaya → Singapore",
+    "Philippines → Malaya → India → Singapore"
+   ],
+   "explanation": "The years are 1946, 1947, 1957 and 1965."
+  },
+  "hi": {
+   "stem": "स्वतंत्रता का सही क्रम कौन-सा है?",
+   "options": [
+    "भारत → फिलीपींस → सिंगापुर → मलाया",
+    "मलाया → भारत → फिलीपींस → सिंगापुर",
+    "फिलीपींस → भारत → मलाया → सिंगापुर",
+    "फिलीपींस → मलाया → भारत → सिंगापुर"
+   ],
+   "explanation": "वर्ष 1946, 1947, 1957 और 1965 हैं।"
+  },
+  "pa": {
+   "stem": "ਆਜ਼ਾਦੀ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਭਾਰਤ → ਫਿਲੀਪੀਨਜ਼ → ਸਿੰਗਾਪੁਰ → ਮਲਾਇਆ",
+    "ਮਲਾਇਆ → ਭਾਰਤ → ਫਿਲੀਪੀਨਜ਼ → ਸਿੰਗਾਪੁਰ",
+    "ਫਿਲੀਪੀਨਜ਼ → ਭਾਰਤ → ਮਲਾਇਆ → ਸਿੰਗਾਪੁਰ",
+    "ਫਿਲੀਪੀਨਜ਼ → ਮਲਾਇਆ → ਭਾਰਤ → ਸਿੰਗਾਪੁਰ"
+   ],
+   "explanation": "ਸਾਲ 1946, 1947, 1957 ਅਤੇ 1965 ਹਨ।"
+  }
+ },
+ "WHI-CP012-Q056": {
+  "en": {
+   "stem": "The 14th Dalai Lama fled from Tibet to India in",
+   "options": [
+    "1949",
+    "1962",
+    "1950",
+    "1959"
+   ],
+   "explanation": "He set up the Tibetan government in exile at Dharamshala."
+  },
+  "hi": {
+   "stem": "14वें दलाई लामा तिब्बत से भारत कब आए?",
+   "options": [
+    "1949",
+    "1962",
+    "1950",
+    "1959"
+   ],
+   "explanation": "उन्होंने धर्मशाला में निर्वासित तिब्बती सरकार बनाई।"
+  },
+  "pa": {
+   "stem": "14ਵੇਂ ਦਲਾਈ ਲਾਮਾ ਤਿੱਬਤ ਤੋਂ ਭਾਰਤ ਕਦੋਂ ਆਏ?",
+   "options": [
+    "1949",
+    "1962",
+    "1950",
+    "1959"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਧਰਮਸ਼ਾਲਾ ਵਿੱਚ ਜਲਾਵਤਨ ਤਿੱਬਤੀ ਸਰਕਾਰ ਬਣਾਈ।"
+  }
+ },
+ "WHI-CP012-Q057": {
+  "en": {
+   "stem": "Sri Lanka (Ceylon) became independent from Britain in",
+   "options": [
+    "1948",
+    "1947",
+    "1950",
+    "1957"
+   ],
+   "explanation": "D. S. Senanayake was its first Prime Minister."
+  },
+  "hi": {
+   "stem": "श्रीलंका (सीलोन) ब्रिटेन से कब स्वतंत्र हुआ?",
+   "options": [
+    "1948",
+    "1947",
+    "1950",
+    "1957"
+   ],
+   "explanation": "डी. एस. सेनानायके इसके पहले प्रधानमंत्री थे।"
+  },
+  "pa": {
+   "stem": "ਸ੍ਰੀਲੰਕਾ (ਸੀਲੋਨ) ਬ੍ਰਿਟੇਨ ਤੋਂ ਕਦੋਂ ਆਜ਼ਾਦ ਹੋਇਆ?",
+   "options": [
+    "1948",
+    "1947",
+    "1950",
+    "1957"
+   ],
+   "explanation": "ਡੀ. ਐੱਸ. ਸੇਨਾਨਾਇਕੇ ਇਸ ਦਾ ਪਹਿਲਾ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸੀ।"
+  }
+ },
+ "WHI-CP012-Q058": {
+  "en": {
+   "stem": "Syria and Lebanon were ruled after the First World War by",
+   "options": [
+    "Britain",
+    "France",
+    "Italy",
+    "Turkey"
+   ],
+   "explanation": "They were League of Nations mandates. Britain held Iraq and Palestine."
+  },
+  "hi": {
+   "stem": "प्रथम विश्व युद्ध के बाद सीरिया और लेबनान पर किसका शासन था?",
+   "options": [
+    "ब्रिटेन",
+    "फ्रांस",
+    "इटली",
+    "तुर्की"
+   ],
+   "explanation": "ये राष्ट्र संघ के मैंडेट थे। इराक और फिलिस्तीन ब्रिटेन के पास थे।"
+  },
+  "pa": {
+   "stem": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਤੋਂ ਬਾਅਦ ਸੀਰੀਆ ਅਤੇ ਲਿਬਨਾਨ ਉੱਤੇ ਕਿਸ ਦਾ ਰਾਜ ਸੀ?",
+   "options": [
+    "ਬ੍ਰਿਟੇਨ",
+    "ਫ਼ਰਾਂਸ",
+    "ਇਟਲੀ",
+    "ਤੁਰਕੀ"
+   ],
+   "explanation": "ਇਹ ਰਾਸ਼ਟਰ ਸੰਘ ਦੇ ਮੈਂਡੇਟ ਸਨ। ਇਰਾਕ ਅਤੇ ਫ਼ਲਸਤੀਨ ਬ੍ਰਿਟੇਨ ਕੋਲ ਸਨ।"
+  }
+ },
+ "WHI-CP012-Q059": {
+  "en": {
+   "stem": "Who was the first Governor-General of Pakistan?",
+   "options": [
+    "Liaquat Ali Khan",
+    "Ayub Khan",
+    "Muhammad Ali Jinnah",
+    "Lord Mountbatten"
+   ],
+   "explanation": "Liaquat Ali Khan was the first Prime Minister."
+  },
+  "hi": {
+   "stem": "पाकिस्तान के पहले गवर्नर-जनरल कौन थे?",
+   "options": [
+    "लियाकत अली खान",
+    "अयूब खान",
+    "मुहम्मद अली जिन्ना",
+    "लॉर्ड माउंटबेटन"
+   ],
+   "explanation": "लियाकत अली खान पहले प्रधानमंत्री थे।"
+  },
+  "pa": {
+   "stem": "ਪਾਕਿਸਤਾਨ ਦਾ ਪਹਿਲਾ ਗਵਰਨਰ-ਜਨਰਲ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਲਿਆਕਤ ਅਲੀ ਖ਼ਾਨ",
+    "ਅਯੂਬ ਖ਼ਾਨ",
+    "ਮੁਹੰਮਦ ਅਲੀ ਜਿਨਾਹ",
+    "ਲਾਰਡ ਮਾਊਂਟਬੈਟਨ"
+   ],
+   "explanation": "ਲਿਆਕਤ ਅਲੀ ਖ਼ਾਨ ਪਹਿਲਾ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸੀ।"
+  }
+ },
+ "WHI-CP013-Q011": {
+  "en": {
+   "stem": "Who led the guerrilla movement of Guinea-Bissau and Cape Verde against Portugal?",
+   "options": [
+    "Samora Machel",
+    "Agostinho Neto",
+    "Amílcar Cabral",
+    "Eduardo Mondlane"
+   ],
+   "explanation": "Machel led Mozambique and Neto led Angola to freedom."
+  },
+  "hi": {
+   "stem": "पुर्तगाल के विरुद्ध गिनी-बिसाऊ और केप वर्डे के छापामार आंदोलन का नेता कौन था?",
+   "options": [
+    "समोरा मचेल",
+    "अगोस्टिन्हो नेटो",
+    "अमिल्कर कैब्राल",
+    "एडुआर्डो मोंडलेन"
+   ],
+   "explanation": "मचेल ने मोजाम्बिक और नेटो ने अंगोला को स्वतंत्र कराया।"
+  },
+  "pa": {
+   "stem": "ਪੁਰਤਗਾਲ ਵਿਰੁੱਧ ਗਿਨੀ-ਬਿਸਾਊ ਅਤੇ ਕੇਪ ਵਰਡੇ ਦੀ ਛਾਪਾਮਾਰ ਲਹਿਰ ਦਾ ਆਗੂ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਸਮੋਰਾ ਮਾਸ਼ੇਲ",
+    "ਅਗੋਸਤੀਨੋ ਨੇਤੋ",
+    "ਅਮੀਲਕਾਰ ਕਾਬਰਾਲ",
+    "ਐਦੁਆਰਦੋ ਮੋਂਡਲੇਨ"
+   ],
+   "explanation": "ਮਾਸ਼ੇਲ ਨੇ ਮੋਜ਼ਾਂਬੀਕ ਅਤੇ ਨੇਤੋ ਨੇ ਅੰਗੋਲਾ ਨੂੰ ਆਜ਼ਾਦ ਕਰਵਾਇਆ।"
+  }
+ },
+ "WHI-CP013-Q012": {
+  "en": {
+   "stem": "Who wrote ‘The Wretched of the Earth’, a book on colonial rule in Algeria?",
+   "options": [
+    "Albert Camus",
+    "Jean-Paul Sartre",
+    "Chinua Achebe",
+    "Frantz Fanon"
+   ],
+   "explanation": "He was a doctor from Martinique who joined the FLN."
+  },
+  "hi": {
+   "stem": "अल्जीरिया में औपनिवेशिक शासन पर पुस्तक ‘द रेचेड ऑफ द अर्थ’ किसने लिखी?",
+   "options": [
+    "अल्बेयर कामू",
+    "जीन-पॉल सार्त्र",
+    "चिनुआ अचेबे",
+    "फ्रांत्ज फैनन"
+   ],
+   "explanation": "वे मार्टीनिक के चिकित्सक थे और एफएलएन से जुड़े।"
+  },
+  "pa": {
+   "stem": "ਅਲਜੀਰੀਆ ਵਿੱਚ ਬਸਤੀਵਾਦੀ ਰਾਜ ਬਾਰੇ ਕਿਤਾਬ ‘ਦਿ ਰੈਚਿਡ ਆਫ਼ ਦਿ ਅਰਥ’ ਕਿਸ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਅਲਬੇਅਰ ਕਾਮੂ",
+    "ਜਾਂ-ਪਾਲ ਸਾਰਤਰ",
+    "ਚਿਨੂਆ ਅਚੇਬੇ",
+    "ਫ਼ਰਾਂਜ਼ ਫੈਨੋਂ"
+   ],
+   "explanation": "ਉਹ ਮਾਰਟੀਨਿਕ ਦਾ ਡਾਕਟਰ ਸੀ ਅਤੇ ਐੱਫ਼ਐੱਲਐੱਨ ਨਾਲ ਜੁੜਿਆ।"
+  }
+ },
+ "WHI-CP013-Q015": {
+  "en": {
+   "stem": "Which country south of the Sahara was the first to become free from British rule in 1957?",
+   "options": [
+    "Nigeria",
+    "Kenya",
+    "Ghana",
+    "Senegal"
+   ],
+   "explanation": "It became independent on 6 March 1957. Sudan had become free in 1956."
+  },
+  "hi": {
+   "stem": "उप-सहारा का कौन-सा देश 1957 में सबसे पहले ब्रिटिश शासन से स्वतंत्र हुआ?",
+   "options": [
+    "नाइजीरिया",
+    "केन्या",
+    "घाना",
+    "सेनेगल"
+   ],
+   "explanation": "यह 6 मार्च 1957 को स्वतंत्र हुआ। सूडान 1956 में स्वतंत्र हो चुका था।"
+  },
+  "pa": {
+   "stem": "ਉਪ-ਸਹਾਰਾ ਦਾ ਕਿਹੜਾ ਦੇਸ਼ 1957 ਵਿੱਚ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਬਰਤਾਨਵੀ ਰਾਜ ਤੋਂ ਆਜ਼ਾਦ ਹੋਇਆ?",
+   "options": [
+    "ਨਾਈਜੀਰੀਆ",
+    "ਕੀਨੀਆ",
+    "ਘਾਨਾ",
+    "ਸੇਨੇਗਲ"
+   ],
+   "explanation": "ਇਹ 6 ਮਾਰਚ 1957 ਨੂੰ ਆਜ਼ਾਦ ਹੋਇਆ। ਸੂਡਾਨ 1956 ਵਿੱਚ ਆਜ਼ਾਦ ਹੋ ਚੁੱਕਾ ਸੀ।"
+  }
+ },
+ "WHI-CP013-Q016": {
+  "en": {
+   "stem": "From 1971 to 1997 the Democratic Republic of the Congo was called",
+   "options": [
+    "Rhodesia",
+    "Upper Volta",
+    "Dahomey",
+    "Zaire"
+   ],
+   "explanation": "Mobutu Sese Seko gave it this name."
+  },
+  "hi": {
+   "stem": "1971 से 1997 तक कांगो लोकतांत्रिक गणराज्य का नाम क्या था?",
+   "options": [
+    "रोडेशिया",
+    "अपर वोल्टा",
+    "दाहोमी",
+    "जायर"
+   ],
+   "explanation": "यह नाम मोबुतु सेसे सेको ने रखा।"
+  },
+  "pa": {
+   "stem": "1971 ਤੋਂ 1997 ਤੱਕ ਕਾਂਗੋ ਲੋਕਤੰਤਰੀ ਗਣਰਾਜ ਦਾ ਨਾਂ ਕੀ ਸੀ?",
+   "options": [
+    "ਰੋਡੇਸ਼ੀਆ",
+    "ਅੱਪਰ ਵੋਲਟਾ",
+    "ਦਾਹੋਮੀ",
+    "ਜ਼ਾਇਰ"
+   ],
+   "explanation": "ਇਹ ਨਾਂ ਮੋਬੂਤੂ ਸੇਸੇ ਸੇਕੋ ਨੇ ਰੱਖਿਆ।"
+  }
+ },
+ "WHI-CP013-Q018": {
+  "en": {
+   "stem": "Which African ruler expelled people of Indian origin from Uganda in 1972?",
+   "options": [
+    "Milton Obote",
+    "Idi Amin",
+    "Robert Mugabe",
+    "Yoweri Museveni"
+   ],
+   "explanation": "About 80,000 Asians were given 90 days to leave."
+  },
+  "hi": {
+   "stem": "1972 में युगांडा से भारतीय मूल के लोगों को किस शासक ने निकाला?",
+   "options": [
+    "मिल्टन ओबोटे",
+    "ईदी अमीन",
+    "रॉबर्ट मुगाबे",
+    "योवेरी मुसेवेनी"
+   ],
+   "explanation": "लगभग 80,000 एशियाई लोगों को 90 दिन में जाने को कहा गया।"
+  },
+  "pa": {
+   "stem": "1972 ਵਿੱਚ ਯੂਗਾਂਡਾ ਤੋਂ ਭਾਰਤੀ ਮੂਲ ਦੇ ਲੋਕਾਂ ਨੂੰ ਕਿਸ ਹਾਕਮ ਨੇ ਕੱਢਿਆ?",
+   "options": [
+    "ਮਿਲਟਨ ਓਬੋਟੇ",
+    "ਈਦੀ ਅਮੀਨ",
+    "ਰਾਬਰਟ ਮੁਗਾਬੇ",
+    "ਯੋਵੇਰੀ ਮੁਸੇਵੇਨੀ"
+   ],
+   "explanation": "ਲਗਭਗ 80,000 ਏਸ਼ੀਆਈ ਲੋਕਾਂ ਨੂੰ 90 ਦਿਨਾਂ ਵਿੱਚ ਜਾਣ ਲਈ ਕਿਹਾ ਗਿਆ।"
+  }
+ },
+ "WHI-CP013-Q019": {
+  "en": {
+   "stem": "The Mau Mau uprising of the 1950s took place in",
+   "options": [
+    "Nigeria",
+    "Ghana",
+    "Kenya",
+    "Algeria"
+   ],
+   "explanation": "It was led mainly by the Kikuyu people against British rule."
+  },
+  "hi": {
+   "stem": "1950 के दशक का माउ माउ विद्रोह कहाँ हुआ?",
+   "options": [
+    "नाइजीरिया",
+    "घाना",
+    "केन्या",
+    "अल्जीरिया"
+   ],
+   "explanation": "यह मुख्यतः किकुयू लोगों का ब्रिटिश शासन के विरुद्ध विद्रोह था।"
+  },
+  "pa": {
+   "stem": "1950 ਦੇ ਦਹਾਕੇ ਦੀ ਮਾਊ ਮਾਊ ਬਗ਼ਾਵਤ ਕਿੱਥੇ ਹੋਈ?",
+   "options": [
+    "ਨਾਈਜੀਰੀਆ",
+    "ਘਾਨਾ",
+    "ਕੀਨੀਆ",
+    "ਅਲਜੀਰੀਆ"
+   ],
+   "explanation": "ਇਹ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਕੂਯੂ ਲੋਕਾਂ ਦੀ ਬਰਤਾਨਵੀ ਰਾਜ ਵਿਰੁੱਧ ਬਗ਼ਾਵਤ ਸੀ।"
+  }
+ },
+ "WHI-CP013-Q023": {
+  "en": {
+   "stem": "Which North African country became independent in 1951 through the United Nations?",
+   "options": [
+    "Algeria",
+    "Tunisia",
+    "Libya",
+    "Morocco"
+   ],
+   "explanation": "It had been an Italian colony. King Idris was its first ruler."
+  },
+  "hi": {
+   "stem": "1951 में संयुक्त राष्ट्र के माध्यम से कौन-सा उत्तर अफ्रीकी देश स्वतंत्र हुआ?",
+   "options": [
+    "अल्जीरिया",
+    "ट्यूनीशिया",
+    "लीबिया",
+    "मोरक्को"
+   ],
+   "explanation": "यह इटली का उपनिवेश रह चुका था। राजा इदरीस इसके पहले शासक थे।"
+  },
+  "pa": {
+   "stem": "1951 ਵਿੱਚ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਰਾਹੀਂ ਕਿਹੜਾ ਉੱਤਰੀ ਅਫ਼ਰੀਕੀ ਦੇਸ਼ ਆਜ਼ਾਦ ਹੋਇਆ?",
+   "options": [
+    "ਅਲਜੀਰੀਆ",
+    "ਟਿਊਨੀਸ਼ੀਆ",
+    "ਲੀਬੀਆ",
+    "ਮੋਰਾਕੋ"
+   ],
+   "explanation": "ਇਹ ਇਟਲੀ ਦੀ ਬਸਤੀ ਰਹਿ ਚੁੱਕਾ ਸੀ। ਰਾਜਾ ਇਦਰੀਸ ਇਸ ਦਾ ਪਹਿਲਾ ਹਾਕਮ ਸੀ।"
+  }
+ },
+ "WHI-CP013-Q026": {
+  "en": {
+   "stem": "Biafra, which fought a civil war from 1967 to 1970, wanted to separate from",
+   "options": [
+    "Ghana",
+    "Nigeria",
+    "Kenya",
+    "Sudan"
+   ],
+   "explanation": "It was the homeland of the Igbo people."
+  },
+  "hi": {
+   "stem": "1967 से 1970 तक गृहयुद्ध लड़ने वाला बियाफ्रा किस देश से अलग होना चाहता था?",
+   "options": [
+    "घाना",
+    "नाइजीरिया",
+    "केन्या",
+    "सूडान"
+   ],
+   "explanation": "यह इग्बो लोगों का क्षेत्र था।"
+  },
+  "pa": {
+   "stem": "1967 ਤੋਂ 1970 ਤੱਕ ਘਰੇਲੂ ਜੰਗ ਲੜਨ ਵਾਲਾ ਬਿਆਫ਼ਰਾ ਕਿਸ ਦੇਸ਼ ਤੋਂ ਵੱਖ ਹੋਣਾ ਚਾਹੁੰਦਾ ਸੀ?",
+   "options": [
+    "ਘਾਨਾ",
+    "ਨਾਈਜੀਰੀਆ",
+    "ਕੀਨੀਆ",
+    "ਸੂਡਾਨ"
+   ],
+   "explanation": "ਇਹ ਇਗਬੋ ਲੋਕਾਂ ਦਾ ਇਲਾਕਾ ਸੀ।"
+  }
+ },
+ "WHI-CP013-Q028": {
+  "en": {
+   "stem": "Who became the first Prime Minister of independent Zimbabwe in 1980?",
+   "options": [
+    "Joshua Nkomo",
+    "Ian Smith",
+    "Kenneth Kaunda",
+    "Robert Mugabe"
+   ],
+   "explanation": "He stayed in power until 2017."
+  },
+  "hi": {
+   "stem": "1980 में स्वतंत्र जिम्बाब्वे के पहले प्रधानमंत्री कौन बने?",
+   "options": [
+    "जोशुआ एनकोमो",
+    "इयान स्मिथ",
+    "केनेथ कौंडा",
+    "रॉबर्ट मुगाबे"
+   ],
+   "explanation": "वे 2017 तक सत्ता में रहे।"
+  },
+  "pa": {
+   "stem": "1980 ਵਿੱਚ ਆਜ਼ਾਦ ਜ਼ਿੰਬਾਬਵੇ ਦਾ ਪਹਿਲਾ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਕੌਣ ਬਣਿਆ?",
+   "options": [
+    "ਜੋਸ਼ੁਆ ਨਕੋਮੋ",
+    "ਇਆਨ ਸਮਿਥ",
+    "ਕੈਨੇਥ ਕੌਂਡਾ",
+    "ਰਾਬਰਟ ਮੁਗਾਬੇ"
+   ],
+   "explanation": "ਉਹ 2017 ਤੱਕ ਸੱਤਾ ਵਿੱਚ ਰਿਹਾ।"
+  }
+ },
+ "WHI-CP013-Q029": {
+  "en": {
+   "stem": "Which body replaced the Organisation of African Unity in 2002?",
+   "options": [
+    "African Union",
+    "Arab League",
+    "ECOWAS",
+    "Commonwealth"
+   ],
+   "explanation": "Its headquarters are in Addis Ababa."
+  },
+  "hi": {
+   "stem": "2002 में अफ्रीकी एकता संगठन की जगह किसने ली?",
+   "options": [
+    "अफ्रीकी संघ",
+    "अरब लीग",
+    "इकोवास",
+    "राष्ट्रमंडल"
+   ],
+   "explanation": "इसका मुख्यालय अदीस अबाबा में है।"
+  },
+  "pa": {
+   "stem": "2002 ਵਿੱਚ ਅਫ਼ਰੀਕੀ ਏਕਤਾ ਸੰਗਠਨ ਦੀ ਥਾਂ ਕਿਸ ਨੇ ਲਈ?",
+   "options": [
+    "ਅਫ਼ਰੀਕੀ ਸੰਘ",
+    "ਅਰਬ ਲੀਗ",
+    "ਇਕੋਵਾਸ",
+    "ਰਾਸ਼ਟਰਮੰਡਲ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਐਡਿਸ ਅਬਾਬਾ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "WHI-CP013-Q030": {
+  "en": {
+   "stem": "Which South African bishop won the Nobel Peace Prize in 1984?",
+   "options": [
+    "Albert Luthuli",
+    "Desmond Tutu",
+    "Steve Biko",
+    "Oliver Tambo"
+   ],
+   "explanation": "Luthuli had won it in 1960."
+  },
+  "hi": {
+   "stem": "1984 में किस दक्षिण अफ्रीकी बिशप को नोबेल शांति पुरस्कार मिला?",
+   "options": [
+    "अल्बर्ट लुथुली",
+    "डेसमंड टूटू",
+    "स्टीव बिको",
+    "ओलिवर टैम्बो"
+   ],
+   "explanation": "लुथुली को यह 1960 में मिला था।"
+  },
+  "pa": {
+   "stem": "1984 ਵਿੱਚ ਕਿਸ ਦੱਖਣੀ ਅਫ਼ਰੀਕੀ ਬਿਸ਼ਪ ਨੂੰ ਨੋਬਲ ਸ਼ਾਂਤੀ ਇਨਾਮ ਮਿਲਿਆ?",
+   "options": [
+    "ਐਲਬਰਟ ਲੁਥੂਲੀ",
+    "ਡੈਸਮੰਡ ਟੂਟੂ",
+    "ਸਟੀਵ ਬੀਕੋ",
+    "ਓਲਿਵਰ ਟੈਂਬੋ"
+   ],
+   "explanation": "ਲੁਥੂਲੀ ਨੂੰ ਇਹ 1960 ਵਿੱਚ ਮਿਲਿਆ ਸੀ।"
+  }
+ },
+ "WHI-CP013-Q031": {
+  "en": {
+   "stem": "Which ‘Black Consciousness’ leader died in South African police custody in 1977?",
+   "options": [
+    "Nelson Mandela",
+    "Walter Sisulu",
+    "Steve Biko",
+    "Oliver Tambo"
+   ],
+   "explanation": "The film ‘Cry Freedom’ is based on his life."
+  },
+  "hi": {
+   "stem": "1977 में दक्षिण अफ्रीकी पुलिस हिरासत में किस ‘अश्वेत चेतना’ नेता की मृत्यु हुई?",
+   "options": [
+    "नेल्सन मंडेला",
+    "वाल्टर सिसुलू",
+    "स्टीव बिको",
+    "ओलिवर टैम्बो"
+   ],
+   "explanation": "फिल्म ‘क्राई फ्रीडम’ उनके जीवन पर बनी है।"
+  },
+  "pa": {
+   "stem": "1977 ਵਿੱਚ ਦੱਖਣੀ ਅਫ਼ਰੀਕੀ ਪੁਲਿਸ ਹਿਰਾਸਤ ਵਿੱਚ ‘ਕਾਲੀ ਚੇਤਨਾ’ ਲਹਿਰ ਦੇ ਕਿਸ ਆਗੂ ਦੀ ਮੌਤ ਹੋਈ?",
+   "options": [
+    "ਨੈਲਸਨ ਮੰਡੇਲਾ",
+    "ਵਾਲਟਰ ਸਿਸੂਲੂ",
+    "ਸਟੀਵ ਬੀਕੋ",
+    "ਓਲਿਵਰ ਟੈਂਬੋ"
+   ],
+   "explanation": "ਫ਼ਿਲਮ ‘ਕ੍ਰਾਈ ਫ੍ਰੀਡਮ’ ਉਸ ਦੇ ਜੀਵਨ ਉੱਤੇ ਬਣੀ ਹੈ।"
+  }
+ },
+ "WHI-CP013-Q035": {
+  "en": {
+   "stem": "Which ANC leader set up its armed wing ‘Umkhonto we Sizwe’ in 1961?",
+   "options": [
+    "Desmond Tutu",
+    "Albert Luthuli",
+    "Nelson Mandela",
+    "F. W. de Klerk"
+   ],
+   "explanation": "The name means ‘Spear of the Nation’."
+  },
+  "hi": {
+   "stem": "1961 में एएनसी की सशस्त्र शाखा ‘उमखोंतो वे सिजवे’ किस नेता ने बनाई?",
+   "options": [
+    "डेसमंड टूटू",
+    "अल्बर्ट लुथुली",
+    "नेल्सन मंडेला",
+    "एफ. डब्ल्यू. डी क्लार्क"
+   ],
+   "explanation": "इस नाम का अर्थ ‘राष्ट्र का भाला’ है।"
+  },
+  "pa": {
+   "stem": "1961 ਵਿੱਚ ਏਐੱਨਸੀ ਦੀ ਹਥਿਆਰਬੰਦ ਸ਼ਾਖਾ ‘ਉਮਖੋਂਤੋ ਵੇ ਸਿਜ਼ਵੇ’ ਕਿਸ ਆਗੂ ਨੇ ਬਣਾਈ?",
+   "options": [
+    "ਡੈਸਮੰਡ ਟੂਟੂ",
+    "ਐਲਬਰਟ ਲੁਥੂਲੀ",
+    "ਨੈਲਸਨ ਮੰਡੇਲਾ",
+    "ਐੱਫ. ਡਬਲਿਊ. ਡੀ ਕਲਾਰਕ"
+   ],
+   "explanation": "ਇਸ ਨਾਂ ਦਾ ਅਰਥ ‘ਕੌਮ ਦਾ ਬਰਛਾ’ ਹੈ।"
+  }
+ },
+ "WHI-CP013-Q036": {
+  "en": {
+   "stem": "Mandela shared the 1993 Nobel Peace Prize with",
+   "options": [
+    "Desmond Tutu",
+    "Yasser Arafat",
+    "Kofi Annan",
+    "F. W. de Klerk"
+   ],
+   "explanation": "It was given for ending apartheid peacefully."
+  },
+  "hi": {
+   "stem": "1993 का नोबेल शांति पुरस्कार मंडेला के साथ किसे मिला?",
+   "options": [
+    "डेसमंड टूटू",
+    "यासर अराफात",
+    "कोफी अन्नान",
+    "एफ. डब्ल्यू. डी क्लार्क"
+   ],
+   "explanation": "यह रंगभेद को शांति से समाप्त करने के लिए दिया गया।"
+  },
+  "pa": {
+   "stem": "1993 ਦਾ ਨੋਬਲ ਸ਼ਾਂਤੀ ਇਨਾਮ ਮੰਡੇਲਾ ਦੇ ਨਾਲ ਕਿਸ ਨੂੰ ਮਿਲਿਆ?",
+   "options": [
+    "ਡੈਸਮੰਡ ਟੂਟੂ",
+    "ਯਾਸਰ ਅਰਾਫ਼ਾਤ",
+    "ਕੋਫ਼ੀ ਅੰਨਾਨ",
+    "ਐੱਫ. ਡਬਲਿਊ. ਡੀ ਕਲਾਰਕ"
+   ],
+   "explanation": "ਇਹ ਰੰਗਭੇਦ ਨੂੰ ਅਮਨ ਨਾਲ ਖ਼ਤਮ ਕਰਨ ਲਈ ਦਿੱਤਾ ਗਿਆ।"
+  }
+ },
+ "WHI-CP013-Q039": {
+  "en": {
+   "stem": "How many years did Nelson Mandela spend in prison?",
+   "options": [
+    "10",
+    "18",
+    "27",
+    "35"
+   ],
+   "explanation": "Eighteen of them were on Robben Island."
+  },
+  "hi": {
+   "stem": "नेल्सन मंडेला ने कितने वर्ष जेल में बिताए?",
+   "options": [
+    "10",
+    "18",
+    "27",
+    "35"
+   ],
+   "explanation": "इनमें से अठारह वर्ष रॉबेन द्वीप पर थे।"
+  },
+  "pa": {
+   "stem": "ਨੈਲਸਨ ਮੰਡੇਲਾ ਨੇ ਕਿੰਨੇ ਸਾਲ ਜੇਲ੍ਹ ਵਿੱਚ ਕੱਟੇ?",
+   "options": [
+    "10",
+    "18",
+    "27",
+    "35"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਅਠਾਰਾਂ ਸਾਲ ਰੌਬਿਨ ਟਾਪੂ ਉੱਤੇ ਸਨ।"
+  }
+ },
+ "WHI-CP013-Q040": {
+  "en": {
+   "stem": "At which South African railway station was Gandhiji thrown off a train in 1893?",
+   "options": [
+    "Durban",
+    "Johannesburg",
+    "Cape Town",
+    "Pietermaritzburg"
+   ],
+   "explanation": "He had a first-class ticket. He later started the Natal Indian Congress."
+  },
+  "hi": {
+   "stem": "1893 में दक्षिण अफ्रीका के किस स्टेशन पर गांधीजी को ट्रेन से उतारा गया?",
+   "options": [
+    "डरबन",
+    "जोहान्सबर्ग",
+    "केप टाउन",
+    "पीटरमैरिट्जबर्ग"
+   ],
+   "explanation": "उनके पास प्रथम श्रेणी का टिकट था। बाद में उन्होंने नेटाल इंडियन कांग्रेस बनाई।"
+  },
+  "pa": {
+   "stem": "1893 ਵਿੱਚ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਦੇ ਕਿਸ ਸਟੇਸ਼ਨ ਉੱਤੇ ਗਾਂਧੀ ਜੀ ਨੂੰ ਰੇਲ ਤੋਂ ਉਤਾਰਿਆ ਗਿਆ?",
+   "options": [
+    "ਡਰਬਨ",
+    "ਜੋਹਾਨਸਬਰਗ",
+    "ਕੇਪ ਟਾਊਨ",
+    "ਪੀਟਰਮੈਰਿਟਜ਼ਬਰਗ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਕੋਲ ਪਹਿਲੇ ਦਰਜੇ ਦੀ ਟਿਕਟ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੇ ਨੇਟਾਲ ਇੰਡੀਅਨ ਕਾਂਗਰਸ ਬਣਾਈ।"
+  }
+ },
+ "WHI-CP013-Q041": {
+  "en": {
+   "stem": "Who wrote the autobiography ‘Long Walk to Freedom’?",
+   "options": [
+    "Nelson Mandela",
+    "Mahatma Gandhi",
+    "Martin Luther King Jr.",
+    "Kwame Nkrumah"
+   ],
+   "explanation": "It came out in 1994, the year he became President."
+  },
+  "hi": {
+   "stem": "आत्मकथा ‘लॉन्ग वॉक टू फ्रीडम’ किसने लिखी?",
+   "options": [
+    "नेल्सन मंडेला",
+    "महात्मा गांधी",
+    "मार्टिन लूथर किंग जूनियर",
+    "क्वामे नक्रूमा"
+   ],
+   "explanation": "यह 1994 में आई, जिस वर्ष वे राष्ट्रपति बने।"
+  },
+  "pa": {
+   "stem": "ਸਵੈ-ਜੀਵਨੀ ‘ਲੌਂਗ ਵਾਕ ਟੂ ਫ੍ਰੀਡਮ’ ਕਿਸ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਨੈਲਸਨ ਮੰਡੇਲਾ",
+    "ਮਹਾਤਮਾ ਗਾਂਧੀ",
+    "ਮਾਰਟਿਨ ਲੂਥਰ ਕਿੰਗ ਜੂਨੀਅਰ",
+    "ਕਵਾਮੇ ਨਕਰੂਮਾ"
+   ],
+   "explanation": "ਇਹ 1994 ਵਿੱਚ ਆਈ, ਜਿਸ ਸਾਲ ਉਹ ਰਾਸ਼ਟਰਪਤੀ ਬਣਿਆ।"
+  }
+ },
+ "WHI-CP013-Q042": {
+  "en": {
+   "stem": "Which peninsula did Israel return to Egypt in 1982?",
+   "options": [
+    "Gaza",
+    "Sinai",
+    "Golan Heights",
+    "West Bank"
+   ],
+   "explanation": "This followed the peace treaty of 1979."
+  },
+  "hi": {
+   "stem": "1982 में इजराइल ने मिस्र को कौन-सा प्रायद्वीप लौटाया?",
+   "options": [
+    "गाजा",
+    "सिनाई",
+    "गोलान पहाड़ियाँ",
+    "वेस्ट बैंक"
+   ],
+   "explanation": "यह 1979 की शांति संधि के बाद हुआ।"
+  },
+  "pa": {
+   "stem": "1982 ਵਿੱਚ ਇਜ਼ਰਾਈਲ ਨੇ ਮਿਸਰ ਨੂੰ ਕਿਹੜਾ ਪ੍ਰਾਇਦੀਪ ਵਾਪਸ ਕੀਤਾ?",
+   "options": [
+    "ਗਾਜ਼ਾ",
+    "ਸਿਨਾਈ",
+    "ਗੋਲਾਨ ਪਹਾੜੀਆਂ",
+    "ਪੱਛਮੀ ਕੰਢਾ"
+   ],
+   "explanation": "ਇਹ 1979 ਦੀ ਅਮਨ ਸੰਧੀ ਤੋਂ ਬਾਅਦ ਹੋਇਆ।"
+  }
+ },
+ "WHI-CP013-Q047": {
+  "en": {
+   "stem": "Haile Selassie, the last emperor of Ethiopia, was removed in",
+   "options": [
+    "1935",
+    "1963",
+    "1974",
+    "1991"
+   ],
+   "explanation": "A group of army officers called the Derg took power."
+  },
+  "hi": {
+   "stem": "इथियोपिया के अंतिम सम्राट हेल सेलासी को कब हटाया गया?",
+   "options": [
+    "1935",
+    "1963",
+    "1974",
+    "1991"
+   ],
+   "explanation": "‘देर्ग’ नामक सैन्य अधिकारियों के समूह ने सत्ता ली।"
+  },
+  "pa": {
+   "stem": "ਇਥੋਪੀਆ ਦੇ ਆਖ਼ਰੀ ਬਾਦਸ਼ਾਹ ਹੇਲ ਸੇਲਾਸੀ ਨੂੰ ਕਦੋਂ ਹਟਾਇਆ ਗਿਆ?",
+   "options": [
+    "1935",
+    "1963",
+    "1974",
+    "1991"
+   ],
+   "explanation": "‘ਦੇਰਗ’ ਨਾਂ ਦੇ ਫ਼ੌਜੀ ਅਫ਼ਸਰਾਂ ਦੇ ਸਮੂਹ ਨੇ ਸੱਤਾ ਲਈ।"
+  }
+ },
+ "WHI-CP013-Q048": {
+  "en": {
+   "stem": "Morocco and Tunisia became independent in 1956 from",
+   "options": [
+    "Britain",
+    "Italy",
+    "Portugal",
+    "France"
+   ],
+   "explanation": "Habib Bourguiba led the movement in Tunisia."
+  },
+  "hi": {
+   "stem": "मोरक्को और ट्यूनीशिया 1956 में किससे स्वतंत्र हुए?",
+   "options": [
+    "ब्रिटेन",
+    "इटली",
+    "पुर्तगाल",
+    "फ्रांस"
+   ],
+   "explanation": "ट्यूनीशिया में आंदोलन का नेतृत्व हबीब बुर्गीबा ने किया।"
+  },
+  "pa": {
+   "stem": "ਮੋਰਾਕੋ ਅਤੇ ਟਿਊਨੀਸ਼ੀਆ 1956 ਵਿੱਚ ਕਿਸ ਤੋਂ ਆਜ਼ਾਦ ਹੋਏ?",
+   "options": [
+    "ਬ੍ਰਿਟੇਨ",
+    "ਇਟਲੀ",
+    "ਪੁਰਤਗਾਲ",
+    "ਫ਼ਰਾਂਸ"
+   ],
+   "explanation": "ਟਿਊਨੀਸ਼ੀਆ ਵਿੱਚ ਲਹਿਰ ਦੀ ਅਗਵਾਈ ਹਬੀਬ ਬੁਰਗੀਬਾ ਨੇ ਕੀਤੀ।"
+  }
+ },
+ "WHI-CP013-Q049": {
+  "en": {
+   "stem": "Nelson Mandela International Day is observed on",
+   "options": [
+    "18 July",
+    "2 October",
+    "10 December",
+    "25 May"
+   ],
+   "explanation": "It is his birthday. He was born in 1918."
+  },
+  "hi": {
+   "stem": "नेल्सन मंडेला अंतरराष्ट्रीय दिवस कब मनाया जाता है?",
+   "options": [
+    "18 जुलाई",
+    "2 अक्टूबर",
+    "10 दिसंबर",
+    "25 मई"
+   ],
+   "explanation": "यह उनका जन्मदिन है। वे 1918 में जन्मे थे।"
+  },
+  "pa": {
+   "stem": "ਨੈਲਸਨ ਮੰਡੇਲਾ ਕੌਮਾਂਤਰੀ ਦਿਵਸ ਕਦੋਂ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "18 ਜੁਲਾਈ",
+    "2 ਅਕਤੂਬਰ",
+    "10 ਦਸੰਬਰ",
+    "25 ਮਈ"
+   ],
+   "explanation": "ਇਹ ਉਸ ਦਾ ਜਨਮ ਦਿਨ ਹੈ। ਉਸ ਦਾ ਜਨਮ 1918 ਵਿੱਚ ਹੋਇਆ ਸੀ।"
+  }
+ },
+ "WHI-CP013-Q050": {
+  "en": {
+   "stem": "Who was the first President of Zambia?",
+   "options": [
+    "Julius Nyerere",
+    "Kenneth Kaunda",
+    "Hastings Banda",
+    "Jomo Kenyatta"
+   ],
+   "explanation": "He was influenced by Gandhiji’s idea of non-violence."
+  },
+  "hi": {
+   "stem": "जाम्बिया के पहले राष्ट्रपति कौन थे?",
+   "options": [
+    "जूलियस न्येरेरे",
+    "केनेथ कौंडा",
+    "हेस्टिंग्स बांडा",
+    "जोमो केन्याटा"
+   ],
+   "explanation": "वे गांधीजी के अहिंसा के विचार से प्रभावित थे।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਾਂਬੀਆ ਦਾ ਪਹਿਲਾ ਰਾਸ਼ਟਰਪਤੀ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਜੂਲੀਅਸ ਨਯੇਰੇਰੇ",
+    "ਕੈਨੇਥ ਕੌਂਡਾ",
+    "ਹੇਸਟਿੰਗਜ਼ ਬਾਂਡਾ",
+    "ਜੋਮੋ ਕੇਨਿਆਟਾ"
+   ],
+   "explanation": "ਉਹ ਗਾਂਧੀ ਜੀ ਦੇ ਅਹਿੰਸਾ ਦੇ ਵਿਚਾਰ ਤੋਂ ਪ੍ਰਭਾਵਿਤ ਸੀ।"
+  }
+ },
+ "WHI-CP013-Q052": {
+  "en": {
+   "stem": "‘Ujamaa’, a kind of African socialism, was the policy of",
+   "options": [
+    "Kwame Nkrumah",
+    "Kenneth Kaunda",
+    "Patrice Lumumba",
+    "Julius Nyerere"
+   ],
+   "explanation": "The word means ‘familyhood’ in Swahili. He applied it in Tanzania."
+  },
+  "hi": {
+   "stem": "अफ्रीकी समाजवाद ‘उजामा’ किसकी नीति थी?",
+   "options": [
+    "क्वामे नक्रूमा",
+    "केनेथ कौंडा",
+    "पैट्रिस लुमुंबा",
+    "जूलियस न्येरेरे"
+   ],
+   "explanation": "स्वाहिली में इसका अर्थ ‘परिवार-भाव’ है। उन्होंने इसे तंजानिया में लागू किया।"
+  },
+  "pa": {
+   "stem": "ਅਫ਼ਰੀਕੀ ਸਮਾਜਵਾਦ ‘ਉਜਾਮਾ’ ਕਿਸ ਦੀ ਨੀਤੀ ਸੀ?",
+   "options": [
+    "ਕਵਾਮੇ ਨਕਰੂਮਾ",
+    "ਕੈਨੇਥ ਕੌਂਡਾ",
+    "ਪੈਟ੍ਰਿਸ ਲੁਮੁੰਬਾ",
+    "ਜੂਲੀਅਸ ਨਯੇਰੇਰੇ"
+   ],
+   "explanation": "ਸਵਾਹਿਲੀ ਵਿੱਚ ਇਸ ਦਾ ਅਰਥ ‘ਪਰਿਵਾਰ ਦੀ ਭਾਵਨਾ’ ਹੈ। ਉਸ ਨੇ ਇਹ ਤਨਜ਼ਾਨੀਆ ਵਿੱਚ ਲਾਗੂ ਕੀਤੀ।"
+  }
+ },
+ "WHI-CP013-Q055": {
+  "en": {
+   "stem": "Which is the correct order of independence of these African countries?",
+   "options": [
+    "Nigeria → Ghana → Zimbabwe → Kenya",
+    "Kenya → Ghana → Nigeria → Zimbabwe",
+    "Ghana → Nigeria → Kenya → Zimbabwe",
+    "Ghana → Kenya → Nigeria → Zimbabwe"
+   ],
+   "explanation": "The years are 1957, 1960, 1963 and 1980."
+  },
+  "hi": {
+   "stem": "अफ्रीकी देशों की स्वतंत्रता का सही क्रम कौन-सा है?",
+   "options": [
+    "नाइजीरिया → घाना → जिम्बाब्वे → केन्या",
+    "केन्या → घाना → नाइजीरिया → जिम्बाब्वे",
+    "घाना → नाइजीरिया → केन्या → जिम्बाब्वे",
+    "घाना → केन्या → नाइजीरिया → जिम्बाब्वे"
+   ],
+   "explanation": "वर्ष 1957, 1960, 1963 और 1980 हैं।"
+  },
+  "pa": {
+   "stem": "ਅਫ਼ਰੀਕੀ ਦੇਸ਼ਾਂ ਦੀ ਆਜ਼ਾਦੀ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਨਾਈਜੀਰੀਆ → ਘਾਨਾ → ਜ਼ਿੰਬਾਬਵੇ → ਕੀਨੀਆ",
+    "ਕੀਨੀਆ → ਘਾਨਾ → ਨਾਈਜੀਰੀਆ → ਜ਼ਿੰਬਾਬਵੇ",
+    "ਘਾਨਾ → ਨਾਈਜੀਰੀਆ → ਕੀਨੀਆ → ਜ਼ਿੰਬਾਬਵੇ",
+    "ਘਾਨਾ → ਕੀਨੀਆ → ਨਾਈਜੀਰੀਆ → ਜ਼ਿੰਬਾਬਵੇ"
+   ],
+   "explanation": "ਸਾਲ 1957, 1960, 1963 ਅਤੇ 1980 ਹਨ।"
+  }
+ },
+ "WHI-CP013-Q057": {
+  "en": {
+   "stem": "The word ‘apartheid’ means",
+   "options": [
+    "separateness",
+    "equality",
+    "slavery",
+    "freedom"
+   ],
+   "explanation": "It comes from Afrikaans, the language of the Dutch settlers’ descendants."
+  },
+  "hi": {
+   "stem": "‘अपार्थाइड’ (रंगभेद) शब्द का मूल अर्थ क्या है?",
+   "options": [
+    "अलगाव",
+    "समानता",
+    "दासता",
+    "स्वतंत्रता"
+   ],
+   "explanation": "यह डच मूल के लोगों की भाषा अफ्रीकांस का शब्द है।"
+  },
+  "pa": {
+   "stem": "‘ਅਪਾਰਥਾਈਡ’ (ਰੰਗਭੇਦ) ਸ਼ਬਦ ਦਾ ਮੂਲ ਅਰਥ ਕੀ ਹੈ?",
+   "options": [
+    "ਵੱਖਰਾਪਣ",
+    "ਬਰਾਬਰੀ",
+    "ਗ਼ੁਲਾਮੀ",
+    "ਆਜ਼ਾਦੀ"
+   ],
+   "explanation": "ਇਹ ਡੱਚ ਮੂਲ ਦੇ ਲੋਕਾਂ ਦੀ ਭਾਸ਼ਾ ਅਫ਼ਰੀਕਾਨਸ ਦਾ ਸ਼ਬਦ ਹੈ।"
+  }
+ },
+ "WHI-CP013-Q059": {
+  "en": {
+   "stem": "Which year is called the ‘Year of Africa’ because 17 countries became independent?",
+   "options": [
+    "1957",
+    "1963",
+    "1960",
+    "1975"
+   ],
+   "explanation": "Nigeria, Senegal and the Congo were among them."
+  },
+  "hi": {
+   "stem": "किस वर्ष को ‘अफ्रीका का वर्ष’ कहते हैं, क्योंकि 17 देश स्वतंत्र हुए?",
+   "options": [
+    "1957",
+    "1963",
+    "1960",
+    "1975"
+   ],
+   "explanation": "इनमें नाइजीरिया, सेनेगल और कांगो थे।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਸਾਲ ਨੂੰ ‘ਅਫ਼ਰੀਕਾ ਦਾ ਸਾਲ’ ਕਹਿੰਦੇ ਹਨ, ਕਿਉਂਕਿ 17 ਦੇਸ਼ ਆਜ਼ਾਦ ਹੋਏ?",
+   "options": [
+    "1957",
+    "1963",
+    "1960",
+    "1975"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚ ਨਾਈਜੀਰੀਆ, ਸੇਨੇਗਲ ਅਤੇ ਕਾਂਗੋ ਸਨ।"
+  }
+ },
+ "WHI-CP013-Q060": {
+  "en": {
+   "stem": "Burkina Faso, renamed in 1984, was earlier called",
+   "options": [
+    "Gold Coast",
+    "Dahomey",
+    "Nyasaland",
+    "Upper Volta"
+   ],
+   "explanation": "Thomas Sankara gave it the new name."
+  },
+  "hi": {
+   "stem": "1984 में नाम बदलने से पहले बुर्किना फासो क्या कहलाता था?",
+   "options": [
+    "गोल्ड कोस्ट",
+    "दाहोमी",
+    "न्यासालैंड",
+    "अपर वोल्टा"
+   ],
+   "explanation": "नया नाम थॉमस सांकारा ने रखा।"
+  },
+  "pa": {
+   "stem": "1984 ਵਿੱਚ ਨਾਂ ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ ਬੁਰਕੀਨਾ ਫਾਸੋ ਕੀ ਕਹਾਉਂਦਾ ਸੀ?",
+   "options": [
+    "ਗੋਲਡ ਕੋਸਟ",
+    "ਦਾਹੋਮੀ",
+    "ਨਿਆਸਾਲੈਂਡ",
+    "ਅੱਪਰ ਵੋਲਟਾ"
+   ],
+   "explanation": "ਨਵਾਂ ਨਾਂ ਥਾਮਸ ਸੰਕਾਰਾ ਨੇ ਰੱਖਿਆ।"
+  }
+ },
+ "WHI-CP014-Q001": {
+  "en": {
+   "stem": "The Cold War was a rivalry between the USA and the",
+   "options": [
+    "Soviet Union",
+    "China",
+    "Germany",
+    "Japan"
+   ],
+   "explanation": "It lasted from about 1947 to 1991 without direct war between them."
+  },
+  "hi": {
+   "stem": "शीत युद्ध अमेरिका और किसके बीच की प्रतिद्वंद्विता थी?",
+   "options": [
+    "सोवियत संघ",
+    "चीन",
+    "जर्मनी",
+    "जापान"
+   ],
+   "explanation": "यह लगभग 1947 से 1991 तक बिना प्रत्यक्ष युद्ध के चली।"
+  },
+  "pa": {
+   "stem": "ਠੰਢੀ ਜੰਗ ਅਮਰੀਕਾ ਅਤੇ ਕਿਸ ਵਿਚਕਾਰ ਮੁਕਾਬਲਾ ਸੀ?",
+   "options": [
+    "ਸੋਵੀਅਤ ਸੰਘ",
+    "ਚੀਨ",
+    "ਜਰਮਨੀ",
+    "ਜਪਾਨ"
+   ],
+   "explanation": "ਇਹ ਲਗਭਗ 1947 ਤੋਂ 1991 ਤੱਕ ਬਿਨਾਂ ਸਿੱਧੀ ਜੰਗ ਦੇ ਚੱਲੀ।"
+  }
+ },
+ "WHI-CP014-Q005": {
+  "en": {
+   "stem": "Who used the phrase ‘Iron Curtain’ in a famous speech of 1946?",
+   "options": [
+    "Winston Churchill",
+    "Harry Truman",
+    "Joseph Stalin",
+    "Charles de Gaulle"
+   ],
+   "explanation": "He spoke at Fulton in the USA."
+  },
+  "hi": {
+   "stem": "1946 के प्रसिद्ध भाषण में ‘लौह आवरण’ (आयरन कर्टेन) पद का प्रयोग किसने किया?",
+   "options": [
+    "विंस्टन चर्चिल",
+    "हैरी ट्रूमैन",
+    "जोसेफ स्टालिन",
+    "चार्ल्स डी गॉल"
+   ],
+   "explanation": "यह भाषण अमेरिका के फुल्टन में दिया गया।"
+  },
+  "pa": {
+   "stem": "1946 ਦੇ ਪ੍ਰਸਿੱਧ ਭਾਸ਼ਣ ਵਿੱਚ ‘ਲੋਹ ਪਰਦਾ’ (ਆਇਰਨ ਕਰਟਨ) ਸ਼ਬਦ ਕਿਸ ਨੇ ਵਰਤੇ?",
+   "options": [
+    "ਵਿੰਸਟਨ ਚਰਚਿਲ",
+    "ਹੈਰੀ ਟਰੂਮੈਨ",
+    "ਜੋਸਫ਼ ਸਟਾਲਿਨ",
+    "ਸ਼ਾਰਲ ਦ ਗੌਲ"
+   ],
+   "explanation": "ਇਹ ਭਾਸ਼ਣ ਅਮਰੀਕਾ ਦੇ ਫੁਲਟਨ ਵਿੱਚ ਦਿੱਤਾ ਗਿਆ।"
+  }
+ },
+ "WHI-CP014-Q006": {
+  "en": {
+   "stem": "The US policy of stopping the spread of communism was called",
+   "options": [
+    "appeasement",
+    "containment",
+    "détente",
+    "isolationism"
+   ],
+   "explanation": "George Kennan, an American diplomat, suggested it."
+  },
+  "hi": {
+   "stem": "साम्यवाद का प्रसार रोकने की अमेरिकी नीति क्या कहलाती थी?",
+   "options": [
+    "तुष्टीकरण",
+    "परिरोधन (कंटेनमेंट)",
+    "देताँत",
+    "अलगाववाद"
+   ],
+   "explanation": "इसका सुझाव अमेरिकी राजनयिक जॉर्ज केनन ने दिया।"
+  },
+  "pa": {
+   "stem": "ਸਾਮਵਾਦ ਦਾ ਫੈਲਾਅ ਰੋਕਣ ਦੀ ਅਮਰੀਕੀ ਨੀਤੀ ਕੀ ਕਹਾਉਂਦੀ ਸੀ?",
+   "options": [
+    "ਤੁਸ਼ਟੀਕਰਨ",
+    "ਰੋਕਥਾਮ (ਕੰਟੇਨਮੈਂਟ)",
+    "ਦੈਤਾਂਤ",
+    "ਵੱਖਵਾਦ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਸੁਝਾਅ ਅਮਰੀਕੀ ਕੂਟਨੀਤਕ ਜਾਰਜ ਕੈਨਨ ਨੇ ਦਿੱਤਾ।"
+  }
+ },
+ "WHI-CP014-Q007": {
+  "en": {
+   "stem": "COMECON, formed in 1949, was an economic body of",
+   "options": [
+    "Western Europe",
+    "the Arab States",
+    "the Soviet bloc",
+    "South-East Asia"
+   ],
+   "explanation": "It was the Soviet reply to the Marshall Plan."
+  },
+  "hi": {
+   "stem": "1949 में बना ‘कॉमेकॉन’ किसका आर्थिक संगठन था?",
+   "options": [
+    "पश्चिमी यूरोप",
+    "अरब राज्य",
+    "सोवियत गुट",
+    "दक्षिण-पूर्व एशिया"
+   ],
+   "explanation": "यह मार्शल योजना का सोवियत उत्तर था।"
+  },
+  "pa": {
+   "stem": "1949 ਵਿੱਚ ਬਣਿਆ ‘ਕੌਮੇਕੌਨ’ ਕਿਸ ਦਾ ਆਰਥਿਕ ਸੰਗਠਨ ਸੀ?",
+   "options": [
+    "ਪੱਛਮੀ ਯੂਰਪ",
+    "ਅਰਬ ਰਾਜ",
+    "ਸੋਵੀਅਤ ਧੜਾ",
+    "ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ"
+   ],
+   "explanation": "ਇਹ ਮਾਰਸ਼ਲ ਯੋਜਨਾ ਦਾ ਸੋਵੀਅਤ ਜਵਾਬ ਸੀ।"
+  }
+ },
+ "WHI-CP014-Q011": {
+  "en": {
+   "stem": "The Baghdad Pact of 1955 was later known as",
+   "options": [
+    "SEATO",
+    "NATO",
+    "CENTO",
+    "ANZUS"
+   ],
+   "explanation": "Turkey, Iran, Pakistan, Iraq and Britain were its members."
+  },
+  "hi": {
+   "stem": "1955 की बगदाद संधि बाद में किस नाम से जानी गई?",
+   "options": [
+    "सीटो",
+    "नाटो",
+    "सेंटो",
+    "एंजस"
+   ],
+   "explanation": "तुर्की, ईरान, पाकिस्तान, इराक और ब्रिटेन इसके सदस्य थे।"
+  },
+  "pa": {
+   "stem": "1955 ਦੀ ਬਗਦਾਦ ਸੰਧੀ ਬਾਅਦ ਵਿੱਚ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣੀ ਗਈ?",
+   "options": [
+    "ਸੀਟੋ",
+    "ਨਾਟੋ",
+    "ਸੈਂਟੋ",
+    "ਐਂਜ਼ਸ"
+   ],
+   "explanation": "ਤੁਰਕੀ, ਈਰਾਨ, ਪਾਕਿਸਤਾਨ, ਇਰਾਕ ਅਤੇ ਬ੍ਰਿਟੇਨ ਇਸ ਦੇ ਮੈਂਬਰ ਸਨ।"
+  }
+ },
+ "WHI-CP014-Q012": {
+  "en": {
+   "stem": "In which year was the Warsaw Pact signed?",
+   "options": [
+    "1949",
+    "1947",
+    "1961",
+    "1955"
+   ],
+   "explanation": "It was the Soviet answer to NATO."
+  },
+  "hi": {
+   "stem": "वारसॉ संधि पर किस वर्ष हस्ताक्षर हुए?",
+   "options": [
+    "1949",
+    "1947",
+    "1961",
+    "1955"
+   ],
+   "explanation": "यह नाटो का सोवियत उत्तर था।"
+  },
+  "pa": {
+   "stem": "ਵਾਰਸਾ ਸੰਧੀ ਉੱਤੇ ਕਿਹੜੇ ਸਾਲ ਦਸਤਖ਼ਤ ਹੋਏ?",
+   "options": [
+    "1949",
+    "1947",
+    "1961",
+    "1955"
+   ],
+   "explanation": "ਇਹ ਨਾਟੋ ਦਾ ਸੋਵੀਅਤ ਜਵਾਬ ਸੀ।"
+  }
+ },
+ "WHI-CP014-Q018": {
+  "en": {
+   "stem": "Who became the Soviet leader after Stalin and criticised him in 1956?",
+   "options": [
+    "Leonid Brezhnev",
+    "Nikita Khrushchev",
+    "Vyacheslav Molotov",
+    "Leon Trotsky"
+   ],
+   "explanation": "He made a ‘Secret Speech’ at the Party Congress."
+  },
+  "hi": {
+   "stem": "स्टालिन के बाद कौन सोवियत नेता बना, जिसने 1956 में उसकी आलोचना की?",
+   "options": [
+    "लियोनिद ब्रेझनेव",
+    "निकिता ख्रुश्चेव",
+    "व्याचेस्लाव मोलोतोव",
+    "लियोन ट्रॉट्स्की"
+   ],
+   "explanation": "उसने पार्टी कांग्रेस में ‘गुप्त भाषण’ दिया।"
+  },
+  "pa": {
+   "stem": "ਸਟਾਲਿਨ ਤੋਂ ਬਾਅਦ ਕੌਣ ਸੋਵੀਅਤ ਆਗੂ ਬਣਿਆ, ਜਿਸ ਨੇ 1956 ਵਿੱਚ ਉਸ ਦੀ ਆਲੋਚਨਾ ਕੀਤੀ?",
+   "options": [
+    "ਲਿਓਨਿਦ ਬ੍ਰੈਜ਼ਨੇਵ",
+    "ਨਿਕੀਤਾ ਖ਼ਰੁਸ਼ਚੇਵ",
+    "ਵਿਆਚੇਸਲਾਵ ਮੋਲੋਟੋਵ",
+    "ਲਿਓਨ ਟ੍ਰਾਟਸਕੀ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਪਾਰਟੀ ਕਾਂਗਰਸ ਵਿੱਚ ‘ਗੁਪਤ ਭਾਸ਼ਣ’ ਦਿੱਤਾ।"
+  }
+ },
+ "WHI-CP014-Q021": {
+  "en": {
+   "stem": "Where is the headquarters of NATO?",
+   "options": [
+    "Brussels",
+    "Paris",
+    "Washington, D.C.",
+    "Geneva"
+   ],
+   "explanation": "NATO was formed in 1949 with 12 members."
+  },
+  "hi": {
+   "stem": "नाटो का मुख्यालय कहाँ है?",
+   "options": [
+    "ब्रुसेल्स",
+    "पेरिस",
+    "वॉशिंगटन डी.सी.",
+    "जिनेवा"
+   ],
+   "explanation": "नाटो 1949 में 12 सदस्यों के साथ बना।"
+  },
+  "pa": {
+   "stem": "ਨਾਟੋ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਬਰੱਸਲਜ਼",
+    "ਪੈਰਿਸ",
+    "ਵਾਸ਼ਿੰਗਟਨ ਡੀ.ਸੀ.",
+    "ਜਨੇਵਾ"
+   ],
+   "explanation": "ਨਾਟੋ 1949 ਵਿੱਚ 12 ਮੈਂਬਰਾਂ ਨਾਲ ਬਣਿਆ।"
+  }
+ },
+ "WHI-CP014-Q022": {
+  "en": {
+   "stem": "The failed Bay of Pigs landing of April 1961 was aimed at",
+   "options": [
+    "Vietnam",
+    "Cuba",
+    "Panama",
+    "Chile"
+   ],
+   "explanation": "Cuban exiles trained by the CIA tried to remove Castro."
+  },
+  "hi": {
+   "stem": "अप्रैल 1961 का विफल ‘बे ऑफ पिग्स’ हमला किस देश पर था?",
+   "options": [
+    "वियतनाम",
+    "क्यूबा",
+    "पनामा",
+    "चिली"
+   ],
+   "explanation": "सीआईए से प्रशिक्षित क्यूबाई निर्वासितों ने कास्त्रो को हटाने का प्रयास किया।"
+  },
+  "pa": {
+   "stem": "ਅਪ੍ਰੈਲ 1961 ਦਾ ਨਾਕਾਮ ‘ਬੇਅ ਆਫ਼ ਪਿਗਜ਼’ ਹਮਲਾ ਕਿਸ ਦੇਸ਼ ਉੱਤੇ ਸੀ?",
+   "options": [
+    "ਵੀਅਤਨਾਮ",
+    "ਕਿਊਬਾ",
+    "ਪਨਾਮਾ",
+    "ਚਿਲੀ"
+   ],
+   "explanation": "ਸੀਆਈਏ ਦੇ ਸਿਖਾਏ ਕਿਊਬਾ ਦੇ ਜਲਾਵਤਨਾਂ ਨੇ ਕਾਸਤਰੋ ਨੂੰ ਹਟਾਉਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ।"
+  }
+ },
+ "WHI-CP014-Q023": {
+  "en": {
+   "stem": "In which Vietnamese village did US soldiers kill hundreds of civilians in March 1968?",
+   "options": [
+    "Khe Sanh",
+    "Dien Bien Phu",
+    "My Lai",
+    "Hue"
+   ],
+   "explanation": "The news turned many Americans against the war."
+  },
+  "hi": {
+   "stem": "मार्च 1968 में अमेरिकी सैनिकों ने वियतनाम के किस गाँव में सैकड़ों नागरिकों को मारा?",
+   "options": [
+    "खे सान",
+    "दिएन बिएन फू",
+    "माई लाई",
+    "ह्यू"
+   ],
+   "explanation": "इस खबर से कई अमेरिकी युद्ध के विरोधी हो गए।"
+  },
+  "pa": {
+   "stem": "ਮਾਰਚ 1968 ਵਿੱਚ ਅਮਰੀਕੀ ਫ਼ੌਜੀਆਂ ਨੇ ਵੀਅਤਨਾਮ ਦੇ ਕਿਸ ਪਿੰਡ ਵਿੱਚ ਸੈਂਕੜੇ ਆਮ ਲੋਕਾਂ ਨੂੰ ਮਾਰਿਆ?",
+   "options": [
+    "ਖੇ ਸਾਨ",
+    "ਡਿਏਨ ਬਿਏਨ ਫੂ",
+    "ਮਾਈ ਲਾਈ",
+    "ਹਿਊ"
+   ],
+   "explanation": "ਇਸ ਖ਼ਬਰ ਨਾਲ ਕਈ ਅਮਰੀਕੀ ਜੰਗ ਦੇ ਵਿਰੋਧੀ ਹੋ ਗਏ।"
+  }
+ },
+ "WHI-CP014-Q025": {
+  "en": {
+   "stem": "Who was the US President during the Cuban Missile Crisis of 1962?",
+   "options": [
+    "John F. Kennedy",
+    "Dwight Eisenhower",
+    "Lyndon Johnson",
+    "Richard Nixon"
+   ],
+   "explanation": "Nikita Khrushchev was the Soviet leader."
+  },
+  "hi": {
+   "stem": "1962 के क्यूबा मिसाइल संकट के समय अमेरिका के राष्ट्रपति कौन थे?",
+   "options": [
+    "जॉन एफ. केनेडी",
+    "ड्वाइट आइजनहावर",
+    "लिंडन जॉनसन",
+    "रिचर्ड निक्सन"
+   ],
+   "explanation": "सोवियत नेता निकिता ख्रुश्चेव थे।"
+  },
+  "pa": {
+   "stem": "1962 ਦੇ ਕਿਊਬਾ ਮਿਜ਼ਾਈਲ ਸੰਕਟ ਵੇਲੇ ਅਮਰੀਕਾ ਦਾ ਰਾਸ਼ਟਰਪਤੀ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਜੌਨ ਐੱਫ. ਕੈਨੇਡੀ",
+    "ਡਵਾਈਟ ਆਈਜ਼ਨਹਾਵਰ",
+    "ਲਿੰਡਨ ਜੌਨਸਨ",
+    "ਰਿਚਰਡ ਨਿਕਸਨ"
+   ],
+   "explanation": "ਸੋਵੀਅਤ ਆਗੂ ਨਿਕੀਤਾ ਖ਼ਰੁਸ਼ਚੇਵ ਸੀ।"
+  }
+ },
+ "WHI-CP014-Q029": {
+  "en": {
+   "stem": "Who led the Cuban Revolution of 1959?",
+   "options": [
+    "Fidel Castro",
+    "Che Guevara",
+    "Fulgencio Batista",
+    "Salvador Allende"
+   ],
+   "explanation": "Che Guevara, from Argentina, was his close comrade."
+  },
+  "hi": {
+   "stem": "1959 की क्यूबाई क्रांति का नेतृत्व किसने किया?",
+   "options": [
+    "फिदेल कास्त्रो",
+    "चे ग्वेरा",
+    "फुल्गेंसियो बतिस्ता",
+    "साल्वाडोर अयेंदे"
+   ],
+   "explanation": "अर्जेंटीना के चे ग्वेरा उनके निकट साथी थे।"
+  },
+  "pa": {
+   "stem": "1959 ਦੇ ਕਿਊਬਾ ਦੇ ਇਨਕਲਾਬ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਫ਼ੀਦਲ ਕਾਸਤਰੋ",
+    "ਚੇ ਗਵੇਰਾ",
+    "ਫੁਲਹੈਂਸੀਓ ਬਾਤਿਸਤਾ",
+    "ਸਾਲਵਾਡੋਰ ਅਯੇਂਦੇ"
+   ],
+   "explanation": "ਅਰਜਨਟੀਨਾ ਦਾ ਚੇ ਗਵੇਰਾ ਉਸ ਦਾ ਨੇੜਲਾ ਸਾਥੀ ਸੀ।"
+  }
+ },
+ "WHI-CP014-Q030": {
+  "en": {
+   "stem": "Which Asian country has not signed the Nuclear Non-Proliferation Treaty (NPT)?",
+   "options": [
+    "Japan",
+    "India",
+    "Indonesia",
+    "Vietnam"
+   ],
+   "explanation": "India calls the treaty discriminatory. Pakistan and Israel have not signed it either."
+  },
+  "hi": {
+   "stem": "किस एशियाई देश ने परमाणु अप्रसार संधि (एनपीटी) पर हस्ताक्षर नहीं किए?",
+   "options": [
+    "जापान",
+    "भारत",
+    "इंडोनेशिया",
+    "वियतनाम"
+   ],
+   "explanation": "भारत इसे भेदभावपूर्ण मानता है। पाकिस्तान और इजराइल ने भी हस्ताक्षर नहीं किए।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਏਸ਼ੀਆਈ ਦੇਸ਼ ਨੇ ਪਰਮਾਣੂ ਪਸਾਰ ਰੋਕੂ ਸੰਧੀ (ਐੱਨਪੀਟੀ) ਉੱਤੇ ਦਸਤਖ਼ਤ ਨਹੀਂ ਕੀਤੇ?",
+   "options": [
+    "ਜਪਾਨ",
+    "ਭਾਰਤ",
+    "ਇੰਡੋਨੇਸ਼ੀਆ",
+    "ਵੀਅਤਨਾਮ"
+   ],
+   "explanation": "ਭਾਰਤ ਇਸ ਨੂੰ ਵਿਤਕਰੇ ਵਾਲੀ ਮੰਨਦਾ ਹੈ। ਪਾਕਿਸਤਾਨ ਅਤੇ ਇਜ਼ਰਾਈਲ ਨੇ ਵੀ ਦਸਤਖ਼ਤ ਨਹੀਂ ਕੀਤੇ।"
+  }
+ },
+ "WHI-CP014-Q033": {
+  "en": {
+   "stem": "Who was the first man in space, on 12 April 1961?",
+   "options": [
+    "Yuri Gagarin",
+    "Neil Armstrong",
+    "Alan Shepard",
+    "Alexei Leonov"
+   ],
+   "explanation": "He went round the Earth once in Vostok 1."
+  },
+  "hi": {
+   "stem": "12 अप्रैल 1961 को अंतरिक्ष में जाने वाला पहला मानव कौन था?",
+   "options": [
+    "यूरी गागरिन",
+    "नील आर्मस्ट्रांग",
+    "एलन शेपर्ड",
+    "अलेक्सी लियोनोव"
+   ],
+   "explanation": "उन्होंने वोस्तोक 1 में पृथ्वी का एक चक्कर लगाया।"
+  },
+  "pa": {
+   "stem": "12 ਅਪ੍ਰੈਲ 1961 ਨੂੰ ਪੁਲਾੜ ਵਿੱਚ ਜਾਣ ਵਾਲਾ ਪਹਿਲਾ ਮਨੁੱਖ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਯੂਰੀ ਗਾਗਰਿਨ",
+    "ਨੀਲ ਆਰਮਸਟਰੌਂਗ",
+    "ਐਲਨ ਸ਼ੈਪਰਡ",
+    "ਅਲੈਕਸੀ ਲਿਓਨੋਵ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਵੋਸਤੋਕ 1 ਵਿੱਚ ਧਰਤੀ ਦਾ ਇੱਕ ਚੱਕਰ ਲਾਇਆ।"
+  }
+ },
+ "WHI-CP014-Q035": {
+  "en": {
+   "stem": "The Partial Test Ban Treaty of 1963 did NOT ban nuclear tests",
+   "options": [
+    "in the air",
+    "under water",
+    "underground",
+    "in outer space"
+   ],
+   "explanation": "The CTBT of 1996 bans all tests but is not yet in force."
+  },
+  "hi": {
+   "stem": "1963 की आंशिक परीक्षण प्रतिबंध संधि ने किन परमाणु परीक्षणों पर रोक नहीं लगाई?",
+   "options": [
+    "वायुमंडल में",
+    "जल के भीतर",
+    "भूमिगत",
+    "बाह्य अंतरिक्ष में"
+   ],
+   "explanation": "1996 की सीटीबीटी सभी परीक्षणों पर रोक लगाती है, पर अभी लागू नहीं है।"
+  },
+  "pa": {
+   "stem": "1963 ਦੀ ਅੰਸ਼ਕ ਪਰਖ ਪਾਬੰਦੀ ਸੰਧੀ ਨੇ ਕਿਹੜੀਆਂ ਪਰਮਾਣੂ ਪਰਖਾਂ ਉੱਤੇ ਰੋਕ ਨਹੀਂ ਲਾਈ?",
+   "options": [
+    "ਵਾਯੂਮੰਡਲ ਵਿੱਚ",
+    "ਪਾਣੀ ਹੇਠ",
+    "ਜ਼ਮੀਨ ਹੇਠ",
+    "ਬਾਹਰੀ ਪੁਲਾੜ ਵਿੱਚ"
+   ],
+   "explanation": "1996 ਦੀ ਸੀਟੀਬੀਟੀ ਸਾਰੀਆਂ ਪਰਖਾਂ ਉੱਤੇ ਰੋਕ ਲਾਉਂਦੀ ਹੈ, ਪਰ ਅਜੇ ਲਾਗੂ ਨਹੀਂ।"
+  }
+ },
+ "WHI-CP014-Q040": {
+  "en": {
+   "stem": "The Soviet spy agency during the Cold War was the",
+   "options": [
+    "CIA",
+    "MI6",
+    "Mossad",
+    "KGB"
+   ],
+   "explanation": "The CIA is the American agency."
+  },
+  "hi": {
+   "stem": "शीत युद्ध के दौरान सोवियत गुप्तचर एजेंसी कौन-सी थी?",
+   "options": [
+    "सीआईए",
+    "एमआई6",
+    "मोसाद",
+    "केजीबी"
+   ],
+   "explanation": "सीआईए अमेरिकी एजेंसी है।"
+  },
+  "pa": {
+   "stem": "ਠੰਢੀ ਜੰਗ ਦੌਰਾਨ ਸੋਵੀਅਤ ਖੁਫ਼ੀਆ ਏਜੰਸੀ ਕਿਹੜੀ ਸੀ?",
+   "options": [
+    "ਸੀਆਈਏ",
+    "ਐੱਮਆਈ6",
+    "ਮੋਸਾਦ",
+    "ਕੇਜੀਬੀ"
+   ],
+   "explanation": "ਸੀਆਈਏ ਅਮਰੀਕੀ ਏਜੰਸੀ ਹੈ।"
+  }
+ },
+ "WHI-CP014-Q041": {
+  "en": {
+   "stem": "Which US President visited China in 1972 to open relations?",
+   "options": [
+    "Richard Nixon",
+    "Jimmy Carter",
+    "Gerald Ford",
+    "Lyndon Johnson"
+   ],
+   "explanation": "Henry Kissinger had made a secret trip there in 1971."
+  },
+  "hi": {
+   "stem": "1972 में संबंध शुरू करने के लिए कौन-से अमेरिकी राष्ट्रपति चीन गए?",
+   "options": [
+    "रिचर्ड निक्सन",
+    "जिमी कार्टर",
+    "जेराल्ड फोर्ड",
+    "लिंडन जॉनसन"
+   ],
+   "explanation": "हेनरी किसिंजर 1971 में गुप्त रूप से वहाँ गए थे।"
+  },
+  "pa": {
+   "stem": "1972 ਵਿੱਚ ਸਬੰਧ ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਕਿਹੜਾ ਅਮਰੀਕੀ ਰਾਸ਼ਟਰਪਤੀ ਚੀਨ ਗਿਆ?",
+   "options": [
+    "ਰਿਚਰਡ ਨਿਕਸਨ",
+    "ਜਿਮੀ ਕਾਰਟਰ",
+    "ਜੈਰਾਲਡ ਫੋਰਡ",
+    "ਲਿੰਡਨ ਜੌਨਸਨ"
+   ],
+   "explanation": "ਹੈਨਰੀ ਕਿਸਿੰਜਰ 1971 ਵਿੱਚ ਗੁਪਤ ਤੌਰ ਉੱਤੇ ਉੱਥੇ ਗਿਆ ਸੀ।"
+  }
+ },
+ "WHI-CP014-Q043": {
+  "en": {
+   "stem": "Which is the correct order of these events?",
+   "options": [
+    "Korean War → Berlin Blockade → Fall of Saigon → Cuban Missile Crisis",
+    "Berlin Blockade → Cuban Missile Crisis → Korean War → Fall of Saigon",
+    "Berlin Blockade → Korean War → Cuban Missile Crisis → Fall of Saigon",
+    "Cuban Missile Crisis → Korean War → Berlin Blockade → Fall of Saigon"
+   ],
+   "explanation": "They began in 1948, 1950, 1962 and 1975."
+  },
+  "hi": {
+   "stem": "इन घटनाओं का सही क्रम कौन-सा है?",
+   "options": [
+    "कोरियाई युद्ध → बर्लिन की नाकेबंदी → साइगॉन का पतन → क्यूबा मिसाइल संकट",
+    "बर्लिन की नाकेबंदी → क्यूबा मिसाइल संकट → कोरियाई युद्ध → साइगॉन का पतन",
+    "बर्लिन की नाकेबंदी → कोरियाई युद्ध → क्यूबा मिसाइल संकट → साइगॉन का पतन",
+    "क्यूबा मिसाइल संकट → कोरियाई युद्ध → बर्लिन की नाकेबंदी → साइगॉन का पतन"
+   ],
+   "explanation": "ये 1948, 1950, 1962 और 1975 में हुईं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਕੋਰੀਆਈ ਜੰਗ → ਬਰਲਿਨ ਦੀ ਨਾਕਾਬੰਦੀ → ਸਾਈਗੌਨ ਦਾ ਡਿੱਗਣਾ → ਕਿਊਬਾ ਮਿਜ਼ਾਈਲ ਸੰਕਟ",
+    "ਬਰਲਿਨ ਦੀ ਨਾਕਾਬੰਦੀ → ਕਿਊਬਾ ਮਿਜ਼ਾਈਲ ਸੰਕਟ → ਕੋਰੀਆਈ ਜੰਗ → ਸਾਈਗੌਨ ਦਾ ਡਿੱਗਣਾ",
+    "ਬਰਲਿਨ ਦੀ ਨਾਕਾਬੰਦੀ → ਕੋਰੀਆਈ ਜੰਗ → ਕਿਊਬਾ ਮਿਜ਼ਾਈਲ ਸੰਕਟ → ਸਾਈਗੌਨ ਦਾ ਡਿੱਗਣਾ",
+    "ਕਿਊਬਾ ਮਿਜ਼ਾਈਲ ਸੰਕਟ → ਕੋਰੀਆਈ ਜੰਗ → ਬਰਲਿਨ ਦੀ ਨਾਕਾਬੰਦੀ → ਸਾਈਗੌਨ ਦਾ ਡਿੱਗਣਾ"
+   ],
+   "explanation": "ਇਹ 1948, 1950, 1962 ਅਤੇ 1975 ਵਿੱਚ ਹੋਈਆਂ।"
+  }
+ },
+ "WHI-CP014-Q045": {
+  "en": {
+   "stem": "The Vietnam War ended in 1975 with the fall of",
+   "options": [
+    "Saigon",
+    "Hanoi",
+    "Hue",
+    "Phnom Penh"
+   ],
+   "explanation": "North and South Vietnam were officially united in 1976."
+  },
+  "hi": {
+   "stem": "1975 में किस नगर के पतन के साथ वियतनाम युद्ध समाप्त हुआ?",
+   "options": [
+    "साइगॉन",
+    "हनोई",
+    "ह्यू",
+    "नोम पेन्ह"
+   ],
+   "explanation": "उत्तर और दक्षिण वियतनाम 1976 में औपचारिक रूप से एक हुए।"
+  },
+  "pa": {
+   "stem": "1975 ਵਿੱਚ ਕਿਸ ਸ਼ਹਿਰ ਦੇ ਡਿੱਗਣ ਨਾਲ ਵੀਅਤਨਾਮ ਜੰਗ ਖ਼ਤਮ ਹੋਈ?",
+   "options": [
+    "ਸਾਈਗੌਨ",
+    "ਹਨੋਈ",
+    "ਹਿਊ",
+    "ਨੋਮ ਪੇਨ੍ਹ"
+   ],
+   "explanation": "ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਵੀਅਤਨਾਮ 1976 ਵਿੱਚ ਰਸਮੀ ਤੌਰ ਉੱਤੇ ਇੱਕ ਹੋਏ।"
+  }
+ },
+ "WHI-CP014-Q046": {
+  "en": {
+   "stem": "Who gave the ‘I Have a Dream’ speech in Washington in 1963?",
+   "options": [
+    "Malcolm X",
+    "Martin Luther King Jr.",
+    "John F. Kennedy",
+    "Rosa Parks"
+   ],
+   "explanation": "He followed Gandhiji’s method of non-violence."
+  },
+  "hi": {
+   "stem": "1963 में वॉशिंगटन में ‘आई हैव अ ड्रीम’ भाषण किसने दिया?",
+   "options": [
+    "मैल्कम एक्स",
+    "मार्टिन लूथर किंग जूनियर",
+    "जॉन एफ. केनेडी",
+    "रोजा पार्क्स"
+   ],
+   "explanation": "उन्होंने गांधीजी के अहिंसा के मार्ग का अनुसरण किया।"
+  },
+  "pa": {
+   "stem": "1963 ਵਿੱਚ ਵਾਸ਼ਿੰਗਟਨ ਵਿੱਚ ‘ਆਈ ਹੈਵ ਏ ਡ੍ਰੀਮ’ ਭਾਸ਼ਣ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਮੈਲਕਮ ਐਕਸ",
+    "ਮਾਰਟਿਨ ਲੂਥਰ ਕਿੰਗ ਜੂਨੀਅਰ",
+    "ਜੌਨ ਐੱਫ. ਕੈਨੇਡੀ",
+    "ਰੋਜ਼ਾ ਪਾਰਕਸ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਗਾਂਧੀ ਜੀ ਦਾ ਅਹਿੰਸਾ ਦਾ ਰਾਹ ਅਪਣਾਇਆ।"
+  }
+ },
+ "WHI-CP014-Q047": {
+  "en": {
+   "stem": "Which peace accord of January 1973 ended direct US fighting in Vietnam?",
+   "options": [
+    "Geneva Accords",
+    "Camp David Accords",
+    "Paris Peace Accords",
+    "Dayton Agreement"
+   ],
+   "explanation": "Kissinger and Le Duc Tho were awarded the Nobel Prize. Tho refused it."
+  },
+  "hi": {
+   "stem": "जनवरी 1973 के किस समझौते से वियतनाम में अमेरिका की प्रत्यक्ष लड़ाई समाप्त हुई?",
+   "options": [
+    "जिनेवा समझौता",
+    "कैंप डेविड समझौता",
+    "पेरिस शांति समझौता",
+    "डेटन समझौता"
+   ],
+   "explanation": "किसिंजर और ले दुक थो को नोबेल पुरस्कार दिया गया। थो ने इसे अस्वीकार किया।"
+  },
+  "pa": {
+   "stem": "ਜਨਵਰੀ 1973 ਦੇ ਕਿਸ ਸਮਝੌਤੇ ਨਾਲ ਵੀਅਤਨਾਮ ਵਿੱਚ ਅਮਰੀਕਾ ਦੀ ਸਿੱਧੀ ਲੜਾਈ ਖ਼ਤਮ ਹੋਈ?",
+   "options": [
+    "ਜਨੇਵਾ ਸਮਝੌਤਾ",
+    "ਕੈਂਪ ਡੇਵਿਡ ਸਮਝੌਤਾ",
+    "ਪੈਰਿਸ ਅਮਨ ਸਮਝੌਤਾ",
+    "ਡੇਟਨ ਸਮਝੌਤਾ"
+   ],
+   "explanation": "ਕਿਸਿੰਜਰ ਅਤੇ ਲੇ ਦੁਕ ਥੋ ਨੂੰ ਨੋਬਲ ਇਨਾਮ ਦਿੱਤਾ ਗਿਆ। ਥੋ ਨੇ ਇਸ ਨੂੰ ਠੁਕਰਾ ਦਿੱਤਾ।"
+  }
+ },
+ "WHI-CP014-Q048": {
+  "en": {
+   "stem": "Which reform movement of 1968 was crushed by Warsaw Pact troops?",
+   "options": [
+    "Velvet Revolution",
+    "Solidarity",
+    "Arab Spring",
+    "Prague Spring"
+   ],
+   "explanation": "Alexander Dubček had led it in Czechoslovakia."
+  },
+  "hi": {
+   "stem": "1968 का कौन-सा सुधार आंदोलन वारसॉ संधि की सेनाओं ने कुचला?",
+   "options": [
+    "वेलवेट क्रांति",
+    "सॉलिडैरिटी",
+    "अरब स्प्रिंग",
+    "प्राग स्प्रिंग"
+   ],
+   "explanation": "इसका नेतृत्व चेकोस्लोवाकिया में अलेक्जेंडर दुबचेक ने किया।"
+  },
+  "pa": {
+   "stem": "1968 ਦੀ ਕਿਹੜੀ ਸੁਧਾਰ ਲਹਿਰ ਵਾਰਸਾ ਸੰਧੀ ਦੀਆਂ ਫ਼ੌਜਾਂ ਨੇ ਕੁਚਲੀ?",
+   "options": [
+    "ਵੈਲਵੇਟ ਇਨਕਲਾਬ",
+    "ਸੌਲਿਡੈਰਿਟੀ",
+    "ਅਰਬ ਸਪਰਿੰਗ",
+    "ਪ੍ਰਾਗ ਸਪਰਿੰਗ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਅਗਵਾਈ ਚੈਕੋਸਲੋਵਾਕੀਆ ਵਿੱਚ ਅਲੈਗਜ਼ੈਂਡਰ ਦੁਬਚੇਕ ਨੇ ਕੀਤੀ।"
+  }
+ },
+ "WHI-CP014-Q050": {
+  "en": {
+   "stem": "In which country did Soviet tanks crush a popular revolt in 1956?",
+   "options": [
+    "Poland",
+    "Hungary",
+    "Romania",
+    "Yugoslavia"
+   ],
+   "explanation": "Its leader Imre Nagy was later executed."
+  },
+  "hi": {
+   "stem": "1956 में सोवियत टैंकों ने किस देश का जन-विद्रोह कुचला?",
+   "options": [
+    "पोलैंड",
+    "हंगरी",
+    "रोमानिया",
+    "यूगोस्लाविया"
+   ],
+   "explanation": "वहाँ के नेता इमरे नागी को बाद में मृत्युदंड दिया गया।"
+  },
+  "pa": {
+   "stem": "1956 ਵਿੱਚ ਸੋਵੀਅਤ ਟੈਂਕਾਂ ਨੇ ਕਿਸ ਦੇਸ਼ ਦੀ ਲੋਕ-ਬਗ਼ਾਵਤ ਕੁਚਲੀ?",
+   "options": [
+    "ਪੋਲੈਂਡ",
+    "ਹੰਗਰੀ",
+    "ਰੋਮਾਨੀਆ",
+    "ਯੂਗੋਸਲਾਵੀਆ"
+   ],
+   "explanation": "ਉੱਥੋਂ ਦੇ ਆਗੂ ਇਮਰੇ ਨਾਗੀ ਨੂੰ ਬਾਅਦ ਵਿੱਚ ਮੌਤ ਦੀ ਸਜ਼ਾ ਦਿੱਤੀ ਗਈ।"
+  }
+ },
+ "WHI-CP014-Q052": {
+  "en": {
+   "stem": "The American U-2 plane shot down over the Soviet Union in 1960 was a",
+   "options": [
+    "bomber",
+    "passenger plane",
+    "space shuttle",
+    "spy plane"
+   ],
+   "explanation": "Its pilot, Gary Powers, was captured."
+  },
+  "hi": {
+   "stem": "1960 में सोवियत संघ द्वारा गिराया गया अमेरिकी यू-2 विमान क्या था?",
+   "options": [
+    "बमवर्षक",
+    "यात्री विमान",
+    "अंतरिक्ष यान",
+    "जासूसी विमान"
+   ],
+   "explanation": "इसका पायलट गैरी पावर्स पकड़ा गया।"
+  },
+  "pa": {
+   "stem": "1960 ਵਿੱਚ ਸੋਵੀਅਤ ਸੰਘ ਵੱਲੋਂ ਡੇਗਿਆ ਅਮਰੀਕੀ ਯੂ-2 ਜਹਾਜ਼ ਕੀ ਸੀ?",
+   "options": [
+    "ਬੰਬਾਰ ਜਹਾਜ਼",
+    "ਯਾਤਰੀ ਜਹਾਜ਼",
+    "ਪੁਲਾੜੀ ਜਹਾਜ਼",
+    "ਜਾਸੂਸੀ ਜਹਾਜ਼"
+   ],
+   "explanation": "ਇਸ ਦਾ ਪਾਇਲਟ ਗੈਰੀ ਪਾਵਰਜ਼ ਫੜਿਆ ਗਿਆ।"
+  }
+ },
+ "WHI-CP014-Q054": {
+  "en": {
+   "stem": "The hunt for suspected Communists in the USA in the early 1950s is linked with Senator",
+   "options": [
+    "Barry Goldwater",
+    "Joseph McCarthy",
+    "Robert Kennedy",
+    "Hubert Humphrey"
+   ],
+   "explanation": "This kind of campaign is still called ‘McCarthyism’."
+  },
+  "hi": {
+   "stem": "1950 के दशक के आरंभ में अमेरिका में संदिग्ध साम्यवादियों की खोज किस सीनेटर से जुड़ी है?",
+   "options": [
+    "बैरी गोल्डवाटर",
+    "जोसेफ मैकार्थी",
+    "रॉबर्ट केनेडी",
+    "ह्यूबर्ट हम्फ्री"
+   ],
+   "explanation": "ऐसे अभियान को आज भी ‘मैकार्थीवाद’ कहते हैं।"
+  },
+  "pa": {
+   "stem": "1950 ਦੇ ਦਹਾਕੇ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਅਮਰੀਕਾ ਵਿੱਚ ਸ਼ੱਕੀ ਕਮਿਊਨਿਸਟਾਂ ਦੀ ਭਾਲ ਕਿਸ ਸੈਨੇਟਰ ਨਾਲ ਜੁੜੀ ਹੈ?",
+   "options": [
+    "ਬੈਰੀ ਗੋਲਡਵਾਟਰ",
+    "ਜੋਸਫ਼ ਮੈਕਾਰਥੀ",
+    "ਰਾਬਰਟ ਕੈਨੇਡੀ",
+    "ਹਿਊਬਰਟ ਹੰਫਰੀ"
+   ],
+   "explanation": "ਅਜਿਹੀ ਮੁਹਿੰਮ ਨੂੰ ਅੱਜ ਵੀ ‘ਮੈਕਾਰਥੀਵਾਦ’ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "WHI-CP014-Q057": {
+  "en": {
+   "stem": "President John F. Kennedy was assassinated in 1963 in which city?",
+   "options": [
+    "Dallas",
+    "Washington, D.C.",
+    "New York",
+    "Chicago"
+   ],
+   "explanation": "Lee Harvey Oswald was arrested for the crime."
+  },
+  "hi": {
+   "stem": "1963 में राष्ट्रपति जॉन एफ. केनेडी की हत्या किस शहर में हुई?",
+   "options": [
+    "डलास",
+    "वॉशिंगटन डी.सी.",
+    "न्यूयॉर्क",
+    "शिकागो"
+   ],
+   "explanation": "इस अपराध में ली हार्वे ओसवाल्ड को पकड़ा गया।"
+  },
+  "pa": {
+   "stem": "1963 ਵਿੱਚ ਰਾਸ਼ਟਰਪਤੀ ਜੌਨ ਐੱਫ. ਕੈਨੇਡੀ ਦਾ ਕਤਲ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੋਇਆ?",
+   "options": [
+    "ਡੈਲਸ",
+    "ਵਾਸ਼ਿੰਗਟਨ ਡੀ.ਸੀ.",
+    "ਨਿਊਯਾਰਕ",
+    "ਸ਼ਿਕਾਗੋ"
+   ],
+   "explanation": "ਇਸ ਜੁਰਮ ਵਿੱਚ ਲੀ ਹਾਰਵੀ ਓਸਵਾਲਡ ਫੜਿਆ ਗਿਆ।"
+  }
+ },
+ "WHI-CP014-Q058": {
+  "en": {
+   "stem": "‘Agent Orange’, used by the USA in Vietnam, was a",
+   "options": [
+    "type of missile",
+    "chemical to destroy forests",
+    "secret spy",
+    "kind of tank"
+   ],
+   "explanation": "It has caused cancer and birth defects among people there."
+  },
+  "hi": {
+   "stem": "वियतनाम में अमेरिका द्वारा प्रयुक्त ‘एजेंट ऑरेंज’ क्या था?",
+   "options": [
+    "एक प्रकार की मिसाइल",
+    "जंगल नष्ट करने का रसायन",
+    "एक गुप्त जासूस",
+    "एक प्रकार का टैंक"
+   ],
+   "explanation": "इससे वहाँ के लोगों में कैंसर और जन्मजात विकार हुए।"
+  },
+  "pa": {
+   "stem": "ਵੀਅਤਨਾਮ ਵਿੱਚ ਅਮਰੀਕਾ ਦਾ ਵਰਤਿਆ ‘ਏਜੰਟ ਔਰੇਂਜ’ ਕੀ ਸੀ?",
+   "options": [
+    "ਇੱਕ ਕਿਸਮ ਦੀ ਮਿਜ਼ਾਈਲ",
+    "ਜੰਗਲ ਨਸ਼ਟ ਕਰਨ ਵਾਲਾ ਰਸਾਇਣ",
+    "ਇੱਕ ਗੁਪਤ ਜਾਸੂਸ",
+    "ਇੱਕ ਕਿਸਮ ਦਾ ਟੈਂਕ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਉੱਥੋਂ ਦੇ ਲੋਕਾਂ ਵਿੱਚ ਕੈਂਸਰ ਅਤੇ ਜਮਾਂਦਰੂ ਨੁਕਸ ਹੋਏ।"
+  }
+ },
+ "WHI-CP014-Q059": {
+  "en": {
+   "stem": "Which scandal forced US President Nixon to resign in 1974?",
+   "options": [
+    "Iran–Contra",
+    "Teapot Dome",
+    "Watergate",
+    "Bay of Pigs"
+   ],
+   "explanation": "He is the only US President to have resigned."
+  },
+  "hi": {
+   "stem": "1974 में किस कांड के कारण अमेरिकी राष्ट्रपति निक्सन को त्यागपत्र देना पड़ा?",
+   "options": [
+    "ईरान-कॉन्ट्रा",
+    "टीपॉट डोम",
+    "वाटरगेट",
+    "बे ऑफ पिग्स"
+   ],
+   "explanation": "वे त्यागपत्र देने वाले एकमात्र अमेरिकी राष्ट्रपति हैं।"
+  },
+  "pa": {
+   "stem": "1974 ਵਿੱਚ ਕਿਸ ਕਾਂਡ ਕਾਰਨ ਅਮਰੀਕੀ ਰਾਸ਼ਟਰਪਤੀ ਨਿਕਸਨ ਨੂੰ ਅਸਤੀਫ਼ਾ ਦੇਣਾ ਪਿਆ?",
+   "options": [
+    "ਈਰਾਨ-ਕੌਂਟਰਾ",
+    "ਟੀਪੌਟ ਡੋਮ",
+    "ਵਾਟਰਗੇਟ",
+    "ਬੇਅ ਆਫ਼ ਪਿਗਜ਼"
+   ],
+   "explanation": "ਉਹ ਅਸਤੀਫ਼ਾ ਦੇਣ ਵਾਲਾ ਇੱਕੋ-ਇੱਕ ਅਮਰੀਕੀ ਰਾਸ਼ਟਰਪਤੀ ਹੈ।"
+  }
+ },
+ "WHI-CP014-Q060": {
+  "en": {
+   "stem": "The first living creature sent into orbit round the Earth, in 1957, was",
+   "options": [
+    "Ham, a chimpanzee",
+    "Félicette, a cat",
+    "Dolly, a sheep",
+    "Laika, a dog"
+   ],
+   "explanation": "She flew in the Soviet satellite Sputnik 2."
+  },
+  "hi": {
+   "stem": "1957 में पृथ्वी की कक्षा में भेजा गया पहला जीव कौन था?",
+   "options": [
+    "हैम (चिंपैंजी)",
+    "फेलिसेट (बिल्ली)",
+    "डॉली (भेड़)",
+    "लाइका (कुत्ता)"
+   ],
+   "explanation": "वह सोवियत उपग्रह स्पुतनिक 2 में गई।"
+  },
+  "pa": {
+   "stem": "1957 ਵਿੱਚ ਧਰਤੀ ਦੇ ਪੰਧ ਵਿੱਚ ਭੇਜਿਆ ਪਹਿਲਾ ਜੀਵ ਕਿਹੜਾ ਸੀ?",
+   "options": [
+    "ਹੈਮ (ਚਿੰਪੈਂਜ਼ੀ)",
+    "ਫੇਲੀਸੇਟ (ਬਿੱਲੀ)",
+    "ਡੌਲੀ (ਭੇਡ)",
+    "ਲਾਇਕਾ (ਕੁੱਤੀ)"
+   ],
+   "explanation": "ਉਹ ਸੋਵੀਅਤ ਉਪਗ੍ਰਹਿ ਸਪੁਤਨਿਕ 2 ਵਿੱਚ ਗਈ।"
+  }
+ },
+ "WHI-CP016-Q001": {
+  "en": {
+   "stem": "The Eiffel Tower was built for the Paris world fair of",
+   "options": [
+    "1851",
+    "1900",
+    "1889",
+    "1919"
+   ],
+   "explanation": "The fair marked 100 years of the French Revolution."
+  },
+  "hi": {
+   "stem": "एफिल टावर पेरिस के किस वर्ष के विश्व मेले के लिए बना?",
+   "options": [
+    "1851",
+    "1900",
+    "1889",
+    "1919"
+   ],
+   "explanation": "यह मेला फ्रांसीसी क्रांति के 100 वर्ष पूरे होने पर लगा।"
+  },
+  "pa": {
+   "stem": "ਆਈਫ਼ਲ ਟਾਵਰ ਪੈਰਿਸ ਦੇ ਕਿਸ ਸਾਲ ਦੇ ਸੰਸਾਰ ਮੇਲੇ ਲਈ ਬਣਿਆ?",
+   "options": [
+    "1851",
+    "1900",
+    "1889",
+    "1919"
+   ],
+   "explanation": "ਇਹ ਮੇਲਾ ਫ਼ਰਾਂਸੀਸੀ ਇਨਕਲਾਬ ਦੇ 100 ਸਾਲ ਪੂਰੇ ਹੋਣ ਉੱਤੇ ਲੱਗਿਆ।"
+  }
+ },
+ "WHI-CP016-Q003": {
+  "en": {
+   "stem": "Who led the first expedition to reach the South Pole, in 1911?",
+   "options": [
+    "Robert Scott",
+    "Roald Amundsen",
+    "Robert Peary",
+    "Ernest Shackleton"
+   ],
+   "explanation": "He was from Norway. Scott arrived a month later."
+  },
+  "hi": {
+   "stem": "1911 में दक्षिणी ध्रुव पर सबसे पहले पहुँचने वाले दल का नेता कौन था?",
+   "options": [
+    "रॉबर्ट स्कॉट",
+    "रोआल्ड अमुंडसेन",
+    "रॉबर्ट पियरी",
+    "अर्नेस्ट शैकलटन"
+   ],
+   "explanation": "वे नॉर्वे के थे। स्कॉट एक महीने बाद पहुँचे।"
+  },
+  "pa": {
+   "stem": "1911 ਵਿੱਚ ਦੱਖਣੀ ਧਰੁਵ ਉੱਤੇ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਪਹੁੰਚਣ ਵਾਲੇ ਦਲ ਦਾ ਆਗੂ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਰਾਬਰਟ ਸਕਾਟ",
+    "ਰੋਆਲਡ ਅਮੁੰਡਸਨ",
+    "ਰਾਬਰਟ ਪੀਅਰੀ",
+    "ਅਰਨੈਸਟ ਸ਼ੈਕਲਟਨ"
+   ],
+   "explanation": "ਉਹ ਨਾਰਵੇ ਦਾ ਸੀ। ਸਕਾਟ ਇੱਕ ਮਹੀਨੇ ਬਾਅਦ ਪਹੁੰਚਿਆ।"
+  }
+ },
+ "WHI-CP016-Q004": {
+  "en": {
+   "stem": "Who founded the Mongol Empire in 1206?",
+   "options": [
+    "Kublai Khan",
+    "Timur",
+    "Genghis Khan",
+    "Hulagu Khan"
+   ],
+   "explanation": "His real name was Temujin."
+  },
+  "hi": {
+   "stem": "1206 में मंगोल साम्राज्य की स्थापना किसने की?",
+   "options": [
+    "कुबलई खान",
+    "तैमूर",
+    "चंगेज खान",
+    "हलाकू खान"
+   ],
+   "explanation": "उसका असली नाम तेमुजिन था।"
+  },
+  "pa": {
+   "stem": "1206 ਵਿੱਚ ਮੰਗੋਲ ਸਾਮਰਾਜ ਕਿਸ ਨੇ ਕਾਇਮ ਕੀਤਾ?",
+   "options": [
+    "ਕੁਬਲਈ ਖ਼ਾਨ",
+    "ਤੈਮੂਰ",
+    "ਚੰਗੇਜ਼ ਖ਼ਾਨ",
+    "ਹਲਾਕੂ ਖ਼ਾਨ"
+   ],
+   "explanation": "ਉਸ ਦਾ ਅਸਲ ਨਾਂ ਤੇਮੂਜਿਨ ਸੀ।"
+  }
+ },
+ "WHI-CP016-Q005": {
+  "en": {
+   "stem": "Mount Everest was first climbed in 1953 by Tenzing Norgay and",
+   "options": [
+    "George Mallory",
+    "Reinhold Messner",
+    "John Hunt",
+    "Edmund Hillary"
+   ],
+   "explanation": "Hillary was from New Zealand."
+  },
+  "hi": {
+   "stem": "1953 में तेनजिंग नोर्गे के साथ माउंट एवरेस्ट पर पहली बार कौन चढ़ा?",
+   "options": [
+    "जॉर्ज मैलोरी",
+    "रेनहोल्ड मेसनर",
+    "जॉन हंट",
+    "एडमंड हिलेरी"
+   ],
+   "explanation": "हिलेरी न्यूजीलैंड के थे।"
+  },
+  "pa": {
+   "stem": "1953 ਵਿੱਚ ਤੇਨਜ਼ਿੰਗ ਨੋਰਗੇ ਦੇ ਨਾਲ ਮਾਊਂਟ ਐਵਰੈਸਟ ਉੱਤੇ ਪਹਿਲੀ ਵਾਰ ਕੌਣ ਚੜ੍ਹਿਆ?",
+   "options": [
+    "ਜਾਰਜ ਮੈਲੋਰੀ",
+    "ਰਾਈਨਹੋਲਡ ਮੈਸਨਰ",
+    "ਜੌਨ ਹੰਟ",
+    "ਐਡਮੰਡ ਹਿਲੇਰੀ"
+   ],
+   "explanation": "ਹਿਲੇਰੀ ਨਿਊਜ਼ੀਲੈਂਡ ਦਾ ਸੀ।"
+  }
+ },
+ "WHI-CP016-Q006": {
+  "en": {
+   "stem": "Who was the first woman to travel in space, in 1963?",
+   "options": [
+    "Sally Ride",
+    "Svetlana Savitskaya",
+    "Valentina Tereshkova",
+    "Kalpana Chawla"
+   ],
+   "explanation": "She flew in the Soviet spacecraft Vostok 6."
+  },
+  "hi": {
+   "stem": "1963 में अंतरिक्ष में जाने वाली पहली महिला कौन थीं?",
+   "options": [
+    "सैली राइड",
+    "स्वेतलाना सावित्स्काया",
+    "वैलेंतीना तेरेश्कोवा",
+    "कल्पना चावला"
+   ],
+   "explanation": "वे सोवियत यान वोस्तोक 6 में गईं।"
+  },
+  "pa": {
+   "stem": "1963 ਵਿੱਚ ਪੁਲਾੜ ਵਿੱਚ ਜਾਣ ਵਾਲੀ ਪਹਿਲੀ ਔਰਤ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਸੈਲੀ ਰਾਈਡ",
+    "ਸਵੇਤਲਾਨਾ ਸਾਵਿਤਸਕਾਇਆ",
+    "ਵੈਲਨਤੀਨਾ ਤੇਰੇਸ਼ਕੋਵਾ",
+    "ਕਲਪਨਾ ਚਾਵਲਾ"
+   ],
+   "explanation": "ਉਹ ਸੋਵੀਅਤ ਪੁਲਾੜੀ ਜਹਾਜ਼ ਵੋਸਤੋਕ 6 ਵਿੱਚ ਗਈ।"
+  }
+ },
+ "WHI-CP016-Q007": {
+  "en": {
+   "stem": "Which Chinese admiral led great voyages to India and Africa in the early 15th century?",
+   "options": [
+    "Sun Yat-sen",
+    "Fa-Hien",
+    "Kublai Khan",
+    "Zheng He"
+   ],
+   "explanation": "He sailed seven times under the Ming emperors and visited Calicut."
+  },
+  "hi": {
+   "stem": "15वीं सदी के आरंभ में भारत और अफ्रीका तक विशाल समुद्री यात्राएँ किस चीनी नौसेनापति ने कीं?",
+   "options": [
+    "सुन यात-सेन",
+    "फाह्यान",
+    "कुबलई खान",
+    "झेंग हे"
+   ],
+   "explanation": "उसने मिंग सम्राटों के समय सात यात्राएँ कीं और कालीकट आया।"
+  },
+  "pa": {
+   "stem": "15ਵੀਂ ਸਦੀ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਭਾਰਤ ਅਤੇ ਅਫ਼ਰੀਕਾ ਤੱਕ ਵੱਡੀਆਂ ਸਮੁੰਦਰੀ ਯਾਤਰਾਵਾਂ ਕਿਸ ਚੀਨੀ ਜਲ ਸੈਨਾਪਤੀ ਨੇ ਕੀਤੀਆਂ?",
+   "options": [
+    "ਸੁਨ ਯਾਤ-ਸੇਨ",
+    "ਫ਼ਾਹਿਯਾਨ",
+    "ਕੁਬਲਈ ਖ਼ਾਨ",
+    "ਝੇਂਗ ਹੇ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਮਿੰਗ ਬਾਦਸ਼ਾਹਾਂ ਵੇਲੇ ਸੱਤ ਯਾਤਰਾਵਾਂ ਕੀਤੀਆਂ ਅਤੇ ਕਾਲੀਕਟ ਆਇਆ।"
+  }
+ },
+ "WHI-CP016-Q008": {
+  "en": {
+   "stem": "The medical book ‘The Canon of Medicine’ was written by",
+   "options": [
+    "Al-Khwarizmi",
+    "Ibn Sina",
+    "Omar Khayyam",
+    "Ibn Khaldun"
+   ],
+   "explanation": "He was a Persian scholar of the 11th century, known in Europe as Avicenna."
+  },
+  "hi": {
+   "stem": "चिकित्सा ग्रंथ ‘अल-कानून फी अल-तिब्ब’ किसने लिखा?",
+   "options": [
+    "अल-ख्वारिज्मी",
+    "इब्न सीना",
+    "उमर खय्याम",
+    "इब्न खल्दून"
+   ],
+   "explanation": "वे 11वीं सदी के फारसी विद्वान थे। यूरोप में वे एविसेना कहलाए।"
+  },
+  "pa": {
+   "stem": "ਡਾਕਟਰੀ ਗ੍ਰੰਥ ‘ਅਲ-ਕਾਨੂੰਨ ਫ਼ੀ ਅਲ-ਤਿੱਬ’ ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਅਲ-ਖ਼ਵਾਰਿਜ਼ਮੀ",
+    "ਇਬਨ ਸੀਨਾ",
+    "ਉਮਰ ਖ਼ੱਯਾਮ",
+    "ਇਬਨ ਖ਼ਲਦੂਨ"
+   ],
+   "explanation": "ਉਹ 11ਵੀਂ ਸਦੀ ਦਾ ਫ਼ਾਰਸੀ ਵਿਦਵਾਨ ਸੀ। ਯੂਰਪ ਵਿੱਚ ਉਹ ਐਵੀਸੈਨਾ ਕਹਾਇਆ।"
+  }
+ },
+ "WHI-CP016-Q009": {
+  "en": {
+   "stem": "The Great Sphinx of Giza has a human head and the body of a",
+   "options": [
+    "bull",
+    "lion",
+    "horse",
+    "crocodile"
+   ],
+   "explanation": "It stands near the pyramids in Egypt."
+  },
+  "hi": {
+   "stem": "गीजा के महान स्फिंक्स का सिर मानव का और शरीर किसका है?",
+   "options": [
+    "बैल",
+    "सिंह",
+    "घोड़ा",
+    "मगरमच्छ"
+   ],
+   "explanation": "यह मिस्र में पिरामिडों के पास है।"
+  },
+  "pa": {
+   "stem": "ਗੀਜ਼ਾ ਦੇ ਮਹਾਨ ਸਫਿੰਕਸ ਦਾ ਸਿਰ ਮਨੁੱਖ ਦਾ ਅਤੇ ਧੜ ਕਿਸ ਦਾ ਹੈ?",
+   "options": [
+    "ਬਲਦ",
+    "ਸ਼ੇਰ",
+    "ਘੋੜਾ",
+    "ਮਗਰਮੱਛ"
+   ],
+   "explanation": "ਇਹ ਮਿਸਰ ਵਿੱਚ ਪਿਰਾਮਿਡਾਂ ਦੇ ਨੇੜੇ ਹੈ।"
+  }
+ },
+ "WHI-CP016-Q010": {
+  "en": {
+   "stem": "Who discovered penicillin in 1928?",
+   "options": [
+    "Louis Pasteur",
+    "Alexander Fleming",
+    "Edward Jenner",
+    "Robert Koch"
+   ],
+   "explanation": "It was the first widely used antibiotic."
+  },
+  "hi": {
+   "stem": "1928 में पेनिसिलिन की खोज किसने की?",
+   "options": [
+    "लुई पाश्चर",
+    "अलेक्जेंडर फ्लेमिंग",
+    "एडवर्ड जेनर",
+    "रॉबर्ट कोच"
+   ],
+   "explanation": "यह व्यापक रूप से प्रयुक्त पहला एंटीबायोटिक था।"
+  },
+  "pa": {
+   "stem": "1928 ਵਿੱਚ ਪੈਨਸਿਲਿਨ ਦੀ ਖੋਜ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਲੂਈ ਪਾਸਚਰ",
+    "ਅਲੈਗਜ਼ੈਂਡਰ ਫਲੇਮਿੰਗ",
+    "ਐਡਵਰਡ ਜੈਨਰ",
+    "ਰਾਬਰਟ ਕੋਖ਼"
+   ],
+   "explanation": "ਇਹ ਵੱਡੇ ਪੱਧਰ ਉੱਤੇ ਵਰਤੀ ਗਈ ਪਹਿਲੀ ਐਂਟੀਬਾਇਓਟਿਕ ਦਵਾਈ ਸੀ।"
+  }
+ },
+ "WHI-CP016-Q011": {
+  "en": {
+   "stem": "The ‘Forbidden City’, the old palace of the Chinese emperors, is in",
+   "options": [
+    "Shanghai",
+    "Nanjing",
+    "Xi’an",
+    "Beijing"
+   ],
+   "explanation": "It was built by the Ming ruler Yongle in the early 15th century."
+  },
+  "hi": {
+   "stem": "चीनी सम्राटों का पुराना महल ‘निषिद्ध नगर’ (फॉरबिडन सिटी) कहाँ है?",
+   "options": [
+    "शंघाई",
+    "नानजिंग",
+    "शिआन",
+    "बीजिंग"
+   ],
+   "explanation": "इसे 15वीं सदी के आरंभ में मिंग शासक योंगले ने बनवाया।"
+  },
+  "pa": {
+   "stem": "ਚੀਨੀ ਬਾਦਸ਼ਾਹਾਂ ਦਾ ਪੁਰਾਣਾ ਮਹਿਲ ‘ਵਰਜਿਤ ਸ਼ਹਿਰ’ (ਫੌਰਬਿਡਨ ਸਿਟੀ) ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਸ਼ੰਘਾਈ",
+    "ਨਾਨਜਿੰਗ",
+    "ਸ਼ਿਆਨ",
+    "ਬੀਜਿੰਗ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ 15ਵੀਂ ਸਦੀ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਮਿੰਗ ਹਾਕਮ ਯੋਂਗਲੇ ਨੇ ਬਣਵਾਇਆ।"
+  }
+ },
+ "WHI-CP016-Q012": {
+  "en": {
+   "stem": "The temple of Angkor Wat was built by which Khmer king?",
+   "options": [
+    "Jayavarman VII",
+    "Rajendra Chola I",
+    "Suryavarman II",
+    "Airlangga"
+   ],
+   "explanation": "It was built in the 12th century in Cambodia for the god Vishnu."
+  },
+  "hi": {
+   "stem": "अंकोरवाट मंदिर किस खमेर राजा ने बनवाया?",
+   "options": [
+    "जयवर्मन सप्तम",
+    "राजेंद्र चोल प्रथम",
+    "सूर्यवर्मन द्वितीय",
+    "ऐरलंग"
+   ],
+   "explanation": "यह 12वीं सदी में कंबोडिया में भगवान विष्णु के लिए बना।"
+  },
+  "pa": {
+   "stem": "ਅੰਗਕੋਰ ਵਾਟ ਮੰਦਰ ਕਿਸ ਖ਼ਮੇਰ ਰਾਜੇ ਨੇ ਬਣਵਾਇਆ?",
+   "options": [
+    "ਜੈਵਰਮਨ ਸੱਤਵਾਂ",
+    "ਰਾਜੇਂਦਰ ਚੋਲ ਪਹਿਲਾ",
+    "ਸੂਰਿਆਵਰਮਨ ਦੂਜਾ",
+    "ਐਰਲੰਗਾ"
+   ],
+   "explanation": "ਇਹ 12ਵੀਂ ਸਦੀ ਵਿੱਚ ਕੰਬੋਡੀਆ ਵਿੱਚ ਭਗਵਾਨ ਵਿਸ਼ਨੂੰ ਲਈ ਬਣਿਆ।"
+  }
+ },
+ "WHI-CP016-Q013": {
+  "en": {
+   "stem": "Who was the first person to win two Nobel Prizes?",
+   "options": [
+    "Albert Einstein",
+    "Marie Curie",
+    "Linus Pauling",
+    "Ernest Rutherford"
+   ],
+   "explanation": "She won for Physics in 1903 and for Chemistry in 1911."
+  },
+  "hi": {
+   "stem": "दो नोबेल पुरस्कार जीतने वाली पहली व्यक्ति कौन थीं?",
+   "options": [
+    "अल्बर्ट आइंस्टीन",
+    "मैरी क्यूरी",
+    "लाइनस पॉलिंग",
+    "अर्नेस्ट रदरफोर्ड"
+   ],
+   "explanation": "उन्हें 1903 में भौतिकी और 1911 में रसायन विज्ञान का पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "ਦੋ ਨੋਬਲ ਇਨਾਮ ਜਿੱਤਣ ਵਾਲਾ ਪਹਿਲਾ ਵਿਅਕਤੀ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਐਲਬਰਟ ਆਈਨਸਟਾਈਨ",
+    "ਮੈਰੀ ਕਿਊਰੀ",
+    "ਲਾਈਨਸ ਪੌਲਿੰਗ",
+    "ਅਰਨੈਸਟ ਰਦਰਫ਼ੋਰਡ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ 1903 ਵਿੱਚ ਭੌਤਿਕ ਵਿਗਿਆਨ ਅਤੇ 1911 ਵਿੱਚ ਰਸਾਇਣ ਵਿਗਿਆਨ ਦਾ ਇਨਾਮ ਮਿਲਿਆ।"
+  }
+ },
+ "WHI-CP016-Q014": {
+  "en": {
+   "stem": "The volcano that buried the Roman city of Pompeii in 79 CE was",
+   "options": [
+    "Vesuvius",
+    "Etna",
+    "Krakatoa",
+    "Stromboli"
+   ],
+   "explanation": "The town of Herculaneum was destroyed too."
+  },
+  "hi": {
+   "stem": "79 ईस्वी में रोमन नगर पोम्पेई को किस ज्वालामुखी ने दबा दिया?",
+   "options": [
+    "विसुवियस",
+    "एटना",
+    "क्राकाटोआ",
+    "स्ट्रॉम्बोली"
+   ],
+   "explanation": "हरकुलेनियम नगर भी नष्ट हुआ।"
+  },
+  "pa": {
+   "stem": "79 ਈਸਵੀ ਵਿੱਚ ਰੋਮਨ ਸ਼ਹਿਰ ਪੌਂਪੇਈ ਨੂੰ ਕਿਸ ਜਵਾਲਾਮੁਖੀ ਨੇ ਦੱਬ ਦਿੱਤਾ?",
+   "options": [
+    "ਵਿਸੂਵੀਅਸ",
+    "ਏਟਨਾ",
+    "ਕ੍ਰਾਕਾਟੋਆ",
+    "ਸਟ੍ਰੌਂਬੋਲੀ"
+   ],
+   "explanation": "ਹਰਕੁਲੇਨੀਅਮ ਸ਼ਹਿਰ ਵੀ ਤਬਾਹ ਹੋਇਆ।"
+  }
+ },
+ "WHI-CP016-Q015": {
+  "en": {
+   "stem": "Cleopatra was the last active ruler of which dynasty of Egypt?",
+   "options": [
+    "Seleucid",
+    "Umayyad",
+    "Tudor",
+    "Ptolemaic"
+   ],
+   "explanation": "After her death in 30 BCE Egypt became a Roman province."
+  },
+  "hi": {
+   "stem": "क्लियोपेट्रा मिस्र के किस वंश की अंतिम शासक थीं?",
+   "options": [
+    "सेल्यूसिड",
+    "उमय्यद",
+    "ट्यूडर",
+    "टॉलेमी"
+   ],
+   "explanation": "30 ईसा पूर्व में उनकी मृत्यु के बाद मिस्र रोमन प्रांत बन गया।"
+  },
+  "pa": {
+   "stem": "ਕਲੀਓਪੈਟਰਾ ਮਿਸਰ ਦੇ ਕਿਸ ਘਰਾਣੇ ਦੀ ਆਖ਼ਰੀ ਹਾਕਮ ਸੀ?",
+   "options": [
+    "ਸੈਲਿਊਸਿਡ",
+    "ਉਮੱਯਦ",
+    "ਟਿਊਡਰ",
+    "ਟੋਲੇਮੀ"
+   ],
+   "explanation": "30 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਉਸ ਦੀ ਮੌਤ ਤੋਂ ਬਾਅਦ ਮਿਸਰ ਰੋਮਨ ਸੂਬਾ ਬਣ ਗਿਆ।"
+  }
+ },
+ "WHI-CP016-Q016": {
+  "en": {
+   "stem": "The Lascaux cave, famous for its prehistoric paintings of animals, is in",
+   "options": [
+    "Spain",
+    "France",
+    "Italy",
+    "Germany"
+   ],
+   "explanation": "Altamira, another such cave, is in Spain."
+  },
+  "hi": {
+   "stem": "पशुओं के प्रागैतिहासिक चित्रों के लिए प्रसिद्ध लास्को गुफा किस देश में है?",
+   "options": [
+    "स्पेन",
+    "फ्रांस",
+    "इटली",
+    "जर्मनी"
+   ],
+   "explanation": "ऐसी ही एक गुफा अल्तामिरा स्पेन में है।"
+  },
+  "pa": {
+   "stem": "ਜਾਨਵਰਾਂ ਦੇ ਪੂਰਵ-ਇਤਿਹਾਸਕ ਚਿੱਤਰਾਂ ਲਈ ਪ੍ਰਸਿੱਧ ਲਾਸਕੋ ਗੁਫ਼ਾ ਕਿਸ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਸਪੇਨ",
+    "ਫ਼ਰਾਂਸ",
+    "ਇਟਲੀ",
+    "ਜਰਮਨੀ"
+   ],
+   "explanation": "ਅਜਿਹੀ ਹੀ ਇੱਕ ਗੁਫ਼ਾ ਅਲਤਾਮੀਰਾ ਸਪੇਨ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "WHI-CP016-Q017": {
+  "en": {
+   "stem": "Paper was first made in ancient",
+   "options": [
+    "Egypt",
+    "India",
+    "China",
+    "Greece"
+   ],
+   "explanation": "Cai Lun is credited with improving it about 105 CE."
+  },
+  "hi": {
+   "stem": "कागज सबसे पहले किस प्राचीन देश में बना?",
+   "options": [
+    "मिस्र",
+    "भारत",
+    "चीन",
+    "यूनान"
+   ],
+   "explanation": "लगभग 105 ईस्वी में इसे सुधारने का श्रेय चाई लुन को है।"
+  },
+  "pa": {
+   "stem": "ਕਾਗ਼ਜ਼ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸ ਪੁਰਾਤਨ ਦੇਸ਼ ਵਿੱਚ ਬਣਿਆ?",
+   "options": [
+    "ਮਿਸਰ",
+    "ਭਾਰਤ",
+    "ਚੀਨ",
+    "ਯੂਨਾਨ"
+   ],
+   "explanation": "ਲਗਭਗ 105 ਈਸਵੀ ਵਿੱਚ ਇਸ ਨੂੰ ਸੁਧਾਰਨ ਦਾ ਸਿਹਰਾ ਛਾਈ ਲੁਨ ਨੂੰ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "WHI-CP016-Q018": {
+  "en": {
+   "stem": "The founder of Zoroastrianism was",
+   "options": [
+    "Zarathustra",
+    "Confucius",
+    "Lao Tzu",
+    "Mani"
+   ],
+   "explanation": "Its holy book is the Avesta. It began in ancient Persia."
+  },
+  "hi": {
+   "stem": "पारसी धर्म के संस्थापक कौन थे?",
+   "options": [
+    "जरथुस्त्र",
+    "कन्फ्यूशियस",
+    "लाओत्से",
+    "मानी"
+   ],
+   "explanation": "इसका पवित्र ग्रंथ अवेस्ता है। यह प्राचीन फारस में शुरू हुआ।"
+  },
+  "pa": {
+   "stem": "ਪਾਰਸੀ ਧਰਮ ਦੇ ਬਾਨੀ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਜ਼ਰਥੁਸ਼ਤਰ",
+    "ਕਨਫ਼ਿਊਸ਼ੀਅਸ",
+    "ਲਾਓਤਸੇ",
+    "ਮਾਨੀ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਪਵਿੱਤਰ ਗ੍ਰੰਥ ਅਵੇਸਤਾ ਹੈ। ਇਹ ਪੁਰਾਤਨ ਫ਼ਾਰਸ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।"
+  }
+ },
+ "WHI-CP016-Q019": {
+  "en": {
+   "stem": "Stonehenge, a prehistoric ring of huge stones, is in",
+   "options": [
+    "France",
+    "Greece",
+    "England",
+    "Egypt"
+   ],
+   "explanation": "It stands on Salisbury Plain and is over 4,000 years old."
+  },
+  "hi": {
+   "stem": "विशाल पत्थरों का प्रागैतिहासिक घेरा ‘स्टोनहेंज’ कहाँ है?",
+   "options": [
+    "फ्रांस",
+    "यूनान",
+    "इंग्लैंड",
+    "मिस्र"
+   ],
+   "explanation": "यह सैलिसबरी के मैदान में है और 4,000 वर्ष से अधिक पुराना है।"
+  },
+  "pa": {
+   "stem": "ਵੱਡੇ ਪੱਥਰਾਂ ਦਾ ਪੂਰਵ-ਇਤਿਹਾਸਕ ਘੇਰਾ ‘ਸਟੋਨਹੈਂਜ’ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਫ਼ਰਾਂਸ",
+    "ਯੂਨਾਨ",
+    "ਇੰਗਲੈਂਡ",
+    "ਮਿਸਰ"
+   ],
+   "explanation": "ਇਹ ਸੈਲਿਸਬਰੀ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਹੈ ਅਤੇ 4,000 ਸਾਲ ਤੋਂ ਵੱਧ ਪੁਰਾਣਾ ਹੈ।"
+  }
+ },
+ "WHI-CP016-Q020": {
+  "en": {
+   "stem": "Which Roman emperor ruled when the great fire broke out in Rome in 64 CE?",
+   "options": [
+    "Augustus",
+    "Nero",
+    "Trajan",
+    "Caligula"
+   ],
+   "explanation": "He blamed the Christians for the fire."
+  },
+  "hi": {
+   "stem": "64 ईस्वी में रोम की भीषण आग के समय कौन-सा रोमन सम्राट था?",
+   "options": [
+    "ऑगस्टस",
+    "नीरो",
+    "ट्राजन",
+    "कैलिगुला"
+   ],
+   "explanation": "उसने आग का दोष ईसाइयों पर डाला।"
+  },
+  "pa": {
+   "stem": "64 ਈਸਵੀ ਵਿੱਚ ਰੋਮ ਦੀ ਭਿਆਨਕ ਅੱਗ ਵੇਲੇ ਕਿਹੜਾ ਰੋਮਨ ਬਾਦਸ਼ਾਹ ਸੀ?",
+   "options": [
+    "ਆਗਸਟਸ",
+    "ਨੀਰੋ",
+    "ਟ੍ਰਾਜਨ",
+    "ਕੈਲੀਗੁਲਾ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਅੱਗ ਦਾ ਦੋਸ਼ ਈਸਾਈਆਂ ਉੱਤੇ ਲਾਇਆ।"
+  }
+ },
+ "WHI-CP016-Q022": {
+  "en": {
+   "stem": "The Greek physician called the ‘Father of Medicine’ is",
+   "options": [
+    "Galen",
+    "Archimedes",
+    "Euclid",
+    "Hippocrates"
+   ],
+   "explanation": "Doctors still take an oath named after him."
+  },
+  "hi": {
+   "stem": "‘चिकित्सा का जनक’ कहलाने वाले यूनानी चिकित्सक कौन थे?",
+   "options": [
+    "गैलेन",
+    "आर्किमिडीज",
+    "यूक्लिड",
+    "हिप्पोक्रेटीज"
+   ],
+   "explanation": "चिकित्सक आज भी उनके नाम की शपथ लेते हैं।"
+  },
+  "pa": {
+   "stem": "‘ਡਾਕਟਰੀ ਵਿਗਿਆਨ ਦਾ ਪਿਤਾ’ ਕਹਾਉਣ ਵਾਲਾ ਯੂਨਾਨੀ ਹਕੀਮ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਗੈਲਨ",
+    "ਆਰਕੀਮੀਡੀਜ਼",
+    "ਯੂਕਲਿਡ",
+    "ਹਿਪੋਕ੍ਰੇਟੀਜ਼"
+   ],
+   "explanation": "ਡਾਕਟਰ ਅੱਜ ਵੀ ਉਸ ਦੇ ਨਾਂ ਦੀ ਸਹੁੰ ਚੁੱਕਦੇ ਹਨ।"
+  }
+ },
+ "WHI-CP016-Q023": {
+  "en": {
+   "stem": "The Terracotta Army was found in 1974 near the tomb of the first emperor of",
+   "options": [
+    "Japan",
+    "Mongolia",
+    "Korea",
+    "China"
+   ],
+   "explanation": "It has thousands of life-size clay soldiers near Xi’an."
+  },
+  "hi": {
+   "stem": "टेराकोटा सेना 1974 में किस देश के प्रथम सम्राट के मकबरे के पास मिली?",
+   "options": [
+    "जापान",
+    "मंगोलिया",
+    "कोरिया",
+    "चीन"
+   ],
+   "explanation": "शिआन के पास मिट्टी के हजारों आदमकद सैनिक हैं।"
+  },
+  "pa": {
+   "stem": "ਟੈਰਾਕੋਟਾ ਫ਼ੌਜ 1974 ਵਿੱਚ ਕਿਸ ਦੇਸ਼ ਦੇ ਪਹਿਲੇ ਬਾਦਸ਼ਾਹ ਦੇ ਮਕਬਰੇ ਨੇੜੇ ਮਿਲੀ?",
+   "options": [
+    "ਜਪਾਨ",
+    "ਮੰਗੋਲੀਆ",
+    "ਕੋਰੀਆ",
+    "ਚੀਨ"
+   ],
+   "explanation": "ਸ਼ਿਆਨ ਨੇੜੇ ਮਿੱਟੀ ਦੇ ਹਜ਼ਾਰਾਂ ਆਦਮ-ਕੱਦ ਸਿਪਾਹੀ ਹਨ।"
+  }
+ },
+ "WHI-CP016-Q025": {
+  "en": {
+   "stem": "‘Veni, vidi, vici’ (I came, I saw, I conquered) was said by",
+   "options": [
+    "Alexander the Great",
+    "Julius Caesar",
+    "Napoleon Bonaparte",
+    "Augustus"
+   ],
+   "explanation": "He wrote it after a quick victory in Asia Minor in 47 BCE."
+  },
+  "hi": {
+   "stem": "‘वेनी, विडी, विची’ (मैं आया, मैंने देखा, मैंने जीता) किसने कहा?",
+   "options": [
+    "सिकंदर महान",
+    "जूलियस सीजर",
+    "नेपोलियन बोनापार्ट",
+    "ऑगस्टस"
+   ],
+   "explanation": "यह उन्होंने 47 ईसा पूर्व में एशिया माइनर की शीघ्र विजय पर लिखा।"
+  },
+  "pa": {
+   "stem": "‘ਵੇਨੀ, ਵਿਡੀ, ਵਿਚੀ’ (ਮੈਂ ਆਇਆ, ਮੈਂ ਵੇਖਿਆ, ਮੈਂ ਜਿੱਤਿਆ) ਕਿਸ ਨੇ ਕਿਹਾ?",
+   "options": [
+    "ਸਿਕੰਦਰ ਮਹਾਨ",
+    "ਜੂਲੀਅਸ ਸੀਜ਼ਰ",
+    "ਨੈਪੋਲੀਅਨ ਬੋਨਾਪਾਰਟ",
+    "ਆਗਸਟਸ"
+   ],
+   "explanation": "ਇਹ ਉਸ ਨੇ 47 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਏਸ਼ੀਆ ਮਾਈਨਰ ਦੀ ਛੇਤੀ ਜਿੱਤ ਉੱਤੇ ਲਿਖਿਆ।"
+  }
+ },
+ "WHI-CP016-Q026": {
+  "en": {
+   "stem": "Which Ottoman Sultan was called ‘the Magnificent’?",
+   "options": [
+    "Suleiman I",
+    "Mehmed II",
+    "Selim I",
+    "Abdul Hamid II"
+   ],
+   "explanation": "He ruled from 1520 to 1566 and was also known as the Lawgiver."
+  },
+  "hi": {
+   "stem": "किस उस्मानी सुल्तान को ‘शानदार’ (मैग्निफिसेंट) कहा जाता था?",
+   "options": [
+    "सुलेमान प्रथम",
+    "मेहमद द्वितीय",
+    "सलीम प्रथम",
+    "अब्दुल हमीद द्वितीय"
+   ],
+   "explanation": "उन्होंने 1520 से 1566 तक शासन किया और वे ‘कानूनी’ भी कहलाए।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਉਸਮਾਨੀ ਸੁਲਤਾਨ ਨੂੰ ‘ਸ਼ਾਨਦਾਰ’ (ਮੈਗਨੀਫ਼ੀਸੈਂਟ) ਕਿਹਾ ਜਾਂਦਾ ਸੀ?",
+   "options": [
+    "ਸੁਲੇਮਾਨ ਪਹਿਲਾ",
+    "ਮਹਿਮਦ ਦੂਜਾ",
+    "ਸਲੀਮ ਪਹਿਲਾ",
+    "ਅਬਦੁਲ ਹਮੀਦ ਦੂਜਾ"
+   ],
+   "explanation": "ਉਸ ਨੇ 1520 ਤੋਂ 1566 ਤੱਕ ਰਾਜ ਕੀਤਾ ਅਤੇ ਉਹ ‘ਕਾਨੂੰਨੀ’ ਵੀ ਕਹਾਇਆ।"
+  }
+ },
+ "WHI-CP016-Q027": {
+  "en": {
+   "stem": "The War of the Roses in 15th-century England was between the houses of",
+   "options": [
+    "Lancaster and York",
+    "Tudor and Stuart",
+    "Windsor and Hanover",
+    "Bourbon and Habsburg"
+   ],
+   "explanation": "Henry Tudor won in 1485 and became Henry VII."
+  },
+  "hi": {
+   "stem": "15वीं सदी में इंग्लैंड का ‘गुलाबों का युद्ध’ किन वंशों के बीच हुआ?",
+   "options": [
+    "लैंकेस्टर और यॉर्क",
+    "ट्यूडर और स्टुअर्ट",
+    "विंडसर और हनोवर",
+    "बूर्बों और हैब्सबर्ग"
+   ],
+   "explanation": "1485 में हेनरी ट्यूडर जीतकर हेनरी सप्तम बने।"
+  },
+  "pa": {
+   "stem": "15ਵੀਂ ਸਦੀ ਵਿੱਚ ਇੰਗਲੈਂਡ ਦੀ ‘ਗੁਲਾਬਾਂ ਦੀ ਜੰਗ’ ਕਿਹੜੇ ਘਰਾਣਿਆਂ ਵਿਚਕਾਰ ਹੋਈ?",
+   "options": [
+    "ਲੈਂਕੈਸਟਰ ਅਤੇ ਯੌਰਕ",
+    "ਟਿਊਡਰ ਅਤੇ ਸਟੂਅਰਟ",
+    "ਵਿੰਡਸਰ ਅਤੇ ਹੈਨੋਵਰ",
+    "ਬੂਰਬੋਂ ਅਤੇ ਹੈਬਸਬਰਗ"
+   ],
+   "explanation": "1485 ਵਿੱਚ ਹੈਨਰੀ ਟਿਊਡਰ ਜਿੱਤ ਕੇ ਹੈਨਰੀ ਸੱਤਵਾਂ ਬਣਿਆ।"
+  }
+ },
+ "WHI-CP016-Q028": {
+  "en": {
+   "stem": "What name is given to the Roman peace that began under Augustus and lasted about 200 years?",
+   "options": [
+    "Magna Carta",
+    "Pax Britannica",
+    "Pax Romana",
+    "Dark Age"
+   ],
+   "explanation": "It ended with the death of Marcus Aurelius in 180 CE."
+  },
+  "hi": {
+   "stem": "ऑगस्टस से शुरू होकर लगभग 200 वर्ष चली रोमन शांति क्या कहलाती है?",
+   "options": [
+    "मैग्ना कार्टा",
+    "पैक्स ब्रिटानिका",
+    "पैक्स रोमाना",
+    "अंध युग"
+   ],
+   "explanation": "यह 180 ईस्वी में मार्कस ऑरेलियस की मृत्यु के साथ समाप्त हुई।"
+  },
+  "pa": {
+   "stem": "ਆਗਸਟਸ ਤੋਂ ਸ਼ੁਰੂ ਹੋ ਕੇ ਲਗਭਗ 200 ਸਾਲ ਚੱਲਿਆ ਰੋਮਨ ਅਮਨ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਮੈਗਨਾ ਕਾਰਟਾ",
+    "ਪੈਕਸ ਬ੍ਰਿਟੈਨਿਕਾ",
+    "ਪੈਕਸ ਰੋਮਾਨਾ",
+    "ਹਨੇਰਾ ਯੁੱਗ"
+   ],
+   "explanation": "ਇਹ 180 ਈਸਵੀ ਵਿੱਚ ਮਾਰਕਸ ਔਰੇਲੀਅਸ ਦੀ ਮੌਤ ਨਾਲ ਖ਼ਤਮ ਹੋਇਆ।"
+  }
+ },
+ "WHI-CP016-Q029": {
+  "en": {
+   "stem": "Which pope introduced the calendar that most of the world uses today?",
+   "options": [
+    "Gregory XIII",
+    "Leo X",
+    "Urban II",
+    "John Paul II"
+   ],
+   "explanation": "The Gregorian calendar replaced the Julian calendar in 1582."
+  },
+  "hi": {
+   "stem": "आज विश्व में सर्वाधिक प्रयुक्त कैलेंडर किस पोप ने शुरू किया?",
+   "options": [
+    "ग्रेगरी तेरहवें",
+    "लियो दसवें",
+    "अर्बन द्वितीय",
+    "जॉन पॉल द्वितीय"
+   ],
+   "explanation": "ग्रेगोरियन कैलेंडर ने 1582 में जूलियन कैलेंडर की जगह ली।"
+  },
+  "pa": {
+   "stem": "ਅੱਜ ਦੁਨੀਆ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਵਰਤਿਆ ਜਾਂਦਾ ਕੈਲੰਡਰ ਕਿਸ ਪੋਪ ਨੇ ਸ਼ੁਰੂ ਕੀਤਾ?",
+   "options": [
+    "ਗ੍ਰੈਗਰੀ ਤੇਰ੍ਹਵਾਂ",
+    "ਲਿਓ ਦਸਵਾਂ",
+    "ਅਰਬਨ ਦੂਜਾ",
+    "ਜੌਨ ਪਾਲ ਦੂਜਾ"
+   ],
+   "explanation": "ਗ੍ਰੈਗੋਰੀਅਨ ਕੈਲੰਡਰ ਨੇ 1582 ਵਿੱਚ ਜੂਲੀਅਨ ਕੈਲੰਡਰ ਦੀ ਥਾਂ ਲਈ।"
+  }
+ },
+ "WHI-CP016-Q030": {
+  "en": {
+   "stem": "Who was the first woman in the world to become a Prime Minister, in 1960?",
+   "options": [
+    "Sirimavo Bandaranaike",
+    "Indira Gandhi",
+    "Golda Meir",
+    "Margaret Thatcher"
+   ],
+   "explanation": "She was the Prime Minister of Sri Lanka (Ceylon)."
+  },
+  "hi": {
+   "stem": "1960 में विश्व की पहली महिला प्रधानमंत्री कौन बनीं?",
+   "options": [
+    "सिरिमावो भंडारनायके",
+    "इंदिरा गांधी",
+    "गोल्डा मेयर",
+    "मार्गरेट थैचर"
+   ],
+   "explanation": "वे श्रीलंका (सीलोन) की प्रधानमंत्री थीं।"
+  },
+  "pa": {
+   "stem": "1960 ਵਿੱਚ ਦੁਨੀਆ ਦੀ ਪਹਿਲੀ ਔਰਤ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਕੌਣ ਬਣੀ?",
+   "options": [
+    "ਸਿਰੀਮਾਵੋ ਭੰਡਾਰਨਾਇਕੇ",
+    "ਇੰਦਰਾ ਗਾਂਧੀ",
+    "ਗੋਲਡਾ ਮੇਅਰ",
+    "ਮਾਰਗਰੇਟ ਥੈਚਰ"
+   ],
+   "explanation": "ਉਹ ਸ੍ਰੀਲੰਕਾ (ਸੀਲੋਨ) ਦੀ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸੀ।"
+  }
+ },
+ "WHI-CP016-Q032": {
+  "en": {
+   "stem": "Who founded the Persian (Achaemenid) Empire in the 6th century BCE?",
+   "options": [
+    "Darius I",
+    "Xerxes I",
+    "Darius III",
+    "Cyrus the Great"
+   ],
+   "explanation": "He captured Babylon in 539 BCE."
+  },
+  "hi": {
+   "stem": "6वीं सदी ईसा पूर्व में फारसी (हखामनी) साम्राज्य की स्थापना किसने की?",
+   "options": [
+    "दारा प्रथम",
+    "जरक्सीज प्रथम",
+    "दारा तृतीय",
+    "साइरस महान"
+   ],
+   "explanation": "उसने 539 ईसा पूर्व में बेबीलोन जीता।"
+  },
+  "pa": {
+   "stem": "6ਵੀਂ ਸਦੀ ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਫ਼ਾਰਸੀ (ਆਕੇਮੈਨਿਡ) ਸਾਮਰਾਜ ਕਿਸ ਨੇ ਕਾਇਮ ਕੀਤਾ?",
+   "options": [
+    "ਦਾਰਾ ਪਹਿਲਾ",
+    "ਜ਼ਰਕਸੀਜ਼ ਪਹਿਲਾ",
+    "ਦਾਰਾ ਤੀਜਾ",
+    "ਸਾਇਰਸ ਮਹਾਨ"
+   ],
+   "explanation": "ਉਸ ਨੇ 539 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਬਾਬਿਲੋਨ ਜਿੱਤਿਆ।"
+  }
+ },
+ "WHI-CP016-Q033": {
+  "en": {
+   "stem": "The first modern Olympic Games were held in 1896 at",
+   "options": [
+    "Paris",
+    "London",
+    "Athens",
+    "Berlin"
+   ],
+   "explanation": "Pierre de Coubertin of France revived the Games."
+  },
+  "hi": {
+   "stem": "पहले आधुनिक ओलंपिक खेल 1896 में कहाँ हुए?",
+   "options": [
+    "पेरिस",
+    "लंदन",
+    "एथेंस",
+    "बर्लिन"
+   ],
+   "explanation": "इन खेलों को फ्रांस के पियरे द कूबर्तिन ने पुनर्जीवित किया।"
+  },
+  "pa": {
+   "stem": "ਪਹਿਲੀਆਂ ਆਧੁਨਿਕ ਓਲੰਪਿਕ ਖੇਡਾਂ 1896 ਵਿੱਚ ਕਿੱਥੇ ਹੋਈਆਂ?",
+   "options": [
+    "ਪੈਰਿਸ",
+    "ਲੰਡਨ",
+    "ਐਥਨਜ਼",
+    "ਬਰਲਿਨ"
+   ],
+   "explanation": "ਇਹ ਖੇਡਾਂ ਫ਼ਰਾਂਸ ਦੇ ਪੀਅਰ ਦ ਕੂਬਰਤਾਂ ਨੇ ਮੁੜ ਸ਼ੁਰੂ ਕਰਵਾਈਆਂ।"
+  }
+ },
+ "WHI-CP016-Q034": {
+  "en": {
+   "stem": "Mansa Musa, famous for his gold and his journey to Mecca, ruled which empire?",
+   "options": [
+    "Songhai",
+    "Mali",
+    "Ghana",
+    "Ethiopia"
+   ],
+   "explanation": "He ruled in West Africa in the 14th century."
+  },
+  "hi": {
+   "stem": "सोने और मक्का यात्रा के लिए प्रसिद्ध मनसा मूसा किस साम्राज्य के शासक थे?",
+   "options": [
+    "सोंगहाई",
+    "माली",
+    "घाना",
+    "इथियोपिया"
+   ],
+   "explanation": "उन्होंने 14वीं सदी में पश्चिम अफ्रीका में शासन किया।"
+  },
+  "pa": {
+   "stem": "ਸੋਨੇ ਅਤੇ ਮੱਕੇ ਦੀ ਯਾਤਰਾ ਲਈ ਪ੍ਰਸਿੱਧ ਮਨਸਾ ਮੂਸਾ ਕਿਸ ਸਾਮਰਾਜ ਦਾ ਹਾਕਮ ਸੀ?",
+   "options": [
+    "ਸੋਂਗਹਾਈ",
+    "ਮਾਲੀ",
+    "ਘਾਨਾ",
+    "ਇਥੋਪੀਆ"
+   ],
+   "explanation": "ਉਸ ਨੇ 14ਵੀਂ ਸਦੀ ਵਿੱਚ ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਰਾਜ ਕੀਤਾ।"
+  }
+ },
+ "WHI-CP016-Q035": {
+  "en": {
+   "stem": "Who led the ‘suffragettes’ in Britain to win votes for women?",
+   "options": [
+    "Mary Wollstonecraft",
+    "Florence Nightingale",
+    "Annie Besant",
+    "Emmeline Pankhurst"
+   ],
+   "explanation": "Her union was formed at Manchester in 1903."
+  },
+  "hi": {
+   "stem": "ब्रिटेन में महिला मताधिकार के लिए ‘सफ्रेजेट’ आंदोलन का नेतृत्व किसने किया?",
+   "options": [
+    "मेरी वोलस्टोनक्राफ्ट",
+    "फ्लोरेंस नाइटिंगेल",
+    "एनी बेसेंट",
+    "एमेलिन पैंकहर्स्ट"
+   ],
+   "explanation": "उनका संगठन 1903 में मैनचेस्टर में बना।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਿਟੇਨ ਵਿੱਚ ਔਰਤਾਂ ਦੇ ਵੋਟ ਹੱਕ ਲਈ ‘ਸਫ੍ਰੈਜੈਟ’ ਲਹਿਰ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਮੈਰੀ ਵੋਲਸਟੋਨਕ੍ਰਾਫ਼ਟ",
+    "ਫਲੋਰੈਂਸ ਨਾਈਟਿੰਗੇਲ",
+    "ਐਨੀ ਬੇਸੈਂਟ",
+    "ਐਮਲਿਨ ਪੈਂਕਹਰਸਟ"
+   ],
+   "explanation": "ਉਸ ਦੀ ਜਥੇਬੰਦੀ 1903 ਵਿੱਚ ਮੈਨਚੈਸਟਰ ਵਿੱਚ ਬਣੀ।"
+  }
+ },
+ "WHI-CP016-Q036": {
+  "en": {
+   "stem": "Rosa Parks became famous in 1955 for refusing to",
+   "options": [
+    "give up her bus seat",
+    "pay income tax",
+    "join the army",
+    "leave her school"
+   ],
+   "explanation": "Her act in Montgomery, USA, started a bus boycott against racial separation."
+  },
+  "hi": {
+   "stem": "1955 में रोजा पार्क्स किससे मना करने के लिए प्रसिद्ध हुईं?",
+   "options": [
+    "बस की अपनी सीट छोड़ने से",
+    "आयकर देने से",
+    "सेना में जाने से",
+    "विद्यालय छोड़ने से"
+   ],
+   "explanation": "अमेरिका के मोंटगोमरी में इससे नस्ली भेदभाव के विरुद्ध बस बहिष्कार शुरू हुआ।"
+  },
+  "pa": {
+   "stem": "1955 ਵਿੱਚ ਰੋਜ਼ਾ ਪਾਰਕਸ ਕਿਸ ਗੱਲ ਤੋਂ ਨਾਂਹ ਕਰਨ ਲਈ ਪ੍ਰਸਿੱਧ ਹੋਈ?",
+   "options": [
+    "ਬੱਸ ਦੀ ਆਪਣੀ ਸੀਟ ਛੱਡਣ ਤੋਂ",
+    "ਆਮਦਨ ਟੈਕਸ ਦੇਣ ਤੋਂ",
+    "ਫ਼ੌਜ ਵਿੱਚ ਜਾਣ ਤੋਂ",
+    "ਸਕੂਲ ਛੱਡਣ ਤੋਂ"
+   ],
+   "explanation": "ਅਮਰੀਕਾ ਦੇ ਮੌਂਟਗੋਮਰੀ ਵਿੱਚ ਇਸ ਨਾਲ ਨਸਲੀ ਵਿਤਕਰੇ ਵਿਰੁੱਧ ਬੱਸਾਂ ਦਾ ਬਾਈਕਾਟ ਸ਼ੁਰੂ ਹੋਇਆ।"
+  }
+ },
+ "WHI-CP016-Q037": {
+  "en": {
+   "stem": "The ship Titanic sank in the North Atlantic in",
+   "options": [
+    "1905",
+    "1912",
+    "1914",
+    "1921"
+   ],
+   "explanation": "It hit an iceberg on its first voyage."
+  },
+  "hi": {
+   "stem": "टाइटैनिक जहाज उत्तरी अटलांटिक में कब डूबा?",
+   "options": [
+    "1905",
+    "1912",
+    "1914",
+    "1921"
+   ],
+   "explanation": "यह अपनी पहली यात्रा में हिमखंड से टकराया।"
+  },
+  "pa": {
+   "stem": "ਟਾਈਟੈਨਿਕ ਜਹਾਜ਼ ਉੱਤਰੀ ਐਟਲਾਂਟਿਕ ਵਿੱਚ ਕਦੋਂ ਡੁੱਬਿਆ?",
+   "options": [
+    "1905",
+    "1912",
+    "1914",
+    "1921"
+   ],
+   "explanation": "ਇਹ ਆਪਣੀ ਪਹਿਲੀ ਯਾਤਰਾ ਵਿੱਚ ਬਰਫ਼ ਦੇ ਤੋਦੇ ਨਾਲ ਟਕਰਾਇਆ।"
+  }
+ },
+ "WHI-CP016-Q038": {
+  "en": {
+   "stem": "Which British queen ruled from 1837 to 1901?",
+   "options": [
+    "Elizabeth I",
+    "Elizabeth II",
+    "Victoria",
+    "Anne"
+   ],
+   "explanation": "She was declared Empress of India in 1876."
+  },
+  "hi": {
+   "stem": "1837 से 1901 तक ब्रिटेन पर किस रानी ने शासन किया?",
+   "options": [
+    "एलिजाबेथ प्रथम",
+    "एलिजाबेथ द्वितीय",
+    "विक्टोरिया",
+    "ऐन"
+   ],
+   "explanation": "1876 में उन्हें भारत की साम्राज्ञी घोषित किया गया।"
+  },
+  "pa": {
+   "stem": "1837 ਤੋਂ 1901 ਤੱਕ ਬ੍ਰਿਟੇਨ ਉੱਤੇ ਕਿਸ ਰਾਣੀ ਨੇ ਰਾਜ ਕੀਤਾ?",
+   "options": [
+    "ਐਲਿਜ਼ਾਬੈੱਥ ਪਹਿਲੀ",
+    "ਐਲਿਜ਼ਾਬੈੱਥ ਦੂਜੀ",
+    "ਵਿਕਟੋਰੀਆ",
+    "ਐਨ"
+   ],
+   "explanation": "1876 ਵਿੱਚ ਉਸ ਨੂੰ ਭਾਰਤ ਦੀ ਮਹਾਰਾਣੀ ਐਲਾਨਿਆ ਗਿਆ।"
+  }
+ },
+ "WHI-CP016-Q039": {
+  "en": {
+   "stem": "The Moroccan traveller who visited India in the 14th century was",
+   "options": [
+    "Al-Biruni",
+    "Marco Polo",
+    "Abdur Razzaq",
+    "Ibn Battuta"
+   ],
+   "explanation": "His travel book is called the Rihla."
+  },
+  "hi": {
+   "stem": "14वीं सदी में भारत आने वाला मोरक्को का यात्री कौन था?",
+   "options": [
+    "अल-बरूनी",
+    "मार्को पोलो",
+    "अब्दुर रज्जाक",
+    "इब्न बतूता"
+   ],
+   "explanation": "उसकी यात्रा पुस्तक ‘रिहला’ कहलाती है।"
+  },
+  "pa": {
+   "stem": "14ਵੀਂ ਸਦੀ ਵਿੱਚ ਭਾਰਤ ਆਉਣ ਵਾਲਾ ਮੋਰਾਕੋ ਦਾ ਯਾਤਰੀ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਅਲ-ਬਰੂਨੀ",
+    "ਮਾਰਕੋ ਪੋਲੋ",
+    "ਅਬਦੁਰ ਰਜ਼ਾਕ",
+    "ਇਬਨ ਬਤੂਤਾ"
+   ],
+   "explanation": "ਉਸ ਦੀ ਯਾਤਰਾ ਦੀ ਕਿਤਾਬ ‘ਰਿਹਲਾ’ ਕਹਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "WHI-CP016-Q040": {
+  "en": {
+   "stem": "Which is the correct order of these revolutions?",
+   "options": [
+    "American → Glorious → French → Russian",
+    "Glorious → French → American → Russian",
+    "French → Glorious → American → Russian",
+    "Glorious → American → French → Russian"
+   ],
+   "explanation": "The years are 1688, 1776, 1789 and 1917."
+  },
+  "hi": {
+   "stem": "इन क्रांतियों का सही क्रम कौन-सा है?",
+   "options": [
+    "अमेरिकी → गौरवपूर्ण → फ्रांसीसी → रूसी",
+    "गौरवपूर्ण → फ्रांसीसी → अमेरिकी → रूसी",
+    "फ्रांसीसी → गौरवपूर्ण → अमेरिकी → रूसी",
+    "गौरवपूर्ण → अमेरिकी → फ्रांसीसी → रूसी"
+   ],
+   "explanation": "वर्ष 1688, 1776, 1789 और 1917 हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਇਨਕਲਾਬਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਅਮਰੀਕੀ → ਗੌਰਵਮਈ → ਫ਼ਰਾਂਸੀਸੀ → ਰੂਸੀ",
+    "ਗੌਰਵਮਈ → ਫ਼ਰਾਂਸੀਸੀ → ਅਮਰੀਕੀ → ਰੂਸੀ",
+    "ਫ਼ਰਾਂਸੀਸੀ → ਗੌਰਵਮਈ → ਅਮਰੀਕੀ → ਰੂਸੀ",
+    "ਗੌਰਵਮਈ → ਅਮਰੀਕੀ → ਫ਼ਰਾਂਸੀਸੀ → ਰੂਸੀ"
+   ],
+   "explanation": "ਸਾਲ 1688, 1776, 1789 ਅਤੇ 1917 ਹਨ।"
+  }
+ },
+ "WHI-CP016-Q041": {
+  "en": {
+   "stem": "Who founded the Red Cross in 1863?",
+   "options": [
+    "Florence Nightingale",
+    "Clara Barton",
+    "Alfred Nobel",
+    "Henry Dunant"
+   ],
+   "explanation": "He had seen the wounded at the Battle of Solferino in 1859."
+  },
+  "hi": {
+   "stem": "1863 में रेड क्रॉस की स्थापना किसने की?",
+   "options": [
+    "फ्लोरेंस नाइटिंगेल",
+    "क्लारा बार्टन",
+    "अल्फ्रेड नोबेल",
+    "हेनरी ड्यूनां"
+   ],
+   "explanation": "उन्होंने 1859 में सोल्फेरिनो के युद्ध के घायल देखे थे।"
+  },
+  "pa": {
+   "stem": "1863 ਵਿੱਚ ਰੈੱਡ ਕਰਾਸ ਕਿਸ ਨੇ ਬਣਾਈ?",
+   "options": [
+    "ਫਲੋਰੈਂਸ ਨਾਈਟਿੰਗੇਲ",
+    "ਕਲਾਰਾ ਬਾਰਟਨ",
+    "ਐਲਫ੍ਰੈਡ ਨੋਬਲ",
+    "ਹੈਨਰੀ ਡੂਨਾਂ"
+   ],
+   "explanation": "ਉਸ ਨੇ 1859 ਵਿੱਚ ਸੋਲਫੇਰੀਨੋ ਦੀ ਲੜਾਈ ਦੇ ਜ਼ਖ਼ਮੀ ਵੇਖੇ ਸਨ।"
+  }
+ },
+ "WHI-CP016-Q042": {
+  "en": {
+   "stem": "The city of Petra, cut into rock, is in",
+   "options": [
+    "Egypt",
+    "Jordan",
+    "Iraq",
+    "Turkey"
+   ],
+   "explanation": "It was the capital of the Nabataeans."
+  },
+  "hi": {
+   "stem": "चट्टानों को काटकर बना पेट्रा नगर किस देश में है?",
+   "options": [
+    "मिस्र",
+    "जॉर्डन",
+    "इराक",
+    "तुर्की"
+   ],
+   "explanation": "यह नबातियन लोगों की राजधानी था।"
+  },
+  "pa": {
+   "stem": "ਚਟਾਨਾਂ ਕੱਟ ਕੇ ਬਣਿਆ ਪੈਟਰਾ ਸ਼ਹਿਰ ਕਿਸ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮਿਸਰ",
+    "ਜਾਰਡਨ",
+    "ਇਰਾਕ",
+    "ਤੁਰਕੀ"
+   ],
+   "explanation": "ਇਹ ਨਬਾਤੀ ਲੋਕਾਂ ਦੀ ਰਾਜਧਾਨੀ ਸੀ।"
+  }
+ },
+ "WHI-CP016-Q043": {
+  "en": {
+   "stem": "Which river did Julius Caesar cross in 49 BCE to start a civil war?",
+   "options": [
+    "Rubicon",
+    "Tiber",
+    "Rhine",
+    "Danube"
+   ],
+   "explanation": "‘To cross the Rubicon’ now means to take a step that cannot be undone."
+  },
+  "hi": {
+   "stem": "गृहयुद्ध शुरू करते हुए जूलियस सीजर ने 49 ईसा पूर्व में कौन-सी नदी पार की?",
+   "options": [
+    "रूबिकॉन",
+    "टाइबर",
+    "राइन",
+    "डेन्यूब"
+   ],
+   "explanation": "‘रूबिकॉन पार करना’ का अर्थ अब ऐसा कदम है जो वापस न लिया जा सके।"
+  },
+  "pa": {
+   "stem": "ਘਰੇਲੂ ਜੰਗ ਸ਼ੁਰੂ ਕਰਦਿਆਂ ਜੂਲੀਅਸ ਸੀਜ਼ਰ ਨੇ 49 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਕਿਹੜਾ ਦਰਿਆ ਪਾਰ ਕੀਤਾ?",
+   "options": [
+    "ਰੂਬੀਕੋਨ",
+    "ਟਾਈਬਰ",
+    "ਰਾਈਨ",
+    "ਡੈਨਿਊਬ"
+   ],
+   "explanation": "‘ਰੂਬੀਕੋਨ ਪਾਰ ਕਰਨਾ’ ਦਾ ਅਰਥ ਹੁਣ ਅਜਿਹਾ ਕਦਮ ਹੈ ਜੋ ਵਾਪਸ ਨਾ ਲਿਆ ਜਾ ਸਕੇ।"
+  }
+ },
+ "WHI-CP016-Q044": {
+  "en": {
+   "stem": "Which early alphabet was the basis of the Greek and Latin alphabets?",
+   "options": [
+    "Cuneiform",
+    "Phoenician",
+    "Hieroglyphic",
+    "Chinese"
+   ],
+   "explanation": "The Phoenicians were sea traders of present-day Lebanon."
+  },
+  "hi": {
+   "stem": "यूनानी और लैटिन वर्णमाला का आधार कौन-सी प्राचीन वर्णमाला थी?",
+   "options": [
+    "कीलाक्षर",
+    "फोनीशियन",
+    "चित्रलिपि",
+    "चीनी"
+   ],
+   "explanation": "फोनीशियन आज के लेबनान के समुद्री व्यापारी थे।"
+  },
+  "pa": {
+   "stem": "ਯੂਨਾਨੀ ਅਤੇ ਲਾਤੀਨੀ ਵਰਣਮਾਲਾ ਦਾ ਆਧਾਰ ਕਿਹੜੀ ਪੁਰਾਤਨ ਵਰਣਮਾਲਾ ਸੀ?",
+   "options": [
+    "ਕਿਊਨੀਫਾਰਮ",
+    "ਫੋਨੀਸ਼ੀਅਨ",
+    "ਚਿੱਤਰਲਿਪੀ",
+    "ਚੀਨੀ"
+   ],
+   "explanation": "ਫੋਨੀਸ਼ੀਅਨ ਅੱਜ ਦੇ ਲਿਬਨਾਨ ਦੇ ਸਮੁੰਦਰੀ ਵਪਾਰੀ ਸਨ।"
+  }
+ },
+ "WHI-CP016-Q045": {
+  "en": {
+   "stem": "The giant stone figures called ‘moai’ are found on",
+   "options": [
+    "Madagascar",
+    "Easter Island",
+    "Sicily",
+    "Bali"
+   ],
+   "explanation": "The island is in the Pacific Ocean and belongs to Chile."
+  },
+  "hi": {
+   "stem": "‘मोआई’ नामक विशाल पत्थर की मूर्तियाँ कहाँ हैं?",
+   "options": [
+    "मेडागास्कर",
+    "ईस्टर द्वीप",
+    "सिसिली",
+    "बाली"
+   ],
+   "explanation": "यह द्वीप प्रशांत महासागर में है और चिली का भाग है।"
+  },
+  "pa": {
+   "stem": "‘ਮੋਆਈ’ ਨਾਂ ਦੀਆਂ ਵੱਡੀਆਂ ਪੱਥਰ ਦੀਆਂ ਮੂਰਤੀਆਂ ਕਿੱਥੇ ਹਨ?",
+   "options": [
+    "ਮੈਡਾਗਾਸਕਰ",
+    "ਈਸਟਰ ਟਾਪੂ",
+    "ਸਿਸਲੀ",
+    "ਬਾਲੀ"
+   ],
+   "explanation": "ਇਹ ਟਾਪੂ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਹੈ ਅਤੇ ਚਿਲੀ ਦਾ ਹਿੱਸਾ ਹੈ।"
+  }
+ },
+ "WHI-CP016-Q046": {
+  "en": {
+   "stem": "The Nobel Prizes were first awarded in",
+   "options": [
+    "1901",
+    "1895",
+    "1911",
+    "1920"
+   ],
+   "explanation": "Alfred Nobel had left money for them in his will of 1895."
+  },
+  "hi": {
+   "stem": "नोबेल पुरस्कार पहली बार कब दिए गए?",
+   "options": [
+    "1901",
+    "1895",
+    "1911",
+    "1920"
+   ],
+   "explanation": "अल्फ्रेड नोबेल ने 1895 की वसीयत में इनके लिए धन छोड़ा था।"
+  },
+  "pa": {
+   "stem": "ਨੋਬਲ ਇਨਾਮ ਪਹਿਲੀ ਵਾਰ ਕਦੋਂ ਦਿੱਤੇ ਗਏ?",
+   "options": [
+    "1901",
+    "1895",
+    "1911",
+    "1920"
+   ],
+   "explanation": "ਐਲਫ੍ਰੈਡ ਨੋਬਲ ਨੇ 1895 ਦੀ ਵਸੀਅਤ ਵਿੱਚ ਇਨ੍ਹਾਂ ਲਈ ਪੈਸਾ ਛੱਡਿਆ ਸੀ।"
+  }
+ },
+ "WHI-CP016-Q047": {
+  "en": {
+   "stem": "In which museum is the painting ‘Mona Lisa’ kept?",
+   "options": [
+    "British Museum, London",
+    "Prado, Madrid",
+    "Louvre, Paris",
+    "Uffizi, Florence"
+   ],
+   "explanation": "The Louvre was once a royal palace."
+  },
+  "hi": {
+   "stem": "‘मोना लिसा’ चित्र किस संग्रहालय में रखा है?",
+   "options": [
+    "ब्रिटिश संग्रहालय, लंदन",
+    "प्राडो, मैड्रिड",
+    "लूव्र, पेरिस",
+    "उफीजी, फ्लोरेंस"
+   ],
+   "explanation": "लूव्र पहले राजमहल था।"
+  },
+  "pa": {
+   "stem": "‘ਮੋਨਾ ਲੀਜ਼ਾ’ ਚਿੱਤਰ ਕਿਸ ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਰੱਖਿਆ ਹੈ?",
+   "options": [
+    "ਬਰਤਾਨਵੀ ਅਜਾਇਬ ਘਰ, ਲੰਡਨ",
+    "ਪ੍ਰਾਡੋ, ਮੈਡ੍ਰਿਡ",
+    "ਲੂਵਰ, ਪੈਰਿਸ",
+    "ਉਫ਼ੀਜ਼ੀ, ਫਲੋਰੈਂਸ"
+   ],
+   "explanation": "ਲੂਵਰ ਪਹਿਲਾਂ ਸ਼ਾਹੀ ਮਹਿਲ ਸੀ।"
+  }
+ },
+ "WHI-CP016-Q048": {
+  "en": {
+   "stem": "Who united Japan and founded the shogunate that ruled from Edo from 1603?",
+   "options": [
+    "Tokugawa Ieyasu",
+    "Oda Nobunaga",
+    "Emperor Meiji",
+    "Matthew Perry"
+   ],
+   "explanation": "His family ruled until 1868."
+  },
+  "hi": {
+   "stem": "जापान को एक कर 1603 में एदो से शासन करने वाले शोगुन वंश की स्थापना किसने की?",
+   "options": [
+    "तोकुगावा इयेयासु",
+    "ओदा नोबुनागा",
+    "सम्राट मेइजी",
+    "मैथ्यू पेरी"
+   ],
+   "explanation": "उनके वंश ने 1868 तक शासन किया।"
+  },
+  "pa": {
+   "stem": "ਜਪਾਨ ਨੂੰ ਇੱਕ ਕਰ ਕੇ 1603 ਵਿੱਚ ਏਦੋ ਤੋਂ ਰਾਜ ਕਰਨ ਵਾਲਾ ਸ਼ੋਗੁਨ ਘਰਾਣਾ ਕਿਸ ਨੇ ਕਾਇਮ ਕੀਤਾ?",
+   "options": [
+    "ਤੋਕੁਗਾਵਾ ਇਏਯਾਸੂ",
+    "ਓਦਾ ਨੋਬੂਨਾਗਾ",
+    "ਬਾਦਸ਼ਾਹ ਮੇਈਜੀ",
+    "ਮੈਥਿਊ ਪੈਰੀ"
+   ],
+   "explanation": "ਉਸ ਦੇ ਘਰਾਣੇ ਨੇ 1868 ਤੱਕ ਰਾਜ ਕੀਤਾ।"
+  }
+ },
+ "WHI-CP016-Q049": {
+  "en": {
+   "stem": "The earliest written laws of Rome, of about 450 BCE, were called the",
+   "options": [
+    "Twelve Tables",
+    "Corpus Juris Civilis",
+    "Code of Hammurabi",
+    "Edict of Milan"
+   ],
+   "explanation": "They were written after demands by the common people, the plebeians."
+  },
+  "hi": {
+   "stem": "लगभग 450 ईसा पूर्व के रोम के सबसे पुराने लिखित कानून क्या कहलाते थे?",
+   "options": [
+    "बारह पट्टिकाएँ",
+    "कॉर्पस ज्यूरिस सिविलिस",
+    "हम्मूराबी की संहिता",
+    "मिलान का आदेश"
+   ],
+   "explanation": "ये आम जनता ‘प्लीबियन’ की माँग पर लिखे गए।"
+  },
+  "pa": {
+   "stem": "ਲਗਭਗ 450 ਈਸਾ ਪੂਰਵ ਦੇ ਰੋਮ ਦੇ ਸਭ ਤੋਂ ਪੁਰਾਣੇ ਲਿਖਤੀ ਕਾਨੂੰਨ ਕੀ ਕਹਾਉਂਦੇ ਸਨ?",
+   "options": [
+    "ਬਾਰਾਂ ਤਖ਼ਤੀਆਂ",
+    "ਕਾਰਪਸ ਜੂਰੀਸ ਸਿਵਿਲਿਸ",
+    "ਹਮੂਰਾਬੀ ਦੀ ਸੰਹਿਤਾ",
+    "ਮਿਲਾਨ ਦਾ ਫ਼ਰਮਾਨ"
+   ],
+   "explanation": "ਇਹ ਆਮ ਲੋਕਾਂ ‘ਪਲੀਬੀਅਨ’ ਦੀ ਮੰਗ ਉੱਤੇ ਲਿਖੇ ਗਏ।"
+  }
+ },
+ "WHI-CP016-Q050": {
+  "en": {
+   "stem": "Which country was the first to give women the right to vote in national elections, in 1893?",
+   "options": [
+    "Britain",
+    "the USA",
+    "New Zealand",
+    "Switzerland"
+   ],
+   "explanation": "British women got the vote in 1918 on limited terms."
+  },
+  "hi": {
+   "stem": "1893 में राष्ट्रीय चुनावों में महिलाओं को मताधिकार देने वाला पहला देश कौन-सा था?",
+   "options": [
+    "ब्रिटेन",
+    "अमेरिका",
+    "न्यूजीलैंड",
+    "स्विट्जरलैंड"
+   ],
+   "explanation": "ब्रिटेन में महिलाओं को 1918 में सीमित मताधिकार मिला।"
+  },
+  "pa": {
+   "stem": "1893 ਵਿੱਚ ਕੌਮੀ ਚੋਣਾਂ ਵਿੱਚ ਔਰਤਾਂ ਨੂੰ ਵੋਟ ਦਾ ਹੱਕ ਦੇਣ ਵਾਲਾ ਪਹਿਲਾ ਦੇਸ਼ ਕਿਹੜਾ ਸੀ?",
+   "options": [
+    "ਬ੍ਰਿਟੇਨ",
+    "ਅਮਰੀਕਾ",
+    "ਨਿਊਜ਼ੀਲੈਂਡ",
+    "ਸਵਿਟਜ਼ਰਲੈਂਡ"
+   ],
+   "explanation": "ਬ੍ਰਿਟੇਨ ਵਿੱਚ ਔਰਤਾਂ ਨੂੰ 1918 ਵਿੱਚ ਸੀਮਤ ਵੋਟ ਹੱਕ ਮਿਲਿਆ।"
+  }
+ },
+ "WHI-CP016-Q051": {
+  "en": {
+   "stem": "The Vikings, sea raiders of the 8th to 11th centuries, came from",
+   "options": [
+    "Scandinavia",
+    "Arabia",
+    "Mongolia",
+    "Spain"
+   ],
+   "explanation": "They came from present-day Norway, Sweden and Denmark."
+  },
+  "hi": {
+   "stem": "8वीं से 11वीं सदी के समुद्री आक्रमणकारी वाइकिंग कहाँ के थे?",
+   "options": [
+    "स्कैंडिनेविया",
+    "अरब",
+    "मंगोलिया",
+    "स्पेन"
+   ],
+   "explanation": "वे आज के नॉर्वे, स्वीडन और डेनमार्क से आए।"
+  },
+  "pa": {
+   "stem": "8ਵੀਂ ਤੋਂ 11ਵੀਂ ਸਦੀ ਦੇ ਸਮੁੰਦਰੀ ਹਮਲਾਵਰ ਵਾਈਕਿੰਗ ਕਿੱਥੋਂ ਦੇ ਸਨ?",
+   "options": [
+    "ਸਕੈਂਡੇਨੇਵੀਆ",
+    "ਅਰਬ",
+    "ਮੰਗੋਲੀਆ",
+    "ਸਪੇਨ"
+   ],
+   "explanation": "ਉਹ ਅੱਜ ਦੇ ਨਾਰਵੇ, ਸਵੀਡਨ ਅਤੇ ਡੈਨਮਾਰਕ ਤੋਂ ਆਏ।"
+  }
+ },
+ "WHI-CP016-Q052": {
+  "en": {
+   "stem": "The Great Fire of London broke out in",
+   "options": [
+    "1666",
+    "1566",
+    "1776",
+    "1851"
+   ],
+   "explanation": "The new St Paul’s Cathedral was built after it by Christopher Wren."
+  },
+  "hi": {
+   "stem": "लंदन की भीषण आग किस वर्ष लगी?",
+   "options": [
+    "1666",
+    "1566",
+    "1776",
+    "1851"
+   ],
+   "explanation": "इसके बाद क्रिस्टोफर रेन ने नया सेंट पॉल गिरजाघर बनाया।"
+  },
+  "pa": {
+   "stem": "ਲੰਡਨ ਦੀ ਭਿਆਨਕ ਅੱਗ ਕਿਹੜੇ ਸਾਲ ਲੱਗੀ?",
+   "options": [
+    "1666",
+    "1566",
+    "1776",
+    "1851"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਕ੍ਰਿਸਟੋਫਰ ਰੈੱਨ ਨੇ ਨਵਾਂ ਸੇਂਟ ਪਾਲ ਗਿਰਜਾਘਰ ਬਣਾਇਆ।"
+  }
+ },
+ "WHI-CP016-Q053": {
+  "en": {
+   "stem": "Who performed the first human heart transplant, in 1967?",
+   "options": [
+    "Joseph Lister",
+    "William Harvey",
+    "Jonas Salk",
+    "Christiaan Barnard"
+   ],
+   "explanation": "It was done at Cape Town in South Africa."
+  },
+  "hi": {
+   "stem": "1967 में मानव हृदय का पहला प्रत्यारोपण किसने किया?",
+   "options": [
+    "जोसेफ लिस्टर",
+    "विलियम हार्वे",
+    "जोनास साल्क",
+    "क्रिस्टियान बर्नार्ड"
+   ],
+   "explanation": "यह दक्षिण अफ्रीका के केप टाउन में हुआ।"
+  },
+  "pa": {
+   "stem": "1967 ਵਿੱਚ ਮਨੁੱਖੀ ਦਿਲ ਪਹਿਲੀ ਵਾਰ ਕਿਸ ਨੇ ਬਦਲਿਆ?",
+   "options": [
+    "ਜੋਸਫ਼ ਲਿਸਟਰ",
+    "ਵਿਲੀਅਮ ਹਾਰਵੀ",
+    "ਜੋਨਾਸ ਸਾਲਕ",
+    "ਕ੍ਰਿਸਟੀਆਨ ਬਰਨਾਰਡ"
+   ],
+   "explanation": "ਇਹ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਦੇ ਕੇਪ ਟਾਊਨ ਵਿੱਚ ਹੋਇਆ।"
+  }
+ },
+ "WHI-CP016-Q054": {
+  "en": {
+   "stem": "Tenochtitlan, the Aztec capital, stood where which city is today?",
+   "options": [
+    "Lima",
+    "Bogota",
+    "Mexico City",
+    "Havana"
+   ],
+   "explanation": "It was built on an island in a lake."
+  },
+  "hi": {
+   "stem": "एज्टेक राजधानी तेनोच्तित्लान के स्थान पर आज कौन-सा नगर है?",
+   "options": [
+    "लीमा",
+    "बोगोटा",
+    "मेक्सिको सिटी",
+    "हवाना"
+   ],
+   "explanation": "यह झील के एक द्वीप पर बसा था।"
+  },
+  "pa": {
+   "stem": "ਐਜ਼ਟੈਕ ਰਾਜਧਾਨੀ ਤੇਨੋਚਤਿਤਲਾਨ ਦੀ ਥਾਂ ਅੱਜ ਕਿਹੜਾ ਸ਼ਹਿਰ ਹੈ?",
+   "options": [
+    "ਲੀਮਾ",
+    "ਬੋਗੋਟਾ",
+    "ਮੈਕਸੀਕੋ ਸਿਟੀ",
+    "ਹਵਾਨਾ"
+   ],
+   "explanation": "ਇਹ ਝੀਲ ਦੇ ਇੱਕ ਟਾਪੂ ਉੱਤੇ ਵਸਿਆ ਸੀ।"
+  }
+ },
+ "WHI-CP016-Q055": {
+  "en": {
+   "stem": "Confucius was a great thinker of ancient",
+   "options": [
+    "Japan",
+    "Persia",
+    "Greece",
+    "China"
+   ],
+   "explanation": "He lived in the 6th–5th century BCE. His sayings are in the ‘Analects’."
+  },
+  "hi": {
+   "stem": "कन्फ्यूशियस किस प्राचीन देश के महान विचारक थे?",
+   "options": [
+    "जापान",
+    "फारस",
+    "यूनान",
+    "चीन"
+   ],
+   "explanation": "वे 6वीं-5वीं सदी ईसा पूर्व में हुए। उनके विचार ‘एनालेक्ट्स’ में हैं।"
+  },
+  "pa": {
+   "stem": "ਕਨਫ਼ਿਊਸ਼ੀਅਸ ਕਿਸ ਪੁਰਾਤਨ ਦੇਸ਼ ਦਾ ਮਹਾਨ ਵਿਚਾਰਕ ਸੀ?",
+   "options": [
+    "ਜਪਾਨ",
+    "ਫ਼ਾਰਸ",
+    "ਯੂਨਾਨ",
+    "ਚੀਨ"
+   ],
+   "explanation": "ਉਹ 6ਵੀਂ-5ਵੀਂ ਸਦੀ ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਹੋਇਆ। ਉਸ ਦੇ ਵਿਚਾਰ ‘ਐਨਾਲੈਕਟਸ’ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ "WHI-CP016-Q056": {
+  "en": {
+   "stem": "Which is the correct order of these feats of exploration?",
+   "options": [
+    "Magellan’s crew sails round the world → Cook reaches eastern Australia → Amundsen reaches the South Pole → Everest is climbed",
+    "Cook reaches eastern Australia → Magellan’s crew sails round the world → Amundsen reaches the South Pole → Everest is climbed",
+    "Magellan’s crew sails round the world → Amundsen reaches the South Pole → Cook reaches eastern Australia → Everest is climbed",
+    "Magellan’s crew sails round the world → Cook reaches eastern Australia → Everest is climbed → Amundsen reaches the South Pole"
+   ],
+   "explanation": "The years are 1522, 1770, 1911 and 1953."
+  },
+  "hi": {
+   "stem": "खोज-यात्राओं का सही क्रम कौन-सा है?",
+   "options": [
+    "मैगलन के दल की विश्व परिक्रमा → कुक पूर्वी ऑस्ट्रेलिया में → अमुंडसेन दक्षिणी ध्रुव पर → एवरेस्ट पर चढ़ाई",
+    "कुक पूर्वी ऑस्ट्रेलिया में → मैगलन के दल की विश्व परिक्रमा → अमुंडसेन दक्षिणी ध्रुव पर → एवरेस्ट पर चढ़ाई",
+    "मैगलन के दल की विश्व परिक्रमा → अमुंडसेन दक्षिणी ध्रुव पर → कुक पूर्वी ऑस्ट्रेलिया में → एवरेस्ट पर चढ़ाई",
+    "मैगलन के दल की विश्व परिक्रमा → कुक पूर्वी ऑस्ट्रेलिया में → एवरेस्ट पर चढ़ाई → अमुंडसेन दक्षिणी ध्रुव पर"
+   ],
+   "explanation": "वर्ष 1522, 1770, 1911 और 1953 हैं।"
+  },
+  "pa": {
+   "stem": "ਖੋਜ ਯਾਤਰਾਵਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਮੈਗਲਨ ਦੇ ਦਲ ਦਾ ਦੁਨੀਆ ਦਾ ਚੱਕਰ → ਕੁੱਕ ਪੂਰਬੀ ਆਸਟ੍ਰੇਲੀਆ ਵਿੱਚ → ਅਮੁੰਡਸਨ ਦੱਖਣੀ ਧਰੁਵ ਉੱਤੇ → ਐਵਰੈਸਟ ਦੀ ਚੜ੍ਹਾਈ",
+    "ਕੁੱਕ ਪੂਰਬੀ ਆਸਟ੍ਰੇਲੀਆ ਵਿੱਚ → ਮੈਗਲਨ ਦੇ ਦਲ ਦਾ ਦੁਨੀਆ ਦਾ ਚੱਕਰ → ਅਮੁੰਡਸਨ ਦੱਖਣੀ ਧਰੁਵ ਉੱਤੇ → ਐਵਰੈਸਟ ਦੀ ਚੜ੍ਹਾਈ",
+    "ਮੈਗਲਨ ਦੇ ਦਲ ਦਾ ਦੁਨੀਆ ਦਾ ਚੱਕਰ → ਅਮੁੰਡਸਨ ਦੱਖਣੀ ਧਰੁਵ ਉੱਤੇ → ਕੁੱਕ ਪੂਰਬੀ ਆਸਟ੍ਰੇਲੀਆ ਵਿੱਚ → ਐਵਰੈਸਟ ਦੀ ਚੜ੍ਹਾਈ",
+    "ਮੈਗਲਨ ਦੇ ਦਲ ਦਾ ਦੁਨੀਆ ਦਾ ਚੱਕਰ → ਕੁੱਕ ਪੂਰਬੀ ਆਸਟ੍ਰੇਲੀਆ ਵਿੱਚ → ਐਵਰੈਸਟ ਦੀ ਚੜ੍ਹਾਈ → ਅਮੁੰਡਸਨ ਦੱਖਣੀ ਧਰੁਵ ਉੱਤੇ"
+   ],
+   "explanation": "ਸਾਲ 1522, 1770, 1911 ਅਤੇ 1953 ਹਨ।"
+  }
+ },
+ "WHI-CP016-Q058": {
+  "en": {
+   "stem": "Borobudur, the largest Buddhist monument in the world, is in",
+   "options": [
+    "Thailand",
+    "Sri Lanka",
+    "Myanmar",
+    "Indonesia"
+   ],
+   "explanation": "It was built by the Shailendra kings in Java about the 9th century."
+  },
+  "hi": {
+   "stem": "विश्व का सबसे बड़ा बौद्ध स्मारक बोरोबुदुर कहाँ है?",
+   "options": [
+    "थाईलैंड",
+    "श्रीलंका",
+    "म्यांमार",
+    "इंडोनेशिया"
+   ],
+   "explanation": "इसे लगभग 9वीं सदी में जावा में शैलेंद्र राजाओं ने बनवाया।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਬੋਧੀ ਸਮਾਰਕ ਬੋਰੋਬੁਦੁਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਥਾਈਲੈਂਡ",
+    "ਸ੍ਰੀਲੰਕਾ",
+    "ਮਿਆਂਮਾਰ",
+    "ਇੰਡੋਨੇਸ਼ੀਆ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਲਗਭਗ 9ਵੀਂ ਸਦੀ ਵਿੱਚ ਜਾਵਾ ਵਿੱਚ ਸ਼ੈਲੇਂਦਰ ਰਾਜਿਆਂ ਨੇ ਬਣਵਾਇਆ।"
+  }
+ },
+ "WHI-CP016-Q059": {
+  "en": {
+   "stem": "The Colosseum, where gladiators fought, is in",
+   "options": [
+    "Athens",
+    "Istanbul",
+    "Rome",
+    "Cairo"
+   ],
+   "explanation": "It was completed in 80 CE."
+  },
+  "hi": {
+   "stem": "ग्लैडिएटरों की लड़ाई का स्थल कोलोसियम कहाँ है?",
+   "options": [
+    "एथेंस",
+    "इस्तांबुल",
+    "रोम",
+    "काहिरा"
+   ],
+   "explanation": "यह 80 ईस्वी में पूरा हुआ।"
+  },
+  "pa": {
+   "stem": "ਗਲੈਡੀਏਟਰਾਂ ਦੀਆਂ ਲੜਾਈਆਂ ਵਾਲਾ ਕੋਲੋਸੀਅਮ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਐਥਨਜ਼",
+    "ਇਸਤਾਂਬੁਲ",
+    "ਰੋਮ",
+    "ਕਾਹਿਰਾ"
+   ],
+   "explanation": "ਇਹ 80 ਈਸਵੀ ਵਿੱਚ ਪੂਰਾ ਹੋਇਆ।"
+  }
+ },
+ "WHI-CP016-Q060": {
+  "en": {
+   "stem": "Istanbul was earlier known as Constantinople and before that as",
+   "options": [
+    "Carthage",
+    "Troy",
+    "Byzantium",
+    "Antioch"
+   ],
+   "explanation": "It is the largest city of Turkey."
+  },
+  "hi": {
+   "stem": "इस्तांबुल पहले कुस्तुनतुनिया और उससे भी पहले किस नाम से जाना जाता था?",
+   "options": [
+    "कार्थेज",
+    "ट्रॉय",
+    "बीजान्टियम",
+    "एंटिओक"
+   ],
+   "explanation": "यह तुर्की का सबसे बड़ा नगर है।"
+  },
+  "pa": {
+   "stem": "ਇਸਤਾਂਬੁਲ ਪਹਿਲਾਂ ਕੁਸਤੁਨਤੁਨੀਆ ਅਤੇ ਉਸ ਤੋਂ ਵੀ ਪਹਿਲਾਂ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਸੀ?",
+   "options": [
+    "ਕਾਰਥੇਜ",
+    "ਟਰੋਏ",
+    "ਬਿਜ਼ੈਂਟੀਅਮ",
+    "ਐਂਟੀਓਕ"
+   ],
+   "explanation": "ਇਹ ਤੁਰਕੀ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸ਼ਹਿਰ ਹੈ।"
   }
  }
 }
