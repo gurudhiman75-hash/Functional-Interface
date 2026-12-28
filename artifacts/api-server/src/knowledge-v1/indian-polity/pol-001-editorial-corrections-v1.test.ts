@@ -32,7 +32,7 @@ const singleAnswer: Readonly<Record<string, RegExp>> = {
 
 describe("POL-001 editorial corrections V1", () => {
   it("targets only existing questions", () => {
-    expect(correctedIds).toHaveLength(1852);
+    expect(correctedIds).toHaveLength(2078);
     for (const id of correctedIds) expect(english.has(id), id).toBe(true);
   });
 
@@ -61,7 +61,7 @@ describe("POL-001 editorial corrections V1", () => {
         expect(q.canonicalAnswer, id).toBe(q.options[q.correctIndex]);
 
         // An Article or Schedule answer must sit among options of the same kind.
-        for (const kind of [/^(Article|अनुच्छेद|ਅਨੁਛੇਦ) \d+[A-Z]*(\(\d+\))?$/u, /(Schedule|अनुसूची|ਅਨੁਸੂਚੀ)$/u]) {
+        for (const kind of [/^(Article|अनुच्छेद|ਅਨੁਛੇਦ) \d+[A-Z]*(\([0-9a-z]+\))*$/u, /(Schedule|अनुसूची|ਅਨੁਸੂਚੀ)$/u]) {
           const matches = q.options.filter((option) => kind.test(option)).length;
           expect([0, 4], `${id}: ${q.options.join(" | ")}`).toContain(matches);
         }
@@ -87,7 +87,7 @@ describe("POL-001 editorial corrections V1", () => {
       "POL-CP021-V1-063": "Sukumar Sen",
     };
     for (const [id, answer] of Object.entries(answers)) expect(english.get(id)!.canonicalAnswer, id).toBe(answer);
-    expect(Object.keys(POL_001_ADDED_TOPIC_SOURCE_IDS_V1)).toHaveLength(509);
+    expect(Object.keys(POL_001_ADDED_TOPIC_SOURCE_IDS_V1)).toHaveLength(562);
     for (const [id, sourceIds] of Object.entries(POL_001_ADDED_TOPIC_SOURCE_IDS_V1)) {
       expect(english.get(id)!.sourceIds, id).toEqual(sourceIds);
     }
