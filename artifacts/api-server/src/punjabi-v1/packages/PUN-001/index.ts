@@ -14,3 +14,4 @@ export * from "./checkpoints/CP013";
 export * from "./checkpoints/CP014";
 export * from "./checkpoints/CP015";
 export * from "./checkpoints/CP016";
+export * from "./checkpoints/CP017";

@@ -20,6 +20,7 @@ import { CP013_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP
 import { CP014_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP014";
 import { CP015_AUTHORITY_COUNT, CP015_BATCH_LIMITS, CP015_CAPACITY, CP015_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP015";
 import { CP016_AUTHORITY_COUNT, CP016_BATCH_LIMITS, CP016_CAPACITY, CP016_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP016";
+import { CP017_AUTHORITY_COUNT, CP017_BATCH_LIMITS, CP017_CAPACITY, CP017_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP017";
 import type {
   QuestionStudioEngineAdapter,
   QuestionStudioGenerationRequest,
@@ -62,6 +63,7 @@ const baseDefinitions: readonly CpDefinition[] = [
   { cpId: "PUN-001-CP014", families: CP014_FAMILIES as readonly PunjabiFamily[] },
   { cpId: "PUN-001-CP015", families: CP015_FAMILIES as readonly PunjabiFamily[] },
   { cpId: "PUN-001-CP016", families: CP016_FAMILIES as readonly PunjabiFamily[] },
+  { cpId: "PUN-001-CP017", families: CP017_FAMILIES as readonly PunjabiFamily[] },
 ];
 
 const cpDefinitions: readonly CpDefinition[] = baseDefinitions.map(cp=>({
@@ -77,7 +79,7 @@ const proverbs = getCP012BreadthReport();
 // Frozen totals for the checkpoints whose corpora have not changed since closure.
 const FIXED_AUTHORITIES = 3525;
 const FIXED_CAPACITY = 9755413432;
-const batchLimits = new Map<string, number>([...extraLimits, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS]);
+const batchLimits = new Map<string, number>([...extraLimits, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS]);
 const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
 // The chapter runtime generates review candidates. Only an approved version
 // receives the release permissions in admin-question-conversion.
@@ -153,7 +155,7 @@ type Selection = Readonly<{
 
 function parseSelector(value: string): Selection | null {
   if (value === PUN_001_QUESTION_STUDIO_PACKAGE_ID_V1) return {};
-  const match = value.match(/^PUN-001-CP(00[1-9]|01[0-6])(?:-(F\d{2}))?$/);
+  const match = value.match(/^PUN-001-CP(00[1-9]|01[0-7])(?:-(F\d{2}))?$/);
   if (!match) return null;
   return {
     cpId: `PUN-001-CP${match[1]}`,
@@ -244,7 +246,7 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
   subject: "Punjabi",
   topic: "Punjabi Grammar",
   subtopic: "Complete Chapter",
-  label: "Punjabi · Grammar · PUN-001 · CP001–CP016",
+  label: "Punjabi · Grammar · PUN-001 · CP001–CP017",
   enabled: true,
   cpIds: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
   supportedLanguages: ["pa"],
@@ -271,13 +273,13 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
     approvedCombinedContentTip: "b1c416e0463dd16c4e388864ba75877e0c727934",
     finalGapClosureMergeCommit: "b1c416e0463dd16c4e388864ba75877e0c727934",
     finalClosureDate: "2026-09-24",
-    chapterFreezeStatus: "CP001_016_EDITORIAL_REVIEW_PENDING",
+    chapterFreezeStatus: "CP001_017_EDITORIAL_REVIEW_PENDING",
     pendingEditorialCheckpoints: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
     atomicAuthorityCount: FIXED_AUTHORITIES + idioms.totalAtomicAuthorities + proverbs.totalAtomicAuthorities
-      + CP015_AUTHORITY_COUNT + CP016_AUTHORITY_COUNT + extraCapacity,
+      + CP015_AUTHORITY_COUNT + CP016_AUTHORITY_COUNT + CP017_AUTHORITY_COUNT + extraCapacity,
     questionFamilyCount: cpDefinitions.reduce((n, cp) => n + cp.families.length, 0),
     aggregateSemanticCapacity: FIXED_CAPACITY + idioms.totalSemanticCapacity + proverbs.totalSemanticCapacity
-      + CP015_CAPACITY + CP016_CAPACITY + CP001_ADDED_CAPACITY + extraCapacity,
+      + CP015_CAPACITY + CP016_CAPACITY + CP017_CAPACITY + CP001_ADDED_CAPACITY + extraCapacity,
     humanReviewApproved: false,
     chapterContentComplete: true,
     reviewOnly: false,
