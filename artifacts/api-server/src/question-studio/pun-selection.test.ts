@@ -37,3 +37,23 @@ test("concurrent and shuffled copies fail while different pairs remain eligible"
   assert.throws(() => checkPunBatch([], [q, shuffled]), { statusCode: 409 });
   checkPunBatch([key(q)], [{ ...q, options: ["E", "F", "G", "H"] }]);
 });
+
+test("CP015 respects difficulty, exclusions and small family limits",async()=>{
+  const canonicalProblemId="PUN-001-CP015";
+  for(const difficulty of ["Easy","Medium","Hard","Mixed"]){
+    const input={...request,canonicalProblemId,difficulty,count:50,seed:"cp015-language"};
+    const first=await adapter.generate(input);
+    assert.deepEqual(first,await adapter.generate(input));
+    const history=first.questions.map(key);
+    assert.equal(new Set(history).size,50);
+    assert(first.questions.every(q=>q.cpId===canonicalProblemId && q.manualApprovalRequired===true &&
+      (difficulty==="Mixed" || q.difficulty===difficulty)));
+    const second=await adapter.generate({...input,count:25,punExcludedKeys:history});
+    checkPunBatch(history,second.questions);
+  }
+  const small={...request,canonicalProblemId:canonicalProblemId+"-F23",difficulty:"Easy",count:4};
+  const batch=await adapter.generate(small);
+  assert.equal(new Set(batch.questions.map(key)).size,4);
+  await assert.rejects(adapter.generate({...small,count:5}),/No unused/);
+  await assert.rejects(adapter.generate({...small,count:1,punExcludedKeys:batch.questions.map(key)}),/No unused/);
+});

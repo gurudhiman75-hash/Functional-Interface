@@ -13,7 +13,7 @@ export const NUMBER_WORDS: readonly string[] = [
   "ਸੱਠ", "ਇਕਾਹਠ", "ਬਾਹਠ", "ਤਰੇਹਠ", "ਚੌਂਹਠ", "ਪੈਂਹਠ", "ਛਿਆਹਠ", "ਸਤਾਹਠ", "ਅਠਾਹਠ", "ਉਣ੍ਹੱਤਰ",
   "ਸੱਤਰ", "ਇਕਹੱਤਰ", "ਬਹੱਤਰ", "ਤਿਹੱਤਰ", "ਚੁਹੱਤਰ", "ਪੰਝੱਤਰ", "ਛਿਹੱਤਰ", "ਸਤੱਤਰ", "ਅਠੱਤਰ", "ਉਣਾਸੀ",
   "ਅੱਸੀ", "ਇਕਾਸੀ", "ਬਿਆਸੀ", "ਤਿਰਾਸੀ", "ਚੁਰਾਸੀ", "ਪਚਾਸੀ", "ਛਿਆਸੀ", "ਸਤਾਸੀ", "ਅਠਾਸੀ", "ਉਣਾਨਵੇਂ",
-  "ਨੱਬੇ", "ਇਕਾਨਵੇਂ", "ਬਾਨਵੇਂ", "ਤਿਰਾਨਵੇਂ", "ਚੁਰਾਨਵੇਂ", "ਪਚਾਨਵੇਂ", "ਛਿਆਨਵੇਂ", "ਸਤਾਨਵੇਂ", "ਅਠਾਨਵੇਂ", "ਨੜ੍ਹਿੰਨਵੇਂ",
+  "ਨੱਬੇ", "ਇਕਾਨਵੇਂ", "ਬਾਨਵੇਂ", "ਤਿਰਾਨਵੇਂ", "ਚੁਰਾਨਵੇਂ", "ਪਚਾਨਵੇਂ", "ਛਿਆਨਵੇਂ", "ਸਤਾਨਵੇਂ", "ਅਠਾਨਵੇਂ", "ਨੜਿੰਨਵੇਂ",
   "ਸੌ",
 ];
 
@@ -87,4 +87,5 @@ export const SPELLINGS: readonly SpellingAuthority[] = [
   { id: "CP015-SPL-PHA", askPa: "ਅੱਧ ਫ਼ਰਵਰੀ ਤੋਂ ਸ਼ੁਰੂ ਹੋਣ ਵਾਲੇ ਦੇਸੀ ਮਹੀਨੇ ਦੇ ਨਾਂ ਦਾ", correct: "ਫੱਗਣ", incorrect: ["ਫਗਣ", "ਫੱਗਨ", "ਫੱਘਣ"] },
 ];
 
-export const CP015_AUTHORITY_COUNT = 89 + 60 + DESI_MONTHS.length + SEASONS.length + SPELLINGS.length;
+export const CP015_AUTHORITY_COUNT = NUMBER_WORDS.length + 60 + DESI_MONTHS.length + SEASONS.length + SPELLINGS.length
+  + 36 + ORDINALS.length + 8 + 12 + 6 + 4 + 7 + 3 + 2;
