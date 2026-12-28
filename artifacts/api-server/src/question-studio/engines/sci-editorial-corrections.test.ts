@@ -62,6 +62,12 @@ for (const q of served.pa) {
 }
 assert.equal(applySciPunjabiVocabularyV1("ਆਮ ਤੌਰ ਤੇ ਘਰਸ਼ਣ ਘੱਟ ਹੁੰਦਾ ਹੈ"), "ਆਮ ਤੌਰ ਉੱਤੇ ਰਗੜ ਘੱਟ ਹੁੰਦੀ ਹੈ");
 
+// Light and Magnetism keep enough Hard questions for a normal batch.
+for (const cpId of ["SCI-CP-007", "SCI-CP-009"]) {
+  const hard = served.en.filter((q) => q.cpId === cpId && q.difficulty === "Hard");
+  assert.ok(hard.length >= 18, `${cpId}: ${hard.length} Hard questions`);
+}
+
 // One batch never repeats a fact, and the repeated-fact physics pairs stay a small part of it.
 for (const seed of ["a", "b", "c", "d"]) {
   const { questions } = await adapter.generate({ packageId: "SCI-001", canonicalProblemId: "SCI-CP-002", count: 20, seed });
