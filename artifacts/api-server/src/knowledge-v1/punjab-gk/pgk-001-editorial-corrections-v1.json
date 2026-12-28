@@ -5983,6 +5983,198 @@
    "explanation": "ਇਹ ਦਰਿਆ ਭਾਖੜਾ ਤੋਂ ਉੱਤਰ ਕੇ ਰੂਪਨਗਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਨੰਗਲ ਪਹੁੰਚਦਾ ਹੈ।"
   }
  },
+ "PGK-001-GAP-1019": {
+  "en": {
+   "stem": "For which field is NIPER at S.A.S. Nagar (Mohali) a national institute?",
+   "options": [
+    "Petroleum engineering",
+    "Pharmaceutical education and research",
+    "Primary education and research",
+    "Power engineering"
+   ],
+   "explanation": "NIPER Mohali was India's first national institute for pharmaceutical sciences."
+  },
+  "hi": {
+   "stem": "एस.ए.एस. नगर (मोहाली) का नाइपर किस क्षेत्र का राष्ट्रीय संस्थान है?",
+   "options": [
+    "पेट्रोलियम इंजीनियरिंग",
+    "औषधि शिक्षा और अनुसंधान",
+    "प्राथमिक शिक्षा और अनुसंधान",
+    "विद्युत इंजीनियरिंग"
+   ],
+   "explanation": "नाइपर मोहाली औषधि विज्ञान का भारत का पहला राष्ट्रीय संस्थान था।"
+  },
+  "pa": {
+   "stem": "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ (ਮੋਹਾਲੀ) ਦਾ ਨਾਈਪਰ ਕਿਸ ਖੇਤਰ ਦਾ ਕੌਮੀ ਸੰਸਥਾਨ ਹੈ?",
+   "options": [
+    "ਪੈਟਰੋਲੀਅਮ ਇੰਜੀਨੀਅਰਿੰਗ",
+    "ਦਵਾਈ ਵਿਗਿਆਨ ਦੀ ਸਿੱਖਿਆ ਅਤੇ ਖੋਜ",
+    "ਮੁੱਢਲੀ ਸਿੱਖਿਆ ਅਤੇ ਖੋਜ",
+    "ਬਿਜਲੀ ਇੰਜੀਨੀਅਰਿੰਗ"
+   ],
+   "explanation": "ਨਾਈਪਰ ਮੋਹਾਲੀ ਦਵਾਈ ਵਿਗਿਆਨ ਦਾ ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਕੌਮੀ ਸੰਸਥਾਨ ਸੀ।"
+  }
+ },
+ "PGK-001-GAP-1023": {
+  "en": {
+   "stem": "In which city does Punjab run the Maharaja Ranjit Singh Armed Forces Preparatory Institute?",
+   "options": [
+    "Kapurthala",
+    "Jalandhar",
+    "Ferozepur",
+    "S.A.S. Nagar (Mohali)"
+   ],
+   "explanation": "The State opened it in 2011 to train boys from Punjab for entry to the National Defence Academy."
+  },
+  "hi": {
+   "stem": "पंजाब महाराजा रणजीत सिंह सशस्त्र बल तैयारी संस्थान किस शहर में चलाता है?",
+   "options": [
+    "कपूरथला",
+    "जालंधर",
+    "फिरोजपुर",
+    "एस.ए.एस. नगर (मोहाली)"
+   ],
+   "explanation": "राज्य ने पंजाब के लड़कों को राष्ट्रीय रक्षा अकादमी में प्रवेश के लिए तैयार करने हेतु इसे 2011 में शुरू किया।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਹਥਿਆਰਬੰਦ ਫ਼ੌਜ ਤਿਆਰੀ ਸੰਸਥਾ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਚਲਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਕਪੂਰਥਲਾ",
+    "ਜਲੰਧਰ",
+    "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+    "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ (ਮੋਹਾਲੀ)"
+   ],
+   "explanation": "ਰਾਜ ਨੇ ਪੰਜਾਬ ਦੇ ਮੁੰਡਿਆਂ ਨੂੰ ਕੌਮੀ ਰੱਖਿਆ ਅਕਾਦਮੀ ਵਿੱਚ ਦਾਖ਼ਲੇ ਲਈ ਤਿਆਰ ਕਰਨ ਵਾਸਤੇ ਇਹ 2011 ਵਿੱਚ ਸ਼ੁਰੂ ਕੀਤੀ।"
+  }
+ },
+ "PGK-001-GAP-1082": {
+  "en": {
+   "stem": "Which wrestler from Amritsar district played Hanuman in the television serial Ramayan?",
+   "options": [
+    "Kartar Singh",
+    "Gama",
+    "Dara Singh",
+    "Praveen Kumar Sobti"
+   ],
+   "explanation": "Dara Singh of Dharmuchak village won the Commonwealth wrestling title in 1959 and sat in the Rajya Sabha from 2003."
+  },
+  "hi": {
+   "stem": "अमृतसर जिले के किस पहलवान ने टेलीविजन धारावाहिक 'रामायण' में हनुमान की भूमिका निभाई?",
+   "options": [
+    "करतार सिंह",
+    "गामा",
+    "दारा सिंह",
+    "प्रवीण कुमार सोबती"
+   ],
+   "explanation": "धरमूचक गाँव के दारा सिंह ने 1959 में राष्ट्रमंडल कुश्ती खिताब जीता और 2003 से राज्यसभा सदस्य रहे।"
+  },
+  "pa": {
+   "stem": "ਅੰਮ੍ਰਿਤਸਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਕਿਸ ਪਹਿਲਵਾਨ ਨੇ ਟੈਲੀਵਿਜ਼ਨ ਲੜੀਵਾਰ 'ਰਾਮਾਇਣ' ਵਿੱਚ ਹਨੂੰਮਾਨ ਦੀ ਭੂਮਿਕਾ ਨਿਭਾਈ?",
+   "options": [
+    "ਕਰਤਾਰ ਸਿੰਘ",
+    "ਗਾਮਾ",
+    "ਦਾਰਾ ਸਿੰਘ",
+    "ਪ੍ਰਵੀਨ ਕੁਮਾਰ ਸੋਬਤੀ"
+   ],
+   "explanation": "ਧਰਮੂਚੱਕ ਪਿੰਡ ਦੇ ਦਾਰਾ ਸਿੰਘ ਨੇ 1959 ਵਿੱਚ ਰਾਸ਼ਟਰਮੰਡਲ ਕੁਸ਼ਤੀ ਖ਼ਿਤਾਬ ਜਿੱਤਿਆ ਅਤੇ 2003 ਤੋਂ ਰਾਜ ਸਭਾ ਮੈਂਬਰ ਰਹੇ।"
+  }
+ },
+ "PGK-001-GAP-1083": {
+  "en": {
+   "stem": "Which Punjab city is famous for its papad and wadian?",
+   "options": [
+    "Bathinda",
+    "Amritsar",
+    "Pathankot",
+    "Rupnagar"
+   ],
+   "explanation": "Amritsar's wadian are sun-dried, spiced lentil dumplings that are cooked in curries."
+  },
+  "hi": {
+   "stem": "पंजाब का कौन-सा शहर अपने पापड़ और वड़ियों के लिए प्रसिद्ध है?",
+   "options": [
+    "बठिंडा",
+    "अमृतसर",
+    "पठानकोट",
+    "रूपनगर"
+   ],
+   "explanation": "अमृतसर की वड़ियाँ धूप में सुखाई गई मसालेदार दाल की टिकियाँ हैं, जिन्हें सब्जी में पकाया जाता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਸ਼ਹਿਰ ਆਪਣੇ ਪਾਪੜਾਂ ਅਤੇ ਵੜੀਆਂ ਲਈ ਮਸ਼ਹੂਰ ਹੈ?",
+   "options": [
+    "ਬਠਿੰਡਾ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਪਠਾਨਕੋਟ",
+    "ਰੂਪਨਗਰ"
+   ],
+   "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਦੀਆਂ ਵੜੀਆਂ ਧੁੱਪ ਵਿੱਚ ਸੁਕਾਈਆਂ ਮਸਾਲੇਦਾਰ ਦਾਲ ਦੀਆਂ ਟਿੱਕੀਆਂ ਹਨ, ਜੋ ਸਬਜ਼ੀ ਵਿੱਚ ਪਕਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+  }
+ },
+ "PGK-001-GAP-1096": {
+  "en": {
+   "stem": "Who wrote the Urdu novel Ek Chadar Maili Si, set in a village of Punjab?",
+   "options": [
+    "Krishan Chander",
+    "Rajinder Singh Bedi",
+    "Saadat Hasan Manto",
+    "Upendranath Ashk"
+   ],
+   "explanation": "Rajinder Singh Bedi won the Sahitya Akademi Award in Urdu for this novel in 1965."
+  },
+  "hi": {
+   "stem": "पंजाब के एक गाँव पर आधारित उर्दू उपन्यास 'एक चादर मैली सी' किसने लिखा?",
+   "options": [
+    "कृश्न चंदर",
+    "राजिंदर सिंह बेदी",
+    "सआदत हसन मंटो",
+    "उपेंद्रनाथ अश्क"
+   ],
+   "explanation": "राजिंदर सिंह बेदी को इस उपन्यास के लिए 1965 में उर्दू का साहित्य अकादमी पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਇੱਕ ਪਿੰਡ ਉੱਤੇ ਆਧਾਰਿਤ ਉਰਦੂ ਨਾਵਲ 'ਏਕ ਚਾਦਰ ਮੈਲੀ ਸੀ' ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਕ੍ਰਿਸ਼ਨ ਚੰਦਰ",
+    "ਰਾਜਿੰਦਰ ਸਿੰਘ ਬੇਦੀ",
+    "ਸਆਦਤ ਹਸਨ ਮੰਟੋ",
+    "ਉਪਿੰਦਰਨਾਥ ਅਸ਼ਕ"
+   ],
+   "explanation": "ਰਾਜਿੰਦਰ ਸਿੰਘ ਬੇਦੀ ਨੂੰ ਇਸ ਨਾਵਲ ਲਈ 1965 ਵਿੱਚ ਉਰਦੂ ਦਾ ਸਾਹਿਤ ਅਕਾਦਮੀ ਪੁਰਸਕਾਰ ਮਿਲਿਆ।"
+  }
+ },
+ "PGK-001-GAP-1109": {
+  "en": {
+   "stem": "Which set of red and white bangles does a Punjabi bride wear?",
+   "options": [
+    "Kara",
+    "Gajra",
+    "Chooda",
+    "Payal"
+   ],
+   "explanation": "The chooda is usually given by the bride's maternal uncle on the wedding day."
+  },
+  "hi": {
+   "stem": "पंजाबी दुल्हन लाल और सफेद चूड़ियों का कौन-सा सेट पहनती है?",
+   "options": [
+    "कड़ा",
+    "गजरा",
+    "चूड़ा",
+    "पायल"
+   ],
+   "explanation": "चूड़ा आमतौर पर विवाह के दिन दुल्हन के मामा की ओर से दिया जाता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬੀ ਲਾੜੀ ਲਾਲ ਅਤੇ ਚਿੱਟੀਆਂ ਚੂੜੀਆਂ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਪਹਿਨਦੀ ਹੈ?",
+   "options": [
+    "ਕੜਾ",
+    "ਗਜਰਾ",
+    "ਚੂੜਾ",
+    "ਪੰਜੇਬ"
+   ],
+   "explanation": "ਚੂੜਾ ਆਮ ਕਰਕੇ ਵਿਆਹ ਵਾਲੇ ਦਿਨ ਲਾੜੀ ਦੇ ਮਾਮੇ ਵੱਲੋਂ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
  "PGK-001-GAP-1135": {
   "en": {
    "stem": "What is 'kallar' land in the language of Punjab's farmers?",
@@ -6013,6 +6205,38 @@
     "ਫਲਦਾਰ ਰੁੱਖਾਂ ਵਾਲੀ ਜ਼ਮੀਨ"
    ],
    "explanation": "ਇਸ ਉੱਤੇ ਅਕਸਰ ਲੂਣ ਦੀ ਚਿੱਟੀ ਪਰਤ ਦਿਸਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-1156": {
+  "en": {
+   "stem": "Who designed the Khalsa College building at Amritsar?",
+   "options": [
+    "Sobha Singh",
+    "Moshe Safdie",
+    "Bhai Ram Singh",
+    "Edwin Lutyens"
+   ],
+   "explanation": "Bhai Ram Singh was a master craftsman and head of the Mayo School of Art in Lahore. He also designed the Durbar Room at Osborne House."
+  },
+  "hi": {
+   "stem": "अमृतसर के खालसा कॉलेज भवन का डिजाइन किसने बनाया?",
+   "options": [
+    "सोभा सिंह",
+    "मोशे सफदी",
+    "भाई राम सिंह",
+    "एडविन लुटियंस"
+   ],
+   "explanation": "भाई राम सिंह कुशल शिल्पकार और लाहौर के मेयो स्कूल ऑफ आर्ट के प्रमुख थे। उन्होंने ऑस्बॉर्न हाउस का दरबार कक्ष भी बनाया।"
+  },
+  "pa": {
+   "stem": "ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਖ਼ਾਲਸਾ ਕਾਲਜ ਦੀ ਇਮਾਰਤ ਦਾ ਨਕਸ਼ਾ ਕਿਸ ਨੇ ਬਣਾਇਆ?",
+   "options": [
+    "ਸੋਭਾ ਸਿੰਘ",
+    "ਮੋਸ਼ੇ ਸਫ਼ਦੀ",
+    "ਭਾਈ ਰਾਮ ਸਿੰਘ",
+    "ਐਡਵਿਨ ਲੁਟੀਅਨਜ਼"
+   ],
+   "explanation": "ਭਾਈ ਰਾਮ ਸਿੰਘ ਮਾਹਿਰ ਕਾਰੀਗਰ ਅਤੇ ਲਾਹੌਰ ਦੇ ਮੇਓ ਸਕੂਲ ਆਫ਼ ਆਰਟ ਦੇ ਮੁਖੀ ਸਨ। ਉਨ੍ਹਾਂ ਨੇ ਔਸਬੋਰਨ ਹਾਊਸ ਦਾ ਦਰਬਾਰ ਕਮਰਾ ਵੀ ਤਿਆਰ ਕੀਤਾ।"
   }
  },
  "PGK-001-GAP-1167": {
@@ -6109,6 +6333,134 @@
     "ਅੰਮ੍ਰਿਤਸਰ"
    ],
    "explanation": "ਇਹ ਟਰਮੀਨਲ ਹਲਵਾਰਾ ਦੇ ਹਵਾਈ ਫ਼ੌਜ ਸਟੇਸ਼ਨ ਦੇ ਨਾਲ ਬਣਿਆ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-1186": {
+  "en": {
+   "stem": "In which city is Punjabi Bhawan, the home of the Punjabi Sahit Akademi?",
+   "options": [
+    "Patiala",
+    "Ludhiana",
+    "Amritsar",
+    "Jalandhar"
+   ],
+   "explanation": "The Punjabi Sahit Akademi, set up in 1954 to promote Punjabi literature, works from Punjabi Bhawan in Ludhiana."
+  },
+  "hi": {
+   "stem": "पंजाबी साहित अकादमी का केंद्र 'पंजाबी भवन' किस शहर में है?",
+   "options": [
+    "पटियाला",
+    "लुधियाना",
+    "अमृतसर",
+    "जालंधर"
+   ],
+   "explanation": "पंजाबी साहित्य के प्रसार के लिए 1954 में बनी पंजाबी साहित अकादमी लुधियाना के पंजाबी भवन से काम करती है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬੀ ਸਾਹਿਤ ਅਕਾਦਮੀ ਦਾ ਕੇਂਦਰ 'ਪੰਜਾਬੀ ਭਵਨ' ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਪਟਿਆਲਾ",
+    "ਲੁਧਿਆਣਾ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਜਲੰਧਰ"
+   ],
+   "explanation": "ਪੰਜਾਬੀ ਸਾਹਿਤ ਦੇ ਪਸਾਰ ਲਈ 1954 ਵਿੱਚ ਬਣੀ ਪੰਜਾਬੀ ਸਾਹਿਤ ਅਕਾਦਮੀ ਲੁਧਿਆਣੇ ਦੇ ਪੰਜਾਬੀ ਭਵਨ ਤੋਂ ਕੰਮ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-1194": {
+  "en": {
+   "stem": "Where is a paranda worn in traditional Punjabi dress?",
+   "options": [
+    "On the wrist",
+    "Around the neck",
+    "In the hair",
+    "On the ankle"
+   ],
+   "explanation": "A paranda is a tasselled ornament of coloured threads woven into a woman's plait."
+  },
+  "hi": {
+   "stem": "पारंपरिक पंजाबी पहनावे में परांदा कहाँ पहना जाता है?",
+   "options": [
+    "कलाई पर",
+    "गले में",
+    "बालों में",
+    "टखने पर"
+   ],
+   "explanation": "परांदा रंगीन धागों का फुँदनेदार गहना है, जिसे महिलाएँ अपनी चोटी में गूँथती हैं।"
+  },
+  "pa": {
+   "stem": "ਰਵਾਇਤੀ ਪੰਜਾਬੀ ਪਹਿਰਾਵੇ ਵਿੱਚ ਪਰਾਂਦਾ ਕਿੱਥੇ ਪਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਗੁੱਟ ਉੱਤੇ",
+    "ਗਲ ਵਿੱਚ",
+    "ਵਾਲਾਂ ਵਿੱਚ",
+    "ਗਿੱਟੇ ਉੱਤੇ"
+   ],
+   "explanation": "ਪਰਾਂਦਾ ਰੰਗਦਾਰ ਧਾਗਿਆਂ ਦਾ ਫੁੰਮਣਾਂ ਵਾਲਾ ਗਹਿਣਾ ਹੈ, ਜੋ ਔਰਤਾਂ ਆਪਣੀ ਗੁੱਤ ਵਿੱਚ ਗੁੰਦਦੀਆਂ ਹਨ।"
+  }
+ },
+ "PGK-001-GAP-1198": {
+  "en": {
+   "stem": "What is a khes in a traditional Punjabi home?",
+   "options": [
+    "Copper water pot",
+    "Thick woven cotton bed cover",
+    "Low wooden stool",
+    "Clay grain store"
+   ],
+   "explanation": "A khes is woven in checks and geometric patterns on a handloom and is used as a bed cover or light wrap."
+  },
+  "hi": {
+   "stem": "पारंपरिक पंजाबी घर में 'खेस' क्या होता है?",
+   "options": [
+    "ताँबे का पानी का बर्तन",
+    "मोटी सूती बुनी हुई चादर",
+    "लकड़ी का नीचा पीढ़ा",
+    "मिट्टी का अन्न भंडार"
+   ],
+   "explanation": "खेस हथकरघे पर चारखाने और ज्यामितीय नमूनों में बुना जाता है और बिछाने या ओढ़ने के काम आता है।"
+  },
+  "pa": {
+   "stem": "ਰਵਾਇਤੀ ਪੰਜਾਬੀ ਘਰ ਵਿੱਚ 'ਖੇਸ' ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਤਾਂਬੇ ਦਾ ਪਾਣੀ ਵਾਲਾ ਭਾਂਡਾ",
+    "ਮੋਟੀ ਸੂਤੀ ਬੁਣੀ ਹੋਈ ਚਾਦਰ",
+    "ਲੱਕੜ ਦੀ ਨੀਵੀਂ ਪੀੜ੍ਹੀ",
+    "ਮਿੱਟੀ ਦਾ ਦਾਣਿਆਂ ਵਾਲਾ ਭੜੋਲਾ"
+   ],
+   "explanation": "ਖੇਸ ਖੱਡੀ ਉੱਤੇ ਡੱਬੀਦਾਰ ਅਤੇ ਜਿਓਮੈਟਰੀ ਵਾਲੇ ਨਮੂਨਿਆਂ ਵਿੱਚ ਬੁਣਿਆ ਜਾਂਦਾ ਹੈ ਅਤੇ ਵਿਛਾਉਣ ਜਾਂ ਉੱਤੇ ਲੈਣ ਦੇ ਕੰਮ ਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-1199": {
+  "en": {
+   "stem": "Which singer, famous for the song Kaali Teri Gut, often performed with Surinder Kaur?",
+   "options": [
+    "Kuldeep Manak",
+    "Alam Lohar",
+    "Asa Singh Mastana",
+    "Hans Raj Hans"
+   ],
+   "explanation": "Asa Singh Mastana was a leading voice of Punjabi folk songs on radio and received the Padma Shri in 1985."
+  },
+  "hi": {
+   "stem": "'काली तेरी गुत' गीत के लिए प्रसिद्ध कौन-से गायक प्रायः सुरिंदर कौर के साथ गाते थे?",
+   "options": [
+    "कुलदीप माणक",
+    "आलम लोहार",
+    "आसा सिंह मस्ताना",
+    "हंस राज हंस"
+   ],
+   "explanation": "आसा सिंह मस्ताना रेडियो पर पंजाबी लोकगीतों की प्रमुख आवाज थे और उन्हें 1985 में पद्म श्री मिला।"
+  },
+  "pa": {
+   "stem": "'ਕਾਲੀ ਤੇਰੀ ਗੁੱਤ' ਗੀਤ ਲਈ ਮਸ਼ਹੂਰ ਕਿਹੜੇ ਗਾਇਕ ਅਕਸਰ ਸੁਰਿੰਦਰ ਕੌਰ ਨਾਲ ਗਾਉਂਦੇ ਸਨ?",
+   "options": [
+    "ਕੁਲਦੀਪ ਮਾਣਕ",
+    "ਆਲਮ ਲੁਹਾਰ",
+    "ਆਸਾ ਸਿੰਘ ਮਸਤਾਨਾ",
+    "ਹੰਸ ਰਾਜ ਹੰਸ"
+   ],
+   "explanation": "ਆਸਾ ਸਿੰਘ ਮਸਤਾਨਾ ਰੇਡੀਓ ਉੱਤੇ ਪੰਜਾਬੀ ਲੋਕ ਗੀਤਾਂ ਦੀ ਮੋਹਰੀ ਆਵਾਜ਼ ਸਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ 1985 ਵਿੱਚ ਪਦਮ ਸ਼੍ਰੀ ਮਿਲਿਆ।"
   }
  },
  "PGK-001-GAP-1220": {
@@ -6367,6 +6719,38 @@
    "explanation": "ਅੰਗਰੇਜ਼ਾਂ ਨੇ 1920 ਵਿੱਚ ਇਸ ਕਿਤਾਬ ਉੱਤੇ ਰੋਕ ਲਾ ਦਿੱਤੀ।"
   }
  },
+ "PGK-001-GAP-1245": {
+  "en": {
+   "stem": "Who wrote the Punjabi poetry collection Saave Pattar?",
+   "options": [
+    "Pash",
+    "Shiv Kumar Batalvi",
+    "Dhani Ram Chatrik",
+    "Mohan Singh"
+   ],
+   "explanation": "Professor Mohan Singh published Saave Pattar (Green Leaves) in 1936. He later won the Sahitya Akademi Award for Wadda Vela."
+  },
+  "hi": {
+   "stem": "पंजाबी काव्य संग्रह 'सावे पत्तर' किसने लिखा?",
+   "options": [
+    "पाश",
+    "शिव कुमार बटालवी",
+    "धनी राम चात्रिक",
+    "मोहन सिंह"
+   ],
+   "explanation": "प्रोफेसर मोहन सिंह ने 'सावे पत्तर' (हरे पत्ते) 1936 में प्रकाशित किया। बाद में उन्हें 'वड्डा वेला' के लिए साहित्य अकादमी पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬੀ ਕਾਵਿ ਸੰਗ੍ਰਹਿ 'ਸਾਵੇ ਪੱਤਰ' ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਪਾਸ਼",
+    "ਸ਼ਿਵ ਕੁਮਾਰ ਬਟਾਲਵੀ",
+    "ਧਨੀ ਰਾਮ ਚਾਤ੍ਰਿਕ",
+    "ਮੋਹਨ ਸਿੰਘ"
+   ],
+   "explanation": "ਪ੍ਰੋਫ਼ੈਸਰ ਮੋਹਨ ਸਿੰਘ ਨੇ 'ਸਾਵੇ ਪੱਤਰ' 1936 ਵਿੱਚ ਛਪਵਾਇਆ। ਬਾਅਦ ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੂੰ 'ਵੱਡਾ ਵੇਲਾ' ਲਈ ਸਾਹਿਤ ਅਕਾਦਮੀ ਪੁਰਸਕਾਰ ਮਿਲਿਆ।"
+  }
+ },
  "PGK-001-GAP-1267": {
   "en": {
    "stem": "Which branch of Ranjit Singh's army did General Allard train?",
@@ -6431,6 +6815,102 @@
    "explanation": "ਪੁਰਾਣੇ ਤ੍ਰਿਗਰਤ ਰਾਜ ਵਿੱਚ ਜਲੰਧਰ ਅਤੇ ਕਾਂਗੜਾ ਦੇ ਇਲਾਕੇ ਸਨ।"
   }
  },
+ "PGK-001-GAP-1294": {
+  "en": {
+   "stem": "Which Punjabi writer is famous for travel books such as Mera Vilayati Safarnama?",
+   "options": [
+    "Nanak Singh",
+    "Dhani Ram Chatrik",
+    "Kulwant Singh Virk",
+    "Lal Singh Kamla Akali"
+   ],
+   "explanation": "Lal Singh Kamla Akali's account of his journey to England is an early classic of Punjabi travel writing."
+  },
+  "hi": {
+   "stem": "'मेरा विलायती सफरनामा' जैसी यात्रा पुस्तकों के लिए कौन-सा पंजाबी लेखक प्रसिद्ध है?",
+   "options": [
+    "नानक सिंह",
+    "धनी राम चात्रिक",
+    "कुलवंत सिंह विर्क",
+    "लाल सिंह कमला अकाली"
+   ],
+   "explanation": "लाल सिंह कमला अकाली का इंग्लैंड यात्रा का वर्णन पंजाबी यात्रा साहित्य की आरंभिक श्रेष्ठ रचना है।"
+  },
+  "pa": {
+   "stem": "'ਮੇਰਾ ਵਲਾਇਤੀ ਸਫ਼ਰਨਾਮਾ' ਵਰਗੀਆਂ ਸਫ਼ਰ ਦੀਆਂ ਪੁਸਤਕਾਂ ਲਈ ਕਿਹੜਾ ਪੰਜਾਬੀ ਲੇਖਕ ਮਸ਼ਹੂਰ ਹੈ?",
+   "options": [
+    "ਨਾਨਕ ਸਿੰਘ",
+    "ਧਨੀ ਰਾਮ ਚਾਤ੍ਰਿਕ",
+    "ਕੁਲਵੰਤ ਸਿੰਘ ਵਿਰਕ",
+    "ਲਾਲ ਸਿੰਘ ਕਮਲਾ ਅਕਾਲੀ"
+   ],
+   "explanation": "ਲਾਲ ਸਿੰਘ ਕਮਲਾ ਅਕਾਲੀ ਦਾ ਇੰਗਲੈਂਡ ਦਾ ਸਫ਼ਰਨਾਮਾ ਪੰਜਾਬੀ ਸਫ਼ਰਨਾਮਾ ਸਾਹਿਤ ਦੀ ਮੁੱਢਲੀ ਉੱਤਮ ਰਚਨਾ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-1296": {
+  "en": {
+   "stem": "Which Punjabi playwright won the Sahitya Akademi Award for Ishq Baajh Namaaz Da Hajj Nahi?",
+   "options": [
+    "Balwant Gargi",
+    "Gursharan Singh",
+    "Ajmer Singh Aulakh",
+    "Charan Das Sidhu"
+   ],
+   "explanation": "Ajmer Singh Aulakh of Mansa won the Punjabi award in 2006 for this collection of plays."
+  },
+  "hi": {
+   "stem": "'इश्क बाझ नमाज दा हज नाहीं' के लिए किस पंजाबी नाटककार को साहित्य अकादमी पुरस्कार मिला?",
+   "options": [
+    "बलवंत गार्गी",
+    "गुरशरण सिंह",
+    "अजमेर सिंह औलख",
+    "चरण दास सिद्धू"
+   ],
+   "explanation": "मानसा के अजमेर सिंह औलख को इस नाटक संग्रह के लिए 2006 में पंजाबी का पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "'ਇਸ਼ਕ ਬਾਝ ਨਮਾਜ਼ ਦਾ ਹੱਜ ਨਾਹੀਂ' ਲਈ ਕਿਸ ਪੰਜਾਬੀ ਨਾਟਕਕਾਰ ਨੂੰ ਸਾਹਿਤ ਅਕਾਦਮੀ ਪੁਰਸਕਾਰ ਮਿਲਿਆ?",
+   "options": [
+    "ਬਲਵੰਤ ਗਾਰਗੀ",
+    "ਗੁਰਸ਼ਰਨ ਸਿੰਘ",
+    "ਅਜਮੇਰ ਸਿੰਘ ਔਲਖ",
+    "ਚਰਨ ਦਾਸ ਸਿੱਧੂ"
+   ],
+   "explanation": "ਮਾਨਸਾ ਦੇ ਅਜਮੇਰ ਸਿੰਘ ਔਲਖ ਨੂੰ ਇਸ ਨਾਟਕ ਸੰਗ੍ਰਹਿ ਲਈ 2006 ਵਿੱਚ ਪੰਜਾਬੀ ਦਾ ਪੁਰਸਕਾਰ ਮਿਲਿਆ।"
+  }
+ },
+ "PGK-001-GAP-1298": {
+  "en": {
+   "stem": "On which date is the Shaheedi Mela held at Hussainiwala every year?",
+   "options": [
+    "23 March",
+    "13 April",
+    "31 July",
+    "28 September"
+   ],
+   "explanation": "It marks the martyrdom of Bhagat Singh, Rajguru and Sukhdev in 1931. They were cremated near the Sutlej at Hussainiwala."
+  },
+  "hi": {
+   "stem": "हुसैनीवाला में शहीदी मेला हर साल किस तारीख को लगता है?",
+   "options": [
+    "23 मार्च",
+    "13 अप्रैल",
+    "31 जुलाई",
+    "28 सितंबर"
+   ],
+   "explanation": "यह 1931 में भगत सिंह, राजगुरु और सुखदेव की शहादत की याद में होता है। उनका अंतिम संस्कार हुसैनीवाला में सतलुज के निकट हुआ था।"
+  },
+  "pa": {
+   "stem": "ਹੁਸੈਨੀਵਾਲਾ ਵਿੱਚ ਸ਼ਹੀਦੀ ਮੇਲਾ ਹਰ ਸਾਲ ਕਿਸ ਤਾਰੀਖ਼ ਨੂੰ ਲੱਗਦਾ ਹੈ?",
+   "options": [
+    "23 ਮਾਰਚ",
+    "13 ਅਪਰੈਲ",
+    "31 ਜੁਲਾਈ",
+    "28 ਸਤੰਬਰ"
+   ],
+   "explanation": "ਇਹ 1931 ਵਿੱਚ ਭਗਤ ਸਿੰਘ, ਰਾਜਗੁਰੂ ਅਤੇ ਸੁਖਦੇਵ ਦੀ ਸ਼ਹਾਦਤ ਦੀ ਯਾਦ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ਉਨ੍ਹਾਂ ਦਾ ਸਸਕਾਰ ਹੁਸੈਨੀਵਾਲਾ ਵਿੱਚ ਸਤਲੁਜ ਦੇ ਨੇੜੇ ਹੋਇਆ ਸੀ।"
+  }
+ },
  "PGK-001-GAP-1311": {
   "en": {
    "stem": "About how old was Duleep Singh when he became Maharaja in 1843?",
@@ -6463,6 +6943,102 @@
    "explanation": "ਉਨ੍ਹਾਂ ਦੀ ਮਾਤਾ ਰਾਣੀ ਜਿੰਦਾਂ ਨੇ ਉਨ੍ਹਾਂ ਵੱਲੋਂ ਰਾਜ ਚਲਾਇਆ।"
   }
  },
+ "PGK-001-GAP-1322": {
+  "en": {
+   "stem": "What is a manja in a traditional Punjabi home?",
+   "options": [
+    "Cooking stove",
+    "Hand mill",
+    "Woven string cot",
+    "Water pitcher"
+   ],
+   "explanation": "A manja has a wooden frame woven with cotton, jute or munj string. The smaller one is called a manji."
+  },
+  "hi": {
+   "stem": "पारंपरिक पंजाबी घर में 'मंजा' क्या होता है?",
+   "options": [
+    "खाना पकाने का चूल्हा",
+    "हाथ की चक्की",
+    "रस्सी से बुनी चारपाई",
+    "पानी का घड़ा"
+   ],
+   "explanation": "मंजे में लकड़ी के ढाँचे पर सूत, जूट या मूँज की रस्सी बुनी जाती है। छोटे मंजे को मंजी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਰਵਾਇਤੀ ਪੰਜਾਬੀ ਘਰ ਵਿੱਚ 'ਮੰਜਾ' ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਰੋਟੀ ਪਕਾਉਣ ਵਾਲਾ ਚੁੱਲ੍ਹਾ",
+    "ਹੱਥ ਨਾਲ ਚੱਲਣ ਵਾਲੀ ਚੱਕੀ",
+    "ਵਾਣ ਦੀ ਬੁਣੀ ਚਾਰਪਾਈ",
+    "ਪਾਣੀ ਵਾਲਾ ਘੜਾ"
+   ],
+   "explanation": "ਮੰਜੇ ਵਿੱਚ ਲੱਕੜ ਦੇ ਢਾਂਚੇ ਉੱਤੇ ਸੂਤ, ਪਟਸਨ ਜਾਂ ਮੁੰਜ ਦਾ ਵਾਣ ਬੁਣਿਆ ਜਾਂਦਾ ਹੈ। ਛੋਟੇ ਮੰਜੇ ਨੂੰ ਮੰਜੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "PGK-001-GAP-1328": {
+  "en": {
+   "stem": "In which city is the Thapar Institute of Engineering and Technology?",
+   "options": [
+    "Ludhiana",
+    "Bathinda",
+    "Phagwara",
+    "Patiala"
+   ],
+   "explanation": "It was founded in 1956 with the support of the industrialist Karam Chand Thapar."
+  },
+  "hi": {
+   "stem": "थापर इंजीनियरिंग एवं प्रौद्योगिकी संस्थान किस शहर में है?",
+   "options": [
+    "लुधियाना",
+    "बठिंडा",
+    "फगवाड़ा",
+    "पटियाला"
+   ],
+   "explanation": "इसकी स्थापना 1956 में उद्योगपति करम चंद थापर के सहयोग से हुई।"
+  },
+  "pa": {
+   "stem": "ਥਾਪਰ ਇੰਜੀਨੀਅਰਿੰਗ ਅਤੇ ਤਕਨਾਲੋਜੀ ਸੰਸਥਾਨ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਲੁਧਿਆਣਾ",
+    "ਬਠਿੰਡਾ",
+    "ਫਗਵਾੜਾ",
+    "ਪਟਿਆਲਾ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ 1956 ਵਿੱਚ ਉਦਯੋਗਪਤੀ ਕਰਮ ਚੰਦ ਥਾਪਰ ਦੇ ਸਹਿਯੋਗ ਨਾਲ ਕਾਇਮ ਕੀਤਾ ਗਿਆ।"
+  }
+ },
+ "PGK-001-GAP-1329": {
+  "en": {
+   "stem": "After which former Prime Minister is Punjab Technical University at Kapurthala named?",
+   "options": [
+    "I. K. Gujral",
+    "Manmohan Singh",
+    "Gulzarilal Nanda",
+    "Rajiv Gandhi"
+   ],
+   "explanation": "The university was renamed after Inder Kumar Gujral, who once represented Jalandhar in the Lok Sabha."
+  },
+  "hi": {
+   "stem": "कपूरथला की पंजाब तकनीकी विश्वविद्यालय का नाम किस पूर्व प्रधानमंत्री पर है?",
+   "options": [
+    "आई. के. गुजराल",
+    "मनमोहन सिंह",
+    "गुलजारीलाल नंदा",
+    "राजीव गांधी"
+   ],
+   "explanation": "इस विश्वविद्यालय का नाम इंदर कुमार गुजराल पर रखा गया, जो कभी लोकसभा में जालंधर के प्रतिनिधि थे।"
+  },
+  "pa": {
+   "stem": "ਕਪੂਰਥਲੇ ਦੀ ਪੰਜਾਬ ਤਕਨੀਕੀ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਨਾਂ ਕਿਸ ਸਾਬਕਾ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਉੱਤੇ ਹੈ?",
+   "options": [
+    "ਆਈ. ਕੇ. ਗੁਜਰਾਲ",
+    "ਮਨਮੋਹਨ ਸਿੰਘ",
+    "ਗੁਲਜ਼ਾਰੀ ਲਾਲ ਨੰਦਾ",
+    "ਰਾਜੀਵ ਗਾਂਧੀ"
+   ],
+   "explanation": "ਇਸ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਨਾਂ ਇੰਦਰ ਕੁਮਾਰ ਗੁਜਰਾਲ ਉੱਤੇ ਰੱਖਿਆ ਗਿਆ, ਜੋ ਕਦੇ ਲੋਕ ਸਭਾ ਵਿੱਚ ਜਲੰਧਰ ਦੇ ਨੁਮਾਇੰਦੇ ਸਨ।"
+  }
+ },
  "PGK-001-GAP-1336": {
   "en": {
    "stem": "Which old royal city of Punjab is known for its trade in Punjabi juttis?",
@@ -6493,6 +7069,38 @@
     "ਮੋਗਾ"
    ],
    "explanation": "ਪਟਿਆਲਾ ਆਪਣੇ ਪਰਾਂਦੇ ਅਤੇ ਸਲਵਾਰ ਲਈ ਵੀ ਮਸ਼ਹੂਰ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-145": {
+  "en": {
+   "stem": "Which general of Ranjit Singh turned the sarai at Phillaur into a fort?",
+   "options": [
+    "Diwan Mohkam Chand",
+    "Hari Singh Nalwa",
+    "Akali Phula Singh",
+    "Zorawar Singh"
+   ],
+   "explanation": "The fort was built after the Treaty of Amritsar of 1809 to guard the Sutlej frontier. It now houses the Punjab Police Academy."
+  },
+  "hi": {
+   "stem": "रणजीत सिंह के किस सेनापति ने फिल्लौर की सराय को किले में बदला?",
+   "options": [
+    "दीवान मोहकम चंद",
+    "हरि सिंह नलवा",
+    "अकाली फूला सिंह",
+    "जोरावर सिंह"
+   ],
+   "explanation": "1809 की अमृतसर संधि के बाद सतलुज सीमा की रक्षा के लिए यह किला बना। अब इसमें पंजाब पुलिस अकादमी है।"
+  },
+  "pa": {
+   "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਕਿਸ ਜਰਨੈਲ ਨੇ ਫਿਲੌਰ ਦੀ ਸਰਾਂ ਨੂੰ ਕਿਲ੍ਹੇ ਵਿੱਚ ਬਦਲਿਆ?",
+   "options": [
+    "ਦੀਵਾਨ ਮੋਹਕਮ ਚੰਦ",
+    "ਹਰੀ ਸਿੰਘ ਨਲੂਆ",
+    "ਅਕਾਲੀ ਫੂਲਾ ਸਿੰਘ",
+    "ਜ਼ੋਰਾਵਰ ਸਿੰਘ"
+   ],
+   "explanation": "1809 ਦੀ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ ਤੋਂ ਬਾਅਦ ਸਤਲੁਜ ਸਰਹੱਦ ਦੀ ਰਾਖੀ ਲਈ ਇਹ ਕਿਲ੍ਹਾ ਬਣਿਆ। ਹੁਣ ਇਸ ਵਿੱਚ ਪੰਜਾਬ ਪੁਲਿਸ ਅਕਾਦਮੀ ਹੈ।"
   }
  },
  "PGK-001-GAP-332": {
@@ -7485,6 +8093,3398 @@
     "ਤੁਕਾਰਾਮ ਜੀ"
    ],
    "explanation": "ਇਹ ਰਵਿਦਾਸੀਆ ਭਾਈਚਾਰੇ ਦਾ ਮੁੱਖ ਕੇਂਦਰ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-126-R06": {
+  "en": {
+   "stem": "Which Article deals with abolishing a State's Legislative Council, as happened in Punjab?",
+   "options": [
+    "Article 169",
+    "Article 171",
+    "Article 174",
+    "Article 356"
+   ],
+   "explanation": "Parliament can abolish or create a Legislative Council by law under Article 169 after the State Assembly passes a resolution by a special majority."
+  },
+  "hi": {
+   "stem": "किसी राज्य की विधान परिषद समाप्त करने का प्रावधान, जैसा पंजाब में हुआ, किस अनुच्छेद में है?",
+   "options": [
+    "अनुच्छेद 169",
+    "अनुच्छेद 171",
+    "अनुच्छेद 174",
+    "अनुच्छेद 356"
+   ],
+   "explanation": "विधानसभा के विशेष बहुमत से प्रस्ताव पारित करने पर संसद अनुच्छेद 169 के तहत कानून बनाकर विधान परिषद समाप्त या गठित कर सकती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਰਾਜ ਦੀ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਖ਼ਤਮ ਕਰਨ ਦੀ ਵਿਵਸਥਾ, ਜਿਵੇਂ ਪੰਜਾਬ ਵਿੱਚ ਹੋਇਆ, ਕਿਸ ਧਾਰਾ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਧਾਰਾ 169",
+    "ਧਾਰਾ 171",
+    "ਧਾਰਾ 174",
+    "ਧਾਰਾ 356"
+   ],
+   "explanation": "ਵਿਧਾਨ ਸਭਾ ਵੱਲੋਂ ਵਿਸ਼ੇਸ਼ ਬਹੁਮਤ ਨਾਲ ਮਤਾ ਪਾਸ ਕਰਨ ਉੱਤੇ ਸੰਸਦ ਧਾਰਾ 169 ਅਧੀਨ ਕਾਨੂੰਨ ਬਣਾ ਕੇ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਖ਼ਤਮ ਜਾਂ ਕਾਇਮ ਕਰ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-128-R06": {
+  "en": {
+   "stem": "How many members form the quorum for a sitting of the Punjab Legislative Assembly?",
+   "options": [
+    "One-third of the total members",
+    "One-fourth of the total members",
+    "One-half of the total members",
+    "One-tenth of the total members"
+   ],
+   "explanation": "Under Article 189, the quorum is ten members or one-tenth of the total membership, whichever is greater."
+  },
+  "hi": {
+   "stem": "पंजाब विधानसभा की बैठक के लिए गणपूर्ति कितने सदस्यों से होती है?",
+   "options": [
+    "कुल सदस्यों का एक-तिहाई भाग",
+    "कुल सदस्यों का एक-चौथाई भाग",
+    "कुल सदस्यों का आधा भाग",
+    "कुल सदस्यों का दसवाँ भाग"
+   ],
+   "explanation": "अनुच्छेद 189 के अनुसार गणपूर्ति दस सदस्य या कुल सदस्यों का दसवाँ भाग है, इनमें जो भी अधिक हो।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦੀ ਬੈਠਕ ਲਈ ਕੋਰਮ ਕਿੰਨੇ ਮੈਂਬਰਾਂ ਨਾਲ ਪੂਰਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਕੁੱਲ ਮੈਂਬਰਾਂ ਦਾ ਤੀਜਾ ਹਿੱਸਾ",
+    "ਕੁੱਲ ਮੈਂਬਰਾਂ ਦਾ ਚੌਥਾ ਹਿੱਸਾ",
+    "ਕੁੱਲ ਮੈਂਬਰਾਂ ਦਾ ਅੱਧਾ ਹਿੱਸਾ",
+    "ਕੁੱਲ ਮੈਂਬਰਾਂ ਦਾ ਦਸਵਾਂ ਹਿੱਸਾ"
+   ],
+   "explanation": "ਧਾਰਾ 189 ਅਨੁਸਾਰ ਕੋਰਮ ਦਸ ਮੈਂਬਰ ਜਾਂ ਕੁੱਲ ਮੈਂਬਰਾਂ ਦਾ ਦਸਵਾਂ ਹਿੱਸਾ ਹੈ, ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਜੋ ਵੀ ਵੱਧ ਹੋਵੇ।"
+  }
+ },
+ "PGK-001-QL-129-R05": {
+  "en": {
+   "stem": "Who elects Punjab's members of the Rajya Sabha?",
+   "options": [
+    "Voters of Punjab directly",
+    "Elected members of the Punjab Assembly",
+    "Members of Zila Parishads",
+    "Lok Sabha members from Punjab"
+   ],
+   "explanation": "The elected MLAs choose Rajya Sabha members by proportional representation through the single transferable vote."
+  },
+  "hi": {
+   "stem": "पंजाब के राज्यसभा सदस्यों का चुनाव कौन करता है?",
+   "options": [
+    "पंजाब के मतदाता सीधे",
+    "पंजाब विधानसभा के निर्वाचित सदस्य",
+    "जिला परिषदों के सदस्य",
+    "पंजाब के लोकसभा सदस्य"
+   ],
+   "explanation": "निर्वाचित विधायक एकल संक्रमणीय मत द्वारा आनुपातिक प्रतिनिधित्व से राज्यसभा सदस्य चुनते हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਰਾਜ ਸਭਾ ਮੈਂਬਰਾਂ ਦੀ ਚੋਣ ਕੌਣ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਪੰਜਾਬ ਦੇ ਵੋਟਰ ਸਿੱਧੇ",
+    "ਪੰਜਾਬ ਵਿਧਾਨ ਸਭਾ ਦੇ ਚੁਣੇ ਹੋਏ ਮੈਂਬਰ",
+    "ਜ਼ਿਲ੍ਹਾ ਪਰਿਸ਼ਦਾਂ ਦੇ ਮੈਂਬਰ",
+    "ਪੰਜਾਬ ਦੇ ਲੋਕ ਸਭਾ ਮੈਂਬਰ"
+   ],
+   "explanation": "ਚੁਣੇ ਹੋਏ ਵਿਧਾਇਕ ਇਕਹਿਰੀ ਤਬਦੀਲਯੋਗ ਵੋਟ ਰਾਹੀਂ ਅਨੁਪਾਤਕ ਨੁਮਾਇੰਦਗੀ ਨਾਲ ਰਾਜ ਸਭਾ ਮੈਂਬਰ ਚੁਣਦੇ ਹਨ।"
+  }
+ },
+ "PGK-001-QL-129-R06": {
+  "en": {
+   "stem": "Which of these Lok Sabha seats in Punjab is reserved for Scheduled Castes?",
+   "options": [
+    "Bathinda",
+    "Sangrur",
+    "Faridkot",
+    "Patiala"
+   ],
+   "explanation": "Four of Punjab's 13 seats are reserved for Scheduled Castes: Faridkot, Fatehgarh Sahib, Hoshiarpur and Jalandhar."
+  },
+  "hi": {
+   "stem": "पंजाब की इनमें से कौन-सी लोकसभा सीट अनुसूचित जातियों के लिए आरक्षित है?",
+   "options": [
+    "बठिंडा",
+    "संगरूर",
+    "फरीदकोट",
+    "पटियाला"
+   ],
+   "explanation": "पंजाब की 13 में से चार सीटें अनुसूचित जातियों के लिए आरक्षित हैं: फरीदकोट, फतेहगढ़ साहिब, होशियारपुर और जालंधर।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੀ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਲੋਕ ਸਭਾ ਸੀਟ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਲਈ ਰਾਖਵੀਂ ਹੈ?",
+   "options": [
+    "ਬਠਿੰਡਾ",
+    "ਸੰਗਰੂਰ",
+    "ਫ਼ਰੀਦਕੋਟ",
+    "ਪਟਿਆਲਾ"
+   ],
+   "explanation": "ਪੰਜਾਬ ਦੀਆਂ 13 ਵਿੱਚੋਂ ਚਾਰ ਸੀਟਾਂ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਲਈ ਰਾਖਵੀਆਂ ਹਨ: ਫ਼ਰੀਦਕੋਟ, ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ, ਹੁਸ਼ਿਆਰਪੁਰ ਅਤੇ ਜਲੰਧਰ।"
+  }
+ },
+ "PGK-001-QL-130-R05": {
+  "en": {
+   "stem": "Under which Article can the Punjab and Haryana High Court issue writs?",
+   "options": [
+    "Article 32",
+    "Article 214",
+    "Article 226",
+    "Article 324"
+   ],
+   "explanation": "High Courts issue writs under Article 226. The Supreme Court does so under Article 32."
+  },
+  "hi": {
+   "stem": "पंजाब एवं हरियाणा उच्च न्यायालय किस अनुच्छेद के तहत रिट जारी कर सकता है?",
+   "options": [
+    "अनुच्छेद 32",
+    "अनुच्छेद 214",
+    "अनुच्छेद 226",
+    "अनुच्छेद 324"
+   ],
+   "explanation": "उच्च न्यायालय अनुच्छेद 226 के तहत रिट जारी करते हैं। सर्वोच्च न्यायालय अनुच्छेद 32 के तहत ऐसा करता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਹਾਈ ਕੋਰਟ ਕਿਸ ਧਾਰਾ ਅਧੀਨ ਰਿੱਟ ਜਾਰੀ ਕਰ ਸਕਦੀ ਹੈ?",
+   "options": [
+    "ਧਾਰਾ 32",
+    "ਧਾਰਾ 214",
+    "ਧਾਰਾ 226",
+    "ਧਾਰਾ 324"
+   ],
+   "explanation": "ਹਾਈ ਕੋਰਟਾਂ ਧਾਰਾ 226 ਅਧੀਨ ਰਿੱਟਾਂ ਜਾਰੀ ਕਰਦੀਆਂ ਹਨ। ਸੁਪਰੀਮ ਕੋਰਟ ਧਾਰਾ 32 ਅਧੀਨ ਅਜਿਹਾ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-130-R06": {
+  "en": {
+   "stem": "Which law set up a common High Court for Punjab and Haryana?",
+   "options": [
+    "High Courts Act, 1861",
+    "Punjab Reorganisation Act, 1966",
+    "States Reorganisation Act, 1956",
+    "Punjab Courts Act, 1918"
+   ],
+   "explanation": "The 1966 Act created the common High Court when Haryana became a separate State on 1 November 1966."
+  },
+  "hi": {
+   "stem": "पंजाब और हरियाणा के लिए साझा उच्च न्यायालय किस कानून से बना?",
+   "options": [
+    "उच्च न्यायालय अधिनियम, 1861",
+    "पंजाब पुनर्गठन अधिनियम, 1966",
+    "राज्य पुनर्गठन अधिनियम, 1956",
+    "पंजाब न्यायालय अधिनियम, 1918"
+   ],
+   "explanation": "1 नवंबर 1966 को हरियाणा के अलग राज्य बनने पर 1966 के अधिनियम ने साझा उच्च न्यायालय बनाया।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਅਤੇ ਹਰਿਆਣਾ ਲਈ ਸਾਂਝੀ ਹਾਈ ਕੋਰਟ ਕਿਸ ਕਾਨੂੰਨ ਨਾਲ ਬਣੀ?",
+   "options": [
+    "ਹਾਈ ਕੋਰਟ ਐਕਟ, 1861",
+    "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਐਕਟ, 1966",
+    "ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ, 1956",
+    "ਪੰਜਾਬ ਅਦਾਲਤਾਂ ਐਕਟ, 1918"
+   ],
+   "explanation": "1 ਨਵੰਬਰ 1966 ਨੂੰ ਹਰਿਆਣਾ ਦੇ ਵੱਖਰਾ ਰਾਜ ਬਣਨ ਉੱਤੇ 1966 ਦੇ ਐਕਟ ਨੇ ਸਾਂਝੀ ਹਾਈ ਕੋਰਟ ਬਣਾਈ।"
+  }
+ },
+ "PGK-001-QL-132-R05": {
+  "en": {
+   "stem": "What share of Panchayat seats is reserved for women in Punjab?",
+   "options": [
+    "50 per cent",
+    "25 per cent",
+    "33 per cent",
+    "40 per cent"
+   ],
+   "explanation": "Punjab raised the share from one-third to one-half in 2017 for both Panchayats and urban local bodies."
+  },
+  "hi": {
+   "stem": "पंजाब में पंचायतों की कितनी सीटें महिलाओं के लिए आरक्षित हैं?",
+   "options": [
+    "50 प्रतिशत",
+    "25 प्रतिशत",
+    "33 प्रतिशत",
+    "40 प्रतिशत"
+   ],
+   "explanation": "पंजाब ने 2017 में पंचायतों और शहरी निकायों दोनों में यह हिस्सा एक-तिहाई से बढ़ाकर आधा कर दिया।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਪੰਚਾਇਤਾਂ ਦੀਆਂ ਕਿੰਨੀਆਂ ਸੀਟਾਂ ਔਰਤਾਂ ਲਈ ਰਾਖਵੀਆਂ ਹਨ?",
+   "options": [
+    "50 ਫ਼ੀਸਦੀ",
+    "25 ਫ਼ੀਸਦੀ",
+    "33 ਫ਼ੀਸਦੀ",
+    "40 ਫ਼ੀਸਦੀ"
+   ],
+   "explanation": "ਪੰਜਾਬ ਨੇ 2017 ਵਿੱਚ ਪੰਚਾਇਤਾਂ ਅਤੇ ਸ਼ਹਿਰੀ ਸੰਸਥਾਵਾਂ ਦੋਵਾਂ ਵਿੱਚ ਇਹ ਹਿੱਸਾ ਤੀਜੇ ਹਿੱਸੇ ਤੋਂ ਵਧਾ ਕੇ ਅੱਧਾ ਕਰ ਦਿੱਤਾ।"
+  }
+ },
+ "PGK-001-QL-132-R06": {
+  "en": {
+   "stem": "In which city is the head office of the Punjab Public Service Commission?",
+   "options": [
+    "Chandigarh",
+    "Ludhiana",
+    "S.A.S. Nagar",
+    "Patiala"
+   ],
+   "explanation": "The Commission, which recruits for State civil services, works from Baradari Gardens in Patiala."
+  },
+  "hi": {
+   "stem": "पंजाब लोक सेवा आयोग का मुख्यालय किस शहर में है?",
+   "options": [
+    "चंडीगढ़",
+    "लुधियाना",
+    "एस.ए.एस. नगर",
+    "पटियाला"
+   ],
+   "explanation": "राज्य की सिविल सेवाओं में भर्ती करने वाला यह आयोग पटियाला के बारादरी गार्डन से काम करता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਲੋਕ ਸੇਵਾ ਕਮਿਸ਼ਨ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਚੰਡੀਗੜ੍ਹ",
+    "ਲੁਧਿਆਣਾ",
+    "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ",
+    "ਪਟਿਆਲਾ"
+   ],
+   "explanation": "ਰਾਜ ਦੀਆਂ ਸਿਵਲ ਸੇਵਾਵਾਂ ਲਈ ਭਰਤੀ ਕਰਨ ਵਾਲਾ ਇਹ ਕਮਿਸ਼ਨ ਪਟਿਆਲੇ ਦੇ ਬਾਰਾਂਦਰੀ ਬਾਗ਼ ਤੋਂ ਕੰਮ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-133-R06": {
+  "en": {
+   "stem": "About what share of India's population lived in Punjab in Census 2011?",
+   "options": [
+    "2.3 per cent",
+    "1.3 per cent",
+    "3.9 per cent",
+    "5.1 per cent"
+   ],
+   "explanation": "Punjab had about 2.77 crore of India's 121 crore people in 2011, while its area is about 1.5 per cent of the country."
+  },
+  "hi": {
+   "stem": "जनगणना 2011 में भारत की लगभग कितनी जनसंख्या पंजाब में थी?",
+   "options": [
+    "2.3 प्रतिशत",
+    "1.3 प्रतिशत",
+    "3.9 प्रतिशत",
+    "5.1 प्रतिशत"
+   ],
+   "explanation": "2011 में भारत के 121 करोड़ लोगों में से लगभग 2.77 करोड़ पंजाब में थे, जबकि इसका क्षेत्रफल देश का लगभग 1.5 प्रतिशत है।"
+  },
+  "pa": {
+   "stem": "ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਭਾਰਤ ਦੀ ਲਗਭਗ ਕਿੰਨੀ ਅਬਾਦੀ ਪੰਜਾਬ ਵਿੱਚ ਸੀ?",
+   "options": [
+    "2.3 ਫ਼ੀਸਦੀ",
+    "1.3 ਫ਼ੀਸਦੀ",
+    "3.9 ਫ਼ੀਸਦੀ",
+    "5.1 ਫ਼ੀਸਦੀ"
+   ],
+   "explanation": "2011 ਵਿੱਚ ਭਾਰਤ ਦੇ 121 ਕਰੋੜ ਲੋਕਾਂ ਵਿੱਚੋਂ ਲਗਭਗ 2.77 ਕਰੋੜ ਪੰਜਾਬ ਵਿੱਚ ਸਨ, ਜਦਕਿ ਇਸ ਦਾ ਖੇਤਰਫਲ ਦੇਸ਼ ਦਾ ਲਗਭਗ 1.5 ਫ਼ੀਸਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-134-R05": {
+  "en": {
+   "stem": "Punjab's sex ratio was 895 in Census 2011. What was it in Census 2001?",
+   "options": [
+    "846",
+    "882",
+    "876",
+    "907"
+   ],
+   "explanation": "The ratio improved by 19 points, from 876 females per 1000 males in 2001 to 895 in 2011."
+  },
+  "hi": {
+   "stem": "जनगणना 2011 में पंजाब का लिंगानुपात 895 था। जनगणना 2001 में यह कितना था?",
+   "options": [
+    "846",
+    "882",
+    "876",
+    "907"
+   ],
+   "explanation": "लिंगानुपात 2001 के 876 से 19 अंक सुधरकर 2011 में प्रति 1000 पुरुषों पर 895 महिलाएँ हो गया।"
+  },
+  "pa": {
+   "stem": "ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਲਿੰਗ ਅਨੁਪਾਤ 895 ਸੀ। ਜਨਗਣਨਾ 2001 ਵਿੱਚ ਇਹ ਕਿੰਨਾ ਸੀ?",
+   "options": [
+    "846",
+    "882",
+    "876",
+    "907"
+   ],
+   "explanation": "ਲਿੰਗ ਅਨੁਪਾਤ 2001 ਦੇ 876 ਤੋਂ 19 ਅੰਕ ਸੁਧਰ ਕੇ 2011 ਵਿੱਚ ਪ੍ਰਤੀ 1000 ਮਰਦਾਂ ਪਿੱਛੇ 895 ਔਰਤਾਂ ਹੋ ਗਿਆ।"
+  }
+ },
+ "PGK-001-QL-134-R06": {
+  "en": {
+   "stem": "Punjab's child sex ratio rose to 846 in Census 2011 from what figure in 2001?",
+   "options": [
+    "776",
+    "826",
+    "798",
+    "875"
+   ],
+   "explanation": "Punjab's ratio for ages 0–6 was 798 in 2001, among the lowest in India, and it reached 846 in 2011."
+  },
+  "hi": {
+   "stem": "पंजाब का बाल लिंगानुपात 2001 के किस आँकड़े से बढ़कर जनगणना 2011 में 846 हुआ?",
+   "options": [
+    "776",
+    "826",
+    "798",
+    "875"
+   ],
+   "explanation": "0–6 आयु वर्ग में पंजाब का अनुपात 2001 में 798 था, जो भारत में सबसे कम में से एक था; 2011 में यह 846 हो गया।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦਾ ਬਾਲ ਲਿੰਗ ਅਨੁਪਾਤ 2001 ਦੇ ਕਿਸ ਅੰਕੜੇ ਤੋਂ ਵਧ ਕੇ ਜਨਗਣਨਾ 2011 ਵਿੱਚ 846 ਹੋਇਆ?",
+   "options": [
+    "776",
+    "826",
+    "798",
+    "875"
+   ],
+   "explanation": "0–6 ਉਮਰ ਵਰਗ ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਅਨੁਪਾਤ 2001 ਵਿੱਚ 798 ਸੀ, ਜੋ ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਘੱਟ ਅਨੁਪਾਤਾਂ ਵਿੱਚੋਂ ਸੀ; 2011 ਵਿੱਚ ਇਹ 846 ਹੋ ਗਿਆ।"
+  }
+ },
+ "PGK-001-QL-135-R06": {
+  "en": {
+   "stem": "By about how much did Punjab's literacy rate rise between 2001 and Census 2011?",
+   "options": [
+    "2 percentage points",
+    "12 percentage points",
+    "6 percentage points",
+    "18 percentage points"
+   ],
+   "explanation": "Literacy rose from 69.65 per cent in 2001 to 75.84 per cent in 2011."
+  },
+  "hi": {
+   "stem": "2001 और जनगणना 2011 के बीच पंजाब की साक्षरता दर लगभग कितनी बढ़ी?",
+   "options": [
+    "2 प्रतिशत अंक",
+    "12 प्रतिशत अंक",
+    "6 प्रतिशत अंक",
+    "18 प्रतिशत अंक"
+   ],
+   "explanation": "साक्षरता दर 2001 में 69.65 प्रतिशत थी, जो 2011 में 75.84 प्रतिशत हो गई।"
+  },
+  "pa": {
+   "stem": "2001 ਅਤੇ ਜਨਗਣਨਾ 2011 ਵਿਚਕਾਰ ਪੰਜਾਬ ਦੀ ਸਾਖਰਤਾ ਦਰ ਲਗਭਗ ਕਿੰਨੀ ਵਧੀ?",
+   "options": [
+    "2 ਫ਼ੀਸਦੀ ਅੰਕ",
+    "12 ਫ਼ੀਸਦੀ ਅੰਕ",
+    "6 ਫ਼ੀਸਦੀ ਅੰਕ",
+    "18 ਫ਼ੀਸਦੀ ਅੰਕ"
+   ],
+   "explanation": "ਸਾਖਰਤਾ ਦਰ 2001 ਵਿੱਚ 69.65 ਫ਼ੀਸਦੀ ਸੀ, ਜੋ 2011 ਵਿੱਚ 75.84 ਫ਼ੀਸਦੀ ਹੋ ਗਈ।"
+  }
+ },
+ "PGK-001-QL-136-R03": {
+  "en": {
+   "stem": "Which was the most urbanised district of Punjab in Census 2011?",
+   "options": [
+    "Amritsar",
+    "Jalandhar",
+    "Ludhiana",
+    "S.A.S. Nagar"
+   ],
+   "explanation": "About 59 per cent of Ludhiana district's people lived in urban areas in 2011."
+  },
+  "hi": {
+   "stem": "जनगणना 2011 में पंजाब का सबसे अधिक नगरीकृत जिला कौन-सा था?",
+   "options": [
+    "अमृतसर",
+    "जालंधर",
+    "लुधियाना",
+    "एस.ए.एस. नगर"
+   ],
+   "explanation": "2011 में लुधियाना जिले के लगभग 59 प्रतिशत लोग शहरी क्षेत्रों में रहते थे।"
+  },
+  "pa": {
+   "stem": "ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਸ਼ਹਿਰੀ ਅਬਾਦੀ ਵਾਲਾ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜਾ ਸੀ?",
+   "options": [
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਜਲੰਧਰ",
+    "ਲੁਧਿਆਣਾ",
+    "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ"
+   ],
+   "explanation": "2011 ਵਿੱਚ ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਲਗਭਗ 59 ਫ਼ੀਸਦੀ ਲੋਕ ਸ਼ਹਿਰੀ ਖੇਤਰਾਂ ਵਿੱਚ ਰਹਿੰਦੇ ਸਨ।"
+  }
+ },
+ "PGK-001-QL-136-R05": {
+  "en": {
+   "stem": "Which district of Punjab had the highest rural share of population in Census 2011?",
+   "options": [
+    "Tarn Taran",
+    "Patiala",
+    "Bathinda",
+    "Fatehgarh Sahib"
+   ],
+   "explanation": "About 87 per cent of Tarn Taran's people lived in villages in 2011."
+  },
+  "hi": {
+   "stem": "जनगणना 2011 में पंजाब के किस जिले में ग्रामीण जनसंख्या का हिस्सा सबसे अधिक था?",
+   "options": [
+    "तरनतारन",
+    "पटियाला",
+    "बठिंडा",
+    "फतेहगढ़ साहिब"
+   ],
+   "explanation": "2011 में तरनतारन के लगभग 87 प्रतिशत लोग गाँवों में रहते थे।"
+  },
+  "pa": {
+   "stem": "ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਪੇਂਡੂ ਅਬਾਦੀ ਦਾ ਹਿੱਸਾ ਸਭ ਤੋਂ ਵੱਧ ਸੀ?",
+   "options": [
+    "ਤਰਨ ਤਾਰਨ",
+    "ਪਟਿਆਲਾ",
+    "ਬਠਿੰਡਾ",
+    "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ"
+   ],
+   "explanation": "2011 ਵਿੱਚ ਤਰਨ ਤਾਰਨ ਦੇ ਲਗਭਗ 87 ਫ਼ੀਸਦੀ ਲੋਕ ਪਿੰਡਾਂ ਵਿੱਚ ਰਹਿੰਦੇ ਸਨ।"
+  }
+ },
+ "PGK-001-QL-136-R06": {
+  "en": {
+   "stem": "In Census 2011, more than half the people of which district lived in urban areas?",
+   "options": [
+    "Jalandhar",
+    "Gurdaspur",
+    "Sangrur",
+    "Hoshiarpur"
+   ],
+   "explanation": "In 2011, Ludhiana, S.A.S. Nagar, Amritsar and Jalandhar were more than half urban."
+  },
+  "hi": {
+   "stem": "जनगणना 2011 में किस जिले के आधे से अधिक लोग शहरी क्षेत्रों में रहते थे?",
+   "options": [
+    "जालंधर",
+    "गुरदासपुर",
+    "संगरूर",
+    "होशियारपुर"
+   ],
+   "explanation": "2011 में लुधियाना, एस.ए.एस. नगर, अमृतसर और जालंधर की आधी से अधिक जनसंख्या शहरी थी।"
+  },
+  "pa": {
+   "stem": "ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਦੇ ਅੱਧੇ ਤੋਂ ਵੱਧ ਲੋਕ ਸ਼ਹਿਰੀ ਖੇਤਰਾਂ ਵਿੱਚ ਰਹਿੰਦੇ ਸਨ?",
+   "options": [
+    "ਜਲੰਧਰ",
+    "ਗੁਰਦਾਸਪੁਰ",
+    "ਸੰਗਰੂਰ",
+    "ਹੁਸ਼ਿਆਰਪੁਰ"
+   ],
+   "explanation": "2011 ਵਿੱਚ ਲੁਧਿਆਣਾ, ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ, ਅੰਮ੍ਰਿਤਸਰ ਅਤੇ ਜਲੰਧਰ ਦੀ ਅੱਧੀ ਤੋਂ ਵੱਧ ਅਬਾਦੀ ਸ਼ਹਿਰੀ ਸੀ।"
+  }
+ },
+ "PGK-001-QL-137-R03": {
+  "en": {
+   "stem": "Which State had the highest share of Scheduled Castes in its population in Census 2011?",
+   "options": [
+    "Uttar Pradesh",
+    "Punjab",
+    "West Bengal",
+    "Himachal Pradesh"
+   ],
+   "explanation": "Scheduled Castes formed 31.94 per cent of Punjab's people in 2011. Uttar Pradesh had the largest number, not the largest share."
+  },
+  "hi": {
+   "stem": "जनगणना 2011 में किस राज्य की जनसंख्या में अनुसूचित जातियों का हिस्सा सबसे अधिक था?",
+   "options": [
+    "उत्तर प्रदेश",
+    "पंजाब",
+    "पश्चिम बंगाल",
+    "हिमाचल प्रदेश"
+   ],
+   "explanation": "2011 में पंजाब की जनसंख्या में अनुसूचित जातियाँ 31.94 प्रतिशत थीं। संख्या उत्तर प्रदेश में सबसे अधिक थी, हिस्सा नहीं।"
+  },
+  "pa": {
+   "stem": "ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਕਿਸ ਰਾਜ ਦੀ ਅਬਾਦੀ ਵਿੱਚ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਦਾ ਹਿੱਸਾ ਸਭ ਤੋਂ ਵੱਧ ਸੀ?",
+   "options": [
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+    "ਪੰਜਾਬ",
+    "ਪੱਛਮੀ ਬੰਗਾਲ",
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "2011 ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਅਬਾਦੀ ਵਿੱਚ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ 31.94 ਫ਼ੀਸਦੀ ਸਨ। ਗਿਣਤੀ ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਸੀ, ਹਿੱਸਾ ਨਹੀਂ।"
+  }
+ },
+ "PGK-001-QL-137-R04": {
+  "en": {
+   "stem": "Which district of Punjab had the highest share of Scheduled Castes in Census 2011?",
+   "options": [
+    "Ludhiana",
+    "S.A.S. Nagar",
+    "Shaheed Bhagat Singh Nagar",
+    "Patiala"
+   ],
+   "explanation": "Scheduled Castes formed about 42.5 per cent of this Doaba district's population in 2011."
+  },
+  "hi": {
+   "stem": "जनगणना 2011 में पंजाब के किस जिले में अनुसूचित जातियों का हिस्सा सबसे अधिक था?",
+   "options": [
+    "लुधियाना",
+    "एस.ए.एस. नगर",
+    "शहीद भगत सिंह नगर",
+    "पटियाला"
+   ],
+   "explanation": "2011 में दोआबा के इस जिले की जनसंख्या में अनुसूचित जातियाँ लगभग 42.5 प्रतिशत थीं।"
+  },
+  "pa": {
+   "stem": "ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਦਾ ਹਿੱਸਾ ਸਭ ਤੋਂ ਵੱਧ ਸੀ?",
+   "options": [
+    "ਲੁਧਿਆਣਾ",
+    "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ",
+    "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+    "ਪਟਿਆਲਾ"
+   ],
+   "explanation": "2011 ਵਿੱਚ ਦੁਆਬੇ ਦੇ ਇਸ ਜ਼ਿਲ੍ਹੇ ਦੀ ਅਬਾਦੀ ਵਿੱਚ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਲਗਭਗ 42.5 ਫ਼ੀਸਦੀ ਸਨ।"
+  }
+ },
+ "PGK-001-QL-137-R06": {
+  "en": {
+   "stem": "What Scheduled Tribe population did Census 2011 record for Punjab?",
+   "options": [
+    "Nil",
+    "About 2 lakh",
+    "About 9 lakh",
+    "About 15 lakh"
+   ],
+   "explanation": "No community was notified as a Scheduled Tribe in Punjab, so Census 2011 counted none there."
+  },
+  "hi": {
+   "stem": "जनगणना 2011 में पंजाब की अनुसूचित जनजाति जनसंख्या कितनी दर्ज हुई?",
+   "options": [
+    "शून्य",
+    "लगभग 2 लाख",
+    "लगभग 9 लाख",
+    "लगभग 15 लाख"
+   ],
+   "explanation": "पंजाब में कोई समुदाय अनुसूचित जनजाति के रूप में अधिसूचित नहीं था, इसलिए जनगणना 2011 में यह संख्या शून्य रही।"
+  },
+  "pa": {
+   "stem": "ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਅਨੁਸੂਚਿਤ ਕਬੀਲਾ ਅਬਾਦੀ ਕਿੰਨੀ ਦਰਜ ਹੋਈ?",
+   "options": [
+    "ਸਿਫ਼ਰ",
+    "ਲਗਭਗ 2 ਲੱਖ",
+    "ਲਗਭਗ 9 ਲੱਖ",
+    "ਲਗਭਗ 15 ਲੱਖ"
+   ],
+   "explanation": "ਪੰਜਾਬ ਵਿੱਚ ਕੋਈ ਵੀ ਭਾਈਚਾਰਾ ਅਨੁਸੂਚਿਤ ਕਬੀਲੇ ਵਜੋਂ ਸੂਚੀ ਵਿੱਚ ਦਰਜ ਨਹੀਂ ਸੀ, ਇਸ ਲਈ ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਇਹ ਗਿਣਤੀ ਸਿਫ਼ਰ ਰਹੀ।"
+  }
+ },
+ "PGK-001-QL-139-R01": {
+  "en": {
+   "stem": "About what share of Punjab's population was Sikh in Census 2011?",
+   "options": [
+    "58 per cent",
+    "48 per cent",
+    "68 per cent",
+    "78 per cent"
+   ],
+   "explanation": "Sikhs formed 57.69 per cent in 2011. Punjab is the only State of India with a Sikh majority."
+  },
+  "hi": {
+   "stem": "जनगणना 2011 में पंजाब की लगभग कितनी जनसंख्या सिख थी?",
+   "options": [
+    "58 प्रतिशत",
+    "48 प्रतिशत",
+    "68 प्रतिशत",
+    "78 प्रतिशत"
+   ],
+   "explanation": "2011 में सिख 57.69 प्रतिशत थे। पंजाब भारत का एकमात्र सिख-बहुल राज्य है।"
+  },
+  "pa": {
+   "stem": "ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਲਗਭਗ ਕਿੰਨੀ ਅਬਾਦੀ ਸਿੱਖ ਸੀ?",
+   "options": [
+    "58 ਫ਼ੀਸਦੀ",
+    "48 ਫ਼ੀਸਦੀ",
+    "68 ਫ਼ੀਸਦੀ",
+    "78 ਫ਼ੀਸਦੀ"
+   ],
+   "explanation": "2011 ਵਿੱਚ ਸਿੱਖ 57.69 ਫ਼ੀਸਦੀ ਸਨ। ਪੰਜਾਬ ਭਾਰਤ ਦਾ ਇੱਕੋ-ਇੱਕ ਸਿੱਖ ਬਹੁਗਿਣਤੀ ਵਾਲਾ ਰਾਜ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-139-R02": {
+  "en": {
+   "stem": "Which was the second-largest religious community in Punjab in Census 2011?",
+   "options": [
+    "Muslims",
+    "Christians",
+    "Buddhists",
+    "Hindus"
+   ],
+   "explanation": "Hindus formed 38.49 per cent of the State's population in 2011, after Sikhs at 57.69 per cent."
+  },
+  "hi": {
+   "stem": "जनगणना 2011 में पंजाब का दूसरा सबसे बड़ा धार्मिक समुदाय कौन-सा था?",
+   "options": [
+    "मुस्लिम",
+    "ईसाई",
+    "बौद्ध",
+    "हिंदू"
+   ],
+   "explanation": "2011 में राज्य की जनसंख्या में सिख 57.69 प्रतिशत और उनके बाद हिंदू 38.49 प्रतिशत थे।"
+  },
+  "pa": {
+   "stem": "ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਦੂਜਾ ਸਭ ਤੋਂ ਵੱਡਾ ਧਾਰਮਿਕ ਭਾਈਚਾਰਾ ਕਿਹੜਾ ਸੀ?",
+   "options": [
+    "ਮੁਸਲਮਾਨ",
+    "ਈਸਾਈ",
+    "ਬੋਧੀ",
+    "ਹਿੰਦੂ"
+   ],
+   "explanation": "2011 ਵਿੱਚ ਰਾਜ ਦੀ ਅਬਾਦੀ ਵਿੱਚ ਸਿੱਖ 57.69 ਫ਼ੀਸਦੀ ਅਤੇ ਉਨ੍ਹਾਂ ਤੋਂ ਬਾਅਦ ਹਿੰਦੂ 38.49 ਫ਼ੀਸਦੀ ਸਨ।"
+  }
+ },
+ "PGK-001-QL-139-R06": {
+  "en": {
+   "stem": "Which district of Punjab had the highest Muslim share of population in Census 2011?",
+   "options": [
+    "Amritsar",
+    "Jalandhar",
+    "Sangrur",
+    "Bathinda"
+   ],
+   "explanation": "Muslims formed about 11 per cent of Sangrur in 2011 because Malerkotla was then part of that district."
+  },
+  "hi": {
+   "stem": "जनगणना 2011 में पंजाब के किस जिले में मुस्लिम जनसंख्या का हिस्सा सबसे अधिक था?",
+   "options": [
+    "अमृतसर",
+    "जालंधर",
+    "संगरूर",
+    "बठिंडा"
+   ],
+   "explanation": "2011 में संगरूर में मुस्लिम लगभग 11 प्रतिशत थे, क्योंकि मलेरकोटला तब इसी जिले का भाग था।"
+  },
+  "pa": {
+   "stem": "ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਮੁਸਲਿਮ ਅਬਾਦੀ ਦਾ ਹਿੱਸਾ ਸਭ ਤੋਂ ਵੱਧ ਸੀ?",
+   "options": [
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਜਲੰਧਰ",
+    "ਸੰਗਰੂਰ",
+    "ਬਠਿੰਡਾ"
+   ],
+   "explanation": "2011 ਵਿੱਚ ਸੰਗਰੂਰ ਵਿੱਚ ਮੁਸਲਮਾਨ ਲਗਭਗ 11 ਫ਼ੀਸਦੀ ਸਨ, ਕਿਉਂਕਿ ਮਾਲੇਰਕੋਟਲਾ ਉਦੋਂ ਇਸੇ ਜ਼ਿਲ੍ਹੇ ਦਾ ਹਿੱਸਾ ਸੀ।"
+  }
+ },
+ "PGK-001-QL-140-R05": {
+  "en": {
+   "stem": "In which city is the head office of Punjab's Languages Department?",
+   "options": [
+    "Patiala",
+    "Amritsar",
+    "Ludhiana",
+    "Jalandhar"
+   ],
+   "explanation": "Bhasha Vibhag Punjab, which publishes books and dictionaries in Punjabi, is based in Patiala."
+  },
+  "hi": {
+   "stem": "पंजाब के भाषा विभाग का मुख्यालय किस शहर में है?",
+   "options": [
+    "पटियाला",
+    "अमृतसर",
+    "लुधियाना",
+    "जालंधर"
+   ],
+   "explanation": "पंजाबी में पुस्तकें और शब्दकोश प्रकाशित करने वाला भाषा विभाग पंजाब पटियाला में स्थित है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਭਾਸ਼ਾ ਵਿਭਾਗ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਪਟਿਆਲਾ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਲੁਧਿਆਣਾ",
+    "ਜਲੰਧਰ"
+   ],
+   "explanation": "ਪੰਜਾਬੀ ਵਿੱਚ ਪੁਸਤਕਾਂ ਅਤੇ ਸ਼ਬਦਕੋਸ਼ ਛਾਪਣ ਵਾਲਾ ਭਾਸ਼ਾ ਵਿਭਾਗ ਪੰਜਾਬ ਪਟਿਆਲੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-140-R06": {
+  "en": {
+   "stem": "Under which Chief Minister was the Punjab Official Language Act, 1967 passed?",
+   "options": [
+    "Partap Singh Kairon",
+    "Gurnam Singh",
+    "Giani Zail Singh",
+    "Lachhman Singh Gill"
+   ],
+   "explanation": "Lachhman Singh Gill's government made Punjabi in Gurmukhi script the official language in December 1967."
+  },
+  "hi": {
+   "stem": "पंजाब राजभाषा अधिनियम, 1967 किस मुख्यमंत्री के समय पारित हुआ?",
+   "options": [
+    "प्रताप सिंह कैरों",
+    "गुरनाम सिंह",
+    "ज्ञानी जैल सिंह",
+    "लछमन सिंह गिल"
+   ],
+   "explanation": "लछमन सिंह गिल की सरकार ने दिसंबर 1967 में गुरमुखी लिपि वाली पंजाबी को राजभाषा बनाया।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਰਾਜ ਭਾਸ਼ਾ ਐਕਟ, 1967 ਕਿਸ ਮੁੱਖ ਮੰਤਰੀ ਦੇ ਸਮੇਂ ਪਾਸ ਹੋਇਆ?",
+   "options": [
+    "ਪ੍ਰਤਾਪ ਸਿੰਘ ਕੈਰੋਂ",
+    "ਗੁਰਨਾਮ ਸਿੰਘ",
+    "ਗਿਆਨੀ ਜ਼ੈਲ ਸਿੰਘ",
+    "ਲਛਮਣ ਸਿੰਘ ਗਿੱਲ"
+   ],
+   "explanation": "ਲਛਮਣ ਸਿੰਘ ਗਿੱਲ ਦੀ ਸਰਕਾਰ ਨੇ ਦਸੰਬਰ 1967 ਵਿੱਚ ਗੁਰਮੁਖੀ ਲਿਪੀ ਵਾਲੀ ਪੰਜਾਬੀ ਨੂੰ ਰਾਜ ਭਾਸ਼ਾ ਬਣਾਇਆ।"
+  }
+ },
+ "PGK-001-QL-141-R02": {
+  "en": {
+   "stem": "What does the word 'Gurmukhi' literally mean?",
+   "options": [
+    "From the land of the Guru",
+    "From the house of the Guru",
+    "From the pen of the Guru",
+    "From the mouth of the Guru"
+   ],
+   "explanation": "The name joins 'Guru' and 'mukh' (mouth), as the script was used to write the Gurus' words."
+  },
+  "hi": {
+   "stem": "'गुरमुखी' शब्द का शाब्दिक अर्थ क्या है?",
+   "options": [
+    "गुरु की भूमि से",
+    "गुरु के घर से",
+    "गुरु की कलम से",
+    "गुरु के मुख से"
+   ],
+   "explanation": "यह नाम 'गुरु' और 'मुख' से बना है, क्योंकि यह लिपि गुरुओं की वाणी लिखने में प्रयुक्त हुई।"
+  },
+  "pa": {
+   "stem": "'ਗੁਰਮੁਖੀ' ਸ਼ਬਦ ਦਾ ਸ਼ਾਬਦਿਕ ਅਰਥ ਕੀ ਹੈ?",
+   "options": [
+    "ਗੁਰੂ ਦੀ ਧਰਤੀ ਤੋਂ",
+    "ਗੁਰੂ ਦੇ ਘਰ ਤੋਂ",
+    "ਗੁਰੂ ਦੀ ਕਲਮ ਤੋਂ",
+    "ਗੁਰੂ ਦੇ ਮੁਖ ਤੋਂ"
+   ],
+   "explanation": "ਇਹ ਨਾਂ 'ਗੁਰੂ' ਅਤੇ 'ਮੁਖ' ਤੋਂ ਬਣਿਆ ਹੈ, ਕਿਉਂਕਿ ਇਹ ਲਿਪੀ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੀ ਬਾਣੀ ਲਿਖਣ ਲਈ ਵਰਤੀ ਗਈ।"
+  }
+ },
+ "PGK-001-QL-141-R04": {
+  "en": {
+   "stem": "How many vowel forms (laga matra) does Gurmukhi have, counting mukta?",
+   "options": [
+    "Five",
+    "Seven",
+    "Ten",
+    "Twelve"
+   ],
+   "explanation": "Nine vowel signs are written with the letters. The tenth, mukta, has no sign."
+  },
+  "hi": {
+   "stem": "मुक्ता को गिनते हुए गुरमुखी में कुल कितनी लगाँ-मात्राएँ हैं?",
+   "options": [
+    "पाँच",
+    "सात",
+    "दस",
+    "बारह"
+   ],
+   "explanation": "नौ स्वर चिह्न अक्षरों के साथ लिखे जाते हैं। दसवीं, मुक्ता, का कोई चिह्न नहीं होता।"
+  },
+  "pa": {
+   "stem": "ਮੁਕਤਾ ਨੂੰ ਗਿਣ ਕੇ ਗੁਰਮੁਖੀ ਵਿੱਚ ਕੁੱਲ ਕਿੰਨੀਆਂ ਲਗਾਂ-ਮਾਤਰਾਵਾਂ ਹਨ?",
+   "options": [
+    "ਪੰਜ",
+    "ਸੱਤ",
+    "ਦਸ",
+    "ਬਾਰਾਂ"
+   ],
+   "explanation": "ਨੌਂ ਲਗਾਂ ਦੇ ਚਿੰਨ੍ਹ ਅੱਖਰਾਂ ਨਾਲ ਲਿਖੇ ਜਾਂਦੇ ਹਨ। ਦਸਵੀਂ, ਮੁਕਤਾ, ਦਾ ਕੋਈ ਚਿੰਨ੍ਹ ਨਹੀਂ ਹੁੰਦਾ।"
+  }
+ },
+ "PGK-001-QL-141-R05": {
+  "en": {
+   "stem": "From which ancient Indian script is Gurmukhi descended?",
+   "options": [
+    "Brahmi",
+    "Kharosthi",
+    "Indus script",
+    "Tamil script"
+   ],
+   "explanation": "Like most Indian scripts, Gurmukhi traces back to Brahmi, through the Sharada and Landa scripts of the north-west."
+  },
+  "hi": {
+   "stem": "गुरमुखी का विकास भारत की किस प्राचीन लिपि से माना जाता है?",
+   "options": [
+    "ब्राह्मी",
+    "खरोष्ठी",
+    "सिंधु लिपि",
+    "तमिल लिपि"
+   ],
+   "explanation": "अधिकांश भारतीय लिपियों की तरह गुरमुखी का मूल ब्राह्मी है, जिससे उत्तर-पश्चिम की शारदा और लंडा लिपियाँ निकलीं।"
+  },
+  "pa": {
+   "stem": "ਗੁਰਮੁਖੀ ਦਾ ਵਿਕਾਸ ਭਾਰਤ ਦੀ ਕਿਸ ਪੁਰਾਤਨ ਲਿਪੀ ਤੋਂ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਬ੍ਰਾਹਮੀ",
+    "ਖਰੋਸ਼ਠੀ",
+    "ਸਿੰਧੂ ਲਿਪੀ",
+    "ਤਾਮਿਲ ਲਿਪੀ"
+   ],
+   "explanation": "ਬਹੁਤੀਆਂ ਭਾਰਤੀ ਲਿਪੀਆਂ ਵਾਂਗ ਗੁਰਮੁਖੀ ਦਾ ਮੁੱਢ ਬ੍ਰਾਹਮੀ ਹੈ, ਜਿਸ ਤੋਂ ਉੱਤਰ-ਪੱਛਮ ਦੀਆਂ ਸ਼ਾਰਦਾ ਅਤੇ ਲੰਡਾ ਲਿਪੀਆਂ ਨਿਕਲੀਆਂ।"
+  }
+ },
+ "PGK-001-QL-141-R06": {
+  "en": {
+   "stem": "Who compiled the Mahan Kosh, the encyclopaedia of Sikh literature?",
+   "options": [
+    "Bhai Vir Singh",
+    "Bhai Kahn Singh Nabha",
+    "Giani Gian Singh",
+    "Professor Puran Singh"
+   ],
+   "explanation": "Bhai Kahn Singh of Nabha published this alphabetical encyclopaedia in Punjabi in 1930."
+  },
+  "hi": {
+   "stem": "सिख साहित्य का विश्वकोश 'महान कोश' किसने तैयार किया?",
+   "options": [
+    "भाई वीर सिंह",
+    "भाई काहन सिंह नाभा",
+    "ज्ञानी ज्ञान सिंह",
+    "प्रोफेसर पूरन सिंह"
+   ],
+   "explanation": "नाभा के भाई काहन सिंह ने वर्णक्रम वाला यह पंजाबी विश्वकोश 1930 में प्रकाशित किया।"
+  },
+  "pa": {
+   "stem": "ਸਿੱਖ ਸਾਹਿਤ ਦਾ ਵਿਸ਼ਵਕੋਸ਼ 'ਮਹਾਨ ਕੋਸ਼' ਕਿਸ ਨੇ ਤਿਆਰ ਕੀਤਾ?",
+   "options": [
+    "ਭਾਈ ਵੀਰ ਸਿੰਘ",
+    "ਭਾਈ ਕਾਨ੍ਹ ਸਿੰਘ ਨਾਭਾ",
+    "ਗਿਆਨੀ ਗਿਆਨ ਸਿੰਘ",
+    "ਪ੍ਰੋਫ਼ੈਸਰ ਪੂਰਨ ਸਿੰਘ"
+   ],
+   "explanation": "ਨਾਭੇ ਦੇ ਭਾਈ ਕਾਨ੍ਹ ਸਿੰਘ ਨੇ ਅੱਖਰ-ਕ੍ਰਮ ਵਾਲਾ ਇਹ ਪੰਜਾਬੀ ਵਿਸ਼ਵਕੋਸ਼ 1930 ਵਿੱਚ ਛਪਵਾਇਆ।"
+  }
+ },
+ "PGK-001-QL-142-R06": {
+  "en": {
+   "stem": "Into how many rows are the 35 letters of Gurmukhi traditionally arranged?",
+   "options": [
+    "Seven",
+    "Five",
+    "Six",
+    "Nine"
+   ],
+   "explanation": "The Painti Akhari has seven rows of five letters each."
+  },
+  "hi": {
+   "stem": "गुरमुखी के 35 अक्षर परंपरागत रूप से कितनी पंक्तियों में रखे जाते हैं?",
+   "options": [
+    "सात",
+    "पाँच",
+    "छह",
+    "नौ"
+   ],
+   "explanation": "पैंती अखरी में पाँच-पाँच अक्षरों की सात पंक्तियाँ होती हैं।"
+  },
+  "pa": {
+   "stem": "ਗੁਰਮੁਖੀ ਦੇ 35 ਅੱਖਰ ਰਵਾਇਤੀ ਢੰਗ ਨਾਲ ਕਿੰਨੀਆਂ ਪੰਕਤੀਆਂ ਵਿੱਚ ਰੱਖੇ ਜਾਂਦੇ ਹਨ?",
+   "options": [
+    "ਸੱਤ",
+    "ਪੰਜ",
+    "ਛੇ",
+    "ਨੌਂ"
+   ],
+   "explanation": "ਪੈਂਤੀ ਅੱਖਰੀ ਵਿੱਚ ਪੰਜ-ਪੰਜ ਅੱਖਰਾਂ ਦੀਆਂ ਸੱਤ ਪੰਕਤੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।"
+  }
+ },
+ "PGK-001-QL-145-R05": {
+  "en": {
+   "stem": "To which language family does Punjabi belong?",
+   "options": [
+    "Dravidian",
+    "Austroasiatic",
+    "Sino-Tibetan",
+    "Indo-European"
+   ],
+   "explanation": "Punjabi is in the Indo-Aryan branch of the Indo-European family, like Hindi, Bengali and Gujarati."
+  },
+  "hi": {
+   "stem": "पंजाबी किस भाषा परिवार की भाषा है?",
+   "options": [
+    "द्रविड़",
+    "आग्नेय",
+    "चीनी-तिब्बती",
+    "भारोपीय"
+   ],
+   "explanation": "हिंदी, बांग्ला और गुजराती की तरह पंजाबी भारोपीय परिवार की भारतीय-आर्य शाखा में आती है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬੀ ਕਿਸ ਭਾਸ਼ਾ ਪਰਿਵਾਰ ਦੀ ਭਾਸ਼ਾ ਹੈ?",
+   "options": [
+    "ਦ੍ਰਾਵਿੜ",
+    "ਆਸਟ੍ਰੋ-ਏਸ਼ੀਆਈ",
+    "ਚੀਨੀ-ਤਿੱਬਤੀ",
+    "ਭਾਰੋਪੀ"
+   ],
+   "explanation": "ਹਿੰਦੀ, ਬੰਗਾਲੀ ਅਤੇ ਗੁਜਰਾਤੀ ਵਾਂਗ ਪੰਜਾਬੀ ਭਾਰੋਪੀ ਪਰਿਵਾਰ ਦੀ ਭਾਰਤੀ-ਆਰੀਆ ਸ਼ਾਖਾ ਵਿੱਚ ਆਉਂਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-145-R06": {
+  "en": {
+   "stem": "Which dialect of Punjabi is spoken around Ropar, Mohali and Fatehgarh Sahib?",
+   "options": [
+    "Majhi",
+    "Puadhi",
+    "Doabi",
+    "Pothohari"
+   ],
+   "explanation": "Puadhi is the dialect of the Puadh area in eastern Punjab, near the Ghaggar and Chandigarh."
+  },
+  "hi": {
+   "stem": "रोपड़, मोहाली और फतेहगढ़ साहिब के आसपास पंजाबी की कौन-सी उपभाषा बोली जाती है?",
+   "options": [
+    "माझी",
+    "पुआधी",
+    "दोआबी",
+    "पोठोहारी"
+   ],
+   "explanation": "पुआधी पूर्वी पंजाब में घग्गर और चंडीगढ़ के निकट के पुआध क्षेत्र की उपभाषा है।"
+  },
+  "pa": {
+   "stem": "ਰੋਪੜ, ਮੋਹਾਲੀ ਅਤੇ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਪੰਜਾਬੀ ਦੀ ਕਿਹੜੀ ਉਪਭਾਸ਼ਾ ਬੋਲੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਮਾਝੀ",
+    "ਪੁਆਧੀ",
+    "ਦੁਆਬੀ",
+    "ਪੋਠੋਹਾਰੀ"
+   ],
+   "explanation": "ਪੁਆਧੀ ਪੂਰਬੀ ਪੰਜਾਬ ਵਿੱਚ ਘੱਗਰ ਅਤੇ ਚੰਡੀਗੜ੍ਹ ਨੇੜਲੇ ਪੁਆਧ ਇਲਾਕੇ ਦੀ ਉਪਭਾਸ਼ਾ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-146-R01": {
+  "en": {
+   "stem": "Which State has Punjabi as its second official language?",
+   "options": [
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Haryana",
+    "Rajasthan"
+   ],
+   "explanation": "Haryana gave Punjabi this status in 2010. Hindi is its first official language."
+  },
+  "hi": {
+   "stem": "किस राज्य की दूसरी राजभाषा पंजाबी है?",
+   "options": [
+    "हिमाचल प्रदेश",
+    "उत्तराखंड",
+    "हरियाणा",
+    "राजस्थान"
+   ],
+   "explanation": "हरियाणा ने 2010 में पंजाबी को यह दर्जा दिया। उसकी पहली राजभाषा हिंदी है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਰਾਜ ਦੀ ਦੂਜੀ ਰਾਜ ਭਾਸ਼ਾ ਪੰਜਾਬੀ ਹੈ?",
+   "options": [
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਉੱਤਰਾਖੰਡ",
+    "ਹਰਿਆਣਾ",
+    "ਰਾਜਸਥਾਨ"
+   ],
+   "explanation": "ਹਰਿਆਣੇ ਨੇ 2010 ਵਿੱਚ ਪੰਜਾਬੀ ਨੂੰ ਇਹ ਦਰਜਾ ਦਿੱਤਾ। ਉਸ ਦੀ ਪਹਿਲੀ ਰਾਜ ਭਾਸ਼ਾ ਹਿੰਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-146-R02": {
+  "en": {
+   "stem": "About how many people in India gave Punjabi as their mother tongue in Census 2011?",
+   "options": [
+    "3.3 crore",
+    "1.3 crore",
+    "5.3 crore",
+    "8.3 crore"
+   ],
+   "explanation": "Census 2011 counted about 3.31 crore Punjabi speakers, close to 2.7 per cent of India's people."
+  },
+  "hi": {
+   "stem": "जनगणना 2011 में भारत के लगभग कितने लोगों ने पंजाबी को अपनी मातृभाषा बताया?",
+   "options": [
+    "3.3 करोड़",
+    "1.3 करोड़",
+    "5.3 करोड़",
+    "8.3 करोड़"
+   ],
+   "explanation": "जनगणना 2011 में लगभग 3.31 करोड़ पंजाबी भाषी गिने गए, जो भारत की जनसंख्या का लगभग 2.7 प्रतिशत हैं।"
+  },
+  "pa": {
+   "stem": "ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਭਾਰਤ ਦੇ ਲਗਭਗ ਕਿੰਨੇ ਲੋਕਾਂ ਨੇ ਪੰਜਾਬੀ ਨੂੰ ਆਪਣੀ ਮਾਂ-ਬੋਲੀ ਦੱਸਿਆ?",
+   "options": [
+    "3.3 ਕਰੋੜ",
+    "1.3 ਕਰੋੜ",
+    "5.3 ਕਰੋੜ",
+    "8.3 ਕਰੋੜ"
+   ],
+   "explanation": "ਜਨਗਣਨਾ 2011 ਵਿੱਚ ਲਗਭਗ 3.31 ਕਰੋੜ ਪੰਜਾਬੀ ਬੋਲਣ ਵਾਲੇ ਗਿਣੇ ਗਏ, ਜੋ ਭਾਰਤ ਦੀ ਅਬਾਦੀ ਦਾ ਲਗਭਗ 2.7 ਫ਼ੀਸਦੀ ਹਨ।"
+  }
+ },
+ "PGK-001-QL-146-R03": {
+  "en": {
+   "stem": "Which Schedule of the Constitution lists Punjabi among the languages of India?",
+   "options": [
+    "Seventh Schedule",
+    "Ninth Schedule",
+    "Eighth Schedule",
+    "Tenth Schedule"
+   ],
+   "explanation": "Punjabi was one of the 14 languages in the Eighth Schedule when the Constitution began. The list now has 22."
+  },
+  "hi": {
+   "stem": "संविधान की किस अनुसूची में पंजाबी भारत की भाषाओं में शामिल है?",
+   "options": [
+    "सातवीं अनुसूची",
+    "नौवीं अनुसूची",
+    "आठवीं अनुसूची",
+    "दसवीं अनुसूची"
+   ],
+   "explanation": "संविधान लागू होने पर आठवीं अनुसूची की 14 भाषाओं में पंजाबी शामिल थी। अब सूची में 22 भाषाएँ हैं।"
+  },
+  "pa": {
+   "stem": "ਸੰਵਿਧਾਨ ਦੀ ਕਿਸ ਅਨੁਸੂਚੀ ਵਿੱਚ ਪੰਜਾਬੀ ਭਾਰਤ ਦੀਆਂ ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹੈ?",
+   "options": [
+    "ਸੱਤਵੀਂ ਅਨੁਸੂਚੀ",
+    "ਨੌਵੀਂ ਅਨੁਸੂਚੀ",
+    "ਅੱਠਵੀਂ ਅਨੁਸੂਚੀ",
+    "ਦਸਵੀਂ ਅਨੁਸੂਚੀ"
+   ],
+   "explanation": "ਸੰਵਿਧਾਨ ਲਾਗੂ ਹੋਣ ਸਮੇਂ ਅੱਠਵੀਂ ਅਨੁਸੂਚੀ ਦੀਆਂ 14 ਭਾਸ਼ਾਵਾਂ ਵਿੱਚ ਪੰਜਾਬੀ ਸ਼ਾਮਲ ਸੀ। ਹੁਣ ਸੂਚੀ ਵਿੱਚ 22 ਭਾਸ਼ਾਵਾਂ ਹਨ।"
+  }
+ },
+ "PGK-001-QL-146-R04": {
+  "en": {
+   "stem": "Who wrote an early grammar of Punjabi, printed at Serampore in 1812?",
+   "options": [
+    "Max Muller",
+    "George Grierson",
+    "William Jones",
+    "William Carey"
+   ],
+   "explanation": "The missionary William Carey published A Grammar of the Punjabee Language from the Serampore Mission Press."
+  },
+  "hi": {
+   "stem": "1812 में सेरामपुर से छपा पंजाबी का आरंभिक व्याकरण किसने लिखा?",
+   "options": [
+    "मैक्स मूलर",
+    "जॉर्ज ग्रियर्सन",
+    "विलियम जोन्स",
+    "विलियम कैरी"
+   ],
+   "explanation": "मिशनरी विलियम कैरी ने सेरामपुर मिशन प्रेस से पंजाबी भाषा का अंग्रेजी में लिखा व्याकरण प्रकाशित किया।"
+  },
+  "pa": {
+   "stem": "1812 ਵਿੱਚ ਸੇਰਾਮਪੁਰ ਤੋਂ ਛਪਿਆ ਪੰਜਾਬੀ ਦਾ ਮੁੱਢਲਾ ਵਿਆਕਰਨ ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਮੈਕਸ ਮੂਲਰ",
+    "ਜਾਰਜ ਗ੍ਰੀਅਰਸਨ",
+    "ਵਿਲੀਅਮ ਜੋਨਜ਼",
+    "ਵਿਲੀਅਮ ਕੈਰੀ"
+   ],
+   "explanation": "ਮਿਸ਼ਨਰੀ ਵਿਲੀਅਮ ਕੈਰੀ ਨੇ ਸੇਰਾਮਪੁਰ ਮਿਸ਼ਨ ਪ੍ਰੈੱਸ ਤੋਂ ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਦਾ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਲਿਖਿਆ ਵਿਆਕਰਨ ਛਾਪਿਆ।"
+  }
+ },
+ "PGK-001-QL-146-R05": {
+  "en": {
+   "stem": "Under Punjab's 2008 languages Act, Punjabi is compulsory in schools from Class I up to which class?",
+   "options": [
+    "Class X",
+    "Class V",
+    "Class VIII",
+    "Class XII"
+   ],
+   "explanation": "The Punjab Learning of Punjabi and Other Languages Act, 2008 covers all schools in the State from Class I to X."
+  },
+  "hi": {
+   "stem": "पंजाब के 2008 के भाषा अधिनियम के तहत स्कूलों में पंजाबी पहली से किस कक्षा तक अनिवार्य है?",
+   "options": [
+    "दसवीं कक्षा",
+    "पाँचवीं कक्षा",
+    "आठवीं कक्षा",
+    "बारहवीं कक्षा"
+   ],
+   "explanation": "पंजाबी और अन्य भाषाएँ सीखने संबंधी पंजाब अधिनियम, 2008 राज्य के सभी स्कूलों में पहली से दसवीं तक लागू है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ 2008 ਦੇ ਭਾਸ਼ਾ ਐਕਟ ਅਧੀਨ ਸਕੂਲਾਂ ਵਿੱਚ ਪੰਜਾਬੀ ਪਹਿਲੀ ਤੋਂ ਕਿਸ ਜਮਾਤ ਤੱਕ ਲਾਜ਼ਮੀ ਹੈ?",
+   "options": [
+    "ਦਸਵੀਂ ਜਮਾਤ",
+    "ਪੰਜਵੀਂ ਜਮਾਤ",
+    "ਅੱਠਵੀਂ ਜਮਾਤ",
+    "ਬਾਰ੍ਹਵੀਂ ਜਮਾਤ"
+   ],
+   "explanation": "ਪੰਜਾਬੀ ਅਤੇ ਹੋਰ ਭਾਸ਼ਾਵਾਂ ਸਿੱਖਣ ਬਾਰੇ ਪੰਜਾਬ ਐਕਟ, 2008 ਰਾਜ ਦੇ ਸਾਰੇ ਸਕੂਲਾਂ ਵਿੱਚ ਪਹਿਲੀ ਤੋਂ ਦਸਵੀਂ ਤੱਕ ਲਾਗੂ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-146-R06": {
+  "en": {
+   "stem": "Which university was founded in 1962 mainly to develop Punjabi language and culture?",
+   "options": [
+    "Panjab University, Chandigarh",
+    "Punjabi University, Patiala",
+    "Guru Nanak Dev University, Amritsar",
+    "Lovely Professional University, Phagwara"
+   ],
+   "explanation": "Its aims are the growth of Punjabi language, literature and culture. It was set up by a State law of 1961."
+  },
+  "hi": {
+   "stem": "पंजाबी भाषा और संस्कृति के विकास के मुख्य उद्देश्य से 1962 में कौन-सा विश्वविद्यालय स्थापित हुआ?",
+   "options": [
+    "पंजाब विश्वविद्यालय, चंडीगढ़",
+    "पंजाबी विश्वविद्यालय, पटियाला",
+    "गुरु नानक देव विश्वविद्यालय, अमृतसर",
+    "लवली प्रोफेशनल यूनिवर्सिटी, फगवाड़ा"
+   ],
+   "explanation": "इसका उद्देश्य पंजाबी भाषा, साहित्य और संस्कृति का विकास है। इसे 1961 के राज्य कानून के तहत बनाया गया।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਅਤੇ ਸੱਭਿਆਚਾਰ ਦੇ ਵਿਕਾਸ ਲਈ 1962 ਵਿੱਚ ਕਿਹੜੀ ਯੂਨੀਵਰਸਿਟੀ ਕਾਇਮ ਹੋਈ?",
+   "options": [
+    "ਪੰਜਾਬ ਯੂਨੀਵਰਸਿਟੀ, ਚੰਡੀਗੜ੍ਹ",
+    "ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ, ਪਟਿਆਲਾ",
+    "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਯੂਨੀਵਰਸਿਟੀ, ਅੰਮ੍ਰਿਤਸਰ",
+    "ਲਵਲੀ ਪ੍ਰੋਫ਼ੈਸ਼ਨਲ ਯੂਨੀਵਰਸਿਟੀ, ਫਗਵਾੜਾ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਮਕਸਦ ਪੰਜਾਬੀ ਭਾਸ਼ਾ, ਸਾਹਿਤ ਅਤੇ ਸੱਭਿਆਚਾਰ ਦਾ ਵਿਕਾਸ ਹੈ। ਇਸ ਨੂੰ 1961 ਦੇ ਰਾਜ ਕਾਨੂੰਨ ਅਧੀਨ ਬਣਾਇਆ ਗਿਆ।"
+  }
+ },
+ "PGK-001-QL-147-R03": {
+  "en": {
+   "stem": "Who wrote the Partition novel Train to Pakistan?",
+   "options": [
+    "Bhisham Sahni",
+    "Mulk Raj Anand",
+    "Khushwant Singh",
+    "Krishan Chander"
+   ],
+   "explanation": "Published in 1956, this English novel is set in Mano Majra, an imaginary border village of Punjab."
+  },
+  "hi": {
+   "stem": "भारत विभाजन पर आधारित उपन्यास 'ट्रेन टू पाकिस्तान' किसने लिखा?",
+   "options": [
+    "भीष्म साहनी",
+    "मुल्क राज आनंद",
+    "खुशवंत सिंह",
+    "कृश्न चंदर"
+   ],
+   "explanation": "1956 में प्रकाशित यह अंग्रेजी उपन्यास पंजाब के काल्पनिक सीमावर्ती गाँव मनो माजरा की कहानी है।"
+  },
+  "pa": {
+   "stem": "ਦੇਸ਼ ਦੀ ਵੰਡ ਬਾਰੇ ਨਾਵਲ 'ਟ੍ਰੇਨ ਟੂ ਪਾਕਿਸਤਾਨ' ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਭੀਸ਼ਮ ਸਾਹਨੀ",
+    "ਮੁਲਕ ਰਾਜ ਆਨੰਦ",
+    "ਖ਼ੁਸ਼ਵੰਤ ਸਿੰਘ",
+    "ਕ੍ਰਿਸ਼ਨ ਚੰਦਰ"
+   ],
+   "explanation": "1956 ਵਿੱਚ ਛਪਿਆ ਇਹ ਅੰਗਰੇਜ਼ੀ ਨਾਵਲ ਪੰਜਾਬ ਦੇ ਕਲਪਿਤ ਸਰਹੱਦੀ ਪਿੰਡ ਮਨੋ ਮਾਜਰਾ ਦੀ ਕਹਾਣੀ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-147-R05": {
+  "en": {
+   "stem": "Which Sufi poet of Lahore is also remembered as Madho Lal Hussain?",
+   "options": [
+    "Bulleh Shah",
+    "Sultan Bahu",
+    "Shah Hussain",
+    "Ali Haider"
+   ],
+   "explanation": "Shah Hussain (1538–1599) wrote Punjabi kafis. His name is joined with that of his close friend Madho Lal."
+  },
+  "hi": {
+   "stem": "लाहौर के किस सूफी कवि को माधो लाल हुसैन नाम से भी याद किया जाता है?",
+   "options": [
+    "बुल्ले शाह",
+    "सुल्तान बाहू",
+    "शाह हुसैन",
+    "अली हैदर"
+   ],
+   "explanation": "शाह हुसैन (1538–1599) ने पंजाबी काफियाँ लिखीं। उनका नाम उनके घनिष्ठ मित्र माधो लाल के नाम से जुड़ा है।"
+  },
+  "pa": {
+   "stem": "ਲਾਹੌਰ ਦੇ ਕਿਸ ਸੂਫ਼ੀ ਕਵੀ ਨੂੰ ਮਾਧੋ ਲਾਲ ਹੁਸੈਨ ਦੇ ਨਾਂ ਨਾਲ ਵੀ ਯਾਦ ਕੀਤਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ",
+    "ਸੁਲਤਾਨ ਬਾਹੂ",
+    "ਸ਼ਾਹ ਹੁਸੈਨ",
+    "ਅਲੀ ਹੈਦਰ"
+   ],
+   "explanation": "ਸ਼ਾਹ ਹੁਸੈਨ (1538–1599) ਨੇ ਪੰਜਾਬੀ ਕਾਫ਼ੀਆਂ ਲਿਖੀਆਂ। ਉਨ੍ਹਾਂ ਦਾ ਨਾਂ ਉਨ੍ਹਾਂ ਦੇ ਗੂੜ੍ਹੇ ਮਿੱਤਰ ਮਾਧੋ ਲਾਲ ਦੇ ਨਾਂ ਨਾਲ ਜੁੜਿਆ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-148-R05": {
+  "en": {
+   "stem": "Who first told the story of Heer in a Punjabi qissa, before Waris Shah?",
+   "options": [
+    "Hashim Shah",
+    "Fazal Shah",
+    "Damodar Gulati",
+    "Qadir Yar"
+   ],
+   "explanation": "Damodar, a poet of Jhang, wrote his Heer around the time of Akbar, long before Waris Shah's version of 1766."
+  },
+  "hi": {
+   "stem": "वारिस शाह से पहले हीर की कहानी को पंजाबी किस्से में सबसे पहले किसने लिखा?",
+   "options": [
+    "हाशिम शाह",
+    "फजल शाह",
+    "दामोदर गुलाटी",
+    "कादिर यार"
+   ],
+   "explanation": "झंग के कवि दामोदर ने अकबर के समय के आसपास अपनी हीर लिखी, जो वारिस शाह की 1766 की हीर से बहुत पहले की है।"
+  },
+  "pa": {
+   "stem": "ਵਾਰਿਸ ਸ਼ਾਹ ਤੋਂ ਪਹਿਲਾਂ ਹੀਰ ਦੀ ਕਹਾਣੀ ਨੂੰ ਪੰਜਾਬੀ ਕਿੱਸੇ ਵਿੱਚ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਹਾਸ਼ਮ ਸ਼ਾਹ",
+    "ਫ਼ਜ਼ਲ ਸ਼ਾਹ",
+    "ਦਮੋਦਰ ਗੁਲਾਟੀ",
+    "ਕਾਦਰਯਾਰ"
+   ],
+   "explanation": "ਝੰਗ ਦੇ ਕਵੀ ਦਮੋਦਰ ਨੇ ਅਕਬਰ ਦੇ ਸਮੇਂ ਦੇ ਨੇੜੇ ਆਪਣੀ ਹੀਰ ਲਿਖੀ, ਜੋ ਵਾਰਿਸ ਸ਼ਾਹ ਦੀ 1766 ਦੀ ਹੀਰ ਤੋਂ ਬਹੁਤ ਪਹਿਲਾਂ ਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-148-R06": {
+  "en": {
+   "stem": "Which poet, born in Ludhiana, wrote the Urdu poetry collection Talkhiyan?",
+   "options": [
+    "Kaifi Azmi",
+    "Faiz Ahmad Faiz",
+    "Majrooh Sultanpuri",
+    "Sahir Ludhianvi"
+   ],
+   "explanation": "Sahir Ludhianvi studied in Ludhiana and later became a leading lyricist of Hindi films."
+  },
+  "hi": {
+   "stem": "लुधियाना में जन्मे किस कवि ने उर्दू काव्य संग्रह 'तल्खियाँ' लिखा?",
+   "options": [
+    "कैफी आजमी",
+    "फैज अहमद फैज",
+    "मजरूह सुल्तानपुरी",
+    "साहिर लुधियानवी"
+   ],
+   "explanation": "साहिर लुधियानवी ने लुधियाना में पढ़ाई की और बाद में हिंदी फिल्मों के प्रमुख गीतकार बने।"
+  },
+  "pa": {
+   "stem": "ਲੁਧਿਆਣੇ ਵਿੱਚ ਜਨਮੇ ਕਿਸ ਕਵੀ ਨੇ ਉਰਦੂ ਕਾਵਿ ਸੰਗ੍ਰਹਿ 'ਤਲਖ਼ੀਆਂ' ਲਿਖਿਆ?",
+   "options": [
+    "ਕੈਫ਼ੀ ਆਜ਼ਮੀ",
+    "ਫ਼ੈਜ਼ ਅਹਿਮਦ ਫ਼ੈਜ਼",
+    "ਮਜਰੂਹ ਸੁਲਤਾਨਪੁਰੀ",
+    "ਸਾਹਿਰ ਲੁਧਿਆਣਵੀ"
+   ],
+   "explanation": "ਸਾਹਿਰ ਲੁਧਿਆਣਵੀ ਨੇ ਲੁਧਿਆਣੇ ਵਿੱਚ ਪੜ੍ਹਾਈ ਕੀਤੀ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਹਿੰਦੀ ਫ਼ਿਲਮਾਂ ਦੇ ਮੋਹਰੀ ਗੀਤਕਾਰ ਬਣੇ।"
+  }
+ },
+ "PGK-001-QL-149-R04": {
+  "en": {
+   "stem": "Raseedi Ticket is the autobiography of which writer?",
+   "options": [
+    "Dalip Kaur Tiwana",
+    "Amrita Pritam",
+    "Ajeet Cour",
+    "Nanak Singh"
+   ],
+   "explanation": "Amrita Pritam published Raseedi Ticket (Revenue Stamp) in 1976."
+  },
+  "hi": {
+   "stem": "'रसीदी टिकट' किस लेखक की आत्मकथा है?",
+   "options": [
+    "दलीप कौर टिवाणा",
+    "अमृता प्रीतम",
+    "अजीत कौर",
+    "नानक सिंह"
+   ],
+   "explanation": "अमृता प्रीतम ने अपनी आत्मकथा 'रसीदी टिकट' 1976 में प्रकाशित की।"
+  },
+  "pa": {
+   "stem": "'ਰਸੀਦੀ ਟਿਕਟ' ਕਿਸ ਲੇਖਕ ਦੀ ਸਵੈ-ਜੀਵਨੀ ਹੈ?",
+   "options": [
+    "ਦਲੀਪ ਕੌਰ ਟਿਵਾਣਾ",
+    "ਅੰਮ੍ਰਿਤਾ ਪ੍ਰੀਤਮ",
+    "ਅਜੀਤ ਕੌਰ",
+    "ਨਾਨਕ ਸਿੰਘ"
+   ],
+   "explanation": "ਅੰਮ੍ਰਿਤਾ ਪ੍ਰੀਤਮ ਨੇ ਆਪਣੀ ਸਵੈ-ਜੀਵਨੀ 'ਰਸੀਦੀ ਟਿਕਟ' 1976 ਵਿੱਚ ਛਪਵਾਈ।"
+  }
+ },
+ "PGK-001-QL-149-R05": {
+  "en": {
+   "stem": "Which poet won the Sahitya Akademi Award for Na Dhupe Na Chhaven?",
+   "options": [
+    "Surjit Patar",
+    "Harbhajan Singh",
+    "Mohan Singh",
+    "Pritam Singh Safeer"
+   ],
+   "explanation": "Dr Harbhajan Singh received the Punjabi award for this collection in 1969."
+  },
+  "hi": {
+   "stem": "'ना धुप्पे ना छावें' के लिए साहित्य अकादमी पुरस्कार किस कवि को मिला?",
+   "options": [
+    "सुरजीत पातर",
+    "हरभजन सिंह",
+    "मोहन सिंह",
+    "प्रीतम सिंह सफीर"
+   ],
+   "explanation": "डॉ. हरभजन सिंह को इस काव्य संग्रह के लिए 1969 में पंजाबी का पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "'ਨਾ ਧੁੱਪੇ ਨਾ ਛਾਵੇਂ' ਲਈ ਸਾਹਿਤ ਅਕਾਦਮੀ ਪੁਰਸਕਾਰ ਕਿਸ ਕਵੀ ਨੂੰ ਮਿਲਿਆ?",
+   "options": [
+    "ਸੁਰਜੀਤ ਪਾਤਰ",
+    "ਹਰਭਜਨ ਸਿੰਘ",
+    "ਮੋਹਨ ਸਿੰਘ",
+    "ਪ੍ਰੀਤਮ ਸਿੰਘ ਸਫ਼ੀਰ"
+   ],
+   "explanation": "ਡਾ. ਹਰਭਜਨ ਸਿੰਘ ਨੂੰ ਇਸ ਕਾਵਿ ਸੰਗ੍ਰਹਿ ਲਈ 1969 ਵਿੱਚ ਪੰਜਾਬੀ ਦਾ ਪੁਰਸਕਾਰ ਮਿਲਿਆ।"
+  }
+ },
+ "PGK-001-QL-149-R06": {
+  "en": {
+   "stem": "Which writer won the 1965 Sahitya Akademi Award for the story collection Ik Chhit Chanan Di?",
+   "options": [
+    "Kartar Singh Duggal",
+    "Kulwant Singh Virk",
+    "Sant Singh Sekhon",
+    "Sujan Singh"
+   ],
+   "explanation": "Kartar Singh Duggal wrote short stories, novels and plays in Punjabi and also headed the National Book Trust."
+  },
+  "hi": {
+   "stem": "कहानी संग्रह 'इक छिट चानण दी' के लिए 1965 का साहित्य अकादमी पुरस्कार किसे मिला?",
+   "options": [
+    "करतार सिंह दुग्गल",
+    "कुलवंत सिंह विर्क",
+    "संत सिंह सेखों",
+    "सुजान सिंह"
+   ],
+   "explanation": "करतार सिंह दुग्गल ने पंजाबी में कहानियाँ, उपन्यास और नाटक लिखे तथा नेशनल बुक ट्रस्ट का नेतृत्व भी किया।"
+  },
+  "pa": {
+   "stem": "ਕਹਾਣੀ ਸੰਗ੍ਰਹਿ 'ਇੱਕ ਛਿੱਟ ਚਾਨਣ ਦੀ' ਲਈ 1965 ਦਾ ਸਾਹਿਤ ਅਕਾਦਮੀ ਪੁਰਸਕਾਰ ਕਿਸ ਨੂੰ ਮਿਲਿਆ?",
+   "options": [
+    "ਕਰਤਾਰ ਸਿੰਘ ਦੁੱਗਲ",
+    "ਕੁਲਵੰਤ ਸਿੰਘ ਵਿਰਕ",
+    "ਸੰਤ ਸਿੰਘ ਸੇਖੋਂ",
+    "ਸੁਜਾਨ ਸਿੰਘ"
+   ],
+   "explanation": "ਕਰਤਾਰ ਸਿੰਘ ਦੁੱਗਲ ਨੇ ਪੰਜਾਬੀ ਵਿੱਚ ਕਹਾਣੀਆਂ, ਨਾਵਲ ਅਤੇ ਨਾਟਕ ਲਿਖੇ ਅਤੇ ਨੈਸ਼ਨਲ ਬੁੱਕ ਟਰੱਸਟ ਦੀ ਅਗਵਾਈ ਵੀ ਕੀਤੀ।"
+  }
+ },
+ "PGK-001-QL-150-R03": {
+  "en": {
+   "stem": "Which Punjabi poet is called 'Birha Da Sultan' for his poems of separation?",
+   "options": [
+    "Mohan Singh",
+    "Shiv Kumar Batalvi",
+    "Surjit Patar",
+    "Harbhajan Singh"
+   ],
+   "explanation": "The title, meaning king of the pain of separation, refers to the mood of Shiv Kumar Batalvi's poetry."
+  },
+  "hi": {
+   "stem": "विरह की कविताओं के कारण किस पंजाबी कवि को 'बिरहा दा सुल्तान' कहा जाता है?",
+   "options": [
+    "मोहन सिंह",
+    "शिव कुमार बटालवी",
+    "सुरजीत पातर",
+    "हरभजन सिंह"
+   ],
+   "explanation": "इस उपाधि का अर्थ है विरह की पीड़ा का सुल्तान, जो शिव कुमार बटालवी की कविता का मुख्य भाव है।"
+  },
+  "pa": {
+   "stem": "ਵਿਛੋੜੇ ਦੀਆਂ ਕਵਿਤਾਵਾਂ ਕਰਕੇ ਕਿਸ ਪੰਜਾਬੀ ਕਵੀ ਨੂੰ 'ਬਿਰਹਾ ਦਾ ਸੁਲਤਾਨ' ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਮੋਹਨ ਸਿੰਘ",
+    "ਸ਼ਿਵ ਕੁਮਾਰ ਬਟਾਲਵੀ",
+    "ਸੁਰਜੀਤ ਪਾਤਰ",
+    "ਹਰਭਜਨ ਸਿੰਘ"
+   ],
+   "explanation": "ਇਸ ਖ਼ਿਤਾਬ ਦਾ ਅਰਥ ਹੈ ਵਿਛੋੜੇ ਦੀ ਪੀੜ ਦਾ ਸੁਲਤਾਨ, ਜੋ ਸ਼ਿਵ ਕੁਮਾਰ ਬਟਾਲਵੀ ਦੀ ਕਵਿਤਾ ਦਾ ਮੁੱਖ ਭਾਵ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-150-R06": {
+  "en": {
+   "stem": "Which Punjabi writer received the Saraswati Samman for the novel Katha Kaho Urvashi?",
+   "options": [
+    "Ajeet Cour",
+    "Amrita Pritam",
+    "Gurdial Singh",
+    "Dalip Kaur Tiwana"
+   ],
+   "explanation": "Dalip Kaur Tiwana received the Saraswati Samman for 2001 for this novel."
+  },
+  "hi": {
+   "stem": "उपन्यास 'कथा कहो उर्वशी' के लिए किस पंजाबी लेखक को सरस्वती सम्मान मिला?",
+   "options": [
+    "अजीत कौर",
+    "अमृता प्रीतम",
+    "गुरदयाल सिंह",
+    "दलीप कौर टिवाणा"
+   ],
+   "explanation": "दलीप कौर टिवाणा को इस उपन्यास के लिए वर्ष 2001 का सरस्वती सम्मान मिला।"
+  },
+  "pa": {
+   "stem": "ਨਾਵਲ 'ਕਥਾ ਕਹੋ ਉਰਵਸ਼ੀ' ਲਈ ਕਿਸ ਪੰਜਾਬੀ ਲੇਖਕ ਨੂੰ ਸਰਸਵਤੀ ਸਨਮਾਨ ਮਿਲਿਆ?",
+   "options": [
+    "ਅਜੀਤ ਕੌਰ",
+    "ਅੰਮ੍ਰਿਤਾ ਪ੍ਰੀਤਮ",
+    "ਗੁਰਦਿਆਲ ਸਿੰਘ",
+    "ਦਲੀਪ ਕੌਰ ਟਿਵਾਣਾ"
+   ],
+   "explanation": "ਦਲੀਪ ਕੌਰ ਟਿਵਾਣਾ ਨੂੰ ਇਸ ਨਾਵਲ ਲਈ ਸਾਲ 2001 ਦਾ ਸਰਸਵਤੀ ਸਨਮਾਨ ਮਿਲਿਆ।"
+  }
+ },
+ "PGK-001-QL-151-R06": {
+  "en": {
+   "stem": "Who was the first woman to win the Sahitya Akademi Award?",
+   "options": [
+    "Amrita Pritam",
+    "Mahadevi Verma",
+    "Mahasweta Devi",
+    "Ajeet Cour"
+   ],
+   "explanation": "Amrita Pritam won it in 1956 for Sunehure, a long poem in Punjabi."
+  },
+  "hi": {
+   "stem": "साहित्य अकादमी पुरस्कार पाने वाली पहली महिला कौन थीं?",
+   "options": [
+    "अमृता प्रीतम",
+    "महादेवी वर्मा",
+    "महाश्वेता देवी",
+    "अजीत कौर"
+   ],
+   "explanation": "अमृता प्रीतम को यह पुरस्कार 1956 में पंजाबी की लंबी कविता 'सुनेहड़े' के लिए मिला।"
+  },
+  "pa": {
+   "stem": "ਸਾਹਿਤ ਅਕਾਦਮੀ ਪੁਰਸਕਾਰ ਲੈਣ ਵਾਲੀ ਪਹਿਲੀ ਔਰਤ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਅੰਮ੍ਰਿਤਾ ਪ੍ਰੀਤਮ",
+    "ਮਹਾਦੇਵੀ ਵਰਮਾ",
+    "ਮਹਾਸ਼ਵੇਤਾ ਦੇਵੀ",
+    "ਅਜੀਤ ਕੌਰ"
+   ],
+   "explanation": "ਅੰਮ੍ਰਿਤਾ ਪ੍ਰੀਤਮ ਨੂੰ ਇਹ ਪੁਰਸਕਾਰ 1956 ਵਿੱਚ ਪੰਜਾਬੀ ਦੀ ਲੰਮੀ ਕਵਿਤਾ 'ਸੁਨੇਹੜੇ' ਲਈ ਮਿਲਿਆ।"
+  }
+ },
+ "PGK-001-QL-152-R02": {
+  "en": {
+   "stem": "Who wrote the famous Partition story Toba Tek Singh?",
+   "options": [
+    "Kartar Singh Duggal",
+    "Khushwant Singh",
+    "Bhisham Sahni",
+    "Saadat Hasan Manto"
+   ],
+   "explanation": "Manto, who wrote in Urdu, was born near Samrala in Ludhiana district."
+  },
+  "hi": {
+   "stem": "भारत विभाजन पर प्रसिद्ध कहानी 'टोबा टेक सिंह' किसने लिखी?",
+   "options": [
+    "करतार सिंह दुग्गल",
+    "खुशवंत सिंह",
+    "भीष्म साहनी",
+    "सआदत हसन मंटो"
+   ],
+   "explanation": "उर्दू में लिखने वाले मंटो का जन्म लुधियाना जिले में समराला के निकट हुआ था।"
+  },
+  "pa": {
+   "stem": "ਦੇਸ਼ ਦੀ ਵੰਡ ਬਾਰੇ ਮਸ਼ਹੂਰ ਕਹਾਣੀ 'ਟੋਭਾ ਟੇਕ ਸਿੰਘ' ਕਿਸ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਕਰਤਾਰ ਸਿੰਘ ਦੁੱਗਲ",
+    "ਖ਼ੁਸ਼ਵੰਤ ਸਿੰਘ",
+    "ਭੀਸ਼ਮ ਸਾਹਨੀ",
+    "ਸਆਦਤ ਹਸਨ ਮੰਟੋ"
+   ],
+   "explanation": "ਉਰਦੂ ਵਿੱਚ ਲਿਖਣ ਵਾਲੇ ਮੰਟੋ ਦਾ ਜਨਮ ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸਮਰਾਲੇ ਦੇ ਨੇੜੇ ਹੋਇਆ ਸੀ।"
+  }
+ },
+ "PGK-001-QL-153-R06": {
+  "en": {
+   "stem": "Which novel won Jaswant Singh Kanwal the Sahitya Akademi Award?",
+   "options": [
+    "Pinjar",
+    "Adh Chanani Raat",
+    "Eho Hamara Jiwana",
+    "Toshali Di Hanso"
+   ],
+   "explanation": "Jaswant Singh Kanwal of Dhudike, Moga district, won the Punjabi award for this novel in 1997."
+  },
+  "hi": {
+   "stem": "जसवंत सिंह कंवल को किस उपन्यास के लिए साहित्य अकादमी पुरस्कार मिला?",
+   "options": [
+    "पिंजर",
+    "अध चानणी रात",
+    "एहो हमारा जीवणा",
+    "तोशाली दी हंसो"
+   ],
+   "explanation": "मोगा जिले के ढुडीके के जसवंत सिंह कंवल को इस उपन्यास के लिए 1997 में पंजाबी का पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "ਜਸਵੰਤ ਸਿੰਘ ਕੰਵਲ ਨੂੰ ਕਿਸ ਨਾਵਲ ਲਈ ਸਾਹਿਤ ਅਕਾਦਮੀ ਪੁਰਸਕਾਰ ਮਿਲਿਆ?",
+   "options": [
+    "ਪਿੰਜਰ",
+    "ਅੱਧ ਚਾਨਣੀ ਰਾਤ",
+    "ਏਹੁ ਹਮਾਰਾ ਜੀਵਣਾ",
+    "ਤੋਸ਼ਾਲੀ ਦੀ ਹੰਸੋ"
+   ],
+   "explanation": "ਮੋਗਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਢੁੱਡੀਕੇ ਦੇ ਜਸਵੰਤ ਸਿੰਘ ਕੰਵਲ ਨੂੰ ਇਸ ਨਾਵਲ ਲਈ 1997 ਵਿੱਚ ਪੰਜਾਬੀ ਦਾ ਪੁਰਸਕਾਰ ਮਿਲਿਆ।"
+  }
+ },
+ "PGK-001-QL-154-R06": {
+  "en": {
+   "stem": "Which famous dhadhi won the 1974 Sahitya Akademi Award for the novel Jug Badal Gaya?",
+   "options": [
+    "Gurdial Singh",
+    "Sohan Singh Seetal",
+    "Jaswant Singh Kanwal",
+    "Kuldeep Manak"
+   ],
+   "explanation": "Giani Sohan Singh Seetal led a well-known dhadhi group and also wrote on Sikh history."
+  },
+  "hi": {
+   "stem": "किस प्रसिद्ध ढाडी को उपन्यास 'जुग बदल गया' के लिए 1974 का साहित्य अकादमी पुरस्कार मिला?",
+   "options": [
+    "गुरदयाल सिंह",
+    "सोहन सिंह सीतल",
+    "जसवंत सिंह कंवल",
+    "कुलदीप माणक"
+   ],
+   "explanation": "ज्ञानी सोहन सिंह सीतल एक प्रसिद्ध ढाडी जत्थे के नेता थे और उन्होंने सिख इतिहास पर भी लिखा।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਮਸ਼ਹੂਰ ਢਾਡੀ ਨੂੰ ਨਾਵਲ 'ਜੁੱਗ ਬਦਲ ਗਿਆ' ਲਈ 1974 ਦਾ ਸਾਹਿਤ ਅਕਾਦਮੀ ਪੁਰਸਕਾਰ ਮਿਲਿਆ?",
+   "options": [
+    "ਗੁਰਦਿਆਲ ਸਿੰਘ",
+    "ਸੋਹਣ ਸਿੰਘ ਸੀਤਲ",
+    "ਜਸਵੰਤ ਸਿੰਘ ਕੰਵਲ",
+    "ਕੁਲਦੀਪ ਮਾਣਕ"
+   ],
+   "explanation": "ਗਿਆਨੀ ਸੋਹਣ ਸਿੰਘ ਸੀਤਲ ਇੱਕ ਮਸ਼ਹੂਰ ਢਾਡੀ ਜਥੇ ਦੇ ਆਗੂ ਸਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੇ ਸਿੱਖ ਇਤਿਹਾਸ ਬਾਰੇ ਵੀ ਲਿਖਿਆ।"
+  }
+ },
+ "PGK-001-QL-155-R03": {
+  "en": {
+   "stem": "What is a durrie, a traditional craft made by women in Punjab's villages?",
+   "options": [
+    "Painted clay pot",
+    "Carved wooden chest",
+    "Woven cotton floor spread",
+    "Beaten brass plate"
+   ],
+   "explanation": "Durries are flat-woven on a loom in bright geometric designs and were often part of a bride's gifts."
+  },
+  "hi": {
+   "stem": "पंजाब के गाँवों में महिलाओं द्वारा बनाई जाने वाली पारंपरिक 'दरी' क्या है?",
+   "options": [
+    "चित्रित मिट्टी का घड़ा",
+    "नक्काशीदार लकड़ी का संदूक",
+    "सूती बुना हुआ बिछावन",
+    "पीटी हुई पीतल की थाली"
+   ],
+   "explanation": "दरियाँ करघे पर चटक ज्यामितीय नमूनों में बुनी जाती हैं और अक्सर दुल्हन के उपहारों में दी जाती थीं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਪਿੰਡਾਂ ਵਿੱਚ ਔਰਤਾਂ ਵੱਲੋਂ ਬਣਾਈ ਜਾਣ ਵਾਲੀ ਰਵਾਇਤੀ 'ਦਰੀ' ਕੀ ਹੈ?",
+   "options": [
+    "ਚਿੱਤਰਿਆ ਮਿੱਟੀ ਦਾ ਘੜਾ",
+    "ਉੱਕਰਿਆ ਲੱਕੜ ਦਾ ਸੰਦੂਕ",
+    "ਸੂਤੀ ਬੁਣਿਆ ਵਿਛਾਉਣਾ",
+    "ਕੁੱਟੀ ਹੋਈ ਪਿੱਤਲ ਦੀ ਥਾਲੀ"
+   ],
+   "explanation": "ਦਰੀਆਂ ਅੱਡੇ ਉੱਤੇ ਗੂੜ੍ਹੇ ਜਿਓਮੈਟਰੀ ਵਾਲੇ ਨਮੂਨਿਆਂ ਵਿੱਚ ਬੁਣੀਆਂ ਜਾਂਦੀਆਂ ਹਨ ਅਤੇ ਅਕਸਰ ਦਾਜ ਵਿੱਚ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਸਨ।"
+  }
+ },
+ "PGK-001-QL-155-R06": {
+  "en": {
+   "stem": "Which folk singer made the Punjabi 'Jugni' style widely popular?",
+   "options": [
+    "Lal Chand Yamla Jatt",
+    "Alam Lohar",
+    "Kuldeep Manak",
+    "Asa Singh Mastana"
+   ],
+   "explanation": "Alam Lohar, who played the chimta, spread Jugni songs through his stage shows and records."
+  },
+  "hi": {
+   "stem": "पंजाबी 'जुगनी' शैली को किस लोक गायक ने व्यापक रूप से लोकप्रिय बनाया?",
+   "options": [
+    "लाल चंद यमला जट्ट",
+    "आलम लोहार",
+    "कुलदीप माणक",
+    "आसा सिंह मस्ताना"
+   ],
+   "explanation": "चिमटा बजाने वाले आलम लोहार ने मंच और रिकॉर्ड के जरिए जुगनी गीतों को फैलाया।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬੀ 'ਜੁਗਨੀ' ਗਾਇਕੀ ਨੂੰ ਕਿਸ ਲੋਕ ਗਾਇਕ ਨੇ ਵੱਡੇ ਪੱਧਰ ਉੱਤੇ ਹਰਮਨ-ਪਿਆਰਾ ਬਣਾਇਆ?",
+   "options": [
+    "ਲਾਲ ਚੰਦ ਯਮਲਾ ਜੱਟ",
+    "ਆਲਮ ਲੁਹਾਰ",
+    "ਕੁਲਦੀਪ ਮਾਣਕ",
+    "ਆਸਾ ਸਿੰਘ ਮਸਤਾਨਾ"
+   ],
+   "explanation": "ਚਿਮਟਾ ਵਜਾਉਣ ਵਾਲੇ ਆਲਮ ਲੁਹਾਰ ਨੇ ਸਟੇਜ ਅਤੇ ਰਿਕਾਰਡਾਂ ਰਾਹੀਂ ਜੁਗਨੀ ਦੇ ਗੀਤ ਫੈਲਾਏ।"
+  }
+ },
+ "PGK-001-QL-156-R02": {
+  "en": {
+   "stem": "What is phulkari called when the embroidery covers the whole cloth?",
+   "options": [
+    "Khes",
+    "Chope",
+    "Durrie",
+    "Bagh"
+   ],
+   "explanation": "Bagh means garden. The stitches are so close that the base cloth can hardly be seen."
+  },
+  "hi": {
+   "stem": "जब कढ़ाई पूरे कपड़े को ढक ले, तो ऐसी फुलकारी को क्या कहते हैं?",
+   "options": [
+    "खेस",
+    "चोप",
+    "दरी",
+    "बाग"
+   ],
+   "explanation": "बाग का अर्थ बगीचा है। इसमें टाँके इतने पास होते हैं कि नीचे का कपड़ा मुश्किल से दिखता है।"
+  },
+  "pa": {
+   "stem": "ਜਦੋਂ ਕਢਾਈ ਸਾਰੇ ਕੱਪੜੇ ਨੂੰ ਢਕ ਲਵੇ, ਤਾਂ ਅਜਿਹੀ ਫੁਲਕਾਰੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਖੇਸ",
+    "ਚੋਪ",
+    "ਦਰੀ",
+    "ਬਾਗ਼"
+   ],
+   "explanation": "ਬਾਗ਼ ਵਿੱਚ ਟਾਂਕੇ ਇੰਨੇ ਨੇੜੇ ਹੁੰਦੇ ਹਨ ਕਿ ਹੇਠਲਾ ਕੱਪੜਾ ਮਸਾਂ ਹੀ ਦਿਸਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-156-R06": {
+  "en": {
+   "stem": "Punjab shares the GI tag of Phulkari with which two States?",
+   "options": [
+    "Haryana and Rajasthan",
+    "Haryana and Himachal Pradesh",
+    "Rajasthan and Gujarat",
+    "Uttar Pradesh and Haryana"
+   ],
+   "explanation": "The Geographical Indication for Phulkari embroidery was registered in 2010 for Punjab, Haryana and Rajasthan."
+  },
+  "hi": {
+   "stem": "पंजाब फुलकारी का भौगोलिक संकेत (जीआई टैग) किन दो राज्यों के साथ साझा करता है?",
+   "options": [
+    "हरियाणा और राजस्थान",
+    "हरियाणा और हिमाचल प्रदेश",
+    "राजस्थान और गुजरात",
+    "उत्तर प्रदेश और हरियाणा"
+   ],
+   "explanation": "फुलकारी कढ़ाई का भौगोलिक संकेत 2010 में पंजाब, हरियाणा और राजस्थान के लिए पंजीकृत हुआ।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਫੁਲਕਾਰੀ ਦਾ ਭੂਗੋਲਿਕ ਸੰਕੇਤ (ਜੀ.ਆਈ. ਟੈਗ) ਕਿਹੜੇ ਦੋ ਰਾਜਾਂ ਨਾਲ ਸਾਂਝਾ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਹਰਿਆਣਾ ਅਤੇ ਰਾਜਸਥਾਨ",
+    "ਹਰਿਆਣਾ ਅਤੇ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਰਾਜਸਥਾਨ ਅਤੇ ਗੁਜਰਾਤ",
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਅਤੇ ਹਰਿਆਣਾ"
+   ],
+   "explanation": "ਫੁਲਕਾਰੀ ਕਢਾਈ ਦਾ ਭੂਗੋਲਿਕ ਸੰਕੇਤ 2010 ਵਿੱਚ ਪੰਜਾਬ, ਹਰਿਆਣਾ ਅਤੇ ਰਾਜਸਥਾਨ ਲਈ ਰਜਿਸਟਰ ਹੋਇਆ।"
+  }
+ },
+ "PGK-001-QL-157-R06": {
+  "en": {
+   "stem": "To which gharana did the classical singer Bade Ghulam Ali Khan belong?",
+   "options": [
+    "Gwalior gharana",
+    "Patiala gharana",
+    "Kirana gharana",
+    "Jaipur gharana"
+   ],
+   "explanation": "He was the best-known singer of the Patiala gharana, famous for khayal and thumri."
+  },
+  "hi": {
+   "stem": "शास्त्रीय गायक बड़े गुलाम अली खाँ किस घराने से थे?",
+   "options": [
+    "ग्वालियर घराना",
+    "पटियाला घराना",
+    "किराना घराना",
+    "जयपुर घराना"
+   ],
+   "explanation": "वे पटियाला घराने के सबसे प्रसिद्ध गायक थे और खयाल तथा ठुमरी के लिए जाने जाते थे।"
+  },
+  "pa": {
+   "stem": "ਸ਼ਾਸਤਰੀ ਗਾਇਕ ਬੜੇ ਗ਼ੁਲਾਮ ਅਲੀ ਖ਼ਾਂ ਕਿਸ ਘਰਾਣੇ ਦੇ ਸਨ?",
+   "options": [
+    "ਗਵਾਲੀਅਰ ਘਰਾਣਾ",
+    "ਪਟਿਆਲਾ ਘਰਾਣਾ",
+    "ਕਿਰਾਨਾ ਘਰਾਣਾ",
+    "ਜੈਪੁਰ ਘਰਾਣਾ"
+   ],
+   "explanation": "ਉਹ ਪਟਿਆਲਾ ਘਰਾਣੇ ਦੇ ਸਭ ਤੋਂ ਮਸ਼ਹੂਰ ਗਾਇਕ ਸਨ ਅਤੇ ਖ਼ਿਆਲ ਅਤੇ ਠੁਮਰੀ ਲਈ ਜਾਣੇ ਜਾਂਦੇ ਸਨ।"
+  }
+ },
+ "PGK-001-QL-158-R01": {
+  "en": {
+   "stem": "Which playback singer was born at Kotla Sultan Singh near Amritsar?",
+   "options": [
+    "Mohammed Rafi",
+    "Kishore Kumar",
+    "Mahendra Kapoor",
+    "Jagjit Singh"
+   ],
+   "explanation": "Mohammed Rafi was born in this village in 1924 and received the Padma Shri in 1967."
+  },
+  "hi": {
+   "stem": "अमृतसर के निकट कोटला सुल्तान सिंह में किस पार्श्व गायक का जन्म हुआ?",
+   "options": [
+    "मोहम्मद रफी",
+    "किशोर कुमार",
+    "महेंद्र कपूर",
+    "जगजीत सिंह"
+   ],
+   "explanation": "मोहम्मद रफी का जन्म 1924 में इस गाँव में हुआ और उन्हें 1967 में पद्म श्री मिला।"
+  },
+  "pa": {
+   "stem": "ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਨੇੜੇ ਕੋਟਲਾ ਸੁਲਤਾਨ ਸਿੰਘ ਵਿੱਚ ਕਿਸ ਪਿੱਠਵਰਤੀ ਗਾਇਕ ਦਾ ਜਨਮ ਹੋਇਆ?",
+   "options": [
+    "ਮੁਹੰਮਦ ਰਫ਼ੀ",
+    "ਕਿਸ਼ੋਰ ਕੁਮਾਰ",
+    "ਮਹਿੰਦਰ ਕਪੂਰ",
+    "ਜਗਜੀਤ ਸਿੰਘ"
+   ],
+   "explanation": "ਮੁਹੰਮਦ ਰਫ਼ੀ ਦਾ ਜਨਮ 1924 ਵਿੱਚ ਇਸ ਪਿੰਡ ਵਿੱਚ ਹੋਇਆ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ 1967 ਵਿੱਚ ਪਦਮ ਸ਼੍ਰੀ ਮਿਲਿਆ।"
+  }
+ },
+ "PGK-001-QL-158-R02": {
+  "en": {
+   "stem": "Which film actor from Ludhiana district was known as the 'He-Man' of Hindi cinema?",
+   "options": [
+    "Rajesh Khanna",
+    "Vinod Khanna",
+    "Dharmendra",
+    "Jeetendra"
+   ],
+   "explanation": "Dharmendra was born at Nasrali village in Ludhiana district and received the Padma Bhushan in 2012."
+  },
+  "hi": {
+   "stem": "लुधियाना जिले के किस अभिनेता को हिंदी सिनेमा का 'ही-मैन' कहा जाता था?",
+   "options": [
+    "राजेश खन्ना",
+    "विनोद खन्ना",
+    "धर्मेंद्र",
+    "जीतेंद्र"
+   ],
+   "explanation": "धर्मेंद्र का जन्म लुधियाना जिले के नसराली गाँव में हुआ और उन्हें 2012 में पद्म भूषण मिला।"
+  },
+  "pa": {
+   "stem": "ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਕਿਸ ਅਦਾਕਾਰ ਨੂੰ ਹਿੰਦੀ ਸਿਨੇਮਾ ਦਾ 'ਹੀ-ਮੈਨ' ਕਿਹਾ ਜਾਂਦਾ ਸੀ?",
+   "options": [
+    "ਰਾਜੇਸ਼ ਖੰਨਾ",
+    "ਵਿਨੋਦ ਖੰਨਾ",
+    "ਧਰਮਿੰਦਰ",
+    "ਜਤਿੰਦਰ"
+   ],
+   "explanation": "ਧਰਮਿੰਦਰ ਦਾ ਜਨਮ ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਨਸਰਾਲੀ ਪਿੰਡ ਵਿੱਚ ਹੋਇਆ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ 2012 ਵਿੱਚ ਪਦਮ ਭੂਸ਼ਣ ਮਿਲਿਆ।"
+  }
+ },
+ "PGK-001-QL-158-R06": {
+  "en": {
+   "stem": "Which ghazal singer studied at DAV College, Jalandhar and received the Padma Bhushan in 2003?",
+   "options": [
+    "Bhupinder Singh",
+    "Pankaj Udhas",
+    "Talat Mahmood",
+    "Jagjit Singh"
+   ],
+   "explanation": "Jagjit Singh, born at Sri Ganganagar to a Punjabi family, brought ghazals to a mass audience."
+  },
+  "hi": {
+   "stem": "डीएवी कॉलेज, जालंधर में पढ़े किस गजल गायक को 2003 में पद्म भूषण मिला?",
+   "options": [
+    "भूपिंदर सिंह",
+    "पंकज उधास",
+    "तलत महमूद",
+    "जगजीत सिंह"
+   ],
+   "explanation": "श्रीगंगानगर के एक पंजाबी परिवार में जन्मे जगजीत सिंह ने गजल को आम श्रोताओं तक पहुँचाया।"
+  },
+  "pa": {
+   "stem": "ਡੀ.ਏ.ਵੀ. ਕਾਲਜ, ਜਲੰਧਰ ਵਿੱਚ ਪੜ੍ਹੇ ਕਿਸ ਗ਼ਜ਼ਲ ਗਾਇਕ ਨੂੰ 2003 ਵਿੱਚ ਪਦਮ ਭੂਸ਼ਣ ਮਿਲਿਆ?",
+   "options": [
+    "ਭੁਪਿੰਦਰ ਸਿੰਘ",
+    "ਪੰਕਜ ਉਧਾਸ",
+    "ਤਲਤ ਮਹਿਮੂਦ",
+    "ਜਗਜੀਤ ਸਿੰਘ"
+   ],
+   "explanation": "ਸ੍ਰੀ ਗੰਗਾਨਗਰ ਦੇ ਇੱਕ ਪੰਜਾਬੀ ਪਰਿਵਾਰ ਵਿੱਚ ਜਨਮੇ ਜਗਜੀਤ ਸਿੰਘ ਨੇ ਗ਼ਜ਼ਲ ਨੂੰ ਆਮ ਸਰੋਤਿਆਂ ਤੱਕ ਪਹੁੰਚਾਇਆ।"
+  }
+ },
+ "PGK-001-QL-159-R05": {
+  "en": {
+   "stem": "What are kalire, worn by brides in Punjab?",
+   "options": [
+    "Ornaments hung from the bangles",
+    "Rings worn on the toes",
+    "Pins fixed in the hair",
+    "Chains tied at the waist"
+   ],
+   "explanation": "Kalire are umbrella-shaped ornaments tied to the bride's chooda by her sisters and friends."
+  },
+  "hi": {
+   "stem": "पंजाब में दुल्हन द्वारा पहने जाने वाले 'कलीरे' क्या हैं?",
+   "options": [
+    "चूड़ियों से लटकने वाले आभूषण",
+    "पैर की उँगलियों की अँगूठियाँ",
+    "बालों में लगाई जाने वाली सुइयाँ",
+    "कमर पर बाँधी जाने वाली जंजीर"
+   ],
+   "explanation": "कलीरे छतरी के आकार के आभूषण हैं, जिन्हें बहनें और सहेलियाँ दुल्हन के चूड़े में बाँधती हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਲਾੜੀ ਵੱਲੋਂ ਪਹਿਨੇ ਜਾਣ ਵਾਲੇ 'ਕਲੀਰੇ' ਕੀ ਹਨ?",
+   "options": [
+    "ਚੂੜੀਆਂ ਨਾਲ ਲਟਕਦੇ ਗਹਿਣੇ",
+    "ਪੈਰਾਂ ਦੀਆਂ ਉਂਗਲਾਂ ਦੀਆਂ ਮੁੰਦਰੀਆਂ",
+    "ਵਾਲਾਂ ਵਿੱਚ ਲਾਉਣ ਵਾਲੀਆਂ ਸੂਈਆਂ",
+    "ਲੱਕ ਉੱਤੇ ਬੰਨ੍ਹਣ ਵਾਲੀ ਜ਼ੰਜੀਰ"
+   ],
+   "explanation": "ਕਲੀਰੇ ਛਤਰੀ ਵਰਗੇ ਗਹਿਣੇ ਹਨ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਭੈਣਾਂ ਅਤੇ ਸਹੇਲੀਆਂ ਲਾੜੀ ਦੇ ਚੂੜੇ ਨਾਲ ਬੰਨ੍ਹਦੀਆਂ ਹਨ।"
+  }
+ },
+ "PGK-001-QL-159-R06": {
+  "en": {
+   "stem": "Which tabla maestro of the Punjab gharana was the father of Zakir Hussain?",
+   "options": [
+    "Ahmed Jan Thirakwa",
+    "Alla Rakha",
+    "Kishan Maharaj",
+    "Shamta Prasad"
+   ],
+   "explanation": "Ustad Alla Rakha played for many years with Ravi Shankar and made the Punjab gharana known abroad."
+  },
+  "hi": {
+   "stem": "पंजाब घराने के कौन-से तबला वादक जाकिर हुसैन के पिता थे?",
+   "options": [
+    "अहमद जान थिरकवा",
+    "अल्ला रक्खा",
+    "किशन महाराज",
+    "शामता प्रसाद"
+   ],
+   "explanation": "उस्ताद अल्ला रक्खा ने कई वर्षों तक रविशंकर के साथ तबला बजाया और पंजाब घराने को विदेशों में पहचान दिलाई।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਘਰਾਣੇ ਦੇ ਕਿਹੜੇ ਤਬਲਾ ਵਾਦਕ ਜ਼ਾਕਿਰ ਹੁਸੈਨ ਦੇ ਪਿਤਾ ਸਨ?",
+   "options": [
+    "ਅਹਿਮਦ ਜਾਨ ਥਿਰਕਵਾ",
+    "ਅੱਲ੍ਹਾ ਰੱਖਾ",
+    "ਕਿਸ਼ਨ ਮਹਾਰਾਜ",
+    "ਸ਼ਾਮਤਾ ਪ੍ਰਸਾਦ"
+   ],
+   "explanation": "ਉਸਤਾਦ ਅੱਲ੍ਹਾ ਰੱਖਾ ਨੇ ਕਈ ਸਾਲ ਰਵੀ ਸ਼ੰਕਰ ਨਾਲ ਤਬਲਾ ਵਜਾਇਆ ਅਤੇ ਪੰਜਾਬ ਘਰਾਣੇ ਨੂੰ ਵਿਦੇਸ਼ਾਂ ਵਿੱਚ ਪਛਾਣ ਦਿਵਾਈ।"
+  }
+ },
+ "PGK-001-QL-160-R01": {
+  "en": {
+   "stem": "Which singer began her career as a child in the 1930s Punjabi film Pind Di Kudi?",
+   "options": [
+    "Shamshad Begum",
+    "Surinder Kaur",
+    "Suraiya",
+    "Noor Jehan"
+   ],
+   "explanation": "Noor Jehan of Kasur acted and sang in this early Punjabi sound film directed by K. D. Mehra."
+  },
+  "hi": {
+   "stem": "1930 के दशक की पंजाबी फिल्म 'पिंड दी कुड़ी' से किस गायिका ने बचपन में शुरुआत की?",
+   "options": [
+    "शमशाद बेगम",
+    "सुरिंदर कौर",
+    "सुरैया",
+    "नूरजहाँ"
+   ],
+   "explanation": "कसूर की नूरजहाँ ने के. डी. मेहरा की इस आरंभिक बोलती पंजाबी फिल्म में अभिनय और गायन किया।"
+  },
+  "pa": {
+   "stem": "1930 ਦੇ ਦਹਾਕੇ ਦੀ ਪੰਜਾਬੀ ਫ਼ਿਲਮ 'ਪਿੰਡ ਦੀ ਕੁੜੀ' ਤੋਂ ਕਿਸ ਗਾਇਕਾ ਨੇ ਬਚਪਨ ਵਿੱਚ ਸ਼ੁਰੂਆਤ ਕੀਤੀ?",
+   "options": [
+    "ਸ਼ਮਸ਼ਾਦ ਬੇਗ਼ਮ",
+    "ਸੁਰਿੰਦਰ ਕੌਰ",
+    "ਸੁਰੱਈਆ",
+    "ਨੂਰਜਹਾਂ"
+   ],
+   "explanation": "ਕਸੂਰ ਦੀ ਨੂਰਜਹਾਂ ਨੇ ਕੇ. ਡੀ. ਮਹਿਰਾ ਦੀ ਇਸ ਮੁੱਢਲੀ ਬੋਲਦੀ ਪੰਜਾਬੀ ਫ਼ਿਲਮ ਵਿੱਚ ਅਦਾਕਾਰੀ ਅਤੇ ਗਾਇਕੀ ਕੀਤੀ।"
+  }
+ },
+ "PGK-001-QL-160-R02": {
+  "en": {
+   "stem": "Which Punjabi singer became the first to perform in Punjabi at the Coachella festival, in 2023?",
+   "options": [
+    "Gurdas Maan",
+    "Harbhajan Mann",
+    "Diljit Dosanjh",
+    "Daler Mehndi"
+   ],
+   "explanation": "Diljit Dosanjh comes from Dosanjh Kalan village in Jalandhar district."
+  },
+  "hi": {
+   "stem": "2023 में कोचेला संगीत समारोह में पंजाबी में प्रस्तुति देने वाले पहले गायक कौन बने?",
+   "options": [
+    "गुरदास मान",
+    "हरभजन मान",
+    "दिलजीत दोसांझ",
+    "दलेर मेहंदी"
+   ],
+   "explanation": "दिलजीत दोसांझ जालंधर जिले के दोसांझ कलाँ गाँव से हैं।"
+  },
+  "pa": {
+   "stem": "2023 ਵਿੱਚ ਕੋਚੇਲਾ ਸੰਗੀਤ ਮੇਲੇ ਵਿੱਚ ਪੰਜਾਬੀ ਵਿੱਚ ਗਾਉਣ ਵਾਲੇ ਪਹਿਲੇ ਗਾਇਕ ਕੌਣ ਬਣੇ?",
+   "options": [
+    "ਗੁਰਦਾਸ ਮਾਨ",
+    "ਹਰਭਜਨ ਮਾਨ",
+    "ਦਿਲਜੀਤ ਦੋਸਾਂਝ",
+    "ਦਲੇਰ ਮਹਿੰਦੀ"
+   ],
+   "explanation": "ਦਿਲਜੀਤ ਦੋਸਾਂਝ ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਦੋਸਾਂਝ ਕਲਾਂ ਪਿੰਡ ਦੇ ਹਨ।"
+  }
+ },
+ "PGK-001-QL-160-R03": {
+  "en": {
+   "stem": "The Sufi singing pair Puran Chand and Pyare Lal are known by which name?",
+   "options": [
+    "Wadali Brothers",
+    "Sabri Brothers",
+    "Nooran Sisters",
+    "Warsi Brothers"
+   ],
+   "explanation": "The brothers came from Guru Ki Wadali in Amritsar district and sang the poetry of Punjabi Sufis."
+  },
+  "hi": {
+   "stem": "सूफी गायक जोड़ी पूरन चंद और प्यारे लाल किस नाम से जानी जाती है?",
+   "options": [
+    "वडाली बंधु",
+    "साबरी बंधु",
+    "नूराँ सिस्टर्स",
+    "वारसी बंधु"
+   ],
+   "explanation": "दोनों भाई अमृतसर जिले के गुरु की वडाली से थे और पंजाबी सूफी कवियों का कलाम गाते थे।"
+  },
+  "pa": {
+   "stem": "ਸੂਫ਼ੀ ਗਾਇਕ ਜੋੜੀ ਪੂਰਨ ਚੰਦ ਅਤੇ ਪਿਆਰੇ ਲਾਲ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਵਡਾਲੀ ਭਰਾ",
+    "ਸਾਬਰੀ ਭਰਾ",
+    "ਨੂਰਾਂ ਭੈਣਾਂ",
+    "ਵਾਰਸੀ ਭਰਾ"
+   ],
+   "explanation": "ਦੋਵੇਂ ਭਰਾ ਅੰਮ੍ਰਿਤਸਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਗੁਰੂ ਕੀ ਵਡਾਲੀ ਦੇ ਸਨ ਅਤੇ ਪੰਜਾਬੀ ਸੂਫ਼ੀ ਕਵੀਆਂ ਦਾ ਕਲਾਮ ਗਾਉਂਦੇ ਸਨ।"
+  }
+ },
+ "PGK-001-QL-160-R04": {
+  "en": {
+   "stem": "In which Punjab city is the memorial to the singer and actor K. L. Saigal?",
+   "options": [
+    "Amritsar",
+    "Jalandhar",
+    "Ludhiana",
+    "Patiala"
+   ],
+   "explanation": "K. L. Saigal's family belonged to Jalandhar, where he died in 1947."
+  },
+  "hi": {
+   "stem": "गायक और अभिनेता के. एल. सहगल का स्मारक पंजाब के किस शहर में है?",
+   "options": [
+    "अमृतसर",
+    "जालंधर",
+    "लुधियाना",
+    "पटियाला"
+   ],
+   "explanation": "के. एल. सहगल का परिवार जालंधर का था, जहाँ 1947 में उनका निधन हुआ।"
+  },
+  "pa": {
+   "stem": "ਗਾਇਕ ਅਤੇ ਅਦਾਕਾਰ ਕੇ. ਐੱਲ. ਸਹਿਗਲ ਦੀ ਯਾਦਗਾਰ ਪੰਜਾਬ ਦੇ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਜਲੰਧਰ",
+    "ਲੁਧਿਆਣਾ",
+    "ਪਟਿਆਲਾ"
+   ],
+   "explanation": "ਕੇ. ਐੱਲ. ਸਹਿਗਲ ਦਾ ਪਰਿਵਾਰ ਜਲੰਧਰ ਦਾ ਸੀ, ਜਿੱਥੇ 1947 ਵਿੱਚ ਉਨ੍ਹਾਂ ਦਾ ਦਿਹਾਂਤ ਹੋਇਆ।"
+  }
+ },
+ "PGK-001-QL-160-R05": {
+  "en": {
+   "stem": "Which film star, born in Amritsar in 1942, is called the first superstar of Hindi cinema?",
+   "options": [
+    "Dev Anand",
+    "Raj Kapoor",
+    "Rajesh Khanna",
+    "Sunil Dutt"
+   ],
+   "explanation": "Rajesh Khanna had a long run of hit films from 1969 to 1971 and later sat in the Lok Sabha."
+  },
+  "hi": {
+   "stem": "1942 में अमृतसर में जन्मे किस अभिनेता को हिंदी सिनेमा का पहला सुपरस्टार कहा जाता है?",
+   "options": [
+    "देव आनंद",
+    "राज कपूर",
+    "राजेश खन्ना",
+    "सुनील दत्त"
+   ],
+   "explanation": "राजेश खन्ना ने 1969 से 1971 तक लगातार सफल फिल्में दीं और बाद में लोकसभा सदस्य भी रहे।"
+  },
+  "pa": {
+   "stem": "1942 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਜਨਮੇ ਕਿਸ ਅਦਾਕਾਰ ਨੂੰ ਹਿੰਦੀ ਸਿਨੇਮਾ ਦਾ ਪਹਿਲਾ ਸੁਪਰਸਟਾਰ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਦੇਵ ਆਨੰਦ",
+    "ਰਾਜ ਕਪੂਰ",
+    "ਰਾਜੇਸ਼ ਖੰਨਾ",
+    "ਸੁਨੀਲ ਦੱਤ"
+   ],
+   "explanation": "ਰਾਜੇਸ਼ ਖੰਨਾ ਨੇ 1969 ਤੋਂ 1971 ਤੱਕ ਲਗਾਤਾਰ ਕਾਮਯਾਬ ਫ਼ਿਲਮਾਂ ਦਿੱਤੀਆਂ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਲੋਕ ਸਭਾ ਮੈਂਬਰ ਵੀ ਰਹੇ।"
+  }
+ },
+ "PGK-001-QL-160-R06": {
+  "en": {
+   "stem": "Who are the bhands of Punjab's folk tradition?",
+   "options": [
+    "Potters",
+    "Comic performers",
+    "Ballad writers",
+    "Horse trainers"
+   ],
+   "explanation": "Bhands work in pairs at weddings and fairs, using jokes and quick replies, often with a leather strap in hand."
+  },
+  "hi": {
+   "stem": "पंजाब की लोक परंपरा में 'भांड' कौन होते हैं?",
+   "options": [
+    "कुम्हार",
+    "हास्य कलाकार",
+    "गाथा लेखक",
+    "घोड़ा प्रशिक्षक"
+   ],
+   "explanation": "भांड विवाह और मेलों में जोड़ी में चुटकुले और हाजिरजवाबी से मनोरंजन करते हैं और अक्सर हाथ में चमड़े का पट्टा रखते हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੀ ਲੋਕ ਰਵਾਇਤ ਵਿੱਚ 'ਭੰਡ' ਕੌਣ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "ਘੁਮਿਆਰ",
+    "ਹਾਸਰਸ ਕਲਾਕਾਰ",
+    "ਗਾਥਾ ਲੇਖਕ",
+    "ਘੋੜੇ ਸਿਖਾਉਣ ਵਾਲੇ"
+   ],
+   "explanation": "ਭੰਡ ਵਿਆਹਾਂ ਅਤੇ ਮੇਲਿਆਂ ਵਿੱਚ ਜੋੜੀ ਬਣਾ ਕੇ ਚੁਟਕਲਿਆਂ ਅਤੇ ਹਾਜ਼ਰ-ਜਵਾਬੀ ਨਾਲ ਮਨੋਰੰਜਨ ਕਰਦੇ ਹਨ ਅਤੇ ਅਕਸਰ ਹੱਥ ਵਿੱਚ ਚਮੋਟਾ ਰੱਖਦੇ ਹਨ।"
+  }
+ },
+ "PGK-001-QL-161-R06": {
+  "en": {
+   "stem": "In which district is the Jang-e-Azadi Memorial at Kartarpur?",
+   "options": [
+    "Kapurthala",
+    "Gurdaspur",
+    "Jalandhar",
+    "Amritsar"
+   ],
+   "explanation": "This museum shows Punjab's role in the freedom struggle. It is on the Jalandhar–Amritsar highway."
+  },
+  "hi": {
+   "stem": "करतारपुर का जंग-ए-आजादी स्मारक किस जिले में है?",
+   "options": [
+    "कपूरथला",
+    "गुरदासपुर",
+    "जालंधर",
+    "अमृतसर"
+   ],
+   "explanation": "यह संग्रहालय स्वतंत्रता संग्राम में पंजाब की भूमिका दिखाता है। यह जालंधर–अमृतसर राजमार्ग पर है।"
+  },
+  "pa": {
+   "stem": "ਕਰਤਾਰਪੁਰ ਦੀ ਜੰਗ-ਏ-ਆਜ਼ਾਦੀ ਯਾਦਗਾਰ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਕਪੂਰਥਲਾ",
+    "ਗੁਰਦਾਸਪੁਰ",
+    "ਜਲੰਧਰ",
+    "ਅੰਮ੍ਰਿਤਸਰ"
+   ],
+   "explanation": "ਇਹ ਅਜਾਇਬ ਘਰ ਆਜ਼ਾਦੀ ਦੀ ਲੜਾਈ ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਭੂਮਿਕਾ ਵਿਖਾਉਂਦਾ ਹੈ। ਇਹ ਜਲੰਧਰ–ਅੰਮ੍ਰਿਤਸਰ ਸ਼ਾਹਰਾਹ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-162-R06": {
+  "en": {
+   "stem": "Which Hindu temple of Amritsar stands in a sarovar and resembles the Golden Temple?",
+   "options": [
+    "Devi Talab Temple",
+    "Kali Devi Temple",
+    "Ram Tirath Temple",
+    "Durgiana Temple"
+   ],
+   "explanation": "The Durgiana Temple, also called Lakshmi Narayan Temple, was rebuilt in the 1920s on a plan like that of Sri Harmandir Sahib."
+  },
+  "hi": {
+   "stem": "अमृतसर का कौन-सा हिंदू मंदिर सरोवर के बीच है और स्वर्ण मंदिर जैसा दिखता है?",
+   "options": [
+    "देवी तालाब मंदिर",
+    "काली देवी मंदिर",
+    "राम तीर्थ मंदिर",
+    "दुर्गियाना मंदिर"
+   ],
+   "explanation": "लक्ष्मी नारायण मंदिर भी कहलाने वाला दुर्गियाना मंदिर 1920 के दशक में श्री हरिमंदिर साहिब जैसी योजना पर फिर से बनाया गया।"
+  },
+  "pa": {
+   "stem": "ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਕਿਹੜਾ ਹਿੰਦੂ ਮੰਦਰ ਸਰੋਵਰ ਦੇ ਵਿਚਕਾਰ ਹੈ ਅਤੇ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਵਰਗਾ ਦਿਸਦਾ ਹੈ?",
+   "options": [
+    "ਦੇਵੀ ਤਲਾਬ ਮੰਦਰ",
+    "ਕਾਲੀ ਦੇਵੀ ਮੰਦਰ",
+    "ਰਾਮ ਤੀਰਥ ਮੰਦਰ",
+    "ਦੁਰਗਿਆਣਾ ਮੰਦਰ"
+   ],
+   "explanation": "ਲਕਸ਼ਮੀ ਨਾਰਾਇਣ ਮੰਦਰ ਵੀ ਕਹੇ ਜਾਂਦੇ ਦੁਰਗਿਆਣਾ ਮੰਦਰ ਨੂੰ 1920 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਸ੍ਰੀ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਵਰਗੇ ਨਕਸ਼ੇ ਉੱਤੇ ਮੁੜ ਬਣਾਇਆ ਗਿਆ।"
+  }
+ },
+ "PGK-001-QL-163-R06": {
+  "en": {
+   "stem": "In which Punjab city is Gurdwara Dukh Nivaran Sahib, linked with Guru Tegh Bahadur?",
+   "options": [
+    "Bathinda",
+    "Ludhiana",
+    "Jalandhar",
+    "Patiala"
+   ],
+   "explanation": "The gurdwara stands at the old village of Lehal, where Guru Tegh Bahadur is believed to have stopped."
+  },
+  "hi": {
+   "stem": "गुरु तेग बहादुर से जुड़ा गुरुद्वारा दुख निवारण साहिब पंजाब के किस शहर में है?",
+   "options": [
+    "बठिंडा",
+    "लुधियाना",
+    "जालंधर",
+    "पटियाला"
+   ],
+   "explanation": "यह गुरुद्वारा पुराने लेहल गाँव के स्थान पर है, जहाँ गुरु तेग बहादुर के ठहरने की मान्यता है।"
+  },
+  "pa": {
+   "stem": "ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ ਨਾਲ ਜੁੜਿਆ ਗੁਰਦੁਆਰਾ ਦੁੱਖ ਨਿਵਾਰਨ ਸਾਹਿਬ ਪੰਜਾਬ ਦੇ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਬਠਿੰਡਾ",
+    "ਲੁਧਿਆਣਾ",
+    "ਜਲੰਧਰ",
+    "ਪਟਿਆਲਾ"
+   ],
+   "explanation": "ਇਹ ਗੁਰਦੁਆਰਾ ਪੁਰਾਣੇ ਪਿੰਡ ਲਹਿਲ ਦੀ ਥਾਂ ਉੱਤੇ ਹੈ, ਜਿੱਥੇ ਗੁਰੂ ਤੇਗ਼ ਬਹਾਦਰ ਜੀ ਦੇ ਰੁਕਣ ਦੀ ਮਾਨਤਾ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-165-R06": {
+  "en": {
+   "stem": "In which city is the Punjab State War Heroes' Memorial and Museum?",
+   "options": [
+    "Amritsar",
+    "Jalandhar",
+    "Ferozepur",
+    "Pathankot"
+   ],
+   "explanation": "The memorial on the Attari road opened in 2016 and has a tall steel sword at its centre."
+  },
+  "hi": {
+   "stem": "पंजाब राज्य युद्ध नायक स्मारक और संग्रहालय किस शहर में है?",
+   "options": [
+    "अमृतसर",
+    "जालंधर",
+    "फिरोजपुर",
+    "पठानकोट"
+   ],
+   "explanation": "अटारी मार्ग पर बना यह स्मारक 2016 में खुला और इसके केंद्र में इस्पात की ऊँची तलवार है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਰਾਜ ਜੰਗੀ ਨਾਇਕ ਯਾਦਗਾਰ ਅਤੇ ਅਜਾਇਬ ਘਰ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਜਲੰਧਰ",
+    "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+    "ਪਠਾਨਕੋਟ"
+   ],
+   "explanation": "ਅਟਾਰੀ ਸੜਕ ਉੱਤੇ ਬਣੀ ਇਹ ਯਾਦਗਾਰ 2016 ਵਿੱਚ ਖੁੱਲ੍ਹੀ ਅਤੇ ਇਸ ਦੇ ਵਿਚਕਾਰ ਸਟੀਲ ਦੀ ਉੱਚੀ ਤਲਵਾਰ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-167-R01": {
+  "en": {
+   "stem": "In which city is the Devi Talab Mandir, a Shakti Peeth of Punjab?",
+   "options": [
+    "Jalandhar",
+    "Patiala",
+    "Amritsar",
+    "Hoshiarpur"
+   ],
+   "explanation": "The temple of Goddess Tripurmalini here is counted among the Shakti Peeths. The Harballabh music gathering is held in its grounds."
+  },
+  "hi": {
+   "stem": "पंजाब का शक्तिपीठ देवी तालाब मंदिर किस शहर में है?",
+   "options": [
+    "जालंधर",
+    "पटियाला",
+    "अमृतसर",
+    "होशियारपुर"
+   ],
+   "explanation": "यहाँ का त्रिपुरमालिनी देवी मंदिर शक्तिपीठों में गिना जाता है। हरबल्लभ संगीत सम्मेलन इसी परिसर में होता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦਾ ਸ਼ਕਤੀ ਪੀਠ ਦੇਵੀ ਤਲਾਬ ਮੰਦਰ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਜਲੰਧਰ",
+    "ਪਟਿਆਲਾ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਹੁਸ਼ਿਆਰਪੁਰ"
+   ],
+   "explanation": "ਇੱਥੋਂ ਦਾ ਤ੍ਰਿਪੁਰਮਾਲਿਨੀ ਦੇਵੀ ਮੰਦਰ ਸ਼ਕਤੀ ਪੀਠਾਂ ਵਿੱਚ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ। ਹਰਬੱਲਭ ਸੰਗੀਤ ਸੰਮੇਲਨ ਇਸੇ ਥਾਂ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-167-R02": {
+  "en": {
+   "stem": "Which Maharaja built the Kali Devi Temple at Patiala?",
+   "options": [
+    "Narinder Singh",
+    "Yadavindra Singh",
+    "Bhupinder Singh",
+    "Karam Singh"
+   ],
+   "explanation": "Maharaja Bhupinder Singh had the temple built in 1936 and brought the idol of the goddess from Bengal."
+  },
+  "hi": {
+   "stem": "पटियाला का काली देवी मंदिर किस महाराजा ने बनवाया?",
+   "options": [
+    "नरिंदर सिंह",
+    "यादविंदर सिंह",
+    "भूपिंदर सिंह",
+    "करम सिंह"
+   ],
+   "explanation": "महाराजा भूपिंदर सिंह ने यह मंदिर 1936 में बनवाया और देवी की मूर्ति बंगाल से मँगवाई।"
+  },
+  "pa": {
+   "stem": "ਪਟਿਆਲੇ ਦਾ ਕਾਲੀ ਦੇਵੀ ਮੰਦਰ ਕਿਸ ਮਹਾਰਾਜੇ ਨੇ ਬਣਵਾਇਆ?",
+   "options": [
+    "ਨਰਿੰਦਰ ਸਿੰਘ",
+    "ਯਾਦਵਿੰਦਰ ਸਿੰਘ",
+    "ਭੁਪਿੰਦਰ ਸਿੰਘ",
+    "ਕਰਮ ਸਿੰਘ"
+   ],
+   "explanation": "ਮਹਾਰਾਜਾ ਭੁਪਿੰਦਰ ਸਿੰਘ ਨੇ ਇਹ ਮੰਦਰ 1936 ਵਿੱਚ ਬਣਵਾਇਆ ਅਤੇ ਦੇਵੀ ਦੀ ਮੂਰਤੀ ਬੰਗਾਲ ਤੋਂ ਮੰਗਵਾਈ।"
+  }
+ },
+ "PGK-001-QL-167-R04": {
+  "en": {
+   "stem": "Pul Kanjri, a heritage site near the Attari border, is linked with which ruler?",
+   "options": [
+    "Sher Shah Suri",
+    "Maharaja Ranjit Singh",
+    "Baba Ala Singh",
+    "Emperor Jahangir"
+   ],
+   "explanation": "Ranjit Singh had a small bridge, a tank and a baradari built here, where he rested on his way between Lahore and Amritsar."
+  },
+  "hi": {
+   "stem": "अटारी सीमा के निकट स्थित धरोहर स्थल पुल कंजरी किस शासक से जुड़ा है?",
+   "options": [
+    "शेरशाह सूरी",
+    "महाराजा रणजीत सिंह",
+    "बाबा आला सिंह",
+    "सम्राट जहाँगीर"
+   ],
+   "explanation": "रणजीत सिंह ने यहाँ छोटा पुल, सरोवर और बारादरी बनवाई, जहाँ वे लाहौर और अमृतसर के बीच यात्रा में ठहरते थे।"
+  },
+  "pa": {
+   "stem": "ਅਟਾਰੀ ਸਰਹੱਦ ਦੇ ਨੇੜੇ ਵਿਰਾਸਤੀ ਥਾਂ ਪੁਲ ਕੰਜਰੀ ਕਿਸ ਹਾਕਮ ਨਾਲ ਜੁੜੀ ਹੈ?",
+   "options": [
+    "ਸ਼ੇਰ ਸ਼ਾਹ ਸੂਰੀ",
+    "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ",
+    "ਬਾਬਾ ਆਲਾ ਸਿੰਘ",
+    "ਬਾਦਸ਼ਾਹ ਜਹਾਂਗੀਰ"
+   ],
+   "explanation": "ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਇੱਥੇ ਛੋਟਾ ਪੁਲ, ਸਰੋਵਰ ਅਤੇ ਬਾਰਾਂਦਰੀ ਬਣਵਾਈ, ਜਿੱਥੇ ਉਹ ਲਾਹੌਰ ਅਤੇ ਅੰਮ੍ਰਿਤਸਰ ਵਿਚਕਾਰ ਸਫ਼ਰ ਸਮੇਂ ਰੁਕਦੇ ਸਨ।"
+  }
+ },
+ "PGK-001-QL-167-R05": {
+  "en": {
+   "stem": "Ghuman in Gurdaspur district is a pilgrimage centre linked with which saint?",
+   "options": [
+    "Bhagat Ravidas",
+    "Bhagat Kabir",
+    "Baba Farid",
+    "Bhagat Namdev"
+   ],
+   "explanation": "Bhagat Namdev of Maharashtra is believed to have spent many years at Ghuman. His shrine there is called Tapiana Sahib."
+  },
+  "hi": {
+   "stem": "गुरदासपुर जिले का घुमाण किस संत से जुड़ा तीर्थ स्थल है?",
+   "options": [
+    "भगत रविदास",
+    "भगत कबीर",
+    "बाबा फरीद",
+    "भगत नामदेव"
+   ],
+   "explanation": "माना जाता है कि महाराष्ट्र के भगत नामदेव ने घुमाण में कई वर्ष बिताए। वहाँ उनका स्थान तपियाणा साहिब कहलाता है।"
+  },
+  "pa": {
+   "stem": "ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਦਾ ਘੁਮਾਣ ਕਿਸ ਸੰਤ ਨਾਲ ਜੁੜਿਆ ਤੀਰਥ ਸਥਾਨ ਹੈ?",
+   "options": [
+    "ਭਗਤ ਰਵਿਦਾਸ",
+    "ਭਗਤ ਕਬੀਰ",
+    "ਬਾਬਾ ਫ਼ਰੀਦ",
+    "ਭਗਤ ਨਾਮਦੇਵ"
+   ],
+   "explanation": "ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਮਹਾਰਾਸ਼ਟਰ ਦੇ ਭਗਤ ਨਾਮਦੇਵ ਨੇ ਘੁਮਾਣ ਵਿੱਚ ਕਈ ਸਾਲ ਬਿਤਾਏ। ਉੱਥੇ ਉਨ੍ਹਾਂ ਦਾ ਅਸਥਾਨ ਤਪਿਆਣਾ ਸਾਹਿਬ ਕਹਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-167-R06": {
+  "en": {
+   "stem": "In which district are the rock-cut Mukteshwar Mahadev temple caves?",
+   "options": [
+    "Pathankot",
+    "Hoshiarpur",
+    "Rupnagar",
+    "Gurdaspur"
+   ],
+   "explanation": "These Shiva cave temples stand on the bank of the Ravi near Shahpurkandi and are popularly linked with the Pandavas."
+  },
+  "hi": {
+   "stem": "चट्टान काटकर बनी मुक्तेश्वर महादेव मंदिर की गुफाएँ किस जिले में हैं?",
+   "options": [
+    "पठानकोट",
+    "होशियारपुर",
+    "रूपनगर",
+    "गुरदासपुर"
+   ],
+   "explanation": "शिव के ये गुफा मंदिर शाहपुरकंडी के निकट रावी के किनारे हैं और लोकमान्यता में पांडवों से जुड़े हैं।"
+  },
+  "pa": {
+   "stem": "ਚੱਟਾਨ ਕੱਟ ਕੇ ਬਣਾਈਆਂ ਮੁਕਤੇਸ਼ਵਰ ਮਹਾਦੇਵ ਮੰਦਰ ਦੀਆਂ ਗੁਫ਼ਾਵਾਂ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ?",
+   "options": [
+    "ਪਠਾਨਕੋਟ",
+    "ਹੁਸ਼ਿਆਰਪੁਰ",
+    "ਰੂਪਨਗਰ",
+    "ਗੁਰਦਾਸਪੁਰ"
+   ],
+   "explanation": "ਸ਼ਿਵ ਜੀ ਦੇ ਇਹ ਗੁਫ਼ਾ ਮੰਦਰ ਸ਼ਾਹਪੁਰਕੰਡੀ ਦੇ ਨੇੜੇ ਰਾਵੀ ਦੇ ਕੰਢੇ ਹਨ ਅਤੇ ਲੋਕ ਵਿਸ਼ਵਾਸ ਅਨੁਸਾਰ ਪਾਂਡਵਾਂ ਨਾਲ ਜੁੜੇ ਹਨ।"
+  }
+ },
+ "PGK-001-QL-168-R06": {
+  "en": {
+   "stem": "In which event did Abhinav Bindra win India's first individual Olympic gold in 2008?",
+   "options": [
+    "10 metre air rifle",
+    "25 metre rapid-fire pistol",
+    "50 metre rifle prone",
+    "Double trap"
+   ],
+   "explanation": "Abhinav Bindra, whose family lives near Zirakpur in Punjab, won the gold medal at the Beijing Olympics."
+  },
+  "hi": {
+   "stem": "अभिनव बिंद्रा ने 2008 में किस स्पर्धा में भारत का पहला व्यक्तिगत ओलंपिक स्वर्ण जीता?",
+   "options": [
+    "10 मीटर एयर राइफल",
+    "25 मीटर रैपिड फायर पिस्टल",
+    "50 मीटर राइफल प्रोन",
+    "डबल ट्रैप"
+   ],
+   "explanation": "अभिनव बिंद्रा ने बीजिंग ओलंपिक में स्वर्ण पदक जीता। उनका परिवार पंजाब में जीरकपुर के निकट रहता है।"
+  },
+  "pa": {
+   "stem": "ਅਭਿਨਵ ਬਿੰਦਰਾ ਨੇ 2008 ਵਿੱਚ ਕਿਸ ਮੁਕਾਬਲੇ ਵਿੱਚ ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਨਿੱਜੀ ਓਲੰਪਿਕ ਸੋਨ ਤਗ਼ਮਾ ਜਿੱਤਿਆ?",
+   "options": [
+    "10 ਮੀਟਰ ਏਅਰ ਰਾਈਫ਼ਲ",
+    "25 ਮੀਟਰ ਰੈਪਿਡ ਫ਼ਾਇਰ ਪਿਸਤੌਲ",
+    "50 ਮੀਟਰ ਰਾਈਫ਼ਲ ਪ੍ਰੋਨ",
+    "ਡਬਲ ਟਰੈਪ"
+   ],
+   "explanation": "ਅਭਿਨਵ ਬਿੰਦਰਾ ਨੇ ਬੀਜਿੰਗ ਓਲੰਪਿਕ ਵਿੱਚ ਸੋਨ ਤਗ਼ਮਾ ਜਿੱਤਿਆ। ਉਨ੍ਹਾਂ ਦਾ ਪਰਿਵਾਰ ਪੰਜਾਬ ਵਿੱਚ ਜ਼ੀਰਕਪੁਰ ਦੇ ਨੇੜੇ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-169-R06": {
+  "en": {
+   "stem": "Which Punjab wrestler won Asian Games gold medals in 1978 and 1986?",
+   "options": [
+    "Dara Singh",
+    "Kartar Singh",
+    "Palwinder Singh Cheema",
+    "Jagdish Singh"
+   ],
+   "explanation": "Kartar Singh of Sur Singh village, now in Tarn Taran district, won at Bangkok and at Seoul."
+  },
+  "hi": {
+   "stem": "पंजाब के किस पहलवान ने 1978 और 1986 में एशियाई खेलों के स्वर्ण पदक जीते?",
+   "options": [
+    "दारा सिंह",
+    "करतार सिंह",
+    "पलविंदर सिंह चीमा",
+    "जगदीश सिंह"
+   ],
+   "explanation": "अब तरनतारन जिले में आने वाले सुर सिंह गाँव के करतार सिंह ने बैंकॉक और सियोल में स्वर्ण जीते।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਕਿਸ ਪਹਿਲਵਾਨ ਨੇ 1978 ਅਤੇ 1986 ਵਿੱਚ ਏਸ਼ੀਆਈ ਖੇਡਾਂ ਦੇ ਸੋਨ ਤਗ਼ਮੇ ਜਿੱਤੇ?",
+   "options": [
+    "ਦਾਰਾ ਸਿੰਘ",
+    "ਕਰਤਾਰ ਸਿੰਘ",
+    "ਪਲਵਿੰਦਰ ਸਿੰਘ ਚੀਮਾ",
+    "ਜਗਦੀਸ਼ ਸਿੰਘ"
+   ],
+   "explanation": "ਹੁਣ ਤਰਨ ਤਾਰਨ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਪੈਂਦੇ ਸੁਰ ਸਿੰਘ ਪਿੰਡ ਦੇ ਕਰਤਾਰ ਸਿੰਘ ਨੇ ਬੈਂਕਾਕ ਅਤੇ ਸਿਓਲ ਵਿੱਚ ਸੋਨ ਤਗ਼ਮੇ ਜਿੱਤੇ।"
+  }
+ },
+ "PGK-001-QL-171-R06": {
+  "en": {
+   "stem": "Which bowler from Jalandhar took India's first hat-trick in Test cricket?",
+   "options": [
+    "Bishan Singh Bedi",
+    "Harbhajan Singh",
+    "Maninder Singh",
+    "Yograj Singh"
+   ],
+   "explanation": "Harbhajan Singh took it against Australia at Kolkata in March 2001."
+  },
+  "hi": {
+   "stem": "टेस्ट क्रिकेट में भारत की पहली हैट्रिक जालंधर के किस गेंदबाज ने ली?",
+   "options": [
+    "बिशन सिंह बेदी",
+    "हरभजन सिंह",
+    "मनिंदर सिंह",
+    "योगराज सिंह"
+   ],
+   "explanation": "हरभजन सिंह ने मार्च 2001 में कोलकाता में ऑस्ट्रेलिया के विरुद्ध यह हैट्रिक ली।"
+  },
+  "pa": {
+   "stem": "ਟੈਸਟ ਕ੍ਰਿਕਟ ਵਿੱਚ ਭਾਰਤ ਦੀ ਪਹਿਲੀ ਹੈਟ੍ਰਿਕ ਜਲੰਧਰ ਦੇ ਕਿਸ ਗੇਂਦਬਾਜ਼ ਨੇ ਲਈ?",
+   "options": [
+    "ਬਿਸ਼ਨ ਸਿੰਘ ਬੇਦੀ",
+    "ਹਰਭਜਨ ਸਿੰਘ",
+    "ਮਨਿੰਦਰ ਸਿੰਘ",
+    "ਯੋਗਰਾਜ ਸਿੰਘ"
+   ],
+   "explanation": "ਹਰਭਜਨ ਸਿੰਘ ਨੇ ਮਾਰਚ 2001 ਵਿੱਚ ਕੋਲਕਾਤਾ ਵਿੱਚ ਆਸਟ੍ਰੇਲੀਆ ਵਿਰੁੱਧ ਇਹ ਹੈਟ੍ਰਿਕ ਲਈ।"
+  }
+ },
+ "PGK-001-QL-172-R04": {
+  "en": {
+   "stem": "Under which captain from Moga did India win the 2025 Women's Cricket World Cup?",
+   "options": [
+    "Harmanpreet Kaur",
+    "Smriti Mandhana",
+    "Mithali Raj",
+    "Amanjot Kaur"
+   ],
+   "explanation": "India beat South Africa by 52 runs in the final at Navi Mumbai on 2 November 2025 for its first title."
+  },
+  "hi": {
+   "stem": "मोगा की किस कप्तान के नेतृत्व में भारत ने 2025 का महिला क्रिकेट विश्व कप जीता?",
+   "options": [
+    "हरमनप्रीत कौर",
+    "स्मृति मंधाना",
+    "मिताली राज",
+    "अमनजोत कौर"
+   ],
+   "explanation": "भारत ने 2 नवंबर 2025 को नवी मुंबई में फाइनल में दक्षिण अफ्रीका को 52 रन से हराकर पहला खिताब जीता।"
+  },
+  "pa": {
+   "stem": "ਮੋਗੇ ਦੀ ਕਿਸ ਕਪਤਾਨ ਦੀ ਅਗਵਾਈ ਵਿੱਚ ਭਾਰਤ ਨੇ 2025 ਦਾ ਮਹਿਲਾ ਕ੍ਰਿਕਟ ਵਿਸ਼ਵ ਕੱਪ ਜਿੱਤਿਆ?",
+   "options": [
+    "ਹਰਮਨਪ੍ਰੀਤ ਕੌਰ",
+    "ਸਮ੍ਰਿਤੀ ਮੰਧਾਨਾ",
+    "ਮਿਤਾਲੀ ਰਾਜ",
+    "ਅਮਨਜੋਤ ਕੌਰ"
+   ],
+   "explanation": "ਭਾਰਤ ਨੇ 2 ਨਵੰਬਰ 2025 ਨੂੰ ਨਵੀ ਮੁੰਬਈ ਵਿੱਚ ਫ਼ਾਈਨਲ ਵਿੱਚ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਨੂੰ 52 ਦੌੜਾਂ ਨਾਲ ਹਰਾ ਕੇ ਪਹਿਲਾ ਖ਼ਿਤਾਬ ਜਿੱਤਿਆ।"
+  }
+ },
+ "PGK-001-QL-172-R06": {
+  "en": {
+   "stem": "In which event did Tajinderpal Singh Toor of Moga win gold at two Asian Games in a row?",
+   "options": [
+    "Discus throw",
+    "Hammer throw",
+    "Javelin throw",
+    "Shot put"
+   ],
+   "explanation": "He won at Jakarta in 2018 and at the Hangzhou Games held in 2023."
+  },
+  "hi": {
+   "stem": "मोगा के तजिंदरपाल सिंह तूर ने लगातार दो एशियाई खेलों में किस स्पर्धा का स्वर्ण जीता?",
+   "options": [
+    "चक्का फेंक",
+    "तार गोला फेंक",
+    "भाला फेंक",
+    "गोला फेंक"
+   ],
+   "explanation": "उन्होंने 2018 में जकार्ता और 2023 में हुए हांगझोऊ खेलों में स्वर्ण जीता।"
+  },
+  "pa": {
+   "stem": "ਮੋਗੇ ਦੇ ਤਜਿੰਦਰਪਾਲ ਸਿੰਘ ਤੂਰ ਨੇ ਲਗਾਤਾਰ ਦੋ ਏਸ਼ੀਆਈ ਖੇਡਾਂ ਵਿੱਚ ਕਿਸ ਮੁਕਾਬਲੇ ਦਾ ਸੋਨ ਤਗ਼ਮਾ ਜਿੱਤਿਆ?",
+   "options": [
+    "ਡਿਸਕਸ ਸੁੱਟਣਾ",
+    "ਹੈਮਰ ਸੁੱਟਣਾ",
+    "ਨੇਜ਼ਾ ਸੁੱਟਣਾ",
+    "ਗੋਲਾ ਸੁੱਟਣਾ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ 2018 ਵਿੱਚ ਜਕਾਰਤਾ ਅਤੇ 2023 ਵਿੱਚ ਹੋਈਆਂ ਹਾਂਗਜ਼ੂ ਖੇਡਾਂ ਵਿੱਚ ਸੋਨ ਤਗ਼ਮਾ ਜਿੱਤਿਆ।"
+  }
+ },
+ "PGK-001-QL-173-R02": {
+  "en": {
+   "stem": "Who hit six sixes in an over at the 2007 T20 World Cup?",
+   "options": [
+    "Harbhajan Singh",
+    "Kapil Dev",
+    "Yuvraj Singh",
+    "Navjot Singh Sidhu"
+   ],
+   "explanation": "Yuvraj Singh, who played for Punjab, did it off England's Stuart Broad at Durban."
+  },
+  "hi": {
+   "stem": "2007 के टी-20 विश्व कप में एक ओवर में छह छक्के किसने लगाए?",
+   "options": [
+    "हरभजन सिंह",
+    "कपिल देव",
+    "युवराज सिंह",
+    "नवजोत सिंह सिद्धू"
+   ],
+   "explanation": "पंजाब की ओर से खेलने वाले युवराज सिंह ने डरबन में इंग्लैंड के स्टुअर्ट ब्रॉड के ओवर में यह किया।"
+  },
+  "pa": {
+   "stem": "2007 ਦੇ ਟੀ-20 ਵਿਸ਼ਵ ਕੱਪ ਵਿੱਚ ਇੱਕ ਓਵਰ ਵਿੱਚ ਛੇ ਛੱਕੇ ਕਿਸ ਨੇ ਮਾਰੇ?",
+   "options": [
+    "ਹਰਭਜਨ ਸਿੰਘ",
+    "ਕਪਿਲ ਦੇਵ",
+    "ਯੁਵਰਾਜ ਸਿੰਘ",
+    "ਨਵਜੋਤ ਸਿੰਘ ਸਿੱਧੂ"
+   ],
+   "explanation": "ਪੰਜਾਬ ਵੱਲੋਂ ਖੇਡਣ ਵਾਲੇ ਯੁਵਰਾਜ ਸਿੰਘ ਨੇ ਡਰਬਨ ਵਿੱਚ ਇੰਗਲੈਂਡ ਦੇ ਸਟੁਅਰਟ ਬ੍ਰਾਡ ਦੇ ਓਵਰ ਵਿੱਚ ਇਹ ਕੀਤਾ।"
+  }
+ },
+ "PGK-001-QL-173-R04": {
+  "en": {
+   "stem": "In which district of Punjab was the cricketer Shubman Gill born?",
+   "options": [
+    "Moga",
+    "Ludhiana",
+    "Amritsar",
+    "Fazilka"
+   ],
+   "explanation": "Shubman Gill was born in Fazilka in 1999. He became India's Test captain in 2025."
+  },
+  "hi": {
+   "stem": "क्रिकेट खिलाड़ी शुभमन गिल का जन्म पंजाब के किस जिले में हुआ?",
+   "options": [
+    "मोगा",
+    "लुधियाना",
+    "अमृतसर",
+    "फाजिल्का"
+   ],
+   "explanation": "शुभमन गिल का जन्म 1999 में फाजिल्का में हुआ। वे 2025 में भारत के टेस्ट कप्तान बने।"
+  },
+  "pa": {
+   "stem": "ਕ੍ਰਿਕਟ ਖਿਡਾਰੀ ਸ਼ੁਭਮਨ ਗਿੱਲ ਦਾ ਜਨਮ ਪੰਜਾਬ ਦੇ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੋਇਆ?",
+   "options": [
+    "ਮੋਗਾ",
+    "ਲੁਧਿਆਣਾ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਫ਼ਾਜ਼ਿਲਕਾ"
+   ],
+   "explanation": "ਸ਼ੁਭਮਨ ਗਿੱਲ ਦਾ ਜਨਮ 1999 ਵਿੱਚ ਫ਼ਾਜ਼ਿਲਕਾ ਵਿੱਚ ਹੋਇਆ। ਉਹ 2025 ਵਿੱਚ ਭਾਰਤ ਦੇ ਟੈਸਟ ਕਪਤਾਨ ਬਣੇ।"
+  }
+ },
+ "PGK-001-QL-173-R06": {
+  "en": {
+   "stem": "Sift Kaur Samra, the Asian Games gold medallist shooter, is from which district?",
+   "options": [
+    "Faridkot",
+    "Bathinda",
+    "Sangrur",
+    "Patiala"
+   ],
+   "explanation": "She won the women's 50 metre rifle three positions at Hangzhou in 2023 with a world record score of 469.6."
+  },
+  "hi": {
+   "stem": "एशियाई खेलों की स्वर्ण विजेता निशानेबाज सिफ्त कौर समरा किस जिले की हैं?",
+   "options": [
+    "फरीदकोट",
+    "बठिंडा",
+    "संगरूर",
+    "पटियाला"
+   ],
+   "explanation": "उन्होंने 2023 में हांगझोऊ में महिलाओं की 50 मीटर राइफल थ्री पोजीशन में 469.6 के विश्व रिकॉर्ड अंक से स्वर्ण जीता।"
+  },
+  "pa": {
+   "stem": "ਏਸ਼ੀਆਈ ਖੇਡਾਂ ਦੀ ਸੋਨ ਤਗ਼ਮਾ ਜੇਤੂ ਨਿਸ਼ਾਨੇਬਾਜ਼ ਸਿਫ਼ਤ ਕੌਰ ਸਮਰਾ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਦੀ ਹੈ?",
+   "options": [
+    "ਫ਼ਰੀਦਕੋਟ",
+    "ਬਠਿੰਡਾ",
+    "ਸੰਗਰੂਰ",
+    "ਪਟਿਆਲਾ"
+   ],
+   "explanation": "ਉਸ ਨੇ 2023 ਵਿੱਚ ਹਾਂਗਜ਼ੂ ਵਿੱਚ ਔਰਤਾਂ ਦੀ 50 ਮੀਟਰ ਰਾਈਫ਼ਲ ਥ੍ਰੀ ਪੁਜ਼ੀਸ਼ਨ ਵਿੱਚ 469.6 ਦੇ ਵਿਸ਼ਵ ਰਿਕਾਰਡ ਅੰਕ ਨਾਲ ਸੋਨ ਤਗ਼ਮਾ ਜਿੱਤਿਆ।"
+  }
+ },
+ "PGK-001-QL-174-R01": {
+  "en": {
+   "stem": "Which cricketer, born in Kapurthala, scored India's first Test century?",
+   "options": [
+    "Vijay Merchant",
+    "C. K. Nayudu",
+    "Vijay Hazare",
+    "Lala Amarnath"
+   ],
+   "explanation": "Lala Amarnath made 118 against England at Bombay in 1933 and was independent India's first Test captain."
+  },
+  "hi": {
+   "stem": "भारत का पहला टेस्ट शतक कपूरथला में जन्मे किस क्रिकेटर ने बनाया?",
+   "options": [
+    "विजय मर्चेंट",
+    "सी. के. नायडू",
+    "विजय हजारे",
+    "लाला अमरनाथ"
+   ],
+   "explanation": "लाला अमरनाथ ने 1933 में बंबई में इंग्लैंड के विरुद्ध 118 रन बनाए और वे स्वतंत्र भारत के पहले टेस्ट कप्तान रहे।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਟੈਸਟ ਸੈਂਕੜਾ ਕਪੂਰਥਲੇ ਵਿੱਚ ਜਨਮੇ ਕਿਸ ਕ੍ਰਿਕਟਰ ਨੇ ਬਣਾਇਆ?",
+   "options": [
+    "ਵਿਜੇ ਮਰਚੈਂਟ",
+    "ਸੀ. ਕੇ. ਨਾਇਡੂ",
+    "ਵਿਜੇ ਹਜ਼ਾਰੇ",
+    "ਲਾਲਾ ਅਮਰਨਾਥ"
+   ],
+   "explanation": "ਲਾਲਾ ਅਮਰਨਾਥ ਨੇ 1933 ਵਿੱਚ ਬੰਬਈ ਵਿੱਚ ਇੰਗਲੈਂਡ ਵਿਰੁੱਧ 118 ਦੌੜਾਂ ਬਣਾਈਆਂ ਅਤੇ ਉਹ ਆਜ਼ਾਦ ਭਾਰਤ ਦੇ ਪਹਿਲੇ ਟੈਸਟ ਕਪਤਾਨ ਰਹੇ।"
+  }
+ },
+ "PGK-001-QL-174-R02": {
+  "en": {
+   "stem": "Fauja Singh, the 'Turbaned Tornado' from Beas Pind near Jalandhar, was famous in which sport?",
+   "options": [
+    "Weightlifting",
+    "Marathon running",
+    "Wrestling",
+    "Hockey"
+   ],
+   "explanation": "He took up long-distance running at the age of 89 and finished the Toronto marathon in 2011, when his stated age was 100. He died in July 2025."
+  },
+  "hi": {
+   "stem": "जालंधर के निकट ब्यास पिंड के 'टर्बन्ड टॉरनेडो' फौजा सिंह किस खेल के लिए प्रसिद्ध थे?",
+   "options": [
+    "भारोत्तोलन",
+    "मैराथन दौड़",
+    "कुश्ती",
+    "हॉकी"
+   ],
+   "explanation": "उन्होंने 89 वर्ष की आयु में लंबी दौड़ शुरू की और 2011 में टोरंटो मैराथन पूरी की, जब उनकी बताई गई आयु 100 वर्ष थी। जुलाई 2025 में उनका निधन हुआ।"
+  },
+  "pa": {
+   "stem": "ਜਲੰਧਰ ਦੇ ਨੇੜੇ ਬਿਆਸ ਪਿੰਡ ਦੇ 'ਟਰਬਨਡ ਟੌਰਨੈਡੋ' ਫੌਜਾ ਸਿੰਘ ਕਿਸ ਖੇਡ ਲਈ ਮਸ਼ਹੂਰ ਸਨ?",
+   "options": [
+    "ਭਾਰ ਚੁੱਕਣਾ",
+    "ਮੈਰਾਥਨ ਦੌੜ",
+    "ਕੁਸ਼ਤੀ",
+    "ਹਾਕੀ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ 89 ਸਾਲ ਦੀ ਉਮਰ ਵਿੱਚ ਲੰਮੀ ਦੌੜ ਸ਼ੁਰੂ ਕੀਤੀ ਅਤੇ 2011 ਵਿੱਚ ਟੋਰਾਂਟੋ ਮੈਰਾਥਨ ਪੂਰੀ ਕੀਤੀ, ਜਦੋਂ ਉਨ੍ਹਾਂ ਦੀ ਦੱਸੀ ਗਈ ਉਮਰ 100 ਸਾਲ ਸੀ। ਜੁਲਾਈ 2025 ਵਿੱਚ ਉਨ੍ਹਾਂ ਦਾ ਦਿਹਾਂਤ ਹੋਇਆ।"
+  }
+ },
+ "PGK-001-QL-174-R03": {
+  "en": {
+   "stem": "Whose goal against Australia took India's women to their first Olympic hockey semi-final, at Tokyo?",
+   "options": [
+    "Rani Rampal",
+    "Vandana Katariya",
+    "Gurjit Kaur",
+    "Savita Punia"
+   ],
+   "explanation": "Gurjit Kaur of Miadi Kalan village in Amritsar district scored from a penalty corner in the 1–0 win in August 2021."
+  },
+  "hi": {
+   "stem": "टोक्यो ओलंपिक में ऑस्ट्रेलिया के विरुद्ध किसके गोल से भारतीय महिला हॉकी टीम पहली बार सेमीफाइनल में पहुँची?",
+   "options": [
+    "रानी रामपाल",
+    "वंदना कटारिया",
+    "गुरजीत कौर",
+    "सविता पूनिया"
+   ],
+   "explanation": "अमृतसर जिले के मियादी कलाँ गाँव की गुरजीत कौर ने अगस्त 2021 की 1–0 की जीत में पेनल्टी कॉर्नर से गोल किया।"
+  },
+  "pa": {
+   "stem": "ਟੋਕੀਓ ਓਲੰਪਿਕ ਵਿੱਚ ਆਸਟ੍ਰੇਲੀਆ ਵਿਰੁੱਧ ਕਿਸ ਦੇ ਗੋਲ ਨਾਲ ਭਾਰਤੀ ਮਹਿਲਾ ਹਾਕੀ ਟੀਮ ਪਹਿਲੀ ਵਾਰ ਸੈਮੀਫ਼ਾਈਨਲ ਵਿੱਚ ਪਹੁੰਚੀ?",
+   "options": [
+    "ਰਾਣੀ ਰਾਮਪਾਲ",
+    "ਵੰਦਨਾ ਕਟਾਰੀਆ",
+    "ਗੁਰਜੀਤ ਕੌਰ",
+    "ਸਵਿਤਾ ਪੂਨੀਆ"
+   ],
+   "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਮਿਆਦੀ ਕਲਾਂ ਪਿੰਡ ਦੀ ਗੁਰਜੀਤ ਕੌਰ ਨੇ ਅਗਸਤ 2021 ਦੀ 1–0 ਦੀ ਜਿੱਤ ਵਿੱਚ ਪੈਨਲਟੀ ਕਾਰਨਰ ਤੋਂ ਗੋਲ ਕੀਤਾ।"
+  }
+ },
+ "PGK-001-QL-174-R04": {
+  "en": {
+   "stem": "Which Punjab bowler was the joint highest wicket-taker of the 2024 T20 World Cup?",
+   "options": [
+    "Harpreet Brar",
+    "Arshdeep Singh",
+    "Sandeep Sharma",
+    "Siddarth Kaul"
+   ],
+   "explanation": "Arshdeep Singh took 17 wickets as India won the title. Fazalhaq Farooqi of Afghanistan also took 17."
+  },
+  "hi": {
+   "stem": "2024 के टी-20 विश्व कप में संयुक्त रूप से सबसे अधिक विकेट पंजाब के किस गेंदबाज ने लिए?",
+   "options": [
+    "हरप्रीत बराड़",
+    "अर्शदीप सिंह",
+    "संदीप शर्मा",
+    "सिद्धार्थ कौल"
+   ],
+   "explanation": "भारत की खिताबी जीत में अर्शदीप सिंह ने 17 विकेट लिए। अफगानिस्तान के फजलहक फारूकी ने भी 17 विकेट लिए।"
+  },
+  "pa": {
+   "stem": "2024 ਦੇ ਟੀ-20 ਵਿਸ਼ਵ ਕੱਪ ਵਿੱਚ ਸਾਂਝੇ ਰੂਪ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਵਿਕਟਾਂ ਪੰਜਾਬ ਦੇ ਕਿਸ ਗੇਂਦਬਾਜ਼ ਨੇ ਲਈਆਂ?",
+   "options": [
+    "ਹਰਪ੍ਰੀਤ ਬਰਾੜ",
+    "ਅਰਸ਼ਦੀਪ ਸਿੰਘ",
+    "ਸੰਦੀਪ ਸ਼ਰਮਾ",
+    "ਸਿਧਾਰਥ ਕੌਲ"
+   ],
+   "explanation": "ਭਾਰਤ ਦੀ ਖ਼ਿਤਾਬੀ ਜਿੱਤ ਵਿੱਚ ਅਰਸ਼ਦੀਪ ਸਿੰਘ ਨੇ 17 ਵਿਕਟਾਂ ਲਈਆਂ। ਅਫ਼ਗਾਨਿਸਤਾਨ ਦੇ ਫ਼ਜ਼ਲਹੱਕ ਫ਼ਾਰੂਕੀ ਨੇ ਵੀ 17 ਵਿਕਟਾਂ ਲਈਆਂ।"
+  }
+ },
+ "PGK-001-QL-174-R05": {
+  "en": {
+   "stem": "In which city is the Maharaja Bhupinder Singh Punjab Sports University?",
+   "options": [
+    "Jalandhar",
+    "Ludhiana",
+    "Patiala",
+    "S.A.S. Nagar"
+   ],
+   "explanation": "The State set up this sports university in 2019. It is named after the Patiala ruler who was a great patron of cricket."
+  },
+  "hi": {
+   "stem": "महाराजा भूपिंदर सिंह पंजाब खेल विश्वविद्यालय किस शहर में है?",
+   "options": [
+    "जालंधर",
+    "लुधियाना",
+    "पटियाला",
+    "एस.ए.एस. नगर"
+   ],
+   "explanation": "राज्य ने यह खेल विश्वविद्यालय 2019 में बनाया। इसका नाम क्रिकेट के बड़े संरक्षक रहे पटियाला के शासक पर है।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਰਾਜਾ ਭੁਪਿੰਦਰ ਸਿੰਘ ਪੰਜਾਬ ਖੇਡ ਯੂਨੀਵਰਸਿਟੀ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਜਲੰਧਰ",
+    "ਲੁਧਿਆਣਾ",
+    "ਪਟਿਆਲਾ",
+    "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ"
+   ],
+   "explanation": "ਰਾਜ ਨੇ ਇਹ ਖੇਡ ਯੂਨੀਵਰਸਿਟੀ 2019 ਵਿੱਚ ਬਣਾਈ। ਇਸ ਦਾ ਨਾਂ ਕ੍ਰਿਕਟ ਦੇ ਵੱਡੇ ਸਰਪ੍ਰਸਤ ਰਹੇ ਪਟਿਆਲੇ ਦੇ ਹਾਕਮ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-174-R06": {
+  "en": {
+   "stem": "Which Amritsar-born left-arm spinner took 266 Test wickets and captained India?",
+   "options": [
+    "Bishan Singh Bedi",
+    "Maninder Singh",
+    "Harbhajan Singh",
+    "Vinoo Mankad"
+   ],
+   "explanation": "Bishan Singh Bedi was one of India's famous spin quartet of the 1960s and 1970s."
+  },
+  "hi": {
+   "stem": "अमृतसर में जन्मे किस बाएँ हाथ के स्पिनर ने 266 टेस्ट विकेट लिए और भारत की कप्तानी की?",
+   "options": [
+    "बिशन सिंह बेदी",
+    "मनिंदर सिंह",
+    "हरभजन सिंह",
+    "वीनू मांकड़"
+   ],
+   "explanation": "बिशन सिंह बेदी 1960 और 1970 के दशक की भारत की प्रसिद्ध स्पिन चौकड़ी में शामिल थे।"
+  },
+  "pa": {
+   "stem": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਜਨਮੇ ਕਿਸ ਖੱਬੇ ਹੱਥ ਦੇ ਸਪਿਨਰ ਨੇ 266 ਟੈਸਟ ਵਿਕਟਾਂ ਲਈਆਂ ਅਤੇ ਭਾਰਤ ਦੀ ਕਪਤਾਨੀ ਕੀਤੀ?",
+   "options": [
+    "ਬਿਸ਼ਨ ਸਿੰਘ ਬੇਦੀ",
+    "ਮਨਿੰਦਰ ਸਿੰਘ",
+    "ਹਰਭਜਨ ਸਿੰਘ",
+    "ਵੀਨੂ ਮਾਂਕੜ"
+   ],
+   "explanation": "ਬਿਸ਼ਨ ਸਿੰਘ ਬੇਦੀ 1960 ਅਤੇ 1970 ਦੇ ਦਹਾਕਿਆਂ ਦੀ ਭਾਰਤ ਦੀ ਮਸ਼ਹੂਰ ਸਪਿਨ ਚੌਕੜੀ ਵਿੱਚ ਸ਼ਾਮਲ ਸਨ।"
+  }
+ },
+ "PGK-001-QL-175-R05": {
+  "en": {
+   "stem": "Which university was set up in 1969 to mark the 500th birth anniversary of Guru Nanak Dev?",
+   "options": [
+    "Punjabi University, Patiala",
+    "Panjab University, Chandigarh",
+    "Guru Nanak Dev University, Amritsar",
+    "Central University of Punjab, Bathinda"
+   ],
+   "explanation": "It was founded on 24 November 1969 at Amritsar, near the historic Khalsa College."
+  },
+  "hi": {
+   "stem": "गुरु नानक देव की 500वीं जयंती पर 1969 में कौन-सा विश्वविद्यालय स्थापित हुआ?",
+   "options": [
+    "पंजाबी विश्वविद्यालय, पटियाला",
+    "पंजाब विश्वविद्यालय, चंडीगढ़",
+    "गुरु नानक देव विश्वविद्यालय, अमृतसर",
+    "पंजाब केंद्रीय विश्वविद्यालय, बठिंडा"
+   ],
+   "explanation": "इसकी स्थापना 24 नवंबर 1969 को अमृतसर में ऐतिहासिक खालसा कॉलेज के निकट हुई।"
+  },
+  "pa": {
+   "stem": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ 500ਵੇਂ ਪ੍ਰਕਾਸ਼ ਪੁਰਬ ਉੱਤੇ 1969 ਵਿੱਚ ਕਿਹੜੀ ਯੂਨੀਵਰਸਿਟੀ ਕਾਇਮ ਹੋਈ?",
+   "options": [
+    "ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ, ਪਟਿਆਲਾ",
+    "ਪੰਜਾਬ ਯੂਨੀਵਰਸਿਟੀ, ਚੰਡੀਗੜ੍ਹ",
+    "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਯੂਨੀਵਰਸਿਟੀ, ਅੰਮ੍ਰਿਤਸਰ",
+    "ਪੰਜਾਬ ਕੇਂਦਰੀ ਯੂਨੀਵਰਸਿਟੀ, ਬਠਿੰਡਾ"
+   ],
+   "explanation": "ਇਹ 24 ਨਵੰਬਰ 1969 ਨੂੰ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਇਤਿਹਾਸਕ ਖ਼ਾਲਸਾ ਕਾਲਜ ਦੇ ਨੇੜੇ ਕਾਇਮ ਕੀਤੀ ਗਈ।"
+  }
+ },
+ "PGK-001-QL-175-R06": {
+  "en": {
+   "stem": "In which Punjab city is the State's Indian Institute of Management?",
+   "options": [
+    "Ludhiana",
+    "Jalandhar",
+    "Amritsar",
+    "Patiala"
+   ],
+   "explanation": "IIM Amritsar, set up in 2015, is the only IIM in Punjab."
+  },
+  "hi": {
+   "stem": "पंजाब का भारतीय प्रबंध संस्थान किस शहर में है?",
+   "options": [
+    "लुधियाना",
+    "जालंधर",
+    "अमृतसर",
+    "पटियाला"
+   ],
+   "explanation": "2015 में स्थापित आईआईएम अमृतसर पंजाब का एकमात्र भारतीय प्रबंध संस्थान है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦਾ ਭਾਰਤੀ ਪ੍ਰਬੰਧਨ ਸੰਸਥਾਨ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਲੁਧਿਆਣਾ",
+    "ਜਲੰਧਰ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਪਟਿਆਲਾ"
+   ],
+   "explanation": "2015 ਵਿੱਚ ਕਾਇਮ ਹੋਇਆ ਆਈ.ਆਈ.ਐੱਮ. ਅੰਮ੍ਰਿਤਸਰ ਪੰਜਾਬ ਦਾ ਇੱਕੋ-ਇੱਕ ਭਾਰਤੀ ਪ੍ਰਬੰਧਨ ਸੰਸਥਾਨ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-176-R06": {
+  "en": {
+   "stem": "The National Institute of Technology at Jalandhar is named after whom?",
+   "options": [
+    "Lala Lajpat Rai",
+    "Shaheed Bhagat Singh",
+    "I. K. Gujral",
+    "Dr B. R. Ambedkar"
+   ],
+   "explanation": "It began in 1987 as a Regional Engineering College and became a National Institute of Technology in 2002."
+  },
+  "hi": {
+   "stem": "जालंधर का राष्ट्रीय प्रौद्योगिकी संस्थान किसके नाम पर है?",
+   "options": [
+    "लाला लाजपत राय",
+    "शहीद भगत सिंह",
+    "आई. के. गुजराल",
+    "डॉ. बी. आर. आंबेडकर"
+   ],
+   "explanation": "यह 1987 में क्षेत्रीय इंजीनियरिंग कॉलेज के रूप में शुरू हुआ और 2002 में राष्ट्रीय प्रौद्योगिकी संस्थान बना।"
+  },
+  "pa": {
+   "stem": "ਜਲੰਧਰ ਦਾ ਕੌਮੀ ਤਕਨਾਲੋਜੀ ਸੰਸਥਾਨ ਕਿਸ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ?",
+   "options": [
+    "ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ",
+    "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ",
+    "ਆਈ. ਕੇ. ਗੁਜਰਾਲ",
+    "ਡਾ. ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ"
+   ],
+   "explanation": "ਇਹ 1987 ਵਿੱਚ ਖੇਤਰੀ ਇੰਜੀਨੀਅਰਿੰਗ ਕਾਲਜ ਵਜੋਂ ਸ਼ੁਰੂ ਹੋਇਆ ਅਤੇ 2002 ਵਿੱਚ ਕੌਮੀ ਤਕਨਾਲੋਜੀ ਸੰਸਥਾਨ ਬਣਿਆ।"
+  }
+ },
+ "PGK-001-QL-177-R01": {
+  "en": {
+   "stem": "In which Punjab city is the Christian Medical College, founded by Dame Edith Brown?",
+   "options": [
+    "Jalandhar",
+    "Ludhiana",
+    "Amritsar",
+    "Patiala"
+   ],
+   "explanation": "Edith Brown began a medical school for women at Ludhiana in 1894, which grew into the present college."
+  },
+  "hi": {
+   "stem": "डेम एडिथ ब्राउन द्वारा स्थापित क्रिश्चियन मेडिकल कॉलेज पंजाब के किस शहर में है?",
+   "options": [
+    "जालंधर",
+    "लुधियाना",
+    "अमृतसर",
+    "पटियाला"
+   ],
+   "explanation": "एडिथ ब्राउन ने 1894 में लुधियाना में महिलाओं के लिए चिकित्सा विद्यालय शुरू किया, जो आगे चलकर वर्तमान कॉलेज बना।"
+  },
+  "pa": {
+   "stem": "ਡੇਮ ਐਡਿਥ ਬ੍ਰਾਊਨ ਵੱਲੋਂ ਕਾਇਮ ਕੀਤਾ ਕ੍ਰਿਸ਼ਚੀਅਨ ਮੈਡੀਕਲ ਕਾਲਜ ਪੰਜਾਬ ਦੇ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਜਲੰਧਰ",
+    "ਲੁਧਿਆਣਾ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਪਟਿਆਲਾ"
+   ],
+   "explanation": "ਐਡਿਥ ਬ੍ਰਾਊਨ ਨੇ 1894 ਵਿੱਚ ਲੁਧਿਆਣੇ ਵਿੱਚ ਔਰਤਾਂ ਲਈ ਮੈਡੀਕਲ ਸਕੂਲ ਸ਼ੁਰੂ ਕੀਤਾ, ਜੋ ਅੱਗੇ ਚੱਲ ਕੇ ਅੱਜ ਦਾ ਕਾਲਜ ਬਣਿਆ।"
+  }
+ },
+ "PGK-001-QL-177-R06": {
+  "en": {
+   "stem": "The only Indian Air Force officer to receive the Param Vir Chakra came from which Punjab district?",
+   "options": [
+    "Moga",
+    "Barnala",
+    "Gurdaspur",
+    "Ludhiana"
+   ],
+   "explanation": "Flying Officer Nirmal Jit Singh Sekhon of Isewal village died defending Srinagar airfield on 14 December 1971."
+  },
+  "hi": {
+   "stem": "परमवीर चक्र पाने वाले भारतीय वायु सेना के एकमात्र अधिकारी पंजाब के किस जिले से थे?",
+   "options": [
+    "मोगा",
+    "बरनाला",
+    "गुरदासपुर",
+    "लुधियाना"
+   ],
+   "explanation": "इसेवाल गाँव के फ्लाइंग ऑफिसर निर्मलजीत सिंह सेखों 14 दिसंबर 1971 को श्रीनगर हवाई अड्डे की रक्षा करते हुए शहीद हुए।"
+  },
+  "pa": {
+   "stem": "ਪਰਮਵੀਰ ਚੱਕਰ ਲੈਣ ਵਾਲੇ ਭਾਰਤੀ ਹਵਾਈ ਫ਼ੌਜ ਦੇ ਇੱਕੋ-ਇੱਕ ਅਫ਼ਸਰ ਪੰਜਾਬ ਦੇ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਦੇ ਸਨ?",
+   "options": [
+    "ਮੋਗਾ",
+    "ਬਰਨਾਲਾ",
+    "ਗੁਰਦਾਸਪੁਰ",
+    "ਲੁਧਿਆਣਾ"
+   ],
+   "explanation": "ਈਸੇਵਾਲ ਪਿੰਡ ਦੇ ਫਲਾਇੰਗ ਅਫ਼ਸਰ ਨਿਰਮਲਜੀਤ ਸਿੰਘ ਸੇਖੋਂ 14 ਦਸੰਬਰ 1971 ਨੂੰ ਸ੍ਰੀਨਗਰ ਹਵਾਈ ਅੱਡੇ ਦੀ ਰਾਖੀ ਕਰਦੇ ਸ਼ਹੀਦ ਹੋਏ।"
+  }
+ },
+ "PGK-001-QL-178-R06": {
+  "en": {
+   "stem": "In which year was the Indian Institute of Technology at Ropar established?",
+   "options": [
+    "1998",
+    "2003",
+    "2008",
+    "2015"
+   ],
+   "explanation": "IIT Ropar in Rupnagar district is one of the eight IITs started in 2008 and 2009."
+  },
+  "hi": {
+   "stem": "रोपड़ का भारतीय प्रौद्योगिकी संस्थान किस वर्ष स्थापित हुआ?",
+   "options": [
+    "1998",
+    "2003",
+    "2008",
+    "2015"
+   ],
+   "explanation": "रूपनगर जिले का आईआईटी रोपड़ 2008 और 2009 में शुरू हुए आठ आईआईटी में से एक है।"
+  },
+  "pa": {
+   "stem": "ਰੋਪੜ ਦਾ ਭਾਰਤੀ ਤਕਨਾਲੋਜੀ ਸੰਸਥਾਨ ਕਿਸ ਸਾਲ ਕਾਇਮ ਹੋਇਆ?",
+   "options": [
+    "1998",
+    "2003",
+    "2008",
+    "2015"
+   ],
+   "explanation": "ਰੂਪਨਗਰ ਜ਼ਿਲ੍ਹੇ ਦਾ ਆਈ.ਆਈ.ਟੀ. ਰੋਪੜ 2008 ਅਤੇ 2009 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਏ ਅੱਠ ਆਈ.ਆਈ.ਟੀ. ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-180-R01": {
+  "en": {
+   "stem": "In which Punjab city is the All India Institute of Medical Sciences (AIIMS)?",
+   "options": [
+    "Ludhiana",
+    "Bathinda",
+    "Patiala",
+    "Amritsar"
+   ],
+   "explanation": "The foundation stone of AIIMS Bathinda was laid in 2016 and the institute was dedicated to the nation in February 2024."
+  },
+  "hi": {
+   "stem": "पंजाब का अखिल भारतीय आयुर्विज्ञान संस्थान (एम्स) किस शहर में है?",
+   "options": [
+    "लुधियाना",
+    "बठिंडा",
+    "पटियाला",
+    "अमृतसर"
+   ],
+   "explanation": "एम्स बठिंडा की आधारशिला 2016 में रखी गई और फरवरी 2024 में इसे राष्ट्र को समर्पित किया गया।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦਾ ਸਰਬ ਭਾਰਤੀ ਮੈਡੀਕਲ ਵਿਗਿਆਨ ਸੰਸਥਾਨ (ਏਮਜ਼) ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਲੁਧਿਆਣਾ",
+    "ਬਠਿੰਡਾ",
+    "ਪਟਿਆਲਾ",
+    "ਅੰਮ੍ਰਿਤਸਰ"
+   ],
+   "explanation": "ਏਮਜ਼ ਬਠਿੰਡਾ ਦਾ ਨੀਂਹ ਪੱਥਰ 2016 ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ ਅਤੇ ਫ਼ਰਵਰੀ 2024 ਵਿੱਚ ਇਹ ਦੇਸ਼ ਨੂੰ ਸਮਰਪਿਤ ਕੀਤਾ ਗਿਆ।"
+  }
+ },
+ "PGK-001-QL-180-R02": {
+  "en": {
+   "stem": "Where is the Baba Farid University of Health Sciences?",
+   "options": [
+    "Patiala",
+    "Bathinda",
+    "Faridkot",
+    "Ferozepur"
+   ],
+   "explanation": "Set up in 1998, it conducts medical education and entrance examinations in Punjab."
+  },
+  "hi": {
+   "stem": "बाबा फरीद स्वास्थ्य विज्ञान विश्वविद्यालय कहाँ है?",
+   "options": [
+    "पटियाला",
+    "बठिंडा",
+    "फरीदकोट",
+    "फिरोजपुर"
+   ],
+   "explanation": "1998 में स्थापित यह विश्वविद्यालय पंजाब में चिकित्सा शिक्षा और प्रवेश परीक्षाएँ संचालित करता है।"
+  },
+  "pa": {
+   "stem": "ਬਾਬਾ ਫ਼ਰੀਦ ਸਿਹਤ ਵਿਗਿਆਨ ਯੂਨੀਵਰਸਿਟੀ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਪਟਿਆਲਾ",
+    "ਬਠਿੰਡਾ",
+    "ਫ਼ਰੀਦਕੋਟ",
+    "ਫ਼ਿਰੋਜ਼ਪੁਰ"
+   ],
+   "explanation": "1998 ਵਿੱਚ ਕਾਇਮ ਹੋਈ ਇਹ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬ ਵਿੱਚ ਮੈਡੀਕਲ ਸਿੱਖਿਆ ਅਤੇ ਦਾਖ਼ਲਾ ਪ੍ਰੀਖਿਆਵਾਂ ਕਰਵਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-180-R03": {
+  "en": {
+   "stem": "In which district is the Central University of Punjab?",
+   "options": [
+    "Patiala",
+    "Mansa",
+    "Sangrur",
+    "Bathinda"
+   ],
+   "explanation": "It was established in 2009 and its main campus is at Ghudda village in Bathinda district."
+  },
+  "hi": {
+   "stem": "पंजाब केंद्रीय विश्वविद्यालय किस जिले में है?",
+   "options": [
+    "पटियाला",
+    "मानसा",
+    "संगरूर",
+    "बठिंडा"
+   ],
+   "explanation": "इसकी स्थापना 2009 में हुई और इसका मुख्य परिसर बठिंडा जिले के घुद्दा गाँव में है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਕੇਂਦਰੀ ਯੂਨੀਵਰਸਿਟੀ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਪਟਿਆਲਾ",
+    "ਮਾਨਸਾ",
+    "ਸੰਗਰੂਰ",
+    "ਬਠਿੰਡਾ"
+   ],
+   "explanation": "ਇਹ 2009 ਵਿੱਚ ਕਾਇਮ ਹੋਈ ਅਤੇ ਇਸ ਦਾ ਮੁੱਖ ਕੈਂਪਸ ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਘੁੱਦਾ ਪਿੰਡ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-180-R05": {
+  "en": {
+   "stem": "At which place is the Punjab Police Academy?",
+   "options": [
+    "Nabha",
+    "Kapurthala",
+    "Phillaur",
+    "Khanna"
+   ],
+   "explanation": "The academy, named after Maharaja Ranjit Singh, works from the old fort at Phillaur in Jalandhar district."
+  },
+  "hi": {
+   "stem": "पंजाब पुलिस अकादमी कहाँ है?",
+   "options": [
+    "नाभा",
+    "कपूरथला",
+    "फिल्लौर",
+    "खन्ना"
+   ],
+   "explanation": "महाराजा रणजीत सिंह के नाम वाली यह अकादमी जालंधर जिले में फिल्लौर के पुराने किले में है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਪੁਲਿਸ ਅਕਾਦਮੀ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਨਾਭਾ",
+    "ਕਪੂਰਥਲਾ",
+    "ਫਿਲੌਰ",
+    "ਖੰਨਾ"
+   ],
+   "explanation": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਨਾਂ ਵਾਲੀ ਇਹ ਅਕਾਦਮੀ ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਫਿਲੌਰ ਦੇ ਪੁਰਾਣੇ ਕਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-QL-180-R06": {
+  "en": {
+   "stem": "Which Punjab city has a Sainik School in the former palace of its Maharaja?",
+   "options": [
+    "Kapurthala",
+    "Patiala",
+    "Nabha",
+    "Faridkot"
+   ],
+   "explanation": "Sainik School Kapurthala opened in 1961 in the Jagatjit Palace, built in the French style."
+  },
+  "hi": {
+   "stem": "पंजाब के किस शहर में सैनिक स्कूल वहाँ के महाराजा के पुराने महल में है?",
+   "options": [
+    "कपूरथला",
+    "पटियाला",
+    "नाभा",
+    "फरीदकोट"
+   ],
+   "explanation": "सैनिक स्कूल कपूरथला 1961 में फ्रांसीसी शैली के जगतजीत महल में शुरू हुआ।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਸੈਨਿਕ ਸਕੂਲ ਉੱਥੋਂ ਦੇ ਮਹਾਰਾਜੇ ਦੇ ਪੁਰਾਣੇ ਮਹਿਲ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਕਪੂਰਥਲਾ",
+    "ਪਟਿਆਲਾ",
+    "ਨਾਭਾ",
+    "ਫ਼ਰੀਦਕੋਟ"
+   ],
+   "explanation": "ਸੈਨਿਕ ਸਕੂਲ ਕਪੂਰਥਲਾ 1961 ਵਿੱਚ ਫ਼ਰਾਂਸੀਸੀ ਸ਼ੈਲੀ ਦੇ ਜਗਤਜੀਤ ਮਹਿਲ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।"
+  }
+ },
+ "PGK-001-QL-181-R06": {
+  "en": {
+   "stem": "Subedar Joginder Singh, awarded the Param Vir Chakra in the 1962 war, was from which district?",
+   "options": [
+    "Amritsar",
+    "Moga",
+    "Ludhiana",
+    "Hoshiarpur"
+   ],
+   "explanation": "He belonged to Mahla Kalan village and fought the Chinese near Bum La in present-day Arunachal Pradesh."
+  },
+  "hi": {
+   "stem": "1962 के युद्ध में परमवीर चक्र पाने वाले सूबेदार जोगिंदर सिंह किस जिले से थे?",
+   "options": [
+    "अमृतसर",
+    "मोगा",
+    "लुधियाना",
+    "होशियारपुर"
+   ],
+   "explanation": "वे माहला कलाँ गाँव के थे और वर्तमान अरुणाचल प्रदेश में बुम ला के निकट चीनी सेना से लड़े।"
+  },
+  "pa": {
+   "stem": "1962 ਦੀ ਜੰਗ ਵਿੱਚ ਪਰਮਵੀਰ ਚੱਕਰ ਲੈਣ ਵਾਲੇ ਸੂਬੇਦਾਰ ਜੋਗਿੰਦਰ ਸਿੰਘ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਦੇ ਸਨ?",
+   "options": [
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਮੋਗਾ",
+    "ਲੁਧਿਆਣਾ",
+    "ਹੁਸ਼ਿਆਰਪੁਰ"
+   ],
+   "explanation": "ਉਹ ਮਾਹਲਾ ਕਲਾਂ ਪਿੰਡ ਦੇ ਸਨ ਅਤੇ ਅੱਜ ਦੇ ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਬੁਮ ਲਾ ਦੇ ਨੇੜੇ ਚੀਨੀ ਫ਼ੌਜ ਨਾਲ ਲੜੇ।"
+  }
+ },
+ "PGK-001-QL-182-R01": {
+  "en": {
+   "stem": "Lance Naik Karam Singh, the first living recipient of the Param Vir Chakra, was from which present district?",
+   "options": [
+    "Tarn Taran",
+    "Pathankot",
+    "Barnala",
+    "Kapurthala"
+   ],
+   "explanation": "He was from Sehna village and earned the award in the Battle of Tithwal in 1948."
+  },
+  "hi": {
+   "stem": "परमवीर चक्र पाने वाले पहले जीवित सैनिक लांस नायक करम सिंह वर्तमान में किस जिले से थे?",
+   "options": [
+    "तरनतारन",
+    "पठानकोट",
+    "बरनाला",
+    "कपूरथला"
+   ],
+   "explanation": "वे सेहना गाँव के थे और उन्हें 1948 की तिथवाल की लड़ाई के लिए यह सम्मान मिला।"
+  },
+  "pa": {
+   "stem": "ਜਿਉਂਦੇ ਜੀਅ ਪਰਮਵੀਰ ਚੱਕਰ ਲੈਣ ਵਾਲੇ ਪਹਿਲੇ ਸੈਨਿਕ ਲਾਂਸ ਨਾਇਕ ਕਰਮ ਸਿੰਘ ਅੱਜ ਦੇ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਦੇ ਸਨ?",
+   "options": [
+    "ਤਰਨ ਤਾਰਨ",
+    "ਪਠਾਨਕੋਟ",
+    "ਬਰਨਾਲਾ",
+    "ਕਪੂਰਥਲਾ"
+   ],
+   "explanation": "ਉਹ ਸਹਿਣਾ ਪਿੰਡ ਦੇ ਸਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ 1948 ਦੀ ਤਿਥਵਾਲ ਦੀ ਲੜਾਈ ਲਈ ਇਹ ਸਨਮਾਨ ਮਿਲਿਆ।"
+  }
+ },
+ "PGK-001-QL-182-R02": {
+  "en": {
+   "stem": "In which city is the Rajiv Gandhi National University of Law?",
+   "options": [
+    "Amritsar",
+    "Jalandhar",
+    "Ludhiana",
+    "Patiala"
+   ],
+   "explanation": "This national law university was set up by a Punjab law of 2006."
+  },
+  "hi": {
+   "stem": "राजीव गांधी राष्ट्रीय विधि विश्वविद्यालय किस शहर में है?",
+   "options": [
+    "अमृतसर",
+    "जालंधर",
+    "लुधियाना",
+    "पटियाला"
+   ],
+   "explanation": "यह राष्ट्रीय विधि विश्वविद्यालय पंजाब के 2006 के कानून के तहत बना।"
+  },
+  "pa": {
+   "stem": "ਰਾਜੀਵ ਗਾਂਧੀ ਕੌਮੀ ਕਾਨੂੰਨ ਯੂਨੀਵਰਸਿਟੀ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਜਲੰਧਰ",
+    "ਲੁਧਿਆਣਾ",
+    "ਪਟਿਆਲਾ"
+   ],
+   "explanation": "ਇਹ ਕੌਮੀ ਕਾਨੂੰਨ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬ ਦੇ 2006 ਦੇ ਕਾਨੂੰਨ ਅਧੀਨ ਬਣੀ।"
+  }
+ },
+ "PGK-001-QL-182-R03": {
+  "en": {
+   "stem": "Which institution of Longowal in Sangrur district is a deemed university for engineering?",
+   "options": [
+    "SLIET",
+    "NIPER",
+    "IISER",
+    "Thapar Institute"
+   ],
+   "explanation": "The Sant Longowal Institute of Engineering and Technology was set up by the Central Government in memory of Sant Harchand Singh Longowal."
+  },
+  "hi": {
+   "stem": "संगरूर जिले के लोंगोवाल में इंजीनियरिंग का कौन-सा मानित विश्वविद्यालय है?",
+   "options": [
+    "स्लाइट",
+    "नाइपर",
+    "आइसर",
+    "थापर संस्थान"
+   ],
+   "explanation": "संत लोंगोवाल इंजीनियरिंग एवं प्रौद्योगिकी संस्थान को केंद्र सरकार ने संत हरचंद सिंह लोंगोवाल की याद में स्थापित किया।"
+  },
+  "pa": {
+   "stem": "ਸੰਗਰੂਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਲੌਂਗੋਵਾਲ ਵਿੱਚ ਇੰਜੀਨੀਅਰਿੰਗ ਦੀ ਕਿਹੜੀ ਡੀਮਡ ਯੂਨੀਵਰਸਿਟੀ ਹੈ?",
+   "options": [
+    "ਸਲਾਈਟ",
+    "ਨਾਈਪਰ",
+    "ਆਈਸਰ",
+    "ਥਾਪਰ ਸੰਸਥਾਨ"
+   ],
+   "explanation": "ਸੰਤ ਲੌਂਗੋਵਾਲ ਇੰਜੀਨੀਅਰਿੰਗ ਅਤੇ ਤਕਨਾਲੋਜੀ ਸੰਸਥਾਨ ਨੂੰ ਕੇਂਦਰ ਸਰਕਾਰ ਨੇ ਸੰਤ ਹਰਚੰਦ ਸਿੰਘ ਲੌਂਗੋਵਾਲ ਦੀ ਯਾਦ ਵਿੱਚ ਕਾਇਮ ਕੀਤਾ।"
+  }
+ },
+ "PGK-001-QL-182-R04": {
+  "en": {
+   "stem": "Which city of Punjab has a campus of the Indian School of Business?",
+   "options": [
+    "Ludhiana",
+    "Jalandhar",
+    "Amritsar",
+    "S.A.S. Nagar (Mohali)"
+   ],
+   "explanation": "The school's second campus, after Hyderabad, opened at Mohali in 2012."
+  },
+  "hi": {
+   "stem": "पंजाब के किस शहर में इंडियन स्कूल ऑफ बिजनेस का परिसर है?",
+   "options": [
+    "लुधियाना",
+    "जालंधर",
+    "अमृतसर",
+    "एस.ए.एस. नगर (मोहाली)"
+   ],
+   "explanation": "हैदराबाद के बाद इस संस्थान का दूसरा परिसर 2012 में मोहाली में खुला।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਇੰਡੀਅਨ ਸਕੂਲ ਆਫ਼ ਬਿਜ਼ਨਸ ਦਾ ਕੈਂਪਸ ਹੈ?",
+   "options": [
+    "ਲੁਧਿਆਣਾ",
+    "ਜਲੰਧਰ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ (ਮੋਹਾਲੀ)"
+   ],
+   "explanation": "ਹੈਦਰਾਬਾਦ ਤੋਂ ਬਾਅਦ ਇਸ ਸੰਸਥਾ ਦਾ ਦੂਜਾ ਕੈਂਪਸ 2012 ਵਿੱਚ ਮੋਹਾਲੀ ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ।"
+  }
+ },
+ "PGK-001-QL-182-R05": {
+  "en": {
+   "stem": "In which city is the Jagat Guru Nanak Dev Punjab State Open University?",
+   "options": [
+    "Amritsar",
+    "Patiala",
+    "Jalandhar",
+    "Bathinda"
+   ],
+   "explanation": "Punjab set up this open and distance learning university in 2019, the 550th birth anniversary year of Guru Nanak Dev."
+  },
+  "hi": {
+   "stem": "जगत गुरु नानक देव पंजाब राज्य मुक्त विश्वविद्यालय किस शहर में है?",
+   "options": [
+    "अमृतसर",
+    "पटियाला",
+    "जालंधर",
+    "बठिंडा"
+   ],
+   "explanation": "पंजाब ने दूरस्थ शिक्षा का यह विश्वविद्यालय 2019 में, गुरु नानक देव के 550वें प्रकाश वर्ष में स्थापित किया।"
+  },
+  "pa": {
+   "stem": "ਜਗਤ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਪੰਜਾਬ ਰਾਜ ਓਪਨ ਯੂਨੀਵਰਸਿਟੀ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਪਟਿਆਲਾ",
+    "ਜਲੰਧਰ",
+    "ਬਠਿੰਡਾ"
+   ],
+   "explanation": "ਪੰਜਾਬ ਨੇ ਦੂਰਵਰਤੀ ਸਿੱਖਿਆ ਦੀ ਇਹ ਯੂਨੀਵਰਸਿਟੀ 2019 ਵਿੱਚ, ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ 550ਵੇਂ ਪ੍ਰਕਾਸ਼ ਵਰ੍ਹੇ ਵਿੱਚ ਕਾਇਮ ਕੀਤੀ।"
+  }
+ },
+ "PGK-001-QL-182-R06": {
+  "en": {
+   "stem": "In which city is the Punjab Public School, a well-known residential school opened in 1960?",
+   "options": [
+    "Nabha",
+    "Kapurthala",
+    "Faridkot",
+    "Malerkotla"
+   ],
+   "explanation": "Nabha, once a princely capital, is now in Patiala district."
+  },
+  "hi": {
+   "stem": "1960 में खुला प्रसिद्ध आवासीय विद्यालय पंजाब पब्लिक स्कूल किस शहर में है?",
+   "options": [
+    "नाभा",
+    "कपूरथला",
+    "फरीदकोट",
+    "मलेरकोटला"
+   ],
+   "explanation": "कभी रियासत की राजधानी रहा नाभा अब पटियाला जिले में है।"
+  },
+  "pa": {
+   "stem": "1960 ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ ਮਸ਼ਹੂਰ ਰਿਹਾਇਸ਼ੀ ਸਕੂਲ ਪੰਜਾਬ ਪਬਲਿਕ ਸਕੂਲ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਨਾਭਾ",
+    "ਕਪੂਰਥਲਾ",
+    "ਫ਼ਰੀਦਕੋਟ",
+    "ਮਾਲੇਰਕੋਟਲਾ"
+   ],
+   "explanation": "ਕਦੇ ਰਿਆਸਤ ਦੀ ਰਾਜਧਾਨੀ ਰਿਹਾ ਨਾਭਾ ਹੁਣ ਪਟਿਆਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
   }
  }
 }
