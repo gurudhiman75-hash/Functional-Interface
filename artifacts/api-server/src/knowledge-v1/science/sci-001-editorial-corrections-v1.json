@@ -3487,6 +3487,3910 @@
    "explanation": "ਬਣਾਉਟੀ ਰਬੜ ਨੀਓਪ੍ਰੀਨ ਕਲੋਰੋਪ੍ਰੀਨ ਦਾ ਪੌਲੀਮਰ ਹੈ।"
   }
  },
+ "SCI-CP-019-REV-002": {
+  "en": {
+   "stem": "Who proposed the cell theory?",
+   "options": [
+    "Watson and Crick",
+    "Schleiden and Schwann",
+    "Hooke and Brown",
+    "Singer and Nicolson"
+   ],
+   "explanation": "They proposed it in 1838–39. Schleiden studied plants and Schwann studied animals."
+  },
+  "hi": {
+   "stem": "कोशिका सिद्धांत किसने प्रस्तुत किया?",
+   "options": [
+    "वाटसन और क्रिक",
+    "श्लाइडेन और श्वान",
+    "हुक और ब्राउन",
+    "सिंगर और निकोलसन"
+   ],
+   "explanation": "यह 1838–39 में दिया गया। श्लाइडेन ने पौधों और श्वान ने जंतुओं का अध्ययन किया।"
+  },
+  "pa": {
+   "stem": "ਸੈੱਲ ਸਿਧਾਂਤ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਵਾਟਸਨ ਅਤੇ ਕ੍ਰਿਕ",
+    "ਸ਼ਲੀਡਨ ਅਤੇ ਸ਼ਵਾਨ",
+    "ਹੁੱਕ ਅਤੇ ਬ੍ਰਾਊਨ",
+    "ਸਿੰਗਰ ਅਤੇ ਨਿਕਲਸਨ"
+   ],
+   "explanation": "ਇਹ 1838–39 ਵਿੱਚ ਦਿੱਤਾ ਗਿਆ। ਸ਼ਲੀਡਨ ਨੇ ਪੌਦਿਆਂ ਅਤੇ ਸ਼ਵਾਨ ਨੇ ਜਾਨਵਰਾਂ ਦਾ ਅਧਿਐਨ ਕੀਤਾ।"
+  }
+ },
+ "SCI-CP-019-REV-008": {
+  "en": {
+   "stem": "Which is the largest single cell?",
+   "options": [
+    "Human ovum",
+    "Amoeba",
+    "Nerve cell",
+    "Ostrich egg"
+   ],
+   "explanation": "It is about 15 cm long."
+  },
+  "hi": {
+   "stem": "सबसे बड़ी एकल कोशिका कौन-सी है?",
+   "options": [
+    "मानव अंडाणु",
+    "अमीबा",
+    "तंत्रिका कोशिका",
+    "शुतुरमुर्ग का अंडा"
+   ],
+   "explanation": "इसकी लंबाई लगभग 15 cm होती है।"
+  },
+  "pa": {
+   "stem": "ਸਭ ਤੋਂ ਵੱਡਾ ਇਕਹਿਰਾ ਸੈੱਲ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਮਨੁੱਖੀ ਅੰਡਾਣੂ",
+    "ਅਮੀਬਾ",
+    "ਨਰਵ ਸੈੱਲ",
+    "ਸ਼ੁਤਰਮੁਰਗ ਦਾ ਆਂਡਾ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਲੰਬਾਈ ਲਗਭਗ 15 cm ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-019-REV-011": {
+  "en": {
+   "stem": "Who discovered the nucleus of the cell?",
+   "options": [
+    "Robert Hooke",
+    "Louis Pasteur",
+    "Robert Brown",
+    "Camillo Golgi"
+   ],
+   "explanation": "He described it in 1831 in orchid cells."
+  },
+  "hi": {
+   "stem": "कोशिका के केंद्रक की खोज किसने की?",
+   "options": [
+    "रॉबर्ट हुक",
+    "लुई पाश्चर",
+    "रॉबर्ट ब्राउन",
+    "कैमिलो गॉल्जी"
+   ],
+   "explanation": "उन्होंने 1831 में ऑर्किड की कोशिकाओं में इसका वर्णन किया।"
+  },
+  "pa": {
+   "stem": "ਸੈੱਲ ਦੇ ਨਿਊਕਲੀਅਸ ਦੀ ਖੋਜ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਰਾਬਰਟ ਹੁੱਕ",
+    "ਲੂਈ ਪਾਸਚਰ",
+    "ਰਾਬਰਟ ਬ੍ਰਾਊਨ",
+    "ਕੈਮਿਲੋ ਗੋਲਜੀ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ 1831 ਵਿੱਚ ਆਰਕਿਡ ਦੇ ਸੈੱਲਾਂ ਵਿੱਚ ਇਸ ਦਾ ਵੇਰਵਾ ਦਿੱਤਾ।"
+  }
+ },
+ "SCI-CP-019-REV-012": {
+  "en": {
+   "stem": "Who stated that all new cells arise from pre-existing cells?",
+   "options": [
+    "Robert Hooke",
+    "Gregor Mendel",
+    "Louis Pasteur",
+    "Rudolf Virchow"
+   ],
+   "explanation": "He added this idea to the cell theory in 1855."
+  },
+  "hi": {
+   "stem": "किसने कहा कि सभी नई कोशिकाएँ पहले से मौजूद कोशिकाओं से बनती हैं?",
+   "options": [
+    "रॉबर्ट हुक",
+    "ग्रेगर मेंडल",
+    "लुई पाश्चर",
+    "रुडोल्फ विरचो"
+   ],
+   "explanation": "उन्होंने यह विचार 1855 में कोशिका सिद्धांत में जोड़ा।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਨੇ ਕਿਹਾ ਕਿ ਸਾਰੇ ਨਵੇਂ ਸੈੱਲ ਪਹਿਲਾਂ ਤੋਂ ਮੌਜੂਦ ਸੈੱਲਾਂ ਤੋਂ ਬਣਦੇ ਹਨ?",
+   "options": [
+    "ਰਾਬਰਟ ਹੁੱਕ",
+    "ਗ੍ਰੇਗਰ ਮੈਂਡਲ",
+    "ਲੂਈ ਪਾਸਚਰ",
+    "ਰੁਡੋਲਫ ਵਿਰਚੋ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਇਹ ਵਿਚਾਰ 1855 ਵਿੱਚ ਸੈੱਲ ਸਿਧਾਂਤ ਵਿੱਚ ਜੋੜਿਆ।"
+  }
+ },
+ "SCI-CP-019-REV-023": {
+  "en": {
+   "stem": "Which is the longest cell in the human body?",
+   "options": [
+    "Muscle cell",
+    "Red blood cell",
+    "Nerve cell",
+    "Bone cell"
+   ],
+   "explanation": "Some nerve cells run from the spine to the foot and are about a metre long."
+  },
+  "hi": {
+   "stem": "मानव शरीर की सबसे लंबी कोशिका कौन-सी है?",
+   "options": [
+    "पेशी कोशिका",
+    "लाल रक्त कोशिका",
+    "तंत्रिका कोशिका",
+    "अस्थि कोशिका"
+   ],
+   "explanation": "कुछ तंत्रिका कोशिकाएँ रीढ़ से पैर तक जाती हैं और लगभग एक मीटर लंबी होती हैं।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਸਰੀਰ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਸੈੱਲ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਮਾਸਪੇਸ਼ੀ ਸੈੱਲ",
+    "ਲਾਲ ਖ਼ੂਨ ਸੈੱਲ",
+    "ਨਰਵ ਸੈੱਲ",
+    "ਹੱਡੀ ਸੈੱਲ"
+   ],
+   "explanation": "ਕੁਝ ਨਰਵ ਸੈੱਲ ਰੀੜ੍ਹ ਤੋਂ ਪੈਰ ਤੱਕ ਜਾਂਦੇ ਹਨ ਅਤੇ ਲਗਭਗ ਇੱਕ ਮੀਟਰ ਲੰਮੇ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-019-REV-030": {
+  "en": {
+   "stem": "Crossing over between chromosomes takes place during",
+   "options": [
+    "prophase of mitosis",
+    "prophase I of meiosis",
+    "anaphase II of meiosis",
+    "metaphase of mitosis"
+   ],
+   "explanation": "It exchanges parts of paired chromosomes and creates variation."
+  },
+  "hi": {
+   "stem": "गुणसूत्रों के बीच जीन विनिमय (क्रॉसिंग ओवर) कब होता है?",
+   "options": [
+    "समसूत्री विभाजन की प्रोफेज में",
+    "अर्धसूत्री विभाजन की प्रोफेज I में",
+    "अर्धसूत्री विभाजन की एनाफेज II में",
+    "समसूत्री विभाजन की मेटाफेज में"
+   ],
+   "explanation": "इसमें युग्मित गुणसूत्रों के भाग आपस में बदलते हैं और विविधता बनती है।"
+  },
+  "pa": {
+   "stem": "ਗੁਣਸੂਤਰਾਂ ਵਿਚਕਾਰ ਜੀਨਾਂ ਦੀ ਅਦਲਾ-ਬਦਲੀ (ਕਰਾਸਿੰਗ ਓਵਰ) ਕਦੋਂ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਮਾਈਟੋਸਿਸ ਦੀ ਪ੍ਰੋਫੇਜ਼ ਵਿੱਚ",
+    "ਮੀਓਸਿਸ ਦੀ ਪ੍ਰੋਫੇਜ਼ I ਵਿੱਚ",
+    "ਮੀਓਸਿਸ ਦੀ ਐਨਾਫੇਜ਼ II ਵਿੱਚ",
+    "ਮਾਈਟੋਸਿਸ ਦੀ ਮੈਟਾਫੇਜ਼ ਵਿੱਚ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਜੋੜੇ ਬਣੇ ਗੁਣਸੂਤਰਾਂ ਦੇ ਹਿੱਸੇ ਆਪਸ ਵਿੱਚ ਬਦਲਦੇ ਹਨ ਅਤੇ ਵੰਨ-ਸੁਵੰਨਤਾ ਪੈਦਾ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-019-REV-037": {
+  "en": {
+   "stem": "Which organelle is known as the suicide bag of the cell?",
+   "options": [
+    "Lysosome",
+    "Ribosome",
+    "Mitochondrion",
+    "Nucleus"
+   ],
+   "explanation": "Its enzymes can digest the cell itself when the lysosome bursts."
+  },
+  "hi": {
+   "stem": "कोशिका की आत्मघाती थैली किसे कहते हैं?",
+   "options": [
+    "लाइसोसोम",
+    "राइबोसोम",
+    "माइटोकॉन्ड्रिया",
+    "केंद्रक"
+   ],
+   "explanation": "लाइसोसोम फटने पर इसके एंजाइम कोशिका को ही पचा सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਸੈੱਲ ਦੀ ਆਤਮਘਾਤੀ ਥੈਲੀ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਲਾਈਸੋਸੋਮ",
+    "ਰਾਈਬੋਸੋਮ",
+    "ਮਾਈਟੋਕੌਂਡ੍ਰੀਆ",
+    "ਨਿਊਕਲੀਅਸ"
+   ],
+   "explanation": "ਲਾਈਸੋਸੋਮ ਫਟਣ ਉੱਤੇ ਇਸ ਦੇ ਐਂਜ਼ਾਈਮ ਸੈੱਲ ਨੂੰ ਹੀ ਪਚਾ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-019-REV-042": {
+  "en": {
+   "stem": "In a DNA molecule, adenine always pairs with",
+   "options": [
+    "guanine",
+    "thymine",
+    "cytosine",
+    "uracil"
+   ],
+   "explanation": "Guanine pairs with cytosine. In RNA, adenine pairs with uracil."
+  },
+  "hi": {
+   "stem": "डीएनए अणु में एडिनीन सदैव किसके साथ युग्म बनाता है?",
+   "options": [
+    "ग्वानिन",
+    "थाइमिन",
+    "साइटोसिन",
+    "यूरेसिल"
+   ],
+   "explanation": "ग्वानिन साइटोसिन के साथ युग्म बनाता है। आरएनए में एडिनीन यूरेसिल के साथ युग्म बनाता है।"
+  },
+  "pa": {
+   "stem": "ਡੀ.ਐੱਨ.ਏ. ਅਣੂ ਵਿੱਚ ਐਡੀਨੀਨ ਹਮੇਸ਼ਾ ਕਿਸ ਨਾਲ ਜੋੜਾ ਬਣਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਗੁਆਨੀਨ",
+    "ਥਾਇਮੀਨ",
+    "ਸਾਈਟੋਸੀਨ",
+    "ਯੂਰਾਸਿਲ"
+   ],
+   "explanation": "ਗੁਆਨੀਨ ਸਾਈਟੋਸੀਨ ਨਾਲ ਜੋੜਾ ਬਣਾਉਂਦੀ ਹੈ। ਆਰ.ਐੱਨ.ਏ. ਵਿੱਚ ਐਡੀਨੀਨ ਯੂਰਾਸਿਲ ਨਾਲ ਜੋੜਾ ਬਣਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-019-REV-049": {
+  "en": {
+   "stem": "Which is the smallest known living cell?",
+   "options": [
+    "Mycoplasma",
+    "Amoeba",
+    "Yeast",
+    "Euglena"
+   ],
+   "explanation": "It is about 0.1 to 0.3 micrometre in size and has no cell wall."
+  },
+  "hi": {
+   "stem": "सबसे छोटी ज्ञात जीवित कोशिका कौन-सी है?",
+   "options": [
+    "माइकोप्लाज्मा",
+    "अमीबा",
+    "यीस्ट",
+    "यूग्लीना"
+   ],
+   "explanation": "इसका आकार लगभग 0.1 से 0.3 माइक्रोमीटर है और इसमें कोशिका भित्ति नहीं होती।"
+  },
+  "pa": {
+   "stem": "ਸਭ ਤੋਂ ਛੋਟਾ ਜਾਣਿਆ ਜਾਂਦਾ ਜੀਵਤ ਸੈੱਲ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਮਾਈਕੋਪਲਾਜ਼ਮਾ",
+    "ਅਮੀਬਾ",
+    "ਯੀਸਟ",
+    "ਯੂਗਲੀਨਾ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਆਕਾਰ ਲਗਭਗ 0.1 ਤੋਂ 0.3 ਮਾਈਕ੍ਰੋਮੀਟਰ ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਸੈੱਲ ਭਿੱਤੀ ਨਹੀਂ ਹੁੰਦੀ।"
+  }
+ },
+ "SCI-CP-019-REV-050": {
+  "en": {
+   "stem": "Which base is found in RNA but not in DNA?",
+   "options": [
+    "Thymine",
+    "Uracil",
+    "Adenine",
+    "Guanine"
+   ],
+   "explanation": "DNA has thymine in its place."
+  },
+  "hi": {
+   "stem": "कौन-सा क्षार आरएनए में होता है, पर डीएनए में नहीं?",
+   "options": [
+    "थाइमिन",
+    "यूरेसिल",
+    "एडिनीन",
+    "ग्वानिन"
+   ],
+   "explanation": "डीएनए में इसके स्थान पर थाइमिन होता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਖਾਰ (ਬੇਸ) ਆਰ.ਐੱਨ.ਏ. ਵਿੱਚ ਹੁੰਦਾ ਹੈ, ਪਰ ਡੀ.ਐੱਨ.ਏ. ਵਿੱਚ ਨਹੀਂ?",
+   "options": [
+    "ਥਾਇਮੀਨ",
+    "ਯੂਰਾਸਿਲ",
+    "ਐਡੀਨੀਨ",
+    "ਗੁਆਨੀਨ"
+   ],
+   "explanation": "ਡੀ.ਐੱਨ.ਏ. ਵਿੱਚ ਇਸ ਦੀ ਥਾਂ ਥਾਇਮੀਨ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-019-REV-052": {
+  "en": {
+   "stem": "Which molecule is called the energy currency of the cell?",
+   "options": [
+    "DNA",
+    "RNA",
+    "Glucose",
+    "ATP"
+   ],
+   "explanation": "ATP stands for adenosine triphosphate. It is made mainly in mitochondria."
+  },
+  "hi": {
+   "stem": "कोशिका की ऊर्जा मुद्रा किसे कहते हैं?",
+   "options": [
+    "DNA",
+    "RNA",
+    "ग्लूकोज",
+    "ATP"
+   ],
+   "explanation": "ATP का पूरा नाम एडिनोसिन ट्राइफॉस्फेट है। यह मुख्यतः माइटोकॉन्ड्रिया में बनता है।"
+  },
+  "pa": {
+   "stem": "ਸੈੱਲ ਦੀ ਊਰਜਾ ਮੁਦਰਾ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "DNA",
+    "RNA",
+    "ਗਲੂਕੋਜ਼",
+    "ATP"
+   ],
+   "explanation": "ATP ਦਾ ਪੂਰਾ ਨਾਂ ਐਡੀਨੋਸੀਨ ਟ੍ਰਾਈਫਾਸਫੇਟ ਹੈ। ਇਹ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਮਾਈਟੋਕੌਂਡ੍ਰੀਆ ਵਿੱਚ ਬਣਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-019-REV-053": {
+  "en": {
+   "stem": "Which plastids give bright colours to flowers and fruits?",
+   "options": [
+    "Chromoplasts",
+    "Leucoplasts",
+    "Chloroplasts",
+    "Amyloplasts"
+   ],
+   "explanation": "Leucoplasts are colourless and store food."
+  },
+  "hi": {
+   "stem": "फूलों और फलों को चमकीले रंग कौन-से लवक देते हैं?",
+   "options": [
+    "क्रोमोप्लास्ट",
+    "ल्यूकोप्लास्ट",
+    "क्लोरोप्लास्ट",
+    "एमाइलोप्लास्ट"
+   ],
+   "explanation": "ल्यूकोप्लास्ट रंगहीन होते हैं और भोजन संचित करते हैं।"
+  },
+  "pa": {
+   "stem": "ਫੁੱਲਾਂ ਅਤੇ ਫਲਾਂ ਨੂੰ ਗੂੜ੍ਹੇ ਰੰਗ ਕਿਹੜੇ ਪਲਾਸਟਿਡ ਦਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਕ੍ਰੋਮੋਪਲਾਸਟ",
+    "ਲਿਊਕੋਪਲਾਸਟ",
+    "ਕਲੋਰੋਪਲਾਸਟ",
+    "ਐਮਾਇਲੋਪਲਾਸਟ"
+   ],
+   "explanation": "ਲਿਊਕੋਪਲਾਸਟ ਰੰਗਹੀਣ ਹੁੰਦੇ ਹਨ ਅਤੇ ਭੋਜਨ ਜਮ੍ਹਾਂ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-019-REV-054": {
+  "en": {
+   "stem": "The fluid mosaic model explains the structure of the",
+   "options": [
+    "nucleus",
+    "plasma membrane",
+    "ribosome",
+    "cell wall"
+   ],
+   "explanation": "Singer and Nicolson proposed it in 1972."
+  },
+  "hi": {
+   "stem": "तरल मोज़ेक मॉडल किसकी संरचना की व्याख्या करता है?",
+   "options": [
+    "केंद्रक",
+    "प्लाज्मा झिल्ली",
+    "राइबोसोम",
+    "कोशिका भित्ति"
+   ],
+   "explanation": "इसे सिंगर और निकोलसन ने 1972 में दिया।"
+  },
+  "pa": {
+   "stem": "ਤਰਲ ਮੋਜ਼ੇਕ ਮਾਡਲ ਕਿਸ ਦੀ ਬਣਤਰ ਸਮਝਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਨਿਊਕਲੀਅਸ",
+    "ਪਲਾਜ਼ਮਾ ਝਿੱਲੀ",
+    "ਰਾਈਬੋਸੋਮ",
+    "ਸੈੱਲ ਭਿੱਤੀ"
+   ],
+   "explanation": "ਇਹ ਸਿੰਗਰ ਅਤੇ ਨਿਕਲਸਨ ਨੇ 1972 ਵਿੱਚ ਦਿੱਤਾ।"
+  }
+ },
+ "SCI-CP-019-REV-059": {
+  "en": {
+   "stem": "The folds of the inner membrane of a mitochondrion are called",
+   "options": [
+    "grana",
+    "stroma",
+    "cristae",
+    "cisternae"
+   ],
+   "explanation": "They increase the surface for making ATP. Grana are found in chloroplasts."
+  },
+  "hi": {
+   "stem": "माइटोकॉन्ड्रिया की भीतरी झिल्ली के वलन क्या कहलाते हैं?",
+   "options": [
+    "ग्रैना",
+    "स्ट्रोमा",
+    "क्रिस्टी",
+    "सिस्टर्नी"
+   ],
+   "explanation": "ये ATP बनाने की सतह बढ़ाते हैं। ग्रैना क्लोरोप्लास्ट में होते हैं।"
+  },
+  "pa": {
+   "stem": "ਮਾਈਟੋਕੌਂਡ੍ਰੀਆ ਦੀ ਅੰਦਰਲੀ ਝਿੱਲੀ ਦੀਆਂ ਤਹਿਆਂ ਕੀ ਕਹਾਉਂਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਗ੍ਰੈਨਾ",
+    "ਸਟ੍ਰੋਮਾ",
+    "ਕ੍ਰਿਸਟੀ",
+    "ਸਿਸਟਰਨੀ"
+   ],
+   "explanation": "ਇਹ ATP ਬਣਾਉਣ ਲਈ ਸਤ੍ਹਾ ਵਧਾਉਂਦੀਆਂ ਹਨ। ਗ੍ਰੈਨਾ ਕਲੋਰੋਪਲਾਸਟ ਵਿੱਚ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-020-REV-013": {
+  "en": {
+   "stem": "Ginger is a modified",
+   "options": [
+    "stem",
+    "root",
+    "leaf",
+    "flower"
+   ],
+   "explanation": "It is a rhizome with nodes and buds. Turmeric is also a rhizome."
+  },
+  "hi": {
+   "stem": "अदरक किसका रूपांतरण है?",
+   "options": [
+    "तना",
+    "जड़",
+    "पत्ती",
+    "फूल"
+   ],
+   "explanation": "यह प्रकंद है, जिस पर पर्वसंधियाँ और कलियाँ होती हैं। हल्दी भी प्रकंद है।"
+  },
+  "pa": {
+   "stem": "ਅਦਰਕ ਕਿਸ ਦਾ ਬਦਲਿਆ ਰੂਪ ਹੈ?",
+   "options": [
+    "ਤਣਾ",
+    "ਜੜ੍ਹ",
+    "ਪੱਤਾ",
+    "ਫੁੱਲ"
+   ],
+   "explanation": "ਇਹ ਗੰਢੀਦਾਰ ਤਣਾ (ਰਾਈਜ਼ੋਮ) ਹੈ, ਜਿਸ ਉੱਤੇ ਗੰਢਾਂ ਅਤੇ ਕਲੀਆਂ ਹੁੰਦੀਆਂ ਹਨ। ਹਲਦੀ ਵੀ ਅਜਿਹਾ ਹੀ ਤਣਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-020-REV-014": {
+  "en": {
+   "stem": "The spice clove is obtained from which part of the plant?",
+   "options": [
+    "Seed",
+    "Flower bud",
+    "Bark",
+    "Root"
+   ],
+   "explanation": "Cinnamon comes from the bark and pepper from the fruit."
+  },
+  "hi": {
+   "stem": "लौंग पौधे के किस भाग से प्राप्त होती है?",
+   "options": [
+    "बीज",
+    "फूल की कली",
+    "छाल",
+    "जड़"
+   ],
+   "explanation": "दालचीनी छाल से और काली मिर्च फल से मिलती है।"
+  },
+  "pa": {
+   "stem": "ਲੌਂਗ ਪੌਦੇ ਦੇ ਕਿਸ ਹਿੱਸੇ ਤੋਂ ਮਿਲਦਾ ਹੈ?",
+   "options": [
+    "ਬੀਜ",
+    "ਫੁੱਲ ਦੀ ਕਲੀ",
+    "ਛਿੱਲ",
+    "ਜੜ੍ਹ"
+   ],
+   "explanation": "ਦਾਲਚੀਨੀ ਛਿੱਲ ਤੋਂ ਅਤੇ ਕਾਲੀ ਮਿਰਚ ਫਲ ਤੋਂ ਮਿਲਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-020-REV-018": {
+  "en": {
+   "stem": "Insect-eating plants such as the pitcher plant trap insects mainly to get",
+   "options": [
+    "carbon",
+    "nitrogen",
+    "oxygen",
+    "water"
+   ],
+   "explanation": "They grow in soils that are poor in nitrogen, though they still make their own food."
+  },
+  "hi": {
+   "stem": "घटपर्णी जैसे कीटभक्षी पौधे कीटों को मुख्यतः किसके लिए पकड़ते हैं?",
+   "options": [
+    "कार्बन",
+    "नाइट्रोजन",
+    "ऑक्सीजन",
+    "जल"
+   ],
+   "explanation": "ये नाइट्रोजन की कमी वाली मिट्टी में उगते हैं, पर अपना भोजन स्वयं भी बनाते हैं।"
+  },
+  "pa": {
+   "stem": "ਘੜਾ-ਬੂਟੀ (ਪਿੱਚਰ ਪਲਾਂਟ) ਵਰਗੇ ਕੀਟ-ਖਾਣੇ ਪੌਦੇ ਕੀੜਿਆਂ ਨੂੰ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਸ ਲਈ ਫੜਦੇ ਹਨ?",
+   "options": [
+    "ਕਾਰਬਨ",
+    "ਨਾਈਟ੍ਰੋਜਨ",
+    "ਆਕਸੀਜਨ",
+    "ਪਾਣੀ"
+   ],
+   "explanation": "ਇਹ ਨਾਈਟ੍ਰੋਜਨ ਦੀ ਘਾਟ ਵਾਲੀ ਮਿੱਟੀ ਵਿੱਚ ਉੱਗਦੇ ਹਨ, ਪਰ ਆਪਣਾ ਭੋਜਨ ਆਪ ਵੀ ਬਣਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-020-REV-022": {
+  "en": {
+   "stem": "Woody stems exchange gases through tiny openings called",
+   "options": [
+    "stomata",
+    "lenticels",
+    "hydathodes",
+    "root hairs"
+   ],
+   "explanation": "Stomata are found mainly on leaves."
+  },
+  "hi": {
+   "stem": "काष्ठीय तनों में गैसों का आदान-प्रदान किन छिद्रों से होता है?",
+   "options": [
+    "रंध्र (स्टोमेटा)",
+    "वातरंध्र (लेंटीसेल)",
+    "जलरंध्र",
+    "मूल रोम"
+   ],
+   "explanation": "रंध्र मुख्यतः पत्तियों पर होते हैं।"
+  },
+  "pa": {
+   "stem": "ਲੱਕੜ ਵਾਲੇ ਤਣਿਆਂ ਵਿੱਚ ਗੈਸਾਂ ਦਾ ਵਟਾਂਦਰਾ ਕਿਹੜੇ ਛੇਕਾਂ ਰਾਹੀਂ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਸਟੋਮਾਟਾ",
+    "ਲੈਂਟੀਸੈੱਲ",
+    "ਹਾਈਡਾਥੋਡ",
+    "ਜੜ੍ਹ ਰੋਮ"
+   ],
+   "explanation": "ਸਟੋਮਾਟਾ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਪੱਤਿਆਂ ਉੱਤੇ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-020-REV-028": {
+  "en": {
+   "stem": "The age of a tree can be found by counting its",
+   "options": [
+    "branches",
+    "leaves",
+    "roots",
+    "annual rings"
+   ],
+   "explanation": "One ring usually forms each year. This study is called dendrochronology."
+  },
+  "hi": {
+   "stem": "पेड़ की आयु किसे गिनकर ज्ञात की जाती है?",
+   "options": [
+    "शाखाएँ",
+    "पत्तियाँ",
+    "जड़ें",
+    "वार्षिक वलय"
+   ],
+   "explanation": "प्रतिवर्ष सामान्यतः एक वलय बनता है। यह अध्ययन डेंड्रोक्रोनोलॉजी कहलाता है।"
+  },
+  "pa": {
+   "stem": "ਰੁੱਖ ਦੀ ਉਮਰ ਕੀ ਗਿਣ ਕੇ ਪਤਾ ਕੀਤੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਟਾਹਣੀਆਂ",
+    "ਪੱਤੇ",
+    "ਜੜ੍ਹਾਂ",
+    "ਸਾਲਾਨਾ ਛੱਲੇ"
+   ],
+   "explanation": "ਹਰ ਸਾਲ ਆਮ ਤੌਰ ਉੱਤੇ ਇੱਕ ਛੱਲਾ ਬਣਦਾ ਹੈ। ਇਸ ਅਧਿਐਨ ਨੂੰ ਡੈਂਡ੍ਰੋਕ੍ਰੋਨੋਲੋਜੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-020-REV-029": {
+  "en": {
+   "stem": "The loss of water as liquid drops from the edges of leaves is called",
+   "options": [
+    "guttation",
+    "transpiration",
+    "evaporation",
+    "imbibition"
+   ],
+   "explanation": "It is seen early in the morning in grasses and occurs through hydathodes."
+  },
+  "hi": {
+   "stem": "पत्तियों के किनारों से जल का बूँदों के रूप में निकलना क्या कहलाता है?",
+   "options": [
+    "बिंदुस्राव",
+    "वाष्पोत्सर्जन",
+    "वाष्पीकरण",
+    "अंतःशोषण"
+   ],
+   "explanation": "यह सुबह घास में दिखता है और जलरंध्रों से होता है।"
+  },
+  "pa": {
+   "stem": "ਪੱਤਿਆਂ ਦੇ ਕਿਨਾਰਿਆਂ ਤੋਂ ਪਾਣੀ ਦਾ ਬੂੰਦਾਂ ਵਜੋਂ ਨਿਕਲਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਬੂੰਦ-ਰਿਸਾਅ (ਗੱਟੇਸ਼ਨ)",
+    "ਵਾਸ਼ਪ ਉਤਸਰਜਨ",
+    "ਵਾਸ਼ਪੀਕਰਨ",
+    "ਅੰਤਰ-ਸੋਖਣ"
+   ],
+   "explanation": "ਇਹ ਸਵੇਰੇ ਘਾਹ ਵਿੱਚ ਦਿਸਦਾ ਹੈ ਅਤੇ ਹਾਈਡਾਥੋਡ ਰਾਹੀਂ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-020-REV-033": {
+  "en": {
+   "stem": "Quinine, a medicine for malaria, is obtained from the bark of",
+   "options": [
+    "cinchona",
+    "neem",
+    "eucalyptus",
+    "sandalwood"
+   ],
+   "explanation": "Artemisinin, another malaria medicine, comes from the Artemisia plant."
+  },
+  "hi": {
+   "stem": "मलेरिया की दवा कुनैन किसकी छाल से प्राप्त होती है?",
+   "options": [
+    "सिनकोना",
+    "नीम",
+    "यूकेलिप्टस",
+    "चंदन"
+   ],
+   "explanation": "मलेरिया की दूसरी दवा आर्टेमिसिनिन आर्टेमिसिया पौधे से मिलती है।"
+  },
+  "pa": {
+   "stem": "ਮਲੇਰੀਆ ਦੀ ਦਵਾਈ ਕੁਨੀਨ ਕਿਸ ਦੀ ਛਿੱਲ ਤੋਂ ਮਿਲਦੀ ਹੈ?",
+   "options": [
+    "ਸਿਨਕੋਨਾ",
+    "ਨਿੰਮ",
+    "ਸਫ਼ੈਦਾ",
+    "ਚੰਦਨ"
+   ],
+   "explanation": "ਮਲੇਰੀਆ ਦੀ ਦੂਜੀ ਦਵਾਈ ਆਰਟੀਮਿਸੀਨਿਨ ਆਰਟੀਮਿਸੀਆ ਪੌਦੇ ਤੋਂ ਮਿਲਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-020-REV-035": {
+  "en": {
+   "stem": "The folding of the leaves of the touch-me-not plant on being touched is an example of",
+   "options": [
+    "phototropism",
+    "geotropism",
+    "nastic movement",
+    "hydrotropism"
+   ],
+   "explanation": "The direction of touch does not matter. The plant is Mimosa pudica."
+  },
+  "hi": {
+   "stem": "छुईमुई की पत्तियों का छूने पर मुड़ना किसका उदाहरण है?",
+   "options": [
+    "प्रकाशानुवर्तन",
+    "गुरुत्वानुवर्तन",
+    "अनुकुंचन गति",
+    "जलानुवर्तन"
+   ],
+   "explanation": "इसमें स्पर्श की दिशा का प्रभाव नहीं पड़ता। पौधे का नाम मिमोसा प्यूडिका है।"
+  },
+  "pa": {
+   "stem": "ਛੂਈ-ਮੂਈ ਦੇ ਪੱਤਿਆਂ ਦਾ ਛੂਹਣ ਉੱਤੇ ਬੰਦ ਹੋਣਾ ਕਿਸ ਦੀ ਉਦਾਹਰਨ ਹੈ?",
+   "options": [
+    "ਪ੍ਰਕਾਸ਼ ਅਨੁਵਰਤਨ",
+    "ਗੁਰੂਤਾ ਅਨੁਵਰਤਨ",
+    "ਨੈਸਟਿਕ ਗਤੀ",
+    "ਜਲ ਅਨੁਵਰਤਨ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਛੂਹਣ ਦੀ ਦਿਸ਼ਾ ਦਾ ਅਸਰ ਨਹੀਂ ਪੈਂਦਾ। ਪੌਦੇ ਦਾ ਨਾਂ ਮਿਮੋਸਾ ਪਿਊਡਿਕਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-020-REV-039": {
+  "en": {
+   "stem": "Which plant hormone delays the ageing of leaves?",
+   "options": [
+    "Ethylene",
+    "Abscisic acid",
+    "Cytokinin",
+    "Auxin"
+   ],
+   "explanation": "Cytokinins also promote cell division."
+  },
+  "hi": {
+   "stem": "कौन-सा पादप हार्मोन पत्तियों के जीर्ण होने में देरी करता है?",
+   "options": [
+    "एथिलीन",
+    "एब्सिसिक अम्ल",
+    "साइटोकाइनिन",
+    "ऑक्सिन"
+   ],
+   "explanation": "साइटोकाइनिन कोशिका विभाजन को भी बढ़ाता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਪੌਦਾ ਹਾਰਮੋਨ ਪੱਤਿਆਂ ਦੇ ਬੁੱਢੇ ਹੋਣ ਵਿੱਚ ਦੇਰੀ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਈਥਾਈਲੀਨ",
+    "ਐਬਸਿਸਿਕ ਐਸਿਡ",
+    "ਸਾਈਟੋਕਾਈਨਿਨ",
+    "ਆਕਸਿਨ"
+   ],
+   "explanation": "ਸਾਈਟੋਕਾਈਨਿਨ ਸੈੱਲ ਵੰਡ ਵੀ ਵਧਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-020-REV-042": {
+  "en": {
+   "stem": "In which colour of light is the rate of photosynthesis highest?",
+   "options": [
+    "Green",
+    "Red",
+    "Yellow",
+    "Orange"
+   ],
+   "explanation": "Chlorophyll absorbs red and blue light best and reflects green light."
+  },
+  "hi": {
+   "stem": "किस रंग के प्रकाश में प्रकाश संश्लेषण की दर सबसे अधिक होती है?",
+   "options": [
+    "हरा",
+    "लाल",
+    "पीला",
+    "नारंगी"
+   ],
+   "explanation": "पर्णहरित लाल और नीला प्रकाश सबसे अधिक अवशोषित करता है और हरा परावर्तित करता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਰੰਗ ਦੇ ਪ੍ਰਕਾਸ਼ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ ਸੰਸ਼ਲੇਸ਼ਣ ਦੀ ਦਰ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਹਰਾ",
+    "ਲਾਲ",
+    "ਪੀਲਾ",
+    "ਸੰਤਰੀ"
+   ],
+   "explanation": "ਕਲੋਰੋਫਿਲ ਲਾਲ ਅਤੇ ਨੀਲਾ ਪ੍ਰਕਾਸ਼ ਸਭ ਤੋਂ ਵੱਧ ਸੋਖਦਾ ਹੈ ਅਤੇ ਹਰਾ ਮੋੜ ਦਿੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-020-REV-054": {
+  "en": {
+   "stem": "Which plant hormone is used to produce long stems and larger seedless grapes?",
+   "options": [
+    "Ethylene",
+    "Gibberellin",
+    "Abscisic acid",
+    "Cytokinin"
+   ],
+   "explanation": "It was first obtained from a fungus that made rice seedlings grow too tall."
+  },
+  "hi": {
+   "stem": "लंबे तने और बड़े बीजरहित अंगूर पाने के लिए कौन-सा पादप हार्मोन प्रयुक्त होता है?",
+   "options": [
+    "एथिलीन",
+    "जिबरेलिन",
+    "एब्सिसिक अम्ल",
+    "साइटोकाइनिन"
+   ],
+   "explanation": "यह पहले ऐसे कवक से मिला जो धान के पौधों को बहुत लंबा कर देता था।"
+  },
+  "pa": {
+   "stem": "ਲੰਮੇ ਤਣੇ ਅਤੇ ਵੱਡੇ ਬੀਜ-ਰਹਿਤ ਅੰਗੂਰ ਲੈਣ ਲਈ ਕਿਹੜਾ ਪੌਦਾ ਹਾਰਮੋਨ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਈਥਾਈਲੀਨ",
+    "ਜਿਬਰੇਲਿਨ",
+    "ਐਬਸਿਸਿਕ ਐਸਿਡ",
+    "ਸਾਈਟੋਕਾਈਨਿਨ"
+   ],
+   "explanation": "ਇਹ ਪਹਿਲਾਂ ਅਜਿਹੀ ਉੱਲੀ ਤੋਂ ਮਿਲਿਆ ਜੋ ਝੋਨੇ ਦੇ ਬੂਟਿਆਂ ਨੂੰ ਬਹੁਤ ਲੰਮਾ ਕਰ ਦਿੰਦੀ ਸੀ।"
+  }
+ },
+ "SCI-CP-020-REV-058": {
+  "en": {
+   "stem": "Saffron is obtained from which part of the flower?",
+   "options": [
+    "Petal",
+    "Stigma",
+    "Anther",
+    "Ovary"
+   ],
+   "explanation": "The plant is Crocus sativus, grown in Jammu and Kashmir."
+  },
+  "hi": {
+   "stem": "केसर फूल के किस भाग से प्राप्त होता है?",
+   "options": [
+    "पंखुड़ी",
+    "वर्तिकाग्र",
+    "परागकोश",
+    "अंडाशय"
+   ],
+   "explanation": "यह पौधा क्रोकस सैटाइवस है, जो जम्मू-कश्मीर में उगाया जाता है।"
+  },
+  "pa": {
+   "stem": "ਕੇਸਰ ਫੁੱਲ ਦੇ ਕਿਸ ਹਿੱਸੇ ਤੋਂ ਮਿਲਦਾ ਹੈ?",
+   "options": [
+    "ਪੱਤੀ (ਪੰਖੜੀ)",
+    "ਸਟਿਗਮਾ",
+    "ਪਰਾਗਕੋਸ਼",
+    "ਅੰਡਕੋਸ਼"
+   ],
+   "explanation": "ਇਹ ਪੌਦਾ ਕ੍ਰੋਕਸ ਸੈਟਾਈਵਸ ਹੈ, ਜੋ ਜੰਮੂ-ਕਸ਼ਮੀਰ ਵਿੱਚ ਉਗਾਇਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-020-REV-059": {
+  "en": {
+   "stem": "Commercial cork is obtained from the bark of which tree?",
+   "options": [
+    "Teak",
+    "Pine",
+    "Oak",
+    "Sal"
+   ],
+   "explanation": "It comes from the cork oak, Quercus suber."
+  },
+  "hi": {
+   "stem": "व्यावसायिक कॉर्क किस पेड़ की छाल से प्राप्त होता है?",
+   "options": [
+    "सागौन",
+    "चीड़",
+    "ओक",
+    "साल"
+   ],
+   "explanation": "यह कॉर्क ओक, क्वेर्कस सुबर, से मिलता है।"
+  },
+  "pa": {
+   "stem": "ਵਪਾਰਕ ਕੌਰਕ ਕਿਸ ਰੁੱਖ ਦੀ ਛਿੱਲ ਤੋਂ ਮਿਲਦਾ ਹੈ?",
+   "options": [
+    "ਸਾਗਵਾਨ",
+    "ਚੀੜ੍ਹ",
+    "ਓਕ",
+    "ਸਾਲ"
+   ],
+   "explanation": "ਇਹ ਕੌਰਕ ਓਕ, ਕੁਏਰਕਸ ਸੁਬਰ, ਤੋਂ ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-020-REV-060": {
+  "en": {
+   "stem": "The oxygen released during photosynthesis comes from",
+   "options": [
+    "carbon dioxide",
+    "glucose",
+    "chlorophyll",
+    "water"
+   ],
+   "explanation": "Light splits water molecules in the chloroplast."
+  },
+  "hi": {
+   "stem": "प्रकाश संश्लेषण में निकलने वाली ऑक्सीजन किससे आती है?",
+   "options": [
+    "कार्बन डाइऑक्साइड",
+    "ग्लूकोज",
+    "पर्णहरित",
+    "जल"
+   ],
+   "explanation": "क्लोरोप्लास्ट में प्रकाश जल के अणुओं को तोड़ता है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਕਾਸ਼ ਸੰਸ਼ਲੇਸ਼ਣ ਵਿੱਚ ਨਿਕਲਣ ਵਾਲੀ ਆਕਸੀਜਨ ਕਿਸ ਤੋਂ ਆਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ",
+    "ਗਲੂਕੋਜ਼",
+    "ਕਲੋਰੋਫਿਲ",
+    "ਪਾਣੀ"
+   ],
+   "explanation": "ਕਲੋਰੋਪਲਾਸਟ ਵਿੱਚ ਪ੍ਰਕਾਸ਼ ਪਾਣੀ ਦੇ ਅਣੂਆਂ ਨੂੰ ਤੋੜਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-021-REV-005": {
+  "en": {
+   "stem": "Which is the hardest substance in the human body?",
+   "options": [
+    "Tooth enamel",
+    "Bone",
+    "Nail",
+    "Cartilage"
+   ],
+   "explanation": "It is made mainly of a calcium phosphate mineral."
+  },
+  "hi": {
+   "stem": "मानव शरीर का सबसे कठोर पदार्थ कौन-सा है?",
+   "options": [
+    "दाँतों का इनेमल",
+    "हड्डी",
+    "नाखून",
+    "उपास्थि"
+   ],
+   "explanation": "यह मुख्यतः कैल्शियम फॉस्फेट खनिज से बना होता है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਸਰੀਰ ਦਾ ਸਭ ਤੋਂ ਸਖ਼ਤ ਪਦਾਰਥ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਦੰਦਾਂ ਦਾ ਇਨੈਮਲ",
+    "ਹੱਡੀ",
+    "ਨਹੁੰ",
+    "ਕੁਰਕੁਰੀ ਹੱਡੀ"
+   ],
+   "explanation": "ਇਹ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕੈਲਸ਼ੀਅਮ ਫਾਸਫੇਟ ਖਣਿਜ ਦਾ ਬਣਿਆ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-021-REV-011": {
+  "en": {
+   "stem": "Which part of the human digestive system is regarded as a vestigial organ?",
+   "options": [
+    "Liver",
+    "Duodenum",
+    "Appendix",
+    "Rectum"
+   ],
+   "explanation": "Its swelling is called appendicitis."
+  },
+  "hi": {
+   "stem": "मानव पाचन तंत्र का कौन-सा भाग अवशेषी अंग माना जाता है?",
+   "options": [
+    "यकृत",
+    "ग्रहणी",
+    "अपेंडिक्स",
+    "मलाशय"
+   ],
+   "explanation": "इसकी सूजन को अपेंडिसाइटिस कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਪਾਚਨ ਤੰਤਰ ਦਾ ਕਿਹੜਾ ਹਿੱਸਾ ਅਵਸ਼ੇਸ਼ੀ ਅੰਗ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਜਿਗਰ",
+    "ਡਿਊਡੀਨਮ",
+    "ਅਪੈਂਡਿਕਸ",
+    "ਮਲ-ਦੁਆਰ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਸੋਜ ਨੂੰ ਅਪੈਂਡੀਸਾਈਟਿਸ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-021-REV-012": {
+  "en": {
+   "stem": "Which stomach enzyme curdles milk protein in infants?",
+   "options": [
+    "Trypsin",
+    "Lipase",
+    "Amylase",
+    "Rennin"
+   ],
+   "explanation": "It acts on casein, the main protein of milk."
+  },
+  "hi": {
+   "stem": "शिशुओं के आमाशय में दूध के प्रोटीन को कौन-सा एंजाइम जमाता है?",
+   "options": [
+    "ट्रिप्सिन",
+    "लाइपेज",
+    "एमाइलेज",
+    "रेनिन"
+   ],
+   "explanation": "यह दूध के मुख्य प्रोटीन केसीन पर कार्य करता है।"
+  },
+  "pa": {
+   "stem": "ਬੱਚਿਆਂ ਦੇ ਮਿਹਦੇ ਵਿੱਚ ਦੁੱਧ ਦੇ ਪ੍ਰੋਟੀਨ ਨੂੰ ਕਿਹੜਾ ਐਂਜ਼ਾਈਮ ਜਮਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਟ੍ਰਿਪਸਿਨ",
+    "ਲਾਇਪੇਜ਼",
+    "ਐਮਾਇਲੇਜ਼",
+    "ਰੈਨਿਨ"
+   ],
+   "explanation": "ਇਹ ਦੁੱਧ ਦੇ ਮੁੱਖ ਪ੍ਰੋਟੀਨ ਕੇਸੀਨ ਉੱਤੇ ਕੰਮ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-021-REV-018": {
+  "en": {
+   "stem": "Jaundice is caused by excess of which pigment in the blood?",
+   "options": [
+    "Haemoglobin",
+    "Bilirubin",
+    "Melanin",
+    "Chlorophyll"
+   ],
+   "explanation": "The skin and eyes turn yellow. It usually points to a liver problem."
+  },
+  "hi": {
+   "stem": "रक्त में किस वर्णक की अधिकता से पीलिया होता है?",
+   "options": [
+    "हीमोग्लोबिन",
+    "बिलीरुबिन",
+    "मेलानिन",
+    "क्लोरोफिल"
+   ],
+   "explanation": "त्वचा और आँखें पीली हो जाती हैं। यह प्रायः यकृत की समस्या का संकेत है।"
+  },
+  "pa": {
+   "stem": "ਖ਼ੂਨ ਵਿੱਚ ਕਿਹੜਾ ਰੰਗਦਾਰ ਪਦਾਰਥ ਵਧਣ ਨਾਲ ਪੀਲੀਆ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਹੀਮੋਗਲੋਬਿਨ",
+    "ਬਿਲੀਰੂਬਿਨ",
+    "ਮੈਲਾਨਿਨ",
+    "ਕਲੋਰੋਫਿਲ"
+   ],
+   "explanation": "ਚਮੜੀ ਅਤੇ ਅੱਖਾਂ ਪੀਲੀਆਂ ਹੋ ਜਾਂਦੀਆਂ ਹਨ। ਇਹ ਆਮ ਤੌਰ ਉੱਤੇ ਜਿਗਰ ਦੀ ਸਮੱਸਿਆ ਦਾ ਸੰਕੇਤ ਹੈ।"
+  }
+ },
+ "SCI-CP-021-REV-024": {
+  "en": {
+   "stem": "Which is the longest part of the human alimentary canal?",
+   "options": [
+    "Large intestine",
+    "Oesophagus",
+    "Stomach",
+    "Small intestine"
+   ],
+   "explanation": "It is about 6 to 7 metres long, while the large intestine is about 1.5 metres."
+  },
+  "hi": {
+   "stem": "मानव आहार नाल का सबसे लंबा भाग कौन-सा है?",
+   "options": [
+    "बड़ी आँत",
+    "ग्रासनली",
+    "आमाशय",
+    "छोटी आँत"
+   ],
+   "explanation": "यह लगभग 6 से 7 मीटर लंबी होती है, जबकि बड़ी आँत लगभग 1.5 मीटर होती है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਭੋਜਨ ਨਾਲੀ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਵੱਡੀ ਆਂਦਰ",
+    "ਭੋਜਨ ਨਲੀ",
+    "ਮਿਹਦਾ",
+    "ਛੋਟੀ ਆਂਦਰ"
+   ],
+   "explanation": "ਇਹ ਲਗਭਗ 6 ਤੋਂ 7 ਮੀਟਰ ਲੰਮੀ ਹੁੰਦੀ ਹੈ, ਜਦਕਿ ਵੱਡੀ ਆਂਦਰ ਲਗਭਗ 1.5 ਮੀਟਰ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-021-REV-028": {
+  "en": {
+   "stem": "How many milk teeth does a child normally have?",
+   "options": [
+    "28",
+    "32",
+    "16",
+    "20"
+   ],
+   "explanation": "An adult has 32 permanent teeth."
+  },
+  "hi": {
+   "stem": "बच्चे में सामान्यतः कितने दूध के दाँत होते हैं?",
+   "options": [
+    "28",
+    "32",
+    "16",
+    "20"
+   ],
+   "explanation": "वयस्क में 32 स्थायी दाँत होते हैं।"
+  },
+  "pa": {
+   "stem": "ਬੱਚੇ ਦੇ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿੰਨੇ ਦੁੱਧ ਦੇ ਦੰਦ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "28",
+    "32",
+    "16",
+    "20"
+   ],
+   "explanation": "ਬਾਲਗ ਦੇ 32 ਸਥਾਈ ਦੰਦ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-021-REV-030": {
+  "en": {
+   "stem": "Which vitamin is made by useful bacteria in the human large intestine?",
+   "options": [
+    "Vitamin C",
+    "Vitamin K",
+    "Vitamin A",
+    "Vitamin D"
+   ],
+   "explanation": "Vitamin D is made in the skin in sunlight."
+  },
+  "hi": {
+   "stem": "मानव की बड़ी आँत में लाभकारी जीवाणु कौन-सा विटामिन बनाते हैं?",
+   "options": [
+    "विटामिन C",
+    "विटामिन K",
+    "विटामिन A",
+    "विटामिन D"
+   ],
+   "explanation": "विटामिन D धूप में त्वचा में बनता है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖ ਦੀ ਵੱਡੀ ਆਂਦਰ ਵਿੱਚ ਲਾਭਦਾਇਕ ਬੈਕਟੀਰੀਆ ਕਿਹੜਾ ਵਿਟਾਮਿਨ ਬਣਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਵਿਟਾਮਿਨ C",
+    "ਵਿਟਾਮਿਨ K",
+    "ਵਿਟਾਮਿਨ A",
+    "ਵਿਟਾਮਿਨ D"
+   ],
+   "explanation": "ਵਿਟਾਮਿਨ D ਧੁੱਪ ਵਿੱਚ ਚਮੜੀ ਵਿੱਚ ਬਣਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-021-REV-036": {
+  "en": {
+   "stem": "How many chambers are there in the stomach of a cow?",
+   "options": [
+    "Two",
+    "Three",
+    "One",
+    "Four"
+   ],
+   "explanation": "The first and largest chamber, the rumen, holds partly chewed grass."
+  },
+  "hi": {
+   "stem": "गाय के आमाशय में कितने कक्ष होते हैं?",
+   "options": [
+    "दो",
+    "तीन",
+    "एक",
+    "चार"
+   ],
+   "explanation": "पहला और सबसे बड़ा कक्ष रूमेन अधचबी घास रखता है।"
+  },
+  "pa": {
+   "stem": "ਗਾਂ ਦੇ ਮਿਹਦੇ ਵਿੱਚ ਕਿੰਨੇ ਖਾਨੇ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "ਦੋ",
+    "ਤਿੰਨ",
+    "ਇੱਕ",
+    "ਚਾਰ"
+   ],
+   "explanation": "ਪਹਿਲੇ ਅਤੇ ਸਭ ਤੋਂ ਵੱਡੇ ਖਾਨੇ ਰੂਮੈਨ ਵਿੱਚ ਅੱਧ-ਚੱਬਿਆ ਘਾਹ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-021-REV-048": {
+  "en": {
+   "stem": "Which bacterium is a common cause of stomach ulcers?",
+   "options": [
+    "Vibrio cholerae",
+    "Salmonella Typhi",
+    "Rhizobium",
+    "Helicobacter pylori"
+   ],
+   "explanation": "Marshall and Warren won the 2005 Nobel Prize for this discovery."
+  },
+  "hi": {
+   "stem": "आमाशय के अल्सर का सामान्य कारण कौन-सा जीवाणु है?",
+   "options": [
+    "विब्रियो कॉलेरी",
+    "साल्मोनेला टाइफी",
+    "राइजोबियम",
+    "हेलिकोबैक्टर पाइलोरी"
+   ],
+   "explanation": "इस खोज के लिए मार्शल और वॉरेन को 2005 का नोबेल पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "ਮਿਹਦੇ ਦੇ ਅਲਸਰ ਦਾ ਆਮ ਕਾਰਨ ਕਿਹੜਾ ਬੈਕਟੀਰੀਆ ਹੈ?",
+   "options": [
+    "ਵਿਬਰੀਓ ਕੋਲਰੀ",
+    "ਸਾਲਮੋਨੇਲਾ ਟਾਈਫੀ",
+    "ਰਾਈਜ਼ੋਬੀਅਮ",
+    "ਹੈਲੀਕੋਬੈਕਟਰ ਪਾਇਲੋਰੀ"
+   ],
+   "explanation": "ਇਸ ਖੋਜ ਲਈ ਮਾਰਸ਼ਲ ਅਤੇ ਵਾਰਨ ਨੂੰ 2005 ਦਾ ਨੋਬੇਲ ਪੁਰਸਕਾਰ ਮਿਲਿਆ।"
+  }
+ },
+ "SCI-CP-021-REV-051": {
+  "en": {
+   "stem": "Which digestive juice contains no digestive enzyme?",
+   "options": [
+    "Saliva",
+    "Gastric juice",
+    "Bile",
+    "Pancreatic juice"
+   ],
+   "explanation": "It still helps by breaking fat into small droplets."
+  },
+  "hi": {
+   "stem": "किस पाचक रस में पाचक एंजाइम नहीं होता?",
+   "options": [
+    "लार",
+    "जठर रस",
+    "पित्त",
+    "अग्न्याशयी रस"
+   ],
+   "explanation": "फिर भी यह वसा को छोटी बूँदों में तोड़कर सहायता करता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਪਾਚਕ ਰਸ ਵਿੱਚ ਪਾਚਕ ਐਂਜ਼ਾਈਮ ਨਹੀਂ ਹੁੰਦਾ?",
+   "options": [
+    "ਲਾਰ",
+    "ਮਿਹਦੇ ਦਾ ਰਸ",
+    "ਪਿੱਤ",
+    "ਪੈਂਕਰੀਆਸ ਦਾ ਰਸ"
+   ],
+   "explanation": "ਫਿਰ ਵੀ ਇਹ ਚਰਬੀ ਨੂੰ ਛੋਟੀਆਂ ਬੂੰਦਾਂ ਵਿੱਚ ਤੋੜ ਕੇ ਮਦਦ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-021-REV-052": {
+  "en": {
+   "stem": "How many pairs of main salivary glands do humans have?",
+   "options": [
+    "1",
+    "2",
+    "6",
+    "3"
+   ],
+   "explanation": "They are the parotid, submandibular and sublingual glands."
+  },
+  "hi": {
+   "stem": "मनुष्य में मुख्य लार ग्रंथियों के कितने जोड़े होते हैं?",
+   "options": [
+    "1",
+    "2",
+    "6",
+    "3"
+   ],
+   "explanation": "ये पैरोटिड, अधोजंभ और अधोजिह्वा ग्रंथियाँ हैं।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖ ਵਿੱਚ ਮੁੱਖ ਲਾਰ ਗ੍ਰੰਥੀਆਂ ਦੇ ਕਿੰਨੇ ਜੋੜੇ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "1",
+    "2",
+    "6",
+    "3"
+   ],
+   "explanation": "ਇਹ ਪੈਰੋਟਿਡ, ਜਬਾੜੇ ਹੇਠਲੀਆਂ ਅਤੇ ਜੀਭ ਹੇਠਲੀਆਂ ਗ੍ਰੰਥੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-CP-021-REV-054": {
+  "en": {
+   "stem": "Why can humans not digest the cellulose in grass?",
+   "options": [
+    "They have no pepsin",
+    "They lack the enzyme cellulase",
+    "They have no bile",
+    "Their stomach is too acidic"
+   ],
+   "explanation": "Cows digest it with the help of bacteria in the rumen."
+  },
+  "hi": {
+   "stem": "मनुष्य घास के सेलुलोज को क्यों नहीं पचा सकता?",
+   "options": [
+    "पेप्सिन नहीं होता",
+    "सेलुलेज एंजाइम नहीं होता",
+    "पित्त नहीं होता",
+    "आमाशय बहुत अम्लीय होता है"
+   ],
+   "explanation": "गाय इसे रूमेन के जीवाणुओं की सहायता से पचाती है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖ ਘਾਹ ਦਾ ਸੈਲੂਲੋਜ਼ ਕਿਉਂ ਨਹੀਂ ਪਚਾ ਸਕਦਾ?",
+   "options": [
+    "ਪੈਪਸਿਨ ਨਹੀਂ ਹੁੰਦਾ",
+    "ਸੈਲੂਲੇਜ਼ ਐਂਜ਼ਾਈਮ ਨਹੀਂ ਹੁੰਦਾ",
+    "ਪਿੱਤ ਨਹੀਂ ਹੁੰਦਾ",
+    "ਮਿਹਦਾ ਬਹੁਤ ਤੇਜ਼ਾਬੀ ਹੁੰਦਾ ਹੈ"
+   ],
+   "explanation": "ਗਾਂ ਇਸ ਨੂੰ ਰੂਮੈਨ ਦੇ ਬੈਕਟੀਰੀਆ ਦੀ ਮਦਦ ਨਾਲ ਪਚਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-021-REV-055": {
+  "en": {
+   "stem": "The pH of human gastric juice is about",
+   "options": [
+    "7",
+    "9",
+    "2",
+    "12"
+   ],
+   "explanation": "It is strongly acidic because of hydrochloric acid."
+  },
+  "hi": {
+   "stem": "मानव के जठर रस का pH लगभग कितना होता है?",
+   "options": [
+    "7",
+    "9",
+    "2",
+    "12"
+   ],
+   "explanation": "हाइड्रोक्लोरिक अम्ल के कारण यह प्रबल अम्लीय होता है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਮਿਹਦੇ ਦੇ ਰਸ ਦਾ pH ਲਗਭਗ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "7",
+    "9",
+    "2",
+    "12"
+   ],
+   "explanation": "ਹਾਈਡ੍ਰੋਕਲੋਰਿਕ ਤੇਜ਼ਾਬ ਕਰਕੇ ਇਹ ਬਹੁਤ ਤੇਜ਼ਾਬੀ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-021-REV-057": {
+  "en": {
+   "stem": "In which form is extra glucose stored in the liver?",
+   "options": [
+    "Glycogen",
+    "Starch",
+    "Cellulose",
+    "Sucrose"
+   ],
+   "explanation": "Plants store glucose as starch."
+  },
+  "hi": {
+   "stem": "अतिरिक्त ग्लूकोज यकृत में किस रूप में संचित होता है?",
+   "options": [
+    "ग्लाइकोजन",
+    "स्टार्च",
+    "सेलुलोज",
+    "सुक्रोज"
+   ],
+   "explanation": "पौधे ग्लूकोज को स्टार्च के रूप में संचित करते हैं।"
+  },
+  "pa": {
+   "stem": "ਵਾਧੂ ਗਲੂਕੋਜ਼ ਜਿਗਰ ਵਿੱਚ ਕਿਸ ਰੂਪ ਵਿੱਚ ਜਮ੍ਹਾਂ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਗਲਾਈਕੋਜਨ",
+    "ਸਟਾਰਚ",
+    "ਸੈਲੂਲੋਜ਼",
+    "ਸੁਕਰੋਜ਼"
+   ],
+   "explanation": "ਪੌਦੇ ਗਲੂਕੋਜ਼ ਨੂੰ ਸਟਾਰਚ ਵਜੋਂ ਜਮ੍ਹਾਂ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-021-REV-059": {
+  "en": {
+   "stem": "People with lactose intolerance have too little of which enzyme?",
+   "options": [
+    "Lipase",
+    "Pepsin",
+    "Lactase",
+    "Maltase"
+   ],
+   "explanation": "They cannot properly digest lactose, the sugar in milk."
+  },
+  "hi": {
+   "stem": "लैक्टोज असहिष्णुता में किस एंजाइम की कमी होती है?",
+   "options": [
+    "लाइपेज",
+    "पेप्सिन",
+    "लैक्टेज",
+    "माल्टेज"
+   ],
+   "explanation": "इसमें दूध की शर्करा लैक्टोज ठीक से नहीं पचती।"
+  },
+  "pa": {
+   "stem": "ਲੈਕਟੋਜ਼ ਨਾ ਪਚਣ ਵਾਲੇ ਵਿਅਕਤੀ ਵਿੱਚ ਕਿਸ ਐਂਜ਼ਾਈਮ ਦੀ ਘਾਟ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਲਾਇਪੇਜ਼",
+    "ਪੈਪਸਿਨ",
+    "ਲੈਕਟੇਜ਼",
+    "ਮਾਲਟੇਜ਼"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਦੁੱਧ ਦੀ ਮਿਠਾਸ ਲੈਕਟੋਜ਼ ਠੀਕ ਤਰ੍ਹਾਂ ਨਹੀਂ ਪਚਦੀ।"
+  }
+ },
+ "SCI-CP-022-REV-005": {
+  "en": {
+   "stem": "What is the normal breathing rate of a resting adult?",
+   "options": [
+    "12–20 per minute",
+    "5–8 per minute",
+    "40–50 per minute",
+    "70–80 per minute"
+   ],
+   "explanation": "A newborn breathes much faster, about 30–60 times a minute."
+  },
+  "hi": {
+   "stem": "विश्राम की अवस्था में वयस्क की सामान्य श्वसन दर कितनी होती है?",
+   "options": [
+    "12–20 प्रति मिनट",
+    "5–8 प्रति मिनट",
+    "40–50 प्रति मिनट",
+    "70–80 प्रति मिनट"
+   ],
+   "explanation": "नवजात शिशु बहुत तेज, लगभग 30–60 बार प्रति मिनट, साँस लेता है।"
+  },
+  "pa": {
+   "stem": "ਆਰਾਮ ਵੇਲੇ ਬਾਲਗ ਦੀ ਆਮ ਸਾਹ ਦਰ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "12–20 ਪ੍ਰਤੀ ਮਿੰਟ",
+    "5–8 ਪ੍ਰਤੀ ਮਿੰਟ",
+    "40–50 ਪ੍ਰਤੀ ਮਿੰਟ",
+    "70–80 ਪ੍ਰਤੀ ਮਿੰਟ"
+   ],
+   "explanation": "ਨਵਜੰਮਿਆ ਬੱਚਾ ਬਹੁਤ ਤੇਜ਼, ਲਗਭਗ 30–60 ਵਾਰ ਪ੍ਰਤੀ ਮਿੰਟ, ਸਾਹ ਲੈਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-022-REV-006": {
+  "en": {
+   "stem": "The air that remains in the lungs even after the deepest exhalation is called",
+   "options": [
+    "tidal volume",
+    "residual volume",
+    "vital capacity",
+    "reserve volume"
+   ],
+   "explanation": "It is about 1.2 litres and keeps the alveoli from collapsing."
+  },
+  "hi": {
+   "stem": "अधिकतम साँस छोड़ने के बाद भी फेफड़ों में बची वायु क्या कहलाती है?",
+   "options": [
+    "ज्वारीय आयतन",
+    "अवशिष्ट आयतन",
+    "जैव क्षमता",
+    "आरक्षित आयतन"
+   ],
+   "explanation": "यह लगभग 1.2 लीटर होती है और कूपिकाओं को सिकुड़ने से बचाती है।"
+  },
+  "pa": {
+   "stem": "ਪੂਰਾ ਸਾਹ ਛੱਡਣ ਤੋਂ ਬਾਅਦ ਵੀ ਫੇਫੜਿਆਂ ਵਿੱਚ ਬਚੀ ਹਵਾ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਟਾਈਡਲ ਆਇਤਨ",
+    "ਬਾਕੀ ਰਹਿੰਦਾ ਆਇਤਨ (ਰੈਜ਼ੀਡਿਊਅਲ)",
+    "ਵਾਈਟਲ ਸਮਰੱਥਾ",
+    "ਰਿਜ਼ਰਵ ਆਇਤਨ"
+   ],
+   "explanation": "ਇਹ ਲਗਭਗ 1.2 ਲੀਟਰ ਹੁੰਦੀ ਹੈ ਅਤੇ ਐਲਵੀਓਲਾਈ ਨੂੰ ਪਿਚਕਣ ਤੋਂ ਬਚਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-022-REV-012": {
+  "en": {
+   "stem": "The maximum air a person can breathe out after the deepest breath in is called",
+   "options": [
+    "tidal volume",
+    "residual volume",
+    "dead space",
+    "vital capacity"
+   ],
+   "explanation": "It is about 4 to 5 litres in a healthy adult male."
+  },
+  "hi": {
+   "stem": "गहरी साँस लेने के बाद अधिकतम जितनी वायु छोड़ी जा सके, उसे क्या कहते हैं?",
+   "options": [
+    "ज्वारीय आयतन",
+    "अवशिष्ट आयतन",
+    "मृत स्थान",
+    "जैव क्षमता"
+   ],
+   "explanation": "स्वस्थ वयस्क पुरुष में यह लगभग 4 से 5 लीटर होती है।"
+  },
+  "pa": {
+   "stem": "ਡੂੰਘਾ ਸਾਹ ਲੈਣ ਤੋਂ ਬਾਅਦ ਵੱਧ ਤੋਂ ਵੱਧ ਜਿੰਨੀ ਹਵਾ ਛੱਡੀ ਜਾ ਸਕੇ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਟਾਈਡਲ ਆਇਤਨ",
+    "ਬਾਕੀ ਰਹਿੰਦਾ ਆਇਤਨ",
+    "ਮੁਰਦਾ ਥਾਂ",
+    "ਵਾਈਟਲ ਸਮਰੱਥਾ"
+   ],
+   "explanation": "ਸਿਹਤਮੰਦ ਬਾਲਗ ਮਰਦ ਵਿੱਚ ਇਹ ਲਗਭਗ 4 ਤੋਂ 5 ਲੀਟਰ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-022-REV-018": {
+  "en": {
+   "stem": "How many lobes do the right and left human lungs have respectively?",
+   "options": [
+    "2 and 3",
+    "3 and 2",
+    "2 and 2",
+    "3 and 3"
+   ],
+   "explanation": "The left lung is smaller because the heart takes up space on that side."
+  },
+  "hi": {
+   "stem": "मानव के दाएँ और बाएँ फेफड़े में क्रमशः कितने खंड होते हैं?",
+   "options": [
+    "2 और 3",
+    "3 और 2",
+    "2 और 2",
+    "3 और 3"
+   ],
+   "explanation": "बायाँ फेफड़ा छोटा होता है क्योंकि उस ओर हृदय स्थान लेता है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖ ਦੇ ਸੱਜੇ ਅਤੇ ਖੱਬੇ ਫੇਫੜੇ ਵਿੱਚ ਕ੍ਰਮਵਾਰ ਕਿੰਨੇ ਖੰਡ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "2 ਅਤੇ 3",
+    "3 ਅਤੇ 2",
+    "2 ਅਤੇ 2",
+    "3 ਅਤੇ 3"
+   ],
+   "explanation": "ਖੱਬਾ ਫੇਫੜਾ ਛੋਟਾ ਹੁੰਦਾ ਹੈ ਕਿਉਂਕਿ ਉਸ ਪਾਸੇ ਦਿਲ ਥਾਂ ਲੈਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-022-REV-026": {
+  "en": {
+   "stem": "The double membrane that covers the lungs is called",
+   "options": [
+    "pericardium",
+    "pleura",
+    "meninges",
+    "peritoneum"
+   ],
+   "explanation": "The pericardium covers the heart and the meninges cover the brain."
+  },
+  "hi": {
+   "stem": "फेफड़ों को ढकने वाली दोहरी झिल्ली क्या कहलाती है?",
+   "options": [
+    "पेरीकार्डियम",
+    "प्लूरा",
+    "मेनिन्जेस",
+    "पेरिटोनियम"
+   ],
+   "explanation": "पेरीकार्डियम हृदय को और मेनिन्जेस मस्तिष्क को ढकती है।"
+  },
+  "pa": {
+   "stem": "ਫੇਫੜਿਆਂ ਨੂੰ ਢੱਕਣ ਵਾਲੀ ਦੋਹਰੀ ਝਿੱਲੀ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਪੈਰੀਕਾਰਡੀਅਮ",
+    "ਪਲੂਰਾ",
+    "ਮੈਨਿੰਜੀਜ਼",
+    "ਪੈਰੀਟੋਨੀਅਮ"
+   ],
+   "explanation": "ਪੈਰੀਕਾਰਡੀਅਮ ਦਿਲ ਨੂੰ ਅਤੇ ਮੈਨਿੰਜੀਜ਼ ਦਿਮਾਗ ਨੂੰ ਢੱਕਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-022-REV-028": {
+  "en": {
+   "stem": "Which muscle is most important for normal breathing?",
+   "options": [
+    "Biceps",
+    "Heart muscle",
+    "Tongue muscle",
+    "Diaphragm"
+   ],
+   "explanation": "It separates the chest from the abdomen. A hiccup is its sudden contraction."
+  },
+  "hi": {
+   "stem": "सामान्य श्वसन के लिए सबसे महत्वपूर्ण पेशी कौन-सी है?",
+   "options": [
+    "बाइसेप्स",
+    "हृदय पेशी",
+    "जीभ की पेशी",
+    "डायाफ्राम"
+   ],
+   "explanation": "यह वक्ष को उदर से अलग करती है। हिचकी इसका अचानक संकुचन है।"
+  },
+  "pa": {
+   "stem": "ਆਮ ਸਾਹ ਲੈਣ ਲਈ ਸਭ ਤੋਂ ਅਹਿਮ ਮਾਸਪੇਸ਼ੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਬਾਈਸੈਪਸ",
+    "ਦਿਲ ਦੀ ਮਾਸਪੇਸ਼ੀ",
+    "ਜੀਭ ਦੀ ਮਾਸਪੇਸ਼ੀ",
+    "ਡਾਇਫਰਾਮ"
+   ],
+   "explanation": "ਇਹ ਛਾਤੀ ਨੂੰ ਪੇਟ ਤੋਂ ਵੱਖ ਕਰਦੀ ਹੈ। ਹਿਚਕੀ ਇਸ ਦਾ ਅਚਾਨਕ ਸੁੰਗੜਨਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-022-REV-030": {
+  "en": {
+   "stem": "Insects such as the cockroach breathe through",
+   "options": [
+    "gills",
+    "tracheae",
+    "lungs",
+    "moist skin"
+   ],
+   "explanation": "Air enters through small holes called spiracles."
+  },
+  "hi": {
+   "stem": "कॉकरोच जैसे कीट किसके द्वारा श्वसन करते हैं?",
+   "options": [
+    "गलफड़े",
+    "श्वासनलिकाएँ (ट्रेकिया)",
+    "फेफड़े",
+    "नम त्वचा"
+   ],
+   "explanation": "वायु श्वासरंध्र नामक छोटे छिद्रों से प्रवेश करती है।"
+  },
+  "pa": {
+   "stem": "ਕਾਕਰੋਚ ਵਰਗੇ ਕੀਟ ਕਿਸ ਰਾਹੀਂ ਸਾਹ ਲੈਂਦੇ ਹਨ?",
+   "options": [
+    "ਗਲਫੜੇ",
+    "ਸਾਹ ਨਲੀਆਂ (ਟ੍ਰੈਕੀਆ)",
+    "ਫੇਫੜੇ",
+    "ਨਮੀ ਵਾਲੀ ਚਮੜੀ"
+   ],
+   "explanation": "ਹਵਾ ਸਪਾਇਰੇਕਲ ਨਾਂ ਦੇ ਛੋਟੇ ਛੇਕਾਂ ਰਾਹੀਂ ਅੰਦਰ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-022-REV-044": {
+  "en": {
+   "stem": "Fish breathe with the help of",
+   "options": [
+    "lungs",
+    "skin",
+    "tracheae",
+    "gills"
+   ],
+   "explanation": "Gills take up oxygen dissolved in water. Whales and dolphins breathe with lungs."
+  },
+  "hi": {
+   "stem": "मछलियाँ किसकी सहायता से श्वसन करती हैं?",
+   "options": [
+    "फेफड़े",
+    "त्वचा",
+    "श्वासनलिकाएँ",
+    "गलफड़े"
+   ],
+   "explanation": "गलफड़े जल में घुली ऑक्सीजन लेते हैं। ह्वेल और डॉल्फिन फेफड़ों से साँस लेती हैं।"
+  },
+  "pa": {
+   "stem": "ਮੱਛੀਆਂ ਕਿਸ ਦੀ ਮਦਦ ਨਾਲ ਸਾਹ ਲੈਂਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਫੇਫੜੇ",
+    "ਚਮੜੀ",
+    "ਸਾਹ ਨਲੀਆਂ",
+    "ਗਲਫੜੇ"
+   ],
+   "explanation": "ਗਲਫੜੇ ਪਾਣੀ ਵਿੱਚ ਘੁਲੀ ਆਕਸੀਜਨ ਲੈਂਦੇ ਹਨ। ਵ੍ਹੇਲ ਅਤੇ ਡਾਲਫਿਨ ਫੇਫੜਿਆਂ ਨਾਲ ਸਾਹ ਲੈਂਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-CP-022-REV-048": {
+  "en": {
+   "stem": "The breathing centre of the human body is located in the",
+   "options": [
+    "cerebellum",
+    "lungs",
+    "spinal cord",
+    "medulla oblongata"
+   ],
+   "explanation": "It mainly responds to the level of carbon dioxide in the blood."
+  },
+  "hi": {
+   "stem": "मानव शरीर का श्वसन केंद्र कहाँ स्थित होता है?",
+   "options": [
+    "अनुमस्तिष्क",
+    "फेफड़े",
+    "मेरुरज्जु",
+    "मेडुला ऑब्लांगेटा"
+   ],
+   "explanation": "यह मुख्यतः रक्त में कार्बन डाइऑक्साइड के स्तर पर प्रतिक्रिया करता है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਸਰੀਰ ਦਾ ਸਾਹ ਕੇਂਦਰ ਕਿੱਥੇ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਸੇਰਿਬੈਲਮ",
+    "ਫੇਫੜੇ",
+    "ਸੁਖਮਨਾ ਨਾੜੀ",
+    "ਮੈਡੂਲਾ ਔਬਲੋਂਗਾਟਾ"
+   ],
+   "explanation": "ਇਹ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਖ਼ੂਨ ਵਿੱਚ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਦੇ ਪੱਧਰ ਉੱਤੇ ਪ੍ਰਤੀਕਿਰਿਆ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-022-REV-050": {
+  "en": {
+   "stem": "Exhaled air contains about how much carbon dioxide?",
+   "options": [
+    "0.04%",
+    "4%",
+    "16%",
+    "78%"
+   ],
+   "explanation": "Inhaled air has about 0.04%. Exhaled air still has about 16% oxygen."
+  },
+  "hi": {
+   "stem": "छोड़ी गई साँस में कार्बन डाइऑक्साइड लगभग कितनी होती है?",
+   "options": [
+    "0.04%",
+    "4%",
+    "16%",
+    "78%"
+   ],
+   "explanation": "ली गई वायु में यह लगभग 0.04% होती है। छोड़ी गई वायु में भी लगभग 16% ऑक्सीजन होती है।"
+  },
+  "pa": {
+   "stem": "ਛੱਡੇ ਗਏ ਸਾਹ ਵਿੱਚ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਲਗਭਗ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "0.04%",
+    "4%",
+    "16%",
+    "78%"
+   ],
+   "explanation": "ਅੰਦਰ ਲਈ ਹਵਾ ਵਿੱਚ ਇਹ ਲਗਭਗ 0.04% ਹੁੰਦੀ ਹੈ। ਛੱਡੀ ਹਵਾ ਵਿੱਚ ਵੀ ਲਗਭਗ 16% ਆਕਸੀਜਨ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-022-REV-056": {
+  "en": {
+   "stem": "Silicosis, a disease of mine and stone workers, affects the",
+   "options": [
+    "liver",
+    "kidneys",
+    "eyes",
+    "lungs"
+   ],
+   "explanation": "It is caused by breathing in silica dust for a long time."
+  },
+  "hi": {
+   "stem": "खदान और पत्थर श्रमिकों का रोग सिलिकोसिस किस अंग को प्रभावित करता है?",
+   "options": [
+    "यकृत",
+    "वृक्क",
+    "आँखें",
+    "फेफड़े"
+   ],
+   "explanation": "यह लंबे समय तक सिलिका धूल साँस में जाने से होता है।"
+  },
+  "pa": {
+   "stem": "ਖਾਣਾਂ ਅਤੇ ਪੱਥਰ ਦੇ ਕਾਮਿਆਂ ਦੀ ਬਿਮਾਰੀ ਸਿਲੀਕੋਸਿਸ ਕਿਸ ਅੰਗ ਉੱਤੇ ਅਸਰ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "ਜਿਗਰ",
+    "ਗੁਰਦੇ",
+    "ਅੱਖਾਂ",
+    "ਫੇਫੜੇ"
+   ],
+   "explanation": "ਇਹ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਸਿਲਿਕਾ ਧੂੜ ਸਾਹ ਵਿੱਚ ਜਾਣ ਨਾਲ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-022-REV-058": {
+  "en": {
+   "stem": "An earthworm breathes through its",
+   "options": [
+    "gills",
+    "moist skin",
+    "lungs",
+    "tracheae"
+   ],
+   "explanation": "It dies if its skin dries. Frogs also use their skin for part of their breathing."
+  },
+  "hi": {
+   "stem": "केंचुआ किसके द्वारा श्वसन करता है?",
+   "options": [
+    "गलफड़े",
+    "नम त्वचा",
+    "फेफड़े",
+    "श्वासनलिकाएँ"
+   ],
+   "explanation": "त्वचा सूखने पर यह मर जाता है। मेंढक भी कुछ श्वसन त्वचा से करता है।"
+  },
+  "pa": {
+   "stem": "ਗੰਡੋਆ ਕਿਸ ਰਾਹੀਂ ਸਾਹ ਲੈਂਦਾ ਹੈ?",
+   "options": [
+    "ਗਲਫੜੇ",
+    "ਨਮੀ ਵਾਲੀ ਚਮੜੀ",
+    "ਫੇਫੜੇ",
+    "ਸਾਹ ਨਲੀਆਂ"
+   ],
+   "explanation": "ਚਮੜੀ ਸੁੱਕਣ ਉੱਤੇ ਇਹ ਮਰ ਜਾਂਦਾ ਹੈ। ਡੱਡੂ ਵੀ ਕੁਝ ਸਾਹ ਚਮੜੀ ਰਾਹੀਂ ਲੈਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-022-REV-059": {
+  "en": {
+   "stem": "The first stage of respiration, in which glucose is split into pyruvate, is called",
+   "options": [
+    "Krebs cycle",
+    "photolysis",
+    "glycolysis",
+    "fermentation"
+   ],
+   "explanation": "It takes place in the cytoplasm and needs no oxygen."
+  },
+  "hi": {
+   "stem": "श्वसन का पहला चरण, जिसमें ग्लूकोज पाइरुवेट में टूटता है, क्या कहलाता है?",
+   "options": [
+    "क्रेब्स चक्र",
+    "प्रकाश अपघटन",
+    "ग्लाइकोलाइसिस",
+    "किण्वन"
+   ],
+   "explanation": "यह कोशिकाद्रव्य में होता है और इसमें ऑक्सीजन की आवश्यकता नहीं होती।"
+  },
+  "pa": {
+   "stem": "ਸਾਹ ਕਿਰਿਆ ਦਾ ਪਹਿਲਾ ਪੜਾਅ, ਜਿਸ ਵਿੱਚ ਗਲੂਕੋਜ਼ ਪਾਇਰੂਵੇਟ ਵਿੱਚ ਟੁੱਟਦਾ ਹੈ, ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਕ੍ਰੈਬਸ ਚੱਕਰ",
+    "ਪ੍ਰਕਾਸ਼-ਵਿਘਟਨ",
+    "ਗਲਾਈਕੋਲਾਈਸਿਸ",
+    "ਫਰਮੈਂਟੇਸ਼ਨ"
+   ],
+   "explanation": "ਇਹ ਸਾਈਟੋਪਲਾਜ਼ਮ ਵਿੱਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਇਸ ਲਈ ਆਕਸੀਜਨ ਨਹੀਂ ਚਾਹੀਦੀ।"
+  }
+ },
+ "SCI-CP-022-REV-060": {
+  "en": {
+   "stem": "The Krebs cycle takes place in the",
+   "options": [
+    "nucleus",
+    "ribosomes",
+    "Golgi apparatus",
+    "mitochondria"
+   ],
+   "explanation": "It is a stage of aerobic respiration, also called the citric acid cycle."
+  },
+  "hi": {
+   "stem": "क्रेब्स चक्र कहाँ होता है?",
+   "options": [
+    "केंद्रक",
+    "राइबोसोम",
+    "गॉल्जी उपकरण",
+    "माइटोकॉन्ड्रिया"
+   ],
+   "explanation": "यह वायवीय श्वसन का चरण है, जिसे सिट्रिक अम्ल चक्र भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਕ੍ਰੈਬਸ ਚੱਕਰ ਕਿੱਥੇ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਨਿਊਕਲੀਅਸ",
+    "ਰਾਈਬੋਸੋਮ",
+    "ਗੋਲਜੀ ਉਪਕਰਨ",
+    "ਮਾਈਟੋਕੌਂਡ੍ਰੀਆ"
+   ],
+   "explanation": "ਇਹ ਆਕਸੀ ਸਾਹ ਕਿਰਿਆ ਦਾ ਪੜਾਅ ਹੈ, ਜਿਸ ਨੂੰ ਸਿਟਰਿਕ ਤੇਜ਼ਾਬ ਚੱਕਰ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-023-REV-006": {
+  "en": {
+   "stem": "What is the average lifespan of a human red blood cell?",
+   "options": [
+    "30 days",
+    "120 days",
+    "365 days",
+    "7 days"
+   ],
+   "explanation": "Old red blood cells are broken down mainly in the spleen."
+  },
+  "hi": {
+   "stem": "मानव की लाल रक्त कोशिका का औसत जीवनकाल कितना होता है?",
+   "options": [
+    "30 दिन",
+    "120 दिन",
+    "365 दिन",
+    "7 दिन"
+   ],
+   "explanation": "पुरानी लाल रक्त कोशिकाएँ मुख्यतः प्लीहा में नष्ट होती हैं।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖ ਦੇ ਲਾਲ ਖ਼ੂਨ ਸੈੱਲ ਦੀ ਔਸਤ ਉਮਰ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "30 ਦਿਨ",
+    "120 ਦਿਨ",
+    "365 ਦਿਨ",
+    "7 ਦਿਨ"
+   ],
+   "explanation": "ਪੁਰਾਣੇ ਲਾਲ ਖ਼ੂਨ ਸੈੱਲ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਤਿੱਲੀ ਵਿੱਚ ਨਸ਼ਟ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-023-REV-008": {
+  "en": {
+   "stem": "Which is the largest artery in the human body?",
+   "options": [
+    "Pulmonary artery",
+    "Renal artery",
+    "Coronary artery",
+    "Aorta"
+   ],
+   "explanation": "It carries oxygenated blood from the left ventricle. Coronary arteries supply the heart itself."
+  },
+  "hi": {
+   "stem": "मानव शरीर की सबसे बड़ी धमनी कौन-सी है?",
+   "options": [
+    "फुफ्फुस धमनी",
+    "वृक्क धमनी",
+    "हृद् धमनी",
+    "महाधमनी"
+   ],
+   "explanation": "यह बाएँ निलय से ऑक्सीजनित रक्त ले जाती है। हृद् धमनियाँ स्वयं हृदय को रक्त देती हैं।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਸਰੀਰ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਧਮਨੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਪਲਮਨਰੀ ਧਮਨੀ",
+    "ਗੁਰਦੇ ਦੀ ਧਮਨੀ",
+    "ਕੋਰੋਨਰੀ ਧਮਨੀ",
+    "ਏਓਰਟਾ (ਮਹਾਂ-ਧਮਨੀ)"
+   ],
+   "explanation": "ਇਹ ਖੱਬੇ ਵੈਂਟ੍ਰਿਕਲ ਤੋਂ ਆਕਸੀਜਨ ਵਾਲਾ ਖ਼ੂਨ ਲਿਜਾਂਦੀ ਹੈ। ਕੋਰੋਨਰੀ ਧਮਨੀਆਂ ਦਿਲ ਨੂੰ ਹੀ ਖ਼ੂਨ ਦਿੰਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-CP-023-REV-011": {
+  "en": {
+   "stem": "How much blood does a healthy adult normally have?",
+   "options": [
+    "1 to 2 litres",
+    "10 to 12 litres",
+    "5 to 6 litres",
+    "15 to 16 litres"
+   ],
+   "explanation": "It is about 7–8% of body weight."
+  },
+  "hi": {
+   "stem": "स्वस्थ वयस्क के शरीर में सामान्यतः कितना रक्त होता है?",
+   "options": [
+    "1 से 2 लीटर",
+    "10 से 12 लीटर",
+    "5 से 6 लीटर",
+    "15 से 16 लीटर"
+   ],
+   "explanation": "यह शरीर के भार का लगभग 7–8% होता है।"
+  },
+  "pa": {
+   "stem": "ਸਿਹਤਮੰਦ ਬਾਲਗ ਦੇ ਸਰੀਰ ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿੰਨਾ ਖ਼ੂਨ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "1 ਤੋਂ 2 ਲੀਟਰ",
+    "10 ਤੋਂ 12 ਲੀਟਰ",
+    "5 ਤੋਂ 6 ਲੀਟਰ",
+    "15 ਤੋਂ 16 ਲੀਟਰ"
+   ],
+   "explanation": "ਇਹ ਸਰੀਰ ਦੇ ਭਾਰ ਦਾ ਲਗਭਗ 7–8% ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-023-REV-012": {
+  "en": {
+   "stem": "Where are red blood cells formed in an adult?",
+   "options": [
+    "Liver",
+    "Spleen",
+    "Kidney",
+    "Bone marrow"
+   ],
+   "explanation": "In a foetus, the liver and spleen also make them."
+  },
+  "hi": {
+   "stem": "वयस्क में लाल रक्त कोशिकाएँ कहाँ बनती हैं?",
+   "options": [
+    "यकृत",
+    "प्लीहा",
+    "वृक्क",
+    "अस्थि मज्जा"
+   ],
+   "explanation": "गर्भस्थ शिशु में यकृत और प्लीहा भी इन्हें बनाते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਾਲਗ ਵਿੱਚ ਲਾਲ ਖ਼ੂਨ ਸੈੱਲ ਕਿੱਥੇ ਬਣਦੇ ਹਨ?",
+   "options": [
+    "ਜਿਗਰ",
+    "ਤਿੱਲੀ",
+    "ਗੁਰਦਾ",
+    "ਹੱਡੀਆਂ ਦੀ ਮਿੱਝ"
+   ],
+   "explanation": "ਗਰਭ ਵਿਚਲੇ ਬੱਚੇ ਵਿੱਚ ਜਿਗਰ ਅਤੇ ਤਿੱਲੀ ਵੀ ਇਨ੍ਹਾਂ ਨੂੰ ਬਣਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-023-REV-017": {
+  "en": {
+   "stem": "Which organ is called the graveyard of red blood cells?",
+   "options": [
+    "Spleen",
+    "Kidney",
+    "Heart",
+    "Pancreas"
+   ],
+   "explanation": "It filters blood and removes worn-out red blood cells."
+  },
+  "hi": {
+   "stem": "लाल रक्त कोशिकाओं का कब्रिस्तान किस अंग को कहते हैं?",
+   "options": [
+    "प्लीहा",
+    "वृक्क",
+    "हृदय",
+    "अग्न्याशय"
+   ],
+   "explanation": "यह रक्त छानती है और पुरानी लाल रक्त कोशिकाओं को हटाती है।"
+  },
+  "pa": {
+   "stem": "ਲਾਲ ਖ਼ੂਨ ਸੈੱਲਾਂ ਦਾ ਕਬਰਿਸਤਾਨ ਕਿਸ ਅੰਗ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਤਿੱਲੀ",
+    "ਗੁਰਦਾ",
+    "ਦਿਲ",
+    "ਪੈਂਕਰੀਆਸ"
+   ],
+   "explanation": "ਇਹ ਖ਼ੂਨ ਛਾਣਦੀ ਹੈ ਅਤੇ ਪੁਰਾਣੇ ਲਾਲ ਖ਼ੂਨ ਸੈੱਲ ਹਟਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-023-REV-018": {
+  "en": {
+   "stem": "Which mineral ion is needed for blood clotting?",
+   "options": [
+    "Sodium",
+    "Calcium",
+    "Potassium",
+    "Iodide"
+   ],
+   "explanation": "Vitamin K is also needed, to make some clotting factors."
+  },
+  "hi": {
+   "stem": "रक्त के थक्के बनने के लिए कौन-सा खनिज आयन आवश्यक है?",
+   "options": [
+    "सोडियम",
+    "कैल्शियम",
+    "पोटैशियम",
+    "आयोडाइड"
+   ],
+   "explanation": "कुछ स्कंदन कारक बनाने के लिए विटामिन K भी चाहिए।"
+  },
+  "pa": {
+   "stem": "ਖ਼ੂਨ ਜੰਮਣ ਲਈ ਕਿਹੜਾ ਖਣਿਜ ਆਇਨ ਲੋੜੀਂਦਾ ਹੈ?",
+   "options": [
+    "ਸੋਡੀਅਮ",
+    "ਕੈਲਸ਼ੀਅਮ",
+    "ਪੋਟਾਸ਼ੀਅਮ",
+    "ਆਇਓਡਾਈਡ"
+   ],
+   "explanation": "ਖ਼ੂਨ ਜਮਾਉਣ ਵਾਲੇ ਕੁਝ ਪਦਾਰਥ ਬਣਾਉਣ ਲਈ ਵਿਟਾਮਿਨ K ਵੀ ਚਾਹੀਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-023-REV-024": {
+  "en": {
+   "stem": "Which part of the heart is called its natural pacemaker?",
+   "options": [
+    "Mitral valve",
+    "Aorta",
+    "Left ventricle",
+    "SA node"
+   ],
+   "explanation": "The sinoatrial node lies in the right atrium and starts each heartbeat."
+  },
+  "hi": {
+   "stem": "हृदय का प्राकृतिक गतिचालक (पेसमेकर) किसे कहते हैं?",
+   "options": [
+    "माइट्रल वाल्व",
+    "महाधमनी",
+    "बायाँ निलय",
+    "SA नोड"
+   ],
+   "explanation": "साइनोएट्रियल नोड दाएँ अलिंद में होता है और प्रत्येक धड़कन शुरू करता है।"
+  },
+  "pa": {
+   "stem": "ਦਿਲ ਦਾ ਕੁਦਰਤੀ ਪੇਸਮੇਕਰ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਮਾਈਟ੍ਰਲ ਵਾਲਵ",
+    "ਏਓਰਟਾ",
+    "ਖੱਬਾ ਵੈਂਟ੍ਰਿਕਲ",
+    "SA ਨੋਡ"
+   ],
+   "explanation": "ਸਾਈਨੋਏਟ੍ਰੀਅਲ ਨੋਡ ਸੱਜੇ ਐਟ੍ਰਿਅਮ ਵਿੱਚ ਹੁੰਦਾ ਹੈ ਅਤੇ ਹਰ ਧੜਕਣ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-023-REV-030": {
+  "en": {
+   "stem": "Who performed the first human heart transplant in 1967?",
+   "options": [
+    "William Harvey",
+    "Christiaan Barnard",
+    "Edward Jenner",
+    "Joseph Lister"
+   ],
+   "explanation": "It was done in Cape Town, South Africa."
+  },
+  "hi": {
+   "stem": "1967 में पहला मानव हृदय प्रत्यारोपण किसने किया?",
+   "options": [
+    "विलियम हार्वे",
+    "क्रिस्टियान बर्नार्ड",
+    "एडवर्ड जेनर",
+    "जोसेफ लिस्टर"
+   ],
+   "explanation": "यह दक्षिण अफ्रीका के केप टाउन में किया गया।"
+  },
+  "pa": {
+   "stem": "1967 ਵਿੱਚ ਪਹਿਲਾ ਮਨੁੱਖੀ ਦਿਲ ਬਦਲਣ ਦਾ ਅਪਰੇਸ਼ਨ ਕਿਸ ਨੇ ਕੀਤਾ?",
+   "options": [
+    "ਵਿਲੀਅਮ ਹਾਰਵੇ",
+    "ਕ੍ਰਿਸਟੀਆਨ ਬਰਨਾਰਡ",
+    "ਐਡਵਰਡ ਜੈਨਰ",
+    "ਜੋਸਫ਼ ਲਿਸਟਰ"
+   ],
+   "explanation": "ਇਹ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਦੇ ਕੇਪ ਟਾਊਨ ਵਿੱਚ ਕੀਤਾ ਗਿਆ।"
+  }
+ },
+ "SCI-CP-023-REV-036": {
+  "en": {
+   "stem": "What is the normal white blood cell count in an adult, per microlitre of blood?",
+   "options": [
+    "400–1,100",
+    "1.5–4.5 lakh",
+    "45–55 lakh",
+    "4,000–11,000"
+   ],
+   "explanation": "Platelets number about 1.5–4.5 lakh and red blood cells about 45–55 lakh."
+  },
+  "hi": {
+   "stem": "वयस्क में प्रति माइक्रोलीटर रक्त में श्वेत रक्त कोशिकाओं की सामान्य संख्या कितनी होती है?",
+   "options": [
+    "400–1,100",
+    "1.5–4.5 लाख",
+    "45–55 लाख",
+    "4,000–11,000"
+   ],
+   "explanation": "प्लेटलेट्स लगभग 1.5–4.5 लाख और लाल रक्त कोशिकाएँ लगभग 45–55 लाख होती हैं।"
+  },
+  "pa": {
+   "stem": "ਬਾਲਗ ਵਿੱਚ ਪ੍ਰਤੀ ਮਾਈਕ੍ਰੋਲੀਟਰ ਖ਼ੂਨ ਵਿੱਚ ਚਿੱਟੇ ਖ਼ੂਨ ਸੈੱਲਾਂ ਦੀ ਆਮ ਗਿਣਤੀ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "400–1,100",
+    "1.5–4.5 ਲੱਖ",
+    "45–55 ਲੱਖ",
+    "4,000–11,000"
+   ],
+   "explanation": "ਪਲੇਟਲੈਟ ਲਗਭਗ 1.5–4.5 ਲੱਖ ਅਤੇ ਲਾਲ ਖ਼ੂਨ ਸੈੱਲ ਲਗਭਗ 45–55 ਲੱਖ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-023-REV-044": {
+  "en": {
+   "stem": "What is the average resting heart rate of a healthy adult?",
+   "options": [
+    "40 per minute",
+    "120 per minute",
+    "160 per minute",
+    "72 per minute"
+   ],
+   "explanation": "The normal range is 60 to 100 beats per minute."
+  },
+  "hi": {
+   "stem": "स्वस्थ वयस्क की विश्राम अवस्था में औसत हृदय गति कितनी होती है?",
+   "options": [
+    "40 प्रति मिनट",
+    "120 प्रति मिनट",
+    "160 प्रति मिनट",
+    "72 प्रति मिनट"
+   ],
+   "explanation": "सामान्य परास 60 से 100 धड़कन प्रति मिनट है।"
+  },
+  "pa": {
+   "stem": "ਸਿਹਤਮੰਦ ਬਾਲਗ ਦੇ ਦਿਲ ਦੀ ਅਰਾਮ ਵੇਲੇ ਔਸਤ ਧੜਕਣ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "40 ਪ੍ਰਤੀ ਮਿੰਟ",
+    "120 ਪ੍ਰਤੀ ਮਿੰਟ",
+    "160 ਪ੍ਰਤੀ ਮਿੰਟ",
+    "72 ਪ੍ਰਤੀ ਮਿੰਟ"
+   ],
+   "explanation": "ਆਮ ਸੀਮਾ 60 ਤੋਂ 100 ਧੜਕਣ ਪ੍ਰਤੀ ਮਿੰਟ ਹੈ।"
+  }
+ },
+ "SCI-CP-023-REV-045": {
+  "en": {
+   "stem": "What is taken as the normal blood pressure of an adult?",
+   "options": [
+    "120/80 mm Hg",
+    "80/120 mm Hg",
+    "160/100 mm Hg",
+    "90/40 mm Hg"
+   ],
+   "explanation": "The higher figure is systolic and the lower one is diastolic pressure."
+  },
+  "hi": {
+   "stem": "वयस्क का सामान्य रक्तचाप कितना माना जाता है?",
+   "options": [
+    "120/80 mm Hg",
+    "80/120 mm Hg",
+    "160/100 mm Hg",
+    "90/40 mm Hg"
+   ],
+   "explanation": "बड़ी संख्या प्रकुंचन और छोटी संख्या अनुशिथिलन दाब है।"
+  },
+  "pa": {
+   "stem": "ਬਾਲਗ ਦਾ ਆਮ ਖ਼ੂਨ ਦਬਾਅ ਕਿੰਨਾ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "120/80 mm Hg",
+    "80/120 mm Hg",
+    "160/100 mm Hg",
+    "90/40 mm Hg"
+   ],
+   "explanation": "ਵੱਡੀ ਸੰਖਿਆ ਸਿਸਟੋਲਿਕ ਅਤੇ ਛੋਟੀ ਸੰਖਿਆ ਡਾਇਸਟੋਲਿਕ ਦਬਾਅ ਹੈ।"
+  }
+ },
+ "SCI-CP-023-REV-054": {
+  "en": {
+   "stem": "In which case can Rh incompatibility harm an unborn baby?",
+   "options": [
+    "Rh-positive mother, Rh-negative baby",
+    "Rh-negative mother, Rh-positive baby",
+    "Both Rh-positive",
+    "Both Rh-negative"
+   ],
+   "explanation": "The mother's antibodies can attack the baby's red blood cells, usually in a later pregnancy."
+  },
+  "hi": {
+   "stem": "Rh असंगति से गर्भस्थ शिशु को हानि किस स्थिति में हो सकती है?",
+   "options": [
+    "माता Rh-धनात्मक, शिशु Rh-ऋणात्मक",
+    "माता Rh-ऋणात्मक, शिशु Rh-धनात्मक",
+    "दोनों Rh-धनात्मक",
+    "दोनों Rh-ऋणात्मक"
+   ],
+   "explanation": "माता के प्रतिरक्षी शिशु की लाल रक्त कोशिकाओं पर हमला कर सकते हैं, प्रायः अगले गर्भ में।"
+  },
+  "pa": {
+   "stem": "Rh ਦੇ ਨਾ ਮਿਲਣ ਨਾਲ ਗਰਭ ਵਿਚਲੇ ਬੱਚੇ ਨੂੰ ਨੁਕਸਾਨ ਕਿਸ ਹਾਲਤ ਵਿੱਚ ਹੋ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "ਮਾਂ Rh-ਪਾਜ਼ਿਟਿਵ, ਬੱਚਾ Rh-ਨੈਗੇਟਿਵ",
+    "ਮਾਂ Rh-ਨੈਗੇਟਿਵ, ਬੱਚਾ Rh-ਪਾਜ਼ਿਟਿਵ",
+    "ਦੋਵੇਂ Rh-ਪਾਜ਼ਿਟਿਵ",
+    "ਦੋਵੇਂ Rh-ਨੈਗੇਟਿਵ"
+   ],
+   "explanation": "ਮਾਂ ਦੀਆਂ ਐਂਟੀਬਾਡੀਆਂ ਬੱਚੇ ਦੇ ਲਾਲ ਖ਼ੂਨ ਸੈੱਲਾਂ ਉੱਤੇ ਹਮਲਾ ਕਰ ਸਕਦੀਆਂ ਹਨ, ਆਮ ਤੌਰ ਉੱਤੇ ਅਗਲੇ ਗਰਭ ਵਿੱਚ।"
+  }
+ },
+ "SCI-CP-023-REV-058": {
+  "en": {
+   "stem": "Which is the largest type of white blood cell?",
+   "options": [
+    "Lymphocyte",
+    "Monocyte",
+    "Neutrophil",
+    "Basophil"
+   ],
+   "explanation": "Neutrophils are the most numerous white blood cells."
+  },
+  "hi": {
+   "stem": "श्वेत रक्त कोशिकाओं में सबसे बड़ी कौन-सी होती है?",
+   "options": [
+    "लिम्फोसाइट",
+    "मोनोसाइट",
+    "न्यूट्रोफिल",
+    "बेसोफिल"
+   ],
+   "explanation": "संख्या में सबसे अधिक न्यूट्रोफिल होती हैं।"
+  },
+  "pa": {
+   "stem": "ਚਿੱਟੇ ਖ਼ੂਨ ਸੈੱਲਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਵੱਡਾ ਕਿਹੜਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਲਿੰਫੋਸਾਈਟ",
+    "ਮੋਨੋਸਾਈਟ",
+    "ਨਿਊਟ੍ਰੋਫਿਲ",
+    "ਬੇਸੋਫਿਲ"
+   ],
+   "explanation": "ਗਿਣਤੀ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਨਿਊਟ੍ਰੋਫਿਲ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-023-REV-059": {
+  "en": {
+   "stem": "How many chambers does the heart of a frog have?",
+   "options": [
+    "Two",
+    "Four",
+    "Three",
+    "One"
+   ],
+   "explanation": "A fish has two chambers, while birds and mammals have four."
+  },
+  "hi": {
+   "stem": "मेंढक के हृदय में कितने कक्ष होते हैं?",
+   "options": [
+    "दो",
+    "चार",
+    "तीन",
+    "एक"
+   ],
+   "explanation": "मछली में दो, जबकि पक्षियों और स्तनधारियों में चार कक्ष होते हैं।"
+  },
+  "pa": {
+   "stem": "ਡੱਡੂ ਦੇ ਦਿਲ ਵਿੱਚ ਕਿੰਨੇ ਖਾਨੇ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "ਦੋ",
+    "ਚਾਰ",
+    "ਤਿੰਨ",
+    "ਇੱਕ"
+   ],
+   "explanation": "ਮੱਛੀ ਵਿੱਚ ਦੋ, ਜਦਕਿ ਪੰਛੀਆਂ ਅਤੇ ਥਣਧਾਰੀਆਂ ਵਿੱਚ ਚਾਰ ਖਾਨੇ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-024-REV-004": {
+  "en": {
+   "stem": "About how much urine does a healthy adult pass in a day?",
+   "options": [
+    "10 to 12 litres",
+    "100 millilitres",
+    "180 litres",
+    "1 to 2 litres"
+   ],
+   "explanation": "The kidneys filter about 180 litres a day, but most of the water is taken back."
+  },
+  "hi": {
+   "stem": "स्वस्थ वयस्क प्रतिदिन लगभग कितना मूत्र त्यागता है?",
+   "options": [
+    "10 से 12 लीटर",
+    "100 मिलीलीटर",
+    "180 लीटर",
+    "1 से 2 लीटर"
+   ],
+   "explanation": "वृक्क प्रतिदिन लगभग 180 लीटर छानते हैं, पर अधिकांश जल वापस अवशोषित हो जाता है।"
+  },
+  "pa": {
+   "stem": "ਸਿਹਤਮੰਦ ਬਾਲਗ ਇੱਕ ਦਿਨ ਵਿੱਚ ਲਗਭਗ ਕਿੰਨਾ ਪਿਸ਼ਾਬ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "10 ਤੋਂ 12 ਲੀਟਰ",
+    "100 ਮਿਲੀਲੀਟਰ",
+    "180 ਲੀਟਰ",
+    "1 ਤੋਂ 2 ਲੀਟਰ"
+   ],
+   "explanation": "ਗੁਰਦੇ ਇੱਕ ਦਿਨ ਵਿੱਚ ਲਗਭਗ 180 ਲੀਟਰ ਛਾਣਦੇ ਹਨ, ਪਰ ਬਹੁਤਾ ਪਾਣੀ ਵਾਪਸ ਸੋਖਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-024-REV-006": {
+  "en": {
+   "stem": "Birds and reptiles remove nitrogen waste mainly as",
+   "options": [
+    "ammonia",
+    "uric acid",
+    "urea",
+    "amino acids"
+   ],
+   "explanation": "Uric acid needs very little water to remove."
+  },
+  "hi": {
+   "stem": "पक्षी और सरीसृप नाइट्रोजनी अपशिष्ट मुख्यतः किस रूप में निकालते हैं?",
+   "options": [
+    "अमोनिया",
+    "यूरिक अम्ल",
+    "यूरिया",
+    "अमीनो अम्ल"
+   ],
+   "explanation": "यूरिक अम्ल को निकालने में बहुत कम जल लगता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਛੀ ਅਤੇ ਰੀਂਗਣ ਵਾਲੇ ਜੀਵ ਨਾਈਟ੍ਰੋਜਨੀ ਫੋਕਟ ਪਦਾਰਥ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਸ ਰੂਪ ਵਿੱਚ ਕੱਢਦੇ ਹਨ?",
+   "options": [
+    "ਅਮੋਨੀਆ",
+    "ਯੂਰਿਕ ਐਸਿਡ",
+    "ਯੂਰੀਆ",
+    "ਐਮੀਨੋ ਐਸਿਡ"
+   ],
+   "explanation": "ਯੂਰਿਕ ਐਸਿਡ ਕੱਢਣ ਲਈ ਬਹੁਤ ਘੱਟ ਪਾਣੀ ਲੱਗਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-024-REV-012": {
+  "en": {
+   "stem": "Most kidney stones are made of",
+   "options": [
+    "sodium chloride",
+    "glucose",
+    "haemoglobin",
+    "calcium oxalate"
+   ],
+   "explanation": "Drinking enough water lowers the risk of stones."
+  },
+  "hi": {
+   "stem": "अधिकांश वृक्क पथरी किससे बनी होती है?",
+   "options": [
+    "सोडियम क्लोराइड",
+    "ग्लूकोज",
+    "हीमोग्लोबिन",
+    "कैल्शियम ऑक्सलेट"
+   ],
+   "explanation": "पर्याप्त जल पीने से पथरी का खतरा घटता है।"
+  },
+  "pa": {
+   "stem": "ਗੁਰਦੇ ਦੀ ਪੱਥਰੀ ਜ਼ਿਆਦਾਤਰ ਕਿਸ ਦੀ ਬਣੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਸੋਡੀਅਮ ਕਲੋਰਾਈਡ",
+    "ਗਲੂਕੋਜ਼",
+    "ਹੀਮੋਗਲੋਬਿਨ",
+    "ਕੈਲਸ਼ੀਅਮ ਔਗਜ਼ਲੇਟ"
+   ],
+   "explanation": "ਪੂਰਾ ਪਾਣੀ ਪੀਣ ਨਾਲ ਪੱਥਰੀ ਦਾ ਖ਼ਤਰਾ ਘਟਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-024-REV-018": {
+  "en": {
+   "stem": "Most bony fishes remove nitrogen waste mainly as",
+   "options": [
+    "uric acid",
+    "ammonia",
+    "urea",
+    "guanine"
+   ],
+   "explanation": "Ammonia is very toxic, but it dissolves quickly in the surrounding water."
+  },
+  "hi": {
+   "stem": "अधिकांश अस्थिल मछलियाँ नाइट्रोजनी अपशिष्ट मुख्यतः किस रूप में निकालती हैं?",
+   "options": [
+    "यूरिक अम्ल",
+    "अमोनिया",
+    "यूरिया",
+    "ग्वानिन"
+   ],
+   "explanation": "अमोनिया बहुत विषैली है, पर आसपास के जल में शीघ्र घुल जाती है।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਿਆਦਾਤਰ ਹੱਡੀਆਂ ਵਾਲੀਆਂ ਮੱਛੀਆਂ ਨਾਈਟ੍ਰੋਜਨੀ ਫੋਕਟ ਪਦਾਰਥ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਸ ਰੂਪ ਵਿੱਚ ਕੱਢਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਯੂਰਿਕ ਐਸਿਡ",
+    "ਅਮੋਨੀਆ",
+    "ਯੂਰੀਆ",
+    "ਗੁਆਨੀਨ"
+   ],
+   "explanation": "ਅਮੋਨੀਆ ਬਹੁਤ ਜ਼ਹਿਰੀਲੀ ਹੈ, ਪਰ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਪਾਣੀ ਵਿੱਚ ਛੇਤੀ ਘੁਲ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-024-REV-027": {
+  "en": {
+   "stem": "The yellow colour of urine is due to the pigment",
+   "options": [
+    "bilirubin",
+    "haemoglobin",
+    "urochrome",
+    "melanin"
+   ],
+   "explanation": "It forms from the breakdown of haemoglobin."
+  },
+  "hi": {
+   "stem": "मूत्र का पीला रंग किस वर्णक के कारण होता है?",
+   "options": [
+    "बिलीरुबिन",
+    "हीमोग्लोबिन",
+    "यूरोक्रोम",
+    "मेलानिन"
+   ],
+   "explanation": "यह हीमोग्लोबिन के टूटने से बनता है।"
+  },
+  "pa": {
+   "stem": "ਪਿਸ਼ਾਬ ਦਾ ਪੀਲਾ ਰੰਗ ਕਿਸ ਰੰਗਦਾਰ ਪਦਾਰਥ ਕਰਕੇ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਬਿਲੀਰੂਬਿਨ",
+    "ਹੀਮੋਗਲੋਬਿਨ",
+    "ਯੂਰੋਕ੍ਰੋਮ",
+    "ਮੈਲਾਨਿਨ"
+   ],
+   "explanation": "ਇਹ ਹੀਮੋਗਲੋਬਿਨ ਦੇ ਟੁੱਟਣ ਨਾਲ ਬਣਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-024-REV-030": {
+  "en": {
+   "stem": "The average pH of normal human urine is about",
+   "options": [
+    "2",
+    "6",
+    "9",
+    "11"
+   ],
+   "explanation": "It is slightly acidic and changes with diet."
+  },
+  "hi": {
+   "stem": "सामान्य मानव मूत्र का औसत pH लगभग कितना होता है?",
+   "options": [
+    "2",
+    "6",
+    "9",
+    "11"
+   ],
+   "explanation": "यह हल्का अम्लीय होता है और आहार के साथ बदलता है।"
+  },
+  "pa": {
+   "stem": "ਆਮ ਮਨੁੱਖੀ ਪਿਸ਼ਾਬ ਦਾ ਔਸਤ pH ਲਗਭਗ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "2",
+    "6",
+    "9",
+    "11"
+   ],
+   "explanation": "ਇਹ ਹਲਕਾ ਤੇਜ਼ਾਬੀ ਹੁੰਦਾ ਹੈ ਅਤੇ ਖ਼ੁਰਾਕ ਨਾਲ ਬਦਲਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-024-REV-035": {
+  "en": {
+   "stem": "Which substance increases the amount of urine passed?",
+   "options": [
+    "An antacid",
+    "An antiseptic",
+    "A diuretic",
+    "An anaesthetic"
+   ],
+   "explanation": "Tea and coffee have a mild diuretic effect."
+  },
+  "hi": {
+   "stem": "मूत्र की मात्रा बढ़ाने वाला पदार्थ क्या कहलाता है?",
+   "options": [
+    "प्रतिअम्ल",
+    "रोगाणुरोधक",
+    "मूत्रवर्धक",
+    "निश्चेतक"
+   ],
+   "explanation": "चाय और कॉफी का हल्का मूत्रवर्धक प्रभाव होता है।"
+  },
+  "pa": {
+   "stem": "ਪਿਸ਼ਾਬ ਦੀ ਮਾਤਰਾ ਵਧਾਉਣ ਵਾਲਾ ਪਦਾਰਥ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਐਂਟਾਸਿਡ",
+    "ਐਂਟੀਸੈਪਟਿਕ",
+    "ਪਿਸ਼ਾਬ-ਵਧਾਊ (ਡਾਇਯੂਰੈਟਿਕ)",
+    "ਬੇਹੋਸ਼ੀ ਦੀ ਦਵਾਈ"
+   ],
+   "explanation": "ਚਾਹ ਅਤੇ ਕੌਫ਼ੀ ਦਾ ਹਲਕਾ ਪਿਸ਼ਾਬ-ਵਧਾਊ ਅਸਰ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-024-REV-036": {
+  "en": {
+   "stem": "In most people, which kidney lies slightly lower?",
+   "options": [
+    "Left kidney",
+    "Both are level",
+    "The smaller one",
+    "Right kidney"
+   ],
+   "explanation": "The liver above it takes up space on the right side."
+  },
+  "hi": {
+   "stem": "अधिकांश लोगों में कौन-सा वृक्क थोड़ा नीचे होता है?",
+   "options": [
+    "बायाँ वृक्क",
+    "दोनों समान स्तर पर",
+    "जो छोटा हो",
+    "दायाँ वृक्क"
+   ],
+   "explanation": "दाईं ओर ऊपर यकृत स्थान लेता है।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਿਆਦਾਤਰ ਲੋਕਾਂ ਵਿੱਚ ਕਿਹੜਾ ਗੁਰਦਾ ਥੋੜ੍ਹਾ ਹੇਠਾਂ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਖੱਬਾ ਗੁਰਦਾ",
+    "ਦੋਵੇਂ ਬਰਾਬਰ",
+    "ਜਿਹੜਾ ਛੋਟਾ ਹੋਵੇ",
+    "ਸੱਜਾ ਗੁਰਦਾ"
+   ],
+   "explanation": "ਸੱਜੇ ਪਾਸੇ ਉੱਪਰ ਜਿਗਰ ਥਾਂ ਲੈਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-024-REV-038": {
+  "en": {
+   "stem": "About how many nephrons does each human kidney contain?",
+   "options": [
+    "1,000",
+    "10 lakh",
+    "10,000",
+    "10 crore"
+   ],
+   "explanation": "They filter the whole blood many times a day."
+  },
+  "hi": {
+   "stem": "प्रत्येक मानव वृक्क में लगभग कितने नेफ्रॉन होते हैं?",
+   "options": [
+    "1,000",
+    "10 लाख",
+    "10,000",
+    "10 करोड़"
+   ],
+   "explanation": "ये दिन में कई बार पूरे रक्त को छानते हैं।"
+  },
+  "pa": {
+   "stem": "ਹਰ ਮਨੁੱਖੀ ਗੁਰਦੇ ਵਿੱਚ ਲਗਭਗ ਕਿੰਨੇ ਨੇਫਰੋਨ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "1,000",
+    "10 ਲੱਖ",
+    "10,000",
+    "10 ਕਰੋੜ"
+   ],
+   "explanation": "ਇਹ ਦਿਨ ਵਿੱਚ ਕਈ ਵਾਰ ਸਾਰੇ ਖ਼ੂਨ ਨੂੰ ਛਾਣਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-024-REV-042": {
+  "en": {
+   "stem": "Which hormone from the kidneys stimulates the making of red blood cells?",
+   "options": [
+    "Insulin",
+    "Erythropoietin",
+    "Adrenaline",
+    "Thyroxine"
+   ],
+   "explanation": "It is released when tissues get less oxygen. Kidney failure can therefore cause anaemia."
+  },
+  "hi": {
+   "stem": "वृक्क का कौन-सा हार्मोन लाल रक्त कोशिकाओं के निर्माण को बढ़ाता है?",
+   "options": [
+    "इंसुलिन",
+    "एरिथ्रोपोइटिन",
+    "एड्रिनलिन",
+    "थायरॉक्सिन"
+   ],
+   "explanation": "यह ऊतकों को कम ऑक्सीजन मिलने पर निकलता है। इसलिए वृक्क विफलता से एनीमिया हो सकता है।"
+  },
+  "pa": {
+   "stem": "ਗੁਰਦਿਆਂ ਦਾ ਕਿਹੜਾ ਹਾਰਮੋਨ ਲਾਲ ਖ਼ੂਨ ਸੈੱਲਾਂ ਦਾ ਬਣਨਾ ਵਧਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਇੰਸੁਲਿਨ",
+    "ਇਰੀਥ੍ਰੋਪੋਇਟਿਨ",
+    "ਐਡ੍ਰੀਨਾਲਿਨ",
+    "ਥਾਇਰਾਕਸਿਨ"
+   ],
+   "explanation": "ਇਹ ਟਿਸ਼ੂਆਂ ਨੂੰ ਘੱਟ ਆਕਸੀਜਨ ਮਿਲਣ ਉੱਤੇ ਨਿਕਲਦਾ ਹੈ। ਇਸ ਲਈ ਗੁਰਦੇ ਫੇਲ੍ਹ ਹੋਣ ਨਾਲ ਅਨੀਮੀਆ ਹੋ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-024-REV-052": {
+  "en": {
+   "stem": "The excretory organs of an earthworm are",
+   "options": [
+    "kidneys",
+    "Malpighian tubules",
+    "flame cells",
+    "nephridia"
+   ],
+   "explanation": "Flame cells are found in flatworms such as Planaria."
+  },
+  "hi": {
+   "stem": "केंचुए के उत्सर्जी अंग कौन-से हैं?",
+   "options": [
+    "वृक्क",
+    "मैल्पीघी नलिकाएँ",
+    "ज्वाला कोशिकाएँ",
+    "वृक्कक (नेफ्रीडिया)"
+   ],
+   "explanation": "ज्वाला कोशिकाएँ प्लेनेरिया जैसे चपटे कृमियों में होती हैं।"
+  },
+  "pa": {
+   "stem": "ਗੰਡੋਏ ਦੇ ਮਲ-ਨਿਕਾਸੀ ਅੰਗ ਕਿਹੜੇ ਹਨ?",
+   "options": [
+    "ਗੁਰਦੇ",
+    "ਮੈਲਪੀਗੀਅਨ ਨਲੀਆਂ",
+    "ਫਲੇਮ ਸੈੱਲ",
+    "ਨੈਫਰੀਡੀਆ"
+   ],
+   "explanation": "ਫਲੇਮ ਸੈੱਲ ਪਲੈਨੇਰੀਆ ਵਰਗੇ ਚਪਟੇ ਕੀੜਿਆਂ ਵਿੱਚ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-024-REV-056": {
+  "en": {
+   "stem": "Malpighian tubules are the excretory organs of",
+   "options": [
+    "fishes",
+    "birds",
+    "frogs",
+    "insects"
+   ],
+   "explanation": "They open into the gut of insects such as the cockroach."
+  },
+  "hi": {
+   "stem": "मैल्पीघी नलिकाएँ किसके उत्सर्जी अंग हैं?",
+   "options": [
+    "मछलियाँ",
+    "पक्षी",
+    "मेंढक",
+    "कीट"
+   ],
+   "explanation": "ये कॉकरोच जैसे कीटों की आहार नाल में खुलती हैं।"
+  },
+  "pa": {
+   "stem": "ਮੈਲਪੀਗੀਅਨ ਨਲੀਆਂ ਕਿਸ ਦੇ ਮਲ-ਨਿਕਾਸੀ ਅੰਗ ਹਨ?",
+   "options": [
+    "ਮੱਛੀਆਂ",
+    "ਪੰਛੀ",
+    "ਡੱਡੂ",
+    "ਕੀਟ"
+   ],
+   "explanation": "ਇਹ ਕਾਕਰੋਚ ਵਰਗੇ ਕੀਟਾਂ ਦੀ ਆਂਦਰ ਵਿੱਚ ਖੁੱਲ੍ਹਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-CP-024-REV-057": {
+  "en": {
+   "stem": "Which is the largest organ of the human body?",
+   "options": [
+    "Skin",
+    "Liver",
+    "Lungs",
+    "Brain"
+   ],
+   "explanation": "The liver is the largest internal organ and the largest gland."
+  },
+  "hi": {
+   "stem": "मानव शरीर का सबसे बड़ा अंग कौन-सा है?",
+   "options": [
+    "त्वचा",
+    "यकृत",
+    "फेफड़े",
+    "मस्तिष्क"
+   ],
+   "explanation": "यकृत सबसे बड़ा आंतरिक अंग और सबसे बड़ी ग्रंथि है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਸਰੀਰ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਅੰਗ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਚਮੜੀ",
+    "ਜਿਗਰ",
+    "ਫੇਫੜੇ",
+    "ਦਿਮਾਗ"
+   ],
+   "explanation": "ਜਿਗਰ ਸਭ ਤੋਂ ਵੱਡਾ ਅੰਦਰੂਨੀ ਅੰਗ ਅਤੇ ਸਭ ਤੋਂ ਵੱਡੀ ਗ੍ਰੰਥੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-024-REV-059": {
+  "en": {
+   "stem": "Which part of the nephron helps most in making urine concentrated?",
+   "options": [
+    "Glomerulus",
+    "Bowman's capsule",
+    "Loop of Henle",
+    "Renal artery"
+   ],
+   "explanation": "It is very long in desert animals such as the kangaroo rat, which must save water."
+  },
+  "hi": {
+   "stem": "नेफ्रॉन का कौन-सा भाग मूत्र को सांद्र बनाने में सबसे अधिक सहायक है?",
+   "options": [
+    "ग्लोमेरुलस",
+    "बोमन संपुट",
+    "हेनले का लूप",
+    "वृक्क धमनी"
+   ],
+   "explanation": "कंगारू चूहे जैसे मरुस्थलीय जंतुओं में यह बहुत लंबा होता है, जिन्हें जल बचाना होता है।"
+  },
+  "pa": {
+   "stem": "ਨੇਫਰੋਨ ਦਾ ਕਿਹੜਾ ਹਿੱਸਾ ਪਿਸ਼ਾਬ ਨੂੰ ਗਾੜ੍ਹਾ ਕਰਨ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਮਦਦ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਗਲੋਮੇਰੁਲਸ",
+    "ਬੋਮੈਨ ਕੈਪਸੂਲ",
+    "ਹੈਨਲੇ ਦਾ ਲੂਪ",
+    "ਗੁਰਦੇ ਦੀ ਧਮਨੀ"
+   ],
+   "explanation": "ਕੰਗਾਰੂ ਚੂਹੇ ਵਰਗੇ ਮਾਰੂਥਲੀ ਜਾਨਵਰਾਂ ਵਿੱਚ ਇਹ ਬਹੁਤ ਲੰਮਾ ਹੁੰਦਾ ਹੈ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਪਾਣੀ ਬਚਾਉਣਾ ਪੈਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-025-REV-006": {
+  "en": {
+   "stem": "How many pairs of cranial nerves are there in humans?",
+   "options": [
+    "31",
+    "12",
+    "10",
+    "24"
+   ],
+   "explanation": "They arise from the brain. The 10th, the vagus nerve, reaches the heart and stomach."
+  },
+  "hi": {
+   "stem": "मनुष्य में कपाल तंत्रिकाओं के कितने जोड़े होते हैं?",
+   "options": [
+    "31",
+    "12",
+    "10",
+    "24"
+   ],
+   "explanation": "ये मस्तिष्क से निकलती हैं। 10वीं, वेगस तंत्रिका, हृदय और आमाशय तक जाती है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖ ਵਿੱਚ ਦਿਮਾਗੀ (ਕਪਾਲ) ਨਸਾਂ ਦੇ ਕਿੰਨੇ ਜੋੜੇ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "31",
+    "12",
+    "10",
+    "24"
+   ],
+   "explanation": "ਇਹ ਦਿਮਾਗ ਵਿੱਚੋਂ ਨਿਕਲਦੀਆਂ ਹਨ। 10ਵੀਂ, ਵੇਗਸ ਨਸ, ਦਿਲ ਅਤੇ ਮਿਹਦੇ ਤੱਕ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-025-REV-012": {
+  "en": {
+   "stem": "How many pairs of spinal nerves are there in humans?",
+   "options": [
+    "12",
+    "33",
+    "24",
+    "31"
+   ],
+   "explanation": "They leave the spinal cord between the vertebrae and carry both sensory and motor fibres."
+  },
+  "hi": {
+   "stem": "मनुष्य में मेरु तंत्रिकाओं के कितने जोड़े होते हैं?",
+   "options": [
+    "12",
+    "33",
+    "24",
+    "31"
+   ],
+   "explanation": "ये कशेरुकाओं के बीच से मेरुरज्जु से निकलती हैं और इनमें संवेदी व प्रेरक दोनों तंतु होते हैं।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖ ਵਿੱਚ ਸੁਖਮਨਾ ਨਸਾਂ ਦੇ ਕਿੰਨੇ ਜੋੜੇ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "12",
+    "33",
+    "24",
+    "31"
+   ],
+   "explanation": "ਇਹ ਰੀੜ੍ਹ ਦੇ ਮਣਕਿਆਂ ਵਿਚਕਾਰੋਂ ਨਿਕਲਦੀਆਂ ਹਨ ਅਤੇ ਇਨ੍ਹਾਂ ਵਿੱਚ ਸੰਵੇਦੀ ਅਤੇ ਮੋਟਰ ਦੋਵੇਂ ਤੰਤੂ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-025-REV-016": {
+  "en": {
+   "stem": "Which is the largest part of the human brain?",
+   "options": [
+    "Cerebellum",
+    "Medulla oblongata",
+    "Hypothalamus",
+    "Cerebrum"
+   ],
+   "explanation": "It makes up about 4/5 of the brain. An adult brain weighs about 1.4 kg."
+  },
+  "hi": {
+   "stem": "मानव मस्तिष्क का सबसे बड़ा भाग कौन-सा है?",
+   "options": [
+    "अनुमस्तिष्क",
+    "मेडुला ऑब्लांगेटा",
+    "हाइपोथैलेमस",
+    "प्रमस्तिष्क"
+   ],
+   "explanation": "यह मस्तिष्क का लगभग 4/5 भाग है। वयस्क मस्तिष्क का भार लगभग 1.4 kg होता है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਦਿਮਾਗ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਸੇਰਿਬੈਲਮ",
+    "ਮੈਡੂਲਾ ਔਬਲੋਂਗਾਟਾ",
+    "ਹਾਈਪੋਥੈਲਮਸ",
+    "ਸੇਰਿਬਰਮ"
+   ],
+   "explanation": "ਇਹ ਦਿਮਾਗ ਦਾ ਲਗਭਗ 4/5 ਹਿੱਸਾ ਹੈ। ਬਾਲਗ ਦੇ ਦਿਮਾਗ ਦਾ ਭਾਰ ਲਗਭਗ 1.4 kg ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-025-REV-018": {
+  "en": {
+   "stem": "The protective membranes around the brain and spinal cord are called",
+   "options": [
+    "pleura",
+    "meninges",
+    "pericardium",
+    "retina"
+   ],
+   "explanation": "Their infection is called meningitis."
+  },
+  "hi": {
+   "stem": "मस्तिष्क और मेरुरज्जु को घेरने वाली सुरक्षात्मक झिल्लियाँ क्या कहलाती हैं?",
+   "options": [
+    "प्लूरा",
+    "मेनिन्जेस",
+    "पेरीकार्डियम",
+    "रेटिना"
+   ],
+   "explanation": "इनका संक्रमण मेनिनजाइटिस कहलाता है।"
+  },
+  "pa": {
+   "stem": "ਦਿਮਾਗ ਅਤੇ ਸੁਖਮਨਾ ਨਾੜੀ ਨੂੰ ਘੇਰਨ ਵਾਲੀਆਂ ਸੁਰੱਖਿਆ ਝਿੱਲੀਆਂ ਕੀ ਕਹਾਉਂਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਪਲੂਰਾ",
+    "ਮੈਨਿੰਜੀਜ਼",
+    "ਪੈਰੀਕਾਰਡੀਅਮ",
+    "ਰੇਟਿਨਾ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਦੀ ਲਾਗ ਨੂੰ ਮੈਨਿੰਜਾਈਟਿਸ (ਦਿਮਾਗੀ ਬੁਖ਼ਾਰ) ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-025-REV-024": {
+  "en": {
+   "stem": "A colour-blind person most commonly has difficulty telling apart",
+   "options": [
+    "black and white",
+    "blue and white",
+    "yellow and black",
+    "red and green"
+   ],
+   "explanation": "It is usually inherited through the X chromosome, so it is more common in men."
+  },
+  "hi": {
+   "stem": "वर्णांध व्यक्ति को प्रायः किन रंगों में अंतर करने में कठिनाई होती है?",
+   "options": [
+    "काला और सफेद",
+    "नीला और सफेद",
+    "पीला और काला",
+    "लाल और हरा"
+   ],
+   "explanation": "यह प्रायः X गुणसूत्र से वंशागत होता है, इसलिए पुरुषों में अधिक मिलता है।"
+  },
+  "pa": {
+   "stem": "ਰੰਗ-ਅੰਨ੍ਹੇ ਵਿਅਕਤੀ ਨੂੰ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜੇ ਰੰਗਾਂ ਵਿੱਚ ਫ਼ਰਕ ਕਰਨ ਵਿੱਚ ਔਖ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਕਾਲਾ ਅਤੇ ਚਿੱਟਾ",
+    "ਨੀਲਾ ਅਤੇ ਚਿੱਟਾ",
+    "ਪੀਲਾ ਅਤੇ ਕਾਲਾ",
+    "ਲਾਲ ਅਤੇ ਹਰਾ"
+   ],
+   "explanation": "ਇਹ ਆਮ ਤੌਰ ਉੱਤੇ X ਗੁਣਸੂਤਰ ਰਾਹੀਂ ਵਿਰਸੇ ਵਿੱਚ ਮਿਲਦਾ ਹੈ, ਇਸ ਲਈ ਮਰਦਾਂ ਵਿੱਚ ਵੱਧ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-025-REV-030": {
+  "en": {
+   "stem": "Which part of the eye is transplanted from a donor?",
+   "options": [
+    "Retina",
+    "Cornea",
+    "Iris",
+    "Optic nerve"
+   ],
+   "explanation": "Eyes should be donated within a few hours after death."
+  },
+  "hi": {
+   "stem": "नेत्रदान में आँख का कौन-सा भाग प्रत्यारोपित किया जाता है?",
+   "options": [
+    "रेटिना",
+    "कॉर्निया",
+    "आइरिस",
+    "दृक् तंत्रिका"
+   ],
+   "explanation": "नेत्रदान मृत्यु के कुछ घंटों के भीतर होना चाहिए।"
+  },
+  "pa": {
+   "stem": "ਅੱਖਾਂ ਦਾਨ ਵਿੱਚ ਅੱਖ ਦਾ ਕਿਹੜਾ ਹਿੱਸਾ ਦੂਜੇ ਵਿਅਕਤੀ ਨੂੰ ਲਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਰੇਟਿਨਾ",
+    "ਕੌਰਨੀਆ",
+    "ਆਇਰਿਸ",
+    "ਨਜ਼ਰ ਦੀ ਨਸ"
+   ],
+   "explanation": "ਅੱਖਾਂ ਦਾਨ ਮੌਤ ਤੋਂ ਕੁਝ ਘੰਟਿਆਂ ਦੇ ਅੰਦਰ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-025-REV-042": {
+  "en": {
+   "stem": "In a cataract, which part of the eye becomes cloudy?",
+   "options": [
+    "Cornea",
+    "Lens",
+    "Retina",
+    "Pupil"
+   ],
+   "explanation": "It is common in old age. The cloudy lens is replaced with an artificial one."
+  },
+  "hi": {
+   "stem": "मोतियाबिंद में आँख का कौन-सा भाग धुँधला हो जाता है?",
+   "options": [
+    "कॉर्निया",
+    "लेंस",
+    "रेटिना",
+    "पुतली"
+   ],
+   "explanation": "यह वृद्धावस्था में सामान्य है। धुँधले लेंस की जगह कृत्रिम लेंस लगाया जाता है।"
+  },
+  "pa": {
+   "stem": "ਚਿੱਟੇ ਮੋਤੀਏ ਵਿੱਚ ਅੱਖ ਦਾ ਕਿਹੜਾ ਹਿੱਸਾ ਧੁੰਦਲਾ ਹੋ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਕੌਰਨੀਆ",
+    "ਲੈਂਸ",
+    "ਰੇਟਿਨਾ",
+    "ਪੁਤਲੀ"
+   ],
+   "explanation": "ਇਹ ਬੁਢਾਪੇ ਵਿੱਚ ਆਮ ਹੈ। ਧੁੰਦਲੇ ਲੈਂਸ ਦੀ ਥਾਂ ਬਣਾਉਟੀ ਲੈਂਸ ਪਾਇਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-025-REV-048": {
+  "en": {
+   "stem": "Which is the smallest bone in the human body?",
+   "options": [
+    "Femur",
+    "Malleus",
+    "Patella",
+    "Stapes"
+   ],
+   "explanation": "It is in the middle ear and is shaped like a stirrup."
+  },
+  "hi": {
+   "stem": "मानव शरीर की सबसे छोटी हड्डी कौन-सी है?",
+   "options": [
+    "फीमर",
+    "मैलियस",
+    "पटेला",
+    "स्टेपीज़"
+   ],
+   "explanation": "यह मध्य कर्ण में होती है और रकाब जैसी दिखती है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਸਰੀਰ ਦੀ ਸਭ ਤੋਂ ਛੋਟੀ ਹੱਡੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਫੀਮਰ",
+    "ਮੈਲੀਅਸ",
+    "ਪਟੈਲਾ",
+    "ਸਟੇਪੀਜ਼"
+   ],
+   "explanation": "ਇਹ ਵਿਚਲੇ ਕੰਨ ਵਿੱਚ ਹੁੰਦੀ ਹੈ ਅਤੇ ਰਕਾਬ ਵਰਗੀ ਦਿਸਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-025-REV-053": {
+  "en": {
+   "stem": "The point of sharpest vision on the retina is called the",
+   "options": [
+    "yellow spot",
+    "blind spot",
+    "optic disc",
+    "pupil"
+   ],
+   "explanation": "Its centre, the fovea, has only cones."
+  },
+  "hi": {
+   "stem": "रेटिना पर सबसे स्पष्ट दृष्टि का स्थान क्या कहलाता है?",
+   "options": [
+    "पीत बिंदु",
+    "अंध बिंदु",
+    "दृक् चक्रिका",
+    "पुतली"
+   ],
+   "explanation": "इसके केंद्र फोविया में केवल शंकु कोशिकाएँ होती हैं।"
+  },
+  "pa": {
+   "stem": "ਰੇਟਿਨਾ ਉੱਤੇ ਸਭ ਤੋਂ ਸਾਫ਼ ਨਜ਼ਰ ਵਾਲੀ ਥਾਂ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਪੀਲਾ ਬਿੰਦੂ",
+    "ਅੰਨ੍ਹਾ ਬਿੰਦੂ",
+    "ਔਪਟਿਕ ਡਿਸਕ",
+    "ਪੁਤਲੀ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਕੇਂਦਰ ਫੋਵੀਆ ਵਿੱਚ ਸਿਰਫ਼ ਕੋਨ ਸੈੱਲ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-025-REV-054": {
+  "en": {
+   "stem": "The eye pigment rhodopsin, needed for dim light, is made from",
+   "options": [
+    "vitamin C",
+    "vitamin A",
+    "vitamin K",
+    "vitamin B12"
+   ],
+   "explanation": "It is found in rod cells, so lack of vitamin A causes night blindness."
+  },
+  "hi": {
+   "stem": "मंद प्रकाश में देखने वाला नेत्र वर्णक रोडोप्सिन किससे बनता है?",
+   "options": [
+    "विटामिन C",
+    "विटामिन A",
+    "विटामिन K",
+    "विटामिन B12"
+   ],
+   "explanation": "यह शलाका कोशिकाओं में होता है, इसलिए विटामिन A की कमी से रतौंधी होती है।"
+  },
+  "pa": {
+   "stem": "ਮੱਧਮ ਰੌਸ਼ਨੀ ਵਿੱਚ ਦੇਖਣ ਵਾਲਾ ਅੱਖ ਦਾ ਰੰਗਦਾਰ ਪਦਾਰਥ ਰੋਡੌਪਸਿਨ ਕਿਸ ਤੋਂ ਬਣਦਾ ਹੈ?",
+   "options": [
+    "ਵਿਟਾਮਿਨ C",
+    "ਵਿਟਾਮਿਨ A",
+    "ਵਿਟਾਮਿਨ K",
+    "ਵਿਟਾਮਿਨ B12"
+   ],
+   "explanation": "ਇਹ ਰੌਡ ਸੈੱਲਾਂ ਵਿੱਚ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਵਿਟਾਮਿਨ A ਦੀ ਘਾਟ ਨਾਲ ਅੰਧਰਾਤਾ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-025-REV-055": {
+  "en": {
+   "stem": "The colour of a person's eyes depends on the pigment in the",
+   "options": [
+    "cornea",
+    "lens",
+    "iris",
+    "retina"
+   ],
+   "explanation": "The pigment is melanin. More melanin makes the eyes darker."
+  },
+  "hi": {
+   "stem": "व्यक्ति की आँखों का रंग किसके वर्णक पर निर्भर करता है?",
+   "options": [
+    "कॉर्निया",
+    "लेंस",
+    "आइरिस",
+    "रेटिना"
+   ],
+   "explanation": "यह वर्णक मेलानिन है। अधिक मेलानिन से आँखें गहरी दिखती हैं।"
+  },
+  "pa": {
+   "stem": "ਵਿਅਕਤੀ ਦੀਆਂ ਅੱਖਾਂ ਦਾ ਰੰਗ ਕਿਸ ਦੇ ਰੰਗਦਾਰ ਪਦਾਰਥ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਕੌਰਨੀਆ",
+    "ਲੈਂਸ",
+    "ਆਇਰਿਸ",
+    "ਰੇਟਿਨਾ"
+   ],
+   "explanation": "ਇਹ ਪਦਾਰਥ ਮੈਲਾਨਿਨ ਹੈ। ਵੱਧ ਮੈਲਾਨਿਨ ਨਾਲ ਅੱਖਾਂ ਗੂੜ੍ਹੀਆਂ ਦਿਸਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-CP-025-REV-056": {
+  "en": {
+   "stem": "Which eye disease is usually linked with raised pressure inside the eye?",
+   "options": [
+    "Cataract",
+    "Myopia",
+    "Trachoma",
+    "Glaucoma"
+   ],
+   "explanation": "It can damage the optic nerve permanently."
+  },
+  "hi": {
+   "stem": "आँख के अंदर दाब बढ़ने से प्रायः कौन-सा रोग जुड़ा होता है?",
+   "options": [
+    "मोतियाबिंद",
+    "निकट दृष्टि दोष",
+    "ट्रेकोमा",
+    "ग्लूकोमा"
+   ],
+   "explanation": "इससे दृक् तंत्रिका को स्थायी हानि हो सकती है।"
+  },
+  "pa": {
+   "stem": "ਅੱਖ ਦੇ ਅੰਦਰ ਦਬਾਅ ਵਧਣ ਨਾਲ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀ ਬਿਮਾਰੀ ਜੁੜੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਚਿੱਟਾ ਮੋਤੀਆ",
+    "ਮਾਇਓਪੀਆ",
+    "ਕੁੱਕਰੇ",
+    "ਗਲੂਕੋਮਾ (ਕਾਲਾ ਮੋਤੀਆ)"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਨਜ਼ਰ ਦੀ ਨਸ ਨੂੰ ਪੱਕਾ ਨੁਕਸਾਨ ਹੋ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-025-REV-058": {
+  "en": {
+   "stem": "How many bones are there in an adult human body?",
+   "options": [
+    "300",
+    "206",
+    "208",
+    "106"
+   ],
+   "explanation": "A newborn has about 300, and many of them join as the child grows."
+  },
+  "hi": {
+   "stem": "वयस्क मानव शरीर में कितनी हड्डियाँ होती हैं?",
+   "options": [
+    "300",
+    "206",
+    "208",
+    "106"
+   ],
+   "explanation": "नवजात में लगभग 300 होती हैं, जिनमें से कई बढ़ने के साथ जुड़ जाती हैं।"
+  },
+  "pa": {
+   "stem": "ਬਾਲਗ ਮਨੁੱਖੀ ਸਰੀਰ ਵਿੱਚ ਕਿੰਨੀਆਂ ਹੱਡੀਆਂ ਹੁੰਦੀਆਂ ਹਨ?",
+   "options": [
+    "300",
+    "206",
+    "208",
+    "106"
+   ],
+   "explanation": "ਨਵਜੰਮੇ ਬੱਚੇ ਵਿੱਚ ਲਗਭਗ 300 ਹੁੰਦੀਆਂ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਈ ਵਧਣ ਨਾਲ ਜੁੜ ਜਾਂਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-CP-025-REV-059": {
+  "en": {
+   "stem": "Which is the longest bone in the human body?",
+   "options": [
+    "Tibia",
+    "Humerus",
+    "Femur",
+    "Spine"
+   ],
+   "explanation": "It is the thigh bone and is also the strongest."
+  },
+  "hi": {
+   "stem": "मानव शरीर की सबसे लंबी हड्डी कौन-सी है?",
+   "options": [
+    "टिबिया",
+    "ह्यूमरस",
+    "फीमर",
+    "रीढ़"
+   ],
+   "explanation": "यह जाँघ की हड्डी है और सबसे मजबूत भी है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਸਰੀਰ ਦੀ ਸਭ ਤੋਂ ਲੰਮੀ ਹੱਡੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਟਿਬੀਆ",
+    "ਹਿਊਮਰਸ",
+    "ਫੀਮਰ",
+    "ਰੀੜ੍ਹ"
+   ],
+   "explanation": "ਇਹ ਪੱਟ ਦੀ ਹੱਡੀ ਹੈ ਅਤੇ ਸਭ ਤੋਂ ਮਜ਼ਬੂਤ ਵੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-025-REV-060": {
+  "en": {
+   "stem": "Bones are joined to other bones by",
+   "options": [
+    "tendons",
+    "muscles",
+    "cartilage",
+    "ligaments"
+   ],
+   "explanation": "Tendons join muscles to bones."
+  },
+  "hi": {
+   "stem": "हड्डियाँ आपस में किससे जुड़ी होती हैं?",
+   "options": [
+    "कंडरा (टेंडन)",
+    "पेशियाँ",
+    "उपास्थि",
+    "स्नायु (लिगामेंट)"
+   ],
+   "explanation": "कंडरा पेशियों को हड्डियों से जोड़ती है।"
+  },
+  "pa": {
+   "stem": "ਹੱਡੀਆਂ ਆਪਸ ਵਿੱਚ ਕਿਸ ਨਾਲ ਜੁੜੀਆਂ ਹੁੰਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਟੈਂਡਨ",
+    "ਮਾਸਪੇਸ਼ੀਆਂ",
+    "ਕੁਰਕੁਰੀ ਹੱਡੀ",
+    "ਲਿਗਾਮੈਂਟ (ਯੋਜਕ ਤੰਤੂ)"
+   ],
+   "explanation": "ਟੈਂਡਨ ਮਾਸਪੇਸ਼ੀਆਂ ਨੂੰ ਹੱਡੀਆਂ ਨਾਲ ਜੋੜਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-026-REV-006": {
+  "en": {
+   "stem": "Which gland works as both an endocrine and an exocrine gland?",
+   "options": [
+    "Thyroid",
+    "Pancreas",
+    "Pituitary",
+    "Adrenal"
+   ],
+   "explanation": "It releases hormones into the blood and digestive juice into the small intestine."
+  },
+  "hi": {
+   "stem": "कौन-सी ग्रंथि अंतःस्रावी और बहिःस्रावी दोनों का कार्य करती है?",
+   "options": [
+    "थायरॉइड",
+    "अग्न्याशय",
+    "पीयूष",
+    "अधिवृक्क"
+   ],
+   "explanation": "यह हार्मोन रक्त में और पाचक रस छोटी आँत में छोड़ता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀ ਗ੍ਰੰਥੀ ਹਾਰਮੋਨ ਅਤੇ ਪਾਚਕ ਰਸ ਦੋਵੇਂ ਬਣਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਥਾਇਰਾਇਡ",
+    "ਪੈਂਕਰੀਆਸ",
+    "ਪਿਟਿਊਟਰੀ",
+    "ਐਡਰੀਨਲ"
+   ],
+   "explanation": "ਇਹ ਹਾਰਮੋਨ ਖ਼ੂਨ ਵਿੱਚ ਅਤੇ ਪਾਚਕ ਰਸ ਛੋਟੀ ਆਂਦਰ ਵਿੱਚ ਛੱਡਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-026-REV-012": {
+  "en": {
+   "stem": "Which is the largest purely endocrine gland in the human body?",
+   "options": [
+    "Pituitary",
+    "Adrenal",
+    "Pineal",
+    "Thyroid"
+   ],
+   "explanation": "The pituitary is only about the size of a pea."
+  },
+  "hi": {
+   "stem": "मानव शरीर की सबसे बड़ी शुद्ध अंतःस्रावी ग्रंथि कौन-सी है?",
+   "options": [
+    "पीयूष",
+    "अधिवृक्क",
+    "पीनियल",
+    "थायरॉइड"
+   ],
+   "explanation": "पीयूष ग्रंथि केवल मटर के दाने जितनी होती है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਸਰੀਰ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਸਿਰਫ਼ ਹਾਰਮੋਨ ਬਣਾਉਣ ਵਾਲੀ ਗ੍ਰੰਥੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਪਿਟਿਊਟਰੀ",
+    "ਐਡਰੀਨਲ",
+    "ਪੀਨੀਅਲ",
+    "ਥਾਇਰਾਇਡ"
+   ],
+   "explanation": "ਪਿਟਿਊਟਰੀ ਗ੍ਰੰਥੀ ਸਿਰਫ਼ ਮਟਰ ਦੇ ਦਾਣੇ ਜਿੰਨੀ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-026-REV-018": {
+  "en": {
+   "stem": "Which gland is large in childhood and shrinks after puberty?",
+   "options": [
+    "Thyroid",
+    "Thymus",
+    "Adrenal",
+    "Pancreas"
+   ],
+   "explanation": "It lies near the heart and helps T-lymphocytes mature."
+  },
+  "hi": {
+   "stem": "कौन-सी ग्रंथि बचपन में बड़ी होती है और यौवनारंभ के बाद सिकुड़ जाती है?",
+   "options": [
+    "थायरॉइड",
+    "थाइमस",
+    "अधिवृक्क",
+    "अग्न्याशय"
+   ],
+   "explanation": "यह हृदय के पास होती है और T-लिम्फोसाइट को परिपक्व करती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀ ਗ੍ਰੰਥੀ ਬਚਪਨ ਵਿੱਚ ਵੱਡੀ ਹੁੰਦੀ ਹੈ ਅਤੇ ਜਵਾਨੀ ਤੋਂ ਬਾਅਦ ਸੁੰਗੜ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਥਾਇਰਾਇਡ",
+    "ਥਾਈਮਸ",
+    "ਐਡਰੀਨਲ",
+    "ਪੈਂਕਰੀਆਸ"
+   ],
+   "explanation": "ਇਹ ਦਿਲ ਦੇ ਨੇੜੇ ਹੁੰਦੀ ਹੈ ਅਤੇ T-ਲਿੰਫੋਸਾਈਟ ਨੂੰ ਪੱਕਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-026-REV-024": {
+  "en": {
+   "stem": "Excess growth hormone in an adult causes",
+   "options": [
+    "dwarfism",
+    "goitre",
+    "cretinism",
+    "acromegaly"
+   ],
+   "explanation": "The bones of the hands, feet and jaw become thick. In children it causes gigantism."
+  },
+  "hi": {
+   "stem": "वयस्क में वृद्धि हार्मोन की अधिकता से क्या होता है?",
+   "options": [
+    "बौनापन",
+    "घेंघा",
+    "क्रेटिनिज्म",
+    "एक्रोमिगैली"
+   ],
+   "explanation": "हाथ, पैर और जबड़े की हड्डियाँ मोटी हो जाती हैं। बच्चों में इससे अतिकायता होती है।"
+  },
+  "pa": {
+   "stem": "ਬਾਲਗ ਵਿੱਚ ਵਾਧਾ ਹਾਰਮੋਨ ਵੱਧ ਹੋਣ ਨਾਲ ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਬੌਣਾਪਣ",
+    "ਗਿੱਲ੍ਹੜ",
+    "ਕ੍ਰੀਟੀਨਿਜ਼ਮ",
+    "ਐਕਰੋਮੈਗਲੀ"
+   ],
+   "explanation": "ਹੱਥਾਂ, ਪੈਰਾਂ ਅਤੇ ਜਬਾੜੇ ਦੀਆਂ ਹੱਡੀਆਂ ਮੋਟੀਆਂ ਹੋ ਜਾਂਦੀਆਂ ਹਨ। ਬੱਚਿਆਂ ਵਿੱਚ ਇਸ ਨਾਲ ਕੱਦ ਬਹੁਤ ਵਧ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-026-REV-030": {
+  "en": {
+   "stem": "Chemically, insulin is a",
+   "options": [
+    "carbohydrate",
+    "protein",
+    "fat",
+    "vitamin"
+   ],
+   "explanation": "That is why it is injected: stomach enzymes would digest it if swallowed."
+  },
+  "hi": {
+   "stem": "रासायनिक रूप से इंसुलिन क्या है?",
+   "options": [
+    "कार्बोहाइड्रेट",
+    "प्रोटीन",
+    "वसा",
+    "विटामिन"
+   ],
+   "explanation": "इसीलिए इसका इंजेक्शन दिया जाता है; निगलने पर पाचक एंजाइम इसे पचा देंगे।"
+  },
+  "pa": {
+   "stem": "ਰਸਾਇਣਕ ਤੌਰ ਉੱਤੇ ਇੰਸੁਲਿਨ ਕੀ ਹੈ?",
+   "options": [
+    "ਕਾਰਬੋਹਾਈਡਰੇਟ",
+    "ਪ੍ਰੋਟੀਨ",
+    "ਚਰਬੀ",
+    "ਵਿਟਾਮਿਨ"
+   ],
+   "explanation": "ਇਸੇ ਲਈ ਇਸ ਦਾ ਟੀਕਾ ਲਾਇਆ ਜਾਂਦਾ ਹੈ; ਨਿਗਲਣ ਉੱਤੇ ਪਾਚਕ ਐਂਜ਼ਾਈਮ ਇਸ ਨੂੰ ਪਚਾ ਦੇਣਗੇ।"
+  }
+ },
+ "SCI-CP-026-REV-036": {
+  "en": {
+   "stem": "Pregnancy tests detect which hormone in urine?",
+   "options": [
+    "Insulin",
+    "Thyroxine",
+    "Adrenaline",
+    "hCG"
+   ],
+   "explanation": "Human chorionic gonadotropin is made by the developing placenta."
+  },
+  "hi": {
+   "stem": "गर्भावस्था जाँच में मूत्र में किस हार्मोन का पता लगाया जाता है?",
+   "options": [
+    "इंसुलिन",
+    "थायरॉक्सिन",
+    "एड्रिनलिन",
+    "hCG"
+   ],
+   "explanation": "ह्यूमन कोरियोनिक गोनैडोट्रोपिन विकसित हो रही अपरा बनाती है।"
+  },
+  "pa": {
+   "stem": "ਗਰਭ ਦੀ ਜਾਂਚ ਵਿੱਚ ਪਿਸ਼ਾਬ ਵਿੱਚ ਕਿਹੜਾ ਹਾਰਮੋਨ ਲੱਭਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਇੰਸੁਲਿਨ",
+    "ਥਾਇਰਾਕਸਿਨ",
+    "ਐਡ੍ਰੀਨਾਲਿਨ",
+    "hCG"
+   ],
+   "explanation": "ਹਿਊਮਨ ਕੋਰੀਓਨਿਕ ਗੋਨੈਡੋਟ੍ਰੋਪਿਨ ਬਣ ਰਿਹਾ ਪਲੇਸੈਂਟਾ ਬਣਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-026-REV-042": {
+  "en": {
+   "stem": "Lack of which hormone causes diabetes insipidus?",
+   "options": [
+    "Insulin",
+    "ADH (vasopressin)",
+    "Glucagon",
+    "Thyroxine"
+   ],
+   "explanation": "The patient passes large amounts of dilute urine, but blood sugar is normal."
+  },
+  "hi": {
+   "stem": "किस हार्मोन की कमी से डायबिटीज इन्सिपिडस होता है?",
+   "options": [
+    "इंसुलिन",
+    "ADH (वैसोप्रेसिन)",
+    "ग्लूकागॉन",
+    "थायरॉक्सिन"
+   ],
+   "explanation": "रोगी बहुत अधिक पतला मूत्र त्यागता है, पर रक्त शर्करा सामान्य रहती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਹਾਰਮੋਨ ਦੀ ਘਾਟ ਨਾਲ ਡਾਇਬਟੀਜ਼ ਇਨਸਿਪਿਡਸ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਇੰਸੁਲਿਨ",
+    "ADH (ਵੈਸੋਪ੍ਰੈਸਿਨ)",
+    "ਗਲੂਕਾਗਾਨ",
+    "ਥਾਇਰਾਕਸਿਨ"
+   ],
+   "explanation": "ਰੋਗੀ ਬਹੁਤ ਜ਼ਿਆਦਾ ਪਤਲਾ ਪਿਸ਼ਾਬ ਕਰਦਾ ਹੈ, ਪਰ ਖ਼ੂਨ ਵਿੱਚ ਖੰਡ ਠੀਕ ਰਹਿੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-026-REV-050": {
+  "en": {
+   "stem": "Severe lack of thyroid hormone in a baby causes",
+   "options": [
+    "gigantism",
+    "cretinism",
+    "rickets",
+    "scurvy"
+   ],
+   "explanation": "Both physical and mental growth are slowed unless it is treated early."
+  },
+  "hi": {
+   "stem": "शिशु में थायरॉइड हार्मोन की अत्यधिक कमी से क्या होता है?",
+   "options": [
+    "अतिकायता",
+    "क्रेटिनिज्म",
+    "रिकेट्स",
+    "स्कर्वी"
+   ],
+   "explanation": "समय पर उपचार न होने पर शारीरिक और मानसिक वृद्धि धीमी हो जाती है।"
+  },
+  "pa": {
+   "stem": "ਬੱਚੇ ਵਿੱਚ ਥਾਇਰਾਇਡ ਹਾਰਮੋਨ ਦੀ ਬਹੁਤ ਘਾਟ ਨਾਲ ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਕੱਦ ਬਹੁਤ ਵਧਣਾ",
+    "ਕ੍ਰੀਟੀਨਿਜ਼ਮ",
+    "ਰਿਕੇਟਸ",
+    "ਸਕਰਵੀ"
+   ],
+   "explanation": "ਸਮੇਂ ਸਿਰ ਇਲਾਜ ਨਾ ਹੋਣ ਉੱਤੇ ਸਰੀਰਕ ਅਤੇ ਮਾਨਸਿਕ ਵਾਧਾ ਹੌਲਾ ਹੋ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-026-REV-051": {
+  "en": {
+   "stem": "Chemicals released by insects to signal others of the same species are called",
+   "options": [
+    "hormones",
+    "enzymes",
+    "pheromones",
+    "vitamins"
+   ],
+   "explanation": "Ants use them to mark a trail to food."
+  },
+  "hi": {
+   "stem": "कीटों द्वारा अपनी ही प्रजाति को संकेत देने के लिए छोड़े गए रसायन क्या कहलाते हैं?",
+   "options": [
+    "हार्मोन",
+    "एंजाइम",
+    "फेरोमोन",
+    "विटामिन"
+   ],
+   "explanation": "चींटियाँ इनसे भोजन तक का मार्ग चिह्नित करती हैं।"
+  },
+  "pa": {
+   "stem": "ਕੀਟਾਂ ਵੱਲੋਂ ਆਪਣੀ ਹੀ ਪ੍ਰਜਾਤੀ ਨੂੰ ਸੰਕੇਤ ਦੇਣ ਲਈ ਛੱਡੇ ਰਸਾਇਣ ਕੀ ਕਹਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਹਾਰਮੋਨ",
+    "ਐਂਜ਼ਾਈਮ",
+    "ਫੈਰੋਮੋਨ",
+    "ਵਿਟਾਮਿਨ"
+   ],
+   "explanation": "ਕੀੜੀਆਂ ਇਨ੍ਹਾਂ ਨਾਲ ਭੋਜਨ ਤੱਕ ਦਾ ਰਾਹ ਦੱਸਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-CP-026-REV-052": {
+  "en": {
+   "stem": "Which hormone controls the change of a tadpole into a frog?",
+   "options": [
+    "Insulin",
+    "Adrenaline",
+    "Oestrogen",
+    "Thyroxine"
+   ],
+   "explanation": "Iodine is needed to make this hormone."
+  },
+  "hi": {
+   "stem": "टैडपोल के मेंढक में बदलने को कौन-सा हार्मोन नियंत्रित करता है?",
+   "options": [
+    "इंसुलिन",
+    "एड्रिनलिन",
+    "एस्ट्रोजन",
+    "थायरॉक्सिन"
+   ],
+   "explanation": "इस हार्मोन को बनाने के लिए आयोडीन चाहिए।"
+  },
+  "pa": {
+   "stem": "ਟੈਡਪੋਲ ਦੇ ਡੱਡੂ ਬਣਨ ਨੂੰ ਕਿਹੜਾ ਹਾਰਮੋਨ ਕੰਟਰੋਲ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਇੰਸੁਲਿਨ",
+    "ਐਡ੍ਰੀਨਾਲਿਨ",
+    "ਐਸਟ੍ਰੋਜਨ",
+    "ਥਾਇਰਾਕਸਿਨ"
+   ],
+   "explanation": "ਇਹ ਹਾਰਮੋਨ ਬਣਾਉਣ ਲਈ ਆਇਓਡੀਨ ਚਾਹੀਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-026-REV-054": {
+  "en": {
+   "stem": "Addison's disease is caused by low hormone output from the",
+   "options": [
+    "thyroid gland",
+    "adrenal glands",
+    "pineal gland",
+    "pancreas"
+   ],
+   "explanation": "The adrenal glands sit on top of the kidneys."
+  },
+  "hi": {
+   "stem": "एडिसन रोग किस ग्रंथि के कम हार्मोन बनाने से होता है?",
+   "options": [
+    "थायरॉइड ग्रंथि",
+    "अधिवृक्क ग्रंथियाँ",
+    "पीनियल ग्रंथि",
+    "अग्न्याशय"
+   ],
+   "explanation": "अधिवृक्क ग्रंथियाँ वृक्कों के ऊपर होती हैं।"
+  },
+  "pa": {
+   "stem": "ਐਡੀਸਨ ਰੋਗ ਕਿਸ ਗ੍ਰੰਥੀ ਦੇ ਘੱਟ ਹਾਰਮੋਨ ਬਣਾਉਣ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਥਾਇਰਾਇਡ ਗ੍ਰੰਥੀ",
+    "ਐਡਰੀਨਲ ਗ੍ਰੰਥੀਆਂ",
+    "ਪੀਨੀਅਲ ਗ੍ਰੰਥੀ",
+    "ਪੈਂਕਰੀਆਸ"
+   ],
+   "explanation": "ਐਡਰੀਨਲ ਗ੍ਰੰਥੀਆਂ ਗੁਰਦਿਆਂ ਦੇ ਉੱਪਰ ਹੁੰਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-CP-026-REV-059": {
+  "en": {
+   "stem": "Which hormone stimulates the growth of egg follicles in the ovary?",
+   "options": [
+    "ADH",
+    "Glucagon",
+    "FSH",
+    "Melatonin"
+   ],
+   "explanation": "Follicle-stimulating hormone comes from the pituitary. LH triggers ovulation."
+  },
+  "hi": {
+   "stem": "अंडाशय में पुटिकाओं की वृद्धि को कौन-सा हार्मोन बढ़ाता है?",
+   "options": [
+    "ADH",
+    "ग्लूकागॉन",
+    "FSH",
+    "मेलाटोनिन"
+   ],
+   "explanation": "पुटक उद्दीपक हार्मोन पीयूष ग्रंथि से आता है। LH अंडोत्सर्ग कराता है।"
+  },
+  "pa": {
+   "stem": "ਅੰਡਕੋਸ਼ ਵਿੱਚ ਅੰਡਾਣੂ ਦੀਆਂ ਥੈਲੀਆਂ (ਫੌਲੀਕਲ) ਦਾ ਵਾਧਾ ਕਿਹੜਾ ਹਾਰਮੋਨ ਕਰਵਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ADH",
+    "ਗਲੂਕਾਗਾਨ",
+    "FSH",
+    "ਮੇਲਾਟੋਨਿਨ"
+   ],
+   "explanation": "ਇਹ ਹਾਰਮੋਨ ਪਿਟਿਊਟਰੀ ਗ੍ਰੰਥੀ ਤੋਂ ਆਉਂਦਾ ਹੈ। LH ਓਵਿਊਲੇਸ਼ਨ ਕਰਵਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-027-REV-006": {
+  "en": {
+   "stem": "The average length of a human pregnancy is about",
+   "options": [
+    "180 days",
+    "280 days",
+    "365 days",
+    "220 days"
+   ],
+   "explanation": "This is about 40 weeks, counted from the last menstrual period."
+  },
+  "hi": {
+   "stem": "मानव गर्भावस्था की औसत अवधि लगभग कितनी होती है?",
+   "options": [
+    "180 दिन",
+    "280 दिन",
+    "365 दिन",
+    "220 दिन"
+   ],
+   "explanation": "यह अंतिम मासिक धर्म से गिनकर लगभग 40 सप्ताह है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਗਰਭ ਦੀ ਔਸਤ ਮਿਆਦ ਲਗਭਗ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "180 ਦਿਨ",
+    "280 ਦਿਨ",
+    "365 ਦਿਨ",
+    "220 ਦਿਨ"
+   ],
+   "explanation": "ਇਹ ਆਖ਼ਰੀ ਮਾਹਵਾਰੀ ਤੋਂ ਗਿਣ ਕੇ ਲਗਭਗ 40 ਹਫ਼ਤੇ ਹੈ।"
+  }
+ },
+ "SCI-CP-027-REV-012": {
+  "en": {
+   "stem": "In a 28-day menstrual cycle, ovulation usually occurs around day",
+   "options": [
+    "5",
+    "21",
+    "28",
+    "14"
+   ],
+   "explanation": "A rise in luteinising hormone triggers it."
+  },
+  "hi": {
+   "stem": "28 दिन के मासिक चक्र में अंडोत्सर्ग प्रायः किस दिन के आसपास होता है?",
+   "options": [
+    "5",
+    "21",
+    "28",
+    "14"
+   ],
+   "explanation": "ल्यूटिनाइजिंग हार्मोन बढ़ने से यह होता है।"
+  },
+  "pa": {
+   "stem": "28 ਦਿਨਾਂ ਦੇ ਮਾਹਵਾਰੀ ਚੱਕਰ ਵਿੱਚ ਓਵਿਊਲੇਸ਼ਨ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜੇ ਦਿਨ ਦੇ ਨੇੜੇ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "5",
+    "21",
+    "28",
+    "14"
+   ],
+   "explanation": "ਇਹ ਲਿਊਟੀਨਾਈਜ਼ਿੰਗ ਹਾਰਮੋਨ ਵਧਣ ਨਾਲ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-027-REV-024": {
+  "en": {
+   "stem": "Which is the largest cell in the human body?",
+   "options": [
+    "Sperm",
+    "Red blood cell",
+    "Nerve cell",
+    "Ovum"
+   ],
+   "explanation": "The sperm is among the smallest human cells."
+  },
+  "hi": {
+   "stem": "मानव शरीर की सबसे बड़ी कोशिका कौन-सी है?",
+   "options": [
+    "शुक्राणु",
+    "लाल रक्त कोशिका",
+    "तंत्रिका कोशिका",
+    "अंडाणु"
+   ],
+   "explanation": "शुक्राणु मानव की सबसे छोटी कोशिकाओं में से है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਸਰੀਰ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਸੈੱਲ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਸ਼ੁਕਰਾਣੂ",
+    "ਲਾਲ ਖ਼ੂਨ ਸੈੱਲ",
+    "ਨਰਵ ਸੈੱਲ",
+    "ਅੰਡਾਣੂ"
+   ],
+   "explanation": "ਸ਼ੁਕਰਾਣੂ ਮਨੁੱਖ ਦੇ ਸਭ ਤੋਂ ਛੋਟੇ ਸੈੱਲਾਂ ਵਿੱਚੋਂ ਹੈ।"
+  }
+ },
+ "SCI-CP-027-REV-030": {
+  "en": {
+   "stem": "Who was the world's first test-tube baby?",
+   "options": [
+    "Dolly",
+    "Louise Brown",
+    "Durga",
+    "Marie Curie"
+   ],
+   "explanation": "She was born in England in July 1978."
+  },
+  "hi": {
+   "stem": "विश्व की पहली टेस्ट ट्यूब बेबी कौन थी?",
+   "options": [
+    "डॉली",
+    "लुईस ब्राउन",
+    "दुर्गा",
+    "मैरी क्यूरी"
+   ],
+   "explanation": "उनका जन्म जुलाई 1978 में इंग्लैंड में हुआ।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਦੀ ਪਹਿਲੀ ਟੈਸਟ ਟਿਊਬ ਬੇਬੀ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਡੌਲੀ",
+    "ਲੁਈਸ ਬ੍ਰਾਊਨ",
+    "ਦੁਰਗਾ",
+    "ਮੈਰੀ ਕਿਊਰੀ"
+   ],
+   "explanation": "ਉਸ ਦਾ ਜਨਮ ਜੁਲਾਈ 1978 ਵਿੱਚ ਇੰਗਲੈਂਡ ਵਿੱਚ ਹੋਇਆ।"
+  }
+ },
+ "SCI-CP-027-REV-034": {
+  "en": {
+   "stem": "In the IVF (test-tube baby) method, fertilisation takes place",
+   "options": [
+    "in the uterus",
+    "outside the body",
+    "in the ovary",
+    "in the cervix"
+   ],
+   "explanation": "The early embryo is then placed in the uterus."
+  },
+  "hi": {
+   "stem": "IVF (टेस्ट ट्यूब बेबी) विधि में निषेचन कहाँ होता है?",
+   "options": [
+    "गर्भाशय में",
+    "शरीर के बाहर",
+    "अंडाशय में",
+    "गर्भाशय ग्रीवा में"
+   ],
+   "explanation": "फिर प्रारंभिक भ्रूण गर्भाशय में रखा जाता है।"
+  },
+  "pa": {
+   "stem": "IVF (ਟੈਸਟ ਟਿਊਬ ਬੇਬੀ) ਵਿਧੀ ਵਿੱਚ ਨਿਸ਼ੇਚਨ ਕਿੱਥੇ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਬੱਚੇਦਾਨੀ ਵਿੱਚ",
+    "ਸਰੀਰ ਤੋਂ ਬਾਹਰ",
+    "ਅੰਡਕੋਸ਼ ਵਿੱਚ",
+    "ਸਰਵਿਕਸ ਵਿੱਚ"
+   ],
+   "explanation": "ਫਿਰ ਮੁੱਢਲਾ ਭਰੂਣ ਬੱਚੇਦਾਨੀ ਵਿੱਚ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-027-REV-042": {
+  "en": {
+   "stem": "Identical twins develop from",
+   "options": [
+    "two eggs and two sperms",
+    "one fertilised egg that splits",
+    "one egg and two sperms",
+    "two eggs and one sperm"
+   ],
+   "explanation": "They have the same genes and are of the same sex."
+  },
+  "hi": {
+   "stem": "समरूप जुड़वाँ बच्चे किससे विकसित होते हैं?",
+   "options": [
+    "दो अंडाणु और दो शुक्राणु से",
+    "विभाजित हुए एक निषेचित अंडाणु से",
+    "एक अंडाणु और दो शुक्राणु से",
+    "दो अंडाणु और एक शुक्राणु से"
+   ],
+   "explanation": "इनके जीन समान होते हैं और लिंग भी एक ही होता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕੋ ਜਿਹੇ ਜੌੜੇ ਬੱਚੇ ਕਿਸ ਤੋਂ ਬਣਦੇ ਹਨ?",
+   "options": [
+    "ਦੋ ਅੰਡਾਣੂ ਅਤੇ ਦੋ ਸ਼ੁਕਰਾਣੂਆਂ ਤੋਂ",
+    "ਇੱਕ ਨਿਸ਼ੇਚਿਤ ਅੰਡਾਣੂ ਦੇ ਦੋ ਹਿੱਸੇ ਹੋਣ ਤੋਂ",
+    "ਇੱਕ ਅੰਡਾਣੂ ਅਤੇ ਦੋ ਸ਼ੁਕਰਾਣੂਆਂ ਤੋਂ",
+    "ਦੋ ਅੰਡਾਣੂ ਅਤੇ ਇੱਕ ਸ਼ੁਕਰਾਣੂ ਤੋਂ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਦੇ ਜੀਨ ਇੱਕੋ ਜਿਹੇ ਹੁੰਦੇ ਹਨ ਅਤੇ ਲਿੰਗ ਵੀ ਇੱਕੋ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-027-REV-053": {
+  "en": {
+   "stem": "Amniocentesis is a test done during pregnancy mainly to detect",
+   "options": [
+    "genetic disorders",
+    "blood pressure",
+    "blood group of the father",
+    "vitamin levels"
+   ],
+   "explanation": "Using it to find the sex of the baby is banned in India."
+  },
+  "hi": {
+   "stem": "गर्भावस्था में एम्नियोसेंटेसिस जाँच मुख्यतः किसका पता लगाने के लिए की जाती है?",
+   "options": [
+    "आनुवंशिक विकार",
+    "रक्तचाप",
+    "पिता का रक्त समूह",
+    "विटामिन का स्तर"
+   ],
+   "explanation": "भारत में इससे शिशु का लिंग ज्ञात करना प्रतिबंधित है।"
+  },
+  "pa": {
+   "stem": "ਗਰਭ ਦੌਰਾਨ ਐਮਨੀਓਸੈਂਟੇਸਿਸ ਜਾਂਚ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕੀ ਪਤਾ ਕਰਨ ਲਈ ਕੀਤੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਜੈਨੇਟਿਕ ਰੋਗ",
+    "ਖ਼ੂਨ ਦਬਾਅ",
+    "ਪਿਤਾ ਦਾ ਖ਼ੂਨ ਗਰੁੱਪ",
+    "ਵਿਟਾਮਿਨਾਂ ਦਾ ਪੱਧਰ"
+   ],
+   "explanation": "ਭਾਰਤ ਵਿੱਚ ਇਸ ਨਾਲ ਬੱਚੇ ਦਾ ਲਿੰਗ ਪਤਾ ਕਰਨ ਉੱਤੇ ਪਾਬੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-027-REV-054": {
+  "en": {
+   "stem": "Hydra commonly reproduces asexually by",
+   "options": [
+    "binary fission",
+    "budding",
+    "spore formation",
+    "fragmentation"
+   ],
+   "explanation": "Yeast also reproduces by budding."
+  },
+  "hi": {
+   "stem": "हाइड्रा में अलैंगिक जनन सामान्यतः किससे होता है?",
+   "options": [
+    "द्विखंडन",
+    "मुकुलन",
+    "बीजाणु निर्माण",
+    "खंडन"
+   ],
+   "explanation": "यीस्ट में भी मुकुलन से जनन होता है।"
+  },
+  "pa": {
+   "stem": "ਹਾਈਡਰਾ ਵਿੱਚ ਅਲਿੰਗੀ ਪ੍ਰਜਨਨ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਵੇਂ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਦੋ-ਖੰਡਨ ਨਾਲ",
+    "ਕਲੀ ਨਿਕਲਣ (ਬਡਿੰਗ) ਨਾਲ",
+    "ਬੀਜਾਣੂ ਬਣਨ ਨਾਲ",
+    "ਟੁਕੜੇ ਹੋਣ ਨਾਲ"
+   ],
+   "explanation": "ਯੀਸਟ ਵਿੱਚ ਵੀ ਬਡਿੰਗ ਨਾਲ ਪ੍ਰਜਨਨ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-027-REV-057": {
+  "en": {
+   "stem": "Syphilis and gonorrhoea are caused by",
+   "options": [
+    "bacteria",
+    "viruses",
+    "fungi",
+    "protozoa"
+   ],
+   "explanation": "They spread mainly through sexual contact. HIV and genital herpes are viral."
+  },
+  "hi": {
+   "stem": "सिफलिस और गोनोरिया किससे होते हैं?",
+   "options": [
+    "जीवाणु",
+    "विषाणु",
+    "कवक",
+    "प्रोटोजोआ"
+   ],
+   "explanation": "ये मुख्यतः यौन संपर्क से फैलते हैं। HIV और जननांग हर्पीज विषाणु से होते हैं।"
+  },
+  "pa": {
+   "stem": "ਸਿਫਲਿਸ ਅਤੇ ਗੋਨੋਰੀਆ ਕਿਸ ਕਰਕੇ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "ਬੈਕਟੀਰੀਆ",
+    "ਵਾਇਰਸ",
+    "ਉੱਲੀ",
+    "ਪ੍ਰੋਟੋਜ਼ੋਆ"
+   ],
+   "explanation": "ਇਹ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਜਿਨਸੀ ਸੰਪਰਕ ਨਾਲ ਫੈਲਦੇ ਹਨ। HIV ਅਤੇ ਜਣਨ ਅੰਗਾਂ ਦਾ ਹਰਪੀਜ਼ ਵਾਇਰਸ ਨਾਲ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-027-REV-058": {
+  "en": {
+   "stem": "Which animal can grow a whole new body from its cut pieces?",
+   "options": [
+    "Frog",
+    "Planaria",
+    "Housefly",
+    "Snake"
+   ],
+   "explanation": "This is called regeneration. A lizard can regrow only its tail."
+  },
+  "hi": {
+   "stem": "कौन-सा जंतु अपने कटे टुकड़ों से पूरा नया शरीर बना सकता है?",
+   "options": [
+    "मेंढक",
+    "प्लेनेरिया",
+    "घरेलू मक्खी",
+    "साँप"
+   ],
+   "explanation": "इसे पुनरुद्भवन कहते हैं। छिपकली केवल पूँछ दोबारा उगा सकती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਜੀਵ ਆਪਣੇ ਕੱਟੇ ਟੁਕੜਿਆਂ ਤੋਂ ਪੂਰਾ ਨਵਾਂ ਸਰੀਰ ਬਣਾ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "ਡੱਡੂ",
+    "ਪਲੈਨੇਰੀਆ",
+    "ਘਰੇਲੂ ਮੱਖੀ",
+    "ਸੱਪ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਪੁਨਰ-ਜਣਨ ਕਹਿੰਦੇ ਹਨ। ਕਿਰਲੀ ਸਿਰਫ਼ ਪੂਛ ਮੁੜ ਉਗਾ ਸਕਦੀ ਹੈ।"
+  }
+ },
  "SCI-PHYS-V2-SCI-CP-001-PAIR-A01-A21": {
   "en": {
    "stem": "The mole is the SI base unit of which quantity?",
