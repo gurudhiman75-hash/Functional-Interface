@@ -1,11 +1,11 @@
 # CP011 Retrofit Status
 
 - Topic: ਮੁਹਾਵਰੇ
-- Lifecycle: `REVIEW_ONLY / HUMAN_APPROVED`
-- Audited idiom authorities: 170
-- Safe ordered semantic pairs: 28,344
+- Lifecycle: `REVIEW_ONLY / AWAITING_HUMAN_REVIEW`
+- Audited idiom authorities: 204
+- Safe ordered semantic pairs: 40,636
 - Families: 8
-- Governed semantic combinations: 170,914
+- Governed semantic combinations: 244,836
 - Review target: 120 questions = 40 Easy + 40 Medium + 40 Hard
 - All 8 families represented
 - All 4 F08 truth outcomes represented

@@ -1,4 +1,4 @@
-import { cpTitles, supplements } from "../../punjabi-v1/packages/PUN-001/checkpoints/supplement";
+import { cpTitles, supplements, capacities, addedCapacity, addedSources } from "../../punjabi-v1/packages/PUN-001/checkpoints/supplement";
 import { punKey } from "../pun-selection";
 import {addedFamilies, extraCapacity, extraLimits} from "../../punjabi-v1/packages/PUN-001/checkpoints/expansion";
 import type {
@@ -15,10 +15,13 @@ import { CP007_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP
 import { CP008_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP008";
 import { CP009_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP009";
 import { CP010_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP010";
-import { CP011_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP011";
-import { CP012_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP012";
+import { CP011_FAMILIES, getCP011BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP011";
+import { CP012_FAMILIES, getCP012BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP012";
 import { CP013_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP013";
 import { CP014_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP014";
+import { CP015_AUTHORITY_COUNT, CP015_BATCH_LIMITS, CP015_CAPACITY, CP015_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP015";
+import { CP016_AUTHORITY_COUNT, CP016_BATCH_LIMITS, CP016_CAPACITY, CP016_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP016";
+import { CP017_AUTHORITY_COUNT, CP017_BATCH_LIMITS, CP017_CAPACITY, CP017_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP017";
 import type {
   QuestionStudioEngineAdapter,
   QuestionStudioGenerationRequest,
@@ -59,16 +62,26 @@ const baseDefinitions: readonly CpDefinition[] = [
   { cpId: "PUN-001-CP012", families: CP012_FAMILIES as readonly PunjabiFamily[] },
   { cpId: "PUN-001-CP013", families: CP013_FAMILIES as readonly PunjabiFamily[] },
   { cpId: "PUN-001-CP014", families: CP014_FAMILIES as readonly PunjabiFamily[] },
+  { cpId: "PUN-001-CP015", families: CP015_FAMILIES as readonly PunjabiFamily[] },
+  { cpId: "PUN-001-CP016", families: CP016_FAMILIES as readonly PunjabiFamily[] },
+  { cpId: "PUN-001-CP017", families: CP017_FAMILIES as readonly PunjabiFamily[] },
 ];
 
-const cpDefinitions: readonly CpDefinition[] = [...baseDefinitions.map(cp=>({
-  ...cp, families:[...cp.families,...addedFamilies(cp.cpId.slice(-5))],
-})), ...supplements];
+const cpDefinitions: readonly CpDefinition[] = baseDefinitions.map(cp=>({
+  ...cp, families:[...cp.families,...addedFamilies(cp.cpId.slice(-5)),
+    ...supplements.filter(set=>set.cpId===cp.cpId).flatMap(set=>set.families)],
+})).concat(supplements.filter(set=>!baseDefinitions.some(cp=>cp.cpId===set.cpId)));
 
 export const PUN_001_QUESTION_STUDIO_CP_IDS_V1 = Object.freeze(
   cpDefinitions.map((definition) => definition.cpId),
 );
 
+const idioms = getCP011BreadthReport();
+const proverbs = getCP012BreadthReport();
+// Frozen totals for the checkpoints whose corpora have not changed since closure.
+const FIXED_AUTHORITIES = 3525;
+const FIXED_CAPACITY = 9755413432;
+const batchLimits = new Map<string, number>([...extraLimits, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...capacities]);
 const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
 // The chapter runtime generates review candidates. Only an approved version
 // receives the release permissions in admin-question-conversion.
@@ -265,9 +278,11 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
     chapterFreezeStatus: "CP001_022_EDITORIAL_REVIEW_PENDING",
     pendingEditorialCheckpoints: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
     cpTitles,
-    atomicAuthorityCount: 3828 + extraCapacity + 120,
+    atomicAuthorityCount: FIXED_AUTHORITIES + idioms.totalAtomicAuthorities + proverbs.totalAtomicAuthorities
+      + CP015_AUTHORITY_COUNT + CP016_AUTHORITY_COUNT + CP017_AUTHORITY_COUNT + extraCapacity + addedSources,
     questionFamilyCount: cpDefinitions.reduce((n, cp) => n + cp.families.length, 0),
-    aggregateSemanticCapacity: 9755590464 + CP001_ADDED_CAPACITY + extraCapacity + 312,
+    aggregateSemanticCapacity: FIXED_CAPACITY + idioms.totalSemanticCapacity + proverbs.totalSemanticCapacity
+      + CP015_CAPACITY + CP016_CAPACITY + CP017_CAPACITY + CP001_ADDED_CAPACITY + extraCapacity + addedCapacity,
     humanReviewApproved: false,
     chapterContentComplete: true,
     reviewOnly: false,
@@ -369,27 +384,31 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       }
       let question = family.generate(generationSeed, difficulty);
       const selector = cp.cpId + "-" + family.familyId;
-      const limit = cp.cpId === "PUN-001-CP001" ? cp001Capacity[family.familyId] : extraLimits.get(selector);
-      if (supplements.some(entry => entry.cpId === cp.cpId)) {
-        // Traverse the complete fixed pool on collision, even for explicitly seeded batches.
+      const limit = cp.cpId === "PUN-001-CP001" ? cp001Capacity[family.familyId] : batchLimits.get(selector);
+      if (capacities.has(selector) || CP016_BATCH_LIMITS.has(selector) || CP017_BATCH_LIMITS.has(selector)) {
+        // Scan every permitted question before reporting exhaustion. Keep CP and difficulty fixed.
+        const eligible = selection.familyId ? [family] : cp.families.filter(f =>
+          f.targetDifficulties.includes(difficulty));
+        const offset = eligible.indexOf(family);
         const start = generationSeed;
-        const available = selection.familyId ? [family] : cp.families.filter(f=>f.targetDifficulties.includes(difficulty));
-        const trials = 12 * available.length;
-        const offset = available.indexOf(family);
-        for (let step = 0; step < trials; step++) {
-          family = at(available, offset + Math.floor(step / 12));
-          generationSeed = start + step;
-          question = family.generate(generationSeed, difficulty);
-          const key = punKey(question.stem, question.options);
-          if (used?.has(key) || supplementKeys.has(key)) {
-            if (step === trials - 1) throw Object.assign(new Error(
-              `No unused ${difficulty} questions remain for ${cp.cpId}. Reduce the count or change the selection.`),
-              { statusCode: 409 });
-            continue;
+        let found = false;
+        for(let k=0; k<eligible.length && !found; k++){
+          family = at(eligible,offset+k);
+          const length = batchLimits.get(cp.cpId+"-"+family.familyId)!;
+          for (let step=0; step<length; step++) {
+            generationSeed = start+step;
+            question = family.generate(generationSeed,difficulty);
+            const key = punKey(question.stem,question.options);
+            if (used?.has(key) || supplementKeys.has(key)) continue;
+            supplementKeys.add(key);
+            used?.add(key);
+            found = true;
+            break;
           }
-          supplementKeys.add(key);
-          break;
         }
+        if (!found) throw Object.assign(new Error(
+          `No unused ${difficulty} questions remain for ${cp.cpId}. Reduce the count or change the selection.`),
+          { statusCode: 409 });
       } else if (used) {
         // Stay in the selected checkpoint and difficulty. Rotate eligible families
         // when a small family runs out, without widening an explicit selector.
@@ -409,14 +428,15 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         );
         used.add(key);
       } else if (limit) {
-        // Only apply this to families with one distinct prompt per ordinal.
+        // Only apply this to families with one distinct prompt and answer per ordinal.
+        const promptKey = () => `${question.stem}\n${question.options[question.correctIndex]}`;
         const seen = seenByFamily.get(selector) ?? new Set<string>();
         if (seen.size >= limit) seen.clear();
-        for (let i = 0; i < seen.size && seen.has(question.stem); i++) {
+        for (let i = 0; i < seen.size && seen.has(promptKey()); i++) {
           generationSeed++;
           question = family.generate(generationSeed, difficulty);
         }
-        seen.add(question.stem);
+        seen.add(promptKey());
         seenByFamily.set(selector, seen);
       }
 

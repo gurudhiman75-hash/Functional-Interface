@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { supplements, cpTitles } from "./index";
+import { supplements, cpTitles, capacities } from "./index";
 import { grammar, voice, readings } from "./examples";
 import { languageV1Pun001QuestionStudioAdapterV1 as adapter, PUN_001_PACKAGE_V1 as pkg } from "../../../../../question-studio/engines/language-v1-pun001-adapter-v1";
 import { punKey } from "../../../../../question-studio/pun-selection";
@@ -12,7 +12,8 @@ for(const cp of supplements){
   const cpStems=new Set<string>();
   for(const f of cp.families){
     const difficulty=f.targetDifficulties[0]!;
-    const input={...request,canonicalProblemId:cp.cpId+"-"+f.familyId,difficulty};
+    const count=capacities.get(cp.cpId+"-"+f.familyId)!;
+    const input={...request,count,canonicalProblemId:cp.cpId+"-"+f.familyId,difficulty};
     const output=await adapter.generate(input);
     assert.deepEqual(output,await adapter.generate(input));
     const positions=[0,0,0,0];
@@ -46,22 +47,32 @@ for(const cp of supplements){
         const kind=a!%2?"ਕਰਮਣੀ ਵਾਚ":"ਕਰਤਰੀ ਵਾਚ";
         expected=f.familyId==="F01"?v:f.familyId==="F02"?passive:f.familyId==="F03"?
           last(active)+" / "+last(voice[b!]![0]):a!%4>=2?kind+" / ਭਾਵ ਵਾਚ":"ਭਾਵ ਵਾਚ / "+kind;
-      }else if(n===17 && f.familyId==="F04"){
-        expected=readings[a!-12]!.slice(3).join(" / ");
+      }else if(n===19 && f.familyId==="F04"){
+        expected=readings[a!-20]!.slice(3).join(" / ");
       }else{
-        expected=grammar[n]![a!]![0]+(b===undefined?"":" / "+grammar[n]![b]![0]);
+        expected=grammar[cp.topic]![a!]![0]+(b===undefined?"":" / "+grammar[cp.topic]![b]![0]);
       }
       assert.equal(options[idx],expected,stem);
     }
-    assert.deepEqual(positions,[3,3,3,3]);
+    assert.deepEqual(positions,[count/4,count/4,count/4,count/4]);
     const used=output.questions.map(q=>punKey(q.stem,q.options));
     await assert.rejects(adapter.generate({...input,count:1,punExcludedKeys:used}),/No unused/);
   }
+  if(n<18) continue;
   for(const difficulty of ["Easy","Medium","Hard","Mixed"]){
-    const questions=(await adapter.generate({...request,canonicalProblemId:cp.cpId,difficulty,count:difficulty==="Mixed"?30:10})).questions;
+    const questions=(await adapter.generate({...request,canonicalProblemId:cp.cpId,difficulty,count:difficulty==="Mixed"?50:20})).questions;
     assert.equal(new Set(questions.map(q=>q.stem)).size,questions.length);
     assert.ok(questions.every(q=>cpStems.has(String(q.stem))));
   }
 }
-assert.equal(stems.size,312);
-console.log("Passed 312 questions, 26 families and 8 checkpoint rotations");
+for (const cpId of pkg.cpIds.slice(15)) {
+  const sample = {...request,canonicalProblemId:cpId,difficulty:"Mixed",count:50};
+  const full = (await adapter.generate(sample)).questions;
+  assert.equal(new Set(full.map(q=>punKey(q.stem,q.options))).size,50);
+  const first = (await adapter.generate({...sample,count:9})).questions;
+  const keys = first.map(q=>punKey(q.stem,q.options));
+  const next = (await adapter.generate({...sample,count:9,punExcludedKeys:keys})).questions;
+  assert.ok(next.every(q=>!keys.includes(punKey(q.stem,q.options))));
+}
+assert.equal(stems.size,432);
+console.log("Passed 432 questions, 26 families and 5 new checkpoint rotations");

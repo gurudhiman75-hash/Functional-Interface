@@ -110,6 +110,10 @@ export function itemCorrectIndex(payload: Record<string, unknown> | null): numbe
   return Number.isInteger(raw) ? raw : -1;
 }
 
+const PUNCTUATION_PATTERNS = new Set([
+  'PUN-001-CP013-F12', 'PUN-001-CP016-F02', 'PUN-001-CP016-F07', 'PUN-001-CP016-F08',
+]);
+
 function normalized(value: string): string {
   return value.toLowerCase().replace(/[^a-z0-9\u0900-\u097f\u0a00-\u0a7f]+/g, ' ').replace(/\s+/g, ' ').trim();
 }
@@ -153,7 +157,7 @@ export function analyzeItemQuality(payloadValue: unknown): ItemQualityReport {
   else {
     if (effectiveOptions.some((option) => !option)) add('OPTION_EMPTY', 'blocker', 'options', 'One or more answer options are empty.');
     // Punctuation can be the entire distinction between Punjabi answer choices.
-    const compareOption = payload.packageId === 'PUN-001' && payload.patternId === 'PUN-001-CP013-F12'
+    const compareOption = payload.packageId === 'PUN-001' && PUNCTUATION_PATTERNS.has(String(payload.patternId))
       ? (value: string) => value.normalize('NFC').trim().replace(/\s+/g, ' ')
       : normalized;
     const normalizedOptions = spatialOptions.length > 0

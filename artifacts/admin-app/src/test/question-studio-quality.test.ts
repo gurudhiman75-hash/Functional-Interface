@@ -146,4 +146,14 @@ describe('Punjabi punctuation review', () => {
     payload.options[1] = 'ਵੀਰੇ,  ਤੂੰ ਕਦੋਂ ਆਵੇਂਗਾ?';
     expect(analyzeItemQuality(payload).readyForApproval).toBe(false);
   });
+
+  it('treats punctuation-only options as distinct in the punctuation checkpoint', () => {
+    const payload = {
+      packageId: 'PUN-001', patternId: 'PUN-001-CP016-F02',
+      stem: '‘ਬਿੰਦੀ-ਕਾਮਾ’ ਲਈ ਕਿਹੜਾ ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?',
+      options: [';', ':', ',', '—'], correctIndex: 0, explanation: 'ਬਿੰਦੀ-ਕਾਮਾ ( ; ) ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ਹੈ।',
+    };
+    expect(analyzeItemQuality(payload).readyForApproval).toBe(true);
+    expect(analyzeItemQuality({ ...payload, patternId: 'PUN-001-CP010-F01' }).readyForApproval).toBe(false);
+  });
 });

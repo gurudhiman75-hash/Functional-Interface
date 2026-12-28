@@ -10,8 +10,9 @@ function pickVariant(v:readonly string[],s:number){return v[ord(s+1,v.length)]!;
 function requireDiff(actual:PunjabiDifficulty,allowed:readonly PunjabiDifficulty[],id:string){if(!allowed.includes(actual))throw new Error(`CP011 ${id} does not support ${actual}`);}
 function tokens(s:string){return new Set(norm(s).replace(/[‘’“”"'.,;:!?()\-–—/]/g," ").split(/\s+/).filter(x=>x.length>1));}
 function similarity(a:string,b:string){const A=tokens(a),B=tokens(b);let shared=0;for(const x of A)if(B.has(x))shared++;return shared/(A.size+B.size-shared||1);}
+const isNear=(a:CP011Authority,b:CP011Authority)=>Boolean(a.nearIds?.includes(b.id)||b.nearIds?.includes(a.id));
 // Same comparison pool for every seed. Preserve corpus order.
-const contrasts=new Map(CP011_AUTHORITIES.map(a=>[a.id,CP011_AUTHORITIES.filter(x=>x.id!==a.id&&similarity(a.meaningPa,x.meaningPa)<=0.2)] as const));
+const contrasts=new Map(CP011_AUTHORITIES.map(a=>[a.id,CP011_AUTHORITIES.filter(x=>x.id!==a.id&&!isNear(a,x)&&similarity(a.meaningPa,x.meaningPa)<=0.2)] as const));
 function safePeers(a:CP011Authority){return contrasts.get(a.id)!;}
 const SAFE_ORDERED_PAIRS:{first:CP011Authority;second:CP011Authority}[]=[];
 for(const first of CP011_AUTHORITIES)for(const second of safePeers(first))SAFE_ORDERED_PAIRS.push({first,second});
@@ -28,6 +29,13 @@ function assemble(input:{seed:number;difficulty:PunjabiDifficulty;familyId:strin
  return {id:`PUN-001-CP011-${input.familyId}-${fingerprint}`,stem:norm(input.stem),options,correctIndex:options.indexOf(correct),explanation:norm(input.explanation),difficulty:input.difficulty,metadata:{engine:"punjabi-v1",packageId:"PUN-001",cpId:"PUN-001-CP011",familyId:input.familyId,subtype:input.subtype,difficulty:input.difficulty,language:"pa-Guru",seed:input.seed,authorityIds:input.authorityIds,generatorRevision:"2.0.0-retrofit-exhaustive",fingerprint,lifecycle:"REVIEW_ONLY"}};
 }
 function pickSafe(a:CP011Authority,count:number,seed:number){const p=safePeers(a);if(p.length<count)throw new Error(`CP011 ${a.id}: insufficient safe peers`);return createRng(`CP011:SAFE:${a.id}:${seed}`).pickDistinct(p,count);}
+// Both halves of a false pair must differ in meaning from the target and from each other.
+function pickFalsePairs(a:CP011Authority,seed:number){
+ const pool=pickSafe(a,24,seed),pairs:[CP011Authority,CP011Authority][]=[];
+ while(pairs.length<4&&pool.length>1){const x=pool.shift()!,k=pool.findIndex(y=>safePeers(x).includes(y));if(k>=0)pairs.push([x,pool.splice(k,1)[0]!]);}
+ if(pairs.length<4)throw new Error(`CP011 ${a.id}: insufficient false pairs`);
+ return pairs;
+}
 function mapping(a:CP011Authority,b:CP011Authority=a){return `${a.idiomPa} — ${b.meaningPa}`;}
 
 export function generateCP011F01(seed:number,difficulty:PunjabiDifficulty){
@@ -58,8 +66,8 @@ export function generateCP011F04(seed:number,difficulty:PunjabiDifficulty){
  return assemble({seed,difficulty,familyId:"F04",subtype:"FIGURATIVE_PRECISION",stem:pickVariant([`‘${a.idiomPa}’ ਦਾ ਮੁਹਾਵਰੇਦਾਰ ਅਰਥ ਚੁਣੋ।`,`‘${a.idiomPa}’ ਨੂੰ ਸ਼ਾਬਦਿਕ ਨਹੀਂ, ਮੁਹਾਵਰੇਦਾਰ ਭਾਵ ਵਿੱਚ ਸਮਝੋ। ਸਹੀ ਅਰਥ ਕਿਹੜਾ ਹੈ?`,`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ‘${a.idiomPa}’ ਦਾ ਲੱਛਣਿਕ ਭਾਵ ਕਿਹੜਾ ਹੈ?`],i),correctAnswer:a.meaningPa,distractors:[a.literalTrapPa,ps[0]!.meaningPa,ps[1]!.meaningPa],explanation:`ਇੱਥੇ ‘${a.idiomPa}’ ਦਾ ਭਾਵ ‘${a.meaningPa}’ ਹੈ। ‘${a.literalTrapPa}’ ਸ਼ਬਦਾਂ ਦਾ ਸਿੱਧਾ ਅਰਥ ਹੈ।`,authorityIds:[a.id,...ps.map(x=>x.id)]});
 }
 export function generateCP011F05(seed:number,difficulty:PunjabiDifficulty){
- requireDiff(difficulty,["Medium"],"F05");const i=ord(seed,CP011_AUTHORITIES.length),a=CP011_AUTHORITIES[i]!,ps=pickSafe(a,8,seed+53);
- return assemble({seed,difficulty,familyId:"F05",subtype:"CORRECT_IDIOM_MEANING_PAIR",stem:pickVariant(["ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਮੁਹਾਵਰੇ ਅਤੇ ਅਰਥ ਦਾ ਸਹੀ ਮੇਲ ਕਿਹੜਾ ਹੈ?", "ਕਿਸ ਮੁਹਾਵਰੇ ਦਾ ਅਰਥ ਠੀਕ ਦਿੱਤਾ ਹੈ?", "ਮੁਹਾਵਰੇ ਨੂੰ ਉਸ ਦੇ ਭਾਵ ਨਾਲ ਮਿਲਾ ਕੇ ਸਹੀ ਜੋੜਾ ਚੁਣੋ।"],i),correctAnswer:mapping(a),distractors:[mapping(ps[0]!,ps[1]!),mapping(ps[2]!,ps[3]!),mapping(ps[4]!,ps[5]!),mapping(ps[6]!,ps[7]!)],explanation:`‘${a.idiomPa}’ ਦਾ ਸਹੀ ਅਰਥ ‘${a.meaningPa}’ ਹੈ।`,authorityIds:[a.id,...ps.map(x=>x.id)]});
+ requireDiff(difficulty,["Medium"],"F05");const i=ord(seed,CP011_AUTHORITIES.length),a=CP011_AUTHORITIES[i]!,falsePairs=pickFalsePairs(a,seed+53),ps=falsePairs.flat();
+ return assemble({seed,difficulty,familyId:"F05",subtype:"CORRECT_IDIOM_MEANING_PAIR",stem:pickVariant(["ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਮੁਹਾਵਰੇ ਅਤੇ ਅਰਥ ਦਾ ਸਹੀ ਮੇਲ ਕਿਹੜਾ ਹੈ?", "ਕਿਸ ਮੁਹਾਵਰੇ ਦਾ ਅਰਥ ਠੀਕ ਦਿੱਤਾ ਹੈ?", "ਮੁਹਾਵਰੇ ਨੂੰ ਉਸ ਦੇ ਭਾਵ ਨਾਲ ਮਿਲਾ ਕੇ ਸਹੀ ਜੋੜਾ ਚੁਣੋ।"],i),correctAnswer:mapping(a),distractors:falsePairs.map(([x,y])=>mapping(x,y)),explanation:`‘${a.idiomPa}’ ਦਾ ਸਹੀ ਅਰਥ ‘${a.meaningPa}’ ਹੈ।`,authorityIds:[a.id,...ps.map(x=>x.id)]});
 }
 export function generateCP011F06(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F06");const i=ord(seed,SAFE_ORDERED_PAIRS.length),{first,second}=SAFE_ORDERED_PAIRS[i]!,valid=pickSafe(first,4,seed+67).filter(x=>x.id!==second.id).slice(0,3);

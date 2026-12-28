@@ -1,25 +1,31 @@
-# PUN-001 | Coverage review for CP015–CP022
+# Punjabi Grammar coverage review
 
-The original closure report counts 133 families. The adapter already registered 7 further CP001 families and 13 practice families across CP002–CP014. The baseline for this change is 153. The expanded package has 179 families. All new content awaits human review.
+The current New-main inventory has 17 checkpoints and 188 families. CP015 remains the numbers and calendar checkpoint. CP016 and CP017 keep every registered family ID. CP018–CP022 are new. There are now 214 families and 22 checkpoints.
 
-| Proposed subject | Prior evidence in CP001–CP014 | Decision | Practice prompts |
+| Topic | Earlier coverage | Current assignment | Added prompts |
 |---|---|---|---:|
-| ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ | CP013 F12 includes punctuation in direct address. | CP015 covers functions, insertion and two-sentence choices. | 36 |
-| ਬਹੁਅਰਥਕ ਸ਼ਬਦ | CP009 F09 asks about a meaning in a single context. | CP016 requires one word to fit two meanings. | 36 |
-| ਸਮਰੂਪੀ ਭਿੰਨਾਰਥਕ ਸ਼ਬਦ | CP002 covers spelling and CP009 covers meaning. Neither systematically distinguishes two valid words. | CP017 includes close spellings and identical forms with distinct meanings. | 48 |
-| ਤਤਸਮ, ਤਦਭਵ, ਦੇਸੀ ਤੇ ਵਿਦੇਸ਼ੀ | CP008 tests affixes and roots. | CP018 asks about origin and changes in form. | 36 |
-| ਸੰਧੀ ਤੇ ਸਮਾਸ | CP008 focuses on affix formation. | CP019 covers Sanskrit vowel joins and Punjabi compounds. | 36 |
-| ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਤੇ ਉਪਭਾਸ਼ਾਵਾਂ | CP013 mentions dialect in a correction exercise. | CP020 covers regional associations and basic language concepts. | 36 |
-| ਧੁਨੀ ਵਿਗਿਆਨ | CP001 F03 tests place of articulation and F14 covers signs. | CP021 adds airflow, voicing, aspiration, nasalization, length, tone and stress. | 36 |
-| ਵਾਚ ਤੇ ਵਾਚ ਬਦਲੀ | CP006 covers transitivity and tense. CP013 has incidental voice examples. | CP022 includes agreement, active and passive transformations and impersonal contrasts. | 48 |
-| ਦਫ਼ਤਰੀ ਸ਼ਬਦਾਵਲੀ | CP014 F04–F06 and F08 cover both directions and term matching. | Retain CP014. | — |
-| ਵਾਕਾਂ ਦਾ ਅਨੁਵਾਦ | CP014 F11–F13 and the F14 expansion cover both directions, meaning errors and everyday translation. | Retain CP014. | — |
+| ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ | CP013 F12 and CP016 F01–F09 | CP016 F10–F12 for choosing marks in context and paired sentences | 36 |
+| ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਅਤੇ ਉਪਭਾਸ਼ਾਵਾਂ | CP017 terms and regions | CP017 F15–F17 for language concepts and regions | 36 |
+| ਧੁਨੀ ਵਿਗਿਆਨ | CP001 articulation and CP017 sound classification | CP017 F18–F20 for sound contrasts, nasalization, stress and tone | 36 |
+| ਬਹੁਅਰਥਕ ਸ਼ਬਦ | CP009 single-context meanings | CP018 uses a shared word in two contexts | 60 |
+| ਸਮਰੂਪੀ ਭਿੰਨਾਰਥਕ ਸ਼ਬਦ | CP002 spelling and CP009 meanings | CP019 distinguishes similar spellings and identical forms in different contexts | 72 |
+| ਤਤਸਮ, ਤਦਭਵ, ਦੇਸੀ ਤੇ ਵਿਦੇਸ਼ੀ | CP008 affixes and CP017 definitions | CP020 classifies origins and changes in form | 60 |
+| ਸੰਧੀ ਤੇ ਸਮਾਸ | CP008 affix formation | CP021 covers Sanskrit vowel joins and Punjabi compounds | 60 |
+| ਵਾਚ ਅਤੇ ਵਾਚ ਬਦਲੀ | CP006 tense and transitivity, CP013 corrections | CP022 covers agreement, active and passive transformations and impersonal voice | 72 |
+| ਦਫ਼ਤਰੀ ਸ਼ਬਦਾਵਲੀ | CP014 F04–F06 and F08 | Retained in CP014 | 0 |
+| ਵਾਕਾਂ ਦਾ ਅਨੁਵਾਦ | CP014 F11–F14 | Retained in CP014 | 0 |
 
-## Review instructions
+## Editorial review
 
-Select Punjabi Grammar, a checkpoint and a difficulty. Each new family has 12 fixed prompts. F01 covers recognition, F02 applies a rule, and F03 combines two judgments. CP017 and CP022 also have F04 for contrast in context. The same source examples recur in different exercises. The 312 prompts use 120 source entries. Neither count includes reordered options.
+The 432 prompts use 160 source entries. An example can appear in recognition, application and paired tasks. Counts exclude option permutations. Each family distributes correct answers equally across four positions over its full set. Review remains manual.
 
-Each family has three correct answers in each of the four positions across its full set. An individual draw of fewer than 12 questions may vary. Explicitly seeded runs are repeatable. A fresh run checks the supplied history and returns a conflict if the requested difficulty is exhausted. Use smaller batches or another difficulty in that case. No changes to existing approval permissions.
+CP018–CP022 each have 20 questions per difficulty, plus 12 hard contrasts in CP019 and CP022. Each additional family in CP016–CP017 has 12 questions. A fresh batch excludes previously used keys. If the requested difficulty runs out, reduce the count or change difficulty. Mixed batches rotate difficulties. Existing CP-specific selections keep their original IDs. Chapter-wide seed rotation changes with the number of checkpoints.
+
+Examples of edits
+
+- CP019 initially asked for a wild animal. A second wild animal became a valid distractor as the pool grew. The revised clue specifies a long snout and the sentence describes uprooting maize.
+- CP020 now asks learners to classify ‘ਸਟੇਸ਼ਨ’ in a railway sentence without stating the source language in the question.
+- CP017 now uses the existing terminology ਨਾਦ-ਤੰਦਾਂ, ਸਘੋਸ਼ and ਮਹਾਂ-ਪ੍ਰਾਣ.
 
 ## Editorial references
 

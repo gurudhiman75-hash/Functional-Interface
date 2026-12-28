@@ -4,6 +4,8 @@
 **Closure date:** 2026-09-24  
 **Final approved content tip:** `b1c416e0463dd16c4e388864ba75877e0c727934`
 
+> **Reopened 2026-12-28.** CP011 and CP012 gained PSSSB previous-year entries, and CP015 (numbers, days, months) and CP016 (punctuation) were added. CP017 (sounds and dialects) followed. All five await human review. The figures below describe the 2026-09-24 closure.
+
 ## Closure result
 
 PUN-001 CP001–CP014 is implementation-complete and content-frozen after the chapter-wide breadth/gap audit and the final CP013/CP014 blueprint-gap closure.

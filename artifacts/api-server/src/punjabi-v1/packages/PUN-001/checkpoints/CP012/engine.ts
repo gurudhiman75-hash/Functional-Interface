@@ -17,9 +17,10 @@ function meaningSimilarity(a:string,b:string){
  let shared=0; for(const t of aa)if(bb.has(t))shared++;
  return shared/Math.max(aa.size,bb.size);
 }
+const isNear=(a:CP012Authority,b:CP012Authority)=>Boolean(a.nearIds?.includes(b.id)||b.nearIds?.includes(a.id));
 function contrastPeers(a:CP012Authority){
  const candidates=CP012_AUTHORITIES
-  .filter(x=>x.id!==a.id)
+  .filter(x=>x.id!==a.id&&!isNear(a,x))
   .map(x=>({x,score:meaningSimilarity(a.meaningPa,x.meaningPa)}))
   .filter(v=>v.score<0.6)
   .sort((p,q)=>q.score-p.score||p.x.id.localeCompare(q.x.id))
@@ -81,12 +82,11 @@ function mapping(a:CP012Authority,b:CP012Authority=a){return `${a.proverbPa} —
 export function generateCP012F06(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F06");
  const i=ord(seed,CP012_AUTHORITIES.length),target=CP012_AUTHORITIES[i]!,ps=contrastPeers(target);
- const falsePairs=[
-  mapping(ps[0]!,ps[1]!),
-  mapping(ps[2]!,ps[3]!),
-  mapping(ps[4]!,ps[5]!),
-  mapping(ps[6]!,ps[7]!),
- ];
+ // The borrowed meaning must not also suit the proverb it is placed beside.
+ const falsePairs=[0,2,4,6].map(k=>{
+  const x=ps[k]!,safe=contrastPeers(x).filter(y=>y.id!==target.id),y=safe.find(v=>v.id===ps[k+1]!.id)??safe[0]!;
+  return mapping(x,y);
+ });
  return assemble({seed,difficulty,familyId:"F06",subtype:"CORRECT_PROVERB_MEANING_PAIR",stem:pickVariant(["ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਅਖਾਣ ਅਤੇ ਭਾਵ ਦਾ ਸਹੀ ਮੇਲ ਕਿਹੜਾ ਹੈ?", "ਕਿਹੜੇ ਅਖਾਣ ਦਾ ਭਾਵ ਠੀਕ ਦਿੱਤਾ ਹੈ?", "ਅਖਾਣ ਤੇ ਉਸ ਦਾ ਅਰਥ ਮਿਲਾ ਕੇ ਸਹੀ ਜੋੜਾ ਚੁਣੋ।"],i),correctAnswer:mapping(target),distractors:falsePairs,explanation:`‘${target.proverbPa}’ ਦਾ ਸਹੀ ਭਾਵ ‘${target.meaningPa}’ ਹੈ।`,authorityIds:[target.id,...ps.map(x=>x.id)]});
 }
 
