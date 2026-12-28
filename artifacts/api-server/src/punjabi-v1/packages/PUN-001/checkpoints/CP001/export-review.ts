@@ -27,43 +27,31 @@ const add = (familyId: string, difficulty: PunjabiDifficulty, count: number) => 
   for (const seed of spreadSeeds(count, capacity)) rows.push({ difficulty, question: f.generate(seed, difficulty) });
 };
 
-// Easy: use the full 10-item carrier-composition family and spread the rest across sequence/classification.
-add("F01", "Easy", 35);
-add("F02", "Easy", 35);
-add("F04", "Easy", 10);
-
-add("F03", "Medium", 15);
-add("F05", "Medium", 15);
-add("F06", "Medium", 20);
-add("F07", "Medium", 10);
-add("F08", "Medium", 10);
-add("F09", "Medium", 10);
-
-add("F10", "Hard", 25);
-add("F11", "Hard", 30);
-add("F12", "Hard", 25);
-
-if (rows.length !== 240) throw new Error(`Expected 240 CP001 review questions, got ${rows.length}`);
+// Stratify by family so small and newly added topics are always visible.
+for (const family of CP001_FAMILIES) {
+  add(family.familyId, family.targetDifficulties[0]!, 10);
+}
+if (rows.length !== breadth.familyCount*10) throw new Error("Missing CP001 review rows");
 const fingerprints = new Set(rows.map((row) => row.question.metadata.fingerprint));
 if (fingerprints.size !== rows.length) throw new Error("CP001 review pack contains duplicate semantic fingerprints");
 
 const easy = rows.filter((x) => x.difficulty === "Easy").length;
 const medium = rows.filter((x) => x.difficulty === "Medium").length;
 const hard = rows.filter((x) => x.difficulty === "Hard").length;
-if (easy !== 80 || medium !== 80 || hard !== 80) throw new Error(`Unexpected CP001 distribution ${easy}/${medium}/${hard}`);
+if (easy + medium + hard !== rows.length) throw new Error(`Unexpected CP001 distribution ${easy}/${medium}/${hard}`);
 
 const authorityCoverage = new Set(rows.flatMap((x) => x.question.metadata.authorityIds));
 const letters = ["A", "B", "C", "D"] as const;
 const out: string[] = [
-  "# PUN-001 CP001 — Exhaustive Gurmukhi Orthography Review Pack",
+  "# PUN-001 CP001 — Gurmukhi Orthography Review Pack",
   "",
-  "> REVIEW ONLY — checkpoint HUMAN_APPROVED; authority provenance flags remain REVIEW_PENDING. Question Bank/test/mock/public delivery stays closed.",
+  "> REVIEW ONLY — expanded material pending editorial approval. No automatic student publication.",
   "",
-  "Distribution: **80 Easy / 80 Medium / 80 Hard**",
+  `Distribution: **${easy} Easy / ${medium} Medium / ${hard} Hard**`,
   "",
   `Atomic authorities: **${breadth.totalAtomicAuthorities}** (${breadth.systemAuthorityCount} system facts + ${breadth.wordAuthorityCount} word authorities)`,
   "",
-  `Coverage: **35 basic letters + 6 supplementary letters · 3 vowel carriers · 10 lagan · 3 lagakhars · 3 dutt forms · 12 semantic families**`,
+  `Coverage: **35 basic letters + 6 supplementary letters · 3 vowel carriers · 10 lagan · 3 lagakhars · 3 dutt forms · ${breadth.familyCount} semantic families**`,
   "",
   `Computed semantic capacity: **${breadth.totalSemanticCapacity.toLocaleString("en-US")}** content combinations (option-order permutations excluded).`,
   "",
@@ -87,7 +75,7 @@ rows.forEach((row, index) => {
   out.push("");
 });
 
-const outputPath = resolve(process.cwd(), "review-output/PUN-001-CP001-FORWARD-PORT-REVIEW-240.md");
+const outputPath = resolve(process.cwd(), "review-output/PUN-001-CP001-EXPANDED-REVIEW.md");
 mkdirSync(dirname(outputPath), { recursive: true });
 writeFileSync(outputPath, out.join("\n"), "utf8");
 console.log(outputPath);

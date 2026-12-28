@@ -5,7 +5,7 @@ import type {
   PunjabiDifficulty,
   PunjabiGeneratedQuestion,
 } from "../../punjabi-v1/core/types";
-import { CP001_FAMILIES, CP001_ADDED_CAPACITY, getCP001BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP001";
+import { CP001_FAMILIES, CP001_ADDED_CAPACITY, CP001_ADDED_WORDS, getCP001BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP001";
 import { CP002_FAMILIES, balancedDiagnosisSeed } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP002";
 import { CP003_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP003";
 import { CP004_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP004";
@@ -284,7 +284,7 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
     chapterFreezeStatus: "CP001_023_EDITORIAL_REVIEW_PENDING",
     cpTitles,
     pendingEditorialCheckpoints: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
-    atomicAuthorityCount: FIXED_AUTHORITIES + idioms.totalAtomicAuthorities + proverbs.totalAtomicAuthorities
+    atomicAuthorityCount: FIXED_AUTHORITIES + CP001_ADDED_WORDS + idioms.totalAtomicAuthorities + proverbs.totalAtomicAuthorities
       + reading.totalAtomicAuthorities
       + CP015_AUTHORITY_COUNT + CP016_AUTHORITY_COUNT + CP017_AUTHORITY_COUNT + CP018_AUTHORITY_COUNT + extraCapacity + addedSources,
     questionFamilyCount: cpDefinitions.reduce((n, cp) => n + cp.families.length, 0),
@@ -392,8 +392,35 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       }
       let question = family.generate(generationSeed, difficulty);
       const selector = cp.cpId + "-" + family.familyId;
-      const limit = cp.cpId === "PUN-001-CP001" ? cp001Capacity[family.familyId] : batchLimits.get(selector);
-      if (finiteSelectors.has(selector) || (!selection.familyId && cp.cpId==="PUN-001-CP018")) {
+      const limit = batchLimits.get(selector);
+      if (cp.cpId === "PUN-001-CP001") {
+        // A different set of choices does not make a repeated prompt fresh.
+        const eligible = selection.familyId ? [family] : cp.families.filter(f =>
+          f.targetDifficulties.includes(difficulty));
+        const offset = eligible.indexOf(family);
+        const firstSeed = generationSeed;
+        let found = false;
+        for (let k = 0; k < eligible.length && !found; k++) {
+          family = at(eligible,offset+k);
+          const capacity = cp001Capacity[family.familyId]!;
+          const attempts = Math.min(capacity, batchKeys.size + (used?.size ?? 0) + 1);
+          for (let step = 0; step < attempts; step++) {
+            generationSeed = firstSeed + step;
+            if (step || k) question = family.generate(generationSeed,difficulty);
+            const stem = question.stem.normalize("NFC").trim();
+            if (batchKeys.has(stem)) continue;
+            const key = punKey(stem,question.options);
+            if (used?.has(key)) continue;
+            batchKeys.add(stem);
+            used?.add(key);
+            found = true;
+            break;
+          }
+        }
+        if (!found) throw Object.assign(new Error(
+          `No unused ${difficulty} questions remain for ${selection.familyId ?? cp.cpId}. Reduce the count or change the selection.`),
+          { statusCode: 409 });
+      } else if (finiteSelectors.has(selector) || (!selection.familyId && cp.cpId==="PUN-001-CP018")) {
         // Scan every permitted question before reporting exhaustion. Keep CP and difficulty fixed.
         const eligible = selection.familyId ? [family] : cp.families.filter(f =>
           f.targetDifficulties.includes(difficulty));

@@ -26,6 +26,7 @@ import { CP016_FAMILIES } from "./packages/PUN-001/checkpoints/CP016";
 import { CP017_FAMILIES } from "./packages/PUN-001/checkpoints/CP017";
 import { CP018_FAMILIES } from "./packages/PUN-001/checkpoints/CP018";
 import { CP001_WORD_AUTHORITIES } from "./packages/PUN-001/checkpoints/CP001/CP001-word-corpus";
+import { practiceWords } from "./packages/PUN-001/checkpoints/CP001/practice-words";
 import { CP002_ACTIVE_AUTHORITIES } from "./packages/PUN-001/checkpoints/CP002/CP002-authority-pool";
 
 import { supplements } from "./packages/PUN-001/checkpoints/supplement";
@@ -101,12 +102,17 @@ for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
    }
  }
 }
-assert.equal(report.checkedFamilies,264,"All 264 PUN-001 families must be scanned");
+assert.equal(report.checkedFamilies,285,"All 285 PUN-001 families must be scanned");
 for(const a of CP001_WORD_AUTHORITIES) {
  report.checkedCp001Words++;
  if(a.kind!=="LAGA" || a.targetNamePa!=="ਮੁਕਤਾ")
   assert(a.word.includes(a.targetSymbol)||a.word.startsWith("ਆ")||a.word.startsWith("ਇ")||a.word.startsWith("ਈ")||a.word.startsWith("ਉ")||a.word.startsWith("ਊ")||a.word.startsWith("ਏ")||a.word.startsWith("ਐ")||a.word.startsWith("ਓ")||a.word.startsWith("ਔ"),`${a.id}: expected orthographic mark not found`);
 }
+for(const a of practiceWords) {
+  screen("CP001",a.id,0,"practice-word",a.word);
+  report.checkedCp001Words++;
+}
+assert.equal(report.checkedCp001Words,588);
 for(const a of CP002_ACTIVE_AUTHORITIES) {
  report.checkedCp002CanonicalWords++;
  assert(!a.incorrect.includes(a.correct as never),`${a.id}: correct answer also marked incorrect`);
