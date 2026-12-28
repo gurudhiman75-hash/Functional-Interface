@@ -1,3 +1,4 @@
+import { addedFamilies } from "../expansion";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import type { PunjabiDifficulty, PunjabiGeneratedQuestion } from "../../../../core/types";
@@ -21,8 +22,10 @@ const add = (familyId: string, difficulty: PunjabiDifficulty, count: number) => 
   for (const seed of spreadSeeds(count, capacity)) rows.push({ difficulty, question: f.generate(seed, difficulty) });
 };
 
-add("F01", "Easy", 38);
-add("F02", "Easy", 38);
+add("F01", "Easy", 32);
+add("F02", "Easy", 32);
+const practice = addedFamilies("CP003").find(f => f.familyId === "F13")!;
+for (let seed = 1; seed <= 12; seed++) rows.push({ difficulty: "Easy", question: practice.generate(seed, "Easy") });
 add("F03", "Easy", 4);
 
 add("F04", "Medium", 16);
@@ -47,15 +50,15 @@ const authorityCoverage = new Set(rows.flatMap((x) => x.question.metadata.author
 
 const letters = ["A", "B", "C", "D"] as const;
 const out: string[] = [
-  "# PUN-001 CP003 — Exhaustive Noun & Pronoun Review Pack",
+  "# PUN-001 CP003 — Sampled Noun & Pronoun Review Pack",
   "",
   "> REVIEW ONLY — checkpoint HUMAN_APPROVED; authority provenance flags remain REVIEW_PENDING. Question Bank/test/mock/public delivery stays closed.",
   "",
   "Distribution: **80 Easy / 80 Medium / 80 Hard**",
   "",
-  `Atomic authorities: **${breadth.totalAtomicAuthorities}** = ${breadth.nounAuthorityCount} noun + ${breadth.pronounContextAuthorityCount} contextual pronoun + ${breadth.pronounInflectionAuthorityCount} pronoun-inflection relations`,
+  `Core authorities: **${breadth.totalAtomicAuthorities}** = ${breadth.nounAuthorityCount} noun + ${breadth.pronounContextAuthorityCount} contextual pronoun + ${breadth.pronounInflectionAuthorityCount} pronoun-inflection relations`,
   "",
-  `Taxonomy: **${breadth.nounCategoryCount} noun classes · ${breadth.pronounCategoryCount} pronoun classes · ${breadth.familyCount} semantic families**`,
+  `Taxonomy: **${breadth.nounCategoryCount} noun classes · ${breadth.pronounCategoryCount} pronoun classes · ${breadth.familyCount} core families plus F13 practice**`,
   "",
   `Computed semantic capacity: **${breadth.totalSemanticCapacity.toLocaleString("en-US")}** content combinations (option-order permutations excluded).`,
   "",

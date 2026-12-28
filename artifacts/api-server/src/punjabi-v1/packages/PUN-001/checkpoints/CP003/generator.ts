@@ -40,7 +40,7 @@ function assemble(input: { seed: number; difficulty: PunjabiDifficulty; familyId
   const selected = rng.pickDistinct(distractors, 3);
   const options = rng.shuffle([correct, ...selected]);
   const fingerprint = `CP003-${semanticHash([input.familyId, input.subtype, input.difficulty, norm(input.stem), correct, [...selected].sort().join("|"), [...input.authorityIds].sort().join(",")])}`;
-  return { id: `PUN-001-CP003-${input.familyId}-${fingerprint}`, stem: norm(input.stem), options, correctIndex: options.indexOf(correct), explanation: norm(input.explanation), difficulty: input.difficulty, metadata: { engine: "punjabi-v1", packageId: "PUN-001", cpId: "PUN-001-CP003", familyId: input.familyId, subtype: input.subtype, difficulty: input.difficulty, language: "pa-Guru", seed: input.seed, authorityIds: input.authorityIds, generatorRevision: "2.2.0-forward-port", fingerprint, lifecycle: "REVIEW_ONLY" } };
+  return { id: `PUN-001-CP003-${input.familyId}-${fingerprint}`, stem: norm(input.stem), options, correctIndex: options.indexOf(correct), explanation: norm(input.explanation), difficulty: input.difficulty, metadata: { engine: "punjabi-v1", packageId: "PUN-001", cpId: "PUN-001-CP003", familyId: input.familyId, subtype: input.subtype, difficulty: input.difficulty, language: "pa-Guru", seed: input.seed, authorityIds: input.authorityIds, generatorRevision: "2.3.0-context", fingerprint, lifecycle: "REVIEW_ONLY" } };
 }
 
 const NOUN_CATEGORIES = Object.keys(CP003_NOUN_CATEGORY_NAMES) as CP003NounCategory[];
@@ -56,6 +56,25 @@ const INFLECTIONS = CP003_PRONOUN_PARADIGMS.flatMap((p) => RELATIONS.map((r) => 
 const REVERSE_INFLECTIONS = CP003_PRONOUN_PARADIGMS.flatMap((p) => NON_KARTA_RELATIONS.map((r) => ({ id: `${p.id}-${r}`, paradigm: p, relation: r, relationNamePa: CP003_PRONOUN_RELATION_NAMES[r], form: p.forms[r] })));
 
 const nounExamples: Readonly<Record<string, string>> = {
+  "ਜਥਾ": "ਸ਼ਰਧਾਲੂਆਂ ਦਾ ਜਥਾ ਰਵਾਨਾ ਹੋਇਆ।",
+  "ਲੜੀ": "ਮੰਚ ਉੱਤੇ ਦੀਵਿਆਂ ਦੀ ਲੜੀ ਜਗਮਗਾ ਰਹੀ ਸੀ।",
+  "ਕਤਾਰ": "ਟਿਕਟ ਲੈਣ ਵਾਲਿਆਂ ਦੀ ਲੰਮੀ ਕਤਾਰ ਲੱਗੀ ਸੀ।",
+  "ਵਰਗ": "ਮਜ਼ਦੂਰ ਵਰਗ ਨੇ ਆਪਣੀਆਂ ਮੰਗਾਂ ਰੱਖੀਆਂ।",
+  "ਟੁਕੜੀ": "ਫ਼ੌਜ ਦੀ ਇੱਕ ਟੁਕੜੀ ਸਰਹੱਦ ਵੱਲ ਰਵਾਨਾ ਹੋਈ।",
+  "ਦਲ": "ਬਚਾਅ ਦਲ ਨੇ ਤਿੰਨ ਯਾਤਰੀਆਂ ਨੂੰ ਬਚਾਇਆ।",
+  "ਸੰਗਤ": "ਗੁਰਦੁਆਰੇ ਵਿੱਚ ਸੰਗਤ ਜੁੜੀ ਸੀ।",
+  "ਜਮਾਤ": "ਸਾਰੀ ਜਮਾਤ ਨੇ ਰਲ ਕੇ ਗੀਤ ਗਾਇਆ।",
+  "ਗੁੱਛਾ": "ਵੇਲ ਨਾਲ ਅੰਗੂਰਾਂ ਦਾ ਗੁੱਛਾ ਲਟਕ ਰਿਹਾ ਸੀ।",
+  "ਢੇਰ": "ਵਿਹੜੇ ਵਿੱਚ ਸੁੱਕੇ ਪੱਤਿਆਂ ਦਾ ਢੇਰ ਸੀ।",
+  "ਗੱਠਰ": "ਕਿਸਾਨ ਨੇ ਲੱਕੜਾਂ ਦਾ ਗੱਠਰ ਬੰਨ੍ਹਿਆ।",
+  "ਕਾਫ਼ਲਾ": "ਊਠਾਂ ਦਾ ਕਾਫ਼ਲਾ ਮਾਰੂਥਲ ਵਿੱਚੋਂ ਲੰਘਿਆ।",
+  "ਪਾਰਾ": "ਪੁਰਾਣੇ ਥਰਮਾਮੀਟਰ ਵਿੱਚ ਪਾਰਾ ਸੀ।",
+  "ਚਾਹ": "ਕੇਤਲੀ ਵਿੱਚ ਚਾਹ ਉਬਲ ਰਹੀ ਹੈ।",
+  "ਚਾਂਦੀ": "ਸੁਨਿਆਰੇ ਨੇ ਗਹਿਣੇ ਬਣਾਉਣ ਲਈ ਚਾਂਦੀ ਖ਼ਰੀਦੀ।",
+  "ਸ਼ਕਤੀ": "ਏਕਤਾ ਵਿੱਚ ਬਹੁਤ ਸ਼ਕਤੀ ਹੁੰਦੀ ਹੈ।",
+  "ਮਿਠਾਸ": "ਉਸ ਦੀ ਆਵਾਜ਼ ਵਿੱਚ ਮਿਠਾਸ ਹੈ।",
+  "ਸਰਦੀ": "ਮੈਨੂੰ ਬਹੁਤ ਸਰਦੀ ਲੱਗ ਰਹੀ ਹੈ।",
+  "ਗਰਮੀ": "ਦੁਪਹਿਰ ਵੇਲੇ ਗਰਮੀ ਵਧ ਗਈ।",
   "ਪੰਜਾਬ": "ਸਤਲੁਜ ਪੰਜਾਬ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ।", "ਭਾਰਤ": "ਭਾਰਤ ਦੀ ਰਾਜਧਾਨੀ ਨਵੀਂ ਦਿੱਲੀ ਹੈ।",
   "ਚੰਡੀਗੜ੍ਹ": "ਸਾਡੀ ਬੱਸ ਚੰਡੀਗੜ੍ਹ ਪਹੁੰਚ ਗਈ।", "ਰਾਵੀ": "ਰਾਵੀ ਦੇ ਕੰਢੇ ਇੱਕ ਪਿੰਡ ਹੈ।",
   "ਮੁੰਡਾ": "ਇੱਕ ਮੁੰਡਾ ਮੈਦਾਨ ਵਿੱਚ ਦੌੜ ਰਿਹਾ ਸੀ।", "ਕਿਸਾਨ": "ਕਿਸਾਨ ਖੇਤ ਵਿੱਚ ਕਣਕ ਬੀਜ ਰਿਹਾ ਸੀ।",
@@ -68,8 +87,8 @@ const nounExamples: Readonly<Record<string, string>> = {
   "ਡਰ": "ਬੱਚੇ ਦਾ ਡਰ ਦੂਰ ਹੋ ਗਿਆ।", "ਇਮਾਨਦਾਰੀ": "ਲੋਕ ਉਸ ਦੀ ਇਮਾਨਦਾਰੀ ਦੀ ਕਦਰ ਕਰਦੇ ਹਨ।",
 };
 const nounReason = {
-  NIJJ: "ਕਿਸੇ ਖ਼ਾਸ ਵਿਅਕਤੀ, ਥਾਂ ਜਾਂ ਸੰਸਥਾ ਦਾ ਨਾਂ ਹੈ",
-  JATI: "ਆਪਣੀ ਕਿਸਮ ਦੇ ਕਿਸੇ ਵੀ ਜੀਵ ਜਾਂ ਚੀਜ਼ ਲਈ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ",
+  NIJJ: "ਕਿਸੇ ਖ਼ਾਸ ਵਿਅਕਤੀ, ਥਾਂ, ਸੰਸਥਾ ਜਾਂ ਚੀਜ਼ ਦਾ ਨਾਂ ਹੈ",
+  JATI: "ਆਪਣੀ ਕਿਸਮ ਦੇ ਕਿਸੇ ਵੀ ਜੀਵ, ਥਾਂ ਜਾਂ ਚੀਜ਼ ਲਈ ਵਰਤਿਆ ਜਾ ਸਕਦਾ ਹੈ",
   IKATH: "ਕਈ ਜੀਵਾਂ ਜਾਂ ਚੀਜ਼ਾਂ ਦੇ ਸਮੂਹ ਦਾ ਨਾਂ ਹੈ",
   VASTU: "ਕਿਸੇ ਪਦਾਰਥ ਦਾ ਨਾਂ ਹੈ",
   BHAV: "ਕਿਸੇ ਭਾਵ, ਗੁਣ ਜਾਂ ਅਵਸਥਾ ਦਾ ਨਾਂ ਹੈ",
@@ -134,7 +153,7 @@ export function generateCP003F03(seed: number, difficulty: PunjabiDifficulty): P
   if (difficulty !== "Easy") throw new Error("CP003 F03 supports Easy only");
   const t = PERSON_NUMBER_PARADIGMS[ordinal(seed, PERSON_NUMBER_PARADIGMS.length)]!;
   const correct = `${t.personPa} — ${t.numberPa}`;
-  return assemble({ seed, difficulty, familyId: "F03", subtype: "PRONOUN_PERSON_NUMBER", stem: `ਪੜਨਾਂਵ ‘${t.labelPa}’ ਦਾ ਪੁਰਖ ਅਤੇ ਵਚਨ ਚੁਣੋ।`, correctAnswer: correct, distractors: PERSON_NUMBER_PARADIGMS.map((x) => `${x.personPa} — ${x.numberPa}`).filter((x) => x !== correct), explanation: `‘${t.labelPa}’ ${t.id === "PAR-01" || t.id === "PAR-02" ? "ਬੋਲਣ ਵਾਲੇ" : "ਸੁਣਨ ਵਾਲੇ"} ਲਈ ਵਰਤਿਆ ਗਿਆ ਹੈ। ਇਸ ਦਾ ਪੁਰਖ ਤੇ ਵਚਨ ਹਨ — ${correct}।`, authorityIds: [t.id] });
+  return assemble({ seed, difficulty, familyId: "F03", subtype: "PRONOUN_PERSON_NUMBER", stem: `${t.id === 'PAR-04' ? '“ਤੁਸੀਂ ਸਾਰੇ ਇੱਥੇ ਬੈਠੋ।” ਇਸ ਵਾਕ ਵਿੱਚ ' : ''}ਪੜਨਾਂਵ ‘${t.labelPa}’ ਦਾ ਪੁਰਖ ਅਤੇ ਵਚਨ ਚੁਣੋ।`, correctAnswer: correct, distractors: PERSON_NUMBER_PARADIGMS.map((x) => `${x.personPa} — ${x.numberPa}`).filter((x) => x !== correct), explanation: `‘${t.labelPa}’ ${t.id === "PAR-01" || t.id === "PAR-02" ? "ਬੋਲਣ ਵਾਲੇ" : "ਸੁਣਨ ਵਾਲੇ"} ਲਈ ਵਰਤਿਆ ਗਿਆ ਹੈ। ${t.id === "PAR-04" ? "‘ਸਾਰੇ’ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਗੱਲ ਕਈ ਜਣਿਆਂ ਨਾਲ ਹੋ ਰਹੀ ਹੈ। " : ""}ਇਸ ਲਈ ਸਹੀ ਉੱਤਰ ਹੈ ${correct}।`, authorityIds: [t.id] });
 }
 export function generateCP003F04(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
   if (difficulty !== "Medium") throw new Error("CP003 F04 supports Medium only");
@@ -154,7 +173,7 @@ export function generateCP003F06(seed: number, difficulty: PunjabiDifficulty): P
   if (difficulty !== "Medium") throw new Error("CP003 F06 supports Medium only");
   const t = CP003_PRONOUN_CONTEXTS[ordinal(seed, 60)]!;
   const distractors = PRONOUN_CATEGORIES.filter((x) => x !== t.category).map((c, i) => pronounsByCategory.get(c)![ordinal(seed + i * 7, 10)]!).map(marked);
-  return assemble({ seed, difficulty, familyId: "F06", subtype: "PRONOUN_CATEGORY_SENTENCE_SELECTION", stem: `ਹੇਠਾਂ ਦਿੱਤੇ ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ ਹਵਾਲਾ ਚਿੰਨ੍ਹਾਂ ਵਿੱਚ ਦਿੱਤਾ ਸ਼ਬਦ ${t.categoryNamePa} ਹੈ?`, correctAnswer: marked(t), distractors, explanation: pronounNote(t), authorityIds: [t.id] });
+  return assemble({ seed, difficulty, familyId: "F06", subtype: "PRONOUN_CATEGORY_SENTENCE_SELECTION", stem: `ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ ਉਧਰਣ ਚਿੰਨ੍ਹਾਂ ਵਿਚਲਾ ਹਿੱਸਾ ${t.categoryNamePa} ਹੈ?`, correctAnswer: marked(t), distractors, explanation: pronounNote(t), authorityIds: [t.id] });
 }
 export function generateCP003F07(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
   if (difficulty !== "Medium") throw new Error("CP003 F07 supports Medium only");
@@ -174,8 +193,15 @@ export function generateCP003F09(seed: number, difficulty: PunjabiDifficulty): P
   const pairCount = choose(45, 2); const rank = ordinal(seed, 5 * pairCount); const category = NOUN_CATEGORIES[Math.floor(rank / pairCount)]!;
   const pair = combinationAt(nounsByCategory.get(category)!, 2, rank % pairCount); const others = NOUN_CATEGORIES.filter((x) => x !== category);
   const pick = (c: CP003NounCategory, offset: number) => nounsByCategory.get(c)![ordinal(seed + offset, 45)]!.word;
-  const distractors = [`${pick(others[0]!, 3)} — ${pick(others[1]!, 9)}`, `${pair[0]!.word} — ${pick(others[2]!, 15)}`, `${pick(others[3]!, 21)} — ${pair[1]!.word}`];
+  const distractors = [`${pick(others[0]!, 3)} — ${pick(others[1]!, 9)}`, `${pair[0]!.word} — ${pick(others[1]!, 9)}`, `${pick(others[0]!, 3)} — ${pair[1]!.word}`];
   return assemble({ seed, difficulty, familyId: "F09", subtype: "NOUN_SAME_CATEGORY_PAIR", stem: `ਕਿਹੜੇ ਜੋੜੇ ਦੇ ਦੋਵੇਂ ਸ਼ਬਦ ${CP003_NOUN_CATEGORY_NAMES[category]} ਹਨ?`, correctAnswer: `${pair[0]!.word} — ${pair[1]!.word}`, distractors, explanation: `‘${pair[0]!.word}’ ਅਤੇ ‘${pair[1]!.word}’ ਦੋਵੇਂ ${CP003_NOUN_CATEGORY_NAMES[category]} ਹਨ। ਇਹਨਾਂ ਵਿੱਚੋਂ ਹਰ ਸ਼ਬਦ ${nounReason[category]}।`, authorityIds: pair.map((x) => x.id) });
+}
+// Each half appears twice, so knowing only one classification leaves two choices.
+function pairedChoices(a: string, b: string, left: string[], right: string[], seed: number) {
+  const rng = createRng("CP003:pair:" + seed);
+  const x = rng.pickOne(left.filter(v => v !== a && v !== b));
+  const y = rng.pickOne(right.filter(v => v !== a && v !== b && v !== x));
+  return [a, x].flatMap(l => [b, y].map(r => l + " — " + r));
 }
 export function generateCP003F10(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
   if (difficulty !== "Hard") throw new Error("CP003 F10 supports Hard only");
@@ -183,14 +209,14 @@ export function generateCP003F10(seed: number, difficulty: PunjabiDifficulty): P
   const left = pronounsByCategory.get(cats[0]!)![Math.floor(local / 10)]!; const right = pronounsByCategory.get(cats[1]!)![local % 10]!;
   const [first, second] = createRng(`CP003:F10:ORDER:${seed}`).shuffle([left, right]) as [Context, Context];
   const correct = `${first.categoryNamePa} — ${second.categoryNamePa}`;
-  const labels = PRONOUN_CATEGORIES.flatMap((a) => PRONOUN_CATEGORIES.filter((b) => b !== a).map((b) => `${CP003_PRONOUN_CATEGORY_NAMES[a]} — ${CP003_PRONOUN_CATEGORY_NAMES[b]}`));
+  const labels = pairedChoices(first.categoryNamePa, second.categoryNamePa, PRONOUN_CATEGORY_LABELS, PRONOUN_CATEGORY_LABELS, seed);
   return assemble({ seed, difficulty, familyId: "F10", subtype: "TWO_SENTENCE_PRONOUN_CLASSIFICATION", stem: `ਹੇਠ ਲਿਖੇ ਵਾਕ ਪੜ੍ਹੋ:\n1. ${marked(first)}\n2. ${marked(second)}\nਹਵਾਲਾ ਚਿੰਨ੍ਹਾਂ ਵਿੱਚ ਦਿੱਤੇ ਪੜਨਾਂਵਾਂ ਦੀਆਂ ਕਿਸਮਾਂ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।`, correctAnswer: correct, distractors: labels.filter((x) => x !== correct), explanation: `ਪਹਿਲਾ ਵਾਕ — ${pronounNote(first)}\nਦੂਜਾ ਵਾਕ — ${pronounNote(second)}`, authorityIds: [first.id, second.id] });
 }
 export function generateCP003F11(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
   if (difficulty !== "Hard") throw new Error("CP003 F11 supports Hard only");
   const rank = ordinal(seed, 225 * 60); const noun = CP003_NOUN_AUTHORITIES[Math.floor(rank / 60)]!; const pronoun = CP003_PRONOUN_CONTEXTS[rank % 60]!;
   const correct = `${noun.categoryNamePa} — ${pronoun.categoryNamePa}`;
-  const labels = NOUN_CATEGORIES.flatMap((n) => PRONOUN_CATEGORIES.map((p) => `${CP003_NOUN_CATEGORY_NAMES[n]} — ${CP003_PRONOUN_CATEGORY_NAMES[p]}`));
+  const labels = pairedChoices(noun.categoryNamePa, pronoun.categoryNamePa, NOUN_CATEGORY_LABELS, PRONOUN_CATEGORY_LABELS, seed);
   return assemble({ seed, difficulty, familyId: "F11", subtype: "MIXED_NOUN_PRONOUN_CLASSIFICATION", stem: `ਨਾਂਵ ‘${noun.word}’ ਅਤੇ ਵਾਕ “${pronoun.sentence}” ਵਿੱਚ ਆਏ ਪੜਨਾਂਵ ‘${pronoun.target}’ ਦੀ ਕਿਸਮ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।`, correctAnswer: correct, distractors: labels.filter((x) => x !== correct), explanation: `${nounNote(noun)}\n${pronounNote(pronoun)}`, authorityIds: [noun.id, pronoun.id] });
 }
 export function generateCP003F12(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {

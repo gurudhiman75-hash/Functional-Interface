@@ -3,6 +3,25 @@ import { createHash } from "node:crypto";
 // Generic matching prompts can have different sets of pairs. Ignore option order.
 export function punKey(stem: unknown, options: unknown, providerId?: unknown, correctIndex?: unknown): string {
   const clean = (v: unknown) => String(v).normalize("NFC").trim().replace(/\s+/gu, " ");
+  const cp3 = /^PUN-001-CP003-(F\d{2})(?:-|$)/.exec(String(providerId))?.[1];
+  if (cp3) {
+    // Match the task even when the generator draws new distractors or changes order.
+    const prompt = clean(stem);
+    const answer = Array.isArray(options) ? clean(options[Number(correctIndex)] ?? "") : "";
+    let task: string | string[] = prompt;
+    if (cp3 === "F01") task = prompt.match(/‘([^’]+)’ ਕਿਸ ਕਿਸਮ/u)?.[1] ?? prompt;
+    if (["F04", "F06", "F09"].includes(cp3)) task = answer || prompt;
+    if (cp3 === "F05" && Array.isArray(options)) task = options.map(clean).sort();
+    if (cp3 === "F10") {
+      const sentences = String(stem).split("\n").filter(line => /^[12]\. /.test(line));
+      if (sentences.length === 2) task = sentences.map(line => clean(line.slice(3))).sort();
+    }
+    if (cp3 === "F12") {
+      const nouns = prompt.match(/‘[^’]+’/gu);
+      if (nouns?.length === 3) task = nouns.sort();
+    }
+    return createHash("sha256").update(JSON.stringify(["CP003", cp3, task])).digest("base64url");
+  }
   const family = /^PUN-001-CP001-(F\d{2})(?:-|$)/.exec(String(providerId))?.[1];
   if (family) {
     // Reordering the supplied letters or words doesn't change an ordering task.
