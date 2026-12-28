@@ -1,0 +1,3283 @@
+[
+  {
+    "id": 101,
+    "ql": 14,
+    "difficulty": "Easy",
+    "sources": [
+      "reg",
+      "pu"
+    ],
+    "aliases": [
+      "001"
+    ],
+    "en": {
+      "stem": "Which three regions does the Punjab government list in its state profile?",
+      "options": [
+        "Majha, Kandi and Malwa",
+        "Majha, Doaba and Malwa",
+        "Doaba, Puadh and Kandi",
+        "Majha, Doaba and Puadh"
+      ],
+      "explanation": "The state profile lists Majha, Doaba and Malwa. The Greater Mohali Regional Plan also distinguishes Puadh."
+    },
+    "hi": {
+      "stem": "पंजाब सरकार ने राज्य के परिचय में किन तीन क्षेत्रों का उल्लेख किया है?",
+      "options": [
+        "माझा, कंडी और मालवा",
+        "माझा, दोआबा और मालवा",
+        "दोआबा, पुआध और कंडी",
+        "माझा, दोआबा और पुआध"
+      ],
+      "explanation": "राज्य के परिचय में माझा, दोआबा और मालवा हैं। ग्रेटर मोहाली क्षेत्रीय योजना में पुआध को भी अलग क्षेत्र माना गया है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਸਰਕਾਰ ਨੇ ਰਾਜ ਦੀ ਜਾਣ-ਪਛਾਣ ਵਿੱਚ ਕਿਹੜੇ ਤਿੰਨ ਖੇਤਰਾਂ ਦਾ ਜ਼ਿਕਰ ਕੀਤਾ ਹੈ?",
+      "options": [
+        "ਮਾਝਾ, ਕੰਢੀ ਤੇ ਮਾਲਵਾ",
+        "ਮਾਝਾ, ਦੁਆਬਾ ਤੇ ਮਾਲਵਾ",
+        "ਦੁਆਬਾ, ਪੁਆਧ ਤੇ ਕੰਢੀ",
+        "ਮਾਝਾ, ਦੁਆਬਾ ਤੇ ਪੁਆਧ"
+      ],
+      "explanation": "ਰਾਜ ਦੀ ਜਾਣ-ਪਛਾਣ ਵਿੱਚ ਮਾਝਾ, ਦੁਆਬਾ ਤੇ ਮਾਲਵਾ ਹਨ। ਗ੍ਰੇਟਰ ਮੁਹਾਲੀ ਖੇਤਰੀ ਯੋਜਨਾ ਵਿੱਚ ਪੁਆਧ ਨੂੰ ਵੀ ਵੱਖਰਾ ਖੇਤਰ ਮੰਨਿਆ ਗਿਆ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 102,
+    "ql": 14,
+    "difficulty": "Medium",
+    "sources": [
+      "reg",
+      "pu"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which fourth region does the Greater Mohali Regional Plan list alongside Majha, Doaba and Malwa?",
+      "options": [
+        "Bari Doab",
+        "Kandi",
+        "Puadh",
+        "Bet"
+      ],
+      "explanation": "The plan recognises Puadh separately. This explains why some descriptions give four regions while the state profile gives three."
+    },
+    "hi": {
+      "stem": "ग्रेटर मोहाली क्षेत्रीय योजना में माझा, दोआबा और मालवा के साथ कौन-सा चौथा क्षेत्र है?",
+      "options": [
+        "बारी दोआब",
+        "कंडी",
+        "पुआध",
+        "बेट"
+      ],
+      "explanation": "योजना में पुआध को अलग गिना गया है। इसलिए इसमें राज्य के परिचय में दिए गए तीन की जगह चार क्षेत्र हैं।"
+    },
+    "pa": {
+      "stem": "ਗ੍ਰੇਟਰ ਮੁਹਾਲੀ ਖੇਤਰੀ ਯੋਜਨਾ ਵਿੱਚ ਮਾਝੇ, ਦੁਆਬੇ ਤੇ ਮਾਲਵੇ ਨਾਲ ਕਿਹੜਾ ਚੌਥਾ ਖੇਤਰ ਦਿੱਤਾ ਹੈ?",
+      "options": [
+        "ਬਾਰੀ ਦੁਆਬ",
+        "ਕੰਢੀ",
+        "ਪੁਆਧ",
+        "ਬੇਟ"
+      ],
+      "explanation": "ਯੋਜਨਾ ਵਿੱਚ ਪੁਆਧ ਨੂੰ ਵੱਖਰਾ ਗਿਣਿਆ ਹੈ। ਇਸੇ ਲਈ ਇਸ ਵਿੱਚ ਰਾਜ ਦੀ ਜਾਣ-ਪਛਾਣ ਦੇ ਤਿੰਨ ਖੇਤਰਾਂ ਦੀ ਥਾਂ ਚਾਰ ਖੇਤਰ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 103,
+    "ql": 14,
+    "difficulty": "Easy",
+    "sources": [
+      "mj"
+    ],
+    "aliases": [
+      "005"
+    ],
+    "en": {
+      "stem": "Of Punjab’s three broad regions, which occupies the largest area?",
+      "options": [
+        "Doaba",
+        "Kandi",
+        "Majha",
+        "Malwa"
+      ],
+      "explanation": "Malwa extends south of the Sutlej and covers more land than either Majha or Doaba."
+    },
+    "hi": {
+      "stem": "पंजाब के तीन प्रमुख क्षेत्रों में क्षेत्रफल की दृष्टि से सबसे बड़ा कौन-सा है?",
+      "options": [
+        "दोआबा",
+        "कंडी",
+        "माझा",
+        "मालवा"
+      ],
+      "explanation": "सतलुज के दक्षिण में फैले मालवा का क्षेत्रफल माझा और दोआबा में से प्रत्येक से अधिक है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਤਿੰਨ ਮੁੱਖ ਖੇਤਰਾਂ ਵਿੱਚੋਂ ਰਕਬੇ ਪੱਖੋਂ ਸਭ ਤੋਂ ਵੱਡਾ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਦੁਆਬਾ",
+        "ਕੰਢੀ",
+        "ਮਾਝਾ",
+        "ਮਾਲਵਾ"
+      ],
+      "explanation": "ਸਤਲੁਜ ਦੇ ਦੱਖਣ ਵੱਲ ਫੈਲੇ ਮਾਲਵੇ ਦਾ ਰਕਬਾ ਮਾਝੇ ਤੇ ਦੁਆਬੇ ਵਿੱਚੋਂ ਹਰੇਕ ਨਾਲੋਂ ਵੱਧ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 104,
+    "ql": 14,
+    "difficulty": "Medium",
+    "sources": [
+      "mj",
+      "do"
+    ],
+    "aliases": [
+      "022"
+    ],
+    "en": {
+      "stem": "Which river would a traveller cross when going directly from Jalandhar in Doaba to Ludhiana in Malwa?",
+      "options": [
+        "Ravi",
+        "Sutlej",
+        "Beas",
+        "Ghaggar"
+      ],
+      "explanation": "The Sutlej marks the southern edge of Doaba. Ludhiana lies across it in Malwa."
+    },
+    "hi": {
+      "stem": "दोआबा के जालंधर से मालवा के लुधियाना जाने के सीधे रास्ते में कौन-सी नदी पार करनी पड़ती है?",
+      "options": [
+        "रावी",
+        "सतलुज",
+        "ब्यास",
+        "घग्गर"
+      ],
+      "explanation": "सतलुज दोआबा की दक्षिणी सीमा बनाती है। इसके पार लुधियाना मालवा में है।"
+    },
+    "pa": {
+      "stem": "ਦੁਆਬੇ ਦੇ ਜਲੰਧਰ ਤੋਂ ਮਾਲਵੇ ਦੇ ਲੁਧਿਆਣੇ ਜਾਣ ਦੇ ਸਿੱਧੇ ਰਸਤੇ ਵਿੱਚ ਕਿਹੜਾ ਦਰਿਆ ਪਾਰ ਕਰਨਾ ਪੈਂਦਾ ਹੈ?",
+      "options": [
+        "ਰਾਵੀ",
+        "ਸਤਲੁਜ",
+        "ਬਿਆਸ",
+        "ਘੱਗਰ"
+      ],
+      "explanation": "ਸਤਲੁਜ ਦੁਆਬੇ ਦੀ ਦੱਖਣੀ ਹੱਦ ਬਣਾਉਂਦਾ ਹੈ। ਇਸ ਦੇ ਪਾਰ ਲੁਧਿਆਣਾ ਮਾਲਵੇ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 105,
+    "ql": 14,
+    "difficulty": "Easy",
+    "sources": [
+      "mj"
+    ],
+    "aliases": [
+      "023"
+    ],
+    "en": {
+      "stem": "Which traditional region of Indian Punjab lies between the Ravi and the Beas?",
+      "options": [
+        "Doaba",
+        "Malwa",
+        "Majha",
+        "Puadh"
+      ],
+      "explanation": "Majha includes Amritsar and Gurdaspur. Across the Beas towards Jalandhar lies Doaba."
+    },
+    "hi": {
+      "stem": "भारतीय पंजाब का कौन-सा पारंपरिक क्षेत्र रावी और ब्यास के बीच है?",
+      "options": [
+        "दोआबा",
+        "मालवा",
+        "माझा",
+        "पुआध"
+      ],
+      "explanation": "अमृतसर और गुरदासपुर माझा में हैं। ब्यास पार कर जालंधर की ओर जाने पर दोआबा आता है।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤੀ ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਰਵਾਇਤੀ ਖੇਤਰ ਰਾਵੀ ਤੇ ਬਿਆਸ ਵਿਚਕਾਰ ਹੈ?",
+      "options": [
+        "ਦੁਆਬਾ",
+        "ਮਾਲਵਾ",
+        "ਮਾਝਾ",
+        "ਪੁਆਧ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਗੁਰਦਾਸਪੁਰ ਮਾਝੇ ਵਿੱਚ ਹਨ। ਬਿਆਸ ਪਾਰ ਕਰ ਕੇ ਜਲੰਧਰ ਵੱਲ ਜਾਈਏ ਤਾਂ ਦੁਆਬਾ ਆਉਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 106,
+    "ql": 14,
+    "difficulty": "Medium",
+    "sources": [
+      "reg",
+      "kb"
+    ],
+    "aliases": [
+      "002"
+    ],
+    "en": {
+      "stem": "Which name describes a foothill belt rather than one of the three regions in Punjab’s state profile?",
+      "options": [
+        "Kandi",
+        "Malwa",
+        "Majha",
+        "Doaba"
+      ],
+      "explanation": "Kandi describes the uneven land along the foothills. The three broad regions are Majha, Doaba and Malwa."
+    },
+    "hi": {
+      "stem": "इनमें से कौन-सा नाम पंजाब के राज्य परिचय में दिए तीन क्षेत्रों से अलग, पहाड़ों की तलहटी की पट्टी को दर्शाता है?",
+      "options": [
+        "कंडी",
+        "मालवा",
+        "माझा",
+        "दोआबा"
+      ],
+      "explanation": "कंडी तलहटी की ऊबड़-खाबड़ भूमि है। राज्य के तीन प्रमुख क्षेत्र माझा, दोआबा और मालवा हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜਾ ਨਾਂ ਪੰਜਾਬ ਦੀ ਜਾਣ-ਪਛਾਣ ਵਿੱਚ ਦਿੱਤੇ ਤਿੰਨ ਖੇਤਰਾਂ ਦੀ ਥਾਂ ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਿਚਲੀ ਪੱਟੀ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਕੰਢੀ",
+        "ਮਾਲਵਾ",
+        "ਮਾਝਾ",
+        "ਦੁਆਬਾ"
+      ],
+      "explanation": "ਕੰਢੀ ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਿਚਲੀ ਉੱਚੀ-ਨੀਵੀਂ ਜ਼ਮੀਨ ਹੈ। ਤਿੰਨ ਮੁੱਖ ਖੇਤਰ ਮਾਝਾ, ਦੁਆਬਾ ਤੇ ਮਾਲਵਾ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 107,
+    "ql": 14,
+    "difficulty": "Hard",
+    "sources": [
+      "mj",
+      "do",
+      "am"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which river separates the Amritsar side of Majha from the Kapurthala side of Doaba?",
+      "options": [
+        "Sutlej",
+        "Chenab",
+        "Ravi",
+        "Beas"
+      ],
+      "explanation": "The Beas flows along the eastern side of Amritsar district. Kapurthala lies across it in Doaba."
+    },
+    "hi": {
+      "stem": "माझा के अमृतसर और दोआबा के कपूरथला के बीच कौन-सी नदी सीमा बनाती है?",
+      "options": [
+        "सतलुज",
+        "चिनाब",
+        "रावी",
+        "ब्यास"
+      ],
+      "explanation": "ब्यास अमृतसर ज़िले के पूर्व में बहती है। इसके पार कपूरथला दोआबा में है।"
+    },
+    "pa": {
+      "stem": "ਮਾਝੇ ਦੇ ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਦੁਆਬੇ ਦੇ ਕਪੂਰਥਲੇ ਵਿਚਕਾਰ ਕਿਹੜਾ ਦਰਿਆ ਹੱਦ ਬਣਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਸਤਲੁਜ",
+        "ਚਨਾਬ",
+        "ਰਾਵੀ",
+        "ਬਿਆਸ"
+      ],
+      "explanation": "ਬਿਆਸ ਅੰਮ੍ਰਿਤਸਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਪੂਰਬ ਵੱਲ ਵਗਦਾ ਹੈ। ਇਸ ਦੇ ਪਾਰ ਕਪੂਰਥਲਾ ਦੁਆਬੇ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 108,
+    "ql": 14,
+    "difficulty": "Hard",
+    "sources": [
+      "mj",
+      "do"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In which order does a traveller pass through Punjab’s regions on the route Amritsar–Jalandhar–Ludhiana?",
+      "options": [
+        "Majha → Malwa → Doaba",
+        "Majha → Doaba → Malwa",
+        "Malwa → Doaba → Majha",
+        "Doaba → Majha → Malwa"
+      ],
+      "explanation": "From Majha the route crosses the Beas into Doaba and then the Sutlej into Malwa."
+    },
+    "hi": {
+      "stem": "अमृतसर से जालंधर होते हुए लुधियाना जाने पर पंजाब के क्षेत्र किस क्रम में आते हैं?",
+      "options": [
+        "माझा → मालवा → दोआबा",
+        "माझा → दोआबा → मालवा",
+        "मालवा → दोआबा → माझा",
+        "दोआबा → माझा → मालवा"
+      ],
+      "explanation": "माझा से ब्यास पार करने पर दोआबा आता है और फिर सतलुज पार करने पर मालवा।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਤੋਂ ਜਲੰਧਰ ਹੁੰਦੇ ਹੋਏ ਲੁਧਿਆਣੇ ਜਾਣ ਵੇਲੇ ਪੰਜਾਬ ਦੇ ਖੇਤਰ ਕਿਸ ਕ੍ਰਮ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
+      "options": [
+        "ਮਾਝਾ → ਮਾਲਵਾ → ਦੁਆਬਾ",
+        "ਮਾਝਾ → ਦੁਆਬਾ → ਮਾਲਵਾ",
+        "ਮਾਲਵਾ → ਦੁਆਬਾ → ਮਾਝਾ",
+        "ਦੁਆਬਾ → ਮਾਝਾ → ਮਾਲਵਾ"
+      ],
+      "explanation": "ਮਾਝੇ ਤੋਂ ਬਿਆਸ ਪਾਰ ਕਰ ਕੇ ਦੁਆਬਾ ਆਉਂਦਾ ਹੈ ਤੇ ਫਿਰ ਸਤਲੁਜ ਪਾਰ ਕਰ ਕੇ ਮਾਲਵਾ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 109,
+    "ql": 14,
+    "difficulty": "Hard",
+    "sources": [
+      "hs",
+      "kb"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "I. Hoshiarpur district lies in Doaba.\nII. Parts of Hoshiarpur also lie in the Kandi belt.\nWhich statements are correct?",
+      "options": [
+        "I only",
+        "II only",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "explanation": "Doaba describes the location between two rivers. Kandi describes the foothill terrain, so the two areas can overlap."
+    },
+    "hi": {
+      "stem": "I. होशियारपुर ज़िला दोआबा में है।\nII. होशियारपुर के कुछ हिस्से कंडी पट्टी में भी हैं।\nकौन-से कथन सही हैं?",
+      "options": [
+        "केवल I",
+        "केवल II",
+        "I और II दोनों",
+        "न I, न II"
+      ],
+      "explanation": "दोआबा दो नदियों के बीच का क्षेत्र है और कंडी तलहटी की भूमि है। एक ही जगह दोनों में हो सकती है।"
+    },
+    "pa": {
+      "stem": "I. ਹੁਸ਼ਿਆਰਪੁਰ ਜ਼ਿਲ੍ਹਾ ਦੁਆਬੇ ਵਿੱਚ ਹੈ।\nII. ਹੁਸ਼ਿਆਰਪੁਰ ਦੇ ਕੁਝ ਹਿੱਸੇ ਕੰਢੀ ਪੱਟੀ ਵਿੱਚ ਵੀ ਹਨ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "ਸਿਰਫ਼ II",
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਨਾ I ਤੇ ਨਾ II"
+      ],
+      "explanation": "ਦੁਆਬਾ ਦੋ ਦਰਿਆਵਾਂ ਵਿਚਲਾ ਇਲਾਕਾ ਹੈ ਤੇ ਕੰਢੀ ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਾਲੀ ਪੱਟੀ ਹੈ। ਇੱਕੋ ਥਾਂ ਦੋਵਾਂ ਵਿੱਚ ਹੋ ਸਕਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 110,
+    "ql": 14,
+    "difficulty": "Hard",
+    "sources": [
+      "mj",
+      "pu",
+      "do",
+      "aboharPlan",
+      "pua"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each region with a city in it.\nA. Majha\nB. Doaba\nC. Malwa\nD. Puadh\n\n1. Jalandhar\n2. Mohali\n3. Amritsar\n4. Abohar",
+      "options": [
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–2  C–3  D–1",
+        "A–1  B–4  C–2  D–3",
+        "A–2  B–4  C–1  D–3"
+      ],
+      "explanation": "The correct matches are Majha — Amritsar, Doaba — Jalandhar, Malwa — Abohar, Puadh — Mohali. The key distinction is that Mohali falls in Puadh when four regions are listed."
+    },
+    "hi": {
+      "stem": "हर क्षेत्र का उसमें स्थित शहर से मिलान कीजिए।\nA. माझा\nB. दोआबा\nC. मालवा\nD. पुआध\n\n1. जालंधर\n2. मोहाली\n3. अमृतसर\n4. अबोहर",
+      "options": [
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–2  C–3  D–1",
+        "A–1  B–4  C–2  D–3",
+        "A–2  B–4  C–1  D–3"
+      ],
+      "explanation": "सही जोड़ियाँ हैं माझा — अमृतसर, दोआबा — जालंधर, मालवा — अबोहर, पुआध — मोहाली। चार क्षेत्रों की इस सूची में मोहाली पुआध में आता है।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਖੇਤਰ ਨੂੰ ਉਸ ਵਿੱਚ ਪੈਂਦੇ ਸ਼ਹਿਰ ਨਾਲ ਮਿਲਾਓ।\nA. ਮਾਝਾ\nB. ਦੁਆਬਾ\nC. ਮਾਲਵਾ\nD. ਪੁਆਧ\n\n1. ਜਲੰਧਰ\n2. ਮੁਹਾਲੀ\n3. ਅੰਮ੍ਰਿਤਸਰ\n4. ਅਬੋਹਰ",
+      "options": [
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–2  C–3  D–1",
+        "A–1  B–4  C–2  D–3",
+        "A–2  B–4  C–1  D–3"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਮਾਝਾ — ਅੰਮ੍ਰਿਤਸਰ, ਦੁਆਬਾ — ਜਲੰਧਰ, ਮਾਲਵਾ — ਅਬੋਹਰ, ਪੁਆਧ — ਮੁਹਾਲੀ। ਚਾਰ ਖੇਤਰਾਂ ਵਾਲੀ ਇਸ ਵੰਡ ਵਿੱਚ ਮੁਹਾਲੀ ਪੁਆਧ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 201,
+    "ql": 15,
+    "difficulty": "Easy",
+    "sources": [
+      "do",
+      "nawanshahrPlan",
+      "mj"
+    ],
+    "aliases": [
+      "008",
+      "CP004-Q038"
+    ],
+    "en": {
+      "stem": "Which region of Punjab includes Jalandhar?",
+      "options": [
+        "Doaba",
+        "Puadh",
+        "Malwa",
+        "Majha"
+      ],
+      "explanation": "Jalandhar is in Doaba, between the Beas and the Sutlej. This belt also includes Nawanshahr and Kapurthala."
+    },
+    "hi": {
+      "stem": "जालंधर पंजाब के किस क्षेत्र में है?",
+      "options": [
+        "दोआबा",
+        "पुआध",
+        "मालवा",
+        "माझा"
+      ],
+      "explanation": "जालंधर ब्यास और सतलुज के बीच दोआबा में है। इस पट्टी में नवांशहर और कपूरथला भी आते हैं।"
+    },
+    "pa": {
+      "stem": "ਜਲੰਧਰ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਖੇਤਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਦੁਆਬਾ",
+        "ਪੁਆਧ",
+        "ਮਾਲਵਾ",
+        "ਮਾਝਾ"
+      ],
+      "explanation": "ਜਲੰਧਰ ਬਿਆਸ ਤੇ ਸਤਲੁਜ ਵਿਚਲੇ ਦੁਆਬੇ ਵਿੱਚ ਹੈ। ਇਸ ਪੱਟੀ ਵਿੱਚ ਨਵਾਂਸ਼ਹਿਰ ਤੇ ਕਪੂਰਥਲਾ ਵੀ ਆਉਂਦੇ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 202,
+    "ql": 15,
+    "difficulty": "Easy",
+    "sources": [
+      "nawanshahrPlan",
+      "do",
+      "hs",
+      "mj"
+    ],
+    "aliases": [
+      "009"
+    ],
+    "en": {
+      "stem": "A traveller starts in Nawanshahr and ends in Jalandhar. In which region are both towns located?",
+      "options": [
+        "Puadh",
+        "Doaba",
+        "Malwa",
+        "Majha"
+      ],
+      "explanation": "Nawanshahr is in Doaba, between the Beas and the Sutlej. This belt also includes Jalandhar and Hoshiarpur."
+    },
+    "hi": {
+      "stem": "नवांशहर से जालंधर जाने वाले यात्री की यात्रा किस क्षेत्र में शुरू और समाप्त होती है?",
+      "options": [
+        "पुआध",
+        "दोआबा",
+        "मालवा",
+        "माझा"
+      ],
+      "explanation": "नवांशहर ब्यास और सतलुज के बीच दोआबा में है। इस पट्टी में जालंधर और होशियारपुर भी आते हैं।"
+    },
+    "pa": {
+      "stem": "ਨਵਾਂਸ਼ਹਿਰ ਤੋਂ ਜਲੰਧਰ ਜਾਣ ਵਾਲੇ ਯਾਤਰੀ ਦਾ ਸਫ਼ਰ ਕਿਹੜੇ ਖੇਤਰ ਵਿੱਚ ਸ਼ੁਰੂ ਤੇ ਖ਼ਤਮ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "ਪੁਆਧ",
+        "ਦੁਆਬਾ",
+        "ਮਾਲਵਾ",
+        "ਮਾਝਾ"
+      ],
+      "explanation": "ਨਵਾਂਸ਼ਹਿਰ ਬਿਆਸ ਤੇ ਸਤਲੁਜ ਵਿਚਲੇ ਦੁਆਬੇ ਵਿੱਚ ਹੈ। ਇਸ ਪੱਟੀ ਵਿੱਚ ਜਲੰਧਰ ਤੇ ਹੁਸ਼ਿਆਰਪੁਰ ਵੀ ਆਉਂਦੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 203,
+    "ql": 15,
+    "difficulty": "Easy",
+    "sources": [
+      "ludhianaPlan",
+      "sangrurPlan",
+      "bathindaPlan",
+      "mj"
+    ],
+    "aliases": [
+      "010",
+      "CP001-Q067"
+    ],
+    "en": {
+      "stem": "Which region includes Ludhiana on the southern side of the Sutlej?",
+      "options": [
+        "Doaba",
+        "Majha",
+        "Malwa",
+        "Puadh"
+      ],
+      "explanation": "Ludhiana lies south of the Sutlej in Malwa. Sangrur and Bathinda are in the same region."
+    },
+    "hi": {
+      "stem": "सतलुज के दक्षिण में स्थित लुधियाना किस क्षेत्र में है?",
+      "options": [
+        "दोआबा",
+        "माझा",
+        "मालवा",
+        "पुआध"
+      ],
+      "explanation": "लुधियाना सतलुज के दक्षिण में मालवा में है। संगरूर और बठिंडा भी इसी क्षेत्र में हैं।"
+    },
+    "pa": {
+      "stem": "ਸਤਲੁਜ ਦੇ ਦੱਖਣ ਵੱਲ ਵੱਸਿਆ ਲੁਧਿਆਣਾ ਕਿਹੜੇ ਖੇਤਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਦੁਆਬਾ",
+        "ਮਾਝਾ",
+        "ਮਾਲਵਾ",
+        "ਪੁਆਧ"
+      ],
+      "explanation": "ਲੁਧਿਆਣਾ ਸਤਲੁਜ ਦੇ ਦੱਖਣ ਵੱਲ ਮਾਲਵੇ ਵਿੱਚ ਹੈ। ਸੰਗਰੂਰ ਤੇ ਬਠਿੰਡਾ ਵੀ ਇਸੇ ਖੇਤਰ ਵਿੱਚ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 204,
+    "ql": 15,
+    "difficulty": "Easy",
+    "sources": [
+      "bathindaPlan",
+      "aboharPlan",
+      "sangrurPlan",
+      "mj"
+    ],
+    "aliases": [
+      "011"
+    ],
+    "en": {
+      "stem": "Which region of Punjab includes Bathinda?",
+      "options": [
+        "Majha",
+        "Puadh",
+        "Doaba",
+        "Malwa"
+      ],
+      "explanation": "Bathinda lies south of the Sutlej in Malwa. Abohar and Sangrur are in the same region."
+    },
+    "hi": {
+      "stem": "बठिंडा पंजाब के किस क्षेत्र में है?",
+      "options": [
+        "माझा",
+        "पुआध",
+        "दोआबा",
+        "मालवा"
+      ],
+      "explanation": "बठिंडा सतलुज के दक्षिण में मालवा में है। अबोहर और संगरूर भी इसी क्षेत्र में हैं।"
+    },
+    "pa": {
+      "stem": "ਬਠਿੰਡਾ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਖੇਤਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਮਾਝਾ",
+        "ਪੁਆਧ",
+        "ਦੁਆਬਾ",
+        "ਮਾਲਵਾ"
+      ],
+      "explanation": "ਬਠਿੰਡਾ ਸਤਲੁਜ ਦੇ ਦੱਖਣ ਵੱਲ ਮਾਲਵੇ ਵਿੱਚ ਹੈ। ਅਬੋਹਰ ਤੇ ਸੰਗਰੂਰ ਵੀ ਇਸੇ ਖੇਤਰ ਵਿੱਚ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 205,
+    "ql": 15,
+    "difficulty": "Medium",
+    "sources": [
+      "mj",
+      "tarnTaranPlan"
+    ],
+    "aliases": [
+      "004",
+      "CP001-Q050"
+    ],
+    "en": {
+      "stem": "Which of these districts belongs to Majha?",
+      "options": [
+        "Gurdaspur",
+        "Sangrur",
+        "Kapurthala",
+        "Hoshiarpur"
+      ],
+      "explanation": "Gurdaspur lies in Majha, on the Ravi–Beas side of Punjab. Tarn Taran and Amritsar also belong to this region."
+    },
+    "hi": {
+      "stem": "इनमें से कौन-सा ज़िला माझा में है?",
+      "options": [
+        "गुरदासपुर",
+        "संगरूर",
+        "कपूरथला",
+        "होशियारपुर"
+      ],
+      "explanation": "गुरदासपुर रावी और ब्यास के बीच के माझा क्षेत्र में है। तरनतारन और अमृतसर भी इसी क्षेत्र में हैं।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜ਼ਿਲ੍ਹਾ ਮਾਝੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਸੰਗਰੂਰ",
+        "ਕਪੂਰਥਲਾ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ"
+      ],
+      "explanation": "ਗੁਰਦਾਸਪੁਰ ਰਾਵੀ ਤੇ ਬਿਆਸ ਵਿਚਲੇ ਮਾਝੇ ਵਿੱਚ ਹੈ। ਤਰਨ ਤਾਰਨ ਤੇ ਅੰਮ੍ਰਿਤਸਰ ਵੀ ਇਸੇ ਖੇਤਰ ਵਿੱਚ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 206,
+    "ql": 15,
+    "difficulty": "Medium",
+    "sources": [
+      "aboharPlan",
+      "bathindaPlan",
+      "ludhianaPlan",
+      "mj"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which region includes both Abohar and Bathinda?",
+      "options": [
+        "Doaba",
+        "Majha",
+        "Malwa",
+        "Puadh"
+      ],
+      "explanation": "Abohar lies south of the Sutlej in Malwa. Bathinda and Ludhiana are in the same region."
+    },
+    "hi": {
+      "stem": "अबोहर और बठिंडा दोनों किस क्षेत्र में हैं?",
+      "options": [
+        "दोआबा",
+        "माझा",
+        "मालवा",
+        "पुआध"
+      ],
+      "explanation": "अबोहर सतलुज के दक्षिण में मालवा में है। बठिंडा और लुधियाना भी इसी क्षेत्र में हैं।"
+    },
+    "pa": {
+      "stem": "ਅਬੋਹਰ ਤੇ ਬਠਿੰਡਾ ਦੋਵੇਂ ਕਿਹੜੇ ਖੇਤਰ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਦੁਆਬਾ",
+        "ਮਾਝਾ",
+        "ਮਾਲਵਾ",
+        "ਪੁਆਧ"
+      ],
+      "explanation": "ਅਬੋਹਰ ਸਤਲੁਜ ਦੇ ਦੱਖਣ ਵੱਲ ਮਾਲਵੇ ਵਿੱਚ ਹੈ। ਬਠਿੰਡਾ ਤੇ ਲੁਧਿਆਣਾ ਵੀ ਇਸੇ ਖੇਤਰ ਵਿੱਚ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 207,
+    "ql": 15,
+    "difficulty": "Medium",
+    "sources": [
+      "hs",
+      "mj",
+      "do"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which region includes both Hoshiarpur and Kapurthala?",
+      "options": [
+        "Puadh",
+        "Doaba",
+        "Majha",
+        "Malwa"
+      ],
+      "explanation": "Hoshiarpur is in Doaba, between the Beas and the Sutlej. This belt also includes Kapurthala and Jalandhar."
+    },
+    "hi": {
+      "stem": "होशियारपुर और कपूरथला दोनों किस क्षेत्र में हैं?",
+      "options": [
+        "पुआध",
+        "दोआबा",
+        "माझा",
+        "मालवा"
+      ],
+      "explanation": "होशियारपुर ब्यास और सतलुज के बीच दोआबा में है। इस पट्टी में कपूरथला और जालंधर भी आते हैं।"
+    },
+    "pa": {
+      "stem": "ਹੁਸ਼ਿਆਰਪੁਰ ਤੇ ਕਪੂਰਥਲਾ ਦੋਵੇਂ ਕਿਹੜੇ ਖੇਤਰ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਪੁਆਧ",
+        "ਦੁਆਬਾ",
+        "ਮਾਝਾ",
+        "ਮਾਲਵਾ"
+      ],
+      "explanation": "ਹੁਸ਼ਿਆਰਪੁਰ ਬਿਆਸ ਤੇ ਸਤਲੁਜ ਵਿਚਲੇ ਦੁਆਬੇ ਵਿੱਚ ਹੈ। ਇਸ ਪੱਟੀ ਵਿੱਚ ਕਪੂਰਥਲਾ ਤੇ ਜਲੰਧਰ ਵੀ ਆਉਂਦੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 208,
+    "ql": 15,
+    "difficulty": "Medium",
+    "sources": [
+      "sangrurPlan",
+      "ludhianaPlan",
+      "aboharPlan",
+      "mj"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which town is in the same traditional region as Ludhiana?",
+      "options": [
+        "Hoshiarpur",
+        "Nawanshahr",
+        "Tarn Taran",
+        "Sangrur"
+      ],
+      "explanation": "Sangrur lies south of the Sutlej in Malwa. Ludhiana and Abohar are in the same region."
+    },
+    "hi": {
+      "stem": "कौन-सा शहर लुधियाना वाले पारंपरिक क्षेत्र में ही है?",
+      "options": [
+        "होशियारपुर",
+        "नवांशहर",
+        "तरनतारन",
+        "संगरूर"
+      ],
+      "explanation": "संगरूर सतलुज के दक्षिण में मालवा में है। लुधियाना और अबोहर भी इसी क्षेत्र में हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜਾ ਸ਼ਹਿਰ ਲੁਧਿਆਣੇ ਵਾਲੇ ਰਵਾਇਤੀ ਖੇਤਰ ਵਿੱਚ ਹੀ ਹੈ?",
+      "options": [
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਨਵਾਂਸ਼ਹਿਰ",
+        "ਤਰਨ ਤਾਰਨ",
+        "ਸੰਗਰੂਰ"
+      ],
+      "explanation": "ਸੰਗਰੂਰ ਸਤਲੁਜ ਦੇ ਦੱਖਣ ਵੱਲ ਮਾਲਵੇ ਵਿੱਚ ਹੈ। ਲੁਧਿਆਣਾ ਤੇ ਅਬੋਹਰ ਵੀ ਇਸੇ ਖੇਤਰ ਵਿੱਚ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 209,
+    "ql": 15,
+    "difficulty": "Hard",
+    "sources": [
+      "hs",
+      "do",
+      "mj"
+    ],
+    "aliases": [
+      "032"
+    ],
+    "en": {
+      "stem": "Which group consists entirely of districts of Doaba?",
+      "options": [
+        "Jalandhar, Nawanshahr and Ludhiana",
+        "Hoshiarpur, Tarn Taran and Nawanshahr",
+        "Jalandhar, Kapurthala and Hoshiarpur",
+        "Jalandhar, Kapurthala and Gurdaspur"
+      ],
+      "explanation": "Jalandhar, Kapurthala and Hoshiarpur lie between the Beas and the Sutlej. Gurdaspur and Tarn Taran are in Majha, while Ludhiana is in Malwa."
+    },
+    "hi": {
+      "stem": "किस समूह के सभी ज़िले दोआबा में हैं?",
+      "options": [
+        "जालंधर, नवांशहर और लुधियाना",
+        "होशियारपुर, तरनतारन और नवांशहर",
+        "जालंधर, कपूरथला और होशियारपुर",
+        "जालंधर, कपूरथला और गुरदासपुर"
+      ],
+      "explanation": "जालंधर, कपूरथला और होशियारपुर ब्यास और सतलुज के बीच हैं। गुरदासपुर और तरनतारन माझा में हैं, जबकि लुधियाना मालवा में है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸਮੂਹ ਦੇ ਸਾਰੇ ਜ਼ਿਲ੍ਹੇ ਦੁਆਬੇ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਜਲੰਧਰ, ਨਵਾਂਸ਼ਹਿਰ ਤੇ ਲੁਧਿਆਣਾ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ, ਤਰਨ ਤਾਰਨ ਤੇ ਨਵਾਂਸ਼ਹਿਰ",
+        "ਜਲੰਧਰ, ਕਪੂਰਥਲਾ ਤੇ ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਜਲੰਧਰ, ਕਪੂਰਥਲਾ ਤੇ ਗੁਰਦਾਸਪੁਰ"
+      ],
+      "explanation": "ਜਲੰਧਰ, ਕਪੂਰਥਲਾ ਤੇ ਹੁਸ਼ਿਆਰਪੁਰ ਬਿਆਸ ਤੇ ਸਤਲੁਜ ਵਿਚਕਾਰ ਹਨ। ਗੁਰਦਾਸਪੁਰ ਤੇ ਤਰਨ ਤਾਰਨ ਮਾਝੇ ਵਿੱਚ ਹਨ ਅਤੇ ਲੁਧਿਆਣਾ ਮਾਲਵੇ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 210,
+    "ql": 15,
+    "difficulty": "Medium",
+    "sources": [
+      "pu",
+      "pua"
+    ],
+    "aliases": [
+      "024",
+      "QL-145-R06"
+    ],
+    "en": {
+      "stem": "Which cultural region includes the area around Rupnagar and Mohali?",
+      "options": [
+        "Malwa",
+        "Puadh",
+        "Majha",
+        "Doaba"
+      ],
+      "explanation": "The local dialect, Puadhi, takes its name from Puadh. The Greater Mohali plan counts this region separately."
+    },
+    "hi": {
+      "stem": "रूपनगर और मोहाली के आसपास का इलाका किस सांस्कृतिक क्षेत्र में आता है?",
+      "options": [
+        "मालवा",
+        "पुआध",
+        "माझा",
+        "दोआबा"
+      ],
+      "explanation": "यह इलाका पुआध का हिस्सा है। यहाँ की बोली पुआधी है। ग्रेटर मोहाली की योजना में पुआध अलग क्षेत्र है।"
+    },
+    "pa": {
+      "stem": "ਰੂਪਨਗਰ ਤੇ ਮੁਹਾਲੀ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਦਾ ਇਲਾਕਾ ਕਿਹੜੇ ਸੱਭਿਆਚਾਰਕ ਖੇਤਰ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਮਾਲਵਾ",
+        "ਪੁਆਧ",
+        "ਮਾਝਾ",
+        "ਦੁਆਬਾ"
+      ],
+      "explanation": "ਇਹ ਇਲਾਕਾ ਪੁਆਧ ਦਾ ਹਿੱਸਾ ਹੈ। ਇੱਥੋਂ ਦੀ ਬੋਲੀ ਪੁਆਧੀ ਹੈ। ਗ੍ਰੇਟਰ ਮੁਹਾਲੀ ਦੀ ਯੋਜਨਾ ਵਿੱਚ ਪੁਆਧ ਵੱਖਰਾ ਖੇਤਰ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 211,
+    "ql": 15,
+    "difficulty": "Hard",
+    "sources": [
+      "mj",
+      "do",
+      "bathindaPlan",
+      "aboharPlan"
+    ],
+    "aliases": [
+      "206"
+    ],
+    "en": {
+      "stem": "Which pair of towns lies in the same traditional region of Punjab?",
+      "options": [
+        "Bathinda and Abohar",
+        "Hoshiarpur and Gurdaspur",
+        "Amritsar and Ludhiana",
+        "Tarn Taran and Jalandhar"
+      ],
+      "explanation": "Bathinda and Abohar are both in Malwa. The other pairs combine a town in Majha with one in Doaba or Malwa."
+    },
+    "hi": {
+      "stem": "किस जोड़ी के दोनों शहर पंजाब के एक ही पारंपरिक क्षेत्र में हैं?",
+      "options": [
+        "बठिंडा और अबोहर",
+        "होशियारपुर और गुरदासपुर",
+        "अमृतसर और लुधियाना",
+        "तरनतारन और जालंधर"
+      ],
+      "explanation": "बठिंडा और अबोहर दोनों मालवा में हैं। बाकी जोड़ियों में माझा के एक शहर के साथ दोआबा या मालवा का शहर है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਜੋੜੀ ਦੇ ਦੋਵੇਂ ਸ਼ਹਿਰ ਪੰਜਾਬ ਦੇ ਇੱਕੋ ਰਵਾਇਤੀ ਖੇਤਰ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਬਠਿੰਡਾ ਤੇ ਅਬੋਹਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ ਤੇ ਗੁਰਦਾਸਪੁਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਲੁਧਿਆਣਾ",
+        "ਤਰਨ ਤਾਰਨ ਤੇ ਜਲੰਧਰ"
+      ],
+      "explanation": "ਬਠਿੰਡਾ ਤੇ ਅਬੋਹਰ ਦੋਵੇਂ ਮਾਲਵੇ ਵਿੱਚ ਹਨ। ਬਾਕੀ ਜੋੜੀਆਂ ਵਿੱਚ ਮਾਝੇ ਦੇ ਸ਼ਹਿਰ ਨਾਲ ਦੁਆਬੇ ਜਾਂ ਮਾਲਵੇ ਦਾ ਸ਼ਹਿਰ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 212,
+    "ql": 15,
+    "difficulty": "Hard",
+    "sources": [
+      "mj",
+      "hs",
+      "sangrurPlan",
+      "pu",
+      "pua"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each place with its cultural region.\nA. Tarn Taran\nB. Hoshiarpur\nC. Sangrur\nD. Mohali\n\n1. Malwa\n2. Majha\n3. Puadh\n4. Doaba",
+      "options": [
+        "A–1  B–3  C–2  D–4",
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–1  C–3  D–2",
+        "A–2  B–4  C–1  D–3"
+      ],
+      "explanation": "The correct matches are Tarn Taran — Majha, Hoshiarpur — Doaba, Sangrur — Malwa, Mohali — Puadh. Hoshiarpur is in Doaba even though parts of it have Kandi terrain."
+    },
+    "hi": {
+      "stem": "हर स्थान का उसके सांस्कृतिक क्षेत्र से मिलान कीजिए।\nA. तरनतारन\nB. होशियारपुर\nC. संगरूर\nD. मोहाली\n\n1. मालवा\n2. माझा\n3. पुआध\n4. दोआबा",
+      "options": [
+        "A–1  B–3  C–2  D–4",
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–1  C–3  D–2",
+        "A–2  B–4  C–1  D–3"
+      ],
+      "explanation": "सही जोड़ियाँ हैं तरनतारन — माझा, होशियारपुर — दोआबा, संगरूर — मालवा, मोहाली — पुआध। होशियारपुर के कुछ हिस्से कंडी में होने पर भी ज़िला दोआबा में आता है।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਥਾਂ ਨੂੰ ਉਸ ਦੇ ਸੱਭਿਆਚਾਰਕ ਖੇਤਰ ਨਾਲ ਮਿਲਾਓ।\nA. ਤਰਨ ਤਾਰਨ\nB. ਹੁਸ਼ਿਆਰਪੁਰ\nC. ਸੰਗਰੂਰ\nD. ਮੁਹਾਲੀ\n\n1. ਮਾਲਵਾ\n2. ਮਾਝਾ\n3. ਪੁਆਧ\n4. ਦੁਆਬਾ",
+      "options": [
+        "A–1  B–3  C–2  D–4",
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–1  C–3  D–2",
+        "A–2  B–4  C–1  D–3"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਤਰਨ ਤਾਰਨ — ਮਾਝਾ, ਹੁਸ਼ਿਆਰਪੁਰ — ਦੁਆਬਾ, ਸੰਗਰੂਰ — ਮਾਲਵਾ, ਮੁਹਾਲੀ — ਪੁਆਧ। ਹੁਸ਼ਿਆਰਪੁਰ ਦੇ ਕੁਝ ਹਿੱਸੇ ਕੰਢੀ ਵਿੱਚ ਹੋਣ ਦੇ ਬਾਵਜੂਦ ਜ਼ਿਲ੍ਹਾ ਦੁਆਬੇ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 301,
+    "ql": 16,
+    "difficulty": "Easy",
+    "sources": [
+      "elev"
+    ],
+    "aliases": [
+      "013"
+    ],
+    "en": {
+      "stem": "What is Punjab’s approximate mean elevation above sea level?",
+      "options": [
+        "180 m",
+        "300 m",
+        "800 m",
+        "500 m"
+      ],
+      "explanation": "The state average is about 300 m. Local elevations vary from about 180 m in the southwest to over 500 m near the northeast border."
+    },
+    "hi": {
+      "stem": "समुद्र तल से पंजाब की औसत ऊँचाई लगभग कितनी है?",
+      "options": [
+        "180 मीटर",
+        "300 मीटर",
+        "800 मीटर",
+        "500 मीटर"
+      ],
+      "explanation": "राज्य की औसत ऊँचाई लगभग 300 मीटर है। दक्षिण-पश्चिम में यह लगभग 180 मीटर और उत्तर-पूर्वी सीमा के पास 500 मीटर से अधिक है।"
+    },
+    "pa": {
+      "stem": "ਸਮੁੰਦਰ ਤਲ ਤੋਂ ਪੰਜਾਬ ਦੀ ਔਸਤ ਉਚਾਈ ਲਗਭਗ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "180 ਮੀਟਰ",
+        "300 ਮੀਟਰ",
+        "800 ਮੀਟਰ",
+        "500 ਮੀਟਰ"
+      ],
+      "explanation": "ਰਾਜ ਦੀ ਔਸਤ ਉਚਾਈ ਲਗਭਗ 300 ਮੀਟਰ ਹੈ। ਦੱਖਣ-ਪੱਛਮ ਵਿੱਚ ਇਹ ਲਗਭਗ 180 ਮੀਟਰ ਤੇ ਉੱਤਰ-ਪੂਰਬੀ ਹੱਦ ਨੇੜੇ 500 ਮੀਟਰ ਤੋਂ ਵੱਧ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 302,
+    "ql": 16,
+    "difficulty": "Easy",
+    "sources": [
+      "elev"
+    ],
+    "aliases": [
+      "014",
+      "017"
+    ],
+    "en": {
+      "stem": "In which part of Punjab does the land descend to about 180 m above sea level?",
+      "options": [
+        "Northwest",
+        "Southeast",
+        "Northeast",
+        "Southwest"
+      ],
+      "explanation": "Punjab slopes down towards the southwest. At 180 m the land is about 120 m below the state average."
+    },
+    "hi": {
+      "stem": "पंजाब के किस हिस्से में समुद्र तल से ऊँचाई घटकर लगभग 180 मीटर रह जाती है?",
+      "options": [
+        "उत्तर-पश्चिम",
+        "दक्षिण-पूर्व",
+        "उत्तर-पूर्व",
+        "दक्षिण-पश्चिम"
+      ],
+      "explanation": "पंजाब की ढाल दक्षिण-पश्चिम की ओर है। 180 मीटर की ऊँचाई राज्य के औसत से लगभग 120 मीटर कम है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਵਿੱਚ ਸਮੁੰਦਰ ਤਲ ਤੋਂ ਉਚਾਈ ਘਟ ਕੇ ਲਗਭਗ 180 ਮੀਟਰ ਰਹਿ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਉੱਤਰ-ਪੱਛਮ",
+        "ਦੱਖਣ-ਪੂਰਬ",
+        "ਉੱਤਰ-ਪੂਰਬ",
+        "ਦੱਖਣ-ਪੱਛਮ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦੀ ਢਲਾਣ ਦੱਖਣ-ਪੱਛਮ ਵੱਲ ਹੈ। 180 ਮੀਟਰ ਦੀ ਉਚਾਈ ਰਾਜ ਦੀ ਔਸਤ ਤੋਂ ਲਗਭਗ 120 ਮੀਟਰ ਘੱਟ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 303,
+    "ql": 16,
+    "difficulty": "Easy",
+    "sources": [
+      "elev",
+      "kb"
+    ],
+    "aliases": [
+      "015"
+    ],
+    "en": {
+      "stem": "Near which border of Punjab do elevations exceed 500 m in places?",
+      "options": [
+        "Southeast",
+        "Northwest",
+        "Northeast",
+        "Southwest"
+      ],
+      "explanation": "The land rises towards the Shivaliks near the northeastern border. Parts of this belt exceed 500 m."
+    },
+    "hi": {
+      "stem": "पंजाब की किस सीमा के पास कुछ स्थानों की ऊँचाई 500 मीटर से अधिक है?",
+      "options": [
+        "दक्षिण-पूर्व",
+        "उत्तर-पश्चिम",
+        "उत्तर-पूर्व",
+        "दक्षिण-पश्चिम"
+      ],
+      "explanation": "उत्तर-पूर्वी सीमा पर शिवालिक की ओर भूमि ऊँची होती जाती है। यहाँ कुछ स्थान 500 मीटर से अधिक ऊँचे हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਕਿਹੜੀ ਹੱਦ ਨੇੜੇ ਕੁਝ ਥਾਵਾਂ ਦੀ ਉਚਾਈ 500 ਮੀਟਰ ਤੋਂ ਵੱਧ ਹੈ?",
+      "options": [
+        "ਦੱਖਣ-ਪੂਰਬ",
+        "ਉੱਤਰ-ਪੱਛਮ",
+        "ਉੱਤਰ-ਪੂਰਬ",
+        "ਦੱਖਣ-ਪੱਛਮ"
+      ],
+      "explanation": "ਉੱਤਰ-ਪੂਰਬੀ ਹੱਦ ਉੱਤੇ ਸ਼ਿਵਾਲਿਕ ਵੱਲ ਜ਼ਮੀਨ ਉੱਚੀ ਹੁੰਦੀ ਜਾਂਦੀ ਹੈ। ਇੱਥੇ ਕੁਝ ਥਾਵਾਂ ਦੀ ਉਚਾਈ 500 ਮੀਟਰ ਤੋਂ ਵੱਧ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 304,
+    "ql": 16,
+    "difficulty": "Medium",
+    "sources": [
+      "elev"
+    ],
+    "aliases": [
+      "016",
+      "042"
+    ],
+    "en": {
+      "stem": "In which direction does Punjab’s land generally slope down?",
+      "options": [
+        "Northeast → Southwest",
+        "Southwest → Northeast",
+        "Northwest → Southeast",
+        "Southeast → Northwest"
+      ],
+      "explanation": "The Shivalik margin is higher than the southwestern plains. Moving from northeast to southwest therefore gives a net fall in elevation."
+    },
+    "hi": {
+      "stem": "पंजाब की भूमि का सामान्य ढाल किस दिशा में है?",
+      "options": [
+        "उत्तर-पूर्व → दक्षिण-पश्चिम",
+        "दक्षिण-पश्चिम → उत्तर-पूर्व",
+        "उत्तर-पश्चिम → दक्षिण-पूर्व",
+        "दक्षिण-पूर्व → उत्तर-पश्चिम"
+      ],
+      "explanation": "शिवालिक का किनारा दक्षिण-पश्चिमी मैदानों से ऊँचा है। इसलिए उत्तर-पूर्व से दक्षिण-पश्चिम की ओर ऊँचाई घटती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਜ਼ਮੀਨ ਦੀ ਆਮ ਢਲਾਣ ਕਿਸ ਪਾਸੇ ਹੈ?",
+      "options": [
+        "ਉੱਤਰ-ਪੂਰਬ → ਦੱਖਣ-ਪੱਛਮ",
+        "ਦੱਖਣ-ਪੱਛਮ → ਉੱਤਰ-ਪੂਰਬ",
+        "ਉੱਤਰ-ਪੱਛਮ → ਦੱਖਣ-ਪੂਰਬ",
+        "ਦੱਖਣ-ਪੂਰਬ → ਉੱਤਰ-ਪੱਛਮ"
+      ],
+      "explanation": "ਸ਼ਿਵਾਲਿਕ ਦਾ ਇਲਾਕਾ ਦੱਖਣ-ਪੱਛਮੀ ਮੈਦਾਨਾਂ ਤੋਂ ਉੱਚਾ ਹੈ। ਇਸ ਲਈ ਉੱਤਰ-ਪੂਰਬ ਤੋਂ ਦੱਖਣ-ਪੱਛਮ ਵੱਲ ਉਚਾਈ ਘਟਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 305,
+    "ql": 16,
+    "difficulty": "Medium",
+    "sources": [
+      "rajpuraPlan",
+      "patialaPlan"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Near Rajpura, which plain lies above the Ghaggar floodplain but below the foothill plain?",
+      "options": [
+        "Upland plain",
+        "Sand dunes",
+        "Foothill plain",
+        "Floodplain"
+      ],
+      "explanation": "The upland plain occupies the intermediate level. The floodplain is lowest and the foothill plain is highest of the three."
+    },
+    "hi": {
+      "stem": "राजपुरा के पास कौन-सा मैदान घग्गर के बाढ़ मैदान से ऊँचा और तलहटी के मैदान से नीचा है?",
+      "options": [
+        "ऊँचा मैदान",
+        "रेत के टीले",
+        "तलहटी का मैदान",
+        "बाढ़ का मैदान"
+      ],
+      "explanation": "ऊँचा मैदान बीच के स्तर पर है। तीनों में बाढ़ का मैदान सबसे नीचा और तलहटी का मैदान सबसे ऊँचा है।"
+    },
+    "pa": {
+      "stem": "ਰਾਜਪੁਰੇ ਨੇੜੇ ਕਿਹੜਾ ਮੈਦਾਨ ਘੱਗਰ ਦੇ ਹੜ੍ਹ ਮੈਦਾਨ ਤੋਂ ਉੱਚਾ ਤੇ ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਿਚਲੇ ਮੈਦਾਨ ਤੋਂ ਨੀਵਾਂ ਹੈ?",
+      "options": [
+        "ਉੱਚਾ ਮੈਦਾਨ",
+        "ਰੇਤ ਦੇ ਟਿੱਬੇ",
+        "ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਿਚਲਾ ਮੈਦਾਨ",
+        "ਹੜ੍ਹ ਦਾ ਮੈਦਾਨ"
+      ],
+      "explanation": "ਉੱਚਾ ਮੈਦਾਨ ਵਿਚਕਾਰਲੇ ਪੱਧਰ ਉੱਤੇ ਹੈ। ਤਿੰਨਾਂ ਵਿੱਚੋਂ ਹੜ੍ਹ ਦਾ ਮੈਦਾਨ ਸਭ ਤੋਂ ਨੀਵਾਂ ਤੇ ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਾਲਾ ਮੈਦਾਨ ਸਭ ਤੋਂ ਉੱਚਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 306,
+    "ql": 16,
+    "difficulty": "Medium",
+    "sources": [
+      "hargobindpurPlan"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Near Sri Hargobindpur, the land slopes towards the floodplain of which river?",
+      "options": [
+        "Ravi",
+        "Sutlej",
+        "Beas",
+        "Ghaggar"
+      ],
+      "explanation": "Sri Hargobindpur lies on the alluvial plain of Bari Doab. The ground here falls towards the Beas floodplain."
+    },
+    "hi": {
+      "stem": "श्री हरगोबिंदपुर के पास भूमि का ढाल किस नदी के बाढ़ मैदान की ओर है?",
+      "options": [
+        "रावी",
+        "सतलुज",
+        "ब्यास",
+        "घग्गर"
+      ],
+      "explanation": "श्री हरगोबिंदपुर बारी दोआब के जलोढ़ मैदान में है। यहाँ ज़मीन ब्यास के बाढ़ मैदान की ओर नीची होती जाती है।"
+    },
+    "pa": {
+      "stem": "ਸ੍ਰੀ ਹਰਿਗੋਬਿੰਦਪੁਰ ਨੇੜੇ ਜ਼ਮੀਨ ਦੀ ਢਲਾਣ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਹੜ੍ਹ ਮੈਦਾਨ ਵੱਲ ਹੈ?",
+      "options": [
+        "ਰਾਵੀ",
+        "ਸਤਲੁਜ",
+        "ਬਿਆਸ",
+        "ਘੱਗਰ"
+      ],
+      "explanation": "ਸ੍ਰੀ ਹਰਿਗੋਬਿੰਦਪੁਰ ਬਾਰੀ ਦੁਆਬ ਦੇ ਜਲੋੜ ਮੈਦਾਨ ਵਿੱਚ ਹੈ। ਇੱਥੇ ਜ਼ਮੀਨ ਬਿਆਸ ਦੇ ਹੜ੍ਹ ਮੈਦਾਨ ਵੱਲ ਨੀਵੀਂ ਹੁੰਦੀ ਜਾਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 307,
+    "ql": 16,
+    "difficulty": "Medium",
+    "sources": [
+      "elev"
+    ],
+    "aliases": [
+      "018"
+    ],
+    "en": {
+      "stem": "A survey route in Punjab descends from 500 m to 180 m above sea level. What is the net fall in elevation?",
+      "options": [
+        "200 m",
+        "320 m",
+        "500 m",
+        "120 m"
+      ],
+      "explanation": "The net fall is the starting elevation minus the final elevation, 500 − 180 = 320 m. Both heights use the same sea-level reference."
+    },
+    "hi": {
+      "stem": "पंजाब में एक सर्वेक्षण मार्ग समुद्र तल से 500 मीटर की ऊँचाई से 180 मीटर तक उतरता है। ऊँचाई कितनी घटती है?",
+      "options": [
+        "200 मीटर",
+        "320 मीटर",
+        "500 मीटर",
+        "120 मीटर"
+      ],
+      "explanation": "ऊँचाई की कमी निकालने के लिए शुरुआती ऊँचाई से अंतिम ऊँचाई घटाएँ। दोनों समुद्र तल से मापी गई हैं। अंतर 500 − 180 = 320 मीटर है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਇੱਕ ਸਰਵੇਖਣ ਦੌਰਾਨ ਸਮੁੰਦਰ ਤਲ ਤੋਂ 500 ਮੀਟਰ ਦੀ ਉਚਾਈ ਤੋਂ 180 ਮੀਟਰ ਤੱਕ ਜਾਣ ਉੱਤੇ ਉਚਾਈ ਕਿੰਨੀ ਘਟਦੀ ਹੈ?",
+      "options": [
+        "200 ਮੀਟਰ",
+        "320 ਮੀਟਰ",
+        "500 ਮੀਟਰ",
+        "120 ਮੀਟਰ"
+      ],
+      "explanation": "ਉਚਾਈ ਵਿੱਚ ਕਮੀ ਕੱਢਣ ਲਈ ਸ਼ੁਰੂ ਦੀ ਉਚਾਈ ਵਿੱਚੋਂ ਅਖੀਰ ਦੀ ਉਚਾਈ ਘਟਾਓ। ਦੋਵੇਂ ਸਮੁੰਦਰ ਤਲ ਤੋਂ ਮਾਪੀਆਂ ਹਨ। ਫ਼ਰਕ 500 − 180 = 320 ਮੀਟਰ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 308,
+    "ql": 16,
+    "difficulty": "Hard",
+    "sources": [
+      "elev"
+    ],
+    "aliases": [
+      "013"
+    ],
+    "en": {
+      "stem": "I. The average elevation of Punjab is about 300 m.\nII. The highest land is in the southwest.\nWhich statements are correct?",
+      "options": [
+        "Both I and II",
+        "Neither I nor II",
+        "II only",
+        "I only"
+      ],
+      "explanation": "The average is about 300 m. The southwest is lower, at about 180 m, while parts of the northeast exceed 500 m."
+    },
+    "hi": {
+      "stem": "I. पंजाब की औसत ऊँचाई लगभग 300 मीटर है।\nII. सबसे ऊँची भूमि दक्षिण-पश्चिम में है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "I और II दोनों",
+        "न I, न II",
+        "केवल II",
+        "केवल I"
+      ],
+      "explanation": "औसत लगभग 300 मीटर है। दक्षिण-पश्चिम में ऊँचाई लगभग 180 मीटर है और उत्तर-पूर्व में कहीं-कहीं 500 मीटर से अधिक है।"
+    },
+    "pa": {
+      "stem": "I. ਪੰਜਾਬ ਦੀ ਔਸਤ ਉਚਾਈ ਲਗਭਗ 300 ਮੀਟਰ ਹੈ।\nII. ਸਭ ਤੋਂ ਉੱਚੀ ਜ਼ਮੀਨ ਦੱਖਣ-ਪੱਛਮ ਵਿੱਚ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਨਾ I ਤੇ ਨਾ II",
+        "ਸਿਰਫ਼ II",
+        "ਸਿਰਫ਼ I"
+      ],
+      "explanation": "ਔਸਤ ਲਗਭਗ 300 ਮੀਟਰ ਹੈ। ਦੱਖਣ-ਪੱਛਮ ਵਿੱਚ ਉਚਾਈ ਲਗਭਗ 180 ਮੀਟਰ ਤੇ ਉੱਤਰ-ਪੂਰਬ ਵਿੱਚ ਕਿਤੇ-ਕਿਤੇ 500 ਮੀਟਰ ਤੋਂ ਵੱਧ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 309,
+    "ql": 16,
+    "difficulty": "Hard",
+    "sources": [
+      "rajpuraPlan"
+    ],
+    "aliases": [
+      "305"
+    ],
+    "en": {
+      "stem": "I. The Ghaggar floodplain stands above the upland plain near Rajpura.\nII. Seasonal streams cut across the foothill plain.\nWhich statements are correct?",
+      "options": [
+        "Both I and II",
+        "Neither I nor II",
+        "I only",
+        "II only"
+      ],
+      "explanation": "The Ghaggar floodplain is the lowest tract. Choes cut across the higher foothill plain."
+    },
+    "hi": {
+      "stem": "I. राजपुरा के पास घग्गर का बाढ़ मैदान ऊँचे मैदान से ऊपर है।\nII. तलहटी के मैदान से बरसाती नाले गुज़रते हैं।\nकौन-से कथन सही हैं?",
+      "options": [
+        "I और II दोनों",
+        "न I, न II",
+        "केवल I",
+        "केवल II"
+      ],
+      "explanation": "घग्गर का बाढ़ मैदान सबसे नीचा है। चो तलहटी के ऊँचे हिस्से से गुज़रते हैं।"
+    },
+    "pa": {
+      "stem": "I. ਰਾਜਪੁਰੇ ਨੇੜੇ ਘੱਗਰ ਦਾ ਹੜ੍ਹ ਮੈਦਾਨ ਉੱਚੇ ਮੈਦਾਨ ਤੋਂ ਉੱਪਰ ਹੈ।\nII. ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਾਲੇ ਮੈਦਾਨ ਵਿੱਚੋਂ ਚੋਅ ਲੰਘਦੇ ਹਨ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਨਾ I ਤੇ ਨਾ II",
+        "ਸਿਰਫ਼ I",
+        "ਸਿਰਫ਼ II"
+      ],
+      "explanation": "ਘੱਗਰ ਦਾ ਹੜ੍ਹ ਮੈਦਾਨ ਸਭ ਤੋਂ ਨੀਵਾਂ ਹੈ। ਚੋਅ ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਾਲੇ ਉਚੇਰੇ ਮੈਦਾਨ ਵਿੱਚੋਂ ਲੰਘਦੇ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 310,
+    "ql": 16,
+    "difficulty": "Medium",
+    "sources": [
+      "am",
+      "elev"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "According to the Amritsar master plan, what is the approximate elevation in the northeast of the Amritsar plain?",
+      "options": [
+        "800 m",
+        "200 m",
+        "300 m",
+        "500 m"
+      ],
+      "explanation": "The local figure is about 200 m. The figure of 300 m is the average for Punjab as a whole."
+    },
+    "hi": {
+      "stem": "अमृतसर की महायोजना के अनुसार अमृतसर के मैदान के उत्तर-पूर्व में ऊँचाई लगभग कितनी है?",
+      "options": [
+        "800 मीटर",
+        "200 मीटर",
+        "300 मीटर",
+        "500 मीटर"
+      ],
+      "explanation": "यहाँ ऊँचाई लगभग 200 मीटर है। 300 मीटर पूरे पंजाब की औसत ऊँचाई है।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਮਾਸਟਰ ਪਲਾਨ ਅਨੁਸਾਰ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਮੈਦਾਨ ਦੇ ਉੱਤਰ-ਪੂਰਬ ਵਿੱਚ ਉਚਾਈ ਲਗਭਗ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "800 ਮੀਟਰ",
+        "200 ਮੀਟਰ",
+        "300 ਮੀਟਰ",
+        "500 ਮੀਟਰ"
+      ],
+      "explanation": "ਇੱਥੇ ਉਚਾਈ ਲਗਭਗ 200 ਮੀਟਰ ਹੈ। 300 ਮੀਟਰ ਪੂਰੇ ਪੰਜਾਬ ਦੀ ਔਸਤ ਉਚਾਈ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 311,
+    "ql": 16,
+    "difficulty": "Hard",
+    "sources": [
+      "elev",
+      "am"
+    ],
+    "aliases": [
+      "310"
+    ],
+    "en": {
+      "stem": "Which two locations correspond respectively to the reference heights of about 180 m in Punjab’s state profile and about 200 m in the Amritsar plan?",
+      "options": [
+        "Northeastern Amritsar plain and Southwestern Punjab",
+        "Northeastern Punjab and Northeastern Amritsar plain",
+        "Southwestern Punjab and Northeastern Amritsar plain",
+        "Southwestern Punjab and Northeastern Punjab"
+      ],
+      "explanation": "The southwestern part of Punjab is around 180 m above sea level. The northeastern part of the Amritsar plain is about 200 m above sea level."
+    },
+    "hi": {
+      "stem": "पंजाब के राज्य परिचय में लगभग 180 मीटर और अमृतसर की योजना में लगभग 200 मीटर की ऊँचाई क्रमशः किन स्थानों के लिए है?",
+      "options": [
+        "अमृतसर के मैदान का उत्तर-पूर्व और दक्षिण-पश्चिमी पंजाब",
+        "उत्तर-पूर्वी पंजाब और अमृतसर के मैदान का उत्तर-पूर्व",
+        "दक्षिण-पश्चिमी पंजाब और अमृतसर के मैदान का उत्तर-पूर्व",
+        "दक्षिण-पश्चिमी पंजाब और उत्तर-पूर्वी पंजाब"
+      ],
+      "explanation": "पंजाब का दक्षिण-पश्चिमी भाग लगभग 180 मीटर और अमृतसर के मैदान का उत्तर-पूर्वी भाग लगभग 200 मीटर ऊँचा है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਜਾਣ-ਪਛਾਣ ਵਿੱਚ ਲਗਭਗ 180 ਮੀਟਰ ਤੇ ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਯੋਜਨਾ ਵਿੱਚ ਲਗਭਗ 200 ਮੀਟਰ ਦੀ ਉਚਾਈ ਕ੍ਰਮਵਾਰ ਕਿਹੜੀਆਂ ਥਾਵਾਂ ਲਈ ਹੈ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਮੈਦਾਨ ਦਾ ਉੱਤਰ-ਪੂਰਬ ਤੇ ਦੱਖਣ-ਪੱਛਮੀ ਪੰਜਾਬ",
+        "ਉੱਤਰ-ਪੂਰਬੀ ਪੰਜਾਬ ਤੇ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਮੈਦਾਨ ਦਾ ਉੱਤਰ-ਪੂਰਬ",
+        "ਦੱਖਣ-ਪੱਛਮੀ ਪੰਜਾਬ ਤੇ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਮੈਦਾਨ ਦਾ ਉੱਤਰ-ਪੂਰਬ",
+        "ਦੱਖਣ-ਪੱਛਮੀ ਪੰਜਾਬ ਤੇ ਉੱਤਰ-ਪੂਰਬੀ ਪੰਜਾਬ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦਾ ਦੱਖਣ-ਪੱਛਮੀ ਹਿੱਸਾ ਲਗਭਗ 180 ਮੀਟਰ ਤੇ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਮੈਦਾਨ ਦਾ ਉੱਤਰ-ਪੂਰਬੀ ਹਿੱਸਾ ਲਗਭਗ 200 ਮੀਟਰ ਉੱਚਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 401,
+    "ql": 17,
+    "difficulty": "Easy",
+    "sources": [
+      "fatehgarhPlan"
+    ],
+    "aliases": [
+      "019"
+    ],
+    "en": {
+      "stem": "The plains of Punjab form the northwestern part of which major landform?",
+      "options": [
+        "Indo-Gangetic Plain",
+        "Eastern Coastal Plain",
+        "Deccan Plateau",
+        "Brahmaputra Valley"
+      ],
+      "explanation": "The Punjab plain belongs to the Indo-Gangetic Plain. Rivers of the Indus system built up this western section."
+    },
+    "hi": {
+      "stem": "पंजाब के मैदान किस बड़े भूभाग का उत्तर-पश्चिमी हिस्सा हैं?",
+      "options": [
+        "सिंधु-गंगा का मैदान",
+        "पूर्वी तटीय मैदान",
+        "दक्कन का पठार",
+        "ब्रह्मपुत्र घाटी"
+      ],
+      "explanation": "पंजाब का मैदान सिंधु-गंगा के मैदान का हिस्सा है। इसके पश्चिमी भाग का निर्माण सिंधु तंत्र की नदियों ने किया।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਮੈਦਾਨ ਕਿਹੜੇ ਵੱਡੇ ਭੂ-ਖੰਡ ਦਾ ਉੱਤਰ-ਪੱਛਮੀ ਹਿੱਸਾ ਹਨ?",
+      "options": [
+        "ਸਿੰਧੂ-ਗੰਗਾ ਦਾ ਮੈਦਾਨ",
+        "ਪੂਰਬੀ ਤੱਟੀ ਮੈਦਾਨ",
+        "ਦੱਖਣ ਦਾ ਪਠਾਰ",
+        "ਬ੍ਰਹਮਪੁੱਤਰ ਘਾਟੀ"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦਾ ਮੈਦਾਨ ਸਿੰਧੂ-ਗੰਗਾ ਦੇ ਮੈਦਾਨ ਦਾ ਹਿੱਸਾ ਹੈ। ਇਸ ਦਾ ਪੱਛਮੀ ਭਾਗ ਸਿੰਧੂ ਪ੍ਰਣਾਲੀ ਦੇ ਦਰਿਆਵਾਂ ਨੇ ਬਣਾਇਆ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 402,
+    "ql": 17,
+    "difficulty": "Easy",
+    "sources": [
+      "fatehgarhPlan",
+      "ab"
+    ],
+    "aliases": [
+      "020",
+      "040",
+      "CP006-Q013"
+    ],
+    "en": {
+      "stem": "Which process built most of the Punjab plain?",
+      "options": [
+        "Wind deposition",
+        "Glacial erosion",
+        "River deposition",
+        "Marine deposition"
+      ],
+      "explanation": "Rivers spread layers of sand, silt and clay over the lowlands. These deposits together form the alluvial plain."
+    },
+    "hi": {
+      "stem": "पंजाब के अधिकांश मैदान का निर्माण किस प्रक्रिया से हुआ?",
+      "options": [
+        "पवन द्वारा निक्षेपण",
+        "हिमनदों द्वारा कटाव",
+        "नदियों द्वारा निक्षेपण",
+        "समुद्री निक्षेपण"
+      ],
+      "explanation": "नदियों ने निचली भूमि पर रेत, गाद और चिकनी मिट्टी की परतें बिछाईं। इनसे जलोढ़ मैदान बना।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਬਹੁਤਾ ਮੈਦਾਨ ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਨਾਲ ਬਣਿਆ?",
+      "options": [
+        "ਹਵਾ ਵੱਲੋਂ ਰੇਤ ਜਮ੍ਹਾਂ ਕਰਨਾ",
+        "ਗਲੇਸ਼ੀਅਰਾਂ ਵੱਲੋਂ ਕਟਾਅ",
+        "ਦਰਿਆਵਾਂ ਵੱਲੋਂ ਮਿੱਟੀ ਜਮ੍ਹਾਂ ਕਰਨਾ",
+        "ਸਮੁੰਦਰ ਵੱਲੋਂ ਤਲਛਟ ਜਮ੍ਹਾਂ ਕਰਨਾ"
+      ],
+      "explanation": "ਦਰਿਆਵਾਂ ਨੇ ਨੀਵੀਂ ਜ਼ਮੀਨ ਉੱਤੇ ਰੇਤ, ਗਾਰ ਤੇ ਚੀਕਣੀ ਮਿੱਟੀ ਦੀਆਂ ਪਰਤਾਂ ਵਿਛਾਈਆਂ। ਇਨ੍ਹਾਂ ਤੋਂ ਜਲੋੜ ਮੈਦਾਨ ਬਣਿਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 403,
+    "ql": 17,
+    "difficulty": "Easy",
+    "sources": [
+      "fatehgarhPlan"
+    ],
+    "aliases": [
+      "021"
+    ],
+    "en": {
+      "stem": "Which description best fits the surface of central Punjab away from the hills?",
+      "options": [
+        "Glaciated and rugged",
+        "A series of parallel ridges",
+        "Steep and rocky",
+        "Level to gently sloping"
+      ],
+      "explanation": "River deposits spread across a broad plain. The surface is mostly level, with a gentle regional slope."
+    },
+    "hi": {
+      "stem": "पहाड़ियों से दूर मध्य पंजाब की भूमि कैसी है?",
+      "options": [
+        "हिमाच्छादित और ऊबड़-खाबड़",
+        "समानांतर पहाड़ी धारों की शृंखला",
+        "तीखी ढाल वाला और पथरीला",
+        "समतल से हल्की ढाल वाला"
+      ],
+      "explanation": "नदियों की लाई मिट्टी दूर तक फैली है। इससे बने विस्तृत मैदान में हल्की ढाल है।"
+    },
+    "pa": {
+      "stem": "ਪਹਾੜੀਆਂ ਤੋਂ ਦੂਰ ਮੱਧ ਪੰਜਾਬ ਦੀ ਜ਼ਮੀਨ ਕਿਹੋ ਜਿਹੀ ਹੈ?",
+      "options": [
+        "ਬਰਫ਼ ਨਾਲ ਢੱਕਿਆ ਤੇ ਉੱਚਾ-ਨੀਵਾਂ",
+        "ਇੱਕੋ ਦਿਸ਼ਾ ਵਿੱਚ ਕਈ ਪਹਾੜੀ ਧਾਰਾਂ",
+        "ਤਿੱਖੀ ਢਲਾਣ ਵਾਲਾ ਤੇ ਪਥਰੀਲਾ",
+        "ਪੱਧਰਾ ਜਾਂ ਹਲਕੀ ਢਲਾਣ ਵਾਲਾ"
+      ],
+      "explanation": "ਦਰਿਆਵਾਂ ਦੀ ਲਿਆਂਦੀ ਮਿੱਟੀ ਦੂਰ ਤੱਕ ਫੈਲੀ ਹੈ। ਇਸ ਤੋਂ ਬਣੇ ਖੁੱਲ੍ਹੇ ਮੈਦਾਨ ਵਿੱਚ ਹਲਕੀ ਢਲਾਣ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 404,
+    "ql": 17,
+    "difficulty": "Medium",
+    "sources": [
+      "rajpuraPlan"
+    ],
+    "aliases": [
+      "035"
+    ],
+    "en": {
+      "stem": "Which fine sediment do floods commonly spread across fields along the Ghaggar?",
+      "options": [
+        "Sand",
+        "Silt",
+        "Gravel",
+        "Kankar"
+      ],
+      "explanation": "Slow-moving floodwater leaves a layer of silt. This adds fresh material to the soil surface."
+    },
+    "hi": {
+      "stem": "घग्गर में बाढ़ आने पर खेतों में आम तौर पर कौन-सी महीन तलछट बिछती है?",
+      "options": [
+        "रेत",
+        "गाद",
+        "बजरी",
+        "कंकड़"
+      ],
+      "explanation": "बाढ़ के पानी की गति घटने पर गाद जमती है। इससे मिट्टी पर नई परत बनती है।"
+    },
+    "pa": {
+      "stem": "ਘੱਗਰ ਵਿੱਚ ਹੜ੍ਹ ਆਉਣ ਉੱਤੇ ਖੇਤਾਂ ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀ ਬਰੀਕ ਤਲਛਟ ਵਿਛਦੀ ਹੈ?",
+      "options": [
+        "ਰੇਤ",
+        "ਗਾਰ",
+        "ਬਜਰੀ",
+        "ਕੰਕਰ"
+      ],
+      "explanation": "ਹੜ੍ਹ ਦੇ ਪਾਣੀ ਦੀ ਰਫ਼ਤਾਰ ਘਟਣ ਨਾਲ ਗਾਰ ਜੰਮਦੀ ਹੈ। ਇਸ ਨਾਲ ਮਿੱਟੀ ਉੱਤੇ ਨਵੀਂ ਪਰਤ ਬਣਦੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 405,
+    "ql": 17,
+    "difficulty": "Medium",
+    "sources": [
+      "rajpuraPlan"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "When the Ghaggar spreads over its banks, what favours the settling of suspended sediment?",
+      "options": [
+        "Lower flow velocity",
+        "Higher flow velocity",
+        "Deepening of the channel",
+        "Steeper slope"
+      ],
+      "explanation": "As water slows, its capacity to carry sediment falls. The particles settle on the floodplain."
+    },
+    "hi": {
+      "stem": "घग्गर का पानी किनारों से बाहर फैलने पर किस कारण उसमें तैरती मिट्टी नीचे बैठने लगती है?",
+      "options": [
+        "बहाव की गति कम होना",
+        "बहाव की गति बढ़ना",
+        "धारा का गहरा होना",
+        "ढाल बढ़ना"
+      ],
+      "explanation": "धीमे बहाव में मिट्टी ढोने की क्षमता घटती है। इसलिए कण बाढ़ के मैदान में जम जाते हैं।"
+    },
+    "pa": {
+      "stem": "ਘੱਗਰ ਦਾ ਪਾਣੀ ਕੰਢਿਆਂ ਤੋਂ ਬਾਹਰ ਫੈਲਣ ਉੱਤੇ ਕਿਸ ਕਾਰਨ ਇਸ ਵਿਚਲੀ ਮਿੱਟੀ ਹੇਠਾਂ ਬੈਠਣ ਲੱਗਦੀ ਹੈ?",
+      "options": [
+        "ਵਹਾਅ ਦੀ ਰਫ਼ਤਾਰ ਘਟਣਾ",
+        "ਵਹਾਅ ਦੀ ਰਫ਼ਤਾਰ ਵਧਣਾ",
+        "ਦਰਿਆ ਦਾ ਤਲ ਡੂੰਘਾ ਹੋਣਾ",
+        "ਢਲਾਣ ਵਧਣਾ"
+      ],
+      "explanation": "ਵਹਾਅ ਮੱਠਾ ਪੈਣ ਨਾਲ ਪਾਣੀ ਦੀ ਮਿੱਟੀ ਢੋਣ ਦੀ ਸਮਰੱਥਾ ਘਟਦੀ ਹੈ। ਕਣ ਹੜ੍ਹ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਜਮ੍ਹਾਂ ਹੋ ਜਾਂਦੇ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 406,
+    "ql": 17,
+    "difficulty": "Medium",
+    "sources": [
+      "ab"
+    ],
+    "aliases": [
+      "GAP-1136",
+      "CP004-Q037"
+    ],
+    "en": {
+      "stem": "Which rivers flank the alluvial plain of Amritsar district?",
+      "options": [
+        "Ravi and Chenab",
+        "Beas and Sutlej",
+        "Ravi and Beas",
+        "Chenab and Jhelum"
+      ],
+      "explanation": "Amritsar lies in the Upper Bari Doab. The Ravi and the Beas bound this tract, with the Beas to the east."
+    },
+    "hi": {
+      "stem": "अमृतसर ज़िले के जलोढ़ मैदान के दोनों ओर कौन-सी नदियाँ हैं?",
+      "options": [
+        "रावी और चिनाब",
+        "ब्यास और सतलुज",
+        "रावी और ब्यास",
+        "चिनाब और झेलम"
+      ],
+      "explanation": "अमृतसर ऊपरी बारी दोआब में है। इसकी सीमाएँ रावी और ब्यास बनाती हैं। ब्यास पूर्व की ओर है।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਜਲੋੜ ਮੈਦਾਨ ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਕਿਹੜੇ ਦਰਿਆ ਹਨ?",
+      "options": [
+        "ਰਾਵੀ ਤੇ ਚਨਾਬ",
+        "ਬਿਆਸ ਤੇ ਸਤਲੁਜ",
+        "ਰਾਵੀ ਤੇ ਬਿਆਸ",
+        "ਚਨਾਬ ਤੇ ਜੇਹਲਮ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਉੱਪਰਲੇ ਬਾਰੀ ਦੁਆਬ ਵਿੱਚ ਹੈ। ਇਸ ਦੀਆਂ ਹੱਦਾਂ ਰਾਵੀ ਤੇ ਬਿਆਸ ਬਣਾਉਂਦੇ ਹਨ। ਬਿਆਸ ਪੂਰਬ ਵੱਲ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 407,
+    "ql": 17,
+    "difficulty": "Hard",
+    "sources": [
+      "hargobindpurPlan"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which doab includes the alluvial tract around Sri Hargobindpur?",
+      "options": [
+        "Chaj Doab",
+        "Rachna Doab",
+        "Bist Doab",
+        "Bari Doab"
+      ],
+      "explanation": "Sri Hargobindpur lies on the Bari Doab side of the Beas. The Bist Doab lies across the river towards the Sutlej."
+    },
+    "hi": {
+      "stem": "श्री हरगोबिंदपुर के आसपास का जलोढ़ मैदान किस दोआब में है?",
+      "options": [
+        "चज दोआब",
+        "रचना दोआब",
+        "बिस्त दोआब",
+        "बारी दोआब"
+      ],
+      "explanation": "श्री हरगोबिंदपुर ब्यास के बारी दोआब वाले किनारे पर है। नदी के उस पार सतलुज की ओर बिस्त दोआब है।"
+    },
+    "pa": {
+      "stem": "ਸ੍ਰੀ ਹਰਿਗੋਬਿੰਦਪੁਰ ਨੇੜਲਾ ਜਲੋੜ ਮੈਦਾਨ ਕਿਹੜੇ ਦੁਆਬ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਚੱਜ ਦੁਆਬ",
+        "ਰਚਨਾ ਦੁਆਬ",
+        "ਬਿਸਤ ਦੁਆਬ",
+        "ਬਾਰੀ ਦੁਆਬ"
+      ],
+      "explanation": "ਸ੍ਰੀ ਹਰਿਗੋਬਿੰਦਪੁਰ ਬਿਆਸ ਦੇ ਬਾਰੀ ਦੁਆਬ ਵਾਲੇ ਪਾਸੇ ਹੈ। ਦਰਿਆ ਦੇ ਦੂਜੇ ਪਾਸੇ ਸਤਲੁਜ ਵੱਲ ਬਿਸਤ ਦੁਆਬ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 408,
+    "ql": 17,
+    "difficulty": "Hard",
+    "sources": [
+      "in",
+      "si",
+      "kl"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "What is the local name for the calcareous nodules found in parts of Punjab’s older alluvial soils?",
+      "options": [
+        "Chhamb",
+        "Kankar",
+        "Tibba",
+        "Kallar"
+      ],
+      "explanation": "Calcium carbonate can accumulate in hard nodules called kankar. Kallar refers to salt-affected ground."
+    },
+    "hi": {
+      "stem": "पंजाब की पुरानी जलोढ़ मिट्टी में मिलने वाली चूने की गाँठों को स्थानीय भाषा में क्या कहते हैं?",
+      "options": [
+        "छंब",
+        "कंकड़",
+        "टिब्बा",
+        "कल्लर"
+      ],
+      "explanation": "कैल्शियम कार्बोनेट की कठोर गाँठों को कंकड़ कहते हैं। कल्लर लवण प्रभावित भूमि है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਪੁਰਾਣੀ ਜਲੋੜ ਮਿੱਟੀ ਵਿੱਚ ਮਿਲਦੀਆਂ ਚੂਨੇ ਦੀਆਂ ਗੰਢਾਂ ਨੂੰ ਸਥਾਨਕ ਬੋਲੀ ਵਿੱਚ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਛੰਭ",
+        "ਕੰਕਰ",
+        "ਟਿੱਬਾ",
+        "ਕੱਲਰ"
+      ],
+      "explanation": "ਕੈਲਸ਼ੀਅਮ ਕਾਰਬੋਨੇਟ ਦੀਆਂ ਸਖ਼ਤ ਗੰਢਾਂ ਨੂੰ ਕੰਕਰ ਕਹਿੰਦੇ ਹਨ। ਕੱਲਰ ਲੂਣ ਦੇ ਅਸਰ ਵਾਲੀ ਜ਼ਮੀਨ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 409,
+    "ql": 17,
+    "difficulty": "Medium",
+    "sources": [
+      "du"
+    ],
+    "aliases": [
+      "GAP-1076"
+    ],
+    "en": {
+      "stem": "Which features were levelled in many Bathinda villages to extend cultivation?",
+      "options": [
+        "Sand dunes",
+        "Floodplain",
+        "Foothill plain",
+        "Alluvial plain"
+      ],
+      "explanation": "Wind had piled sand into dunes. Levelling these mounds made larger continuous fields possible."
+    },
+    "hi": {
+      "stem": "बठिंडा के कई गाँवों में खेती का रकबा बढ़ाने के लिए किन भू-आकृतियों को समतल किया गया?",
+      "options": [
+        "रेत के टीले",
+        "बाढ़ का मैदान",
+        "तलहटी का मैदान",
+        "जलोढ़ मैदान"
+      ],
+      "explanation": "हवा से जमा रेत के टीले खेतों के बीच थे। इन्हें समतल करने से खेती के लिए लगातार बड़े भूखंड मिले।"
+    },
+    "pa": {
+      "stem": "ਬਠਿੰਡੇ ਦੇ ਕਈ ਪਿੰਡਾਂ ਵਿੱਚ ਖੇਤੀ ਦਾ ਰਕਬਾ ਵਧਾਉਣ ਲਈ ਕਿਹੜੀਆਂ ਭੂ-ਆਕ੍ਰਿਤੀਆਂ ਪੱਧਰੀਆਂ ਕੀਤੀਆਂ ਗਈਆਂ?",
+      "options": [
+        "ਰੇਤ ਦੇ ਟਿੱਬੇ",
+        "ਹੜ੍ਹ ਦਾ ਮੈਦਾਨ",
+        "ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਿਚਲਾ ਮੈਦਾਨ",
+        "ਜਲੋੜ ਮੈਦਾਨ"
+      ],
+      "explanation": "ਹਵਾ ਨਾਲ ਜਮ੍ਹਾਂ ਹੋਈ ਰੇਤ ਦੇ ਟਿੱਬੇ ਖੇਤਾਂ ਵਿਚਕਾਰ ਸਨ। ਇਨ੍ਹਾਂ ਨੂੰ ਪੱਧਰਾ ਕਰਨ ਨਾਲ ਵੱਡੇ ਇਕੱਠੇ ਖੇਤ ਬਣ ਸਕੇ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 410,
+    "ql": 17,
+    "difficulty": "Hard",
+    "sources": [
+      "kb",
+      "tb",
+      "ch",
+      "kl"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each local term with its meaning.\nA. Chhamb\nB. Kallar\nC. Choe\nD. Tibba\n\n1. Sand mound\n2. Salt-affected ground\n3. Seasonal stream\n4. Marshy hollow",
+      "options": [
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–2  C–3  D–1",
+        "A–1  B–3  C–2  D–4",
+        "A–2  B–3  C–1  D–4"
+      ],
+      "explanation": "The correct matches are Chhamb — Marshy hollow, Kallar — Salt-affected ground, Choe — Seasonal stream, Tibba — Sand mound. A chhamb holds water in low ground, whereas a choe carries runoff."
+    },
+    "hi": {
+      "stem": "हर स्थानीय शब्द का उसके अर्थ से मिलान कीजिए।\nA. छंब\nB. कल्लर\nC. चो\nD. टिब्बा\n\n1. रेत का टीला\n2. लवण प्रभावित भूमि\n3. बरसाती नाला\n4. दलदली गड्ढा",
+      "options": [
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–2  C–3  D–1",
+        "A–1  B–3  C–2  D–4",
+        "A–2  B–3  C–1  D–4"
+      ],
+      "explanation": "सही जोड़ियाँ हैं छंब — दलदली गड्ढा, कल्लर — लवण प्रभावित भूमि, चो — बरसाती नाला, टिब्बा — रेत का टीला। छंब में पानी ठहरता है और चो में बरसाती पानी बहता है।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਸਥਾਨਕ ਸ਼ਬਦ ਨੂੰ ਉਸ ਦੇ ਅਰਥ ਨਾਲ ਮਿਲਾਓ।\nA. ਛੰਭ\nB. ਕੱਲਰ\nC. ਚੋਅ\nD. ਟਿੱਬਾ\n\n1. ਰੇਤ ਦੀ ਢੇਰੀ\n2. ਲੂਣ ਦੇ ਅਸਰ ਵਾਲੀ ਜ਼ਮੀਨ\n3. ਬਰਸਾਤੀ ਨਾਲਾ\n4. ਦਲਦਲੀ ਨੀਵੀਂ ਥਾਂ",
+      "options": [
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–2  C–3  D–1",
+        "A–1  B–3  C–2  D–4",
+        "A–2  B–3  C–1  D–4"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਛੰਭ — ਦਲਦਲੀ ਨੀਵੀਂ ਥਾਂ, ਕੱਲਰ — ਲੂਣ ਦੇ ਅਸਰ ਵਾਲੀ ਜ਼ਮੀਨ, ਚੋਅ — ਬਰਸਾਤੀ ਨਾਲਾ, ਟਿੱਬਾ — ਰੇਤ ਦੀ ਢੇਰੀ। ਛੰਭ ਵਿੱਚ ਪਾਣੀ ਖੜ੍ਹਦਾ ਹੈ ਤੇ ਚੋਅ ਵਿੱਚ ਮੀਂਹ ਦਾ ਪਾਣੀ ਵਗਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 501,
+    "ql": 18,
+    "difficulty": "Easy",
+    "sources": [
+      "kb"
+    ],
+    "aliases": [
+      "028"
+    ],
+    "en": {
+      "stem": "What is a seasonal stream in Punjab’s Kandi belt called?",
+      "options": [
+        "Bet",
+        "Chhamb",
+        "Tibba",
+        "Choe"
+      ],
+      "explanation": "A choe carries runoff from the hills during rain. Its channel can remain dry between storms."
+    },
+    "hi": {
+      "stem": "पंजाब के कंडी क्षेत्र में बहने वाले बरसाती नालों को क्या कहते हैं?",
+      "options": [
+        "बेट",
+        "छंब",
+        "टिब्बा",
+        "चो"
+      ],
+      "explanation": "चो बारिश में पहाड़ियों से पानी लाता है। बरसात के बीच के सूखे दिनों में इसका तल सूखा रह सकता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕੰਢੀ ਖੇਤਰ ਵਿੱਚ ਵਗਦੇ ਬਰਸਾਤੀ ਨਾਲਿਆਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਬੇਟ",
+        "ਛੰਭ",
+        "ਟਿੱਬਾ",
+        "ਚੋਅ"
+      ],
+      "explanation": "ਚੋਅ ਮੀਂਹ ਵੇਲੇ ਪਹਾੜੀਆਂ ਤੋਂ ਪਾਣੀ ਲਿਆਉਂਦਾ ਹੈ। ਮੀਂਹ ਨਾ ਪੈਣ ਉੱਤੇ ਇਸ ਦਾ ਤਲ ਸੁੱਕਾ ਰਹਿ ਸਕਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 502,
+    "ql": 18,
+    "difficulty": "Easy",
+    "sources": [
+      "tb",
+      "du"
+    ],
+    "aliases": [
+      "029"
+    ],
+    "en": {
+      "stem": "What is a mound of windblown sand called in southwestern Punjab?",
+      "options": [
+        "Chhamb",
+        "Choe",
+        "Tibba",
+        "Bet"
+      ],
+      "explanation": "A tibba is a sand dune. Such mounds were once widespread around Bathinda."
+    },
+    "hi": {
+      "stem": "दक्षिण-पश्चिमी पंजाब में हवा से बनी रेत की ऊँची ढेरी को क्या कहते हैं?",
+      "options": [
+        "छंब",
+        "चो",
+        "टिब्बा",
+        "बेट"
+      ],
+      "explanation": "टिब्बा रेत का टीला होता है। बठिंडा के आसपास पहले ऐसे कई टीले थे।"
+    },
+    "pa": {
+      "stem": "ਦੱਖਣ-ਪੱਛਮੀ ਪੰਜਾਬ ਵਿੱਚ ਹਵਾ ਨਾਲ ਬਣੀ ਰੇਤ ਦੀ ਉੱਚੀ ਢੇਰੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਛੰਭ",
+        "ਚੋਅ",
+        "ਟਿੱਬਾ",
+        "ਬੇਟ"
+      ],
+      "explanation": "ਟਿੱਬਾ ਰੇਤ ਦੀ ਉੱਚੀ ਢੇਰੀ ਹੁੰਦੀ ਹੈ। ਬਠਿੰਡੇ ਨੇੜੇ ਪਹਿਲਾਂ ਅਜਿਹੇ ਬਹੁਤ ਸਾਰੇ ਟਿੱਬੇ ਸਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 503,
+    "ql": 18,
+    "difficulty": "Easy",
+    "sources": [
+      "ch"
+    ],
+    "aliases": [
+      "GAP-1074"
+    ],
+    "en": {
+      "stem": "Which local term denotes a low marshy depression in Gurdaspur?",
+      "options": [
+        "Chhamb",
+        "Kankar",
+        "Tibba",
+        "Choe"
+      ],
+      "explanation": "Water collects in a chhamb because it lies below the surrounding ground. Keshopur is an example."
+    },
+    "hi": {
+      "stem": "गुरदासपुर में नीची दलदली जगह को क्या कहते हैं?",
+      "options": [
+        "छंब",
+        "कंकड़",
+        "टिब्बा",
+        "चो"
+      ],
+      "explanation": "छंब आसपास की ज़मीन से नीचा होता है, इसलिए यहाँ पानी ठहरता है। केशोपुर इसका उदाहरण है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਦਾਸਪੁਰ ਵਿੱਚ ਨੀਵੀਂ ਦਲਦਲੀ ਥਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਛੰਭ",
+        "ਕੰਕਰ",
+        "ਟਿੱਬਾ",
+        "ਚੋਅ"
+      ],
+      "explanation": "ਛੰਭ ਆਲੇ-ਦੁਆਲੇ ਦੀ ਜ਼ਮੀਨ ਤੋਂ ਨੀਵਾਂ ਹੁੰਦਾ ਹੈ ਤੇ ਇੱਥੇ ਪਾਣੀ ਖੜ੍ਹ ਜਾਂਦਾ ਹੈ। ਕੇਸ਼ੋਪੁਰ ਇਸ ਦੀ ਮਿਸਾਲ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 504,
+    "ql": 18,
+    "difficulty": "Medium",
+    "sources": [
+      "ch"
+    ],
+    "aliases": [
+      "GAP-1075"
+    ],
+    "en": {
+      "stem": "Along which river does Kahnuwan Chhamb extend?",
+      "options": [
+        "Ghaggar",
+        "Beas",
+        "Ravi",
+        "Sutlej"
+      ],
+      "explanation": "Kahnuwan Chhamb occupies low ground along the Beas in Gurdaspur district. Keshopur is another chhamb in the district."
+    },
+    "hi": {
+      "stem": "काहनूवान छंब किस नदी के किनारे फैला है?",
+      "options": [
+        "घग्गर",
+        "ब्यास",
+        "रावी",
+        "सतलुज"
+      ],
+      "explanation": "काहनूवान छंब गुरदासपुर ज़िले में ब्यास के किनारे नीची भूमि पर है। केशोपुर इसी ज़िले का दूसरा छंब है।"
+    },
+    "pa": {
+      "stem": "ਕਾਹਨੂੰਵਾਨ ਛੰਭ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਨਾਲ ਫੈਲਿਆ ਹੈ?",
+      "options": [
+        "ਘੱਗਰ",
+        "ਬਿਆਸ",
+        "ਰਾਵੀ",
+        "ਸਤਲੁਜ"
+      ],
+      "explanation": "ਕਾਹਨੂੰਵਾਨ ਛੰਭ ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਬਿਆਸ ਕੰਢੇ ਨੀਵੀਂ ਜ਼ਮੀਨ ਉੱਤੇ ਹੈ। ਕੇਸ਼ੋਪੁਰ ਇਸੇ ਜ਼ਿਲ੍ਹੇ ਦਾ ਇੱਕ ਹੋਰ ਛੰਭ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 505,
+    "ql": 18,
+    "difficulty": "Medium",
+    "sources": [
+      "pauKandi",
+      "kb"
+    ],
+    "aliases": [
+      "026"
+    ],
+    "en": {
+      "stem": "In which belt is Punjab Agricultural University’s Ballowal Saunkhri research station located?",
+      "options": [
+        "Bet",
+        "Ghaggar floodplain",
+        "Kandi",
+        "Sand dunes"
+      ],
+      "explanation": "Ballowal Saunkhri is in the Kandi belt. Uneven terrain and seasonal runoff make soil and water conservation important here."
+    },
+    "hi": {
+      "stem": "पंजाब कृषि विश्वविद्यालय का बल्लोवाल सौंखड़ी शोध केंद्र किस पट्टी में है?",
+      "options": [
+        "बेट",
+        "घग्गर का बाढ़ मैदान",
+        "कंडी",
+        "रेत के टीले"
+      ],
+      "explanation": "बल्लोवाल सौंखड़ी कंडी क्षेत्र में है। ऊबड़-खाबड़ भूमि और बरसाती बहाव के कारण यहाँ मिट्टी और पानी का संरक्षण ज़रूरी है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਬੱਲੋਵਾਲ ਸੌਂਖੜੀ ਖੋਜ ਕੇਂਦਰ ਕਿਹੜੀ ਪੱਟੀ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਬੇਟ",
+        "ਘੱਗਰ ਦਾ ਹੜ੍ਹ ਮੈਦਾਨ",
+        "ਕੰਢੀ",
+        "ਰੇਤ ਦੇ ਟਿੱਬੇ"
+      ],
+      "explanation": "ਬੱਲੋਵਾਲ ਸੌਂਖੜੀ ਕੰਢੀ ਖੇਤਰ ਵਿੱਚ ਹੈ। ਉੱਚੀ-ਨੀਵੀਂ ਜ਼ਮੀਨ ਤੇ ਬਰਸਾਤੀ ਵਹਾਅ ਕਾਰਨ ਇੱਥੇ ਮਿੱਟੀ ਤੇ ਪਾਣੀ ਦੀ ਸੰਭਾਲ ਜ਼ਰੂਰੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 506,
+    "ql": 18,
+    "difficulty": "Medium",
+    "sources": [
+      "kb",
+      "pauKandi"
+    ],
+    "aliases": [
+      "027",
+      "030"
+    ],
+    "en": {
+      "stem": "Along which landform does Punjab’s Kandi belt extend?",
+      "options": [
+        "Ghaggar floodplain",
+        "Sand dunes",
+        "Central plain",
+        "Shivalik foothills"
+      ],
+      "explanation": "Kandi follows the Shivalik foothills along the Himachal Pradesh border. Seasonal streams cut across its uneven surface."
+    },
+    "hi": {
+      "stem": "पंजाब की कंडी पट्टी किस भू-आकृति के साथ फैली है?",
+      "options": [
+        "घग्गर का बाढ़ मैदान",
+        "रेत के टीले",
+        "मध्य मैदान",
+        "शिवालिक की तलहटी"
+      ],
+      "explanation": "कंडी हिमाचल प्रदेश की सीमा पर शिवालिक की तलहटी में फैली है। इसकी ऊबड़-खाबड़ ज़मीन से बरसाती नाले गुज़रते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਕੰਢੀ ਪੱਟੀ ਕਿਹੜੇ ਇਲਾਕੇ ਦੇ ਨਾਲ-ਨਾਲ ਫੈਲੀ ਹੈ?",
+      "options": [
+        "ਘੱਗਰ ਦਾ ਹੜ੍ਹ ਮੈਦਾਨ",
+        "ਰੇਤ ਦੇ ਟਿੱਬੇ",
+        "ਕੇਂਦਰੀ ਮੈਦਾਨ",
+        "ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰਾਂ ਵਾਲਾ ਇਲਾਕਾ"
+      ],
+      "explanation": "ਕੰਢੀ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਦੀ ਹੱਦ ਨਾਲ ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਫੈਲੀ ਹੈ। ਇਸ ਦੀ ਉੱਚੀ-ਨੀਵੀਂ ਜ਼ਮੀਨ ਵਿੱਚੋਂ ਚੋਅ ਲੰਘਦੇ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 507,
+    "ql": 18,
+    "difficulty": "Hard",
+    "sources": [
+      "pathankotPlan"
+    ],
+    "aliases": [
+      "025"
+    ],
+    "en": {
+      "stem": "Which three physical tracts are distinguished in the Pathankot master plan?",
+      "options": [
+        "Submontane tract, Kandi and Plain",
+        "Submontane tract, Kandi and Plateau",
+        "Sand dunes, Bet and Plain",
+        "Submontane tract, Sand dunes and Plain"
+      ],
+      "explanation": "The plan separates the submontane tract, Kandi and the plain. Sand dunes and plateaus are outside this classification."
+    },
+    "hi": {
+      "stem": "पठानकोट की महायोजना में कौन-से तीन भौतिक क्षेत्र बताए गए हैं?",
+      "options": [
+        "उपपर्वतीय क्षेत्र, कंडी और मैदान",
+        "उपपर्वतीय क्षेत्र, कंडी और पठार",
+        "रेत के टीले, बेट और मैदान",
+        "उपपर्वतीय क्षेत्र, रेत के टीले और मैदान"
+      ],
+      "explanation": "योजना में उपपर्वतीय क्षेत्र, कंडी और मैदान अलग रखे गए हैं। रेत के टीले और पठार इस वर्गीकरण में शामिल नहीं हैं।"
+    },
+    "pa": {
+      "stem": "ਪਠਾਨਕੋਟ ਦੇ ਮਾਸਟਰ ਪਲਾਨ ਵਿੱਚ ਕਿਹੜੇ ਤਿੰਨ ਭੂਗੋਲਿਕ ਖੇਤਰ ਦੱਸੇ ਗਏ ਹਨ?",
+      "options": [
+        "ਨੀਮ ਪਹਾੜੀ ਇਲਾਕਾ, ਕੰਢੀ ਤੇ ਮੈਦਾਨ",
+        "ਨੀਮ ਪਹਾੜੀ ਇਲਾਕਾ, ਕੰਢੀ ਤੇ ਪਠਾਰ",
+        "ਰੇਤ ਦੇ ਟਿੱਬੇ, ਬੇਟ ਤੇ ਮੈਦਾਨ",
+        "ਨੀਮ ਪਹਾੜੀ ਇਲਾਕਾ, ਰੇਤ ਦੇ ਟਿੱਬੇ ਤੇ ਮੈਦਾਨ"
+      ],
+      "explanation": "ਯੋਜਨਾ ਵਿੱਚ ਨੀਮ ਪਹਾੜੀ ਇਲਾਕਾ, ਕੰਢੀ ਤੇ ਮੈਦਾਨ ਵੱਖਰੇ ਰੱਖੇ ਗਏ ਹਨ। ਰੇਤ ਦੇ ਟਿੱਬੇ ਤੇ ਪਠਾਰ ਇਸ ਵੰਡ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 508,
+    "ql": 18,
+    "difficulty": "Medium",
+    "sources": [
+      "kb"
+    ],
+    "aliases": [
+      "033"
+    ],
+    "en": {
+      "stem": "Which type of erosion is a major concern on the slopes of the Kandi belt?",
+      "options": [
+        "Frost action",
+        "Water erosion",
+        "Wind erosion",
+        "Glacial erosion"
+      ],
+      "explanation": "Water running down bare slopes carries loose soil into choes. This is erosion by flowing water."
+    },
+    "hi": {
+      "stem": "कंडी क्षेत्र की ढलानों पर किस प्रकार का कटाव प्रमुख समस्या है?",
+      "options": [
+        "पाले की क्रिया",
+        "जल अपरदन",
+        "पवन अपरदन",
+        "हिमनदों द्वारा कटाव"
+      ],
+      "explanation": "नंगी ढलानों पर बहता पानी ढीली मिट्टी को चो में ले जाता है। इसे जल अपरदन कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਕੰਢੀ ਖੇਤਰ ਦੀਆਂ ਢਲਾਣਾਂ ਉੱਤੇ ਕਿਸ ਕਿਸਮ ਦਾ ਕਟਾਅ ਮੁੱਖ ਸਮੱਸਿਆ ਹੈ?",
+      "options": [
+        "ਕੋਰੇ ਦਾ ਅਸਰ",
+        "ਪਾਣੀ ਨਾਲ ਮਿੱਟੀ ਦਾ ਕਟਾਅ",
+        "ਹਵਾ ਨਾਲ ਮਿੱਟੀ ਦਾ ਕਟਾਅ",
+        "ਗਲੇਸ਼ੀਅਰਾਂ ਵੱਲੋਂ ਕਟਾਅ"
+      ],
+      "explanation": "ਨੰਗੀਆਂ ਢਲਾਣਾਂ ਉੱਤੇ ਵਗਦਾ ਪਾਣੀ ਢਿੱਲੀ ਮਿੱਟੀ ਨੂੰ ਚੋਆਂ ਵਿੱਚ ਲੈ ਜਾਂਦਾ ਹੈ। ਇਹ ਪਾਣੀ ਨਾਲ ਹੋਣ ਵਾਲਾ ਕਟਾਅ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 509,
+    "ql": 18,
+    "difficulty": "Hard",
+    "sources": [
+      "kb"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which two towns mark the broad extent of Punjab’s Kandi belt along Himachal Pradesh?",
+      "options": [
+        "Jalandhar and Sri Muktsar Sahib",
+        "Bathinda and Sangrur",
+        "Amritsar and Fazilka",
+        "Mohali and Pathankot"
+      ],
+      "explanation": "The belt runs from Mohali to Pathankot along the foothills. Bathinda and Fazilka lie far to the southwest."
+    },
+    "hi": {
+      "stem": "हिमाचल प्रदेश की सीमा पर पंजाब की कंडी पट्टी मोटे तौर पर किन दो शहरों के बीच फैली है?",
+      "options": [
+        "जालंधर और श्री मुक्तसर साहिब",
+        "बठिंडा और संगरूर",
+        "अमृतसर और फ़ाज़िल्का",
+        "मोहाली और पठानकोट"
+      ],
+      "explanation": "यह पट्टी तलहटी में मोहाली से पठानकोट तक है। बठिंडा और फ़ाज़िल्का इससे दूर दक्षिण-पश्चिम में हैं।"
+    },
+    "pa": {
+      "stem": "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਦੀ ਹੱਦ ਨਾਲ ਪੰਜਾਬ ਦੀ ਕੰਢੀ ਪੱਟੀ ਮੋਟੇ ਤੌਰ ਉੱਤੇ ਕਿਹੜੇ ਦੋ ਸ਼ਹਿਰਾਂ ਵਿਚਕਾਰ ਫੈਲੀ ਹੈ?",
+      "options": [
+        "ਜਲੰਧਰ ਤੇ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+        "ਬਠਿੰਡਾ ਤੇ ਸੰਗਰੂਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਫ਼ਾਜ਼ਿਲਕਾ",
+        "ਮੁਹਾਲੀ ਤੇ ਪਠਾਨਕੋਟ"
+      ],
+      "explanation": "ਇਹ ਪੱਟੀ ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਮੁਹਾਲੀ ਤੋਂ ਪਠਾਨਕੋਟ ਤੱਕ ਹੈ। ਬਠਿੰਡਾ ਤੇ ਫ਼ਾਜ਼ਿਲਕਾ ਇਸ ਤੋਂ ਦੂਰ ਦੱਖਣ-ਪੱਛਮ ਵੱਲ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 510,
+    "ql": 18,
+    "difficulty": "Medium",
+    "sources": [
+      "kb"
+    ],
+    "aliases": [
+      "GAP-1274"
+    ],
+    "en": {
+      "stem": "Why can a dry choe near Hoshiarpur rise suddenly during a monsoon storm?",
+      "options": [
+        "Seepage from distant canals",
+        "Seasonal melting of glaciers",
+        "Rapid runoff from nearby hills",
+        "Gradual rise of the water table"
+      ],
+      "explanation": "Rain falling on the Shivalik slopes drains rapidly into the channel. Even rain upstream can cause a flash flood downstream."
+    },
+    "hi": {
+      "stem": "मानसून की तेज़ बारिश में होशियारपुर के पास सूखे चो में अचानक पानी क्यों बढ़ सकता है?",
+      "options": [
+        "दूर की नहरों से रिसाव",
+        "हिमनदों का मौसमी पिघलना",
+        "पास की पहाड़ियों से तेज़ बहाव",
+        "भूजल स्तर का धीरे-धीरे बढ़ना"
+      ],
+      "explanation": "शिवालिक की ढलानों का पानी तेज़ी से चो में पहुँचता है। ऊपर की ओर हुई बारिश भी नीचे अचानक बाढ़ ला सकती है।"
+    },
+    "pa": {
+      "stem": "ਮੌਨਸੂਨ ਦੇ ਤੇਜ਼ ਮੀਂਹ ਵੇਲੇ ਹੁਸ਼ਿਆਰਪੁਰ ਨੇੜੇ ਸੁੱਕੇ ਚੋਅ ਵਿੱਚ ਅਚਾਨਕ ਪਾਣੀ ਕਿਉਂ ਵਧ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "ਦੂਰ ਦੀਆਂ ਨਹਿਰਾਂ ਵਿੱਚੋਂ ਰਿਸਾਅ",
+        "ਗਲੇਸ਼ੀਅਰਾਂ ਦਾ ਮੌਸਮੀ ਪਿਘਲਣਾ",
+        "ਨੇੜਲੀਆਂ ਪਹਾੜੀਆਂ ਤੋਂ ਤੇਜ਼ ਵਹਾਅ",
+        "ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦਾ ਹੌਲੀ-ਹੌਲੀ ਉੱਪਰ ਆਉਣਾ"
+      ],
+      "explanation": "ਸ਼ਿਵਾਲਿਕ ਦੀਆਂ ਢਲਾਣਾਂ ਦਾ ਪਾਣੀ ਤੇਜ਼ੀ ਨਾਲ ਚੋਅ ਵਿੱਚ ਆਉਂਦਾ ਹੈ। ਉੱਪਰ ਪਿਆ ਮੀਂਹ ਵੀ ਹੇਠਾਂ ਅਚਾਨਕ ਹੜ੍ਹ ਲਿਆ ਸਕਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 511,
+    "ql": 18,
+    "difficulty": "Hard",
+    "sources": [
+      "kb"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Besides providing irrigation water, what benefit can come from holding back monsoon runoff in Kandi?",
+      "options": [
+        "Groundwater recharge",
+        "Faster surface runoff",
+        "Water erosion",
+        "Deeper gullies"
+      ],
+      "explanation": "Water held in a pond has more time to seep into the ground. This can replenish groundwater."
+    },
+    "hi": {
+      "stem": "कंडी में बरसाती पानी रोकने से सिंचाई के अलावा क्या लाभ हो सकता है?",
+      "options": [
+        "भूजल पुनर्भरण",
+        "सतही बहाव में तेज़ी",
+        "जल अपरदन",
+        "गहरी अवनालिकाएँ"
+      ],
+      "explanation": "तालाब में रुके पानी को ज़मीन में रिसने का अधिक समय मिलता है। इससे भूजल की भरपाई हो सकती है।"
+    },
+    "pa": {
+      "stem": "ਕੰਢੀ ਵਿੱਚ ਬਰਸਾਤੀ ਪਾਣੀ ਰੋਕਣ ਨਾਲ ਸਿੰਚਾਈ ਤੋਂ ਇਲਾਵਾ ਹੋਰ ਕੀ ਲਾਭ ਹੋ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦੀ ਭਰਪਾਈ",
+        "ਸਤਹੀ ਵਹਾਅ ਵਿੱਚ ਤੇਜ਼ੀ",
+        "ਪਾਣੀ ਨਾਲ ਮਿੱਟੀ ਦਾ ਕਟਾਅ",
+        "ਡੂੰਘੀਆਂ ਖੱਡਾਂ"
+      ],
+      "explanation": "ਛੱਪੜ ਵਿੱਚ ਰੁਕੇ ਪਾਣੀ ਨੂੰ ਜ਼ਮੀਨ ਵਿੱਚ ਰਿਸਣ ਲਈ ਵੱਧ ਸਮਾਂ ਮਿਲਦਾ ਹੈ। ਇਸ ਨਾਲ ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦੀ ਭਰਪਾਈ ਹੋ ਸਕਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 601,
+    "ql": 19,
+    "difficulty": "Easy",
+    "sources": [
+      "pt"
+    ],
+    "aliases": [
+      "GAP-965"
+    ],
+    "en": {
+      "stem": "Which city lies close to the Chakki stream on the approach to the Kangra hills?",
+      "options": [
+        "Rupnagar",
+        "Hoshiarpur",
+        "Pathankot",
+        "Gurdaspur"
+      ],
+      "explanation": "The Chakki flows near Pathankot. The city stands at the foot of the hills leading towards Kangra and Dalhousie."
+    },
+    "hi": {
+      "stem": "कांगड़ा की पहाड़ियों की ओर जाते समय चक्की खड्ड के पास कौन-सा शहर पड़ता है?",
+      "options": [
+        "रूपनगर",
+        "होशियारपुर",
+        "पठानकोट",
+        "गुरदासपुर"
+      ],
+      "explanation": "चक्की खड्ड पठानकोट के पास बहती है। यह शहर कांगड़ा और डलहौज़ी की ओर जाने वाली पहाड़ियों की तलहटी में है।"
+    },
+    "pa": {
+      "stem": "ਕਾਂਗੜੇ ਦੀਆਂ ਪਹਾੜੀਆਂ ਵੱਲ ਜਾਂਦਿਆਂ ਚੱਕੀ ਖੱਡ ਨੇੜੇ ਕਿਹੜਾ ਸ਼ਹਿਰ ਪੈਂਦਾ ਹੈ?",
+      "options": [
+        "ਰੂਪਨਗਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਪਠਾਨਕੋਟ",
+        "ਗੁਰਦਾਸਪੁਰ"
+      ],
+      "explanation": "ਚੱਕੀ ਖੱਡ ਪਠਾਨਕੋਟ ਨੇੜੇ ਵਗਦੀ ਹੈ। ਇਹ ਸ਼ਹਿਰ ਕਾਂਗੜੇ ਤੇ ਡਲਹੌਜ਼ੀ ਵੱਲ ਜਾਂਦੀਆਂ ਪਹਾੜੀਆਂ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 602,
+    "ql": 19,
+    "difficulty": "Medium",
+    "sources": [
+      "hs"
+    ],
+    "aliases": [
+      "GAP-964"
+    ],
+    "en": {
+      "stem": "Which Punjab district shares a boundary with both Kangra and Una in Himachal Pradesh?",
+      "options": [
+        "Hoshiarpur",
+        "Gurdaspur",
+        "Rupnagar",
+        "Pathankot"
+      ],
+      "explanation": "Kangra and Una adjoin Hoshiarpur on the northeast. The Beas runs along its northwestern side."
+    },
+    "hi": {
+      "stem": "पंजाब के किस ज़िले की सीमा हिमाचल प्रदेश के कांगड़ा और ऊना दोनों से लगती है?",
+      "options": [
+        "होशियारपुर",
+        "गुरदासपुर",
+        "रूपनगर",
+        "पठानकोट"
+      ],
+      "explanation": "होशियारपुर के उत्तर-पूर्व में कांगड़ा और ऊना हैं। इसके उत्तर-पश्चिम में ब्यास बहती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੀ ਹੱਦ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਦੇ ਕਾਂਗੜਾ ਤੇ ਊਨਾ ਦੋਵਾਂ ਨਾਲ ਲੱਗਦੀ ਹੈ?",
+      "options": [
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਰੂਪਨਗਰ",
+        "ਪਠਾਨਕੋਟ"
+      ],
+      "explanation": "ਹੁਸ਼ਿਆਰਪੁਰ ਦੇ ਉੱਤਰ-ਪੂਰਬ ਵੱਲ ਕਾਂਗੜਾ ਤੇ ਊਨਾ ਹਨ। ਇਸ ਦੇ ਉੱਤਰ-ਪੱਛਮ ਵੱਲ ਬਿਆਸ ਵਗਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 603,
+    "ql": 19,
+    "difficulty": "Medium",
+    "sources": [
+      "hs"
+    ],
+    "aliases": [
+      "GAP-966"
+    ],
+    "en": {
+      "stem": "Which river runs along the northwestern side of Hoshiarpur district?",
+      "options": [
+        "Sutlej",
+        "Ravi",
+        "Chakki",
+        "Beas"
+      ],
+      "explanation": "Hoshiarpur lies in Bist Doab. The Beas marks its northwestern side, while the hills rise to the northeast."
+    },
+    "hi": {
+      "stem": "होशियारपुर ज़िले के उत्तर-पश्चिम में कौन-सी नदी बहती है?",
+      "options": [
+        "सतलुज",
+        "रावी",
+        "चक्की",
+        "ब्यास"
+      ],
+      "explanation": "होशियारपुर बिस्त दोआब में है। इसके उत्तर-पश्चिम में ब्यास और उत्तर-पूर्व में पहाड़ियाँ हैं।"
+    },
+    "pa": {
+      "stem": "ਹੁਸ਼ਿਆਰਪੁਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਉੱਤਰ-ਪੱਛਮ ਵੱਲ ਕਿਹੜਾ ਦਰਿਆ ਵਗਦਾ ਹੈ?",
+      "options": [
+        "ਸਤਲੁਜ",
+        "ਰਾਵੀ",
+        "ਚੱਕੀ",
+        "ਬਿਆਸ"
+      ],
+      "explanation": "ਹੁਸ਼ਿਆਰਪੁਰ ਬਿਸਤ ਦੁਆਬ ਵਿੱਚ ਹੈ। ਇਸ ਦੇ ਉੱਤਰ-ਪੱਛਮ ਵੱਲ ਬਿਆਸ ਤੇ ਉੱਤਰ-ਪੂਰਬ ਵੱਲ ਪਹਾੜੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 604,
+    "ql": 19,
+    "difficulty": "Easy",
+    "sources": [
+      "hill",
+      "pu"
+    ],
+    "aliases": [
+      "031",
+      "034"
+    ],
+    "en": {
+      "stem": "Which hills rise along the northeastern edge of the Punjab plain near Chandigarh?",
+      "options": [
+        "Vindhyas",
+        "Shivaliks",
+        "Pir Panjal",
+        "Aravallis"
+      ],
+      "explanation": "Chandigarh lies at the foot of the Shivaliks. These are the outer hills of the Himalayas."
+    },
+    "hi": {
+      "stem": "चंडीगढ़ के पास पंजाब के मैदान के उत्तर-पूर्वी किनारे पर कौन-सी पहाड़ियाँ हैं?",
+      "options": [
+        "विंध्य",
+        "शिवालिक",
+        "पीर पंजाल",
+        "अरावली"
+      ],
+      "explanation": "चंडीगढ़ शिवालिक की तलहटी में है। शिवालिक हिमालय की सबसे बाहरी पहाड़ियाँ हैं।"
+    },
+    "pa": {
+      "stem": "ਚੰਡੀਗੜ੍ਹ ਨੇੜੇ ਪੰਜਾਬ ਦੇ ਮੈਦਾਨ ਦੇ ਉੱਤਰ-ਪੂਰਬੀ ਕਿਨਾਰੇ ਉੱਤੇ ਕਿਹੜੀਆਂ ਪਹਾੜੀਆਂ ਹਨ?",
+      "options": [
+        "ਵਿੰਧਿਆ",
+        "ਸ਼ਿਵਾਲਿਕ",
+        "ਪੀਰ ਪੰਜਾਲ",
+        "ਅਰਾਵਲੀ"
+      ],
+      "explanation": "ਚੰਡੀਗੜ੍ਹ ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਹੈ। ਸ਼ਿਵਾਲਿਕ ਹਿਮਾਲਿਆ ਦੀਆਂ ਸਭ ਤੋਂ ਬਾਹਰਲੀਆਂ ਪਹਾੜੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 605,
+    "ql": 19,
+    "difficulty": "Medium",
+    "sources": [
+      "ch"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Keshopur and Kahnuwan are two marshy depressions in which district?",
+      "options": [
+        "Hoshiarpur",
+        "Kapurthala",
+        "Pathankot",
+        "Gurdaspur"
+      ],
+      "explanation": "Both are in Gurdaspur district. Keshopur lies north of Gurdaspur town and Kahnuwan Chhamb stretches along the Beas."
+    },
+    "hi": {
+      "stem": "केशोपुर और काहनूवान के दलदली क्षेत्र किस ज़िले में हैं?",
+      "options": [
+        "होशियारपुर",
+        "कपूरथला",
+        "पठानकोट",
+        "गुरदासपुर"
+      ],
+      "explanation": "दोनों गुरदासपुर ज़िले में हैं। केशोपुर शहर के उत्तर में है और काहनूवान छंब ब्यास के किनारे फैला है।"
+    },
+    "pa": {
+      "stem": "ਕੇਸ਼ੋਪੁਰ ਤੇ ਕਾਹਨੂੰਵਾਨ ਦੇ ਛੰਭ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਕਪੂਰਥਲਾ",
+        "ਪਠਾਨਕੋਟ",
+        "ਗੁਰਦਾਸਪੁਰ"
+      ],
+      "explanation": "ਦੋਵੇਂ ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਕੇਸ਼ੋਪੁਰ ਸ਼ਹਿਰ ਦੇ ਉੱਤਰ ਵੱਲ ਹੈ ਤੇ ਕਾਹਨੂੰਵਾਨ ਛੰਭ ਬਿਆਸ ਕੰਢੇ ਫੈਲਿਆ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 606,
+    "ql": 19,
+    "difficulty": "Hard",
+    "sources": [
+      "si"
+    ],
+    "aliases": [
+      "GAP-1137"
+    ],
+    "en": {
+      "stem": "Which two problems are especially serious in the irrigated sierozem soils of Sri Muktsar Sahib?",
+      "options": [
+        "Acidity and peat formation",
+        "Salinity and alkalinity",
+        "Leaching and acidity",
+        "Wind erosion and frost heave"
+      ],
+      "explanation": "The district survey identifies excess soluble salts and high alkalinity. Both can hinder crop growth."
+    },
+    "hi": {
+      "stem": "श्री मुक्तसर साहिब की सिंचित सिरोज़ेम मिट्टी में कौन-सी दो समस्याएँ विशेष रूप से गंभीर हैं?",
+      "options": [
+        "अम्लता और पीट बनना",
+        "लवणता और क्षारीयता",
+        "निक्षालन और अम्लता",
+        "पवन कटाव और पाले से मिट्टी का उठना"
+      ],
+      "explanation": "ज़िला सर्वेक्षण में घुलनशील लवणों की अधिकता और क्षारीयता बताई गई हैं। दोनों से फसल की बढ़वार रुक सकती है।"
+    },
+    "pa": {
+      "stem": "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਦੀ ਸਿੰਜਾਈ ਵਾਲੀ ਸਿਰੋਜ਼ੈਮ ਮਿੱਟੀ ਵਿੱਚ ਕਿਹੜੀਆਂ ਦੋ ਸਮੱਸਿਆਵਾਂ ਖ਼ਾਸ ਤੌਰ ਉੱਤੇ ਗੰਭੀਰ ਹਨ?",
+      "options": [
+        "ਤੇਜ਼ਾਬੀਪਣ ਤੇ ਪੀਟ ਬਣਨਾ",
+        "ਲੂਣ ਤੇ ਖਾਰ ਦੀ ਵਧੇਰੇ ਮਾਤਰਾ",
+        "ਤੱਤਾਂ ਦਾ ਧੁਲਣਾ ਤੇ ਤੇਜ਼ਾਬੀਪਣ",
+        "ਹਵਾ ਨਾਲ ਕਟਾਅ ਤੇ ਪਾਲੇ ਨਾਲ ਮਿੱਟੀ ਦਾ ਉੱਠਣਾ"
+      ],
+      "explanation": "ਜ਼ਿਲ੍ਹਾ ਸਰਵੇਖਣ ਵਿੱਚ ਘੁਲਣਸ਼ੀਲ ਲੂਣਾਂ ਦੀ ਬਹੁਤਾਤ ਤੇ ਵੱਧ ਖਾਰ ਦਾ ਜ਼ਿਕਰ ਹੈ। ਦੋਵੇਂ ਫ਼ਸਲ ਦਾ ਵਾਧਾ ਰੋਕ ਸਕਦੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 607,
+    "ql": 19,
+    "difficulty": "Easy",
+    "sources": [
+      "kl"
+    ],
+    "aliases": [
+      "GAP-1135"
+    ],
+    "en": {
+      "stem": "What does the term ‘kallar’ describe in the context of Punjab’s farmland?",
+      "options": [
+        "Salt-affected ground",
+        "Marshy hollow",
+        "Floodplain",
+        "Sand mound"
+      ],
+      "explanation": "In kallar land, salts can accumulate near the surface as water evaporates. A pale crust may appear on the soil."
+    },
+    "hi": {
+      "stem": "पंजाब की खेती में ‘कल्लर’ किस प्रकार की भूमि को कहते हैं?",
+      "options": [
+        "लवण प्रभावित भूमि",
+        "दलदली गड्ढा",
+        "बाढ़ का मैदान",
+        "रेत का टीला"
+      ],
+      "explanation": "कल्लर भूमि में पानी सूखने पर लवण सतह के पास जमा हो सकते हैं। मिट्टी पर सफ़ेद परत दिख सकती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਖੇਤੀ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ‘ਕੱਲਰ’ ਕਿਹੋ ਜਿਹੀ ਜ਼ਮੀਨ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਲੂਣ ਦੇ ਅਸਰ ਵਾਲੀ ਜ਼ਮੀਨ",
+        "ਦਲਦਲੀ ਨੀਵੀਂ ਥਾਂ",
+        "ਹੜ੍ਹ ਦਾ ਮੈਦਾਨ",
+        "ਰੇਤ ਦੀ ਢੇਰੀ"
+      ],
+      "explanation": "ਕੱਲਰ ਵਾਲੀ ਜ਼ਮੀਨ ਵਿੱਚ ਪਾਣੀ ਸੁੱਕਣ ਨਾਲ ਲੂਣ ਸਤਹ ਨੇੜੇ ਜਮ੍ਹਾਂ ਹੋ ਸਕਦੇ ਹਨ। ਮਿੱਟੀ ਉੱਤੇ ਚਿੱਟੀ ਪਰਤ ਦਿਸ ਸਕਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 608,
+    "ql": 19,
+    "difficulty": "Medium",
+    "sources": [
+      "rp",
+      "ng"
+    ],
+    "aliases": [
+      "GAP-1077"
+    ],
+    "en": {
+      "stem": "Which river links Nangal, Sri Anandpur Sahib and Rupnagar on a map of Punjab?",
+      "options": [
+        "Ghaggar",
+        "Beas",
+        "Sutlej",
+        "Ravi"
+      ],
+      "explanation": "The Sutlej passes through Rupnagar district. Nangal is upstream of Rupnagar and the Anandpur Sahib area lies between them."
+    },
+    "hi": {
+      "stem": "पंजाब के मानचित्र पर नंगल, श्री आनंदपुर साहिब और रूपनगर किस नदी के पास हैं?",
+      "options": [
+        "घग्गर",
+        "ब्यास",
+        "सतलुज",
+        "रावी"
+      ],
+      "explanation": "सतलुज रूपनगर ज़िले से बहती है। नंगल नदी के ऊपरी बहाव पर है और आनंदपुर साहिब का इलाका नंगल और रूपनगर के बीच है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਨਕਸ਼ੇ ਉੱਤੇ ਨੰਗਲ, ਸ੍ਰੀ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਤੇ ਰੂਪਨਗਰ ਕਿਹੜੇ ਦਰਿਆ ਨੇੜੇ ਹਨ?",
+      "options": [
+        "ਘੱਗਰ",
+        "ਬਿਆਸ",
+        "ਸਤਲੁਜ",
+        "ਰਾਵੀ"
+      ],
+      "explanation": "ਸਤਲੁਜ ਰੂਪਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚੋਂ ਵਗਦਾ ਹੈ। ਨੰਗਲ ਦਰਿਆ ਦੇ ਉੱਪਰਲੇ ਵਹਾਅ ਉੱਤੇ ਹੈ ਤੇ ਅਨੰਦਪੁਰ ਸਾਹਿਬ ਦਾ ਇਲਾਕਾ ਨੰਗਲ ਤੇ ਰੂਪਨਗਰ ਵਿਚਕਾਰ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 609,
+    "ql": 19,
+    "difficulty": "Hard",
+    "sources": [
+      "bar"
+    ],
+    "aliases": [
+      "GAP-967"
+    ],
+    "en": {
+      "stem": "In which doab of historical Punjab was Sandal Bar situated?",
+      "options": [
+        "Bist Doab",
+        "Chaj Doab",
+        "Rachna Doab",
+        "Bari Doab"
+      ],
+      "explanation": "Sandal Bar occupied part of Rachna Doab between the Ravi and the Chenab. This tract is now in Pakistan."
+    },
+    "hi": {
+      "stem": "ऐतिहासिक पंजाब का सांदल बार किस दोआब में था?",
+      "options": [
+        "बिस्त दोआब",
+        "चज दोआब",
+        "रचना दोआब",
+        "बारी दोआब"
+      ],
+      "explanation": "सांदल बार रावी और चिनाब के बीच रचना दोआब का हिस्सा था। यह इलाका अब पाकिस्तान में है।"
+    },
+    "pa": {
+      "stem": "ਇਤਿਹਾਸਕ ਪੰਜਾਬ ਦਾ ਸਾਂਦਲ ਬਾਰ ਕਿਹੜੇ ਦੁਆਬ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਬਿਸਤ ਦੁਆਬ",
+        "ਚੱਜ ਦੁਆਬ",
+        "ਰਚਨਾ ਦੁਆਬ",
+        "ਬਾਰੀ ਦੁਆਬ"
+      ],
+      "explanation": "ਸਾਂਦਲ ਬਾਰ ਰਾਵੀ ਤੇ ਚਨਾਬ ਵਿਚਕਾਰ ਰਚਨਾ ਦੁਆਬ ਦਾ ਹਿੱਸਾ ਸੀ। ਇਹ ਇਲਾਕਾ ਹੁਣ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 610,
+    "ql": 19,
+    "difficulty": "Hard",
+    "sources": [
+      "gd"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which districts adjoin Gurdaspur to the north and south, respectively?",
+      "options": [
+        "Pathankot and Kapurthala",
+        "Kapurthala and Pathankot",
+        "Amritsar and Hoshiarpur",
+        "Hoshiarpur and Amritsar"
+      ],
+      "explanation": "Pathankot lies to the north of Gurdaspur and Kapurthala to its south. Amritsar adjoins it on the southwest."
+    },
+    "hi": {
+      "stem": "गुरदासपुर के उत्तर और दक्षिण में क्रमशः कौन-से ज़िले लगते हैं?",
+      "options": [
+        "पठानकोट और कपूरथला",
+        "कपूरथला और पठानकोट",
+        "अमृतसर और होशियारपुर",
+        "होशियारपुर और अमृतसर"
+      ],
+      "explanation": "गुरदासपुर के उत्तर में पठानकोट और दक्षिण में कपूरथला है। अमृतसर दक्षिण-पश्चिम में है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਦਾਸਪੁਰ ਦੇ ਉੱਤਰ ਤੇ ਦੱਖਣ ਵੱਲ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਲੱਗਦੇ ਹਨ?",
+      "options": [
+        "ਪਠਾਨਕੋਟ ਤੇ ਕਪੂਰਥਲਾ",
+        "ਕਪੂਰਥਲਾ ਤੇ ਪਠਾਨਕੋਟ",
+        "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ ਤੇ ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਗੁਰਦਾਸਪੁਰ ਦੇ ਉੱਤਰ ਵੱਲ ਪਠਾਨਕੋਟ ਤੇ ਦੱਖਣ ਵੱਲ ਕਪੂਰਥਲਾ ਹੈ। ਅੰਮ੍ਰਿਤਸਰ ਦੱਖਣ-ਪੱਛਮ ਵੱਲ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 611,
+    "ql": 19,
+    "difficulty": "Hard",
+    "sources": [
+      "pt",
+      "rajpuraPlan",
+      "hargobindpurPlan",
+      "rp"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each place with a nearby river or stream.\nA. Pathankot\nB. Rajpura\nC. Sri Hargobindpur\nD. Nangal\n\n1. Chakki\n2. Sutlej\n3. Ghaggar\n4. Beas",
+      "options": [
+        "A–2  B–4  C–3  D–1",
+        "A–1  B–3  C–4  D–2",
+        "A–3  B–4  C–2  D–1",
+        "A–4  B–2  C–1  D–3"
+      ],
+      "explanation": "The correct matches are Pathankot — Chakki, Rajpura — Ghaggar, Sri Hargobindpur — Beas, Nangal — Sutlej. The plain near Sri Hargobindpur slopes towards the Beas, while Nangal is on the Sutlej."
+    },
+    "hi": {
+      "stem": "हर स्थान का पास की नदी या धारा से मिलान कीजिए।\nA. पठानकोट\nB. राजपुरा\nC. श्री हरगोबिंदपुर\nD. नंगल\n\n1. चक्की\n2. सतलुज\n3. घग्गर\n4. ब्यास",
+      "options": [
+        "A–2  B–4  C–3  D–1",
+        "A–1  B–3  C–4  D–2",
+        "A–3  B–4  C–2  D–1",
+        "A–4  B–2  C–1  D–3"
+      ],
+      "explanation": "सही जोड़ियाँ हैं पठानकोट — चक्की, राजपुरा — घग्गर, श्री हरगोबिंदपुर — ब्यास, नंगल — सतलुज। श्री हरगोबिंदपुर के मैदान की ढाल ब्यास की ओर है और नंगल सतलुज पर है।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਥਾਂ ਨੂੰ ਉਸ ਦੇ ਨੇੜਲੇ ਦਰਿਆ ਜਾਂ ਖੱਡ ਨਾਲ ਮਿਲਾਓ।\nA. ਪਠਾਨਕੋਟ\nB. ਰਾਜਪੁਰਾ\nC. ਸ੍ਰੀ ਹਰਿਗੋਬਿੰਦਪੁਰ\nD. ਨੰਗਲ\n\n1. ਚੱਕੀ\n2. ਸਤਲੁਜ\n3. ਘੱਗਰ\n4. ਬਿਆਸ",
+      "options": [
+        "A–2  B–4  C–3  D–1",
+        "A–1  B–3  C–4  D–2",
+        "A–3  B–4  C–2  D–1",
+        "A–4  B–2  C–1  D–3"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਪਠਾਨਕੋਟ — ਚੱਕੀ, ਰਾਜਪੁਰਾ — ਘੱਗਰ, ਸ੍ਰੀ ਹਰਿਗੋਬਿੰਦਪੁਰ — ਬਿਆਸ, ਨੰਗਲ — ਸਤਲੁਜ। ਸ੍ਰੀ ਹਰਿਗੋਬਿੰਦਪੁਰ ਦੇ ਮੈਦਾਨ ਦੀ ਢਲਾਣ ਬਿਆਸ ਵੱਲ ਹੈ ਤੇ ਨੰਗਲ ਸਤਲੁਜ ਕੰਢੇ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 701,
+    "ql": 20,
+    "difficulty": "Medium",
+    "sources": [
+      "kb",
+      "du",
+      "fatehgarhPlan"
+    ],
+    "aliases": [
+      "038"
+    ],
+    "en": {
+      "stem": "Which sequence represents a journey across Punjab from the northeast to the southwest?",
+      "options": [
+        "Sand dunes → Central plain → Shivalik foothills",
+        "Shivalik foothills → Sand dunes → Central plain",
+        "Central plain → Shivalik foothills → Sand dunes",
+        "Shivalik foothills → Central plain → Sand dunes"
+      ],
+      "explanation": "From the Shivalik foothills the land opens into the central plain. Sand dunes occur farther southwest around Bathinda."
+    },
+    "hi": {
+      "stem": "पंजाब में उत्तर-पूर्व से दक्षिण-पश्चिम की ओर जाने पर भू-आकृतियाँ किस क्रम में आती हैं?",
+      "options": [
+        "रेत के टीले → मध्य मैदान → शिवालिक की तलहटी",
+        "शिवालिक की तलहटी → रेत के टीले → मध्य मैदान",
+        "मध्य मैदान → शिवालिक की तलहटी → रेत के टीले",
+        "शिवालिक की तलहटी → मध्य मैदान → रेत के टीले"
+      ],
+      "explanation": "शिवालिक की तलहटी के बाद मध्य मैदान आता है। आगे दक्षिण-पश्चिम में बठिंडा के पास रेत के टीले मिलते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਉੱਤਰ-ਪੂਰਬ ਤੋਂ ਦੱਖਣ-ਪੱਛਮ ਵੱਲ ਜਾਣ ਵੇਲੇ ਭੂ-ਆਕ੍ਰਿਤੀਆਂ ਕਿਸ ਕ੍ਰਮ ਵਿੱਚ ਆਉਂਦੀਆਂ ਹਨ?",
+      "options": [
+        "ਰੇਤ ਦੇ ਟਿੱਬੇ → ਕੇਂਦਰੀ ਮੈਦਾਨ → ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰਾਂ ਵਾਲਾ ਇਲਾਕਾ",
+        "ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰਾਂ ਵਾਲਾ ਇਲਾਕਾ → ਰੇਤ ਦੇ ਟਿੱਬੇ → ਕੇਂਦਰੀ ਮੈਦਾਨ",
+        "ਕੇਂਦਰੀ ਮੈਦਾਨ → ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰਾਂ ਵਾਲਾ ਇਲਾਕਾ → ਰੇਤ ਦੇ ਟਿੱਬੇ",
+        "ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰਾਂ ਵਾਲਾ ਇਲਾਕਾ → ਕੇਂਦਰੀ ਮੈਦਾਨ → ਰੇਤ ਦੇ ਟਿੱਬੇ"
+      ],
+      "explanation": "ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰਾਂ ਤੋਂ ਅੱਗੇ ਮੱਧ ਦਾ ਮੈਦਾਨ ਆਉਂਦਾ ਹੈ। ਹੋਰ ਦੱਖਣ-ਪੱਛਮ ਵੱਲ ਬਠਿੰਡੇ ਨੇੜੇ ਰੇਤ ਦੇ ਟਿੱਬੇ ਮਿਲਦੇ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 702,
+    "ql": 20,
+    "difficulty": "Easy",
+    "sources": [
+      "ch",
+      "du",
+      "kb"
+    ],
+    "aliases": [
+      "605"
+    ],
+    "en": {
+      "stem": "Which districts are known for Kahnuwan Chhamb and extensive sand dunes, respectively?",
+      "options": [
+        "Hoshiarpur and Pathankot",
+        "Pathankot and Hoshiarpur",
+        "Gurdaspur and Bathinda",
+        "Bathinda and Gurdaspur"
+      ],
+      "explanation": "Kahnuwan is a marsh in Gurdaspur. Sand dunes were a widespread feature of rural Bathinda."
+    },
+    "hi": {
+      "stem": "काहनूवान छंब और रेत के विस्तृत टीलों के लिए क्रमशः कौन-से ज़िले जाने जाते हैं?",
+      "options": [
+        "होशियारपुर और पठानकोट",
+        "पठानकोट और होशियारपुर",
+        "गुरदासपुर और बठिंडा",
+        "बठिंडा और गुरदासपुर"
+      ],
+      "explanation": "काहनूवान गुरदासपुर का दलदली इलाका है। बठिंडा के गाँवों में रेत के टीले आम थे।"
+    },
+    "pa": {
+      "stem": "ਕਾਹਨੂੰਵਾਨ ਛੰਭ ਤੇ ਰੇਤ ਦੇ ਦੂਰ ਤੱਕ ਫੈਲੇ ਟਿੱਬਿਆਂ ਲਈ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਜਾਣੇ ਜਾਂਦੇ ਹਨ?",
+      "options": [
+        "ਹੁਸ਼ਿਆਰਪੁਰ ਤੇ ਪਠਾਨਕੋਟ",
+        "ਪਠਾਨਕੋਟ ਤੇ ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਗੁਰਦਾਸਪੁਰ ਤੇ ਬਠਿੰਡਾ",
+        "ਬਠਿੰਡਾ ਤੇ ਗੁਰਦਾਸਪੁਰ"
+      ],
+      "explanation": "ਕਾਹਨੂੰਵਾਨ ਗੁਰਦਾਸਪੁਰ ਦਾ ਦਲਦਲੀ ਇਲਾਕਾ ਹੈ। ਬਠਿੰਡੇ ਦੇ ਪਿੰਡਾਂ ਵਿੱਚ ਰੇਤ ਦੇ ਟਿੱਬੇ ਆਮ ਸਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 703,
+    "ql": 20,
+    "difficulty": "Medium",
+    "sources": [
+      "mj",
+      "hs",
+      "ab"
+    ],
+    "aliases": [
+      "CP004-Q029"
+    ],
+    "en": {
+      "stem": "Which sequence gives the river boundaries of Bari and Bist Doabs from west to east?",
+      "options": [
+        "Ravi → Beas → Sutlej",
+        "Ravi → Sutlej → Beas",
+        "Beas → Ravi → Sutlej",
+        "Sutlej → Beas → Ravi"
+      ],
+      "explanation": "The Ravi and Beas bound Bari Doab. The Beas is also the western boundary of Bist Doab, which extends east to the Sutlej."
+    },
+    "hi": {
+      "stem": "पश्चिम से पूर्व की ओर बारी और बिस्त दोआब की सीमाएँ बनाने वाली नदियों का क्रम क्या है?",
+      "options": [
+        "रावी → ब्यास → सतलुज",
+        "रावी → सतलुज → ब्यास",
+        "ब्यास → रावी → सतलुज",
+        "सतलुज → ब्यास → रावी"
+      ],
+      "explanation": "बारी दोआब रावी और ब्यास के बीच है। ब्यास से आगे सतलुज तक बिस्त दोआब है।"
+    },
+    "pa": {
+      "stem": "ਪੱਛਮ ਤੋਂ ਪੂਰਬ ਵੱਲ ਬਾਰੀ ਤੇ ਬਿਸਤ ਦੁਆਬ ਦੀਆਂ ਹੱਦਾਂ ਬਣਾਉਣ ਵਾਲੇ ਦਰਿਆਵਾਂ ਦਾ ਕ੍ਰਮ ਕੀ ਹੈ?",
+      "options": [
+        "ਰਾਵੀ → ਬਿਆਸ → ਸਤਲੁਜ",
+        "ਰਾਵੀ → ਸਤਲੁਜ → ਬਿਆਸ",
+        "ਬਿਆਸ → ਰਾਵੀ → ਸਤਲੁਜ",
+        "ਸਤਲੁਜ → ਬਿਆਸ → ਰਾਵੀ"
+      ],
+      "explanation": "ਬਾਰੀ ਦੁਆਬ ਰਾਵੀ ਤੇ ਬਿਆਸ ਵਿਚਕਾਰ ਹੈ। ਬਿਆਸ ਤੋਂ ਅੱਗੇ ਸਤਲੁਜ ਤੱਕ ਬਿਸਤ ਦੁਆਬ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 704,
+    "ql": 20,
+    "difficulty": "Medium",
+    "sources": [
+      "rajpuraPlan",
+      "kb",
+      "du"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which river is correctly paired with the landform described in the Rajpura master plan?",
+      "options": [
+        "Beas — Upland plain",
+        "Ghaggar — Floodplain",
+        "Sutlej — Foothill plain",
+        "Ravi — Floodplain"
+      ],
+      "explanation": "The plan identifies a floodplain along the Ghaggar. It also distinguishes an upland plain and a foothill plain crossed by choes."
+    },
+    "hi": {
+      "stem": "राजपुरा की महायोजना में बताई गई भू-आकृति के साथ किस नदी की जोड़ी सही है?",
+      "options": [
+        "ब्यास — ऊँचा मैदान",
+        "घग्गर — बाढ़ का मैदान",
+        "सतलुज — तलहटी का मैदान",
+        "रावी — बाढ़ का मैदान"
+      ],
+      "explanation": "योजना में घग्गर का बाढ़ मैदान, ऊँचा मैदान और बरसाती नालों वाला तलहटी का मैदान अलग-अलग हैं।"
+    },
+    "pa": {
+      "stem": "ਰਾਜਪੁਰੇ ਦੇ ਮਾਸਟਰ ਪਲਾਨ ਵਿੱਚ ਦੱਸੀ ਭੂ-ਆਕ੍ਰਿਤੀ ਨਾਲ ਕਿਹੜੇ ਦਰਿਆ ਦੀ ਜੋੜੀ ਸਹੀ ਹੈ?",
+      "options": [
+        "ਬਿਆਸ — ਉੱਚਾ ਮੈਦਾਨ",
+        "ਘੱਗਰ — ਹੜ੍ਹ ਦਾ ਮੈਦਾਨ",
+        "ਸਤਲੁਜ — ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਿਚਲਾ ਮੈਦਾਨ",
+        "ਰਾਵੀ — ਹੜ੍ਹ ਦਾ ਮੈਦਾਨ"
+      ],
+      "explanation": "ਯੋਜਨਾ ਵਿੱਚ ਘੱਗਰ ਦਾ ਹੜ੍ਹ ਮੈਦਾਨ, ਉੱਚਾ ਮੈਦਾਨ ਤੇ ਚੋਆਂ ਵਾਲਾ ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਦਾ ਮੈਦਾਨ ਵੱਖਰੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 705,
+    "ql": 20,
+    "difficulty": "Hard",
+    "sources": [
+      "du",
+      "kb"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "I. Choes carry water throughout the year.\nII. Tibbas are formed by river deposition.\nWhich statements are correct?",
+      "options": [
+        "Both I and II",
+        "II only",
+        "I only",
+        "Neither I nor II"
+      ],
+      "explanation": "Choes are seasonal streams. Tibbas are dunes made of windblown sand."
+    },
+    "hi": {
+      "stem": "I. चो में साल भर पानी बहता है।\nII. टिब्बे नदी की लाई मिट्टी से बनते हैं।\nकौन-से कथन सही हैं?",
+      "options": [
+        "I और II दोनों",
+        "केवल II",
+        "केवल I",
+        "न I, न II"
+      ],
+      "explanation": "चो बरसाती नाले हैं। टिब्बे हवा से जमा रेत के टीले हैं।"
+    },
+    "pa": {
+      "stem": "I. ਚੋਆਂ ਵਿੱਚ ਸਾਰਾ ਸਾਲ ਪਾਣੀ ਵਗਦਾ ਹੈ।\nII. ਟਿੱਬੇ ਦਰਿਆ ਦੀ ਲਿਆਂਦੀ ਮਿੱਟੀ ਨਾਲ ਬਣਦੇ ਹਨ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II",
+        "ਸਿਰਫ਼ I",
+        "ਨਾ I ਤੇ ਨਾ II"
+      ],
+      "explanation": "ਚੋਅ ਬਰਸਾਤੀ ਨਾਲੇ ਹਨ। ਟਿੱਬੇ ਹਵਾ ਨਾਲ ਉੱਡ ਕੇ ਆਈ ਰੇਤ ਦੇ ਬਣਦੇ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 706,
+    "ql": 20,
+    "difficulty": "Hard",
+    "sources": [
+      "mj",
+      "kb",
+      "bathindaPlan"
+    ],
+    "aliases": [
+      "041"
+    ],
+    "en": {
+      "stem": "I. The Kandi belt lies in the southwestern plains.\nII. Bathinda lies in Malwa.\nWhich statements are correct?",
+      "options": [
+        "II only",
+        "Neither I nor II",
+        "I only",
+        "Both I and II"
+      ],
+      "explanation": "Kandi follows the Shivalik foothills in the northeast. Bathinda lies south of the Sutlej in Malwa."
+    },
+    "hi": {
+      "stem": "I. कंडी पट्टी दक्षिण-पश्चिमी मैदानों में है।\nII. बठिंडा मालवा में है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "केवल II",
+        "न I, न II",
+        "केवल I",
+        "I और II दोनों"
+      ],
+      "explanation": "कंडी उत्तर-पूर्व में शिवालिक की तलहटी में है। बठिंडा सतलुज के दक्षिण में मालवा में है।"
+    },
+    "pa": {
+      "stem": "I. ਕੰਢੀ ਪੱਟੀ ਦੱਖਣ-ਪੱਛਮੀ ਮੈਦਾਨਾਂ ਵਿੱਚ ਹੈ।\nII. ਬਠਿੰਡਾ ਮਾਲਵੇ ਵਿੱਚ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ II",
+        "ਨਾ I ਤੇ ਨਾ II",
+        "ਸਿਰਫ਼ I",
+        "I ਤੇ II ਦੋਵੇਂ"
+      ],
+      "explanation": "ਕੰਢੀ ਉੱਤਰ-ਪੂਰਬ ਵਿੱਚ ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਹੈ। ਬਠਿੰਡਾ ਸਤਲੁਜ ਦੇ ਦੱਖਣ ਵੱਲ ਮਾਲਵੇ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 707,
+    "ql": 20,
+    "difficulty": "Hard",
+    "sources": [
+      "ab",
+      "du"
+    ],
+    "aliases": [
+      "039"
+    ],
+    "en": {
+      "stem": "I. The Amritsar plain contains river deposits.\nII. Levelling dunes has altered parts of Bathinda’s landscape.\nWhich statements are correct?",
+      "options": [
+        "I only",
+        "Both I and II",
+        "Neither I nor II",
+        "II only"
+      ],
+      "explanation": "Amritsar has alluvial deposits from natural processes. In Bathinda, farmers changed the terrain to expand cultivation."
+    },
+    "hi": {
+      "stem": "I. अमृतसर के मैदान में नदियों की लाई मिट्टी है।\nII. टीलों को समतल करने से बठिंडा के कुछ हिस्सों का स्वरूप बदला है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "केवल I",
+        "I और II दोनों",
+        "न I, न II",
+        "केवल II"
+      ],
+      "explanation": "अमृतसर में जलोढ़ मिट्टी प्राकृतिक रूप से जमा हुई। बठिंडा में किसानों ने खेती बढ़ाने के लिए टीले पाटे।"
+    },
+    "pa": {
+      "stem": "I. ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਦਰਿਆਵਾਂ ਦੀ ਲਿਆਂਦੀ ਮਿੱਟੀ ਹੈ।\nII. ਟਿੱਬੇ ਪੱਧਰੇ ਕਰਨ ਨਾਲ ਬਠਿੰਡੇ ਦੇ ਕੁਝ ਹਿੱਸਿਆਂ ਦਾ ਸਰੂਪ ਬਦਲਿਆ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਨਾ I ਤੇ ਨਾ II",
+        "ਸਿਰਫ਼ II"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਜਲੋੜ ਮਿੱਟੀ ਕੁਦਰਤੀ ਤੌਰ ਉੱਤੇ ਜਮ੍ਹਾਂ ਹੋਈ। ਬਠਿੰਡੇ ਵਿੱਚ ਕਿਸਾਨਾਂ ਨੇ ਖੇਤੀ ਵਧਾਉਣ ਲਈ ਟਿੱਬੇ ਪੱਧਰੇ ਕੀਤੇ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 708,
+    "ql": 20,
+    "difficulty": "Hard",
+    "sources": [
+      "hs",
+      "do",
+      "ludhianaPlan"
+    ],
+    "aliases": [
+      "037"
+    ],
+    "en": {
+      "stem": "I. Jalandhar and Hoshiarpur are in Doaba.\nII. Ludhiana is in Majha.\nWhich statements are correct?",
+      "options": [
+        "Neither I nor II",
+        "Both I and II",
+        "I only",
+        "II only"
+      ],
+      "explanation": "Jalandhar and Hoshiarpur lie between the Beas and the Sutlej. Ludhiana lies south of the Sutlej in Malwa."
+    },
+    "hi": {
+      "stem": "I. जालंधर और होशियारपुर दोआबा में हैं।\nII. लुधियाना माझा में है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "न I, न II",
+        "I और II दोनों",
+        "केवल I",
+        "केवल II"
+      ],
+      "explanation": "जालंधर और होशियारपुर ब्यास और सतलुज के बीच हैं। लुधियाना सतलुज के दक्षिण में मालवा में है।"
+    },
+    "pa": {
+      "stem": "I. ਜਲੰਧਰ ਤੇ ਹੁਸ਼ਿਆਰਪੁਰ ਦੁਆਬੇ ਵਿੱਚ ਹਨ।\nII. ਲੁਧਿਆਣਾ ਮਾਝੇ ਵਿੱਚ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਨਾ I ਤੇ ਨਾ II",
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ I",
+        "ਸਿਰਫ਼ II"
+      ],
+      "explanation": "ਜਲੰਧਰ ਤੇ ਹੁਸ਼ਿਆਰਪੁਰ ਬਿਆਸ ਤੇ ਸਤਲੁਜ ਵਿਚਕਾਰ ਹਨ। ਲੁਧਿਆਣਾ ਸਤਲੁਜ ਦੇ ਦੱਖਣ ਵੱਲ ਮਾਲਵੇ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 709,
+    "ql": 20,
+    "difficulty": "Hard",
+    "sources": [
+      "gd",
+      "ch",
+      "hs",
+      "du",
+      "pt"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each place with its geographical feature.\nA. Kahnuwan\nB. Hoshiarpur\nC. Bathinda\nD. Pathankot\n\n1. Sand dunes\n2. Chakki\n3. Kandi\n4. Chhamb",
+      "options": [
+        "A–3  B–1  C–2  D–4",
+        "A–2  B–1  C–3  D–4",
+        "A–1  B–2  C–4  D–3",
+        "A–4  B–3  C–1  D–2"
+      ],
+      "explanation": "The correct matches are Kahnuwan — Chhamb, Hoshiarpur — Kandi, Bathinda — Sand dunes, Pathankot — Chakki. Kahnuwan is low and marshy, while the Bathinda landscape includes windblown sand."
+    },
+    "hi": {
+      "stem": "हर जगह का उसकी भौगोलिक विशेषता से मिलान कीजिए।\nA. काहनूवान\nB. होशियारपुर\nC. बठिंडा\nD. पठानकोट\n\n1. रेत के टीले\n2. चक्की\n3. कंडी\n4. छंब",
+      "options": [
+        "A–3  B–1  C–2  D–4",
+        "A–2  B–1  C–3  D–4",
+        "A–1  B–2  C–4  D–3",
+        "A–4  B–3  C–1  D–2"
+      ],
+      "explanation": "सही जोड़ियाँ हैं काहनूवान — छंब, होशियारपुर — कंडी, बठिंडा — रेत के टीले, पठानकोट — चक्की। काहनूवान की भूमि नीची और दलदली है। बठिंडा में हवा से जमा रेत मिलती है।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਥਾਂ ਨੂੰ ਉਸ ਦੀ ਭੂਗੋਲਿਕ ਵਿਸ਼ੇਸ਼ਤਾ ਨਾਲ ਮਿਲਾਓ।\nA. ਕਾਹਨੂੰਵਾਨ\nB. ਹੁਸ਼ਿਆਰਪੁਰ\nC. ਬਠਿੰਡਾ\nD. ਪਠਾਨਕੋਟ\n\n1. ਰੇਤ ਦੇ ਟਿੱਬੇ\n2. ਚੱਕੀ\n3. ਕੰਢੀ\n4. ਛੰਭ",
+      "options": [
+        "A–3  B–1  C–2  D–4",
+        "A–2  B–1  C–3  D–4",
+        "A–1  B–2  C–4  D–3",
+        "A–4  B–3  C–1  D–2"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਕਾਹਨੂੰਵਾਨ — ਛੰਭ, ਹੁਸ਼ਿਆਰਪੁਰ — ਕੰਢੀ, ਬਠਿੰਡਾ — ਰੇਤ ਦੇ ਟਿੱਬੇ, ਪਠਾਨਕੋਟ — ਚੱਕੀ। ਕਾਹਨੂੰਵਾਨ ਦੀ ਜ਼ਮੀਨ ਨੀਵੀਂ ਤੇ ਦਲਦਲੀ ਹੈ। ਬਠਿੰਡੇ ਵਿੱਚ ਹਵਾ ਨਾਲ ਜਮ੍ਹਾਂ ਹੋਈ ਰੇਤ ਮਿਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 710,
+    "ql": 20,
+    "difficulty": "Hard",
+    "sources": [
+      "hs",
+      "do",
+      "ab",
+      "hargobindpurPlan",
+      "bar"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each place or tract with its doab.\nA. Sandal Bar\nB. Jalandhar\nC. Sri Hargobindpur\n\n1. Bist Doab\n2. Bari Doab\n3. Rachna Doab",
+      "options": [
+        "A–2  B–3  C–1",
+        "A–2  B–1  C–3",
+        "A–3  B–1  C–2",
+        "A–1  B–2  C–3"
+      ],
+      "explanation": "The correct matches are Sandal Bar — Rachna Doab, Jalandhar — Bist Doab, Sri Hargobindpur — Bari Doab. The Beas separates the Bari and Bist doabs. Rachna lies west of the Ravi."
+    },
+    "hi": {
+      "stem": "हर स्थान या इलाके का उसके दोआब से मिलान कीजिए।\nA. सांदल बार\nB. जालंधर\nC. श्री हरगोबिंदपुर\n\n1. बिस्त दोआब\n2. बारी दोआब\n3. रचना दोआब",
+      "options": [
+        "A–2  B–3  C–1",
+        "A–2  B–1  C–3",
+        "A–3  B–1  C–2",
+        "A–1  B–2  C–3"
+      ],
+      "explanation": "सही जोड़ियाँ हैं सांदल बार — रचना दोआब, जालंधर — बिस्त दोआब, श्री हरगोबिंदपुर — बारी दोआब। ब्यास बारी और बिस्त दोआब को अलग करती है। रचना दोआब रावी के पश्चिम में है।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਥਾਂ ਜਾਂ ਇਲਾਕੇ ਨੂੰ ਉਸ ਦੇ ਦੁਆਬ ਨਾਲ ਮਿਲਾਓ।\nA. ਸਾਂਦਲ ਬਾਰ\nB. ਜਲੰਧਰ\nC. ਸ੍ਰੀ ਹਰਿਗੋਬਿੰਦਪੁਰ\n\n1. ਬਿਸਤ ਦੁਆਬ\n2. ਬਾਰੀ ਦੁਆਬ\n3. ਰਚਨਾ ਦੁਆਬ",
+      "options": [
+        "A–2  B–3  C–1",
+        "A–2  B–1  C–3",
+        "A–3  B–1  C–2",
+        "A–1  B–2  C–3"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਸਾਂਦਲ ਬਾਰ — ਰਚਨਾ ਦੁਆਬ, ਜਲੰਧਰ — ਬਿਸਤ ਦੁਆਬ, ਸ੍ਰੀ ਹਰਿਗੋਬਿੰਦਪੁਰ — ਬਾਰੀ ਦੁਆਬ। ਬਿਆਸ ਬਾਰੀ ਤੇ ਬਿਸਤ ਦੁਆਬ ਨੂੰ ਵੱਖ ਕਰਦਾ ਹੈ। ਰਚਨਾ ਦੁਆਬ ਰਾਵੀ ਦੇ ਪੱਛਮ ਵੱਲ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 711,
+    "ql": 20,
+    "difficulty": "Hard",
+    "sources": [
+      "ch",
+      "du",
+      "kb",
+      "rajpuraPlan"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each place with its local terrain.\nA. Keshopur\nB. Ballowal Saunkhri\nC. Rajpura\nD. Bathinda\n\n1. Sand dunes\n2. Ghaggar floodplain\n3. Marshy hollow\n4. Kandi",
+      "options": [
+        "A–3  B–4  C–2  D–1",
+        "A–1  B–2  C–4  D–3",
+        "A–4  B–2  C–1  D–3",
+        "A–2  B–1  C–3  D–4"
+      ],
+      "explanation": "The correct matches are Keshopur — Marshy hollow, Ballowal Saunkhri — Kandi, Rajpura — Ghaggar floodplain, Bathinda — Sand dunes. Keshopur holds water in a depression, while the Ghaggar can spread over low ground near Rajpura."
+    },
+    "hi": {
+      "stem": "हर स्थान का वहाँ के भू-स्वरूप से मिलान कीजिए।\nA. केशोपुर\nB. बल्लोवाल सौंखड़ी\nC. राजपुरा\nD. बठिंडा\n\n1. रेत के टीले\n2. घग्गर का बाढ़ मैदान\n3. दलदली गड्ढा\n4. कंडी",
+      "options": [
+        "A–3  B–4  C–2  D–1",
+        "A–1  B–2  C–4  D–3",
+        "A–4  B–2  C–1  D–3",
+        "A–2  B–1  C–3  D–4"
+      ],
+      "explanation": "सही जोड़ियाँ हैं केशोपुर — दलदली गड्ढा, बल्लोवाल सौंखड़ी — कंडी, राजपुरा — घग्गर का बाढ़ मैदान, बठिंडा — रेत के टीले। केशोपुर में नीची जगह पर पानी ठहरता है। राजपुरा के पास घग्गर का पानी निचली भूमि पर फैल सकता है।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਥਾਂ ਨੂੰ ਉੱਥੋਂ ਦੀ ਜ਼ਮੀਨ ਦੀ ਬਣਤਰ ਨਾਲ ਮਿਲਾਓ।\nA. ਕੇਸ਼ੋਪੁਰ\nB. ਬੱਲੋਵਾਲ ਸੌਂਖੜੀ\nC. ਰਾਜਪੁਰਾ\nD. ਬਠਿੰਡਾ\n\n1. ਰੇਤ ਦੇ ਟਿੱਬੇ\n2. ਘੱਗਰ ਦਾ ਹੜ੍ਹ ਮੈਦਾਨ\n3. ਦਲਦਲੀ ਨੀਵੀਂ ਥਾਂ\n4. ਕੰਢੀ",
+      "options": [
+        "A–3  B–4  C–2  D–1",
+        "A–1  B–2  C–4  D–3",
+        "A–4  B–2  C–1  D–3",
+        "A–2  B–1  C–3  D–4"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਕੇਸ਼ੋਪੁਰ — ਦਲਦਲੀ ਨੀਵੀਂ ਥਾਂ, ਬੱਲੋਵਾਲ ਸੌਂਖੜੀ — ਕੰਢੀ, ਰਾਜਪੁਰਾ — ਘੱਗਰ ਦਾ ਹੜ੍ਹ ਮੈਦਾਨ, ਬਠਿੰਡਾ — ਰੇਤ ਦੇ ਟਿੱਬੇ। ਕੇਸ਼ੋਪੁਰ ਵਿੱਚ ਨੀਵੀਂ ਥਾਂ ਉੱਤੇ ਪਾਣੀ ਖੜ੍ਹਦਾ ਹੈ। ਰਾਜਪੁਰੇ ਨੇੜੇ ਘੱਗਰ ਦਾ ਪਾਣੀ ਨੀਵੀਂ ਜ਼ਮੀਨ ਉੱਤੇ ਫੈਲ ਸਕਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 712,
+    "ql": 20,
+    "difficulty": "Hard",
+    "sources": [
+      "pt",
+      "gd",
+      "hs",
+      "ng",
+      "ch",
+      "rp"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each district with a stream, lake or wetland in it.\nA. Pathankot\nB. Gurdaspur\nC. Hoshiarpur\nD. Rupnagar\n\n1. Kahnuwan Chhamb\n2. Chakki\n3. Nangal Lake\n4. Beas along the northwestern boundary",
+      "options": [
+        "A–1  B–4  C–3  D–2",
+        "A–2  B–1  C–4  D–3",
+        "A–4  B–3  C–2  D–1",
+        "A–3  B–4  C–1  D–2"
+      ],
+      "explanation": "The Chakki flows near Pathankot. Kahnuwan Chhamb lies in Gurdaspur, and Nangal Lake in Rupnagar. The Beas runs along the northwest of Hoshiarpur."
+    },
+    "hi": {
+      "stem": "प्रत्येक ज़िले का उसके जलस्रोत से मिलान कीजिए।\nA. पठानकोट\nB. गुरदासपुर\nC. होशियारपुर\nD. रूपनगर\n\n1. काहनूवान छंब\n2. चक्की खड्ड\n3. नंगल झील\n4. उत्तर-पश्चिमी सीमा पर ब्यास",
+      "options": [
+        "A–1  B–4  C–3  D–2",
+        "A–2  B–1  C–4  D–3",
+        "A–4  B–3  C–2  D–1",
+        "A–3  B–4  C–1  D–2"
+      ],
+      "explanation": "चक्की पठानकोट के पास बहती है। काहनूवान छंब गुरदासपुर में और नंगल झील रूपनगर में है। ब्यास होशियारपुर की उत्तर-पश्चिमी सीमा पर बहती है।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਜ਼ਿਲ੍ਹੇ ਨੂੰ ਉਸ ਦੇ ਜਲ ਸਰੋਤ ਨਾਲ ਮਿਲਾਓ।\nA. ਪਠਾਨਕੋਟ\nB. ਗੁਰਦਾਸਪੁਰ\nC. ਹੁਸ਼ਿਆਰਪੁਰ\nD. ਰੂਪਨਗਰ\n\n1. ਕਾਹਨੂੰਵਾਨ ਛੰਭ\n2. ਚੱਕੀ ਖੱਡ\n3. ਨੰਗਲ ਝੀਲ\n4. ਉੱਤਰ-ਪੱਛਮੀ ਹੱਦ ਉੱਤੇ ਬਿਆਸ",
+      "options": [
+        "A–1  B–4  C–3  D–2",
+        "A–2  B–1  C–4  D–3",
+        "A–4  B–3  C–2  D–1",
+        "A–3  B–4  C–1  D–2"
+      ],
+      "explanation": "ਚੱਕੀ ਖੱਡ ਪਠਾਨਕੋਟ ਨੇੜੇ ਵਗਦੀ ਹੈ। ਕਾਹਨੂੰਵਾਨ ਛੰਭ ਗੁਰਦਾਸਪੁਰ ਵਿੱਚ ਤੇ ਨੰਗਲ ਝੀਲ ਰੂਪਨਗਰ ਵਿੱਚ ਹੈ। ਬਿਆਸ ਹੁਸ਼ਿਆਰਪੁਰ ਦੀ ਉੱਤਰ-ਪੱਛਮੀ ਹੱਦ ਉੱਤੇ ਵਗਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  }
+]

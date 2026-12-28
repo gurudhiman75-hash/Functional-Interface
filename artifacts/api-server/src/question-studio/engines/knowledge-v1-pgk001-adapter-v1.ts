@@ -1,3 +1,4 @@
+import regionRows from "../../knowledge-v1/punjab-gk/pgk-cp003-regions-v2.json";
 import administrationRows from "../../knowledge-v1/punjab-gk/pgk-cp002-administration-v2.json";
 import profileRows from "../../knowledge-v1/punjab-gk/pgk-cp001-profile-v2.json";
 import {
@@ -383,30 +384,43 @@ const adminId = (n: number) => "PGK-001-CP002-Q" + String(n).padStart(3, "0");
 const adminGapAliases = new Set(["PGK-001-GAP-1026", "PGK-001-GAP-1032"]);
 const retiredAdminGaps = new Set([710, 711, 712, 713, 714, 715, 1273].map(n => "PGK-001-GAP-" + n));
 const bankedAdmin = new Set([12, 14, 19, 20, 21].map(adminId));
+const regionCp = "PGK-001-CP-003";
+const regionId = (n: number) => "PGK-001-CP003-Q" + String(n).padStart(3, "0");
+const bankedRegions = new Set([3, 12].map(regionId));
+// Replacements now participate in QL filtering. The extension catalogue still handles replay.
+const retiredRegionGaps = new Set(regionRows.flatMap(row =>
+  row.aliases.filter(id => id.startsWith("GAP-")).map(id => "PGK-001-" + id)));
+
+const regionCrossAliases = new Set(regionRows.flatMap(row =>
+  row.aliases.filter(id => /^(CP|QL-)/.test(id)).map(id => "PGK-001-" + id)));
+
 function retired(row: RegisteredPgkQuestion) {
   return (row.cpId === profileCp && !bankedProfile.has(row.englishQuestionId)) ||
-    (row.cpId === adminCp && !bankedAdmin.has(row.englishQuestionId));
+    (row.cpId === adminCp && !bankedAdmin.has(row.englishQuestionId)) ||
+    (row.cpId === regionCp && !bankedRegions.has(row.englishQuestionId));
 }
 
 // V1 remains the immutable replay catalogue. Revised items have their own IDs
 // (Q101–Q135 refer back to Q001–Q035), so old translations cannot drift.
 function activeCorpus(language: "en" | "hi" | "pa"): readonly RegisteredPgkQuestion[] {
   const legacy = PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language];
-  const additions = [...profileRows, ...administrationRows].map((entry): RegisteredPgkQuestion => {
+  const register = (
+    entries: readonly (typeof profileRows[number] | typeof administrationRows[number] | typeof regionRows[number])[],
+    cpId: string, makeId: (n: number) => string, prefix: string, first: number, last: number,
+  ) => entries.map((entry): RegisteredPgkQuestion => {
     const profile = "key" in entry;
-    const prefix = profile ? "PGK-PROFILE-" : "PGK-ADMIN-";
-    const englishQuestionId = profile ? profileId(entry.id) : adminId(entry.id);
+    const englishQuestionId = makeId(entry.id);
     const questionId = language === "en" ? englishQuestionId : englishQuestionId + "-" + language.toUpperCase();
     const { stem, options, explanation } = entry[language];
     const { difficulty, correctIndex } = entry;
-    if (!Number.isInteger(entry.ql) || entry.ql < (profile ? 1 : 7) || entry.ql > (profile ? 6 : 13) ||
+    if (!Number.isInteger(entry.ql) || entry.ql < first || entry.ql > last ||
         !(difficulty === "Easy" || difficulty === "Medium" || difficulty === "Hard") ||
         !stem.trim() || !explanation.trim() || !options[correctIndex] ||
         options.length !== 4 || new Set(options.map(value => value.trim())).size !== 4) {
       throw new Error("Invalid Punjab GK question " + questionId);
     }
     return Object.freeze({
-      questionId, englishQuestionId, language, cpId: profile ? profileCp : adminCp,
+      questionId, englishQuestionId, language, cpId,
       qlId: "PGK-001-QL-" + String(entry.ql).padStart(3, "0"),
       stem, options: Object.freeze([...options]), correctIndex, explanation, difficulty,
       canonicalAnswer: options[correctIndex]!,
@@ -416,7 +430,9 @@ function activeCorpus(language: "en" | "hi" | "pa"): readonly RegisteredPgkQuest
   });
   return Object.freeze([
     ...legacy.filter(row => !retired(row)),
-    ...additions,
+    ...register(profileRows, profileCp, profileId, "PGK-PROFILE-", 1, 6),
+    ...register(administrationRows, adminCp, adminId, "PGK-ADMIN-", 7, 13),
+    ...register(regionRows, regionCp, regionId, "PGK-REGION-", 14, 20),
   ]);
 }
 
@@ -448,6 +464,7 @@ const pgkEquivalentFacts: readonly (readonly string[])[] = [
   ["CP001-Q009", "CP001-Q032"],
   ["CP001-Q026", "CP001-Q030"],
   ["CP001-Q013", "CP003-Q001"],
+  ["CP003-Q003", "CP003-Q006", "CP003-Q007", "CP003-Q012"],
   ["CP001-Q014", "QL-140-R01"],
   ["CP001-Q015", "QL-140-R02", "QL-140-R04", "GAP-1286"],
   ["CP002-Q007", "CP002-Q010"],
@@ -488,18 +505,23 @@ for (const { id } of profileRows) {
 }
 
 // Include retired core IDs and gap questions in both read and write exclusions.
-for (const { id, aliases } of administrationRows) {
-  if (!aliases.length) continue;
-  const ids = aliases.map(alias => /^\d{3}$/.test(alias) ? adminId(Number(alias)) : "PGK-001-" + alias);
-  ids.push(adminId(id));
-  const keys = new Set(ids.map(member => pgkFactIds.get(member) ?? member));
-  const key = ids[0]!;
-  // An alias can bridge two existing groups, including a banked question.
-  for (const [member, previous] of pgkFactIds) {
-    if (keys.has(previous)) pgkFactIds.set(member, key);
+function registerAliases(rows: readonly { id: number; aliases: readonly string[] }[], makeId: (n: number) => string) {
+  for (const { id, aliases } of rows) {
+    if (!aliases.length) continue;
+    const ids = aliases.map(alias => /^\d{3}$/.test(alias) ? makeId(Number(alias)) : "PGK-001-" + alias);
+    ids.push(makeId(id));
+    const keys = new Set(ids.map(member => pgkFactIds.get(member) ?? member));
+    const key = ids[0]!;
+    // An alias can bridge two existing groups, including a banked question.
+    for (const [member, previous] of pgkFactIds) {
+      if (keys.has(previous)) pgkFactIds.set(member, key);
+    }
+    for (const member of ids) pgkFactIds.set(member, key);
   }
-  for (const member of ids) pgkFactIds.set(member, key);
 }
+registerAliases(administrationRows, adminId);
+registerAliases(regionRows, regionId);
+
 
 function pgkBaseId(id: string) {
   return id.replace(/-(?:EN|HI|PA)$/, "");
@@ -703,6 +725,7 @@ export const PGK_001_PRODUCTION_PACKAGE_V1: QuestionStudioPackageDefinition = {
     englishFreezeAuthorityId: PGK_001_ENGLISH_FREEZE_AUTHORITY_V1,
     frozenPayloadsPerPermanentQl: 6,
     activePayloadsByQl: Object.fromEntries(qlIds.map(id => [id, pgkActiveCorpora.en.filter(q => q.qlId === id).length])),
+    regionQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === regionCp).length,
     administrationQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === adminCp).length,
     profileQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === profileCp).length,
     supportedDifficulties: [...supportedDifficulties],
@@ -776,11 +799,13 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
     );
 
     // Filter before grouping so a different checkpoint cannot hide a valid match.
-    // Select among equivalent profile variants only after CP/QL/difficulty filtering.
+    // Select among equivalent variants only after CP/QL/difficulty filtering.
     // Different seeds can choose either banked variant without serving both.
     const ranked = cpId === profileCp ? deterministicShuffle(candidates, seed + ":profile")
-      : cpId === adminCp ? deterministicShuffle(candidates, seed + ":administration") : candidates;
-    const distinct = ranked.filter(q => (excluded || q.cpId === profileCp || q.cpId === adminCp) ? firstOccurrence(q) : true);
+      : cpId === adminCp ? deterministicShuffle(candidates, seed + ":administration")
+      : cpId === regionCp ? deterministicShuffle(candidates, seed + ":regions") : candidates;
+    const distinct = ranked.filter(q => (excluded || q.cpId === profileCp || q.cpId === adminCp || q.cpId === regionCp ||
+      regionCrossAliases.has(pgkBaseId(q.questionId))) ? firstOccurrence(q) : true);
     // Additive extension questions (match-the-following and syllabus gaps) share the pool, unless a
     // specific question-line is requested. They are drawn per slot with probability equal to their
     // share of the pool, so the core selection order for a seed is unchanged.
@@ -788,8 +813,9 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
       ? []
       : extensionsFor(language).filter(
           (q) =>
-            // CP002 gaps have been reviewed and replaced in their individual QLs.
+            // CP002 and CP003 gaps have been reviewed and replaced in their individual QLs.
             !retiredAdminGaps.has(pgkBaseId(q.questionId)) &&
+            !retiredRegionGaps.has(pgkBaseId(q.questionId)) &&
             !blocked.has(q.questionId) &&
             (!cpId || q.cpId === cpId) &&
             (difficulty === "Mixed" || q.difficulty === difficulty) &&
