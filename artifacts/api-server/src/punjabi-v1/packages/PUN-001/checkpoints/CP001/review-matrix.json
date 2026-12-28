@@ -2,15 +2,16 @@
   "cpId": "PUN-001-CP001",
   "status": "REVIEW_ONLY",
   "systemAuthorityCount": 100,
-  "wordAuthorityCount": 125,
-  "totalAtomicAuthorities": 225,
+  "wordAuthorityCount": 588,
+  "totalAtomicAuthorities": 688,
   "basicLetterCount": 35,
   "supplementaryLetterCount": 6,
   "vowelCarrierCount": 3,
   "lagaCount": 10,
   "lagakharCount": 3,
   "duttCount": 3,
-  "familyCount": 12,
+  "familyCount": 40,
+  "totalSemanticCapacity": 9809780,
   "families": [
     {
       "familyId": "F01",
@@ -74,7 +75,7 @@
       "difficulty": [
         "Medium"
       ],
-      "semanticCapacity": 30
+      "semanticCapacity": 40
     },
     {
       "familyId": "F09",
@@ -82,7 +83,7 @@
       "difficulty": [
         "Medium"
       ],
-      "semanticCapacity": 15
+      "semanticCapacity": 20
     },
     {
       "familyId": "F10",
@@ -107,13 +108,235 @@
         "Hard"
       ],
       "semanticCapacity": 51250
+    },
+    {
+      "familyId": "F13",
+      "subtype": "ORTHOGRAPHY_COUNTS",
+      "difficulty": [
+        "Easy"
+      ],
+      "semanticCapacity": 12
+    },
+    {
+      "familyId": "F14",
+      "subtype": "SIGN_FUNCTION",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 14
+    },
+    {
+      "familyId": "F15",
+      "subtype": "WORD_WITH_OR_WITHOUT_SIGN",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 30
+    },
+    {
+      "familyId": "F16",
+      "subtype": "LETTER_ORDER",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 52360
+    },
+    {
+      "familyId": "F17",
+      "subtype": "INCLUSIVE_LETTER_COUNT",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 561
+    },
+    {
+      "familyId": "F18",
+      "subtype": "VISIBLE_VOWEL_COUNT",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 5995
+    },
+    {
+      "familyId": "F19",
+      "subtype": "WORD_INITIAL_ORDER",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 1820
+    },
+    {
+      "familyId": "F20",
+      "subtype": "LETTER_POSITION",
+      "difficulty": [
+        "Easy"
+      ],
+      "semanticCapacity": 35
+    },
+    {
+      "familyId": "F21",
+      "subtype": "POSITION_LETTER",
+      "difficulty": [
+        "Easy"
+      ],
+      "semanticCapacity": 35
+    },
+    {
+      "familyId": "F22",
+      "subtype": "EXCLUSIVE_COUNT",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 528
+    },
+    {
+      "familyId": "F23",
+      "subtype": "MISSING_LETTER",
+      "difficulty": [
+        "Easy"
+      ],
+      "semanticCapacity": 33
+    },
+    {
+      "familyId": "F24",
+      "subtype": "PLACE_TO_LETTER",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 25
+    },
+    {
+      "familyId": "F25",
+      "subtype": "ODD_GROUP",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 100
+    },
+    {
+      "familyId": "F26",
+      "subtype": "NASAL_IN_GROUP",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 25
+    },
+    {
+      "familyId": "F27",
+      "subtype": "SECOND_LETTER",
+      "difficulty": [
+        "Hard"
+      ],
+      "semanticCapacity": 288
+    },
+    {
+      "familyId": "F28",
+      "subtype": "SIGN_SEQUENCE",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 140
+    },
+    {
+      "familyId": "F29",
+      "subtype": "SINGLE_WORD_COUNT",
+      "difficulty": [
+        "Easy"
+      ],
+      "semanticCapacity": 463
+    },
+    {
+      "familyId": "F30",
+      "subtype": "EQUAL_SIGN_COUNT",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 463
+    },
+    {
+      "familyId": "F31",
+      "subtype": "INCORRECT_PAIR",
+      "difficulty": [
+        "Hard"
+      ],
+      "semanticCapacity": 229
+    },
+    {
+      "familyId": "F32",
+      "subtype": "EVALUATE_STATEMENTS",
+      "difficulty": [
+        "Hard"
+      ],
+      "semanticCapacity": 229
+    },
+    {
+      "familyId": "F33",
+      "subtype": "ADDAK_TARGET",
+      "difficulty": [
+        "Easy"
+      ],
+      "semanticCapacity": 70
+    },
+    {
+      "familyId": "F34",
+      "subtype": "NUKTA_IN_WORD",
+      "difficulty": [
+        "Easy"
+      ],
+      "semanticCapacity": 52
+    },
+    {
+      "familyId": "F35",
+      "subtype": "MATCH_SIGNS",
+      "difficulty": [
+        "Hard"
+      ],
+      "semanticCapacity": 229
+    },
+    {
+      "familyId": "F36",
+      "subtype": "REPLACE_SIGN",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 288
+    },
+    {
+      "familyId": "F37",
+      "subtype": "SPELLING_IN_CONTEXT",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 20
+    },
+    {
+      "familyId": "F38",
+      "subtype": "SAME_MARK",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 135
+    },
+    {
+      "familyId": "F39",
+      "subtype": "NASAL_PAIR",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 20
+    },
+    {
+      "familyId": "F40",
+      "subtype": "SAME_VOWEL_SIGN",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 229
     }
   ],
-  "totalSemanticCapacity": 9745337,
   "optionOrderCountedAsSemanticVariation": false,
   "authorityStatus": "REVIEW_PENDING",
   "productionPromotion": false,
-  "checkpointApprovalStatus": "HUMAN_APPROVED",
-  "approvalBasis": "Owner-approved chapter integration PR #2009 (2026-09-20); no later learner-facing changes before final freeze.",
-  "approvalDate": "2026-09-20"
+  "checkpointApprovalStatus": "REVIEW_PENDING",
+  "approvalBasis": "PR #2009 applied to the previous content. The expanded revision requires separate review."
 }
