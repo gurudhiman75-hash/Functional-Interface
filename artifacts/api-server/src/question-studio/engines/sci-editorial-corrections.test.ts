@@ -4,6 +4,8 @@ import { strict as assert } from "node:assert";
 import {
   SCI_001_ADDED_TOPIC_SOURCE_ID_V1,
   SCI_001_EDITORIAL_CORRECTIONS_V1,
+  SCI_001_KEPT_PHYSICS_PAIR_IDS_V1,
+  isRetiredSciPhysicsPairV1,
 } from "../../knowledge-v1/science/sci-001-editorial-corrections-v1";
 import { generateScienceFinalLocalizedCorpusV1 } from "../../knowledge-v1/science/science-final-multilingual-corpus-v1";
 import { applySciPunjabiVocabularyV1 } from "../../knowledge-v1/science/sci-001-punjabi-vocabulary-v1";
@@ -17,7 +19,21 @@ const served = SCI_001_QUESTION_STUDIO_CORPUS_V1;
 const ids = new Set(source.map((q) => q.questionId));
 for (const id of Object.keys(SCI_001_EDITORIAL_CORRECTIONS_V1)) assert.ok(ids.has(id), `${id}: unknown question`);
 
-source.forEach((before, index) => {
+// Retired physics pairs are gone from every language; everything else is still served.
+for (const id of SCI_001_KEPT_PHYSICS_PAIR_IDS_V1) {
+  assert.ok(ids.has(id) && !(id in SCI_001_EDITORIAL_CORRECTIONS_V1), `${id}: kept pair`);
+}
+const kept = source.filter((q) => !isRetiredSciPhysicsPairV1(q.questionId));
+assert.deepEqual(served.en.map((q) => q.questionId), kept.map((q) => q.questionId));
+assert.equal(source.filter((q) => isRetiredSciPhysicsPairV1(q.questionId)).every((q) => q.sourceFactIds.length === 2), true);
+assert.deepEqual(new Set(kept.map((q) => q.qlId)), new Set(source.map((q) => q.qlId)), "every topic is still covered");
+const factUse = new Map<string, number>();
+for (const q of kept.filter((item) => SCI_001_KEPT_PHYSICS_PAIR_IDS_V1.has(item.questionId))) {
+  for (const id of q.sourceFactIds) factUse.set(id, (factUse.get(id) ?? 0) + 1);
+}
+assert.ok(Math.max(...factUse.values()) <= 2, "a kept pair fact is used at most twice");
+
+kept.forEach((before, index) => {
   const after = served.en[index]!;
   const correction = SCI_001_EDITORIAL_CORRECTIONS_V1[before.questionId];
   for (const key of ["questionId", "cpId", "qlId", "difficulty", "correctIndex"] as const) {
