@@ -198,7 +198,7 @@ export function generateCP001F01(seed: number, difficulty: PunjabiDifficulty): P
       : `ਗੁਰਮੁਖੀ ਦੀ ਪੈਂਤੀ ਵਿੱਚ ‘${target.letter}’ ਤੋਂ ਤੁਰੰਤ ਪਹਿਲਾਂ ਕਿਹੜਾ ਅੱਖਰ ਆਉਂਦਾ ਹੈ?`,
     correctAnswer: correct.letter,
     distractors,
-    explanation: `ਪੈਂਤੀ ਦਾ ਇਹ ਹਿੱਸਾ ਵੇਖੋ — ${BASIC_35.slice(Math.max(0,targetIndex-1),targetIndex+2).map(x=>x.letter).join(" ")}। ਇਸ ਕ੍ਰਮ ਵਿੱਚ ‘${target.letter}’ ਦੇ ${directionAfter ? "ਬਾਅਦ" : "ਪਹਿਲਾਂ"} ‘${correct.letter}’ ਆਉਂਦਾ ਹੈ।`,
+    explanation: `ਪੈਂਤੀ ਵਿੱਚ ਇਹ ਕ੍ਰਮ ਹੈ — ${BASIC_35.slice(Math.max(0,targetIndex-1),targetIndex+2).map(x=>x.letter).join(", ")}। ਇਸ ਲਈ ‘${target.letter}’ ਤੋਂ ਤੁਰੰਤ ${directionAfter ? "ਬਾਅਦ" : "ਪਹਿਲਾਂ"} ‘${correct.letter}’ ਆਉਂਦਾ ਹੈ।`,
     authorityIds: [target.id, correct.id],
   });
 }
@@ -296,7 +296,7 @@ export function generateCP001F07(seed: number, difficulty: PunjabiDifficulty): P
     distractors: LAGA_NAMES.filter(x => x !== target.laga),
     explanation: target.laga === "ਮੁਕਤਾ"
       ? `‘${word}’ ਵਿੱਚ ‘${prefix}’ ਨਾਲ ਕੋਈ ਮਾਤਰਾ ਨਹੀਂ ਲਿਖੀ ਗਈ। ਇਸ ਲਈ ਇੱਥੇ ${target.mark.namePa} ਮੁਕਤਾ ਨਾਲ ਹੈ।`
-      : `‘${word}’ ਵਿੱਚ ‘${prefix}’ ਦੀ ਲਗ ${target.laga} ਹੈ। ਇਸੇ ਲਗ ਨਾਲ ਇੱਥੇ ${target.mark.namePa} ਹੈ।`,
+      : `‘${word}’ ਵਿੱਚ ‘${prefix}’ ਉੱਤੇ ${target.mark.namePa} ਹੈ। ‘${prefix}’ ਦੀ ਲਗ ${target.laga} ਹੈ।`,
     authorityIds: [target.mark.id],
   });
 }
@@ -367,7 +367,7 @@ export function generateCP001F11(seed: number, difficulty: PunjabiDifficulty): P
   const correct = mappingText(quartet, [0, 0, 0, 0]);
   const summary = new Set(quartet.map(q=>q.targetNamePa)).size===1
     ? quartet.map(q=>"‘"+q.word+"’").join(", ")+" — ਚਾਰੇ ਸ਼ਬਦਾਂ ਦਾ ਸਹੀ ਮੇਲ "+quartet[0]!.targetNamePa+" ਨਾਲ ਹੈ। "+evidence(quartet[0]!)
-    : quartet.map(evidence).join(" ");
+    : quartet.map((item,i) => `${i+1}. ${evidence(item)}`).join("\n");
   return assemble({
     seed, difficulty, familyId: "F11", subtype: "FOUR_WORD_FEATURE_MATCH",
     stem: `${quartet.map((item,i) => `${i+1}. ${promptWord(item)}`).join("\n")}\nਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਚਾਰੇ ਮੇਲ ਸਹੀ ਹਨ?`,
@@ -540,7 +540,7 @@ function interval(seed:number): Prompt {
   const [a,b] = intervalPairs[ordinal(seed,intervalPairs.length)]!;
   const n = b.order - a.order + 1;
   return prompt([a,b],`ਪੈਂਤੀ ਵਿੱਚ ‘${a.letter}’ ਤੋਂ ‘${b.letter}’ ਤੱਕ ਦੋਵੇਂ ਸਿਰਿਆਂ ਦੇ ਅੱਖਰਾਂ ਸਮੇਤ ਕੁੱਲ ਕਿੰਨੇ ਅੱਖਰ ਹਨ?`,
-    nearby(n,seed),`‘${a.letter}’ ਦਾ ਸਥਾਨ ${a.order} ਅਤੇ ‘${b.letter}’ ਦਾ ਸਥਾਨ ${b.order} ਹੈ। ਪਹਿਲਾ ਅੱਖਰ ਵੀ ਗਿਣਨਾ ਹੈ, ਇਸ ਲਈ ${b.order} − ${a.order} + 1 = ${n}।`);
+    nearby(n,seed),`‘${a.letter}’ ਦਾ ਸਥਾਨ ${a.order} ਅਤੇ ‘${b.letter}’ ਦਾ ਸਥਾਨ ${b.order} ਹੈ। ਦੋਵੇਂ ਅੱਖਰ ਗਿਣਤੀ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ, ਇਸ ਲਈ ${b.order} − ${a.order} + 1 = ${n}।`);
 }
 function countSigns(seed:number): Prompt {
   const rows = combinationAt(countWords,2,ordinal(seed,choose(countWords.length,2)));
@@ -592,7 +592,7 @@ function between(seed:number) {
   const [a,b]=pick(spanPairs,seed);
   const n=b.order-a.order-1;
   return prompt([a,b],`ਪੈਂਤੀ ਵਿੱਚ ‘${a.letter}’ ਅਤੇ ‘${b.letter}’ ਨੂੰ ਛੱਡ ਕੇ ਇਨ੍ਹਾਂ ਦੇ ਵਿਚਕਾਰ ਕਿੰਨੇ ਅੱਖਰ ਹਨ?`,
-    nearby(n,seed),`‘${a.letter}’ ਦਾ ਸਥਾਨ ${a.order} ਹੈ ਤੇ ‘${b.letter}’ ਦਾ ${b.order}। ਦੋਵੇਂ ਸਿਰੇ ਛੱਡ ਕੇ ${b.order} − ${a.order} − 1 = ${n} ਅੱਖਰ ਬਚਦੇ ਹਨ।`);
+    nearby(n,seed),`‘${a.letter}’ ਦਾ ਸਥਾਨ ${a.order} ਹੈ ਤੇ ‘${b.letter}’ ਦਾ ${b.order}। ਦੋਵਾਂ ਅੱਖਰਾਂ ਨੂੰ ਛੱਡ ਕੇ ${b.order} − ${a.order} − 1 = ${n} ਅੱਖਰ ਬਚਦੇ ਹਨ।`);
 }
 function gap(seed:number) {
   const x=pick(missing,seed), i=x.order-1;
@@ -600,7 +600,7 @@ function gap(seed:number) {
   const rows=BASIC_35.slice(start,start+4);
   return prompt(rows,`“${rows.map(r=>r===x?"___":r.letter).join(", ")}”\nਪੈਂਤੀ ਅਨੁਸਾਰ ਖ਼ਾਲੀ ਥਾਂ ਉੱਤੇ ਕਿਹੜਾ ਅੱਖਰ ਆਵੇਗਾ?`,
     [x.letter,...alphabet.filter(a=>!rows.some(r=>r.letter===a))],
-    `‘${alphabet[i-1]}’ ਤੋਂ ਪਿੱਛੋਂ ਤੇ ‘${alphabet[i+1]}’ ਤੋਂ ਪਹਿਲਾਂ ‘${x.letter}’ ਆਉਂਦਾ ਹੈ। ਸਹੀ ਕ੍ਰਮ ਹੈ — ${sequence(start,start+3)}।`);
+    `‘${alphabet[i-1]}’ ਅਤੇ ‘${alphabet[i+1]}’ ਵਿਚਕਾਰ ‘${x.letter}’ ਆਉਂਦਾ ਹੈ। ਸਹੀ ਕ੍ਰਮ ਹੈ — ${sequence(start,start+3)}।`);
 }
 function articulation(seed:number) {
   const x=pick(CP001_ARTICULATION,seed);
@@ -656,9 +656,9 @@ function equalCount(seed:number) {
   const x=pick(practice,seed), rng=createRng("same:"+seed);
   const rows=[rng.pickOne(practice.filter(y=>y!==x&&y.signs.length===x.signs.length)),
     ...rng.pickDistinct(practice.filter(y=>y.signs.length!==x.signs.length),3)];
-  const proof=[x,...rows].map(y=>`‘${y.word}’ — ${y.signs.length}`);
+  const proof = [x,...rows].map(y => `‘${y.word}’ — ${y.signs.length}${y.signs.length ? " (" + signList(y.word) + ")" : ""}`);
   return prompt([x,...rows],`ਮੁਕਤਾ ਅਤੇ ਲਗਾਖਰ ਛੱਡ ਕੇ ਕਿਸ ਸ਼ਬਦ ਵਿੱਚ ‘${x.word}’ ਜਿੰਨੇ ਮਾਤਰਾ-ਚਿੰਨ੍ਹ ਹਨ?`,
-    rows.map(y=>y.word),`‘${x.word}’ ਅਤੇ ‘${rows[0]!.word}’ ਵਿੱਚ ਮਾਤਰਾ-ਚਿੰਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਬਰਾਬਰ ਹੈ। ${proof.join(", ")}।`);
+    rows.map(y=>y.word),`${proof.join("। ")}। ਇਸ ਲਈ ‘${x.word}’ ਅਤੇ ‘${rows[0]!.word}’ ਵਿੱਚ ਮਾਤਰਾ-ਚਿੰਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਬਰਾਬਰ ਹੈ।`);
 }
 
 const allWords = [...CP001_WORD_AUTHORITIES,...practiceWords];
@@ -669,7 +669,7 @@ function wrongPair(seed:number) {
   const rows=[x,...good];
   const pairs=rows.map((r,i)=>r.word+" — "+(i===0?wrong.namePa:r.signs[0]!.namePa));
   return prompt(rows,`ਇਹ ਸ਼ਬਦ ਵੇਖੋ — ${rng.shuffle(rows).map(y=>y.word).join(", ")}। ਕਿਹੜੇ ਸ਼ਬਦ ਨਾਲ ਗ਼ਲਤ ਲਗ ਦਿੱਤੀ ਗਈ ਹੈ?`,
-    pairs,`‘${x.word}’ ਵਿੱਚ ${x.signs[0]!.namePa} (◌${x.signs[0]!.symbol}) ਹੈ। ਦਿੱਤੇ ਜੋੜ ਵਿੱਚ ਇਸ ਦੀ ਥਾਂ ‘${wrong.namePa}’ ਲਿਖਿਆ ਹੈ।`);
+    pairs,`‘${x.word}’ ਵਿੱਚ ${x.signs[0]!.namePa} (◌${x.signs[0]!.symbol}) ਹੈ। ਇਸ ਲਈ ‘${x.word} — ${wrong.namePa}’ ਵਾਲਾ ਜੋੜ ਗ਼ਲਤ ਹੈ।`);
 }
 const judgments=["ਕੇਵਲ ਪਹਿਲਾ","ਕੇਵਲ ਦੂਜਾ","ਦੋਵੇਂ","ਕੋਈ ਵੀ ਨਹੀਂ"];
 function statements(seed:number) {
@@ -682,7 +682,10 @@ function statements(seed:number) {
   });
   return prompt(rows,`${claims.join("\n")}\nਇਨ੍ਹਾਂ ਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,
     [judgments[code]!,...judgments.filter((_,i)=>i!==code)],
-    rows.map(r=>`‘${r.word}’ ਵਿੱਚ ${r.signs[0]!.namePa} (◌${r.signs[0]!.symbol}) ਹੈ।`).join(" "));
+    rows.map((r,i) => {
+      const verdict = code === i || code === 2 ? "ਸਹੀ" : "ਗ਼ਲਤ";
+      return `${i+1}. ${verdict}। ‘${r.word}’ ਵਿੱਚ ${r.signs[0]!.namePa} (◌${r.signs[0]!.symbol}) ਹੈ।`;
+    }).join("\n"));
 }
 function doubled(seed:number) {
   const x=pick(doubles,seed);
@@ -707,9 +710,9 @@ function matchSigns(seed:number) {
   const rows=signs.map((l,i)=>i===0?x:rng.pickOne(oneSign.filter(r=>r.signs[0]===l)));
   const order=rng.shuffle(signs);
   const code=(indices:number[])=>indices.map(i=>order.indexOf(signs[i]!)+1).join(", ");
-  return prompt(rows,`ਹੇਠਾਂ ਸ਼ਬਦਾਂ ਅਤੇ ਲਗਾਂ ਦੀਆਂ ਦੋ ਸੂਚੀਆਂ ਦਿੱਤੀਆਂ ਹਨ।\n${rows.map((r,i)=>"ੳਅੲਸ"[i]+". "+r.word).join("   ")}\n${order.map((l,i)=>(i+1)+". "+l.namePa).join("   ")}\nਹਰੇਕ ਸ਼ਬਦ ਨੂੰ ਉਸ ਦੀ ਲਗ ਨਾਲ ਮਿਲਾ ਕੇ ੳ, ਅ, ੲ, ਸ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਸਹੀ ਉੱਤਰ ਚੁਣੋ।`,
+  return prompt(rows,`ਹੇਠਾਂ ਸ਼ਬਦਾਂ ਅਤੇ ਲਗਾਂ ਦੀਆਂ ਦੋ ਸੂਚੀਆਂ ਦਿੱਤੀਆਂ ਹਨ।\n${rows.map((r,i)=>"ੳਅੲਸ"[i]+". "+r.word).join("\n")}\n\n${order.map((l,i)=>(i+1)+". "+l.namePa).join("\n")}\nਹਰੇਕ ਸ਼ਬਦ ਨੂੰ ਉਸ ਦੀ ਲਗ ਨਾਲ ਮਿਲਾ ਕੇ ੳ, ਅ, ੲ, ਸ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਸਹੀ ਉੱਤਰ ਚੁਣੋ।`,
     [[0,1,2,3],[1,0,3,2],[2,3,0,1],[3,2,1,0]].map(code),
-    rows.map((r,i)=>`${r.word} — ${signs[i]!.namePa} (${order.indexOf(signs[i]!)+1})`).join(", ")+"।");
+    rows.map((r,i)=>`${"ੳਅੲਸ"[i]}. ${r.word} — ${signs[i]!.namePa} (${order.indexOf(signs[i]!)+1})`).join("\n")+"\nਸਹੀ ਕ੍ਰਮ — "+code([0,1,2,3])+"।");
 }
 function transform(seed:number) {
   const rank=ordinal(seed,32*9);
@@ -763,9 +766,9 @@ const contextReasons=[
   "‘ਮੇਰੇ ਕੋਲ’ ਵਿੱਚ ‘ਕ’ ਨਾਲ ਹੋੜਾ ਲੱਗਦਾ ਹੈ। ‘ਕੌਲ’ ਦਾ ਅਰਥ ਵਾਅਦਾ ਹੈ।","ਵਾਅਦੇ ਦੇ ਅਰਥ ਵਿੱਚ ‘ਕ’ ਨਾਲ ਕਨੌੜਾ ਲੱਗਦਾ ਹੈ।",
   "ਚੋਰੀ ਕਰਨ ਵਾਲੇ ਲਈ ‘ਚ’ ਨਾਲ ਹੋੜਾ ਲੱਗਦਾ ਹੈ।","ਚੌਰ ਦੀ ਸੇਵਾ ਲਈ ‘ਚ’ ਨਾਲ ਕਨੌੜਾ ਲੱਗਦਾ ਹੈ।",
   "ਪੰਛੀ ਦੇ ਨਾਂ ਵਿੱਚ ‘ਮ’ ਨਾਲ ਹੋੜਾ ਲੱਗਦਾ ਹੈ।","ਤੋਲ ਦੀ ਪੁਰਾਣੀ ਇਕਾਈ ਲਈ ‘ਸ’ ਵਰਤਦੇ ਹਾਂ।",
-  "ਜਾਨਵਰ ਦੇ ਨਾਂ ਵਿੱਚ ਪੈਰ ਬਿੰਦੀ ਵਾਲਾ ‘ਸ਼’ ਆਉਂਦਾ ਹੈ।","ਘਰ ਦੇ ਟਿਕਾਣੇ ਲਈ ਅੱਧਕ ਨਹੀਂ ਲੱਗਦਾ।",
+  "ਜਾਨਵਰ ਦੇ ਨਾਂ ਵਿੱਚ ਪੈਰ ਬਿੰਦੀ ਵਾਲਾ ‘ਸ਼’ ਆਉਂਦਾ ਹੈ।","ਟਿਕਾਣੇ ਲਈ ‘ਪਤਾ’ ਲਿਖਿਆ ਜਾਂਦਾ ਹੈ। ‘ਪੱਤਾ’ ਰੁੱਖ ਦਾ ਹੁੰਦਾ ਹੈ।",
   "ਰੁੱਖ ਦੇ ਪੱਤੇ ਲਈ ਅੱਧਕ ਨਾਲ ‘ਤ’ ਦੀ ਧੁਨੀ ਦੁੱਗਣੀ ਹੁੰਦੀ ਹੈ।","ਸੁੱਟਣ ਦੀ ਕਿਰਿਆ ਲਈ ‘ਸ’ ਨਾਲ ਔਂਕੜ ਲੱਗਦਾ ਹੈ।",
-  "ਸਰੀਰ ਨੂੰ ਲੱਗੀ ਚੋਟ ਲਈ ‘ਸ’ ਨਾਲ ਔਂਕੜ ਨਹੀਂ ਲੱਗਦਾ।","ਰਿਹਾਇਸ਼ ਦੇ ਅਰਥ ਵਿੱਚ ਅੰਤਲਾ ਅੱਖਰ ‘ਰ’ ਹੈ।",
+  "ਚੋਟ ਨੂੰ ‘ਸੱਟ’ ਕਹਿੰਦੇ ਹਨ। ‘ਸੁੱਟ’ ਦਾ ਅਰਥ ਹੈ ਕਿਸੇ ਚੀਜ਼ ਨੂੰ ਵਗਾਹ ਕੇ ਮਾਰਨਾ।","ਰਿਹਾਇਸ਼ ਦੇ ਅਰਥ ਵਿੱਚ ਅੰਤਲਾ ਅੱਖਰ ‘ਰ’ ਹੈ।",
   "ਭਾਂਡਾ ਬਣਾਉਣ ਦੀ ਕਿਰਿਆ ਲਈ ਅੰਤ ਵਿੱਚ ‘ੜ’ ਆਉਂਦਾ ਹੈ।","ਪੜ੍ਹਨ ਦੀ ਕਿਰਿਆ ਵਿੱਚ ‘ੜ’ ਦੇ ਪੈਰੀਂ ਹਾਹਾ ਲੱਗਦਾ ਹੈ।",
 ];
 const markedWords = practice.filter(x=>CP001_LAGAKHARS.filter(l=>x.word.includes(l.symbol)).length===1);
@@ -775,7 +778,7 @@ function sameMark(seed:number) {
   const y=rng.pickOne(markedWords.filter(r=>r!==x&&r.word.includes(mark.symbol)));
   const wrong=rng.pickDistinct(markedWords.filter(r=>!r.word.includes(mark.symbol)),3);
   return prompt([x,y,mark,...wrong],`‘${x.word}’ ਵਿੱਚ ਵਰਤਿਆ ਲਗਾਖਰ ਹੋਰ ਕਿਹੜੇ ਸ਼ਬਦ ਵਿੱਚ ਹੈ?`,
-    [y,...wrong].map(r=>r.word),`‘${x.word}’ ਤੇ ‘${y.word}’ ਦੋਵਾਂ ਵਿੱਚ ${mark.namePa} (◌${mark.symbol}) ਹੈ। ਬਾਕੀ ਤਿੰਨਾਂ ਵਿੱਚ ਇਹ ਲਗਾਖਰ ਨਹੀਂ ਹੈ।`);
+    [y,...wrong].map(r=>r.word),`‘${x.word}’ ਤੇ ‘${y.word}’ ਦੋਵਾਂ ਵਿੱਚ ${mark.namePa} (◌${mark.symbol}) ਹੈ। ਬਾਕੀ ਸ਼ਬਦਾਂ ਵਿੱਚ ਲਗਾਖਰ ਇਸ ਤਰ੍ਹਾਂ ਹਨ — ${wrong.map(w=>w.word+" ("+CP001_LAGAKHARS.find(l=>w.word.includes(l.symbol))!.namePa+")").join(", ")}।`);
 }
 const nasalGroups = series.map(r=>r[4]!);
 function missingNasal(seed:number) {
@@ -794,7 +797,7 @@ function singleSignMatch(seed:number) {
   const y=rng.pickOne(oneSign.filter(r=>r!==x&&r.signs[0]===l));
   const alternatives=rng.pickDistinct(visible.filter(v=>v!==l),3).map(v=>rng.pickOne(oneSign.filter(r=>r.signs[0]===v)));
   return prompt([x,y,l,...alternatives],`‘${x.word}’ ਵਿੱਚ ਲਿਖਿਆ ਮਾਤਰਾ-ਚਿੰਨ੍ਹ ਕਿਹੜੇ ਹੋਰ ਸ਼ਬਦ ਵਿੱਚ ਵੀ ਹੈ?`,
-    [y,...alternatives].map(r=>r.word),`‘${x.word}’ ਤੇ ‘${y.word}’ ਵਿੱਚ ਇੱਕੋ ਮਾਤਰਾ-ਚਿੰਨ੍ਹ ਹੈ — ${l.namePa} (◌${l.symbol})। ਦੂਜੇ ਸ਼ਬਦਾਂ ਦੀਆਂ ਲਗਾਂ ਵੇਖੋ — ${alternatives.map(r=>r.word+" — "+r.signs[0]!.namePa).join(", ")}।`);
+    [y,...alternatives].map(r=>r.word),`‘${x.word}’ ਤੇ ‘${y.word}’ ਵਿੱਚ ਇੱਕੋ ਮਾਤਰਾ-ਚਿੰਨ੍ਹ ਹੈ — ${l.namePa} (◌${l.symbol})। ਬਾਕੀ ਸ਼ਬਦਾਂ ਦੀਆਂ ਲਗਾਂ ਹਨ — ${alternatives.map(r=>r.word+" — "+r.signs[0]!.namePa).join(", ")}।`);
 }
 
 const additions = [

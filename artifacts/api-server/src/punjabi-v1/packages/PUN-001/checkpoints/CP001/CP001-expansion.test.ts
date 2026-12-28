@@ -74,7 +74,7 @@ for (const family of CP001_FAMILIES) {
           case "F33": assert.equal(key,w[w.indexOf("ੱ")+1]); break;
           case "F34": assert.equal(key,w.slice(w.indexOf("਼")-1,w.indexOf("਼")+1)); break;
           case "F35": {
-            const columns=q.stem.split("\n").slice(1,3).map(line=>line.split("   ").map(x=>x.slice(3)));
+            const columns=q.stem.split("\n\n").map(block=>block.split("\n").filter(x=>/^[ੳਅੲਸ1-4]\. /u.test(x)).map(x=>x.slice(3)));
             assert.equal(key,columns[0]!.map(s=>columns[1]!.indexOf(names(s)[0]!)+1).join(", ")); break;
           }
           case "F36": assert.equal(key,w[0]!+signs.find(s=>q.stem.includes("ਦੀ ਥਾਂ "+s.namePa+" "))!.symbol); break;
@@ -122,10 +122,10 @@ test("CP001 mixed batches with history maintain stem variety",async()=>{
       difficulty,runtimeMode:"review-only",count:50,seed:"mixed-review",punExcludedKeys:[] as string[]};
     const batch=await adapter.generate(req);
     assert.equal(new Set(batch.questions.map(q=>q.stem)).size,50);
-    const keys=batch.questions.map(q=>punKey(q.stem,q.options));
+    const keys=batch.questions.map(q=>punKey(q.stem,q.options,q.questionId,q.correctIndex));
     const next=await adapter.generate({...req,punExcludedKeys:keys});
     assert.equal(next.questions.length,50);
-    assert.ok(next.questions.every(q=>!keys.includes(punKey(q.stem,q.options))));
+    assert.ok(next.questions.every(q=>!keys.includes(punKey(q.stem,q.options,q.questionId,q.correctIndex))));
   }
 });
 
@@ -153,4 +153,37 @@ test("CP001 specifies the intended consonant when it occurs twice",()=>{
     assert.ok(q.stem.includes(needle) && q.explanation.includes(needle));
     assert.equal(q.options[q.correctIndex],label);
   }
+});
+
+
+test("Fresh CP001 draws balance families within each requested difficulty", async () => {
+  for (const difficulty of ["Mixed","Easy","Medium","Hard"] as const) {
+    const eligible = CP001_FAMILIES.filter(f => difficulty === "Mixed" || f.targetDifficulties.includes(difficulty));
+    const batch = await adapter.generate({packageId:"PUN-001", canonicalProblemId:"PUN-001-CP001",
+      language:"pa", difficulty, count:50, seed:"coverage", punExcludedKeys:[]});
+    const counts = eligible.map(f=>batch.questions.filter(q=>q.familyId===f.familyId).length);
+    assert.equal(counts.reduce((a,b)=>a+b,0),50);
+    assert.ok(Math.max(...counts)-Math.min(...counts)<=1);
+    for (const q of batch.questions) {
+      const family=eligible.find(f=>f.familyId===q.familyId)!;
+      const replay=family.generate(Number(q.generationSeed),family.targetDifficulties[0]!);
+      assert.deepEqual(q.options,replay.options);
+      assert.equal(q.stem,replay.stem);
+      assert.equal(q.difficulty,replay.difficulty);
+    }
+  }
+});
+
+test("A second batch cannot recycle the 68 F01 prompts by changing distractors", async () => {
+  const request = { packageId:"PUN-001", canonicalProblemId:"PUN-001-CP001-F01", language:"pa" as const, difficulty:"Easy" as const };
+  const keys:string[] = [], prompts=new Set<string>();
+  for (const count of [25,25,18]) {
+    const {questions} = await adapter.generate({...request, count, seed:"batch-"+keys.length, punExcludedKeys:keys});
+    for(const q of questions){
+      prompts.add(String(q.stem));
+      keys.push(punKey(q.stem,q.options,q.questionId,q.correctIndex));
+    }
+  }
+  assert.equal(prompts.size,68);
+  await assert.rejects(adapter.generate({...request,count:1,seed:"again",punExcludedKeys:keys}),/No unused/);
 });
