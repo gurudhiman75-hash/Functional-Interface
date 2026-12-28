@@ -24,6 +24,7 @@ import { CP014_FAMILIES } from "./packages/PUN-001/checkpoints/CP014";
 import { CP015_FAMILIES } from "./packages/PUN-001/checkpoints/CP015";
 import { CP016_FAMILIES } from "./packages/PUN-001/checkpoints/CP016";
 import { CP017_FAMILIES } from "./packages/PUN-001/checkpoints/CP017";
+import { CP018_FAMILIES } from "./packages/PUN-001/checkpoints/CP018";
 import { CP001_WORD_AUTHORITIES } from "./packages/PUN-001/checkpoints/CP001/CP001-word-corpus";
 import { CP002_ACTIVE_AUTHORITIES } from "./packages/PUN-001/checkpoints/CP002/CP002-authority-pool";
 
@@ -33,9 +34,10 @@ const cpFamilies = [
  CP009_FAMILIES,CP010_FAMILIES,CP011_FAMILIES,CP012_FAMILIES,
  CP013_FAMILIES,CP014_FAMILIES,CP015_FAMILIES,CP016_FAMILIES,
  CP017_FAMILIES,
+ CP018_FAMILIES,
 ] as const;
 const report = {
-  scope:"PUN-001 CP001-CP017",
+  scope:"PUN-001 CP001-CP018",
   classification:"TECHNICAL_SCREEN_NOT_HUMAN_LINGUISTIC_APPROVAL",
   checkedFamilies:0,
   checkedGeneratedQuestions:0,
@@ -96,7 +98,7 @@ for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
    }
  }
 }
-assert.equal(report.checkedFamilies,191,"All 191 PUN-001 families must be scanned");
+assert.equal(report.checkedFamilies,205,"All 205 PUN-001 families must be scanned");
 for(const a of CP001_WORD_AUTHORITIES) {
  report.checkedCp001Words++;
  if(a.kind!=="LAGA" || a.targetNamePa!=="ਮੁਕਤਾ")
@@ -130,7 +132,7 @@ function scanSourceDir(dir:string,cp:string){
   }
  }
 }
-for(let i=1;i<=17;i++){
+for(let i=1;i<=18;i++){
  const cp="CP"+String(i).padStart(3,"0");
  scanSourceDir(join("src/punjabi-v1/packages/PUN-001/checkpoints",cp),cp);
 }
