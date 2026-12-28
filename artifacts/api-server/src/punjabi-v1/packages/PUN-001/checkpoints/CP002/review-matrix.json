@@ -8,7 +8,7 @@
       "difficulty": [
         "Easy"
       ],
-      "semanticCapacity": 375
+      "semanticCapacity": 455
     },
     {
       "familyId": "F02",
@@ -16,7 +16,7 @@
       "difficulty": [
         "Medium"
       ],
-      "semanticCapacity": 756
+      "semanticCapacity": 996
     },
     {
       "familyId": "F03",
@@ -24,7 +24,7 @@
       "difficulty": [
         "Medium"
       ],
-      "semanticCapacity": 252
+      "semanticCapacity": 332
     },
     {
       "familyId": "F04",
@@ -32,7 +32,7 @@
       "difficulty": [
         "Hard"
       ],
-      "semanticCapacity": 284634
+      "semanticCapacity": 494514
     },
     {
       "familyId": "F05",
@@ -40,7 +40,7 @@
       "difficulty": [
         "Hard"
       ],
-      "semanticCapacity": 631125
+      "semanticCapacity": 929565
     },
     {
       "familyId": "F06",
@@ -48,7 +48,7 @@
       "difficulty": [
         "Medium"
       ],
-      "semanticCapacity": 9730264500
+      "semanticCapacity": 21148223460
     },
     {
       "familyId": "F07",
@@ -56,34 +56,138 @@
       "difficulty": [
         "Hard"
       ],
-      "semanticCapacity": 506016
+      "semanticCapacity": 879136
+    },
+    {
+      "familyId": "F08",
+      "subtype": "SPELLING_IN_NEW_CONTEXT",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 123
+    },
+    {
+      "familyId": "F09",
+      "subtype": "SENTENCE_ERROR_LOCATION",
+      "difficulty": [
+        "Easy"
+      ],
+      "semanticCapacity": 455
+    },
+    {
+      "familyId": "F10",
+      "subtype": "DOUBLE_COMPLETION",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 455
+    },
+    {
+      "familyId": "F11",
+      "subtype": "ONLY_CORRECT",
+      "difficulty": [
+        "Easy"
+      ],
+      "semanticCapacity": 455
+    },
+    {
+      "familyId": "F12",
+      "subtype": "INCORRECT_POSITION",
+      "difficulty": [
+        "Easy"
+      ],
+      "semanticCapacity": 455
+    },
+    {
+      "familyId": "F13",
+      "subtype": "COUNT_ERRORS",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 455
+    },
+    {
+      "familyId": "F14",
+      "subtype": "TWO_ERRORS",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 455
+    },
+    {
+      "familyId": "F15",
+      "subtype": "VALID_EDIT",
+      "difficulty": [
+        "Medium"
+      ],
+      "semanticCapacity": 455
+    },
+    {
+      "familyId": "F16",
+      "subtype": "INVALID_EDIT",
+      "difficulty": [
+        "Hard"
+      ],
+      "semanticCapacity": 455
+    },
+    {
+      "familyId": "F17",
+      "subtype": "EDIT_VERDICT",
+      "difficulty": [
+        "Hard"
+      ],
+      "semanticCapacity": 455
+    },
+    {
+      "familyId": "F18",
+      "subtype": "TRIPLE_COMPLETION",
+      "difficulty": [
+        "Hard"
+      ],
+      "semanticCapacity": 455
+    },
+    {
+      "familyId": "F19",
+      "subtype": "PROOFREAD",
+      "difficulty": [
+        "Hard"
+      ],
+      "semanticCapacity": 455
+    },
+    {
+      "familyId": "F20",
+      "subtype": "CORRECT_THREE",
+      "difficulty": [
+        "Hard"
+      ],
+      "semanticCapacity": 455
     }
   ],
-  "authorityCount": 375,
-  "contextualAuthorityCount": 252,
+  "authorityCount": 455,
+  "contextualAuthorityCount": 332,
   "activeCategoryCount": 8,
   "categoryCounts": {
-    "SIHARI_BIHARI": 50,
-    "AUNKAR_DULANKAR": 41,
-    "HA_PAIRIN_SOUND": 43,
-    "TIPPI_BINDI": 55,
-    "ADDAK_OMISSION": 51,
-    "LOANWORD_PHONETICS": 54,
-    "VARG_CONFUSION": 45,
-    "HALVANT_PAIRIN": 36
+    "SIHARI_BIHARI": 60,
+    "HA_PAIRIN_SOUND": 53,
+    "AUNKAR_DULANKAR": 51,
+    "LOANWORD_PHONETICS": 64,
+    "ADDAK_OMISSION": 61,
+    "TIPPI_BINDI": 65,
+    "VARG_CONFUSION": 55,
+    "HALVANT_PAIRIN": 46
   },
   "reviewPackSize": 240,
   "reviewPackDifficultyDistribution": {
-    "Easy": 80,
-    "Medium": 80,
-    "Hard": 80
+    "Easy": 48,
+    "Medium": 96,
+    "Hard": 96
   },
-  "totalSemanticCapacity": 9731687658,
+  "totalSemanticCapacity": 21150534041,
   "optionOrderCountedAsSemanticVariation": false,
   "quarantinedDonorCategory": "TATSAM_TADBHAV",
   "authorityStatus": "REVIEW_PENDING",
   "productionPromotion": false,
-  "checkpointApprovalStatus": "HUMAN_APPROVED",
-  "approvalBasis": "Owner-approved chapter integration PR #2009 (2026-09-20); no later learner-facing changes before final freeze.",
-  "approvalDate": "2026-09-20"
+  "checkpointApprovalStatus": "REVIEW_PENDING",
+  "approvalBasis": "Expanded spelling bank and question formats require manual review.",
+  "additionalContextCount": 123
 }
