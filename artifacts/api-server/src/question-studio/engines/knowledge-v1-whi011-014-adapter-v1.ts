@@ -1,4 +1,7 @@
 import { deterministicShuffle } from "../../knowledge-v1/deterministic";
+import cp006En from "../../knowledge-v1/world-history-cp006-en-v2.json";
+import cp006Hi from "../../knowledge-v1/world-history-cp006-hi-v2.json";
+import cp006Pa from "../../knowledge-v1/world-history-cp006-pa-v2.json";
 import cp011En from "../../knowledge-v1/world-history-cp011-en-v1.json";
 import cp011Hi from "../../knowledge-v1/world-history-cp011-hi-v1.json";
 import cp011Pa from "../../knowledge-v1/world-history-cp011-pa-v1.json";
@@ -11,6 +14,7 @@ import cp013Pa from "../../knowledge-v1/world-history-cp013-pa-v1.json";
 import cp014En from "../../knowledge-v1/world-history-cp014-en-v1.json";
 import cp014Hi from "../../knowledge-v1/world-history-cp014-hi-v1.json";
 import cp014Pa from "../../knowledge-v1/world-history-cp014-pa-v1.json";
+import { applyWhiEditorialV1 } from "../../knowledge-v1/world-history/whi-001-editorial-corrections-v1";
 import type {
   QuestionStudioEngineAdapter,
   QuestionStudioGenerationRequest,
@@ -29,7 +33,7 @@ const locales: Readonly<Record<QuestionStudioLanguage, string>> = { en: "en-IN",
 const difficulties = ["Easy", "Medium", "Hard"] as const;
 
 type Checkpoint = {
-  cp: "011" | "012" | "013" | "014";
+  cp: string;
   title: string;
   en: unknown;
   hi: unknown;
@@ -68,6 +72,7 @@ type Question = {
 };
 
 const checkpointSpecs: readonly Checkpoint[] = [
+  { cp: "006", title: "Nationalism in Europe and the American Civil War", en: cp006En, hi: cp006Hi, pa: cp006Pa },
   { cp: "011", title: "United Nations and Post-war Institutions", en: cp011En, hi: cp011Hi, pa: cp011Pa },
   { cp: "012", title: "Decolonization in Asia and the Middle East", en: cp012En, hi: cp012Hi, pa: cp012Pa },
   { cp: "013", title: "Decolonization in Africa", en: cp013En, hi: cp013Hi, pa: cp013Pa },
@@ -78,7 +83,8 @@ const cpId = (cp: string) => `WHI-001-CP${cp}`;
 const packageByCp = new Map(checkpointSpecs.map((spec) => [spec.cp, spec]));
 
 function normalizeCorpus(rows: readonly RawQuestion[], cp: string, language: QuestionStudioLanguage): readonly Question[] {
-  const normalized = rows.map((q) => {
+  const normalized = rows.map((row) => {
+    const q = applyWhiEditorialV1(row, language);
     const correctIndex = q.options.findIndex((option) => option.key === q.correctOption);
     const options = q.options.map((option) => option.text);
     if (correctIndex < 0) throw new Error(`${q.questionId}: missing keyed answer`);
@@ -179,16 +185,16 @@ const packageDefinitions = new Map(checkpointSpecs.map((spec) => [spec.cp, makeP
 function normalizeLanguage(value: QuestionStudioGenerationRequest["language"]): QuestionStudioLanguage {
   if (!value) return "en";
   if (languages.includes(value)) return value;
-  throw new Error(`WHI-001-CP011-CP014 does not support language ${String(value)}`);
+  throw new Error(`WHI-001 does not support language ${String(value)}`);
 }
 function normalizeDifficulty(value: QuestionStudioGenerationRequest["difficulty"]): "Mixed" | Question["difficulty"] {
   if (!value || value === "Mixed") return "Mixed";
   if (difficulties.includes(value as Question["difficulty"])) return value as Question["difficulty"];
-  throw new Error("WHI-001-CP011-CP014 difficulty must be Easy, Medium, Hard, or Mixed");
+  throw new Error("WHI-001 difficulty must be Easy, Medium, Hard, or Mixed");
 }
 function normalizeCount(value: number | undefined): number {
   const count = value ?? 5;
-  if (!Number.isInteger(count) || count < 1 || count > 50) throw new Error("WHI-001-CP011-CP014 review batches require count between 1 and 50");
+  if (!Number.isInteger(count) || count < 1 || count > 50) throw new Error("WHI-001 review batches require count between 1 and 50");
   return count;
 }
 function selectors(request: QuestionStudioGenerationRequest): string[] {
@@ -196,9 +202,10 @@ function selectors(request: QuestionStudioGenerationRequest): string[] {
     .map((value) => String(value ?? "").trim().toUpperCase()).filter(Boolean);
 }
 function checkpointForSelector(value: string): string | undefined {
-  const packageMatch = value.match(/^WHI-001-CP(011|012|013|014)$/);
-  const questionMatch = value.match(/^WHI-CP(011|012|013|014)-Q\d{3}(?:-(?:HI|PA))?$/);
-  return packageMatch?.[1] ?? questionMatch?.[1];
+  const packageMatch = value.match(/^WHI-001-CP(\d{3})$/);
+  const questionMatch = value.match(/^WHI-CP(\d{3})-Q\d{3}(?:-(?:HI|PA))?$/);
+  const cp = packageMatch?.[1] ?? questionMatch?.[1];
+  return cp && packageByCp.has(cp) ? cp : undefined;
 }
 function questionForSelector(cp: string, values: readonly string[]): string | undefined {
   const ids = values.map((value) => value.match(/^(WHI-CP\d{3}-Q\d{3})(?:-(?:HI|PA))?$/)?.[1]).filter((value): value is string => Boolean(value));
@@ -221,12 +228,12 @@ export const knowledgeV1Whi011014QuestionStudioAdapterV1: QuestionStudioEngineAd
     const requestedPackage = String(request.packageId ?? "").trim().toUpperCase();
     const knownPackage = checkpointSpecs.find((spec) => packageId(spec.cp) === requestedPackage);
     const matchedCps = [...new Set(values.map(checkpointForSelector).filter((value): value is string => Boolean(value)))];
-    if (matchedCps.length > 1) throw new Error("Conflicting WHI-001-CP011-CP014 checkpoint selectors");
+    if (matchedCps.length > 1) throw new Error("Conflicting WHI-001 checkpoint selectors");
     const titleSpec = checkpointSpecs.find((spec) => String(request.topic ?? "").trim().toLowerCase() === "world history" && String(request.subtopic ?? "").trim().toLowerCase() === spec.title.toLowerCase());
     const cp = knownPackage?.cp ?? matchedCps[0] ?? titleSpec?.cp;
-    if (!cp) throw new Error(`WHI-001-CP011-CP014 adapter cannot resolve package ${requestedPackage || "(missing)"}`);
-    if (requestedPackage && requestedPackage !== packageId(cp)) throw new Error(`WHI-001-CP011-CP014 adapter cannot generate package ${requestedPackage}`);
-    if (request.runtimeMode && request.runtimeMode !== WHI_001_CP011_014_RUNTIME_MODE_V1) throw new Error("WHI-001-CP011-CP014 only supports review-only runtime");
+    if (!cp) throw new Error(`WHI-001 adapter cannot resolve package ${requestedPackage || "(missing)"}`);
+    if (requestedPackage && requestedPackage !== packageId(cp)) throw new Error(`WHI-001 adapter cannot generate package ${requestedPackage}`);
+    if (request.runtimeMode && request.runtimeMode !== WHI_001_CP011_014_RUNTIME_MODE_V1) throw new Error("WHI-001 only supports review-only runtime");
     const language = normalizeLanguage(request.language);
     const difficulty = normalizeDifficulty(request.difficulty);
     const count = normalizeCount(request.count);

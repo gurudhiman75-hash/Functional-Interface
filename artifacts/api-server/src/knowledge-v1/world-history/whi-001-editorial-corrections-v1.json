@@ -1,0 +1,4258 @@
+{
+ "WHI-CP001-Q002": {
+  "en": {
+   "stem": "The ancient Olympic Games were held in honour of which Greek god?",
+   "options": [
+    "Zeus",
+    "Apollo",
+    "Poseidon",
+    "Hermes"
+   ],
+   "explanation": "They began at Olympia in 776 BCE."
+  },
+  "hi": {
+   "stem": "प्राचीन ओलंपिक खेल किस यूनानी देवता के सम्मान में होते थे?",
+   "options": [
+    "ज्यूस",
+    "अपोलो",
+    "पोसाइडन",
+    "हर्मीस"
+   ],
+   "explanation": "ये 776 ईसा पूर्व में ओलंपिया में शुरू हुए।"
+  },
+  "pa": {
+   "stem": "ਪੁਰਾਤਨ ਓਲੰਪਿਕ ਖੇਡਾਂ ਕਿਸ ਯੂਨਾਨੀ ਦੇਵਤੇ ਦੇ ਸਨਮਾਨ ਵਿੱਚ ਹੁੰਦੀਆਂ ਸਨ?",
+   "options": [
+    "ਜ਼ੀਅਸ",
+    "ਅਪੋਲੋ",
+    "ਪੋਸਾਈਡਨ",
+    "ਹਰਮੀਜ਼"
+   ],
+   "explanation": "ਇਹ 776 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਓਲੰਪੀਆ ਵਿਖੇ ਸ਼ੁਰੂ ਹੋਈਆਂ।"
+  }
+ },
+ "WHI-CP001-Q004": {
+  "en": {
+   "stem": "Mesopotamia, the ‘land between two rivers’, lies between the Tigris and the",
+   "options": [
+    "Nile",
+    "Indus",
+    "Euphrates",
+    "Jordan"
+   ],
+   "explanation": "Most of it is in present-day Iraq."
+  },
+  "hi": {
+   "stem": "‘दो नदियों के बीच की भूमि’ मेसोपोटामिया दजला और किस नदी के बीच है?",
+   "options": [
+    "नील",
+    "सिंधु",
+    "फरात",
+    "जॉर्डन"
+   ],
+   "explanation": "इसका अधिकांश भाग आज के इराक में है।"
+  },
+  "pa": {
+   "stem": "‘ਦੋ ਦਰਿਆਵਾਂ ਵਿਚਕਾਰਲੀ ਧਰਤੀ’ ਮੇਸੋਪੋਟੇਮੀਆ ਦਜਲਾ ਅਤੇ ਕਿਸ ਦਰਿਆ ਵਿਚਕਾਰ ਹੈ?",
+   "options": [
+    "ਨੀਲ",
+    "ਸਿੰਧ",
+    "ਫ਼ਰਾਤ",
+    "ਜਾਰਡਨ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਅੱਜ ਦੇ ਇਰਾਕ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "WHI-CP001-Q009": {
+  "en": {
+   "stem": "Which Greek philosopher was made to drink hemlock in 399 BCE?",
+   "options": [
+    "Plato",
+    "Aristotle",
+    "Socrates",
+    "Pythagoras"
+   ],
+   "explanation": "A court in Athens had sentenced him to death. Plato was his pupil."
+  },
+  "hi": {
+   "stem": "399 ईसा पूर्व में किस यूनानी दार्शनिक को विष (हेमलॉक) पीना पड़ा?",
+   "options": [
+    "प्लेटो",
+    "अरस्तू",
+    "सुकरात",
+    "पाइथागोरस"
+   ],
+   "explanation": "एथेंस की अदालत ने उन्हें मृत्युदंड दिया था। प्लेटो उनके शिष्य थे।"
+  },
+  "pa": {
+   "stem": "399 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਕਿਸ ਯੂਨਾਨੀ ਦਾਰਸ਼ਨਿਕ ਨੂੰ ਜ਼ਹਿਰ (ਹੈਮਲੌਕ) ਪੀਣਾ ਪਿਆ?",
+   "options": [
+    "ਪਲੈਟੋ",
+    "ਅਰਸਤੂ",
+    "ਸੁਕਰਾਤ",
+    "ਪਾਇਥਾਗੋਰਸ"
+   ],
+   "explanation": "ਐਥਨਜ਼ ਦੀ ਅਦਾਲਤ ਨੇ ਉਸ ਨੂੰ ਮੌਤ ਦੀ ਸਜ਼ਾ ਦਿੱਤੀ ਸੀ। ਪਲੈਟੋ ਉਸ ਦਾ ਸ਼ਾਗਿਰਦ ਸੀ।"
+  }
+ },
+ "WHI-CP001-Q014": {
+  "en": {
+   "stem": "Egypt was called the ‘gift of the Nile’ by",
+   "options": [
+    "Homer",
+    "Aristotle",
+    "Herodotus",
+    "Megasthenes"
+   ],
+   "explanation": "This Greek writer is also called the ‘Father of History’."
+  },
+  "hi": {
+   "stem": "मिस्र को ‘नील नदी का उपहार’ किसने कहा?",
+   "options": [
+    "होमर",
+    "अरस्तू",
+    "हेरोडोटस",
+    "मेगस्थनीज"
+   ],
+   "explanation": "इस यूनानी लेखक को ‘इतिहास का पिता’ भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਮਿਸਰ ਨੂੰ ‘ਨੀਲ ਦਰਿਆ ਦੀ ਦੇਣ’ ਕਿਸ ਨੇ ਕਿਹਾ?",
+   "options": [
+    "ਹੋਮਰ",
+    "ਅਰਸਤੂ",
+    "ਹੈਰੋਡੋਟਸ",
+    "ਮੈਗਸਥਨੀਜ਼"
+   ],
+   "explanation": "ਇਸ ਯੂਨਾਨੀ ਲੇਖਕ ਨੂੰ ‘ਇਤਿਹਾਸ ਦਾ ਪਿਤਾ’ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "WHI-CP001-Q015": {
+  "en": {
+   "stem": "The epics ‘Iliad’ and ‘Odyssey’ were composed by",
+   "options": [
+    "Homer",
+    "Virgil",
+    "Sophocles",
+    "Herodotus"
+   ],
+   "explanation": "The Iliad tells of the Trojan War."
+  },
+  "hi": {
+   "stem": "महाकाव्य ‘इलियड’ और ‘ओडिसी’ के रचयिता कौन हैं?",
+   "options": [
+    "होमर",
+    "वर्जिल",
+    "सोफोक्लीज",
+    "हेरोडोटस"
+   ],
+   "explanation": "इलियड में ट्रोजन युद्ध की कथा है।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਂਕਾਵਿ ‘ਇਲੀਅਡ’ ਅਤੇ ‘ਓਡੀਸੀ’ ਕਿਸ ਦੀ ਰਚਨਾ ਹਨ?",
+   "options": [
+    "ਹੋਮਰ",
+    "ਵਰਜਿਲ",
+    "ਸੋਫੋਕਲੀਜ਼",
+    "ਹੈਰੋਡੋਟਸ"
+   ],
+   "explanation": "ਇਲੀਅਡ ਵਿੱਚ ਟ੍ਰੋਜਨ ਜੰਗ ਦੀ ਕਹਾਣੀ ਹੈ।"
+  }
+ },
+ "WHI-CP001-Q016": {
+  "en": {
+   "stem": "Alexander the Great was the pupil of which philosopher?",
+   "options": [
+    "Plato",
+    "Socrates",
+    "Aristotle",
+    "Epicurus"
+   ],
+   "explanation": "Alexander’s father Philip II had called him to Macedon."
+  },
+  "hi": {
+   "stem": "सिकंदर महान किस दार्शनिक का शिष्य था?",
+   "options": [
+    "प्लेटो",
+    "सुकरात",
+    "अरस्तू",
+    "एपिक्यूरस"
+   ],
+   "explanation": "सिकंदर के पिता फिलिप द्वितीय ने उन्हें मकदूनिया बुलाया था।"
+  },
+  "pa": {
+   "stem": "ਸਿਕੰਦਰ ਮਹਾਨ ਕਿਸ ਦਾਰਸ਼ਨਿਕ ਦਾ ਸ਼ਾਗਿਰਦ ਸੀ?",
+   "options": [
+    "ਪਲੈਟੋ",
+    "ਸੁਕਰਾਤ",
+    "ਅਰਸਤੂ",
+    "ਐਪੀਕਿਊਰਸ"
+   ],
+   "explanation": "ਸਿਕੰਦਰ ਦੇ ਪਿਤਾ ਫਿਲਿਪ ਦੂਜੇ ਨੇ ਉਸ ਨੂੰ ਮਕਦੂਨੀਆ ਬੁਲਾਇਆ ਸੀ।"
+  }
+ },
+ "WHI-CP001-Q017": {
+  "en": {
+   "stem": "Alexander defeated which Persian king at the Battle of Gaugamela in 331 BCE?",
+   "options": [
+    "Cyrus",
+    "Xerxes I",
+    "Darius I",
+    "Darius III"
+   ],
+   "explanation": "The Persian Empire fell soon after this battle."
+  },
+  "hi": {
+   "stem": "331 ईसा पूर्व में गौगामेला के युद्ध में सिकंदर ने किस फारसी राजा को हराया?",
+   "options": [
+    "साइरस",
+    "जरक्सीज प्रथम",
+    "दारा प्रथम",
+    "दारा तृतीय"
+   ],
+   "explanation": "इस युद्ध के शीघ्र बाद फारसी साम्राज्य का पतन हो गया।"
+  },
+  "pa": {
+   "stem": "331 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਗੌਗਾਮੇਲਾ ਦੀ ਲੜਾਈ ਵਿੱਚ ਸਿਕੰਦਰ ਨੇ ਕਿਸ ਫ਼ਾਰਸੀ ਰਾਜੇ ਨੂੰ ਹਰਾਇਆ?",
+   "options": [
+    "ਸਾਇਰਸ",
+    "ਜ਼ਰਕਸੀਜ਼ ਪਹਿਲਾ",
+    "ਦਾਰਾ ਪਹਿਲਾ",
+    "ਦਾਰਾ ਤੀਜਾ"
+   ],
+   "explanation": "ਇਸ ਲੜਾਈ ਤੋਂ ਛੇਤੀ ਬਾਅਦ ਫ਼ਾਰਸੀ ਸਾਮਰਾਜ ਖ਼ਤਮ ਹੋ ਗਿਆ।"
+  }
+ },
+ "WHI-CP001-Q019": {
+  "en": {
+   "stem": "Who led the great slave revolt against Rome in 73–71 BCE?",
+   "options": [
+    "Hannibal",
+    "Spartacus",
+    "Brutus",
+    "Pompey"
+   ],
+   "explanation": "He was a gladiator. The revolt was crushed by Crassus."
+  },
+  "hi": {
+   "stem": "73–71 ईसा पूर्व में रोम के विरुद्ध दासों के महान विद्रोह का नेता कौन था?",
+   "options": [
+    "हन्नीबाल",
+    "स्पार्टाकस",
+    "ब्रूटस",
+    "पॉम्पी"
+   ],
+   "explanation": "वह एक ग्लैडिएटर था। विद्रोह को क्रैसस ने कुचला।"
+  },
+  "pa": {
+   "stem": "73–71 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਰੋਮ ਵਿਰੁੱਧ ਗ਼ੁਲਾਮਾਂ ਦੀ ਵੱਡੀ ਬਗ਼ਾਵਤ ਦਾ ਆਗੂ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਹੈਨੀਬਾਲ",
+    "ਸਪਾਰਟਾਕਸ",
+    "ਬਰੂਟਸ",
+    "ਪੌਂਪੀ"
+   ],
+   "explanation": "ਉਹ ਗਲੈਡੀਏਟਰ ਸੀ। ਬਗ਼ਾਵਤ ਨੂੰ ਕਰੈਸਸ ਨੇ ਕੁਚਲਿਆ।"
+  }
+ },
+ "WHI-CP001-Q025": {
+  "en": {
+   "stem": "The first emperor of China, who began joining walls into the Great Wall, was",
+   "options": [
+    "Qin Shi Huang",
+    "Kublai Khan",
+    "Confucius",
+    "Sun Yat-sen"
+   ],
+   "explanation": "He united China in 221 BCE."
+  },
+  "hi": {
+   "stem": "चीन के पहले सम्राट कौन थे, जिन्होंने दीवारें जोड़कर महान दीवार की शुरुआत की?",
+   "options": [
+    "छिन शी हुआंग",
+    "कुबलई खान",
+    "कन्फ्यूशियस",
+    "सुन यात-सेन"
+   ],
+   "explanation": "उन्होंने 221 ईसा पूर्व में चीन को एक किया।"
+  },
+  "pa": {
+   "stem": "ਚੀਨ ਦਾ ਪਹਿਲਾ ਬਾਦਸ਼ਾਹ ਕੌਣ ਸੀ, ਜਿਸ ਨੇ ਕੰਧਾਂ ਜੋੜ ਕੇ ਮਹਾਨ ਕੰਧ ਦੀ ਸ਼ੁਰੂਆਤ ਕੀਤੀ?",
+   "options": [
+    "ਛਿਨ ਸ਼ੀ ਹੁਆਂਗ",
+    "ਕੁਬਲਈ ਖ਼ਾਨ",
+    "ਕਨਫ਼ਿਊਸ਼ੀਅਸ",
+    "ਸੁਨ ਯਾਤ-ਸੇਨ"
+   ],
+   "explanation": "ਉਸ ਨੇ 221 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਚੀਨ ਨੂੰ ਇੱਕ ਕੀਤਾ।"
+  }
+ },
+ "WHI-CP001-Q026": {
+  "en": {
+   "stem": "The traveller Marco Polo, who visited the court of Kublai Khan, came from",
+   "options": [
+    "Lisbon",
+    "Paris",
+    "Tangier",
+    "Venice"
+   ],
+   "explanation": "He reached China in the 13th century."
+  },
+  "hi": {
+   "stem": "कुबलई खान के दरबार में पहुँचा यात्री मार्को पोलो कहाँ का था?",
+   "options": [
+    "लिस्बन",
+    "पेरिस",
+    "तंजियर",
+    "वेनिस"
+   ],
+   "explanation": "वह 13वीं सदी में चीन पहुँचा।"
+  },
+  "pa": {
+   "stem": "ਕੁਬਲਈ ਖ਼ਾਨ ਦੇ ਦਰਬਾਰ ਵਿੱਚ ਪਹੁੰਚਿਆ ਯਾਤਰੀ ਮਾਰਕੋ ਪੋਲੋ ਕਿੱਥੋਂ ਦਾ ਸੀ?",
+   "options": [
+    "ਲਿਸਬਨ",
+    "ਪੈਰਿਸ",
+    "ਤੰਜੀਅਰ",
+    "ਵੇਨਿਸ"
+   ],
+   "explanation": "ਉਹ 13ਵੀਂ ਸਦੀ ਵਿੱਚ ਚੀਨ ਪਹੁੰਚਿਆ।"
+  }
+ },
+ "WHI-CP001-Q028": {
+  "en": {
+   "stem": "The Punic Wars were fought between Rome and",
+   "options": [
+    "Greece",
+    "Persia",
+    "Egypt",
+    "Carthage"
+   ],
+   "explanation": "Hannibal was the famous general of Carthage."
+  },
+  "hi": {
+   "stem": "प्यूनिक युद्ध रोम और किसके बीच हुए?",
+   "options": [
+    "यूनान",
+    "फारस",
+    "मिस्र",
+    "कार्थेज"
+   ],
+   "explanation": "हन्नीबाल कार्थेज का प्रसिद्ध सेनापति था।"
+  },
+  "pa": {
+   "stem": "ਪਿਊਨਿਕ ਜੰਗਾਂ ਰੋਮ ਅਤੇ ਕਿਸ ਵਿਚਕਾਰ ਹੋਈਆਂ?",
+   "options": [
+    "ਯੂਨਾਨ",
+    "ਫ਼ਾਰਸ",
+    "ਮਿਸਰ",
+    "ਕਾਰਥੇਜ"
+   ],
+   "explanation": "ਹੈਨੀਬਾਲ ਕਾਰਥੇਜ ਦਾ ਪ੍ਰਸਿੱਧ ਜਰਨੈਲ ਸੀ।"
+  }
+ },
+ "WHI-CP001-Q029": {
+  "en": {
+   "stem": "Which decree of 313 CE gave freedom of worship to Christians in the Roman Empire?",
+   "options": [
+    "Edict of Nantes",
+    "Magna Carta",
+    "Twelve Tables",
+    "Edict of Milan"
+   ],
+   "explanation": "It was issued by Constantine and Licinius."
+  },
+  "hi": {
+   "stem": "313 ईस्वी के किस आदेश ने रोमन साम्राज्य में ईसाइयों को पूजा की स्वतंत्रता दी?",
+   "options": [
+    "नांत का आदेश",
+    "मैग्ना कार्टा",
+    "बारह पट्टिकाएँ",
+    "मिलान का आदेश"
+   ],
+   "explanation": "इसे कॉन्स्टैंटाइन और लिसिनियस ने जारी किया।"
+  },
+  "pa": {
+   "stem": "313 ਈਸਵੀ ਦੇ ਕਿਸ ਫ਼ਰਮਾਨ ਨੇ ਰੋਮਨ ਸਾਮਰਾਜ ਵਿੱਚ ਈਸਾਈਆਂ ਨੂੰ ਪੂਜਾ ਦੀ ਆਜ਼ਾਦੀ ਦਿੱਤੀ?",
+   "options": [
+    "ਨਾਂਤ ਦਾ ਫ਼ਰਮਾਨ",
+    "ਮੈਗਨਾ ਕਾਰਟਾ",
+    "ਬਾਰਾਂ ਤਖ਼ਤੀਆਂ",
+    "ਮਿਲਾਨ ਦਾ ਫ਼ਰਮਾਨ"
+   ],
+   "explanation": "ਇਹ ਕਾਂਸਟੈਂਟਾਈਨ ਅਤੇ ਲਿਸੀਨੀਅਸ ਨੇ ਜਾਰੀ ਕੀਤਾ।"
+  }
+ },
+ "WHI-CP001-Q030": {
+  "en": {
+   "stem": "Which stone helped scholars read Egyptian hieroglyphs?",
+   "options": [
+    "Black Stone",
+    "Rosetta Stone",
+    "Moabite Stone",
+    "Behistun Rock"
+   ],
+   "explanation": "It carries the same text in three scripts. Champollion read it in 1822."
+  },
+  "hi": {
+   "stem": "मिस्र की चित्रलिपि पढ़ने में किस शिला ने सहायता की?",
+   "options": [
+    "काला पत्थर",
+    "रोसेटा शिला",
+    "मोआबी शिला",
+    "बेहिस्तून शिला"
+   ],
+   "explanation": "इस पर एक ही पाठ तीन लिपियों में है। शैम्पोलियन ने इसे 1822 में पढ़ा।"
+  },
+  "pa": {
+   "stem": "ਮਿਸਰ ਦੀ ਚਿੱਤਰਲਿਪੀ ਪੜ੍ਹਨ ਵਿੱਚ ਕਿਸ ਸ਼ਿਲਾ ਨੇ ਮਦਦ ਕੀਤੀ?",
+   "options": [
+    "ਕਾਲਾ ਪੱਥਰ",
+    "ਰੋਜ਼ੈਟਾ ਸ਼ਿਲਾ",
+    "ਮੋਆਬੀ ਸ਼ਿਲਾ",
+    "ਬੇਹਿਸਤੂਨ ਸ਼ਿਲਾ"
+   ],
+   "explanation": "ਇਸ ਉੱਤੇ ਇੱਕੋ ਲਿਖਤ ਤਿੰਨ ਲਿਪੀਆਂ ਵਿੱਚ ਹੈ। ਸ਼ੈਂਪੋਲੀਓਂ ਨੇ ਇਸ ਨੂੰ 1822 ਵਿੱਚ ਪੜ੍ਹਿਆ।"
+  }
+ },
+ "WHI-CP001-Q037": {
+  "en": {
+   "stem": "Tutankhamun, whose tomb was found nearly intact in 1922, was a ruler of",
+   "options": [
+    "Babylon",
+    "Persia",
+    "Egypt",
+    "Greece"
+   ],
+   "explanation": "Howard Carter found the tomb in the Valley of the Kings."
+  },
+  "hi": {
+   "stem": "तूतनखामेन, जिसका मकबरा 1922 में लगभग सुरक्षित मिला, कहाँ का शासक था?",
+   "options": [
+    "बेबीलोन",
+    "फारस",
+    "मिस्र",
+    "यूनान"
+   ],
+   "explanation": "हावर्ड कार्टर ने यह मकबरा राजाओं की घाटी में खोजा।"
+  },
+  "pa": {
+   "stem": "ਤੂਤਨਖ਼ਾਮੁਨ, ਜਿਸ ਦਾ ਮਕਬਰਾ 1922 ਵਿੱਚ ਲਗਭਗ ਸਲਾਮਤ ਮਿਲਿਆ, ਕਿੱਥੋਂ ਦਾ ਹਾਕਮ ਸੀ?",
+   "options": [
+    "ਬਾਬਿਲੋਨ",
+    "ਫ਼ਾਰਸ",
+    "ਮਿਸਰ",
+    "ਯੂਨਾਨ"
+   ],
+   "explanation": "ਹਾਵਰਡ ਕਾਰਟਰ ਨੇ ਇਹ ਮਕਬਰਾ ਰਾਜਿਆਂ ਦੀ ਘਾਟੀ ਵਿੱਚ ਲੱਭਿਆ।"
+  }
+ },
+ "WHI-CP001-Q038": {
+  "en": {
+   "stem": "The Hanging Gardens, a wonder of the ancient world, are linked with which king of Babylon?",
+   "options": [
+    "Hammurabi",
+    "Nebuchadnezzar II",
+    "Sargon",
+    "Cyrus"
+   ],
+   "explanation": "He is said to have built them for his queen."
+  },
+  "hi": {
+   "stem": "प्राचीन विश्व के आश्चर्य ‘झूलते बाग’ बेबीलोन के किस राजा से जुड़े हैं?",
+   "options": [
+    "हम्मूराबी",
+    "नेबुकदनेजर द्वितीय",
+    "सारगोन",
+    "साइरस"
+   ],
+   "explanation": "कहा जाता है कि उसने ये अपनी रानी के लिए बनवाए।"
+  },
+  "pa": {
+   "stem": "ਪੁਰਾਤਨ ਦੁਨੀਆ ਦੇ ਅਜੂਬੇ ‘ਲਟਕਦੇ ਬਾਗ਼’ ਬਾਬਿਲੋਨ ਦੇ ਕਿਸ ਰਾਜੇ ਨਾਲ ਜੁੜੇ ਹਨ?",
+   "options": [
+    "ਹਮੂਰਾਬੀ",
+    "ਨੈਬੂਕਦਨੈਜ਼ਰ ਦੂਜਾ",
+    "ਸਾਰਗੌਨ",
+    "ਸਾਇਰਸ"
+   ],
+   "explanation": "ਕਿਹਾ ਜਾਂਦਾ ਹੈ ਕਿ ਉਸ ਨੇ ਇਹ ਆਪਣੀ ਰਾਣੀ ਲਈ ਬਣਵਾਏ।"
+  }
+ },
+ "WHI-CP001-Q041": {
+  "en": {
+   "stem": "The city of Machu Picchu was built by which people?",
+   "options": [
+    "Maya",
+    "Aztec",
+    "Olmec",
+    "Inca"
+   ],
+   "explanation": "It stands in the Andes of Peru."
+  },
+  "hi": {
+   "stem": "माचू पिच्चू नगर किन लोगों ने बसाया था?",
+   "options": [
+    "माया",
+    "एज्टेक",
+    "ओल्मेक",
+    "इंका"
+   ],
+   "explanation": "यह पेरू के एंडीज पर्वत में है।"
+  },
+  "pa": {
+   "stem": "ਮਾਚੂ ਪਿਚੂ ਸ਼ਹਿਰ ਕਿਨ੍ਹਾਂ ਲੋਕਾਂ ਨੇ ਵਸਾਇਆ ਸੀ?",
+   "options": [
+    "ਮਾਇਆ",
+    "ਐਜ਼ਟੈਕ",
+    "ਓਲਮੈਕ",
+    "ਇੰਕਾ"
+   ],
+   "explanation": "ਇਹ ਪੇਰੂ ਦੇ ਐਂਡੀਜ਼ ਪਹਾੜਾਂ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "WHI-CP001-Q044": {
+  "en": {
+   "stem": "In feudal Europe, a peasant bound to the lord’s land was called a",
+   "options": [
+    "knight",
+    "vassal",
+    "guildsman",
+    "serf"
+   ],
+   "explanation": "A serf could not leave the estate without the lord’s permission."
+  },
+  "hi": {
+   "stem": "सामंती यूरोप में जमींदार की भूमि से बँधे किसान को क्या कहते थे?",
+   "options": [
+    "नाइट",
+    "वैसल",
+    "गिल्ड सदस्य",
+    "कृषिदास (सर्फ)"
+   ],
+   "explanation": "वह स्वामी की अनुमति के बिना जागीर नहीं छोड़ सकता था।"
+  },
+  "pa": {
+   "stem": "ਜਗੀਰਦਾਰੀ ਯੂਰਪ ਵਿੱਚ ਜਗੀਰਦਾਰ ਦੀ ਜ਼ਮੀਨ ਨਾਲ ਬੱਝੇ ਕਿਸਾਨ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਸਨ?",
+   "options": [
+    "ਨਾਈਟ",
+    "ਵੈਸਲ",
+    "ਗਿਲਡ ਮੈਂਬਰ",
+    "ਖੇਤ-ਗ਼ੁਲਾਮ (ਸਰਫ਼)"
+   ],
+   "explanation": "ਉਹ ਮਾਲਕ ਦੀ ਇਜਾਜ਼ਤ ਤੋਂ ਬਿਨਾਂ ਜਗੀਰ ਨਹੀਂ ਛੱਡ ਸਕਦਾ ਸੀ।"
+  }
+ },
+ "WHI-CP001-Q045": {
+  "en": {
+   "stem": "Which Muslim ruler recaptured Jerusalem from the Crusaders in 1187?",
+   "options": [
+    "Harun al-Rashid",
+    "Saladin",
+    "Mehmed II",
+    "Suleiman"
+   ],
+   "explanation": "This led to the Third Crusade."
+  },
+  "hi": {
+   "stem": "1187 में किस मुस्लिम शासक ने धर्मयोद्धाओं से यरूशलम वापस लिया?",
+   "options": [
+    "हारून अल-रशीद",
+    "सलादीन",
+    "मेहमद द्वितीय",
+    "सुलेमान"
+   ],
+   "explanation": "इसके कारण तीसरा धर्मयुद्ध हुआ।"
+  },
+  "pa": {
+   "stem": "1187 ਵਿੱਚ ਕਿਸ ਮੁਸਲਮਾਨ ਹਾਕਮ ਨੇ ਸਲੀਬੀ ਜੰਗਜੂਆਂ ਤੋਂ ਯਰੂਸ਼ਲਮ ਵਾਪਸ ਲਿਆ?",
+   "options": [
+    "ਹਾਰੂਨ ਅਲ-ਰਸ਼ੀਦ",
+    "ਸਲਾਹੁਦੀਨ",
+    "ਮਹਿਮਦ ਦੂਜਾ",
+    "ਸੁਲੇਮਾਨ"
+   ],
+   "explanation": "ਇਸ ਕਾਰਨ ਤੀਜੀ ਸਲੀਬੀ ਜੰਗ ਹੋਈ।"
+  }
+ },
+ "WHI-CP001-Q049": {
+  "en": {
+   "stem": "Joan of Arc led the army of which country in the Hundred Years’ War?",
+   "options": [
+    "France",
+    "England",
+    "Spain",
+    "Germany"
+   ],
+   "explanation": "She was burnt at the stake in 1431."
+  },
+  "hi": {
+   "stem": "सौ वर्षीय युद्ध में जोन ऑफ आर्क ने किस देश की सेना का नेतृत्व किया?",
+   "options": [
+    "फ्रांस",
+    "इंग्लैंड",
+    "स्पेन",
+    "जर्मनी"
+   ],
+   "explanation": "1431 में उन्हें जिंदा जला दिया गया।"
+  },
+  "pa": {
+   "stem": "ਸੌ ਸਾਲਾ ਜੰਗ ਵਿੱਚ ਜੋਨ ਆਫ਼ ਆਰਕ ਨੇ ਕਿਸ ਦੇਸ਼ ਦੀ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਕੀਤੀ?",
+   "options": [
+    "ਫ਼ਰਾਂਸ",
+    "ਇੰਗਲੈਂਡ",
+    "ਸਪੇਨ",
+    "ਜਰਮਨੀ"
+   ],
+   "explanation": "1431 ਵਿੱਚ ਉਸ ਨੂੰ ਜਿਊਂਦਿਆਂ ਸਾੜ ਦਿੱਤਾ ਗਿਆ।"
+  }
+ },
+ "WHI-CP001-Q052": {
+  "en": {
+   "stem": "Which Ottoman Sultan captured Constantinople in 1453?",
+   "options": [
+    "Suleiman I",
+    "Selim I",
+    "Osman I",
+    "Mehmed II"
+   ],
+   "explanation": "This ended the Byzantine Empire."
+  },
+  "hi": {
+   "stem": "1453 में किस उस्मानी सुल्तान ने कुस्तुनतुनिया जीता?",
+   "options": [
+    "सुलेमान प्रथम",
+    "सलीम प्रथम",
+    "उस्मान प्रथम",
+    "मेहमद द्वितीय"
+   ],
+   "explanation": "इससे बीजान्टिन साम्राज्य समाप्त हो गया।"
+  },
+  "pa": {
+   "stem": "1453 ਵਿੱਚ ਕਿਸ ਉਸਮਾਨੀ ਸੁਲਤਾਨ ਨੇ ਕੁਸਤੁਨਤੁਨੀਆ ਜਿੱਤਿਆ?",
+   "options": [
+    "ਸੁਲੇਮਾਨ ਪਹਿਲਾ",
+    "ਸਲੀਮ ਪਹਿਲਾ",
+    "ਉਸਮਾਨ ਪਹਿਲਾ",
+    "ਮਹਿਮਦ ਦੂਜਾ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਬਿਜ਼ੈਂਟੀਨ ਸਾਮਰਾਜ ਖ਼ਤਮ ਹੋ ਗਿਆ।"
+  }
+ },
+ "WHI-CP001-Q053": {
+  "en": {
+   "stem": "Which is the correct order, from earliest to latest?",
+   "options": [
+    "Roman Republic → Hammurabi → Hijra → Battle of Marathon",
+    "Hammurabi → Roman Republic → Battle of Marathon → Hijra",
+    "Hammurabi → Battle of Marathon → Roman Republic → Hijra",
+    "Battle of Marathon → Hammurabi → Roman Republic → Hijra"
+   ],
+   "explanation": "The Republic began in 509 BCE, Marathon was fought in 490 BCE and the Hijra took place in 622 CE."
+  },
+  "hi": {
+   "stem": "सबसे पुरानी से नई घटना का सही क्रम कौन-सा है?",
+   "options": [
+    "रोमन गणराज्य → हम्मूराबी → हिजरत → मैराथन का युद्ध",
+    "हम्मूराबी → रोमन गणराज्य → मैराथन का युद्ध → हिजरत",
+    "हम्मूराबी → मैराथन का युद्ध → रोमन गणराज्य → हिजरत",
+    "मैराथन का युद्ध → हम्मूराबी → रोमन गणराज्य → हिजरत"
+   ],
+   "explanation": "गणराज्य 509 ईसा पूर्व में बना, मैराथन का युद्ध 490 ईसा पूर्व में और हिजरत 622 ईस्वी में हुई।"
+  },
+  "pa": {
+   "stem": "ਸਭ ਤੋਂ ਪੁਰਾਣੀ ਤੋਂ ਨਵੀਂ ਘਟਨਾ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਰੋਮਨ ਗਣਰਾਜ → ਹਮੂਰਾਬੀ → ਹਿਜਰਤ → ਮੈਰਾਥਨ ਦੀ ਲੜਾਈ",
+    "ਹਮੂਰਾਬੀ → ਰੋਮਨ ਗਣਰਾਜ → ਮੈਰਾਥਨ ਦੀ ਲੜਾਈ → ਹਿਜਰਤ",
+    "ਹਮੂਰਾਬੀ → ਮੈਰਾਥਨ ਦੀ ਲੜਾਈ → ਰੋਮਨ ਗਣਰਾਜ → ਹਿਜਰਤ",
+    "ਮੈਰਾਥਨ ਦੀ ਲੜਾਈ → ਹਮੂਰਾਬੀ → ਰੋਮਨ ਗਣਰਾਜ → ਹਿਜਰਤ"
+   ],
+   "explanation": "ਗਣਰਾਜ 509 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਬਣਿਆ, ਮੈਰਾਥਨ ਦੀ ਲੜਾਈ 490 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਅਤੇ ਹਿਜਰਤ 622 ਈਸਵੀ ਵਿੱਚ ਹੋਈ।"
+  }
+ },
+ "WHI-CP001-Q055": {
+  "en": {
+   "stem": "At the Battle of Hastings in 1066, England was conquered by",
+   "options": [
+    "Julius Caesar",
+    "King Harold",
+    "William of Normandy",
+    "Alfred the Great"
+   ],
+   "explanation": "The English king Harold was killed in the battle."
+  },
+  "hi": {
+   "stem": "1066 में हेस्टिंग्स के युद्ध में इंग्लैंड को किसने जीता?",
+   "options": [
+    "जूलियस सीजर",
+    "राजा हैरल्ड",
+    "नॉरमंडी का विलियम",
+    "अल्फ्रेड महान"
+   ],
+   "explanation": "युद्ध में अंग्रेज राजा हैरल्ड मारा गया।"
+  },
+  "pa": {
+   "stem": "1066 ਵਿੱਚ ਹੇਸਟਿੰਗਜ਼ ਦੀ ਲੜਾਈ ਵਿੱਚ ਇੰਗਲੈਂਡ ਕਿਸ ਨੇ ਜਿੱਤਿਆ?",
+   "options": [
+    "ਜੂਲੀਅਸ ਸੀਜ਼ਰ",
+    "ਰਾਜਾ ਹੈਰੋਲਡ",
+    "ਨੌਰਮੰਡੀ ਦਾ ਵਿਲੀਅਮ",
+    "ਐਲਫ੍ਰੈਡ ਮਹਾਨ"
+   ],
+   "explanation": "ਲੜਾਈ ਵਿੱਚ ਅੰਗਰੇਜ਼ ਰਾਜਾ ਹੈਰੋਲਡ ਮਾਰਿਆ ਗਿਆ।"
+  }
+ },
+ "WHI-CP001-Q056": {
+  "en": {
+   "stem": "Who was crowned emperor by the Pope in Rome on Christmas Day, 800 CE?",
+   "options": [
+    "Otto I",
+    "Constantine",
+    "Charlemagne",
+    "Justinian"
+   ],
+   "explanation": "He was the king of the Franks."
+  },
+  "hi": {
+   "stem": "800 ईस्वी में क्रिसमस के दिन रोम में पोप ने किसे सम्राट का ताज पहनाया?",
+   "options": [
+    "ओटो प्रथम",
+    "कॉन्स्टैंटाइन",
+    "शार्लमेन",
+    "जस्टिनियन"
+   ],
+   "explanation": "वे फ्रैंक लोगों के राजा थे।"
+  },
+  "pa": {
+   "stem": "800 ਈਸਵੀ ਵਿੱਚ ਕ੍ਰਿਸਮਸ ਵਾਲੇ ਦਿਨ ਰੋਮ ਵਿੱਚ ਪੋਪ ਨੇ ਕਿਸ ਨੂੰ ਬਾਦਸ਼ਾਹ ਦਾ ਤਾਜ ਪਹਿਨਾਇਆ?",
+   "options": [
+    "ਓਟੋ ਪਹਿਲਾ",
+    "ਕਾਂਸਟੈਂਟਾਈਨ",
+    "ਸ਼ਾਰਲਮੇਨ",
+    "ਜਸਟਿਨੀਅਨ"
+   ],
+   "explanation": "ਉਹ ਫ੍ਰੈਂਕ ਲੋਕਾਂ ਦਾ ਰਾਜਾ ਸੀ।"
+  }
+ },
+ "WHI-CP001-Q057": {
+  "en": {
+   "stem": "Between which years was the Hundred Years’ War fought?",
+   "options": [
+    "1215–1315",
+    "1618–1648",
+    "1455–1485",
+    "1337–1453"
+   ],
+   "explanation": "England and France fought this long war."
+  },
+  "hi": {
+   "stem": "सौ वर्षीय युद्ध किन वर्षों के बीच हुआ?",
+   "options": [
+    "1215–1315",
+    "1618–1648",
+    "1455–1485",
+    "1337–1453"
+   ],
+   "explanation": "यह लंबा युद्ध इंग्लैंड और फ्रांस के बीच हुआ।"
+  },
+  "pa": {
+   "stem": "ਸੌ ਸਾਲਾ ਜੰਗ ਕਿਨ੍ਹਾਂ ਸਾਲਾਂ ਵਿਚਕਾਰ ਹੋਈ?",
+   "options": [
+    "1215–1315",
+    "1618–1648",
+    "1455–1485",
+    "1337–1453"
+   ],
+   "explanation": "ਇਹ ਲੰਮੀ ਜੰਗ ਇੰਗਲੈਂਡ ਅਤੇ ਫ਼ਰਾਂਸ ਵਿਚਕਾਰ ਹੋਈ।"
+  }
+ },
+ "WHI-CP001-Q059": {
+  "en": {
+   "stem": "Which grandson of Chinggis Khan captured Baghdad in 1258?",
+   "options": [
+    "Kublai Khan",
+    "Batu Khan",
+    "Hulagu Khan",
+    "Timur"
+   ],
+   "explanation": "The last Abbasid caliph of Baghdad was killed."
+  },
+  "hi": {
+   "stem": "चंगेज खान के किस पोते ने 1258 में बगदाद पर कब्जा किया?",
+   "options": [
+    "कुबलई खान",
+    "बातू खान",
+    "हुलागू खान",
+    "तैमूर"
+   ],
+   "explanation": "बगदाद का अंतिम अब्बासी खलीफा मारा गया।"
+  },
+  "pa": {
+   "stem": "ਚੰਗੇਜ਼ ਖ਼ਾਨ ਦੇ ਕਿਸ ਪੋਤੇ ਨੇ 1258 ਵਿੱਚ ਬਗਦਾਦ ਉੱਤੇ ਕਬਜ਼ਾ ਕੀਤਾ?",
+   "options": [
+    "ਕੁਬਲਈ ਖ਼ਾਨ",
+    "ਬਾਤੂ ਖ਼ਾਨ",
+    "ਹਲਾਕੂ ਖ਼ਾਨ",
+    "ਤੈਮੂਰ"
+   ],
+   "explanation": "ਬਗਦਾਦ ਦਾ ਆਖ਼ਰੀ ਅੱਬਾਸੀ ਖ਼ਲੀਫ਼ਾ ਮਾਰਿਆ ਗਿਆ।"
+  }
+ },
+ "WHI-CP001-Q060": {
+  "en": {
+   "stem": "Pericles is linked with the golden age of democracy in which city?",
+   "options": [
+    "Sparta",
+    "Rome",
+    "Corinth",
+    "Athens"
+   ],
+   "explanation": "The Parthenon was built in his time, in the 5th century BCE."
+  },
+  "hi": {
+   "stem": "पेरिक्लीज किस नगर के लोकतंत्र के स्वर्ण युग से जुड़े हैं?",
+   "options": [
+    "स्पार्टा",
+    "रोम",
+    "कोरिंथ",
+    "एथेंस"
+   ],
+   "explanation": "5वीं सदी ईसा पूर्व में उनके समय पार्थेनन बना।"
+  },
+  "pa": {
+   "stem": "ਪੈਰੀਕਲੀਜ਼ ਕਿਸ ਸ਼ਹਿਰ ਦੇ ਲੋਕਤੰਤਰ ਦੇ ਸੁਨਹਿਰੀ ਯੁੱਗ ਨਾਲ ਜੁੜਿਆ ਹੈ?",
+   "options": [
+    "ਸਪਾਰਟਾ",
+    "ਰੋਮ",
+    "ਕੋਰਿੰਥ",
+    "ਐਥਨਜ਼"
+   ],
+   "explanation": "5ਵੀਂ ਸਦੀ ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਉਸ ਦੇ ਸਮੇਂ ਪਾਰਥੇਨਨ ਬਣਿਆ।"
+  }
+ },
+ "WHI-CP002-Q010": {
+  "en": {
+   "stem": "The word ‘Renaissance’ means",
+   "options": [
+    "revolt",
+    "rebirth",
+    "reform",
+    "discovery"
+   ],
+   "explanation": "It refers to the new interest in Greek and Roman learning."
+  },
+  "hi": {
+   "stem": "‘रेनेसाँ’ (पुनर्जागरण) शब्द का अर्थ क्या है?",
+   "options": [
+    "विद्रोह",
+    "पुनर्जन्म",
+    "सुधार",
+    "खोज"
+   ],
+   "explanation": "यह यूनानी और रोमन ज्ञान में नई रुचि को बताता है।"
+  },
+  "pa": {
+   "stem": "‘ਰੈਨੇਸਾਂ’ (ਪੁਨਰ-ਜਾਗਰਨ) ਸ਼ਬਦ ਦਾ ਅਰਥ ਕੀ ਹੈ?",
+   "options": [
+    "ਬਗ਼ਾਵਤ",
+    "ਮੁੜ ਜਨਮ",
+    "ਸੁਧਾਰ",
+    "ਖੋਜ"
+   ],
+   "explanation": "ਇਹ ਯੂਨਾਨੀ ਅਤੇ ਰੋਮਨ ਗਿਆਨ ਵਿੱਚ ਨਵੀਂ ਰੁਚੀ ਨੂੰ ਦੱਸਦਾ ਹੈ।"
+  }
+ },
+ "WHI-CP002-Q013": {
+  "en": {
+   "stem": "The Renaissance began in which country?",
+   "options": [
+    "Italy",
+    "France",
+    "England",
+    "Germany"
+   ],
+   "explanation": "It started in cities such as Florence in the 14th century."
+  },
+  "hi": {
+   "stem": "पुनर्जागरण की शुरुआत किस देश में हुई?",
+   "options": [
+    "इटली",
+    "फ्रांस",
+    "इंग्लैंड",
+    "जर्मनी"
+   ],
+   "explanation": "यह 14वीं सदी में फ्लोरेंस जैसे नगरों से शुरू हुआ।"
+  },
+  "pa": {
+   "stem": "ਪੁਨਰ-ਜਾਗਰਨ ਦੀ ਸ਼ੁਰੂਆਤ ਕਿਸ ਦੇਸ਼ ਵਿੱਚ ਹੋਈ?",
+   "options": [
+    "ਇਟਲੀ",
+    "ਫ਼ਰਾਂਸ",
+    "ਇੰਗਲੈਂਡ",
+    "ਜਰਮਨੀ"
+   ],
+   "explanation": "ਇਹ 14ਵੀਂ ਸਦੀ ਵਿੱਚ ਫਲੋਰੈਂਸ ਵਰਗੇ ਸ਼ਹਿਰਾਂ ਤੋਂ ਸ਼ੁਰੂ ਹੋਇਆ।"
+  }
+ },
+ "WHI-CP002-Q015": {
+  "en": {
+   "stem": "Who discovered the sea route from Europe to India in 1498?",
+   "options": [
+    "Vasco da Gama",
+    "Christopher Columbus",
+    "Ferdinand Magellan",
+    "James Cook"
+   ],
+   "explanation": "He landed near Calicut on the Malabar coast."
+  },
+  "hi": {
+   "stem": "1498 में यूरोप से भारत का समुद्री मार्ग किसने खोजा?",
+   "options": [
+    "वास्को द गामा",
+    "क्रिस्टोफर कोलंबस",
+    "फर्डिनेंड मैगलन",
+    "जेम्स कुक"
+   ],
+   "explanation": "वे मालाबार तट पर कालीकट के पास उतरे।"
+  },
+  "pa": {
+   "stem": "1498 ਵਿੱਚ ਯੂਰਪ ਤੋਂ ਭਾਰਤ ਦਾ ਸਮੁੰਦਰੀ ਰਸਤਾ ਕਿਸ ਨੇ ਲੱਭਿਆ?",
+   "options": [
+    "ਵਾਸਕੋ ਡਾ ਗਾਮਾ",
+    "ਕ੍ਰਿਸਟੋਫਰ ਕੋਲੰਬਸ",
+    "ਫਰਡੀਨੈਂਡ ਮੈਗੇਲਨ",
+    "ਜੇਮਜ਼ ਕੁੱਕ"
+   ],
+   "explanation": "ਉਹ ਮਾਲਾਬਾਰ ਤੱਟ ਉੱਤੇ ਕਾਲੀਕਟ ਨੇੜੇ ਉਤਰਿਆ।"
+  }
+ },
+ "WHI-CP002-Q016": {
+  "en": {
+   "stem": "Christopher Columbus reached the Americas in",
+   "options": [
+    "1498",
+    "1453",
+    "1519",
+    "1492"
+   ],
+   "explanation": "His voyage was paid for by the rulers of Spain."
+  },
+  "hi": {
+   "stem": "क्रिस्टोफर कोलंबस अमेरिका कब पहुँचे?",
+   "options": [
+    "1498",
+    "1453",
+    "1519",
+    "1492"
+   ],
+   "explanation": "उनकी यात्रा का खर्च स्पेन के शासकों ने उठाया।"
+  },
+  "pa": {
+   "stem": "ਕ੍ਰਿਸਟੋਫਰ ਕੋਲੰਬਸ ਅਮਰੀਕਾ ਕਦੋਂ ਪਹੁੰਚਿਆ?",
+   "options": [
+    "1498",
+    "1453",
+    "1519",
+    "1492"
+   ],
+   "explanation": "ਉਸ ਦੀ ਯਾਤਰਾ ਦਾ ਖ਼ਰਚ ਸਪੇਨ ਦੇ ਹਾਕਮਾਂ ਨੇ ਚੁੱਕਿਆ।"
+  }
+ },
+ "WHI-CP002-Q021": {
+  "en": {
+   "stem": "The continent of America is named after which explorer?",
+   "options": [
+    "Christopher Columbus",
+    "Amerigo Vespucci",
+    "John Cabot",
+    "Hernán Cortés"
+   ],
+   "explanation": "He showed that it was a new continent, not Asia."
+  },
+  "hi": {
+   "stem": "अमेरिका महाद्वीप का नाम किस खोजी के नाम पर पड़ा?",
+   "options": [
+    "क्रिस्टोफर कोलंबस",
+    "अमेरिगो वेस्पूची",
+    "जॉन कैबट",
+    "हर्नान कोर्टेस"
+   ],
+   "explanation": "उन्होंने बताया कि यह एशिया नहीं, एक नया महाद्वीप है।"
+  },
+  "pa": {
+   "stem": "ਅਮਰੀਕਾ ਮਹਾਂਦੀਪ ਦਾ ਨਾਂ ਕਿਸ ਖੋਜੀ ਦੇ ਨਾਂ ਉੱਤੇ ਪਿਆ?",
+   "options": [
+    "ਕ੍ਰਿਸਟੋਫਰ ਕੋਲੰਬਸ",
+    "ਅਮੇਰੀਗੋ ਵੇਸਪੂਚੀ",
+    "ਜੌਨ ਕੈਬਟ",
+    "ਹਰਨਾਨ ਕੋਰਤੇਸ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਦੱਸਿਆ ਕਿ ਇਹ ਏਸ਼ੀਆ ਨਹੀਂ, ਇੱਕ ਨਵਾਂ ਮਹਾਂਦੀਪ ਹੈ।"
+  }
+ },
+ "WHI-CP002-Q024": {
+  "en": {
+   "stem": "Who founded the Society of Jesus (Jesuits) in 1540?",
+   "options": [
+    "Martin Luther",
+    "John Calvin",
+    "Ignatius Loyola",
+    "Francis Xavier"
+   ],
+   "explanation": "The Jesuits worked to strengthen the Catholic Church."
+  },
+  "hi": {
+   "stem": "1540 में सोसाइटी ऑफ जीसस (जेसुइट) की स्थापना किसने की?",
+   "options": [
+    "मार्टिन लूथर",
+    "जॉन कैल्विन",
+    "इग्नेशियस लोयोला",
+    "फ्रांसिस जेवियर"
+   ],
+   "explanation": "जेसुइट कैथोलिक चर्च को मजबूत करने में लगे थे।"
+  },
+  "pa": {
+   "stem": "1540 ਵਿੱਚ ਸੁਸਾਇਟੀ ਆਫ਼ ਜੀਸਸ (ਜੈਸੂਇਟ) ਕਿਸ ਨੇ ਬਣਾਈ?",
+   "options": [
+    "ਮਾਰਟਿਨ ਲੂਥਰ",
+    "ਜੌਨ ਕੈਲਵਿਨ",
+    "ਇਗਨੇਸ਼ੀਅਸ ਲੋਯੋਲਾ",
+    "ਫਰਾਂਸਿਸ ਜ਼ੇਵੀਅਰ"
+   ],
+   "explanation": "ਜੈਸੂਇਟ ਕੈਥੋਲਿਕ ਚਰਚ ਨੂੰ ਮਜ਼ਬੂਤ ਕਰਨ ਵਿੱਚ ਲੱਗੇ ਸਨ।"
+  }
+ },
+ "WHI-CP002-Q026": {
+  "en": {
+   "stem": "The marble statue ‘David’ in Florence is the work of",
+   "options": [
+    "Michelangelo",
+    "Leonardo da Vinci",
+    "Raphael",
+    "Titian"
+   ],
+   "explanation": "He finished it in 1504."
+  },
+  "hi": {
+   "stem": "फ्लोरेंस की संगमरमर की मूर्ति ‘डेविड’ किसकी कृति है?",
+   "options": [
+    "माइकलएंजेलो",
+    "लियोनार्डो दा विंची",
+    "राफेल",
+    "टिशियन"
+   ],
+   "explanation": "उन्होंने इसे 1504 में पूरा किया।"
+  },
+  "pa": {
+   "stem": "ਫਲੋਰੈਂਸ ਦੀ ਸੰਗਮਰਮਰ ਦੀ ਮੂਰਤੀ ‘ਡੇਵਿਡ’ ਕਿਸ ਦੀ ਰਚਨਾ ਹੈ?",
+   "options": [
+    "ਮਾਈਕਲਐਂਜਲੋ",
+    "ਲਿਓਨਾਰਦੋ ਦਾ ਵਿੰਚੀ",
+    "ਰਾਫੇਲ",
+    "ਟਿਸ਼ੀਅਨ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਇਹ 1504 ਵਿੱਚ ਪੂਰੀ ਕੀਤੀ।"
+  }
+ },
+ "WHI-CP002-Q027": {
+  "en": {
+   "stem": "Which queen of England defeated the Spanish Armada in 1588?",
+   "options": [
+    "Mary I",
+    "Elizabeth I",
+    "Victoria",
+    "Anne"
+   ],
+   "explanation": "Shakespeare also lived during her reign."
+  },
+  "hi": {
+   "stem": "1588 में इंग्लैंड की किस रानी के समय स्पेनिश आर्मडा की हार हुई?",
+   "options": [
+    "मेरी प्रथम",
+    "एलिजाबेथ प्रथम",
+    "विक्टोरिया",
+    "ऐन"
+   ],
+   "explanation": "शेक्सपियर भी इन्हीं के शासनकाल में हुए।"
+  },
+  "pa": {
+   "stem": "1588 ਵਿੱਚ ਇੰਗਲੈਂਡ ਦੀ ਕਿਸ ਰਾਣੀ ਵੇਲੇ ਸਪੇਨੀ ਆਰਮਾਡਾ ਦੀ ਹਾਰ ਹੋਈ?",
+   "options": [
+    "ਮੈਰੀ ਪਹਿਲੀ",
+    "ਐਲਿਜ਼ਾਬੈੱਥ ਪਹਿਲੀ",
+    "ਵਿਕਟੋਰੀਆ",
+    "ਐਨ"
+   ],
+   "explanation": "ਸ਼ੇਕਸਪੀਅਰ ਵੀ ਇਸੇ ਦੇ ਰਾਜਕਾਲ ਵਿੱਚ ਹੋਇਆ।"
+  }
+ },
+ "WHI-CP002-Q028": {
+  "en": {
+   "stem": "Which Spanish conqueror defeated the Aztec Empire of Mexico in 1521?",
+   "options": [
+    "Hernán Cortés",
+    "Francisco Pizarro",
+    "Christopher Columbus",
+    "Vasco Balboa"
+   ],
+   "explanation": "The last great Aztec ruler was Moctezuma II."
+  },
+  "hi": {
+   "stem": "1521 में मेक्सिको के एज्टेक साम्राज्य को किस स्पेनी विजेता ने हराया?",
+   "options": [
+    "हर्नान कोर्टेस",
+    "फ्रांसिस्को पिजारो",
+    "क्रिस्टोफर कोलंबस",
+    "वास्को बालबोआ"
+   ],
+   "explanation": "अंतिम महान एज्टेक शासक मोक्तेजुमा द्वितीय थे।"
+  },
+  "pa": {
+   "stem": "1521 ਵਿੱਚ ਮੈਕਸੀਕੋ ਦੇ ਐਜ਼ਟੈਕ ਸਾਮਰਾਜ ਨੂੰ ਕਿਸ ਸਪੇਨੀ ਜੇਤੂ ਨੇ ਹਰਾਇਆ?",
+   "options": [
+    "ਹਰਨਾਨ ਕੋਰਤੇਸ",
+    "ਫਰਾਂਸਿਸਕੋ ਪਿਜ਼ਾਰੋ",
+    "ਕ੍ਰਿਸਟੋਫਰ ਕੋਲੰਬਸ",
+    "ਵਾਸਕੋ ਬਾਲਬੋਆ"
+   ],
+   "explanation": "ਆਖ਼ਰੀ ਵੱਡਾ ਐਜ਼ਟੈਕ ਹਾਕਮ ਮੋਕਤੇਜ਼ੂਮਾ ਦੂਜਾ ਸੀ।"
+  }
+ },
+ "WHI-CP002-Q030": {
+  "en": {
+   "stem": "Who conquered the Inca Empire of Peru in the 1530s?",
+   "options": [
+    "Hernán Cortés",
+    "Francisco Pizarro",
+    "Vasco da Gama",
+    "Pedro Cabral"
+   ],
+   "explanation": "He captured the Inca ruler Atahualpa."
+  },
+  "hi": {
+   "stem": "1530 के दशक में पेरू के इंका साम्राज्य को किसने जीता?",
+   "options": [
+    "हर्नान कोर्टेस",
+    "फ्रांसिस्को पिजारो",
+    "वास्को द गामा",
+    "पेड्रो कैब्राल"
+   ],
+   "explanation": "उसने इंका शासक अताहुआल्पा को बंदी बनाया।"
+  },
+  "pa": {
+   "stem": "1530 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਪੇਰੂ ਦਾ ਇੰਕਾ ਸਾਮਰਾਜ ਕਿਸ ਨੇ ਜਿੱਤਿਆ?",
+   "options": [
+    "ਹਰਨਾਨ ਕੋਰਤੇਸ",
+    "ਫਰਾਂਸਿਸਕੋ ਪਿਜ਼ਾਰੋ",
+    "ਵਾਸਕੋ ਡਾ ਗਾਮਾ",
+    "ਪੇਦਰੋ ਕਾਬਰਾਲ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਇੰਕਾ ਹਾਕਮ ਅਤਾਹੁਆਲਪਾ ਨੂੰ ਕੈਦ ਕੀਤਾ।"
+  }
+ },
+ "WHI-CP002-Q031": {
+  "en": {
+   "stem": "Who gave the Pacific Ocean its name?",
+   "options": [
+    "Ferdinand Magellan",
+    "Vasco da Gama",
+    "Bartolomeu Dias",
+    "James Cook"
+   ],
+   "explanation": "He found its waters calm. ‘Pacific’ means peaceful."
+  },
+  "hi": {
+   "stem": "प्रशांत महासागर को उसका नाम किसने दिया?",
+   "options": [
+    "फर्डिनेंड मैगलन",
+    "वास्को द गामा",
+    "बार्टोलोम्यू डियाज",
+    "जेम्स कुक"
+   ],
+   "explanation": "उन्हें इसका जल शांत लगा। ‘पैसिफिक’ का अर्थ शांत है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਨੂੰ ਇਹ ਨਾਂ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਫਰਡੀਨੈਂਡ ਮੈਗੇਲਨ",
+    "ਵਾਸਕੋ ਡਾ ਗਾਮਾ",
+    "ਬਾਰਤੋਲੋਮਿਊ ਡਿਆਜ਼",
+    "ਜੇਮਜ਼ ਕੁੱਕ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਇਸ ਦਾ ਪਾਣੀ ਸ਼ਾਂਤ ਲੱਗਾ। ‘ਪੈਸੀਫਿਕ’ ਦਾ ਅਰਥ ਸ਼ਾਂਤ ਹੈ।"
+  }
+ },
+ "WHI-CP002-Q033": {
+  "en": {
+   "stem": "Who wrote the plays ‘Hamlet’ and ‘Macbeth’?",
+   "options": [
+    "William Shakespeare",
+    "John Milton",
+    "Geoffrey Chaucer",
+    "Christopher Marlowe"
+   ],
+   "explanation": "He was born at Stratford-upon-Avon in 1564."
+  },
+  "hi": {
+   "stem": "नाटक ‘हैमलेट’ और ‘मैकबेथ’ किसने लिखे?",
+   "options": [
+    "विलियम शेक्सपियर",
+    "जॉन मिल्टन",
+    "जेफ्री चॉसर",
+    "क्रिस्टोफर मार्लो"
+   ],
+   "explanation": "उनका जन्म 1564 में स्ट्रैटफर्ड-अपॉन-एवन में हुआ।"
+  },
+  "pa": {
+   "stem": "ਨਾਟਕ ‘ਹੈਮਲੇਟ’ ਅਤੇ ‘ਮੈਕਬੈਥ’ ਕਿਸ ਨੇ ਲਿਖੇ?",
+   "options": [
+    "ਵਿਲੀਅਮ ਸ਼ੇਕਸਪੀਅਰ",
+    "ਜੌਨ ਮਿਲਟਨ",
+    "ਜੈਫਰੀ ਚੌਸਰ",
+    "ਕ੍ਰਿਸਟੋਫਰ ਮਾਰਲੋ"
+   ],
+   "explanation": "ਉਸ ਦਾ ਜਨਮ 1564 ਵਿੱਚ ਸਟ੍ਰੈਟਫਰਡ-ਅਪੌਨ-ਏਵਨ ਵਿੱਚ ਹੋਇਆ।"
+  }
+ },
+ "WHI-CP002-Q036": {
+  "en": {
+   "stem": "The painting ‘The Birth of Venus’ was made by",
+   "options": [
+    "Raphael",
+    "Leonardo da Vinci",
+    "Sandro Botticelli",
+    "Titian"
+   ],
+   "explanation": "It is kept in the Uffizi Gallery, Florence."
+  },
+  "hi": {
+   "stem": "चित्र ‘द बर्थ ऑफ वीनस’ किसने बनाया?",
+   "options": [
+    "राफेल",
+    "लियोनार्डो दा विंची",
+    "सैंड्रो बोतिचेली",
+    "टिशियन"
+   ],
+   "explanation": "यह फ्लोरेंस की उफीजी गैलरी में है।"
+  },
+  "pa": {
+   "stem": "‘ਦਿ ਬਰਥ ਆਫ਼ ਵੀਨਸ’ ਚਿੱਤਰ ਕਿਸ ਨੇ ਬਣਾਇਆ?",
+   "options": [
+    "ਰਾਫੇਲ",
+    "ਲਿਓਨਾਰਦੋ ਦਾ ਵਿੰਚੀ",
+    "ਸੈਂਡਰੋ ਬੋਤੀਚੇਲੀ",
+    "ਟਿਸ਼ੀਅਨ"
+   ],
+   "explanation": "ਇਹ ਫਲੋਰੈਂਸ ਦੀ ਉਫ਼ੀਜ਼ੀ ਗੈਲਰੀ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "WHI-CP002-Q038": {
+  "en": {
+   "stem": "Which prince was called ‘the Navigator’ for supporting Portuguese voyages?",
+   "options": [
+    "Prince Henry",
+    "Prince John",
+    "Prince Charles",
+    "Prince Philip"
+   ],
+   "explanation": "He sent ships along the coast of Africa in the 15th century."
+  },
+  "hi": {
+   "stem": "पुर्तगाली यात्राओं को सहयोग देने के लिए किस राजकुमार को ‘नाविक’ कहा गया?",
+   "options": [
+    "राजकुमार हेनरी",
+    "राजकुमार जॉन",
+    "राजकुमार चार्ल्स",
+    "राजकुमार फिलिप"
+   ],
+   "explanation": "उन्होंने 15वीं सदी में अफ्रीका के तट पर जहाज भेजे।"
+  },
+  "pa": {
+   "stem": "ਪੁਰਤਗਾਲੀ ਯਾਤਰਾਵਾਂ ਦੀ ਮਦਦ ਕਰਨ ਲਈ ਕਿਸ ਸ਼ਹਿਜ਼ਾਦੇ ਨੂੰ ‘ਮਲਾਹ’ ਕਿਹਾ ਗਿਆ?",
+   "options": [
+    "ਸ਼ਹਿਜ਼ਾਦਾ ਹੈਨਰੀ",
+    "ਸ਼ਹਿਜ਼ਾਦਾ ਜੌਨ",
+    "ਸ਼ਹਿਜ਼ਾਦਾ ਚਾਰਲਸ",
+    "ਸ਼ਹਿਜ਼ਾਦਾ ਫਿਲਿਪ"
+   ],
+   "explanation": "ਉਸ ਨੇ 15ਵੀਂ ਸਦੀ ਵਿੱਚ ਅਫ਼ਰੀਕਾ ਦੇ ਤੱਟ ਉੱਤੇ ਜਹਾਜ਼ ਭੇਜੇ।"
+  }
+ },
+ "WHI-CP002-Q041": {
+  "en": {
+   "stem": "Who wrote the novel ‘Don Quixote’?",
+   "options": [
+    "Dante Alighieri",
+    "François Rabelais",
+    "Miguel de Cervantes",
+    "Boccaccio"
+   ],
+   "explanation": "This Spanish work came out in 1605."
+  },
+  "hi": {
+   "stem": "उपन्यास ‘डॉन क्विक्सोट’ किसने लिखा?",
+   "options": [
+    "दांते अलीघिएरी",
+    "फ्रांस्वा रैबले",
+    "मिगुएल द सर्वांतेस",
+    "बोकाचियो"
+   ],
+   "explanation": "यह स्पेनी रचना 1605 में प्रकाशित हुई।"
+  },
+  "pa": {
+   "stem": "ਨਾਵਲ ‘ਡੌਨ ਕਿਹੋਤੇ’ ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਦਾਂਤੇ ਅਲੀਘੀਏਰੀ",
+    "ਫ਼ਰਾਂਸਵਾ ਰਾਬਲੇ",
+    "ਮਿਗੇਲ ਦ ਸਰਵਾਂਤੇਸ",
+    "ਬੋਕਾਚਿਓ"
+   ],
+   "explanation": "ਇਹ ਸਪੇਨੀ ਰਚਨਾ 1605 ਵਿੱਚ ਛਪੀ।"
+  }
+ },
+ "WHI-CP002-Q042": {
+  "en": {
+   "stem": "Who is known as the ‘Morning Star of the Reformation’?",
+   "options": [
+    "Martin Luther",
+    "John Calvin",
+    "Jan Hus",
+    "John Wycliffe"
+   ],
+   "explanation": "He had the Bible translated into English in the 14th century."
+  },
+  "hi": {
+   "stem": "‘धर्मसुधार का भोर का तारा’ किसे कहा जाता है?",
+   "options": [
+    "मार्टिन लूथर",
+    "जॉन कैल्विन",
+    "जान हस",
+    "जॉन वाइक्लिफ"
+   ],
+   "explanation": "उन्होंने 14वीं सदी में बाइबिल का अंग्रेजी अनुवाद करवाया।"
+  },
+  "pa": {
+   "stem": "‘ਧਰਮ ਸੁਧਾਰ ਦਾ ਸਰਘੀ ਦਾ ਤਾਰਾ’ ਕਿਸ ਨੂੰ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਮਾਰਟਿਨ ਲੂਥਰ",
+    "ਜੌਨ ਕੈਲਵਿਨ",
+    "ਯਾਨ ਹੁਸ",
+    "ਜੌਨ ਵਿਕਲਿਫ਼"
+   ],
+   "explanation": "ਉਸ ਨੇ 14ਵੀਂ ਸਦੀ ਵਿੱਚ ਬਾਈਬਲ ਦਾ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਕਰਵਾਇਆ।"
+  }
+ },
+ "WHI-CP002-Q044": {
+  "en": {
+   "stem": "The Thirty Years’ War (1618–48) ended with the",
+   "options": [
+    "Treaty of Paris",
+    "Peace of Augsburg",
+    "Peace of Westphalia",
+    "Treaty of Utrecht"
+   ],
+   "explanation": "This settlement is linked with the idea of the sovereign State."
+  },
+  "hi": {
+   "stem": "तीस वर्षीय युद्ध (1618–48) किससे समाप्त हुआ?",
+   "options": [
+    "पेरिस की संधि",
+    "ऑग्सबर्ग की संधि",
+    "वेस्टफेलिया की संधि",
+    "यूट्रेक्ट की संधि"
+   ],
+   "explanation": "इस समझौते से संप्रभु राज्य का विचार जुड़ा है।"
+  },
+  "pa": {
+   "stem": "ਤੀਹ ਸਾਲਾ ਜੰਗ (1618–48) ਕਿਸ ਨਾਲ ਖ਼ਤਮ ਹੋਈ?",
+   "options": [
+    "ਪੈਰਿਸ ਦੀ ਸੰਧੀ",
+    "ਔਗਸਬਰਗ ਦੀ ਸੰਧੀ",
+    "ਵੈਸਟਫੇਲੀਆ ਦੀ ਸੰਧੀ",
+    "ਯੂਟ੍ਰੈਕਟ ਦੀ ਸੰਧੀ"
+   ],
+   "explanation": "ਇਸ ਸਮਝੌਤੇ ਨਾਲ ਪ੍ਰਭੂਸੱਤਾ ਵਾਲੇ ਰਾਜ ਦਾ ਵਿਚਾਰ ਜੁੜਿਆ ਹੈ।"
+  }
+ },
+ "WHI-CP002-Q048": {
+  "en": {
+   "stem": "Bartolomeu Dias first named the southern tip of Africa the",
+   "options": [
+    "Cape Horn",
+    "Gold Coast",
+    "Cape Verde",
+    "Cape of Storms"
+   ],
+   "explanation": "It was later renamed the Cape of Good Hope."
+  },
+  "hi": {
+   "stem": "बार्टोलोम्यू डियाज ने अफ्रीका के दक्षिणी सिरे का पहला नाम क्या रखा?",
+   "options": [
+    "केप हॉर्न",
+    "गोल्ड कोस्ट",
+    "केप वर्डे",
+    "तूफानों का अंतरीप"
+   ],
+   "explanation": "बाद में इसका नाम केप ऑफ गुड होप (उत्तमाशा अंतरीप) रखा गया।"
+  },
+  "pa": {
+   "stem": "ਬਾਰਤੋਲੋਮਿਊ ਡਿਆਜ਼ ਨੇ ਅਫ਼ਰੀਕਾ ਦੇ ਦੱਖਣੀ ਸਿਰੇ ਦਾ ਪਹਿਲਾ ਨਾਂ ਕੀ ਰੱਖਿਆ?",
+   "options": [
+    "ਕੇਪ ਹੌਰਨ",
+    "ਗੋਲਡ ਕੋਸਟ",
+    "ਕੇਪ ਵਰਡੇ",
+    "ਤੂਫ਼ਾਨਾਂ ਦਾ ਕੇਪ"
+   ],
+   "explanation": "ਬਾਅਦ ਵਿੱਚ ਇਸ ਦਾ ਨਾਂ ਕੇਪ ਆਫ਼ ਗੁੱਡ ਹੋਪ ਰੱਖਿਆ ਗਿਆ।"
+  }
+ },
+ "WHI-CP002-Q049": {
+  "en": {
+   "stem": "Which English king was executed in 1649 after the Civil War?",
+   "options": [
+    "James II",
+    "Henry VIII",
+    "George III",
+    "Charles I"
+   ],
+   "explanation": "Oliver Cromwell then ruled as Lord Protector."
+  },
+  "hi": {
+   "stem": "गृहयुद्ध के बाद 1649 में किस अंग्रेज राजा को मृत्युदंड दिया गया?",
+   "options": [
+    "जेम्स द्वितीय",
+    "हेनरी अष्टम",
+    "जॉर्ज तृतीय",
+    "चार्ल्स प्रथम"
+   ],
+   "explanation": "इसके बाद ओलिवर क्रॉमवेल ने लॉर्ड प्रोटेक्टर के रूप में शासन किया।"
+  },
+  "pa": {
+   "stem": "ਘਰੇਲੂ ਜੰਗ ਤੋਂ ਬਾਅਦ 1649 ਵਿੱਚ ਕਿਸ ਅੰਗਰੇਜ਼ ਰਾਜੇ ਨੂੰ ਮੌਤ ਦੀ ਸਜ਼ਾ ਦਿੱਤੀ ਗਈ?",
+   "options": [
+    "ਜੇਮਜ਼ ਦੂਜਾ",
+    "ਹੈਨਰੀ ਅੱਠਵਾਂ",
+    "ਜਾਰਜ ਤੀਜਾ",
+    "ਚਾਰਲਸ ਪਹਿਲਾ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਓਲੀਵਰ ਕਰੌਮਵੈੱਲ ਨੇ ਲਾਰਡ ਪ੍ਰੋਟੈਕਟਰ ਵਜੋਂ ਰਾਜ ਕੀਤਾ।"
+  }
+ },
+ "WHI-CP002-Q050": {
+  "en": {
+   "stem": "The Glorious Revolution of England took place in",
+   "options": [
+    "1649",
+    "1789",
+    "1776",
+    "1688"
+   ],
+   "explanation": "James II fled, and William and Mary came to the throne."
+  },
+  "hi": {
+   "stem": "इंग्लैंड की गौरवपूर्ण क्रांति कब हुई?",
+   "options": [
+    "1649",
+    "1789",
+    "1776",
+    "1688"
+   ],
+   "explanation": "जेम्स द्वितीय भाग गए और विलियम तथा मेरी गद्दी पर बैठे।"
+  },
+  "pa": {
+   "stem": "ਇੰਗਲੈਂਡ ਦਾ ਗੌਰਵਮਈ ਇਨਕਲਾਬ ਕਦੋਂ ਹੋਇਆ?",
+   "options": [
+    "1649",
+    "1789",
+    "1776",
+    "1688"
+   ],
+   "explanation": "ਜੇਮਜ਼ ਦੂਜਾ ਭੱਜ ਗਿਆ ਅਤੇ ਵਿਲੀਅਮ ਤੇ ਮੈਰੀ ਤਖ਼ਤ ਉੱਤੇ ਬੈਠੇ।"
+  }
+ },
+ "WHI-CP002-Q051": {
+  "en": {
+   "stem": "The English Bill of Rights was passed in",
+   "options": [
+    "1215",
+    "1628",
+    "1689",
+    "1791"
+   ],
+   "explanation": "It placed Parliament above the king."
+  },
+  "hi": {
+   "stem": "इंग्लैंड का अधिकार पत्र (बिल ऑफ राइट्स) कब पारित हुआ?",
+   "options": [
+    "1215",
+    "1628",
+    "1689",
+    "1791"
+   ],
+   "explanation": "इसने संसद को राजा से ऊपर रखा।"
+  },
+  "pa": {
+   "stem": "ਇੰਗਲੈਂਡ ਦਾ ਹੱਕਾਂ ਦਾ ਬਿੱਲ ਕਦੋਂ ਪਾਸ ਹੋਇਆ?",
+   "options": [
+    "1215",
+    "1628",
+    "1689",
+    "1791"
+   ],
+   "explanation": "ਇਸ ਨੇ ਸੰਸਦ ਨੂੰ ਰਾਜੇ ਤੋਂ ਉੱਪਰ ਰੱਖਿਆ।"
+  }
+ },
+ "WHI-CP002-Q052": {
+  "en": {
+   "stem": "Which language was used for the Gutenberg Bible printed in the 1450s?",
+   "options": [
+    "Latin",
+    "German",
+    "English",
+    "Greek"
+   ],
+   "explanation": "It was printed at Mainz with movable metal type."
+  },
+  "hi": {
+   "stem": "1450 के दशक में छपी गुटेनबर्ग बाइबिल किस भाषा में थी?",
+   "options": [
+    "लैटिन",
+    "जर्मन",
+    "अंग्रेजी",
+    "यूनानी"
+   ],
+   "explanation": "यह मेंज में धातु के चल टाइप से छपी।"
+  },
+  "pa": {
+   "stem": "1450 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਛਪੀ ਗੁਟਨਬਰਗ ਬਾਈਬਲ ਕਿਸ ਭਾਸ਼ਾ ਵਿੱਚ ਸੀ?",
+   "options": [
+    "ਲਾਤੀਨੀ",
+    "ਜਰਮਨ",
+    "ਅੰਗਰੇਜ਼ੀ",
+    "ਯੂਨਾਨੀ"
+   ],
+   "explanation": "ਇਹ ਮਾਇੰਜ਼ ਵਿੱਚ ਧਾਤ ਦੇ ਚੱਲਦੇ ਅੱਖਰਾਂ ਨਾਲ ਛਪੀ।"
+  }
+ },
+ "WHI-CP002-Q053": {
+  "en": {
+   "stem": "The Edict of Nantes (1598) gave religious rights to the",
+   "options": [
+    "Jesuits",
+    "Puritans",
+    "Anglicans",
+    "Huguenots"
+   ],
+   "explanation": "These were French Protestants. Henry IV issued the edict."
+  },
+  "hi": {
+   "stem": "नांत के आदेश (1598) ने किसे धार्मिक अधिकार दिए?",
+   "options": [
+    "जेसुइट",
+    "प्यूरिटन",
+    "एंग्लिकन",
+    "ह्यूगनो"
+   ],
+   "explanation": "ये फ्रांस के प्रोटेस्टेंट थे। आदेश हेनरी चतुर्थ ने जारी किया।"
+  },
+  "pa": {
+   "stem": "ਨਾਂਤ ਦੇ ਫ਼ਰਮਾਨ (1598) ਨੇ ਕਿਨ੍ਹਾਂ ਨੂੰ ਧਾਰਮਿਕ ਹੱਕ ਦਿੱਤੇ?",
+   "options": [
+    "ਜੈਸੂਇਟ",
+    "ਪਿਊਰਿਟਨ",
+    "ਐਂਗਲੀਕਨ",
+    "ਹਿਊਗਨੋ"
+   ],
+   "explanation": "ਇਹ ਫ਼ਰਾਂਸ ਦੇ ਪ੍ਰੋਟੈਸਟੈਂਟ ਸਨ। ਫ਼ਰਮਾਨ ਹੈਨਰੀ ਚੌਥੇ ਨੇ ਜਾਰੀ ਕੀਤਾ।"
+  }
+ },
+ "WHI-CP002-Q054": {
+  "en": {
+   "stem": "Which European people founded a trading post at Nagasaki, Japan, on Dejima island?",
+   "options": [
+    "Dutch",
+    "French",
+    "Russians",
+    "Danes"
+   ],
+   "explanation": "They were the only Europeans allowed to trade there after 1639."
+  },
+  "hi": {
+   "stem": "जापान के नागासाकी में देजिमा द्वीप की व्यापारिक कोठी किन यूरोपीय लोगों की थी?",
+   "options": [
+    "डच",
+    "फ्रांसीसी",
+    "रूसी",
+    "डेनिश"
+   ],
+   "explanation": "1639 के बाद केवल इन्हीं यूरोपीय लोगों को वहाँ व्यापार की अनुमति थी।"
+  },
+  "pa": {
+   "stem": "ਜਪਾਨ ਦੇ ਨਾਗਾਸਾਕੀ ਵਿੱਚ ਦੇਜੀਮਾ ਟਾਪੂ ਦੀ ਵਪਾਰਕ ਕੋਠੀ ਕਿਨ੍ਹਾਂ ਯੂਰਪੀ ਲੋਕਾਂ ਦੀ ਸੀ?",
+   "options": [
+    "ਡੱਚ",
+    "ਫ਼ਰਾਂਸੀਸੀ",
+    "ਰੂਸੀ",
+    "ਡੈਨਿਸ਼"
+   ],
+   "explanation": "1639 ਤੋਂ ਬਾਅਦ ਸਿਰਫ਼ ਇਨ੍ਹਾਂ ਯੂਰਪੀ ਲੋਕਾਂ ਨੂੰ ਉੱਥੇ ਵਪਾਰ ਦੀ ਇਜਾਜ਼ਤ ਸੀ।"
+  }
+ },
+ "WHI-CP002-Q055": {
+  "en": {
+   "stem": "Who was excommunicated by Pope Leo X in 1521?",
+   "options": [
+    "Henry VIII",
+    "John Calvin",
+    "Martin Luther",
+    "Erasmus"
+   ],
+   "explanation": "He had burnt the Pope’s order in public."
+  },
+  "hi": {
+   "stem": "1521 में पोप लियो दसवें ने किसे चर्च से निकाला?",
+   "options": [
+    "हेनरी अष्टम",
+    "जॉन कैल्विन",
+    "मार्टिन लूथर",
+    "इरास्मस"
+   ],
+   "explanation": "उन्होंने पोप का आदेश सबके सामने जला दिया था।"
+  },
+  "pa": {
+   "stem": "1521 ਵਿੱਚ ਪੋਪ ਲਿਓ ਦਸਵੇਂ ਨੇ ਕਿਸ ਨੂੰ ਚਰਚ ਵਿੱਚੋਂ ਕੱਢਿਆ?",
+   "options": [
+    "ਹੈਨਰੀ ਅੱਠਵਾਂ",
+    "ਜੌਨ ਕੈਲਵਿਨ",
+    "ਮਾਰਟਿਨ ਲੂਥਰ",
+    "ਇਰੈਸਮਸ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਪੋਪ ਦਾ ਹੁਕਮ ਸਭ ਦੇ ਸਾਹਮਣੇ ਸਾੜ ਦਿੱਤਾ ਸੀ।"
+  }
+ },
+ "WHI-CP002-Q057": {
+  "en": {
+   "stem": "Who wrote ‘Novum Organum’ and stressed the method of experiment?",
+   "options": [
+    "René Descartes",
+    "Francis Bacon",
+    "Isaac Newton",
+    "Galileo"
+   ],
+   "explanation": "It was published in 1620."
+  },
+  "hi": {
+   "stem": "‘नोवम ऑर्गेनम’ लिखकर प्रयोग की विधि पर किसने बल दिया?",
+   "options": [
+    "रेने देकार्त",
+    "फ्रांसिस बेकन",
+    "आइजैक न्यूटन",
+    "गैलीलियो"
+   ],
+   "explanation": "यह 1620 में प्रकाशित हुई।"
+  },
+  "pa": {
+   "stem": "‘ਨੋਵਮ ਔਰਗੈਨਮ’ ਲਿਖ ਕੇ ਪ੍ਰਯੋਗ ਦੇ ਤਰੀਕੇ ਉੱਤੇ ਕਿਸ ਨੇ ਜ਼ੋਰ ਦਿੱਤਾ?",
+   "options": [
+    "ਰੇਨੇ ਦੇਕਾਰਤ",
+    "ਫਰਾਂਸਿਸ ਬੇਕਨ",
+    "ਆਇਜ਼ਕ ਨਿਊਟਨ",
+    "ਗੈਲੀਲੀਓ"
+   ],
+   "explanation": "ਇਹ 1620 ਵਿੱਚ ਛਪੀ।"
+  }
+ },
+ "WHI-CP002-Q060": {
+  "en": {
+   "stem": "Which European reached Australia’s east coast in 1770 and claimed it for Britain?",
+   "options": [
+    "James Cook",
+    "Abel Tasman",
+    "Vasco da Gama",
+    "Ferdinand Magellan"
+   ],
+   "explanation": "His ship was named the Endeavour."
+  },
+  "hi": {
+   "stem": "1770 में ऑस्ट्रेलिया के पूर्वी तट पर पहुँचकर किसने उसे ब्रिटेन का घोषित किया?",
+   "options": [
+    "जेम्स कुक",
+    "एबल तस्मान",
+    "वास्को द गामा",
+    "फर्डिनेंड मैगलन"
+   ],
+   "explanation": "उनके जहाज का नाम एंडेवर था।"
+  },
+  "pa": {
+   "stem": "1770 ਵਿੱਚ ਆਸਟ੍ਰੇਲੀਆ ਦੇ ਪੂਰਬੀ ਤੱਟ ਉੱਤੇ ਪਹੁੰਚ ਕੇ ਕਿਸ ਨੇ ਉਸ ਨੂੰ ਬ੍ਰਿਟੇਨ ਦਾ ਐਲਾਨਿਆ?",
+   "options": [
+    "ਜੇਮਜ਼ ਕੁੱਕ",
+    "ਏਬਲ ਤਸਮਾਨ",
+    "ਵਾਸਕੋ ਡਾ ਗਾਮਾ",
+    "ਫਰਡੀਨੈਂਡ ਮੈਗੇਲਨ"
+   ],
+   "explanation": "ਉਸ ਦੇ ਜਹਾਜ਼ ਦਾ ਨਾਂ ਐਂਡੈਵਰ ਸੀ।"
+  }
+ },
+ "WHI-CP003-Q010": {
+  "en": {
+   "stem": "‘Man is born free, and everywhere he is in chains.’ Who wrote this?",
+   "options": [
+    "Voltaire",
+    "Montesquieu",
+    "Rousseau",
+    "Thomas Paine"
+   ],
+   "explanation": "It is the opening idea of The Social Contract."
+  },
+  "hi": {
+   "stem": "‘मनुष्य स्वतंत्र पैदा होता है, पर हर जगह वह बेड़ियों में है।’ यह किसने लिखा?",
+   "options": [
+    "वाल्टेयर",
+    "मॉन्टेस्क्यू",
+    "रूसो",
+    "थॉमस पेन"
+   ],
+   "explanation": "यह ‘द सोशल कॉन्ट्रैक्ट’ का आरंभिक विचार है।"
+  },
+  "pa": {
+   "stem": "‘ਮਨੁੱਖ ਆਜ਼ਾਦ ਜੰਮਦਾ ਹੈ, ਪਰ ਹਰ ਥਾਂ ਉਹ ਜ਼ੰਜੀਰਾਂ ਵਿੱਚ ਹੈ।’ ਇਹ ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਵੋਲਟੇਅਰ",
+    "ਮੋਂਤੇਸਕਿਊ",
+    "ਰੂਸੋ",
+    "ਥਾਮਸ ਪੇਨ"
+   ],
+   "explanation": "ਇਹ ‘ਦਿ ਸੋਸ਼ਲ ਕੰਟਰੈਕਟ’ ਦਾ ਸ਼ੁਰੂਆਤੀ ਵਿਚਾਰ ਹੈ।"
+  }
+ },
+ "WHI-CP003-Q011": {
+  "en": {
+   "stem": "Which book by Montesquieu explains the separation of powers?",
+   "options": [
+    "The Social Contract",
+    "Leviathan",
+    "Candide",
+    "The Spirit of the Laws"
+   ],
+   "explanation": "It was published in 1748."
+  },
+  "hi": {
+   "stem": "मॉन्टेस्क्यू की किस पुस्तक में शक्तियों के पृथक्करण का वर्णन है?",
+   "options": [
+    "द सोशल कॉन्ट्रैक्ट",
+    "लेविआथन",
+    "कैंडिड",
+    "द स्पिरिट ऑफ द लॉज"
+   ],
+   "explanation": "यह 1748 में प्रकाशित हुई।"
+  },
+  "pa": {
+   "stem": "ਮੋਂਤੇਸਕਿਊ ਦੀ ਕਿਸ ਕਿਤਾਬ ਵਿੱਚ ਸ਼ਕਤੀਆਂ ਦੀ ਵੰਡ ਬਾਰੇ ਦੱਸਿਆ ਗਿਆ ਹੈ?",
+   "options": [
+    "ਦਿ ਸੋਸ਼ਲ ਕੰਟਰੈਕਟ",
+    "ਲੈਵਾਇਥਨ",
+    "ਕੈਂਡਿਡ",
+    "ਦਿ ਸਪਿਰਿਟ ਆਫ਼ ਦਿ ਲਾਅਜ਼"
+   ],
+   "explanation": "ਇਹ 1748 ਵਿੱਚ ਛਪੀ।"
+  }
+ },
+ "WHI-CP003-Q014": {
+  "en": {
+   "stem": "Who drafted the American Declaration of Independence?",
+   "options": [
+    "George Washington",
+    "Thomas Jefferson",
+    "Benjamin Franklin",
+    "Abraham Lincoln"
+   ],
+   "explanation": "He later became the third President of the USA."
+  },
+  "hi": {
+   "stem": "अमेरिकी स्वतंत्रता घोषणा का मसौदा किसने तैयार किया?",
+   "options": [
+    "जॉर्ज वॉशिंगटन",
+    "थॉमस जेफरसन",
+    "बेंजामिन फ्रैंकलिन",
+    "अब्राहम लिंकन"
+   ],
+   "explanation": "वे बाद में अमेरिका के तीसरे राष्ट्रपति बने।"
+  },
+  "pa": {
+   "stem": "ਅਮਰੀਕੀ ਆਜ਼ਾਦੀ ਦੇ ਐਲਾਨਨਾਮੇ ਦਾ ਖਰੜਾ ਕਿਸ ਨੇ ਤਿਆਰ ਕੀਤਾ?",
+   "options": [
+    "ਜਾਰਜ ਵਾਸ਼ਿੰਗਟਨ",
+    "ਥਾਮਸ ਜੈਫਰਸਨ",
+    "ਬੈਂਜਾਮਿਨ ਫਰੈਂਕਲਿਨ",
+    "ਅਬਰਾਹਮ ਲਿੰਕਨ"
+   ],
+   "explanation": "ਉਹ ਬਾਅਦ ਵਿੱਚ ਅਮਰੀਕਾ ਦਾ ਤੀਜਾ ਰਾਸ਼ਟਰਪਤੀ ਬਣਿਆ।"
+  }
+ },
+ "WHI-CP003-Q018": {
+  "en": {
+   "stem": "How many British colonies in North America declared independence in 1776?",
+   "options": [
+    "13",
+    "10",
+    "15",
+    "50"
+   ],
+   "explanation": "They stood along the Atlantic coast."
+  },
+  "hi": {
+   "stem": "1776 में उत्तरी अमेरिका के कितने ब्रिटिश उपनिवेशों ने स्वतंत्रता की घोषणा की?",
+   "options": [
+    "13",
+    "10",
+    "15",
+    "50"
+   ],
+   "explanation": "ये अटलांटिक तट पर थे।"
+  },
+  "pa": {
+   "stem": "1776 ਵਿੱਚ ਉੱਤਰੀ ਅਮਰੀਕਾ ਦੀਆਂ ਕਿੰਨੀਆਂ ਬਰਤਾਨਵੀ ਬਸਤੀਆਂ ਨੇ ਆਜ਼ਾਦੀ ਦਾ ਐਲਾਨ ਕੀਤਾ?",
+   "options": [
+    "13",
+    "10",
+    "15",
+    "50"
+   ],
+   "explanation": "ਇਹ ਐਟਲਾਂਟਿਕ ਤੱਟ ਦੇ ਨਾਲ ਸਨ।"
+  }
+ },
+ "WHI-CP003-Q019": {
+  "en": {
+   "stem": "Which British general surrendered at Yorktown in 1781?",
+   "options": [
+    "William Howe",
+    "Lord Cornwallis",
+    "Lord Clive",
+    "Lord Wellesley"
+   ],
+   "explanation": "He later became the Governor-General of India."
+  },
+  "hi": {
+   "stem": "1781 में यॉर्कटाउन में किस ब्रिटिश सेनापति ने आत्मसमर्पण किया?",
+   "options": [
+    "विलियम हाउ",
+    "लॉर्ड कॉर्नवालिस",
+    "लॉर्ड क्लाइव",
+    "लॉर्ड वेलेजली"
+   ],
+   "explanation": "वे बाद में भारत के गवर्नर-जनरल बने।"
+  },
+  "pa": {
+   "stem": "1781 ਵਿੱਚ ਯੌਰਕਟਾਊਨ ਵਿਖੇ ਕਿਸ ਬਰਤਾਨਵੀ ਜਰਨੈਲ ਨੇ ਹਥਿਆਰ ਸੁੱਟੇ?",
+   "options": [
+    "ਵਿਲੀਅਮ ਹੋਵ",
+    "ਲਾਰਡ ਕਾਰਨਵਾਲਿਸ",
+    "ਲਾਰਡ ਕਲਾਈਵ",
+    "ਲਾਰਡ ਵੈਲਜ਼ਲੀ"
+   ],
+   "explanation": "ਉਹ ਬਾਅਦ ਵਿੱਚ ਭਾਰਤ ਦਾ ਗਵਰਨਰ-ਜਨਰਲ ਬਣਿਆ।"
+  }
+ },
+ "WHI-CP003-Q021": {
+  "en": {
+   "stem": "Which South American country is named after Simón Bolívar?",
+   "options": [
+    "Bolivia",
+    "Colombia",
+    "Peru",
+    "Ecuador"
+   ],
+   "explanation": "It became independent from Spain in 1825."
+  },
+  "hi": {
+   "stem": "दक्षिण अमेरिका के किस देश का नाम सिमोन बोलीवर के नाम पर है?",
+   "options": [
+    "बोलीविया",
+    "कोलंबिया",
+    "पेरू",
+    "इक्वाडोर"
+   ],
+   "explanation": "यह 1825 में स्पेन से स्वतंत्र हुआ।"
+  },
+  "pa": {
+   "stem": "ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਕਿਸ ਦੇਸ਼ ਦਾ ਨਾਂ ਸਿਮੋਨ ਬੋਲੀਵਾਰ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ?",
+   "options": [
+    "ਬੋਲੀਵੀਆ",
+    "ਕੋਲੰਬੀਆ",
+    "ਪੇਰੂ",
+    "ਇਕੁਆਡੋਰ"
+   ],
+   "explanation": "ਇਹ 1825 ਵਿੱਚ ਸਪੇਨ ਤੋਂ ਆਜ਼ਾਦ ਹੋਇਆ।"
+  }
+ },
+ "WHI-CP003-Q022": {
+  "en": {
+   "stem": "Who was the first President of the United States of America?",
+   "options": [
+    "Thomas Jefferson",
+    "John Adams",
+    "George Washington",
+    "James Madison"
+   ],
+   "explanation": "He took office in 1789."
+  },
+  "hi": {
+   "stem": "संयुक्त राज्य अमेरिका के पहले राष्ट्रपति कौन थे?",
+   "options": [
+    "थॉमस जेफरसन",
+    "जॉन एडम्स",
+    "जॉर्ज वॉशिंगटन",
+    "जेम्स मैडिसन"
+   ],
+   "explanation": "उन्होंने 1789 में पद संभाला।"
+  },
+  "pa": {
+   "stem": "ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ ਦਾ ਪਹਿਲਾ ਰਾਸ਼ਟਰਪਤੀ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਥਾਮਸ ਜੈਫਰਸਨ",
+    "ਜੌਨ ਐਡਮਜ਼",
+    "ਜਾਰਜ ਵਾਸ਼ਿੰਗਟਨ",
+    "ਜੇਮਜ਼ ਮੈਡੀਸਨ"
+   ],
+   "explanation": "ਉਸ ਨੇ 1789 ਵਿੱਚ ਅਹੁਦਾ ਸੰਭਾਲਿਆ।"
+  }
+ },
+ "WHI-CP003-Q023": {
+  "en": {
+   "stem": "Which philosopher wrote ‘Leviathan’ in 1651 and favoured a strong ruler?",
+   "options": [
+    "John Locke",
+    "Thomas Hobbes",
+    "Jean-Jacques Rousseau",
+    "David Hume"
+   ],
+   "explanation": "He believed life without a State would be ‘nasty, brutish and short’."
+  },
+  "hi": {
+   "stem": "1651 में ‘लेविआथन’ लिखकर किस दार्शनिक ने शक्तिशाली शासक का समर्थन किया?",
+   "options": [
+    "जॉन लॉक",
+    "थॉमस हॉब्स",
+    "जीन-जैक्स रूसो",
+    "डेविड ह्यूम"
+   ],
+   "explanation": "उनके अनुसार राज्य के बिना जीवन कष्टमय और छोटा होता।"
+  },
+  "pa": {
+   "stem": "1651 ਵਿੱਚ ‘ਲੈਵਾਇਥਨ’ ਲਿਖ ਕੇ ਕਿਸ ਦਾਰਸ਼ਨਿਕ ਨੇ ਤਾਕਤਵਰ ਹਾਕਮ ਦੀ ਹਮਾਇਤ ਕੀਤੀ?",
+   "options": [
+    "ਜੌਨ ਲੌਕ",
+    "ਥਾਮਸ ਹੌਬਜ਼",
+    "ਜਾਂ-ਜਾਕ ਰੂਸੋ",
+    "ਡੇਵਿਡ ਹਿਊਮ"
+   ],
+   "explanation": "ਉਸ ਮੁਤਾਬਕ ਰਾਜ ਤੋਂ ਬਿਨਾਂ ਜੀਵਨ ਦੁਖੀ ਅਤੇ ਛੋਟਾ ਹੁੰਦਾ।"
+  }
+ },
+ "WHI-CP003-Q025": {
+  "en": {
+   "stem": "The Monroe Doctrine of 1823 warned which powers to keep out of the Americas?",
+   "options": [
+    "Asian powers",
+    "African kingdoms",
+    "European powers",
+    "Ottoman Turks"
+   ],
+   "explanation": "President James Monroe announced it."
+  },
+  "hi": {
+   "stem": "1823 के मुनरो सिद्धांत ने किन शक्तियों को अमेरिकी महाद्वीपों से दूर रहने की चेतावनी दी?",
+   "options": [
+    "एशियाई शक्तियाँ",
+    "अफ्रीकी राज्य",
+    "यूरोपीय शक्तियाँ",
+    "उस्मानी तुर्क"
+   ],
+   "explanation": "इसकी घोषणा राष्ट्रपति जेम्स मुनरो ने की।"
+  },
+  "pa": {
+   "stem": "1823 ਦੇ ਮੁਨਰੋ ਸਿਧਾਂਤ ਨੇ ਕਿਹੜੀਆਂ ਤਾਕਤਾਂ ਨੂੰ ਅਮਰੀਕੀ ਮਹਾਂਦੀਪਾਂ ਤੋਂ ਦੂਰ ਰਹਿਣ ਦੀ ਚਿਤਾਵਨੀ ਦਿੱਤੀ?",
+   "options": [
+    "ਏਸ਼ੀਆਈ ਤਾਕਤਾਂ",
+    "ਅਫ਼ਰੀਕੀ ਰਾਜ",
+    "ਯੂਰਪੀ ਤਾਕਤਾਂ",
+    "ਉਸਮਾਨੀ ਤੁਰਕ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਐਲਾਨ ਰਾਸ਼ਟਰਪਤੀ ਜੇਮਜ਼ ਮੁਨਰੋ ਨੇ ਕੀਤਾ।"
+  }
+ },
+ "WHI-CP003-Q027": {
+  "en": {
+   "stem": "From which country did the USA buy the Louisiana territory in 1803?",
+   "options": [
+    "Spain",
+    "France",
+    "Britain",
+    "Mexico"
+   ],
+   "explanation": "Napoleon sold it when Jefferson was the President."
+  },
+  "hi": {
+   "stem": "1803 में अमेरिका ने लुइसियाना क्षेत्र किस देश से खरीदा?",
+   "options": [
+    "स्पेन",
+    "फ्रांस",
+    "ब्रिटेन",
+    "मेक्सिको"
+   ],
+   "explanation": "जेफरसन के राष्ट्रपति काल में नेपोलियन ने इसे बेचा।"
+  },
+  "pa": {
+   "stem": "1803 ਵਿੱਚ ਅਮਰੀਕਾ ਨੇ ਲੂਈਸਿਆਨਾ ਇਲਾਕਾ ਕਿਸ ਦੇਸ਼ ਤੋਂ ਖ਼ਰੀਦਿਆ?",
+   "options": [
+    "ਸਪੇਨ",
+    "ਫ਼ਰਾਂਸ",
+    "ਬ੍ਰਿਟੇਨ",
+    "ਮੈਕਸੀਕੋ"
+   ],
+   "explanation": "ਜੈਫਰਸਨ ਦੇ ਰਾਸ਼ਟਰਪਤੀ ਹੁੰਦਿਆਂ ਨੈਪੋਲੀਅਨ ਨੇ ਇਹ ਵੇਚਿਆ।"
+  }
+ },
+ "WHI-CP003-Q028": {
+  "en": {
+   "stem": "Who wrote ‘A Vindication of the Rights of Woman’ in 1792?",
+   "options": [
+    "Olympe de Gouges",
+    "Jane Austen",
+    "Mary Wollstonecraft",
+    "Florence Nightingale"
+   ],
+   "explanation": "Her daughter Mary Shelley wrote Frankenstein."
+  },
+  "hi": {
+   "stem": "1792 में ‘ए विंडिकेशन ऑफ द राइट्स ऑफ वुमन’ किसने लिखी?",
+   "options": [
+    "ओलिंप द गूज",
+    "जेन ऑस्टेन",
+    "मेरी वोलस्टोनक्राफ्ट",
+    "फ्लोरेंस नाइटिंगेल"
+   ],
+   "explanation": "उनकी पुत्री मेरी शेली ने ‘फ्रेंकस्टाइन’ लिखी।"
+  },
+  "pa": {
+   "stem": "1792 ਵਿੱਚ ‘ਏ ਵਿੰਡੀਕੇਸ਼ਨ ਆਫ਼ ਦਿ ਰਾਈਟਸ ਆਫ਼ ਵੁਮੈਨ’ ਕਿਸ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਓਲਿੰਪ ਦ ਗੂਜ਼",
+    "ਜੇਨ ਔਸਟਨ",
+    "ਮੈਰੀ ਵੋਲਸਟੋਨਕ੍ਰਾਫ਼ਟ",
+    "ਫਲੋਰੈਂਸ ਨਾਈਟਿੰਗੇਲ"
+   ],
+   "explanation": "ਉਸ ਦੀ ਧੀ ਮੈਰੀ ਸ਼ੈਲੀ ਨੇ ‘ਫ੍ਰੈਂਕਨਸਟਾਈਨ’ ਲਿਖੀ।"
+  }
+ },
+ "WHI-CP003-Q030": {
+  "en": {
+   "stem": "The Seven Years’ War (1756–63) ended with which treaty?",
+   "options": [
+    "Treaty of Versailles",
+    "Treaty of Paris",
+    "Treaty of Utrecht",
+    "Treaty of Vienna"
+   ],
+   "explanation": "Britain gained Canada from France."
+  },
+  "hi": {
+   "stem": "सप्तवर्षीय युद्ध (1756–63) किस संधि से समाप्त हुआ?",
+   "options": [
+    "वर्साय की संधि",
+    "पेरिस की संधि",
+    "यूट्रेक्ट की संधि",
+    "वियना की संधि"
+   ],
+   "explanation": "ब्रिटेन को फ्रांस से कनाडा मिला।"
+  },
+  "pa": {
+   "stem": "ਸੱਤ ਸਾਲਾ ਜੰਗ (1756–63) ਕਿਸ ਸੰਧੀ ਨਾਲ ਖ਼ਤਮ ਹੋਈ?",
+   "options": [
+    "ਵਰਸਾਈ ਦੀ ਸੰਧੀ",
+    "ਪੈਰਿਸ ਦੀ ਸੰਧੀ",
+    "ਯੂਟ੍ਰੈਕਟ ਦੀ ਸੰਧੀ",
+    "ਵੀਆਨਾ ਦੀ ਸੰਧੀ"
+   ],
+   "explanation": "ਬ੍ਰਿਟੇਨ ਨੂੰ ਫ਼ਰਾਂਸ ਤੋਂ ਕੈਨੇਡਾ ਮਿਲਿਆ।"
+  }
+ },
+ "WHI-CP003-Q040": {
+  "en": {
+   "stem": "Which British law of 1765 taxed newspapers and legal papers in the American colonies?",
+   "options": [
+    "Stamp Act",
+    "Tea Act",
+    "Sugar Act",
+    "Navigation Act"
+   ],
+   "explanation": "It was repealed in 1766 after strong protests."
+  },
+  "hi": {
+   "stem": "1765 के किस ब्रिटिश कानून ने अमेरिकी उपनिवेशों में अखबारों और कानूनी कागजों पर कर लगाया?",
+   "options": [
+    "स्टाम्प एक्ट",
+    "टी एक्ट",
+    "शुगर एक्ट",
+    "नेविगेशन एक्ट"
+   ],
+   "explanation": "कड़े विरोध के बाद इसे 1766 में रद्द कर दिया गया।"
+  },
+  "pa": {
+   "stem": "1765 ਦੇ ਕਿਸ ਬਰਤਾਨਵੀ ਕਾਨੂੰਨ ਨੇ ਅਮਰੀਕੀ ਬਸਤੀਆਂ ਵਿੱਚ ਅਖ਼ਬਾਰਾਂ ਅਤੇ ਕਾਨੂੰਨੀ ਕਾਗ਼ਜ਼ਾਂ ਉੱਤੇ ਟੈਕਸ ਲਾਇਆ?",
+   "options": [
+    "ਸਟੈਂਪ ਐਕਟ",
+    "ਟੀ ਐਕਟ",
+    "ਸ਼ੂਗਰ ਐਕਟ",
+    "ਨੈਵੀਗੇਸ਼ਨ ਐਕਟ"
+   ],
+   "explanation": "ਸਖ਼ਤ ਵਿਰੋਧ ਤੋਂ ਬਾਅਦ ਇਹ 1766 ਵਿੱਚ ਰੱਦ ਕਰ ਦਿੱਤਾ ਗਿਆ।"
+  }
+ },
+ "WHI-CP003-Q041": {
+  "en": {
+   "stem": "Brazil became independent in 1822 from",
+   "options": [
+    "Portugal",
+    "Spain",
+    "France",
+    "Netherlands"
+   ],
+   "explanation": "Dom Pedro became its first emperor."
+  },
+  "hi": {
+   "stem": "ब्राजील 1822 में किस देश से स्वतंत्र हुआ?",
+   "options": [
+    "पुर्तगाल",
+    "स्पेन",
+    "फ्रांस",
+    "नीदरलैंड"
+   ],
+   "explanation": "डोम पेड्रो इसके पहले सम्राट बने।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਾਜ਼ੀਲ 1822 ਵਿੱਚ ਕਿਸ ਦੇਸ਼ ਤੋਂ ਆਜ਼ਾਦ ਹੋਇਆ?",
+   "options": [
+    "ਪੁਰਤਗਾਲ",
+    "ਸਪੇਨ",
+    "ਫ਼ਰਾਂਸ",
+    "ਨੀਦਰਲੈਂਡ"
+   ],
+   "explanation": "ਡੋਮ ਪੇਦਰੋ ਇਸ ਦਾ ਪਹਿਲਾ ਬਾਦਸ਼ਾਹ ਬਣਿਆ।"
+  }
+ },
+ "WHI-CP003-Q046": {
+  "en": {
+   "stem": "The ‘Encyclopédie’, a famous work of the Enlightenment, was edited by",
+   "options": [
+    "Voltaire",
+    "Rousseau",
+    "Montesquieu",
+    "Denis Diderot"
+   ],
+   "explanation": "Jean d’Alembert worked with him on it."
+  },
+  "hi": {
+   "stem": "ज्ञानोदय की प्रसिद्ध कृति ‘एनसाइक्लोपीडी’ के संपादक कौन थे?",
+   "options": [
+    "वाल्टेयर",
+    "रूसो",
+    "मॉन्टेस्क्यू",
+    "डेनिस दिदेरो"
+   ],
+   "explanation": "जीन द’अलेम्बर्ट ने इसमें उनका साथ दिया।"
+  },
+  "pa": {
+   "stem": "ਗਿਆਨ-ਚਾਨਣ ਯੁੱਗ ਦੀ ਪ੍ਰਸਿੱਧ ਰਚਨਾ ‘ਐਨਸਾਈਕਲੋਪੀਡੀ’ ਦਾ ਸੰਪਾਦਕ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਵੋਲਟੇਅਰ",
+    "ਰੂਸੋ",
+    "ਮੋਂਤੇਸਕਿਊ",
+    "ਦੇਨੀ ਦੀਦਰੋ"
+   ],
+   "explanation": "ਜਾਂ ਦਾਲੰਬੇਅਰ ਨੇ ਇਸ ਵਿੱਚ ਉਸ ਦਾ ਸਾਥ ਦਿੱਤਾ।"
+  }
+ },
+ "WHI-CP003-Q048": {
+  "en": {
+   "stem": "Who wrote the satirical story ‘Candide’?",
+   "options": [
+    "Diderot",
+    "Rousseau",
+    "Molière",
+    "Voltaire"
+   ],
+   "explanation": "His real name was François-Marie Arouet."
+  },
+  "hi": {
+   "stem": "व्यंग्य कथा ‘कैंडिड’ किसने लिखी?",
+   "options": [
+    "दिदेरो",
+    "रूसो",
+    "मोलियर",
+    "वाल्टेयर"
+   ],
+   "explanation": "उनका वास्तविक नाम फ्रांस्वा-मारी अरुए था।"
+  },
+  "pa": {
+   "stem": "ਵਿਅੰਗ ਕਥਾ ‘ਕੈਂਡਿਡ’ ਕਿਸ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਦੀਦਰੋ",
+    "ਰੂਸੋ",
+    "ਮੋਲੀਏਰ",
+    "ਵੋਲਟੇਅਰ"
+   ],
+   "explanation": "ਉਸ ਦਾ ਅਸਲ ਨਾਂ ਫ਼ਰਾਂਸਵਾ-ਮਾਰੀ ਅਰੂਏ ਸੀ।"
+  }
+ },
+ "WHI-CP003-Q050": {
+  "en": {
+   "stem": "The Statue of Liberty in New York was a gift from",
+   "options": [
+    "Britain",
+    "Spain",
+    "Germany",
+    "France"
+   ],
+   "explanation": "It marked the friendship begun in the American Revolution."
+  },
+  "hi": {
+   "stem": "न्यूयॉर्क की स्टैच्यू ऑफ लिबर्टी किस देश का उपहार है?",
+   "options": [
+    "ब्रिटेन",
+    "स्पेन",
+    "जर्मनी",
+    "फ्रांस"
+   ],
+   "explanation": "यह अमेरिकी क्रांति से शुरू हुई मित्रता का प्रतीक है।"
+  },
+  "pa": {
+   "stem": "ਨਿਊਯਾਰਕ ਦਾ ਸਟੈਚੂ ਆਫ਼ ਲਿਬਰਟੀ ਕਿਸ ਦੇਸ਼ ਦਾ ਤੋਹਫ਼ਾ ਹੈ?",
+   "options": [
+    "ਬ੍ਰਿਟੇਨ",
+    "ਸਪੇਨ",
+    "ਜਰਮਨੀ",
+    "ਫ਼ਰਾਂਸ"
+   ],
+   "explanation": "ਇਹ ਅਮਰੀਕੀ ਇਨਕਲਾਬ ਤੋਂ ਸ਼ੁਰੂ ਹੋਈ ਦੋਸਤੀ ਦਾ ਪ੍ਰਤੀਕ ਹੈ।"
+  }
+ },
+ "WHI-CP003-Q052": {
+  "en": {
+   "stem": "‘No taxation without representation’ was a slogan of the",
+   "options": [
+    "French Revolution",
+    "Russian Revolution",
+    "Chartist movement",
+    "American Revolution"
+   ],
+   "explanation": "The colonies had no members in the British Parliament."
+  },
+  "hi": {
+   "stem": "‘प्रतिनिधित्व नहीं तो कर नहीं’ किसका नारा था?",
+   "options": [
+    "फ्रांसीसी क्रांति",
+    "रूसी क्रांति",
+    "चार्टिस्ट आंदोलन",
+    "अमेरिकी क्रांति"
+   ],
+   "explanation": "ब्रिटिश संसद में उपनिवेशों का कोई सदस्य नहीं था।"
+  },
+  "pa": {
+   "stem": "‘ਨੁਮਾਇੰਦਗੀ ਨਹੀਂ ਤਾਂ ਟੈਕਸ ਨਹੀਂ’ ਕਿਸ ਦਾ ਨਾਅਰਾ ਸੀ?",
+   "options": [
+    "ਫ਼ਰਾਂਸੀਸੀ ਇਨਕਲਾਬ",
+    "ਰੂਸੀ ਇਨਕਲਾਬ",
+    "ਚਾਰਟਿਸਟ ਲਹਿਰ",
+    "ਅਮਰੀਕੀ ਇਨਕਲਾਬ"
+   ],
+   "explanation": "ਬਰਤਾਨਵੀ ਸੰਸਦ ਵਿੱਚ ਬਸਤੀਆਂ ਦਾ ਕੋਈ ਮੈਂਬਰ ਨਹੀਂ ਸੀ।"
+  }
+ },
+ "WHI-CP003-Q054": {
+  "en": {
+   "stem": "The First Continental Congress met in 1774 at",
+   "options": [
+    "Boston",
+    "New York",
+    "Philadelphia",
+    "Yorktown"
+   ],
+   "explanation": "Twelve of the thirteen colonies sent members."
+  },
+  "hi": {
+   "stem": "पहली महाद्वीपीय कांग्रेस 1774 में कहाँ हुई?",
+   "options": [
+    "बोस्टन",
+    "न्यूयॉर्क",
+    "फिलाडेल्फिया",
+    "यॉर्कटाउन"
+   ],
+   "explanation": "तेरह में से बारह उपनिवेशों ने प्रतिनिधि भेजे।"
+  },
+  "pa": {
+   "stem": "ਪਹਿਲੀ ਮਹਾਂਦੀਪੀ ਕਾਂਗਰਸ 1774 ਵਿੱਚ ਕਿੱਥੇ ਹੋਈ?",
+   "options": [
+    "ਬੋਸਟਨ",
+    "ਨਿਊਯਾਰਕ",
+    "ਫ਼ਿਲਾਡੈਲਫ਼ੀਆ",
+    "ਯੌਰਕਟਾਊਨ"
+   ],
+   "explanation": "ਤੇਰਾਂ ਵਿੱਚੋਂ ਬਾਰਾਂ ਬਸਤੀਆਂ ਨੇ ਨੁਮਾਇੰਦੇ ਭੇਜੇ।"
+  }
+ },
+ "WHI-CP003-Q057": {
+  "en": {
+   "stem": "Which king ruled Britain when the American colonies became independent?",
+   "options": [
+    "George V",
+    "George III",
+    "Charles I",
+    "William IV"
+   ],
+   "explanation": "He ruled from 1760 to 1820."
+  },
+  "hi": {
+   "stem": "अमेरिकी उपनिवेशों की स्वतंत्रता के समय ब्रिटेन का राजा कौन था?",
+   "options": [
+    "जॉर्ज पंचम",
+    "जॉर्ज तृतीय",
+    "चार्ल्स प्रथम",
+    "विलियम चतुर्थ"
+   ],
+   "explanation": "उन्होंने 1760 से 1820 तक शासन किया।"
+  },
+  "pa": {
+   "stem": "ਅਮਰੀਕੀ ਬਸਤੀਆਂ ਦੀ ਆਜ਼ਾਦੀ ਵੇਲੇ ਬ੍ਰਿਟੇਨ ਦਾ ਰਾਜਾ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਜਾਰਜ ਪੰਜਵਾਂ",
+    "ਜਾਰਜ ਤੀਜਾ",
+    "ਚਾਰਲਸ ਪਹਿਲਾ",
+    "ਵਿਲੀਅਮ ਚੌਥਾ"
+   ],
+   "explanation": "ਉਸ ਨੇ 1760 ਤੋਂ 1820 ਤੱਕ ਰਾਜ ਕੀਤਾ।"
+  }
+ },
+ "WHI-CP003-Q059": {
+  "en": {
+   "stem": "‘Dare to know’ was given as the motto of the Enlightenment by",
+   "options": [
+    "David Hume",
+    "Immanuel Kant",
+    "René Descartes",
+    "Karl Marx"
+   ],
+   "explanation": "He used it in his essay ‘What is Enlightenment?’ of 1784."
+  },
+  "hi": {
+   "stem": "‘जानने का साहस करो’ को ज्ञानोदय का आदर्श वाक्य किसने बताया?",
+   "options": [
+    "डेविड ह्यूम",
+    "इमैनुएल कांट",
+    "रेने देकार्त",
+    "कार्ल मार्क्स"
+   ],
+   "explanation": "यह 1784 के उनके निबंध ‘ज्ञानोदय क्या है?’ में है।"
+  },
+  "pa": {
+   "stem": "‘ਜਾਣਨ ਦੀ ਹਿੰਮਤ ਕਰੋ’ ਨੂੰ ਗਿਆਨ-ਚਾਨਣ ਯੁੱਗ ਦਾ ਆਦਰਸ਼ ਵਾਕ ਕਿਸ ਨੇ ਦੱਸਿਆ?",
+   "options": [
+    "ਡੇਵਿਡ ਹਿਊਮ",
+    "ਇਮੈਨੁਅਲ ਕਾਂਟ",
+    "ਰੇਨੇ ਦੇਕਾਰਤ",
+    "ਕਾਰਲ ਮਾਰਕਸ"
+   ],
+   "explanation": "ਇਹ 1784 ਦੇ ਉਸ ਦੇ ਲੇਖ ‘ਗਿਆਨ-ਚਾਨਣ ਯੁੱਗ ਕੀ ਹੈ?’ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "WHI-CP003-Q060": {
+  "en": {
+   "stem": "Which ruler of Prussia is known as an ‘enlightened despot’?",
+   "options": [
+    "William I",
+    "Otto von Bismarck",
+    "Frederick the Great",
+    "Frederick William IV"
+   ],
+   "explanation": "Voltaire stayed for some time at his court."
+  },
+  "hi": {
+   "stem": "प्रशा का कौन-सा शासक ‘प्रबुद्ध निरंकुश शासक’ कहलाता है?",
+   "options": [
+    "विलियम प्रथम",
+    "ओटो वॉन बिस्मार्क",
+    "फ्रेडरिक महान",
+    "फ्रेडरिक विलियम चतुर्थ"
+   ],
+   "explanation": "वाल्टेयर कुछ समय उनके दरबार में रहे।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਸ਼ੀਆ ਦਾ ਕਿਹੜਾ ਹਾਕਮ ‘ਗਿਆਨਵਾਨ ਤਾਨਾਸ਼ਾਹ’ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਵਿਲੀਅਮ ਪਹਿਲਾ",
+    "ਓਟੋ ਵਾਨ ਬਿਸਮਾਰਕ",
+    "ਫ੍ਰੈਡਰਿਕ ਮਹਾਨ",
+    "ਫ੍ਰੈਡਰਿਕ ਵਿਲੀਅਮ ਚੌਥਾ"
+   ],
+   "explanation": "ਵੋਲਟੇਅਰ ਕੁਝ ਸਮਾਂ ਉਸ ਦੇ ਦਰਬਾਰ ਵਿੱਚ ਰਿਹਾ।"
+  }
+ },
+ "WHI-CP004-Q004": {
+  "en": {
+   "stem": "The slogan ‘Liberty, Equality, Fraternity’ came from the",
+   "options": [
+    "French Revolution",
+    "Russian Revolution",
+    "American Revolution",
+    "Glorious Revolution"
+   ],
+   "explanation": "These words are also found in the Preamble to India’s Constitution."
+  },
+  "hi": {
+   "stem": "‘स्वतंत्रता, समानता, बंधुत्व’ का नारा किससे आया?",
+   "options": [
+    "फ्रांसीसी क्रांति",
+    "रूसी क्रांति",
+    "अमेरिकी क्रांति",
+    "गौरवपूर्ण क्रांति"
+   ],
+   "explanation": "ये शब्द भारत के संविधान की प्रस्तावना में भी हैं।"
+  },
+  "pa": {
+   "stem": "‘ਆਜ਼ਾਦੀ, ਬਰਾਬਰੀ, ਭਾਈਚਾਰਾ’ ਦਾ ਨਾਅਰਾ ਕਿੱਥੋਂ ਆਇਆ?",
+   "options": [
+    "ਫ਼ਰਾਂਸੀਸੀ ਇਨਕਲਾਬ",
+    "ਰੂਸੀ ਇਨਕਲਾਬ",
+    "ਅਮਰੀਕੀ ਇਨਕਲਾਬ",
+    "ਗੌਰਵਮਈ ਇਨਕਲਾਬ"
+   ],
+   "explanation": "ਇਹ ਸ਼ਬਦ ਭਾਰਤ ਦੇ ਸੰਵਿਧਾਨ ਦੀ ਪ੍ਰਸਤਾਵਨਾ ਵਿੱਚ ਵੀ ਹਨ।"
+  }
+ },
+ "WHI-CP004-Q007": {
+  "en": {
+   "stem": "Who was the king of France when the Revolution began in 1789?",
+   "options": [
+    "Louis XIV",
+    "Louis XVIII",
+    "Louis XVI",
+    "Charles X"
+   ],
+   "explanation": "He belonged to the Bourbon family."
+  },
+  "hi": {
+   "stem": "1789 में क्रांति शुरू होने पर फ्रांस का राजा कौन था?",
+   "options": [
+    "लुई चौदहवाँ",
+    "लुई अठारहवाँ",
+    "लुई सोलहवाँ",
+    "चार्ल्स दसवाँ"
+   ],
+   "explanation": "वह बूर्बों वंश का था।"
+  },
+  "pa": {
+   "stem": "1789 ਵਿੱਚ ਇਨਕਲਾਬ ਸ਼ੁਰੂ ਹੋਣ ਵੇਲੇ ਫ਼ਰਾਂਸ ਦਾ ਰਾਜਾ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਲੂਈ ਚੌਦ੍ਹਵਾਂ",
+    "ਲੂਈ ਅਠਾਰ੍ਹਵਾਂ",
+    "ਲੂਈ ਸੋਲ੍ਹਵਾਂ",
+    "ਚਾਰਲਸ ਦਸਵਾਂ"
+   ],
+   "explanation": "ਉਹ ਬੂਰਬੋਂ ਘਰਾਣੇ ਦਾ ਸੀ।"
+  }
+ },
+ "WHI-CP004-Q010": {
+  "en": {
+   "stem": "In French society before 1789, the First Estate was made up of the",
+   "options": [
+    "nobles",
+    "merchants",
+    "peasants",
+    "clergy"
+   ],
+   "explanation": "Nobles were the Second Estate and all others the Third Estate."
+  },
+  "hi": {
+   "stem": "1789 से पहले के फ्रांसीसी समाज में प्रथम एस्टेट में कौन थे?",
+   "options": [
+    "कुलीन वर्ग",
+    "व्यापारी",
+    "किसान",
+    "पादरी वर्ग"
+   ],
+   "explanation": "कुलीन द्वितीय एस्टेट में और बाकी सब तृतीय एस्टेट में थे।"
+  },
+  "pa": {
+   "stem": "1789 ਤੋਂ ਪਹਿਲਾਂ ਦੇ ਫ਼ਰਾਂਸੀਸੀ ਸਮਾਜ ਵਿੱਚ ਪਹਿਲੇ ਵਰਗ (ਐਸਟੇਟ) ਵਿੱਚ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਅਮੀਰ-ਵਜ਼ੀਰ",
+    "ਵਪਾਰੀ",
+    "ਕਿਸਾਨ",
+    "ਪਾਦਰੀ"
+   ],
+   "explanation": "ਅਮੀਰ-ਵਜ਼ੀਰ ਦੂਜੇ ਵਰਗ ਵਿੱਚ ਅਤੇ ਬਾਕੀ ਸਾਰੇ ਤੀਜੇ ਵਰਗ ਵਿੱਚ ਸਨ।"
+  }
+ },
+ "WHI-CP004-Q011": {
+  "en": {
+   "stem": "Who wrote the pamphlet ‘What is the Third Estate?’ in 1789?",
+   "options": [
+    "Mirabeau",
+    "Rousseau",
+    "Abbé Sieyès",
+    "Robespierre"
+   ],
+   "explanation": "He was a priest who supported the common people."
+  },
+  "hi": {
+   "stem": "1789 में ‘तृतीय एस्टेट क्या है?’ पुस्तिका किसने लिखी?",
+   "options": [
+    "मिराबो",
+    "रूसो",
+    "आबे सिए",
+    "रोबेस्पियर"
+   ],
+   "explanation": "वे पादरी थे और आम लोगों के समर्थक थे।"
+  },
+  "pa": {
+   "stem": "1789 ਵਿੱਚ ‘ਤੀਜਾ ਵਰਗ ਕੀ ਹੈ?’ ਨਾਂ ਦਾ ਕਿਤਾਬਚਾ ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਮੀਰਾਬੋ",
+    "ਰੂਸੋ",
+    "ਆਬੇ ਸੀਏ",
+    "ਰੋਬਸਪੀਅਰ"
+   ],
+   "explanation": "ਉਹ ਪਾਦਰੀ ਸੀ ਅਤੇ ਆਮ ਲੋਕਾਂ ਦਾ ਹਮਾਇਤੀ ਸੀ।"
+  }
+ },
+ "WHI-CP004-Q018": {
+  "en": {
+   "stem": "Napoleon was defeated by the British navy in 1805 at the Battle of",
+   "options": [
+    "Waterloo",
+    "Leipzig",
+    "Trafalgar",
+    "Austerlitz"
+   ],
+   "explanation": "Admiral Nelson won the battle but lost his life."
+  },
+  "hi": {
+   "stem": "1805 में ब्रिटिश नौसेना ने नेपोलियन को किस युद्ध में हराया?",
+   "options": [
+    "वाटरलू",
+    "लाइपजिग",
+    "ट्राफलगर",
+    "ऑस्टरलिट्ज"
+   ],
+   "explanation": "एडमिरल नेल्सन जीते, पर युद्ध में मारे गए।"
+  },
+  "pa": {
+   "stem": "1805 ਵਿੱਚ ਬਰਤਾਨਵੀ ਜਲ ਸੈਨਾ ਨੇ ਨੈਪੋਲੀਅਨ ਨੂੰ ਕਿਸ ਲੜਾਈ ਵਿੱਚ ਹਰਾਇਆ?",
+   "options": [
+    "ਵਾਟਰਲੂ",
+    "ਲਾਈਪਜ਼ਿਗ",
+    "ਟ੍ਰਾਫਲਗਰ",
+    "ਔਸਟਰਲਿਟਜ਼"
+   ],
+   "explanation": "ਐਡਮਿਰਲ ਨੈਲਸਨ ਜਿੱਤਿਆ, ਪਰ ਲੜਾਈ ਵਿੱਚ ਮਾਰਿਆ ਗਿਆ।"
+  }
+ },
+ "WHI-CP004-Q019": {
+  "en": {
+   "stem": "Napoleon died in 1821 on the island of",
+   "options": [
+    "Elba",
+    "Corsica",
+    "Saint Helena",
+    "Malta"
+   ],
+   "explanation": "The British had sent him there after Waterloo."
+  },
+  "hi": {
+   "stem": "1821 में नेपोलियन की मृत्यु किस द्वीप पर हुई?",
+   "options": [
+    "एल्बा",
+    "कोर्सिका",
+    "सेंट हेलेना",
+    "माल्टा"
+   ],
+   "explanation": "वाटरलू के बाद अंग्रेजों ने उन्हें वहाँ भेजा था।"
+  },
+  "pa": {
+   "stem": "1821 ਵਿੱਚ ਨੈਪੋਲੀਅਨ ਦੀ ਮੌਤ ਕਿਸ ਟਾਪੂ ਉੱਤੇ ਹੋਈ?",
+   "options": [
+    "ਐਲਬਾ",
+    "ਕੋਰਸਿਕਾ",
+    "ਸੇਂਟ ਹੇਲੇਨਾ",
+    "ਮਾਲਟਾ"
+   ],
+   "explanation": "ਵਾਟਰਲੂ ਤੋਂ ਬਾਅਦ ਅੰਗਰੇਜ਼ਾਂ ਨੇ ਉਸ ਨੂੰ ਉੱਥੇ ਭੇਜਿਆ ਸੀ।"
+  }
+ },
+ "WHI-CP004-Q020": {
+  "en": {
+   "stem": "Who hosted the Congress of Vienna in 1815?",
+   "options": [
+    "Bismarck",
+    "Metternich",
+    "Talleyrand",
+    "Napoleon"
+   ],
+   "explanation": "He was the chancellor of Austria."
+  },
+  "hi": {
+   "stem": "1815 में वियना कांग्रेस की मेजबानी किसने की?",
+   "options": [
+    "बिस्मार्क",
+    "मेटरनिख",
+    "तालेरां",
+    "नेपोलियन"
+   ],
+   "explanation": "वे ऑस्ट्रिया के चांसलर थे।"
+  },
+  "pa": {
+   "stem": "1815 ਵਿੱਚ ਵੀਆਨਾ ਕਾਂਗਰਸ ਦੀ ਮੇਜ਼ਬਾਨੀ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਬਿਸਮਾਰਕ",
+    "ਮੈਟਰਨਿਖ",
+    "ਤਾਲੇਰਾਂ",
+    "ਨੈਪੋਲੀਅਨ"
+   ],
+   "explanation": "ਉਹ ਆਸਟਰੀਆ ਦਾ ਚਾਂਸਲਰ ਸੀ।"
+  }
+ },
+ "WHI-CP004-Q022": {
+  "en": {
+   "stem": "Which political club did Robespierre lead?",
+   "options": [
+    "Girondins",
+    "Mensheviks",
+    "Whigs",
+    "Jacobins"
+   ],
+   "explanation": "Its members were also called sans-culottes."
+  },
+  "hi": {
+   "stem": "रोबेस्पियर किस राजनीतिक क्लब के नेता थे?",
+   "options": [
+    "जिरोंडिन",
+    "मेंशेविक",
+    "व्हिग",
+    "जैकोबिन"
+   ],
+   "explanation": "इसके सदस्यों को ‘सौं-कुलॉत’ भी कहा जाता था।"
+  },
+  "pa": {
+   "stem": "ਰੋਬਸਪੀਅਰ ਕਿਸ ਸਿਆਸੀ ਕਲੱਬ ਦਾ ਆਗੂ ਸੀ?",
+   "options": [
+    "ਜਿਰੌਂਡਿਨ",
+    "ਮੈਨਸ਼ੇਵਿਕ",
+    "ਵ੍ਹਿਗ",
+    "ਜੈਕੋਬਿਨ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਮੈਂਬਰਾਂ ਨੂੰ ‘ਸਾਂ-ਕੁਲੋਤ’ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਸੀ।"
+  }
+ },
+ "WHI-CP004-Q023": {
+  "en": {
+   "stem": "The French national anthem ‘La Marseillaise’ was composed by",
+   "options": [
+    "Voltaire",
+    "Mirabeau",
+    "Rouget de Lisle",
+    "Rousseau"
+   ],
+   "explanation": "Volunteers from Marseilles sang it while marching to Paris in 1792."
+  },
+  "hi": {
+   "stem": "फ्रांस का राष्ट्रगान ‘ला मार्सेयेज’ किसने रचा?",
+   "options": [
+    "वाल्टेयर",
+    "मिराबो",
+    "रूजे द लिल",
+    "रूसो"
+   ],
+   "explanation": "1792 में मार्सेई के स्वयंसेवक इसे गाते हुए पेरिस पहुँचे।"
+  },
+  "pa": {
+   "stem": "ਫ਼ਰਾਂਸ ਦਾ ਕੌਮੀ ਗੀਤ ‘ਲਾ ਮਾਰਸੇਯੇਜ਼’ ਕਿਸ ਨੇ ਰਚਿਆ?",
+   "options": [
+    "ਵੋਲਟੇਅਰ",
+    "ਮੀਰਾਬੋ",
+    "ਰੂਜ਼ੇ ਦ ਲੀਲ",
+    "ਰੂਸੋ"
+   ],
+   "explanation": "1792 ਵਿੱਚ ਮਾਰਸੇਈ ਦੇ ਵਲੰਟੀਅਰ ਇਹ ਗਾਉਂਦੇ ਹੋਏ ਪੈਰਿਸ ਪਹੁੰਚੇ।"
+  }
+ },
+ "WHI-CP004-Q026": {
+  "en": {
+   "stem": "Who murdered the revolutionary leader Marat in 1793?",
+   "options": [
+    "Charlotte Corday",
+    "Marie Antoinette",
+    "Madame Roland",
+    "Olympe de Gouges"
+   ],
+   "explanation": "Jacques-Louis David painted the famous ‘Death of Marat’."
+  },
+  "hi": {
+   "stem": "1793 में क्रांतिकारी नेता मारा की हत्या किसने की?",
+   "options": [
+    "शार्लोट कोर्डे",
+    "मारी एंटोनेट",
+    "मादाम रोलां",
+    "ओलिंप द गूज"
+   ],
+   "explanation": "जाक-लुई डेविड ने प्रसिद्ध चित्र ‘मारा की मृत्यु’ बनाया।"
+  },
+  "pa": {
+   "stem": "1793 ਵਿੱਚ ਇਨਕਲਾਬੀ ਆਗੂ ਮਾਰਾ ਦਾ ਕਤਲ ਕਿਸ ਨੇ ਕੀਤਾ?",
+   "options": [
+    "ਸ਼ਾਰਲੋਟ ਕੋਰਡੇ",
+    "ਮਾਰੀ ਐਂਟੋਨੇਟ",
+    "ਮਾਦਾਮ ਰੋਲਾਂ",
+    "ਓਲਿੰਪ ਦ ਗੂਜ਼"
+   ],
+   "explanation": "ਜਾਕ-ਲੂਈ ਡੇਵਿਡ ਨੇ ਪ੍ਰਸਿੱਧ ਚਿੱਤਰ ‘ਮਾਰਾ ਦੀ ਮੌਤ’ ਬਣਾਇਆ।"
+  }
+ },
+ "WHI-CP004-Q027": {
+  "en": {
+   "stem": "Which old empire was dissolved in 1806 because of Napoleon’s victories?",
+   "options": [
+    "Ottoman Empire",
+    "Russian Empire",
+    "Byzantine Empire",
+    "Holy Roman Empire"
+   ],
+   "explanation": "Francis II gave up the title of Holy Roman Emperor."
+  },
+  "hi": {
+   "stem": "नेपोलियन की विजयों के कारण 1806 में कौन-सा पुराना साम्राज्य समाप्त हुआ?",
+   "options": [
+    "उस्मानी साम्राज्य",
+    "रूसी साम्राज्य",
+    "बीजान्टिन साम्राज्य",
+    "पवित्र रोमन साम्राज्य"
+   ],
+   "explanation": "फ्रांसिस द्वितीय ने पवित्र रोमन सम्राट की उपाधि छोड़ दी।"
+  },
+  "pa": {
+   "stem": "ਨੈਪੋਲੀਅਨ ਦੀਆਂ ਜਿੱਤਾਂ ਕਾਰਨ 1806 ਵਿੱਚ ਕਿਹੜਾ ਪੁਰਾਣਾ ਸਾਮਰਾਜ ਖ਼ਤਮ ਹੋਇਆ?",
+   "options": [
+    "ਉਸਮਾਨੀ ਸਾਮਰਾਜ",
+    "ਰੂਸੀ ਸਾਮਰਾਜ",
+    "ਬਿਜ਼ੈਂਟੀਨ ਸਾਮਰਾਜ",
+    "ਪਵਿੱਤਰ ਰੋਮਨ ਸਾਮਰਾਜ"
+   ],
+   "explanation": "ਫ਼ਰਾਂਸਿਸ ਦੂਜੇ ਨੇ ਪਵਿੱਤਰ ਰੋਮਨ ਬਾਦਸ਼ਾਹ ਦਾ ਖ਼ਿਤਾਬ ਛੱਡ ਦਿੱਤਾ।"
+  }
+ },
+ "WHI-CP004-Q028": {
+  "en": {
+   "stem": "Who wrote the ‘Declaration of the Rights of Woman’ in 1791?",
+   "options": [
+    "Charlotte Corday",
+    "Olympe de Gouges",
+    "Marie Antoinette",
+    "Mary Wollstonecraft"
+   ],
+   "explanation": "She was executed in 1793."
+  },
+  "hi": {
+   "stem": "1791 में ‘महिला अधिकारों की घोषणा’ किसने लिखी?",
+   "options": [
+    "शार्लोट कोर्डे",
+    "ओलिंप द गूज",
+    "मारी एंटोनेट",
+    "मेरी वोलस्टोनक्राफ्ट"
+   ],
+   "explanation": "1793 में उन्हें मृत्युदंड दिया गया।"
+  },
+  "pa": {
+   "stem": "1791 ਵਿੱਚ ‘ਔਰਤਾਂ ਦੇ ਹੱਕਾਂ ਦਾ ਐਲਾਨਨਾਮਾ’ ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਸ਼ਾਰਲੋਟ ਕੋਰਡੇ",
+    "ਓਲਿੰਪ ਦ ਗੂਜ਼",
+    "ਮਾਰੀ ਐਂਟੋਨੇਟ",
+    "ਮੈਰੀ ਵੋਲਸਟੋਨਕ੍ਰਾਫ਼ਟ"
+   ],
+   "explanation": "1793 ਵਿੱਚ ਉਸ ਨੂੰ ਮੌਤ ਦੀ ਸਜ਼ਾ ਦਿੱਤੀ ਗਈ।"
+  }
+ },
+ "WHI-CP004-Q032": {
+  "en": {
+   "stem": "Which device was used to behead people during the French Revolution?",
+   "options": [
+    "Guillotine",
+    "Gallows",
+    "Rack",
+    "Electric chair"
+   ],
+   "explanation": "It is named after Dr Guillotin."
+  },
+  "hi": {
+   "stem": "फ्रांसीसी क्रांति में लोगों का सिर काटने के लिए किस यंत्र का प्रयोग हुआ?",
+   "options": [
+    "गिलोटिन",
+    "फाँसी का तख्ता",
+    "रैक",
+    "बिजली की कुर्सी"
+   ],
+   "explanation": "इसका नाम डॉ. गिलोटिन के नाम पर है।"
+  },
+  "pa": {
+   "stem": "ਫ਼ਰਾਂਸੀਸੀ ਇਨਕਲਾਬ ਵਿੱਚ ਲੋਕਾਂ ਦਾ ਸਿਰ ਵੱਢਣ ਲਈ ਕਿਹੜਾ ਯੰਤਰ ਵਰਤਿਆ ਗਿਆ?",
+   "options": [
+    "ਗਿਲੋਟੀਨ",
+    "ਫਾਂਸੀ ਦਾ ਤਖ਼ਤਾ",
+    "ਰੈਕ",
+    "ਬਿਜਲੀ ਵਾਲੀ ਕੁਰਸੀ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਨਾਂ ਡਾ. ਗਿਲੋਟਿਨ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ "WHI-CP004-Q036": {
+  "en": {
+   "stem": "Marie Antoinette was the queen of",
+   "options": [
+    "Louis XIV",
+    "Napoleon",
+    "Charles X",
+    "Louis XVI"
+   ],
+   "explanation": "She was a princess of Austria and was executed in 1793."
+  },
+  "hi": {
+   "stem": "मारी एंटोनेट किसकी रानी थीं?",
+   "options": [
+    "लुई चौदहवाँ",
+    "नेपोलियन",
+    "चार्ल्स दसवाँ",
+    "लुई सोलहवाँ"
+   ],
+   "explanation": "वे ऑस्ट्रिया की राजकुमारी थीं और 1793 में उन्हें मृत्युदंड दिया गया।"
+  },
+  "pa": {
+   "stem": "ਮਾਰੀ ਐਂਟੋਨੇਟ ਕਿਸ ਦੀ ਰਾਣੀ ਸੀ?",
+   "options": [
+    "ਲੂਈ ਚੌਦ੍ਹਵਾਂ",
+    "ਨੈਪੋਲੀਅਨ",
+    "ਚਾਰਲਸ ਦਸਵਾਂ",
+    "ਲੂਈ ਸੋਲ੍ਹਵਾਂ"
+   ],
+   "explanation": "ਉਹ ਆਸਟਰੀਆ ਦੀ ਸ਼ਹਿਜ਼ਾਦੀ ਸੀ ਅਤੇ 1793 ਵਿੱਚ ਉਸ ਨੂੰ ਮੌਤ ਦੀ ਸਜ਼ਾ ਦਿੱਤੀ ਗਈ।"
+  }
+ },
+ "WHI-CP004-Q038": {
+  "en": {
+   "stem": "Napoleon Bonaparte was born on which island?",
+   "options": [
+    "Corsica",
+    "Elba",
+    "Sicily",
+    "Saint Helena"
+   ],
+   "explanation": "He was born in 1769, soon after France took the island."
+  },
+  "hi": {
+   "stem": "नेपोलियन बोनापार्ट का जन्म किस द्वीप पर हुआ?",
+   "options": [
+    "कोर्सिका",
+    "एल्बा",
+    "सिसिली",
+    "सेंट हेलेना"
+   ],
+   "explanation": "उनका जन्म 1769 में हुआ, जब फ्रांस ने यह द्वीप लिया ही था।"
+  },
+  "pa": {
+   "stem": "ਨੈਪੋਲੀਅਨ ਬੋਨਾਪਾਰਟ ਦਾ ਜਨਮ ਕਿਸ ਟਾਪੂ ਉੱਤੇ ਹੋਇਆ?",
+   "options": [
+    "ਕੋਰਸਿਕਾ",
+    "ਐਲਬਾ",
+    "ਸਿਸਲੀ",
+    "ਸੇਂਟ ਹੇਲੇਨਾ"
+   ],
+   "explanation": "ਉਸ ਦਾ ਜਨਮ 1769 ਵਿੱਚ ਹੋਇਆ, ਜਦੋਂ ਫ਼ਰਾਂਸ ਨੇ ਇਹ ਟਾਪੂ ਲਿਆ ਹੀ ਸੀ।"
+  }
+ },
+ "WHI-CP004-Q040": {
+  "en": {
+   "stem": "The words ‘I am the State’ are linked with which French king?",
+   "options": [
+    "Louis XIV",
+    "Louis XVI",
+    "Louis XV",
+    "Henry IV"
+   ],
+   "explanation": "He is called the Sun King and built the palace of Versailles."
+  },
+  "hi": {
+   "stem": "‘मैं ही राज्य हूँ’ कथन किस फ्रांसीसी राजा से जुड़ा है?",
+   "options": [
+    "लुई चौदहवाँ",
+    "लुई सोलहवाँ",
+    "लुई पंद्रहवाँ",
+    "हेनरी चतुर्थ"
+   ],
+   "explanation": "उन्हें सूर्य राजा कहते हैं और उन्होंने वर्साय का महल बनवाया।"
+  },
+  "pa": {
+   "stem": "‘ਮੈਂ ਹੀ ਰਾਜ ਹਾਂ’ ਸ਼ਬਦ ਕਿਸ ਫ਼ਰਾਂਸੀਸੀ ਰਾਜੇ ਨਾਲ ਜੁੜੇ ਹਨ?",
+   "options": [
+    "ਲੂਈ ਚੌਦ੍ਹਵਾਂ",
+    "ਲੂਈ ਸੋਲ੍ਹਵਾਂ",
+    "ਲੂਈ ਪੰਦ੍ਹਰਵਾਂ",
+    "ਹੈਨਰੀ ਚੌਥਾ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਸੂਰਜ ਰਾਜਾ ਕਹਿੰਦੇ ਹਨ ਅਤੇ ਉਸ ਨੇ ਵਰਸਾਈ ਦਾ ਮਹਿਲ ਬਣਵਾਇਆ।"
+  }
+ },
+ "WHI-CP004-Q041": {
+  "en": {
+   "stem": "Who was popularly called the ‘Little Corporal’?",
+   "options": [
+    "Adolf Hitler",
+    "Duke of Wellington",
+    "Horatio Nelson",
+    "Napoleon Bonaparte"
+   ],
+   "explanation": "His soldiers gave him this name."
+  },
+  "hi": {
+   "stem": "‘लिटिल कॉर्पोरल’ के नाम से कौन प्रसिद्ध था?",
+   "options": [
+    "एडॉल्फ हिटलर",
+    "ड्यूक ऑफ वेलिंगटन",
+    "होरेशियो नेल्सन",
+    "नेपोलियन बोनापार्ट"
+   ],
+   "explanation": "यह नाम उन्हें उनके सैनिकों ने दिया।"
+  },
+  "pa": {
+   "stem": "‘ਲਿਟਲ ਕਾਰਪੋਰਲ’ ਦੇ ਨਾਂ ਨਾਲ ਕੌਣ ਪ੍ਰਸਿੱਧ ਸੀ?",
+   "options": [
+    "ਅਡੋਲਫ਼ ਹਿਟਲਰ",
+    "ਡਿਊਕ ਆਫ਼ ਵੈਲਿੰਗਟਨ",
+    "ਹੋਰੇਸ਼ੀਓ ਨੈਲਸਨ",
+    "ਨੈਪੋਲੀਅਨ ਬੋਨਾਪਾਰਟ"
+   ],
+   "explanation": "ਇਹ ਨਾਂ ਉਸ ਨੂੰ ਉਸ ਦੇ ਫ਼ੌਜੀਆਂ ਨੇ ਦਿੱਤਾ।"
+  }
+ },
+ "WHI-CP004-Q042": {
+  "en": {
+   "stem": "Napoleon’s return to power in 1815 is known as the",
+   "options": [
+    "Reign of Terror",
+    "July Revolution",
+    "White Terror",
+    "Hundred Days"
+   ],
+   "explanation": "It ended with his defeat at Waterloo."
+  },
+  "hi": {
+   "stem": "1815 में नेपोलियन की सत्ता में वापसी किस नाम से जानी जाती है?",
+   "options": [
+    "आतंक का राज",
+    "जुलाई क्रांति",
+    "श्वेत आतंक",
+    "सौ दिन"
+   ],
+   "explanation": "इसका अंत वाटरलू की हार से हुआ।"
+  },
+  "pa": {
+   "stem": "1815 ਵਿੱਚ ਨੈਪੋਲੀਅਨ ਦੀ ਸੱਤਾ ਵਿੱਚ ਵਾਪਸੀ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਦਹਿਸ਼ਤ ਦਾ ਰਾਜ",
+    "ਜੁਲਾਈ ਇਨਕਲਾਬ",
+    "ਚਿੱਟੀ ਦਹਿਸ਼ਤ",
+    "ਸੌ ਦਿਨ"
+   ],
+   "explanation": "ਇਹ ਵਾਟਰਲੂ ਦੀ ਹਾਰ ਨਾਲ ਖ਼ਤਮ ਹੋਈ।"
+  }
+ },
+ "WHI-CP004-Q043": {
+  "en": {
+   "stem": "The Reign of Terror in France is linked with",
+   "options": [
+    "Mirabeau",
+    "Robespierre",
+    "Napoleon",
+    "Lafayette"
+   ],
+   "explanation": "He himself was sent to the guillotine in July 1794."
+  },
+  "hi": {
+   "stem": "फ्रांस में ‘आतंक का राज’ किससे जुड़ा है?",
+   "options": [
+    "मिराबो",
+    "रोबेस्पियर",
+    "नेपोलियन",
+    "लाफायेत"
+   ],
+   "explanation": "जुलाई 1794 में उन्हें भी गिलोटिन पर चढ़ा दिया गया।"
+  },
+  "pa": {
+   "stem": "ਫ਼ਰਾਂਸ ਵਿੱਚ ‘ਦਹਿਸ਼ਤ ਦਾ ਰਾਜ’ ਕਿਸ ਨਾਲ ਜੁੜਿਆ ਹੈ?",
+   "options": [
+    "ਮੀਰਾਬੋ",
+    "ਰੋਬਸਪੀਅਰ",
+    "ਨੈਪੋਲੀਅਨ",
+    "ਲਾਫਾਯੇਤ"
+   ],
+   "explanation": "ਜੁਲਾਈ 1794 ਵਿੱਚ ਉਸ ਨੂੰ ਵੀ ਗਿਲੋਟੀਨ ਉੱਤੇ ਚੜ੍ਹਾ ਦਿੱਤਾ ਗਿਆ।"
+  }
+ },
+ "WHI-CP004-Q044": {
+  "en": {
+   "stem": "The Bastille, stormed on 14 July 1789, was a",
+   "options": [
+    "prison",
+    "palace",
+    "church",
+    "market"
+   ],
+   "explanation": "People saw it as a sign of the king’s harsh power."
+  },
+  "hi": {
+   "stem": "14 जुलाई 1789 को जिस बास्तील पर धावा बोला गया, वह क्या था?",
+   "options": [
+    "कारागार",
+    "महल",
+    "गिरजाघर",
+    "बाजार"
+   ],
+   "explanation": "लोग इसे राजा की क्रूर सत्ता का प्रतीक मानते थे।"
+  },
+  "pa": {
+   "stem": "14 ਜੁਲਾਈ 1789 ਨੂੰ ਜਿਸ ਬਾਸਤੀਲ ਉੱਤੇ ਧਾਵਾ ਬੋਲਿਆ ਗਿਆ, ਉਹ ਕੀ ਸੀ?",
+   "options": [
+    "ਜੇਲ੍ਹ",
+    "ਮਹਿਲ",
+    "ਗਿਰਜਾਘਰ",
+    "ਬਾਜ਼ਾਰ"
+   ],
+   "explanation": "ਲੋਕ ਇਸ ਨੂੰ ਰਾਜੇ ਦੀ ਜ਼ਾਲਮ ਸੱਤਾ ਦਾ ਪ੍ਰਤੀਕ ਮੰਨਦੇ ਸਨ।"
+  }
+ },
+ "WHI-CP004-Q045": {
+  "en": {
+   "stem": "Which French general and statesman fought in both the American and French Revolutions?",
+   "options": [
+    "Robespierre",
+    "Talleyrand",
+    "Danton",
+    "Lafayette"
+   ],
+   "explanation": "He is called the ‘Hero of the Two Worlds’."
+  },
+  "hi": {
+   "stem": "किस फ्रांसीसी सेनापति ने अमेरिकी और फ्रांसीसी दोनों क्रांतियों में भाग लिया?",
+   "options": [
+    "रोबेस्पियर",
+    "तालेरां",
+    "दांतों",
+    "लाफायेत"
+   ],
+   "explanation": "उन्हें ‘दो दुनियाओं का नायक’ कहा जाता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਫ਼ਰਾਂਸੀਸੀ ਜਰਨੈਲ ਨੇ ਅਮਰੀਕੀ ਅਤੇ ਫ਼ਰਾਂਸੀਸੀ ਦੋਵਾਂ ਇਨਕਲਾਬਾਂ ਵਿੱਚ ਹਿੱਸਾ ਲਿਆ?",
+   "options": [
+    "ਰੋਬਸਪੀਅਰ",
+    "ਤਾਲੇਰਾਂ",
+    "ਦਾਂਤੋਂ",
+    "ਲਾਫਾਯੇਤ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ‘ਦੋ ਦੁਨੀਆਵਾਂ ਦਾ ਨਾਇਕ’ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "WHI-CP004-Q047": {
+  "en": {
+   "stem": "Which Indian ruler is linked with a Jacobin Club at Srirangapatna?",
+   "options": [
+    "Hyder Ali",
+    "Tipu Sultan",
+    "Ranjit Singh",
+    "Siraj-ud-Daulah"
+   ],
+   "explanation": "He also planted a Tree of Liberty there."
+  },
+  "hi": {
+   "stem": "श्रीरंगपट्टनम के जैकोबिन क्लब से कौन-सा भारतीय शासक जुड़ा है?",
+   "options": [
+    "हैदर अली",
+    "टीपू सुल्तान",
+    "रणजीत सिंह",
+    "सिराजुद्दौला"
+   ],
+   "explanation": "उन्होंने वहाँ स्वतंत्रता का वृक्ष भी लगाया।"
+  },
+  "pa": {
+   "stem": "ਸ੍ਰੀਰੰਗਪਟਨਮ ਦੇ ਜੈਕੋਬਿਨ ਕਲੱਬ ਨਾਲ ਕਿਹੜਾ ਭਾਰਤੀ ਹਾਕਮ ਜੁੜਿਆ ਹੈ?",
+   "options": [
+    "ਹੈਦਰ ਅਲੀ",
+    "ਟੀਪੂ ਸੁਲਤਾਨ",
+    "ਰਣਜੀਤ ਸਿੰਘ",
+    "ਸਿਰਾਜ-ਉਦ-ਦੌਲਾ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਉੱਥੇ ਆਜ਼ਾਦੀ ਦਾ ਰੁੱਖ ਵੀ ਲਾਇਆ।"
+  }
+ },
+ "WHI-CP004-Q051": {
+  "en": {
+   "stem": "Napoleon won the Battle of the Pyramids in 1798 in",
+   "options": [
+    "Spain",
+    "Italy",
+    "Russia",
+    "Egypt"
+   ],
+   "explanation": "He defeated the Mamluk rulers near Cairo."
+  },
+  "hi": {
+   "stem": "1798 में नेपोलियन ने पिरामिडों का युद्ध कहाँ जीता?",
+   "options": [
+    "स्पेन",
+    "इटली",
+    "रूस",
+    "मिस्र"
+   ],
+   "explanation": "उन्होंने काहिरा के पास ममलूक शासकों को हराया।"
+  },
+  "pa": {
+   "stem": "1798 ਵਿੱਚ ਨੈਪੋਲੀਅਨ ਨੇ ਪਿਰਾਮਿਡਾਂ ਦੀ ਲੜਾਈ ਕਿੱਥੇ ਜਿੱਤੀ?",
+   "options": [
+    "ਸਪੇਨ",
+    "ਇਟਲੀ",
+    "ਰੂਸ",
+    "ਮਿਸਰ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਕਾਹਿਰਾ ਨੇੜੇ ਮਮਲੂਕ ਹਾਕਮਾਂ ਨੂੰ ਹਰਾਇਆ।"
+  }
+ },
+ "WHI-CP004-Q052": {
+  "en": {
+   "stem": "Which tax did French peasants pay to the Church?",
+   "options": [
+    "Tithe",
+    "Taille",
+    "Gabelle",
+    "Jizya"
+   ],
+   "explanation": "It was about one-tenth of the farm produce. The taille was paid to the State."
+  },
+  "hi": {
+   "stem": "फ्रांस के किसान चर्च को कौन-सा कर देते थे?",
+   "options": [
+    "टाइद",
+    "टाइल",
+    "गाबेल",
+    "जजिया"
+   ],
+   "explanation": "यह कृषि उपज का लगभग दसवाँ भाग था। टाइल राज्य को दिया जाता था।"
+  },
+  "pa": {
+   "stem": "ਫ਼ਰਾਂਸ ਦੇ ਕਿਸਾਨ ਚਰਚ ਨੂੰ ਕਿਹੜਾ ਟੈਕਸ ਦਿੰਦੇ ਸਨ?",
+   "options": [
+    "ਟਾਈਦ",
+    "ਤਾਈ",
+    "ਗਾਬੇਲ",
+    "ਜਜ਼ੀਆ"
+   ],
+   "explanation": "ਇਹ ਖੇਤੀ ਉਪਜ ਦਾ ਲਗਭਗ ਦਸਵਾਂ ਹਿੱਸਾ ਸੀ। ਤਾਈ ਰਾਜ ਨੂੰ ਦਿੱਤੀ ਜਾਂਦੀ ਸੀ।"
+  }
+ },
+ "WHI-CP004-Q057": {
+  "en": {
+   "stem": "After the fall of Napoleon, which dynasty returned to the French throne?",
+   "options": [
+    "Habsburg",
+    "Hohenzollern",
+    "Bourbon",
+    "Tudor"
+   ],
+   "explanation": "Louis XVIII became the king."
+  },
+  "hi": {
+   "stem": "नेपोलियन के पतन के बाद फ्रांस की गद्दी पर कौन-सा वंश लौटा?",
+   "options": [
+    "हैब्सबर्ग",
+    "होहेनजोलर्न",
+    "बूर्बों",
+    "ट्यूडर"
+   ],
+   "explanation": "लुई अठारहवाँ राजा बना।"
+  },
+  "pa": {
+   "stem": "ਨੈਪੋਲੀਅਨ ਦੇ ਪਤਨ ਤੋਂ ਬਾਅਦ ਫ਼ਰਾਂਸ ਦੇ ਤਖ਼ਤ ਉੱਤੇ ਕਿਹੜਾ ਘਰਾਣਾ ਵਾਪਸ ਆਇਆ?",
+   "options": [
+    "ਹੈਬਸਬਰਗ",
+    "ਹੋਹੈਨਜ਼ੋਲਰਨ",
+    "ਬੂਰਬੋਂ",
+    "ਟਿਊਡਰ"
+   ],
+   "explanation": "ਲੂਈ ਅਠਾਰ੍ਹਵਾਂ ਰਾਜਾ ਬਣਿਆ।"
+  }
+ },
+ "WHI-CP004-Q058": {
+  "en": {
+   "stem": "Who wrote the novel ‘A Tale of Two Cities’, set in the French Revolution?",
+   "options": [
+    "Charles Dickens",
+    "Victor Hugo",
+    "Leo Tolstoy",
+    "Alexandre Dumas"
+   ],
+   "explanation": "The two cities are London and Paris."
+  },
+  "hi": {
+   "stem": "फ्रांसीसी क्रांति की पृष्ठभूमि वाला उपन्यास ‘ए टेल ऑफ टू सिटीज’ किसने लिखा?",
+   "options": [
+    "चार्ल्स डिकेंस",
+    "विक्टर ह्यूगो",
+    "लियो टॉल्स्टॉय",
+    "अलेक्सांद्र ड्यूमा"
+   ],
+   "explanation": "ये दो शहर लंदन और पेरिस हैं।"
+  },
+  "pa": {
+   "stem": "ਫ਼ਰਾਂਸੀਸੀ ਇਨਕਲਾਬ ਬਾਰੇ ਨਾਵਲ ‘ਏ ਟੇਲ ਆਫ਼ ਟੂ ਸਿਟੀਜ਼’ ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਚਾਰਲਸ ਡਿਕਨਜ਼",
+    "ਵਿਕਟਰ ਹਿਊਗੋ",
+    "ਲਿਓ ਤਾਲਸਤਾਏ",
+    "ਅਲੈਗਜ਼ਾਂਦਰ ਦੂਮਾ"
+   ],
+   "explanation": "ਇਹ ਦੋ ਸ਼ਹਿਰ ਲੰਡਨ ਅਤੇ ਪੈਰਿਸ ਹਨ।"
+  }
+ },
+ "WHI-CP004-Q059": {
+  "en": {
+   "stem": "Russia, Prussia and which other power formed the Holy Alliance in 1815?",
+   "options": [
+    "Britain",
+    "France",
+    "Austria",
+    "Spain"
+   ],
+   "explanation": "Tsar Alexander I had proposed it."
+  },
+  "hi": {
+   "stem": "1815 में रूस और प्रशा के साथ किस शक्ति ने पवित्र गठबंधन बनाया?",
+   "options": [
+    "ब्रिटेन",
+    "फ्रांस",
+    "ऑस्ट्रिया",
+    "स्पेन"
+   ],
+   "explanation": "इसका प्रस्ताव जार अलेक्जेंडर प्रथम ने रखा था।"
+  },
+  "pa": {
+   "stem": "1815 ਵਿੱਚ ਰੂਸ ਅਤੇ ਪ੍ਰਸ਼ੀਆ ਨਾਲ ਕਿਸ ਤਾਕਤ ਨੇ ਪਵਿੱਤਰ ਗੱਠਜੋੜ ਬਣਾਇਆ?",
+   "options": [
+    "ਬ੍ਰਿਟੇਨ",
+    "ਫ਼ਰਾਂਸ",
+    "ਆਸਟਰੀਆ",
+    "ਸਪੇਨ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਤਜਵੀਜ਼ ਜ਼ਾਰ ਅਲੈਗਜ਼ੈਂਡਰ ਪਹਿਲੇ ਨੇ ਰੱਖੀ ਸੀ।"
+  }
+ },
+ "WHI-CP005-Q012": {
+  "en": {
+   "stem": "Who invented the flying shuttle in 1733?",
+   "options": [
+    "James Hargreaves",
+    "Samuel Crompton",
+    "John Kay",
+    "Edmund Cartwright"
+   ],
+   "explanation": "It made weaving much faster."
+  },
+  "hi": {
+   "stem": "1733 में फ्लाइंग शटल का आविष्कार किसने किया?",
+   "options": [
+    "जेम्स हारग्रीव्स",
+    "सैमुअल क्रॉम्पटन",
+    "जॉन के",
+    "एडमंड कार्टराइट"
+   ],
+   "explanation": "इससे बुनाई बहुत तेज हो गई।"
+  },
+  "pa": {
+   "stem": "1733 ਵਿੱਚ ਫਲਾਇੰਗ ਸ਼ਟਲ ਦੀ ਕਾਢ ਕਿਸ ਨੇ ਕੱਢੀ?",
+   "options": [
+    "ਜੇਮਜ਼ ਹਾਰਗਰੀਵਜ਼",
+    "ਸੈਮੂਅਲ ਕ੍ਰੌਮਪਟਨ",
+    "ਜੌਨ ਕੇਅ",
+    "ਐਡਮੰਡ ਕਾਰਟਰਾਈਟ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਬੁਣਾਈ ਬਹੁਤ ਤੇਜ਼ ਹੋ ਗਈ।"
+  }
+ },
+ "WHI-CP005-Q013": {
+  "en": {
+   "stem": "Who invented the cotton gin in 1793?",
+   "options": [
+    "Eli Whitney",
+    "Richard Arkwright",
+    "Robert Fulton",
+    "Samuel Slater"
+   ],
+   "explanation": "It separated cotton fibre from the seeds."
+  },
+  "hi": {
+   "stem": "1793 में कॉटन जिन का आविष्कार किसने किया?",
+   "options": [
+    "एली व्हिटनी",
+    "रिचर्ड आर्कराइट",
+    "रॉबर्ट फुल्टन",
+    "सैमुअल स्लेटर"
+   ],
+   "explanation": "यह कपास के रेशे को बीज से अलग करती थी।"
+  },
+  "pa": {
+   "stem": "1793 ਵਿੱਚ ਕਾਟਨ ਜਿੰਨ ਦੀ ਕਾਢ ਕਿਸ ਨੇ ਕੱਢੀ?",
+   "options": [
+    "ਏਲੀ ਵਿਟਨੀ",
+    "ਰਿਚਰਡ ਆਰਕਰਾਈਟ",
+    "ਰਾਬਰਟ ਫੁਲਟਨ",
+    "ਸੈਮੂਅਲ ਸਲੇਟਰ"
+   ],
+   "explanation": "ਇਹ ਕਪਾਹ ਦੇ ਰੇਸ਼ੇ ਨੂੰ ਬੀਜਾਂ ਤੋਂ ਵੱਖ ਕਰਦੀ ਸੀ।"
+  }
+ },
+ "WHI-CP005-Q014": {
+  "en": {
+   "stem": "Which inventor’s safety lamp made coal mines safer?",
+   "options": [
+    "James Watt",
+    "Thomas Newcomen",
+    "Humphry Davy",
+    "Abraham Darby"
+   ],
+   "explanation": "It was made in 1815 to prevent gas explosions."
+  },
+  "hi": {
+   "stem": "किस आविष्कारक के सुरक्षा दीप से कोयला खानें अधिक सुरक्षित हुईं?",
+   "options": [
+    "जेम्स वॉट",
+    "थॉमस न्यूकोमेन",
+    "हम्फ्री डेवी",
+    "अब्राहम डार्बी"
+   ],
+   "explanation": "यह 1815 में गैस के विस्फोट रोकने के लिए बना।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਖੋਜੀ ਦੇ ਸੁਰੱਖਿਆ ਲੈਂਪ ਨਾਲ ਕੋਲੇ ਦੀਆਂ ਖਾਣਾਂ ਵਧੇਰੇ ਸੁਰੱਖਿਅਤ ਹੋਈਆਂ?",
+   "options": [
+    "ਜੇਮਜ਼ ਵਾਟ",
+    "ਥਾਮਸ ਨਿਊਕਾਮਨ",
+    "ਹੰਫਰੀ ਡੇਵੀ",
+    "ਅਬਰਾਹਮ ਡਾਰਬੀ"
+   ],
+   "explanation": "ਇਹ 1815 ਵਿੱਚ ਗੈਸ ਦੇ ਧਮਾਕੇ ਰੋਕਣ ਲਈ ਬਣਿਆ।"
+  }
+ },
+ "WHI-CP005-Q018": {
+  "en": {
+   "stem": "The Corn Laws of Britain were repealed in",
+   "options": [
+    "1846",
+    "1815",
+    "1833",
+    "1867"
+   ],
+   "explanation": "They had kept grain prices high through duties on imports."
+  },
+  "hi": {
+   "stem": "ब्रिटेन के कॉर्न कानून कब रद्द किए गए?",
+   "options": [
+    "1846",
+    "1815",
+    "1833",
+    "1867"
+   ],
+   "explanation": "इनमें आयात शुल्क से अनाज के दाम ऊँचे रखे जाते थे।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਿਟੇਨ ਦੇ ਕੌਰਨ ਕਾਨੂੰਨ ਕਦੋਂ ਰੱਦ ਕੀਤੇ ਗਏ?",
+   "options": [
+    "1846",
+    "1815",
+    "1833",
+    "1867"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚ ਦਰਾਮਦ ਡਿਊਟੀ ਨਾਲ ਅਨਾਜ ਦੇ ਭਾਅ ਉੱਚੇ ਰੱਖੇ ਜਾਂਦੇ ਸਨ।"
+  }
+ },
+ "WHI-CP005-Q019": {
+  "en": {
+   "stem": "Which French engineer directed the building of the Suez Canal?",
+   "options": [
+    "Gustave Eiffel",
+    "Isambard Brunel",
+    "Louis Blériot",
+    "Ferdinand de Lesseps"
+   ],
+   "explanation": "His later attempt to build the Panama Canal failed."
+  },
+  "hi": {
+   "stem": "स्वेज नहर का निर्माण किस फ्रांसीसी के निर्देशन में हुआ?",
+   "options": [
+    "गुस्ताव एफिल",
+    "इसामबार्ड ब्रुनेल",
+    "लुई ब्लेरियो",
+    "फर्डिनेंड डी लेसेप्स"
+   ],
+   "explanation": "पनामा नहर बनाने का उनका बाद का प्रयास असफल रहा।"
+  },
+  "pa": {
+   "stem": "ਸੁਏਜ਼ ਨਹਿਰ ਦੀ ਉਸਾਰੀ ਕਿਸ ਫ਼ਰਾਂਸੀਸੀ ਦੀ ਅਗਵਾਈ ਵਿੱਚ ਹੋਈ?",
+   "options": [
+    "ਗੁਸਤਾਵ ਆਈਫ਼ਲ",
+    "ਇਸਾਮਬਾਰਡ ਬਰੁਨੇਲ",
+    "ਲੂਈ ਬਲੇਰੀਓ",
+    "ਫਰਡੀਨੈਂਡ ਦ ਲੈਸੇਪਸ"
+   ],
+   "explanation": "ਪਨਾਮਾ ਨਹਿਰ ਬਣਾਉਣ ਦੀ ਉਸ ਦੀ ਬਾਅਦ ਦੀ ਕੋਸ਼ਿਸ਼ ਅਸਫਲ ਰਹੀ।"
+  }
+ },
+ "WHI-CP005-Q020": {
+  "en": {
+   "stem": "The First International, a union of workers’ groups, was formed in 1864 at",
+   "options": [
+    "Paris",
+    "London",
+    "Moscow",
+    "Berlin"
+   ],
+   "explanation": "Karl Marx was one of its leading members."
+  },
+  "hi": {
+   "stem": "मजदूर संगठनों का संघ ‘प्रथम इंटरनेशनल’ 1864 में कहाँ बना?",
+   "options": [
+    "पेरिस",
+    "लंदन",
+    "मॉस्को",
+    "बर्लिन"
+   ],
+   "explanation": "कार्ल मार्क्स इसके प्रमुख सदस्यों में थे।"
+  },
+  "pa": {
+   "stem": "ਮਜ਼ਦੂਰ ਜਥੇਬੰਦੀਆਂ ਦਾ ਸੰਘ ‘ਪਹਿਲੀ ਇੰਟਰਨੈਸ਼ਨਲ’ 1864 ਵਿੱਚ ਕਿੱਥੇ ਬਣਿਆ?",
+   "options": [
+    "ਪੈਰਿਸ",
+    "ਲੰਡਨ",
+    "ਮਾਸਕੋ",
+    "ਬਰਲਿਨ"
+   ],
+   "explanation": "ਕਾਰਲ ਮਾਰਕਸ ਇਸ ਦੇ ਮੁੱਖ ਮੈਂਬਰਾਂ ਵਿੱਚੋਂ ਸੀ।"
+  }
+ },
+ "WHI-CP005-Q024": {
+  "en": {
+   "stem": "The first public steam railway, opened in 1825, ran between Stockton and",
+   "options": [
+    "Liverpool",
+    "Darlington",
+    "London",
+    "Manchester"
+   ],
+   "explanation": "George Stephenson built it."
+  },
+  "hi": {
+   "stem": "1825 में खुली पहली सार्वजनिक भाप रेल स्टॉकटन और किसके बीच चली?",
+   "options": [
+    "लिवरपूल",
+    "डार्लिंगटन",
+    "लंदन",
+    "मैनचेस्टर"
+   ],
+   "explanation": "इसे जॉर्ज स्टीफेंसन ने बनाया।"
+  },
+  "pa": {
+   "stem": "1825 ਵਿੱਚ ਖੁੱਲ੍ਹੀ ਪਹਿਲੀ ਜਨਤਕ ਭਾਫ਼ ਰੇਲ ਸਟੌਕਟਨ ਅਤੇ ਕਿਸ ਵਿਚਕਾਰ ਚੱਲੀ?",
+   "options": [
+    "ਲਿਵਰਪੂਲ",
+    "ਡਾਰਲਿੰਗਟਨ",
+    "ਲੰਡਨ",
+    "ਮੈਨਚੈਸਟਰ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਜਾਰਜ ਸਟੀਫਨਸਨ ਨੇ ਬਣਾਇਆ।"
+  }
+ },
+ "WHI-CP005-Q025": {
+  "en": {
+   "stem": "The process of making cheap steel in large amounts was developed in 1856 by",
+   "options": [
+    "Henry Bessemer",
+    "Andrew Carnegie",
+    "Abraham Darby",
+    "Henry Ford"
+   ],
+   "explanation": "Air was blown through molten iron to remove impurities."
+  },
+  "hi": {
+   "stem": "1856 में बड़ी मात्रा में सस्ता इस्पात बनाने की विधि किसने विकसित की?",
+   "options": [
+    "हेनरी बेसेमर",
+    "एंड्रयू कार्नेगी",
+    "अब्राहम डार्बी",
+    "हेनरी फोर्ड"
+   ],
+   "explanation": "अशुद्धियाँ हटाने के लिए पिघले लोहे में हवा प्रवाहित की जाती थी।"
+  },
+  "pa": {
+   "stem": "1856 ਵਿੱਚ ਵੱਡੀ ਮਾਤਰਾ ਵਿੱਚ ਸਸਤਾ ਸਟੀਲ ਬਣਾਉਣ ਦਾ ਤਰੀਕਾ ਕਿਸ ਨੇ ਲੱਭਿਆ?",
+   "options": [
+    "ਹੈਨਰੀ ਬੈਸੇਮਰ",
+    "ਐਂਡਰਿਊ ਕਾਰਨੇਗੀ",
+    "ਅਬਰਾਹਮ ਡਾਰਬੀ",
+    "ਹੈਨਰੀ ਫੋਰਡ"
+   ],
+   "explanation": "ਅਸ਼ੁੱਧੀਆਂ ਕੱਢਣ ਲਈ ਪਿਘਲੇ ਲੋਹੇ ਵਿੱਚੋਂ ਹਵਾ ਲੰਘਾਈ ਜਾਂਦੀ ਸੀ।"
+  }
+ },
+ "WHI-CP005-Q026": {
+  "en": {
+   "stem": "Who invented the telephone in 1876?",
+   "options": [
+    "Thomas Edison",
+    "Samuel Morse",
+    "Guglielmo Marconi",
+    "Alexander Graham Bell"
+   ],
+   "explanation": "Edison is known for the electric bulb and the phonograph."
+  },
+  "hi": {
+   "stem": "1876 में टेलीफोन का आविष्कार किसने किया?",
+   "options": [
+    "थॉमस एडिसन",
+    "सैमुअल मोर्स",
+    "गुग्लिएल्मो मार्कोनी",
+    "अलेक्जेंडर ग्राहम बेल"
+   ],
+   "explanation": "एडिसन बिजली के बल्ब और फोनोग्राफ के लिए प्रसिद्ध हैं।"
+  },
+  "pa": {
+   "stem": "1876 ਵਿੱਚ ਟੈਲੀਫ਼ੋਨ ਦੀ ਕਾਢ ਕਿਸ ਨੇ ਕੱਢੀ?",
+   "options": [
+    "ਥਾਮਸ ਐਡੀਸਨ",
+    "ਸੈਮੂਅਲ ਮੋਰਸ",
+    "ਗੁਗਲੀਏਲਮੋ ਮਾਰਕੋਨੀ",
+    "ਅਲੈਗਜ਼ੈਂਡਰ ਗ੍ਰਾਹਮ ਬੈੱਲ"
+   ],
+   "explanation": "ਐਡੀਸਨ ਬਿਜਲੀ ਦੇ ਬਲਬ ਅਤੇ ਫੋਨੋਗ੍ਰਾਫ਼ ਲਈ ਪ੍ਰਸਿੱਧ ਹੈ।"
+  }
+ },
+ "WHI-CP005-Q028": {
+  "en": {
+   "stem": "The Suez Canal, opened in 1869, connects the Mediterranean Sea with the",
+   "options": [
+    "Black Sea",
+    "Arabian Sea",
+    "Red Sea",
+    "Caspian Sea"
+   ],
+   "explanation": "It made the sea route between Europe and India much shorter."
+  },
+  "hi": {
+   "stem": "1869 में खुली स्वेज नहर भूमध्य सागर को किससे जोड़ती है?",
+   "options": [
+    "काला सागर",
+    "अरब सागर",
+    "लाल सागर",
+    "कैस्पियन सागर"
+   ],
+   "explanation": "इससे यूरोप और भारत का समुद्री मार्ग बहुत छोटा हो गया।"
+  },
+  "pa": {
+   "stem": "1869 ਵਿੱਚ ਖੁੱਲ੍ਹੀ ਸੁਏਜ਼ ਨਹਿਰ ਭੂ-ਮੱਧ ਸਾਗਰ ਨੂੰ ਕਿਸ ਨਾਲ ਜੋੜਦੀ ਹੈ?",
+   "options": [
+    "ਕਾਲਾ ਸਾਗਰ",
+    "ਅਰਬ ਸਾਗਰ",
+    "ਲਾਲ ਸਾਗਰ",
+    "ਕੈਸਪੀਅਨ ਸਾਗਰ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਯੂਰਪ ਅਤੇ ਭਾਰਤ ਦਾ ਸਮੁੰਦਰੀ ਰਸਤਾ ਬਹੁਤ ਛੋਟਾ ਹੋ ਗਿਆ।"
+  }
+ },
+ "WHI-CP005-Q029": {
+  "en": {
+   "stem": "The policy of leaving trade and industry free from State control is called",
+   "options": [
+    "mercantilism",
+    "socialism",
+    "protectionism",
+    "laissez-faire"
+   ],
+   "explanation": "Adam Smith is its best-known supporter."
+  },
+  "hi": {
+   "stem": "व्यापार और उद्योग को राज्य के नियंत्रण से मुक्त रखने की नीति क्या कहलाती है?",
+   "options": [
+    "वाणिज्यवाद",
+    "समाजवाद",
+    "संरक्षणवाद",
+    "लैसे-फेयर (अहस्तक्षेप)"
+   ],
+   "explanation": "एडम स्मिथ इसके सबसे प्रसिद्ध समर्थक हैं।"
+  },
+  "pa": {
+   "stem": "ਵਪਾਰ ਅਤੇ ਉਦਯੋਗ ਨੂੰ ਰਾਜ ਦੇ ਕੰਟਰੋਲ ਤੋਂ ਆਜ਼ਾਦ ਰੱਖਣ ਦੀ ਨੀਤੀ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਵਣਜਵਾਦ",
+    "ਸਮਾਜਵਾਦ",
+    "ਸੁਰੱਖਿਆਵਾਦ",
+    "ਲੈਸੇ-ਫੇਅਰ (ਦਖ਼ਲ ਨਾ ਦੇਣਾ)"
+   ],
+   "explanation": "ਐਡਮ ਸਮਿਥ ਇਸ ਦਾ ਸਭ ਤੋਂ ਪ੍ਰਸਿੱਧ ਹਮਾਇਤੀ ਹੈ।"
+  }
+ },
+ "WHI-CP005-Q030": {
+  "en": {
+   "stem": "Who made the first powered aeroplane flight in 1903?",
+   "options": [
+    "Wright brothers",
+    "Montgolfier brothers",
+    "Charles Lindbergh",
+    "Henry Ford"
+   ],
+   "explanation": "Orville and Wilbur Wright flew at Kitty Hawk, USA."
+  },
+  "hi": {
+   "stem": "1903 में इंजन वाले विमान की पहली उड़ान किसने भरी?",
+   "options": [
+    "राइट बंधु",
+    "मोंटगोल्फिए बंधु",
+    "चार्ल्स लिंडबर्ग",
+    "हेनरी फोर्ड"
+   ],
+   "explanation": "ऑरविल और विल्बर राइट ने अमेरिका के किटी हॉक में उड़ान भरी।"
+  },
+  "pa": {
+   "stem": "1903 ਵਿੱਚ ਇੰਜਣ ਵਾਲੇ ਜਹਾਜ਼ ਦੀ ਪਹਿਲੀ ਉਡਾਣ ਕਿਸ ਨੇ ਭਰੀ?",
+   "options": [
+    "ਰਾਈਟ ਭਰਾ",
+    "ਮੌਂਟਗੋਲਫ਼ੀਏ ਭਰਾ",
+    "ਚਾਰਲਸ ਲਿੰਡਬਰਗ",
+    "ਹੈਨਰੀ ਫੋਰਡ"
+   ],
+   "explanation": "ਓਰਵਿਲ ਅਤੇ ਵਿਲਬਰ ਰਾਈਟ ਨੇ ਅਮਰੀਕਾ ਦੇ ਕਿਟੀ ਹਾਕ ਵਿਖੇ ਉਡਾਣ ਭਰੀ।"
+  }
+ },
+ "WHI-CP005-Q031": {
+  "en": {
+   "stem": "Who wrote ‘On the Origin of Species’ in 1859?",
+   "options": [
+    "Gregor Mendel",
+    "Thomas Malthus",
+    "Charles Darwin",
+    "Alfred Wallace"
+   ],
+   "explanation": "It explained evolution by natural selection."
+  },
+  "hi": {
+   "stem": "1859 में ‘ऑन द ओरिजिन ऑफ स्पीशीज’ किसने लिखी?",
+   "options": [
+    "ग्रेगर मेंडल",
+    "थॉमस माल्थस",
+    "चार्ल्स डार्विन",
+    "अल्फ्रेड वॉलेस"
+   ],
+   "explanation": "इसमें प्राकृतिक चयन द्वारा विकास को समझाया गया।"
+  },
+  "pa": {
+   "stem": "1859 ਵਿੱਚ ‘ਔਨ ਦਿ ਔਰਿਜਿਨ ਆਫ਼ ਸਪੀਸ਼ੀਜ਼’ ਕਿਸ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਗ੍ਰੇਗਰ ਮੈਂਡਲ",
+    "ਥਾਮਸ ਮਾਲਥਸ",
+    "ਚਾਰਲਸ ਡਾਰਵਿਨ",
+    "ਐਲਫ੍ਰੈਡ ਵੈਲੇਸ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਕੁਦਰਤੀ ਚੋਣ ਰਾਹੀਂ ਵਿਕਾਸ ਨੂੰ ਸਮਝਾਇਆ ਗਿਆ।"
+  }
+ },
+ "WHI-CP005-Q036": {
+  "en": {
+   "stem": "The ‘Great Exhibition’ of 1851 was held in the Crystal Palace in",
+   "options": [
+    "Paris",
+    "London",
+    "Manchester",
+    "New York"
+   ],
+   "explanation": "It showed the industrial strength of Britain."
+  },
+  "hi": {
+   "stem": "1851 की ‘महान प्रदर्शनी’ क्रिस्टल पैलेस में किस शहर में लगी?",
+   "options": [
+    "पेरिस",
+    "लंदन",
+    "मैनचेस्टर",
+    "न्यूयॉर्क"
+   ],
+   "explanation": "इसमें ब्रिटेन की औद्योगिक शक्ति दिखाई गई।"
+  },
+  "pa": {
+   "stem": "1851 ਦੀ ‘ਮਹਾਨ ਨੁਮਾਇਸ਼’ ਕ੍ਰਿਸਟਲ ਪੈਲੇਸ ਵਿੱਚ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਲੱਗੀ?",
+   "options": [
+    "ਪੈਰਿਸ",
+    "ਲੰਡਨ",
+    "ਮੈਨਚੈਸਟਰ",
+    "ਨਿਊਯਾਰਕ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਬ੍ਰਿਟੇਨ ਦੀ ਉਦਯੋਗਕ ਤਾਕਤ ਵਿਖਾਈ ਗਈ।"
+  }
+ },
+ "WHI-CP005-Q038": {
+  "en": {
+   "stem": "Which car maker started the moving assembly line in 1913?",
+   "options": [
+    "Henry Ford",
+    "Karl Benz",
+    "Rudolf Diesel",
+    "Louis Renault"
+   ],
+   "explanation": "It made the Model T cheap enough for ordinary buyers."
+  },
+  "hi": {
+   "stem": "1913 में किस कार निर्माता ने चलती असेंबली लाइन शुरू की?",
+   "options": [
+    "हेनरी फोर्ड",
+    "कार्ल बेंज",
+    "रुडोल्फ डीजल",
+    "लुई रेनो"
+   ],
+   "explanation": "इससे ‘मॉडल टी’ कार आम खरीदारों के लिए सस्ती हो गई।"
+  },
+  "pa": {
+   "stem": "1913 ਵਿੱਚ ਕਿਸ ਕਾਰ ਨਿਰਮਾਤਾ ਨੇ ਚੱਲਦੀ ਅਸੈਂਬਲੀ ਲਾਈਨ ਸ਼ੁਰੂ ਕੀਤੀ?",
+   "options": [
+    "ਹੈਨਰੀ ਫੋਰਡ",
+    "ਕਾਰਲ ਬੈਂਜ਼",
+    "ਰੁਡੋਲਫ਼ ਡੀਜ਼ਲ",
+    "ਲੂਈ ਰੇਨੋ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ‘ਮਾਡਲ ਟੀ’ ਕਾਰ ਆਮ ਖ਼ਰੀਦਦਾਰਾਂ ਲਈ ਸਸਤੀ ਹੋ ਗਈ।"
+  }
+ },
+ "WHI-CP005-Q039": {
+  "en": {
+   "stem": "The Meiji Restoration of 1868 took place in",
+   "options": [
+    "China",
+    "Japan",
+    "Korea",
+    "Thailand"
+   ],
+   "explanation": "The emperor’s power was restored and industry grew fast."
+  },
+  "hi": {
+   "stem": "1868 की मेइजी पुनर्स्थापना किस देश में हुई?",
+   "options": [
+    "चीन",
+    "जापान",
+    "कोरिया",
+    "थाईलैंड"
+   ],
+   "explanation": "सम्राट की सत्ता बहाल हुई और उद्योग तेजी से बढ़े।"
+  },
+  "pa": {
+   "stem": "1868 ਦੀ ਮੇਈਜੀ ਬਹਾਲੀ ਕਿਸ ਦੇਸ਼ ਵਿੱਚ ਹੋਈ?",
+   "options": [
+    "ਚੀਨ",
+    "ਜਪਾਨ",
+    "ਕੋਰੀਆ",
+    "ਥਾਈਲੈਂਡ"
+   ],
+   "explanation": "ਬਾਦਸ਼ਾਹ ਦੀ ਸੱਤਾ ਬਹਾਲ ਹੋਈ ਅਤੇ ਉਦਯੋਗ ਤੇਜ਼ੀ ਨਾਲ ਵਧੇ।"
+  }
+ },
+ "WHI-CP005-Q040": {
+  "en": {
+   "stem": "The world’s first adhesive postage stamp, issued in 1840, was called the",
+   "options": [
+    "Penny Red",
+    "Blue Mauritius",
+    "Scinde Dawk",
+    "Penny Black"
+   ],
+   "explanation": "It carried the portrait of Queen Victoria."
+  },
+  "hi": {
+   "stem": "1840 में जारी विश्व का पहला चिपकने वाला डाक टिकट क्या कहलाता है?",
+   "options": [
+    "पेनी रेड",
+    "ब्लू मॉरीशस",
+    "सिंध डाक",
+    "पेनी ब्लैक"
+   ],
+   "explanation": "इस पर रानी विक्टोरिया का चित्र था।"
+  },
+  "pa": {
+   "stem": "1840 ਵਿੱਚ ਜਾਰੀ ਦੁਨੀਆ ਦੀ ਪਹਿਲੀ ਚਿਪਕਣ ਵਾਲੀ ਡਾਕ ਟਿਕਟ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਪੈਨੀ ਰੈੱਡ",
+    "ਬਲੂ ਮੌਰੀਸ਼ਸ",
+    "ਸਿੰਧ ਡਾਕ",
+    "ਪੈਨੀ ਬਲੈਕ"
+   ],
+   "explanation": "ਇਸ ਉੱਤੇ ਰਾਣੀ ਵਿਕਟੋਰੀਆ ਦੀ ਤਸਵੀਰ ਸੀ।"
+  }
+ },
+ "WHI-CP005-Q041": {
+  "en": {
+   "stem": "Which industry was the first to use machines on a large scale in Britain?",
+   "options": [
+    "Steel",
+    "Cotton textiles",
+    "Railways",
+    "Shipbuilding"
+   ],
+   "explanation": "Manchester became its main centre."
+  },
+  "hi": {
+   "stem": "ब्रिटेन में सबसे पहले किस उद्योग में बड़े पैमाने पर मशीनें लगीं?",
+   "options": [
+    "इस्पात",
+    "सूती वस्त्र",
+    "रेल",
+    "जहाज निर्माण"
+   ],
+   "explanation": "मैनचेस्टर इसका मुख्य केंद्र बना।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਿਟੇਨ ਵਿੱਚ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸ ਉਦਯੋਗ ਵਿੱਚ ਵੱਡੇ ਪੱਧਰ ਉੱਤੇ ਮਸ਼ੀਨਾਂ ਲੱਗੀਆਂ?",
+   "options": [
+    "ਸਟੀਲ",
+    "ਸੂਤੀ ਕੱਪੜਾ",
+    "ਰੇਲਵੇ",
+    "ਜਹਾਜ਼ ਨਿਰਮਾਣ"
+   ],
+   "explanation": "ਮੈਨਚੈਸਟਰ ਇਸ ਦਾ ਮੁੱਖ ਕੇਂਦਰ ਬਣਿਆ।"
+  }
+ },
+ "WHI-CP005-Q044": {
+  "en": {
+   "stem": "Who wrote ‘Das Kapital’?",
+   "options": [
+    "Karl Marx",
+    "Adam Smith",
+    "Vladimir Lenin",
+    "Robert Owen"
+   ],
+   "explanation": "The first volume came out in 1867."
+  },
+  "hi": {
+   "stem": "‘दास कैपिटल’ किसने लिखी?",
+   "options": [
+    "कार्ल मार्क्स",
+    "एडम स्मिथ",
+    "व्लादिमीर लेनिन",
+    "रॉबर्ट ओवेन"
+   ],
+   "explanation": "इसका पहला खंड 1867 में प्रकाशित हुआ।"
+  },
+  "pa": {
+   "stem": "‘ਦਾਸ ਕੈਪੀਟਲ’ ਕਿਸ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਕਾਰਲ ਮਾਰਕਸ",
+    "ਐਡਮ ਸਮਿਥ",
+    "ਵਲਾਦੀਮੀਰ ਲੈਨਿਨ",
+    "ਰਾਬਰਟ ਓਵਨ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਪਹਿਲਾ ਹਿੱਸਾ 1867 ਵਿੱਚ ਛਪਿਆ।"
+  }
+ },
+ "WHI-CP005-Q045": {
+  "en": {
+   "stem": "Which American naval officer forced Japan to open its ports in 1853–54?",
+   "options": [
+    "Theodore Roosevelt",
+    "Robert Fulton",
+    "James Cook",
+    "Matthew Perry"
+   ],
+   "explanation": "Japan had been closed to most foreigners for over 200 years."
+  },
+  "hi": {
+   "stem": "1853–54 में किस अमेरिकी नौसैनिक अधिकारी ने जापान को बंदरगाह खोलने पर विवश किया?",
+   "options": [
+    "थियोडोर रूजवेल्ट",
+    "रॉबर्ट फुल्टन",
+    "जेम्स कुक",
+    "मैथ्यू पेरी"
+   ],
+   "explanation": "जापान 200 से अधिक वर्षों तक अधिकतर विदेशियों के लिए बंद था।"
+  },
+  "pa": {
+   "stem": "1853–54 ਵਿੱਚ ਕਿਸ ਅਮਰੀਕੀ ਜਲ ਸੈਨਾ ਅਧਿਕਾਰੀ ਨੇ ਜਪਾਨ ਨੂੰ ਬੰਦਰਗਾਹਾਂ ਖੋਲ੍ਹਣ ਲਈ ਮਜਬੂਰ ਕੀਤਾ?",
+   "options": [
+    "ਥੀਓਡੋਰ ਰੂਜ਼ਵੈਲਟ",
+    "ਰਾਬਰਟ ਫੁਲਟਨ",
+    "ਜੇਮਜ਼ ਕੁੱਕ",
+    "ਮੈਥਿਊ ਪੈਰੀ"
+   ],
+   "explanation": "ਜਪਾਨ 200 ਤੋਂ ਵੱਧ ਸਾਲ ਬਹੁਤੇ ਵਿਦੇਸ਼ੀਆਂ ਲਈ ਬੰਦ ਰਿਹਾ ਸੀ।"
+  }
+ },
+ "WHI-CP005-Q046": {
+  "en": {
+   "stem": "Slavery was abolished in the British Empire by an Act of",
+   "options": [
+    "1807",
+    "1833",
+    "1865",
+    "1789"
+   ],
+   "explanation": "The slave trade had been banned earlier, in 1807."
+  },
+  "hi": {
+   "stem": "ब्रिटिश साम्राज्य में दास प्रथा किस वर्ष के अधिनियम से समाप्त हुई?",
+   "options": [
+    "1807",
+    "1833",
+    "1865",
+    "1789"
+   ],
+   "explanation": "दास व्यापार पर इससे पहले 1807 में रोक लगी थी।"
+  },
+  "pa": {
+   "stem": "ਬਰਤਾਨਵੀ ਸਾਮਰਾਜ ਵਿੱਚ ਗ਼ੁਲਾਮੀ ਕਿਸ ਸਾਲ ਦੇ ਐਕਟ ਨਾਲ ਖ਼ਤਮ ਹੋਈ?",
+   "options": [
+    "1807",
+    "1833",
+    "1865",
+    "1789"
+   ],
+   "explanation": "ਗ਼ੁਲਾਮਾਂ ਦੇ ਵਪਾਰ ਉੱਤੇ ਇਸ ਤੋਂ ਪਹਿਲਾਂ 1807 ਵਿੱਚ ਰੋਕ ਲੱਗੀ ਸੀ।"
+  }
+ },
+ "WHI-CP005-Q047": {
+  "en": {
+   "stem": "The first commercially successful steamboat, the ‘Clermont’ (1807), was built by",
+   "options": [
+    "James Watt",
+    "George Stephenson",
+    "Robert Fulton",
+    "Eli Whitney"
+   ],
+   "explanation": "It ran on the Hudson River in the USA."
+  },
+  "hi": {
+   "stem": "व्यापारिक रूप से सफल पहली भाप नौका ‘क्लेरमोंट’ (1807) किसने बनाई?",
+   "options": [
+    "जेम्स वॉट",
+    "जॉर्ज स्टीफेंसन",
+    "रॉबर्ट फुल्टन",
+    "एली व्हिटनी"
+   ],
+   "explanation": "यह अमेरिका की हडसन नदी पर चली।"
+  },
+  "pa": {
+   "stem": "ਵਪਾਰਕ ਤੌਰ ਉੱਤੇ ਸਫਲ ਪਹਿਲੀ ਭਾਫ਼ ਵਾਲੀ ਕਿਸ਼ਤੀ ‘ਕਲੇਰਮੌਂਟ’ (1807) ਕਿਸ ਨੇ ਬਣਾਈ?",
+   "options": [
+    "ਜੇਮਜ਼ ਵਾਟ",
+    "ਜਾਰਜ ਸਟੀਫਨਸਨ",
+    "ਰਾਬਰਟ ਫੁਲਟਨ",
+    "ਏਲੀ ਵਿਟਨੀ"
+   ],
+   "explanation": "ਇਹ ਅਮਰੀਕਾ ਦੇ ਹਡਸਨ ਦਰਿਆ ਉੱਤੇ ਚੱਲੀ।"
+  }
+ },
+ "WHI-CP005-Q050": {
+  "en": {
+   "stem": "Whose 1798 essay said that population grows faster than food supply?",
+   "options": [
+    "Adam Smith",
+    "David Ricardo",
+    "J. S. Mill",
+    "Thomas Malthus"
+   ],
+   "explanation": "He was an English clergyman and economist."
+  },
+  "hi": {
+   "stem": "1798 में किसके निबंध में कहा गया कि जनसंख्या खाद्य आपूर्ति से तेज बढ़ती है?",
+   "options": [
+    "एडम स्मिथ",
+    "डेविड रिकार्डो",
+    "जे. एस. मिल",
+    "थॉमस माल्थस"
+   ],
+   "explanation": "वे अंग्रेज पादरी और अर्थशास्त्री थे।"
+  },
+  "pa": {
+   "stem": "1798 ਵਿੱਚ ਕਿਸ ਦੇ ਲੇਖ ਵਿੱਚ ਕਿਹਾ ਗਿਆ ਕਿ ਅਬਾਦੀ ਅਨਾਜ ਨਾਲੋਂ ਤੇਜ਼ੀ ਨਾਲ ਵਧਦੀ ਹੈ?",
+   "options": [
+    "ਐਡਮ ਸਮਿਥ",
+    "ਡੇਵਿਡ ਰਿਕਾਰਡੋ",
+    "ਜੇ. ਐੱਸ. ਮਿੱਲ",
+    "ਥਾਮਸ ਮਾਲਥਸ"
+   ],
+   "explanation": "ਉਹ ਅੰਗਰੇਜ਼ ਪਾਦਰੀ ਅਤੇ ਅਰਥਸ਼ਾਸਤਰੀ ਸੀ।"
+  }
+ },
+ "WHI-CP005-Q053": {
+  "en": {
+   "stem": "Dynamite was invented by",
+   "options": [
+    "Albert Einstein",
+    "Michael Faraday",
+    "Louis Pasteur",
+    "Alfred Nobel"
+   ],
+   "explanation": "The Nobel Prizes were set up through his will."
+  },
+  "hi": {
+   "stem": "डायनामाइट का आविष्कार किसने किया?",
+   "options": [
+    "अल्बर्ट आइंस्टीन",
+    "माइकल फैराडे",
+    "लुई पाश्चर",
+    "अल्फ्रेड नोबेल"
+   ],
+   "explanation": "नोबेल पुरस्कार उनकी वसीयत से शुरू हुए।"
+  },
+  "pa": {
+   "stem": "ਡਾਇਨਾਮਾਈਟ ਦੀ ਕਾਢ ਕਿਸ ਨੇ ਕੱਢੀ?",
+   "options": [
+    "ਐਲਬਰਟ ਆਈਨਸਟਾਈਨ",
+    "ਮਾਈਕਲ ਫੈਰਾਡੇ",
+    "ਲੂਈ ਪਾਸਚਰ",
+    "ਐਲਫ੍ਰੈਡ ਨੋਬਲ"
+   ],
+   "explanation": "ਨੋਬਲ ਇਨਾਮ ਉਸ ਦੀ ਵਸੀਅਤ ਨਾਲ ਸ਼ੁਰੂ ਹੋਏ।"
+  }
+ },
+ "WHI-CP005-Q054": {
+  "en": {
+   "stem": "Which event of 1886 in Chicago is remembered on May Day?",
+   "options": [
+    "Boston Tea Party",
+    "Haymarket affair",
+    "Peterloo Massacre",
+    "Bloody Sunday"
+   ],
+   "explanation": "Workers were demanding an eight-hour working day."
+  },
+  "hi": {
+   "stem": "शिकागो की 1886 की किस घटना की याद में मई दिवस मनाते हैं?",
+   "options": [
+    "बोस्टन टी पार्टी",
+    "हेमार्केट कांड",
+    "पीटरलू हत्याकांड",
+    "खूनी रविवार"
+   ],
+   "explanation": "मजदूर आठ घंटे के कार्यदिवस की माँग कर रहे थे।"
+  },
+  "pa": {
+   "stem": "ਸ਼ਿਕਾਗੋ ਦੀ 1886 ਦੀ ਕਿਸ ਘਟਨਾ ਦੀ ਯਾਦ ਵਿੱਚ ਮਈ ਦਿਵਸ ਮਨਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਬੋਸਟਨ ਟੀ ਪਾਰਟੀ",
+    "ਹੇਮਾਰਕੀਟ ਕਾਂਡ",
+    "ਪੀਟਰਲੂ ਕਤਲੇਆਮ",
+    "ਖ਼ੂਨੀ ਐਤਵਾਰ"
+   ],
+   "explanation": "ਮਜ਼ਦੂਰ ਅੱਠ ਘੰਟੇ ਦੀ ਦਿਹਾੜੀ ਦੀ ਮੰਗ ਕਰ ਰਹੇ ਸਨ।"
+  }
+ },
+ "WHI-CP005-Q055": {
+  "en": {
+   "stem": "Who developed the electric telegraph code of dots and dashes?",
+   "options": [
+    "Samuel Morse",
+    "Alexander Graham Bell",
+    "Guglielmo Marconi",
+    "Michael Faraday"
+   ],
+   "explanation": "He sent a famous message from Washington to Baltimore in 1844."
+  },
+  "hi": {
+   "stem": "बिंदु और डैश वाला तार-संकेत (टेलीग्राफ कोड) किसने बनाया?",
+   "options": [
+    "सैमुअल मोर्स",
+    "अलेक्जेंडर ग्राहम बेल",
+    "गुग्लिएल्मो मार्कोनी",
+    "माइकल फैराडे"
+   ],
+   "explanation": "उन्होंने 1844 में वॉशिंगटन से बाल्टीमोर प्रसिद्ध संदेश भेजा।"
+  },
+  "pa": {
+   "stem": "ਬਿੰਦੀਆਂ ਅਤੇ ਡੈਸ਼ਾਂ ਵਾਲਾ ਤਾਰ-ਸੰਕੇਤ (ਟੈਲੀਗ੍ਰਾਫ਼ ਕੋਡ) ਕਿਸ ਨੇ ਬਣਾਇਆ?",
+   "options": [
+    "ਸੈਮੂਅਲ ਮੋਰਸ",
+    "ਅਲੈਗਜ਼ੈਂਡਰ ਗ੍ਰਾਹਮ ਬੈੱਲ",
+    "ਗੁਗਲੀਏਲਮੋ ਮਾਰਕੋਨੀ",
+    "ਮਾਈਕਲ ਫੈਰਾਡੇ"
+   ],
+   "explanation": "ਉਸ ਨੇ 1844 ਵਿੱਚ ਵਾਸ਼ਿੰਗਟਨ ਤੋਂ ਬਾਲਟੀਮੋਰ ਪ੍ਰਸਿੱਧ ਸੁਨੇਹਾ ਭੇਜਿਆ।"
+  }
+ },
+ "WHI-CP005-Q056": {
+  "en": {
+   "stem": "The Great Reform Act of 1832 changed the system of",
+   "options": [
+    "factory hours",
+    "schools",
+    "elections to Parliament",
+    "postal charges"
+   ],
+   "explanation": "It gave seats to new industrial towns such as Manchester."
+  },
+  "hi": {
+   "stem": "1832 के महान सुधार अधिनियम ने किसकी व्यवस्था बदली?",
+   "options": [
+    "कारखाने के घंटे",
+    "विद्यालय",
+    "संसद के चुनाव",
+    "डाक शुल्क"
+   ],
+   "explanation": "इससे मैनचेस्टर जैसे नए औद्योगिक नगरों को सीटें मिलीं।"
+  },
+  "pa": {
+   "stem": "1832 ਦੇ ਮਹਾਨ ਸੁਧਾਰ ਐਕਟ ਨੇ ਕਿਸ ਦਾ ਪ੍ਰਬੰਧ ਬਦਲਿਆ?",
+   "options": [
+    "ਕਾਰਖਾਨੇ ਦੇ ਘੰਟੇ",
+    "ਸਕੂਲ",
+    "ਸੰਸਦ ਦੀਆਂ ਚੋਣਾਂ",
+    "ਡਾਕ ਖ਼ਰਚ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਮੈਨਚੈਸਟਰ ਵਰਗੇ ਨਵੇਂ ਉਦਯੋਗਕ ਸ਼ਹਿਰਾਂ ਨੂੰ ਸੀਟਾਂ ਮਿਲੀਆਂ।"
+  }
+ },
+ "WHI-CP005-Q057": {
+  "en": {
+   "stem": "Which crop’s failure led to the great Irish famine of 1845–49?",
+   "options": [
+    "Wheat",
+    "Rice",
+    "Maize",
+    "Potato"
+   ],
+   "explanation": "A plant disease destroyed the crop and over a million people died."
+  },
+  "hi": {
+   "stem": "1845–49 का महान आयरिश अकाल किस फसल के नष्ट होने से पड़ा?",
+   "options": [
+    "गेहूँ",
+    "चावल",
+    "मक्का",
+    "आलू"
+   ],
+   "explanation": "पौधे के रोग ने फसल नष्ट की और दस लाख से अधिक लोग मारे गए।"
+  },
+  "pa": {
+   "stem": "1845–49 ਦਾ ਵੱਡਾ ਆਇਰਿਸ਼ ਕਾਲ ਕਿਸ ਫ਼ਸਲ ਦੇ ਤਬਾਹ ਹੋਣ ਨਾਲ ਪਿਆ?",
+   "options": [
+    "ਕਣਕ",
+    "ਚੌਲ",
+    "ਮੱਕੀ",
+    "ਆਲੂ"
+   ],
+   "explanation": "ਪੌਦੇ ਦੀ ਬਿਮਾਰੀ ਨੇ ਫ਼ਸਲ ਤਬਾਹ ਕੀਤੀ ਅਤੇ ਦਸ ਲੱਖ ਤੋਂ ਵੱਧ ਲੋਕ ਮਾਰੇ ਗਏ।"
+  }
+ },
+ "WHI-CP005-Q058": {
+  "en": {
+   "stem": "The Fabian Society, founded in 1884, wanted to bring socialism through",
+   "options": [
+    "armed revolt",
+    "gradual reform",
+    "machine-breaking",
+    "foreign war"
+   ],
+   "explanation": "George Bernard Shaw was one of its members."
+  },
+  "hi": {
+   "stem": "1884 में बनी फेबियन सोसाइटी समाजवाद कैसे लाना चाहती थी?",
+   "options": [
+    "सशस्त्र विद्रोह से",
+    "धीरे-धीरे सुधार से",
+    "मशीनें तोड़कर",
+    "विदेशी युद्ध से"
+   ],
+   "explanation": "जॉर्ज बर्नार्ड शॉ इसके सदस्यों में थे।"
+  },
+  "pa": {
+   "stem": "1884 ਵਿੱਚ ਬਣੀ ਫੇਬੀਅਨ ਸੁਸਾਇਟੀ ਸਮਾਜਵਾਦ ਕਿਵੇਂ ਲਿਆਉਣਾ ਚਾਹੁੰਦੀ ਸੀ?",
+   "options": [
+    "ਹਥਿਆਰਬੰਦ ਬਗ਼ਾਵਤ ਨਾਲ",
+    "ਹੌਲੀ-ਹੌਲੀ ਸੁਧਾਰ ਨਾਲ",
+    "ਮਸ਼ੀਨਾਂ ਤੋੜ ਕੇ",
+    "ਵਿਦੇਸ਼ੀ ਜੰਗ ਨਾਲ"
+   ],
+   "explanation": "ਜਾਰਜ ਬਰਨਾਰਡ ਸ਼ਾਅ ਇਸ ਦੇ ਮੈਂਬਰਾਂ ਵਿੱਚੋਂ ਸੀ।"
+  }
+ },
+ "WHI-CP005-Q059": {
+  "en": {
+   "stem": "The Panama Canal, opened in 1914, joins the Atlantic Ocean with the",
+   "options": [
+    "Pacific Ocean",
+    "Indian Ocean",
+    "Arctic Ocean",
+    "Southern Ocean"
+   ],
+   "explanation": "It was completed by the USA."
+  },
+  "hi": {
+   "stem": "1914 में खुली पनामा नहर अटलांटिक महासागर को किससे जोड़ती है?",
+   "options": [
+    "प्रशांत महासागर",
+    "हिंद महासागर",
+    "आर्कटिक महासागर",
+    "दक्षिणी महासागर"
+   ],
+   "explanation": "इसे अमेरिका ने पूरा किया।"
+  },
+  "pa": {
+   "stem": "1914 ਵਿੱਚ ਖੁੱਲ੍ਹੀ ਪਨਾਮਾ ਨਹਿਰ ਐਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਨੂੰ ਕਿਸ ਨਾਲ ਜੋੜਦੀ ਹੈ?",
+   "options": [
+    "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ",
+    "ਹਿੰਦ ਮਹਾਂਸਾਗਰ",
+    "ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ",
+    "ਦੱਖਣੀ ਮਹਾਂਸਾਗਰ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਅਮਰੀਕਾ ਨੇ ਪੂਰਾ ਕੀਤਾ।"
+  }
+ },
+ "WHI-CP005-Q060": {
+  "en": {
+   "stem": "Taking over open village fields and fencing them into large farms in Britain was called",
+   "options": [
+    "crop rotation",
+    "serfdom",
+    "enclosure",
+    "collectivisation"
+   ],
+   "explanation": "Many landless villagers then moved to the towns."
+  },
+  "hi": {
+   "stem": "ब्रिटेन में गाँव के खुले खेतों को घेरकर बड़े खेत बनाना क्या कहलाता था?",
+   "options": [
+    "फसल चक्र",
+    "कृषिदासता",
+    "बाड़ाबंदी",
+    "सामूहिकीकरण"
+   ],
+   "explanation": "इससे कई भूमिहीन ग्रामीण नगरों में चले गए।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਿਟੇਨ ਵਿੱਚ ਪਿੰਡ ਦੇ ਖੁੱਲ੍ਹੇ ਖੇਤਾਂ ਨੂੰ ਵਾੜ ਕਰ ਕੇ ਵੱਡੇ ਫ਼ਾਰਮ ਬਣਾਉਣਾ ਕੀ ਕਹਾਉਂਦਾ ਸੀ?",
+   "options": [
+    "ਫ਼ਸਲੀ ਚੱਕਰ",
+    "ਖੇਤ-ਗ਼ੁਲਾਮੀ",
+    "ਵਾੜਾਬੰਦੀ",
+    "ਸਮੂਹਕੀਕਰਨ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਕਈ ਬੇਜ਼ਮੀਨੇ ਪੇਂਡੂ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਚਲੇ ਗਏ।"
+  }
+ }
+}

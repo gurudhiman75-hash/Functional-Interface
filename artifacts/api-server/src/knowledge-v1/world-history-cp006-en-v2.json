@@ -1,0 +1,2102 @@
+[
+  {
+    "questionId": "WHI-CP006-Q001",
+    "englishQuestionId": "WHI-CP006-Q001",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who founded the secret society ‘Young Italy’ in 1831?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Giuseppe Mazzini"
+      },
+      {
+        "key": "B",
+        "text": "Count Cavour"
+      },
+      {
+        "key": "C",
+        "text": "Giuseppe Garibaldi"
+      },
+      {
+        "key": "D",
+        "text": "Victor Emmanuel II"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Mazzini wanted a united and republican Italy.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F001"
+  },
+  {
+    "questionId": "WHI-CP006-Q002",
+    "englishQuestionId": "WHI-CP006-Q002",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The policy of ‘Blood and Iron’ is linked with the unification of",
+    "options": [
+      {
+        "key": "A",
+        "text": "Italy"
+      },
+      {
+        "key": "B",
+        "text": "Greece"
+      },
+      {
+        "key": "C",
+        "text": "Germany"
+      },
+      {
+        "key": "D",
+        "text": "Belgium"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Bismarck believed that war, not speeches, would unite Germany.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F002"
+  },
+  {
+    "questionId": "WHI-CP006-Q003",
+    "englishQuestionId": "WHI-CP006-Q003",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who became the first king of united Italy in 1861?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Napoleon III"
+      },
+      {
+        "key": "B",
+        "text": "Victor Emmanuel II"
+      },
+      {
+        "key": "C",
+        "text": "Francis Joseph I"
+      },
+      {
+        "key": "D",
+        "text": "Charles Albert"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "He was the king of Sardinia-Piedmont before that.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F003"
+  },
+  {
+    "questionId": "WHI-CP006-Q004",
+    "englishQuestionId": "WHI-CP006-Q004",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who was the first emperor (Kaiser) of united Germany?",
+    "options": [
+      {
+        "key": "A",
+        "text": "William II"
+      },
+      {
+        "key": "B",
+        "text": "Frederick William IV"
+      },
+      {
+        "key": "C",
+        "text": "Otto von Bismarck"
+      },
+      {
+        "key": "D",
+        "text": "William I"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "He was the king of Prussia. Bismarck became his chancellor.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F004"
+  },
+  {
+    "questionId": "WHI-CP006-Q005",
+    "englishQuestionId": "WHI-CP006-Q005",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Garibaldi’s volunteers were popularly called the",
+    "options": [
+      {
+        "key": "A",
+        "text": "Black Shirts"
+      },
+      {
+        "key": "B",
+        "text": "Brown Shirts"
+      },
+      {
+        "key": "C",
+        "text": "Blue Shirts"
+      },
+      {
+        "key": "D",
+        "text": "Red Shirts"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Black Shirts were Mussolini’s men and Brown Shirts were Hitler’s.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F005"
+  },
+  {
+    "questionId": "WHI-CP006-Q006",
+    "englishQuestionId": "WHI-CP006-Q006",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Kingdom of Italy was proclaimed in",
+    "options": [
+      {
+        "key": "A",
+        "text": "1848"
+      },
+      {
+        "key": "B",
+        "text": "1861"
+      },
+      {
+        "key": "C",
+        "text": "1866"
+      },
+      {
+        "key": "D",
+        "text": "1871"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Venetia joined in 1866 and Rome in 1870.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F006"
+  },
+  {
+    "questionId": "WHI-CP006-Q007",
+    "englishQuestionId": "WHI-CP006-Q007",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The unification of Germany was completed in",
+    "options": [
+      {
+        "key": "A",
+        "text": "1848"
+      },
+      {
+        "key": "B",
+        "text": "1861"
+      },
+      {
+        "key": "C",
+        "text": "1871"
+      },
+      {
+        "key": "D",
+        "text": "1890"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "The German Empire was proclaimed on 18 January, during the war with France.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F007"
+  },
+  {
+    "questionId": "WHI-CP006-Q008",
+    "englishQuestionId": "WHI-CP006-Q008",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who is known as the ‘Iron Chancellor’?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Otto von Bismarck"
+      },
+      {
+        "key": "B",
+        "text": "Klemens von Metternich"
+      },
+      {
+        "key": "C",
+        "text": "Count Cavour"
+      },
+      {
+        "key": "D",
+        "text": "Adolf Hitler"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "He was the first chancellor of the German Empire.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F008"
+  },
+  {
+    "questionId": "WHI-CP006-Q009",
+    "englishQuestionId": "WHI-CP006-Q009",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which city joined Italy last, in 1870, and became its capital?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Venice"
+      },
+      {
+        "key": "B",
+        "text": "Rome"
+      },
+      {
+        "key": "C",
+        "text": "Naples"
+      },
+      {
+        "key": "D",
+        "text": "Milan"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "French troops left Rome to fight Prussia, and Italy took the city.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F009"
+  },
+  {
+    "questionId": "WHI-CP006-Q010",
+    "englishQuestionId": "WHI-CP006-Q010",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The American Civil War was fought during",
+    "options": [
+      {
+        "key": "A",
+        "text": "1775–1783"
+      },
+      {
+        "key": "B",
+        "text": "1812–1815"
+      },
+      {
+        "key": "C",
+        "text": "1914–1918"
+      },
+      {
+        "key": "D",
+        "text": "1861–1865"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "The northern and southern States fought mainly over slavery.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F010"
+  },
+  {
+    "questionId": "WHI-CP006-Q011",
+    "englishQuestionId": "WHI-CP006-Q011",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who was the President of the USA during the American Civil War?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Abraham Lincoln"
+      },
+      {
+        "key": "B",
+        "text": "George Washington"
+      },
+      {
+        "key": "C",
+        "text": "Thomas Jefferson"
+      },
+      {
+        "key": "D",
+        "text": "Woodrow Wilson"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "He was the 16th President and kept the Union together.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F011"
+  },
+  {
+    "questionId": "WHI-CP006-Q012",
+    "englishQuestionId": "WHI-CP006-Q012",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who assassinated Abraham Lincoln in 1865?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lee Harvey Oswald"
+      },
+      {
+        "key": "B",
+        "text": "Gavrilo Princip"
+      },
+      {
+        "key": "C",
+        "text": "John Wilkes Booth"
+      },
+      {
+        "key": "D",
+        "text": "Robert E. Lee"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Booth was an actor. He shot Lincoln in a theatre in Washington.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F012"
+  },
+  {
+    "questionId": "WHI-CP006-Q013",
+    "englishQuestionId": "WHI-CP006-Q013",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Lincoln described democracy as ‘government of the people, by the people, for the people’ in his",
+    "options": [
+      {
+        "key": "A",
+        "text": "first inaugural speech"
+      },
+      {
+        "key": "B",
+        "text": "farewell speech"
+      },
+      {
+        "key": "C",
+        "text": "Gettysburg Address"
+      },
+      {
+        "key": "D",
+        "text": "Nobel lecture"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "He gave this short speech in November 1863.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F013"
+  },
+  {
+    "questionId": "WHI-CP006-Q014",
+    "englishQuestionId": "WHI-CP006-Q014",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘Marianne’ is a female figure that stands for the nation of",
+    "options": [
+      {
+        "key": "A",
+        "text": "France"
+      },
+      {
+        "key": "B",
+        "text": "Germany"
+      },
+      {
+        "key": "C",
+        "text": "Italy"
+      },
+      {
+        "key": "D",
+        "text": "Britain"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "She appears on French coins and stamps.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F014"
+  },
+  {
+    "questionId": "WHI-CP006-Q015",
+    "englishQuestionId": "WHI-CP006-Q015",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘Germania’, a symbol of the German nation, wears a crown of",
+    "options": [
+      {
+        "key": "A",
+        "text": "olive leaves"
+      },
+      {
+        "key": "B",
+        "text": "roses"
+      },
+      {
+        "key": "C",
+        "text": "gold stars"
+      },
+      {
+        "key": "D",
+        "text": "oak leaves"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "In German tradition the oak stands for heroism.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F015"
+  },
+  {
+    "questionId": "WHI-CP006-Q016",
+    "englishQuestionId": "WHI-CP006-Q016",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Florence Nightingale, the ‘Lady with the Lamp’, became famous during the",
+    "options": [
+      {
+        "key": "A",
+        "text": "First World War"
+      },
+      {
+        "key": "B",
+        "text": "Crimean War"
+      },
+      {
+        "key": "C",
+        "text": "Boer War"
+      },
+      {
+        "key": "D",
+        "text": "Napoleonic Wars"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "She cared for wounded British soldiers in the 1850s.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F016"
+  },
+  {
+    "questionId": "WHI-CP006-Q017",
+    "englishQuestionId": "WHI-CP006-Q017",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "From which empire did Greece win its independence in the 1820s?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ottoman Empire"
+      },
+      {
+        "key": "B",
+        "text": "Russian Empire"
+      },
+      {
+        "key": "C",
+        "text": "Austrian Empire"
+      },
+      {
+        "key": "D",
+        "text": "British Empire"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "The struggle began in 1821.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F017"
+  },
+  {
+    "questionId": "WHI-CP006-Q018",
+    "englishQuestionId": "WHI-CP006-Q018",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which country was called the ‘Sick Man of Europe’ in the 19th century?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Russia"
+      },
+      {
+        "key": "B",
+        "text": "Spain"
+      },
+      {
+        "key": "C",
+        "text": "Ottoman Turkey"
+      },
+      {
+        "key": "D",
+        "text": "Austria"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Its empire in the Balkans was slowly breaking up.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F018"
+  },
+  {
+    "questionId": "WHI-CP006-Q019",
+    "englishQuestionId": "WHI-CP006-Q019",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Cavour, who used diplomacy to unite Italy, was the prime minister of",
+    "options": [
+      {
+        "key": "A",
+        "text": "the Papal States"
+      },
+      {
+        "key": "B",
+        "text": "Sardinia-Piedmont"
+      },
+      {
+        "key": "C",
+        "text": "Naples"
+      },
+      {
+        "key": "D",
+        "text": "Venetia"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "He won the support of France against Austria.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F019"
+  },
+  {
+    "questionId": "WHI-CP006-Q020",
+    "englishQuestionId": "WHI-CP006-Q020",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The ‘Zollverein’ formed by German states in 1834 was a",
+    "options": [
+      {
+        "key": "A",
+        "text": "military alliance"
+      },
+      {
+        "key": "B",
+        "text": "secret society"
+      },
+      {
+        "key": "C",
+        "text": "religious league"
+      },
+      {
+        "key": "D",
+        "text": "customs union"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "It was led by Prussia and removed tariff barriers between the states.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F020"
+  },
+  {
+    "questionId": "WHI-CP006-Q021",
+    "englishQuestionId": "WHI-CP006-Q021",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The elected German parliament of 1848 met at St Paul’s Church in which city?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Berlin"
+      },
+      {
+        "key": "B",
+        "text": "Vienna"
+      },
+      {
+        "key": "C",
+        "text": "Munich"
+      },
+      {
+        "key": "D",
+        "text": "Frankfurt"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "It drafted a constitution for a united Germany.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F021"
+  },
+  {
+    "questionId": "WHI-CP006-Q022",
+    "englishQuestionId": "WHI-CP006-Q022",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which king refused the German crown offered by the Frankfurt Parliament in 1849?",
+    "options": [
+      {
+        "key": "A",
+        "text": "William I"
+      },
+      {
+        "key": "B",
+        "text": "Frederick William IV"
+      },
+      {
+        "key": "C",
+        "text": "Francis Joseph I"
+      },
+      {
+        "key": "D",
+        "text": "Louis Philippe"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The Prussian king did not want a crown given by an elected assembly.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F022"
+  },
+  {
+    "questionId": "WHI-CP006-Q023",
+    "englishQuestionId": "WHI-CP006-Q023",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Against which country did Prussia fight first, in 1864, on the way to German unification?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Austria"
+      },
+      {
+        "key": "B",
+        "text": "France"
+      },
+      {
+        "key": "C",
+        "text": "Denmark"
+      },
+      {
+        "key": "D",
+        "text": "Russia"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "The wars with Austria (1866) and France (1870–71) followed.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F023"
+  },
+  {
+    "questionId": "WHI-CP006-Q024",
+    "englishQuestionId": "WHI-CP006-Q024",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "In the Battle of Sadowa (1866), Prussia defeated",
+    "options": [
+      {
+        "key": "A",
+        "text": "Austria"
+      },
+      {
+        "key": "B",
+        "text": "France"
+      },
+      {
+        "key": "C",
+        "text": "Denmark"
+      },
+      {
+        "key": "D",
+        "text": "Russia"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "After this defeat Austria was left out of German affairs.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F024"
+  },
+  {
+    "questionId": "WHI-CP006-Q025",
+    "englishQuestionId": "WHI-CP006-Q025",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which French emperor was captured by Prussia at the Battle of Sedan in 1870?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Napoleon Bonaparte"
+      },
+      {
+        "key": "B",
+        "text": "Napoleon III"
+      },
+      {
+        "key": "C",
+        "text": "Louis XVIII"
+      },
+      {
+        "key": "D",
+        "text": "Charles X"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The Second French Empire ended soon after.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F025"
+  },
+  {
+    "questionId": "WHI-CP006-Q026",
+    "englishQuestionId": "WHI-CP006-Q026",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Bismarck’s edited ‘Ems telegram’ helped start the war between Prussia and",
+    "options": [
+      {
+        "key": "A",
+        "text": "Austria"
+      },
+      {
+        "key": "B",
+        "text": "Denmark"
+      },
+      {
+        "key": "C",
+        "text": "Britain"
+      },
+      {
+        "key": "D",
+        "text": "France"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "The shortened message angered French opinion in July 1870.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F026"
+  },
+  {
+    "questionId": "WHI-CP006-Q027",
+    "englishQuestionId": "WHI-CP006-Q027",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Where was the German Empire proclaimed in January 1871?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Hall of Mirrors, Versailles"
+      },
+      {
+        "key": "B",
+        "text": "Reichstag, Berlin"
+      },
+      {
+        "key": "C",
+        "text": "St Paul’s Church, Frankfurt"
+      },
+      {
+        "key": "D",
+        "text": "Vienna Palace"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "The Treaty of Versailles was signed in the same hall in 1919.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F027"
+  },
+  {
+    "questionId": "WHI-CP006-Q028",
+    "englishQuestionId": "WHI-CP006-Q028",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which region did France lose to Germany in 1871?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Brittany"
+      },
+      {
+        "key": "B",
+        "text": "Normandy"
+      },
+      {
+        "key": "C",
+        "text": "Alsace-Lorraine"
+      },
+      {
+        "key": "D",
+        "text": "Savoy"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "France got it back after the First World War.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F028"
+  },
+  {
+    "questionId": "WHI-CP006-Q029",
+    "englishQuestionId": "WHI-CP006-Q029",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which country lost the Crimean War of 1853–56?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Britain"
+      },
+      {
+        "key": "B",
+        "text": "France"
+      },
+      {
+        "key": "C",
+        "text": "Russia"
+      },
+      {
+        "key": "D",
+        "text": "Turkey"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "The war ended with the Treaty of Paris in 1856.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F029"
+  },
+  {
+    "questionId": "WHI-CP006-Q030",
+    "englishQuestionId": "WHI-CP006-Q030",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Garibaldi’s ‘Expedition of the Thousand’ in 1860 first landed in",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sicily"
+      },
+      {
+        "key": "B",
+        "text": "Corsica"
+      },
+      {
+        "key": "C",
+        "text": "Venice"
+      },
+      {
+        "key": "D",
+        "text": "Malta"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "It overthrew Bourbon rule in Sicily and Naples.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F030"
+  },
+  {
+    "questionId": "WHI-CP006-Q031",
+    "englishQuestionId": "WHI-CP006-Q031",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Italy got Venetia in 1866 after siding with which power against Austria?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Russia"
+      },
+      {
+        "key": "B",
+        "text": "Britain"
+      },
+      {
+        "key": "C",
+        "text": "Turkey"
+      },
+      {
+        "key": "D",
+        "text": "Prussia"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Austria lost the war of 1866 in seven weeks.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F031"
+  },
+  {
+    "questionId": "WHI-CP006-Q032",
+    "englishQuestionId": "WHI-CP006-Q032",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who said, ‘When France sneezes, the rest of Europe catches cold’?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bismarck"
+      },
+      {
+        "key": "B",
+        "text": "Metternich"
+      },
+      {
+        "key": "C",
+        "text": "Mazzini"
+      },
+      {
+        "key": "D",
+        "text": "Talleyrand"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The Austrian chancellor meant that French revolutions spread across Europe.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F032"
+  },
+  {
+    "questionId": "WHI-CP006-Q033",
+    "englishQuestionId": "WHI-CP006-Q033",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The July Revolution of 1830 in France brought which king to the throne?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Louis Philippe"
+      },
+      {
+        "key": "B",
+        "text": "Louis XVI"
+      },
+      {
+        "key": "C",
+        "text": "Charles X"
+      },
+      {
+        "key": "D",
+        "text": "Napoleon III"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "It removed the Bourbon king Charles X.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F033"
+  },
+  {
+    "questionId": "WHI-CP006-Q034",
+    "englishQuestionId": "WHI-CP006-Q034",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "From which country did Belgium break away in 1830?",
+    "options": [
+      {
+        "key": "A",
+        "text": "France"
+      },
+      {
+        "key": "B",
+        "text": "Germany"
+      },
+      {
+        "key": "C",
+        "text": "Netherlands"
+      },
+      {
+        "key": "D",
+        "text": "Austria"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "The two had been joined by the Congress of Vienna in 1815.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F034"
+  },
+  {
+    "questionId": "WHI-CP006-Q035",
+    "englishQuestionId": "WHI-CP006-Q035",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The February Revolution of 1848 set up which government in France?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Third Republic"
+      },
+      {
+        "key": "B",
+        "text": "Second Republic"
+      },
+      {
+        "key": "C",
+        "text": "Directory"
+      },
+      {
+        "key": "D",
+        "text": "Consulate"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "It gave voting rights to all adult men.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F035"
+  },
+  {
+    "questionId": "WHI-CP006-Q036",
+    "englishQuestionId": "WHI-CP006-Q036",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Lincoln’s Emancipation Proclamation of 1863 freed the slaves in",
+    "options": [
+      {
+        "key": "A",
+        "text": "all States of the USA"
+      },
+      {
+        "key": "B",
+        "text": "the British Empire"
+      },
+      {
+        "key": "C",
+        "text": "Haiti"
+      },
+      {
+        "key": "D",
+        "text": "the rebel southern States"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Slavery ended everywhere in the USA only in 1865.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F036"
+  },
+  {
+    "questionId": "WHI-CP006-Q037",
+    "englishQuestionId": "WHI-CP006-Q037",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which amendment to the US Constitution abolished slavery?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1st"
+      },
+      {
+        "key": "B",
+        "text": "10th"
+      },
+      {
+        "key": "C",
+        "text": "19th"
+      },
+      {
+        "key": "D",
+        "text": "13th"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "It was ratified in December 1865.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F037"
+  },
+  {
+    "questionId": "WHI-CP006-Q038",
+    "englishQuestionId": "WHI-CP006-Q038",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who wrote ‘Uncle Tom’s Cabin’, the novel against slavery?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mark Twain"
+      },
+      {
+        "key": "B",
+        "text": "Harriet Beecher Stowe"
+      },
+      {
+        "key": "C",
+        "text": "Charles Dickens"
+      },
+      {
+        "key": "D",
+        "text": "Walt Whitman"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "It came out in 1852 and stirred feeling against slavery in the North.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F038"
+  },
+  {
+    "questionId": "WHI-CP006-Q039",
+    "englishQuestionId": "WHI-CP006-Q039",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which general surrendered for the South at the end of the American Civil War?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ulysses S. Grant"
+      },
+      {
+        "key": "B",
+        "text": "George Washington"
+      },
+      {
+        "key": "C",
+        "text": "Robert E. Lee"
+      },
+      {
+        "key": "D",
+        "text": "William Sherman"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Lee surrendered to Grant at Appomattox in April 1865.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F039"
+  },
+  {
+    "questionId": "WHI-CP006-Q040",
+    "englishQuestionId": "WHI-CP006-Q040",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which battle of July 1863 is seen as the turning point of the American Civil War?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gettysburg"
+      },
+      {
+        "key": "B",
+        "text": "Saratoga"
+      },
+      {
+        "key": "C",
+        "text": "Yorktown"
+      },
+      {
+        "key": "D",
+        "text": "Bunker Hill"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "The southern army’s advance into the North was stopped there.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F040"
+  },
+  {
+    "questionId": "WHI-CP006-Q041",
+    "englishQuestionId": "WHI-CP006-Q041",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who was the President of the southern Confederate States of America?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Abraham Lincoln"
+      },
+      {
+        "key": "B",
+        "text": "Jefferson Davis"
+      },
+      {
+        "key": "C",
+        "text": "Andrew Johnson"
+      },
+      {
+        "key": "D",
+        "text": "Robert E. Lee"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Eleven southern States formed the Confederacy.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F041"
+  },
+  {
+    "questionId": "WHI-CP006-Q042",
+    "englishQuestionId": "WHI-CP006-Q042",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The ‘Dual Monarchy’ formed in 1867 joined Austria with",
+    "options": [
+      {
+        "key": "A",
+        "text": "Germany"
+      },
+      {
+        "key": "B",
+        "text": "Serbia"
+      },
+      {
+        "key": "C",
+        "text": "Italy"
+      },
+      {
+        "key": "D",
+        "text": "Hungary"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Francis Joseph was the emperor of Austria and the king of Hungary.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F042"
+  },
+  {
+    "questionId": "WHI-CP006-Q043",
+    "englishQuestionId": "WHI-CP006-Q043",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who presided over the Congress of Berlin in 1878?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bismarck"
+      },
+      {
+        "key": "B",
+        "text": "Metternich"
+      },
+      {
+        "key": "C",
+        "text": "Disraeli"
+      },
+      {
+        "key": "D",
+        "text": "Cavour"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "It settled the Balkan question after the Russo-Turkish War.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F043"
+  },
+  {
+    "questionId": "WHI-CP006-Q044",
+    "englishQuestionId": "WHI-CP006-Q044",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Young Turk Revolution took place in",
+    "options": [
+      {
+        "key": "A",
+        "text": "1878"
+      },
+      {
+        "key": "B",
+        "text": "1923"
+      },
+      {
+        "key": "C",
+        "text": "1908"
+      },
+      {
+        "key": "D",
+        "text": "1889"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "It forced the Ottoman Sultan to bring back the constitution.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F044"
+  },
+  {
+    "questionId": "WHI-CP006-Q045",
+    "englishQuestionId": "WHI-CP006-Q045",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Paris Commune, a workers’ government, ruled Paris in",
+    "options": [
+      {
+        "key": "A",
+        "text": "1789"
+      },
+      {
+        "key": "B",
+        "text": "1830"
+      },
+      {
+        "key": "C",
+        "text": "1871"
+      },
+      {
+        "key": "D",
+        "text": "1848"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "It lasted about two months, from March to May.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F045"
+  },
+  {
+    "questionId": "WHI-CP006-Q046",
+    "englishQuestionId": "WHI-CP006-Q046",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which Tsar abolished serfdom in Russia in 1861?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Alexander II"
+      },
+      {
+        "key": "B",
+        "text": "Nicholas II"
+      },
+      {
+        "key": "C",
+        "text": "Peter the Great"
+      },
+      {
+        "key": "D",
+        "text": "Ivan IV"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "He is called the ‘Tsar Liberator’.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F046"
+  },
+  {
+    "questionId": "WHI-CP006-Q047",
+    "englishQuestionId": "WHI-CP006-Q047",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which English poet died in 1824 while helping the Greek war of independence?",
+    "options": [
+      {
+        "key": "A",
+        "text": "John Keats"
+      },
+      {
+        "key": "B",
+        "text": "William Wordsworth"
+      },
+      {
+        "key": "C",
+        "text": "Lord Tennyson"
+      },
+      {
+        "key": "D",
+        "text": "Lord Byron"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "He had raised money for the Greeks.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F047"
+  },
+  {
+    "questionId": "WHI-CP006-Q048",
+    "englishQuestionId": "WHI-CP006-Q048",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which general led the Union army to victory and later became the US President?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Robert E. Lee"
+      },
+      {
+        "key": "B",
+        "text": "Ulysses S. Grant"
+      },
+      {
+        "key": "C",
+        "text": "Stonewall Jackson"
+      },
+      {
+        "key": "D",
+        "text": "Dwight Eisenhower"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "He was the 18th President, from 1869 to 1877.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F048"
+  },
+  {
+    "questionId": "WHI-CP006-Q049",
+    "englishQuestionId": "WHI-CP006-Q049",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "The Act of Union of 1707 joined England with",
+    "options": [
+      {
+        "key": "A",
+        "text": "Scotland"
+      },
+      {
+        "key": "B",
+        "text": "Ireland"
+      },
+      {
+        "key": "C",
+        "text": "Wales"
+      },
+      {
+        "key": "D",
+        "text": "France"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "It created the United Kingdom of Great Britain.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F049"
+  },
+  {
+    "questionId": "WHI-CP006-Q050",
+    "englishQuestionId": "WHI-CP006-Q050",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which treaty of 1832 recognised Greece as an independent nation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Treaty of Paris"
+      },
+      {
+        "key": "B",
+        "text": "Treaty of Berlin"
+      },
+      {
+        "key": "C",
+        "text": "Treaty of Constantinople"
+      },
+      {
+        "key": "D",
+        "text": "Treaty of Vienna"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Britain, France and Russia had supported the Greeks.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F050"
+  },
+  {
+    "questionId": "WHI-CP006-Q051",
+    "englishQuestionId": "WHI-CP006-Q051",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "The secret Plombières agreement of 1858 was made between Cavour and",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bismarck"
+      },
+      {
+        "key": "B",
+        "text": "Napoleon III"
+      },
+      {
+        "key": "C",
+        "text": "Garibaldi"
+      },
+      {
+        "key": "D",
+        "text": "Francis Joseph I"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "France promised to help Sardinia against Austria.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F051"
+  },
+  {
+    "questionId": "WHI-CP006-Q052",
+    "englishQuestionId": "WHI-CP006-Q052",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "The ‘Carbonari’ were a secret revolutionary society in",
+    "options": [
+      {
+        "key": "A",
+        "text": "Russia"
+      },
+      {
+        "key": "B",
+        "text": "Ireland"
+      },
+      {
+        "key": "C",
+        "text": "Poland"
+      },
+      {
+        "key": "D",
+        "text": "Italy"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Mazzini was a member before he formed Young Italy.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F052"
+  },
+  {
+    "questionId": "WHI-CP006-Q053",
+    "englishQuestionId": "WHI-CP006-Q053",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which body did Prussia form in 1867, leaving Austria outside?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Confederation of the Rhine"
+      },
+      {
+        "key": "B",
+        "text": "Holy Alliance"
+      },
+      {
+        "key": "C",
+        "text": "Triple Alliance"
+      },
+      {
+        "key": "D",
+        "text": "North German Confederation"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "It joined the states north of the river Main.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F053"
+  },
+  {
+    "questionId": "WHI-CP006-Q054",
+    "englishQuestionId": "WHI-CP006-Q054",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which treaty ended the Franco-Prussian War in 1871?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Treaty of Versailles"
+      },
+      {
+        "key": "B",
+        "text": "Treaty of Frankfurt"
+      },
+      {
+        "key": "C",
+        "text": "Treaty of Prague"
+      },
+      {
+        "key": "D",
+        "text": "Treaty of Vienna"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "France gave up Alsace-Lorraine and paid a large sum.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F054"
+  },
+  {
+    "questionId": "WHI-CP006-Q055",
+    "englishQuestionId": "WHI-CP006-Q055",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "The Congress of Berlin (1878) changed the terms of which treaty between Russia and Turkey?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sèvres"
+      },
+      {
+        "key": "B",
+        "text": "Lausanne"
+      },
+      {
+        "key": "C",
+        "text": "San Stefano"
+      },
+      {
+        "key": "D",
+        "text": "Paris"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Other powers felt it had made Bulgaria and Russia too strong.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F055"
+  },
+  {
+    "questionId": "WHI-CP006-Q056",
+    "englishQuestionId": "WHI-CP006-Q056",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which French thinker gave the famous lecture ‘What is a Nation?’ in 1882?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ernest Renan"
+      },
+      {
+        "key": "B",
+        "text": "Auguste Comte"
+      },
+      {
+        "key": "C",
+        "text": "Voltaire"
+      },
+      {
+        "key": "D",
+        "text": "Alexis de Tocqueville"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "He said a nation rests on the wish of its people to live together.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F056"
+  },
+  {
+    "questionId": "WHI-CP006-Q057",
+    "englishQuestionId": "WHI-CP006-Q057",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which State was the first to leave the American Union, in December 1860?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Virginia"
+      },
+      {
+        "key": "B",
+        "text": "South Carolina"
+      },
+      {
+        "key": "C",
+        "text": "Texas"
+      },
+      {
+        "key": "D",
+        "text": "Georgia"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The first shots of the war were fired there at Fort Sumter.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F057"
+  },
+  {
+    "questionId": "WHI-CP006-Q058",
+    "englishQuestionId": "WHI-CP006-Q058",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which is the correct order of these events?",
+    "options": [
+      {
+        "key": "A",
+        "text": "German Empire → Kingdom of Italy → Dual Monarchy"
+      },
+      {
+        "key": "B",
+        "text": "Dual Monarchy → Kingdom of Italy → German Empire"
+      },
+      {
+        "key": "C",
+        "text": "Kingdom of Italy → German Empire → Dual Monarchy"
+      },
+      {
+        "key": "D",
+        "text": "Kingdom of Italy → Dual Monarchy → German Empire"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "The years are 1861, 1867 and 1871.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F058"
+  },
+  {
+    "questionId": "WHI-CP006-Q059",
+    "englishQuestionId": "WHI-CP006-Q059",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Bismarck’s ‘Kulturkampf’ was a struggle against the",
+    "options": [
+      {
+        "key": "A",
+        "text": "Catholic Church"
+      },
+      {
+        "key": "B",
+        "text": "Protestant Church"
+      },
+      {
+        "key": "C",
+        "text": "Socialists"
+      },
+      {
+        "key": "D",
+        "text": "Jews"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "He tried to bring schools and church posts under the State in the 1870s.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F059"
+  },
+  {
+    "questionId": "WHI-CP006-Q060",
+    "englishQuestionId": "WHI-CP006-Q060",
+    "checkpointId": "WHI-001-CP006",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Under the Treaty of Berlin (1878), Austria-Hungary got the right to occupy",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bulgaria"
+      },
+      {
+        "key": "B",
+        "text": "Romania"
+      },
+      {
+        "key": "C",
+        "text": "Bosnia and Herzegovina"
+      },
+      {
+        "key": "D",
+        "text": "Greece"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "It annexed the area fully in 1908, which angered Serbia.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F060"
+  }
+]
