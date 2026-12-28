@@ -58,10 +58,13 @@ test("CP015 respects difficulty, exclusions and small family limits",async()=>{
   await assert.rejects(adapter.generate({...small,count:1,punExcludedKeys:batch.questions.map(key)}),/No unused/);
 });
 
-test("CP016 selects every punctuation family, preserves punctuation keys and exhausts cleanly",async()=>{
-  const cp="PUN-001-CP016";
+for(const [cp,capacities] of [
+  ["PUN-001-CP016",[13,13,60,15,15,47,48,44,60,59,47,12,16,16,12,12,16,16,8,30,28,56]],
+  ["PUN-001-CP017",[28,28,50,100,20,20,5,10,10,21,26,10,72,80,12,24,12,16,16,20,20,15,60,60,16,12,8,32,30,32,16,32]],
+] as const){
+test(cp+" selects each family without repeating stems and exhausts cleanly",async()=>{
   for(const difficulty of ["Easy","Medium","Hard","Mixed"]){
-    const input={...request,canonicalProblemId:cp,difficulty,count:50,seed:"cp016-review"};
+    const input={...request,canonicalProblemId:cp,difficulty,count:50,seed:cp+"-review"};
     const first=await adapter.generate(input);
     assert.deepEqual(first,await adapter.generate(input));
     const history=first.questions.map(key);
@@ -70,11 +73,11 @@ test("CP016 selects every punctuation family, preserves punctuation keys and exh
       (difficulty==="Mixed" || q.difficulty===difficulty)));
     checkPunBatch(history,(await adapter.generate({...input,count:25,punExcludedKeys:history})).questions);
   }
-  const capacities=[13,13,60,15,15,47,48,44,60,59,47,12,16,16,12,12,16,16,8,30,28,56];
+
   const stems=new Set<string>();
   for(const [i,n] of capacities.entries()){
     const id="F"+String(i+1).padStart(2,"0");
-    const input={...request,canonicalProblemId:cp+"-"+id,difficulty:"Mixed",seed:"cp016-exhaust"};
+    const input={...request,canonicalProblemId:cp+"-"+id,difficulty:"Mixed",seed:cp+"-exhaust"};
     const history:string[]=[];
     while(history.length<n){
       const count=Math.min(50,n-history.length);
@@ -89,5 +92,6 @@ test("CP016 selects every punctuation family, preserves punctuation keys and exh
     }
     await assert.rejects(adapter.generate({...input,count:1,punExcludedKeys:history}),/No unused/);
   }
-  assert.equal(stems.size,643);
+  assert.equal(stems.size,Array.from<number>(capacities).reduce((total,n)=>total+n,0));
 });
+}

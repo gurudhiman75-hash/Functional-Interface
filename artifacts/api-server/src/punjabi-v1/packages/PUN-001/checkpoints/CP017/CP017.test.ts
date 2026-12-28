@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { DIALECT_FACTS, DIALECTS, LONG_VOWELS, SHORT_VOWELS, SOUND_ROWS, TERMS } from "./CP017-authorities";
+import { PLACE_NOTES, DIALECT_FACTS, DIALECTS, LONG_VOWELS, SHORT_VOWELS, SOUND_ROWS, TERMS } from "./CP017-authorities";
 import { CP017_CAPACITY, CP017_FAMILIES } from "./engine";
 import { checkEveryQuestion } from "../exhaustive-check";
 
@@ -53,4 +53,77 @@ for (const q of all) {
     assert.equal(answer, asked.join(", "));
   }
 }
+
+assert.equal(CP017_FAMILIES.length,32);
+assert.equal(CP017_CAPACITY,913);
+assert.equal(new Set(all.map(q=>q.stem.normalize("NFC").replace(/\s+/gu," "))).size,all.length);
+const slots=[0,0,0,0], groups=new Set<string>(), orders=new Set<string>(), claims=new Set<string>();
+const labels=["ਅਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ","ਅਘੋਸ਼ ਮਹਾਂ-ਪ੍ਰਾਣ","ਸਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ","ਸੁਰ","ਨਾਸਿਕੀ"];
+const kind=(letter:string)=>{
+  const row=SOUND_ROWS.find(r=>r.letters.some(c=>c===letter))!;
+  return labels[row.letters.indexOf(letter)]!;
+};
+const meanings=["ਵੇਖਿਆ","ਆਖਦਾ","ਭਾਈ","ਭਿੱਜਿਆ","ਸੀ","ਸੀ","ਹਨ","ਹੀ ਨਹੀਂ","ਸਵੇਰੇ","ਸ਼ਾਮ","ਭਾਈ","ਔਰਤ","ਹੁਣ","ਸਾਨੂੰ","ਆਇਆ ਸੀ","ਗਿਆ ਸੀ"];
+const verdicts=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"];
+for(const f of CP017_FAMILIES){
+  const rows=all.filter(q=>q.metadata.familyId===f.familyId);
+  const positions=[0,1,2,3].map(n=>rows.filter(q=>q.correctIndex===n).length);
+  assert(Math.max(...positions)-Math.min(...positions)<=1,f.familyId);
+  for(const [i,q] of rows.entries()){
+    const next=f.generate(i+1+rows.length,q.difficulty);
+    assert.deepEqual(q.options,next.options);
+    assert.equal(q.id,next.id);
+    assert.equal(next.metadata.seed,i+1+rows.length);
+    const a=q.options[q.correctIndex]!;
+    const words=Array.from(q.stem.matchAll(/‘([^’]+)’/gu),m=>m[1]!);
+    const ids=q.metadata.authorityIds;
+    const parts=q.stem.split("\n");
+    switch(f.familyId){
+      case "F04":{
+        const pos=q.stem.split(" ਵਿੱਚੋਂ")[0]!.split(/, | ਅਤੇ /).indexOf(a);
+        assert(pos>=0);slots[pos]=slots[pos]!+1;break;
+      }
+      case "F11":groups.add(a.split(", ").sort().join("|"));break;
+      case "F13":orders.add(a);break;
+      case "F14":{
+        claims.add(ids.join("|"));
+        const place=ids[1]!.replace("CP017-PLC-","");
+        const yes=parts[0]!.includes("’ "+kind(words[0]!)+" ਧੁਨੀ");
+        const ok=parts[1]!.includes(speech(place));
+        assert.equal(a,verdicts[(yes?0:2)+(ok?0:1)],q.stem);break;
+      }
+      case "F17":assert.equal(a,["ਮਾਤ ਭਾਸ਼ਾ","ਸੰਪਰਕ ਭਾਸ਼ਾ","ਰਾਜ ਭਾਸ਼ਾ","ਟਕਸਾਲੀ ਭਾਸ਼ਾ","ਉਪਭਾਸ਼ਾ","ਲਿਪੀ"][Math.floor(i/2)]);break;
+      case "F18":assert.equal(a,meanings[i]);break;
+      case "F19":assert.equal(a,speech(ids[1]!.replace("CP017-PLC-","")));break;
+      case "F20":{
+        const [x,y]=a.split(" ਤੋਂ ");
+        assert.equal(words[0]!.replace(x!,y!),words[1]);break;
+      }
+      case "F21":assert.equal(a,PLACE_NOTES[SOUND_ROWS.findIndex(r=>r.placePa===placeOf(words[0]![0]!))]);break;
+      case "F22":assert.equal(a,kind(words[0]![0]!));break;
+      case "F23":assert.equal(a,words.map(w=>placeOf(w[0]!)).join(" / "));break;
+      case "F24":assert.equal(a,words.map(kind).join(" / "));break;
+      case "F25":assert.equal(a,["ਨਾਸਿਕਤਾ","ਦੁੱਤਤਾ","ਰਗੜਵਾਂ ਵਿਅੰਜਨ","ਡੱਕਵਾਂ ਵਿਅੰਜਨ","ਸੁਰ","ਬਲ"][i<8?Math.floor(i/4):2+Math.floor((i-8)/2)]);break;
+      case "F26":assert.equal(a,q.stem.includes("ਸੁਤੰਤਰ")||q.stem.includes("ਇਕੱਲਾ")?words[0]:"-ਆਂ");break;
+      case "F28":{
+        const invalid=q.options.filter(o=>{const [place,d]=o.split(" — ");return speech(place!)!==d;});
+        assert.deepEqual(invalid,[a]);break;
+      }
+      case "F29":{
+        const first=parts[0]!.includes(placeOf(words[0]!));
+        const second=parts[1]!.includes("’ "+kind(words[1]!)+" ਧੁਨੀ");
+        const same=kind(words[0]!).includes("ਮਹਾਂ")===kind(words[1]!).includes("ਮਹਾਂ");
+        const third=same===parts[2]!.includes("ਇੱਕੋ ਵਰਗ");
+        assert.equal(a,!first?"ਕੇਵਲ 2 ਅਤੇ 3":!second?"ਕੇਵਲ 1 ਅਤੇ 3":!third?"ਕੇਵਲ 1 ਅਤੇ 2":"ਤਿੰਨੇ ਕਥਨ");break;
+      }
+      case "F30":assert.equal(a,ids.map(id=>meanings[Number(id.split("-").at(-1))]).join(" / "));break;
+      case "F32":assert.equal(a,ids.map(id=>["ਬਲ","ਸੁਰ","ਨਾਸਿਕਤਾ","ਦੁੱਤਤਾ"][Math.floor(Number(id.split("-").at(-1))/4)]).join(" / "));break;
+    }
+  }
+}
+assert.deepEqual(slots,[25,25,25,25]);
+assert.equal(groups.size,26);
+assert.equal(orders.size,24);
+assert.equal(claims.size,80);
+
 console.log(`CP017 passed: ${all.length} questions in ${CP017_FAMILIES.length} families`);
