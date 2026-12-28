@@ -271,7 +271,7 @@ function contextFamily(familyId: keyof typeof contextLimits, subtype: string, na
       const noun = familyId === "F14";
       const t = (noun ? newNouns : pronounTasks)[i]!;
       const labels = noun ? NOUN_CATEGORY_LABELS : PRONOUN_CATEGORY_LABELS;
-      return assemble({...common, stem: highlight(t) + "\n‘" + t.target + "’ ਇੱਥੇ ਕਿਸ ਕਿਸਮ ਦਾ " + (noun ? "ਨਾਂਵ" : "ਪੜਨਾਂਵ") + " ਹੈ?",
+      return assemble({...common, stem: "“" + highlight(t) + "”\n‘" + t.target + "’ ਇੱਥੇ ਕਿਸ ਕਿਸਮ ਦਾ " + (noun ? "ਨਾਂਵ" : "ਪੜਨਾਂਵ") + " ਹੈ?",
         correctAnswer: t.label, distractors: labels.filter(v => v !== t.label),
         explanation: t.reason, authorityIds: [t.id]});
     }
@@ -283,7 +283,7 @@ function contextFamily(familyId: keyof typeof contextLimits, subtype: string, na
       const why = possessive
         ? "‘" + word + "’ " + forms[i % 4] + " ਹੈ। ਇਸ ਲਈ ‘" + base + "’ ਦਾ ਸੰਬੰਧ ਰੂਪ ‘" + correctAnswer + "’ ਹੋਵੇਗਾ।"
         : "‘" + base + "’ ਨਾਲ ‘ਨੂੰ’ ਜੋੜਨ ਵੇਲੇ ‘" + correctAnswer + "’ ਰੂਪ ਵਰਤਦੇ ਹਾਂ।";
-      return assemble({...common, stem: "‘" + base + "’ ਦਾ ਢੁਕਵਾਂ ਰੂਪ ਚੁਣ ਕੇ ਖ਼ਾਲੀ ਥਾਂ ਭਰੋ।\n" + sentence,
+      return assemble({...common, stem: "“" + sentence + "”\n‘" + base + "’ ਦਾ ਢੁਕਵਾਂ ਰੂਪ ਚੁਣ ਕੇ ਖ਼ਾਲੀ ਥਾਂ ਭਰੋ।",
         correctAnswer, distractors: choices.filter(v => v !== correctAnswer),
         explanation: sentence.replace("___", correctAnswer) + " " + why, authorityIds: ["CP003-" + id]});
     }
@@ -291,7 +291,7 @@ function contextFamily(familyId: keyof typeof contextLimits, subtype: string, na
     const left = familyId === "F20" ? PRONOUN_CATEGORY_LABELS : NOUN_CATEGORY_LABELS;
     const right = familyId === "F19" ? NOUN_CATEGORY_LABELS : PRONOUN_CATEGORY_LABELS;
     const correctAnswer = a.label + " — " + b.label;
-    return assemble({...common, stem: "ਦੋਹਾਂ ਵਾਕਾਂ ਵਿੱਚ ਉਧਰਣ ਚਿੰਨ੍ਹਾਂ ਵਿਚਲੇ ਸ਼ਬਦਾਂ ਦੀਆਂ ਕਿਸਮਾਂ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।\n1. " + highlight(a) + "\n2. " + highlight(b),
+    return assemble({...common, stem: "1. " + highlight(a) + "\n2. " + highlight(b) + "\nਦੋਹਾਂ ਵਾਕਾਂ ਵਿੱਚ ਉਧਰਣ ਚਿੰਨ੍ਹਾਂ ਵਿਚਲੇ ਸ਼ਬਦਾਂ ਦੀਆਂ ਕਿਸਮਾਂ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।",
       correctAnswer, distractors: pairedChoices(a.label,b.label,left,right,seed).filter(v => v !== correctAnswer),
       explanation: "ਪਹਿਲਾ ਵਾਕ — " + a.reason + "\nਦੂਜਾ ਵਾਕ — " + b.reason, authorityIds: [a.id,b.id]});
   }};
