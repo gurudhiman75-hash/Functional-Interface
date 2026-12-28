@@ -21,13 +21,23 @@ function explicitCp(r:QuestionStudioGenerationRequest):Eng009CpId|undefined{
 }
 function count(v:number|undefined,max=20){if(v==null)return 5;if(!Number.isInteger(v)||v<1||v>max)throw new Error(`ENG-009 review count must be between 1 and ${max}`);return v;}
 function requestedDifficulty(r:QuestionStudioGenerationRequest){const v=text(r.difficulty).toLowerCase();if(!v||v==="mixed")return undefined;if(v==="easy"||v==="medium"||v==="hard")return v;throw new Error("ENG-009 difficulty must be Easy, Medium, Hard, or Mixed");}
-function difficultyForCp(cp:Exclude<Eng009CpId,"ENG-009-CP006">,r:QuestionStudioGenerationRequest,seed:string){
+type Eng009SingleCpId=Exclude<Eng009CpId,"ENG-009-CP006">;
+function difficultiesForCp(cp:Eng009SingleCpId){return cp==="ENG-009-CP001"?["easy","medium"] as const:["medium","hard"] as const;}
+// CP006 composes whole passage sets and has no single-question generator, so a
+// chapter mix draws single questions only from the approved CP001-CP005, and
+// only from those that offer the requested difficulty.
+function chapterMixCps(r:QuestionStudioGenerationRequest):Eng009SingleCpId[]{
  const asked=requestedDifficulty(r);
- const allowed=cp==="ENG-009-CP001"?["easy","medium"] as const:["medium","hard"] as const;
+ return ENG009_HUMAN_APPROVAL_V1.approvedCpIds.filter((cp):cp is Eng009SingleCpId=>
+  cp!=="ENG-009-CP006"&&(!asked||(difficultiesForCp(cp) as readonly string[]).includes(asked)));
+}
+function difficultyForCp(cp:Eng009SingleCpId,r:QuestionStudioGenerationRequest,seed:string){
+ const asked=requestedDifficulty(r);
+ const allowed=difficultiesForCp(cp);
  if(asked&&!allowed.includes(asked as any))throw new Error(`${cp} supports ${allowed.join("/")} difficulty only`);
  return asked??allowed[hash(`${seed}:difficulty`)%allowed.length]!;
 }
-function generateSingle(cp:Exclude<Eng009CpId,"ENG-009-CP006">,seed:string,difficulty:string){
+function generateSingle(cp:Eng009SingleCpId,seed:string,difficulty:string){
  const input={seed,difficulty} as any;
  switch(cp){
   case"ENG-009-CP001":return generateEng009Cp001QuestionV1(input);
@@ -89,10 +99,14 @@ export const languageV1Eng009QuestionStudioAdapterV1:QuestionStudioEngineAdapter
    return{questions,generationContext:{...lifecycle,engineId:"language-v1",packageId:ENG009_QUESTION_STUDIO_PACKAGE_ID_V1,cpSelection:"ENG-009-CP006",profile:profile??"DETERMINISTIC_MIXED",runtimeMode:"review-only",registrationAuthorityId:ENG009_HUMAN_APPROVAL_V1.authorityId,humanReviewApproved:ENG009_HUMAN_APPROVAL_V1.humanReviewApproved,reviewOnly:true,language:outputLanguage,seed:baseSeed,setCount:sets}};
   }
   const total=count(r.count),questions:Record<string,unknown>[]=[];
-  const approvedCps=ENG009_HUMAN_APPROVAL_V1.approvedCpIds;
+  const mixCps=chapterMixCps(r);
+  if(!forced&&!mixCps.length)throw new Error("No approved ENG-009 checkpoint offers the requested difficulty");
   for(let i=0;i<total;i++){
    const seed=`${baseSeed}:${i}`;
-   const cp=(forced??approvedCps[hash(`${seed}:cp`)%approvedCps.length]!) as Exclude<Eng009CpId,"ENG-009-CP006">;
+   // Keep the established draw for every seed that already worked; redraw only
+   // the slots that used to land on CP006 or on a checkpoint without this difficulty.
+   const first=ENG009_HUMAN_APPROVAL_V1.approvedCpIds[hash(`${seed}:cp`)%ENG009_HUMAN_APPROVAL_V1.approvedCpIds.length]!;
+   const cp=forced??(mixCps.find(c=>c===first)??mixCps[hash(`${seed}:cp:single`)%mixCps.length]!);
    const level=difficultyForCp(cp,r,seed),q=generateSingle(cp,seed,level);
    questions.push(studioQuestion(q,cp,seed));
   }
