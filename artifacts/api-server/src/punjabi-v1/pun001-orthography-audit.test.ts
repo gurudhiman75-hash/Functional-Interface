@@ -21,6 +21,8 @@ import { CP011_FAMILIES } from "./packages/PUN-001/checkpoints/CP011";
 import { CP012_FAMILIES } from "./packages/PUN-001/checkpoints/CP012";
 import { CP013_FAMILIES } from "./packages/PUN-001/checkpoints/CP013";
 import { CP014_FAMILIES } from "./packages/PUN-001/checkpoints/CP014";
+import { CP015_FAMILIES } from "./packages/PUN-001/checkpoints/CP015";
+import { CP016_FAMILIES } from "./packages/PUN-001/checkpoints/CP016";
 import { CP001_WORD_AUTHORITIES } from "./packages/PUN-001/checkpoints/CP001/CP001-word-corpus";
 import { CP002_ACTIVE_AUTHORITIES } from "./packages/PUN-001/checkpoints/CP002/CP002-authority-pool";
 
@@ -28,10 +30,10 @@ const cpFamilies = [
  CP001_FAMILIES,CP002_FAMILIES,CP003_FAMILIES,CP004_FAMILIES,
  CP005_FAMILIES,CP006_FAMILIES,CP007_FAMILIES,CP008_FAMILIES,
  CP009_FAMILIES,CP010_FAMILIES,CP011_FAMILIES,CP012_FAMILIES,
- CP013_FAMILIES,CP014_FAMILIES,
+ CP013_FAMILIES,CP014_FAMILIES,CP015_FAMILIES,CP016_FAMILIES,
 ] as const;
 const report = {
-  scope:"PUN-001 CP001-CP014",
+  scope:"PUN-001 CP001-CP016",
   classification:"TECHNICAL_SCREEN_NOT_HUMAN_LINGUISTIC_APPROVAL",
   checkedFamilies:0,
   checkedGeneratedQuestions:0,
@@ -60,7 +62,8 @@ function screen(cp:string,family:string,seed:number,field:string,value:string, a
 // closes the stem. Quoted text is masked so a question inside it is not counted.
 function checkStemLayout(id:string,stem:string){
   assert(/[?।]$/u.test(stem),`${id}: stem must end with its question or instruction: ${stem}`);
-  const masked=stem.replace(/“[^”]*”/gu,"“”").replace(/‘[^’\n]*’/gu,"‘’");
+  // A mark shown as an example, such as ( ? ), does not end a question.
+  const masked=stem.replace(/\( \S+ \)/gu,"()").replace(/“[^”]*”/gu,"“”").replace(/‘[^’\n]*’/gu,"‘’");
   const lines=masked.split("\n").filter(Boolean);
   const last=lines.at(-1)!;
   assert(!/\?\s+\S/u.test(last),`${id}: text follows the question: ${stem}`);
@@ -91,7 +94,7 @@ for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
    }
  }
 }
-assert.equal(report.checkedFamilies,153,"All 153 PUN-001 families must be scanned");
+assert.equal(report.checkedFamilies,174,"All 174 PUN-001 families must be scanned");
 for(const a of CP001_WORD_AUTHORITIES) {
  report.checkedCp001Words++;
  if(a.kind!=="LAGA" || a.targetNamePa!=="ਮੁਕਤਾ")
@@ -125,7 +128,7 @@ function scanSourceDir(dir:string,cp:string){
   }
  }
 }
-for(let i=1;i<=14;i++){
+for(let i=1;i<=16;i++){
  const cp="CP"+String(i).padStart(3,"0");
  scanSourceDir(join("src/punjabi-v1/packages/PUN-001/checkpoints",cp),cp);
 }

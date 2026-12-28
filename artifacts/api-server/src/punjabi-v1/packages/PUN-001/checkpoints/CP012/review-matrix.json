@@ -1,6 +1,6 @@
 {
   "cpId": "PUN-001-CP012",
-  "status": "HUMAN_APPROVED",
+  "status": "AWAITING_HUMAN_REVIEW",
   "difficulty": {
     "Easy": 40,
     "Medium": 40,
@@ -24,12 +24,12 @@
     "Punjabi-only learner stems and explanations",
     "REVIEW_ONLY lifecycle"
   ],
-  "approvalBasis": "Owner-approved chapter integration PR #2009; this checkpoint was included in the approved combined content tip and had no later learner-facing change before final freeze.",
-  "approvalDate": "2026-09-20",
   "authorityInventory": {
-    "proverbs": 133,
-    "totalAtomic": 133
+    "proverbs": 156,
+    "totalAtomic": 156
   },
-  "semanticCapacity": 6118,
-  "totalReviewQuestions": 120
+  "semanticCapacity": 7176,
+  "totalReviewQuestions": 120,
+  "earlierApprovalBasis": "Owner-approved chapter integration PR #2009; this checkpoint was included in the approved combined content tip and had no later learner-facing change before final freeze.",
+  "earlierApprovalDate": "2026-09-20"
 }

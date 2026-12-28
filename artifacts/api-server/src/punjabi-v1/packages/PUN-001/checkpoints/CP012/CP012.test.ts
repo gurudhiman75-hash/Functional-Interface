@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { CP012_AUTHORITIES } from "./CP012-authorities";
 import { CP012_FAMILIES,getCP012BreadthReport } from "./engine";
 
-assert.equal(CP012_AUTHORITIES.length,133);
+assert.equal(CP012_AUTHORITIES.length,156);
 assert.equal(CP012_FAMILIES.length,8);
 
 const ids=new Set<string>(),proverbs=new Set<string>(),firsts=new Set<string>(),seconds=new Set<string>(),meanings=new Set<string>();
@@ -23,15 +23,18 @@ for(const a of CP012_AUTHORITIES){
  assert(!meanings.has(a.meaningPa),`${a.id}: duplicate meaning`);meanings.add(a.meaningPa);
  assert(a.proverbPa.includes(a.firstPartPa)&&a.proverbPa.includes(a.secondPartPa),`${a.id}: halves must belong to proverb`);
 }
-assert.equal(ids.size,133);
-assert.equal(proverbs.size,133);
-assert.equal(firsts.size,133);
-assert.equal(seconds.size,133);
-assert.equal(meanings.size,133);
+assert.equal(ids.size,156);
+assert.equal(proverbs.size,156);
+assert.equal(firsts.size,156);
+assert.equal(seconds.size,156);
+assert.equal(meanings.size,156);
 
+// Near meanings must never meet as right and wrong options.
+const byId=new Map(CP012_AUTHORITIES.map(a=>[a.id,a]));
+for(const a of CP012_AUTHORITIES)for(const id of a.nearIds??[])assert(byId.has(id)&&id!==a.id,a.id+": unknown near id "+id);
 const breadth=getCP012BreadthReport();
-assert.equal(breadth.totalAtomicAuthorities,133);
-assert.equal(breadth.totalSemanticCapacity,6118);
+assert.equal(breadth.totalAtomicAuthorities,156);
+assert.equal(breadth.totalSemanticCapacity,7176);
 
 const global=new Set<string>();
 const f08Verdicts=new Set<string>();
@@ -56,14 +59,19 @@ for(const family of CP012_FAMILIES){
    }
    assert(!local.has(q.metadata.fingerprint),`${q.id}: duplicate family fingerprint`);local.add(q.metadata.fingerprint);
    assert(!global.has(q.metadata.fingerprint),`${q.id}: cross-family collision`);global.add(q.metadata.fingerprint);
+   if(["F03","F05"].includes(family.familyId)){
+    const target=byId.get(q.metadata.authorityIds[0]!)!;
+    for(const other of CP012_AUTHORITIES)if(target.nearIds?.includes(other.id)||other.nearIds?.includes(target.id))
+     assert(!q.options.includes(other.proverbPa),`${q.id}: ${other.id} is also a right answer`);
+   }
    targetAuthorityCoverage.add(q.metadata.authorityIds[0]!);
    if(family.familyId==="F08")f08Verdicts.add(q.options[q.correctIndex]!);
   }
  }
  assert.equal(local.size,family.semanticCapacity,`${family.familyId}: semantic capacity mismatch`);
- assert.equal(targetAuthorityCoverage.size,133,`${family.familyId}: every exhaustive CP012 authority must be exercised as a target`);
+ assert.equal(targetAuthorityCoverage.size,156,`${family.familyId}: every exhaustive CP012 authority must be exercised as a target`);
 }
-assert.equal(global.size,6118);
+assert.equal(global.size,7176);
 assert.equal(f08Verdicts.size,4,"F08 must expose all four truth outcomes");
 
 const easy=CP012_FAMILIES.find(x=>x.familyId==="F01")!.generate(1,"Easy");

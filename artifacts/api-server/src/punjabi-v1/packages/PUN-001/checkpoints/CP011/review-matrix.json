@@ -1,12 +1,12 @@
 {
   "cpId": "PUN-001-CP011",
   "phase": "RETROFIT",
-  "status": "HUMAN_APPROVED",
+  "status": "AWAITING_HUMAN_REVIEW",
   "authorityInventory": {
-    "idioms": 170,
-    "safeOrderedPairs": 28344
+    "idioms": 204,
+    "safeOrderedPairs": 40636
   },
-  "semanticCapacity": 170914,
+  "semanticCapacity": 244836,
   "totalReviewQuestions": 120,
   "difficulty": {
     "Easy": 40,
@@ -31,6 +31,6 @@
     "Punjabi-only learner text",
     "REVIEW_ONLY lifecycle"
   ],
-  "approvalBasis": "Owner-approved chapter integration PR #2009; this checkpoint was included in the approved combined content tip and had no later learner-facing change before final freeze.",
-  "approvalDate": "2026-09-20"
+  "earlierApprovalBasis": "Owner-approved chapter integration PR #2009; this checkpoint was included in the approved combined content tip and had no later learner-facing change before final freeze.",
+  "earlierApprovalDate": "2026-09-20"
 }
