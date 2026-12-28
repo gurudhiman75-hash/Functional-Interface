@@ -93,3 +93,77 @@ assert.equal(breadth.quarantinedDonorCategory, "TATSAM_TADBHAV");
 
 console.log(`CP002 forward-port semantic gates passed: ${seenFingerprints.size} generated proof questions`);
 console.log(JSON.stringify(breadth, null, 2));
+
+// Review every spelling source once as the tested F06 error, including late
+// words that a direct 32-bit seed cannot reach in the first quartet position.
+import { spellingDrawSeed } from "./generator";
+import { addedFamilies, extraLimits } from "../expansion";
+const unsafeAlternatives = new Set(["ਗਾ","ਮਾਨ","ਬਾਨੀ","ਕਲ","ਸਤ","ਕਾਗਜ਼","ਥਾਣੇਦਾਰ","ਧੂਪ","ਕੀਰਤ","ਖਾਨਾ"]);
+const detection = CP002_FAMILIES.find(f=>f.familyId==="F06")!;
+for (const [i,source] of CP002_ACTIVE_AUTHORITIES.entries()) {
+  for (const wrong of source.incorrect) {
+    assert(!unsafeAlternatives.has(wrong), source.id+" ambiguous alternative");
+    assert.doesNotMatch(wrong, /[ਾਿੀੁੂੇੈੋੌ]{2}|਼਼/u);
+  }
+  const seed = spellingDrawSeed("F06",1,i);
+  const q = detection.generate(seed,"Medium");
+  const slot = Math.floor(((seed-1)%12)/3);
+  assert.equal(q.metadata.authorityIds[slot],source.id);
+  assert.equal(q.options[q.correctIndex],source.incorrect[(seed-1)%3]);
+  assert.deepEqual(q.options.filter(x=>!canonicalForms.has(x)),[q.options[q.correctIndex]]);
+  assert.ok(q.explanation.includes(source.correct));
+}
+const extra = addedFamilies("CP002")[0]!;
+const extraCount = extraLimits.get("PUN-001-CP002-F08")!;
+assert.equal(extraCount,375-252);
+const covered = new Set(CP002_CONTEXT_AUTHORITIES.map(row=>row.id));
+for (let seed=1;seed<=extraCount;seed++) {
+  const q = extra.generate(seed,"Medium");
+  const id = q.metadata.authorityIds[1]!;
+  const source = CP002_ACTIVE_AUTHORITIES.find(row=>row.id===id)!;
+  assert(!covered.has(id));
+  covered.add(id);
+  assert.equal(q.options[q.correctIndex],source.correct);
+  assert.ok(q.explanation.startsWith(q.stem.split("“")[1]!.split("”")[0]!.replace("___",source.correct)));
+}
+assert.deepEqual(covered,authorityIds);
+
+// Test keys independently of the generated explanation. Spread large paired
+// and quartet families over their full rank range instead of just the first words.
+const sources = new Map(CP002_ACTIVE_AUTHORITIES.map(row => [row.id,row]));
+let checked = 0;
+const positions = [0,0,0,0];
+for (const family of [...CP002_FAMILIES, extra]) {
+  const id = family.familyId;
+  const size = id === "F08" ? extraCount : breadth.capacities[id as keyof typeof breadth.capacities];
+  const count = Math.min(10000,size);
+  for (let i=0;i<count;i++) {
+    const seed = 1 + Math.floor(i*(size-1)/(count-1));
+    const q = family.generate(seed,family.targetDifficulties[0]!);
+    const key = q.options[q.correctIndex]!;
+    const a = sources.get(q.metadata.authorityIds[0]!)!;
+    const b = sources.get(q.metadata.authorityIds[1]!)!;
+    assert.equal(new Set(q.options).size,4);
+    assert.doesNotMatch([q.stem,...q.options,q.explanation].join(" "),/undefined|NaN|‘’|[ਾਿੀੁੂੇੈੋੌ]{2}|਼਼/u);
+    switch(id) {
+      case "F01": case "F02": case "F03": assert.equal(key,a.correct); break;
+      case "F04": assert.equal(key,a.contextPa+" "+b.contextPa); break;
+      case "F05": assert.equal(key,a.correct+" — "+b.correct); break;
+      case "F06": assert.deepEqual(q.options.filter(word=>!canonicalForms.has(word)),[key]); break;
+      case "F07": {
+        const lines = q.stem.split("\n");
+        const first = lines[0] === "1. "+a.contextPa;
+        const second = lines[1] === "2. "+b.contextPa;
+        assert.equal(key,first
+          ? (second ? "ਦੋਵੇਂ ਵਾਕ ਸ਼ੁੱਧ ਹਨ।" : "ਕੇਵਲ ਵਾਕ 1 ਸ਼ੁੱਧ ਹੈ।")
+          : (second ? "ਕੇਵਲ ਵਾਕ 2 ਸ਼ੁੱਧ ਹੈ।" : "ਦੋਵੇਂ ਵਾਕ ਅਸ਼ੁੱਧ ਹਨ।"));
+        break;
+      }
+      case "F08": assert.equal(key,b.correct); break;
+      default: assert.fail("Missing spelling check for "+id);
+    }
+    positions[q.correctIndex] = positions[q.correctIndex]! + 1;
+    checked++;
+  }
+}
+console.log({checked,positions});
