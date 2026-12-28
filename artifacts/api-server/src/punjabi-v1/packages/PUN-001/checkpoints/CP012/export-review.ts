@@ -7,11 +7,11 @@ const plan:Record<PunjabiDifficulty,readonly [string,number][]>={
  Medium:[["F04",14],["F05",13],["F06",13]],
  Hard:[["F07",20],["F08",20]],
 };
-const strides:Record<string,number>={F01:3,F02:5,F03:7,F04:9,F05:11,F06:13,F07:23,F08:29};
+const strides:Record<string,number>={F01:3,F02:5,F03:7,F04:9,F05:11,F06:17,F07:23,F08:29};
 const out:string[]=[
  "# PUN-001 CP012 Review — ਅਖਾਣ / ਕਹਾਵਤਾਂ",
  "",
- "Status: HUMAN APPROVED",
+ "Status: AWAITING HUMAN REVIEW (23 PSSSB proverbs added)",
  "",
  "The review is stratified across all eight audited families. Easy questions test meaning and forward completion; Medium uses reverse completion, authored situations and mapping; Hard requires two independent proverb judgments.",
  ""

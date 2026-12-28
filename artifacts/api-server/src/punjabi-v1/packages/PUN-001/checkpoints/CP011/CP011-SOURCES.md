@@ -22,3 +22,6 @@ The 64 previously approved idioms are used as canonical wording/context referenc
 - near-equivalent meanings excluded from false-option pairing by semantic similarity gate
 - no English learner leakage
 - no fixed numerical target
+
+## PSSSB previous-year papers
+IDM-R171 to IDM-R204 come from PSSSB Punjabi Qualifying papers and the 2023–2026 recruitment papers (`donorIds: ["PSSSB-PYQ"]`). The idioms and most meanings follow the papers. The context sentences and literal traps were written for this package. Meanings for ਘੋਗਲ ਕੰਨਾ ਬਣਨਾ, ਸੁੱਕੇ ਬਾਗ਼ ਹਰੇ ਹੋਣਾ and ਲੱਤਾਂ ਵਿੱਚ ਸਿੱਕਾ ਭਰ ਜਾਣਾ were not readable in the papers and need a check.

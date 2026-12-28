@@ -14,10 +14,12 @@ import { CP007_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP
 import { CP008_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP008";
 import { CP009_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP009";
 import { CP010_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP010";
-import { CP011_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP011";
-import { CP012_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP012";
+import { CP011_FAMILIES, getCP011BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP011";
+import { CP012_FAMILIES, getCP012BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP012";
 import { CP013_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP013";
 import { CP014_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP014";
+import { CP015_AUTHORITY_COUNT, CP015_BATCH_LIMITS, CP015_CAPACITY, CP015_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP015";
+import { CP016_AUTHORITY_COUNT, CP016_BATCH_LIMITS, CP016_CAPACITY, CP016_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP016";
 import type {
   QuestionStudioEngineAdapter,
   QuestionStudioGenerationRequest,
@@ -58,6 +60,8 @@ const baseDefinitions: readonly CpDefinition[] = [
   { cpId: "PUN-001-CP012", families: CP012_FAMILIES as readonly PunjabiFamily[] },
   { cpId: "PUN-001-CP013", families: CP013_FAMILIES as readonly PunjabiFamily[] },
   { cpId: "PUN-001-CP014", families: CP014_FAMILIES as readonly PunjabiFamily[] },
+  { cpId: "PUN-001-CP015", families: CP015_FAMILIES as readonly PunjabiFamily[] },
+  { cpId: "PUN-001-CP016", families: CP016_FAMILIES as readonly PunjabiFamily[] },
 ];
 
 const cpDefinitions: readonly CpDefinition[] = baseDefinitions.map(cp=>({
@@ -68,6 +72,12 @@ export const PUN_001_QUESTION_STUDIO_CP_IDS_V1 = Object.freeze(
   cpDefinitions.map((definition) => definition.cpId),
 );
 
+const idioms = getCP011BreadthReport();
+const proverbs = getCP012BreadthReport();
+// Frozen totals for the checkpoints whose corpora have not changed since closure.
+const FIXED_AUTHORITIES = 3525;
+const FIXED_CAPACITY = 9755413432;
+const batchLimits = new Map<string, number>([...extraLimits, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS]);
 const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
 // The chapter runtime generates review candidates. Only an approved version
 // receives the release permissions in admin-question-conversion.
@@ -143,7 +153,7 @@ type Selection = Readonly<{
 
 function parseSelector(value: string): Selection | null {
   if (value === PUN_001_QUESTION_STUDIO_PACKAGE_ID_V1) return {};
-  const match = value.match(/^PUN-001-CP(00[1-9]|01[0-4])(?:-(F\d{2}))?$/);
+  const match = value.match(/^PUN-001-CP(00[1-9]|01[0-6])(?:-(F\d{2}))?$/);
   if (!match) return null;
   return {
     cpId: `PUN-001-CP${match[1]}`,
@@ -234,7 +244,7 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
   subject: "Punjabi",
   topic: "Punjabi Grammar",
   subtopic: "Complete Chapter",
-  label: "Punjabi · Grammar · PUN-001 · CP001–CP014",
+  label: "Punjabi · Grammar · PUN-001 · CP001–CP016",
   enabled: true,
   cpIds: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
   supportedLanguages: ["pa"],
@@ -261,11 +271,13 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
     approvedCombinedContentTip: "b1c416e0463dd16c4e388864ba75877e0c727934",
     finalGapClosureMergeCommit: "b1c416e0463dd16c4e388864ba75877e0c727934",
     finalClosureDate: "2026-09-24",
-    chapterFreezeStatus: "CP001_014_EDITORIAL_REVIEW_PENDING",
+    chapterFreezeStatus: "CP001_016_EDITORIAL_REVIEW_PENDING",
     pendingEditorialCheckpoints: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
-    atomicAuthorityCount: 3828 + extraCapacity,
+    atomicAuthorityCount: FIXED_AUTHORITIES + idioms.totalAtomicAuthorities + proverbs.totalAtomicAuthorities
+      + CP015_AUTHORITY_COUNT + CP016_AUTHORITY_COUNT + extraCapacity,
     questionFamilyCount: cpDefinitions.reduce((n, cp) => n + cp.families.length, 0),
-    aggregateSemanticCapacity: 9755590464 + CP001_ADDED_CAPACITY + extraCapacity,
+    aggregateSemanticCapacity: FIXED_CAPACITY + idioms.totalSemanticCapacity + proverbs.totalSemanticCapacity
+      + CP015_CAPACITY + CP016_CAPACITY + CP001_ADDED_CAPACITY + extraCapacity,
     humanReviewApproved: false,
     chapterContentComplete: true,
     reviewOnly: false,
@@ -366,7 +378,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       }
       let question = family.generate(generationSeed, difficulty);
       const selector = cp.cpId + "-" + family.familyId;
-      const limit = cp.cpId === "PUN-001-CP001" ? cp001Capacity[family.familyId] : extraLimits.get(selector);
+      const limit = cp.cpId === "PUN-001-CP001" ? cp001Capacity[family.familyId] : batchLimits.get(selector);
       if (used) {
         // Stay in the selected checkpoint and difficulty. Rotate eligible families
         // when a small family runs out, without widening an explicit selector.
@@ -386,14 +398,15 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         );
         used.add(key);
       } else if (limit) {
-        // Only apply this to families with one distinct prompt per ordinal.
+        // Only apply this to families with one distinct prompt and answer per ordinal.
+        const promptKey = () => `${question.stem}\n${question.options[question.correctIndex]}`;
         const seen = seenByFamily.get(selector) ?? new Set<string>();
         if (seen.size >= limit) seen.clear();
-        for (let i = 0; i < seen.size && seen.has(question.stem); i++) {
+        for (let i = 0; i < seen.size && seen.has(promptKey()); i++) {
           generationSeed++;
           question = family.generate(generationSeed, difficulty);
         }
-        seen.add(question.stem);
+        seen.add(promptKey());
         seenByFamily.set(selector, seen);
       }
 

@@ -16,3 +16,6 @@ The audited checkpoint retains all 133 distinct high-confidence proverb concepts
 - Punjabi-only explanation.
 
 No fixed numerical cap is used. Variant donor IDs remain traceable on each authority. No synthetic situation shells are generated. All CP012 authorities remain review material until human editorial approval.
+
+## PSSSB previous-year papers
+PRV-A134 to PRV-A156 come from the same papers (`donorId: "PSSSB-PYQ"`). Situations, distractors and explanations were written for this package. Proverbs whose wording could not be read clearly were left out.
