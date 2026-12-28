@@ -48,7 +48,7 @@ test("noun examples preserve the class and every marked pronoun has a single tar
   }
 });
 
-test("all 19 family selectors replay in review mode without human approval", async () => {
+test("all core family selectors replay in review mode without human approval", async () => {
   for (const [cp, families] of [["CP002", CP002_FAMILIES], ["CP003", CP003_FAMILIES]] as const) {
     for (const f of families) {
       const req = {packageId:"PUN-001", canonicalProblemId:`PUN-001-${cp}-${f.familyId}`,

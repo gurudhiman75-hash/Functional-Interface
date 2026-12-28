@@ -1,3 +1,5 @@
+import { reviewWord } from "./editorial";
+import { practice } from "./CP002-practice";
 import { CP002_AUTHORITIES } from "./CP002-authorities";
 import { CP002_EXTENDED_CORE } from "./CP002-extended-core";
 import { CP002_EXTENDED_HALVANT } from "./CP002-extended-halvant";
@@ -32,12 +34,14 @@ const RAW_CP002_ACTIVE_AUTHORITIES: readonly ActiveSpellingAuthority[] = [
   ...CP002_EDITORIAL_LOAN_A,
   ...CP002_EDITORIAL_LOAN_B,
   ...CP002_EDITORIAL_CLUSTERS,
+  ...practice,
 ] as const;
 
 export const CP002_ACTIVE_AUTHORITIES: readonly ActiveSpellingAuthority[] =
   RAW_CP002_ACTIVE_AUTHORITIES
     .map((authority) => hardenCP002Authority(authority))
-    .map((authority) => hardenCP002LoanwordAuthority(authority));
+    .map((authority) => hardenCP002LoanwordAuthority(authority))
+    .map(reviewWord);
 
 export const CP002_CONTEXT_AUTHORITIES: readonly ActiveSpellingAuthority[] =
   CP002_ACTIVE_AUTHORITIES.filter((authority): authority is ActiveSpellingAuthority & { contextPa: string } =>

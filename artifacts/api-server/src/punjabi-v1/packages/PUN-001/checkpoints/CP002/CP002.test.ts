@@ -11,9 +11,9 @@ const disallowedDistractors = new Set([
   ...CP002_LOANWORD_VARIANT_QUARANTINE,
 ]);
 
-assert.equal(CP002_ACTIVE_AUTHORITIES.length, 375, "CP002 active review corpus must contain exactly 375 authorities");
+assert.equal(CP002_ACTIVE_AUTHORITIES.length, 455, "CP002 active review corpus must contain exactly 455 authorities");
 assert.equal(canonicalForms.size, CP002_ACTIVE_AUTHORITIES.length, "canonical spelling forms must be unique");
-assert.equal(CP002_CONTEXT_AUTHORITIES.length, 252, "contextual families must expose all 45 original + 207 editorial contextual authorities");
+assert.equal(CP002_CONTEXT_AUTHORITIES.length, 332, "contextual families must expose all 45 original + 287 editorial contextual authorities");
 
 for (const authority of CP002_ACTIVE_AUTHORITIES) {
   assert(!authorityIds.has(authority.id), `${authority.id}: duplicate forward-port authority id`);
@@ -44,9 +44,9 @@ for (const [category, count] of Object.entries(categoryCounts)) {
 }
 
 const sampleSizes: Record<string, number> = {
-  F01: 375,
-  F02: 756,
-  F03: 252,
+  F01: 455,
+  F02: 996,
+  F03: 332,
   F04: 1000,
   F05: 1000,
   F06: 2000,
@@ -84,10 +84,10 @@ const hard = CP002_FAMILIES.find((x) => x.familyId === "F04")!.generate(7, "Hard
 assert(hard.metadata.authorityIds.length > easy.metadata.authorityIds.length, "Hard must require broader semantic operation than Easy");
 
 const breadth = getCP002BreadthReport();
-assert.equal(breadth.authorityCount, 375);
-assert.equal(breadth.contextualAuthorityCount, 252);
+assert.equal(breadth.authorityCount, 455);
+assert.equal(breadth.contextualAuthorityCount, 332);
 assert.equal(breadth.categoryCount, 8);
-assert(breadth.capacities.F06 > 9_700_000_000, "four-word detection must exploit the 375-authority combinatorial corpus");
+assert(breadth.capacities.F06 > 9_700_000_000, "four-word detection must exploit the 455-authority combinatorial corpus");
 assert(breadth.totalSemanticCapacity > 9_730_000_000, "CP002 semantic capacity must exceed 9.73 billion content combinations");
 assert.equal(breadth.quarantinedDonorCategory, "TATSAM_TADBHAV");
 

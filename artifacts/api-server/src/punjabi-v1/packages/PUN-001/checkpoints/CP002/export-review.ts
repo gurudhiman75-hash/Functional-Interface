@@ -1,17 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import type { PunjabiGeneratedQuestion } from "../../../../core/types";
-import {
-  generateCP002F01,
-  generateCP002F02,
-  generateCP002F03,
-  generateCP002F04,
-  generateCP002F05,
-  generateCP002F06,
-  generateCP002F07,
-  getCP002BreadthReport,
-} from "./generator";
-
+import { CP002_FAMILIES, CP002_LIMITS, getCP002BreadthReport } from "./generator";
+import { addedFamilies } from "../expansion";
 interface ReviewRow {
   difficulty: "Easy" | "Medium" | "Hard";
   question: PunjabiGeneratedQuestion;
@@ -28,34 +19,13 @@ function spreadSeeds(count: number, capacity: number, phase = 0.5): number[] {
 const breadth = getCP002BreadthReport();
 const rows: ReviewRow[] = [];
 
-// Easy: 80 targets distributed across the complete 375-authority corpus.
-for (const seed of spreadSeeds(80, breadth.capacities.F01)) {
-  rows.push({ difficulty: "Easy", question: generateCP002F01(seed, "Easy") });
+const families=[...CP002_FAMILIES,...addedFamilies("CP002")].sort((a,b)=>a.familyId.localeCompare(b.familyId));
+for(const f of families){
+  const difficulty=f.targetDifficulties[0]!;
+  for(const seed of spreadSeeds(12,CP002_LIMITS[f.familyId]!)){
+    rows.push({difficulty,question:f.generate(seed,difficulty)});
+  }
 }
-
-// Medium: sentence correction and completion traverse the full contextual pool;
-// F06 samples the whole quartet-combination space rather than low-ranked quartets.
-for (const seed of spreadSeeds(40, breadth.capacities.F02, 0.31)) {
-  rows.push({ difficulty: "Medium", question: generateCP002F02(seed, "Medium") });
-}
-for (const seed of spreadSeeds(20, breadth.capacities.F03, 0.67)) {
-  rows.push({ difficulty: "Medium", question: generateCP002F03(seed, "Medium") });
-}
-for (const seed of spreadSeeds(20, breadth.capacities.F06, 0.43)) {
-  rows.push({ difficulty: "Medium", question: generateCP002F06(seed, "Medium") });
-}
-
-// Hard: spread across the complete pair/state spaces for all three operations.
-for (const seed of spreadSeeds(30, breadth.capacities.F04, 0.23)) {
-  rows.push({ difficulty: "Hard", question: generateCP002F04(seed, "Hard") });
-}
-for (const seed of spreadSeeds(30, breadth.capacities.F05, 0.59)) {
-  rows.push({ difficulty: "Hard", question: generateCP002F05(seed, "Hard") });
-}
-for (const seed of spreadSeeds(20, breadth.capacities.F07, 0.79)) {
-  rows.push({ difficulty: "Hard", question: generateCP002F07(seed, "Hard") });
-}
-
 if (rows.length !== 240) throw new Error(`Expected 240 review questions, got ${rows.length}`);
 const fingerprints = new Set(rows.map((row) => row.question.metadata.fingerprint));
 if (fingerprints.size !== rows.length) throw new Error("Review pack contains duplicate semantic fingerprints");
@@ -63,15 +33,15 @@ if (fingerprints.size !== rows.length) throw new Error("Review pack contains dup
 const reviewedAuthorityIds = new Set(rows.flatMap((row) => [...row.question.metadata.authorityIds]));
 const letters = ["A", "B", "C", "D"] as const;
 const out: string[] = [
-  "# PUN-001 CP002 — Exhaustive-Breadth Forward-Port Review Pack",
+  "# PUN-001 CP002 — Spelling Review Pack",
   "",
-  "> REVIEW ONLY — checkpoint HUMAN_APPROVED; authority provenance flags remain REVIEW_PENDING. Question Bank/test/mock/public eligibility stays closed.",
+  "> REVIEW ONLY — expanded content requires manual approval.",
   "",
-  "Distribution: **80 Easy / 80 Medium / 80 Hard**",
+  "Distribution: **48 Easy / 96 Medium / 96 Hard**",
   "",
-  `Active authorities: **${breadth.authorityCount}** · Contextual authorities: **${breadth.contextualAuthorityCount}** · Orthographic categories: **${breadth.categoryCount}** · Semantic families: **7**`,
+  `Active authorities: **${breadth.authorityCount}** · Contextual authorities: **${breadth.contextualAuthorityCount}** · Orthographic categories: **${breadth.categoryCount}** · Question families: **20** · Additional F08 sentences: **123**`,
   "",
-  `Computed semantic capacity: **${breadth.totalSemanticCapacity.toLocaleString("en-US")}** content combinations (option-order permutations excluded).`,
+  `Computed semantic capacity: **${(breadth.totalSemanticCapacity+CP002_LIMITS.F08!).toLocaleString("en-US")}** content combinations (option-order permutations excluded).`,
   "",
   `Reviewer sampling: **stratified across each family's full semantic capacity** · Authorities touched in this pack: **${reviewedAuthorityIds.size}**`,
   "",
