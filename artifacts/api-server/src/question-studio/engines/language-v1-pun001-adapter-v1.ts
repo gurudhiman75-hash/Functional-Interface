@@ -7,7 +7,7 @@ import type {
 } from "../../punjabi-v1/core/types";
 import { CP001_FAMILIES, CP001_ADDED_CAPACITY, CP001_ADDED_WORDS, getCP001BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP001";
 import { CP002_FAMILIES, balancedDiagnosisSeed, spellingDrawSeed, spellingTargets } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP002";
-import { CP003_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP003";
+import { CP003_FAMILIES, getCP003BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP003";
 import { CP004_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP004";
 import { CP005_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP005";
 import { CP006_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP006";
@@ -88,6 +88,7 @@ const finiteSelectors = new Set<string>([
   ...CP015_BATCH_LIMITS.keys(), ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...capacities.keys(),
 ]);
 const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...CP018_BATCH_LIMITS, ...capacities]);
+const cp003Capacity: Record<string, number> = getCP003BreadthReport().capacities;
 const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
 // The chapter runtime generates review candidates. Only an approved version
 // receives the release permissions in admin-question-conversion.
@@ -430,6 +431,34 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         if (!found) throw Object.assign(new Error(
           `No unused ${difficulty} questions remain for ${selection.familyId ?? cp.cpId}. Reduce the count or change the selection.`),
           { statusCode: 409 });
+      } else if (cp.cpId === "PUN-001-CP003" && used && (!selection.familyId || cp003Capacity[family.familyId])) {
+        const mixed = requestedDifficulty === "Mixed" && !selection.familyId && !!selection.cpId;
+        const eligible = selection.familyId ? [family] : cp.families.filter(f =>
+          mixed || f.targetDifficulties.includes(difficulty));
+        const offset = (preliminarySeed - 1) % eligible.length;
+        const countFor = (f: PunjabiFamily) => familyCounts.get("CP003-" + f.familyId) ?? 0;
+        const ordered = eligible.map((_,i) => at(eligible,offset+i)).sort((a,b)=>countFor(a)-countFor(b));
+        let found = false;
+        for (const candidate of ordered) {
+          family = candidate;
+          if (mixed) difficulty = family.targetDifficulties[0]!;
+          const id = family.familyId;
+          const size = cp003Capacity[id] ?? batchLimits.get(cp.cpId+"-"+id);
+          if (!size) continue;
+          const start = stableSeed(`${baseSeed}:${index}:${cp.cpId}:${id}:${difficulty}`);
+          for (let step=0;step<Math.min(size,used.size+1);step++) {
+            generationSeed = start+step;
+            question = family.generate(generationSeed,difficulty);
+            const key = punKey(question.stem,question.options,question.id,question.correctIndex,question.metadata.authorityIds,generationSeed);
+            if (used.has(key)) continue;
+            used.add(key);
+            familyCounts.set("CP003-"+id,countFor(family)+1);
+            found=true;
+            break;
+          }
+          if(found) break;
+        }
+        if(!found) throw Object.assign(new Error(`No unused noun/pronoun tasks remain for ${selection.familyId ?? cp.cpId}. Reduce the count or change the selection.`),{statusCode:409});
       } else if (cp.cpId === "PUN-001-CP002" && used) {
         const mixed = requestedDifficulty === "Mixed" && !selection.familyId && !!selection.cpId;
         const eligible = selection.familyId ? [family] : cp.families.filter(f =>
