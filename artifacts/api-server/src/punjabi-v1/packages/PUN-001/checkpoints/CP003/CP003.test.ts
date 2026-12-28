@@ -61,16 +61,42 @@ for (const paradigm of CP003_PRONOUN_PARADIGMS) {
 
 assert.equal(CP003_FAMILIES.length, 12);
 const sampleSizes: Record<string, number> = {
-  F01: 225, F02: 60, F03: 4, F04: 225, F05: 1000, F06: 60,
-  F07: 40, F08: 32, F09: 1000, F10: 1000, F11: 1000, F12: 1000,
+  F01: 225, F02: 60, F03: 4, F04: 225, F05: 10000, F06: 60,
+  F07: 40, F08: 32, F09: 4950, F10: 1500, F11: 10000, F12: 10000,
 };
 const globalFingerprints = new Set<string>();
+const capacity = getCP003BreadthReport().capacities;
+const nouns = new Map(CP003_NOUN_AUTHORITIES.map(x=>[x.id,x]));
+const pronouns = new Map(CP003_PRONOUN_CONTEXTS.map(x=>[x.id,x]));
+const positions = [0,0,0,0];
 for (const family of CP003_FAMILIES) {
   for (const difficulty of family.targetDifficulties) {
     const local = new Set<string>();
     const sampleSize = sampleSizes[family.familyId]!;
-    for (let seed = 1; seed <= sampleSize; seed++) {
+    for (let i = 0; i < sampleSize; i++) {
+      const seed = Math.floor(i * capacity[family.familyId as keyof typeof capacity] / sampleSize) + 1;
       const q = family.generate(seed, difficulty);
+      positions[q.correctIndex]!++;
+      const ids=q.metadata.authorityIds;
+      const answer=q.options[q.correctIndex];
+      const noun=nouns.get(ids[0]!);
+      const pronoun=pronouns.get(ids[0]!);
+      switch(family.familyId){
+        case "F01": assert.equal(answer,noun!.categoryNamePa); break;
+        case "F02": assert.equal(answer,pronoun!.categoryNamePa); break;
+        case "F04": assert.equal(answer,noun!.word); break;
+        case "F05": {
+          const rows=ids.map(id=>nouns.get(id)!);
+          assert(rows.slice(0,3).every(x=>x.category===rows[0]!.category));
+          assert.notEqual(rows[3]!.category,rows[0]!.category);
+          assert.equal(answer,rows[3]!.word); break;
+        }
+        case "F06": assert.equal(answer,pronoun!.sentence.replace(pronoun!.target,`‘${pronoun!.target}’`)); break;
+        case "F09": assert.equal(answer,ids.map(id=>nouns.get(id)!.word).join(" — ")); break;
+        case "F10": assert.equal(answer,ids.map(id=>pronouns.get(id)!.categoryNamePa).join(" — ")); break;
+        case "F11": assert.equal(answer,`${noun!.categoryNamePa} — ${pronouns.get(ids[1]!)!.categoryNamePa}`); break;
+        case "F12": assert.equal(answer,ids.map(id=>nouns.get(id)!.categoryNamePa).join(" — ")); break;
+      }
       assert.equal(q.options.length, 4, `${q.id}: expected four options`);
       assert.equal(new Set(q.options).size, 4, `${q.id}: options must be unique`);
       assert(q.correctIndex >= 0 && q.correctIndex < 4, `${q.id}: invalid correct index`);
@@ -115,4 +141,4 @@ assert.equal(breadth.capacities.F03, 4);
 assert.equal(breadth.totalSemanticCapacity, 13_702_846);
 
 console.log(`CP003 exhaustive semantic gates passed: ${globalFingerprints.size} generated proof questions`);
-console.log(JSON.stringify(breadth, null, 2));
+console.log(JSON.stringify({...breadth,correctPositions:positions}, null, 2));
