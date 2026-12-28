@@ -1,24 +1,45 @@
 # PUN-001 CP016 — ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ
 
-Status: **REVIEW_ONLY / AWAITING_HUMAN_REVIEW**
+Review only · generator 2.0.0 · 643 distinct prompts in 22 families
 
-Added from the PSSSB Punjabi Qualifying paper analysis. 9 families, 441 questions before option variation.
+The previous 453 prompts included 441 in this directory and 12 in the supplement. F10 now lives here, so the CP016 review export includes every family. F01–F10 retain their selectors and difficulty. Saved Question Bank items are unchanged. The new revision can produce different questions for old seeds.
 
-## Families
-- F01 mark → name — Easy
-- F02 name → mark — Easy
-- F03 which word pair takes a ਜੋੜਨੀ — Easy
-- F04 use → mark — Medium
-- F05 mark → use — Medium
-- F06 mark for a gap in a sentence — Medium
-- F07 ਛੁੱਟ-ਮਰੋੜੀ short forms — Medium
-- F08 correctly punctuated sentence — Medium
-- F09 two statements about uses — Hard
+| Family | Skill | Level | Before | Now |
+|---|---|---|---:|---:|
+| F01 | Identify a symbol | Easy | 13 | 13 |
+| F02 | Select a named mark | Easy | 13 | 13 |
+| F03 | Distinguish hyphenated pairs from ordinary phrases | Easy | 20 | 60 |
+| F04 | Select a mark by function | Medium | 15 | 15 |
+| F05 | Recognize a function | Medium | 15 | 15 |
+| F06 | Insert a missing mark | Medium | 25 | 47 |
+| F07 | Expand and contract ਛੁੱਟ-ਮਰੋੜੀ forms | Medium | 24 | 48 |
+| F08 | Choose a correctly punctuated sentence | Medium | 16 | 44 |
+| F09 | Evaluate two statements | Hard | 300 | 60 |
+| F10 | Supply marks in two sentences | Hard | 12 | 59 |
+| F11 | Repair an incorrect mark | Medium | — | 47 |
+| F12 | Fill three gaps | Hard | — | 12 |
+| F13 | Direct and indirect questions | Medium | — | 16 |
+| F14 | Locate the speaker’s exact words | Medium | — | 16 |
+| F15 | Contrast pauses in lists and clauses | Hard | — | 12 |
+| F16 | Inline and multiline list punctuation | Medium | — | 12 |
+| F17 | Separate a form of address | Easy | — | 16 |
+| F18 | Interpret the scope of ਨਾ | Hard | — | 16 |
+| F19 | Abbreviate titles | Easy | — | 8 |
+| F20 | Match three marks and uses | Hard | — | 30 |
+| F21 | Edit exchanges and short passages | Hard | — | 28 |
+| F22 | Count written punctuation in a given text | Medium | — | 56 |
 
-## Rules
-- Marks with overlapping jobs, such as ਦੁਬਿੰਦੀ and ਡੈਸ਼, are never set against each other.
-- F02, F07 and F08 options can differ only in punctuation. The admin quality check compares them exactly.
-- “How many marks are there” is left out because sources give different counts.
+## Review examples
 
-## Lifecycle
-Questions reach the Question Bank only through manual approval, as with CP001–CP014.
+- F06 previously gave “ਵਾਹ ▢ ਕਿੰਨਾ ਸੋਹਣਾ ਨਜ਼ਾਰਾ ਹੈ” with no final mark. The revised sentence is “ਵਾਹ▢ ਕਿੰਨਾ ਸੋਹਣਾ ਨਜ਼ਾਰਾ ਹੈ।” Only the intended gap remains.
+- F08 now supplies the unpunctuated words before asking for a corrected sentence.
+- F09 uses 60 distinct rule pairs. The explanation identifies which claim needs correcting.
+- F18 contrasts “ਯਾਤਰੀਆਂ ਨੂੰ ਰੋਕੋ ਨਾ, ਜਾਣ ਦਿਓ।” with “ਯਾਤਰੀਆਂ ਨੂੰ ਰੋਕੋ, ਨਾ ਜਾਣ ਦਿਓ।” The comma changes which action is prohibited.
+
+## Checks and limitations
+
+The totals count different prompts. Some source sentences recur in different tasks. Option permutations do not add capacity. Each ordinal keeps its options and fingerprint across seed cycles. The generator records the requested seed and distributes correct positions within one question of parity per family. Family-specific requests beyond unused capacity return 409.
+
+Use the [PSEB Punjabi grammar chapter](https://static.pseb.ac.in/media/1668575281_Punjabi%20Vyakaran%20ate%20lekh%20rachna-6-8.pdf#page=66) for terminology and usage review. The catalog retains its label ਬਿੰਦੀ-ਕਾਮਾ for the semicolon. F15 specifies the intended pause and F16 the list layout. F22 counts individual written marks in the sentence, including each quotation mark separately. It does not ask for a fixed number of punctuation categories.
+
+Manual review remains required, particularly for punctuation with more than one acceptable convention.

@@ -86,5 +86,5 @@ for (const cpId of pkg.cpIds.slice(15)) {
   const next = (await adapter.generate({...sample,count:9,punExcludedKeys:keys})).questions;
   assert.ok(next.every(q=>!keys.includes(punKey(q.stem,q.options))));
 }
-assert.equal(stems.size,360);
-console.log("Passed 360 questions, 20 families and 5 new checkpoint rotations");
+assert.equal(stems.size,348);
+console.log("Passed 348 questions, 19 families and 5 new checkpoint rotations");
