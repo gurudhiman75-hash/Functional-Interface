@@ -19,6 +19,18 @@ import {
 } from "./mensuration-question-studio-delivery-v3";
 import { getQuantV4ExamProfileContract } from "../../../../common/exam-profile";
 
+import { generateMenCp007Wave02Prototype } from "./MEN-002/gap-wave-02/runtime";
+
+// Regression: 12 × 9 × 6 at ₹6/m³ used to produce two ₹648 distractors.
+{
+  const question = generateMenCp007Wave02Prototype("MEN-CP007-W2-PROT-MATERIAL-COST-FROM-VOLUME", "material:1");
+  assert.ok(question.validation.valid);
+  assert.deepEqual(question.exactAnswer, { kind: "RATIONAL", numerator: 3888n, denominator: 1n });
+  assert.equal(new Set(question.options.map(option => option.display)).size, 4);
+  assert.equal(question.options.filter(option => option.isCorrect).length, 1);
+  assert.ok(question.options.some(option => option.misconceptionId === "OMITTED_BREADTH"));
+}
+
 const BANK_ONLY = QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1;
 const REVIEW_ONLY = QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1;
 
