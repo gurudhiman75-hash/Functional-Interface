@@ -49,9 +49,9 @@ test("context set exactly complements existing spelling coverage",()=>{
 });
 test("counts include the registered supplement",()=>{
  const m=pkg.metadata as Record<string,unknown>;
- assert.equal(m.questionFamilyCount,329);
- assert.equal(m.atomicAuthorityCount,7561);
- assert.equal(m.aggregateSemanticCapacity,7976108081193);
+ assert.equal(m.questionFamilyCount,335);
+ assert.equal(m.atomicAuthorityCount,8201);
+ assert.equal(m.aggregateSemanticCapacity,7976108083853);
 });
 for(const set of practiceSets){
  const selector=`PUN-001-${set.cp}-${set.familyId}`;

@@ -1,12 +1,12 @@
 import assert from "node:assert/strict";
 import { checkEveryQuestion } from "../exhaustive-check";
-import { facts, inherited, loans } from "./authorities";
+import { facts, inherited, loans, morePairs } from "./authorities";
 import { CP020_CAPACITY, CP020_FAMILIES } from "./index";
 
 const questions = checkEveryQuestion("CP020", CP020_FAMILIES);
-assert.equal(CP020_CAPACITY, 680);
-assert.equal(CP020_FAMILIES.length, 22);
-assert.equal(new Set(facts.map((x) => x.word)).size, 166);
+assert.equal(CP020_CAPACITY, 3340);
+assert.equal(CP020_FAMILIES.length, 28);
+assert.equal(new Set(facts.map((x) => x.word)).size, 806);
 const seen = new Set<string>(),
   used = new Set<string>();
 for (const q of questions) {
@@ -47,6 +47,23 @@ for (const q of questions) {
   const answer = options[q.correctIndex]!;
   let valid: string[];
   switch (family) {
+    case 23: {
+      const x = word(quoted.at(-1)!);
+      valid = [quoted.length === 2 ? x.origin : x.kind];
+      break;
+    }
+    case 24:
+      valid = options.filter((w) => word(w).kind === word(quoted[0]!).kind);
+      break;
+    case 25:
+      valid = [quoted.map((w) => word(w).kind).join(" / ")];
+      break;
+    case 27:
+      valid = [morePairs.find((x) => x.origin === quoted[0])!.word];
+      break;
+    case 28:
+      valid = [morePairs.find((x) => x.word === quoted[0])!.origin];
+      break;
     case 1:
       valid = [word(quoted.at(-1)!).kind];
       break;
@@ -106,3 +123,15 @@ for (const q of questions) {
   }
   assert.deepEqual(valid, [answer], stem);
 }
+
+assert.equal(new Set([...inherited, ...morePairs].map((f) => f.origin)).size, 112);
+assert.equal(new Set([...inherited, ...morePairs].map((f) => f.word)).size, 112);
+for (const pair of morePairs) {
+  assert.equal(word(pair.word).kind, "ਤਦਭਵ");
+  assert(pair.ref.includes("#Punjabi") || pair.ref.includes(".pdf"));
+}
+const direct = new Set(
+  questions.filter((q) => q.metadata.familyId === "F23").map((q) => q.metadata.authorityIds[0]),
+);
+assert.equal(direct.size, 640);
+for (const f of facts.slice(166)) assert(direct.has(f.id));

@@ -1,3 +1,4 @@
+import { originBatch } from "../pun-origin-selection";
 import { CP020_AUTHORITY_COUNT, CP020_CAPACITY, CP020_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP020";
 import { cpTitles, supplements, capacities, addedCapacity, addedSources } from "../../punjabi-v1/packages/PUN-001/checkpoints/supplement";
 import { punKey } from "../pun-selection";
@@ -93,7 +94,6 @@ const finiteSelectors = new Set<string>([
 ]);
 const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...CP018_BATCH_LIMITS, ...capacities]);
 const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
-const cp020Capacity: Record<string, number> = Object.fromEntries(CP020_FAMILIES.map(f=>[f.familyId,f.semanticCapacity]));
 // The chapter runtime generates review candidates. Only an approved version
 // receives the release permissions in admin-question-conversion.
 const lifecycle = Object.freeze({
@@ -359,6 +359,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
     const cpOffset = stableSeed(`${baseSeed}:cp`) - 1;
     const questions: Record<string, unknown>[] = [];
     const used = request.punExcludedKeys ? new Set(request.punExcludedKeys) : undefined;
+    const selectOrigin = originBatch(used);
     const familyCounts = new Map<string, number>();
     const batchKeys = new Set<string>();
     let spellingIndex = 0;
@@ -433,16 +434,21 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           if(found)break;
         }
         if(!found)throw Object.assign(new Error("No unused CP002 questions remain for this selection."),{statusCode:409});
-      } else if (cp.cpId === "PUN-001-CP001" || cp.cpId === "PUN-001-CP020") {
+      } else if (cp.cpId === "PUN-001-CP020") {
+        const mixed = requestedDifficulty === "Mixed" && !!selection.cpId && !selection.familyId;
+        ({ family, difficulty, generationSeed, question } = selectOrigin(
+          difficulty, mixed, selection.familyId, generationSeed, preliminarySeed - 1,
+        ));
+      } else if (cp.cpId === "PUN-001-CP001") {
         // A different set of choices does not make a repeated prompt fresh.
-        const mixed = requestedDifficulty === "Mixed" && !selection.familyId && !!selection.cpId && (!!used || cp.cpId === "PUN-001-CP020");
+        const mixed = requestedDifficulty === "Mixed" && !selection.familyId && !!selection.cpId && !!used;
         const eligible = selection.familyId ? [family] : cp.families.filter(f =>
           mixed || f.targetDifficulties.includes(difficulty));
         const offset = mixed ? (preliminarySeed - 1) % eligible.length : eligible.indexOf(family);
         const ordered = eligible.map((_, i) => at(eligible, offset + i));
         // Fresh draws cover eligible families before revisiting them. Keep
         // seeded replay order and the whole-chapter difficulty cycle intact.
-        if (used || cp.cpId === "PUN-001-CP020") ordered.sort((a,b) =>
+        if (used) ordered.sort((a,b) =>
           (familyCounts.get(a.familyId) ?? 0) - (familyCounts.get(b.familyId) ?? 0));
         const firstSeed = generationSeed;
         let found = false;
@@ -450,7 +456,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           if (found) break;
           family = candidate;
           if (mixed) difficulty = candidate.targetDifficulties[0]!;
-          const capacity = (cp.cpId === "PUN-001-CP020" ? cp020Capacity : cp001Capacity)[family.familyId]!;
+          const capacity = cp001Capacity[family.familyId]!;
           const attempts = Math.min(capacity, batchKeys.size + (used?.size ?? 0) + 1);
           for (let step = 0; step < attempts; step++) {
             generationSeed = firstSeed + step;

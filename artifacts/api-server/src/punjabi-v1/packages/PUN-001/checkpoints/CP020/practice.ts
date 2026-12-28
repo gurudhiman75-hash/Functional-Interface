@@ -22,7 +22,8 @@ const loan = (g: number, i: number) => at(at(loans, g % 3), i);
 const base = (i: number) => at(inherited, i);
 const pair = (a: string, b: string) => a + " / " + b;
 const mapPair = (a: Fact, b: Fact) => a.origin + " — " + b.word;
-const cause = (a: Fact) => (a.kind === "ਤਦਭਵ" ? "‘" + a.word + "’ ‘" + a.origin + "’ ਦਾ ਤਦਭਵ ਰੂਪ ਹੈ।" : a.note);
+const cause = (a: Fact) =>
+  a.kind === "ਤਦਭਵ" && a.origin !== "ਸੰਸਕ੍ਰਿਤ" ? "‘" + a.word + "’ ‘" + a.origin + "’ ਦਾ ਤਦਭਵ ਰੂਪ ਹੈ।" : a.note;
 const explain = (a: Fact[]) => a.map(cause).join("\n");
 const both = (a: string, b: string, c: string, d: string) => [pair(a, b), pair(c, b), pair(a, d), pair(c, d)];
 const different = (s: string, all: string[], i: number) =>
@@ -372,3 +373,83 @@ family("ਵਰਗ ਤੇ ਭਾਸ਼ਾ ਦੀ ਪਰਖ", "Hard", 32, (i) => {
     [a, b],
   );
 });
+
+import { indexed, attributed, morePairs } from "./authorities";
+// Spread the reference lists across seeds instead of walking one language at a time.
+const pool = shuffle(indexed, 2301);
+const textbooks = shuffle(attributed, 2302);
+family("ਸ਼ਬਦਾਂ ਦੀ ਉਤਪਤੀ ਅਤੇ ਪੁਸਤਕੀ ਵੰਡ", "Easy", 640, (i) => {
+  if (i >= pool.length) {
+    const a = textbooks[i - pool.length]!;
+    const other = shuffle(
+      ["ਦੇਸੀ", "ਫ਼ਾਰਸੀ", "ਅਰਬੀ", "ਅੰਗਰੇਜ਼ੀ", "ਤੁਰਕੀ", "ਪੁਰਤਗਾਲੀ", "ਫ਼ਰਾਂਸੀਸੀ", "ਰੂਸੀ", "ਤਿੱਬਤੀ"].filter(
+        (x) => x !== a.origin,
+      ),
+      i,
+    ).slice(0, 3);
+    return item(
+      "‘" + a.title + "’ ਦੀ ਵੰਡ ਅਨੁਸਾਰ ‘" + a.word + "’ ਕਿਸ ਸੂਚੀ ਵਿੱਚ ਦਿੱਤਾ ਗਿਆ ਹੈ?",
+      [a.origin, ...other],
+      [a],
+    );
+  }
+  const a = pool[i]!;
+  return item("ਮੂਲ ਦੇ ਆਧਾਰ ਉੱਤੇ ‘" + a.word + "’ ਦਾ ਵਰਗ ਪਛਾਣੋ।", first(a.kind, classes), [a]);
+});
+const strata = [0, 1, 3].map((n) => pool.filter((a) => a.kind === classes[n]));
+family("ਵਰਗ ਅਨੁਸਾਰ ਜੋੜੀ ਬਣਾਓ", "Medium", pool.length, (i) => {
+  const a = pool[i]!;
+  const own = strata.find((xs) => xs.includes(a))!;
+  const b = at(own, own.indexOf(a) + 19);
+  const [left, right] = strata.filter((xs) => xs !== own) as [Fact[], Fact[]];
+  const xs = [b, at(left, i), at(right, i + 7), at(i % 2 ? left : right, i + 37)];
+  return item(
+    "‘" + a.word + "’ ਨਾਲ ਕਿਹੜਾ ਸ਼ਬਦ ਰੱਖਿਆਂ ਦੋਵਾਂ ਦਾ ਵਰਗ ਉਤਪਤੀ ਪੱਖੋਂ ਇੱਕੋ ਹੋਵੇਗਾ?",
+    words(xs),
+    [a, ...xs],
+    "‘" + a.word + "’ ਅਤੇ ‘" + b.word + "’ ਦੋਵੇਂ " + a.kind + " ਹਨ। " + a.note + " " + b.note,
+  );
+});
+const partners = shuffle(pool, 2501);
+family("ਦੋ ਵਰਗਾਂ ਦਾ ਮਿਲਾਨ", "Hard", pool.length, (i) => {
+  const a = partners[i]!,
+    b = at(partners, i + 109);
+  return item(
+    list([a, b]) + " ਦੀ ਉਤਪਤੀ ਅਨੁਸਾਰ ਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+    both(a.kind, b.kind, different(a.kind, classes, i), different(b.kind, classes, i + 2)),
+    [a, b],
+  );
+});
+const claims = shuffle(pool, 2601);
+family("ਦੋ ਵਰਗੀਕਰਨਾਂ ਦੀ ਜਾਂਚ", "Hard", pool.length, (i) => {
+  const a = claims[i]!,
+    b = at(claims, i + 43);
+  const describe = (x: Fact, ok: boolean, j: number) => {
+    if (x.kind !== classes[3])
+      return "‘" + x.word + "’ " + (ok ? x.kind : different(x.kind, classes, j)) + " ਹੈ";
+    // Test Arabic origin separately from Persian transmission.
+    const options = x.origin === "ਅਰਬੀ" ? ["ਅਰਬੀ", "ਪੁਰਤਗਾਲੀ", "ਅੰਗਰੇਜ਼ੀ"] : ["ਫ਼ਾਰਸੀ", "ਪੁਰਤਗਾਲੀ", "ਅੰਗਰੇਜ਼ੀ"];
+    const lang = ok ? x.origin : different(x.origin, options, j);
+    return (
+      "‘" + x.word + "’ " + (x.origin === "ਅਰਬੀ" ? "ਦਾ ਮੂਲ " + lang + " ਹੈ" : lang + " ਰਾਹੀਂ ਪੰਜਾਬੀ ਵਿੱਚ ਆਇਆ ਹੈ")
+    );
+  };
+  return statements(describe(a, i % 4 < 2, i), describe(b, i % 2 === 0, Math.floor(i / 4)), i, [a, b]);
+});
+for (const reverse of [false, true]) {
+  family(
+    reverse ? "ਤਦਭਵ ਸ਼ਬਦ ਦੀ ਜੜ੍ਹ" : "ਬਦਲਿਆ ਪੰਜਾਬੀ ਰੂਪ",
+    reverse ? "Medium" : "Easy",
+    morePairs.length,
+    (i) => {
+      const a = morePairs[i]!;
+      const xs = [a, ...[9, 31, 57].map((n) => at(morePairs, i + n))];
+      return item(
+        reverse ? "‘" + a.word + "’ ਦਾ ਸੰਸਕ੍ਰਿਤ ਮੂਲ ਚੁਣੋ।" : "ਸੰਸਕ੍ਰਿਤ ਦੇ ‘" + a.origin + "’ ਦਾ ਤਦਭਵ ਰੂਪ ਕਿਹੜਾ ਹੈ?",
+        xs.map((x) => (reverse ? x.origin : x.word)),
+        xs,
+        a.note,
+      );
+    },
+  );
+}

@@ -69,4 +69,53 @@ export const loans = lists.map((list, j) =>
     );
   }),
 );
-export const facts = [...retained, ...inherited, ...local, ...loans.flat()];
+import { corpus, sources, textbookLists, rootPairs } from "./references";
+export const indexed = corpus.flatMap(([group, page, words]) =>
+  split(words).map((w) => {
+    const ref = page === "entry" ? dictionary + encodeURIComponent(w) + "#Punjabi" : sources[page];
+    const q = "‘" + w + "’ ";
+    if (group === "S") return fact(w, 0, "ਸੰਸਕ੍ਰਿਤ", ref, q + "ਸੰਸਕ੍ਰਿਤ ਤੋਂ ਮੂਲ ਰੂਪ ਵਿੱਚ ਲਿਆ ਗਿਆ ਹੈ। ਇਸ ਲਈ ਇਹ ਤਤਸਮ ਹੈ।");
+    if (group === "T")
+      return fact(
+        w,
+        1,
+        "ਸੰਸਕ੍ਰਿਤ",
+        ref,
+        q + "ਸੰਸਕ੍ਰਿਤ ਤੋਂ ਵਿਕਸਿਤ ਹੋ ਕੇ ਪੰਜਾਬੀ ਵਿੱਚ ਆਇਆ ਹੈ। ਬਦਲੇ ਹੋਏ ਇਸ ਰੂਪ ਨੂੰ ਤਦਭਵ ਕਹਿੰਦੇ ਹਨ।",
+      );
+    const lang = group === "A" ? "ਅਰਬੀ" : group === "P" ? "ਫ਼ਾਰਸੀ" : "ਅੰਗਰੇਜ਼ੀ";
+    const why =
+      group === "A"
+        ? "ਦਾ ਮੂਲ ਅਰਬੀ ਹੈ।"
+        : group === "P"
+          ? "ਪੰਜਾਬੀ ਵਿੱਚ ਫ਼ਾਰਸੀ ਤੋਂ ਆਇਆ ਹੈ।"
+          : "ਪੰਜਾਬੀ ਵਿੱਚ ਅੰਗਰੇਜ਼ੀ ਰਾਹੀਂ ਆਇਆ ਹੈ।";
+    return fact(w, 3, lang, ref, q + why + " ਇਸ ਲਈ ਇਹ ਵਿਦੇਸ਼ੀ ਸ਼ਬਦ ਹੈ।");
+  }),
+);
+export const attributed = textbookLists.flatMap(([page, label, words]) =>
+  split(words).map((w) => {
+    const title = page === "book" ? "ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਦਾ ਵਿਆਕਰਣ" : "ਪੰਜਾਬੀ ਪਹਿਲਾ ਭਾਗ";
+    return {
+      ...fact(
+        w,
+        label === "ਦੇਸੀ" ? 2 : 3,
+        label,
+        sources[page],
+        "‘" + title + "’ ਵਿੱਚ ‘" + w + "’ ਨੂੰ " + label + " ਸ਼ਬਦਾਂ ਦੀ ਸੂਚੀ ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ ਹੈ।",
+      ),
+      title,
+    };
+  }),
+);
+export const morePairs = split(rootPairs).map((pair) => {
+  const [w, root] = pair.split(":") as [string, string];
+  const a = indexed.find((x) => x.word === w)!;
+  return {
+    ...a,
+    origin: root,
+    ref: a.ref === book ? book : dictionary + encodeURIComponent(w) + "#Punjabi",
+    note: "‘" + w + "’ ਦਾ ਸੰਸਕ੍ਰਿਤ ਮੂਲ ‘" + root + "’ ਹੈ। ਸਮੇਂ ਨਾਲ ਰੂਪ ਬਦਲਣ ਕਰਕੇ ‘" + w + "’ ਤਦਭਵ ਹੈ।",
+  };
+});
+export const facts = [...retained, ...inherited, ...local, ...loans.flat(), ...indexed, ...attributed];
