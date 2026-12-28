@@ -68,9 +68,26 @@ const globalFingerprints = new Set<string>();
 for (const family of CP003_FAMILIES) {
   for (const difficulty of family.targetDifficulties) {
     const local = new Set<string>();
+    const positions = [0, 0, 0, 0];
     const sampleSize = sampleSizes[family.familyId]!;
     for (let seed = 1; seed <= sampleSize; seed++) {
       const q = family.generate(seed, difficulty);
+      positions[q.correctIndex] = positions[q.correctIndex]! + 1;
+      if (family.familyId === "F12") {
+        const triples = q.options.map(option => option.split(" — "));
+        for (const triple of triples) assert.equal(new Set(triple).size, 3);
+        for (const column of [0,1,2]) {
+          const labels = triples.map(t => t[column]);
+          assert.equal(new Set(labels).size, 2);
+          assert.equal(labels.filter(v => v === labels[0]).length, 2);
+        }
+        const expected = q.metadata.authorityIds.map(id =>
+          CP003_NOUN_AUTHORITIES.find(n => n.id === id)!.categoryNamePa);
+        assert.equal(q.options[q.correctIndex], expected.join(" — "));
+      }
+      if (family.familyId === "F07" && /^PAR-0[5-8]-KARTA$/.test(q.metadata.authorityIds[0]!)) {
+        assert(q.options.includes("ਇਹ") && q.options.includes("ਉਹ"));
+      }
       assert.equal(q.options.length, 4, `${q.id}: expected four options`);
       assert.equal(new Set(q.options).size, 4, `${q.id}: options must be unique`);
       assert(q.correctIndex >= 0 && q.correctIndex < 4, `${q.id}: invalid correct index`);
@@ -90,6 +107,7 @@ for (const family of CP003_FAMILIES) {
       assert(!globalFingerprints.has(q.metadata.fingerprint), `${q.id}: cross-family semantic fingerprint collision`);
       globalFingerprints.add(q.metadata.fingerprint);
     }
+    assert(Math.max(...positions) - Math.min(...positions) <= 1, family.familyId);
     assert.equal(local.size, sampleSize, `${family.familyId}: semantic sample must be unique`);
   }
 }

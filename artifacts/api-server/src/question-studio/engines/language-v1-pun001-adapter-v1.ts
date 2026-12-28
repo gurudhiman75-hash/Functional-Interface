@@ -7,7 +7,7 @@ import type {
 } from "../../punjabi-v1/core/types";
 import { CP001_FAMILIES, CP001_ADDED_CAPACITY, CP001_ADDED_WORDS, getCP001BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP001";
 import { CP002_FAMILIES, CP002_LIMITS, getCP002BreadthReport, balancedDiagnosisSeed } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP002";
-import { CP003_FAMILIES, getCP003BreadthReport, contextCount, contextCapacity } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP003";
+import { CP003_FAMILIES, cp003RetryStride, getCP003BreadthReport, contextCount, contextCapacity } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP003";
 import { CP004_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP004";
 import { CP005_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP005";
 import { CP006_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP006";
@@ -452,9 +452,10 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           const capacity = isCP3
             ? cp003Capacity[family.familyId] ?? batchLimits.get(cp.cpId + "-" + family.familyId)!
             : cp001Capacity[family.familyId]!;
+          const stride = isCP3 ? cp003RetryStride(capacity) : 1;
           const attempts = Math.min(capacity, batchKeys.size + (used?.size ?? 0) + 1);
           for (let step = 0; step < attempts; step++) {
-            generationSeed = firstSeed + step;
+            generationSeed = firstSeed + (step * stride) % capacity;
             question = family.generate(generationSeed, difficulty);
             const stem = question.stem.normalize("NFC").trim();
             if (!isCP3 && batchKeys.has(stem)) continue;

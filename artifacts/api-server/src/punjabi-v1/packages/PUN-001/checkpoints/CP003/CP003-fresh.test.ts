@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { CP003_FAMILIES, getCP003BreadthReport } from "./generator";
+import { CP003_FAMILIES, cp003RetryStride, getCP003BreadthReport } from "./generator";
 import { addedFamilies, extraLimits } from "../expansion";
 import { punKey, checkPunBatch } from "../../../../../question-studio/pun-selection";
 
@@ -10,6 +10,10 @@ let count = 0;
 for (const family of families) {
   const id = family.familyId;
   const size = limits[id] ?? extraLimits.get("PUN-001-CP003-F13")!;
+  const stride = cp003RetryStride(size);
+  let a = size, b = stride;
+  while (b) [a,b] = [b,a % b];
+  assert.equal(a, 1, id + " retries must cover every rank");
   const keys = new Set<string>();
   const n = Math.min(10000, size);
   for (let i = 0; i < n; i++) {
@@ -22,6 +26,12 @@ for (const family of families) {
         const values = q.options.map(o => o.split(" — ")[side]);
         assert.equal(new Set(values).size, 2);
         assert.equal(values.filter(v => v === values[0]).length, 2);
+      }
+    }
+    if (id === "F12") {
+      for (const column of [0,1,2]) {
+        const values = q.options.map(o => o.split(" — ")[column]);
+        assert.equal(values.filter(v => v === values[q.correctIndex]).length, 2);
       }
     }
     assert.ok(q.options[q.correctIndex]);

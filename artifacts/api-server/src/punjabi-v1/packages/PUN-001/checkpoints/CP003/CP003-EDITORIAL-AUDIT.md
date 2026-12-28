@@ -29,3 +29,10 @@ Node 24 with a local TypeScript import resolver and the CP003 portion of expansi
 - CP003-evidence.test.ts checked all 537 evidence rows, including 18 alternative forms, and every added answer against the authored mapping. It checks source links and inherited codes offline. It does not query external pages.
 - The isolated adapter selection loop repeated a fixed seed for ten batches of 25 per mode. No repeated keys within each mode. Mixed covered all 20 families. Easy exhausted after 441 tasks and F03 after four.
 - export-review.ts produced 240 samples, 80 per difficulty, across all 20 families. Full application build, integration suite and database tests were not run.
+
+## Follow-up on answer clues and retries
+
+- In 10,000 evenly spaced F12 ranks, 9,090 originally had at least one column in which only the correct option contained the right class. After the edit there were zero. Swapping two classes and varying the third leaves two possible answers per column.
+- F07 keeps both demonstratives in near/far subject questions. F07 and F08 contrast parallel forms. F09 rotates distractor classes. Consecutive blocks of four seeds in the core generator use each answer position once. Random Studio draws can still be uneven.
+- A repeated fixed seed with 25 exclusions in each of F05, F09–F12 and F18–F20 reused at least one source in the same position in 195 of 200 replacements before and 3 after in the isolated selector. The stride guarantees full rank traversal. It does not exclude every shared source.
+- Compared 47,168 sampled core ranks to d8071f4. Stems and correct answer texts were unchanged. Option positions and distractors can change with this revision.
