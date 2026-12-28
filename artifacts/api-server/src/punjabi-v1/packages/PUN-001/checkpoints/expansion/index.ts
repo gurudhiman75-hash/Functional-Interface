@@ -9,13 +9,13 @@ import {spellingContexts} from "./spelling";
 const targets=new Map(CP002_ACTIVE_AUTHORITIES.map((x,i)=>[x.id,{x,i}] as const));
 const spelling:PracticeSet={
   cp:"CP002", familyId:"F08", name:"ਵਾਕ ਵਿੱਚ ਸ਼ੁੱਧ ਸ਼ਬਦ", subtype:"SPELLING_IN_NEW_CONTEXT", difficulty:"Medium",
-  rows:spellingContexts.map(([id,word,sentence],index):PracticeRow=>{
+  rows:spellingContexts.map(([id,word,sentence]):PracticeRow=>{
     const source=targets.get(id);
     if(!source||source.x.correct!==word||sentence.split(word).length!==2)
       throw new Error(`Invalid CP002 spelling context ${id}`);
     const [a,b,c]=source.x.incorrect;
     const blank=sentence.replace(word,"___");
-    const stem=[`ਵਾਕ “${blank}” ਦੀ ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸ਼ੁੱਧ ਸ਼ਬਦ ਚੁਣੋ।`,`ਵਾਕ “${blank}” ਦੀ ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਭਾਵ ਅਨੁਸਾਰ ਢੁਕਵਾਂ ਸ਼ੁੱਧ ਰੂਪ ਚੁਣੋ।`,`ਸ਼ੁੱਧ ਸ਼ਬਦ ਚੁਣ ਕੇ ਵਾਕ “${blank}” ਪੂਰਾ ਕਰੋ।`][index%3]!;
+    const stem=`“${blank}”\nਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸ਼ੁੱਧ ਸ਼ਬਦ ਚੁਣੋ।`;
     const note=generateCP002F01(source.i+1,"Easy").explanation;
     return [`CP002-EX-${id}`,stem,word,a!,b!,c!,`${sentence} ${note}`];
   }),
