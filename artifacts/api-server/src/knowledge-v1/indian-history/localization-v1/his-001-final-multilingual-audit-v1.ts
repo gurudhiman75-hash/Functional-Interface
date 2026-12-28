@@ -49,7 +49,7 @@ fail(new Set(HIS_001_FINAL_CP_IDS_V1).size===24,"HIS-001 CP IDs must be unique")
 fail(new Set(english.map(q=>q.questionId)).size===1434,"HIS-001 English question IDs must be unique");
 const uniqueFactIds=new Set(english.flatMap(q=>q.sourceFactIds));
 // 1379 at the freeze; the questions replaced in Dec 2026 each carry their own fact ID.
-fail(uniqueFactIds.size===1450,"HIS-001 final corpus must expose 1450 unique canonical fact IDs; found "+uniqueFactIds.size);
+fail(uniqueFactIds.size===1460,"HIS-001 final corpus must expose 1460 unique canonical fact IDs; found "+uniqueFactIds.size);
 fail(new Set(english.map(q=>q.cpId)).size===24,"HIS-001 English corpus must expose 24 CPs");
 fail(HIS_001_FINAL_QL_IDS_V1.length===239,"HIS-001 must expose 239 permanent QLs; found "+HIS_001_FINAL_QL_IDS_V1.length);
 

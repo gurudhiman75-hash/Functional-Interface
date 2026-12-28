@@ -8567,6 +8567,102 @@
    ]
   }
  },
+ "HIS-CP013-V1-016": {
+  "en": {
+   "stem": "Which British official drew up the Mahalwari system in 1822?",
+   "options": [
+    "Thomas Munro",
+    "Holt Mackenzie",
+    "John Shore",
+    "Alexander Read"
+   ],
+   "explanation": "Revenue was settled with the village or estate, called a mahal."
+  },
+  "hi": {
+   "stem": "1822 में महालवारी व्यवस्था की योजना किस ब्रिटिश अधिकारी ने बनाई?",
+   "options": [
+    "थॉमस मुनरो",
+    "होल्ट मैकेंजी",
+    "जॉन शोर",
+    "अलेक्जेंडर रीड"
+   ],
+   "explanation": "इसमें राजस्व गाँव या जागीर के साथ तय होता था, जिसे महाल कहते थे।"
+  },
+  "pa": {
+   "stem": "1822 ਵਿੱਚ ਮਹਾਲਵਾਰੀ ਪ੍ਰਬੰਧ ਦੀ ਯੋਜਨਾ ਕਿਹੜੇ ਬ੍ਰਿਟਿਸ਼ ਅਧਿਕਾਰੀ ਨੇ ਬਣਾਈ?",
+   "options": [
+    "ਥਾਮਸ ਮੁਨਰੋ",
+    "ਹੋਲਟ ਮੈਕੇਂਜ਼ੀ",
+    "ਜੌਨ ਸ਼ੋਰ",
+    "ਅਲੈਗਜ਼ੈਂਡਰ ਰੀਡ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਮਾਲੀਆ ਪਿੰਡ ਜਾਂ ਜਾਗੀਰ ਨਾਲ ਤੈਅ ਹੁੰਦਾ ਸੀ, ਜਿਸ ਨੂੰ ਮਹਾਲ ਕਹਿੰਦੇ ਸਨ।"
+  }
+ },
+ "HIS-CP013-V1-021": {
+  "en": {
+   "stem": "What share of the collected revenue did zamindars keep under the Permanent Settlement?",
+   "options": [
+    "One-eleventh",
+    "One-half",
+    "One-fourth",
+    "One-third"
+   ],
+   "explanation": "The remaining ten-elevenths went to the Company."
+  },
+  "hi": {
+   "stem": "स्थायी बंदोबस्त में वसूले गए राजस्व का कितना भाग जमींदार रखते थे?",
+   "options": [
+    "ग्यारहवाँ भाग",
+    "आधा भाग",
+    "चौथा भाग",
+    "तीसरा भाग"
+   ],
+   "explanation": "शेष दस-ग्यारहवाँ भाग कंपनी को मिलता था।"
+  },
+  "pa": {
+   "stem": "ਸਥਾਈ ਬੰਦੋਬਸਤ ਵਿੱਚ ਉਗਰਾਹੇ ਮਾਲੀਏ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਜ਼ਿਮੀਂਦਾਰ ਰੱਖਦੇ ਸਨ?",
+   "options": [
+    "ਗਿਆਰ੍ਹਵਾਂ ਹਿੱਸਾ",
+    "ਅੱਧਾ ਹਿੱਸਾ",
+    "ਚੌਥਾ ਹਿੱਸਾ",
+    "ਤੀਜਾ ਹਿੱਸਾ"
+   ],
+   "explanation": "ਬਾਕੀ ਦਸ ਹਿੱਸੇ ਕੰਪਨੀ ਨੂੰ ਮਿਲਦੇ ਸਨ।"
+  }
+ },
+ "HIS-CP013-V1-022": {
+  "en": {
+   "stem": "What was the 'Sunset Law' under the Permanent Settlement?",
+   "options": [
+    "Fields could be ploughed until sunset",
+    "Courts had to close at sunset",
+    "Markets were banned after sunset",
+    "Revenue had to be paid by sunset on a fixed day"
+   ],
+   "explanation": "An estate whose dues were unpaid was put up for auction."
+  },
+  "hi": {
+   "stem": "स्थायी बंदोबस्त में 'सूर्यास्त कानून' क्या था?",
+   "options": [
+    "सूर्यास्त तक ही खेत जोते जा सकते थे",
+    "अदालतें सूर्यास्त पर बंद करनी होती थीं",
+    "सूर्यास्त के बाद बाजार लगाना मना था",
+    "तय दिन सूर्यास्त तक राजस्व जमा करना होता था"
+   ],
+   "explanation": "राजस्व न देने पर जमींदारी नीलाम कर दी जाती थी।"
+  },
+  "pa": {
+   "stem": "ਸਥਾਈ ਬੰਦੋਬਸਤ ਵਿੱਚ 'ਸੂਰਜ ਡੁੱਬਣ ਦਾ ਕਾਨੂੰਨ' ਕੀ ਸੀ?",
+   "options": [
+    "ਸੂਰਜ ਡੁੱਬਣ ਤੱਕ ਹੀ ਖੇਤ ਵਾਹੇ ਜਾ ਸਕਦੇ ਸਨ",
+    "ਕਚਹਿਰੀਆਂ ਸੂਰਜ ਡੁੱਬਣ ਵੇਲੇ ਬੰਦ ਕਰਨੀਆਂ ਪੈਂਦੀਆਂ ਸਨ",
+    "ਸੂਰਜ ਡੁੱਬਣ ਤੋਂ ਬਾਅਦ ਮੰਡੀ ਲਾਉਣੀ ਮਨ੍ਹਾ ਸੀ",
+    "ਮਿੱਥੇ ਦਿਨ ਸੂਰਜ ਡੁੱਬਣ ਤੱਕ ਮਾਲੀਆ ਦੇਣਾ ਪੈਂਦਾ ਸੀ"
+   ],
+   "explanation": "ਮਾਲੀਆ ਨਾ ਦੇਣ ਉੱਤੇ ਜ਼ਿਮੀਂਦਾਰੀ ਨਿਲਾਮ ਕਰ ਦਿੱਤੀ ਜਾਂਦੀ ਸੀ।"
+  }
+ },
  "HIS-CP013-V1-023": {
   "en": {
    "stem": "Who was the first Governor-General of India under the Charter Act of 1833?",
@@ -8631,6 +8727,70 @@
    "explanation": "ਕਾਰਨਵਾਲਿਸ ਨੇ ਸੇਵਾਵਾਂ ਨੂੰ ਨਵੇਂ ਸਿਰੇ ਤੋਂ ਸੰਗਠਿਤ ਕੀਤਾ ਅਤੇ ਭ੍ਰਿਸ਼ਟਾਚਾਰ ਘਟਾਉਣ ਲਈ ਤਨਖਾਹਾਂ ਵਧਾਈਆਂ।"
   }
  },
+ "HIS-CP013-V1-026": {
+  "en": {
+   "stem": "Who set up police circles (thanas) under a daroga in Bengal?",
+   "options": [
+    "Warren Hastings",
+    "Lord Mayo",
+    "Robert Clive",
+    "Lord Cornwallis"
+   ],
+   "explanation": "The zamindars lost their policing powers."
+  },
+  "hi": {
+   "stem": "बंगाल में दारोगा के अधीन पुलिस थाने किसने बनाए?",
+   "options": [
+    "वारेन हेस्टिंग्स",
+    "लॉर्ड मेयो",
+    "रॉबर्ट क्लाइव",
+    "लॉर्ड कॉर्नवालिस"
+   ],
+   "explanation": "जमींदारों के पुलिस अधिकार समाप्त हो गए।"
+  },
+  "pa": {
+   "stem": "ਬੰਗਾਲ ਵਿੱਚ ਦਰੋਗੇ ਦੇ ਅਧੀਨ ਪੁਲਿਸ ਥਾਣੇ ਕਿਸ ਨੇ ਬਣਾਏ?",
+   "options": [
+    "ਵਾਰਨ ਹੇਸਟਿੰਗਜ਼",
+    "ਲਾਰਡ ਮੇਓ",
+    "ਰਾਬਰਟ ਕਲਾਈਵ",
+    "ਲਾਰਡ ਕਾਰਨਵਾਲਿਸ"
+   ],
+   "explanation": "ਜ਼ਿਮੀਂਦਾਰਾਂ ਦੇ ਪੁਲਿਸ ਅਧਿਕਾਰ ਖ਼ਤਮ ਹੋ ਗਏ।"
+  }
+ },
+ "HIS-CP013-V1-027": {
+  "en": {
+   "stem": "Which Viceroy began the transfer of some finances to the provinces in 1870?",
+   "options": [
+    "Lord Lytton",
+    "Lord Canning",
+    "Lord Mayo",
+    "Lord Dufferin"
+   ],
+   "explanation": "It was the first step towards financial decentralisation."
+  },
+  "hi": {
+   "stem": "1870 में प्रांतों को कुछ वित्त सौंपने की शुरुआत किस वायसराय ने की?",
+   "options": [
+    "लॉर्ड लिटन",
+    "लॉर्ड कैनिंग",
+    "लॉर्ड मेयो",
+    "लॉर्ड डफरिन"
+   ],
+   "explanation": "यह वित्तीय विकेंद्रीकरण की ओर पहला कदम था।"
+  },
+  "pa": {
+   "stem": "1870 ਵਿੱਚ ਸੂਬਿਆਂ ਨੂੰ ਕੁਝ ਵਿੱਤ ਸੌਂਪਣ ਦੀ ਸ਼ੁਰੂਆਤ ਕਿਹੜੇ ਵਾਇਸਰਾਏ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਲਾਰਡ ਲਿਟਨ",
+    "ਲਾਰਡ ਕੈਨਿੰਗ",
+    "ਲਾਰਡ ਮੇਓ",
+    "ਲਾਰਡ ਡਫ਼ਰਿਨ"
+   ],
+   "explanation": "ਇਹ ਵਿੱਤੀ ਤਾਕਤ ਸੂਬਿਆਂ ਨੂੰ ਵੰਡਣ ਵੱਲ ਪਹਿਲਾ ਕਦਮ ਸੀ।"
+  }
+ },
  "HIS-CP013-V1-028": {
   "en": {
    "stem": "Which British officer led the campaign to end Thuggee in the 1830s?",
@@ -8661,6 +8821,166 @@
     "ਅਲੈਗਜ਼ੈਂਡਰ ਰੀਡ"
    ],
    "explanation": "ਉਸ ਵੇਲੇ ਲਾਰਡ ਵਿਲੀਅਮ ਬੈਂਟਿੰਕ ਗਵਰਨਰ-ਜਨਰਲ ਸੀ। ਠੱਗ ਯਾਤਰੀਆਂ ਨੂੰ ਲੁੱਟ ਕੇ ਮਾਰਨ ਵਾਲੇ ਗਿਰੋਹ ਸਨ।"
+  }
+ },
+ "HIS-CP013-V1-030": {
+  "en": {
+   "stem": "At which place in England were the Company's civil servants trained from 1806?",
+   "options": [
+    "Oxford",
+    "Manchester",
+    "Liverpool",
+    "Haileybury"
+   ],
+   "explanation": "The East India College there closed in the 1850s, after open examinations began."
+  },
+  "hi": {
+   "stem": "1806 से कंपनी के सिविल सेवकों को इंग्लैंड में कहाँ प्रशिक्षण मिलता था?",
+   "options": [
+    "ऑक्सफोर्ड",
+    "मैनचेस्टर",
+    "लिवरपूल",
+    "हेलीबरी"
+   ],
+   "explanation": "खुली परीक्षा शुरू होने के बाद 1850 के दशक में यह कॉलेज बंद हो गया।"
+  },
+  "pa": {
+   "stem": "1806 ਤੋਂ ਕੰਪਨੀ ਦੇ ਸਿਵਲ ਅਧਿਕਾਰੀਆਂ ਨੂੰ ਇੰਗਲੈਂਡ ਵਿੱਚ ਕਿੱਥੇ ਸਿਖਲਾਈ ਮਿਲਦੀ ਸੀ?",
+   "options": [
+    "ਆਕਸਫੋਰਡ",
+    "ਮੈਨਚੈਸਟਰ",
+    "ਲਿਵਰਪੂਲ",
+    "ਹੇਲੀਬਰੀ"
+   ],
+   "explanation": "ਖੁੱਲ੍ਹੀ ਪ੍ਰੀਖਿਆ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਬਾਅਦ 1850 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਇਹ ਕਾਲਜ ਬੰਦ ਹੋ ਗਿਆ।"
+  }
+ },
+ "HIS-CP013-V1-031": {
+  "en": {
+   "stem": "Who was the first Indian to enter the Indian Civil Service?",
+   "options": [
+    "Surendranath Banerjea",
+    "Subhas Chandra Bose",
+    "Satyendranath Tagore",
+    "R. C. Dutt"
+   ],
+   "explanation": "He passed the examination in London in 1863."
+  },
+  "hi": {
+   "stem": "भारतीय सिविल सेवा में आने वाले पहले भारतीय कौन थे?",
+   "options": [
+    "सुरेंद्रनाथ बनर्जी",
+    "सुभाष चंद्र बोस",
+    "सत्येंद्रनाथ टैगोर",
+    "आर. सी. दत्त"
+   ],
+   "explanation": "उन्होंने 1863 में लंदन में यह परीक्षा पास की।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤੀ ਸਿਵਲ ਸੇਵਾ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਪਹਿਲੇ ਭਾਰਤੀ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਸੁਰੇਂਦਰਨਾਥ ਬੈਨਰਜੀ",
+    "ਸੁਭਾਸ਼ ਚੰਦਰ ਬੋਸ",
+    "ਸਤਿੰਦਰਨਾਥ ਟੈਗੋਰ",
+    "ਆਰ. ਸੀ. ਦੱਤ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੇ 1863 ਵਿੱਚ ਲੰਡਨ ਵਿੱਚ ਇਹ ਪ੍ਰੀਖਿਆ ਪਾਸ ਕੀਤੀ।"
+  }
+ },
+ "HIS-CP013-V1-032": {
+  "en": {
+   "stem": "Which Act first allowed Christian missionaries to come to India freely?",
+   "options": [
+    "Regulating Act, 1773",
+    "Charter Act, 1813",
+    "Pitt's India Act, 1784",
+    "Charter Act, 1793"
+   ],
+   "explanation": "It also ended the Company's monopoly of trade with India, except in tea."
+  },
+  "hi": {
+   "stem": "किस अधिनियम ने पहली बार ईसाई मिशनरियों को भारत आने की छूट दी?",
+   "options": [
+    "रेगुलेटिंग एक्ट, 1773",
+    "चार्टर एक्ट, 1813",
+    "पिट्स इंडिया एक्ट, 1784",
+    "चार्टर एक्ट, 1793"
+   ],
+   "explanation": "इसने चाय को छोड़कर भारत के व्यापार पर कंपनी का एकाधिकार भी समाप्त किया।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਐਕਟ ਨੇ ਪਹਿਲੀ ਵਾਰ ਈਸਾਈ ਮਿਸ਼ਨਰੀਆਂ ਨੂੰ ਭਾਰਤ ਆਉਣ ਦੀ ਖੁੱਲ੍ਹ ਦਿੱਤੀ?",
+   "options": [
+    "ਰੇਗੂਲੇਟਿੰਗ ਐਕਟ, 1773",
+    "ਚਾਰਟਰ ਐਕਟ, 1813",
+    "ਪਿਟਸ ਇੰਡੀਆ ਐਕਟ, 1784",
+    "ਚਾਰਟਰ ਐਕਟ, 1793"
+   ],
+   "explanation": "ਇਸ ਨੇ ਚਾਹ ਨੂੰ ਛੱਡ ਕੇ ਭਾਰਤ ਦੇ ਵਪਾਰ ਉੱਤੇ ਕੰਪਨੀ ਦਾ ਏਕਾਧਿਕਾਰ ਵੀ ਖ਼ਤਮ ਕੀਤਾ।"
+  }
+ },
+ "HIS-CP013-V1-033": {
+  "en": {
+   "stem": "Which Act ended the Company's monopoly of trade with China?",
+   "options": [
+    "Charter Act, 1833",
+    "Charter Act, 1813",
+    "Charter Act, 1853",
+    "Pitt's India Act, 1784"
+   ],
+   "explanation": "After it the Company was only a ruling body, not a trading one."
+  },
+  "hi": {
+   "stem": "किस अधिनियम ने चीन के व्यापार पर कंपनी का एकाधिकार समाप्त किया?",
+   "options": [
+    "चार्टर एक्ट, 1833",
+    "चार्टर एक्ट, 1813",
+    "चार्टर एक्ट, 1853",
+    "पिट्स इंडिया एक्ट, 1784"
+   ],
+   "explanation": "इसके बाद कंपनी व्यापारिक नहीं, केवल प्रशासनिक संस्था रह गई।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਐਕਟ ਨੇ ਚੀਨ ਦੇ ਵਪਾਰ ਉੱਤੇ ਕੰਪਨੀ ਦਾ ਏਕਾਧਿਕਾਰ ਖ਼ਤਮ ਕੀਤਾ?",
+   "options": [
+    "ਚਾਰਟਰ ਐਕਟ, 1833",
+    "ਚਾਰਟਰ ਐਕਟ, 1813",
+    "ਚਾਰਟਰ ਐਕਟ, 1853",
+    "ਪਿਟਸ ਇੰਡੀਆ ਐਕਟ, 1784"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਕੰਪਨੀ ਵਪਾਰਕ ਨਹੀਂ, ਸਿਰਫ਼ ਰਾਜ ਚਲਾਉਣ ਵਾਲੀ ਸੰਸਥਾ ਰਹਿ ਗਈ।"
+  }
+ },
+ "HIS-CP013-V1-035": {
+  "en": {
+   "stem": "Who was the first Chief Justice of the Supreme Court at Calcutta?",
+   "options": [
+    "William Jones",
+    "Philip Francis",
+    "Elijah Impey",
+    "Robert Chambers"
+   ],
+   "explanation": "The court was set up in 1774 under the Regulating Act."
+  },
+  "hi": {
+   "stem": "कलकत्ता के सर्वोच्च न्यायालय के पहले मुख्य न्यायाधीश कौन थे?",
+   "options": [
+    "विलियम जोन्स",
+    "फिलिप फ्रांसिस",
+    "एलिजा इम्पे",
+    "रॉबर्ट चैंबर्स"
+   ],
+   "explanation": "यह न्यायालय रेगुलेटिंग एक्ट के तहत 1774 में बना।"
+  },
+  "pa": {
+   "stem": "ਕਲਕੱਤੇ ਦੀ ਸੁਪਰੀਮ ਕੋਰਟ ਦੇ ਪਹਿਲੇ ਮੁੱਖ ਜੱਜ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਵਿਲੀਅਮ ਜੋਨਜ਼",
+    "ਫਿਲਿਪ ਫ਼ਰਾਂਸਿਸ",
+    "ਅਲੀਜਾ ਇੰਪੇ",
+    "ਰਾਬਰਟ ਚੈਂਬਰਜ਼"
+   ],
+   "explanation": "ਇਹ ਅਦਾਲਤ ਰੇਗੂਲੇਟਿੰਗ ਐਕਟ ਹੇਠ 1774 ਵਿੱਚ ਬਣੀ।"
   }
  },
  "HIS-CP013-V1-037": {
@@ -8747,6 +9067,38 @@
    "explanation": "ਰਿਪਨ ਦੇ 1882 ਦੇ ਮਤੇ ਨਾਲ ਚੁਣੇ ਹੋਏ ਗੈਰ-ਸਰਕਾਰੀ ਮੈਂਬਰਾਂ ਵਾਲੇ ਸਥਾਨਕ ਬੋਰਡ ਬਣੇ।"
   }
  },
+ "HIS-CP013-V1-045": {
+  "en": {
+   "stem": "Which Indian industry was hurt most by machine-made goods from Britain?",
+   "options": [
+    "Handloom weaving",
+    "Shipbuilding",
+    "Paper making",
+    "Leather work"
+   ],
+   "explanation": "Cheap Lancashire cloth took over the Indian market."
+  },
+  "hi": {
+   "stem": "ब्रिटेन के मशीनी माल से किस भारतीय उद्योग को सबसे अधिक नुकसान हुआ?",
+   "options": [
+    "हथकरघा बुनाई",
+    "जहाज निर्माण",
+    "कागज निर्माण",
+    "चमड़े का काम"
+   ],
+   "explanation": "लंकाशायर का सस्ता कपड़ा भारतीय बाजार पर छा गया।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਿਟੇਨ ਦੇ ਮਸ਼ੀਨੀ ਮਾਲ ਨਾਲ ਕਿਹੜੇ ਭਾਰਤੀ ਉਦਯੋਗ ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਨੁਕਸਾਨ ਹੋਇਆ?",
+   "options": [
+    "ਹੱਥ-ਖੱਡੀ ਬੁਣਾਈ",
+    "ਜਹਾਜ਼ ਬਣਾਉਣਾ",
+    "ਕਾਗ਼ਜ਼ ਬਣਾਉਣਾ",
+    "ਚਮੜੇ ਦਾ ਕੰਮ"
+   ],
+   "explanation": "ਲੰਕਾਸ਼ਾਇਰ ਦਾ ਸਸਤਾ ਕੱਪੜਾ ਭਾਰਤੀ ਮੰਡੀ ਉੱਤੇ ਛਾ ਗਿਆ।"
+  }
+ },
  "HIS-CP013-V1-047": {
   "en": {
    "stem": "What did the Ilbert Bill of 1883 propose?",
@@ -8782,27 +9134,33 @@
  "HIS-CP013-V1-048": {
   "en": {
    "options": [
-    "Seller of machines and buyer of raw materials",
-    "Buyer of British goods and seller of raw materials",
-    "Industrial rival protected by British laws",
-    "Country cut off from all overseas trade"
-   ]
+    "1 per cent",
+    "5 per cent",
+    "12 per cent",
+    "20 per cent"
+   ],
+   "stem": "Under the guarantee system, what yearly return was promised to British railway companies in India?",
+   "explanation": "Any shortfall was paid from Indian revenue."
   },
   "hi": {
    "options": [
-    "मशीनों का निर्यातक और कच्चे माल का आयातक",
-    "ब्रिटिश माल का बाजार और कच्चे माल का स्रोत",
-    "ब्रिटिश कानूनों से संरक्षित औद्योगिक प्रतिद्वंद्वी",
-    "समुद्री व्यापार से पूरी तरह कटा देश"
-   ]
+    "1 प्रतिशत",
+    "5 प्रतिशत",
+    "12 प्रतिशत",
+    "20 प्रतिशत"
+   ],
+   "stem": "गारंटी प्रणाली में भारत की ब्रिटिश रेल कंपनियों को कितने वार्षिक लाभ का वचन दिया गया?",
+   "explanation": "कमी होने पर भुगतान भारतीय राजस्व से होता था।"
   },
   "pa": {
    "options": [
-    "ਮਸ਼ੀਨਾਂ ਵੇਚਣ ਵਾਲਾ ਅਤੇ ਕੱਚਾ ਮਾਲ ਖਰੀਦਣ ਵਾਲਾ",
-    "ਅੰਗਰੇਜ਼ੀ ਮਾਲ ਦੀ ਮੰਡੀ ਅਤੇ ਕੱਚੇ ਮਾਲ ਦਾ ਸਰੋਤ",
-    "ਅੰਗਰੇਜ਼ੀ ਕਾਨੂੰਨਾਂ ਨਾਲ ਸੁਰੱਖਿਅਤ ਸਨਅਤੀ ਵਿਰੋਧੀ",
-    "ਸਮੁੰਦਰੀ ਵਪਾਰ ਤੋਂ ਪੂਰੀ ਤਰ੍ਹਾਂ ਕੱਟਿਆ ਦੇਸ਼"
-   ]
+    "1 ਫ਼ੀਸਦੀ",
+    "5 ਫ਼ੀਸਦੀ",
+    "12 ਫ਼ੀਸਦੀ",
+    "20 ਫ਼ੀਸਦੀ"
+   ],
+   "stem": "ਗਾਰੰਟੀ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਭਾਰਤ ਦੀਆਂ ਬ੍ਰਿਟਿਸ਼ ਰੇਲ ਕੰਪਨੀਆਂ ਨੂੰ ਕਿੰਨੇ ਸਾਲਾਨਾ ਲਾਭ ਦਾ ਵਾਅਦਾ ਕੀਤਾ ਗਿਆ?",
+   "explanation": "ਘਾਟਾ ਪੈਣ ਉੱਤੇ ਪੈਸਾ ਭਾਰਤੀ ਮਾਲੀਏ ਵਿੱਚੋਂ ਦਿੱਤਾ ਜਾਂਦਾ ਸੀ।"
   }
  },
  "HIS-CP013-V1-050": {
@@ -8901,6 +9259,38 @@
    "explanation": "1872 ਵਿੱਚ ਲਾਰਡ ਮੇਓ ਦੇ ਸਮੇਂ ਅਧੂਰੀ ਜਨਗਣਨਾ ਹੋਈ ਸੀ। 1881 ਤੋਂ ਆਮ ਤੌਰ ਤੇ ਹਰ ਦਸ ਸਾਲ ਬਾਅਦ ਜਨਗਣਨਾ ਦੀ ਰੀਤ ਹੈ।"
   }
  },
+ "HIS-CP013-V1-053": {
+  "en": {
+   "stem": "The Strachey Commission, appointed in 1878, was about which problem?",
+   "options": [
+    "Famine",
+    "Education",
+    "Police",
+    "Press freedom"
+   ],
+   "explanation": "It was set up by Lord Lytton. Its report led to the Famine Code."
+  },
+  "hi": {
+   "stem": "1878 में बना स्ट्रेची आयोग किस समस्या से जुड़ा था?",
+   "options": [
+    "अकाल",
+    "शिक्षा",
+    "पुलिस",
+    "प्रेस की स्वतंत्रता"
+   ],
+   "explanation": "इसे लॉर्ड लिटन ने बनाया। इसकी रिपोर्ट से अकाल संहिता बनी।"
+  },
+  "pa": {
+   "stem": "1878 ਵਿੱਚ ਬਣਿਆ ਸਟ੍ਰੇਚੀ ਕਮਿਸ਼ਨ ਕਿਹੜੀ ਸਮੱਸਿਆ ਨਾਲ ਜੁੜਿਆ ਸੀ?",
+   "options": [
+    "ਕਾਲ",
+    "ਸਿੱਖਿਆ",
+    "ਪੁਲਿਸ",
+    "ਪ੍ਰੈੱਸ ਦੀ ਆਜ਼ਾਦੀ"
+   ],
+   "explanation": "ਇਹ ਲਾਰਡ ਲਿਟਨ ਨੇ ਬਣਾਇਆ। ਇਸ ਦੀ ਰਿਪੋਰਟ ਤੋਂ ਕਾਲ ਨਾਲ ਨਜਿੱਠਣ ਦੇ ਨਿਯਮ ਬਣੇ।"
+  }
+ },
  "HIS-CP013-V1-054": {
   "en": {
    "stem": "The first Law Commission, which drafted the Indian Penal Code, was headed by whom?",
@@ -8933,6 +9323,38 @@
    "explanation": "ਸੰਹਿਤਾ 1860 ਵਿੱਚ ਪਾਸ ਹੋਈ ਅਤੇ 1862 ਵਿੱਚ ਲਾਗੂ ਹੋਈ। 2024 ਵਿੱਚ ਭਾਰਤੀ ਨਿਆਂ ਸੰਹਿਤਾ ਨੇ ਇਸਦੀ ਥਾਂ ਲਈ।"
   }
  },
+ "HIS-CP013-V1-055": {
+  "en": {
+   "stem": "Under which Governor-General did the railway, telegraph and modern postal system begin in India?",
+   "options": [
+    "Lord Wellesley",
+    "Lord Hastings",
+    "Lord Dalhousie",
+    "Lord Curzon"
+   ],
+   "explanation": "He served from 1848 to 1856."
+  },
+  "hi": {
+   "stem": "भारत में रेल, तार और आधुनिक डाक व्यवस्था किस गवर्नर-जनरल के समय शुरू हुई?",
+   "options": [
+    "लॉर्ड वेलेजली",
+    "लॉर्ड हेस्टिंग्स",
+    "लॉर्ड डलहौजी",
+    "लॉर्ड कर्जन"
+   ],
+   "explanation": "वे 1848 से 1856 तक पद पर रहे।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਰੇਲ, ਤਾਰ ਅਤੇ ਆਧੁਨਿਕ ਡਾਕ ਪ੍ਰਬੰਧ ਕਿਹੜੇ ਗਵਰਨਰ-ਜਨਰਲ ਵੇਲੇ ਸ਼ੁਰੂ ਹੋਏ?",
+   "options": [
+    "ਲਾਰਡ ਵੈਲਜ਼ਲੀ",
+    "ਲਾਰਡ ਹੇਸਟਿੰਗਜ਼",
+    "ਲਾਰਡ ਡਲਹੌਜ਼ੀ",
+    "ਲਾਰਡ ਕਰਜ਼ਨ"
+   ],
+   "explanation": "ਉਹ 1848 ਤੋਂ 1856 ਤੱਕ ਅਹੁਦੇ ਉੱਤੇ ਰਹੇ।"
+  }
+ },
  "HIS-CP013-V1-056": {
   "en": {
    "options": [
@@ -8957,6 +9379,38 @@
     "ਦੋਵੇਂ ਪੂਰੇ ਪਿੰਡ ਨਾਲ ਹੋਏ",
     "ਦੋਵੇਂ ਸਿੱਧੇ ਕਿਸਾਨਾਂ ਨਾਲ ਹੋਏ"
    ]
+  }
+ },
+ "HIS-CP013-V1-057": {
+  "en": {
+   "stem": "Where was India's first jute mill set up in 1855?",
+   "options": [
+    "Rishra",
+    "Kanpur",
+    "Surat",
+    "Jamshedpur"
+   ],
+   "explanation": "Rishra is on the Hooghly in West Bengal."
+  },
+  "hi": {
+   "stem": "1855 में भारत की पहली जूट मिल कहाँ लगी?",
+   "options": [
+    "रिसड़ा",
+    "कानपुर",
+    "सूरत",
+    "जमशेदपुर"
+   ],
+   "explanation": "रिसड़ा पश्चिम बंगाल में हुगली के किनारे है।"
+  },
+  "pa": {
+   "stem": "1855 ਵਿੱਚ ਭਾਰਤ ਦੀ ਪਹਿਲੀ ਪਟਸਨ ਮਿੱਲ ਕਿੱਥੇ ਲੱਗੀ?",
+   "options": [
+    "ਰਿਸ਼ੜਾ",
+    "ਕਾਨਪੁਰ",
+    "ਸੂਰਤ",
+    "ਜਮਸ਼ੇਦਪੁਰ"
+   ],
+   "explanation": "ਰਿਸ਼ੜਾ ਪੱਛਮੀ ਬੰਗਾਲ ਵਿੱਚ ਹੁਗਲੀ ਦੇ ਕੰਢੇ ਹੈ।"
   }
  },
  "HIS-CP013-V1-058": {
@@ -9075,6 +9529,70 @@
    ]
   }
  },
+ "HIS-CP014-V1-013": {
+  "en": {
+   "stem": "Who led the plan for the Revolt of 1857 in Assam and was hanged in 1858?",
+   "options": [
+    "Maniram Dewan",
+    "Kunwar Singh",
+    "Tirot Sing",
+    "Khan Bahadur Khan"
+   ],
+   "explanation": "He was also one of the first Indian tea planters."
+  },
+  "hi": {
+   "stem": "असम में 1857 के विद्रोह की योजना किसने बनाई और 1858 में किसे फाँसी दी गई?",
+   "options": [
+    "मनीराम दीवान",
+    "कुँवर सिंह",
+    "तीरोत सिंह",
+    "खान बहादुर खाँ"
+   ],
+   "explanation": "वे चाय के पहले भारतीय बागान मालिकों में भी थे।"
+  },
+  "pa": {
+   "stem": "ਅਸਾਮ ਵਿੱਚ 1857 ਦੇ ਵਿਦਰੋਹ ਦੀ ਯੋਜਨਾ ਕਿਸ ਨੇ ਬਣਾਈ, ਜਿਸ ਨੂੰ 1858 ਵਿੱਚ ਫਾਂਸੀ ਹੋਈ?",
+   "options": [
+    "ਮਨੀਰਾਮ ਦੀਵਾਨ",
+    "ਕੁੰਵਰ ਸਿੰਘ",
+    "ਤਿਰੋਤ ਸਿੰਘ",
+    "ਖ਼ਾਨ ਬਹਾਦਰ ਖ਼ਾਨ"
+   ],
+   "explanation": "ਉਹ ਚਾਹ ਦੇ ਪਹਿਲੇ ਭਾਰਤੀ ਬਾਗ਼ ਮਾਲਕਾਂ ਵਿੱਚੋਂ ਵੀ ਸਨ।"
+  }
+ },
+ "HIS-CP014-V1-026": {
+  "en": {
+   "stem": "Which British commander recaptured Lucknow in March 1858?",
+   "options": [
+    "John Nicholson",
+    "Hugh Rose",
+    "Robert Clive",
+    "Colin Campbell"
+   ],
+   "explanation": "Hugh Rose led the fighting at Jhansi and Gwalior."
+  },
+  "hi": {
+   "stem": "मार्च 1858 में लखनऊ पर दोबारा कब्जा किस ब्रिटिश सेनापति ने किया?",
+   "options": [
+    "जॉन निकलसन",
+    "ह्यू रोज",
+    "रॉबर्ट क्लाइव",
+    "कॉलिन कैंपबेल"
+   ],
+   "explanation": "झाँसी और ग्वालियर में सेना का नेतृत्व ह्यू रोज ने किया।"
+  },
+  "pa": {
+   "stem": "ਮਾਰਚ 1858 ਵਿੱਚ ਲਖਨਊ ਉੱਤੇ ਮੁੜ ਕਬਜ਼ਾ ਕਿਹੜੇ ਬ੍ਰਿਟਿਸ਼ ਸੈਨਾਪਤੀ ਨੇ ਕੀਤਾ?",
+   "options": [
+    "ਜੌਨ ਨਿਕਲਸਨ",
+    "ਹਿਊ ਰੋਜ਼",
+    "ਰਾਬਰਟ ਕਲਾਈਵ",
+    "ਕੌਲਿਨ ਕੈਂਪਬੈੱਲ"
+   ],
+   "explanation": "ਝਾਂਸੀ ਅਤੇ ਗਵਾਲੀਅਰ ਵਿੱਚ ਫੌਜ ਦੀ ਅਗਵਾਈ ਹਿਊ ਰੋਜ਼ ਨੇ ਕੀਤੀ।"
+  }
+ },
  "HIS-CP014-V1-029": {
   "en": {
    "options": [
@@ -9099,6 +9617,70 @@
     "ਮੁਗਲ ਬਾਦਸ਼ਾਹ ਨੂੰ ਗੱਦੀ ਵਾਪਸ ਮਿਲੀ",
     "ਭਾਰਤ ਨੂੰ ਡੋਮੀਨੀਅਨ ਦਰਜਾ ਮਿਲਿਆ"
    ]
+  }
+ },
+ "HIS-CP014-V1-031": {
+  "en": {
+   "stem": "Who founded the Atmiya Sabha at Calcutta?",
+   "options": [
+    "Keshab Chandra Sen",
+    "Debendranath Tagore",
+    "Raja Rammohan Roy",
+    "Henry Derozio"
+   ],
+   "explanation": "It was a circle of friends who opposed idol worship and social evils."
+  },
+  "hi": {
+   "stem": "कलकत्ता में आत्मीय सभा की स्थापना किसने की?",
+   "options": [
+    "केशवचंद्र सेन",
+    "देवेंद्रनाथ टैगोर",
+    "राजा राममोहन राय",
+    "हेनरी डेरोजियो"
+   ],
+   "explanation": "यह मूर्तिपूजा और सामाजिक बुराइयों का विरोध करने वाले मित्रों की सभा थी।"
+  },
+  "pa": {
+   "stem": "ਕਲਕੱਤੇ ਵਿੱਚ ਆਤਮੀਯ ਸਭਾ ਕਿਸ ਨੇ ਕਾਇਮ ਕੀਤੀ?",
+   "options": [
+    "ਕੇਸ਼ਵ ਚੰਦਰ ਸੇਨ",
+    "ਦੇਬੇਂਦਰਨਾਥ ਟੈਗੋਰ",
+    "ਰਾਜਾ ਰਾਮਮੋਹਨ ਰਾਏ",
+    "ਹੈਨਰੀ ਡੇਰੋਜ਼ੀਓ"
+   ],
+   "explanation": "ਇਹ ਮੂਰਤੀ ਪੂਜਾ ਅਤੇ ਸਮਾਜਿਕ ਬੁਰਾਈਆਂ ਦਾ ਵਿਰੋਧ ਕਰਨ ਵਾਲੇ ਦੋਸਤਾਂ ਦੀ ਸਭਾ ਸੀ।"
+  }
+ },
+ "HIS-CP014-V1-032": {
+  "en": {
+   "stem": "Who founded the Tattvabodhini Sabha in 1839?",
+   "options": [
+    "Rammohan Roy",
+    "Debendranath Tagore",
+    "Keshab Chandra Sen",
+    "Dayananda Saraswati"
+   ],
+   "explanation": "He later joined and revived the Brahmo Samaj."
+  },
+  "hi": {
+   "stem": "1839 में तत्त्वबोधिनी सभा की स्थापना किसने की?",
+   "options": [
+    "राममोहन राय",
+    "देवेंद्रनाथ टैगोर",
+    "केशवचंद्र सेन",
+    "दयानंद सरस्वती"
+   ],
+   "explanation": "बाद में वे ब्रह्म समाज में आए और उसे नया जीवन दिया।"
+  },
+  "pa": {
+   "stem": "1839 ਵਿੱਚ ਤੱਤਵਬੋਧਿਨੀ ਸਭਾ ਕਿਸ ਨੇ ਕਾਇਮ ਕੀਤੀ?",
+   "options": [
+    "ਰਾਮਮੋਹਨ ਰਾਏ",
+    "ਦੇਬੇਂਦਰਨਾਥ ਟੈਗੋਰ",
+    "ਕੇਸ਼ਵ ਚੰਦਰ ਸੇਨ",
+    "ਦਯਾਨੰਦ ਸਰਸਵਤੀ"
+   ],
+   "explanation": "ਬਾਅਦ ਵਿੱਚ ਉਹ ਬ੍ਰਹਮ ਸਮਾਜ ਵਿੱਚ ਆਏ ਅਤੇ ਉਸ ਵਿੱਚ ਨਵੀਂ ਜਾਨ ਪਾਈ।"
   }
  },
  "HIS-CP014-V1-033": {
@@ -9197,6 +9779,70 @@
    "explanation": "ਹਿਊ ਰੋਜ਼ ਰਾਣੀ ਲਕਸ਼ਮੀਬਾਈ ਵਿਰੁੱਧ ਲੜਿਆ ਅਤੇ ਕੌਲਿਨ ਕੈਂਪਬੈੱਲ ਨੇ ਲਖਨਊ ਵਾਪਸ ਲਿਆ।"
   }
  },
+ "HIS-CP014-V1-036": {
+  "en": {
+   "stem": "Who founded the Prarthana Samaj at Bombay in 1867?",
+   "options": [
+    "Jyotirao Phule",
+    "Atmaram Pandurang",
+    "Gopal Krishna Gokhale",
+    "Dayananda Saraswati"
+   ],
+   "explanation": "M. G. Ranade and R. G. Bhandarkar later led it."
+  },
+  "hi": {
+   "stem": "1867 में बंबई में प्रार्थना समाज की स्थापना किसने की?",
+   "options": [
+    "ज्योतिराव फुले",
+    "आत्माराम पांडुरंग",
+    "गोपाल कृष्ण गोखले",
+    "दयानंद सरस्वती"
+   ],
+   "explanation": "बाद में एम. जी. रानाडे और आर. जी. भंडारकर ने इसका नेतृत्व किया।"
+  },
+  "pa": {
+   "stem": "1867 ਵਿੱਚ ਬੰਬਈ ਵਿੱਚ ਪ੍ਰਾਰਥਨਾ ਸਮਾਜ ਕਿਸ ਨੇ ਕਾਇਮ ਕੀਤਾ?",
+   "options": [
+    "ਜੋਤੀਰਾਓ ਫੂਲੇ",
+    "ਆਤਮਾਰਾਮ ਪਾਂਡੁਰੰਗ",
+    "ਗੋਪਾਲ ਕ੍ਰਿਸ਼ਨ ਗੋਖਲੇ",
+    "ਦਯਾਨੰਦ ਸਰਸਵਤੀ"
+   ],
+   "explanation": "ਬਾਅਦ ਵਿੱਚ ਐੱਮ. ਜੀ. ਰਾਨਾਡੇ ਅਤੇ ਆਰ. ਜੀ. ਭੰਡਾਰਕਰ ਨੇ ਇਸ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।"
+  }
+ },
+ "HIS-CP014-V1-037": {
+  "en": {
+   "stem": "Whose efforts led to the Widows' Remarriage Act of 1856?",
+   "options": [
+    "Ishwar Chandra Vidyasagar",
+    "Rammohan Roy",
+    "Swami Vivekananda",
+    "Sayyid Ahmad Khan"
+   ],
+   "explanation": "He used the Hindu scriptures to argue for widow remarriage."
+  },
+  "hi": {
+   "stem": "1856 का विधवा पुनर्विवाह अधिनियम किसके प्रयासों से बना?",
+   "options": [
+    "ईश्वरचंद्र विद्यासागर",
+    "राममोहन राय",
+    "स्वामी विवेकानंद",
+    "सैयद अहमद खाँ"
+   ],
+   "explanation": "उन्होंने शास्त्रों के आधार पर विधवा विवाह का पक्ष रखा।"
+  },
+  "pa": {
+   "stem": "1856 ਦਾ ਵਿਧਵਾ ਮੁੜ-ਵਿਆਹ ਐਕਟ ਕਿਸ ਦੇ ਯਤਨਾਂ ਨਾਲ ਬਣਿਆ?",
+   "options": [
+    "ਈਸ਼ਵਰ ਚੰਦਰ ਵਿਦਿਆਸਾਗਰ",
+    "ਰਾਮਮੋਹਨ ਰਾਏ",
+    "ਸਵਾਮੀ ਵਿਵੇਕਾਨੰਦ",
+    "ਸੱਯਦ ਅਹਿਮਦ ਖ਼ਾਨ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੇ ਧਾਰਮਿਕ ਗ੍ਰੰਥਾਂ ਦੇ ਅਧਾਰ ਉੱਤੇ ਵਿਧਵਾ ਵਿਆਹ ਦਾ ਪੱਖ ਰੱਖਿਆ।"
+  }
+ },
  "HIS-CP014-V1-038": {
   "en": {
    "stem": "Who wrote 'Satyarth Prakash'?",
@@ -9227,6 +9873,70 @@
     "ਦਯਾਨੰਦ ਸਰਸਵਤੀ"
    ],
    "explanation": "ਦਯਾਨੰਦ ਨੇ ਆਰੀਆ ਸਮਾਜ ਦੀ ਸਥਾਪਨਾ ਕੀਤੀ। ਉਹਨਾਂ ਦਾ ਨਾਅਰਾ ਸੀ 'ਵੇਦਾਂ ਵੱਲ ਮੁੜੋ'।"
+  }
+ },
+ "HIS-CP014-V1-039": {
+  "en": {
+   "stem": "Which Governor-General banned sati in 1829?",
+   "options": [
+    "Lord Dalhousie",
+    "Lord Wellesley",
+    "Lord William Bentinck",
+    "Lord Ripon"
+   ],
+   "explanation": "The ban came through Regulation XVII. Rammohan Roy had campaigned for it."
+  },
+  "hi": {
+   "stem": "1829 में सती प्रथा पर रोक किस गवर्नर-जनरल ने लगाई?",
+   "options": [
+    "लॉर्ड डलहौजी",
+    "लॉर्ड वेलेजली",
+    "लॉर्ड विलियम बेंटिंक",
+    "लॉर्ड रिपन"
+   ],
+   "explanation": "यह रोक विनियम 17 से लगी। राममोहन राय ने इसके लिए अभियान चलाया था।"
+  },
+  "pa": {
+   "stem": "1829 ਵਿੱਚ ਸਤੀ ਦੀ ਰਸਮ ਉੱਤੇ ਰੋਕ ਕਿਹੜੇ ਗਵਰਨਰ-ਜਨਰਲ ਨੇ ਲਾਈ?",
+   "options": [
+    "ਲਾਰਡ ਡਲਹੌਜ਼ੀ",
+    "ਲਾਰਡ ਵੈਲਜ਼ਲੀ",
+    "ਲਾਰਡ ਵਿਲੀਅਮ ਬੈਂਟਿੰਕ",
+    "ਲਾਰਡ ਰਿਪਨ"
+   ],
+   "explanation": "ਇਹ ਰੋਕ ਰੈਗੂਲੇਸ਼ਨ 17 ਨਾਲ ਲੱਗੀ। ਰਾਮਮੋਹਨ ਰਾਏ ਨੇ ਇਸ ਲਈ ਮੁਹਿੰਮ ਚਲਾਈ ਸੀ।"
+  }
+ },
+ "HIS-CP014-V1-040": {
+  "en": {
+   "stem": "Where is the headquarters of the Ramakrishna Mission?",
+   "options": [
+    "Shantiniketan",
+    "Belur Math",
+    "Adyar",
+    "Pondicherry"
+   ],
+   "explanation": "Swami Vivekananda founded the Mission in 1897."
+  },
+  "hi": {
+   "stem": "रामकृष्ण मिशन का मुख्यालय कहाँ है?",
+   "options": [
+    "शांतिनिकेतन",
+    "बेलूर मठ",
+    "अड्यार",
+    "पांडिचेरी"
+   ],
+   "explanation": "स्वामी विवेकानंद ने 1897 में इस मिशन की स्थापना की।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਕ੍ਰਿਸ਼ਨ ਮਿਸ਼ਨ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਸ਼ਾਂਤੀਨਿਕੇਤਨ",
+    "ਬੇਲੂਰ ਮੱਠ",
+    "ਅਡਯਾਰ",
+    "ਪਾਂਡੀਚੇਰੀ"
+   ],
+   "explanation": "ਸਵਾਮੀ ਵਿਵੇਕਾਨੰਦ ਨੇ 1897 ਵਿੱਚ ਇਹ ਮਿਸ਼ਨ ਕਾਇਮ ਕੀਤਾ।"
   }
  },
  "HIS-CP014-V1-041": {
@@ -9325,6 +10035,38 @@
    "explanation": "ਉਹਨਾਂ ਨੇ ਏਝਵਾ ਭਾਈਚਾਰੇ ਲਈ ਕੰਮ ਕੀਤਾ। ਉਹਨਾਂ ਦੇ ਵਿਚਾਰ ਫੈਲਾਉਣ ਲਈ 1903 ਵਿੱਚ ਐਸ.ਐਨ.ਡੀ.ਪੀ. ਯੋਗਮ ਬਣਿਆ।"
   }
  },
+ "HIS-CP014-V1-044": {
+  "en": {
+   "stem": "What was the original name of Swami Dayananda Saraswati?",
+   "options": [
+    "Narendranath Datta",
+    "Mool Shankar",
+    "Gadadhar Chattopadhyay",
+    "Munshi Ram"
+   ],
+   "explanation": "He was born at Tankara in Gujarat and founded the Arya Samaj in 1875."
+  },
+  "hi": {
+   "stem": "स्वामी दयानंद सरस्वती का मूल नाम क्या था?",
+   "options": [
+    "नरेंद्रनाथ दत्त",
+    "मूल शंकर",
+    "गदाधर चट्टोपाध्याय",
+    "मुंशी राम"
+   ],
+   "explanation": "उनका जन्म गुजरात के टंकारा में हुआ और उन्होंने 1875 में आर्य समाज बनाया।"
+  },
+  "pa": {
+   "stem": "ਸਵਾਮੀ ਦਯਾਨੰਦ ਸਰਸਵਤੀ ਦਾ ਅਸਲ ਨਾਮ ਕੀ ਸੀ?",
+   "options": [
+    "ਨਰੇਂਦਰਨਾਥ ਦੱਤ",
+    "ਮੂਲ ਸ਼ੰਕਰ",
+    "ਗਦਾਧਰ ਚੱਟੋਪਾਧਿਆਏ",
+    "ਮੁਨਸ਼ੀ ਰਾਮ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਦਾ ਜਨਮ ਗੁਜਰਾਤ ਦੇ ਟੰਕਾਰਾ ਵਿੱਚ ਹੋਇਆ ਅਤੇ ਉਹਨਾਂ ਨੇ 1875 ਵਿੱਚ ਆਰੀਆ ਸਮਾਜ ਬਣਾਇਆ।"
+  }
+ },
  "HIS-CP014-V1-045": {
   "en": {
    "stem": "Who led the Kuka (Namdhari) movement in Punjab?",
@@ -9421,6 +10163,70 @@
    "explanation": "ਇਹ ਸੰਸਥਾ ਭਾਰਤੀਆਂ ਨੂੰ ਲੋਕ ਸੇਵਾ ਲਈ ਤਿਆਰ ਕਰਦੀ ਸੀ। ਇਸਦੀ ਸਥਾਪਨਾ ਪੂਨਾ ਵਿੱਚ ਹੋਈ।"
   }
  },
+ "HIS-CP014-V1-048": {
+  "en": {
+   "stem": "Who founded the Gurukul at Kangri, near Haridwar, in 1902?",
+   "options": [
+    "Lala Hansraj",
+    "Swami Shraddhanand",
+    "Lala Lajpat Rai",
+    "Swami Vivekananda"
+   ],
+   "explanation": "His earlier name was Munshi Ram. Lala Hansraj led the DAV wing."
+  },
+  "hi": {
+   "stem": "1902 में हरिद्वार के पास कांगड़ी में गुरुकुल किसने बनाया?",
+   "options": [
+    "लाला हंसराज",
+    "स्वामी श्रद्धानंद",
+    "लाला लाजपत राय",
+    "स्वामी विवेकानंद"
+   ],
+   "explanation": "उनका पहला नाम मुंशी राम था। लाला हंसराज डीएवी पक्ष के नेता थे।"
+  },
+  "pa": {
+   "stem": "1902 ਵਿੱਚ ਹਰਿਦੁਆਰ ਕੋਲ ਕਾਂਗੜੀ ਵਿੱਚ ਗੁਰੂਕੁਲ ਕਿਸ ਨੇ ਬਣਾਇਆ?",
+   "options": [
+    "ਲਾਲਾ ਹੰਸਰਾਜ",
+    "ਸਵਾਮੀ ਸ਼ਰਧਾਨੰਦ",
+    "ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ",
+    "ਸਵਾਮੀ ਵਿਵੇਕਾਨੰਦ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਦਾ ਪਹਿਲਾ ਨਾਮ ਮੁਨਸ਼ੀ ਰਾਮ ਸੀ। ਲਾਲਾ ਹੰਸਰਾਜ ਡੀ.ਏ.ਵੀ. ਧੜੇ ਦੇ ਆਗੂ ਸਨ।"
+  }
+ },
+ "HIS-CP014-V1-049": {
+  "en": {
+   "stem": "In which city did Swami Vivekananda speak at the Parliament of Religions in 1893?",
+   "options": [
+    "Chicago",
+    "London",
+    "Paris",
+    "New York"
+   ],
+   "explanation": "He spoke about Hinduism and religious tolerance."
+  },
+  "hi": {
+   "stem": "1893 में स्वामी विवेकानंद ने विश्व धर्म संसद में किस नगर में भाषण दिया?",
+   "options": [
+    "शिकागो",
+    "लंदन",
+    "पेरिस",
+    "न्यूयॉर्क"
+   ],
+   "explanation": "वे हिंदू धर्म और धार्मिक सहनशीलता पर बोले।"
+  },
+  "pa": {
+   "stem": "1893 ਵਿੱਚ ਸਵਾਮੀ ਵਿਵੇਕਾਨੰਦ ਨੇ ਵਿਸ਼ਵ ਧਰਮ ਸੰਸਦ ਵਿੱਚ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਭਾਸ਼ਣ ਦਿੱਤਾ?",
+   "options": [
+    "ਸ਼ਿਕਾਗੋ",
+    "ਲੰਡਨ",
+    "ਪੈਰਿਸ",
+    "ਨਿਊਯਾਰਕ"
+   ],
+   "explanation": "ਉਹ ਹਿੰਦੂ ਧਰਮ ਅਤੇ ਧਾਰਮਿਕ ਸਹਿਣਸ਼ੀਲਤਾ ਬਾਰੇ ਬੋਲੇ।"
+  }
+ },
  "HIS-CP014-V1-050": {
   "en": {
    "stem": "Who founded the Nirankari reform movement among the Sikhs in the 19th century?",
@@ -9451,6 +10257,38 @@
     "ਬਾਬਾ ਦਿਆਲ ਦਾਸ"
    ],
    "explanation": "ਉਹਨਾਂ ਨੇ ਮੂਰਤੀ ਪੂਜਾ ਦਾ ਵਿਰੋਧ ਕੀਤਾ ਅਤੇ ਆਨੰਦ ਕਾਰਜ ਨਾਲ ਵਿਆਹ ਨੂੰ ਸਾਦਾ ਬਣਾਇਆ।"
+  }
+ },
+ "HIS-CP014-V1-051": {
+  "en": {
+   "stem": "Who started the Faraizi movement in Bengal?",
+   "options": [
+    "Titu Mir",
+    "Sayyid Ahmad Barelvi",
+    "Haji Shariatullah",
+    "Karam Shah"
+   ],
+   "explanation": "His son Dudu Miyan later led the peasants against landlords."
+  },
+  "hi": {
+   "stem": "बंगाल में फराइजी आंदोलन किसने शुरू किया?",
+   "options": [
+    "टीटू मीर",
+    "सैयद अहमद बरेलवी",
+    "हाजी शरीयतुल्लाह",
+    "करम शाह"
+   ],
+   "explanation": "बाद में उनके पुत्र दूदू मियाँ ने जमींदारों के विरुद्ध किसानों का नेतृत्व किया।"
+  },
+  "pa": {
+   "stem": "ਬੰਗਾਲ ਵਿੱਚ ਫਰਾਇਜ਼ੀ ਅੰਦੋਲਨ ਕਿਸ ਨੇ ਸ਼ੁਰੂ ਕੀਤਾ?",
+   "options": [
+    "ਟੀਟੂ ਮੀਰ",
+    "ਸੱਯਦ ਅਹਿਮਦ ਬਰੇਲਵੀ",
+    "ਹਾਜੀ ਸ਼ਰੀਅਤੁੱਲਾ",
+    "ਕਰਮ ਸ਼ਾਹ"
+   ],
+   "explanation": "ਬਾਅਦ ਵਿੱਚ ਉਹਨਾਂ ਦੇ ਪੁੱਤਰ ਦੂਦੂ ਮੀਆਂ ਨੇ ਜ਼ਿਮੀਂਦਾਰਾਂ ਵਿਰੁੱਧ ਕਿਸਾਨਾਂ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।"
   }
  },
  "HIS-CP014-V1-052": {
@@ -9517,33 +10355,132 @@
    "explanation": "ਉਹ ਰੁਹੇਲਖੰਡ ਦੇ ਹਾਫ਼ਿਜ਼ ਰਹਿਮਤ ਖ਼ਾਨ ਦਾ ਪੋਤਾ ਸੀ। ਫ਼ੈਜ਼ਾਬਾਦ ਵਿੱਚ ਮੌਲਵੀ ਅਹਿਮਦਉੱਲਾ ਸ਼ਾਹ ਨੇ ਅਗਵਾਈ ਕੀਤੀ।"
   }
  },
+ "HIS-CP014-V1-054": {
+  "en": {
+   "stem": "Where is the world headquarters of the Theosophical Society?",
+   "options": [
+    "Belur",
+    "Aligarh",
+    "Wardha",
+    "Adyar"
+   ],
+   "explanation": "It is in Chennai. Annie Besant became its president in 1907."
+  },
+  "hi": {
+   "stem": "थियोसोफिकल सोसाइटी का विश्व मुख्यालय कहाँ है?",
+   "options": [
+    "बेलूर",
+    "अलीगढ़",
+    "वर्धा",
+    "अड्यार"
+   ],
+   "explanation": "यह चेन्नई में है। 1907 में एनी बेसेंट इसकी अध्यक्ष बनीं।"
+  },
+  "pa": {
+   "stem": "ਥੀਓਸੋਫ਼ੀਕਲ ਸੁਸਾਇਟੀ ਦਾ ਵਿਸ਼ਵ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਬੇਲੂਰ",
+    "ਅਲੀਗੜ੍ਹ",
+    "ਵਾਰਧਾ",
+    "ਅਡਯਾਰ"
+   ],
+   "explanation": "ਇਹ ਚੇਨਈ ਵਿੱਚ ਹੈ। 1907 ਵਿੱਚ ਐਨੀ ਬੇਸੈਂਟ ਇਸ ਦੀ ਪ੍ਰਧਾਨ ਬਣੀ।"
+  }
+ },
+ "HIS-CP014-V1-055": {
+  "en": {
+   "stem": "Who founded the Mohammedan Anglo-Oriental College at Aligarh?",
+   "options": [
+    "Muhammad Iqbal",
+    "Maulana Azad",
+    "Sayyid Ahmad Khan",
+    "Badruddin Tyabji"
+   ],
+   "explanation": "It became Aligarh Muslim University in 1920."
+  },
+  "hi": {
+   "stem": "अलीगढ़ में मोहम्मडन एंग्लो-ओरिएंटल कॉलेज किसने बनाया?",
+   "options": [
+    "मुहम्मद इकबाल",
+    "मौलाना आजाद",
+    "सैयद अहमद खाँ",
+    "बदरुद्दीन तैयबजी"
+   ],
+   "explanation": "1920 में यह अलीगढ़ मुस्लिम विश्वविद्यालय बना।"
+  },
+  "pa": {
+   "stem": "ਅਲੀਗੜ੍ਹ ਵਿੱਚ ਮੁਹੰਮਡਨ ਅੰਗਰੇਜ਼-ਓਰੀਐਂਟਲ ਕਾਲਜ ਕਿਸ ਨੇ ਬਣਾਇਆ?",
+   "options": [
+    "ਮੁਹੰਮਦ ਇਕਬਾਲ",
+    "ਮੌਲਾਨਾ ਆਜ਼ਾਦ",
+    "ਸੱਯਦ ਅਹਿਮਦ ਖ਼ਾਨ",
+    "ਬਦਰੁੱਦੀਨ ਤੱਯਬਜੀ"
+   ],
+   "explanation": "1920 ਵਿੱਚ ਇਹ ਅਲੀਗੜ੍ਹ ਮੁਸਲਿਮ ਯੂਨੀਵਰਸਿਟੀ ਬਣਿਆ।"
+  }
+ },
+ "HIS-CP014-V1-056": {
+  "en": {
+   "stem": "The Rahnumai Mazdayasnan Sabha of 1851 worked for reform in which community?",
+   "options": [
+    "Sikhs",
+    "Parsis",
+    "Jains",
+    "Muslims"
+   ],
+   "explanation": "Dadabhai Naoroji and Naoroji Furdonji were among its founders."
+  },
+  "hi": {
+   "stem": "1851 की रहनुमाई मजदायसन सभा ने किस समुदाय में सुधार का काम किया?",
+   "options": [
+    "सिख",
+    "पारसी",
+    "जैन",
+    "मुस्लिम"
+   ],
+   "explanation": "दादाभाई नौरोजी और नौरोजी फरदोनजी इसके संस्थापकों में थे।"
+  },
+  "pa": {
+   "stem": "1851 ਦੀ ਰਹਿਨੁਮਾਈ ਮਜ਼ਦਾਯਸਨ ਸਭਾ ਨੇ ਕਿਹੜੇ ਭਾਈਚਾਰੇ ਵਿੱਚ ਸੁਧਾਰ ਦਾ ਕੰਮ ਕੀਤਾ?",
+   "options": [
+    "ਸਿੱਖ",
+    "ਪਾਰਸੀ",
+    "ਜੈਨ",
+    "ਮੁਸਲਿਮ"
+   ],
+   "explanation": "ਦਾਦਾਭਾਈ ਨੌਰੋਜੀ ਅਤੇ ਨੌਰੋਜੀ ਫਰਦੂਨਜੀ ਇਸ ਦੇ ਬਾਨੀਆਂ ਵਿੱਚੋਂ ਸਨ।"
+  }
+ },
  "HIS-CP014-V1-057": {
   "en": {
    "options": [
-    "They joined modern learning with social reform",
-    "They rejected science and English education",
-    "They trained soldiers for the British army",
-    "They were run by the Prarthana Samaj"
+    "Qadian",
+    "Batala",
+    "Malerkotla",
+    "Kapurthala"
    ],
-   "stem": "Which statement about the institutions founded by Sayyid Ahmad Khan is correct?"
+   "stem": "Which town of Punjab was the birthplace of the Ahmadiyya movement in 1889?",
+   "explanation": "Mirza Ghulam Ahmad started it. Qadian is in Gurdaspur district."
   },
   "hi": {
    "options": [
-    "वे आधुनिक शिक्षा और सामाजिक सुधार को जोड़ती थीं",
-    "वे विज्ञान और अंग्रेजी शिक्षा का विरोध करती थीं",
-    "वे ब्रिटिश सेना के लिए सैनिक तैयार करती थीं",
-    "वे प्रार्थना समाज द्वारा चलाई जाती थीं"
+    "कादियान",
+    "बटाला",
+    "मालेरकोटला",
+    "कपूरथला"
    ],
-   "stem": "सैयद अहमद खान की बनाई संस्थाओं के बारे में कौन-सा कथन सही है?"
+   "stem": "1889 में अहमदिया आंदोलन पंजाब के किस कस्बे से जुड़ा था?",
+   "explanation": "इसे मिर्जा गुलाम अहमद ने शुरू किया। कादियान गुरदासपुर जिले में है।"
   },
   "pa": {
    "options": [
-    "ਉਹ ਆਧੁਨਿਕ ਸਿੱਖਿਆ ਅਤੇ ਸਮਾਜ ਸੁਧਾਰ ਨੂੰ ਜੋੜਦੀਆਂ ਸਨ",
-    "ਉਹ ਵਿਗਿਆਨ ਅਤੇ ਅੰਗਰੇਜ਼ੀ ਸਿੱਖਿਆ ਦਾ ਵਿਰੋਧ ਕਰਦੀਆਂ ਸਨ",
-    "ਉਹ ਅੰਗਰੇਜ਼ੀ ਫੌਜ ਲਈ ਸਿਪਾਹੀ ਤਿਆਰ ਕਰਦੀਆਂ ਸਨ",
-    "ਉਹ ਪ੍ਰਾਰਥਨਾ ਸਮਾਜ ਵੱਲੋਂ ਚਲਾਈਆਂ ਜਾਂਦੀਆਂ ਸਨ"
+    "ਕਾਦੀਆਂ",
+    "ਬਟਾਲਾ",
+    "ਮਾਲੇਰਕੋਟਲਾ",
+    "ਕਪੂਰਥਲਾ"
    ],
-   "stem": "ਸੱਯਦ ਅਹਿਮਦ ਖ਼ਾਨ ਦੀਆਂ ਬਣਾਈਆਂ ਸੰਸਥਾਵਾਂ ਬਾਰੇ ਕਿਹੜਾ ਕਥਨ ਸਹੀ ਹੈ?"
+   "stem": "1889 ਵਿੱਚ ਅਹਿਮਦੀਆ ਲਹਿਰ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਕਸਬੇ ਤੋਂ ਸ਼ੁਰੂ ਹੋਈ?",
+   "explanation": "ਇਹ ਮਿਰਜ਼ਾ ਗੁਲਾਮ ਅਹਿਮਦ ਨੇ ਸ਼ੁਰੂ ਕੀਤੀ। ਕਾਦੀਆਂ ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
   }
  },
  "HIS-CP014-V1-058": {
@@ -9576,6 +10513,38 @@
     "ਬਖ਼ਤ ਖ਼ਾਨ"
    ],
    "explanation": "ਬਹਾਦਰ ਸ਼ਾਹ ਦੂਜਾ ਨਾਮ ਦਾ ਆਗੂ ਸੀ, ਅਸਲ ਕਮਾਨ ਬਰੇਲੀ ਤੋਂ ਆਏ ਬਖ਼ਤ ਖ਼ਾਨ ਕੋਲ ਸੀ।"
+  }
+ },
+ "HIS-CP014-V1-060": {
+  "en": {
+   "stem": "Who was a founder of the Darul Uloom seminary at Deoband in 1866?",
+   "options": [
+    "Sayyid Ahmad Khan",
+    "Muhammad Qasim Nanautavi",
+    "Muhammad Ali Jauhar",
+    "Hakim Ajmal Khan"
+   ],
+   "explanation": "Many Deoband scholars later opposed British rule."
+  },
+  "hi": {
+   "stem": "1866 में देवबंद के दारुल उलूम के संस्थापकों में कौन थे?",
+   "options": [
+    "सैयद अहमद खाँ",
+    "मुहम्मद कासिम नानौतवी",
+    "मुहम्मद अली जौहर",
+    "हकीम अजमल खाँ"
+   ],
+   "explanation": "देवबंद के कई विद्वानों ने बाद में ब्रिटिश शासन का विरोध किया।"
+  },
+  "pa": {
+   "stem": "1866 ਵਿੱਚ ਦੇਵਬੰਦ ਦੇ ਦਾਰੁਲ ਉਲੂਮ ਦੇ ਬਾਨੀਆਂ ਵਿੱਚੋਂ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਸੱਯਦ ਅਹਿਮਦ ਖ਼ਾਨ",
+    "ਮੁਹੰਮਦ ਕਾਸਿਮ ਨਾਨੌਤਵੀ",
+    "ਮੁਹੰਮਦ ਅਲੀ ਜੌਹਰ",
+    "ਹਕੀਮ ਅਜਮਲ ਖ਼ਾਨ"
+   ],
+   "explanation": "ਦੇਵਬੰਦ ਦੇ ਕਈ ਵਿਦਵਾਨਾਂ ਨੇ ਬਾਅਦ ਵਿੱਚ ਬ੍ਰਿਟਿਸ਼ ਰਾਜ ਦਾ ਵਿਰੋਧ ਕੀਤਾ।"
   }
  },
  "HIS-CP015-V1-003": {
@@ -9639,6 +10608,70 @@
    "explanation": "ਐਨੀ ਬੇਸੈਂਟ ਨੇ 1917 ਦੇ ਕਲਕੱਤਾ ਇਜਲਾਸ ਦੀ ਪ੍ਰਧਾਨਗੀ ਕੀਤੀ। 1925 ਵਿੱਚ ਸਰੋਜਨੀ ਨਾਇਡੂ ਪਹਿਲੀ ਭਾਰਤੀ ਔਰਤ ਪ੍ਰਧਾਨ ਬਣੀ।"
   }
  },
+ "HIS-CP015-V1-022": {
+  "en": {
+   "stem": "Who announced the cancellation of the partition of Bengal at the Delhi Durbar of 1911?",
+   "options": [
+    "Queen Victoria",
+    "Lord Curzon",
+    "King Edward VII",
+    "King George V"
+   ],
+   "explanation": "He was the only British monarch to attend a Delhi Durbar."
+  },
+  "hi": {
+   "stem": "1911 के दिल्ली दरबार में बंगाल विभाजन रद्द करने की घोषणा किसने की?",
+   "options": [
+    "रानी विक्टोरिया",
+    "लॉर्ड कर्जन",
+    "राजा एडवर्ड सप्तम",
+    "राजा जॉर्ज पंचम"
+   ],
+   "explanation": "वे दिल्ली दरबार में आने वाले अकेले ब्रिटिश सम्राट थे।"
+  },
+  "pa": {
+   "stem": "1911 ਦੇ ਦਿੱਲੀ ਦਰਬਾਰ ਵਿੱਚ ਬੰਗਾਲ ਦੀ ਵੰਡ ਰੱਦ ਕਰਨ ਦਾ ਐਲਾਨ ਕਿਸ ਨੇ ਕੀਤਾ?",
+   "options": [
+    "ਰਾਣੀ ਵਿਕਟੋਰੀਆ",
+    "ਲਾਰਡ ਕਰਜ਼ਨ",
+    "ਰਾਜਾ ਐਡਵਰਡ ਸੱਤਵਾਂ",
+    "ਰਾਜਾ ਜਾਰਜ ਪੰਜਵਾਂ"
+   ],
+   "explanation": "ਉਹ ਦਿੱਲੀ ਦਰਬਾਰ ਵਿੱਚ ਆਉਣ ਵਾਲਾ ਇਕੱਲਾ ਬ੍ਰਿਟਿਸ਼ ਬਾਦਸ਼ਾਹ ਸੀ।"
+  }
+ },
+ "HIS-CP015-V1-024": {
+  "en": {
+   "stem": "Who founded the Anushilan Samiti at Calcutta in 1902?",
+   "options": [
+    "Sachindranath Sanyal",
+    "Pramathanath Mitra",
+    "Surya Sen",
+    "Chittaranjan Das"
+   ],
+   "explanation": "It trained young men through physical exercise and secret work."
+  },
+  "hi": {
+   "stem": "1902 में कलकत्ता में अनुशीलन समिति की स्थापना किसने की?",
+   "options": [
+    "शचींद्रनाथ सान्याल",
+    "प्रमथनाथ मित्र",
+    "सूर्य सेन",
+    "चित्तरंजन दास"
+   ],
+   "explanation": "इसमें युवकों को व्यायाम और गुप्त कार्य का प्रशिक्षण मिलता था।"
+  },
+  "pa": {
+   "stem": "1902 ਵਿੱਚ ਕਲਕੱਤੇ ਵਿੱਚ ਅਨੁਸ਼ੀਲਨ ਸਮਿਤੀ ਕਿਸ ਨੇ ਕਾਇਮ ਕੀਤੀ?",
+   "options": [
+    "ਸਚਿੰਦਰਨਾਥ ਸਾਨਿਆਲ",
+    "ਪ੍ਰਮਥਨਾਥ ਮਿੱਤਰ",
+    "ਸੂਰਿਆ ਸੇਨ",
+    "ਚਿਤਰੰਜਨ ਦਾਸ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਨੌਜਵਾਨਾਂ ਨੂੰ ਕਸਰਤ ਅਤੇ ਗੁਪਤ ਕੰਮ ਦੀ ਸਿਖਲਾਈ ਮਿਲਦੀ ਸੀ।"
+  }
+ },
  "HIS-CP015-V1-026": {
   "en": {
    "explanation": "Nawab Salimullah raised the idea of a Muslim political association at the Muhammadan Educational Conference in Dacca. This helped prepare the organisational setting in which the Muslim League was formed.",
@@ -9666,6 +10699,38 @@
     "ਰਾਸ ਬਿਹਾਰੀ ਬੋਸ",
     "ਨਵਾਬ ਸਲੀਮੁੱਲਾ"
    ]
+  }
+ },
+ "HIS-CP015-V1-028": {
+  "en": {
+   "stem": "In which city was the All India Muslim League founded?",
+   "options": [
+    "Lahore",
+    "Dacca",
+    "Aligarh",
+    "Karachi"
+   ],
+   "explanation": "It was formed after an educational conference held there in 1906."
+  },
+  "hi": {
+   "stem": "अखिल भारतीय मुस्लिम लीग की स्थापना किस नगर में हुई?",
+   "options": [
+    "लाहौर",
+    "ढाका",
+    "अलीगढ़",
+    "कराची"
+   ],
+   "explanation": "1906 में वहाँ हुए एक शिक्षा सम्मेलन के बाद यह बनी।"
+  },
+  "pa": {
+   "stem": "ਆਲ ਇੰਡੀਆ ਮੁਸਲਿਮ ਲੀਗ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਬਣੀ?",
+   "options": [
+    "ਲਾਹੌਰ",
+    "ਢਾਕਾ",
+    "ਅਲੀਗੜ੍ਹ",
+    "ਕਰਾਚੀ"
+   ],
+   "explanation": "1906 ਵਿੱਚ ਉੱਥੇ ਹੋਏ ਇੱਕ ਸਿੱਖਿਆ ਸੰਮੇਲਨ ਤੋਂ ਬਾਅਦ ਇਹ ਬਣੀ।"
   }
  },
  "HIS-CP015-V1-030": {
@@ -9764,6 +10829,38 @@
    "explanation": "ਉਹਨਾਂ ਨੂੰ ਪਹਿਲੇ ਲਾਹੌਰ ਸਾਜ਼ਿਸ਼ ਕੇਸ ਵਿੱਚ ਫਾਂਸੀ ਦਿੱਤੀ ਗਈ। ਭਗਤ ਸਿੰਘ ਉਹਨਾਂ ਨੂੰ ਆਪਣਾ ਆਦਰਸ਼ ਮੰਨਦੇ ਸਨ।"
   }
  },
+ "HIS-CP015-V1-037": {
+  "en": {
+   "stem": "Who was the President of the Provisional Government of India set up at Kabul in 1915?",
+   "options": [
+    "Raja Mahendra Pratap",
+    "Ras Behari Bose",
+    "Subhas Chandra Bose",
+    "Lala Har Dayal"
+   ],
+   "explanation": "Maulvi Barkatullah was its Prime Minister."
+  },
+  "hi": {
+   "stem": "1915 में काबुल में बनी भारत की अस्थायी सरकार के राष्ट्रपति कौन थे?",
+   "options": [
+    "राजा महेंद्र प्रताप",
+    "रासबिहारी बोस",
+    "सुभाष चंद्र बोस",
+    "लाला हरदयाल"
+   ],
+   "explanation": "मौलवी बरकतुल्लाह इसके प्रधानमंत्री थे।"
+  },
+  "pa": {
+   "stem": "1915 ਵਿੱਚ ਕਾਬੁਲ ਵਿੱਚ ਬਣੀ ਭਾਰਤ ਦੀ ਆਰਜ਼ੀ ਸਰਕਾਰ ਦੇ ਰਾਸ਼ਟਰਪਤੀ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਰਾਜਾ ਮਹਿੰਦਰ ਪ੍ਰਤਾਪ",
+    "ਰਾਸ ਬਿਹਾਰੀ ਬੋਸ",
+    "ਸੁਭਾਸ਼ ਚੰਦਰ ਬੋਸ",
+    "ਲਾਲਾ ਹਰਦਿਆਲ"
+   ],
+   "explanation": "ਮੌਲਵੀ ਬਰਕਤੁੱਲਾ ਇਸ ਦੇ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸਨ।"
+  }
+ },
  "HIS-CP015-V1-038": {
   "en": {
    "stem": "Who founded the secret society Abhinav Bharat in 1904?",
@@ -9794,6 +10891,38 @@
     "ਵੀ. ਡੀ. ਸਾਵਰਕਰ"
    ],
    "explanation": "ਇਹ ਨਾਸਿਕ ਦੀ ਮਿੱਤਰ ਮੇਲਾ ਸੰਸਥਾ ਤੋਂ ਬਣੀ।"
+  }
+ },
+ "HIS-CP015-V1-040": {
+  "en": {
+   "stem": "Which Viceroy was injured by a bomb at Delhi in December 1912?",
+   "options": [
+    "Lord Minto",
+    "Lord Hardinge",
+    "Lord Chelmsford",
+    "Lord Irwin"
+   ],
+   "explanation": "The attack led to the Delhi Conspiracy Case."
+  },
+  "hi": {
+   "stem": "दिसंबर 1912 में दिल्ली में बम से कौन-सा वायसराय घायल हुआ?",
+   "options": [
+    "लॉर्ड मिंटो",
+    "लॉर्ड हार्डिंग",
+    "लॉर्ड चेम्सफोर्ड",
+    "लॉर्ड इरविन"
+   ],
+   "explanation": "इस हमले पर दिल्ली षड्यंत्र केस चला।"
+  },
+  "pa": {
+   "stem": "ਦਸੰਬਰ 1912 ਵਿੱਚ ਦਿੱਲੀ ਵਿੱਚ ਬੰਬ ਨਾਲ ਕਿਹੜਾ ਵਾਇਸਰਾਏ ਜ਼ਖ਼ਮੀ ਹੋਇਆ?",
+   "options": [
+    "ਲਾਰਡ ਮਿੰਟੋ",
+    "ਲਾਰਡ ਹਾਰਡਿੰਗ",
+    "ਲਾਰਡ ਚੈਮਸਫੋਰਡ",
+    "ਲਾਰਡ ਇਰਵਿਨ"
+   ],
+   "explanation": "ਇਸ ਹਮਲੇ ਉੱਤੇ ਦਿੱਲੀ ਸਾਜ਼ਿਸ਼ ਕੇਸ ਚੱਲਿਆ।"
   }
  },
  "HIS-CP015-V1-041": {
@@ -9886,6 +11015,38 @@
    "explanation": "ਉਹਨਾਂ ਨੇ ਇਹ ਕੌਮਾਂਤਰੀ ਸਮਾਜਵਾਦੀ ਸੰਮੇਲਨ ਵਿੱਚ ਲਹਿਰਾਇਆ। ਉਹਨਾਂ ਨੂੰ 'ਭਾਰਤੀ ਇਨਕਲਾਬ ਦੀ ਮਾਂ' ਕਹਿੰਦੇ ਹਨ।"
   }
  },
+ "HIS-CP015-V1-044": {
+  "en": {
+   "stem": "Who presided over the Lucknow session of the Congress in 1916?",
+   "options": [
+    "Annie Besant",
+    "Ambica Charan Mazumdar",
+    "Bal Gangadhar Tilak",
+    "Motilal Nehru"
+   ],
+   "explanation": "The Moderates and Extremists came together again at this session."
+  },
+  "hi": {
+   "stem": "1916 के कांग्रेस के लखनऊ अधिवेशन के अध्यक्ष कौन थे?",
+   "options": [
+    "एनी बेसेंट",
+    "अंबिका चरण मजूमदार",
+    "बाल गंगाधर तिलक",
+    "मोतीलाल नेहरू"
+   ],
+   "explanation": "इस अधिवेशन में नरम और गरम दल फिर एक हुए।"
+  },
+  "pa": {
+   "stem": "1916 ਦੇ ਕਾਂਗਰਸ ਦੇ ਲਖਨਊ ਇਜਲਾਸ ਦੇ ਪ੍ਰਧਾਨ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਐਨੀ ਬੇਸੈਂਟ",
+    "ਅੰਬਿਕਾ ਚਰਨ ਮਜੂਮਦਾਰ",
+    "ਬਾਲ ਗੰਗਾਧਰ ਤਿਲਕ",
+    "ਮੋਤੀਲਾਲ ਨਹਿਰੂ"
+   ],
+   "explanation": "ਇਸ ਇਜਲਾਸ ਵਿੱਚ ਨਰਮ ਅਤੇ ਗਰਮ ਦਲ ਮੁੜ ਇੱਕ ਹੋਏ।"
+  }
+ },
  "HIS-CP015-V1-045": {
   "en": {
    "options": [
@@ -9910,6 +11071,38 @@
     "ਮੁਸਲਿਮ ਲੀਗ ਅਤੇ ਹੋਮ ਰੂਲ ਲੀਗ",
     "ਕਾਂਗਰਸ ਅਤੇ ਹਿੰਦੂ ਮਹਾਂਸਭਾ"
    ]
+  }
+ },
+ "HIS-CP015-V1-046": {
+  "en": {
+   "stem": "Who was the first president of the Ghadar Party?",
+   "options": [
+    "Lala Har Dayal",
+    "Kartar Singh Sarabha",
+    "Bhai Parmanand",
+    "Sohan Singh Bhakna"
+   ],
+   "explanation": "Lala Har Dayal was its general secretary."
+  },
+  "hi": {
+   "stem": "गदर पार्टी के पहले अध्यक्ष कौन थे?",
+   "options": [
+    "लाला हरदयाल",
+    "करतार सिंह सराभा",
+    "भाई परमानंद",
+    "सोहन सिंह भकना"
+   ],
+   "explanation": "लाला हरदयाल इसके महासचिव थे।"
+  },
+  "pa": {
+   "stem": "ਗ਼ਦਰ ਪਾਰਟੀ ਦੇ ਪਹਿਲੇ ਪ੍ਰਧਾਨ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਲਾਲਾ ਹਰਦਿਆਲ",
+    "ਕਰਤਾਰ ਸਿੰਘ ਸਰਾਭਾ",
+    "ਭਾਈ ਪਰਮਾਨੰਦ",
+    "ਸੋਹਣ ਸਿੰਘ ਭਕਨਾ"
+   ],
+   "explanation": "ਲਾਲਾ ਹਰਦਿਆਲ ਇਸ ਦੇ ਜਨਰਲ ਸਕੱਤਰ ਸਨ।"
   }
  },
  "HIS-CP015-V1-047": {
@@ -9942,6 +11135,38 @@
     "ਜ਼ਮੀਨੀ ਲਗਾਨ ਦੀ ਮਾਫ਼ੀ"
    ],
    "explanation": "ਇਸੇ ਦੇ ਅਧਾਰ ਉੱਤੇ ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919 ਬਣਿਆ।"
+  }
+ },
+ "HIS-CP015-V1-049": {
+  "en": {
+   "stem": "The 'tinkathia' system at Champaran forced peasants to grow which crop?",
+   "options": [
+    "Indigo",
+    "Opium",
+    "Cotton",
+    "Jute"
+   ],
+   "explanation": "It had to be grown on 3 of every 20 kathas of land."
+  },
+  "hi": {
+   "stem": "चंपारण की 'तिनकठिया' प्रथा में किसानों को कौन-सी फसल उगानी पड़ती थी?",
+   "options": [
+    "नील",
+    "अफीम",
+    "कपास",
+    "जूट"
+   ],
+   "explanation": "यह हर 20 में से 3 कट्ठा भूमि पर उगानी पड़ती थी।"
+  },
+  "pa": {
+   "stem": "ਚੰਪਾਰਨ ਦੀ 'ਤਿਨਕਠੀਆ' ਪ੍ਰਥਾ ਵਿੱਚ ਕਿਸਾਨਾਂ ਨੂੰ ਕਿਹੜੀ ਫ਼ਸਲ ਉਗਾਉਣੀ ਪੈਂਦੀ ਸੀ?",
+   "options": [
+    "ਨੀਲ",
+    "ਅਫੀਮ",
+    "ਕਪਾਹ",
+    "ਪਟਸਨ"
+   ],
+   "explanation": "ਇਹ ਹਰ 20 ਵਿੱਚੋਂ 3 ਕੱਠਾ ਜ਼ਮੀਨ ਉੱਤੇ ਉਗਾਉਣੀ ਪੈਂਦੀ ਸੀ।"
   }
  },
  "HIS-CP015-V1-050": {
@@ -10072,6 +11297,70 @@
    "explanation": "ਉੱਥੇ ਤਿਨਕਠੀਆ ਪ੍ਰਥਾ ਵਿੱਚ ਕਿਸਾਨਾਂ ਨੂੰ ਆਪਣੀ ਜ਼ਮੀਨ ਦੇ ਵੀਹ ਵਿੱਚੋਂ ਤਿੰਨ ਹਿੱਸਿਆਂ ਉੱਤੇ ਨੀਲ ਉਗਾਉਣਾ ਪੈਂਦਾ ਸੀ।"
   }
  },
+ "HIS-CP015-V1-055": {
+  "en": {
+   "stem": "Where was the first session of the Congress held in 1885?",
+   "options": [
+    "Town Hall, Calcutta",
+    "Presidency College, Madras",
+    "Gokuldas Tejpal Sanskrit College, Bombay",
+    "Fergusson College, Poona"
+   ],
+   "explanation": "It was first planned for Poona but moved because of cholera there."
+  },
+  "hi": {
+   "stem": "1885 में कांग्रेस का पहला अधिवेशन कहाँ हुआ?",
+   "options": [
+    "टाउन हॉल, कलकत्ता",
+    "प्रेसीडेंसी कॉलेज, मद्रास",
+    "गोकुलदास तेजपाल संस्कृत कॉलेज, बंबई",
+    "फर्ग्यूसन कॉलेज, पूना"
+   ],
+   "explanation": "पहले इसे पूना में होना था, पर वहाँ हैजा फैलने से स्थान बदला गया।"
+  },
+  "pa": {
+   "stem": "1885 ਵਿੱਚ ਕਾਂਗਰਸ ਦਾ ਪਹਿਲਾ ਇਜਲਾਸ ਕਿੱਥੇ ਹੋਇਆ?",
+   "options": [
+    "ਟਾਊਨ ਹਾਲ, ਕਲਕੱਤਾ",
+    "ਪ੍ਰੈਜ਼ੀਡੈਂਸੀ ਕਾਲਜ, ਮਦਰਾਸ",
+    "ਗੋਕੁਲਦਾਸ ਤੇਜਪਾਲ ਸੰਸਕ੍ਰਿਤ ਕਾਲਜ, ਬੰਬਈ",
+    "ਫਰਗੂਸਨ ਕਾਲਜ, ਪੂਨਾ"
+   ],
+   "explanation": "ਪਹਿਲਾਂ ਇਹ ਪੂਨੇ ਵਿੱਚ ਹੋਣਾ ਸੀ, ਪਰ ਉੱਥੇ ਹੈਜ਼ਾ ਫੈਲਣ ਕਰਕੇ ਥਾਂ ਬਦਲੀ ਗਈ।"
+  }
+ },
+ "HIS-CP015-V1-056": {
+  "en": {
+   "stem": "Which Punjab leader was deported to Mandalay along with Ajit Singh in 1907?",
+   "options": [
+    "Bhagat Singh",
+    "Lala Lajpat Rai",
+    "Baba Kharak Singh",
+    "Madan Lal Dhingra"
+   ],
+   "explanation": "He was known as Punjab Kesari, the Lion of Punjab."
+  },
+  "hi": {
+   "stem": "1907 में अजीत सिंह के साथ पंजाब के किस नेता को मांडले भेजा गया?",
+   "options": [
+    "भगत सिंह",
+    "लाला लाजपत राय",
+    "बाबा खड़क सिंह",
+    "मदन लाल ढींगरा"
+   ],
+   "explanation": "उन्हें 'पंजाब केसरी' कहा जाता था।"
+  },
+  "pa": {
+   "stem": "1907 ਵਿੱਚ ਅਜੀਤ ਸਿੰਘ ਦੇ ਨਾਲ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਆਗੂ ਨੂੰ ਮਾਂਡਲੇ ਭੇਜਿਆ ਗਿਆ?",
+   "options": [
+    "ਭਗਤ ਸਿੰਘ",
+    "ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ",
+    "ਬਾਬਾ ਖੜਕ ਸਿੰਘ",
+    "ਮਦਨ ਲਾਲ ਢੀਂਗਰਾ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੂੰ 'ਪੰਜਾਬ ਕੇਸਰੀ' ਕਿਹਾ ਜਾਂਦਾ ਸੀ।"
+  }
+ },
  "HIS-CP015-V1-057": {
   "en": {
    "stem": "The song 'Vande Mataram' appears in which novel by Bankim Chandra Chatterjee?",
@@ -10168,6 +11457,38 @@
    "explanation": "ਇਸਨੇ ਨੇਟਾਲ ਵਿੱਚ ਭਾਰਤੀਆਂ ਨਾਲ ਵਿਤਕਰੇ ਦਾ ਵਿਰੋਧ ਕੀਤਾ। ਗਾਂਧੀ ਨੇ ਉੱਥੇ ਇੰਡੀਅਨ ਓਪੀਨੀਅਨ ਅਖ਼ਬਾਰ ਵੀ ਸ਼ੁਰੂ ਕੀਤਾ।"
   }
  },
+ "HIS-CP016-V1-001": {
+  "en": {
+   "stem": "Which law was described as 'no vakil, no dalil, no appeal'?",
+   "options": [
+    "Rowlatt Act",
+    "Arms Act",
+    "Vernacular Press Act",
+    "Ilbert Bill"
+   ],
+   "explanation": "Under this law of 1919 a person could be jailed without trial."
+  },
+  "hi": {
+   "stem": "किस कानून को 'न वकील, न दलील, न अपील' कहा गया?",
+   "options": [
+    "रॉलेट एक्ट",
+    "आर्म्स एक्ट",
+    "वर्नाक्युलर प्रेस एक्ट",
+    "इल्बर्ट बिल"
+   ],
+   "explanation": "1919 के इस कानून में बिना मुकदमे के जेल हो सकती थी।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਕਾਨੂੰਨ ਨੂੰ 'ਨਾ ਵਕੀਲ, ਨਾ ਦਲੀਲ, ਨਾ ਅਪੀਲ' ਕਿਹਾ ਗਿਆ?",
+   "options": [
+    "ਰੌਲਟ ਐਕਟ",
+    "ਆਰਮਜ਼ ਐਕਟ",
+    "ਵਰਨਾਕੁਲਰ ਪ੍ਰੈੱਸ ਐਕਟ",
+    "ਇਲਬਰਟ ਬਿੱਲ"
+   ],
+   "explanation": "1919 ਦੇ ਇਸ ਕਾਨੂੰਨ ਹੇਠ ਬਿਨਾਂ ਮੁਕੱਦਮੇ ਜੇਲ੍ਹ ਹੋ ਸਕਦੀ ਸੀ।"
+  }
+ },
  "HIS-CP016-V1-007": {
   "en": {
    "stem": "Who gave up his knighthood in protest against the Jallianwala Bagh massacre?",
@@ -10232,6 +11553,38 @@
    "explanation": "ਗਾਂਧੀ 78 ਸਾਥੀਆਂ ਨਾਲ ਲਗਭਗ 385 ਕਿਲੋਮੀਟਰ (240 ਮੀਲ) ਪੈਦਲ ਚੱਲ ਕੇ ਦਾਂਡੀ ਪਹੁੰਚੇ।"
   }
  },
+ "HIS-CP016-V1-015": {
+  "en": {
+   "stem": "Which leader was a 'No-changer' who opposed entry into the councils after 1922?",
+   "options": [
+    "C. R. Das",
+    "Motilal Nehru",
+    "C. Rajagopalachari",
+    "Vithalbhai Patel"
+   ],
+   "explanation": "The other three were 'Pro-changers' who joined the Swaraj Party."
+  },
+  "hi": {
+   "stem": "1922 के बाद परिषदों में जाने का विरोध करने वाले 'अपरिवर्तनवादी' नेता कौन थे?",
+   "options": [
+    "सी. आर. दास",
+    "मोतीलाल नेहरू",
+    "सी. राजगोपालाचारी",
+    "विट्ठलभाई पटेल"
+   ],
+   "explanation": "बाकी तीन 'परिवर्तनवादी' थे और स्वराज पार्टी में गए।"
+  },
+  "pa": {
+   "stem": "1922 ਤੋਂ ਬਾਅਦ ਕੌਂਸਲਾਂ ਵਿੱਚ ਜਾਣ ਦਾ ਵਿਰੋਧ ਕਰਨ ਵਾਲੇ 'ਨੋ-ਚੇਂਜਰ' ਆਗੂ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਸੀ. ਆਰ. ਦਾਸ",
+    "ਮੋਤੀਲਾਲ ਨਹਿਰੂ",
+    "ਸੀ. ਰਾਜਗੋਪਾਲਾਚਾਰੀ",
+    "ਵਿੱਠਲਭਾਈ ਪਟੇਲ"
+   ],
+   "explanation": "ਬਾਕੀ ਤਿੰਨ 'ਪ੍ਰੋ-ਚੇਂਜਰ' ਸਨ ਅਤੇ ਸਵਰਾਜ ਪਾਰਟੀ ਵਿੱਚ ਗਏ।"
+  }
+ },
  "HIS-CP016-V1-019": {
   "en": {
    "stem": "Which committee was set up by the government in 1919 to inquire into the Jallianwala Bagh firing?",
@@ -10262,6 +11615,70 @@
     "ਵੈਲਬੀ ਕਮਿਸ਼ਨ"
    ],
    "explanation": "ਇਸਦਾ ਸਰਕਾਰੀ ਨਾਮ ਗੜਬੜ ਜਾਂਚ ਕਮੇਟੀ ਸੀ। ਕਾਂਗਰਸ ਨੇ ਆਪਣੀ ਵੱਖਰੀ ਜਾਂਚ ਕਰਵਾਈ।"
+  }
+ },
+ "HIS-CP016-V1-020": {
+  "en": {
+   "stem": "On the bank of which river was the Congress flag of Purna Swaraj hoisted in December 1929?",
+   "options": [
+    "Beas",
+    "Ravi",
+    "Yamuna",
+    "Sutlej"
+   ],
+   "explanation": "Jawaharlal Nehru hoisted it at Lahore at midnight on 31 December."
+  },
+  "hi": {
+   "stem": "दिसंबर 1929 में पूर्ण स्वराज का कांग्रेस ध्वज किस नदी के किनारे फहराया गया?",
+   "options": [
+    "ब्यास",
+    "रावी",
+    "यमुना",
+    "सतलुज"
+   ],
+   "explanation": "जवाहरलाल नेहरू ने 31 दिसंबर की आधी रात को इसे लाहौर में फहराया।"
+  },
+  "pa": {
+   "stem": "ਦਸੰਬਰ 1929 ਵਿੱਚ ਪੂਰਨ ਸਵਰਾਜ ਦਾ ਕਾਂਗਰਸ ਝੰਡਾ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਲਹਿਰਾਇਆ ਗਿਆ?",
+   "options": [
+    "ਬਿਆਸ",
+    "ਰਾਵੀ",
+    "ਯਮੁਨਾ",
+    "ਸਤਲੁਜ"
+   ],
+   "explanation": "ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ ਨੇ 31 ਦਸੰਬਰ ਦੀ ਅੱਧੀ ਰਾਤ ਨੂੰ ਇਹ ਲਾਹੌਰ ਵਿੱਚ ਲਹਿਰਾਇਆ।"
+  }
+ },
+ "HIS-CP016-V1-022": {
+  "en": {
+   "stem": "How many followers started the Dandi March with Gandhi?",
+   "options": [
+    "25",
+    "150",
+    "500",
+    "78"
+   ],
+   "explanation": "They walked about 240 miles in 24 days."
+  },
+  "hi": {
+   "stem": "दांडी यात्रा में गांधी के साथ कितने अनुयायी चले थे?",
+   "options": [
+    "25",
+    "150",
+    "500",
+    "78"
+   ],
+   "explanation": "उन्होंने 24 दिन में लगभग 240 मील की यात्रा की।"
+  },
+  "pa": {
+   "stem": "ਦਾਂਡੀ ਯਾਤਰਾ ਗਾਂਧੀ ਜੀ ਨੇ ਕਿੰਨੇ ਸਾਥੀਆਂ ਨਾਲ ਸ਼ੁਰੂ ਕੀਤੀ?",
+   "options": [
+    "25",
+    "150",
+    "500",
+    "78"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੇ 24 ਦਿਨਾਂ ਵਿੱਚ ਲਗਭਗ 240 ਮੀਲ ਦਾ ਪੈਂਡਾ ਕੀਤਾ।"
   }
  },
  "HIS-CP016-V1-024": {
@@ -10328,6 +11745,134 @@
    "explanation": "ਕਿਸਾਨਾਂ ਨੇ ਵਧਿਆ ਹੋਇਆ ਜ਼ਮੀਨੀ ਕਰ ਦੇਣ ਤੋਂ ਇਨਕਾਰ ਕੀਤਾ। ਬਾਰਦੋਲੀ ਦੀਆਂ ਔਰਤਾਂ ਨੇ ਪਟੇਲ ਨੂੰ 'ਸਰਦਾਰ' ਦੀ ਉਪਾਧੀ ਦਿੱਤੀ।"
   }
  },
+ "HIS-CP016-V1-026": {
+  "en": {
+   "stem": "Which Round Table Conference did Gandhi attend?",
+   "options": [
+    "First",
+    "Third",
+    "All three",
+    "Second"
+   ],
+   "explanation": "He went to London in 1931 as the only Congress representative."
+  },
+  "hi": {
+   "stem": "गांधी किस गोलमेज सम्मेलन में शामिल हुए?",
+   "options": [
+    "पहले",
+    "तीसरे",
+    "तीनों",
+    "दूसरे"
+   ],
+   "explanation": "वे 1931 में कांग्रेस के एकमात्र प्रतिनिधि के रूप में लंदन गए।"
+  },
+  "pa": {
+   "stem": "ਗਾਂਧੀ ਜੀ ਕਿਹੜੀ ਗੋਲ ਮੇਜ਼ ਕਾਨਫਰੰਸ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਏ?",
+   "options": [
+    "ਪਹਿਲੀ",
+    "ਤੀਜੀ",
+    "ਤਿੰਨੇ",
+    "ਦੂਜੀ"
+   ],
+   "explanation": "ਉਹ 1931 ਵਿੱਚ ਕਾਂਗਰਸ ਦੇ ਇਕੱਲੇ ਨੁਮਾਇੰਦੇ ਵਜੋਂ ਲੰਡਨ ਗਏ।"
+  }
+ },
+ "HIS-CP016-V1-027": {
+  "en": {
+   "stem": "Who presided over the Karachi session of the Congress in 1931?",
+   "options": [
+    "Jawaharlal Nehru",
+    "Subhas Chandra Bose",
+    "Vallabhbhai Patel",
+    "Rajendra Prasad"
+   ],
+   "explanation": "It passed the resolution on Fundamental Rights and economic policy."
+  },
+  "hi": {
+   "stem": "1931 के कांग्रेस के कराची अधिवेशन के अध्यक्ष कौन थे?",
+   "options": [
+    "जवाहरलाल नेहरू",
+    "सुभाष चंद्र बोस",
+    "वल्लभभाई पटेल",
+    "राजेंद्र प्रसाद"
+   ],
+   "explanation": "इसमें मौलिक अधिकारों और आर्थिक नीति का प्रस्ताव पास हुआ।"
+  },
+  "pa": {
+   "stem": "1931 ਦੇ ਕਾਂਗਰਸ ਦੇ ਕਰਾਚੀ ਇਜਲਾਸ ਦੇ ਪ੍ਰਧਾਨ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ",
+    "ਸੁਭਾਸ਼ ਚੰਦਰ ਬੋਸ",
+    "ਵੱਲਭਭਾਈ ਪਟੇਲ",
+    "ਰਾਜੇਂਦਰ ਪ੍ਰਸਾਦ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਮੌਲਿਕ ਅਧਿਕਾਰਾਂ ਅਤੇ ਆਰਥਿਕ ਨੀਤੀ ਦਾ ਮਤਾ ਪਾਸ ਹੋਇਆ।"
+  }
+ },
+ "HIS-CP016-V1-028": {
+  "en": {
+   "stem": "Which British Prime Minister announced the Communal Award in 1932?",
+   "options": [
+    "Clement Attlee",
+    "Ramsay MacDonald",
+    "Winston Churchill",
+    "Stanley Baldwin"
+   ],
+   "explanation": "He had chaired the First Round Table Conference."
+  },
+  "hi": {
+   "stem": "1932 में कम्युनल अवॉर्ड की घोषणा किस ब्रिटिश प्रधानमंत्री ने की?",
+   "options": [
+    "क्लेमेंट एटली",
+    "रैम्जे मैकडोनाल्ड",
+    "विंस्टन चर्चिल",
+    "स्टेनली बाल्डविन"
+   ],
+   "explanation": "उन्होंने पहले गोलमेज सम्मेलन की अध्यक्षता की थी।"
+  },
+  "pa": {
+   "stem": "1932 ਵਿੱਚ ਕਮਿਊਨਲ ਐਵਾਰਡ ਦਾ ਐਲਾਨ ਕਿਹੜੇ ਬ੍ਰਿਟਿਸ਼ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੇ ਕੀਤਾ?",
+   "options": [
+    "ਕਲੀਮੈਂਟ ਐਟਲੀ",
+    "ਰੈਮਜ਼ੇ ਮੈਕਡੋਨਲਡ",
+    "ਵਿੰਸਟਨ ਚਰਚਿਲ",
+    "ਸਟੈਨਲੀ ਬਾਲਡਵਿਨ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੇ ਪਹਿਲੀ ਗੋਲ ਮੇਜ਼ ਕਾਨਫਰੰਸ ਦੀ ਪ੍ਰਧਾਨਗੀ ਕੀਤੀ ਸੀ।"
+  }
+ },
+ "HIS-CP016-V1-029": {
+  "en": {
+   "stem": "Who led the Chittagong Armoury Raid of April 1930?",
+   "options": [
+    "Surya Sen",
+    "Bhagat Singh",
+    "Ras Behari Bose",
+    "Jatin Das"
+   ],
+   "explanation": "He was a teacher, popularly called 'Masterda'."
+  },
+  "hi": {
+   "stem": "अप्रैल 1930 के चटगाँव शस्त्रागार हमले का नेतृत्व किसने किया?",
+   "options": [
+    "सूर्य सेन",
+    "भगत सिंह",
+    "रासबिहारी बोस",
+    "जतिन दास"
+   ],
+   "explanation": "वे शिक्षक थे और 'मास्टर दा' कहलाते थे।"
+  },
+  "pa": {
+   "stem": "ਅਪ੍ਰੈਲ 1930 ਦੇ ਚਟਗਾਂਵ ਅਸਲਾਖਾਨਾ ਹਮਲੇ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਸੂਰਿਆ ਸੇਨ",
+    "ਭਗਤ ਸਿੰਘ",
+    "ਰਾਸ ਬਿਹਾਰੀ ਬੋਸ",
+    "ਜਤਿਨ ਦਾਸ"
+   ],
+   "explanation": "ਉਹ ਅਧਿਆਪਕ ਸਨ ਅਤੇ 'ਮਾਸਟਰ ਦਾ' ਕਹਾਉਂਦੇ ਸਨ।"
+  }
+ },
  "HIS-CP016-V1-030": {
   "en": {
    "stem": "Whom did Udham Singh shoot dead in London in March 1940?",
@@ -10358,6 +11903,70 @@
     "ਮਾਈਕਲ ਓ'ਡਵਾਇਰ"
    ],
    "explanation": "ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ ਦੇ ਸਾਕੇ ਵੇਲੇ ਓ'ਡਵਾਇਰ ਪੰਜਾਬ ਦਾ ਲੈਫਟੀਨੈਂਟ ਗਵਰਨਰ ਸੀ।"
+  }
+ },
+ "HIS-CP016-V1-031": {
+  "en": {
+   "stem": "Which country was separated from India by the Government of India Act, 1935?",
+   "options": [
+    "Ceylon",
+    "Nepal",
+    "Burma",
+    "Bhutan"
+   ],
+   "explanation": "The separation took effect in 1937."
+  },
+  "hi": {
+   "stem": "भारत शासन अधिनियम, 1935 से कौन-सा देश भारत से अलग हुआ?",
+   "options": [
+    "सीलोन",
+    "नेपाल",
+    "बर्मा",
+    "भूटान"
+   ],
+   "explanation": "यह 1937 में लागू हुआ।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1935 ਨਾਲ ਕਿਹੜਾ ਦੇਸ਼ ਭਾਰਤ ਤੋਂ ਵੱਖ ਹੋਇਆ?",
+   "options": [
+    "ਸੀਲੋਨ",
+    "ਨੇਪਾਲ",
+    "ਬਰਮਾ",
+    "ਭੂਟਾਨ"
+   ],
+   "explanation": "ਇਹ 1937 ਵਿੱਚ ਲਾਗੂ ਹੋਇਆ।"
+  }
+ },
+ "HIS-CP016-V1-032": {
+  "en": {
+   "stem": "Who called the Government of India Act, 1935 a 'charter of slavery'?",
+   "options": [
+    "Muhammad Ali Jinnah",
+    "Jawaharlal Nehru",
+    "C. R. Das",
+    "Tej Bahadur Sapru"
+   ],
+   "explanation": "He also compared it to a car with strong brakes and no engine."
+  },
+  "hi": {
+   "stem": "भारत शासन अधिनियम, 1935 को 'दासता का चार्टर' किसने कहा?",
+   "options": [
+    "मुहम्मद अली जिन्ना",
+    "जवाहरलाल नेहरू",
+    "सी. आर. दास",
+    "तेज बहादुर सप्रू"
+   ],
+   "explanation": "उन्होंने इसकी तुलना मजबूत ब्रेक और बिना इंजन वाली गाड़ी से भी की।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1935 ਨੂੰ 'ਗੁਲਾਮੀ ਦਾ ਚਾਰਟਰ' ਕਿਸ ਨੇ ਕਿਹਾ?",
+   "options": [
+    "ਮੁਹੰਮਦ ਅਲੀ ਜਿਨਾਹ",
+    "ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ",
+    "ਸੀ. ਆਰ. ਦਾਸ",
+    "ਤੇਜ ਬਹਾਦਰ ਸਪਰੂ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੇ ਇਸ ਨੂੰ ਪੱਕੀਆਂ ਬਰੇਕਾਂ ਅਤੇ ਬਿਨਾਂ ਇੰਜਣ ਵਾਲੀ ਗੱਡੀ ਵਰਗਾ ਵੀ ਦੱਸਿਆ।"
   }
  },
  "HIS-CP016-V1-033": {
@@ -10392,6 +12001,70 @@
    "explanation": "ਗਾਂਧੀ ਨੇ ਸਿਰਫ਼ 1931 ਦੀ ਦੂਜੀ ਕਾਨਫ਼ਰੰਸ ਵਿੱਚ ਕਾਂਗਰਸ ਦੇ ਇਕੱਲੇ ਨੁਮਾਇੰਦੇ ਵਜੋਂ ਹਿੱਸਾ ਲਿਆ।"
   }
  },
+ "HIS-CP016-V1-034": {
+  "en": {
+   "stem": "Which party formed the government in Punjab after the elections of 1937?",
+   "options": [
+    "Congress",
+    "Muslim League",
+    "Akali Dal",
+    "Unionist Party"
+   ],
+   "explanation": "Sikandar Hayat Khan became the Premier."
+  },
+  "hi": {
+   "stem": "1937 के चुनाव के बाद पंजाब में किस दल की सरकार बनी?",
+   "options": [
+    "कांग्रेस",
+    "मुस्लिम लीग",
+    "अकाली दल",
+    "यूनियनिस्ट पार्टी"
+   ],
+   "explanation": "सिकंदर हयात खाँ प्रधानमंत्री (प्रीमियर) बने।"
+  },
+  "pa": {
+   "stem": "1937 ਦੀਆਂ ਚੋਣਾਂ ਤੋਂ ਬਾਅਦ ਪੰਜਾਬ ਵਿੱਚ ਕਿਹੜੀ ਪਾਰਟੀ ਦੀ ਸਰਕਾਰ ਬਣੀ?",
+   "options": [
+    "ਕਾਂਗਰਸ",
+    "ਮੁਸਲਿਮ ਲੀਗ",
+    "ਅਕਾਲੀ ਦਲ",
+    "ਯੂਨੀਅਨਿਸਟ ਪਾਰਟੀ"
+   ],
+   "explanation": "ਸਿਕੰਦਰ ਹਯਾਤ ਖ਼ਾਨ ਪ੍ਰੀਮੀਅਰ ਬਣੇ।"
+  }
+ },
+ "HIS-CP016-V1-035": {
+  "en": {
+   "stem": "What did the Muslim League call 22 December 1939, after the Congress ministries resigned?",
+   "options": [
+    "Direct Action Day",
+    "Khilafat Day",
+    "Day of Deliverance",
+    "Pakistan Day"
+   ],
+   "explanation": "The Congress had resigned because India was taken into the war without its consent."
+  },
+  "hi": {
+   "stem": "कांग्रेस मंत्रिमंडलों के त्यागपत्र के बाद मुस्लिम लीग ने 22 दिसंबर 1939 को क्या नाम दिया?",
+   "options": [
+    "सीधी कार्रवाई दिवस",
+    "खिलाफत दिवस",
+    "मुक्ति दिवस",
+    "पाकिस्तान दिवस"
+   ],
+   "explanation": "कांग्रेस ने इसलिए त्यागपत्र दिया कि भारत को बिना सहमति युद्ध में शामिल किया गया।"
+  },
+  "pa": {
+   "stem": "ਕਾਂਗਰਸ ਵਜ਼ਾਰਤਾਂ ਦੇ ਅਸਤੀਫ਼ੇ ਤੋਂ ਬਾਅਦ ਮੁਸਲਿਮ ਲੀਗ ਨੇ 22 ਦਸੰਬਰ 1939 ਨੂੰ ਕੀ ਨਾਮ ਦਿੱਤਾ?",
+   "options": [
+    "ਸਿੱਧੀ ਕਾਰਵਾਈ ਦਿਵਸ",
+    "ਖ਼ਿਲਾਫ਼ਤ ਦਿਵਸ",
+    "ਮੁਕਤੀ ਦਿਵਸ",
+    "ਪਾਕਿਸਤਾਨ ਦਿਵਸ"
+   ],
+   "explanation": "ਕਾਂਗਰਸ ਨੇ ਇਸ ਲਈ ਅਸਤੀਫ਼ੇ ਦਿੱਤੇ ਕਿ ਭਾਰਤ ਨੂੰ ਬਿਨਾਂ ਸਹਿਮਤੀ ਜੰਗ ਵਿੱਚ ਸ਼ਾਮਲ ਕੀਤਾ ਗਿਆ।"
+  }
+ },
  "HIS-CP016-V1-036": {
   "en": {
    "options": [
@@ -10419,6 +12092,38 @@
     "ਵਜ਼ਾਰਤਾਂ ਦੇ ਅਸਤੀਫ਼ੇ → ਸੂਬਾਈ ਚੋਣਾਂ → ਨਿੱਜੀ ਸੱਤਿਆਗ੍ਰਹਿ"
    ],
    "stem": "1937, 1939 ਅਤੇ 1940 ਦੀਆਂ ਘਟਨਾਵਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਹੈ?"
+  }
+ },
+ "HIS-CP016-V1-037": {
+  "en": {
+   "stem": "Which Viceroy made the August Offer of 1940?",
+   "options": [
+    "Lord Linlithgow",
+    "Lord Wavell",
+    "Lord Irwin",
+    "Lord Mountbatten"
+   ],
+   "explanation": "It promised Dominion Status after the war at some later date."
+  },
+  "hi": {
+   "stem": "1940 का अगस्त प्रस्ताव किस वायसराय ने दिया?",
+   "options": [
+    "लॉर्ड लिनलिथगो",
+    "लॉर्ड वेवेल",
+    "लॉर्ड इरविन",
+    "लॉर्ड माउंटबेटन"
+   ],
+   "explanation": "इसमें युद्ध के बाद डोमिनियन दर्जे का वचन था।"
+  },
+  "pa": {
+   "stem": "1940 ਦੀ ਅਗਸਤ ਪੇਸ਼ਕਸ਼ ਕਿਹੜੇ ਵਾਇਸਰਾਏ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਲਾਰਡ ਲਿਨਲਿਥਗੋ",
+    "ਲਾਰਡ ਵੇਵਲ",
+    "ਲਾਰਡ ਇਰਵਿਨ",
+    "ਲਾਰਡ ਮਾਊਂਟਬੈਟਨ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਜੰਗ ਤੋਂ ਬਾਅਦ ਡੋਮੀਨੀਅਨ ਦਰਜੇ ਦਾ ਵਾਅਦਾ ਸੀ।"
   }
  },
  "HIS-CP016-V1-038": {
@@ -10485,6 +12190,38 @@
    "explanation": "ਇਹ ਰੇਡੀਓ 1942 ਵਿੱਚ ਬੰਬਈ ਤੋਂ ਚੱਲਿਆ। ਅਰੁਣਾ ਆਸਫ਼ ਅਲੀ ਨੇ ਗਵਾਲੀਆ ਟੈਂਕ ਮੈਦਾਨ ਵਿੱਚ ਝੰਡਾ ਲਹਿਰਾਇਆ।"
   }
  },
+ "HIS-CP016-V1-040": {
+  "en": {
+   "stem": "Who commanded the Rani of Jhansi Regiment of the INA?",
+   "options": [
+    "Aruna Asaf Ali",
+    "Lakshmi Sahgal",
+    "Usha Mehta",
+    "Kalpana Dutt"
+   ],
+   "explanation": "It was a women's regiment formed by Subhas Chandra Bose in 1943."
+  },
+  "hi": {
+   "stem": "आजाद हिंद फौज की रानी झाँसी रेजिमेंट की कमांडर कौन थीं?",
+   "options": [
+    "अरुणा आसफ अली",
+    "लक्ष्मी सहगल",
+    "उषा मेहता",
+    "कल्पना दत्त"
+   ],
+   "explanation": "यह 1943 में सुभाष चंद्र बोस द्वारा बनाई गई महिला रेजिमेंट थी।"
+  },
+  "pa": {
+   "stem": "ਆਜ਼ਾਦ ਹਿੰਦ ਫੌਜ ਦੀ ਰਾਣੀ ਝਾਂਸੀ ਰੈਜੀਮੈਂਟ ਦੀ ਕਮਾਂਡਰ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਅਰੁਣਾ ਆਸਫ਼ ਅਲੀ",
+    "ਲਕਸ਼ਮੀ ਸਹਿਗਲ",
+    "ਊਸ਼ਾ ਮਹਿਤਾ",
+    "ਕਲਪਨਾ ਦੱਤ"
+   ],
+   "explanation": "ਇਹ 1943 ਵਿੱਚ ਸੁਭਾਸ਼ ਚੰਦਰ ਬੋਸ ਦੀ ਬਣਾਈ ਔਰਤਾਂ ਦੀ ਰੈਜੀਮੈਂਟ ਸੀ।"
+  }
+ },
  "HIS-CP016-V1-041": {
   "en": {
    "stem": "At which session of March 1940 did the Muslim League demand separate Muslim states?",
@@ -10515,6 +12252,38 @@
     "ਢਾਕਾ ਇਜਲਾਸ"
    ],
    "explanation": "ਮਤਾ ਏ. ਕੇ. ਫ਼ਜ਼ਲੁਲ ਹੱਕ ਨੇ ਪੇਸ਼ ਕੀਤਾ। ਇਹ ਪਾਕਿਸਤਾਨ ਮਤਾ ਕਹਾਇਆ।"
+  }
+ },
+ "HIS-CP016-V1-043": {
+  "en": {
+   "stem": "At which ground in Bombay was the Quit India resolution passed?",
+   "options": [
+    "Shivaji Park",
+    "Azad Maidan",
+    "Gowalia Tank Maidan",
+    "Cross Maidan"
+   ],
+   "explanation": "It is now called August Kranti Maidan."
+  },
+  "hi": {
+   "stem": "भारत छोड़ो प्रस्ताव बंबई के किस मैदान में पास हुआ?",
+   "options": [
+    "शिवाजी पार्क",
+    "आजाद मैदान",
+    "ग्वालिया टैंक मैदान",
+    "क्रॉस मैदान"
+   ],
+   "explanation": "अब इसे अगस्त क्रांति मैदान कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਛੱਡੋ ਮਤਾ ਬੰਬਈ ਦੇ ਕਿਹੜੇ ਮੈਦਾਨ ਵਿੱਚ ਪਾਸ ਹੋਇਆ?",
+   "options": [
+    "ਸ਼ਿਵਾਜੀ ਪਾਰਕ",
+    "ਆਜ਼ਾਦ ਮੈਦਾਨ",
+    "ਗਵਾਲੀਆ ਟੈਂਕ ਮੈਦਾਨ",
+    "ਕਰਾਸ ਮੈਦਾਨ"
+   ],
+   "explanation": "ਹੁਣ ਇਸ ਨੂੰ ਅਗਸਤ ਕ੍ਰਾਂਤੀ ਮੈਦਾਨ ਕਹਿੰਦੇ ਹਨ।"
   }
  },
  "HIS-CP016-V1-044": {
@@ -10581,6 +12350,38 @@
    "explanation": "ਇਹ ਦਾਂਡੀ ਯਾਤਰਾ ਦਾ ਤਾਮਿਲਨਾਡੂ ਰੂਪ ਸੀ। ਮਾਲਾਬਾਰ ਵਿੱਚ ਲੂਣ ਯਾਤਰਾ ਦੀ ਅਗਵਾਈ ਕੇ. ਕੇਲੱਪਨ ਨੇ ਕੀਤੀ।"
   }
  },
+ "HIS-CP016-V1-046": {
+  "en": {
+   "stem": "Who hoisted the national flag at Bombay on 9 August 1942, after the top leaders were arrested?",
+   "options": [
+    "Sarojini Naidu",
+    "Sucheta Kripalani",
+    "Usha Mehta",
+    "Aruna Asaf Ali"
+   ],
+   "explanation": "She then went underground and became a leader of the movement."
+  },
+  "hi": {
+   "stem": "9 अगस्त 1942 को बड़े नेताओं की गिरफ्तारी के बाद बंबई में राष्ट्रीय ध्वज किसने फहराया?",
+   "options": [
+    "सरोजिनी नायडू",
+    "सुचेता कृपलानी",
+    "उषा मेहता",
+    "अरुणा आसफ अली"
+   ],
+   "explanation": "फिर वे भूमिगत होकर आंदोलन की नेता बनीं।"
+  },
+  "pa": {
+   "stem": "9 ਅਗਸਤ 1942 ਨੂੰ ਵੱਡੇ ਆਗੂਆਂ ਦੀ ਗ੍ਰਿਫ਼ਤਾਰੀ ਤੋਂ ਬਾਅਦ ਬੰਬਈ ਵਿੱਚ ਕੌਮੀ ਝੰਡਾ ਕਿਸ ਨੇ ਲਹਿਰਾਇਆ?",
+   "options": [
+    "ਸਰੋਜਨੀ ਨਾਇਡੂ",
+    "ਸੁਚੇਤਾ ਕ੍ਰਿਪਲਾਨੀ",
+    "ਊਸ਼ਾ ਮਹਿਤਾ",
+    "ਅਰੁਣਾ ਆਸਫ਼ ਅਲੀ"
+   ],
+   "explanation": "ਫਿਰ ਉਹ ਗੁਪਤਵਾਸ ਵਿੱਚ ਰਹਿ ਕੇ ਅੰਦੋਲਨ ਦੀ ਆਗੂ ਬਣੀ।"
+  }
+ },
  "HIS-CP016-V1-048": {
   "en": {
    "stem": "What was the main aim of the Gurdwara Reform (Akali) Movement of the 1920s?",
@@ -10613,6 +12414,38 @@
    "explanation": "ਇਸ ਨਾਲ ਸਿੱਖ ਗੁਰਦੁਆਰਾ ਐਕਟ, 1925 ਬਣਿਆ, ਜਿਸਨੇ ਗੁਰਦੁਆਰਿਆਂ ਦਾ ਪ੍ਰਬੰਧ ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਨੂੰ ਦਿੱਤਾ।"
   }
  },
+ "HIS-CP016-V1-049": {
+  "en": {
+   "stem": "At which place did the naval ratings' strike of February 1946 begin?",
+   "options": [
+    "HMIS Talwar, Bombay",
+    "Fort William, Calcutta",
+    "INS Vikrant, Cochin",
+    "Red Fort, Delhi"
+   ],
+   "explanation": "It spread to many ships and ports, including Karachi."
+  },
+  "hi": {
+   "stem": "फरवरी 1946 की नौसैनिकों की हड़ताल कहाँ से शुरू हुई?",
+   "options": [
+    "एचएमआईएस तलवार, बंबई",
+    "फोर्ट विलियम, कलकत्ता",
+    "आईएनएस विक्रांत, कोचीन",
+    "लाल किला, दिल्ली"
+   ],
+   "explanation": "यह कराची सहित कई जहाजों और बंदरगाहों में फैल गई।"
+  },
+  "pa": {
+   "stem": "ਫਰਵਰੀ 1946 ਦੀ ਜਲ ਸੈਨਿਕਾਂ ਦੀ ਹੜਤਾਲ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਹੋਈ?",
+   "options": [
+    "ਐੱਚ.ਐੱਮ.ਆਈ.ਐੱਸ. ਤਲਵਾਰ, ਬੰਬਈ",
+    "ਫੋਰਟ ਵਿਲੀਅਮ, ਕਲਕੱਤਾ",
+    "ਆਈ.ਐੱਨ.ਐੱਸ. ਵਿਕਰਾਂਤ, ਕੋਚੀਨ",
+    "ਲਾਲ ਕਿਲ੍ਹਾ, ਦਿੱਲੀ"
+   ],
+   "explanation": "ਇਹ ਕਰਾਚੀ ਸਮੇਤ ਕਈ ਜਹਾਜ਼ਾਂ ਅਤੇ ਬੰਦਰਗਾਹਾਂ ਵਿੱਚ ਫੈਲ ਗਈ।"
+  }
+ },
  "HIS-CP016-V1-050": {
   "en": {
    "stem": "Who headed the Boundary Commissions that divided Punjab and Bengal in 1947?",
@@ -10643,6 +12476,38 @@
     "ਸਿਰਿਲ ਰੈੱਡਕਲਿਫ਼"
    ],
    "explanation": "ਰੈੱਡਕਲਿਫ਼ ਰੇਖਾ ਆਜ਼ਾਦੀ ਤੋਂ ਦੋ ਦਿਨ ਬਾਅਦ 17 ਅਗਸਤ 1947 ਨੂੰ ਐਲਾਨੀ ਗਈ।"
+  }
+ },
+ "HIS-CP016-V1-052": {
+  "en": {
+   "stem": "Who led the Cabinet Mission that came to India in 1946?",
+   "options": [
+    "Lord Wavell",
+    "Lord Pethick-Lawrence",
+    "John Simon",
+    "Cyril Radcliffe"
+   ],
+   "explanation": "Stafford Cripps and A. V. Alexander were the other two members."
+  },
+  "hi": {
+   "stem": "1946 में भारत आए कैबिनेट मिशन का नेतृत्व किसने किया?",
+   "options": [
+    "लॉर्ड वेवेल",
+    "लॉर्ड पेथिक-लॉरेंस",
+    "जॉन साइमन",
+    "सिरिल रेडक्लिफ"
+   ],
+   "explanation": "अन्य दो सदस्य स्टैफर्ड क्रिप्स और ए. वी. अलेक्जेंडर थे।"
+  },
+  "pa": {
+   "stem": "1946 ਵਿੱਚ ਭਾਰਤ ਆਏ ਕੈਬਨਿਟ ਮਿਸ਼ਨ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਲਾਰਡ ਵੇਵਲ",
+    "ਲਾਰਡ ਪੈਥਿਕ-ਲਾਰੈਂਸ",
+    "ਜੌਨ ਸਾਈਮਨ",
+    "ਸਿਰਿਲ ਰੈੱਡਕਲਿਫ਼"
+   ],
+   "explanation": "ਬਾਕੀ ਦੋ ਮੈਂਬਰ ਸਟੈਫ਼ਰਡ ਕ੍ਰਿਪਸ ਅਤੇ ਏ. ਵੀ. ਅਲੈਗਜ਼ੈਂਡਰ ਸਨ।"
   }
  },
  "HIS-CP016-V1-053": {
@@ -10885,12 +12750,140 @@
    "explanation": "ਨਵਦਾਟੋਲੀ ਮਾਲਵਾ ਸੱਭਿਆਚਾਰ ਦਾ ਮਹੱਤਵਪੂਰਨ ਸਥਾਨ ਹੈ।"
   }
  },
+ "HIS-CP017-V1-015": {
+  "en": {
+   "stem": "Which physician did Bimbisara send to treat the king of Avanti?",
+   "options": [
+    "Charaka",
+    "Sushruta",
+    "Jivaka",
+    "Dhanvantari"
+   ],
+   "explanation": "He also treated the Buddha."
+  },
+  "hi": {
+   "stem": "बिंबिसार ने अवंति के राजा के इलाज के लिए किस वैद्य को भेजा?",
+   "options": [
+    "चरक",
+    "सुश्रुत",
+    "जीवक",
+    "धन्वंतरि"
+   ],
+   "explanation": "उन्होंने बुद्ध का भी इलाज किया।"
+  },
+  "pa": {
+   "stem": "ਬਿੰਬੀਸਾਰ ਨੇ ਅਵੰਤੀ ਦੇ ਰਾਜੇ ਦੇ ਇਲਾਜ ਲਈ ਕਿਹੜੇ ਵੈਦ ਨੂੰ ਭੇਜਿਆ?",
+   "options": [
+    "ਚਰਕ",
+    "ਸੁਸ਼ਰੁਤ",
+    "ਜੀਵਕ",
+    "ਧਨਵੰਤਰੀ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੇ ਬੁੱਧ ਦਾ ਵੀ ਇਲਾਜ ਕੀਤਾ।"
+  }
+ },
+ "HIS-CP017-V1-021": {
+  "en": {
+   "stem": "What was 'mahashilakantaka', used by Ajatashatru in war?",
+   "options": [
+    "A machine that hurled stones",
+    "A chariot with blades",
+    "A wall of elephants",
+    "A fleet of war boats"
+   ],
+   "explanation": "He used it against the Licchavis of Vaishali."
+  },
+  "hi": {
+   "stem": "अजातशत्रु द्वारा युद्ध में प्रयुक्त 'महाशिलाकंटक' क्या था?",
+   "options": [
+    "पत्थर फेंकने वाला यंत्र",
+    "धारदार फलों वाला रथ",
+    "हाथियों की दीवार",
+    "युद्ध नौकाओं का बेड़ा"
+   ],
+   "explanation": "उसने इसे वैशाली के लिच्छवियों के विरुद्ध चलाया।"
+  },
+  "pa": {
+   "stem": "ਅਜਾਤਸ਼ਤਰੂ ਵੱਲੋਂ ਜੰਗ ਵਿੱਚ ਵਰਤਿਆ 'ਮਹਾਸ਼ਿਲਾਕੰਟਕ' ਕੀ ਸੀ?",
+   "options": [
+    "ਪੱਥਰ ਸੁੱਟਣ ਵਾਲੀ ਮਸ਼ੀਨ",
+    "ਤਿੱਖੀਆਂ ਧਾਰਾਂ ਵਾਲਾ ਰੱਥ",
+    "ਹਾਥੀਆਂ ਦੀ ਕੰਧ",
+    "ਜੰਗੀ ਕਿਸ਼ਤੀਆਂ ਦਾ ਬੇੜਾ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਇਹ ਵੈਸ਼ਾਲੀ ਦੇ ਲਿੱਛਵੀਆਂ ਵਿਰੁੱਧ ਵਰਤੀ।"
+  }
+ },
  "HIS-CP017-V1-023": {
   "en": {
    "explanation": "Black-and-Red Ware was among the pottery traditions found at Chalcolithic sites."
   },
   "hi": {},
   "pa": {}
+ },
+ "HIS-CP017-V1-024": {
+  "en": {
+   "stem": "Which Persian king annexed Gandhara and the Indus valley around 516 BCE?",
+   "options": [
+    "Alexander",
+    "Darius I",
+    "Seleucus",
+    "Nadir Shah"
+   ],
+   "explanation": "He belonged to the Achaemenid dynasty."
+  },
+  "hi": {
+   "stem": "लगभग 516 ईसा पूर्व में गांधार और सिंधु घाटी को किस ईरानी राजा ने मिलाया?",
+   "options": [
+    "सिकंदर",
+    "डेरियस प्रथम",
+    "सेल्यूकस",
+    "नादिर शाह"
+   ],
+   "explanation": "वह हखामनी वंश का था।"
+  },
+  "pa": {
+   "stem": "ਲਗਭਗ 516 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਗਾਂਧਾਰ ਅਤੇ ਸਿੰਧੂ ਘਾਟੀ ਨੂੰ ਕਿਹੜੇ ਈਰਾਨੀ ਰਾਜੇ ਨੇ ਆਪਣੇ ਰਾਜ ਵਿੱਚ ਰਲਾਇਆ?",
+   "options": [
+    "ਸਿਕੰਦਰ",
+    "ਡੇਰੀਅਸ ਪਹਿਲਾ",
+    "ਸੈਲਿਊਕਸ",
+    "ਨਾਦਿਰ ਸ਼ਾਹ"
+   ],
+   "explanation": "ਉਹ ਹਖ਼ਾਮਨੀ ਵੰਸ਼ ਦਾ ਸੀ।"
+  }
+ },
+ "HIS-CP017-V1-026": {
+  "en": {
+   "stem": "According to Herodotus, India was which satrapy (province) of the Persian Empire?",
+   "options": [
+    "First",
+    "Fifth",
+    "Tenth",
+    "Twentieth"
+   ],
+   "explanation": "It paid a large tribute in gold dust."
+  },
+  "hi": {
+   "stem": "हेरोडोटस के अनुसार भारत ईरानी साम्राज्य का कौन-सा प्रांत (क्षत्रपी) था?",
+   "options": [
+    "पहला",
+    "पाँचवाँ",
+    "दसवाँ",
+    "बीसवाँ"
+   ],
+   "explanation": "यह सोने के चूर्ण में बड़ा कर देता था।"
+  },
+  "pa": {
+   "stem": "ਹੇਰੋਡੋਟਸ ਅਨੁਸਾਰ ਭਾਰਤ ਈਰਾਨੀ ਸਾਮਰਾਜ ਦਾ ਕਿੰਨਵਾਂ ਸੂਬਾ (ਸਤ੍ਰਪੀ) ਸੀ?",
+   "options": [
+    "ਪਹਿਲਾ",
+    "ਪੰਜਵਾਂ",
+    "ਦਸਵਾਂ",
+    "ਵੀਹਵਾਂ"
+   ],
+   "explanation": "ਇਹ ਸੋਨੇ ਦੇ ਬੂਰੇ ਵਿੱਚ ਵੱਡਾ ਕਰ ਦਿੰਦਾ ਸੀ।"
+  }
  },
  "HIS-CP017-V1-028": {
   "en": {
@@ -11036,6 +13029,70 @@
   "hi": {},
   "pa": {}
  },
+ "HIS-CP017-V1-050": {
+  "en": {
+   "stem": "By which other name is Ajatashatru known?",
+   "options": [
+    "Shrenika",
+    "Amitraghata",
+    "Ugrasena",
+    "Kunika"
+   ],
+   "explanation": "Shrenika was a name of his father, Bimbisara."
+  },
+  "hi": {
+   "stem": "अजातशत्रु को और किस नाम से जाना जाता है?",
+   "options": [
+    "श्रेणिक",
+    "अमित्रघात",
+    "उग्रसेन",
+    "कुणिक"
+   ],
+   "explanation": "श्रेणिक उसके पिता बिंबिसार का नाम था।"
+  },
+  "pa": {
+   "stem": "ਅਜਾਤਸ਼ਤਰੂ ਨੂੰ ਹੋਰ ਕਿਹੜੇ ਨਾਮ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਸ਼੍ਰੇਣਿਕ",
+    "ਅਮਿੱਤਰਘਾਤ",
+    "ਉਗਰਸੇਨ",
+    "ਕੁਣਿਕ"
+   ],
+   "explanation": "ਸ਼੍ਰੇਣਿਕ ਉਸ ਦੇ ਪਿਤਾ ਬਿੰਬੀਸਾਰ ਦਾ ਨਾਮ ਸੀ।"
+  }
+ },
+ "HIS-CP017-V1-051": {
+  "en": {
+   "stem": "Which ruler of Taxila submitted to Alexander and helped him?",
+   "options": [
+    "Porus",
+    "Ajatashatru",
+    "Ambhi",
+    "Dhana Nanda"
+   ],
+   "explanation": "He was a rival of Porus."
+  },
+  "hi": {
+   "stem": "तक्षशिला के किस शासक ने सिकंदर की अधीनता मानी और उसकी सहायता की?",
+   "options": [
+    "पोरस",
+    "अजातशत्रु",
+    "आंभी",
+    "धनानंद"
+   ],
+   "explanation": "वह पोरस का विरोधी था।"
+  },
+  "pa": {
+   "stem": "ਤਕਸ਼ਿਲਾ ਦੇ ਕਿਹੜੇ ਸ਼ਾਸਕ ਨੇ ਸਿਕੰਦਰ ਦੀ ਅਧੀਨਗੀ ਮੰਨੀ ਅਤੇ ਉਸ ਦੀ ਮਦਦ ਕੀਤੀ?",
+   "options": [
+    "ਪੋਰਸ",
+    "ਅਜਾਤਸ਼ਤਰੂ",
+    "ਅੰਭੀ",
+    "ਧਨਾਨੰਦ"
+   ],
+   "explanation": "ਉਹ ਪੋਰਸ ਦਾ ਵਿਰੋਧੀ ਸੀ।"
+  }
+ },
  "HIS-CP017-V1-052": {
   "en": {
    "explanation": "The Shishunaga dynasty followed the earlier line of Magadhan rulers after Udayin's period. Kalashoka succeeded Shishunaga. The Nanda dynasty succeeded the Shishunaga dynasty in Magadha."
@@ -11046,27 +13103,33 @@
  "HIS-CP017-V1-053": {
   "en": {
    "options": [
-    "Defeat of Avanti; wide Nanda expansion",
-    "Founding of Pataliputra; defeat of Kosala",
-    "Defeat of Alexander; rise of the Mauryas",
-    "Annexation of Anga; fall of the Vajjis"
-   ]
+    "Mahapadma Nanda",
+    "Dhana Nanda",
+    "Kalashoka",
+    "Udayin"
+   ],
+   "stem": "Which Nanda ruler is called 'Ekarat', the sole sovereign, in the Puranas?",
+   "explanation": "He founded the Nanda dynasty."
   },
   "hi": {
    "options": [
-    "अवंति की पराजय; नंद राज्य का बड़ा विस्तार",
-    "पाटलिपुत्र की स्थापना; कोसल की पराजय",
-    "सिकंदर की पराजय; मौर्यों का उदय",
-    "अंग का विलय; वज्जियों का पतन"
-   ]
+    "महापद्म नंद",
+    "धनानंद",
+    "कालाशोक",
+    "उदायिन"
+   ],
+   "stem": "पुराणों में किस नंद शासक को 'एकराट', अर्थात एकमात्र सम्राट, कहा गया है?",
+   "explanation": "उसने नंद वंश की स्थापना की।"
   },
   "pa": {
    "options": [
-    "ਅਵੰਤੀ ਦੀ ਹਾਰ; ਨੰਦ ਰਾਜ ਦਾ ਵੱਡਾ ਫੈਲਾਅ",
-    "ਪਾਟਲੀਪੁੱਤਰ ਦੀ ਸਥਾਪਨਾ; ਕੋਸਲ ਦੀ ਹਾਰ",
-    "ਸਿਕੰਦਰ ਦੀ ਹਾਰ; ਮੌਰੀਆ ਵੰਸ਼ ਦਾ ਉਭਾਰ",
-    "ਅੰਗ ਨੂੰ ਮਿਲਾਉਣਾ; ਵੱਜੀਆਂ ਦਾ ਪਤਨ"
-   ]
+    "ਮਹਾਂਪਦਮ ਨੰਦ",
+    "ਧਨਾਨੰਦ",
+    "ਕਾਲਾਸ਼ੋਕ",
+    "ਉਦਾਇਨ"
+   ],
+   "stem": "ਪੁਰਾਣਾਂ ਵਿੱਚ ਕਿਹੜੇ ਨੰਦ ਸ਼ਾਸਕ ਨੂੰ 'ਏਕਰਾਟ', ਭਾਵ ਇਕੱਲਾ ਬਾਦਸ਼ਾਹ, ਕਿਹਾ ਗਿਆ ਹੈ?",
+   "explanation": "ਉਸ ਨੇ ਨੰਦ ਵੰਸ਼ ਕਾਇਮ ਕੀਤਾ।"
   }
  },
  "HIS-CP017-V1-054": {
@@ -11101,30 +13164,100 @@
    "explanation": "ਇਸਨੂੰ ਹਾਈਡਾਸਪੀਜ਼ ਦੀ ਲੜਾਈ ਕਹਿੰਦੇ ਹਨ। ਬਾਅਦ ਵਿੱਚ ਸਿਕੰਦਰ ਦੀ ਫੌਜ ਨੇ ਬਿਆਸ ਤੋਂ ਅੱਗੇ ਜਾਣ ਤੋਂ ਇਨਕਾਰ ਕਰ ਦਿੱਤਾ।"
   }
  },
+ "HIS-CP017-V1-055": {
+  "en": {
+   "stem": "Which inscription mentions a canal dug by a Nanda king in Kalinga?",
+   "options": [
+    "Junagadh",
+    "Allahabad Pillar",
+    "Hathigumpha",
+    "Aihole"
+   ],
+   "explanation": "It was issued by King Kharavela."
+  },
+  "hi": {
+   "stem": "किस अभिलेख में कलिंग में नंद राजा की खुदवाई नहर का उल्लेख है?",
+   "options": [
+    "जूनागढ़",
+    "इलाहाबाद स्तंभ",
+    "हाथीगुंफा",
+    "ऐहोल"
+   ],
+   "explanation": "इसे राजा खारवेल ने जारी किया।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਸ਼ਿਲਾਲੇਖ ਵਿੱਚ ਕਲਿੰਗ ਵਿੱਚ ਨੰਦ ਰਾਜੇ ਦੀ ਪੁੱਟਵਾਈ ਨਹਿਰ ਦਾ ਜ਼ਿਕਰ ਹੈ?",
+   "options": [
+    "ਜੂਨਾਗੜ੍ਹ",
+    "ਇਲਾਹਾਬਾਦ ਥੰਮ੍ਹ",
+    "ਹਾਥੀਗੁੰਫਾ",
+    "ਐਹੋਲ"
+   ],
+   "explanation": "ਇਹ ਰਾਜਾ ਖਾਰਵੇਲ ਨੇ ਜਾਰੀ ਕੀਤਾ।"
+  }
+ },
  "HIS-CP017-V1-056": {
   "en": {
    "options": [
-    "Haryankas came after them and Bimbisara was the last",
-    "Shishunagas came before them and Dhana Nanda was the last",
-    "Mauryas came before them and Ashoka was the last",
-    "Shungas came before them and Mahapadma was the last"
-   ]
+    "Jhelum",
+    "Beas",
+    "Chenab",
+    "Indus"
+   ],
+   "stem": "At which river did Alexander's army refuse to march further into India?",
+   "explanation": "The Greeks called it the Hyphasis."
   },
   "hi": {
    "options": [
-    "उनके बाद हर्यंक आए और अंतिम शासक बिंबिसार था",
-    "उनसे पहले शिशुनाग थे और अंतिम शासक धनानंद था",
-    "उनसे पहले मौर्य थे और अंतिम शासक अशोक था",
-    "उनसे पहले शुंग थे और अंतिम शासक महापद्म था"
-   ]
+    "झेलम",
+    "ब्यास",
+    "चिनाब",
+    "सिंधु"
+   ],
+   "stem": "सिकंदर की सेना ने भारत में किस नदी से आगे बढ़ने से मना कर दिया?",
+   "explanation": "यूनानी इसे हाइफेसिस कहते थे।"
   },
   "pa": {
    "options": [
-    "ਉਹਨਾਂ ਤੋਂ ਬਾਅਦ ਹਰਿਅੰਕ ਆਏ ਅਤੇ ਆਖਰੀ ਸ਼ਾਸਕ ਬਿੰਬੀਸਾਰ ਸੀ",
-    "ਉਹਨਾਂ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਿਸ਼ੂਨਾਗ ਸਨ ਅਤੇ ਆਖਰੀ ਸ਼ਾਸਕ ਧਨਾਨੰਦ ਸੀ",
-    "ਉਹਨਾਂ ਤੋਂ ਪਹਿਲਾਂ ਮੌਰੀਆ ਸਨ ਅਤੇ ਆਖਰੀ ਸ਼ਾਸਕ ਅਸ਼ੋਕ ਸੀ",
-    "ਉਹਨਾਂ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ੁੰਗ ਸਨ ਅਤੇ ਆਖਰੀ ਸ਼ਾਸਕ ਮਹਾਂਪਦਮ ਸੀ"
-   ]
+    "ਜਿਹਲਮ",
+    "ਬਿਆਸ",
+    "ਚਨਾਬ",
+    "ਸਿੰਧ"
+   ],
+   "stem": "ਸਿਕੰਦਰ ਦੀ ਫੌਜ ਨੇ ਭਾਰਤ ਵਿੱਚ ਕਿਹੜੇ ਦਰਿਆ ਤੋਂ ਅੱਗੇ ਵਧਣ ਤੋਂ ਨਾਂਹ ਕਰ ਦਿੱਤੀ?",
+   "explanation": "ਯੂਨਾਨੀ ਇਸ ਨੂੰ ਹਾਈਫੇਸਿਸ ਕਹਿੰਦੇ ਸਨ।"
+  }
+ },
+ "HIS-CP017-V1-057": {
+  "en": {
+   "stem": "In which city did Alexander die in 323 BCE?",
+   "options": [
+    "Babylon",
+    "Taxila",
+    "Athens",
+    "Alexandria"
+   ],
+   "explanation": "He was on his way back from India and was about 32 years old."
+  },
+  "hi": {
+   "stem": "323 ईसा पूर्व में सिकंदर की मृत्यु किस नगर में हुई?",
+   "options": [
+    "बेबीलोन",
+    "तक्षशिला",
+    "एथेंस",
+    "सिकंदरिया"
+   ],
+   "explanation": "वह भारत से लौटने के बाद लगभग 32 वर्ष की आयु में मरा।"
+  },
+  "pa": {
+   "stem": "323 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਸਿਕੰਦਰ ਦੀ ਮੌਤ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੋਈ?",
+   "options": [
+    "ਬੇਬੀਲੋਨ",
+    "ਤਕਸ਼ਿਲਾ",
+    "ਏਥਨਜ਼",
+    "ਸਿਕੰਦਰੀਆ"
+   ],
+   "explanation": "ਉਹ ਭਾਰਤ ਤੋਂ ਮੁੜਨ ਤੋਂ ਬਾਅਦ ਲਗਭਗ 32 ਸਾਲ ਦੀ ਉਮਰ ਵਿੱਚ ਮਰਿਆ।"
   }
  },
  "HIS-CP017-V1-058": {
@@ -11159,30 +13292,33 @@
  "HIS-CP017-V1-059": {
   "en": {
    "options": [
-    "Marriage alliances and help from Persia only",
-    "Sea ports, pearl fisheries and foreign trade",
-    "Able rulers, natural defences and fertile land",
-    "Desert forts, camel troops and salt mines"
+    "Seleucus",
+    "Ptolemy",
+    "Nearchus",
+    "Megasthenes"
    ],
-   "stem": "Which set of factors best explains the rise of Magadha?"
+   "stem": "Which commander led Alexander's fleet back from the Indus to the Persian Gulf?",
+   "explanation": "Alexander himself returned by land with part of the army."
   },
   "hi": {
    "options": [
-    "केवल विवाह-संबंध और फारस की सहायता",
-    "समुद्री बंदरगाह, मोती और विदेशी व्यापार",
-    "योग्य शासक, प्राकृतिक सुरक्षा और उपजाऊ भूमि",
-    "रेगिस्तानी किले, ऊँट सेना और नमक की खानें"
+    "सेल्यूकस",
+    "टॉलेमी",
+    "नियार्कस",
+    "मेगस्थनीज"
    ],
-   "stem": "मगध के उदय को कौन-से कारण सबसे अच्छी तरह समझाते हैं?"
+   "stem": "सिंधु से फारस की खाड़ी तक सिकंदर का बेड़ा कौन ले गया?",
+   "explanation": "सिकंदर स्वयं सेना के एक भाग के साथ स्थल मार्ग से लौटा।"
   },
   "pa": {
    "options": [
-    "ਸਿਰਫ਼ ਵਿਆਹਕ ਗਠਜੋੜ ਅਤੇ ਫ਼ਾਰਸ ਦੀ ਮਦਦ",
-    "ਸਮੁੰਦਰੀ ਬੰਦਰਗਾਹਾਂ, ਮੋਤੀ ਅਤੇ ਵਿਦੇਸ਼ੀ ਵਪਾਰ",
-    "ਯੋਗ ਸ਼ਾਸਕ, ਕੁਦਰਤੀ ਸੁਰੱਖਿਆ ਅਤੇ ਉਪਜਾਊ ਜ਼ਮੀਨ",
-    "ਮਾਰੂਥਲੀ ਕਿਲ੍ਹੇ, ਊਠ ਫੌਜ ਅਤੇ ਲੂਣ ਦੀਆਂ ਖਾਣਾਂ"
+    "ਸੈਲਿਊਕਸ",
+    "ਟੋਲੇਮੀ",
+    "ਨਿਆਰਕਸ",
+    "ਮੈਗਸਥਨੀਜ਼"
    ],
-   "stem": "ਮਗਧ ਦੇ ਉਭਾਰ ਨੂੰ ਕਿਹੜੇ ਕਾਰਨ ਸਭ ਤੋਂ ਚੰਗੀ ਤਰ੍ਹਾਂ ਸਮਝਾਉਂਦੇ ਹਨ?"
+   "stem": "ਸਿੰਧ ਤੋਂ ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਤੱਕ ਸਿਕੰਦਰ ਦਾ ਬੇੜਾ ਕੌਣ ਲੈ ਗਿਆ?",
+   "explanation": "ਸਿਕੰਦਰ ਆਪ ਫੌਜ ਦੇ ਇੱਕ ਹਿੱਸੇ ਨਾਲ ਜ਼ਮੀਨੀ ਰਸਤੇ ਮੁੜਿਆ।"
   }
  },
  "HIS-CP018-V1-006": {
@@ -11209,6 +13345,102 @@
     "ਵਪਾਰੀ ਸੰਘਾਂ ਦਾ ਸਭਾ ਘਰ",
     "ਸਤੂਪ ਵਾਲਾ ਪੂਜਾ ਕਮਰਾ"
    ]
+  }
+ },
+ "HIS-CP018-V1-009": {
+  "en": {
+   "stem": "Which hand gesture (mudra) of the Buddha stands for his first sermon?",
+   "options": [
+    "Dharmachakra mudra",
+    "Bhumisparsha mudra",
+    "Abhaya mudra",
+    "Dhyana mudra"
+   ],
+   "explanation": "Bhumisparsha, touching the earth, stands for enlightenment."
+  },
+  "hi": {
+   "stem": "बुद्ध की कौन-सी मुद्रा उनके प्रथम उपदेश को दिखाती है?",
+   "options": [
+    "धर्मचक्र मुद्रा",
+    "भूमिस्पर्श मुद्रा",
+    "अभय मुद्रा",
+    "ध्यान मुद्रा"
+   ],
+   "explanation": "भूमिस्पर्श मुद्रा ज्ञान प्राप्ति को दिखाती है।"
+  },
+  "pa": {
+   "stem": "ਬੁੱਧ ਦੀ ਕਿਹੜੀ ਮੁਦਰਾ ਉਹਨਾਂ ਦੇ ਪਹਿਲੇ ਉਪਦੇਸ਼ ਨੂੰ ਦਰਸਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਧਰਮਚੱਕਰ ਮੁਦਰਾ",
+    "ਭੂਮੀਸਪਰਸ਼ ਮੁਦਰਾ",
+    "ਅਭੈ ਮੁਦਰਾ",
+    "ਧਿਆਨ ਮੁਦਰਾ"
+   ],
+   "explanation": "ਭੂਮੀਸਪਰਸ਼ ਮੁਦਰਾ ਗਿਆਨ ਪ੍ਰਾਪਤੀ ਨੂੰ ਦਰਸਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "HIS-CP018-V1-017": {
+  "en": {
+   "stem": "The Sanskrit book Sushruta Samhita is mainly about which subject?",
+   "options": [
+    "Surgery",
+    "Astronomy",
+    "Grammar",
+    "Music"
+   ],
+   "explanation": "It describes many surgical tools and operations."
+  },
+  "hi": {
+   "stem": "संस्कृत ग्रंथ सुश्रुत संहिता मुख्यतः किस विषय पर है?",
+   "options": [
+    "शल्य चिकित्सा",
+    "खगोल विज्ञान",
+    "व्याकरण",
+    "संगीत"
+   ],
+   "explanation": "इसमें शल्य क्रिया के कई औजारों का वर्णन है।"
+  },
+  "pa": {
+   "stem": "ਸੰਸਕ੍ਰਿਤ ਗ੍ਰੰਥ ਸੁਸ਼ਰੁਤ ਸੰਹਿਤਾ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਹੜੇ ਵਿਸ਼ੇ ਬਾਰੇ ਹੈ?",
+   "options": [
+    "ਚੀਰ-ਫਾੜ ਦਾ ਇਲਾਜ",
+    "ਖਗੋਲ ਵਿਗਿਆਨ",
+    "ਵਿਆਕਰਨ",
+    "ਸੰਗੀਤ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਚੀਰ-ਫਾੜ ਦੇ ਕਈ ਔਜ਼ਾਰਾਂ ਦਾ ਵਰਣਨ ਹੈ।"
+  }
+ },
+ "HIS-CP018-V1-018": {
+  "en": {
+   "stem": "Which Buddhist philosopher taught the doctrine of Shunyata (emptiness)?",
+   "options": [
+    "Asanga",
+    "Buddhaghosha",
+    "Dharmakirti",
+    "Nagarjuna"
+   ],
+   "explanation": "He founded the Madhyamika school of Mahayana Buddhism."
+  },
+  "hi": {
+   "stem": "शून्यता का सिद्धांत किस बौद्ध दार्शनिक ने दिया?",
+   "options": [
+    "असंग",
+    "बुद्धघोष",
+    "धर्मकीर्ति",
+    "नागार्जुन"
+   ],
+   "explanation": "उन्होंने महायान की माध्यमिक शाखा की स्थापना की।"
+  },
+  "pa": {
+   "stem": "ਸ਼ੂਨਯਤਾ ਦਾ ਸਿਧਾਂਤ ਕਿਹੜੇ ਬੋਧੀ ਦਾਰਸ਼ਨਿਕ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਅਸੰਗ",
+    "ਬੁੱਧਘੋਸ਼",
+    "ਧਰਮਕੀਰਤੀ",
+    "ਨਾਗਾਰਜੁਨ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੇ ਮਹਾਯਾਨ ਦੀ ਮਾਧਿਅਮਿਕ ਸ਼ਾਖਾ ਕਾਇਮ ਕੀਤੀ।"
   }
  },
  "HIS-CP018-V1-024": {
@@ -11269,12 +13501,69 @@
    "explanation": "ਟਾਪੂ ਦੀਆਂ ਇਹ ਗੁਫਾਵਾਂ ਵਿਸ਼ਵ ਵਿਰਾਸਤ ਥਾਂ ਹਨ ਅਤੇ ਮੁੱਖ ਤੌਰ ਤੇ 6ਵੀਂ ਸਦੀ ਈਸਵੀ ਦੀਆਂ ਹਨ।"
   }
  },
+ "HIS-CP018-V1-040": {
+  "en": {
+   "stem": "Which place in Uttar Pradesh is known for a brick temple of the Gupta age?",
+   "options": [
+    "Deogarh",
+    "Bhitargaon",
+    "Sarnath",
+    "Kushinagar"
+   ],
+   "explanation": "The Dashavatara temple at Deogarh is of stone."
+  },
+  "hi": {
+   "stem": "उत्तर प्रदेश का कौन-सा स्थान गुप्तकाल के ईंटों के मंदिर के लिए प्रसिद्ध है?",
+   "options": [
+    "देवगढ़",
+    "भीतरगाँव",
+    "सारनाथ",
+    "कुशीनगर"
+   ],
+   "explanation": "देवगढ़ का दशावतार मंदिर पत्थर का है।"
+  },
+  "pa": {
+   "stem": "ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਦੀ ਕਿਹੜੀ ਥਾਂ ਗੁਪਤ ਕਾਲ ਦੇ ਇੱਟਾਂ ਦੇ ਮੰਦਰ ਲਈ ਮਸ਼ਹੂਰ ਹੈ?",
+   "options": [
+    "ਦੇਵਗੜ੍ਹ",
+    "ਭੀਤਰਗਾਂਵ",
+    "ਸਾਰਨਾਥ",
+    "ਕੁਸ਼ੀਨਗਰ"
+   ],
+   "explanation": "ਦੇਵਗੜ੍ਹ ਦਾ ਦਸ਼ਾਵਤਾਰ ਮੰਦਰ ਪੱਥਰ ਦਾ ਹੈ।"
+  }
+ },
  "HIS-CP018-V1-045": {
   "en": {
-   "explanation": "The Chalukyas built important temples at Aihole, Badami and Pattadakal. Aihole, Badami and Pattadakal form a major Chalukya architectural zone in the Deccan."
+   "explanation": "Its ruins are in Bihar and are a UNESCO World Heritage Site.",
+   "stem": "Which university is said to have been founded by the Gupta king Kumaragupta I?",
+   "options": [
+    "Nalanda",
+    "Taxila",
+    "Vikramashila",
+    "Valabhi"
+   ]
   },
-  "hi": {},
-  "pa": {}
+  "hi": {
+   "stem": "किस विश्वविद्यालय की स्थापना गुप्त राजा कुमारगुप्त प्रथम ने की मानी जाती है?",
+   "options": [
+    "नालंदा",
+    "तक्षशिला",
+    "विक्रमशिला",
+    "वल्लभी"
+   ],
+   "explanation": "इसके अवशेष बिहार में हैं और यूनेस्को विश्व धरोहर स्थल हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀ ਯੂਨੀਵਰਸਿਟੀ ਗੁਪਤ ਰਾਜੇ ਕੁਮਾਰਗੁਪਤ ਪਹਿਲੇ ਨੇ ਕਾਇਮ ਕੀਤੀ ਮੰਨੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਨਾਲੰਦਾ",
+    "ਤਕਸ਼ਿਲਾ",
+    "ਵਿਕਰਮਸ਼ਿਲਾ",
+    "ਵੱਲਭੀ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਖੰਡਰ ਬਿਹਾਰ ਵਿੱਚ ਹਨ ਅਤੇ ਯੂਨੈਸਕੋ ਵਿਸ਼ਵ ਵਿਰਾਸਤ ਥਾਂ ਹਨ।"
+  }
  },
  "HIS-CP018-V1-047": {
   "en": {
@@ -11286,28 +13575,161 @@
  "HIS-CP018-V1-049": {
   "en": {
    "options": [
-    "Stupa — relics; chaitya — worship; vihara — monks' home",
-    "Stupa — monks' home; chaitya — relics; vihara — worship",
-    "Stupa — worship; chaitya — monks' home; vihara — relics",
-    "Stupa — relics; chaitya — monks' home; vihara — worship"
-   ]
+    "Anda",
+    "Harmika",
+    "Torana",
+    "Medhi"
+   ],
+   "stem": "What is the dome of a Buddhist stupa called?",
+   "explanation": "The harmika is the square railing on top and the torana is the gateway."
   },
   "hi": {
    "options": [
-    "स्तूप — अवशेष; चैत्य — पूजा; विहार — भिक्षु निवास",
-    "स्तूप — भिक्षु निवास; चैत्य — अवशेष; विहार — पूजा",
-    "स्तूप — पूजा; चैत्य — भिक्षु निवास; विहार — अवशेष",
-    "स्तूप — अवशेष; चैत्य — भिक्षु निवास; विहार — पूजा"
-   ]
+    "अंड",
+    "हर्मिका",
+    "तोरण",
+    "मेधि"
+   ],
+   "stem": "बौद्ध स्तूप के गुंबद को क्या कहते हैं?",
+   "explanation": "ऊपर का चौकोर घेरा हर्मिका और प्रवेश द्वार तोरण कहलाता है।"
   },
   "pa": {
    "options": [
-    "ਸਤੂਪ — ਅਸਥੀਆਂ; ਚੈਤਯ — ਪੂਜਾ; ਵਿਹਾਰ — ਭਿਕਸ਼ੂ ਨਿਵਾਸ",
-    "ਸਤੂਪ — ਭਿਕਸ਼ੂ ਨਿਵਾਸ; ਚੈਤਯ — ਅਸਥੀਆਂ; ਵਿਹਾਰ — ਪੂਜਾ",
-    "ਸਤੂਪ — ਪੂਜਾ; ਚੈਤਯ — ਭਿਕਸ਼ੂ ਨਿਵਾਸ; ਵਿਹਾਰ — ਅਸਥੀਆਂ",
-    "ਸਤੂਪ — ਅਸਥੀਆਂ; ਚੈਤਯ — ਭਿਕਸ਼ੂ ਨਿਵਾਸ; ਵਿਹਾਰ — ਪੂਜਾ"
+    "ਅੰਡ",
+    "ਹਰਮਿਕਾ",
+    "ਤੋਰਨ",
+    "ਮੇਧੀ"
    ],
-   "explanation": "ਸਤੂਪ ਦਾ ਸੰਬੰਧ ਪਵਿੱਤਰ ਅਵਸ਼ੇਸ਼ਾਂ ਨਾਲ, ਚੈਤਿਆ ਦਾ ਉਪਾਸਨਾ ਨਾਲ ਅਤੇ ਵਿਹਾਰ ਦਾ ਭਿੱਖੂਆਂ ਦੇ ਨਿਵਾਸ ਨਾਲ ਸੀ।"
+   "explanation": "ਉੱਪਰਲਾ ਚੌਰਸ ਘੇਰਾ ਹਰਮਿਕਾ ਅਤੇ ਦਰਵਾਜ਼ਾ ਤੋਰਨ ਕਹਾਉਂਦਾ ਹੈ।",
+   "stem": "ਬੋਧੀ ਸਤੂਪ ਦੇ ਗੁੰਬਦ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?"
+  }
+ },
+ "HIS-CP018-V1-050": {
+  "en": {
+   "stem": "Which rock-cut site has the largest chaitya hall in India?",
+   "options": [
+    "Bhaja",
+    "Barabar",
+    "Udayagiri",
+    "Karle"
+   ],
+   "explanation": "It is near Lonavala in Maharashtra."
+  },
+  "hi": {
+   "stem": "भारत का सबसे बड़ा शैलकृत चैत्यगृह कहाँ है?",
+   "options": [
+    "भाजा",
+    "बराबर",
+    "उदयगिरि",
+    "कार्ले"
+   ],
+   "explanation": "यह महाराष्ट्र में लोनावला के पास है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਚੱਟਾਨ ਕੱਟ ਕੇ ਬਣਿਆ ਚੈਤਿਆ ਹਾਲ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਭਾਜਾ",
+    "ਬਰਾਬਰ",
+    "ਉਦਯਗਿਰੀ",
+    "ਕਾਰਲੇ"
+   ],
+   "explanation": "ਇਹ ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ ਲੋਨਾਵਲਾ ਦੇ ਕੋਲ ਹੈ।"
+  }
+ },
+ "HIS-CP018-V1-051": {
+  "en": {
+   "stem": "What is the tall gateway tower of a South Indian temple called?",
+   "options": [
+    "Shikhara",
+    "Mandapa",
+    "Gopuram",
+    "Garbhagriha"
+   ],
+   "explanation": "The tower over the shrine is called the vimana."
+  },
+  "hi": {
+   "stem": "दक्षिण भारतीय मंदिर के ऊँचे प्रवेश द्वार को क्या कहते हैं?",
+   "options": [
+    "शिखर",
+    "मंडप",
+    "गोपुरम",
+    "गर्भगृह"
+   ],
+   "explanation": "गर्भगृह के ऊपर की मीनार विमान कहलाती है।"
+  },
+  "pa": {
+   "stem": "ਦੱਖਣੀ ਭਾਰਤ ਦੇ ਮੰਦਰ ਦੇ ਉੱਚੇ ਦਰਵਾਜ਼ੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਸ਼ਿਖਰ",
+    "ਮੰਡਪ",
+    "ਗੋਪੁਰਮ",
+    "ਗਰਭ ਗ੍ਰਹਿ"
+   ],
+   "explanation": "ਗਰਭ ਗ੍ਰਹਿ ਦੇ ਉੱਪਰਲਾ ਬੁਰਜ ਵਿਮਾਨ ਕਹਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "HIS-CP018-V1-052": {
+  "en": {
+   "stem": "Which temple style is a mix of the Nagara and Dravida styles?",
+   "options": [
+    "Panchayatana",
+    "Vesara",
+    "Bhumija",
+    "Indo-Islamic"
+   ],
+   "explanation": "It grew in the Deccan under the Chalukyas."
+  },
+  "hi": {
+   "stem": "कौन-सी मंदिर शैली नागर और द्रविड़ शैलियों का मेल है?",
+   "options": [
+    "पंचायतन",
+    "वेसर",
+    "भूमिज",
+    "इंडो-इस्लामिक"
+   ],
+   "explanation": "यह दक्कन में चालुक्यों के समय विकसित हुई।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀ ਮੰਦਰ ਸ਼ੈਲੀ ਨਾਗਰ ਅਤੇ ਦ੍ਰਾਵਿੜ ਸ਼ੈਲੀਆਂ ਦਾ ਮੇਲ ਹੈ?",
+   "options": [
+    "ਪੰਚਾਇਤਨ",
+    "ਵੇਸਰ",
+    "ਭੂਮਿਜ",
+    "ਇੰਡੋ-ਇਸਲਾਮਿਕ"
+   ],
+   "explanation": "ਇਹ ਦੱਖਣ ਵਿੱਚ ਚਾਲੁਕਿਆਂ ਦੇ ਸਮੇਂ ਵਧੀ-ਫੁੱਲੀ।"
+  }
+ },
+ "HIS-CP018-V1-053": {
+  "en": {
+   "stem": "In which present-day State was the ancient university of Valabhi?",
+   "options": [
+    "Gujarat",
+    "Bihar",
+    "Kashmir",
+    "Odisha"
+   ],
+   "explanation": "It was supported by the Maitraka rulers."
+  },
+  "hi": {
+   "stem": "प्राचीन वल्लभी विश्वविद्यालय वर्तमान किस राज्य में था?",
+   "options": [
+    "गुजरात",
+    "बिहार",
+    "कश्मीर",
+    "ओडिशा"
+   ],
+   "explanation": "इसे मैत्रक शासकों का संरक्षण मिला।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਾਚੀਨ ਵੱਲਭੀ ਯੂਨੀਵਰਸਿਟੀ ਅੱਜ ਦੇ ਕਿਹੜੇ ਰਾਜ ਵਿੱਚ ਸੀ?",
+   "options": [
+    "ਗੁਜਰਾਤ",
+    "ਬਿਹਾਰ",
+    "ਕਸ਼ਮੀਰ",
+    "ਉੜੀਸਾ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਮੈਤ੍ਰਕ ਸ਼ਾਸਕਾਂ ਦੀ ਸਰਪ੍ਰਸਤੀ ਮਿਲੀ।"
   }
  },
  "HIS-CP018-V1-054": {
@@ -11337,6 +13759,38 @@
     "ਵਰਾਹਮਿਹਿਰ — ਪੰਚਸਿਧਾਂਤਿਕਾ"
    ],
    "explanation": "ਪੰਚਸਿਧਾਂਤਿਕਾ ਵਿੱਚ ਪੰਜ ਖਗੋਲੀ ਸਿਧਾਂਤਾਂ ਦਾ ਸਾਰ ਹੈ। ਬ੍ਰਿਹਤਸੰਹਿਤਾ ਵੀ ਵਰਾਹਮਿਹਿਰ ਦੀ ਹੈ ਅਤੇ ਆਰਿਆਭੱਟੀਆ ਆਰਿਆਭੱਟ ਦੀ।"
+  }
+ },
+ "HIS-CP018-V1-055": {
+  "en": {
+   "stem": "Which Chinese pilgrim visited India in the late seventh century, after Hsuan Tsang?",
+   "options": [
+    "Fa Hien",
+    "Ma Huan",
+    "I-tsing",
+    "Sung Yun"
+   ],
+   "explanation": "He came by sea and studied at Nalanda."
+  },
+  "hi": {
+   "stem": "ह्वेनसांग के बाद सातवीं सदी के अंत में कौन-सा चीनी यात्री भारत आया?",
+   "options": [
+    "फाह्यान",
+    "मा हुआन",
+    "इत्सिंग",
+    "सुंग युन"
+   ],
+   "explanation": "वह समुद्र के रास्ते आया और नालंदा में पढ़ा।"
+  },
+  "pa": {
+   "stem": "ਹਿਊਨ ਸਾਂਗ ਤੋਂ ਬਾਅਦ ਸੱਤਵੀਂ ਸਦੀ ਦੇ ਅਖੀਰ ਵਿੱਚ ਕਿਹੜਾ ਚੀਨੀ ਯਾਤਰੀ ਭਾਰਤ ਆਇਆ?",
+   "options": [
+    "ਫਾਹਿਆਨ",
+    "ਮਾ ਹੁਆਨ",
+    "ਇਤਸਿੰਗ",
+    "ਸੁੰਗ ਯੁਨ"
+   ],
+   "explanation": "ਉਹ ਸਮੁੰਦਰੀ ਰਸਤੇ ਆਇਆ ਅਤੇ ਨਾਲੰਦਾ ਵਿੱਚ ਪੜ੍ਹਿਆ।"
   }
  },
  "HIS-CP018-V1-056": {
@@ -11453,6 +13907,38 @@
     "ਧਾਤਾਂ ਨੂੰ ਕੱਢਣਾ ਅਤੇ ਸੋਧਣਾ",
     "ਜੰਗੀ ਹਾਥੀਆਂ ਦੀ ਸਿਖਲਾਈ"
    ]
+  }
+ },
+ "HIS-CP018-V1-060": {
+  "en": {
+   "stem": "The Ellora caves belong to which three religions?",
+   "options": [
+    "Hindu, Sikh and Jain",
+    "Hindu, Buddhist and Jain",
+    "Buddhist, Jain and Parsi",
+    "Hindu, Buddhist and Christian"
+   ],
+   "explanation": "The Ajanta caves are only Buddhist."
+  },
+  "hi": {
+   "stem": "एलोरा की गुफाएँ किन तीन धर्मों की हैं?",
+   "options": [
+    "हिंदू, सिख और जैन",
+    "हिंदू, बौद्ध और जैन",
+    "बौद्ध, जैन और पारसी",
+    "हिंदू, बौद्ध और ईसाई"
+   ],
+   "explanation": "अजंता की गुफाएँ केवल बौद्ध धर्म की हैं।"
+  },
+  "pa": {
+   "stem": "ਐਲੋਰਾ ਦੀਆਂ ਗੁਫ਼ਾਵਾਂ ਕਿਹੜੇ ਤਿੰਨ ਧਰਮਾਂ ਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਹਿੰਦੂ, ਸਿੱਖ ਅਤੇ ਜੈਨ",
+    "ਹਿੰਦੂ, ਬੋਧੀ ਅਤੇ ਜੈਨ",
+    "ਬੋਧੀ, ਜੈਨ ਅਤੇ ਪਾਰਸੀ",
+    "ਹਿੰਦੂ, ਬੋਧੀ ਅਤੇ ਈਸਾਈ"
+   ],
+   "explanation": "ਅਜੰਤਾ ਦੀਆਂ ਗੁਫ਼ਾਵਾਂ ਸਿਰਫ਼ ਬੁੱਧ ਧਰਮ ਦੀਆਂ ਹਨ।"
   }
  },
  "HIS-CP019-V1-005": {
@@ -11590,6 +14076,134 @@
    "explanation": "ਇਹ ਸੰਗਮਰਮਰ ਦੀ ਬਾਰੀਕ ਨੱਕਾਸ਼ੀ ਲਈ ਮਸ਼ਹੂਰ ਹਨ। ਸਭ ਤੋਂ ਪੁਰਾਣਾ ਮੰਦਰ ਵਿਮਲ ਸ਼ਾਹ ਨੇ 1031 ਵਿੱਚ ਬਣਵਾਇਆ।"
   }
  },
+ "HIS-CP019-V1-025": {
+  "en": {
+   "stem": "The Somapura Mahavihara at Paharpur, built by Dharmapala, is in which country?",
+   "options": [
+    "Bangladesh",
+    "Nepal",
+    "Myanmar",
+    "Sri Lanka"
+   ],
+   "explanation": "It is a UNESCO World Heritage Site."
+  },
+  "hi": {
+   "stem": "धर्मपाल का बनवाया पहाड़पुर का सोमपुर महाविहार किस देश में है?",
+   "options": [
+    "बांग्लादेश",
+    "नेपाल",
+    "म्यांमार",
+    "श्रीलंका"
+   ],
+   "explanation": "यह यूनेस्को विश्व धरोहर स्थल है।"
+  },
+  "pa": {
+   "stem": "ਧਰਮਪਾਲ ਦਾ ਬਣਵਾਇਆ ਪਹਾੜਪੁਰ ਦਾ ਸੋਮਪੁਰ ਮਹਾਵਿਹਾਰ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਬੰਗਲਾਦੇਸ਼",
+    "ਨੇਪਾਲ",
+    "ਮਿਆਂਮਾਰ",
+    "ਸ੍ਰੀਲੰਕਾ"
+   ],
+   "explanation": "ਇਹ ਯੂਨੈਸਕੋ ਵਿਸ਼ਵ ਵਿਰਾਸਤ ਥਾਂ ਹੈ।"
+  }
+ },
+ "HIS-CP019-V1-029": {
+  "en": {
+   "stem": "Which title did Mihira Bhoja use on his coins?",
+   "options": [
+    "Adivaraha",
+    "Vikramaditya",
+    "Gangaikonda",
+    "Shiladitya"
+   ],
+   "explanation": "It shows his devotion to Vishnu in the boar form."
+  },
+  "hi": {
+   "stem": "मिहिर भोज ने अपने सिक्कों पर किस उपाधि का उपयोग किया?",
+   "options": [
+    "आदिवराह",
+    "विक्रमादित्य",
+    "गंगैकोंड",
+    "शिलादित्य"
+   ],
+   "explanation": "यह वराह रूप में विष्णु के प्रति उसकी भक्ति दिखाती है।"
+  },
+  "pa": {
+   "stem": "ਮਿਹਿਰ ਭੋਜ ਨੇ ਆਪਣੇ ਸਿੱਕਿਆਂ ਉੱਤੇ ਕਿਹੜੀ ਉਪਾਧੀ ਵਰਤੀ?",
+   "options": [
+    "ਆਦਿਵਰਾਹ",
+    "ਬਿਕਰਮਾਦਿੱਤ",
+    "ਗੰਗਈਕੋਂਡ",
+    "ਸ਼ਿਲਾਦਿੱਤ"
+   ],
+   "explanation": "ਇਹ ਵਰਾਹ ਰੂਪ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਪ੍ਰਤੀ ਉਸ ਦੀ ਭਗਤੀ ਦਰਸਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "HIS-CP019-V1-030": {
+  "en": {
+   "stem": "Raja Bhoja, the scholar-king of Dhar, belonged to which dynasty?",
+   "options": [
+    "Chandela",
+    "Solanki",
+    "Chauhan",
+    "Paramara"
+   ],
+   "explanation": "The lake and town of Bhojpur near Bhopal are linked with him."
+  },
+  "hi": {
+   "stem": "धार के विद्वान राजा भोज किस वंश के थे?",
+   "options": [
+    "चंदेल",
+    "सोलंकी",
+    "चौहान",
+    "परमार"
+   ],
+   "explanation": "भोपाल के पास भोजपुर नगर और झील उनसे जुड़े हैं।"
+  },
+  "pa": {
+   "stem": "ਧਾਰ ਦੇ ਵਿਦਵਾਨ ਰਾਜਾ ਭੋਜ ਕਿਹੜੇ ਵੰਸ਼ ਦੇ ਸਨ?",
+   "options": [
+    "ਚੰਦੇਲ",
+    "ਸੋਲੰਕੀ",
+    "ਚੌਹਾਨ",
+    "ਪਰਮਾਰ"
+   ],
+   "explanation": "ਭੋਪਾਲ ਕੋਲ ਭੋਜਪੁਰ ਸ਼ਹਿਰ ਅਤੇ ਝੀਲ ਉਹਨਾਂ ਨਾਲ ਜੁੜੇ ਹਨ।"
+  }
+ },
+ "HIS-CP019-V1-033": {
+  "en": {
+   "stem": "Which Chandela ruler is credited with the Kandariya Mahadeva temple at Khajuraho?",
+   "options": [
+    "Vidyadhara",
+    "Nannuka",
+    "Raja Bhoja",
+    "Jayachandra"
+   ],
+   "explanation": "It is the largest temple at Khajuraho and is dedicated to Shiva."
+  },
+  "hi": {
+   "stem": "खजुराहो का कंदरिया महादेव मंदिर बनवाने का श्रेय किस चंदेल शासक को है?",
+   "options": [
+    "विद्याधर",
+    "नन्नुक",
+    "राजा भोज",
+    "जयचंद्र"
+   ],
+   "explanation": "यह खजुराहो का सबसे बड़ा मंदिर है और शिव को समर्पित है।"
+  },
+  "pa": {
+   "stem": "ਖਜੁਰਾਹੋ ਦਾ ਕੰਦਰੀਆ ਮਹਾਦੇਵ ਮੰਦਰ ਬਣਵਾਉਣ ਦਾ ਸਿਹਰਾ ਕਿਹੜੇ ਚੰਦੇਲ ਸ਼ਾਸਕ ਨੂੰ ਹੈ?",
+   "options": [
+    "ਵਿਦਿਆਧਰ",
+    "ਨੰਨੁਕ",
+    "ਰਾਜਾ ਭੋਜ",
+    "ਜੈਚੰਦ"
+   ],
+   "explanation": "ਇਹ ਖਜੁਰਾਹੋ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਮੰਦਰ ਹੈ ਅਤੇ ਸ਼ਿਵ ਨੂੰ ਸਮਰਪਿਤ ਹੈ।"
+  }
+ },
  "HIS-CP019-V1-035": {
   "en": {
    "options": [
@@ -11614,6 +14228,70 @@
     "ਸ਼ਾਹੀ ਰਸਮਾਂ ਰਾਹੀਂ ਆਪਣੇ ਰਾਜ ਨੂੰ ਮਾਨਤਾ ਦਿਵਾਉਣ ਲਈ",
     "ਸਿੱਕੇ ਅਤੇ ਮੋਹਰਾਂ ਬਣਵਾਉਣ ਲਈ"
    ]
+  }
+ },
+ "HIS-CP019-V1-036": {
+  "en": {
+   "stem": "In the Agnikula legend, the Rajput clans came out of a fire pit at which place?",
+   "options": [
+    "Pushkar",
+    "Mount Abu",
+    "Chittor",
+    "Ujjain"
+   ],
+   "explanation": "The story is told in the Prithviraj Raso."
+  },
+  "hi": {
+   "stem": "अग्निकुल कथा में राजपूत वंश किस स्थान के अग्निकुंड से निकले?",
+   "options": [
+    "पुष्कर",
+    "माउंट आबू",
+    "चित्तौड़",
+    "उज्जैन"
+   ],
+   "explanation": "यह कथा पृथ्वीराज रासो में है।"
+  },
+  "pa": {
+   "stem": "ਅਗਨੀਕੁਲ ਕਥਾ ਵਿੱਚ ਰਾਜਪੂਤ ਵੰਸ਼ ਕਿਹੜੀ ਥਾਂ ਦੇ ਅਗਨੀ ਕੁੰਡ ਵਿੱਚੋਂ ਨਿਕਲੇ?",
+   "options": [
+    "ਪੁਸ਼ਕਰ",
+    "ਮਾਊਂਟ ਆਬੂ",
+    "ਚਿਤੌੜ",
+    "ਉਜੈਨ"
+   ],
+   "explanation": "ਇਹ ਕਥਾ ਪ੍ਰਿਥਵੀਰਾਜ ਰਾਸੋ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "HIS-CP019-V1-039": {
+  "en": {
+   "stem": "Which Tomara ruler is said to have built Lal Kot, the first fort of Delhi?",
+   "options": [
+    "Jaipal",
+    "Vigraharaja",
+    "Anangpal",
+    "Hammira"
+   ],
+   "explanation": "It was later enlarged as Qila Rai Pithora."
+  },
+  "hi": {
+   "stem": "दिल्ली का पहला किला लाल कोट किस तोमर शासक ने बनवाया माना जाता है?",
+   "options": [
+    "जयपाल",
+    "विग्रहराज",
+    "अनंगपाल",
+    "हम्मीर"
+   ],
+   "explanation": "बाद में इसे बढ़ाकर किला राय पिथौरा बनाया गया।"
+  },
+  "pa": {
+   "stem": "ਦਿੱਲੀ ਦਾ ਪਹਿਲਾ ਕਿਲ੍ਹਾ ਲਾਲ ਕੋਟ ਕਿਹੜੇ ਤੋਮਰ ਸ਼ਾਸਕ ਨੇ ਬਣਵਾਇਆ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਜੈਪਾਲ",
+    "ਵਿਗ੍ਰਹਿਰਾਜ",
+    "ਅਨੰਗਪਾਲ",
+    "ਹਮੀਰ"
+   ],
+   "explanation": "ਬਾਅਦ ਵਿੱਚ ਇਸ ਨੂੰ ਵਧਾ ਕੇ ਕਿਲ੍ਹਾ ਰਾਏ ਪਿਥੌਰਾ ਬਣਾਇਆ ਗਿਆ।"
   }
  },
  "HIS-CP019-V1-040": {
@@ -11677,27 +14355,65 @@
  "HIS-CP019-V1-049": {
   "en": {
    "options": [
-    "He wanted wealth, not a permanent empire in India",
-    "He wanted to rule all of India from Delhi",
-    "He came to protect the Pala monasteries",
-    "He wanted to restore the Pratihara kingdom"
-   ]
+    "Firdausi",
+    "Al-Biruni",
+    "Utbi",
+    "Amir Khusrau"
+   ],
+   "stem": "Who wrote the Persian epic Shahnama in the time of Mahmud of Ghazni?",
+   "explanation": "It tells the stories of the old kings of Iran."
   },
   "hi": {
    "options": [
-    "उसे धन चाहिए था, भारत में स्थायी साम्राज्य नहीं",
-    "वह दिल्ली से पूरे भारत पर राज करना चाहता था",
-    "वह पाल राज्य के विहारों की रक्षा के लिए आया",
-    "वह प्रतिहार राज्य को फिर स्थापित करना चाहता था"
-   ]
+    "फिरदौसी",
+    "अल-बिरूनी",
+    "उत्बी",
+    "अमीर खुसरो"
+   ],
+   "stem": "महमूद गजनवी के समय फारसी महाकाव्य 'शाहनामा' किसने लिखा?",
+   "explanation": "इसमें ईरान के पुराने राजाओं की कथाएँ हैं।"
   },
   "pa": {
    "options": [
-    "ਉਸਨੂੰ ਧਨ ਚਾਹੀਦਾ ਸੀ, ਭਾਰਤ ਵਿੱਚ ਪੱਕਾ ਸਾਮਰਾਜ ਨਹੀਂ",
-    "ਉਹ ਦਿੱਲੀ ਤੋਂ ਪੂਰੇ ਭਾਰਤ ਉੱਤੇ ਰਾਜ ਕਰਨਾ ਚਾਹੁੰਦਾ ਸੀ",
-    "ਉਹ ਪਾਲ ਰਾਜ ਦੇ ਵਿਹਾਰਾਂ ਦੀ ਰਾਖੀ ਲਈ ਆਇਆ",
-    "ਉਹ ਪ੍ਰਤੀਹਾਰ ਰਾਜ ਨੂੰ ਮੁੜ ਕਾਇਮ ਕਰਨਾ ਚਾਹੁੰਦਾ ਸੀ"
-   ]
+    "ਫ਼ਿਰਦੌਸੀ",
+    "ਅਲ-ਬਿਰੂਨੀ",
+    "ਉਤਬੀ",
+    "ਅਮੀਰ ਖ਼ੁਸਰੋ"
+   ],
+   "stem": "ਮਹਿਮੂਦ ਗਜ਼ਨਵੀ ਦੇ ਸਮੇਂ ਫ਼ਾਰਸੀ ਮਹਾਂਕਾਵਿ 'ਸ਼ਾਹਨਾਮਾ' ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "explanation": "ਇਸ ਵਿੱਚ ਈਰਾਨ ਦੇ ਪੁਰਾਣੇ ਰਾਜਿਆਂ ਦੀਆਂ ਕਹਾਣੀਆਂ ਹਨ।"
+  }
+ },
+ "HIS-CP019-V1-050": {
+  "en": {
+   "stem": "Which Hindushahi ruler did Mahmud defeat near Waihind in 1008-09?",
+   "options": [
+    "Jaipal",
+    "Prithviraj III",
+    "Bhimdev I",
+    "Anandapal"
+   ],
+   "explanation": "He was the son of Jaipal."
+  },
+  "hi": {
+   "stem": "1008-09 में वैहिंद के पास महमूद ने किस हिंदूशाही शासक को हराया?",
+   "options": [
+    "जयपाल",
+    "पृथ्वीराज तृतीय",
+    "भीमदेव प्रथम",
+    "आनंदपाल"
+   ],
+   "explanation": "वह जयपाल का पुत्र था।"
+  },
+  "pa": {
+   "stem": "1008-09 ਵਿੱਚ ਵੈਹਿੰਦ ਕੋਲ ਮਹਿਮੂਦ ਨੇ ਕਿਹੜੇ ਹਿੰਦੂਸ਼ਾਹੀ ਸ਼ਾਸਕ ਨੂੰ ਹਰਾਇਆ?",
+   "options": [
+    "ਜੈਪਾਲ",
+    "ਪ੍ਰਿਥਵੀਰਾਜ ਤੀਜਾ",
+    "ਭੀਮਦੇਵ ਪਹਿਲਾ",
+    "ਆਨੰਦਪਾਲ"
+   ],
+   "explanation": "ਉਹ ਜੈਪਾਲ ਦਾ ਪੁੱਤਰ ਸੀ।"
   }
  },
  "HIS-CP019-V1-051": {
@@ -11732,16 +14448,321 @@
    "explanation": "ਇਹ 11ਵੀਂ ਸਦੀ ਦਾ ਕਲਿੰਗ ਸ਼ੈਲੀ ਦਾ ਮੰਦਰ ਹੈ ਅਤੇ ਸ਼ਿਵ ਨੂੰ ਸਮਰਪਿਤ ਹੈ।"
   }
  },
+ "HIS-CP019-V1-052": {
+  "en": {
+   "stem": "Who led the Arab conquest of Sind in 712 CE?",
+   "options": [
+    "Mahmud of Ghazni",
+    "Muhammad bin Qasim",
+    "Muhammad Ghori",
+    "Subuktigin"
+   ],
+   "explanation": "He defeated Dahir, the king of Sind."
+  },
+  "hi": {
+   "stem": "712 ई. में सिंध की अरब विजय का नेतृत्व किसने किया?",
+   "options": [
+    "महमूद गजनवी",
+    "मुहम्मद बिन कासिम",
+    "मुहम्मद गोरी",
+    "सुबुक्तगीन"
+   ],
+   "explanation": "उसने सिंध के राजा दाहिर को हराया।"
+  },
+  "pa": {
+   "stem": "712 ਈ. ਵਿੱਚ ਸਿੰਧ ਉੱਤੇ ਅਰਬ ਜਿੱਤ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਮਹਿਮੂਦ ਗਜ਼ਨਵੀ",
+    "ਮੁਹੰਮਦ ਬਿਨ ਕਾਸਿਮ",
+    "ਮੁਹੰਮਦ ਗੌਰੀ",
+    "ਸੁਬੁਕਤਗੀਨ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਸਿੰਧ ਦੇ ਰਾਜੇ ਦਾਹਿਰ ਨੂੰ ਹਰਾਇਆ।"
+  }
+ },
+ "HIS-CP019-V1-053": {
+  "en": {
+   "stem": "Jayadeva, the author of Gita Govinda, was at the court of which ruler?",
+   "options": [
+    "Lakshmana Sena",
+    "Dharmapala",
+    "Raja Bhoja",
+    "Vatsaraja"
+   ],
+   "explanation": "He was a king of the Sena dynasty of Bengal."
+  },
+  "hi": {
+   "stem": "'गीत गोविंद' के रचयिता जयदेव किस शासक के दरबार में थे?",
+   "options": [
+    "लक्ष्मण सेन",
+    "धर्मपाल",
+    "राजा भोज",
+    "वत्सराज"
+   ],
+   "explanation": "वह बंगाल के सेन वंश का राजा था।"
+  },
+  "pa": {
+   "stem": "'ਗੀਤ ਗੋਵਿੰਦ' ਦੇ ਲੇਖਕ ਜਯਦੇਵ ਕਿਹੜੇ ਸ਼ਾਸਕ ਦੇ ਦਰਬਾਰ ਵਿੱਚ ਸਨ?",
+   "options": [
+    "ਲਕਸ਼ਮਣ ਸੇਨ",
+    "ਧਰਮਪਾਲ",
+    "ਰਾਜਾ ਭੋਜ",
+    "ਵਤਸਰਾਜ"
+   ],
+   "explanation": "ਉਹ ਬੰਗਾਲ ਦੇ ਸੇਨ ਵੰਸ਼ ਦਾ ਰਾਜਾ ਸੀ।"
+  }
+ },
+ "HIS-CP019-V1-054": {
+  "en": {
+   "stem": "Which general of Ghori conquered Bihar and Bengal around 1200 CE?",
+   "options": [
+    "Malik Kafur",
+    "Khizr Khan",
+    "Alauddin Khalji",
+    "Bakhtiyar Khalji"
+   ],
+   "explanation": "The destruction of Nalanda is linked with his raids."
+  },
+  "hi": {
+   "stem": "लगभग 1200 ई. में गोरी के किस सेनापति ने बिहार और बंगाल जीते?",
+   "options": [
+    "मलिक काफूर",
+    "खिज्र खाँ",
+    "अलाउद्दीन खिलजी",
+    "बख्तियार खिलजी"
+   ],
+   "explanation": "नालंदा का विनाश उसके आक्रमणों से जोड़ा जाता है।"
+  },
+  "pa": {
+   "stem": "ਲਗਭਗ 1200 ਈ. ਵਿੱਚ ਗੌਰੀ ਦੇ ਕਿਹੜੇ ਸੈਨਾਪਤੀ ਨੇ ਬਿਹਾਰ ਅਤੇ ਬੰਗਾਲ ਜਿੱਤੇ?",
+   "options": [
+    "ਮਲਿਕ ਕਾਫੂਰ",
+    "ਖਿਜ਼ਰ ਖ਼ਾਨ",
+    "ਅਲਾਉੱਦੀਨ ਖ਼ਲਜੀ",
+    "ਬਖ਼ਤਿਆਰ ਖ਼ਲਜੀ"
+   ],
+   "explanation": "ਨਾਲੰਦਾ ਦੀ ਤਬਾਹੀ ਉਸ ਦੇ ਹਮਲਿਆਂ ਨਾਲ ਜੋੜੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "HIS-CP019-V1-056": {
+  "en": {
+   "stem": "Whom did Muhammad Ghori leave in charge of his Indian lands?",
+   "options": [
+    "Iltutmish",
+    "Qutbuddin Aibak",
+    "Balban",
+    "Mahmud of Ghazni"
+   ],
+   "explanation": "He became the first ruler of the Delhi Sultanate in 1206."
+  },
+  "hi": {
+   "stem": "मुहम्मद गोरी ने अपने भारतीय क्षेत्रों का भार किसे सौंपा?",
+   "options": [
+    "इल्तुतमिश",
+    "कुतुबुद्दीन ऐबक",
+    "बलबन",
+    "महमूद गजनवी"
+   ],
+   "explanation": "वह 1206 में दिल्ली सल्तनत का पहला शासक बना।"
+  },
+  "pa": {
+   "stem": "ਮੁਹੰਮਦ ਗੌਰੀ ਨੇ ਆਪਣੇ ਭਾਰਤੀ ਇਲਾਕੇ ਕਿਸ ਨੂੰ ਸੌਂਪੇ?",
+   "options": [
+    "ਇਲਤੁਤਮਿਸ਼",
+    "ਕੁਤਬੁੱਦੀਨ ਐਬਕ",
+    "ਬਲਬਨ",
+    "ਮਹਿਮੂਦ ਗਜ਼ਨਵੀ"
+   ],
+   "explanation": "ਉਹ 1206 ਵਿੱਚ ਦਿੱਲੀ ਸਲਤਨਤ ਦਾ ਪਹਿਲਾ ਸ਼ਾਸਕ ਬਣਿਆ।"
+  }
+ },
  "HIS-CP019-V1-058": {
   "en": {
-   "explanation": "Prithviraj Chauhan defeated Muhammad Ghori at the First Battle of Tarain in 1191, but Ghori defeated Prithviraj at the Second Battle of Tarain in 1192. By 1190, control of Multan, Sind and Punjab gave Ghori the territorial base he needed for a deeper advance. This was very different from a short raiding expedition."
+   "explanation": "It is near Karnal. Prithviraj won in 1191 and Ghori in 1192.",
+   "stem": "In which present-day State is Tarain, where Prithviraj fought Ghori?",
+   "options": [
+    "Rajasthan",
+    "Uttar Pradesh",
+    "Gujarat",
+    "Haryana"
+   ]
   },
-  "hi": {},
-  "pa": {}
+  "hi": {
+   "stem": "पृथ्वीराज और गोरी की युद्धभूमि तराइन वर्तमान किस राज्य में है?",
+   "options": [
+    "राजस्थान",
+    "उत्तर प्रदेश",
+    "गुजरात",
+    "हरियाणा"
+   ],
+   "explanation": "यह करनाल के पास है। 1191 में पृथ्वीराज और 1192 में गोरी जीता।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਿਥਵੀਰਾਜ ਅਤੇ ਗੌਰੀ ਦੀ ਜੰਗ ਦਾ ਮੈਦਾਨ ਤਰਾਇਨ ਅੱਜ ਦੇ ਕਿਹੜੇ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਰਾਜਸਥਾਨ",
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+    "ਗੁਜਰਾਤ",
+    "ਹਰਿਆਣਾ"
+   ],
+   "explanation": "ਇਹ ਕਰਨਾਲ ਦੇ ਕੋਲ ਹੈ। 1191 ਵਿੱਚ ਪ੍ਰਿਥਵੀਰਾਜ ਅਤੇ 1192 ਵਿੱਚ ਗੌਰੀ ਜਿੱਤਿਆ।"
+  }
  },
  "HIS-CP019-V1-059": {
   "en": {
    "explanation": "In 1194, Muhammad Ghori defeated Jai Chand at Chandawar near Kannauj, strengthening the foundations of Turkish rule in northern India. Prithviraj Chauhan defeated Muhammad Ghori at the First Battle of Tarain in 1191, but Ghori defeated Prithviraj at the Second Battle of Tarain in 1192. Tarain must be remembered as a two-battle sequence: Prithviraj won in 1191, but Ghori returned and won in 1192."
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP019-V1-060": {
+  "en": {
+   "stem": "What was the capital of Prithviraj Chauhan besides Delhi?",
+   "options": [
+    "Kannauj",
+    "Ajmer",
+    "Gwalior",
+    "Dhar"
+   ],
+   "explanation": "The town was founded by the Chauhan ruler Ajayaraja."
+  },
+  "hi": {
+   "stem": "दिल्ली के अलावा पृथ्वीराज चौहान की राजधानी कौन-सी थी?",
+   "options": [
+    "कन्नौज",
+    "अजमेर",
+    "ग्वालियर",
+    "धार"
+   ],
+   "explanation": "यह नगर चौहान शासक अजयराज ने बसाया।"
+  },
+  "pa": {
+   "stem": "ਦਿੱਲੀ ਤੋਂ ਇਲਾਵਾ ਪ੍ਰਿਥਵੀਰਾਜ ਚੌਹਾਨ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਸੀ?",
+   "options": [
+    "ਕਨੌਜ",
+    "ਅਜਮੇਰ",
+    "ਗਵਾਲੀਅਰ",
+    "ਧਾਰ"
+   ],
+   "explanation": "ਇਹ ਸ਼ਹਿਰ ਚੌਹਾਨ ਸ਼ਾਸਕ ਅਜੈਰਾਜ ਨੇ ਵਸਾਇਆ।"
+  }
+ },
+ "HIS-CP020-V1-001": {
+  "en": {
+   "stem": "What was the general condition of cultivable land in medieval India?",
+   "options": [
+    "There was more land than was being farmed",
+    "More land was farmed than was available",
+    "All of it was already being farmed",
+    "Most of it was brought from abroad"
+   ]
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-002": {
+  "en": {
+   "stem": "What was a common way to expand cultivation in medieval India?",
+   "options": [
+    "Banning settlement outside cities",
+    "Cutting down irrigation works",
+    "Turning farms into pasture",
+    "Clearing forests and using wasteland"
+   ]
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-003": {
+  "en": {
+   "stem": "By whose reign had the cultivated area grown much larger than in Akbar's time?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-006": {
+  "en": {
+   "stem": "Which region was known for high-quality sugarcane in the Mughal period?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-008": {
+  "en": {
+   "stem": "Which was the main silk-producing region of Mughal India?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-009": {
+  "en": {
+   "stem": "Who brought tobacco cultivation to India in the sixteenth century?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-011": {
+  "en": {
+   "stem": "How did the Persian wheel lift water from a well?",
+   "options": [
+    "By a metal pump driven by steam",
+    "By underground pipes turned by windmills",
+    "By a chain of pots moved by gears and animals",
+    "By buckets pulled up by hand"
+   ]
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-012": {
+  "en": {
+   "stem": "Which Delhi Sultan built the largest network of canals?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-013": {
+  "en": {
+   "stem": "What was the largest source of state income in medieval India?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-014": {
+  "en": {
+   "stem": "How was land revenue collected under the batai system?",
+   "options": [
+    "Only the area of land was taxed",
+    "Revenue was paid through military service",
+    "Only merchants paid the tax",
+    "The state took a fixed share of the actual crop"
+   ]
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-015": {
+  "en": {
+   "stem": "How was the state share decided in khet-batai?",
+   "options": [
+    "By sharing only the seed",
+    "By the weight of coins",
+    "By dividing the standing crop in the field",
+    "By dividing the crop after it was sold"
+   ]
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-016": {
+  "en": {
+   "stem": "When was the state share decided in lang-batai?",
+   "options": [
+    "After counting the irrigation wells",
+    "After the cut crop was stacked in heaps",
+    "While the crop was still standing",
+    "After measuring only the wasteland"
+   ]
   },
   "hi": {},
   "pa": {}
@@ -11753,7 +14774,8 @@
     "Number of cattle in the village",
     "Exchange rate of silver coins",
     "Total population of the village"
-   ]
+   ],
+   "stem": "What was the kankut method of revenue assessment based on?"
   },
   "hi": {
    "options": [
@@ -11771,6 +14793,34 @@
     "ਪਿੰਡ ਦੀ ਕੁੱਲ ਅਬਾਦੀ"
    ]
   }
+ },
+ "HIS-CP020-V1-018": {
+  "en": {
+   "stem": "What share of the produce did Sher Shah fix as the state demand?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-019": {
+  "en": {
+   "stem": "What were Sher Shah's crop-wise revenue rates per bigha called?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-020": {
+  "en": {
+   "stem": "On what basis did the zabt system assess land revenue?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-021": {
+  "en": {
+   "stem": "What were the revenue circles used to fix cash rates under Akbar called?"
+  },
+  "hi": {},
+  "pa": {}
  },
  "HIS-CP020-V1-022": {
   "en": {
@@ -11805,7 +14855,8 @@
     "Patta set out the revenue due; qabuliyat was the peasant's acceptance",
     "Patta was a military rank; qabuliyat was a land grant to nobles",
     "Patta was a tax on trade; qabuliyat was a tax on cattle"
-   ]
+   ],
+   "stem": "What was the difference between patta and qabuliyat?"
   },
   "hi": {
    "options": [
@@ -11824,6 +14875,27 @@
    ]
   }
  },
+ "HIS-CP020-V1-025": {
+  "en": {
+   "stem": "What share of peasant produce did zamindars usually claim in Mughal regions?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-026": {
+  "en": {
+   "stem": "What were village headmen called in north India and the Deccan respectively?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-027": {
+  "en": {
+   "stem": "What were village accountants called in north India and the Deccan respectively?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP020-V1-028": {
   "en": {
    "options": [
@@ -11831,7 +14903,8 @@
     "Peasants who lived in the village and tilled their own land",
     "Labourers who worked without any land",
     "Soldiers who received land for service"
-   ]
+   ],
+   "stem": "Who were the khudkasht?"
   },
   "hi": {
    "options": [
@@ -11850,56 +14923,107 @@
    ]
   }
  },
+ "HIS-CP020-V1-029": {
+  "en": {
+   "stem": "What was the general term for the peasantry in Mughal records?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP020-V1-030": {
   "en": {
    "options": [
-    "Customs duty, sea storms and piracy",
-    "Coin shortage, silk prices and court fees",
-    "Guild rules, port taxes and wars at sea",
-    "Heavy revenue, debt and famine"
-   ]
+    "A cash loan given to merchants",
+    "A tax on pilgrims and traders",
+    "A fine for unpaid land revenue",
+    "Tax-free land given to scholars"
+   ],
+   "stem": "What was 'madad-i-maash' under the Mughals?",
+   "explanation": "It was also called suyurghal."
   },
   "hi": {
    "options": [
-    "सीमा शुल्क, समुद्री तूफान और समुद्री डाकू",
-    "सिक्कों की कमी, रेशम की कीमत और दरबारी खर्च",
-    "श्रेणी के नियम, बंदरगाह कर और समुद्री युद्ध",
-    "भारी लगान, ऋण और अकाल"
-   ]
+    "व्यापारियों को दिया गया नकद ऋण",
+    "तीर्थयात्रियों और व्यापारियों पर कर",
+    "लगान न देने पर लगने वाला दंड",
+    "विद्वानों और संतों को कर-मुक्त भूमि दान"
+   ],
+   "stem": "मुगल काल में 'मदद-ए-माश' क्या था?",
+   "explanation": "इसे सुयूरगाल भी कहते थे।"
   },
   "pa": {
    "options": [
-    "ਸਰਹੱਦੀ ਮਹਿਸੂਲ, ਸਮੁੰਦਰੀ ਤੂਫ਼ਾਨ ਅਤੇ ਡਾਕੂ",
-    "ਸਿੱਕਿਆਂ ਦੀ ਘਾਟ, ਰੇਸ਼ਮ ਦੀ ਕੀਮਤ ਅਤੇ ਦਰਬਾਰੀ ਖਰਚ",
-    "ਵਪਾਰੀ ਸੰਘ ਦੇ ਨਿਯਮ, ਬੰਦਰਗਾਹ ਕਰ ਅਤੇ ਸਮੁੰਦਰੀ ਜੰਗਾਂ",
-    "ਭਾਰੀ ਲਗਾਨ, ਕਰਜ਼ਾ ਅਤੇ ਕਾਲ"
-   ]
+    "ਵਪਾਰੀਆਂ ਨੂੰ ਦਿੱਤਾ ਨਕਦ ਕਰਜ਼ਾ",
+    "ਯਾਤਰੀਆਂ ਅਤੇ ਵਪਾਰੀਆਂ ਉੱਤੇ ਕਰ",
+    "ਲਗਾਨ ਨਾ ਦੇਣ ਉੱਤੇ ਜੁਰਮਾਨਾ",
+    "ਵਿਦਵਾਨਾਂ ਅਤੇ ਸੰਤਾਂ ਨੂੰ ਕਰ-ਮੁਕਤ ਜ਼ਮੀਨ ਦਾਨ"
+   ],
+   "stem": "ਮੁਗਲ ਕਾਲ ਵਿੱਚ 'ਮਦਦ-ਏ-ਮਾਸ਼' ਕੀ ਸੀ?",
+   "explanation": "ਇਸ ਨੂੰ ਸੁਯੂਰਗ਼ਾਲ ਵੀ ਕਹਿੰਦੇ ਸਨ।"
+  }
+ },
+ "HIS-CP020-V1-031": {
+  "en": {
+   "stem": "What was the land whose revenue went straight to the royal treasury called?",
+   "options": [
+    "Jagir",
+    "Inam",
+    "Khalisa",
+    "Watan"
+   ],
+   "explanation": "Jagir land was assigned to nobles in place of salary."
+  },
+  "hi": {
+   "stem": "जिस भूमि का राजस्व सीधे शाही खजाने में जाता था, उसे क्या कहते थे?",
+   "options": [
+    "जागीर",
+    "इनाम",
+    "खालिसा",
+    "वतन"
+   ],
+   "explanation": "जागीर भूमि अमीरों को वेतन के बदले मिलती थी।"
+  },
+  "pa": {
+   "stem": "ਜਿਸ ਜ਼ਮੀਨ ਦਾ ਮਾਲੀਆ ਸਿੱਧਾ ਸ਼ਾਹੀ ਖ਼ਜ਼ਾਨੇ ਵਿੱਚ ਜਾਂਦਾ ਸੀ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਸਨ?",
+   "options": [
+    "ਜਾਗੀਰ",
+    "ਇਨਾਮ",
+    "ਖ਼ਾਲਸਾ",
+    "ਵਤਨ"
+   ],
+   "explanation": "ਜਾਗੀਰ ਜ਼ਮੀਨ ਅਮੀਰਾਂ ਨੂੰ ਤਨਖ਼ਾਹ ਬਦਲੇ ਮਿਲਦੀ ਸੀ।"
   }
  },
  "HIS-CP020-V1-032": {
   "en": {
    "options": [
-    "Kashmir, Kabul and Kandahar",
-    "Bengal, Gujarat and Awadh",
-    "Malabar, Coorg and Ladakh",
-    "Assam, Sikkim and Bhutan"
-   ]
+    "Rupiya",
+    "Dam",
+    "Mohur",
+    "Varaha"
+   ],
+   "stem": "What was the copper coin of the Mughal period called?",
+   "explanation": "Forty dams were equal to one silver rupee under Akbar."
   },
   "hi": {
    "options": [
-    "कश्मीर, काबुल और कंधार",
-    "बंगाल, गुजरात और अवध",
-    "मालाबार, कुर्ग और लद्दाख",
-    "असम, सिक्किम और भूटान"
-   ]
+    "रुपिया",
+    "दाम",
+    "मोहर",
+    "वराह"
+   ],
+   "stem": "मुगल काल के ताँबे के सिक्के को क्या कहते थे?",
+   "explanation": "अकबर के समय 40 दाम एक चाँदी के रुपये के बराबर थे।"
   },
   "pa": {
    "options": [
-    "ਕਸ਼ਮੀਰ, ਕਾਬੁਲ ਅਤੇ ਕੰਧਾਰ",
-    "ਬੰਗਾਲ, ਗੁਜਰਾਤ ਅਤੇ ਅਵਧ",
-    "ਮਾਲਾਬਾਰ, ਕੁਰਗ ਅਤੇ ਲੱਦਾਖ",
-    "ਅਸਾਮ, ਸਿੱਕਮ ਅਤੇ ਭੂਟਾਨ"
-   ]
+    "ਰੁਪੀਆ",
+    "ਦਾਮ",
+    "ਮੋਹਰ",
+    "ਵਰਾਹ"
+   ],
+   "stem": "ਮੁਗਲ ਕਾਲ ਦੇ ਤਾਂਬੇ ਦੇ ਸਿੱਕੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਸਨ?",
+   "explanation": "ਅਕਬਰ ਦੇ ਸਮੇਂ 40 ਦਾਮ ਇੱਕ ਚਾਂਦੀ ਦੇ ਰੁਪਏ ਦੇ ਬਰਾਬਰ ਸਨ।"
   }
  },
  "HIS-CP020-V1-034": {
@@ -11928,6 +15052,48 @@
    ]
   }
  },
+ "HIS-CP020-V1-035": {
+  "en": {
+   "stem": "Saltpetre was mainly used to make what?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-036": {
+  "en": {
+   "stem": "Which was a major centre for processing saltpetre by the later seventeenth century?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-037": {
+  "en": {
+   "stem": "Which was the most famous diamond-mining centre of medieval India?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-040": {
+  "en": {
+   "stem": "What was the main effect of the charkha on textile production?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-042": {
+  "en": {
+   "stem": "What was the drawloom used for?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP020-V1-043": {
+  "en": {
+   "stem": "Bidri work used mainly an alloy of which metals?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP020-V1-044": {
   "en": {
    "options": [
@@ -11935,7 +15101,8 @@
     "Babur and the Portuguese",
     "The Cholas and the Arabs",
     "The French and the Sikhs"
-   ]
+   ],
+   "stem": "Through whom did modern artillery techniques reach India?"
   },
   "hi": {
    "options": [
@@ -11987,7 +15154,8 @@
     "Grading of cavalry by horses",
     "Collection of customs at ports",
     "Customary exchange of village services"
-   ]
+   ],
+   "stem": "What was the jajmani system in medieval villages?"
   },
   "hi": {
    "options": [
@@ -12006,6 +15174,13 @@
    ]
   }
  },
+ "HIS-CP020-V1-047": {
+  "en": {
+   "stem": "What were village artisans and servants called in Maharashtra?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP020-V1-048": {
   "en": {
    "options": [
@@ -12013,7 +15188,8 @@
     "Merchants gave advances and later took the finished goods",
     "Village headmen fixed the price of all goods",
     "Artisans sold their goods only at weekly fairs"
-   ]
+   ],
+   "stem": "How did the dadni system work?"
   },
   "hi": {
    "options": [
@@ -12039,7 +15215,8 @@
     "The first was state production, the second village service",
     "The first was a land tax, the second a trade tax",
     "The first was run by merchants, the second by peasants"
-   ]
+   ],
+   "stem": "How did the jajmani system differ from the royal karkhanas?"
   },
   "hi": {
    "options": [
@@ -12065,7 +15242,8 @@
     "Hats sold only horses; big centres sold only grain",
     "Hats were run by the army; big centres by temples",
     "Hats met local needs; big centres served distant trade"
-   ]
+   ],
+   "stem": "How did hats or penths differ from the major trade centres?"
   },
   "hi": {
    "options": [
@@ -12087,27 +15265,33 @@
  "HIS-CP020-V1-051": {
   "en": {
    "options": [
-    "Surat and Cambay were its main ports and cotton was imported",
-    "Its trade was limited to weekly village markets",
-    "Hugli and Dacca were major centres and cloth was exported",
-    "It exported horses and imported fine muslin cloth"
-   ]
+    "Hugli",
+    "Masulipatnam",
+    "Surat",
+    "Calicut"
+   ],
+   "stem": "Which was the main western port of the Mughal Empire, also used by Haj pilgrims?",
+   "explanation": "The English set up a factory there in the early 17th century."
   },
   "hi": {
    "options": [
-    "सूरत और खंभात इसके मुख्य बंदरगाह थे और कपास आयात होती थी",
-    "इसका व्यापार गाँव की साप्ताहिक हाट तक सीमित था",
-    "हुगली और ढाका बड़े केंद्र थे और कपड़ा निर्यात होता था",
-    "यह घोड़े निर्यात और महीन मलमल आयात करता था"
-   ]
+    "हुगली",
+    "मसूलीपट्टनम",
+    "सूरत",
+    "कालीकट"
+   ],
+   "stem": "मुगल साम्राज्य का पश्चिमी तट का मुख्य बंदरगाह कौन-सा था, जहाँ से हज यात्री भी जाते थे?",
+   "explanation": "17वीं सदी के आरंभ में अंग्रेजों ने वहाँ कोठी बनाई।"
   },
   "pa": {
    "options": [
-    "ਸੂਰਤ ਅਤੇ ਖੰਭਾਤ ਇਸਦੀਆਂ ਮੁੱਖ ਬੰਦਰਗਾਹਾਂ ਸਨ ਅਤੇ ਕਪਾਹ ਮੰਗਵਾਈ ਜਾਂਦੀ ਸੀ",
-    "ਇਸਦਾ ਵਪਾਰ ਪਿੰਡ ਦੀ ਹਫ਼ਤਾਵਾਰੀ ਮੰਡੀ ਤੱਕ ਸੀਮਤ ਸੀ",
-    "ਹੁਗਲੀ ਅਤੇ ਢਾਕਾ ਵੱਡੇ ਕੇਂਦਰ ਸਨ ਅਤੇ ਕੱਪੜਾ ਬਾਹਰ ਭੇਜਿਆ ਜਾਂਦਾ ਸੀ",
-    "ਇਹ ਘੋੜੇ ਬਾਹਰ ਭੇਜਦਾ ਅਤੇ ਬਾਰੀਕ ਮਲਮਲ ਮੰਗਵਾਉਂਦਾ ਸੀ"
-   ]
+    "ਹੁਗਲੀ",
+    "ਮਸੂਲੀਪਟਨਮ",
+    "ਸੂਰਤ",
+    "ਕਾਲੀਕਟ"
+   ],
+   "stem": "ਮੁਗਲ ਸਾਮਰਾਜ ਦੀ ਪੱਛਮੀ ਤੱਟ ਦੀ ਮੁੱਖ ਬੰਦਰਗਾਹ ਕਿਹੜੀ ਸੀ, ਜਿੱਥੋਂ ਹੱਜ ਯਾਤਰੀ ਵੀ ਜਾਂਦੇ ਸਨ?",
+   "explanation": "17ਵੀਂ ਸਦੀ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਅੰਗਰੇਜ਼ਾਂ ਨੇ ਉੱਥੇ ਕੋਠੀ ਬਣਾਈ।"
   }
  },
  "HIS-CP020-V1-052": {
@@ -12117,7 +15301,8 @@
     "Imports — horses and silk; exports — spices and cotton cloth",
     "Imports — indigo and sugar; exports — horses and porcelain",
     "Imports — ivory and pepper; exports — raw silk and gold"
-   ]
+   ],
+   "stem": "Which option correctly shows medieval India's imports and exports?"
   },
   "hi": {
    "options": [
@@ -12143,7 +15328,8 @@
     "They kept the village land records",
     "They supervised the royal workshops",
     "They fixed the rates of land revenue"
-   ]
+   ],
+   "stem": "Why were the karwanis and the later banjaras important to internal trade?"
   },
   "hi": {
    "options": [
@@ -12169,7 +15355,8 @@
     "They supplied raw cotton to the weavers",
     "They guarded caravans on the main roads",
     "They gave credit and let money move without cash"
-   ]
+   ],
+   "stem": "How did sarrafs and hundis help medieval trade?"
   },
   "hi": {
    "options": [
@@ -12195,7 +15382,8 @@
     "Sarrafs were weavers; dalals were soldiers",
     "Sarrafs handled money; dalals were brokers",
     "Sarrafs kept land records; dalals judged cases"
-   ]
+   ],
+   "stem": "What was the difference between sarrafs and dalals?"
   },
   "hi": {
    "options": [
@@ -12243,54 +15431,235 @@
  "HIS-CP020-V1-057": {
   "en": {
    "options": [
-    "Dadni ran on merchants' advances; karkhanas were run by the state",
-    "Dadni was run by the state; karkhanas ran on merchants' advances",
-    "Dadni was a way to measure land; karkhanas were weekly markets",
-    "Dadni was a tax on cloth; karkhanas were canals for irrigation"
-   ]
+    "Pahi-kasht",
+    "Khudkasht",
+    "Muqaddam",
+    "Qanungo"
+   ],
+   "stem": "What were peasants who came from another village to till land called in Mughal times?",
+   "explanation": "Khudkasht peasants tilled land in their own village."
   },
   "hi": {
    "options": [
-    "दादनी व्यापारियों के अग्रिम पर चलती थी; कारखाने राज्य चलाता था",
-    "दादनी राज्य चलाता था; कारखाने व्यापारियों के अग्रिम पर चलते थे",
-    "दादनी भूमि नापने की विधि थी; कारखाने साप्ताहिक बाजार थे",
-    "दादनी कपड़े पर कर था; कारखाने सिंचाई की नहरें थीं"
-   ]
+    "पाही-काश्त",
+    "खुदकाश्त",
+    "मुकद्दम",
+    "कानूनगो"
+   ],
+   "stem": "मुगल काल में दूसरे गाँव से आकर खेती करने वाले किसान क्या कहलाते थे?",
+   "explanation": "खुदकाश्त किसान अपने ही गाँव में खेती करते थे।"
   },
   "pa": {
    "options": [
-    "ਦਾਦਨੀ ਵਪਾਰੀਆਂ ਦੀ ਪੇਸ਼ਗੀ ਉੱਤੇ ਚੱਲਦੀ ਸੀ; ਕਾਰਖਾਨੇ ਰਾਜ ਚਲਾਉਂਦਾ ਸੀ",
-    "ਦਾਦਨੀ ਰਾਜ ਚਲਾਉਂਦਾ ਸੀ; ਕਾਰਖਾਨੇ ਵਪਾਰੀਆਂ ਦੀ ਪੇਸ਼ਗੀ ਉੱਤੇ ਚੱਲਦੇ ਸਨ",
-    "ਦਾਦਨੀ ਜ਼ਮੀਨ ਮਾਪਣ ਦਾ ਢੰਗ ਸੀ; ਕਾਰਖਾਨੇ ਹਫ਼ਤਾਵਾਰੀ ਮੰਡੀਆਂ ਸਨ",
-    "ਦਾਦਨੀ ਕੱਪੜੇ ਉੱਤੇ ਕਰ ਸੀ; ਕਾਰਖਾਨੇ ਸਿੰਚਾਈ ਦੀਆਂ ਨਹਿਰਾਂ ਸਨ"
-   ]
+    "ਪਾਹੀ-ਕਾਸ਼ਤ",
+    "ਖੁਦਕਾਸ਼ਤ",
+    "ਮੁਕੱਦਮ",
+    "ਕਾਨੂੰਨਗੋ"
+   ],
+   "stem": "ਮੁਗਲ ਕਾਲ ਵਿੱਚ ਦੂਜੇ ਪਿੰਡ ਤੋਂ ਆ ਕੇ ਖੇਤੀ ਕਰਨ ਵਾਲੇ ਕਿਸਾਨ ਕੀ ਕਹਾਉਂਦੇ ਸਨ?",
+   "explanation": "ਖੁਦਕਾਸ਼ਤ ਕਿਸਾਨ ਆਪਣੇ ਹੀ ਪਿੰਡ ਵਿੱਚ ਖੇਤੀ ਕਰਦੇ ਸਨ।"
+  }
+ },
+ "HIS-CP020-V1-058": {
+  "en": {
+   "stem": "What was Akbar's improved 'jarib', used to measure land, made of?",
+   "options": [
+    "Hemp rope soaked in water",
+    "A long strip of leather",
+    "A single copper rod",
+    "Bamboo pieces joined by iron rings"
+   ],
+   "explanation": "A rope could shrink when wet, so the measure was not exact."
+  },
+  "hi": {
+   "stem": "भूमि नापने के लिए अकबर की सुधरी हुई 'जरीब' किससे बनी थी?",
+   "options": [
+    "पानी में भीगी सन की रस्सी",
+    "चमड़े की लंबी पट्टी",
+    "ताँबे की एक छड़",
+    "लोहे की कड़ियों से जुड़े बाँस के टुकड़े"
+   ],
+   "explanation": "रस्सी भीगने पर सिकुड़ जाती थी, इसलिए नाप सही नहीं होती थी।"
+  },
+  "pa": {
+   "stem": "ਜ਼ਮੀਨ ਮਾਪਣ ਲਈ ਅਕਬਰ ਦੀ ਸੁਧਰੀ ਹੋਈ 'ਜਰੀਬ' ਕਿਸ ਦੀ ਬਣੀ ਸੀ?",
+   "options": [
+    "ਪਾਣੀ ਵਿੱਚ ਭਿੱਜੀ ਸਣ ਦੀ ਰੱਸੀ",
+    "ਚਮੜੇ ਦੀ ਲੰਮੀ ਪੱਟੀ",
+    "ਤਾਂਬੇ ਦੀ ਇੱਕ ਛੜ",
+    "ਲੋਹੇ ਦੇ ਕੜਿਆਂ ਨਾਲ ਜੁੜੇ ਬਾਂਸ ਦੇ ਟੋਟੇ"
+   ],
+   "explanation": "ਰੱਸੀ ਭਿੱਜ ਕੇ ਸੁੰਗੜ ਜਾਂਦੀ ਸੀ, ਇਸ ਲਈ ਮਾਪ ਸਹੀ ਨਹੀਂ ਹੁੰਦਾ ਸੀ।"
+  }
+ },
+ "HIS-CP020-V1-059": {
+  "en": {
+   "stem": "What was 'taqavi' in medieval India?",
+   "options": [
+    "A tax on wells",
+    "A share of war booty",
+    "A state loan to peasants",
+    "A weekly village market"
+   ],
+   "explanation": "Peasants used it to buy seeds, tools and bullocks."
+  },
+  "hi": {
+   "stem": "मध्यकालीन भारत में 'तकावी' क्या थी?",
+   "options": [
+    "कुओं पर कर",
+    "युद्ध की लूट का हिस्सा",
+    "किसानों को राज्य का ऋण",
+    "साप्ताहिक ग्रामीण बाजार"
+   ],
+   "explanation": "इससे किसान बीज, औजार और बैल खरीदते थे।"
+  },
+  "pa": {
+   "stem": "ਮੱਧਕਾਲੀਨ ਭਾਰਤ ਵਿੱਚ 'ਤਕਾਵੀ' ਕੀ ਸੀ?",
+   "options": [
+    "ਖੂਹਾਂ ਉੱਤੇ ਕਰ",
+    "ਜੰਗ ਦੀ ਲੁੱਟ ਦਾ ਹਿੱਸਾ",
+    "ਕਿਸਾਨਾਂ ਨੂੰ ਰਾਜ ਦਾ ਕਰਜ਼ਾ",
+    "ਪਿੰਡ ਦੀ ਹਫ਼ਤਾਵਾਰੀ ਮੰਡੀ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਕਿਸਾਨ ਬੀਜ, ਸੰਦ ਅਤੇ ਬਲਦ ਖ਼ਰੀਦਦੇ ਸਨ।"
   }
  },
  "HIS-CP020-V1-060": {
   "en": {
    "options": [
-    "Batai — estimate; kankut — ten-year average; dahsala — crop share",
-    "Batai — crop share; kankut — estimate; dahsala — ten-year average",
-    "Batai — ten-year average; kankut — crop share; dahsala — estimate",
-    "Batai — cash rent; kankut — cattle tax; dahsala — trade tax"
-   ]
+    "Polaj",
+    "Banjar",
+    "Parati",
+    "Chachar"
+   ],
+   "stem": "Under Akbar, land left unused for five years or more was called what?",
+   "explanation": "Polaj was the best land and was sown every year."
   },
   "hi": {
    "options": [
-    "बटाई — अनुमान; कानकूत — दस वर्ष का औसत; दहसाला — फसल का हिस्सा",
-    "बटाई — फसल का हिस्सा; कानकूत — अनुमान; दहसाला — दस वर्ष का औसत",
-    "बटाई — दस वर्ष का औसत; कानकूत — फसल का हिस्सा; दहसाला — अनुमान",
-    "बटाई — नकद लगान; कानकूत — पशु कर; दहसाला — व्यापार कर"
-   ]
+    "पोलज",
+    "बंजर",
+    "परौती",
+    "चाचर"
+   ],
+   "stem": "अकबर के समय पाँच वर्ष या अधिक समय से खाली पड़ी भूमि क्या कहलाती थी?",
+   "explanation": "पोलज सबसे अच्छी भूमि थी और हर वर्ष बोई जाती थी।"
   },
   "pa": {
    "options": [
-    "ਬਟਾਈ — ਅੰਦਾਜ਼ਾ; ਕਾਨਕੂਤ — ਦਸ ਸਾਲ ਦੀ ਔਸਤ; ਦਹਿਸਾਲਾ — ਫ਼ਸਲ ਦਾ ਹਿੱਸਾ",
-    "ਬਟਾਈ — ਫ਼ਸਲ ਦਾ ਹਿੱਸਾ; ਕਾਨਕੂਤ — ਅੰਦਾਜ਼ਾ; ਦਹਿਸਾਲਾ — ਦਸ ਸਾਲ ਦੀ ਔਸਤ",
-    "ਬਟਾਈ — ਦਸ ਸਾਲ ਦੀ ਔਸਤ; ਕਾਨਕੂਤ — ਫ਼ਸਲ ਦਾ ਹਿੱਸਾ; ਦਹਿਸਾਲਾ — ਅੰਦਾਜ਼ਾ",
-    "ਬਟਾਈ — ਨਕਦ ਲਗਾਨ; ਕਾਨਕੂਤ — ਪਸ਼ੂ ਕਰ; ਦਹਿਸਾਲਾ — ਵਪਾਰ ਕਰ"
-   ]
+    "ਪੋਲਜ",
+    "ਬੰਜਰ",
+    "ਪਰੌਤੀ",
+    "ਚਾਚਰ"
+   ],
+   "stem": "ਅਕਬਰ ਦੇ ਸਮੇਂ ਪੰਜ ਸਾਲ ਜਾਂ ਵੱਧ ਸਮੇਂ ਤੋਂ ਖਾਲੀ ਪਈ ਜ਼ਮੀਨ ਕੀ ਕਹਾਉਂਦੀ ਸੀ?",
+   "explanation": "ਪੋਲਜ ਸਭ ਤੋਂ ਚੰਗੀ ਜ਼ਮੀਨ ਸੀ ਅਤੇ ਹਰ ਸਾਲ ਬੀਜੀ ਜਾਂਦੀ ਸੀ।"
   }
+ },
+ "HIS-CP021-V1-001": {
+  "en": {
+   "stem": "What is the mystical search for direct union with God called in Islam?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-002": {
+  "en": {
+   "stem": "What was a Sufi spiritual guide called?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-003": {
+  "en": {
+   "stem": "What was the disciple of a Sufi pir called?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-004": {
+  "en": {
+   "stem": "What was a Sufi hospice used for living, learning and preaching called?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-005": {
+  "en": {
+   "stem": "What was a Sufi order or spiritual chain called?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-006": {
+  "en": {
+   "stem": "What is the shrine built around the tomb of a Sufi saint called?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-007": {
+  "en": {
+   "stem": "What was the musical gathering held by many Sufis called?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-008": {
+  "en": {
+   "stem": "What is a pilgrimage to the tomb of a Sufi saint called?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-009": {
+  "en": {
+   "stem": "Which Sufi saint was popularly called Data Ganj Baksh?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-010": {
+  "en": {
+   "stem": "Who established the Chishti order in India?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-011": {
+  "en": {
+   "stem": "Who established the Chishti order in Delhi?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-013": {
+  "en": {
+   "stem": "Under whom did Delhi become a major Chishti centre?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-014": {
+  "en": {
+   "stem": "Amir Khusrau was a disciple of which Sufi saint?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-015": {
+  "en": {
+   "stem": "Who established the Suhrawardi order at Multan?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-016": {
+  "en": {
+   "stem": "Which Sufi order kept closer relations with the state?"
+  },
+  "hi": {},
+  "pa": {}
  },
  "HIS-CP021-V1-017": {
   "en": {
@@ -12299,7 +15668,8 @@
     "Use of Persian in poetry",
     "Belief in one God",
     "Place of birth of their saints"
-   ]
+   ],
+   "stem": "On what point did the Chishti and Suhrawardi orders mainly differ?"
   },
   "hi": {
    "options": [
@@ -12318,6 +15688,132 @@
    ]
   }
  },
+ "HIS-CP021-V1-018": {
+  "en": {
+   "stem": "Which Sufi idea does Wahdat-ul-Wujud refer to?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-019": {
+  "en": {
+   "stem": "Between which centuries did the early Bhakti movement grow in Tamil Nadu?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-020": {
+  "en": {
+   "stem": "The Nayanars were devotees of whom?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-021": {
+  "en": {
+   "stem": "The Alvars were devotees of whom?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-022": {
+  "en": {
+   "stem": "The use of what helped Bhakti teachings to spread widely?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-023": {
+  "en": {
+   "stem": "Nirguna Bhakti stressed devotion to what?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-024": {
+  "en": {
+   "stem": "Saguna Bhakti stressed devotion to what?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-025": {
+  "en": {
+   "stem": "In or near which city did Kabir spend much of his life?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-026": {
+  "en": {
+   "stem": "Kabir's teachings stressed devotion to whom?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-027": {
+  "en": {
+   "stem": "What are Kabir's short devotional verses called?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-028": {
+  "en": {
+   "stem": "Ramananda popularised devotion to whom?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-029": {
+  "en": {
+   "stem": "Who is linked with Pushtimarga, the 'path of grace'?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-030": {
+  "en": {
+   "stem": "Who wrote the Sursagar?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-031": {
+  "en": {
+   "stem": "Through which practice did Chaitanya spread Krishna devotion in Bengal?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-032": {
+  "en": {
+   "stem": "Mirabai's poetry was mainly devoted to whom?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-033": {
+  "en": {
+   "stem": "Jnaneshwari is a Marathi commentary on which text?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-034": {
+  "en": {
+   "stem": "The Varkari tradition of Maharashtra centres on the worship of which deity?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-036": {
+  "en": {
+   "stem": "Which saint of Maharashtra is best known for his abhangs?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP021-V1-037": {
   "en": {
    "options": [
@@ -12325,7 +15821,8 @@
     "Kartarpur (Narowal)",
     "Khadur (Tarn Taran)",
     "Goindwal (Tarn Taran)"
-   ]
+   ],
+   "stem": "Where was Guru Nanak born?"
   },
   "hi": {
    "options": [
@@ -12344,9 +15841,80 @@
    ]
   }
  },
+ "HIS-CP021-V1-038": {
+  "en": {
+   "stem": "Where did Guru Nanak set up a centre for his followers?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-039": {
+  "en": {
+   "stem": "What is the common kitchen in the Sikh tradition called?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-040": {
+  "en": {
+   "stem": "Guru, Shabad and what else are the basis of Guru Nanak's community?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-041": {
+  "en": {
+   "stem": "Guru Nanak rejected caste and empty ritual. What did he stress instead?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP021-V1-042": {
   "en": {
-   "explanation": "Sach, meaning truth, and Nam, meaning the divine name, were central ideas in Guru Nanak's verses. Sach and Nam repeatedly appear in Guru Nanak's teaching."
+   "explanation": "Sach, meaning truth, and Nam, meaning the divine name, were central ideas in Guru Nanak's verses. Sach and Nam repeatedly appear in Guru Nanak's teaching.",
+   "stem": "Which idea did Guru Nanak stress along with Sach (truth)?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-043": {
+  "en": {
+   "stem": "By what name did Lehna, chosen by Guru Nanak as his successor, become known?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-044": {
+  "en": {
+   "stem": "By what name is the scripture compiled by Guru Arjan in 1604 now known?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-045": {
+  "en": {
+   "stem": "During whose reign was Guru Arjan executed in 1606?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-046": {
+  "en": {
+   "stem": "Who founded the Khalsa in 1699?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-047": {
+  "en": {
+   "stem": "Which group of agents was removed when the Khalsa was founded?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP021-V1-048": {
+  "en": {
+   "stem": "Guru Panth expressed the collective authority of which body?"
   },
   "hi": {},
   "pa": {}
@@ -12511,6 +16079,38 @@
    "explanation": "ਚਾਰ ਮੱਠ ਸ਼੍ਰਿੰਗੇਰੀ, ਦਵਾਰਕਾ, ਪੁਰੀ ਅਤੇ ਜਯੋਤਿਰਮੱਠ ਵਿੱਚ ਹਨ।"
   }
  },
+ "HIS-CP021-V1-054": {
+  "en": {
+   "stem": "In which language did Tulsidas write the Ramcharitmanas?",
+   "options": [
+    "Braj",
+    "Sanskrit",
+    "Maithili",
+    "Awadhi"
+   ],
+   "explanation": "He began it at Ayodhya in 1574, in Akbar's reign."
+  },
+  "hi": {
+   "stem": "तुलसीदास ने रामचरितमानस किस भाषा में लिखा?",
+   "options": [
+    "ब्रज",
+    "संस्कृत",
+    "मैथिली",
+    "अवधी"
+   ],
+   "explanation": "उन्होंने इसे 1574 में, अकबर के शासनकाल में, अयोध्या में शुरू किया।"
+  },
+  "pa": {
+   "stem": "ਤੁਲਸੀਦਾਸ ਨੇ ਰਾਮਚਰਿਤਮਾਨਸ ਕਿਹੜੀ ਭਾਸ਼ਾ ਵਿੱਚ ਲਿਖੀ?",
+   "options": [
+    "ਬ੍ਰਜ",
+    "ਸੰਸਕ੍ਰਿਤ",
+    "ਮੈਥਿਲੀ",
+    "ਅਵਧੀ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੇ ਇਹ 1574 ਵਿੱਚ, ਅਕਬਰ ਦੇ ਰਾਜ ਵੇਲੇ, ਅਯੋਧਿਆ ਵਿੱਚ ਸ਼ੁਰੂ ਕੀਤੀ।"
+  }
+ },
  "HIS-CP021-V1-055": {
   "en": {
    "stem": "Who wrote the Awadhi poem 'Padmavat' in 1540?",
@@ -12639,6 +16239,38 @@
    "explanation": "ਮੀਰੀ ਸੰਸਾਰਕ ਸ਼ਕਤੀ ਅਤੇ ਪੀਰੀ ਅਧਿਆਤਮਕ ਸ਼ਕਤੀ ਦਾ ਪ੍ਰਤੀਕ ਹੈ। ਉਹ ਛੇਵੇਂ ਗੁਰੂ ਸਨ।"
   }
  },
+ "HIS-CP021-V1-059": {
+  "en": {
+   "stem": "Tansen, the great singer of Akbar's court, came from which place?",
+   "options": [
+    "Jaipur",
+    "Lucknow",
+    "Gwalior",
+    "Varanasi"
+   ],
+   "explanation": "His tomb is there, and a yearly music festival is held in his memory."
+  },
+  "hi": {
+   "stem": "अकबर के दरबार के महान गायक तानसेन किस स्थान के थे?",
+   "options": [
+    "जयपुर",
+    "लखनऊ",
+    "ग्वालियर",
+    "वाराणसी"
+   ],
+   "explanation": "उनका मकबरा वहीं है और उनकी याद में हर वर्ष संगीत समारोह होता है।"
+  },
+  "pa": {
+   "stem": "ਅਕਬਰ ਦੇ ਦਰਬਾਰ ਦੇ ਮਹਾਨ ਗਾਇਕ ਤਾਨਸੇਨ ਕਿਹੜੀ ਥਾਂ ਦੇ ਸਨ?",
+   "options": [
+    "ਜੈਪੁਰ",
+    "ਲਖਨਊ",
+    "ਗਵਾਲੀਅਰ",
+    "ਵਾਰਾਣਸੀ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਦਾ ਮਕਬਰਾ ਉੱਥੇ ਹੀ ਹੈ ਅਤੇ ਉਹਨਾਂ ਦੀ ਯਾਦ ਵਿੱਚ ਹਰ ਸਾਲ ਸੰਗੀਤ ਸਮਾਗਮ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
  "HIS-CP021-V1-060": {
   "en": {
    "stem": "Which Sikh Guru set up the manji system to spread the faith?",
@@ -12669,6 +16301,66 @@
     "ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ"
    ],
    "explanation": "ਉਹਨਾਂ ਨੇ ਸਿੱਖ ਸੰਗਤ ਨੂੰ 22 ਮੰਜੀਆਂ ਵਿੱਚ ਵੰਡਿਆ। ਉਹਨਾਂ ਨੇ ਸਤੀ ਅਤੇ ਪਰਦਾ ਪ੍ਰਥਾ ਦਾ ਵੀ ਵਿਰੋਧ ਕੀਤਾ।"
+  }
+ },
+ "HIS-CP022-V1-003": {
+  "en": {
+   "stem": "Colonial agricultural policy encouraged the growing of which crops?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-004": {
+  "en": {
+   "stem": "Speculation in land under British rule led to the growth of what?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-005": {
+  "en": {
+   "stem": "Heavy taxes made many cultivators dependent on whom?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-006": {
+  "en": {
+   "stem": "Whose traditional land rights were most directly weakened by colonial land-revenue policy?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-007": {
+  "en": {
+   "stem": "Bankim Chandra's novel Anandamath is based on which uprising?",
+   "options": [
+    "Indigo revolt",
+    "Santhal rebellion",
+    "Sanyasi rebellion",
+    "Kuka movement"
+   ],
+   "explanation": "The rebellion took place in Bengal in the late 18th century."
+  },
+  "hi": {
+   "stem": "बंकिमचंद्र का उपन्यास 'आनंदमठ' किस विद्रोह पर आधारित है?",
+   "options": [
+    "नील विद्रोह",
+    "संथाल विद्रोह",
+    "संन्यासी विद्रोह",
+    "कूका आंदोलन"
+   ],
+   "explanation": "यह विद्रोह अठारहवीं सदी के उत्तरार्ध में बंगाल में हुआ।"
+  },
+  "pa": {
+   "stem": "ਬੰਕਿਮ ਚੰਦਰ ਦਾ ਨਾਵਲ 'ਆਨੰਦਮੱਠ' ਕਿਹੜੇ ਵਿਦਰੋਹ ਉੱਤੇ ਅਧਾਰਿਤ ਹੈ?",
+   "options": [
+    "ਨੀਲ ਵਿਦਰੋਹ",
+    "ਸੰਥਾਲ ਵਿਦਰੋਹ",
+    "ਸੰਨਿਆਸੀ ਵਿਦਰੋਹ",
+    "ਕੂਕਾ ਲਹਿਰ"
+   ],
+   "explanation": "ਇਹ ਵਿਦਰੋਹ ਅਠਾਰ੍ਹਵੀਂ ਸਦੀ ਦੇ ਪਿਛਲੇ ਅੱਧ ਵਿੱਚ ਬੰਗਾਲ ਵਿੱਚ ਹੋਇਆ।"
   }
  },
  "HIS-CP022-V1-008": {
@@ -12703,6 +16395,73 @@
    "explanation": "ਉਹਨਾਂ ਨੂੰ ਪਹਿਲਾਂ ਸਿਰਫ਼ ਅੱਧਾ ਹਿੱਸਾ ਮਿਲਦਾ ਸੀ। ਲਹਿਰ ਦੀ ਅਗਵਾਈ ਕਿਸਾਨ ਸਭਾ ਨੇ ਕੀਤੀ।"
   }
  },
+ "HIS-CP022-V1-009": {
+  "en": {
+   "stem": "Who was the best-known leader of the Fakirs who fought the Company in Bengal?",
+   "options": [
+    "Majnu Shah",
+    "Titu Mir",
+    "Karam Shah",
+    "Dudu Miyan"
+   ],
+   "explanation": "Bhawani Pathak and Devi Chaudhurani also took part in the rebellion."
+  },
+  "hi": {
+   "stem": "बंगाल में कंपनी से लड़ने वाले फकीरों का सबसे प्रसिद्ध नेता कौन था?",
+   "options": [
+    "मजनू शाह",
+    "टीटू मीर",
+    "करम शाह",
+    "दूदू मियाँ"
+   ],
+   "explanation": "भवानी पाठक और देवी चौधुरानी भी इस विद्रोह में शामिल थे।"
+  },
+  "pa": {
+   "stem": "ਬੰਗਾਲ ਵਿੱਚ ਕੰਪਨੀ ਨਾਲ ਲੜਨ ਵਾਲੇ ਫ਼ਕੀਰਾਂ ਦਾ ਸਭ ਤੋਂ ਮਸ਼ਹੂਰ ਆਗੂ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਮਜਨੂੰ ਸ਼ਾਹ",
+    "ਟੀਟੂ ਮੀਰ",
+    "ਕਰਮ ਸ਼ਾਹ",
+    "ਦੂਦੂ ਮੀਆਂ"
+   ],
+   "explanation": "ਭਵਾਨੀ ਪਾਠਕ ਅਤੇ ਦੇਵੀ ਚੌਧੁਰਾਣੀ ਵੀ ਇਸ ਵਿਦਰੋਹ ਵਿੱਚ ਸ਼ਾਮਲ ਸਨ।"
+  }
+ },
+ "HIS-CP022-V1-010": {
+  "en": {
+   "stem": "What finally ended the Sanyasi resistance?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-011": {
+  "en": {
+   "stem": "The Rangpur uprising involved peasants of Rangpur and which other district?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-012": {
+  "en": {
+   "stem": "Which revenue contractor was the main target of the Rangpur peasants?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-013": {
+  "en": {
+   "stem": "In which year did the Rangpur rebellion take place?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-014": {
+  "en": {
+   "stem": "What did the peasants attack during the Rangpur rebellion?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP022-V1-015": {
   "en": {
    "options": [
@@ -12730,6 +16489,20 @@
    ]
   }
  },
+ "HIS-CP022-V1-016": {
+  "en": {
+   "stem": "In which areas did the Poligar resistance mainly take place?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-017": {
+  "en": {
+   "stem": "In which region did the Mappila uprisings take place?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP022-V1-018": {
   "en": {
    "options": [
@@ -12737,7 +16510,8 @@
     "Zamindars, priests and scholars",
     "Sepoys, clerks and lawyers",
     "Tenants, labourers and fishermen"
-   ]
+   ],
+   "stem": "To which groups did most Mappilas belong?"
   },
   "hi": {
    "options": [
@@ -12755,6 +16529,172 @@
     "ਮੁਜ਼ਾਰੇ, ਮਜ਼ਦੂਰ ਅਤੇ ਮਛੇਰੇ"
    ]
   }
+ },
+ "HIS-CP022-V1-019": {
+  "en": {
+   "stem": "The introduction of what increased Mappila discontent after the British conquest of Malabar?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-020": {
+  "en": {
+   "stem": "What does 'Ulgulan', the name given to Birsa Munda's uprising, mean?",
+   "options": [
+    "Holy Forest",
+    "Great Tumult",
+    "New Kingdom",
+    "Silent March"
+   ],
+   "explanation": "It took place in 1899-1900 in the Ranchi region."
+  },
+  "hi": {
+   "stem": "बिरसा मुंडा के विद्रोह को दिए गए नाम 'उलगुलान' का क्या अर्थ है?",
+   "options": [
+    "पवित्र वन",
+    "महान हलचल",
+    "नया राज्य",
+    "मौन यात्रा"
+   ],
+   "explanation": "यह 1899-1900 में राँची क्षेत्र में हुआ।"
+  },
+  "pa": {
+   "stem": "ਬਿਰਸਾ ਮੁੰਡਾ ਦੇ ਵਿਦਰੋਹ ਨੂੰ ਦਿੱਤੇ ਨਾਮ 'ਉਲਗੁਲਾਨ' ਦਾ ਕੀ ਅਰਥ ਹੈ?",
+   "options": [
+    "ਪਵਿੱਤਰ ਜੰਗਲ",
+    "ਵੱਡੀ ਹਲਚਲ",
+    "ਨਵਾਂ ਰਾਜ",
+    "ਚੁੱਪ ਯਾਤਰਾ"
+   ],
+   "explanation": "ਇਹ 1899-1900 ਵਿੱਚ ਰਾਂਚੀ ਖੇਤਰ ਵਿੱਚ ਹੋਇਆ।"
+  }
+ },
+ "HIS-CP022-V1-021": {
+  "en": {
+   "stem": "Where did Titu Mir build his famous bamboo fort in 1831?",
+   "options": [
+    "Narkelberia",
+    "Murshidabad",
+    "Plassey",
+    "Chittagong"
+   ],
+   "explanation": "He led peasants against landlords and planters and died defending it."
+  },
+  "hi": {
+   "stem": "1831 में टीटू मीर ने अपना प्रसिद्ध बाँस का किला कहाँ बनाया?",
+   "options": [
+    "नारकेलबेरिया",
+    "मुर्शिदाबाद",
+    "प्लासी",
+    "चटगाँव"
+   ],
+   "explanation": "उसने जमींदारों और बागान मालिकों के विरुद्ध किसानों का नेतृत्व किया और इसकी रक्षा में मारा गया।"
+  },
+  "pa": {
+   "stem": "1831 ਵਿੱਚ ਟੀਟੂ ਮੀਰ ਨੇ ਆਪਣਾ ਮਸ਼ਹੂਰ ਬਾਂਸ ਦਾ ਕਿਲ੍ਹਾ ਕਿੱਥੇ ਬਣਾਇਆ?",
+   "options": [
+    "ਨਾਰਕੇਲਬੇਰੀਆ",
+    "ਮੁਰਸ਼ਿਦਾਬਾਦ",
+    "ਪਲਾਸੀ",
+    "ਚਟਗਾਂਵ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਜ਼ਿਮੀਂਦਾਰਾਂ ਅਤੇ ਬਾਗ਼ ਮਾਲਕਾਂ ਵਿਰੁੱਧ ਕਿਸਾਨਾਂ ਦੀ ਅਗਵਾਈ ਕੀਤੀ ਅਤੇ ਇਸ ਦੀ ਰਾਖੀ ਕਰਦਾ ਮਾਰਿਆ ਗਿਆ।"
+  }
+ },
+ "HIS-CP022-V1-022": {
+  "en": {
+   "stem": "The Jat uprising of 1824 took place in western Uttar Pradesh and which other area?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-023": {
+  "en": {
+   "stem": "In which region did the Koli uprisings mainly take place?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-025": {
+  "en": {
+   "stem": "In which region did the Bhils mainly resist British rule?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-026": {
+  "en": {
+   "stem": "Which area was the centre of the Kol resistance?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-027": {
+  "en": {
+   "stem": "The entry of which groups, along with officials, weakened the tribal chiefs?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-028": {
+  "en": {
+   "stem": "'Damin-i-Koh' was the land set aside by the British for which people?",
+   "options": [
+    "Bhils",
+    "Santhals",
+    "Khasis",
+    "Todas"
+   ],
+   "explanation": "It lay around the Rajmahal hills in present-day Jharkhand."
+  },
+  "hi": {
+   "stem": "'दामिन-ए-कोह' की भूमि अंग्रेजों ने किन लोगों के लिए तय की थी?",
+   "options": [
+    "भील",
+    "संथाल",
+    "खासी",
+    "टोडा"
+   ],
+   "explanation": "यह वर्तमान झारखंड की राजमहल पहाड़ियों के आसपास थी।"
+  },
+  "pa": {
+   "stem": "'ਦਾਮਿਨ-ਏ-ਕੋਹ' ਦੀ ਜ਼ਮੀਨ ਅੰਗਰੇਜ਼ਾਂ ਨੇ ਕਿਹੜੇ ਲੋਕਾਂ ਲਈ ਮਿੱਥੀ ਸੀ?",
+   "options": [
+    "ਭੀਲ",
+    "ਸੰਥਾਲ",
+    "ਖਾਸੀ",
+    "ਟੋਡਾ"
+   ],
+   "explanation": "ਇਹ ਅੱਜ ਦੇ ਝਾਰਖੰਡ ਦੀਆਂ ਰਾਜਮਹਿਲ ਪਹਾੜੀਆਂ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਸੀ।"
+  }
+ },
+ "HIS-CP022-V1-029": {
+  "en": {
+   "stem": "The Santhal homeland lay near the borders of Bengal, Bihar and which other region?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-030": {
+  "en": {
+   "stem": "On what did the Santhals mainly depend for their living?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-031": {
+  "en": {
+   "stem": "What did the Santhals face after they had cleared the jungle land?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-033": {
+  "en": {
+   "stem": "Which two brothers led the Santhal rebellion?"
+  },
+  "hi": {},
+  "pa": {}
  },
  "HIS-CP022-V1-034": {
   "en": {
@@ -12788,6 +16728,52 @@
    "explanation": "ਬਾਅਦ ਵਿੱਚ ਉਹਨਾਂ ਦੇ ਪੁੱਤਰ ਟੀਪੂ ਸ਼ਾਹ ਨੇ ਉੱਚੇ ਲਗਾਨ ਵਿਰੁੱਧ ਕਿਸਾਨਾਂ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।"
   }
  },
+ "HIS-CP022-V1-035": {
+  "en": {
+   "stem": "In which year did the Santhal rebellion begin?",
+   "options": [
+    "1831",
+    "1857",
+    "1855",
+    "1875"
+   ],
+   "explanation": "Thousands of Santhals met at Bhognadih village on 30 June."
+  },
+  "hi": {
+   "stem": "संथाल विद्रोह किस वर्ष शुरू हुआ?",
+   "options": [
+    "1831",
+    "1857",
+    "1855",
+    "1875"
+   ],
+   "explanation": "30 जून को हजारों संथाल भोगनाडीह गाँव में जुटे।"
+  },
+  "pa": {
+   "stem": "ਸੰਥਾਲ ਵਿਦਰੋਹ ਕਿਹੜੇ ਸਾਲ ਸ਼ੁਰੂ ਹੋਇਆ?",
+   "options": [
+    "1831",
+    "1857",
+    "1855",
+    "1875"
+   ],
+   "explanation": "30 ਜੂਨ ਨੂੰ ਹਜ਼ਾਰਾਂ ਸੰਥਾਲ ਭੋਗਨਾਡੀਹ ਪਿੰਡ ਵਿੱਚ ਇਕੱਠੇ ਹੋਏ।"
+  }
+ },
+ "HIS-CP022-V1-036": {
+  "en": {
+   "stem": "What finally defeated the Santhal rebellion?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-037": {
+  "en": {
+   "stem": "What were the two main systems of indigo cultivation in Bengal?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP022-V1-038": {
   "en": {
    "options": [
@@ -12795,7 +16781,8 @@
     "Give up rice farming on all their land",
     "Pay the planter's taxes to the government",
     "Sign contracts and take cash advances"
-   ]
+   ],
+   "stem": "What did planters make cultivators do under the ryoti system of indigo?"
   },
   "hi": {
    "options": [
@@ -12840,6 +16827,13 @@
    ]
   }
  },
+ "HIS-CP022-V1-041": {
+  "en": {
+   "stem": "In which year did the Blue Rebellion (Indigo Revolt) begin in Bengal?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP022-V1-042": {
   "en": {
    "stem": "Which Dewan of Travancore led a revolt against the British in 1808-09?",
@@ -12872,6 +16866,13 @@
    "explanation": "ਉਹਨਾਂ ਨੇ ਕੁੰਡਾਰਾ ਐਲਾਨਨਾਮਾ ਜਾਰੀ ਕਰ ਕੇ ਲੋਕਾਂ ਨੂੰ ਅੰਗਰੇਜ਼ਾਂ ਨਾਲ ਲੜਨ ਲਈ ਕਿਹਾ।"
   }
  },
+ "HIS-CP022-V1-043": {
+  "en": {
+   "stem": "To which region did Birsa Munda belong?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP022-V1-044": {
   "en": {
    "options": [
@@ -12879,7 +16880,8 @@
     "Witchcraft",
     "Farming",
     "Drumming"
-   ]
+   ],
+   "stem": "Birsa asked the Mundas to give up liquor and what else?"
   },
   "hi": {
    "options": [
@@ -12905,7 +16907,8 @@
     "A new revenue law of the Company",
     "A school run by missionaries",
     "A treaty with nearby chiefs"
-   ]
+   ],
+   "stem": "What did Birsa mean by 'satyug'?"
   },
   "hi": {
    "options": [
@@ -12923,6 +16926,20 @@
     "ਗੁਆਂਢੀ ਸਰਦਾਰਾਂ ਨਾਲ ਸੰਧੀ"
    ]
   }
+ },
+ "HIS-CP022-V1-046": {
+  "en": {
+   "stem": "What was the political aim of Birsa's movement?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP022-V1-047": {
+  "en": {
+   "stem": "In which year was Birsa first arrested and jailed for two years?"
+  },
+  "hi": {},
+  "pa": {}
  },
  "HIS-CP022-V1-048": {
   "en": {
@@ -12956,12 +16973,101 @@
    "explanation": "ਉਹਨਾਂ ਨੇ ਕੰਪਨੀ ਨੂੰ ਲਗਾਨ ਦੇਣ ਤੋਂ ਇਨਕਾਰ ਕੀਤਾ ਸੀ। ਇਹ ਥਾਂ ਤਾਮਿਲਨਾਡੂ ਵਿੱਚ ਹੈ।"
   }
  },
+ "HIS-CP022-V1-049": {
+  "en": {
+   "stem": "Digambar Biswas and Bishnu Biswas were leaders of which revolt?",
+   "options": [
+    "Indigo revolt",
+    "Deccan riots",
+    "Kol rebellion",
+    "Rampa rebellion"
+   ],
+   "explanation": "It began in Nadia district of Bengal."
+  },
+  "hi": {
+   "stem": "दिगंबर विश्वास और विष्णु विश्वास किस विद्रोह के नेता थे?",
+   "options": [
+    "नील विद्रोह",
+    "दक्कन दंगे",
+    "कोल विद्रोह",
+    "रम्पा विद्रोह"
+   ],
+   "explanation": "यह बंगाल के नदिया जिले से शुरू हुआ।"
+  },
+  "pa": {
+   "stem": "ਦਿਗੰਬਰ ਬਿਸਵਾਸ ਅਤੇ ਬਿਸ਼ਨੂ ਬਿਸਵਾਸ ਕਿਹੜੇ ਵਿਦਰੋਹ ਦੇ ਆਗੂ ਸਨ?",
+   "options": [
+    "ਨੀਲ ਵਿਦਰੋਹ",
+    "ਦੱਖਣ ਦੇ ਦੰਗੇ",
+    "ਕੋਲ ਵਿਦਰੋਹ",
+    "ਰੰਪਾ ਵਿਦਰੋਹ"
+   ],
+   "explanation": "ਇਹ ਬੰਗਾਲ ਦੇ ਨਾਦੀਆ ਜ਼ਿਲ੍ਹੇ ਤੋਂ ਸ਼ੁਰੂ ਹੋਇਆ।"
+  }
+ },
+ "HIS-CP022-V1-050": {
+  "en": {
+   "stem": "Which law was passed in 1879 to protect the indebted peasants of the Deccan?",
+   "options": [
+    "Punjab Land Alienation Act",
+    "Bengal Tenancy Act",
+    "Indian Forest Act",
+    "Deccan Agriculturists' Relief Act"
+   ],
+   "explanation": "A peasant could no longer be jailed for debt under it."
+  },
+  "hi": {
+   "stem": "दक्कन के कर्जदार किसानों की रक्षा के लिए 1879 में कौन-सा कानून बना?",
+   "options": [
+    "पंजाब भूमि हस्तांतरण अधिनियम",
+    "बंगाल काश्तकारी अधिनियम",
+    "भारतीय वन अधिनियम",
+    "दक्कन कृषक राहत अधिनियम"
+   ],
+   "explanation": "इसके बाद किसान को कर्ज के लिए जेल नहीं हो सकती थी।"
+  },
+  "pa": {
+   "stem": "ਦੱਖਣ ਦੇ ਕਰਜ਼ਾਈ ਕਿਸਾਨਾਂ ਦੀ ਰਾਖੀ ਲਈ 1879 ਵਿੱਚ ਕਿਹੜਾ ਕਾਨੂੰਨ ਬਣਿਆ?",
+   "options": [
+    "ਪੰਜਾਬ ਜ਼ਮੀਨ ਤਬਾਦਲਾ ਐਕਟ",
+    "ਬੰਗਾਲ ਮੁਜ਼ਾਰਾ ਐਕਟ",
+    "ਭਾਰਤੀ ਜੰਗਲ ਐਕਟ",
+    "ਦੱਖਣ ਕਿਸਾਨ ਰਾਹਤ ਐਕਟ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਕਿਸਾਨ ਨੂੰ ਕਰਜ਼ੇ ਕਰਕੇ ਜੇਲ੍ਹ ਨਹੀਂ ਹੋ ਸਕਦੀ ਸੀ।"
+  }
+ },
  "HIS-CP022-V1-051": {
   "en": {
-   "explanation": "The Bhils of Khandesh resisted the extension of colonial authority into their territory. The Kols of Singhbhum resisted colonial intrusion into their region. Bhil and Kol resistance developed in different tribal regions but both challenged the expansion of outsiders and colonial authority."
+   "explanation": "The Kols rose when their land was given to outsiders.",
+   "stem": "Who was a leader of the Kol rebellion of 1831-32?",
+   "options": [
+    "Sidhu Murmu",
+    "Birsa Munda",
+    "Buddhu Bhagat",
+    "Rani Gaidinliu"
+   ]
   },
-  "hi": {},
-  "pa": {}
+  "hi": {
+   "stem": "1831-32 के कोल विद्रोह का एक नेता कौन था?",
+   "options": [
+    "सिद्धू मुर्मू",
+    "बिरसा मुंडा",
+    "बुद्धू भगत",
+    "रानी गाइदिन्ल्यू"
+   ],
+   "explanation": "भूमि बाहरी लोगों को दिए जाने पर कोल विद्रोह में उठे।"
+  },
+  "pa": {
+   "stem": "1831-32 ਦੇ ਕੋਲ ਵਿਦਰੋਹ ਦਾ ਇੱਕ ਆਗੂ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਸਿੱਧੂ ਮੁਰਮੂ",
+    "ਬਿਰਸਾ ਮੁੰਡਾ",
+    "ਬੁੱਧੂ ਭਗਤ",
+    "ਰਾਣੀ ਗਾਇਦਿਨਲਿਊ"
+   ],
+   "explanation": "ਆਪਣੀ ਜ਼ਮੀਨ ਬਾਹਰਲੇ ਲੋਕਾਂ ਨੂੰ ਦਿੱਤੇ ਜਾਣ ਉੱਤੇ ਕੋਲ ਉੱਠ ਖੜ੍ਹੇ ਹੋਏ।"
+  }
  },
  "HIS-CP022-V1-052": {
   "en": {
@@ -13059,6 +17165,13 @@
    "explanation": "ਇਹ 1860 ਵਿੱਚ ਛਪਿਆ। ਇਸਦਾ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਛਾਪਣ ਕਰਕੇ ਜੇਮਜ਼ ਲੌਂਗ ਨੂੰ ਜੁਰਮਾਨਾ ਅਤੇ ਕੈਦ ਹੋਈ।"
   }
  },
+ "HIS-CP022-V1-055": {
+  "en": {
+   "stem": "The Deccan Riots of 1875 began at Supa. To which area did they mainly spread?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP022-V1-056": {
   "en": {
    "stem": "The Pabna agrarian leagues of the 1870s in Bengal were formed against whom?",
@@ -13122,6 +17235,13 @@
    ],
    "explanation": "ਨਿਯਮਾਂ ਵਿੱਚ ਜਾਤ ਦੇ ਚਿੰਨ੍ਹ ਅਤੇ ਦਾੜ੍ਹੀ ਉੱਤੇ ਰੋਕ ਸੀ ਅਤੇ ਨਵੀਂ ਪੱਗ ਲਾਗੂ ਕੀਤੀ ਗਈ। ਵੇਲੋਰ ਤਾਮਿਲਨਾਡੂ ਵਿੱਚ ਹੈ।"
   }
+ },
+ "HIS-CP022-V1-058": {
+  "en": {
+   "stem": "In which year was the report on the Deccan Riots presented to the British Parliament?"
+  },
+  "hi": {},
+  "pa": {}
  },
  "HIS-CP022-V1-059": {
   "en": {
@@ -13187,6 +17307,34 @@
    "explanation": "ਖਾਸੀ ਲੋਕਾਂ ਨੇ ਅੱਜ ਦੇ ਮੇਘਾਲਿਆ ਵਿੱਚ ਆਪਣੀਆਂ ਪਹਾੜੀਆਂ ਵਿੱਚੋਂ ਸੜਕ ਕੱਢਣ ਦਾ ਵਿਰੋਧ ਕੀਤਾ।"
   }
  },
+ "HIS-CP023-V1-002": {
+  "en": {
+   "stem": "Who founded the Asiatic Society of Bengal in 1784?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-003": {
+  "en": {
+   "stem": "Who founded the Sanskrit College at Benares?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-004": {
+  "en": {
+   "stem": "Whom was Fort William College, founded in 1800, meant to train?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-005": {
+  "en": {
+   "stem": "How much money did the Charter Act of 1813 set aside each year for education?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP023-V1-006": {
   "en": {
    "options": [
@@ -13194,7 +17342,8 @@
     "European military training",
     "Roman and Greek law",
     "Indian languages and traditions"
-   ]
+   ],
+   "stem": "What did the early Orientalists want Indians to study?"
   },
   "hi": {
    "options": [
@@ -13213,6 +17362,20 @@
    ]
   }
  },
+ "HIS-CP023-V1-007": {
+  "en": {
+   "stem": "In which year did T. B. Macaulay become Law Member of the Governor-General's Council?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-008": {
+  "en": {
+   "stem": "In which year was Macaulay's Minute on Indian Education issued?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP023-V1-009": {
   "en": {
    "options": [
@@ -13220,7 +17383,8 @@
     "Persian as the court language",
     "Sanskrit and Arabic learning",
     "Craft training in villages"
-   ]
+   ],
+   "stem": "What did official education policy promote after the Anglicists won?"
   },
   "hi": {
    "options": [
@@ -13239,31 +17403,247 @@
    ]
   }
  },
+ "HIS-CP023-V1-010": {
+  "en": {
+   "stem": "Whom did the 'downward filtration' theory aim to educate first?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-011": {
+  "en": {
+   "stem": "For which posts did the British expect English education to supply Indians?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-012": {
+  "en": {
+   "stem": "In which year was Wood's Dispatch issued?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-013": {
+  "en": {
+   "stem": "For which level of education did Wood's Dispatch prefer English?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP023-V1-014": {
   "en": {
    "options": [
-    "Affiliated college → high school → vernacular primary school",
-    "High school → affiliated college → vernacular primary school",
-    "Vernacular primary school → affiliated college → high school",
-    "Vernacular primary school → high school → affiliated college"
-   ]
+    "Macaulay's Minute",
+    "Hunter Commission report",
+    "Sadler Commission report",
+    "Wood's Dispatch"
+   ],
+   "stem": "Which document is called the 'Magna Carta of English education in India'?",
+   "explanation": "It planned education from the primary school to the university."
   },
   "hi": {
    "options": [
-    "संबद्ध कॉलेज → हाई स्कूल → देशी भाषा का प्राथमिक स्कूल",
-    "हाई स्कूल → संबद्ध कॉलेज → देशी भाषा का प्राथमिक स्कूल",
-    "देशी भाषा का प्राथमिक स्कूल → संबद्ध कॉलेज → हाई स्कूल",
-    "देशी भाषा का प्राथमिक स्कूल → हाई स्कूल → संबद्ध कॉलेज"
-   ]
+    "मैकाले का विवरण पत्र",
+    "हंटर आयोग की रिपोर्ट",
+    "सैडलर आयोग की रिपोर्ट",
+    "वुड का डिस्पैच"
+   ],
+   "stem": "'भारत में अंग्रेजी शिक्षा का मैग्नाकार्टा' किसे कहते हैं?",
+   "explanation": "इसमें प्राथमिक विद्यालय से विश्वविद्यालय तक की शिक्षा की योजना थी।"
   },
   "pa": {
    "options": [
-    "ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਕਾਲਜ → ਹਾਈ ਸਕੂਲ → ਮਾਤ-ਭਾਸ਼ਾ ਦਾ ਪ੍ਰਾਇਮਰੀ ਸਕੂਲ",
-    "ਹਾਈ ਸਕੂਲ → ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਕਾਲਜ → ਮਾਤ-ਭਾਸ਼ਾ ਦਾ ਪ੍ਰਾਇਮਰੀ ਸਕੂਲ",
-    "ਮਾਤ-ਭਾਸ਼ਾ ਦਾ ਪ੍ਰਾਇਮਰੀ ਸਕੂਲ → ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਕਾਲਜ → ਹਾਈ ਸਕੂਲ",
-    "ਮਾਤ-ਭਾਸ਼ਾ ਦਾ ਪ੍ਰਾਇਮਰੀ ਸਕੂਲ → ਹਾਈ ਸਕੂਲ → ਮਾਨਤਾ ਪ੍ਰਾਪਤ ਕਾਲਜ"
-   ]
+    "ਮੈਕਾਲੇ ਦਾ ਮਿਨਟ",
+    "ਹੰਟਰ ਕਮਿਸ਼ਨ ਦੀ ਰਿਪੋਰਟ",
+    "ਸੈਡਲਰ ਕਮਿਸ਼ਨ ਦੀ ਰਿਪੋਰਟ",
+    "ਵੁੱਡਜ਼ ਡਿਸਪੈਚ"
+   ],
+   "stem": "'ਭਾਰਤ ਵਿੱਚ ਅੰਗਰੇਜ਼ੀ ਸਿੱਖਿਆ ਦਾ ਮੈਗਨਾ ਕਾਰਟਾ' ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "explanation": "ਇਸ ਵਿੱਚ ਪ੍ਰਾਇਮਰੀ ਸਕੂਲ ਤੋਂ ਯੂਨੀਵਰਸਿਟੀ ਤੱਕ ਦੀ ਸਿੱਖਿਆ ਦੀ ਯੋਜਨਾ ਸੀ।"
   }
+ },
+ "HIS-CP023-V1-015": {
+  "en": {
+   "stem": "Which kind of financial support for private schools did Wood's Dispatch introduce?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-016": {
+  "en": {
+   "stem": "In which year were the Departments of Public Instruction set up?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-018": {
+  "en": {
+   "stem": "Besides teacher training and vocational education, what else did Wood's Dispatch support?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-019": {
+  "en": {
+   "stem": "In which year was the Hunter Commission appointed?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-020": {
+  "en": {
+   "stem": "Which level of education did the Hunter Commission stress most?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-021": {
+  "en": {
+   "stem": "What did the Hunter Commission propose for secondary schools?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-022": {
+  "en": {
+   "stem": "Besides private effort, what did the Hunter Commission support?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-023": {
+  "en": {
+   "stem": "In which year was Punjab University founded?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-024": {
+  "en": {
+   "stem": "In which year was Allahabad University founded?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-025": {
+  "en": {
+   "stem": "Which was the first newspaper in India?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-026": {
+  "en": {
+   "stem": "Who imposed the Censorship of the Press Act of 1799?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-027": {
+  "en": {
+   "stem": "What did the press rules of 1799 require?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-028": {
+  "en": {
+   "stem": "Who removed pre-censorship of the press in 1818?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-029": {
+  "en": {
+   "stem": "What did the press regulations of 1823 make compulsory?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-030": {
+  "en": {
+   "stem": "What did Metcalfe's press law of 1835 require publishers to do?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-031": {
+  "en": {
+   "stem": "In which year was the Vernacular Press Act passed?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-032": {
+  "en": {
+   "stem": "What was the main target of the Vernacular Press Act?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-033": {
+  "en": {
+   "stem": "What appeal could be made against a magistrate's decision under the Vernacular Press Act?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-034": {
+  "en": {
+   "stem": "Who repealed the Vernacular Press Act in 1882?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-035": {
+  "en": {
+   "stem": "Under which Viceroy was the Indian Arms Act of 1878 passed?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-036": {
+  "en": {
+   "stem": "What could Indians not do without a licence under the Arms Act of 1878?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-038": {
+  "en": {
+   "stem": "What did the Indian Councils Act of 1861 mark?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-039": {
+  "en": {
+   "stem": "The Indian Councils Act of 1861 aimed to improve contact between whom?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-040": {
+  "en": {
+   "stem": "Which members were increased in the councils by the Indian Councils Act of 1892?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-041": {
+  "en": {
+   "stem": "Whose demands led to the Indian Councils Act of 1892?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-042": {
+  "en": {
+   "stem": "In which year was Lord Curzon's Indian Universities Act passed?"
+  },
+  "hi": {},
+  "pa": {}
  },
  "HIS-CP023-V1-043": {
   "en": {
@@ -13272,7 +17652,8 @@
     "H. S. Olcott",
     "Henry Derozio",
     "Jyotirao Phule"
-   ]
+   ],
+   "stem": "Who inspired the Young Bengal movement?"
   },
   "hi": {
    "options": [
@@ -13290,6 +17671,41 @@
     "ਜੋਤੀਰਾਓ ਫੂਲੇ"
    ]
   }
+ },
+ "HIS-CP023-V1-044": {
+  "en": {
+   "stem": "What did Derozio encourage his students to do?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-045": {
+  "en": {
+   "stem": "What did the Paramhansa Mandali, founded in 1849, oppose?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-046": {
+  "en": {
+   "stem": "Jyotirao and Savitribai Phule are best known for promoting what?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-047": {
+  "en": {
+   "stem": "For whom did Jyotirao Phule also open schools?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP023-V1-048": {
+  "en": {
+   "stem": "In which year was the Satyashodhak Samaj founded?"
+  },
+  "hi": {},
+  "pa": {}
  },
  "HIS-CP023-V1-049": {
   "en": {
@@ -13353,6 +17769,70 @@
     "ਮੌਲਾਨਾ ਅਬੁਲ ਕਲਾਮ ਆਜ਼ਾਦ"
    ],
    "explanation": "ਮੌਲਾਨਾ ਮੁਹੰਮਦ ਅਲੀ ਅੰਗਰੇਜ਼ੀ ਅਖ਼ਬਾਰ ਕਾਮਰੇਡ ਦੇ ਸੰਪਾਦਕ ਸਨ।"
+  }
+ },
+ "HIS-CP023-V1-051": {
+  "en": {
+   "stem": "Which commission of 1902 led to the Indian Universities Act of 1904?",
+   "options": [
+    "Hunter Commission",
+    "Sadler Commission",
+    "Raleigh Commission",
+    "Hartog Committee"
+   ],
+   "explanation": "Lord Curzon appointed it."
+  },
+  "hi": {
+   "stem": "1902 का कौन-सा आयोग 1904 के भारतीय विश्वविद्यालय अधिनियम का आधार बना?",
+   "options": [
+    "हंटर आयोग",
+    "सैडलर आयोग",
+    "रैले आयोग",
+    "हार्टोग समिति"
+   ],
+   "explanation": "इसे लॉर्ड कर्जन ने बनाया।"
+  },
+  "pa": {
+   "stem": "1902 ਦਾ ਕਿਹੜਾ ਕਮਿਸ਼ਨ 1904 ਦੇ ਭਾਰਤੀ ਯੂਨੀਵਰਸਿਟੀ ਐਕਟ ਦਾ ਅਧਾਰ ਬਣਿਆ?",
+   "options": [
+    "ਹੰਟਰ ਕਮਿਸ਼ਨ",
+    "ਸੈਡਲਰ ਕਮਿਸ਼ਨ",
+    "ਰੈਲੇ ਕਮਿਸ਼ਨ",
+    "ਹਾਰਟੋਗ ਕਮੇਟੀ"
+   ],
+   "explanation": "ਇਹ ਲਾਰਡ ਕਰਜ਼ਨ ਨੇ ਬਣਾਇਆ।"
+  }
+ },
+ "HIS-CP023-V1-052": {
+  "en": {
+   "stem": "Which Bengali paper switched to English to escape the Vernacular Press Act of 1878?",
+   "options": [
+    "Sambad Kaumudi",
+    "Amrita Bazar Patrika",
+    "Som Prakash",
+    "Hindu Patriot"
+   ],
+   "explanation": "It was started by the Ghosh brothers in 1868."
+  },
+  "hi": {
+   "stem": "1878 के वर्नाक्युलर प्रेस एक्ट से बचने के लिए कौन-सा बंगाली पत्र अंग्रेजी में छपने लगा?",
+   "options": [
+    "संवाद कौमुदी",
+    "अमृत बाजार पत्रिका",
+    "सोम प्रकाश",
+    "हिंदू पैट्रियट"
+   ],
+   "explanation": "इसे घोष बंधुओं ने 1868 में शुरू किया था।"
+  },
+  "pa": {
+   "stem": "1878 ਦੇ ਵਰਨਾਕੁਲਰ ਪ੍ਰੈੱਸ ਐਕਟ ਤੋਂ ਬਚਣ ਲਈ ਕਿਹੜਾ ਬੰਗਾਲੀ ਅਖ਼ਬਾਰ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਛਪਣ ਲੱਗਾ?",
+   "options": [
+    "ਸੰਵਾਦ ਕੌਮੁਦੀ",
+    "ਅੰਮ੍ਰਿਤ ਬਾਜ਼ਾਰ ਪੱਤਰਿਕਾ",
+    "ਸੋਮ ਪ੍ਰਕਾਸ਼",
+    "ਹਿੰਦੂ ਪੈਟਰੀਅਟ"
+   ],
+   "explanation": "ਇਹ ਘੋਸ਼ ਭਰਾਵਾਂ ਨੇ 1868 ਵਿੱਚ ਸ਼ੁਰੂ ਕੀਤਾ ਸੀ।"
   }
  },
  "HIS-CP023-V1-053": {
@@ -13547,6 +18027,38 @@
    "explanation": "ਇਹੀ ਅੱਗੇ ਚੱਲ ਕੇ ਬਨਾਰਸ ਹਿੰਦੂ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਨੀਂਹ ਬਣਿਆ, ਜਿਸਦੀ ਸਥਾਪਨਾ ਮਦਨ ਮੋਹਨ ਮਾਲਵੀਆ ਨੇ 1916 ਵਿੱਚ ਕੀਤੀ।"
   }
  },
+ "HIS-CP023-V1-059": {
+  "en": {
+   "stem": "Who wrote the book 'Gulamgiri' (Slavery) in 1873?",
+   "options": [
+    "B. R. Ambedkar",
+    "Pandita Ramabai",
+    "Jyotirao Phule",
+    "Periyar"
+   ],
+   "explanation": "He dedicated it to those who had worked to end slavery in America."
+  },
+  "hi": {
+   "stem": "1873 में 'गुलामगिरी' पुस्तक किसने लिखी?",
+   "options": [
+    "बी. आर. अंबेडकर",
+    "पंडिता रमाबाई",
+    "ज्योतिराव फुले",
+    "पेरियार"
+   ],
+   "explanation": "उन्होंने इसे अमेरिका में दास प्रथा के विरुद्ध काम करने वालों को समर्पित किया।"
+  },
+  "pa": {
+   "stem": "1873 ਵਿੱਚ 'ਗੁਲਾਮਗਿਰੀ' ਕਿਤਾਬ ਕਿਸ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ",
+    "ਪੰਡਿਤਾ ਰਮਾਬਾਈ",
+    "ਜੋਤੀਰਾਓ ਫੂਲੇ",
+    "ਪੇਰੀਆਰ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੇ ਇਹ ਅਮਰੀਕਾ ਵਿੱਚ ਗੁਲਾਮੀ ਖ਼ਤਮ ਕਰਨ ਲਈ ਕੰਮ ਕਰਨ ਵਾਲਿਆਂ ਨੂੰ ਸਮਰਪਿਤ ਕੀਤੀ।"
+  }
+ },
  "HIS-CP023-V1-060": {
   "en": {
    "stem": "The Sadler Commission of 1917 was set up to study the problems of which university?",
@@ -13579,6 +18091,20 @@
    "explanation": "ਇਸਨੇ 12 ਸਾਲ ਦੀ ਸਕੂਲੀ ਪੜ੍ਹਾਈ ਅਤੇ ਤਿੰਨ ਸਾਲ ਦੇ ਡਿਗਰੀ ਕੋਰਸ ਦੀ ਸਲਾਹ ਦਿੱਤੀ।"
   }
  },
+ "HIS-CP024-V1-001": {
+  "en": {
+   "stem": "Who were among the founders of the Hindustan Republican Association?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-002": {
+  "en": {
+   "stem": "When did the Kakori train action take place?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP024-V1-004": {
   "en": {
    "options": [
@@ -13586,7 +18112,8 @@
     "Government money on a train",
     "A British arms factory",
     "A district police station"
-   ]
+   ],
+   "stem": "What was the target of the Kakori action?"
   },
   "hi": {
    "options": [
@@ -13605,6 +18132,136 @@
    ]
   }
  },
+ "HIS-CP024-V1-005": {
+  "en": {
+   "stem": "What followed the Kakori action?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-006": {
+  "en": {
+   "stem": "In which park at Allahabad did Chandrashekhar Azad die fighting the police in 1931?",
+   "options": [
+    "Minto Park",
+    "Victoria Park",
+    "Eden Gardens",
+    "Alfred Park"
+   ],
+   "explanation": "It is now named after him."
+  },
+  "hi": {
+   "stem": "1931 में चंद्रशेखर आजाद इलाहाबाद के किस पार्क में पुलिस से लड़ते हुए शहीद हुए?",
+   "options": [
+    "मिंटो पार्क",
+    "विक्टोरिया पार्क",
+    "ईडन गार्डन्स",
+    "अल्फ्रेड पार्क"
+   ],
+   "explanation": "अब इस पार्क का नाम उन्हीं पर है।"
+  },
+  "pa": {
+   "stem": "1931 ਵਿੱਚ ਚੰਦਰਸ਼ੇਖਰ ਆਜ਼ਾਦ ਇਲਾਹਾਬਾਦ ਦੇ ਕਿਹੜੇ ਪਾਰਕ ਵਿੱਚ ਪੁਲਿਸ ਨਾਲ ਲੜਦੇ ਸ਼ਹੀਦ ਹੋਏ?",
+   "options": [
+    "ਮਿੰਟੋ ਪਾਰਕ",
+    "ਵਿਕਟੋਰੀਆ ਪਾਰਕ",
+    "ਈਡਨ ਗਾਰਡਨ",
+    "ਅਲਫ਼੍ਰੈੱਡ ਪਾਰਕ"
+   ],
+   "explanation": "ਹੁਣ ਇਸ ਪਾਰਕ ਦਾ ਨਾਮ ਉਹਨਾਂ ਦੇ ਨਾਮ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ "HIS-CP024-V1-007": {
+  "en": {
+   "stem": "Who led the Punjab revolutionary group linked with the HRA?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-008": {
+  "en": {
+   "stem": "What was the new name of the Hindustan Republican Association after 1928?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-009": {
+  "en": {
+   "stem": "Where was the 1928 meeting that formed the HSRA held?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-011": {
+  "en": {
+   "stem": "When was J. P. Saunders killed at Lahore?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-012": {
+  "en": {
+   "stem": "In which year were Bhagat Singh, Sukhdev and Rajguru hanged?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-013": {
+  "en": {
+   "stem": "Which Congress session was the only one presided over by Mahatma Gandhi?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-015": {
+  "en": {
+   "stem": "Who presided over the Madras session of the Congress in 1927?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-018": {
+  "en": {
+   "stem": "The Calcutta Congress of 1928 gave the British one year to accept which report?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-019": {
+  "en": {
+   "stem": "In which year was the All India Trade Union Congress founded?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-020": {
+  "en": {
+   "stem": "Besides better working conditions, which cause did the AITUC support?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-022": {
+  "en": {
+   "stem": "Which ideas did Nehru support at the Lucknow Congress of 1936?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-023": {
+  "en": {
+   "stem": "Which was the first Congress session held in a village?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-025": {
+  "en": {
+   "stem": "To whom did the Communal Award of 1932 extend separate electorates?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP024-V1-026": {
   "en": {
    "options": [
@@ -13612,7 +18269,8 @@
     "The salt tax on poor families in the villages",
     "Execution of Bhagat Singh and his comrades",
     "Separate electorates for the Depressed Classes"
-   ]
+   ],
+   "stem": "What was Gandhi's fast of September 1932 against?"
   },
   "hi": {
    "options": [
@@ -13631,6 +18289,132 @@
    ]
   }
  },
+ "HIS-CP024-V1-027": {
+  "en": {
+   "stem": "On which date was the Poona Pact signed?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-028": {
+  "en": {
+   "stem": "What did the Poona Pact introduce in place of separate electorates?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-029": {
+  "en": {
+   "stem": "How many provincial seats were reserved for the Depressed Classes under the Poona Pact?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-030": {
+  "en": {
+   "stem": "How were candidates for reserved seats first chosen under the Poona Pact?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-031": {
+  "en": {
+   "stem": "The Haripura Congress opposed the federation proposed under which Act?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-032": {
+  "en": {
+   "stem": "On what basis did the Haripura Congress want a Constituent Assembly to be elected?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-033": {
+  "en": {
+   "stem": "The Haripura session recognised the right of which bodies to organise?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-034": {
+  "en": {
+   "stem": "Who was the president of the Tripuri session of the Congress in 1939?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-035": {
+  "en": {
+   "stem": "Whom did Subhas Chandra Bose defeat in the Congress presidential election of 1939?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-036": {
+  "en": {
+   "stem": "In whose leadership did the Pant resolution at Tripuri express confidence?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-037": {
+  "en": {
+   "stem": "When did Subhas Chandra Bose resign as Congress president?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-038": {
+  "en": {
+   "stem": "Which party did Bose form after resigning as Congress president?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-040": {
+  "en": {
+   "stem": "On which date was the August Offer announced?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-041": {
+  "en": {
+   "stem": "Who rejected the August Offer?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-043": {
+  "en": {
+   "stem": "When was the Wavell Plan announced?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-045": {
+  "en": {
+   "stem": "Which portfolio did the Wavell Plan propose to give to an Indian member?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-046": {
+  "en": {
+   "stem": "Between which groups did the Wavell Plan propose equal seats in the Executive Council?"
+  },
+  "hi": {},
+  "pa": {}
+ },
+ "HIS-CP024-V1-047": {
+  "en": {
+   "stem": "On which date did the Simla Conference of 1945 begin?"
+  },
+  "hi": {},
+  "pa": {}
+ },
  "HIS-CP024-V1-048": {
   "en": {
    "options": [
@@ -13638,7 +18422,8 @@
     "Muslim members in the Executive Council",
     "Division of Punjab and Bengal",
     "Release of the INA prisoners"
-   ]
+   ],
+   "stem": "On which issue did the Simla Conference of 1945 fail?"
   },
   "hi": {
    "options": [
@@ -13655,6 +18440,38 @@
     "ਪੰਜਾਬ ਅਤੇ ਬੰਗਾਲ ਦੀ ਵੰਡ",
     "ਆਜ਼ਾਦ ਹਿੰਦ ਫੌਜ ਦੇ ਕੈਦੀਆਂ ਦੀ ਰਿਹਾਈ"
    ]
+  }
+ },
+ "HIS-CP024-V1-049": {
+  "en": {
+   "stem": "Who wrote 'The Philosophy of the Bomb' for the HSRA?",
+   "options": [
+    "Bhagwati Charan Vohra",
+    "Batukeshwar Dutt",
+    "Lala Lajpat Rai",
+    "M. N. Roy"
+   ],
+   "explanation": "It was a reply to Gandhi's article 'The Cult of the Bomb'."
+  },
+  "hi": {
+   "stem": "एचएसआरए के लिए 'द फिलॉसफी ऑफ द बॉम्ब' किसने लिखा?",
+   "options": [
+    "भगवती चरण वोहरा",
+    "बटुकेश्वर दत्त",
+    "लाला लाजपत राय",
+    "एम. एन. राय"
+   ],
+   "explanation": "यह गांधी के लेख 'द कल्ट ऑफ द बॉम्ब' का उत्तर था।"
+  },
+  "pa": {
+   "stem": "ਐੱਚ.ਐੱਸ.ਆਰ.ਏ. ਲਈ 'ਦ ਫ਼ਿਲਾਸਫ਼ੀ ਆਫ਼ ਦ ਬੰਬ' ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਭਗਵਤੀ ਚਰਨ ਵੋਹਰਾ",
+    "ਬਟੁਕੇਸ਼ਵਰ ਦੱਤ",
+    "ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ",
+    "ਐੱਮ. ਐੱਨ. ਰਾਏ"
+   ],
+   "explanation": "ਇਹ ਗਾਂਧੀ ਜੀ ਦੇ ਲੇਖ 'ਦ ਕਲਟ ਆਫ਼ ਦ ਬੰਬ' ਦਾ ਜਵਾਬ ਸੀ।"
   }
  },
  "HIS-CP024-V1-050": {
@@ -13689,6 +18506,38 @@
    "explanation": "ਫਿਲਿਪ ਸਪ੍ਰੈਟ ਸਮੇਤ ਤਿੰਨ ਬ੍ਰਿਟਿਸ਼ ਕਮਿਊਨਿਸਟ ਵੀ ਮੁਲਜ਼ਮਾਂ ਵਿੱਚ ਸਨ।"
   }
  },
+ "HIS-CP024-V1-051": {
+  "en": {
+   "stem": "In which city was the Naujawan Bharat Sabha founded in 1926?",
+   "options": [
+    "Delhi",
+    "Kanpur",
+    "Lahore",
+    "Calcutta"
+   ],
+   "explanation": "Bhagat Singh was one of its founders."
+  },
+  "hi": {
+   "stem": "1926 में नौजवान भारत सभा की स्थापना किस नगर में हुई?",
+   "options": [
+    "दिल्ली",
+    "कानपुर",
+    "लाहौर",
+    "कलकत्ता"
+   ],
+   "explanation": "भगत सिंह इसके संस्थापकों में थे।"
+  },
+  "pa": {
+   "stem": "1926 ਵਿੱਚ ਨੌਜਵਾਨ ਭਾਰਤ ਸਭਾ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਬਣੀ?",
+   "options": [
+    "ਦਿੱਲੀ",
+    "ਕਾਨਪੁਰ",
+    "ਲਾਹੌਰ",
+    "ਕਲਕੱਤਾ"
+   ],
+   "explanation": "ਭਗਤ ਸਿੰਘ ਇਸ ਦੇ ਬਾਨੀਆਂ ਵਿੱਚੋਂ ਸਨ।"
+  }
+ },
  "HIS-CP024-V1-052": {
   "en": {
    "stem": "In which jail did Jawaharlal Nehru write 'The Discovery of India'?",
@@ -13721,30 +18570,100 @@
    "explanation": "ਉਹਨਾਂ ਨੇ ਇਹ 1942 ਤੋਂ 1945 ਦੀ ਕੈਦ ਦੌਰਾਨ ਲਿਖੀ। ਇਹ 1946 ਵਿੱਚ ਛਪੀ।"
   }
  },
+ "HIS-CP024-V1-053": {
+  "en": {
+   "stem": "In which jail was Gandhi on fast when the Poona Pact was signed?",
+   "options": [
+    "Yerawada Jail",
+    "Sabarmati Jail",
+    "Cellular Jail",
+    "Tihar Jail"
+   ],
+   "explanation": "B. R. Ambedkar signed the pact for the Depressed Classes."
+  },
+  "hi": {
+   "stem": "पूना समझौते के समय गांधी किस जेल में उपवास पर थे?",
+   "options": [
+    "यरवदा जेल",
+    "साबरमती जेल",
+    "सेल्युलर जेल",
+    "तिहाड़ जेल"
+   ],
+   "explanation": "दलित वर्गों की ओर से बी. आर. अंबेडकर ने हस्ताक्षर किए।"
+  },
+  "pa": {
+   "stem": "ਪੂਨਾ ਸਮਝੌਤੇ ਵੇਲੇ ਗਾਂਧੀ ਜੀ ਕਿਹੜੀ ਜੇਲ੍ਹ ਵਿੱਚ ਵਰਤ ਉੱਤੇ ਸਨ?",
+   "options": [
+    "ਯਰਵਦਾ ਜੇਲ੍ਹ",
+    "ਸਾਬਰਮਤੀ ਜੇਲ੍ਹ",
+    "ਸੈਲੂਲਰ ਜੇਲ੍ਹ",
+    "ਤਿਹਾੜ ਜੇਲ੍ਹ"
+   ],
+   "explanation": "ਦਲਿਤ ਵਰਗਾਂ ਵੱਲੋਂ ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ ਨੇ ਦਸਤਖ਼ਤ ਕੀਤੇ।"
+  }
+ },
  "HIS-CP024-V1-054": {
   "en": {
    "options": [
-    "Award — reserved seats; Pact — separate electorates",
-    "Award — no reserved seats; Pact — universal suffrage",
-    "Award — universal suffrage; Pact — no reserved seats",
-    "Award — separate electorates; Pact — reserved seats"
-   ]
+    "B. R. Ambedkar",
+    "Vinoba Bhave",
+    "Thakkar Bapa",
+    "Mahatma Gandhi"
+   ],
+   "stem": "Who started the weekly paper 'Harijan' in 1933?",
+   "explanation": "It took up the fight against untouchability."
   },
   "hi": {
    "options": [
-    "अवॉर्ड — आरक्षित सीटें; पैक्ट — पृथक निर्वाचन",
-    "अवॉर्ड — सीटें आरक्षित नहीं; पैक्ट — सभी को मताधिकार",
-    "अवॉर्ड — सभी को मताधिकार; पैक्ट — सीटें आरक्षित नहीं",
-    "अवॉर्ड — पृथक निर्वाचन; पैक्ट — आरक्षित सीटें"
-   ]
+    "बी. आर. अंबेडकर",
+    "विनोबा भावे",
+    "ठक्कर बापा",
+    "महात्मा गांधी"
+   ],
+   "stem": "1933 में साप्ताहिक पत्र 'हरिजन' किसने शुरू किया?",
+   "explanation": "इसने छुआछूत के विरुद्ध आवाज उठाई।"
   },
   "pa": {
    "options": [
-    "ਐਵਾਰਡ — ਰਾਖਵੀਆਂ ਸੀਟਾਂ; ਪੈਕਟ — ਵੱਖਰੇ ਚੋਣ ਹਲਕੇ",
-    "ਐਵਾਰਡ — ਸੀਟਾਂ ਰਾਖਵੀਆਂ ਨਹੀਂ; ਪੈਕਟ — ਸਭ ਨੂੰ ਵੋਟ ਦਾ ਹੱਕ",
-    "ਐਵਾਰਡ — ਸਭ ਨੂੰ ਵੋਟ ਦਾ ਹੱਕ; ਪੈਕਟ — ਸੀਟਾਂ ਰਾਖਵੀਆਂ ਨਹੀਂ",
-    "ਐਵਾਰਡ — ਵੱਖਰੇ ਚੋਣ ਹਲਕੇ; ਪੈਕਟ — ਰਾਖਵੀਆਂ ਸੀਟਾਂ"
-   ]
+    "ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ",
+    "ਵਿਨੋਬਾ ਭਾਵੇ",
+    "ਠੱਕਰ ਬਾਪਾ",
+    "ਮਹਾਤਮਾ ਗਾਂਧੀ"
+   ],
+   "stem": "1933 ਵਿੱਚ ਹਫ਼ਤਾਵਾਰੀ ਪਰਚਾ 'ਹਰੀਜਨ' ਕਿਸ ਨੇ ਸ਼ੁਰੂ ਕੀਤਾ?",
+   "explanation": "ਇਸ ਨੇ ਛੂਤ-ਛਾਤ ਵਿਰੁੱਧ ਆਵਾਜ਼ ਉਠਾਈ।"
+  }
+ },
+ "HIS-CP024-V1-055": {
+  "en": {
+   "stem": "Which date did the Muslim League observe as Direct Action Day in 1946?",
+   "options": [
+    "26 January",
+    "9 August",
+    "16 August",
+    "15 December"
+   ],
+   "explanation": "Large-scale violence broke out in Calcutta that day."
+  },
+  "hi": {
+   "stem": "मुस्लिम लीग ने 1946 में किस तारीख को सीधी कार्रवाई दिवस मनाया?",
+   "options": [
+    "26 जनवरी",
+    "9 अगस्त",
+    "16 अगस्त",
+    "15 दिसंबर"
+   ],
+   "explanation": "उस दिन कलकत्ता में बड़े पैमाने पर हिंसा हुई।"
+  },
+  "pa": {
+   "stem": "ਮੁਸਲਿਮ ਲੀਗ ਨੇ 1946 ਵਿੱਚ ਕਿਹੜੀ ਤਾਰੀਖ਼ ਨੂੰ ਸਿੱਧੀ ਕਾਰਵਾਈ ਦਿਵਸ ਮਨਾਇਆ?",
+   "options": [
+    "26 ਜਨਵਰੀ",
+    "9 ਅਗਸਤ",
+    "16 ਅਗਸਤ",
+    "15 ਦਸੰਬਰ"
+   ],
+   "explanation": "ਉਸ ਦਿਨ ਕਲਕੱਤੇ ਵਿੱਚ ਵੱਡੇ ਪੱਧਰ ਉੱਤੇ ਹਿੰਸਾ ਹੋਈ।"
   }
  },
  "HIS-CP024-V1-056": {
@@ -13779,6 +18698,38 @@
    "explanation": "ਅਮਰੀਕੀ ਪੱਤਰਕਾਰ ਵੈੱਬ ਮਿਲਰ ਨੇ ਉੱਥੇ ਸ਼ਾਂਤ ਵਲੰਟੀਅਰਾਂ ਉੱਤੇ ਪੁਲਿਸ ਦੀ ਕੁੱਟਮਾਰ ਦੀ ਖ਼ਬਰ ਦਿੱਤੀ।"
   }
  },
+ "HIS-CP024-V1-057": {
+  "en": {
+   "stem": "Who led the defence of the INA officers in the Red Fort trial of 1945?",
+   "options": [
+    "Bhulabhai Desai",
+    "Motilal Nehru",
+    "C. R. Das",
+    "Muhammad Ali Jinnah"
+   ],
+   "explanation": "The three officers were Shah Nawaz Khan, Prem Sahgal and G. S. Dhillon."
+  },
+  "hi": {
+   "stem": "1945 के लाल किला मुकदमे में आजाद हिंद फौज के अधिकारियों का मुख्य वकील कौन था?",
+   "options": [
+    "भूलाभाई देसाई",
+    "मोतीलाल नेहरू",
+    "सी. आर. दास",
+    "मुहम्मद अली जिन्ना"
+   ],
+   "explanation": "तीन अधिकारी शाहनवाज खाँ, प्रेम सहगल और जी. एस. ढिल्लों थे।"
+  },
+  "pa": {
+   "stem": "1945 ਦੇ ਲਾਲ ਕਿਲ੍ਹਾ ਮੁਕੱਦਮੇ ਵਿੱਚ ਆਜ਼ਾਦ ਹਿੰਦ ਫੌਜ ਦੇ ਅਫ਼ਸਰਾਂ ਦਾ ਮੁੱਖ ਵਕੀਲ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਭੂਲਾਭਾਈ ਦੇਸਾਈ",
+    "ਮੋਤੀਲਾਲ ਨਹਿਰੂ",
+    "ਸੀ. ਆਰ. ਦਾਸ",
+    "ਮੁਹੰਮਦ ਅਲੀ ਜਿਨਾਹ"
+   ],
+   "explanation": "ਤਿੰਨ ਅਫ਼ਸਰ ਸ਼ਾਹ ਨਵਾਜ਼ ਖ਼ਾਨ, ਪ੍ਰੇਮ ਸਹਿਗਲ ਅਤੇ ਗੁਰਬਖ਼ਸ਼ ਸਿੰਘ ਢਿੱਲੋਂ ਸਨ।"
+  }
+ },
  "HIS-CP024-V1-058": {
   "en": {
    "stem": "Who was elected the first president of the All India Kisan Sabha in 1936?",
@@ -13809,6 +18760,38 @@
     "ਸਵਾਮੀ ਸਹਜਾਨੰਦ ਸਰਸਵਤੀ"
    ],
    "explanation": "ਸਭਾ ਲਖਨਊ ਵਿੱਚ ਬਣੀ। ਐਨ. ਜੀ. ਰੰਗਾ ਇਸਦੇ ਜਨਰਲ ਸਕੱਤਰ ਸਨ।"
+  }
+ },
+ "HIS-CP024-V1-059": {
+  "en": {
+   "stem": "Which leader founded the Congress Socialist Party with Jayaprakash Narayan in 1934?",
+   "options": [
+    "Rajendra Prasad",
+    "Vallabhbhai Patel",
+    "Acharya Narendra Deva",
+    "C. Rajagopalachari"
+   ],
+   "explanation": "The party worked inside the Congress for socialist aims."
+  },
+  "hi": {
+   "stem": "1934 में जयप्रकाश नारायण के साथ कांग्रेस सोशलिस्ट पार्टी किस नेता ने बनाई?",
+   "options": [
+    "राजेंद्र प्रसाद",
+    "वल्लभभाई पटेल",
+    "आचार्य नरेंद्र देव",
+    "सी. राजगोपालाचारी"
+   ],
+   "explanation": "यह दल कांग्रेस के भीतर समाजवादी लक्ष्यों के लिए काम करता था।"
+  },
+  "pa": {
+   "stem": "1934 ਵਿੱਚ ਜੈਪ੍ਰਕਾਸ਼ ਨਾਰਾਇਣ ਨਾਲ ਕਾਂਗਰਸ ਸੋਸ਼ਲਿਸਟ ਪਾਰਟੀ ਕਿਹੜੇ ਆਗੂ ਨੇ ਬਣਾਈ?",
+   "options": [
+    "ਰਾਜੇਂਦਰ ਪ੍ਰਸਾਦ",
+    "ਵੱਲਭਭਾਈ ਪਟੇਲ",
+    "ਆਚਾਰੀਆ ਨਰਿੰਦਰ ਦੇਵ",
+    "ਸੀ. ਰਾਜਗੋਪਾਲਾਚਾਰੀ"
+   ],
+   "explanation": "ਇਹ ਪਾਰਟੀ ਕਾਂਗਰਸ ਦੇ ਅੰਦਰ ਸਮਾਜਵਾਦੀ ਟੀਚਿਆਂ ਲਈ ਕੰਮ ਕਰਦੀ ਸੀ।"
   }
  },
  "HIS-CP024-V1-060": {
