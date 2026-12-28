@@ -41,7 +41,7 @@ for (const id of Object.keys(punjabiReviewed)) assert.ok(ids.has(id), `${id}: un
 
 for (const q of served.pa) {
   const text = [q.stem, ...q.options, q.explanation].join(" ");
-  assert.doesNotMatch(text, /(?<![\u0A00-\u0A7F])(?:ਤੇ|ਘਰਸ਼ਣ|ਅੰਤਰਿਕਸ਼|ਕੇਵਲ|ਕਨੂੰਨ|ਕੋਸ਼ਿਕਾ|ਕੋਸ਼ਿਕਾਵਾਂ|ਸ਼ਵਾਸ|ਅੰਨਦਰ|ਅਯਸਕ|ਲਵਣ|ਕਚਰਾ)(?![\u0A00-\u0A7F])/u, q.questionId);
+  assert.doesNotMatch(text, /(?<![\u0A00-\u0A7F])(?:ਤੇ|ਘਰਸ਼ਣ|ਅੰਤਰਿਕਸ਼|ਕੇਵਲ|ਕਨੂੰਨ|ਕੋਸ਼ਿਕਾ|ਕੋਸ਼ਿਕਾਵਾਂ|ਸ਼ਵਾਸ|ਅੰਨਦਰ|ਵਿਭਵ|ਅਪਰੋਕਸ਼|ਜਟਿਲ|ਲਵਣਤਾ|ਅਵਲੋਕਨ|ਰਤੌਂਧੀ|ਅਯਸਕ|ਲਵਣ|ਕਚਰਾ)(?![\u0A00-\u0A7F])/u, q.questionId);
   assert.doesNotMatch(text, /[\u0904-\u0939]/u, `${q.questionId}: Devanagari in Punjabi`);
 }
 assert.equal(applySciPunjabiVocabularyV1("ਆਮ ਤੌਰ ਤੇ ਘਰਸ਼ਣ ਘੱਟ ਹੁੰਦਾ ਹੈ"), "ਆਮ ਤੌਰ ਉੱਤੇ ਰਗੜ ਘੱਟ ਹੁੰਦੀ ਹੈ");
