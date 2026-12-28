@@ -1,3 +1,4 @@
+import { cpTitles, supplements } from "../../punjabi-v1/packages/PUN-001/checkpoints/supplement";
 import { punKey } from "../pun-selection";
 import {addedFamilies, extraCapacity, extraLimits} from "../../punjabi-v1/packages/PUN-001/checkpoints/expansion";
 import type {
@@ -60,9 +61,9 @@ const baseDefinitions: readonly CpDefinition[] = [
   { cpId: "PUN-001-CP014", families: CP014_FAMILIES as readonly PunjabiFamily[] },
 ];
 
-const cpDefinitions: readonly CpDefinition[] = baseDefinitions.map(cp=>({
+const cpDefinitions: readonly CpDefinition[] = [...baseDefinitions.map(cp=>({
   ...cp, families:[...cp.families,...addedFamilies(cp.cpId.slice(-5))],
-}));
+})), ...supplements];
 
 export const PUN_001_QUESTION_STUDIO_CP_IDS_V1 = Object.freeze(
   cpDefinitions.map((definition) => definition.cpId),
@@ -143,7 +144,7 @@ type Selection = Readonly<{
 
 function parseSelector(value: string): Selection | null {
   if (value === PUN_001_QUESTION_STUDIO_PACKAGE_ID_V1) return {};
-  const match = value.match(/^PUN-001-CP(00[1-9]|01[0-4])(?:-(F\d{2}))?$/);
+  const match = value.match(/^PUN-001-CP(00[1-9]|01[0-9]|02[0-2])(?:-(F\d{2}))?$/);
   if (!match) return null;
   return {
     cpId: `PUN-001-CP${match[1]}`,
@@ -234,7 +235,7 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
   subject: "Punjabi",
   topic: "Punjabi Grammar",
   subtopic: "Complete Chapter",
-  label: "Punjabi · Grammar · PUN-001 · CP001–CP014",
+  label: "Punjabi · Grammar · PUN-001 · CP001–CP022",
   enabled: true,
   cpIds: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
   supportedLanguages: ["pa"],
@@ -261,11 +262,12 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
     approvedCombinedContentTip: "b1c416e0463dd16c4e388864ba75877e0c727934",
     finalGapClosureMergeCommit: "b1c416e0463dd16c4e388864ba75877e0c727934",
     finalClosureDate: "2026-09-24",
-    chapterFreezeStatus: "CP001_014_EDITORIAL_REVIEW_PENDING",
+    chapterFreezeStatus: "CP001_022_EDITORIAL_REVIEW_PENDING",
     pendingEditorialCheckpoints: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
-    atomicAuthorityCount: 3828 + extraCapacity,
+    cpTitles,
+    atomicAuthorityCount: 3828 + extraCapacity + 120,
     questionFamilyCount: cpDefinitions.reduce((n, cp) => n + cp.families.length, 0),
-    aggregateSemanticCapacity: 9755590464 + CP001_ADDED_CAPACITY + extraCapacity,
+    aggregateSemanticCapacity: 9755590464 + CP001_ADDED_CAPACITY + extraCapacity + 312,
     humanReviewApproved: false,
     chapterContentComplete: true,
     reviewOnly: false,
@@ -330,6 +332,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
     const questions: Record<string, unknown>[] = [];
     const used = request.punExcludedKeys ? new Set(request.punExcludedKeys) : undefined;
     let spellingIndex = 0;
+    const supplementKeys = new Set<string>();
     const seenByFamily = new Map<string, Set<string>>();
 
     for (let index = 0; index < count; index += 1) {
@@ -367,7 +370,27 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       let question = family.generate(generationSeed, difficulty);
       const selector = cp.cpId + "-" + family.familyId;
       const limit = cp.cpId === "PUN-001-CP001" ? cp001Capacity[family.familyId] : extraLimits.get(selector);
-      if (used) {
+      if (supplements.some(entry => entry.cpId === cp.cpId)) {
+        // Traverse the complete fixed pool on collision, even for explicitly seeded batches.
+        const start = generationSeed;
+        const available = selection.familyId ? [family] : cp.families.filter(f=>f.targetDifficulties.includes(difficulty));
+        const trials = 12 * available.length;
+        const offset = available.indexOf(family);
+        for (let step = 0; step < trials; step++) {
+          family = at(available, offset + Math.floor(step / 12));
+          generationSeed = start + step;
+          question = family.generate(generationSeed, difficulty);
+          const key = punKey(question.stem, question.options);
+          if (used?.has(key) || supplementKeys.has(key)) {
+            if (step === trials - 1) throw Object.assign(new Error(
+              `No unused ${difficulty} questions remain for ${cp.cpId}. Reduce the count or change the selection.`),
+              { statusCode: 409 });
+            continue;
+          }
+          supplementKeys.add(key);
+          break;
+        }
+      } else if (used) {
         // Stay in the selected checkpoint and difficulty. Rotate eligible families
         // when a small family runs out, without widening an explicit selector.
         let key = punKey(question.stem, question.options);
