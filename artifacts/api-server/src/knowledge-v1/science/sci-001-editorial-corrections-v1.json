@@ -1,4 +1,3492 @@
 {
+ "SCI-CP-011-REV-007": {
+  "en": {
+   "stem": "Which is called the fourth state of matter?",
+   "options": [
+    "Colloid",
+    "Vapour",
+    "Plasma",
+    "Gel"
+   ],
+   "explanation": "Plasma is a very hot ionised gas found in the Sun, stars and glowing neon signs."
+  },
+  "hi": {
+   "stem": "पदार्थ की चौथी अवस्था किसे कहते हैं?",
+   "options": [
+    "कोलॉइड",
+    "वाष्प",
+    "प्लाज़्मा",
+    "जेल"
+   ],
+   "explanation": "प्लाज़्मा अत्यधिक गर्म आयनित गैस है, जो सूर्य, तारों और चमकती नियॉन नलियों में मिलती है।"
+  },
+  "pa": {
+   "stem": "ਪਦਾਰਥ ਦੀ ਚੌਥੀ ਅਵਸਥਾ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਕੋਲਾਇਡ",
+    "ਭਾਫ਼",
+    "ਪਲਾਜ਼ਮਾ",
+    "ਜੈੱਲ"
+   ],
+   "explanation": "ਪਲਾਜ਼ਮਾ ਬਹੁਤ ਗਰਮ ਆਇਨਿਤ ਗੈਸ ਹੈ, ਜੋ ਸੂਰਜ, ਤਾਰਿਆਂ ਅਤੇ ਚਮਕਦੀਆਂ ਨੀਓਨ ਟਿਊਬਾਂ ਵਿੱਚ ਮਿਲਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-011-REV-008": {
+  "en": {
+   "stem": "Which of these sublimes on heating?",
+   "options": [
+    "Common salt",
+    "Sugar",
+    "Sulphur",
+    "Camphor"
+   ],
+   "explanation": "Camphor, naphthalene, iodine and ammonium chloride change directly from solid to vapour."
+  },
+  "hi": {
+   "stem": "गर्म करने पर इनमें से किसका ऊर्ध्वपातन होता है?",
+   "options": [
+    "साधारण नमक",
+    "चीनी",
+    "गंधक",
+    "कपूर"
+   ],
+   "explanation": "कपूर, नैफ्थलीन, आयोडीन और अमोनियम क्लोराइड ठोस से सीधे वाष्प में बदलते हैं।"
+  },
+  "pa": {
+   "stem": "ਗਰਮ ਕਰਨ ਉੱਤੇ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਸ ਦਾ ਜੌਹਰ ਉੱਡਦਾ ਹੈ?",
+   "options": [
+    "ਆਮ ਲੂਣ",
+    "ਖੰਡ",
+    "ਗੰਧਕ",
+    "ਕਪੂਰ"
+   ],
+   "explanation": "ਕਪੂਰ, ਨੈਫਥਲੀਨ, ਆਇਓਡੀਨ ਅਤੇ ਅਮੋਨੀਅਮ ਕਲੋਰਾਈਡ ਠੋਸ ਤੋਂ ਸਿੱਧੇ ਭਾਫ਼ ਬਣ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-011-REV-018": {
+  "en": {
+   "stem": "Which of these is a solid solution?",
+   "options": [
+    "Milk",
+    "Brass",
+    "Muddy water",
+    "Smoke"
+   ],
+   "explanation": "An alloy such as brass is a homogeneous mixture of metals."
+  },
+  "hi": {
+   "stem": "इनमें से ठोस विलयन कौन-सा है?",
+   "options": [
+    "दूध",
+    "पीतल",
+    "मटमैला पानी",
+    "धुआँ"
+   ],
+   "explanation": "पीतल जैसी मिश्रधातु धातुओं का समांगी मिश्रण होती है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਠੋਸ ਘੋਲ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਦੁੱਧ",
+    "ਪਿੱਤਲ",
+    "ਗੰਧਲਾ ਪਾਣੀ",
+    "ਧੂੰਆਂ"
+   ],
+   "explanation": "ਪਿੱਤਲ ਵਰਗੀ ਮਿਸ਼ਰਤ ਧਾਤ ਧਾਤਾਂ ਦਾ ਇਕਸਾਰ ਮਿਸ਼ਰਣ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-011-REV-034": {
+  "en": {
+   "stem": "Smoke is a colloid of",
+   "options": [
+    "liquid in gas",
+    "solid in gas",
+    "gas in liquid",
+    "gas in solid"
+   ],
+   "explanation": "Fine carbon particles are spread in air. Fog is a liquid in gas and foam is a gas in liquid."
+  },
+  "hi": {
+   "stem": "धुआँ किस प्रकार का कोलॉइड है?",
+   "options": [
+    "गैस में द्रव",
+    "गैस में ठोस",
+    "द्रव में गैस",
+    "ठोस में गैस"
+   ],
+   "explanation": "इसमें कार्बन के सूक्ष्म कण वायु में फैले होते हैं। कोहरा गैस में द्रव और झाग द्रव में गैस है।"
+  },
+  "pa": {
+   "stem": "ਧੂੰਆਂ ਕਿਸ ਕਿਸਮ ਦਾ ਕੋਲਾਇਡ ਹੈ?",
+   "options": [
+    "ਗੈਸ ਵਿੱਚ ਤਰਲ",
+    "ਗੈਸ ਵਿੱਚ ਠੋਸ",
+    "ਤਰਲ ਵਿੱਚ ਗੈਸ",
+    "ਠੋਸ ਵਿੱਚ ਗੈਸ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਕਾਰਬਨ ਦੇ ਬਰੀਕ ਕਣ ਹਵਾ ਵਿੱਚ ਖਿੱਲਰੇ ਹੁੰਦੇ ਹਨ। ਧੁੰਦ ਗੈਸ ਵਿੱਚ ਤਰਲ ਅਤੇ ਝੱਗ ਤਰਲ ਵਿੱਚ ਗੈਸ ਹੈ।"
+  }
+ },
+ "SCI-CP-011-REV-050": {
+  "en": {
+   "stem": "Which state of matter forms when a very thin gas is cooled close to absolute zero?",
+   "options": [
+    "Plasma",
+    "Bose–Einstein condensate",
+    "Colloid",
+    "Supercritical fluid"
+   ],
+   "explanation": "It was predicted in 1924–25 and first made in 1995."
+  },
+  "hi": {
+   "stem": "अति विरल गैस को परम शून्य के पास तक ठंडा करने पर पदार्थ की कौन-सी अवस्था बनती है?",
+   "options": [
+    "प्लाज़्मा",
+    "बोस–आइंस्टीन संघनन",
+    "कोलॉइड",
+    "अतिक्रांतिक तरल"
+   ],
+   "explanation": "इसका अनुमान 1924–25 में लगाया गया और इसे पहली बार 1995 में बनाया गया।"
+  },
+  "pa": {
+   "stem": "ਬਹੁਤ ਵਿਰਲੀ ਗੈਸ ਨੂੰ ਪਰਮ ਸਿਫ਼ਰ ਦੇ ਨੇੜੇ ਤੱਕ ਠੰਢਾ ਕਰਨ ਉੱਤੇ ਪਦਾਰਥ ਦੀ ਕਿਹੜੀ ਅਵਸਥਾ ਬਣਦੀ ਹੈ?",
+   "options": [
+    "ਪਲਾਜ਼ਮਾ",
+    "ਬੋਸ–ਆਈਨਸਟਾਈਨ ਸੰਘਣਨ",
+    "ਕੋਲਾਇਡ",
+    "ਪਰਾ-ਕ੍ਰਾਂਤਿਕ ਤਰਲ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਅਨੁਮਾਨ 1924–25 ਵਿੱਚ ਲਾਇਆ ਗਿਆ ਅਤੇ ਇਹ ਪਹਿਲੀ ਵਾਰ 1995 ਵਿੱਚ ਬਣਾਈ ਗਈ।"
+  }
+ },
+ "SCI-CP-011-REV-051": {
+  "en": {
+   "stem": "In the fractional distillation of liquid air, which gas boils off first?",
+   "options": [
+    "Oxygen",
+    "Argon",
+    "Nitrogen",
+    "Krypton"
+   ],
+   "explanation": "Boiling points: nitrogen −196 °C, argon −186 °C, oxygen −183 °C."
+  },
+  "hi": {
+   "stem": "द्रव वायु के प्रभाजी आसवन में सबसे पहले कौन-सी गैस निकलती है?",
+   "options": [
+    "ऑक्सीजन",
+    "आर्गन",
+    "नाइट्रोजन",
+    "क्रिप्टॉन"
+   ],
+   "explanation": "क्वथनांक: नाइट्रोजन −196 °C, आर्गन −186 °C, ऑक्सीजन −183 °C।"
+  },
+  "pa": {
+   "stem": "ਤਰਲ ਹਵਾ ਦੀ ਅੰਸ਼ਿਕ ਕਸ਼ੀਦਣ ਵਿੱਚ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੀ ਗੈਸ ਨਿਕਲਦੀ ਹੈ?",
+   "options": [
+    "ਆਕਸੀਜਨ",
+    "ਆਰਗਨ",
+    "ਨਾਈਟ੍ਰੋਜਨ",
+    "ਕ੍ਰਿਪਟਾਨ"
+   ],
+   "explanation": "ਉਬਾਲ ਅੰਕ: ਨਾਈਟ੍ਰੋਜਨ −196 °C, ਆਰਗਨ −186 °C, ਆਕਸੀਜਨ −183 °C।"
+  }
+ },
+ "SCI-CP-011-REV-052": {
+  "en": {
+   "stem": "How much salt is present in 250 g of an 8% salt solution by mass?",
+   "options": [
+    "8 g",
+    "32 g",
+    "25 g",
+    "20 g"
+   ],
+   "explanation": "250 × 8 ÷ 100 = 20 g."
+  },
+  "hi": {
+   "stem": "द्रव्यमान के अनुसार 8% नमक के 250 g विलयन में कितना नमक है?",
+   "options": [
+    "8 g",
+    "32 g",
+    "25 g",
+    "20 g"
+   ],
+   "explanation": "250 × 8 ÷ 100 = 20 g।"
+  },
+  "pa": {
+   "stem": "ਪੁੰਜ ਅਨੁਸਾਰ 8% ਲੂਣ ਦੇ 250 g ਘੋਲ ਵਿੱਚ ਕਿੰਨਾ ਲੂਣ ਹੈ?",
+   "options": [
+    "8 g",
+    "32 g",
+    "25 g",
+    "20 g"
+   ],
+   "explanation": "250 × 8 ÷ 100 = 20 g।"
+  }
+ },
+ "SCI-CP-011-REV-054": {
+  "en": {
+   "stem": "Butter is an emulsion of",
+   "options": [
+    "fat in water",
+    "water in fat",
+    "gas in fat",
+    "solid in water"
+   ],
+   "explanation": "Milk is the reverse: fat droplets spread in water."
+  },
+  "hi": {
+   "stem": "मक्खन किस प्रकार का पायस (इमल्शन) है?",
+   "options": [
+    "जल में वसा",
+    "वसा में जल",
+    "वसा में गैस",
+    "जल में ठोस"
+   ],
+   "explanation": "दूध इसका उलटा है: उसमें वसा की बूँदें जल में फैली होती हैं।"
+  },
+  "pa": {
+   "stem": "ਮੱਖਣ ਕਿਸ ਕਿਸਮ ਦਾ ਇਮਲਸ਼ਨ ਹੈ?",
+   "options": [
+    "ਪਾਣੀ ਵਿੱਚ ਚਰਬੀ",
+    "ਚਰਬੀ ਵਿੱਚ ਪਾਣੀ",
+    "ਚਰਬੀ ਵਿੱਚ ਗੈਸ",
+    "ਪਾਣੀ ਵਿੱਚ ਠੋਸ"
+   ],
+   "explanation": "ਦੁੱਧ ਇਸ ਦੇ ਉਲਟ ਹੈ: ਉਸ ਵਿੱਚ ਚਰਬੀ ਦੀਆਂ ਬੂੰਦਾਂ ਪਾਣੀ ਵਿੱਚ ਖਿੱਲਰੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-CP-011-REV-057": {
+  "en": {
+   "stem": "The solubility of a salt is 36 g per 100 g of water. How much can dissolve in 250 g of water?",
+   "options": [
+    "90 g",
+    "36 g",
+    "72 g",
+    "100 g"
+   ],
+   "explanation": "36 × 250 ÷ 100 = 90 g at the same temperature."
+  },
+  "hi": {
+   "stem": "एक लवण की घुलनशीलता प्रति 100 g जल में 36 g है। 250 g जल में कितना लवण घुल सकता है?",
+   "options": [
+    "90 g",
+    "36 g",
+    "72 g",
+    "100 g"
+   ],
+   "explanation": "उसी ताप पर 36 × 250 ÷ 100 = 90 g।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਲੂਣ ਦੀ ਘੁਲਣਸ਼ੀਲਤਾ 100 g ਪਾਣੀ ਵਿੱਚ 36 g ਹੈ। 250 g ਪਾਣੀ ਵਿੱਚ ਕਿੰਨਾ ਲੂਣ ਘੁਲ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "90 g",
+    "36 g",
+    "72 g",
+    "100 g"
+   ],
+   "explanation": "ਉਸੇ ਤਾਪਮਾਨ ਉੱਤੇ 36 × 250 ÷ 100 = 90 g।"
+  }
+ },
+ "SCI-CP-011-REV-060": {
+  "en": {
+   "stem": "Above which temperature can a gas not be liquefied by pressure alone?",
+   "options": [
+    "Boiling point",
+    "Curie temperature",
+    "Melting point",
+    "Critical temperature"
+   ],
+   "explanation": "For carbon dioxide it is about 31 °C."
+  },
+  "hi": {
+   "stem": "किस ताप से ऊपर गैस को केवल दाब से द्रवित नहीं किया जा सकता?",
+   "options": [
+    "क्वथनांक",
+    "क्यूरी ताप",
+    "गलनांक",
+    "क्रांतिक ताप"
+   ],
+   "explanation": "कार्बन डाइऑक्साइड के लिए यह लगभग 31 °C है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਤਾਪਮਾਨ ਤੋਂ ਉੱਪਰ ਗੈਸ ਨੂੰ ਸਿਰਫ਼ ਦਬਾਅ ਨਾਲ ਤਰਲ ਨਹੀਂ ਬਣਾਇਆ ਜਾ ਸਕਦਾ?",
+   "options": [
+    "ਉਬਾਲ ਅੰਕ",
+    "ਕਿਊਰੀ ਤਾਪਮਾਨ",
+    "ਪਿਘਲਾਅ ਅੰਕ",
+    "ਕ੍ਰਾਂਤਿਕ ਤਾਪਮਾਨ"
+   ],
+   "explanation": "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਲਈ ਇਹ ਲਗਭਗ 31 °C ਹੈ।"
+  }
+ },
+ "SCI-CP-012-REV-006": {
+  "en": {
+   "stem": "Which atom has no neutron in its nucleus?",
+   "options": [
+    "Helium",
+    "Ordinary hydrogen",
+    "Deuterium",
+    "Carbon"
+   ],
+   "explanation": "Its nucleus has a single proton. Deuterium has one neutron and tritium has two."
+  },
+  "hi": {
+   "stem": "किस परमाणु के नाभिक में न्यूट्रॉन नहीं होता?",
+   "options": [
+    "हीलियम",
+    "साधारण हाइड्रोजन",
+    "ड्यूटीरियम",
+    "कार्बन"
+   ],
+   "explanation": "इसके नाभिक में केवल एक प्रोटॉन होता है। ड्यूटीरियम में एक और ट्राइटियम में दो न्यूट्रॉन होते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਪਰਮਾਣੂ ਦੇ ਨਾਭਿਕ ਵਿੱਚ ਨਿਊਟ੍ਰਾਨ ਨਹੀਂ ਹੁੰਦਾ?",
+   "options": [
+    "ਹੀਲੀਅਮ",
+    "ਆਮ ਹਾਈਡ੍ਰੋਜਨ",
+    "ਡਿਊਟੀਰੀਅਮ",
+    "ਕਾਰਬਨ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਨਾਭਿਕ ਵਿੱਚ ਸਿਰਫ਼ ਇੱਕ ਪ੍ਰੋਟਾਨ ਹੁੰਦਾ ਹੈ। ਡਿਊਟੀਰੀਅਮ ਵਿੱਚ ਇੱਕ ਅਤੇ ਟ੍ਰੀਟੀਅਮ ਵਿੱਚ ਦੋ ਨਿਊਟ੍ਰਾਨ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-012-REV-010": {
+  "en": {
+   "stem": "How many atoms are present in one molecule of ozone?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "8"
+   ],
+   "explanation": "Ozone is O₃, while ordinary oxygen is O₂."
+  },
+  "hi": {
+   "stem": "ओजोन के एक अणु में कितने परमाणु होते हैं?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "8"
+   ],
+   "explanation": "ओजोन O₃ है, जबकि साधारण ऑक्सीजन O₂ है।"
+  },
+  "pa": {
+   "stem": "ਓਜ਼ੋਨ ਦੇ ਇੱਕ ਅਣੂ ਵਿੱਚ ਕਿੰਨੇ ਪਰਮਾਣੂ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "8"
+   ],
+   "explanation": "ਓਜ਼ੋਨ O₃ ਹੈ, ਜਦਕਿ ਆਮ ਆਕਸੀਜਨ O₂ ਹੈ।"
+  }
+ },
+ "SCI-CP-012-REV-020": {
+  "en": {
+   "stem": "What is the value of Avogadro's number?",
+   "options": [
+    "6.626 × 10³⁴",
+    "3 × 10⁸",
+    "1.6 × 10¹⁹",
+    "6.022 × 10²³"
+   ],
+   "explanation": "It is the number of particles in one mole of a substance."
+  },
+  "hi": {
+   "stem": "आवोगाद्रो संख्या का मान कितना है?",
+   "options": [
+    "6.626 × 10³⁴",
+    "3 × 10⁸",
+    "1.6 × 10¹⁹",
+    "6.022 × 10²³"
+   ],
+   "explanation": "यह किसी पदार्थ के एक मोल में कणों की संख्या है।"
+  },
+  "pa": {
+   "stem": "ਐਵੋਗਾਡਰੋ ਸੰਖਿਆ ਦਾ ਮੁੱਲ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "6.626 × 10³⁴",
+    "3 × 10⁸",
+    "1.6 × 10¹⁹",
+    "6.022 × 10²³"
+   ],
+   "explanation": "ਇਹ ਕਿਸੇ ਪਦਾਰਥ ਦੇ ਇੱਕ ਮੋਲ ਵਿੱਚ ਕਣਾਂ ਦੀ ਗਿਣਤੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-012-REV-030": {
+  "en": {
+   "stem": "What is the maximum number of electrons in the M shell?",
+   "options": [
+    "8",
+    "18",
+    "2",
+    "32"
+   ],
+   "explanation": "By the 2n² rule, n = 3 gives 2 × 9 = 18."
+  },
+  "hi": {
+   "stem": "M कोश में अधिकतम कितने इलेक्ट्रॉन हो सकते हैं?",
+   "options": [
+    "8",
+    "18",
+    "2",
+    "32"
+   ],
+   "explanation": "2n² नियम से n = 3 पर 2 × 9 = 18।"
+  },
+  "pa": {
+   "stem": "M ਸ਼ੈੱਲ ਵਿੱਚ ਵੱਧ ਤੋਂ ਵੱਧ ਕਿੰਨੇ ਇਲੈਕਟ੍ਰਾਨ ਹੋ ਸਕਦੇ ਹਨ?",
+   "options": [
+    "8",
+    "18",
+    "2",
+    "32"
+   ],
+   "explanation": "2n² ਨਿਯਮ ਅਨੁਸਾਰ n = 3 ਉੱਤੇ 2 × 9 = 18।"
+  }
+ },
+ "SCI-CP-012-REV-038": {
+  "en": {
+   "stem": "Atoms of different elements with the same number of neutrons are called",
+   "options": [
+    "isotopes",
+    "isotones",
+    "isobars",
+    "isomers"
+   ],
+   "explanation": "Carbon-14 and nitrogen-15 both have 8 neutrons."
+  },
+  "hi": {
+   "stem": "भिन्न तत्वों के समान न्यूट्रॉन संख्या वाले परमाणु क्या कहलाते हैं?",
+   "options": [
+    "समस्थानिक",
+    "समन्यूट्रॉनिक",
+    "समभारिक",
+    "समावयवी"
+   ],
+   "explanation": "कार्बन-14 और नाइट्रोजन-15 दोनों में 8 न्यूट्रॉन होते हैं।"
+  },
+  "pa": {
+   "stem": "ਵੱਖ-ਵੱਖ ਤੱਤਾਂ ਦੇ ਬਰਾਬਰ ਨਿਊਟ੍ਰਾਨਾਂ ਵਾਲੇ ਪਰਮਾਣੂ ਕੀ ਕਹਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਆਈਸੋਟੋਪ",
+    "ਆਈਸੋਟੋਨ",
+    "ਆਈਸੋਬਾਰ",
+    "ਆਈਸੋਮਰ"
+   ],
+   "explanation": "ਕਾਰਬਨ-14 ਅਤੇ ਨਾਈਟ੍ਰੋਜਨ-15 ਦੋਵਾਂ ਵਿੱਚ 8 ਨਿਊਟ੍ਰਾਨ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-012-REV-049": {
+  "en": {
+   "stem": "How many moles are present in 36 g of water?",
+   "options": [
+    "2",
+    "1",
+    "18",
+    "36"
+   ],
+   "explanation": "The molar mass of water is 18 g, so 36 ÷ 18 = 2."
+  },
+  "hi": {
+   "stem": "36 g जल में कितने मोल होते हैं?",
+   "options": [
+    "2",
+    "1",
+    "18",
+    "36"
+   ],
+   "explanation": "जल का मोलर द्रव्यमान 18 g है, इसलिए 36 ÷ 18 = 2।"
+  },
+  "pa": {
+   "stem": "36 g ਪਾਣੀ ਵਿੱਚ ਕਿੰਨੇ ਮੋਲ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "2",
+    "1",
+    "18",
+    "36"
+   ],
+   "explanation": "ਪਾਣੀ ਦਾ ਮੋਲਰ ਪੁੰਜ 18 g ਹੈ, ਇਸ ਲਈ 36 ÷ 18 = 2।"
+  }
+ },
+ "SCI-CP-012-REV-050": {
+  "en": {
+   "stem": "Which molecule contains a triple covalent bond?",
+   "options": [
+    "O₂",
+    "N₂",
+    "H₂",
+    "Cl₂"
+   ],
+   "explanation": "This strong bond makes nitrogen gas very unreactive."
+  },
+  "hi": {
+   "stem": "किस अणु में त्रि-सहसंयोजक आबंध होता है?",
+   "options": [
+    "O₂",
+    "N₂",
+    "H₂",
+    "Cl₂"
+   ],
+   "explanation": "इस मजबूत आबंध के कारण नाइट्रोजन गैस बहुत कम क्रियाशील होती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਅਣੂ ਵਿੱਚ ਤੀਹਰਾ ਸਹਿ-ਸੰਯੋਜਕ ਬੰਧਨ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "O₂",
+    "N₂",
+    "H₂",
+    "Cl₂"
+   ],
+   "explanation": "ਇਸ ਮਜ਼ਬੂਤ ਬੰਧਨ ਕਰਕੇ ਨਾਈਟ੍ਰੋਜਨ ਗੈਸ ਬਹੁਤ ਘੱਟ ਕਿਰਿਆਸ਼ੀਲ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-012-REV-052": {
+  "en": {
+   "stem": "What is the shape of a p orbital?",
+   "options": [
+    "Spherical",
+    "Circular",
+    "Cubic",
+    "Dumb-bell"
+   ],
+   "explanation": "An s orbital is spherical."
+  },
+  "hi": {
+   "stem": "p कक्षक की आकृति कैसी होती है?",
+   "options": [
+    "गोलाकार",
+    "वृत्ताकार",
+    "घनाकार",
+    "डंबल जैसी"
+   ],
+   "explanation": "s कक्षक गोलाकार होता है।"
+  },
+  "pa": {
+   "stem": "p ਔਰਬਿਟਲ ਦੀ ਸ਼ਕਲ ਕਿਹੋ ਜਿਹੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਗੇਂਦ ਵਰਗੀ",
+    "ਚੱਕਰ ਵਰਗੀ",
+    "ਘਣ ਵਰਗੀ",
+    "ਡੰਬਲ ਵਰਗੀ"
+   ],
+   "explanation": "s ਔਰਬਿਟਲ ਗੇਂਦ ਵਰਗਾ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-012-REV-053": {
+  "en": {
+   "stem": "What volume does one mole of an ideal gas occupy at 0 °C and 1 atm pressure?",
+   "options": [
+    "22.4 litres",
+    "11.2 litres",
+    "44.8 litres",
+    "1 litre"
+   ],
+   "explanation": "This is called the molar volume of a gas."
+  },
+  "hi": {
+   "stem": "0 °C और 1 atm दाब पर एक मोल आदर्श गैस का आयतन कितना होता है?",
+   "options": [
+    "22.4 लीटर",
+    "11.2 लीटर",
+    "44.8 लीटर",
+    "1 लीटर"
+   ],
+   "explanation": "इसे गैस का मोलर आयतन कहते हैं।"
+  },
+  "pa": {
+   "stem": "0 °C ਅਤੇ 1 atm ਦਬਾਅ ਉੱਤੇ ਇੱਕ ਮੋਲ ਆਦਰਸ਼ ਗੈਸ ਦਾ ਆਇਤਨ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "22.4 ਲੀਟਰ",
+    "11.2 ਲੀਟਰ",
+    "44.8 ਲੀਟਰ",
+    "1 ਲੀਟਰ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਗੈਸ ਦਾ ਮੋਲਰ ਆਇਤਨ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-012-REV-054": {
+  "en": {
+   "stem": "Why does water have an unusually high boiling point for its small molecules?",
+   "options": [
+    "Ionic bonding",
+    "Hydrogen bonding",
+    "Metallic bonding",
+    "High density"
+   ],
+   "explanation": "Extra heat is needed to break the hydrogen bonds between water molecules."
+  },
+  "hi": {
+   "stem": "छोटे अणुओं के बावजूद जल का क्वथनांक असामान्य रूप से अधिक क्यों है?",
+   "options": [
+    "आयनिक आबंध के कारण",
+    "हाइड्रोजन आबंध के कारण",
+    "धात्विक आबंध के कारण",
+    "अधिक घनत्व के कारण"
+   ],
+   "explanation": "जल के अणुओं के बीच हाइड्रोजन आबंध तोड़ने में अतिरिक्त ऊष्मा लगती है।"
+  },
+  "pa": {
+   "stem": "ਛੋਟੇ ਅਣੂਆਂ ਦੇ ਬਾਵਜੂਦ ਪਾਣੀ ਦਾ ਉਬਾਲ ਅੰਕ ਅਸਧਾਰਨ ਤੌਰ ਉੱਤੇ ਉੱਚਾ ਕਿਉਂ ਹੈ?",
+   "options": [
+    "ਆਇਨਿਕ ਬੰਧਨ ਕਰਕੇ",
+    "ਹਾਈਡ੍ਰੋਜਨ ਬੰਧਨ ਕਰਕੇ",
+    "ਧਾਤਵੀ ਬੰਧਨ ਕਰਕੇ",
+    "ਵੱਧ ਘਣਤਾ ਕਰਕੇ"
+   ],
+   "explanation": "ਪਾਣੀ ਦੇ ਅਣੂਆਂ ਵਿਚਕਾਰਲੇ ਹਾਈਡ੍ਰੋਜਨ ਬੰਧਨ ਤੋੜਨ ਲਈ ਵਾਧੂ ਤਾਪ ਲੱਗਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-012-REV-059": {
+  "en": {
+   "stem": "What did Millikan's oil-drop experiment measure?",
+   "options": [
+    "Mass of the neutron",
+    "Size of the nucleus",
+    "Charge of the electron",
+    "Speed of light"
+   ],
+   "explanation": "Its value is 1.6 × 10⁻¹⁹ coulomb."
+  },
+  "hi": {
+   "stem": "मिलिकन के तेल-बूँद प्रयोग से क्या मापा गया?",
+   "options": [
+    "न्यूट्रॉन का द्रव्यमान",
+    "नाभिक का आकार",
+    "इलेक्ट्रॉन का आवेश",
+    "प्रकाश की चाल"
+   ],
+   "explanation": "इसका मान 1.6 × 10⁻¹⁹ कूलॉम है।"
+  },
+  "pa": {
+   "stem": "ਮਿਲੀਕਨ ਦੇ ਤੇਲ ਦੀ ਬੂੰਦ ਵਾਲੇ ਪ੍ਰਯੋਗ ਨਾਲ ਕੀ ਮਾਪਿਆ ਗਿਆ?",
+   "options": [
+    "ਨਿਊਟ੍ਰਾਨ ਦਾ ਪੁੰਜ",
+    "ਨਾਭਿਕ ਦਾ ਆਕਾਰ",
+    "ਇਲੈਕਟ੍ਰਾਨ ਦਾ ਚਾਰਜ",
+    "ਪ੍ਰਕਾਸ਼ ਦੀ ਚਾਲ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਮੁੱਲ 1.6 × 10⁻¹⁹ ਕੂਲਾਮ ਹੈ।"
+  }
+ },
+ "SCI-CP-012-REV-060": {
+  "en": {
+   "stem": "Which ion has the same number of electrons as a neon atom?",
+   "options": [
+    "K⁺",
+    "Cl⁻",
+    "Ca²⁺",
+    "Na⁺"
+   ],
+   "explanation": "Both have 10 electrons. K⁺, Cl⁻ and Ca²⁺ have 18 electrons, like argon."
+  },
+  "hi": {
+   "stem": "किस आयन में नियॉन परमाणु के बराबर इलेक्ट्रॉन होते हैं?",
+   "options": [
+    "K⁺",
+    "Cl⁻",
+    "Ca²⁺",
+    "Na⁺"
+   ],
+   "explanation": "दोनों में 10 इलेक्ट्रॉन हैं। K⁺, Cl⁻ और Ca²⁺ में आर्गन की तरह 18 इलेक्ट्रॉन हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਆਇਨ ਵਿੱਚ ਨੀਓਨ ਪਰਮਾਣੂ ਦੇ ਬਰਾਬਰ ਇਲੈਕਟ੍ਰਾਨ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "K⁺",
+    "Cl⁻",
+    "Ca²⁺",
+    "Na⁺"
+   ],
+   "explanation": "ਦੋਵਾਂ ਵਿੱਚ 10 ਇਲੈਕਟ੍ਰਾਨ ਹਨ। K⁺, Cl⁻ ਅਤੇ Ca²⁺ ਵਿੱਚ ਆਰਗਨ ਵਾਂਗ 18 ਇਲੈਕਟ੍ਰਾਨ ਹਨ।"
+  }
+ },
+ "SCI-CP-013-REV-003": {
+  "en": {
+   "stem": "What is the chemical symbol of lead?",
+   "options": [
+    "Pd",
+    "Le",
+    "Pb",
+    "Pt"
+   ],
+   "explanation": "It comes from the Latin word plumbum."
+  },
+  "hi": {
+   "stem": "सीसे (लेड) का रासायनिक प्रतीक क्या है?",
+   "options": [
+    "Pd",
+    "Le",
+    "Pb",
+    "Pt"
+   ],
+   "explanation": "यह लैटिन शब्द प्लंबम से बना है।"
+  },
+  "pa": {
+   "stem": "ਸਿੱਕੇ (ਲੈੱਡ) ਦਾ ਰਸਾਇਣਕ ਚਿੰਨ੍ਹ ਕੀ ਹੈ?",
+   "options": [
+    "Pd",
+    "Le",
+    "Pb",
+    "Pt"
+   ],
+   "explanation": "ਇਹ ਲਾਤੀਨੀ ਸ਼ਬਦ ਪਲੰਬਮ ਤੋਂ ਬਣਿਆ ਹੈ।"
+  }
+ },
+ "SCI-CP-013-REV-004": {
+  "en": {
+   "stem": "The symbol Au stands for",
+   "options": [
+    "silver",
+    "aluminium",
+    "argon",
+    "gold"
+   ],
+   "explanation": "It comes from the Latin word aurum. Silver is Ag."
+  },
+  "hi": {
+   "stem": "Au किस तत्व का प्रतीक है?",
+   "options": [
+    "चाँदी",
+    "एल्युमिनियम",
+    "आर्गन",
+    "सोना"
+   ],
+   "explanation": "यह लैटिन शब्द ऑरम से बना है। चाँदी का प्रतीक Ag है।"
+  },
+  "pa": {
+   "stem": "Au ਕਿਸ ਤੱਤ ਦਾ ਚਿੰਨ੍ਹ ਹੈ?",
+   "options": [
+    "ਚਾਂਦੀ",
+    "ਐਲੂਮੀਨੀਅਮ",
+    "ਆਰਗਨ",
+    "ਸੋਨਾ"
+   ],
+   "explanation": "ਇਹ ਲਾਤੀਨੀ ਸ਼ਬਦ ਔਰਮ ਤੋਂ ਬਣਿਆ ਹੈ। ਚਾਂਦੀ ਦਾ ਚਿੰਨ੍ਹ Ag ਹੈ।"
+  }
+ },
+ "SCI-CP-013-REV-006": {
+  "en": {
+   "stem": "Which element has the symbol W?",
+   "options": [
+    "Titanium",
+    "Tungsten",
+    "Tin",
+    "Vanadium"
+   ],
+   "explanation": "The symbol comes from wolfram, another name of tungsten."
+  },
+  "hi": {
+   "stem": "किस तत्व का प्रतीक W है?",
+   "options": [
+    "टाइटेनियम",
+    "टंगस्टन",
+    "टिन",
+    "वैनेडियम"
+   ],
+   "explanation": "यह प्रतीक टंगस्टन के दूसरे नाम वुल्फ्राम से बना है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਤੱਤ ਦਾ ਚਿੰਨ੍ਹ W ਹੈ?",
+   "options": [
+    "ਟਾਈਟੇਨੀਅਮ",
+    "ਟੰਗਸਟਨ",
+    "ਟੀਨ",
+    "ਵੈਨੇਡੀਅਮ"
+   ],
+   "explanation": "ਇਹ ਚਿੰਨ੍ਹ ਟੰਗਸਟਨ ਦੇ ਦੂਜੇ ਨਾਂ ਵੁਲਫ੍ਰਾਮ ਤੋਂ ਬਣਿਆ ਹੈ।"
+  }
+ },
+ "SCI-CP-013-REV-016": {
+  "en": {
+   "stem": "Which is the lightest element?",
+   "options": [
+    "Helium",
+    "Lithium",
+    "Oxygen",
+    "Hydrogen"
+   ],
+   "explanation": "Hydrogen has atomic number 1 and is also the most abundant element in the universe."
+  },
+  "hi": {
+   "stem": "सबसे हल्का तत्व कौन-सा है?",
+   "options": [
+    "हीलियम",
+    "लिथियम",
+    "ऑक्सीजन",
+    "हाइड्रोजन"
+   ],
+   "explanation": "हाइड्रोजन का परमाणु क्रमांक 1 है और यह ब्रह्मांड में सबसे अधिक मिलने वाला तत्व भी है।"
+  },
+  "pa": {
+   "stem": "ਸਭ ਤੋਂ ਹਲਕਾ ਤੱਤ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਹੀਲੀਅਮ",
+    "ਲਿਥੀਅਮ",
+    "ਆਕਸੀਜਨ",
+    "ਹਾਈਡ੍ਰੋਜਨ"
+   ],
+   "explanation": "ਹਾਈਡ੍ਰੋਜਨ ਦਾ ਪਰਮਾਣੂ ਅੰਕ 1 ਹੈ ਅਤੇ ਇਹ ਬ੍ਰਹਿਮੰਡ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਮਿਲਣ ਵਾਲਾ ਤੱਤ ਵੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-013-REV-017": {
+  "en": {
+   "stem": "Which non-metal is liquid at room temperature?",
+   "options": [
+    "Bromine",
+    "Chlorine",
+    "Iodine",
+    "Sulphur"
+   ],
+   "explanation": "Bromine is a reddish-brown liquid. Mercury is the common liquid metal."
+  },
+  "hi": {
+   "stem": "कौन-सी अधातु कमरे के ताप पर द्रव है?",
+   "options": [
+    "ब्रोमीन",
+    "क्लोरीन",
+    "आयोडीन",
+    "गंधक"
+   ],
+   "explanation": "ब्रोमीन लाल-भूरा द्रव है। पारा सामान्य द्रव धातु है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀ ਅਧਾਤ ਕਮਰੇ ਦੇ ਤਾਪਮਾਨ ਉੱਤੇ ਤਰਲ ਹੈ?",
+   "options": [
+    "ਬ੍ਰੋਮੀਨ",
+    "ਕਲੋਰੀਨ",
+    "ਆਇਓਡੀਨ",
+    "ਗੰਧਕ"
+   ],
+   "explanation": "ਬ੍ਰੋਮੀਨ ਲਾਲ-ਭੂਰਾ ਤਰਲ ਹੈ। ਪਾਰਾ ਆਮ ਤਰਲ ਧਾਤ ਹੈ।"
+  }
+ },
+ "SCI-CP-013-REV-029": {
+  "en": {
+   "stem": "Which is the most abundant metal in the Earth's crust?",
+   "options": [
+    "Aluminium",
+    "Iron",
+    "Calcium",
+    "Sodium"
+   ],
+   "explanation": "Oxygen is the most abundant element in the crust, followed by silicon."
+  },
+  "hi": {
+   "stem": "भूपर्पटी में सबसे अधिक मात्रा में कौन-सी धातु पाई जाती है?",
+   "options": [
+    "एल्युमिनियम",
+    "लोहा",
+    "कैल्शियम",
+    "सोडियम"
+   ],
+   "explanation": "भूपर्पटी में सबसे अधिक मिलने वाला तत्व ऑक्सीजन है, उसके बाद सिलिकॉन।"
+  },
+  "pa": {
+   "stem": "ਧਰਤੀ ਦੀ ਪੇਪੜੀ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਕਿਹੜੀ ਧਾਤ ਮਿਲਦੀ ਹੈ?",
+   "options": [
+    "ਐਲੂਮੀਨੀਅਮ",
+    "ਲੋਹਾ",
+    "ਕੈਲਸ਼ੀਅਮ",
+    "ਸੋਡੀਅਮ"
+   ],
+   "explanation": "ਪੇਪੜੀ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਮਿਲਣ ਵਾਲਾ ਤੱਤ ਆਕਸੀਜਨ ਹੈ, ਉਸ ਤੋਂ ਬਾਅਦ ਸਿਲਿਕਾਨ।"
+  }
+ },
+ "SCI-CP-013-REV-032": {
+  "en": {
+   "stem": "Which is the most electronegative element?",
+   "options": [
+    "Oxygen",
+    "Chlorine",
+    "Nitrogen",
+    "Fluorine"
+   ],
+   "explanation": "Its value on the Pauling scale is about 4.0."
+  },
+  "hi": {
+   "stem": "सबसे अधिक विद्युतऋणात्मक तत्व कौन-सा है?",
+   "options": [
+    "ऑक्सीजन",
+    "क्लोरीन",
+    "नाइट्रोजन",
+    "फ्लोरीन"
+   ],
+   "explanation": "पॉलिंग पैमाने पर इसका मान लगभग 4.0 है।"
+  },
+  "pa": {
+   "stem": "ਸਭ ਤੋਂ ਵੱਧ ਇਲੈਕਟ੍ਰੋਨੈਗੇਟਿਵ ਤੱਤ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਆਕਸੀਜਨ",
+    "ਕਲੋਰੀਨ",
+    "ਨਾਈਟ੍ਰੋਜਨ",
+    "ਫਲੋਰੀਨ"
+   ],
+   "explanation": "ਪੌਲਿੰਗ ਪੈਮਾਨੇ ਉੱਤੇ ਇਸ ਦਾ ਮੁੱਲ ਲਗਭਗ 4.0 ਹੈ।"
+  }
+ },
+ "SCI-CP-013-REV-034": {
+  "en": {
+   "stem": "How many elements are there in the modern periodic table?",
+   "options": [
+    "92",
+    "118",
+    "108",
+    "126"
+   ],
+   "explanation": "Element 118 is oganesson. The table has 18 groups and 7 periods."
+  },
+  "hi": {
+   "stem": "आधुनिक आवर्त सारणी में कितने तत्व हैं?",
+   "options": [
+    "92",
+    "118",
+    "108",
+    "126"
+   ],
+   "explanation": "तत्व 118 ओगेनेसन है। सारणी में 18 वर्ग और 7 आवर्त हैं।"
+  },
+  "pa": {
+   "stem": "ਆਧੁਨਿਕ ਆਵਰਤੀ ਸਾਰਣੀ ਵਿੱਚ ਕਿੰਨੇ ਤੱਤ ਹਨ?",
+   "options": [
+    "92",
+    "118",
+    "108",
+    "126"
+   ],
+   "explanation": "ਤੱਤ 118 ਓਗੈਨੇਸਨ ਹੈ। ਸਾਰਣੀ ਵਿੱਚ 18 ਸਮੂਹ ਅਤੇ 7 ਆਵਰਤ ਹਨ।"
+  }
+ },
+ "SCI-CP-013-REV-035": {
+  "en": {
+   "stem": "Lanthanoids and actinoids belong to which block of the periodic table?",
+   "options": [
+    "s-block",
+    "p-block",
+    "f-block",
+    "d-block"
+   ],
+   "explanation": "They are placed in two separate rows below the main table."
+  },
+  "hi": {
+   "stem": "लैंथेनॉइड और एक्टिनॉइड आवर्त सारणी के किस ब्लॉक में आते हैं?",
+   "options": [
+    "s-ब्लॉक",
+    "p-ब्लॉक",
+    "f-ब्लॉक",
+    "d-ब्लॉक"
+   ],
+   "explanation": "इन्हें मुख्य सारणी के नीचे दो अलग पंक्तियों में रखा जाता है।"
+  },
+  "pa": {
+   "stem": "ਲੈਂਥੇਨਾਇਡ ਅਤੇ ਐਕਟੀਨਾਇਡ ਆਵਰਤੀ ਸਾਰਣੀ ਦੇ ਕਿਸ ਬਲਾਕ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
+   "options": [
+    "s-ਬਲਾਕ",
+    "p-ਬਲਾਕ",
+    "f-ਬਲਾਕ",
+    "d-ਬਲਾਕ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਨੂੰ ਮੁੱਖ ਸਾਰਣੀ ਦੇ ਹੇਠਾਂ ਦੋ ਵੱਖਰੀਆਂ ਕਤਾਰਾਂ ਵਿੱਚ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-013-REV-036": {
+  "en": {
+   "stem": "Iron, copper and nickel are examples of",
+   "options": [
+    "alkali metals",
+    "metalloids",
+    "actinoids",
+    "transition elements"
+   ],
+   "explanation": "They lie in the d-block, between Groups 2 and 13."
+  },
+  "hi": {
+   "stem": "लोहा, ताँबा और निकल किसके उदाहरण हैं?",
+   "options": [
+    "क्षार धातुएँ",
+    "उपधातुएँ",
+    "एक्टिनॉइड",
+    "संक्रमण तत्व"
+   ],
+   "explanation": "ये d-ब्लॉक में वर्ग 2 और 13 के बीच आते हैं।"
+  },
+  "pa": {
+   "stem": "ਲੋਹਾ, ਤਾਂਬਾ ਅਤੇ ਨਿਕਲ ਕਿਸ ਦੀਆਂ ਉਦਾਹਰਨਾਂ ਹਨ?",
+   "options": [
+    "ਖਾਰੀ ਧਾਤਾਂ",
+    "ਉਪਧਾਤਾਂ",
+    "ਐਕਟੀਨਾਇਡ",
+    "ਪਰਿਵਰਤਨੀ ਤੱਤ"
+   ],
+   "explanation": "ਇਹ d-ਬਲਾਕ ਵਿੱਚ ਸਮੂਹ 2 ਅਤੇ 13 ਦੇ ਵਿਚਕਾਰ ਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-013-REV-041": {
+  "en": {
+   "stem": "Whose X-ray work showed that atomic number is the correct basis of the periodic table?",
+   "options": [
+    "Henry Moseley",
+    "Dmitri Mendeleev",
+    "John Newlands",
+    "Niels Bohr"
+   ],
+   "explanation": "He published this work in 1913."
+  },
+  "hi": {
+   "stem": "किसके एक्स-किरण कार्य से सिद्ध हुआ कि आवर्त सारणी का सही आधार परमाणु क्रमांक है?",
+   "options": [
+    "हेनरी मोज़ले",
+    "दिमित्री मेंडेलीव",
+    "जॉन न्यूलैंड्स",
+    "नील्स बोर"
+   ],
+   "explanation": "उन्होंने यह कार्य 1913 में प्रकाशित किया।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਦੇ ਐਕਸ-ਕਿਰਨ ਕੰਮ ਤੋਂ ਸਾਬਤ ਹੋਇਆ ਕਿ ਆਵਰਤੀ ਸਾਰਣੀ ਦਾ ਸਹੀ ਅਧਾਰ ਪਰਮਾਣੂ ਅੰਕ ਹੈ?",
+   "options": [
+    "ਹੈਨਰੀ ਮੋਜ਼ਲੇ",
+    "ਦਮਿੱਤਰੀ ਮੈਂਡਲੀਵ",
+    "ਜੌਨ ਨਿਊਲੈਂਡਜ਼",
+    "ਨੀਲਸ ਬੋਹਰ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਇਹ ਕੰਮ 1913 ਵਿੱਚ ਛਾਪਿਆ।"
+  }
+ },
+ "SCI-CP-013-REV-051": {
+  "en": {
+   "stem": "Which element has the highest electron affinity?",
+   "options": [
+    "Fluorine",
+    "Oxygen",
+    "Chlorine",
+    "Iodine"
+   ],
+   "explanation": "Fluorine is the most electronegative, but its very small size lowers its electron affinity."
+  },
+  "hi": {
+   "stem": "किस तत्व की इलेक्ट्रॉन बंधुता सबसे अधिक है?",
+   "options": [
+    "फ्लोरीन",
+    "ऑक्सीजन",
+    "क्लोरीन",
+    "आयोडीन"
+   ],
+   "explanation": "फ्लोरीन सबसे अधिक विद्युतऋणात्मक है, पर बहुत छोटे आकार के कारण उसकी इलेक्ट्रॉन बंधुता कम है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਤੱਤ ਦੀ ਇਲੈਕਟ੍ਰਾਨ ਖਿੱਚ (ਐਫ਼ੀਨਿਟੀ) ਸਭ ਤੋਂ ਵੱਧ ਹੈ?",
+   "options": [
+    "ਫਲੋਰੀਨ",
+    "ਆਕਸੀਜਨ",
+    "ਕਲੋਰੀਨ",
+    "ਆਇਓਡੀਨ"
+   ],
+   "explanation": "ਫਲੋਰੀਨ ਸਭ ਤੋਂ ਵੱਧ ਇਲੈਕਟ੍ਰੋਨੈਗੇਟਿਵ ਹੈ, ਪਰ ਬਹੁਤ ਛੋਟੇ ਆਕਾਰ ਕਰਕੇ ਉਸ ਦੀ ਇਲੈਕਟ੍ਰਾਨ ਖਿੱਚ ਘੱਟ ਹੈ।"
+  }
+ },
+ "SCI-CP-013-REV-054": {
+  "en": {
+   "stem": "Which noble gas is radioactive?",
+   "options": [
+    "Argon",
+    "Radon",
+    "Neon",
+    "Krypton"
+   ],
+   "explanation": "Radon forms from the decay of radium. Argon is the most abundant noble gas in air."
+  },
+  "hi": {
+   "stem": "कौन-सी उत्कृष्ट गैस रेडियोधर्मी है?",
+   "options": [
+    "आर्गन",
+    "रेडॉन",
+    "नियॉन",
+    "क्रिप्टॉन"
+   ],
+   "explanation": "रेडॉन रेडियम के क्षय से बनती है। वायु में सबसे अधिक उत्कृष्ट गैस आर्गन है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀ ਨੋਬਲ ਗੈਸ ਰੇਡੀਓਧਰਮੀ ਹੈ?",
+   "options": [
+    "ਆਰਗਨ",
+    "ਰੇਡਾਨ",
+    "ਨੀਓਨ",
+    "ਕ੍ਰਿਪਟਾਨ"
+   ],
+   "explanation": "ਰੇਡਾਨ ਰੇਡੀਅਮ ਦੇ ਵਿਘਟਨ ਤੋਂ ਬਣਦੀ ਹੈ। ਹਵਾ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਨੋਬਲ ਗੈਸ ਆਰਗਨ ਹੈ।"
+  }
+ },
+ "SCI-CP-013-REV-056": {
+  "en": {
+   "stem": "Which is the lightest metal?",
+   "options": [
+    "Aluminium",
+    "Magnesium",
+    "Sodium",
+    "Lithium"
+   ],
+   "explanation": "Lithium floats on oil and is used in rechargeable batteries."
+  },
+  "hi": {
+   "stem": "सबसे हल्की धातु कौन-सी है?",
+   "options": [
+    "एल्युमिनियम",
+    "मैग्नीशियम",
+    "सोडियम",
+    "लिथियम"
+   ],
+   "explanation": "लिथियम तेल पर तैरता है और रिचार्जेबल बैटरियों में प्रयुक्त होता है।"
+  },
+  "pa": {
+   "stem": "ਸਭ ਤੋਂ ਹਲਕੀ ਧਾਤ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਐਲੂਮੀਨੀਅਮ",
+    "ਮੈਗਨੀਸ਼ੀਅਮ",
+    "ਸੋਡੀਅਮ",
+    "ਲਿਥੀਅਮ"
+   ],
+   "explanation": "ਲਿਥੀਅਮ ਤੇਲ ਉੱਤੇ ਤੈਰਦਾ ਹੈ ਅਤੇ ਮੁੜ ਚਾਰਜ ਹੋਣ ਵਾਲੀਆਂ ਬੈਟਰੀਆਂ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-013-REV-059": {
+  "en": {
+   "stem": "Mendeleev's eka-aluminium was later discovered and named",
+   "options": [
+    "germanium",
+    "scandium",
+    "gallium",
+    "indium"
+   ],
+   "explanation": "Eka-silicon was germanium and eka-boron was scandium."
+  },
+  "hi": {
+   "stem": "मेंडेलीव का एका-एल्युमिनियम बाद में किस नाम से खोजा गया?",
+   "options": [
+    "जर्मेनियम",
+    "स्कैंडियम",
+    "गैलियम",
+    "इंडियम"
+   ],
+   "explanation": "एका-सिलिकॉन जर्मेनियम और एका-बोरॉन स्कैंडियम था।"
+  },
+  "pa": {
+   "stem": "ਮੈਂਡਲੀਵ ਦਾ ਏਕਾ-ਐਲੂਮੀਨੀਅਮ ਬਾਅਦ ਵਿੱਚ ਕਿਸ ਨਾਂ ਨਾਲ ਖੋਜਿਆ ਗਿਆ?",
+   "options": [
+    "ਜਰਮੇਨੀਅਮ",
+    "ਸਕੈਂਡੀਅਮ",
+    "ਗੈਲੀਅਮ",
+    "ਇੰਡੀਅਮ"
+   ],
+   "explanation": "ਏਕਾ-ਸਿਲਿਕਾਨ ਜਰਮੇਨੀਅਮ ਅਤੇ ਏਕਾ-ਬੋਰਾਨ ਸਕੈਂਡੀਅਮ ਸੀ।"
+  }
+ },
+ "SCI-CP-013-REV-060": {
+  "en": {
+   "stem": "Which element has the highest first ionisation energy?",
+   "options": [
+    "Hydrogen",
+    "Fluorine",
+    "Caesium",
+    "Helium"
+   ],
+   "explanation": "Its two electrons are held very close to the nucleus."
+  },
+  "hi": {
+   "stem": "किस तत्व की प्रथम आयनन ऊर्जा सबसे अधिक है?",
+   "options": [
+    "हाइड्रोजन",
+    "फ्लोरीन",
+    "सीज़ियम",
+    "हीलियम"
+   ],
+   "explanation": "इसके दोनों इलेक्ट्रॉन नाभिक के बहुत पास दृढ़ता से बँधे होते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਤੱਤ ਦੀ ਪਹਿਲੀ ਆਇਨੀਕਰਨ ਊਰਜਾ ਸਭ ਤੋਂ ਵੱਧ ਹੈ?",
+   "options": [
+    "ਹਾਈਡ੍ਰੋਜਨ",
+    "ਫਲੋਰੀਨ",
+    "ਸੀਜ਼ੀਅਮ",
+    "ਹੀਲੀਅਮ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਦੋਵੇਂ ਇਲੈਕਟ੍ਰਾਨ ਨਾਭਿਕ ਦੇ ਬਹੁਤ ਨੇੜੇ ਮਜ਼ਬੂਤੀ ਨਾਲ ਬੱਝੇ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-014-REV-004": {
+  "en": {
+   "stem": "The burning of a candle is an example of",
+   "options": [
+    "only a physical change",
+    "only a chemical change",
+    "no change",
+    "both physical and chemical change"
+   ],
+   "explanation": "The wax melts (physical) and its vapour burns (chemical)."
+  },
+  "hi": {
+   "stem": "मोमबत्ती का जलना किसका उदाहरण है?",
+   "options": [
+    "केवल भौतिक परिवर्तन",
+    "केवल रासायनिक परिवर्तन",
+    "कोई परिवर्तन नहीं",
+    "भौतिक और रासायनिक दोनों परिवर्तन"
+   ],
+   "explanation": "मोम पिघलता है (भौतिक) और उसकी वाष्प जलती है (रासायनिक)।"
+  },
+  "pa": {
+   "stem": "ਮੋਮਬੱਤੀ ਦਾ ਬਲਣਾ ਕਿਸ ਦੀ ਉਦਾਹਰਨ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ ਭੌਤਿਕ ਤਬਦੀਲੀ",
+    "ਸਿਰਫ਼ ਰਸਾਇਣਕ ਤਬਦੀਲੀ",
+    "ਕੋਈ ਤਬਦੀਲੀ ਨਹੀਂ",
+    "ਭੌਤਿਕ ਅਤੇ ਰਸਾਇਣਕ ਦੋਵੇਂ ਤਬਦੀਲੀਆਂ"
+   ],
+   "explanation": "ਮੋਮ ਪਿਘਲਦੀ ਹੈ (ਭੌਤਿਕ) ਅਤੇ ਉਸ ਦੀ ਭਾਫ਼ ਬਲਦੀ ਹੈ (ਰਸਾਇਣਕ)।"
+  }
+ },
+ "SCI-CP-014-REV-005": {
+  "en": {
+   "stem": "Which of these is a physical change?",
+   "options": [
+    "Dissolving sugar in water",
+    "Souring of milk",
+    "Burning of paper",
+    "Cooking of rice"
+   ],
+   "explanation": "Sugar can be recovered by evaporating the water."
+  },
+  "hi": {
+   "stem": "इनमें से भौतिक परिवर्तन कौन-सा है?",
+   "options": [
+    "जल में चीनी घोलना",
+    "दूध का खट्टा होना",
+    "कागज का जलना",
+    "चावल का पकना"
+   ],
+   "explanation": "जल को वाष्पित करके चीनी वापस पाई जा सकती है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਭੌਤਿਕ ਤਬਦੀਲੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਪਾਣੀ ਵਿੱਚ ਖੰਡ ਘੋਲਣਾ",
+    "ਦੁੱਧ ਦਾ ਖੱਟਾ ਹੋਣਾ",
+    "ਕਾਗਜ਼ ਦਾ ਸੜਨਾ",
+    "ਚੌਲਾਂ ਦਾ ਰਿੱਝਣਾ"
+   ],
+   "explanation": "ਪਾਣੀ ਉਡਾ ਕੇ ਖੰਡ ਵਾਪਸ ਮਿਲ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-014-REV-009": {
+  "en": {
+   "stem": "A substance that speeds up a reaction without being used up is called a",
+   "options": [
+    "catalyst",
+    "solvent",
+    "reactant",
+    "product"
+   ],
+   "explanation": "Enzymes are natural catalysts in living bodies."
+  },
+  "hi": {
+   "stem": "जो पदार्थ स्वयं खर्च हुए बिना अभिक्रिया की गति बढ़ाता है, उसे क्या कहते हैं?",
+   "options": [
+    "उत्प्रेरक",
+    "विलायक",
+    "अभिकारक",
+    "उत्पाद"
+   ],
+   "explanation": "एंजाइम जीवों में प्राकृतिक उत्प्रेरक हैं।"
+  },
+  "pa": {
+   "stem": "ਜੋ ਪਦਾਰਥ ਆਪ ਖਪਤ ਹੋਏ ਬਿਨਾਂ ਕਿਰਿਆ ਦੀ ਗਤੀ ਵਧਾਉਂਦਾ ਹੈ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਉਤਪ੍ਰੇਰਕ",
+    "ਘੋਲਕ",
+    "ਅਭਿਕਾਰਕ",
+    "ਉਤਪਾਦ"
+   ],
+   "explanation": "ਐਂਜ਼ਾਈਮ ਜੀਵਾਂ ਵਿੱਚ ਕੁਦਰਤੀ ਉਤਪ੍ਰੇਰਕ ਹਨ।"
+  }
+ },
+ "SCI-CP-014-REV-012": {
+  "en": {
+   "stem": "The black coating formed on silver articles kept in air is",
+   "options": [
+    "silver oxide",
+    "silver chloride",
+    "silver nitrate",
+    "silver sulphide"
+   ],
+   "explanation": "Silver reacts with sulphur compounds such as hydrogen sulphide in the air."
+  },
+  "hi": {
+   "stem": "वायु में रखी चाँदी की वस्तुओं पर बनने वाली काली परत क्या है?",
+   "options": [
+    "सिल्वर ऑक्साइड",
+    "सिल्वर क्लोराइड",
+    "सिल्वर नाइट्रेट",
+    "सिल्वर सल्फाइड"
+   ],
+   "explanation": "चाँदी वायु में मौजूद हाइड्रोजन सल्फाइड जैसे गंधक यौगिकों से अभिक्रिया करती है।"
+  },
+  "pa": {
+   "stem": "ਹਵਾ ਵਿੱਚ ਰੱਖੀਆਂ ਚਾਂਦੀ ਦੀਆਂ ਚੀਜ਼ਾਂ ਉੱਤੇ ਬਣਨ ਵਾਲੀ ਕਾਲੀ ਪਰਤ ਕੀ ਹੈ?",
+   "options": [
+    "ਸਿਲਵਰ ਆਕਸਾਈਡ",
+    "ਸਿਲਵਰ ਕਲੋਰਾਈਡ",
+    "ਸਿਲਵਰ ਨਾਈਟ੍ਰੇਟ",
+    "ਸਿਲਵਰ ਸਲਫਾਈਡ"
+   ],
+   "explanation": "ਚਾਂਦੀ ਹਵਾ ਵਿਚਲੇ ਹਾਈਡ੍ਰੋਜਨ ਸਲਫਾਈਡ ਵਰਗੇ ਗੰਧਕ ਯੋਗਿਕਾਂ ਨਾਲ ਕਿਰਿਆ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-014-REV-028": {
+  "en": {
+   "stem": "In the electrolysis of water, what is the ratio of hydrogen to oxygen by volume?",
+   "options": [
+    "1 : 2",
+    "1 : 1",
+    "8 : 1",
+    "2 : 1"
+   ],
+   "explanation": "By mass, the ratio is 1 : 8."
+  },
+  "hi": {
+   "stem": "जल के विद्युत अपघटन में हाइड्रोजन और ऑक्सीजन का आयतन अनुपात कितना होता है?",
+   "options": [
+    "1 : 2",
+    "1 : 1",
+    "8 : 1",
+    "2 : 1"
+   ],
+   "explanation": "द्रव्यमान के अनुसार यह अनुपात 1 : 8 है।"
+  },
+  "pa": {
+   "stem": "ਪਾਣੀ ਦੇ ਬਿਜਲਈ ਵਿਘਟਨ ਵਿੱਚ ਹਾਈਡ੍ਰੋਜਨ ਅਤੇ ਆਕਸੀਜਨ ਦਾ ਆਇਤਨ ਅਨੁਪਾਤ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "1 : 2",
+    "1 : 1",
+    "8 : 1",
+    "2 : 1"
+   ],
+   "explanation": "ਪੁੰਜ ਅਨੁਸਾਰ ਇਹ ਅਨੁਪਾਤ 1 : 8 ਹੈ।"
+  }
+ },
+ "SCI-CP-014-REV-030": {
+  "en": {
+   "stem": "Which of these is an endothermic process?",
+   "options": [
+    "Respiration",
+    "Photosynthesis",
+    "Burning of coal",
+    "Neutralisation"
+   ],
+   "explanation": "Plants absorb light energy to make food."
+  },
+  "hi": {
+   "stem": "इनमें से ऊष्माशोषी प्रक्रिया कौन-सी है?",
+   "options": [
+    "श्वसन",
+    "प्रकाश संश्लेषण",
+    "कोयले का जलना",
+    "उदासीनीकरण"
+   ],
+   "explanation": "पौधे भोजन बनाने के लिए प्रकाश ऊर्जा अवशोषित करते हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਤਾਪ-ਸੋਖੀ ਪ੍ਰਕਿਰਿਆ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਸਾਹ ਕਿਰਿਆ",
+    "ਪ੍ਰਕਾਸ਼ ਸੰਸ਼ਲੇਸ਼ਣ",
+    "ਕੋਲੇ ਦਾ ਬਲਣਾ",
+    "ਉਦਾਸੀਨੀਕਰਨ"
+   ],
+   "explanation": "ਪੌਦੇ ਭੋਜਨ ਬਣਾਉਣ ਲਈ ਪ੍ਰਕਾਸ਼ ਊਰਜਾ ਸੋਖਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-014-REV-034": {
+  "en": {
+   "stem": "What is the colour of the precipitate formed when lead nitrate reacts with potassium iodide?",
+   "options": [
+    "White",
+    "Yellow",
+    "Blue",
+    "Green"
+   ],
+   "explanation": "The yellow solid is lead iodide, PbI₂."
+  },
+  "hi": {
+   "stem": "लेड नाइट्रेट और पोटैशियम आयोडाइड की अभिक्रिया में बने अवक्षेप का रंग कैसा होता है?",
+   "options": [
+    "सफेद",
+    "पीला",
+    "नीला",
+    "हरा"
+   ],
+   "explanation": "पीला ठोस लेड आयोडाइड, PbI₂, है।"
+  },
+  "pa": {
+   "stem": "ਲੈੱਡ ਨਾਈਟ੍ਰੇਟ ਅਤੇ ਪੋਟਾਸ਼ੀਅਮ ਆਇਓਡਾਈਡ ਦੀ ਕਿਰਿਆ ਵਿੱਚ ਬਣੇ ਅਵਖੇਪ ਦਾ ਰੰਗ ਕਿਹੜਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਚਿੱਟਾ",
+    "ਪੀਲਾ",
+    "ਨੀਲਾ",
+    "ਹਰਾ"
+   ],
+   "explanation": "ਪੀਲਾ ਠੋਸ ਲੈੱਡ ਆਇਓਡਾਈਡ, PbI₂, ਹੈ।"
+  }
+ },
+ "SCI-CP-014-REV-035": {
+  "en": {
+   "stem": "Which metal is used as the catalyst in the Haber process?",
+   "options": [
+    "Nickel",
+    "Platinum",
+    "Iron",
+    "Copper"
+   ],
+   "explanation": "Nickel is used in making vegetable ghee and platinum in making nitric acid."
+  },
+  "hi": {
+   "stem": "हैबर प्रक्रम में उत्प्रेरक के रूप में कौन-सी धातु प्रयुक्त होती है?",
+   "options": [
+    "निकल",
+    "प्लैटिनम",
+    "लोहा",
+    "ताँबा"
+   ],
+   "explanation": "निकल वनस्पति घी बनाने में और प्लैटिनम नाइट्रिक अम्ल बनाने में प्रयुक्त होता है।"
+  },
+  "pa": {
+   "stem": "ਹੈਬਰ ਵਿਧੀ ਵਿੱਚ ਉਤਪ੍ਰੇਰਕ ਵਜੋਂ ਕਿਹੜੀ ਧਾਤ ਵਰਤੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਨਿਕਲ",
+    "ਪਲੈਟੀਨਮ",
+    "ਲੋਹਾ",
+    "ਤਾਂਬਾ"
+   ],
+   "explanation": "ਨਿਕਲ ਬਨਸਪਤੀ ਘਿਓ ਬਣਾਉਣ ਵਿੱਚ ਅਤੇ ਪਲੈਟੀਨਮ ਨਾਈਟ੍ਰਿਕ ਤੇਜ਼ਾਬ ਬਣਾਉਣ ਵਿੱਚ ਵਰਤੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-014-REV-036": {
+  "en": {
+   "stem": "In terms of electrons, oxidation means",
+   "options": [
+    "gain of electrons",
+    "sharing of electrons",
+    "gain of neutrons",
+    "loss of electrons"
+   ],
+   "explanation": "Reduction is the gain of electrons."
+  },
+  "hi": {
+   "stem": "इलेक्ट्रॉनों के आधार पर ऑक्सीकरण का अर्थ क्या है?",
+   "options": [
+    "इलेक्ट्रॉन ग्रहण करना",
+    "इलेक्ट्रॉन साझा करना",
+    "न्यूट्रॉन ग्रहण करना",
+    "इलेक्ट्रॉन त्यागना"
+   ],
+   "explanation": "अपचयन इलेक्ट्रॉन ग्रहण करना है।"
+  },
+  "pa": {
+   "stem": "ਇਲੈਕਟ੍ਰਾਨਾਂ ਦੇ ਅਧਾਰ ਉੱਤੇ ਆਕਸੀਕਰਨ ਦਾ ਕੀ ਅਰਥ ਹੈ?",
+   "options": [
+    "ਇਲੈਕਟ੍ਰਾਨ ਲੈਣਾ",
+    "ਇਲੈਕਟ੍ਰਾਨ ਸਾਂਝੇ ਕਰਨਾ",
+    "ਨਿਊਟ੍ਰਾਨ ਲੈਣਾ",
+    "ਇਲੈਕਟ੍ਰਾਨ ਗੁਆਉਣਾ"
+   ],
+   "explanation": "ਲਘੂਕਰਨ ਇਲੈਕਟ੍ਰਾਨ ਲੈਣਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-014-REV-049": {
+  "en": {
+   "stem": "Which catalyst is used in the Contact process for sulphuric acid?",
+   "options": [
+    "Vanadium pentoxide",
+    "Finely divided iron",
+    "Nickel",
+    "Manganese dioxide"
+   ],
+   "explanation": "It helps convert sulphur dioxide into sulphur trioxide."
+  },
+  "hi": {
+   "stem": "सल्फ्यूरिक अम्ल के संपर्क प्रक्रम में कौन-सा उत्प्रेरक प्रयुक्त होता है?",
+   "options": [
+    "वैनेडियम पेंटॉक्साइड",
+    "बारीक पिसा लोहा",
+    "निकल",
+    "मैंगनीज डाइऑक्साइड"
+   ],
+   "explanation": "यह सल्फर डाइऑक्साइड को सल्फर ट्राइऑक्साइड में बदलने में सहायक है।"
+  },
+  "pa": {
+   "stem": "ਸਲਫਿਊਰਿਕ ਤੇਜ਼ਾਬ ਦੀ ਸੰਪਰਕ ਵਿਧੀ ਵਿੱਚ ਕਿਹੜਾ ਉਤਪ੍ਰੇਰਕ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਵੈਨੇਡੀਅਮ ਪੈਂਟਾਕਸਾਈਡ",
+    "ਬਰੀਕ ਪੀਸਿਆ ਲੋਹਾ",
+    "ਨਿਕਲ",
+    "ਮੈਂਗਨੀਜ਼ ਡਾਈਆਕਸਾਈਡ"
+   ],
+   "explanation": "ਇਹ ਸਲਫਰ ਡਾਈਆਕਸਾਈਡ ਨੂੰ ਸਲਫਰ ਟ੍ਰਾਈਆਕਸਾਈਡ ਵਿੱਚ ਬਦਲਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-014-REV-053": {
+  "en": {
+   "stem": "The brown fumes released on heating lead nitrate are of",
+   "options": [
+    "nitrogen dioxide",
+    "nitrous oxide",
+    "oxygen",
+    "ammonia"
+   ],
+   "explanation": "2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂"
+  },
+  "hi": {
+   "stem": "लेड नाइट्रेट को गर्म करने पर निकलने वाला भूरा धुआँ किस गैस का होता है?",
+   "options": [
+    "नाइट्रोजन डाइऑक्साइड",
+    "नाइट्रस ऑक्साइड",
+    "ऑक्सीजन",
+    "अमोनिया"
+   ],
+   "explanation": "2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂"
+  },
+  "pa": {
+   "stem": "ਲੈੱਡ ਨਾਈਟ੍ਰੇਟ ਨੂੰ ਗਰਮ ਕਰਨ ਉੱਤੇ ਨਿਕਲਣ ਵਾਲਾ ਭੂਰਾ ਧੂੰਆਂ ਕਿਸ ਗੈਸ ਦਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਨਾਈਟ੍ਰੋਜਨ ਡਾਈਆਕਸਾਈਡ",
+    "ਨਾਈਟ੍ਰਸ ਆਕਸਾਈਡ",
+    "ਆਕਸੀਜਨ",
+    "ਅਮੋਨੀਆ"
+   ],
+   "explanation": "2Pb(NO₃)₂ → 2PbO + 4NO₂ + O₂"
+  }
+ },
+ "SCI-CP-014-REV-056": {
+  "en": {
+   "stem": "In the Haber process, N₂ + 3H₂ ⇌ 2NH₃, raising the pressure will",
+   "options": [
+    "decrease the yield of ammonia",
+    "have no effect",
+    "stop the reaction",
+    "increase the yield of ammonia"
+   ],
+   "explanation": "By Le Chatelier's principle, the reaction shifts to the side with fewer gas molecules."
+  },
+  "hi": {
+   "stem": "हैबर प्रक्रम, N₂ + 3H₂ ⇌ 2NH₃, में दाब बढ़ाने पर क्या होगा?",
+   "options": [
+    "अमोनिया की मात्रा घटेगी",
+    "कोई प्रभाव नहीं होगा",
+    "अभिक्रिया रुक जाएगी",
+    "अमोनिया की मात्रा बढ़ेगी"
+   ],
+   "explanation": "ले शातेलिए सिद्धांत के अनुसार अभिक्रिया कम गैस अणुओं वाली ओर जाती है।"
+  },
+  "pa": {
+   "stem": "ਹੈਬਰ ਵਿਧੀ, N₂ + 3H₂ ⇌ 2NH₃, ਵਿੱਚ ਦਬਾਅ ਵਧਾਉਣ ਉੱਤੇ ਕੀ ਹੋਵੇਗਾ?",
+   "options": [
+    "ਅਮੋਨੀਆ ਘੱਟ ਬਣੇਗੀ",
+    "ਕੋਈ ਅਸਰ ਨਹੀਂ ਹੋਵੇਗਾ",
+    "ਕਿਰਿਆ ਰੁਕ ਜਾਵੇਗੀ",
+    "ਅਮੋਨੀਆ ਵੱਧ ਬਣੇਗੀ"
+   ],
+   "explanation": "ਲੇ ਸ਼ਾਤੇਲੀਏ ਦੇ ਸਿਧਾਂਤ ਅਨੁਸਾਰ ਕਿਰਿਆ ਘੱਟ ਗੈਸ ਅਣੂਆਂ ਵਾਲੇ ਪਾਸੇ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-014-REV-057": {
+  "en": {
+   "stem": "The shine on a whitewashed wall after two or three days is due to the formation of",
+   "options": [
+    "calcium carbonate",
+    "calcium oxide",
+    "calcium hydroxide",
+    "calcium sulphate"
+   ],
+   "explanation": "Slaked lime on the wall reacts with carbon dioxide in the air."
+  },
+  "hi": {
+   "stem": "सफेदी के दो-तीन दिन बाद दीवार पर चमक किसके बनने से आती है?",
+   "options": [
+    "कैल्शियम कार्बोनेट",
+    "कैल्शियम ऑक्साइड",
+    "कैल्शियम हाइड्रॉक्साइड",
+    "कैल्शियम सल्फेट"
+   ],
+   "explanation": "दीवार पर लगा बुझा चूना वायु की कार्बन डाइऑक्साइड से अभिक्रिया करता है।"
+  },
+  "pa": {
+   "stem": "ਕਲੀ ਕਰਨ ਤੋਂ ਦੋ-ਤਿੰਨ ਦਿਨ ਬਾਅਦ ਕੰਧ ਉੱਤੇ ਚਮਕ ਕਿਸ ਦੇ ਬਣਨ ਨਾਲ ਆਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਕੈਲਸ਼ੀਅਮ ਕਾਰਬੋਨੇਟ",
+    "ਕੈਲਸ਼ੀਅਮ ਆਕਸਾਈਡ",
+    "ਕੈਲਸ਼ੀਅਮ ਹਾਈਡ੍ਰਾਕਸਾਈਡ",
+    "ਕੈਲਸ਼ੀਅਮ ਸਲਫੇਟ"
+   ],
+   "explanation": "ਕੰਧ ਉੱਤੇ ਲੱਗਿਆ ਬੁਝਿਆ ਚੂਨਾ ਹਵਾ ਦੀ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਨਾਲ ਕਿਰਿਆ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-015-REV-005": {
+  "en": {
+   "stem": "Which acid is present in spinach and tomatoes?",
+   "options": [
+    "Oxalic acid",
+    "Lactic acid",
+    "Formic acid",
+    "Hydrochloric acid"
+   ],
+   "explanation": "Curd contains lactic acid and tamarind contains tartaric acid."
+  },
+  "hi": {
+   "stem": "पालक और टमाटर में कौन-सा अम्ल होता है?",
+   "options": [
+    "ऑक्सैलिक अम्ल",
+    "लैक्टिक अम्ल",
+    "फॉर्मिक अम्ल",
+    "हाइड्रोक्लोरिक अम्ल"
+   ],
+   "explanation": "दही में लैक्टिक अम्ल और इमली में टार्टरिक अम्ल होता है।"
+  },
+  "pa": {
+   "stem": "ਪਾਲਕ ਅਤੇ ਟਮਾਟਰ ਵਿੱਚ ਕਿਹੜਾ ਤੇਜ਼ਾਬ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਔਗਜ਼ੈਲਿਕ ਤੇਜ਼ਾਬ",
+    "ਲੈਕਟਿਕ ਤੇਜ਼ਾਬ",
+    "ਫਾਰਮਿਕ ਤੇਜ਼ਾਬ",
+    "ਹਾਈਡ੍ਰੋਕਲੋਰਿਕ ਤੇਜ਼ਾਬ"
+   ],
+   "explanation": "ਦਹੀਂ ਵਿੱਚ ਲੈਕਟਿਕ ਤੇਜ਼ਾਬ ਅਤੇ ਇਮਲੀ ਵਿੱਚ ਟਾਰਟਰਿਕ ਤੇਜ਼ਾਬ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-015-REV-013": {
+  "en": {
+   "stem": "Which acid is found in tamarind and grapes?",
+   "options": [
+    "Tartaric acid",
+    "Citric acid",
+    "Oxalic acid",
+    "Acetic acid"
+   ],
+   "explanation": "It is also used in baking powder."
+  },
+  "hi": {
+   "stem": "इमली और अंगूर में कौन-सा अम्ल पाया जाता है?",
+   "options": [
+    "टार्टरिक अम्ल",
+    "सिट्रिक अम्ल",
+    "ऑक्सैलिक अम्ल",
+    "एसिटिक अम्ल"
+   ],
+   "explanation": "इसका उपयोग बेकिंग पाउडर में भी होता है।"
+  },
+  "pa": {
+   "stem": "ਇਮਲੀ ਅਤੇ ਅੰਗੂਰ ਵਿੱਚ ਕਿਹੜਾ ਤੇਜ਼ਾਬ ਮਿਲਦਾ ਹੈ?",
+   "options": [
+    "ਟਾਰਟਰਿਕ ਤੇਜ਼ਾਬ",
+    "ਸਿਟਰਿਕ ਤੇਜ਼ਾਬ",
+    "ਔਗਜ਼ੈਲਿਕ ਤੇਜ਼ਾਬ",
+    "ਐਸੀਟਿਕ ਤੇਜ਼ਾਬ"
+   ],
+   "explanation": "ਇਹ ਬੇਕਿੰਗ ਪਾਊਡਰ ਵਿੱਚ ਵੀ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-015-REV-014": {
+  "en": {
+   "stem": "Litmus, a natural indicator, is obtained from",
+   "options": [
+    "mosses",
+    "lichens",
+    "ferns",
+    "seaweeds"
+   ],
+   "explanation": "Turmeric and red cabbage are other natural indicators."
+  },
+  "hi": {
+   "stem": "प्राकृतिक सूचक लिटमस किससे प्राप्त होता है?",
+   "options": [
+    "मॉस",
+    "लाइकेन",
+    "फर्न",
+    "समुद्री शैवाल"
+   ],
+   "explanation": "हल्दी और लाल पत्तागोभी अन्य प्राकृतिक सूचक हैं।"
+  },
+  "pa": {
+   "stem": "ਕੁਦਰਤੀ ਸੂਚਕ ਲਿਟਮਸ ਕਿਸ ਤੋਂ ਮਿਲਦਾ ਹੈ?",
+   "options": [
+    "ਮੌਸ",
+    "ਲਾਈਕੇਨ",
+    "ਫਰਨ",
+    "ਸਮੁੰਦਰੀ ਕਾਈ"
+   ],
+   "explanation": "ਹਲਦੀ ਅਤੇ ਲਾਲ ਬੰਦਗੋਭੀ ਹੋਰ ਕੁਦਰਤੀ ਸੂਚਕ ਹਨ।"
+  }
+ },
+ "SCI-CP-015-REV-021": {
+  "en": {
+   "stem": "Which acid is present in the sting of an ant?",
+   "options": [
+    "Formic acid",
+    "Citric acid",
+    "Lactic acid",
+    "Malic acid"
+   ],
+   "explanation": "It is also called methanoic acid, HCOOH."
+  },
+  "hi": {
+   "stem": "चींटी के डंक में कौन-सा अम्ल होता है?",
+   "options": [
+    "फॉर्मिक अम्ल",
+    "सिट्रिक अम्ल",
+    "लैक्टिक अम्ल",
+    "मैलिक अम्ल"
+   ],
+   "explanation": "इसे मेथेनोइक अम्ल, HCOOH, भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਕੀੜੀ ਦੇ ਡੰਗ ਵਿੱਚ ਕਿਹੜਾ ਤੇਜ਼ਾਬ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਫਾਰਮਿਕ ਤੇਜ਼ਾਬ",
+    "ਸਿਟਰਿਕ ਤੇਜ਼ਾਬ",
+    "ਲੈਕਟਿਕ ਤੇਜ਼ਾਬ",
+    "ਮੈਲਿਕ ਤੇਜ਼ਾਬ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਮੀਥੇਨੋਇਕ ਤੇਜ਼ਾਬ, HCOOH, ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-015-REV-023": {
+  "en": {
+   "stem": "Aqua regia, which dissolves gold, is a mixture of concentrated HCl and HNO₃ in the ratio",
+   "options": [
+    "1 : 3",
+    "1 : 1",
+    "3 : 1",
+    "2 : 1"
+   ],
+   "explanation": "It also dissolves platinum. The name means royal water."
+  },
+  "hi": {
+   "stem": "सोने को घोलने वाले अम्लराज (एक्वा रेजिया) में सांद्र HCl और HNO₃ का अनुपात कितना होता है?",
+   "options": [
+    "1 : 3",
+    "1 : 1",
+    "3 : 1",
+    "2 : 1"
+   ],
+   "explanation": "यह प्लैटिनम को भी घोलता है। इसके नाम का अर्थ है शाही जल।"
+  },
+  "pa": {
+   "stem": "ਸੋਨੇ ਨੂੰ ਘੋਲਣ ਵਾਲੇ ਐਕੁਆ ਰੀਜੀਆ ਵਿੱਚ ਸੰਘਣੇ HCl ਅਤੇ HNO₃ ਦਾ ਅਨੁਪਾਤ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "1 : 3",
+    "1 : 1",
+    "3 : 1",
+    "2 : 1"
+   ],
+   "explanation": "ਇਹ ਪਲੈਟੀਨਮ ਨੂੰ ਵੀ ਘੋਲਦਾ ਹੈ। ਇਸ ਦੇ ਨਾਂ ਦਾ ਅਰਥ ਹੈ ਸ਼ਾਹੀ ਪਾਣੀ।"
+  }
+ },
+ "SCI-CP-015-REV-030": {
+  "en": {
+   "stem": "Tooth decay starts when the pH of the mouth falls below",
+   "options": [
+    "7.0",
+    "5.5",
+    "8.5",
+    "9.0"
+   ],
+   "explanation": "Acid made by mouth bacteria then attacks the enamel, the hardest substance in the body."
+  },
+  "hi": {
+   "stem": "मुँह का pH कितने से कम होने पर दंत क्षय शुरू होता है?",
+   "options": [
+    "7.0",
+    "5.5",
+    "8.5",
+    "9.0"
+   ],
+   "explanation": "तब मुँह के जीवाणुओं से बना अम्ल शरीर के सबसे कठोर पदार्थ इनेमल को नष्ट करता है।"
+  },
+  "pa": {
+   "stem": "ਮੂੰਹ ਦਾ pH ਕਿੰਨੇ ਤੋਂ ਘਟਣ ਉੱਤੇ ਦੰਦ ਖ਼ਰਾਬ ਹੋਣੇ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "7.0",
+    "5.5",
+    "8.5",
+    "9.0"
+   ],
+   "explanation": "ਉਦੋਂ ਮੂੰਹ ਦੇ ਜੀਵਾਣੂਆਂ ਦਾ ਬਣਾਇਆ ਤੇਜ਼ਾਬ ਸਰੀਰ ਦੇ ਸਭ ਤੋਂ ਸਖ਼ਤ ਪਦਾਰਥ ਇਨੈਮਲ ਨੂੰ ਖੋਰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-015-REV-035": {
+  "en": {
+   "stem": "What is the chemical formula of plaster of Paris?",
+   "options": [
+    "CaSO₄·2H₂O",
+    "CaCO₃",
+    "CaSO₄·½H₂O",
+    "Ca(OH)₂"
+   ],
+   "explanation": "It is calcium sulphate hemihydrate."
+  },
+  "hi": {
+   "stem": "प्लास्टर ऑफ पेरिस का रासायनिक सूत्र क्या है?",
+   "options": [
+    "CaSO₄·2H₂O",
+    "CaCO₃",
+    "CaSO₄·½H₂O",
+    "Ca(OH)₂"
+   ],
+   "explanation": "यह कैल्शियम सल्फेट हेमीहाइड्रेट है।"
+  },
+  "pa": {
+   "stem": "ਪਲਾਸਟਰ ਆਫ਼ ਪੈਰਿਸ ਦਾ ਰਸਾਇਣਕ ਸੂਤਰ ਕੀ ਹੈ?",
+   "options": [
+    "CaSO₄·2H₂O",
+    "CaCO₃",
+    "CaSO₄·½H₂O",
+    "Ca(OH)₂"
+   ],
+   "explanation": "ਇਹ ਕੈਲਸ਼ੀਅਮ ਸਲਫੇਟ ਹੈਮੀਹਾਈਡ੍ਰੇਟ ਹੈ।"
+  }
+ },
+ "SCI-CP-015-REV-036": {
+  "en": {
+   "stem": "Baking powder is a mixture of baking soda and",
+   "options": [
+    "washing soda",
+    "common salt",
+    "slaked lime",
+    "a mild edible acid"
+   ],
+   "explanation": "Tartaric acid is common. It neutralises sodium carbonate, which would make the cake bitter."
+  },
+  "hi": {
+   "stem": "बेकिंग पाउडर बेकिंग सोडा और किसका मिश्रण है?",
+   "options": [
+    "धावन सोडा",
+    "साधारण नमक",
+    "बुझा चूना",
+    "मंद खाद्य अम्ल"
+   ],
+   "explanation": "प्रायः टार्टरिक अम्ल होता है। यह केक को कड़वा बनाने वाले सोडियम कार्बोनेट को उदासीन करता है।"
+  },
+  "pa": {
+   "stem": "ਬੇਕਿੰਗ ਪਾਊਡਰ ਬੇਕਿੰਗ ਸੋਡੇ ਅਤੇ ਕਿਸ ਦਾ ਮਿਸ਼ਰਣ ਹੈ?",
+   "options": [
+    "ਧੋਣ ਵਾਲਾ ਸੋਡਾ",
+    "ਆਮ ਲੂਣ",
+    "ਬੁਝਿਆ ਚੂਨਾ",
+    "ਹਲਕਾ ਖਾਣਯੋਗ ਤੇਜ਼ਾਬ"
+   ],
+   "explanation": "ਆਮ ਤੌਰ ਉੱਤੇ ਟਾਰਟਰਿਕ ਤੇਜ਼ਾਬ ਹੁੰਦਾ ਹੈ। ਇਹ ਕੇਕ ਨੂੰ ਕੌੜਾ ਕਰਨ ਵਾਲੇ ਸੋਡੀਅਮ ਕਾਰਬੋਨੇਟ ਨੂੰ ਉਦਾਸੀਨ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-015-REV-049": {
+  "en": {
+   "stem": "What is the normal pH of human blood?",
+   "options": [
+    "About 7.4",
+    "About 6.4",
+    "About 8.4",
+    "About 5.4"
+   ],
+   "explanation": "Blood is slightly alkaline, with a normal range of 7.35 to 7.45."
+  },
+  "hi": {
+   "stem": "मानव रक्त का सामान्य pH कितना होता है?",
+   "options": [
+    "लगभग 7.4",
+    "लगभग 6.4",
+    "लगभग 8.4",
+    "लगभग 5.4"
+   ],
+   "explanation": "रक्त हल्का क्षारीय है और इसका सामान्य परास 7.35 से 7.45 है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਖ਼ੂਨ ਦਾ ਆਮ pH ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਲਗਭਗ 7.4",
+    "ਲਗਭਗ 6.4",
+    "ਲਗਭਗ 8.4",
+    "ਲਗਭਗ 5.4"
+   ],
+   "explanation": "ਖ਼ੂਨ ਹਲਕਾ ਖਾਰਾ ਹੈ ਅਤੇ ਇਸ ਦੀ ਆਮ ਸੀਮਾ 7.35 ਤੋਂ 7.45 ਹੈ।"
+  }
+ },
+ "SCI-CP-015-REV-055": {
+  "en": {
+   "stem": "If the pH of a solution falls from 5 to 3, its H⁺ concentration becomes",
+   "options": [
+    "2 times",
+    "10 times",
+    "100 times",
+    "20 times"
+   ],
+   "explanation": "Each fall of one pH unit means ten times more H⁺ ions."
+  },
+  "hi": {
+   "stem": "किसी विलयन का pH 5 से घटकर 3 हो जाए, तो H⁺ की सांद्रता कितने गुना होगी?",
+   "options": [
+    "2 गुना",
+    "10 गुना",
+    "100 गुना",
+    "20 गुना"
+   ],
+   "explanation": "pH में एक इकाई की कमी का अर्थ है दस गुना अधिक H⁺ आयन।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਘੋਲ ਦਾ pH 5 ਤੋਂ ਘਟ ਕੇ 3 ਹੋ ਜਾਵੇ, ਤਾਂ H⁺ ਦੀ ਸੰਘਣਤਾ ਕਿੰਨੇ ਗੁਣਾ ਹੋਵੇਗੀ?",
+   "options": [
+    "2 ਗੁਣਾ",
+    "10 ਗੁਣਾ",
+    "100 ਗੁਣਾ",
+    "20 ਗੁਣਾ"
+   ],
+   "explanation": "pH ਵਿੱਚ ਇੱਕ ਇਕਾਈ ਦੀ ਕਮੀ ਦਾ ਅਰਥ ਹੈ ਦਸ ਗੁਣਾ ਵੱਧ H⁺ ਆਇਨ।"
+  }
+ },
+ "SCI-CP-015-REV-056": {
+  "en": {
+   "stem": "Rain is called acid rain when its pH is below",
+   "options": [
+    "7.0",
+    "6.8",
+    "7.4",
+    "5.6"
+   ],
+   "explanation": "Even clean rain is slightly acidic, because it dissolves carbon dioxide from the air."
+  },
+  "hi": {
+   "stem": "वर्षा जल का pH कितने से कम होने पर उसे अम्लीय वर्षा कहते हैं?",
+   "options": [
+    "7.0",
+    "6.8",
+    "7.4",
+    "5.6"
+   ],
+   "explanation": "स्वच्छ वर्षा जल भी वायु की कार्बन डाइऑक्साइड घुलने से हल्का अम्लीय होता है।"
+  },
+  "pa": {
+   "stem": "ਮੀਂਹ ਦੇ ਪਾਣੀ ਦਾ pH ਕਿੰਨੇ ਤੋਂ ਘੱਟ ਹੋਣ ਉੱਤੇ ਉਸ ਨੂੰ ਤੇਜ਼ਾਬੀ ਮੀਂਹ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "7.0",
+    "6.8",
+    "7.4",
+    "5.6"
+   ],
+   "explanation": "ਸਾਫ਼ ਮੀਂਹ ਦਾ ਪਾਣੀ ਵੀ ਹਵਾ ਦੀ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਘੁਲਣ ਕਰਕੇ ਹਲਕਾ ਤੇਜ਼ਾਬੀ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-015-REV-058": {
+  "en": {
+   "stem": "Which acid is not stored in glass bottles because it attacks glass?",
+   "options": [
+    "Hydrochloric acid",
+    "Hydrofluoric acid",
+    "Sulphuric acid",
+    "Nitric acid"
+   ],
+   "explanation": "It reacts with silica and is used for etching glass."
+  },
+  "hi": {
+   "stem": "कौन-सा अम्ल काँच को खाता है, इसलिए काँच की बोतल में नहीं रखा जाता?",
+   "options": [
+    "हाइड्रोक्लोरिक अम्ल",
+    "हाइड्रोफ्लोरिक अम्ल",
+    "सल्फ्यूरिक अम्ल",
+    "नाइट्रिक अम्ल"
+   ],
+   "explanation": "यह सिलिका से अभिक्रिया करता है और काँच पर नक्काशी में प्रयुक्त होता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਤੇਜ਼ਾਬ ਕੱਚ ਨੂੰ ਖੋਰਦਾ ਹੈ, ਇਸ ਲਈ ਕੱਚ ਦੀ ਬੋਤਲ ਵਿੱਚ ਨਹੀਂ ਰੱਖਿਆ ਜਾਂਦਾ?",
+   "options": [
+    "ਹਾਈਡ੍ਰੋਕਲੋਰਿਕ ਤੇਜ਼ਾਬ",
+    "ਹਾਈਡ੍ਰੋਫਲੋਰਿਕ ਤੇਜ਼ਾਬ",
+    "ਸਲਫਿਊਰਿਕ ਤੇਜ਼ਾਬ",
+    "ਨਾਈਟ੍ਰਿਕ ਤੇਜ਼ਾਬ"
+   ],
+   "explanation": "ਇਹ ਸਿਲਿਕਾ ਨਾਲ ਕਿਰਿਆ ਕਰਦਾ ਹੈ ਅਤੇ ਕੱਚ ਉੱਤੇ ਨੱਕਾਸ਼ੀ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-015-REV-060": {
+  "en": {
+   "stem": "What is the pH of a 0.01 M solution of hydrochloric acid?",
+   "options": [
+    "1",
+    "0.01",
+    "12",
+    "2"
+   ],
+   "explanation": "HCl ionises fully, so [H⁺] = 10⁻² M and pH = 2."
+  },
+  "hi": {
+   "stem": "हाइड्रोक्लोरिक अम्ल के 0.01 M विलयन का pH कितना होगा?",
+   "options": [
+    "1",
+    "0.01",
+    "12",
+    "2"
+   ],
+   "explanation": "HCl पूर्णतः आयनित होता है, इसलिए [H⁺] = 10⁻² M और pH = 2।"
+  },
+  "pa": {
+   "stem": "ਹਾਈਡ੍ਰੋਕਲੋਰਿਕ ਤੇਜ਼ਾਬ ਦੇ 0.01 M ਘੋਲ ਦਾ pH ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+   "options": [
+    "1",
+    "0.01",
+    "12",
+    "2"
+   ],
+   "explanation": "HCl ਪੂਰੀ ਤਰ੍ਹਾਂ ਆਇਨਿਤ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ [H⁺] = 10⁻² M ਅਤੇ pH = 2।"
+  }
+ },
+ "SCI-CP-016-REV-003": {
+  "en": {
+   "stem": "Which metal is the best conductor of electricity?",
+   "options": [
+    "Copper",
+    "Gold",
+    "Silver",
+    "Aluminium"
+   ],
+   "explanation": "Copper comes next and is used in wires because it is cheaper."
+  },
+  "hi": {
+   "stem": "विद्युत का सबसे अच्छा चालक कौन-सी धातु है?",
+   "options": [
+    "ताँबा",
+    "सोना",
+    "चाँदी",
+    "एल्युमिनियम"
+   ],
+   "explanation": "इसके बाद ताँबा आता है, जो सस्ता होने के कारण तारों में प्रयुक्त होता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਜਲੀ ਦੀ ਸਭ ਤੋਂ ਚੰਗੀ ਚਾਲਕ ਧਾਤ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਤਾਂਬਾ",
+    "ਸੋਨਾ",
+    "ਚਾਂਦੀ",
+    "ਐਲੂਮੀਨੀਅਮ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਤਾਂਬਾ ਆਉਂਦਾ ਹੈ, ਜੋ ਸਸਤਾ ਹੋਣ ਕਰਕੇ ਤਾਰਾਂ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-016-REV-006": {
+  "en": {
+   "stem": "Why is sodium metal stored in kerosene?",
+   "options": [
+    "It is a liquid",
+    "It reacts quickly with air and water",
+    "It is poisonous",
+    "It loses its colour"
+   ],
+   "explanation": "It can even catch fire in moist air. Potassium is stored in the same way."
+  },
+  "hi": {
+   "stem": "सोडियम धातु को मिट्टी के तेल में क्यों रखा जाता है?",
+   "options": [
+    "यह द्रव है",
+    "यह वायु और जल से तेजी से अभिक्रिया करता है",
+    "यह विषैला है",
+    "इसका रंग उड़ जाता है"
+   ],
+   "explanation": "नम वायु में यह आग भी पकड़ सकता है। पोटैशियम को भी इसी तरह रखा जाता है।"
+  },
+  "pa": {
+   "stem": "ਸੋਡੀਅਮ ਧਾਤ ਨੂੰ ਮਿੱਟੀ ਦੇ ਤੇਲ ਵਿੱਚ ਕਿਉਂ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਇਹ ਤਰਲ ਹੈ",
+    "ਇਹ ਹਵਾ ਅਤੇ ਪਾਣੀ ਨਾਲ ਤੇਜ਼ੀ ਨਾਲ ਕਿਰਿਆ ਕਰਦੀ ਹੈ",
+    "ਇਹ ਜ਼ਹਿਰੀਲੀ ਹੈ",
+    "ਇਸ ਦਾ ਰੰਗ ਉੱਡ ਜਾਂਦਾ ਹੈ"
+   ],
+   "explanation": "ਸਿੱਲ੍ਹੀ ਹਵਾ ਵਿੱਚ ਇਹ ਅੱਗ ਵੀ ਫੜ ਸਕਦੀ ਹੈ। ਪੋਟਾਸ਼ੀਅਮ ਨੂੰ ਵੀ ਇਸੇ ਤਰ੍ਹਾਂ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-016-REV-015": {
+  "en": {
+   "stem": "Which is the most malleable metal?",
+   "options": [
+    "Iron",
+    "Zinc",
+    "Gold",
+    "Lead"
+   ],
+   "explanation": "One gram of gold can be beaten into a sheet of about one square metre."
+  },
+  "hi": {
+   "stem": "सबसे अधिक आघातवर्ध्य धातु कौन-सी है?",
+   "options": [
+    "लोहा",
+    "जस्ता",
+    "सोना",
+    "सीसा"
+   ],
+   "explanation": "एक ग्राम सोने को पीटकर लगभग एक वर्ग मीटर की चादर बनाई जा सकती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਧਾਤ ਨੂੰ ਕੁੱਟ ਕੇ ਸਭ ਤੋਂ ਪਤਲੀ ਚਾਦਰ ਬਣਾਈ ਜਾ ਸਕਦੀ ਹੈ?",
+   "options": [
+    "ਲੋਹਾ",
+    "ਜ਼ਿੰਕ",
+    "ਸੋਨਾ",
+    "ਸਿੱਕਾ"
+   ],
+   "explanation": "ਇੱਕ ਗ੍ਰਾਮ ਸੋਨੇ ਤੋਂ ਲਗਭਗ ਇੱਕ ਵਰਗ ਮੀਟਰ ਦੀ ਚਾਦਰ ਬਣਾਈ ਜਾ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-016-REV-016": {
+  "en": {
+   "stem": "Which element is stored under water because it catches fire in air?",
+   "options": [
+    "Red phosphorus",
+    "Sulphur",
+    "Iodine",
+    "White phosphorus"
+   ],
+   "explanation": "Red phosphorus is stable in air and is used on matchboxes."
+  },
+  "hi": {
+   "stem": "कौन-सा तत्व वायु में आग पकड़ने के कारण जल में रखा जाता है?",
+   "options": [
+    "लाल फॉस्फोरस",
+    "गंधक",
+    "आयोडीन",
+    "सफेद फॉस्फोरस"
+   ],
+   "explanation": "लाल फॉस्फोरस वायु में स्थिर है और माचिस की डिब्बी पर प्रयुक्त होता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਤੱਤ ਹਵਾ ਵਿੱਚ ਅੱਗ ਫੜਨ ਕਰਕੇ ਪਾਣੀ ਵਿੱਚ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਲਾਲ ਫਾਸਫੋਰਸ",
+    "ਗੰਧਕ",
+    "ਆਇਓਡੀਨ",
+    "ਚਿੱਟਾ ਫਾਸਫੋਰਸ"
+   ],
+   "explanation": "ਲਾਲ ਫਾਸਫੋਰਸ ਹਵਾ ਵਿੱਚ ਸਥਿਰ ਹੈ ਅਤੇ ਮਾਚਿਸ ਦੀ ਡੱਬੀ ਉੱਤੇ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-016-REV-023": {
+  "en": {
+   "stem": "German silver is an alloy of",
+   "options": [
+    "silver, copper and zinc",
+    "silver, tin and lead",
+    "copper, zinc and nickel",
+    "iron, nickel and chromium"
+   ],
+   "explanation": "Despite its name, it contains no silver."
+  },
+  "hi": {
+   "stem": "जर्मन सिल्वर किन धातुओं की मिश्रधातु है?",
+   "options": [
+    "चाँदी, ताँबा और जस्ता",
+    "चाँदी, टिन और सीसा",
+    "ताँबा, जस्ता और निकल",
+    "लोहा, निकल और क्रोमियम"
+   ],
+   "explanation": "नाम के बावजूद इसमें चाँदी नहीं होती।"
+  },
+  "pa": {
+   "stem": "ਜਰਮਨ ਸਿਲਵਰ ਕਿਹੜੀਆਂ ਧਾਤਾਂ ਦੀ ਮਿਸ਼ਰਤ ਧਾਤ ਹੈ?",
+   "options": [
+    "ਚਾਂਦੀ, ਤਾਂਬਾ ਅਤੇ ਜ਼ਿੰਕ",
+    "ਚਾਂਦੀ, ਟੀਨ ਅਤੇ ਸਿੱਕਾ",
+    "ਤਾਂਬਾ, ਜ਼ਿੰਕ ਅਤੇ ਨਿਕਲ",
+    "ਲੋਹਾ, ਨਿਕਲ ਅਤੇ ਕ੍ਰੋਮੀਅਮ"
+   ],
+   "explanation": "ਨਾਂ ਦੇ ਬਾਵਜੂਦ ਇਸ ਵਿੱਚ ਚਾਂਦੀ ਨਹੀਂ ਹੁੰਦੀ।"
+  }
+ },
+ "SCI-CP-016-REV-024": {
+  "en": {
+   "stem": "Traditional solder, used to join electrical wires, is an alloy of",
+   "options": [
+    "copper and zinc",
+    "iron and carbon",
+    "aluminium and copper",
+    "lead and tin"
+   ],
+   "explanation": "It has a low melting point."
+  },
+  "hi": {
+   "stem": "विद्युत तारों को जोड़ने वाला पारंपरिक सोल्डर किन धातुओं की मिश्रधातु है?",
+   "options": [
+    "ताँबा और जस्ता",
+    "लोहा और कार्बन",
+    "एल्युमिनियम और ताँबा",
+    "सीसा और टिन"
+   ],
+   "explanation": "इसका गलनांक कम होता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਜਲੀ ਦੀਆਂ ਤਾਰਾਂ ਜੋੜਨ ਵਾਲਾ ਰਵਾਇਤੀ ਸੋਲਡਰ (ਟਾਂਕਾ) ਕਿਹੜੀਆਂ ਧਾਤਾਂ ਦੀ ਮਿਸ਼ਰਤ ਧਾਤ ਹੈ?",
+   "options": [
+    "ਤਾਂਬਾ ਅਤੇ ਜ਼ਿੰਕ",
+    "ਲੋਹਾ ਅਤੇ ਕਾਰਬਨ",
+    "ਐਲੂਮੀਨੀਅਮ ਅਤੇ ਤਾਂਬਾ",
+    "ਸਿੱਕਾ ਅਤੇ ਟੀਨ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਪਿਘਲਾਅ ਅੰਕ ਘੱਟ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-016-REV-032": {
+  "en": {
+   "stem": "The froth flotation process is mainly used to concentrate",
+   "options": [
+    "oxide ores",
+    "carbonate ores",
+    "halide ores",
+    "sulphide ores"
+   ],
+   "explanation": "Oil wets the ore particles, which rise with the froth, while water wets the gangue."
+  },
+  "hi": {
+   "stem": "फेन प्लवन विधि मुख्यतः किन अयस्कों के सांद्रण में प्रयुक्त होती है?",
+   "options": [
+    "ऑक्साइड अयस्क",
+    "कार्बोनेट अयस्क",
+    "हैलाइड अयस्क",
+    "सल्फाइड अयस्क"
+   ],
+   "explanation": "तेल से भीगे अयस्क कण फेन के साथ ऊपर आते हैं, जबकि जल से भीगा गैंग नीचे रहता है।"
+  },
+  "pa": {
+   "stem": "ਝੱਗ-ਤਰਾਅ ਵਿਧੀ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀਆਂ ਕੱਚੀਆਂ ਧਾਤਾਂ ਦੇ ਸੰਘਣਨ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਆਕਸਾਈਡ ਕੱਚੀਆਂ ਧਾਤਾਂ",
+    "ਕਾਰਬੋਨੇਟ ਕੱਚੀਆਂ ਧਾਤਾਂ",
+    "ਹੈਲਾਈਡ ਕੱਚੀਆਂ ਧਾਤਾਂ",
+    "ਸਲਫਾਈਡ ਕੱਚੀਆਂ ਧਾਤਾਂ"
+   ],
+   "explanation": "ਤੇਲ ਨਾਲ ਭਿੱਜੇ ਕੱਚੀ ਧਾਤ ਦੇ ਕਣ ਝੱਗ ਨਾਲ ਉੱਪਰ ਆਉਂਦੇ ਹਨ, ਜਦਕਿ ਪਾਣੀ ਨਾਲ ਭਿੱਜਿਆ ਗੈਂਗ ਹੇਠਾਂ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-016-REV-038": {
+  "en": {
+   "stem": "An amalgam is an alloy that always contains",
+   "options": [
+    "iron",
+    "mercury",
+    "lead",
+    "copper"
+   ],
+   "explanation": "Iron does not form an amalgam easily, so mercury is stored in iron containers."
+  },
+  "hi": {
+   "stem": "अमलगम ऐसी मिश्रधातु है जिसमें सदैव कौन-सी धातु होती है?",
+   "options": [
+    "लोहा",
+    "पारा",
+    "सीसा",
+    "ताँबा"
+   ],
+   "explanation": "लोहा आसानी से अमलगम नहीं बनाता, इसलिए पारे को लोहे के पात्रों में रखते हैं।"
+  },
+  "pa": {
+   "stem": "ਅਮਲਗਮ ਅਜਿਹੀ ਮਿਸ਼ਰਤ ਧਾਤ ਹੈ ਜਿਸ ਵਿੱਚ ਹਮੇਸ਼ਾ ਕਿਹੜੀ ਧਾਤ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਲੋਹਾ",
+    "ਪਾਰਾ",
+    "ਸਿੱਕਾ",
+    "ਤਾਂਬਾ"
+   ],
+   "explanation": "ਲੋਹਾ ਸੌਖਿਆਂ ਅਮਲਗਮ ਨਹੀਂ ਬਣਾਉਂਦਾ, ਇਸ ਲਈ ਪਾਰੇ ਨੂੰ ਲੋਹੇ ਦੇ ਭਾਂਡਿਆਂ ਵਿੱਚ ਰੱਖਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-016-REV-051": {
+  "en": {
+   "stem": "Which ore of iron has the highest iron content?",
+   "options": [
+    "Haematite",
+    "Limonite",
+    "Magnetite",
+    "Siderite"
+   ],
+   "explanation": "Pure magnetite, Fe₃O₄, has about 72% iron and haematite, Fe₂O₃, about 70%."
+  },
+  "hi": {
+   "stem": "लोहे के किस अयस्क में लोहे की मात्रा सबसे अधिक होती है?",
+   "options": [
+    "हेमेटाइट",
+    "लिमोनाइट",
+    "मैग्नेटाइट",
+    "सिडेराइट"
+   ],
+   "explanation": "शुद्ध मैग्नेटाइट, Fe₃O₄, में लगभग 72% और हेमेटाइट, Fe₂O₃, में लगभग 70% लोहा होता है।"
+  },
+  "pa": {
+   "stem": "ਲੋਹੇ ਦੀ ਕਿਸ ਕੱਚੀ ਧਾਤ ਵਿੱਚ ਲੋਹੇ ਦੀ ਮਾਤਰਾ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਹੇਮਾਟਾਈਟ",
+    "ਲਿਮੋਨਾਈਟ",
+    "ਮੈਗਨੇਟਾਈਟ",
+    "ਸਿਡੇਰਾਈਟ"
+   ],
+   "explanation": "ਸ਼ੁੱਧ ਮੈਗਨੇਟਾਈਟ, Fe₃O₄, ਵਿੱਚ ਲਗਭਗ 72% ਅਤੇ ਹੇਮਾਟਾਈਟ, Fe₂O₃, ਵਿੱਚ ਲਗਭਗ 70% ਲੋਹਾ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-016-REV-052": {
+  "en": {
+   "stem": "Why is cryolite added to alumina during the extraction of aluminium?",
+   "options": [
+    "To remove iron",
+    "To produce colour",
+    "To stop the current",
+    "To lower the melting temperature"
+   ],
+   "explanation": "It also makes the molten mixture a better conductor."
+  },
+  "hi": {
+   "stem": "एल्युमिनियम के निष्कर्षण में एलुमिना के साथ क्रायोलाइट क्यों मिलाया जाता है?",
+   "options": [
+    "लोहा हटाने के लिए",
+    "रंग देने के लिए",
+    "धारा रोकने के लिए",
+    "गलन ताप घटाने के लिए"
+   ],
+   "explanation": "यह गलित मिश्रण की चालकता भी बढ़ाता है।"
+  },
+  "pa": {
+   "stem": "ਐਲੂਮੀਨੀਅਮ ਕੱਢਣ ਵੇਲੇ ਐਲੂਮਿਨਾ ਵਿੱਚ ਕ੍ਰਾਇਓਲਾਈਟ ਕਿਉਂ ਮਿਲਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਲੋਹਾ ਕੱਢਣ ਲਈ",
+    "ਰੰਗ ਦੇਣ ਲਈ",
+    "ਧਾਰਾ ਰੋਕਣ ਲਈ",
+    "ਪਿਘਲਣ ਦਾ ਤਾਪਮਾਨ ਘਟਾਉਣ ਲਈ"
+   ],
+   "explanation": "ਇਹ ਪਿਘਲੇ ਮਿਸ਼ਰਣ ਦੀ ਚਾਲਕਤਾ ਵੀ ਵਧਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-016-REV-053": {
+  "en": {
+   "stem": "What percentage of gold is present in 22-carat gold?",
+   "options": [
+    "About 91.7%",
+    "100%",
+    "About 75%",
+    "About 85%"
+   ],
+   "explanation": "22 ÷ 24 × 100 = 91.7. Pure gold is 24 carat and 18-carat gold has 75%."
+  },
+  "hi": {
+   "stem": "22 कैरेट सोने में कितने प्रतिशत सोना होता है?",
+   "options": [
+    "लगभग 91.7%",
+    "100%",
+    "लगभग 75%",
+    "लगभग 85%"
+   ],
+   "explanation": "22 ÷ 24 × 100 = 91.7। शुद्ध सोना 24 कैरेट है और 18 कैरेट सोने में 75% सोना होता है।"
+  },
+  "pa": {
+   "stem": "22 ਕੈਰਟ ਸੋਨੇ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਸੋਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਲਗਭਗ 91.7%",
+    "100%",
+    "ਲਗਭਗ 75%",
+    "ਲਗਭਗ 85%"
+   ],
+   "explanation": "22 ÷ 24 × 100 = 91.7। ਸ਼ੁੱਧ ਸੋਨਾ 24 ਕੈਰਟ ਹੈ ਅਤੇ 18 ਕੈਰਟ ਸੋਨੇ ਵਿੱਚ 75% ਸੋਨਾ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-016-REV-054": {
+  "en": {
+   "stem": "Which compound is used to leach gold and silver from their ores?",
+   "options": [
+    "Sodium chloride",
+    "Sodium cyanide",
+    "Sodium hydroxide",
+    "Sodium carbonate"
+   ],
+   "explanation": "The dissolved metal is then recovered by adding zinc."
+  },
+  "hi": {
+   "stem": "सोने और चाँदी को अयस्क से निक्षालित करने में कौन-सा यौगिक प्रयुक्त होता है?",
+   "options": [
+    "सोडियम क्लोराइड",
+    "सोडियम सायनाइड",
+    "सोडियम हाइड्रॉक्साइड",
+    "सोडियम कार्बोनेट"
+   ],
+   "explanation": "घुली हुई धातु को बाद में जस्ता मिलाकर प्राप्त किया जाता है।"
+  },
+  "pa": {
+   "stem": "ਸੋਨੇ ਅਤੇ ਚਾਂਦੀ ਨੂੰ ਕੱਚੀ ਧਾਤ ਵਿੱਚੋਂ ਘੋਲ ਕੇ ਕੱਢਣ ਲਈ ਕਿਹੜਾ ਯੋਗਿਕ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਸੋਡੀਅਮ ਕਲੋਰਾਈਡ",
+    "ਸੋਡੀਅਮ ਸਾਇਆਨਾਈਡ",
+    "ਸੋਡੀਅਮ ਹਾਈਡ੍ਰਾਕਸਾਈਡ",
+    "ਸੋਡੀਅਮ ਕਾਰਬੋਨੇਟ"
+   ],
+   "explanation": "ਘੁਲੀ ਹੋਈ ਧਾਤ ਬਾਅਦ ਵਿੱਚ ਜ਼ਿੰਕ ਮਿਲਾ ਕੇ ਕੱਢੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-016-REV-055": {
+  "en": {
+   "stem": "Monazite sand, found on the Kerala coast, is an ore of",
+   "options": [
+    "uranium",
+    "titanium",
+    "thorium",
+    "tungsten"
+   ],
+   "explanation": "Thorium is important for the third stage of India's nuclear power programme."
+  },
+  "hi": {
+   "stem": "केरल तट पर मिलने वाली मोनाजाइट रेत किसका अयस्क है?",
+   "options": [
+    "यूरेनियम",
+    "टाइटेनियम",
+    "थोरियम",
+    "टंगस्टन"
+   ],
+   "explanation": "भारत के परमाणु ऊर्जा कार्यक्रम के तीसरे चरण के लिए थोरियम महत्वपूर्ण है।"
+  },
+  "pa": {
+   "stem": "ਕੇਰਲ ਦੇ ਤੱਟ ਉੱਤੇ ਮਿਲਣ ਵਾਲੀ ਮੋਨਾਜ਼ਾਈਟ ਰੇਤ ਕਿਸ ਦੀ ਕੱਚੀ ਧਾਤ ਹੈ?",
+   "options": [
+    "ਯੂਰੇਨੀਅਮ",
+    "ਟਾਈਟੇਨੀਅਮ",
+    "ਥੋਰੀਅਮ",
+    "ਟੰਗਸਟਨ"
+   ],
+   "explanation": "ਭਾਰਤ ਦੇ ਪਰਮਾਣੂ ਊਰਜਾ ਪ੍ਰੋਗਰਾਮ ਦੇ ਤੀਜੇ ਪੜਾਅ ਲਈ ਥੋਰੀਅਮ ਅਹਿਮ ਹੈ।"
+  }
+ },
+ "SCI-CP-016-REV-056": {
+  "en": {
+   "stem": "Which metal can be stored in concentrated nitric acid because a protective oxide layer forms on it?",
+   "options": [
+    "Copper",
+    "Zinc",
+    "Magnesium",
+    "Aluminium"
+   ],
+   "explanation": "The metal is then said to be passive. Iron shows the same behaviour."
+  },
+  "hi": {
+   "stem": "सुरक्षात्मक ऑक्साइड परत बनने के कारण कौन-सी धातु सांद्र नाइट्रिक अम्ल में सुरक्षित रहती है?",
+   "options": [
+    "ताँबा",
+    "जस्ता",
+    "मैग्नीशियम",
+    "एल्युमिनियम"
+   ],
+   "explanation": "तब धातु को निष्क्रिय कहा जाता है। लोहा भी ऐसा ही व्यवहार दिखाता है।"
+  },
+  "pa": {
+   "stem": "ਬਚਾਅ ਵਾਲੀ ਆਕਸਾਈਡ ਪਰਤ ਬਣਨ ਕਰਕੇ ਕਿਹੜੀ ਧਾਤ ਸੰਘਣੇ ਨਾਈਟ੍ਰਿਕ ਤੇਜ਼ਾਬ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਰਹਿੰਦੀ ਹੈ?",
+   "options": [
+    "ਤਾਂਬਾ",
+    "ਜ਼ਿੰਕ",
+    "ਮੈਗਨੀਸ਼ੀਅਮ",
+    "ਐਲੂਮੀਨੀਅਮ"
+   ],
+   "explanation": "ਉਦੋਂ ਧਾਤ ਨੂੰ ਅਕਿਰਿਆਸ਼ੀਲ ਕਿਹਾ ਜਾਂਦਾ ਹੈ। ਲੋਹਾ ਵੀ ਇਹੋ ਵਿਹਾਰ ਵਿਖਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-016-REV-057": {
+  "en": {
+   "stem": "Pitchblende is an ore of",
+   "options": [
+    "uranium",
+    "thorium",
+    "lead",
+    "tin"
+   ],
+   "explanation": "Marie and Pierre Curie separated radium and polonium from it."
+  },
+  "hi": {
+   "stem": "पिचब्लेंड किस धातु का अयस्क है?",
+   "options": [
+    "यूरेनियम",
+    "थोरियम",
+    "सीसा",
+    "टिन"
+   ],
+   "explanation": "मैरी और पियरे क्यूरी ने इससे रेडियम और पोलोनियम अलग किए।"
+  },
+  "pa": {
+   "stem": "ਪਿੱਚਬਲੈਂਡ ਕਿਸ ਧਾਤ ਦੀ ਕੱਚੀ ਧਾਤ ਹੈ?",
+   "options": [
+    "ਯੂਰੇਨੀਅਮ",
+    "ਥੋਰੀਅਮ",
+    "ਸਿੱਕਾ",
+    "ਟੀਨ"
+   ],
+   "explanation": "ਮੈਰੀ ਅਤੇ ਪੀਅਰ ਕਿਊਰੀ ਨੇ ਇਸ ਵਿੱਚੋਂ ਰੇਡੀਅਮ ਅਤੇ ਪੋਲੋਨੀਅਮ ਵੱਖ ਕੀਤੇ।"
+  }
+ },
+ "SCI-CP-016-REV-058": {
+  "en": {
+   "stem": "Which is the purest commercial form of iron?",
+   "options": [
+    "Pig iron",
+    "Wrought iron",
+    "Cast iron",
+    "High-carbon steel"
+   ],
+   "explanation": "It has less than about 0.1% carbon. Pig iron has about 4%."
+  },
+  "hi": {
+   "stem": "लोहे का सबसे शुद्ध व्यावसायिक रूप कौन-सा है?",
+   "options": [
+    "कच्चा लोहा",
+    "पिटवाँ लोहा",
+    "ढलवाँ लोहा",
+    "उच्च कार्बन इस्पात"
+   ],
+   "explanation": "इसमें लगभग 0.1% से कम कार्बन होता है। कच्चे लोहे में लगभग 4% होता है।"
+  },
+  "pa": {
+   "stem": "ਲੋਹੇ ਦਾ ਸਭ ਤੋਂ ਸ਼ੁੱਧ ਵਪਾਰਕ ਰੂਪ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਕੱਚਾ ਲੋਹਾ",
+    "ਕੁੱਟਵਾਂ ਲੋਹਾ",
+    "ਢਲਵਾਂ ਲੋਹਾ",
+    "ਵੱਧ ਕਾਰਬਨ ਵਾਲਾ ਸਟੀਲ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਲਗਭਗ 0.1% ਤੋਂ ਘੱਟ ਕਾਰਬਨ ਹੁੰਦਾ ਹੈ। ਕੱਚੇ ਲੋਹੇ ਵਿੱਚ ਲਗਭਗ 4% ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-017-REV-012": {
+  "en": {
+   "stem": "The lead of a pencil is made of graphite mixed with",
+   "options": [
+    "lead metal",
+    "chalk",
+    "charcoal",
+    "clay"
+   ],
+   "explanation": "More clay makes the pencil harder. It contains no lead metal."
+  },
+  "hi": {
+   "stem": "पेंसिल की लेड ग्रेफाइट में क्या मिलाकर बनाई जाती है?",
+   "options": [
+    "सीसा धातु",
+    "खड़िया",
+    "लकड़ी का कोयला",
+    "चिकनी मिट्टी"
+   ],
+   "explanation": "मिट्टी अधिक होने पर पेंसिल कठोर होती है। इसमें सीसा धातु नहीं होती।"
+  },
+  "pa": {
+   "stem": "ਪੈਨਸਿਲ ਦਾ ਸਿੱਕਾ ਗ੍ਰੈਫਾਈਟ ਵਿੱਚ ਕੀ ਮਿਲਾ ਕੇ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਲੈੱਡ ਧਾਤ",
+    "ਚਾਕ",
+    "ਲੱਕੜ ਦਾ ਕੋਲਾ",
+    "ਚੀਕਣੀ ਮਿੱਟੀ"
+   ],
+   "explanation": "ਮਿੱਟੀ ਵੱਧ ਹੋਣ ਉੱਤੇ ਪੈਨਸਿਲ ਸਖ਼ਤ ਹੁੰਦੀ ਹੈ। ਇਸ ਵਿੱਚ ਲੈੱਡ ਧਾਤ ਨਹੀਂ ਹੁੰਦੀ।"
+  }
+ },
+ "SCI-CP-017-REV-016": {
+  "en": {
+   "stem": "What is the general formula of alkanes?",
+   "options": [
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₋₂",
+    "CₙHₙ",
+    "CₙH₂ₙ₊₂"
+   ],
+   "explanation": "Alkenes are CₙH₂ₙ and alkynes are CₙH₂ₙ₋₂."
+  },
+  "hi": {
+   "stem": "एल्केन का सामान्य सूत्र क्या है?",
+   "options": [
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₋₂",
+    "CₙHₙ",
+    "CₙH₂ₙ₊₂"
+   ],
+   "explanation": "एल्कीन CₙH₂ₙ और एल्काइन CₙH₂ₙ₋₂ होते हैं।"
+  },
+  "pa": {
+   "stem": "ਐਲਕੇਨ ਦਾ ਆਮ ਸੂਤਰ ਕੀ ਹੈ?",
+   "options": [
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₋₂",
+    "CₙHₙ",
+    "CₙH₂ₙ₊₂"
+   ],
+   "explanation": "ਐਲਕੀਨ CₙH₂ₙ ਅਤੇ ਐਲਕਾਈਨ CₙH₂ₙ₋₂ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-017-REV-018": {
+  "en": {
+   "stem": "Which gas is known as marsh gas?",
+   "options": [
+    "Ethane",
+    "Methane",
+    "Carbon monoxide",
+    "Ammonia"
+   ],
+   "explanation": "It forms when plant matter rots without air in marshes and paddy fields."
+  },
+  "hi": {
+   "stem": "किस गैस को मार्श गैस कहते हैं?",
+   "options": [
+    "एथेन",
+    "मीथेन",
+    "कार्बन मोनोऑक्साइड",
+    "अमोनिया"
+   ],
+   "explanation": "यह दलदल और धान के खेतों में वायु के बिना वनस्पति सड़ने से बनती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਗੈਸ ਨੂੰ ਮਾਰਸ਼ ਗੈਸ (ਦਲਦਲੀ ਗੈਸ) ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਈਥੇਨ",
+    "ਮੀਥੇਨ",
+    "ਕਾਰਬਨ ਮੋਨੋਆਕਸਾਈਡ",
+    "ਅਮੋਨੀਆ"
+   ],
+   "explanation": "ਇਹ ਦਲਦਲ ਅਤੇ ਝੋਨੇ ਦੇ ਖੇਤਾਂ ਵਿੱਚ ਹਵਾ ਤੋਂ ਬਿਨਾਂ ਬਨਸਪਤੀ ਗਲਣ ਨਾਲ ਬਣਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-017-REV-031": {
+  "en": {
+   "stem": "Drinking which alcohol, often found in spurious liquor, can cause blindness?",
+   "options": [
+    "Ethanol",
+    "Glycerol",
+    "Methanol",
+    "Propanol"
+   ],
+   "explanation": "Methanol damages the optic nerve and can be fatal."
+  },
+  "hi": {
+   "stem": "नकली शराब में मिलने वाले किस अल्कोहल को पीने से अंधापन हो सकता है?",
+   "options": [
+    "एथेनॉल",
+    "ग्लिसरॉल",
+    "मेथेनॉल",
+    "प्रोपेनॉल"
+   ],
+   "explanation": "मेथेनॉल दृष्टि तंत्रिका को हानि पहुँचाता है और घातक हो सकता है।"
+  },
+  "pa": {
+   "stem": "ਨਕਲੀ ਸ਼ਰਾਬ ਵਿੱਚ ਮਿਲਣ ਵਾਲਾ ਕਿਹੜਾ ਅਲਕੋਹਲ ਪੀਣ ਨਾਲ ਅੰਨ੍ਹਾਪਣ ਹੋ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "ਈਥੈਨੋਲ",
+    "ਗਲਿਸਰੋਲ",
+    "ਮੀਥੈਨੋਲ",
+    "ਪ੍ਰੋਪੇਨੋਲ"
+   ],
+   "explanation": "ਮੀਥੈਨੋਲ ਨਜ਼ਰ ਦੀ ਨਸ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਂਦਾ ਹੈ ਅਤੇ ਜਾਨਲੇਵਾ ਹੋ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-017-REV-036": {
+  "en": {
+   "stem": "Industrial ethanol made unfit for drinking is called",
+   "options": [
+    "absolute alcohol",
+    "rubbing oil",
+    "glycerine",
+    "denatured alcohol"
+   ],
+   "explanation": "Poisonous methanol is commonly added, with a dye to give it colour."
+  },
+  "hi": {
+   "stem": "पीने के अयोग्य बनाया गया औद्योगिक एथेनॉल क्या कहलाता है?",
+   "options": [
+    "परिशुद्ध अल्कोहल",
+    "मालिश का तेल",
+    "ग्लिसरीन",
+    "विकृत अल्कोहल"
+   ],
+   "explanation": "इसमें प्रायः विषैला मेथेनॉल और पहचान के लिए रंग मिलाया जाता है।"
+  },
+  "pa": {
+   "stem": "ਪੀਣ ਦੇ ਅਯੋਗ ਬਣਾਇਆ ਗਿਆ ਉਦਯੋਗਿਕ ਈਥੈਨੋਲ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸ਼ੁੱਧ (ਐਬਸੋਲਿਊਟ) ਅਲਕੋਹਲ",
+    "ਮਾਲਸ਼ ਵਾਲਾ ਤੇਲ",
+    "ਗਲਿਸਰੀਨ",
+    "ਡੀਨੇਚਰਡ ਅਲਕੋਹਲ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਜ਼ਹਿਰੀਲਾ ਮੀਥੈਨੋਲ ਅਤੇ ਪਛਾਣ ਲਈ ਰੰਗ ਮਿਲਾਇਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-017-REV-038": {
+  "en": {
+   "stem": "Formalin, used to preserve biological specimens, is a water solution of",
+   "options": [
+    "formic acid",
+    "formaldehyde",
+    "acetone",
+    "chloroform"
+   ],
+   "explanation": "It contains about 40% formaldehyde by volume."
+  },
+  "hi": {
+   "stem": "जैविक नमूनों के संरक्षण में प्रयुक्त फॉर्मेलिन किसका जलीय विलयन है?",
+   "options": [
+    "फॉर्मिक अम्ल",
+    "फॉर्मेल्डिहाइड",
+    "एसीटोन",
+    "क्लोरोफॉर्म"
+   ],
+   "explanation": "इसमें आयतन के अनुसार लगभग 40% फॉर्मेल्डिहाइड होता है।"
+  },
+  "pa": {
+   "stem": "ਜੈਵਿਕ ਨਮੂਨੇ ਸਾਂਭਣ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਫਾਰਮਲਿਨ ਕਿਸ ਦਾ ਪਾਣੀ ਵਿੱਚ ਘੋਲ ਹੈ?",
+   "options": [
+    "ਫਾਰਮਿਕ ਤੇਜ਼ਾਬ",
+    "ਫਾਰਮੈਲਡੀਹਾਈਡ",
+    "ਐਸੀਟੋਨ",
+    "ਕਲੋਰੋਫਾਰਮ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਆਇਤਨ ਅਨੁਸਾਰ ਲਗਭਗ 40% ਫਾਰਮੈਲਡੀਹਾਈਡ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-017-REV-047": {
+  "en": {
+   "stem": "Which useful by-product is obtained in soap making?",
+   "options": [
+    "Ethanol",
+    "Acetone",
+    "Glycerol",
+    "Benzene"
+   ],
+   "explanation": "It is used in cosmetics, medicines and moisturisers."
+  },
+  "hi": {
+   "stem": "साबुन बनाने में कौन-सा उपयोगी उप-उत्पाद मिलता है?",
+   "options": [
+    "एथेनॉल",
+    "एसीटोन",
+    "ग्लिसरॉल",
+    "बेंजीन"
+   ],
+   "explanation": "इसका उपयोग सौंदर्य प्रसाधनों, दवाओं और मॉइस्चराइज़र में होता है।"
+  },
+  "pa": {
+   "stem": "ਸਾਬਣ ਬਣਾਉਣ ਵੇਲੇ ਕਿਹੜਾ ਲਾਭਦਾਇਕ ਉਪ-ਉਤਪਾਦ ਮਿਲਦਾ ਹੈ?",
+   "options": [
+    "ਈਥੈਨੋਲ",
+    "ਐਸੀਟੋਨ",
+    "ਗਲਿਸਰੋਲ",
+    "ਬੈਂਜ਼ੀਨ"
+   ],
+   "explanation": "ਇਹ ਸ਼ਿੰਗਾਰ ਦੇ ਸਮਾਨ, ਦਵਾਈਆਂ ਅਤੇ ਕਰੀਮਾਂ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-017-REV-049": {
+  "en": {
+   "stem": "Which organic compound did Friedrich Wöhler prepare in the laboratory in 1828?",
+   "options": [
+    "Urea",
+    "Methane",
+    "Benzene",
+    "Ethanol"
+   ],
+   "explanation": "He made it from ammonium cyanate, which weakened the vital force theory."
+  },
+  "hi": {
+   "stem": "फ्रेडरिक वोलर ने 1828 में प्रयोगशाला में कौन-सा कार्बनिक यौगिक बनाया?",
+   "options": [
+    "यूरिया",
+    "मीथेन",
+    "बेंजीन",
+    "एथेनॉल"
+   ],
+   "explanation": "उन्होंने इसे अमोनियम सायनेट से बनाया, जिससे जीवन शक्ति सिद्धांत कमजोर हुआ।"
+  },
+  "pa": {
+   "stem": "ਫਰੈਡਰਿਕ ਵੋਲਰ ਨੇ 1828 ਵਿੱਚ ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਵਿੱਚ ਕਿਹੜਾ ਕਾਰਬਨਿਕ ਯੋਗਿਕ ਬਣਾਇਆ?",
+   "options": [
+    "ਯੂਰੀਆ",
+    "ਮੀਥੇਨ",
+    "ਬੈਂਜ਼ੀਨ",
+    "ਈਥੈਨੋਲ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਇਹ ਅਮੋਨੀਅਮ ਸਾਇਆਨੇਟ ਤੋਂ ਬਣਾਇਆ, ਜਿਸ ਨਾਲ ਜੀਵਨ ਸ਼ਕਤੀ ਸਿਧਾਂਤ ਕਮਜ਼ੋਰ ਹੋਇਆ।"
+  }
+ },
+ "SCI-CP-017-REV-053": {
+  "en": {
+   "stem": "Why is chloroform stored in dark-coloured bottles?",
+   "options": [
+    "It forms poisonous phosgene in light and air",
+    "It freezes in light",
+    "It turns into water",
+    "It becomes explosive"
+   ],
+   "explanation": "Phosgene has the formula COCl₂."
+  },
+  "hi": {
+   "stem": "क्लोरोफॉर्म को गहरे रंग की बोतलों में क्यों रखा जाता है?",
+   "options": [
+    "प्रकाश और वायु में विषैली फॉस्जीन बनती है",
+    "प्रकाश में यह जम जाता है",
+    "यह जल में बदल जाता है",
+    "यह विस्फोटक हो जाता है"
+   ],
+   "explanation": "फॉस्जीन का सूत्र COCl₂ है।"
+  },
+  "pa": {
+   "stem": "ਕਲੋਰੋਫਾਰਮ ਨੂੰ ਗੂੜ੍ਹੇ ਰੰਗ ਦੀਆਂ ਬੋਤਲਾਂ ਵਿੱਚ ਕਿਉਂ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਪ੍ਰਕਾਸ਼ ਅਤੇ ਹਵਾ ਵਿੱਚ ਜ਼ਹਿਰੀਲੀ ਫਾਸਜੀਨ ਬਣਦੀ ਹੈ",
+    "ਪ੍ਰਕਾਸ਼ ਵਿੱਚ ਇਹ ਜੰਮ ਜਾਂਦਾ ਹੈ",
+    "ਇਹ ਪਾਣੀ ਬਣ ਜਾਂਦਾ ਹੈ",
+    "ਇਹ ਵਿਸਫੋਟਕ ਹੋ ਜਾਂਦਾ ਹੈ"
+   ],
+   "explanation": "ਫਾਸਜੀਨ ਦਾ ਸੂਤਰ COCl₂ ਹੈ।"
+  }
+ },
+ "SCI-CP-017-REV-055": {
+  "en": {
+   "stem": "Water gas is a mixture of",
+   "options": [
+    "carbon dioxide and nitrogen",
+    "methane and oxygen",
+    "carbon monoxide and hydrogen",
+    "hydrogen and oxygen"
+   ],
+   "explanation": "It is made by passing steam over red-hot coke. Producer gas is carbon monoxide and nitrogen."
+  },
+  "hi": {
+   "stem": "जल गैस (वॉटर गैस) किसका मिश्रण है?",
+   "options": [
+    "कार्बन डाइऑक्साइड और नाइट्रोजन",
+    "मीथेन और ऑक्सीजन",
+    "कार्बन मोनोऑक्साइड और हाइड्रोजन",
+    "हाइड्रोजन और ऑक्सीजन"
+   ],
+   "explanation": "यह लाल-तप्त कोक पर भाप प्रवाहित करके बनती है। प्रोड्यूसर गैस कार्बन मोनोऑक्साइड और नाइट्रोजन है।"
+  },
+  "pa": {
+   "stem": "ਵਾਟਰ ਗੈਸ ਕਿਸ ਦਾ ਮਿਸ਼ਰਣ ਹੈ?",
+   "options": [
+    "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਅਤੇ ਨਾਈਟ੍ਰੋਜਨ",
+    "ਮੀਥੇਨ ਅਤੇ ਆਕਸੀਜਨ",
+    "ਕਾਰਬਨ ਮੋਨੋਆਕਸਾਈਡ ਅਤੇ ਹਾਈਡ੍ਰੋਜਨ",
+    "ਹਾਈਡ੍ਰੋਜਨ ਅਤੇ ਆਕਸੀਜਨ"
+   ],
+   "explanation": "ਇਹ ਲਾਲ-ਗਰਮ ਕੋਕ ਉੱਤੋਂ ਭਾਫ਼ ਲੰਘਾ ਕੇ ਬਣਦੀ ਹੈ। ਪ੍ਰੋਡਿਊਸਰ ਗੈਸ ਕਾਰਬਨ ਮੋਨੋਆਕਸਾਈਡ ਅਤੇ ਨਾਈਟ੍ਰੋਜਨ ਹੈ।"
+  }
+ },
+ "SCI-CP-017-REV-056": {
+  "en": {
+   "stem": "What is the molecular formula of benzene?",
+   "options": [
+    "C₆H₁₂",
+    "C₆H₁₄",
+    "C₅H₁₀",
+    "C₆H₆"
+   ],
+   "explanation": "Its carbon atoms form a six-membered ring. Kekulé proposed this structure."
+  },
+  "hi": {
+   "stem": "बेंजीन का आणविक सूत्र क्या है?",
+   "options": [
+    "C₆H₁₂",
+    "C₆H₁₄",
+    "C₅H₁₀",
+    "C₆H₆"
+   ],
+   "explanation": "इसके कार्बन परमाणु छह सदस्यों का वलय बनाते हैं। यह संरचना केकुले ने दी थी।"
+  },
+  "pa": {
+   "stem": "ਬੈਂਜ਼ੀਨ ਦਾ ਅਣਵੀਂ ਸੂਤਰ ਕੀ ਹੈ?",
+   "options": [
+    "C₆H₁₂",
+    "C₆H₁₄",
+    "C₅H₁₀",
+    "C₆H₆"
+   ],
+   "explanation": "ਇਸ ਦੇ ਕਾਰਬਨ ਪਰਮਾਣੂ ਛੇ ਮੈਂਬਰਾਂ ਦਾ ਛੱਲਾ ਬਣਾਉਂਦੇ ਹਨ। ਇਹ ਬਣਤਰ ਕੇਕੁਲੇ ਨੇ ਦਿੱਤੀ ਸੀ।"
+  }
+ },
+ "SCI-CP-017-REV-057": {
+  "en": {
+   "stem": "Which type of coal has the highest carbon content?",
+   "options": [
+    "Anthracite",
+    "Bituminous",
+    "Lignite",
+    "Peat"
+   ],
+   "explanation": "It burns with little smoke. Bituminous coal is the most common type in India."
+  },
+  "hi": {
+   "stem": "किस प्रकार के कोयले में कार्बन की मात्रा सबसे अधिक होती है?",
+   "options": [
+    "एंथ्रासाइट",
+    "बिटुमिनस",
+    "लिग्नाइट",
+    "पीट"
+   ],
+   "explanation": "यह कम धुएँ के साथ जलता है। भारत में बिटुमिनस कोयला सबसे अधिक मिलता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਕਿਸਮ ਦੇ ਕੋਲੇ ਵਿੱਚ ਕਾਰਬਨ ਦੀ ਮਾਤਰਾ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਐਂਥਰਾਸਾਈਟ",
+    "ਬਿਟੂਮਿਨਸ",
+    "ਲਿਗਨਾਈਟ",
+    "ਪੀਟ"
+   ],
+   "explanation": "ਇਹ ਘੱਟ ਧੂੰਏਂ ਨਾਲ ਬਲਦਾ ਹੈ। ਭਾਰਤ ਵਿੱਚ ਬਿਟੂਮਿਨਸ ਕੋਲਾ ਸਭ ਤੋਂ ਵੱਧ ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-017-REV-058": {
+  "en": {
+   "stem": "Graphene is",
+   "options": [
+    "a form of silicon",
+    "a single layer of carbon atoms",
+    "a hydrocarbon gas",
+    "an alloy of carbon and iron"
+   ],
+   "explanation": "It is very thin, very strong and an excellent conductor."
+  },
+  "hi": {
+   "stem": "ग्राफीन क्या है?",
+   "options": [
+    "सिलिकॉन का एक रूप",
+    "कार्बन परमाणुओं की एक परत",
+    "एक हाइड्रोकार्बन गैस",
+    "कार्बन और लोहे की मिश्रधातु"
+   ],
+   "explanation": "यह अत्यंत पतली, बहुत मजबूत और उत्तम चालक होती है।"
+  },
+  "pa": {
+   "stem": "ਗ੍ਰਾਫੀਨ ਕੀ ਹੈ?",
+   "options": [
+    "ਸਿਲਿਕਾਨ ਦਾ ਇੱਕ ਰੂਪ",
+    "ਕਾਰਬਨ ਪਰਮਾਣੂਆਂ ਦੀ ਇਕਹਿਰੀ ਪਰਤ",
+    "ਇੱਕ ਹਾਈਡ੍ਰੋਕਾਰਬਨ ਗੈਸ",
+    "ਕਾਰਬਨ ਅਤੇ ਲੋਹੇ ਦੀ ਮਿਸ਼ਰਤ ਧਾਤ"
+   ],
+   "explanation": "ਇਹ ਬਹੁਤ ਪਤਲੀ, ਬਹੁਤ ਮਜ਼ਬੂਤ ਅਤੇ ਵਧੀਆ ਚਾਲਕ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-017-REV-059": {
+  "en": {
+   "stem": "The octane number of a fuel shows its",
+   "options": [
+    "density",
+    "colour",
+    "resistance to knocking",
+    "water content"
+   ],
+   "explanation": "It is used for petrol. The cetane number is used for diesel."
+  },
+  "hi": {
+   "stem": "ईंधन की ऑक्टेन संख्या क्या दर्शाती है?",
+   "options": [
+    "घनत्व",
+    "रंग",
+    "अपस्फोटन (नॉकिंग) रोकने की क्षमता",
+    "जल की मात्रा"
+   ],
+   "explanation": "यह पेट्रोल के लिए है। डीजल के लिए सीटेन संख्या प्रयुक्त होती है।"
+  },
+  "pa": {
+   "stem": "ਬਾਲਣ ਦੀ ਔਕਟੇਨ ਸੰਖਿਆ ਕੀ ਦੱਸਦੀ ਹੈ?",
+   "options": [
+    "ਘਣਤਾ",
+    "ਰੰਗ",
+    "ਨੌਕਿੰਗ ਰੋਕਣ ਦੀ ਸਮਰੱਥਾ",
+    "ਪਾਣੀ ਦੀ ਮਾਤਰਾ"
+   ],
+   "explanation": "ਇਹ ਪੈਟਰੋਲ ਲਈ ਹੈ। ਡੀਜ਼ਲ ਲਈ ਸੀਟੇਨ ਸੰਖਿਆ ਵਰਤੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-018-REV-016": {
+  "en": {
+   "stem": "Which gas is known as laughing gas?",
+   "options": [
+    "Nitric oxide",
+    "Nitrogen dioxide",
+    "Ammonia",
+    "Nitrous oxide"
+   ],
+   "explanation": "N₂O is used as a mild anaesthetic by dentists."
+  },
+  "hi": {
+   "stem": "किस गैस को हँसाने वाली गैस कहते हैं?",
+   "options": [
+    "नाइट्रिक ऑक्साइड",
+    "नाइट्रोजन डाइऑक्साइड",
+    "अमोनिया",
+    "नाइट्रस ऑक्साइड"
+   ],
+   "explanation": "N₂O को दंत चिकित्सक हल्के निश्चेतक के रूप में प्रयोग करते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਗੈਸ ਨੂੰ ਹਸਾਉਣ ਵਾਲੀ ਗੈਸ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਨਾਈਟ੍ਰਿਕ ਆਕਸਾਈਡ",
+    "ਨਾਈਟ੍ਰੋਜਨ ਡਾਈਆਕਸਾਈਡ",
+    "ਅਮੋਨੀਆ",
+    "ਨਾਈਟ੍ਰਸ ਆਕਸਾਈਡ"
+   ],
+   "explanation": "N₂O ਨੂੰ ਦੰਦਾਂ ਦੇ ਡਾਕਟਰ ਹਲਕੀ ਬੇਹੋਸ਼ੀ ਲਈ ਵਰਤਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-018-REV-017": {
+  "en": {
+   "stem": "Which substance is used on the striking surface of a safety matchbox?",
+   "options": [
+    "Red phosphorus",
+    "White phosphorus",
+    "Sulphur powder",
+    "Potassium nitrate"
+   ],
+   "explanation": "The match head usually contains potassium chlorate as the oxidiser."
+  },
+  "hi": {
+   "stem": "सुरक्षित माचिस की डिब्बी की रगड़ने वाली सतह पर क्या लगा होता है?",
+   "options": [
+    "लाल फॉस्फोरस",
+    "सफेद फॉस्फोरस",
+    "गंधक चूर्ण",
+    "पोटैशियम नाइट्रेट"
+   ],
+   "explanation": "तीली के सिरे पर प्रायः ऑक्सीकारक पोटैशियम क्लोरेट होता है।"
+  },
+  "pa": {
+   "stem": "ਸੁਰੱਖਿਅਤ ਮਾਚਿਸ ਦੀ ਡੱਬੀ ਦੀ ਰਗੜਨ ਵਾਲੀ ਸਤ੍ਹਾ ਉੱਤੇ ਕੀ ਲੱਗਿਆ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਲਾਲ ਫਾਸਫੋਰਸ",
+    "ਚਿੱਟਾ ਫਾਸਫੋਰਸ",
+    "ਗੰਧਕ ਦਾ ਚੂਰਾ",
+    "ਪੋਟਾਸ਼ੀਅਮ ਨਾਈਟ੍ਰੇਟ"
+   ],
+   "explanation": "ਤੀਲੀ ਦੇ ਸਿਰੇ ਉੱਤੇ ਆਮ ਤੌਰ ਉੱਤੇ ਆਕਸੀਕਾਰਕ ਪੋਟਾਸ਼ੀਅਮ ਕਲੋਰੇਟ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-018-REV-023": {
+  "en": {
+   "stem": "Milk of magnesia, used as an antacid, is",
+   "options": [
+    "magnesium carbonate",
+    "magnesium oxide",
+    "magnesium hydroxide",
+    "magnesium chloride"
+   ],
+   "explanation": "It is a mild base that neutralises extra acid in the stomach."
+  },
+  "hi": {
+   "stem": "प्रतिअम्ल के रूप में प्रयुक्त मिल्क ऑफ मैग्नीशिया क्या है?",
+   "options": [
+    "मैग्नीशियम कार्बोनेट",
+    "मैग्नीशियम ऑक्साइड",
+    "मैग्नीशियम हाइड्रॉक्साइड",
+    "मैग्नीशियम क्लोराइड"
+   ],
+   "explanation": "यह दुर्बल क्षार पेट के अतिरिक्त अम्ल को उदासीन करता है।"
+  },
+  "pa": {
+   "stem": "ਐਂਟਾਸਿਡ ਵਜੋਂ ਵਰਤਿਆ ਜਾਂਦਾ ਮਿਲਕ ਆਫ਼ ਮੈਗਨੀਸ਼ੀਆ ਕੀ ਹੈ?",
+   "options": [
+    "ਮੈਗਨੀਸ਼ੀਅਮ ਕਾਰਬੋਨੇਟ",
+    "ਮੈਗਨੀਸ਼ੀਅਮ ਆਕਸਾਈਡ",
+    "ਮੈਗਨੀਸ਼ੀਅਮ ਹਾਈਡ੍ਰਾਕਸਾਈਡ",
+    "ਮੈਗਨੀਸ਼ੀਅਮ ਕਲੋਰਾਈਡ"
+   ],
+   "explanation": "ਇਹ ਹਲਕਾ ਖਾਰ ਪੇਟ ਦੇ ਵਾਧੂ ਤੇਜ਼ਾਬ ਨੂੰ ਉਦਾਸੀਨ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-018-REV-034": {
+  "en": {
+   "stem": "Which compound is commonly added to common salt to make iodised salt in India?",
+   "options": [
+    "Potassium chloride",
+    "Potassium iodate",
+    "Sodium nitrate",
+    "Silver iodide"
+   ],
+   "explanation": "Iodine prevents goitre. Potassium iodate is more stable than potassium iodide."
+  },
+  "hi": {
+   "stem": "भारत में आयोडीनयुक्त नमक बनाने के लिए सामान्यतः कौन-सा यौगिक मिलाया जाता है?",
+   "options": [
+    "पोटैशियम क्लोराइड",
+    "पोटैशियम आयोडेट",
+    "सोडियम नाइट्रेट",
+    "सिल्वर आयोडाइड"
+   ],
+   "explanation": "आयोडीन घेंघा रोग से बचाता है। पोटैशियम आयोडेट, पोटैशियम आयोडाइड से अधिक स्थिर है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਆਇਓਡੀਨ ਵਾਲਾ ਲੂਣ ਬਣਾਉਣ ਲਈ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜਾ ਯੋਗਿਕ ਮਿਲਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਪੋਟਾਸ਼ੀਅਮ ਕਲੋਰਾਈਡ",
+    "ਪੋਟਾਸ਼ੀਅਮ ਆਇਓਡੇਟ",
+    "ਸੋਡੀਅਮ ਨਾਈਟ੍ਰੇਟ",
+    "ਸਿਲਵਰ ਆਇਓਡਾਈਡ"
+   ],
+   "explanation": "ਆਇਓਡੀਨ ਗਿੱਲ੍ਹੜ ਤੋਂ ਬਚਾਉਂਦੀ ਹੈ। ਪੋਟਾਸ਼ੀਅਮ ਆਇਓਡੇਟ, ਪੋਟਾਸ਼ੀਅਮ ਆਇਓਡਾਈਡ ਨਾਲੋਂ ਵੱਧ ਸਥਿਰ ਹੈ।"
+  }
+ },
+ "SCI-CP-018-REV-035": {
+  "en": {
+   "stem": "Which compound gives glass a deep blue colour?",
+   "options": [
+    "Manganese dioxide",
+    "Chromium oxide",
+    "Cobalt oxide",
+    "Ferrous sulphate"
+   ],
+   "explanation": "Chromium oxide gives a green colour."
+  },
+  "hi": {
+   "stem": "काँच को गहरा नीला रंग कौन-सा यौगिक देता है?",
+   "options": [
+    "मैंगनीज डाइऑक्साइड",
+    "क्रोमियम ऑक्साइड",
+    "कोबाल्ट ऑक्साइड",
+    "फेरस सल्फेट"
+   ],
+   "explanation": "क्रोमियम ऑक्साइड हरा रंग देता है।"
+  },
+  "pa": {
+   "stem": "ਕੱਚ ਨੂੰ ਗੂੜ੍ਹਾ ਨੀਲਾ ਰੰਗ ਕਿਹੜਾ ਯੋਗਿਕ ਦਿੰਦਾ ਹੈ?",
+   "options": [
+    "ਮੈਂਗਨੀਜ਼ ਡਾਈਆਕਸਾਈਡ",
+    "ਕ੍ਰੋਮੀਅਮ ਆਕਸਾਈਡ",
+    "ਕੋਬਾਲਟ ਆਕਸਾਈਡ",
+    "ਫੈਰਸ ਸਲਫੇਟ"
+   ],
+   "explanation": "ਕ੍ਰੋਮੀਅਮ ਆਕਸਾਈਡ ਹਰਾ ਰੰਗ ਦਿੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-018-REV-038": {
+  "en": {
+   "stem": "Which chemical is commonly used for cloud seeding to cause artificial rain?",
+   "options": [
+    "Silver nitrate",
+    "Silver iodide",
+    "Potassium nitrate",
+    "Calcium carbonate"
+   ],
+   "explanation": "Water collects and freezes around its crystals. Dry ice is also used."
+  },
+  "hi": {
+   "stem": "कृत्रिम वर्षा के लिए मेघ बीजन में सामान्यतः कौन-सा रसायन प्रयुक्त होता है?",
+   "options": [
+    "सिल्वर नाइट्रेट",
+    "सिल्वर आयोडाइड",
+    "पोटैशियम नाइट्रेट",
+    "कैल्शियम कार्बोनेट"
+   ],
+   "explanation": "इसके क्रिस्टलों पर जल जमा होकर जमता है। शुष्क बर्फ भी प्रयुक्त होती है।"
+  },
+  "pa": {
+   "stem": "ਬਣਾਉਟੀ ਮੀਂਹ ਲਈ ਬੱਦਲ ਬੀਜਣ ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜਾ ਰਸਾਇਣ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਿਲਵਰ ਨਾਈਟ੍ਰੇਟ",
+    "ਸਿਲਵਰ ਆਇਓਡਾਈਡ",
+    "ਪੋਟਾਸ਼ੀਅਮ ਨਾਈਟ੍ਰੇਟ",
+    "ਕੈਲਸ਼ੀਅਮ ਕਾਰਬੋਨੇਟ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਕ੍ਰਿਸਟਲਾਂ ਉੱਤੇ ਪਾਣੀ ਜੰਮਦਾ ਹੈ। ਸੁੱਕੀ ਬਰਫ਼ ਵੀ ਵਰਤੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-018-REV-048": {
+  "en": {
+   "stem": "The red colour in fireworks comes from the salts of",
+   "options": [
+    "barium",
+    "sodium",
+    "copper",
+    "strontium"
+   ],
+   "explanation": "Barium gives green, sodium gives yellow and copper gives blue."
+  },
+  "hi": {
+   "stem": "आतिशबाजी में लाल रंग किसके लवणों से आता है?",
+   "options": [
+    "बेरियम",
+    "सोडियम",
+    "ताँबा",
+    "स्ट्रॉन्शियम"
+   ],
+   "explanation": "बेरियम से हरा, सोडियम से पीला और ताँबे से नीला रंग आता है।"
+  },
+  "pa": {
+   "stem": "ਆਤਿਸ਼ਬਾਜ਼ੀ ਵਿੱਚ ਲਾਲ ਰੰਗ ਕਿਸ ਦੇ ਲੂਣਾਂ ਤੋਂ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਬੇਰੀਅਮ",
+    "ਸੋਡੀਅਮ",
+    "ਤਾਂਬਾ",
+    "ਸਟ੍ਰਾਂਸ਼ੀਅਮ"
+   ],
+   "explanation": "ਬੇਰੀਅਮ ਤੋਂ ਹਰਾ, ਸੋਡੀਅਮ ਤੋਂ ਪੀਲਾ ਅਤੇ ਤਾਂਬੇ ਤੋਂ ਨੀਲਾ ਰੰਗ ਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-018-REV-049": {
+  "en": {
+   "stem": "Which gas leaked in the Bhopal disaster of 1984?",
+   "options": [
+    "Methyl isocyanate",
+    "Phosgene",
+    "Chlorine",
+    "Ammonia"
+   ],
+   "explanation": "It leaked from the Union Carbide pesticide plant on the night of 2–3 December."
+  },
+  "hi": {
+   "stem": "1984 की भोपाल त्रासदी में कौन-सी गैस रिसी थी?",
+   "options": [
+    "मिथाइल आइसोसाइनेट",
+    "फॉस्जीन",
+    "क्लोरीन",
+    "अमोनिया"
+   ],
+   "explanation": "यह 2–3 दिसंबर की रात यूनियन कार्बाइड के कीटनाशक संयंत्र से रिसी थी।"
+  },
+  "pa": {
+   "stem": "1984 ਦੇ ਭੋਪਾਲ ਦੁਖਾਂਤ ਵਿੱਚ ਕਿਹੜੀ ਗੈਸ ਲੀਕ ਹੋਈ ਸੀ?",
+   "options": [
+    "ਮਿਥਾਈਲ ਆਈਸੋਸਾਇਆਨੇਟ",
+    "ਫਾਸਜੀਨ",
+    "ਕਲੋਰੀਨ",
+    "ਅਮੋਨੀਆ"
+   ],
+   "explanation": "ਇਹ 2–3 ਦਸੰਬਰ ਦੀ ਰਾਤ ਯੂਨੀਅਨ ਕਾਰਬਾਈਡ ਦੇ ਕੀਟਨਾਸ਼ਕ ਕਾਰਖਾਨੇ ਤੋਂ ਲੀਕ ਹੋਈ ਸੀ।"
+  }
+ },
+ "SCI-CP-018-REV-050": {
+  "en": {
+   "stem": "What is the approximate nitrogen content of urea fertilizer?",
+   "options": [
+    "21%",
+    "46%",
+    "18%",
+    "60%"
+   ],
+   "explanation": "It is the highest among common solid nitrogen fertilizers. DAP has about 18% nitrogen."
+  },
+  "hi": {
+   "stem": "यूरिया उर्वरक में नाइट्रोजन की मात्रा लगभग कितनी होती है?",
+   "options": [
+    "21%",
+    "46%",
+    "18%",
+    "60%"
+   ],
+   "explanation": "सामान्य ठोस नाइट्रोजन उर्वरकों में यह सबसे अधिक है। डीएपी में लगभग 18% नाइट्रोजन होती है।"
+  },
+  "pa": {
+   "stem": "ਯੂਰੀਆ ਖਾਦ ਵਿੱਚ ਨਾਈਟ੍ਰੋਜਨ ਦੀ ਮਾਤਰਾ ਲਗਭਗ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "21%",
+    "46%",
+    "18%",
+    "60%"
+   ],
+   "explanation": "ਆਮ ਠੋਸ ਨਾਈਟ੍ਰੋਜਨ ਖਾਦਾਂ ਵਿੱਚ ਇਹ ਸਭ ਤੋਂ ਵੱਧ ਹੈ। ਡੀ.ਏ.ਪੀ. ਵਿੱਚ ਲਗਭਗ 18% ਨਾਈਟ੍ਰੋਜਨ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-018-REV-052": {
+  "en": {
+   "stem": "What is the chemical name of aspirin?",
+   "options": [
+    "Salicylic acid",
+    "Ascorbic acid",
+    "Benzoic acid",
+    "Acetylsalicylic acid"
+   ],
+   "explanation": "It relieves pain and fever. Ascorbic acid is vitamin C."
+  },
+  "hi": {
+   "stem": "एस्पिरिन का रासायनिक नाम क्या है?",
+   "options": [
+    "सैलिसिलिक अम्ल",
+    "एस्कॉर्बिक अम्ल",
+    "बेंजोइक अम्ल",
+    "एसिटाइल सैलिसिलिक अम्ल"
+   ],
+   "explanation": "यह दर्द और बुखार में प्रयुक्त होती है। एस्कॉर्बिक अम्ल विटामिन C है।"
+  },
+  "pa": {
+   "stem": "ਐਸਪਰੀਨ ਦਾ ਰਸਾਇਣਕ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "ਸੈਲੀਸਿਲਿਕ ਤੇਜ਼ਾਬ",
+    "ਐਸਕੋਰਬਿਕ ਤੇਜ਼ਾਬ",
+    "ਬੈਂਜ਼ੋਇਕ ਤੇਜ਼ਾਬ",
+    "ਐਸੀਟਾਈਲ ਸੈਲੀਸਿਲਿਕ ਤੇਜ਼ਾਬ"
+   ],
+   "explanation": "ਇਹ ਦਰਦ ਅਤੇ ਬੁਖ਼ਾਰ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ। ਐਸਕੋਰਬਿਕ ਤੇਜ਼ਾਬ ਵਿਟਾਮਿਨ C ਹੈ।"
+  }
+ },
+ "SCI-CP-018-REV-055": {
+  "en": {
+   "stem": "Which substance is used to bleach wood pulp and hair, and also as an antiseptic?",
+   "options": [
+    "Sodium chloride",
+    "Calcium oxide",
+    "Hydrogen peroxide",
+    "Ammonium chloride"
+   ],
+   "explanation": "It breaks down into water and oxygen, so it is kept in dark bottles."
+  },
+  "hi": {
+   "stem": "लकड़ी की लुगदी और बालों के विरंजन तथा रोगाणुरोधी के रूप में क्या प्रयुक्त होता है?",
+   "options": [
+    "सोडियम क्लोराइड",
+    "कैल्शियम ऑक्साइड",
+    "हाइड्रोजन परॉक्साइड",
+    "अमोनियम क्लोराइड"
+   ],
+   "explanation": "यह जल और ऑक्सीजन में टूट जाता है, इसलिए इसे गहरे रंग की बोतल में रखते हैं।"
+  },
+  "pa": {
+   "stem": "ਲੱਕੜ ਦੇ ਗੁੱਦੇ ਅਤੇ ਵਾਲਾਂ ਦਾ ਰੰਗ ਕੱਟਣ ਲਈ ਅਤੇ ਰੋਗਾਣੂ-ਨਾਸ਼ਕ ਵਜੋਂ ਕੀ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਸੋਡੀਅਮ ਕਲੋਰਾਈਡ",
+    "ਕੈਲਸ਼ੀਅਮ ਆਕਸਾਈਡ",
+    "ਹਾਈਡ੍ਰੋਜਨ ਪਰਆਕਸਾਈਡ",
+    "ਅਮੋਨੀਅਮ ਕਲੋਰਾਈਡ"
+   ],
+   "explanation": "ਇਹ ਪਾਣੀ ਅਤੇ ਆਕਸੀਜਨ ਵਿੱਚ ਟੁੱਟ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ ਇਸ ਨੂੰ ਗੂੜ੍ਹੇ ਰੰਗ ਦੀ ਬੋਤਲ ਵਿੱਚ ਰੱਖਦੇ ਹਨ।"
+  }
+ },
+ "SCI-CP-018-REV-056": {
+  "en": {
+   "stem": "Teflon is a polymer of",
+   "options": [
+    "vinyl chloride",
+    "styrene",
+    "ethene",
+    "tetrafluoroethene"
+   ],
+   "explanation": "PVC is made from vinyl chloride and polythene from ethene."
+  },
+  "hi": {
+   "stem": "टेफ्लॉन किसका बहुलक है?",
+   "options": [
+    "विनाइल क्लोराइड",
+    "स्टाइरीन",
+    "एथीन",
+    "टेट्राफ्लोरोएथीन"
+   ],
+   "explanation": "पीवीसी विनाइल क्लोराइड से और पॉलिथीन एथीन से बनती है।"
+  },
+  "pa": {
+   "stem": "ਟੈਫਲਾਨ ਕਿਸ ਦਾ ਪੌਲੀਮਰ ਹੈ?",
+   "options": [
+    "ਵਿਨਾਈਲ ਕਲੋਰਾਈਡ",
+    "ਸਟਾਈਰੀਨ",
+    "ਈਥੀਨ",
+    "ਟੈਟਰਾਫਲੋਰੋਈਥੀਨ"
+   ],
+   "explanation": "ਪੀ.ਵੀ.ਸੀ. ਵਿਨਾਈਲ ਕਲੋਰਾਈਡ ਤੋਂ ਅਤੇ ਪੌਲੀਥੀਨ ਈਥੀਨ ਤੋਂ ਬਣਦੀ ਹੈ।"
+  }
+ },
+ "SCI-CP-018-REV-057": {
+  "en": {
+   "stem": "Slow cooling of glass to remove internal strain is called",
+   "options": [
+    "annealing",
+    "galvanizing",
+    "vulcanization",
+    "calcination"
+   ],
+   "explanation": "Glass cooled quickly becomes brittle and breaks easily."
+  },
+  "hi": {
+   "stem": "आंतरिक तनाव दूर करने के लिए काँच को धीरे-धीरे ठंडा करना क्या कहलाता है?",
+   "options": [
+    "अनीलन",
+    "गैल्वनीकरण",
+    "वल्कनीकरण",
+    "निस्तापन"
+   ],
+   "explanation": "तेजी से ठंडा किया गया काँच भंगुर होता है और आसानी से टूटता है।"
+  },
+  "pa": {
+   "stem": "ਅੰਦਰੂਨੀ ਤਣਾਅ ਦੂਰ ਕਰਨ ਲਈ ਕੱਚ ਨੂੰ ਹੌਲੀ-ਹੌਲੀ ਠੰਢਾ ਕਰਨਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਐਨੀਲਿੰਗ",
+    "ਗੈਲਵੇਨਾਈਜ਼ੇਸ਼ਨ",
+    "ਵਲਕਨਾਈਜ਼ੇਸ਼ਨ",
+    "ਕੈਲਸੀਨੇਸ਼ਨ"
+   ],
+   "explanation": "ਤੇਜ਼ੀ ਨਾਲ ਠੰਢਾ ਕੀਤਾ ਕੱਚ ਭੁਰਭੁਰਾ ਹੁੰਦਾ ਹੈ ਅਤੇ ਸੌਖਿਆਂ ਟੁੱਟਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-018-REV-059": {
+  "en": {
+   "stem": "What are the main raw materials of Portland cement?",
+   "options": [
+    "Sand and soda",
+    "Gypsum and coal",
+    "Limestone and clay",
+    "Marble and iron"
+   ],
+   "explanation": "They are heated in a kiln to form clinker."
+  },
+  "hi": {
+   "stem": "पोर्टलैंड सीमेंट के मुख्य कच्चे पदार्थ क्या हैं?",
+   "options": [
+    "रेत और सोडा",
+    "जिप्सम और कोयला",
+    "चूना पत्थर और चिकनी मिट्टी",
+    "संगमरमर और लोहा"
+   ],
+   "explanation": "इन्हें भट्ठी में गर्म करके क्लिंकर बनाया जाता है।"
+  },
+  "pa": {
+   "stem": "ਪੋਰਟਲੈਂਡ ਸੀਮਿੰਟ ਦਾ ਮੁੱਖ ਕੱਚਾ ਮਾਲ ਕੀ ਹੈ?",
+   "options": [
+    "ਰੇਤ ਅਤੇ ਸੋਡਾ",
+    "ਜਿਪਸਮ ਅਤੇ ਕੋਲਾ",
+    "ਚੂਨੇ ਦਾ ਪੱਥਰ ਅਤੇ ਚੀਕਣੀ ਮਿੱਟੀ",
+    "ਸੰਗਮਰਮਰ ਅਤੇ ਲੋਹਾ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਨੂੰ ਭੱਠੀ ਵਿੱਚ ਗਰਮ ਕਰਕੇ ਕਲਿੰਕਰ ਬਣਾਇਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-CP-018-REV-060": {
+  "en": {
+   "stem": "Natural rubber is a polymer of",
+   "options": [
+    "ethene",
+    "styrene",
+    "chloroprene",
+    "isoprene"
+   ],
+   "explanation": "Neoprene, a synthetic rubber, is a polymer of chloroprene."
+  },
+  "hi": {
+   "stem": "प्राकृतिक रबड़ किसका बहुलक है?",
+   "options": [
+    "एथीन",
+    "स्टाइरीन",
+    "क्लोरोप्रीन",
+    "आइसोप्रीन"
+   ],
+   "explanation": "संश्लेषित रबड़ नियोप्रीन क्लोरोप्रीन का बहुलक है।"
+  },
+  "pa": {
+   "stem": "ਕੁਦਰਤੀ ਰਬੜ ਕਿਸ ਦਾ ਪੌਲੀਮਰ ਹੈ?",
+   "options": [
+    "ਈਥੀਨ",
+    "ਸਟਾਈਰੀਨ",
+    "ਕਲੋਰੋਪ੍ਰੀਨ",
+    "ਆਈਸੋਪ੍ਰੀਨ"
+   ],
+   "explanation": "ਬਣਾਉਟੀ ਰਬੜ ਨੀਓਪ੍ਰੀਨ ਕਲੋਰੋਪ੍ਰੀਨ ਦਾ ਪੌਲੀਮਰ ਹੈ।"
+  }
+ },
  "SCI-PHYS-V2-SCI-CP-001-PAIR-A01-A21": {
   "en": {
    "stem": "The mole is the SI base unit of which quantity?",
