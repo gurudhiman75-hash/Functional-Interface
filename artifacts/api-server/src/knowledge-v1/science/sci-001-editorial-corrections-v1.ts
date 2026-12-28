@@ -1,3 +1,4 @@
+import punjabiReviewedJson from "./sci-001-punjabi-reviewed-text-v1.json";
 import correctionsJson from "./sci-001-editorial-corrections-v1.json";
 import { applySciHindiWordingV1, applySciPunjabiVocabularyV1 } from "./sci-001-punjabi-vocabulary-v1";
 import type { ScienceFinalLocalizedQuestionV1, ScienceLocaleV1 } from "./science-final-multilingual-corpus-v1";
@@ -22,6 +23,13 @@ export const SCI_001_EDITORIAL_CORRECTIONS_V1 = correctionsJson as Readonly<
 
 export const SCI_001_ADDED_TOPIC_SOURCE_ID_V1 = "SCI-EDITORIAL-ADDED-TOPIC-2026-12" as const;
 
+/**
+ * Punjabi sentences whose grammar had to change with the wording (cell: ਕੋਸ਼ਿਕਾ, feminine, to ਸੈੱਲ,
+ * masculine; respiration: ਸ਼ਵਾਸ to ਸਾਹ ਕਿਰਿਆ). Keys: s = stem, 0-3 = option as served, e = explanation.
+ */
+type ReviewedPunjabiV1 = Readonly<Partial<Record<"s" | "0" | "1" | "2" | "3" | "e", string>>>;
+const REVIEWED_PUNJABI = punjabiReviewedJson as Readonly<Record<string, ReviewedPunjabiV1>>;
+
 const POLISH = {
   en: (text: string) => text,
   hi: applySciHindiWordingV1,
@@ -32,13 +40,19 @@ const POLISH = {
 export function applySciEditorialV1(question: ScienceFinalLocalizedQuestionV1): ScienceFinalLocalizedQuestionV1 {
   const correction = SCI_001_EDITORIAL_CORRECTIONS_V1[question.englishQuestionId]?.[question.locale];
   const polish = POLISH[question.locale];
-  const options = Object.freeze((correction?.options ?? question.options).map(polish));
+  const reviewed: ReviewedPunjabiV1 | undefined =
+    question.locale === "pa" && !correction ? REVIEWED_PUNJABI[question.englishQuestionId] : undefined;
+  const options = Object.freeze(
+    (correction?.options ?? question.options).map((option, index) =>
+      polish(reviewed?.[String(index) as "0" | "1" | "2" | "3"] ?? option),
+    ),
+  );
   return Object.freeze({
     ...question,
-    stem: polish(correction?.stem ?? question.stem),
+    stem: polish(correction?.stem ?? reviewed?.s ?? question.stem),
     options,
     canonicalAnswer: options[question.correctIndex]!,
-    explanation: polish(correction?.explanation ?? question.explanation),
+    explanation: polish(correction?.explanation ?? reviewed?.e ?? question.explanation),
     ...(correction
       ? {
           sourceIds: Object.freeze([SCI_001_ADDED_TOPIC_SOURCE_ID_V1]),
