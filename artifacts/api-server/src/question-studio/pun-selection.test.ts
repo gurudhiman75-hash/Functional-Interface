@@ -145,3 +145,36 @@ test("CP002 preserves a spelling pair across verdicts and detects a concurrent e
   const q={questionId:"PUN-001-CP002-F07-x",authorityIds:["a","b"],stem:"1",generationSeed:1};
   assert.throws(()=>checkPunBatch([key(q)],[{...q,authorityIds:["b","a"],stem:"2",generationSeed:10}]),{statusCode:409});
 });
+
+
+test("CP003 source keys ignore distractor and pair order",()=>{
+  const q={questionId:"PUN-001-CP003-F10-example",authorityIds:["a","b"],stem:"first",options:["A","B","C","D"],correctIndex:0};
+  assert.throws(()=>checkPunBatch([key(q)],[{...q,authorityIds:["b","a"],stem:"second",options:["D","C","B","A"],correctIndex:3}]),{statusCode:409});
+  assert.notEqual(key(q),key({...q,authorityIds:["a","c"]}));
+});
+
+test("CP003 accumulated fresh history, all modes and fixed-family exhaustion",async()=>{
+  for(const difficulty of ["Easy","Medium","Hard","Mixed"]){
+    const history:string[]=[];
+    const families=new Set<string>();
+    for(let i=0;i<10;i++){
+      const req={...request,canonicalProblemId:"PUN-001-CP003",difficulty,seed:"cp003-audit-"+i,punExcludedKeys:[...history]};
+      const batch=await adapter.generate(req);
+      assert.equal(batch.questions.length,25);
+      assert.deepEqual(batch,await adapter.generate(req));
+      checkPunBatch(history,batch.questions);
+      for(const q of batch.questions){
+        assert.equal(q.cpId,"PUN-001-CP003");
+        if(difficulty!=="Mixed")assert.equal(q.difficulty,difficulty);
+        families.add(String(q.familyId));
+        history.push(key(q));
+      }
+    }
+    assert.equal(new Set(history).size,250);
+    if(difficulty==="Mixed")for(let i=1;i<=12;i++)assert(families.has("F"+String(i).padStart(2,"0")));
+  }
+  const req={...request,canonicalProblemId:"PUN-001-CP003-F03",difficulty:"Easy",count:4,seed:"cp003-f03",punExcludedKeys:[] as string[]};
+  const batch=await adapter.generate(req);
+  assert.equal(new Set(batch.questions.map(key)).size,4);
+  await assert.rejects(adapter.generate({...req,count:1,punExcludedKeys:batch.questions.map(key)}),{statusCode:409});
+});
