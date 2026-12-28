@@ -1,0 +1,4034 @@
+{
+ "PGK-001-CP001-Q004": {
+  "en": {
+   "stem": "Punjab covers about what share of India's total area?",
+   "options": [
+    "1.5%",
+    "3.5%",
+    "5%",
+    "8%"
+   ],
+   "explanation": "Its area is 50,362 sq km, while India's is about 32.87 lakh sq km."
+  },
+  "hi": {
+   "stem": "भारत के कुल क्षेत्रफल का लगभग कितना भाग पंजाब में है?",
+   "options": [
+    "1.5%",
+    "3.5%",
+    "5%",
+    "8%"
+   ],
+   "explanation": "पंजाब का क्षेत्रफल 50,362 वर्ग किमी और भारत का लगभग 32.87 लाख वर्ग किमी है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਕੁੱਲ ਰਕਬੇ ਦਾ ਲਗਭਗ ਕਿੰਨਾ ਹਿੱਸਾ ਪੰਜਾਬ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "1.5%",
+    "3.5%",
+    "5%",
+    "8%"
+   ],
+   "explanation": "ਪੰਜਾਬ ਦਾ ਰਕਬਾ 50,362 ਵਰਗ ਕਿਲੋਮੀਟਰ ਅਤੇ ਭਾਰਤ ਦਾ ਲਗਭਗ 32.87 ਲੱਖ ਵਰਗ ਕਿਲੋਮੀਟਰ ਹੈ।"
+  }
+ },
+ "PGK-001-CP001-Q005": {
+  "en": {
+   "stem": "Which flower is the state flower of Punjab?",
+   "options": [
+    "Marigold",
+    "Lotus",
+    "Rose",
+    "Gladiolus"
+   ],
+   "explanation": "It is also called the sword lily because of the shape of its leaves."
+  },
+  "hi": {
+   "stem": "पंजाब का राज्य पुष्प कौन-सा है?",
+   "options": [
+    "गेंदा",
+    "कमल",
+    "गुलाब",
+    "ग्लेडियोलस"
+   ],
+   "explanation": "पत्तियों के तलवार जैसे आकार के कारण इसे 'सोर्ड लिली' भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦਾ ਰਾਜ ਫੁੱਲ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਗੇਂਦਾ",
+    "ਕਮਲ",
+    "ਗੁਲਾਬ",
+    "ਗਲੈਡੀਓਲਸ"
+   ],
+   "explanation": "ਪੱਤਿਆਂ ਦੀ ਤਲਵਾਰ ਵਰਗੀ ਸ਼ਕਲ ਕਰਕੇ ਇਸ ਨੂੰ 'ਸੋਰਡ ਲਿਲੀ' ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "PGK-001-CP001-Q018": {
+  "en": {
+   "stem": "What is the length of Punjab's border with Pakistan?",
+   "options": [
+    "553 km",
+    "253 km",
+    "853 km",
+    "1,070 km"
+   ],
+   "explanation": "The Radcliffe Line of 1947 forms this border."
+  },
+  "hi": {
+   "stem": "पाकिस्तान के साथ पंजाब की सीमा कितनी लंबी है?",
+   "options": [
+    "553 किमी",
+    "253 किमी",
+    "853 किमी",
+    "1,070 किमी"
+   ],
+   "explanation": "यह सीमा 1947 की रेडक्लिफ रेखा से बनी।"
+  },
+  "pa": {
+   "stem": "ਪਾਕਿਸਤਾਨ ਨਾਲ ਪੰਜਾਬ ਦੀ ਸਰਹੱਦ ਕਿੰਨੀ ਲੰਮੀ ਹੈ?",
+   "options": [
+    "553 ਕਿਲੋਮੀਟਰ",
+    "253 ਕਿਲੋਮੀਟਰ",
+    "853 ਕਿਲੋਮੀਟਰ",
+    "1,070 ਕਿਲੋਮੀਟਰ"
+   ],
+   "explanation": "ਇਹ ਸਰਹੱਦ 1947 ਦੀ ਰੈਡਕਲਿਫ਼ ਲਕੀਰ ਨਾਲ ਬਣੀ।"
+  }
+ },
+ "PGK-001-CP001-Q022": {
+  "en": {
+   "stem": "How many districts of Punjab touch the border with Pakistan?",
+   "options": [
+    "6",
+    "4",
+    "8",
+    "10"
+   ],
+   "explanation": "They are Pathankot, Gurdaspur, Amritsar, Tarn Taran, Ferozepur and Fazilka."
+  },
+  "hi": {
+   "stem": "पंजाब के कितने जिले पाकिस्तान की सीमा से लगते हैं?",
+   "options": [
+    "6",
+    "4",
+    "8",
+    "10"
+   ],
+   "explanation": "ये हैं पठानकोट, गुरदासपुर, अमृतसर, तरनतारन, फिरोजपुर और फाजिल्का।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਕਿੰਨੇ ਜ਼ਿਲ੍ਹੇ ਪਾਕਿਸਤਾਨ ਦੀ ਸਰਹੱਦ ਨਾਲ ਲੱਗਦੇ ਹਨ?",
+   "options": [
+    "6",
+    "4",
+    "8",
+    "10"
+   ],
+   "explanation": "ਇਹ ਹਨ ਪਠਾਨਕੋਟ, ਗੁਰਦਾਸਪੁਰ, ਅੰਮ੍ਰਿਤਸਰ, ਤਰਨ ਤਾਰਨ, ਫ਼ਿਰੋਜ਼ਪੁਰ ਅਤੇ ਫ਼ਾਜ਼ਿਲਕਾ।"
+  }
+ },
+ "PGK-001-CP001-Q023": {
+  "en": {
+   "stem": "Which city was the capital of Indian Punjab before Chandigarh?",
+   "options": [
+    "Jalandhar",
+    "Shimla",
+    "Patiala",
+    "Ambala"
+   ],
+   "explanation": "Lahore, the old capital, had gone to Pakistan in 1947."
+  },
+  "hi": {
+   "stem": "चंडीगढ़ से पहले भारतीय पंजाब की राजधानी कौन-सी थी?",
+   "options": [
+    "जालंधर",
+    "शिमला",
+    "पटियाला",
+    "अंबाला"
+   ],
+   "explanation": "पुरानी राजधानी लाहौर 1947 में पाकिस्तान में चली गई थी।"
+  },
+  "pa": {
+   "stem": "ਚੰਡੀਗੜ੍ਹ ਤੋਂ ਪਹਿਲਾਂ ਭਾਰਤੀ ਪੰਜਾਬ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਸੀ?",
+   "options": [
+    "ਜਲੰਧਰ",
+    "ਸ਼ਿਮਲਾ",
+    "ਪਟਿਆਲਾ",
+    "ਅੰਬਾਲਾ"
+   ],
+   "explanation": "ਪੁਰਾਣੀ ਰਾਜਧਾਨੀ ਲਾਹੌਰ 1947 ਵਿੱਚ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਚਲੀ ਗਈ ਸੀ।"
+  }
+ },
+ "PGK-001-CP001-Q024": {
+  "en": {
+   "stem": "The name 'Punjab' comes from which language?",
+   "options": [
+    "Persian",
+    "Sanskrit",
+    "Greek",
+    "Turkish"
+   ],
+   "explanation": "'Panj' means five and 'aab' means water."
+  },
+  "hi": {
+   "stem": "'पंजाब' नाम किस भाषा से आया है?",
+   "options": [
+    "फारसी",
+    "संस्कृत",
+    "यूनानी",
+    "तुर्की"
+   ],
+   "explanation": "'पंज' का अर्थ पाँच और 'आब' का अर्थ पानी है।"
+  },
+  "pa": {
+   "stem": "'ਪੰਜਾਬ' ਨਾਂ ਕਿਹੜੀ ਭਾਸ਼ਾ ਤੋਂ ਆਇਆ ਹੈ?",
+   "options": [
+    "ਫ਼ਾਰਸੀ",
+    "ਸੰਸਕ੍ਰਿਤ",
+    "ਯੂਨਾਨੀ",
+    "ਤੁਰਕੀ"
+   ],
+   "explanation": "'ਪੰਜ' ਦਾ ਅਰਥ ਪੰਜ ਅਤੇ 'ਆਬ' ਦਾ ਅਰਥ ਪਾਣੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP001-Q033": {
+  "en": {
+   "stem": "Which State lies to the south-west of Punjab?",
+   "options": [
+    "Gujarat",
+    "Rajasthan",
+    "Himachal Pradesh",
+    "Uttar Pradesh"
+   ],
+   "explanation": "Sri Ganganagar and Hanumangarh are the nearest districts there."
+  },
+  "hi": {
+   "stem": "पंजाब के दक्षिण-पश्चिम में कौन-सा राज्य है?",
+   "options": [
+    "गुजरात",
+    "राजस्थान",
+    "हिमाचल प्रदेश",
+    "उत्तर प्रदेश"
+   ],
+   "explanation": "वहाँ के सबसे निकट जिले श्रीगंगानगर और हनुमानगढ़ हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਦੱਖਣ-ਪੱਛਮ ਵਿੱਚ ਕਿਹੜਾ ਰਾਜ ਹੈ?",
+   "options": [
+    "ਗੁਜਰਾਤ",
+    "ਰਾਜਸਥਾਨ",
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਉੱਥੋਂ ਦੇ ਸਭ ਤੋਂ ਨੇੜਲੇ ਜ਼ਿਲ੍ਹੇ ਸ੍ਰੀ ਗੰਗਾਨਗਰ ਅਤੇ ਹਨੂੰਮਾਨਗੜ੍ਹ ਹਨ।"
+  }
+ },
+ "PGK-001-CP001-Q034": {
+  "en": {
+   "stem": "What is the area of the Union Territory of Chandigarh?",
+   "options": [
+    "54 sq km",
+    "214 sq km",
+    "114 sq km",
+    "414 sq km"
+   ],
+   "explanation": "It is one of the smallest Union Territories; only Lakshadweep is smaller."
+  },
+  "hi": {
+   "stem": "केंद्र शासित प्रदेश चंडीगढ़ का क्षेत्रफल कितना है?",
+   "options": [
+    "54 वर्ग किमी",
+    "214 वर्ग किमी",
+    "114 वर्ग किमी",
+    "414 वर्ग किमी"
+   ],
+   "explanation": "यह सबसे छोटे केंद्र शासित प्रदेशों में है; केवल लक्षद्वीप इससे छोटा है।"
+  },
+  "pa": {
+   "stem": "ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ ਚੰਡੀਗੜ੍ਹ ਦਾ ਰਕਬਾ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "54 ਵਰਗ ਕਿਲੋਮੀਟਰ",
+    "214 ਵਰਗ ਕਿਲੋਮੀਟਰ",
+    "114 ਵਰਗ ਕਿਲੋਮੀਟਰ",
+    "414 ਵਰਗ ਕਿਲੋਮੀਟਰ"
+   ],
+   "explanation": "ਇਹ ਸਭ ਤੋਂ ਛੋਟੇ ਕੇਂਦਰ ਸ਼ਾਸਿਤ ਪ੍ਰਦੇਸ਼ਾਂ ਵਿੱਚੋਂ ਹੈ; ਸਿਰਫ਼ ਲਕਸ਼ਦੀਪ ਇਸ ਤੋਂ ਛੋਟਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP001-Q035": {
+  "en": {
+   "stem": "Which of these States does NOT share a border with Punjab?",
+   "options": [
+    "Himachal Pradesh",
+    "Haryana",
+    "Uttarakhand",
+    "Rajasthan"
+   ],
+   "explanation": "Punjab's neighbours in India are Jammu and Kashmir, Himachal Pradesh, Haryana, Rajasthan and Chandigarh."
+  },
+  "hi": {
+   "stem": "इनमें से किस राज्य की सीमा पंजाब से नहीं लगती?",
+   "options": [
+    "हिमाचल प्रदेश",
+    "हरियाणा",
+    "उत्तराखंड",
+    "राजस्थान"
+   ],
+   "explanation": "भारत में पंजाब के पड़ोसी जम्मू-कश्मीर, हिमाचल प्रदेश, हरियाणा, राजस्थान और चंडीगढ़ हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਰਾਜ ਦੀ ਹੱਦ ਪੰਜਾਬ ਨਾਲ ਨਹੀਂ ਲੱਗਦੀ?",
+   "options": [
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਹਰਿਆਣਾ",
+    "ਉੱਤਰਾਖੰਡ",
+    "ਰਾਜਸਥਾਨ"
+   ],
+   "explanation": "ਭਾਰਤ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਗੁਆਂਢੀ ਜੰਮੂ-ਕਸ਼ਮੀਰ, ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼, ਹਰਿਆਣਾ, ਰਾਜਸਥਾਨ ਅਤੇ ਚੰਡੀਗੜ੍ਹ ਹਨ।"
+  }
+ },
+ "PGK-001-CP002-Q011": {
+  "en": {
+   "stem": "Which is the largest district of Punjab by area?",
+   "options": [
+    "Ludhiana",
+    "Amritsar",
+    "Patiala",
+    "Sangrur"
+   ],
+   "explanation": "It is also the most populous district in the 2011 Census."
+  },
+  "hi": {
+   "stem": "क्षेत्रफल में पंजाब का सबसे बड़ा जिला कौन-सा है?",
+   "options": [
+    "लुधियाना",
+    "अमृतसर",
+    "पटियाला",
+    "संगरूर"
+   ],
+   "explanation": "2011 की जनगणना में यह सबसे अधिक जनसंख्या वाला जिला भी है।"
+  },
+  "pa": {
+   "stem": "ਰਕਬੇ ਪੱਖੋਂ ਪੰਜਾਬ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਲੁਧਿਆਣਾ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਪਟਿਆਲਾ",
+    "ਸੰਗਰੂਰ"
+   ],
+   "explanation": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਵਿੱਚ ਇਹ ਸਭ ਤੋਂ ਵੱਧ ਆਬਾਦੀ ਵਾਲਾ ਜ਼ਿਲ੍ਹਾ ਵੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP002-Q026": {
+  "en": {
+   "stem": "Which three districts make up Faridkot division?",
+   "options": [
+    "Faridkot, Bathinda and Mansa",
+    "Faridkot, Moga and Fazilka",
+    "Faridkot, Barnala and Sangrur",
+    "Faridkot, Ferozepur and Moga"
+   ],
+   "explanation": "Moga, Fazilka and Ferozepur are in Ferozepur division."
+  },
+  "hi": {
+   "stem": "फरीदकोट मंडल में कौन-से तीन जिले हैं?",
+   "options": [
+    "फरीदकोट, बठिंडा और मानसा",
+    "फरीदकोट, मोगा और फाजिल्का",
+    "फरीदकोट, बरनाला और संगरूर",
+    "फरीदकोट, फिरोजपुर और मोगा"
+   ],
+   "explanation": "मोगा, फाजिल्का और फिरोजपुर, फिरोजपुर मंडल में हैं।"
+  },
+  "pa": {
+   "stem": "ਫ਼ਰੀਦਕੋਟ ਮੰਡਲ ਵਿੱਚ ਕਿਹੜੇ ਤਿੰਨ ਜ਼ਿਲ੍ਹੇ ਹਨ?",
+   "options": [
+    "ਫ਼ਰੀਦਕੋਟ, ਬਠਿੰਡਾ ਅਤੇ ਮਾਨਸਾ",
+    "ਫ਼ਰੀਦਕੋਟ, ਮੋਗਾ ਅਤੇ ਫ਼ਾਜ਼ਿਲਕਾ",
+    "ਫ਼ਰੀਦਕੋਟ, ਬਰਨਾਲਾ ਅਤੇ ਸੰਗਰੂਰ",
+    "ਫ਼ਰੀਦਕੋਟ, ਫ਼ਿਰੋਜ਼ਪੁਰ ਅਤੇ ਮੋਗਾ"
+   ],
+   "explanation": "ਮੋਗਾ, ਫ਼ਾਜ਼ਿਲਕਾ ਅਤੇ ਫ਼ਿਰੋਜ਼ਪੁਰ, ਫ਼ਿਰੋਜ਼ਪੁਰ ਮੰਡਲ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ "PGK-001-CP002-Q027": {
+  "en": {
+   "stem": "Which administrative division of Punjab has the most districts?",
+   "options": [
+    "Jalandhar",
+    "Patiala",
+    "Ferozepur",
+    "Rupnagar"
+   ],
+   "explanation": "It has seven districts, including Amritsar, Gurdaspur and Hoshiarpur."
+  },
+  "hi": {
+   "stem": "पंजाब के किस मंडल में सबसे अधिक जिले हैं?",
+   "options": [
+    "जालंधर",
+    "पटियाला",
+    "फिरोजपुर",
+    "रूपनगर"
+   ],
+   "explanation": "इसमें सात जिले हैं, जिनमें अमृतसर, गुरदासपुर और होशियारपुर भी हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੀ ਕਿਹੜੇ ਮੰਡਲ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਜ਼ਿਲ੍ਹੇ ਹਨ?",
+   "options": [
+    "ਜਲੰਧਰ",
+    "ਪਟਿਆਲਾ",
+    "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+    "ਰੂਪਨਗਰ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਸੱਤ ਜ਼ਿਲ੍ਹੇ ਹਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ, ਗੁਰਦਾਸਪੁਰ ਅਤੇ ਹੁਸ਼ਿਆਰਪੁਰ ਵੀ ਹਨ।"
+  }
+ },
+ "PGK-001-CP002-Q028": {
+  "en": {
+   "stem": "Fazilka district was carved out of which district in 2011?",
+   "options": [
+    "Sri Muktsar Sahib",
+    "Bathinda",
+    "Ferozepur",
+    "Faridkot"
+   ],
+   "explanation": "Pathankot was also made a district in July 2011."
+  },
+  "hi": {
+   "stem": "2011 में फाजिल्का जिला किस जिले से अलग किया गया?",
+   "options": [
+    "श्री मुक्तसर साहिब",
+    "बठिंडा",
+    "फिरोजपुर",
+    "फरीदकोट"
+   ],
+   "explanation": "पठानकोट भी जुलाई 2011 में जिला बना।"
+  },
+  "pa": {
+   "stem": "2011 ਵਿੱਚ ਫ਼ਾਜ਼ਿਲਕਾ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਤੋਂ ਵੱਖ ਕੀਤਾ ਗਿਆ?",
+   "options": [
+    "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+    "ਬਠਿੰਡਾ",
+    "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+    "ਫ਼ਰੀਦਕੋਟ"
+   ],
+   "explanation": "ਪਠਾਨਕੋਟ ਵੀ ਜੁਲਾਈ 2011 ਵਿੱਚ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ।"
+  }
+ },
+ "PGK-001-CP002-Q030": {
+  "en": {
+   "stem": "Who is the administrative head of a division in Punjab?",
+   "options": [
+    "Deputy Commissioner",
+    "Divisional Commissioner",
+    "Tehsildar",
+    "Sub-Divisional Magistrate"
+   ],
+   "explanation": "The Deputy Commissioner heads a district."
+  },
+  "hi": {
+   "stem": "पंजाब में मंडल (डिवीजन) का प्रशासनिक प्रमुख कौन होता है?",
+   "options": [
+    "उपायुक्त",
+    "मंडल आयुक्त",
+    "तहसीलदार",
+    "उप-मंडल मजिस्ट्रेट"
+   ],
+   "explanation": "जिले का प्रमुख उपायुक्त होता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਮੰਡਲ ਦਾ ਪ੍ਰਸ਼ਾਸਕੀ ਮੁਖੀ ਕੌਣ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਡਿਪਟੀ ਕਮਿਸ਼ਨਰ",
+    "ਡਿਵੀਜ਼ਨਲ ਕਮਿਸ਼ਨਰ",
+    "ਤਹਿਸੀਲਦਾਰ",
+    "ਉਪ ਮੰਡਲ ਮੈਜਿਸਟਰੇਟ"
+   ],
+   "explanation": "ਜ਼ਿਲ੍ਹੇ ਦਾ ਮੁਖੀ ਡਿਪਟੀ ਕਮਿਸ਼ਨਰ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP002-Q032": {
+  "en": {
+   "stem": "Which district of Punjab touches both Himachal Pradesh and Jammu and Kashmir?",
+   "options": [
+    "Hoshiarpur",
+    "Rupnagar",
+    "Amritsar",
+    "Pathankot"
+   ],
+   "explanation": "Pathankot is the gateway from Punjab to Jammu and Kashmir."
+  },
+  "hi": {
+   "stem": "पंजाब के किस जिले की सीमा हिमाचल प्रदेश और जम्मू-कश्मीर दोनों से लगती है?",
+   "options": [
+    "होशियारपुर",
+    "रूपनगर",
+    "अमृतसर",
+    "पठानकोट"
+   ],
+   "explanation": "पठानकोट पंजाब से जम्मू-कश्मीर जाने का प्रवेश द्वार है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੀ ਹੱਦ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਅਤੇ ਜੰਮੂ-ਕਸ਼ਮੀਰ ਦੋਵਾਂ ਨਾਲ ਲੱਗਦੀ ਹੈ?",
+   "options": [
+    "ਹੁਸ਼ਿਆਰਪੁਰ",
+    "ਰੂਪਨਗਰ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਪਠਾਨਕੋਟ"
+   ],
+   "explanation": "ਪਠਾਨਕੋਟ ਪੰਜਾਬ ਤੋਂ ਜੰਮੂ-ਕਸ਼ਮੀਰ ਜਾਣ ਦਾ ਲਾਂਘਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP002-Q033": {
+  "en": {
+   "stem": "Sri Muktsar Sahib was carved out of which district in 1995?",
+   "options": [
+    "Bathinda",
+    "Ferozepur",
+    "Sangrur",
+    "Faridkot"
+   ],
+   "explanation": "Moga was also separated from Faridkot in the same month."
+  },
+  "hi": {
+   "stem": "श्री मुक्तसर साहिब 1995 में किस जिले से अलग हुआ?",
+   "options": [
+    "बठिंडा",
+    "फिरोजपुर",
+    "संगरूर",
+    "फरीदकोट"
+   ],
+   "explanation": "उसी महीने मोगा भी फरीदकोट से अलग हुआ।"
+  },
+  "pa": {
+   "stem": "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ 1995 ਵਿੱਚ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਤੋਂ ਵੱਖ ਹੋਇਆ?",
+   "options": [
+    "ਬਠਿੰਡਾ",
+    "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+    "ਸੰਗਰੂਰ",
+    "ਫ਼ਰੀਦਕੋਟ"
+   ],
+   "explanation": "ਉਸੇ ਮਹੀਨੇ ਮੋਗਾ ਵੀ ਫ਼ਰੀਦਕੋਟ ਤੋਂ ਵੱਖ ਹੋਇਆ।"
+  }
+ },
+ "PGK-001-CP002-Q034": {
+  "en": {
+   "stem": "Which of these districts is part of Rupnagar division?",
+   "options": [
+    "Hoshiarpur",
+    "Patiala",
+    "Shaheed Bhagat Singh Nagar",
+    "Fatehgarh Sahib"
+   ],
+   "explanation": "The division has three districts: Rupnagar, SAS Nagar and SBS Nagar."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सा जिला रूपनगर मंडल में है?",
+   "options": [
+    "होशियारपुर",
+    "पटियाला",
+    "शहीद भगत सिंह नगर",
+    "फतेहगढ़ साहिब"
+   ],
+   "explanation": "इस मंडल में तीन जिले हैं: रूपनगर, साहिबजादा अजीत सिंह नगर और शहीद भगत सिंह नगर।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜ਼ਿਲ੍ਹਾ ਰੂਪਨਗਰ ਮੰਡਲ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਹੁਸ਼ਿਆਰਪੁਰ",
+    "ਪਟਿਆਲਾ",
+    "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+    "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ"
+   ],
+   "explanation": "ਇਸ ਮੰਡਲ ਵਿੱਚ ਤਿੰਨ ਜ਼ਿਲ੍ਹੇ ਹਨ: ਰੂਪਨਗਰ, ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਅਤੇ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ।"
+  }
+ },
+ "PGK-001-CP002-Q035": {
+  "en": {
+   "stem": "SAS Nagar (Mohali) is named after the eldest son of which Guru?",
+   "options": [
+    "Guru Tegh Bahadur",
+    "Guru Gobind Singh",
+    "Guru Hargobind",
+    "Guru Arjan Dev"
+   ],
+   "explanation": "Sahibzada Ajit Singh was martyred at Chamkaur."
+  },
+  "hi": {
+   "stem": "एसएएस नगर (मोहाली) का नाम किस गुरु के सबसे बड़े पुत्र पर है?",
+   "options": [
+    "गुरु तेग बहादुर",
+    "गुरु गोबिंद सिंह",
+    "गुरु हरगोबिंद",
+    "गुरु अर्जन देव"
+   ],
+   "explanation": "साहिबजादा अजीत सिंह चमकौर में शहीद हुए।"
+  },
+  "pa": {
+   "stem": "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ (ਮੋਹਾਲੀ) ਦਾ ਨਾਂ ਕਿਹੜੇ ਗੁਰੂ ਸਾਹਿਬ ਦੇ ਸਭ ਤੋਂ ਵੱਡੇ ਪੁੱਤਰ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ?",
+   "options": [
+    "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ",
+    "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ",
+    "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਜੀ",
+    "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ"
+   ],
+   "explanation": "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਜੀ ਚਮਕੌਰ ਵਿੱਚ ਸ਼ਹੀਦ ਹੋਏ।"
+  }
+ },
+ "PGK-001-CP002-Q036": {
+  "en": {
+   "stem": "Which district of Punjab touches both Pakistan and Rajasthan?",
+   "options": [
+    "Fazilka",
+    "Bathinda",
+    "Ferozepur",
+    "Mansa"
+   ],
+   "explanation": "It lies in the south-western corner of the State."
+  },
+  "hi": {
+   "stem": "पंजाब के किस जिले की सीमा पाकिस्तान और राजस्थान दोनों से लगती है?",
+   "options": [
+    "फाजिल्का",
+    "बठिंडा",
+    "फिरोजपुर",
+    "मानसा"
+   ],
+   "explanation": "यह राज्य के दक्षिण-पश्चिमी कोने में है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੀ ਹੱਦ ਪਾਕਿਸਤਾਨ ਅਤੇ ਰਾਜਸਥਾਨ ਦੋਵਾਂ ਨਾਲ ਲੱਗਦੀ ਹੈ?",
+   "options": [
+    "ਫ਼ਾਜ਼ਿਲਕਾ",
+    "ਬਠਿੰਡਾ",
+    "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+    "ਮਾਨਸਾ"
+   ],
+   "explanation": "ਇਹ ਰਾਜ ਦੇ ਦੱਖਣ-ਪੱਛਮੀ ਕੋਨੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-CP002-Q040": {
+  "en": {
+   "stem": "Which district was Punjab's smallest by area after its creation in 2021?",
+   "options": [
+    "Malerkotla",
+    "Barnala",
+    "Pathankot",
+    "Kapurthala"
+   ],
+   "explanation": "It was carved out of Sangrur."
+  },
+  "hi": {
+   "stem": "2021 में बनने के बाद क्षेत्रफल में पंजाब का सबसे छोटा जिला कौन-सा रहा?",
+   "options": [
+    "मालेरकोटला",
+    "बरनाला",
+    "पठानकोट",
+    "कपूरथला"
+   ],
+   "explanation": "इसे संगरूर से अलग किया गया था।"
+  },
+  "pa": {
+   "stem": "2021 ਵਿੱਚ ਬਣਨ ਤੋਂ ਬਾਅਦ ਰਕਬੇ ਪੱਖੋਂ ਪੰਜਾਬ ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜਾ ਰਿਹਾ?",
+   "options": [
+    "ਮਾਲੇਰਕੋਟਲਾ",
+    "ਬਰਨਾਲਾ",
+    "ਪਠਾਨਕੋਟ",
+    "ਕਪੂਰਥਲਾ"
+   ],
+   "explanation": "ਇਹ ਸੰਗਰੂਰ ਤੋਂ ਵੱਖ ਕੀਤਾ ਗਿਆ ਸੀ।"
+  }
+ },
+ "PGK-001-CP003-Q004": {
+  "en": {
+   "stem": "Which of these districts is in the Majha region?",
+   "options": [
+    "Kapurthala",
+    "Moga",
+    "Hoshiarpur",
+    "Gurdaspur"
+   ],
+   "explanation": "Amritsar, Tarn Taran and Pathankot are the other Majha districts."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सा जिला माझा क्षेत्र में है?",
+   "options": [
+    "कपूरथला",
+    "मोगा",
+    "होशियारपुर",
+    "गुरदासपुर"
+   ],
+   "explanation": "माझा के अन्य जिले अमृतसर, तरनतारन और पठानकोट हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜ਼ਿਲ੍ਹਾ ਮਾਝਾ ਖੇਤਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਕਪੂਰਥਲਾ",
+    "ਮੋਗਾ",
+    "ਹੁਸ਼ਿਆਰਪੁਰ",
+    "ਗੁਰਦਾਸਪੁਰ"
+   ],
+   "explanation": "ਮਾਝੇ ਦੇ ਹੋਰ ਜ਼ਿਲ੍ਹੇ ਅੰਮ੍ਰਿਤਸਰ, ਤਰਨ ਤਾਰਨ ਅਤੇ ਪਠਾਨਕੋਟ ਹਨ।"
+  }
+ },
+ "PGK-001-CP003-Q005": {
+  "en": {
+   "stem": "Which is the largest of the three regions of Punjab?",
+   "options": [
+    "Majha",
+    "Doaba",
+    "Malwa",
+    "Kandi"
+   ],
+   "explanation": "It lies south of the Sutlej and covers more than half of the State."
+  },
+  "hi": {
+   "stem": "पंजाब के तीन क्षेत्रों में सबसे बड़ा कौन-सा है?",
+   "options": [
+    "माझा",
+    "दोआबा",
+    "मालवा",
+    "कंडी"
+   ],
+   "explanation": "यह सतलुज के दक्षिण में है और राज्य के आधे से अधिक भाग में फैला है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਤਿੰਨ ਖੇਤਰਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਵੱਡਾ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਮਾਝਾ",
+    "ਦੁਆਬਾ",
+    "ਮਾਲਵਾ",
+    "ਕੰਢੀ"
+   ],
+   "explanation": "ਇਹ ਸਤਲੁਜ ਦੇ ਦੱਖਣ ਵਿੱਚ ਹੈ ਅਤੇ ਰਾਜ ਦੇ ਅੱਧੇ ਤੋਂ ਵੱਧ ਹਿੱਸੇ ਵਿੱਚ ਫੈਲਿਆ ਹੈ।"
+  }
+ },
+ "PGK-001-CP003-Q022": {
+  "en": {
+   "stem": "Which river separates the Malwa region from the Doaba region?",
+   "options": [
+    "Beas",
+    "Sutlej",
+    "Ravi",
+    "Ghaggar"
+   ],
+   "explanation": "The Beas separates Doaba from Majha."
+  },
+  "hi": {
+   "stem": "मालवा को दोआबा से कौन-सी नदी अलग करती है?",
+   "options": [
+    "ब्यास",
+    "सतलुज",
+    "रावी",
+    "घग्गर"
+   ],
+   "explanation": "ब्यास दोआबा को माझा से अलग करती है।"
+  },
+  "pa": {
+   "stem": "ਮਾਲਵੇ ਨੂੰ ਦੁਆਬੇ ਤੋਂ ਕਿਹੜਾ ਦਰਿਆ ਵੱਖ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਬਿਆਸ",
+    "ਸਤਲੁਜ",
+    "ਰਾਵੀ",
+    "ਘੱਗਰ"
+   ],
+   "explanation": "ਬਿਆਸ ਦੁਆਬੇ ਨੂੰ ਮਾਝੇ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP003-Q023": {
+  "en": {
+   "stem": "Which region of Punjab lies between the Ravi and the Beas?",
+   "options": [
+    "Malwa",
+    "Doaba",
+    "Puadh",
+    "Majha"
+   ],
+   "explanation": "The word means 'middle'."
+  },
+  "hi": {
+   "stem": "पंजाब का कौन-सा क्षेत्र रावी और ब्यास के बीच है?",
+   "options": [
+    "मालवा",
+    "दोआबा",
+    "पुआध",
+    "माझा"
+   ],
+   "explanation": "इस शब्द का अर्थ 'मध्य' है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਖੇਤਰ ਰਾਵੀ ਅਤੇ ਬਿਆਸ ਵਿਚਕਾਰ ਹੈ?",
+   "options": [
+    "ਮਾਲਵਾ",
+    "ਦੁਆਬਾ",
+    "ਪੁਆਧ",
+    "ਮਾਝਾ"
+   ],
+   "explanation": "ਇਸ ਸ਼ਬਦ ਦਾ ਅਰਥ 'ਵਿਚਕਾਰਲਾ' ਹੈ।"
+  }
+ },
+ "PGK-001-CP003-Q024": {
+  "en": {
+   "stem": "Rupnagar and Mohali are the core of which cultural region of Punjab?",
+   "options": [
+    "Puadh",
+    "Majha",
+    "Doaba",
+    "Bar"
+   ],
+   "explanation": "Puadhi is the dialect of this area."
+  },
+  "hi": {
+   "stem": "रूपनगर और मोहाली पंजाब के किस सांस्कृतिक क्षेत्र का मुख्य भाग हैं?",
+   "options": [
+    "पुआध",
+    "माझा",
+    "दोआबा",
+    "बार"
+   ],
+   "explanation": "यहाँ की बोली पुआधी है।"
+  },
+  "pa": {
+   "stem": "ਰੂਪਨਗਰ ਅਤੇ ਮੋਹਾਲੀ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸੱਭਿਆਚਾਰਕ ਖੇਤਰ ਦਾ ਮੁੱਖ ਹਿੱਸਾ ਹਨ?",
+   "options": [
+    "ਪੁਆਧ",
+    "ਮਾਝਾ",
+    "ਦੁਆਬਾ",
+    "ਬਾਰ"
+   ],
+   "explanation": "ਇੱਥੋਂ ਦੀ ਬੋਲੀ ਪੁਆਧੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP003-Q028": {
+  "en": {
+   "stem": "What are the seasonal hill streams of Hoshiarpur and Rupnagar called?",
+   "options": [
+    "Choes",
+    "Tibbas",
+    "Chhambs",
+    "Doabs"
+   ],
+   "explanation": "They carry sand down from the Shivaliks in the rainy season."
+  },
+  "hi": {
+   "stem": "होशियारपुर और रूपनगर की बरसाती पहाड़ी नालियों को क्या कहते हैं?",
+   "options": [
+    "चोए",
+    "टिब्बे",
+    "छंब",
+    "दोआब"
+   ],
+   "explanation": "ये वर्षा ऋतु में शिवालिक से रेत लाते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੁਸ਼ਿਆਰਪੁਰ ਅਤੇ ਰੂਪਨਗਰ ਦੇ ਬਰਸਾਤੀ ਪਹਾੜੀ ਨਾਲਿਆਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਚੋਅ",
+    "ਟਿੱਬੇ",
+    "ਛੰਭ",
+    "ਦੁਆਬ"
+   ],
+   "explanation": "ਇਹ ਬਰਸਾਤ ਵਿੱਚ ਸ਼ਿਵਾਲਿਕ ਤੋਂ ਰੇਤ ਲਿਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ "PGK-001-CP003-Q029": {
+  "en": {
+   "stem": "What are the sand dunes of south-western Punjab called locally?",
+   "options": [
+    "Choes",
+    "Bets",
+    "Tibbas",
+    "Chhambs"
+   ],
+   "explanation": "Many have been levelled for farming in Bathinda, Mansa and Fazilka."
+  },
+  "hi": {
+   "stem": "दक्षिण-पश्चिमी पंजाब के रेत के टीलों को स्थानीय भाषा में क्या कहते हैं?",
+   "options": [
+    "चोए",
+    "बेट",
+    "टिब्बे",
+    "छंब"
+   ],
+   "explanation": "बठिंडा, मानसा और फाजिल्का में कई टिब्बे खेती के लिए समतल किए गए।"
+  },
+  "pa": {
+   "stem": "ਦੱਖਣ-ਪੱਛਮੀ ਪੰਜਾਬ ਦੇ ਰੇਤ ਦੇ ਢੇਰਾਂ ਨੂੰ ਸਥਾਨਕ ਬੋਲੀ ਵਿੱਚ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਚੋਅ",
+    "ਬੇਟ",
+    "ਟਿੱਬੇ",
+    "ਛੰਭ"
+   ],
+   "explanation": "ਬਠਿੰਡਾ, ਮਾਨਸਾ ਅਤੇ ਫ਼ਾਜ਼ਿਲਕਾ ਵਿੱਚ ਕਈ ਟਿੱਬੇ ਖੇਤੀ ਲਈ ਪੱਧਰੇ ਕੀਤੇ ਗਏ।"
+  }
+ },
+ "PGK-001-CP003-Q031": {
+  "en": {
+   "stem": "Which hill range runs along the north-eastern edge of Punjab?",
+   "options": [
+    "Aravalli",
+    "Vindhya",
+    "Shivalik",
+    "Pir Panjal"
+   ],
+   "explanation": "It is the outermost range of the Himalayas."
+  },
+  "hi": {
+   "stem": "पंजाब के उत्तर-पूर्वी किनारे पर कौन-सी पर्वत श्रेणी है?",
+   "options": [
+    "अरावली",
+    "विंध्य",
+    "शिवालिक",
+    "पीर पंजाल"
+   ],
+   "explanation": "यह हिमालय की सबसे बाहरी श्रेणी है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਉੱਤਰ-ਪੂਰਬੀ ਕਿਨਾਰੇ ਉੱਤੇ ਕਿਹੜੀ ਪਹਾੜੀ ਲੜੀ ਹੈ?",
+   "options": [
+    "ਅਰਾਵਲੀ",
+    "ਵਿੰਧਿਆ",
+    "ਸ਼ਿਵਾਲਿਕ",
+    "ਪੀਰ ਪੰਜਾਲ"
+   ],
+   "explanation": "ਇਹ ਹਿਮਾਲਿਆ ਦੀ ਸਭ ਤੋਂ ਬਾਹਰਲੀ ਲੜੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP003-Q032": {
+  "en": {
+   "stem": "Which group has only districts of the Doaba region?",
+   "options": [
+    "Jalandhar, Ludhiana and Moga",
+    "Kapurthala, Amritsar and Tarn Taran",
+    "Hoshiarpur, Rupnagar and Patiala",
+    "Jalandhar, Kapurthala and Hoshiarpur"
+   ],
+   "explanation": "Shaheed Bhagat Singh Nagar is the fourth Doaba district."
+  },
+  "hi": {
+   "stem": "किस समूह में केवल दोआबा के जिले हैं?",
+   "options": [
+    "जालंधर, लुधियाना और मोगा",
+    "कपूरथला, अमृतसर और तरनतारन",
+    "होशियारपुर, रूपनगर और पटियाला",
+    "जालंधर, कपूरथला और होशियारपुर"
+   ],
+   "explanation": "शहीद भगत सिंह नगर दोआबा का चौथा जिला है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਸਮੂਹ ਵਿੱਚ ਸਿਰਫ਼ ਦੁਆਬੇ ਦੇ ਜ਼ਿਲ੍ਹੇ ਹਨ?",
+   "options": [
+    "ਜਲੰਧਰ, ਲੁਧਿਆਣਾ ਅਤੇ ਮੋਗਾ",
+    "ਕਪੂਰਥਲਾ, ਅੰਮ੍ਰਿਤਸਰ ਅਤੇ ਤਰਨ ਤਾਰਨ",
+    "ਹੁਸ਼ਿਆਰਪੁਰ, ਰੂਪਨਗਰ ਅਤੇ ਪਟਿਆਲਾ",
+    "ਜਲੰਧਰ, ਕਪੂਰਥਲਾ ਅਤੇ ਹੁਸ਼ਿਆਰਪੁਰ"
+   ],
+   "explanation": "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਦੁਆਬੇ ਦਾ ਚੌਥਾ ਜ਼ਿਲ੍ਹਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP003-Q033": {
+  "en": {
+   "stem": "Which main problem affects the soil of the Kandi area?",
+   "options": [
+    "Waterlogging",
+    "Erosion by running water",
+    "Salt from the sea",
+    "Shifting snow"
+   ],
+   "explanation": "Steep slopes and heavy rain wash the topsoil away."
+  },
+  "hi": {
+   "stem": "कंडी क्षेत्र की मिट्टी की मुख्य समस्या क्या है?",
+   "options": [
+    "जलभराव",
+    "बहते पानी से कटाव",
+    "समुद्र का नमक",
+    "खिसकती बर्फ"
+   ],
+   "explanation": "तेज ढाल और भारी वर्षा से ऊपरी मिट्टी बह जाती है।"
+  },
+  "pa": {
+   "stem": "ਕੰਢੀ ਖੇਤਰ ਦੀ ਮਿੱਟੀ ਦੀ ਮੁੱਖ ਸਮੱਸਿਆ ਕੀ ਹੈ?",
+   "options": [
+    "ਸੇਮ",
+    "ਵਗਦੇ ਪਾਣੀ ਨਾਲ ਖੋਰ",
+    "ਸਮੁੰਦਰ ਦਾ ਲੂਣ",
+    "ਖਿਸਕਦੀ ਬਰਫ਼"
+   ],
+   "explanation": "ਤਿੱਖੀ ਢਲਾਣ ਅਤੇ ਭਾਰੀ ਮੀਂਹ ਨਾਲ ਉੱਪਰਲੀ ਮਿੱਟੀ ਰੁੜ੍ਹ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP003-Q034": {
+  "en": {
+   "stem": "Chandigarh and Mohali lie at the foot of which hills?",
+   "options": [
+    "Shivalik",
+    "Aravalli",
+    "Satpura",
+    "Naga"
+   ],
+   "explanation": "The Kasauli hills can be seen from the city."
+  },
+  "hi": {
+   "stem": "चंडीगढ़ और मोहाली किन पहाड़ियों की तलहटी में हैं?",
+   "options": [
+    "शिवालिक",
+    "अरावली",
+    "सतपुड़ा",
+    "नागा"
+   ],
+   "explanation": "शहर से कसौली की पहाड़ियाँ दिखती हैं।"
+  },
+  "pa": {
+   "stem": "ਚੰਡੀਗੜ੍ਹ ਅਤੇ ਮੋਹਾਲੀ ਕਿਹੜੀਆਂ ਪਹਾੜੀਆਂ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਹਨ?",
+   "options": [
+    "ਸ਼ਿਵਾਲਿਕ",
+    "ਅਰਾਵਲੀ",
+    "ਸਤਪੁੜਾ",
+    "ਨਾਗਾ"
+   ],
+   "explanation": "ਸ਼ਹਿਰ ਤੋਂ ਕਸੌਲੀ ਦੀਆਂ ਪਹਾੜੀਆਂ ਦਿਸਦੀਆਂ ਹਨ।"
+  }
+ },
+ "PGK-001-CP003-Q036": {
+  "en": {
+   "stem": "Which region of Punjab is best known for people who have settled abroad (NRIs)?",
+   "options": [
+    "Puadh",
+    "Malwa",
+    "Doaba",
+    "Kandi"
+   ],
+   "explanation": "Many families of Jalandhar, Kapurthala and Nawanshahr have members in the UK and Canada."
+  },
+  "hi": {
+   "stem": "विदेश में बसे लोगों (एनआरआई) के लिए पंजाब का कौन-सा क्षेत्र सबसे अधिक जाना जाता है?",
+   "options": [
+    "पुआध",
+    "मालवा",
+    "दोआबा",
+    "कंडी"
+   ],
+   "explanation": "जालंधर, कपूरथला और नवांशहर के कई परिवारों के सदस्य ब्रिटेन और कनाडा में हैं।"
+  },
+  "pa": {
+   "stem": "ਵਿਦੇਸ਼ਾਂ ਵਿੱਚ ਵਸੇ ਲੋਕਾਂ (ਐੱਨ.ਆਰ.ਆਈ.) ਲਈ ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਖੇਤਰ ਸਭ ਤੋਂ ਵੱਧ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਪੁਆਧ",
+    "ਮਾਲਵਾ",
+    "ਦੁਆਬਾ",
+    "ਕੰਢੀ"
+   ],
+   "explanation": "ਜਲੰਧਰ, ਕਪੂਰਥਲਾ ਅਤੇ ਨਵਾਂਸ਼ਹਿਰ ਦੇ ਕਈ ਪਰਿਵਾਰਾਂ ਦੇ ਜੀਅ ਬਰਤਾਨੀਆ ਅਤੇ ਕੈਨੇਡਾ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ "PGK-001-CP003-Q038": {
+  "en": {
+   "stem": "Arrange these from north-east to south-west across Punjab: 1. Sand dunes 2. Shivalik foothills 3. Central plain",
+   "options": [
+    "1, 2, 3",
+    "2, 3, 1",
+    "3, 1, 2",
+    "1, 3, 2"
+   ],
+   "explanation": "The land falls from the hills to the plain and then to the dry south-west."
+  },
+  "hi": {
+   "stem": "पंजाब में उत्तर-पूर्व से दक्षिण-पश्चिम की ओर इन्हें क्रम में रखिए: 1. रेत के टीले 2. शिवालिक की तलहटी 3. मध्य मैदान",
+   "options": [
+    "1, 2, 3",
+    "2, 3, 1",
+    "3, 1, 2",
+    "1, 3, 2"
+   ],
+   "explanation": "भूमि पहाड़ियों से मैदान और फिर सूखे दक्षिण-पश्चिम की ओर ढलती है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਉੱਤਰ-ਪੂਰਬ ਤੋਂ ਦੱਖਣ-ਪੱਛਮ ਵੱਲ ਇਨ੍ਹਾਂ ਨੂੰ ਤਰਤੀਬ ਵਿੱਚ ਰੱਖੋ: 1. ਰੇਤ ਦੇ ਟਿੱਬੇ 2. ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰ 3. ਕੇਂਦਰੀ ਮੈਦਾਨ",
+   "options": [
+    "1, 2, 3",
+    "2, 3, 1",
+    "3, 1, 2",
+    "1, 3, 2"
+   ],
+   "explanation": "ਜ਼ਮੀਨ ਪਹਾੜੀਆਂ ਤੋਂ ਮੈਦਾਨ ਅਤੇ ਫਿਰ ਸੁੱਕੇ ਦੱਖਣ-ਪੱਛਮ ਵੱਲ ਨੀਵੀਂ ਹੁੰਦੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP003-Q040": {
+  "en": {
+   "stem": "Which landform covers most of Punjab?",
+   "options": [
+    "Alluvial plain",
+    "Rocky plateau",
+    "Coastal plain",
+    "High mountains"
+   ],
+   "explanation": "Rivers laid down this soil over thousands of years."
+  },
+  "hi": {
+   "stem": "पंजाब का अधिकांश भाग किस प्रकार की भू-आकृति है?",
+   "options": [
+    "जलोढ़ मैदान",
+    "पथरीला पठार",
+    "तटीय मैदान",
+    "ऊँचे पर्वत"
+   ],
+   "explanation": "नदियों ने हजारों वर्षों में यह मिट्टी बिछाई।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਕਿਹੋ ਜਿਹੀ ਧਰਤੀ ਹੈ?",
+   "options": [
+    "ਦਰਿਆਈ ਮਿੱਟੀ ਦਾ ਮੈਦਾਨ",
+    "ਪੱਥਰੀਲੀ ਪਠਾਰ",
+    "ਸਮੁੰਦਰੀ ਕੰਢੇ ਦਾ ਮੈਦਾਨ",
+    "ਉੱਚੇ ਪਹਾੜ"
+   ],
+   "explanation": "ਦਰਿਆਵਾਂ ਨੇ ਹਜ਼ਾਰਾਂ ਸਾਲਾਂ ਵਿੱਚ ਇਹ ਮਿੱਟੀ ਵਿਛਾਈ।"
+  }
+ },
+ "PGK-001-CP004-Q004": {
+  "en": {
+   "stem": "From which lake area in Tibet does the Sutlej rise?",
+   "options": [
+    "Rakas Lake",
+    "Wular Lake",
+    "Pangong Lake",
+    "Tso Moriri"
+   ],
+   "explanation": "The lake is beside Mansarovar. The river enters India at Shipki La in Himachal Pradesh."
+  },
+  "hi": {
+   "stem": "सतलुज तिब्बत की किस झील के पास से निकलती है?",
+   "options": [
+    "राक्षसताल",
+    "वुलर झील",
+    "पैंगोंग झील",
+    "त्सो मोरीरी"
+   ],
+   "explanation": "यह झील मानसरोवर के पास है। नदी हिमाचल प्रदेश में शिपकी ला से भारत में आती है।"
+  },
+  "pa": {
+   "stem": "ਸਤਲੁਜ ਤਿੱਬਤ ਦੀ ਕਿਹੜੀ ਝੀਲ ਦੇ ਕੋਲੋਂ ਨਿਕਲਦਾ ਹੈ?",
+   "options": [
+    "ਰਾਕਸ਼ਸ ਤਾਲ",
+    "ਵੁਲਰ ਝੀਲ",
+    "ਪੈਂਗੋਂਗ ਝੀਲ",
+    "ਤਸੋ ਮੋਰੀਰੀ"
+   ],
+   "explanation": "ਇਹ ਝੀਲ ਮਾਨਸਰੋਵਰ ਦੇ ਕੋਲ ਹੈ। ਦਰਿਆ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਸ਼ਿਪਕੀ ਲਾ ਤੋਂ ਭਾਰਤ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP004-Q008": {
+  "en": {
+   "stem": "Which of Punjab's five rivers flows wholly within India?",
+   "options": [
+    "Sutlej",
+    "Ravi",
+    "Chenab",
+    "Beas"
+   ],
+   "explanation": "It rises near Rohtang Pass and meets the Sutlej at Harike."
+  },
+  "hi": {
+   "stem": "पंजाब की पाँच नदियों में से कौन-सी पूरी तरह भारत में बहती है?",
+   "options": [
+    "सतलुज",
+    "रावी",
+    "चिनाब",
+    "ब्यास"
+   ],
+   "explanation": "यह रोहतांग दर्रे के पास से निकलकर हरिके में सतलुज से मिलती है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਪੰਜ ਦਰਿਆਵਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਪੂਰੀ ਤਰ੍ਹਾਂ ਭਾਰਤ ਵਿੱਚ ਵਗਦਾ ਹੈ?",
+   "options": [
+    "ਸਤਲੁਜ",
+    "ਰਾਵੀ",
+    "ਚਨਾਬ",
+    "ਬਿਆਸ"
+   ],
+   "explanation": "ਇਹ ਰੋਹਤਾਂਗ ਦੱਰੇ ਕੋਲੋਂ ਨਿਕਲ ਕੇ ਹਰੀਕੇ ਵਿੱਚ ਸਤਲੁਜ ਨਾਲ ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP004-Q010": {
+  "en": {
+   "stem": "In which State does the Ravi rise?",
+   "options": [
+    "Uttarakhand",
+    "Punjab",
+    "Haryana",
+    "Himachal Pradesh"
+   ],
+   "explanation": "Its source is in the Bara Bhangal area of Kangra district."
+  },
+  "hi": {
+   "stem": "रावी किस राज्य से निकलती है?",
+   "options": [
+    "उत्तराखंड",
+    "पंजाब",
+    "हरियाणा",
+    "हिमाचल प्रदेश"
+   ],
+   "explanation": "इसका उद्गम कांगड़ा जिले के बड़ा भंगाल क्षेत्र में है।"
+  },
+  "pa": {
+   "stem": "ਰਾਵੀ ਕਿਹੜੇ ਰਾਜ ਵਿੱਚੋਂ ਨਿਕਲਦਾ ਹੈ?",
+   "options": [
+    "ਉੱਤਰਾਖੰਡ",
+    "ਪੰਜਾਬ",
+    "ਹਰਿਆਣਾ",
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਸ ਦਾ ਸੋਮਾ ਕਾਂਗੜਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਬੜਾ ਭੰਗਾਲ ਇਲਾਕੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-CP004-Q016": {
+  "en": {
+   "stem": "Which is the longest of Punjab's five rivers?",
+   "options": [
+    "Beas",
+    "Sutlej",
+    "Ravi",
+    "Jhelum"
+   ],
+   "explanation": "It is about 1,450 km long."
+  },
+  "hi": {
+   "stem": "पंजाब की पाँच नदियों में सबसे लंबी कौन-सी है?",
+   "options": [
+    "ब्यास",
+    "सतलुज",
+    "रावी",
+    "झेलम"
+   ],
+   "explanation": "इसकी लंबाई लगभग 1,450 किमी है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਪੰਜ ਦਰਿਆਵਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਲੰਮਾ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਬਿਆਸ",
+    "ਸਤਲੁਜ",
+    "ਰਾਵੀ",
+    "ਜਿਹਲਮ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਲੰਬਾਈ ਲਗਭਗ 1,450 ਕਿਲੋਮੀਟਰ ਹੈ।"
+  }
+ },
+ "PGK-001-CP004-Q018": {
+  "en": {
+   "stem": "Which old name is often linked by scholars with the dry bed of the Ghaggar?",
+   "options": [
+    "Vitasta",
+    "Saraswati",
+    "Askini",
+    "Vipasa"
+   ],
+   "explanation": "Many Harappan sites have been found along this bed."
+  },
+  "hi": {
+   "stem": "विद्वान घग्गर के सूखे पाट को अक्सर किस प्राचीन नदी से जोड़ते हैं?",
+   "options": [
+    "वितस्ता",
+    "सरस्वती",
+    "असिक्नी",
+    "विपाशा"
+   ],
+   "explanation": "इस पाट के किनारे कई हड़प्पाकालीन स्थल मिले हैं।"
+  },
+  "pa": {
+   "stem": "ਵਿਦਵਾਨ ਘੱਗਰ ਦੇ ਸੁੱਕੇ ਵਹਿਣ ਨੂੰ ਅਕਸਰ ਕਿਹੜੇ ਪੁਰਾਣੇ ਦਰਿਆ ਨਾਲ ਜੋੜਦੇ ਹਨ?",
+   "options": [
+    "ਵਿਤਸਤਾ",
+    "ਸਰਸਵਤੀ",
+    "ਅਸਿਕਨੀ",
+    "ਵਿਪਾਸਾ"
+   ],
+   "explanation": "ਇਸ ਵਹਿਣ ਦੇ ਨਾਲ-ਨਾਲ ਕਈ ਹੜੱਪਾ ਕਾਲ ਦੀਆਂ ਥਾਵਾਂ ਮਿਲੀਆਂ ਹਨ।"
+  }
+ },
+ "PGK-001-CP004-Q021": {
+  "en": {
+   "stem": "Who led the cleaning of the Kali Bein from the year 2000?",
+   "options": [
+    "Medha Patkar",
+    "Sunderlal Bahuguna",
+    "Rajendra Singh",
+    "Balbir Singh Seechewal"
+   ],
+   "explanation": "He received the Padma Shri in 2017 for this work."
+  },
+  "hi": {
+   "stem": "वर्ष 2000 से काली बेईं की सफाई का नेतृत्व किसने किया?",
+   "options": [
+    "मेधा पाटकर",
+    "सुंदरलाल बहुगुणा",
+    "राजेंद्र सिंह",
+    "बलबीर सिंह सीचेवाल"
+   ],
+   "explanation": "इस काम के लिए उन्हें 2017 में पद्म श्री मिला।"
+  },
+  "pa": {
+   "stem": "ਸਾਲ 2000 ਤੋਂ ਕਾਲੀ ਵੇਈਂ ਦੀ ਸਫ਼ਾਈ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਮੇਧਾ ਪਾਟਕਰ",
+    "ਸੁੰਦਰਲਾਲ ਬਹੁਗੁਣਾ",
+    "ਰਾਜਿੰਦਰ ਸਿੰਘ",
+    "ਬਲਬੀਰ ਸਿੰਘ ਸੀਚੇਵਾਲ"
+   ],
+   "explanation": "ਇਸ ਕੰਮ ਲਈ ਉਨ੍ਹਾਂ ਨੂੰ 2017 ਵਿੱਚ ਪਦਮ ਸ੍ਰੀ ਮਿਲਿਆ।"
+  }
+ },
+ "PGK-001-CP004-Q022": {
+  "en": {
+   "stem": "Through which industrial city does the polluted Buddha Nullah flow?",
+   "options": [
+    "Amritsar",
+    "Patiala",
+    "Ludhiana",
+    "Bathinda"
+   ],
+   "explanation": "It joins the Sutlej after passing through the city."
+  },
+  "hi": {
+   "stem": "प्रदूषित बुड्ढा नाला किस औद्योगिक शहर से होकर बहता है?",
+   "options": [
+    "अमृतसर",
+    "पटियाला",
+    "लुधियाना",
+    "बठिंडा"
+   ],
+   "explanation": "शहर से गुजरने के बाद यह सतलुज में मिलता है।"
+  },
+  "pa": {
+   "stem": "ਗੰਦਾ ਹੋ ਚੁੱਕਾ ਬੁੱਢਾ ਨਾਲਾ ਕਿਹੜੇ ਸਨਅਤੀ ਸ਼ਹਿਰ ਵਿੱਚੋਂ ਵਗਦਾ ਹੈ?",
+   "options": [
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਪਟਿਆਲਾ",
+    "ਲੁਧਿਆਣਾ",
+    "ਬਠਿੰਡਾ"
+   ],
+   "explanation": "ਸ਼ਹਿਰ ਵਿੱਚੋਂ ਲੰਘ ਕੇ ਇਹ ਸਤਲੁਜ ਵਿੱਚ ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP004-Q023": {
+  "en": {
+   "stem": "The city of Lahore stands on the bank of which river?",
+   "options": [
+    "Chenab",
+    "Sutlej",
+    "Ravi",
+    "Indus"
+   ],
+   "explanation": "The Ravi enters Pakistan after forming part of the border."
+  },
+  "hi": {
+   "stem": "लाहौर शहर किस नदी के किनारे है?",
+   "options": [
+    "चिनाब",
+    "सतलुज",
+    "रावी",
+    "सिंधु"
+   ],
+   "explanation": "रावी सीमा का कुछ भाग बनाकर पाकिस्तान में जाती है।"
+  },
+  "pa": {
+   "stem": "ਲਾਹੌਰ ਸ਼ਹਿਰ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹੈ?",
+   "options": [
+    "ਚਨਾਬ",
+    "ਸਤਲੁਜ",
+    "ਰਾਵੀ",
+    "ਸਿੰਧ"
+   ],
+   "explanation": "ਰਾਵੀ ਸਰਹੱਦ ਦਾ ਕੁਝ ਹਿੱਸਾ ਬਣਾ ਕੇ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP004-Q026": {
+  "en": {
+   "stem": "The name 'Bist Doab' is made from the names of which two rivers?",
+   "options": [
+    "Beas and Ravi",
+    "Sutlej and Ravi",
+    "Beas and Sutlej",
+    "Beas and Chenab"
+   ],
+   "explanation": "Emperor Akbar's officials are said to have coined such doab names."
+  },
+  "hi": {
+   "stem": "'बिस्त दोआब' नाम किन दो नदियों के नामों से बना है?",
+   "options": [
+    "ब्यास और रावी",
+    "सतलुज और रावी",
+    "ब्यास और सतलुज",
+    "ब्यास और चिनाब"
+   ],
+   "explanation": "कहा जाता है कि दोआबों के ऐसे नाम अकबर के समय रखे गए।"
+  },
+  "pa": {
+   "stem": "'ਬਿਸਤ ਦੁਆਬ' ਨਾਂ ਕਿਹੜੇ ਦੋ ਦਰਿਆਵਾਂ ਦੇ ਨਾਂਵਾਂ ਤੋਂ ਬਣਿਆ ਹੈ?",
+   "options": [
+    "ਬਿਆਸ ਅਤੇ ਰਾਵੀ",
+    "ਸਤਲੁਜ ਅਤੇ ਰਾਵੀ",
+    "ਬਿਆਸ ਅਤੇ ਸਤਲੁਜ",
+    "ਬਿਆਸ ਅਤੇ ਚਨਾਬ"
+   ],
+   "explanation": "ਕਿਹਾ ਜਾਂਦਾ ਹੈ ਕਿ ਦੁਆਬਾਂ ਦੇ ਅਜਿਹੇ ਨਾਂ ਅਕਬਰ ਦੇ ਸਮੇਂ ਰੱਖੇ ਗਏ।"
+  }
+ },
+ "PGK-001-CP004-Q037": {
+  "en": {
+   "stem": "Amritsar city lies in which doab?",
+   "options": [
+    "Bari Doab",
+    "Bist Doab",
+    "Rachna Doab",
+    "Chaj Doab"
+   ],
+   "explanation": "This doab is between the Beas and the Ravi."
+  },
+  "hi": {
+   "stem": "अमृतसर शहर किस दोआब में है?",
+   "options": [
+    "बारी दोआब",
+    "बिस्त दोआब",
+    "रचना दोआब",
+    "चज दोआब"
+   ],
+   "explanation": "यह दोआब ब्यास और रावी के बीच है।"
+  },
+  "pa": {
+   "stem": "ਅੰਮ੍ਰਿਤਸਰ ਸ਼ਹਿਰ ਕਿਹੜੇ ਦੁਆਬ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਬਾਰੀ ਦੁਆਬ",
+    "ਬਿਸਤ ਦੁਆਬ",
+    "ਰਚਨਾ ਦੁਆਬ",
+    "ਚਾਜ ਦੁਆਬ"
+   ],
+   "explanation": "ਇਹ ਦੁਆਬ ਬਿਆਸ ਅਤੇ ਰਾਵੀ ਵਿਚਕਾਰ ਹੈ।"
+  }
+ },
+ "PGK-001-CP004-Q038": {
+  "en": {
+   "stem": "Jalandhar city lies in which doab?",
+   "options": [
+    "Bari Doab",
+    "Chaj Doab",
+    "Sind Sagar Doab",
+    "Bist Doab"
+   ],
+   "explanation": "This is the only one of the five doabs that lies fully in India."
+  },
+  "hi": {
+   "stem": "जालंधर शहर किस दोआब में है?",
+   "options": [
+    "बारी दोआब",
+    "चज दोआब",
+    "सिंध सागर दोआब",
+    "बिस्त दोआब"
+   ],
+   "explanation": "पाँच दोआबों में केवल यही पूरा भारत में है।"
+  },
+  "pa": {
+   "stem": "ਜਲੰਧਰ ਸ਼ਹਿਰ ਕਿਹੜੇ ਦੁਆਬ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਬਾਰੀ ਦੁਆਬ",
+    "ਚਾਜ ਦੁਆਬ",
+    "ਸਿੰਧ ਸਾਗਰ ਦੁਆਬ",
+    "ਬਿਸਤ ਦੁਆਬ"
+   ],
+   "explanation": "ਪੰਜ ਦੁਆਬਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਇਹੀ ਪੂਰਾ ਭਾਰਤ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-CP005-Q006": {
+  "en": {
+   "stem": "In which State is the main wall of Bhakra Dam located?",
+   "options": [
+    "Punjab",
+    "Himachal Pradesh",
+    "Haryana",
+    "Uttarakhand"
+   ],
+   "explanation": "It is in Bilaspur district, close to the Punjab border."
+  },
+  "hi": {
+   "stem": "भाखड़ा बाँध किस राज्य में बना है?",
+   "options": [
+    "पंजाब",
+    "हिमाचल प्रदेश",
+    "हरियाणा",
+    "उत्तराखंड"
+   ],
+   "explanation": "यह पंजाब की सीमा के पास बिलासपुर जिले में है।"
+  },
+  "pa": {
+   "stem": "ਭਾਖੜਾ ਡੈਮ ਕਿਹੜੇ ਰਾਜ ਵਿੱਚ ਬਣਿਆ ਹੈ?",
+   "options": [
+    "ਪੰਜਾਬ",
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਹਰਿਆਣਾ",
+    "ਉੱਤਰਾਖੰਡ"
+   ],
+   "explanation": "ਇਹ ਪੰਜਾਬ ਦੀ ਹੱਦ ਕੋਲ ਬਿਲਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-CP005-Q008": {
+  "en": {
+   "stem": "What is the height of Bhakra Dam?",
+   "options": [
+    "226 metres",
+    "126 metres",
+    "326 metres",
+    "176 metres"
+   ],
+   "explanation": "It is among the highest gravity dams in the world."
+  },
+  "hi": {
+   "stem": "भाखड़ा बाँध की ऊँचाई कितनी है?",
+   "options": [
+    "226 मीटर",
+    "126 मीटर",
+    "326 मीटर",
+    "176 मीटर"
+   ],
+   "explanation": "यह विश्व के सबसे ऊँचे गुरुत्व बाँधों में है।"
+  },
+  "pa": {
+   "stem": "ਭਾਖੜਾ ਡੈਮ ਦੀ ਉਚਾਈ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "226 ਮੀਟਰ",
+    "126 ਮੀਟਰ",
+    "326 ਮੀਟਰ",
+    "176 ਮੀਟਰ"
+   ],
+   "explanation": "ਇਹ ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਉੱਚੇ ਗੁਰੂਤਾ ਡੈਮਾਂ ਵਿੱਚੋਂ ਹੈ।"
+  }
+ },
+ "PGK-001-CP005-Q019": {
+  "en": {
+   "stem": "Which Prime Minister dedicated Bhakra Dam to the nation in 1963?",
+   "options": [
+    "Jawaharlal Nehru",
+    "Lal Bahadur Shastri",
+    "Indira Gandhi",
+    "Morarji Desai"
+   ],
+   "explanation": "He called it a new temple of resurgent India."
+  },
+  "hi": {
+   "stem": "1963 में भाखड़ा बाँध राष्ट्र को किस प्रधानमंत्री ने समर्पित किया?",
+   "options": [
+    "जवाहरलाल नेहरू",
+    "लाल बहादुर शास्त्री",
+    "इंदिरा गांधी",
+    "मोरारजी देसाई"
+   ],
+   "explanation": "उन्होंने इसे उभरते भारत का नया मंदिर कहा।"
+  },
+  "pa": {
+   "stem": "1963 ਵਿੱਚ ਭਾਖੜਾ ਡੈਮ ਦੇਸ਼ ਨੂੰ ਕਿਹੜੇ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੇ ਸਮਰਪਿਤ ਕੀਤਾ?",
+   "options": [
+    "ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ",
+    "ਲਾਲ ਬਹਾਦਰ ਸ਼ਾਸਤਰੀ",
+    "ਇੰਦਰਾ ਗਾਂਧੀ",
+    "ਮੋਰਾਰਜੀ ਦੇਸਾਈ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਇਸ ਨੂੰ ਉੱਭਰਦੇ ਭਾਰਤ ਦਾ ਨਵਾਂ ਮੰਦਰ ਕਿਹਾ।"
+  }
+ },
+ "PGK-001-CP005-Q024": {
+  "en": {
+   "stem": "Gobind Sagar reservoir is named after which Sikh Guru?",
+   "options": [
+    "Guru Hargobind",
+    "Guru Gobind Singh",
+    "Guru Har Rai",
+    "Guru Ram Das"
+   ],
+   "explanation": "It lies in Bilaspur and Una districts of Himachal Pradesh."
+  },
+  "hi": {
+   "stem": "गोबिंद सागर जलाशय का नाम किस सिख गुरु पर है?",
+   "options": [
+    "गुरु हरगोबिंद",
+    "गुरु गोबिंद सिंह",
+    "गुरु हर राय",
+    "गुरु राम दास"
+   ],
+   "explanation": "यह हिमाचल प्रदेश के बिलासपुर और ऊना जिलों में है।"
+  },
+  "pa": {
+   "stem": "ਗੋਬਿੰਦ ਸਾਗਰ ਝੀਲ ਦਾ ਨਾਂ ਕਿਹੜੇ ਸਿੱਖ ਗੁਰੂ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ?",
+   "options": [
+    "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਜੀ",
+    "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ",
+    "ਗੁਰੂ ਹਰਿਰਾਇ ਜੀ",
+    "ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ"
+   ],
+   "explanation": "ਇਹ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਦੇ ਬਿਲਾਸਪੁਰ ਅਤੇ ਊਨਾ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-CP005-Q025": {
+  "en": {
+   "stem": "Which canal carries water from Harike to the desert of Rajasthan?",
+   "options": [
+    "Sirhind Canal",
+    "Upper Bari Doab Canal",
+    "Indira Gandhi Canal",
+    "Bist Doab Canal"
+   ],
+   "explanation": "It was earlier called the Rajasthan Canal."
+  },
+  "hi": {
+   "stem": "हरिके से राजस्थान के मरुस्थल तक पानी कौन-सी नहर ले जाती है?",
+   "options": [
+    "सरहिंद नहर",
+    "अपर बारी दोआब नहर",
+    "इंदिरा गांधी नहर",
+    "बिस्त दोआब नहर"
+   ],
+   "explanation": "इसका पहला नाम राजस्थान नहर था।"
+  },
+  "pa": {
+   "stem": "ਹਰੀਕੇ ਤੋਂ ਰਾਜਸਥਾਨ ਦੇ ਮਾਰੂਥਲ ਤੱਕ ਪਾਣੀ ਕਿਹੜੀ ਨਹਿਰ ਲੈ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਸਰਹਿੰਦ ਨਹਿਰ",
+    "ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ",
+    "ਇੰਦਰਾ ਗਾਂਧੀ ਨਹਿਰ",
+    "ਬਿਸਤ ਦੁਆਬ ਨਹਿਰ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਪਹਿਲਾ ਨਾਂ ਰਾਜਸਥਾਨ ਨਹਿਰ ਸੀ।"
+  }
+ },
+ "PGK-001-CP005-Q027": {
+  "en": {
+   "stem": "The Hussainiwala Headworks is on which river?",
+   "options": [
+    "Beas",
+    "Ravi",
+    "Ghaggar",
+    "Sutlej"
+   ],
+   "explanation": "It is near Ferozepur, on the border with Pakistan."
+  },
+  "hi": {
+   "stem": "हुसैनीवाला हेडवर्क्स किस नदी पर है?",
+   "options": [
+    "ब्यास",
+    "रावी",
+    "घग्गर",
+    "सतलुज"
+   ],
+   "explanation": "यह पाकिस्तान सीमा पर फिरोजपुर के पास है।"
+  },
+  "pa": {
+   "stem": "ਹੁਸੈਨੀਵਾਲਾ ਹੈੱਡਵਰਕਸ ਕਿਹੜੇ ਦਰਿਆ ਉੱਤੇ ਹੈ?",
+   "options": [
+    "ਬਿਆਸ",
+    "ਰਾਵੀ",
+    "ਘੱਗਰ",
+    "ਸਤਲੁਜ"
+   ],
+   "explanation": "ਇਹ ਪਾਕਿਸਤਾਨ ਦੀ ਸਰਹੱਦ ਉੱਤੇ ਫ਼ਿਰੋਜ਼ਪੁਰ ਦੇ ਕੋਲ ਹੈ।"
+  }
+ },
+ "PGK-001-CP005-Q030": {
+  "en": {
+   "stem": "Which princely ruler built the Gang Canal to bring Sutlej water to his desert State?",
+   "options": [
+    "Maharaja Bhupinder Singh of Patiala",
+    "Maharaja Ganga Singh of Bikaner",
+    "Maharaja Jagatjit Singh of Kapurthala",
+    "Maharaja Hira Singh of Nabha"
+   ],
+   "explanation": "The canal was opened in 1927 and starts near Ferozepur."
+  },
+  "hi": {
+   "stem": "सतलुज का पानी अपने मरुस्थलीय राज्य तक लाने के लिए गंग नहर किस राजा ने बनवाई?",
+   "options": [
+    "पटियाला के महाराजा भूपिंदर सिंह",
+    "बीकानेर के महाराजा गंगा सिंह",
+    "कपूरथला के महाराजा जगतजीत सिंह",
+    "नाभा के महाराजा हीरा सिंह"
+   ],
+   "explanation": "यह नहर 1927 में खुली और फिरोजपुर के पास से शुरू होती है।"
+  },
+  "pa": {
+   "stem": "ਸਤਲੁਜ ਦਾ ਪਾਣੀ ਆਪਣੀ ਮਾਰੂਥਲੀ ਰਿਆਸਤ ਤੱਕ ਲਿਜਾਣ ਲਈ ਗੰਗ ਨਹਿਰ ਕਿਹੜੇ ਰਾਜੇ ਨੇ ਬਣਵਾਈ?",
+   "options": [
+    "ਪਟਿਆਲੇ ਦੇ ਮਹਾਰਾਜਾ ਭੁਪਿੰਦਰ ਸਿੰਘ",
+    "ਬੀਕਾਨੇਰ ਦੇ ਮਹਾਰਾਜਾ ਗੰਗਾ ਸਿੰਘ",
+    "ਕਪੂਰਥਲੇ ਦੇ ਮਹਾਰਾਜਾ ਜਗਤਜੀਤ ਸਿੰਘ",
+    "ਨਾਭੇ ਦੇ ਮਹਾਰਾਜਾ ਹੀਰਾ ਸਿੰਘ"
+   ],
+   "explanation": "ਇਹ ਨਹਿਰ 1927 ਵਿੱਚ ਖੁੱਲ੍ਹੀ ਅਤੇ ਫ਼ਿਰੋਜ਼ਪੁਰ ਕੋਲੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP005-Q037": {
+  "en": {
+   "stem": "Which board manages the Bhakra, Pong and Beas-Sutlej Link projects?",
+   "options": [
+    "Bhakra Beas Management Board",
+    "Central Water Commission",
+    "Punjab Water Supply Board",
+    "Damodar Valley Corporation"
+   ],
+   "explanation": "It serves Punjab, Haryana, Rajasthan and other partner States."
+  },
+  "hi": {
+   "stem": "भाखड़ा, पोंग और ब्यास-सतलुज लिंक परियोजनाओं का प्रबंधन कौन करता है?",
+   "options": [
+    "भाखड़ा ब्यास प्रबंधन बोर्ड",
+    "केंद्रीय जल आयोग",
+    "पंजाब जल आपूर्ति बोर्ड",
+    "दामोदर घाटी निगम"
+   ],
+   "explanation": "यह पंजाब, हरियाणा, राजस्थान और अन्य साझेदार राज्यों के लिए काम करता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਖੜਾ, ਪੌਂਗ ਅਤੇ ਬਿਆਸ-ਸਤਲੁਜ ਲਿੰਕ ਪ੍ਰਾਜੈਕਟਾਂ ਦਾ ਪ੍ਰਬੰਧ ਕੌਣ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਭਾਖੜਾ ਬਿਆਸ ਪ੍ਰਬੰਧਕੀ ਬੋਰਡ",
+    "ਕੇਂਦਰੀ ਜਲ ਕਮਿਸ਼ਨ",
+    "ਪੰਜਾਬ ਜਲ ਸਪਲਾਈ ਬੋਰਡ",
+    "ਦਾਮੋਦਰ ਵੈਲੀ ਕਾਰਪੋਰੇਸ਼ਨ"
+   ],
+   "explanation": "ਇਹ ਪੰਜਾਬ, ਹਰਿਆਣਾ, ਰਾਜਸਥਾਨ ਅਤੇ ਹੋਰ ਭਾਈਵਾਲ ਰਾਜਾਂ ਲਈ ਕੰਮ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP005-Q039": {
+  "en": {
+   "stem": "In which State is Pong Dam located?",
+   "options": [
+    "Punjab",
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "Uttarakhand"
+   ],
+   "explanation": "It is in Kangra district and its lake is a Ramsar site."
+  },
+  "hi": {
+   "stem": "पोंग बाँध किस राज्य में है?",
+   "options": [
+    "पंजाब",
+    "हिमाचल प्रदेश",
+    "जम्मू और कश्मीर",
+    "उत्तराखंड"
+   ],
+   "explanation": "यह कांगड़ा जिले में है और इसकी झील रामसर स्थल है।"
+  },
+  "pa": {
+   "stem": "ਪੌਂਗ ਡੈਮ ਕਿਹੜੇ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਪੰਜਾਬ",
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਜੰਮੂ ਅਤੇ ਕਸ਼ਮੀਰ",
+    "ਉੱਤਰਾਖੰਡ"
+   ],
+   "explanation": "ਇਹ ਕਾਂਗੜਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਇਸ ਦੀ ਝੀਲ ਰਾਮਸਰ ਥਾਂ ਹੈ।"
+  }
+ },
+ "PGK-001-CP005-Q040": {
+  "en": {
+   "stem": "Which canal system, opened in 1882, mainly waters the Malwa region?",
+   "options": [
+    "Upper Bari Doab Canal",
+    "Bist Doab Canal",
+    "Kashmir Canal",
+    "Sirhind Canal"
+   ],
+   "explanation": "It starts at Ropar on the Sutlej."
+  },
+  "hi": {
+   "stem": "1882 में खुली कौन-सी नहर मुख्यतः मालवा क्षेत्र को सींचती है?",
+   "options": [
+    "अपर बारी दोआब नहर",
+    "बिस्त दोआब नहर",
+    "कश्मीर नहर",
+    "सरहिंद नहर"
+   ],
+   "explanation": "यह सतलुज पर रोपड़ से शुरू होती है।"
+  },
+  "pa": {
+   "stem": "1882 ਵਿੱਚ ਖੁੱਲ੍ਹੀ ਕਿਹੜੀ ਨਹਿਰ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਮਾਲਵੇ ਨੂੰ ਸਿੰਜਦੀ ਹੈ?",
+   "options": [
+    "ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ",
+    "ਬਿਸਤ ਦੁਆਬ ਨਹਿਰ",
+    "ਕਸ਼ਮੀਰ ਨਹਿਰ",
+    "ਸਰਹਿੰਦ ਨਹਿਰ"
+   ],
+   "explanation": "ਇਹ ਸਤਲੁਜ ਉੱਤੇ ਰੋਪੜ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP005-Q041": {
+  "en": {
+   "stem": "Which region of Punjab is mainly watered by the Upper Bari Doab Canal?",
+   "options": [
+    "Malwa",
+    "Doaba",
+    "Majha",
+    "Puadh"
+   ],
+   "explanation": "It serves Gurdaspur, Amritsar and Tarn Taran districts."
+  },
+  "hi": {
+   "stem": "अपर बारी दोआब नहर पंजाब के किस क्षेत्र को मुख्यतः सींचती है?",
+   "options": [
+    "मालवा",
+    "दोआबा",
+    "माझा",
+    "पुआध"
+   ],
+   "explanation": "यह गुरदासपुर, अमृतसर और तरनतारन जिलों में पानी देती है।"
+  },
+  "pa": {
+   "stem": "ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਖੇਤਰ ਨੂੰ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਸਿੰਜਦੀ ਹੈ?",
+   "options": [
+    "ਮਾਲਵਾ",
+    "ਦੁਆਬਾ",
+    "ਮਾਝਾ",
+    "ਪੁਆਧ"
+   ],
+   "explanation": "ਇਹ ਗੁਰਦਾਸਪੁਰ, ਅੰਮ੍ਰਿਤਸਰ ਅਤੇ ਤਰਨ ਤਾਰਨ ਜ਼ਿਲ੍ਹਿਆਂ ਨੂੰ ਪਾਣੀ ਦਿੰਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP005-Q042": {
+  "en": {
+   "stem": "Which source waters the largest irrigated area in Punjab today?",
+   "options": [
+    "Canals",
+    "Tanks",
+    "Rivers directly",
+    "Tubewells"
+   ],
+   "explanation": "Heavy use of tubewells has lowered the water table."
+  },
+  "hi": {
+   "stem": "आज पंजाब में सबसे अधिक सिंचित क्षेत्र किस साधन से सींचा जाता है?",
+   "options": [
+    "नहरें",
+    "तालाब",
+    "सीधे नदियाँ",
+    "नलकूप"
+   ],
+   "explanation": "नलकूपों के अधिक उपयोग से भूजल स्तर गिरा है।"
+  },
+  "pa": {
+   "stem": "ਅੱਜ ਪੰਜਾਬ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਸਿੰਜਿਆ ਰਕਬਾ ਕਿਹੜੇ ਸਾਧਨ ਹੇਠ ਹੈ?",
+   "options": [
+    "ਨਹਿਰਾਂ",
+    "ਛੱਪੜ",
+    "ਸਿੱਧੇ ਦਰਿਆ",
+    "ਟਿਊਬਵੈੱਲ"
+   ],
+   "explanation": "ਟਿਊਬਵੈੱਲਾਂ ਦੀ ਵੱਧ ਵਰਤੋਂ ਨਾਲ ਜ਼ਮੀਨ ਹੇਠਲੇ ਪਾਣੀ ਦਾ ਪੱਧਰ ਡਿੱਗਿਆ ਹੈ।"
+  }
+ },
+ "PGK-001-CP006-Q004": {
+  "en": {
+   "stem": "What is waterlogging of farm land called in Punjabi?",
+   "options": [
+    "Kallar",
+    "Barani",
+    "Chahi",
+    "Sem"
+   ],
+   "explanation": "Kallar means salty or alkaline land."
+  },
+  "hi": {
+   "stem": "खेत की जलभराव वाली भूमि को पंजाबी में क्या कहते हैं?",
+   "options": [
+    "कल्लर",
+    "बरानी",
+    "चाही",
+    "सेम"
+   ],
+   "explanation": "कल्लर का अर्थ खारी या क्षारीय भूमि है।"
+  },
+  "pa": {
+   "stem": "ਖੇਤਾਂ ਵਿੱਚ ਜ਼ਮੀਨ ਹੇਠਲਾ ਪਾਣੀ ਉੱਪਰ ਆ ਜਾਣ ਨੂੰ ਪੰਜਾਬੀ ਵਿੱਚ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਕੱਲਰ",
+    "ਬਰਾਨੀ",
+    "ਚਾਹੀ",
+    "ਸੇਮ"
+   ],
+   "explanation": "ਕੱਲਰ ਦਾ ਅਰਥ ਖਾਰੀ ਜ਼ਮੀਨ ਹੈ।"
+  }
+ },
+ "PGK-001-CP006-Q010": {
+  "en": {
+   "stem": "Which material is mostly used to reclaim alkaline soils in Punjab?",
+   "options": [
+    "Urea",
+    "Gypsum",
+    "Coal ash",
+    "Sand"
+   ],
+   "explanation": "Its calcium replaces the harmful sodium in the soil."
+  },
+  "hi": {
+   "stem": "पंजाब में क्षारीय मिट्टी को सुधारने के लिए मुख्यतः क्या डाला जाता है?",
+   "options": [
+    "यूरिया",
+    "जिप्सम",
+    "कोयले की राख",
+    "रेत"
+   ],
+   "explanation": "इसका कैल्शियम मिट्टी के हानिकारक सोडियम की जगह लेता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਖਾਰੀ ਮਿੱਟੀ ਨੂੰ ਸੁਧਾਰਨ ਲਈ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕੀ ਪਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਯੂਰੀਆ",
+    "ਜਿਪਸਮ",
+    "ਕੋਲੇ ਦੀ ਸੁਆਹ",
+    "ਰੇਤ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਕੈਲਸ਼ੀਅਮ ਮਿੱਟੀ ਦੇ ਨੁਕਸਾਨਦੇਹ ਸੋਡੀਅਮ ਦੀ ਥਾਂ ਲੈਂਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP006-Q012": {
+  "en": {
+   "stem": "In which part of Punjab has the Geological Survey of India found potash?",
+   "options": [
+    "Fazilka and Sri Muktsar Sahib",
+    "Pathankot and Gurdaspur",
+    "Ludhiana and Moga",
+    "Rupnagar and Mohali"
+   ],
+   "explanation": "Potash is used to make fertiliser."
+  },
+  "hi": {
+   "stem": "भारतीय भूवैज्ञानिक सर्वेक्षण को पंजाब के किस भाग में पोटाश मिला है?",
+   "options": [
+    "फाजिल्का और श्री मुक्तसर साहिब",
+    "पठानकोट और गुरदासपुर",
+    "लुधियाना और मोगा",
+    "रूपनगर और मोहाली"
+   ],
+   "explanation": "पोटाश से उर्वरक बनता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤੀ ਭੂ-ਵਿਗਿਆਨ ਸਰਵੇਖਣ ਨੂੰ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਵਿੱਚ ਪੋਟਾਸ਼ ਮਿਲੀ ਹੈ?",
+   "options": [
+    "ਫ਼ਾਜ਼ਿਲਕਾ ਅਤੇ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+    "ਪਠਾਨਕੋਟ ਅਤੇ ਗੁਰਦਾਸਪੁਰ",
+    "ਲੁਧਿਆਣਾ ਅਤੇ ਮੋਗਾ",
+    "ਰੂਪਨਗਰ ਅਤੇ ਮੋਹਾਲੀ"
+   ],
+   "explanation": "ਪੋਟਾਸ਼ ਤੋਂ ਖਾਦ ਬਣਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP006-Q018": {
+  "en": {
+   "stem": "Which 2009 Punjab law bans the transplanting of paddy before a fixed date?",
+   "options": [
+    "Punjab Land Preservation Act",
+    "Punjab Preservation of Subsoil Water Act",
+    "Punjab Canal and Drainage Act",
+    "Punjab Land Reforms Act"
+   ],
+   "explanation": "It aims to save groundwater in the hottest weeks."
+  },
+  "hi": {
+   "stem": "2009 का कौन-सा पंजाब कानून तय तारीख से पहले धान की रोपाई पर रोक लगाता है?",
+   "options": [
+    "पंजाब भूमि संरक्षण अधिनियम",
+    "पंजाब भूमिगत जल संरक्षण अधिनियम",
+    "पंजाब नहर और जल निकास अधिनियम",
+    "पंजाब भूमि सुधार अधिनियम"
+   ],
+   "explanation": "इसका लक्ष्य सबसे गर्म हफ्तों में भूजल बचाना है।"
+  },
+  "pa": {
+   "stem": "2009 ਦਾ ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਕਾਨੂੰਨ ਮਿੱਥੀ ਤਾਰੀਖ਼ ਤੋਂ ਪਹਿਲਾਂ ਝੋਨਾ ਲਾਉਣ ਉੱਤੇ ਰੋਕ ਲਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪੰਜਾਬ ਜ਼ਮੀਨ ਸੰਭਾਲ ਐਕਟ",
+    "ਪੰਜਾਬ ਜ਼ਮੀਨਦੋਜ਼ ਪਾਣੀ ਸੰਭਾਲ ਐਕਟ",
+    "ਪੰਜਾਬ ਨਹਿਰ ਅਤੇ ਜਲ ਨਿਕਾਸ ਐਕਟ",
+    "ਪੰਜਾਬ ਜ਼ਮੀਨ ਸੁਧਾਰ ਐਕਟ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਮਕਸਦ ਸਭ ਤੋਂ ਗਰਮ ਹਫ਼ਤਿਆਂ ਵਿੱਚ ਜ਼ਮੀਨ ਹੇਠਲਾ ਪਾਣੀ ਬਚਾਉਣਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP006-Q031": {
+  "en": {
+   "stem": "The Punjab Land Preservation Act of 1900 was passed mainly to stop what?",
+   "options": [
+    "Sale of canal water",
+    "Salt mining in the Salt Range",
+    "Building of new towns",
+    "Erosion in the Shivalik hills"
+   ],
+   "explanation": "It was also called the Choes Act."
+  },
+  "hi": {
+   "stem": "1900 का पंजाब भूमि संरक्षण अधिनियम मुख्यतः किसे रोकने के लिए बना?",
+   "options": [
+    "नहर के पानी की बिक्री",
+    "नमक पर्वत में खनन",
+    "नए नगरों का निर्माण",
+    "शिवालिक तलहटी में मिट्टी का कटाव"
+   ],
+   "explanation": "इसे चोए अधिनियम भी कहते थे।"
+  },
+  "pa": {
+   "stem": "1900 ਦਾ ਪੰਜਾਬ ਜ਼ਮੀਨ ਸੰਭਾਲ ਐਕਟ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕੀ ਰੋਕਣ ਲਈ ਬਣਿਆ?",
+   "options": [
+    "ਨਹਿਰੀ ਪਾਣੀ ਦੀ ਵਿਕਰੀ",
+    "ਲੂਣ ਪਹਾੜਾਂ ਵਿੱਚੋਂ ਲੂਣ ਕੱਢਣਾ",
+    "ਨਵੇਂ ਸ਼ਹਿਰ ਵਸਾਉਣਾ",
+    "ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਮਿੱਟੀ ਦਾ ਖੋਰ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਚੋਅ ਐਕਟ ਵੀ ਕਹਿੰਦੇ ਸਨ।"
+  }
+ },
+ "PGK-001-CP006-Q036": {
+  "en": {
+   "stem": "What is land that depends only on rain for farming called in Punjab?",
+   "options": [
+    "Nehri",
+    "Chahi",
+    "Barani",
+    "Sem"
+   ],
+   "explanation": "Nehri land is watered by canals and chahi land by wells."
+  },
+  "hi": {
+   "stem": "पंजाब में केवल वर्षा पर निर्भर खेती वाली भूमि को क्या कहते हैं?",
+   "options": [
+    "नहरी",
+    "चाही",
+    "बरानी",
+    "सेम"
+   ],
+   "explanation": "नहरी भूमि नहर से और चाही भूमि कुएँ से सींची जाती है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਸਿਰਫ਼ ਮੀਂਹ ਉੱਤੇ ਨਿਰਭਰ ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਨਹਿਰੀ",
+    "ਚਾਹੀ",
+    "ਬਰਾਨੀ",
+    "ਸੇਮ"
+   ],
+   "explanation": "ਨਹਿਰੀ ਜ਼ਮੀਨ ਨਹਿਰ ਨਾਲ ਅਤੇ ਚਾਹੀ ਜ਼ਮੀਨ ਖੂਹ ਨਾਲ ਸਿੰਜੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP006-Q037": {
+  "en": {
+   "stem": "Which is usually the hottest month in Punjab?",
+   "options": [
+    "March",
+    "September",
+    "November",
+    "June"
+   ],
+   "explanation": "The monsoon brings some relief in early July."
+  },
+  "hi": {
+   "stem": "पंजाब में सामान्यतः सबसे गर्म महीना कौन-सा होता है?",
+   "options": [
+    "मार्च",
+    "सितंबर",
+    "नवंबर",
+    "जून"
+   ],
+   "explanation": "जुलाई के आरंभ में मानसून से कुछ राहत मिलती है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਸਭ ਤੋਂ ਗਰਮ ਮਹੀਨਾ ਕਿਹੜਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਮਾਰਚ",
+    "ਸਤੰਬਰ",
+    "ਨਵੰਬਰ",
+    "ਜੂਨ"
+   ],
+   "explanation": "ਜੁਲਾਈ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਮੌਨਸੂਨ ਨਾਲ ਕੁਝ ਰਾਹਤ ਮਿਲਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP006-Q038": {
+  "en": {
+   "stem": "Loose sandy soil is most common in which district of Punjab?",
+   "options": [
+    "Kapurthala",
+    "Gurdaspur",
+    "Fazilka",
+    "Jalandhar"
+   ],
+   "explanation": "It lies next to the dry region of Rajasthan."
+  },
+  "hi": {
+   "stem": "पंजाब के किस जिले में रेतीली मिट्टी सबसे अधिक मिलती है?",
+   "options": [
+    "कपूरथला",
+    "गुरदासपुर",
+    "फाजिल्का",
+    "जालंधर"
+   ],
+   "explanation": "यह राजस्थान के शुष्क क्षेत्र से लगा है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਰੇਤਲੀ ਮਿੱਟੀ ਸਭ ਤੋਂ ਵੱਧ ਮਿਲਦੀ ਹੈ?",
+   "options": [
+    "ਕਪੂਰਥਲਾ",
+    "ਗੁਰਦਾਸਪੁਰ",
+    "ਫ਼ਾਜ਼ਿਲਕਾ",
+    "ਜਲੰਧਰ"
+   ],
+   "explanation": "ਇਹ ਰਾਜਸਥਾਨ ਦੇ ਖ਼ੁਸ਼ਕ ਇਲਾਕੇ ਨਾਲ ਲੱਗਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP006-Q039": {
+  "en": {
+   "stem": "In which months does dense fog most often disrupt travel in Punjab?",
+   "options": [
+    "April and May",
+    "December and January",
+    "July and August",
+    "September and October"
+   ],
+   "explanation": "Cold, moist air near the ground forms the fog."
+  },
+  "hi": {
+   "stem": "पंजाब में घना कोहरा सबसे अधिक किन महीनों में यातायात रोकता है?",
+   "options": [
+    "अप्रैल और मई",
+    "दिसंबर और जनवरी",
+    "जुलाई और अगस्त",
+    "सितंबर और अक्टूबर"
+   ],
+   "explanation": "जमीन के पास की ठंडी, नम हवा से कोहरा बनता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਸੰਘਣੀ ਧੁੰਦ ਸਭ ਤੋਂ ਵੱਧ ਕਿਹੜੇ ਮਹੀਨਿਆਂ ਵਿੱਚ ਆਵਾਜਾਈ ਰੋਕਦੀ ਹੈ?",
+   "options": [
+    "ਅਪਰੈਲ ਅਤੇ ਮਈ",
+    "ਦਸੰਬਰ ਅਤੇ ਜਨਵਰੀ",
+    "ਜੁਲਾਈ ਅਤੇ ਅਗਸਤ",
+    "ਸਤੰਬਰ ਅਤੇ ਅਕਤੂਬਰ"
+   ],
+   "explanation": "ਜ਼ਮੀਨ ਦੇ ਕੋਲ ਦੀ ਠੰਢੀ, ਸਿੱਲ੍ਹੀ ਹਵਾ ਤੋਂ ਧੁੰਦ ਬਣਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP006-Q040": {
+  "en": {
+   "stem": "Which harmful element is found in the groundwater of parts of Punjab's Malwa region?",
+   "options": [
+    "Gold",
+    "Platinum",
+    "Uranium",
+    "Silver"
+   ],
+   "explanation": "Its level in many samples is above the safe limit for drinking."
+  },
+  "hi": {
+   "stem": "पंजाब के मालवा क्षेत्र के कुछ भागों के भूजल में कौन-सा हानिकारक तत्व मिला है?",
+   "options": [
+    "सोना",
+    "प्लैटिनम",
+    "यूरेनियम",
+    "चाँदी"
+   ],
+   "explanation": "कई नमूनों में इसकी मात्रा पीने की सुरक्षित सीमा से अधिक है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਮਾਲਵਾ ਖੇਤਰ ਦੇ ਕੁਝ ਹਿੱਸਿਆਂ ਦੇ ਜ਼ਮੀਨ ਹੇਠਲੇ ਪਾਣੀ ਵਿੱਚ ਕਿਹੜਾ ਨੁਕਸਾਨਦੇਹ ਤੱਤ ਮਿਲਿਆ ਹੈ?",
+   "options": [
+    "ਸੋਨਾ",
+    "ਪਲੈਟੀਨਮ",
+    "ਯੂਰੇਨੀਅਮ",
+    "ਚਾਂਦੀ"
+   ],
+   "explanation": "ਕਈ ਨਮੂਨਿਆਂ ਵਿੱਚ ਇਸ ਦੀ ਮਾਤਰਾ ਪੀਣ ਦੀ ਸੁਰੱਖਿਅਤ ਹੱਦ ਤੋਂ ਵੱਧ ਹੈ।"
+  }
+ },
+ "PGK-001-CP006-Q041": {
+  "en": {
+   "stem": "Most soils of Punjab are poor in which plant nutrient?",
+   "options": [
+    "Nitrogen",
+    "Calcium",
+    "Iron",
+    "Magnesium"
+   ],
+   "explanation": "This is why farmers use a lot of urea."
+  },
+  "hi": {
+   "stem": "पंजाब की अधिकतर मिट्टी में किस पोषक तत्व की कमी है?",
+   "options": [
+    "नाइट्रोजन",
+    "कैल्शियम",
+    "लोहा",
+    "मैग्नीशियम"
+   ],
+   "explanation": "इसी कारण किसान बहुत यूरिया डालते हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੀ ਬਹੁਤੀ ਮਿੱਟੀ ਵਿੱਚ ਕਿਹੜੇ ਖ਼ੁਰਾਕੀ ਤੱਤ ਦੀ ਘਾਟ ਹੈ?",
+   "options": [
+    "ਨਾਈਟ੍ਰੋਜਨ",
+    "ਕੈਲਸ਼ੀਅਮ",
+    "ਲੋਹਾ",
+    "ਮੈਗਨੀਸ਼ੀਅਮ"
+   ],
+   "explanation": "ਇਸੇ ਕਰਕੇ ਕਿਸਾਨ ਬਹੁਤ ਯੂਰੀਆ ਪਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ "PGK-001-CP006-Q042": {
+  "en": {
+   "stem": "The mist and smoke that covers Punjab in October-November comes partly from burning what?",
+   "options": [
+    "Paddy straw",
+    "Wheat grain",
+    "Cotton seed",
+    "Coal from mines"
+   ],
+   "explanation": "Farmers burn it to clear fields quickly for wheat."
+  },
+  "hi": {
+   "stem": "अक्टूबर-नवंबर में पंजाब पर छाने वाला धुआँ कुछ हद तक किसे जलाने से आता है?",
+   "options": [
+    "धान की पराली",
+    "गेहूँ के दाने",
+    "कपास के बीज",
+    "खदान का कोयला"
+   ],
+   "explanation": "किसान गेहूँ के लिए खेत जल्दी खाली करने को इसे जलाते हैं।"
+  },
+  "pa": {
+   "stem": "ਅਕਤੂਬਰ-ਨਵੰਬਰ ਵਿੱਚ ਪੰਜਾਬ ਉੱਤੇ ਛਾਉਣ ਵਾਲਾ ਧੂੰਆਂ ਕੁਝ ਹੱਦ ਤੱਕ ਕੀ ਸਾੜਨ ਨਾਲ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਝੋਨੇ ਦੀ ਪਰਾਲੀ",
+    "ਕਣਕ ਦੇ ਦਾਣੇ",
+    "ਕਪਾਹ ਦਾ ਬੀਜ",
+    "ਖਾਣ ਦਾ ਕੋਲਾ"
+   ],
+   "explanation": "ਕਿਸਾਨ ਕਣਕ ਲਈ ਖੇਤ ਛੇਤੀ ਵਿਹਲੇ ਕਰਨ ਲਈ ਇਸ ਨੂੰ ਸਾੜਦੇ ਹਨ।"
+  }
+ },
+ "PGK-001-CP007-Q006": {
+  "en": {
+   "stem": "According to the India State of Forest Report 2023, about what share of Punjab is under forest cover?",
+   "options": [
+    "9.67%",
+    "14.67%",
+    "3.67%",
+    "21.76%"
+   ],
+   "explanation": "The figure for the whole of India is 21.76%."
+  },
+  "hi": {
+   "stem": "भारत वन स्थिति रिपोर्ट 2023 के अनुसार पंजाब का लगभग कितना भाग वनों से ढका है?",
+   "options": [
+    "9.67%",
+    "14.67%",
+    "3.67%",
+    "21.76%"
+   ],
+   "explanation": "पूरे भारत का आँकड़ा 21.76% है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਜੰਗਲ ਸਥਿਤੀ ਰਿਪੋਰਟ 2023 ਅਨੁਸਾਰ ਪੰਜਾਬ ਦਾ ਲਗਭਗ ਕਿੰਨਾ ਹਿੱਸਾ ਜੰਗਲਾਂ ਹੇਠ ਹੈ?",
+   "options": [
+    "9.67%",
+    "14.67%",
+    "3.67%",
+    "21.76%"
+   ],
+   "explanation": "ਪੂਰੇ ਭਾਰਤ ਦਾ ਅੰਕੜਾ 21.76% ਹੈ।"
+  }
+ },
+ "PGK-001-CP007-Q012": {
+  "en": {
+   "stem": "Which district of Punjab has the largest forest cover?",
+   "options": [
+    "Hoshiarpur",
+    "Ludhiana",
+    "Bathinda",
+    "Fatehgarh Sahib"
+   ],
+   "explanation": "Most of it is on the Shivalik hills."
+  },
+  "hi": {
+   "stem": "पंजाब के किस जिले में सबसे अधिक वन क्षेत्र है?",
+   "options": [
+    "होशियारपुर",
+    "लुधियाना",
+    "बठिंडा",
+    "फतेहगढ़ साहिब"
+   ],
+   "explanation": "इसका अधिकतर भाग शिवालिक पहाड़ियों पर है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਜੰਗਲ ਹਨ?",
+   "options": [
+    "ਹੁਸ਼ਿਆਰਪੁਰ",
+    "ਲੁਧਿਆਣਾ",
+    "ਬਠਿੰਡਾ",
+    "ਫ਼ਤਿਹਗੜ੍ਹ ਸਾਹਿਬ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਸ਼ਿਵਾਲਿਕ ਪਹਾੜੀਆਂ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ "PGK-001-CP007-Q018": {
+  "en": {
+   "stem": "How many Ramsar sites does Punjab have?",
+   "options": [
+    "3",
+    "9",
+    "12",
+    "6"
+   ],
+   "explanation": "They are Harike, Kanjli, Ropar, Keshopur-Miani, Beas and Nangal."
+  },
+  "hi": {
+   "stem": "पंजाब में कितने रामसर स्थल हैं?",
+   "options": [
+    "3",
+    "9",
+    "12",
+    "6"
+   ],
+   "explanation": "ये हैं हरिके, कांजली, रोपड़, केशोपुर-मियानी, ब्यास और नंगल।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਕਿੰਨੀਆਂ ਰਾਮਸਰ ਥਾਵਾਂ ਹਨ?",
+   "options": [
+    "3",
+    "9",
+    "12",
+    "6"
+   ],
+   "explanation": "ਇਹ ਹਨ ਹਰੀਕੇ, ਕਾਂਜਲੀ, ਰੋਪੜ, ਕੇਸ਼ੋਪੁਰ-ਮਿਆਣੀ, ਬਿਆਸ ਅਤੇ ਨੰਗਲ।"
+  }
+ },
+ "PGK-001-CP007-Q021": {
+  "en": {
+   "stem": "Which is the largest wetland in Punjab?",
+   "options": [
+    "Kanjli",
+    "Ropar",
+    "Nangal",
+    "Harike"
+   ],
+   "explanation": "It spreads over parts of Tarn Taran, Ferozepur and Kapurthala districts."
+  },
+  "hi": {
+   "stem": "पंजाब की सबसे बड़ी आर्द्रभूमि कौन-सी है?",
+   "options": [
+    "कांजली",
+    "रोपड़",
+    "नंगल",
+    "हरिके"
+   ],
+   "explanation": "यह तरनतारन, फिरोजपुर और कपूरथला जिलों के भागों में फैली है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਜਲਗਾਹ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਕਾਂਜਲੀ",
+    "ਰੋਪੜ",
+    "ਨੰਗਲ",
+    "ਹਰੀਕੇ"
+   ],
+   "explanation": "ਇਹ ਤਰਨ ਤਾਰਨ, ਫ਼ਿਰੋਜ਼ਪੁਰ ਅਤੇ ਕਪੂਰਥਲਾ ਜ਼ਿਲ੍ਹਿਆਂ ਦੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਫੈਲੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP007-Q027": {
+  "en": {
+   "stem": "Near which town is the Chhatbir Zoo?",
+   "options": [
+    "Zirakpur",
+    "Abohar",
+    "Batala",
+    "Phagwara"
+   ],
+   "explanation": "Its official name is Mahendra Chaudhary Zoological Park."
+  },
+  "hi": {
+   "stem": "छतबीड़ चिड़ियाघर किस नगर के पास है?",
+   "options": [
+    "जीरकपुर",
+    "अबोहर",
+    "बटाला",
+    "फगवाड़ा"
+   ],
+   "explanation": "इसका सरकारी नाम महेंद्र चौधरी प्राणी उद्यान है।"
+  },
+  "pa": {
+   "stem": "ਛੱਤਬੀੜ ਚਿੜੀਆਘਰ ਕਿਹੜੇ ਸ਼ਹਿਰ ਦੇ ਕੋਲ ਹੈ?",
+   "options": [
+    "ਜ਼ੀਰਕਪੁਰ",
+    "ਅਬੋਹਰ",
+    "ਬਟਾਲਾ",
+    "ਫਗਵਾੜਾ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਸਰਕਾਰੀ ਨਾਂ ਮਹਿੰਦਰਾ ਚੌਧਰੀ ਜ਼ੂਲੌਜੀਕਲ ਪਾਰਕ ਹੈ।"
+  }
+ },
+ "PGK-001-CP007-Q028": {
+  "en": {
+   "stem": "In which district is the Lalwan Community Reserve?",
+   "options": [
+    "Hoshiarpur",
+    "Patiala",
+    "Mansa",
+    "Ludhiana"
+   ],
+   "explanation": "It lies in Garhshankar tehsil and was declared a reserve in 2007."
+  },
+  "hi": {
+   "stem": "लालवान सामुदायिक रिजर्व किस जिले में है?",
+   "options": [
+    "होशियारपुर",
+    "पटियाला",
+    "मानसा",
+    "लुधियाना"
+   ],
+   "explanation": "यह गढ़शंकर तहसील में है और 2007 में रिजर्व घोषित हुआ।"
+  },
+  "pa": {
+   "stem": "ਲਾਲਵਾਨ ਕਮਿਊਨਿਟੀ ਰਿਜ਼ਰਵ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਹੁਸ਼ਿਆਰਪੁਰ",
+    "ਪਟਿਆਲਾ",
+    "ਮਾਨਸਾ",
+    "ਲੁਧਿਆਣਾ"
+   ],
+   "explanation": "ਇਹ ਗੜ੍ਹਸ਼ੰਕਰ ਤਹਿਸੀਲ ਵਿੱਚ ਹੈ ਅਤੇ 2007 ਵਿੱਚ ਰਿਜ਼ਰਵ ਐਲਾਨਿਆ ਗਿਆ।"
+  }
+ },
+ "PGK-001-CP007-Q029": {
+  "en": {
+   "stem": "Which community is known for protecting blackbucks around Abohar?",
+   "options": [
+    "Bazigar",
+    "Bishnoi",
+    "Gujjar",
+    "Sikligar"
+   ],
+   "explanation": "Hunting and cutting green trees are against their faith."
+  },
+  "hi": {
+   "stem": "अबोहर के आसपास काले हिरणों की रक्षा के लिए कौन-सा समुदाय जाना जाता है?",
+   "options": [
+    "बाजीगर",
+    "बिश्नोई",
+    "गुज्जर",
+    "सिकलीगर"
+   ],
+   "explanation": "शिकार करना और हरे पेड़ काटना उनके धर्म के विरुद्ध है।"
+  },
+  "pa": {
+   "stem": "ਅਬੋਹਰ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਕਾਲੇ ਹਿਰਨਾਂ ਦੀ ਰਾਖੀ ਲਈ ਕਿਹੜਾ ਭਾਈਚਾਰਾ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਬਾਜ਼ੀਗਰ",
+    "ਬਿਸ਼ਨੋਈ",
+    "ਗੁੱਜਰ",
+    "ਸਿਕਲੀਗਰ"
+   ],
+   "explanation": "ਸ਼ਿਕਾਰ ਕਰਨਾ ਅਤੇ ਹਰੇ ਰੁੱਖ ਵੱਢਣਾ ਉਨ੍ਹਾਂ ਦੇ ਧਰਮ ਦੇ ਵਿਰੁੱਧ ਹੈ।"
+  }
+ },
+ "PGK-001-CP007-Q033": {
+  "en": {
+   "stem": "From which part of the world do most winter birds at Harike arrive?",
+   "options": [
+    "Australia",
+    "Siberia",
+    "South Africa",
+    "Brazil"
+   ],
+   "explanation": "They come to escape the freezing winter there."
+  },
+  "hi": {
+   "stem": "हरिके में सर्दियों में अधिकतर पक्षी विश्व के किस भाग से आते हैं?",
+   "options": [
+    "ऑस्ट्रेलिया",
+    "साइबेरिया",
+    "दक्षिण अफ्रीका",
+    "ब्राजील"
+   ],
+   "explanation": "वे वहाँ की जमा देने वाली सर्दी से बचने आते हैं।"
+  },
+  "pa": {
+   "stem": "ਹਰੀਕੇ ਵਿੱਚ ਸਰਦੀਆਂ ਵਿੱਚ ਬਹੁਤੇ ਪੰਛੀ ਦੁਨੀਆ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਤੋਂ ਆਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਆਸਟ੍ਰੇਲੀਆ",
+    "ਸਾਇਬੇਰੀਆ",
+    "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
+    "ਬ੍ਰਾਜ਼ੀਲ"
+   ],
+   "explanation": "ਉਹ ਉੱਥੋਂ ਦੀ ਕੜਾਕੇ ਦੀ ਠੰਢ ਤੋਂ ਬਚਣ ਲਈ ਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ "PGK-001-CP007-Q036": {
+  "en": {
+   "stem": "Which pair is correctly matched?",
+   "options": [
+    "Bir Moti Bagh - Patiala",
+    "Harike - Rupnagar",
+    "Kathlour - Mansa",
+    "Takhni-Rehmapur - Moga"
+   ],
+   "explanation": "Kathlour is in Pathankot and Takhni-Rehmapur in Hoshiarpur."
+  },
+  "hi": {
+   "stem": "कौन-सा जोड़ा सही है?",
+   "options": [
+    "बीर मोती बाग - पटियाला",
+    "हरिके - रूपनगर",
+    "कथलौर - मानसा",
+    "तखनी-रेहामपुर - मोगा"
+   ],
+   "explanation": "कथलौर पठानकोट में और तखनी-रेहामपुर होशियारपुर में है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਬੀੜ ਮੋਤੀ ਬਾਗ਼ - ਪਟਿਆਲਾ",
+    "ਹਰੀਕੇ - ਰੂਪਨਗਰ",
+    "ਕਥਲੌਰ - ਮਾਨਸਾ",
+    "ਤਖਨੀ-ਰੇਹਮਪੁਰ - ਮੋਗਾ"
+   ],
+   "explanation": "ਕਥਲੌਰ ਪਠਾਨਕੋਟ ਵਿੱਚ ਅਤੇ ਤਖਨੀ-ਰੇਹਮਪੁਰ ਹੁਸ਼ਿਆਰਪੁਰ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-CP007-Q037": {
+  "en": {
+   "stem": "Which tree-planting festival is held in Punjab and the rest of India every July?",
+   "options": [
+    "Hola Mohalla",
+    "Rose Festival",
+    "Van Mahotsav",
+    "Kisan Mela"
+   ],
+   "explanation": "K. M. Munshi began it as a national festival in 1950."
+  },
+  "hi": {
+   "stem": "पंजाब सहित पूरे भारत में हर जुलाई में पेड़ लगाने का कौन-सा उत्सव होता है?",
+   "options": [
+    "होला मोहल्ला",
+    "गुलाब उत्सव",
+    "वन महोत्सव",
+    "किसान मेला"
+   ],
+   "explanation": "के. एम. मुंशी ने 1950 में इसे राष्ट्रीय उत्सव के रूप में शुरू किया।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਸਮੇਤ ਪੂਰੇ ਭਾਰਤ ਵਿੱਚ ਹਰ ਜੁਲਾਈ ਵਿੱਚ ਰੁੱਖ ਲਾਉਣ ਦਾ ਕਿਹੜਾ ਤਿਉਹਾਰ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਹੋਲਾ ਮਹੱਲਾ",
+    "ਗੁਲਾਬ ਮੇਲਾ",
+    "ਵਣ ਮਹਾਂਉਤਸਵ",
+    "ਕਿਸਾਨ ਮੇਲਾ"
+   ],
+   "explanation": "ਕੇ. ਐੱਮ. ਮੁਨਸ਼ੀ ਨੇ 1950 ਵਿੱਚ ਇਸ ਨੂੰ ਕੌਮੀ ਤਿਉਹਾਰ ਵਜੋਂ ਸ਼ੁਰੂ ਕੀਤਾ।"
+  }
+ },
+ "PGK-001-CP007-Q040": {
+  "en": {
+   "stem": "Which three Punjab wetlands became Ramsar sites together in 2019?",
+   "options": [
+    "Keshopur-Miani, Beas and Nangal",
+    "Harike, Kanjli and Ropar",
+    "Harike, Beas and Ropar",
+    "Kanjli, Nangal and Ropar"
+   ],
+   "explanation": "Harike was listed in 1990, and Kanjli and Ropar in 2002."
+  },
+  "hi": {
+   "stem": "पंजाब की कौन-सी तीन आर्द्रभूमियाँ 2019 में एक साथ रामसर स्थल बनीं?",
+   "options": [
+    "केशोपुर-मियानी, ब्यास और नंगल",
+    "हरिके, कांजली और रोपड़",
+    "हरिके, ब्यास और रोपड़",
+    "कांजली, नंगल और रोपड़"
+   ],
+   "explanation": "हरिके 1990 में तथा कांजली और रोपड़ 2002 में सूची में आए।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੀਆਂ ਕਿਹੜੀਆਂ ਤਿੰਨ ਜਲਗਾਹਾਂ 2019 ਵਿੱਚ ਇਕੱਠੀਆਂ ਰਾਮਸਰ ਥਾਵਾਂ ਬਣੀਆਂ?",
+   "options": [
+    "ਕੇਸ਼ੋਪੁਰ-ਮਿਆਣੀ, ਬਿਆਸ ਅਤੇ ਨੰਗਲ",
+    "ਹਰੀਕੇ, ਕਾਂਜਲੀ ਅਤੇ ਰੋਪੜ",
+    "ਹਰੀਕੇ, ਬਿਆਸ ਅਤੇ ਰੋਪੜ",
+    "ਕਾਂਜਲੀ, ਨੰਗਲ ਅਤੇ ਰੋਪੜ"
+   ],
+   "explanation": "ਹਰੀਕੇ 1990 ਵਿੱਚ ਅਤੇ ਕਾਂਜਲੀ ਤੇ ਰੋਪੜ 2002 ਵਿੱਚ ਸੂਚੀ ਵਿੱਚ ਆਏ।"
+  }
+ },
+ "PGK-001-CP007-Q041": {
+  "en": {
+   "stem": "Which fast-growing tree do many Punjab farmers plant along with crops for plywood?",
+   "options": [
+    "Deodar",
+    "Teak",
+    "Banyan",
+    "Poplar"
+   ],
+   "explanation": "It is most common in Hoshiarpur, Rupnagar and nearby districts."
+  },
+  "hi": {
+   "stem": "प्लाईवुड के लिए पंजाब के कई किसान फसलों के साथ कौन-सा तेजी से बढ़ने वाला पेड़ लगाते हैं?",
+   "options": [
+    "देवदार",
+    "सागौन",
+    "बरगद",
+    "पॉपलर"
+   ],
+   "explanation": "यह होशियारपुर, रूपनगर और आसपास के जिलों में अधिक है।"
+  },
+  "pa": {
+   "stem": "ਪਲਾਈਵੁੱਡ ਲਈ ਪੰਜਾਬ ਦੇ ਕਈ ਕਿਸਾਨ ਫ਼ਸਲਾਂ ਦੇ ਨਾਲ ਕਿਹੜਾ ਤੇਜ਼ੀ ਨਾਲ ਵਧਣ ਵਾਲਾ ਰੁੱਖ ਲਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਦਿਆਰ",
+    "ਸਾਗਵਾਨ",
+    "ਬੋਹੜ",
+    "ਪੌਪਲਰ"
+   ],
+   "explanation": "ਇਹ ਹੁਸ਼ਿਆਰਪੁਰ, ਰੂਪਨਗਰ ਅਤੇ ਨੇੜਲੇ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚ ਵੱਧ ਹੈ।"
+  }
+ },
+ "PGK-001-CP007-Q042": {
+  "en": {
+   "stem": "The construction of which structure in 1952 created the Harike lake?",
+   "options": [
+    "A dam on the Ravi",
+    "A barrage on the Sutlej",
+    "A bridge on the Ghaggar",
+    "A canal from the Yamuna"
+   ],
+   "explanation": "It stands just below the meeting point of the Beas and the Sutlej."
+  },
+  "hi": {
+   "stem": "1952 में किस निर्माण से हरिके झील बनी?",
+   "options": [
+    "रावी पर बाँध",
+    "सतलुज पर बैराज",
+    "घग्गर पर पुल",
+    "यमुना से नहर"
+   ],
+   "explanation": "यह ब्यास और सतलुज के संगम के ठीक नीचे है।"
+  },
+  "pa": {
+   "stem": "1952 ਵਿੱਚ ਕਿਹੜੀ ਉਸਾਰੀ ਨਾਲ ਹਰੀਕੇ ਝੀਲ ਬਣੀ?",
+   "options": [
+    "ਰਾਵੀ ਉੱਤੇ ਡੈਮ",
+    "ਸਤਲੁਜ ਉੱਤੇ ਬੈਰਾਜ",
+    "ਘੱਗਰ ਉੱਤੇ ਪੁਲ",
+    "ਯਮੁਨਾ ਤੋਂ ਨਹਿਰ"
+   ],
+   "explanation": "ਇਹ ਬਿਆਸ ਅਤੇ ਸਤਲੁਜ ਦੇ ਸੰਗਮ ਤੋਂ ਥੋੜ੍ਹਾ ਹੇਠਾਂ ਹੈ।"
+  }
+ },
+ "PGK-001-CP008-Q008": {
+  "en": {
+   "stem": "Who is called the father of the Green Revolution in India?",
+   "options": [
+    "Verghese Kurien",
+    "Norman Borlaug",
+    "M. S. Swaminathan",
+    "C. Subramaniam"
+   ],
+   "explanation": "Norman Borlaug is called its father at the world level."
+  },
+  "hi": {
+   "stem": "भारत में हरित क्रांति का जनक किसे कहते हैं?",
+   "options": [
+    "वर्गीज कुरियन",
+    "नॉर्मन बोरलॉग",
+    "एम. एस. स्वामीनाथन",
+    "सी. सुब्रमण्यम"
+   ],
+   "explanation": "विश्व स्तर पर इसका जनक नॉर्मन बोरलॉग को कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਹਰੀ ਕ੍ਰਾਂਤੀ ਦਾ ਪਿਤਾਮਾ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਵਰਗੀਜ਼ ਕੁਰੀਅਨ",
+    "ਨੌਰਮਨ ਬੋਰਲੌਗ",
+    "ਐੱਮ. ਐੱਸ. ਸਵਾਮੀਨਾਥਨ",
+    "ਸੀ. ਸੁਬਰਾਮਨੀਅਮ"
+   ],
+   "explanation": "ਦੁਨੀਆ ਪੱਧਰ ਉੱਤੇ ਇਸ ਦਾ ਪਿਤਾਮਾ ਨੌਰਮਨ ਬੋਰਲੌਗ ਨੂੰ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "PGK-001-CP008-Q018": {
+  "en": {
+   "stem": "Which district of Punjab is best known for seed potatoes?",
+   "options": [
+    "Jalandhar",
+    "Mansa",
+    "Pathankot",
+    "Fazilka"
+   ],
+   "explanation": "A central potato research station is also there."
+  },
+  "hi": {
+   "stem": "आलू के बीज के लिए पंजाब का कौन-सा जिला सबसे अधिक जाना जाता है?",
+   "options": [
+    "जालंधर",
+    "मानसा",
+    "पठानकोट",
+    "फाजिल्का"
+   ],
+   "explanation": "वहाँ केंद्रीय आलू अनुसंधान केंद्र भी है।"
+  },
+  "pa": {
+   "stem": "ਆਲੂ ਦੇ ਬੀਜ ਲਈ ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਜ਼ਿਲ੍ਹਾ ਸਭ ਤੋਂ ਵੱਧ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਜਲੰਧਰ",
+    "ਮਾਨਸਾ",
+    "ਪਠਾਨਕੋਟ",
+    "ਫ਼ਾਜ਼ਿਲਕਾ"
+   ],
+   "explanation": "ਉੱਥੇ ਕੇਂਦਰੀ ਆਲੂ ਖੋਜ ਕੇਂਦਰ ਵੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP008-Q022": {
+  "en": {
+   "stem": "Which fruit is Pathankot district known for?",
+   "options": [
+    "Grapes",
+    "Coconut",
+    "Litchi",
+    "Banana"
+   ],
+   "explanation": "The cooler, wetter climate near the hills suits it."
+  },
+  "hi": {
+   "stem": "पठानकोट जिला किस फल के लिए जाना जाता है?",
+   "options": [
+    "अंगूर",
+    "नारियल",
+    "लीची",
+    "केला"
+   ],
+   "explanation": "पहाड़ियों के पास की ठंडी और नम जलवायु इसके अनुकूल है।"
+  },
+  "pa": {
+   "stem": "ਪਠਾਨਕੋਟ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜੇ ਫਲ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਅੰਗੂਰ",
+    "ਨਾਰੀਅਲ",
+    "ਲੀਚੀ",
+    "ਕੇਲਾ"
+   ],
+   "explanation": "ਪਹਾੜੀਆਂ ਕੋਲ ਦਾ ਠੰਢਾ ਅਤੇ ਸਿੱਲ੍ਹਾ ਮੌਸਮ ਇਸ ਲਈ ਢੁੱਕਵਾਂ ਹੈ।"
+  }
+ },
+ "PGK-001-CP008-Q023": {
+  "en": {
+   "stem": "Kinnow is a cross between which two mandarins?",
+   "options": [
+    "Lemon and lime",
+    "King and Willow Leaf",
+    "Malta and grapefruit",
+    "Galgal and orange"
+   ],
+   "explanation": "H. B. Frost developed it in California."
+  },
+  "hi": {
+   "stem": "किन्नू किन दो खट्टे फलों के मेल से बना है?",
+   "options": [
+    "नींबू और लाइम",
+    "किंग और विलो लीफ मैंडरिन",
+    "माल्टा और ग्रेपफ्रूट",
+    "गलगल और संतरा"
+   ],
+   "explanation": "इसे एच. बी. फ्रॉस्ट ने कैलिफोर्निया में विकसित किया।"
+  },
+  "pa": {
+   "stem": "ਕਿੰਨੂ ਕਿਹੜੇ ਦੋ ਖੱਟੇ ਫਲਾਂ ਦੇ ਮੇਲ ਤੋਂ ਬਣਿਆ ਹੈ?",
+   "options": [
+    "ਨਿੰਬੂ ਅਤੇ ਲਾਈਮ",
+    "ਕਿੰਗ ਅਤੇ ਵਿਲੋ ਲੀਫ਼ ਸੰਤਰਾ",
+    "ਮਾਲਟਾ ਅਤੇ ਗਰੇਪਫਰੂਟ",
+    "ਗਲਗਲ ਅਤੇ ਸੰਤਰਾ"
+   ],
+   "explanation": "ਇਹ ਐੱਚ. ਬੀ. ਫ਼ਰੌਸਟ ਨੇ ਕੈਲੀਫੋਰਨੀਆ ਵਿੱਚ ਤਿਆਰ ਕੀਤਾ।"
+  }
+ },
+ "PGK-001-CP008-Q026": {
+  "en": {
+   "stem": "Punjab's basmati rice is grown most in which region?",
+   "options": [
+    "Majha",
+    "Kandi",
+    "Puadh",
+    "The south-western sand belt"
+   ],
+   "explanation": "Amritsar, Tarn Taran and Gurdaspur are leading districts."
+  },
+  "hi": {
+   "stem": "पंजाब में बासमती चावल सबसे अधिक किस क्षेत्र में होता है?",
+   "options": [
+    "माझा",
+    "कंडी",
+    "पुआध",
+    "दक्षिण-पश्चिमी रेतीली पट्टी"
+   ],
+   "explanation": "अमृतसर, तरनतारन और गुरदासपुर प्रमुख जिले हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਬਾਸਮਤੀ ਚੌਲ ਸਭ ਤੋਂ ਵੱਧ ਕਿਹੜੇ ਖੇਤਰ ਵਿੱਚ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "ਮਾਝਾ",
+    "ਕੰਢੀ",
+    "ਪੁਆਧ",
+    "ਦੱਖਣ-ਪੱਛਮੀ ਰੇਤਲੀ ਪੱਟੀ"
+   ],
+   "explanation": "ਅੰਮ੍ਰਿਤਸਰ, ਤਰਨ ਤਾਰਨ ਅਤੇ ਗੁਰਦਾਸਪੁਰ ਮੋਹਰੀ ਜ਼ਿਲ੍ਹੇ ਹਨ।"
+  }
+ },
+ "PGK-001-CP008-Q027": {
+  "en": {
+   "stem": "Which buffalo breed comes from the valleys of the Sutlej and the Ravi?",
+   "options": [
+    "Jaffarabadi",
+    "Surti",
+    "Nili-Ravi",
+    "Mehsana"
+   ],
+   "explanation": "Nili is an old name linked with the blue water of the Sutlej."
+  },
+  "hi": {
+   "stem": "सतलुज और रावी की घाटियों से भैंस की कौन-सी नस्ल आई है?",
+   "options": [
+    "जाफराबादी",
+    "सुरती",
+    "नीली-रावी",
+    "मेहसाणा"
+   ],
+   "explanation": "'नीली' नाम सतलुज के नीले पानी से जुड़ा माना जाता है।"
+  },
+  "pa": {
+   "stem": "ਸਤਲੁਜ ਅਤੇ ਰਾਵੀ ਦੀਆਂ ਘਾਟੀਆਂ ਤੋਂ ਮੱਝ ਦੀ ਕਿਹੜੀ ਨਸਲ ਆਈ ਹੈ?",
+   "options": [
+    "ਜਾਫ਼ਰਾਬਾਦੀ",
+    "ਸੂਰਤੀ",
+    "ਨੀਲੀ-ਰਾਵੀ",
+    "ਮਹਿਸਾਣਾ"
+   ],
+   "explanation": "'ਨੀਲੀ' ਨਾਂ ਸਤਲੁਜ ਦੇ ਨੀਲੇ ਪਾਣੀ ਨਾਲ ਜੁੜਿਆ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP008-Q029": {
+  "en": {
+   "stem": "Where is the Guru Angad Dev Veterinary and Animal Sciences University?",
+   "options": [
+    "Amritsar",
+    "Bathinda",
+    "Patiala",
+    "Ludhiana"
+   ],
+   "explanation": "It was set up in 2005 and works from the city's farm university area."
+  },
+  "hi": {
+   "stem": "गुरु अंगद देव पशु चिकित्सा और पशु विज्ञान विश्वविद्यालय कहाँ है?",
+   "options": [
+    "अमृतसर",
+    "बठिंडा",
+    "पटियाला",
+    "लुधियाना"
+   ],
+   "explanation": "यह 2005 में बना और कृषि विश्वविद्यालय के पास है।"
+  },
+  "pa": {
+   "stem": "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਵੈਟਰਨਰੀ ਅਤੇ ਐਨੀਮਲ ਸਾਇੰਸਜ਼ ਯੂਨੀਵਰਸਿਟੀ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਬਠਿੰਡਾ",
+    "ਪਟਿਆਲਾ",
+    "ਲੁਧਿਆਣਾ"
+   ],
+   "explanation": "ਇਹ 2005 ਵਿੱਚ ਬਣੀ ਅਤੇ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦੇ ਕੋਲ ਹੈ।"
+  }
+ },
+ "PGK-001-CP008-Q030": {
+  "en": {
+   "stem": "In which Punjab city are the national institutes for maize research and post-harvest technology?",
+   "options": [
+    "Jalandhar",
+    "Mohali",
+    "Amritsar",
+    "Ludhiana"
+   ],
+   "explanation": "They are the ICAR institutes IIMR and CIPHET."
+  },
+  "hi": {
+   "stem": "मक्का अनुसंधान और कटाई-उपरांत प्रौद्योगिकी के राष्ट्रीय संस्थान पंजाब के किस शहर में हैं?",
+   "options": [
+    "जालंधर",
+    "मोहाली",
+    "अमृतसर",
+    "लुधियाना"
+   ],
+   "explanation": "ये आईसीएआर के संस्थान आईआईएमआर और सीफेट हैं।"
+  },
+  "pa": {
+   "stem": "ਮੱਕੀ ਖੋਜ ਅਤੇ ਵਾਢੀ ਤੋਂ ਬਾਅਦ ਦੀ ਤਕਨੀਕ ਦੇ ਕੌਮੀ ਅਦਾਰੇ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹਨ?",
+   "options": [
+    "ਜਲੰਧਰ",
+    "ਮੋਹਾਲੀ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਲੁਧਿਆਣਾ"
+   ],
+   "explanation": "ਇਹ ਆਈ.ਸੀ.ਏ.ਆਰ. ਦੇ ਅਦਾਰੇ ਆਈ.ਆਈ.ਐੱਮ.ਆਰ. ਅਤੇ ਸਿਫੇਟ ਹਨ।"
+  }
+ },
+ "PGK-001-CP008-Q036": {
+  "en": {
+   "stem": "Which insect badly damaged Punjab's cotton crop in 2015?",
+   "options": [
+    "Honey bee",
+    "Silkworm",
+    "Lac insect",
+    "Whitefly"
+   ],
+   "explanation": "It sucks sap from the leaves and spreads leaf curl disease."
+  },
+  "hi": {
+   "stem": "2015 में किस कीट ने पंजाब की कपास को भारी नुकसान पहुँचाया?",
+   "options": [
+    "मधुमक्खी",
+    "रेशम कीट",
+    "लाख का कीट",
+    "सफेद मक्खी"
+   ],
+   "explanation": "यह पत्तियों का रस चूसता है और पत्ता मरोड़ रोग फैलाता है।"
+  },
+  "pa": {
+   "stem": "2015 ਵਿੱਚ ਕਿਹੜੇ ਕੀੜੇ ਨੇ ਪੰਜਾਬ ਦੇ ਨਰਮੇ ਦਾ ਭਾਰੀ ਨੁਕਸਾਨ ਕੀਤਾ?",
+   "options": [
+    "ਸ਼ਹਿਦ ਦੀ ਮੱਖੀ",
+    "ਰੇਸ਼ਮ ਦਾ ਕੀੜਾ",
+    "ਲਾਖ ਦਾ ਕੀੜਾ",
+    "ਚਿੱਟੀ ਮੱਖੀ"
+   ],
+   "explanation": "ਇਹ ਪੱਤਿਆਂ ਦਾ ਰਸ ਚੂਸਦੀ ਹੈ ਅਤੇ ਪੱਤਾ ਮਰੋੜ ਰੋਗ ਫੈਲਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP008-Q039": {
+  "en": {
+   "stem": "What is the usual time for sowing wheat in Punjab?",
+   "options": [
+    "November",
+    "March",
+    "June",
+    "August"
+   ],
+   "explanation": "It is harvested in April, around Vaisakhi."
+  },
+  "hi": {
+   "stem": "पंजाब में गेहूँ की बुआई सामान्यतः कब होती है?",
+   "options": [
+    "नवंबर",
+    "मार्च",
+    "जून",
+    "अगस्त"
+   ],
+   "explanation": "इसकी कटाई अप्रैल में, बैसाखी के आसपास होती है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਕਣਕ ਆਮ ਤੌਰ ਉੱਤੇ ਕਦੋਂ ਬੀਜੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਨਵੰਬਰ",
+    "ਮਾਰਚ",
+    "ਜੂਨ",
+    "ਅਗਸਤ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਵਾਢੀ ਅਪਰੈਲ ਵਿੱਚ, ਵਿਸਾਖੀ ਦੇ ਨੇੜੇ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP008-Q040": {
+  "en": {
+   "stem": "What name is popularly given to Punjab for its large supply of grain to the nation?",
+   "options": [
+    "Granary of India",
+    "Spice Garden of India",
+    "Tea Garden of India",
+    "Orchid State"
+   ],
+   "explanation": "It gives a large part of the wheat and rice in the central pool."
+  },
+  "hi": {
+   "stem": "देश को बहुत अनाज देने के कारण पंजाब को क्या कहा जाता है?",
+   "options": [
+    "भारत का अन्न भंडार",
+    "भारत का मसाला बाग",
+    "भारत का चाय बागान",
+    "ऑर्किड राज्य"
+   ],
+   "explanation": "केंद्रीय पूल के गेहूँ और चावल का बड़ा भाग यहीं से जाता है।"
+  },
+  "pa": {
+   "stem": "ਦੇਸ਼ ਨੂੰ ਬਹੁਤ ਅਨਾਜ ਦੇਣ ਕਰਕੇ ਪੰਜਾਬ ਨੂੰ ਕੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਭਾਰਤ ਦਾ ਅੰਨ ਭੰਡਾਰ",
+    "ਭਾਰਤ ਦਾ ਮਸਾਲਾ ਬਾਗ਼",
+    "ਭਾਰਤ ਦਾ ਚਾਹ ਬਾਗ਼",
+    "ਆਰਕਿਡ ਰਾਜ"
+   ],
+   "explanation": "ਕੇਂਦਰੀ ਪੂਲ ਦੀ ਕਣਕ ਅਤੇ ਚੌਲਾਂ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਇੱਥੋਂ ਹੀ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP008-Q042": {
+  "en": {
+   "stem": "What does 'narma' mean in the farming language of south-western Punjab?",
+   "options": [
+    "Early paddy",
+    "Black gram",
+    "Fodder maize",
+    "American cotton"
+   ],
+   "explanation": "Desi cotton is called kapah."
+  },
+  "hi": {
+   "stem": "दक्षिण-पश्चिमी पंजाब की खेती की भाषा में 'नरमा' क्या है?",
+   "options": [
+    "अगेती धान",
+    "उड़द",
+    "चारे की मक्का",
+    "अमेरिकी कपास"
+   ],
+   "explanation": "देसी कपास को कपाह कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਦੱਖਣ-ਪੱਛਮੀ ਪੰਜਾਬ ਦੀ ਖੇਤੀ ਦੀ ਬੋਲੀ ਵਿੱਚ 'ਨਰਮਾ' ਕੀ ਹੈ?",
+   "options": [
+    "ਅਗੇਤਾ ਝੋਨਾ",
+    "ਮਾਂਹ",
+    "ਚਾਰੇ ਵਾਲੀ ਮੱਕੀ",
+    "ਅਮਰੀਕਨ ਕਪਾਹ"
+   ],
+   "explanation": "ਦੇਸੀ ਕਿਸਮ ਨੂੰ ਕਪਾਹ ਹੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "PGK-001-CP009-Q006": {
+  "en": {
+   "stem": "Which town in Patiala district has a 1,400 MW thermal power plant?",
+   "options": [
+    "Samana",
+    "Patran",
+    "Nabha",
+    "Rajpura"
+   ],
+   "explanation": "It has two units of 700 MW each and is run by a private company."
+  },
+  "hi": {
+   "stem": "पटियाला जिले के किस नगर में 1,400 मेगावाट का ताप बिजलीघर है?",
+   "options": [
+    "समाना",
+    "पातड़ां",
+    "नाभा",
+    "राजपुरा"
+   ],
+   "explanation": "इसमें 700-700 मेगावाट की दो इकाइयाँ हैं और इसे निजी कंपनी चलाती है।"
+  },
+  "pa": {
+   "stem": "ਪਟਿਆਲਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ 1,400 ਮੈਗਾਵਾਟ ਦਾ ਥਰਮਲ ਪਲਾਂਟ ਹੈ?",
+   "options": [
+    "ਸਮਾਣਾ",
+    "ਪਾਤੜਾਂ",
+    "ਨਾਭਾ",
+    "ਰਾਜਪੁਰਾ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ 700-700 ਮੈਗਾਵਾਟ ਦੇ ਦੋ ਯੂਨਿਟ ਹਨ ਅਤੇ ਇਸ ਨੂੰ ਨਿੱਜੀ ਕੰਪਨੀ ਚਲਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP009-Q012": {
+  "en": {
+   "stem": "Hero Cycles, one of the world's largest bicycle makers, was started in which city?",
+   "options": [
+    "Jalandhar",
+    "Mohali",
+    "Amritsar",
+    "Ludhiana"
+   ],
+   "explanation": "The Munjal brothers founded it in 1956."
+  },
+  "hi": {
+   "stem": "विश्व की बड़ी साइकिल कंपनियों में से एक हीरो साइकिल्स किस शहर में शुरू हुई?",
+   "options": [
+    "जालंधर",
+    "मोहाली",
+    "अमृतसर",
+    "लुधियाना"
+   ],
+   "explanation": "इसे मुंजाल बंधुओं ने 1956 में शुरू किया।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਦੀਆਂ ਵੱਡੀਆਂ ਸਾਈਕਲ ਕੰਪਨੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਹੀਰੋ ਸਾਈਕਲਜ਼ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ?",
+   "options": [
+    "ਜਲੰਧਰ",
+    "ਮੋਹਾਲੀ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਲੁਧਿਆਣਾ"
+   ],
+   "explanation": "ਇਹ ਮੁੰਜਾਲ ਭਰਾਵਾਂ ਨੇ 1956 ਵਿੱਚ ਸ਼ੁਰੂ ਕੀਤੀ।"
+  }
+ },
+ "PGK-001-CP009-Q017": {
+  "en": {
+   "stem": "From which city, now in Pakistan, did many of Jalandhar's sports-goods makers come in 1947?",
+   "options": [
+    "Multan",
+    "Sialkot",
+    "Karachi",
+    "Peshawar"
+   ],
+   "explanation": "They restarted their trade in Jalandhar after Partition."
+  },
+  "hi": {
+   "stem": "1947 में जालंधर के कई खेल-सामान निर्माता वर्तमान पाकिस्तान के किस शहर से आए?",
+   "options": [
+    "मुल्तान",
+    "सियालकोट",
+    "कराची",
+    "पेशावर"
+   ],
+   "explanation": "विभाजन के बाद उन्होंने जालंधर में काम फिर शुरू किया।"
+  },
+  "pa": {
+   "stem": "1947 ਵਿੱਚ ਜਲੰਧਰ ਦੇ ਕਈ ਖੇਡ ਸਾਮਾਨ ਬਣਾਉਣ ਵਾਲੇ ਅੱਜ ਦੇ ਪਾਕਿਸਤਾਨ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਤੋਂ ਆਏ?",
+   "options": [
+    "ਮੁਲਤਾਨ",
+    "ਸਿਆਲਕੋਟ",
+    "ਕਰਾਚੀ",
+    "ਪਿਸ਼ਾਵਰ"
+   ],
+   "explanation": "ਵੰਡ ਤੋਂ ਬਾਅਦ ਉਨ੍ਹਾਂ ਨੇ ਜਲੰਧਰ ਵਿੱਚ ਕੰਮ ਮੁੜ ਸ਼ੁਰੂ ਕੀਤਾ।"
+  }
+ },
+ "PGK-001-CP009-Q018": {
+  "en": {
+   "stem": "Which tractor brand was started at Mohali by a Punjab government company in 1974?",
+   "options": [
+    "Sonalika",
+    "Eicher",
+    "Swaraj",
+    "Escorts"
+   ],
+   "explanation": "Punjab Tractors Limited made it. It is now part of Mahindra."
+  },
+  "hi": {
+   "stem": "1974 में पंजाब सरकार की कंपनी ने मोहाली में कौन-सा ट्रैक्टर ब्रांड शुरू किया?",
+   "options": [
+    "सोनालिका",
+    "आयशर",
+    "स्वराज",
+    "एस्कॉर्ट्स"
+   ],
+   "explanation": "इसे पंजाब ट्रैक्टर्स लिमिटेड ने बनाया। अब यह महिंद्रा का भाग है।"
+  },
+  "pa": {
+   "stem": "1974 ਵਿੱਚ ਪੰਜਾਬ ਸਰਕਾਰ ਦੀ ਕੰਪਨੀ ਨੇ ਮੋਹਾਲੀ ਵਿੱਚ ਕਿਹੜਾ ਟਰੈਕਟਰ ਬਣਾਉਣਾ ਸ਼ੁਰੂ ਕੀਤਾ?",
+   "options": [
+    "ਸੋਨਾਲਿਕਾ",
+    "ਆਈਸ਼ਰ",
+    "ਸਵਰਾਜ",
+    "ਐਸਕਾਰਟਸ"
+   ],
+   "explanation": "ਇਹ ਪੰਜਾਬ ਟਰੈਕਟਰਜ਼ ਲਿਮਟਿਡ ਨੇ ਬਣਾਇਆ। ਹੁਣ ਇਹ ਮਹਿੰਦਰਾ ਦਾ ਹਿੱਸਾ ਹੈ।"
+  }
+ },
+ "PGK-001-CP009-Q023": {
+  "en": {
+   "stem": "Where in Punjab is the Sonalika tractor plant?",
+   "options": [
+    "Hoshiarpur",
+    "Batala",
+    "Bathinda",
+    "Moga"
+   ],
+   "explanation": "It is one of the largest tractor plants in the world."
+  },
+  "hi": {
+   "stem": "पंजाब में सोनालिका ट्रैक्टर का कारखाना कहाँ है?",
+   "options": [
+    "होशियारपुर",
+    "बटाला",
+    "बठिंडा",
+    "मोगा"
+   ],
+   "explanation": "यह विश्व के बड़े ट्रैक्टर कारखानों में से एक है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਸੋਨਾਲਿਕਾ ਟਰੈਕਟਰ ਦਾ ਕਾਰਖ਼ਾਨਾ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਹੁਸ਼ਿਆਰਪੁਰ",
+    "ਬਟਾਲਾ",
+    "ਬਠਿੰਡਾ",
+    "ਮੋਗਾ"
+   ],
+   "explanation": "ਇਹ ਦੁਨੀਆ ਦੇ ਵੱਡੇ ਟਰੈਕਟਰ ਕਾਰਖ਼ਾਨਿਆਂ ਵਿੱਚੋਂ ਹੈ।"
+  }
+ },
+ "PGK-001-CP009-Q024": {
+  "en": {
+   "stem": "In which Punjab city is the Semi-Conductor Laboratory?",
+   "options": [
+    "Ludhiana",
+    "Jalandhar",
+    "Patiala",
+    "Mohali"
+   ],
+   "explanation": "It makes chips for India's space programme."
+  },
+  "hi": {
+   "stem": "सेमी-कंडक्टर लेबोरेटरी पंजाब के किस शहर में है?",
+   "options": [
+    "लुधियाना",
+    "जालंधर",
+    "पटियाला",
+    "मोहाली"
+   ],
+   "explanation": "यह भारत के अंतरिक्ष कार्यक्रम के लिए चिप बनाती है।"
+  },
+  "pa": {
+   "stem": "ਸੈਮੀ-ਕੰਡਕਟਰ ਲੈਬਾਰਟਰੀ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਲੁਧਿਆਣਾ",
+    "ਜਲੰਧਰ",
+    "ਪਟਿਆਲਾ",
+    "ਮੋਹਾਲੀ"
+   ],
+   "explanation": "ਇਹ ਭਾਰਤ ਦੇ ਪੁਲਾੜ ਪ੍ਰੋਗਰਾਮ ਲਈ ਚਿੱਪ ਬਣਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP009-Q025": {
+  "en": {
+   "stem": "Which is the largest thermal power plant in Punjab?",
+   "options": [
+    "Ropar plant, Rupnagar",
+    "Lehra Mohabbat plant, Bathinda",
+    "Goindwal Sahib plant, Tarn Taran",
+    "Talwandi Sabo plant, Mansa"
+   ],
+   "explanation": "It is at Banawala village and has a capacity of 1,980 MW."
+  },
+  "hi": {
+   "stem": "पंजाब का सबसे बड़ा ताप बिजलीघर कौन-सा है?",
+   "options": [
+    "रोपड़ प्लांट, रूपनगर",
+    "लहरा मोहब्बत प्लांट, बठिंडा",
+    "गोइंदवाल साहिब प्लांट, तरनतारन",
+    "तलवंडी साबो प्लांट, मानसा"
+   ],
+   "explanation": "यह बनावाला गाँव में है और इसकी क्षमता 1,980 मेगावाट है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਤਾਪ ਬਿਜਲੀ ਘਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਰੋਪੜ ਪਲਾਂਟ, ਰੂਪਨਗਰ",
+    "ਲਹਿਰਾ ਮੁਹੱਬਤ ਪਲਾਂਟ, ਬਠਿੰਡਾ",
+    "ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ ਪਲਾਂਟ, ਤਰਨ ਤਾਰਨ",
+    "ਤਲਵੰਡੀ ਸਾਬੋ ਪਲਾਂਟ, ਮਾਨਸਾ"
+   ],
+   "explanation": "ਇਹ ਬਣਾਂਵਾਲਾ ਪਿੰਡ ਵਿੱਚ ਹੈ ਅਤੇ ਇਸ ਦੀ ਸਮਰੱਥਾ 1,980 ਮੈਗਾਵਾਟ ਹੈ।"
+  }
+ },
+ "PGK-001-CP009-Q028": {
+  "en": {
+   "stem": "Which bank was founded at Lahore in 1894 with Lala Lajpat Rai among its supporters?",
+   "options": [
+    "Punjab and Sind Bank",
+    "State Bank of Patiala",
+    "Punjab National Bank",
+    "Oriental Bank of Commerce"
+   ],
+   "explanation": "It was the first big bank run fully with Indian capital."
+  },
+  "hi": {
+   "stem": "1894 में लाहौर में कौन-सा बैंक बना, जिससे लाला लाजपत राय भी जुड़े थे?",
+   "options": [
+    "पंजाब एंड सिंध बैंक",
+    "स्टेट बैंक ऑफ पटियाला",
+    "पंजाब नेशनल बैंक",
+    "ओरिएंटल बैंक ऑफ कॉमर्स"
+   ],
+   "explanation": "यह पूरी तरह भारतीय पूँजी से चलने वाला पहला बड़ा बैंक था।"
+  },
+  "pa": {
+   "stem": "1894 ਵਿੱਚ ਲਾਹੌਰ ਵਿੱਚ ਕਿਹੜਾ ਬੈਂਕ ਬਣਿਆ, ਜਿਸ ਨਾਲ ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ ਵੀ ਜੁੜੇ ਸਨ?",
+   "options": [
+    "ਪੰਜਾਬ ਐਂਡ ਸਿੰਧ ਬੈਂਕ",
+    "ਸਟੇਟ ਬੈਂਕ ਆਫ਼ ਪਟਿਆਲਾ",
+    "ਪੰਜਾਬ ਨੈਸ਼ਨਲ ਬੈਂਕ",
+    "ਓਰੀਐਂਟਲ ਬੈਂਕ ਆਫ਼ ਕਾਮਰਸ"
+   ],
+   "explanation": "ਇਹ ਪੂਰੀ ਤਰ੍ਹਾਂ ਭਾਰਤੀ ਪੂੰਜੀ ਨਾਲ ਚੱਲਣ ਵਾਲਾ ਪਹਿਲਾ ਵੱਡਾ ਬੈਂਕ ਸੀ।"
+  }
+ },
+ "PGK-001-CP009-Q029": {
+  "en": {
+   "stem": "Punjab and Sind Bank was founded in 1908 in which city?",
+   "options": [
+    "Lahore",
+    "Amritsar",
+    "Patiala",
+    "Ludhiana"
+   ],
+   "explanation": "Bhai Vir Singh, Sir Sundar Singh Majithia and Sardar Tarlochan Singh founded it."
+  },
+  "hi": {
+   "stem": "पंजाब एंड सिंध बैंक 1908 में किस शहर में बना?",
+   "options": [
+    "लाहौर",
+    "अमृतसर",
+    "पटियाला",
+    "लुधियाना"
+   ],
+   "explanation": "इसे भाई वीर सिंह, सर सुंदर सिंह मजीठिया और सरदार त्रिलोचन सिंह ने बनाया।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਐਂਡ ਸਿੰਧ ਬੈਂਕ 1908 ਵਿੱਚ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਬਣਿਆ?",
+   "options": [
+    "ਲਾਹੌਰ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਪਟਿਆਲਾ",
+    "ਲੁਧਿਆਣਾ"
+   ],
+   "explanation": "ਇਹ ਭਾਈ ਵੀਰ ਸਿੰਘ, ਸਰ ਸੁੰਦਰ ਸਿੰਘ ਮਜੀਠੀਆ ਅਤੇ ਸਰਦਾਰ ਤਰਲੋਚਨ ਸਿੰਘ ਨੇ ਬਣਾਇਆ।"
+  }
+ },
+ "PGK-001-CP009-Q030": {
+  "en": {
+   "stem": "What is the name of Amritsar's international airport?",
+   "options": [
+    "Shaheed Bhagat Singh",
+    "Maharaja Ranjit Singh",
+    "Sri Guru Ram Dass Jee",
+    "Sri Guru Nanak Dev"
+   ],
+   "explanation": "Shaheed Bhagat Singh is the name of the Chandigarh airport."
+  },
+  "hi": {
+   "stem": "अमृतसर के अंतरराष्ट्रीय हवाई अड्डे का नाम क्या है?",
+   "options": [
+    "शहीद भगत सिंह",
+    "महाराजा रणजीत सिंह",
+    "श्री गुरु राम दास जी",
+    "श्री गुरु नानक देव"
+   ],
+   "explanation": "शहीद भगत सिंह चंडीगढ़ हवाई अड्डे का नाम है।"
+  },
+  "pa": {
+   "stem": "ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਕੌਮਾਂਤਰੀ ਹਵਾਈ ਅੱਡੇ ਦਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ",
+    "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ",
+    "ਸ੍ਰੀ ਗੁਰੂ ਰਾਮਦਾਸ ਜੀ",
+    "ਸ੍ਰੀ ਗੁਰੂ ਨਾਨਕ ਦੇਵ"
+   ],
+   "explanation": "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਚੰਡੀਗੜ੍ਹ ਹਵਾਈ ਅੱਡੇ ਦਾ ਨਾਂ ਹੈ।"
+  }
+ },
+ "PGK-001-CP009-Q036": {
+  "en": {
+   "stem": "Which was the first thermal power plant of Punjab, now closed?",
+   "options": [
+    "Nabha Power Plant, Rajpura",
+    "Guru Nanak Dev Thermal Plant, Bathinda",
+    "Guru Amardas Thermal Plant, Goindwal",
+    "Ropar Thermal Plant, Ghanauli"
+   ],
+   "explanation": "Its first unit began in 1974 and it was shut by the State government in 2018."
+  },
+  "hi": {
+   "stem": "पंजाब का पहला ताप बिजलीघर कौन-सा था, जो अब बंद है?",
+   "options": [
+    "नाभा पावर प्लांट, राजपुरा",
+    "गुरु नानक देव थर्मल प्लांट, बठिंडा",
+    "गुरु अमरदास थर्मल प्लांट, गोइंदवाल",
+    "रोपड़ थर्मल प्लांट, घनौली"
+   ],
+   "explanation": "इसकी पहली इकाई 1974 में शुरू हुई और राज्य सरकार ने इसे 2018 में बंद किया।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦਾ ਪਹਿਲਾ ਤਾਪ ਬਿਜਲੀ ਘਰ ਕਿਹੜਾ ਸੀ, ਜੋ ਹੁਣ ਬੰਦ ਹੈ?",
+   "options": [
+    "ਨਾਭਾ ਪਾਵਰ ਪਲਾਂਟ, ਰਾਜਪੁਰਾ",
+    "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਥਰਮਲ ਪਲਾਂਟ, ਬਠਿੰਡਾ",
+    "ਗੁਰੂ ਅਮਰਦਾਸ ਥਰਮਲ ਪਲਾਂਟ, ਗੋਇੰਦਵਾਲ",
+    "ਰੋਪੜ ਥਰਮਲ ਪਲਾਂਟ, ਘਨੌਲੀ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਪਹਿਲੀ ਇਕਾਈ 1974 ਵਿੱਚ ਚੱਲੀ ਅਤੇ ਰਾਜ ਸਰਕਾਰ ਨੇ ਇਹ 2018 ਵਿੱਚ ਬੰਦ ਕੀਤਾ।"
+  }
+ },
+ "PGK-001-CP009-Q038": {
+  "en": {
+   "stem": "Which Punjab town is known for its handmade furniture?",
+   "options": [
+    "Gurdaspur",
+    "Mansa",
+    "Kartarpur",
+    "Zira"
+   ],
+   "explanation": "It is in Jalandhar district."
+  },
+  "hi": {
+   "stem": "हाथ से बने फर्नीचर के लिए पंजाब का कौन-सा नगर जाना जाता है?",
+   "options": [
+    "गुरदासपुर",
+    "मानसा",
+    "करतारपुर",
+    "जीरा"
+   ],
+   "explanation": "यह जालंधर जिले में है।"
+  },
+  "pa": {
+   "stem": "ਹੱਥੀਂ ਬਣੇ ਫਰਨੀਚਰ ਲਈ ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਸ਼ਹਿਰ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਗੁਰਦਾਸਪੁਰ",
+    "ਮਾਨਸਾ",
+    "ਕਰਤਾਰਪੁਰ",
+    "ਜ਼ੀਰਾ"
+   ],
+   "explanation": "ਇਹ ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-CP009-Q040": {
+  "en": {
+   "stem": "Which Punjab city is known for making woollen shawls and pashmina, a trade set up by Kashmiri weavers?",
+   "options": [
+    "Bathinda",
+    "Moga",
+    "Rupnagar",
+    "Amritsar"
+   ],
+   "explanation": "Weavers settled there after the famine of 1833 in Kashmir."
+  },
+  "hi": {
+   "stem": "ऊनी शॉल और पश्मीना के लिए पंजाब का कौन-सा शहर जाना जाता है, जहाँ यह काम कश्मीरी बुनकरों ने शुरू किया?",
+   "options": [
+    "बठिंडा",
+    "मोगा",
+    "रूपनगर",
+    "अमृतसर"
+   ],
+   "explanation": "1833 में कश्मीर के अकाल के बाद बुनकर वहाँ बसे।"
+  },
+  "pa": {
+   "stem": "ਊਨੀ ਸ਼ਾਲਾਂ ਅਤੇ ਪਸ਼ਮੀਨੇ ਲਈ ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਸ਼ਹਿਰ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ, ਜਿੱਥੇ ਇਹ ਕੰਮ ਕਸ਼ਮੀਰੀ ਜੁਲਾਹਿਆਂ ਨੇ ਸ਼ੁਰੂ ਕੀਤਾ?",
+   "options": [
+    "ਬਠਿੰਡਾ",
+    "ਮੋਗਾ",
+    "ਰੂਪਨਗਰ",
+    "ਅੰਮ੍ਰਿਤਸਰ"
+   ],
+   "explanation": "1833 ਵਿੱਚ ਕਸ਼ਮੀਰ ਦੇ ਕਾਲ ਤੋਂ ਬਾਅਦ ਜੁਲਾਹੇ ਉੱਥੇ ਵਸੇ।"
+  }
+ },
+ "PGK-001-CP009-Q041": {
+  "en": {
+   "stem": "The historic Grand Trunk Road enters Pakistan from Punjab at which border post?",
+   "options": [
+    "Hussainiwala",
+    "Sulemanki",
+    "Attari-Wagah",
+    "Dera Baba Nanak"
+   ],
+   "explanation": "The daily flag-lowering ceremony takes place there."
+  },
+  "hi": {
+   "stem": "ऐतिहासिक ग्रैंड ट्रंक रोड पंजाब से पाकिस्तान में किस सीमा चौकी से जाती है?",
+   "options": [
+    "हुसैनीवाला",
+    "सुलेमानकी",
+    "अटारी-वाघा",
+    "डेरा बाबा नानक"
+   ],
+   "explanation": "हर शाम ध्वज उतारने का समारोह वहीं होता है।"
+  },
+  "pa": {
+   "stem": "ਇਤਿਹਾਸਕ ਗ੍ਰੈਂਡ ਟਰੰਕ ਰੋਡ ਪੰਜਾਬ ਤੋਂ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਕਿਹੜੀ ਸਰਹੱਦੀ ਚੌਕੀ ਤੋਂ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਹੁਸੈਨੀਵਾਲਾ",
+    "ਸੁਲੇਮਾਨਕੀ",
+    "ਅਟਾਰੀ-ਵਾਹਗਾ",
+    "ਡੇਰਾ ਬਾਬਾ ਨਾਨਕ"
+   ],
+   "explanation": "ਹਰ ਸ਼ਾਮ ਝੰਡਾ ਉਤਾਰਨ ਦੀ ਰਸਮ ਉੱਥੇ ਹੀ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-CP009-Q042": {
+  "en": {
+   "stem": "What is the full form of PSPCL, which supplies electricity in Punjab?",
+   "options": [
+    "Punjab Solar Power Company Limited",
+    "Punjab State Pipeline Corporation Limited",
+    "Punjab Small Power Cooperative Limited",
+    "Punjab State Power Corporation Limited"
+   ],
+   "explanation": "It was formed in 2010 when the State Electricity Board was split."
+  },
+  "hi": {
+   "stem": "पंजाब में बिजली देने वाली पीएसपीसीएल का पूरा नाम क्या है?",
+   "options": [
+    "पंजाब सोलर पावर कंपनी लिमिटेड",
+    "पंजाब स्टेट पाइपलाइन कॉरपोरेशन लिमिटेड",
+    "पंजाब स्मॉल पावर कोऑपरेटिव लिमिटेड",
+    "पंजाब स्टेट पावर कॉरपोरेशन लिमिटेड"
+   ],
+   "explanation": "यह 2010 में राज्य बिजली बोर्ड के बँटने पर बनी।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਬਿਜਲੀ ਦੇਣ ਵਾਲੀ ਪੀ.ਐੱਸ.ਪੀ.ਸੀ.ਐੱਲ. ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "ਪੰਜਾਬ ਸੋਲਰ ਪਾਵਰ ਕੰਪਨੀ ਲਿਮਟਿਡ",
+    "ਪੰਜਾਬ ਸਟੇਟ ਪਾਈਪਲਾਈਨ ਕਾਰਪੋਰੇਸ਼ਨ ਲਿਮਟਿਡ",
+    "ਪੰਜਾਬ ਸਮਾਲ ਪਾਵਰ ਕੋਆਪਰੇਟਿਵ ਲਿਮਟਿਡ",
+    "ਪੰਜਾਬ ਸਟੇਟ ਪਾਵਰ ਕਾਰਪੋਰੇਸ਼ਨ ਲਿਮਟਿਡ"
+   ],
+   "explanation": "ਇਹ 2010 ਵਿੱਚ ਰਾਜ ਬਿਜਲੀ ਬੋਰਡ ਦੀ ਵੰਡ ਹੋਣ ਉੱਤੇ ਬਣੀ।"
+  }
+ },
+ "PGK-001-GAP-038": {
+  "en": {
+   "stem": "At which place does the Sutlej enter the plains of Punjab?",
+   "options": [
+    "Harike",
+    "Phillaur",
+    "Madhopur",
+    "Nangal"
+   ],
+   "explanation": "The river comes down from Bhakra to Nangal in Rupnagar district."
+  },
+  "hi": {
+   "stem": "सतलुज किस स्थान के पास पंजाब के मैदानों में प्रवेश करती है?",
+   "options": [
+    "हरिके",
+    "फिल्लौर",
+    "माधोपुर",
+    "नंगल"
+   ],
+   "explanation": "यह नदी भाखड़ा से उतरकर रूपनगर जिले के नंगल पहुँचती है।"
+  },
+  "pa": {
+   "stem": "ਸਤਲੁਜ ਕਿਹੜੀ ਥਾਂ ਕੋਲ ਪੰਜਾਬ ਦੇ ਮੈਦਾਨਾਂ ਵਿੱਚ ਦਾਖ਼ਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਹਰੀਕੇ",
+    "ਫਿਲੌਰ",
+    "ਮਾਧੋਪੁਰ",
+    "ਨੰਗਲ"
+   ],
+   "explanation": "ਇਹ ਦਰਿਆ ਭਾਖੜਾ ਤੋਂ ਉੱਤਰ ਕੇ ਰੂਪਨਗਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਨੰਗਲ ਪਹੁੰਚਦਾ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-1135": {
+  "en": {
+   "stem": "What is 'kallar' land in the language of Punjab's farmers?",
+   "options": [
+    "Salty land that grows little",
+    "Land beside a river",
+    "Freshly ploughed land",
+    "Land under fruit trees"
+   ],
+   "explanation": "A white layer of salts often shows on its surface."
+  },
+  "hi": {
+   "stem": "पंजाब के किसानों की बोली में 'कल्लर' भूमि किसे कहते हैं?",
+   "options": [
+    "कम उपज वाली खारी भूमि",
+    "नदी के किनारे की भूमि",
+    "ताजी जोती हुई भूमि",
+    "फलदार पेड़ों वाली भूमि"
+   ],
+   "explanation": "इसकी सतह पर अक्सर नमक की सफेद परत दिखती है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਕਿਸਾਨ 'ਕੱਲਰ' ਜ਼ਮੀਨ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਘੱਟ ਉਪਜ ਵਾਲੀ ਖਾਰੀ ਜ਼ਮੀਨ",
+    "ਦਰਿਆ ਕੰਢੇ ਦੀ ਜ਼ਮੀਨ",
+    "ਤਾਜ਼ੀ ਵਾਹੀ ਜ਼ਮੀਨ",
+    "ਫਲਦਾਰ ਰੁੱਖਾਂ ਵਾਲੀ ਜ਼ਮੀਨ"
+   ],
+   "explanation": "ਇਸ ਉੱਤੇ ਅਕਸਰ ਲੂਣ ਦੀ ਚਿੱਟੀ ਪਰਤ ਦਿਸਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-1167": {
+  "en": {
+   "stem": "Which Punjab town is known for one of Asia's largest grain markets?",
+   "options": [
+    "Nakodar",
+    "Malout",
+    "Dhuri",
+    "Khanna"
+   ],
+   "explanation": "It is in Ludhiana district, on the Grand Trunk Road."
+  },
+  "hi": {
+   "stem": "पंजाब का कौन-सा नगर एशिया की सबसे बड़ी अनाज मंडियों में से एक के लिए जाना जाता है?",
+   "options": [
+    "नकोदर",
+    "मलोट",
+    "धूरी",
+    "खन्ना"
+   ],
+   "explanation": "यह लुधियाना जिले में ग्रैंड ट्रंक रोड पर है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਸ਼ਹਿਰ ਏਸ਼ੀਆ ਦੀਆਂ ਸਭ ਤੋਂ ਵੱਡੀਆਂ ਦਾਣਾ ਮੰਡੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਨਕੋਦਰ",
+    "ਮਲੋਟ",
+    "ਧੂਰੀ",
+    "ਖੰਨਾ"
+   ],
+   "explanation": "ਇਹ ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਜਰਨੈਲੀ ਸੜਕ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-1174": {
+  "en": {
+   "stem": "Which private thermal power plant did the Punjab government buy in 2024?",
+   "options": [
+    "Goindwal Sahib",
+    "Rajpura",
+    "Talwandi Sabo",
+    "Lehra Mohabbat"
+   ],
+   "explanation": "The 540 MW plant was renamed after Guru Amar Das."
+  },
+  "hi": {
+   "stem": "पंजाब सरकार ने 2024 में कौन-सा निजी ताप बिजलीघर खरीदा?",
+   "options": [
+    "गोइंदवाल साहिब",
+    "राजपुरा",
+    "तलवंडी साबो",
+    "लहरा मोहब्बत"
+   ],
+   "explanation": "540 मेगावाट के इस बिजलीघर का नाम गुरु अमरदास के नाम पर रखा गया।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਸਰਕਾਰ ਨੇ 2024 ਵਿੱਚ ਕਿਹੜਾ ਨਿੱਜੀ ਥਰਮਲ ਪਲਾਂਟ ਖ਼ਰੀਦਿਆ?",
+   "options": [
+    "ਗੋਇੰਦਵਾਲ ਸਾਹਿਬ",
+    "ਰਾਜਪੁਰਾ",
+    "ਤਲਵੰਡੀ ਸਾਬੋ",
+    "ਲਹਿਰਾ ਮੁਹੱਬਤ"
+   ],
+   "explanation": "540 ਮੈਗਾਵਾਟ ਦੇ ਇਸ ਪਲਾਂਟ ਦਾ ਨਾਂ ਗੁਰੂ ਅਮਰਦਾਸ ਦੇ ਨਾਂ ਉੱਤੇ ਰੱਖਿਆ ਗਿਆ।"
+  }
+ },
+ "PGK-001-GAP-1175": {
+  "en": {
+   "stem": "Which Punjab city is served by the civil airport terminal at Halwara?",
+   "options": [
+    "Patiala",
+    "Ludhiana",
+    "Pathankot",
+    "Amritsar"
+   ],
+   "explanation": "The terminal stands beside the Air Force station at Halwara."
+  },
+  "hi": {
+   "stem": "हलवारा का नागरिक हवाई अड्डा टर्मिनल पंजाब के किस नगर के लिए है?",
+   "options": [
+    "पटियाला",
+    "लुधियाना",
+    "पठानकोट",
+    "अमृतसर"
+   ],
+   "explanation": "यह टर्मिनल हलवारा के वायु सेना स्टेशन के साथ बना है।"
+  },
+  "pa": {
+   "stem": "ਹਲਵਾਰਾ ਦਾ ਹਵਾਈ ਅੱਡਾ ਟਰਮੀਨਲ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਲਈ ਹੈ?",
+   "options": [
+    "ਪਟਿਆਲਾ",
+    "ਲੁਧਿਆਣਾ",
+    "ਪਠਾਨਕੋਟ",
+    "ਅੰਮ੍ਰਿਤਸਰ"
+   ],
+   "explanation": "ਇਹ ਟਰਮੀਨਲ ਹਲਵਾਰਾ ਦੇ ਹਵਾਈ ਫ਼ੌਜ ਸਟੇਸ਼ਨ ਦੇ ਨਾਲ ਬਣਿਆ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-1220": {
+  "en": {
+   "stem": "The expressway planned from Delhi through Punjab ends at which pilgrimage town?",
+   "options": [
+    "Haridwar",
+    "Anandpur Sahib",
+    "Katra",
+    "Kurukshetra"
+   ],
+   "explanation": "A branch of this expressway goes to Amritsar."
+  },
+  "hi": {
+   "stem": "दिल्ली से पंजाब होकर जाने वाला एक्सप्रेसवे किस तीर्थ नगर तक जाना है?",
+   "options": [
+    "हरिद्वार",
+    "आनंदपुर साहिब",
+    "कटरा",
+    "कुरुक्षेत्र"
+   ],
+   "explanation": "इस एक्सप्रेसवे की एक शाखा अमृतसर जाती है।"
+  },
+  "pa": {
+   "stem": "ਦਿੱਲੀ ਤੋਂ ਪੰਜਾਬ ਵਿੱਚੋਂ ਲੰਘਦਾ ਐਕਸਪ੍ਰੈੱਸਵੇਅ ਕਿਹੜੇ ਤੀਰਥ ਸ਼ਹਿਰ ਤੱਕ ਜਾਣਾ ਹੈ?",
+   "options": [
+    "ਹਰਿਦੁਆਰ",
+    "ਅਨੰਦਪੁਰ ਸਾਹਿਬ",
+    "ਕਟੜਾ",
+    "ਕੁਰੂਕਸ਼ੇਤਰ"
+   ],
+   "explanation": "ਇਸ ਐਕਸਪ੍ਰੈੱਸਵੇਅ ਦੀ ਇੱਕ ਸ਼ਾਖਾ ਅੰਮ੍ਰਿਤਸਰ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-1221": {
+  "en": {
+   "stem": "What are the commission agents of Punjab's grain markets called?",
+   "options": [
+    "Arhtiyas",
+    "Patwaris",
+    "Lambardars",
+    "Kardars"
+   ],
+   "explanation": "They help farmers sell their crop and also lend them money."
+  },
+  "hi": {
+   "stem": "पंजाब की अनाज मंडियों के कमीशन एजेंट क्या कहलाते हैं?",
+   "options": [
+    "आढ़ती",
+    "पटवारी",
+    "नंबरदार",
+    "कारदार"
+   ],
+   "explanation": "वे किसानों की फसल बिकवाते हैं और उन्हें उधार भी देते हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੀਆਂ ਦਾਣਾ ਮੰਡੀਆਂ ਦੇ ਕਮਿਸ਼ਨ ਏਜੰਟਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਆੜ੍ਹਤੀ",
+    "ਪਟਵਾਰੀ",
+    "ਲੰਬੜਦਾਰ",
+    "ਕਾਰਦਾਰ"
+   ],
+   "explanation": "ਉਹ ਕਿਸਾਨਾਂ ਦੀ ਫ਼ਸਲ ਵਿਕਵਾਉਂਦੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਉਧਾਰ ਵੀ ਦਿੰਦੇ ਹਨ।"
+  }
+ },
+ "PGK-001-GAP-1222": {
+  "en": {
+   "stem": "Which body runs the network of regulated grain markets in Punjab?",
+   "options": [
+    "Punjab Financial Corporation",
+    "Punjab Infotech",
+    "Punjab Mandi Board",
+    "Punjab School Board"
+   ],
+   "explanation": "It also builds village link roads."
+  },
+  "hi": {
+   "stem": "पंजाब में विनियमित अनाज मंडियों का जाल कौन-सी संस्था चलाती है?",
+   "options": [
+    "पंजाब वित्त निगम",
+    "पंजाब इन्फोटेक",
+    "पंजाब मंडी बोर्ड",
+    "पंजाब स्कूल बोर्ड"
+   ],
+   "explanation": "यह गाँवों की संपर्क सड़कें भी बनाती है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਦਾਣਾ ਮੰਡੀਆਂ ਦਾ ਪ੍ਰਬੰਧ ਕਿਹੜੀ ਸੰਸਥਾ ਚਲਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਪੰਜਾਬ ਵਿੱਤ ਨਿਗਮ",
+    "ਪੰਜਾਬ ਇਨਫੋਟੈੱਕ",
+    "ਪੰਜਾਬ ਮੰਡੀ ਬੋਰਡ",
+    "ਪੰਜਾਬ ਸਕੂਲ ਬੋਰਡ"
+   ],
+   "explanation": "ਇਹ ਪਿੰਡਾਂ ਦੀਆਂ ਲਿੰਕ ਸੜਕਾਂ ਵੀ ਬਣਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-1223": {
+  "en": {
+   "stem": "The large plant opened at Lehragaga in 2022 makes which fuel from paddy straw?",
+   "options": [
+    "Diesel",
+    "Coal gas",
+    "Kerosene",
+    "Compressed biogas"
+   ],
+   "explanation": "Lehragaga is in Sangrur district."
+  },
+  "hi": {
+   "stem": "2022 में लहरागागा में खुला बड़ा संयंत्र पराली से कौन-सा ईंधन बनाता है?",
+   "options": [
+    "डीजल",
+    "कोयला गैस",
+    "मिट्टी का तेल",
+    "संपीड़ित बायोगैस"
+   ],
+   "explanation": "लहरागागा संगरूर जिले में है।"
+  },
+  "pa": {
+   "stem": "2022 ਵਿੱਚ ਲਹਿਰਾਗਾਗਾ ਵਿਖੇ ਖੁੱਲ੍ਹਿਆ ਵੱਡਾ ਪਲਾਂਟ ਪਰਾਲੀ ਤੋਂ ਕਿਹੜਾ ਬਾਲਣ ਬਣਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਡੀਜ਼ਲ",
+    "ਕੋਲਾ ਗੈਸ",
+    "ਮਿੱਟੀ ਦਾ ਤੇਲ",
+    "ਕੰਪ੍ਰੈੱਸਡ ਬਾਇਓਗੈਸ"
+   ],
+   "explanation": "ਲਹਿਰਾਗਾਗਾ ਸੰਗਰੂਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-1224": {
+  "en": {
+   "stem": "What is the main work of PUNSUP in Punjab?",
+   "options": [
+    "Generating electricity",
+    "Buying food grains",
+    "Making bicycles",
+    "Running sugar mills"
+   ],
+   "explanation": "Its full name is Punjab State Civil Supplies Corporation."
+  },
+  "hi": {
+   "stem": "पंजाब में पनसप का मुख्य काम क्या है?",
+   "options": [
+    "बिजली बनाना",
+    "अनाज खरीदना",
+    "साइकिल बनाना",
+    "चीनी मिलें चलाना"
+   ],
+   "explanation": "इसका पूरा नाम पंजाब राज्य नागरिक आपूर्ति निगम है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਪਨਸਪ ਦਾ ਮੁੱਖ ਕੰਮ ਕੀ ਹੈ?",
+   "options": [
+    "ਬਿਜਲੀ ਬਣਾਉਣਾ",
+    "ਅਨਾਜ ਖ਼ਰੀਦਣਾ",
+    "ਸਾਈਕਲ ਬਣਾਉਣਾ",
+    "ਖੰਡ ਮਿੱਲਾਂ ਚਲਾਉਣਾ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਪੂਰਾ ਨਾਂ ਪੰਜਾਬ ਰਾਜ ਸਿਵਲ ਸਪਲਾਈਜ਼ ਨਿਗਮ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-1225": {
+  "en": {
+   "stem": "Near which city is the Mega Food Park at Ladhowal?",
+   "options": [
+    "Amritsar",
+    "Bathinda",
+    "Pathankot",
+    "Ludhiana"
+   ],
+   "explanation": "It was set up to process fruit, vegetables and grain near the farms."
+  },
+  "hi": {
+   "stem": "लाढोवाल का मेगा फूड पार्क किस नगर के पास है?",
+   "options": [
+    "अमृतसर",
+    "बठिंडा",
+    "पठानकोट",
+    "लुधियाना"
+   ],
+   "explanation": "यह फल, सब्जी और अनाज के प्रसंस्करण के लिए बनाया गया।"
+  },
+  "pa": {
+   "stem": "ਲਾਢੋਵਾਲ ਦਾ ਮੈਗਾ ਫੂਡ ਪਾਰਕ ਕਿਹੜੇ ਸ਼ਹਿਰ ਦੇ ਕੋਲ ਹੈ?",
+   "options": [
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਬਠਿੰਡਾ",
+    "ਪਠਾਨਕੋਟ",
+    "ਲੁਧਿਆਣਾ"
+   ],
+   "explanation": "ਇਹ ਫਲਾਂ, ਸਬਜ਼ੀਆਂ ਅਤੇ ਅਨਾਜ ਤੋਂ ਖਾਣ ਦੀਆਂ ਚੀਜ਼ਾਂ ਬਣਾਉਣ ਲਈ ਕਾਇਮ ਕੀਤਾ ਗਿਆ।"
+  }
+ },
+ "PGK-001-GAP-1273": {
+  "en": {
+   "stem": "Which district of Punjab has the ancient name Trigarta linked with it in history books?",
+   "options": [
+    "Mansa",
+    "Jalandhar",
+    "Fazilka",
+    "Faridkot"
+   ],
+   "explanation": "The old kingdom of Trigarta covered the Jalandhar and Kangra areas."
+  },
+  "hi": {
+   "stem": "इतिहास की पुस्तकों में पंजाब के किस जिले का संबंध प्राचीन त्रिगर्त से बताया जाता है?",
+   "options": [
+    "मानसा",
+    "जालंधर",
+    "फाजिल्का",
+    "फरीदकोट"
+   ],
+   "explanation": "प्राचीन त्रिगर्त राज्य में जालंधर और कांगड़ा के क्षेत्र थे।"
+  },
+  "pa": {
+   "stem": "ਇਤਿਹਾਸ ਦੀਆਂ ਕਿਤਾਬਾਂ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਨੂੰ ਪੁਰਾਣੇ ਤ੍ਰਿਗਰਤ ਨਾਲ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਮਾਨਸਾ",
+    "ਜਲੰਧਰ",
+    "ਫ਼ਾਜ਼ਿਲਕਾ",
+    "ਫ਼ਰੀਦਕੋਟ"
+   ],
+   "explanation": "ਪੁਰਾਣੇ ਤ੍ਰਿਗਰਤ ਰਾਜ ਵਿੱਚ ਜਲੰਧਰ ਅਤੇ ਕਾਂਗੜਾ ਦੇ ਇਲਾਕੇ ਸਨ।"
+  }
+ },
+ "PGK-001-GAP-1336": {
+  "en": {
+   "stem": "Which old royal city of Punjab is known for its trade in Punjabi juttis?",
+   "options": [
+    "Mansa",
+    "Pathankot",
+    "Patiala",
+    "Moga"
+   ],
+   "explanation": "Patiala is also known for its paranda and salwar."
+  },
+  "hi": {
+   "stem": "'पंजाबी जूती' के कारोबार के लिए पंजाब का कौन-सा पुराना शाही नगर जाना जाता है?",
+   "options": [
+    "मानसा",
+    "पठानकोट",
+    "पटियाला",
+    "मोगा"
+   ],
+   "explanation": "पटियाला अपने परांदे और सलवार के लिए भी जाना जाता है।"
+  },
+  "pa": {
+   "stem": "'ਪੰਜਾਬੀ ਜੁੱਤੀ' ਦੇ ਕਾਰੋਬਾਰ ਲਈ ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਪੁਰਾਣਾ ਸ਼ਾਹੀ ਸ਼ਹਿਰ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਮਾਨਸਾ",
+    "ਪਠਾਨਕੋਟ",
+    "ਪਟਿਆਲਾ",
+    "ਮੋਗਾ"
+   ],
+   "explanation": "ਪਟਿਆਲਾ ਆਪਣੇ ਪਰਾਂਦੇ ਅਤੇ ਸਲਵਾਰ ਲਈ ਵੀ ਮਸ਼ਹੂਰ ਹੈ।"
+  }
+ },
+ "PGK-001-GAP-711": {
+  "en": {
+   "stem": "In which year did Faridkot become a separate district?",
+   "options": [
+    "1966",
+    "1992",
+    "1972",
+    "1995"
+   ],
+   "explanation": "It was formed from parts of Bathinda and Ferozepur districts."
+  },
+  "hi": {
+   "stem": "फरीदकोट अलग जिला किस वर्ष बना?",
+   "options": [
+    "1966",
+    "1992",
+    "1972",
+    "1995"
+   ],
+   "explanation": "यह बठिंडा और फिरोजपुर जिलों के भागों से बना।"
+  },
+  "pa": {
+   "stem": "ਫ਼ਰੀਦਕੋਟ ਵੱਖਰਾ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜੇ ਸਾਲ ਬਣਿਆ?",
+   "options": [
+    "1966",
+    "1992",
+    "1972",
+    "1995"
+   ],
+   "explanation": "ਇਹ ਬਠਿੰਡਾ ਅਤੇ ਫ਼ਿਰੋਜ਼ਪੁਰ ਜ਼ਿਲ੍ਹਿਆਂ ਦੇ ਹਿੱਸਿਆਂ ਤੋਂ ਬਣਿਆ।"
+  }
+ },
+ "PGK-001-GAP-713": {
+  "en": {
+   "stem": "Which two districts of Punjab were created together in July 2011?",
+   "options": [
+    "Pathankot and Fazilka",
+    "Moga and Mansa",
+    "Barnala and Tarn Taran",
+    "Malerkotla and Mohali"
+   ],
+   "explanation": "They raised the number of districts from 20 to 22."
+  },
+  "hi": {
+   "stem": "जुलाई 2011 में पंजाब के कौन-से दो जिले एक साथ बने?",
+   "options": [
+    "पठानकोट और फाजिल्का",
+    "मोगा और मानसा",
+    "बरनाला और तरनतारन",
+    "मलेरकोटला और मोहाली"
+   ],
+   "explanation": "इनसे जिलों की संख्या 20 से बढ़कर 22 हो गई।"
+  },
+  "pa": {
+   "stem": "ਜੁਲਾਈ 2011 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਦੋ ਜ਼ਿਲ੍ਹੇ ਇਕੱਠੇ ਬਣੇ?",
+   "options": [
+    "ਪਠਾਨਕੋਟ ਅਤੇ ਫ਼ਾਜ਼ਿਲਕਾ",
+    "ਮੋਗਾ ਅਤੇ ਮਾਨਸਾ",
+    "ਬਰਨਾਲਾ ਅਤੇ ਤਰਨ ਤਾਰਨ",
+    "ਮਾਲੇਰਕੋਟਲਾ ਅਤੇ ਮੋਹਾਲੀ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਨਾਲ ਜ਼ਿਲ੍ਹਿਆਂ ਦੀ ਗਿਣਤੀ 20 ਤੋਂ ਵਧ ਕੇ 22 ਹੋ ਗਈ।"
+  }
+ },
+ "PGK-001-GAP-715": {
+  "en": {
+   "stem": "From which district was Fatehgarh Sahib mainly carved out in 1992?",
+   "options": [
+    "Amritsar",
+    "Jalandhar",
+    "Bathinda",
+    "Patiala"
+   ],
+   "explanation": "Sirhind and nearby areas had been part of Patiala district."
+  },
+  "hi": {
+   "stem": "1992 में फतेहगढ़ साहिब मुख्यतः किस जिले से अलग करके बनाया गया?",
+   "options": [
+    "अमृतसर",
+    "जालंधर",
+    "बठिंडा",
+    "पटियाला"
+   ],
+   "explanation": "सरहिंद और आसपास के क्षेत्र पहले पटियाला जिले में थे।"
+  },
+  "pa": {
+   "stem": "1992 ਵਿੱਚ ਫ਼ਤਿਹਗੜ੍ਹ ਸਾਹਿਬ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਤੋਂ ਵੱਖ ਕਰਕੇ ਬਣਾਇਆ ਗਿਆ?",
+   "options": [
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਜਲੰਧਰ",
+    "ਬਠਿੰਡਾ",
+    "ਪਟਿਆਲਾ"
+   ],
+   "explanation": "ਸਰਹਿੰਦ ਅਤੇ ਨੇੜਲੇ ਇਲਾਕੇ ਪਹਿਲਾਂ ਪਟਿਆਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸਨ।"
+  }
+ },
+ "PGK-001-GAP-719": {
+  "en": {
+   "stem": "Which American scientist developed the Mexican dwarf wheats used in Punjab's Green Revolution?",
+   "options": [
+    "George Beadle",
+    "Norman Borlaug",
+    "Luther Burbank",
+    "Edwin Mead"
+   ],
+   "explanation": "He won the Nobel Peace Prize in 1970."
+  },
+  "hi": {
+   "stem": "पंजाब की हरित क्रांति में काम आए मैक्सिकन बौने गेहूँ किस अमेरिकी वैज्ञानिक ने विकसित किए?",
+   "options": [
+    "जॉर्ज बीडल",
+    "नॉर्मन बोरलॉग",
+    "लूथर बरबैंक",
+    "एडविन मीड"
+   ],
+   "explanation": "उन्हें 1970 में नोबेल शांति पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੀ ਹਰੀ ਕ੍ਰਾਂਤੀ ਵਿੱਚ ਵਰਤੀਆਂ ਮੈਕਸੀਕੋ ਦੀਆਂ ਮਧਰੀਆਂ ਕਣਕਾਂ ਕਿਹੜੇ ਅਮਰੀਕੀ ਵਿਗਿਆਨੀ ਨੇ ਤਿਆਰ ਕੀਤੀਆਂ?",
+   "options": [
+    "ਜੌਰਜ ਬੀਡਲ",
+    "ਨੌਰਮਨ ਬੋਰਲੌਗ",
+    "ਲੂਥਰ ਬਰਬੈਂਕ",
+    "ਐਡਵਿਨ ਮੀਡ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੂੰ 1970 ਵਿੱਚ ਨੋਬੇਲ ਸ਼ਾਂਤੀ ਪੁਰਸਕਾਰ ਮਿਲਿਆ।"
+  }
+ }
+}

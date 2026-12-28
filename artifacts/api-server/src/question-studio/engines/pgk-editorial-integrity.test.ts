@@ -54,9 +54,9 @@ for (const lang of ["en", "hi", "pa"] as const) {
   });
 
   test(lang + " excludes repeated facts even with alternate spellings or reversed prompts", () => {
-    const saved = ["CP001-Q021", "CP004-Q012", "CP007-Q024", "CP018-Q019", "QL-140-R04", "QL-177-R02"];
+    const saved = ["CP004-Q012", "CP007-Q024", "CP018-Q019", "QL-140-R04", "QL-177-R02"];
     const excluded = pgkConflictingIds(new Set(saved.map(id => "PGK-001-" + id)), lang).map(idOf);
-    for (const id of ["CP001-Q022", "GAP-750", "GAP-972", "CP018-Q021", "GAP-1286", "QL-180-R04"]) {
+    for (const id of ["GAP-750", "GAP-972", "CP018-Q021", "GAP-1286", "QL-180-R04"]) {
       assert.ok(excluded.includes("PGK-001-" + id), id);
     }
   });

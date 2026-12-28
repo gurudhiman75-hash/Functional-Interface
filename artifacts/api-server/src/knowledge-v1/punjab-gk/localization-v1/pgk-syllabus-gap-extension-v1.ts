@@ -1,3 +1,4 @@
+import { applyPgkEditorialV1 } from "../pgk-001-editorial-corrections-v1";
 export type PgkGapLocaleV1 = "en" | "hi" | "pa";
 export type PgkGapDifficultyV1 = "Easy" | "Medium" | "Hard";
 export type PgkGapTopicV1 = "granth" | "sufi" | "water" | "dialect" | "movements" | "press" | "gurus" | "banda" | "treaties" | "patronage" | "sikhEmpire" | "angloSikhWars" | "britishPunjab" | "partition" | "earlyArchaeology" | "vedicPunjab" | "taxilaAndAlexander" | "mauryanAndIndoGreek" | "ancientDynasties" | "shahisAndGhurids" | "sultanateFrontier" | "sufiCentres" | "mughalTransition" | "imperialRoutes" | "mughalPunjab" | "lateMughalPunjab" | "chiefMinisters" | "governors" | "politicalHistory" | "districtHistory" | "greenRevolution" | "pepsu" | "chandigarh" | "punjabiSuba" | "reorganisation" | "postIndependence" | "crops" | "frontier" | "memorials" | "crafts" | "wetlands" | "energy" | "sikhHistory" | "literature" | "birthCustoms" | "weddingCustoms" | "mourning" | "festivals" | "regionalFairs" | "socialCustoms" | "customsReview" | "bhakti" | "sikhTeachings" | "udasis" | "gurbani" | "sikhInstitutions" | "folkDance" | "ornaments" | "folkObjects" | "attire" | "textiles" | "regionalGeography" | "folkSongs" | "folkInstruments" | "farmTools" | "folkGames" | "districtGeography" | "oralTraditions" | "canals" | "traditionalFood" | "folkTales" | "literaryMovements" | "kinship" | "farmVocabulary" | "soils" | "irrigation" | "forests" | "wildlifeSanctuaries" | "climate" | "monuments" | "traditionalArchitecture" | "folkTheatre" | "literaryAwards" | "industries" | "cooperatives" | "cityNames" | "folkSingers" | "punjabiCinema" | "medievalLife" | "historicalScripts" | "modernFarming" | "personalities" | "traditionalSports" | "localBodies" | "censusWorkers";
@@ -6414,7 +6415,7 @@ export const PGK_001_SYLLABUS_GAP_CONCEPTS_V1: readonly PgkGapConceptV1[] = Obje
 
 export function generatePgkSyllabusGapReviewV1(locale: PgkGapLocaleV1): readonly PgkGapQuestionV1[] {
   return Object.freeze(PGK_001_SYLLABUS_GAP_CONCEPTS_V1.map((c) => {
-    const x = c[locale];
+    const x = applyPgkEditorialV1(c.id, locale, c[locale]);
     return Object.freeze({
       questionId: `${c.id}-${locale.toUpperCase()}`,
       topic: c.topic,

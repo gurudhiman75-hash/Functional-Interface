@@ -1,3 +1,4 @@
+import { applyPgkEditorialV1 } from "../pgk-001-editorial-corrections-v1";
 export type PgkMatchingLocaleV1 = "en" | "hi" | "pa";
 export type PgkMatchingDifficultyV1 = "Medium" | "Hard";
 
@@ -206,6 +207,7 @@ function stemFor(c:PgkMatchingConceptV1,l:PgkMatchingLocaleV1){
 export function generatePgkMatchFollowingReviewV1(locale: PgkMatchingLocaleV1): readonly PgkMatchingQuestionV1[] {
   return Object.freeze(PGK_001_MATCH_FOLLOWING_CONCEPTS_V1.map((c)=>{
     const x=contentFor(c,locale),o=optionsFor(c.id,c.correctMapping);
+    const text=applyPgkEditorialV1(c.id,locale,{stem:stemFor(c,locale),options:o.options,explanation:x.explanation});
     return Object.freeze({
       questionId:`${c.id}-${locale.toUpperCase()}`,
       cpId:c.cpId,
@@ -213,13 +215,13 @@ export function generatePgkMatchFollowingReviewV1(locale: PgkMatchingLocaleV1): 
       difficulty:c.difficulty,
       questionType:"Match the Following" as const,
       locale,
-      stem:stemFor(c,locale),
+      stem:text.stem,
       listI:Object.freeze([...x.listI]),
       listII:Object.freeze([...x.listII]),
       options:Object.freeze(o.options),
       correctIndex:o.correctIndex,
       canonicalAnswer:o.correctCode,
-      explanation:x.explanation,
+      explanation:text.explanation,
       reviewOnly:true as const,
       runtimeRegistered:false as const,
     });

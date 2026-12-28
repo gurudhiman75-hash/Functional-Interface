@@ -6,6 +6,7 @@ import {
   normalizeGeneratedQuestionPayload,
 } from "../../lib/admin-question-conversion";
 import { PGK_001_FULL_RELEASE_AUTHORITY_V1 } from "../../knowledge-v1/punjab-gk/pgk-001-full-question-studio-release-v1";
+import { applyPgkEditorialV1, PGK_001_EDITORIAL_CORRECTIONS_V1 } from "../../knowledge-v1/punjab-gk/pgk-001-editorial-corrections-v1";
 import { knowledgeV1QuestionStudioAdapter } from "./knowledge-v1-adapter";
 import {
   PGK_001_ENGLISH_FREEZE_AUTHORITY_V1,
@@ -635,7 +636,11 @@ for (const [lang, source] of [
     const row = localized.get(en.questionId)!;
     const original = byId.get(row.questionId)!;
     const english = englishById.get(en.questionId)!;
-    const expected = en.options.map((option) => original.options[english.options.indexOf(option)]);
+    // Replaced questions keep their options in served order; the rest follow the shared order.
+    const served = applyPgkEditorialV1(en.questionId, lang, original);
+    const expected = PGK_001_EDITORIAL_CORRECTIONS_V1[en.questionId]?.[lang].options
+      ? served.options
+      : en.options.map((option) => served.options[english.options.indexOf(option)]);
     assert.deepEqual(row.options, expected, row.questionId);
     assert.equal(row.correctIndex, en.correctIndex);
     assert.equal(row.options[row.correctIndex], row.canonicalAnswer);
