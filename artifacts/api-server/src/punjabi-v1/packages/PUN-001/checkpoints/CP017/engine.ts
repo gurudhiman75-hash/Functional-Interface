@@ -62,17 +62,17 @@ export const CP017_FAMILIES = [
   family("F01", "TERM_FROM_MEANING", "Easy", TERMS.length, (i) => {
     const t = TERMS[i]!;
     return {
-      stem: `“${t.meaningPa}”\nਇਹ ਪਰਿਭਾਸ਼ਾ ਕਿਸ ਦੀ ਹੈ?`,
+      stem: `${t.askPa} ਕੀ ਕਹਿੰਦੇ ਹਨ?`,
       correctAnswer: t.termPa, distractors: otherTerms(t).map((x) => x.termPa),
-      explanation: `ਇਹ ‘${t.termPa}’ ਦੀ ਪਰਿਭਾਸ਼ਾ ਹੈ।`, authorityIds: [termId(t)],
+      explanation: `${t.askPa} ‘${t.termPa}’ ਕਹਿੰਦੇ ਹਨ।`, authorityIds: [termId(t)],
     };
   }),
   family("F02", "MEANING_OF_TERM", "Medium", TERMS.length, (i) => {
     const t = TERMS[i]!;
     return {
-      stem: `‘${t.termPa}’ ਦੀ ਸਹੀ ਪਰਿਭਾਸ਼ਾ ਕਿਹੜੀ ਹੈ?`,
+      stem: i % 2 ? `‘${t.termPa}’ ਤੋਂ ਕੀ ਭਾਵ ਹੈ?` : `‘${t.termPa}’ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?`,
       correctAnswer: t.meaningPa, distractors: otherTerms(t).map((x) => x.meaningPa),
-      explanation: `‘${t.termPa}’ ਦੀ ਪਰਿਭਾਸ਼ਾ: ${t.meaningPa}।`, authorityIds: [termId(t)],
+      explanation: `${t.askPa} ‘${t.termPa}’ ਕਹਿੰਦੇ ਹਨ।`, authorityIds: [termId(t)],
     };
   }),
   family("F03", "LETTER_GROUP_PLACE", "Easy", SOUND_ROWS.length * TRIPLES.length, (i) => {

@@ -25,27 +25,27 @@ export const SOUND_KINDS = [
 export const SHORT_VOWELS = ["ਅ", "ਇ", "ਉ"] as const;
 export const LONG_VOWELS = ["ਆ", "ਈ", "ਊ", "ਏ", "ਐ", "ਓ", "ਔ"] as const;
 
-export interface Term { readonly id: string; readonly termPa: string; readonly meaningPa: string; readonly near?: readonly string[] }
-/** near: terms whose meaning overlaps, so they are never set against each other. */
+export interface Term { readonly id: string; readonly termPa: string; readonly askPa: string; readonly meaningPa: string; readonly near?: readonly string[] }
+/** askPa runs straight into “ਕੀ ਕਹਿੰਦੇ ਹਨ?”. near: terms whose meaning overlaps, so they are never set against each other. */
 export const TERMS: readonly Term[] = [
-  { id: "SVAR", termPa: "ਸਵਰ", meaningPa: "ਜਿਸ ਧੁਨੀ ਨੂੰ ਬੋਲਣ ਵੇਲੇ ਹਵਾ ਮੂੰਹ ਵਿੱਚੋਂ ਬੇਰੋਕ ਲੰਘਦੀ ਹੈ", near: ["DHUNI"] },
-  { id: "VIANJAN", termPa: "ਵਿਅੰਜਨ", meaningPa: "ਜਿਸ ਧੁਨੀ ਨੂੰ ਬੋਲਣ ਵੇਲੇ ਹਵਾ ਮੂੰਹ ਵਿੱਚ ਕਿਸੇ ਥਾਂ ਰੁਕਦੀ ਜਾਂ ਰਗੜ ਖਾਂਦੀ ਹੈ", near: ["DHUNI"] },
-  { id: "DHUNI", termPa: "ਧੁਨੀ", meaningPa: "ਭਾਸ਼ਾ ਦੀ ਛੋਟੀ ਤੋਂ ਛੋਟੀ ਇਕਾਈ, ਜਿਸ ਦਾ ਆਪਣਾ ਕੋਈ ਅਰਥ ਨਹੀਂ ਹੁੰਦਾ", near: ["NIRARTHAK"] },
-  { id: "BHAVANSH", termPa: "ਭਾਵਾਂਸ਼", meaningPa: "ਭਾਸ਼ਾ ਦੀ ਛੋਟੀ ਤੋਂ ਛੋਟੀ ਅਰਥ ਵਾਲੀ ਇਕਾਈ", near: ["FREE", "BOUND", "SARTHAK"] },
-  { id: "FREE", termPa: "ਸੁਤੰਤਰ ਭਾਵਾਂਸ਼", meaningPa: "ਅਰਥ ਵਾਲੀ ਛੋਟੀ ਇਕਾਈ, ਜੋ ਇਕੱਲੀ ਵੀ ਵਰਤੀ ਜਾ ਸਕਦੀ ਹੈ", near: ["SARTHAK"] },
-  { id: "BOUND", termPa: "ਬੰਧੇਜੀ ਭਾਵਾਂਸ਼", meaningPa: "ਅਰਥ ਵਾਲੀ ਛੋਟੀ ਇਕਾਈ, ਜੋ ਇਕੱਲੀ ਨਹੀਂ ਵਰਤੀ ਜਾ ਸਕਦੀ" },
-  { id: "VAK", termPa: "ਵਾਕ", meaningPa: "ਭਾਸ਼ਾ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਵਿਆਕਰਨਿਕ ਇਕਾਈ" },
-  { id: "LIPI", termPa: "ਲਿਪੀ", meaningPa: "ਬੋਲੀ ਨੂੰ ਲਿਖਣ ਲਈ ਵਰਤੇ ਜਾਂਦੇ ਚਿੰਨ੍ਹਾਂ ਦਾ ਪ੍ਰਬੰਧ" },
-  { id: "VIAKARAN", termPa: "ਵਿਆਕਰਨ", meaningPa: "ਨਿਯਮ, ਜਿਨ੍ਹਾਂ ਤੋਂ ਭਾਸ਼ਾ ਦੀ ਸ਼ੁੱਧ ਵਰਤੋਂ ਦਾ ਗਿਆਨ ਮਿਲਦਾ ਹੈ" },
-  { id: "UPBHASHA", termPa: "ਉਪਭਾਸ਼ਾ", meaningPa: "ਕਿਸੇ ਖ਼ਾਸ ਇਲਾਕੇ ਵਿੱਚ ਬੋਲਿਆ ਜਾਂਦਾ ਭਾਸ਼ਾ ਦਾ ਰੂਪ", near: ["MAT"] },
-  { id: "TAKSALI", termPa: "ਟਕਸਾਲੀ ਭਾਸ਼ਾ", meaningPa: "ਭਾਸ਼ਾ ਦਾ ਮਿਆਰੀ ਰੂਪ, ਜੋ ਪੁਸਤਕਾਂ, ਸਿੱਖਿਆ ਅਤੇ ਦਫ਼ਤਰਾਂ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ" },
-  { id: "MAT", termPa: "ਮਾਤ ਭਾਸ਼ਾ", meaningPa: "ਭਾਸ਼ਾ, ਜੋ ਬੱਚਾ ਬਚਪਨ ਵਿੱਚ ਆਪਣੇ ਪਰਿਵਾਰ ਤੋਂ ਸਿੱਖਦਾ ਹੈ" },
-  { id: "ANTAR", termPa: "ਅੰਤਰਰਾਸ਼ਟਰੀ ਭਾਸ਼ਾ", meaningPa: "ਭਾਸ਼ਾ, ਜੋ ਵੱਖ-ਵੱਖ ਦੇਸ਼ਾਂ ਦੇ ਲੋਕਾਂ ਨੂੰ ਆਪਸ ਵਿੱਚ ਜੋੜਦੀ ਹੈ", near: ["PIDGIN"] },
-  { id: "PIDGIN", termPa: "ਪਿਜਿਨ ਭਾਸ਼ਾ", meaningPa: "ਦੋ ਵੱਖਰੀਆਂ ਭਾਸ਼ਾਵਾਂ ਬੋਲਣ ਵਾਲਿਆਂ ਦੀ ਥੋੜ੍ਹੇ ਸਮੇਂ ਦੀ ਗੱਲਬਾਤ ਲਈ ਬਣੀ ਸਾਦੀ ਭਾਸ਼ਾ" },
-  { id: "TATSAM", termPa: "ਤਤਸਮ ਸ਼ਬਦ", meaningPa: "ਦੂਜੀ ਭਾਸ਼ਾ ਤੋਂ ਰੂਪ ਬਦਲੇ ਬਿਨਾਂ ਲਏ ਗਏ ਸ਼ਬਦ" },
-  { id: "TADBHAV", termPa: "ਤਦਭਵ ਸ਼ਬਦ", meaningPa: "ਦੂਜੀ ਭਾਸ਼ਾ ਤੋਂ ਰੂਪ ਬਦਲ ਕੇ ਆਏ ਸ਼ਬਦ" },
-  { id: "SARTHAK", termPa: "ਸਾਰਥਕ ਸ਼ਬਦ", meaningPa: "ਸ਼ਬਦ, ਜਿਨ੍ਹਾਂ ਦਾ ਕੋਈ ਅਰਥ ਨਿਕਲਦਾ ਹੋਵੇ", near: ["TATSAM", "TADBHAV"] },
-  { id: "NIRARTHAK", termPa: "ਨਿਰਾਰਥਕ ਸ਼ਬਦ", meaningPa: "ਸ਼ਬਦ, ਜਿਨ੍ਹਾਂ ਦਾ ਆਪਣਾ ਕੋਈ ਅਰਥ ਨਾ ਹੋਵੇ, ਜਿਵੇਂ ‘ਪਾਣੀ-ਧਾਣੀ’ ਵਿੱਚ ‘ਧਾਣੀ’" },
+  { id: "SVAR", termPa: "ਸਵਰ", askPa: "ਜਿਸ ਧੁਨੀ ਨੂੰ ਬੋਲਣ ਵੇਲੇ ਹਵਾ ਮੂੰਹ ਵਿੱਚੋਂ ਬੇਰੋਕ ਲੰਘੇ, ਉਸ ਨੂੰ", meaningPa: "ਜਿਸ ਧੁਨੀ ਨੂੰ ਬੋਲਣ ਵੇਲੇ ਹਵਾ ਮੂੰਹ ਵਿੱਚੋਂ ਬੇਰੋਕ ਲੰਘਦੀ ਹੈ", near: ["DHUNI"] },
+  { id: "VIANJAN", termPa: "ਵਿਅੰਜਨ", askPa: "ਜਿਸ ਧੁਨੀ ਨੂੰ ਬੋਲਣ ਵੇਲੇ ਹਵਾ ਮੂੰਹ ਵਿੱਚ ਕਿਸੇ ਥਾਂ ਰੁਕੇ ਜਾਂ ਰਗੜ ਖਾਵੇ, ਉਸ ਨੂੰ", meaningPa: "ਜਿਸ ਧੁਨੀ ਨੂੰ ਬੋਲਣ ਵੇਲੇ ਹਵਾ ਮੂੰਹ ਵਿੱਚ ਕਿਸੇ ਥਾਂ ਰੁਕਦੀ ਜਾਂ ਰਗੜ ਖਾਂਦੀ ਹੈ", near: ["DHUNI"] },
+  { id: "DHUNI", termPa: "ਧੁਨੀ", askPa: "ਭਾਸ਼ਾ ਦੀ ਛੋਟੀ ਤੋਂ ਛੋਟੀ ਅਰਥਹੀਣ ਇਕਾਈ ਨੂੰ", meaningPa: "ਭਾਸ਼ਾ ਦੀ ਛੋਟੀ ਤੋਂ ਛੋਟੀ ਇਕਾਈ, ਜਿਸ ਦਾ ਆਪਣਾ ਕੋਈ ਅਰਥ ਨਹੀਂ ਹੁੰਦਾ", near: ["NIRARTHAK"] },
+  { id: "BHAVANSH", termPa: "ਭਾਵਾਂਸ਼", askPa: "ਭਾਸ਼ਾ ਦੀ ਛੋਟੀ ਤੋਂ ਛੋਟੀ ਅਰਥ ਵਾਲੀ ਇਕਾਈ ਨੂੰ", meaningPa: "ਭਾਸ਼ਾ ਦੀ ਛੋਟੀ ਤੋਂ ਛੋਟੀ ਅਰਥ ਵਾਲੀ ਇਕਾਈ", near: ["FREE", "BOUND", "SARTHAK"] },
+  { id: "FREE", termPa: "ਸੁਤੰਤਰ ਭਾਵਾਂਸ਼", askPa: "ਜਿਹੜੇ ਭਾਵਾਂਸ਼ ਇਕੱਲੇ ਵੀ ਵਰਤੇ ਜਾ ਸਕਣ, ਉਹਨਾਂ ਨੂੰ", meaningPa: "ਅਰਥ ਵਾਲੀ ਛੋਟੀ ਇਕਾਈ, ਜੋ ਇਕੱਲੀ ਵੀ ਵਰਤੀ ਜਾ ਸਕਦੀ ਹੈ", near: ["SARTHAK"] },
+  { id: "BOUND", termPa: "ਬੰਧੇਜੀ ਭਾਵਾਂਸ਼", askPa: "ਜਿਹੜੇ ਭਾਵਾਂਸ਼ ਇਕੱਲੇ ਨਾ ਵਰਤੇ ਜਾ ਸਕਣ, ਉਹਨਾਂ ਨੂੰ", meaningPa: "ਅਰਥ ਵਾਲੀ ਛੋਟੀ ਇਕਾਈ, ਜੋ ਇਕੱਲੀ ਨਹੀਂ ਵਰਤੀ ਜਾ ਸਕਦੀ" },
+  { id: "VAK", termPa: "ਵਾਕ", askPa: "ਭਾਸ਼ਾ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਵਿਆਕਰਨਿਕ ਇਕਾਈ ਨੂੰ", meaningPa: "ਭਾਸ਼ਾ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਵਿਆਕਰਨਿਕ ਇਕਾਈ" },
+  { id: "LIPI", termPa: "ਲਿਪੀ", askPa: "ਬੋਲੀ ਨੂੰ ਲਿਖਣ ਲਈ ਵਰਤੇ ਜਾਂਦੇ ਚਿੰਨ੍ਹਾਂ ਦੇ ਪ੍ਰਬੰਧ ਨੂੰ", meaningPa: "ਬੋਲੀ ਨੂੰ ਲਿਖਣ ਲਈ ਵਰਤੇ ਜਾਂਦੇ ਚਿੰਨ੍ਹਾਂ ਦਾ ਪ੍ਰਬੰਧ" },
+  { id: "VIAKARAN", termPa: "ਵਿਆਕਰਨ", askPa: "ਜਿਨ੍ਹਾਂ ਨਿਯਮਾਂ ਤੋਂ ਭਾਸ਼ਾ ਦੀ ਸ਼ੁੱਧ ਵਰਤੋਂ ਦਾ ਗਿਆਨ ਮਿਲੇ, ਉਹਨਾਂ ਨੂੰ", meaningPa: "ਨਿਯਮ, ਜਿਨ੍ਹਾਂ ਤੋਂ ਭਾਸ਼ਾ ਦੀ ਸ਼ੁੱਧ ਵਰਤੋਂ ਦਾ ਗਿਆਨ ਮਿਲਦਾ ਹੈ" },
+  { id: "UPBHASHA", termPa: "ਉਪਭਾਸ਼ਾ", askPa: "ਕਿਸੇ ਖ਼ਾਸ ਇਲਾਕੇ ਵਿੱਚ ਬੋਲੇ ਜਾਂਦੇ ਭਾਸ਼ਾ ਦੇ ਰੂਪ ਨੂੰ", meaningPa: "ਕਿਸੇ ਖ਼ਾਸ ਇਲਾਕੇ ਵਿੱਚ ਬੋਲਿਆ ਜਾਂਦਾ ਭਾਸ਼ਾ ਦਾ ਰੂਪ", near: ["MAT"] },
+  { id: "TAKSALI", termPa: "ਟਕਸਾਲੀ ਭਾਸ਼ਾ", askPa: "ਪੁਸਤਕਾਂ, ਸਿੱਖਿਆ ਅਤੇ ਦਫ਼ਤਰਾਂ ਵਿੱਚ ਵਰਤੇ ਜਾਂਦੇ ਭਾਸ਼ਾ ਦੇ ਮਿਆਰੀ ਰੂਪ ਨੂੰ", meaningPa: "ਭਾਸ਼ਾ ਦਾ ਮਿਆਰੀ ਰੂਪ, ਜੋ ਪੁਸਤਕਾਂ, ਸਿੱਖਿਆ ਅਤੇ ਦਫ਼ਤਰਾਂ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ" },
+  { id: "MAT", termPa: "ਮਾਤ ਭਾਸ਼ਾ", askPa: "ਬਚਪਨ ਵਿੱਚ ਆਪਣੇ ਪਰਿਵਾਰ ਤੋਂ ਸਿੱਖੀ ਭਾਸ਼ਾ ਨੂੰ", meaningPa: "ਭਾਸ਼ਾ, ਜੋ ਬੱਚਾ ਬਚਪਨ ਵਿੱਚ ਆਪਣੇ ਪਰਿਵਾਰ ਤੋਂ ਸਿੱਖਦਾ ਹੈ" },
+  { id: "ANTAR", termPa: "ਅੰਤਰਰਾਸ਼ਟਰੀ ਭਾਸ਼ਾ", askPa: "ਵੱਖ-ਵੱਖ ਦੇਸ਼ਾਂ ਦੇ ਲੋਕਾਂ ਨੂੰ ਆਪਸ ਵਿੱਚ ਜੋੜਨ ਵਾਲੀ ਭਾਸ਼ਾ ਨੂੰ", meaningPa: "ਭਾਸ਼ਾ, ਜੋ ਵੱਖ-ਵੱਖ ਦੇਸ਼ਾਂ ਦੇ ਲੋਕਾਂ ਨੂੰ ਆਪਸ ਵਿੱਚ ਜੋੜਦੀ ਹੈ", near: ["PIDGIN"] },
+  { id: "PIDGIN", termPa: "ਪਿਜਿਨ ਭਾਸ਼ਾ", askPa: "ਦੋ ਵੱਖਰੀਆਂ ਭਾਸ਼ਾਵਾਂ ਬੋਲਣ ਵਾਲਿਆਂ ਦੀ ਥੋੜ੍ਹੇ ਸਮੇਂ ਦੀ ਗੱਲਬਾਤ ਲਈ ਬਣੀ ਸਾਦੀ ਭਾਸ਼ਾ ਨੂੰ", meaningPa: "ਦੋ ਵੱਖਰੀਆਂ ਭਾਸ਼ਾਵਾਂ ਬੋਲਣ ਵਾਲਿਆਂ ਦੀ ਥੋੜ੍ਹੇ ਸਮੇਂ ਦੀ ਗੱਲਬਾਤ ਲਈ ਬਣੀ ਸਾਦੀ ਭਾਸ਼ਾ" },
+  { id: "TATSAM", termPa: "ਤਤਸਮ ਸ਼ਬਦ", askPa: "ਦੂਜੀ ਭਾਸ਼ਾ ਤੋਂ ਰੂਪ ਬਦਲੇ ਬਿਨਾਂ ਲਏ ਗਏ ਸ਼ਬਦਾਂ ਨੂੰ", meaningPa: "ਦੂਜੀ ਭਾਸ਼ਾ ਤੋਂ ਰੂਪ ਬਦਲੇ ਬਿਨਾਂ ਲਏ ਗਏ ਸ਼ਬਦ" },
+  { id: "TADBHAV", termPa: "ਤਦਭਵ ਸ਼ਬਦ", askPa: "ਦੂਜੀ ਭਾਸ਼ਾ ਤੋਂ ਰੂਪ ਬਦਲ ਕੇ ਆਏ ਸ਼ਬਦਾਂ ਨੂੰ", meaningPa: "ਦੂਜੀ ਭਾਸ਼ਾ ਤੋਂ ਰੂਪ ਬਦਲ ਕੇ ਆਏ ਸ਼ਬਦ" },
+  { id: "SARTHAK", termPa: "ਸਾਰਥਕ ਸ਼ਬਦ", askPa: "ਜਿਨ੍ਹਾਂ ਸ਼ਬਦਾਂ ਦਾ ਕੋਈ ਅਰਥ ਨਿਕਲਦਾ ਹੋਵੇ, ਉਹਨਾਂ ਨੂੰ", meaningPa: "ਸ਼ਬਦ, ਜਿਨ੍ਹਾਂ ਦਾ ਕੋਈ ਅਰਥ ਨਿਕਲਦਾ ਹੋਵੇ", near: ["TATSAM", "TADBHAV"] },
+  { id: "NIRARTHAK", termPa: "ਨਿਰਾਰਥਕ ਸ਼ਬਦ", askPa: "‘ਪਾਣੀ-ਧਾਣੀ’ ਵਿੱਚ ‘ਧਾਣੀ’ ਵਰਗੇ ਸ਼ਬਦਾਂ ਨੂੰ, ਜਿਨ੍ਹਾਂ ਦਾ ਆਪਣਾ ਕੋਈ ਅਰਥ ਨਹੀਂ ਹੁੰਦਾ,", meaningPa: "ਸ਼ਬਦ, ਜਿਨ੍ਹਾਂ ਦਾ ਆਪਣਾ ਕੋਈ ਅਰਥ ਨਾ ਹੋਵੇ, ਜਿਵੇਂ ‘ਪਾਣੀ-ਧਾਣੀ’ ਵਿੱਚ ‘ਧਾਣੀ’" },
 ];
 
 export type DialectId = "MAJHI" | "DOABI" | "MALWAI" | "PUADHI" | "POTHOHARI" | "MULTANI" | "DOGRI";
