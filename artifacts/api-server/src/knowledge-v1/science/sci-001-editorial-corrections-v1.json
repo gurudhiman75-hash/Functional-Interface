@@ -1,0 +1,4098 @@
+{
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A01-A21": {
+  "en": {
+   "stem": "The mole is the SI base unit of which quantity?",
+   "options": [
+    "Mass",
+    "Volume",
+    "Density",
+    "Amount of substance"
+   ],
+   "explanation": "One mole contains 6.022 × 10²³ particles of a substance."
+  },
+  "hi": {
+   "stem": "मोल किस राशि की SI मूल इकाई है?",
+   "options": [
+    "द्रव्यमान",
+    "आयतन",
+    "घनत्व",
+    "पदार्थ की मात्रा"
+   ],
+   "explanation": "एक मोल में पदार्थ के 6.022 × 10²³ कण होते हैं।"
+  },
+  "pa": {
+   "stem": "ਮੋਲ ਕਿਸ ਰਾਸ਼ੀ ਦੀ SI ਮੂਲ ਇਕਾਈ ਹੈ?",
+   "options": [
+    "ਪੁੰਜ",
+    "ਆਇਤਨ",
+    "ਘਣਤਾ",
+    "ਪਦਾਰਥ ਦੀ ਮਾਤਰਾ"
+   ],
+   "explanation": "ਇੱਕ ਮੋਲ ਵਿੱਚ ਪਦਾਰਥ ਦੇ 6.022 × 10²³ ਕਣ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A01-A22": {
+  "en": {
+   "stem": "Which is the SI base unit of luminous intensity?",
+   "options": [
+    "candela",
+    "lumen",
+    "lux",
+    "watt"
+   ],
+   "explanation": "Candela (cd) is one of the seven SI base units. Lumen and lux are derived from it."
+  },
+  "hi": {
+   "stem": "ज्योति तीव्रता की SI मूल इकाई कौन-सी है?",
+   "options": [
+    "कैंडेला",
+    "ल्यूमेन",
+    "लक्स",
+    "वाट"
+   ],
+   "explanation": "कैंडेला (cd) सात SI मूल इकाइयों में से एक है। ल्यूमेन और लक्स इसी से व्युत्पन्न हैं।"
+  },
+  "pa": {
+   "stem": "ਜੋਤੀ ਤੀਬਰਤਾ ਦੀ SI ਮੂਲ ਇਕਾਈ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਕੈਂਡੇਲਾ",
+    "ਲਿਊਮਨ",
+    "ਲਕਸ",
+    "ਵਾਟ"
+   ],
+   "explanation": "ਕੈਂਡੇਲਾ (cd) ਸੱਤ SI ਮੂਲ ਇਕਾਈਆਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ। ਲਿਊਮਨ ਅਤੇ ਲਕਸ ਇਸੇ ਤੋਂ ਬਣਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A02-A21": {
+  "en": {
+   "stem": "Which of these is a fundamental quantity?",
+   "options": [
+    "Speed",
+    "Time",
+    "Force",
+    "Pressure"
+   ],
+   "explanation": "Time is a base quantity. Speed, force and pressure are derived from mass, length and time."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सी मूल राशि है?",
+   "options": [
+    "चाल",
+    "समय",
+    "बल",
+    "दाब"
+   ],
+   "explanation": "समय मूल राशि है। चाल, बल और दाब द्रव्यमान, लंबाई और समय से व्युत्पन्न हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਮੂਲ ਰਾਸ਼ੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਚਾਲ",
+    "ਸਮਾਂ",
+    "ਬਲ",
+    "ਦਬਾਅ"
+   ],
+   "explanation": "ਸਮਾਂ ਮੂਲ ਰਾਸ਼ੀ ਹੈ। ਚਾਲ, ਬਲ ਅਤੇ ਦਬਾਅ ਪੁੰਜ, ਲੰਬਾਈ ਅਤੇ ਸਮੇਂ ਤੋਂ ਬਣਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A02-A22": {
+  "en": {
+   "stem": "How many base units are there in the SI system?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "9"
+   ],
+   "explanation": "They are metre, kilogram, second, ampere, kelvin, mole and candela."
+  },
+  "hi": {
+   "stem": "SI पद्धति में कितनी मूल इकाइयाँ हैं?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "9"
+   ],
+   "explanation": "ये मीटर, किलोग्राम, सेकंड, एम्पियर, केल्विन, मोल और कैंडेला हैं।"
+  },
+  "pa": {
+   "stem": "SI ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਕਿੰਨੀਆਂ ਮੂਲ ਇਕਾਈਆਂ ਹਨ?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "9"
+   ],
+   "explanation": "ਇਹ ਮੀਟਰ, ਕਿਲੋਗ੍ਰਾਮ, ਸਕਿੰਟ, ਐਂਪੀਅਰ, ਕੈਲਵਿਨ, ਮੋਲ ਅਤੇ ਕੈਂਡੇਲਾ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A03-A21": {
+  "en": {
+   "stem": "Which is the largest unit of distance?",
+   "options": [
+    "Light year",
+    "Astronomical unit",
+    "Parsec",
+    "Kilometre"
+   ],
+   "explanation": "One parsec is about 3.26 light years. An astronomical unit is only the average Earth–Sun distance."
+  },
+  "hi": {
+   "stem": "दूरी की सबसे बड़ी इकाई कौन-सी है?",
+   "options": [
+    "प्रकाश वर्ष",
+    "खगोलीय इकाई",
+    "पारसेक",
+    "किलोमीटर"
+   ],
+   "explanation": "एक पारसेक लगभग 3.26 प्रकाश वर्ष होता है। खगोलीय इकाई केवल पृथ्वी–सूर्य की औसत दूरी है।"
+  },
+  "pa": {
+   "stem": "ਦੂਰੀ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਇਕਾਈ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਪ੍ਰਕਾਸ਼ ਵਰ੍ਹਾ",
+    "ਖਗੋਲੀ ਇਕਾਈ",
+    "ਪਾਰਸੈਕ",
+    "ਕਿਲੋਮੀਟਰ"
+   ],
+   "explanation": "ਇੱਕ ਪਾਰਸੈਕ ਲਗਭਗ 3.26 ਪ੍ਰਕਾਸ਼ ਵਰ੍ਹੇ ਹੁੰਦਾ ਹੈ। ਖਗੋਲੀ ਇਕਾਈ ਸਿਰਫ਼ ਧਰਤੀ–ਸੂਰਜ ਦੀ ਔਸਤ ਦੂਰੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A03-A22": {
+  "en": {
+   "stem": "A light year is a unit of",
+   "options": [
+    "time",
+    "speed",
+    "intensity of light",
+    "distance"
+   ],
+   "explanation": "It is the distance light travels in vacuum in one year, about 9.46 × 10¹⁵ m."
+  },
+  "hi": {
+   "stem": "प्रकाश वर्ष किसकी इकाई है?",
+   "options": [
+    "समय",
+    "चाल",
+    "प्रकाश की तीव्रता",
+    "दूरी"
+   ],
+   "explanation": "यह वह दूरी है जो प्रकाश निर्वात में एक वर्ष में तय करता है, लगभग 9.46 × 10¹⁵ m।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਕਾਸ਼ ਵਰ੍ਹਾ ਕਿਸ ਦੀ ਇਕਾਈ ਹੈ?",
+   "options": [
+    "ਸਮਾਂ",
+    "ਚਾਲ",
+    "ਪ੍ਰਕਾਸ਼ ਦੀ ਤੀਬਰਤਾ",
+    "ਦੂਰੀ"
+   ],
+   "explanation": "ਇਹ ਉਹ ਦੂਰੀ ਹੈ ਜੋ ਪ੍ਰਕਾਸ਼ ਖਲਾਅ ਵਿੱਚ ਇੱਕ ਸਾਲ ਵਿੱਚ ਤੈਅ ਕਰਦਾ ਹੈ, ਲਗਭਗ 9.46 × 10¹⁵ m।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A04-A21": {
+  "en": {
+   "stem": "One newton is equal to how many dynes?",
+   "options": [
+    "10³",
+    "10⁷",
+    "10⁵",
+    "10²"
+   ],
+   "explanation": "Dyne is the CGS unit of force, and 1 N = 10⁵ dyne."
+  },
+  "hi": {
+   "stem": "एक न्यूटन कितने डाइन के बराबर होता है?",
+   "options": [
+    "10³",
+    "10⁷",
+    "10⁵",
+    "10²"
+   ],
+   "explanation": "डाइन बल की CGS इकाई है और 1 N = 10⁵ डाइन।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਨਿਊਟਨ ਕਿੰਨੇ ਡਾਈਨ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "10³",
+    "10⁷",
+    "10⁵",
+    "10²"
+   ],
+   "explanation": "ਡਾਈਨ ਬਲ ਦੀ CGS ਇਕਾਈ ਹੈ ਅਤੇ 1 N = 10⁵ ਡਾਈਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A04-A22": {
+  "en": {
+   "stem": "Which is the SI unit of magnetic flux?",
+   "options": [
+    "tesla",
+    "henry",
+    "farad",
+    "weber"
+   ],
+   "explanation": "Tesla is the unit of magnetic flux density: 1 T = 1 Wb/m²."
+  },
+  "hi": {
+   "stem": "चुंबकीय फ्लक्स की SI इकाई कौन-सी है?",
+   "options": [
+    "टेस्ला",
+    "हेनरी",
+    "फैराड",
+    "वेबर"
+   ],
+   "explanation": "टेस्ला चुंबकीय फ्लक्स घनत्व की इकाई है: 1 T = 1 Wb/m²।"
+  },
+  "pa": {
+   "stem": "ਚੁੰਬਕੀ ਫਲਕਸ ਦੀ SI ਇਕਾਈ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਟੈਸਲਾ",
+    "ਹੈਨਰੀ",
+    "ਫੈਰਾਡ",
+    "ਵੈਬਰ"
+   ],
+   "explanation": "ਟੈਸਲਾ ਚੁੰਬਕੀ ਫਲਕਸ ਘਣਤਾ ਦੀ ਇਕਾਈ ਹੈ: 1 T = 1 Wb/m²।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A05-A21": {
+  "en": {
+   "stem": "Standard atmospheric pressure is about",
+   "options": [
+    "1.013 × 10³ Pa",
+    "1.013 × 10⁵ Pa",
+    "1.013 × 10⁷ Pa",
+    "1.013 × 10² Pa"
+   ],
+   "explanation": "It equals 1 atm or 760 mm of mercury at sea level."
+  },
+  "hi": {
+   "stem": "मानक वायुमंडलीय दाब लगभग कितना होता है?",
+   "options": [
+    "1.013 × 10³ Pa",
+    "1.013 × 10⁵ Pa",
+    "1.013 × 10⁷ Pa",
+    "1.013 × 10² Pa"
+   ],
+   "explanation": "यह समुद्र तल पर 1 atm या पारे के 760 mm के बराबर है।"
+  },
+  "pa": {
+   "stem": "ਮਿਆਰੀ ਵਾਯੂਮੰਡਲੀ ਦਬਾਅ ਲਗਭਗ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "1.013 × 10³ Pa",
+    "1.013 × 10⁵ Pa",
+    "1.013 × 10⁷ Pa",
+    "1.013 × 10² Pa"
+   ],
+   "explanation": "ਇਹ ਸਮੁੰਦਰ ਤਲ ਉੱਤੇ 1 atm ਜਾਂ ਪਾਰੇ ਦੇ 760 mm ਦੇ ਬਰਾਬਰ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A05-A22": {
+  "en": {
+   "stem": "One joule is equal to how many ergs?",
+   "options": [
+    "10⁵",
+    "10³",
+    "10⁷",
+    "10⁹"
+   ],
+   "explanation": "Erg is the CGS unit of work, and 1 J = 10⁷ erg."
+  },
+  "hi": {
+   "stem": "एक जूल कितने अर्ग के बराबर होता है?",
+   "options": [
+    "10⁵",
+    "10³",
+    "10⁷",
+    "10⁹"
+   ],
+   "explanation": "अर्ग कार्य की CGS इकाई है और 1 J = 10⁷ अर्ग।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਜੂਲ ਕਿੰਨੇ ਅਰਗ ਦੇ ਬਰਾਬਰ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "10⁵",
+    "10³",
+    "10⁷",
+    "10⁹"
+   ],
+   "explanation": "ਅਰਗ ਕੰਮ ਦੀ CGS ਇਕਾਈ ਹੈ ਅਤੇ 1 J = 10⁷ ਅਰਗ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A06-A21": {
+  "en": {
+   "stem": "Lux is the SI unit of",
+   "options": [
+    "luminous intensity",
+    "wavelength",
+    "power of a lens",
+    "illuminance"
+   ],
+   "explanation": "One lux is one lumen falling on one square metre."
+  },
+  "hi": {
+   "stem": "लक्स किसकी SI इकाई है?",
+   "options": [
+    "ज्योति तीव्रता",
+    "तरंगदैर्घ्य",
+    "लेंस की क्षमता",
+    "प्रदीप्ति घनत्व"
+   ],
+   "explanation": "एक वर्ग मीटर पर पड़ने वाला एक ल्यूमेन एक लक्स होता है।"
+  },
+  "pa": {
+   "stem": "ਲਕਸ ਕਿਸ ਦੀ SI ਇਕਾਈ ਹੈ?",
+   "options": [
+    "ਜੋਤੀ ਤੀਬਰਤਾ",
+    "ਤਰੰਗ-ਲੰਬਾਈ",
+    "ਲੈਂਸ ਦੀ ਸਮਰੱਥਾ",
+    "ਪ੍ਰਦੀਪਤੀ"
+   ],
+   "explanation": "ਇੱਕ ਵਰਗ ਮੀਟਰ ਉੱਤੇ ਪੈਣ ਵਾਲਾ ਇੱਕ ਲਿਊਮਨ ਇੱਕ ਲਕਸ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A06-A22": {
+  "en": {
+   "stem": "Becquerel is the SI unit of",
+   "options": [
+    "radioactivity",
+    "radiation dose",
+    "electric charge",
+    "luminous flux"
+   ],
+   "explanation": "One becquerel is one nuclear decay per second."
+  },
+  "hi": {
+   "stem": "बेकरेल किसकी SI इकाई है?",
+   "options": [
+    "रेडियोधर्मिता",
+    "विकिरण मात्रा",
+    "विद्युत आवेश",
+    "ज्योति फ्लक्स"
+   ],
+   "explanation": "एक बेकरेल का अर्थ है प्रति सेकंड एक नाभिकीय क्षय।"
+  },
+  "pa": {
+   "stem": "ਬੈਕਰਲ ਕਿਸ ਦੀ SI ਇਕਾਈ ਹੈ?",
+   "options": [
+    "ਰੇਡੀਓਧਰਮਿਤਾ",
+    "ਵਿਕਿਰਨ ਖੁਰਾਕ",
+    "ਬਿਜਲਈ ਚਾਰਜ",
+    "ਜੋਤੀ ਫਲਕਸ"
+   ],
+   "explanation": "ਇੱਕ ਬੈਕਰਲ ਦਾ ਅਰਥ ਹੈ ਪ੍ਰਤੀ ਸਕਿੰਟ ਇੱਕ ਨਾਭਿਕੀ ਵਿਘਟਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A07-A22": {
+  "en": {
+   "stem": "What does a tachometer measure?",
+   "options": [
+    "Distance travelled",
+    "Speed of rotation",
+    "Depth of the sea",
+    "Wind speed"
+   ],
+   "explanation": "It shows how many turns an engine or shaft makes per minute (rpm)."
+  },
+  "hi": {
+   "stem": "टैकोमीटर क्या मापता है?",
+   "options": [
+    "तय की गई दूरी",
+    "घूर्णन की चाल",
+    "समुद्र की गहराई",
+    "पवन की चाल"
+   ],
+   "explanation": "यह बताता है कि इंजन या शाफ्ट प्रति मिनट कितने चक्कर लगाता है।"
+  },
+  "pa": {
+   "stem": "ਟੈਕੋਮੀਟਰ ਕੀ ਮਾਪਦਾ ਹੈ?",
+   "options": [
+    "ਤੈਅ ਕੀਤੀ ਦੂਰੀ",
+    "ਘੁੰਮਣ ਦੀ ਚਾਲ",
+    "ਸਮੁੰਦਰ ਦੀ ਡੂੰਘਾਈ",
+    "ਹਵਾ ਦੀ ਚਾਲ"
+   ],
+   "explanation": "ਇਹ ਦੱਸਦਾ ਹੈ ਕਿ ਇੰਜਣ ਜਾਂ ਸ਼ਾਫ਼ਟ ਇੱਕ ਮਿੰਟ ਵਿੱਚ ਕਿੰਨੇ ਚੱਕਰ ਲਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A08-A22": {
+  "en": {
+   "stem": "A sudden fall in the reading of a barometer indicates",
+   "options": [
+    "fair weather",
+    "a storm",
+    "high humidity only",
+    "an earthquake"
+   ],
+   "explanation": "A sharp drop in air pressure is a warning of stormy weather."
+  },
+  "hi": {
+   "stem": "बैरोमीटर के पाठ्यांक का अचानक गिरना क्या बताता है?",
+   "options": [
+    "साफ मौसम",
+    "तूफान",
+    "केवल अधिक नमी",
+    "भूकंप"
+   ],
+   "explanation": "वायु दाब में तेज गिरावट तूफानी मौसम की चेतावनी है।"
+  },
+  "pa": {
+   "stem": "ਬੈਰੋਮੀਟਰ ਦੀ ਰੀਡਿੰਗ ਅਚਾਨਕ ਡਿੱਗਣਾ ਕੀ ਦੱਸਦਾ ਹੈ?",
+   "options": [
+    "ਸਾਫ਼ ਮੌਸਮ",
+    "ਤੂਫ਼ਾਨ",
+    "ਸਿਰਫ਼ ਵੱਧ ਨਮੀ",
+    "ਭੁਚਾਲ"
+   ],
+   "explanation": "ਹਵਾ ਦੇ ਦਬਾਅ ਵਿੱਚ ਤੇਜ਼ ਗਿਰਾਵਟ ਤੂਫ਼ਾਨੀ ਮੌਸਮ ਦੀ ਚੇਤਾਵਨੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A09-A22": {
+  "en": {
+   "stem": "What is the usual least count of a laboratory screw gauge?",
+   "options": [
+    "0.01 mm",
+    "0.1 mm",
+    "1 mm",
+    "0.5 cm"
+   ],
+   "explanation": "Least count = pitch ÷ divisions on the circular scale = 1 mm ÷ 100 = 0.01 mm."
+  },
+  "hi": {
+   "stem": "प्रयोगशाला के स्क्रू गेज का सामान्य अल्पतमांक कितना होता है?",
+   "options": [
+    "0.01 mm",
+    "0.1 mm",
+    "1 mm",
+    "0.5 cm"
+   ],
+   "explanation": "अल्पतमांक = चूड़ी अंतराल ÷ वृत्तीय पैमाने के भाग = 1 mm ÷ 100 = 0.01 mm।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਦੇ ਸਕ੍ਰੂ ਗੇਜ ਦਾ ਆਮ ਅਲਪਤਮ ਮਾਪ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "0.01 mm",
+    "0.1 mm",
+    "1 mm",
+    "0.5 cm"
+   ],
+   "explanation": "ਅਲਪਤਮ ਮਾਪ = ਚੂੜੀ ਅੰਤਰ ÷ ਗੋਲ ਸਕੇਲ ਦੇ ਭਾਗ = 1 mm ÷ 100 = 0.01 mm।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A10-A22": {
+  "en": {
+   "stem": "Ten vernier divisions equal nine main scale divisions of 1 mm. What is the least count?",
+   "options": [
+    "0.01 mm",
+    "0.9 mm",
+    "0.1 mm",
+    "1 mm"
+   ],
+   "explanation": "Least count = 1 main scale division − 1 vernier division = 1 − 0.9 = 0.1 mm."
+  },
+  "hi": {
+   "stem": "वर्नियर के दस भाग मुख्य पैमाने के 1 mm वाले नौ भागों के बराबर हैं। अल्पतमांक कितना है?",
+   "options": [
+    "0.01 mm",
+    "0.9 mm",
+    "0.1 mm",
+    "1 mm"
+   ],
+   "explanation": "अल्पतमांक = मुख्य पैमाने का 1 भाग − वर्नियर का 1 भाग = 1 − 0.9 = 0.1 mm।"
+  },
+  "pa": {
+   "stem": "ਵਰਨੀਅਰ ਦੇ ਦਸ ਭਾਗ ਮੁੱਖ ਸਕੇਲ ਦੇ 1 mm ਵਾਲੇ ਨੌਂ ਭਾਗਾਂ ਦੇ ਬਰਾਬਰ ਹਨ। ਅਲਪਤਮ ਮਾਪ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "0.01 mm",
+    "0.9 mm",
+    "0.1 mm",
+    "1 mm"
+   ],
+   "explanation": "ਅਲਪਤਮ ਮਾਪ = ਮੁੱਖ ਸਕੇਲ ਦਾ 1 ਭਾਗ − ਵਰਨੀਅਰ ਦਾ 1 ਭਾਗ = 1 − 0.9 = 0.1 mm।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A14-A21": {
+  "en": {
+   "stem": "Which is the correct increasing order of prefixes?",
+   "options": [
+    "tera, giga, mega",
+    "giga, mega, tera",
+    "mega, tera, giga",
+    "mega, giga, tera"
+   ],
+   "explanation": "Mega is 10⁶, giga is 10⁹ and tera is 10¹²."
+  },
+  "hi": {
+   "stem": "उपसर्गों का सही बढ़ता क्रम कौन-सा है?",
+   "options": [
+    "टेरा, गीगा, मेगा",
+    "गीगा, मेगा, टेरा",
+    "मेगा, टेरा, गीगा",
+    "मेगा, गीगा, टेरा"
+   ],
+   "explanation": "मेगा 10⁶, गीगा 10⁹ और टेरा 10¹² है।"
+  },
+  "pa": {
+   "stem": "ਅਗੇਤਰਾਂ ਦਾ ਸਹੀ ਵਧਦਾ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਟੈਰਾ, ਗੀਗਾ, ਮੈਗਾ",
+    "ਗੀਗਾ, ਮੈਗਾ, ਟੈਰਾ",
+    "ਮੈਗਾ, ਟੈਰਾ, ਗੀਗਾ",
+    "ਮੈਗਾ, ਗੀਗਾ, ਟੈਰਾ"
+   ],
+   "explanation": "ਮੈਗਾ 10⁶, ਗੀਗਾ 10⁹ ਅਤੇ ਟੈਰਾ 10¹² ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A14-A22": {
+  "en": {
+   "stem": "Which prefix denotes 10⁻⁹?",
+   "options": [
+    "nano",
+    "pico",
+    "micro",
+    "femto"
+   ],
+   "explanation": "Pico is 10⁻¹², micro is 10⁻⁶ and femto is 10⁻¹⁵."
+  },
+  "hi": {
+   "stem": "10⁻⁹ के लिए कौन-सा उपसर्ग प्रयुक्त होता है?",
+   "options": [
+    "नैनो",
+    "पिको",
+    "माइक्रो",
+    "फेम्टो"
+   ],
+   "explanation": "पिको 10⁻¹², माइक्रो 10⁻⁶ और फेम्टो 10⁻¹⁵ है।"
+  },
+  "pa": {
+   "stem": "10⁻⁹ ਲਈ ਕਿਹੜਾ ਅਗੇਤਰ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਨੈਨੋ",
+    "ਪੀਕੋ",
+    "ਮਾਈਕ੍ਰੋ",
+    "ਫੈਮਟੋ"
+   ],
+   "explanation": "ਪੀਕੋ 10⁻¹², ਮਾਈਕ੍ਰੋ 10⁻⁶ ਅਤੇ ਫੈਮਟੋ 10⁻¹⁵ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A15-A21": {
+  "en": {
+   "stem": "The size of an atomic nucleus is usually expressed in",
+   "options": [
+    "fermi",
+    "angstrom",
+    "micron",
+    "nanometre"
+   ],
+   "explanation": "One fermi is 10⁻¹⁵ m, which is about the size of a nucleus."
+  },
+  "hi": {
+   "stem": "परमाणु नाभिक का आकार सामान्यतः किसमें व्यक्त होता है?",
+   "options": [
+    "फर्मी",
+    "एंग्स्ट्रॉम",
+    "माइक्रॉन",
+    "नैनोमीटर"
+   ],
+   "explanation": "एक फर्मी 10⁻¹⁵ m होता है, जो नाभिक के आकार के लगभग बराबर है।"
+  },
+  "pa": {
+   "stem": "ਪਰਮਾਣੂ ਨਾਭਿਕ ਦਾ ਆਕਾਰ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸ ਵਿੱਚ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਫਰਮੀ",
+    "ਐਂਗਸਟ੍ਰਾਮ",
+    "ਮਾਈਕ੍ਰਾਨ",
+    "ਨੈਨੋਮੀਟਰ"
+   ],
+   "explanation": "ਇੱਕ ਫਰਮੀ 10⁻¹⁵ m ਹੁੰਦਾ ਹੈ, ਜੋ ਨਾਭਿਕ ਦੇ ਆਕਾਰ ਦੇ ਲਗਭਗ ਬਰਾਬਰ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A15-A22": {
+  "en": {
+   "stem": "One angstrom is equal to",
+   "options": [
+    "10⁻⁹ m",
+    "10⁻¹⁰ m",
+    "10⁻¹² m",
+    "10⁻⁸ m"
+   ],
+   "explanation": "Angstrom is used for atomic sizes and wavelengths of light."
+  },
+  "hi": {
+   "stem": "एक एंग्स्ट्रॉम किसके बराबर है?",
+   "options": [
+    "10⁻⁹ m",
+    "10⁻¹⁰ m",
+    "10⁻¹² m",
+    "10⁻⁸ m"
+   ],
+   "explanation": "एंग्स्ट्रॉम का प्रयोग परमाणु के आकार और प्रकाश की तरंगदैर्घ्य के लिए होता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਐਂਗਸਟ੍ਰਾਮ ਕਿਸ ਦੇ ਬਰਾਬਰ ਹੈ?",
+   "options": [
+    "10⁻⁹ m",
+    "10⁻¹⁰ m",
+    "10⁻¹² m",
+    "10⁻⁸ m"
+   ],
+   "explanation": "ਐਂਗਸਟ੍ਰਾਮ ਪਰਮਾਣੂ ਦੇ ਆਕਾਰ ਅਤੇ ਪ੍ਰਕਾਸ਼ ਦੀ ਤਰੰਗ-ਲੰਬਾਈ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A16-A21": {
+  "en": {
+   "stem": "The speed of a ship is measured in",
+   "options": [
+    "knots",
+    "fathoms",
+    "leagues",
+    "hertz"
+   ],
+   "explanation": "One knot is one nautical mile (1.852 km) per hour. A fathom measures depth of water."
+  },
+  "hi": {
+   "stem": "जहाज की चाल किसमें मापी जाती है?",
+   "options": [
+    "नॉट",
+    "फैदम",
+    "लीग",
+    "हर्ट्ज"
+   ],
+   "explanation": "एक नॉट का अर्थ है एक घंटे में एक समुद्री मील (1.852 km)। फैदम पानी की गहराई मापता है।"
+  },
+  "pa": {
+   "stem": "ਸਮੁੰਦਰੀ ਜਹਾਜ਼ ਦੀ ਚਾਲ ਕਿਸ ਵਿੱਚ ਮਾਪੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਨਾਟ",
+    "ਫੈਦਮ",
+    "ਲੀਗ",
+    "ਹਰਟਜ਼"
+   ],
+   "explanation": "ਇੱਕ ਨਾਟ ਦਾ ਅਰਥ ਹੈ ਇੱਕ ਘੰਟੇ ਵਿੱਚ ਇੱਕ ਸਮੁੰਦਰੀ ਮੀਲ (1.852 km)। ਫੈਦਮ ਪਾਣੀ ਦੀ ਡੂੰਘਾਈ ਮਾਪਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A16-A22": {
+  "en": {
+   "stem": "One horsepower is equal to",
+   "options": [
+    "100 W",
+    "746 W",
+    "646 W",
+    "1000 W"
+   ],
+   "explanation": "Horsepower is a practical unit of power used for engines and motors."
+  },
+  "hi": {
+   "stem": "एक अश्वशक्ति किसके बराबर होती है?",
+   "options": [
+    "100 W",
+    "746 W",
+    "646 W",
+    "1000 W"
+   ],
+   "explanation": "अश्वशक्ति इंजनों और मोटरों के लिए शक्ति की व्यावहारिक इकाई है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਹਾਰਸ ਪਾਵਰ ਕਿਸ ਦੇ ਬਰਾਬਰ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "100 W",
+    "746 W",
+    "646 W",
+    "1000 W"
+   ],
+   "explanation": "ਹਾਰਸ ਪਾਵਰ ਇੰਜਣਾਂ ਅਤੇ ਮੋਟਰਾਂ ਲਈ ਸ਼ਕਤੀ ਦੀ ਵਿਹਾਰਕ ਇਕਾਈ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A17-A21": {
+  "en": {
+   "stem": "Which pair of quantities has the same dimensions?",
+   "options": [
+    "Force and power",
+    "Pressure and energy",
+    "Momentum and force",
+    "Work and torque"
+   ],
+   "explanation": "Both work and torque have dimensions [M L² T⁻²]."
+  },
+  "hi": {
+   "stem": "किस युग्म की राशियों की विमाएँ समान हैं?",
+   "options": [
+    "बल और शक्ति",
+    "दाब और ऊर्जा",
+    "संवेग और बल",
+    "कार्य और बल आघूर्ण"
+   ],
+   "explanation": "कार्य और बल आघूर्ण दोनों की विमा [M L² T⁻²] है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਜੋੜੇ ਦੀਆਂ ਰਾਸ਼ੀਆਂ ਦੀਆਂ ਵਿਮਾਵਾਂ ਇੱਕੋ ਜਿਹੀਆਂ ਹਨ?",
+   "options": [
+    "ਬਲ ਅਤੇ ਸ਼ਕਤੀ",
+    "ਦਬਾਅ ਅਤੇ ਊਰਜਾ",
+    "ਸੰਵੇਗ ਅਤੇ ਬਲ",
+    "ਕੰਮ ਅਤੇ ਬਲ ਆਘੂਰਨ"
+   ],
+   "explanation": "ਕੰਮ ਅਤੇ ਬਲ ਆਘੂਰਨ ਦੋਵਾਂ ਦੀ ਵਿਮਾ [M L² T⁻²] ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A17-A22": {
+  "en": {
+   "stem": "Which of these is a dimensionless quantity?",
+   "options": [
+    "Strain",
+    "Stress",
+    "Pressure",
+    "Density"
+   ],
+   "explanation": "Strain is a ratio of two lengths, so it has no dimensions and no unit."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सी विमाहीन राशि है?",
+   "options": [
+    "विकृति",
+    "प्रतिबल",
+    "दाब",
+    "घनत्व"
+   ],
+   "explanation": "विकृति दो लंबाइयों का अनुपात है, इसलिए इसकी न विमा है और न इकाई।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਵਿਮਾ-ਰਹਿਤ ਰਾਸ਼ੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਵਿਕ੍ਰਿਤੀ",
+    "ਪ੍ਰਤੀਬਲ",
+    "ਦਬਾਅ",
+    "ਘਣਤਾ"
+   ],
+   "explanation": "ਵਿਕ੍ਰਿਤੀ ਦੋ ਲੰਬਾਈਆਂ ਦਾ ਅਨੁਪਾਤ ਹੈ, ਇਸ ਲਈ ਇਸ ਦੀ ਨਾ ਵਿਮਾ ਹੈ ਅਤੇ ਨਾ ਇਕਾਈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A18-A22": {
+  "en": {
+   "stem": "Which quantity has the dimensional formula [M L⁻¹ T⁻²]?",
+   "options": [
+    "Power",
+    "Momentum",
+    "Pressure",
+    "Work"
+   ],
+   "explanation": "Pressure = force ÷ area = [M L T⁻²] ÷ [L²] = [M L⁻¹ T⁻²]."
+  },
+  "hi": {
+   "stem": "विमीय सूत्र [M L⁻¹ T⁻²] किस राशि का है?",
+   "options": [
+    "शक्ति",
+    "संवेग",
+    "दाब",
+    "कार्य"
+   ],
+   "explanation": "दाब = बल ÷ क्षेत्रफल = [M L T⁻²] ÷ [L²] = [M L⁻¹ T⁻²]।"
+  },
+  "pa": {
+   "stem": "ਵਿਮਾ ਸੂਤਰ [M L⁻¹ T⁻²] ਕਿਸ ਰਾਸ਼ੀ ਦਾ ਹੈ?",
+   "options": [
+    "ਸ਼ਕਤੀ",
+    "ਸੰਵੇਗ",
+    "ਦਬਾਅ",
+    "ਕੰਮ"
+   ],
+   "explanation": "ਦਬਾਅ = ਬਲ ÷ ਖੇਤਰਫਲ = [M L T⁻²] ÷ [L²] = [M L⁻¹ T⁻²]।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A19-A22": {
+  "en": {
+   "stem": "Which of these is a scalar quantity?",
+   "options": [
+    "Force",
+    "Momentum",
+    "Displacement",
+    "Pressure"
+   ],
+   "explanation": "Pressure has magnitude but no fixed direction, so it is treated as a scalar."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सी अदिश राशि है?",
+   "options": [
+    "बल",
+    "संवेग",
+    "विस्थापन",
+    "दाब"
+   ],
+   "explanation": "दाब में परिमाण होता है पर कोई निश्चित दिशा नहीं, इसलिए यह अदिश है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਅਦਿਸ਼ ਰਾਸ਼ੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਬਲ",
+    "ਸੰਵੇਗ",
+    "ਵਿਸਥਾਪਨ",
+    "ਦਬਾਅ"
+   ],
+   "explanation": "ਦਬਾਅ ਵਿੱਚ ਮਾਨ ਹੁੰਦਾ ਹੈ ਪਰ ਕੋਈ ਪੱਕੀ ਦਿਸ਼ਾ ਨਹੀਂ, ਇਸ ਲਈ ਇਹ ਅਦਿਸ਼ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-001-PAIR-A21-A22": {
+  "en": {
+   "stem": "What is the density of water at 4 °C in SI units?",
+   "options": [
+    "1 kg/m³",
+    "100 kg/m³",
+    "1000 kg/m³",
+    "10 kg/m³"
+   ],
+   "explanation": "It equals 1 g/cm³ in CGS units."
+  },
+  "hi": {
+   "stem": "4 °C पर पानी का घनत्व SI इकाई में कितना होता है?",
+   "options": [
+    "1 kg/m³",
+    "100 kg/m³",
+    "1000 kg/m³",
+    "10 kg/m³"
+   ],
+   "explanation": "यह CGS इकाई में 1 g/cm³ के बराबर है।"
+  },
+  "pa": {
+   "stem": "4 °C ਉੱਤੇ ਪਾਣੀ ਦੀ ਘਣਤਾ SI ਇਕਾਈ ਵਿੱਚ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "1 kg/m³",
+    "100 kg/m³",
+    "1000 kg/m³",
+    "10 kg/m³"
+   ],
+   "explanation": "ਇਹ CGS ਇਕਾਈ ਵਿੱਚ 1 g/cm³ ਦੇ ਬਰਾਬਰ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A01-A21": {
+  "en": {
+   "stem": "An athlete completes one full round of a circular track. The displacement is",
+   "options": [
+    "equal to the circumference",
+    "equal to the diameter",
+    "equal to the radius",
+    "zero"
+   ],
+   "explanation": "The start and end points are the same, so displacement is zero."
+  },
+  "hi": {
+   "stem": "एक धावक वृत्ताकार पथ का एक पूरा चक्कर लगाता है। विस्थापन कितना होगा?",
+   "options": [
+    "परिधि के बराबर",
+    "व्यास के बराबर",
+    "त्रिज्या के बराबर",
+    "शून्य"
+   ],
+   "explanation": "आरंभ और अंत बिंदु एक ही हैं, इसलिए विस्थापन शून्य है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਦੌੜਾਕ ਗੋਲ ਟਰੈਕ ਦਾ ਇੱਕ ਪੂਰਾ ਚੱਕਰ ਲਾਉਂਦਾ ਹੈ। ਵਿਸਥਾਪਨ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+   "options": [
+    "ਘੇਰੇ ਦੇ ਬਰਾਬਰ",
+    "ਵਿਆਸ ਦੇ ਬਰਾਬਰ",
+    "ਅਰਧ ਵਿਆਸ ਦੇ ਬਰਾਬਰ",
+    "ਸਿਫ਼ਰ"
+   ],
+   "explanation": "ਸ਼ੁਰੂ ਅਤੇ ਅੰਤ ਦਾ ਬਿੰਦੂ ਇੱਕੋ ਹੈ, ਇਸ ਲਈ ਵਿਸਥਾਪਨ ਸਿਫ਼ਰ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A01-A22": {
+  "en": {
+   "stem": "A person walks 3 km east and then 4 km north. What is the displacement?",
+   "options": [
+    "5 km",
+    "7 km",
+    "1 km",
+    "12 km"
+   ],
+   "explanation": "Displacement = √(3² + 4²) = 5 km, while the distance is 7 km."
+  },
+  "hi": {
+   "stem": "एक व्यक्ति 3 km पूर्व और फिर 4 km उत्तर चलता है। विस्थापन कितना है?",
+   "options": [
+    "5 km",
+    "7 km",
+    "1 km",
+    "12 km"
+   ],
+   "explanation": "विस्थापन = √(3² + 4²) = 5 km, जबकि दूरी 7 km है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਵਿਅਕਤੀ 3 km ਪੂਰਬ ਅਤੇ ਫਿਰ 4 km ਉੱਤਰ ਚੱਲਦਾ ਹੈ। ਵਿਸਥਾਪਨ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "5 km",
+    "7 km",
+    "1 km",
+    "12 km"
+   ],
+   "explanation": "ਵਿਸਥਾਪਨ = √(3² + 4²) = 5 km, ਜਦਕਿ ਦੂਰੀ 7 km ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A03-A22": {
+  "en": {
+   "stem": "A car covers 150 km in 2.5 hours. Its average speed is",
+   "options": [
+    "50 km/h",
+    "75 km/h",
+    "65 km/h",
+    "60 km/h"
+   ],
+   "explanation": "Average speed = distance ÷ time = 150 ÷ 2.5 = 60 km/h."
+  },
+  "hi": {
+   "stem": "एक कार 2.5 घंटे में 150 km तय करती है। उसकी औसत चाल कितनी है?",
+   "options": [
+    "50 km/h",
+    "75 km/h",
+    "65 km/h",
+    "60 km/h"
+   ],
+   "explanation": "औसत चाल = दूरी ÷ समय = 150 ÷ 2.5 = 60 km/h।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਕਾਰ 2.5 ਘੰਟਿਆਂ ਵਿੱਚ 150 km ਤੈਅ ਕਰਦੀ ਹੈ। ਉਸ ਦੀ ਔਸਤ ਚਾਲ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "50 km/h",
+    "75 km/h",
+    "65 km/h",
+    "60 km/h"
+   ],
+   "explanation": "ਔਸਤ ਚਾਲ = ਦੂਰੀ ÷ ਸਮਾਂ = 150 ÷ 2.5 = 60 km/h।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A05-A20": {
+  "en": {
+   "stem": "Which equation of motion does not contain time?",
+   "options": [
+    "v² = u² + 2as",
+    "v = u + at",
+    "s = ut + ½at²",
+    "s = (u + v)t/2"
+   ],
+   "explanation": "This equation links velocity, acceleration and displacement directly."
+  },
+  "hi": {
+   "stem": "गति का कौन-सा समीकरण समय से मुक्त है?",
+   "options": [
+    "v² = u² + 2as",
+    "v = u + at",
+    "s = ut + ½at²",
+    "s = (u + v)t/2"
+   ],
+   "explanation": "यह समीकरण वेग, त्वरण और विस्थापन को सीधे जोड़ता है।"
+  },
+  "pa": {
+   "stem": "ਗਤੀ ਦੇ ਕਿਸ ਸਮੀਕਰਨ ਵਿੱਚ ਸਮਾਂ ਨਹੀਂ ਆਉਂਦਾ?",
+   "options": [
+    "v² = u² + 2as",
+    "v = u + at",
+    "s = ut + ½at²",
+    "s = (u + v)t/2"
+   ],
+   "explanation": "ਇਹ ਸਮੀਕਰਨ ਵੇਗ, ਪ੍ਰਵੇਗ ਅਤੇ ਵਿਸਥਾਪਨ ਨੂੰ ਸਿੱਧਾ ਜੋੜਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A05-A21": {
+  "en": {
+   "stem": "A body starts from rest with acceleration 2 m/s². How far does it go in 4 s?",
+   "options": [
+    "8 m",
+    "16 m",
+    "32 m",
+    "4 m"
+   ],
+   "explanation": "s = ut + ½at² = 0 + ½ × 2 × 16 = 16 m."
+  },
+  "hi": {
+   "stem": "एक पिंड विराम से 2 m/s² के त्वरण से चलता है। वह 4 s में कितनी दूरी तय करेगा?",
+   "options": [
+    "8 m",
+    "16 m",
+    "32 m",
+    "4 m"
+   ],
+   "explanation": "s = ut + ½at² = 0 + ½ × 2 × 16 = 16 m।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਪਿੰਡ ਅਰਾਮ ਤੋਂ 2 m/s² ਦੇ ਪ੍ਰਵੇਗ ਨਾਲ ਚੱਲਦਾ ਹੈ। ਉਹ 4 s ਵਿੱਚ ਕਿੰਨੀ ਦੂਰੀ ਤੈਅ ਕਰੇਗਾ?",
+   "options": [
+    "8 m",
+    "16 m",
+    "32 m",
+    "4 m"
+   ],
+   "explanation": "s = ut + ½at² = 0 + ½ × 2 × 16 = 16 m।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A05-A22": {
+  "en": {
+   "stem": "A car's velocity rises from 10 m/s to 30 m/s in 5 s. Its acceleration is",
+   "options": [
+    "2 m/s²",
+    "6 m/s²",
+    "4 m/s²",
+    "8 m/s²"
+   ],
+   "explanation": "a = (v − u) ÷ t = (30 − 10) ÷ 5 = 4 m/s²."
+  },
+  "hi": {
+   "stem": "एक कार का वेग 5 s में 10 m/s से 30 m/s हो जाता है। उसका त्वरण कितना है?",
+   "options": [
+    "2 m/s²",
+    "6 m/s²",
+    "4 m/s²",
+    "8 m/s²"
+   ],
+   "explanation": "a = (v − u) ÷ t = (30 − 10) ÷ 5 = 4 m/s²।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਕਾਰ ਦਾ ਵੇਗ 5 s ਵਿੱਚ 10 m/s ਤੋਂ 30 m/s ਹੋ ਜਾਂਦਾ ਹੈ। ਉਸ ਦਾ ਪ੍ਰਵੇਗ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "2 m/s²",
+    "6 m/s²",
+    "4 m/s²",
+    "8 m/s²"
+   ],
+   "explanation": "a = (v − u) ÷ t = (30 − 10) ÷ 5 = 4 m/s²।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A06-A22": {
+  "en": {
+   "stem": "On a distance-time graph, a line parallel to the time axis shows that the body is",
+   "options": [
+    "at rest",
+    "in uniform motion",
+    "accelerating",
+    "slowing down"
+   ],
+   "explanation": "The distance does not change with time, so the body is not moving."
+  },
+  "hi": {
+   "stem": "दूरी-समय ग्राफ में समय अक्ष के समांतर रेखा क्या दर्शाती है?",
+   "options": [
+    "पिंड विराम में है",
+    "पिंड एकसमान गति में है",
+    "पिंड त्वरित हो रहा है",
+    "पिंड धीमा हो रहा है"
+   ],
+   "explanation": "समय के साथ दूरी नहीं बदलती, इसलिए पिंड गति में नहीं है।"
+  },
+  "pa": {
+   "stem": "ਦੂਰੀ-ਸਮਾਂ ਗ੍ਰਾਫ ਵਿੱਚ ਸਮਾਂ ਧੁਰੇ ਦੇ ਸਮਾਂਤਰ ਰੇਖਾ ਕੀ ਦੱਸਦੀ ਹੈ?",
+   "options": [
+    "ਪਿੰਡ ਅਰਾਮ ਵਿੱਚ ਹੈ",
+    "ਪਿੰਡ ਇਕਸਾਰ ਗਤੀ ਵਿੱਚ ਹੈ",
+    "ਪਿੰਡ ਤੇਜ਼ ਹੋ ਰਿਹਾ ਹੈ",
+    "ਪਿੰਡ ਹੌਲਾ ਹੋ ਰਿਹਾ ਹੈ"
+   ],
+   "explanation": "ਸਮੇਂ ਨਾਲ ਦੂਰੀ ਨਹੀਂ ਬਦਲਦੀ, ਇਸ ਲਈ ਪਿੰਡ ਗਤੀ ਵਿੱਚ ਨਹੀਂ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A09-A21": {
+  "en": {
+   "stem": "The inertia of a body depends on its",
+   "options": [
+    "speed",
+    "shape",
+    "colour",
+    "mass"
+   ],
+   "explanation": "A heavier body has more inertia, so it is harder to start or stop."
+  },
+  "hi": {
+   "stem": "किसी पिंड का जड़त्व किस पर निर्भर करता है?",
+   "options": [
+    "चाल",
+    "आकृति",
+    "रंग",
+    "द्रव्यमान"
+   ],
+   "explanation": "अधिक द्रव्यमान वाले पिंड का जड़त्व अधिक होता है, इसलिए उसे चलाना या रोकना कठिन है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਪਿੰਡ ਦੀ ਜੜਤਾ ਕਿਸ ਉੱਤੇ ਨਿਰਭਰ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "ਚਾਲ",
+    "ਸ਼ਕਲ",
+    "ਰੰਗ",
+    "ਪੁੰਜ"
+   ],
+   "explanation": "ਵੱਧ ਪੁੰਜ ਵਾਲੇ ਪਿੰਡ ਦੀ ਜੜਤਾ ਵੱਧ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਉਸ ਨੂੰ ਚਲਾਉਣਾ ਜਾਂ ਰੋਕਣਾ ਔਖਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A09-A22": {
+  "en": {
+   "stem": "Dust comes out when a carpet is beaten with a stick. This is an example of",
+   "options": [
+    "inertia of rest",
+    "inertia of motion",
+    "Newton's third law",
+    "conservation of momentum"
+   ],
+   "explanation": "The carpet moves suddenly, but the dust tends to stay at rest and falls out."
+  },
+  "hi": {
+   "stem": "कालीन को छड़ी से पीटने पर धूल निकलती है। यह किसका उदाहरण है?",
+   "options": [
+    "विराम का जड़त्व",
+    "गति का जड़त्व",
+    "न्यूटन का तीसरा नियम",
+    "संवेग संरक्षण"
+   ],
+   "explanation": "कालीन अचानक गति में आता है, पर धूल विराम में रहना चाहती है और अलग हो जाती है।"
+  },
+  "pa": {
+   "stem": "ਗਲੀਚੇ ਨੂੰ ਸੋਟੀ ਨਾਲ ਝਾੜਨ ਉੱਤੇ ਧੂੜ ਨਿਕਲਦੀ ਹੈ। ਇਹ ਕਿਸ ਦੀ ਮਿਸਾਲ ਹੈ?",
+   "options": [
+    "ਵਿਰਾਮ ਦੀ ਜੜਤਾ",
+    "ਗਤੀ ਦੀ ਜੜਤਾ",
+    "ਨਿਊਟਨ ਦਾ ਤੀਜਾ ਨਿਯਮ",
+    "ਸੰਵੇਗ ਦੀ ਸੰਭਾਲ"
+   ],
+   "explanation": "ਗਲੀਚਾ ਅਚਾਨਕ ਹਿੱਲਦਾ ਹੈ, ਪਰ ਧੂੜ ਅਰਾਮ ਵਿੱਚ ਰਹਿਣਾ ਚਾਹੁੰਦੀ ਹੈ ਅਤੇ ਵੱਖ ਹੋ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A10-A21": {
+  "en": {
+   "stem": "A cricketer pulls his hands back while catching a ball. This is explained by Newton's",
+   "options": [
+    "first law",
+    "second law",
+    "third law",
+    "law of gravitation"
+   ],
+   "explanation": "More time for the change of momentum means less force on the hands."
+  },
+  "hi": {
+   "stem": "क्रिकेट खिलाड़ी गेंद पकड़ते समय हाथ पीछे खींचता है। इसकी व्याख्या न्यूटन के किस नियम से होती है?",
+   "options": [
+    "पहला नियम",
+    "दूसरा नियम",
+    "तीसरा नियम",
+    "गुरुत्वाकर्षण नियम"
+   ],
+   "explanation": "संवेग परिवर्तन में अधिक समय लगने से हाथों पर बल कम लगता है।"
+  },
+  "pa": {
+   "stem": "ਕ੍ਰਿਕਟ ਖਿਡਾਰੀ ਗੇਂਦ ਫੜਦੇ ਸਮੇਂ ਹੱਥ ਪਿੱਛੇ ਖਿੱਚਦਾ ਹੈ। ਇਹ ਨਿਊਟਨ ਦੇ ਕਿਸ ਨਿਯਮ ਨਾਲ ਸਮਝਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਪਹਿਲਾ ਨਿਯਮ",
+    "ਦੂਜਾ ਨਿਯਮ",
+    "ਤੀਜਾ ਨਿਯਮ",
+    "ਗੁਰੂਤਾਕਰਸ਼ਣ ਦਾ ਨਿਯਮ"
+   ],
+   "explanation": "ਸੰਵੇਗ ਬਦਲਣ ਵਿੱਚ ਵੱਧ ਸਮਾਂ ਲੱਗਣ ਨਾਲ ਹੱਥਾਂ ਉੱਤੇ ਬਲ ਘੱਟ ਲੱਗਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A10-A22": {
+  "en": {
+   "stem": "A force of 20 N acts on a 5 kg body. What is its acceleration?",
+   "options": [
+    "100 m/s²",
+    "15 m/s²",
+    "4 m/s²",
+    "0.25 m/s²"
+   ],
+   "explanation": "a = F ÷ m = 20 ÷ 5 = 4 m/s²."
+  },
+  "hi": {
+   "stem": "5 kg के पिंड पर 20 N का बल लगता है। उसका त्वरण कितना है?",
+   "options": [
+    "100 m/s²",
+    "15 m/s²",
+    "4 m/s²",
+    "0.25 m/s²"
+   ],
+   "explanation": "a = F ÷ m = 20 ÷ 5 = 4 m/s²।"
+  },
+  "pa": {
+   "stem": "5 kg ਦੇ ਪਿੰਡ ਉੱਤੇ 20 N ਦਾ ਬਲ ਲੱਗਦਾ ਹੈ। ਉਸ ਦਾ ਪ੍ਰਵੇਗ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "100 m/s²",
+    "15 m/s²",
+    "4 m/s²",
+    "0.25 m/s²"
+   ],
+   "explanation": "a = F ÷ m = 20 ÷ 5 = 4 m/s²।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A11-A21": {
+  "en": {
+   "stem": "Action and reaction do not cancel each other because they",
+   "options": [
+    "are unequal",
+    "act at different times",
+    "act on different bodies",
+    "act in the same direction"
+   ],
+   "explanation": "Forces cancel only when they act on the same body."
+  },
+  "hi": {
+   "stem": "क्रिया और प्रतिक्रिया एक-दूसरे को निरस्त क्यों नहीं करतीं?",
+   "options": [
+    "वे असमान होती हैं",
+    "वे अलग समय पर लगती हैं",
+    "वे अलग-अलग पिंडों पर लगती हैं",
+    "वे एक ही दिशा में लगती हैं"
+   ],
+   "explanation": "बल तभी निरस्त होते हैं जब वे एक ही पिंड पर लगें।"
+  },
+  "pa": {
+   "stem": "ਕਿਰਿਆ ਅਤੇ ਪ੍ਰਤੀਕਿਰਿਆ ਇੱਕ-ਦੂਜੇ ਨੂੰ ਰੱਦ ਕਿਉਂ ਨਹੀਂ ਕਰਦੀਆਂ?",
+   "options": [
+    "ਉਹ ਬਰਾਬਰ ਨਹੀਂ ਹੁੰਦੀਆਂ",
+    "ਉਹ ਵੱਖਰੇ ਸਮੇਂ ਉੱਤੇ ਲੱਗਦੀਆਂ ਹਨ",
+    "ਉਹ ਵੱਖ-ਵੱਖ ਪਿੰਡਾਂ ਉੱਤੇ ਲੱਗਦੀਆਂ ਹਨ",
+    "ਉਹ ਇੱਕੋ ਦਿਸ਼ਾ ਵਿੱਚ ਲੱਗਦੀਆਂ ਹਨ"
+   ],
+   "explanation": "ਬਲ ਉਦੋਂ ਹੀ ਰੱਦ ਹੁੰਦੇ ਹਨ ਜਦੋਂ ਉਹ ਇੱਕੋ ਪਿੰਡ ਉੱਤੇ ਲੱਗਣ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A11-A22": {
+  "en": {
+   "stem": "Swimming is possible because of Newton's",
+   "options": [
+    "first law",
+    "second law",
+    "law of cooling",
+    "third law"
+   ],
+   "explanation": "The swimmer pushes water back and the water pushes the swimmer forward."
+  },
+  "hi": {
+   "stem": "तैरना न्यूटन के किस नियम के कारण संभव है?",
+   "options": [
+    "पहला नियम",
+    "दूसरा नियम",
+    "शीतलन नियम",
+    "तीसरा नियम"
+   ],
+   "explanation": "तैराक पानी को पीछे धकेलता है और पानी उसे आगे धकेलता है।"
+  },
+  "pa": {
+   "stem": "ਤੈਰਨਾ ਨਿਊਟਨ ਦੇ ਕਿਸ ਨਿਯਮ ਕਰਕੇ ਸੰਭਵ ਹੈ?",
+   "options": [
+    "ਪਹਿਲਾ ਨਿਯਮ",
+    "ਦੂਜਾ ਨਿਯਮ",
+    "ਠੰਢਾ ਹੋਣ ਦਾ ਨਿਯਮ",
+    "ਤੀਜਾ ਨਿਯਮ"
+   ],
+   "explanation": "ਤੈਰਾਕ ਪਾਣੀ ਨੂੰ ਪਿੱਛੇ ਧੱਕਦਾ ਹੈ ਅਤੇ ਪਾਣੀ ਉਸ ਨੂੰ ਅੱਗੇ ਧੱਕਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A13-A22": {
+  "en": {
+   "stem": "What is the momentum of a 10 kg body moving at 5 m/s?",
+   "options": [
+    "2 kg m/s",
+    "15 kg m/s",
+    "50 kg m/s",
+    "125 kg m/s"
+   ],
+   "explanation": "Momentum = mass × velocity = 10 × 5 = 50 kg m/s."
+  },
+  "hi": {
+   "stem": "5 m/s से गतिमान 10 kg के पिंड का संवेग कितना है?",
+   "options": [
+    "2 kg m/s",
+    "15 kg m/s",
+    "50 kg m/s",
+    "125 kg m/s"
+   ],
+   "explanation": "संवेग = द्रव्यमान × वेग = 10 × 5 = 50 kg m/s।"
+  },
+  "pa": {
+   "stem": "5 m/s ਨਾਲ ਚੱਲਦੇ 10 kg ਦੇ ਪਿੰਡ ਦਾ ਸੰਵੇਗ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "2 kg m/s",
+    "15 kg m/s",
+    "50 kg m/s",
+    "125 kg m/s"
+   ],
+   "explanation": "ਸੰਵੇਗ = ਪੁੰਜ × ਵੇਗ = 10 × 5 = 50 kg m/s।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A14-A22": {
+  "en": {
+   "stem": "A force of 50 N acts on a body for 0.2 s. The impulse is",
+   "options": [
+    "10 N s",
+    "250 N s",
+    "100 N s",
+    "25 N s"
+   ],
+   "explanation": "Impulse = force × time = 50 × 0.2 = 10 N s."
+  },
+  "hi": {
+   "stem": "किसी पिंड पर 50 N का बल 0.2 s तक लगता है। आवेग कितना है?",
+   "options": [
+    "10 N s",
+    "250 N s",
+    "100 N s",
+    "25 N s"
+   ],
+   "explanation": "आवेग = बल × समय = 50 × 0.2 = 10 N s।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਪਿੰਡ ਉੱਤੇ 50 N ਦਾ ਬਲ 0.2 s ਤੱਕ ਲੱਗਦਾ ਹੈ। ਆਵੇਗ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "10 N s",
+    "250 N s",
+    "100 N s",
+    "25 N s"
+   ],
+   "explanation": "ਆਵੇਗ = ਬਲ × ਸਮਾਂ = 50 × 0.2 = 10 N s।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A15-A21": {
+  "en": {
+   "stem": "A spinning skater folds her arms and spins faster. This shows conservation of",
+   "options": [
+    "angular momentum",
+    "linear momentum",
+    "mass",
+    "potential energy"
+   ],
+   "explanation": "Folding the arms lowers the moment of inertia, so the angular speed increases."
+  },
+  "hi": {
+   "stem": "घूमती हुई स्केटर बाँहें समेटने पर तेज घूमने लगती है। यह किसका संरक्षण दर्शाता है?",
+   "options": [
+    "कोणीय संवेग",
+    "रैखिक संवेग",
+    "द्रव्यमान",
+    "स्थितिज ऊर्जा"
+   ],
+   "explanation": "बाँहें समेटने से जड़त्व आघूर्ण घटता है, इसलिए कोणीय चाल बढ़ती है।"
+  },
+  "pa": {
+   "stem": "ਘੁੰਮਦੀ ਸਕੇਟਰ ਬਾਹਾਂ ਸਮੇਟਣ ਉੱਤੇ ਤੇਜ਼ ਘੁੰਮਣ ਲੱਗਦੀ ਹੈ। ਇਹ ਕਿਸ ਦੀ ਸੰਭਾਲ ਦਰਸਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਕੋਣੀ ਸੰਵੇਗ",
+    "ਰੇਖੀ ਸੰਵੇਗ",
+    "ਪੁੰਜ",
+    "ਸਥਿਤਿਜ ਊਰਜਾ"
+   ],
+   "explanation": "ਬਾਹਾਂ ਸਮੇਟਣ ਨਾਲ ਜੜਤਾ ਆਘੂਰਨ ਘਟਦਾ ਹੈ, ਇਸ ਲਈ ਕੋਣੀ ਚਾਲ ਵਧਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A15-A22": {
+  "en": {
+   "stem": "Rocket propulsion works on the principle of conservation of",
+   "options": [
+    "mass",
+    "linear momentum",
+    "angular momentum",
+    "kinetic energy"
+   ],
+   "explanation": "Gases rush out backwards with momentum, so the rocket gains equal forward momentum."
+  },
+  "hi": {
+   "stem": "रॉकेट किसके संरक्षण के सिद्धांत पर कार्य करता है?",
+   "options": [
+    "द्रव्यमान",
+    "रैखिक संवेग",
+    "कोणीय संवेग",
+    "गतिज ऊर्जा"
+   ],
+   "explanation": "गैसें पीछे की ओर संवेग लेकर निकलती हैं, इसलिए रॉकेट को आगे की ओर बराबर संवेग मिलता है।"
+  },
+  "pa": {
+   "stem": "ਰਾਕੇਟ ਕਿਸ ਦੀ ਸੰਭਾਲ ਦੇ ਸਿਧਾਂਤ ਉੱਤੇ ਕੰਮ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਪੁੰਜ",
+    "ਰੇਖੀ ਸੰਵੇਗ",
+    "ਕੋਣੀ ਸੰਵੇਗ",
+    "ਗਤਿਜ ਊਰਜਾ"
+   ],
+   "explanation": "ਗੈਸਾਂ ਪਿੱਛੇ ਵੱਲ ਸੰਵੇਗ ਲੈ ਕੇ ਨਿਕਲਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਰਾਕੇਟ ਨੂੰ ਅੱਗੇ ਵੱਲ ਬਰਾਬਰ ਸੰਵੇਗ ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A16-A22": {
+  "en": {
+   "stem": "Which is the correct order of friction for the same surfaces?",
+   "options": [
+    "rolling > sliding > static",
+    "static > sliding > rolling",
+    "sliding > static > rolling",
+    "static > rolling > sliding"
+   ],
+   "explanation": "It takes the most force to start motion and the least to keep a body rolling."
+  },
+  "hi": {
+   "stem": "समान सतहों के लिए घर्षण का सही क्रम कौन-सा है?",
+   "options": [
+    "लोटनिक > सर्पी > स्थैतिक",
+    "स्थैतिक > सर्पी > लोटनिक",
+    "सर्पी > स्थैतिक > लोटनिक",
+    "स्थैतिक > लोटनिक > सर्पी"
+   ],
+   "explanation": "गति शुरू करने में सबसे अधिक और लुढ़काते रहने में सबसे कम बल लगता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕੋ ਜਿਹੀਆਂ ਸਤ੍ਹਾਵਾਂ ਲਈ ਰਗੜ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਰਿੜ੍ਹਨ > ਸਰਕਣ > ਸਥਿਰ",
+    "ਸਥਿਰ > ਸਰਕਣ > ਰਿੜ੍ਹਨ",
+    "ਸਰਕਣ > ਸਥਿਰ > ਰਿੜ੍ਹਨ",
+    "ਸਥਿਰ > ਰਿੜ੍ਹਨ > ਸਰਕਣ"
+   ],
+   "explanation": "ਗਤੀ ਸ਼ੁਰੂ ਕਰਨ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਅਤੇ ਰਿੜ੍ਹਦੇ ਰੱਖਣ ਵਿੱਚ ਸਭ ਤੋਂ ਘੱਟ ਬਲ ਲੱਗਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A17-A22": {
+  "en": {
+   "stem": "Why are aeroplanes and ships given a streamlined shape?",
+   "options": [
+    "To reduce fluid friction",
+    "To increase weight",
+    "To increase fluid friction",
+    "To reduce gravity"
+   ],
+   "explanation": "Air or water flows smoothly past a streamlined body, so drag is less."
+  },
+  "hi": {
+   "stem": "विमानों और जहाजों को धारारेखीय आकृति क्यों दी जाती है?",
+   "options": [
+    "तरल घर्षण घटाने के लिए",
+    "भार बढ़ाने के लिए",
+    "तरल घर्षण बढ़ाने के लिए",
+    "गुरुत्व घटाने के लिए"
+   ],
+   "explanation": "धारारेखीय पिंड के पास से वायु या पानी सुगमता से बहता है, इसलिए प्रतिरोध कम होता है।"
+  },
+  "pa": {
+   "stem": "ਹਵਾਈ ਅਤੇ ਸਮੁੰਦਰੀ ਜਹਾਜ਼ਾਂ ਨੂੰ ਧਾਰਾ-ਰੇਖੀ ਸ਼ਕਲ ਕਿਉਂ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਤਰਲ ਰਗੜ ਘਟਾਉਣ ਲਈ",
+    "ਭਾਰ ਵਧਾਉਣ ਲਈ",
+    "ਤਰਲ ਰਗੜ ਵਧਾਉਣ ਲਈ",
+    "ਗੁਰੂਤਾ ਘਟਾਉਣ ਲਈ"
+   ],
+   "explanation": "ਧਾਰਾ-ਰੇਖੀ ਪਿੰਡ ਕੋਲੋਂ ਹਵਾ ਜਾਂ ਪਾਣੀ ਸੌਖਾ ਲੰਘਦਾ ਹੈ, ਇਸ ਲਈ ਰੁਕਾਵਟ ਘੱਟ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A18-A22": {
+  "en": {
+   "stem": "Forces of 12 N and 7 N act on a body in opposite directions. The net force is",
+   "options": [
+    "19 N",
+    "84 N",
+    "5 N",
+    "9.5 N"
+   ],
+   "explanation": "Opposite forces subtract: 12 − 7 = 5 N, towards the larger force."
+  },
+  "hi": {
+   "stem": "किसी पिंड पर 12 N और 7 N के बल विपरीत दिशाओं में लगते हैं। कुल बल कितना है?",
+   "options": [
+    "19 N",
+    "84 N",
+    "5 N",
+    "9.5 N"
+   ],
+   "explanation": "विपरीत बल घटते हैं: 12 − 7 = 5 N, बड़े बल की दिशा में।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਪਿੰਡ ਉੱਤੇ 12 N ਅਤੇ 7 N ਦੇ ਬਲ ਉਲਟ ਦਿਸ਼ਾਵਾਂ ਵਿੱਚ ਲੱਗਦੇ ਹਨ। ਕੁੱਲ ਬਲ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "19 N",
+    "84 N",
+    "5 N",
+    "9.5 N"
+   ],
+   "explanation": "ਉਲਟ ਬਲ ਘਟਦੇ ਹਨ: 12 − 7 = 5 N, ਵੱਡੇ ਬਲ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A19-A21": {
+  "en": {
+   "stem": "A cream separator works on the principle of",
+   "options": [
+    "capillarity",
+    "surface tension",
+    "centrifugal force",
+    "gravitation"
+   ],
+   "explanation": "When milk is spun fast, heavier milk moves outwards and lighter cream collects near the axis."
+  },
+  "hi": {
+   "stem": "क्रीम सेपरेटर किस सिद्धांत पर कार्य करता है?",
+   "options": [
+    "केशिकत्व",
+    "पृष्ठ तनाव",
+    "अपकेंद्री बल",
+    "गुरुत्वाकर्षण"
+   ],
+   "explanation": "दूध को तेज घुमाने पर भारी दूध बाहर की ओर जाता है और हल्की क्रीम अक्ष के पास इकट्ठी होती है।"
+  },
+  "pa": {
+   "stem": "ਕਰੀਮ ਸੈਪਰੇਟਰ ਕਿਸ ਸਿਧਾਂਤ ਉੱਤੇ ਕੰਮ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਕੇਸ਼ਿਕਾ ਕਿਰਿਆ",
+    "ਸਤ੍ਹਾ ਤਣਾਅ",
+    "ਅਪਕੇਂਦਰੀ ਬਲ",
+    "ਗੁਰੂਤਾਕਰਸ਼ਣ"
+   ],
+   "explanation": "ਦੁੱਧ ਨੂੰ ਤੇਜ਼ ਘੁਮਾਉਣ ਉੱਤੇ ਭਾਰਾ ਦੁੱਧ ਬਾਹਰ ਵੱਲ ਜਾਂਦਾ ਹੈ ਅਤੇ ਹਲਕੀ ਕਰੀਮ ਧੁਰੇ ਦੇ ਨੇੜੇ ਇਕੱਠੀ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A19-A22": {
+  "en": {
+   "stem": "For a body in uniform circular motion, which quantity stays constant?",
+   "options": [
+    "Velocity",
+    "Acceleration",
+    "Momentum",
+    "Speed"
+   ],
+   "explanation": "Only speed is constant. The other three change direction all the time."
+  },
+  "hi": {
+   "stem": "एकसमान वृत्तीय गति में कौन-सी राशि नियत रहती है?",
+   "options": [
+    "वेग",
+    "त्वरण",
+    "संवेग",
+    "चाल"
+   ],
+   "explanation": "केवल चाल नियत रहती है। शेष तीनों की दिशा लगातार बदलती है।"
+  },
+  "pa": {
+   "stem": "ਇਕਸਾਰ ਚੱਕਰੀ ਗਤੀ ਵਿੱਚ ਕਿਹੜੀ ਰਾਸ਼ੀ ਸਥਿਰ ਰਹਿੰਦੀ ਹੈ?",
+   "options": [
+    "ਵੇਗ",
+    "ਪ੍ਰਵੇਗ",
+    "ਸੰਵੇਗ",
+    "ਚਾਲ"
+   ],
+   "explanation": "ਸਿਰਫ਼ ਚਾਲ ਸਥਿਰ ਰਹਿੰਦੀ ਹੈ। ਬਾਕੀ ਤਿੰਨਾਂ ਦੀ ਦਿਸ਼ਾ ਲਗਾਤਾਰ ਬਦਲਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A20-A21": {
+  "en": {
+   "stem": "A stone tied to a string is whirled in a circle and the string breaks. The stone will move",
+   "options": [
+    "towards the centre",
+    "away along the radius",
+    "along the tangent",
+    "in the same circle"
+   ],
+   "explanation": "Without centripetal force the stone keeps the direction it had at that moment."
+  },
+  "hi": {
+   "stem": "डोरी से बँधा पत्थर वृत्त में घुमाया जा रहा है और डोरी टूट जाती है। पत्थर किस ओर जाएगा?",
+   "options": [
+    "केंद्र की ओर",
+    "त्रिज्या के साथ बाहर",
+    "स्पर्श रेखा की दिशा में",
+    "उसी वृत्त में"
+   ],
+   "explanation": "अभिकेंद्र बल न रहने पर पत्थर उस क्षण की दिशा में ही चलता है।"
+  },
+  "pa": {
+   "stem": "ਡੋਰੀ ਨਾਲ ਬੰਨ੍ਹਿਆ ਪੱਥਰ ਚੱਕਰ ਵਿੱਚ ਘੁਮਾਇਆ ਜਾ ਰਿਹਾ ਹੈ ਅਤੇ ਡੋਰੀ ਟੁੱਟ ਜਾਂਦੀ ਹੈ। ਪੱਥਰ ਕਿਸ ਪਾਸੇ ਜਾਵੇਗਾ?",
+   "options": [
+    "ਕੇਂਦਰ ਵੱਲ",
+    "ਅਰਧ ਵਿਆਸ ਦੇ ਨਾਲ ਬਾਹਰ",
+    "ਸਪਰਸ਼ ਰੇਖਾ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ",
+    "ਉਸੇ ਚੱਕਰ ਵਿੱਚ"
+   ],
+   "explanation": "ਕੇਂਦਰਗਾਮੀ ਬਲ ਨਾ ਰਹਿਣ ਉੱਤੇ ਪੱਥਰ ਉਸ ਪਲ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ ਹੀ ਚੱਲਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A20-A22": {
+  "en": {
+   "stem": "Curved roads are banked at the outer edge to provide",
+   "options": [
+    "buoyant force",
+    "more friction only",
+    "magnetic force",
+    "centripetal force"
+   ],
+   "explanation": "Part of the road's normal reaction acts towards the centre and helps the vehicle turn safely."
+  },
+  "hi": {
+   "stem": "मोड़ पर सड़क का बाहरी किनारा ऊँचा क्यों रखा जाता है?",
+   "options": [
+    "उत्प्लावन बल देने के लिए",
+    "केवल घर्षण बढ़ाने के लिए",
+    "चुंबकीय बल देने के लिए",
+    "अभिकेंद्र बल देने के लिए"
+   ],
+   "explanation": "सड़क की अभिलंब प्रतिक्रिया का एक भाग केंद्र की ओर लगता है और वाहन को सुरक्षित मोड़ता है।"
+  },
+  "pa": {
+   "stem": "ਮੋੜ ਉੱਤੇ ਸੜਕ ਦਾ ਬਾਹਰਲਾ ਕਿਨਾਰਾ ਉੱਚਾ ਕਿਉਂ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਉਛਾਲ ਬਲ ਦੇਣ ਲਈ",
+    "ਸਿਰਫ਼ ਰਗੜ ਵਧਾਉਣ ਲਈ",
+    "ਚੁੰਬਕੀ ਬਲ ਦੇਣ ਲਈ",
+    "ਕੇਂਦਰਗਾਮੀ ਬਲ ਦੇਣ ਲਈ"
+   ],
+   "explanation": "ਸੜਕ ਦੀ ਲੰਬ ਪ੍ਰਤੀਕਿਰਿਆ ਦਾ ਇੱਕ ਹਿੱਸਾ ਕੇਂਦਰ ਵੱਲ ਲੱਗਦਾ ਹੈ ਅਤੇ ਵਾਹਨ ਨੂੰ ਸੁਰੱਖਿਅਤ ਮੋੜਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-002-PAIR-A21-A22": {
+  "en": {
+   "stem": "A 5 kg gun fires a 0.02 kg bullet at 500 m/s. The recoil speed of the gun is",
+   "options": [
+    "5 m/s",
+    "10 m/s",
+    "2 m/s",
+    "0.5 m/s"
+   ],
+   "explanation": "Momentum is conserved: 5 × V = 0.02 × 500 = 10, so V = 2 m/s."
+  },
+  "hi": {
+   "stem": "5 kg की बंदूक 0.02 kg की गोली 500 m/s से दागती है। बंदूक की प्रतिक्षेप चाल कितनी है?",
+   "options": [
+    "5 m/s",
+    "10 m/s",
+    "2 m/s",
+    "0.5 m/s"
+   ],
+   "explanation": "संवेग संरक्षित रहता है: 5 × V = 0.02 × 500 = 10, इसलिए V = 2 m/s।"
+  },
+  "pa": {
+   "stem": "5 kg ਦੀ ਬੰਦੂਕ 0.02 kg ਦੀ ਗੋਲੀ 500 m/s ਨਾਲ ਚਲਾਉਂਦੀ ਹੈ। ਬੰਦੂਕ ਦੇ ਪਿੱਛੇ ਵੱਲ ਝਟਕੇ ਦੀ ਚਾਲ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "5 m/s",
+    "10 m/s",
+    "2 m/s",
+    "0.5 m/s"
+   ],
+   "explanation": "ਸੰਵੇਗ ਸਥਿਰ ਰਹਿੰਦਾ ਹੈ: 5 × V = 0.02 × 500 = 10, ਇਸ ਲਈ V = 2 m/s।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A01-A22": {
+  "en": {
+   "stem": "A force of 10 N moves a body 5 m in its own direction. The work done is",
+   "options": [
+    "50 J",
+    "2 J",
+    "15 J",
+    "500 J"
+   ],
+   "explanation": "Work = force × displacement = 10 × 5 = 50 J."
+  },
+  "hi": {
+   "stem": "10 N का बल किसी पिंड को अपनी दिशा में 5 m खिसकाता है। किया गया कार्य कितना है?",
+   "options": [
+    "50 J",
+    "2 J",
+    "15 J",
+    "500 J"
+   ],
+   "explanation": "कार्य = बल × विस्थापन = 10 × 5 = 50 J।"
+  },
+  "pa": {
+   "stem": "10 N ਦਾ ਬਲ ਕਿਸੇ ਪਿੰਡ ਨੂੰ ਆਪਣੀ ਦਿਸ਼ਾ ਵਿੱਚ 5 m ਖਿਸਕਾਉਂਦਾ ਹੈ। ਕੀਤਾ ਗਿਆ ਕੰਮ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "50 J",
+    "2 J",
+    "15 J",
+    "500 J"
+   ],
+   "explanation": "ਕੰਮ = ਬਲ × ਵਿਸਥਾਪਨ = 10 × 5 = 50 J।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A03-A21": {
+  "en": {
+   "stem": "The work done by the Earth's gravity on a satellite in a circular orbit is",
+   "options": [
+    "positive",
+    "negative",
+    "zero",
+    "infinite"
+   ],
+   "explanation": "Gravity acts at right angles to the motion at every point."
+  },
+  "hi": {
+   "stem": "वृत्ताकार कक्षा में घूमते उपग्रह पर पृथ्वी के गुरुत्व द्वारा किया गया कार्य कितना होता है?",
+   "options": [
+    "धनात्मक",
+    "ऋणात्मक",
+    "शून्य",
+    "अनंत"
+   ],
+   "explanation": "गुरुत्व बल हर बिंदु पर गति के लंबवत लगता है।"
+  },
+  "pa": {
+   "stem": "ਗੋਲ ਪੰਧ ਵਿੱਚ ਘੁੰਮਦੇ ਉਪਗ੍ਰਹਿ ਉੱਤੇ ਧਰਤੀ ਦੀ ਗੁਰੂਤਾ ਵੱਲੋਂ ਕੀਤਾ ਕੰਮ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਧਨਾਤਮਕ",
+    "ਰਿਣਾਤਮਕ",
+    "ਸਿਫ਼ਰ",
+    "ਅਨੰਤ"
+   ],
+   "explanation": "ਗੁਰੂਤਾ ਬਲ ਹਰ ਬਿੰਦੂ ਉੱਤੇ ਗਤੀ ਦੇ ਲੰਬ ਲੱਗਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A03-A22": {
+  "en": {
+   "stem": "A coolie walks on a level platform with a load on his head. The work done against gravity is",
+   "options": [
+    "maximum",
+    "negative",
+    "equal to the load",
+    "zero"
+   ],
+   "explanation": "The force on the load is vertical and the displacement is horizontal, so the angle is 90°."
+  },
+  "hi": {
+   "stem": "एक कुली सिर पर बोझ लेकर समतल प्लेटफॉर्म पर चलता है। गुरुत्व के विरुद्ध किया गया कार्य कितना है?",
+   "options": [
+    "अधिकतम",
+    "ऋणात्मक",
+    "बोझ के बराबर",
+    "शून्य"
+   ],
+   "explanation": "बोझ पर बल ऊर्ध्वाधर और विस्थापन क्षैतिज है, इसलिए कोण 90° है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਕੁਲੀ ਸਿਰ ਉੱਤੇ ਭਾਰ ਚੁੱਕ ਕੇ ਪੱਧਰੇ ਪਲੇਟਫਾਰਮ ਉੱਤੇ ਚੱਲਦਾ ਹੈ। ਗੁਰੂਤਾ ਵਿਰੁੱਧ ਕੀਤਾ ਕੰਮ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "ਸਭ ਤੋਂ ਵੱਧ",
+    "ਰਿਣਾਤਮਕ",
+    "ਭਾਰ ਦੇ ਬਰਾਬਰ",
+    "ਸਿਫ਼ਰ"
+   ],
+   "explanation": "ਭਾਰ ਉੱਤੇ ਬਲ ਖੜ੍ਹਵਾਂ ਅਤੇ ਵਿਸਥਾਪਨ ਲੇਟਵਾਂ ਹੈ, ਇਸ ਲਈ ਕੋਣ 90° ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A04-A21": {
+  "en": {
+   "stem": "Electron volt is a unit of",
+   "options": [
+    "potential difference",
+    "charge",
+    "energy",
+    "power"
+   ],
+   "explanation": "It is the energy gained by an electron moving through 1 volt: 1 eV = 1.6 × 10⁻¹⁹ J."
+  },
+  "hi": {
+   "stem": "इलेक्ट्रॉन वोल्ट किसकी इकाई है?",
+   "options": [
+    "विभवांतर",
+    "आवेश",
+    "ऊर्जा",
+    "शक्ति"
+   ],
+   "explanation": "यह 1 वोल्ट के विभवांतर से गुजरने पर इलेक्ट्रॉन को मिली ऊर्जा है: 1 eV = 1.6 × 10⁻¹⁹ J।"
+  },
+  "pa": {
+   "stem": "ਇਲੈਕਟ੍ਰਾਨ ਵੋਲਟ ਕਿਸ ਦੀ ਇਕਾਈ ਹੈ?",
+   "options": [
+    "ਵਿਭਵ ਅੰਤਰ",
+    "ਚਾਰਜ",
+    "ਊਰਜਾ",
+    "ਸ਼ਕਤੀ"
+   ],
+   "explanation": "ਇਹ 1 ਵੋਲਟ ਦੇ ਵਿਭਵ ਅੰਤਰ ਵਿੱਚੋਂ ਲੰਘਣ ਉੱਤੇ ਇਲੈਕਟ੍ਰਾਨ ਨੂੰ ਮਿਲੀ ਊਰਜਾ ਹੈ: 1 eV = 1.6 × 10⁻¹⁹ J।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A04-A22": {
+  "en": {
+   "stem": "One kilowatt-hour is equal to",
+   "options": [
+    "3.6 × 10³ J",
+    "3.6 × 10⁵ J",
+    "3.6 × 10⁹ J",
+    "3.6 × 10⁶ J"
+   ],
+   "explanation": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J."
+  },
+  "hi": {
+   "stem": "एक किलोवाट-घंटा किसके बराबर है?",
+   "options": [
+    "3.6 × 10³ J",
+    "3.6 × 10⁵ J",
+    "3.6 × 10⁹ J",
+    "3.6 × 10⁶ J"
+   ],
+   "explanation": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਕਿਲੋਵਾਟ-ਘੰਟਾ ਕਿਸ ਦੇ ਬਰਾਬਰ ਹੈ?",
+   "options": [
+    "3.6 × 10³ J",
+    "3.6 × 10⁵ J",
+    "3.6 × 10⁹ J",
+    "3.6 × 10⁶ J"
+   ],
+   "explanation": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A05-A21": {
+  "en": {
+   "stem": "Which formula relates kinetic energy K and momentum p of a body of mass m?",
+   "options": [
+    "K = 2mp",
+    "K = p²/2m",
+    "K = p/2m",
+    "K = pm²"
+   ],
+   "explanation": "Putting v = p/m in K = ½mv² gives K = p²/2m."
+  },
+  "hi": {
+   "stem": "m द्रव्यमान के पिंड की गतिज ऊर्जा K और संवेग p का संबंध कौन-सा है?",
+   "options": [
+    "K = 2mp",
+    "K = p²/2m",
+    "K = p/2m",
+    "K = pm²"
+   ],
+   "explanation": "K = ½mv² में v = p/m रखने पर K = p²/2m मिलता है।"
+  },
+  "pa": {
+   "stem": "m ਪੁੰਜ ਦੇ ਪਿੰਡ ਦੀ ਗਤਿਜ ਊਰਜਾ K ਅਤੇ ਸੰਵੇਗ p ਦਾ ਸੰਬੰਧ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "K = 2mp",
+    "K = p²/2m",
+    "K = p/2m",
+    "K = pm²"
+   ],
+   "explanation": "K = ½mv² ਵਿੱਚ v = p/m ਰੱਖਣ ਉੱਤੇ K = p²/2m ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A05-A22": {
+  "en": {
+   "stem": "What is the kinetic energy of a 2 kg body moving at 10 m/s?",
+   "options": [
+    "20 J",
+    "200 J",
+    "100 J",
+    "50 J"
+   ],
+   "explanation": "KE = ½mv² = ½ × 2 × 100 = 100 J."
+  },
+  "hi": {
+   "stem": "10 m/s से गतिमान 2 kg के पिंड की गतिज ऊर्जा कितनी है?",
+   "options": [
+    "20 J",
+    "200 J",
+    "100 J",
+    "50 J"
+   ],
+   "explanation": "गतिज ऊर्जा = ½mv² = ½ × 2 × 100 = 100 J।"
+  },
+  "pa": {
+   "stem": "10 m/s ਨਾਲ ਚੱਲਦੇ 2 kg ਦੇ ਪਿੰਡ ਦੀ ਗਤਿਜ ਊਰਜਾ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "20 J",
+    "200 J",
+    "100 J",
+    "50 J"
+   ],
+   "explanation": "ਗਤਿਜ ਊਰਜਾ = ½mv² = ½ × 2 × 100 = 100 J।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A06-A22": {
+  "en": {
+   "stem": "If the momentum of a body is doubled, its kinetic energy becomes",
+   "options": [
+    "four times",
+    "two times",
+    "half",
+    "eight times"
+   ],
+   "explanation": "KE = p²/2m, so doubling p makes the energy 2² = 4 times."
+  },
+  "hi": {
+   "stem": "यदि किसी पिंड का संवेग दोगुना हो जाए, तो उसकी गतिज ऊर्जा कितनी होगी?",
+   "options": [
+    "चार गुनी",
+    "दो गुनी",
+    "आधी",
+    "आठ गुनी"
+   ],
+   "explanation": "गतिज ऊर्जा = p²/2m, इसलिए p दोगुना होने पर ऊर्जा 2² = 4 गुनी होती है।"
+  },
+  "pa": {
+   "stem": "ਜੇ ਕਿਸੇ ਪਿੰਡ ਦਾ ਸੰਵੇਗ ਦੁੱਗਣਾ ਹੋ ਜਾਵੇ, ਤਾਂ ਉਸ ਦੀ ਗਤਿਜ ਊਰਜਾ ਕਿੰਨੀ ਹੋਵੇਗੀ?",
+   "options": [
+    "ਚਾਰ ਗੁਣਾ",
+    "ਦੋ ਗੁਣਾ",
+    "ਅੱਧੀ",
+    "ਅੱਠ ਗੁਣਾ"
+   ],
+   "explanation": "ਗਤਿਜ ਊਰਜਾ = p²/2m, ਇਸ ਲਈ p ਦੁੱਗਣਾ ਹੋਣ ਉੱਤੇ ਊਰਜਾ 2² = 4 ਗੁਣਾ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A07-A21": {
+  "en": {
+   "stem": "Water stored in a dam possesses",
+   "options": [
+    "potential energy",
+    "kinetic energy",
+    "chemical energy",
+    "electrical energy"
+   ],
+   "explanation": "The water has this energy because of its height."
+  },
+  "hi": {
+   "stem": "बाँध में जमा पानी में कौन-सी ऊर्जा होती है?",
+   "options": [
+    "स्थितिज ऊर्जा",
+    "गतिज ऊर्जा",
+    "रासायनिक ऊर्जा",
+    "विद्युत ऊर्जा"
+   ],
+   "explanation": "पानी में यह ऊर्जा उसकी ऊँचाई के कारण होती है।"
+  },
+  "pa": {
+   "stem": "ਡੈਮ ਵਿੱਚ ਜਮ੍ਹਾਂ ਪਾਣੀ ਵਿੱਚ ਕਿਹੜੀ ਊਰਜਾ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਸਥਿਤਿਜ ਊਰਜਾ",
+    "ਗਤਿਜ ਊਰਜਾ",
+    "ਰਸਾਇਣਕ ਊਰਜਾ",
+    "ਬਿਜਲਈ ਊਰਜਾ"
+   ],
+   "explanation": "ਪਾਣੀ ਵਿੱਚ ਇਹ ਊਰਜਾ ਉਸ ਦੀ ਉਚਾਈ ਕਰਕੇ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A07-A22": {
+  "en": {
+   "stem": "A 5 kg body is raised to 10 m. Taking g = 10 m/s², its potential energy is",
+   "options": [
+    "50 J",
+    "500 J",
+    "250 J",
+    "5000 J"
+   ],
+   "explanation": "PE = mgh = 5 × 10 × 10 = 500 J."
+  },
+  "hi": {
+   "stem": "5 kg के पिंड को 10 m ऊपर उठाया जाता है। g = 10 m/s² लेने पर उसकी स्थितिज ऊर्जा कितनी है?",
+   "options": [
+    "50 J",
+    "500 J",
+    "250 J",
+    "5000 J"
+   ],
+   "explanation": "स्थितिज ऊर्जा = mgh = 5 × 10 × 10 = 500 J।"
+  },
+  "pa": {
+   "stem": "5 kg ਦੇ ਪਿੰਡ ਨੂੰ 10 m ਉੱਪਰ ਚੁੱਕਿਆ ਜਾਂਦਾ ਹੈ। g = 10 m/s² ਲੈਣ ਉੱਤੇ ਉਸ ਦੀ ਸਥਿਤਿਜ ਊਰਜਾ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "50 J",
+    "500 J",
+    "250 J",
+    "5000 J"
+   ],
+   "explanation": "ਸਥਿਤਿਜ ਊਰਜਾ = mgh = 5 × 10 × 10 = 500 J।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A08-A21": {
+  "en": {
+   "stem": "At which point does a swinging pendulum have maximum kinetic energy?",
+   "options": [
+    "Mean position",
+    "Extreme left",
+    "Extreme right",
+    "Halfway to the extreme"
+   ],
+   "explanation": "The bob moves fastest at the lowest point, where potential energy is least."
+  },
+  "hi": {
+   "stem": "दोलन करते लोलक की गतिज ऊर्जा किस स्थान पर अधिकतम होती है?",
+   "options": [
+    "माध्य स्थिति",
+    "बाईं चरम स्थिति",
+    "दाईं चरम स्थिति",
+    "चरम स्थिति के आधे रास्ते"
+   ],
+   "explanation": "गोलक सबसे निचले बिंदु पर सबसे तेज होता है, जहाँ स्थितिज ऊर्जा सबसे कम होती है।"
+  },
+  "pa": {
+   "stem": "ਝੂਲਦੇ ਲੋਲਕ ਦੀ ਗਤਿਜ ਊਰਜਾ ਕਿਸ ਥਾਂ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਮੱਧ ਸਥਿਤੀ",
+    "ਖੱਬਾ ਅੰਤਲਾ ਸਿਰਾ",
+    "ਸੱਜਾ ਅੰਤਲਾ ਸਿਰਾ",
+    "ਅੰਤਲੇ ਸਿਰੇ ਦੇ ਅੱਧ ਵਿੱਚ"
+   ],
+   "explanation": "ਗੋਲਕ ਸਭ ਤੋਂ ਹੇਠਲੇ ਬਿੰਦੂ ਉੱਤੇ ਸਭ ਤੋਂ ਤੇਜ਼ ਹੁੰਦਾ ਹੈ, ਜਿੱਥੇ ਸਥਿਤਿਜ ਊਰਜਾ ਸਭ ਤੋਂ ਘੱਟ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A08-A22": {
+  "en": {
+   "stem": "For a freely falling body, the total mechanical energy during the fall",
+   "options": [
+    "increases",
+    "remains constant",
+    "decreases",
+    "becomes zero"
+   ],
+   "explanation": "Potential energy lost is equal to the kinetic energy gained."
+  },
+  "hi": {
+   "stem": "मुक्त रूप से गिरते पिंड की कुल यांत्रिक ऊर्जा का गिरते समय क्या होता है?",
+   "options": [
+    "बढ़ती है",
+    "नियत रहती है",
+    "घटती है",
+    "शून्य हो जाती है"
+   ],
+   "explanation": "घटी हुई स्थितिज ऊर्जा बढ़ी हुई गतिज ऊर्जा के बराबर होती है।"
+  },
+  "pa": {
+   "stem": "ਖੁੱਲ੍ਹੇ ਡਿੱਗਦੇ ਪਿੰਡ ਦੀ ਕੁੱਲ ਯਾਂਤ੍ਰਿਕ ਊਰਜਾ ਨੂੰ ਡਿੱਗਣ ਸਮੇਂ ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਵਧਦੀ ਹੈ",
+    "ਸਥਿਰ ਰਹਿੰਦੀ ਹੈ",
+    "ਘਟਦੀ ਹੈ",
+    "ਸਿਫ਼ਰ ਹੋ ਜਾਂਦੀ ਹੈ"
+   ],
+   "explanation": "ਘਟੀ ਸਥਿਤਿਜ ਊਰਜਾ ਵਧੀ ਗਤਿਜ ਊਰਜਾ ਦੇ ਬਰਾਬਰ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A09-A21": {
+  "en": {
+   "stem": "Power can also be written as the product of force and",
+   "options": [
+    "time",
+    "acceleration",
+    "mass",
+    "velocity"
+   ],
+   "explanation": "P = W ÷ t = F × s ÷ t = F × v."
+  },
+  "hi": {
+   "stem": "शक्ति को बल और किस राशि के गुणनफल के रूप में भी लिखा जा सकता है?",
+   "options": [
+    "समय",
+    "त्वरण",
+    "द्रव्यमान",
+    "वेग"
+   ],
+   "explanation": "P = W ÷ t = F × s ÷ t = F × v।"
+  },
+  "pa": {
+   "stem": "ਸ਼ਕਤੀ ਨੂੰ ਬਲ ਅਤੇ ਕਿਸ ਰਾਸ਼ੀ ਦੇ ਗੁਣਨਫਲ ਵਜੋਂ ਵੀ ਲਿਖਿਆ ਜਾ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "ਸਮਾਂ",
+    "ਪ੍ਰਵੇਗ",
+    "ਪੁੰਜ",
+    "ਵੇਗ"
+   ],
+   "explanation": "P = W ÷ t = F × s ÷ t = F × v।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A09-A22": {
+  "en": {
+   "stem": "A 50 kg boy climbs 6 m of stairs in 10 s. Taking g = 10 m/s², his power is",
+   "options": [
+    "300 W",
+    "3000 W",
+    "30 W",
+    "500 W"
+   ],
+   "explanation": "Power = mgh ÷ t = 50 × 10 × 6 ÷ 10 = 300 W."
+  },
+  "hi": {
+   "stem": "50 kg का एक लड़का 10 s में 6 m ऊँची सीढ़ियाँ चढ़ता है। g = 10 m/s² लेने पर उसकी शक्ति कितनी है?",
+   "options": [
+    "300 W",
+    "3000 W",
+    "30 W",
+    "500 W"
+   ],
+   "explanation": "शक्ति = mgh ÷ t = 50 × 10 × 6 ÷ 10 = 300 W।"
+  },
+  "pa": {
+   "stem": "50 kg ਦਾ ਇੱਕ ਮੁੰਡਾ 10 s ਵਿੱਚ 6 m ਉੱਚੀਆਂ ਪੌੜੀਆਂ ਚੜ੍ਹਦਾ ਹੈ। g = 10 m/s² ਲੈਣ ਉੱਤੇ ਉਸ ਦੀ ਸ਼ਕਤੀ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "300 W",
+    "3000 W",
+    "30 W",
+    "500 W"
+   ],
+   "explanation": "ਸ਼ਕਤੀ = mgh ÷ t = 50 × 10 × 6 ÷ 10 = 300 W।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A11-A22": {
+  "en": {
+   "stem": "Why is the efficiency of a real machine always below 100%?",
+   "options": [
+    "The load is always too heavy",
+    "The effort is always zero",
+    "Energy is created in the machine",
+    "Some energy is lost to friction"
+   ],
+   "explanation": "Part of the input work turns into heat and sound."
+  },
+  "hi": {
+   "stem": "वास्तविक मशीन की दक्षता सदैव 100% से कम क्यों होती है?",
+   "options": [
+    "भार सदैव बहुत अधिक होता है",
+    "आयास सदैव शून्य होता है",
+    "मशीन में ऊर्जा उत्पन्न होती है",
+    "कुछ ऊर्जा घर्षण में नष्ट होती है"
+   ],
+   "explanation": "दिए गए कार्य का कुछ भाग ऊष्मा और ध्वनि में बदल जाता है।"
+  },
+  "pa": {
+   "stem": "ਅਸਲ ਮਸ਼ੀਨ ਦੀ ਦੱਖਤਾ ਹਮੇਸ਼ਾ 100% ਤੋਂ ਘੱਟ ਕਿਉਂ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਭਾਰ ਹਮੇਸ਼ਾ ਬਹੁਤ ਵੱਧ ਹੁੰਦਾ ਹੈ",
+    "ਯਤਨ ਹਮੇਸ਼ਾ ਸਿਫ਼ਰ ਹੁੰਦਾ ਹੈ",
+    "ਮਸ਼ੀਨ ਵਿੱਚ ਊਰਜਾ ਪੈਦਾ ਹੁੰਦੀ ਹੈ",
+    "ਕੁਝ ਊਰਜਾ ਰਗੜ ਵਿੱਚ ਚਲੀ ਜਾਂਦੀ ਹੈ"
+   ],
+   "explanation": "ਦਿੱਤੇ ਕੰਮ ਦਾ ਕੁਝ ਹਿੱਸਾ ਤਾਪ ਅਤੇ ਧੁਨੀ ਵਿੱਚ ਬਦਲ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A12-A22": {
+  "en": {
+   "stem": "A lever lifts a load of 200 N with an effort of 50 N. Its mechanical advantage is",
+   "options": [
+    "0.25",
+    "150",
+    "250",
+    "4"
+   ],
+   "explanation": "Mechanical advantage = load ÷ effort = 200 ÷ 50 = 4."
+  },
+  "hi": {
+   "stem": "एक उत्तोलक 50 N के आयास से 200 N का भार उठाता है। उसका यांत्रिक लाभ कितना है?",
+   "options": [
+    "0.25",
+    "150",
+    "250",
+    "4"
+   ],
+   "explanation": "यांत्रिक लाभ = भार ÷ आयास = 200 ÷ 50 = 4।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਲੀਵਰ 50 N ਦੇ ਯਤਨ ਨਾਲ 200 N ਦਾ ਭਾਰ ਚੁੱਕਦਾ ਹੈ। ਉਸ ਦਾ ਯਾਂਤ੍ਰਿਕ ਲਾਭ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "0.25",
+    "150",
+    "250",
+    "4"
+   ],
+   "explanation": "ਯਾਂਤ੍ਰਿਕ ਲਾਭ = ਭਾਰ ÷ ਯਤਨ = 200 ÷ 50 = 4।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A14-A22": {
+  "en": {
+   "stem": "Which of these is a first-class lever?",
+   "options": [
+    "Scissors",
+    "Nutcracker",
+    "Tongs",
+    "Wheelbarrow"
+   ],
+   "explanation": "The fulcrum of scissors is between the effort and the load. A nutcracker and wheelbarrow are second class; tongs are third class."
+  },
+  "hi": {
+   "stem": "इनमें से प्रथम श्रेणी का उत्तोलक कौन-सा है?",
+   "options": [
+    "कैंची",
+    "सरौता",
+    "चिमटा",
+    "एक पहिया ठेला"
+   ],
+   "explanation": "कैंची में आलंब आयास और भार के बीच होता है। सरौता और ठेला दूसरी श्रेणी के तथा चिमटा तीसरी श्रेणी का है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਪਹਿਲੀ ਸ਼੍ਰੇਣੀ ਦਾ ਲੀਵਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਕੈਂਚੀ",
+    "ਸਰੌਤਾ",
+    "ਚਿਮਟਾ",
+    "ਇੱਕ ਪਹੀਏ ਵਾਲੀ ਰੇੜ੍ਹੀ"
+   ],
+   "explanation": "ਕੈਂਚੀ ਵਿੱਚ ਟੇਕ ਯਤਨ ਅਤੇ ਭਾਰ ਦੇ ਵਿਚਕਾਰ ਹੁੰਦੀ ਹੈ। ਸਰੌਤਾ ਅਤੇ ਰੇੜ੍ਹੀ ਦੂਜੀ ਸ਼੍ਰੇਣੀ ਦੇ ਅਤੇ ਚਿਮਟਾ ਤੀਜੀ ਸ਼੍ਰੇਣੀ ਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A15-A22": {
+  "en": {
+   "stem": "A bottle opener is an example of",
+   "options": [
+    "first-class lever",
+    "second-class lever",
+    "third-class lever",
+    "pulley"
+   ],
+   "explanation": "The load, the bottle cap, lies between the fulcrum and the effort."
+  },
+  "hi": {
+   "stem": "बोतल खोलने का ओपनर किसका उदाहरण है?",
+   "options": [
+    "पहली श्रेणी का उत्तोलक",
+    "दूसरी श्रेणी का उत्तोलक",
+    "तीसरी श्रेणी का उत्तोलक",
+    "घिरनी"
+   ],
+   "explanation": "भार, यानी बोतल का ढक्कन, आलंब और आयास के बीच होता है।"
+  },
+  "pa": {
+   "stem": "ਬੋਤਲ ਖੋਲ੍ਹਣ ਵਾਲਾ ਓਪਨਰ ਕਿਸ ਦੀ ਮਿਸਾਲ ਹੈ?",
+   "options": [
+    "ਪਹਿਲੀ ਸ਼੍ਰੇਣੀ ਦਾ ਲੀਵਰ",
+    "ਦੂਜੀ ਸ਼੍ਰੇਣੀ ਦਾ ਲੀਵਰ",
+    "ਤੀਜੀ ਸ਼੍ਰੇਣੀ ਦਾ ਲੀਵਰ",
+    "ਪੁਲੀ"
+   ],
+   "explanation": "ਭਾਰ, ਯਾਨੀ ਬੋਤਲ ਦਾ ਢੱਕਣ, ਟੇਕ ਅਤੇ ਯਤਨ ਦੇ ਵਿਚਕਾਰ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A16-A22": {
+  "en": {
+   "stem": "The human forearm lifting a weight acts as a",
+   "options": [
+    "first-class lever",
+    "third-class lever",
+    "second-class lever",
+    "wheel and axle"
+   ],
+   "explanation": "The biceps apply effort between the elbow (fulcrum) and the hand (load)."
+  },
+  "hi": {
+   "stem": "भार उठाते समय मनुष्य की अग्रबाहु किस प्रकार कार्य करती है?",
+   "options": [
+    "पहली श्रेणी का उत्तोलक",
+    "तीसरी श्रेणी का उत्तोलक",
+    "दूसरी श्रेणी का उत्तोलक",
+    "पहिया और धुरी"
+   ],
+   "explanation": "द्विशिर पेशी कोहनी (आलंब) और हाथ (भार) के बीच आयास लगाती है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰ ਚੁੱਕਦੇ ਸਮੇਂ ਮਨੁੱਖ ਦੀ ਅਗਲੀ ਬਾਂਹ ਕਿਸ ਤਰ੍ਹਾਂ ਕੰਮ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "ਪਹਿਲੀ ਸ਼੍ਰੇਣੀ ਦਾ ਲੀਵਰ",
+    "ਤੀਜੀ ਸ਼੍ਰੇਣੀ ਦਾ ਲੀਵਰ",
+    "ਦੂਜੀ ਸ਼੍ਰੇਣੀ ਦਾ ਲੀਵਰ",
+    "ਪਹੀਆ ਅਤੇ ਧੁਰਾ"
+   ],
+   "explanation": "ਡੌਲੇ ਦੀ ਮਾਸਪੇਸ਼ੀ ਕੂਹਣੀ (ਟੇਕ) ਅਤੇ ਹੱਥ (ਭਾਰ) ਦੇ ਵਿਚਕਾਰ ਯਤਨ ਲਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A17-A22": {
+  "en": {
+   "stem": "Which simple machine is used to hoist a flag?",
+   "options": [
+    "Fixed pulley",
+    "Inclined plane",
+    "Screw",
+    "Wedge"
+   ],
+   "explanation": "Pulling the rope down raises the flag, so the pulley only changes the direction of effort."
+  },
+  "hi": {
+   "stem": "झंडा फहराने के लिए कौन-सी सरल मशीन प्रयुक्त होती है?",
+   "options": [
+    "स्थिर घिरनी",
+    "आनत तल",
+    "पेंच",
+    "फन्नी"
+   ],
+   "explanation": "रस्सी नीचे खींचने पर झंडा ऊपर जाता है, यानी घिरनी केवल आयास की दिशा बदलती है।"
+  },
+  "pa": {
+   "stem": "ਝੰਡਾ ਚੜ੍ਹਾਉਣ ਲਈ ਕਿਹੜੀ ਸਰਲ ਮਸ਼ੀਨ ਵਰਤੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਸਥਿਰ ਪੁਲੀ",
+    "ਢਲਵਾਂ ਤਲ",
+    "ਪੇਚ",
+    "ਫਾਨਾ"
+   ],
+   "explanation": "ਰੱਸੀ ਹੇਠਾਂ ਖਿੱਚਣ ਉੱਤੇ ਝੰਡਾ ਉੱਪਰ ਜਾਂਦਾ ਹੈ, ਯਾਨੀ ਪੁਲੀ ਸਿਰਫ਼ ਯਤਨ ਦੀ ਦਿਸ਼ਾ ਬਦਲਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A19-A21": {
+  "en": {
+   "stem": "A screw is a form of which simple machine?",
+   "options": [
+    "Lever",
+    "Pulley",
+    "Inclined plane",
+    "Wheel and axle"
+   ],
+   "explanation": "Its thread is an inclined plane wound around a cylinder."
+  },
+  "hi": {
+   "stem": "पेंच किस सरल मशीन का रूप है?",
+   "options": [
+    "उत्तोलक",
+    "घिरनी",
+    "आनत तल",
+    "पहिया और धुरी"
+   ],
+   "explanation": "इसकी चूड़ी बेलन पर लिपटा हुआ आनत तल है।"
+  },
+  "pa": {
+   "stem": "ਪੇਚ ਕਿਸ ਸਰਲ ਮਸ਼ੀਨ ਦਾ ਰੂਪ ਹੈ?",
+   "options": [
+    "ਲੀਵਰ",
+    "ਪੁਲੀ",
+    "ਢਲਵਾਂ ਤਲ",
+    "ਪਹੀਆ ਅਤੇ ਧੁਰਾ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਚੂੜੀ ਵੇਲਣ ਉੱਤੇ ਲਪੇਟਿਆ ਢਲਵਾਂ ਤਲ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A19-A22": {
+  "en": {
+   "stem": "Roads on hills are made winding because it",
+   "options": [
+    "shortens the distance",
+    "increases gravity",
+    "removes friction",
+    "needs less effort to climb"
+   ],
+   "explanation": "A winding road is a long inclined plane with a gentle slope."
+  },
+  "hi": {
+   "stem": "पहाड़ों पर सड़कें घुमावदार क्यों बनाई जाती हैं?",
+   "options": [
+    "दूरी कम हो जाती है",
+    "गुरुत्व बढ़ जाता है",
+    "घर्षण समाप्त हो जाता है",
+    "चढ़ने में कम आयास लगता है"
+   ],
+   "explanation": "घुमावदार सड़क कम ढाल वाला लंबा आनत तल है।"
+  },
+  "pa": {
+   "stem": "ਪਹਾੜਾਂ ਉੱਤੇ ਸੜਕਾਂ ਵਲਦਾਰ ਕਿਉਂ ਬਣਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਦੂਰੀ ਘਟ ਜਾਂਦੀ ਹੈ",
+    "ਗੁਰੂਤਾ ਵਧ ਜਾਂਦੀ ਹੈ",
+    "ਰਗੜ ਖ਼ਤਮ ਹੋ ਜਾਂਦੀ ਹੈ",
+    "ਚੜ੍ਹਨ ਵਿੱਚ ਘੱਟ ਯਤਨ ਲੱਗਦਾ ਹੈ"
+   ],
+   "explanation": "ਵਲਦਾਰ ਸੜਕ ਘੱਟ ਢਲਾਣ ਵਾਲਾ ਲੰਮਾ ਢਲਵਾਂ ਤਲ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A21-A22": {
+  "en": {
+   "stem": "A dynamo converts",
+   "options": [
+    "electrical energy into mechanical energy",
+    "chemical energy into electrical energy",
+    "mechanical energy into electrical energy",
+    "light energy into electrical energy"
+   ],
+   "explanation": "An electric motor does the reverse."
+  },
+  "hi": {
+   "stem": "डायनेमो किस ऊर्जा को किसमें बदलता है?",
+   "options": [
+    "विद्युत ऊर्जा को यांत्रिक ऊर्जा में",
+    "रासायनिक ऊर्जा को विद्युत ऊर्जा में",
+    "यांत्रिक ऊर्जा को विद्युत ऊर्जा में",
+    "प्रकाश ऊर्जा को विद्युत ऊर्जा में"
+   ],
+   "explanation": "विद्युत मोटर इसका उलटा कार्य करती है।"
+  },
+  "pa": {
+   "stem": "ਡਾਇਨਮੋ ਕਿਸ ਊਰਜਾ ਨੂੰ ਕਿਸ ਵਿੱਚ ਬਦਲਦਾ ਹੈ?",
+   "options": [
+    "ਬਿਜਲਈ ਊਰਜਾ ਨੂੰ ਯਾਂਤ੍ਰਿਕ ਊਰਜਾ ਵਿੱਚ",
+    "ਰਸਾਇਣਕ ਊਰਜਾ ਨੂੰ ਬਿਜਲਈ ਊਰਜਾ ਵਿੱਚ",
+    "ਯਾਂਤ੍ਰਿਕ ਊਰਜਾ ਨੂੰ ਬਿਜਲਈ ਊਰਜਾ ਵਿੱਚ",
+    "ਪ੍ਰਕਾਸ਼ ਊਰਜਾ ਨੂੰ ਬਿਜਲਈ ਊਰਜਾ ਵਿੱਚ"
+   ],
+   "explanation": "ਬਿਜਲਈ ਮੋਟਰ ਇਸ ਦਾ ਉਲਟ ਕੰਮ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A21-A24": {
+  "en": {
+   "stem": "Which device converts sound energy into electrical energy?",
+   "options": [
+    "Microphone",
+    "Loudspeaker",
+    "Electric bell",
+    "Tape head"
+   ],
+   "explanation": "A loudspeaker does the opposite, from electrical energy to sound."
+  },
+  "hi": {
+   "stem": "कौन-सा उपकरण ध्वनि ऊर्जा को विद्युत ऊर्जा में बदलता है?",
+   "options": [
+    "माइक्रोफोन",
+    "लाउडस्पीकर",
+    "विद्युत घंटी",
+    "टेप हेड"
+   ],
+   "explanation": "लाउडस्पीकर इसका उलटा, यानी विद्युत ऊर्जा को ध्वनि में बदलता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਯੰਤਰ ਧੁਨੀ ਊਰਜਾ ਨੂੰ ਬਿਜਲਈ ਊਰਜਾ ਵਿੱਚ ਬਦਲਦਾ ਹੈ?",
+   "options": [
+    "ਮਾਈਕ੍ਰੋਫ਼ੋਨ",
+    "ਲਾਊਡਸਪੀਕਰ",
+    "ਬਿਜਲੀ ਦੀ ਘੰਟੀ",
+    "ਟੇਪ ਹੈੱਡ"
+   ],
+   "explanation": "ਲਾਊਡਸਪੀਕਰ ਇਸ ਦਾ ਉਲਟ, ਯਾਨੀ ਬਿਜਲਈ ਊਰਜਾ ਨੂੰ ਧੁਨੀ ਵਿੱਚ ਬਦਲਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-003-PAIR-A22-A24": {
+  "en": {
+   "stem": "A wound-up spring of a toy car stores",
+   "options": [
+    "kinetic energy",
+    "heat energy",
+    "potential energy",
+    "sound energy"
+   ],
+   "explanation": "It changes into kinetic energy when the spring unwinds."
+  },
+  "hi": {
+   "stem": "खिलौना कार की चाबी भरी स्प्रिंग में कौन-सी ऊर्जा संचित रहती है?",
+   "options": [
+    "गतिज ऊर्जा",
+    "ऊष्मा ऊर्जा",
+    "स्थितिज ऊर्जा",
+    "ध्वनि ऊर्जा"
+   ],
+   "explanation": "स्प्रिंग खुलने पर यह गतिज ऊर्जा में बदल जाती है।"
+  },
+  "pa": {
+   "stem": "ਖਿਡੌਣਾ ਕਾਰ ਦੇ ਚਾਬੀ ਭਰੇ ਸਪ੍ਰਿੰਗ ਵਿੱਚ ਕਿਹੜੀ ਊਰਜਾ ਜਮ੍ਹਾਂ ਰਹਿੰਦੀ ਹੈ?",
+   "options": [
+    "ਗਤਿਜ ਊਰਜਾ",
+    "ਤਾਪ ਊਰਜਾ",
+    "ਸਥਿਤਿਜ ਊਰਜਾ",
+    "ਧੁਨੀ ਊਰਜਾ"
+   ],
+   "explanation": "ਸਪ੍ਰਿੰਗ ਖੁੱਲ੍ਹਣ ਉੱਤੇ ਇਹ ਗਤਿਜ ਊਰਜਾ ਵਿੱਚ ਬਦਲ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A01-A23": {
+  "en": {
+   "stem": "An object weighs 60 N on the Earth. Its weight on the Moon will be about",
+   "options": [
+    "60 N",
+    "10 N",
+    "30 N",
+    "6 N"
+   ],
+   "explanation": "Gravity on the Moon is about one-sixth of that on the Earth."
+  },
+  "hi": {
+   "stem": "पृथ्वी पर किसी वस्तु का भार 60 N है। चंद्रमा पर उसका भार लगभग कितना होगा?",
+   "options": [
+    "60 N",
+    "10 N",
+    "30 N",
+    "6 N"
+   ],
+   "explanation": "चंद्रमा पर गुरुत्व पृथ्वी के लगभग छठे भाग के बराबर है।"
+  },
+  "pa": {
+   "stem": "ਧਰਤੀ ਉੱਤੇ ਕਿਸੇ ਵਸਤੂ ਦਾ ਭਾਰ 60 N ਹੈ। ਚੰਦਰਮਾ ਉੱਤੇ ਉਸ ਦਾ ਭਾਰ ਲਗਭਗ ਕਿੰਨਾ ਹੋਵੇਗਾ?",
+   "options": [
+    "60 N",
+    "10 N",
+    "30 N",
+    "6 N"
+   ],
+   "explanation": "ਚੰਦਰਮਾ ਉੱਤੇ ਗੁਰੂਤਾ ਧਰਤੀ ਦੇ ਲਗਭਗ ਛੇਵੇਂ ਹਿੱਸੇ ਦੇ ਬਰਾਬਰ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A02-A20": {
+  "en": {
+   "stem": "A person in a lift moving down with acceleration feels",
+   "options": [
+    "lighter",
+    "heavier",
+    "no change in weight",
+    "twice as heavy"
+   ],
+   "explanation": "The floor pushes up with less force: apparent weight = m(g − a)."
+  },
+  "hi": {
+   "stem": "त्वरण से नीचे जाती लिफ्ट में व्यक्ति कैसा महसूस करता है?",
+   "options": [
+    "हल्का",
+    "भारी",
+    "भार में कोई बदलाव नहीं",
+    "दोगुना भारी"
+   ],
+   "explanation": "फर्श ऊपर की ओर कम बल लगाता है: आभासी भार = m(g − a)।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਵੇਗ ਨਾਲ ਹੇਠਾਂ ਜਾਂਦੀ ਲਿਫ਼ਟ ਵਿੱਚ ਵਿਅਕਤੀ ਕਿਵੇਂ ਮਹਿਸੂਸ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਹਲਕਾ",
+    "ਭਾਰਾ",
+    "ਭਾਰ ਵਿੱਚ ਕੋਈ ਬਦਲਾਅ ਨਹੀਂ",
+    "ਦੁੱਗਣਾ ਭਾਰਾ"
+   ],
+   "explanation": "ਫ਼ਰਸ਼ ਉੱਪਰ ਵੱਲ ਘੱਟ ਬਲ ਲਾਉਂਦਾ ਹੈ: ਆਭਾਸੀ ਭਾਰ = m(g − a)।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A02-A23": {
+  "en": {
+   "stem": "The weight of a body at the centre of the Earth is",
+   "options": [
+    "maximum",
+    "the same as at the surface",
+    "half of that at the surface",
+    "zero"
+   ],
+   "explanation": "The value of g becomes zero at the Earth's centre, though mass is unchanged."
+  },
+  "hi": {
+   "stem": "पृथ्वी के केंद्र पर किसी पिंड का भार कितना होता है?",
+   "options": [
+    "अधिकतम",
+    "सतह के बराबर",
+    "सतह का आधा",
+    "शून्य"
+   ],
+   "explanation": "पृथ्वी के केंद्र पर g शून्य हो जाता है, हालाँकि द्रव्यमान वही रहता है।"
+  },
+  "pa": {
+   "stem": "ਧਰਤੀ ਦੇ ਕੇਂਦਰ ਉੱਤੇ ਕਿਸੇ ਪਿੰਡ ਦਾ ਭਾਰ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਸਭ ਤੋਂ ਵੱਧ",
+    "ਸਤ੍ਹਾ ਦੇ ਬਰਾਬਰ",
+    "ਸਤ੍ਹਾ ਦਾ ਅੱਧਾ",
+    "ਸਿਫ਼ਰ"
+   ],
+   "explanation": "ਧਰਤੀ ਦੇ ਕੇਂਦਰ ਉੱਤੇ g ਸਿਫ਼ਰ ਹੋ ਜਾਂਦਾ ਹੈ, ਪਰ ਪੁੰਜ ਓਨਾ ਹੀ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A03-A20": {
+  "en": {
+   "stem": "Who measured the gravitational constant G in the laboratory for the first time?",
+   "options": [
+    "Isaac Newton",
+    "Henry Cavendish",
+    "Johannes Kepler",
+    "Galileo Galilei"
+   ],
+   "explanation": "Cavendish used a torsion balance in 1798. G = 6.67 × 10⁻¹¹ N m²/kg²."
+  },
+  "hi": {
+   "stem": "गुरुत्वाकर्षण नियतांक G को प्रयोगशाला में पहली बार किसने मापा?",
+   "options": [
+    "आइजैक न्यूटन",
+    "हेनरी कैवेंडिश",
+    "जोहानेस केप्लर",
+    "गैलीलियो गैलिली"
+   ],
+   "explanation": "कैवेंडिश ने 1798 में मरोड़ तुला से यह मापन किया। G = 6.67 × 10⁻¹¹ N m²/kg²।"
+  },
+  "pa": {
+   "stem": "ਗੁਰੂਤਾਕਰਸ਼ਣ ਸਥਿਰ ਅੰਕ G ਨੂੰ ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਵਿੱਚ ਪਹਿਲੀ ਵਾਰ ਕਿਸ ਨੇ ਮਾਪਿਆ?",
+   "options": [
+    "ਆਈਜ਼ਕ ਨਿਊਟਨ",
+    "ਹੈਨਰੀ ਕੈਵੈਂਡਿਸ਼",
+    "ਜੋਹਾਨਸ ਕੈਪਲਰ",
+    "ਗੈਲੀਲੀਓ ਗੈਲੀਲੀ"
+   ],
+   "explanation": "ਕੈਵੈਂਡਿਸ਼ ਨੇ 1798 ਵਿੱਚ ਮਰੋੜ ਤੱਕੜੀ ਨਾਲ ਇਹ ਮਾਪ ਲਿਆ। G = 6.67 × 10⁻¹¹ N m²/kg²।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A03-A23": {
+  "en": {
+   "stem": "If the distance between two bodies is doubled, the gravitational force becomes",
+   "options": [
+    "one-fourth",
+    "half",
+    "double",
+    "four times"
+   ],
+   "explanation": "The force varies as 1/r², so doubling r makes it 1/4."
+  },
+  "hi": {
+   "stem": "दो पिंडों के बीच की दूरी दोगुनी करने पर गुरुत्वाकर्षण बल कितना हो जाता है?",
+   "options": [
+    "एक-चौथाई",
+    "आधा",
+    "दोगुना",
+    "चार गुना"
+   ],
+   "explanation": "बल 1/r² के अनुसार बदलता है, इसलिए r दोगुनी होने पर वह 1/4 रह जाता है।"
+  },
+  "pa": {
+   "stem": "ਦੋ ਪਿੰਡਾਂ ਵਿਚਕਾਰ ਦੂਰੀ ਦੁੱਗਣੀ ਕਰਨ ਉੱਤੇ ਗੁਰੂਤਾਕਰਸ਼ਣ ਬਲ ਕਿੰਨਾ ਹੋ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਚੌਥਾ ਹਿੱਸਾ",
+    "ਅੱਧਾ",
+    "ਦੁੱਗਣਾ",
+    "ਚਾਰ ਗੁਣਾ"
+   ],
+   "explanation": "ਬਲ 1/r² ਅਨੁਸਾਰ ਬਦਲਦਾ ਹੈ, ਇਸ ਲਈ r ਦੁੱਗਣੀ ਹੋਣ ਉੱਤੇ ਉਹ 1/4 ਰਹਿ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A04-A20": {
+  "en": {
+   "stem": "A stone falls freely from rest. Its speed after 3 s (g = 10 m/s²) is",
+   "options": [
+    "45 m/s",
+    "30 m/s",
+    "10 m/s",
+    "90 m/s"
+   ],
+   "explanation": "v = u + gt = 0 + 10 × 3 = 30 m/s."
+  },
+  "hi": {
+   "stem": "एक पत्थर विराम से मुक्त रूप से गिरता है। 3 s बाद उसकी चाल (g = 10 m/s²) कितनी होगी?",
+   "options": [
+    "45 m/s",
+    "30 m/s",
+    "10 m/s",
+    "90 m/s"
+   ],
+   "explanation": "v = u + gt = 0 + 10 × 3 = 30 m/s।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਪੱਥਰ ਅਰਾਮ ਤੋਂ ਖੁੱਲ੍ਹਾ ਡਿੱਗਦਾ ਹੈ। 3 s ਬਾਅਦ ਉਸ ਦੀ ਚਾਲ (g = 10 m/s²) ਕਿੰਨੀ ਹੋਵੇਗੀ?",
+   "options": [
+    "45 m/s",
+    "30 m/s",
+    "10 m/s",
+    "90 m/s"
+   ],
+   "explanation": "v = u + gt = 0 + 10 × 3 = 30 m/s।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A04-A23": {
+  "en": {
+   "stem": "In vacuum, a feather and a stone dropped from the same height will",
+   "options": [
+    "reach the ground together",
+    "fall with the stone first",
+    "fall with the feather first",
+    "float"
+   ],
+   "explanation": "Without air resistance all bodies fall with the same acceleration g."
+  },
+  "hi": {
+   "stem": "निर्वात में समान ऊँचाई से गिराए गए पंख और पत्थर में से पहले कौन पहुँचेगा?",
+   "options": [
+    "दोनों एक साथ पहुँचेंगे",
+    "पत्थर पहले पहुँचेगा",
+    "पंख पहले पहुँचेगा",
+    "दोनों तैरते रहेंगे"
+   ],
+   "explanation": "वायु प्रतिरोध न होने पर सभी पिंड समान त्वरण g से गिरते हैं।"
+  },
+  "pa": {
+   "stem": "ਖਲਾਅ ਵਿੱਚ ਇੱਕੋ ਉਚਾਈ ਤੋਂ ਸੁੱਟੇ ਖੰਭ ਅਤੇ ਪੱਥਰ ਵਿੱਚੋਂ ਪਹਿਲਾਂ ਕੌਣ ਪਹੁੰਚੇਗਾ?",
+   "options": [
+    "ਦੋਵੇਂ ਇਕੱਠੇ ਪਹੁੰਚਣਗੇ",
+    "ਪੱਥਰ ਪਹਿਲਾਂ ਪਹੁੰਚੇਗਾ",
+    "ਖੰਭ ਪਹਿਲਾਂ ਪਹੁੰਚੇਗਾ",
+    "ਦੋਵੇਂ ਤੈਰਦੇ ਰਹਿਣਗੇ"
+   ],
+   "explanation": "ਹਵਾ ਦਾ ਵਿਰੋਧ ਨਾ ਹੋਣ ਉੱਤੇ ਸਾਰੇ ਪਿੰਡ ਇੱਕੋ ਪ੍ਰਵੇਗ g ਨਾਲ ਡਿੱਗਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A05-A19": {
+  "en": {
+   "stem": "The orbital period of a geostationary satellite is",
+   "options": [
+    "12 hours",
+    "90 minutes",
+    "27 days",
+    "24 hours"
+   ],
+   "explanation": "It stays about 36,000 km above the equator and appears fixed from the Earth."
+  },
+  "hi": {
+   "stem": "भूस्थिर उपग्रह का परिक्रमण काल कितना होता है?",
+   "options": [
+    "12 घंटे",
+    "90 मिनट",
+    "27 दिन",
+    "24 घंटे"
+   ],
+   "explanation": "यह भूमध्य रेखा से लगभग 36,000 km ऊपर रहता है और पृथ्वी से स्थिर दिखता है।"
+  },
+  "pa": {
+   "stem": "ਭੂ-ਸਥਿਰ ਉਪਗ੍ਰਹਿ ਧਰਤੀ ਦਾ ਇੱਕ ਚੱਕਰ ਕਿੰਨੇ ਸਮੇਂ ਵਿੱਚ ਲਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "12 ਘੰਟੇ",
+    "90 ਮਿੰਟ",
+    "27 ਦਿਨ",
+    "24 ਘੰਟੇ"
+   ],
+   "explanation": "ਇਹ ਭੂ-ਮੱਧ ਰੇਖਾ ਤੋਂ ਲਗਭਗ 36,000 km ਉੱਪਰ ਰਹਿੰਦਾ ਹੈ ਅਤੇ ਧਰਤੀ ਤੋਂ ਸਥਿਰ ਦਿਸਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A05-A20": {
+  "en": {
+   "stem": "The Moon has no atmosphere because of its",
+   "options": [
+    "low escape velocity",
+    "large size",
+    "great distance from the Earth",
+    "slow rotation"
+   ],
+   "explanation": "Gas molecules move fast enough to escape the Moon's weak gravity."
+  },
+  "hi": {
+   "stem": "चंद्रमा पर वायुमंडल क्यों नहीं है?",
+   "options": [
+    "पलायन वेग कम होने के कारण",
+    "आकार बड़ा होने के कारण",
+    "पृथ्वी से बहुत दूर होने के कारण",
+    "धीमे घूर्णन के कारण"
+   ],
+   "explanation": "गैस के अणु चंद्रमा के कमजोर गुरुत्व से निकल जाने लायक तेज होते हैं।"
+  },
+  "pa": {
+   "stem": "ਚੰਦਰਮਾ ਉੱਤੇ ਵਾਯੂਮੰਡਲ ਕਿਉਂ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਪਲਾਇਨ ਵੇਗ ਘੱਟ ਹੋਣ ਕਰਕੇ",
+    "ਆਕਾਰ ਵੱਡਾ ਹੋਣ ਕਰਕੇ",
+    "ਧਰਤੀ ਤੋਂ ਬਹੁਤ ਦੂਰ ਹੋਣ ਕਰਕੇ",
+    "ਹੌਲੀ ਘੁੰਮਣ ਕਰਕੇ"
+   ],
+   "explanation": "ਗੈਸ ਦੇ ਅਣੂ ਚੰਦਰਮਾ ਦੀ ਕਮਜ਼ੋਰ ਗੁਰੂਤਾ ਤੋਂ ਨਿਕਲ ਜਾਣ ਜਿੰਨੇ ਤੇਜ਼ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A05-A23": {
+  "en": {
+   "stem": "What is the escape velocity from the Earth's surface?",
+   "options": [
+    "7.9 km/s",
+    "9.8 km/s",
+    "2.4 km/s",
+    "11.2 km/s"
+   ],
+   "explanation": "It does not depend on the mass of the body. On the Moon it is about 2.4 km/s."
+  },
+  "hi": {
+   "stem": "पृथ्वी की सतह से पलायन वेग कितना है?",
+   "options": [
+    "7.9 km/s",
+    "9.8 km/s",
+    "2.4 km/s",
+    "11.2 km/s"
+   ],
+   "explanation": "यह पिंड के द्रव्यमान पर निर्भर नहीं करता। चंद्रमा पर यह लगभग 2.4 km/s है।"
+  },
+  "pa": {
+   "stem": "ਧਰਤੀ ਦੀ ਸਤ੍ਹਾ ਤੋਂ ਪਲਾਇਨ ਵੇਗ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "7.9 km/s",
+    "9.8 km/s",
+    "2.4 km/s",
+    "11.2 km/s"
+   ],
+   "explanation": "ਇਹ ਪਿੰਡ ਦੇ ਪੁੰਜ ਉੱਤੇ ਨਿਰਭਰ ਨਹੀਂ ਕਰਦਾ। ਚੰਦਰਮਾ ਉੱਤੇ ਇਹ ਲਗਭਗ 2.4 km/s ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A06-A20": {
+  "en": {
+   "stem": "When we go deep into a mine, the value of g",
+   "options": [
+    "increases",
+    "stays the same",
+    "decreases",
+    "becomes infinite"
+   ],
+   "explanation": "Only the mass of the Earth below that depth attracts the body, so g falls."
+  },
+  "hi": {
+   "stem": "गहरी खान में जाने पर g का मान कैसे बदलता है?",
+   "options": [
+    "बढ़ता है",
+    "वही रहता है",
+    "घटता है",
+    "अनंत हो जाता है"
+   ],
+   "explanation": "केवल उस गहराई से नीचे का पृथ्वी का द्रव्यमान आकर्षित करता है, इसलिए g घटता है।"
+  },
+  "pa": {
+   "stem": "ਡੂੰਘੀ ਖਾਣ ਵਿੱਚ ਜਾਣ ਉੱਤੇ g ਦਾ ਮਾਨ ਕਿਵੇਂ ਬਦਲਦਾ ਹੈ?",
+   "options": [
+    "ਵਧਦਾ ਹੈ",
+    "ਓਨਾ ਹੀ ਰਹਿੰਦਾ ਹੈ",
+    "ਘਟਦਾ ਹੈ",
+    "ਅਨੰਤ ਹੋ ਜਾਂਦਾ ਹੈ"
+   ],
+   "explanation": "ਸਿਰਫ਼ ਉਸ ਡੂੰਘਾਈ ਤੋਂ ਹੇਠਲਾ ਧਰਤੀ ਦਾ ਪੁੰਜ ਖਿੱਚਦਾ ਹੈ, ਇਸ ਲਈ g ਘਟਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A06-A23": {
+  "en": {
+   "stem": "The value of g on the Earth's surface is maximum at the",
+   "options": [
+    "equator",
+    "poles",
+    "tropics",
+    "same everywhere"
+   ],
+   "explanation": "The Earth is flattened at the poles, so the poles are nearer the centre."
+  },
+  "hi": {
+   "stem": "पृथ्वी की सतह पर g का मान कहाँ अधिकतम होता है?",
+   "options": [
+    "भूमध्य रेखा पर",
+    "ध्रुवों पर",
+    "कर्क रेखा पर",
+    "हर जगह समान"
+   ],
+   "explanation": "पृथ्वी ध्रुवों पर चपटी है, इसलिए ध्रुव केंद्र के अधिक पास हैं।"
+  },
+  "pa": {
+   "stem": "ਧਰਤੀ ਦੀ ਸਤ੍ਹਾ ਉੱਤੇ g ਦਾ ਮਾਨ ਕਿੱਥੇ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ",
+    "ਧਰੁਵਾਂ ਉੱਤੇ",
+    "ਕਰਕ ਰੇਖਾ ਉੱਤੇ",
+    "ਹਰ ਥਾਂ ਇੱਕੋ"
+   ],
+   "explanation": "ਧਰਤੀ ਧਰੁਵਾਂ ਉੱਤੇ ਚਪਟੀ ਹੈ, ਇਸ ਲਈ ਧਰੁਵ ਕੇਂਦਰ ਦੇ ਵੱਧ ਨੇੜੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A07-A23": {
+  "en": {
+   "stem": "A body of mass 200 g has a volume of 50 cm³. Its density is",
+   "options": [
+    "0.25 g/cm³",
+    "150 g/cm³",
+    "4 g/cm³",
+    "10 g/cm³"
+   ],
+   "explanation": "Density = mass ÷ volume = 200 ÷ 50 = 4 g/cm³."
+  },
+  "hi": {
+   "stem": "200 g द्रव्यमान के पिंड का आयतन 50 cm³ है। उसका घनत्व कितना है?",
+   "options": [
+    "0.25 g/cm³",
+    "150 g/cm³",
+    "4 g/cm³",
+    "10 g/cm³"
+   ],
+   "explanation": "घनत्व = द्रव्यमान ÷ आयतन = 200 ÷ 50 = 4 g/cm³।"
+  },
+  "pa": {
+   "stem": "200 g ਪੁੰਜ ਦੇ ਪਿੰਡ ਦਾ ਆਇਤਨ 50 cm³ ਹੈ। ਉਸ ਦੀ ਘਣਤਾ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "0.25 g/cm³",
+    "150 g/cm³",
+    "4 g/cm³",
+    "10 g/cm³"
+   ],
+   "explanation": "ਘਣਤਾ = ਪੁੰਜ ÷ ਆਇਤਨ = 200 ÷ 50 = 4 g/cm³।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A09-A23": {
+  "en": {
+   "stem": "It is hard to walk on sand in narrow-heeled shoes because",
+   "options": [
+    "the weight increases",
+    "pressure on the sand is high",
+    "friction becomes zero",
+    "the contact area is large"
+   ],
+   "explanation": "The same weight on a small area gives more pressure, so the heels sink."
+  },
+  "hi": {
+   "stem": "पतली एड़ी के जूतों में रेत पर चलना कठिन क्यों है?",
+   "options": [
+    "भार बढ़ जाता है",
+    "रेत पर दाब अधिक पड़ता है",
+    "घर्षण शून्य हो जाता है",
+    "संपर्क क्षेत्र बड़ा होता है"
+   ],
+   "explanation": "छोटे क्षेत्र पर वही भार अधिक दाब डालता है, इसलिए एड़ी धँसती है।"
+  },
+  "pa": {
+   "stem": "ਪਤਲੀ ਅੱਡੀ ਵਾਲੀ ਜੁੱਤੀ ਨਾਲ ਰੇਤ ਉੱਤੇ ਤੁਰਨਾ ਔਖਾ ਕਿਉਂ ਹੈ?",
+   "options": [
+    "ਭਾਰ ਵਧ ਜਾਂਦਾ ਹੈ",
+    "ਰੇਤ ਉੱਤੇ ਦਬਾਅ ਵੱਧ ਪੈਂਦਾ ਹੈ",
+    "ਰਗੜ ਸਿਫ਼ਰ ਹੋ ਜਾਂਦੀ ਹੈ",
+    "ਸੰਪਰਕ ਖੇਤਰ ਵੱਡਾ ਹੁੰਦਾ ਹੈ"
+   ],
+   "explanation": "ਛੋਟੇ ਖੇਤਰ ਉੱਤੇ ਉਹੀ ਭਾਰ ਵੱਧ ਦਬਾਅ ਪਾਉਂਦਾ ਹੈ, ਇਸ ਲਈ ਅੱਡੀ ਧਸ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A11-A23": {
+  "en": {
+   "stem": "The wall of a dam is made thicker at the bottom because",
+   "options": [
+    "water pressure increases with depth",
+    "water is colder at the bottom",
+    "water is lighter at the bottom",
+    "gravity is zero there"
+   ],
+   "explanation": "Liquid pressure = hρg, so it is greatest at the base."
+  },
+  "hi": {
+   "stem": "बाँध की दीवार नीचे से मोटी क्यों बनाई जाती है?",
+   "options": [
+    "गहराई के साथ पानी का दाब बढ़ता है",
+    "नीचे पानी ठंडा होता है",
+    "नीचे पानी हल्का होता है",
+    "वहाँ गुरुत्व शून्य होता है"
+   ],
+   "explanation": "द्रव का दाब = hρg, इसलिए आधार पर यह सबसे अधिक होता है।"
+  },
+  "pa": {
+   "stem": "ਡੈਮ ਦੀ ਕੰਧ ਹੇਠੋਂ ਮੋਟੀ ਕਿਉਂ ਬਣਾਈ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਡੂੰਘਾਈ ਨਾਲ ਪਾਣੀ ਦਾ ਦਬਾਅ ਵਧਦਾ ਹੈ",
+    "ਹੇਠਾਂ ਪਾਣੀ ਠੰਢਾ ਹੁੰਦਾ ਹੈ",
+    "ਹੇਠਾਂ ਪਾਣੀ ਹਲਕਾ ਹੁੰਦਾ ਹੈ",
+    "ਉੱਥੇ ਗੁਰੂਤਾ ਸਿਫ਼ਰ ਹੁੰਦੀ ਹੈ"
+   ],
+   "explanation": "ਤਰਲ ਦਾ ਦਬਾਅ = hρg, ਇਸ ਲਈ ਥੱਲੇ ਇਹ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A12-A20": {
+  "en": {
+   "stem": "Ink leaks from a fountain pen in a high-flying aeroplane because",
+   "options": [
+    "outside air pressure is higher",
+    "outside air pressure is lower",
+    "ink becomes lighter",
+    "gravity increases"
+   ],
+   "explanation": "The air inside the pen, at higher pressure, pushes the ink out."
+  },
+  "hi": {
+   "stem": "ऊँचाई पर उड़ते विमान में फाउंटेन पेन से स्याही क्यों रिसती है?",
+   "options": [
+    "बाहर वायु दाब अधिक होता है",
+    "बाहर वायु दाब कम होता है",
+    "स्याही हल्की हो जाती है",
+    "गुरुत्व बढ़ जाता है"
+   ],
+   "explanation": "पेन के अंदर की अधिक दाब वाली वायु स्याही को बाहर धकेलती है।"
+  },
+  "pa": {
+   "stem": "ਉਚਾਈ ਉੱਤੇ ਉੱਡਦੇ ਜਹਾਜ਼ ਵਿੱਚ ਫਾਊਂਟੇਨ ਪੈੱਨ ਵਿੱਚੋਂ ਸਿਆਹੀ ਕਿਉਂ ਰਿਸਦੀ ਹੈ?",
+   "options": [
+    "ਬਾਹਰ ਹਵਾ ਦਾ ਦਬਾਅ ਵੱਧ ਹੁੰਦਾ ਹੈ",
+    "ਬਾਹਰ ਹਵਾ ਦਾ ਦਬਾਅ ਘੱਟ ਹੁੰਦਾ ਹੈ",
+    "ਸਿਆਹੀ ਹਲਕੀ ਹੋ ਜਾਂਦੀ ਹੈ",
+    "ਗੁਰੂਤਾ ਵਧ ਜਾਂਦੀ ਹੈ"
+   ],
+   "explanation": "ਪੈੱਨ ਅੰਦਰਲੀ ਵੱਧ ਦਬਾਅ ਵਾਲੀ ਹਵਾ ਸਿਆਹੀ ਨੂੰ ਬਾਹਰ ਧੱਕਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A12-A23": {
+  "en": {
+   "stem": "Water is not used in a barometer because its column would have to be about",
+   "options": [
+    "10.3 m high",
+    "76 cm high",
+    "1 m high",
+    "100 m high"
+   ],
+   "explanation": "Mercury is 13.6 times denser than water, so its column is only 76 cm high."
+  },
+  "hi": {
+   "stem": "बैरोमीटर में पानी का प्रयोग नहीं होता, क्योंकि उसका स्तंभ लगभग कितना ऊँचा चाहिए?",
+   "options": [
+    "10.3 m",
+    "76 cm",
+    "1 m",
+    "100 m"
+   ],
+   "explanation": "पारा पानी से 13.6 गुना घना है, इसलिए उसका स्तंभ केवल 76 cm ऊँचा होता है।"
+  },
+  "pa": {
+   "stem": "ਬੈਰੋਮੀਟਰ ਵਿੱਚ ਪਾਣੀ ਨਹੀਂ ਵਰਤਿਆ ਜਾਂਦਾ, ਕਿਉਂਕਿ ਉਸ ਦਾ ਥੰਮ੍ਹ ਲਗਭਗ ਕਿੰਨਾ ਉੱਚਾ ਚਾਹੀਦਾ ਹੈ?",
+   "options": [
+    "10.3 m",
+    "76 cm",
+    "1 m",
+    "100 m"
+   ],
+   "explanation": "ਪਾਰਾ ਪਾਣੀ ਤੋਂ 13.6 ਗੁਣਾ ਸੰਘਣਾ ਹੈ, ਇਸ ਲਈ ਉਸ ਦਾ ਥੰਮ੍ਹ ਸਿਰਫ਼ 76 cm ਉੱਚਾ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A13-A23": {
+  "en": {
+   "stem": "The pistons of a hydraulic lift have areas 10 cm² and 200 cm². A force of 50 N on the small piston lifts",
+   "options": [
+    "500 N",
+    "2.5 N",
+    "250 N",
+    "1000 N"
+   ],
+   "explanation": "Pressure is equal: 50 ÷ 10 = F ÷ 200, so F = 1000 N."
+  },
+  "hi": {
+   "stem": "हाइड्रोलिक लिफ्ट के पिस्टनों के क्षेत्रफल 10 cm² और 200 cm² हैं। छोटे पिस्टन पर 50 N का बल कितना भार उठाएगा?",
+   "options": [
+    "500 N",
+    "2.5 N",
+    "250 N",
+    "1000 N"
+   ],
+   "explanation": "दाब समान है: 50 ÷ 10 = F ÷ 200, इसलिए F = 1000 N।"
+  },
+  "pa": {
+   "stem": "ਹਾਈਡ੍ਰੌਲਿਕ ਲਿਫ਼ਟ ਦੇ ਪਿਸਟਨਾਂ ਦੇ ਖੇਤਰਫਲ 10 cm² ਅਤੇ 200 cm² ਹਨ। ਛੋਟੇ ਪਿਸਟਨ ਉੱਤੇ 50 N ਦਾ ਬਲ ਕਿੰਨਾ ਭਾਰ ਚੁੱਕੇਗਾ?",
+   "options": [
+    "500 N",
+    "2.5 N",
+    "250 N",
+    "1000 N"
+   ],
+   "explanation": "ਦਬਾਅ ਇੱਕੋ ਹੈ: 50 ÷ 10 = F ÷ 200, ਇਸ ਲਈ F = 1000 N।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A15-A23": {
+  "en": {
+   "stem": "A ship sails from a river into the sea. It will",
+   "options": [
+    "sink a little",
+    "stay at the same level",
+    "rise a little",
+    "sink fully"
+   ],
+   "explanation": "Sea water is denser, so less of it has to be displaced to balance the ship's weight."
+  },
+  "hi": {
+   "stem": "जहाज नदी से समुद्र में जाता है। उसके स्तर में क्या बदलाव आएगा?",
+   "options": [
+    "थोड़ा नीचे धँसेगा",
+    "उसी स्तर पर रहेगा",
+    "थोड़ा ऊपर उठेगा",
+    "पूरा डूब जाएगा"
+   ],
+   "explanation": "समुद्री पानी का घनत्व अधिक है, इसलिए जहाज के भार के लिए कम पानी हटाना पड़ता है।"
+  },
+  "pa": {
+   "stem": "ਜਹਾਜ਼ ਦਰਿਆ ਤੋਂ ਸਮੁੰਦਰ ਵਿੱਚ ਜਾਂਦਾ ਹੈ। ਉਸ ਦੇ ਪੱਧਰ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਆਵੇਗਾ?",
+   "options": [
+    "ਥੋੜ੍ਹਾ ਹੇਠਾਂ ਜਾਵੇਗਾ",
+    "ਉਸੇ ਪੱਧਰ ਉੱਤੇ ਰਹੇਗਾ",
+    "ਥੋੜ੍ਹਾ ਉੱਪਰ ਉੱਠੇਗਾ",
+    "ਪੂਰਾ ਡੁੱਬ ਜਾਵੇਗਾ"
+   ],
+   "explanation": "ਸਮੁੰਦਰੀ ਪਾਣੀ ਦੀ ਘਣਤਾ ਵੱਧ ਹੈ, ਇਸ ਲਈ ਜਹਾਜ਼ ਦੇ ਭਾਰ ਲਈ ਘੱਟ ਪਾਣੀ ਹਟਾਉਣਾ ਪੈਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A16-A23": {
+  "en": {
+   "stem": "A body weighs 50 N in air and 40 N in water. The upthrust on it is",
+   "options": [
+    "90 N",
+    "40 N",
+    "10 N",
+    "50 N"
+   ],
+   "explanation": "Upthrust = loss of weight in water = 50 − 40 = 10 N."
+  },
+  "hi": {
+   "stem": "एक पिंड का भार वायु में 50 N और पानी में 40 N है। उस पर उत्प्लावन बल कितना है?",
+   "options": [
+    "90 N",
+    "40 N",
+    "10 N",
+    "50 N"
+   ],
+   "explanation": "उत्प्लावन बल = पानी में भार की कमी = 50 − 40 = 10 N।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਪਿੰਡ ਦਾ ਭਾਰ ਹਵਾ ਵਿੱਚ 50 N ਅਤੇ ਪਾਣੀ ਵਿੱਚ 40 N ਹੈ। ਉਸ ਉੱਤੇ ਉਛਾਲ ਬਲ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "90 N",
+    "40 N",
+    "10 N",
+    "50 N"
+   ],
+   "explanation": "ਉਛਾਲ ਬਲ = ਪਾਣੀ ਵਿੱਚ ਭਾਰ ਦੀ ਕਮੀ = 50 − 40 = 10 N।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A17-A20": {
+  "en": {
+   "stem": "An ice cube floats in a full glass of water. When it melts, the water level",
+   "options": [
+    "rises and overflows",
+    "falls",
+    "stays the same",
+    "rises and then falls"
+   ],
+   "explanation": "The melted ice fills exactly the volume of water it had displaced."
+  },
+  "hi": {
+   "stem": "पानी से भरे गिलास में बर्फ तैर रही है। उसके पिघलने पर पानी का स्तर कैसे बदलता है?",
+   "options": [
+    "बढ़कर छलकता है",
+    "घटता है",
+    "वही रहता है",
+    "बढ़कर फिर घटता है"
+   ],
+   "explanation": "पिघली बर्फ ठीक उतना ही आयतन लेती है जितना पानी उसने हटाया था।"
+  },
+  "pa": {
+   "stem": "ਪਾਣੀ ਨਾਲ ਭਰੇ ਗਲਾਸ ਵਿੱਚ ਬਰਫ਼ ਤੈਰ ਰਹੀ ਹੈ। ਉਸ ਦੇ ਪਿਘਲਣ ਉੱਤੇ ਪਾਣੀ ਦਾ ਪੱਧਰ ਕਿਵੇਂ ਬਦਲਦਾ ਹੈ?",
+   "options": [
+    "ਵਧ ਕੇ ਡੁੱਲ੍ਹਦਾ ਹੈ",
+    "ਘਟਦਾ ਹੈ",
+    "ਓਨਾ ਹੀ ਰਹਿੰਦਾ ਹੈ",
+    "ਵਧ ਕੇ ਫਿਰ ਘਟਦਾ ਹੈ"
+   ],
+   "explanation": "ਪਿਘਲੀ ਬਰਫ਼ ਠੀਕ ਓਨਾ ਹੀ ਆਇਤਨ ਲੈਂਦੀ ਹੈ ਜਿੰਨਾ ਪਾਣੀ ਉਸ ਨੇ ਹਟਾਇਆ ਸੀ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A17-A23": {
+  "en": {
+   "stem": "Ice floats on water with what part of its volume submerged?",
+   "options": [
+    "About half",
+    "About 9/10",
+    "About 1/10",
+    "The whole of it"
+   ],
+   "explanation": "The density of ice is about 0.9 times that of water, so 9/10 stays below the surface."
+  },
+  "hi": {
+   "stem": "बर्फ पानी पर तैरते समय अपने आयतन का कितना भाग डूबा रखती है?",
+   "options": [
+    "लगभग आधा भाग",
+    "लगभग 9/10 भाग",
+    "लगभग 1/10 भाग",
+    "पूरा भाग"
+   ],
+   "explanation": "बर्फ का घनत्व पानी का लगभग 0.9 गुना है, इसलिए 9/10 भाग सतह के नीचे रहता है।"
+  },
+  "pa": {
+   "stem": "ਬਰਫ਼ ਪਾਣੀ ਉੱਤੇ ਤੈਰਦੇ ਸਮੇਂ ਆਪਣੇ ਆਇਤਨ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਡੁੱਬਿਆ ਰੱਖਦੀ ਹੈ?",
+   "options": [
+    "ਲਗਭਗ ਅੱਧਾ ਹਿੱਸਾ",
+    "ਲਗਭਗ 9/10 ਹਿੱਸਾ",
+    "ਲਗਭਗ 1/10 ਹਿੱਸਾ",
+    "ਪੂਰਾ ਹਿੱਸਾ"
+   ],
+   "explanation": "ਬਰਫ਼ ਦੀ ਘਣਤਾ ਪਾਣੀ ਦੀ ਲਗਭਗ 0.9 ਗੁਣਾ ਹੈ, ਇਸ ਲਈ 9/10 ਹਿੱਸਾ ਸਤ੍ਹਾ ਤੋਂ ਹੇਠਾਂ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A18-A23": {
+  "en": {
+   "stem": "Adding soap or detergent to water makes its surface tension",
+   "options": [
+    "increase",
+    "stay the same",
+    "become infinite",
+    "decrease"
+   ],
+   "explanation": "Lower surface tension lets water spread into cloth and lift out dirt."
+  },
+  "hi": {
+   "stem": "पानी में साबुन या डिटर्जेंट मिलाने पर पृष्ठ तनाव पर क्या प्रभाव पड़ता है?",
+   "options": [
+    "बढ़ जाता है",
+    "वही रहता है",
+    "अनंत हो जाता है",
+    "घट जाता है"
+   ],
+   "explanation": "कम पृष्ठ तनाव से पानी कपड़े में फैलता है और मैल निकालता है।"
+  },
+  "pa": {
+   "stem": "ਪਾਣੀ ਵਿੱਚ ਸਾਬਣ ਜਾਂ ਡਿਟਰਜੈਂਟ ਪਾਉਣ ਉੱਤੇ ਸਤ੍ਹਾ ਤਣਾਅ ਉੱਤੇ ਕੀ ਅਸਰ ਪੈਂਦਾ ਹੈ?",
+   "options": [
+    "ਵਧ ਜਾਂਦਾ ਹੈ",
+    "ਓਨਾ ਹੀ ਰਹਿੰਦਾ ਹੈ",
+    "ਅਨੰਤ ਹੋ ਜਾਂਦਾ ਹੈ",
+    "ਘਟ ਜਾਂਦਾ ਹੈ"
+   ],
+   "explanation": "ਘੱਟ ਸਤ੍ਹਾ ਤਣਾਅ ਨਾਲ ਪਾਣੀ ਕੱਪੜੇ ਵਿੱਚ ਫੈਲਦਾ ਹੈ ਅਤੇ ਮੈਲ ਕੱਢਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A19-A23": {
+  "en": {
+   "stem": "Oil rises in the wick of a lamp due to",
+   "options": [
+    "capillarity",
+    "viscosity",
+    "buoyancy",
+    "gravity"
+   ],
+   "explanation": "The fine gaps between the threads act like narrow tubes."
+  },
+  "hi": {
+   "stem": "दीपक की बत्ती में तेल किस कारण चढ़ता है?",
+   "options": [
+    "केशिकत्व",
+    "श्यानता",
+    "उत्प्लावन",
+    "गुरुत्व"
+   ],
+   "explanation": "धागों के बीच के महीन अंतराल पतली नलियों की तरह कार्य करते हैं।"
+  },
+  "pa": {
+   "stem": "ਦੀਵੇ ਦੀ ਬੱਤੀ ਵਿੱਚ ਤੇਲ ਕਿਸ ਕਾਰਨ ਚੜ੍ਹਦਾ ਹੈ?",
+   "options": [
+    "ਕੇਸ਼ਿਕਾ ਕਿਰਿਆ",
+    "ਲੇਸ",
+    "ਉਛਾਲ",
+    "ਗੁਰੂਤਾ"
+   ],
+   "explanation": "ਧਾਗਿਆਂ ਵਿਚਲੀਆਂ ਬਰੀਕ ਵਿੱਥਾਂ ਪਤਲੀਆਂ ਨਲੀਆਂ ਵਾਂਗ ਕੰਮ ਕਰਦੀਆਂ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-004-PAIR-A21-A24": {
+  "en": {
+   "stem": "During a storm, tin roofs are sometimes blown off because",
+   "options": [
+    "pressure above the roof falls",
+    "pressure above the roof rises",
+    "the roof becomes lighter",
+    "gravity decreases"
+   ],
+   "explanation": "Fast wind above the roof lowers the pressure there, as Bernoulli's principle states, and the air inside pushes the roof up."
+  },
+  "hi": {
+   "stem": "आँधी में टिन की छतें कभी-कभी क्यों उड़ जाती हैं?",
+   "options": [
+    "छत के ऊपर दाब घट जाता है",
+    "छत के ऊपर दाब बढ़ जाता है",
+    "छत हल्की हो जाती है",
+    "गुरुत्व घट जाता है"
+   ],
+   "explanation": "बर्नूली के सिद्धांत के अनुसार छत के ऊपर तेज हवा से दाब घटता है और अंदर की वायु छत को ऊपर धकेलती है।"
+  },
+  "pa": {
+   "stem": "ਹਨੇਰੀ ਵਿੱਚ ਟੀਨ ਦੀਆਂ ਛੱਤਾਂ ਕਦੇ-ਕਦੇ ਕਿਉਂ ਉੱਡ ਜਾਂਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਛੱਤ ਉੱਪਰ ਦਬਾਅ ਘਟ ਜਾਂਦਾ ਹੈ",
+    "ਛੱਤ ਉੱਪਰ ਦਬਾਅ ਵਧ ਜਾਂਦਾ ਹੈ",
+    "ਛੱਤ ਹਲਕੀ ਹੋ ਜਾਂਦੀ ਹੈ",
+    "ਗੁਰੂਤਾ ਘਟ ਜਾਂਦੀ ਹੈ"
+   ],
+   "explanation": "ਬਰਨੂਲੀ ਦੇ ਸਿਧਾਂਤ ਅਨੁਸਾਰ ਛੱਤ ਉੱਪਰ ਤੇਜ਼ ਹਵਾ ਨਾਲ ਦਬਾਅ ਘਟਦਾ ਹੈ ਅਤੇ ਅੰਦਰਲੀ ਹਵਾ ਛੱਤ ਨੂੰ ਉੱਪਰ ਧੱਕਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A01-A21": {
+  "en": {
+   "stem": "Heat always flows on its own from a body at",
+   "options": [
+    "lower to higher temperature",
+    "larger to smaller mass",
+    "higher to lower density",
+    "higher to lower temperature"
+   ],
+   "explanation": "The flow stops when both bodies reach the same temperature."
+  },
+  "hi": {
+   "stem": "ऊष्मा स्वतः किस दिशा में बहती है?",
+   "options": [
+    "कम से अधिक ताप की ओर",
+    "अधिक से कम द्रव्यमान की ओर",
+    "अधिक से कम घनत्व की ओर",
+    "अधिक से कम ताप की ओर"
+   ],
+   "explanation": "दोनों पिंडों का ताप समान होने पर प्रवाह रुक जाता है।"
+  },
+  "pa": {
+   "stem": "ਤਾਪ ਆਪਣੇ ਆਪ ਕਿਸ ਦਿਸ਼ਾ ਵਿੱਚ ਵਹਿੰਦਾ ਹੈ?",
+   "options": [
+    "ਘੱਟ ਤੋਂ ਵੱਧ ਤਾਪਮਾਨ ਵੱਲ",
+    "ਵੱਧ ਤੋਂ ਘੱਟ ਪੁੰਜ ਵੱਲ",
+    "ਵੱਧ ਤੋਂ ਘੱਟ ਘਣਤਾ ਵੱਲ",
+    "ਵੱਧ ਤੋਂ ਘੱਟ ਤਾਪਮਾਨ ਵੱਲ"
+   ],
+   "explanation": "ਦੋਵਾਂ ਪਿੰਡਾਂ ਦਾ ਤਾਪਮਾਨ ਬਰਾਬਰ ਹੋਣ ਉੱਤੇ ਵਹਾਅ ਰੁਕ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A01-A22": {
+  "en": {
+   "stem": "What is the SI unit of heat?",
+   "options": [
+    "joule",
+    "calorie",
+    "kelvin",
+    "watt"
+   ],
+   "explanation": "Heat is a form of energy, so its SI unit is the joule. 1 calorie = 4.18 J."
+  },
+  "hi": {
+   "stem": "ऊष्मा की SI इकाई क्या है?",
+   "options": [
+    "जूल",
+    "कैलोरी",
+    "केल्विन",
+    "वाट"
+   ],
+   "explanation": "ऊष्मा ऊर्जा का रूप है, इसलिए इसकी SI इकाई जूल है। 1 कैलोरी = 4.18 J।"
+  },
+  "pa": {
+   "stem": "ਤਾਪ ਦੀ SI ਇਕਾਈ ਕੀ ਹੈ?",
+   "options": [
+    "ਜੂਲ",
+    "ਕੈਲੋਰੀ",
+    "ਕੈਲਵਿਨ",
+    "ਵਾਟ"
+   ],
+   "explanation": "ਤਾਪ ਊਰਜਾ ਦਾ ਰੂਪ ਹੈ, ਇਸ ਲਈ ਇਸ ਦੀ SI ਇਕਾਈ ਜੂਲ ਹੈ। 1 ਕੈਲੋਰੀ = 4.18 J।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A02-A21": {
+  "en": {
+   "stem": "The first law of thermodynamics is a statement of conservation of",
+   "options": [
+    "mass",
+    "energy",
+    "momentum",
+    "charge"
+   ],
+   "explanation": "Heat supplied = rise in internal energy + work done by the system."
+  },
+  "hi": {
+   "stem": "ऊष्मागतिकी का पहला नियम किसके संरक्षण का कथन है?",
+   "options": [
+    "द्रव्यमान",
+    "ऊर्जा",
+    "संवेग",
+    "आवेश"
+   ],
+   "explanation": "दी गई ऊष्मा = आंतरिक ऊर्जा में वृद्धि + निकाय द्वारा किया गया कार्य।"
+  },
+  "pa": {
+   "stem": "ਤਾਪ ਗਤੀ ਵਿਗਿਆਨ ਦਾ ਪਹਿਲਾ ਨਿਯਮ ਕਿਸ ਦੀ ਸੰਭਾਲ ਬਾਰੇ ਹੈ?",
+   "options": [
+    "ਪੁੰਜ",
+    "ਊਰਜਾ",
+    "ਸੰਵੇਗ",
+    "ਚਾਰਜ"
+   ],
+   "explanation": "ਦਿੱਤਾ ਤਾਪ = ਅੰਦਰੂਨੀ ਊਰਜਾ ਵਿੱਚ ਵਾਧਾ + ਪ੍ਰਣਾਲੀ ਵੱਲੋਂ ਕੀਤਾ ਕੰਮ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A02-A22": {
+  "en": {
+   "stem": "Which law of thermodynamics is the basis of the thermometer?",
+   "options": [
+    "First law",
+    "Second law",
+    "Zeroth law",
+    "Third law"
+   ],
+   "explanation": "It says two bodies in thermal equilibrium with a third are in equilibrium with each other."
+  },
+  "hi": {
+   "stem": "तापमापी ऊष्मागतिकी के किस नियम पर आधारित है?",
+   "options": [
+    "पहला नियम",
+    "दूसरा नियम",
+    "शून्यवाँ नियम",
+    "तीसरा नियम"
+   ],
+   "explanation": "इसके अनुसार तीसरे पिंड के साथ तापीय साम्य वाले दो पिंड आपस में भी साम्य में होते हैं।"
+  },
+  "pa": {
+   "stem": "ਥਰਮਾਮੀਟਰ ਤਾਪ ਗਤੀ ਵਿਗਿਆਨ ਦੇ ਕਿਸ ਨਿਯਮ ਉੱਤੇ ਅਧਾਰਿਤ ਹੈ?",
+   "options": [
+    "ਪਹਿਲਾ ਨਿਯਮ",
+    "ਦੂਜਾ ਨਿਯਮ",
+    "ਸਿਫ਼ਰਵਾਂ ਨਿਯਮ",
+    "ਤੀਜਾ ਨਿਯਮ"
+   ],
+   "explanation": "ਇਸ ਅਨੁਸਾਰ ਤੀਜੇ ਪਿੰਡ ਨਾਲ ਤਾਪੀ ਸੰਤੁਲਨ ਵਾਲੇ ਦੋ ਪਿੰਡ ਆਪਸ ਵਿੱਚ ਵੀ ਸੰਤੁਲਨ ਵਿੱਚ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A03-A20": {
+  "en": {
+   "stem": "Absolute zero temperature is",
+   "options": [
+    "0 °C",
+    "−273.15 °C",
+    "−100 °C",
+    "−373.15 °C"
+   ],
+   "explanation": "It is 0 K, the lowest possible temperature."
+  },
+  "hi": {
+   "stem": "परम शून्य ताप कितना होता है?",
+   "options": [
+    "0 °C",
+    "−273.15 °C",
+    "−100 °C",
+    "−373.15 °C"
+   ],
+   "explanation": "यह 0 K है, जो न्यूनतम संभव ताप है।"
+  },
+  "pa": {
+   "stem": "ਪਰਮ ਸਿਫ਼ਰ ਤਾਪਮਾਨ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "0 °C",
+    "−273.15 °C",
+    "−100 °C",
+    "−373.15 °C"
+   ],
+   "explanation": "ਇਹ 0 K ਹੈ, ਜੋ ਸਭ ਤੋਂ ਘੱਟ ਸੰਭਵ ਤਾਪਮਾਨ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A03-A21": {
+  "en": {
+   "stem": "Convert 50 °C into Fahrenheit.",
+   "options": [
+    "90 °F",
+    "82 °F",
+    "122 °F",
+    "112 °F"
+   ],
+   "explanation": "F = 9C/5 + 32 = 90 + 32 = 122 °F."
+  },
+  "hi": {
+   "stem": "50 °C को फारेनहाइट में बदलिए।",
+   "options": [
+    "90 °F",
+    "82 °F",
+    "122 °F",
+    "112 °F"
+   ],
+   "explanation": "F = 9C/5 + 32 = 90 + 32 = 122 °F।"
+  },
+  "pa": {
+   "stem": "50 °C ਨੂੰ ਫਾਰਨਹੀਟ ਵਿੱਚ ਬਦਲੋ।",
+   "options": [
+    "90 °F",
+    "82 °F",
+    "122 °F",
+    "112 °F"
+   ],
+   "explanation": "F = 9C/5 + 32 = 90 + 32 = 122 °F।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A03-A22": {
+  "en": {
+   "stem": "At what temperature do the Celsius and Fahrenheit scales show the same reading?",
+   "options": [
+    "0°",
+    "32°",
+    "100°",
+    "−40°"
+   ],
+   "explanation": "Putting F = C in F = 9C/5 + 32 gives C = −40."
+  },
+  "hi": {
+   "stem": "किस ताप पर सेल्सियस और फारेनहाइट पैमाने समान पाठ्यांक दिखाते हैं?",
+   "options": [
+    "0°",
+    "32°",
+    "100°",
+    "−40°"
+   ],
+   "explanation": "F = 9C/5 + 32 में F = C रखने पर C = −40 मिलता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਤਾਪਮਾਨ ਉੱਤੇ ਸੈਲਸੀਅਸ ਅਤੇ ਫਾਰਨਹੀਟ ਪੈਮਾਨੇ ਇੱਕੋ ਰੀਡਿੰਗ ਵਿਖਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "0°",
+    "32°",
+    "100°",
+    "−40°"
+   ],
+   "explanation": "F = 9C/5 + 32 ਵਿੱਚ F = C ਰੱਖਣ ਉੱਤੇ C = −40 ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A04-A21": {
+  "en": {
+   "stem": "Which liquid is preferred in thermometers used in very cold regions?",
+   "options": [
+    "Mercury",
+    "Water",
+    "Alcohol",
+    "Glycerine"
+   ],
+   "explanation": "Alcohol freezes at about −115 °C, while mercury freezes at −39 °C."
+  },
+  "hi": {
+   "stem": "अत्यधिक ठंडे क्षेत्रों के तापमापी में कौन-सा द्रव उपयुक्त है?",
+   "options": [
+    "पारा",
+    "पानी",
+    "एल्कोहल",
+    "ग्लिसरीन"
+   ],
+   "explanation": "एल्कोहल लगभग −115 °C पर जमता है, जबकि पारा −39 °C पर जम जाता है।"
+  },
+  "pa": {
+   "stem": "ਬਹੁਤ ਠੰਢੇ ਇਲਾਕਿਆਂ ਦੇ ਥਰਮਾਮੀਟਰ ਵਿੱਚ ਕਿਹੜਾ ਤਰਲ ਢੁੱਕਵਾਂ ਹੈ?",
+   "options": [
+    "ਪਾਰਾ",
+    "ਪਾਣੀ",
+    "ਅਲਕੋਹਲ",
+    "ਗਲਿਸਰੀਨ"
+   ],
+   "explanation": "ਅਲਕੋਹਲ ਲਗਭਗ −115 °C ਉੱਤੇ ਜੰਮਦੀ ਹੈ, ਜਦਕਿ ਪਾਰਾ −39 °C ਉੱਤੇ ਜੰਮ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A04-A22": {
+  "en": {
+   "stem": "Normal human body temperature is about",
+   "options": [
+    "96.8 °F",
+    "100.4 °F",
+    "94 °F",
+    "98.6 °F"
+   ],
+   "explanation": "It is equal to 37 °C or 310 K."
+  },
+  "hi": {
+   "stem": "मानव शरीर का सामान्य ताप लगभग कितना होता है?",
+   "options": [
+    "96.8 °F",
+    "100.4 °F",
+    "94 °F",
+    "98.6 °F"
+   ],
+   "explanation": "यह 37 °C या 310 K के बराबर है।"
+  },
+  "pa": {
+   "stem": "ਮਨੁੱਖੀ ਸਰੀਰ ਦਾ ਆਮ ਤਾਪਮਾਨ ਲਗਭਗ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "96.8 °F",
+    "100.4 °F",
+    "94 °F",
+    "98.6 °F"
+   ],
+   "explanation": "ਇਹ 37 °C ਜਾਂ 310 K ਦੇ ਬਰਾਬਰ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A05-A21": {
+  "en": {
+   "stem": "A thick glass tumbler cracks when boiling water is poured in because",
+   "options": [
+    "glass melts at 100 °C",
+    "its two surfaces expand unequally",
+    "glass is a good conductor",
+    "water expands on boiling"
+   ],
+   "explanation": "Glass is a poor conductor, so the inner surface expands before the outer one warms up."
+  },
+  "hi": {
+   "stem": "मोटे काँच के गिलास में उबलता पानी डालने पर वह क्यों चटक जाता है?",
+   "options": [
+    "काँच 100 °C पर पिघलता है",
+    "भीतरी और बाहरी सतह असमान रूप से फैलती हैं",
+    "काँच सुचालक है",
+    "उबलने पर पानी फैलता है"
+   ],
+   "explanation": "काँच कुचालक है, इसलिए बाहरी सतह के गर्म होने से पहले भीतरी सतह फैल जाती है।"
+  },
+  "pa": {
+   "stem": "ਮੋਟੇ ਕੱਚ ਦੇ ਗਲਾਸ ਵਿੱਚ ਉਬਲਦਾ ਪਾਣੀ ਪਾਉਣ ਉੱਤੇ ਉਹ ਕਿਉਂ ਤਿੜਕ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਕੱਚ 100 °C ਉੱਤੇ ਪਿਘਲਦਾ ਹੈ",
+    "ਅੰਦਰਲੀ ਅਤੇ ਬਾਹਰਲੀ ਸਤ੍ਹਾ ਇੱਕੋ ਜਿਹੀ ਨਹੀਂ ਫੈਲਦੀ",
+    "ਕੱਚ ਸੁਚਾਲਕ ਹੈ",
+    "ਉਬਲਣ ਉੱਤੇ ਪਾਣੀ ਫੈਲਦਾ ਹੈ"
+   ],
+   "explanation": "ਕੱਚ ਕੁਚਾਲਕ ਹੈ, ਇਸ ਲਈ ਬਾਹਰਲੀ ਸਤ੍ਹਾ ਦੇ ਗਰਮ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਅੰਦਰਲੀ ਸਤ੍ਹਾ ਫੈਲ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A05-A22": {
+  "en": {
+   "stem": "Why are small gaps left between railway tracks?",
+   "options": [
+    "To save steel",
+    "To drain rain water",
+    "To allow for expansion",
+    "To reduce noise"
+   ],
+   "explanation": "Rails get longer when heated. Without gaps they would bend."
+  },
+  "hi": {
+   "stem": "रेल की पटरियों के बीच थोड़ी जगह क्यों छोड़ी जाती है?",
+   "options": [
+    "इस्पात बचाने के लिए",
+    "वर्षा का पानी निकालने के लिए",
+    "गर्मी में प्रसार के लिए",
+    "शोर कम करने के लिए"
+   ],
+   "explanation": "गर्म होने पर पटरियाँ लंबी होती हैं। जगह न होने पर वे मुड़ जाएँगी।"
+  },
+  "pa": {
+   "stem": "ਰੇਲ ਪਟੜੀਆਂ ਵਿਚਕਾਰ ਥੋੜ੍ਹੀ ਥਾਂ ਕਿਉਂ ਛੱਡੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਸਟੀਲ ਬਚਾਉਣ ਲਈ",
+    "ਮੀਂਹ ਦਾ ਪਾਣੀ ਕੱਢਣ ਲਈ",
+    "ਗਰਮੀ ਵਿੱਚ ਫੈਲਣ ਲਈ",
+    "ਸ਼ੋਰ ਘਟਾਉਣ ਲਈ"
+   ],
+   "explanation": "ਗਰਮ ਹੋਣ ਉੱਤੇ ਪਟੜੀਆਂ ਲੰਮੀਆਂ ਹੁੰਦੀਆਂ ਹਨ। ਥਾਂ ਨਾ ਹੋਵੇ ਤਾਂ ਉਹ ਮੁੜ ਜਾਣਗੀਆਂ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A07-A21": {
+  "en": {
+   "stem": "Fish can survive in a frozen lake because",
+   "options": [
+    "water at the bottom stays at about 4 °C",
+    "ice is a good conductor",
+    "ice sinks to the bottom",
+    "the bottom water is at 0 °C"
+   ],
+   "explanation": "Water is densest at 4 °C and sinks, while the ice layer on top slows heat loss."
+  },
+  "hi": {
+   "stem": "जमी हुई झील में मछलियाँ जीवित क्यों रहती हैं?",
+   "options": [
+    "तल का पानी लगभग 4 °C पर रहता है",
+    "बर्फ सुचालक है",
+    "बर्फ तल में डूब जाती है",
+    "तल का पानी 0 °C पर रहता है"
+   ],
+   "explanation": "पानी 4 °C पर सबसे घना होकर नीचे जाता है और ऊपर की बर्फ ऊष्मा की हानि धीमी करती है।"
+  },
+  "pa": {
+   "stem": "ਜੰਮੀ ਹੋਈ ਝੀਲ ਵਿੱਚ ਮੱਛੀਆਂ ਜਿਉਂਦੀਆਂ ਕਿਉਂ ਰਹਿੰਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਥੱਲੇ ਦਾ ਪਾਣੀ ਲਗਭਗ 4 °C ਉੱਤੇ ਰਹਿੰਦਾ ਹੈ",
+    "ਬਰਫ਼ ਸੁਚਾਲਕ ਹੈ",
+    "ਬਰਫ਼ ਥੱਲੇ ਡੁੱਬ ਜਾਂਦੀ ਹੈ",
+    "ਥੱਲੇ ਦਾ ਪਾਣੀ 0 °C ਉੱਤੇ ਰਹਿੰਦਾ ਹੈ"
+   ],
+   "explanation": "ਪਾਣੀ 4 °C ਉੱਤੇ ਸਭ ਤੋਂ ਸੰਘਣਾ ਹੋ ਕੇ ਹੇਠਾਂ ਜਾਂਦਾ ਹੈ ਅਤੇ ਉੱਪਰਲੀ ਬਰਫ਼ ਤਾਪ ਦਾ ਨੁਕਸਾਨ ਹੌਲੀ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A07-A22": {
+  "en": {
+   "stem": "When water is cooled from 4 °C to 0 °C, its volume",
+   "options": [
+    "decreases",
+    "increases",
+    "stays the same",
+    "first falls and then rises"
+   ],
+   "explanation": "Water expands on cooling below 4 °C. This is its anomalous expansion."
+  },
+  "hi": {
+   "stem": "पानी को 4 °C से 0 °C तक ठंडा करने पर उसका आयतन कैसे बदलता है?",
+   "options": [
+    "घटता है",
+    "बढ़ता है",
+    "वही रहता है",
+    "पहले घटता और फिर बढ़ता है"
+   ],
+   "explanation": "4 °C से नीचे ठंडा होने पर पानी फैलता है। यही उसका असंगत प्रसार है।"
+  },
+  "pa": {
+   "stem": "ਪਾਣੀ ਨੂੰ 4 °C ਤੋਂ 0 °C ਤੱਕ ਠੰਢਾ ਕਰਨ ਉੱਤੇ ਉਸ ਦਾ ਆਇਤਨ ਕਿਵੇਂ ਬਦਲਦਾ ਹੈ?",
+   "options": [
+    "ਘਟਦਾ ਹੈ",
+    "ਵਧਦਾ ਹੈ",
+    "ਓਨਾ ਹੀ ਰਹਿੰਦਾ ਹੈ",
+    "ਪਹਿਲਾਂ ਘਟਦਾ ਅਤੇ ਫਿਰ ਵਧਦਾ ਹੈ"
+   ],
+   "explanation": "4 °C ਤੋਂ ਹੇਠਾਂ ਠੰਢਾ ਹੋਣ ਉੱਤੇ ਪਾਣੀ ਫੈਲਦਾ ਹੈ। ਇਹੀ ਉਸ ਦਾ ਅਸਧਾਰਨ ਫੈਲਾਅ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A08-A22": {
+  "en": {
+   "stem": "On a cold day a metal handle feels colder than a wooden one because metal",
+   "options": [
+    "is at a lower temperature",
+    "takes heat from the hand faster",
+    "has no heat",
+    "reflects cold"
+   ],
+   "explanation": "Both are at the same temperature, but metal is the better conductor."
+  },
+  "hi": {
+   "stem": "ठंडे दिन में धातु का हत्था लकड़ी के हत्थे से अधिक ठंडा क्यों लगता है?",
+   "options": [
+    "धातु का ताप कम होता है",
+    "धातु हाथ की ऊष्मा तेजी से ले जाती है",
+    "धातु में ऊष्मा नहीं होती",
+    "धातु ठंड को परावर्तित करती है"
+   ],
+   "explanation": "दोनों का ताप समान है, पर धातु बेहतर चालक है।"
+  },
+  "pa": {
+   "stem": "ਠੰਢੇ ਦਿਨ ਧਾਤ ਦਾ ਹੱਥਾ ਲੱਕੜ ਦੇ ਹੱਥੇ ਤੋਂ ਵੱਧ ਠੰਢਾ ਕਿਉਂ ਲੱਗਦਾ ਹੈ?",
+   "options": [
+    "ਧਾਤ ਦਾ ਤਾਪਮਾਨ ਘੱਟ ਹੁੰਦਾ ਹੈ",
+    "ਧਾਤ ਹੱਥ ਦਾ ਤਾਪ ਤੇਜ਼ੀ ਨਾਲ ਲੈ ਜਾਂਦੀ ਹੈ",
+    "ਧਾਤ ਵਿੱਚ ਤਾਪ ਨਹੀਂ ਹੁੰਦਾ",
+    "ਧਾਤ ਠੰਢ ਨੂੰ ਪਰਾਵਰਤਿਤ ਕਰਦੀ ਹੈ"
+   ],
+   "explanation": "ਦੋਵਾਂ ਦਾ ਤਾਪਮਾਨ ਇੱਕੋ ਹੈ, ਪਰ ਧਾਤ ਵਧੀਆ ਚਾਲਕ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A09-A21": {
+  "en": {
+   "stem": "Two thin blankets are warmer than one thick blanket because",
+   "options": [
+    "they have a greater total mass",
+    "they produce heat",
+    "they absorb cold",
+    "they trap air, a poor conductor"
+   ],
+   "explanation": "The layer of trapped air slows the loss of body heat."
+  },
+  "hi": {
+   "stem": "एक मोटे कंबल की तुलना में दो पतले कंबल अधिक गर्म क्यों होते हैं?",
+   "options": [
+    "उनका द्रव्यमान अधिक होता है",
+    "वे ऊष्मा उत्पन्न करते हैं",
+    "वे ठंड सोखते हैं",
+    "उनके बीच फँसी वायु कुचालक होती है"
+   ],
+   "explanation": "फँसी हुई वायु की परत शरीर की ऊष्मा की हानि धीमी करती है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਮੋਟੇ ਕੰਬਲ ਨਾਲੋਂ ਦੋ ਪਤਲੇ ਕੰਬਲ ਵੱਧ ਨਿੱਘੇ ਕਿਉਂ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "ਉਨ੍ਹਾਂ ਦਾ ਪੁੰਜ ਵੱਧ ਹੁੰਦਾ ਹੈ",
+    "ਉਹ ਤਾਪ ਪੈਦਾ ਕਰਦੇ ਹਨ",
+    "ਉਹ ਠੰਢ ਸੋਖਦੇ ਹਨ",
+    "ਉਨ੍ਹਾਂ ਵਿਚਕਾਰ ਫਸੀ ਹਵਾ ਕੁਚਾਲਕ ਹੁੰਦੀ ਹੈ"
+   ],
+   "explanation": "ਫਸੀ ਹਵਾ ਦੀ ਪਰਤ ਸਰੀਰ ਦੇ ਤਾਪ ਦਾ ਨੁਕਸਾਨ ਹੌਲੀ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A09-A22": {
+  "en": {
+   "stem": "Which metal is the best conductor of heat?",
+   "options": [
+    "Silver",
+    "Copper",
+    "Aluminium",
+    "Iron"
+   ],
+   "explanation": "Silver is the best conductor of both heat and electricity, followed by copper."
+  },
+  "hi": {
+   "stem": "ऊष्मा की सबसे अच्छी चालक धातु कौन-सी है?",
+   "options": [
+    "चाँदी",
+    "ताँबा",
+    "एल्युमिनियम",
+    "लोहा"
+   ],
+   "explanation": "चाँदी ऊष्मा और विद्युत दोनों की सर्वोत्तम चालक है, उसके बाद ताँबा आता है।"
+  },
+  "pa": {
+   "stem": "ਤਾਪ ਦੀ ਸਭ ਤੋਂ ਵਧੀਆ ਚਾਲਕ ਧਾਤ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਚਾਂਦੀ",
+    "ਤਾਂਬਾ",
+    "ਐਲੂਮੀਨੀਅਮ",
+    "ਲੋਹਾ"
+   ],
+   "explanation": "ਚਾਂਦੀ ਤਾਪ ਅਤੇ ਬਿਜਲੀ ਦੋਵਾਂ ਦੀ ਸਭ ਤੋਂ ਵਧੀਆ ਚਾਲਕ ਹੈ, ਉਸ ਤੋਂ ਬਾਅਦ ਤਾਂਬਾ ਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A10-A22": {
+  "en": {
+   "stem": "Ventilators are placed near the ceiling of a room because",
+   "options": [
+    "cold air rises",
+    "warm air is heavier",
+    "warm air rises",
+    "light enters from the top"
+   ],
+   "explanation": "Warm, stale air is lighter and moves out at the top by convection."
+  },
+  "hi": {
+   "stem": "कमरे में रोशनदान छत के पास क्यों बनाए जाते हैं?",
+   "options": [
+    "ठंडी वायु ऊपर उठती है",
+    "गर्म वायु भारी होती है",
+    "गर्म वायु ऊपर उठती है",
+    "प्रकाश ऊपर से आता है"
+   ],
+   "explanation": "गर्म और दूषित वायु हल्की होकर संवहन से ऊपर से बाहर निकलती है।"
+  },
+  "pa": {
+   "stem": "ਕਮਰੇ ਵਿੱਚ ਰੌਸ਼ਨਦਾਨ ਛੱਤ ਦੇ ਨੇੜੇ ਕਿਉਂ ਬਣਾਏ ਜਾਂਦੇ ਹਨ?",
+   "options": [
+    "ਠੰਢੀ ਹਵਾ ਉੱਪਰ ਉੱਠਦੀ ਹੈ",
+    "ਗਰਮ ਹਵਾ ਭਾਰੀ ਹੁੰਦੀ ਹੈ",
+    "ਗਰਮ ਹਵਾ ਉੱਪਰ ਉੱਠਦੀ ਹੈ",
+    "ਰੌਸ਼ਨੀ ਉੱਪਰੋਂ ਆਉਂਦੀ ਹੈ"
+   ],
+   "explanation": "ਗਰਮ ਅਤੇ ਗੰਦੀ ਹਵਾ ਹਲਕੀ ਹੋ ਕੇ ਸੰਵਹਨ ਨਾਲ ਉੱਪਰੋਂ ਬਾਹਰ ਨਿਕਲਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A13-A22": {
+  "en": {
+   "stem": "In which mode does heat travel at the speed of light?",
+   "options": [
+    "Conduction",
+    "Convection",
+    "Radiation",
+    "Evaporation"
+   ],
+   "explanation": "Heat radiation is an electromagnetic wave and needs no medium."
+  },
+  "hi": {
+   "stem": "किस विधि में ऊष्मा प्रकाश की चाल से चलती है?",
+   "options": [
+    "चालन",
+    "संवहन",
+    "विकिरण",
+    "वाष्पीकरण"
+   ],
+   "explanation": "ऊष्मा विकिरण विद्युत चुंबकीय तरंग है और इसे माध्यम की आवश्यकता नहीं होती।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਢੰਗ ਨਾਲ ਤਾਪ ਪ੍ਰਕਾਸ਼ ਦੀ ਚਾਲ ਨਾਲ ਚੱਲਦਾ ਹੈ?",
+   "options": [
+    "ਚਾਲਨ",
+    "ਸੰਵਹਨ",
+    "ਵਿਕਿਰਨ",
+    "ਵਾਸ਼ਪੀਕਰਨ"
+   ],
+   "explanation": "ਤਾਪ ਵਿਕਿਰਨ ਬਿਜਲ-ਚੁੰਬਕੀ ਤਰੰਗ ਹੈ ਅਤੇ ਇਸ ਨੂੰ ਮਾਧਿਅਮ ਦੀ ਲੋੜ ਨਹੀਂ ਹੁੰਦੀ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A14-A22": {
+  "en": {
+   "stem": "White clothes are preferred in summer because they",
+   "options": [
+    "are poor absorbers of heat",
+    "are good absorbers of heat",
+    "are good conductors",
+    "increase sweating"
+   ],
+   "explanation": "White surfaces reflect most of the heat falling on them."
+  },
+  "hi": {
+   "stem": "गर्मियों में सफेद कपड़े क्यों पसंद किए जाते हैं?",
+   "options": [
+    "वे ऊष्मा के बुरे अवशोषक हैं",
+    "वे ऊष्मा के अच्छे अवशोषक हैं",
+    "वे सुचालक हैं",
+    "वे पसीना बढ़ाते हैं"
+   ],
+   "explanation": "सफेद सतह उस पर पड़ने वाली अधिकांश ऊष्मा परावर्तित कर देती है।"
+  },
+  "pa": {
+   "stem": "ਗਰਮੀਆਂ ਵਿੱਚ ਚਿੱਟੇ ਕੱਪੜੇ ਕਿਉਂ ਪਸੰਦ ਕੀਤੇ ਜਾਂਦੇ ਹਨ?",
+   "options": [
+    "ਉਹ ਤਾਪ ਘੱਟ ਸੋਖਦੇ ਹਨ",
+    "ਉਹ ਤਾਪ ਵੱਧ ਸੋਖਦੇ ਹਨ",
+    "ਉਹ ਸੁਚਾਲਕ ਹਨ",
+    "ਉਹ ਪਸੀਨਾ ਵਧਾਉਂਦੇ ਹਨ"
+   ],
+   "explanation": "ਚਿੱਟੀ ਸਤ੍ਹਾ ਉਸ ਉੱਤੇ ਪੈਂਦਾ ਬਹੁਤਾ ਤਾਪ ਪਰਾਵਰਤਿਤ ਕਰ ਦਿੰਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A15-A22": {
+  "en": {
+   "stem": "Water is used in car radiators mainly because of its",
+   "options": [
+    "low density",
+    "high specific heat",
+    "high boiling point only",
+    "low viscosity"
+   ],
+   "explanation": "Water takes up a large amount of heat with a small rise in temperature."
+  },
+  "hi": {
+   "stem": "कार के रेडिएटर में पानी का प्रयोग मुख्यतः क्यों होता है?",
+   "options": [
+    "इसका घनत्व कम है",
+    "इसकी विशिष्ट ऊष्मा अधिक है",
+    "केवल क्वथनांक अधिक है",
+    "इसकी श्यानता कम है"
+   ],
+   "explanation": "पानी ताप में थोड़ी वृद्धि के साथ बहुत अधिक ऊष्मा ले लेता है।"
+  },
+  "pa": {
+   "stem": "ਕਾਰ ਦੇ ਰੇਡੀਏਟਰ ਵਿੱਚ ਪਾਣੀ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਉਂ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਇਸ ਦੀ ਘਣਤਾ ਘੱਟ ਹੈ",
+    "ਇਸ ਦਾ ਵਿਸ਼ੇਸ਼ ਤਾਪ ਵੱਧ ਹੈ",
+    "ਸਿਰਫ਼ ਉਬਾਲ ਅੰਕ ਵੱਧ ਹੈ",
+    "ਇਸ ਦੀ ਲੇਸ ਘੱਟ ਹੈ"
+   ],
+   "explanation": "ਪਾਣੀ ਤਾਪਮਾਨ ਵਿੱਚ ਥੋੜ੍ਹੇ ਵਾਧੇ ਨਾਲ ਬਹੁਤ ਸਾਰਾ ਤਾਪ ਲੈ ਲੈਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A16-A24": {
+  "en": {
+   "stem": "How much heat raises 2 kg of water from 20 °C to 30 °C? (Specific heat = 4200 J/kg °C)",
+   "options": [
+    "42,000 J",
+    "8,400 J",
+    "1,68,000 J",
+    "84,000 J"
+   ],
+   "explanation": "Q = mcΔT = 2 × 4200 × 10 = 84,000 J."
+  },
+  "hi": {
+   "stem": "2 kg पानी को 20 °C से 30 °C तक गर्म करने में कितनी ऊष्मा चाहिए? (विशिष्ट ऊष्मा = 4200 J/kg °C)",
+   "options": [
+    "42,000 J",
+    "8,400 J",
+    "1,68,000 J",
+    "84,000 J"
+   ],
+   "explanation": "Q = mcΔT = 2 × 4200 × 10 = 84,000 J।"
+  },
+  "pa": {
+   "stem": "2 kg ਪਾਣੀ ਨੂੰ 20 °C ਤੋਂ 30 °C ਤੱਕ ਗਰਮ ਕਰਨ ਲਈ ਕਿੰਨਾ ਤਾਪ ਚਾਹੀਦਾ ਹੈ? (ਵਿਸ਼ੇਸ਼ ਤਾਪ = 4200 J/kg °C)",
+   "options": [
+    "42,000 J",
+    "8,400 J",
+    "1,68,000 J",
+    "84,000 J"
+   ],
+   "explanation": "Q = mcΔT = 2 × 4200 × 10 = 84,000 J।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A17-A21": {
+  "en": {
+   "stem": "In which change of state is latent heat given out?",
+   "options": [
+    "Melting",
+    "Evaporation",
+    "Sublimation",
+    "Condensation"
+   ],
+   "explanation": "Vapour gives out latent heat when it turns into liquid. The other three changes absorb heat."
+  },
+  "hi": {
+   "stem": "अवस्था के किस परिवर्तन में गुप्त ऊष्मा बाहर निकलती है?",
+   "options": [
+    "गलन",
+    "वाष्पीकरण",
+    "ऊर्ध्वपातन",
+    "संघनन"
+   ],
+   "explanation": "वाष्प द्रव में बदलते समय गुप्त ऊष्मा देती है। शेष तीनों परिवर्तन ऊष्मा लेते हैं।"
+  },
+  "pa": {
+   "stem": "ਅਵਸਥਾ ਦੇ ਕਿਸ ਬਦਲਾਅ ਵਿੱਚ ਗੁਪਤ ਤਾਪ ਬਾਹਰ ਨਿਕਲਦਾ ਹੈ?",
+   "options": [
+    "ਪਿਘਲਣਾ",
+    "ਵਾਸ਼ਪੀਕਰਨ",
+    "ਜੌਹਰ ਉੱਡਣਾ",
+    "ਸੰਘਣਨ"
+   ],
+   "explanation": "ਵਾਸ਼ਪ ਤਰਲ ਬਣਦੇ ਸਮੇਂ ਗੁਪਤ ਤਾਪ ਦਿੰਦੇ ਹਨ। ਬਾਕੀ ਤਿੰਨੇ ਬਦਲਾਅ ਤਾਪ ਲੈਂਦੇ ਹਨ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A17-A22": {
+  "en": {
+   "stem": "The latent heat of fusion of ice is about",
+   "options": [
+    "80 cal/g",
+    "540 cal/g",
+    "100 cal/g",
+    "1 cal/g"
+   ],
+   "explanation": "The latent heat of vaporisation of water is about 540 cal/g."
+  },
+  "hi": {
+   "stem": "बर्फ के गलन की गुप्त ऊष्मा लगभग कितनी है?",
+   "options": [
+    "80 cal/g",
+    "540 cal/g",
+    "100 cal/g",
+    "1 cal/g"
+   ],
+   "explanation": "पानी के वाष्पन की गुप्त ऊष्मा लगभग 540 cal/g है।"
+  },
+  "pa": {
+   "stem": "ਬਰਫ਼ ਦੇ ਪਿਘਲਣ ਦਾ ਗੁਪਤ ਤਾਪ ਲਗਭਗ ਕਿੰਨਾ ਹੈ?",
+   "options": [
+    "80 cal/g",
+    "540 cal/g",
+    "100 cal/g",
+    "1 cal/g"
+   ],
+   "explanation": "ਪਾਣੀ ਦੇ ਭਾਫ਼ ਬਣਨ ਦਾ ਗੁਪਤ ਤਾਪ ਲਗਭਗ 540 cal/g ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A18-A22": {
+  "en": {
+   "stem": "Spirit put on the palm feels cold because it",
+   "options": [
+    "is always colder than water",
+    "reacts with the skin",
+    "takes heat from the skin to evaporate",
+    "reflects heat"
+   ],
+   "explanation": "Spirit evaporates quickly and takes the latent heat it needs from the hand."
+  },
+  "hi": {
+   "stem": "हथेली पर स्पिरिट डालने से ठंडक क्यों महसूस होती है?",
+   "options": [
+    "वह सदैव पानी से ठंडी होती है",
+    "वह त्वचा से अभिक्रिया करती है",
+    "वह वाष्पित होने के लिए त्वचा से ऊष्मा लेती है",
+    "वह ऊष्मा परावर्तित करती है"
+   ],
+   "explanation": "स्पिरिट तेजी से वाष्पित होती है और आवश्यक गुप्त ऊष्मा हाथ से लेती है।"
+  },
+  "pa": {
+   "stem": "ਹਥੇਲੀ ਉੱਤੇ ਸਪਿਰਿਟ ਪਾਉਣ ਨਾਲ ਠੰਢਕ ਕਿਉਂ ਮਹਿਸੂਸ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਉਹ ਹਮੇਸ਼ਾ ਪਾਣੀ ਤੋਂ ਠੰਢੀ ਹੁੰਦੀ ਹੈ",
+    "ਉਹ ਚਮੜੀ ਨਾਲ ਕਿਰਿਆ ਕਰਦੀ ਹੈ",
+    "ਉਹ ਵਾਸ਼ਪ ਬਣਨ ਲਈ ਚਮੜੀ ਤੋਂ ਤਾਪ ਲੈਂਦੀ ਹੈ",
+    "ਉਹ ਤਾਪ ਪਰਾਵਰਤਿਤ ਕਰਦੀ ਹੈ"
+   ],
+   "explanation": "ਸਪਿਰਿਟ ਤੇਜ਼ੀ ਨਾਲ ਉੱਡਦੀ ਹੈ ਅਤੇ ਲੋੜੀਂਦਾ ਗੁਪਤ ਤਾਪ ਹੱਥ ਤੋਂ ਲੈਂਦੀ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A19-A21": {
+  "en": {
+   "stem": "Adding common salt to water",
+   "options": [
+    "lowers both points",
+    "raises both points",
+    "raises its boiling point and lowers its freezing point",
+    "lowers its boiling point and raises its freezing point"
+   ],
+   "explanation": "This is why salt is spread on icy roads."
+  },
+  "hi": {
+   "stem": "पानी में साधारण नमक मिलाने से क्या बदलाव आता है?",
+   "options": [
+    "दोनों घटते हैं",
+    "दोनों बढ़ते हैं",
+    "क्वथनांक बढ़ता और हिमांक घटता है",
+    "क्वथनांक घटता और हिमांक बढ़ता है"
+   ],
+   "explanation": "इसी कारण बर्फीली सड़कों पर नमक डाला जाता है।"
+  },
+  "pa": {
+   "stem": "ਪਾਣੀ ਵਿੱਚ ਆਮ ਲੂਣ ਪਾਉਣ ਨਾਲ ਕੀ ਬਦਲਾਅ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਦੋਵੇਂ ਘਟਦੇ ਹਨ",
+    "ਦੋਵੇਂ ਵਧਦੇ ਹਨ",
+    "ਉਬਾਲ ਅੰਕ ਵਧਦਾ ਅਤੇ ਜੰਮਣ ਅੰਕ ਘਟਦਾ ਹੈ",
+    "ਉਬਾਲ ਅੰਕ ਘਟਦਾ ਅਤੇ ਜੰਮਣ ਅੰਕ ਵਧਦਾ ਹੈ"
+   ],
+   "explanation": "ਇਸੇ ਕਰਕੇ ਬਰਫ਼ ਵਾਲੀਆਂ ਸੜਕਾਂ ਉੱਤੇ ਲੂਣ ਪਾਇਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "SCI-PHYS-V2-SCI-CP-005-PAIR-A19-A22": {
+  "en": {
+   "stem": "Ice melts under pressure and freezes again when the pressure is removed. This is called",
+   "options": [
+    "sublimation",
+    "condensation",
+    "supercooling",
+    "regelation"
+   ],
+   "explanation": "Pressure lowers the melting point of ice. This is why two pieces of ice pressed together join."
+  },
+  "hi": {
+   "stem": "दाब से बर्फ पिघलती है और दाब हटाने पर फिर जम जाती है। इसे क्या कहते हैं?",
+   "options": [
+    "ऊर्ध्वपातन",
+    "संघनन",
+    "अतिशीतलन",
+    "पुनर्हिमायन"
+   ],
+   "explanation": "दाब से बर्फ का गलनांक घटता है। इसीलिए दबाने पर बर्फ के दो टुकड़े जुड़ जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਦਬਾਅ ਨਾਲ ਬਰਫ਼ ਪਿਘਲਦੀ ਹੈ ਅਤੇ ਦਬਾਅ ਹਟਾਉਣ ਉੱਤੇ ਮੁੜ ਜੰਮ ਜਾਂਦੀ ਹੈ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਜੌਹਰ ਉੱਡਣਾ",
+    "ਸੰਘਣਨ",
+    "ਅਤਿ-ਠੰਢਾ ਹੋਣਾ",
+    "ਮੁੜ ਜੰਮਣਾ (ਰੀਜੈਲੇਸ਼ਨ)"
+   ],
+   "explanation": "ਦਬਾਅ ਨਾਲ ਬਰਫ਼ ਦਾ ਪਿਘਲਣ ਅੰਕ ਘਟਦਾ ਹੈ। ਇਸੇ ਕਰਕੇ ਦਬਾਉਣ ਉੱਤੇ ਬਰਫ਼ ਦੇ ਦੋ ਟੁਕੜੇ ਜੁੜ ਜਾਂਦੇ ਹਨ।"
+  }
+ }
+}
