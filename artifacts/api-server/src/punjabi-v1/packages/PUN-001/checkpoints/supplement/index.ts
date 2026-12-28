@@ -14,7 +14,7 @@ const titles = [
 const code = (n: number) => "PUN-001-CP" + String(n).padStart(3, "0");
 export const cpTitles = Object.fromEntries(titles.map((title, i) => [code(i+1), title]));
 const topics = [
-  ["PUNCTUATION",16,10], ["PHONETICS",17,15],
+  ["PHONETICS",17,15],
   ["CONFUSABLES",19,1], ["WORD_ORIGIN",20,1],
   ["SANDHI_COMPOUND",21,1], ["VOICE",22,1], ["MULTIPLE_MEANINGS",23,1],
 ] as const;
@@ -91,10 +91,9 @@ function lexical(topic: Topic, i: number, level: number): Item {
   const other = rows[j]!;
   const [a,b] = options;
   const [c,d] = choices(topic,j,rows);
-  const left = topic === "PUNCTUATION" ? example : cue;
-  const right = topic === "PUNCTUATION" ? other[2] : other[1];
-  const task = topic === "PUNCTUATION" ? "ਦੋਵਾਂ ਵਾਕਾਂ ਵਿੱਚ □ ਦੀ ਥਾਂ ਆਉਣ ਵਾਲੇ ਚਿੰਨ੍ਹ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।" :
-    topic === "MULTIPLE_MEANINGS" ? "ਹਰੇਕ ਲੜੀ ਵਿੱਚ ਦਿੱਤੇ ਦੋਵਾਂ ਅਰਥਾਂ ਲਈ ਇੱਕ ਸ਼ਬਦ ਚੁਣੋ।" :
+  const left = cue;
+  const right = other[1];
+  const task = topic === "MULTIPLE_MEANINGS" ? "ਹਰੇਕ ਲੜੀ ਵਿੱਚ ਦਿੱਤੇ ਦੋਵਾਂ ਅਰਥਾਂ ਲਈ ਇੱਕ ਸ਼ਬਦ ਚੁਣੋ।" :
     topic === "WORD_ORIGIN" ? "ਦੋਵਾਂ ਵੇਰਵਿਆਂ ਅਨੁਸਾਰ ਸ਼ਬਦਾਂ ਦੇ ਵਰਗ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।" :
     topic === "SANDHI_COMPOUND" ? "ਦੋਵਾਂ ਲਈ ਢੁੱਕਵੇਂ ਸ਼ਬਦ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।" :
     "ਦੋਵਾਂ ਵੇਰਵਿਆਂ ਨਾਲ ਮੇਲ ਖਾਂਦੇ ਸ਼ਬਦ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।";
@@ -155,8 +154,8 @@ export const capacities = new Map<string,number>();
 export const supplements = topics.map(([topic,cp,first])=>{
   const cpId = code(cp);
   const difficulties: PunjabiDifficulty[] = cp===19 || cp===22 ? [...levels,"Hard"] : levels;
-  // CP016 F04/F06 and CP017 F01 already test the simpler forms.
-  const start = cp===16 ? 2 : cp===17 ? 1 : 0;
+  // CP017 F01 already tests the simpler forms.
+  const start = cp===17 ? 1 : 0;
   const families = difficulties.slice(start).map((difficulty,index): PunjabiQuestionFamilyDefinition=>{
     const level = start+index;
     const familyId = "F"+String(first+index).padStart(2,"0");

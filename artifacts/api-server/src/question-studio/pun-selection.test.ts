@@ -57,3 +57,37 @@ test("CP015 respects difficulty, exclusions and small family limits",async()=>{
   await assert.rejects(adapter.generate({...small,count:5}),/No unused/);
   await assert.rejects(adapter.generate({...small,count:1,punExcludedKeys:batch.questions.map(key)}),/No unused/);
 });
+
+test("CP016 selects every punctuation family, preserves punctuation keys and exhausts cleanly",async()=>{
+  const cp="PUN-001-CP016";
+  for(const difficulty of ["Easy","Medium","Hard","Mixed"]){
+    const input={...request,canonicalProblemId:cp,difficulty,count:50,seed:"cp016-review"};
+    const first=await adapter.generate(input);
+    assert.deepEqual(first,await adapter.generate(input));
+    const history=first.questions.map(key);
+    assert.equal(new Set(history).size,50);
+    assert(first.questions.every(q=>q.cpId===cp && q.manualApprovalRequired===true &&
+      (difficulty==="Mixed" || q.difficulty===difficulty)));
+    checkPunBatch(history,(await adapter.generate({...input,count:25,punExcludedKeys:history})).questions);
+  }
+  const capacities=[13,13,60,15,15,47,48,44,60,59,47,12,16,16,12,12,16,16,8,30,28,56];
+  const stems=new Set<string>();
+  for(const [i,n] of capacities.entries()){
+    const id="F"+String(i+1).padStart(2,"0");
+    const input={...request,canonicalProblemId:cp+"-"+id,difficulty:"Mixed",seed:"cp016-exhaust"};
+    const history:string[]=[];
+    while(history.length<n){
+      const count=Math.min(50,n-history.length);
+      const {questions}=await adapter.generate({...input,count,punExcludedKeys:[...history]});
+      assert.equal(questions.length,count);
+      checkPunBatch(history,questions);
+      for(const q of questions){
+        assert.equal(q.familyId,id);
+        stems.add(String(q.stem));
+        history.push(key(q));
+      }
+    }
+    await assert.rejects(adapter.generate({...input,count:1,punExcludedKeys:history}),/No unused/);
+  }
+  assert.equal(stems.size,643);
+});

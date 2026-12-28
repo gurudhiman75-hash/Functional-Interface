@@ -1,10 +1,9 @@
 # Punjabi Grammar review · CP001–CP023
 
-New-main through #3975 has 18 checkpoints, 205 families and 4,737 source entries. This supplement adds 20 families with 360 distinct prompts from 148 entries. The combined totals are 23 checkpoints, 225 families and 4,885 entries.
+The current supplement adds 19 families and 348 prompts from 136 entries. CP016 now owns its paired punctuation family, including the original twelve examples.
 
 | Checkpoint | Changes | Added prompts |
 |---|---|---:|
-| CP016 | F10 pairs punctuation gaps. F04 and F06 already cover individual uses and blanks. | 12 |
 | CP017 | F15–F16 apply phonetic features in context and in pairs. Existing dialect questions remain unchanged. | 24 |
 | CP018 | Gurbani and grammar retain all original selectors. | 0 |
 | CP019 | Confusable words and contextual meanings | 72 |
