@@ -1,34 +1,36 @@
-# PUN-001 CP018 — ਗੁਰਬਾਣੀ, ਵਿਆਕਰਨ ਦੀਆਂ ਕਿਸਮਾਂ ਅਤੇ ਲਿੰਗ
+# PUN-001 CP018
 
-Status: **REVIEW_ONLY / AWAITING_HUMAN_REVIEW**
+Manual review is required for publication. Version 2 keeps F01–F14 and adds
+553 exercises in F15–F27. The 610 original ordinals had 564 distinct stems.
+The new set has 1,163 distinct stems across 27 families. Several exercises
+intentionally assess different skills with the same nouns or passages.
 
-Added from the PSSSB Punjabi Qualifying paper analysis. 14 families, 610 questions before option variation.
+| Families | Focus | Questions |
+| --- | --- | ---: |
+| F01–F05 | Raag and composition counts, authors and lines | 114 |
+| F06–F10 | Categories, feminine forms and gender | 62 |
+| F11–F12 | Change one or two people in a sentence | 252 |
+| F13–F14 | Match raag counts and evaluate statements | 182 |
+| F15–F19 | Adjectives, possessives, verbs, recasting and two gaps | 320 |
+| F20–F22 | Classify words in context | 120 |
+| F23–F25 | Pair authors, compositions and counts | 73 |
+| F26–F27 | Identify the change to a feminine form and pair two forms | 40 |
 
-## Families
-- F01 number of raags for a Guru — Easy
-- F02 other Gurbani counts — Easy
-- F03 quoted line → author — Medium
-- F04 quoted line → bani — Medium
-- F05 Guru → line — Medium
-- F06 how many kinds of a grammar term — Easy
-- F07 which one is not a kind — Medium
-- F08 feminine form — Easy
-- F09 word by its feminine ending — Medium
-- F10 gender facts — Medium
-- F11 change the gender of a sentence — Medium
-- F12 the same with two people — Hard
-- F13 match four Gurus with raag counts — Hard
-- F14 two statements — Hard
+## Review examples
 
-## Checking
-Every quoted line was matched to the Shabad OS database 4.8.7 for wording, author and ang. The raag counts are the usual textbook ones. For Guru Nanak Dev Ji (19) and Guru Amardas Ji (17), a raw count in that database gives one more, because it also counts their saloks inside the Bihagra Vaar of Guru Ramdas Ji.
+F05 now prints four numbered lines before asking for the author's line.
+F07 and F09 include the terms or words being compared in the stem.
+F12 preserves the order of the two people while changing both forms.
 
-## Left out
-- Raag count of Guru Ramdas Ji: papers key 30 in two places and 29 in two others.
-- Number of punctuation marks: one paper keys 13, but grammars differ.
-- ਦਖਣੀ ਓਅੰਕਾਰ pauri count: it could not be confirmed.
-- Gender pairs already in CP004.
-- ਵਕੀਲ and the ਣੀ ending: spelling varies between ਨੀ and ਣੀ.
+F18 asks learners to replace ਕਿਤਾਬ with ਕਿਤਾਬਾਂ in
+“ਸਿਮਰਨ ਨੇ ਪੁਰਾਣੀ ਕਿਤਾਬ ਪੜ੍ਹੀ।” Both the adjective and the verb change
+in “ਸਿਮਰਨ ਨੇ ਪੁਰਾਣੀਆਂ ਕਿਤਾਬਾਂ ਪੜ੍ਹੀਆਂ।”
 
-## Lifecycle
-Questions reach the Question Bank only through manual approval, as with the other checkpoints.
+## Checks
+
+Run CP018.test.ts and the Question Studio pun-selection test. They exercise
+every ordinal, the answer distribution, exclusion keys and exhaustion.
+F23–F25 reuse the existing source entries. Editorial review should confirm
+attributions and the counting conventions before approval. The disputed
+Guru Ram Das Ji raag count remains excluded.
+
