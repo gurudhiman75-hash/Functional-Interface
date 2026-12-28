@@ -2910,27 +2910,33 @@
   "ECO-CP-015-V2-Q07-04": {
     "en": {
       "options": [
-        "Rolling Plans were used in both periods",
-        "The Planning Commission was closed both times",
-        "Annual Plans were used in both periods",
-        "The same Five-Year Plan was cut short both times"
-      ]
+        "Indira Gandhi",
+        "Rajiv Gandhi",
+        "Morarji Desai",
+        "V. P. Singh"
+      ],
+      "stem": "Which Prime Minister's government brought the Rolling Plan in 1978?",
+      "explanation": "It ended in 1980, when the government changed."
     },
     "hi": {
       "options": [
-        "दोनों अवधियों में रोलिंग योजनाएँ चलीं",
-        "दोनों बार योजना आयोग बंद किया गया",
-        "दोनों अवधियों में वार्षिक योजनाएँ चलीं",
-        "दोनों बार एक ही पंचवर्षीय योजना बीच में रोकी गई"
-      ]
+        "इंदिरा गांधी",
+        "राजीव गांधी",
+        "मोरारजी देसाई",
+        "वी. पी. सिंह"
+      ],
+      "stem": "1978 में अनवरत योजना (रोलिंग प्लान) किस प्रधानमंत्री की सरकार लाई?",
+      "explanation": "1980 में सरकार बदलने पर यह समाप्त हुई।"
     },
     "pa": {
       "options": [
-        "ਦੋਵਾਂ ਮਿਆਦਾਂ ਵਿੱਚ ਰੋਲਿੰਗ ਯੋਜਨਾਵਾਂ ਚੱਲੀਆਂ",
-        "ਦੋਵੇਂ ਵਾਰ ਯੋਜਨਾ ਕਮਿਸ਼ਨ ਬੰਦ ਕੀਤਾ ਗਿਆ",
-        "ਦੋਵਾਂ ਮਿਆਦਾਂ ਵਿੱਚ ਸਾਲਾਨਾ ਯੋਜਨਾਵਾਂ ਚੱਲੀਆਂ",
-        "ਦੋਵੇਂ ਵਾਰ ਇੱਕੋ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ ਵਿਚਾਲੇ ਰੋਕੀ ਗਈ"
-      ]
+        "ਇੰਦਰਾ ਗਾਂਧੀ",
+        "ਰਾਜੀਵ ਗਾਂਧੀ",
+        "ਮੋਰਾਰਜੀ ਦੇਸਾਈ",
+        "ਵੀ. ਪੀ. ਸਿੰਘ"
+      ],
+      "stem": "1978 ਵਿੱਚ ਰੋਲਿੰਗ ਪਲਾਨ ਕਿਹੜੇ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਦੀ ਸਰਕਾਰ ਲਿਆਈ?",
+      "explanation": "1980 ਵਿੱਚ ਸਰਕਾਰ ਬਦਲਣ ਉੱਤੇ ਇਹ ਖ਼ਤਮ ਹੋਈ।"
     }
   },
   "ECO-CP-015-V2-Q08-01": {
@@ -3054,27 +3060,33 @@
   "ECO-CP-015-V2-Q10-03": {
     "en": {
       "options": [
-        "A policy think tank of the Government",
-        "A constitutional body for sharing taxes",
-        "A statutory regulator of markets",
-        "A central bank for State Governments"
-      ]
+        "National Institution for Transforming India",
+        "National Income and Trade Institute",
+        "New India Trade Initiative",
+        "National Industrial Training Institute"
+      ],
+      "stem": "What does 'NITI' stand for in NITI Aayog?",
+      "explanation": "It replaced the Planning Commission."
     },
     "hi": {
       "options": [
-        "सरकार का नीतिगत थिंक टैंक",
-        "करों के बँटवारे का संवैधानिक निकाय",
-        "बाजारों का वैधानिक विनियामक",
-        "राज्य सरकारों का केंद्रीय बैंक"
-      ]
+        "नेशनल इंस्टीट्यूशन फॉर ट्रांसफॉर्मिंग इंडिया",
+        "नेशनल इनकम एंड ट्रेड इंस्टीट्यूट",
+        "न्यू इंडिया ट्रेड इनिशिएटिव",
+        "नेशनल इंडस्ट्रियल ट्रेनिंग इंस्टीट्यूट"
+      ],
+      "stem": "नीति आयोग में 'नीति' का पूरा रूप क्या है?",
+      "explanation": "इसने योजना आयोग की जगह ली।"
     },
     "pa": {
       "options": [
-        "ਸਰਕਾਰ ਦਾ ਨੀਤੀ ਸਲਾਹਕਾਰ ਅਦਾਰਾ (ਥਿੰਕ ਟੈਂਕ)",
-        "ਕਰਾਂ ਦੀ ਵੰਡ ਲਈ ਸੰਵਿਧਾਨਕ ਸੰਸਥਾ",
-        "ਬਾਜ਼ਾਰਾਂ ਦਾ ਕਾਨੂੰਨੀ ਰੈਗੂਲੇਟਰ",
-        "ਰਾਜ ਸਰਕਾਰਾਂ ਦਾ ਕੇਂਦਰੀ ਬੈਂਕ"
-      ]
+        "ਨੈਸ਼ਨਲ ਇੰਸਟੀਚਿਊਸ਼ਨ ਫਾਰ ਟਰਾਂਸਫਾਰਮਿੰਗ ਇੰਡੀਆ",
+        "ਨੈਸ਼ਨਲ ਇਨਕਮ ਐਂਡ ਟਰੇਡ ਇੰਸਟੀਚਿਊਟ",
+        "ਨਿਊ ਇੰਡੀਆ ਟਰੇਡ ਇਨੀਸ਼ੀਏਟਿਵ",
+        "ਨੈਸ਼ਨਲ ਇੰਡਸਟਰੀਅਲ ਟਰੇਨਿੰਗ ਇੰਸਟੀਚਿਊਟ"
+      ],
+      "stem": "ਨੀਤੀ ਆਯੋਗ ਵਿੱਚ 'ਨੀਤੀ' ਦਾ ਪੂਰਾ ਰੂਪ ਕੀ ਹੈ?",
+      "explanation": "ਇਸ ਨੇ ਯੋਜਨਾ ਕਮਿਸ਼ਨ ਦੀ ਥਾਂ ਲਈ।"
     }
   },
   "ECO-CP-015-V2-Q11-01": {
@@ -3170,27 +3182,33 @@
   "ECO-CP-016-Q01-03": {
     "en": {
       "options": [
-        "To start the First Five-Year Plan",
-        "To nationalise the private banks",
-        "To end trade with other countries",
-        "To deal with the external payments crisis"
-      ]
+        "Six months",
+        "One year",
+        "Two years",
+        "Two weeks"
+      ],
+      "stem": "In mid-1991, India's foreign exchange reserves were enough for about how much imports?",
+      "explanation": "This is why India had to seek emergency loans."
     },
     "hi": {
       "options": [
-        "प्रथम पंचवर्षीय योजना शुरू करने के लिए",
-        "निजी बैंकों के राष्ट्रीयकरण के लिए",
-        "अन्य देशों से व्यापार बंद करने के लिए",
-        "बाहरी भुगतान संकट से निपटने के लिए"
-      ]
+        "छह महीने",
+        "एक वर्ष",
+        "दो वर्ष",
+        "दो सप्ताह"
+      ],
+      "stem": "1991 के मध्य में भारत का विदेशी मुद्रा भंडार लगभग कितने समय के आयात के लिए काफी था?",
+      "explanation": "इसी कारण भारत को आपात ऋण लेने पड़े।"
     },
     "pa": {
       "options": [
-        "ਪਹਿਲੀ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ ਸ਼ੁਰੂ ਕਰਨ ਲਈ",
-        "ਨਿੱਜੀ ਬੈਂਕਾਂ ਦੇ ਰਾਸ਼ਟਰੀਕਰਨ ਲਈ",
-        "ਹੋਰ ਦੇਸ਼ਾਂ ਨਾਲ ਵਪਾਰ ਬੰਦ ਕਰਨ ਲਈ",
-        "ਬਾਹਰੀ ਭੁਗਤਾਨ ਸੰਕਟ ਨਾਲ ਨਿਪਟਣ ਲਈ"
-      ]
+        "ਛੇ ਮਹੀਨੇ",
+        "ਇੱਕ ਸਾਲ",
+        "ਦੋ ਸਾਲ",
+        "ਦੋ ਹਫ਼ਤੇ"
+      ],
+      "stem": "1991 ਦੇ ਅੱਧ ਵਿੱਚ ਭਾਰਤ ਦਾ ਵਿਦੇਸ਼ੀ ਮੁਦਰਾ ਭੰਡਾਰ ਲਗਭਗ ਕਿੰਨੇ ਸਮੇਂ ਦੀ ਦਰਾਮਦ ਲਈ ਕਾਫ਼ੀ ਸੀ?",
+      "explanation": "ਇਸੇ ਕਾਰਨ ਭਾਰਤ ਨੂੰ ਐਮਰਜੈਂਸੀ ਕਰਜ਼ੇ ਲੈਣੇ ਪਏ।"
     }
   },
   "ECO-CP-016-Q02-04": {
@@ -3332,27 +3350,33 @@
   "ECO-CP-016-Q04-04": {
     "en": {
       "options": [
-        "Disinvestment removes approvals; delicensing changes ownership",
-        "Disinvestment cuts import duty; delicensing cuts income tax",
-        "Disinvestment adds licences; delicensing buys private firms",
-        "Disinvestment changes ownership; delicensing removes approvals"
-      ]
+        "Nationalisation",
+        "Buyback",
+        "Bonus issue",
+        "Strategic disinvestment"
+      ],
+      "stem": "The government sells a large stake in a company and also gives up its management. What is this called?",
+      "explanation": "Control passes to the private buyer."
     },
     "hi": {
       "options": [
-        "विनिवेश अनुमति की जरूरत हटाता है; लाइसेंस-मुक्ति स्वामित्व बदलती है",
-        "विनिवेश आयात शुल्क घटाता है; लाइसेंस-मुक्ति आयकर घटाती है",
-        "विनिवेश लाइसेंस बढ़ाता है; लाइसेंस-मुक्ति निजी फर्में खरीदती है",
-        "विनिवेश स्वामित्व बदलता है; लाइसेंस-मुक्ति अनुमति की जरूरत हटाती है"
-      ]
+        "राष्ट्रीयकरण",
+        "शेयर वापसी खरीद",
+        "बोनस निर्गम",
+        "रणनीतिक विनिवेश"
+      ],
+      "stem": "सरकार किसी कंपनी का बड़ा हिस्सा बेचकर उसका प्रबंधन भी सौंप देती है। इसे क्या कहते हैं?",
+      "explanation": "नियंत्रण निजी खरीदार के पास चला जाता है।"
     },
     "pa": {
       "options": [
-        "ਵਿਨਿਵੇਸ਼ ਮਨਜ਼ੂਰੀ ਦੀ ਲੋੜ ਖਤਮ ਕਰਦਾ ਹੈ; ਲਾਇਸੈਂਸ ਹਟਾਉਣਾ ਮਲਕੀਅਤ ਬਦਲਦਾ ਹੈ",
-        "ਵਿਨਿਵੇਸ਼ ਦਰਾਮਦ ਡਿਊਟੀ ਘਟਾਉਂਦਾ ਹੈ; ਲਾਇਸੈਂਸ ਹਟਾਉਣਾ ਆਮਦਨ ਕਰ ਘਟਾਉਂਦਾ ਹੈ",
-        "ਵਿਨਿਵੇਸ਼ ਲਾਇਸੈਂਸ ਵਧਾਉਂਦਾ ਹੈ; ਲਾਇਸੈਂਸ ਹਟਾਉਣਾ ਨਿੱਜੀ ਫਰਮਾਂ ਖਰੀਦਦਾ ਹੈ",
-        "ਵਿਨਿਵੇਸ਼ ਮਲਕੀਅਤ ਬਦਲਦਾ ਹੈ; ਲਾਇਸੈਂਸ ਹਟਾਉਣਾ ਮਨਜ਼ੂਰੀ ਦੀ ਲੋੜ ਖਤਮ ਕਰਦਾ ਹੈ"
-      ]
+        "ਕੌਮੀਕਰਨ",
+        "ਸ਼ੇਅਰਾਂ ਦੀ ਵਾਪਸ ਖ਼ਰੀਦ",
+        "ਬੋਨਸ ਸ਼ੇਅਰ ਜਾਰੀ ਕਰਨਾ",
+        "ਰਣਨੀਤਕ ਵਿਨਿਵੇਸ਼"
+      ],
+      "stem": "ਸਰਕਾਰ ਕਿਸੇ ਕੰਪਨੀ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਵੇਚ ਕੇ ਉਸ ਦਾ ਪ੍ਰਬੰਧ ਵੀ ਸੌਂਪ ਦਿੰਦੀ ਹੈ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "explanation": "ਕੰਟਰੋਲ ਨਿੱਜੀ ਖ਼ਰੀਦਦਾਰ ਕੋਲ ਚਲਾ ਜਾਂਦਾ ਹੈ।"
     }
   },
   "ECO-CP-016-Q05-02": {
@@ -3700,27 +3724,33 @@
   "ECO-CP-016-Q10-03": {
     "en": {
       "options": [
-        "LERMS: dual exchange rate; convertibility: freer current payments",
-        "LERMS: freer current payments; convertibility: dual exchange rate",
-        "LERMS: sale of public shares; convertibility: end of licences",
-        "LERMS: lower import duty; convertibility: lower income tax"
-      ]
+        "2000",
+        "1991",
+        "1994",
+        "2010"
+      ],
+      "stem": "In which year did FEMA come into force in place of FERA?",
+      "explanation": "FEMA was passed in 1999."
     },
     "hi": {
       "options": [
-        "LERMS: दोहरी विनिमय दर; परिवर्तनीयता: चालू भुगतान में छूट",
-        "LERMS: चालू भुगतान में छूट; परिवर्तनीयता: दोहरी विनिमय दर",
-        "LERMS: सरकारी शेयरों की बिक्री; परिवर्तनीयता: लाइसेंस की समाप्ति",
-        "LERMS: कम आयात शुल्क; परिवर्तनीयता: कम आयकर"
-      ]
+        "2000",
+        "1991",
+        "1994",
+        "2010"
+      ],
+      "stem": "FERA की जगह FEMA किस वर्ष लागू हुआ?",
+      "explanation": "FEMA 1999 में पारित हुआ था।"
     },
     "pa": {
       "options": [
-        "LERMS: ਦੋਹਰੀ ਵਟਾਂਦਰਾ ਦਰ; ਵਟਾਂਦਰਾਯੋਗਤਾ: ਚਾਲੂ ਭੁਗਤਾਨ ਵਿੱਚ ਖੁੱਲ੍ਹ",
-        "LERMS: ਚਾਲੂ ਭੁਗਤਾਨ ਵਿੱਚ ਖੁੱਲ੍ਹ; ਵਟਾਂਦਰਾਯੋਗਤਾ: ਦੋਹਰੀ ਵਟਾਂਦਰਾ ਦਰ",
-        "LERMS: ਸਰਕਾਰੀ ਸ਼ੇਅਰਾਂ ਦੀ ਵਿਕਰੀ; ਵਟਾਂਦਰਾਯੋਗਤਾ: ਲਾਇਸੈਂਸ ਖਤਮ",
-        "LERMS: ਘੱਟ ਦਰਾਮਦ ਡਿਊਟੀ; ਵਟਾਂਦਰਾਯੋਗਤਾ: ਘੱਟ ਆਮਦਨ ਕਰ"
-      ]
+        "2000",
+        "1991",
+        "1994",
+        "2010"
+      ],
+      "stem": "FERA ਦੀ ਥਾਂ FEMA ਕਿਹੜੇ ਸਾਲ ਲਾਗੂ ਹੋਇਆ?",
+      "explanation": "FEMA 1999 ਵਿੱਚ ਪਾਸ ਹੋਇਆ ਸੀ।"
     }
   },
   "ECO-CP-016-Q12-02": {
@@ -4181,27 +4211,33 @@
   "ECO-CP-017-Q032": {
     "en": {
       "options": [
-        "Insurance covers crop loss; MSP protects against low prices",
-        "Insurance protects against low prices; MSP covers crop loss",
-        "Insurance gives farm loans; MSP gives fertiliser subsidy",
-        "Insurance is paid by mandis; MSP is paid by exporters"
-      ]
+        "2%",
+        "5%",
+        "10%",
+        "12%"
+      ],
+      "stem": "What premium does a farmer pay for Kharif food crops under the PM Fasal Bima Yojana?",
+      "explanation": "It is 1.5% for Rabi crops and 5% for commercial crops."
     },
     "hi": {
       "options": [
-        "बीमा फसल नुकसान की भरपाई करता है; MSP कम कीमत से बचाता है",
-        "बीमा कम कीमत से बचाता है; MSP फसल नुकसान की भरपाई करता है",
-        "बीमा कृषि ऋण देता है; MSP उर्वरक सब्सिडी देता है",
-        "बीमा का भुगतान मंडियाँ करती हैं; MSP का निर्यातक"
-      ]
+        "2%",
+        "5%",
+        "10%",
+        "12%"
+      ],
+      "stem": "पीएम फसल बीमा योजना में खरीफ खाद्य फसलों के लिए किसान कितना प्रीमियम देता है?",
+      "explanation": "रबी फसलों के लिए यह 1.5% और वाणिज्यिक फसलों के लिए 5% है।"
     },
     "pa": {
       "options": [
-        "ਬੀਮਾ ਫਸਲ ਦੇ ਨੁਕਸਾਨ ਦੀ ਭਰਪਾਈ ਕਰਦਾ ਹੈ; MSP ਘੱਟ ਕੀਮਤ ਤੋਂ ਬਚਾਉਂਦਾ ਹੈ",
-        "ਬੀਮਾ ਘੱਟ ਕੀਮਤ ਤੋਂ ਬਚਾਉਂਦਾ ਹੈ; MSP ਫਸਲ ਦੇ ਨੁਕਸਾਨ ਦੀ ਭਰਪਾਈ ਕਰਦਾ ਹੈ",
-        "ਬੀਮਾ ਖੇਤੀ ਕਰਜ਼ਾ ਦਿੰਦਾ ਹੈ; MSP ਖਾਦ ਸਬਸਿਡੀ ਦਿੰਦਾ ਹੈ",
-        "ਬੀਮੇ ਦਾ ਭੁਗਤਾਨ ਮੰਡੀਆਂ ਕਰਦੀਆਂ ਹਨ; MSP ਦਾ ਬਰਾਮਦਕਾਰ"
-      ]
+        "2%",
+        "5%",
+        "10%",
+        "12%"
+      ],
+      "stem": "ਪੀਐਮ ਫਸਲ ਬੀਮਾ ਯੋਜਨਾ ਵਿੱਚ ਸਾਉਣੀ ਦੀਆਂ ਅਨਾਜ ਫਸਲਾਂ ਲਈ ਕਿਸਾਨ ਕਿੰਨਾ ਪ੍ਰੀਮੀਅਮ ਦਿੰਦਾ ਹੈ?",
+      "explanation": "ਹਾੜ੍ਹੀ ਦੀਆਂ ਫਸਲਾਂ ਲਈ ਇਹ 1.5% ਅਤੇ ਵਪਾਰਕ ਫਸਲਾਂ ਲਈ 5% ਹੈ।"
     }
   },
   "ECO-CP-017-Q033": {
@@ -4265,27 +4301,33 @@
   "ECO-CP-017-Q035": {
     "en": {
       "options": [
-        "e-NAM closes APMC mandis and replaces them",
-        "e-NAM gives loans to traders in APMC mandis",
-        "e-NAM fixes the MSP for APMC mandis",
-        "e-NAM links existing APMC mandis online"
-      ]
+        "Shifting cultivation",
+        "Subsistence farming",
+        "Relay cropping",
+        "Contract farming"
+      ],
+      "stem": "A farmer grows a crop under an agreement with a company that will buy it. What is this called?",
+      "explanation": "The price and quality are agreed before the crop is sown."
     },
     "hi": {
       "options": [
-        "e-NAM, APMC मंडियों को बंद करके उनकी जगह लेता है",
-        "e-NAM, APMC मंडियों के व्यापारियों को ऋण देता है",
-        "e-NAM, APMC मंडियों के लिए MSP तय करता है",
-        "e-NAM मौजूदा APMC मंडियों को ऑनलाइन जोड़ता है"
-      ]
+        "झूम खेती",
+        "निर्वाह खेती",
+        "अनुक्रम खेती",
+        "अनुबंध खेती"
+      ],
+      "stem": "किसान किसी कंपनी से खरीद का समझौता करके फसल उगाता है। इसे क्या कहते हैं?",
+      "explanation": "कीमत और गुणवत्ता बुवाई से पहले तय होती हैं।"
     },
     "pa": {
       "options": [
-        "e-NAM, APMC ਮੰਡੀਆਂ ਨੂੰ ਬੰਦ ਕਰਕੇ ਉਨ੍ਹਾਂ ਦੀ ਥਾਂ ਲੈਂਦਾ ਹੈ",
-        "e-NAM, APMC ਮੰਡੀਆਂ ਦੇ ਵਪਾਰੀਆਂ ਨੂੰ ਕਰਜ਼ਾ ਦਿੰਦਾ ਹੈ",
-        "e-NAM, APMC ਮੰਡੀਆਂ ਲਈ MSP ਤੈਅ ਕਰਦਾ ਹੈ",
-        "e-NAM ਮੌਜੂਦਾ APMC ਮੰਡੀਆਂ ਨੂੰ ਔਨਲਾਈਨ ਜੋੜਦਾ ਹੈ"
-      ]
+        "ਝੂਮ ਖੇਤੀ",
+        "ਗੁਜ਼ਾਰਾ ਖੇਤੀ",
+        "ਲੜੀਵਾਰ ਖੇਤੀ",
+        "ਇਕਰਾਰੀ ਖੇਤੀ"
+      ],
+      "stem": "ਕਿਸਾਨ ਕਿਸੇ ਕੰਪਨੀ ਨਾਲ ਖ਼ਰੀਦ ਦਾ ਇਕਰਾਰ ਕਰਕੇ ਫਸਲ ਉਗਾਉਂਦਾ ਹੈ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "explanation": "ਕੀਮਤ ਅਤੇ ਗੁਣਵੱਤਾ ਬਿਜਾਈ ਤੋਂ ਪਹਿਲਾਂ ਤੈਅ ਹੁੰਦੀਆਂ ਹਨ।"
     }
   },
   "ECO-CP-017-Q036": {
@@ -5076,27 +5118,33 @@
   "ECO-CP-018-Q033": {
     "en": {
       "options": [
-        "Make in India promotes manufacturing; delicensing removed licences",
-        "Make in India removed licences; delicensing promotes manufacturing",
-        "Make in India sold public shares; delicensing merged banks",
-        "Make in India began in 1991; delicensing began in 2014"
-      ]
+        "Lion",
+        "Tiger",
+        "Elephant",
+        "Peacock"
+      ],
+      "stem": "Which animal is shown on the logo of Make in India?",
+      "explanation": "The body of the animal is made of wheels."
     },
     "hi": {
       "options": [
-        "Make in India विनिर्माण को बढ़ावा देता है; लाइसेंस-मुक्ति ने लाइसेंस हटाए",
-        "Make in India ने लाइसेंस हटाए; लाइसेंस-मुक्ति विनिर्माण को बढ़ावा देती है",
-        "Make in India ने सरकारी शेयर बेचे; लाइसेंस-मुक्ति ने बैंक मिलाए",
-        "Make in India 1991 में शुरू हुआ; लाइसेंस-मुक्ति 2014 में"
-      ]
+        "शेर",
+        "बाघ",
+        "हाथी",
+        "मोर"
+      ],
+      "stem": "मेक इन इंडिया के लोगो पर कौन-सा पशु है?",
+      "explanation": "उसका शरीर पहियों से बना दिखाया गया है।"
     },
     "pa": {
       "options": [
-        "Make in India ਨਿਰਮਾਣ ਨੂੰ ਉਤਸ਼ਾਹ ਦਿੰਦਾ ਹੈ; ਲਾਇਸੈਂਸ ਸੁਧਾਰ ਨੇ ਲਾਇਸੈਂਸ ਹਟਾਏ",
-        "Make in India ਨੇ ਲਾਇਸੈਂਸ ਹਟਾਏ; ਲਾਇਸੈਂਸ ਸੁਧਾਰ ਨਿਰਮਾਣ ਨੂੰ ਉਤਸ਼ਾਹ ਦਿੰਦਾ ਹੈ",
-        "Make in India ਨੇ ਸਰਕਾਰੀ ਸ਼ੇਅਰ ਵੇਚੇ; ਲਾਇਸੈਂਸ ਸੁਧਾਰ ਨੇ ਬੈਂਕ ਮਿਲਾਏ",
-        "Make in India 1991 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ; ਲਾਇਸੈਂਸ ਸੁਧਾਰ 2014 ਵਿੱਚ"
-      ]
+        "ਸ਼ੇਰ",
+        "ਬਾਘ",
+        "ਹਾਥੀ",
+        "ਮੋਰ"
+      ],
+      "stem": "ਮੇਕ ਇਨ ਇੰਡੀਆ ਦੇ ਲੋਗੋ ਉੱਤੇ ਕਿਹੜਾ ਜਾਨਵਰ ਹੈ?",
+      "explanation": "ਉਸ ਦਾ ਸਰੀਰ ਪਹੀਆਂ ਤੋਂ ਬਣਿਆ ਦਿਖਾਇਆ ਗਿਆ ਹੈ।"
     }
   },
   "ECO-CP-018-Q035": {
@@ -5217,39 +5265,66 @@
   },
   "ECO-CP-018-Q042": {
     "en": {
-      "explanation": "The IIP measures industrial output, the ICI tracks the core industries, and the MSMED Act, 2006 is the law for small enterprises."
+      "explanation": "Its yearly turnover must also be within ₹10 crore.",
+      "stem": "Since April 2025, up to what investment is an enterprise classed as 'micro'?",
+      "options": [
+        "₹25 lakh",
+        "₹2.5 crore",
+        "₹10 crore",
+        "₹25 crore"
+      ]
     },
     "hi": {
-      "explanation": "IIP औद्योगिक उत्पादन मापता है, ICI प्रमुख उद्योगों का उत्पादन बताता है और MSMED अधिनियम, 2006 छोटे उद्यमों का कानून है।"
+      "explanation": "उसका वार्षिक कारोबार भी ₹10 करोड़ के भीतर होना चाहिए।",
+      "stem": "अप्रैल 2025 से कितने निवेश तक का उद्यम 'सूक्ष्म' माना जाता है?",
+      "options": [
+        "₹25 लाख",
+        "₹2.5 करोड़",
+        "₹10 करोड़",
+        "₹25 करोड़"
+      ]
     },
     "pa": {
-      "explanation": "IIP ਉਦਯੋਗਿਕ ਉਤਪਾਦਨ ਮਾਪਦਾ ਹੈ, ICI ਮੁੱਖ ਉਦਯੋਗਾਂ ਦਾ ਉਤਪਾਦਨ ਦੱਸਦਾ ਹੈ ਅਤੇ MSMED ਐਕਟ, 2006 ਛੋਟੇ ਉੱਦਮਾਂ ਦਾ ਕਾਨੂੰਨ ਹੈ।"
+      "explanation": "ਉਸ ਦਾ ਸਾਲਾਨਾ ਕਾਰੋਬਾਰ ਵੀ ₹10 ਕਰੋੜ ਦੇ ਅੰਦਰ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ।",
+      "stem": "ਅਪ੍ਰੈਲ 2025 ਤੋਂ ਕਿੰਨੇ ਨਿਵੇਸ਼ ਤੱਕ ਦਾ ਉੱਦਮ 'ਸੂਖਮ' ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "₹25 ਲੱਖ",
+        "₹2.5 ਕਰੋੜ",
+        "₹10 ਕਰੋੜ",
+        "₹25 ਕਰੋੜ"
+      ]
     }
   },
   "ECO-CP-018-Q043": {
     "en": {
       "options": [
-        "Delicensing: special zones; SEZ: linked transport; corridor: fewer approvals",
-        "Delicensing: linked transport; SEZ: fewer approvals; corridor: special zones",
-        "Delicensing: fewer approvals; SEZ: special zones; corridor: linked transport",
-        "Delicensing: sale of shares; SEZ: farm loans; corridor: crop insurance"
-      ]
+        "Cottage industry",
+        "Sunset industry",
+        "Sunrise industry",
+        "Footloose industry"
+      ],
+      "stem": "What is a new and fast-growing industry called?",
+      "explanation": "Electric vehicles and chip-making are examples."
     },
     "hi": {
       "options": [
-        "लाइसेंस-मुक्ति: विशेष क्षेत्र; SEZ: जुड़ा परिवहन; गलियारा: कम अनुमति",
-        "लाइसेंस-मुक्ति: जुड़ा परिवहन; SEZ: कम अनुमति; गलियारा: विशेष क्षेत्र",
-        "लाइसेंस-मुक्ति: कम अनुमति; SEZ: विशेष क्षेत्र; गलियारा: जुड़ा परिवहन",
-        "लाइसेंस-मुक्ति: शेयर बिक्री; SEZ: कृषि ऋण; गलियारा: फसल बीमा"
-      ]
+        "कुटीर उद्योग",
+        "सनसेट उद्योग",
+        "सनराइज़ उद्योग",
+        "स्वच्छंद उद्योग"
+      ],
+      "stem": "नए और तेज़ी से बढ़ते उद्योग को क्या कहते हैं?",
+      "explanation": "बिजली से चलने वाले वाहन और चिप निर्माण इसके उदाहरण हैं।"
     },
     "pa": {
       "options": [
-        "ਲਾਇਸੈਂਸ ਹਟਾਉਣਾ: ਖਾਸ ਇਲਾਕੇ; SEZ: ਜੁੜੀ ਆਵਾਜਾਈ; ਕੌਰੀਡੋਰ: ਘੱਟ ਮਨਜ਼ੂਰੀਆਂ",
-        "ਲਾਇਸੈਂਸ ਹਟਾਉਣਾ: ਜੁੜੀ ਆਵਾਜਾਈ; SEZ: ਘੱਟ ਮਨਜ਼ੂਰੀਆਂ; ਕੌਰੀਡੋਰ: ਖਾਸ ਇਲਾਕੇ",
-        "ਲਾਇਸੈਂਸ ਹਟਾਉਣਾ: ਘੱਟ ਮਨਜ਼ੂਰੀਆਂ; SEZ: ਖਾਸ ਇਲਾਕੇ; ਕੌਰੀਡੋਰ: ਜੁੜੀ ਆਵਾਜਾਈ",
-        "ਲਾਇਸੈਂਸ ਹਟਾਉਣਾ: ਸ਼ੇਅਰ ਵਿਕਰੀ; SEZ: ਖੇਤੀ ਕਰਜ਼ਾ; ਕੌਰੀਡੋਰ: ਫਸਲ ਬੀਮਾ"
-      ]
+        "ਘਰੇਲੂ ਉਦਯੋਗ",
+        "ਸਨਸੈੱਟ ਉਦਯੋਗ",
+        "ਸਨਰਾਈਜ਼ ਉਦਯੋਗ",
+        "ਫੁੱਟਲੂਜ਼ ਉਦਯੋਗ"
+      ],
+      "stem": "ਨਵੇਂ ਅਤੇ ਤੇਜ਼ੀ ਨਾਲ ਵਧਦੇ ਉਦਯੋਗ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "explanation": "ਬਿਜਲੀ ਨਾਲ ਚੱਲਣ ਵਾਲੀਆਂ ਗੱਡੀਆਂ ਅਤੇ ਚਿੱਪ ਨਿਰਮਾਣ ਇਸ ਦੀਆਂ ਉਦਾਹਰਨਾਂ ਹਨ।"
     }
   },
   "ECO-CP-018-Q044": {
@@ -5539,27 +5614,33 @@
   "ECO-CP-019-QL06-Q04": {
     "en": {
       "options": [
-        "NAV is the value of one unit; return is the gain or loss over time",
-        "NAV is the gain or loss over time; return is the value of one unit",
-        "NAV is the number of units held; return is the fee of the fund",
-        "NAV is the tax on units; return is the date of maturity"
-      ]
+        "Systematic Investment Plan",
+        "Share Issue Price",
+        "Savings Insurance Policy",
+        "Stock Index Portfolio"
+      ],
+      "stem": "What does SIP stand for in mutual funds?",
+      "explanation": "A person puts in a fixed amount regularly, such as every month."
     },
     "hi": {
       "options": [
-        "NAV एक यूनिट का मूल्य है; प्रतिफल समय के साथ लाभ या हानि है",
-        "NAV समय के साथ लाभ या हानि है; प्रतिफल एक यूनिट का मूल्य है",
-        "NAV यूनिटों की संख्या है; प्रतिफल फंड का शुल्क है",
-        "NAV यूनिटों पर कर है; प्रतिफल परिपक्वता की तिथि है"
-      ]
+        "व्यवस्थित निवेश योजना",
+        "शेयर निर्गम मूल्य",
+        "बचत बीमा पॉलिसी",
+        "शेयर सूचकांक पोर्टफोलियो"
+      ],
+      "stem": "म्यूचुअल फंड में एसआईपी का पूरा नाम क्या है?",
+      "explanation": "इसमें व्यक्ति नियमित रूप से, जैसे हर महीने, तय राशि लगाता है।"
     },
     "pa": {
       "options": [
-        "NAV ਇੱਕ ਯੂਨਿਟ ਦਾ ਮੁੱਲ ਹੈ; ਰਿਟਰਨ ਸਮੇਂ ਨਾਲ ਹੋਇਆ ਲਾਭ ਜਾਂ ਘਾਟਾ ਹੈ",
-        "NAV ਸਮੇਂ ਨਾਲ ਹੋਇਆ ਲਾਭ ਜਾਂ ਘਾਟਾ ਹੈ; ਰਿਟਰਨ ਇੱਕ ਯੂਨਿਟ ਦਾ ਮੁੱਲ ਹੈ",
-        "NAV ਯੂਨਿਟਾਂ ਦੀ ਗਿਣਤੀ ਹੈ; ਰਿਟਰਨ ਫੰਡ ਦੀ ਫੀਸ ਹੈ",
-        "NAV ਯੂਨਿਟਾਂ ਉੱਤੇ ਕਰ ਹੈ; ਰਿਟਰਨ ਮਿਆਦ ਪੂਰੀ ਹੋਣ ਦੀ ਤਾਰੀਖ ਹੈ"
-      ]
+        "ਨਿਯਮਬੱਧ ਨਿਵੇਸ਼ ਯੋਜਨਾ",
+        "ਸ਼ੇਅਰ ਜਾਰੀ ਕਰਨ ਦੀ ਕੀਮਤ",
+        "ਬੱਚਤ ਬੀਮਾ ਪਾਲਿਸੀ",
+        "ਸ਼ੇਅਰ ਸੂਚਕ ਅੰਕ ਪੋਰਟਫੋਲੀਓ"
+      ],
+      "stem": "ਮਿਉਚੁਅਲ ਫੰਡ ਵਿੱਚ ਐਸ.ਆਈ.ਪੀ. ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+      "explanation": "ਇਸ ਵਿੱਚ ਵਿਅਕਤੀ ਬਾਕਾਇਦਾ, ਜਿਵੇਂ ਹਰ ਮਹੀਨੇ, ਪੱਕੀ ਰਕਮ ਲਾਉਂਦਾ ਹੈ।"
     }
   },
   "ECO-CP-019-QL07-Q03": {
@@ -5965,27 +6046,33 @@
   "ECO-CP-020-Q019": {
     "en": {
       "options": [
-        "Loan taken from a foreign bank",
-        "Export of cloth to Europe",
-        "Import of machinery from Japan",
-        "Spending by foreign tourists in India"
-      ]
+        "Greenfield investment",
+        "Brownfield investment",
+        "Portfolio investment",
+        "Hot money"
+      ],
+      "stem": "A foreign company builds a completely new factory in India. What is this type of investment called?",
+      "explanation": "Buying or expanding an existing plant is called brownfield investment."
     },
     "hi": {
       "options": [
-        "विदेशी बैंक से लिया गया ऋण",
-        "यूरोप को कपड़े का निर्यात",
-        "जापान से मशीनरी का आयात",
-        "भारत में विदेशी पर्यटकों का खर्च"
-      ]
+        "ग्रीनफील्ड निवेश",
+        "ब्राउनफील्ड निवेश",
+        "पोर्टफोलियो निवेश",
+        "हॉट मनी"
+      ],
+      "stem": "विदेशी कंपनी भारत में बिल्कुल नया कारखाना लगाती है। ऐसे निवेश को क्या कहते हैं?",
+      "explanation": "पहले से बना कारखाना खरीदना या बढ़ाना ब्राउनफील्ड निवेश है।"
     },
     "pa": {
       "options": [
-        "ਵਿਦੇਸ਼ੀ ਬੈਂਕ ਤੋਂ ਲਿਆ ਕਰਜ਼ਾ",
-        "ਯੂਰਪ ਨੂੰ ਕੱਪੜੇ ਦੀ ਬਰਾਮਦ",
-        "ਜਾਪਾਨ ਤੋਂ ਮਸ਼ੀਨਰੀ ਦੀ ਦਰਾਮਦ",
-        "ਭਾਰਤ ਵਿੱਚ ਵਿਦੇਸ਼ੀ ਸੈਲਾਨੀਆਂ ਦਾ ਖਰਚ"
-      ]
+        "ਗ੍ਰੀਨਫੀਲਡ ਨਿਵੇਸ਼",
+        "ਬ੍ਰਾਊਨਫੀਲਡ ਨਿਵੇਸ਼",
+        "ਪੋਰਟਫੋਲੀਓ ਨਿਵੇਸ਼",
+        "ਹੌਟ ਮਨੀ"
+      ],
+      "stem": "ਵਿਦੇਸ਼ੀ ਕੰਪਨੀ ਭਾਰਤ ਵਿੱਚ ਬਿਲਕੁਲ ਨਵਾਂ ਕਾਰਖਾਨਾ ਲਾਉਂਦੀ ਹੈ। ਅਜਿਹੇ ਨਿਵੇਸ਼ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "explanation": "ਪਹਿਲਾਂ ਬਣਿਆ ਕਾਰਖਾਨਾ ਖ਼ਰੀਦਣਾ ਜਾਂ ਵਧਾਉਣਾ ਬ੍ਰਾਊਨਫੀਲਡ ਨਿਵੇਸ਼ ਹੈ।"
     }
   },
   "ECO-CP-020-Q021": {
@@ -7183,27 +7270,33 @@
   "ECO-CP-022-Q24": {
     "en": {
       "options": [
-        "It removes the effect of population in each country",
-        "It shows what income can actually buy in each country",
-        "It counts income earned abroad by each country",
-        "It leaves out the prices of goods in each country"
-      ]
+        "Capital flight",
+        "Brain drain",
+        "Baby boom",
+        "Urban sprawl"
+      ],
+      "stem": "What is the moving abroad of skilled people for better jobs called?",
+      "explanation": "The home country loses the doctors and engineers it has trained."
     },
     "hi": {
       "options": [
-        "यह हर देश की जनसंख्या का प्रभाव हटाता है",
-        "यह दिखाता है कि हर देश में आय से वास्तव में क्या खरीदा जा सकता है",
-        "यह हर देश की विदेश में कमाई आय गिनता है",
-        "यह हर देश में वस्तुओं की कीमतें छोड़ देता है"
-      ]
+        "पूँजी पलायन",
+        "प्रतिभा पलायन",
+        "जन्म दर में उछाल",
+        "शहरी फैलाव"
+      ],
+      "stem": "बेहतर नौकरी के लिए कुशल लोगों के विदेश चले जाने को क्या कहते हैं?",
+      "explanation": "अपना देश उन डॉक्टरों और इंजीनियरों को खो देता है जिन्हें उसने पढ़ाया।"
     },
     "pa": {
       "options": [
-        "ਇਹ ਹਰ ਦੇਸ਼ ਦੀ ਆਬਾਦੀ ਦਾ ਅਸਰ ਹਟਾਉਂਦੀ ਹੈ",
-        "ਇਹ ਦੱਸਦੀ ਹੈ ਕਿ ਹਰ ਦੇਸ਼ ਵਿੱਚ ਆਮਦਨ ਨਾਲ ਅਸਲ ਵਿੱਚ ਕੀ ਖਰੀਦਿਆ ਜਾ ਸਕਦਾ ਹੈ",
-        "ਇਹ ਹਰ ਦੇਸ਼ ਦੀ ਵਿਦੇਸ਼ ਵਿੱਚ ਕਮਾਈ ਆਮਦਨ ਗਿਣਦੀ ਹੈ",
-        "ਇਹ ਹਰ ਦੇਸ਼ ਵਿੱਚ ਵਸਤੂਆਂ ਦੀਆਂ ਕੀਮਤਾਂ ਛੱਡ ਦਿੰਦੀ ਹੈ"
-      ]
+        "ਪੂੰਜੀ ਦਾ ਨਿਕਾਸ",
+        "ਦਿਮਾਗ਼ੀ ਨਿਕਾਸ (ਬ੍ਰੇਨ ਡਰੇਨ)",
+        "ਜਨਮ ਦਰ ਵਿੱਚ ਉਛਾਲ",
+        "ਸ਼ਹਿਰਾਂ ਦਾ ਫੈਲਾਅ"
+      ],
+      "stem": "ਵਧੀਆ ਨੌਕਰੀ ਲਈ ਹੁਨਰਮੰਦ ਲੋਕਾਂ ਦੇ ਵਿਦੇਸ਼ ਚਲੇ ਜਾਣ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "explanation": "ਆਪਣਾ ਦੇਸ਼ ਉਹਨਾਂ ਡਾਕਟਰਾਂ ਅਤੇ ਇੰਜੀਨੀਅਰਾਂ ਨੂੰ ਗੁਆ ਲੈਂਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਨੂੰ ਉਸ ਨੇ ਪੜ੍ਹਾਇਆ।"
     }
   },
   "ECO-CP-022-Q25": {
@@ -7467,14 +7560,34 @@
   "ECO-CP-022-Q43": {
     "en": {
       "options": [
-        "HDI—inflation; Gini—life expectancy; MPI—trade balance",
-        "HDI—tax revenue; Gini—GDP growth; MPI—exchange rate",
-        "HDI—human-development achievement; Gini—inequality; MPI—multiple deprivations",
-        "HDI—fiscal deficit; Gini—schooling years; MPI—money supply"
-      ]
+        "UNDP",
+        "IMF",
+        "World Economic Forum",
+        "World Health Organization"
+      ],
+      "stem": "Which organisation publishes the Global Gender Gap Report?",
+      "explanation": "It compares women and men in work, education, health and politics."
     },
-    "hi": {},
-    "pa": {}
+    "hi": {
+      "stem": "वैश्विक लैंगिक अंतराल रिपोर्ट कौन-सी संस्था प्रकाशित करती है?",
+      "options": [
+        "यूएनडीपी",
+        "अंतरराष्ट्रीय मुद्रा कोष",
+        "विश्व आर्थिक मंच",
+        "विश्व स्वास्थ्य संगठन"
+      ],
+      "explanation": "यह काम, शिक्षा, स्वास्थ्य और राजनीति में महिलाओं और पुरुषों की तुलना करती है।"
+    },
+    "pa": {
+      "stem": "ਵਿਸ਼ਵ ਲਿੰਗ ਪਾੜਾ ਰਿਪੋਰਟ ਕਿਹੜੀ ਸੰਸਥਾ ਜਾਰੀ ਕਰਦੀ ਹੈ?",
+      "options": [
+        "ਯੂ.ਐਨ.ਡੀ.ਪੀ.",
+        "ਕੌਮਾਂਤਰੀ ਮੁਦਰਾ ਕੋਸ਼",
+        "ਵਿਸ਼ਵ ਆਰਥਿਕ ਮੰਚ",
+        "ਵਿਸ਼ਵ ਸਿਹਤ ਸੰਗਠਨ"
+      ],
+      "explanation": "ਇਹ ਕੰਮ, ਸਿੱਖਿਆ, ਸਿਹਤ ਅਤੇ ਰਾਜਨੀਤੀ ਵਿੱਚ ਔਰਤਾਂ ਅਤੇ ਮਰਦਾਂ ਦੀ ਤੁਲਨਾ ਕਰਦੀ ਹੈ।"
+    }
   },
   "ECO-CP-023-Q02": {
     "en": {
@@ -7956,27 +8069,67 @@
     }
   },
   "ECO-CP-023-Q42": {
-    "en": {},
-    "hi": {},
+    "en": {
+      "stem": "India nationalised its non-coking coal mines in which year?",
+      "options": [
+        "1956",
+        "1973",
+        "1969",
+        "1991"
+      ],
+      "explanation": "Coal India Limited was formed in 1975."
+    },
+    "hi": {
+      "stem": "भारत में गैर-कोकिंग कोयला खानों का राष्ट्रीयकरण किस वर्ष हुआ?",
+      "options": [
+        "1956",
+        "1973",
+        "1969",
+        "1991"
+      ],
+      "explanation": "कोल इंडिया लिमिटेड 1975 में बनी।"
+    },
     "pa": {
       "options": [
-        "ਨੀਤੀ ਆਯੋਗ 2015 → FRBM ਐਕਟ 2003 → GST ਸ਼ੁਰੂਆਤ 2017",
-        "FRBM ਐਕਟ 2003 → ਨੀਤੀ ਆਯੋਗ 2015 → GST ਸ਼ੁਰੂਆਤ 2017",
-        "GST ਸ਼ੁਰੂਆਤ 2017 → FRBM ਐਕਟ 2003 → ਨੀਤੀ ਆਯੋਗ 2015",
-        "FRBM ਐਕਟ 2003 → GST ਸ਼ੁਰੂਆਤ 2017 → ਨੀਤੀ ਆਯੋਗ 2015"
-      ]
+        "1956",
+        "1973",
+        "1969",
+        "1991"
+      ],
+      "stem": "ਭਾਰਤ ਵਿੱਚ ਗ਼ੈਰ-ਕੋਕਿੰਗ ਕੋਲਾ ਖਾਣਾਂ ਦਾ ਕੌਮੀਕਰਨ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ?",
+      "explanation": "ਕੋਲ ਇੰਡੀਆ ਲਿਮਟਿਡ 1975 ਵਿੱਚ ਬਣੀ।"
     }
   },
   "ECO-CP-023-Q44": {
-    "en": {},
-    "hi": {},
+    "en": {
+      "stem": "GIFT City, India's first International Financial Services Centre, is in which State?",
+      "options": [
+        "Maharashtra",
+        "Karnataka",
+        "Telangana",
+        "Gujarat"
+      ],
+      "explanation": "It lies near Gandhinagar."
+    },
+    "hi": {
+      "stem": "भारत का पहला अंतरराष्ट्रीय वित्तीय सेवा केंद्र, गिफ्ट सिटी, किस राज्य में है?",
+      "options": [
+        "महाराष्ट्र",
+        "कर्नाटक",
+        "तेलंगाना",
+        "गुजरात"
+      ],
+      "explanation": "यह गांधीनगर के पास है।"
+    },
     "pa": {
       "options": [
-        "WTO ਮੈਂਬਰਸ਼ਿਪ 1995 → SEBI ਕਾਨੂੰਨੀ ਦਰਜਾ 1992 → FRBM ਐਕਟ 2003 → ਨੀਤੀ ਆਯੋਗ 2015 → GST ਸ਼ੁਰੂਆਤ 2017",
-        "SEBI ਕਾਨੂੰਨੀ ਦਰਜਾ 1992 → FRBM ਐਕਟ 2003 → WTO ਮੈਂਬਰਸ਼ਿਪ 1995 → ਨੀਤੀ ਆਯੋਗ 2015 → GST ਸ਼ੁਰੂਆਤ 2017",
-        "SEBI ਕਾਨੂੰਨੀ ਦਰਜਾ 1992 → WTO ਮੈਂਬਰਸ਼ਿਪ 1995 → ਨੀਤੀ ਆਯੋਗ 2015 → FRBM ਐਕਟ 2003 → GST ਸ਼ੁਰੂਆਤ 2017",
-        "SEBI ਕਾਨੂੰਨੀ ਦਰਜਾ 1992 → WTO ਮੈਂਬਰਸ਼ਿਪ 1995 → FRBM ਐਕਟ 2003 → ਨੀਤੀ ਆਯੋਗ 2015 → GST ਸ਼ੁਰੂਆਤ 2017"
-      ]
+        "ਮਹਾਰਾਸ਼ਟਰ",
+        "ਕਰਨਾਟਕ",
+        "ਤੇਲੰਗਾਨਾ",
+        "ਗੁਜਰਾਤ"
+      ],
+      "stem": "ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਕੌਮਾਂਤਰੀ ਵਿੱਤੀ ਸੇਵਾ ਕੇਂਦਰ, ਗਿਫਟ ਸਿਟੀ, ਕਿਹੜੇ ਰਾਜ ਵਿੱਚ ਹੈ?",
+      "explanation": "ਇਹ ਗਾਂਧੀਨਗਰ ਦੇ ਕੋਲ ਹੈ।"
     }
   },
   "ECO-CP-024-Q03": {
@@ -8425,27 +8578,33 @@
   "ECO-CP-025-Q12": {
     "en": {
       "options": [
-        "MUDRA gives the loan; the bank acts as its guarantor",
-        "The RBI gives the loan; the bank collects the interest",
-        "The bank gives the loan; MUDRA supports the lender",
-        "The State gives the loan; MUDRA collects the interest"
-      ]
+        "₹5 lakh",
+        "₹50 lakh",
+        "₹20 lakh",
+        "₹1 crore"
+      ],
+      "stem": "What is the largest loan now available under the PM MUDRA Yojana?",
+      "explanation": "This is the 'Tarun Plus' loan, for those who have repaid an earlier Tarun loan."
     },
     "hi": {
       "options": [
-        "ऋण MUDRA देता है; बैंक उसका गारंटर होता है",
-        "ऋण RBI देता है; बैंक ब्याज वसूलता है",
-        "ऋण बैंक देता है; MUDRA ऋणदाता को सहायता देता है",
-        "ऋण राज्य देता है; MUDRA ब्याज वसूलता है"
-      ]
+        "₹5 लाख",
+        "₹50 लाख",
+        "₹20 लाख",
+        "₹1 करोड़"
+      ],
+      "stem": "पीएम मुद्रा योजना में अब सबसे बड़ा ऋण कितना मिल सकता है?",
+      "explanation": "यह 'तरुण प्लस' ऋण है, जो पहले का तरुण ऋण चुकाने वालों को मिलता है।"
     },
     "pa": {
       "options": [
-        "ਕਰਜ਼ਾ MUDRA ਦਿੰਦਾ ਹੈ; ਬੈਂਕ ਉਸਦਾ ਗਾਰੰਟਰ ਹੁੰਦਾ ਹੈ",
-        "ਕਰਜ਼ਾ RBI ਦਿੰਦਾ ਹੈ; ਬੈਂਕ ਵਿਆਜ ਵਸੂਲਦਾ ਹੈ",
-        "ਕਰਜ਼ਾ ਬੈਂਕ ਦਿੰਦਾ ਹੈ; MUDRA ਕਰਜ਼ਾ ਦੇਣ ਵਾਲੇ ਨੂੰ ਸਹਾਇਤਾ ਦਿੰਦਾ ਹੈ",
-        "ਕਰਜ਼ਾ ਰਾਜ ਦਿੰਦਾ ਹੈ; MUDRA ਵਿਆਜ ਵਸੂਲਦਾ ਹੈ"
-      ]
+        "₹5 ਲੱਖ",
+        "₹50 ਲੱਖ",
+        "₹20 ਲੱਖ",
+        "₹1 ਕਰੋੜ"
+      ],
+      "stem": "ਪੀਐਮ ਮੁਦਰਾ ਯੋਜਨਾ ਵਿੱਚ ਹੁਣ ਸਭ ਤੋਂ ਵੱਡਾ ਕਰਜ਼ਾ ਕਿੰਨਾ ਮਿਲ ਸਕਦਾ ਹੈ?",
+      "explanation": "ਇਹ 'ਤਰੁਣ ਪਲੱਸ' ਕਰਜ਼ਾ ਹੈ, ਜੋ ਪਹਿਲਾ ਤਰੁਣ ਕਰਜ਼ਾ ਮੋੜਨ ਵਾਲਿਆਂ ਨੂੰ ਮਿਲਦਾ ਹੈ।"
     }
   },
   "ECO-CP-025-Q15": {
@@ -19463,5 +19622,2917 @@
     },
     "hi": {},
     "pa": {}
+  },
+  "ECO-CP-015-V2-Q01-04": {
+    "en": {
+      "stem": "Who prepared the People's Plan of 1945?",
+      "options": [
+        "M. N. Roy",
+        "M. Visvesvaraya",
+        "J. R. D. Tata",
+        "Vinoba Bhave"
+      ],
+      "explanation": "It gave first place to agriculture and basic needs."
+    },
+    "hi": {
+      "stem": "1945 की जन योजना (पीपल्स प्लान) किसने तैयार की?",
+      "options": [
+        "एम. एन. रॉय",
+        "एम. विश्वेश्वरैया",
+        "जे. आर. डी. टाटा",
+        "विनोबा भावे"
+      ],
+      "explanation": "इसमें कृषि और मूल जरूरतों को पहला स्थान दिया गया।"
+    },
+    "pa": {
+      "stem": "1945 ਦੀ ਲੋਕ ਯੋਜਨਾ (ਪੀਪਲਜ਼ ਪਲਾਨ) ਕਿਸ ਨੇ ਤਿਆਰ ਕੀਤੀ?",
+      "options": [
+        "ਐਮ. ਐਨ. ਰਾਏ",
+        "ਐਮ. ਵਿਸ਼ਵੇਸ਼ਵਰੱਈਆ",
+        "ਜੇ. ਆਰ. ਡੀ. ਟਾਟਾ",
+        "ਵਿਨੋਬਾ ਭਾਵੇ"
+      ],
+      "explanation": "ਇਸ ਵਿੱਚ ਖੇਤੀ ਅਤੇ ਮੁੱਢਲੀਆਂ ਲੋੜਾਂ ਨੂੰ ਪਹਿਲੀ ਥਾਂ ਦਿੱਤੀ ਗਈ।"
+    }
+  },
+  "ECO-CP-015-V2-Q02-03": {
+    "en": {
+      "stem": "In which year was the National Development Council set up?",
+      "options": [
+        "1952",
+        "1947",
+        "1965",
+        "1991"
+      ],
+      "explanation": "The Prime Minister headed it and Chief Ministers were members."
+    },
+    "hi": {
+      "stem": "राष्ट्रीय विकास परिषद का गठन किस वर्ष हुआ?",
+      "options": [
+        "1952",
+        "1947",
+        "1965",
+        "1991"
+      ],
+      "explanation": "प्रधानमंत्री इसके अध्यक्ष और मुख्यमंत्री सदस्य होते थे।"
+    },
+    "pa": {
+      "stem": "ਕੌਮੀ ਵਿਕਾਸ ਕੌਂਸਲ ਕਿਹੜੇ ਸਾਲ ਬਣੀ?",
+      "options": [
+        "1952",
+        "1947",
+        "1965",
+        "1991"
+      ],
+      "explanation": "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਇਸ ਦੇ ਮੁਖੀ ਅਤੇ ਮੁੱਖ ਮੰਤਰੀ ਮੈਂਬਰ ਹੁੰਦੇ ਸਨ।"
+    }
+  },
+  "ECO-CP-015-V2-Q03-04": {
+    "en": {
+      "stem": "The steel plants at Bhilai, Durgapur and Rourkela were set up under which Five-Year Plan?",
+      "options": [
+        "First",
+        "Fourth",
+        "Second",
+        "Fifth"
+      ],
+      "explanation": "This Plan gave first place to heavy industry."
+    },
+    "hi": {
+      "stem": "भिलाई, दुर्गापुर और राउरकेला के इस्पात कारखाने किस पंचवर्षीय योजना में लगे?",
+      "options": [
+        "पहली",
+        "चौथी",
+        "दूसरी",
+        "पाँचवीं"
+      ],
+      "explanation": "इस योजना में भारी उद्योग को पहला स्थान मिला।"
+    },
+    "pa": {
+      "stem": "ਭਿਲਾਈ, ਦੁਰਗਾਪੁਰ ਅਤੇ ਰੁੜਕੇਲਾ ਦੇ ਸਟੀਲ ਕਾਰਖਾਨੇ ਕਿਹੜੀ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ ਵਿੱਚ ਲੱਗੇ?",
+      "options": [
+        "ਪਹਿਲੀ",
+        "ਚੌਥੀ",
+        "ਦੂਜੀ",
+        "ਪੰਜਵੀਂ"
+      ],
+      "explanation": "ਇਸ ਯੋਜਨਾ ਵਿੱਚ ਭਾਰੀ ਉਦਯੋਗ ਨੂੰ ਪਹਿਲੀ ਥਾਂ ਮਿਲੀ।"
+    }
+  },
+  "ECO-CP-015-V2-Q05-02": {
+    "en": {
+      "stem": "Wars with which two countries hurt the Third Five-Year Plan?",
+      "options": [
+        "China and Nepal",
+        "Pakistan and Sri Lanka",
+        "China and Pakistan",
+        "Portugal and China"
+      ],
+      "explanation": "The wars were in 1962 and 1965. A drought also came in 1965-66."
+    },
+    "hi": {
+      "stem": "किन दो देशों से युद्ध ने तीसरी पंचवर्षीय योजना को हानि पहुँचाई?",
+      "options": [
+        "चीन और नेपाल",
+        "पाकिस्तान और श्रीलंका",
+        "चीन और पाकिस्तान",
+        "पुर्तगाल और चीन"
+      ],
+      "explanation": "युद्ध 1962 और 1965 में हुए। 1965-66 में सूखा भी पड़ा।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਦੋ ਦੇਸ਼ਾਂ ਨਾਲ ਜੰਗ ਨੇ ਤੀਜੀ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਇਆ?",
+      "options": [
+        "ਚੀਨ ਅਤੇ ਨੇਪਾਲ",
+        "ਪਾਕਿਸਤਾਨ ਅਤੇ ਸ੍ਰੀਲੰਕਾ",
+        "ਚੀਨ ਅਤੇ ਪਾਕਿਸਤਾਨ",
+        "ਪੁਰਤਗਾਲ ਅਤੇ ਚੀਨ"
+      ],
+      "explanation": "ਜੰਗਾਂ 1962 ਅਤੇ 1965 ਵਿੱਚ ਹੋਈਆਂ। 1965-66 ਵਿੱਚ ਸੋਕਾ ਵੀ ਪਿਆ।"
+    }
+  },
+  "ECO-CP-015-V2-Q05-04": {
+    "en": {
+      "stem": "Who was the Prime Minister when the Fourth Five-Year Plan began in 1969?",
+      "options": [
+        "Indira Gandhi",
+        "Jawaharlal Nehru",
+        "Lal Bahadur Shastri",
+        "Morarji Desai"
+      ],
+      "explanation": "Three Annual Plans had come before it."
+    },
+    "hi": {
+      "stem": "1969 में चौथी पंचवर्षीय योजना शुरू होने के समय देश का प्रधानमंत्री कौन था?",
+      "options": [
+        "इंदिरा गांधी",
+        "जवाहरलाल नेहरू",
+        "लाल बहादुर शास्त्री",
+        "मोरारजी देसाई"
+      ],
+      "explanation": "इससे पहले तीन वार्षिक योजनाएँ आई थीं।"
+    },
+    "pa": {
+      "stem": "1969 ਵਿੱਚ ਚੌਥੀ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ ਸ਼ੁਰੂ ਹੋਣ ਵੇਲੇ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਇੰਦਰਾ ਗਾਂਧੀ",
+        "ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ",
+        "ਲਾਲ ਬਹਾਦਰ ਸ਼ਾਸਤਰੀ",
+        "ਮੋਰਾਰਜੀ ਦੇਸਾਈ"
+      ],
+      "explanation": "ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਤਿੰਨ ਸਾਲਾਨਾ ਯੋਜਨਾਵਾਂ ਆਈਆਂ ਸਨ।"
+    }
+  },
+  "ECO-CP-015-V2-Q10-04": {
+    "en": {
+      "stem": "Which programme, started in 2018, works to improve India's least developed districts?",
+      "options": [
+        "Smart Cities Mission",
+        "Aspirational Districts Programme",
+        "Digital India Programme",
+        "Make in India Initiative"
+      ],
+      "explanation": "NITI Aayog guides it and ranks the districts on their progress."
+    },
+    "hi": {
+      "stem": "भारत के सबसे कम विकसित जिलों को सुधारने के लिए 2018 में कौन-सा कार्यक्रम शुरू हुआ?",
+      "options": [
+        "स्मार्ट सिटी मिशन",
+        "आकांक्षी जिला कार्यक्रम",
+        "डिजिटल इंडिया",
+        "मेक इन इंडिया"
+      ],
+      "explanation": "नीति आयोग इसे चलाता है और प्रगति के आधार पर जिलों को रैंक देता है।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਘੱਟ ਵਿਕਸਿਤ ਜ਼ਿਲ੍ਹਿਆਂ ਨੂੰ ਸੁਧਾਰਨ ਲਈ 2018 ਵਿੱਚ ਕਿਹੜਾ ਪ੍ਰੋਗਰਾਮ ਸ਼ੁਰੂ ਹੋਇਆ?",
+      "options": [
+        "ਸਮਾਰਟ ਸਿਟੀ ਮਿਸ਼ਨ",
+        "ਖ਼ਾਹਿਸ਼ੀ ਜ਼ਿਲ੍ਹਾ ਪ੍ਰੋਗਰਾਮ",
+        "ਡਿਜੀਟਲ ਇੰਡੀਆ",
+        "ਮੇਕ ਇਨ ਇੰਡੀਆ"
+      ],
+      "explanation": "ਨੀਤੀ ਆਯੋਗ ਇਸ ਦੀ ਅਗਵਾਈ ਕਰਦਾ ਹੈ ਅਤੇ ਤਰੱਕੀ ਅਨੁਸਾਰ ਜ਼ਿਲ੍ਹਿਆਂ ਨੂੰ ਦਰਜਾ ਦਿੰਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-015-V2-Q11-02": {
+    "en": {
+      "stem": "Which was the first Five-Year Plan after the reforms of 1991?",
+      "options": [
+        "Eighth",
+        "Sixth",
+        "Seventh",
+        "Tenth"
+      ],
+      "explanation": "It ran from 1992 to 1997."
+    },
+    "hi": {
+      "stem": "1991 के सुधारों के बाद पहली पंचवर्षीय योजना कौन-सी थी?",
+      "options": [
+        "आठवीं",
+        "छठी",
+        "सातवीं",
+        "दसवीं"
+      ],
+      "explanation": "यह 1992 से 1997 तक चली।"
+    },
+    "pa": {
+      "stem": "1991 ਦੇ ਸੁਧਾਰਾਂ ਤੋਂ ਬਾਅਦ ਪਹਿਲੀ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ ਕਿਹੜੀ ਸੀ?",
+      "options": [
+        "ਅੱਠਵੀਂ",
+        "ਛੇਵੀਂ",
+        "ਸੱਤਵੀਂ",
+        "ਦਸਵੀਂ"
+      ],
+      "explanation": "ਇਹ 1992 ਤੋਂ 1997 ਤੱਕ ਚੱਲੀ।"
+    }
+  },
+  "ECO-CP-015-V2-Q11-03": {
+    "en": {
+      "stem": "What does 'cooperative federalism' mean?",
+      "options": [
+        "Centre taking over all State powers",
+        "Centre and States working together",
+        "States leaving the Union at will",
+        "Local bodies making national laws"
+      ],
+      "explanation": "NITI Aayog was given this as one of its aims."
+    },
+    "hi": {
+      "stem": "'सहकारी संघवाद' का क्या अर्थ है?",
+      "options": [
+        "केंद्र का राज्यों की सभी शक्तियाँ लेना",
+        "केंद्र और राज्यों का मिलकर काम करना",
+        "राज्यों का मर्जी से संघ छोड़ना",
+        "स्थानीय निकायों का राष्ट्रीय कानून बनाना"
+      ],
+      "explanation": "यह नीति आयोग के लक्ष्यों में से एक है।"
+    },
+    "pa": {
+      "stem": "'ਸਹਿਕਾਰੀ ਸੰਘਵਾਦ' ਦਾ ਕੀ ਅਰਥ ਹੈ?",
+      "options": [
+        "ਕੇਂਦਰ ਦਾ ਰਾਜਾਂ ਦੀਆਂ ਸਾਰੀਆਂ ਸ਼ਕਤੀਆਂ ਲੈਣਾ",
+        "ਕੇਂਦਰ ਅਤੇ ਰਾਜਾਂ ਦਾ ਮਿਲ ਕੇ ਕੰਮ ਕਰਨਾ",
+        "ਰਾਜਾਂ ਦਾ ਮਰਜ਼ੀ ਨਾਲ ਸੰਘ ਛੱਡਣਾ",
+        "ਸਥਾਨਕ ਸੰਸਥਾਵਾਂ ਦਾ ਕੌਮੀ ਕਾਨੂੰਨ ਬਣਾਉਣਾ"
+      ],
+      "explanation": "ਇਹ ਨੀਤੀ ਆਯੋਗ ਦੇ ਟੀਚਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+    }
+  },
+  "ECO-CP-015-V2-Q12-02": {
+    "en": {
+      "stem": "Which Five-Year Plan began in the 50th year of India's independence?",
+      "options": [
+        "Eighth",
+        "Ninth",
+        "Tenth",
+        "Seventh"
+      ],
+      "explanation": "It ran from 1997 to 2002."
+    },
+    "hi": {
+      "stem": "भारत की स्वतंत्रता के 50वें वर्ष में कौन-सी पंचवर्षीय योजना शुरू हुई?",
+      "options": [
+        "आठवीं",
+        "नौवीं",
+        "दसवीं",
+        "सातवीं"
+      ],
+      "explanation": "यह 1997 से 2002 तक चली।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਦੀ ਆਜ਼ਾਦੀ ਦੇ 50ਵੇਂ ਸਾਲ ਵਿੱਚ ਕਿਹੜੀ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ ਸ਼ੁਰੂ ਹੋਈ?",
+      "options": [
+        "ਅੱਠਵੀਂ",
+        "ਨੌਵੀਂ",
+        "ਦਸਵੀਂ",
+        "ਸੱਤਵੀਂ"
+      ],
+      "explanation": "ਇਹ 1997 ਤੋਂ 2002 ਤੱਕ ਚੱਲੀ।"
+    }
+  },
+  "ECO-CP-016-Q01-04": {
+    "en": {
+      "stem": "India took loans from which two institutions to meet the crisis of 1991?",
+      "options": [
+        "IMF and World Bank",
+        "WTO and ADB",
+        "UNDP and WHO",
+        "AIIB and NDB"
+      ],
+      "explanation": "They asked India to reduce controls and open its economy."
+    },
+    "hi": {
+      "stem": "1991 के संकट से निपटने के लिए भारत ने किन दो संस्थाओं से ऋण लिया?",
+      "options": [
+        "IMF और विश्व बैंक",
+        "विश्व व्यापार संगठन और एशियाई विकास बैंक",
+        "यूएनडीपी और विश्व स्वास्थ्य संगठन",
+        "एआईआईबी और न्यू डेवलपमेंट बैंक"
+      ],
+      "explanation": "उन्होंने भारत से नियंत्रण घटाने और अर्थव्यवस्था खोलने को कहा।"
+    },
+    "pa": {
+      "stem": "1991 ਦੇ ਸੰਕਟ ਨਾਲ ਨਜਿੱਠਣ ਲਈ ਭਾਰਤ ਨੇ ਕਿਹੜੀਆਂ ਦੋ ਸੰਸਥਾਵਾਂ ਤੋਂ ਕਰਜ਼ਾ ਲਿਆ?",
+      "options": [
+        "IMF ਅਤੇ ਵਿਸ਼ਵ ਬੈਂਕ",
+        "ਵਿਸ਼ਵ ਵਪਾਰ ਸੰਗਠਨ ਅਤੇ ਏਸ਼ੀਆਈ ਵਿਕਾਸ ਬੈਂਕ",
+        "ਯੂ.ਐਨ.ਡੀ.ਪੀ. ਅਤੇ ਵਿਸ਼ਵ ਸਿਹਤ ਸੰਗਠਨ",
+        "ਏ.ਆਈ.ਆਈ.ਬੀ. ਅਤੇ ਨਿਊ ਡਿਵੈਲਪਮੈਂਟ ਬੈਂਕ"
+      ],
+      "explanation": "ਉਹਨਾਂ ਨੇ ਭਾਰਤ ਨੂੰ ਕੰਟਰੋਲ ਘਟਾਉਣ ਅਤੇ ਅਰਥਵਿਵਸਥਾ ਖੋਲ੍ਹਣ ਲਈ ਕਿਹਾ।"
+    }
+  },
+  "ECO-CP-016-Q03-04": {
+    "en": {
+      "stem": "Who used the term 'Licence-Permit Raj' to criticise India's system of controls?",
+      "options": [
+        "Jawaharlal Nehru",
+        "P. C. Mahalanobis",
+        "C. Rajagopalachari",
+        "Indira Gandhi"
+      ],
+      "explanation": "Firms then needed many permits to start or expand a factory."
+    },
+    "hi": {
+      "stem": "भारत की नियंत्रण प्रणाली की आलोचना में 'लाइसेंस-परमिट राज' शब्द का प्रयोग किसने किया?",
+      "options": [
+        "जवाहरलाल नेहरू",
+        "पी. सी. महालनोबिस",
+        "सी. राजगोपालाचारी",
+        "इंदिरा गांधी"
+      ],
+      "explanation": "तब कारखाना लगाने या बढ़ाने के लिए कई अनुमतियाँ चाहिए होती थीं।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਦੀ ਕੰਟਰੋਲ ਪ੍ਰਣਾਲੀ ਦੀ ਆਲੋਚਨਾ ਵਿੱਚ 'ਲਾਇਸੈਂਸ-ਪਰਮਿਟ ਰਾਜ' ਸ਼ਬਦ ਕਿਸ ਨੇ ਵਰਤਿਆ?",
+      "options": [
+        "ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ",
+        "ਪੀ. ਸੀ. ਮਹਾਲਨੋਬਿਸ",
+        "ਸੀ. ਰਾਜਗੋਪਾਲਾਚਾਰੀ",
+        "ਇੰਦਰਾ ਗਾਂਧੀ"
+      ],
+      "explanation": "ਉਦੋਂ ਕਾਰਖਾਨਾ ਲਾਉਣ ਜਾਂ ਵਧਾਉਣ ਲਈ ਕਈ ਮਨਜ਼ੂਰੀਆਂ ਚਾਹੀਦੀਆਂ ਸਨ।"
+    }
+  },
+  "ECO-CP-016-Q05-04": {
+    "en": {
+      "stem": "Which board cleared many foreign investment proposals in India until it was abolished in 2017?",
+      "options": [
+        "Foreign Investment Promotion Board",
+        "Board of Trade",
+        "Tariff Commission",
+        "Investor Protection Board"
+      ],
+      "explanation": "Ministries concerned now clear such proposals."
+    },
+    "hi": {
+      "stem": "2017 में समाप्त होने तक भारत में कई विदेशी निवेश प्रस्तावों को मंजूरी कौन-सा बोर्ड देता था?",
+      "options": [
+        "विदेशी निवेश संवर्धन बोर्ड",
+        "व्यापार बोर्ड",
+        "प्रशुल्क आयोग",
+        "निवेशक संरक्षण बोर्ड"
+      ],
+      "explanation": "अब संबंधित मंत्रालय ऐसे प्रस्तावों को मंजूरी देते हैं।"
+    },
+    "pa": {
+      "stem": "2017 ਵਿੱਚ ਖ਼ਤਮ ਹੋਣ ਤੱਕ ਭਾਰਤ ਵਿੱਚ ਕਈ ਵਿਦੇਸ਼ੀ ਨਿਵੇਸ਼ ਤਜਵੀਜ਼ਾਂ ਨੂੰ ਮਨਜ਼ੂਰੀ ਕਿਹੜਾ ਬੋਰਡ ਦਿੰਦਾ ਸੀ?",
+      "options": [
+        "ਵਿਦੇਸ਼ੀ ਨਿਵੇਸ਼ ਪ੍ਰੋਤਸਾਹਨ ਬੋਰਡ",
+        "ਵਪਾਰ ਬੋਰਡ",
+        "ਟੈਰਿਫ ਕਮਿਸ਼ਨ",
+        "ਨਿਵੇਸ਼ਕ ਸੁਰੱਖਿਆ ਬੋਰਡ"
+      ],
+      "explanation": "ਹੁਣ ਸੰਬੰਧਿਤ ਮੰਤਰਾਲੇ ਅਜਿਹੀਆਂ ਤਜਵੀਜ਼ਾਂ ਨੂੰ ਮਨਜ਼ੂਰੀ ਦਿੰਦੇ ਹਨ।"
+    }
+  },
+  "ECO-CP-016-Q06-04": {
+    "en": {
+      "stem": "Who was the Governor of the RBI during the crisis of 1991?",
+      "options": [
+        "Manmohan Singh",
+        "S. Venkitaramanan",
+        "Bimal Jalan",
+        "Y. V. Reddy"
+      ],
+      "explanation": "He held the post from 1990 to 1992."
+    },
+    "hi": {
+      "stem": "1991 के संकट के समय RBI के गवर्नर कौन थे?",
+      "options": [
+        "मनमोहन सिंह",
+        "एस. वेंकटरमणन",
+        "बिमल जालान",
+        "वाई. वी. रेड्डी"
+      ],
+      "explanation": "वे 1990 से 1992 तक इस पद पर रहे।"
+    },
+    "pa": {
+      "stem": "1991 ਦੇ ਸੰਕਟ ਵੇਲੇ RBI ਦੇ ਗਵਰਨਰ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਮਨਮੋਹਨ ਸਿੰਘ",
+        "ਐਸ. ਵੈਂਕਟਰਮਨਨ",
+        "ਬਿਮਲ ਜਾਲਾਨ",
+        "ਵਾਈ. ਵੀ. ਰੈੱਡੀ"
+      ],
+      "explanation": "ਉਹ 1990 ਤੋਂ 1992 ਤੱਕ ਇਸ ਅਹੁਦੇ ਉੱਤੇ ਰਹੇ।"
+    }
+  },
+  "ECO-CP-016-Q12-01": {
+    "en": {
+      "stem": "Which government airline went to the Tata Group in January 2022?",
+      "options": [
+        "Air India",
+        "Pawan Hans",
+        "IndiGo",
+        "SpiceJet"
+      ],
+      "explanation": "The Tatas had started this airline in 1932."
+    },
+    "hi": {
+      "stem": "जनवरी 2022 में कौन-सी सरकारी एयरलाइन टाटा समूह को मिली?",
+      "options": [
+        "एयर इंडिया",
+        "पवन हंस",
+        "इंडिगो",
+        "स्पाइसजेट"
+      ],
+      "explanation": "टाटा ने ही 1932 में यह एयरलाइन शुरू की थी।"
+    },
+    "pa": {
+      "stem": "ਜਨਵਰੀ 2022 ਵਿੱਚ ਕਿਹੜੀ ਸਰਕਾਰੀ ਏਅਰਲਾਈਨ ਟਾਟਾ ਸਮੂਹ ਨੂੰ ਮਿਲੀ?",
+      "options": [
+        "ਏਅਰ ਇੰਡੀਆ",
+        "ਪਵਨ ਹੰਸ",
+        "ਇੰਡੀਗੋ",
+        "ਸਪਾਈਸਜੈੱਟ"
+      ],
+      "explanation": "ਟਾਟਾ ਨੇ ਹੀ 1932 ਵਿੱਚ ਇਹ ਏਅਰਲਾਈਨ ਸ਼ੁਰੂ ਕੀਤੀ ਸੀ।"
+    }
+  },
+  "ECO-CP-017-Q016": {
+    "en": {
+      "stem": "Which of these is a Zaid crop?",
+      "options": [
+        "Watermelon",
+        "Wheat",
+        "Mustard",
+        "Gram"
+      ],
+      "explanation": "It grows in the hot months between the Rabi and Kharif seasons."
+    },
+    "hi": {
+      "stem": "इनमें से ज़ायद फसल कौन-सी है?",
+      "options": [
+        "तरबूज",
+        "गेहूँ",
+        "सरसों",
+        "चना"
+      ],
+      "explanation": "यह रबी और खरीफ के बीच के गर्म महीनों में उगता है।"
+    },
+    "pa": {
+      "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਜ਼ਾਇਦ ਫਸਲ ਕਿਹੜੀ ਹੈ?",
+      "options": [
+        "ਤਰਬੂਜ਼",
+        "ਕਣਕ",
+        "ਸਰ੍ਹੋਂ",
+        "ਛੋਲੇ"
+      ],
+      "explanation": "ਇਹ ਹਾੜ੍ਹੀ ਅਤੇ ਸਾਉਣੀ ਦੇ ਵਿਚਕਾਰਲੇ ਗਰਮ ਮਹੀਨਿਆਂ ਵਿੱਚ ਉੱਗਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-017-Q024": {
+    "en": {
+      "stem": "What is the foodgrain kept by the Government for shortages and emergencies called?",
+      "options": [
+        "Buffer stock",
+        "Seed bank",
+        "Market surplus",
+        "Working capital"
+      ],
+      "explanation": "The Food Corporation of India stores most of it."
+    },
+    "hi": {
+      "stem": "कमी और आपात स्थिति के लिए सरकार द्वारा रखे गए अनाज को क्या कहते हैं?",
+      "options": [
+        "बफर स्टॉक",
+        "बीज बैंक",
+        "विपणन अधिशेष",
+        "कार्यशील पूँजी"
+      ],
+      "explanation": "इसका अधिकांश भाग भारतीय खाद्य निगम रखता है।"
+    },
+    "pa": {
+      "stem": "ਥੁੜ ਅਤੇ ਐਮਰਜੈਂਸੀ ਲਈ ਸਰਕਾਰ ਵੱਲੋਂ ਰੱਖੇ ਅਨਾਜ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਬਫ਼ਰ ਸਟਾਕ",
+        "ਬੀਜ ਬੈਂਕ",
+        "ਮੰਡੀ ਦਾ ਵਾਧੂ ਅਨਾਜ",
+        "ਚਾਲੂ ਪੂੰਜੀ"
+      ],
+      "explanation": "ਇਸ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਭਾਰਤੀ ਖੁਰਾਕ ਨਿਗਮ ਰੱਖਦੀ ਹੈ।"
+    }
+  },
+  "ECO-CP-017-Q044": {
+    "en": {
+      "stem": "Which State repealed its APMC (mandi) Act in 2006?",
+      "options": [
+        "Bihar",
+        "Punjab",
+        "Haryana",
+        "Maharashtra"
+      ],
+      "explanation": "Farmers there no longer had to sell through regulated mandis."
+    },
+    "hi": {
+      "stem": "किस राज्य ने 2006 में अपना मंडी अधिनियम (एपीएमसी) समाप्त किया?",
+      "options": [
+        "बिहार",
+        "पंजाब",
+        "हरियाणा",
+        "महाराष्ट्र"
+      ],
+      "explanation": "वहाँ किसानों के लिए नियमित मंडियों में ही बेचना जरूरी नहीं रहा।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਰਾਜ ਨੇ 2006 ਵਿੱਚ ਆਪਣਾ ਮੰਡੀ ਐਕਟ (ਏ.ਪੀ.ਐਮ.ਸੀ.) ਖ਼ਤਮ ਕੀਤਾ?",
+      "options": [
+        "ਬਿਹਾਰ",
+        "ਪੰਜਾਬ",
+        "ਹਰਿਆਣਾ",
+        "ਮਹਾਰਾਸ਼ਟਰ"
+      ],
+      "explanation": "ਉੱਥੇ ਕਿਸਾਨਾਂ ਲਈ ਨਿਯਮਤ ਮੰਡੀਆਂ ਵਿੱਚ ਹੀ ਵੇਚਣਾ ਲਾਜ਼ਮੀ ਨਾ ਰਿਹਾ।"
+    }
+  },
+  "ECO-CP-018-Q008": {
+    "en": {
+      "stem": "Under the Industrial Policy of 1956, how many industries in Schedule A were kept for the State?",
+      "options": [
+        "5",
+        "30",
+        "50",
+        "17"
+      ],
+      "explanation": "They included arms, railways, atomic energy and heavy industries."
+    },
+    "hi": {
+      "stem": "1956 की औद्योगिक नीति की अनुसूची क में कितने उद्योग राज्य के लिए रखे गए?",
+      "options": [
+        "5",
+        "30",
+        "50",
+        "17"
+      ],
+      "explanation": "इनमें हथियार, रेल, परमाणु ऊर्जा और भारी उद्योग शामिल थे।"
+    },
+    "pa": {
+      "stem": "1956 ਦੀ ਉਦਯੋਗਿਕ ਨੀਤੀ ਦੀ ਅਨੁਸੂਚੀ ੳ ਵਿੱਚ ਕਿੰਨੇ ਉਦਯੋਗ ਸਰਕਾਰ ਲਈ ਰੱਖੇ ਗਏ?",
+      "options": [
+        "5",
+        "30",
+        "50",
+        "17"
+      ],
+      "explanation": "ਇਹਨਾਂ ਵਿੱਚ ਹਥਿਆਰ, ਰੇਲ, ਪਰਮਾਣੂ ਊਰਜਾ ਅਤੇ ਭਾਰੀ ਉਦਯੋਗ ਸ਼ਾਮਲ ਸਨ।"
+    }
+  },
+  "ECO-CP-018-Q034": {
+    "en": {
+      "stem": "What does PLI stand for in the scheme started in 2020 for manufacturers in India?",
+      "options": [
+        "Public Loan Insurance",
+        "Production Linked Incentive",
+        "Private Labour Index",
+        "Product Licence Initiative"
+      ],
+      "explanation": "Companies get money according to the rise in their sales."
+    },
+    "hi": {
+      "stem": "भारत में निर्माताओं के लिए 2020 में शुरू हुई पीएलआई योजना का पूरा नाम क्या है?",
+      "options": [
+        "सार्वजनिक ऋण बीमा",
+        "उत्पादन आधारित प्रोत्साहन",
+        "निजी श्रम सूचकांक",
+        "उत्पाद लाइसेंस पहल"
+      ],
+      "explanation": "कंपनियों को बिक्री में वृद्धि के अनुसार राशि मिलती है।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਵਿੱਚ ਨਿਰਮਾਤਾਵਾਂ ਲਈ 2020 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ ਪੀ.ਐਲ.ਆਈ. ਸਕੀਮ ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+      "options": [
+        "ਜਨਤਕ ਕਰਜ਼ਾ ਬੀਮਾ",
+        "ਉਤਪਾਦਨ ਅਧਾਰਿਤ ਪ੍ਰੋਤਸਾਹਨ",
+        "ਨਿੱਜੀ ਕਿਰਤ ਸੂਚਕ ਅੰਕ",
+        "ਉਤਪਾਦ ਲਾਇਸੈਂਸ ਪਹਿਲ"
+      ],
+      "explanation": "ਕੰਪਨੀਆਂ ਨੂੰ ਵਿਕਰੀ ਵਿੱਚ ਵਾਧੇ ਅਨੁਸਾਰ ਰਕਮ ਮਿਲਦੀ ਹੈ।"
+    }
+  },
+  "ECO-CP-018-Q041": {
+    "en": {
+      "stem": "The Bhilai Steel Plant was set up with the help of which country?",
+      "options": [
+        "Soviet Union",
+        "Germany",
+        "Britain",
+        "Japan"
+      ],
+      "explanation": "It is in Chhattisgarh. Britain helped at Durgapur."
+    },
+    "hi": {
+      "stem": "भिलाई इस्पात कारखाना किस देश की सहायता से लगा?",
+      "options": [
+        "सोवियत संघ",
+        "जर्मनी",
+        "ब्रिटेन",
+        "जापान"
+      ],
+      "explanation": "यह छत्तीसगढ़ में है। दुर्गापुर में ब्रिटेन ने सहायता दी।"
+    },
+    "pa": {
+      "stem": "ਭਿਲਾਈ ਸਟੀਲ ਕਾਰਖਾਨਾ ਕਿਹੜੇ ਦੇਸ਼ ਦੀ ਮਦਦ ਨਾਲ ਲੱਗਿਆ?",
+      "options": [
+        "ਸੋਵੀਅਤ ਸੰਘ",
+        "ਜਰਮਨੀ",
+        "ਬਰਤਾਨੀਆ",
+        "ਜਪਾਨ"
+      ],
+      "explanation": "ਇਹ ਛੱਤੀਸਗੜ੍ਹ ਵਿੱਚ ਹੈ। ਦੁਰਗਾਪੁਰ ਵਿੱਚ ਬਰਤਾਨੀਆ ਨੇ ਮਦਦ ਕੀਤੀ।"
+    }
+  },
+  "ECO-CP-019-QL08-Q04": {
+    "en": {
+      "stem": "Where is the head office of SEBI?",
+      "options": [
+        "Mumbai",
+        "New Delhi",
+        "Kolkata",
+        "Chennai"
+      ],
+      "explanation": "SEBI protects investors and regulates the share market."
+    },
+    "hi": {
+      "stem": "SEBI का मुख्यालय कहाँ है?",
+      "options": [
+        "मुंबई",
+        "नई दिल्ली",
+        "कोलकाता",
+        "चेन्नई"
+      ],
+      "explanation": "SEBI निवेशकों की रक्षा करता है और शेयर बाज़ार को नियंत्रित करता है।"
+    },
+    "pa": {
+      "stem": "SEBI ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+      "options": [
+        "ਮੁੰਬਈ",
+        "ਨਵੀਂ ਦਿੱਲੀ",
+        "ਕੋਲਕਾਤਾ",
+        "ਚੇਨਈ"
+      ],
+      "explanation": "SEBI ਨਿਵੇਸ਼ਕਾਂ ਦੀ ਰਾਖੀ ਕਰਦੀ ਹੈ ਅਤੇ ਸ਼ੇਅਰ ਬਾਜ਼ਾਰ ਨੂੰ ਰੈਗੂਲੇਟ ਕਰਦੀ ਹੈ।"
+    }
+  },
+  "ECO-CP-019-QL11-Q03": {
+    "en": {
+      "stem": "How is the market capitalisation of a company found?",
+      "options": [
+        "Share price × number of shares",
+        "Yearly sales − yearly costs",
+        "Total loans ÷ total deposits",
+        "Dividend × number of workers"
+      ],
+      "explanation": "Companies are grouped as large-cap, mid-cap and small-cap by this value."
+    },
+    "hi": {
+      "stem": "किसी कंपनी का बाज़ार पूँजीकरण कैसे निकालते हैं?",
+      "options": [
+        "शेयर की कीमत × शेयरों की संख्या",
+        "वार्षिक बिक्री − वार्षिक लागत",
+        "कुल ऋण ÷ कुल जमा",
+        "लाभांश × कर्मचारियों की संख्या"
+      ],
+      "explanation": "इसी मूल्य से कंपनियाँ लार्ज-कैप, मिड-कैप और स्मॉल-कैप में बँटती हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਸੇ ਕੰਪਨੀ ਦਾ ਬਾਜ਼ਾਰ ਪੂੰਜੀਕਰਨ ਕਿਵੇਂ ਕੱਢਦੇ ਹਨ?",
+      "options": [
+        "ਸ਼ੇਅਰ ਦੀ ਕੀਮਤ × ਸ਼ੇਅਰਾਂ ਦੀ ਗਿਣਤੀ",
+        "ਸਾਲਾਨਾ ਵਿਕਰੀ − ਸਾਲਾਨਾ ਲਾਗਤ",
+        "ਕੁੱਲ ਕਰਜ਼ਾ ÷ ਕੁੱਲ ਜਮ੍ਹਾਂ",
+        "ਲਾਭਅੰਸ਼ × ਮੁਲਾਜ਼ਮਾਂ ਦੀ ਗਿਣਤੀ"
+      ],
+      "explanation": "ਇਸੇ ਮੁੱਲ ਨਾਲ ਕੰਪਨੀਆਂ ਲਾਰਜ-ਕੈਪ, ਮਿਡ-ਕੈਪ ਅਤੇ ਸਮਾਲ-ਕੈਪ ਵਿੱਚ ਵੰਡੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+    }
+  },
+  "ECO-CP-019-QL12-Q04": {
+    "en": {
+      "stem": "What is the part of a company's profit paid to its shareholders called?",
+      "options": [
+        "Dividend",
+        "Premium",
+        "Brokerage",
+        "Interest"
+      ],
+      "explanation": "The company decides how much to pay."
+    },
+    "hi": {
+      "stem": "कंपनी के लाभ का जो भाग शेयरधारकों को मिलता है, उसे क्या कहते हैं?",
+      "options": [
+        "लाभांश",
+        "प्रीमियम",
+        "दलाली",
+        "ब्याज"
+      ],
+      "explanation": "कितना देना है, यह कंपनी तय करती है।"
+    },
+    "pa": {
+      "stem": "ਕੰਪਨੀ ਦੇ ਲਾਭ ਦਾ ਜੋ ਹਿੱਸਾ ਸ਼ੇਅਰ ਧਾਰਕਾਂ ਨੂੰ ਮਿਲਦਾ ਹੈ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਲਾਭਅੰਸ਼",
+        "ਪ੍ਰੀਮੀਅਮ",
+        "ਦਲਾਲੀ",
+        "ਵਿਆਜ"
+      ],
+      "explanation": "ਕਿੰਨਾ ਦੇਣਾ ਹੈ, ਇਹ ਕੰਪਨੀ ਤੈਅ ਕਰਦੀ ਹੈ।"
+    }
+  },
+  "ECO-CP-020-Q011": {
+    "en": {
+      "stem": "What is it called when a country's goods exports are more than its goods imports?",
+      "options": [
+        "Trade surplus",
+        "Trade deficit",
+        "Fiscal surplus",
+        "Budget deficit"
+      ],
+      "explanation": "China has had this for many years, while India has a deficit."
+    },
+    "hi": {
+      "stem": "जब किसी देश का वस्तु निर्यात उसके वस्तु आयात से अधिक हो, तो उसे क्या कहते हैं?",
+      "options": [
+        "व्यापार अधिशेष",
+        "व्यापार घाटा",
+        "राजकोषीय अधिशेष",
+        "बजट घाटा"
+      ],
+      "explanation": "चीन में कई वर्षों से यह स्थिति है, जबकि भारत में घाटा है।"
+    },
+    "pa": {
+      "stem": "ਜਦੋਂ ਕਿਸੇ ਦੇਸ਼ ਦੀ ਵਸਤੂਆਂ ਦੀ ਬਰਾਮਦ ਉਸ ਦੀ ਦਰਾਮਦ ਤੋਂ ਵੱਧ ਹੋਵੇ, ਤਾਂ ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਵਪਾਰ ਵਾਧਾ",
+        "ਵਪਾਰ ਘਾਟਾ",
+        "ਰਾਜਕੋਸ਼ੀ ਵਾਧਾ",
+        "ਬਜਟ ਘਾਟਾ"
+      ],
+      "explanation": "ਚੀਨ ਵਿੱਚ ਕਈ ਸਾਲਾਂ ਤੋਂ ਇਹ ਸਥਿਤੀ ਹੈ, ਜਦਕਿ ਭਾਰਤ ਵਿੱਚ ਘਾਟਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-020-Q015": {
+    "en": {
+      "stem": "Which country receives the most money sent home by its workers abroad?",
+      "options": [
+        "India",
+        "Mexico",
+        "China",
+        "Nepal"
+      ],
+      "explanation": "Such money is called a remittance. The Gulf countries and the USA are big sources."
+    },
+    "hi": {
+      "stem": "विदेश में काम करने वालों का भेजा सबसे अधिक धन किस देश को मिलता है?",
+      "options": [
+        "भारत",
+        "मेक्सिको",
+        "चीन",
+        "नेपाल"
+      ],
+      "explanation": "ऐसे धन को प्रेषण कहते हैं। खाड़ी देश और अमेरिका इसके बड़े स्रोत हैं।"
+    },
+    "pa": {
+      "stem": "ਵਿਦੇਸ਼ਾਂ ਵਿੱਚ ਕੰਮ ਕਰਨ ਵਾਲਿਆਂ ਦਾ ਭੇਜਿਆ ਸਭ ਤੋਂ ਵੱਧ ਪੈਸਾ ਕਿਹੜੇ ਦੇਸ਼ ਨੂੰ ਮਿਲਦਾ ਹੈ?",
+      "options": [
+        "ਭਾਰਤ",
+        "ਮੈਕਸੀਕੋ",
+        "ਚੀਨ",
+        "ਨੇਪਾਲ"
+      ],
+      "explanation": "ਅਜਿਹੇ ਪੈਸੇ ਨੂੰ ਰੈਮਿਟੈਂਸ ਕਹਿੰਦੇ ਹਨ। ਖਾੜੀ ਦੇਸ਼ ਅਤੇ ਅਮਰੀਕਾ ਇਸ ਦੇ ਵੱਡੇ ਸਰੋਤ ਹਨ।"
+    }
+  },
+  "ECO-CP-020-Q027": {
+    "en": {
+      "stem": "A trader buys a currency in one market and at once sells it at a higher price in another. What is this called?",
+      "options": [
+        "Arbitrage",
+        "Hedging",
+        "Devaluation",
+        "Dumping"
+      ],
+      "explanation": "The profit comes from the difference in price between two markets."
+    },
+    "hi": {
+      "stem": "व्यापारी एक बाज़ार में मुद्रा खरीदकर तुरंत दूसरे बाज़ार में अधिक कीमत पर बेचता है। इसे क्या कहते हैं?",
+      "options": [
+        "आर्बिट्रेज",
+        "हेजिंग",
+        "अवमूल्यन",
+        "डंपिंग"
+      ],
+      "explanation": "लाभ दो बाज़ारों की कीमत के अंतर से मिलता है।"
+    },
+    "pa": {
+      "stem": "ਵਪਾਰੀ ਇੱਕ ਬਾਜ਼ਾਰ ਵਿੱਚ ਮੁਦਰਾ ਖ਼ਰੀਦ ਕੇ ਤੁਰੰਤ ਦੂਜੇ ਬਾਜ਼ਾਰ ਵਿੱਚ ਵੱਧ ਕੀਮਤ ਉੱਤੇ ਵੇਚਦਾ ਹੈ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਆਰਬਿਟਰੇਜ",
+        "ਹੈਜਿੰਗ",
+        "ਅਵਮੁੱਲਣ",
+        "ਡੰਪਿੰਗ"
+      ],
+      "explanation": "ਲਾਭ ਦੋ ਬਾਜ਼ਾਰਾਂ ਦੀ ਕੀਮਤ ਦੇ ਫ਼ਰਕ ਤੋਂ ਮਿਲਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-020-Q030": {
+    "en": {
+      "stem": "What is an official rise in the value of a currency under a fixed exchange rate called?",
+      "options": [
+        "Revaluation",
+        "Devaluation",
+        "Depreciation",
+        "Demonetisation"
+      ],
+      "explanation": "It is the opposite of devaluation."
+    },
+    "hi": {
+      "stem": "स्थिर विनिमय दर में मुद्रा का मूल्य सरकारी तौर पर बढ़ाने को क्या कहते हैं?",
+      "options": [
+        "पुनर्मूल्यन",
+        "अवमूल्यन",
+        "मूल्यह्रास",
+        "विमुद्रीकरण"
+      ],
+      "explanation": "यह अवमूल्यन का उलटा है।"
+    },
+    "pa": {
+      "stem": "ਸਥਿਰ ਵਟਾਂਦਰਾ ਦਰ ਵਿੱਚ ਮੁਦਰਾ ਦਾ ਮੁੱਲ ਸਰਕਾਰੀ ਤੌਰ ਉੱਤੇ ਵਧਾਉਣ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਮੁੱਲ ਵਧਾਈ",
+        "ਅਵਮੁੱਲਣ",
+        "ਮੁੱਲ ਘਟਾਅ",
+        "ਨੋਟਬੰਦੀ"
+      ],
+      "explanation": "ਇਹ ਅਵਮੁੱਲਣ ਦਾ ਉਲਟ ਹੈ।"
+    }
+  },
+  "ECO-CP-020-Q037": {
+    "en": {
+      "stem": "In which year did the RBI start the Liberalised Remittance Scheme for residents to send money abroad?",
+      "options": [
+        "2004",
+        "1991",
+        "1999",
+        "2016"
+      ],
+      "explanation": "Residents can use it for study, travel, treatment or investment."
+    },
+    "hi": {
+      "stem": "निवासियों को विदेश पैसा भेजने देने वाली उदारीकृत प्रेषण योजना RBI ने किस वर्ष शुरू की?",
+      "options": [
+        "2004",
+        "1991",
+        "1999",
+        "2016"
+      ],
+      "explanation": "इसका उपयोग पढ़ाई, यात्रा, इलाज या निवेश के लिए हो सकता है।"
+    },
+    "pa": {
+      "stem": "ਵਸਨੀਕਾਂ ਨੂੰ ਵਿਦੇਸ਼ ਪੈਸਾ ਭੇਜਣ ਦੇਣ ਵਾਲੀ ਉਦਾਰ ਰੈਮਿਟੈਂਸ ਸਕੀਮ RBI ਨੇ ਕਿਹੜੇ ਸਾਲ ਸ਼ੁਰੂ ਕੀਤੀ?",
+      "options": [
+        "2004",
+        "1991",
+        "1999",
+        "2016"
+      ],
+      "explanation": "ਇਸ ਦੀ ਵਰਤੋਂ ਪੜ੍ਹਾਈ, ਸਫ਼ਰ, ਇਲਾਜ ਜਾਂ ਨਿਵੇਸ਼ ਲਈ ਹੋ ਸਕਦੀ ਹੈ।"
+    }
+  },
+  "ECO-CP-020-Q040": {
+    "en": {
+      "stem": "What is a government limit on the quantity of a good that can be imported called?",
+      "options": [
+        "Import quota",
+        "Export subsidy",
+        "Tariff rate",
+        "Trade surplus"
+      ],
+      "explanation": "A tariff is a tax on imports, but a quota limits the quantity."
+    },
+    "hi": {
+      "stem": "किसी वस्तु के आयात की मात्रा पर सरकारी सीमा को क्या कहते हैं?",
+      "options": [
+        "आयात कोटा",
+        "निर्यात सब्सिडी",
+        "प्रशुल्क दर",
+        "व्यापार अधिशेष"
+      ],
+      "explanation": "प्रशुल्क आयात पर कर है, पर कोटा मात्रा को सीमित करता है।"
+    },
+    "pa": {
+      "stem": "ਕਿਸੇ ਵਸਤੂ ਦੀ ਦਰਾਮਦ ਦੀ ਮਾਤਰਾ ਉੱਤੇ ਸਰਕਾਰੀ ਹੱਦ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਦਰਾਮਦ ਕੋਟਾ",
+        "ਬਰਾਮਦ ਸਬਸਿਡੀ",
+        "ਟੈਰਿਫ ਦਰ",
+        "ਵਪਾਰ ਵਾਧਾ"
+      ],
+      "explanation": "ਟੈਰਿਫ ਦਰਾਮਦ ਉੱਤੇ ਕਰ ਹੈ, ਪਰ ਕੋਟਾ ਮਾਤਰਾ ਨੂੰ ਸੀਮਤ ਕਰਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-020-Q042": {
+    "en": {
+      "stem": "The term 'twin deficit' refers to which two deficits?",
+      "options": [
+        "Fiscal and current account deficits",
+        "Revenue and primary deficits",
+        "Trade and revenue deficits",
+        "Capital and primary deficits"
+      ],
+      "explanation": "One is of the government and the other is of the country with the world."
+    },
+    "hi": {
+      "stem": "'दोहरा घाटा' (ट्विन डेफिसिट) किन दो घाटों को कहते हैं?",
+      "options": [
+        "राजकोषीय और चालू खाता घाटा",
+        "राजस्व और प्राथमिक घाटा",
+        "व्यापार और राजस्व घाटा",
+        "पूँजी और प्राथमिक घाटा"
+      ],
+      "explanation": "एक सरकार का और दूसरा विश्व के साथ देश का घाटा है।"
+    },
+    "pa": {
+      "stem": "'ਦੋਹਰਾ ਘਾਟਾ' (ਟਵਿਨ ਡੈਫ਼ਿਸਿਟ) ਕਿਹੜੇ ਦੋ ਘਾਟਿਆਂ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਰਾਜਕੋਸ਼ੀ ਅਤੇ ਚਾਲੂ ਖਾਤਾ ਘਾਟਾ",
+        "ਮਾਲੀਆ ਅਤੇ ਮੁੱਢਲਾ ਘਾਟਾ",
+        "ਵਪਾਰ ਅਤੇ ਮਾਲੀਆ ਘਾਟਾ",
+        "ਪੂੰਜੀ ਅਤੇ ਮੁੱਢਲਾ ਘਾਟਾ"
+      ],
+      "explanation": "ਇੱਕ ਸਰਕਾਰ ਦਾ ਅਤੇ ਦੂਜਾ ਦੁਨੀਆ ਨਾਲ ਦੇਸ਼ ਦਾ ਘਾਟਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-021-Q04": {
+    "en": {
+      "stem": "By custom, the head of the IMF comes from which continent?",
+      "options": [
+        "Europe",
+        "Asia",
+        "Africa",
+        "South America"
+      ],
+      "explanation": "The World Bank's President has usually been an American."
+    },
+    "hi": {
+      "stem": "परंपरा से IMF का प्रमुख किस महाद्वीप से होता है?",
+      "options": [
+        "यूरोप",
+        "एशिया",
+        "अफ्रीका",
+        "दक्षिण अमेरिका"
+      ],
+      "explanation": "विश्व बैंक का अध्यक्ष प्रायः अमेरिकी रहा है।"
+    },
+    "pa": {
+      "stem": "ਰੀਤ ਅਨੁਸਾਰ IMF ਦਾ ਮੁਖੀ ਕਿਹੜੇ ਮਹਾਂਦੀਪ ਤੋਂ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "ਯੂਰਪ",
+        "ਏਸ਼ੀਆ",
+        "ਅਫ਼ਰੀਕਾ",
+        "ਦੱਖਣੀ ਅਮਰੀਕਾ"
+      ],
+      "explanation": "ਵਿਸ਼ਵ ਬੈਂਕ ਦਾ ਪ੍ਰਧਾਨ ਅਕਸਰ ਅਮਰੀਕੀ ਰਿਹਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-021-Q10": {
+    "en": {
+      "stem": "Which member of the World Bank Group lends to private companies in developing countries?",
+      "options": [
+        "International Finance Corporation",
+        "International Development Association",
+        "International Monetary Fund",
+        "Asian Development Bank"
+      ],
+      "explanation": "It was set up in 1956."
+    },
+    "hi": {
+      "stem": "विश्व बैंक समूह की कौन-सी संस्था विकासशील देशों की निजी कंपनियों को ऋण देती है?",
+      "options": [
+        "अंतरराष्ट्रीय वित्त निगम",
+        "अंतरराष्ट्रीय विकास संघ",
+        "अंतरराष्ट्रीय मुद्रा कोष",
+        "एशियाई विकास बैंक"
+      ],
+      "explanation": "यह 1956 में बनी।"
+    },
+    "pa": {
+      "stem": "ਵਿਸ਼ਵ ਬੈਂਕ ਸਮੂਹ ਦੀ ਕਿਹੜੀ ਸੰਸਥਾ ਵਿਕਾਸਸ਼ੀਲ ਦੇਸ਼ਾਂ ਦੀਆਂ ਨਿੱਜੀ ਕੰਪਨੀਆਂ ਨੂੰ ਕਰਜ਼ਾ ਦਿੰਦੀ ਹੈ?",
+      "options": [
+        "ਕੌਮਾਂਤਰੀ ਵਿੱਤ ਨਿਗਮ",
+        "ਕੌਮਾਂਤਰੀ ਵਿਕਾਸ ਸੰਘ",
+        "ਕੌਮਾਂਤਰੀ ਮੁਦਰਾ ਕੋਸ਼",
+        "ਏਸ਼ੀਆਈ ਵਿਕਾਸ ਬੈਂਕ"
+      ],
+      "explanation": "ਇਹ 1956 ਵਿੱਚ ਬਣੀ।"
+    }
+  },
+  "ECO-CP-021-Q22": {
+    "en": {
+      "stem": "The Asian Development Bank works for which region?",
+      "options": [
+        "Europe and Central Asia",
+        "Latin America",
+        "Southern Africa",
+        "Asia and the Pacific"
+      ],
+      "explanation": "It gives loans and grants to reduce poverty."
+    },
+    "hi": {
+      "stem": "एशियाई विकास बैंक किस क्षेत्र के लिए काम करता है?",
+      "options": [
+        "यूरोप और मध्य एशिया",
+        "लैटिन अमेरिका",
+        "दक्षिणी अफ्रीका",
+        "एशिया और प्रशांत"
+      ],
+      "explanation": "यह गरीबी घटाने के लिए ऋण और अनुदान देता है।"
+    },
+    "pa": {
+      "stem": "ਏਸ਼ੀਆਈ ਵਿਕਾਸ ਬੈਂਕ ਕਿਹੜੇ ਖੇਤਰ ਲਈ ਕੰਮ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "ਯੂਰਪ ਅਤੇ ਮੱਧ ਏਸ਼ੀਆ",
+        "ਲਾਤੀਨੀ ਅਮਰੀਕਾ",
+        "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ",
+        "ਏਸ਼ੀਆ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ"
+      ],
+      "explanation": "ਇਹ ਗ਼ਰੀਬੀ ਘਟਾਉਣ ਲਈ ਕਰਜ਼ਾ ਅਤੇ ਗ੍ਰਾਂਟ ਦਿੰਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-021-Q23": {
+    "en": {
+      "stem": "What does the Asian Development Bank give to its members?",
+      "options": [
+        "Loans, grants and technical help",
+        "Currency notes and coins",
+        "Trade tariffs and import quotas",
+        "Stock exchange licences"
+      ],
+      "explanation": "Roads, power and water projects get a large part."
+    },
+    "hi": {
+      "stem": "एशियाई विकास बैंक अपने सदस्यों को क्या देता है?",
+      "options": [
+        "ऋण, अनुदान और तकनीकी सहायता",
+        "नोट और सिक्के",
+        "व्यापार प्रशुल्क और आयात कोटा",
+        "शेयर बाज़ार के लाइसेंस"
+      ],
+      "explanation": "सड़क, बिजली और पानी की परियोजनाओं को बड़ा भाग मिलता है।"
+    },
+    "pa": {
+      "stem": "ਏਸ਼ੀਆਈ ਵਿਕਾਸ ਬੈਂਕ ਆਪਣੇ ਮੈਂਬਰਾਂ ਨੂੰ ਕੀ ਦਿੰਦਾ ਹੈ?",
+      "options": [
+        "ਕਰਜ਼ਾ, ਗ੍ਰਾਂਟ ਅਤੇ ਤਕਨੀਕੀ ਮਦਦ",
+        "ਨੋਟ ਅਤੇ ਸਿੱਕੇ",
+        "ਵਪਾਰ ਟੈਰਿਫ ਅਤੇ ਦਰਾਮਦ ਕੋਟਾ",
+        "ਸ਼ੇਅਰ ਬਾਜ਼ਾਰ ਦੇ ਲਾਇਸੈਂਸ"
+      ],
+      "explanation": "ਸੜਕ, ਬਿਜਲੀ ਅਤੇ ਪਾਣੀ ਦੇ ਪ੍ਰਾਜੈਕਟਾਂ ਨੂੰ ਵੱਡਾ ਹਿੱਸਾ ਮਿਲਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-021-Q32": {
+    "en": {
+      "stem": "Which country joined the BRIC group to turn it into BRICS?",
+      "options": [
+        "Saudi Arabia",
+        "Singapore",
+        "Sri Lanka",
+        "South Africa"
+      ],
+      "explanation": "It first attended the summit as a member in 2011."
+    },
+    "hi": {
+      "stem": "किस देश के जुड़ने से ब्रिक समूह ब्रिक्स बना?",
+      "options": [
+        "सऊदी अरब",
+        "सिंगापुर",
+        "श्रीलंका",
+        "दक्षिण अफ्रीका"
+      ],
+      "explanation": "उसने सदस्य के रूप में पहली बार 2011 के सम्मेलन में भाग लिया।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਦੇਸ਼ ਦੇ ਜੁੜਨ ਨਾਲ ਬ੍ਰਿਕ ਸਮੂਹ ਬ੍ਰਿਕਸ ਬਣਿਆ?",
+      "options": [
+        "ਸਾਊਦੀ ਅਰਬ",
+        "ਸਿੰਗਾਪੁਰ",
+        "ਸ੍ਰੀਲੰਕਾ",
+        "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ"
+      ],
+      "explanation": "ਉਸ ਨੇ ਮੈਂਬਰ ਵਜੋਂ ਪਹਿਲੀ ਵਾਰ 2011 ਦੇ ਸੰਮੇਲਨ ਵਿੱਚ ਹਿੱਸਾ ਲਿਆ।"
+    }
+  },
+  "ECO-CP-021-Q35": {
+    "en": {
+      "stem": "The TRIPS agreement of the WTO deals with what?",
+      "options": [
+        "Subsidies given to farmers",
+        "Safe shipping of goods",
+        "Wages of factory workers",
+        "Intellectual property rights"
+      ],
+      "explanation": "It covers patents, copyrights and trademarks."
+    },
+    "hi": {
+      "stem": "विश्व व्यापार संगठन का ट्रिप्स समझौता किससे संबंधित है?",
+      "options": [
+        "कृषि सब्सिडी",
+        "माल की ढुलाई",
+        "मजदूरों का वेतन",
+        "बौद्धिक संपदा अधिकार"
+      ],
+      "explanation": "इसमें पेटेंट, कॉपीराइट और ट्रेडमार्क आते हैं।"
+    },
+    "pa": {
+      "stem": "ਵਿਸ਼ਵ ਵਪਾਰ ਸੰਗਠਨ ਦਾ ਟ੍ਰਿਪਸ ਸਮਝੌਤਾ ਕਿਸ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ?",
+      "options": [
+        "ਖੇਤੀ ਸਬਸਿਡੀ",
+        "ਮਾਲ ਦੀ ਢੋਆ-ਢੁਆਈ",
+        "ਮਜ਼ਦੂਰਾਂ ਦੀ ਤਨਖ਼ਾਹ",
+        "ਬੌਧਿਕ ਸੰਪਤੀ ਅਧਿਕਾਰ"
+      ],
+      "explanation": "ਇਸ ਵਿੱਚ ਪੇਟੈਂਟ, ਕਾਪੀਰਾਈਟ ਅਤੇ ਟਰੇਡਮਾਰਕ ਆਉਂਦੇ ਹਨ।"
+    }
+  },
+  "ECO-CP-021-Q44": {
+    "en": {
+      "stem": "Which Indian-born executive became the President of the World Bank in June 2023?",
+      "options": [
+        "Indra Nooyi",
+        "Raghuram Rajan",
+        "Gita Gopinath",
+        "Ajay Banga"
+      ],
+      "explanation": "He had earlier been the head of Mastercard."
+    },
+    "hi": {
+      "stem": "भारत में जन्मे कौन-से अधिकारी जून 2023 में विश्व बैंक के अध्यक्ष बने?",
+      "options": [
+        "इंदिरा नूयी",
+        "रघुराम राजन",
+        "गीता गोपीनाथ",
+        "अजय बंगा"
+      ],
+      "explanation": "वे पहले मास्टरकार्ड के प्रमुख थे।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਵਿੱਚ ਜਨਮੇ ਕਿਹੜੇ ਅਧਿਕਾਰੀ ਜੂਨ 2023 ਵਿੱਚ ਵਿਸ਼ਵ ਬੈਂਕ ਦੇ ਪ੍ਰਧਾਨ ਬਣੇ?",
+      "options": [
+        "ਇੰਦਰਾ ਨੂਈ",
+        "ਰਘੂਰਾਮ ਰਾਜਨ",
+        "ਗੀਤਾ ਗੋਪੀਨਾਥ",
+        "ਅਜੇ ਬੰਗਾ"
+      ],
+      "explanation": "ਉਹ ਪਹਿਲਾਂ ਮਾਸਟਰਕਾਰਡ ਦੇ ਮੁਖੀ ਸਨ।"
+    }
+  },
+  "ECO-CP-022-Q01": {
+    "en": {
+      "stem": "What does human development aim to increase?",
+      "options": [
+        "The number of factories",
+        "People's choices and abilities",
+        "The export of goods",
+        "The size of the army"
+      ],
+      "explanation": "Health, education and a decent income give people more choices."
+    },
+    "hi": {
+      "stem": "मानव विकास का लक्ष्य क्या बढ़ाना है?",
+      "options": [
+        "कारखानों की संख्या",
+        "लोगों के विकल्प और क्षमताएँ",
+        "वस्तुओं का निर्यात",
+        "सेना का आकार"
+      ],
+      "explanation": "स्वास्थ्य, शिक्षा और अच्छी आय से लोगों के विकल्प बढ़ते हैं।"
+    },
+    "pa": {
+      "stem": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਦਾ ਟੀਚਾ ਕੀ ਵਧਾਉਣਾ ਹੈ?",
+      "options": [
+        "ਕਾਰਖਾਨਿਆਂ ਦੀ ਗਿਣਤੀ",
+        "ਲੋਕਾਂ ਦੇ ਵਿਕਲਪ ਅਤੇ ਸਮਰੱਥਾ",
+        "ਵਸਤੂਆਂ ਦੀ ਬਰਾਮਦ",
+        "ਫ਼ੌਜ ਦਾ ਆਕਾਰ"
+      ],
+      "explanation": "ਸਿਹਤ, ਸਿੱਖਿਆ ਅਤੇ ਚੰਗੀ ਆਮਦਨ ਨਾਲ ਲੋਕਾਂ ਦੇ ਵਿਕਲਪ ਵਧਦੇ ਹਨ।"
+    }
+  },
+  "ECO-CP-022-Q04": {
+    "en": {
+      "stem": "What is the highest value that the Human Development Index can have?",
+      "options": [
+        "1",
+        "10",
+        "50",
+        "100"
+      ],
+      "explanation": "The value lies between 0 and 1. A higher value means better development."
+    },
+    "hi": {
+      "stem": "मानव विकास सूचकांक का अधिकतम मान कितना हो सकता है?",
+      "options": [
+        "1",
+        "10",
+        "50",
+        "100"
+      ],
+      "explanation": "इसका मान 0 और 1 के बीच होता है। अधिक मान का अर्थ है बेहतर विकास।"
+    },
+    "pa": {
+      "stem": "ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕ ਅੰਕ ਦਾ ਵੱਧ ਤੋਂ ਵੱਧ ਮੁੱਲ ਕਿੰਨਾ ਹੋ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "1",
+        "10",
+        "50",
+        "100"
+      ],
+      "explanation": "ਇਸ ਦਾ ਮੁੱਲ 0 ਅਤੇ 1 ਦੇ ਵਿਚਕਾਰ ਹੁੰਦਾ ਹੈ। ਵੱਧ ਮੁੱਲ ਦਾ ਅਰਥ ਹੈ ਬਿਹਤਰ ਵਿਕਾਸ।"
+    }
+  },
+  "ECO-CP-022-Q13": {
+    "en": {
+      "stem": "A country with an HDI value of 0.800 or more is placed in which group?",
+      "options": [
+        "Very high human development",
+        "High human development",
+        "Medium human development",
+        "Low human development"
+      ],
+      "explanation": "UNDP divides countries into four groups."
+    },
+    "hi": {
+      "stem": "0.800 या उससे अधिक मानव विकास सूचकांक वाला देश किस समूह में आता है?",
+      "options": [
+        "अति उच्च मानव विकास",
+        "उच्च मानव विकास",
+        "मध्यम मानव विकास",
+        "निम्न मानव विकास"
+      ],
+      "explanation": "यूएनडीपी देशों को चार समूहों में बाँटता है।"
+    },
+    "pa": {
+      "stem": "0.800 ਜਾਂ ਉਸ ਤੋਂ ਵੱਧ ਮਨੁੱਖੀ ਵਿਕਾਸ ਸੂਚਕ ਅੰਕ ਵਾਲਾ ਦੇਸ਼ ਕਿਹੜੇ ਸਮੂਹ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਬਹੁਤ ਉੱਚਾ ਮਨੁੱਖੀ ਵਿਕਾਸ",
+        "ਉੱਚਾ ਮਨੁੱਖੀ ਵਿਕਾਸ",
+        "ਦਰਮਿਆਨਾ ਮਨੁੱਖੀ ਵਿਕਾਸ",
+        "ਨੀਵਾਂ ਮਨੁੱਖੀ ਵਿਕਾਸ"
+      ],
+      "explanation": "ਯੂ.ਐਨ.ਡੀ.ਪੀ. ਦੇਸ਼ਾਂ ਨੂੰ ਚਾਰ ਸਮੂਹਾਂ ਵਿੱਚ ਵੰਡਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-022-Q17": {
+    "en": {
+      "stem": "What is a rise in a country's output of goods and services called?",
+      "options": [
+        "Inflation",
+        "Economic growth",
+        "Disinvestment",
+        "Devaluation"
+      ],
+      "explanation": "It is measured by the rise in real GDP."
+    },
+    "hi": {
+      "stem": "किसी देश में वस्तुओं और सेवाओं के उत्पादन में वृद्धि को क्या कहते हैं?",
+      "options": [
+        "मुद्रास्फीति",
+        "आर्थिक वृद्धि",
+        "विनिवेश",
+        "अवमूल्यन"
+      ],
+      "explanation": "इसे वास्तविक GDP की वृद्धि से मापते हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਸੇ ਦੇਸ਼ ਵਿੱਚ ਵਸਤੂਆਂ ਅਤੇ ਸੇਵਾਵਾਂ ਦੇ ਉਤਪਾਦਨ ਵਿੱਚ ਵਾਧੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਮਹਿੰਗਾਈ",
+        "ਆਰਥਿਕ ਵਾਧਾ",
+        "ਵਿਨਿਵੇਸ਼",
+        "ਅਵਮੁੱਲਣ"
+      ],
+      "explanation": "ਇਸ ਨੂੰ ਅਸਲ GDP ਦੇ ਵਾਧੇ ਨਾਲ ਮਾਪਦੇ ਹਨ।"
+    }
+  },
+  "ECO-CP-022-Q20": {
+    "en": {
+      "stem": "A country's output rises but the number of jobs does not. What is this called?",
+      "options": [
+        "Jobless growth",
+        "Inclusive growth",
+        "Green growth",
+        "Balanced growth"
+      ],
+      "explanation": "Machines may do the extra work instead of people."
+    },
+    "hi": {
+      "stem": "देश का उत्पादन बढ़ता है, पर नौकरियाँ नहीं बढ़तीं। इसे क्या कहते हैं?",
+      "options": [
+        "रोजगारविहीन वृद्धि",
+        "समावेशी वृद्धि",
+        "हरित वृद्धि",
+        "संतुलित वृद्धि"
+      ],
+      "explanation": "अतिरिक्त काम लोगों की जगह मशीनें कर सकती हैं।"
+    },
+    "pa": {
+      "stem": "ਦੇਸ਼ ਦਾ ਉਤਪਾਦਨ ਵਧਦਾ ਹੈ, ਪਰ ਨੌਕਰੀਆਂ ਨਹੀਂ ਵਧਦੀਆਂ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਰੁਜ਼ਗਾਰ ਤੋਂ ਬਿਨਾਂ ਵਾਧਾ",
+        "ਸਾਰਿਆਂ ਨੂੰ ਨਾਲ ਲੈ ਕੇ ਵਾਧਾ",
+        "ਹਰਾ ਵਾਧਾ",
+        "ਸੰਤੁਲਿਤ ਵਾਧਾ"
+      ],
+      "explanation": "ਵਾਧੂ ਕੰਮ ਲੋਕਾਂ ਦੀ ਥਾਂ ਮਸ਼ੀਨਾਂ ਕਰ ਸਕਦੀਆਂ ਹਨ।"
+    }
+  },
+  "ECO-CP-022-Q29": {
+    "en": {
+      "stem": "Since June 2025, what daily amount per person is the World Bank's line for extreme poverty?",
+      "options": [
+        "$3.00",
+        "$1.00",
+        "$1.90",
+        "$10.00"
+      ],
+      "explanation": "It replaced the earlier line of $2.15 a day."
+    },
+    "hi": {
+      "stem": "जून 2025 से विश्व बैंक की अति गरीबी रेखा प्रति व्यक्ति प्रतिदिन कितनी है?",
+      "options": [
+        "$3.00",
+        "$1.00",
+        "$1.90",
+        "$10.00"
+      ],
+      "explanation": "इसने $2.15 प्रतिदिन की पुरानी रेखा की जगह ली।"
+    },
+    "pa": {
+      "stem": "ਜੂਨ 2025 ਤੋਂ ਵਿਸ਼ਵ ਬੈਂਕ ਦੀ ਅੱਤ ਦੀ ਗ਼ਰੀਬੀ ਰੇਖਾ ਪ੍ਰਤੀ ਵਿਅਕਤੀ ਰੋਜ਼ਾਨਾ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "$3.00",
+        "$1.00",
+        "$1.90",
+        "$10.00"
+      ],
+      "explanation": "ਇਸ ਨੇ $2.15 ਰੋਜ਼ਾਨਾ ਦੀ ਪੁਰਾਣੀ ਰੇਖਾ ਦੀ ਥਾਂ ਲਈ।"
+    }
+  },
+  "ECO-CP-022-Q30": {
+    "en": {
+      "stem": "Which economist is known for the idea of the 'vicious circle of poverty'?",
+      "options": [
+        "Adam Smith",
+        "Ragnar Nurkse",
+        "Milton Friedman",
+        "Alfred Marshall"
+      ],
+      "explanation": "Low income leads to low saving and investment, which keeps income low."
+    },
+    "hi": {
+      "stem": "'गरीबी के दुश्चक्र' का विचार किस अर्थशास्त्री का है?",
+      "options": [
+        "एडम स्मिथ",
+        "रैगनर नर्क्से",
+        "मिल्टन फ्रीडमैन",
+        "अल्फ्रेड मार्शल"
+      ],
+      "explanation": "कम आय से बचत और निवेश कम होते हैं, इसलिए आय फिर कम रहती है।"
+    },
+    "pa": {
+      "stem": "'ਗ਼ਰੀਬੀ ਦੇ ਕੁਚੱਕਰ' ਦਾ ਵਿਚਾਰ ਕਿਹੜੇ ਅਰਥਸ਼ਾਸਤਰੀ ਦਾ ਹੈ?",
+      "options": [
+        "ਐਡਮ ਸਮਿਥ",
+        "ਰੈਗਨਰ ਨਰਕਸੇ",
+        "ਮਿਲਟਨ ਫ੍ਰੀਡਮੈਨ",
+        "ਅਲਫਰੈੱਡ ਮਾਰਸ਼ਲ"
+      ],
+      "explanation": "ਘੱਟ ਆਮਦਨ ਨਾਲ ਬੱਚਤ ਅਤੇ ਨਿਵੇਸ਼ ਘੱਟ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਆਮਦਨ ਫਿਰ ਘੱਟ ਰਹਿੰਦੀ ਹੈ।"
+    }
+  },
+  "ECO-CP-022-Q32": {
+    "en": {
+      "stem": "What is the shape of the Kuznets curve, which links income and inequality?",
+      "options": [
+        "Straight line",
+        "Circle",
+        "Letter L",
+        "Inverted U"
+      ],
+      "explanation": "Inequality first rises and then falls as a country grows richer."
+    },
+    "hi": {
+      "stem": "आय और असमानता को जोड़ने वाले कुज़नेट्स वक्र का आकार कैसा है?",
+      "options": [
+        "सीधी रेखा",
+        "वृत्त",
+        "L अक्षर",
+        "उलटा U"
+      ],
+      "explanation": "देश के अमीर होने पर असमानता पहले बढ़ती है और फिर घटती है।"
+    },
+    "pa": {
+      "stem": "ਆਮਦਨ ਅਤੇ ਨਾਬਰਾਬਰੀ ਨੂੰ ਜੋੜਨ ਵਾਲੇ ਕੁਜ਼ਨੇਟਸ ਵਕਰ ਦਾ ਆਕਾਰ ਕਿਹੋ ਜਿਹਾ ਹੈ?",
+      "options": [
+        "ਸਿੱਧੀ ਰੇਖਾ",
+        "ਗੋਲ ਚੱਕਰ",
+        "L ਅੱਖਰ",
+        "ਉਲਟਾ U"
+      ],
+      "explanation": "ਦੇਸ਼ ਦੇ ਅਮੀਰ ਹੋਣ ਉੱਤੇ ਨਾਬਰਾਬਰੀ ਪਹਿਲਾਂ ਵਧਦੀ ਹੈ ਅਤੇ ਫਿਰ ਘਟਦੀ ਹੈ।"
+    }
+  },
+  "ECO-CP-022-Q36": {
+    "en": {
+      "stem": "Which of these is an investment in human capital?",
+      "options": [
+        "Gold and silver",
+        "Education and health",
+        "Land and buildings",
+        "Machines and tools"
+      ],
+      "explanation": "It makes people more skilled and productive."
+    },
+    "hi": {
+      "stem": "इनमें से मानव पूँजी में निवेश कौन-सा है?",
+      "options": [
+        "सोना और चाँदी",
+        "शिक्षा और स्वास्थ्य",
+        "भूमि और भवन",
+        "मशीनें और औज़ार"
+      ],
+      "explanation": "इससे लोग अधिक कुशल और उत्पादक बनते हैं।"
+    },
+    "pa": {
+      "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਮਨੁੱਖੀ ਪੂੰਜੀ ਵਿੱਚ ਨਿਵੇਸ਼ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਸੋਨਾ ਅਤੇ ਚਾਂਦੀ",
+        "ਸਿੱਖਿਆ ਅਤੇ ਸਿਹਤ",
+        "ਜ਼ਮੀਨ ਅਤੇ ਇਮਾਰਤਾਂ",
+        "ਮਸ਼ੀਨਾਂ ਅਤੇ ਸੰਦ"
+      ],
+      "explanation": "ਇਸ ਨਾਲ ਲੋਕ ਵੱਧ ਹੁਨਰਮੰਦ ਅਤੇ ਕੰਮ ਦੇ ਯੋਗ ਬਣਦੇ ਹਨ।"
+    }
+  },
+  "ECO-CP-022-Q38": {
+    "en": {
+      "stem": "Which body publishes the Gender Inequality Index?",
+      "options": [
+        "World Economic Forum",
+        "World Bank",
+        "UNESCO",
+        "UNDP"
+      ],
+      "explanation": "It covers women's health, empowerment and work."
+    },
+    "hi": {
+      "stem": "लैंगिक असमानता सूचकांक कौन प्रकाशित करता है?",
+      "options": [
+        "विश्व आर्थिक मंच",
+        "विश्व बैंक",
+        "यूनेस्को",
+        "यूएनडीपी"
+      ],
+      "explanation": "इसमें महिलाओं का स्वास्थ्य, सशक्तीकरण और काम आते हैं।"
+    },
+    "pa": {
+      "stem": "ਲਿੰਗ ਨਾਬਰਾਬਰੀ ਸੂਚਕ ਅੰਕ ਕੌਣ ਜਾਰੀ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "ਵਿਸ਼ਵ ਆਰਥਿਕ ਮੰਚ",
+        "ਵਿਸ਼ਵ ਬੈਂਕ",
+        "ਯੂਨੈਸਕੋ",
+        "ਯੂ.ਐਨ.ਡੀ.ਪੀ."
+      ],
+      "explanation": "ਇਸ ਵਿੱਚ ਔਰਤਾਂ ਦੀ ਸਿਹਤ, ਹੱਕ ਅਤੇ ਕੰਮ ਆਉਂਦੇ ਹਨ।"
+    }
+  },
+  "ECO-CP-022-Q44": {
+    "en": {
+      "stem": "The Sustainable Development Goals replaced which earlier goals of the United Nations?",
+      "options": [
+        "Bretton Woods Goals",
+        "Kyoto Goals",
+        "Doha Development Goals",
+        "Millennium Development Goals"
+      ],
+      "explanation": "The earlier goals were eight in number and ran from 2000 to 2015."
+    },
+    "hi": {
+      "stem": "सतत विकास लक्ष्यों ने संयुक्त राष्ट्र के किन पुराने लक्ष्यों की जगह ली?",
+      "options": [
+        "ब्रेटन वुड्स लक्ष्य",
+        "क्योटो लक्ष्य",
+        "दोहा विकास लक्ष्य",
+        "सहस्राब्दी विकास लक्ष्य"
+      ],
+      "explanation": "पुराने लक्ष्य आठ थे और 2000 से 2015 तक चले।"
+    },
+    "pa": {
+      "stem": "ਟਿਕਾਊ ਵਿਕਾਸ ਟੀਚਿਆਂ ਨੇ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦੇ ਕਿਹੜੇ ਪੁਰਾਣੇ ਟੀਚਿਆਂ ਦੀ ਥਾਂ ਲਈ?",
+      "options": [
+        "ਬ੍ਰੈਟਨ ਵੁੱਡਜ਼ ਟੀਚੇ",
+        "ਕਿਓਟੋ ਟੀਚੇ",
+        "ਦੋਹਾ ਵਿਕਾਸ ਟੀਚੇ",
+        "ਹਜ਼ਾਰ ਸਾਲਾ ਵਿਕਾਸ ਟੀਚੇ"
+      ],
+      "explanation": "ਪੁਰਾਣੇ ਟੀਚੇ ਅੱਠ ਸਨ ਅਤੇ 2000 ਤੋਂ 2015 ਤੱਕ ਚੱਲੇ।"
+    }
+  },
+  "ECO-CP-023-Q04": {
+    "en": {
+      "stem": "In which year were the shares of LIC first listed on the stock exchanges?",
+      "options": [
+        "2022",
+        "1994",
+        "2010",
+        "2017"
+      ],
+      "explanation": "The government sold a small part of its stake."
+    },
+    "hi": {
+      "stem": "एलआईसी के शेयर पहली बार किस वर्ष शेयर बाज़ार में सूचीबद्ध हुए?",
+      "options": [
+        "2022",
+        "1994",
+        "2010",
+        "2017"
+      ],
+      "explanation": "सरकार ने अपनी हिस्सेदारी का छोटा भाग बेचा।"
+    },
+    "pa": {
+      "stem": "ਐਲ.ਆਈ.ਸੀ. ਦੇ ਸ਼ੇਅਰ ਪਹਿਲੀ ਵਾਰ ਕਿਹੜੇ ਸਾਲ ਸ਼ੇਅਰ ਬਾਜ਼ਾਰ ਵਿੱਚ ਸੂਚੀਬੱਧ ਹੋਏ?",
+      "options": [
+        "2022",
+        "1994",
+        "2010",
+        "2017"
+      ],
+      "explanation": "ਸਰਕਾਰ ਨੇ ਆਪਣੀ ਹਿੱਸੇਦਾਰੀ ਦਾ ਛੋਟਾ ਹਿੱਸਾ ਵੇਚਿਆ।"
+    }
+  },
+  "ECO-CP-023-Q08": {
+    "en": {
+      "stem": "In which year was the Railway Budget first separated from the General Budget?",
+      "options": [
+        "1860",
+        "1924",
+        "1935",
+        "1950"
+      ],
+      "explanation": "The Acworth Committee had recommended it."
+    },
+    "hi": {
+      "stem": "रेल बजट को आम बजट से पहली बार किस वर्ष अलग किया गया?",
+      "options": [
+        "1860",
+        "1924",
+        "1935",
+        "1950"
+      ],
+      "explanation": "इसकी सिफारिश एकवर्थ समिति ने की थी।"
+    },
+    "pa": {
+      "stem": "ਰੇਲ ਬਜਟ ਨੂੰ ਆਮ ਬਜਟ ਤੋਂ ਪਹਿਲੀ ਵਾਰ ਕਿਹੜੇ ਸਾਲ ਵੱਖ ਕੀਤਾ ਗਿਆ?",
+      "options": [
+        "1860",
+        "1924",
+        "1935",
+        "1950"
+      ],
+      "explanation": "ਇਸ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਐਕਵਰਥ ਕਮੇਟੀ ਨੇ ਕੀਤੀ ਸੀ।"
+    }
+  },
+  "ECO-CP-023-Q16": {
+    "en": {
+      "stem": "In which year was the National Payments Corporation of India set up?",
+      "options": [
+        "1998",
+        "2016",
+        "2020",
+        "2008"
+      ],
+      "explanation": "It runs payment systems such as UPI and RuPay."
+    },
+    "hi": {
+      "stem": "भारतीय राष्ट्रीय भुगतान निगम की स्थापना किस वर्ष हुई?",
+      "options": [
+        "1998",
+        "2016",
+        "2020",
+        "2008"
+      ],
+      "explanation": "यह यूपीआई और रुपे जैसी भुगतान प्रणालियाँ चलाता है।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤੀ ਕੌਮੀ ਭੁਗਤਾਨ ਨਿਗਮ ਕਿਹੜੇ ਸਾਲ ਬਣੀ?",
+      "options": [
+        "1998",
+        "2016",
+        "2020",
+        "2008"
+      ],
+      "explanation": "ਇਹ ਯੂ.ਪੀ.ਆਈ. ਅਤੇ ਰੁਪੇ ਵਰਗੀਆਂ ਭੁਗਤਾਨ ਪ੍ਰਣਾਲੀਆਂ ਚਲਾਉਂਦੀ ਹੈ।"
+    }
+  },
+  "ECO-CP-023-Q19": {
+    "en": {
+      "stem": "Which was the first Indian company to be listed on NASDAQ in the USA, in 1999?",
+      "options": [
+        "Tata Motors",
+        "Reliance Industries",
+        "ITC",
+        "Infosys"
+      ],
+      "explanation": "It is an IT company based in Bengaluru."
+    },
+    "hi": {
+      "stem": "1999 में अमेरिका के नैस्डैक पर सूचीबद्ध होने वाली पहली भारतीय कंपनी कौन-सी थी?",
+      "options": [
+        "टाटा मोटर्स",
+        "रिलायंस इंडस्ट्रीज़",
+        "आईटीसी",
+        "इन्फोसिस"
+      ],
+      "explanation": "यह बेंगलुरु की आईटी कंपनी है।"
+    },
+    "pa": {
+      "stem": "1999 ਵਿੱਚ ਅਮਰੀਕਾ ਦੇ ਨੈਸਡੈਕ ਉੱਤੇ ਸੂਚੀਬੱਧ ਹੋਣ ਵਾਲੀ ਪਹਿਲੀ ਭਾਰਤੀ ਕੰਪਨੀ ਕਿਹੜੀ ਸੀ?",
+      "options": [
+        "ਟਾਟਾ ਮੋਟਰਜ਼",
+        "ਰਿਲਾਇੰਸ ਇੰਡਸਟਰੀਜ਼",
+        "ਆਈ.ਟੀ.ਸੀ.",
+        "ਇਨਫੋਸਿਸ"
+      ],
+      "explanation": "ਇਹ ਬੰਗਲੁਰੂ ਦੀ ਆਈ.ਟੀ. ਕੰਪਨੀ ਹੈ।"
+    }
+  },
+  "ECO-CP-023-Q20": {
+    "en": {
+      "stem": "In which year did the RBI withdraw ₹2,000 notes from circulation?",
+      "options": [
+        "2023",
+        "2016",
+        "2018",
+        "2020"
+      ],
+      "explanation": "These notes had been brought in after the demonetisation of 2016."
+    },
+    "hi": {
+      "stem": "RBI ने ₹2,000 के नोट चलन से किस वर्ष वापस लिए?",
+      "options": [
+        "2023",
+        "2016",
+        "2018",
+        "2020"
+      ],
+      "explanation": "ये नोट 2016 की नोटबंदी के बाद आए थे।"
+    },
+    "pa": {
+      "stem": "RBI ਨੇ ₹2,000 ਦੇ ਨੋਟ ਚਲਣ ਤੋਂ ਕਿਹੜੇ ਸਾਲ ਵਾਪਸ ਲਏ?",
+      "options": [
+        "2023",
+        "2016",
+        "2018",
+        "2020"
+      ],
+      "explanation": "ਇਹ ਨੋਟ 2016 ਦੀ ਨੋਟਬੰਦੀ ਤੋਂ ਬਾਅਦ ਆਏ ਸਨ।"
+    }
+  },
+  "ECO-CP-023-Q24": {
+    "en": {
+      "stem": "The Union Budget of which year abolished the wealth tax?",
+      "options": [
+        "1991",
+        "2015",
+        "2005",
+        "2020"
+      ],
+      "explanation": "A surcharge on very rich taxpayers took its place."
+    },
+    "hi": {
+      "stem": "किस वर्ष के केंद्रीय बजट ने संपत्ति कर समाप्त किया?",
+      "options": [
+        "1991",
+        "2015",
+        "2005",
+        "2020"
+      ],
+      "explanation": "इसकी जगह अति धनी करदाताओं पर अधिभार लगा।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸਾਲ ਦੇ ਕੇਂਦਰੀ ਬਜਟ ਨੇ ਦੌਲਤ ਕਰ ਖ਼ਤਮ ਕੀਤਾ?",
+      "options": [
+        "1991",
+        "2015",
+        "2005",
+        "2020"
+      ],
+      "explanation": "ਇਸ ਦੀ ਥਾਂ ਬਹੁਤ ਅਮੀਰ ਕਰਦਾਤਿਆਂ ਉੱਤੇ ਸਰਚਾਰਜ ਲੱਗਿਆ।"
+    }
+  },
+  "ECO-CP-023-Q25": {
+    "en": {
+      "stem": "In which year was the Digital India programme launched?",
+      "options": [
+        "2005",
+        "2010",
+        "2020",
+        "2015"
+      ],
+      "explanation": "It aims to give government services online to all."
+    },
+    "hi": {
+      "stem": "डिजिटल इंडिया कार्यक्रम किस वर्ष शुरू हुआ?",
+      "options": [
+        "2005",
+        "2010",
+        "2020",
+        "2015"
+      ],
+      "explanation": "इसका लक्ष्य सभी को सरकारी सेवाएँ ऑनलाइन देना है।"
+    },
+    "pa": {
+      "stem": "ਡਿਜੀਟਲ ਇੰਡੀਆ ਪ੍ਰੋਗਰਾਮ ਕਿਹੜੇ ਸਾਲ ਸ਼ੁਰੂ ਹੋਇਆ?",
+      "options": [
+        "2005",
+        "2010",
+        "2020",
+        "2015"
+      ],
+      "explanation": "ਇਸ ਦਾ ਟੀਚਾ ਸਾਰਿਆਂ ਨੂੰ ਸਰਕਾਰੀ ਸੇਵਾਵਾਂ ਆਨਲਾਈਨ ਦੇਣਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-023-Q27": {
+    "en": {
+      "stem": "In which year was the first Aadhaar number issued?",
+      "options": [
+        "2005",
+        "2010",
+        "2014",
+        "2017"
+      ],
+      "explanation": "It is a 12-digit number given by UIDAI."
+    },
+    "hi": {
+      "stem": "पहला आधार नंबर किस वर्ष जारी हुआ?",
+      "options": [
+        "2005",
+        "2010",
+        "2014",
+        "2017"
+      ],
+      "explanation": "यह यूआईडीएआई द्वारा दिया जाने वाला 12 अंकों का नंबर है।"
+    },
+    "pa": {
+      "stem": "ਪਹਿਲਾ ਆਧਾਰ ਨੰਬਰ ਕਿਹੜੇ ਸਾਲ ਜਾਰੀ ਹੋਇਆ?",
+      "options": [
+        "2005",
+        "2010",
+        "2014",
+        "2017"
+      ],
+      "explanation": "ਇਹ ਯੂ.ਆਈ.ਡੀ.ਏ.ਆਈ. ਵੱਲੋਂ ਦਿੱਤਾ ਜਾਂਦਾ 12 ਅੰਕਾਂ ਦਾ ਨੰਬਰ ਹੈ।"
+    }
+  },
+  "ECO-CP-023-Q32": {
+    "en": {
+      "stem": "The world financial crisis of 2008 began in which country?",
+      "options": [
+        "Japan",
+        "Greece",
+        "China",
+        "USA"
+      ],
+      "explanation": "It started with bad home loans, and the bank Lehman Brothers collapsed."
+    },
+    "hi": {
+      "stem": "2008 का विश्व वित्तीय संकट किस देश से शुरू हुआ?",
+      "options": [
+        "जापान",
+        "यूनान",
+        "चीन",
+        "अमेरिका"
+      ],
+      "explanation": "इसकी शुरुआत डूबे गृह ऋणों से हुई और लेहमन ब्रदर्स बैंक डूब गया।"
+    },
+    "pa": {
+      "stem": "2008 ਦਾ ਵਿਸ਼ਵ ਵਿੱਤੀ ਸੰਕਟ ਕਿਹੜੇ ਦੇਸ਼ ਤੋਂ ਸ਼ੁਰੂ ਹੋਇਆ?",
+      "options": [
+        "ਜਪਾਨ",
+        "ਯੂਨਾਨ",
+        "ਚੀਨ",
+        "ਅਮਰੀਕਾ"
+      ],
+      "explanation": "ਇਸ ਦੀ ਸ਼ੁਰੂਆਤ ਡੁੱਬੇ ਘਰੇਲੂ ਕਰਜ਼ਿਆਂ ਤੋਂ ਹੋਈ ਅਤੇ ਲੇਹਮੈਨ ਬ੍ਰਦਰਜ਼ ਬੈਂਕ ਡੁੱਬ ਗਿਆ।"
+    }
+  },
+  "ECO-CP-023-Q35": {
+    "en": {
+      "stem": "In which year did the East Asian financial crisis begin?",
+      "options": [
+        "1973",
+        "1985",
+        "2008",
+        "1997"
+      ],
+      "explanation": "It started in Thailand when the value of its currency fell."
+    },
+    "hi": {
+      "stem": "पूर्वी एशियाई वित्तीय संकट किस वर्ष शुरू हुआ?",
+      "options": [
+        "1973",
+        "1985",
+        "2008",
+        "1997"
+      ],
+      "explanation": "यह थाईलैंड से शुरू हुआ, जब उसकी मुद्रा का मूल्य गिरा।"
+    },
+    "pa": {
+      "stem": "ਪੂਰਬੀ ਏਸ਼ੀਆਈ ਵਿੱਤੀ ਸੰਕਟ ਕਿਹੜੇ ਸਾਲ ਸ਼ੁਰੂ ਹੋਇਆ?",
+      "options": [
+        "1973",
+        "1985",
+        "2008",
+        "1997"
+      ],
+      "explanation": "ਇਹ ਥਾਈਲੈਂਡ ਤੋਂ ਸ਼ੁਰੂ ਹੋਇਆ, ਜਦੋਂ ਉਸ ਦੀ ਮੁਦਰਾ ਦਾ ਮੁੱਲ ਡਿੱਗਿਆ।"
+    }
+  },
+  "ECO-CP-023-Q38": {
+    "en": {
+      "stem": "Which State was the first to bring in Value Added Tax (VAT), in 2003?",
+      "options": [
+        "Kerala",
+        "Tamil Nadu",
+        "Gujarat",
+        "Haryana"
+      ],
+      "explanation": "Most other States followed from April 2005."
+    },
+    "hi": {
+      "stem": "2003 में मूल्य वर्धित कर (वैट) लागू करने वाला पहला राज्य कौन-सा था?",
+      "options": [
+        "केरल",
+        "तमिलनाडु",
+        "गुजरात",
+        "हरियाणा"
+      ],
+      "explanation": "अधिकतर अन्य राज्यों ने इसे अप्रैल 2005 से अपनाया।"
+    },
+    "pa": {
+      "stem": "2003 ਵਿੱਚ ਵੈਲਯੂ ਐਡਿਡ ਟੈਕਸ (ਵੈਟ) ਲਾਗੂ ਕਰਨ ਵਾਲਾ ਪਹਿਲਾ ਰਾਜ ਕਿਹੜਾ ਸੀ?",
+      "options": [
+        "ਕੇਰਲ",
+        "ਤਾਮਿਲਨਾਡੂ",
+        "ਗੁਜਰਾਤ",
+        "ਹਰਿਆਣਾ"
+      ],
+      "explanation": "ਬਹੁਤੇ ਹੋਰ ਰਾਜਾਂ ਨੇ ਇਸ ਨੂੰ ਅਪ੍ਰੈਲ 2005 ਤੋਂ ਅਪਣਾਇਆ।"
+    }
+  },
+  "ECO-CP-023-Q39": {
+    "en": {
+      "stem": "In which year was service tax introduced in India?",
+      "options": [
+        "1951",
+        "1994",
+        "1986",
+        "2004"
+      ],
+      "explanation": "Manmohan Singh was the Finance Minister. GST replaced this tax in 2017."
+    },
+    "hi": {
+      "stem": "भारत में सेवा कर किस वर्ष शुरू हुआ?",
+      "options": [
+        "1951",
+        "1994",
+        "1986",
+        "2004"
+      ],
+      "explanation": "तब मनमोहन सिंह वित्त मंत्री थे। 2017 में GST ने इसकी जगह ली।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਵਿੱਚ ਸੇਵਾ ਕਰ ਕਿਹੜੇ ਸਾਲ ਸ਼ੁਰੂ ਹੋਇਆ?",
+      "options": [
+        "1951",
+        "1994",
+        "1986",
+        "2004"
+      ],
+      "explanation": "ਉਦੋਂ ਮਨਮੋਹਨ ਸਿੰਘ ਵਿੱਤ ਮੰਤਰੀ ਸਨ। 2017 ਵਿੱਚ GST ਨੇ ਇਸ ਦੀ ਥਾਂ ਲਈ।"
+    }
+  },
+  "ECO-CP-023-Q41": {
+    "en": {
+      "stem": "The first ₹20 lakh crore 'Atmanirbhar Bharat' package was announced in which year?",
+      "options": [
+        "2014",
+        "2016",
+        "2023",
+        "2020"
+      ],
+      "explanation": "It came during the COVID-19 lockdown."
+    },
+    "hi": {
+      "stem": "₹20 लाख करोड़ का पहला 'आत्मनिर्भर भारत' पैकेज किस वर्ष घोषित हुआ?",
+      "options": [
+        "2014",
+        "2016",
+        "2023",
+        "2020"
+      ],
+      "explanation": "यह कोविड-19 लॉकडाउन के समय आया।"
+    },
+    "pa": {
+      "stem": "₹20 ਲੱਖ ਕਰੋੜ ਦਾ ਪਹਿਲਾ 'ਆਤਮਨਿਰਭਰ ਭਾਰਤ' ਪੈਕੇਜ ਕਿਹੜੇ ਸਾਲ ਐਲਾਨਿਆ ਗਿਆ?",
+      "options": [
+        "2014",
+        "2016",
+        "2023",
+        "2020"
+      ],
+      "explanation": "ਇਹ ਕੋਵਿਡ-19 ਲਾਕਡਾਊਨ ਵੇਲੇ ਆਇਆ।"
+    }
+  },
+  "ECO-CP-024-Q11": {
+    "en": {
+      "stem": "LIC's motto 'Yogakshemam Vahamyaham' is taken from which text?",
+      "options": [
+        "Rigveda",
+        "Bhagavad Gita",
+        "Ramayana",
+        "Arthashastra"
+      ],
+      "explanation": "It is read as 'Your welfare is our responsibility'."
+    },
+    "hi": {
+      "stem": "एलआईसी का आदर्श वाक्य 'योगक्षेमं वहाम्यहम्' किस ग्रंथ से लिया गया है?",
+      "options": [
+        "ऋग्वेद",
+        "भगवद्गीता",
+        "रामायण",
+        "अर्थशास्त्र"
+      ],
+      "explanation": "इसका अर्थ है 'आपका कल्याण हमारी जिम्मेदारी'।"
+    },
+    "pa": {
+      "stem": "ਐਲ.ਆਈ.ਸੀ. ਦਾ ਆਦਰਸ਼ ਵਾਕ 'ਯੋਗਕਸ਼ੇਮਮ ਵਹਾਮਯਹਮ' ਕਿਹੜੇ ਗ੍ਰੰਥ ਤੋਂ ਲਿਆ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਰਿਗਵੇਦ",
+        "ਭਗਵਦ ਗੀਤਾ",
+        "ਰਾਮਾਇਣ",
+        "ਅਰਥਸ਼ਾਸਤਰ"
+      ],
+      "explanation": "ਇਸ ਦਾ ਅਰਥ ਹੈ 'ਤੁਹਾਡੀ ਭਲਾਈ ਸਾਡੀ ਜ਼ਿੰਮੇਵਾਰੀ'।"
+    }
+  },
+  "ECO-CP-024-Q24": {
+    "en": {
+      "stem": "Up to what age can a person join the Atal Pension Yojana?",
+      "options": [
+        "30 years",
+        "40 years",
+        "50 years",
+        "60 years"
+      ],
+      "explanation": "The minimum age to join is 18 years."
+    },
+    "hi": {
+      "stem": "कितनी आयु तक कोई व्यक्ति अटल पेंशन योजना में शामिल हो सकता है?",
+      "options": [
+        "30 वर्ष",
+        "40 वर्ष",
+        "50 वर्ष",
+        "60 वर्ष"
+      ],
+      "explanation": "शामिल होने की न्यूनतम आयु 18 वर्ष है।"
+    },
+    "pa": {
+      "stem": "ਕਿੰਨੀ ਉਮਰ ਤੱਕ ਕੋਈ ਵਿਅਕਤੀ ਅਟਲ ਪੈਨਸ਼ਨ ਯੋਜਨਾ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "30 ਸਾਲ",
+        "40 ਸਾਲ",
+        "50 ਸਾਲ",
+        "60 ਸਾਲ"
+      ],
+      "explanation": "ਸ਼ਾਮਲ ਹੋਣ ਦੀ ਘੱਟੋ-ਘੱਟ ਉਮਰ 18 ਸਾਲ ਹੈ।"
+    }
+  },
+  "ECO-CP-024-Q28": {
+    "en": {
+      "stem": "An insurance company rejects a claim wrongly. To whom can the policyholder complain free of cost?",
+      "options": [
+        "Finance Commission",
+        "Election Commission",
+        "Insurance Ombudsman",
+        "Registrar of Companies"
+      ],
+      "explanation": "The complaint must first be made to the company itself."
+    },
+    "hi": {
+      "stem": "बीमा कंपनी गलत तरीके से दावा ठुकरा देती है। पॉलिसीधारक निःशुल्क शिकायत किससे कर सकता है?",
+      "options": [
+        "वित्त आयोग",
+        "निर्वाचन आयोग",
+        "बीमा लोकपाल",
+        "कंपनी रजिस्ट्रार"
+      ],
+      "explanation": "पहले शिकायत कंपनी से ही करनी होती है।"
+    },
+    "pa": {
+      "stem": "ਬੀਮਾ ਕੰਪਨੀ ਗਲਤ ਢੰਗ ਨਾਲ ਦਾਅਵਾ ਰੱਦ ਕਰ ਦਿੰਦੀ ਹੈ। ਪਾਲਿਸੀਧਾਰਕ ਮੁਫ਼ਤ ਸ਼ਿਕਾਇਤ ਕਿਸ ਨੂੰ ਕਰ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "ਵਿੱਤ ਕਮਿਸ਼ਨ",
+        "ਚੋਣ ਕਮਿਸ਼ਨ",
+        "ਬੀਮਾ ਲੋਕਪਾਲ",
+        "ਕੰਪਨੀ ਰਜਿਸਟਰਾਰ"
+      ],
+      "explanation": "ਪਹਿਲਾਂ ਸ਼ਿਕਾਇਤ ਕੰਪਨੀ ਨੂੰ ਹੀ ਕਰਨੀ ਹੁੰਦੀ ਹੈ।"
+    }
+  },
+  "ECO-CP-025-Q10": {
+    "en": {
+      "stem": "Loans under the PM MUDRA Yojana are meant for which borrowers?",
+      "options": [
+        "Tiny businesses outside farming",
+        "Large listed companies",
+        "State governments",
+        "Foreign banks"
+      ],
+      "explanation": "Shopkeepers, vendors and small workshops can apply."
+    },
+    "hi": {
+      "stem": "पीएम मुद्रा योजना के ऋण किन उधारकर्ताओं के लिए हैं?",
+      "options": [
+        "खेती से अलग छोटे कारोबार",
+        "बड़ी सूचीबद्ध कंपनियाँ",
+        "राज्य सरकारें",
+        "विदेशी बैंक"
+      ],
+      "explanation": "दुकानदार, रेहड़ी वाले और छोटी कार्यशालाएँ आवेदन कर सकती हैं।"
+    },
+    "pa": {
+      "stem": "ਪੀਐਮ ਮੁਦਰਾ ਯੋਜਨਾ ਦੇ ਕਰਜ਼ੇ ਕਿਹੜੇ ਕਰਜ਼ਦਾਰਾਂ ਲਈ ਹਨ?",
+      "options": [
+        "ਖੇਤੀ ਤੋਂ ਵੱਖਰੇ ਛੋਟੇ ਕਾਰੋਬਾਰ",
+        "ਵੱਡੀਆਂ ਸੂਚੀਬੱਧ ਕੰਪਨੀਆਂ",
+        "ਰਾਜ ਸਰਕਾਰਾਂ",
+        "ਵਿਦੇਸ਼ੀ ਬੈਂਕ"
+      ],
+      "explanation": "ਦੁਕਾਨਦਾਰ, ਰੇਹੜੀ ਵਾਲੇ ਅਤੇ ਛੋਟੀਆਂ ਵਰਕਸ਼ਾਪਾਂ ਅਰਜ਼ੀ ਦੇ ਸਕਦੀਆਂ ਹਨ।"
+    }
+  },
+  "ECO-CP-025-Q31": {
+    "en": {
+      "stem": "What minimum balance must be kept in a basic Jan Dhan account?",
+      "options": [
+        "₹500",
+        "₹1,000",
+        "No minimum balance",
+        "₹2,000"
+      ],
+      "explanation": "The holder also gets a free RuPay card."
+    },
+    "hi": {
+      "stem": "मूल जन धन खाते में न्यूनतम कितनी राशि रखनी होती है?",
+      "options": [
+        "₹500",
+        "₹1,000",
+        "कोई न्यूनतम राशि नहीं",
+        "₹2,000"
+      ],
+      "explanation": "खाताधारक को मुफ्त रुपे कार्ड भी मिलता है।"
+    },
+    "pa": {
+      "stem": "ਮੁੱਢਲੇ ਜਨ ਧਨ ਖਾਤੇ ਵਿੱਚ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੀ ਰਕਮ ਰੱਖਣੀ ਹੁੰਦੀ ਹੈ?",
+      "options": [
+        "₹500",
+        "₹1,000",
+        "ਕੋਈ ਘੱਟੋ-ਘੱਟ ਰਕਮ ਨਹੀਂ",
+        "₹2,000"
+      ],
+      "explanation": "ਖਾਤਾਧਾਰਕ ਨੂੰ ਮੁਫ਼ਤ ਰੁਪੇ ਕਾਰਡ ਵੀ ਮਿਲਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-025-Q32": {
+    "en": {
+      "stem": "How much accident cover comes with the RuPay card of a Jan Dhan account opened now?",
+      "options": [
+        "₹50,000",
+        "₹10 lakh",
+        "₹20 lakh",
+        "₹2 lakh"
+      ],
+      "explanation": "For accounts opened before 28 August 2018, it is ₹1 lakh."
+    },
+    "hi": {
+      "stem": "अब खुलने वाले जन धन खाते के रुपे कार्ड पर कितना दुर्घटना बीमा मिलता है?",
+      "options": [
+        "₹50,000",
+        "₹10 लाख",
+        "₹20 लाख",
+        "₹2 लाख"
+      ],
+      "explanation": "28 अगस्त 2018 से पहले खुले खातों के लिए यह ₹1 लाख है।"
+    },
+    "pa": {
+      "stem": "ਹੁਣ ਖੁੱਲ੍ਹਣ ਵਾਲੇ ਜਨ ਧਨ ਖਾਤੇ ਦੇ ਰੁਪੇ ਕਾਰਡ ਉੱਤੇ ਕਿੰਨਾ ਹਾਦਸਾ ਬੀਮਾ ਮਿਲਦਾ ਹੈ?",
+      "options": [
+        "₹50,000",
+        "₹10 ਲੱਖ",
+        "₹20 ਲੱਖ",
+        "₹2 ਲੱਖ"
+      ],
+      "explanation": "28 ਅਗਸਤ 2018 ਤੋਂ ਪਹਿਲਾਂ ਖੁੱਲ੍ਹੇ ਖਾਤਿਆਂ ਲਈ ਇਹ ₹1 ਲੱਖ ਹੈ।"
+    }
+  },
+  "ECO-CP-026-Q04": {
+    "en": {
+      "stem": "Where is the head office of the National Dairy Development Board?",
+      "options": [
+        "Anand",
+        "Karnal",
+        "Mumbai",
+        "New Delhi"
+      ],
+      "explanation": "This town in Gujarat is called the milk capital of India."
+    },
+    "hi": {
+      "stem": "राष्ट्रीय डेयरी विकास बोर्ड का मुख्यालय कहाँ है?",
+      "options": [
+        "आणंद",
+        "करनाल",
+        "मुंबई",
+        "नई दिल्ली"
+      ],
+      "explanation": "गुजरात के इस शहर को भारत की दुग्ध राजधानी कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਕੌਮੀ ਡੇਅਰੀ ਵਿਕਾਸ ਬੋਰਡ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+      "options": [
+        "ਆਣੰਦ",
+        "ਕਰਨਾਲ",
+        "ਮੁੰਬਈ",
+        "ਨਵੀਂ ਦਿੱਲੀ"
+      ],
+      "explanation": "ਗੁਜਰਾਤ ਦੇ ਇਸ ਸ਼ਹਿਰ ਨੂੰ ਭਾਰਤ ਦੀ ਦੁੱਧ ਰਾਜਧਾਨੀ ਕਹਿੰਦੇ ਹਨ।"
+    }
+  },
+  "ECO-CP-026-Q08": {
+    "en": {
+      "stem": "Which country is the largest producer of milk in the world?",
+      "options": [
+        "USA",
+        "India",
+        "China",
+        "Brazil"
+      ],
+      "explanation": "It reached the first place in the late 1990s."
+    },
+    "hi": {
+      "stem": "विश्व में दूध का सबसे बड़ा उत्पादक देश कौन-सा है?",
+      "options": [
+        "अमेरिका",
+        "भारत",
+        "चीन",
+        "ब्राज़ील"
+      ],
+      "explanation": "यह 1990 के दशक के अंत में पहले स्थान पर पहुँचा।"
+    },
+    "pa": {
+      "stem": "ਦੁਨੀਆ ਵਿੱਚ ਦੁੱਧ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਉਤਪਾਦਕ ਦੇਸ਼ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਅਮਰੀਕਾ",
+        "ਭਾਰਤ",
+        "ਚੀਨ",
+        "ਬ੍ਰਾਜ਼ੀਲ"
+      ],
+      "explanation": "ਇਹ 1990 ਦੇ ਦਹਾਕੇ ਦੇ ਅਖੀਰ ਵਿੱਚ ਪਹਿਲੀ ਥਾਂ ਉੱਤੇ ਪਹੁੰਚਿਆ।"
+    }
+  },
+  "ECO-CP-026-Q12": {
+    "en": {
+      "stem": "In which year was the Kaira milk cooperative, later known as Amul, formed?",
+      "options": [
+        "1930",
+        "1965",
+        "1946",
+        "1982"
+      ],
+      "explanation": "Tribhuvandas Patel led the farmers who started it."
+    },
+    "hi": {
+      "stem": "खेड़ा (कैरा) दुग्ध सहकारी संघ, जो बाद में अमूल कहलाया, किस वर्ष बना?",
+      "options": [
+        "1930",
+        "1965",
+        "1946",
+        "1982"
+      ],
+      "explanation": "इसे शुरू करने वाले किसानों का नेतृत्व त्रिभुवनदास पटेल ने किया।"
+    },
+    "pa": {
+      "stem": "ਖੇੜਾ (ਕੈਰਾ) ਦੁੱਧ ਸਹਿਕਾਰੀ ਸੰਘ, ਜੋ ਬਾਅਦ ਵਿੱਚ ਅਮੂਲ ਕਹਾਇਆ, ਕਿਹੜੇ ਸਾਲ ਬਣਿਆ?",
+      "options": [
+        "1930",
+        "1965",
+        "1946",
+        "1982"
+      ],
+      "explanation": "ਇਸ ਨੂੰ ਸ਼ੁਰੂ ਕਰਨ ਵਾਲੇ ਕਿਸਾਨਾਂ ਦੀ ਅਗਵਾਈ ਤ੍ਰਿਭੁਵਨਦਾਸ ਪਟੇਲ ਨੇ ਕੀਤੀ।"
+    }
+  },
+  "ECO-CP-026-Q20": {
+    "en": {
+      "stem": "Which Prime Minister visited Anand in 1964 and then backed the setting up of the NDDB?",
+      "options": [
+        "Lal Bahadur Shastri",
+        "Jawaharlal Nehru",
+        "Indira Gandhi",
+        "Morarji Desai"
+      ],
+      "explanation": "He wanted Anand's success to be repeated across India."
+    },
+    "hi": {
+      "stem": "किस प्रधानमंत्री ने 1964 में आणंद जाकर राष्ट्रीय डेयरी विकास बोर्ड बनाने का समर्थन किया?",
+      "options": [
+        "लाल बहादुर शास्त्री",
+        "जवाहरलाल नेहरू",
+        "इंदिरा गांधी",
+        "मोरारजी देसाई"
+      ],
+      "explanation": "वे आणंद की सफलता पूरे भारत में दोहराना चाहते थे।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੇ 1964 ਵਿੱਚ ਆਣੰਦ ਜਾ ਕੇ ਕੌਮੀ ਡੇਅਰੀ ਵਿਕਾਸ ਬੋਰਡ ਬਣਾਉਣ ਦੀ ਹਮਾਇਤ ਕੀਤੀ?",
+      "options": [
+        "ਲਾਲ ਬਹਾਦਰ ਸ਼ਾਸਤਰੀ",
+        "ਜਵਾਹਰਲਾਲ ਨਹਿਰੂ",
+        "ਇੰਦਰਾ ਗਾਂਧੀ",
+        "ਮੋਰਾਰਜੀ ਦੇਸਾਈ"
+      ],
+      "explanation": "ਉਹ ਆਣੰਦ ਦੀ ਕਾਮਯਾਬੀ ਪੂਰੇ ਭਾਰਤ ਵਿੱਚ ਦੁਹਰਾਉਣਾ ਚਾਹੁੰਦੇ ਸਨ।"
+    }
+  },
+  "ECO-CP-027-Q02": {
+    "en": {
+      "stem": "Which of these can a derivative contract be based on?",
+      "options": [
+        "Income tax",
+        "Pension",
+        "Shares",
+        "Ration card"
+      ],
+      "explanation": "It can also be based on gold, crude oil, currency or an index."
+    },
+    "hi": {
+      "stem": "डेरिवेटिव अनुबंध इनमें से किस पर आधारित हो सकता है?",
+      "options": [
+        "आयकर",
+        "पेंशन",
+        "शेयर",
+        "राशन कार्ड"
+      ],
+      "explanation": "यह सोने, कच्चे तेल, मुद्रा या सूचकांक पर भी आधारित हो सकता है।"
+    },
+    "pa": {
+      "stem": "ਡੈਰੀਵੇਟਿਵ ਇਕਰਾਰਨਾਮਾ ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਸ ਉੱਤੇ ਅਧਾਰਿਤ ਹੋ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "ਆਮਦਨ ਕਰ",
+        "ਪੈਨਸ਼ਨ",
+        "ਸ਼ੇਅਰ",
+        "ਰਾਸ਼ਨ ਕਾਰਡ"
+      ],
+      "explanation": "ਇਹ ਸੋਨੇ, ਕੱਚੇ ਤੇਲ, ਮੁਦਰਾ ਜਾਂ ਸੂਚਕ ਅੰਕ ਉੱਤੇ ਵੀ ਅਧਾਰਿਤ ਹੋ ਸਕਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-027-Q03": {
+    "en": {
+      "stem": "Which is India's largest commodity derivatives exchange, where gold and crude oil are traded?",
+      "options": [
+        "Calcutta Stock Exchange",
+        "Bombay Stock Exchange",
+        "Tea Board of India",
+        "Multi Commodity Exchange"
+      ],
+      "explanation": "It is based in Mumbai."
+    },
+    "hi": {
+      "stem": "सोने और कच्चे तेल का कारोबार करने वाला भारत का सबसे बड़ा कमोडिटी डेरिवेटिव एक्सचेंज कौन-सा है?",
+      "options": [
+        "कलकत्ता स्टॉक एक्सचेंज",
+        "बॉम्बे स्टॉक एक्सचेंज",
+        "भारतीय चाय बोर्ड",
+        "मल्टी कमोडिटी एक्सचेंज"
+      ],
+      "explanation": "यह मुंबई में है।"
+    },
+    "pa": {
+      "stem": "ਸੋਨੇ ਅਤੇ ਕੱਚੇ ਤੇਲ ਦਾ ਕਾਰੋਬਾਰ ਕਰਨ ਵਾਲਾ ਭਾਰਤ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਕਮੋਡਿਟੀ ਡੈਰੀਵੇਟਿਵ ਐਕਸਚੇਂਜ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਕਲਕੱਤਾ ਸਟਾਕ ਐਕਸਚੇਂਜ",
+        "ਬੰਬੇ ਸਟਾਕ ਐਕਸਚੇਂਜ",
+        "ਭਾਰਤੀ ਚਾਹ ਬੋਰਡ",
+        "ਮਲਟੀ ਕਮੋਡਿਟੀ ਐਕਸਚੇਂਜ"
+      ],
+      "explanation": "ਇਹ ਮੁੰਬਈ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  "ECO-CP-027-Q04": {
+    "en": {
+      "stem": "What is the last date of a derivative contract called?",
+      "options": [
+        "Expiry date",
+        "Listing date",
+        "Record date",
+        "Birth date"
+      ],
+      "explanation": "After this date the contract has no value."
+    },
+    "hi": {
+      "stem": "डेरिवेटिव अनुबंध की अंतिम तारीख को क्या कहते हैं?",
+      "options": [
+        "समाप्ति तिथि",
+        "सूचीकरण तिथि",
+        "अभिलेख तिथि",
+        "जन्म तिथि"
+      ],
+      "explanation": "इस तारीख के बाद अनुबंध का कोई मूल्य नहीं रहता।"
+    },
+    "pa": {
+      "stem": "ਡੈਰੀਵੇਟਿਵ ਇਕਰਾਰਨਾਮੇ ਦੀ ਆਖ਼ਰੀ ਤਾਰੀਖ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਮਿਆਦ ਪੁੱਗਣ ਦੀ ਤਾਰੀਖ",
+        "ਸੂਚੀਬੱਧ ਹੋਣ ਦੀ ਤਾਰੀਖ",
+        "ਰਿਕਾਰਡ ਤਾਰੀਖ",
+        "ਜਨਮ ਤਾਰੀਖ"
+      ],
+      "explanation": "ਇਸ ਤਾਰੀਖ ਤੋਂ ਬਾਅਦ ਇਕਰਾਰਨਾਮੇ ਦਾ ਕੋਈ ਮੁੱਲ ਨਹੀਂ ਰਹਿੰਦਾ।"
+    }
+  },
+  "ECO-CP-027-Q06": {
+    "en": {
+      "stem": "What is the money that a futures trader must deposit in advance called?",
+      "options": [
+        "Dividend",
+        "Pension",
+        "Royalty",
+        "Margin"
+      ],
+      "explanation": "It protects the exchange if the trader cannot pay the loss."
+    },
+    "hi": {
+      "stem": "फ्यूचर्स में सौदा करने वाले को पहले से जो राशि जमा करनी होती है, उसे क्या कहते हैं?",
+      "options": [
+        "लाभांश",
+        "पेंशन",
+        "रॉयल्टी",
+        "मार्जिन"
+      ],
+      "explanation": "सौदा करने वाला घाटा न चुका सके, तो इससे एक्सचेंज की रक्षा होती है।"
+    },
+    "pa": {
+      "stem": "ਫਿਊਚਰਜ਼ ਵਿੱਚ ਸੌਦਾ ਕਰਨ ਵਾਲੇ ਨੂੰ ਪਹਿਲਾਂ ਜੋ ਰਕਮ ਜਮ੍ਹਾਂ ਕਰਾਉਣੀ ਪੈਂਦੀ ਹੈ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਲਾਭਅੰਸ਼",
+        "ਪੈਨਸ਼ਨ",
+        "ਰਾਇਲਟੀ",
+        "ਮਾਰਜਿਨ"
+      ],
+      "explanation": "ਸੌਦਾ ਕਰਨ ਵਾਲਾ ਘਾਟਾ ਨਾ ਭਰ ਸਕੇ, ਤਾਂ ਇਸ ਨਾਲ ਐਕਸਚੇਂਜ ਦੀ ਰਾਖੀ ਹੁੰਦੀ ਹੈ।"
+    }
+  },
+  "ECO-CP-027-Q07": {
+    "en": {
+      "stem": "Two parties privately agree to trade a good later at a price fixed today, outside any exchange. What is this contract called?",
+      "options": [
+        "Forward contract",
+        "Futures contract",
+        "Spot contract",
+        "Treasury Bill"
+      ],
+      "explanation": "Its terms can be set to suit the two parties."
+    },
+    "hi": {
+      "stem": "दो पक्ष एक्सचेंज के बाहर आपस में तय करते हैं कि आज तय कीमत पर बाद में सौदा होगा। इस अनुबंध को क्या कहते हैं?",
+      "options": [
+        "फॉरवर्ड अनुबंध",
+        "फ्यूचर्स अनुबंध",
+        "हाज़िर अनुबंध",
+        "ट्रेजरी बिल"
+      ],
+      "explanation": "इसकी शर्तें दोनों पक्षों की सुविधा से तय हो सकती हैं।"
+    },
+    "pa": {
+      "stem": "ਦੋ ਧਿਰਾਂ ਐਕਸਚੇਂਜ ਤੋਂ ਬਾਹਰ ਆਪਸ ਵਿੱਚ ਤੈਅ ਕਰਦੀਆਂ ਹਨ ਕਿ ਅੱਜ ਮਿੱਥੀ ਕੀਮਤ ਉੱਤੇ ਬਾਅਦ ਵਿੱਚ ਸੌਦਾ ਹੋਵੇਗਾ। ਇਸ ਇਕਰਾਰਨਾਮੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਫਾਰਵਰਡ ਇਕਰਾਰਨਾਮਾ",
+        "ਫਿਊਚਰਜ਼ ਇਕਰਾਰਨਾਮਾ",
+        "ਨਕਦ ਸੌਦਾ",
+        "ਟ੍ਰੇਜ਼ਰੀ ਬਿੱਲ"
+      ],
+      "explanation": "ਇਸ ਦੀਆਂ ਸ਼ਰਤਾਂ ਦੋਵਾਂ ਧਿਰਾਂ ਦੀ ਸਹੂਲਤ ਅਨੁਸਾਰ ਤੈਅ ਹੋ ਸਕਦੀਆਂ ਹਨ।"
+    }
+  },
+  "ECO-CP-027-Q11": {
+    "en": {
+      "stem": "What is the fixed price at which an option can be used called?",
+      "options": [
+        "Base price",
+        "Strike price",
+        "Support price",
+        "Issue price"
+      ],
+      "explanation": "The buyer compares it with the market price before deciding."
+    },
+    "hi": {
+      "stem": "जिस तय कीमत पर ऑप्शन का उपयोग हो सकता है, उसे क्या कहते हैं?",
+      "options": [
+        "आधार मूल्य",
+        "स्ट्राइक मूल्य",
+        "समर्थन मूल्य",
+        "निर्गम मूल्य"
+      ],
+      "explanation": "खरीदार निर्णय से पहले इसकी तुलना बाज़ार कीमत से करता है।"
+    },
+    "pa": {
+      "stem": "ਜਿਸ ਮਿੱਥੀ ਕੀਮਤ ਉੱਤੇ ਆਪਸ਼ਨ ਦੀ ਵਰਤੋਂ ਹੋ ਸਕਦੀ ਹੈ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਅਧਾਰ ਕੀਮਤ",
+        "ਸਟਰਾਈਕ ਕੀਮਤ",
+        "ਸਮਰਥਨ ਮੁੱਲ",
+        "ਜਾਰੀ ਕੀਮਤ"
+      ],
+      "explanation": "ਖ਼ਰੀਦਦਾਰ ਫੈਸਲੇ ਤੋਂ ਪਹਿਲਾਂ ਇਸ ਦੀ ਤੁਲਨਾ ਬਾਜ਼ਾਰ ਦੀ ਕੀਮਤ ਨਾਲ ਕਰਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-027-Q12": {
+    "en": {
+      "stem": "What is the most that the buyer of an option can lose?",
+      "options": [
+        "Twice the premium",
+        "The full share price",
+        "The premium paid",
+        "Any amount without limit"
+      ],
+      "explanation": "The buyer can simply let the option lapse."
+    },
+    "hi": {
+      "stem": "ऑप्शन खरीदने वाला अधिकतम कितना खो सकता है?",
+      "options": [
+        "प्रीमियम का दोगुना",
+        "शेयर की पूरी कीमत",
+        "चुकाया गया प्रीमियम",
+        "बिना सीमा कोई भी राशि"
+      ],
+      "explanation": "खरीदार चाहे तो ऑप्शन को यूँ ही समाप्त होने दे सकता है।"
+    },
+    "pa": {
+      "stem": "ਆਪਸ਼ਨ ਖ਼ਰੀਦਣ ਵਾਲਾ ਵੱਧ ਤੋਂ ਵੱਧ ਕਿੰਨਾ ਗੁਆ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "ਪ੍ਰੀਮੀਅਮ ਦਾ ਦੁੱਗਣਾ",
+        "ਸ਼ੇਅਰ ਦੀ ਪੂਰੀ ਕੀਮਤ",
+        "ਦਿੱਤਾ ਹੋਇਆ ਪ੍ਰੀਮੀਅਮ",
+        "ਬਿਨਾਂ ਹੱਦ ਕੋਈ ਵੀ ਰਕਮ"
+      ],
+      "explanation": "ਖ਼ਰੀਦਦਾਰ ਚਾਹੇ ਤਾਂ ਆਪਸ਼ਨ ਨੂੰ ਐਵੇਂ ਹੀ ਖ਼ਤਮ ਹੋਣ ਦੇ ਸਕਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-027-Q15": {
+    "en": {
+      "stem": "A person owns shares and fears their price will fall. Which option should protect him?",
+      "options": [
+        "Call option",
+        "Fixed deposit",
+        "Put option",
+        "Bonus share"
+      ],
+      "explanation": "It lets him sell at the fixed price even if the market falls."
+    },
+    "hi": {
+      "stem": "किसी के पास शेयर हैं और उसे कीमत गिरने का डर है। कौन-सा ऑप्शन उसकी रक्षा करेगा?",
+      "options": [
+        "कॉल ऑप्शन",
+        "सावधि जमा",
+        "पुट ऑप्शन",
+        "बोनस शेयर"
+      ],
+      "explanation": "बाज़ार गिरने पर भी वह तय कीमत पर बेच सकता है।"
+    },
+    "pa": {
+      "stem": "ਕਿਸੇ ਕੋਲ ਸ਼ੇਅਰ ਹਨ ਅਤੇ ਉਸ ਨੂੰ ਕੀਮਤ ਡਿੱਗਣ ਦਾ ਡਰ ਹੈ। ਕਿਹੜਾ ਆਪਸ਼ਨ ਉਸ ਦੀ ਰਾਖੀ ਕਰੇਗਾ?",
+      "options": [
+        "ਕਾਲ ਆਪਸ਼ਨ",
+        "ਮਿਆਦੀ ਜਮ੍ਹਾਂ",
+        "ਪੁੱਟ ਆਪਸ਼ਨ",
+        "ਬੋਨਸ ਸ਼ੇਅਰ"
+      ],
+      "explanation": "ਬਾਜ਼ਾਰ ਡਿੱਗਣ ਉੱਤੇ ਵੀ ਉਹ ਮਿੱਥੀ ਕੀਮਤ ਉੱਤੇ ਵੇਚ ਸਕਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-027-Q18": {
+    "en": {
+      "stem": "Who trades in derivatives only to profit from changes in price?",
+      "options": [
+        "Hedger",
+        "Regulator",
+        "Speculator",
+        "Policyholder"
+      ],
+      "explanation": "A hedger, by contrast, trades to reduce a risk he already has."
+    },
+    "hi": {
+      "stem": "केवल कीमत में बदलाव से लाभ के लिए डेरिवेटिव का सौदा कौन करता है?",
+      "options": [
+        "हेजर",
+        "नियामक",
+        "सट्टेबाज़",
+        "पॉलिसीधारक"
+      ],
+      "explanation": "इसके उलट, हेजर अपना मौजूदा जोखिम घटाने के लिए सौदा करता है।"
+    },
+    "pa": {
+      "stem": "ਸਿਰਫ਼ ਕੀਮਤ ਵਿੱਚ ਬਦਲਾਅ ਤੋਂ ਲਾਭ ਲਈ ਡੈਰੀਵੇਟਿਵ ਦਾ ਸੌਦਾ ਕੌਣ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "ਹੈਜਰ",
+        "ਰੈਗੂਲੇਟਰ",
+        "ਸੱਟੇਬਾਜ਼",
+        "ਪਾਲਿਸੀਧਾਰਕ"
+      ],
+      "explanation": "ਇਸ ਦੇ ਉਲਟ, ਹੈਜਰ ਆਪਣਾ ਮੌਜੂਦਾ ਜੋਖਮ ਘਟਾਉਣ ਲਈ ਸੌਦਾ ਕਰਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-027-Q19": {
+    "en": {
+      "stem": "Which body regulates the derivatives market of shares and commodities in India?",
+      "options": [
+        "NABARD",
+        "IRDAI",
+        "PFRDA",
+        "SEBI"
+      ],
+      "explanation": "Commodity derivatives came under it in 2015."
+    },
+    "hi": {
+      "stem": "भारत में शेयर और कमोडिटी डेरिवेटिव बाज़ार का नियमन कौन करता है?",
+      "options": [
+        "NABARD",
+        "IRDAI",
+        "PFRDA",
+        "SEBI"
+      ],
+      "explanation": "कमोडिटी डेरिवेटिव 2015 में इसके अधीन आए।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਵਿੱਚ ਸ਼ੇਅਰ ਅਤੇ ਕਮੋਡਿਟੀ ਡੈਰੀਵੇਟਿਵ ਬਾਜ਼ਾਰ ਨੂੰ ਕੌਣ ਰੈਗੂਲੇਟ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "NABARD",
+        "IRDAI",
+        "PFRDA",
+        "SEBI"
+      ],
+      "explanation": "ਕਮੋਡਿਟੀ ਡੈਰੀਵੇਟਿਵ 2015 ਵਿੱਚ ਇਸ ਦੇ ਅਧੀਨ ਆਏ।"
+    }
+  },
+  "ECO-CP-028-Q04": {
+    "en": {
+      "stem": "Who was the Chairman of the Fifteenth Finance Commission?",
+      "options": [
+        "N. K. Singh",
+        "Y. V. Reddy",
+        "Vijay Kelkar",
+        "C. Rangarajan"
+      ],
+      "explanation": "Its award ended on 31 March 2026."
+    },
+    "hi": {
+      "stem": "पंद्रहवें वित्त आयोग के अध्यक्ष कौन थे?",
+      "options": [
+        "एन. के. सिंह",
+        "वाई. वी. रेड्डी",
+        "विजय केलकर",
+        "सी. रंगराजन"
+      ],
+      "explanation": "इसकी अवधि 31 मार्च 2026 को समाप्त हुई।"
+    },
+    "pa": {
+      "stem": "ਪੰਦਰ੍ਹਵੇਂ ਵਿੱਤ ਕਮਿਸ਼ਨ ਦੇ ਚੇਅਰਮੈਨ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਐਨ. ਕੇ. ਸਿੰਘ",
+        "ਵਾਈ. ਵੀ. ਰੈੱਡੀ",
+        "ਵਿਜੇ ਕੇਲਕਰ",
+        "ਸੀ. ਰੰਗਾਰਾਜਨ"
+      ],
+      "explanation": "ਇਸ ਦੀ ਮਿਆਦ 31 ਮਾਰਚ 2026 ਨੂੰ ਖ਼ਤਮ ਹੋਈ।"
+    }
+  },
+  "ECO-CP-028-Q08": {
+    "en": {
+      "stem": "The recommendations of the Sixteenth Finance Commission cover which period?",
+      "options": [
+        "2021-26",
+        "2026-31",
+        "2025-30",
+        "2031-36"
+      ],
+      "explanation": "The period is five financial years."
+    },
+    "hi": {
+      "stem": "सोलहवें वित्त आयोग की सिफारिशें किस अवधि के लिए हैं?",
+      "options": [
+        "2021-26",
+        "2026-31",
+        "2025-30",
+        "2031-36"
+      ],
+      "explanation": "यह अवधि पाँच वित्तीय वर्षों की है।"
+    },
+    "pa": {
+      "stem": "ਸੋਲ੍ਹਵੇਂ ਵਿੱਤ ਕਮਿਸ਼ਨ ਦੀਆਂ ਸਿਫ਼ਾਰਸ਼ਾਂ ਕਿਹੜੇ ਸਮੇਂ ਲਈ ਹਨ?",
+      "options": [
+        "2021-26",
+        "2026-31",
+        "2025-30",
+        "2031-36"
+      ],
+      "explanation": "ਇਹ ਸਮਾਂ ਪੰਜ ਵਿੱਤੀ ਸਾਲਾਂ ਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-028-Q10": {
+    "en": {
+      "stem": "Which of these does the Union NOT share with the States through the divisible pool?",
+      "options": [
+        "Cess and surcharge",
+        "Income tax",
+        "Corporation tax",
+        "Customs duty"
+      ],
+      "explanation": "The Union keeps this money, so the States often object to it."
+    },
+    "hi": {
+      "stem": "इनमें से किसे केंद्र विभाज्य कोष से राज्यों के साथ नहीं बाँटता?",
+      "options": [
+        "उपकर और अधिभार",
+        "आयकर",
+        "निगम कर",
+        "सीमा शुल्क"
+      ],
+      "explanation": "यह पैसा केंद्र रखता है, इसलिए राज्य प्रायः इस पर आपत्ति करते हैं।"
+    },
+    "pa": {
+      "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਸ ਨੂੰ ਕੇਂਦਰ ਵੰਡਣਯੋਗ ਪੂਲ ਰਾਹੀਂ ਰਾਜਾਂ ਨਾਲ ਨਹੀਂ ਵੰਡਦਾ?",
+      "options": [
+        "ਸੈੱਸ ਅਤੇ ਸਰਚਾਰਜ",
+        "ਆਮਦਨ ਕਰ",
+        "ਕਾਰਪੋਰੇਸ਼ਨ ਕਰ",
+        "ਕਸਟਮ ਡਿਊਟੀ"
+      ],
+      "explanation": "ਇਹ ਪੈਸਾ ਕੇਂਦਰ ਰੱਖਦਾ ਹੈ, ਇਸ ਲਈ ਰਾਜ ਅਕਸਰ ਇਸ ਉੱਤੇ ਇਤਰਾਜ਼ ਕਰਦੇ ਹਨ।"
+    }
+  },
+  "ECO-CP-028-Q11": {
+    "en": {
+      "stem": "What is the sharing of taxes between the Union and all the States together called?",
+      "options": [
+        "Horizontal devolution",
+        "Vertical devolution",
+        "Fiscal deficit",
+        "Direct transfer"
+      ],
+      "explanation": "The States' part is then divided among them."
+    },
+    "hi": {
+      "stem": "केंद्र और सभी राज्यों के बीच करों के बँटवारे को क्या कहते हैं?",
+      "options": [
+        "क्षैतिज हस्तांतरण",
+        "ऊर्ध्वाधर हस्तांतरण",
+        "राजकोषीय घाटा",
+        "प्रत्यक्ष अंतरण"
+      ],
+      "explanation": "इसके बाद राज्यों का भाग उनके बीच बँटता है।"
+    },
+    "pa": {
+      "stem": "ਕੇਂਦਰ ਅਤੇ ਸਾਰੇ ਰਾਜਾਂ ਵਿਚਕਾਰ ਕਰਾਂ ਦੀ ਵੰਡ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਲੇਟਵੀਂ ਵੰਡ",
+        "ਖੜ੍ਹਵੀਂ ਵੰਡ",
+        "ਰਾਜਕੋਸ਼ੀ ਘਾਟਾ",
+        "ਸਿੱਧਾ ਤਬਾਦਲਾ"
+      ],
+      "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਰਾਜਾਂ ਦਾ ਹਿੱਸਾ ਉਹਨਾਂ ਵਿੱਚ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-028-Q13": {
+    "en": {
+      "stem": "Which factor has the highest weight in dividing taxes among States under the Sixteenth Finance Commission?",
+      "options": [
+        "Income distance",
+        "Area",
+        "Forest cover",
+        "Population growth"
+      ],
+      "explanation": "Poorer States get more because of this factor."
+    },
+    "hi": {
+      "stem": "सोलहवें वित्त आयोग में राज्यों के बीच कर बाँटने में किस मानदंड का भार सबसे अधिक है?",
+      "options": [
+        "आय दूरी",
+        "क्षेत्रफल",
+        "वन क्षेत्र",
+        "जनसंख्या वृद्धि"
+      ],
+      "explanation": "इस मानदंड से गरीब राज्यों को अधिक मिलता है।"
+    },
+    "pa": {
+      "stem": "ਸੋਲ੍ਹਵੇਂ ਵਿੱਤ ਕਮਿਸ਼ਨ ਵਿੱਚ ਰਾਜਾਂ ਵਿਚਕਾਰ ਕਰ ਵੰਡਣ ਲਈ ਕਿਹੜੇ ਮਾਪਦੰਡ ਦਾ ਭਾਰ ਸਭ ਤੋਂ ਵੱਧ ਹੈ?",
+      "options": [
+        "ਆਮਦਨ ਦਾ ਪਾੜਾ",
+        "ਖੇਤਰਫਲ",
+        "ਜੰਗਲੀ ਖੇਤਰ",
+        "ਆਬਾਦੀ ਵਾਧਾ"
+      ],
+      "explanation": "ਇਸ ਮਾਪਦੰਡ ਨਾਲ ਗ਼ਰੀਬ ਰਾਜਾਂ ਨੂੰ ਵੱਧ ਮਿਲਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-028-Q14": {
+    "en": {
+      "stem": "Which State gets the largest share of Union taxes given to the States?",
+      "options": [
+        "Bihar",
+        "Uttar Pradesh",
+        "Maharashtra",
+        "Punjab"
+      ],
+      "explanation": "Its share is about 17.6% under the Sixteenth Finance Commission."
+    },
+    "hi": {
+      "stem": "राज्यों को मिलने वाले केंद्रीय करों का सबसे बड़ा भाग किस राज्य को मिलता है?",
+      "options": [
+        "बिहार",
+        "उत्तर प्रदेश",
+        "महाराष्ट्र",
+        "पंजाब"
+      ],
+      "explanation": "सोलहवें वित्त आयोग में इसका भाग लगभग 17.6% है।"
+    },
+    "pa": {
+      "stem": "ਰਾਜਾਂ ਨੂੰ ਮਿਲਣ ਵਾਲੇ ਕੇਂਦਰੀ ਕਰਾਂ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਹਿੱਸਾ ਕਿਹੜੇ ਰਾਜ ਨੂੰ ਮਿਲਦਾ ਹੈ?",
+      "options": [
+        "ਬਿਹਾਰ",
+        "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+        "ਮਹਾਰਾਸ਼ਟਰ",
+        "ਪੰਜਾਬ"
+      ],
+      "explanation": "ਸੋਲ੍ਹਵੇਂ ਵਿੱਤ ਕਮਿਸ਼ਨ ਵਿੱਚ ਇਸ ਦਾ ਹਿੱਸਾ ਲਗਭਗ 17.6% ਹੈ।"
+    }
+  },
+  "ECO-CP-028-Q16": {
+    "en": {
+      "stem": "Which Finance Commission raised the States' share in Union taxes to 42%?",
+      "options": [
+        "Twelfth",
+        "Thirteenth",
+        "Eleventh",
+        "Fourteenth"
+      ],
+      "explanation": "Its Chairman was Y. V. Reddy. The share had been 32% before."
+    },
+    "hi": {
+      "stem": "किस वित्त आयोग ने केंद्रीय करों में राज्यों का भाग बढ़ाकर 42% किया?",
+      "options": [
+        "बारहवें",
+        "तेरहवें",
+        "ग्यारहवें",
+        "चौदहवें"
+      ],
+      "explanation": "इसके अध्यक्ष वाई. वी. रेड्डी थे। पहले यह भाग 32% था।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਵਿੱਤ ਕਮਿਸ਼ਨ ਨੇ ਕੇਂਦਰੀ ਕਰਾਂ ਵਿੱਚ ਰਾਜਾਂ ਦਾ ਹਿੱਸਾ ਵਧਾ ਕੇ 42% ਕੀਤਾ?",
+      "options": [
+        "ਬਾਰ੍ਹਵੇਂ",
+        "ਤੇਰ੍ਹਵੇਂ",
+        "ਗਿਆਰ੍ਹਵੇਂ",
+        "ਚੌਦ੍ਹਵੇਂ"
+      ],
+      "explanation": "ਇਸ ਦੇ ਚੇਅਰਮੈਨ ਵਾਈ. ਵੀ. ਰੈੱਡੀ ਸਨ। ਪਹਿਲਾਂ ਇਹ ਹਿੱਸਾ 32% ਸੀ।"
+    }
+  },
+  "ECO-CP-017-Q015": {
+    "en": {
+      "stem": "When are Zaid crops grown?",
+      "options": [
+        "During the monsoon",
+        "In the coldest months",
+        "All through the year",
+        "Between Rabi and Kharif"
+      ],
+      "explanation": "The season is short, from about March to June."
+    },
+    "hi": {
+      "stem": "ज़ायद फसलें कब उगाई जाती हैं?",
+      "options": [
+        "मानसून के दौरान",
+        "सबसे ठंडे महीनों में",
+        "पूरे वर्ष",
+        "रबी और खरीफ के बीच"
+      ],
+      "explanation": "यह छोटा मौसम लगभग मार्च से जून तक होता है।"
+    },
+    "pa": {
+      "stem": "ਜ਼ਾਇਦ ਫਸਲਾਂ ਕਦੋਂ ਉਗਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+      "options": [
+        "ਮਾਨਸੂਨ ਦੌਰਾਨ",
+        "ਸਭ ਤੋਂ ਠੰਢੇ ਮਹੀਨਿਆਂ ਵਿੱਚ",
+        "ਪੂਰਾ ਸਾਲ",
+        "ਹਾੜ੍ਹੀ ਅਤੇ ਸਾਉਣੀ ਦੇ ਵਿਚਕਾਰ"
+      ],
+      "explanation": "ਇਹ ਛੋਟਾ ਮੌਸਮ ਲਗਭਗ ਮਾਰਚ ਤੋਂ ਜੂਨ ਤੱਕ ਹੁੰਦਾ ਹੈ।"
+    }
+  },
+  "ECO-CP-017-Q027": {
+    "en": {
+      "stem": "Which of these is a formal source of farm credit?",
+      "options": [
+        "Village moneylender",
+        "Grain trader",
+        "Friends and relatives",
+        "Regional Rural Bank"
+      ],
+      "explanation": "Formal lenders follow RBI rules and charge lower interest."
+    },
+    "hi": {
+      "stem": "इनमें से कृषि ऋण का औपचारिक स्रोत कौन-सा है?",
+      "options": [
+        "गाँव का साहूकार",
+        "अनाज व्यापारी",
+        "मित्र और रिश्तेदार",
+        "क्षेत्रीय ग्रामीण बैंक"
+      ],
+      "explanation": "औपचारिक ऋणदाता RBI के नियम मानते हैं और कम ब्याज लेते हैं।"
+    },
+    "pa": {
+      "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਖੇਤੀ ਕਰਜ਼ੇ ਦਾ ਰਸਮੀ ਸਰੋਤ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਪਿੰਡ ਦਾ ਸ਼ਾਹੂਕਾਰ",
+        "ਅਨਾਜ ਵਪਾਰੀ",
+        "ਦੋਸਤ ਅਤੇ ਰਿਸ਼ਤੇਦਾਰ",
+        "ਖੇਤਰੀ ਪੇਂਡੂ ਬੈਂਕ"
+      ],
+      "explanation": "ਰਸਮੀ ਕਰਜ਼ਦਾਤੇ RBI ਦੇ ਨਿਯਮ ਮੰਨਦੇ ਹਨ ਅਤੇ ਘੱਟ ਵਿਆਜ ਲੈਂਦੇ ਹਨ।"
+    }
+  },
+  "ECO-CP-028-Q17": {
+    "en": {
+      "stem": "The Finance Commission suggests ways to raise money for which local bodies?",
+      "options": [
+        "Port trusts",
+        "Panchayats and Municipalities",
+        "Regional Rural Banks",
+        "State universities"
+      ],
+      "explanation": "This duty was added by the 73rd and 74th Amendments."
+    },
+    "hi": {
+      "stem": "वित्त आयोग किन स्थानीय निकायों के लिए धन बढ़ाने के उपाय सुझाता है?",
+      "options": [
+        "बंदरगाह न्यास",
+        "पंचायतें और नगरपालिकाएँ",
+        "क्षेत्रीय ग्रामीण बैंक",
+        "राज्य विश्वविद्यालय"
+      ],
+      "explanation": "यह कर्तव्य 73वें और 74वें संशोधन से जुड़ा।"
+    },
+    "pa": {
+      "stem": "ਵਿੱਤ ਕਮਿਸ਼ਨ ਕਿਹੜੀਆਂ ਸਥਾਨਕ ਸੰਸਥਾਵਾਂ ਲਈ ਪੈਸਾ ਵਧਾਉਣ ਦੇ ਢੰਗ ਸੁਝਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਬੰਦਰਗਾਹ ਟਰੱਸਟ",
+        "ਪੰਚਾਇਤਾਂ ਅਤੇ ਨਗਰਪਾਲਿਕਾਵਾਂ",
+        "ਖੇਤਰੀ ਪੇਂਡੂ ਬੈਂਕ",
+        "ਰਾਜ ਯੂਨੀਵਰਸਿਟੀਆਂ"
+      ],
+      "explanation": "ਇਹ ਫ਼ਰਜ਼ 73ਵੀਂ ਅਤੇ 74ਵੀਂ ਸੋਧ ਨਾਲ ਜੁੜਿਆ।"
+    }
   }
 }
