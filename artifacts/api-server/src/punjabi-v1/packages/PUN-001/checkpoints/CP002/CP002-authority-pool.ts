@@ -1,3 +1,4 @@
+import { examWords } from "./CP002-exam";
 import { reviewWord } from "./editorial";
 import { practice } from "./CP002-practice";
 import { CP002_AUTHORITIES } from "./CP002-authorities";
@@ -35,6 +36,7 @@ const RAW_CP002_ACTIVE_AUTHORITIES: readonly ActiveSpellingAuthority[] = [
   ...CP002_EDITORIAL_LOAN_B,
   ...CP002_EDITORIAL_CLUSTERS,
   ...practice,
+  ...examWords,
 ] as const;
 
 export const CP002_ACTIVE_AUTHORITIES: readonly ActiveSpellingAuthority[] =

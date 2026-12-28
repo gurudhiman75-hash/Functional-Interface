@@ -99,7 +99,7 @@ function assemble(input: {
       language: "pa-Guru",
       seed: input.seed,
       authorityIds: input.authorityIds,
-      generatorRevision: "4.0.0-editorial",
+      generatorRevision: "5.0.0-editorial",
       fingerprint,
       lifecycle: "REVIEW_ONLY",
     },
@@ -149,6 +149,13 @@ function spellingNote(t: ActiveSpellingAuthority, wrong = t.incorrect[0]!): stri
 }
 
 function guide(t: ActiveSpellingAuthority): string {
+  if (t.correct==="ਸ਼ੁੱਕਰਵਾਰ") return "‘ਸ਼ੁੱਕਰਵਾਰ’ ਵਿੱਚ ‘ਸ਼’ ਨਾਲ ਔਂਕੜ ਲੱਗਦਾ ਹੈ ਅਤੇ ‘ਕ’ ਤੋਂ ਪਹਿਲਾਂ ਅੱਧਕ ਲੱਗਦਾ ਹੈ। ਅੰਤ ਵਿੱਚ ‘ਵਾਰ’ ਲਿਖਦੇ ਹਾਂ।";
+  if (t.correct==="ਜਨਵਰੀ") return "‘ਜਨਵਰੀ’ ਵਿੱਚ ‘ਨ’ ਤੋਂ ਬਾਅਦ ‘ਵ’ ਆਉਂਦਾ ਹੈ। ਅਖ਼ੀਰ ਵਿੱਚ ‘ਰ’ ਨਾਲ ਬਿਹਾਰੀ ਲੱਗਦੀ ਹੈ।";
+  if (t.correct==="ਸਤੰਬਰ") return "‘ਸਤੰਬਰ’ ਵਿੱਚ ‘ਤ’ ਉੱਤੇ ਟਿੱਪੀ ਲੱਗਦੀ ਹੈ। ਇਸ ਤੋਂ ਬਾਅਦ ‘ਬਰ’ ਲਿਖਦੇ ਹਾਂ।";
+  if (t.correct==="ਮਾਲਕ") return "‘ਮਾਲਕ’ ਵਿੱਚ ‘ਮ’ ਨਾਲ ਕੰਨਾ ਲੱਗਦਾ ਹੈ। ਇਸ ਤੋਂ ਬਾਅਦ ‘ਲ’ ਤੇ ‘ਕ’ ਬਿਨਾਂ ਕਿਸੇ ਲਗ ਦੇ ਲਿਖਦੇ ਹਾਂ।";
+  if (t.correct==="ਚਾਲੂ") return "‘ਚਾਲੂ’ ਵਿੱਚ ‘ਚ’ ਨਾਲ ਕੰਨਾ ਅਤੇ ‘ਲ’ ਨਾਲ ਦੁਲੈਂਕੜ ਲੱਗਦਾ ਹੈ।";
+  if (t.correct==="ਅਧਿਕਾਰ") return "‘ਅਧਿਕਾਰ’ ਵਿੱਚ ‘ਧ’ ਨਾਲ ਸਿਹਾਰੀ ਲੱਗਦੀ ਹੈ। ਅੰਤ ਵਿੱਚ ‘ਕਾਰ’ ਲਿਖਦੇ ਹਾਂ।";
+  if (t.correct==="ਫੁੱਲ") return "‘ਫੁੱਲ’ ਵਿੱਚ ‘ਫ’ ਨਾਲ ਔਂਕੜ ਅਤੇ ‘ਲ’ ਤੋਂ ਪਹਿਲਾਂ ਅੱਧਕ ਲੱਗਦਾ ਹੈ।";
   if (t.correct==="ਬਾਣੀ") return "‘ਬਾਣੀ’ ਵਿੱਚ ‘ਣ’ ਨਾਲ ਬਿਹਾਰੀ ਲੱਗਦੀ ਹੈ। ‘ਬਾਨੀ’ ਦਾ ਅਰਥ ਹੈ ਕਿਸੇ ਸੰਸਥਾ ਜਾਂ ਲਹਿਰ ਦੀ ਨੀਂਹ ਰੱਖਣ ਵਾਲਾ।";
   if (t.correct==="ਕਵੀ") return "‘ਕਵੀ’ ਵਿੱਚ ‘ਵ’ ਨਾਲ ਬਿਹਾਰੀ ਲੱਗਦੀ ਹੈ। ਇੱਥੇ ਅੱਧਕ ਜਾਂ ਬਿੰਦੀ ਨਹੀਂ ਲੱਗਦੀ।";
   if (t.correct==="ਗਾਂ") return "‘ਗਾਂ’ ਵਿੱਚ ‘ਗ’ ਨਾਲ ਕੰਨਾ ਲੱਗਦਾ ਹੈ ਤੇ ਕੰਨੇ ਉੱਤੇ ਬਿੰਦੀ ਲੱਗਦੀ ਹੈ।";

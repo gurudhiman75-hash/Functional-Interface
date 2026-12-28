@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import test from "node:test";
 import { CP002_ACTIVE_AUTHORITIES as words } from "./CP002-authority-pool";
@@ -20,11 +21,14 @@ const key=(q:Record<string,unknown>)=>punKey(q.stem,q.options,q.questionId,q.cor
 const numbers=["ਪਹਿਲਾ","ਦੂਜਾ","ਤੀਜਾ","ਚੌਥਾ"];
 test("every target has a unique sentence and three exclusive distractors",()=>{
   assert.equal(all.length,20);
+  assert(!byId.has("CP002-P8-7"));
+  assert.equal(byId.get("CP002-R-001")?.correct,"ਪ੍ਰਮਾਣਿਕਤਾ");
+  for(const line of lines) assert(!/ ਨੇ .* (ਜਾਣਦੇ ਹਾਂ|ਮਿਲੇ|ਗਏ)।$/u.test(line),line);
   assert.equal(clean.size,words.length);
   assert.equal(wrongs.size,words.length*3);
   const protectedForms=new Set([...forms,...practiceWords.map(x=>x.word),...CP001_WORD_AUTHORITIES.map(x=>x.word),
     ...lines.flatMap(s=>s.match(/[\u0a00-\u0a7f]+/gu)??[]),
-    ..."ਬਾਨੀ ਲੰਗੜ ਗੁਰੁ ਭੋਜਣ ਪੱਤ੍ਰ ਗ੍ਰਿਹ ਮਹਾਤਮ ਸੁਰਤ ਗੰਧ ਕਾਗਜ਼ ਉਤਰ ਮਾਨ ਘਟਣਾ ਰਚਣਾ ਖ਼ਤ".split(" ")]);
+    ..."ਬਾਨੀ ਲੰਗੜ ਗੁਰੁ ਭੋਜਣ ਪੱਤ੍ਰ ਗ੍ਰਿਹ ਮਹਾਤਮ ਸੁਰਤ ਗੰਧ ਕਾਗਜ਼ ਉਤਰ ਮਾਨ ਘਟਣਾ ਰਚਣਾ ਖ਼ਤ ਮਿਟੀ ਗੰਨਾਂ ਪੰਨਾਂ ਝੂਲਾਂ ਪੂਜਾਂ ਸਖੀ ਵਧੂ ਨੀਯਤ ਆਯਤ ਅਜਬ ਦਲੇਲ ਗੋਲਾਂ ਅਟਲ".split(" ")]);
   for(const w of wrongs.keys()){
     assert(!protectedForms.has(w),w);
     assert(!/[^\u0a00-\u0a7f]|[ਾਿੀੁੂੇੈੋੌ]{2}|਼਼|ੱ$/u.test(w),w);
@@ -105,4 +109,41 @@ test("mixed CP002 draws reach every family before repeating",async()=>{
    runtimeMode:"review-only",difficulty:"Mixed",count:40,seed:"mix",punExcludedKeys:[]});
  assert.equal(new Set(batch.questions.slice(0,20).map(q=>q.familyId)).size,20);
  assert.equal(new Set(batch.questions.map(key)).size,40);
+});
+
+test("CP002 cloze prompts remain distinct across F03 and F08",()=>{
+  const blanks = lines.map((s,i)=>s.replace(words[i]!.correct,"____"));
+  assert.equal(new Set(blanks).size,2000);
+  assert.equal(wrongs.size,6000);
+  for(const valid of ["ਪੁੱਲ","ਸਿਖਿਆ","ਸਹਯੋਗ","ਚੂਰੀ","ਕਿਰਿਆ","ਬਾਨੀ","ਮਲਿਕ","ਮਾਲਿਕ","ਸ਼ੁਕਰਵਾਰ","ਸਿਤੰਬਰ"])
+    assert(!wrongs.has(valid.normalize("NFC")),valid);
+});
+
+test("review inventory links every new target to a lexical source",()=>{
+  const inventory=readFileSync(new URL("./CP002-evidence.tsv",import.meta.url),"utf8")
+    .trimEnd().split("\n").slice(1).map(line=>line.split("\t"));
+  const seen = new Set<string>();
+  const bands = new Map<string,number>();
+  const newWords=new Set(words.filter(t=>t.id.startsWith("CP002-X-")).map(t=>t.correct));
+  assert.equal(newWords.size,1545);
+  for(const [word,band,refs,papers] of inventory){
+    assert(word && band && !seen.has(word) && forms.has(word));
+    seen.add(word);
+    bands.set(band,(bands.get(band)??0)+1);
+    assert(refs,word);
+    assert(!refs.includes("usage"),word);
+    for(const code of refs?.split(",").filter(Boolean)??[])
+      assert(/^(du|de|g[0235]|weekday|year|right|pp|pc|sk)$/.test(code),word);
+    for(const code of papers?.split(",").filter(Boolean)??[]) assert(/^p[1-6]$/.test(code),word);
+  }
+  assert.equal(seen.size,2000);
+  assert.deepEqual(Object.fromEntries(bands),{Easy:500,Medium:900,Hard:600});
+});
+
+test("CP002 ranks retain precision beyond 32-bit seeds",()=>{
+  const f=all.find(f=>f.familyId==="F06")!;
+  const size=CP002_LIMITS.F06!;
+  assert.equal(size,7_976_021_994_000);
+  const tail = new Set(Array.from({length:100},(_,i)=>f.generate(size-i,"Medium").id));
+  assert.equal(tail.size,100);
 });
