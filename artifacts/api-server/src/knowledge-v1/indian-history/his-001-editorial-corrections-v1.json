@@ -24,6 +24,38 @@
    "explanation": "ਲੰਘਨਾਜ ਗੁਜਰਾਤ ਦਾ ਇੱਕ ਮਹੱਤਵਪੂਰਨ ਮੱਧਪਾਸ਼ਾਣ ਸਥਾਨ ਹੈ।"
   }
  },
+ "HIS-CP001-V1-010": {
+  "en": {
+   "stem": "Which metal was the first to be used by people in India?",
+   "options": [
+    "Iron",
+    "Silver",
+    "Tin",
+    "Copper"
+   ],
+   "explanation": "It gave its name to the Chalcolithic (copper-stone) age."
+  },
+  "hi": {
+   "stem": "भारत में मनुष्य ने सबसे पहले किस धातु का उपयोग किया?",
+   "options": [
+    "लोहा",
+    "चाँदी",
+    "टिन",
+    "ताँबा"
+   ],
+   "explanation": "इसी से ताम्रपाषाण युग का नाम पड़ा।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਮਨੁੱਖ ਨੇ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੀ ਧਾਤ ਵਰਤੀ?",
+   "options": [
+    "ਲੋਹਾ",
+    "ਚਾਂਦੀ",
+    "ਟੀਨ",
+    "ਤਾਂਬਾ"
+   ],
+   "explanation": "ਇਸੇ ਤੋਂ ਤਾਂਬਾ-ਪੱਥਰ ਯੁੱਗ ਦਾ ਨਾਮ ਪਿਆ।"
+  }
+ },
  "HIS-CP001-V1-012": {
   "en": {
    "stem": "Which site in Balochistan gives some of the earliest evidence of farming in the Indian subcontinent?",
@@ -196,6 +228,134 @@
     "ਰੋਪੜ"
    ],
    "explanation": "ਮੋਹਰ ਉੱਤੇ ਹਾਥੀ, ਬਾਘ, ਗੈਂਡੇ ਅਤੇ ਮੱਝ ਵਰਗੇ ਪਸ਼ੂਆਂ ਨਾਲ ਘਿਰੀ ਬੈਠੀ ਹੋਈ ਮੂਰਤ ਹੈ।"
+  }
+ },
+ "HIS-CP001-V1-038": {
+  "en": {
+   "stem": "Which of these animals is NOT shown on Harappan seals?",
+   "options": [
+    "Elephant",
+    "Rhinoceros",
+    "Tiger",
+    "Cow"
+   ],
+   "explanation": "The humped bull and the one-horned 'unicorn' are common on the seals."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सा पशु हड़प्पा की मुहरों पर नहीं मिलता?",
+   "options": [
+    "हाथी",
+    "गैंडा",
+    "बाघ",
+    "गाय"
+   ],
+   "explanation": "मुहरों पर कूबड़ वाला बैल और एक सींग वाला पशु अधिक मिलते हैं।"
+  },
+  "pa": {
+   "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਪਸ਼ੂ ਹੜੱਪਾ ਦੀਆਂ ਮੋਹਰਾਂ ਉੱਤੇ ਨਹੀਂ ਮਿਲਦਾ?",
+   "options": [
+    "ਹਾਥੀ",
+    "ਗੈਂਡਾ",
+    "ਬਾਘ",
+    "ਗਾਂ"
+   ],
+   "explanation": "ਮੋਹਰਾਂ ਉੱਤੇ ਬੰਨ੍ਹ ਵਾਲਾ ਬਲਦ ਅਤੇ ਇੱਕ ਸਿੰਗ ਵਾਲਾ ਪਸ਼ੂ ਵੱਧ ਮਿਲਦੇ ਹਨ।"
+  }
+ },
+ "HIS-CP001-V1-039": {
+  "en": {
+   "stem": "How were the streets of Harappan cities laid out?",
+   "options": [
+    "In circles around a temple",
+    "Along one winding road",
+    "In a grid, crossing at right angles",
+    "In a star shape around a fort"
+   ],
+   "explanation": "Covered brick drains ran beside many streets."
+  },
+  "hi": {
+   "stem": "हड़प्पा के नगरों की सड़कें कैसी बनी थीं?",
+   "options": [
+    "मंदिर के चारों ओर गोलाई में",
+    "एक घुमावदार सड़क के साथ",
+    "जाल की तरह, समकोण पर काटती हुई",
+    "किले के चारों ओर तारे के आकार में"
+   ],
+   "explanation": "कई सड़कों के साथ ईंटों की ढकी नालियाँ थीं।"
+  },
+  "pa": {
+   "stem": "ਹੜੱਪਾ ਦੇ ਸ਼ਹਿਰਾਂ ਦੀਆਂ ਗਲੀਆਂ ਕਿਵੇਂ ਬਣੀਆਂ ਸਨ?",
+   "options": [
+    "ਮੰਦਰ ਦੁਆਲੇ ਗੋਲਾਈ ਵਿੱਚ",
+    "ਇੱਕ ਵਲ ਖਾਂਦੀ ਸੜਕ ਦੇ ਨਾਲ",
+    "ਜਾਲ ਵਾਂਗ, ਸਮਕੋਣ ਉੱਤੇ ਕੱਟਦੀਆਂ",
+    "ਕਿਲ੍ਹੇ ਦੁਆਲੇ ਤਾਰੇ ਦੇ ਆਕਾਰ ਵਿੱਚ"
+   ],
+   "explanation": "ਕਈ ਗਲੀਆਂ ਦੇ ਨਾਲ ਇੱਟਾਂ ਦੀਆਂ ਢੱਕੀਆਂ ਨਾਲੀਆਂ ਸਨ।"
+  }
+ },
+ "HIS-CP001-V1-041": {
+  "en": {
+   "stem": "'Meluhha', a name believed to mean the Harappan region, appears in the records of which civilisation?",
+   "options": [
+    "Mesopotamian",
+    "Egyptian",
+    "Chinese",
+    "Roman"
+   ],
+   "explanation": "Harappan seals have been found in Mesopotamian cities."
+  },
+  "hi": {
+   "stem": "'मेलुहा', जिसे हड़प्पा क्षेत्र का नाम माना जाता है, किस सभ्यता के लेखों में मिलता है?",
+   "options": [
+    "मेसोपोटामिया",
+    "मिस्र",
+    "चीन",
+    "रोम"
+   ],
+   "explanation": "मेसोपोटामिया के नगरों में हड़प्पा की मुहरें मिली हैं।"
+  },
+  "pa": {
+   "stem": "'ਮੇਲੂਹਾ', ਜਿਸ ਨੂੰ ਹੜੱਪਾ ਖੇਤਰ ਦਾ ਨਾਮ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ, ਕਿਹੜੀ ਸੱਭਿਅਤਾ ਦੀਆਂ ਲਿਖਤਾਂ ਵਿੱਚ ਮਿਲਦਾ ਹੈ?",
+   "options": [
+    "ਮੈਸੋਪੋਟਾਮੀਆ",
+    "ਮਿਸਰ",
+    "ਚੀਨ",
+    "ਰੋਮ"
+   ],
+   "explanation": "ਮੈਸੋਪੋਟਾਮੀਆ ਦੇ ਸ਼ਹਿਰਾਂ ਵਿੱਚੋਂ ਹੜੱਪਾ ਦੀਆਂ ਮੋਹਰਾਂ ਮਿਲੀਆਂ ਹਨ।"
+  }
+ },
+ "HIS-CP001-V1-042": {
+  "en": {
+   "stem": "Who led the excavation of Lothal in the 1950s?",
+   "options": [
+    "R. D. Banerji",
+    "D. R. Sahni",
+    "B. B. Lal",
+    "S. R. Rao"
+   ],
+   "explanation": "Lothal was an important Harappan port town in Gujarat."
+  },
+  "hi": {
+   "stem": "1950 के दशक में लोथल की खुदाई किसने कराई?",
+   "options": [
+    "आर. डी. बनर्जी",
+    "डी. आर. साहनी",
+    "बी. बी. लाल",
+    "एस. आर. राव"
+   ],
+   "explanation": "लोथल गुजरात का एक प्रमुख हड़प्पाकालीन बंदरगाह नगर था।"
+  },
+  "pa": {
+   "stem": "1950 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਲੋਥਲ ਦੀ ਖੁਦਾਈ ਕਿਸ ਨੇ ਕਰਵਾਈ?",
+   "options": [
+    "ਆਰ. ਡੀ. ਬੈਨਰਜੀ",
+    "ਡੀ. ਆਰ. ਸਾਹਨੀ",
+    "ਬੀ. ਬੀ. ਲਾਲ",
+    "ਐਸ. ਆਰ. ਰਾਓ"
+   ],
+   "explanation": "ਲੋਥਲ ਗੁਜਰਾਤ ਦਾ ਇੱਕ ਪ੍ਰਮੁੱਖ ਹੜੱਪਾਕਾਲੀ ਬੰਦਰਗਾਹ ਸ਼ਹਿਰ ਸੀ।"
   }
  },
  "HIS-CP001-V1-043": {
@@ -390,6 +550,102 @@
    "explanation": "ਕੱਛ ਦੇ ਸੁਰਕੋਟਦਾ ਤੋਂ ਘੋੜੇ ਦੀਆਂ ਹੱਡੀਆਂ ਮਿਲਣ ਦੀ ਜਾਣਕਾਰੀ ਹੈ, ਪਰ ਵਿਦਵਾਨ ਇਸ ਬਾਰੇ ਇੱਕਮਤ ਨਹੀਂ ਹਨ।"
   }
  },
+ "HIS-CP001-V1-050": {
+  "en": {
+   "stem": "Which Harappan town had no citadel?",
+   "options": [
+    "Harappa",
+    "Kalibangan",
+    "Dholavira",
+    "Chanhudaro"
+   ],
+   "explanation": "It was a craft centre known for making beads."
+  },
+  "hi": {
+   "stem": "किस हड़प्पाकालीन नगर में दुर्ग (गढ़ी) नहीं था?",
+   "options": [
+    "हड़प्पा",
+    "कालीबंगा",
+    "धोलावीरा",
+    "चन्हुदड़ो"
+   ],
+   "explanation": "यह मनके बनाने का शिल्प केंद्र था।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਹੜੱਪਾਕਾਲੀ ਸ਼ਹਿਰ ਵਿੱਚ ਗੜ੍ਹੀ (ਕਿਲ੍ਹਾ) ਨਹੀਂ ਸੀ?",
+   "options": [
+    "ਹੜੱਪਾ",
+    "ਕਾਲੀਬੰਗਾ",
+    "ਧੋਲਾਵੀਰਾ",
+    "ਚਨ੍ਹੂਦੜੋ"
+   ],
+   "explanation": "ਇਹ ਮਣਕੇ ਬਣਾਉਣ ਦਾ ਦਸਤਕਾਰੀ ਕੇਂਦਰ ਸੀ।"
+  }
+ },
+ "HIS-CP001-V1-053": {
+  "en": {
+   "stem": "At which Harappan site was a large 'signboard' with ten letters found?",
+   "options": [
+    "Dholavira",
+    "Lothal",
+    "Kalibangan",
+    "Banawali"
+   ],
+   "explanation": "The letters were made of white gypsum pieces."
+  },
+  "hi": {
+   "stem": "किस हड़प्पाकालीन स्थल पर दस अक्षरों वाला बड़ा 'सूचना पट्ट' मिला?",
+   "options": [
+    "धोलावीरा",
+    "लोथल",
+    "कालीबंगा",
+    "बनावली"
+   ],
+   "explanation": "ये अक्षर सफेद जिप्सम के टुकड़ों से बने थे।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਹੜੱਪਾਕਾਲੀ ਸਥਾਨ ਤੋਂ ਦਸ ਅੱਖਰਾਂ ਵਾਲਾ ਵੱਡਾ 'ਸਾਈਨ ਬੋਰਡ' ਮਿਲਿਆ?",
+   "options": [
+    "ਧੋਲਾਵੀਰਾ",
+    "ਲੋਥਲ",
+    "ਕਾਲੀਬੰਗਾ",
+    "ਬਣਾਵਲੀ"
+   ],
+   "explanation": "ਇਹ ਅੱਖਰ ਚਿੱਟੇ ਜਿਪਸਮ ਦੇ ਟੁਕੜਿਆਂ ਨਾਲ ਬਣੇ ਸਨ।"
+  }
+ },
+ "HIS-CP001-V1-054": {
+  "en": {
+   "stem": "Lothal stood near which river?",
+   "options": [
+    "Ghaggar",
+    "Ravi",
+    "Luni",
+    "Bhogavo"
+   ],
+   "explanation": "This small river of Gujarat joins the Sabarmati."
+  },
+  "hi": {
+   "stem": "लोथल किस नदी के पास बसा था?",
+   "options": [
+    "घग्गर",
+    "रावी",
+    "लूनी",
+    "भोगवा"
+   ],
+   "explanation": "गुजरात की यह छोटी नदी साबरमती में मिलती है।"
+  },
+  "pa": {
+   "stem": "ਲੋਥਲ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੋਲ ਵਸਿਆ ਸੀ?",
+   "options": [
+    "ਘੱਗਰ",
+    "ਰਾਵੀ",
+    "ਲੂਣੀ",
+    "ਭੋਗਾਵੋ"
+   ],
+   "explanation": "ਗੁਜਰਾਤ ਦੀ ਇਹ ਛੋਟੀ ਨਦੀ ਸਾਬਰਮਤੀ ਵਿੱਚ ਮਿਲਦੀ ਹੈ।"
+  }
+ },
  "HIS-CP002-V1-003": {
   "en": {
    "options": [
@@ -423,6 +679,38 @@
   },
   "pa": {
    "explanation": "ਰਿਗਵੇਦ ਵਿੱਚ ਕੁੱਲ 1,028 ਸੂਕਤ ਹਨ। ਇਹ ਦਸ ਮੰਡਲਾਂ ਵਿੱਚ ਵਿਵਸਥਿਤ ਹਨ।"
+  }
+ },
+ "HIS-CP002-V1-016": {
+  "en": {
+   "stem": "Into which area did the people of the Later Vedic age spread?",
+   "options": [
+    "Kaveri delta",
+    "Upper Ganga valley",
+    "Assam valley",
+    "Coast of Sindh"
+   ],
+   "explanation": "Kuru and Panchala became important here."
+  },
+  "hi": {
+   "stem": "उत्तर वैदिक काल के लोग किस क्षेत्र में फैले?",
+   "options": [
+    "कावेरी डेल्टा",
+    "ऊपरी गंगा घाटी",
+    "असम घाटी",
+    "सिंध का तट"
+   ],
+   "explanation": "कुरु और पंचाल यहाँ के प्रमुख जन बने।"
+  },
+  "pa": {
+   "stem": "ਉੱਤਰ ਵੈਦਿਕ ਕਾਲ ਦੇ ਲੋਕ ਕਿਹੜੇ ਖੇਤਰ ਵਿੱਚ ਫੈਲੇ?",
+   "options": [
+    "ਕਾਵੇਰੀ ਡੈਲਟਾ",
+    "ਉੱਪਰਲੀ ਗੰਗਾ ਘਾਟੀ",
+    "ਅਸਾਮ ਘਾਟੀ",
+    "ਸਿੰਧ ਦਾ ਤੱਟ"
+   ],
+   "explanation": "ਕੁਰੂ ਅਤੇ ਪਾਂਚਾਲ ਇੱਥੋਂ ਦੇ ਮੁੱਖ ਜਨ ਬਣੇ।"
   }
  },
  "HIS-CP002-V1-017": {
@@ -471,6 +759,70 @@
   },
   "pa": {
    "explanation": "ਪਰੁਸ਼ਨੀ ਦਾ ਆਧੁਨਿਕ ਸਮਕੱਖ ਰਾਵੀ ਦਰਿਆ ਹੈ।"
+  }
+ },
+ "HIS-CP002-V1-030": {
+  "en": {
+   "stem": "Which of these women is credited with hymns in the Rigveda?",
+   "options": [
+    "Amrapali",
+    "Kumaradevi",
+    "Rajyashri",
+    "Lopamudra"
+   ],
+   "explanation": "Ghosha and Apala are other women seers of the Rigveda."
+  },
+  "hi": {
+   "stem": "इनमें से किस महिला को ऋग्वेद के सूक्तों की रचना का श्रेय है?",
+   "options": [
+    "आम्रपाली",
+    "कुमारदेवी",
+    "राज्यश्री",
+    "लोपामुद्रा"
+   ],
+   "explanation": "घोषा और अपाला ऋग्वेद की अन्य महिला ऋषि हैं।"
+  },
+  "pa": {
+   "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਔਰਤ ਨੂੰ ਰਿਗਵੇਦ ਦੇ ਸੂਕਤਾਂ ਦੀ ਰਚਨਾ ਦਾ ਸਿਹਰਾ ਹੈ?",
+   "options": [
+    "ਆਮਰਪਾਲੀ",
+    "ਕੁਮਾਰਦੇਵੀ",
+    "ਰਾਜਸ਼੍ਰੀ",
+    "ਲੋਪਾਮੁਦਰਾ"
+   ],
+   "explanation": "ਘੋਸ਼ਾ ਅਤੇ ਅਪਾਲਾ ਰਿਗਵੇਦ ਦੀਆਂ ਹੋਰ ਔਰਤ ਰਿਸ਼ੀ ਹਨ।"
+  }
+ },
+ "HIS-CP002-V1-031": {
+  "en": {
+   "stem": "What was rice called in Later Vedic texts?",
+   "options": [
+    "Yava",
+    "Godhuma",
+    "Vrihi",
+    "Tila"
+   ],
+   "explanation": "Yava was barley and godhuma was wheat."
+  },
+  "hi": {
+   "stem": "उत्तर वैदिक ग्रंथों में चावल को क्या कहा गया है?",
+   "options": [
+    "यव",
+    "गोधूम",
+    "व्रीहि",
+    "तिल"
+   ],
+   "explanation": "यव जौ को और गोधूम गेहूँ को कहते थे।"
+  },
+  "pa": {
+   "stem": "ਉੱਤਰ ਵੈਦਿਕ ਗ੍ਰੰਥਾਂ ਵਿੱਚ ਚੌਲਾਂ ਨੂੰ ਕੀ ਕਿਹਾ ਗਿਆ ਹੈ?",
+   "options": [
+    "ਯਵ",
+    "ਗੋਧੂਮ",
+    "ਵ੍ਰੀਹੀ",
+    "ਤਿਲ"
+   ],
+   "explanation": "ਯਵ ਜੌਂ ਨੂੰ ਅਤੇ ਗੋਧੂਮ ਕਣਕ ਨੂੰ ਕਹਿੰਦੇ ਸਨ।"
   }
  },
  "HIS-CP002-V1-037": {
@@ -563,6 +915,38 @@
    "explanation": "ਇਸਦਾ ਅਰਥ ਹੈ 'ਸੱਚ ਦੀ ਹੀ ਜਿੱਤ ਹੁੰਦੀ ਹੈ'। ਇਹ ਭਾਰਤ ਦੇ ਰਾਜ ਚਿੰਨ੍ਹ ਦੇ ਹੇਠਾਂ ਲਿਖਿਆ ਹੈ।"
   }
  },
+ "HIS-CP002-V1-040": {
+  "en": {
+   "stem": "What did the word 'gotra' first mean?",
+   "options": [
+    "Royal court",
+    "Cow pen",
+    "War chariot",
+    "River bank"
+   ],
+   "explanation": "Later it came to mean descent from a common ancestor."
+  },
+  "hi": {
+   "stem": "'गोत्र' शब्द का पहला अर्थ क्या था?",
+   "options": [
+    "राजदरबार",
+    "गायों का बाड़ा",
+    "युद्ध का रथ",
+    "नदी का किनारा"
+   ],
+   "explanation": "बाद में इसका अर्थ एक ही पूर्वज के वंशज हो गया।"
+  },
+  "pa": {
+   "stem": "'ਗੋਤ੍ਰ' ਸ਼ਬਦ ਦਾ ਪਹਿਲਾ ਅਰਥ ਕੀ ਸੀ?",
+   "options": [
+    "ਰਾਜ ਦਰਬਾਰ",
+    "ਗਾਵਾਂ ਦਾ ਵਾੜਾ",
+    "ਜੰਗੀ ਰੱਥ",
+    "ਦਰਿਆ ਦਾ ਕੰਢਾ"
+   ],
+   "explanation": "ਬਾਅਦ ਵਿੱਚ ਇਸ ਦਾ ਅਰਥ ਇੱਕੋ ਵਡੇਰੇ ਦੀ ਸੰਤਾਨ ਹੋ ਗਿਆ।"
+  }
+ },
  "HIS-CP002-V1-041": {
   "en": {
    "stem": "On the bank of which river was the Battle of Ten Kings (Dasharajna) fought?",
@@ -630,27 +1014,97 @@
  "HIS-CP002-V1-047": {
   "en": {
    "options": [
-    "Indra and Varuna became more important in the later phase",
-    "Image worship was common in the earliest phase",
-    "Vishnu and Rudra became more important in the later phase",
-    "Temples were built for Agni in the earliest phase"
-   ]
+    "Maitreyi",
+    "Ghosha",
+    "Gargi",
+    "Lopamudra"
+   ],
+   "stem": "Which woman scholar debated with Yajnavalkya at the court of King Janaka?",
+   "explanation": "The debate is told in the Brihadaranyaka Upanishad."
   },
   "hi": {
    "options": [
-    "बाद के चरण में इंद्र और वरुण का महत्व बढ़ा",
-    "आरंभिक चरण में मूर्ति-पूजा आम थी",
-    "बाद के चरण में विष्णु और रुद्र का महत्व बढ़ा",
-    "आरंभिक चरण में अग्नि के मंदिर बनाए गए"
-   ]
+    "मैत्रेयी",
+    "घोषा",
+    "गार्गी",
+    "लोपामुद्रा"
+   ],
+   "stem": "राजा जनक की सभा में याज्ञवल्क्य से शास्त्रार्थ किस विदुषी ने किया?",
+   "explanation": "इसका वर्णन बृहदारण्यक उपनिषद में है।"
   },
   "pa": {
    "options": [
-    "ਬਾਅਦ ਦੇ ਪੜਾਅ ਵਿੱਚ ਇੰਦਰ ਅਤੇ ਵਰੁਣ ਦਾ ਮਹੱਤਵ ਵਧਿਆ",
-    "ਮੁੱਢਲੇ ਪੜਾਅ ਵਿੱਚ ਮੂਰਤੀ-ਪੂਜਾ ਆਮ ਸੀ",
-    "ਬਾਅਦ ਦੇ ਪੜਾਅ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਅਤੇ ਰੁਦਰ ਦਾ ਮਹੱਤਵ ਵਧਿਆ",
-    "ਮੁੱਢਲੇ ਪੜਾਅ ਵਿੱਚ ਅਗਨੀ ਦੇ ਮੰਦਰ ਬਣਾਏ ਗਏ"
-   ]
+    "ਮਤਰੇਈ",
+    "ਘੋਸ਼ਾ",
+    "ਗਾਰਗੀ",
+    "ਲੋਪਾਮੁਦਰਾ"
+   ],
+   "stem": "ਰਾਜਾ ਜਨਕ ਦੀ ਸਭਾ ਵਿੱਚ ਯਾਗਵਲਕ ਨਾਲ ਬਹਿਸ ਕਿਹੜੀ ਵਿਦਵਾਨ ਔਰਤ ਨੇ ਕੀਤੀ?",
+   "explanation": "ਇਸ ਦਾ ਵਰਣਨ ਬ੍ਰਿਹਦਾਰਣਯਕ ਉਪਨਿਸ਼ਦ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "HIS-CP002-V1-048": {
+  "en": {
+   "stem": "In which royal sacrifice was a horse let loose to roam freely?",
+   "options": [
+    "Rajasuya",
+    "Ashvamedha",
+    "Vajapeya",
+    "Agnihotra"
+   ],
+   "explanation": "The king claimed all the land over which the horse passed unchecked."
+  },
+  "hi": {
+   "stem": "किस राजकीय यज्ञ में घोड़े को खुला घूमने के लिए छोड़ा जाता था?",
+   "options": [
+    "राजसूय",
+    "अश्वमेध",
+    "वाजपेय",
+    "अग्निहोत्र"
+   ],
+   "explanation": "घोड़ा जिस भूमि से बिना रोके गुजरता, राजा उसे अपना मानता था।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਸ਼ਾਹੀ ਯੱਗ ਵਿੱਚ ਘੋੜੇ ਨੂੰ ਖੁੱਲ੍ਹਾ ਘੁੰਮਣ ਲਈ ਛੱਡਿਆ ਜਾਂਦਾ ਸੀ?",
+   "options": [
+    "ਰਾਜਸੂਯ",
+    "ਅਸ਼ਵਮੇਧ",
+    "ਵਾਜਪੇਯ",
+    "ਅਗਨੀਹੋਤਰ"
+   ],
+   "explanation": "ਘੋੜਾ ਜਿਸ ਜ਼ਮੀਨ ਤੋਂ ਬਿਨਾਂ ਰੋਕ ਲੰਘਦਾ, ਰਾਜਾ ਉਸ ਨੂੰ ਆਪਣੀ ਮੰਨਦਾ ਸੀ।"
+  }
+ },
+ "HIS-CP002-V1-049": {
+  "en": {
+   "stem": "Which two assemblies limited the power of the chief in the Rigvedic age?",
+   "options": [
+    "Sabha and Samiti",
+    "Ur and Nadu",
+    "Taraf and Suba",
+    "Mantriparishad and Nagara"
+   ],
+   "explanation": "The Atharvaveda calls them the two daughters of Prajapati."
+  },
+  "hi": {
+   "stem": "ऋग्वैदिक काल में कौन-सी दो सभाएँ मुखिया की शक्ति सीमित करती थीं?",
+   "options": [
+    "सभा और समिति",
+    "उर और नाडु",
+    "तरफ और सूबा",
+    "मंत्रिपरिषद और नगर"
+   ],
+   "explanation": "अथर्ववेद इन्हें प्रजापति की दो पुत्रियाँ कहता है।"
+  },
+  "pa": {
+   "stem": "ਰਿਗਵੈਦਿਕ ਕਾਲ ਵਿੱਚ ਕਿਹੜੀਆਂ ਦੋ ਸਭਾਵਾਂ ਮੁਖੀ ਦੀ ਸ਼ਕਤੀ ਸੀਮਤ ਕਰਦੀਆਂ ਸਨ?",
+   "options": [
+    "ਸਭਾ ਅਤੇ ਸਮਿਤੀ",
+    "ਉਰ ਅਤੇ ਨਾਡੁ",
+    "ਤਰਫ਼ ਅਤੇ ਸੂਬਾ",
+    "ਮੰਤਰੀ ਪਰਿਸ਼ਦ ਅਤੇ ਨਗਰ"
+   ],
+   "explanation": "ਅਥਰਵਵੇਦ ਇਹਨਾਂ ਨੂੰ ਪ੍ਰਜਾਪਤੀ ਦੀਆਂ ਦੋ ਧੀਆਂ ਕਹਿੰਦਾ ਹੈ।"
   }
  },
  "HIS-CP002-V1-050": {
@@ -685,6 +1139,102 @@
    "explanation": "ਇਸ ਵਿੱਚ ਮਿੱਤਰ ਅਤੇ ਨਾਸਤਿਆ ਦੇ ਨਾਮ ਵੀ ਹਨ। ਇਹ ਹਿੱਤੀ ਅਤੇ ਮਿਤਾਨੀ ਵਿਚਕਾਰ ਸੰਧੀ ਦਾ ਲੇਖ ਹੈ।"
   }
  },
+ "HIS-CP002-V1-051": {
+  "en": {
+   "stem": "Who was the 'gramani' in the Vedic age?",
+   "options": [
+    "Chief priest",
+    "Tax collector",
+    "Village headman",
+    "Royal charioteer"
+   ],
+   "explanation": "'Grama' meant a village or a group of families."
+  },
+  "hi": {
+   "stem": "वैदिक काल में 'ग्रामणी' कौन था?",
+   "options": [
+    "मुख्य पुरोहित",
+    "कर वसूलने वाला",
+    "गाँव का मुखिया",
+    "राजा का सारथी"
+   ],
+   "explanation": "'ग्राम' का अर्थ गाँव या परिवारों का समूह था।"
+  },
+  "pa": {
+   "stem": "ਵੈਦਿਕ ਕਾਲ ਵਿੱਚ 'ਗ੍ਰਾਮਣੀ' ਕੌਣ ਸੀ?",
+   "options": [
+    "ਮੁੱਖ ਪੁਰੋਹਿਤ",
+    "ਕਰ ਉਗਰਾਹੁਣ ਵਾਲਾ",
+    "ਪਿੰਡ ਦਾ ਮੁਖੀ",
+    "ਰਾਜੇ ਦਾ ਰਥਵਾਨ"
+   ],
+   "explanation": "'ਗ੍ਰਾਮ' ਦਾ ਅਰਥ ਪਿੰਡ ਜਾਂ ਪਰਿਵਾਰਾਂ ਦਾ ਸਮੂਹ ਸੀ।"
+  }
+ },
+ "HIS-CP002-V1-052": {
+  "en": {
+   "stem": "The talk between Nachiketa and Yama, the god of death, is found in which Upanishad?",
+   "options": [
+    "Mundaka",
+    "Katha",
+    "Isha",
+    "Chandogya"
+   ],
+   "explanation": "Nachiketa asks Yama what happens after death."
+  },
+  "hi": {
+   "stem": "नचिकेता और मृत्यु के देवता यम का संवाद किस उपनिषद में है?",
+   "options": [
+    "मुंडक",
+    "कठ",
+    "ईश",
+    "छांदोग्य"
+   ],
+   "explanation": "नचिकेता यम से पूछता है कि मृत्यु के बाद क्या होता है।"
+  },
+  "pa": {
+   "stem": "ਨਚਿਕੇਤਾ ਅਤੇ ਮੌਤ ਦੇ ਦੇਵਤਾ ਯਮ ਦੀ ਗੱਲਬਾਤ ਕਿਹੜੇ ਉਪਨਿਸ਼ਦ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮੁੰਡਕ",
+    "ਕਠ",
+    "ਈਸ਼",
+    "ਛਾਂਦੋਗਯ"
+   ],
+   "explanation": "ਨਚਿਕੇਤਾ ਯਮ ਤੋਂ ਪੁੱਛਦਾ ਹੈ ਕਿ ਮੌਤ ਤੋਂ ਬਾਅਦ ਕੀ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "HIS-CP002-V1-053": {
+  "en": {
+   "stem": "What was the voluntary offering made to the Rigvedic chief called?",
+   "options": [
+    "Bali",
+    "Kara",
+    "Bhoga",
+    "Hiranya"
+   ],
+   "explanation": "It became a regular tax in later times."
+  },
+  "hi": {
+   "stem": "ऋग्वैदिक मुखिया को स्वेच्छा से दी जाने वाली भेंट क्या कहलाती थी?",
+   "options": [
+    "बलि",
+    "कर",
+    "भोग",
+    "हिरण्य"
+   ],
+   "explanation": "बाद में यह नियमित कर बन गई।"
+  },
+  "pa": {
+   "stem": "ਰਿਗਵੈਦਿਕ ਮੁਖੀ ਨੂੰ ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਦਿੱਤੀ ਜਾਣ ਵਾਲੀ ਭੇਟਾ ਕੀ ਕਹਾਉਂਦੀ ਸੀ?",
+   "options": [
+    "ਬਲੀ",
+    "ਕਰ",
+    "ਭੋਗ",
+    "ਹਿਰਣਯ"
+   ],
+   "explanation": "ਬਾਅਦ ਵਿੱਚ ਇਹ ਪੱਕਾ ਕਰ ਬਣ ਗਈ।"
+  }
+ },
  "HIS-CP002-V1-054": {
   "en": {
    "stem": "The Shatapatha Brahmana is attached to which Veda?",
@@ -717,30 +1267,164 @@
    "explanation": "ਇਹ ਸ਼ੁਕਲ ਯਜੁਰਵੇਦ ਦਾ ਹੈ ਅਤੇ ਸਭ ਤੋਂ ਵੱਡੇ ਬ੍ਰਾਹਮਣ ਗ੍ਰੰਥਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
   }
  },
+ "HIS-CP002-V1-056": {
+  "en": {
+   "stem": "Which text first clearly mentions all four ashramas (stages of life)?",
+   "options": [
+    "Rigveda",
+    "Jabala Upanishad",
+    "Samaveda",
+    "Aitareya Brahmana"
+   ],
+   "explanation": "The four are brahmacharya, grihastha, vanaprastha and sannyasa."
+  },
+  "hi": {
+   "stem": "चारों आश्रमों का पहला स्पष्ट उल्लेख किस ग्रंथ में है?",
+   "options": [
+    "ऋग्वेद",
+    "जाबाल उपनिषद",
+    "सामवेद",
+    "ऐतरेय ब्राह्मण"
+   ],
+   "explanation": "चार आश्रम हैं: ब्रह्मचर्य, गृहस्थ, वानप्रस्थ और संन्यास।"
+  },
+  "pa": {
+   "stem": "ਚਾਰਾਂ ਆਸ਼ਰਮਾਂ ਦਾ ਪਹਿਲਾ ਸਪਸ਼ਟ ਜ਼ਿਕਰ ਕਿਹੜੇ ਗ੍ਰੰਥ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਰਿਗਵੇਦ",
+    "ਜਾਬਾਲ ਉਪਨਿਸ਼ਦ",
+    "ਸਾਮਵੇਦ",
+    "ਐਤਰੇਯ ਬ੍ਰਾਹਮਣ"
+   ],
+   "explanation": "ਚਾਰ ਆਸ਼ਰਮ ਹਨ: ਬ੍ਰਹਮਚਰਯ, ਗ੍ਰਹਿਸਥ, ਵਾਨਪ੍ਰਸਥ ਅਤੇ ਸੰਨਿਆਸ।"
+  }
+ },
+ "HIS-CP002-V1-057": {
+  "en": {
+   "stem": "Which Vedic god was called Purandara, the breaker of forts?",
+   "options": [
+    "Indra",
+    "Varuna",
+    "Agni",
+    "Soma"
+   ],
+   "explanation": "He was the god of war and rain."
+  },
+  "hi": {
+   "stem": "किस वैदिक देवता को पुरंदर, अर्थात किलों को तोड़ने वाला, कहा गया?",
+   "options": [
+    "इंद्र",
+    "वरुण",
+    "अग्नि",
+    "सोम"
+   ],
+   "explanation": "वे युद्ध और वर्षा के देवता थे।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਵੈਦਿਕ ਦੇਵਤਾ ਨੂੰ ਪੁਰੰਦਰ, ਭਾਵ ਕਿਲ੍ਹੇ ਤੋੜਨ ਵਾਲਾ, ਕਿਹਾ ਗਿਆ?",
+   "options": [
+    "ਇੰਦਰ",
+    "ਵਰੁਣ",
+    "ਅਗਨੀ",
+    "ਸੋਮ"
+   ],
+   "explanation": "ਉਹ ਜੰਗ ਅਤੇ ਮੀਂਹ ਦੇ ਦੇਵਤਾ ਸਨ।"
+  }
+ },
+ "HIS-CP002-V1-058": {
+  "en": {
+   "stem": "Which epic was first known as 'Jaya'?",
+   "options": [
+    "Ramayana",
+    "Silappadikaram",
+    "Manimekalai",
+    "Mahabharata"
+   ],
+   "explanation": "Vyasa is its traditional author. It grew to about one lakh verses."
+  },
+  "hi": {
+   "stem": "किस महाकाव्य का पहला नाम 'जय' था?",
+   "options": [
+    "रामायण",
+    "शिलप्पादिकारम",
+    "मणिमेखलै",
+    "महाभारत"
+   ],
+   "explanation": "परंपरा के अनुसार इसके रचयिता व्यास हैं। बाद में इसमें लगभग एक लाख श्लोक हो गए।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਮਹਾਂਕਾਵਿ ਦਾ ਪਹਿਲਾ ਨਾਮ 'ਜਯ' ਸੀ?",
+   "options": [
+    "ਰਾਮਾਇਣ",
+    "ਸ਼ਿਲੱਪਾਦਿਕਾਰਮ",
+    "ਮਣੀਮੇਖਲਈ",
+    "ਮਹਾਂਭਾਰਤ"
+   ],
+   "explanation": "ਰਵਾਇਤ ਅਨੁਸਾਰ ਇਸ ਦੇ ਰਚਣਹਾਰ ਵਿਆਸ ਹਨ। ਬਾਅਦ ਵਿੱਚ ਇਸ ਵਿੱਚ ਲਗਭਗ ਇੱਕ ਲੱਖ ਸਲੋਕ ਹੋ ਗਏ।"
+  }
+ },
  "HIS-CP002-V1-059": {
   "en": {
    "options": [
-    "Rigvedic age — Vishnu, Rudra; later age — Indra, Varuna",
-    "Rigvedic age — Krishna, Shiva; later age — Agni, Soma",
-    "Rigvedic age — Indra, Varuna; later age — Vishnu, Rudra",
-    "Rigvedic age — Brahma, Durga; later age — Pushan, Ushas"
-   ]
+    "Agni",
+    "Indra",
+    "Soma",
+    "Vishnu"
+   ],
+   "stem": "The ninth mandala of the Rigveda is devoted to which god?",
+   "explanation": "Soma was also the name of a sacred drink."
   },
   "hi": {
    "options": [
-    "ऋग्वैदिक काल — विष्णु, रुद्र; बाद का काल — इंद्र, वरुण",
-    "ऋग्वैदिक काल — कृष्ण, शिव; बाद का काल — अग्नि, सोम",
-    "ऋग्वैदिक काल — इंद्र, वरुण; बाद का काल — विष्णु, रुद्र",
-    "ऋग्वैदिक काल — ब्रह्मा, दुर्गा; बाद का काल — पूषन, उषा"
-   ]
+    "अग्नि",
+    "इंद्र",
+    "सोम",
+    "विष्णु"
+   ],
+   "stem": "ऋग्वेद का नौवाँ मंडल किस देवता को समर्पित है?",
+   "explanation": "सोम एक पवित्र पेय का भी नाम था।"
   },
   "pa": {
    "options": [
-    "ਰਿਗਵੈਦਿਕ ਕਾਲ — ਵਿਸ਼ਨੂੰ, ਰੁਦਰ; ਬਾਅਦ ਦਾ ਕਾਲ — ਇੰਦਰ, ਵਰੁਣ",
-    "ਰਿਗਵੈਦਿਕ ਕਾਲ — ਕ੍ਰਿਸ਼ਨ, ਸ਼ਿਵ; ਬਾਅਦ ਦਾ ਕਾਲ — ਅਗਨੀ, ਸੋਮ",
-    "ਰਿਗਵੈਦਿਕ ਕਾਲ — ਇੰਦਰ, ਵਰੁਣ; ਬਾਅਦ ਦਾ ਕਾਲ — ਵਿਸ਼ਨੂੰ, ਰੁਦਰ",
-    "ਰਿਗਵੈਦਿਕ ਕਾਲ — ਬ੍ਰਹਮਾ, ਦੁਰਗਾ; ਬਾਅਦ ਦਾ ਕਾਲ — ਪੂਸ਼ਨ, ਊਸ਼ਾ"
-   ]
+    "ਅਗਨੀ",
+    "ਇੰਦਰ",
+    "ਸੋਮ",
+    "ਵਿਸ਼ਨੂੰ"
+   ],
+   "stem": "ਰਿਗਵੇਦ ਦਾ ਨੌਵਾਂ ਮੰਡਲ ਕਿਹੜੇ ਦੇਵਤਾ ਨੂੰ ਸਮਰਪਿਤ ਹੈ?",
+   "explanation": "ਸੋਮ ਇੱਕ ਪਵਿੱਤਰ ਪੀਣ ਵਾਲੇ ਪਦਾਰਥ ਦਾ ਵੀ ਨਾਮ ਸੀ।"
+  }
+ },
+ "HIS-CP002-V1-060": {
+  "en": {
+   "stem": "Which Veda is known for having both prose and verse?",
+   "options": [
+    "Samaveda",
+    "Yajurveda",
+    "Rigveda",
+    "Dhanurveda"
+   ],
+   "explanation": "It has two branches, Shukla (white) and Krishna (black)."
+  },
+  "hi": {
+   "stem": "कौन-सा वेद गद्य और पद्य दोनों में होने के लिए जाना जाता है?",
+   "options": [
+    "सामवेद",
+    "यजुर्वेद",
+    "ऋग्वेद",
+    "धनुर्वेद"
+   ],
+   "explanation": "इसकी दो शाखाएँ हैं: शुक्ल और कृष्ण।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਵੇਦ ਵਾਰਤਕ ਅਤੇ ਕਵਿਤਾ ਦੋਵਾਂ ਵਿੱਚ ਹੋਣ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਾਮਵੇਦ",
+    "ਯਜੁਰਵੇਦ",
+    "ਰਿਗਵੇਦ",
+    "ਧਨੁਰਵੇਦ"
+   ],
+   "explanation": "ਇਸ ਦੀਆਂ ਦੋ ਸ਼ਾਖਾਵਾਂ ਹਨ: ਸ਼ੁਕਲ ਅਤੇ ਕ੍ਰਿਸ਼ਨ।"
   }
  },
  "HIS-CP003-V1-001": {
@@ -906,12 +1590,67 @@
   }
  },
  "HIS-CP003-V1-019": {
-  "en": {},
+  "en": {
+   "stem": "What was the childhood name of Mahavira?",
+   "options": [
+    "Siddhartha",
+    "Rahula",
+    "Vardhamana",
+    "Devadatta"
+   ],
+   "explanation": "He was born at Kundagrama near Vaishali."
+  },
   "hi": {
-   "explanation": "महावीर जैन परंपरा के चौबीसवें और अंतिम तीर्थंकर माने जाते हैं और उनका जन्म वैशाली के निकट हुआ था।"
+   "explanation": "उनका जन्म वैशाली के पास कुंडग्राम में हुआ।",
+   "stem": "महावीर के बचपन का नाम क्या था?",
+   "options": [
+    "सिद्धार्थ",
+    "राहुल",
+    "वर्धमान",
+    "देवदत्त"
+   ]
   },
   "pa": {
-   "explanation": "ਮਹਾਵੀਰ ਜੈਨ ਪਰੰਪਰਾ ਦੇ ਚੌਵੀਹਵੇਂ ਅਤੇ ਆਖਰੀ ਤੀਰਥੰਕਰ ਮੰਨੇ ਜਾਂਦੇ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਦਾ ਜਨਮ ਵੈਸ਼ਾਲੀ ਦੇ ਨੇੜੇ ਹੋਇਆ ਸੀ।"
+   "explanation": "ਉਹਨਾਂ ਦਾ ਜਨਮ ਵੈਸ਼ਾਲੀ ਦੇ ਕੋਲ ਕੁੰਡਗ੍ਰਾਮ ਵਿੱਚ ਹੋਇਆ।",
+   "stem": "ਮਹਾਵੀਰ ਦੇ ਬਚਪਨ ਦਾ ਨਾਮ ਕੀ ਸੀ?",
+   "options": [
+    "ਸਿਧਾਰਥ",
+    "ਰਾਹੁਲ",
+    "ਵਰਧਮਾਨ",
+    "ਦੇਵਦੱਤ"
+   ]
+  }
+ },
+ "HIS-CP003-V1-032": {
+  "en": {
+   "stem": "Who was the first woman to join the Buddhist sangha?",
+   "options": [
+    "Princess Yashodhara",
+    "Mahaprajapati Gautami",
+    "Sanghamitra",
+    "Amrapali of Vaishali"
+   ],
+   "explanation": "She was the aunt who had brought up the Buddha."
+  },
+  "hi": {
+   "stem": "बौद्ध संघ में शामिल होने वाली पहली महिला कौन थीं?",
+   "options": [
+    "यशोधरा",
+    "महाप्रजापति गौतमी",
+    "संघमित्रा",
+    "आम्रपाली"
+   ],
+   "explanation": "वे बुद्ध का पालन करने वाली उनकी मौसी थीं।"
+  },
+  "pa": {
+   "stem": "ਬੋਧੀ ਸੰਘ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣ ਵਾਲੀ ਪਹਿਲੀ ਔਰਤ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਯਸ਼ੋਧਰਾ",
+    "ਮਹਾਪ੍ਰਜਾਪਤੀ ਗੌਤਮੀ",
+    "ਸੰਘਮਿੱਤਰਾ",
+    "ਆਮਰਪਾਲੀ"
+   ],
+   "explanation": "ਉਹ ਬੁੱਧ ਨੂੰ ਪਾਲਣ ਵਾਲੀ ਉਹਨਾਂ ਦੀ ਮਾਸੀ ਸੀ।"
   }
  },
  "HIS-CP003-V1-033": {
@@ -1042,6 +1781,70 @@
    "explanation": "ਅਸ਼ਵਘੋਸ਼ ਉਪ-ਪ੍ਰਧਾਨ ਸਨ। ਇਹ ਸਭਾ ਕਨਿਸ਼ਕ ਦੇ ਸਮੇਂ ਹੋਈ।"
   }
  },
+ "HIS-CP003-V1-041": {
+  "en": {
+   "stem": "Which Buddhist text gives a list of the sixteen Mahajanapadas?",
+   "options": [
+    "Anguttara Nikaya",
+    "Buddhacharita",
+    "Milindapanho",
+    "Mahavamsa"
+   ],
+   "explanation": "It is a part of the Sutta Pitaka."
+  },
+  "hi": {
+   "stem": "सोलह महाजनपदों की सूची किस बौद्ध ग्रंथ में है?",
+   "options": [
+    "अंगुत्तर निकाय",
+    "बुद्धचरित",
+    "मिलिंदपन्हो",
+    "महावंश"
+   ],
+   "explanation": "यह सुत्त पिटक का भाग है।"
+  },
+  "pa": {
+   "stem": "ਸੋਲਾਂ ਮਹਾਂਜਨਪਦਾਂ ਦੀ ਸੂਚੀ ਕਿਹੜੇ ਬੋਧੀ ਗ੍ਰੰਥ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਅੰਗੁੱਤਰ ਨਿਕਾਏ",
+    "ਬੁੱਧਚਰਿਤ",
+    "ਮਿਲਿੰਦਪਨਹੋ",
+    "ਮਹਾਂਵੰਸ਼"
+   ],
+   "explanation": "ਇਹ ਸੁੱਤ ਪਿਟਕ ਦਾ ਹਿੱਸਾ ਹੈ।"
+  }
+ },
+ "HIS-CP003-V1-042": {
+  "en": {
+   "stem": "At which Buddhist Council did the sangha first split into two groups?",
+   "options": [
+    "First",
+    "Third",
+    "Fourth",
+    "Second"
+   ],
+   "explanation": "It met at Vaishali. The groups were the Sthaviravadins and the Mahasanghikas."
+  },
+  "hi": {
+   "stem": "किस बौद्ध संगीति में संघ पहली बार दो समूहों में बँटा?",
+   "options": [
+    "पहली",
+    "तीसरी",
+    "चौथी",
+    "दूसरी"
+   ],
+   "explanation": "यह वैशाली में हुई। समूह थे स्थविरवादी और महासांघिक।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀ ਬੋਧੀ ਸਭਾ ਵਿੱਚ ਸੰਘ ਪਹਿਲੀ ਵਾਰ ਦੋ ਧੜਿਆਂ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ?",
+   "options": [
+    "ਪਹਿਲੀ",
+    "ਤੀਜੀ",
+    "ਚੌਥੀ",
+    "ਦੂਜੀ"
+   ],
+   "explanation": "ਇਹ ਵੈਸ਼ਾਲੀ ਵਿੱਚ ਹੋਈ। ਧੜੇ ਸਨ ਸਥਵਿਰਵਾਦੀ ਅਤੇ ਮਹਾਸੰਘਿਕ।"
+  }
+ },
  "HIS-CP003-V1-043": {
   "en": {},
   "hi": {
@@ -1051,13 +1854,68 @@
    "explanation": "ਗਾਂਧਾਰ ਅਤੇ ਤਕਸ਼ਸ਼ਿਲਾ ਦਾ ਜੋੜ ਸਹੀ ਹੈ। ਕੋਸਲ ਦੀ ਰਾਜਧਾਨੀ ਸ਼੍ਰਾਵਸਤੀ, ਵਤਸ ਦੀ ਕੌਸ਼ਾਂਬੀ ਅਤੇ ਸ਼ੂਰਸੇਨ ਦੀ ਮਥੁਰਾ ਸੀ।"
   }
  },
- "HIS-CP003-V1-050": {
-  "en": {},
+ "HIS-CP003-V1-045": {
+  "en": {
+   "stem": "Who was the charioteer who drove Siddhartha out of the palace?",
+   "options": [
+    "Channa",
+    "Ananda",
+    "Upali",
+    "Devadatta"
+   ],
+   "explanation": "His horse was named Kanthaka."
+  },
   "hi": {
-   "explanation": "सही जीवन-क्रम लुंबिनी में जन्म, बोधगया में ज्ञान प्राप्ति, सारनाथ में प्रथम उपदेश और कुशीनगर में मृत्यु है।"
+   "stem": "सिद्धार्थ को महल से बाहर ले जाने वाला सारथी कौन था?",
+   "options": [
+    "छन्न",
+    "आनंद",
+    "उपालि",
+    "देवदत्त"
+   ],
+   "explanation": "उनके घोड़े का नाम कंथक था।"
   },
   "pa": {
-   "explanation": "ਸਹੀ ਜੀਵਨ-ਕ੍ਰਮ ਲੁੰਬਿਨੀ ਵਿੱਚ ਜਨਮ, ਬੋਧਗਯਾ ਵਿੱਚ ਗਿਆਨ ਪ੍ਰਾਪਤੀ, ਸਾਰਨਾਥ ਵਿੱਚ ਪਹਿਲਾ ਉਪਦੇਸ਼ ਅਤੇ ਕੁਸ਼ੀਨਗਰ ਵਿੱਚ ਮੌਤ ਹੈ।"
+   "stem": "ਸਿਧਾਰਥ ਨੂੰ ਮਹਿਲ ਤੋਂ ਬਾਹਰ ਲੈ ਜਾਣ ਵਾਲਾ ਰਥਵਾਨ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਚੰਨ",
+    "ਆਨੰਦ",
+    "ਉਪਾਲੀ",
+    "ਦੇਵਦੱਤ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਦੇ ਘੋੜੇ ਦਾ ਨਾਮ ਕੰਥਕ ਸੀ।"
+  }
+ },
+ "HIS-CP003-V1-050": {
+  "en": {
+   "stem": "What is Siddhartha's leaving of home in search of truth called?",
+   "options": [
+    "Mahaparinirvana",
+    "Dharmachakrapravartana",
+    "Sambodhi",
+    "Mahabhinishkramana"
+   ],
+   "explanation": "He was then 29 years old."
+  },
+  "hi": {
+   "explanation": "तब उनकी आयु 29 वर्ष थी।",
+   "stem": "सत्य की खोज में सिद्धार्थ के गृह त्याग को क्या कहते हैं?",
+   "options": [
+    "महापरिनिर्वाण",
+    "धर्मचक्रप्रवर्तन",
+    "संबोधि",
+    "महाभिनिष्क्रमण"
+   ]
+  },
+  "pa": {
+   "explanation": "ਉਦੋਂ ਉਹਨਾਂ ਦੀ ਉਮਰ 29 ਸਾਲ ਸੀ।",
+   "stem": "ਸੱਚ ਦੀ ਭਾਲ ਵਿੱਚ ਸਿਧਾਰਥ ਦੇ ਘਰ ਛੱਡਣ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਮਹਾਪਰਿਨਿਰਵਾਣ",
+    "ਧਰਮਚੱਕਰਪ੍ਰਵਰਤਨ",
+    "ਸੰਬੋਧੀ",
+    "ਮਹਾਭਿਨਿਸ਼ਕ੍ਰਮਣ"
+   ]
   }
  },
  "HIS-CP003-V1-051": {
@@ -1095,36 +1953,161 @@
  "HIS-CP003-V1-052": {
   "en": {
    "options": [
-    "Most were gana-sanghas, but Vajji was a monarchy",
-    "Most were monarchies, but Vajji was a gana-sangha",
-    "All of them were monarchies without any assembly",
-    "All of them were ruled by councils of priests"
-   ]
+    "Avanti",
+    "Assaka",
+    "Chedi",
+    "Kamboja"
+   ],
+   "stem": "Which Mahajanapada lay on the Godavari, south of the Vindhyas?",
+   "explanation": "It was the only one of the sixteen in the south."
   },
   "hi": {
    "options": [
-    "अधिकांश गण-संघ थे, पर वज्जि राजतंत्र था",
-    "अधिकांश राजतंत्र थे, पर वज्जि गण-संघ था",
-    "सभी बिना सभा वाले राजतंत्र थे",
-    "सभी पर पुरोहितों की परिषद का शासन था"
-   ]
+    "अवंति",
+    "अश्मक",
+    "चेदि",
+    "कंबोज"
+   ],
+   "stem": "विंध्य के दक्षिण में गोदावरी के किनारे कौन-सा महाजनपद था?",
+   "explanation": "सोलह में से दक्षिण में यही एक था।"
   },
   "pa": {
    "options": [
-    "ਬਹੁਤੇ ਗਣ-ਸੰਘ ਸਨ, ਪਰ ਵੱਜੀ ਰਾਜਤੰਤਰ ਸੀ",
-    "ਬਹੁਤੇ ਰਾਜਤੰਤਰ ਸਨ, ਪਰ ਵੱਜੀ ਗਣ-ਸੰਘ ਸੀ",
-    "ਸਾਰੇ ਬਿਨਾਂ ਸਭਾ ਵਾਲੇ ਰਾਜਤੰਤਰ ਸਨ",
-    "ਸਾਰਿਆਂ ਉੱਤੇ ਪੁਜਾਰੀਆਂ ਦੀ ਸਭਾ ਦਾ ਰਾਜ ਸੀ"
-   ]
+    "ਅਵੰਤੀ",
+    "ਅਸ਼ਮਕ",
+    "ਚੇਦੀ",
+    "ਕੰਬੋਜ"
+   ],
+   "stem": "ਵਿੰਧਿਆ ਦੇ ਦੱਖਣ ਵਿੱਚ ਗੋਦਾਵਰੀ ਦੇ ਕੰਢੇ ਕਿਹੜਾ ਮਹਾਂਜਨਪਦ ਸੀ?",
+   "explanation": "ਸੋਲਾਂ ਵਿੱਚੋਂ ਦੱਖਣ ਵਿੱਚ ਇਹੀ ਇੱਕ ਸੀ।"
+  }
+ },
+ "HIS-CP003-V1-053": {
+  "en": {
+   "stem": "Who is the traditional author of the Jain text Kalpasutra?",
+   "options": [
+    "Bhadrabahu",
+    "Sthulabhadra",
+    "Hemachandra",
+    "Umasvati"
+   ],
+   "explanation": "It tells the lives of the Tirthankaras."
+  },
+  "hi": {
+   "stem": "जैन ग्रंथ कल्पसूत्र के रचयिता कौन माने जाते हैं?",
+   "options": [
+    "भद्रबाहु",
+    "स्थूलभद्र",
+    "हेमचंद्र",
+    "उमास्वाति"
+   ],
+   "explanation": "इसमें तीर्थंकरों का जीवन बताया गया है।"
+  },
+  "pa": {
+   "stem": "ਜੈਨ ਗ੍ਰੰਥ ਕਲਪਸੂਤਰ ਦੇ ਲੇਖਕ ਕੌਣ ਮੰਨੇ ਜਾਂਦੇ ਹਨ?",
+   "options": [
+    "ਭੱਦਰਬਾਹੂ",
+    "ਸਥੂਲਭੱਦਰ",
+    "ਹੇਮਚੰਦਰ",
+    "ਉਮਾਸਵਾਤੀ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਤੀਰਥੰਕਰਾਂ ਦਾ ਜੀਵਨ ਦੱਸਿਆ ਗਿਆ ਹੈ।"
   }
  },
  "HIS-CP003-V1-054": {
-  "en": {},
+  "en": {
+   "stem": "In which language are the early Jain Agamas written?",
+   "options": [
+    "Pali",
+    "Sanskrit",
+    "Tamil",
+    "Ardhamagadhi"
+   ],
+   "explanation": "It is a form of Prakrit, the speech of common people."
+  },
   "hi": {
-   "explanation": "महावीर को प्राकृत और जैन त्रिरत्न से जोड़ा जाता है, जबकि बुद्ध को यहाँ पाली और बौद्ध अष्टांगिक मार्ग से जोड़ा गया है।"
+   "explanation": "यह आम लोगों की बोली प्राकृत का एक रूप है।",
+   "stem": "आरंभिक जैन आगम किस भाषा में लिखे गए हैं?",
+   "options": [
+    "पालि",
+    "संस्कृत",
+    "तमिल",
+    "अर्धमागधी"
+   ]
   },
   "pa": {
-   "explanation": "ਮਹਾਵੀਰ ਨੂੰ ਪ੍ਰਾਕ੍ਰਿਤ ਅਤੇ ਜੈਨ ਤ੍ਰਿਰਤਨ ਨਾਲ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ, ਜਦਕਿ ਬੁੱਧ ਨੂੰ ਇੱਥੇ ਪਾਲੀ ਅਤੇ ਬੌਧ ਅਸ਼ਟਾਂਗਿਕ ਮਾਰਗ ਨਾਲ ਜੋੜਿਆ ਗਿਆ ਹੈ।"
+   "explanation": "ਇਹ ਆਮ ਲੋਕਾਂ ਦੀ ਬੋਲੀ ਪ੍ਰਾਕ੍ਰਿਤ ਦਾ ਇੱਕ ਰੂਪ ਹੈ।",
+   "stem": "ਮੁੱਢਲੇ ਜੈਨ ਆਗਮ ਕਿਹੜੀ ਭਾਸ਼ਾ ਵਿੱਚ ਲਿਖੇ ਗਏ ਹਨ?",
+   "options": [
+    "ਪਾਲੀ",
+    "ਸੰਸਕ੍ਰਿਤ",
+    "ਤਾਮਿਲ",
+    "ਅਰਧਮਾਗਧੀ"
+   ]
+  }
+ },
+ "HIS-CP003-V1-058": {
+  "en": {
+   "stem": "In Buddhist art, which symbol stands for the Buddha's birth?",
+   "options": [
+    "Horse",
+    "Wheel",
+    "Bodhi tree",
+    "Lotus"
+   ],
+   "explanation": "The horse stands for renunciation and the wheel for the first sermon."
+  },
+  "hi": {
+   "stem": "बौद्ध कला में बुद्ध के जन्म का प्रतीक क्या है?",
+   "options": [
+    "घोड़ा",
+    "चक्र",
+    "बोधि वृक्ष",
+    "कमल"
+   ],
+   "explanation": "घोड़ा गृह त्याग का और चक्र प्रथम उपदेश का प्रतीक है।"
+  },
+  "pa": {
+   "stem": "ਬੋਧੀ ਕਲਾ ਵਿੱਚ ਬੁੱਧ ਦੇ ਜਨਮ ਦਾ ਪ੍ਰਤੀਕ ਕੀ ਹੈ?",
+   "options": [
+    "ਘੋੜਾ",
+    "ਚੱਕਰ",
+    "ਬੋਧੀ ਰੁੱਖ",
+    "ਕਮਲ"
+   ],
+   "explanation": "ਘੋੜਾ ਘਰ ਛੱਡਣ ਦਾ ਅਤੇ ਚੱਕਰ ਪਹਿਲੇ ਉਪਦੇਸ਼ ਦਾ ਪ੍ਰਤੀਕ ਹੈ।"
+  }
+ },
+ "HIS-CP003-V1-059": {
+  "en": {
+   "stem": "Who was one of the first teachers of Siddhartha after he left home?",
+   "options": [
+    "Makkhali Gosala",
+    "Mahakassapa",
+    "Alara Kalama",
+    "Nagasena"
+   ],
+   "explanation": "He taught him meditation. Siddhartha then went to Uddaka Ramaputta."
+  },
+  "hi": {
+   "stem": "गृह त्याग के बाद सिद्धार्थ के पहले गुरुओं में कौन थे?",
+   "options": [
+    "मक्खलि गोसाल",
+    "महाकस्सप",
+    "आलार कालाम",
+    "नागसेन"
+   ],
+   "explanation": "उन्होंने ध्यान सिखाया। फिर सिद्धार्थ उद्दक रामपुत्त के पास गए।"
+  },
+  "pa": {
+   "stem": "ਘਰ ਛੱਡਣ ਤੋਂ ਬਾਅਦ ਸਿਧਾਰਥ ਦੇ ਪਹਿਲੇ ਗੁਰੂਆਂ ਵਿੱਚੋਂ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਮੱਖਲੀ ਗੋਸਾਲ",
+    "ਮਹਾਕੱਸਪ",
+    "ਆਲਾਰ ਕਾਲਾਮ",
+    "ਨਾਗਸੇਨ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਧਿਆਨ ਲਾਉਣਾ ਸਿਖਾਇਆ। ਫਿਰ ਸਿਧਾਰਥ ਉੱਦਕ ਰਾਮਪੁੱਤ ਕੋਲ ਗਏ।"
   }
  },
  "HIS-CP004-V1-001": {
@@ -1153,13 +2136,68 @@
    ]
   }
  },
- "HIS-CP004-V1-005": {
-  "en": {},
+ "HIS-CP004-V1-003": {
+  "en": {
+   "stem": "Which Mauryan ruler was a follower of the Ajivika sect?",
+   "options": [
+    "Chandragupta",
+    "Ashoka",
+    "Bindusara",
+    "Brihadratha"
+   ],
+   "explanation": "He was the son of Chandragupta and the father of Ashoka."
+  },
   "hi": {
-   "explanation": "मुख्य क्रम चंद्रगुप्त मौर्य, बिंदुसार और अशोक का है, जिसके बाद मगध में शुंग शासन आया।"
+   "stem": "कौन-सा मौर्य शासक आजीवक संप्रदाय का अनुयायी था?",
+   "options": [
+    "चंद्रगुप्त",
+    "अशोक",
+    "बिंदुसार",
+    "बृहद्रथ"
+   ],
+   "explanation": "वह चंद्रगुप्त का पुत्र और अशोक का पिता था।"
   },
   "pa": {
-   "explanation": "ਮੁੱਖ ਲੜੀ ਚੰਦਰਗੁਪਤ ਮੌਰਿਆ, ਬਿੰਦੁਸਾਰ ਅਤੇ ਅਸ਼ੋਕ ਦੀ ਹੈ, ਜਿਸ ਤੋਂ ਬਾਅਦ ਮਗਧ ਵਿੱਚ ਸ਼ੁੰਗ ਰਾਜ ਆਇਆ।"
+   "stem": "ਕਿਹੜਾ ਮੌਰੀਆ ਸ਼ਾਸਕ ਆਜੀਵਕ ਸੰਪਰਦਾਇ ਦਾ ਪੈਰੋਕਾਰ ਸੀ?",
+   "options": [
+    "ਚੰਦਰਗੁਪਤ",
+    "ਅਸ਼ੋਕ",
+    "ਬਿੰਦੂਸਾਰ",
+    "ਬ੍ਰਿਹਦ੍ਰਥ"
+   ],
+   "explanation": "ਉਹ ਚੰਦਰਗੁਪਤ ਦਾ ਪੁੱਤਰ ਅਤੇ ਅਸ਼ੋਕ ਦਾ ਪਿਤਾ ਸੀ।"
+  }
+ },
+ "HIS-CP004-V1-005": {
+  "en": {
+   "stem": "Greek writers called which Indian ruler 'Sandrocottus'?",
+   "options": [
+    "Chandragupta Maurya",
+    "Porus",
+    "Ashoka",
+    "Dhana Nanda"
+   ],
+   "explanation": "William Jones identified the name in 1793."
+  },
+  "hi": {
+   "explanation": "विलियम जोन्स ने 1793 में यह पहचान की।",
+   "stem": "यूनानी लेखकों ने किस भारतीय शासक को 'सैंड्रोकोटस' कहा?",
+   "options": [
+    "चंद्रगुप्त मौर्य",
+    "पोरस",
+    "अशोक",
+    "धनानंद"
+   ]
+  },
+  "pa": {
+   "explanation": "ਵਿਲੀਅਮ ਜੋਨਜ਼ ਨੇ 1793 ਵਿੱਚ ਇਹ ਪਛਾਣ ਕੀਤੀ।",
+   "stem": "ਯੂਨਾਨੀ ਲੇਖਕਾਂ ਨੇ ਕਿਹੜੇ ਭਾਰਤੀ ਸ਼ਾਸਕ ਨੂੰ 'ਸੈਂਡਰੋਕੋਟਸ' ਕਿਹਾ?",
+   "options": [
+    "ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ",
+    "ਪੋਰਸ",
+    "ਅਸ਼ੋਕ",
+    "ਧਨਾਨੰਦ"
+   ]
   }
  },
  "HIS-CP004-V1-006": {
@@ -1192,6 +2230,38 @@
     "261 ਈਸਾ ਪੂਰਵ"
    ],
    "explanation": "ਇਹ ਯੁੱਧ ਉਸਦੀ ਤਾਜਪੋਸ਼ੀ ਤੋਂ ਅੱਠਵੇਂ ਸਾਲ ਹੋਇਆ। ਇਸਦੇ ਦੁੱਖ ਨੇ ਉਸਨੂੰ ਧੰਮ ਵੱਲ ਮੋੜਿਆ।"
+  }
+ },
+ "HIS-CP004-V1-009": {
+  "en": {
+   "stem": "By what title is Ashoka called in most of his inscriptions?",
+   "options": [
+    "Devanampiya Piyadasi",
+    "Vikramaditya",
+    "Shiladitya",
+    "Amitraghata"
+   ],
+   "explanation": "It means 'beloved of the gods, of kindly looks'."
+  },
+  "hi": {
+   "stem": "अशोक को अपने अधिकतर अभिलेखों में किस उपाधि से पुकारा गया है?",
+   "options": [
+    "देवानांपिय पियदसि",
+    "विक्रमादित्य",
+    "शिलादित्य",
+    "अमित्रघात"
+   ],
+   "explanation": "इसका अर्थ है 'देवताओं का प्रिय, मधुर रूप वाला'।"
+  },
+  "pa": {
+   "stem": "ਅਸ਼ੋਕ ਨੂੰ ਆਪਣੇ ਬਹੁਤੇ ਸ਼ਿਲਾਲੇਖਾਂ ਵਿੱਚ ਕਿਹੜੀ ਉਪਾਧੀ ਨਾਲ ਸੱਦਿਆ ਗਿਆ ਹੈ?",
+   "options": [
+    "ਦੇਵਾਨਾਮਪਿਯ ਪਿਯਦਸੀ",
+    "ਬਿਕਰਮਾਦਿੱਤ",
+    "ਸ਼ਿਲਾਦਿੱਤ",
+    "ਅਮਿੱਤਰਘਾਤ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਅਰਥ ਹੈ 'ਦੇਵਤਿਆਂ ਦਾ ਪਿਆਰਾ, ਮਿੱਠੀ ਦਿੱਖ ਵਾਲਾ'।"
   }
  },
  "HIS-CP004-V1-011": {
@@ -1316,6 +2386,70 @@
    "explanation": "ਤੇਰ੍ਹਵੇਂ ਸ਼ਿਲਾਲੇਖ ਵਿੱਚ ਅਸ਼ੋਕ ਮਾਰੇ ਗਏ ਅਤੇ ਕੈਦ ਕੀਤੇ ਲੋਕਾਂ ਲਈ ਦੁੱਖ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ।"
   }
  },
+ "HIS-CP004-V1-023": {
+  "en": {
+   "stem": "How many Major Rock Edicts did Ashoka issue?",
+   "options": [
+    "7",
+    "10",
+    "14",
+    "21"
+   ],
+   "explanation": "They speak of dhamma, animal care and good government."
+  },
+  "hi": {
+   "stem": "अशोक ने कितने दीर्घ शिलालेख जारी किए?",
+   "options": [
+    "7",
+    "10",
+    "14",
+    "21"
+   ],
+   "explanation": "इनमें धम्म, पशुओं की देखभाल और अच्छे शासन की बातें हैं।"
+  },
+  "pa": {
+   "stem": "ਅਸ਼ੋਕ ਨੇ ਕਿੰਨੇ ਵੱਡੇ ਸ਼ਿਲਾਲੇਖ ਜਾਰੀ ਕੀਤੇ?",
+   "options": [
+    "7",
+    "10",
+    "14",
+    "21"
+   ],
+   "explanation": "ਇਹਨਾਂ ਵਿੱਚ ਧੰਮ, ਪਸ਼ੂਆਂ ਦੀ ਸੰਭਾਲ ਅਤੇ ਚੰਗੇ ਰਾਜ ਦੀਆਂ ਗੱਲਾਂ ਹਨ।"
+  }
+ },
+ "HIS-CP004-V1-030": {
+  "en": {
+   "stem": "Which officers of Ashoka looked after land and justice in the countryside?",
+   "options": [
+    "Tarafdars",
+    "Iqtadars",
+    "Vishayapatis",
+    "Rajukas"
+   ],
+   "explanation": "Ashoka gave them power over reward and punishment."
+  },
+  "hi": {
+   "stem": "अशोक के कौन-से अधिकारी ग्रामीण क्षेत्र में भूमि और न्याय का काम देखते थे?",
+   "options": [
+    "तरफदार",
+    "इक्तादार",
+    "विषयपति",
+    "राजुक"
+   ],
+   "explanation": "अशोक ने उन्हें पुरस्कार और दंड देने का अधिकार दिया।"
+  },
+  "pa": {
+   "stem": "ਅਸ਼ੋਕ ਦੇ ਕਿਹੜੇ ਅਧਿਕਾਰੀ ਪੇਂਡੂ ਖੇਤਰ ਵਿੱਚ ਜ਼ਮੀਨ ਅਤੇ ਨਿਆਂ ਦਾ ਕੰਮ ਦੇਖਦੇ ਸਨ?",
+   "options": [
+    "ਤਰਫ਼ਦਾਰ",
+    "ਇਕਤਾਦਾਰ",
+    "ਵਿਸ਼ਯਪਤੀ",
+    "ਰਾਜੁਕ"
+   ],
+   "explanation": "ਅਸ਼ੋਕ ਨੇ ਉਹਨਾਂ ਨੂੰ ਇਨਾਮ ਅਤੇ ਸਜ਼ਾ ਦੇਣ ਦਾ ਹੱਕ ਦਿੱਤਾ।"
+  }
+ },
  "HIS-CP004-V1-031": {
   "en": {
    "options": [
@@ -1426,6 +2560,166 @@
    ]
   }
  },
+ "HIS-CP004-V1-039": {
+  "en": {
+   "stem": "What was the usual royal share of farm produce, called 'bhaga', in ancient India?",
+   "options": [
+    "One-half",
+    "One-third",
+    "One-sixth",
+    "One-twentieth"
+   ],
+   "explanation": "The Arthashastra also lists several other taxes."
+  },
+  "hi": {
+   "stem": "प्राचीन भारत में उपज में राजा का सामान्य हिस्सा, 'भाग', कितना था?",
+   "options": [
+    "आधा भाग",
+    "तिहाई भाग",
+    "छठा भाग",
+    "बीसवाँ भाग"
+   ],
+   "explanation": "अर्थशास्त्र में कई अन्य कर भी बताए गए हैं।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਾਚੀਨ ਭਾਰਤ ਵਿੱਚ ਉਪਜ ਵਿੱਚੋਂ ਰਾਜੇ ਦਾ ਆਮ ਹਿੱਸਾ, 'ਭਾਗ', ਕਿੰਨਾ ਸੀ?",
+   "options": [
+    "ਅੱਧਾ ਹਿੱਸਾ",
+    "ਤੀਜਾ ਹਿੱਸਾ",
+    "ਛੇਵਾਂ ਹਿੱਸਾ",
+    "ਵੀਹਵਾਂ ਹਿੱਸਾ"
+   ],
+   "explanation": "ਅਰਥਸ਼ਾਸਤਰ ਵਿੱਚ ਕਈ ਹੋਰ ਕਰ ਵੀ ਦੱਸੇ ਗਏ ਹਨ।"
+  }
+ },
+ "HIS-CP004-V1-040": {
+  "en": {
+   "stem": "What was the silver coin of the Mauryan age called?",
+   "options": [
+    "Dinara",
+    "Pana",
+    "Tanka",
+    "Rupiya"
+   ],
+   "explanation": "It was a punch-marked coin."
+  },
+  "hi": {
+   "stem": "मौर्य काल के चाँदी के सिक्के को क्या कहते थे?",
+   "options": [
+    "दीनार",
+    "पण",
+    "टंका",
+    "रुपिया"
+   ],
+   "explanation": "यह आहत (ठप्पे वाला) सिक्का था।"
+  },
+  "pa": {
+   "stem": "ਮੌਰੀਆ ਕਾਲ ਦੇ ਚਾਂਦੀ ਦੇ ਸਿੱਕੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਸਨ?",
+   "options": [
+    "ਦੀਨਾਰ",
+    "ਪਣ",
+    "ਟੰਕਾ",
+    "ਰੁਪਈਆ"
+   ],
+   "explanation": "ਇਹ ਠੱਪੇ ਵਾਲਾ ਸਿੱਕਾ ਸੀ।"
+  }
+ },
+ "HIS-CP004-V1-046": {
+  "en": {
+   "stem": "Whom did Ashoka send to Sri Lanka to spread Buddhism?",
+   "options": [
+    "Upagupta",
+    "Nagasena",
+    "Kunala",
+    "Mahinda"
+   ],
+   "explanation": "His sister Sanghamitta followed with a branch of the Bodhi tree."
+  },
+  "hi": {
+   "stem": "बौद्ध धर्म के प्रचार के लिए अशोक ने श्रीलंका किसे भेजा?",
+   "options": [
+    "उपगुप्त",
+    "नागसेन",
+    "कुणाल",
+    "महेंद्र"
+   ],
+   "explanation": "उनकी बहन संघमित्रा बोधि वृक्ष की शाखा लेकर गईं।"
+  },
+  "pa": {
+   "stem": "ਬੁੱਧ ਧਰਮ ਦੇ ਪ੍ਰਚਾਰ ਲਈ ਅਸ਼ੋਕ ਨੇ ਸ੍ਰੀਲੰਕਾ ਕਿਸ ਨੂੰ ਭੇਜਿਆ?",
+   "options": [
+    "ਉਪਗੁਪਤ",
+    "ਨਾਗਸੇਨ",
+    "ਕੁਣਾਲ",
+    "ਮਹਿੰਦਰ"
+   ],
+   "explanation": "ਉਸ ਦੀ ਭੈਣ ਸੰਘਮਿੱਤਰਾ ਬੋਧੀ ਰੁੱਖ ਦੀ ਟਾਹਣੀ ਲੈ ਕੇ ਗਈ।"
+  }
+ },
+ "HIS-CP004-V1-047": {
+  "en": {
+   "stem": "Which edict of Ashoka is written in both Greek and Aramaic?",
+   "options": [
+    "Girnar",
+    "Dhauli",
+    "Kandahar",
+    "Maski"
+   ],
+   "explanation": "Kandahar is in Afghanistan, near the old Greek settlements."
+  },
+  "hi": {
+   "stem": "अशोक का कौन-सा अभिलेख यूनानी और अरामाई दोनों में है?",
+   "options": [
+    "गिरनार",
+    "धौली",
+    "कंधार",
+    "मास्की"
+   ],
+   "explanation": "कंधार अफगानिस्तान में, पुरानी यूनानी बस्तियों के पास है।"
+  },
+  "pa": {
+   "stem": "ਅਸ਼ੋਕ ਦਾ ਕਿਹੜਾ ਸ਼ਿਲਾਲੇਖ ਯੂਨਾਨੀ ਅਤੇ ਅਰਾਮਾਈ ਦੋਵਾਂ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਗਿਰਨਾਰ",
+    "ਧੌਲੀ",
+    "ਕੰਧਾਰ",
+    "ਮਾਸਕੀ"
+   ],
+   "explanation": "ਕੰਧਾਰ ਅਫ਼ਗਾਨਿਸਤਾਨ ਵਿੱਚ, ਪੁਰਾਣੀਆਂ ਯੂਨਾਨੀ ਬਸਤੀਆਂ ਦੇ ਕੋਲ ਹੈ।"
+  }
+ },
+ "HIS-CP004-V1-049": {
+  "en": {
+   "stem": "Which monk is said to have guided Ashoka to Buddhism?",
+   "options": [
+    "Upagupta",
+    "Vasumitra",
+    "Nagarjuna",
+    "Bhadrabahu"
+   ],
+   "explanation": "Sri Lankan texts give this role to Nigrodha."
+  },
+  "hi": {
+   "stem": "किस भिक्षु ने अशोक को बौद्ध धर्म की ओर प्रेरित किया माना जाता है?",
+   "options": [
+    "उपगुप्त",
+    "वसुमित्र",
+    "नागार्जुन",
+    "भद्रबाहु"
+   ],
+   "explanation": "श्रीलंका के ग्रंथ यह श्रेय निग्रोध को देते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਭਿਕਸ਼ੂ ਨੇ ਅਸ਼ੋਕ ਨੂੰ ਬੁੱਧ ਧਰਮ ਵੱਲ ਪ੍ਰੇਰਿਆ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਉਪਗੁਪਤ",
+    "ਵਸੂਮਿੱਤਰ",
+    "ਨਾਗਾਰਜੁਨ",
+    "ਭੱਦਰਬਾਹੂ"
+   ],
+   "explanation": "ਸ੍ਰੀਲੰਕਾ ਦੇ ਗ੍ਰੰਥ ਇਹ ਸਿਹਰਾ ਨਿਗ੍ਰੋਧ ਨੂੰ ਦਿੰਦੇ ਹਨ।"
+  }
+ },
  "HIS-CP004-V1-050": {
   "en": {
    "stem": "Which edict actually mentions the personal name 'Ashoka'?",
@@ -1493,27 +2787,33 @@
  "HIS-CP004-V1-052": {
   "en": {
    "options": [
-    "Sanskrit language, mostly in Brahmi script",
-    "Prakrit language, mostly in Brahmi script",
-    "Tamil language, mostly in Kharosthi script",
-    "Pali language, mostly in Greek script"
-   ]
+    "Dhauli and Jaugada",
+    "Shahbazgarhi and Mansehra",
+    "Girnar and Sopara",
+    "Kalsi and Yerragudi"
+   ],
+   "stem": "At which two places are Ashoka's Major Rock Edicts written in Kharosthi?",
+   "explanation": "Both places are now in Pakistan."
   },
   "hi": {
    "options": [
-    "संस्कृत भाषा, अधिकतर ब्राह्मी लिपि में",
-    "प्राकृत भाषा, अधिकतर ब्राह्मी लिपि में",
-    "तमिल भाषा, अधिकतर खरोष्ठी लिपि में",
-    "पालि भाषा, अधिकतर यूनानी लिपि में"
-   ]
+    "धौली और जौगढ़",
+    "शाहबाजगढ़ी और मानसेहरा",
+    "गिरनार और सोपारा",
+    "कालसी और एर्रागुडी"
+   ],
+   "stem": "अशोक के दीर्घ शिलालेख किन दो स्थानों पर खरोष्ठी में हैं?",
+   "explanation": "दोनों स्थान अब पाकिस्तान में हैं।"
   },
   "pa": {
    "options": [
-    "ਸੰਸਕ੍ਰਿਤ ਭਾਸ਼ਾ, ਬਹੁਤੀ ਬ੍ਰਾਹਮੀ ਲਿਪੀ ਵਿੱਚ",
-    "ਪ੍ਰਾਕ੍ਰਿਤ ਭਾਸ਼ਾ, ਬਹੁਤੀ ਬ੍ਰਾਹਮੀ ਲਿਪੀ ਵਿੱਚ",
-    "ਤਾਮਿਲ ਭਾਸ਼ਾ, ਬਹੁਤੀ ਖਰੋਸ਼ਠੀ ਲਿਪੀ ਵਿੱਚ",
-    "ਪਾਲੀ ਭਾਸ਼ਾ, ਬਹੁਤੀ ਯੂਨਾਨੀ ਲਿਪੀ ਵਿੱਚ"
-   ]
+    "ਧੌਲੀ ਅਤੇ ਜੌਗੜ੍ਹ",
+    "ਸ਼ਾਹਬਾਜ਼ਗੜ੍ਹੀ ਅਤੇ ਮਾਨਸੇਹਰਾ",
+    "ਗਿਰਨਾਰ ਅਤੇ ਸੋਪਾਰਾ",
+    "ਕਾਲਸੀ ਅਤੇ ਯੇਰਾਗੁੜੀ"
+   ],
+   "stem": "ਅਸ਼ੋਕ ਦੇ ਵੱਡੇ ਸ਼ਿਲਾਲੇਖ ਕਿਹੜੀਆਂ ਦੋ ਥਾਵਾਂ ਉੱਤੇ ਖਰੋਸ਼ਠੀ ਵਿੱਚ ਹਨ?",
+   "explanation": "ਦੋਵੇਂ ਥਾਵਾਂ ਹੁਣ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਹਨ।"
   }
  },
  "HIS-CP004-V1-053": {
@@ -1578,6 +2878,38 @@
     "ਬਿੰਦੂਸਾਰ"
    ],
    "explanation": "ਇਹ ਸੰਸਕ੍ਰਿਤ ਉਪਾਧੀ ਅਮਿੱਤਰਘਾਤ ਤੋਂ ਬਣਿਆ ਹੈ, ਜਿਸਦਾ ਅਰਥ ਹੈ 'ਦੁਸ਼ਮਣਾਂ ਦਾ ਨਾਸ ਕਰਨ ਵਾਲਾ'।"
+  }
+ },
+ "HIS-CP004-V1-058": {
+  "en": {
+   "stem": "In the Arthashastra, which officer was the chief collector of revenue?",
+   "options": [
+    "Sannidhata",
+    "Senapati",
+    "Purohita",
+    "Samaharta"
+   ],
+   "explanation": "The sannidhata was in charge of the treasury."
+  },
+  "hi": {
+   "stem": "अर्थशास्त्र में राजस्व वसूली का मुख्य अधिकारी कौन है?",
+   "options": [
+    "सन्निधाता",
+    "सेनापति",
+    "पुरोहित",
+    "समाहर्ता"
+   ],
+   "explanation": "सन्निधाता कोषागार का प्रमुख था।"
+  },
+  "pa": {
+   "stem": "ਅਰਥਸ਼ਾਸਤਰ ਵਿੱਚ ਮਾਲੀਆ ਉਗਰਾਹੁਣ ਦਾ ਮੁੱਖ ਅਧਿਕਾਰੀ ਕੌਣ ਹੈ?",
+   "options": [
+    "ਸੰਨਿਧਾਤਾ",
+    "ਸੈਨਾਪਤੀ",
+    "ਪੁਰੋਹਿਤ",
+    "ਸਮਾਹਰਤਾ"
+   ],
+   "explanation": "ਸੰਨਿਧਾਤਾ ਖ਼ਜ਼ਾਨੇ ਦਾ ਮੁਖੀ ਸੀ।"
   }
  },
  "HIS-CP005-V1-007": {
@@ -1742,10 +3074,35 @@
  },
  "HIS-CP005-V1-049": {
   "en": {
-   "explanation": "The Cholas were associated with Uraiyur, the Cheras with Vanji near Karur, and the Pandyas with Madurai."
+   "explanation": "The tiger was the emblem of the Cholas and the bow of the Cheras.",
+   "stem": "What was the royal emblem of the Pandyas?",
+   "options": [
+    "Fish",
+    "Tiger",
+    "Bow",
+    "Boar"
+   ]
   },
-  "hi": {},
-  "pa": {}
+  "hi": {
+   "stem": "पांड्यों का राजचिह्न क्या था?",
+   "options": [
+    "मछली",
+    "बाघ",
+    "धनुष",
+    "वराह"
+   ],
+   "explanation": "बाघ चोलों का और धनुष चेरों का चिह्न था।"
+  },
+  "pa": {
+   "stem": "ਪਾਂਡਿਆਂ ਦਾ ਸ਼ਾਹੀ ਚਿੰਨ੍ਹ ਕੀ ਸੀ?",
+   "options": [
+    "ਮੱਛੀ",
+    "ਬਾਘ",
+    "ਧਨੁਸ਼",
+    "ਸੂਰ"
+   ],
+   "explanation": "ਬਾਘ ਚੋਲਾਂ ਦਾ ਅਤੇ ਧਨੁਸ਼ ਚੇਰਾਂ ਦਾ ਚਿੰਨ੍ਹ ਸੀ।"
+  }
  },
  "HIS-CP005-V1-050": {
   "en": {
@@ -1811,15 +3168,164 @@
    "explanation": "ਇਹ ਰੁਦਰਦਾਮਨ ਨੇ ਲਗਭਗ 150 ਈਸਵੀ ਵਿੱਚ ਜਾਰੀ ਕੀਤਾ। ਇਸ ਵਿੱਚ ਸੁਦਰਸ਼ਨ ਝੀਲ ਦੀ ਮੁਰੰਮਤ ਦਾ ਵੀ ਜ਼ਿਕਰ ਹੈ।"
   }
  },
- "HIS-CP005-V1-053": {
+ "HIS-CP005-V1-052": {
   "en": {
-   "explanation": "Pratishthana was an important Satavahana capital, Gautamiputra Satakarni defeated Nahapana, and districts were called aharas or rashtras."
+   "stem": "Which Chola king is credited with the Kallanai (Grand Anicut) on the Kaveri?",
+   "options": [
+    "Vijayalaya",
+    "Karikala",
+    "Rajaraja I",
+    "Senguttuvan"
+   ],
+   "explanation": "It is one of the oldest dams still in use."
   },
   "hi": {
-   "explanation": "प्रतिष्ठान सातवाहनों की महत्वपूर्ण राजधानी थी, गौतमीपुत्र सातकर्णि ने नहपान को हराया और प्रादेशिक इकाइयों को आहार या राष्ट्र कहा जाता था।"
+   "stem": "कावेरी पर कल्लणै (ग्रैंड एनीकट) बनवाने का श्रेय किस चोल राजा को है?",
+   "options": [
+    "विजयालय",
+    "करिकाल",
+    "राजराज प्रथम",
+    "सेंगुट्टुवन"
+   ],
+   "explanation": "यह आज भी काम आने वाले सबसे पुराने बाँधों में है।"
   },
   "pa": {
-   "explanation": "ਪ੍ਰਤਿਸ਼ਠਾਨ ਸਾਤਵਾਹਨਾਂ ਦੀ ਮਹੱਤਵਪੂਰਨ ਰਾਜਧਾਨੀ ਸੀ, ਗੌਤਮੀਪੁਤਰ ਸਾਤਕਰਣੀ ਨੇ ਨਹਪਾਨ ਨੂੰ ਹਰਾਇਆ ਅਤੇ ਖੇਤਰੀ ਇਕਾਈਆਂ ਨੂੰ ਆਹਾਰ ਜਾਂ ਰਾਸ਼ਟਰ ਕਿਹਾ ਜਾਂਦਾ ਸੀ।"
+   "stem": "ਕਾਵੇਰੀ ਉੱਤੇ ਕਲਾਨਾਈ (ਗ੍ਰੈਂਡ ਐਨੀਕਟ) ਬਣਵਾਉਣ ਦਾ ਸਿਹਰਾ ਕਿਹੜੇ ਚੋਲ ਰਾਜੇ ਨੂੰ ਹੈ?",
+   "options": [
+    "ਵਿਜਯਾਲਯ",
+    "ਕਰੀਕਾਲ",
+    "ਰਾਜਰਾਜ ਪਹਿਲਾ",
+    "ਸੇਨਗੁੱਟੂਵਨ"
+   ],
+   "explanation": "ਇਹ ਅੱਜ ਵੀ ਵਰਤੋਂ ਵਿੱਚ ਆਉਣ ਵਾਲੇ ਸਭ ਤੋਂ ਪੁਰਾਣੇ ਬੰਨ੍ਹਾਂ ਵਿੱਚੋਂ ਹੈ।"
+  }
+ },
+ "HIS-CP005-V1-053": {
+  "en": {
+   "explanation": "They also issued coins of copper, silver and potin.",
+   "stem": "The Satavahanas are known for issuing many coins of which metal?",
+   "options": [
+    "Lead",
+    "Gold",
+    "Iron",
+    "Platinum"
+   ]
+  },
+  "hi": {
+   "explanation": "उन्होंने ताँबे, चाँदी और पोटीन के सिक्के भी चलाए।",
+   "stem": "सातवाहन किस धातु के बहुत-से सिक्के जारी करने के लिए जाने जाते हैं?",
+   "options": [
+    "सीसा",
+    "सोना",
+    "लोहा",
+    "प्लैटिनम"
+   ]
+  },
+  "pa": {
+   "explanation": "ਉਹਨਾਂ ਨੇ ਤਾਂਬੇ, ਚਾਂਦੀ ਅਤੇ ਪੋਟਿਨ ਦੇ ਸਿੱਕੇ ਵੀ ਚਲਾਏ।",
+   "stem": "ਸਾਤਵਾਹਨ ਕਿਹੜੀ ਧਾਤ ਦੇ ਬਹੁਤ ਸਾਰੇ ਸਿੱਕੇ ਜਾਰੀ ਕਰਨ ਲਈ ਜਾਣੇ ਜਾਂਦੇ ਹਨ?",
+   "options": [
+    "ਸਿੱਕਾ (ਲੈੱਡ)",
+    "ਸੋਨਾ",
+    "ਲੋਹਾ",
+    "ਪਲੈਟੀਨਮ"
+   ]
+  }
+ },
+ "HIS-CP005-V1-054": {
+  "en": {
+   "stem": "Which Chera king is linked with the worship of Pattini (Kannagi)?",
+   "options": [
+    "Karikala",
+    "Nedunjeliyan",
+    "Elara",
+    "Senguttuvan"
+   ],
+   "explanation": "The story of Kannagi is told in the Silappadikaram."
+  },
+  "hi": {
+   "stem": "पत्तिनी (कण्णगी) की पूजा किस चेर राजा से जुड़ी है?",
+   "options": [
+    "करिकाल",
+    "नेडुंजेलियन",
+    "एलारा",
+    "सेंगुट्टुवन"
+   ],
+   "explanation": "कण्णगी की कथा शिलप्पादिकारम में है।"
+  },
+  "pa": {
+   "stem": "ਪੱਟਿਨੀ (ਕੰਨਗੀ) ਦੀ ਪੂਜਾ ਕਿਹੜੇ ਚੇਰ ਰਾਜੇ ਨਾਲ ਜੁੜੀ ਹੈ?",
+   "options": [
+    "ਕਰੀਕਾਲ",
+    "ਨੇਡੁਨਜੇਲੀਅਨ",
+    "ਏਲਾਰਾ",
+    "ਸੇਨਗੁੱਟੂਵਨ"
+   ],
+   "explanation": "ਕੰਨਗੀ ਦੀ ਕਹਾਣੀ ਸ਼ਿਲੱਪਾਦਿਕਾਰਮ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "HIS-CP005-V1-057": {
+  "en": {
+   "stem": "What was the capital of Kanishka?",
+   "options": [
+    "Purushapura",
+    "Pratishthana",
+    "Pataliputra",
+    "Vaishali"
+   ],
+   "explanation": "It is now Peshawar in Pakistan. Mathura was his second capital."
+  },
+  "hi": {
+   "stem": "कनिष्क की राजधानी क्या थी?",
+   "options": [
+    "पुरुषपुर",
+    "प्रतिष्ठान",
+    "पाटलिपुत्र",
+    "वैशाली"
+   ],
+   "explanation": "यह अब पाकिस्तान का पेशावर है। मथुरा दूसरी राजधानी थी।"
+  },
+  "pa": {
+   "stem": "ਕਨਿਸ਼ਕ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਸੀ?",
+   "options": [
+    "ਪੁਰੁਸ਼ਪੁਰ",
+    "ਪ੍ਰਤਿਸ਼ਠਾਨ",
+    "ਪਾਟਲੀਪੁੱਤਰ",
+    "ਵੈਸ਼ਾਲੀ"
+   ],
+   "explanation": "ਇਹ ਹੁਣ ਪਾਕਿਸਤਾਨ ਦਾ ਪਿਸ਼ਾਵਰ ਹੈ। ਮਥੁਰਾ ਦੂਜੀ ਰਾਜਧਾਨੀ ਸੀ।"
+  }
+ },
+ "HIS-CP005-V1-059": {
+  "en": {
+   "stem": "Which was the chief port of the early Cholas?",
+   "options": [
+    "Muziris",
+    "Korkai",
+    "Puhar",
+    "Sopara"
+   ],
+   "explanation": "It was also called Kaveripattinam."
+  },
+  "hi": {
+   "stem": "आरंभिक चोलों का मुख्य बंदरगाह कौन-सा था?",
+   "options": [
+    "मुजिरिस",
+    "कोरकै",
+    "पुहार",
+    "सोपारा"
+   ],
+   "explanation": "इसे कावेरीपट्टिनम भी कहते थे।"
+  },
+  "pa": {
+   "stem": "ਮੁੱਢਲੇ ਚੋਲਾਂ ਦੀ ਮੁੱਖ ਬੰਦਰਗਾਹ ਕਿਹੜੀ ਸੀ?",
+   "options": [
+    "ਮੁਜ਼ਿਰਿਸ",
+    "ਕੋਰਕਈ",
+    "ਪੁਹਾਰ",
+    "ਸੋਪਾਰਾ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਕਾਵੇਰੀਪੱਟਿਨਮ ਵੀ ਕਹਿੰਦੇ ਸਨ।"
   }
  },
  "HIS-CP006-V1-006": {
@@ -1918,6 +3424,70 @@
    "explanation": "ਇਸ ਵਿੱਚ ਲੜਾਈ ਵਿੱਚ ਮਾਰੇ ਗਏ ਸੈਨਾਪਤੀ ਗੋਪਰਾਜ ਦੀ ਪਤਨੀ ਦੇ ਸਤੀ ਹੋਣ ਦਾ ਜ਼ਿਕਰ ਹੈ। ਏਰਣ ਮੱਧ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਹੈ।"
   }
  },
+ "HIS-CP006-V1-030": {
+  "en": {
+   "stem": "What were the gold coins of the Guptas called?",
+   "options": [
+    "Tanka",
+    "Jital",
+    "Pana",
+    "Dinara"
+   ],
+   "explanation": "Their silver coins were called rupaka."
+  },
+  "hi": {
+   "stem": "गुप्तों के सोने के सिक्कों को क्या कहते थे?",
+   "options": [
+    "टंका",
+    "जीतल",
+    "पण",
+    "दीनार"
+   ],
+   "explanation": "उनके चाँदी के सिक्के रूपक कहलाते थे।"
+  },
+  "pa": {
+   "stem": "ਗੁਪਤਾਂ ਦੇ ਸੋਨੇ ਦੇ ਸਿੱਕਿਆਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਸਨ?",
+   "options": [
+    "ਟੰਕਾ",
+    "ਜਿੱਤਲ",
+    "ਪਣ",
+    "ਦੀਨਾਰ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਦੇ ਚਾਂਦੀ ਦੇ ਸਿੱਕੇ ਰੂਪਕ ਕਹਾਉਂਦੇ ਸਨ।"
+  }
+ },
+ "HIS-CP006-V1-035": {
+  "en": {
+   "stem": "Which traveller wrote Fo-Kuo-Ki, the 'Record of Buddhist Kingdoms'?",
+   "options": [
+    "Hsuan Tsang",
+    "I-tsing",
+    "Fa Hien",
+    "Megasthenes"
+   ],
+   "explanation": "He describes a peaceful land with light punishments."
+  },
+  "hi": {
+   "stem": "'फो-क्वो-की' (बौद्ध राज्यों का विवरण) किस यात्री ने लिखी?",
+   "options": [
+    "ह्वेनसांग",
+    "इत्सिंग",
+    "फाह्यान",
+    "मेगस्थनीज"
+   ],
+   "explanation": "उसने शांत देश और हल्के दंड का वर्णन किया है।"
+  },
+  "pa": {
+   "stem": "'ਫੋ-ਕੁਓ-ਕੀ' (ਬੋਧੀ ਰਾਜਾਂ ਦਾ ਵੇਰਵਾ) ਕਿਹੜੇ ਯਾਤਰੀ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਹਿਊਨ ਸਾਂਗ",
+    "ਇਤਸਿੰਗ",
+    "ਫਾਹਿਆਨ",
+    "ਮੈਗਸਥਨੀਜ਼"
+   ],
+   "explanation": "ਉਸ ਨੇ ਸ਼ਾਂਤ ਦੇਸ਼ ਅਤੇ ਹਲਕੀਆਂ ਸਜ਼ਾਵਾਂ ਦਾ ਵਰਣਨ ਕੀਤਾ ਹੈ।"
+  }
+ },
  "HIS-CP006-V1-036": {
   "en": {
    "stem": "Who is traditionally regarded as the author of the Panchatantra?",
@@ -1948,6 +3518,70 @@
     "ਅਮਰਸਿੰਘ"
    ],
    "explanation": "ਪੰਚਤੰਤਰ ਪਸ਼ੂਆਂ ਦੀਆਂ ਕਹਾਣੀਆਂ ਰਾਹੀਂ ਵਿਹਾਰਕ ਸਿਆਣਪ ਸਿਖਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ "HIS-CP006-V1-038": {
+  "en": {
+   "stem": "The Mandsaur inscription tells of a Sun temple built by a guild of which workers?",
+   "options": [
+    "Oil pressers",
+    "Goldsmiths",
+    "Potters",
+    "Silk weavers"
+   ],
+   "explanation": "They had moved to Mandsaur from Lata in Gujarat."
+  },
+  "hi": {
+   "stem": "मंदसौर अभिलेख में किस श्रेणी (शिल्पी संघ) के बनवाए सूर्य मंदिर का उल्लेख है?",
+   "options": [
+    "तेली",
+    "सुनार",
+    "कुम्हार",
+    "रेशम बुनकर"
+   ],
+   "explanation": "वे गुजरात के लाट से मंदसौर आए थे।"
+  },
+  "pa": {
+   "stem": "ਮੰਦਸੌਰ ਸ਼ਿਲਾਲੇਖ ਵਿੱਚ ਕਿਹੜੇ ਕਾਰੀਗਰਾਂ ਦੇ ਸੰਘ ਵੱਲੋਂ ਬਣਵਾਏ ਸੂਰਜ ਮੰਦਰ ਦਾ ਜ਼ਿਕਰ ਹੈ?",
+   "options": [
+    "ਤੇਲੀ",
+    "ਸੁਨਿਆਰੇ",
+    "ਘੁਮਿਆਰ",
+    "ਰੇਸ਼ਮ ਬੁਣਕਰ"
+   ],
+   "explanation": "ਉਹ ਗੁਜਰਾਤ ਦੇ ਲਾਟ ਤੋਂ ਮੰਦਸੌਰ ਆਏ ਸਨ।"
+  }
+ },
+ "HIS-CP006-V1-042": {
+  "en": {
+   "stem": "Who wrote the Brihat Samhita?",
+   "options": [
+    "Brahmagupta",
+    "Aryabhata",
+    "Sushruta",
+    "Varahamihira"
+   ],
+   "explanation": "It covers astronomy, weather, buildings and many other topics."
+  },
+  "hi": {
+   "stem": "'बृहत्संहिता' किसने लिखी?",
+   "options": [
+    "ब्रह्मगुप्त",
+    "आर्यभट",
+    "सुश्रुत",
+    "वराहमिहिर"
+   ],
+   "explanation": "इसमें खगोल, मौसम, भवन और कई अन्य विषय हैं।"
+  },
+  "pa": {
+   "stem": "'ਬ੍ਰਿਹਤ ਸੰਹਿਤਾ' ਕਿਸ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਬ੍ਰਹਮਗੁਪਤ",
+    "ਆਰਿਆਭੱਟ",
+    "ਸੁਸ਼ਰੁਤ",
+    "ਵਰਾਹਮਿਹਿਰ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਖਗੋਲ, ਮੌਸਮ, ਇਮਾਰਤਾਂ ਅਤੇ ਕਈ ਹੋਰ ਵਿਸ਼ੇ ਹਨ।"
   }
  },
  "HIS-CP006-V1-043": {
@@ -1982,6 +3616,38 @@
    "explanation": "ਹਿਊਨ ਸਾਂਗ ਨੇ ਹਰਸ਼ ਨੂੰ ਇਸੇ ਨਾਮ ਨਾਲ ਲਿਖਿਆ ਹੈ। ਉਸਦੀ ਭੈਣ ਰਾਜਸ਼੍ਰੀ ਮੌਖਰੀ ਰਾਜੇ ਦੀ ਵਿਧਵਾ ਸੀ।"
   }
  },
+ "HIS-CP006-V1-047": {
+  "en": {
+   "stem": "Where did Harsha hold a great assembly every five years to give gifts?",
+   "options": [
+    "Ujjain",
+    "Valabhi",
+    "Prayag",
+    "Kashi"
+   ],
+   "explanation": "Hsuan Tsang attended the sixth of these assemblies."
+  },
+  "hi": {
+   "stem": "हर्ष हर पाँच वर्ष में दान के लिए महान सभा कहाँ करता था?",
+   "options": [
+    "उज्जैन",
+    "वल्लभी",
+    "प्रयाग",
+    "काशी"
+   ],
+   "explanation": "ह्वेनसांग ऐसी छठी सभा में शामिल हुआ।"
+  },
+  "pa": {
+   "stem": "ਹਰਸ਼ ਹਰ ਪੰਜ ਸਾਲ ਬਾਅਦ ਦਾਨ ਲਈ ਵੱਡੀ ਸਭਾ ਕਿੱਥੇ ਕਰਦਾ ਸੀ?",
+   "options": [
+    "ਉਜੈਨ",
+    "ਵੱਲਭੀ",
+    "ਪ੍ਰਯਾਗ",
+    "ਕਾਸ਼ੀ"
+   ],
+   "explanation": "ਹਿਊਨ ਸਾਂਗ ਅਜਿਹੀ ਛੇਵੀਂ ਸਭਾ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਇਆ।"
+  }
+ },
  "HIS-CP006-V1-049": {
   "en": {
    "explanation": "The sequence Chandragupta I, Samudragupta, Chandragupta II and Kumaragupta is chronologically correct."
@@ -1989,15 +3655,164 @@
   "hi": {},
   "pa": {}
  },
- "HIS-CP006-V1-054": {
+ "HIS-CP006-V1-050": {
   "en": {
-   "explanation": "Banabhatta wrote Harshacharita, Vishakhadatta wrote Mudrarakshasa and Aryabhata wrote Aryabhatiya."
+   "stem": "Which Sanskrit play was written by King Harsha?",
+   "options": [
+    "Mudrarakshasa",
+    "Malavikagnimitram",
+    "Uttararamacharita",
+    "Ratnavali"
+   ],
+   "explanation": "He also wrote Nagananda and Priyadarshika."
   },
   "hi": {
-   "explanation": "बाणभट्ट ने हर्षचरित, विशाखदत्त ने मुद्राराक्षस और आर्यभट ने आर्यभटीय की रचना की।"
+   "stem": "राजा हर्ष ने कौन-सा संस्कृत नाटक लिखा?",
+   "options": [
+    "मुद्राराक्षस",
+    "मालविकाग्निमित्रम्",
+    "उत्तररामचरित",
+    "रत्नावली"
+   ],
+   "explanation": "उसने नागानंद और प्रियदर्शिका भी लिखे।"
   },
   "pa": {
-   "explanation": "ਬਾਣਭੱਟ ਨੇ ਹਰਸ਼ਚਰਿਤ, ਵਿਸ਼ਾਖਦੱਤ ਨੇ ਮੁਦ੍ਰਾਰਾਕਸ਼ਸ ਅਤੇ ਆਰਯਭਟ ਨੇ ਆਰਯਭਟੀਯ ਦੀ ਰਚਨਾ ਕੀਤੀ।"
+   "stem": "ਰਾਜਾ ਹਰਸ਼ ਨੇ ਕਿਹੜਾ ਸੰਸਕ੍ਰਿਤ ਨਾਟਕ ਲਿਖਿਆ?",
+   "options": [
+    "ਮੁਦਰਾਰਾਖਸ਼ਸ",
+    "ਮਾਲਵਿਕਾਗਨੀਮਿਤਰਮ",
+    "ਉੱਤਰਰਾਮਚਰਿਤ",
+    "ਰਤਨਾਵਲੀ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਨਾਗਾਨੰਦ ਅਤੇ ਪ੍ਰਿਯਦਰਸ਼ਿਕਾ ਵੀ ਲਿਖੇ।"
+  }
+ },
+ "HIS-CP006-V1-051": {
+  "en": {
+   "stem": "What is the travel account of Hsuan Tsang called?",
+   "options": [
+    "Fo-Kuo-Ki",
+    "Indica",
+    "Si-Yu-Ki",
+    "Kitab-ul-Hind"
+   ],
+   "explanation": "It means 'Record of the Western Regions'."
+  },
+  "hi": {
+   "stem": "ह्वेनसांग के यात्रा विवरण का नाम क्या है?",
+   "options": [
+    "फो-क्वो-की",
+    "इंडिका",
+    "सी-यू-की",
+    "किताब-उल-हिंद"
+   ],
+   "explanation": "इसका अर्थ है 'पश्चिमी क्षेत्रों का विवरण'।"
+  },
+  "pa": {
+   "stem": "ਹਿਊਨ ਸਾਂਗ ਦੇ ਯਾਤਰਾ ਵੇਰਵੇ ਦਾ ਨਾਮ ਕੀ ਹੈ?",
+   "options": [
+    "ਫੋ-ਕੁਓ-ਕੀ",
+    "ਇੰਡੀਕਾ",
+    "ਸੀ-ਯੂ-ਕੀ",
+    "ਕਿਤਾਬ-ਉਲ-ਹਿੰਦ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਅਰਥ ਹੈ 'ਪੱਛਮੀ ਖੇਤਰਾਂ ਦਾ ਵੇਰਵਾ'।"
+  }
+ },
+ "HIS-CP006-V1-052": {
+  "en": {
+   "stem": "The Mehrauli Iron Pillar inscription praises a king of which name?",
+   "options": [
+    "Skanda",
+    "Chandra",
+    "Yashodharman",
+    "Toramana"
+   ],
+   "explanation": "He is usually identified with Chandragupta II."
+  },
+  "hi": {
+   "stem": "महरौली के लौह स्तंभ का अभिलेख किस नाम के राजा की प्रशंसा करता है?",
+   "options": [
+    "स्कंद",
+    "चंद्र",
+    "यशोधर्मन",
+    "तोरमाण"
+   ],
+   "explanation": "उसे प्रायः चंद्रगुप्त द्वितीय माना जाता है।"
+  },
+  "pa": {
+   "stem": "ਮਹਰੌਲੀ ਦੇ ਲੋਹ ਥੰਮ੍ਹ ਦਾ ਸ਼ਿਲਾਲੇਖ ਕਿਹੜੇ ਨਾਮ ਦੇ ਰਾਜੇ ਦੀ ਤਾਰੀਫ਼ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਸਕੰਦ",
+    "ਚੰਦਰ",
+    "ਯਸ਼ੋਧਰਮਨ",
+    "ਤੋਰਮਾਣ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਅਕਸਰ ਚੰਦਰਗੁਪਤ ਦੂਜਾ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "HIS-CP006-V1-053": {
+  "en": {
+   "stem": "Which ruler of Gauda is blamed for the killing of Harsha's brother Rajyavardhana?",
+   "options": [
+    "Shashanka",
+    "Dharmapala",
+    "Bhaskaravarman",
+    "Mihirkula"
+   ],
+   "explanation": "Harsha then came to the throne of Thanesar."
+  },
+  "hi": {
+   "stem": "हर्ष के भाई राज्यवर्धन की हत्या का दोष गौड़ के किस शासक पर है?",
+   "options": [
+    "शशांक",
+    "धर्मपाल",
+    "भास्करवर्मन",
+    "मिहिरकुल"
+   ],
+   "explanation": "इसके बाद हर्ष थानेसर की गद्दी पर बैठा।"
+  },
+  "pa": {
+   "stem": "ਹਰਸ਼ ਦੇ ਭਰਾ ਰਾਜਯਵਰਧਨ ਦੇ ਕਤਲ ਦਾ ਦੋਸ਼ ਗੌੜ ਦੇ ਕਿਹੜੇ ਸ਼ਾਸਕ ਉੱਤੇ ਹੈ?",
+   "options": [
+    "ਸ਼ਸ਼ਾਂਕ",
+    "ਧਰਮਪਾਲ",
+    "ਭਾਸਕਰਵਰਮਨ",
+    "ਮਿਹਿਰਕੁਲ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਹਰਸ਼ ਥਾਨੇਸਰ ਦੀ ਗੱਦੀ ਉੱਤੇ ਬੈਠਾ।"
+  }
+ },
+ "HIS-CP006-V1-054": {
+  "en": {
+   "explanation": "He is counted among the nine gems of Vikramaditya.",
+   "stem": "Who wrote the Sanskrit dictionary Amarakosha?",
+   "options": [
+    "Panini",
+    "Patanjali",
+    "Bhasa",
+    "Amarasimha"
+   ]
+  },
+  "hi": {
+   "explanation": "उन्हें विक्रमादित्य के नवरत्नों में गिना जाता है।",
+   "stem": "संस्कृत शब्दकोश 'अमरकोश' किसने लिखा?",
+   "options": [
+    "पाणिनि",
+    "पतंजलि",
+    "भास",
+    "अमरसिंह"
+   ]
+  },
+  "pa": {
+   "explanation": "ਉਹਨਾਂ ਨੂੰ ਬਿਕਰਮਾਦਿੱਤ ਦੇ ਨੌਂ ਰਤਨਾਂ ਵਿੱਚ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।",
+   "stem": "ਸੰਸਕ੍ਰਿਤ ਸ਼ਬਦਕੋਸ਼ 'ਅਮਰਕੋਸ਼' ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਪਾਣਿਨੀ",
+    "ਪਤੰਜਲੀ",
+    "ਭਾਸ",
+    "ਅਮਰਸਿੰਘ"
+   ]
   }
  },
  "HIS-CP007-V1-001": {
@@ -2007,6 +3822,70 @@
   },
   "pa": {
    "explanation": "ਵਾਤਾਪੀ, ਜਿਸਨੂੰ ਅੱਜ ਬਾਦਾਮੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ, ਸ਼ੁਰੂਆਤੀ ਚਾਲੁਕਿਆਂ ਦੀ ਰਾਜਧਾਨੀ ਸੀ।"
+  }
+ },
+ "HIS-CP007-V1-006": {
+  "en": {
+   "stem": "The temples of Pattadakal and Aihole are the work of which dynasty?",
+   "options": [
+    "Cholas of Thanjavur",
+    "Hoysalas of Halebidu",
+    "Palas of Bengal",
+    "Chalukyas of Badami"
+   ],
+   "explanation": "Pattadakal is a UNESCO World Heritage Site."
+  },
+  "hi": {
+   "stem": "पट्टदकल और ऐहोल के मंदिर किस वंश ने बनवाए?",
+   "options": [
+    "तंजावुर के चोल",
+    "हलेबिडु के होयसल",
+    "बंगाल के पाल",
+    "बादामी के चालुक्य"
+   ],
+   "explanation": "पट्टदकल यूनेस्को विश्व धरोहर स्थल है।"
+  },
+  "pa": {
+   "stem": "ਪੱਟਦਕਲ ਅਤੇ ਐਹੋਲ ਦੇ ਮੰਦਰ ਕਿਹੜੇ ਵੰਸ਼ ਨੇ ਬਣਵਾਏ?",
+   "options": [
+    "ਤੰਜਾਵੁਰ ਦੇ ਚੋਲ",
+    "ਹਲੇਬਿਡੂ ਦੇ ਹੋਯਸਲ",
+    "ਬੰਗਾਲ ਦੇ ਪਾਲ",
+    "ਬਾਦਾਮੀ ਦੇ ਚਾਲੁਕਿਆ"
+   ],
+   "explanation": "ਪੱਟਦਕਲ ਯੂਨੈਸਕੋ ਵਿਸ਼ਵ ਵਿਰਾਸਤ ਥਾਂ ਹੈ।"
+  }
+ },
+ "HIS-CP007-V1-009": {
+  "en": {
+   "stem": "What title of Narasimhavarman I gave Mahabalipuram its other name?",
+   "options": [
+    "Mamalla",
+    "Gangaikonda",
+    "Vatapi",
+    "Rajasimha"
+   ],
+   "explanation": "The town was also called Mamallapuram. The title means 'great wrestler'."
+  },
+  "hi": {
+   "stem": "नरसिंहवर्मन प्रथम की किस उपाधि से महाबलीपुरम का दूसरा नाम पड़ा?",
+   "options": [
+    "मामल्ल",
+    "गंगैकोंड",
+    "वातापी",
+    "राजसिंह"
+   ],
+   "explanation": "नगर को मामल्लपुरम भी कहते थे। उपाधि का अर्थ है 'महान पहलवान'।"
+  },
+  "pa": {
+   "stem": "ਨਰਸਿੰਹਵਰਮਨ ਪਹਿਲੇ ਦੀ ਕਿਹੜੀ ਉਪਾਧੀ ਤੋਂ ਮਹਾਬਲੀਪੁਰਮ ਦਾ ਦੂਜਾ ਨਾਮ ਪਿਆ?",
+   "options": [
+    "ਮਾਮੱਲ",
+    "ਗੰਗਈਕੋਂਡ",
+    "ਵਾਤਾਪੀ",
+    "ਰਾਜਸਿੰਘ"
+   ],
+   "explanation": "ਸ਼ਹਿਰ ਨੂੰ ਮਾਮੱਲਪੁਰਮ ਵੀ ਕਹਿੰਦੇ ਸਨ। ਉਪਾਧੀ ਦਾ ਅਰਥ ਹੈ 'ਮਹਾਨ ਪਹਿਲਵਾਨ'।"
   }
  },
  "HIS-CP007-V1-014": {
@@ -2046,6 +3925,70 @@
     "ਹੋਯਸਲ"
    ],
    "explanation": "ਹਲੇਬਿਡੂ ਦਾ ਹੋਯਸਲੇਸ਼ਵਰ ਅਤੇ ਬੇਲੂਰ ਦਾ ਚੇਨਕੇਸ਼ਵ ਮੰਦਰ ਮਸ਼ਹੂਰ ਹੋਯਸਲ ਮੰਦਰ ਹਨ।"
+  }
+ },
+ "HIS-CP007-V1-031": {
+  "en": {
+   "stem": "Which Pallava king wrote the comic play Mattavilasa Prahasana?",
+   "options": [
+    "Narasimhavarman I",
+    "Nandivarman II",
+    "Mahendravarman I",
+    "Simhavishnu"
+   ],
+   "explanation": "He was also a patron of music and rock-cut caves."
+  },
+  "hi": {
+   "stem": "किस पल्लव राजा ने हास्य नाटक 'मत्तविलास प्रहसन' लिखा?",
+   "options": [
+    "नरसिंहवर्मन प्रथम",
+    "नंदिवर्मन द्वितीय",
+    "महेंद्रवर्मन प्रथम",
+    "सिंहविष्णु"
+   ],
+   "explanation": "वह संगीत और शैलकृत गुफाओं का भी संरक्षक था।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਪੱਲਵ ਰਾਜੇ ਨੇ ਹਾਸਰਸ ਨਾਟਕ 'ਮੱਤਵਿਲਾਸ ਪ੍ਰਹਸਨ' ਲਿਖਿਆ?",
+   "options": [
+    "ਨਰਸਿੰਹਵਰਮਨ ਪਹਿਲਾ",
+    "ਨੰਦੀਵਰਮਨ ਦੂਜਾ",
+    "ਮਹੇਂਦਰਵਰਮਨ ਪਹਿਲਾ",
+    "ਸਿੰਘਵਿਸ਼ਨੂੰ"
+   ],
+   "explanation": "ਉਹ ਸੰਗੀਤ ਅਤੇ ਚੱਟਾਨਾਂ ਕੱਟ ਕੇ ਬਣੀਆਂ ਗੁਫ਼ਾਵਾਂ ਦਾ ਵੀ ਸਰਪ੍ਰਸਤ ਸੀ।"
+  }
+ },
+ "HIS-CP007-V1-032": {
+  "en": {
+   "stem": "Which Pallava king built the Shore Temple at Mahabalipuram?",
+   "options": [
+    "Mahendravarman I",
+    "Narasimhavarman II",
+    "Simhavishnu",
+    "Aparajita"
+   ],
+   "explanation": "He was also called Rajasimha and built the Kailasanatha temple at Kanchi."
+  },
+  "hi": {
+   "stem": "महाबलीपुरम का तट मंदिर किस पल्लव राजा ने बनवाया?",
+   "options": [
+    "महेंद्रवर्मन प्रथम",
+    "नरसिंहवर्मन द्वितीय",
+    "सिंहविष्णु",
+    "अपराजित"
+   ],
+   "explanation": "उसे राजसिंह भी कहते थे। उसने कांची का कैलाशनाथ मंदिर भी बनवाया।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਬਲੀਪੁਰਮ ਦਾ ਤੱਟ ਮੰਦਰ ਕਿਹੜੇ ਪੱਲਵ ਰਾਜੇ ਨੇ ਬਣਵਾਇਆ?",
+   "options": [
+    "ਮਹੇਂਦਰਵਰਮਨ ਪਹਿਲਾ",
+    "ਨਰਸਿੰਹਵਰਮਨ ਦੂਜਾ",
+    "ਸਿੰਘਵਿਸ਼ਨੂੰ",
+    "ਅਪਰਾਜਿਤ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਰਾਜਸਿੰਘ ਵੀ ਕਹਿੰਦੇ ਸਨ। ਉਸ ਨੇ ਕਾਂਚੀ ਦਾ ਕੈਲਾਸ਼ਨਾਥ ਮੰਦਰ ਵੀ ਬਣਵਾਇਆ।"
   }
  },
  "HIS-CP007-V1-035": {
@@ -2089,14 +4032,69 @@
    "explanation": "ਇਹ ਪਰਾਂਤਕ ਪਹਿਲੇ ਦੇ ਸਮੇਂ ਦੇ ਹਨ ਅਤੇ ਪਰਚੀ ਕੱਢ ਕੇ ਪਿੰਡ ਦੀਆਂ ਕਮੇਟੀਆਂ ਚੁਣਨ ਬਾਰੇ ਦੱਸਦੇ ਹਨ।"
   }
  },
- "HIS-CP007-V1-049": {
+ "HIS-CP007-V1-046": {
   "en": {
-   "explanation": "The early Chalukyas were displaced by the Rashtrakutas, while declining Pallava authority was followed by the rise of the Imperial Cholas."
+   "stem": "Rajendra I sent a naval expedition against which kingdom of Southeast Asia?",
+   "options": [
+    "Champa",
+    "Khmer",
+    "Majapahit",
+    "Srivijaya"
+   ],
+   "explanation": "It controlled the sea route between India and China."
   },
   "hi": {
-   "explanation": "प्रारंभिक चालुक्यों के बाद राष्ट्रकूट उभरे, जबकि कमजोर होती पल्लव सत्ता के बाद साम्राज्यवादी चोलों का उदय हुआ।"
+   "stem": "राजेंद्र प्रथम ने दक्षिण-पूर्व एशिया के किस राज्य पर नौसैनिक अभियान भेजा?",
+   "options": [
+    "चंपा",
+    "खमेर",
+    "मजपहित",
+    "श्रीविजय"
+   ],
+   "explanation": "भारत और चीन के बीच का समुद्री मार्ग इसके नियंत्रण में था।"
   },
-  "pa": {}
+  "pa": {
+   "stem": "ਰਾਜੇਂਦਰ ਪਹਿਲੇ ਨੇ ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ ਦੇ ਕਿਹੜੇ ਰਾਜ ਉੱਤੇ ਜਲ ਸੈਨਾ ਭੇਜੀ?",
+   "options": [
+    "ਚੰਪਾ",
+    "ਖਮੇਰ",
+    "ਮਜਾਪਹਿਤ",
+    "ਸ੍ਰੀਵਿਜੈ"
+   ],
+   "explanation": "ਭਾਰਤ ਅਤੇ ਚੀਨ ਵਿਚਕਾਰਲਾ ਸਮੁੰਦਰੀ ਰਸਤਾ ਇਸ ਦੇ ਕਬਜ਼ੇ ਵਿੱਚ ਸੀ।"
+  }
+ },
+ "HIS-CP007-V1-049": {
+  "en": {
+   "explanation": "It is one of the 'Great Living Chola Temples'.",
+   "stem": "Which Chola king built the Airavatesvara temple at Darasuram?",
+   "options": [
+    "Rajaraja II",
+    "Rajaraja I",
+    "Rajendra I",
+    "Vijayalaya"
+   ]
+  },
+  "hi": {
+   "explanation": "यह 'महान जीवंत चोल मंदिरों' में से एक है।",
+   "stem": "दारासुरम का ऐरावतेश्वर मंदिर किस चोल राजा ने बनवाया?",
+   "options": [
+    "राजराज द्वितीय",
+    "राजराज प्रथम",
+    "राजेंद्र प्रथम",
+    "विजयालय"
+   ]
+  },
+  "pa": {
+   "stem": "ਦਾਰਾਸੁਰਮ ਦਾ ਐਰਾਵਤੇਸ਼ਵਰ ਮੰਦਰ ਕਿਹੜੇ ਚੋਲ ਰਾਜੇ ਨੇ ਬਣਵਾਇਆ?",
+   "options": [
+    "ਰਾਜਰਾਜ ਦੂਜਾ",
+    "ਰਾਜਰਾਜ ਪਹਿਲਾ",
+    "ਰਾਜੇਂਦਰ ਪਹਿਲਾ",
+    "ਵਿਜਯਾਲਯ"
+   ],
+   "explanation": "ਇਹ 'ਮਹਾਨ ਜਿਉਂਦੇ ਚੋਲ ਮੰਦਰਾਂ' ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+  }
  },
  "HIS-CP007-V1-050": {
   "en": {
@@ -2128,6 +4126,38 @@
     "ਅਮੋਘਵਰਸ਼ ਪਹਿਲਾ"
    ],
    "explanation": "ਇਹ ਕੰਨੜ ਕਾਵਿ-ਸ਼ਾਸਤਰ ਦਾ ਸਭ ਤੋਂ ਪੁਰਾਣਾ ਬਚਿਆ ਗ੍ਰੰਥ ਹੈ। ਅਮੋਘਵਰਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਮਾਨਯਖੇਟ ਸੀ।"
+  }
+ },
+ "HIS-CP007-V1-051": {
+  "en": {
+   "stem": "Which Rashtrakuta king defeated the Cholas in the Battle of Takkolam in 949 CE?",
+   "options": [
+    "Dantidurga",
+    "Amoghavarsha I",
+    "Krishna III",
+    "Govinda III"
+   ],
+   "explanation": "The Chola prince Rajaditya died in this battle."
+  },
+  "hi": {
+   "stem": "949 ई. के तक्कोलम के युद्ध में किस राष्ट्रकूट राजा ने चोलों को हराया?",
+   "options": [
+    "दंतिदुर्ग",
+    "अमोघवर्ष प्रथम",
+    "कृष्ण तृतीय",
+    "गोविंद तृतीय"
+   ],
+   "explanation": "इस युद्ध में चोल राजकुमार राजादित्य मारा गया।"
+  },
+  "pa": {
+   "stem": "949 ਈ. ਦੀ ਤੱਕੋਲਮ ਦੀ ਲੜਾਈ ਵਿੱਚ ਕਿਹੜੇ ਰਾਸ਼ਟਰਕੂਟ ਰਾਜੇ ਨੇ ਚੋਲਾਂ ਨੂੰ ਹਰਾਇਆ?",
+   "options": [
+    "ਦੰਤੀਦੁਰਗ",
+    "ਅਮੋਘਵਰਸ਼ ਪਹਿਲਾ",
+    "ਕ੍ਰਿਸ਼ਨ ਤੀਜਾ",
+    "ਗੋਵਿੰਦ ਤੀਜਾ"
+   ],
+   "explanation": "ਇਸ ਲੜਾਈ ਵਿੱਚ ਚੋਲ ਰਾਜਕੁਮਾਰ ਰਾਜਾਦਿੱਤ ਮਾਰਿਆ ਗਿਆ।"
   }
  },
  "HIS-CP007-V1-052": {
@@ -2226,6 +4256,102 @@
    "explanation": "ਉਸਨੇ ਪਾਂਡਯ ਇਲਾਕੇ ਵਿੱਚ ਮੋਤੀ ਕੱਢਣ ਅਤੇ ਘੋੜਿਆਂ ਦੇ ਵਪਾਰ ਬਾਰੇ ਲਿਖਿਆ।"
   }
  },
+ "HIS-CP007-V1-055": {
+  "en": {
+   "stem": "Which Chola king was called 'Sungam Tavirtta', the one who abolished tolls?",
+   "options": [
+    "Rajendra I",
+    "Parantaka I",
+    "Kulottunga I",
+    "Vijayalaya"
+   ],
+   "explanation": "He united the Chola and the Eastern Chalukya kingdoms."
+  },
+  "hi": {
+   "stem": "'शुंगम तविर्त', अर्थात चुंगी हटाने वाला, किस चोल राजा को कहा गया?",
+   "options": [
+    "राजेंद्र प्रथम",
+    "परांतक प्रथम",
+    "कुलोत्तुंग प्रथम",
+    "विजयालय"
+   ],
+   "explanation": "उसने चोल और पूर्वी चालुक्य राज्यों को मिलाया।"
+  },
+  "pa": {
+   "stem": "'ਸੁੰਗਮ ਤਵਿਰਤ', ਭਾਵ ਚੁੰਗੀ ਹਟਾਉਣ ਵਾਲਾ, ਕਿਹੜੇ ਚੋਲ ਰਾਜੇ ਨੂੰ ਕਿਹਾ ਗਿਆ?",
+   "options": [
+    "ਰਾਜੇਂਦਰ ਪਹਿਲਾ",
+    "ਪਰਾਂਤਕ ਪਹਿਲਾ",
+    "ਕੁਲੋੱਤੁੰਗ ਪਹਿਲਾ",
+    "ਵਿਜਯਾਲਯ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਚੋਲ ਅਤੇ ਪੂਰਬੀ ਚਾਲੁਕਿਆ ਰਾਜਾਂ ਨੂੰ ਮਿਲਾਇਆ।"
+  }
+ },
+ "HIS-CP007-V1-058": {
+  "en": {
+   "stem": "What were the provinces of the Chola Empire called?",
+   "options": [
+    "Bhuktis",
+    "Subas",
+    "Tarafs",
+    "Mandalams"
+   ],
+   "explanation": "Each was divided into valanadus and nadus."
+  },
+  "hi": {
+   "stem": "चोल साम्राज्य के प्रांत क्या कहलाते थे?",
+   "options": [
+    "भुक्ति",
+    "सूबा",
+    "तरफ",
+    "मंडलम"
+   ],
+   "explanation": "हर मंडलम वलनाडु और नाडु में बँटा था।"
+  },
+  "pa": {
+   "stem": "ਚੋਲ ਸਾਮਰਾਜ ਦੇ ਸੂਬੇ ਕੀ ਕਹਾਉਂਦੇ ਸਨ?",
+   "options": [
+    "ਭੁਕਤੀ",
+    "ਸਰਕਾਰ",
+    "ਤਰਫ਼",
+    "ਮੰਡਲਮ"
+   ],
+   "explanation": "ਹਰ ਮੰਡਲਮ ਵਲਨਾਡੁ ਅਤੇ ਨਾਡੁ ਵਿੱਚ ਵੰਡਿਆ ਸੀ।"
+  }
+ },
+ "HIS-CP007-V1-059": {
+  "en": {
+   "stem": "Rajendra I completed the Chola conquest of which island?",
+   "options": [
+    "Java",
+    "Bali",
+    "Sri Lanka",
+    "Madagascar"
+   ],
+   "explanation": "Rajaraja I had earlier taken its northern part."
+  },
+  "hi": {
+   "stem": "राजेंद्र प्रथम ने किस द्वीप की चोल विजय पूरी की?",
+   "options": [
+    "जावा",
+    "बाली",
+    "श्रीलंका",
+    "मेडागास्कर"
+   ],
+   "explanation": "इसका उत्तरी भाग राजराज प्रथम पहले ही ले चुका था।"
+  },
+  "pa": {
+   "stem": "ਰਾਜੇਂਦਰ ਪਹਿਲੇ ਨੇ ਕਿਹੜੇ ਟਾਪੂ ਦੀ ਚੋਲ ਜਿੱਤ ਪੂਰੀ ਕੀਤੀ?",
+   "options": [
+    "ਜਾਵਾ",
+    "ਬਾਲੀ",
+    "ਸ੍ਰੀਲੰਕਾ",
+    "ਮੈਡਾਗਾਸਕਰ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਉੱਤਰੀ ਹਿੱਸਾ ਰਾਜਰਾਜ ਪਹਿਲਾ ਪਹਿਲਾਂ ਹੀ ਲੈ ਚੁੱਕਾ ਸੀ।"
+  }
+ },
  "HIS-CP007-V1-060": {
   "en": {
    "explanation": "All three statements are correct: sabha was linked mainly with Brahmana villages, Ur with non-Brahmana settlements, and Chola bronzes are famous for Nataraja images."
@@ -2269,6 +4395,38 @@
    "explanation": "ਐਬਕ ਨੇ ਪਹਿਲੀ ਮੰਜ਼ਲ ਬਣਵਾਈ। ਬਿਜਲੀ ਡਿੱਗਣ ਨਾਲ ਹੋਏ ਨੁਕਸਾਨ ਤੋਂ ਬਾਅਦ ਫ਼ਿਰੋਜ਼ ਸ਼ਾਹ ਤੁਗਲਕ ਨੇ ਉੱਪਰਲਾ ਹਿੱਸਾ ਮੁਰੰਮਤ ਕਰਵਾਇਆ।"
   }
  },
+ "HIS-CP008-V1-010": {
+  "en": {
+   "stem": "Which Persian festival did Balban introduce at the Delhi court?",
+   "options": [
+    "Muharram",
+    "Shab-e-Barat",
+    "Basant",
+    "Navroz"
+   ],
+   "explanation": "He copied Persian customs to raise the dignity of the crown."
+  },
+  "hi": {
+   "stem": "बलबन ने दिल्ली दरबार में कौन-सा फारसी त्योहार शुरू किया?",
+   "options": [
+    "मुहर्रम",
+    "शब-ए-बरात",
+    "बसंत",
+    "नवरोज"
+   ],
+   "explanation": "उसने राजपद की गरिमा बढ़ाने के लिए फारसी रीतियाँ अपनाईं।"
+  },
+  "pa": {
+   "stem": "ਬਲਬਨ ਨੇ ਦਿੱਲੀ ਦਰਬਾਰ ਵਿੱਚ ਕਿਹੜਾ ਫ਼ਾਰਸੀ ਤਿਉਹਾਰ ਸ਼ੁਰੂ ਕੀਤਾ?",
+   "options": [
+    "ਮੁਹੱਰਮ",
+    "ਸ਼ਬ-ਏ-ਬਰਾਤ",
+    "ਬਸੰਤ",
+    "ਨਵਰੋਜ਼"
+   ],
+   "explanation": "ਉਸ ਨੇ ਗੱਦੀ ਦੀ ਸ਼ਾਨ ਵਧਾਉਣ ਲਈ ਫ਼ਾਰਸੀ ਰੀਤਾਂ ਅਪਣਾਈਆਂ।"
+  }
+ },
  "HIS-CP008-V1-011": {
   "en": {
    "options": [
@@ -2306,6 +4464,38 @@
    "explanation": "ਅਲਾਉੱਦੀਨ ਖਿਲਜੀ ਨੇ 1301 ਵਿੱਚ ਰਣਥੰਭੌਰ ਉੱਤੇ ਕਬਜ਼ਾ ਕੀਤਾ ਅਤੇ 1303 ਵਿੱਚ ਚਿੱਤੌੜ ਜਿੱਤਿਆ।"
   }
  },
+ "HIS-CP008-V1-019": {
+  "en": {
+   "stem": "What was the 'Sarai-i-Adl' set up by Alauddin Khalji?",
+   "options": [
+    "A court of law",
+    "A guest house",
+    "A cloth market",
+    "A mint"
+   ],
+   "explanation": "Prices of cloth, sugar and oil were fixed there."
+  },
+  "hi": {
+   "stem": "अलाउद्दीन खिलजी का बनाया 'सराय-ए-अदल' क्या था?",
+   "options": [
+    "न्यायालय",
+    "अतिथि गृह",
+    "कपड़े का बाजार",
+    "टकसाल"
+   ],
+   "explanation": "वहाँ कपड़े, चीनी और तेल के दाम तय थे।"
+  },
+  "pa": {
+   "stem": "ਅਲਾਉੱਦੀਨ ਖ਼ਲਜੀ ਦਾ ਬਣਾਇਆ 'ਸਰਾਏ-ਏ-ਅਦਲ' ਕੀ ਸੀ?",
+   "options": [
+    "ਕਚਹਿਰੀ",
+    "ਮਹਿਮਾਨ ਘਰ",
+    "ਕੱਪੜੇ ਦੀ ਮੰਡੀ",
+    "ਟਕਸਾਲ"
+   ],
+   "explanation": "ਉੱਥੇ ਕੱਪੜੇ, ਖੰਡ ਅਤੇ ਤੇਲ ਦੇ ਭਾਅ ਮਿੱਥੇ ਹੋਏ ਸਨ।"
+  }
+ },
  "HIS-CP008-V1-022": {
   "en": {
    "stem": "Who built the Alai Darwaza in the Qutb complex?",
@@ -2338,13 +4528,68 @@
    "explanation": "ਇਹ 1311 ਵਿੱਚ ਕੁੱਵਤ-ਉਲ-ਇਸਲਾਮ ਮਸਜਿਦ ਦੇ ਦਰਵਾਜ਼ੇ ਵਜੋਂ ਬਣਿਆ।"
   }
  },
- "HIS-CP008-V1-025": {
-  "en": {},
+ "HIS-CP008-V1-024": {
+  "en": {
+   "stem": "The tax 'charai' of Alauddin Khalji was levied on what?",
+   "options": [
+    "Houses",
+    "Milch cattle",
+    "Marriages",
+    "Salt"
+   ],
+   "explanation": "The house tax was called 'ghari'."
+  },
   "hi": {
-   "explanation": "गयासुद्दीन तुगलक ने तुगलक वंश की स्थापना की, मुहम्मद तुगलक ने दीवान-ए-कोही बनाया और फिरोज तुगलक उसका उत्तराधिकारी बना।"
+   "stem": "अलाउद्दीन खिलजी का 'चराई' कर किस पर लगता था?",
+   "options": [
+    "मकानों पर",
+    "दुधारू पशुओं पर",
+    "विवाह पर",
+    "नमक पर"
+   ],
+   "explanation": "मकान पर लगने वाला कर 'घरी' कहलाता था।"
   },
   "pa": {
-   "explanation": "ਗਿਆਸੁੱਦੀਨ ਤੁਗਲਕ ਨੇ ਤੁਗਲਕ ਵੰਸ਼ ਦੀ ਸਥਾਪਨਾ ਕੀਤੀ, ਮੁਹੰਮਦ ਤੁਗਲਕ ਨੇ ਦੀਵਾਨ-ਏ-ਕੋਹੀ ਬਣਾਇਆ ਅਤੇ ਫ਼ਿਰੋਜ਼ ਤੁਗਲਕ ਉਸਦਾ ਉੱਤਰਾਧਿਕਾਰੀ ਬਣਿਆ।"
+   "stem": "ਅਲਾਉੱਦੀਨ ਖ਼ਲਜੀ ਦਾ 'ਚਰਾਈ' ਕਰ ਕਿਸ ਉੱਤੇ ਲੱਗਦਾ ਸੀ?",
+   "options": [
+    "ਮਕਾਨਾਂ ਉੱਤੇ",
+    "ਦੁਧਾਰੂ ਪਸ਼ੂਆਂ ਉੱਤੇ",
+    "ਵਿਆਹ ਉੱਤੇ",
+    "ਲੂਣ ਉੱਤੇ"
+   ],
+   "explanation": "ਮਕਾਨ ਉੱਤੇ ਲੱਗਣ ਵਾਲਾ ਕਰ 'ਘਰੀ' ਕਹਾਉਂਦਾ ਸੀ।"
+  }
+ },
+ "HIS-CP008-V1-025": {
+  "en": {
+   "stem": "Who built the fort city of Tughlaqabad near Delhi?",
+   "options": [
+    "Ghiyasuddin Tughlaq",
+    "Muhammad bin Tughlaq",
+    "Firuz Shah Tughlaq",
+    "Alauddin Khalji"
+   ],
+   "explanation": "He founded the Tughlaq dynasty in 1320."
+  },
+  "hi": {
+   "explanation": "उसने 1320 में तुगलक वंश की स्थापना की।",
+   "stem": "दिल्ली के पास तुगलकाबाद का किला-नगर किसने बनवाया?",
+   "options": [
+    "गयासुद्दीन तुगलक",
+    "मुहम्मद बिन तुगलक",
+    "फिरोजशाह तुगलक",
+    "अलाउद्दीन खिलजी"
+   ]
+  },
+  "pa": {
+   "explanation": "ਉਸ ਨੇ 1320 ਵਿੱਚ ਤੁਗਲਕ ਵੰਸ਼ ਕਾਇਮ ਕੀਤਾ।",
+   "stem": "ਦਿੱਲੀ ਦੇ ਕੋਲ ਤੁਗਲਕਾਬਾਦ ਦਾ ਕਿਲ੍ਹਾ-ਸ਼ਹਿਰ ਕਿਸ ਨੇ ਬਣਵਾਇਆ?",
+   "options": [
+    "ਗਿਆਸੁੱਦੀਨ ਤੁਗਲਕ",
+    "ਮੁਹੰਮਦ ਬਿਨ ਤੁਗਲਕ",
+    "ਫ਼ਿਰੋਜ਼ ਸ਼ਾਹ ਤੁਗਲਕ",
+    "ਅਲਾਉੱਦੀਨ ਖ਼ਲਜੀ"
+   ]
   }
  },
  "HIS-CP008-V1-026": {
@@ -2377,6 +4622,70 @@
     "ਮੁਹੰਮਦ ਬਿਨ ਤੁਗਲਕ"
    ],
    "explanation": "ਸੁਲਤਾਨ ਨੇ ਉਸਨੂੰ ਦਿੱਲੀ ਦਾ ਕਾਜ਼ੀ ਬਣਾਇਆ। ਉਸਦੀ ਯਾਤਰਾ ਦੀ ਕਿਤਾਬ ਦਾ ਨਾਮ ਰਿਹਲਾ ਹੈ।"
+  }
+ },
+ "HIS-CP008-V1-037": {
+  "en": {
+   "stem": "Which Sultan set up the Diwan-i-Bandagan, a department of slaves?",
+   "options": [
+    "Firuz Shah Tughlaq",
+    "Iltutmish",
+    "Balban",
+    "Bahlol Lodi"
+   ],
+   "explanation": "He is said to have had about 1,80,000 slaves."
+  },
+  "hi": {
+   "stem": "गुलामों का विभाग 'दीवान-ए-बंदगान' किस सुल्तान ने बनाया?",
+   "options": [
+    "फिरोजशाह तुगलक",
+    "इल्तुतमिश",
+    "बलबन",
+    "बहलोल लोदी"
+   ],
+   "explanation": "कहा जाता है कि उसके पास लगभग 1,80,000 गुलाम थे।"
+  },
+  "pa": {
+   "stem": "ਗੁਲਾਮਾਂ ਦਾ ਵਿਭਾਗ 'ਦੀਵਾਨ-ਏ-ਬੰਦਗਾਨ' ਕਿਹੜੇ ਸੁਲਤਾਨ ਨੇ ਬਣਾਇਆ?",
+   "options": [
+    "ਫ਼ਿਰੋਜ਼ ਸ਼ਾਹ ਤੁਗਲਕ",
+    "ਇਲਤੁਤਮਿਸ਼",
+    "ਬਲਬਨ",
+    "ਬਹਿਲੋਲ ਲੋਧੀ"
+   ],
+   "explanation": "ਕਿਹਾ ਜਾਂਦਾ ਹੈ ਕਿ ਉਸ ਕੋਲ ਲਗਭਗ 1,80,000 ਗੁਲਾਮ ਸਨ।"
+  }
+ },
+ "HIS-CP008-V1-039": {
+  "en": {
+   "stem": "Who wrote Tarikh-i-Firuz Shahi and lived at the court of Muhammad bin Tughlaq?",
+   "options": [
+    "Amir Khusrau",
+    "Minhaj-us-Siraj",
+    "Ziauddin Barani",
+    "Hasan Nizami"
+   ],
+   "explanation": "He also wrote Fatawa-i-Jahandari on the duties of a ruler."
+  },
+  "hi": {
+   "stem": "'तारीख-ए-फिरोजशाही' किसने लिखी, जो मुहम्मद बिन तुगलक के दरबार में रहे?",
+   "options": [
+    "अमीर खुसरो",
+    "मिनहाज-उस-सिराज",
+    "जियाउद्दीन बरनी",
+    "हसन निजामी"
+   ],
+   "explanation": "उन्होंने शासक के कर्तव्यों पर 'फतवा-ए-जहाँदारी' भी लिखी।"
+  },
+  "pa": {
+   "stem": "'ਤਾਰੀਖ਼-ਏ-ਫਿਰੋਜ਼ਸ਼ਾਹੀ' ਕਿਸ ਨੇ ਲਿਖੀ, ਜੋ ਮੁਹੰਮਦ ਬਿਨ ਤੁਗਲਕ ਦੇ ਦਰਬਾਰ ਵਿੱਚ ਰਹੇ?",
+   "options": [
+    "ਅਮੀਰ ਖ਼ੁਸਰੋ",
+    "ਮਿਨਹਾਜ-ਉਸ-ਸਿਰਾਜ",
+    "ਜ਼ਿਆਉੱਦੀਨ ਬਰਨੀ",
+    "ਹਸਨ ਨਿਜ਼ਾਮੀ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੇ ਸ਼ਾਸਕ ਦੇ ਫ਼ਰਜ਼ਾਂ ਬਾਰੇ 'ਫ਼ਤਵਾ-ਏ-ਜਹਾਂਦਾਰੀ' ਵੀ ਲਿਖੀ।"
   }
  },
  "HIS-CP008-V1-041": {
@@ -2539,6 +4848,134 @@
    "explanation": "ਇਲਤੁਤਮਿਸ਼ ਨੇ ਖ਼ਵਾਰਿਜ਼ਮ ਦੇ ਸ਼ਹਿਜ਼ਾਦੇ ਜਲਾਲੁੱਦੀਨ ਨੂੰ ਪਨਾਹ ਨਹੀਂ ਦਿੱਤੀ ਅਤੇ ਦਿੱਲੀ ਨੂੰ ਮੰਗੋਲ ਹਮਲੇ ਤੋਂ ਬਚਾਇਆ।"
   }
  },
+ "HIS-CP008-V1-050": {
+  "en": {
+   "stem": "Which Sultan used the title 'Sikandar-i-Sani' (Second Alexander) on his coins?",
+   "options": [
+    "Balban",
+    "Sikandar Lodi",
+    "Iltutmish",
+    "Alauddin Khalji"
+   ],
+   "explanation": "He planned to conquer the world like Alexander."
+  },
+  "hi": {
+   "stem": "किस सुल्तान ने अपने सिक्कों पर 'सिकंदर-ए-सानी' (दूसरा सिकंदर) उपाधि लिखवाई?",
+   "options": [
+    "बलबन",
+    "सिकंदर लोदी",
+    "इल्तुतमिश",
+    "अलाउद्दीन खिलजी"
+   ],
+   "explanation": "वह सिकंदर की तरह विश्व जीतना चाहता था।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਸੁਲਤਾਨ ਨੇ ਆਪਣੇ ਸਿੱਕਿਆਂ ਉੱਤੇ 'ਸਿਕੰਦਰ-ਏ-ਸਾਨੀ' (ਦੂਜਾ ਸਿਕੰਦਰ) ਲਿਖਵਾਇਆ?",
+   "options": [
+    "ਬਲਬਨ",
+    "ਸਿਕੰਦਰ ਲੋਧੀ",
+    "ਇਲਤੁਤਮਿਸ਼",
+    "ਅਲਾਉੱਦੀਨ ਖ਼ਲਜੀ"
+   ],
+   "explanation": "ਉਹ ਸਿਕੰਦਰ ਵਾਂਗ ਦੁਨੀਆ ਜਿੱਤਣਾ ਚਾਹੁੰਦਾ ਸੀ।"
+  }
+ },
+ "HIS-CP008-V1-051": {
+  "en": {
+   "stem": "What was the original name of Muhammad bin Tughlaq?",
+   "options": [
+    "Ghazi Malik",
+    "Ali Gurshasp",
+    "Jauna Khan",
+    "Farid Khan"
+   ],
+   "explanation": "He was also called Ulugh Khan. Ghazi Malik was his father."
+  },
+  "hi": {
+   "stem": "मुहम्मद बिन तुगलक का मूल नाम क्या था?",
+   "options": [
+    "गाजी मलिक",
+    "अली गुरशास्प",
+    "जौना खाँ",
+    "फरीद खाँ"
+   ],
+   "explanation": "उसे उलुग खाँ भी कहते थे। गाजी मलिक उसके पिता थे।"
+  },
+  "pa": {
+   "stem": "ਮੁਹੰਮਦ ਬਿਨ ਤੁਗਲਕ ਦਾ ਅਸਲ ਨਾਮ ਕੀ ਸੀ?",
+   "options": [
+    "ਗ਼ਾਜ਼ੀ ਮਲਿਕ",
+    "ਅਲੀ ਗੁਰਸ਼ਾਸਪ",
+    "ਜੌਨਾ ਖ਼ਾਨ",
+    "ਫ਼ਰੀਦ ਖ਼ਾਨ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਉਲੁਗ ਖ਼ਾਨ ਵੀ ਕਹਿੰਦੇ ਸਨ। ਗ਼ਾਜ਼ੀ ਮਲਿਕ ਉਸ ਦਾ ਪਿਤਾ ਸੀ।"
+  }
+ },
+ "HIS-CP008-V1-052": {
+  "en": {
+   "stem": "What did 'khams' mean under the Delhi Sultanate?",
+   "options": [
+    "A tax on irrigation",
+    "A share of war booty",
+    "A tax on houses",
+    "A grant to scholars"
+   ],
+   "explanation": "The state's share was fixed by Islamic law at one-fifth."
+  },
+  "hi": {
+   "stem": "दिल्ली सल्तनत में 'खम्स' का क्या अर्थ था?",
+   "options": [
+    "सिंचाई पर कर",
+    "युद्ध की लूट में राज्य का हिस्सा",
+    "मकान कर",
+    "विद्वानों को अनुदान"
+   ],
+   "explanation": "इस्लामी कानून में यह लूट का पाँचवाँ भाग था।"
+  },
+  "pa": {
+   "stem": "ਦਿੱਲੀ ਸਲਤਨਤ ਵਿੱਚ 'ਖ਼ਮਸ' ਦਾ ਕੀ ਅਰਥ ਸੀ?",
+   "options": [
+    "ਸਿੰਜਾਈ ਉੱਤੇ ਕਰ",
+    "ਜੰਗ ਦੀ ਲੁੱਟ ਵਿੱਚ ਰਾਜ ਦਾ ਹਿੱਸਾ",
+    "ਮਕਾਨ ਕਰ",
+    "ਵਿਦਵਾਨਾਂ ਨੂੰ ਦਿੱਤੀ ਗ੍ਰਾਂਟ"
+   ],
+   "explanation": "ਇਸਲਾਮੀ ਕਾਨੂੰਨ ਵਿੱਚ ਇਹ ਲੁੱਟ ਦਾ ਪੰਜਵਾਂ ਹਿੱਸਾ ਸੀ।"
+  }
+ },
+ "HIS-CP008-V1-054": {
+  "en": {
+   "stem": "Who was the Sultan of Delhi when Timur invaded in 1398?",
+   "options": [
+    "Firuz Shah Tughlaq",
+    "Khizr Khan",
+    "Ibrahim Lodi",
+    "Nasiruddin Mahmud Tughlaq"
+   ],
+   "explanation": "He was the last ruler of the Tughlaq dynasty."
+  },
+  "hi": {
+   "stem": "1398 में तैमूर के आक्रमण के समय दिल्ली का सुल्तान कौन था?",
+   "options": [
+    "फिरोजशाह तुगलक",
+    "खिज्र खाँ",
+    "इब्राहिम लोदी",
+    "नासिरुद्दीन महमूद तुगलक"
+   ],
+   "explanation": "वह तुगलक वंश का अंतिम शासक था।"
+  },
+  "pa": {
+   "stem": "1398 ਵਿੱਚ ਤੈਮੂਰ ਦੇ ਹਮਲੇ ਵੇਲੇ ਦਿੱਲੀ ਦਾ ਸੁਲਤਾਨ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਫ਼ਿਰੋਜ਼ ਸ਼ਾਹ ਤੁਗਲਕ",
+    "ਖਿਜ਼ਰ ਖ਼ਾਨ",
+    "ਇਬਰਾਹੀਮ ਲੋਧੀ",
+    "ਨਾਸਿਰੁੱਦੀਨ ਮਹਿਮੂਦ ਤੁਗਲਕ"
+   ],
+   "explanation": "ਉਹ ਤੁਗਲਕ ਵੰਸ਼ ਦਾ ਆਖ਼ਰੀ ਸ਼ਾਸਕ ਸੀ।"
+  }
+ },
  "HIS-CP009-V1-002": {
   "en": {},
   "hi": {
@@ -2610,6 +5047,70 @@
     "1576"
    ],
    "explanation": "ਦੱਖਣ ਦੀਆਂ ਸਲਤਨਤਾਂ ਨੇ ਮਿਲ ਕੇ ਵਿਜੈਨਗਰ ਦੇ ਰਾਮ ਰਾਏ ਨੂੰ ਹਰਾਇਆ ਅਤੇ ਰਾਜਧਾਨੀ ਤਬਾਹ ਕਰ ਦਿੱਤੀ ਗਈ।"
+  }
+ },
+ "HIS-CP009-V1-019": {
+  "en": {
+   "stem": "Which Vijayanagara ruler was called 'Andhra Bhoja'?",
+   "options": [
+    "Deva Raya II",
+    "Harihara I",
+    "Krishnadeva Raya",
+    "Rama Raya"
+   ],
+   "explanation": "He was a great patron of Telugu literature."
+  },
+  "hi": {
+   "stem": "किस विजयनगर शासक को 'आंध्र भोज' कहा गया?",
+   "options": [
+    "देवराय द्वितीय",
+    "हरिहर प्रथम",
+    "कृष्णदेव राय",
+    "राम राय"
+   ],
+   "explanation": "वह तेलुगु साहित्य का महान संरक्षक था।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਵਿਜੈਨਗਰ ਸ਼ਾਸਕ ਨੂੰ 'ਆਂਧਰਾ ਭੋਜ' ਕਿਹਾ ਗਿਆ?",
+   "options": [
+    "ਦੇਵ ਰਾਏ ਦੂਜਾ",
+    "ਹਰੀਹਰ ਪਹਿਲਾ",
+    "ਕ੍ਰਿਸ਼ਨਦੇਵ ਰਾਏ",
+    "ਰਾਮ ਰਾਏ"
+   ],
+   "explanation": "ਉਹ ਤੇਲਗੂ ਸਾਹਿਤ ਦਾ ਵੱਡਾ ਸਰਪ੍ਰਸਤ ਸੀ।"
+  }
+ },
+ "HIS-CP009-V1-020": {
+  "en": {
+   "stem": "Which Telugu work was written by Krishnadeva Raya?",
+   "options": [
+    "Manucharitram",
+    "Amuktamalyada",
+    "Kavirajamarga",
+    "Rajatarangini"
+   ],
+   "explanation": "It tells the story of Andal, the devotee of Vishnu."
+  },
+  "hi": {
+   "stem": "कृष्णदेव राय ने तेलुगु में कौन-सी रचना लिखी?",
+   "options": [
+    "मनुचरित्रम",
+    "आमुक्तमाल्यदा",
+    "कविराजमार्ग",
+    "राजतरंगिणी"
+   ],
+   "explanation": "इसमें विष्णु की भक्त आंडाल की कथा है।"
+  },
+  "pa": {
+   "stem": "ਕ੍ਰਿਸ਼ਨਦੇਵ ਰਾਏ ਨੇ ਤੇਲਗੂ ਵਿੱਚ ਕਿਹੜੀ ਰਚਨਾ ਲਿਖੀ?",
+   "options": [
+    "ਮਨੂਚਰਿਤਰਮ",
+    "ਅਮੁਕਤਮਾਲਯਦ",
+    "ਕਵੀਰਾਜਮਾਰਗ",
+    "ਰਾਜਤਰੰਗਿਣੀ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਵਿਸ਼ਨੂੰ ਦੀ ਭਗਤ ਆਂਡਾਲ ਦੀ ਕਹਾਣੀ ਹੈ।"
   }
  },
  "HIS-CP009-V1-021": {
@@ -2740,6 +5241,38 @@
    "explanation": "ਮੇਵਾੜ ਦੇ ਰਾਣਾ ਕੁੰਭਾ ਨੇ ਮਾਲਵਾ ਦੇ ਮਹਿਮੂਦ ਖ਼ਲਜੀ ਉੱਤੇ ਜਿੱਤ ਦੀ ਯਾਦ ਵਿੱਚ ਇਹ 1448 ਵਿੱਚ ਬਣਵਾਇਆ।"
   }
  },
+ "HIS-CP009-V1-028": {
+  "en": {
+   "stem": "What was the land given to military chiefs in Vijayanagara called?",
+   "options": [
+    "Khalisa",
+    "Amaram",
+    "Brahmadeya",
+    "Inam"
+   ],
+   "explanation": "The chief kept troops for the king in return."
+  },
+  "hi": {
+   "stem": "विजयनगर में सैनिक सरदारों को दी गई भूमि क्या कहलाती थी?",
+   "options": [
+    "खालिसा",
+    "अमरम",
+    "ब्रह्मदेय",
+    "इनाम"
+   ],
+   "explanation": "बदले में सरदार राजा के लिए सेना रखता था।"
+  },
+  "pa": {
+   "stem": "ਵਿਜੈਨਗਰ ਵਿੱਚ ਫੌਜੀ ਸਰਦਾਰਾਂ ਨੂੰ ਦਿੱਤੀ ਜ਼ਮੀਨ ਕੀ ਕਹਾਉਂਦੀ ਸੀ?",
+   "options": [
+    "ਖ਼ਾਲਸਾ ਜ਼ਮੀਨ",
+    "ਅਮਰਮ",
+    "ਬ੍ਰਹਮਦੇਯ",
+    "ਇਨਾਮ"
+   ],
+   "explanation": "ਬਦਲੇ ਵਿੱਚ ਸਰਦਾਰ ਰਾਜੇ ਲਈ ਫੌਜ ਰੱਖਦਾ ਸੀ।"
+  }
+ },
  "HIS-CP009-V1-029": {
   "en": {
    "stem": "The Persian envoy Abdur Razzaq visited Vijayanagara during whose reign?",
@@ -2772,6 +5305,294 @@
    "explanation": "ਉਹ 1443 ਵਿੱਚ ਆਇਆ। ਡੋਮਿੰਗੋ ਪੇਸ ਬਾਅਦ ਵਿੱਚ ਕ੍ਰਿਸ਼ਨਦੇਵ ਰਾਏ ਦੇ ਸਮੇਂ ਆਇਆ।"
   }
  },
+ "HIS-CP009-V1-031": {
+  "en": {
+   "stem": "The Raichur doab lies between which two rivers?",
+   "options": [
+    "Godavari and Krishna",
+    "Narmada and Tapi",
+    "Krishna and Tungabhadra",
+    "Kaveri and Vaigai"
+   ],
+   "explanation": "The Bahmani and Vijayanagara rulers fought over this fertile land."
+  },
+  "hi": {
+   "stem": "रायचूर दोआब किन दो नदियों के बीच है?",
+   "options": [
+    "गोदावरी और कृष्णा",
+    "नर्मदा और तापी",
+    "कृष्णा और तुंगभद्रा",
+    "कावेरी और वैगै"
+   ],
+   "explanation": "इस उपजाऊ भूमि के लिए बहमनी और विजयनगर शासक लड़े।"
+  },
+  "pa": {
+   "stem": "ਰਾਏਚੂਰ ਦੋਆਬ ਕਿਹੜੇ ਦੋ ਦਰਿਆਵਾਂ ਵਿਚਕਾਰ ਹੈ?",
+   "options": [
+    "ਗੋਦਾਵਰੀ ਅਤੇ ਕ੍ਰਿਸ਼ਨਾ",
+    "ਨਰਮਦਾ ਅਤੇ ਤਾਪੀ",
+    "ਕ੍ਰਿਸ਼ਨਾ ਅਤੇ ਤੁੰਗਭਦਰਾ",
+    "ਕਾਵੇਰੀ ਅਤੇ ਵੈਗਈ"
+   ],
+   "explanation": "ਇਸ ਉਪਜਾਊ ਜ਼ਮੀਨ ਲਈ ਬਹਿਮਨੀ ਅਤੇ ਵਿਜੈਨਗਰ ਸ਼ਾਸਕ ਲੜੇ।"
+  }
+ },
+ "HIS-CP009-V1-032": {
+  "en": {
+   "stem": "The famous stone chariot of Hampi stands in which temple?",
+   "options": [
+    "Virupaksha",
+    "Vittala",
+    "Hazara Rama",
+    "Brihadisvara"
+   ],
+   "explanation": "The chariot is shown on the ₹50 note."
+  },
+  "hi": {
+   "stem": "हम्पी का प्रसिद्ध पत्थर का रथ किस मंदिर में है?",
+   "options": [
+    "विरुपाक्ष",
+    "विट्ठल",
+    "हजारा राम",
+    "बृहदीश्वर"
+   ],
+   "explanation": "यह रथ ₹50 के नोट पर छपा है।"
+  },
+  "pa": {
+   "stem": "ਹੰਪੀ ਦਾ ਮਸ਼ਹੂਰ ਪੱਥਰ ਦਾ ਰੱਥ ਕਿਹੜੇ ਮੰਦਰ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਵਿਰੂਪਾਕਸ਼",
+    "ਵਿੱਠਲ",
+    "ਹਜ਼ਾਰਾ ਰਾਮ",
+    "ਬ੍ਰਿਹਦੀਸ਼ਵਰ"
+   ],
+   "explanation": "ਇਹ ਰੱਥ ₹50 ਦੇ ਨੋਟ ਉੱਤੇ ਛਪਿਆ ਹੈ।"
+  }
+ },
+ "HIS-CP009-V1-035": {
+  "en": {
+   "stem": "Into how many Deccan sultanates did the Bahmani kingdom break up?",
+   "options": [
+    "Three",
+    "Four",
+    "Five",
+    "Seven"
+   ],
+   "explanation": "They were Bijapur, Golconda, Ahmednagar, Bidar and Berar."
+  },
+  "hi": {
+   "stem": "बहमनी राज्य कितनी दक्कन सल्तनतों में बँटा?",
+   "options": [
+    "तीन",
+    "चार",
+    "पाँच",
+    "सात"
+   ],
+   "explanation": "ये थीं बीजापुर, गोलकुंडा, अहमदनगर, बीदर और बरार।"
+  },
+  "pa": {
+   "stem": "ਬਹਿਮਨੀ ਰਾਜ ਕਿੰਨੀਆਂ ਦੱਖਣੀ ਸਲਤਨਤਾਂ ਵਿੱਚ ਟੁੱਟਿਆ?",
+   "options": [
+    "ਤਿੰਨ",
+    "ਚਾਰ",
+    "ਪੰਜ",
+    "ਸੱਤ"
+   ],
+   "explanation": "ਇਹ ਸਨ ਬੀਜਾਪੁਰ, ਗੋਲਕੁੰਡਾ, ਅਹਿਮਦਨਗਰ, ਬੀਦਰ ਅਤੇ ਬਰਾਰ।"
+  }
+ },
+ "HIS-CP009-V1-037": {
+  "en": {
+   "stem": "Firuz Shah Tughlaq founded the city of Jaunpur in memory of whom?",
+   "options": [
+    "Muhammad bin Tughlaq",
+    "Ghiyasuddin Tughlaq",
+    "Malik Sarwar",
+    "Alauddin Khalji"
+   ],
+   "explanation": "His cousin Muhammad's early name was Jauna Khan."
+  },
+  "hi": {
+   "stem": "फिरोजशाह तुगलक ने जौनपुर नगर किसकी याद में बसाया?",
+   "options": [
+    "मुहम्मद बिन तुगलक",
+    "गयासुद्दीन तुगलक",
+    "मलिक सरवर",
+    "अलाउद्दीन खिलजी"
+   ],
+   "explanation": "उसके चचेरे भाई मुहम्मद का पहला नाम जौना खाँ था।"
+  },
+  "pa": {
+   "stem": "ਫ਼ਿਰੋਜ਼ ਸ਼ਾਹ ਤੁਗਲਕ ਨੇ ਜੌਨਪੁਰ ਸ਼ਹਿਰ ਕਿਸ ਦੀ ਯਾਦ ਵਿੱਚ ਵਸਾਇਆ?",
+   "options": [
+    "ਮੁਹੰਮਦ ਬਿਨ ਤੁਗਲਕ",
+    "ਗਿਆਸੁੱਦੀਨ ਤੁਗਲਕ",
+    "ਮਲਿਕ ਸਰਵਰ",
+    "ਅਲਾਉੱਦੀਨ ਖ਼ਲਜੀ"
+   ],
+   "explanation": "ਉਸ ਦੇ ਚਚੇਰੇ ਭਰਾ ਮੁਹੰਮਦ ਦਾ ਪਹਿਲਾ ਨਾਮ ਜੌਨਾ ਖ਼ਾਨ ਸੀ।"
+  }
+ },
+ "HIS-CP009-V1-038": {
+  "en": {
+   "stem": "Which medieval city was called the 'Shiraz of India'?",
+   "options": [
+    "Lahore",
+    "Gaur",
+    "Mandu",
+    "Jaunpur"
+   ],
+   "explanation": "It was a centre of learning under the Sharqi Sultans."
+  },
+  "hi": {
+   "stem": "मध्यकाल के किस नगर को 'भारत का शिराज' कहा गया?",
+   "options": [
+    "लाहौर",
+    "गौड़",
+    "मांडू",
+    "जौनपुर"
+   ],
+   "explanation": "शर्की सुल्तानों के समय यह शिक्षा का केंद्र था।"
+  },
+  "pa": {
+   "stem": "ਮੱਧਕਾਲ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੂੰ 'ਭਾਰਤ ਦਾ ਸ਼ੀਰਾਜ਼' ਕਿਹਾ ਗਿਆ?",
+   "options": [
+    "ਲਾਹੌਰ",
+    "ਗੌੜ",
+    "ਮਾਂਡੂ",
+    "ਜੌਨਪੁਰ"
+   ],
+   "explanation": "ਸ਼ਰਕੀ ਸੁਲਤਾਨਾਂ ਵੇਲੇ ਇਹ ਵਿੱਦਿਆ ਦਾ ਕੇਂਦਰ ਸੀ।"
+  }
+ },
+ "HIS-CP009-V1-040": {
+  "en": {
+   "stem": "The Nizam Shahi dynasty ruled which Deccan sultanate?",
+   "options": [
+    "Bijapur",
+    "Ahmednagar",
+    "Golconda",
+    "Berar"
+   ],
+   "explanation": "Chand Bibi defended its capital against the Mughals."
+  },
+  "hi": {
+   "stem": "निजामशाही वंश ने किस दक्कन सल्तनत पर शासन किया?",
+   "options": [
+    "बीजापुर",
+    "अहमदनगर",
+    "गोलकुंडा",
+    "बरार"
+   ],
+   "explanation": "चाँद बीबी ने मुगलों से इसकी राजधानी की रक्षा की।"
+  },
+  "pa": {
+   "stem": "ਨਿਜ਼ਾਮਸ਼ਾਹੀ ਵੰਸ਼ ਨੇ ਕਿਹੜੀ ਦੱਖਣੀ ਸਲਤਨਤ ਉੱਤੇ ਰਾਜ ਕੀਤਾ?",
+   "options": [
+    "ਬੀਜਾਪੁਰ",
+    "ਅਹਿਮਦਨਗਰ",
+    "ਗੋਲਕੁੰਡਾ",
+    "ਬਰਾਰ"
+   ],
+   "explanation": "ਚਾਂਦ ਬੀਬੀ ਨੇ ਮੁਗਲਾਂ ਤੋਂ ਇਸ ਦੀ ਰਾਜਧਾਨੀ ਦੀ ਰਾਖੀ ਕੀਤੀ।"
+  }
+ },
+ "HIS-CP009-V1-041": {
+  "en": {
+   "stem": "Which ruler is called the 'Akbar of Kashmir'?",
+   "options": [
+    "Zain-ul-Abidin",
+    "Shah Mir",
+    "Sikandar Shah",
+    "Yusuf Shah Chak"
+   ],
+   "explanation": "He followed religious tolerance and ended the jizya."
+  },
+  "hi": {
+   "stem": "'कश्मीर का अकबर' किस शासक को कहते हैं?",
+   "options": [
+    "जैन-उल-आबिदीन",
+    "शाह मीर",
+    "सिकंदर शाह",
+    "यूसुफ शाह चक"
+   ],
+   "explanation": "उसने धार्मिक सहनशीलता अपनाई और जजिया हटाया।"
+  },
+  "pa": {
+   "stem": "'ਕਸ਼ਮੀਰ ਦਾ ਅਕਬਰ' ਕਿਹੜੇ ਸ਼ਾਸਕ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਜ਼ੈਨ-ਉਲ-ਆਬਿਦੀਨ",
+    "ਸ਼ਾਹ ਮੀਰ",
+    "ਸਿਕੰਦਰ ਸ਼ਾਹ",
+    "ਯੂਸਫ਼ ਸ਼ਾਹ ਚੱਕ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਧਾਰਮਿਕ ਸਹਿਣਸ਼ੀਲਤਾ ਅਪਣਾਈ ਅਤੇ ਜਜ਼ੀਆ ਹਟਾਇਆ।"
+  }
+ },
+ "HIS-CP009-V1-042": {
+  "en": {
+   "stem": "Zain-ul-Abidin built the artificial island Zaina Lank in which lake?",
+   "options": [
+    "Dal",
+    "Nagin",
+    "Manasbal",
+    "Wular"
+   ],
+   "explanation": "It gave shelter to boats during storms."
+  },
+  "hi": {
+   "stem": "जैन-उल-आबिदीन ने कृत्रिम द्वीप 'जैना लंक' किस झील में बनवाया?",
+   "options": [
+    "डल",
+    "नगीन",
+    "मानसबल",
+    "वुलर"
+   ],
+   "explanation": "तूफान में नावें यहाँ शरण लेती थीं।"
+  },
+  "pa": {
+   "stem": "ਜ਼ੈਨ-ਉਲ-ਆਬਿਦੀਨ ਨੇ ਬਣਾਉਟੀ ਟਾਪੂ 'ਜ਼ੈਨਾ ਲੰਕ' ਕਿਹੜੀ ਝੀਲ ਵਿੱਚ ਬਣਵਾਇਆ?",
+   "options": [
+    "ਡਲ",
+    "ਨਗੀਨ",
+    "ਮਾਨਸਬਲ",
+    "ਵੁਲਰ"
+   ],
+   "explanation": "ਤੂਫ਼ਾਨ ਵੇਲੇ ਕਿਸ਼ਤੀਆਂ ਇੱਥੇ ਓਟ ਲੈਂਦੀਆਂ ਸਨ।"
+  }
+ },
+ "HIS-CP009-V1-043": {
+  "en": {
+   "stem": "Who built the Adina Mosque at Pandua in Bengal?",
+   "options": [
+    "Ilyas Shah",
+    "Hussain Shah",
+    "Sikandar Shah",
+    "Alivardi Khan"
+   ],
+   "explanation": "It was one of the largest mosques in the subcontinent."
+  },
+  "hi": {
+   "stem": "बंगाल के पंडुआ में अदीना मस्जिद किसने बनवाई?",
+   "options": [
+    "इलियास शाह",
+    "हुसैन शाह",
+    "सिकंदर शाह",
+    "अलीवर्दी खाँ"
+   ],
+   "explanation": "यह उपमहाद्वीप की सबसे बड़ी मस्जिदों में थी।"
+  },
+  "pa": {
+   "stem": "ਬੰਗਾਲ ਦੇ ਪੰਡੂਆ ਵਿੱਚ ਅਦੀਨਾ ਮਸਜਿਦ ਕਿਸ ਨੇ ਬਣਵਾਈ?",
+   "options": [
+    "ਇਲਿਆਸ ਸ਼ਾਹ",
+    "ਹੁਸੈਨ ਸ਼ਾਹ",
+    "ਸਿਕੰਦਰ ਸ਼ਾਹ",
+    "ਅਲੀਵਰਦੀ ਖ਼ਾਨ"
+   ],
+   "explanation": "ਇਹ ਉਪ-ਮਹਾਂਦੀਪ ਦੀਆਂ ਸਭ ਤੋਂ ਵੱਡੀਆਂ ਮਸਜਿਦਾਂ ਵਿੱਚੋਂ ਸੀ।"
+  }
+ },
  "HIS-CP009-V1-046": {
   "en": {
    "explanation": "Pandua and Gaur served as important capitals of medieval Bengal."
@@ -2781,23 +5602,229 @@
    "explanation": "ਪੰਡੂਆ ਅਤੇ ਗੌੜ ਮੱਧਕਾਲੀ ਬੰਗਾਲ ਦੀਆਂ ਮਹੱਤਵਪੂਰਨ ਰਾਜਧਾਨੀਆਂ ਸਨ।"
   }
  },
- "HIS-CP009-V1-050": {
+ "HIS-CP009-V1-048": {
   "en": {
-   "explanation": "Hasan Bahman Shah founded the Bahmani state, Harihara and Bukka are linked with Vijayanagara, and Ilyas Shah founded a Bengal dynasty."
+   "stem": "Which ruler of Gujarat founded the city of Ahmedabad in 1411?",
+   "options": [
+    "Mahmud Begarha",
+    "Ahmad Shah I",
+    "Muzaffar Shah",
+    "Bahadur Shah"
+   ],
+   "explanation": "He made it his capital in place of Patan."
   },
   "hi": {
-   "explanation": "हसन बहमन शाह बहमनी राज्य, हरिहर और बुक्का विजयनगर तथा इलियास शाह बंगाल से जुड़े हैं।"
+   "stem": "1411 में अहमदाबाद नगर गुजरात के किस शासक ने बसाया?",
+   "options": [
+    "महमूद बेगड़ा",
+    "अहमद शाह प्रथम",
+    "मुजफ्फर शाह",
+    "बहादुर शाह"
+   ],
+   "explanation": "उसने पाटन की जगह इसे राजधानी बनाया।"
   },
   "pa": {
-   "explanation": "ਹਸਨ ਬਹਮਨ ਸ਼ਾਹ ਬਹਮਨੀ ਰਾਜ, ਹਰਿਹਰ ਅਤੇ ਬੁੱਕਾ ਵਿਜਯਨਗਰ ਅਤੇ ਇਲਿਆਸ ਸ਼ਾਹ ਬੰਗਾਲ ਨਾਲ ਜੁੜੇ ਹਨ।"
+   "stem": "1411 ਵਿੱਚ ਅਹਿਮਦਾਬਾਦ ਸ਼ਹਿਰ ਗੁਜਰਾਤ ਦੇ ਕਿਹੜੇ ਸ਼ਾਸਕ ਨੇ ਵਸਾਇਆ?",
+   "options": [
+    "ਮਹਿਮੂਦ ਬੇਗੜਾ",
+    "ਅਹਿਮਦ ਸ਼ਾਹ ਪਹਿਲਾ",
+    "ਮੁਜ਼ੱਫ਼ਰ ਸ਼ਾਹ",
+    "ਬਹਾਦਰ ਸ਼ਾਹ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਪਾਟਨ ਦੀ ਥਾਂ ਇਸ ਨੂੰ ਰਾਜਧਾਨੀ ਬਣਾਇਆ।"
+  }
+ },
+ "HIS-CP009-V1-050": {
+  "en": {
+   "explanation": "Yusuf Adil Shah founded the dynasty.",
+   "stem": "The Adil Shahi dynasty ruled from which city?",
+   "options": [
+    "Bidar",
+    "Golconda",
+    "Daulatabad",
+    "Bijapur"
+   ]
+  },
+  "hi": {
+   "explanation": "यूसुफ आदिल शाह ने इस वंश की स्थापना की।",
+   "stem": "आदिलशाही वंश की राजधानी कौन-सी थी?",
+   "options": [
+    "बीदर",
+    "गोलकुंडा",
+    "दौलताबाद",
+    "बीजापुर"
+   ]
+  },
+  "pa": {
+   "explanation": "ਯੂਸਫ਼ ਆਦਿਲ ਸ਼ਾਹ ਨੇ ਇਹ ਵੰਸ਼ ਕਾਇਮ ਕੀਤਾ।",
+   "stem": "ਆਦਿਲਸ਼ਾਹੀ ਵੰਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਸੀ?",
+   "options": [
+    "ਬੀਦਰ",
+    "ਗੋਲਕੁੰਡਾ",
+    "ਦੌਲਤਾਬਾਦ",
+    "ਬੀਜਾਪੁਰ"
+   ]
+  }
+ },
+ "HIS-CP009-V1-051": {
+  "en": {
+   "stem": "The Italian traveller Nicolo Conti visited Vijayanagara during whose reign?",
+   "options": [
+    "Bukka I",
+    "Krishnadeva Raya",
+    "Deva Raya I",
+    "Achyuta Raya"
+   ],
+   "explanation": "He came around 1420."
+  },
+  "hi": {
+   "stem": "इतालवी यात्री निकोलो कोंटी किसके शासनकाल में विजयनगर आया?",
+   "options": [
+    "बुक्का प्रथम",
+    "कृष्णदेव राय",
+    "देवराय प्रथम",
+    "अच्युत राय"
+   ],
+   "explanation": "वह लगभग 1420 में आया।"
+  },
+  "pa": {
+   "stem": "ਇਤਾਲਵੀ ਯਾਤਰੀ ਨਿਕੋਲੋ ਕੌਂਟੀ ਕਿਸ ਦੇ ਰਾਜ ਵੇਲੇ ਵਿਜੈਨਗਰ ਆਇਆ?",
+   "options": [
+    "ਬੁੱਕਾ ਪਹਿਲਾ",
+    "ਕ੍ਰਿਸ਼ਨਦੇਵ ਰਾਏ",
+    "ਦੇਵ ਰਾਏ ਪਹਿਲਾ",
+    "ਅਚਿਉਤ ਰਾਏ"
+   ],
+   "explanation": "ਉਹ ਲਗਭਗ 1420 ਵਿੱਚ ਆਇਆ।"
+  }
+ },
+ "HIS-CP009-V1-052": {
+  "en": {
+   "stem": "By what other name is the Battle of Talikota known?",
+   "options": [
+    "Khanwa",
+    "Rakshasi-Tangadi",
+    "Colachel",
+    "Wandiwash"
+   ],
+   "explanation": "It is named after two villages near the battlefield."
+  },
+  "hi": {
+   "stem": "तालीकोटा का युद्ध किस दूसरे नाम से जाना जाता है?",
+   "options": [
+    "खानवा",
+    "राक्षसी-तंगड़ी",
+    "कोलाचेल",
+    "वांडीवाश"
+   ],
+   "explanation": "यह नाम युद्धभूमि के पास के दो गाँवों से पड़ा।"
+  },
+  "pa": {
+   "stem": "ਤਾਲੀਕੋਟਾ ਦੀ ਲੜਾਈ ਹੋਰ ਕਿਹੜੇ ਨਾਮ ਨਾਲ ਜਾਣੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਖਾਨਵਾ",
+    "ਰਾਖਸ਼ਸੀ-ਤੰਗੜੀ",
+    "ਕੋਲਾਚੇਲ",
+    "ਵਾਂਡੀਵਾਸ਼"
+   ],
+   "explanation": "ਇਹ ਨਾਮ ਜੰਗ ਦੇ ਮੈਦਾਨ ਕੋਲ ਦੇ ਦੋ ਪਿੰਡਾਂ ਤੋਂ ਪਿਆ।"
   }
  },
  "HIS-CP009-V1-053": {
   "en": {
-   "explanation": "Raichur lay between the Krishna and Tungabhadra, Chittagong served Bengal-China trade, and Goa-Dabhol linked to western sea trade."
+   "explanation": "Hoshang Shah made it the capital.",
+   "stem": "Which city, known for the Jahaz Mahal, was the capital of the Malwa Sultanate?",
+   "options": [
+    "Mandu",
+    "Bidar",
+    "Jaunpur",
+    "Champaner"
+   ]
   },
-  "hi": {},
-  "pa": {}
+  "hi": {
+   "stem": "जहाज महल के लिए प्रसिद्ध कौन-सा नगर मालवा सल्तनत की राजधानी था?",
+   "options": [
+    "मांडू",
+    "बीदर",
+    "जौनपुर",
+    "चंपानेर"
+   ],
+   "explanation": "होशंग शाह ने इसे राजधानी बनाया।"
+  },
+  "pa": {
+   "stem": "ਜਹਾਜ਼ ਮਹਿਲ ਲਈ ਮਸ਼ਹੂਰ ਕਿਹੜਾ ਸ਼ਹਿਰ ਮਾਲਵਾ ਸਲਤਨਤ ਦੀ ਰਾਜਧਾਨੀ ਸੀ?",
+   "options": [
+    "ਮਾਂਡੂ",
+    "ਬੀਦਰ",
+    "ਜੌਨਪੁਰ",
+    "ਚੰਪਾਨੇਰ"
+   ],
+   "explanation": "ਹੋਸ਼ੰਗ ਸ਼ਾਹ ਨੇ ਇਸ ਨੂੰ ਰਾਜਧਾਨੀ ਬਣਾਇਆ।"
+  }
+ },
+ "HIS-CP009-V1-054": {
+  "en": {
+   "stem": "What was the famous gold coin of Vijayanagara called?",
+   "options": [
+    "Dinara",
+    "Mohur",
+    "Jital",
+    "Varaha"
+   ],
+   "explanation": "Europeans called it the pagoda."
+  },
+  "hi": {
+   "stem": "विजयनगर के प्रसिद्ध सोने के सिक्के को क्या कहते थे?",
+   "options": [
+    "दीनार",
+    "मोहर",
+    "जीतल",
+    "वराह"
+   ],
+   "explanation": "यूरोपीय इसे पगोडा कहते थे।"
+  },
+  "pa": {
+   "stem": "ਵਿਜੈਨਗਰ ਦੇ ਮਸ਼ਹੂਰ ਸੋਨੇ ਦੇ ਸਿੱਕੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਸਨ?",
+   "options": [
+    "ਦੀਨਾਰ",
+    "ਮੋਹਰ",
+    "ਜਿੱਤਲ",
+    "ਵਰਾਹ"
+   ],
+   "explanation": "ਯੂਰਪੀ ਇਸ ਨੂੰ ਪਗੋਡਾ ਕਹਿੰਦੇ ਸਨ।"
+  }
+ },
+ "HIS-CP010-V1-008": {
+  "en": {
+   "stem": "Where is the tomb of Babur?",
+   "options": [
+    "Agra",
+    "Kabul",
+    "Delhi",
+    "Samarkand"
+   ],
+   "explanation": "He died at Agra in 1530 and was later reburied there."
+  },
+  "hi": {
+   "stem": "बाबर का मकबरा कहाँ है?",
+   "options": [
+    "आगरा",
+    "काबुल",
+    "दिल्ली",
+    "समरकंद"
+   ],
+   "explanation": "1530 में आगरा में उसकी मृत्यु हुई और बाद में उसे वहाँ दफनाया गया।"
+  },
+  "pa": {
+   "stem": "ਬਾਬਰ ਦਾ ਮਕਬਰਾ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਆਗਰਾ",
+    "ਕਾਬੁਲ",
+    "ਦਿੱਲੀ",
+    "ਸਮਰਕੰਦ"
+   ],
+   "explanation": "1530 ਵਿੱਚ ਆਗਰਾ ਵਿੱਚ ਉਸ ਦੀ ਮੌਤ ਹੋਈ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਉਸ ਨੂੰ ਉੱਥੇ ਦਫ਼ਨਾਇਆ ਗਿਆ।"
+  }
  },
  "HIS-CP010-V1-009": {
   "en": {
@@ -2957,6 +5984,38 @@
     "ਅਬੁਲ ਫ਼ਜ਼ਲ"
    ],
    "explanation": "ਇਹ ਅਕਬਰਨਾਮੇ ਦਾ ਤੀਜਾ ਭਾਗ ਹੈ ਅਤੇ ਅਕਬਰ ਦੇ ਪ੍ਰਸ਼ਾਸਨ ਬਾਰੇ ਦੱਸਦਾ ਹੈ।"
+  }
+ },
+ "HIS-CP010-V1-023": {
+  "en": {
+   "stem": "Which fort did Akbar capture in 1568 after a long siege?",
+   "options": [
+    "Golconda",
+    "Asirgarh",
+    "Chittor",
+    "Jinji"
+   ],
+   "explanation": "Jaimal and Patta died defending it."
+  },
+  "hi": {
+   "stem": "1568 में लंबी घेराबंदी के बाद अकबर ने कौन-सा किला जीता?",
+   "options": [
+    "गोलकुंडा",
+    "असीरगढ़",
+    "चित्तौड़",
+    "जिंजी"
+   ],
+   "explanation": "जयमल और पत्ता इसकी रक्षा में मारे गए।"
+  },
+  "pa": {
+   "stem": "1568 ਵਿੱਚ ਲੰਮੇ ਘੇਰੇ ਤੋਂ ਬਾਅਦ ਅਕਬਰ ਨੇ ਕਿਹੜਾ ਕਿਲ੍ਹਾ ਜਿੱਤਿਆ?",
+   "options": [
+    "ਗੋਲਕੁੰਡਾ",
+    "ਅਸੀਰਗੜ੍ਹ",
+    "ਚਿਤੌੜ",
+    "ਜਿੰਜੀ"
+   ],
+   "explanation": "ਜੈਮਲ ਅਤੇ ਪੱਤਾ ਇਸ ਦੀ ਰਾਖੀ ਕਰਦੇ ਮਾਰੇ ਗਏ।"
   }
  },
  "HIS-CP010-V1-024": {
@@ -3241,6 +6300,38 @@
    "explanation": "ਗੁਲਬਦਨ ਬੇਗਮ ਬਾਬਰ ਦੀ ਧੀ ਅਤੇ ਹੁਮਾਯੂੰ ਦੀ ਮਤਰੇਈ ਭੈਣ ਸੀ।"
   }
  },
+ "HIS-CP010-V1-046": {
+  "en": {
+   "stem": "Which Mughal emperor is called the 'Prince of Builders'?",
+   "options": [
+    "Akbar",
+    "Jahangir",
+    "Humayun",
+    "Shah Jahan"
+   ],
+   "explanation": "He built the Taj Mahal, the Red Fort and the Jama Masjid of Delhi."
+  },
+  "hi": {
+   "stem": "किस मुगल बादशाह को 'निर्माताओं का राजकुमार' कहते हैं?",
+   "options": [
+    "अकबर",
+    "जहाँगीर",
+    "हुमायूँ",
+    "शाहजहाँ"
+   ],
+   "explanation": "उसने ताजमहल, लाल किला और दिल्ली की जामा मस्जिद बनवाई।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਮੁਗਲ ਬਾਦਸ਼ਾਹ ਨੂੰ 'ਉਸਾਰੀਆਂ ਦਾ ਰਾਜਕੁਮਾਰ' ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਅਕਬਰ",
+    "ਜਹਾਂਗੀਰ",
+    "ਹੁਮਾਯੂੰ",
+    "ਸ਼ਾਹਜਹਾਂ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਤਾਜ ਮਹਿਲ, ਲਾਲ ਕਿਲ੍ਹਾ ਅਤੇ ਦਿੱਲੀ ਦੀ ਜਾਮਾ ਮਸਜਿਦ ਬਣਵਾਈ।"
+  }
+ },
  "HIS-CP010-V1-047": {
   "en": {
    "options": [
@@ -3328,6 +6419,102 @@
    "stem": "1526 ਤੋਂ 1540 ਵਿਚਕਾਰ ਇਹ ਲੜਾਈਆਂ ਕਿਸ ਕ੍ਰਮ ਵਿੱਚ ਲੜੀਆਂ ਗਈਆਂ?"
   }
  },
+ "HIS-CP010-V1-050": {
+  "en": {
+   "stem": "Humayun died in 1556 after falling down the stairs of which building?",
+   "options": [
+    "Buland Darwaza",
+    "Qutb Minar",
+    "Panch Mahal",
+    "Sher Mandal"
+   ],
+   "explanation": "It served as his library in the Purana Qila at Delhi."
+  },
+  "hi": {
+   "stem": "1556 में हुमायूँ किस इमारत की सीढ़ियों से गिरकर मरा?",
+   "options": [
+    "बुलंद दरवाजा",
+    "कुतुब मीनार",
+    "पंच महल",
+    "शेर मंडल"
+   ],
+   "explanation": "दिल्ली के पुराने किले में यह उसका पुस्तकालय था।"
+  },
+  "pa": {
+   "stem": "1556 ਵਿੱਚ ਹੁਮਾਯੂੰ ਕਿਹੜੀ ਇਮਾਰਤ ਦੀਆਂ ਪੌੜੀਆਂ ਤੋਂ ਡਿੱਗ ਕੇ ਮਰਿਆ?",
+   "options": [
+    "ਬੁਲੰਦ ਦਰਵਾਜ਼ਾ",
+    "ਕੁਤਬ ਮੀਨਾਰ",
+    "ਪੰਚ ਮਹਿਲ",
+    "ਸ਼ੇਰ ਮੰਡਲ"
+   ],
+   "explanation": "ਦਿੱਲੀ ਦੇ ਪੁਰਾਣੇ ਕਿਲ੍ਹੇ ਵਿੱਚ ਇਹ ਉਸ ਦੀ ਲਾਇਬ੍ਰੇਰੀ ਸੀ।"
+  }
+ },
+ "HIS-CP010-V1-051": {
+  "en": {
+   "stem": "Which Hindu noble of Akbar's court accepted the Din-i-Ilahi?",
+   "options": [
+    "Raja Man Singh",
+    "Raja Todar Mal",
+    "Birbal",
+    "Raja Bhagwan Das"
+   ],
+   "explanation": "His real name was Mahesh Das."
+  },
+  "hi": {
+   "stem": "अकबर के दरबार के किस हिंदू सरदार ने दीन-ए-इलाही अपनाया?",
+   "options": [
+    "राजा मानसिंह",
+    "राजा टोडरमल",
+    "बीरबल",
+    "राजा भगवान दास"
+   ],
+   "explanation": "उनका असली नाम महेश दास था।"
+  },
+  "pa": {
+   "stem": "ਅਕਬਰ ਦੇ ਦਰਬਾਰ ਦੇ ਕਿਹੜੇ ਹਿੰਦੂ ਅਮੀਰ ਨੇ ਦੀਨ-ਏ-ਇਲਾਹੀ ਅਪਣਾਇਆ?",
+   "options": [
+    "ਰਾਜਾ ਮਾਨ ਸਿੰਘ",
+    "ਰਾਜਾ ਟੋਡਰ ਮੱਲ",
+    "ਬੀਰਬਲ",
+    "ਰਾਜਾ ਭਗਵਾਨ ਦਾਸ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਦਾ ਅਸਲ ਨਾਮ ਮਹੇਸ਼ ਦਾਸ ਸੀ।"
+  }
+ },
+ "HIS-CP010-V1-052": {
+  "en": {
+   "stem": "Which rebel prince did Guru Arjan Dev bless, which angered Jahangir?",
+   "options": [
+    "Khurram",
+    "Khusrau",
+    "Dara Shikoh",
+    "Murad"
+   ],
+   "explanation": "Guru Arjan Dev was martyred at Lahore in 1606."
+  },
+  "hi": {
+   "stem": "गुरु अर्जन देव ने किस बागी शहजादे को आशीर्वाद दिया, जिससे जहाँगीर नाराज हुआ?",
+   "options": [
+    "खुर्रम",
+    "खुसरो",
+    "दारा शिकोह",
+    "मुराद"
+   ],
+   "explanation": "गुरु अर्जन देव 1606 में लाहौर में शहीद हुए।"
+  },
+  "pa": {
+   "stem": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਕਿਹੜੇ ਬਾਗ਼ੀ ਸ਼ਹਿਜ਼ਾਦੇ ਨੂੰ ਅਸੀਸ ਦਿੱਤੀ, ਜਿਸ ਤੋਂ ਜਹਾਂਗੀਰ ਨਾਰਾਜ਼ ਹੋਇਆ?",
+   "options": [
+    "ਖੁੱਰਮ",
+    "ਖ਼ੁਸਰੋ",
+    "ਦਾਰਾ ਸ਼ਿਕੋਹ",
+    "ਮੁਰਾਦ"
+   ],
+   "explanation": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ 1606 ਵਿੱਚ ਲਾਹੌਰ ਵਿਖੇ ਸ਼ਹੀਦ ਹੋਏ।"
+  }
+ },
  "HIS-CP010-V1-053": {
   "en": {
    "stem": "Which Mughal prince translated the Upanishads into Persian under the title Sirr-i-Akbar?",
@@ -3392,6 +6579,166 @@
    "explanation": "ਇਤਮਾਦ-ਉਦ-ਦੌਲਾ ਨੂਰ ਜਹਾਂ ਦੇ ਪਿਤਾ ਮਿਰਜ਼ਾ ਗਿਆਸ ਬੇਗ ਦੀ ਉਪਾਧੀ ਸੀ।"
   }
  },
+ "HIS-CP010-V1-055": {
+  "en": {
+   "stem": "At which place in Punjab was Akbar crowned emperor in 1556?",
+   "options": [
+    "Sirhind",
+    "Amritsar",
+    "Kalanaur",
+    "Jalandhar"
+   ],
+   "explanation": "It is in Gurdaspur district. He was only 13 years old."
+  },
+  "hi": {
+   "stem": "1556 में अकबर का राज्याभिषेक पंजाब के किस स्थान पर हुआ?",
+   "options": [
+    "सरहिंद",
+    "अमृतसर",
+    "कलानौर",
+    "जालंधर"
+   ],
+   "explanation": "यह गुरदासपुर जिले में है। तब वह केवल 13 वर्ष का था।"
+  },
+  "pa": {
+   "stem": "1556 ਵਿੱਚ ਅਕਬਰ ਦੀ ਤਾਜਪੋਸ਼ੀ ਪੰਜਾਬ ਵਿੱਚ ਕਿੱਥੇ ਹੋਈ?",
+   "options": [
+    "ਸਰਹਿੰਦ",
+    "ਅੰਮ੍ਰਿਤਸਰ",
+    "ਕਲਾਨੌਰ",
+    "ਜਲੰਧਰ"
+   ],
+   "explanation": "ਇਹ ਗੁਰਦਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਉਦੋਂ ਉਹ ਸਿਰਫ਼ 13 ਸਾਲ ਦਾ ਸੀ।"
+  }
+ },
+ "HIS-CP010-V1-058": {
+  "en": {
+   "stem": "Which Mughal emperor put up a 'chain of justice' at Agra Fort?",
+   "options": [
+    "Babur",
+    "Shah Jahan",
+    "Aurangzeb",
+    "Jahangir"
+   ],
+   "explanation": "Anyone who wanted justice could pull it and ring the bells."
+  },
+  "hi": {
+   "stem": "आगरा के किले में 'न्याय की जंजीर' किस मुगल बादशाह ने लगवाई?",
+   "options": [
+    "बाबर",
+    "शाहजहाँ",
+    "औरंगजेब",
+    "जहाँगीर"
+   ],
+   "explanation": "न्याय चाहने वाला कोई भी इसे खींचकर घंटियाँ बजा सकता था।"
+  },
+  "pa": {
+   "stem": "ਆਗਰਾ ਦੇ ਕਿਲ੍ਹੇ ਵਿੱਚ 'ਇਨਸਾਫ਼ ਦੀ ਜ਼ੰਜੀਰ' ਕਿਹੜੇ ਮੁਗਲ ਬਾਦਸ਼ਾਹ ਨੇ ਲਗਵਾਈ?",
+   "options": [
+    "ਬਾਬਰ",
+    "ਸ਼ਾਹਜਹਾਂ",
+    "ਔਰੰਗਜ਼ੇਬ",
+    "ਜਹਾਂਗੀਰ"
+   ],
+   "explanation": "ਇਨਸਾਫ਼ ਚਾਹੁਣ ਵਾਲਾ ਕੋਈ ਵੀ ਇਸ ਨੂੰ ਖਿੱਚ ਕੇ ਘੰਟੀਆਂ ਵਜਾ ਸਕਦਾ ਸੀ।"
+  }
+ },
+ "HIS-CP011-V1-001": {
+  "en": {
+   "stem": "Where did Aurangzeb die in 1707?",
+   "options": [
+    "Ahmednagar",
+    "Delhi",
+    "Agra",
+    "Hyderabad"
+   ],
+   "explanation": "He was buried at Khuldabad near Aurangabad."
+  },
+  "hi": {
+   "stem": "1707 में औरंगजेब की मृत्यु कहाँ हुई?",
+   "options": [
+    "अहमदनगर",
+    "दिल्ली",
+    "आगरा",
+    "हैदराबाद"
+   ],
+   "explanation": "उसे औरंगाबाद के पास खुल्दाबाद में दफनाया गया।"
+  },
+  "pa": {
+   "stem": "1707 ਵਿੱਚ ਔਰੰਗਜ਼ੇਬ ਦੀ ਮੌਤ ਕਿੱਥੇ ਹੋਈ?",
+   "options": [
+    "ਅਹਿਮਦਨਗਰ",
+    "ਦਿੱਲੀ",
+    "ਆਗਰਾ",
+    "ਹੈਦਰਾਬਾਦ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਔਰੰਗਾਬਾਦ ਕੋਲ ਖ਼ੁਲਦਾਬਾਦ ਵਿੱਚ ਦਫ਼ਨਾਇਆ ਗਿਆ।"
+  }
+ },
+ "HIS-CP011-V1-002": {
+  "en": {
+   "stem": "Which Mughal emperor was called 'Shah-i-Bekhabar', the careless king?",
+   "options": [
+    "Jahandar Shah",
+    "Farrukhsiyar",
+    "Akbar II",
+    "Bahadur Shah I"
+   ],
+   "explanation": "He came to the throne after Aurangzeb."
+  },
+  "hi": {
+   "stem": "किस मुगल बादशाह को 'शाह-ए-बेखबर' कहा गया?",
+   "options": [
+    "जहाँदार शाह",
+    "फर्रुखसियर",
+    "अकबर द्वितीय",
+    "बहादुर शाह प्रथम"
+   ],
+   "explanation": "वह औरंगजेब के बाद गद्दी पर बैठा।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਮੁਗਲ ਬਾਦਸ਼ਾਹ ਨੂੰ 'ਸ਼ਾਹ-ਏ-ਬੇਖ਼ਬਰ' ਕਿਹਾ ਗਿਆ?",
+   "options": [
+    "ਜਹਾਂਦਾਰ ਸ਼ਾਹ",
+    "ਫ਼ਰੁੱਖ਼ਸੀਅਰ",
+    "ਅਕਬਰ ਦੂਜਾ",
+    "ਬਹਾਦਰ ਸ਼ਾਹ ਪਹਿਲਾ"
+   ],
+   "explanation": "ਉਹ ਔਰੰਗਜ਼ੇਬ ਤੋਂ ਬਾਅਦ ਗੱਦੀ ਉੱਤੇ ਬੈਠਾ।"
+  }
+ },
+ "HIS-CP011-V1-005": {
+  "en": {
+   "stem": "Which Mughal emperor was nicknamed 'Rangila'?",
+   "options": [
+    "Muhammad Shah",
+    "Shah Alam II",
+    "Jahandar Shah",
+    "Bahadur Shah II"
+   ],
+   "explanation": "Nadir Shah invaded Delhi during his reign."
+  },
+  "hi": {
+   "stem": "किस मुगल बादशाह को 'रंगीला' कहा जाता था?",
+   "options": [
+    "मुहम्मद शाह",
+    "शाह आलम द्वितीय",
+    "जहाँदार शाह",
+    "बहादुर शाह द्वितीय"
+   ],
+   "explanation": "उसके शासनकाल में नादिर शाह ने दिल्ली पर आक्रमण किया।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਮੁਗਲ ਬਾਦਸ਼ਾਹ ਨੂੰ 'ਰੰਗੀਲਾ' ਕਿਹਾ ਜਾਂਦਾ ਸੀ?",
+   "options": [
+    "ਮੁਹੰਮਦ ਸ਼ਾਹ",
+    "ਸ਼ਾਹ ਆਲਮ ਦੂਜਾ",
+    "ਜਹਾਂਦਾਰ ਸ਼ਾਹ",
+    "ਬਹਾਦਰ ਸ਼ਾਹ ਦੂਜਾ"
+   ],
+   "explanation": "ਉਸ ਦੇ ਰਾਜ ਵੇਲੇ ਨਾਦਿਰ ਸ਼ਾਹ ਨੇ ਦਿੱਲੀ ਉੱਤੇ ਹਮਲਾ ਕੀਤਾ।"
+  }
+ },
  "HIS-CP011-V1-006": {
   "en": {
    "stem": "Where was Shivaji crowned Chhatrapati in 1674?",
@@ -3450,6 +6797,102 @@
    ]
   }
  },
+ "HIS-CP011-V1-019": {
+  "en": {
+   "stem": "What share of the revenue was the Maratha tax 'chauth'?",
+   "options": [
+    "One-tenth",
+    "One-half",
+    "One-fourth",
+    "One-sixth"
+   ],
+   "explanation": "Areas that paid it were spared Maratha raids."
+  },
+  "hi": {
+   "stem": "मराठा कर 'चौथ' राजस्व का कितना भाग था?",
+   "options": [
+    "दसवाँ",
+    "आधा",
+    "चौथाई",
+    "छठा"
+   ],
+   "explanation": "इसे देने वाले क्षेत्र मराठा आक्रमण से बचते थे।"
+  },
+  "pa": {
+   "stem": "ਮਰਾਠਾ ਕਰ 'ਚੌਥ' ਮਾਲੀਏ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਸੀ?",
+   "options": [
+    "ਦਸਵਾਂ",
+    "ਅੱਧਾ",
+    "ਚੌਥਾ",
+    "ਛੇਵਾਂ"
+   ],
+   "explanation": "ਇਹ ਦੇਣ ਵਾਲੇ ਇਲਾਕੇ ਮਰਾਠਾ ਹਮਲਿਆਂ ਤੋਂ ਬਚਦੇ ਸਨ।"
+  }
+ },
+ "HIS-CP011-V1-021": {
+  "en": {
+   "stem": "What share of the revenue was the Maratha tax 'sardeshmukhi'?",
+   "options": [
+    "One-tenth",
+    "One-fourth",
+    "One-third",
+    "One-fifth"
+   ],
+   "explanation": "Shivaji claimed it as the hereditary head of the region."
+  },
+  "hi": {
+   "stem": "मराठा कर 'सरदेशमुखी' राजस्व का कितना भाग था?",
+   "options": [
+    "दसवाँ",
+    "चौथाई",
+    "तिहाई",
+    "पाँचवाँ"
+   ],
+   "explanation": "शिवाजी इसे क्षेत्र के वंशानुगत मुखिया के रूप में लेते थे।"
+  },
+  "pa": {
+   "stem": "ਮਰਾਠਾ ਕਰ 'ਸਰਦੇਸ਼ਮੁਖੀ' ਮਾਲੀਏ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਸੀ?",
+   "options": [
+    "ਦਸਵਾਂ",
+    "ਚੌਥਾ",
+    "ਤੀਜਾ",
+    "ਪੰਜਵਾਂ"
+   ],
+   "explanation": "ਸ਼ਿਵਾਜੀ ਇਸ ਨੂੰ ਇਲਾਕੇ ਦੇ ਖ਼ਾਨਦਾਨੀ ਮੁਖੀ ਵਜੋਂ ਲੈਂਦੇ ਸਨ।"
+  }
+ },
+ "HIS-CP011-V1-022": {
+  "en": {
+   "stem": "Who was the famous chief of the Maratha navy in the early 18th century?",
+   "options": [
+    "Malhar Rao Holkar",
+    "Raghuji Bhonsle",
+    "Tanaji Malusare",
+    "Kanhoji Angre"
+   ],
+   "explanation": "He kept European ships in check on the Konkan coast."
+  },
+  "hi": {
+   "stem": "अठारहवीं सदी के आरंभ में मराठा नौसेना का प्रसिद्ध प्रमुख कौन था?",
+   "options": [
+    "मल्हारराव होलकर",
+    "रघुजी भोंसले",
+    "तानाजी मालुसरे",
+    "कान्होजी आंग्रे"
+   ],
+   "explanation": "उसने कोंकण तट पर यूरोपीय जहाजों को रोका।"
+  },
+  "pa": {
+   "stem": "ਅਠਾਰ੍ਹਵੀਂ ਸਦੀ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਮਰਾਠਾ ਜਲ ਸੈਨਾ ਦਾ ਮਸ਼ਹੂਰ ਮੁਖੀ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਮਲਹਾਰ ਰਾਓ ਹੋਲਕਰ",
+    "ਰਘੁਜੀ ਭੌਂਸਲੇ",
+    "ਤਾਨਾਜੀ ਮਾਲੁਸਰੇ",
+    "ਕਾਨ੍ਹੋਜੀ ਆਂਗਰੇ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਕੋਂਕਣ ਤੱਟ ਉੱਤੇ ਯੂਰਪੀ ਜਹਾਜ਼ਾਂ ਨੂੰ ਰੋਕਿਆ।"
+  }
+ },
  "HIS-CP011-V1-024": {
   "en": {
    "stem": "What was Shivaji's council of eight ministers called?",
@@ -3482,59 +6925,132 @@
    "explanation": "ਪੇਸ਼ਵਾ ਇਸਦਾ ਮੁੱਖ ਮੰਤਰੀ ਸੀ। ਅਮਾਤਯ ਵਿੱਤ ਵੇਖਦਾ ਸੀ।"
   }
  },
+ "HIS-CP011-V1-025": {
+  "en": {
+   "stem": "In which year was Banda Singh Bahadur martyred at Delhi?",
+   "options": [
+    "1716",
+    "1675",
+    "1739",
+    "1762"
+   ],
+   "explanation": "He had been captured at Gurdas Nangal after a long siege."
+  },
+  "hi": {
+   "stem": "बंदा सिंह बहादुर दिल्ली में किस वर्ष शहीद हुए?",
+   "options": [
+    "1716",
+    "1675",
+    "1739",
+    "1762"
+   ],
+   "explanation": "उन्हें लंबी घेराबंदी के बाद गुरदास नंगल में पकड़ा गया था।"
+  },
+  "pa": {
+   "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦਿੱਲੀ ਵਿੱਚ ਕਿਹੜੇ ਸਾਲ ਸ਼ਹੀਦ ਹੋਏ?",
+   "options": [
+    "1716",
+    "1675",
+    "1739",
+    "1762"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੂੰ ਲੰਮੇ ਘੇਰੇ ਤੋਂ ਬਾਅਦ ਗੁਰਦਾਸ ਨੰਗਲ ਵਿੱਚ ਫੜਿਆ ਗਿਆ ਸੀ।"
+  }
+ },
+ "HIS-CP011-V1-027": {
+  "en": {
+   "stem": "Banda Singh Bahadur made which fort his capital?",
+   "options": [
+    "Gobindgarh",
+    "Anandgarh",
+    "Lohgarh",
+    "Raigad"
+   ],
+   "explanation": "He also issued coins in the names of the Sikh Gurus."
+  },
+  "hi": {
+   "stem": "बंदा सिंह बहादुर ने किस किले को राजधानी बनाया?",
+   "options": [
+    "गोबिंदगढ़",
+    "आनंदगढ़",
+    "लोहगढ़",
+    "रायगढ़"
+   ],
+   "explanation": "उन्होंने सिख गुरुओं के नाम पर सिक्के भी जारी किए।"
+  },
+  "pa": {
+   "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਕਿਹੜੇ ਕਿਲ੍ਹੇ ਨੂੰ ਰਾਜਧਾਨੀ ਬਣਾਇਆ?",
+   "options": [
+    "ਗੋਬਿੰਦਗੜ੍ਹ",
+    "ਅਨੰਦਗੜ੍ਹ",
+    "ਲੋਹਗੜ੍ਹ",
+    "ਰਾਏਗੜ੍ਹ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੇ ਸਿੱਖ ਗੁਰੂਆਂ ਦੇ ਨਾਮ ਉੱਤੇ ਸਿੱਕੇ ਵੀ ਜਾਰੀ ਕੀਤੇ।"
+  }
+ },
  "HIS-CP011-V1-028": {
   "en": {
    "options": [
-    "Zakariya Khan — Baroda; Jassa Singh Ahluwalia — Lucknow",
-    "Zakariya Khan — Lahore; Jassa Singh Ahluwalia — Kapurthala",
-    "Zakariya Khan — Pune; Jassa Singh Ahluwalia — Murshidabad",
-    "Zakariya Khan — Indore; Jassa Singh Ahluwalia — Hyderabad"
-   ]
+    "Fauj-i-Khas",
+    "Dal Khalsa",
+    "Khalsa Diwan",
+    "Azad Hind Fauj"
+   ],
+   "stem": "What was the united army of the Sikh misls, formed in 1748, called?",
+   "explanation": "Jassa Singh Ahluwalia was made its commander."
   },
   "hi": {
    "options": [
-    "जकरिया खान — बड़ौदा; जस्सा सिंह अहलूवालिया — लखनऊ",
-    "जकरिया खान — लाहौर; जस्सा सिंह अहलूवालिया — कपूरथला",
-    "जकरिया खान — पुणे; जस्सा सिंह अहलूवालिया — मुर्शिदाबाद",
-    "जकरिया खान — इंदौर; जस्सा सिंह अहलूवालिया — हैदराबाद"
-   ]
+    "फौज-ए-खास",
+    "दल खालसा",
+    "खालसा दीवान",
+    "आजाद हिंद फौज"
+   ],
+   "stem": "1748 में बनी सिख मिसलों की संयुक्त सेना क्या कहलाई?",
+   "explanation": "जस्सा सिंह आहलूवालिया इसके सेनापति बने।"
   },
   "pa": {
    "options": [
-    "ਜ਼ਕਰੀਆ ਖ਼ਾਨ — ਬੜੌਦਾ; ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ — ਲਖਨਊ",
-    "ਜ਼ਕਰੀਆ ਖ਼ਾਨ — ਲਾਹੌਰ; ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ — ਕਪੂਰਥਲਾ",
-    "ਜ਼ਕਰੀਆ ਖ਼ਾਨ — ਪੁਣੇ; ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ — ਮੁਰਸ਼ਿਦਾਬਾਦ",
-    "ਜ਼ਕਰੀਆ ਖ਼ਾਨ — ਇੰਦੌਰ; ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ — ਹੈਦਰਾਬਾਦ"
-   ]
+    "ਫੌਜ-ਏ-ਖ਼ਾਸ",
+    "ਦਲ ਖ਼ਾਲਸਾ",
+    "ਖ਼ਾਲਸਾ ਦੀਵਾਨ",
+    "ਆਜ਼ਾਦ ਹਿੰਦ ਫੌਜ"
+   ],
+   "stem": "1748 ਵਿੱਚ ਬਣੀ ਸਿੱਖ ਮਿਸਲਾਂ ਦੀ ਸਾਂਝੀ ਫੌਜ ਕੀ ਕਹਾਈ?",
+   "explanation": "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ ਇਸ ਦੇ ਸੈਨਾਪਤੀ ਬਣੇ।"
   }
  },
  "HIS-CP011-V1-031": {
   "en": {
    "options": [
-    "Murshid Quli Khan — Awadh; Saadat Khan — Bengal",
-    "Murshid Quli Khan — Hyderabad; Saadat Khan — Punjab",
-    "Murshid Quli Khan — Bengal; Saadat Khan — Awadh",
-    "Murshid Quli Khan — Mysore; Saadat Khan — Hyderabad"
+    "Alivardi Khan",
+    "Siraj-ud-Daula",
+    "Murshid Quli Khan",
+    "Mir Qasim"
    ],
-   "stem": "Which ruler and region are correctly matched?"
+   "stem": "Who moved the capital of Bengal from Dacca to Murshidabad?",
+   "explanation": "The city was named after him."
   },
   "hi": {
    "options": [
-    "मुर्शिद कुली खान — अवध; सआदत खान — बंगाल",
-    "मुर्शिद कुली खान — हैदराबाद; सआदत खान — पंजाब",
-    "मुर्शिद कुली खान — बंगाल; सआदत खान — अवध",
-    "मुर्शिद कुली खान — मैसूर; सआदत खान — हैदराबाद"
+    "अलीवर्दी खाँ",
+    "सिराजुद्दौला",
+    "मुर्शिद कुली खाँ",
+    "मीर कासिम"
    ],
-   "stem": "किस विकल्प में शासक और उनके क्षेत्र सही मिले हैं?"
+   "stem": "बंगाल की राजधानी ढाका से मुर्शिदाबाद कौन ले गया?",
+   "explanation": "नगर का नाम उसी पर पड़ा।"
   },
   "pa": {
    "options": [
-    "ਮੁਰਸ਼ਿਦ ਕੁਲੀ ਖ਼ਾਨ — ਅਵਧ; ਸਆਦਤ ਖ਼ਾਨ — ਬੰਗਾਲ",
-    "ਮੁਰਸ਼ਿਦ ਕੁਲੀ ਖ਼ਾਨ — ਹੈਦਰਾਬਾਦ; ਸਆਦਤ ਖ਼ਾਨ — ਪੰਜਾਬ",
-    "ਮੁਰਸ਼ਿਦ ਕੁਲੀ ਖ਼ਾਨ — ਬੰਗਾਲ; ਸਆਦਤ ਖ਼ਾਨ — ਅਵਧ",
-    "ਮੁਰਸ਼ਿਦ ਕੁਲੀ ਖ਼ਾਨ — ਮੈਸੂਰ; ਸਆਦਤ ਖ਼ਾਨ — ਹੈਦਰਾਬਾਦ"
+    "ਅਲੀਵਰਦੀ ਖ਼ਾਨ",
+    "ਸਿਰਾਜੁੱਦੌਲਾ",
+    "ਮੁਰਸ਼ਿਦ ਕੁਲੀ ਖ਼ਾਨ",
+    "ਮੀਰ ਕਾਸਿਮ"
    ],
-   "stem": "ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਸ਼ਾਸਕ ਅਤੇ ਉਹਨਾਂ ਦੇ ਇਲਾਕੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?"
+   "stem": "ਬੰਗਾਲ ਦੀ ਰਾਜਧਾਨੀ ਢਾਕਾ ਤੋਂ ਮੁਰਸ਼ਿਦਾਬਾਦ ਕੌਣ ਲੈ ਗਿਆ?",
+   "explanation": "ਸ਼ਹਿਰ ਦਾ ਨਾਮ ਉਸੇ ਉੱਤੇ ਪਿਆ।"
   }
  },
  "HIS-CP011-V1-032": {
@@ -3615,6 +7131,102 @@
    "explanation": "ਉਸਨੇ ਕੁੱਲ ਪੰਜ ਤਾਰਾ-ਘਰ ਬਣਵਾਏ। ਬਾਕੀ ਮਥੁਰਾ, ਉਜੈਨ ਅਤੇ ਵਾਰਾਣਸੀ ਵਿੱਚ ਸਨ।"
   }
  },
+ "HIS-CP011-V1-036": {
+  "en": {
+   "stem": "Who was the main architect of the planned city of Jaipur?",
+   "options": [
+    "Ustad Ahmad Lahori",
+    "Vidyadhar Bhattacharya",
+    "Mirak Mirza Ghiyas",
+    "Edwin Lutyens"
+   ],
+   "explanation": "The city was founded in 1727."
+  },
+  "hi": {
+   "stem": "सुनियोजित जयपुर नगर के मुख्य वास्तुकार कौन थे?",
+   "options": [
+    "उस्ताद अहमद लाहौरी",
+    "विद्याधर भट्टाचार्य",
+    "मीरक मिर्जा गियास",
+    "एडविन लुटियंस"
+   ],
+   "explanation": "यह नगर 1727 में बसा।"
+  },
+  "pa": {
+   "stem": "ਯੋਜਨਾ ਨਾਲ ਬਣੇ ਜੈਪੁਰ ਸ਼ਹਿਰ ਦੇ ਮੁੱਖ ਇਮਾਰਤਸਾਜ਼ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਉਸਤਾਦ ਅਹਿਮਦ ਲਾਹੌਰੀ",
+    "ਵਿਦਿਆਧਰ ਭੱਟਾਚਾਰੀਆ",
+    "ਮੀਰਕ ਮਿਰਜ਼ਾ ਗਿਆਸ",
+    "ਐਡਵਿਨ ਲੁਟੀਅਨਜ਼"
+   ],
+   "explanation": "ਇਹ ਸ਼ਹਿਰ 1727 ਵਿੱਚ ਵਸਿਆ।"
+  }
+ },
+ "HIS-CP011-V1-037": {
+  "en": {
+   "stem": "Which throne did Nadir Shah carry away from Delhi in 1739?",
+   "options": [
+    "Peacock Throne",
+    "Lion Throne",
+    "Throne of Humayun",
+    "Golden Throne of Lahore"
+   ],
+   "explanation": "He also took the Koh-i-Noor diamond."
+  },
+  "hi": {
+   "stem": "1739 में नादिर शाह दिल्ली से कौन-सा सिंहासन ले गया?",
+   "options": [
+    "तख्त-ए-ताउस (मयूर सिंहासन)",
+    "सिंह आसन",
+    "हुमायूँ का तख्त",
+    "लाहौर का स्वर्ण सिंहासन"
+   ],
+   "explanation": "वह कोहिनूर हीरा भी ले गया।"
+  },
+  "pa": {
+   "stem": "1739 ਵਿੱਚ ਨਾਦਿਰ ਸ਼ਾਹ ਦਿੱਲੀ ਤੋਂ ਕਿਹੜਾ ਤਖ਼ਤ ਲੈ ਗਿਆ?",
+   "options": [
+    "ਤਖ਼ਤ-ਏ-ਤਾਊਸ (ਮੋਰ ਤਖ਼ਤ)",
+    "ਸ਼ੇਰ ਤਖ਼ਤ",
+    "ਹੁਮਾਯੂੰ ਦਾ ਤਖ਼ਤ",
+    "ਲਾਹੌਰ ਦਾ ਸੋਨੇ ਦਾ ਤਖ਼ਤ"
+   ],
+   "explanation": "ਉਹ ਕੋਹਿਨੂਰ ਹੀਰਾ ਵੀ ਲੈ ਗਿਆ।"
+  }
+ },
+ "HIS-CP011-V1-038": {
+  "en": {
+   "stem": "Who led the Maratha army in the Third Battle of Panipat?",
+   "options": [
+    "Baji Rao I",
+    "Nana Phadnavis",
+    "Mahadji Sindhia",
+    "Sadashivrao Bhau"
+   ],
+   "explanation": "He and Vishwasrao, the Peshwa's son, were killed there."
+  },
+  "hi": {
+   "stem": "पानीपत के तीसरे युद्ध में मराठा सेना का नेतृत्व किसने किया?",
+   "options": [
+    "बाजीराव प्रथम",
+    "नाना फड़नवीस",
+    "महादजी सिंधिया",
+    "सदाशिवराव भाऊ"
+   ],
+   "explanation": "वे और पेशवा के पुत्र विश्वासराव वहीं मारे गए।"
+  },
+  "pa": {
+   "stem": "ਪਾਣੀਪਤ ਦੀ ਤੀਜੀ ਲੜਾਈ ਵਿੱਚ ਮਰਾਠਾ ਫੌਜ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਬਾਜੀਰਾਓ ਪਹਿਲਾ",
+    "ਨਾਨਾ ਫੜਨਵੀਸ",
+    "ਮਹਾਦਜੀ ਸਿੰਧੀਆ",
+    "ਸਦਾਸ਼ਿਵ ਰਾਓ ਭਾਊ"
+   ],
+   "explanation": "ਉਹ ਅਤੇ ਪੇਸ਼ਵਾ ਦਾ ਪੁੱਤਰ ਵਿਸ਼ਵਾਸ ਰਾਓ ਉੱਥੇ ਹੀ ਮਾਰੇ ਗਏ।"
+  }
+ },
  "HIS-CP011-V1-040": {
   "en": {
    "stem": "The Treaty of Amritsar (1809) fixed which river as the boundary between Ranjit Singh and the British?",
@@ -3650,27 +7262,129 @@
  "HIS-CP011-V1-041": {
   "en": {
    "options": [
-    "Both Sikhs and Marathas resisted it",
-    "Only the Mughal emperor resisted it",
-    "Sikhs and Marathas together accepted it",
-    "No regional power resisted it"
-   ]
+    "Vadda Ghallughara",
+    "Chhota Ghallughara",
+    "Saka Nankana",
+    "Saka Panja Sahib"
+   ],
+   "stem": "What is the mass killing of Sikhs by Ahmad Shah Abdali in February 1762 called?",
+   "explanation": "It took place near Kup village in present-day Punjab."
   },
   "hi": {
    "options": [
-    "सिख और मराठा दोनों ने इसका विरोध किया",
-    "केवल मुगल बादशाह ने इसका विरोध किया",
-    "सिखों और मराठों ने मिलकर इसे मान लिया",
-    "किसी क्षेत्रीय शक्ति ने इसका विरोध नहीं किया"
-   ]
+    "वड्डा घल्लूघारा",
+    "छोटा घल्लूघारा",
+    "साका ननकाना",
+    "साका पंजा साहिब"
+   ],
+   "stem": "फरवरी 1762 में अहमद शाह अब्दाली द्वारा सिखों का सामूहिक संहार क्या कहलाता है?",
+   "explanation": "यह वर्तमान पंजाब के कुप गाँव के पास हुआ।"
   },
   "pa": {
    "options": [
-    "ਸਿੱਖਾਂ ਅਤੇ ਮਰਾਠਿਆਂ ਦੋਵਾਂ ਨੇ ਇਸਦਾ ਵਿਰੋਧ ਕੀਤਾ",
-    "ਸਿਰਫ਼ ਮੁਗਲ ਬਾਦਸ਼ਾਹ ਨੇ ਇਸਦਾ ਵਿਰੋਧ ਕੀਤਾ",
-    "ਸਿੱਖਾਂ ਅਤੇ ਮਰਾਠਿਆਂ ਨੇ ਮਿਲ ਕੇ ਇਸਨੂੰ ਮੰਨ ਲਿਆ",
-    "ਕਿਸੇ ਇਲਾਕਾਈ ਤਾਕਤ ਨੇ ਇਸਦਾ ਵਿਰੋਧ ਨਹੀਂ ਕੀਤਾ"
-   ]
+    "ਵੱਡਾ ਘੱਲੂਘਾਰਾ",
+    "ਛੋਟਾ ਘੱਲੂਘਾਰਾ",
+    "ਸਾਕਾ ਨਨਕਾਣਾ",
+    "ਸਾਕਾ ਪੰਜਾ ਸਾਹਿਬ"
+   ],
+   "stem": "ਫਰਵਰੀ 1762 ਵਿੱਚ ਅਹਿਮਦ ਸ਼ਾਹ ਅਬਦਾਲੀ ਵੱਲੋਂ ਸਿੱਖਾਂ ਦਾ ਵੱਡਾ ਕਤਲੇਆਮ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "explanation": "ਇਹ ਅੱਜ ਦੇ ਪੰਜਾਬ ਦੇ ਪਿੰਡ ਕੁੱਪ ਦੇ ਕੋਲ ਹੋਇਆ।"
+  }
+ },
+ "HIS-CP011-V1-042": {
+  "en": {
+   "stem": "Who founded the independent state of Hyderabad in 1724?",
+   "options": [
+    "Saadat Khan",
+    "Haidar Ali",
+    "Zulfiqar Khan",
+    "Nizam-ul-Mulk"
+   ],
+   "explanation": "He is also known as Asaf Jah I."
+  },
+  "hi": {
+   "stem": "1724 में स्वतंत्र हैदराबाद राज्य की स्थापना किसने की?",
+   "options": [
+    "सआदत खाँ",
+    "हैदर अली",
+    "जुल्फिकार खाँ",
+    "निजाम-उल-मुल्क"
+   ],
+   "explanation": "उसे आसफ जाह प्रथम भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "1724 ਵਿੱਚ ਆਜ਼ਾਦ ਹੈਦਰਾਬਾਦ ਰਾਜ ਕਿਸ ਨੇ ਕਾਇਮ ਕੀਤਾ?",
+   "options": [
+    "ਸਆਦਤ ਖ਼ਾਨ",
+    "ਹੈਦਰ ਅਲੀ",
+    "ਜ਼ੁਲਫ਼ਿਕਾਰ ਖ਼ਾਨ",
+    "ਨਿਜ਼ਾਮ-ਉਲ-ਮੁਲਕ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਆਸਫ਼ ਜਾਹ ਪਹਿਲਾ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "HIS-CP011-V1-043": {
+  "en": {
+   "stem": "Under which ruler did the Jat kingdom of Bharatpur reach its height?",
+   "options": [
+    "Churaman",
+    "Gokula",
+    "Suraj Mal",
+    "Rajaram"
+   ],
+   "explanation": "He built the palace at Deeg."
+  },
+  "hi": {
+   "stem": "भरतपुर का जाट राज्य किस शासक के समय शिखर पर पहुँचा?",
+   "options": [
+    "चूड़ामन",
+    "गोकुला",
+    "सूरजमल",
+    "राजाराम"
+   ],
+   "explanation": "उसने डीग का महल बनवाया।"
+  },
+  "pa": {
+   "stem": "ਭਰਤਪੁਰ ਦਾ ਜੱਟ ਰਾਜ ਕਿਹੜੇ ਸ਼ਾਸਕ ਵੇਲੇ ਸਿਖਰ ਉੱਤੇ ਪਹੁੰਚਿਆ?",
+   "options": [
+    "ਚੂੜਾਮਨ",
+    "ਗੋਕੁਲਾ",
+    "ਸੂਰਜ ਮੱਲ",
+    "ਰਾਜਾਰਾਮ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਡੀਗ ਦਾ ਮਹਿਲ ਬਣਵਾਇਆ।"
+  }
+ },
+ "HIS-CP011-V1-045": {
+  "en": {
+   "stem": "Which Bijapur general was killed by Shivaji at Pratapgad in 1659?",
+   "options": [
+    "Afzal Khan",
+    "Shaista Khan",
+    "Malik Ambar",
+    "Diler Khan"
+   ],
+   "explanation": "Shivaji is said to have used iron 'tiger claws'."
+  },
+  "hi": {
+   "stem": "1659 में प्रतापगढ़ में शिवाजी ने बीजापुर के किस सेनापति को मारा?",
+   "options": [
+    "अफजल खाँ",
+    "शाइस्ता खाँ",
+    "मलिक अंबर",
+    "दिलेर खाँ"
+   ],
+   "explanation": "कहा जाता है कि शिवाजी ने लोहे के 'बघनखे' का उपयोग किया।"
+  },
+  "pa": {
+   "stem": "1659 ਵਿੱਚ ਪ੍ਰਤਾਪਗੜ੍ਹ ਵਿਖੇ ਸ਼ਿਵਾਜੀ ਨੇ ਬੀਜਾਪੁਰ ਦੇ ਕਿਹੜੇ ਸੈਨਾਪਤੀ ਨੂੰ ਮਾਰਿਆ?",
+   "options": [
+    "ਅਫ਼ਜ਼ਲ ਖ਼ਾਨ",
+    "ਸ਼ਾਇਸਤਾ ਖ਼ਾਨ",
+    "ਮਲਿਕ ਅੰਬਰ",
+    "ਦਿਲੇਰ ਖ਼ਾਨ"
+   ],
+   "explanation": "ਕਿਹਾ ਜਾਂਦਾ ਹੈ ਕਿ ਸ਼ਿਵਾਜੀ ਨੇ ਲੋਹੇ ਦੇ 'ਬਾਘ-ਨਹੁੰ' ਵਰਤੇ।"
   }
  },
  "HIS-CP011-V1-046": {
@@ -3705,6 +7419,38 @@
    "explanation": "ਉਸਨੇ ਅਫ਼ਗਾਨਾਂ ਤੋਂ ਉੱਤਰ-ਪੱਛਮੀ ਹੱਦ ਦੀ ਰਾਖੀ ਕੀਤੀ ਅਤੇ ਕਸ਼ਮੀਰ ਅਤੇ ਪਿਸ਼ਾਵਰ ਦਾ ਰਾਜਪਾਲ ਰਿਹਾ।"
   }
  },
+ "HIS-CP011-V1-047": {
+  "en": {
+   "stem": "Who was the Peshwa at the time of the Third Battle of Panipat?",
+   "options": [
+    "Baji Rao I",
+    "Baji Rao II",
+    "Balaji Baji Rao",
+    "Balaji Vishwanath"
+   ],
+   "explanation": "He was also called Nana Saheb and died soon after the defeat."
+  },
+  "hi": {
+   "stem": "पानीपत के तीसरे युद्ध के समय पेशवा कौन था?",
+   "options": [
+    "बाजीराव प्रथम",
+    "बाजीराव द्वितीय",
+    "बालाजी बाजीराव",
+    "बालाजी विश्वनाथ"
+   ],
+   "explanation": "उसे नाना साहिब भी कहते थे। हार के कुछ ही समय बाद उसकी मृत्यु हुई।"
+  },
+  "pa": {
+   "stem": "ਪਾਣੀਪਤ ਦੀ ਤੀਜੀ ਲੜਾਈ ਵੇਲੇ ਪੇਸ਼ਵਾ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਬਾਜੀਰਾਓ ਪਹਿਲਾ",
+    "ਬਾਜੀਰਾਓ ਦੂਜਾ",
+    "ਬਾਲਾਜੀ ਬਾਜੀਰਾਓ",
+    "ਬਾਲਾਜੀ ਵਿਸ਼ਵਨਾਥ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਨਾਨਾ ਸਾਹਿਬ ਵੀ ਕਹਿੰਦੇ ਸਨ। ਹਾਰ ਤੋਂ ਥੋੜ੍ਹੇ ਸਮੇਂ ਬਾਅਦ ਉਸ ਦੀ ਮੌਤ ਹੋ ਗਈ।"
+  }
+ },
  "HIS-CP011-V1-048": {
   "en": {
    "stem": "Into how many main misls were the Sikhs organised in the 18th century?",
@@ -3735,6 +7481,70 @@
     "16"
    ],
    "explanation": "ਰਣਜੀਤ ਸਿੰਘ ਸ਼ੁਕਰਚੱਕੀਆ ਮਿਸਲ ਦਾ ਸੀ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਉਸਨੇ ਬਹੁਤੀਆਂ ਮਿਸਲਾਂ ਨੂੰ ਆਪਣੇ ਅਧੀਨ ਕੀਤਾ।"
+  }
+ },
+ "HIS-CP011-V1-050": {
+  "en": {
+   "stem": "Which treaty ended the First Anglo-Maratha War in 1782?",
+   "options": [
+    "Treaty of Surat",
+    "Treaty of Bassein",
+    "Treaty of Purandar",
+    "Treaty of Salbai"
+   ],
+   "explanation": "It gave about 20 years of peace. Mahadji Sindhia arranged it."
+  },
+  "hi": {
+   "stem": "1782 में पहला आंग्ल-मराठा युद्ध किस संधि से समाप्त हुआ?",
+   "options": [
+    "सूरत की संधि",
+    "बसीन की संधि",
+    "पुरंदर की संधि",
+    "सालबाई की संधि"
+   ],
+   "explanation": "इससे लगभग 20 वर्ष शांति रही। इसे महादजी सिंधिया ने कराया।"
+  },
+  "pa": {
+   "stem": "1782 ਵਿੱਚ ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਮਰਾਠਾ ਜੰਗ ਕਿਹੜੀ ਸੰਧੀ ਨਾਲ ਖ਼ਤਮ ਹੋਈ?",
+   "options": [
+    "ਸੂਰਤ ਦੀ ਸੰਧੀ",
+    "ਬਸੀਨ ਦੀ ਸੰਧੀ",
+    "ਪੁਰੰਦਰ ਦੀ ਸੰਧੀ",
+    "ਸਾਲਬਾਈ ਦੀ ਸੰਧੀ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਲਗਭਗ 20 ਸਾਲ ਅਮਨ ਰਿਹਾ। ਇਹ ਮਹਾਦਜੀ ਸਿੰਧੀਆ ਨੇ ਕਰਵਾਈ।"
+  }
+ },
+ "HIS-CP011-V1-051": {
+  "en": {
+   "stem": "What was a decision of the Sarbat Khalsa, the general assembly of the Sikhs, called?",
+   "options": [
+    "Hukamnama",
+    "Zafarnama",
+    "Gurmata",
+    "Farman"
+   ],
+   "explanation": "The assembly met at the Akal Takht in Amritsar."
+  },
+  "hi": {
+   "stem": "सिखों की आम सभा 'सरबत खालसा' के निर्णय को क्या कहते थे?",
+   "options": [
+    "हुकमनामा",
+    "जफरनामा",
+    "गुरमता",
+    "फरमान"
+   ],
+   "explanation": "यह सभा अमृतसर के अकाल तख्त पर होती थी।"
+  },
+  "pa": {
+   "stem": "ਸਿੱਖਾਂ ਦੇ ਆਮ ਇਕੱਠ 'ਸਰਬੱਤ ਖ਼ਾਲਸਾ' ਦੇ ਫ਼ੈਸਲੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਸਨ?",
+   "options": [
+    "ਹੁਕਮਨਾਮਾ",
+    "ਜ਼ਫ਼ਰਨਾਮਾ",
+    "ਗੁਰਮਤਾ",
+    "ਫ਼ਰਮਾਨ"
+   ],
+   "explanation": "ਇਹ ਇਕੱਠ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਅਕਾਲ ਤਖ਼ਤ ਉੱਤੇ ਹੁੰਦਾ ਸੀ।"
   }
  },
  "HIS-CP011-V1-052": {
@@ -3772,27 +7582,225 @@
  "HIS-CP011-V1-053": {
   "en": {
    "options": [
-    "Sikhs resisted the Afghans and took Lahore by the mid-1760s",
-    "Afghan rule became permanent after 1761 and Sikh power ended",
-    "Maratha chiefs set up permanent rule at Lahore",
-    "The Mughals took back direct control of Punjab in the 1760s"
-   ]
+    "Sukerchakia",
+    "Bhangi",
+    "Ahluwalia",
+    "Ramgarhia"
+   ],
+   "stem": "Maharaja Ranjit Singh belonged to which misl?",
+   "explanation": "His father Mahan Singh was its chief."
   },
   "hi": {
    "options": [
-    "सिखों ने अफगानों का विरोध किया और 1760 के दशक के मध्य तक लाहौर ले लिया",
-    "1761 के बाद अफगान शासन स्थायी हो गया और सिख शक्ति समाप्त हो गई",
-    "मराठा सरदारों ने लाहौर में स्थायी शासन बना लिया",
-    "1760 के दशक में मुगलों ने पंजाब पर सीधा शासन फिर पा लिया"
-   ]
+    "सुकरचकिया",
+    "भंगी",
+    "आहलूवालिया",
+    "रामगढ़िया"
+   ],
+   "stem": "महाराजा रणजीत सिंह किस मिसल के थे?",
+   "explanation": "उनके पिता महान सिंह इसके सरदार थे।"
   },
   "pa": {
    "options": [
-    "ਸਿੱਖਾਂ ਨੇ ਅਫ਼ਗਾਨਾਂ ਦਾ ਵਿਰੋਧ ਕੀਤਾ ਅਤੇ 1760 ਦੇ ਦਹਾਕੇ ਦੇ ਅੱਧ ਤੱਕ ਲਾਹੌਰ ਲੈ ਲਿਆ",
-    "1761 ਤੋਂ ਬਾਅਦ ਅਫ਼ਗਾਨ ਰਾਜ ਪੱਕਾ ਹੋ ਗਿਆ ਅਤੇ ਸਿੱਖ ਤਾਕਤ ਖਤਮ ਹੋ ਗਈ",
-    "ਮਰਾਠਾ ਸਰਦਾਰਾਂ ਨੇ ਲਾਹੌਰ ਵਿੱਚ ਪੱਕਾ ਰਾਜ ਬਣਾ ਲਿਆ",
-    "1760 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਮੁਗਲਾਂ ਨੇ ਪੰਜਾਬ ਉੱਤੇ ਮੁੜ ਸਿੱਧਾ ਰਾਜ ਕਰ ਲਿਆ"
-   ]
+    "ਸ਼ੁਕਰਚੱਕੀਆ",
+    "ਭੰਗੀ",
+    "ਆਹਲੂਵਾਲੀਆ",
+    "ਰਾਮਗੜ੍ਹੀਆ"
+   ],
+   "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਕਿਹੜੀ ਮਿਸਲ ਦੇ ਸਨ?",
+   "explanation": "ਉਹਨਾਂ ਦੇ ਪਿਤਾ ਮਹਾਂ ਸਿੰਘ ਇਸ ਦੇ ਸਰਦਾਰ ਸਨ।"
+  }
+ },
+ "HIS-CP011-V1-054": {
+  "en": {
+   "stem": "Who founded the state of Patiala?",
+   "options": [
+    "Jassa Singh Ramgarhia",
+    "Bhupinder Singh",
+    "Charhat Singh",
+    "Baba Ala Singh"
+   ],
+   "explanation": "He belonged to the Phulkian family."
+  },
+  "hi": {
+   "stem": "पटियाला राज्य की स्थापना किसने की?",
+   "options": [
+    "जस्सा सिंह रामगढ़िया",
+    "भूपिंदर सिंह",
+    "चढ़त सिंह",
+    "बाबा आला सिंह"
+   ],
+   "explanation": "वे फुलकियाँ वंश के थे।"
+  },
+  "pa": {
+   "stem": "ਪਟਿਆਲਾ ਰਾਜ ਕਿਸ ਨੇ ਕਾਇਮ ਕੀਤਾ?",
+   "options": [
+    "ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ",
+    "ਭੁਪਿੰਦਰ ਸਿੰਘ",
+    "ਚੜ੍ਹਤ ਸਿੰਘ",
+    "ਬਾਬਾ ਆਲਾ ਸਿੰਘ"
+   ],
+   "explanation": "ਉਹ ਫੂਲਕੀਆਂ ਖ਼ਾਨਦਾਨ ਦੇ ਸਨ।"
+  }
+ },
+ "HIS-CP011-V1-055": {
+  "en": {
+   "stem": "Which French general trained the cavalry of Maharaja Ranjit Singh?",
+   "options": [
+    "Dupleix",
+    "Lally",
+    "Allard",
+    "Bussy"
+   ],
+   "explanation": "Ventura trained the infantry."
+  },
+  "hi": {
+   "stem": "महाराजा रणजीत सिंह की घुड़सवार सेना को किस फ्रांसीसी सेनापति ने प्रशिक्षित किया?",
+   "options": [
+    "डुप्ले",
+    "लाली",
+    "एलार्ड",
+    "बुसी"
+   ],
+   "explanation": "पैदल सेना को वेंचुरा ने प्रशिक्षित किया।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਘੋੜਸਵਾਰ ਫੌਜ ਨੂੰ ਕਿਹੜੇ ਫ਼ਰਾਂਸੀਸੀ ਜਰਨੈਲ ਨੇ ਸਿਖਲਾਈ ਦਿੱਤੀ?",
+   "options": [
+    "ਡੁਪਲੇ",
+    "ਲਾਲੀ",
+    "ਐਲਾਰਡ",
+    "ਬੁਸੀ"
+   ],
+   "explanation": "ਪੈਦਲ ਫੌਜ ਨੂੰ ਵੈਨਤੂਰਾ ਨੇ ਸਿਖਲਾਈ ਦਿੱਤੀ।"
+  }
+ },
+ "HIS-CP011-V1-056": {
+  "en": {
+   "stem": "In which year did Ranjit Singh take Lahore?",
+   "options": [
+    "1761",
+    "1799",
+    "1809",
+    "1839"
+   ],
+   "explanation": "He was crowned Maharaja there in 1801."
+  },
+  "hi": {
+   "stem": "रणजीत सिंह ने लाहौर किस वर्ष लिया?",
+   "options": [
+    "1761",
+    "1799",
+    "1809",
+    "1839"
+   ],
+   "explanation": "1801 में वहीं उनका महाराजा के रूप में अभिषेक हुआ।"
+  },
+  "pa": {
+   "stem": "ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਲਾਹੌਰ ਕਿਹੜੇ ਸਾਲ ਲਿਆ?",
+   "options": [
+    "1761",
+    "1799",
+    "1809",
+    "1839"
+   ],
+   "explanation": "1801 ਵਿੱਚ ਉੱਥੇ ਹੀ ਉਹਨਾਂ ਦੀ ਮਹਾਰਾਜਾ ਵਜੋਂ ਤਾਜਪੋਸ਼ੀ ਹੋਈ।"
+  }
+ },
+ "HIS-CP011-V1-057": {
+  "en": {
+   "stem": "From whom did Maharaja Ranjit Singh get the Koh-i-Noor diamond?",
+   "options": [
+    "Shah Shuja",
+    "Nadir Shah",
+    "Dost Muhammad Khan",
+    "Shah Alam II"
+   ],
+   "explanation": "Shah Shuja was a ruler of Afghanistan who took shelter at Lahore."
+  },
+  "hi": {
+   "stem": "महाराजा रणजीत सिंह को कोहिनूर हीरा किससे मिला?",
+   "options": [
+    "शाह शुजा",
+    "नादिर शाह",
+    "दोस्त मुहम्मद खाँ",
+    "शाह आलम द्वितीय"
+   ],
+   "explanation": "शाह शुजा अफगानिस्तान का शासक था जिसने लाहौर में शरण ली।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਨੂੰ ਕੋਹਿਨੂਰ ਹੀਰਾ ਕਿਸ ਤੋਂ ਮਿਲਿਆ?",
+   "options": [
+    "ਸ਼ਾਹ ਸ਼ੁਜਾ",
+    "ਨਾਦਿਰ ਸ਼ਾਹ",
+    "ਦੋਸਤ ਮੁਹੰਮਦ ਖ਼ਾਨ",
+    "ਸ਼ਾਹ ਆਲਮ ਦੂਜਾ"
+   ],
+   "explanation": "ਸ਼ਾਹ ਸ਼ੁਜਾ ਅਫ਼ਗਾਨਿਸਤਾਨ ਦਾ ਸ਼ਾਸਕ ਸੀ ਜਿਸ ਨੇ ਲਾਹੌਰ ਵਿੱਚ ਪਨਾਹ ਲਈ।"
+  }
+ },
+ "HIS-CP011-V1-058": {
+  "en": {
+   "stem": "In Shivaji's council, which minister was the commander-in-chief?",
+   "options": [
+    "Amatya",
+    "Sumant",
+    "Nyayadhish",
+    "Senapati"
+   ],
+   "explanation": "He was also called Sar-i-Naubat. The Amatya looked after finance."
+  },
+  "hi": {
+   "stem": "शिवाजी की परिषद में प्रधान सेनापति कौन-सा मंत्री था?",
+   "options": [
+    "अमात्य",
+    "सुमंत",
+    "न्यायाधीश",
+    "सेनापति"
+   ],
+   "explanation": "उसे सर-ए-नौबत भी कहते थे। अमात्य वित्त देखता था।"
+  },
+  "pa": {
+   "stem": "ਸ਼ਿਵਾਜੀ ਦੀ ਪਰਿਸ਼ਦ ਵਿੱਚ ਫੌਜਾਂ ਦਾ ਮੁਖੀ ਕਿਹੜਾ ਮੰਤਰੀ ਸੀ?",
+   "options": [
+    "ਅਮਾਤਯ",
+    "ਸੁਮੰਤ",
+    "ਨਿਆਏਧੀਸ਼",
+    "ਸੈਨਾਪਤੀ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਸਰ-ਏ-ਨੌਬਤ ਵੀ ਕਹਿੰਦੇ ਸਨ। ਅਮਾਤਯ ਵਿੱਤ ਦੇਖਦਾ ਸੀ।"
+  }
+ },
+ "HIS-CP011-V1-060": {
+  "en": {
+   "stem": "In which year did Maharaja Ranjit Singh die?",
+   "options": [
+    "1799",
+    "1839",
+    "1849",
+    "1857"
+   ],
+   "explanation": "The British annexed Punjab ten years later."
+  },
+  "hi": {
+   "stem": "महाराजा रणजीत सिंह का निधन किस वर्ष हुआ?",
+   "options": [
+    "1799",
+    "1839",
+    "1849",
+    "1857"
+   ],
+   "explanation": "दस वर्ष बाद अंग्रेजों ने पंजाब को मिला लिया।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦਾ ਦਿਹਾਂਤ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ?",
+   "options": [
+    "1799",
+    "1839",
+    "1849",
+    "1857"
+   ],
+   "explanation": "ਦਸ ਸਾਲ ਬਾਅਦ ਅੰਗਰੇਜ਼ਾਂ ਨੇ ਪੰਜਾਬ ਨੂੰ ਆਪਣੇ ਰਾਜ ਵਿੱਚ ਰਲਾ ਲਿਆ।"
   }
  },
  "HIS-CP012-V1-012": {
@@ -3821,30 +7829,164 @@
    ]
   }
  },
+ "HIS-CP012-V1-026": {
+  "en": {
+   "stem": "Who started the Dual Government in Bengal in 1765?",
+   "options": [
+    "Warren Hastings",
+    "Lord Cornwallis",
+    "Lord Wellesley",
+    "Robert Clive"
+   ],
+   "explanation": "The Company took the revenue, but the Nawab had to run the administration."
+  },
+  "hi": {
+   "stem": "1765 में बंगाल में द्वैध शासन किसने शुरू किया?",
+   "options": [
+    "वारेन हेस्टिंग्स",
+    "लॉर्ड कॉर्नवालिस",
+    "लॉर्ड वेलेजली",
+    "रॉबर्ट क्लाइव"
+   ],
+   "explanation": "राजस्व कंपनी लेती थी, पर प्रशासन नवाब को चलाना पड़ता था।"
+  },
+  "pa": {
+   "stem": "1765 ਵਿੱਚ ਬੰਗਾਲ ਵਿੱਚ ਦੋਹਰਾ ਰਾਜ ਪ੍ਰਬੰਧ ਕਿਸ ਨੇ ਸ਼ੁਰੂ ਕੀਤਾ?",
+   "options": [
+    "ਵਾਰਨ ਹੇਸਟਿੰਗਜ਼",
+    "ਲਾਰਡ ਕਾਰਨਵਾਲਿਸ",
+    "ਲਾਰਡ ਵੈਲਜ਼ਲੀ",
+    "ਰਾਬਰਟ ਕਲਾਈਵ"
+   ],
+   "explanation": "ਮਾਲੀਆ ਕੰਪਨੀ ਲੈਂਦੀ ਸੀ, ਪਰ ਪ੍ਰਬੰਧ ਨਵਾਬ ਨੂੰ ਚਲਾਉਣਾ ਪੈਂਦਾ ਸੀ।"
+  }
+ },
+ "HIS-CP012-V1-027": {
+  "en": {
+   "stem": "Who ended the Dual Government of Bengal in 1772?",
+   "options": [
+    "Robert Clive",
+    "Lord Dalhousie",
+    "Warren Hastings",
+    "Lord Ripon"
+   ],
+   "explanation": "He moved the treasury from Murshidabad to Calcutta."
+  },
+  "hi": {
+   "stem": "1772 में बंगाल का द्वैध शासन किसने समाप्त किया?",
+   "options": [
+    "रॉबर्ट क्लाइव",
+    "लॉर्ड डलहौजी",
+    "वारेन हेस्टिंग्स",
+    "लॉर्ड रिपन"
+   ],
+   "explanation": "वह कोषागार मुर्शिदाबाद से कलकत्ता ले गया।"
+  },
+  "pa": {
+   "stem": "1772 ਵਿੱਚ ਬੰਗਾਲ ਦਾ ਦੋਹਰਾ ਰਾਜ ਪ੍ਰਬੰਧ ਕਿਸ ਨੇ ਖ਼ਤਮ ਕੀਤਾ?",
+   "options": [
+    "ਰਾਬਰਟ ਕਲਾਈਵ",
+    "ਲਾਰਡ ਡਲਹੌਜ਼ੀ",
+    "ਵਾਰਨ ਹੇਸਟਿੰਗਜ਼",
+    "ਲਾਰਡ ਰਿਪਨ"
+   ],
+   "explanation": "ਉਹ ਖ਼ਜ਼ਾਨਾ ਮੁਰਸ਼ਿਦਾਬਾਦ ਤੋਂ ਕਲਕੱਤਾ ਲੈ ਗਿਆ।"
+  }
+ },
+ "HIS-CP012-V1-028": {
+  "en": {
+   "stem": "Where was Tipu Sultan killed in 1799?",
+   "options": [
+    "Bangalore",
+    "Srirangapatna",
+    "Madras",
+    "Vellore"
+   ],
+   "explanation": "He died defending his capital in the Fourth Anglo-Mysore War."
+  },
+  "hi": {
+   "stem": "1799 में टीपू सुल्तान कहाँ मारा गया?",
+   "options": [
+    "बैंगलोर",
+    "श्रीरंगपट्टनम",
+    "मद्रास",
+    "वेल्लोर"
+   ],
+   "explanation": "वह चौथे आंग्ल-मैसूर युद्ध में अपनी राजधानी की रक्षा करते हुए मरा।"
+  },
+  "pa": {
+   "stem": "1799 ਵਿੱਚ ਟੀਪੂ ਸੁਲਤਾਨ ਕਿੱਥੇ ਮਾਰਿਆ ਗਿਆ?",
+   "options": [
+    "ਬੰਗਲੌਰ",
+    "ਸ੍ਰੀਰੰਗਪਟਨਮ",
+    "ਮਦਰਾਸ",
+    "ਵੇਲੋਰ"
+   ],
+   "explanation": "ਉਹ ਚੌਥੀ ਅੰਗਰੇਜ਼-ਮੈਸੂਰ ਜੰਗ ਵਿੱਚ ਆਪਣੀ ਰਾਜਧਾਨੀ ਦੀ ਰਾਖੀ ਕਰਦਾ ਮਰਿਆ।"
+  }
+ },
+ "HIS-CP012-V1-029": {
+  "en": {
+   "stem": "Which Indian ruler planted a 'Tree of Liberty' in support of the French Revolution?",
+   "options": [
+    "Tipu Sultan",
+    "Haidar Ali",
+    "Ranjit Singh",
+    "Mir Qasim"
+   ],
+   "explanation": "He was also a member of the Jacobin Club."
+  },
+  "hi": {
+   "stem": "किस भारतीय शासक ने फ्रांसीसी क्रांति के समर्थन में 'स्वतंत्रता का वृक्ष' लगाया?",
+   "options": [
+    "टीपू सुल्तान",
+    "हैदर अली",
+    "रणजीत सिंह",
+    "मीर कासिम"
+   ],
+   "explanation": "वह जैकोबिन क्लब का सदस्य भी था।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਭਾਰਤੀ ਸ਼ਾਸਕ ਨੇ ਫ਼ਰਾਂਸੀਸੀ ਇਨਕਲਾਬ ਦੇ ਹੱਕ ਵਿੱਚ 'ਆਜ਼ਾਦੀ ਦਾ ਰੁੱਖ' ਲਾਇਆ?",
+   "options": [
+    "ਟੀਪੂ ਸੁਲਤਾਨ",
+    "ਹੈਦਰ ਅਲੀ",
+    "ਰਣਜੀਤ ਸਿੰਘ",
+    "ਮੀਰ ਕਾਸਿਮ"
+   ],
+   "explanation": "ਉਹ ਜੈਕੋਬਿਨ ਕਲੱਬ ਦਾ ਮੈਂਬਰ ਵੀ ਸੀ।"
+  }
+ },
  "HIS-CP012-V1-031": {
   "en": {
    "options": [
-    "It let allied rulers follow their own foreign policy",
-    "It removed British troops from the courts of Indian rulers",
-    "It gave Company protection but limited the ruler's freedom",
-    "It annexed states that had no natural male heir"
-   ]
+    "Lord Dalhousie",
+    "Lord Cornwallis",
+    "Lord Wellesley",
+    "Lord Canning"
+   ],
+   "stem": "Which Governor-General expanded British power through the Subsidiary Alliance?",
+   "explanation": "The allied ruler had to keep and pay for British troops."
   },
   "hi": {
    "options": [
-    "इसमें शासक अपनी विदेश नीति स्वयं चलाते थे",
-    "इससे भारतीय दरबारों से ब्रिटिश सेना हटाई गई",
-    "इसमें कंपनी की सुरक्षा मिलती थी, पर शासक की स्वतंत्रता घटती थी",
-    "इससे बिना पुरुष उत्तराधिकारी वाले राज्य मिलाए गए"
-   ]
+    "लॉर्ड डलहौजी",
+    "लॉर्ड कॉर्नवालिस",
+    "लॉर्ड वेलेजली",
+    "लॉर्ड कैनिंग"
+   ],
+   "stem": "किस गवर्नर-जनरल ने सहायक संधि से ब्रिटिश शक्ति बढ़ाई?",
+   "explanation": "संधि करने वाले शासक को ब्रिटिश सेना रखनी और उसका खर्च देना पड़ता था।"
   },
   "pa": {
    "options": [
-    "ਇਸ ਵਿੱਚ ਸ਼ਾਸਕ ਆਪਣੀ ਵਿਦੇਸ਼ ਨੀਤੀ ਆਪ ਚਲਾਉਂਦੇ ਸਨ",
-    "ਇਸ ਨਾਲ ਭਾਰਤੀ ਦਰਬਾਰਾਂ ਤੋਂ ਅੰਗਰੇਜ਼ੀ ਫੌਜ ਹਟਾਈ ਗਈ",
-    "ਇਸ ਵਿੱਚ ਕੰਪਨੀ ਦੀ ਸੁਰੱਖਿਆ ਮਿਲਦੀ ਸੀ, ਪਰ ਸ਼ਾਸਕ ਦੀ ਆਜ਼ਾਦੀ ਘਟਦੀ ਸੀ",
-    "ਇਸ ਨਾਲ ਬਿਨਾਂ ਪੁੱਤਰ ਵਾਰਸ ਵਾਲੇ ਰਾਜ ਮਿਲਾਏ ਗਏ"
-   ]
+    "ਲਾਰਡ ਡਲਹੌਜ਼ੀ",
+    "ਲਾਰਡ ਕਾਰਨਵਾਲਿਸ",
+    "ਲਾਰਡ ਵੈਲਜ਼ਲੀ",
+    "ਲਾਰਡ ਕੈਨਿੰਗ"
+   ],
+   "stem": "ਕਿਹੜੇ ਗਵਰਨਰ-ਜਨਰਲ ਨੇ ਸਹਾਇਕ ਸੰਧੀ ਨਾਲ ਬ੍ਰਿਟਿਸ਼ ਸ਼ਕਤੀ ਵਧਾਈ?",
+   "explanation": "ਸੰਧੀ ਕਰਨ ਵਾਲੇ ਸ਼ਾਸਕ ਨੂੰ ਬ੍ਰਿਟਿਸ਼ ਫੌਜ ਰੱਖਣੀ ਅਤੇ ਉਸ ਦਾ ਖ਼ਰਚ ਦੇਣਾ ਪੈਂਦਾ ਸੀ।"
   }
  },
  "HIS-CP012-V1-035": {
@@ -3905,6 +8047,70 @@
    "explanation": "ਟੀਪੂ ਸੁਲਤਾਨ ਨੇ ਆਪਣਾ ਲਗਭਗ ਅੱਧਾ ਰਾਜ ਛੱਡਿਆ ਅਤੇ ਆਪਣੇ ਦੋ ਪੁੱਤਰ ਬੰਧਕ ਵਜੋਂ ਭੇਜੇ।"
   }
  },
+ "HIS-CP012-V1-037": {
+  "en": {
+   "stem": "Which Indian state was the first to accept Wellesley's Subsidiary Alliance, in 1798?",
+   "options": [
+    "Hyderabad",
+    "Awadh",
+    "Mysore",
+    "Gwalior"
+   ],
+   "explanation": "The Nizam dismissed his French-trained troops."
+  },
+  "hi": {
+   "stem": "1798 में वेलेजली की सहायक संधि सबसे पहले किस राज्य ने मानी?",
+   "options": [
+    "हैदराबाद",
+    "अवध",
+    "मैसूर",
+    "ग्वालियर"
+   ],
+   "explanation": "निजाम ने अपनी फ्रांसीसी प्रशिक्षित सेना हटा दी।"
+  },
+  "pa": {
+   "stem": "1798 ਵਿੱਚ ਵੈਲਜ਼ਲੀ ਦੀ ਸਹਾਇਕ ਸੰਧੀ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੇ ਰਾਜ ਨੇ ਮੰਨੀ?",
+   "options": [
+    "ਹੈਦਰਾਬਾਦ",
+    "ਅਵਧ",
+    "ਮੈਸੂਰ",
+    "ਗਵਾਲੀਅਰ"
+   ],
+   "explanation": "ਨਿਜ਼ਾਮ ਨੇ ਆਪਣੀ ਫ਼ਰਾਂਸੀਸੀ ਸਿਖਲਾਈ ਵਾਲੀ ਫੌਜ ਹਟਾ ਦਿੱਤੀ।"
+  }
+ },
+ "HIS-CP012-V1-038": {
+  "en": {
+   "stem": "Which treaty followed the First Anglo-Sikh War in March 1846?",
+   "options": [
+    "Treaty of Amritsar (1809)",
+    "Treaty of Sugauli",
+    "Treaty of Yandabo",
+    "Treaty of Lahore"
+   ],
+   "explanation": "The Sikhs lost the land between the Sutlej and the Beas."
+  },
+  "hi": {
+   "stem": "मार्च 1846 में पहले आंग्ल-सिख युद्ध के बाद कौन-सी संधि हुई?",
+   "options": [
+    "अमृतसर की संधि (1809)",
+    "सुगौली की संधि",
+    "यांडबू की संधि",
+    "लाहौर की संधि"
+   ],
+   "explanation": "सिखों को सतलुज और ब्यास के बीच की भूमि छोड़नी पड़ी।"
+  },
+  "pa": {
+   "stem": "ਮਾਰਚ 1846 ਵਿੱਚ ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਤੋਂ ਬਾਅਦ ਕਿਹੜੀ ਸੰਧੀ ਹੋਈ?",
+   "options": [
+    "ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ (1809)",
+    "ਸੁਗੌਲੀ ਦੀ ਸੰਧੀ",
+    "ਯਾਂਡਾਬੂ ਦੀ ਸੰਧੀ",
+    "ਲਾਹੌਰ ਦੀ ਸੰਧੀ"
+   ],
+   "explanation": "ਸਿੱਖਾਂ ਨੂੰ ਸਤਲੁਜ ਅਤੇ ਬਿਆਸ ਵਿਚਕਾਰਲੀ ਜ਼ਮੀਨ ਛੱਡਣੀ ਪਈ।"
+  }
+ },
  "HIS-CP012-V1-042": {
   "en": {
    "stem": "Which Portuguese viceroy is linked with the 'Blue Water Policy'?",
@@ -3935,6 +8141,38 @@
     "ਫ੍ਰਾਂਸਿਸਕੋ ਡੀ ਅਲਮੀਡਾ"
    ],
    "explanation": "ਉਹ ਭਾਰਤ ਵਿੱਚ ਪਹਿਲਾ ਪੁਰਤਗਾਲੀ ਵਾਇਸਰਾਏ ਸੀ ਅਤੇ ਜ਼ਮੀਨ ਦੀ ਥਾਂ ਸਮੁੰਦਰ ਉੱਤੇ ਕਾਬੂ ਚਾਹੁੰਦਾ ਸੀ।"
+  }
+ },
+ "HIS-CP012-V1-045": {
+  "en": {
+   "stem": "Who was the last ruler of the Sikh kingdom when Punjab was annexed in 1849?",
+   "options": [
+    "Duleep Singh",
+    "Sher Singh",
+    "Kharak Singh",
+    "Nau Nihal Singh"
+   ],
+   "explanation": "He was still a child and was later sent to England."
+  },
+  "hi": {
+   "stem": "1849 में पंजाब के विलय के समय सिख राज्य का अंतिम शासक कौन था?",
+   "options": [
+    "दलीप सिंह",
+    "शेर सिंह",
+    "खड़क सिंह",
+    "नौनिहाल सिंह"
+   ],
+   "explanation": "वे तब बालक थे और बाद में इंग्लैंड भेजे गए।"
+  },
+  "pa": {
+   "stem": "1849 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਰਲੇਵੇਂ ਵੇਲੇ ਸਿੱਖ ਰਾਜ ਦੇ ਆਖ਼ਰੀ ਸ਼ਾਸਕ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਦਲੀਪ ਸਿੰਘ",
+    "ਸ਼ੇਰ ਸਿੰਘ",
+    "ਖੜਕ ਸਿੰਘ",
+    "ਨੌਨਿਹਾਲ ਸਿੰਘ"
+   ],
+   "explanation": "ਉਹ ਉਦੋਂ ਬੱਚੇ ਸਨ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਇੰਗਲੈਂਡ ਭੇਜੇ ਗਏ।"
   }
  },
  "HIS-CP012-V1-047": {
@@ -4059,6 +8297,70 @@
    "explanation": "ਇਸ ਨਾਲ ਐਂਗਲੋ-ਨੇਪਾਲ ਯੁੱਧ ਖਤਮ ਹੋਇਆ। ਅੰਗਰੇਜ਼ਾਂ ਨੂੰ ਗੜ੍ਹਵਾਲ ਅਤੇ ਕੁਮਾਊਂ ਮਿਲੇ।"
   }
  },
+ "HIS-CP012-V1-052": {
+  "en": {
+   "stem": "On what ground did Dalhousie annex Awadh in 1856?",
+   "options": [
+    "Doctrine of Lapse",
+    "Misgovernment",
+    "Non-payment of loans",
+    "Help to the French"
+   ],
+   "explanation": "Its ruler Wajid Ali Shah was sent to Calcutta."
+  },
+  "hi": {
+   "stem": "1856 में डलहौजी ने अवध को किस आधार पर मिलाया?",
+   "options": [
+    "व्यपगत सिद्धांत",
+    "कुशासन",
+    "ऋण न चुकाना",
+    "फ्रांस की सहायता"
+   ],
+   "explanation": "वहाँ के शासक वाजिद अली शाह को कलकत्ता भेज दिया गया।"
+  },
+  "pa": {
+   "stem": "1856 ਵਿੱਚ ਡਲਹੌਜ਼ੀ ਨੇ ਅਵਧ ਨੂੰ ਕਿਹੜੇ ਅਧਾਰ ਉੱਤੇ ਰਲਾਇਆ?",
+   "options": [
+    "ਲੈਪਸ ਦੀ ਨੀਤੀ",
+    "ਮਾੜਾ ਰਾਜ ਪ੍ਰਬੰਧ",
+    "ਕਰਜ਼ਾ ਨਾ ਮੋੜਨਾ",
+    "ਫ਼ਰਾਂਸ ਦੀ ਮਦਦ"
+   ],
+   "explanation": "ਉੱਥੋਂ ਦੇ ਸ਼ਾਸਕ ਵਾਜਿਦ ਅਲੀ ਸ਼ਾਹ ਨੂੰ ਕਲਕੱਤਾ ਭੇਜ ਦਿੱਤਾ ਗਿਆ।"
+  }
+ },
+ "HIS-CP012-V1-053": {
+  "en": {
+   "stem": "Which city came to the English as part of the dowry of the Portuguese princess Catherine?",
+   "options": [
+    "Bombay",
+    "Madras",
+    "Calcutta",
+    "Surat"
+   ],
+   "explanation": "King Charles II gave it to the Company in 1668."
+  },
+  "hi": {
+   "stem": "पुर्तगाली राजकुमारी कैथरीन के दहेज में अंग्रेजों को कौन-सा नगर मिला?",
+   "options": [
+    "बंबई",
+    "मद्रास",
+    "कलकत्ता",
+    "सूरत"
+   ],
+   "explanation": "राजा चार्ल्स द्वितीय ने इसे 1668 में कंपनी को दिया।"
+  },
+  "pa": {
+   "stem": "ਪੁਰਤਗਾਲੀ ਰਾਜਕੁਮਾਰੀ ਕੈਥਰੀਨ ਦੇ ਦਾਜ ਵਿੱਚ ਅੰਗਰੇਜ਼ਾਂ ਨੂੰ ਕਿਹੜਾ ਸ਼ਹਿਰ ਮਿਲਿਆ?",
+   "options": [
+    "ਬੰਬਈ",
+    "ਮਦਰਾਸ",
+    "ਕਲਕੱਤਾ",
+    "ਸੂਰਤ"
+   ],
+   "explanation": "ਰਾਜਾ ਚਾਰਲਸ ਦੂਜੇ ਨੇ ਇਹ 1668 ਵਿੱਚ ਕੰਪਨੀ ਨੂੰ ਦਿੱਤਾ।"
+  }
+ },
  "HIS-CP012-V1-054": {
   "en": {
    "stem": "Tranquebar in Tamil Nadu was the first Indian settlement of which European people?",
@@ -4091,6 +8393,38 @@
    "explanation": "ਡੈਨਿਸ਼ ਲੋਕ ਇੱਥੇ 1620 ਵਿੱਚ ਵਸੇ। 1845 ਵਿੱਚ ਉਹਨਾਂ ਨੇ ਆਪਣੀਆਂ ਭਾਰਤੀ ਬਸਤੀਆਂ ਅੰਗਰੇਜ਼ਾਂ ਨੂੰ ਵੇਚ ਦਿੱਤੀਆਂ।"
   }
  },
+ "HIS-CP012-V1-055": {
+  "en": {
+   "stem": "Who led the English army at the Battle of Wandiwash in 1760?",
+   "options": [
+    "Robert Clive",
+    "Count de Lally",
+    "Eyre Coote",
+    "Hector Munro"
+   ],
+   "explanation": "He defeated the French under Count de Lally."
+  },
+  "hi": {
+   "stem": "1760 के वांडीवाश के युद्ध में अंग्रेजी सेना का नेतृत्व किसने किया?",
+   "options": [
+    "रॉबर्ट क्लाइव",
+    "काउंट डी लाली",
+    "आयर कूट",
+    "हेक्टर मुनरो"
+   ],
+   "explanation": "उसने काउंट डी लाली की फ्रांसीसी सेना को हराया।"
+  },
+  "pa": {
+   "stem": "1760 ਦੀ ਵਾਂਡੀਵਾਸ਼ ਦੀ ਲੜਾਈ ਵਿੱਚ ਅੰਗਰੇਜ਼ੀ ਫੌਜ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਰਾਬਰਟ ਕਲਾਈਵ",
+    "ਕਾਊਂਟ ਡੀ ਲਾਲੀ",
+    "ਆਇਰ ਕੂਟ",
+    "ਹੈਕਟਰ ਮੁਨਰੋ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਕਾਊਂਟ ਡੀ ਲਾਲੀ ਦੀ ਫ਼ਰਾਂਸੀਸੀ ਫੌਜ ਨੂੰ ਹਰਾਇਆ।"
+  }
+ },
  "HIS-CP012-V1-056": {
   "en": {
    "options": [
@@ -4115,6 +8449,70 @@
     "ਪੰਜਾਬ ਨੂੰ ਮਿਲਾਉਣਾ ਅਤੇ ਲੈਪਸ ਦਾ ਸਿਧਾਂਤ",
     "ਸਹਾਇਕ ਸੰਧੀ ਅਤੇ ਸਥਾਈ ਬੰਦੋਬਸਤ"
    ]
+  }
+ },
+ "HIS-CP012-V1-057": {
+  "en": {
+   "stem": "The 'Black Hole' incident of 1756 is linked with which place?",
+   "options": [
+    "Fort William, Calcutta",
+    "Fort St. George, Madras",
+    "Red Fort, Delhi",
+    "Surat Castle, Gujarat"
+   ],
+   "explanation": "English prisoners are said to have died there in a small room. Historians doubt the numbers."
+  },
+  "hi": {
+   "stem": "1756 की 'ब्लैक होल' घटना किस स्थान से जुड़ी है?",
+   "options": [
+    "फोर्ट विलियम, कलकत्ता",
+    "फोर्ट सेंट जॉर्ज, मद्रास",
+    "लाल किला, दिल्ली",
+    "सूरत का किला, गुजरात"
+   ],
+   "explanation": "कहा जाता है कि एक छोटे कमरे में अंग्रेज कैदी मरे। इतिहासकार संख्या पर संदेह करते हैं।"
+  },
+  "pa": {
+   "stem": "1756 ਦੀ 'ਬਲੈਕ ਹੋਲ' ਘਟਨਾ ਕਿਹੜੀ ਥਾਂ ਨਾਲ ਜੁੜੀ ਹੈ?",
+   "options": [
+    "ਫੋਰਟ ਵਿਲੀਅਮ, ਕਲਕੱਤਾ",
+    "ਫੋਰਟ ਸੇਂਟ ਜਾਰਜ, ਮਦਰਾਸ",
+    "ਲਾਲ ਕਿਲ੍ਹਾ, ਦਿੱਲੀ",
+    "ਸੂਰਤ ਦਾ ਕਿਲ੍ਹਾ, ਗੁਜਰਾਤ"
+   ],
+   "explanation": "ਕਿਹਾ ਜਾਂਦਾ ਹੈ ਕਿ ਇੱਕ ਛੋਟੇ ਕਮਰੇ ਵਿੱਚ ਅੰਗਰੇਜ਼ ਕੈਦੀ ਮਰੇ। ਇਤਿਹਾਸਕਾਰ ਗਿਣਤੀ ਉੱਤੇ ਸ਼ੱਕ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ "HIS-CP012-V1-058": {
+  "en": {
+   "stem": "Who led the Company's army at the Battle of Buxar in 1764?",
+   "options": [
+    "Robert Clive",
+    "Eyre Coote",
+    "Arthur Wellesley",
+    "Hector Munro"
+   ],
+   "explanation": "Clive was in England at that time."
+  },
+  "hi": {
+   "stem": "1764 के बक्सर के युद्ध में कंपनी की सेना का नेतृत्व किसने किया?",
+   "options": [
+    "रॉबर्ट क्लाइव",
+    "आयर कूट",
+    "आर्थर वेलेजली",
+    "हेक्टर मुनरो"
+   ],
+   "explanation": "क्लाइव तब इंग्लैंड में था।"
+  },
+  "pa": {
+   "stem": "1764 ਦੀ ਬਕਸਰ ਦੀ ਲੜਾਈ ਵਿੱਚ ਕੰਪਨੀ ਦੀ ਫੌਜ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਰਾਬਰਟ ਕਲਾਈਵ",
+    "ਆਇਰ ਕੂਟ",
+    "ਆਰਥਰ ਵੈਲਜ਼ਲੀ",
+    "ਹੈਕਟਰ ਮੁਨਰੋ"
+   ],
+   "explanation": "ਕਲਾਈਵ ਉਦੋਂ ਇੰਗਲੈਂਡ ਵਿੱਚ ਸੀ।"
   }
  },
  "HIS-CP012-V1-059": {
