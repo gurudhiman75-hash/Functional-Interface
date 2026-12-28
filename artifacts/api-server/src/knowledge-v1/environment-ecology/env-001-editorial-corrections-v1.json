@@ -2686,5 +2686,2981 @@
    ],
    "explanation": "ਇੱਥੇ ਚਾਰ ਵੱਡੀਆਂ ਬਿੱਲੀਆਂ ਹਨ: ਬਾਘ, ਤੇਂਦੂਆ, ਬਰਫ਼ੀਲਾ ਤੇਂਦੂਆ ਅਤੇ ਧੱਬੇਦਾਰ (ਕਲਾਊਡਿਡ) ਤੇਂਦੂਆ।"
   }
+ },
+ "ENV-CP008-V1-003": {
+  "en": {
+   "stem": "Project Cheetah began on 17 September 2022 at which national park?",
+   "options": [
+    "Kanha",
+    "Bandhavgarh",
+    "Kuno",
+    "Ranthambore"
+   ],
+   "explanation": "Kuno is in Madhya Pradesh. The first eight cheetahs came from Namibia."
+  },
+  "hi": {
+   "stem": "प्रोजेक्ट चीता 17 सितंबर 2022 को किस राष्ट्रीय उद्यान में शुरू हुआ?",
+   "options": [
+    "कान्हा",
+    "बांधवगढ़",
+    "कूनो",
+    "रणथंभौर"
+   ],
+   "explanation": "कूनो मध्य प्रदेश में है। पहले आठ चीते नामीबिया से आए थे।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੋਜੈਕਟ ਚੀਤਾ 17 ਸਤੰਬਰ 2022 ਨੂੰ ਕਿਸ ਨੈਸ਼ਨਲ ਪਾਰਕ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ?",
+   "options": [
+    "ਕਾਨ੍ਹਾ",
+    "ਬਾਂਧਵਗੜ੍ਹ",
+    "ਕੂਨੋ",
+    "ਰਣਥੰਭੌਰ"
+   ],
+   "explanation": "ਕੂਨੋ ਮੱਧ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਹੈ। ਪਹਿਲੇ ਅੱਠ ਚੀਤੇ ਨਾਮੀਬੀਆ ਤੋਂ ਆਏ ਸਨ।"
+  }
+ },
+ "ENV-CP008-V1-008": {
+  "en": {
+   "stem": "World Wildlife Day is observed every year on",
+   "options": [
+    "22 May",
+    "5 June",
+    "29 July",
+    "3 March"
+   ],
+   "explanation": "CITES was signed on this date in 1973."
+  },
+  "hi": {
+   "stem": "विश्व वन्यजीव दिवस प्रतिवर्ष कब मनाया जाता है?",
+   "options": [
+    "22 मई",
+    "5 जून",
+    "29 जुलाई",
+    "3 मार्च"
+   ],
+   "explanation": "1973 में इसी तिथि को CITES पर हस्ताक्षर हुए थे।"
+  },
+  "pa": {
+   "stem": "ਵਿਸ਼ਵ ਜੰਗਲੀ ਜੀਵ ਦਿਵਸ ਹਰ ਸਾਲ ਕਦੋਂ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "22 ਮਈ",
+    "5 ਜੂਨ",
+    "29 ਜੁਲਾਈ",
+    "3 ਮਾਰਚ"
+   ],
+   "explanation": "1973 ਵਿੱਚ ਇਸੇ ਤਾਰੀਖ਼ ਨੂੰ CITES ਉੱਤੇ ਦਸਤਖ਼ਤ ਹੋਏ ਸਨ।"
+  }
+ },
+ "ENV-CP008-V1-011": {
+  "en": {
+   "stem": "The Great Indian Bustard is the State bird of",
+   "options": [
+    "Gujarat",
+    "Punjab",
+    "Rajasthan",
+    "Madhya Pradesh"
+   ],
+   "explanation": "It is Critically Endangered. Its local name is Godawan."
+  },
+  "hi": {
+   "stem": "ग्रेट इंडियन बस्टर्ड (सोन चिड़िया) किस राज्य का राज्य पक्षी है?",
+   "options": [
+    "गुजरात",
+    "पंजाब",
+    "राजस्थान",
+    "मध्य प्रदेश"
+   ],
+   "explanation": "यह अति संकटग्रस्त है। इसका स्थानीय नाम गोडावण है।"
+  },
+  "pa": {
+   "stem": "ਗ੍ਰੇਟ ਇੰਡੀਅਨ ਬਸਟਰਡ (ਸੋਨ ਚਿੜੀ) ਕਿਸ ਰਾਜ ਦਾ ਰਾਜ ਪੰਛੀ ਹੈ?",
+   "options": [
+    "ਗੁਜਰਾਤ",
+    "ਪੰਜਾਬ",
+    "ਰਾਜਸਥਾਨ",
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਅਤਿ ਗੰਭੀਰ ਖ਼ਤਰੇ ਵਿੱਚ ਹੈ। ਇਸ ਦਾ ਸਥਾਨਕ ਨਾਂ ਗੋਡਾਵਣ ਹੈ।"
+  }
+ },
+ "ENV-CP008-V1-024": {
+  "en": {
+   "stem": "Which drug given to cattle caused the sharp fall in India's vultures?",
+   "options": [
+    "Paracetamol",
+    "Penicillin",
+    "Aspirin",
+    "Diclofenac"
+   ],
+   "explanation": "Vultures died of kidney failure after eating treated carcasses. Its use for animals was banned in 2006."
+  },
+  "hi": {
+   "stem": "पशुओं को दी जाने वाली किस दवा से भारत में गिद्ध तेजी से घटे?",
+   "options": [
+    "पैरासिटामोल",
+    "पेनिसिलिन",
+    "एस्पिरिन",
+    "डाइक्लोफेनाक"
+   ],
+   "explanation": "ऐसे पशुओं के शव खाने से गिद्धों के गुर्दे खराब हो गए। पशुओं में इसका उपयोग 2006 में प्रतिबंधित हुआ।"
+  },
+  "pa": {
+   "stem": "ਪਸ਼ੂਆਂ ਨੂੰ ਦਿੱਤੀ ਜਾਣ ਵਾਲੀ ਕਿਸ ਦਵਾਈ ਨਾਲ ਭਾਰਤ ਵਿੱਚ ਗਿਰਝਾਂ ਤੇਜ਼ੀ ਨਾਲ ਘਟੀਆਂ?",
+   "options": [
+    "ਪੈਰਾਸੀਟਾਮੋਲ",
+    "ਪੈਨਿਸਿਲਿਨ",
+    "ਐਸਪਰੀਨ",
+    "ਡਾਈਕਲੋਫੀਨੈਕ"
+   ],
+   "explanation": "ਅਜਿਹੇ ਪਸ਼ੂਆਂ ਦੀਆਂ ਲਾਸ਼ਾਂ ਖਾਣ ਨਾਲ ਗਿਰਝਾਂ ਦੇ ਗੁਰਦੇ ਖ਼ਰਾਬ ਹੋ ਗਏ। ਪਸ਼ੂਆਂ ਲਈ ਇਸ ਦੀ ਵਰਤੋਂ 2006 ਵਿੱਚ ਬੰਦ ਕੀਤੀ ਗਈ।"
+  }
+ },
+ "ENV-CP008-V1-028": {
+  "en": {
+   "stem": "In which year was the cheetah declared extinct in India?",
+   "options": [
+    "1947",
+    "1972",
+    "1991",
+    "1952"
+   ],
+   "explanation": "It returned in 2022 when cheetahs were brought from Africa."
+  },
+  "hi": {
+   "stem": "भारत में चीते को किस वर्ष विलुप्त घोषित किया गया?",
+   "options": [
+    "1947",
+    "1972",
+    "1991",
+    "1952"
+   ],
+   "explanation": "2022 में अफ्रीका से चीते लाकर इसे पुनः बसाया गया।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਚੀਤੇ ਨੂੰ ਕਿਸ ਸਾਲ ਲੁਪਤ ਐਲਾਨਿਆ ਗਿਆ?",
+   "options": [
+    "1947",
+    "1972",
+    "1991",
+    "1952"
+   ],
+   "explanation": "2022 ਵਿੱਚ ਅਫ਼ਰੀਕਾ ਤੋਂ ਚੀਤੇ ਲਿਆ ਕੇ ਇਸ ਨੂੰ ਮੁੜ ਵਸਾਇਆ ਗਿਆ।"
+  }
+ },
+ "ENV-CP008-V1-031": {
+  "en": {
+   "stem": "The Svalbard Global Seed Vault is located in",
+   "options": [
+    "Iceland",
+    "Canada",
+    "Norway",
+    "Russia"
+   ],
+   "explanation": "It keeps spare copies of the world's crop seeds in the frozen Arctic."
+  },
+  "hi": {
+   "stem": "स्वालबार्ड वैश्विक बीज भंडार कहाँ स्थित है?",
+   "options": [
+    "आइसलैंड",
+    "कनाडा",
+    "नॉर्वे",
+    "रूस"
+   ],
+   "explanation": "यहाँ बर्फीले आर्कटिक में विश्व की फसलों के बीजों की अतिरिक्त प्रतियाँ रखी जाती हैं।"
+  },
+  "pa": {
+   "stem": "ਸਵਾਲਬਾਰਡ ਵਿਸ਼ਵ ਬੀਜ ਭੰਡਾਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਆਈਸਲੈਂਡ",
+    "ਕੈਨੇਡਾ",
+    "ਨਾਰਵੇ",
+    "ਰੂਸ"
+   ],
+   "explanation": "ਇੱਥੇ ਬਰਫ਼ੀਲੇ ਆਰਕਟਿਕ ਵਿੱਚ ਦੁਨੀਆ ਦੀਆਂ ਫ਼ਸਲਾਂ ਦੇ ਬੀਜ ਵਾਧੂ ਤੌਰ ਉੱਤੇ ਸੰਭਾਲੇ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP008-V1-032": {
+  "en": {
+   "stem": "India's high-altitude seed vault at Chang La is in",
+   "options": [
+    "Sikkim",
+    "Himachal Pradesh",
+    "Arunachal Pradesh",
+    "Ladakh"
+   ],
+   "explanation": "The cold, dry mountain air helps the seeds last for many years."
+  },
+  "hi": {
+   "stem": "चांग ला स्थित भारत का उच्च पर्वतीय बीज भंडार कहाँ है?",
+   "options": [
+    "सिक्किम",
+    "हिमाचल प्रदेश",
+    "अरुणाचल प्रदेश",
+    "लद्दाख"
+   ],
+   "explanation": "ठंडी और शुष्क पर्वतीय वायु में बीज अनेक वर्षों तक सुरक्षित रहते हैं।"
+  },
+  "pa": {
+   "stem": "ਚਾਂਗ ਲਾ ਵਿਖੇ ਭਾਰਤ ਦਾ ਉੱਚੇ ਪਹਾੜਾਂ ਵਾਲਾ ਬੀਜ ਭੰਡਾਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਸਿੱਕਮ",
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਲੱਦਾਖ"
+   ],
+   "explanation": "ਠੰਢੀ ਅਤੇ ਖੁਸ਼ਕ ਪਹਾੜੀ ਹਵਾ ਵਿੱਚ ਬੀਜ ਕਈ ਸਾਲ ਸੁਰੱਖਿਅਤ ਰਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP008-V1-037": {
+  "en": {
+   "stem": "In which year did India start its Crocodile Conservation Project?",
+   "options": [
+    "1975",
+    "1973",
+    "1992",
+    "2009"
+   ],
+   "explanation": "It covers the gharial, the mugger and the saltwater crocodile."
+  },
+  "hi": {
+   "stem": "भारत में मगरमच्छ संरक्षण परियोजना कब शुरू हुई?",
+   "options": [
+    "1975",
+    "1973",
+    "1992",
+    "2009"
+   ],
+   "explanation": "इसमें घड़ियाल, मगर और खारे पानी का मगरमच्छ शामिल हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਮਗਰਮੱਛ ਸੰਭਾਲ ਪ੍ਰੋਜੈਕਟ ਕਦੋਂ ਸ਼ੁਰੂ ਹੋਇਆ?",
+   "options": [
+    "1975",
+    "1973",
+    "1992",
+    "2009"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਘੜਿਆਲ, ਮੱਗਰ ਅਤੇ ਖਾਰੇ ਪਾਣੀ ਦਾ ਮਗਰਮੱਛ ਸ਼ਾਮਲ ਹਨ।"
+  }
+ },
+ "ENV-CP008-V1-038": {
+  "en": {
+   "stem": "Project Dolphin was announced by the Prime Minister in",
+   "options": [
+    "2009",
+    "2020",
+    "2014",
+    "2022"
+   ],
+   "explanation": "It was announced on 15 August and covers both river and sea dolphins."
+  },
+  "hi": {
+   "stem": "प्रोजेक्ट डॉल्फिन की घोषणा प्रधानमंत्री ने कब की?",
+   "options": [
+    "2009",
+    "2020",
+    "2014",
+    "2022"
+   ],
+   "explanation": "इसकी घोषणा 15 अगस्त को हुई। इसमें नदी और समुद्र दोनों की डॉल्फिन शामिल हैं।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੋਜੈਕਟ ਡੌਲਫਿਨ ਦਾ ਐਲਾਨ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੇ ਕਦੋਂ ਕੀਤਾ?",
+   "options": [
+    "2009",
+    "2020",
+    "2014",
+    "2022"
+   ],
+   "explanation": "ਇਸ ਦਾ ਐਲਾਨ 15 ਅਗਸਤ ਨੂੰ ਹੋਇਆ। ਇਸ ਵਿੱਚ ਦਰਿਆ ਅਤੇ ਸਮੁੰਦਰ ਦੋਵਾਂ ਦੀਆਂ ਡੌਲਫਿਨਾਂ ਸ਼ਾਮਲ ਹਨ।"
+  }
+ },
+ "ENV-CP008-V1-042": {
+  "en": {
+   "stem": "Which of these Indian animals is listed as Critically Endangered by the IUCN?",
+   "options": [
+    "Bengal tiger",
+    "Gharial",
+    "Asian elephant",
+    "Snow leopard"
+   ],
+   "explanation": "The tiger and the Asian elephant are Endangered. The snow leopard is Vulnerable."
+  },
+  "hi": {
+   "stem": "इनमें से किस भारतीय जीव को IUCN ने अति संकटग्रस्त श्रेणी में रखा है?",
+   "options": [
+    "बंगाल बाघ",
+    "घड़ियाल",
+    "एशियाई हाथी",
+    "हिम तेंदुआ"
+   ],
+   "explanation": "बाघ और एशियाई हाथी संकटग्रस्त हैं। हिम तेंदुआ असुरक्षित श्रेणी में है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਸ ਭਾਰਤੀ ਜੀਵ ਨੂੰ IUCN ਨੇ ਅਤਿ ਗੰਭੀਰ ਖ਼ਤਰੇ ਵਾਲੀ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਰੱਖਿਆ ਹੈ?",
+   "options": [
+    "ਬੰਗਾਲ ਬਾਘ",
+    "ਘੜਿਆਲ",
+    "ਏਸ਼ੀਆਈ ਹਾਥੀ",
+    "ਬਰਫ਼ੀਲਾ ਤੇਂਦੂਆ"
+   ],
+   "explanation": "ਬਾਘ ਅਤੇ ਏਸ਼ੀਆਈ ਹਾਥੀ ਖ਼ਤਰੇ ਵਿੱਚ (EN) ਹਨ। ਬਰਫ਼ੀਲਾ ਤੇਂਦੂਆ ਅਸੁਰੱਖਿਅਤ (VU) ਹੈ।"
+  }
+ },
+ "ENV-CP008-V1-043": {
+  "en": {
+   "stem": "From which three countries has India brought cheetahs so far?",
+   "options": [
+    "Namibia, Kenya and Botswana",
+    "South Africa, Kenya and Iran",
+    "Namibia, South Africa and Botswana",
+    "Tanzania, Namibia and Kenya"
+   ],
+   "explanation": "They came in 2022, 2023 and 2026 respectively."
+  },
+  "hi": {
+   "stem": "भारत अब तक किन तीन देशों से चीते लाया है?",
+   "options": [
+    "नामीबिया, केन्या और बोत्सवाना",
+    "दक्षिण अफ्रीका, केन्या और ईरान",
+    "नामीबिया, दक्षिण अफ्रीका और बोत्सवाना",
+    "तंजानिया, नामीबिया और केन्या"
+   ],
+   "explanation": "ये क्रमशः 2022, 2023 और 2026 में आए।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਹੁਣ ਤੱਕ ਕਿਹੜੇ ਤਿੰਨ ਦੇਸ਼ਾਂ ਤੋਂ ਚੀਤੇ ਲਿਆਇਆ ਹੈ?",
+   "options": [
+    "ਨਾਮੀਬੀਆ, ਕੀਨੀਆ ਅਤੇ ਬੋਤਸਵਾਨਾ",
+    "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ, ਕੀਨੀਆ ਅਤੇ ਈਰਾਨ",
+    "ਨਾਮੀਬੀਆ, ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਅਤੇ ਬੋਤਸਵਾਨਾ",
+    "ਤਨਜ਼ਾਨੀਆ, ਨਾਮੀਬੀਆ ਅਤੇ ਕੀਨੀਆ"
+   ],
+   "explanation": "ਇਹ ਕ੍ਰਮਵਾਰ 2022, 2023 ਅਤੇ 2026 ਵਿੱਚ ਆਏ।"
+  }
+ },
+ "ENV-CP008-V1-044": {
+  "en": {
+   "stem": "What is the IUCN status of the greater one-horned rhinoceros?",
+   "options": [
+    "Critically Endangered",
+    "Endangered",
+    "Least Concern",
+    "Vulnerable"
+   ],
+   "explanation": "It moved from Endangered to Vulnerable in 2008 as its numbers rose. Most live in Kaziranga."
+  },
+  "hi": {
+   "stem": "एक सींग वाले भारतीय गैंडे की IUCN स्थिति क्या है?",
+   "options": [
+    "अति संकटग्रस्त",
+    "संकटग्रस्त",
+    "कम चिंताजनक",
+    "असुरक्षित"
+   ],
+   "explanation": "संख्या बढ़ने से 2008 में इसे संकटग्रस्त से असुरक्षित श्रेणी में लाया गया। अधिकांश काजीरंगा में हैं।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਸਿੰਗ ਵਾਲੇ ਭਾਰਤੀ ਗੈਂਡੇ ਦੀ IUCN ਸ਼੍ਰੇਣੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਅਤਿ ਗੰਭੀਰ ਖ਼ਤਰੇ ਵਿੱਚ (CR)",
+    "ਖ਼ਤਰੇ ਵਿੱਚ (EN)",
+    "ਘੱਟ ਚਿੰਤਾ (LC)",
+    "ਅਸੁਰੱਖਿਅਤ (VU)"
+   ],
+   "explanation": "ਗਿਣਤੀ ਵਧਣ ਕਰਕੇ 2008 ਵਿੱਚ ਇਸ ਨੂੰ EN ਤੋਂ VU ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਲਿਆਂਦਾ ਗਿਆ। ਬਹੁਤੇ ਕਾਜ਼ੀਰੰਗਾ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ "ENV-CP008-V2-058": {
+  "en": {
+   "stem": "Which State has the most wild elephants in the 2021–25 estimate?",
+   "options": [
+    "Assam",
+    "Karnataka",
+    "Kerala",
+    "Tamil Nadu"
+   ],
+   "explanation": "Karnataka has about 6,000 of India's 22,446 elephants. Assam is second."
+  },
+  "hi": {
+   "stem": "2021–25 के आकलन में सर्वाधिक जंगली हाथी किस राज्य में हैं?",
+   "options": [
+    "असम",
+    "कर्नाटक",
+    "केरल",
+    "तमिलनाडु"
+   ],
+   "explanation": "भारत के 22,446 हाथियों में से लगभग 6,000 कर्नाटक में हैं। असम दूसरे स्थान पर है।"
+  },
+  "pa": {
+   "stem": "2021–25 ਦੇ ਅਨੁਮਾਨ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਜੰਗਲੀ ਹਾਥੀ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹਨ?",
+   "options": [
+    "ਅਸਾਮ",
+    "ਕਰਨਾਟਕ",
+    "ਕੇਰਲ",
+    "ਤਾਮਿਲਨਾਡੂ"
+   ],
+   "explanation": "ਭਾਰਤ ਦੇ 22,446 ਹਾਥੀਆਂ ਵਿੱਚੋਂ ਲਗਭਗ 6,000 ਕਰਨਾਟਕ ਵਿੱਚ ਹਨ। ਅਸਾਮ ਦੂਜੇ ਸਥਾਨ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ "ENV-CP009-V1-004": {
+  "en": {
+   "stem": "Which is India's first biosphere reserve, set up in 1986?",
+   "options": [
+    "Nanda Devi",
+    "Sundarbans",
+    "Gulf of Mannar",
+    "Nilgiri"
+   ],
+   "explanation": "It covers parts of Tamil Nadu, Kerala and Karnataka."
+  },
+  "hi": {
+   "stem": "1986 में बना भारत का पहला जैवमंडल आरक्षित क्षेत्र कौन-सा है?",
+   "options": [
+    "नंदा देवी",
+    "सुंदरबन",
+    "मन्नार की खाड़ी",
+    "नीलगिरि"
+   ],
+   "explanation": "यह तमिलनाडु, केरल और कर्नाटक के भागों में फैला है।"
+  },
+  "pa": {
+   "stem": "1986 ਵਿੱਚ ਬਣਿਆ ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਜੀਵ-ਮੰਡਲ ਰਾਖਵਾਂ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਨੰਦਾ ਦੇਵੀ",
+    "ਸੁੰਦਰਬਨ",
+    "ਮੰਨਾਰ ਦੀ ਖਾੜੀ",
+    "ਨੀਲਗਿਰੀ"
+   ],
+   "explanation": "ਇਹ ਤਾਮਿਲਨਾਡੂ, ਕੇਰਲ ਅਤੇ ਕਰਨਾਟਕ ਦੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਫੈਲਿਆ ਹੈ।"
+  }
+ },
+ "ENV-CP009-V1-005": {
+  "en": {
+   "stem": "How many biosphere reserves have been notified in India?",
+   "options": [
+    "18",
+    "13",
+    "12",
+    "58"
+   ],
+   "explanation": "Thirteen of them are in UNESCO's World Network."
+  },
+  "hi": {
+   "stem": "भारत में कितने जैवमंडल आरक्षित क्षेत्र अधिसूचित हैं?",
+   "options": [
+    "18",
+    "13",
+    "12",
+    "58"
+   ],
+   "explanation": "इनमें से तेरह यूनेस्को के विश्व नेटवर्क में हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਕਿੰਨੇ ਜੀਵ-ਮੰਡਲ ਰਾਖਵੇਂ ਖੇਤਰ ਐਲਾਨੇ ਗਏ ਹਨ?",
+   "options": [
+    "18",
+    "13",
+    "12",
+    "58"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਤੇਰਾਂ ਯੂਨੈਸਕੋ ਦੇ ਵਿਸ਼ਵ ਨੈੱਟਵਰਕ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ "ENV-CP009-V1-008": {
+  "en": {
+   "stem": "Which is the largest national park in India by area?",
+   "options": [
+    "Desert",
+    "Jim Corbett",
+    "Namdapha",
+    "Hemis"
+   ],
+   "explanation": "It is in Ladakh and covers about 4,400 sq km."
+  },
+  "hi": {
+   "stem": "क्षेत्रफल की दृष्टि से भारत का सबसे बड़ा राष्ट्रीय उद्यान कौन-सा है?",
+   "options": [
+    "मरुस्थल",
+    "जिम कॉर्बेट",
+    "नामदफा",
+    "हेमिस"
+   ],
+   "explanation": "यह लद्दाख में है और लगभग 4,400 वर्ग किमी में फैला है।"
+  },
+  "pa": {
+   "stem": "ਖੇਤਰਫਲ ਪੱਖੋਂ ਭਾਰਤ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਡੈਜ਼ਰਟ",
+    "ਜਿਮ ਕਾਰਬੈਟ",
+    "ਨਾਮਦਾਫਾ",
+    "ਹੇਮਿਸ"
+   ],
+   "explanation": "ਇਹ ਲੱਦਾਖ ਵਿੱਚ ਹੈ ਅਤੇ ਲਗਭਗ 4,400 ਵਰਗ ਕਿਲੋਮੀਟਰ ਵਿੱਚ ਫੈਲਿਆ ਹੈ।"
+  }
+ },
+ "ENV-CP009-V1-028": {
+  "en": {
+   "stem": "Which State has the largest number of national parks in India?",
+   "options": [
+    "Assam",
+    "Kerala",
+    "Maharashtra",
+    "Madhya Pradesh"
+   ],
+   "explanation": "Kanha, Bandhavgarh, Pench and Kuno are among them."
+  },
+  "hi": {
+   "stem": "भारत में सर्वाधिक राष्ट्रीय उद्यान किस राज्य में हैं?",
+   "options": [
+    "असम",
+    "केरल",
+    "महाराष्ट्र",
+    "मध्य प्रदेश"
+   ],
+   "explanation": "कान्हा, बांधवगढ़, पेंच और कूनो इनमें शामिल हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹਨ?",
+   "options": [
+    "ਅਸਾਮ",
+    "ਕੇਰਲ",
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਕਾਨ੍ਹਾ, ਬਾਂਧਵਗੜ੍ਹ, ਪੇਂਚ ਅਤੇ ਕੂਨੋ ਇਨ੍ਹਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ।"
+  }
+ },
+ "ENV-CP009-V1-033": {
+  "en": {
+   "stem": "UNESCO's Man and the Biosphere (MAB) Programme was launched in",
+   "options": [
+    "1971",
+    "1948",
+    "1986",
+    "1992"
+   ],
+   "explanation": "It connects nature conservation with the lives of local people."
+  },
+  "hi": {
+   "stem": "यूनेस्को का मानव और जैवमंडल (MAB) कार्यक्रम कब शुरू हुआ?",
+   "options": [
+    "1971",
+    "1948",
+    "1986",
+    "1992"
+   ],
+   "explanation": "यह प्रकृति संरक्षण को स्थानीय लोगों के जीवन से जोड़ता है।"
+  },
+  "pa": {
+   "stem": "ਯੂਨੈਸਕੋ ਦਾ ਮਨੁੱਖ ਅਤੇ ਜੀਵ-ਮੰਡਲ (MAB) ਪ੍ਰੋਗਰਾਮ ਕਦੋਂ ਸ਼ੁਰੂ ਹੋਇਆ?",
+   "options": [
+    "1971",
+    "1948",
+    "1986",
+    "1992"
+   ],
+   "explanation": "ਇਹ ਕੁਦਰਤ ਦੀ ਸੰਭਾਲ ਨੂੰ ਸਥਾਨਕ ਲੋਕਾਂ ਦੇ ਜੀਵਨ ਨਾਲ ਜੋੜਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP009-V1-035": {
+  "en": {
+   "stem": "Which is the innermost and most strictly protected zone of a biosphere reserve?",
+   "options": [
+    "Buffer zone",
+    "Transition zone",
+    "Core zone",
+    "Tourism zone"
+   ],
+   "explanation": "Research is allowed in the buffer zone and people live in the transition zone."
+  },
+  "hi": {
+   "stem": "जैवमंडल आरक्षित क्षेत्र का सबसे भीतरी और सर्वाधिक सुरक्षित भाग कौन-सा है?",
+   "options": [
+    "बफर क्षेत्र",
+    "संक्रमण क्षेत्र",
+    "क्रोड क्षेत्र",
+    "पर्यटन क्षेत्र"
+   ],
+   "explanation": "बफर क्षेत्र में शोध की अनुमति है और संक्रमण क्षेत्र में लोग रहते हैं।"
+  },
+  "pa": {
+   "stem": "ਜੀਵ-ਮੰਡਲ ਰਾਖਵੇਂ ਖੇਤਰ ਦਾ ਸਭ ਤੋਂ ਅੰਦਰਲਾ ਅਤੇ ਸਭ ਤੋਂ ਵੱਧ ਸੁਰੱਖਿਅਤ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਬਫਰ ਖੇਤਰ",
+    "ਬਾਹਰਲਾ (ਟਰਾਂਜ਼ੀਸ਼ਨ) ਖੇਤਰ",
+    "ਕੋਰ ਖੇਤਰ",
+    "ਸੈਰ-ਸਪਾਟਾ ਖੇਤਰ"
+   ],
+   "explanation": "ਬਫਰ ਖੇਤਰ ਵਿੱਚ ਖੋਜ ਦੀ ਇਜਾਜ਼ਤ ਹੈ ਅਤੇ ਬਾਹਰਲੇ ਖੇਤਰ ਵਿੱਚ ਲੋਕ ਰਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP009-V1-036": {
+  "en": {
+   "stem": "Which is the largest biosphere reserve in India?",
+   "options": [
+    "Nilgiri",
+    "Gulf of Mannar",
+    "Sundarbans",
+    "Great Rann of Kachchh"
+   ],
+   "explanation": "It is in Gujarat and covers about 12,454 sq km."
+  },
+  "hi": {
+   "stem": "भारत का सबसे बड़ा जैवमंडल आरक्षित क्षेत्र कौन-सा है?",
+   "options": [
+    "नीलगिरि",
+    "मन्नार की खाड़ी",
+    "सुंदरबन",
+    "कच्छ का महान रण"
+   ],
+   "explanation": "यह गुजरात में है और लगभग 12,454 वर्ग किमी में फैला है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਜੀਵ-ਮੰਡਲ ਰਾਖਵਾਂ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਨੀਲਗਿਰੀ",
+    "ਮੰਨਾਰ ਦੀ ਖਾੜੀ",
+    "ਸੁੰਦਰਬਨ",
+    "ਕੱਛ ਦਾ ਵੱਡਾ ਰਣ"
+   ],
+   "explanation": "ਇਹ ਗੁਜਰਾਤ ਵਿੱਚ ਹੈ ਅਤੇ ਲਗਭਗ 12,454 ਵਰਗ ਕਿਲੋਮੀਟਰ ਵਿੱਚ ਫੈਲਿਆ ਹੈ।"
+  }
+ },
+ "ENV-CP009-V1-037": {
+  "en": {
+   "stem": "India's first marine national park is in the",
+   "options": [
+    "Gulf of Kachchh",
+    "Gulf of Mannar",
+    "Andaman Islands",
+    "Lakshadweep"
+   ],
+   "explanation": "It was set up in the 1980s near Jamnagar, Gujarat."
+  },
+  "hi": {
+   "stem": "भारत का पहला समुद्री राष्ट्रीय उद्यान कहाँ है?",
+   "options": [
+    "कच्छ की खाड़ी",
+    "मन्नार की खाड़ी",
+    "अंडमान द्वीप समूह",
+    "लक्षद्वीप"
+   ],
+   "explanation": "इसे 1980 के दशक में गुजरात के जामनगर के पास बनाया गया।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਸਮੁੰਦਰੀ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਕੱਛ ਦੀ ਖਾੜੀ",
+    "ਮੰਨਾਰ ਦੀ ਖਾੜੀ",
+    "ਅੰਡੇਮਾਨ ਟਾਪੂ",
+    "ਲਕਸ਼ਦੀਪ"
+   ],
+   "explanation": "ਇਹ 1980 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਗੁਜਰਾਤ ਦੇ ਜਾਮਨਗਰ ਨੇੜੇ ਬਣਾਇਆ ਗਿਆ।"
+  }
+ },
+ "ENV-CP009-V1-038": {
+  "en": {
+   "stem": "Which Indian reserve joined UNESCO's World Network of Biosphere Reserves in 2025?",
+   "options": [
+    "Panna",
+    "Cold Desert",
+    "Khangchendzonga",
+    "Agasthyamalai"
+   ],
+   "explanation": "It is in Himachal Pradesh and is India's 13th entry."
+  },
+  "hi": {
+   "stem": "2025 में कौन-सा भारतीय क्षेत्र यूनेस्को के विश्व जैवमंडल नेटवर्क में शामिल हुआ?",
+   "options": [
+    "पन्ना",
+    "शीत मरुस्थल",
+    "कंचनजंगा",
+    "अगस्त्यमलाई"
+   ],
+   "explanation": "यह हिमाचल प्रदेश में है और भारत की 13वीं प्रविष्टि है।"
+  },
+  "pa": {
+   "stem": "2025 ਵਿੱਚ ਕਿਹੜਾ ਭਾਰਤੀ ਖੇਤਰ ਯੂਨੈਸਕੋ ਦੇ ਵਿਸ਼ਵ ਜੀਵ-ਮੰਡਲ ਨੈੱਟਵਰਕ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਇਆ?",
+   "options": [
+    "ਪੰਨਾ",
+    "ਠੰਢਾ ਮਾਰੂਥਲ (ਕੋਲਡ ਡੈਜ਼ਰਟ)",
+    "ਕੰਚਨਜੰਗਾ",
+    "ਅਗਸਤਿਆਮਲਾਈ"
+   ],
+   "explanation": "ਇਹ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਹੈ ਅਤੇ ਭਾਰਤ ਦਾ 13ਵਾਂ ਖੇਤਰ ਹੈ।"
+  }
+ },
+ "ENV-CP009-V1-040": {
+  "en": {
+   "stem": "Nokrek Biosphere Reserve, known for its wild citrus plants, is in",
+   "options": [
+    "Assam",
+    "Manipur",
+    "Odisha",
+    "Meghalaya"
+   ],
+   "explanation": "It lies in the Garo Hills. Indian wild orange is found there."
+  },
+  "hi": {
+   "stem": "जंगली नींबू-वर्गीय पौधों के लिए प्रसिद्ध नोकरेक जैवमंडल आरक्षित क्षेत्र कहाँ है?",
+   "options": [
+    "असम",
+    "मणिपुर",
+    "ओडिशा",
+    "मेघालय"
+   ],
+   "explanation": "यह गारो पहाड़ियों में है। यहाँ भारतीय जंगली संतरा मिलता है।"
+  },
+  "pa": {
+   "stem": "ਜੰਗਲੀ ਨਿੰਬੂ-ਜਾਤੀ ਦੇ ਪੌਦਿਆਂ ਲਈ ਪ੍ਰਸਿੱਧ ਨੋਕਰੇਕ ਜੀਵ-ਮੰਡਲ ਰਾਖਵਾਂ ਖੇਤਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਅਸਾਮ",
+    "ਮਣੀਪੁਰ",
+    "ਓਡੀਸ਼ਾ",
+    "ਮੇਘਾਲਿਆ"
+   ],
+   "explanation": "ਇਹ ਗਾਰੋ ਪਹਾੜੀਆਂ ਵਿੱਚ ਹੈ। ਇੱਥੇ ਭਾਰਤੀ ਜੰਗਲੀ ਸੰਤਰਾ ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP009-V1-047": {
+  "en": {
+   "stem": "After the 2022 amendment, how many Schedules does the Wild Life (Protection) Act have?",
+   "options": [
+    "Six",
+    "Eight",
+    "Four",
+    "Three"
+   ],
+   "explanation": "The earlier six Schedules were reduced to four. Schedule IV lists CITES species."
+  },
+  "hi": {
+   "stem": "2022 के संशोधन के बाद वन्यजीव (संरक्षण) अधिनियम में कितनी अनुसूचियाँ हैं?",
+   "options": [
+    "छह",
+    "आठ",
+    "चार",
+    "तीन"
+   ],
+   "explanation": "पहले की छह अनुसूचियाँ घटाकर चार की गईं। अनुसूची IV में CITES की प्रजातियाँ हैं।"
+  },
+  "pa": {
+   "stem": "2022 ਦੀ ਸੋਧ ਤੋਂ ਬਾਅਦ ਜੰਗਲੀ ਜੀਵ (ਸੁਰੱਖਿਆ) ਐਕਟ ਵਿੱਚ ਕਿੰਨੀਆਂ ਅਨੁਸੂਚੀਆਂ ਹਨ?",
+   "options": [
+    "ਛੇ",
+    "ਅੱਠ",
+    "ਚਾਰ",
+    "ਤਿੰਨ"
+   ],
+   "explanation": "ਪਹਿਲਾਂ ਦੀਆਂ ਛੇ ਅਨੁਸੂਚੀਆਂ ਘਟਾ ਕੇ ਚਾਰ ਕੀਤੀਆਂ ਗਈਆਂ। ਅਨੁਸੂਚੀ IV ਵਿੱਚ CITES ਦੀਆਂ ਪ੍ਰਜਾਤੀਆਂ ਹਨ।"
+  }
+ },
+ "ENV-CP009-V1-048": {
+  "en": {
+   "stem": "Tiger reserves are notified by State Governments under which section of the Wild Life (Protection) Act?",
+   "options": [
+    "Section 26A",
+    "Section 35",
+    "Section 36C",
+    "Section 38V"
+   ],
+   "explanation": "This is done on the recommendation of the NTCA."
+  },
+  "hi": {
+   "stem": "राज्य सरकारें वन्यजीव (संरक्षण) अधिनियम की किस धारा के अंतर्गत बाघ आरक्षित क्षेत्र अधिसूचित करती हैं?",
+   "options": [
+    "धारा 26A",
+    "धारा 35",
+    "धारा 36C",
+    "धारा 38V"
+   ],
+   "explanation": "यह NTCA की सिफारिश पर किया जाता है।"
+  },
+  "pa": {
+   "stem": "ਰਾਜ ਸਰਕਾਰਾਂ ਜੰਗਲੀ ਜੀਵ (ਸੁਰੱਖਿਆ) ਐਕਟ ਦੀ ਕਿਸ ਧਾਰਾ ਅਧੀਨ ਬਾਘ ਰਾਖਵੇਂ ਖੇਤਰ ਐਲਾਨਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਧਾਰਾ 26A",
+    "ਧਾਰਾ 35",
+    "ਧਾਰਾ 36C",
+    "ਧਾਰਾ 38V"
+   ],
+   "explanation": "ਇਹ NTCA ਦੀ ਸਿਫ਼ਾਰਸ਼ ਉੱਤੇ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP010-V1-016": {
+  "en": {
+   "stem": "Dachigam National Park is the main home of the",
+   "options": [
+    "Sangai",
+    "Nilgiri tahr",
+    "Blackbuck",
+    "Hangul"
+   ],
+   "explanation": "The hangul, or Kashmir stag, is found in this park near Srinagar."
+  },
+  "hi": {
+   "stem": "दाचीगाम राष्ट्रीय उद्यान किसका प्रमुख आवास है?",
+   "options": [
+    "संगाई",
+    "नीलगिरि तहर",
+    "काला हिरण",
+    "हंगुल"
+   ],
+   "explanation": "हंगुल या कश्मीरी हिरण श्रीनगर के पास इस उद्यान में मिलता है।"
+  },
+  "pa": {
+   "stem": "ਦਾਚੀਗਾਮ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਦਾ ਮੁੱਖ ਟਿਕਾਣਾ ਹੈ?",
+   "options": [
+    "ਸੰਗਾਈ",
+    "ਨੀਲਗਿਰੀ ਤਾਹਰ",
+    "ਕਾਲਾ ਹਿਰਨ",
+    "ਹੰਗੁਲ"
+   ],
+   "explanation": "ਹੰਗੁਲ ਜਾਂ ਕਸ਼ਮੀਰੀ ਹਿਰਨ ਸ੍ਰੀਨਗਰ ਨੇੜੇ ਇਸ ਪਾਰਕ ਵਿੱਚ ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP010-V1-020": {
+  "en": {
+   "stem": "Which is the world's only floating national park?",
+   "options": [
+    "Bhitarkanika",
+    "Sundarbans",
+    "Keoladeo",
+    "Keibul Lamjao"
+   ],
+   "explanation": "It lies on Loktak Lake in Manipur and is the home of the sangai deer."
+  },
+  "hi": {
+   "stem": "विश्व का एकमात्र तैरता राष्ट्रीय उद्यान कौन-सा है?",
+   "options": [
+    "भितरकनिका",
+    "सुंदरबन",
+    "केवलादेव",
+    "केइबुल लामजाओ"
+   ],
+   "explanation": "यह मणिपुर की लोकटक झील पर है और संगाई हिरण का घर है।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਦਾ ਇੱਕੋ-ਇੱਕ ਤੈਰਦਾ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਭਿਤਰਕਨਿਕਾ",
+    "ਸੁੰਦਰਬਨ",
+    "ਕੇਵਲਾਦੇਵ",
+    "ਕੇਇਬੁਲ ਲਾਮਜਾਓ"
+   ],
+   "explanation": "ਇਹ ਮਣੀਪੁਰ ਦੀ ਲੋਕਟਕ ਝੀਲ ਉੱਤੇ ਹੈ ਅਤੇ ਸੰਗਾਈ ਹਿਰਨ ਦਾ ਘਰ ਹੈ।"
+  }
+ },
+ "ENV-CP010-V1-024": {
+  "en": {
+   "stem": "Bhitarkanika National Park, known for saltwater crocodiles, is in",
+   "options": [
+    "West Bengal",
+    "Andhra Pradesh",
+    "Goa",
+    "Odisha"
+   ],
+   "explanation": "The nearby Gahirmatha beach is famous for nesting olive ridley turtles."
+  },
+  "hi": {
+   "stem": "खारे पानी के मगरमच्छों के लिए प्रसिद्ध भितरकनिका राष्ट्रीय उद्यान कहाँ है?",
+   "options": [
+    "पश्चिम बंगाल",
+    "आंध्र प्रदेश",
+    "गोवा",
+    "ओडिशा"
+   ],
+   "explanation": "पास का गहिरमाथा तट ऑलिव रिडले कछुओं के अंडे देने के लिए प्रसिद्ध है।"
+  },
+  "pa": {
+   "stem": "ਖਾਰੇ ਪਾਣੀ ਦੇ ਮਗਰਮੱਛਾਂ ਲਈ ਪ੍ਰਸਿੱਧ ਭਿਤਰਕਨਿਕਾ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਪੱਛਮੀ ਬੰਗਾਲ",
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਗੋਆ",
+    "ਓਡੀਸ਼ਾ"
+   ],
+   "explanation": "ਨੇੜਲਾ ਗਹਿਰਮਾਥਾ ਤੱਟ ਓਲਿਵ ਰਿਡਲੇ ਕੱਛੂਆਂ ਦੇ ਆਂਡੇ ਦੇਣ ਲਈ ਪ੍ਰਸਿੱਧ ਹੈ।"
+  }
+ },
+ "ENV-CP010-V1-033": {
+  "en": {
+   "stem": "The Valley of Flowers National Park is in",
+   "options": [
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Sikkim",
+    "Ladakh"
+   ],
+   "explanation": "It is a UNESCO World Heritage Site together with Nanda Devi."
+  },
+  "hi": {
+   "stem": "फूलों की घाटी राष्ट्रीय उद्यान कहाँ है?",
+   "options": [
+    "उत्तराखंड",
+    "हिमाचल प्रदेश",
+    "सिक्किम",
+    "लद्दाख"
+   ],
+   "explanation": "यह नंदा देवी के साथ यूनेस्को विश्व धरोहर स्थल है।"
+  },
+  "pa": {
+   "stem": "ਫੁੱਲਾਂ ਦੀ ਘਾਟੀ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਉੱਤਰਾਖੰਡ",
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਸਿੱਕਮ",
+    "ਲੱਦਾਖ"
+   ],
+   "explanation": "ਇਹ ਨੰਦਾ ਦੇਵੀ ਦੇ ਨਾਲ ਯੂਨੈਸਕੋ ਵਿਸ਼ਵ ਵਿਰਾਸਤ ਸਥਾਨ ਹੈ।"
+  }
+ },
+ "ENV-CP010-V1-034": {
+  "en": {
+   "stem": "Velavadar National Park in Gujarat is famous for",
+   "options": [
+    "lion",
+    "blackbuck",
+    "rhinoceros",
+    "wild ass"
+   ],
+   "explanation": "It lies in the grasslands of the Bhal region near Bhavnagar."
+  },
+  "hi": {
+   "stem": "गुजरात का वेलावदर राष्ट्रीय उद्यान किसके लिए प्रसिद्ध है?",
+   "options": [
+    "शेर",
+    "काला हिरण",
+    "गैंडा",
+    "जंगली गधा"
+   ],
+   "explanation": "यह भावनगर के पास भाल क्षेत्र की घासभूमि में है।"
+  },
+  "pa": {
+   "stem": "ਗੁਜਰਾਤ ਦਾ ਵੇਲਾਵਦਰ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਲਈ ਪ੍ਰਸਿੱਧ ਹੈ?",
+   "options": [
+    "ਸ਼ੇਰ",
+    "ਕਾਲਾ ਹਿਰਨ",
+    "ਗੈਂਡਾ",
+    "ਜੰਗਲੀ ਗਧਾ"
+   ],
+   "explanation": "ਇਹ ਭਾਵਨਗਰ ਨੇੜੇ ਭਾਲ ਖੇਤਰ ਦੇ ਘਾਹ ਦੇ ਮੈਦਾਨਾਂ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "ENV-CP010-V1-035": {
+  "en": {
+   "stem": "Eravikulam National Park in Kerala is known for the",
+   "options": [
+    "Hangul",
+    "Snow leopard",
+    "Nilgiri tahr",
+    "Red panda"
+   ],
+   "explanation": "The park is near Munnar and has Anamudi, the highest peak of South India."
+  },
+  "hi": {
+   "stem": "केरल का एराविकुलम राष्ट्रीय उद्यान किसके लिए जाना जाता है?",
+   "options": [
+    "हंगुल",
+    "हिम तेंदुआ",
+    "नीलगिरि तहर",
+    "लाल पांडा"
+   ],
+   "explanation": "यह मुन्नार के पास है। दक्षिण भारत की सबसे ऊँची चोटी अनामुडी यहीं है।"
+  },
+  "pa": {
+   "stem": "ਕੇਰਲ ਦਾ ਏਰਾਵਿਕੁਲਮ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਹੰਗੁਲ",
+    "ਬਰਫ਼ੀਲਾ ਤੇਂਦੂਆ",
+    "ਨੀਲਗਿਰੀ ਤਾਹਰ",
+    "ਲਾਲ ਪਾਂਡਾ"
+   ],
+   "explanation": "ਇਹ ਮੁੰਨਾਰ ਨੇੜੇ ਹੈ। ਦੱਖਣੀ ਭਾਰਤ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਅਨਾਮੁਡੀ ਇੱਥੇ ਹੀ ਹੈ।"
+  }
+ },
+ "ENV-CP010-V1-036": {
+  "en": {
+   "stem": "Dudhwa National Park is in which State?",
+   "options": [
+    "Bihar",
+    "Uttarakhand",
+    "Jharkhand",
+    "Uttar Pradesh"
+   ],
+   "explanation": "It lies in the Terai near the Nepal border and is known for swamp deer."
+  },
+  "hi": {
+   "stem": "दुधवा राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "बिहार",
+    "उत्तराखंड",
+    "झारखंड",
+    "उत्तर प्रदेश"
+   ],
+   "explanation": "यह नेपाल सीमा के पास तराई में है और बारहसिंगा के लिए जाना जाता है।"
+  },
+  "pa": {
+   "stem": "ਦੁਧਵਾ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਬਿਹਾਰ",
+    "ਉੱਤਰਾਖੰਡ",
+    "ਝਾਰਖੰਡ",
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਨੇਪਾਲ ਦੀ ਸਰਹੱਦ ਨੇੜੇ ਤਰਾਈ ਵਿੱਚ ਹੈ ਅਤੇ ਬਾਰਾਂਸਿੰਗੇ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP010-V1-037": {
+  "en": {
+   "stem": "Which Indian national park is a UNESCO World Heritage Site of the mixed type?",
+   "options": [
+    "Khangchendzonga",
+    "Kaziranga",
+    "Manas",
+    "Great Himalayan"
+   ],
+   "explanation": "The Sikkim park was listed in 2016 for both its nature and its culture."
+  },
+  "hi": {
+   "stem": "कौन-सा भारतीय राष्ट्रीय उद्यान मिश्रित श्रेणी का यूनेस्को विश्व धरोहर स्थल है?",
+   "options": [
+    "कंचनजंगा",
+    "काजीरंगा",
+    "मानस",
+    "ग्रेट हिमालयन"
+   ],
+   "explanation": "सिक्किम के इस उद्यान को 2016 में प्रकृति और संस्कृति दोनों के लिए सूची में लिया गया।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਭਾਰਤੀ ਨੈਸ਼ਨਲ ਪਾਰਕ ਮਿਸ਼ਰਤ ਸ਼੍ਰੇਣੀ ਦਾ ਯੂਨੈਸਕੋ ਵਿਸ਼ਵ ਵਿਰਾਸਤ ਸਥਾਨ ਹੈ?",
+   "options": [
+    "ਕੰਚਨਜੰਗਾ",
+    "ਕਾਜ਼ੀਰੰਗਾ",
+    "ਮਾਨਸ",
+    "ਗ੍ਰੇਟ ਹਿਮਾਲੀਅਨ"
+   ],
+   "explanation": "ਸਿੱਕਮ ਦੇ ਇਸ ਪਾਰਕ ਨੂੰ 2016 ਵਿੱਚ ਕੁਦਰਤ ਅਤੇ ਸੱਭਿਆਚਾਰ ਦੋਵਾਂ ਲਈ ਸੂਚੀ ਵਿੱਚ ਲਿਆ ਗਿਆ।"
+  }
+ },
+ "ENV-CP010-V1-038": {
+  "en": {
+   "stem": "The Wild Ass Sanctuary of India lies in the",
+   "options": [
+    "Thar Desert of Jaisalmer",
+    "Little Rann of Kachchh",
+    "Chambal ravines",
+    "Sambhar Lake"
+   ],
+   "explanation": "The Indian wild ass is locally called khur."
+  },
+  "hi": {
+   "stem": "भारत का जंगली गधा अभयारण्य कहाँ है?",
+   "options": [
+    "जैसलमेर का थार मरुस्थल",
+    "कच्छ का छोटा रण",
+    "चंबल के बीहड़",
+    "सांभर झील"
+   ],
+   "explanation": "भारतीय जंगली गधे को स्थानीय भाषा में खुर कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੀ ਜੰਗਲੀ ਗਧਾ ਰੱਖ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਜੈਸਲਮੇਰ ਦਾ ਥਾਰ ਮਾਰੂਥਲ",
+    "ਕੱਛ ਦਾ ਛੋਟਾ ਰਣ",
+    "ਚੰਬਲ ਦੇ ਬੀਹੜ",
+    "ਸਾਂਭਰ ਝੀਲ"
+   ],
+   "explanation": "ਭਾਰਤੀ ਜੰਗਲੀ ਗਧੇ ਨੂੰ ਸਥਾਨਕ ਬੋਲੀ ਵਿੱਚ ਖੁਰ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP010-V1-039": {
+  "en": {
+   "stem": "Manas National Park, a World Heritage Site on the Bhutan border, is in",
+   "options": [
+    "Meghalaya",
+    "Sikkim",
+    "Assam",
+    "Arunachal Pradesh"
+   ],
+   "explanation": "The pygmy hog and golden langur are found here."
+  },
+  "hi": {
+   "stem": "भूटान सीमा पर स्थित विश्व धरोहर मानस राष्ट्रीय उद्यान कहाँ है?",
+   "options": [
+    "मेघालय",
+    "सिक्किम",
+    "असम",
+    "अरुणाचल प्रदेश"
+   ],
+   "explanation": "यहाँ पिग्मी हॉग और सुनहरा लंगूर पाए जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਭੂਟਾਨ ਦੀ ਸਰਹੱਦ ਉੱਤੇ ਵਿਸ਼ਵ ਵਿਰਾਸਤ ਮਾਨਸ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਮੇਘਾਲਿਆ",
+    "ਸਿੱਕਮ",
+    "ਅਸਾਮ",
+    "ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇੱਥੇ ਪਿਗਮੀ ਹੌਗ ਅਤੇ ਸੁਨਹਿਰੀ ਲੰਗੂਰ ਮਿਲਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP010-V1-040": {
+  "en": {
+   "stem": "Periyar, known for elephants around its lake, is in which State?",
+   "options": [
+    "Tamil Nadu",
+    "Karnataka",
+    "Telangana",
+    "Kerala"
+   ],
+   "explanation": "It lies at Thekkady in the Western Ghats."
+  },
+  "hi": {
+   "stem": "अपनी झील के आसपास हाथियों के लिए प्रसिद्ध पेरियार किस राज्य में है?",
+   "options": [
+    "तमिलनाडु",
+    "कर्नाटक",
+    "तेलंगाना",
+    "केरल"
+   ],
+   "explanation": "यह पश्चिमी घाट में थेक्कडी में है।"
+  },
+  "pa": {
+   "stem": "ਆਪਣੀ ਝੀਲ ਦੁਆਲੇ ਹਾਥੀਆਂ ਲਈ ਪ੍ਰਸਿੱਧ ਪੇਰੀਆਰ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਕਰਨਾਟਕ",
+    "ਤੇਲੰਗਾਨਾ",
+    "ਕੇਰਲ"
+   ],
+   "explanation": "ਇਹ ਪੱਛਮੀ ਘਾਟ ਵਿੱਚ ਥੇਕੜੀ ਵਿਖੇ ਹੈ।"
+  }
+ },
+ "ENV-CP010-V1-044": {
+  "en": {
+   "stem": "Pin Valley National Park, a cold-desert park with snow leopards, is in",
+   "options": [
+    "Ladakh",
+    "Uttarakhand",
+    "Sikkim",
+    "Himachal Pradesh"
+   ],
+   "explanation": "It lies in the Lahaul and Spiti district."
+  },
+  "hi": {
+   "stem": "हिम तेंदुओं वाला शीत मरुस्थलीय पिन वैली राष्ट्रीय उद्यान कहाँ है?",
+   "options": [
+    "लद्दाख",
+    "उत्तराखंड",
+    "सिक्किम",
+    "हिमाचल प्रदेश"
+   ],
+   "explanation": "यह लाहौल और स्पीति जिले में है।"
+  },
+  "pa": {
+   "stem": "ਬਰਫ਼ੀਲੇ ਤੇਂਦੂਆਂ ਵਾਲਾ ਠੰਢੇ ਮਾਰੂਥਲ ਦਾ ਪਿਨ ਵੈਲੀ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਲੱਦਾਖ",
+    "ਉੱਤਰਾਖੰਡ",
+    "ਸਿੱਕਮ",
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਲਾਹੌਲ ਅਤੇ ਸਪੀਤੀ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "ENV-CP011-V1-006": {
+  "en": {
+   "stem": "The loudness of sound is measured in",
+   "options": [
+    "hertz",
+    "decibels",
+    "pascals",
+    "lux"
+   ],
+   "explanation": "Hertz is the unit of frequency."
+  },
+  "hi": {
+   "stem": "ध्वनि की प्रबलता किसमें मापी जाती है?",
+   "options": [
+    "हर्ट्ज",
+    "डेसिबल",
+    "पास्कल",
+    "लक्स"
+   ],
+   "explanation": "हर्ट्ज आवृत्ति की इकाई है।"
+  },
+  "pa": {
+   "stem": "ਆਵਾਜ਼ ਦੀ ਉੱਚਾਈ ਕਿਸ ਵਿੱਚ ਮਾਪੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਹਰਟਜ਼",
+    "ਡੈਸੀਬਲ",
+    "ਪਾਸਕਲ",
+    "ਲਕਸ"
+   ],
+   "explanation": "ਹਰਟਜ਼ ਬਾਰੰਬਾਰਤਾ ਦੀ ਇਕਾਈ ਹੈ।"
+  }
+ },
+ "ENV-CP011-V1-007": {
+  "en": {
+   "stem": "Which gas leaked in the Bhopal disaster of December 1984?",
+   "options": [
+    "Chlorine",
+    "Ammonia",
+    "Methyl isocyanate",
+    "Phosgene"
+   ],
+   "explanation": "It leaked from the Union Carbide pesticide plant."
+  },
+  "hi": {
+   "stem": "दिसंबर 1984 की भोपाल त्रासदी में कौन-सी गैस रिसी थी?",
+   "options": [
+    "क्लोरीन",
+    "अमोनिया",
+    "मिथाइल आइसोसाइनेट",
+    "फॉस्जीन"
+   ],
+   "explanation": "यह यूनियन कार्बाइड के कीटनाशक संयंत्र से रिसी थी।"
+  },
+  "pa": {
+   "stem": "ਦਸੰਬਰ 1984 ਦੇ ਭੋਪਾਲ ਕਾਂਡ ਵਿੱਚ ਕਿਹੜੀ ਗੈਸ ਲੀਕ ਹੋਈ ਸੀ?",
+   "options": [
+    "ਕਲੋਰੀਨ",
+    "ਅਮੋਨੀਆ",
+    "ਮਿਥਾਈਲ ਆਈਸੋਸਾਇਨੇਟ",
+    "ਫਾਸਜੀਨ"
+   ],
+   "explanation": "ਇਹ ਯੂਨੀਅਨ ਕਾਰਬਾਈਡ ਦੇ ਕੀਟਨਾਸ਼ਕ ਕਾਰਖ਼ਾਨੇ ਤੋਂ ਲੀਕ ਹੋਈ ਸੀ।"
+  }
+ },
+ "ENV-CP011-V1-010": {
+  "en": {
+   "stem": "Namami Gange, launched in 2014, aims to clean the river",
+   "options": [
+    "Yamuna only",
+    "Ganga",
+    "Godavari",
+    "Narmada"
+   ],
+   "explanation": "It covers sewage treatment, river-front work and river life."
+  },
+  "hi": {
+   "stem": "2014 में शुरू 'नमामि गंगे' किस नदी को स्वच्छ करने का कार्यक्रम है?",
+   "options": [
+    "केवल यमुना",
+    "गंगा",
+    "गोदावरी",
+    "नर्मदा"
+   ],
+   "explanation": "इसमें मल-जल शोधन, नदी तट विकास और जलीय जीवन शामिल हैं।"
+  },
+  "pa": {
+   "stem": "2014 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ 'ਨਮਾਮਿ ਗੰਗੇ' ਕਿਸ ਦਰਿਆ ਨੂੰ ਸਾਫ਼ ਕਰਨ ਦਾ ਪ੍ਰੋਗਰਾਮ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ ਯਮੁਨਾ",
+    "ਗੰਗਾ",
+    "ਗੋਦਾਵਰੀ",
+    "ਨਰਮਦਾ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਸੀਵਰੇਜ ਦੀ ਸਫ਼ਾਈ, ਦਰਿਆ ਦੇ ਕੰਢਿਆਂ ਦਾ ਵਿਕਾਸ ਅਤੇ ਜਲ-ਜੀਵ ਸ਼ਾਮਲ ਹਨ।"
+  }
+ },
+ "ENV-CP011-V1-012": {
+  "en": {
+   "stem": "From which date did India ban listed single-use plastic items?",
+   "options": [
+    "2 October 2019",
+    "1 April 2020",
+    "15 August 2021",
+    "1 July 2022"
+   ],
+   "explanation": "Plastic straws, plates, cups and cutlery are on the list."
+  },
+  "hi": {
+   "stem": "भारत में सूचीबद्ध एकल-उपयोग प्लास्टिक वस्तुओं पर प्रतिबंध कब से लागू है?",
+   "options": [
+    "2 अक्टूबर 2019",
+    "1 अप्रैल 2020",
+    "15 अगस्त 2021",
+    "1 जुलाई 2022"
+   ],
+   "explanation": "प्लास्टिक की स्ट्रॉ, प्लेट, कप और चम्मच सूची में हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਸੂਚੀ ਵਾਲੀਆਂ ਇੱਕ ਵਾਰ ਵਰਤੋਂ ਵਾਲੀਆਂ ਪਲਾਸਟਿਕ ਚੀਜ਼ਾਂ ਉੱਤੇ ਪਾਬੰਦੀ ਕਦੋਂ ਤੋਂ ਲਾਗੂ ਹੈ?",
+   "options": [
+    "2 ਅਕਤੂਬਰ 2019",
+    "1 ਅਪ੍ਰੈਲ 2020",
+    "15 ਅਗਸਤ 2021",
+    "1 ਜੁਲਾਈ 2022"
+   ],
+   "explanation": "ਪਲਾਸਟਿਕ ਦੀਆਂ ਸਟ੍ਰਾਅ, ਪਲੇਟਾਂ, ਕੱਪ ਅਤੇ ਚਮਚੇ ਸੂਚੀ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ "ENV-CP011-V1-016": {
+  "en": {
+   "stem": "How many categories does India's Air Quality Index (AQI) have?",
+   "options": [
+    "Four",
+    "Five",
+    "Ten",
+    "Six"
+   ],
+   "explanation": "They run from Good (0–50) to Severe (401–500)."
+  },
+  "hi": {
+   "stem": "भारत के वायु गुणवत्ता सूचकांक (AQI) में कितनी श्रेणियाँ हैं?",
+   "options": [
+    "चार",
+    "पाँच",
+    "दस",
+    "छह"
+   ],
+   "explanation": "ये अच्छा (0–50) से गंभीर (401–500) तक हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਹਵਾ ਗੁਣਵੱਤਾ ਸੂਚਕ ਅੰਕ (AQI) ਵਿੱਚ ਕਿੰਨੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਹਨ?",
+   "options": [
+    "ਚਾਰ",
+    "ਪੰਜ",
+    "ਦਸ",
+    "ਛੇ"
+   ],
+   "explanation": "ਇਹ ਚੰਗੀ (0–50) ਤੋਂ ਗੰਭੀਰ (401–500) ਤੱਕ ਹਨ।"
+  }
+ },
+ "ENV-CP011-V1-020": {
+  "en": {
+   "stem": "In a silence zone, noise is restricted within how far of a hospital, school or court?",
+   "options": [
+    "25 metres",
+    "500 metres",
+    "1 kilometre",
+    "100 metres"
+   ],
+   "explanation": "This is laid down in the Noise Pollution Rules, 2000."
+  },
+  "hi": {
+   "stem": "शांत क्षेत्र में अस्पताल, विद्यालय या न्यायालय के कितनी दूरी तक शोर प्रतिबंधित है?",
+   "options": [
+    "25 मीटर",
+    "500 मीटर",
+    "1 किलोमीटर",
+    "100 मीटर"
+   ],
+   "explanation": "यह ध्वनि प्रदूषण नियम, 2000 में दिया गया है।"
+  },
+  "pa": {
+   "stem": "ਸ਼ਾਂਤ ਖੇਤਰ ਵਿੱਚ ਹਸਪਤਾਲ, ਸਕੂਲ ਜਾਂ ਅਦਾਲਤ ਦੇ ਕਿੰਨੀ ਦੂਰੀ ਤੱਕ ਰੌਲੇ ਉੱਤੇ ਰੋਕ ਹੈ?",
+   "options": [
+    "25 ਮੀਟਰ",
+    "500 ਮੀਟਰ",
+    "1 ਕਿਲੋਮੀਟਰ",
+    "100 ਮੀਟਰ"
+   ],
+   "explanation": "ਇਹ ਸ਼ੋਰ ਪ੍ਰਦੂਸ਼ਣ ਨਿਯਮ, 2000 ਵਿੱਚ ਦਿੱਤਾ ਗਿਆ ਹੈ।"
+  }
+ },
+ "ENV-CP011-V1-024": {
+  "en": {
+   "stem": "BS-VI emission standards for vehicles came into force across India in",
+   "options": [
+    "April 2010",
+    "April 2017",
+    "April 2023",
+    "April 2020"
+   ],
+   "explanation": "India moved directly from BS-IV to BS-VI."
+  },
+  "hi": {
+   "stem": "वाहनों के लिए BS-VI उत्सर्जन मानक पूरे भारत में कब लागू हुए?",
+   "options": [
+    "अप्रैल 2010",
+    "अप्रैल 2017",
+    "अप्रैल 2023",
+    "अप्रैल 2020"
+   ],
+   "explanation": "भारत BS-IV से सीधे BS-VI पर आया।"
+  },
+  "pa": {
+   "stem": "ਵਾਹਨਾਂ ਲਈ BS-VI ਨਿਕਾਸ ਮਿਆਰ ਪੂਰੇ ਭਾਰਤ ਵਿੱਚ ਕਦੋਂ ਲਾਗੂ ਹੋਏ?",
+   "options": [
+    "ਅਪ੍ਰੈਲ 2010",
+    "ਅਪ੍ਰੈਲ 2017",
+    "ਅਪ੍ਰੈਲ 2023",
+    "ਅਪ੍ਰੈਲ 2020"
+   ],
+   "explanation": "ਭਾਰਤ BS-IV ਤੋਂ ਸਿੱਧਾ BS-VI ਉੱਤੇ ਆਇਆ।"
+  }
+ },
+ "ENV-CP011-V1-028": {
+  "en": {
+   "stem": "Plastic pieces smaller than what size are called microplastics?",
+   "options": [
+    "5 cm",
+    "2 cm",
+    "1 cm",
+    "5 mm"
+   ],
+   "explanation": "They have been found in the sea, in drinking water and in human blood."
+  },
+  "hi": {
+   "stem": "कितने आकार से छोटे प्लास्टिक कण माइक्रोप्लास्टिक कहलाते हैं?",
+   "options": [
+    "5 सेमी",
+    "2 सेमी",
+    "1 सेमी",
+    "5 मिमी"
+   ],
+   "explanation": "ये समुद्र, पेयजल और मानव रक्त में भी पाए गए हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿੰਨੇ ਆਕਾਰ ਤੋਂ ਛੋਟੇ ਪਲਾਸਟਿਕ ਦੇ ਟੁਕੜੇ ਮਾਈਕ੍ਰੋਪਲਾਸਟਿਕ ਕਹਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "5 ਸੈਂਟੀਮੀਟਰ",
+    "2 ਸੈਂਟੀਮੀਟਰ",
+    "1 ਸੈਂਟੀਮੀਟਰ",
+    "5 ਮਿਲੀਮੀਟਰ"
+   ],
+   "explanation": "ਇਹ ਸਮੁੰਦਰ, ਪੀਣ ਵਾਲੇ ਪਾਣੀ ਅਤੇ ਮਨੁੱਖੀ ਖ਼ੂਨ ਵਿੱਚ ਵੀ ਮਿਲੇ ਹਨ।"
+  }
+ },
+ "ENV-CP011-V1-038": {
+  "en": {
+   "stem": "The Solid Waste Management Rules, 2026 require households to sort waste into how many streams?",
+   "options": [
+    "Two",
+    "Four",
+    "Three",
+    "Six"
+   ],
+   "explanation": "They are wet, dry, sanitary and special care waste."
+  },
+  "hi": {
+   "stem": "ठोस अपशिष्ट प्रबंधन नियम, 2026 के अनुसार घरों को कचरा कितने वर्गों में अलग करना है?",
+   "options": [
+    "दो",
+    "चार",
+    "तीन",
+    "छह"
+   ],
+   "explanation": "ये गीला, सूखा, सैनिटरी और विशेष देखभाल कचरा हैं।"
+  },
+  "pa": {
+   "stem": "ਠੋਸ ਕੂੜਾ ਪ੍ਰਬੰਧ ਨਿਯਮ, 2026 ਅਨੁਸਾਰ ਘਰਾਂ ਨੇ ਕੂੜਾ ਕਿੰਨੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੱਖ ਕਰਨਾ ਹੈ?",
+   "options": [
+    "ਦੋ",
+    "ਚਾਰ",
+    "ਤਿੰਨ",
+    "ਛੇ"
+   ],
+   "explanation": "ਇਹ ਗਿੱਲਾ, ਸੁੱਕਾ, ਸੈਨੇਟਰੀ ਅਤੇ ਖ਼ਾਸ ਸੰਭਾਲ ਵਾਲਾ ਕੂੜਾ ਹਨ।"
+  }
+ },
+ "ENV-CP011-V1-040": {
+  "en": {
+   "stem": "Fly ash comes mainly from",
+   "options": [
+    "solar power plants",
+    "sugar mills",
+    "nuclear plants",
+    "thermal power plants"
+   ],
+   "explanation": "It is the ash left by burning coal and is used in bricks and cement."
+  },
+  "hi": {
+   "stem": "फ्लाई ऐश मुख्यतः कहाँ से निकलती है?",
+   "options": [
+    "सौर ऊर्जा संयंत्र",
+    "चीनी मिलें",
+    "परमाणु संयंत्र",
+    "ताप विद्युत संयंत्र"
+   ],
+   "explanation": "यह कोयला जलने से बची राख है और ईंट तथा सीमेंट में काम आती है।"
+  },
+  "pa": {
+   "stem": "ਫਲਾਈ ਐਸ਼ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿੱਥੋਂ ਨਿਕਲਦੀ ਹੈ?",
+   "options": [
+    "ਸੂਰਜੀ ਊਰਜਾ ਪਲਾਂਟ",
+    "ਖੰਡ ਮਿੱਲਾਂ",
+    "ਪਰਮਾਣੂ ਪਲਾਂਟ",
+    "ਤਾਪ ਬਿਜਲੀ ਘਰ"
+   ],
+   "explanation": "ਇਹ ਕੋਲਾ ਸੜਨ ਤੋਂ ਬਚੀ ਸੁਆਹ ਹੈ ਅਤੇ ਇੱਟਾਂ ਤੇ ਸੀਮਿੰਟ ਵਿੱਚ ਵਰਤੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP011-V1-041": {
+  "en": {
+   "stem": "How many pollutants are considered in India's national Air Quality Index?",
+   "options": [
+    "Eight",
+    "Four",
+    "Six",
+    "Twelve"
+   ],
+   "explanation": "They include PM10, PM2.5, NO2, SO2, CO, ozone, ammonia and lead."
+  },
+  "hi": {
+   "stem": "भारत के राष्ट्रीय वायु गुणवत्ता सूचकांक में कितने प्रदूषक शामिल हैं?",
+   "options": [
+    "आठ",
+    "चार",
+    "छह",
+    "बारह"
+   ],
+   "explanation": "इनमें PM10, PM2.5, NO2, SO2, CO, ओजोन, अमोनिया और सीसा हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਰਾਸ਼ਟਰੀ ਹਵਾ ਗੁਣਵੱਤਾ ਸੂਚਕ ਅੰਕ ਵਿੱਚ ਕਿੰਨੇ ਪ੍ਰਦੂਸ਼ਕ ਗਿਣੇ ਜਾਂਦੇ ਹਨ?",
+   "options": [
+    "ਅੱਠ",
+    "ਚਾਰ",
+    "ਛੇ",
+    "ਬਾਰਾਂ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚ PM10, PM2.5, NO2, SO2, CO, ਓਜ਼ੋਨ, ਅਮੋਨੀਆ ਅਤੇ ਸਿੱਕਾ ਹਨ।"
+  }
+ },
+ "ENV-CP011-V1-042": {
+  "en": {
+   "stem": "What is the permitted daytime noise level for a residential area in India?",
+   "options": [
+    "45 dB",
+    "55 dB",
+    "65 dB",
+    "75 dB"
+   ],
+   "explanation": "The limit falls to 45 dB at night, from 10 p.m. to 6 a.m."
+  },
+  "hi": {
+   "stem": "भारत में आवासीय क्षेत्र के लिए दिन में अनुमत ध्वनि स्तर कितना है?",
+   "options": [
+    "45 dB",
+    "55 dB",
+    "65 dB",
+    "75 dB"
+   ],
+   "explanation": "रात 10 बजे से सुबह 6 बजे तक यह सीमा 45 dB है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਰਿਹਾਇਸ਼ੀ ਖੇਤਰ ਲਈ ਦਿਨ ਵੇਲੇ ਆਵਾਜ਼ ਦੀ ਮਨਜ਼ੂਰਸ਼ੁਦਾ ਹੱਦ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "45 dB",
+    "55 dB",
+    "65 dB",
+    "75 dB"
+   ],
+   "explanation": "ਰਾਤ 10 ਵਜੇ ਤੋਂ ਸਵੇਰੇ 6 ਵਜੇ ਤੱਕ ਇਹ ਹੱਦ 45 dB ਹੈ।"
+  }
+ },
+ "ENV-CP011-V1-043": {
+  "en": {
+   "stem": "The Great Smog that killed thousands of people in December 1952 occurred in",
+   "options": [
+    "Los Angeles",
+    "Beijing",
+    "London",
+    "New Delhi"
+   ],
+   "explanation": "Coal smoke mixed with fog. It led to the Clean Air Act of 1956."
+  },
+  "hi": {
+   "stem": "दिसंबर 1952 का 'ग्रेट स्मॉग', जिसमें हजारों लोग मारे गए, कहाँ हुआ?",
+   "options": [
+    "लॉस एंजिल्स",
+    "बीजिंग",
+    "लंदन",
+    "नई दिल्ली"
+   ],
+   "explanation": "कोयले का धुआँ कोहरे से मिल गया था। इसके बाद 1956 का स्वच्छ वायु अधिनियम बना।"
+  },
+  "pa": {
+   "stem": "ਦਸੰਬਰ 1952 ਦਾ 'ਗ੍ਰੇਟ ਸਮੌਗ', ਜਿਸ ਵਿੱਚ ਹਜ਼ਾਰਾਂ ਲੋਕ ਮਾਰੇ ਗਏ, ਕਿੱਥੇ ਵਾਪਰਿਆ?",
+   "options": [
+    "ਲਾਸ ਏਂਜਲਸ",
+    "ਬੀਜਿੰਗ",
+    "ਲੰਡਨ",
+    "ਨਵੀਂ ਦਿੱਲੀ"
+   ],
+   "explanation": "ਕੋਲੇ ਦਾ ਧੂੰਆਂ ਧੁੰਦ ਵਿੱਚ ਰਲ ਗਿਆ ਸੀ। ਇਸ ਤੋਂ ਬਾਅਦ 1956 ਦਾ ਸਾਫ਼ ਹਵਾ ਐਕਟ ਬਣਿਆ।"
+  }
+ },
+ "ENV-CP011-V1-044": {
+  "en": {
+   "stem": "Which bacterium is used to clean up oil spills by breaking down oil?",
+   "options": [
+    "Rhizobium",
+    "Lactobacillus",
+    "Nitrosomonas",
+    "Pseudomonas"
+   ],
+   "explanation": "Using living things to remove pollutants is called bioremediation."
+  },
+  "hi": {
+   "stem": "तेल को तोड़कर तेल रिसाव साफ करने में किस जीवाणु का उपयोग होता है?",
+   "options": [
+    "राइजोबियम",
+    "लैक्टोबैसिलस",
+    "नाइट्रोसोमोनास",
+    "स्यूडोमोनास"
+   ],
+   "explanation": "जीवों से प्रदूषक हटाना जैवोपचार (बायोरेमेडिएशन) कहलाता है।"
+  },
+  "pa": {
+   "stem": "ਤੇਲ ਨੂੰ ਤੋੜ ਕੇ ਤੇਲ ਦਾ ਰਿਸਾਅ ਸਾਫ਼ ਕਰਨ ਲਈ ਕਿਹੜਾ ਬੈਕਟੀਰੀਆ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਰਾਈਜ਼ੋਬੀਅਮ",
+    "ਲੈਕਟੋਬੈਸਿਲਸ",
+    "ਨਾਈਟ੍ਰੋਸੋਮੋਨਾਸ",
+    "ਸੂਡੋਮੋਨਾਸ"
+   ],
+   "explanation": "ਜੀਵਾਂ ਨਾਲ ਪ੍ਰਦੂਸ਼ਕ ਹਟਾਉਣ ਨੂੰ ਬਾਇਓਰੈਮੀਡੀਏਸ਼ਨ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP012-V1-007": {
+  "en": {
+   "stem": "Which organisms are natural indicators of sulphur dioxide pollution?",
+   "options": [
+    "Algae",
+    "Ferns",
+    "Lichens",
+    "Mushrooms"
+   ],
+   "explanation": "They disappear from places where the air has much SO2."
+  },
+  "hi": {
+   "stem": "सल्फर डाइऑक्साइड प्रदूषण के प्राकृतिक सूचक कौन-से जीव हैं?",
+   "options": [
+    "शैवाल",
+    "फर्न",
+    "लाइकेन",
+    "मशरूम"
+   ],
+   "explanation": "अधिक SO2 वाली वायु में ये लुप्त हो जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਸਲਫਰ ਡਾਈਆਕਸਾਈਡ ਪ੍ਰਦੂਸ਼ਣ ਦੇ ਕੁਦਰਤੀ ਸੂਚਕ ਕਿਹੜੇ ਜੀਵ ਹਨ?",
+   "options": [
+    "ਐਲਗੀ",
+    "ਫਰਨ",
+    "ਲਾਈਕੇਨ",
+    "ਖੁੰਬਾਂ"
+   ],
+   "explanation": "ਵੱਧ SO2 ਵਾਲੀ ਹਵਾ ਵਿੱਚ ਇਹ ਲੁਪਤ ਹੋ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP012-V1-010": {
+  "en": {
+   "stem": "Which monument's marble is being damaged by acid rain, an effect called 'marble cancer'?",
+   "options": [
+    "Qutub Minar",
+    "Taj Mahal",
+    "Red Fort",
+    "Charminar"
+   ],
+   "explanation": "Acids formed from SO2 and nitrogen oxides eat into the marble."
+  },
+  "hi": {
+   "stem": "अम्ल वर्षा से किस स्मारक का संगमरमर क्षतिग्रस्त हो रहा है, जिसे 'मार्बल कैंसर' कहते हैं?",
+   "options": [
+    "कुतुब मीनार",
+    "ताजमहल",
+    "लाल किला",
+    "चारमीनार"
+   ],
+   "explanation": "SO2 और नाइट्रोजन ऑक्साइड से बने अम्ल संगमरमर को खाते हैं।"
+  },
+  "pa": {
+   "stem": "ਤੇਜ਼ਾਬੀ ਵਰਖਾ ਨਾਲ ਕਿਸ ਸਮਾਰਕ ਦਾ ਸੰਗਮਰਮਰ ਖ਼ਰਾਬ ਹੋ ਰਿਹਾ ਹੈ, ਜਿਸ ਨੂੰ 'ਮਾਰਬਲ ਕੈਂਸਰ' ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਕੁਤਬ ਮੀਨਾਰ",
+    "ਤਾਜ ਮਹਿਲ",
+    "ਲਾਲ ਕਿਲ੍ਹਾ",
+    "ਚਾਰਮੀਨਾਰ"
+   ],
+   "explanation": "SO2 ਅਤੇ ਨਾਈਟ੍ਰੋਜਨ ਆਕਸਾਈਡਾਂ ਤੋਂ ਬਣੇ ਤੇਜ਼ਾਬ ਸੰਗਮਰਮਰ ਨੂੰ ਖਾਂਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP012-V1-011": {
+  "en": {
+   "stem": "Rain is called acid rain when its pH falls below",
+   "options": [
+    "7.0",
+    "8.5",
+    "5.6",
+    "3.0"
+   ],
+   "explanation": "Normal rain is slightly acidic because it dissolves carbon dioxide."
+  },
+  "hi": {
+   "stem": "वर्षा जल का pH कितने से कम होने पर उसे अम्ल वर्षा कहते हैं?",
+   "options": [
+    "7.0",
+    "8.5",
+    "5.6",
+    "3.0"
+   ],
+   "explanation": "कार्बन डाइऑक्साइड घुलने से सामान्य वर्षा भी हल्की अम्लीय होती है।"
+  },
+  "pa": {
+   "stem": "ਵਰਖਾ ਦੇ ਪਾਣੀ ਦਾ pH ਕਿੰਨੇ ਤੋਂ ਘੱਟ ਹੋਣ ਉੱਤੇ ਉਸ ਨੂੰ ਤੇਜ਼ਾਬੀ ਵਰਖਾ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "7.0",
+    "8.5",
+    "5.6",
+    "3.0"
+   ],
+   "explanation": "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਘੁਲਣ ਕਰਕੇ ਆਮ ਵਰਖਾ ਵੀ ਥੋੜ੍ਹੀ ਤੇਜ਼ਾਬੀ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP012-V1-016": {
+  "en": {
+   "stem": "Minamata disease, first seen in Japan, is caused by",
+   "options": [
+    "cadmium",
+    "lead",
+    "arsenic",
+    "mercury"
+   ],
+   "explanation": "People ate fish from a bay polluted with methylmercury."
+  },
+  "hi": {
+   "stem": "जापान में पहली बार देखा गया मिनामाता रोग किससे होता है?",
+   "options": [
+    "कैडमियम",
+    "सीसा",
+    "आर्सेनिक",
+    "पारा"
+   ],
+   "explanation": "लोगों ने मिथाइल मरकरी से प्रदूषित खाड़ी की मछलियाँ खाई थीं।"
+  },
+  "pa": {
+   "stem": "ਜਪਾਨ ਵਿੱਚ ਪਹਿਲੀ ਵਾਰ ਦੇਖਿਆ ਗਿਆ ਮਿਨਾਮਾਤਾ ਰੋਗ ਕਿਸ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਕੈਡਮੀਅਮ",
+    "ਸਿੱਕਾ",
+    "ਆਰਸੈਨਿਕ",
+    "ਪਾਰਾ"
+   ],
+   "explanation": "ਲੋਕਾਂ ਨੇ ਮਿਥਾਈਲ ਮਰਕਰੀ ਨਾਲ ਪ੍ਰਦੂਸ਼ਿਤ ਖਾੜੀ ਦੀਆਂ ਮੱਛੀਆਂ ਖਾਧੀਆਂ ਸਨ।"
+  }
+ },
+ "ENV-CP012-V1-019": {
+  "en": {
+   "stem": "Itai-itai disease, which makes bones weak and painful, is caused by",
+   "options": [
+    "mercury",
+    "fluoride",
+    "cadmium",
+    "nitrate"
+   ],
+   "explanation": "It was found in the Jinzu river area of Japan."
+  },
+  "hi": {
+   "stem": "हड्डियों को कमजोर और पीड़ादायक बनाने वाला इटाई-इटाई रोग किससे होता है?",
+   "options": [
+    "पारा",
+    "फ्लोराइड",
+    "कैडमियम",
+    "नाइट्रेट"
+   ],
+   "explanation": "यह जापान के जिंजू नदी क्षेत्र में पाया गया।"
+  },
+  "pa": {
+   "stem": "ਹੱਡੀਆਂ ਨੂੰ ਕਮਜ਼ੋਰ ਅਤੇ ਦਰਦਨਾਕ ਬਣਾਉਣ ਵਾਲਾ ਇਟਾਈ-ਇਟਾਈ ਰੋਗ ਕਿਸ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਪਾਰਾ",
+    "ਫਲੋਰਾਈਡ",
+    "ਕੈਡਮੀਅਮ",
+    "ਨਾਈਟ੍ਰੇਟ"
+   ],
+   "explanation": "ਇਹ ਜਪਾਨ ਦੇ ਜਿੰਜ਼ੂ ਦਰਿਆ ਦੇ ਖੇਤਰ ਵਿੱਚ ਮਿਲਿਆ।"
+  }
+ },
+ "ENV-CP012-V1-026": {
+  "en": {
+   "stem": "Too much nitrate in drinking water causes which disease in infants?",
+   "options": [
+    "Itai-itai",
+    "Blue baby syndrome",
+    "Black foot disease",
+    "Silicosis"
+   ],
+   "explanation": "It lowers the oxygen carried by the blood and turns the skin blue."
+  },
+  "hi": {
+   "stem": "पेयजल में अधिक नाइट्रेट से शिशुओं में कौन-सा रोग होता है?",
+   "options": [
+    "इटाई-इटाई",
+    "ब्लू बेबी सिंड्रोम",
+    "ब्लैक फुट रोग",
+    "सिलिकोसिस"
+   ],
+   "explanation": "इससे रक्त में ऑक्सीजन का परिवहन घटता है और त्वचा नीली पड़ जाती है।"
+  },
+  "pa": {
+   "stem": "ਪੀਣ ਵਾਲੇ ਪਾਣੀ ਵਿੱਚ ਵੱਧ ਨਾਈਟ੍ਰੇਟ ਨਾਲ ਛੋਟੇ ਬੱਚਿਆਂ ਨੂੰ ਕਿਹੜਾ ਰੋਗ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਇਟਾਈ-ਇਟਾਈ",
+    "ਬਲੂ ਬੇਬੀ ਸਿੰਡਰੋਮ",
+    "ਬਲੈਕ ਫੁੱਟ ਰੋਗ",
+    "ਸਿਲੀਕੋਸਿਸ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਖ਼ੂਨ ਘੱਟ ਆਕਸੀਜਨ ਲਿਜਾਂਦਾ ਹੈ ਅਤੇ ਚਮੜੀ ਨੀਲੀ ਪੈ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP012-V1-028": {
+  "en": {
+   "stem": "Yellow, stained teeth and stiff bones from drinking water are signs of excess",
+   "options": [
+    "nitrate",
+    "chlorine",
+    "iron",
+    "fluoride"
+   ],
+   "explanation": "The disease is called fluorosis and is common in parts of Rajasthan."
+  },
+  "hi": {
+   "stem": "पेयजल के कारण दाँतों पर पीले दाग और हड्डियों का अकड़ना किसकी अधिकता के लक्षण हैं?",
+   "options": [
+    "नाइट्रेट",
+    "क्लोरीन",
+    "लोहा",
+    "फ्लोराइड"
+   ],
+   "explanation": "इस रोग को फ्लोरोसिस कहते हैं। यह राजस्थान के कुछ भागों में सामान्य है।"
+  },
+  "pa": {
+   "stem": "ਪੀਣ ਵਾਲੇ ਪਾਣੀ ਕਾਰਨ ਦੰਦਾਂ ਉੱਤੇ ਪੀਲੇ ਦਾਗ਼ ਅਤੇ ਹੱਡੀਆਂ ਦਾ ਆਕੜਨਾ ਕਿਸ ਦੇ ਵੱਧ ਹੋਣ ਦੇ ਲੱਛਣ ਹਨ?",
+   "options": [
+    "ਨਾਈਟ੍ਰੇਟ",
+    "ਕਲੋਰੀਨ",
+    "ਲੋਹਾ",
+    "ਫਲੋਰਾਈਡ"
+   ],
+   "explanation": "ਇਸ ਰੋਗ ਨੂੰ ਫਲੋਰੋਸਿਸ ਕਹਿੰਦੇ ਹਨ। ਇਹ ਰਾਜਸਥਾਨ ਦੇ ਕੁਝ ਹਿੱਸਿਆਂ ਵਿੱਚ ਆਮ ਹੈ।"
+  }
+ },
+ "ENV-CP012-V1-032": {
+  "en": {
+   "stem": "Workers in stone quarries often suffer from which lung disease?",
+   "options": [
+    "Byssinosis",
+    "Fluorosis",
+    "Malaria",
+    "Silicosis"
+   ],
+   "explanation": "It is caused by breathing in fine silica dust."
+  },
+  "hi": {
+   "stem": "पत्थर की खदानों के श्रमिकों को प्रायः कौन-सा फेफड़ों का रोग होता है?",
+   "options": [
+    "बिसिनोसिस",
+    "फ्लोरोसिस",
+    "मलेरिया",
+    "सिलिकोसिस"
+   ],
+   "explanation": "यह महीन सिलिका धूल साँस में जाने से होता है।"
+  },
+  "pa": {
+   "stem": "ਪੱਥਰ ਦੀਆਂ ਖਾਣਾਂ ਦੇ ਮਜ਼ਦੂਰਾਂ ਨੂੰ ਅਕਸਰ ਫੇਫੜਿਆਂ ਦਾ ਕਿਹੜਾ ਰੋਗ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਬਿਸੀਨੋਸਿਸ",
+    "ਫਲੋਰੋਸਿਸ",
+    "ਮਲੇਰੀਆ",
+    "ਸਿਲੀਕੋਸਿਸ"
+   ],
+   "explanation": "ਇਹ ਬਾਰੀਕ ਸਿਲਿਕਾ ਧੂੜ ਸਾਹ ਰਾਹੀਂ ਅੰਦਰ ਜਾਣ ਨਾਲ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP012-V1-036": {
+  "en": {
+   "stem": "Black foot disease is caused by long use of groundwater containing",
+   "options": [
+    "mercury",
+    "nitrate",
+    "fluoride",
+    "arsenic"
+   ],
+   "explanation": "Arsenic is a serious problem in West Bengal and Bihar."
+  },
+  "hi": {
+   "stem": "किस तत्व वाले भूजल के लंबे उपयोग से ब्लैक फुट रोग होता है?",
+   "options": [
+    "पारा",
+    "नाइट्रेट",
+    "फ्लोराइड",
+    "आर्सेनिक"
+   ],
+   "explanation": "पश्चिम बंगाल और बिहार में आर्सेनिक गंभीर समस्या है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਤੱਤ ਵਾਲਾ ਧਰਤੀ ਹੇਠਲਾ ਪਾਣੀ ਲੰਮਾ ਸਮਾਂ ਪੀਣ ਨਾਲ ਬਲੈਕ ਫੁੱਟ ਰੋਗ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਪਾਰਾ",
+    "ਨਾਈਟ੍ਰੇਟ",
+    "ਫਲੋਰਾਈਡ",
+    "ਆਰਸੈਨਿਕ"
+   ],
+   "explanation": "ਪੱਛਮੀ ਬੰਗਾਲ ਅਤੇ ਬਿਹਾਰ ਵਿੱਚ ਆਰਸੈਨਿਕ ਗੰਭੀਰ ਸਮੱਸਿਆ ਹੈ।"
+  }
+ },
+ "ENV-CP012-V1-038": {
+  "en": {
+   "stem": "Byssinosis, or brown lung disease, affects people who work with",
+   "options": [
+    "coal",
+    "cotton",
+    "asbestos",
+    "paints"
+   ],
+   "explanation": "It is common among workers in cotton mills."
+  },
+  "hi": {
+   "stem": "बिसिनोसिस (ब्राउन लंग रोग) किसके साथ काम करने वालों को होता है?",
+   "options": [
+    "कोयला",
+    "कपास",
+    "एस्बेस्टस",
+    "पेंट"
+   ],
+   "explanation": "यह सूती मिलों के श्रमिकों में सामान्य है।"
+  },
+  "pa": {
+   "stem": "ਬਿਸੀਨੋਸਿਸ (ਬਰਾਊਨ ਲੰਗ ਰੋਗ) ਕਿਸ ਨਾਲ ਕੰਮ ਕਰਨ ਵਾਲਿਆਂ ਨੂੰ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਕੋਲਾ",
+    "ਕਪਾਹ",
+    "ਐਸਬੈਸਟਸ",
+    "ਪੇਂਟ"
+   ],
+   "explanation": "ਇਹ ਸੂਤੀ ਮਿੱਲਾਂ ਦੇ ਮਜ਼ਦੂਰਾਂ ਵਿੱਚ ਆਮ ਹੈ।"
+  }
+ },
+ "ENV-CP012-V1-041": {
+  "en": {
+   "stem": "Peroxyacetyl nitrate (PAN), which irritates the eyes, is a part of",
+   "options": [
+    "photochemical smog",
+    "acid rain",
+    "fly ash",
+    "sewage"
+   ],
+   "explanation": "It forms when nitrogen oxides and hydrocarbons react in sunlight."
+  },
+  "hi": {
+   "stem": "आँखों में जलन करने वाला पेरॉक्सीएसिटाइल नाइट्रेट (PAN) किसका घटक है?",
+   "options": [
+    "प्रकाश-रासायनिक धुंध",
+    "अम्ल वर्षा",
+    "फ्लाई ऐश",
+    "मल-जल"
+   ],
+   "explanation": "यह सूर्य के प्रकाश में नाइट्रोजन ऑक्साइड और हाइड्रोकार्बन की अभिक्रिया से बनता है।"
+  },
+  "pa": {
+   "stem": "ਅੱਖਾਂ ਵਿੱਚ ਜਲਣ ਕਰਨ ਵਾਲਾ ਪੈਰੌਕਸੀਐਸੀਟਾਈਲ ਨਾਈਟ੍ਰੇਟ (PAN) ਕਿਸ ਦਾ ਹਿੱਸਾ ਹੈ?",
+   "options": [
+    "ਪ੍ਰਕਾਸ਼-ਰਸਾਇਣਕ ਧੁੰਦ (ਸਮੌਗ)",
+    "ਤੇਜ਼ਾਬੀ ਵਰਖਾ",
+    "ਫਲਾਈ ਐਸ਼",
+    "ਸੀਵਰੇਜ"
+   ],
+   "explanation": "ਇਹ ਧੁੱਪ ਵਿੱਚ ਨਾਈਟ੍ਰੋਜਨ ਆਕਸਾਈਡਾਂ ਅਤੇ ਹਾਈਡ੍ਰੋਕਾਰਬਨਾਂ ਦੀ ਕਿਰਿਆ ਨਾਲ ਬਣਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP012-V1-042": {
+  "en": {
+   "stem": "DDT reduced the numbers of fish-eating birds mainly by",
+   "options": [
+    "blinding them",
+    "thinning their eggshells",
+    "damaging their feathers",
+    "stopping their migration"
+   ],
+   "explanation": "DDT disturbs calcium use, so the eggs break before hatching."
+  },
+  "hi": {
+   "stem": "DDT ने मछली खाने वाले पक्षियों की संख्या मुख्यतः कैसे घटाई?",
+   "options": [
+    "उन्हें अंधा करके",
+    "अंडों के छिलके पतले करके",
+    "पंखों को क्षति पहुँचाकर",
+    "उनका प्रवास रोककर"
+   ],
+   "explanation": "DDT कैल्शियम के उपयोग को बिगाड़ता है, इसलिए अंडे समय से पहले टूट जाते हैं।"
+  },
+  "pa": {
+   "stem": "DDT ਨੇ ਮੱਛੀ ਖਾਣ ਵਾਲੇ ਪੰਛੀਆਂ ਦੀ ਗਿਣਤੀ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਵੇਂ ਘਟਾਈ?",
+   "options": [
+    "ਉਨ੍ਹਾਂ ਨੂੰ ਅੰਨ੍ਹਾ ਕਰ ਕੇ",
+    "ਆਂਡਿਆਂ ਦੇ ਛਿਲਕੇ ਪਤਲੇ ਕਰ ਕੇ",
+    "ਖੰਭਾਂ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾ ਕੇ",
+    "ਉਨ੍ਹਾਂ ਦਾ ਪਰਵਾਸ ਰੋਕ ਕੇ"
+   ],
+   "explanation": "DDT ਕੈਲਸ਼ੀਅਮ ਦੀ ਵਰਤੋਂ ਵਿਗਾੜਦਾ ਹੈ, ਇਸ ਲਈ ਆਂਡੇ ਸਮੇਂ ਤੋਂ ਪਹਿਲਾਂ ਟੁੱਟ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP012-V1-043": {
+  "en": {
+   "stem": "The radioactive iodine released at Chernobyl in 1986 mainly harmed the",
+   "options": [
+    "pancreas",
+    "hair",
+    "thyroid gland",
+    "gall bladder"
+   ],
+   "explanation": "The body collects iodine in the thyroid, so thyroid cancer rose among children."
+  },
+  "hi": {
+   "stem": "1986 में चेर्नोबिल से निकली रेडियोधर्मी आयोडीन ने मुख्यतः किसे हानि पहुँचाई?",
+   "options": [
+    "अग्न्याशय",
+    "बाल",
+    "थायरॉइड ग्रंथि",
+    "पित्ताशय"
+   ],
+   "explanation": "शरीर आयोडीन को थायरॉइड में जमा करता है, इसलिए बच्चों में थायरॉइड कैंसर बढ़ा।"
+  },
+  "pa": {
+   "stem": "1986 ਵਿੱਚ ਚਰਨੋਬਿਲ ਤੋਂ ਨਿਕਲੀ ਰੇਡੀਓਐਕਟਿਵ ਆਇਓਡੀਨ ਨੇ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਸ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾਇਆ?",
+   "options": [
+    "ਪੈਂਕਰੀਆਸ",
+    "ਵਾਲ",
+    "ਥਾਇਰਾਇਡ ਗ੍ਰੰਥੀ",
+    "ਪਿੱਤੇ ਦੀ ਥੈਲੀ"
+   ],
+   "explanation": "ਸਰੀਰ ਆਇਓਡੀਨ ਨੂੰ ਥਾਇਰਾਇਡ ਵਿੱਚ ਜਮ੍ਹਾਂ ਕਰਦਾ ਹੈ, ਇਸ ਲਈ ਬੱਚਿਆਂ ਵਿੱਚ ਥਾਇਰਾਇਡ ਕੈਂਸਰ ਵਧਿਆ।"
+  }
+ },
+ "ENV-CP012-V1-044": {
+  "en": {
+   "stem": "London-type (classical) smog differs from photochemical smog because it forms in",
+   "options": [
+    "hot, sunny air with vehicle fumes",
+    "dry desert winds",
+    "clean mountain air",
+    "cool, damp air with coal smoke"
+   ],
+   "explanation": "Photochemical smog forms in warm, sunny weather, as in Los Angeles."
+  },
+  "hi": {
+   "stem": "लंदन प्रकार की (पारंपरिक) धुंध प्रकाश-रासायनिक धुंध से भिन्न है क्योंकि यह किसमें बनती है?",
+   "options": [
+    "वाहनों के धुएँ वाली गर्म, धूप भरी वायु",
+    "शुष्क मरुस्थलीय पवन",
+    "स्वच्छ पर्वतीय वायु",
+    "कोयले के धुएँ वाली ठंडी, नम वायु"
+   ],
+   "explanation": "प्रकाश-रासायनिक धुंध लॉस एंजिल्स जैसे गर्म और धूप वाले मौसम में बनती है।"
+  },
+  "pa": {
+   "stem": "ਲੰਡਨ ਕਿਸਮ ਦੀ (ਰਵਾਇਤੀ) ਸਮੌਗ ਪ੍ਰਕਾਸ਼-ਰਸਾਇਣਕ ਸਮੌਗ ਤੋਂ ਵੱਖਰੀ ਹੈ ਕਿਉਂਕਿ ਇਹ ਕਿਸ ਵਿੱਚ ਬਣਦੀ ਹੈ?",
+   "options": [
+    "ਵਾਹਨਾਂ ਦੇ ਧੂੰਏਂ ਵਾਲੀ ਗਰਮ, ਧੁੱਪ ਵਾਲੀ ਹਵਾ",
+    "ਮਾਰੂਥਲ ਦੀਆਂ ਖੁਸ਼ਕ ਹਵਾਵਾਂ",
+    "ਪਹਾੜਾਂ ਦੀ ਸਾਫ਼ ਹਵਾ",
+    "ਕੋਲੇ ਦੇ ਧੂੰਏਂ ਵਾਲੀ ਠੰਢੀ, ਸਿੱਲ੍ਹੀ ਹਵਾ"
+   ],
+   "explanation": "ਪ੍ਰਕਾਸ਼-ਰਸਾਇਣਕ ਸਮੌਗ ਲਾਸ ਏਂਜਲਸ ਵਰਗੇ ਗਰਮ ਅਤੇ ਧੁੱਪ ਵਾਲੇ ਮੌਸਮ ਵਿੱਚ ਬਣਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP013-V1-002": {
+  "en": {
+   "stem": "Which is the third most abundant gas in dry air?",
+   "options": [
+    "Carbon dioxide",
+    "Argon",
+    "Hydrogen",
+    "Neon"
+   ],
+   "explanation": "It forms about 0.93%, after nitrogen and oxygen."
+  },
+  "hi": {
+   "stem": "शुष्क वायु में मात्रा की दृष्टि से तीसरी गैस कौन-सी है?",
+   "options": [
+    "कार्बन डाइऑक्साइड",
+    "आर्गन",
+    "हाइड्रोजन",
+    "नियॉन"
+   ],
+   "explanation": "नाइट्रोजन और ऑक्सीजन के बाद यह लगभग 0.93% है।"
+  },
+  "pa": {
+   "stem": "ਖੁਸ਼ਕ ਹਵਾ ਵਿੱਚ ਮਾਤਰਾ ਪੱਖੋਂ ਤੀਜੀ ਗੈਸ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ",
+    "ਆਰਗਨ",
+    "ਹਾਈਡ੍ਰੋਜਨ",
+    "ਨੀਓਨ"
+   ],
+   "explanation": "ਨਾਈਟ੍ਰੋਜਨ ਅਤੇ ਆਕਸੀਜਨ ਤੋਂ ਬਾਅਦ ਇਹ ਲਗਭਗ 0.93% ਹੈ।"
+  }
+ },
+ "ENV-CP013-V1-006": {
+  "en": {
+   "stem": "World Ozone Day is observed on",
+   "options": [
+    "5 June",
+    "16 September",
+    "22 March",
+    "22 April"
+   ],
+   "explanation": "The Montreal Protocol was signed on this date in 1987."
+  },
+  "hi": {
+   "stem": "विश्व ओजोन दिवस कब मनाया जाता है?",
+   "options": [
+    "5 जून",
+    "16 सितंबर",
+    "22 मार्च",
+    "22 अप्रैल"
+   ],
+   "explanation": "1987 में इसी तिथि को मॉन्ट्रियल प्रोटोकॉल पर हस्ताक्षर हुए थे।"
+  },
+  "pa": {
+   "stem": "ਵਿਸ਼ਵ ਓਜ਼ੋਨ ਦਿਵਸ ਕਦੋਂ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "5 ਜੂਨ",
+    "16 ਸਤੰਬਰ",
+    "22 ਮਾਰਚ",
+    "22 ਅਪ੍ਰੈਲ"
+   ],
+   "explanation": "1987 ਵਿੱਚ ਇਸੇ ਤਾਰੀਖ਼ ਨੂੰ ਮੌਂਟਰੀਅਲ ਪ੍ਰੋਟੋਕੋਲ ਉੱਤੇ ਦਸਤਖ਼ਤ ਹੋਏ ਸਨ।"
+  }
+ },
+ "ENV-CP013-V1-011": {
+  "en": {
+   "stem": "The boundary between the troposphere and the stratosphere is called the",
+   "options": [
+    "stratopause",
+    "mesopause",
+    "tropopause",
+    "ionosphere"
+   ],
+   "explanation": "Temperature stops falling with height at this level."
+  },
+  "hi": {
+   "stem": "क्षोभमंडल और समतापमंडल के बीच की सीमा क्या कहलाती है?",
+   "options": [
+    "समतापसीमा (स्ट्रेटोपॉज)",
+    "मध्यसीमा (मेसोपॉज)",
+    "क्षोभसीमा (ट्रोपोपॉज)",
+    "आयनमंडल"
+   ],
+   "explanation": "इस स्तर पर ऊँचाई के साथ तापमान का घटना रुक जाता है।"
+  },
+  "pa": {
+   "stem": "ਟ੍ਰੋਪੋਸਫੀਅਰ ਅਤੇ ਸਟ੍ਰੈਟੋਸਫੀਅਰ ਵਿਚਕਾਰਲੀ ਹੱਦ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਸਟ੍ਰੈਟੋਪਾਜ਼",
+    "ਮੈਸੋਪਾਜ਼",
+    "ਟ੍ਰੋਪੋਪਾਜ਼",
+    "ਆਇਨੋਸਫੀਅਰ"
+   ],
+   "explanation": "ਇਸ ਪੱਧਰ ਉੱਤੇ ਉਚਾਈ ਨਾਲ ਤਾਪਮਾਨ ਦਾ ਘਟਣਾ ਰੁਕ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP013-V1-012": {
+  "en": {
+   "stem": "The part of the upper atmosphere that reflects radio waves back to the Earth is the",
+   "options": [
+    "troposphere",
+    "ozone layer",
+    "biosphere",
+    "ionosphere"
+   ],
+   "explanation": "It has charged particles and lies mostly in the thermosphere."
+  },
+  "hi": {
+   "stem": "रेडियो तरंगों को पृथ्वी पर लौटाने वाला ऊपरी वायुमंडल का भाग कौन-सा है?",
+   "options": [
+    "क्षोभमंडल",
+    "ओजोन परत",
+    "जैवमंडल",
+    "आयनमंडल"
+   ],
+   "explanation": "इसमें आवेशित कण होते हैं और यह मुख्यतः तापमंडल में है।"
+  },
+  "pa": {
+   "stem": "ਰੇਡੀਓ ਤਰੰਗਾਂ ਨੂੰ ਧਰਤੀ ਵੱਲ ਮੋੜਨ ਵਾਲਾ ਉਪਰਲੇ ਵਾਯੂਮੰਡਲ ਦਾ ਹਿੱਸਾ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਟ੍ਰੋਪੋਸਫੀਅਰ",
+    "ਓਜ਼ੋਨ ਪਰਤ",
+    "ਜੀਵ-ਮੰਡਲ",
+    "ਆਇਨੋਸਫੀਅਰ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਚਾਰਜ ਵਾਲੇ ਕਣ ਹੁੰਦੇ ਹਨ ਅਤੇ ਇਹ ਬਹੁਤਾ ਥਰਮੋਸਫੀਅਰ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ "ENV-CP013-V1-020": {
+  "en": {
+   "stem": "The thickness of the ozone layer is measured in",
+   "options": [
+    "Decibels",
+    "Becquerels",
+    "Millibars",
+    "Dobson units"
+   ],
+   "explanation": "About 300 Dobson units is the normal value."
+  },
+  "hi": {
+   "stem": "ओजोन परत की मोटाई किसमें मापी जाती है?",
+   "options": [
+    "डेसिबल",
+    "बेकुरल",
+    "मिलीबार",
+    "डॉबसन इकाई"
+   ],
+   "explanation": "सामान्य मान लगभग 300 डॉबसन इकाई है।"
+  },
+  "pa": {
+   "stem": "ਓਜ਼ੋਨ ਪਰਤ ਦੀ ਮੋਟਾਈ ਕਿਸ ਵਿੱਚ ਮਾਪੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਡੈਸੀਬਲ",
+    "ਬੈਕਰਲ",
+    "ਮਿਲੀਬਾਰ",
+    "ਡੌਬਸਨ ਇਕਾਈ"
+   ],
+   "explanation": "ਆਮ ਮਾਤਰਾ ਲਗਭਗ 300 ਡੌਬਸਨ ਇਕਾਈ ਹੈ।"
+  }
+ },
+ "ENV-CP013-V1-021": {
+  "en": {
+   "stem": "The ozone hole was discovered in 1985 over",
+   "options": [
+    "Antarctica",
+    "the Arctic",
+    "the Equator",
+    "Greenland"
+   ],
+   "explanation": "It grows largest in the southern spring, in September and October."
+  },
+  "hi": {
+   "stem": "1985 में ओजोन छिद्र कहाँ खोजा गया?",
+   "options": [
+    "अंटार्कटिका",
+    "आर्कटिक",
+    "विषुवत रेखा",
+    "ग्रीनलैंड"
+   ],
+   "explanation": "यह दक्षिणी वसंत में, सितंबर-अक्टूबर में सबसे बड़ा होता है।"
+  },
+  "pa": {
+   "stem": "1985 ਵਿੱਚ ਓਜ਼ੋਨ ਛੇਕ ਕਿੱਥੇ ਲੱਭਿਆ ਗਿਆ?",
+   "options": [
+    "ਅੰਟਾਰਕਟਿਕਾ",
+    "ਆਰਕਟਿਕ",
+    "ਭੂ-ਮੱਧ ਰੇਖਾ",
+    "ਗ੍ਰੀਨਲੈਂਡ"
+   ],
+   "explanation": "ਇਹ ਦੱਖਣੀ ਬਸੰਤ ਵਿੱਚ, ਸਤੰਬਰ-ਅਕਤੂਬਰ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਡਾ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP013-V1-028": {
+  "en": {
+   "stem": "Which is the coldest layer of the atmosphere?",
+   "options": [
+    "Troposphere",
+    "Stratosphere",
+    "Thermosphere",
+    "Mesosphere"
+   ],
+   "explanation": "The temperature near its top falls to about −90°C."
+  },
+  "hi": {
+   "stem": "वायुमंडल की सबसे ठंडी परत कौन-सी है?",
+   "options": [
+    "क्षोभमंडल",
+    "समतापमंडल",
+    "तापमंडल",
+    "मध्यमंडल"
+   ],
+   "explanation": "इसके ऊपरी भाग में तापमान लगभग −90°C तक गिर जाता है।"
+  },
+  "pa": {
+   "stem": "ਵਾਯੂਮੰਡਲ ਦੀ ਸਭ ਤੋਂ ਠੰਢੀ ਪਰਤ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਟ੍ਰੋਪੋਸਫੀਅਰ",
+    "ਸਟ੍ਰੈਟੋਸਫੀਅਰ",
+    "ਥਰਮੋਸਫੀਅਰ",
+    "ਮੈਸੋਸਫੀਅਰ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਉਪਰਲੇ ਹਿੱਸੇ ਵਿੱਚ ਤਾਪਮਾਨ ਲਗਭਗ −90°C ਤੱਕ ਡਿੱਗ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP013-V1-034": {
+  "en": {
+   "stem": "Flooded paddy fields and cattle are major sources of which greenhouse gas?",
+   "options": [
+    "Nitrous oxide",
+    "Methane",
+    "Ozone",
+    "Water vapour"
+   ],
+   "explanation": "Bacteria produce it where there is no oxygen."
+  },
+  "hi": {
+   "stem": "जलमग्न धान के खेत और पशु किस ग्रीनहाउस गैस के मुख्य स्रोत हैं?",
+   "options": [
+    "नाइट्रस ऑक्साइड",
+    "मीथेन",
+    "ओजोन",
+    "जलवाष्प"
+   ],
+   "explanation": "ऑक्सीजन के अभाव में जीवाणु इसे बनाते हैं।"
+  },
+  "pa": {
+   "stem": "ਪਾਣੀ ਭਰੇ ਝੋਨੇ ਦੇ ਖੇਤ ਅਤੇ ਪਸ਼ੂ ਕਿਸ ਗ੍ਰੀਨਹਾਊਸ ਗੈਸ ਦੇ ਮੁੱਖ ਸਰੋਤ ਹਨ?",
+   "options": [
+    "ਨਾਈਟ੍ਰਸ ਆਕਸਾਈਡ",
+    "ਮੀਥੇਨ",
+    "ਓਜ਼ੋਨ",
+    "ਪਾਣੀ ਦੀ ਭਾਫ਼"
+   ],
+   "explanation": "ਜਿੱਥੇ ਆਕਸੀਜਨ ਨਹੀਂ ਹੁੰਦੀ, ਉੱਥੇ ਬੈਕਟੀਰੀਆ ਇਸ ਨੂੰ ਬਣਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP013-V1-038": {
+  "en": {
+   "stem": "Which surface reflects the largest share of sunlight?",
+   "options": [
+    "Dark forest",
+    "Fresh snow",
+    "Ocean water",
+    "Black soil"
+   ],
+   "explanation": "This reflecting power is called albedo."
+  },
+  "hi": {
+   "stem": "कौन-सी सतह सूर्य के प्रकाश का सबसे अधिक भाग परावर्तित करती है?",
+   "options": [
+    "घना वन",
+    "ताजी बर्फ",
+    "महासागरीय जल",
+    "काली मिट्टी"
+   ],
+   "explanation": "परावर्तन की इस क्षमता को ऐल्बिडो कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀ ਸਤ੍ਹਾ ਧੁੱਪ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਹਿੱਸਾ ਵਾਪਸ ਮੋੜਦੀ ਹੈ?",
+   "options": [
+    "ਸੰਘਣਾ ਜੰਗਲ",
+    "ਤਾਜ਼ੀ ਬਰਫ਼",
+    "ਮਹਾਂਸਾਗਰ ਦਾ ਪਾਣੀ",
+    "ਕਾਲੀ ਮਿੱਟੀ"
+   ],
+   "explanation": "ਪ੍ਰਕਾਸ਼ ਮੋੜਨ ਦੀ ਇਸ ਸਮਰੱਥਾ ਨੂੰ ਐਲਬੀਡੋ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP013-V1-041": {
+  "en": {
+   "stem": "Global warming potential compares the heat trapped by a gas with that of",
+   "options": [
+    "carbon dioxide",
+    "methane",
+    "water vapour",
+    "oxygen"
+   ],
+   "explanation": "Carbon dioxide is given the value 1."
+  },
+  "hi": {
+   "stem": "वैश्विक तापन क्षमता (GWP) में किसी गैस की तुलना किससे की जाती है?",
+   "options": [
+    "कार्बन डाइऑक्साइड",
+    "मीथेन",
+    "जलवाष्प",
+    "ऑक्सीजन"
+   ],
+   "explanation": "कार्बन डाइऑक्साइड का मान 1 माना जाता है।"
+  },
+  "pa": {
+   "stem": "ਗਲੋਬਲ ਵਾਰਮਿੰਗ ਸਮਰੱਥਾ (GWP) ਵਿੱਚ ਕਿਸੇ ਗੈਸ ਦੀ ਤੁਲਨਾ ਕਿਸ ਨਾਲ ਕੀਤੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ",
+    "ਮੀਥੇਨ",
+    "ਪਾਣੀ ਦੀ ਭਾਫ਼",
+    "ਆਕਸੀਜਨ"
+   ],
+   "explanation": "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਦਾ ਮੁੱਲ 1 ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP013-V1-042": {
+  "en": {
+   "stem": "Which of these gases has the highest global warming potential?",
+   "options": [
+    "Methane",
+    "Sulphur hexafluoride",
+    "Nitrous oxide",
+    "Carbon dioxide"
+   ],
+   "explanation": "Over 100 years it traps more than 20,000 times as much heat as the same mass of CO2."
+  },
+  "hi": {
+   "stem": "इनमें से किस गैस की वैश्विक तापन क्षमता सर्वाधिक है?",
+   "options": [
+    "मीथेन",
+    "सल्फर हेक्साफ्लोराइड",
+    "नाइट्रस ऑक्साइड",
+    "कार्बन डाइऑक्साइड"
+   ],
+   "explanation": "100 वर्षों में यह समान द्रव्यमान की CO2 से 20,000 गुना से अधिक ऊष्मा रोकती है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਸ ਗੈਸ ਦੀ ਗਲੋਬਲ ਵਾਰਮਿੰਗ ਸਮਰੱਥਾ ਸਭ ਤੋਂ ਵੱਧ ਹੈ?",
+   "options": [
+    "ਮੀਥੇਨ",
+    "ਸਲਫਰ ਹੈਕਸਾਫਲੋਰਾਈਡ",
+    "ਨਾਈਟ੍ਰਸ ਆਕਸਾਈਡ",
+    "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ"
+   ],
+   "explanation": "100 ਸਾਲਾਂ ਵਿੱਚ ਇਹ ਬਰਾਬਰ ਪੁੰਜ ਦੀ CO2 ਨਾਲੋਂ 20,000 ਗੁਣਾ ਤੋਂ ਵੱਧ ਤਾਪ ਰੋਕਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP013-V1-043": {
+  "en": {
+   "stem": "Molina, Rowland and Crutzen shared the 1995 Nobel Prize in Chemistry for work on",
+   "options": [
+    "acid rain",
+    "the greenhouse effect",
+    "ozone depletion",
+    "radioactivity"
+   ],
+   "explanation": "They explained how CFCs and nitrogen oxides destroy ozone."
+  },
+  "hi": {
+   "stem": "मोलिना, रोलैंड और क्रुट्जन को 1995 का रसायन नोबेल पुरस्कार किस कार्य के लिए मिला?",
+   "options": [
+    "अम्ल वर्षा",
+    "ग्रीनहाउस प्रभाव",
+    "ओजोन क्षय",
+    "रेडियोधर्मिता"
+   ],
+   "explanation": "उन्होंने बताया कि CFC और नाइट्रोजन ऑक्साइड ओजोन को कैसे नष्ट करते हैं।"
+  },
+  "pa": {
+   "stem": "ਮੋਲੀਨਾ, ਰੋਲੈਂਡ ਅਤੇ ਕਰੁਟਜ਼ਨ ਨੂੰ 1995 ਦਾ ਰਸਾਇਣ ਨੋਬਲ ਪੁਰਸਕਾਰ ਕਿਸ ਕੰਮ ਲਈ ਮਿਲਿਆ?",
+   "options": [
+    "ਤੇਜ਼ਾਬੀ ਵਰਖਾ",
+    "ਗ੍ਰੀਨਹਾਊਸ ਪ੍ਰਭਾਵ",
+    "ਓਜ਼ੋਨ ਦਾ ਘਟਣਾ",
+    "ਰੇਡੀਓਐਕਟਿਵਤਾ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਦੱਸਿਆ ਕਿ CFC ਅਤੇ ਨਾਈਟ੍ਰੋਜਨ ਆਕਸਾਈਡ ਓਜ਼ੋਨ ਨੂੰ ਕਿਵੇਂ ਨਸ਼ਟ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP013-V1-044": {
+  "en": {
+   "stem": "Which French scientist first explained the idea of the greenhouse effect in the 1820s?",
+   "options": [
+    "Louis Pasteur",
+    "Antoine Lavoisier",
+    "Pierre Curie",
+    "Joseph Fourier"
+   ],
+   "explanation": "He reasoned that the atmosphere keeps the Earth warm."
+  },
+  "hi": {
+   "stem": "1820 के दशक में ग्रीनहाउस प्रभाव का विचार सबसे पहले किस फ्रांसीसी वैज्ञानिक ने समझाया?",
+   "options": [
+    "लुई पाश्चर",
+    "एंटोनी लैवोजिए",
+    "पियरे क्यूरी",
+    "जोसेफ फूरिए"
+   ],
+   "explanation": "उन्होंने बताया कि वायुमंडल पृथ्वी को गर्म रखता है।"
+  },
+  "pa": {
+   "stem": "1820 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਗ੍ਰੀਨਹਾਊਸ ਪ੍ਰਭਾਵ ਦਾ ਵਿਚਾਰ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸ ਫ਼ਰਾਂਸੀਸੀ ਵਿਗਿਆਨੀ ਨੇ ਸਮਝਾਇਆ?",
+   "options": [
+    "ਲੂਈ ਪਾਸਚਰ",
+    "ਐਂਤੋਨੀ ਲੈਵੋਜ਼ੀਏ",
+    "ਪੀਅਰ ਕਿਊਰੀ",
+    "ਜੋਸਫ਼ ਫੂਰੀਏ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਦੱਸਿਆ ਕਿ ਵਾਯੂਮੰਡਲ ਧਰਤੀ ਨੂੰ ਗਰਮ ਰੱਖਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP014-V1-006": {
+  "en": {
+   "stem": "By which year has India pledged to reach net zero emissions?",
+   "options": [
+    "2030",
+    "2070",
+    "2050",
+    "2060"
+   ],
+   "explanation": "The Prime Minister announced this at COP26 in Glasgow in 2021."
+  },
+  "hi": {
+   "stem": "भारत ने किस वर्ष तक नेट जीरो उत्सर्जन का लक्ष्य रखा है?",
+   "options": [
+    "2030",
+    "2070",
+    "2050",
+    "2060"
+   ],
+   "explanation": "प्रधानमंत्री ने 2021 में ग्लासगो के COP26 में इसकी घोषणा की।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਨੇ ਕਿਸ ਸਾਲ ਤੱਕ ਨੈੱਟ ਜ਼ੀਰੋ ਨਿਕਾਸ ਦਾ ਟੀਚਾ ਰੱਖਿਆ ਹੈ?",
+   "options": [
+    "2030",
+    "2070",
+    "2050",
+    "2060"
+   ],
+   "explanation": "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੇ 2021 ਵਿੱਚ ਗਲਾਸਗੋ ਦੇ COP26 ਵਿੱਚ ਇਸ ਦਾ ਐਲਾਨ ਕੀਤਾ।"
+  }
+ },
+ "ENV-CP014-V1-008": {
+  "en": {
+   "stem": "Which Sustainable Development Goal is about climate action?",
+   "options": [
+    "SDG 6",
+    "SDG 7",
+    "SDG 15",
+    "SDG 13"
+   ],
+   "explanation": "SDG 7 is clean energy and SDG 15 is life on land."
+  },
+  "hi": {
+   "stem": "जलवायु कार्रवाई से संबंधित सतत विकास लक्ष्य कौन-सा है?",
+   "options": [
+    "SDG 6",
+    "SDG 7",
+    "SDG 15",
+    "SDG 13"
+   ],
+   "explanation": "SDG 7 स्वच्छ ऊर्जा और SDG 15 स्थलीय जीवन से संबंधित है।"
+  },
+  "pa": {
+   "stem": "ਜਲਵਾਯੂ ਕਾਰਵਾਈ ਬਾਰੇ ਟਿਕਾਊ ਵਿਕਾਸ ਟੀਚਾ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "SDG 6",
+    "SDG 7",
+    "SDG 15",
+    "SDG 13"
+   ],
+   "explanation": "SDG 7 ਸਾਫ਼ ਊਰਜਾ ਅਤੇ SDG 15 ਜ਼ਮੀਨ ਉੱਤੇ ਜੀਵਨ ਬਾਰੇ ਹੈ।"
+  }
+ },
+ "ENV-CP014-V1-012": {
+  "en": {
+   "stem": "The total greenhouse gases released by a person or activity is called its",
+   "options": [
+    "carbon sink",
+    "carbon credit",
+    "carbon cycle",
+    "carbon footprint"
+   ],
+   "explanation": "It is usually given in tonnes of CO2 equivalent."
+  },
+  "hi": {
+   "stem": "किसी व्यक्ति या गतिविधि से निकलने वाली कुल ग्रीनहाउस गैसें क्या कहलाती हैं?",
+   "options": [
+    "कार्बन सिंक",
+    "कार्बन क्रेडिट",
+    "कार्बन चक्र",
+    "कार्बन फुटप्रिंट"
+   ],
+   "explanation": "इसे सामान्यतः टन CO2 तुल्य में बताते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਵਿਅਕਤੀ ਜਾਂ ਕੰਮ ਤੋਂ ਨਿਕਲਣ ਵਾਲੀਆਂ ਕੁੱਲ ਗ੍ਰੀਨਹਾਊਸ ਗੈਸਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਕਾਰਬਨ ਸਿੰਕ",
+    "ਕਾਰਬਨ ਕ੍ਰੈਡਿਟ",
+    "ਕਾਰਬਨ ਚੱਕਰ",
+    "ਕਾਰਬਨ ਫੁੱਟਪ੍ਰਿੰਟ"
+   ],
+   "explanation": "ਇਹ ਆਮ ਤੌਰ ਉੱਤੇ ਟਨ CO2 ਦੇ ਬਰਾਬਰ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP014-V1-016": {
+  "en": {
+   "stem": "The IPCC was set up in 1988 by which two bodies?",
+   "options": [
+    "WHO and UNESCO",
+    "UNDP and the World Bank",
+    "IUCN and WWF",
+    "WMO and UNEP"
+   ],
+   "explanation": "It assesses climate science for governments and does no research of its own."
+  },
+  "hi": {
+   "stem": "1988 में IPCC की स्थापना किन दो संस्थाओं ने की?",
+   "options": [
+    "WHO और UNESCO",
+    "UNDP और विश्व बैंक",
+    "IUCN और WWF",
+    "WMO और UNEP"
+   ],
+   "explanation": "यह सरकारों के लिए जलवायु विज्ञान का आकलन करता है, स्वयं शोध नहीं करता।"
+  },
+  "pa": {
+   "stem": "1988 ਵਿੱਚ IPCC ਕਿਹੜੀਆਂ ਦੋ ਸੰਸਥਾਵਾਂ ਨੇ ਬਣਾਈ?",
+   "options": [
+    "WHO ਅਤੇ UNESCO",
+    "UNDP ਅਤੇ ਵਿਸ਼ਵ ਬੈਂਕ",
+    "IUCN ਅਤੇ WWF",
+    "WMO ਅਤੇ UNEP"
+   ],
+   "explanation": "ਇਹ ਸਰਕਾਰਾਂ ਲਈ ਜਲਵਾਯੂ ਵਿਗਿਆਨ ਦੀ ਪੜਤਾਲ ਕਰਦੀ ਹੈ, ਆਪ ਖੋਜ ਨਹੀਂ ਕਰਦੀ।"
+  }
+ },
+ "ENV-CP014-V1-020": {
+  "en": {
+   "stem": "Where was the UN climate conference COP31 held in November 2026?",
+   "options": [
+    "Belém, Brazil",
+    "Baku, Azerbaijan",
+    "Addis Ababa, Ethiopia",
+    "Antalya, Türkiye"
+   ],
+   "explanation": "COP30 was held in Belém. COP32 is to be held in Addis Ababa in 2027."
+  },
+  "hi": {
+   "stem": "नवंबर 2026 में संयुक्त राष्ट्र जलवायु सम्मेलन COP31 कहाँ हुआ?",
+   "options": [
+    "बेलेम, ब्राजील",
+    "बाकू, अजरबैजान",
+    "अदीस अबाबा, इथियोपिया",
+    "अंताल्या, तुर्किये"
+   ],
+   "explanation": "COP30 बेलेम में हुआ था। COP32 2027 में अदीस अबाबा में होना है।"
+  },
+  "pa": {
+   "stem": "ਨਵੰਬਰ 2026 ਵਿੱਚ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਜਲਵਾਯੂ ਸੰਮੇਲਨ COP31 ਕਿੱਥੇ ਹੋਇਆ?",
+   "options": [
+    "ਬੇਲੇਮ, ਬ੍ਰਾਜ਼ੀਲ",
+    "ਬਾਕੂ, ਅਜ਼ਰਬਾਈਜਾਨ",
+    "ਅਦੀਸ ਅਬਾਬਾ, ਇਥੋਪੀਆ",
+    "ਅੰਤਾਲਿਆ, ਤੁਰਕੀਏ"
+   ],
+   "explanation": "COP30 ਬੇਲੇਮ ਵਿੱਚ ਹੋਇਆ ਸੀ। COP32 2027 ਵਿੱਚ ਅਦੀਸ ਅਬਾਬਾ ਵਿੱਚ ਹੋਣਾ ਹੈ।"
+  }
+ },
+ "ENV-CP014-V1-023": {
+  "en": {
+   "stem": "The International Solar Alliance has its headquarters in",
+   "options": [
+    "Paris",
+    "Bengaluru",
+    "Gurugram",
+    "Geneva"
+   ],
+   "explanation": "India and France launched it in 2015 at the Paris climate conference."
+  },
+  "hi": {
+   "stem": "अंतरराष्ट्रीय सौर गठबंधन का मुख्यालय कहाँ है?",
+   "options": [
+    "पेरिस",
+    "बेंगलुरु",
+    "गुरुग्राम",
+    "जिनेवा"
+   ],
+   "explanation": "भारत और फ्रांस ने इसे 2015 में पेरिस जलवायु सम्मेलन में शुरू किया।"
+  },
+  "pa": {
+   "stem": "ਕੌਮਾਂਤਰੀ ਸੂਰਜੀ ਗੱਠਜੋੜ (ISA) ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਪੈਰਿਸ",
+    "ਬੈਂਗਲੁਰੂ",
+    "ਗੁਰੂਗ੍ਰਾਮ",
+    "ਜਨੇਵਾ"
+   ],
+   "explanation": "ਭਾਰਤ ਅਤੇ ਫ਼ਰਾਂਸ ਨੇ ਇਹ 2015 ਵਿੱਚ ਪੈਰਿਸ ਜਲਵਾਯੂ ਸੰਮੇਲਨ ਵਿੱਚ ਸ਼ੁਰੂ ਕੀਤਾ।"
+  }
+ },
+ "ENV-CP014-V1-024": {
+  "en": {
+   "stem": "Mission LiFE, launched by India in 2022, stands for",
+   "options": [
+    "Life in Forest Ecosystems",
+    "Low Income Fuel Economy",
+    "Living Forests of the Earth",
+    "Lifestyle for Environment"
+   ],
+   "explanation": "It asks people to save energy and water and to avoid waste."
+  },
+  "hi": {
+   "stem": "भारत द्वारा 2022 में शुरू मिशन LiFE का पूरा रूप क्या है?",
+   "options": [
+    "लाइफ इन फॉरेस्ट इकोसिस्टम्स",
+    "लो इनकम फ्यूल इकोनॉमी",
+    "लिविंग फॉरेस्ट्स ऑफ द अर्थ",
+    "लाइफस्टाइल फॉर एनवायरनमेंट"
+   ],
+   "explanation": "यह लोगों से ऊर्जा और जल बचाने तथा अपव्यय रोकने का आग्रह करता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵੱਲੋਂ 2022 ਵਿੱਚ ਸ਼ੁਰੂ ਕੀਤੇ ਮਿਸ਼ਨ LiFE ਦਾ ਪੂਰਾ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "ਲਾਈਫ ਇਨ ਫੌਰੈਸਟ ਈਕੋਸਿਸਟਮਜ਼",
+    "ਲੋਅ ਇਨਕਮ ਫਿਊਲ ਇਕੌਨਮੀ",
+    "ਲਿਵਿੰਗ ਫੌਰੈਸਟਸ ਆਫ ਦਿ ਅਰਥ",
+    "ਲਾਈਫਸਟਾਈਲ ਫਾਰ ਐਨਵਾਇਰਨਮੈਂਟ"
+   ],
+   "explanation": "ਇਹ ਲੋਕਾਂ ਨੂੰ ਊਰਜਾ ਅਤੇ ਪਾਣੀ ਬਚਾਉਣ ਤੇ ਫ਼ਜ਼ੂਲ ਖ਼ਰਚੀ ਰੋਕਣ ਲਈ ਕਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP014-V1-026": {
+  "en": {
+   "stem": "One carbon credit represents the reduction or removal of how much CO2 equivalent?",
+   "options": [
+    "1 kilogram",
+    "1 tonne",
+    "10 tonnes",
+    "100 kilograms"
+   ],
+   "explanation": "Credits can be sold by those who cut emissions below their limit."
+  },
+  "hi": {
+   "stem": "एक कार्बन क्रेडिट कितने CO2 तुल्य की कटौती या निष्कासन दर्शाता है?",
+   "options": [
+    "1 किलोग्राम",
+    "1 टन",
+    "10 टन",
+    "100 किलोग्राम"
+   ],
+   "explanation": "सीमा से कम उत्सर्जन करने वाले ये क्रेडिट बेच सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਕਾਰਬਨ ਕ੍ਰੈਡਿਟ ਕਿੰਨੀ CO2 ਦੇ ਬਰਾਬਰ ਕਟੌਤੀ ਦਰਸਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "1 ਕਿਲੋਗ੍ਰਾਮ",
+    "1 ਟਨ",
+    "10 ਟਨ",
+    "100 ਕਿਲੋਗ੍ਰਾਮ"
+   ],
+   "explanation": "ਹੱਦ ਤੋਂ ਘੱਟ ਨਿਕਾਸ ਕਰਨ ਵਾਲੇ ਇਹ ਕ੍ਰੈਡਿਟ ਵੇਚ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ "ENV-CP014-V1-028": {
+  "en": {
+   "stem": "The National Green Hydrogen Mission aims to produce how much green hydrogen a year by 2030?",
+   "options": [
+    "1 million tonnes",
+    "25 million tonnes",
+    "50 million tonnes",
+    "5 million tonnes"
+   ],
+   "explanation": "Green hydrogen is made by splitting water with renewable electricity."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय हरित हाइड्रोजन मिशन का 2030 तक प्रतिवर्ष कितने हरित हाइड्रोजन के उत्पादन का लक्ष्य है?",
+   "options": [
+    "10 लाख टन",
+    "2.5 करोड़ टन",
+    "5 करोड़ टन",
+    "50 लाख टन"
+   ],
+   "explanation": "हरित हाइड्रोजन नवीकरणीय बिजली से जल को तोड़कर बनती है।"
+  },
+  "pa": {
+   "stem": "ਰਾਸ਼ਟਰੀ ਹਰਿਤ ਹਾਈਡ੍ਰੋਜਨ ਮਿਸ਼ਨ ਦਾ 2030 ਤੱਕ ਹਰ ਸਾਲ ਕਿੰਨੀ ਹਰੀ ਹਾਈਡ੍ਰੋਜਨ ਬਣਾਉਣ ਦਾ ਟੀਚਾ ਹੈ?",
+   "options": [
+    "10 ਲੱਖ ਟਨ",
+    "2.5 ਕਰੋੜ ਟਨ",
+    "5 ਕਰੋੜ ਟਨ",
+    "50 ਲੱਖ ਟਨ"
+   ],
+   "explanation": "ਹਰੀ ਹਾਈਡ੍ਰੋਜਨ ਨਵਿਆਉਣਯੋਗ ਬਿਜਲੀ ਨਾਲ ਪਾਣੀ ਨੂੰ ਤੋੜ ਕੇ ਬਣਦੀ ਹੈ।"
+  }
+ },
+ "ENV-CP014-V1-041": {
+  "en": {
+   "stem": "Under its climate target for 2035, India aims to cut the emissions intensity of its GDP from 2005 levels by",
+   "options": [
+    "47%",
+    "33%",
+    "35%",
+    "60%"
+   ],
+   "explanation": "The earlier target was 45% by 2030. The 2035 goal for non-fossil power capacity is 60%."
+  },
+  "hi": {
+   "stem": "2035 के जलवायु लक्ष्य में भारत GDP की उत्सर्जन तीव्रता 2005 के स्तर से कितनी घटाएगा?",
+   "options": [
+    "47%",
+    "33%",
+    "35%",
+    "60%"
+   ],
+   "explanation": "पहले का लक्ष्य 2030 तक 45% था। 2035 तक गैर-जीवाश्म विद्युत क्षमता का लक्ष्य 60% है।"
+  },
+  "pa": {
+   "stem": "2035 ਦੇ ਜਲਵਾਯੂ ਟੀਚੇ ਵਿੱਚ ਭਾਰਤ GDP ਦੀ ਨਿਕਾਸ ਤੀਬਰਤਾ 2005 ਦੇ ਪੱਧਰ ਤੋਂ ਕਿੰਨੀ ਘਟਾਏਗਾ?",
+   "options": [
+    "47%",
+    "33%",
+    "35%",
+    "60%"
+   ],
+   "explanation": "ਪਹਿਲਾ ਟੀਚਾ 2030 ਤੱਕ 45% ਸੀ। 2035 ਤੱਕ ਗੈਰ-ਜੀਵਾਸ਼ਮ ਬਿਜਲੀ ਸਮਰੱਥਾ ਦਾ ਟੀਚਾ 60% ਹੈ।"
+  }
+ },
+ "ENV-CP014-V1-042": {
+  "en": {
+   "stem": "With whom did the IPCC share the Nobel Peace Prize in 2007?",
+   "options": [
+    "Kofi Annan",
+    "Al Gore",
+    "Wangari Maathai",
+    "Barack Obama"
+   ],
+   "explanation": "R. K. Pachauri of India was then the IPCC chairman."
+  },
+  "hi": {
+   "stem": "IPCC को 2007 का नोबेल शांति पुरस्कार किसके साथ संयुक्त रूप से मिला?",
+   "options": [
+    "कोफी अन्नान",
+    "अल गोर",
+    "वंगारी मथाई",
+    "बराक ओबामा"
+   ],
+   "explanation": "उस समय भारत के आर. के. पचौरी IPCC के अध्यक्ष थे।"
+  },
+  "pa": {
+   "stem": "IPCC ਨੂੰ 2007 ਦਾ ਨੋਬਲ ਸ਼ਾਂਤੀ ਪੁਰਸਕਾਰ ਕਿਸ ਨਾਲ ਸਾਂਝੇ ਤੌਰ ਉੱਤੇ ਮਿਲਿਆ?",
+   "options": [
+    "ਕੋਫ਼ੀ ਅੰਨਾਨ",
+    "ਅਲ ਗੋਰ",
+    "ਵੰਗਾਰੀ ਮਥਾਈ",
+    "ਬਰਾਕ ਓਬਾਮਾ"
+   ],
+   "explanation": "ਉਸ ਸਮੇਂ ਭਾਰਤ ਦੇ ਆਰ. ਕੇ. ਪਚੌਰੀ IPCC ਦੇ ਚੇਅਰਮੈਨ ਸਨ।"
+  }
+ },
+ "ENV-CP014-V1-043": {
+  "en": {
+   "stem": "REDD+ is a UN climate framework that pays developing countries to",
+   "options": [
+    "build nuclear plants",
+    "stop farming",
+    "protect their forests",
+    "buy electric cars"
+   ],
+   "explanation": "Its name comes from reducing emissions from deforestation and forest degradation."
+  },
+  "hi": {
+   "stem": "REDD+ संयुक्त राष्ट्र की व्यवस्था है जो विकासशील देशों को किसके लिए भुगतान करती है?",
+   "options": [
+    "परमाणु संयंत्र निर्माण",
+    "खेती बंद करना",
+    "वनों की रक्षा",
+    "इलेक्ट्रिक कार खरीदना"
+   ],
+   "explanation": "इसका नाम वनों की कटाई और क्षरण से होने वाले उत्सर्जन को घटाने से बना है।"
+  },
+  "pa": {
+   "stem": "REDD+ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦਾ ਪ੍ਰਬੰਧ ਹੈ ਜੋ ਵਿਕਾਸਸ਼ੀਲ ਦੇਸ਼ਾਂ ਨੂੰ ਕਿਸ ਲਈ ਪੈਸਾ ਦਿੰਦਾ ਹੈ?",
+   "options": [
+    "ਪਰਮਾਣੂ ਪਲਾਂਟ ਬਣਾਉਣਾ",
+    "ਖੇਤੀ ਬੰਦ ਕਰਨਾ",
+    "ਜੰਗਲਾਂ ਦੀ ਰਾਖੀ",
+    "ਬਿਜਲਈ ਕਾਰਾਂ ਖ਼ਰੀਦਣਾ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਨਾਂ ਜੰਗਲਾਂ ਦੀ ਕਟਾਈ ਅਤੇ ਖ਼ਰਾਬੀ ਤੋਂ ਹੋਣ ਵਾਲਾ ਨਿਕਾਸ ਘਟਾਉਣ ਤੋਂ ਬਣਿਆ ਹੈ।"
+  }
+ },
+ "ENV-CP014-V1-044": {
+  "en": {
+   "stem": "Countries agreed to create the Loss and Damage Fund at which climate conference?",
+   "options": [
+    "COP21, Paris",
+    "COP26, Glasgow",
+    "COP3, Kyoto",
+    "COP27, Sharm el-Sheikh"
+   ],
+   "explanation": "It helps poor countries hit by climate disasters."
+  },
+  "hi": {
+   "stem": "'लॉस एंड डैमेज' (हानि और क्षति) कोष बनाने पर सहमति किस जलवायु सम्मेलन में बनी?",
+   "options": [
+    "COP21, पेरिस",
+    "COP26, ग्लासगो",
+    "COP3, क्योटो",
+    "COP27, शर्म अल-शेख"
+   ],
+   "explanation": "यह जलवायु आपदाओं से प्रभावित गरीब देशों की सहायता करता है।"
+  },
+  "pa": {
+   "stem": "'ਲੌਸ ਐਂਡ ਡੈਮੇਜ' (ਨੁਕਸਾਨ ਪੂਰਤੀ) ਫੰਡ ਬਣਾਉਣ ਲਈ ਸਹਿਮਤੀ ਕਿਸ ਜਲਵਾਯੂ ਸੰਮੇਲਨ ਵਿੱਚ ਬਣੀ?",
+   "options": [
+    "COP21, ਪੈਰਿਸ",
+    "COP26, ਗਲਾਸਗੋ",
+    "COP3, ਕਿਓਟੋ",
+    "COP27, ਸ਼ਰਮ ਅਲ-ਸ਼ੇਖ"
+   ],
+   "explanation": "ਇਹ ਜਲਵਾਯੂ ਆਫ਼ਤਾਂ ਦੇ ਮਾਰੇ ਗ਼ਰੀਬ ਦੇਸ਼ਾਂ ਦੀ ਮਦਦ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ "ENV-CP014-V1-047": {
+  "en": {
+   "stem": "The Coalition for Disaster Resilient Infrastructure, launched by India in 2019, is based in",
+   "options": [
+    "New York",
+    "Geneva",
+    "New Delhi",
+    "Nairobi"
+   ],
+   "explanation": "The Prime Minister launched it at the UN Climate Action Summit."
+  },
+  "hi": {
+   "stem": "भारत द्वारा 2019 में शुरू आपदा रोधी अवसंरचना गठबंधन (CDRI) का मुख्यालय कहाँ है?",
+   "options": [
+    "न्यूयॉर्क",
+    "जिनेवा",
+    "नई दिल्ली",
+    "नैरोबी"
+   ],
+   "explanation": "प्रधानमंत्री ने इसे संयुक्त राष्ट्र जलवायु कार्रवाई शिखर सम्मेलन में शुरू किया।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵੱਲੋਂ 2019 ਵਿੱਚ ਸ਼ੁਰੂ ਕੀਤੇ ਆਫ਼ਤ-ਰੋਧਕ ਬੁਨਿਆਦੀ ਢਾਂਚਾ ਗੱਠਜੋੜ (CDRI) ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਨਿਊਯਾਰਕ",
+    "ਜਨੇਵਾ",
+    "ਨਵੀਂ ਦਿੱਲੀ",
+    "ਨੈਰੋਬੀ"
+   ],
+   "explanation": "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੇ ਇਹ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਜਲਵਾਯੂ ਕਾਰਵਾਈ ਸਿਖਰ ਸੰਮੇਲਨ ਵਿੱਚ ਸ਼ੁਰੂ ਕੀਤਾ।"
+  }
+ },
+ "ENV-CP014-V2-051": {
+  "en": {
+   "stem": "The Green Climate Fund has its headquarters in",
+   "options": [
+    "Switzerland",
+    "Germany",
+    "South Korea",
+    "Japan"
+   ],
+   "explanation": "It is at Songdo, Incheon, and helps developing countries."
+  },
+  "hi": {
+   "stem": "हरित जलवायु कोष (GCF) का मुख्यालय कहाँ है?",
+   "options": [
+    "स्विट्जरलैंड",
+    "जर्मनी",
+    "दक्षिण कोरिया",
+    "जापान"
+   ],
+   "explanation": "यह इंचियोन के सोंगदो में है और विकासशील देशों की सहायता करता है।"
+  },
+  "pa": {
+   "stem": "ਗ੍ਰੀਨ ਕਲਾਈਮੇਟ ਫੰਡ (GCF) ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਸਵਿਟਜ਼ਰਲੈਂਡ",
+    "ਜਰਮਨੀ",
+    "ਦੱਖਣੀ ਕੋਰੀਆ",
+    "ਜਪਾਨ"
+   ],
+   "explanation": "ਇਹ ਇੰਚਿਓਨ ਦੇ ਸੌਂਗਡੋ ਵਿੱਚ ਹੈ ਅਤੇ ਵਿਕਾਸਸ਼ੀਲ ਦੇਸ਼ਾਂ ਦੀ ਮਦਦ ਕਰਦਾ ਹੈ।"
+  }
  }
 }
