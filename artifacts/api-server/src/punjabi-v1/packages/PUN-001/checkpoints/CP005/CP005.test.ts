@@ -2,8 +2,9 @@ import assert from "node:assert/strict";
 import { CP005_ADJECTIVES,CP005_ADVERBS,CP005_TYPE_OPTIONS } from "./CP005-authorities";
 import { CP005_FAMILIES,getCP005BreadthReport } from "./generator";
 
-import {readFileSync} from "node:fs";
-const authored=new Map(readFileSync(new URL("./CP005-evidence.tsv",import.meta.url),"utf8").trimEnd().split("\n").slice(1).map(line=>{
+import {readFileSync,existsSync} from "node:fs";
+const adjacent=new URL("./CP005-evidence.tsv",import.meta.url);
+const authored=new Map(readFileSync(existsSync(adjacent)?adjacent:"src/punjabi-v1/packages/PUN-001/checkpoints/CP005/CP005-evidence.tsv","utf8").trimEnd().split("\n").slice(1).map(line=>{
  const [id,target]=line.split("\t");
  return [id!,target!] as const;
 }));
