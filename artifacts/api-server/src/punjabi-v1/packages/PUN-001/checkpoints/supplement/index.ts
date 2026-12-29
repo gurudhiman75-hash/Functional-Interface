@@ -1,9 +1,11 @@
+import { cp022 } from "./cp022";
+import { events, ability, motion } from "./cp022-data";
 import { cp021, extraForms } from "./cp021";
 import { data } from "./cp021-data";
 import { createRng } from "../../../../core/deterministic-rng";
 import { semanticHash } from "../../../../core/semantic-hash";
 import type { PunjabiDifficulty, PunjabiQuestionFamilyDefinition } from "../../../../core/types";
-import { grammar, voice, impersonal } from "./examples";
+import { grammar } from "./examples";
 
 const titles = [
   "ਗੁਰਮੁਖੀ ਲਿਪੀ, ਲਗਾਂ ਤੇ ਲਗਾਖਰ", "ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ", "ਨਾਂਵ ਤੇ ਪੜਨਾਂਵ", "ਲਿੰਗ ਤੇ ਵਚਨ",
@@ -62,57 +64,17 @@ function lexical(topic: Topic, i: number, level: number): Item {
     explanation: "1. "+why+"\n2. "+other[3], sources:[i,j]};
 }
 
-function voiceItem(i: number, level: number): Item {
-  const [active,passive,verb,x,y,z,object,agreement] = voice[i]!;
-  const why = "‘"+object+"’ "+agreement+" ਹੈ। ਇਸ ਲਈ ਕਰਮਣੀ ਵਾਚ ਵਿੱਚ ਭੂਤ ਕਾਲ ਦਾ ਰੂਪ ‘"+verb+"’ ਬਣਦਾ ਹੈ।";
-  if (level === 0) return {
-    stem:context(passive.replace(verb,"___"),"ਕਰਮਣੀ ਵਾਚ ਦਾ ਇਹ ਵਾਕ ਭੂਤ ਕਾਲ ਵਿੱਚ ਪੂਰਾ ਕਰੋ।"),
-    choices:[verb,x,y,z], explanation:why, sources:[i],
-  };
-  if (level === 1) return {
-    stem:context(active,"ਕਾਲ ਤੇ ਅਰਥ ਬਦਲੇ ਬਿਨਾਂ ਇਸ ਵਾਕ ਨੂੰ ਕਰਮਣੀ ਵਾਚ ਵਿੱਚ ਬਦਲੋ।"),
-    choices:[verb,x,y,z].map(v=>passive.replace(verb,v)), explanation:why, sources:[i],
-  };
-  const j=(i+7)%voice.length;
-  const [second,converted,,wrong,,,noun,form]=voice[j]!;
-  const firstVerb = active.split(" ").at(-1)!.slice(0,-1);
-  const secondVerb = second.split(" ").at(-1)!.slice(0,-1);
-  return {
-    stem:paired(passive,converted,"ਕਾਲ ਬਦਲੇ ਬਿਨਾਂ ਕਰਤਰੀ ਵਾਚ ਵਿੱਚ ਲਿਖਣ ਵੇਲੇ ਦੋਵਾਂ ਵਾਕਾਂ ਦੇ ਅੰਤ ਵਿੱਚ ਕਿਹੜੇ ਕਿਰਿਆ ਰੂਪ ਆਉਣਗੇ?"),
-    choices:[firstVerb+" / "+secondVerb,x.split(" ")[0]+" / "+secondVerb,
-      firstVerb+" / "+wrong.split(" ")[0],x.split(" ")[0]+" / "+wrong.split(" ")[0]],
-    explanation:"ਕਰਤਰੀ ਵਾਚ ਵਿੱਚ ਦੋਵੇਂ ਵਾਕ ਇਸ ਤਰ੍ਹਾਂ ਬਣਦੇ ਹਨ।\n1. "+active+"\n2. "+second+
-      "\n‘"+object+"’ "+agreement+" ਹੈ ਤੇ ‘"+noun+"’ "+form+" ਹੈ। ਕਿਰਿਆਵਾਂ ਇਨ੍ਹਾਂ ਦੇ ਲਿੰਗ ਤੇ ਵਚਨ ਅਨੁਸਾਰ ਬਦਲਦੀਆਂ ਹਨ।",
-    sources:[i,j],
-  };
-}
-
-function contrast(i: number): Item {
-  const [sentence,verb] = impersonal[i]!;
-  const [active,passive] = voice[i]!;
-  const comparison = i%2 ? passive : active;
-  const form = i%2 ? "ਕਰਮਣੀ ਵਾਚ" : "ਕਰਤਰੀ ਵਾਚ";
-  const alternative = i%2 ? "ਕਰਤਰੀ ਵਾਚ" : "ਕਰਮਣੀ ਵਾਚ";
-  const flip = i%4 >= 2;
-  const pair = (a:string,b:string)=>flip ? b+" / "+a : a+" / "+b;
-  return { stem:paired(flip?comparison:sentence,flip?sentence:comparison,"ਦੋਵਾਂ ਵਾਕਾਂ ਦੀ ਵਾਚ ਕ੍ਰਮ ਅਨੁਸਾਰ ਪਛਾਣੋ।"),
-    choices:[pair("ਭਾਵ ਵਾਚ",form),pair(form,"ਭਾਵ ਵਾਚ"),pair("ਭਾਵ ਵਾਚ",alternative),pair(alternative,form)],
-    explanation:"‘"+verb+"’ ਵਾਲੇ ਵਾਕ ਵਿੱਚ ਕੰਮ ਕਰ ਸਕਣ ਜਾਂ ਨਾ ਕਰ ਸਕਣ ਦਾ ਭਾਵ ਮੁੱਖ ਹੈ। ਇਹ ਭਾਵ ਵਾਚ ਹੈ। "+
-      (i%2 ? "‘"+passive+"’ ਵਿੱਚ ਕਰਮ ਨੂੰ ਮੁੱਖ ਰੱਖਿਆ ਹੈ, ਇਸ ਲਈ ਇਹ ਕਰਮਣੀ ਵਾਚ ਹੈ।" :
-        "‘"+active+"’ ਵਿੱਚ ਕੰਮ ਕਰਨ ਵਾਲਾ ਮੁੱਖ ਹੈ, ਇਸ ਲਈ ਇਹ ਕਰਤਰੀ ਵਾਚ ਹੈ।"),
-    sources:[i,20+i] };
-}
-
 export const capacities = new Map<string,number>();
 export const supplements = topics.map(([topic,cp,first])=>{
   const cpId = code(cp);
-  const difficulties: PunjabiDifficulty[] = cp===21 ? cp021.map(set => set.difficulty) : cp===22 ? [...levels,"Hard"] : levels;
+  const sets = cp===21 ? cp021 : cp===22 ? cp022 : undefined;
+  const difficulties: PunjabiDifficulty[] = sets ? sets.map(set => set.difficulty) : levels;
   const families = difficulties.map((difficulty,level): PunjabiQuestionFamilyDefinition=>{
     const familyId = "F"+String(first+level).padStart(2,"0");
-    const custom = cp===21 ? cp021[level]! : undefined;
+    const custom = sets?.[level];
     const subtype = custom?.subtype ?? topic+"_"+["RECOGNITION","APPLICATION","PAIRED","CONTRAST"][level];
-    const length = custom?.rows.length ?? (level===3 ? impersonal.length : cp===22 ? voice.length : grammar[topic]!.length);
-    const rows = custom?.rows ?? Array.from({length},(_,i)=>level===3 ? contrast(i) : cp===22 ? voiceItem(i,level) : lexical(topic,i,level));
+    const length = custom?.rows.length ?? grammar[topic]!.length;
+    const rows = custom?.rows ?? Array.from({length},(_,i)=>lexical(topic,i,level));
     capacities.set(cpId+"-"+familyId,length);
     const positions = Array.from({length:length/4},(_,block)=>createRng(cpId+familyId+block).shuffle([0,1,2,3])).flat();
     return {familyId, subtype, name:titles[cp-1]!+" · "+(custom?.name ?? ["ਪਛਾਣ","ਵਰਤੋਂ","ਦੋਹਰਾ ਅਭਿਆਸ","ਪ੍ਰਸੰਗ ਵਿੱਚ ਅੰਤਰ"][level]),
@@ -128,7 +90,7 @@ export const supplements = topics.map(([topic,cp,first])=>{
         return {id:cpId+"-"+familyId+"-"+fingerprint,stem,options,correctIndex,explanation,difficulty,
           metadata:{engine:"punjabi-v1",packageId:"PUN-001",cpId,familyId,subtype,difficulty,language:"pa-Guru",
             seed,authorityIds:sources.map(n=>cpId+"-"+topic+"-A"+String(n+1).padStart(3,"0")),
-            generatorRevision:custom ? "2.0.0-sandhi" : "1.1.0-grammar",fingerprint,lifecycle:"REVIEW_ONLY"}};
+            generatorRevision:cp===22 ? "2.1.0-voice" : custom ? "2.0.0-sandhi" : "1.1.0-grammar",fingerprint,lifecycle:"REVIEW_ONLY"}};
       }};
   });
   return {cpId,topic,families};
@@ -136,4 +98,4 @@ export const supplements = topics.map(([topic,cp,first])=>{
 
 export const addedCapacity = [...capacities.values()].reduce((a,b)=>a+b,0);
 export const addedSources = Object.values(grammar).reduce((sum,entries)=>sum+entries.length,0)
-  + data.length + extraForms.length + voice.length + impersonal.length;
+  + data.length + extraForms.length + events.length + ability.length + motion.length + 432;
