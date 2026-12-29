@@ -1,0 +1,2898 @@
+[
+  {
+    "id": 101,
+    "ql": 28,
+    "difficulty": "Easy",
+    "sources": [
+      "kang"
+    ],
+    "aliases": [
+      "002",
+      "005"
+    ],
+    "en": {
+      "stem": "Which river is impounded by Pong Dam?",
+      "options": [
+        "Ravi",
+        "Ghaggar",
+        "Sutlej",
+        "Beas"
+      ],
+      "explanation": "Pong Dam stores water from the Beas. The reservoir behind it is Maharana Pratap Sagar."
+    },
+    "hi": {
+      "stem": "पौंग बाँध किस नदी का पानी रोकता है?",
+      "options": [
+        "रावी",
+        "घग्गर",
+        "सतलुज",
+        "ब्यास"
+      ],
+      "explanation": "पौंग बाँध ब्यास का पानी रोकता है। इसके पीछे बना जलाशय महाराणा प्रताप सागर है।"
+    },
+    "pa": {
+      "stem": "ਪੌਂਗ ਡੈਮ ਕਿਹੜੇ ਦਰਿਆ ਦਾ ਪਾਣੀ ਰੋਕਦਾ ਹੈ?",
+      "options": [
+        "ਰਾਵੀ",
+        "ਘੱਗਰ",
+        "ਸਤਲੁਜ",
+        "ਬਿਆਸ"
+      ],
+      "explanation": "ਪੌਂਗ ਡੈਮ ਬਿਆਸ ਦਾ ਪਾਣੀ ਰੋਕਦਾ ਹੈ। ਇਸ ਦੇ ਪਿੱਛੇ ਬਣੀ ਝੀਲ ਮਹਾਰਾਣਾ ਪ੍ਰਤਾਪ ਸਾਗਰ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 102,
+    "ql": 28,
+    "difficulty": "Easy",
+    "sources": [
+      "rs",
+      "ps"
+    ],
+    "aliases": [
+      "003"
+    ],
+    "en": {
+      "stem": "Ranjit Sagar Dam controls the flow of which river?",
+      "options": [
+        "Ravi",
+        "Ghaggar",
+        "Sutlej",
+        "Beas"
+      ],
+      "explanation": "Ranjit Sagar is a storage dam on the Ravi. Water released here flows towards Shahpurkandi."
+    },
+    "hi": {
+      "stem": "रणजीत सागर बाँध किस नदी के बहाव को नियंत्रित करता है?",
+      "options": [
+        "रावी",
+        "घग्गर",
+        "सतलुज",
+        "ब्यास"
+      ],
+      "explanation": "रणजीत सागर रावी पर बना भंडारण बाँध है। यहाँ से छोड़ा गया पानी शाहपुरकंडी की ओर बहता है।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਾਗਰ ਡੈਮ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਵਹਾਅ ਨੂੰ ਕਾਬੂ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "ਰਾਵੀ",
+        "ਘੱਗਰ",
+        "ਸਤਲੁਜ",
+        "ਬਿਆਸ"
+      ],
+      "explanation": "ਰਣਜੀਤ ਸਾਗਰ ਰਾਵੀ ਉੱਤੇ ਪਾਣੀ ਸੰਭਾਲਣ ਲਈ ਬਣਿਆ ਡੈਮ ਹੈ। ਇੱਥੋਂ ਛੱਡਿਆ ਪਾਣੀ ਸ਼ਾਹਪੁਰਕੰਡੀ ਵੱਲ ਵਗਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 103,
+    "ql": 28,
+    "difficulty": "Medium",
+    "sources": [
+      "ps"
+    ],
+    "aliases": [
+      "004",
+      "034"
+    ],
+    "en": {
+      "stem": "Which dam on the Ravi provides balancing storage below Ranjit Sagar?",
+      "options": [
+        "Pandoh",
+        "Shahpurkandi",
+        "Pong",
+        "Bhakra"
+      ],
+      "explanation": "Shahpurkandi holds back part of the water released during peak power generation. This helps maintain a steadier supply to canals downstream."
+    },
+    "hi": {
+      "stem": "रणजीत सागर के नीचे रावी पर कौन-सा बाँध छोड़े गए पानी को अस्थायी रूप से सँभालता है?",
+      "options": [
+        "पंडोह",
+        "शाहपुरकंडी",
+        "पौंग",
+        "भाखड़ा"
+      ],
+      "explanation": "शाहपुरकंडी अधिक बिजली उत्पादन के समय छोड़े पानी का कुछ हिस्सा रोकता है। इससे आगे नहरों को नियमित पानी मिल सकता है।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਾਗਰ ਤੋਂ ਅੱਗੇ ਰਾਵੀ ਉੱਤੇ ਕਿਹੜਾ ਡੈਮ ਛੱਡੇ ਪਾਣੀ ਨੂੰ ਕੁਝ ਸਮੇਂ ਲਈ ਸੰਭਾਲਦਾ ਹੈ?",
+      "options": [
+        "ਪੰਡੋਹ",
+        "ਸ਼ਾਹਪੁਰਕੰਡੀ",
+        "ਪੌਂਗ",
+        "ਭਾਖੜਾ"
+      ],
+      "explanation": "ਸ਼ਾਹਪੁਰਕੰਡੀ ਵੱਧ ਬਿਜਲੀ ਬਣਾਉਣ ਵੇਲੇ ਛੱਡੇ ਪਾਣੀ ਦਾ ਕੁਝ ਹਿੱਸਾ ਰੋਕਦਾ ਹੈ। ਇਸ ਨਾਲ ਅੱਗੇ ਨਹਿਰਾਂ ਨੂੰ ਲਗਾਤਾਰ ਪਾਣੀ ਮਿਲ ਸਕਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 104,
+    "ql": 28,
+    "difficulty": "Easy",
+    "sources": [
+      "gb",
+      "bh"
+    ],
+    "aliases": [
+      "006"
+    ],
+    "en": {
+      "stem": "In which state is the main dam of the Bhakra–Nangal project located?",
+      "options": [
+        "Jammu and Kashmir",
+        "Uttarakhand",
+        "Himachal Pradesh",
+        "Punjab"
+      ],
+      "explanation": "Bhakra Dam stands in Bilaspur district of Himachal Pradesh. Nangal, downstream on the Sutlej, is in Punjab."
+    },
+    "hi": {
+      "stem": "भाखड़ा–नंगल परियोजना का मुख्य बाँध किस राज्य में है?",
+      "options": [
+        "जम्मू और कश्मीर",
+        "उत्तराखंड",
+        "हिमाचल प्रदेश",
+        "पंजाब"
+      ],
+      "explanation": "भाखड़ा बाँध हिमाचल प्रदेश के बिलासपुर ज़िले में है। सतलुज पर आगे नंगल पंजाब में है।"
+    },
+    "pa": {
+      "stem": "ਭਾਖੜਾ–ਨੰਗਲ ਪ੍ਰਾਜੈਕਟ ਦਾ ਮੁੱਖ ਡੈਮ ਕਿਹੜੇ ਰਾਜ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਜੰਮੂ ਤੇ ਕਸ਼ਮੀਰ",
+        "ਉੱਤਰਾਖੰਡ",
+        "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+        "ਪੰਜਾਬ"
+      ],
+      "explanation": "ਭਾਖੜਾ ਡੈਮ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਦੇ ਬਿਲਾਸਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਸਤਲੁਜ ਦੇ ਵਹਾਅ ਵੱਲ ਅੱਗੇ ਨੰਗਲ ਪੰਜਾਬ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 105,
+    "ql": 28,
+    "difficulty": "Medium",
+    "sources": [
+      "kang"
+    ],
+    "aliases": [
+      "039"
+    ],
+    "en": {
+      "stem": "Which district of Himachal Pradesh contains the Pong Dam reservoir?",
+      "options": [
+        "Una",
+        "Mandi",
+        "Bilaspur",
+        "Kangra"
+      ],
+      "explanation": "Maharana Pratap Sagar lies in Kangra district on the Beas. Bilaspur is associated with Gobind Sagar on the Sutlej."
+    },
+    "hi": {
+      "stem": "पौंग बाँध का जलाशय हिमाचल प्रदेश के किस ज़िले में है?",
+      "options": [
+        "ऊना",
+        "मंडी",
+        "बिलासपुर",
+        "कांगड़ा"
+      ],
+      "explanation": "ब्यास पर महाराणा प्रताप सागर कांगड़ा में है। बिलासपुर में सतलुज पर गोबिंद सागर है।"
+    },
+    "pa": {
+      "stem": "ਪੌਂਗ ਡੈਮ ਦੀ ਝੀਲ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਊਨਾ",
+        "ਮੰਡੀ",
+        "ਬਿਲਾਸਪੁਰ",
+        "ਕਾਂਗੜਾ"
+      ],
+      "explanation": "ਬਿਆਸ ਉੱਤੇ ਮਹਾਰਾਣਾ ਪ੍ਰਤਾਪ ਸਾਗਰ ਕਾਂਗੜੇ ਵਿੱਚ ਹੈ। ਬਿਲਾਸਪੁਰ ਵਿੱਚ ਸਤਲੁਜ ਉੱਤੇ ਗੋਬਿੰਦ ਸਾਗਰ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 106,
+    "ql": 28,
+    "difficulty": "Medium",
+    "sources": [
+      "de",
+      "kang"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which pair of dams is on the Beas?",
+      "options": [
+        "Bhakra and Nangal",
+        "Pandoh and Pong",
+        "Pandoh and Bhakra",
+        "Ranjit Sagar and Shahpurkandi"
+      ],
+      "explanation": "Pandoh diverts Beas water towards the Sutlej. The water continuing down the Beas reaches Pong reservoir."
+    },
+    "hi": {
+      "stem": "कौन-से दोनों बाँध ब्यास नदी पर हैं?",
+      "options": [
+        "भाखड़ा और नंगल",
+        "पंडोह और पौंग",
+        "पंडोह और भाखड़ा",
+        "रणजीत सागर और शाहपुरकंडी"
+      ],
+      "explanation": "पंडोह में ब्यास का कुछ पानी सतलुज की ओर मोड़ा जाता है। ब्यास में आगे बहता पानी पौंग जलाशय तक पहुँचता है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਦੋਵੇਂ ਡੈਮ ਬਿਆਸ ਦਰਿਆ ਉੱਤੇ ਹਨ?",
+      "options": [
+        "ਭਾਖੜਾ ਤੇ ਨੰਗਲ",
+        "ਪੰਡੋਹ ਤੇ ਪੌਂਗ",
+        "ਪੰਡੋਹ ਤੇ ਭਾਖੜਾ",
+        "ਰਣਜੀਤ ਸਾਗਰ ਤੇ ਸ਼ਾਹਪੁਰਕੰਡੀ"
+      ],
+      "explanation": "ਪੰਡੋਹ ਵਿਖੇ ਬਿਆਸ ਦਾ ਕੁਝ ਪਾਣੀ ਸਤਲੁਜ ਵੱਲ ਮੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਬਿਆਸ ਵਿੱਚ ਅੱਗੇ ਵਗਦਾ ਪਾਣੀ ਪੌਂਗ ਝੀਲ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 107,
+    "ql": 28,
+    "difficulty": "Medium",
+    "sources": [
+      "na"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Approximately how far downstream of Bhakra Dam is Nangal barrage?",
+      "options": [
+        "12.88 km",
+        "22.55 km",
+        "7.70 km",
+        "16.76 km"
+      ],
+      "explanation": "BBMB places Nangal about eight miles downstream on the Sutlej. Eight miles is about 12.88 km."
+    },
+    "hi": {
+      "stem": "भाखड़ा बाँध से बहाव की दिशा में नंगल बैराज लगभग कितनी दूर है?",
+      "options": [
+        "12.88 किमी",
+        "22.55 किमी",
+        "7.70 किमी",
+        "16.76 किमी"
+      ],
+      "explanation": "बोर्ड के अनुसार नंगल सतलुज पर भाखड़ा से लगभग आठ मील आगे है। आठ मील लगभग 12.88 किमी होते हैं।"
+    },
+    "pa": {
+      "stem": "ਭਾਖੜਾ ਡੈਮ ਤੋਂ ਵਹਾਅ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ ਨੰਗਲ ਬੈਰਾਜ ਲਗਭਗ ਕਿੰਨੀ ਦੂਰ ਹੈ?",
+      "options": [
+        "12.88 ਕਿਲੋਮੀਟਰ",
+        "22.55 ਕਿਲੋਮੀਟਰ",
+        "7.70 ਕਿਲੋਮੀਟਰ",
+        "16.76 ਕਿਲੋਮੀਟਰ"
+      ],
+      "explanation": "ਬੋਰਡ ਅਨੁਸਾਰ ਨੰਗਲ ਸਤਲੁਜ ਉੱਤੇ ਭਾਖੜਾ ਤੋਂ ਲਗਭਗ ਅੱਠ ਮੀਲ ਅੱਗੇ ਹੈ। ਅੱਠ ਮੀਲ ਲਗਭਗ 12.88 ਕਿਲੋਮੀਟਰ ਹੁੰਦੇ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 108,
+    "ql": 28,
+    "difficulty": "Hard",
+    "sources": [
+      "bh",
+      "ps",
+      "po"
+    ],
+    "aliases": [
+      "001"
+    ],
+    "en": {
+      "stem": "Which dam is correctly paired with its river?",
+      "options": [
+        "Ranjit Sagar — Sutlej",
+        "Pong — Ravi",
+        "Bhakra — Sutlej",
+        "Shahpurkandi — Beas"
+      ],
+      "explanation": "Bhakra is on the Sutlej and Pong on the Beas. Both Ranjit Sagar and Shahpurkandi are on the Ravi."
+    },
+    "hi": {
+      "stem": "किस बाँध के साथ उसकी नदी सही दी गई है?",
+      "options": [
+        "रणजीत सागर — सतलुज",
+        "पौंग — रावी",
+        "भाखड़ा — सतलुज",
+        "शाहपुरकंडी — ब्यास"
+      ],
+      "explanation": "भाखड़ा सतलुज पर और पौंग ब्यास पर है। रणजीत सागर और शाहपुरकंडी दोनों रावी पर हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਡੈਮ ਨਾਲ ਉਸ ਦਾ ਸਹੀ ਦਰਿਆ ਦਿੱਤਾ ਹੈ?",
+      "options": [
+        "ਰਣਜੀਤ ਸਾਗਰ — ਸਤਲੁਜ",
+        "ਪੌਂਗ — ਰਾਵੀ",
+        "ਭਾਖੜਾ — ਸਤਲੁਜ",
+        "ਸ਼ਾਹਪੁਰਕੰਡੀ — ਬਿਆਸ"
+      ],
+      "explanation": "ਭਾਖੜਾ ਸਤਲੁਜ ਉੱਤੇ ਤੇ ਪੌਂਗ ਬਿਆਸ ਉੱਤੇ ਹੈ। ਰਣਜੀਤ ਸਾਗਰ ਤੇ ਸ਼ਾਹਪੁਰਕੰਡੀ ਦੋਵੇਂ ਰਾਵੀ ਉੱਤੇ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 109,
+    "ql": 28,
+    "difficulty": "Medium",
+    "sources": [
+      "sh",
+      "rs"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "What is the design height of the concrete dam at Shahpurkandi?",
+      "options": [
+        "167.64 m",
+        "225.55 m",
+        "135 m",
+        "55.5 m"
+      ],
+      "explanation": "The balancing dam is 55.5 m high. The 135 m figure applies to the upstream Ranjit Sagar Dam above the riverbed."
+    },
+    "hi": {
+      "stem": "शाहपुरकंडी में कंक्रीट के बाँध की निर्धारित ऊँचाई कितनी है?",
+      "options": [
+        "167.64 मीटर",
+        "225.55 मीटर",
+        "135 मीटर",
+        "55.5 मीटर"
+      ],
+      "explanation": "संतुलन बाँध की ऊँचाई 55.5 मीटर है। नदी तल से 135 मीटर की ऊँचाई ऊपर बने रणजीत सागर बाँध की है।"
+    },
+    "pa": {
+      "stem": "ਸ਼ਾਹਪੁਰਕੰਡੀ ਵਿਖੇ ਕੰਕਰੀਟ ਦੇ ਡੈਮ ਦੀ ਯੋਜਨਾ ਅਨੁਸਾਰ ਉਚਾਈ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "167.64 ਮੀਟਰ",
+        "225.55 ਮੀਟਰ",
+        "135 ਮੀਟਰ",
+        "55.5 ਮੀਟਰ"
+      ],
+      "explanation": "ਪਾਣੀ ਦਾ ਵਹਾਅ ਸੰਭਾਲਣ ਵਾਲੇ ਡੈਮ ਦੀ ਉਚਾਈ 55.5 ਮੀਟਰ ਹੈ। ਦਰਿਆ ਦੇ ਤਲ ਤੋਂ 135 ਮੀਟਰ ਉਚਾਈ ਉੱਪਰ ਬਣੇ ਰਣਜੀਤ ਸਾਗਰ ਡੈਮ ਦੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 110,
+    "ql": 28,
+    "difficulty": "Hard",
+    "sources": [
+      "gb",
+      "kang",
+      "mn",
+      "r2"
+    ],
+    "aliases": [
+      "MTF-003"
+    ],
+    "en": {
+      "stem": "Match each dam with its district.\nA. Bhakra\nB. Pong\nC. Pandoh\nD. Ranjit Sagar\n\n1. Kangra\n2. Pathankot\n3. Bilaspur\n4. Mandi",
+      "options": [
+        "A–3  B–1  C–4  D–2",
+        "A–2  B–4  C–1  D–3",
+        "A–4  B–2  C–3  D–1",
+        "A–1  B–4  C–2  D–3"
+      ],
+      "explanation": "The correct matches are Bhakra — Bilaspur, Pong — Kangra, Pandoh — Mandi, Ranjit Sagar — Pathankot."
+    },
+    "hi": {
+      "stem": "हर बाँध का उसके ज़िले से मिलान कीजिए।\nA. भाखड़ा\nB. पौंग\nC. पंडोह\nD. रणजीत सागर\n\n1. कांगड़ा\n2. पठानकोट\n3. बिलासपुर\n4. मंडी",
+      "options": [
+        "A–3  B–1  C–4  D–2",
+        "A–2  B–4  C–1  D–3",
+        "A–4  B–2  C–3  D–1",
+        "A–1  B–4  C–2  D–3"
+      ],
+      "explanation": "सही जोड़ियाँ हैं भाखड़ा — बिलासपुर, पौंग — कांगड़ा, पंडोह — मंडी, रणजीत सागर — पठानकोट।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਡੈਮ ਨੂੰ ਉਸ ਦੇ ਜ਼ਿਲ੍ਹੇ ਨਾਲ ਮਿਲਾਓ।\nA. ਭਾਖੜਾ\nB. ਪੌਂਗ\nC. ਪੰਡੋਹ\nD. ਰਣਜੀਤ ਸਾਗਰ\n\n1. ਕਾਂਗੜਾ\n2. ਪਠਾਨਕੋਟ\n3. ਬਿਲਾਸਪੁਰ\n4. ਮੰਡੀ",
+      "options": [
+        "A–3  B–1  C–4  D–2",
+        "A–2  B–4  C–1  D–3",
+        "A–4  B–2  C–3  D–1",
+        "A–1  B–4  C–2  D–3"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਭਾਖੜਾ — ਬਿਲਾਸਪੁਰ, ਪੌਂਗ — ਕਾਂਗੜਾ, ਪੰਡੋਹ — ਮੰਡੀ, ਰਣਜੀਤ ਸਾਗਰ — ਪਠਾਨਕੋਟ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 201,
+    "ql": 29,
+    "difficulty": "Easy",
+    "sources": [
+      "pspclRanjitSagar"
+    ],
+    "aliases": [
+      "007"
+    ],
+    "en": {
+      "stem": "Which project was formerly known as Thein Dam?",
+      "options": [
+        "Shahpurkandi",
+        "Pong",
+        "Pandoh",
+        "Ranjit Sagar"
+      ],
+      "explanation": "Thein and Ranjit Sagar refer to the same dam on the Ravi. Shahpurkandi is a separate project downstream."
+    },
+    "hi": {
+      "stem": "किस परियोजना का पुराना नाम थीन बाँध था?",
+      "options": [
+        "शाहपुरकंडी",
+        "पौंग",
+        "पंडोह",
+        "रणजीत सागर"
+      ],
+      "explanation": "थीन और रणजीत सागर रावी पर एक ही बाँध के नाम हैं। शाहपुरकंडी इसके नीचे अलग परियोजना है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਪ੍ਰਾਜੈਕਟ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਥੀਨ ਡੈਮ ਸੀ?",
+      "options": [
+        "ਸ਼ਾਹਪੁਰਕੰਡੀ",
+        "ਪੌਂਗ",
+        "ਪੰਡੋਹ",
+        "ਰਣਜੀਤ ਸਾਗਰ"
+      ],
+      "explanation": "ਥੀਨ ਤੇ ਰਣਜੀਤ ਸਾਗਰ ਰਾਵੀ ਉੱਤੇ ਇੱਕੋ ਡੈਮ ਦੇ ਨਾਂ ਹਨ। ਸ਼ਾਹਪੁਰਕੰਡੀ ਵਹਾਅ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ ਅੱਗੇ ਵੱਖਰਾ ਪ੍ਰਾਜੈਕਟ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 202,
+    "ql": 29,
+    "difficulty": "Medium",
+    "sources": [
+      "bh"
+    ],
+    "aliases": [
+      "008"
+    ],
+    "en": {
+      "stem": "What is the height of Bhakra Dam above its deepest foundation?",
+      "options": [
+        "135 m",
+        "55.5 m",
+        "225.55 m",
+        "167.64 m"
+      ],
+      "explanation": "The full structural height is 225.55 m. The smaller figure of 167.64 m is measured from the riverbed."
+    },
+    "hi": {
+      "stem": "भाखड़ा बाँध की सबसे गहरी नींव से उसकी ऊँचाई कितनी है?",
+      "options": [
+        "135 मीटर",
+        "55.5 मीटर",
+        "225.55 मीटर",
+        "167.64 मीटर"
+      ],
+      "explanation": "नींव से ऊँचाई 225.55 मीटर है। 167.64 मीटर की ऊँचाई नदी के तल से मापी जाती है।"
+    },
+    "pa": {
+      "stem": "ਭਾਖੜਾ ਡੈਮ ਦੀ ਸਭ ਤੋਂ ਡੂੰਘੀ ਨੀਂਹ ਤੋਂ ਇਸ ਦੀ ਉਚਾਈ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "135 ਮੀਟਰ",
+        "55.5 ਮੀਟਰ",
+        "225.55 ਮੀਟਰ",
+        "167.64 ਮੀਟਰ"
+      ],
+      "explanation": "ਨੀਂਹ ਤੋਂ ਉਚਾਈ 225.55 ਮੀਟਰ ਹੈ। 167.64 ਮੀਟਰ ਦੀ ਉਚਾਈ ਦਰਿਆ ਦੇ ਤਲ ਤੋਂ ਮਾਪੀ ਜਾਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 203,
+    "ql": 29,
+    "difficulty": "Medium",
+    "sources": [
+      "bh"
+    ],
+    "aliases": [
+      "008"
+    ],
+    "en": {
+      "stem": "How high is Bhakra Dam above the riverbed?",
+      "options": [
+        "225.55 m",
+        "167.64 m",
+        "55.5 m",
+        "135 m"
+      ],
+      "explanation": "The riverbed stands above the deepest foundation. The height measured from the bed is 167.64 m, compared with 225.55 m from the foundation."
+    },
+    "hi": {
+      "stem": "नदी के तल से भाखड़ा बाँध की ऊँचाई कितनी है?",
+      "options": [
+        "225.55 मीटर",
+        "167.64 मीटर",
+        "55.5 मीटर",
+        "135 मीटर"
+      ],
+      "explanation": "नदी का तल सबसे गहरी नींव से ऊपर है। इसलिए तल से ऊँचाई 167.64 मीटर और नींव से 225.55 मीटर है।"
+    },
+    "pa": {
+      "stem": "ਦਰਿਆ ਦੇ ਤਲ ਤੋਂ ਭਾਖੜਾ ਡੈਮ ਦੀ ਉਚਾਈ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "225.55 ਮੀਟਰ",
+        "167.64 ਮੀਟਰ",
+        "55.5 ਮੀਟਰ",
+        "135 ਮੀਟਰ"
+      ],
+      "explanation": "ਦਰਿਆ ਦਾ ਤਲ ਸਭ ਤੋਂ ਡੂੰਘੀ ਨੀਂਹ ਤੋਂ ਉੱਪਰ ਹੈ। ਇਸੇ ਲਈ ਤਲ ਤੋਂ ਉਚਾਈ 167.64 ਮੀਟਰ ਤੇ ਨੀਂਹ ਤੋਂ 225.55 ਮੀਟਰ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 204,
+    "ql": 29,
+    "difficulty": "Easy",
+    "sources": [
+      "gb"
+    ],
+    "aliases": [
+      "009"
+    ],
+    "en": {
+      "stem": "Which dam created Gobind Sagar reservoir?",
+      "options": [
+        "Bhakra",
+        "Pong",
+        "Ranjit Sagar",
+        "Pandoh"
+      ],
+      "explanation": "Bhakra Dam impounds the Sutlej to form Gobind Sagar. Pong Dam forms Maharana Pratap Sagar on the Beas."
+    },
+    "hi": {
+      "stem": "गोबिंद सागर जलाशय किस बाँध से बना?",
+      "options": [
+        "भाखड़ा",
+        "पौंग",
+        "रणजीत सागर",
+        "पंडोह"
+      ],
+      "explanation": "सतलुज पर भाखड़ा बाँध से गोबिंद सागर बना। ब्यास पर पौंग बाँध से महाराणा प्रताप सागर बना।"
+    },
+    "pa": {
+      "stem": "ਗੋਬਿੰਦ ਸਾਗਰ ਝੀਲ ਕਿਹੜੇ ਡੈਮ ਨਾਲ ਬਣੀ?",
+      "options": [
+        "ਭਾਖੜਾ",
+        "ਪੌਂਗ",
+        "ਰਣਜੀਤ ਸਾਗਰ",
+        "ਪੰਡੋਹ"
+      ],
+      "explanation": "ਸਤਲੁਜ ਉੱਤੇ ਭਾਖੜਾ ਡੈਮ ਨਾਲ ਗੋਬਿੰਦ ਸਾਗਰ ਬਣਿਆ। ਬਿਆਸ ਉੱਤੇ ਪੌਂਗ ਡੈਮ ਨਾਲ ਮਹਾਰਾਣਾ ਪ੍ਰਤਾਪ ਸਾਗਰ ਬਣਿਆ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 205,
+    "ql": 29,
+    "difficulty": "Easy",
+    "sources": [
+      "kang"
+    ],
+    "aliases": [
+      "010"
+    ],
+    "en": {
+      "stem": "Maharana Pratap Sagar is the reservoir of which dam?",
+      "options": [
+        "Ranjit Sagar",
+        "Shahpurkandi",
+        "Bhakra",
+        "Pong"
+      ],
+      "explanation": "Pong Dam stores the waters of the Beas in Kangra. This reservoir is also called Pong Dam Lake."
+    },
+    "hi": {
+      "stem": "महाराणा प्रताप सागर किस बाँध का जलाशय है?",
+      "options": [
+        "रणजीत सागर",
+        "शाहपुरकंडी",
+        "भाखड़ा",
+        "पौंग"
+      ],
+      "explanation": "पौंग बाँध कांगड़ा में ब्यास का पानी रोकता है। इस जलाशय को पौंग झील भी कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਣਾ ਪ੍ਰਤਾਪ ਸਾਗਰ ਕਿਹੜੇ ਡੈਮ ਦੀ ਝੀਲ ਹੈ?",
+      "options": [
+        "ਰਣਜੀਤ ਸਾਗਰ",
+        "ਸ਼ਾਹਪੁਰਕੰਡੀ",
+        "ਭਾਖੜਾ",
+        "ਪੌਂਗ"
+      ],
+      "explanation": "ਪੌਂਗ ਡੈਮ ਕਾਂਗੜੇ ਵਿੱਚ ਬਿਆਸ ਦਾ ਪਾਣੀ ਰੋਕਦਾ ਹੈ। ਇਸ ਝੀਲ ਨੂੰ ਪੌਂਗ ਝੀਲ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 206,
+    "ql": 29,
+    "difficulty": "Medium",
+    "sources": [
+      "bh"
+    ],
+    "aliases": [
+      "011"
+    ],
+    "en": {
+      "stem": "What type of dam is Bhakra?",
+      "options": [
+        "Earth and rockfill dam",
+        "Mass-concrete barrage",
+        "Concrete gravity dam",
+        "Concrete arch dam"
+      ],
+      "explanation": "Bhakra is a straight concrete gravity dam. Its own weight resists the horizontal pressure of the stored water."
+    },
+    "hi": {
+      "stem": "भाखड़ा किस प्रकार का बाँध है?",
+      "options": [
+        "मिट्टी और पत्थर से बना बाँध",
+        "ठोस कंक्रीट का बैराज",
+        "कंक्रीट का गुरुत्व बाँध",
+        "कंक्रीट का मेहराबदार बाँध"
+      ],
+      "explanation": "भाखड़ा कंक्रीट का सीधा गुरुत्व बाँध है। इसका अपना भार पानी के क्षैतिज दबाव का प्रतिरोध करता है।"
+    },
+    "pa": {
+      "stem": "ਭਾਖੜਾ ਕਿਸ ਕਿਸਮ ਦਾ ਡੈਮ ਹੈ?",
+      "options": [
+        "ਮਿੱਟੀ ਤੇ ਪੱਥਰ ਦਾ ਬਣਿਆ ਡੈਮ",
+        "ਠੋਸ ਕੰਕਰੀਟ ਦਾ ਬੈਰਾਜ",
+        "ਕੰਕਰੀਟ ਦਾ ਗਰੈਵਿਟੀ ਡੈਮ",
+        "ਕੰਕਰੀਟ ਦਾ ਕਮਾਨਦਾਰ ਡੈਮ"
+      ],
+      "explanation": "ਭਾਖੜਾ ਕੰਕਰੀਟ ਦਾ ਸਿੱਧਾ ਗਰੈਵਿਟੀ ਡੈਮ ਹੈ। ਇਸ ਦਾ ਆਪਣਾ ਭਾਰ ਪਾਣੀ ਦੇ ਪਾਸੇ ਵੱਲ ਪੈਣ ਵਾਲੇ ਦਬਾਅ ਨੂੰ ਰੋਕਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 207,
+    "ql": 29,
+    "difficulty": "Hard",
+    "sources": [
+      "po"
+    ],
+    "aliases": [
+      "012"
+    ],
+    "en": {
+      "stem": "Which construction best describes Pong Dam?",
+      "options": [
+        "Mass-concrete barrage",
+        "Earth core with gravel shells",
+        "Concrete arch dam",
+        "Concrete gravity dam"
+      ],
+      "explanation": "Pong has an earth core that limits seepage. Gravel shells on either side provide support."
+    },
+    "hi": {
+      "stem": "पौंग बाँध की बनावट किस विकल्प में सही दी गई है?",
+      "options": [
+        "ठोस कंक्रीट का बैराज",
+        "मिट्टी का भीतरी भाग और बाहरी बजरी की परतें",
+        "कंक्रीट का मेहराबदार बाँध",
+        "कंक्रीट का गुरुत्व बाँध"
+      ],
+      "explanation": "पौंग बाँध के बीच की मिट्टी पानी का रिसाव कम करती है। दोनों ओर बजरी की परतें सहारा देती हैं।"
+    },
+    "pa": {
+      "stem": "ਪੌਂਗ ਡੈਮ ਦੀ ਬਣਤਰ ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਸਹੀ ਦਿੱਤੀ ਹੈ?",
+      "options": [
+        "ਠੋਸ ਕੰਕਰੀਟ ਦਾ ਬੈਰਾਜ",
+        "ਵਿਚਕਾਰ ਮਿੱਟੀ ਤੇ ਬਾਹਰ ਬਜਰੀ ਦੀਆਂ ਪਰਤਾਂ",
+        "ਕੰਕਰੀਟ ਦਾ ਕਮਾਨਦਾਰ ਡੈਮ",
+        "ਕੰਕਰੀਟ ਦਾ ਗਰੈਵਿਟੀ ਡੈਮ"
+      ],
+      "explanation": "ਪੌਂਗ ਡੈਮ ਵਿਚਕਾਰਲੀ ਮਿੱਟੀ ਪਾਣੀ ਦਾ ਰਿਸਾਅ ਘਟਾਉਂਦੀ ਹੈ। ਦੋਵੇਂ ਪਾਸੇ ਬਜਰੀ ਦੀਆਂ ਪਰਤਾਂ ਸਹਾਰਾ ਦਿੰਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 208,
+    "ql": 29,
+    "difficulty": "Easy",
+    "sources": [
+      "gb"
+    ],
+    "aliases": [
+      "024"
+    ],
+    "en": {
+      "stem": "After which Sikh Guru was Bhakra’s reservoir named?",
+      "options": [
+        "Guru Gobind Singh",
+        "Guru Har Rai",
+        "Guru Hargobind",
+        "Guru Tegh Bahadur"
+      ],
+      "explanation": "The reservoir is Gobind Sagar. It commemorates Guru Gobind Singh, the tenth Sikh Guru."
+    },
+    "hi": {
+      "stem": "भाखड़ा बाँध के जलाशय का नाम किस सिख गुरु के नाम पर रखा गया?",
+      "options": [
+        "गुरु गोबिंद सिंह",
+        "गुरु हर राय",
+        "गुरु हरगोबिंद",
+        "गुरु तेग बहादुर"
+      ],
+      "explanation": "जलाशय का नाम गोबिंद सागर है। यह नाम दसवें सिख गुरु, गुरु गोबिंद सिंह की स्मृति में रखा गया।"
+    },
+    "pa": {
+      "stem": "ਭਾਖੜਾ ਡੈਮ ਦੀ ਝੀਲ ਦਾ ਨਾਂ ਕਿਹੜੇ ਸਿੱਖ ਗੁਰੂ ਦੇ ਨਾਂ ਉੱਤੇ ਰੱਖਿਆ ਗਿਆ?",
+      "options": [
+        "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ",
+        "ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ",
+        "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਜੀ",
+        "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ"
+      ],
+      "explanation": "ਝੀਲ ਦਾ ਨਾਂ ਗੋਬਿੰਦ ਸਾਗਰ ਹੈ। ਇਹ ਨਾਂ ਦਸਵੇਂ ਗੁਰੂ ਸ੍ਰੀ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੀ ਯਾਦ ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 209,
+    "ql": 29,
+    "difficulty": "Medium",
+    "sources": [
+      "bh"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "What is the installed capacity of Bhakra’s right-bank power house alone?",
+      "options": [
+        "600 MW",
+        "785 MW",
+        "630 MW",
+        "990 MW"
+      ],
+      "explanation": "The right bank has five 157 MW units, giving 785 MW. The five 126 MW units are on the left bank."
+    },
+    "hi": {
+      "stem": "भाखड़ा के केवल दाएँ किनारे के बिजलीघर की स्थापित क्षमता कितनी है?",
+      "options": [
+        "600 मेगावाट",
+        "785 मेगावाट",
+        "630 मेगावाट",
+        "990 मेगावाट"
+      ],
+      "explanation": "दाएँ किनारे की पाँच इकाइयों की क्षमता 5 × 157 = 785 मेगावाट है। 126 मेगावाट की पाँच इकाइयाँ बाएँ किनारे पर हैं।"
+    },
+    "pa": {
+      "stem": "ਭਾਖੜਾ ਦੇ ਸਿਰਫ਼ ਸੱਜੇ ਕੰਢੇ ਵਾਲੇ ਬਿਜਲੀ ਘਰ ਦੀ ਸਥਾਪਿਤ ਸਮਰੱਥਾ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "600 ਮੈਗਾਵਾਟ",
+        "785 ਮੈਗਾਵਾਟ",
+        "630 ਮੈਗਾਵਾਟ",
+        "990 ਮੈਗਾਵਾਟ"
+      ],
+      "explanation": "ਸੱਜੇ ਕੰਢੇ ਦੀਆਂ ਪੰਜ ਇਕਾਈਆਂ ਦੀ ਸਮਰੱਥਾ 5 × 157 = 785 ਮੈਗਾਵਾਟ ਹੈ। 126 ਮੈਗਾਵਾਟ ਵਾਲੀਆਂ ਪੰਜ ਇਕਾਈਆਂ ਖੱਬੇ ਕੰਢੇ ’ਤੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 210,
+    "ql": 29,
+    "difficulty": "Medium",
+    "sources": [
+      "po"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "What is the total installed generating capacity at Pong Dam?",
+      "options": [
+        "600 MW",
+        "330 MW",
+        "594 MW",
+        "396 MW"
+      ],
+      "explanation": "Pong has six units rated at 66 MW each. Together they provide 6 × 66 = 396 MW."
+    },
+    "hi": {
+      "stem": "पौंग बाँध की कुल स्थापित उत्पादन क्षमता कितनी है?",
+      "options": [
+        "600 मेगावाट",
+        "330 मेगावाट",
+        "594 मेगावाट",
+        "396 मेगावाट"
+      ],
+      "explanation": "पौंग की छह इकाइयों में हर एक की क्षमता 66 मेगावाट है। कुल क्षमता 6 × 66 = 396 मेगावाट है।"
+    },
+    "pa": {
+      "stem": "ਪੌਂਗ ਡੈਮ ਦੀ ਬਿਜਲੀ ਪੈਦਾ ਕਰਨ ਦੀ ਕੁੱਲ ਸਥਾਪਿਤ ਸਮਰੱਥਾ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "600 ਮੈਗਾਵਾਟ",
+        "330 ਮੈਗਾਵਾਟ",
+        "594 ਮੈਗਾਵਾਟ",
+        "396 ਮੈਗਾਵਾਟ"
+      ],
+      "explanation": "ਪੌਂਗ ਦੀਆਂ ਛੇ ਇਕਾਈਆਂ ਵਿੱਚੋਂ ਹਰੇਕ ਦੀ ਸਮਰੱਥਾ 66 ਮੈਗਾਵਾਟ ਹੈ। ਕੁੱਲ ਸਮਰੱਥਾ 6 × 66 = 396 ਮੈਗਾਵਾਟ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 211,
+    "ql": 29,
+    "difficulty": "Hard",
+    "sources": [
+      "bh",
+      "po",
+      "rs",
+      "pnd"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each station with its total installed capacity, counting both banks at Bhakra.\nA. Bhakra\nB. Pong\nC. Ranjit Sagar\nD. Dehar\n\n1. 600 MW\n2. 1415 MW\n3. 990 MW\n4. 396 MW",
+      "options": [
+        "A–1  B–3  C–2  D–4",
+        "A–4  B–1  C–3  D–2",
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–1  C–4  D–2"
+      ],
+      "explanation": "The correct matches are Bhakra — 1415 MW, Pong — 396 MW, Ranjit Sagar — 600 MW, Dehar — 990 MW."
+    },
+    "hi": {
+      "stem": "भाखड़ा के दोनों किनारे मिलाकर हर केंद्र का उसकी कुल स्थापित क्षमता से मिलान कीजिए।\nA. भाखड़ा\nB. पौंग\nC. रणजीत सागर\nD. डेहर\n\n1. 600 मेगावाट\n2. 1415 मेगावाट\n3. 990 मेगावाट\n4. 396 मेगावाट",
+      "options": [
+        "A–1  B–3  C–2  D–4",
+        "A–4  B–1  C–3  D–2",
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–1  C–4  D–2"
+      ],
+      "explanation": "सही जोड़ियाँ हैं भाखड़ा — 1415 मेगावाट, पौंग — 396 मेगावाट, रणजीत सागर — 600 मेगावाट, डेहर — 990 मेगावाट।"
+    },
+    "pa": {
+      "stem": "ਭਾਖੜਾ ਦੇ ਦੋਵੇਂ ਕੰਢੇ ਗਿਣ ਕੇ ਹਰ ਕੇਂਦਰ ਨੂੰ ਉਸ ਦੀ ਕੁੱਲ ਸਥਾਪਿਤ ਸਮਰੱਥਾ ਨਾਲ ਮਿਲਾਓ।\nA. ਭਾਖੜਾ\nB. ਪੌਂਗ\nC. ਰਣਜੀਤ ਸਾਗਰ\nD. ਡੈਹਰ\n\n1. 600 ਮੈਗਾਵਾਟ\n2. 1415 ਮੈਗਾਵਾਟ\n3. 990 ਮੈਗਾਵਾਟ\n4. 396 ਮੈਗਾਵਾਟ",
+      "options": [
+        "A–1  B–3  C–2  D–4",
+        "A–4  B–1  C–3  D–2",
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–1  C–4  D–2"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਭਾਖੜਾ — 1415 ਮੈਗਾਵਾਟ, ਪੌਂਗ — 396 ਮੈਗਾਵਾਟ, ਰਣਜੀਤ ਸਾਗਰ — 600 ਮੈਗਾਵਾਟ, ਡੈਹਰ — 990 ਮੈਗਾਵਾਟ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 301,
+    "ql": 30,
+    "difficulty": "Easy",
+    "sources": [
+      "bbmbProjectsAtGlance"
+    ],
+    "aliases": [
+      "013"
+    ],
+    "en": {
+      "stem": "How does BBMB classify the Nangal structure on the Sutlej?",
+      "options": [
+        "Concrete gravity dam",
+        "Earth and rockfill dam",
+        "Concrete arch dam",
+        "Mass-concrete barrage"
+      ],
+      "explanation": "Nangal is a mass-concrete barrage. It raises the water level for diversion into channels below Bhakra."
+    },
+    "hi": {
+      "stem": "भाखड़ा ब्यास प्रबंध बोर्ड के अनुसार सतलुज पर नंगल की संरचना किस प्रकार की है?",
+      "options": [
+        "कंक्रीट का गुरुत्व बाँध",
+        "मिट्टी और पत्थर से बना बाँध",
+        "कंक्रीट का मेहराबदार बाँध",
+        "ठोस कंक्रीट का बैराज"
+      ],
+      "explanation": "नंगल ठोस कंक्रीट का बैराज है। यह भाखड़ा से नीचे पानी का स्तर बढ़ाता है ताकि पानी नहरों में मोड़ा जा सके।"
+    },
+    "pa": {
+      "stem": "ਭਾਖੜਾ ਬਿਆਸ ਪ੍ਰਬੰਧ ਬੋਰਡ ਮੁਤਾਬਕ ਸਤਲੁਜ ਉੱਤੇ ਨੰਗਲ ਦੀ ਬਣਤਰ ਕਿਸ ਕਿਸਮ ਦੀ ਹੈ?",
+      "options": [
+        "ਕੰਕਰੀਟ ਦਾ ਗਰੈਵਿਟੀ ਡੈਮ",
+        "ਮਿੱਟੀ ਤੇ ਪੱਥਰ ਦਾ ਬਣਿਆ ਡੈਮ",
+        "ਕੰਕਰੀਟ ਦਾ ਕਮਾਨਦਾਰ ਡੈਮ",
+        "ਠੋਸ ਕੰਕਰੀਟ ਦਾ ਬੈਰਾਜ"
+      ],
+      "explanation": "ਨੰਗਲ ਠੋਸ ਕੰਕਰੀਟ ਦਾ ਬੈਰਾਜ ਹੈ। ਇਹ ਭਾਖੜਾ ਤੋਂ ਅੱਗੇ ਪਾਣੀ ਦਾ ਪੱਧਰ ਉੱਚਾ ਕਰਦਾ ਹੈ ਤਾਂ ਜੋ ਪਾਣੀ ਨਹਿਰਾਂ ਵੱਲ ਮੋੜਿਆ ਜਾ ਸਕੇ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 302,
+    "ql": 30,
+    "difficulty": "Easy",
+    "sources": [
+      "pudaRopar"
+    ],
+    "aliases": [
+      "014"
+    ],
+    "en": {
+      "stem": "Across which river were Ropar Headworks built?",
+      "options": [
+        "Ravi",
+        "Sutlej",
+        "Beas",
+        "Ghaggar"
+      ],
+      "explanation": "Ropar Headworks divert Sutlej water into the Sirhind and Bist Doab canals."
+    },
+    "hi": {
+      "stem": "रोपड़ हेडवर्क्स किस नदी पर बनाए गए हैं?",
+      "options": [
+        "रावी",
+        "सतलुज",
+        "ब्यास",
+        "घग्गर"
+      ],
+      "explanation": "रोपड़ हेडवर्क्स से सतलुज का पानी सरहिंद और बिस्त दोआब नहरों में मोड़ा जाता है।"
+    },
+    "pa": {
+      "stem": "ਰੋਪੜ ਹੈੱਡਵਰਕਸ ਕਿਹੜੇ ਦਰਿਆ ਉੱਤੇ ਬਣੇ ਹਨ?",
+      "options": [
+        "ਰਾਵੀ",
+        "ਸਤਲੁਜ",
+        "ਬਿਆਸ",
+        "ਘੱਗਰ"
+      ],
+      "explanation": "ਰੋਪੜ ਹੈੱਡਵਰਕਸ ਤੋਂ ਸਤਲੁਜ ਦਾ ਪਾਣੀ ਸਰਹਿੰਦ ਤੇ ਬਿਸਤ ਦੁਆਬ ਨਹਿਰਾਂ ਵਿੱਚ ਮੋੜਿਆ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 303,
+    "ql": 30,
+    "difficulty": "Medium",
+    "sources": [
+      "can"
+    ],
+    "aliases": [
+      "016"
+    ],
+    "en": {
+      "stem": "Harike Headworks lie just downstream of the confluence of which rivers?",
+      "options": [
+        "Ravi and Chenab",
+        "Sutlej and Ghaggar",
+        "Beas and Sutlej",
+        "Ravi and Beas"
+      ],
+      "explanation": "The Beas meets the Sutlej at Harike. The headworks receive water from both rivers for supply to feeder canals."
+    },
+    "hi": {
+      "stem": "हरिके हेडवर्क्स किन नदियों के संगम से ठीक आगे हैं?",
+      "options": [
+        "रावी और चिनाब",
+        "सतलुज और घग्गर",
+        "ब्यास और सतलुज",
+        "रावी और ब्यास"
+      ],
+      "explanation": "हरिके में ब्यास सतलुज में मिलती है। हेडवर्क्स पर दोनों नदियों का पानी फीडर नहरों के लिए मिलता है।"
+    },
+    "pa": {
+      "stem": "ਹਰੀਕੇ ਹੈੱਡਵਰਕਸ ਕਿਹੜੇ ਦਰਿਆਵਾਂ ਦੇ ਸੰਗਮ ਤੋਂ ਥੋੜ੍ਹਾ ਅੱਗੇ ਹਨ?",
+      "options": [
+        "ਰਾਵੀ ਤੇ ਚਨਾਬ",
+        "ਸਤਲੁਜ ਤੇ ਘੱਗਰ",
+        "ਬਿਆਸ ਤੇ ਸਤਲੁਜ",
+        "ਰਾਵੀ ਤੇ ਬਿਆਸ"
+      ],
+      "explanation": "ਹਰੀਕੇ ਵਿਖੇ ਬਿਆਸ ਸਤਲੁਜ ਵਿੱਚ ਮਿਲਦਾ ਹੈ। ਹੈੱਡਵਰਕਸ ਉੱਤੇ ਦੋਵਾਂ ਦਰਿਆਵਾਂ ਦਾ ਪਾਣੀ ਫੀਡਰ ਨਹਿਰਾਂ ਲਈ ਮਿਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 304,
+    "ql": 30,
+    "difficulty": "Medium",
+    "sources": [
+      "ba",
+      "pudaRopar"
+    ],
+    "aliases": [
+      "017",
+      "023"
+    ],
+    "en": {
+      "stem": "From which headworks does the Sirhind Canal draw water?",
+      "options": [
+        "Ropar",
+        "Madhopur",
+        "Harike",
+        "Hussainiwala"
+      ],
+      "explanation": "The Sirhind Canal takes off at Ropar on the Sutlej. It is distinct from the Sirhind Feeder in the Harike system."
+    },
+    "hi": {
+      "stem": "सरहिंद नहर किस हेडवर्क्स से पानी लेती है?",
+      "options": [
+        "रोपड़",
+        "माधोपुर",
+        "हरिके",
+        "हुसैनीवाला"
+      ],
+      "explanation": "सरहिंद नहर सतलुज पर रोपड़ से निकलती है। हरिके प्रणाली का सरहिंद फीडर इससे अलग है।"
+    },
+    "pa": {
+      "stem": "ਸਰਹਿੰਦ ਨਹਿਰ ਕਿਹੜੇ ਹੈੱਡਵਰਕਸ ਤੋਂ ਨਿਕਲਦੀ ਹੈ?",
+      "options": [
+        "ਰੋਪੜ",
+        "ਮਾਧੋਪੁਰ",
+        "ਹਰੀਕੇ",
+        "ਹੁਸੈਨੀਵਾਲਾ"
+      ],
+      "explanation": "ਸਰਹਿੰਦ ਨਹਿਰ ਸਤਲੁਜ ਉੱਤੇ ਰੋਪੜ ਤੋਂ ਨਿਕਲਦੀ ਹੈ। ਹਰੀਕੇ ਪ੍ਰਬੰਧ ਦਾ ਸਰਹਿੰਦ ਫੀਡਰ ਇਸ ਤੋਂ ਵੱਖਰਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 305,
+    "ql": 30,
+    "difficulty": "Easy",
+    "sources": [
+      "ps"
+    ],
+    "aliases": [
+      "018",
+      "020",
+      "029"
+    ],
+    "en": {
+      "stem": "Where does the Upper Bari Doab Canal take off from the Ravi?",
+      "options": [
+        "Ropar",
+        "Hussainiwala",
+        "Harike",
+        "Madhopur"
+      ],
+      "explanation": "The canal begins at Madhopur Headworks on the Ravi. The Kashmir Canal also draws water there."
+    },
+    "hi": {
+      "stem": "अपर बारी दोआब नहर रावी से कहाँ निकलती है?",
+      "options": [
+        "रोपड़",
+        "हुसैनीवाला",
+        "हरिके",
+        "माधोपुर"
+      ],
+      "explanation": "यह नहर रावी पर माधोपुर हेडवर्क्स से निकलती है। कश्मीर नहर भी यहीं से पानी लेती है।"
+    },
+    "pa": {
+      "stem": "ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ ਰਾਵੀ ਤੋਂ ਕਿੱਥੋਂ ਨਿਕਲਦੀ ਹੈ?",
+      "options": [
+        "ਰੋਪੜ",
+        "ਹੁਸੈਨੀਵਾਲਾ",
+        "ਹਰੀਕੇ",
+        "ਮਾਧੋਪੁਰ"
+      ],
+      "explanation": "ਇਹ ਨਹਿਰ ਰਾਵੀ ਉੱਤੇ ਮਾਧੋਪੁਰ ਹੈੱਡਵਰਕਸ ਤੋਂ ਨਿਕਲਦੀ ਹੈ। ਕਸ਼ਮੀਰ ਨਹਿਰ ਵੀ ਇੱਥੋਂ ਹੀ ਪਾਣੀ ਲੈਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 306,
+    "ql": 30,
+    "difficulty": "Medium",
+    "sources": [
+      "ps"
+    ],
+    "aliases": [
+      "021"
+    ],
+    "en": {
+      "stem": "Apart from the Upper Bari Doab Canal, which canal draws water at Madhopur Headworks?",
+      "options": [
+        "Ferozepur Feeder",
+        "Bist Doab Canal",
+        "Kashmir Canal",
+        "Sirhind Canal"
+      ],
+      "explanation": "The Kashmir Canal also draws Ravi water at Madhopur. Shahpurkandi helps regulate releases to both canals."
+    },
+    "hi": {
+      "stem": "ऊपरी बारी दोआब नहर के अलावा कौन-सी नहर माधोपुर हेडवर्क्स से पानी लेती है?",
+      "options": [
+        "फ़िरोज़पुर फीडर",
+        "बिस्त दोआब नहर",
+        "कश्मीर नहर",
+        "सरहिंद नहर"
+      ],
+      "explanation": "कश्मीर नहर भी माधोपुर से रावी का पानी लेती है। शाहपुरकंडी से दोनों नहरों के लिए बहाव नियंत्रित होता है।"
+    },
+    "pa": {
+      "stem": "ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ ਤੋਂ ਇਲਾਵਾ ਹੋਰ ਕਿਹੜੀ ਨਹਿਰ ਮਾਧੋਪੁਰ ਹੈੱਡਵਰਕਸ ਤੋਂ ਪਾਣੀ ਲੈਂਦੀ ਹੈ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ ਫੀਡਰ",
+        "ਬਿਸਤ ਦੁਆਬ ਨਹਿਰ",
+        "ਕਸ਼ਮੀਰ ਨਹਿਰ",
+        "ਸਰਹਿੰਦ ਨਹਿਰ"
+      ],
+      "explanation": "ਕਸ਼ਮੀਰ ਨਹਿਰ ਵੀ ਮਾਧੋਪੁਰ ਤੋਂ ਰਾਵੀ ਦਾ ਪਾਣੀ ਲੈਂਦੀ ਹੈ। ਸ਼ਾਹਪੁਰਕੰਡੀ ਤੋਂ ਦੋਵਾਂ ਨਹਿਰਾਂ ਲਈ ਪਾਣੀ ਦਾ ਵਹਾਅ ਕਾਬੂ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 307,
+    "ql": 30,
+    "difficulty": "Hard",
+    "sources": [
+      "bs",
+      "pudaRopar"
+    ],
+    "aliases": [
+      "GAP-1259"
+    ],
+    "en": {
+      "stem": "At Ropar, which canal takes off from the right bank of the Sutlej?",
+      "options": [
+        "Sirhind Canal",
+        "Bist Doab Canal",
+        "Ferozepur Feeder",
+        "Upper Bari Doab Canal"
+      ],
+      "explanation": "Facing downstream at Ropar, the Bist Doab Canal is on the right and the Sirhind Canal on the left."
+    },
+    "hi": {
+      "stem": "रोपड़ में सतलुज के दाएँ किनारे से कौन-सी नहर निकलती है?",
+      "options": [
+        "सरहिंद नहर",
+        "बिस्त दोआब नहर",
+        "फ़िरोज़पुर फीडर",
+        "अपर बारी दोआब नहर"
+      ],
+      "explanation": "रोपड़ में बहाव की दिशा में मुँह करने पर दाईं ओर बिस्त दोआब नहर और बाईं ओर सरहिंद नहर है।"
+    },
+    "pa": {
+      "stem": "ਰੋਪੜ ਵਿਖੇ ਸਤਲੁਜ ਦੇ ਸੱਜੇ ਕੰਢੇ ਤੋਂ ਕਿਹੜੀ ਨਹਿਰ ਨਿਕਲਦੀ ਹੈ?",
+      "options": [
+        "ਸਰਹਿੰਦ ਨਹਿਰ",
+        "ਬਿਸਤ ਦੁਆਬ ਨਹਿਰ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ ਫੀਡਰ",
+        "ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ"
+      ],
+      "explanation": "ਰੋਪੜ ਵਿਖੇ ਵਹਾਅ ਵੱਲ ਮੂੰਹ ਕਰਕੇ ਵੇਖੀਏ ਤਾਂ ਸੱਜੇ ਪਾਸੇ ਬਿਸਤ ਦੁਆਬ ਨਹਿਰ ਤੇ ਖੱਬੇ ਪਾਸੇ ਸਰਹਿੰਦ ਨਹਿਰ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 308,
+    "ql": 30,
+    "difficulty": "Medium",
+    "sources": [
+      "h2"
+    ],
+    "aliases": [
+      "027"
+    ],
+    "en": {
+      "stem": "On which river are Hussainiwala Headworks near Ferozepur situated?",
+      "options": [
+        "Sutlej",
+        "Beas",
+        "Ghaggar",
+        "Ravi"
+      ],
+      "explanation": "Hussainiwala lies on the Sutlej near the international border. It is downstream of the Beas–Sutlej confluence."
+    },
+    "hi": {
+      "stem": "फ़िरोज़पुर के पास हुसैनीवाला हेडवर्क्स किस नदी पर हैं?",
+      "options": [
+        "सतलुज",
+        "ब्यास",
+        "घग्गर",
+        "रावी"
+      ],
+      "explanation": "हुसैनीवाला अंतरराष्ट्रीय सीमा के पास सतलुज पर है। यह ब्यास और सतलुज के संगम से आगे है।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਿਰੋਜ਼ਪੁਰ ਨੇੜੇ ਹੁਸੈਨੀਵਾਲਾ ਹੈੱਡਵਰਕਸ ਕਿਹੜੇ ਦਰਿਆ ਉੱਤੇ ਹਨ?",
+      "options": [
+        "ਸਤਲੁਜ",
+        "ਬਿਆਸ",
+        "ਘੱਗਰ",
+        "ਰਾਵੀ"
+      ],
+      "explanation": "ਹੁਸੈਨੀਵਾਲਾ ਕੌਮਾਂਤਰੀ ਹੱਦ ਨੇੜੇ ਸਤਲੁਜ ਉੱਤੇ ਹੈ। ਇਹ ਬਿਆਸ ਤੇ ਸਤਲੁਜ ਦੇ ਸੰਗਮ ਤੋਂ ਅੱਗੇ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 309,
+    "ql": 30,
+    "difficulty": "Hard",
+    "sources": [
+      "can",
+      "pudaRopar",
+      "h2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which sequence follows the Sutlej downstream through Punjab’s headworks?",
+      "options": [
+        "Harike → Ropar → Hussainiwala",
+        "Ropar → Harike → Hussainiwala",
+        "Hussainiwala → Harike → Ropar",
+        "Ropar → Hussainiwala → Harike"
+      ],
+      "explanation": "The Sutlej passes Ropar before receiving the Beas at Harike. It then flows towards Hussainiwala near Ferozepur."
+    },
+    "hi": {
+      "stem": "सतलुज के बहाव की दिशा में पंजाब के हेडवर्क्स किस क्रम में आते हैं?",
+      "options": [
+        "हरिके → रोपड़ → हुसैनीवाला",
+        "रोपड़ → हरिके → हुसैनीवाला",
+        "हुसैनीवाला → हरिके → रोपड़",
+        "रोपड़ → हुसैनीवाला → हरिके"
+      ],
+      "explanation": "सतलुज पहले रोपड़ से गुज़रती है। हरिके में ब्यास मिलने के बाद यह फ़िरोज़पुर के पास हुसैनीवाला की ओर बहती है।"
+    },
+    "pa": {
+      "stem": "ਸਤਲੁਜ ਦੇ ਵਹਾਅ ਵੱਲ ਪੰਜਾਬ ਦੇ ਹੈੱਡਵਰਕਸ ਕਿਸ ਕ੍ਰਮ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
+      "options": [
+        "ਹਰੀਕੇ → ਰੋਪੜ → ਹੁਸੈਨੀਵਾਲਾ",
+        "ਰੋਪੜ → ਹਰੀਕੇ → ਹੁਸੈਨੀਵਾਲਾ",
+        "ਹੁਸੈਨੀਵਾਲਾ → ਹਰੀਕੇ → ਰੋਪੜ",
+        "ਰੋਪੜ → ਹੁਸੈਨੀਵਾਲਾ → ਹਰੀਕੇ"
+      ],
+      "explanation": "ਸਤਲੁਜ ਪਹਿਲਾਂ ਰੋਪੜ ਤੋਂ ਲੰਘਦਾ ਹੈ। ਹਰੀਕੇ ਵਿਖੇ ਬਿਆਸ ਮਿਲਣ ਮਗਰੋਂ ਇਹ ਫ਼ਿਰੋਜ਼ਪੁਰ ਨੇੜੇ ਹੁਸੈਨੀਵਾਲਾ ਵੱਲ ਵਗਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 310,
+    "ql": 30,
+    "difficulty": "Easy",
+    "sources": [
+      "na"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which large storage dam lies immediately upstream of the Nangal barrage on the Sutlej?",
+      "options": [
+        "Pandoh",
+        "Shahpurkandi",
+        "Pong",
+        "Bhakra"
+      ],
+      "explanation": "Bhakra stores the water in Gobind Sagar. Nangal regulates the releases farther downstream."
+    },
+    "hi": {
+      "stem": "सतलुज पर नंगल बैराज से ठीक ऊपर कौन-सा बड़ा जल भंडारण बाँध है?",
+      "options": [
+        "पंडोह",
+        "शाहपुरकंडी",
+        "पौंग",
+        "भाखड़ा"
+      ],
+      "explanation": "भाखड़ा में पानी गोबिंद सागर में जमा होता है। आगे नंगल में छोड़े गए पानी का बहाव नियंत्रित होता है।"
+    },
+    "pa": {
+      "stem": "ਸਤਲੁਜ ਉੱਤੇ ਨੰਗਲ ਬੈਰਾਜ ਤੋਂ ਬਿਲਕੁਲ ਉੱਪਰ ਪਾਣੀ ਜਮ੍ਹਾਂ ਕਰਨ ਵਾਲਾ ਵੱਡਾ ਡੈਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਪੰਡੋਹ",
+        "ਸ਼ਾਹਪੁਰਕੰਡੀ",
+        "ਪੌਂਗ",
+        "ਭਾਖੜਾ"
+      ],
+      "explanation": "ਭਾਖੜਾ ਵਿਖੇ ਪਾਣੀ ਗੋਬਿੰਦ ਸਾਗਰ ਵਿੱਚ ਜਮ੍ਹਾਂ ਹੁੰਦਾ ਹੈ। ਅੱਗੇ ਨੰਗਲ ਵਿਖੇ ਛੱਡੇ ਪਾਣੀ ਦਾ ਵਹਾਅ ਕਾਬੂ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 401,
+    "ql": 31,
+    "difficulty": "Easy",
+    "sources": [
+      "gov"
+    ],
+    "aliases": [
+      "019"
+    ],
+    "en": {
+      "stem": "Who dedicated the Bhakra–Nangal project to the nation in 1963?",
+      "options": [
+        "Indira Gandhi",
+        "Morarji Desai",
+        "Jawaharlal Nehru",
+        "Lal Bahadur Shastri"
+      ],
+      "explanation": "Prime Minister Jawaharlal Nehru dedicated the project on 22 October 1963. Power generation on the Nangal channel had started earlier."
+    },
+    "hi": {
+      "stem": "1963 में भाखड़ा–नंगल परियोजना किसने राष्ट्र को समर्पित की थी?",
+      "options": [
+        "इंदिरा गांधी",
+        "मोरारजी देसाई",
+        "जवाहरलाल नेहरू",
+        "लाल बहादुर शास्त्री"
+      ],
+      "explanation": "प्रधानमंत्री जवाहरलाल नेहरू ने 22 अक्तूबर 1963 को परियोजना राष्ट्र को समर्पित की। नंगल नहर पर बिजली उत्पादन पहले ही शुरू हो चुका था।"
+    },
+    "pa": {
+      "stem": "1963 ਵਿੱਚ ਭਾਖੜਾ–ਨੰਗਲ ਪ੍ਰਾਜੈਕਟ ਕਿਸ ਨੇ ਦੇਸ਼ ਨੂੰ ਸਮਰਪਿਤ ਕੀਤਾ ਸੀ?",
+      "options": [
+        "ਇੰਦਰਾ ਗਾਂਧੀ",
+        "ਮੋਰਾਰਜੀ ਦੇਸਾਈ",
+        "ਜਵਾਹਰ ਲਾਲ ਨਹਿਰੂ",
+        "ਲਾਲ ਬਹਾਦਰ ਸ਼ਾਸਤਰੀ"
+      ],
+      "explanation": "ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਜਵਾਹਰ ਲਾਲ ਨਹਿਰੂ ਨੇ 22 ਅਕਤੂਬਰ 1963 ਨੂੰ ਪ੍ਰਾਜੈਕਟ ਦੇਸ਼ ਨੂੰ ਸਮਰਪਿਤ ਕੀਤਾ। ਨੰਗਲ ਨਹਿਰ ਉੱਤੇ ਬਿਜਲੀ ਉਤਪਾਦਨ ਪਹਿਲਾਂ ਹੀ ਸ਼ੁਰੂ ਹੋ ਚੁੱਕਾ ਸੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 402,
+    "ql": 31,
+    "difficulty": "Medium",
+    "sources": [
+      "ba"
+    ],
+    "aliases": [
+      "040"
+    ],
+    "en": {
+      "stem": "In which year was the Sirhind Canal inaugurated?",
+      "options": [
+        "1882",
+        "1859",
+        "1927",
+        "1902"
+      ],
+      "explanation": "The Sirhind Canal opened in 1882. It carries Sutlej water from Ropar to the Malwa region."
+    },
+    "hi": {
+      "stem": "सरहिंद नहर का उद्घाटन किस वर्ष हुआ था?",
+      "options": [
+        "1882",
+        "1859",
+        "1927",
+        "1902"
+      ],
+      "explanation": "सरहिंद नहर 1882 में खोली गई। यह रोपड़ से सतलुज का पानी मालवा क्षेत्र तक ले जाती है।"
+    },
+    "pa": {
+      "stem": "ਸਰਹਿੰਦ ਨਹਿਰ ਦਾ ਉਦਘਾਟਨ ਕਿਸ ਸਾਲ ਹੋਇਆ ਸੀ?",
+      "options": [
+        "1882",
+        "1859",
+        "1927",
+        "1902"
+      ],
+      "explanation": "ਸਰਹਿੰਦ ਨਹਿਰ 1882 ਵਿੱਚ ਖੋਲ੍ਹੀ ਗਈ। ਇਹ ਰੋਪੜ ਤੋਂ ਸਤਲੁਜ ਦਾ ਪਾਣੀ ਮਾਲਵੇ ਤੱਕ ਲੈ ਜਾਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 403,
+    "ql": 31,
+    "difficulty": "Medium",
+    "sources": [
+      "gng"
+    ],
+    "aliases": [
+      "030"
+    ],
+    "en": {
+      "stem": "Which ruler of Bikaner initiated the Gang Canal project?",
+      "options": [
+        "Jagatjit Singh",
+        "Ganga Singh",
+        "Bhupinder Singh",
+        "Hari Singh"
+      ],
+      "explanation": "Maharaja Ganga Singh promoted the canal to bring irrigation water to the dry lands of Bikaner. The canal bears his name."
+    },
+    "hi": {
+      "stem": "बीकानेर के किस शासक ने गंग नहर परियोजना शुरू की थी?",
+      "options": [
+        "जगतजीत सिंह",
+        "गंगा सिंह",
+        "भूपिंदर सिंह",
+        "हरि सिंह"
+      ],
+      "explanation": "महाराजा गंगा सिंह ने बीकानेर की सूखी भूमि की सिंचाई के लिए नहर बनवाई। उन्हीं के नाम पर नहर का नाम रखा गया।"
+    },
+    "pa": {
+      "stem": "ਬੀਕਾਨੇਰ ਦੇ ਕਿਹੜੇ ਸ਼ਾਸਕ ਨੇ ਗੰਗ ਨਹਿਰ ਪ੍ਰਾਜੈਕਟ ਸ਼ੁਰੂ ਕੀਤਾ ਸੀ?",
+      "options": [
+        "ਜਗਤਜੀਤ ਸਿੰਘ",
+        "ਗੰਗਾ ਸਿੰਘ",
+        "ਭੁਪਿੰਦਰ ਸਿੰਘ",
+        "ਹਰੀ ਸਿੰਘ"
+      ],
+      "explanation": "ਮਹਾਰਾਜਾ ਗੰਗਾ ਸਿੰਘ ਨੇ ਬੀਕਾਨੇਰ ਦੀ ਸੁੱਕੀ ਜ਼ਮੀਨ ਦੀ ਸਿੰਜਾਈ ਲਈ ਨਹਿਰ ਬਣਵਾਈ। ਨਹਿਰ ਦਾ ਨਾਂ ਉਨ੍ਹਾਂ ਦੇ ਨਾਂ ਉੱਤੇ ਰੱਖਿਆ ਗਿਆ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 404,
+    "ql": 31,
+    "difficulty": "Medium",
+    "sources": [
+      "bt"
+    ],
+    "aliases": [
+      "GAP-1069"
+    ],
+    "en": {
+      "stem": "The Bathinda Branch passing north of Bathinda city belongs to which canal system?",
+      "options": [
+        "Gang Canal",
+        "Upper Bari Doab Canal",
+        "Bist Doab Canal",
+        "Sirhind Canal"
+      ],
+      "explanation": "The Bathinda Branch carries water from the Sirhind Canal system. Its parent canal begins at Ropar."
+    },
+    "hi": {
+      "stem": "बठिंडा शहर के उत्तर से गुज़रने वाली बठिंडा शाखा किस नहर प्रणाली का हिस्सा है?",
+      "options": [
+        "गंग नहर",
+        "अपर बारी दोआब नहर",
+        "बिस्त दोआब नहर",
+        "सरहिंद नहर"
+      ],
+      "explanation": "बठिंडा शाखा को सरहिंद नहर से पानी मिलता है। मुख्य नहर रोपड़ से निकलती है।"
+    },
+    "pa": {
+      "stem": "ਬਠਿੰਡਾ ਸ਼ਹਿਰ ਦੇ ਉੱਤਰ ਵੱਲੋਂ ਲੰਘਦੀ ਬਠਿੰਡਾ ਬ੍ਰਾਂਚ ਕਿਹੜੀ ਨਹਿਰ ਦੀ ਸ਼ਾਖਾ ਹੈ?",
+      "options": [
+        "ਗੰਗ ਨਹਿਰ",
+        "ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ",
+        "ਬਿਸਤ ਦੁਆਬ ਨਹਿਰ",
+        "ਸਰਹਿੰਦ ਨਹਿਰ"
+      ],
+      "explanation": "ਬਠਿੰਡਾ ਬ੍ਰਾਂਚ ਨੂੰ ਸਰਹਿੰਦ ਨਹਿਰ ਤੋਂ ਪਾਣੀ ਮਿਲਦਾ ਹੈ। ਮੁੱਖ ਨਹਿਰ ਰੋਪੜ ਤੋਂ ਨਿਕਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 405,
+    "ql": 31,
+    "difficulty": "Medium",
+    "sources": [
+      "j"
+    ],
+    "aliases": [
+      "GAP-1276"
+    ],
+    "en": {
+      "stem": "Which canal system does the Central Ground Water Board identify as the main source of canal irrigation in Jalandhar district?",
+      "options": [
+        "Bist Doab Canal",
+        "Upper Bari Doab Canal",
+        "Kashmir Canal",
+        "Sirhind Canal"
+      ],
+      "explanation": "Jalandhar lies between the Beas and the Sutlej. The Bist Doab Canal supplies this tract from Ropar."
+    },
+    "hi": {
+      "stem": "केंद्रीय भूजल बोर्ड के अनुसार जालंधर ज़िले में नहरी सिंचाई का मुख्य स्रोत कौन-सा है?",
+      "options": [
+        "बिस्त दोआब नहर",
+        "अपर बारी दोआब नहर",
+        "कश्मीर नहर",
+        "सरहिंद नहर"
+      ],
+      "explanation": "जालंधर ब्यास और सतलुज के बीच है। बिस्त दोआब नहर रोपड़ से इस क्षेत्र को पानी देती है।"
+    },
+    "pa": {
+      "stem": "ਕੇਂਦਰੀ ਭੂਜਲ ਬੋਰਡ ਮੁਤਾਬਕ ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਨਹਿਰੀ ਸਿੰਜਾਈ ਦਾ ਮੁੱਖ ਸਰੋਤ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਬਿਸਤ ਦੁਆਬ ਨਹਿਰ",
+        "ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ",
+        "ਕਸ਼ਮੀਰ ਨਹਿਰ",
+        "ਸਰਹਿੰਦ ਨਹਿਰ"
+      ],
+      "explanation": "ਜਲੰਧਰ ਬਿਆਸ ਤੇ ਸਤਲੁਜ ਵਿਚਕਾਰ ਹੈ। ਬਿਸਤ ਦੁਆਬ ਨਹਿਰ ਰੋਪੜ ਤੋਂ ਇਸ ਇਲਾਕੇ ਨੂੰ ਪਾਣੀ ਦਿੰਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 406,
+    "ql": 31,
+    "difficulty": "Medium",
+    "sources": [
+      "pudaAmritsar"
+    ],
+    "aliases": [
+      "041"
+    ],
+    "en": {
+      "stem": "Which region of Punjab is chiefly served by the Upper Bari Doab Canal?",
+      "options": [
+        "Doaba",
+        "Puadh",
+        "Majha",
+        "Malwa"
+      ],
+      "explanation": "The canal supplies the tract between the Ravi and Beas, including land around Amritsar. This region is Majha."
+    },
+    "hi": {
+      "stem": "अपर बारी दोआब नहर मुख्यतः पंजाब के किस क्षेत्र की सिंचाई करती है?",
+      "options": [
+        "दोआबा",
+        "पुआध",
+        "माझा",
+        "मालवा"
+      ],
+      "explanation": "यह नहर रावी और ब्यास के बीच अमृतसर के आसपास के खेतों को पानी देती है। यह माझा क्षेत्र है।"
+    },
+    "pa": {
+      "stem": "ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਖੇਤਰ ਦੀ ਸਿੰਜਾਈ ਕਰਦੀ ਹੈ?",
+      "options": [
+        "ਦੁਆਬਾ",
+        "ਪੁਆਧ",
+        "ਮਾਝਾ",
+        "ਮਾਲਵਾ"
+      ],
+      "explanation": "ਇਹ ਨਹਿਰ ਰਾਵੀ ਤੇ ਬਿਆਸ ਵਿਚਕਾਰ ਅੰਮ੍ਰਿਤਸਰ ਨੇੜਲੇ ਖੇਤਾਂ ਨੂੰ ਪਾਣੀ ਦਿੰਦੀ ਹੈ। ਇਹ ਮਾਝੇ ਦਾ ਇਲਾਕਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 407,
+    "ql": 31,
+    "difficulty": "Hard",
+    "sources": [
+      "in"
+    ],
+    "aliases": [
+      "025"
+    ],
+    "en": {
+      "stem": "Which feeder takes water from Harike for the Indira Gandhi Canal project?",
+      "options": [
+        "Ferozepur Feeder",
+        "Sirhind Feeder",
+        "Bist Doab Canal",
+        "Rajasthan Feeder"
+      ],
+      "explanation": "The Rajasthan Feeder connects Harike with the head of the main canal at Masitawali. The project supplies western Rajasthan."
+    },
+    "hi": {
+      "stem": "इंदिरा गांधी नहर परियोजना के लिए हरिके से पानी कौन-सा फीडर ले जाता है?",
+      "options": [
+        "फ़िरोज़पुर फीडर",
+        "सरहिंद फीडर",
+        "बिस्त दोआब नहर",
+        "राजस्थान फीडर"
+      ],
+      "explanation": "राजस्थान फीडर हरिके को मसीतावाली में मुख्य नहर के आरंभ से जोड़ता है। परियोजना पश्चिमी राजस्थान को पानी देती है।"
+    },
+    "pa": {
+      "stem": "ਇੰਦਰਾ ਗਾਂਧੀ ਨਹਿਰ ਪ੍ਰਾਜੈਕਟ ਲਈ ਹਰੀਕੇ ਤੋਂ ਪਾਣੀ ਕਿਹੜਾ ਫੀਡਰ ਲੈ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ ਫੀਡਰ",
+        "ਸਰਹਿੰਦ ਫੀਡਰ",
+        "ਬਿਸਤ ਦੁਆਬ ਨਹਿਰ",
+        "ਰਾਜਸਥਾਨ ਫੀਡਰ"
+      ],
+      "explanation": "ਰਾਜਸਥਾਨ ਫੀਡਰ ਹਰੀਕੇ ਤੋਂ ਮਸੀਤਾਵਾਲੀ ਵਿਖੇ ਮੁੱਖ ਨਹਿਰ ਦੇ ਮੁੱਢ ਤੱਕ ਪਾਣੀ ਲੈ ਜਾਂਦਾ ਹੈ। ਪ੍ਰਾਜੈਕਟ ਪੱਛਮੀ ਰਾਜਸਥਾਨ ਨੂੰ ਪਾਣੀ ਦਿੰਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 408,
+    "ql": 31,
+    "difficulty": "Hard",
+    "sources": [
+      "can",
+      "f2"
+    ],
+    "aliases": [
+      "022",
+      "GAP-1260"
+    ],
+    "en": {
+      "stem": "Which canal conveys water from Harike to the Sirhind Feeder offtake?",
+      "options": [
+        "Bist Doab Canal",
+        "Ferozepur Feeder",
+        "Kashmir Canal",
+        "Rajasthan Feeder"
+      ],
+      "explanation": "The Ferozepur Feeder begins at Harike and feeds the Sirhind Feeder. The Sirhind Canal is a different canal starting at Ropar."
+    },
+    "hi": {
+      "stem": "हरिके से सरहिंद फीडर के निकास स्थल तक पानी कौन-सी नहर पहुँचाती है?",
+      "options": [
+        "बिस्त दोआब नहर",
+        "फ़िरोज़पुर फीडर",
+        "कश्मीर नहर",
+        "राजस्थान फीडर"
+      ],
+      "explanation": "फ़िरोज़पुर फीडर हरिके से निकलकर सरहिंद फीडर को पानी देता है। सरहिंद नहर अलग है और रोपड़ से निकलती है।"
+    },
+    "pa": {
+      "stem": "ਹਰੀਕੇ ਤੋਂ ਸਰਹਿੰਦ ਫੀਡਰ ਦੇ ਮੁੱਢ ਤੱਕ ਪਾਣੀ ਕਿਹੜੀ ਨਹਿਰ ਲੈ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਬਿਸਤ ਦੁਆਬ ਨਹਿਰ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ ਫੀਡਰ",
+        "ਕਸ਼ਮੀਰ ਨਹਿਰ",
+        "ਰਾਜਸਥਾਨ ਫੀਡਰ"
+      ],
+      "explanation": "ਫ਼ਿਰੋਜ਼ਪੁਰ ਫੀਡਰ ਹਰੀਕੇ ਤੋਂ ਨਿਕਲ ਕੇ ਸਰਹਿੰਦ ਫੀਡਰ ਨੂੰ ਪਾਣੀ ਦਿੰਦਾ ਹੈ। ਸਰਹਿੰਦ ਨਹਿਰ ਵੱਖਰੀ ਹੈ ਤੇ ਰੋਪੜ ਤੋਂ ਨਿਕਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 409,
+    "ql": 31,
+    "difficulty": "Easy",
+    "sources": [
+      "gov"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which power house on the Nangal Hydel Channel began generating electricity in 1955?",
+      "options": [
+        "Dehar",
+        "Ranjit Sagar",
+        "Ganguwal",
+        "Kotla"
+      ],
+      "explanation": "Ganguwal began generation in 1955. Kotla followed one year later, in 1956."
+    },
+    "hi": {
+      "stem": "नंगल हाइडल चैनल पर किस बिजलीघर ने 1955 में बिजली बनानी शुरू की?",
+      "options": [
+        "डेहर",
+        "रणजीत सागर",
+        "गंगूवाल",
+        "कोटला"
+      ],
+      "explanation": "गंगूवाल में उत्पादन 1955 में शुरू हुआ। कोटला में एक वर्ष बाद 1956 में उत्पादन शुरू हुआ।"
+    },
+    "pa": {
+      "stem": "ਨੰਗਲ ਹਾਈਡਲ ਚੈਨਲ ਉੱਤੇ ਕਿਹੜੇ ਬਿਜਲੀ ਘਰ ਨੇ 1955 ਵਿੱਚ ਬਿਜਲੀ ਬਣਾਉਣੀ ਸ਼ੁਰੂ ਕੀਤੀ?",
+      "options": [
+        "ਡੈਹਰ",
+        "ਰਣਜੀਤ ਸਾਗਰ",
+        "ਗੰਗੂਵਾਲ",
+        "ਕੋਟਲਾ"
+      ],
+      "explanation": "ਗੰਗੂਵਾਲ ਵਿੱਚ ਬਿਜਲੀ ਉਤਪਾਦਨ 1955 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ। ਕੋਟਲਾ ਵਿੱਚ ਇੱਕ ਸਾਲ ਬਾਅਦ 1956 ਵਿੱਚ ਉਤਪਾਦਨ ਸ਼ੁਰੂ ਹੋਇਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 410,
+    "ql": 31,
+    "difficulty": "Medium",
+    "sources": [
+      "in"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Approximately how many kilometres does the Rajasthan Feeder cover from Harike to Masitawali?",
+      "options": [
+        "204",
+        "304",
+        "504",
+        "404"
+      ],
+      "explanation": "The feeder runs about 204 km to Masitawali. The main canal beyond this point is a separate section."
+    },
+    "hi": {
+      "stem": "हरिके से मसीतावाली तक राजस्थान फीडर की लंबाई लगभग कितने किलोमीटर है?",
+      "options": [
+        "204",
+        "304",
+        "504",
+        "404"
+      ],
+      "explanation": "फीडर मसीतावाली तक लगभग 204 किमी लंबा है। इसके आगे मुख्य नहर अलग खंड है।"
+    },
+    "pa": {
+      "stem": "ਹਰੀਕੇ ਤੋਂ ਮਸੀਤਾਵਾਲੀ ਤੱਕ ਰਾਜਸਥਾਨ ਫੀਡਰ ਦੀ ਲੰਬਾਈ ਲਗਭਗ ਕਿੰਨੇ ਕਿਲੋਮੀਟਰ ਹੈ?",
+      "options": [
+        "204",
+        "304",
+        "504",
+        "404"
+      ],
+      "explanation": "ਮਸੀਤਾਵਾਲੀ ਤੱਕ ਫੀਡਰ ਲਗਭਗ 204 ਕਿਲੋਮੀਟਰ ਲੰਮਾ ਹੈ। ਇਸ ਤੋਂ ਅੱਗੇ ਮੁੱਖ ਨਹਿਰ ਵੱਖਰਾ ਹਿੱਸਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 501,
+    "ql": 32,
+    "difficulty": "Easy",
+    "sources": [
+      "ub"
+    ],
+    "aliases": [
+      "028"
+    ],
+    "en": {
+      "stem": "Which canal is abbreviated as UBDC in Punjab’s irrigation records?",
+      "options": [
+        "Upper Chenab Canal",
+        "Lower Bari Doab Canal",
+        "Upper Bari Doab Canal",
+        "Lower Chenab Canal"
+      ],
+      "explanation": "The letters stand for Upper Bari Doab Canal. Bari Doab is the tract between the Beas and Ravi."
+    },
+    "hi": {
+      "stem": "पंजाब के सिंचाई रिकॉर्ड में UBDC किस नहर का संक्षिप्त नाम है?",
+      "options": [
+        "ऊपरी चिनाब नहर",
+        "निचली बारी दोआब नहर",
+        "अपर बारी दोआब नहर",
+        "निचली चिनाब नहर"
+      ],
+      "explanation": "इसका पूरा नाम अपर बारी दोआब कैनाल है। बारी दोआब ब्यास और रावी के बीच का इलाका है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਸਿੰਚਾਈ ਰਿਕਾਰਡ ਵਿੱਚ UBDC ਕਿਹੜੀ ਨਹਿਰ ਦਾ ਛੋਟਾ ਨਾਂ ਹੈ?",
+      "options": [
+        "ਅੱਪਰ ਚਨਾਬ ਨਹਿਰ",
+        "ਲੋਅਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ",
+        "ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ",
+        "ਲੋਅਰ ਚਨਾਬ ਨਹਿਰ"
+      ],
+      "explanation": "ਇਸ ਦਾ ਪੂਰਾ ਨਾਂ ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਕੈਨਾਲ ਹੈ। ਬਿਆਸ ਤੇ ਰਾਵੀ ਵਿਚਕਾਰਲੇ ਇਲਾਕੇ ਨੂੰ ਬਾਰੀ ਦੁਆਬ ਕਹਿੰਦੇ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 502,
+    "ql": 32,
+    "difficulty": "Medium",
+    "sources": [
+      "ub"
+    ],
+    "aliases": [
+      "GAP-1068"
+    ],
+    "en": {
+      "stem": "The Lahore, Kasur and Sabhraon branches formed part of which historic canal system?",
+      "options": [
+        "Gang Canal",
+        "Upper Bari Doab Canal",
+        "Bist Doab Canal",
+        "Sirhind Canal"
+      ],
+      "explanation": "These branches distributed Ravi water from the Upper Bari Doab Canal. Its headworks are at Madhopur."
+    },
+    "hi": {
+      "stem": "लाहौर, कसूर और सभराओं शाखाएँ किस ऐतिहासिक नहर प्रणाली का हिस्सा थीं?",
+      "options": [
+        "गंग नहर",
+        "अपर बारी दोआब नहर",
+        "बिस्त दोआब नहर",
+        "सरहिंद नहर"
+      ],
+      "explanation": "ये शाखाएँ ऊपरी बारी दोआब नहर से रावी का पानी बाँटती थीं। इस नहर के हेडवर्क्स माधोपुर में हैं।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ, ਕਸੂਰ ਤੇ ਸਭਰਾਵਾਂ ਬ੍ਰਾਂਚਾਂ ਕਿਹੜੀ ਪੁਰਾਣੀ ਨਹਿਰੀ ਪ੍ਰਣਾਲੀ ਦਾ ਹਿੱਸਾ ਸਨ?",
+      "options": [
+        "ਗੰਗ ਨਹਿਰ",
+        "ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ",
+        "ਬਿਸਤ ਦੁਆਬ ਨਹਿਰ",
+        "ਸਰਹਿੰਦ ਨਹਿਰ"
+      ],
+      "explanation": "ਇਨ੍ਹਾਂ ਬ੍ਰਾਂਚਾਂ ਰਾਹੀਂ ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ ਦਾ ਪਾਣੀ ਵੰਡਿਆ ਜਾਂਦਾ ਸੀ। ਇਹ ਨਹਿਰ ਮਾਧੋਪੁਰ ਤੋਂ ਰਾਵੀ ਦਾ ਪਾਣੀ ਲੈਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 503,
+    "ql": 32,
+    "difficulty": "Easy",
+    "sources": [
+      "de"
+    ],
+    "aliases": [
+      "026",
+      "GAP-1071"
+    ],
+    "en": {
+      "stem": "Into which river does the water diverted at Pandoh flow after passing through Dehar Power House?",
+      "options": [
+        "Sutlej",
+        "Ghaggar",
+        "Chenab",
+        "Ravi"
+      ],
+      "explanation": "The Beas–Sutlej Link transfers Beas water across the divide to the Sutlej. Dehar generates electricity at the lower end of the link."
+    },
+    "hi": {
+      "stem": "पंडोह से मोड़ा गया पानी डेहर बिजलीघर से निकलकर किस नदी में जाता है?",
+      "options": [
+        "सतलुज",
+        "घग्गर",
+        "चिनाब",
+        "रावी"
+      ],
+      "explanation": "ब्यास–सतलुज लिंक ब्यास का पानी पहाड़ियों के पार सतलुज में पहुँचाती है। इसके अंतिम छोर पर डेहर में बिजली बनती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਡੋਹ ਤੋਂ ਮੋੜਿਆ ਪਾਣੀ ਡੈਹਰ ਬਿਜਲੀ ਘਰ ਵਿੱਚੋਂ ਲੰਘ ਕੇ ਕਿਹੜੇ ਦਰਿਆ ਵਿੱਚ ਪੈਂਦਾ ਹੈ?",
+      "options": [
+        "ਸਤਲੁਜ",
+        "ਘੱਗਰ",
+        "ਚਨਾਬ",
+        "ਰਾਵੀ"
+      ],
+      "explanation": "ਬਿਆਸ–ਸਤਲੁਜ ਲਿੰਕ ਰਾਹੀਂ ਬਿਆਸ ਦਾ ਪਾਣੀ ਪਹਾੜੀਆਂ ਦੇ ਪਾਰ ਸਤਲੁਜ ਵਿੱਚ ਪਹੁੰਚਦਾ ਹੈ। ਲਿੰਕ ਦੇ ਅਖੀਰ ਵਿਚ ਡੈਹਰ ਵਿਖੇ ਬਿਜਲੀ ਬਣਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 504,
+    "ql": 32,
+    "difficulty": "Medium",
+    "sources": [
+      "ch"
+    ],
+    "aliases": [
+      "GAP-1070"
+    ],
+    "en": {
+      "stem": "Through which stream does the Madhopur–Beas Link discharge Ravi water into the Beas?",
+      "options": [
+        "Kali Bein",
+        "Chitti Bein",
+        "Buddha Nullah",
+        "Chakki Khad"
+      ],
+      "explanation": "The link carries water from Madhopur to Chakki Khad, a tributary of the Beas."
+    },
+    "hi": {
+      "stem": "माधोपुर–ब्यास लिंक किस धारा के रास्ते रावी का पानी ब्यास में पहुँचाती है?",
+      "options": [
+        "काली बेईं",
+        "चिट्टी बेईं",
+        "बुड्ढा नाला",
+        "चक्की खड्ड"
+      ],
+      "explanation": "लिंक माधोपुर से पानी चक्की खड्ड तक लाती है। यह खड्ड ब्यास में मिलती है।"
+    },
+    "pa": {
+      "stem": "ਮਾਧੋਪੁਰ–ਬਿਆਸ ਲਿੰਕ ਕਿਹੜੀ ਧਾਰਾ ਰਾਹੀਂ ਰਾਵੀ ਦਾ ਪਾਣੀ ਬਿਆਸ ਵਿੱਚ ਪਹੁੰਚਾਉਂਦੀ ਹੈ?",
+      "options": [
+        "ਕਾਲੀ ਵੇਈਂ",
+        "ਚਿੱਟੀ ਵੇਈਂ",
+        "ਬੁੱਢਾ ਨਾਲਾ",
+        "ਚੱਕੀ ਖੱਡ"
+      ],
+      "explanation": "ਲਿੰਕ ਮਾਧੋਪੁਰ ਤੋਂ ਪਾਣੀ ਚੱਕੀ ਖੱਡ ਤੱਕ ਲਿਆਉਂਦੀ ਹੈ। ਇਹ ਖੱਡ ਅੱਗੇ ਬਿਆਸ ਵਿੱਚ ਮਿਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 505,
+    "ql": 32,
+    "difficulty": "Medium",
+    "sources": [
+      "pnd"
+    ],
+    "aliases": [
+      "GAP-1072"
+    ],
+    "en": {
+      "stem": "Which power house exploits the drop in elevation at the end of the Beas–Sutlej Link?",
+      "options": [
+        "Ganguwal",
+        "Mukerian",
+        "Kotla",
+        "Dehar"
+      ],
+      "explanation": "At Dehar the water descends through pressure pipes to drive turbines before entering the Sutlej."
+    },
+    "hi": {
+      "stem": "ब्यास–सतलुज लिंक के अंतिम छोर पर ऊँचाई के अंतर से कौन-सा बिजलीघर बिजली बनाता है?",
+      "options": [
+        "गंगूवाल",
+        "मुकेरियां",
+        "कोटला",
+        "डेहर"
+      ],
+      "explanation": "डेहर में पानी दबाव वाली पाइपों से नीचे उतरकर टरबाइन घुमाता है और फिर सतलुज में जाता है।"
+    },
+    "pa": {
+      "stem": "ਬਿਆਸ–ਸਤਲੁਜ ਲਿੰਕ ਦੇ ਅਖੀਰ ’ਤੇ ਉਚਾਈ ਦੇ ਫ਼ਰਕ ਨਾਲ ਕਿਹੜਾ ਬਿਜਲੀ ਘਰ ਬਿਜਲੀ ਬਣਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਗੰਗੂਵਾਲ",
+        "ਮੁਕੇਰੀਆਂ",
+        "ਕੋਟਲਾ",
+        "ਡੈਹਰ"
+      ],
+      "explanation": "ਡੈਹਰ ਵਿਖੇ ਪਾਣੀ ਦਬਾਅ ਵਾਲੀਆਂ ਪਾਈਪਾਂ ਰਾਹੀਂ ਹੇਠਾਂ ਆ ਕੇ ਟਰਬਾਈਨਾਂ ਘੁਮਾਉਂਦਾ ਹੈ ਤੇ ਫਿਰ ਸਤਲੁਜ ਵਿੱਚ ਪੈਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 506,
+    "ql": 32,
+    "difficulty": "Medium",
+    "sources": [
+      "na"
+    ],
+    "aliases": [
+      "GAP-1073"
+    ],
+    "en": {
+      "stem": "Which two power houses use water from the Nangal Hydel Channel?",
+      "options": [
+        "Dehar and Mukerian",
+        "Kotla and Mukerian",
+        "Ganguwal and Kotla",
+        "Ganguwal and Dehar"
+      ],
+      "explanation": "Ganguwal and Kotla use successive falls on the channel that takes off at Nangal."
+    },
+    "hi": {
+      "stem": "कौन-से दो बिजलीघर नंगल हाइडल चैनल के पानी से बिजली बनाते हैं?",
+      "options": [
+        "डेहर और मुकेरियां",
+        "कोटला और मुकेरियां",
+        "गंगूवाल और कोटला",
+        "गंगूवाल और डेहर"
+      ],
+      "explanation": "नंगल से निकले इस चैनल पर पहले गंगूवाल और फिर कोटला में पानी की गिरावट से बिजली बनती है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਦੋ ਬਿਜਲੀ ਘਰ ਨੰਗਲ ਹਾਈਡਲ ਚੈਨਲ ਦੇ ਪਾਣੀ ਨਾਲ ਬਿਜਲੀ ਬਣਾਉਂਦੇ ਹਨ?",
+      "options": [
+        "ਡੈਹਰ ਤੇ ਮੁਕੇਰੀਆਂ",
+        "ਕੋਟਲਾ ਤੇ ਮੁਕੇਰੀਆਂ",
+        "ਗੰਗੂਵਾਲ ਤੇ ਕੋਟਲਾ",
+        "ਗੰਗੂਵਾਲ ਤੇ ਡੈਹਰ"
+      ],
+      "explanation": "ਨੰਗਲ ਤੋਂ ਨਿਕਲਦੇ ਇਸ ਚੈਨਲ ’ਤੇ ਪਹਿਲਾਂ ਗੰਗੂਵਾਲ ਤੇ ਫਿਰ ਕੋਟਲਾ ਵਿਖੇ ਪਾਣੀ ਦੇ ਡਿੱਗਣ ਨਾਲ ਬਿਜਲੀ ਬਣਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 507,
+    "ql": 32,
+    "difficulty": "Hard",
+    "sources": [
+      "pnd"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "How many tunnels and open channels, respectively, form the main water conductor of the Beas–Sutlej Link?",
+      "options": [
+        "2 — 1",
+        "1 — 1",
+        "2 — 2",
+        "1 — 2"
+      ],
+      "explanation": "The Sundernagar channel runs between the Pandoh–Baggi and Sundernagar–Sutlej tunnels. This gives two tunnels and one open channel."
+    },
+    "hi": {
+      "stem": "ब्यास–सतलुज लिंक के मुख्य जलमार्ग में क्रमशः कितनी सुरंगें और खुली नहरें हैं?",
+      "options": [
+        "2 — 1",
+        "1 — 1",
+        "2 — 2",
+        "1 — 2"
+      ],
+      "explanation": "पंडोह–बग्गी और सुंदरनगर–सतलुज सुरंगों के बीच सुंदरनगर नहर है। इस तरह दो सुरंगें और एक खुली नहर हैं।"
+    },
+    "pa": {
+      "stem": "ਬਿਆਸ–ਸਤਲੁਜ ਲਿੰਕ ਦੇ ਮੁੱਖ ਜਲ ਮਾਰਗ ਵਿੱਚ ਕ੍ਰਮਵਾਰ ਕਿੰਨੀਆਂ ਸੁਰੰਗਾਂ ਤੇ ਖੁੱਲ੍ਹੀਆਂ ਨਹਿਰਾਂ ਹਨ?",
+      "options": [
+        "2 — 1",
+        "1 — 1",
+        "2 — 2",
+        "1 — 2"
+      ],
+      "explanation": "ਪੰਡੋਹ–ਬੱਗੀ ਤੇ ਸੁੰਦਰਨਗਰ–ਸਤਲੁਜ ਸੁਰੰਗਾਂ ਦੇ ਵਿਚਕਾਰ ਸੁੰਦਰਨਗਰ ਨਹਿਰ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਦੋ ਸੁਰੰਗਾਂ ਤੇ ਇੱਕ ਖੁੱਲ੍ਹੀ ਨਹਿਰ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 508,
+    "ql": 32,
+    "difficulty": "Hard",
+    "sources": [
+      "ch",
+      "de"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which sequence represents the direction of the Madhopur–Beas and Beas–Sutlej transfers taken together?",
+      "options": [
+        "Ravi → Sutlej → Beas",
+        "Ravi → Beas → Sutlej",
+        "Sutlej → Beas → Ravi",
+        "Beas → Ravi → Sutlej"
+      ],
+      "explanation": "Madhopur diverts Ravi water towards the Beas. The second link independently diverts Beas water at Pandoh towards the Sutlej."
+    },
+    "hi": {
+      "stem": "माधोपुर–ब्यास और ब्यास–सतलुज लिंक को एक साथ देखें तो जल अंतरण की सही दिशा क्या है?",
+      "options": [
+        "रावी → सतलुज → ब्यास",
+        "रावी → ब्यास → सतलुज",
+        "सतलुज → ब्यास → रावी",
+        "ब्यास → रावी → सतलुज"
+      ],
+      "explanation": "माधोपुर में रावी का पानी ब्यास की ओर मोड़ा जाता है। दूसरी अलग परियोजना में पंडोह पर ब्यास का पानी सतलुज की ओर मोड़ा जाता है।"
+    },
+    "pa": {
+      "stem": "ਮਾਧੋਪੁਰ–ਬਿਆਸ ਤੇ ਬਿਆਸ–ਸਤਲੁਜ ਲਿੰਕਾਂ ਨੂੰ ਇਕੱਠਿਆਂ ਦੇਖੀਏ ਤਾਂ ਪਾਣੀ ਮੋੜਨ ਦੀ ਸਹੀ ਦਿਸ਼ਾ ਕੀ ਹੈ?",
+      "options": [
+        "ਰਾਵੀ → ਸਤਲੁਜ → ਬਿਆਸ",
+        "ਰਾਵੀ → ਬਿਆਸ → ਸਤਲੁਜ",
+        "ਸਤਲੁਜ → ਬਿਆਸ → ਰਾਵੀ",
+        "ਬਿਆਸ → ਰਾਵੀ → ਸਤਲੁਜ"
+      ],
+      "explanation": "ਮਾਧੋਪੁਰ ਵਿਖੇ ਰਾਵੀ ਦਾ ਪਾਣੀ ਬਿਆਸ ਵੱਲ ਮੋੜਿਆ ਜਾਂਦਾ ਹੈ। ਦੂਜੇ ਵੱਖਰੇ ਪ੍ਰਾਜੈਕਟ ਵਿੱਚ ਪੰਡੋਹ ਤੋਂ ਬਿਆਸ ਦਾ ਪਾਣੀ ਸਤਲੁਜ ਵੱਲ ਮੋੜਿਆ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 509,
+    "ql": 32,
+    "difficulty": "Medium",
+    "sources": [
+      "pnd"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "What is the installed capacity of Dehar Power House on the Beas–Sutlej Link?",
+      "options": [
+        "785 MW",
+        "600 MW",
+        "990 MW",
+        "825 MW"
+      ],
+      "explanation": "Dehar has six 165 MW units. Their combined capacity is 6 × 165 = 990 MW."
+    },
+    "hi": {
+      "stem": "ब्यास–सतलुज लिंक के डेहर बिजलीघर की स्थापित क्षमता कितनी है?",
+      "options": [
+        "785 मेगावाट",
+        "600 मेगावाट",
+        "990 मेगावाट",
+        "825 मेगावाट"
+      ],
+      "explanation": "डेहर में 165 मेगावाट की छह इकाइयाँ हैं। कुल क्षमता 6 × 165 = 990 मेगावाट है।"
+    },
+    "pa": {
+      "stem": "ਬਿਆਸ–ਸਤਲੁਜ ਲਿੰਕ ਦੇ ਡੈਹਰ ਬਿਜਲੀ ਘਰ ਦੀ ਸਥਾਪਿਤ ਸਮਰੱਥਾ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "785 ਮੈਗਾਵਾਟ",
+        "600 ਮੈਗਾਵਾਟ",
+        "990 ਮੈਗਾਵਾਟ",
+        "825 ਮੈਗਾਵਾਟ"
+      ],
+      "explanation": "ਡੈਹਰ ਵਿੱਚ 165 ਮੈਗਾਵਾਟ ਦੀਆਂ ਛੇ ਇਕਾਈਆਂ ਹਨ। ਕੁੱਲ ਸਮਰੱਥਾ 6 × 165 = 990 ਮੈਗਾਵਾਟ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 601,
+    "ql": 33,
+    "difficulty": "Easy",
+    "sources": [
+      "r2"
+    ],
+    "aliases": [
+      "031"
+    ],
+    "en": {
+      "stem": "In which Punjab district is the Thein Dam site located?",
+      "options": [
+        "Pathankot",
+        "Amritsar",
+        "Gurdaspur",
+        "Hoshiarpur"
+      ],
+      "explanation": "Thein is the older name of Ranjit Sagar Dam near Shahpurkandi in Pathankot district. Pathankot was formerly part of Gurdaspur."
+    },
+    "hi": {
+      "stem": "थीन बाँध का स्थल पंजाब के किस ज़िले में है?",
+      "options": [
+        "पठानकोट",
+        "अमृतसर",
+        "गुरदासपुर",
+        "होशियारपुर"
+      ],
+      "explanation": "थीन पठानकोट ज़िले में शाहपुरकंडी के पास बने रणजीत सागर बाँध का पुराना नाम है। पठानकोट पहले गुरदासपुर का हिस्सा था।"
+    },
+    "pa": {
+      "stem": "ਥੀਨ ਡੈਮ ਦੀ ਥਾਂ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਪਠਾਨਕੋਟ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ"
+      ],
+      "explanation": "ਥੀਨ ਪਠਾਨਕੋਟ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸ਼ਾਹਪੁਰਕੰਡੀ ਨੇੜੇ ਬਣੇ ਰਣਜੀਤ ਸਾਗਰ ਡੈਮ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਹੈ। ਪਠਾਨਕੋਟ ਪਹਿਲਾਂ ਗੁਰਦਾਸਪੁਰ ਦਾ ਹਿੱਸਾ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 602,
+    "ql": 33,
+    "difficulty": "Medium",
+    "sources": [
+      "rs"
+    ],
+    "aliases": [
+      "032"
+    ],
+    "en": {
+      "stem": "What is the installed capacity of the four generating units at Ranjit Sagar taken together?",
+      "options": [
+        "396 MW",
+        "990 MW",
+        "206 MW",
+        "600 MW"
+      ],
+      "explanation": "Each unit is rated at 150 MW. The station’s installed capacity is 4 × 150 = 600 MW."
+    },
+    "hi": {
+      "stem": "रणजीत सागर की चारों उत्पादन इकाइयों की कुल स्थापित क्षमता कितनी है?",
+      "options": [
+        "396 मेगावाट",
+        "990 मेगावाट",
+        "206 मेगावाट",
+        "600 मेगावाट"
+      ],
+      "explanation": "हर इकाई की क्षमता 150 मेगावाट है। कुल स्थापित क्षमता 4 × 150 = 600 मेगावाट है।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਾਗਰ ਦੀਆਂ ਚਾਰੇ ਬਿਜਲੀ ਉਤਪਾਦਨ ਇਕਾਈਆਂ ਦੀ ਕੁੱਲ ਸਥਾਪਿਤ ਸਮਰੱਥਾ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "396 ਮੈਗਾਵਾਟ",
+        "990 ਮੈਗਾਵਾਟ",
+        "206 ਮੈਗਾਵਾਟ",
+        "600 ਮੈਗਾਵਾਟ"
+      ],
+      "explanation": "ਹਰ ਇਕਾਈ ਦੀ ਸਮਰੱਥਾ 150 ਮੈਗਾਵਾਟ ਹੈ। ਕੁੱਲ ਸਥਾਪਿਤ ਸਮਰੱਥਾ 4 × 150 = 600 ਮੈਗਾਵਾਟ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 603,
+    "ql": 33,
+    "difficulty": "Medium",
+    "sources": [
+      "sh2"
+    ],
+    "aliases": [
+      "035"
+    ],
+    "en": {
+      "stem": "What is the combined design capacity of the two Shahpurkandi power houses?",
+      "options": [
+        "600 MW",
+        "107 MW",
+        "206 MW",
+        "198 MW"
+      ],
+      "explanation": "The design includes six 33 MW units and one 8 MW unit. Counting the smaller unit gives 198 + 8 = 206 MW."
+    },
+    "hi": {
+      "stem": "शाहपुरकंडी के दोनों बिजलीघरों की कुल प्रस्तावित उत्पादन क्षमता कितनी है?",
+      "options": [
+        "600 मेगावाट",
+        "107 मेगावाट",
+        "206 मेगावाट",
+        "198 मेगावाट"
+      ],
+      "explanation": "योजना में 33 मेगावाट की छह और 8 मेगावाट की एक इकाई है। छोटी इकाई जोड़ने पर 198 + 8 = 206 मेगावाट मिलते हैं।"
+    },
+    "pa": {
+      "stem": "ਸ਼ਾਹਪੁਰਕੰਡੀ ਦੇ ਦੋਵਾਂ ਬਿਜਲੀ ਘਰਾਂ ਦੀ ਯੋਜਨਾ ਅਨੁਸਾਰ ਕੁੱਲ ਸਮਰੱਥਾ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "600 ਮੈਗਾਵਾਟ",
+        "107 ਮੈਗਾਵਾਟ",
+        "206 ਮੈਗਾਵਾਟ",
+        "198 ਮੈਗਾਵਾਟ"
+      ],
+      "explanation": "ਯੋਜਨਾ ਵਿੱਚ 33 ਮੈਗਾਵਾਟ ਦੀਆਂ ਛੇ ਤੇ 8 ਮੈਗਾਵਾਟ ਦੀ ਇੱਕ ਇਕਾਈ ਹੈ। ਛੋਟੀ ਇਕਾਈ ਜੋੜ ਕੇ 198 + 8 = 206 ਮੈਗਾਵਾਟ ਬਣਦੇ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 604,
+    "ql": 33,
+    "difficulty": "Hard",
+    "sources": [
+      "ps",
+      "rs"
+    ],
+    "aliases": [
+      "033",
+      "036"
+    ],
+    "en": {
+      "stem": "In what order does water released from the Ravi storage dam pass the following sites downstream?",
+      "options": [
+        "Ranjit Sagar → Madhopur → Shahpurkandi",
+        "Ranjit Sagar → Shahpurkandi → Madhopur",
+        "Madhopur → Shahpurkandi → Ranjit Sagar",
+        "Shahpurkandi → Ranjit Sagar → Madhopur"
+      ],
+      "explanation": "Ranjit Sagar stores the water. Shahpurkandi regulates the releases before the water reaches Madhopur Headworks."
+    },
+    "hi": {
+      "stem": "रावी के भंडारण बाँध से पानी बहाव की दिशा में किन स्थानों से किस क्रम में गुज़रता है?",
+      "options": [
+        "रणजीत सागर → माधोपुर → शाहपुरकंडी",
+        "रणजीत सागर → शाहपुरकंडी → माधोपुर",
+        "माधोपुर → शाहपुरकंडी → रणजीत सागर",
+        "शाहपुरकंडी → रणजीत सागर → माधोपुर"
+      ],
+      "explanation": "रणजीत सागर पानी जमा करता है। माधोपुर हेडवर्क्स तक पहुँचने से पहले शाहपुरकंडी में इसका बहाव नियंत्रित होता है।"
+    },
+    "pa": {
+      "stem": "ਰਾਵੀ ਦੇ ਭੰਡਾਰਨ ਡੈਮ ਤੋਂ ਛੱਡਿਆ ਪਾਣੀ ਵਹਾਅ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ ਕਿਹੜੇ ਕ੍ਰਮ ਅਨੁਸਾਰ ਇਨ੍ਹਾਂ ਥਾਵਾਂ ਤੋਂ ਲੰਘਦਾ ਹੈ?",
+      "options": [
+        "ਰਣਜੀਤ ਸਾਗਰ → ਮਾਧੋਪੁਰ → ਸ਼ਾਹਪੁਰਕੰਡੀ",
+        "ਰਣਜੀਤ ਸਾਗਰ → ਸ਼ਾਹਪੁਰਕੰਡੀ → ਮਾਧੋਪੁਰ",
+        "ਮਾਧੋਪੁਰ → ਸ਼ਾਹਪੁਰਕੰਡੀ → ਰਣਜੀਤ ਸਾਗਰ",
+        "ਸ਼ਾਹਪੁਰਕੰਡੀ → ਰਣਜੀਤ ਸਾਗਰ → ਮਾਧੋਪੁਰ"
+      ],
+      "explanation": "ਰਣਜੀਤ ਸਾਗਰ ਵਿੱਚ ਪਾਣੀ ਜਮ੍ਹਾਂ ਹੁੰਦਾ ਹੈ। ਮਾਧੋਪੁਰ ਹੈੱਡਵਰਕਸ ਤੱਕ ਪਹੁੰਚਣ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਾਹਪੁਰਕੰਡੀ ਵਿਖੇ ਇਸ ਦਾ ਵਹਾਅ ਕਾਬੂ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 605,
+    "ql": 33,
+    "difficulty": "Medium",
+    "sources": [
+      "sh"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "What is the planned length of the hydel channel on the left bank of the Ravi at Shahpurkandi?",
+      "options": [
+        "7.70 km",
+        "22.55 km",
+        "16.76 km",
+        "12.88 km"
+      ],
+      "explanation": "The design provides for a 7.70 km channel to carry water to the power houses. This is the length of the channel, measured along its route."
+    },
+    "hi": {
+      "stem": "शाहपुरकंडी में रावी के बाएँ किनारे पर प्रस्तावित विद्युत नहर की लंबाई कितनी है?",
+      "options": [
+        "7.70 किमी",
+        "22.55 किमी",
+        "16.76 किमी",
+        "12.88 किमी"
+      ],
+      "explanation": "योजना में बिजलीघरों तक पानी पहुँचाने के लिए 7.70 किमी लंबी नहर है। यह लंबाई नहर के रास्ते के अनुसार है।"
+    },
+    "pa": {
+      "stem": "ਸ਼ਾਹਪੁਰਕੰਡੀ ਵਿਖੇ ਰਾਵੀ ਦੇ ਖੱਬੇ ਕੰਢੇ ’ਤੇ ਬਿਜਲੀ ਬਣਾਉਣ ਲਈ ਬਣਾਈ ਜਾਣ ਵਾਲੀ ਨਹਿਰ ਦੀ ਲੰਬਾਈ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "7.70 ਕਿਲੋਮੀਟਰ",
+        "22.55 ਕਿਲੋਮੀਟਰ",
+        "16.76 ਕਿਲੋਮੀਟਰ",
+        "12.88 ਕਿਲੋਮੀਟਰ"
+      ],
+      "explanation": "ਯੋਜਨਾ ਵਿੱਚ ਬਿਜਲੀ ਘਰਾਂ ਤੱਕ ਪਾਣੀ ਪਹੁੰਚਾਉਣ ਲਈ 7.70 ਕਿਲੋਮੀਟਰ ਲੰਮੀ ਨਹਿਰ ਹੈ। ਇਹ ਲੰਬਾਈ ਨਹਿਰ ਦੇ ਰਸਤੇ ਮੁਤਾਬਕ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 606,
+    "ql": 33,
+    "difficulty": "Hard",
+    "sources": [
+      "rs"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In which year was the fourth generating unit at Ranjit Sagar commissioned?",
+      "options": [
+        "1995",
+        "1988",
+        "2008",
+        "2000"
+      ],
+      "explanation": "The fourth unit entered service on 15 September 2000, completing the installation of four 150 MW units."
+    },
+    "hi": {
+      "stem": "रणजीत सागर की चौथी उत्पादन इकाई किस वर्ष चालू हुई?",
+      "options": [
+        "1995",
+        "1988",
+        "2008",
+        "2000"
+      ],
+      "explanation": "चौथी इकाई 15 सितंबर 2000 को चालू हुई। इसके साथ 150 मेगावाट की चारों इकाइयाँ चालू हो गईं।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਾਗਰ ਦੀ ਚੌਥੀ ਉਤਪਾਦਨ ਇਕਾਈ ਕਿਹੜੇ ਸਾਲ ਚਾਲੂ ਹੋਈ?",
+      "options": [
+        "1995",
+        "1988",
+        "2008",
+        "2000"
+      ],
+      "explanation": "ਚੌਥੀ ਇਕਾਈ 15 ਸਤੰਬਰ 2000 ਨੂੰ ਚਾਲੂ ਹੋਈ। ਇਸ ਨਾਲ 150 ਮੈਗਾਵਾਟ ਦੀਆਂ ਚਾਰੇ ਇਕਾਈਆਂ ਚਾਲੂ ਹੋ ਗਈਆਂ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 607,
+    "ql": 33,
+    "difficulty": "Medium",
+    "sources": [
+      "ps"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "When did Shahpurkandi receive National Project status?",
+      "options": [
+        "2000",
+        "2014",
+        "2008",
+        "2018"
+      ],
+      "explanation": "The Union government granted this status in February 2008. The designation concerned project funding, separate from power generation."
+    },
+    "hi": {
+      "stem": "शाहपुरकंडी को राष्ट्रीय परियोजना का दर्जा किस वर्ष मिला?",
+      "options": [
+        "2000",
+        "2014",
+        "2008",
+        "2018"
+      ],
+      "explanation": "केंद्र ने फ़रवरी 2008 में यह दर्जा दिया। इसका संबंध परियोजना की वित्तीय सहायता से था, बिजली उत्पादन शुरू होने से नहीं।"
+    },
+    "pa": {
+      "stem": "ਸ਼ਾਹਪੁਰਕੰਡੀ ਨੂੰ ਕੌਮੀ ਪ੍ਰਾਜੈਕਟ ਦਾ ਦਰਜਾ ਕਿਹੜੇ ਸਾਲ ਮਿਲਿਆ?",
+      "options": [
+        "2000",
+        "2014",
+        "2008",
+        "2018"
+      ],
+      "explanation": "ਕੇਂਦਰ ਨੇ ਫ਼ਰਵਰੀ 2008 ਵਿੱਚ ਇਹ ਦਰਜਾ ਦਿੱਤਾ। ਇਸ ਦਾ ਸਬੰਧ ਪ੍ਰਾਜੈਕਟ ਦੀ ਮਾਲੀ ਮਦਦ ਨਾਲ ਸੀ, ਬਿਜਲੀ ਉਤਪਾਦਨ ਸ਼ੁਰੂ ਹੋਣ ਨਾਲ ਨਹੀਂ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 608,
+    "ql": 33,
+    "difficulty": "Easy",
+    "sources": [
+      "rs"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "How high is Ranjit Sagar Dam above the Ravi riverbed?",
+      "options": [
+        "55.5 m",
+        "135 m",
+        "167.64 m",
+        "225.55 m"
+      ],
+      "explanation": "The dam rises 135 m above the riverbed. A measurement from the deepest foundation would also include the portion below the bed."
+    },
+    "hi": {
+      "stem": "रावी के तल से रणजीत सागर बाँध की ऊँचाई कितनी है?",
+      "options": [
+        "55.5 मीटर",
+        "135 मीटर",
+        "167.64 मीटर",
+        "225.55 मीटर"
+      ],
+      "explanation": "नदी के तल से बाँध की ऊँचाई 135 मीटर है। सबसे गहरी नींव से मापने पर तल के नीचे का हिस्सा भी जुड़ेगा।"
+    },
+    "pa": {
+      "stem": "ਰਾਵੀ ਦੇ ਤਲ ਤੋਂ ਰਣਜੀਤ ਸਾਗਰ ਡੈਮ ਦੀ ਉਚਾਈ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "55.5 ਮੀਟਰ",
+        "135 ਮੀਟਰ",
+        "167.64 ਮੀਟਰ",
+        "225.55 ਮੀਟਰ"
+      ],
+      "explanation": "ਦਰਿਆ ਦੇ ਤਲ ਤੋਂ ਡੈਮ ਦੀ ਉਚਾਈ 135 ਮੀਟਰ ਹੈ। ਸਭ ਤੋਂ ਡੂੰਘੀ ਨੀਂਹ ਤੋਂ ਮਾਪਣ ਨਾਲ ਤਲ ਹੇਠਲਾ ਹਿੱਸਾ ਵੀ ਜੁੜੇਗਾ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 609,
+    "ql": 33,
+    "difficulty": "Hard",
+    "sources": [
+      "sh2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "How much of Shahpurkandi’s planned capacity is assigned to Power House I?",
+      "options": [
+        "99 MW",
+        "206 MW",
+        "198 MW",
+        "107 MW"
+      ],
+      "explanation": "Power House I has three 33 MW units in the design. Their 99 MW excludes the 8 MW unit assigned to Power House II."
+    },
+    "hi": {
+      "stem": "शाहपुरकंडी की प्रस्तावित क्षमता में बिजलीघर संख्या I का हिस्सा कितना है?",
+      "options": [
+        "99 मेगावाट",
+        "206 मेगावाट",
+        "198 मेगावाट",
+        "107 मेगावाट"
+      ],
+      "explanation": "पहले बिजलीघर में 33 मेगावाट की तीन इकाइयाँ प्रस्तावित हैं। इनकी क्षमता 99 मेगावाट है। 8 मेगावाट की इकाई दूसरे बिजलीघर में है।"
+    },
+    "pa": {
+      "stem": "ਸ਼ਾਹਪੁਰਕੰਡੀ ਦੀ ਯੋਜਨਾ ਅਨੁਸਾਰ ਬਿਜਲੀ ਘਰ ਨੰਬਰ I ਦੀ ਸਮਰੱਥਾ ਕਿੰਨੀ ਹੈ?",
+      "options": [
+        "99 ਮੈਗਾਵਾਟ",
+        "206 ਮੈਗਾਵਾਟ",
+        "198 ਮੈਗਾਵਾਟ",
+        "107 ਮੈਗਾਵਾਟ"
+      ],
+      "explanation": "ਪਹਿਲੇ ਬਿਜਲੀ ਘਰ ਵਿੱਚ 33 ਮੈਗਾਵਾਟ ਦੀਆਂ ਤਿੰਨ ਇਕਾਈਆਂ ਦੀ ਯੋਜਨਾ ਹੈ। ਇਨ੍ਹਾਂ ਦੀ ਸਮਰੱਥਾ 99 ਮੈਗਾਵਾਟ ਹੈ। 8 ਮੈਗਾਵਾਟ ਦੀ ਇਕਾਈ ਦੂਜੇ ਬਿਜਲੀ ਘਰ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 701,
+    "ql": 34,
+    "difficulty": "Easy",
+    "sources": [
+      "mg",
+      "gov"
+    ],
+    "aliases": [
+      "037"
+    ],
+    "en": {
+      "stem": "Which body operates and maintains both the Bhakra–Nangal and Beas project works?",
+      "options": [
+        "Beas Construction Board",
+        "Bhakra Beas Management Board",
+        "Central Water Commission",
+        "Punjab State Power Corporation Limited"
+      ],
+      "explanation": "The Bhakra Beas Management Board manages the combined works. The Beas Construction Board transferred the completed Beas works to its predecessor."
+    },
+    "hi": {
+      "stem": "भाखड़ा–नंगल और ब्यास दोनों परियोजनाओं के संचालन और रखरखाव का दायित्व किसका है?",
+      "options": [
+        "ब्यास निर्माण बोर्ड",
+        "भाखड़ा ब्यास प्रबंध बोर्ड",
+        "केंद्रीय जल आयोग",
+        "पंजाब स्टेट पावर कॉरपोरेशन लिमिटेड"
+      ],
+      "explanation": "भाखड़ा ब्यास प्रबंध बोर्ड दोनों परियोजनाएँ सँभालता है। ब्यास निर्माण बोर्ड ने पूरे हो चुके काम पहले के भाखड़ा प्रबंध बोर्ड को सौंपे थे।"
+    },
+    "pa": {
+      "stem": "ਭਾਖੜਾ–ਨੰਗਲ ਤੇ ਬਿਆਸ ਦੋਵਾਂ ਪ੍ਰਾਜੈਕਟਾਂ ਨੂੰ ਚਲਾਉਣ ਤੇ ਉਨ੍ਹਾਂ ਦੀ ਸਾਂਭ-ਸੰਭਾਲ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕਿਸ ਦੀ ਹੈ?",
+      "options": [
+        "ਬਿਆਸ ਉਸਾਰੀ ਬੋਰਡ",
+        "ਭਾਖੜਾ ਬਿਆਸ ਪ੍ਰਬੰਧ ਬੋਰਡ",
+        "ਕੇਂਦਰੀ ਜਲ ਕਮਿਸ਼ਨ",
+        "ਪੰਜਾਬ ਸਟੇਟ ਪਾਵਰ ਕਾਰਪੋਰੇਸ਼ਨ ਲਿਮਿਟਡ"
+      ],
+      "explanation": "ਭਾਖੜਾ ਬਿਆਸ ਪ੍ਰਬੰਧ ਬੋਰਡ ਦੋਵੇਂ ਪ੍ਰਾਜੈਕਟ ਸੰਭਾਲਦਾ ਹੈ। ਬਿਆਸ ਉਸਾਰੀ ਬੋਰਡ ਨੇ ਮੁਕੰਮਲ ਕੰਮ ਪਹਿਲਾਂ ਵਾਲੇ ਭਾਖੜਾ ਪ੍ਰਬੰਧ ਬੋਰਡ ਨੂੰ ਸੌਂਪੇ ਸਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 702,
+    "ql": 34,
+    "difficulty": "Medium",
+    "sources": [
+      "mg"
+    ],
+    "aliases": [
+      "GAP-675"
+    ],
+    "en": {
+      "stem": "In which year did the Bhakra Management Board take over operation of Bhakra–Nangal?",
+      "options": [
+        "1966",
+        "1963",
+        "1976",
+        "1967"
+      ],
+      "explanation": "The handover took effect on 1 October 1967, after Punjab’s reorganisation in 1966."
+    },
+    "hi": {
+      "stem": "भाखड़ा प्रबंध बोर्ड ने भाखड़ा–नंगल का संचालन किस वर्ष सँभाला?",
+      "options": [
+        "1966",
+        "1963",
+        "1976",
+        "1967"
+      ],
+      "explanation": "1966 में पंजाब के पुनर्गठन के बाद 1 अक्तूबर 1967 से बोर्ड ने काम सँभाला।"
+    },
+    "pa": {
+      "stem": "ਭਾਖੜਾ ਪ੍ਰਬੰਧ ਬੋਰਡ ਨੇ ਭਾਖੜਾ–ਨੰਗਲ ਨੂੰ ਚਲਾਉਣ ਦਾ ਕੰਮ ਕਿਹੜੇ ਸਾਲ ਸੰਭਾਲਿਆ?",
+      "options": [
+        "1966",
+        "1963",
+        "1976",
+        "1967"
+      ],
+      "explanation": "1966 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਪੁਨਰਗਠਨ ਮਗਰੋਂ ਬੋਰਡ ਨੇ 1 ਅਕਤੂਬਰ 1967 ਨੂੰ ਕੰਮ ਸੰਭਾਲਿਆ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 703,
+    "ql": 34,
+    "difficulty": "Medium",
+    "sources": [
+      "mg"
+    ],
+    "aliases": [
+      "GAP-676"
+    ],
+    "en": {
+      "stem": "In which year was the word ‘Beas’ added to the name of the Bhakra Management Board?",
+      "options": [
+        "1976",
+        "1984",
+        "1971",
+        "1967"
+      ],
+      "explanation": "The transfer of Beas works expanded the board’s responsibilities. Its new name took effect on 15 May 1976."
+    },
+    "hi": {
+      "stem": "भाखड़ा प्रबंध बोर्ड के नाम में ‘ब्यास’ शब्द किस वर्ष जुड़ा?",
+      "options": [
+        "1976",
+        "1984",
+        "1971",
+        "1967"
+      ],
+      "explanation": "ब्यास परियोजना के काम मिलने से बोर्ड की ज़िम्मेदारी बढ़ी। नया नाम 15 मई 1976 से लागू हुआ।"
+    },
+    "pa": {
+      "stem": "ਭਾਖੜਾ ਪ੍ਰਬੰਧ ਬੋਰਡ ਦੇ ਨਾਂ ਵਿੱਚ ‘ਬਿਆਸ’ ਸ਼ਬਦ ਕਿਹੜੇ ਸਾਲ ਜੁੜਿਆ?",
+      "options": [
+        "1976",
+        "1984",
+        "1971",
+        "1967"
+      ],
+      "explanation": "ਬਿਆਸ ਪ੍ਰਾਜੈਕਟ ਦੇ ਕੰਮ ਮਿਲਣ ਨਾਲ ਬੋਰਡ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਵਧੀ। ਨਵਾਂ ਨਾਂ 15 ਮਈ 1976 ਤੋਂ ਲਾਗੂ ਹੋਇਆ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 704,
+    "ql": 34,
+    "difficulty": "Hard",
+    "sources": [
+      "mg"
+    ],
+    "aliases": [
+      "CP001-Q072"
+    ],
+    "en": {
+      "stem": "Which section of the Punjab Reorganisation Act, 1966 provided for transfer of the completed Beas works to the Bhakra Management Board?",
+      "options": [
+        "82",
+        "79",
+        "80",
+        "78"
+      ],
+      "explanation": "Section 80 deals with the Beas Project. It provided for handing over the completed works for management."
+    },
+    "hi": {
+      "stem": "पंजाब पुनर्गठन अधिनियम, 1966 की किस धारा में ब्यास परियोजना के पूरे हो चुके काम भाखड़ा प्रबंध बोर्ड को सौंपने का प्रावधान था?",
+      "options": [
+        "82",
+        "79",
+        "80",
+        "78"
+      ],
+      "explanation": "धारा 80 ब्यास परियोजना से संबंधित है। इसमें पूरे हो चुके काम प्रबंधन के लिए सौंपने का प्रावधान था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪੁਨਰਗਠਨ ਕਾਨੂੰਨ, 1966 ਦੀ ਕਿਹੜੀ ਧਾਰਾ ਹੇਠ ਬਿਆਸ ਪ੍ਰਾਜੈਕਟ ਦੇ ਮੁਕੰਮਲ ਕੰਮ ਭਾਖੜਾ ਪ੍ਰਬੰਧ ਬੋਰਡ ਨੂੰ ਸੌਂਪਣ ਦੀ ਵਿਵਸਥਾ ਸੀ?",
+      "options": [
+        "82",
+        "79",
+        "80",
+        "78"
+      ],
+      "explanation": "ਧਾਰਾ 80 ਬਿਆਸ ਪ੍ਰਾਜੈਕਟ ਨਾਲ ਸਬੰਧਤ ਹੈ। ਇਸ ਹੇਠ ਮੁਕੰਮਲ ਕੰਮ ਸੰਭਾਲ ਲਈ ਬੋਰਡ ਨੂੰ ਸੌਂਪੇ ਜਾਣੇ ਸਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 705,
+    "ql": 34,
+    "difficulty": "Easy",
+    "sources": [
+      "gw"
+    ],
+    "aliases": [
+      "042"
+    ],
+    "en": {
+      "stem": "Which source accounted for the largest share of irrigation in Punjab in the Punjab Economic Survey 2019–20 comparison with India?",
+      "options": [
+        "Other wells",
+        "Tube wells",
+        "Canals",
+        "Tanks"
+      ],
+      "explanation": "The survey put the share of tube wells at 71% for Punjab and 46% for India. The higher figure refers to Punjab."
+    },
+    "hi": {
+      "stem": "पंजाब आर्थिक सर्वेक्षण 2019–20 में भारत से तुलना करते समय पंजाब में सिंचाई का सबसे बड़ा हिस्सा किस स्रोत का था?",
+      "options": [
+        "अन्य कुएँ",
+        "नलकूप",
+        "नहरें",
+        "तालाब"
+      ],
+      "explanation": "सर्वेक्षण में नलकूपों का हिस्सा पंजाब के लिए 71% और पूरे भारत के लिए 46% था। बड़ा आँकड़ा पंजाब का है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਆਰਥਿਕ ਸਰਵੇਖਣ 2019–20 ਵਿੱਚ ਭਾਰਤ ਨਾਲ ਕੀਤੀ ਤੁਲਨਾ ਅਨੁਸਾਰ ਪੰਜਾਬ ਦੀ ਸਿੰਜਾਈ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਡਾ ਹਿੱਸਾ ਕਿਹੜੇ ਸਰੋਤ ਦਾ ਸੀ?",
+      "options": [
+        "ਹੋਰ ਖੂਹ",
+        "ਟਿਊਬਵੈੱਲ",
+        "ਨਹਿਰਾਂ",
+        "ਤਲਾਬ"
+      ],
+      "explanation": "ਸਰਵੇਖਣ ਵਿੱਚ ਟਿਊਬਵੈੱਲਾਂ ਦਾ ਹਿੱਸਾ ਪੰਜਾਬ ਲਈ 71% ਤੇ ਪੂਰੇ ਭਾਰਤ ਲਈ 46% ਸੀ। ਵੱਡਾ ਅੰਕੜਾ ਪੰਜਾਬ ਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 706,
+    "ql": 34,
+    "difficulty": "Easy",
+    "sources": [
+      "wa"
+    ],
+    "aliases": [
+      "GAP-1138"
+    ],
+    "en": {
+      "stem": "Farmers sharing a canal outlet receive water in fixed turns. What is this system called?",
+      "options": [
+        "Desilting",
+        "Drainage",
+        "Canal lining",
+        "Warabandi"
+      ],
+      "explanation": "Warabandi assigns each farmer a time slot. Farmers sharing the outlet use the flow in rotation."
+    },
+    "hi": {
+      "stem": "एक ही मोघे से किसानों को तय बारी के अनुसार पानी मिलता है। यह व्यवस्था क्या कहलाती है?",
+      "options": [
+        "गाद निकालना",
+        "जल निकासी",
+        "नहर पक्की करना",
+        "वाराबंदी"
+      ],
+      "explanation": "वाराबंदी में हर किसान का समय तय होता है। एक ही मोघे का पानी बारी-बारी से मिलता है।"
+    },
+    "pa": {
+      "stem": "ਇੱਕੋ ਮੋਘੇ ਤੋਂ ਕਿਸਾਨਾਂ ਨੂੰ ਮਿੱਥੀ ਵਾਰੀ ਅਨੁਸਾਰ ਪਾਣੀ ਮਿਲਦਾ ਹੈ। ਇਸ ਪ੍ਰਬੰਧ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਗਾਰ ਕੱਢਣੀ",
+        "ਪਾਣੀ ਦੀ ਨਿਕਾਸੀ",
+        "ਨਹਿਰ ਪੱਕੀ ਕਰਨੀ",
+        "ਵਾਰਾਬੰਦੀ"
+      ],
+      "explanation": "ਵਾਰਾਬੰਦੀ ਵਿੱਚ ਹਰ ਕਿਸਾਨ ਦਾ ਸਮਾਂ ਮਿੱਥਿਆ ਹੁੰਦਾ ਹੈ। ਇੱਕੋ ਮੋਘੇ ਦਾ ਪਾਣੀ ਵਾਰੀ ਸਿਰ ਮਿਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 707,
+    "ql": 34,
+    "difficulty": "Medium",
+    "sources": [
+      "kl",
+      "wa"
+    ],
+    "aliases": [
+      "GAP-1139"
+    ],
+    "en": {
+      "stem": "In Punjab’s canal irrigation system, what does the term ‘khal’ denote?",
+      "options": [
+        "Drain",
+        "Field bund",
+        "Field channel",
+        "Canal outlet"
+      ],
+      "explanation": "A khal is the small watercourse that carries water from the canal outlet to the fields. The outlet itself is called a mogha."
+    },
+    "hi": {
+      "stem": "पंजाब की नहर सिंचाई प्रणाली में ‘खाल’ किसे कहते हैं?",
+      "options": [
+        "जल निकासी का नाला",
+        "खेत की मेड़",
+        "खेत की सिंचाई नाली",
+        "नहर का मोघा"
+      ],
+      "explanation": "खाल वह छोटी नाली है जो मोघे से खेतों तक पानी पहुँचाती है। मोघा वह निकास है जहाँ से पानी नहर से निकलता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਨਹਿਰੀ ਸਿੰਜਾਈ ਵਿੱਚ ‘ਖਾਲ’ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਸੇਮ ਨਾਲਾ",
+        "ਖੇਤ ਦੀ ਵੱਟ",
+        "ਖੇਤ ਦੀ ਸਿੰਜਾਈ ਵਾਲੀ ਨਾਲੀ",
+        "ਨਹਿਰ ਦਾ ਮੋਘਾ"
+      ],
+      "explanation": "ਖਾਲ ਉਹ ਛੋਟਾ ਜਲ ਮਾਰਗ ਹੈ ਜੋ ਮੋਘੇ ਤੋਂ ਖੇਤਾਂ ਤੱਕ ਪਾਣੀ ਪਹੁੰਚਾਉਂਦਾ ਹੈ। ਮੋਘਾ ਉਹ ਥਾਂ ਹੈ ਜਿੱਥੋਂ ਪਾਣੀ ਨਹਿਰ ਵਿੱਚੋਂ ਨਿਕਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 708,
+    "ql": 34,
+    "difficulty": "Easy",
+    "sources": [
+      "hl",
+      "a2"
+    ],
+    "aliases": [
+      "GAP-1140"
+    ],
+    "en": {
+      "stem": "Which traditional device raised well water using a continuous chain of pots driven by bullocks?",
+      "options": [
+        "Persian wheel",
+        "Pump set",
+        "Sprinkler",
+        "Tube well"
+      ],
+      "explanation": "In the Persian wheel, pots fill as they dip into the well and empty into a trough at the top."
+    },
+    "hi": {
+      "stem": "बैलों से चलने वाली बर्तनों की लगातार घूमती कतार से कुएँ का पानी किस यंत्र से निकाला जाता था?",
+      "options": [
+        "रहट",
+        "पंप सेट",
+        "फव्वारा",
+        "नलकूप"
+      ],
+      "explanation": "रहट के बर्तन कुएँ में डूबकर भरते हैं और ऊपर पहुँचकर पानी हौदी में उँडेलते हैं।"
+    },
+    "pa": {
+      "stem": "ਬਲਦਾਂ ਦੀ ਮਦਦ ਨਾਲ ਟਿੰਡਾਂ ਦੀ ਮਾਲ੍ਹ ਘੁਮਾ ਕੇ ਖੂਹ ਵਿੱਚੋਂ ਪਾਣੀ ਕੱਢਣ ਵਾਲਾ ਸੰਦ ਕਿਹੜਾ ਸੀ?",
+      "options": [
+        "ਹਲਟ",
+        "ਪੰਪ ਸੈੱਟ",
+        "ਫੁਹਾਰਾ",
+        "ਟਿਊਬਵੈੱਲ"
+      ],
+      "explanation": "ਹਲਟ ਦੀਆਂ ਟਿੰਡਾਂ ਖੂਹ ਵਿੱਚ ਡੁੱਬ ਕੇ ਭਰਦੀਆਂ ਹਨ ਤੇ ਉੱਪਰ ਆ ਕੇ ਪਾਣੀ ਚੁਬੱਚੇ ਵਿੱਚ ਉਲੱਦ ਦਿੰਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 709,
+    "ql": 34,
+    "difficulty": "Hard",
+    "sources": [
+      "ps",
+      "ba",
+      "can",
+      "na"
+    ],
+    "aliases": [
+      "MTF-004",
+      "038"
+    ],
+    "en": {
+      "stem": "Match each canal or channel with its diversion site.\nA. Sirhind Canal\nB. Upper Bari Doab Canal\nC. Ferozepur Feeder\nD. Nangal Hydel Channel\n\n1. Madhopur\n2. Harike\n3. Ropar\n4. Nangal",
+      "options": [
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–4  C–3  D–1",
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–1  C–2  D–4"
+      ],
+      "explanation": "The correct matches are Sirhind Canal — Ropar, Upper Bari Doab Canal — Madhopur, Ferozepur Feeder — Harike, Nangal Hydel Channel — Nangal."
+    },
+    "hi": {
+      "stem": "हर नहर या चैनल को उस स्थान से मिलाइए जहाँ से वह निकलता है।\nA. सरहिंद नहर\nB. अपर बारी दोआब नहर\nC. फ़िरोज़पुर फीडर\nD. नंगल जलविद्युत नहर\n\n1. माधोपुर\n2. हरिके\n3. रोपड़\n4. नंगल",
+      "options": [
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–4  C–3  D–1",
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–1  C–2  D–4"
+      ],
+      "explanation": "सही जोड़ियाँ हैं सरहिंद नहर — रोपड़, अपर बारी दोआब नहर — माधोपुर, फ़िरोज़पुर फीडर — हरिके, नंगल जलविद्युत नहर — नंगल।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਨਹਿਰ ਜਾਂ ਚੈਨਲ ਨੂੰ ਉਸ ਥਾਂ ਨਾਲ ਮਿਲਾਓ ਜਿੱਥੋਂ ਇਹ ਨਿਕਲਦਾ ਹੈ।\nA. ਸਰਹਿੰਦ ਨਹਿਰ\nB. ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ\nC. ਫ਼ਿਰੋਜ਼ਪੁਰ ਫੀਡਰ\nD. ਨੰਗਲ ਹਾਈਡਲ ਚੈਨਲ\n\n1. ਮਾਧੋਪੁਰ\n2. ਹਰੀਕੇ\n3. ਰੋਪੜ\n4. ਨੰਗਲ",
+      "options": [
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–4  C–3  D–1",
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–1  C–2  D–4"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਸਰਹਿੰਦ ਨਹਿਰ — ਰੋਪੜ, ਅੱਪਰ ਬਾਰੀ ਦੁਆਬ ਨਹਿਰ — ਮਾਧੋਪੁਰ, ਫ਼ਿਰੋਜ਼ਪੁਰ ਫੀਡਰ — ਹਰੀਕੇ, ਨੰਗਲ ਹਾਈਡਲ ਚੈਨਲ — ਨੰਗਲ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 710,
+    "ql": 34,
+    "difficulty": "Hard",
+    "sources": [
+      "gov",
+      "mg",
+      "rs"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the start of generation at Ganguwal and Kotla, commissioning of the fourth Ranjit Sagar unit and adoption of the BBMB name with their years.\nA. Ganguwal\nB. Kotla\nC. Ranjit Sagar\nD. Bhakra Beas Management Board\n\n1. 1976\n2. 2000\n3. 1955\n4. 1956",
+      "options": [
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–4  C–2  D–1",
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4"
+      ],
+      "explanation": "The correct matches are Ganguwal — 1955, Kotla — 1956, Ranjit Sagar — 2000, Bhakra Beas Management Board — 1976."
+    },
+    "hi": {
+      "stem": "गंगूवाल और कोटला में उत्पादन की शुरुआत, रणजीत सागर की चौथी इकाई चालू होने और बोर्ड का नाम बदलने का वर्ष मिलाइए।\nA. गंगूवाल\nB. कोटला\nC. रणजीत सागर\nD. भाखड़ा ब्यास प्रबंध बोर्ड\n\n1. 1976\n2. 2000\n3. 1955\n4. 1956",
+      "options": [
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–4  C–2  D–1",
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4"
+      ],
+      "explanation": "सही जोड़ियाँ हैं गंगूवाल — 1955, कोटला — 1956, रणजीत सागर — 2000, भाखड़ा ब्यास प्रबंध बोर्ड — 1976।"
+    },
+    "pa": {
+      "stem": "ਗੰਗੂਵਾਲ ਤੇ ਕੋਟਲਾ ਵਿੱਚ ਉਤਪਾਦਨ ਸ਼ੁਰੂ ਹੋਣ, ਰਣਜੀਤ ਸਾਗਰ ਦੀ ਚੌਥੀ ਇਕਾਈ ਚਾਲੂ ਹੋਣ ਤੇ ਬੋਰਡ ਦਾ ਨਾਂ ਬਦਲਣ ਦੇ ਸਾਲ ਮਿਲਾਓ।\nA. ਗੰਗੂਵਾਲ\nB. ਕੋਟਲਾ\nC. ਰਣਜੀਤ ਸਾਗਰ\nD. ਭਾਖੜਾ ਬਿਆਸ ਪ੍ਰਬੰਧ ਬੋਰਡ\n\n1. 1976\n2. 2000\n3. 1955\n4. 1956",
+      "options": [
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–4  C–2  D–1",
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਗੰਗੂਵਾਲ — 1955, ਕੋਟਲਾ — 1956, ਰਣਜੀਤ ਸਾਗਰ — 2000, ਭਾਖੜਾ ਬਿਆਸ ਪ੍ਰਬੰਧ ਬੋਰਡ — 1976।"
+    },
+    "correctIndex": 1
+  }
+]
