@@ -8,7 +8,33 @@ export const exercises: Exercise[] = [];
 function family(name: string, difficulty: PunjabiDifficulty, count: number, make: (i: number) => Row) {
   exercises.push({ name, difficulty, rows: Array.from({ length: count }, (_, i) => make(i)) });
 }
+// Distinguish homonyms without exposing the language or the answer.
+const senses = new Map([
+  ["ਕੋਟ", "ਪਹਿਨਣ ਵਾਲਾ ਕੱਪੜਾ"], ["ਸਾਲ", "ਬਾਰਾਂ ਮਹੀਨੇ"], ["ਜੂਨ", "ਮਹੀਨਾ"],
+  ["ਜੰਗ", "ਲੜਾਈ"], ["ਸ਼ੇਰ", "ਜੰਗਲੀ ਜਾਨਵਰ"], ["ਸਾਹ", "ਸੁਆਸ"],
+  ["ਸੂਚੀ", "ਨਾਂਵਾਂ ਦੀ ਲੜੀ"], ["ਗੁਲ", "ਫੁੱਲ"], ["ਨੋਟ", "ਕਾਗਜ਼ੀ ਮੁਦਰਾ"],
+  ["ਕਰੰਟ", "ਬਿਜਲੀ ਦਾ ਵਹਾਅ"], ["ਅੰਬ", "ਫਲ"], ["ਜੀਰਾ", "ਮਸਾਲਾ"],
+  ["ਰੱਤ", "ਲਹੂ"], ["ਬੈਂਕ", "ਪੈਸੇ ਜਮ੍ਹਾਂ ਕਰਾਉਣ ਵਾਲੀ ਸੰਸਥਾ"],
+  ["ਤਾਰਾ", "ਅਸਮਾਨ ਵਿੱਚ ਚਮਕਣ ਵਾਲਾ ਪਿੰਡ"], ["ਪਲਾਂਟ", "ਕਾਰਖ਼ਾਨਾ"],
+  ["ਕਾਮ", "ਇੱਛਾ"], ["ਮਤ", "ਰਾਇ"], ["ਸਮਾਨ", "ਬਰਾਬਰ"],
+]);
+function beforeQuestion(stem: string, note: string) {
+  const lines = stem.split("\n");
+  const question = lines.pop()!;
+  if (!lines.length) return note + " " + question;
+  return [...lines, note, question].join("\n");
+}
 function item(stem: string, choices: string[], sources: Fact[], explanation?: string): Row {
+  const hints = sources.flatMap(({ word }) => {
+    const meaning = senses.get(word);
+    return meaning && (stem.includes("‘" + word + "’") || choices.includes(word))
+      ? [word + " (" + meaning + ")"] : [];
+  });
+  const notes: string[] = [];
+  if (hints.length) notes.push("ਸ਼ਬਦਾਂ ਦੇ ਅਰਥ — " + hints.sort().join(", ") + "।");
+  if (sources.some((x) => x.word === "ਤਾਰਾ" || x.word === "ਊਠ"))
+    notes.push("ਪੁਸਤਕ «ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਦਾ ਵਿਆਕਰਣ» ਦੀ ਸਾਰਣੀ ਅਨੁਸਾਰ ਉੱਤਰ ਦਿਓ।");
+  if (notes.length) stem = beforeQuestion(stem, notes.join(" "));
   return { stem, choices, sources, explanation: explanation ?? sources.map((x) => x.note).join("\n") };
 }
 const at = <T>(a: T[], i: number) => a[i % a.length]!;
@@ -23,7 +49,7 @@ const base = (i: number) => at(inherited, i);
 const pair = (a: string, b: string) => a + " / " + b;
 const mapPair = (a: Fact, b: Fact) => a.origin + " — " + b.word;
 const cause = (a: Fact) =>
-  a.kind === "ਤਦਭਵ" && a.origin !== "ਸੰਸਕ੍ਰਿਤ" ? "‘" + a.word + "’ ‘" + a.origin + "’ ਦਾ ਤਦਭਵ ਰੂਪ ਹੈ।" : a.note;
+  a.ref.endsWith("#page=30") ? a.note : a.kind === "ਤਦਭਵ" && a.origin !== "ਸੰਸਕ੍ਰਿਤ" ? "‘" + a.word + "’ ‘" + a.origin + "’ ਦਾ ਤਦਭਵ ਰੂਪ ਹੈ।" : a.note;
 const explain = (a: Fact[]) => a.map(cause).join("\n");
 const both = (a: string, b: string, c: string, d: string) => [pair(a, b), pair(c, b), pair(a, d), pair(c, d)];
 const different = (s: string, all: string[], i: number) =>
@@ -345,7 +371,7 @@ function statements(one: string, two: string, i: number, xs: Fact[]) {
     "ਕਥਨ ੧. " + one + "।\nਕਥਨ ੨. " + two + "।\nਕਿਹੜਾ ਨਿਰਣਾ ਸਹੀ ਹੈ?",
     first(verdicts[i % 4]!, verdicts),
     xs,
-    explain(xs),
+    explain(xs) + "\n" + ["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ।", "ਸਿਰਫ਼ ਪਹਿਲਾ ਕਥਨ ਸਹੀ ਹੈ।", "ਸਿਰਫ਼ ਦੂਜਾ ਕਥਨ ਸਹੀ ਹੈ।", "ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ।"][i % 4]!,
   );
 }
 family("ਵਰਗਾਂ ਬਾਰੇ ਕਥਨ", "Hard", 32, (i) => {
@@ -376,7 +402,9 @@ family("ਵਰਗ ਤੇ ਭਾਸ਼ਾ ਦੀ ਪਰਖ", "Hard", 32, (i) => {
 
 import { indexed, attributed, morePairs } from "./authorities";
 // Spread the reference lists across seeds instead of walking one language at a time.
-const pool = shuffle(indexed, 2301);
+const roots = [...inherited, ...morePairs];
+const byWord = new Map(roots.map((x) => [x.word, x]));
+const pool = shuffle(indexed.map((x) => byWord.get(x.word) ?? x), 2301);
 const textbooks = shuffle(attributed, 2302);
 family("ਸ਼ਬਦਾਂ ਦੀ ਉਤਪਤੀ ਅਤੇ ਪੁਸਤਕੀ ਵੰਡ", "Easy", 640, (i) => {
   if (i >= pool.length) {
@@ -420,6 +448,16 @@ family("ਦੋ ਵਰਗਾਂ ਦਾ ਮਿਲਾਨ", "Hard", pool.length, (i)
     [a, b],
   );
 });
+const sourceLabels = languages.slice(0, 3);
+const convention = "ਇਸ ਵੰਡ ਵਿੱਚ ਅਰਬੀ ਮੂਲ ਦੇ ਸ਼ਬਦਾਂ ਨੂੰ ਅਰਬੀ ਵਿੱਚ ਗਿਣੋ, ਭਾਵੇਂ ਉਹ ਫ਼ਾਰਸੀ ਰਾਹੀਂ ਆਏ ਹੋਣ।";
+function languageNote(xs: Fact[]) {
+  const notes = [convention];
+  if (xs.some((x) => x.word === "ਜਨਵਰੀ" || x.word === "ਫ਼ਰਵਰੀ"))
+    notes.push("ਮਹੀਨੇ ਦੇ ਨਾਂ ਲਈ ਹਿੰਦੀ ਤੋਂ ਪਹਿਲਾਂ ਵਾਲੀ ਭਾਸ਼ਾ ਗਿਣੋ।");
+  if (xs.some((x) => x.word === "ਰਿਕਸ਼ਾ"))
+    notes.push("ਰਿਕਸ਼ਾ ਲਈ ਉਹ ਭਾਸ਼ਾ ਗਿਣੋ ਜਿਸ ਰਾਹੀਂ ਇਹ ਸ਼ਬਦ ਪੰਜਾਬੀ ਵਿੱਚ ਆਇਆ।");
+  return notes.join(" ");
+}
 const claims = shuffle(pool, 2601);
 family("ਦੋ ਵਰਗੀਕਰਨਾਂ ਦੀ ਜਾਂਚ", "Hard", pool.length, (i) => {
   const a = claims[i]!,
@@ -428,13 +466,12 @@ family("ਦੋ ਵਰਗੀਕਰਨਾਂ ਦੀ ਜਾਂਚ", "Hard", pool.le
     if (x.kind !== classes[3])
       return "‘" + x.word + "’ " + (ok ? x.kind : different(x.kind, classes, j)) + " ਹੈ";
     // Test Arabic origin separately from Persian transmission.
-    const options = x.origin === "ਅਰਬੀ" ? ["ਅਰਬੀ", "ਪੁਰਤਗਾਲੀ", "ਅੰਗਰੇਜ਼ੀ"] : ["ਫ਼ਾਰਸੀ", "ਪੁਰਤਗਾਲੀ", "ਅੰਗਰੇਜ਼ੀ"];
-    const lang = ok ? x.origin : different(x.origin, options, j);
-    return (
-      "‘" + x.word + "’ " + (x.origin === "ਅਰਬੀ" ? "ਦਾ ਮੂਲ " + lang + " ਹੈ" : lang + " ਰਾਹੀਂ ਪੰਜਾਬੀ ਵਿੱਚ ਆਇਆ ਹੈ")
-    );
+    const lang = ok ? x.origin : different(x.origin, sourceLabels, j);
+    return "‘" + x.word + "’ ਨੂੰ " + lang + " ਸ਼ਬਦਾਂ ਵਿੱਚ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ";
   };
-  return statements(describe(a, i % 4 < 2, i), describe(b, i % 2 === 0, Math.floor(i / 4)), i, [a, b]);
+  const row = statements(describe(a, i % 4 < 2, i), describe(b, i % 2 === 0, Math.floor(i / 4)), i, [a, b]);
+  if ([a, b].some((x) => x.kind === classes[3])) row.stem = beforeQuestion(row.stem, languageNote([a, b]));
+  return row;
 });
 for (const reverse of [false, true]) {
   family(
@@ -453,3 +490,33 @@ for (const reverse of [false, true]) {
     },
   );
 }
+
+import { sentences } from "./sentences";
+family("ਵਾਕ ਲਈ ਸ਼ਬਦ ਅਤੇ ਉਸ ਦਾ ਮੂਲ", "Medium", roots.length, (i) => {
+  const a = roots[i]!;
+  const [sentence, alternative] = sentences.get(a.word)!;
+  const b = byWord.get(alternative)!;
+  return item(
+    "“" + sentence + "”\nਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁਕਵਾਂ ਪੰਜਾਬੀ ਸ਼ਬਦ ਅਤੇ ਉਸ ਦਾ ਸੰਸਕ੍ਰਿਤ ਮੂਲ ਚੁਣੋ।",
+    both(a.word, a.origin, b.word, b.origin),
+    [a, b],
+    sentence.replace("___", "‘" + a.word + "’") + "\n" + cause(a) + " " + cause(b),
+  );
+});
+
+const borrowed = pool.filter((x) => x.kind === classes[3]);
+const byLanguage = sourceLabels.map((lang) => borrowed.filter((x) => x.origin === lang));
+family("ਇੱਕੋ ਭਾਸ਼ਾ ਦੇ ਸ਼ਬਦ", "Medium", borrowed.length, (i) => {
+  const a = borrowed[i]!;
+  const own = byLanguage.find((xs) => xs.includes(a))!;
+  const b = at(own, own.indexOf(a) + 13);
+  const [left, right] = byLanguage.filter((xs) => xs !== own) as [Fact[], Fact[]];
+  const others = [at(left, i), at(right, i + 17), at(i % 2 ? left : right, i + 34)];
+  return item(
+    languageNote([a, b, ...others]) + " ‘" + a.word + "’ ਅਤੇ ਕਿਹੜਾ ਹੋਰ ਸ਼ਬਦ ਇੱਕੋ ਭਾਸ਼ਾ ਦੀ ਸੂਚੀ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
+    words([b, ...others]),
+    [a, b, ...others],
+    "‘" + a.word + "’ ਅਤੇ ‘" + b.word + "’ ਦੋਵੇਂ " + a.origin + " ਦੀ ਸੂਚੀ ਵਿੱਚ ਹਨ।\n" +
+      others.map((x) => "‘" + x.word + "’ — " + x.origin).join("। ") + "।",
+  );
+});

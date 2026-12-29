@@ -1,6 +1,6 @@
 # CP020 · ਸ਼ਬਦਾਂ ਦੀ ਉਤਪਤੀ
 
-Revision 2 replaces the supplement's 60 prompts. F01–03 retain their selectors and difficulty levels. Old seeds can produce new material. Saved records are unchanged. Every new candidate requires manual review.
+Revision 2.2 replaces the supplement's 60 prompts. F01–03 retain their selectors and difficulty levels. Old seeds can produce new material. Saved records are unchanged. Every new candidate requires manual review.
 
 | Families | Skills | Prompts |
 |---|---|---:|
@@ -15,8 +15,10 @@ Revision 2 replaces the supplement's 60 prompts. F01–03 retain their selectors
 | F24 | Find another example of the same class | 620 |
 | F25–26 | Paired classification and two-claim reasoning | 1,240 |
 | F27–28 | Additional historical pairs in both directions | 160 |
+| F29 | Complete a sentence and select the corresponding Sanskrit form | 112 |
+| F30 | Match loans by source language | 292 |
 
-There are 824 Easy, 956 Medium and 1,560 Hard prompts. The 3,340 distinct stems reuse 806 vocabulary records to test different skills. For example, F08 asks for the Punjabi descendant of ਹਸਤ, F09 reverses the direction and F18 requires matching three roots. Option permutations add no capacity.
+There are 824 Easy, 1,360 Medium and 1,560 Hard prompts. The 3,744 distinct stems reuse 806 vocabulary records to test different skills. For example, F08 asks for the Punjabi descendant of ਹਸਤ, F09 reverses the direction and F18 requires matching three roots. Option permutations add no capacity.
 
 ## Reference check · 28 December 2026
 
@@ -48,6 +50,18 @@ The 640 additions appear in [references.ts](./references.ts). Each index group s
 | Turkish | 8 |
 | French, Russian and Tibetan | 4 |
 
-The 620 general additions cover Sanskrit borrowing, Sanskrit inheritance, Arabic derivation and borrowing from Classical Persian or English. The Persian and English categories describe transmission. An Arabic etymon may also have a Persian intermediary. F26 keeps those questions separate. The remaining 20 additions ask specifically about textbook lists. See [LPU Punjabi I, chapter 5, printed page 23](https://ebooks.lpude.in/arts/ba/year_1/DPBI101_PUNJABI-I.pdf#page=30) and the foreign-language tables in the grammar book above. For example, ਇੱਟ is tested only under the named LPU classification. This convention avoids treating conflicting accounts as universal. Dictionary categories can change after the review date.
+The 620 general additions cover Sanskrit borrowing, Sanskrit inheritance, Arabic derivation and borrowing from Classical Persian or English. The Persian and English categories use the classroom source conventions below. An Arabic etymon may also have a Persian intermediary. F26 keeps those questions separate. The remaining 20 additions ask specifically about textbook lists. See [LPU Punjabi I, chapter 5, printed page 23](https://ebooks.lpude.in/arts/ba/year_1/DPBI101_PUNJABI-I.pdf#page=30) and the foreign-language tables in the grammar book above. For example, ਇੱਟ is tested only under the named LPU classification. This convention avoids treating conflicting accounts as universal. Dictionary categories can change after the review date.
 
 Selection prefers unused authority IDs across the current batch, then unseen primary targets, then any unused question. Only the vocabulary preference can relax. Exact question history applies across batches when supplied. Authority IDs track the teaching records, not every incidental word in a sentence. Tests include 48 batches of 50, wraparound and complete exhaustion. These are review candidates. Independent linguistic approval remains pending.
+
+## Context and language exercises · revision 2.2
+
+F29 uses one authored sentence per historical pair. Each option combines a Punjabi word with a Sanskrit form. Both words occur twice, so completing the sentence alone cannot identify the answer. F30 covers all 292 additional loans grouped under Arabic, Persian and English. The grouping follows the convention above. F26 uses the same wording for all three language labels. The existing 80 additional root mappings also inform explanations in F23–26.
+
+The vocabulary count remains 806. These exercises are original practice items. They carry no claim of prior exam use or independent linguistic sign-off. F26 wording changes can affect matching against saved exclusions from older versions.
+
+## Source and wording review · 29 December 2026
+
+- The 112 Sanskrit pairs were checked against Punjabi dictionary headwords and the [grammar table on printed page 8](https://pa.wikisource.org/wiki/ਪੰਨਾ:ਪੰਜਾਬੀ_ਭਾਸ਼ਾ_ਦਾ_ਵਿਆਕਰਣ.pdf/30). Sanskrit is presented in classroom Gurmukhi. The table governs ਤਾਰਾ and ਊਠ. For the star the table gives तारका, transcribed ਤਾਰਕਾ. The [dictionary](https://en.wiktionary.org/wiki/ਤਾਰਾ#Punjabi) gives a different history for the astronomical sense and lists तारक for a swimmer. Do not generalize the table's mapping to every sense. For ਦਹੀਂ compare the [Prakrit intermediate form](https://en.wiktionary.org/wiki/𑀤𑀳𑀺𑀅).
+- For 603 of the 620 general additions, the headword appears in the cited dictionary category across its paginated listings. The other 17 were reviewed via the grammar tables or individual entries. This is evidence for the category, not independent proof of every derivation. For the two Hindi-mediated month names see [ਜਨਵਰੀ](https://en.wiktionary.org/wiki/ਜਨਵਰੀ#Punjabi) and [ਫ਼ਰਵਰੀ](https://en.wiktionary.org/wiki/ਫ਼ਰਵਰੀ#Punjabi). For ਰਿਕਸ਼ਾ the English transmission category differs from the grammar's Japanese grouping. The exercise specifies the convention. For the coat sense of ਕੋਟ see its [separate borrowing](https://en.wiktionary.org/wiki/ਕੋਟ#Punjabi).
+- Replaced ਦਸਖ਼ਤ, ਦੁਸ਼ਮਣ and ਨਜ਼ਮ with ਨਗਾਰਾ, ਦਰਗਾਹ and ਕਮੀਜ਼, which appear in the [grammar's foreign-word lists](https://pa.wikisource.org/wiki/ਪੰਨਾ:ਪੰਜਾਬੀ_ਭਾਸ਼ਾ_ਦਾ_ਵਿਆਕਰਣ.pdf/32). This is a source-selection decision. The removed words are not marked incorrect. The [English list](https://pa.wikisource.org/wiki/ਪੰਨਾ:ਪੰਜਾਬੀ_ਭਾਸ਼ਾ_ਦਾ_ਵਿਆਕਰਣ.pdf/33) supplies ਸਕਿੰਟ. Changed wording and vocabulary can change fingerprints. Previously saved records remain unchanged.
