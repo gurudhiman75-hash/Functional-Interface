@@ -1,29 +1,41 @@
 import { CP020_FAMILIES } from "../punjabi-v1/packages/PUN-001/checkpoints/CP020";
+import { supplements, capacities } from "../punjabi-v1/packages/PUN-001/checkpoints/supplement";
 import type { PunjabiDifficulty } from "../punjabi-v1/core/types";
 import { punKey } from "./pun-selection";
 
-type Family = (typeof CP020_FAMILIES)[number];
+const cp21 = supplements.find((cp) => cp.cpId === "PUN-001-CP021")!;
+const compounds = cp21.families.map((f) => ({
+  ...f, semanticCapacity: capacities.get(cp21.cpId + "-" + f.familyId)!,
+}));
+type Family = (typeof CP020_FAMILIES)[number] | (typeof compounds)[number];
 type Entry = { key: string; ids: readonly string[] };
 // Cache only immutable selection data. Learner history stays request-local.
-const catalog = new Map<string, Entry[]>();
+const catalog = new Map<Family, Entry[]>();
 function entries(f: Family) {
-  let rows = catalog.get(f.familyId);
+  let rows = catalog.get(f);
   if (!rows) {
     rows = Array.from({ length: f.semanticCapacity }, (_, i) => {
       const q = f.generate(i + 1, f.targetDifficulties[0]!);
       return { key: punKey(q.stem, q.options), ids: q.metadata.authorityIds };
     });
-    catalog.set(f.familyId, rows);
+    catalog.set(f, rows);
   }
   return rows;
 }
 export function originBatch(history?: Set<string>) {
+  return vocabularyBatch(CP020_FAMILIES, "PUN-001-CP020", history);
+}
+export function compoundBatch(history?: Set<string>) {
+  return vocabularyBatch(compounds, cp21.cpId, history);
+}
+function vocabularyBatch(families: readonly Family[], cpId: string, history?: Set<string>) {
+  const targets = new Set<string>();
   const used = history ?? new Set<string>();
   const vocabulary = new Set<string>();
   const counts = new Map<string, number>();
   const exhausted = new Set<string>();
   return (level: PunjabiDifficulty, mixed: boolean, id: string | undefined, seed: number, offset: number) => {
-    const eligible = CP020_FAMILIES.filter(
+    const eligible = families.filter(
       (f) =>
         !exhausted.has(f.familyId) &&
         (!id || f.familyId === id) &&
@@ -34,7 +46,7 @@ export function originBatch(history?: Set<string>) {
     order.sort((a, b) => (counts.get(a.familyId) ?? 0) - (counts.get(b.familyId) ?? 0));
     // First avoid all previously shown words, then avoid repeated targets.
     // Only relax vocabulary when necessary. Never relax question exclusions.
-    for (const pass of [0, 1, 2]) {
+    for (const pass of [0, 1, 2, 3]) {
       for (const family of order) {
         if (exhausted.has(family.familyId)) continue;
         const rows = entries(family);
@@ -45,6 +57,8 @@ export function originBatch(history?: Set<string>) {
           remaining = true;
           if (pass === 0 && ids.some((x) => vocabulary.has(x))) continue;
           if (pass === 1 && vocabulary.has(ids[0]!)) continue;
+          if (pass === 2 && targets.has(ids[0]!)) continue;
+          targets.add(ids[0]!);
           used.add(key);
           ids.forEach((x) => vocabulary.add(x));
           counts.set(family.familyId, (counts.get(family.familyId) ?? 0) + 1);
@@ -61,7 +75,7 @@ export function originBatch(history?: Set<string>) {
       }
     }
     throw Object.assign(
-      new Error("No unused questions remain for PUN-001-CP020. Reduce the count or change the selection."),
+      new Error("No unused questions remain for " + cpId + ". Reduce the count or change the selection."),
       { statusCode: 409 },
     );
   };

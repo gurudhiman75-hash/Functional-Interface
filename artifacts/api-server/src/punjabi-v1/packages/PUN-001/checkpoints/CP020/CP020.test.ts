@@ -1,11 +1,12 @@
+import { sentences } from "./sentences";
 import assert from "node:assert/strict";
 import { checkEveryQuestion } from "../exhaustive-check";
 import { facts, inherited, loans, morePairs } from "./authorities";
 import { CP020_CAPACITY, CP020_FAMILIES } from "./index";
 
 const questions = checkEveryQuestion("CP020", CP020_FAMILIES);
-assert.equal(CP020_CAPACITY, 3340);
-assert.equal(CP020_FAMILIES.length, 28);
+assert.equal(CP020_CAPACITY, 3744);
+assert.equal(CP020_FAMILIES.length, 30);
 assert.equal(new Set(facts.map((x) => x.word)).size, 806);
 const seen = new Set<string>(),
   used = new Set<string>();
@@ -47,6 +48,19 @@ for (const q of questions) {
   const answer = options[q.correctIndex]!;
   let valid: string[];
   switch (family) {
+    case 29: {
+      const sentence = stem.split("\n")[0]!.slice(1,-1);
+      const matches = [...inherited, ...morePairs].filter((x) => sentences.get(x.word)?.[0] === sentence);
+      assert.equal(matches.length, 1);
+      const x = matches[0]!;
+      assert.equal(sentence.split("___").length, 2);
+      assert(q.explanation.includes(sentence.replace("___", "‘" + x.word + "’")));
+      valid = [x.word + " / " + x.origin];
+      break;
+    }
+    case 30:
+      valid = options.filter((w) => word(w).origin === word(quoted[0]!).origin);
+      break;
     case 23: {
       const x = word(quoted.at(-1)!);
       valid = [quoted.length === 2 ? x.origin : x.kind];
@@ -135,3 +149,25 @@ const direct = new Set(
 );
 assert.equal(direct.size, 640);
 for (const f of facts.slice(166)) assert(direct.has(f.id));
+
+assert.equal(sentences.size, 112);
+const allPairs = [...inherited, ...morePairs];
+for (const q of questions.filter((q) => q.metadata.familyId === "F29")) {
+  const [target, root] = q.options[q.correctIndex]!.split(" / ");
+  const [, alt] = sentences.get(target!)!;
+  const other = allPairs.find((x) => x.word === alt)!;
+  assert.notEqual(target, alt);
+  assert.deepEqual(new Set(q.options), new Set([
+    target + " / " + root, target + " / " + other.origin,
+    alt + " / " + root, alt + " / " + other.origin,
+  ]));
+  assert(!q.stem.split("\n")[0]!.split(/[ ।]/u).includes(target!));
+}
+for (const [w, root] of [["ਤਾਰਾ", "ਤਾਰਕਾ"], ["ਮੁੱਠੀ", "ਮੁਸ਼ਟਿ"], ["ਹੰਝੂ", "ਅਸ਼੍ਰੁ"]] as const)
+  assert.equal(morePairs.find((x) => x.word === w)!.origin, root);
+for (const w of ["ਜਨਵਰੀ", "ਫ਼ਰਵਰੀ"]) assert(word(w).note.includes("ਹਿੰਦੀ ਰਾਹੀਂ"));
+const matchingLoans = questions.filter((q) => q.metadata.familyId === "F30");
+assert.equal(new Set(matchingLoans.map((q) => q.metadata.authorityIds[0])).size, 292);
+for (const q of matchingLoans) {
+  if (q.stem.includes("‘ਕੋਟ’") || q.options.includes("ਕੋਟ")) assert(q.stem.includes("ਪਹਿਨਣ ਵਾਲਾ ਕੱਪੜਾ"));
+}

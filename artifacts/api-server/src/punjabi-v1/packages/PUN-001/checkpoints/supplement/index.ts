@@ -1,7 +1,9 @@
+import { cp021, extraForms } from "./cp021";
+import { data } from "./cp021-data";
 import { createRng } from "../../../../core/deterministic-rng";
 import { semanticHash } from "../../../../core/semantic-hash";
 import type { PunjabiDifficulty, PunjabiQuestionFamilyDefinition } from "../../../../core/types";
-import { grammar, voice, impersonal, type Entry } from "./examples";
+import { grammar, voice, impersonal } from "./examples";
 
 const titles = [
   "ਗੁਰਮੁਖੀ ਲਿਪੀ, ਲਗਾਂ ਤੇ ਲਗਾਖਰ", "ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ", "ਨਾਂਵ ਤੇ ਪੜਨਾਂਵ", "ਲਿੰਗ ਤੇ ਵਚਨ",
@@ -20,15 +22,6 @@ type Topic = typeof topics[number][0];
 const levels: PunjabiDifficulty[] = ["Easy","Medium","Hard"];
 type Item = { stem: string; choices: string[]; explanation: string; sources: number[] };
 
-function recognition(topic: Topic, i: number, cue: string) {
-  switch (topic) {
-    case "MULTIPLE_MEANINGS": return "‘"+cue+"’ ਲਈ ਕਿਹੜਾ ਇੱਕੋ ਸ਼ਬਦ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?";
-    case "SANDHI_COMPOUND": return i < 6 ? "‘" + cue + "’ ਦੀ ਸਵਰ ਸੰਧੀ ਨਾਲ ਕਿਹੜਾ ਸ਼ਬਦ ਬਣਦਾ ਹੈ?" :
-      "‘" + cue + "’ ਲਈ ਸਮਾਸੀ ਸ਼ਬਦ ਚੁਣੋ।";
-    default: throw new Error("Unsupported recognition topic");
-  }
-}
-
 function context(sentence:string, task:string) {
   return "“"+sentence+"”\n"+task;
 }
@@ -43,44 +36,27 @@ function application(topic: Topic, i: number, example: string) {
   }
 }
 
-function choices(topic: Topic, i: number, entries: Entry[]) {
-  const answer = entries[i]![0];
-  let pool = entries;
-  if (topic === "SANDHI_COMPOUND") {
-    const near = [
-      ["ਮਹਾਆਤਮਾ","ਮਹਿਤਮਾ","ਮਹਾਤਮ"], ["ਪਰਮਤਮਾ","ਪਰਮਆਤਮਾ","ਪਰਮੋਤਮਾ"],
-      ["ਸੁਰੀਸ਼","ਸੁਰਈਸ਼","ਸੁਰੈਸ਼"], ["ਮਹਾਉਤਸਵ","ਮਹਾਤਸਵ","ਮਹੂਤਸਵ"],
-      ["ਮਹਾਈਸ਼","ਮਹੀਸ਼","ਮਹੈਸ਼"], ["ਸਦਾਵ","ਸਦੇਵ","ਸਦਾਏਵ"],
-      ["ਭੈਣ-ਭਰਾ","ਦਾਦਾ-ਦਾਦੀ","ਧੀ-ਪੁੱਤ"], ["ਸਵੇਰ-ਸ਼ਾਮ","ਦਿਨ-ਦਿਹਾੜੇ","ਰਾਤੋ-ਰਾਤ"],
-      ["ਖ਼ਰੀਦ-ਵੇਚ","ਚਾਲ-ਚਲਣ","ਮਿਲਣ-ਜੁਲਣ"], ["ਦੁੱਖ-ਦਰਦ","ਖ਼ੁਸ਼ੀ-ਖੇੜਾ","ਵਾਧਾ-ਘਾਟਾ"],
-      ["ਰਾਜਮਹਿਲ","ਰਾਜਦੂਤ","ਰਾਜਗੱਦੀ"], ["ਹੱਥਘੜੀ","ਹੱਥਕਰਘਾ","ਹੱਥਗੱਡੀ"],
-    ];
-    if (near[i]) return [answer,...near[i]!];
-    pool = entries.slice(6);
-  }
-  const others = [...new Set(pool.map(row=>row[0]))].filter(a=>a!==answer);
-  const rng = createRng(topic + ":" + i);
-  return [answer, ...rng.pickDistinct(others,3)];
-}
-
 function lexical(topic: Topic, i: number, level: number): Item {
   const rows = grammar[topic]!;
   const [,cue,example,why] = rows[i]!;
-  const options = choices(topic,i,rows);
+  const optionsAt = (id: number) => {
+    const answer = rows[id]![0];
+    const others = [...new Set(rows.map(row => row[0]))].filter(a => a !== answer);
+    return [answer, ...createRng(topic + ":" + id).pickDistinct(others, 3)];
+  };
+  const options = optionsAt(i);
   if (level < 2) return {
-    stem: level === 0 ? recognition(topic,i,cue) : application(topic,i,example),
+    stem: level === 0 ? "‘"+cue+"’ ਲਈ ਕਿਹੜਾ ਇੱਕੋ ਸ਼ਬਦ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?" : application(topic,i,example),
     choices: options, explanation: why, sources: [i],
   };
   // Both halves must be resolved. No choice can be eliminated just by counting occurrences.
-  const j = (i + (topic === "SANDHI_COMPOUND" ? 5 : 3)) % rows.length;
+  const j = (i + 3) % rows.length;
   const other = rows[j]!;
   const [a,b] = options;
-  const [c,d] = choices(topic,j,rows);
+  const [c,d] = optionsAt(j);
   const left = cue;
   const right = other[1];
-  const task = topic === "MULTIPLE_MEANINGS" ? "ਹਰੇਕ ਲੜੀ ਵਿੱਚ ਦਿੱਤੇ ਦੋਵਾਂ ਅਰਥਾਂ ਲਈ ਇੱਕ ਸ਼ਬਦ ਚੁਣੋ।" :
-    topic === "SANDHI_COMPOUND" ? "ਦੋਵਾਂ ਲਈ ਢੁੱਕਵੇਂ ਸ਼ਬਦ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।" :
-    "ਦੋਵਾਂ ਵੇਰਵਿਆਂ ਨਾਲ ਮੇਲ ਖਾਂਦੇ ਸ਼ਬਦ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।";
+  const task = "ਹਰੇਕ ਲੜੀ ਵਿੱਚ ਦਿੱਤੇ ਦੋਵਾਂ ਅਰਥਾਂ ਲਈ ਇੱਕ ਸ਼ਬਦ ਚੁਣੋ।";
   return {stem: paired(left,right,task),
     choices:[a+" / "+c, b+" / "+c, a+" / "+d, b+" / "+d],
     explanation: "1. "+why+"\n2. "+other[3], sources:[i,j]};
@@ -130,18 +106,19 @@ function contrast(i: number): Item {
 export const capacities = new Map<string,number>();
 export const supplements = topics.map(([topic,cp,first])=>{
   const cpId = code(cp);
-  const difficulties: PunjabiDifficulty[] = cp===22 ? [...levels,"Hard"] : levels;
+  const difficulties: PunjabiDifficulty[] = cp===21 ? cp021.map(set => set.difficulty) : cp===22 ? [...levels,"Hard"] : levels;
   const families = difficulties.map((difficulty,level): PunjabiQuestionFamilyDefinition=>{
     const familyId = "F"+String(first+level).padStart(2,"0");
-    const subtype = topic+"_"+["RECOGNITION","APPLICATION","PAIRED","CONTRAST"][level];
-    const length = level===3 ? impersonal.length : cp===22 ? voice.length : grammar[topic]!.length;
-    const rows = Array.from({length},(_,i)=>level===3 ? contrast(i) : cp===22 ? voiceItem(i,level) : lexical(topic,i,level));
+    const custom = cp===21 ? cp021[level]! : undefined;
+    const subtype = custom?.subtype ?? topic+"_"+["RECOGNITION","APPLICATION","PAIRED","CONTRAST"][level];
+    const length = custom?.rows.length ?? (level===3 ? impersonal.length : cp===22 ? voice.length : grammar[topic]!.length);
+    const rows = custom?.rows ?? Array.from({length},(_,i)=>level===3 ? contrast(i) : cp===22 ? voiceItem(i,level) : lexical(topic,i,level));
     capacities.set(cpId+"-"+familyId,length);
     const positions = Array.from({length:length/4},(_,block)=>createRng(cpId+familyId+block).shuffle([0,1,2,3])).flat();
-    return {familyId, subtype, name:titles[cp-1]!+" · "+["ਪਛਾਣ","ਵਰਤੋਂ","ਦੋਹਰਾ ਅਭਿਆਸ","ਪ੍ਰਸੰਗ ਵਿੱਚ ਅੰਤਰ"][level],
+    return {familyId, subtype, name:titles[cp-1]!+" · "+(custom?.name ?? ["ਪਛਾਣ","ਵਰਤੋਂ","ਦੋਹਰਾ ਅਭਿਆਸ","ਪ੍ਰਸੰਗ ਵਿੱਚ ਅੰਤਰ"][level]),
       targetDifficulties:[difficulty],
       generate(seed,requested){
-        if (requested !== difficulty) throw new Error("Unsupported Punjabi difficulty");
+        if (requested !== difficulty || (custom && (!Number.isSafeInteger(seed) || seed < 1))) throw new Error("Unsupported Punjabi difficulty");
         const i = (seed-1) % rows.length;
         const {stem,choices,explanation,sources} = rows[i]!;
         const options = createRng(cpId+familyId+i).shuffle(choices.slice(1));
@@ -151,7 +128,7 @@ export const supplements = topics.map(([topic,cp,first])=>{
         return {id:cpId+"-"+familyId+"-"+fingerprint,stem,options,correctIndex,explanation,difficulty,
           metadata:{engine:"punjabi-v1",packageId:"PUN-001",cpId,familyId,subtype,difficulty,language:"pa-Guru",
             seed,authorityIds:sources.map(n=>cpId+"-"+topic+"-A"+String(n+1).padStart(3,"0")),
-            generatorRevision:"1.1.0-grammar",fingerprint,lifecycle:"REVIEW_ONLY"}};
+            generatorRevision:custom ? "2.0.0-sandhi" : "1.1.0-grammar",fingerprint,lifecycle:"REVIEW_ONLY"}};
       }};
   });
   return {cpId,topic,families};
@@ -159,4 +136,4 @@ export const supplements = topics.map(([topic,cp,first])=>{
 
 export const addedCapacity = [...capacities.values()].reduce((a,b)=>a+b,0);
 export const addedSources = Object.values(grammar).reduce((sum,entries)=>sum+entries.length,0)
-  + voice.length + impersonal.length;
+  + data.length + extraForms.length + voice.length + impersonal.length;

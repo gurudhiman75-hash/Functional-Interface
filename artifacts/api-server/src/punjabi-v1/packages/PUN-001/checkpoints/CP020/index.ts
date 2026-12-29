@@ -43,7 +43,7 @@ export const CP020_FAMILIES = exercises.map(({ rows, name, difficulty }, index) 
           language: "pa-Guru",
           seed,
           authorityIds: sources.map((x) => x.id),
-          generatorRevision: "2.1.0-origin",
+          generatorRevision: "2.2.1-origin",
           fingerprint,
           lifecycle: "REVIEW_ONLY",
         },
