@@ -1,7 +1,7 @@
 import { createRng } from "../../../../core/deterministic-rng";
 import { semanticHash } from "../../../../core/semantic-hash";
 import type { PunjabiDifficulty, PunjabiQuestionFamilyDefinition } from "../../../../core/types";
-import { grammar, voice, readings, impersonal, type Entry } from "./examples";
+import { grammar, voice, impersonal, type Entry } from "./examples";
 
 const titles = [
   "ਗੁਰਮੁਖੀ ਲਿਪੀ, ਲਗਾਂ ਤੇ ਲਗਾਖਰ", "ਸ਼ੁੱਧ-ਅਸ਼ੁੱਧ", "ਨਾਂਵ ਤੇ ਪੜਨਾਂਵ", "ਲਿੰਗ ਤੇ ਵਚਨ",
@@ -14,7 +14,6 @@ const titles = [
 const code = (n: number) => "PUN-001-CP" + String(n).padStart(3, "0");
 export const cpTitles = Object.fromEntries(titles.map((title, i) => [code(i+1), title]));
 const topics = [
-  ["CONFUSABLES",19,1],
   ["SANDHI_COMPOUND",21,1], ["VOICE",22,1], ["MULTIPLE_MEANINGS",23,1],
 ] as const;
 type Topic = typeof topics[number][0];
@@ -24,7 +23,6 @@ type Item = { stem: string; choices: string[]; explanation: string; sources: num
 function recognition(topic: Topic, i: number, cue: string) {
   switch (topic) {
     case "MULTIPLE_MEANINGS": return "‘"+cue+"’ ਲਈ ਕਿਹੜਾ ਇੱਕੋ ਸ਼ਬਦ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?";
-    case "CONFUSABLES": return "‘" + cue + "’ ਦੇ ਅਰਥਾਂ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।";
     case "SANDHI_COMPOUND": return i < 6 ? "‘" + cue + "’ ਦੀ ਸਵਰ ਸੰਧੀ ਨਾਲ ਕਿਹੜਾ ਸ਼ਬਦ ਬਣਦਾ ਹੈ?" :
       "‘" + cue + "’ ਲਈ ਸਮਾਸੀ ਸ਼ਬਦ ਚੁਣੋ।";
     default: throw new Error("Unsupported recognition topic");
@@ -41,7 +39,6 @@ function paired(left:string, right:string, task:string) {
 function application(topic: Topic, i: number, example: string) {
   switch (topic) {
     case "MULTIPLE_MEANINGS": return context(example,["ਦੋਵਾਂ ਖ਼ਾਲੀ ਥਾਵਾਂ ਲਈ ਇੱਕੋ ਸ਼ਬਦ ਚੁਣੋ।","ਕਿਹੜਾ ਸ਼ਬਦ ਦੋਵਾਂ ਵਾਕਾਂ ਵਿੱਚ ਵੱਖਰੇ ਅਰਥ ਦਿੰਦਾ ਹੈ?","ਇੱਕੋ ਸ਼ਬਦ ਨਾਲ ਦੋਵੇਂ ਵਾਕ ਪੂਰੇ ਕਰੋ।"][i%3]!);
-    case "CONFUSABLES": return context(example,["ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?","ਅਰਥ ਅਨੁਸਾਰ ਵਾਕ ਪੂਰਾ ਕਰੋ।","ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣ ਕੇ ਖ਼ਾਲੀ ਥਾਂ ਭਰੋ।"][i%3]!);
     default: return example;
   }
 }
@@ -63,11 +60,6 @@ function choices(topic: Topic, i: number, entries: Entry[]) {
   }
   const others = [...new Set(pool.map(row=>row[0]))].filter(a=>a!==answer);
   const rng = createRng(topic + ":" + i);
-  // Always include the contrast in spelling questions.
-  if (topic === "CONFUSABLES") {
-    const contrast = entries[i ^ 1]![0];
-    return [answer, contrast, ...rng.pickDistinct(others.filter(a=>a!==contrast),2)];
-  }
   return [answer, ...rng.pickDistinct(others,3)];
 }
 
@@ -119,14 +111,7 @@ function voiceItem(i: number, level: number): Item {
   };
 }
 
-function contrast(topic: Topic, i: number): Item {
-  if (topic === "CONFUSABLES") {
-    const [word,first,second,a,b] = readings[i]!;
-    return { stem:paired(first,second,"‘"+word+"’ ਦੇ ਅਰਥ ਦੋਵਾਂ ਵਾਕਾਂ ਦੇ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।"),
-      choices:[a+" / "+b,b+" / "+a,a+" / "+a,b+" / "+b],
-      explanation:"ਪਹਿਲੇ ਵਾਕ ਵਿੱਚ ‘"+word+"’ ਦਾ ਭਾਵ ‘"+a+"’ ਹੈ। ਦੂਜੇ ਵਿੱਚ ਇਹ ‘"+b+"’ ਦੇ ਅਰਥ ਵਿੱਚ ਵਰਤਿਆ ਹੈ।",
-      sources:[20+i] };
-  }
+function contrast(i: number): Item {
   const [sentence,verb] = impersonal[i]!;
   const [active,passive] = voice[i]!;
   const comparison = i%2 ? passive : active;
@@ -145,12 +130,12 @@ function contrast(topic: Topic, i: number): Item {
 export const capacities = new Map<string,number>();
 export const supplements = topics.map(([topic,cp,first])=>{
   const cpId = code(cp);
-  const difficulties: PunjabiDifficulty[] = cp===19 || cp===22 ? [...levels,"Hard"] : levels;
+  const difficulties: PunjabiDifficulty[] = cp===22 ? [...levels,"Hard"] : levels;
   const families = difficulties.map((difficulty,level): PunjabiQuestionFamilyDefinition=>{
     const familyId = "F"+String(first+level).padStart(2,"0");
     const subtype = topic+"_"+["RECOGNITION","APPLICATION","PAIRED","CONTRAST"][level];
-    const length = level===3 ? (cp===22 ? impersonal.length : readings.length) : cp===22 ? voice.length : grammar[topic]!.length;
-    const rows = Array.from({length},(_,i)=>level===3 ? contrast(topic,i) : cp===22 ? voiceItem(i,level) : lexical(topic,i,level));
+    const length = level===3 ? impersonal.length : cp===22 ? voice.length : grammar[topic]!.length;
+    const rows = Array.from({length},(_,i)=>level===3 ? contrast(i) : cp===22 ? voiceItem(i,level) : lexical(topic,i,level));
     capacities.set(cpId+"-"+familyId,length);
     const positions = Array.from({length:length/4},(_,block)=>createRng(cpId+familyId+block).shuffle([0,1,2,3])).flat();
     return {familyId, subtype, name:titles[cp-1]!+" · "+["ਪਛਾਣ","ਵਰਤੋਂ","ਦੋਹਰਾ ਅਭਿਆਸ","ਪ੍ਰਸੰਗ ਵਿੱਚ ਅੰਤਰ"][level],
@@ -174,4 +159,4 @@ export const supplements = topics.map(([topic,cp,first])=>{
 
 export const addedCapacity = [...capacities.values()].reduce((a,b)=>a+b,0);
 export const addedSources = Object.values(grammar).reduce((sum,entries)=>sum+entries.length,0)
-  + voice.length + readings.length + impersonal.length;
+  + voice.length + impersonal.length;

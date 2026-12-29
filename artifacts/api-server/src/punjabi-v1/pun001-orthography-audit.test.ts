@@ -26,6 +26,7 @@ import { CP015_FAMILIES } from "./packages/PUN-001/checkpoints/CP015";
 import { CP016_FAMILIES } from "./packages/PUN-001/checkpoints/CP016";
 import { CP017_FAMILIES } from "./packages/PUN-001/checkpoints/CP017";
 import { CP018_FAMILIES } from "./packages/PUN-001/checkpoints/CP018";
+import { CP019_FAMILIES } from "./packages/PUN-001/checkpoints/CP019";
 import { CP001_WORD_AUTHORITIES } from "./packages/PUN-001/checkpoints/CP001/CP001-word-corpus";
 import { practiceWords } from "./packages/PUN-001/checkpoints/CP001/practice-words";
 import { CP002_ACTIVE_AUTHORITIES } from "./packages/PUN-001/checkpoints/CP002/CP002-authority-pool";
@@ -38,7 +39,7 @@ const cpFamilies = [
  CP013_FAMILIES,CP014_FAMILIES,CP015_FAMILIES,CP016_FAMILIES,
  CP017_FAMILIES,
  CP018_FAMILIES,
- supplements.find(set=>set.cpId === "PUN-001-CP019")!.families,
+ CP019_FAMILIES,
  CP020_FAMILIES,
  ...supplements.filter(set=>set.cpId > "PUN-001-CP020").map(set=>set.families),
 ] as const;
@@ -83,7 +84,7 @@ function checkStemLayout(id:string,stem:string){
 for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
  const cp="CP"+String(cpIdx+1).padStart(3,"0");
  const families=[...cpFamilies[cpIdx]!,...addedFamilies(cp),
-   ...supplements.filter(set=>cpIdx<18 && set.cpId==="PUN-001-"+cp).flatMap(set=>set.families)];
+   ...supplements.filter(set=>cpIdx<19 && set.cpId==="PUN-001-"+cp).flatMap(set=>set.families)];
  for(const family of families) {
    report.checkedFamilies++;
    for(const difficulty of family.targetDifficulties) {
@@ -105,7 +106,7 @@ for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
    }
  }
 }
-assert.equal(report.checkedFamilies,342,"All 342 PUN-001 families must be scanned");
+assert.equal(report.checkedFamilies,353,"All 353 PUN-001 families must be scanned");
 for(const a of CP001_WORD_AUTHORITIES) {
  report.checkedCp001Words++;
  if(a.kind!=="LAGA" || a.targetNamePa!=="ਮੁਕਤਾ")
@@ -144,7 +145,7 @@ function scanSourceDir(dir:string,cp:string){
   }
  }
 }
-for(let i=1;i<=18;i++){
+for(let i=1;i<=19;i++){
  const cp="CP"+String(i).padStart(3,"0");
  scanSourceDir(join("src/punjabi-v1/packages/PUN-001/checkpoints",cp),cp);
 }

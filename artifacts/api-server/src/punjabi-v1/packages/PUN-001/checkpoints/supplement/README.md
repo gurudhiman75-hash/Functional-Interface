@@ -1,21 +1,21 @@
 # Punjabi Grammar review · CP001–CP023
 
-The current supplement adds 14 families and 264 prompts from 104 entries. CP017 owns its phonetics exercises. CP016 owns its paired punctuation family, including the original twelve examples.
+The current supplement adds 10 families and 192 prompts from 72 entries. CP017 owns its phonetics exercises. CP016 owns its paired punctuation family, including the original twelve examples.
 
 | Checkpoint | Changes | Added prompts |
 |---|---|---:|
 | CP018 | Gurbani and grammar retain all original selectors. | 0 |
-| CP019 | Confusable words and contextual meanings | 72 |
+| CP019 | All 1580 prompts moved to the dedicated CP019 generator | 0 |
 | CP020 | Word origins now live in [CP020](../CP020). | 0 |
 | CP021 | Vowel sandhi and compound words | 60 |
 | CP022 | Active, passive and impersonal voice | 72 |
 | CP023 | Multiple meanings, moved from the draft CP018 | 60 |
 
-Originally, of the 432 draft prompts, 72 duplicated existing tasks and were removed. This also removes the disputed Sangrur dialect example. Each new checkpoint supports 20 easy, 20 medium and at least 20 hard questions. CP019 and CP022 have 12 additional hard contrasts each. The counts exclude option permutations. Correct positions are balanced across each complete family. A single family or difficulty can run out before the whole checkpoint does.
+Originally, of the 432 draft prompts, 72 duplicated existing tasks and were removed. This also removes the disputed Sangrur dialect example. Each new checkpoint supports 20 easy, 20 medium and at least 20 hard questions. CP022 has 12 additional hard contrasts. The counts exclude option permutations. Correct positions are balanced across each complete family. A single family or difficulty can run out before the whole checkpoint does.
 
-For example, the earlier CP019 prompt opened with “ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?” and then gave the sentence. The revised prompt puts the context first.
+For example, the original CP019 prompt opened with “ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?” and then gave the sentence. The revised prompt puts the context first.
 
-> “ਬਾਰਾਂ ਮਹੀਨਿਆਂ ਦਾ ਇਹ ਕੋਰਸ ਉਸ ਨੇ ਇੱਕ ___ ਵਿੱਚ ਪੂਰਾ ਕੀਤਾ।”  
+> “ਉਸ ਨੇ ਬਾਰਾਂ ਮਹੀਨਿਆਂ ਦਾ ਕੋਰਸ ਇੱਕ ___ ਵਿੱਚ ਪੂਰਾ ਕੀਤਾ।”
 > ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?
 
 Answer **ਸਾਲ**. ਬਾਰਾਂ ਮਹੀਨਿਆਂ ਨੂੰ ‘ਸਾਲ’ ਕਹਿੰਦੇ ਹਨ। ‘ਸ਼ਾਲ’ ਮੋਢਿਆਂ ਉੱਤੇ ਲੈਣ ਵਾਲਾ ਕੱਪੜਾ ਹੈ।

@@ -1,0 +1,1001 @@
+id	word	practice_meaning	shared_with	source	dictionary_lookups_for_form	additional_lookup
+1	ਸਾਲ	ਬਾਰਾਂ ਮਹੀਨਿਆਂ ਦਾ ਸਮਾਂ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BE%E0%A8%B2	—	—
+2	ਸ਼ਾਲ	ਮੋਢਿਆਂ ਉੱਤੇ ਲੈਣ ਵਾਲਾ ਗਰਮ ਕੱਪੜਾ	—	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%B6%E0%A8%BE%E0%A8%B2	—	—
+3	ਮੇਲ	ਆਪਸੀ ਮਿਲਾਪ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A9%87%E0%A8%B2	—	—
+4	ਮੈਲ	ਸਤ੍ਹਾ ਉੱਤੇ ਜੰਮੀ ਗੰਦਗੀ	—	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A9%88%E0%A8%B2	—	—
+5	ਕੋਰਾ	ਜਿਸ ਉੱਤੇ ਕੁਝ ਨਾ ਲਿਖਿਆ ਹੋਵੇ	CP002	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A9%8B%E0%A8%B0%E0%A8%BE	—	—
+6	ਕੌੜਾ	ਮਿੱਠੇ ਦੇ ਉਲਟ ਸੁਆਦ ਵਾਲਾ	CP002	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A9%8C%E0%A9%9C%E0%A8%BE	—	—
+7	ਬਲ	ਤਾਕਤ	—	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A8%B2	—	—
+8	ਬੱਲੇ	ਸ਼ਾਬਾਸ਼ ਦੇਣ ਵੇਲੇ ਕਿਹਾ ਜਾਣ ਵਾਲਾ ਬੋਲ	—	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%AC%E0%A9%B1%E0%A8%B2%E0%A9%87	—	—
+9	ਸੂਰ	ਲੰਮੀ ਥੂਥਣ ਵਾਲਾ ਜੰਗਲੀ ਜਾਨਵਰ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%82%E0%A8%B0	—	—
+10	ਸੁਰ	ਸੰਗੀਤ ਵਿੱਚ ਸਾ, ਰੇ ਜਾਂ ਗਾ ਵਰਗੀ ਧੁਨੀ	—	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%81%E0%A8%B0	—	—
+11	ਵਾਰ	ਦਫ਼ਾ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%BE%E0%A8%B0	—	—
+12	ਵਾੜ	ਖੇਤ ਦੁਆਲੇ ਲਾਈ ਰੋਕ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%BE%E0%A9%9C	—	—
+13	ਦਿਨ	ਸੂਰਜ ਚੜ੍ਹਨ ਤੋਂ ਛਿਪਣ ਤੱਕ ਦਾ ਸਮਾਂ	—	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%BF%E0%A8%A8	—	—
+14	ਦੀਨ	ਧਰਮ ਜਾਂ ਮਜ਼ਹਬ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A9%80%E0%A8%A8	—	—
+15	ਕੁਲ	ਵੰਸ਼ ਜਾਂ ਖ਼ਾਨਦਾਨ	—	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A9%81%E0%A8%B2	—	—
+16	ਕੁੱਲ	ਸਾਰਿਆਂ ਨੂੰ ਮਿਲਾ ਕੇ	CP002	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A9%81%E0%A9%B1%E0%A8%B2	—	—
+17	ਸੇਰ	ਭਾਰ ਤੋਲਣ ਦਾ ਪੁਰਾਣਾ ਮਾਪ	—	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%B8%E0%A9%87%E0%A8%B0	—	—
+18	ਸ਼ੇਰ	ਦਹਾੜਨ ਵਾਲਾ ਜਾਨਵਰ ਜਿਸ ਨੂੰ ਜੰਗਲ ਦਾ ਰਾਜਾ ਕਹਿੰਦੇ ਹਨ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BC%E0%A9%87%E0%A8%B0	—	—
+19	ਜਲ	ਪਾਣੀ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A8%B2	—	—
+20	ਜਾਲ	ਮੱਛੀਆਂ ਫੜਨ ਲਈ ਧਾਗਿਆਂ ਨਾਲ ਬੁਣਿਆ ਸਾਧਨ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A8%BE%E0%A8%B2	—	—
+21	ਪਤਾ	ਘਰ ਜਾਂ ਦਫ਼ਤਰ ਦਾ ਟਿਕਾਣਾ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%A4%E0%A8%BE	—	—
+22	ਪੱਤਾ	ਰੁੱਖ ਦੀ ਟਾਹਣੀ ਨਾਲ ਲੱਗਾ ਹਰਾ ਹਿੱਸਾ	CP002 · CP023	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A9%B1%E0%A8%A4%E0%A8%BE	—	—
+23	ਗਲ	ਗਰਦਨ	—	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A8%B2%E0%A8%BC	—	—
+24	ਗੱਲ	ਕਹੀ ਹੋਈ ਬਾਤ	—	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A9%B1%E0%A8%B2	—	—
+25	ਮੇਲਾ	ਤਿਉਹਾਰ ਆਦਿ ਉੱਤੇ ਲੱਗਣ ਵਾਲਾ ਇਕੱਠ	CP002	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A9%87%E0%A8%B2%E0%A8%BE	—	—
+26	ਮੈਲਾ	ਗੰਦਗੀ ਲੱਗਣ ਕਾਰਨ ਸਾਫ਼ ਨਾ ਰਿਹਾ	—	https://padhopunjab.com/study/Dictionary.pdf	befoul	—
+27	ਮੋਰ	ਖੰਭ ਫੈਲਾ ਕੇ ਨੱਚਣ ਵਾਲਾ ਪੰਛੀ	—	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%AE%E0%A9%8B%E0%A8%B0	—	—
+28	ਮੋੜ	ਜਿੱਥੇ ਰਸਤਾ ਦਿਸ਼ਾ ਬਦਲਦਾ ਹੈ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A9%8B%E0%A9%9C	—	—
+29	ਮੋਤੀ	ਸਿੱਪੀ ਵਿੱਚ ਬਣਨ ਵਾਲਾ ਕੀਮਤੀ ਦਾਣਾ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A9%8B%E0%A8%A4%E0%A9%80	—	—
+30	ਮੋਟੀ	ਪਤਲੀ ਦਾ ਉਲਟ	—	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%AE%E0%A9%8B%E0%A8%9F%E0%A9%80	—	—
+31	ਕਾਲਾ	ਕੋਲੇ ਵਰਗੇ ਰੰਗ ਦਾ	—	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%BE%E0%A8%B2%E0%A8%BE	—	—
+32	ਕਾਹਲਾ	ਜਲਦੀ ਵਿੱਚ ਹੋਣ ਵਾਲਾ	—	https://gurmatveechar.com/books/English_Books/English.Punjabi.Dictionary.Seventh.Revised.Editionby.Patiala.University.%28GurmatVeechar.com%29.pdf#page=157	brash	—
+33	ਦਾਲ	ਛੋਲਿਆਂ ਜਾਂ ਮੂੰਗੀ ਆਦਿ ਦੇ ਛੜੇ ਹੋਏ ਦਾਣੇ	—	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%A6%E0%A8%BE%E0%A8%B2	—	—
+34	ਢਾਲ	ਵਾਰ ਰੋਕਣ ਲਈ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਹਥਿਆਰ	—	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%A2%E0%A8%BE%E0%A8%B2	—	—
+35	ਹਾਰ	ਜਿੱਤ ਦਾ ਉਲਟ	CP023	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B9%E0%A8%BE%E0%A8%B0	—	—
+36	ਹਾੜ	ਜੇਠ ਤੋਂ ਅਗਲਾ ਦੇਸੀ ਮਹੀਨਾ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B9%E0%A8%BE%E0%A9%9C	—	—
+37	ਤਾਰ	ਧਾਤ ਦੀ ਪਤਲੀ ਤੰਦ	CP023	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%BE%E0%A8%B0	—	—
+38	ਤਾਰਾ	ਰਾਤ ਨੂੰ ਅਸਮਾਨ ਵਿੱਚ ਟਿਮਟਿਮਾਉਂਦਾ ਆਕਾਸ਼ੀ ਪਿੰਡ	CP002	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%BE%E0%A8%B0%E0%A8%BE	—	—
+39	ਬਾਗ਼	ਫਲਾਂ ਦੇ ਰੁੱਖਾਂ ਵਾਲੀ ਥਾਂ	—	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%AC%E0%A8%BE%E0%A8%97	—	—
+40	ਬਾਘ	ਸਰੀਰ ਉੱਤੇ ਕਾਲੀਆਂ ਧਾਰੀਆਂ ਵਾਲਾ ਵੱਡਾ ਮਾਸਾਹਾਰੀ ਜਾਨਵਰ	—	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%AC%E0%A8%BE%E0%A8%98	—	—
+41	ਕਿਲ੍ਹਾ	ਰੱਖਿਆ ਲਈ ਉੱਚੀਆਂ ਕੰਧਾਂ ਵਾਲੀ ਇਮਾਰਤ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%BF%E0%A8%B2%E0%A9%8D%E0%A8%B9%E0%A8%BE	—	—
+42	ਕਿੱਲਾ	ਪਸ਼ੂ ਬੰਨ੍ਹਣ ਲਈ ਧਰਤੀ ਵਿੱਚ ਗੱਡੀ ਲੱਕੜ	—	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%BF%E0%A9%B1%E0%A8%B2%E0%A8%BE	—	—
+43	ਰਾਜ	ਹਕੂਮਤ ਜਾਂ ਸ਼ਾਸਨ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B0%E0%A8%BE%E0%A8%9C	—	—
+44	ਰਾਜ਼	ਲੁਕਾਈ ਹੋਈ ਗੱਲ	—	https://www.shabdkosh.com/dictionary/punjabi-english/%E0%A8%B0%E0%A8%BE%E0%A9%9B/%E0%A8%B0%E0%A8%BE%E0%A9%9B-meaning-in-english	—	—
+45	ਜੋੜ	ਦੋ ਸੰਖਿਆਵਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਆਇਆ ਨਤੀਜਾ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A9%8B%E0%A9%9C	—	—
+46	ਜੋੜਾ	ਇਕੱਠੀਆਂ ਵਰਤੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਦੋ ਚੀਜ਼ਾਂ	CP002	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A9%8B%E0%A9%9C%E0%A8%BE	—	—
+47	ਚੋਰ	ਦੂਜੇ ਦੀ ਚੀਜ਼ ਚੋਰੀ ਕਰਨ ਵਾਲਾ	—	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A9%8B%E0%A8%B0	—	—
+48	ਚੌਰ	ਚਵਰ ਜਾਂ ਝੁਲਾਉਣ ਵਾਲਾ ਪੱਖਾ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A9%8C%E0%A8%B0	—	—
+49	ਢੋਲ	ਡੱਗੇ ਨਾਲ ਵਜਾਇਆ ਜਾਣ ਵਾਲਾ ਸਾਜ਼	—	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%A2%E0%A9%8B%E0%A8%B2	—	—
+50	ਡੋਲ	ਖੂਹ ਵਿੱਚੋਂ ਪਾਣੀ ਕੱਢਣ ਵਾਲਾ ਭਾਂਡਾ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%A1%E0%A9%8B%E0%A8%B2	—	—
+51	ਚਿੱਠੀ	ਕਿਸੇ ਨੂੰ ਲਿਖਿਆ ਪੱਤਰ	CP002	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A8%BF%E0%A9%B1%E0%A8%A0%E0%A9%80	—	—
+52	ਚਿੱਟੀ	ਦੁੱਧ ਵਰਗੇ ਰੰਗ ਦੀ	—	https://padhopunjab.com/study/Dictionary.pdf	alabaster	—
+53	ਭਾਰ	ਕਿਸੇ ਚੀਜ਼ ਦਾ ਵਜ਼ਨ	—	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A8%BE%E0%A8%B0	—	—
+54	ਬਾਹਰ	ਅੰਦਰ ਦਾ ਉਲਟ	CP002	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A8%BE%E0%A8%B9%E0%A8%B0	—	—
+55	ਘੜਾ	ਪਾਣੀ ਰੱਖਣ ਲਈ ਮਿੱਟੀ ਦਾ ਭਾਂਡਾ	—	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%98%E0%A9%9C%E0%A8%BE	—	—
+56	ਘੋੜਾ	ਸਵਾਰੀ ਲਈ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਹਿਣਕਣ ਵਾਲਾ ਜਾਨਵਰ	CP002	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%98%E0%A9%8B%E0%A9%9C%E0%A8%BE	—	—
+57	ਕੰਨ	ਸੁਣਨ ਵਾਲਾ ਅੰਗ	CP023	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%95%E0%A9%B0%E0%A8%A8	—	—
+58	ਕੰਮ	ਕੀਤਾ ਜਾਣ ਵਾਲਾ ਕਾਰਜ	—	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A9%B0%E0%A8%AE	—	—
+59	ਦਰ	ਬੂਹਾ ਜਾਂ ਦੁਆਰ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%B0	—	—
+60	ਡਰ	ਭੈ ਜਾਂ ਸਹਿਮ	—	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%A1%E0%A8%B0	—	—
+61	ਚਾਲ	ਤੁਰਨ ਦਾ ਢੰਗ	CP023	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A8%BE%E0%A8%B2	—	—
+62	ਚੌਲ	ਝੋਨੇ ਵਿੱਚੋਂ ਛਿਲਕਾ ਲਾਹ ਕੇ ਕੱਢੇ ਦਾਣੇ	—	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A9%8C%E0%A8%B2	—	—
+63	ਕਲਾ	ਚਿੱਤਰਕਾਰੀ ਜਾਂ ਸੰਗੀਤ ਵਰਗਾ ਹੁਨਰ	—	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%B2%E0%A8%BE	—	—
+64	ਕੱਲ੍ਹ	ਅੱਜ ਤੋਂ ਇੱਕ ਦਿਨ ਪਹਿਲਾਂ ਜਾਂ ਬਾਅਦ ਦਾ ਦਿਨ	CP002 · CP023	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A9%B1%E0%A8%B2%E0%A9%8D%E0%A8%B9	—	—
+65	ਸੱਤ	ਛੇ ਤੋਂ ਅਗਲੀ ਗਿਣਤੀ	CP002	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%B1%E0%A8%A4	—	—
+66	ਸੱਪ	ਫਣ ਚੁੱਕ ਸਕਣ ਵਾਲਾ ਰੀਂਗਣ ਵਾਲਾ ਜੀਵ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%B1%E0%A8%AA	—	—
+67	ਵੇਲ	ਸਹਾਰੇ ਨਾਲ ਉੱਪਰ ਚੜ੍ਹਨ ਵਾਲਾ ਬੂਟਾ	—	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A9%87%E0%A8%B2	—	—
+68	ਵੈਲ	ਮਾੜੀ ਆਦਤ ਜਾਂ ਬੁਰੀ ਲਤ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A9%88%E0%A8%B2	—	—
+69	ਫਲ	ਰੁੱਖ ਦੀ ਖਾਣਯੋਗ ਉਪਜ ਜਿਵੇਂ ਅੰਬ	CP023	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AB%E0%A8%B2	—	—
+70	ਫੁੱਲ	ਪੌਦੇ ਦਾ ਪੰਖੜੀਆਂ ਵਾਲਾ ਹਿੱਸਾ	CP002	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AB%E0%A9%81%E0%A9%B1%E0%A8%B2	—	—
+71	ਸੋਨਾ	ਗਹਿਣੇ ਬਣਾਉਣ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਕੀਮਤੀ ਪੀਲੀ ਧਾਤ	CP002 · CP023	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%8B%E0%A8%A8%E0%A8%BE	—	—
+72	ਸੌਣਾ	ਨੀਂਦ ਲੈਣਾ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%8C%E0%A8%A3%E0%A8%BE	—	—
+73	ਦਾਣਾ	ਅਨਾਜ ਦਾ ਇੱਕ ਕਣ	CP002	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%BE%E0%A8%A3%E0%A8%BE	—	—
+74	ਦਾਨਾ	ਸਿਆਣਾ ਤੇ ਸਮਝਦਾਰ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%BE%E0%A8%A8%E0%A8%BE	—	—
+75	ਰੋਟੀ	ਆਟੇ ਦੀ ਪੇੜੀ ਵੇਲ ਕੇ ਤਵੇ ਉੱਤੇ ਪਕਾਈ ਖਾਣ ਵਾਲੀ ਚੀਜ਼	—	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B0%E0%A9%8B%E0%A8%9F%E0%A9%80	—	—
+76	ਰੋੜੀ	ਉਸਾਰੀ ਲਈ ਵਰਤੇ ਜਾਂਦੇ ਪੱਥਰ ਜਾਂ ਇੱਟਾਂ ਦੇ ਛੋਟੇ ਟੁਕੜੇ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B0%E0%A9%8B%E0%A9%9C%E0%A9%80	—	—
+77	ਵਾਲ	ਸਿਰ ਉੱਤੇ ਉੱਗਣ ਵਾਲੇ ਕੇਸ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%BE%E0%A8%B2	—	—
+78	ਵੱਲ	ਕਿਸੇ ਪਾਸੇ ਜਾਂ ਦਿਸ਼ਾ ਵਿੱਚ	—	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A9%B1%E0%A8%B2	—	—
+79	ਸੁਣ	ਕੰਨਾਂ ਨਾਲ ਆਵਾਜ਼ ਵੱਲ ਧਿਆਨ ਦੇਣ ਲਈ ਹੁਕਮ	—	https://padhopunjab.com/study/Dictionary.pdf	attend	—
+80	ਸੁੰਨ	ਜਿਸ ਵਿੱਚ ਛੋਹ ਦਾ ਅਹਿਸਾਸ ਨਾ ਰਹੇ	—	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%81%E0%A9%B0%E0%A8%A8	—	—
+81	ਸੂਤ	ਕੱਤਿਆ ਹੋਇਆ ਧਾਗਾ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%82%E0%A8%A4	—	—
+82	ਸੂਦ	ਕਰਜ਼ੇ ਉੱਤੇ ਲੱਗਣ ਵਾਲਾ ਵਿਆਜ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%82%E0%A8%A6	—	—
+83	ਧੁੱਪ	ਸੂਰਜ ਦੀ ਰੌਸ਼ਨੀ ਤੇ ਨਿੱਘ	CP002	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%A7%E0%A9%81%E0%A9%B1%E0%A8%AA	—	—
+84	ਧੂਪ	ਖ਼ੁਸ਼ਬੂ ਲਈ ਬਾਲੀ ਜਾਣ ਵਾਲੀ ਸੁਗੰਧਿਤ ਸਮੱਗਰੀ	—	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%A7%E0%A9%82%E0%A8%AA	—	—
+85	ਮੁੱਲ	ਕਿਸੇ ਚੀਜ਼ ਦੀ ਕੀਮਤ	CP002	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A9%81%E0%A9%B1%E0%A8%B2	—	—
+86	ਮੱਲ	ਅਖਾੜੇ ਵਿੱਚ ਘੁਲਣ ਵਾਲਾ ਪਹਿਲਵਾਨ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A9%B1%E0%A8%B2	—	—
+87	ਖੇਤ	ਖੇਤੀ ਲਈ ਜ਼ਮੀਨ ਦਾ ਟੁਕੜਾ	—	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%96%E0%A9%87%E0%A8%A4	—	—
+88	ਖੇਡ	ਨਿਯਮਾਂ ਅਨੁਸਾਰ ਕੀਤਾ ਜਾਣ ਵਾਲਾ ਮਨੋਰੰਜਕ ਮੁਕਾਬਲਾ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%96%E0%A9%87%E0%A8%A1	—	—
+89	ਭੁੱਖ	ਕੁਝ ਖਾਣ ਦੀ ਇੱਛਾ	CP002	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A9%81%E0%A9%B1%E0%A8%96	—	—
+90	ਦੁੱਖ	ਮਨ ਦੀ ਪੀੜ ਜਾਂ ਗ਼ਮ	CP002	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A9%81%E0%A9%B1%E0%A8%96	—	—
+91	ਪਲ	ਸਮੇਂ ਦਾ ਬਹੁਤ ਛੋਟਾ ਹਿੱਸਾ	—	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%B2	—	—
+92	ਪਾਲ	ਇੱਕ ਸੇਧ ਵਿੱਚ ਲੱਗੀ ਕਤਾਰ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%BE%E0%A8%B2	—	—
+93	ਕਣ	ਕਿਸੇ ਚੀਜ਼ ਦਾ ਬਹੁਤ ਛੋਟਾ ਅੰਸ਼	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%A3	—	—
+94	ਕਣਕ	ਹਾੜ੍ਹੀ ਦਾ ਉਹ ਅਨਾਜ ਜਿਸ ਨੂੰ ਪੀਹ ਕੇ ਰੋਟੀਆਂ ਲਈ ਆਟਾ ਬਣਦਾ ਹੈ	CP002	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%A3%E0%A8%95	—	—
+95	ਰੋਗ	ਸਰੀਰ ਦੀ ਬਿਮਾਰੀ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B0%E0%A9%8B%E0%A8%97	—	—
+96	ਰੋਜ਼	ਹਰ ਦਿਨ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B0%E0%A9%8B%E0%A9%9B	—	—
+97	ਉੱਤਰ	ਜਵਾਬ / ਦਿਸ਼ਾ	CP002	https://punjabipedia.org/topic.aspx?txt=%E0%A8%89%E0%A9%B1%E0%A8%A4%E0%A8%B0	—	—
+98	ਵੱਟ	ਮਰੋੜ / ਖੇਤ ਦੀ ਹੱਦ ਉੱਤੇ ਮਿੱਟੀ ਦੀ ਉੱਚੀ ਪੱਟੀ	—	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A9%B1%E0%A8%9F	—	—
+99	ਜੱਗ	ਸੰਸਾਰ / ਭਾਂਡਾ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A9%B1%E0%A8%97	—	—
+100	ਵਰ	ਲਾੜਾ / ਵਰਦਾਨ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%B0	—	—
+101	ਸਾਰ	ਨਿਚੋੜ / ਖ਼ਬਰਸਾਰ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BE%E0%A8%B0	—	—
+102	ਜਾਮ	ਆਵਾਜਾਈ ਦੀ ਰੁਕਾਵਟ / ਪਿਆਲਾ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A8%BE%E0%A8%AE	—	—
+103	ਭਾਗ	ਵੰਡਣ ਦੀ ਕਿਰਿਆ / ਹਿੱਸੇ	—	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A8%BE%E0%A8%97	—	—
+104	ਰਸ	ਗੰਨੇ ਦਾ ਤਰਲ ਪਦਾਰਥ / ਆਨੰਦ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B0%E0%A8%B8	—	—
+105	ਸੂਆ	ਨੋਕਦਾਰ ਸੰਦ / ਛੋਟੀ ਨਹਿਰ	—	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%82%E0%A8%86	—	—
+106	ਪੱਖ	ਧਿਰ ਦੀ ਦਲੀਲ / ਚੰਦਰ ਮਹੀਨੇ ਦਾ ਅੱਧ	—	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A9%B1%E0%A8%96	—	—
+107	ਬੋਲੀ	ਭਾਸ਼ਾ / ਲਾਈ ਹੋਈ ਕੀਮਤ	—	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A9%8B%E0%A8%B2%E0%A9%80	—	—
+108	ਲਾਲ	ਰੰਗ / ਪੁੱਤਰ	—	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A8%BE%E0%A8%B2	—	—
+109	ਖੁੱਲ੍ਹਦਿਲਾ	ਦਿਲ ਦਾ ਉਦਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	bounteous, bountiful, broad	—
+110	ਖੁੱਲ੍ਹਦਿਲੀ	ਦਿਲ ਦੀ ਉਦਾਰਤਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bounty, breadth	—
+111	ਸਵੀਕ੍ਰਿਤ	ਮੰਨਿਆ ਹੋਇਆ	—	https://padhopunjab.com/study/Dictionary.pdf	accepted, acknowledged	—
+112	ਸਵੀਕ੍ਰਿਤੀ	ਦਿੱਤੀ ਗਈ ਪ੍ਰਵਾਨਗੀ	—	https://padhopunjab.com/study/Dictionary.pdf	acceptance, acceptation, admission, avouchment	—
+113	ਖੁਸ਼ਾਮਦ	ਝੂਠੀ ਵਡਿਆਈ	—	https://padhopunjab.com/study/Dictionary.pdf	blarney, cajolement, cajolery	—
+114	ਖੁਸ਼ਾਮਦੀ	ਚਾਪਲੂਸੀ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bootlicker, cajoler	—
+115	ਨੌਕਰਸ਼ਾਹ	ਉੱਚ ਸਰਕਾਰੀ ਅਧਿਕਾਰੀ	—	https://padhopunjab.com/study/Dictionary.pdf	bureaucrat	—
+116	ਨੌਕਰਸ਼ਾਹੀ	ਅਧਿਕਾਰੀਆਂ ਦੀ ਪ੍ਰਧਾਨਗੀ ਵਾਲਾ ਪ੍ਰਬੰਧ	—	https://padhopunjab.com/study/Dictionary.pdf	bureaucracy, bureaucratic, bureaucratism	—
+117	ਫੁਲਾਉਣਾ	ਹਵਾ ਭਰ ਕੇ ਵੱਡਾ ਕਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bilge, blast, bulge	—
+118	ਫੁਸਲਾਉਣਾ	ਮਿੱਠੀਆਂ ਗੱਲਾਂ ਨਾਲ ਭਰਮਾਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bait, cajole	—
+119	ਹੁਸ਼ਿਆਰ	ਚੌਕਸ ਤੇ ਸਿਆਣਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	astute, aware, canny	—
+120	ਹੁਸ਼ਿਆਰੀ	ਸਿਆਣਪ ਜਾਂ ਚਤੁਰਾਈ	—	https://padhopunjab.com/study/Dictionary.pdf	astuteness, carefulness	—
+121	ਅਭਿਲਾਸ਼ਾ	ਮਨ ਦੀ ਇੱਛਾ	—	https://padhopunjab.com/study/Dictionary.pdf	ambition, appetite	—
+122	ਅਭਿਲਾਸ਼ੀ	ਚਾਹ ਰੱਖਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	ambitious, aspirant	—
+123	ਅੰਦਾਜ਼	ਗੱਲ ਕਹਿਣ ਜਾਂ ਕੰਮ ਕਰਨ ਦਾ ਢੰਗ	CP002	https://padhopunjab.com/study/Dictionary.pdf	attitude, carriage	—
+124	ਅੰਦਾਜ਼ਾ	ਅਨੁਮਾਨ	CP002	https://padhopunjab.com/study/Dictionary.pdf	appraisal, appraisement, approximation, calculation	—
+125	ਅੱਤਿਆਚਾਰ	ਜ਼ੁਲਮ	—	https://padhopunjab.com/study/Dictionary.pdf	atrociousness, atrocity	—
+126	ਅੱਤਿਆਚਾਰੀ	ਜ਼ੁਲਮ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	atrocious	—
+127	ਆਕਰਸ਼ਕ	ਮਨ ਨੂੰ ਖਿੱਚਣ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	alluring, appealing, attractant, attractive, bewitching	—
+128	ਆਕਰਸ਼ਣ	ਖਿੱਚ ਦਾ ਭਾਵ	—	https://padhopunjab.com/study/Dictionary.pdf	affinity, allurement, attraction, bewitchment	—
+129	ਕਮਜ਼ੋਰ	ਬਲ ਦੀ ਘਾਟ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	adynamic, attenuated, broken	—
+130	ਕਮਜ਼ੋਰੀ	ਤਾਕਤ ਦੀ ਘਾਟ	CP002	https://padhopunjab.com/study/Dictionary.pdf	atrophy, brittleness	—
+131	ਤੀਰਅੰਦਾਜ਼	ਤੀਰ ਚਲਾਉਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	archer	—
+132	ਤੀਰਅੰਦਾਜ਼ੀ	ਤੀਰ ਚਲਾਉਣ ਦੀ ਕਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	archery	—
+133	ਨਿਰਮਲਤਾ	ਮੈਲ ਜਾਂ ਖੋਟ ਤੋਂ ਰਹਿਤ ਹੋਣ ਦਾ ਗੁਣ	—	https://padhopunjab.com/study/Dictionary.pdf	brightness	—
+134	ਨਿਰਮਾਤਾ	ਰਚਨਾ ਕਰਨ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	architect, artificer, author, builder	—
+135	ਪਰੇਸ਼ਾਨ	ਫ਼ਿਕਰ ਵਿੱਚ ਪਿਆ ਹੋਇਆ	—	https://padhopunjab.com/study/Dictionary.pdf	beleaguer	—
+136	ਪਰੇਸ਼ਾਨੀ	ਮਨ ਦੀ ਉਲਝਣ	CP002	https://padhopunjab.com/study/Dictionary.pdf	annoyance, anxiety, bewilderment, bother	—
+137	ਪੂੰਜੀਵਾਦ	ਨਿੱਜੀ ਪੂੰਜੀ ਉੱਤੇ ਆਧਾਰਿਤ ਆਰਥਿਕ ਪ੍ਰਬੰਧ	CP002	https://padhopunjab.com/study/Dictionary.pdf	capitalism	—
+138	ਪੂੰਜੀਵਾਦੀ	ਨਿੱਜੀ ਪੂੰਜੀ ਵਾਲੇ ਪ੍ਰਬੰਧ ਦਾ ਸਮਰਥਕ	—	https://padhopunjab.com/study/Dictionary.pdf	capitalist, capitalistic	—
+139	ਪ੍ਰਮਾਣਿਕ	ਜਿਸ ਦੀ ਅਸਲੀਅਤ ਉੱਤੇ ਭਰੋਸਾ ਕੀਤਾ ਜਾ ਸਕੇ	CP002	https://padhopunjab.com/study/Dictionary.pdf	attestor, authentic, authoritative, axiomatic, canonical	—
+140	ਪ੍ਰਮਾਣਿਤ	ਜਿਸ ਦੀ ਤਸਦੀਕ ਕੀਤੀ ਗਈ ਹੋਵੇ	—	https://padhopunjab.com/study/Dictionary.pdf	attested	—
+141	ਪ੍ਰਸ਼ੰਸਕ	ਵਡਿਆਈ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	admirer, appreciator	—
+142	ਪ੍ਰਸ਼ੰਸਾ	ਕਿਸੇ ਦੇ ਗੁਣਾਂ ਦਾ ਬਖਾਨ	CP002	https://padhopunjab.com/study/Dictionary.pdf	admiration, applause, appreciation, blazonment	—
+143	ਫੁੱਟਣਾ	ਚੀਰ ਪੈ ਕੇ ਖੁੱਲ੍ਹਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	break, burst	—
+144	ਫੁੱਲਣਾ	ਆਕਾਰ ਵਿੱਚ ਵਧਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bag, bilge, bloat, bulge	—
+145	ਮਜ਼ਬੂਰੀ	ਬੇਵੱਸੀ	—	https://padhopunjab.com/study/Dictionary.pdf	canonical	—
+146	ਮਨਜ਼ੂਰੀ	ਇਜਾਜ਼ਤ	CP002	https://padhopunjab.com/study/Dictionary.pdf	acceptance, acceptation, acknowledgement	—
+147	ਮੁੱਕੇਬਾਜ਼	ਮੁੱਕਿਆਂ ਨਾਲ ਮੁਕਾਬਲਾ ਕਰਨ ਵਾਲਾ ਖਿਡਾਰੀ	—	https://padhopunjab.com/study/Dictionary.pdf	boxer	—
+148	ਮੁੱਕੇਬਾਜ਼ੀ	ਮੁੱਕਿਆਂ ਨਾਲ ਮੁਕਾਬਲਾ ਕਰਨ ਦੀ ਖੇਡ	—	https://padhopunjab.com/study/Dictionary.pdf	boxing	—
+149	ਸਜਾਉਣਾ	ਸ਼ਿੰਗਾਰ ਕਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	aggrandize, array, attire, beautify, become, bedeck, begem, bespangle	—
+150	ਸਤਾਉਣਾ	ਤੰਗ ਕਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	afflict, bait, bedevil, beleaguer	—
+151	ਸ਼ੇਖੀਬਾਜ਼	ਆਪਣੀ ਵਡਿਆਈ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	boastful, braggart	—
+152	ਸ਼ੇਖੀਬਾਜ਼ੀ	ਆਪਣੇ ਮੂੰਹੋਂ ਆਪਣੀ ਵਡਿਆਈ	—	https://padhopunjab.com/study/Dictionary.pdf	boasting	—
+153	ਸਾਵਧਾਨ	ਖ਼ਤਰੇ ਤੋਂ ਚੌਕਸ	—	https://padhopunjab.com/study/Dictionary.pdf	argute, attentive, aware, careful	—
+154	ਸਾਵਧਾਨੀ	ਖ਼ਤਰੇ ਤੋਂ ਬਚਣ ਲਈ ਵਰਤੀ ਚੌਕਸੀ	CP002	https://padhopunjab.com/study/Dictionary.pdf	alertness, attention, attentiveness, carefulness	—
+155	ਹਿੰਮਤ	ਹੌਸਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	ability, backbone, bravery	—
+156	ਹਿੰਮਤੀ	ਹੌਸਲਾ ਰੱਖਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	adventurer, adventurous, backboned, bold, brave	—
+157	ਅਧਿਕਾਰ	ਕਾਨੂੰਨ ਜਾਂ ਨਿਯਮ ਤੋਂ ਮਿਲਿਆ ਹੱਕ	CP002	https://padhopunjab.com/study/Dictionary.pdf	ability, authority, authorization, capacity	—
+158	ਅਧਿਕਾਰਕ	ਅਧਿਕਾਰ ਪ੍ਰਾਪਤ ਸੰਸਥਾ ਵੱਲੋਂ ਜਾਰੀ ਕੀਤਾ	—	https://padhopunjab.com/study/Dictionary.pdf	authoritative	—
+159	ਉਕਤਾਹਟ	ਅਕੇਵਾਂ	—	https://padhopunjab.com/study/Dictionary.pdf	boredom	—
+160	ਉਕਸਾਹਟ	ਭੜਕਾਉਣ ਦੀ ਪ੍ਰੇਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	abetment, actuation, agitation	—
+161	ਕਾਰੀਗਰ	ਹੁਨਰਮੰਦ ਕਾਮਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	adept, artificer, artist	—
+162	ਕਾਰੀਗਰੀ	ਹੱਥ ਨਾਲ ਚੀਜ਼ਾਂ ਬਣਾਉਣ ਦਾ ਹੁਨਰ	—	https://padhopunjab.com/study/Dictionary.pdf	art, artistry	—
+163	ਖੁਸ਼ਦਿਲ	ਖਿੜੇ ਸੁਭਾਅ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	buoyant, canty	—
+164	ਖੁਸ਼ਦਿਲੀ	ਮਨ ਦੀ ਪ੍ਰਸੰਨਤਾ	—	https://padhopunjab.com/study/Dictionary.pdf	brightness	—
+165	ਖੁਸ਼ਨਵੀਸ	ਸੋਹਣੀ ਲਿਖਾਈ ਲਿਖਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	calligrapher, calligraphist	—
+166	ਖੁਸ਼ਨਵੀਸੀ	ਸੋਹਣੀ ਲਿਖਾਈ ਦੀ ਕਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	calligraphy	—
+167	ਗੁਸਤਾਖ਼	ਬੇਅਦਬ	—	https://padhopunjab.com/study/Dictionary.pdf	audacious, brassy	—
+168	ਗੁਸਤਾਖ਼ੀ	ਬੇਅਦਬੀ	—	https://padhopunjab.com/study/Dictionary.pdf	audacity	—
+169	ਗੇਂਦਬਾਜ਼	ਕ੍ਰਿਕਟ ਵਿੱਚ ਗੇਂਦ ਸੁੱਟਣ ਵਾਲਾ ਖਿਡਾਰੀ	—	https://padhopunjab.com/study/Dictionary.pdf	bowler	—
+170	ਗੇਂਦਬਾਜ਼ੀ	ਕ੍ਰਿਕਟ ਵਿੱਚ ਗੇਂਦ ਸੁੱਟਣ ਦੀ ਕਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bowling	—
+171	ਚਾਪਲੂਸ	ਮਤਲਬ ਲਈ ਵਡਿਆਈ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bootlicker	—
+172	ਚਾਪਲੂਸੀ	ਸੁਆਰਥ ਲਈ ਕੀਤੀ ਵਡਿਆਈ	—	https://padhopunjab.com/study/Dictionary.pdf	blandishments, cajolement, cajolery	—
+173	ਚੁਸਤ	ਫੁਰਤੀਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	active, acute, agile, animate, bobbish, buoyant	—
+174	ਚੁਸਤੀ	ਫੁਰਤੀ	—	https://padhopunjab.com/study/Dictionary.pdf	agility, alacrity, alertness	—
+175	ਛੱਜੇਦਾਰ	ਬਾਹਰ ਨਿਕਲੀ ਛੱਤ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	balconied	—
+176	ਛੱਲੇਦਾਰ	ਗੋਲ ਕੜਿਆਂ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	annular, annulate	—
+177	ਜਕੜਨਾ	ਘੁੱਟ ਕੇ ਬੰਨ੍ਹਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	astrict, brace	—
+178	ਜੋੜਨਾ	ਵੱਖਰੇ ਹਿੱਸੇ ਮਿਲਾਉਣਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	accumulate, add, affix, annex, arrange, articulate, assemble, attach	—
+179	ਝਿਜਕਣਾ	ਸੰਕੋਚ ਕਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	blench, boggle	—
+180	ਝਿੜਕਣਾ	ਗੁੱਸੇ ਨਾਲ ਡਾਂਟਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bend, berate	—
+181	ਤਾਨਾਸ਼ਾਹ	ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਰਾਜ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	autarch	—
+182	ਤਾਨਾਸ਼ਾਹੀ	ਇੱਕ ਸ਼ਾਸਕ ਦਾ ਮਨਮਾਨਾ ਰਾਜ	CP002	https://padhopunjab.com/study/Dictionary.pdf	autarchy, autocracy, Caesarism	—
+183	ਤੇਜ਼	ਵੱਧ ਰਫ਼ਤਾਰ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	accelerated, acrimonious, active, acute, astringent, biting, bitter	—
+184	ਤੇਜ਼ੀ	ਰਫ਼ਤਾਰ ਦਾ ਵਾਧਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	acceleration, acridity, alacrity, ardency, ardour	—
+185	ਦਲੇਰ	ਬਹਾਦਰ	CP002	https://padhopunjab.com/study/Dictionary.pdf	adventurous, audacious, bold, brave	—
+186	ਦਲੇਰੀ	ਬਹਾਦਰੀ	—	https://padhopunjab.com/study/Dictionary.pdf	audacity, boldness, bravery	—
+187	ਦੋਸਤੀ	ਮਿੱਤਰਤਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	amicability, amity	—
+188	ਦੋਸ਼ੀ	ਕਸੂਰਵਾਰ	CP002	https://padhopunjab.com/study/Dictionary.pdf	accused, blameful, blameworthy	—
+189	ਪਰਉਪਕਾਰ	ਦੂਜਿਆਂ ਦਾ ਭਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	altruism, beneficence	—
+190	ਪਰਉਪਕਾਰੀ	ਦੂਜਿਆਂ ਦਾ ਭਲਾ ਕਰਨ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	altruist, benefaction, benefactor, bounteous	—
+191	ਪ੍ਰਤਿਭਾ	ਕਿਸੇ ਕੰਮ ਵਿੱਚ ਵਿਸ਼ੇਸ਼ ਯੋਗਤਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	brightness, brilliance	—
+192	ਪ੍ਰਤਿਮਾ	ਮੂਰਤੀ	—	https://padhopunjab.com/study/Dictionary.pdf	artisan	—
+193	ਬਰਬਾਦੀ	ਤਬਾਹੀ	CP002	https://padhopunjab.com/study/Dictionary.pdf	annihilation, bane, banefulness, bankruptcy, calamity	—
+194	ਬਰਾਦਰੀ	ਭਾਈਚਾਰਾ	—	https://padhopunjab.com/study/Dictionary.pdf	brotherhood	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A8%B0%E0%A8%BE%E0%A8%A6%E0%A8%B0%E0%A9%80
+195	ਬਹਾਦਰੀ	ਸੂਰਮਗਤੀ	—	https://padhopunjab.com/study/Dictionary.pdf	boldness, bravery	—
+196	ਬੁਹਾਰੀ	ਝਾੜੂ	—	https://padhopunjab.com/study/Dictionary.pdf	besom, broom	—
+197	ਮਿਟਾਉਣਾ	ਲਿਖਿਆ ਹੋਇਆ ਹਟਾਉਣਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	annihilate	—
+198	ਮਿਲਾਉਣਾ	ਦੋ ਚੀਜ਼ਾਂ ਰਲਾਉਣਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	add, adjust, admix, affiliate, aggregate, ally, append, ascribe, attach, attemper, blend	—
+199	ਰਿਸ਼ਵਤਖੋਰ	ਵੱਢੀ ਲੈਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bribee	—
+200	ਰਿਸ਼ਵਤਖੋਰੀ	ਵੱਢੀ ਲੈਣ ਦਾ ਰੁਝਾਨ	—	https://padhopunjab.com/study/Dictionary.pdf	bribery	—
+201	ਲੁਕਾਉਣਾ	ਨਜ਼ਰ ਤੋਂ ਓਹਲੇ ਕਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bescreen	—
+202	ਲੁਭਾਉਣਾ	ਲਾਲਚ ਦੇ ਕੇ ਖਿੱਚਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	arrest, attract, beguilement, bewitch	—
+203	ਵਿਚਾਰਯੋਗ	ਗੌਰ ਕਰਨ ਦੇ ਲਾਇਕ	—	https://padhopunjab.com/study/Dictionary.pdf	arguable	—
+204	ਵਿਹਾਰਯੋਗ	ਅਮਲ ਵਿੱਚ ਲਿਆਉਣ ਦੇ ਲਾਇਕ	—	https://padhopunjab.com/study/Dictionary.pdf	actable	—
+205	ਵਿਰੋਧ	ਮੁਖ਼ਾਲਫ਼ਤ	CP002	https://padhopunjab.com/study/Dictionary.pdf	antagonism, antipathy	—
+206	ਵਿਰੋਧੀ	ਮੁਖ਼ਾਲਫ਼ਤ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	adversary, antagonistic, anti, antipathist, antipodal	—
+207	ਸਮਰੱਥ	ਕੰਮ ਕਰਨ ਦੇ ਯੋਗ	CP002	https://padhopunjab.com/study/Dictionary.pdf	active, capable	—
+208	ਸਮਰੱਥਾ	ਕੰਮ ਕਰਨ ਦੀ ਯੋਗਤਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	ability, adequacy, capability, capableness, capacity	—
+209	ਸੁੱਜਣਾ	ਸੋਜ ਪੈ ਜਾਣੀ	—	https://padhopunjab.com/study/Dictionary.pdf	bulge	—
+210	ਸੱਜਣਤਾ	ਭਲੇ ਮਨੁੱਖ ਵਾਲਾ ਸੁਭਾਅ	—	https://padhopunjab.com/study/Dictionary.pdf	amicability, amicableness, amity, benignancy	—
+211	ਸੰਜਮ	ਆਪਣੇ ਆਪ ਉੱਤੇ ਕਾਬੂ	CP002	https://padhopunjab.com/study/Dictionary.pdf	abstention, asceticism, astriction, astringency	—
+212	ਸੰਜਮੀ	ਆਪਣੀਆਂ ਇੱਛਾਵਾਂ ਨੂੰ ਕਾਬੂ ਰੱਖਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	abstentious, abstinent, ascetic	—
+213	ਹਿਸਾਬ	ਆਮਦਨ ਤੇ ਖ਼ਰਚ ਦਾ ਲੇਖਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	arithmetic, calculation	—
+214	ਹਿਸਾਬੀ	ਸੋਚ ਸਮਝ ਕੇ ਪੈਸਾ ਖ਼ਰਚਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	calculating, calculative, calculator	—
+215	ਅਮਾਨਵਤਾ	ਮਨੁੱਖਤਾ ਦੀ ਘਾਟ	—	https://padhopunjab.com/study/Dictionary.pdf	barbarism	—
+216	ਅਸਮਾਨਤਾ	ਬਰਾਬਰੀ ਦੀ ਘਾਟ	CP002	https://padhopunjab.com/study/Dictionary.pdf	anomalousness, asperity	—
+217	ਅਸਲੀ	ਜੋ ਨਕਲੀ ਨਾ ਹੋਵੇ	CP002	https://padhopunjab.com/study/Dictionary.pdf	actual, archetypal, authentic	—
+218	ਅਸੀਸ	ਭਲੇ ਲਈ ਦਿੱਤੀ ਦੁਆ	CP002	https://padhopunjab.com/study/Dictionary.pdf	benediction, benison, blessing	—
+219	ਅੰਤਰਿਮ	ਅੰਤਿਮ ਫ਼ੈਸਲੇ ਤੱਕ ਲਾਗੂ ਰਹਿਣ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	acting	—
+220	ਅੰਤਿਮ	ਸਭ ਤੋਂ ਅਖੀਰਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bottom, bottommost	—
+221	ਆਧਾਰ	ਕਿਸੇ ਬਣਤਰ ਦੀ ਨੀਂਹ	CP002	https://padhopunjab.com/study/Dictionary.pdf	backbone, base, basis, bottom	—
+222	ਆਧਾਰੀ	ਕਿਸੇ ਉੱਤੇ ਨਿਰਭਰ	—	https://padhopunjab.com/study/Dictionary.pdf	basal, basic	—
+223	ਉਪਕਾਰ	ਕਿਸੇ ਨਾਲ ਕੀਤੀ ਭਲਾਈ	CP002	https://padhopunjab.com/study/Dictionary.pdf	altruism, benevolence	—
+224	ਉਪਕਾਰੀ	ਭਲਾਈ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	beneficent, benevolent	—
+225	ਉਭਰਨਾ	ਸਤ੍ਹਾ ਉੱਤੇ ਆਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	arise, belly	—
+226	ਉਭਾਰਨਾ	ਕਿਸੇ ਗੱਲ ਨੂੰ ਉਘਾੜ ਕੇ ਦਿਖਾਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	arouse	—
+227	ਕੰਗਾਲ	ਬਹੁਤ ਗ਼ਰੀਬ	—	https://padhopunjab.com/study/Dictionary.pdf	beggarly, broke	—
+228	ਕੰਗਾਲੀ	ਘੋਰ ਗ਼ਰੀਬੀ	—	https://padhopunjab.com/study/Dictionary.pdf	beggarliness, beggary	—
+229	ਖਿਆਲ	ਮਨ ਵਿੱਚ ਆਇਆ ਵਿਚਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	attention, belief	—
+230	ਖਿਆਲੀ	ਕੇਵਲ ਕਲਪਨਾ ਵਿੱਚ ਮੌਜੂਦ	—	https://padhopunjab.com/study/Dictionary.pdf	aerial, aeriform, airy	—
+231	ਖੁਸ਼ਹਾਲ	ਸੁਖੀ ਤੇ ਰੱਜਿਆ ਹੋਇਆ	—	https://padhopunjab.com/study/Dictionary.pdf	affluent	—
+232	ਖੁਸ਼ਹਾਲੀ	ਸੁੱਖ ਤੇ ਭਰਪੂਰੀ	CP002	https://padhopunjab.com/study/Dictionary.pdf	affluence	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%96%E0%A9%81%E0%A8%B6%E0%A8%B9%E0%A8%BE%E0%A8%B2%E0%A9%80
+233	ਖੂਬਸੂਰਤ	ਸੋਹਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	beauteous, beautiful	—
+234	ਖੂਬਸੂਰਤੀ	ਸੁਹੱਪਣ	—	https://padhopunjab.com/study/Dictionary.pdf	beauty	—
+235	ਗੁਜ਼ਾਰਨਾ	ਸਮਾਂ ਬਿਤਾਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	afford	—
+236	ਗੁਜ਼ਾਰਾ	ਰੋਜ਼ੀ ਦਾ ਪ੍ਰਬੰਧ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bread	—
+237	ਘੇਰਨਾ	ਚਾਰੇ ਪਾਸਿਓਂ ਰੋਕਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	begird, besiege	—
+238	ਘੇਰਾ	ਚਾਰੇ ਪਾਸੇ ਬਣਿਆ ਚੱਕਰ	CP002	https://padhopunjab.com/study/Dictionary.pdf	besiegement, blockade	—
+239	ਚਿੱਤਰਕਾਰ	ਤਸਵੀਰਾਂ ਬਣਾਉਣ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	artist	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%9A%E0%A8%BF%E0%A9%B1%E0%A8%A4%E0%A8%B0%E0%A8%95%E0%A8%BE%E0%A8%B0
+240	ਚਿੱਤਰਕਾਰੀ	ਤਸਵੀਰਾਂ ਬਣਾਉਣ ਦੀ ਕਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bold	—
+241	ਚੇਤਨ	ਹੋਸ਼ ਵਿੱਚ	—	https://padhopunjab.com/study/Dictionary.pdf	active, animate, attentive	—
+242	ਚੇਤਨਾ	ਸੋਝੀ	CP002	https://padhopunjab.com/study/Dictionary.pdf	angst, awakening	—
+243	ਚੌਕਸ	ਖ਼ਤਰੇ ਬਾਰੇ ਸੁਚੇਤ	CP002	https://padhopunjab.com/study/Dictionary.pdf	alert, argute, attentive, canny	—
+244	ਚੌਕਸੀ	ਨਿਗਰਾਨੀ ਦਾ ਕੰਮ	CP002	https://padhopunjab.com/study/Dictionary.pdf	alertness, care	—
+245	ਛਿੜਕਣਾ	ਬੂੰਦਾਂ ਖਿਲਾਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bedabble, bedew, besprinkle	—
+246	ਛਿੜਕਾਅ	ਬੂੰਦਾਂ ਖਿਲਾਰਨ ਦੀ ਕਿਰਿਆ	—	https://padhopunjab.com/study/Dictionary.pdf	affusion	—
+247	ਜਗਾਉਣਾ	ਨੀਂਦ ਤੋਂ ਉਠਾਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	arouse, awake, awaken	—
+248	ਜਤਾਉਣਾ	ਕਿਸੇ ਗੱਲ ਦਾ ਅਹਿਸਾਸ ਕਰਾਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	admonish	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A8%A4%E0%A8%BE%E0%A8%89%E0%A8%A3%E0%A8%BE
+249	ਜਣਨਾ	ਜਨਮ ਦੇਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	breed	—
+250	ਜਾਣਨਾ	ਕਿਸੇ ਗੱਲ ਤੋਂ ਜਾਣੂ ਹੋਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	appraise, ascertain, calculate	—
+251	ਜਿਲਦਸਾਜ਼	ਕਿਤਾਬਾਂ ਬੰਨ੍ਹਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	binder	—
+252	ਜਿਲਦਸਾਜ਼ੀ	ਕਿਤਾਬਾਂ ਬੰਨ੍ਹਣ ਦਾ ਕੰਮ	CP002	https://padhopunjab.com/study/Dictionary.pdf	binding	—
+253	ਜੋਤਸ਼	ਗ੍ਰਹਿਆਂ ਤੋਂ ਭਵਿੱਖ ਦੱਸਣ ਦੀ ਵਿੱਦਿਆ	—	https://padhopunjab.com/study/Dictionary.pdf	astrology	—
+254	ਜੋਸ਼	ਮਨ ਦਾ ਉਤਸ਼ਾਹ	CP002	https://padhopunjab.com/study/Dictionary.pdf	animation, ardour, calenture	—
+255	ਜੰਗਲੀ	ਜੰਗਲ ਵਿੱਚ ਰਹਿਣ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	barbarian, barbaric, boorish	—
+256	ਜੰਗੀ	ਯੁੱਧ ਨਾਲ ਸੰਬੰਧਿਤ	—	https://padhopunjab.com/study/Dictionary.pdf	campagna	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A9%B0%E0%A8%97%E0%A9%80
+257	ਝਗੜਨਾ	ਆਪਸ ਵਿੱਚ ਲੜਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	altercate, argufy	—
+258	ਝਗੜਾ	ਤਕਰਾਰ	CP002	https://padhopunjab.com/study/Dictionary.pdf	altercation, brawl	—
+259	ਟੋਪੀ	ਸਿਰ ਉੱਤੇ ਪਹਿਨਣ ਵਾਲੀ ਚੀਜ਼	CP002	https://padhopunjab.com/study/Dictionary.pdf	cap	—
+260	ਟੋਲੀ	ਲੋਕਾਂ ਦਾ ਛੋਟਾ ਜਥਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	band, batch, bevy	—
+261	ਤਕੜਾ	ਬਲਵਾਨ	CP002	https://padhopunjab.com/study/Dictionary.pdf	brave, brawny, burly	—
+262	ਤੜਕਾ	ਦਿਨ ਚੜ੍ਹਨ ਤੋਂ ਪਹਿਲਾਂ ਦਾ ਵੇਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	aurora	—
+263	ਤਰਕਸ਼ੀਲ	ਦਲੀਲ ਨਾਲ ਸੋਚਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bright	—
+264	ਤਰਣਸ਼ੀਲ	ਪਾਣੀ ਉੱਤੇ ਤੈਰ ਸਕਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	buoyant	—
+265	ਤਸਦੀਕ	ਪੁਸ਼ਟੀ	CP002	https://padhopunjab.com/study/Dictionary.pdf	affirmation, attestation, authentication	—
+266	ਤਸਦੀਕੀ	ਪੁਸ਼ਟੀ ਨਾਲ ਸੰਬੰਧਿਤ	—	https://padhopunjab.com/study/Dictionary.pdf	affirmatory	—
+267	ਤਾੜਨਾ	ਡਾਂਟਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	admonish, browbeat	—
+268	ਤੋੜਨਾ	ਭੰਨ ਕੇ ਵੱਖ ਕਰਨਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	break	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A9%8B%E0%A9%9C%E0%A8%A8%E0%A8%BE
+269	ਨਕਲ	ਕਿਸੇ ਲਿਖਤ ਦੀ ਉਤਾਰੀ	—	https://padhopunjab.com/study/Dictionary.pdf	artificiality, buffo, burlesque	—
+270	ਨਕਲੀ	ਜੋ ਅਸਲੀ ਨਾ ਹੋਵੇ	CP002	https://padhopunjab.com/study/Dictionary.pdf	apeman, artificial, bogus, Brummagem	—
+271	ਨਿਸ਼ਚਿਤ	ਪਹਿਲਾਂ ਤੋਂ ਤੈਅ	CP002	https://padhopunjab.com/study/Dictionary.pdf	appointed	—
+272	ਨਿਸ਼ਚੇਤ	ਬੇਸੁਰਤ	—	https://padhopunjab.com/study/Dictionary.pdf	breathless	—
+273	ਨਿੰਦਕ	ਬੁਰਾਈਆਂ ਗਿਣਾਉਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	backbiter, calumniator	—
+274	ਨਿੰਦਾ	ਬੁਰਾਈ ਕਰਨ ਦਾ ਕੰਮ	CP002	https://padhopunjab.com/study/Dictionary.pdf	backbiting, calumny, carping	—
+275	ਪਤਲਾ	ਘੱਟ ਮੋਟਾਈ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	airy, angular, attenuated, blear	—
+276	ਪਤੀਲਾ	ਰਸੋਈ ਦਾ ਡੂੰਘਾ ਭਾਂਡਾ	—	https://padhopunjab.com/study/Dictionary.pdf	brewer	—
+277	ਪਾਲਣਾ	ਪੋਸ਼ਣ ਕਰਨਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	abidance, breed	—
+278	ਪੇਲਣਾ	ਜ਼ੋਰ ਲਾ ਕੇ ਧੱਕਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	admix, blend	—
+279	ਪਿੰਜਰ	ਹੱਡੀਆਂ ਦਾ ਢਾਂਚਾ	—	https://padhopunjab.com/study/Dictionary.pdf	anatomy, atomy	—
+280	ਪਿੰਜਰਾ	ਪੰਛੀ ਬੰਦ ਰੱਖਣ ਦਾ ਘਰ	—	https://padhopunjab.com/study/Dictionary.pdf	barracoon, cage	—
+281	ਪੀਲਾ	ਹਲਦੀ ਵਰਗੇ ਰੰਗ ਦਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	ashen, bleak	—
+282	ਪੀੜਾ	ਦਰਦ	CP002	https://padhopunjab.com/study/Dictionary.pdf	affliction, anguish, assuagement, brawny	—
+283	ਪੁਰਾਖੋਜ	ਪੁਰਾਤਨ ਵਸਤਾਂ ਦੀ ਖੋਜ	—	https://padhopunjab.com/study/Dictionary.pdf	antiquarianism	—
+284	ਪੁਰਾਖੋਜੀ	ਪੁਰਾਤਨ ਵਸਤਾਂ ਦਾ ਖੋਜੀ	—	https://padhopunjab.com/study/Dictionary.pdf	antiquary	—
+285	ਪੇਟੀ	ਸਮਾਨ ਰੱਖਣ ਦਾ ਸੰਦੂਕ	CP002	https://padhopunjab.com/study/Dictionary.pdf	ark, belt	—
+286	ਪੱਟੀ	ਜ਼ਖ਼ਮ ਉੱਤੇ ਬੰਨ੍ਹਣ ਵਾਲੀ ਲੀਰ	CP002	https://padhopunjab.com/study/Dictionary.pdf	Berlin, binding, brace, caddis	—
+287	ਪ੍ਰਤਿਪੱਖ	ਵਿਰੁੱਧ ਧਿਰ	—	https://padhopunjab.com/study/Dictionary.pdf	antithesis	—
+288	ਪ੍ਰਤਿਪੱਖੀ	ਵਿਰੁੱਧ ਧਿਰ ਦਾ ਵਿਅਕਤੀ	—	https://padhopunjab.com/study/Dictionary.pdf	adversary	—
+289	ਪ੍ਰੀਤ	ਪਿਆਰ	—	https://padhopunjab.com/study/Dictionary.pdf	affection, amour	—
+290	ਪ੍ਰੇਤ	ਭੂਤ	—	https://padhopunjab.com/study/Dictionary.pdf	bogle, cacodemon	—
+291	ਬਕਵਾਸ	ਬੇਮਤਲਬ ਗੱਲਾਂ	—	https://padhopunjab.com/study/Dictionary.pdf	blab, blind, bunkum, cackling	—
+292	ਬਕਵਾਸੀ	ਬੇਮਤਲਬ ਗੱਲਾਂ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	cackler	—
+293	ਬਦਜ਼ਬਾਨ	ਮੰਦੇ ਬੋਲ ਬੋਲਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	abusive	—
+294	ਬਦਜ਼ਬਾਨੀ	ਮੰਦੇ ਬੋਲ ਬੋਲਣ ਦੀ ਆਦਤ	—	https://padhopunjab.com/study/Dictionary.pdf	abuse, abusiveness	—
+295	ਬਦਨਾਮੀ	ਮਾੜੀ ਸ਼ੁਹਰਤ	CP002	https://padhopunjab.com/study/Dictionary.pdf	attainder, calumny	—
+296	ਬਦਾਮੀ	ਬਦਾਮ ਦੀ ਗਿਰੀ ਦੇ ਛਿਲਕੇ ਵਰਗੇ ਰੰਗ ਦਾ	—	https://padhopunjab.com/study/Dictionary.pdf	brown	—
+297	ਬੁਰਕਾ	ਮੂੰਹ ਤੇ ਸਰੀਰ ਢੱਕਣ ਵਾਲਾ ਲਿਬਾਸ	—	https://padhopunjab.com/study/Dictionary.pdf	bundle, burnous	—
+298	ਬੁਰਾ	ਮਾੜਾ	—	https://padhopunjab.com/study/Dictionary.pdf	addle, bad	—
+299	ਬੁਲਾਰਾ	ਭਾਸ਼ਣ ਦੇਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	addresser, articulate	—
+300	ਬੁਲਾਵਾ	ਸੱਦਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bid, calling	—
+301	ਬੇਤਰਤੀਬ	ਬਿਨਾਂ ਕਿਸੇ ਕ੍ਰਮ ਤੋਂ	—	https://padhopunjab.com/study/Dictionary.pdf	amorphous, anomalous	—
+302	ਬੇਤਰਤੀਬੀ	ਤਰਤੀਬ ਦੀ ਘਾਟ	CP002	https://padhopunjab.com/study/Dictionary.pdf	accident, anomaly	—
+303	ਮਨੋਰੰਜਕ	ਮਨ ਪਰਚਾਉਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	amusing	—
+304	ਮਨੋਰੰਜਨ	ਮਨ ਪਰਚਾਉਣ ਦਾ ਸਾਧਨ	CP002	https://padhopunjab.com/study/Dictionary.pdf	amusement, attraction	—
+305	ਮਨੋਹਰ	ਮਨ ਨੂੰ ਚੰਗਾ ਲੱਗਣ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	attractive, beauteous	—
+306	ਮੋਹਰੀ	ਅਗਵਾਈ ਕਰਨ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	beater, bellwether, braid, braiding	—
+307	ਮਿਲਣਸਾਰ	ਲੋਕਾਂ ਨਾਲ ਸੌਖੇ ਹੀ ਘੁਲਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	amiable	—
+308	ਮਿਲਣਸਾਰੀ	ਲੋਕਾਂ ਨਾਲ ਘੁਲਣ ਦਾ ਸੁਭਾਅ	—	https://padhopunjab.com/study/Dictionary.pdf	amiability	—
+309	ਮੰਗਣਾ	ਕਿਸੇ ਕੋਲੋਂ ਚੀਜ਼ ਚਾਹੁਣਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	ask	—
+310	ਮੰਗਤਾ	ਭੀਖ ਮੰਗਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	almsman, beggar, cadger	—
+311	ਮੰਡਲ	ਗੋਲ ਘੇਰਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	aura, belt	—
+312	ਮੰਡਲੀ	ਕਲਾਕਾਰਾਂ ਦਾ ਜਥਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	band, board, cabal	—
+313	ਰੋਕਣਾ	ਰਾਹ ਵਿੱਚ ਅੜਿੱਕਾ ਪਾਉਣਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	arrest, ban, block, boggle, bridle	—
+314	ਰੋਣਾ	ਹੰਝੂ ਵਹਾਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bewail	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%B0%E0%A9%8B%E0%A8%A3%E0%A8%BE
+315	ਲੜਕਾ	ਮੁੰਡਾ	—	https://padhopunjab.com/study/Dictionary.pdf	boy	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A9%9C%E0%A8%95%E0%A8%BE
+316	ਲੜਾਕਾ	ਲੜਨ ਦਾ ਸ਼ੌਕੀਨ	—	https://padhopunjab.com/study/Dictionary.pdf	aggressive, barrator, belligerent, brawler, cantankerous	—
+317	ਵਧਣਾ	ਆਕਾਰ ਵਿੱਚ ਵੱਡਾ ਹੋਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	accrue, afflux	—
+318	ਵਾਧਾ	ਮਾਤਰਾ ਵਿੱਚ ਹੋਇਆ ਇਜ਼ਾਫ਼ਾ	—	https://padhopunjab.com/study/Dictionary.pdf	accretion, addendum, addition, affixture, aggrandizement, amplification, appendage, augment, augmentation	—
+319	ਵਰਦਾਨ	ਮਿਲਿਆ ਹੋਇਆ ਵਿਸ਼ੇਸ਼ ਆਸ਼ੀਰਵਾਦ	—	https://padhopunjab.com/study/Dictionary.pdf	blessing	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%B0%E0%A8%A6%E0%A8%BE%E0%A8%A8
+320	ਵੀਰਾਨ	ਉਜਾੜ	—	https://padhopunjab.com/study/Dictionary.pdf	abandoned, arid, bleak	—
+321	ਵਿਚਕਾਰ	ਦੋਹਾਂ ਦੇ ਦਰਮਿਆਨ	—	https://padhopunjab.com/study/Dictionary.pdf	between	—
+322	ਵਿਚਾਰ	ਮਨ ਦੀ ਸੋਚ	—	https://padhopunjab.com/study/Dictionary.pdf	attitude, belief	—
+323	ਵਿਦਮਾਨ	ਮੌਜੂਦ	—	https://padhopunjab.com/study/Dictionary.pdf	actual	—
+324	ਵਿਮਾਨ	ਹਵਾਈ ਜਹਾਜ਼	—	https://padhopunjab.com/study/Dictionary.pdf	aeroplane, aircraft	—
+325	ਸਮਝਾਉਣਾ	ਗੱਲ ਦਾ ਭਾਵ ਸਪਸ਼ਟ ਕਰਨਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	admonish, announce	—
+326	ਸੁਝਾਉਣਾ	ਕੋਈ ਉਪਾਅ ਦੱਸਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	advert	—
+327	ਸਮੁੰਦਰ	ਵਿਸ਼ਾਲ ਜਲ ਰਾਸ਼ੀ	CP002	https://padhopunjab.com/study/Dictionary.pdf	blue, brine	—
+328	ਸੁੰਦਰੀ	ਸੋਹਣੀ ਇਸਤਰੀ	—	https://padhopunjab.com/study/Dictionary.pdf	beauty, belle	—
+329	ਸਹਾਰਨਾ	ਔਖ ਝੱਲਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	carry	—
+330	ਸਹਾਰਾ	ਆਸਰਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	anchor, anchorage, ancon, backbone, backing, bolstering, bulwark, buttress	—
+331	ਸ਼ਰਾਬ	ਮਦਿਰਾ	—	https://padhopunjab.com/study/Dictionary.pdf	alcohol	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%B6%E0%A8%B0%E0%A8%BE%E0%A8%AC
+332	ਸ਼ਰਾਬੀ	ਮਦਿਰਾ ਪੀਣ ਦਾ ਆਦੀ	—	https://padhopunjab.com/study/Dictionary.pdf	alcoholic, bibber, bibulous, boozy	—
+333	ਸੀਨਾ	ਛਾਤੀ	—	https://padhopunjab.com/study/Dictionary.pdf	bosom, breast	—
+334	ਸੀਮਾ	ਹੱਦ	CP002	https://padhopunjab.com/study/Dictionary.pdf	border, borderline, boundary, bounds	—
+335	ਹਮਲਾ	ਕਿਸੇ ਉੱਤੇ ਕੀਤਾ ਧਾਵਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	aggression, assault	—
+336	ਹਲਕਾ	ਘੱਟ ਭਾਰ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	airy, belt	—
+337	ਹਵਾਦਾਰ	ਹਵਾ ਲੰਘਣ ਦੀ ਥਾਂ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	airy, blowy, breezy	—
+338	ਹਵਾਦਾਰੀ	ਕਮਰੇ ਵਿੱਚ ਹਵਾ ਆਉਣ ਤੇ ਜਾਣ ਦਾ ਪ੍ਰਬੰਧ	—	https://padhopunjab.com/study/Dictionary.pdf	breeziness	—
+339	ਅਗਿਆਨ	ਗਿਆਨ ਦੀ ਘਾਟ	—	https://padhopunjab.com/study/Dictionary.pdf	blindness	https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%97%E0%A8%BF%E0%A8%86%E0%A8%A8
+340	ਅਗਿਆਨੀ	ਗਿਆਨ ਤੋਂ ਵਾਂਝਾ ਵਿਅਕਤੀ	—	https://padhopunjab.com/study/Dictionary.pdf	benighted, blind	—
+341	ਅਟਾਰਨੀ	ਕਾਨੂੰਨੀ ਨੁਮਾਇੰਦਾ	—	https://padhopunjab.com/study/Dictionary.pdf	attorney	—
+342	ਅਟਾਰੀ	ਉੱਪਰਲੀ ਮੰਜ਼ਲ ਦਾ ਕਮਰਾ	—	https://padhopunjab.com/study/Dictionary.pdf	attic	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%9F%E0%A8%BE%E0%A8%B0%E0%A9%80
+343	ਅਡੰਬਰ	ਦਿਖਾਵਾ	—	https://padhopunjab.com/study/Dictionary.pdf	affectation, bravery	—
+344	ਅੰਬਾਰ	ਵੱਡਾ ਢੇਰ	CP002	https://padhopunjab.com/study/Dictionary.pdf	accumulation	https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A9%B0%E0%A8%AC%E0%A8%BE%E0%A8%B0
+345	ਅਪ੍ਰਚਲਿਤ	ਜੋ ਵਰਤੋਂ ਵਿੱਚ ਨਾ ਹੋਵੇ	—	https://padhopunjab.com/study/Dictionary.pdf	antiquated	—
+346	ਪ੍ਰਚਲਿਤ	ਜੋ ਵਰਤੋਂ ਵਿੱਚ ਹੋਵੇ	CP002	https://padhopunjab.com/study/Dictionary.pdf	actual	—
+347	ਅਭਿਮਾਨ	ਘੁਮੰਡ	—	https://padhopunjab.com/study/Dictionary.pdf	arrogance	https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%AD%E0%A8%BF%E0%A8%AE%E0%A8%BE%E0%A8%A8
+348	ਅਭਿਮਾਨੀ	ਘੁਮੰਡ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	arrogant	—
+349	ਅਵਿਹਾਰਕ	ਅਮਲ ਵਿੱਚ ਨਾ ਲਿਆਂਦਾ ਜਾ ਸਕਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bookish	—
+350	ਵਿਹਾਰਕ	ਅਮਲ ਵਿੱਚ ਲਿਆਉਣ ਯੋਗ	CP002	https://padhopunjab.com/study/Dictionary.pdf	applied, businesslike	—
+351	ਅਸਥਿਰਤਾ	ਟਿਕਾਅ ਦੀ ਘਾਟ	CP002	https://padhopunjab.com/study/Dictionary.pdf	caducity	—
+352	ਸਥਿਰਤਾ	ਟਿਕਾਅ	CP002	https://padhopunjab.com/study/Dictionary.pdf	calm, calmness	—
+353	ਅਸਾਵਧਾਨ	ਧਿਆਨ ਨਾ ਰੱਖਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	careless	—
+354	ਅਸਾਵਧਾਨੀ	ਧਿਆਨ ਦੀ ਘਾਟ	CP002	https://padhopunjab.com/study/Dictionary.pdf	carelessness	—
+355	ਅਸੁਭਾਵਿਕ	ਸੁਭਾਅ ਤੋਂ ਉਲਟ	—	https://padhopunjab.com/study/Dictionary.pdf	artificial	—
+356	ਸੁਭਾਵਿਕ	ਕੁਦਰਤੀ	—	https://padhopunjab.com/study/Dictionary.pdf	artless	—
+357	ਆਗਿਆਕਾਰ	ਹੁਕਮ ਮੰਨਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	biddable	—
+358	ਆਗਿਆਕਾਰੀ	ਹੁਕਮ ਮੰਨਣ ਦਾ ਗੁਣ	CP002	https://padhopunjab.com/study/Dictionary.pdf	amenable	https://punjabipedia.org/topic.aspx?txt=%E0%A8%86%E0%A8%97%E0%A8%BF%E0%A8%86%E0%A8%95%E0%A8%BE%E0%A8%B0%E0%A9%80
+359	ਆਦੇਸ਼	ਹੁਕਮ	CP002	https://padhopunjab.com/study/Dictionary.pdf	behest	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%86%E0%A8%A6%E0%A9%87%E0%A8%B6
+360	ਆਵੇਸ਼	ਭਾਵਨਾ ਦਾ ਤੇਜ਼ ਉਭਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	ardency, ardour	—
+361	ਆਸਰਾ	ਸਹਾਰਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	aegis, anchor, anchorage, asylum, backbone, backing, bulwark, buttress	—
+362	ਆਸਾਰ	ਕਿਸੇ ਗੱਲ ਦੇ ਸੰਕੇਤ	—	https://padhopunjab.com/study/Dictionary.pdf	background	https://punjabipedia.org/topic.aspx?txt=%E0%A8%86%E0%A8%B8%E0%A8%BE%E0%A8%B0
+363	ਇਕੱਠ	ਇੱਕ ਥਾਂ ਜੁੜੇ ਲੋਕਾਂ ਦਾ ਸਮੂਹ	CP002	https://padhopunjab.com/study/Dictionary.pdf	accumulation, aggregation, assemblage, assembly	—
+364	ਇਕੱਠਾ	ਇੱਕ ਥਾਂ ਜੁੜਿਆ ਹੋਇਆ	—	https://padhopunjab.com/study/Dictionary.pdf	aggregate	—
+365	ਉਛਲਣਾ	ਉੱਪਰ ਨੂੰ ਕੁੱਦਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bounce	—
+366	ਉਛਾਲਣਾ	ਕਿਸੇ ਚੀਜ਼ ਨੂੰ ਉੱਪਰ ਸੁੱਟਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bob	—
+367	ਉਦਮੀ	ਮਿਹਨਤ ਨਾਲ ਕੰਮ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	active, assiduous	—
+368	ਉਮੀਦ	ਆਸ	CP002	https://padhopunjab.com/study/Dictionary.pdf	anticipation, buoyancy	—
+369	ਉਪਸਥਿਤ	ਹਾਜ਼ਰ	—	https://padhopunjab.com/study/Dictionary.pdf	attendant	—
+370	ਉਪਸਥਿਤੀ	ਹਾਜ਼ਰੀ	—	https://padhopunjab.com/study/Dictionary.pdf	attendance	—
+371	ਕਬੀਨਾ	ਮੰਤਰੀ ਮੰਡਲ	—	https://padhopunjab.com/study/Dictionary.pdf	cabinet	—
+372	ਕਮੀਨਾ	ਨੀਵੇਂ ਸੁਭਾਅ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	abject, bad	—
+373	ਕਮਾਲ	ਅਸਚਰਜ ਕਾਰਨਾਮਾ	—	https://padhopunjab.com/study/Dictionary.pdf	accomplishment, acme	—
+374	ਕਾਬਲ	ਯੋਗ	CP002	https://padhopunjab.com/study/Dictionary.pdf	apt, capable	—
+375	ਕਿੱਲੀ	ਕੰਧ ਉੱਤੇ ਟੰਗਣ ਲਈ ਠੋਕੀ ਮੇਖ	—	https://padhopunjab.com/study/Dictionary.pdf	axle	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%BF%E0%A9%B1%E0%A8%B2%E0%A9%80
+376	ਕੁੱਲੀ	ਛੋਟੀ ਝੌਂਪੜੀ	—	https://padhopunjab.com/study/Dictionary.pdf	cabin, carrier	—
+377	ਕੱਢਣਾ	ਅੰਦਰੋਂ ਬਾਹਰ ਲਿਆਉਣਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	abstract	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A9%B1%E0%A8%A2%E0%A8%A3%E0%A8%BE
+378	ਕੱਸਣਾ	ਘੁੱਟ ਕੇ ਬੰਨ੍ਹਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	astringe, brace	—
+379	ਗਰਮਾਉਣਾ	ਤਾਪ ਵਧਾਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	calorify	—
+380	ਭਰਮਾਉਣਾ	ਭੁਲੇਖੇ ਵਿੱਚ ਪਾਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	allure, bewilder, blandish	—
+381	ਗੁਬਾਰਾ	ਹਵਾ ਨਾਲ ਫੁੱਲਣ ਵਾਲਾ ਖਿਡੌਣਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	air-bladder, airship	—
+382	ਦੁਬਾਰਾ	ਫਿਰ ਤੋਂ	—	https://padhopunjab.com/study/Dictionary.pdf	afresh, anew, anon	—
+383	ਗੁਮਰਾਹ	ਕੁਰਾਹੇ ਪਿਆ ਹੋਇਆ	—	https://padhopunjab.com/study/Dictionary.pdf	aberrant	—
+384	ਗੁਮਰਾਹੀ	ਕੁਰਾਹੇ ਪੈਣ ਦੀ ਹਾਲਤ	—	https://padhopunjab.com/study/Dictionary.pdf	aberrance	—
+385	ਚਮਕਦਾਰ	ਲਿਸ਼ਕ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	beamy, bright, brilliant	—
+386	ਲਚਕਦਾਰ	ਸੌਖਾ ਮੁੜ ਸਕਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	buoyant	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A8%9A%E0%A8%95%E0%A8%A6%E0%A8%BE%E0%A8%B0
+387	ਚਮਕੀਲਾ	ਲਿਸ਼ਕਦਾ ਹੋਇਆ	CP002	https://padhopunjab.com/study/Dictionary.pdf	ardent, aurcate, brightish, brilliant	—
+388	ਲਚਕੀਲਾ	ਜੋ ਬਿਨਾਂ ਟੁੱਟੇ ਮੁੜ ਜਾਵੇ	—	https://padhopunjab.com/study/Dictionary.pdf	accommodating	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A8%9A%E0%A8%95%E0%A9%80%E0%A8%B2%E0%A8%BE
+389	ਚਾਂਦਨੀ	ਚੰਦ ਦੀ ਰੌਸ਼ਨੀ	—	https://padhopunjab.com/study/Dictionary.pdf	awning	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%9A%E0%A8%BE%E0%A8%82%E0%A8%A6%E0%A8%A8%E0%A9%80
+390	ਚਾਂਦੀ	ਇੱਕ ਚਿੱਟੀ ਕੀਮਤੀ ਧਾਤ	CP002	https://padhopunjab.com/study/Dictionary.pdf	argent	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A8%BE%E0%A8%82%E0%A8%A6%E0%A9%80
+391	ਜਚਣਾ	ਸੋਭਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	become, beseem	—
+392	ਜਾਚਣਾ	ਪਰਖਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	balance	—
+393	ਝੁੱਲਣਾ	ਹਵਾ ਨਾਲ ਹਿੱਲਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	blow	—
+394	ਝੱਲਣਾ	ਸਹਿਣ ਕਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	abide	—
+395	ਟਿਕਣਾ	ਇੱਕ ਥਾਂ ਠਹਿਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bottom	—
+396	ਟਿਕਾਅ	ਸਥਿਰਤਾ	—	https://padhopunjab.com/study/Dictionary.pdf	calm, calmness	—
+397	ਟੀਕਾ	ਲਿਖਤ ਦੀ ਵਿਸਤਾਰ ਨਾਲ ਕੀਤੀ ਵਿਆਖਿਆ	CP002	https://padhopunjab.com/study/Dictionary.pdf	annotation, annotatory	—
+398	ਟੀਚਾ	ਮੰਜ਼ਿਲ ਜਾਂ ਉਦੇਸ਼	CP002	https://padhopunjab.com/study/Dictionary.pdf	aim, ambition	—
+399	ਡੋਡੀ	ਅਣਖਿੜੀ ਕਲੀ	—	https://padhopunjab.com/study/Dictionary.pdf	bulb	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A1%E0%A9%8B%E0%A8%A1%E0%A9%80
+400	ਡੋਰੀ	ਪਤਲੀ ਰੱਸੀ	CP002	https://padhopunjab.com/study/Dictionary.pdf	band, brace, button	—
+401	ਡੋਲਣਾ	ਡਗਮਗਾਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	balance	—
+402	ਡੋਲਾ	ਵਹੁਟੀ ਦੀ ਪਾਲਕੀ	—	https://padhopunjab.com/study/Dictionary.pdf	biceps, cacolet	—
+403	ਢੁਕਣਾ	ਨੇੜੇ ਪਹੁੰਚਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	befit	—
+404	ਢੱਕਣਾ	ਪਰਦਾ ਪਾਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bescreen, bespread	—
+405	ਦੁਖਦਾਈ	ਤਕਲੀਫ਼ ਦੇਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	baneful, bitter, bothersome, burdensome, calamitous	—
+406	ਸੁਖਦਾਈ	ਆਰਾਮ ਦੇਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	anodyne	—
+407	ਦੌਲਤਮੰਦ	ਧਨਵਾਨ	—	https://padhopunjab.com/study/Dictionary.pdf	affluent	—
+408	ਦੌਲਤਮੰਦੀ	ਅਮੀਰੀ	—	https://padhopunjab.com/study/Dictionary.pdf	affluence	—
+409	ਨਕਸ਼ਾ	ਧਰਤੀ ਦੇ ਕਿਸੇ ਹਿੱਸੇ ਦਾ ਚਿੱਤਰ	CP002	https://padhopunjab.com/study/Dictionary.pdf	approximation	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%95%E0%A8%B6%E0%A8%BE
+410	ਨਸ਼ਾ	ਮਾਦਕ ਪਦਾਰਥ ਦਾ ਅਸਰ	—	https://padhopunjab.com/study/Dictionary.pdf	addiction	—
+411	ਨਿਰਧਾਰਕ	ਫ਼ੈਸਲਾ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	assignor	—
+412	ਨਿਰਾਰਥਕ	ਜਿਸ ਦਾ ਕੋਈ ਅਰਥ ਨਾ ਹੋਵੇ	—	https://padhopunjab.com/study/Dictionary.pdf	airy	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BF%E0%A8%B0%E0%A8%BE%E0%A8%B0%E0%A8%A5%E0%A8%95
+413	ਨਿਸ਼ਚਾ	ਪੱਕਾ ਵਿਸ਼ਵਾਸ ਜਾਂ ਇਰਾਦਾ	—	https://padhopunjab.com/study/Dictionary.pdf	belief	—
+414	ਨਿਸ਼ਠਾ	ਡੂੰਘੀ ਲਗਨ	—	https://padhopunjab.com/study/Dictionary.pdf	attachment	—
+415	ਨਿਸ਼ਾਨ	ਪਛਾਣ ਲਈ ਲਾਇਆ ਚਿੰਨ੍ਹ	—	https://padhopunjab.com/study/Dictionary.pdf	badge, banner	—
+416	ਨਿਸ਼ਾਨਾ	ਉਹ ਥਾਂ ਜਿੱਥੇ ਤੀਰ ਜਾਂ ਗੋਲੀ ਮਾਰਨੀ ਹੋਵੇ	CP002	https://padhopunjab.com/study/Dictionary.pdf	ambition	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BF%E0%A8%B6%E0%A8%BE%E0%A8%A8%E0%A8%BE
+417	ਪਟਾਰੀ	ਛੋਟੀ ਸੰਦੂਕੜੀ	—	https://padhopunjab.com/study/Dictionary.pdf	basket	—
+418	ਪਾਦਰੀ	ਈਸਾਈ ਧਰਮ ਦਾ ਪ੍ਰਚਾਰਕ	—	https://padhopunjab.com/study/Dictionary.pdf	abbe, canonry	—
+419	ਪਰਵਾਹ	ਕਿਸੇ ਗੱਲ ਦੀ ਚਿੰਤਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	care	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%B0%E0%A8%B5%E0%A8%BE%E0%A8%B9
+420	ਪ੍ਰਵਾਹ	ਪਾਣੀ ਆਦਿ ਦਾ ਵਹਾਅ	—	https://padhopunjab.com/study/Dictionary.pdf	afflux	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A9%8D%E0%A8%B0%E0%A8%B5%E0%A8%BE%E0%A8%B9
+421	ਪਿਆਰਾ	ਮਨ ਨੂੰ ਚੰਗਾ ਲੱਗਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	beloved	—
+422	ਪਿਆਸਾ	ਜਿਸ ਨੂੰ ਪਾਣੀ ਪੀਣ ਦੀ ਲੋੜ ਹੋਵੇ	—	https://padhopunjab.com/study/Dictionary.pdf	athirst	—
+423	ਪੇਸ਼	ਸਾਹਮਣੇ ਹਾਜ਼ਰ	—	https://padhopunjab.com/study/Dictionary.pdf	affix	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A9%87%E0%A8%B6
+424	ਪੇਸ਼ਾ	ਰੋਜ਼ੀ ਕਮਾਉਣ ਦਾ ਕੰਮ	CP002	https://padhopunjab.com/study/Dictionary.pdf	avocation, business, calling, career	—
+425	ਪ੍ਰਾਂਤ	ਸੂਬਾ	—	https://padhopunjab.com/study/Dictionary.pdf	canton	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A9%8D%E0%A8%B0%E0%A8%BE%E0%A8%82%E0%A8%A4
+426	ਪ੍ਰਾਂਤਕ	ਸੂਬੇ ਨਾਲ ਸੰਬੰਧਿਤ	—	https://padhopunjab.com/study/Dictionary.pdf	cantonal	—
+427	ਫਟਣਾ	ਪਾਟ ਜਾਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	burst	—
+428	ਫਬਣਾ	ਸੋਹਣਾ ਲੱਗਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	become, befit	—
+429	ਫਿਕਰ	ਚਿੰਤਾ	—	https://padhopunjab.com/study/Dictionary.pdf	anxiety, bother, botheration, care	—
+430	ਫਿਰ	ਮੁੜ ਕੇ	—	https://padhopunjab.com/study/Dictionary.pdf	again	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AB%E0%A8%BF%E0%A8%B0
+431	ਬਚਣਾ	ਖ਼ਤਰੇ ਤੋਂ ਸੁਰੱਖਿਅਤ ਰਹਿਣਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	abide, avoid	—
+432	ਬਣਨਾ	ਕੋਈ ਰੂਪ ਧਾਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	affect, border	—
+433	ਬਹੁਤ	ਵੱਡੀ ਮਾਤਰਾ ਵਿੱਚ	—	https://padhopunjab.com/study/Dictionary.pdf	abundant, affluent, amply, awfully	—
+434	ਬੁੱਤ	ਮੂਰਤੀ	—	https://padhopunjab.com/study/Dictionary.pdf	ambo	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A9%81%E0%A9%B1%E0%A8%A4
+435	ਬਿਆਉਣਾ	ਪਸ਼ੂ ਦਾ ਬੱਚਾ ਜੰਮਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	calve	—
+436	ਬਿਆਨਣਾ	ਵਰਣਨ ਕਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	allege	—
+437	ਬੁਨਿਆਦ	ਨੀਂਹ	—	https://padhopunjab.com/study/Dictionary.pdf	basis	—
+438	ਬੁਨਿਆਦੀ	ਮੁੱਢਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	archetypal	—
+439	ਬੇਕਦਰੀ	ਕਿਸੇ ਦੇ ਗੁਣਾਂ ਨੂੰ ਮਹੱਤਵ ਨਾ ਦੇਣਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	abasement	—
+440	ਬੇਕਰੀ	ਡਬਲਰੋਟੀ ਤੇ ਕੇਕ ਬਣਾਉਣ ਦੀ ਦੁਕਾਨ	—	https://padhopunjab.com/study/Dictionary.pdf	bakery	—
+441	ਬੇਨਿਯਮ	ਨਿਯਮ ਤੋਂ ਬਿਨਾਂ	—	https://padhopunjab.com/study/Dictionary.pdf	anomalistic	—
+442	ਬੇਨਿਯਮੀ	ਨਿਯਮ ਦੀ ਉਲੰਘਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	anomaly	—
+443	ਬੇਰਹਿਮ	ਨਿਰਦਈ	—	https://padhopunjab.com/study/Dictionary.pdf	callous	—
+444	ਬੇਰਹਿਮੀ	ਬੇਦਰਦੀ	—	https://padhopunjab.com/study/Dictionary.pdf	callousness	—
+445	ਭਲਾਈ	ਨੇਕੀ	CP002	https://padhopunjab.com/study/Dictionary.pdf	benefaction, beneficence, benefit, betterment	—
+446	ਭਾਈ	ਸਕਾ ਭਰਾ	—	https://padhopunjab.com/study/Dictionary.pdf	brother	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A8%BE%E0%A8%88
+447	ਭਿਖਾਰੀ	ਭੀਖ ਮੰਗਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	almsman, beadsman, beggar	—
+448	ਲਿਖਾਰੀ	ਲਿਖਤ ਰਚਣ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	author	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A8%BF%E0%A8%96%E0%A8%BE%E0%A8%B0%E0%A9%80
+449	ਮਗਜ਼	ਦਿਮਾਗ਼	—	https://padhopunjab.com/study/Dictionary.pdf	albumen, brain	—
+450	ਮੇਜ਼	ਸਮਾਨ ਰੱਖਣ ਲਈ ਪਾਵਿਆਂ ਵਾਲਾ ਫੱਟਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	board	—
+451	ਮਦਹੋਸ਼	ਨਸ਼ੇ ਵਿੱਚ ਚੂਰ	—	https://padhopunjab.com/study/Dictionary.pdf	besotted	—
+452	ਮਦਹੋਸ਼ੀ	ਨਸ਼ੇ ਦੀ ਹਾਲਤ	—	https://padhopunjab.com/study/Dictionary.pdf	besottedness	—
+453	ਮਨਸ਼ਾ	ਇਰਾਦਾ	—	https://padhopunjab.com/study/Dictionary.pdf	aim	—
+454	ਮਸ਼ਾਲ	ਬਲਦੀ ਹੋਈ ਹੱਥ ਵਿੱਚ ਫੜਨ ਵਾਲੀ ਬੱਤੀ	CP002	https://padhopunjab.com/study/Dictionary.pdf	balefire, brand, burning	—
+455	ਮਹਾਜਨ	ਸ਼ਾਹੂਕਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	banker	—
+456	ਮਹਾਨ	ਵੱਡੇ ਗੁਣਾਂ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	awful, big	—
+457	ਮਹਾਨਤਾ	ਵਡਿਆਈ ਦਾ ਦਰਜਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bigness	—
+458	ਮਾਨਤਾ	ਰਸਮੀ ਪ੍ਰਵਾਨਗੀ	CP002	https://padhopunjab.com/study/Dictionary.pdf	acceptance, canon	—
+459	ਮਾਤਰਾ	ਕਿਸੇ ਚੀਜ਼ ਦੀ ਮਿਣੀ ਹੋਈ ਮਿਕਦਾਰ	CP002	https://padhopunjab.com/study/Dictionary.pdf	appreciable, bulk	—
+460	ਮਾਰਨਾ	ਜਾਨ ਲੈਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	belabour, billow	—
+461	ਮੋਹ	ਲਗਾਅ	—	https://padhopunjab.com/study/Dictionary.pdf	affection, allure, allurement, alluvion, attachment, attraction	—
+462	ਮੋਹਕ	ਮਨ ਨੂੰ ਖਿੱਚਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	alluring, bewitching	—
+463	ਮੰਗਣੀ	ਵਿਆਹ ਦਾ ਰਿਸ਼ਤਾ ਪੱਕਾ ਕਰਨ ਦੀ ਰਸਮ	—	https://padhopunjab.com/study/Dictionary.pdf	affiance, betrothal	—
+464	ਮੰਦਗੀ	ਕਾਰੋਬਾਰ ਵਿੱਚ ਸੁਸਤੀ	—	https://padhopunjab.com/study/Dictionary.pdf	badness	—
+465	ਰਾਜਦੂਤ	ਵਿਦੇਸ਼ ਵਿੱਚ ਦੇਸ਼ ਦਾ ਪ੍ਰਤੀਨਿਧ	—	https://padhopunjab.com/study/Dictionary.pdf	ambassador	—
+466	ਰਾਜਦੂਤੀ	ਵਿਦੇਸ਼ ਵਿੱਚ ਆਪਣੇ ਦੇਸ਼ ਦੀ ਨੁਮਾਇੰਦਗੀ	—	https://padhopunjab.com/study/Dictionary.pdf	ambassadorial	—
+467	ਰਿਸ਼ਤਾ	ਨਾਤਾ	—	https://padhopunjab.com/study/Dictionary.pdf	affinity, alliance	—
+468	ਰਿਸ਼ਵਤ	ਵੱਢੀ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bribe	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%B0%E0%A8%BF%E0%A8%B6%E0%A8%B5%E0%A8%A4
+469	ਲਗਨ	ਕੰਮ ਪ੍ਰਤੀ ਡੂੰਘੀ ਰੁਚੀ	—	https://padhopunjab.com/study/Dictionary.pdf	affection, assiduity, bias	—
+470	ਲੀਨ	ਕੰਮ ਵਿੱਚ ਪੂਰੀ ਤਰ੍ਹਾਂ ਮਗਨ	—	https://padhopunjab.com/study/Dictionary.pdf	abstracted, busy	—
+471	ਲਾਭ	ਖ਼ਰਚ ਕੱਢ ਕੇ ਬਚੀ ਕਮਾਈ	—	https://padhopunjab.com/study/Dictionary.pdf	benefit, booty	—
+472	ਲੋਭ	ਲਾਲਚ	—	https://padhopunjab.com/study/Dictionary.pdf	allure, allurement, bait	—
+473	ਲੇਖਾਕਾਰ	ਹਿਸਾਬ ਰੱਖਣ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	accountant	—
+474	ਲੇਖਾਕਾਰੀ	ਹਿਸਾਬ ਰੱਖਣ ਦੀ ਵਿੱਦਿਆ	CP002	https://padhopunjab.com/study/Dictionary.pdf	accountancy	—
+475	ਵਧੀਆ	ਉੱਤਮ	CP002	https://padhopunjab.com/study/Dictionary.pdf	admirable, away, best	—
+476	ਵਧੀਕ	ਆਮ ਮਾਤਰਾ ਤੋਂ ਵੱਧ	CP002	https://padhopunjab.com/study/Dictionary.pdf	added, additional	—
+477	ਵਰਤਣਾ	ਇਸਤੇਮਾਲ ਕਰਨਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	affect, apply	—
+478	ਵਾਰਤਾ	ਗੱਲਬਾਤ	—	https://padhopunjab.com/study/Dictionary.pdf	brief	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%B5%E0%A8%BE%E0%A8%B0%E0%A8%A4%E0%A8%BE
+479	ਸਗਾਈ	ਮੰਗਣੀ	—	https://padhopunjab.com/study/Dictionary.pdf	affiance, betrothal	—
+480	ਸਚਾਈ	ਸੱਚ ਹੋਣ ਦਾ ਗੁਣ	—	https://padhopunjab.com/study/Dictionary.pdf	authenticity, bottom	—
+481	ਸਦਾ	ਹਮੇਸ਼ਾ	—	https://padhopunjab.com/study/Dictionary.pdf	ageless, aye	—
+482	ਸਭਾ	ਲੋਕਾਂ ਦੀ ਬੈਠਕ	—	https://padhopunjab.com/study/Dictionary.pdf	assemblage, assembly, association, audience, canon	—
+483	ਸਨਕੀ	ਅਜੀਬ ਧੁਨ ਵਿੱਚ ਰਹਿਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	atrabilious, barmy, bedlamite	—
+484	ਸਾਕੀ	ਪਿਆਲਾ ਭਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	barmaid	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BE%E0%A8%95%E0%A9%80
+485	ਸਮਰਥਕ	ਹਮਾਇਤ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	advocate	—
+486	ਸਮਰਥਨ	ਹਮਾਇਤ	CP002	https://padhopunjab.com/study/Dictionary.pdf	advocacy, affirmation, backing, behalf	—
+487	ਸਮਰਿੱਧ	ਧਨ ਨਾਲ ਭਰਪੂਰ	—	https://padhopunjab.com/study/Dictionary.pdf	affluent	—
+488	ਸਮਰਿੱਧੀ	ਖ਼ੁਸ਼ਹਾਲੀ	—	https://padhopunjab.com/study/Dictionary.pdf	affluence	—
+489	ਸਮਾਨ	ਬਰਾਬਰ	—	https://padhopunjab.com/study/Dictionary.pdf	bagging, bracketed	—
+490	ਸ਼ਾਨ	ਵਡਿਆਈ ਤੇ ਰੌਣਕ	—	https://padhopunjab.com/study/Dictionary.pdf	beauty, brilliant	—
+491	ਸਰਕਾਉਣਾ	ਖਿਸਕਾਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	budge	—
+492	ਸੁਕਾਉਣਾ	ਨਮੀ ਦੂਰ ਕਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	blow	—
+493	ਸਰਗਰਮ	ਕੰਮ ਵਿੱਚ ਪੂਰੀ ਤਰ੍ਹਾਂ ਲੱਗਾ ਹੋਇਆ	CP002	https://padhopunjab.com/study/Dictionary.pdf	active, ardent	—
+494	ਸਰਗਰਮੀ	ਕੰਮਕਾਜ ਦੀ ਹਲਚਲ	—	https://padhopunjab.com/study/Dictionary.pdf	activity, ardour	—
+495	ਸਰਮਾਏਦਾਰ	ਪੂੰਜੀ ਦਾ ਮਾਲਕ	—	https://padhopunjab.com/study/Dictionary.pdf	capitalist	—
+496	ਸਰਮਾਏਦਾਰੀ	ਪੂੰਜੀਪਤੀਆਂ ਦੀ ਪ੍ਰਧਾਨਗੀ ਵਾਲਾ ਪ੍ਰਬੰਧ	—	https://padhopunjab.com/study/Dictionary.pdf	capitalism	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%B0%E0%A8%AE%E0%A8%BE%E0%A8%8F%E0%A8%A6%E0%A8%BE%E0%A8%B0%E0%A9%80
+497	ਸ਼ਰਮਨਾਕ	ਸ਼ਰਮ ਦਾ ਕਾਰਨ ਬਣਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	blatant	—
+498	ਸ਼ਰਮਾਕਲ	ਛੇਤੀ ਝਿਜਕਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bashful	—
+499	ਸਾਧਣਾ	ਅਭਿਆਸ ਨਾਲ ਕਾਬੂ ਪਾਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	accomplish	—
+500	ਸੋਧਣਾ	ਗ਼ਲਤੀ ਠੀਕ ਕਰਨਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	absterge, amend	—
+501	ਸੁਲੇਖਕ	ਸੋਹਣੇ ਅੱਖਰ ਲਿਖਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	calligrapher, calligraphist	—
+502	ਸੁਲੇਖਣ	ਸੋਹਣੇ ਅੱਖਰ ਲਿਖਣ ਦੀ ਕਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	calligraphy	—
+503	ਸੰਕੇਤ	ਇਸ਼ਾਰਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	address, allusion	—
+504	ਸੰਕੇਤਕ	ਇਸ਼ਾਰਾ ਦੇਣ ਵਾਲਾ ਚਿੰਨ੍ਹ	—	https://padhopunjab.com/study/Dictionary.pdf	allusive	—
+505	ਸੰਗਠਨ	ਜਥੇਬੰਦੀ	—	https://padhopunjab.com/study/Dictionary.pdf	cadre	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%B0%E0%A8%97%E0%A8%A0%E0%A8%A8
+506	ਸੰਗੀਨ	ਗੰਭੀਰ ਕਿਸਮ ਦਾ	—	https://padhopunjab.com/study/Dictionary.pdf	baleful, bayonet	—
+507	ਸੰਗਦਿਲ	ਕਠੋਰ ਦਿਲ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	callous	—
+508	ਸੰਗਦਿਲੀ	ਨਿਰਦਈਪੁਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	callousness	—
+509	ਸੰਗਲੀ	ਛੋਟੀ ਜ਼ੰਜੀਰ	—	https://padhopunjab.com/study/Dictionary.pdf	cable	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%B0%E0%A8%97%E0%A8%B2%E0%A9%80
+510	ਸੰਗੀ	ਸਾਥੀ	—	https://padhopunjab.com/study/Dictionary.pdf	associate, brother	—
+511	ਸੰਬੰਧ	ਨਾਤਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	affiliation, alliance, association, attachment	—
+512	ਸੰਬੰਧੀ	ਰਿਸ਼ਤੇਦਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	anent	—
+513	ਹਾਣੀ	ਹਮਉਮਰ ਸਾਥੀ	—	https://padhopunjab.com/study/Dictionary.pdf	batchmate	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B9%E0%A8%BE%E0%A8%A3%E0%A9%80
+514	ਹਾਮੀ	ਹਮਾਇਤ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	acknowledgement, affirmation, affirmative	—
+515	ਹਿਕਾਇਤ	ਕਹਾਣੀ	—	https://padhopunjab.com/study/Dictionary.pdf	anecdote	—
+516	ਹਿਮਾਇਤ	ਸਮਰਥਨ	CP002	https://padhopunjab.com/study/Dictionary.pdf	advocacy	—
+517	ਹੈਰਾਨੀ	ਅਚੰਭਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bewilderment	—
+518	ਹੈਵਾਨੀ	ਪਸ਼ੂਆਂ ਵਰਗੀ ਕਰੂਰਤਾ	—	https://padhopunjab.com/study/Dictionary.pdf	animal	—
+519	ਅਸ਼ਿਸ਼ਟਤਾ	ਬਦਤਮੀਜ਼ੀ	—	https://padhopunjab.com/study/Dictionary.pdf	barbarism	—
+520	ਸ਼ਿਸ਼ਟਤਾ	ਨਿਮਰ ਤੇ ਸੱਭਿਅਕ ਵਿਹਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	attentiveness	—
+521	ਆਦੀ	ਜਿਸ ਨੂੰ ਕਿਸੇ ਕੰਮ ਦੀ ਆਦਤ ਪੈ ਗਈ ਹੋਵੇ	—	https://padhopunjab.com/study/Dictionary.pdf	accustomed, addict, addicted	—
+522	ਆੜੀ	ਮਿੱਤਰ	—	https://padhopunjab.com/study/Dictionary.pdf	buddy	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%86%E0%A9%9C%E0%A9%80
+523	ਆੜਤ	ਮੰਡੀ ਦੇ ਵਿਚੋਲੇ ਦਾ ਮਿਹਨਤਾਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	brokage, brokerage	—
+524	ਆੜਤੀ	ਮੰਡੀ ਵਿੱਚ ਸੌਦੇ ਕਰਾਉਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	agent, broker	—
+525	ਇਕਸਾਰ	ਇੱਕੋ ਜਿਹਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	attemper	—
+526	ਇਕਾਗਰ	ਇੱਕ ਪਾਸੇ ਧਿਆਨ ਲਾਈ ਬੈਠਾ	—	https://padhopunjab.com/study/Dictionary.pdf	attentive	—
+527	ਉਕਤ	ਉੱਪਰ ਦੱਸਿਆ ਹੋਇਆ	—	https://padhopunjab.com/study/Dictionary.pdf	aforesaid	https://punjabipedia.org/topic.aspx?txt=%E0%A8%89%E0%A8%95%E0%A8%A4
+528	ਉਕਤੀ	ਕਥਨ	—	https://padhopunjab.com/study/Dictionary.pdf	adage, affirmation, axiom	—
+529	ਉਛਾਲ	ਉੱਪਰ ਵੱਲ ਛਾਲ	—	https://padhopunjab.com/study/Dictionary.pdf	bob	—
+530	ਉਬਾਲ	ਤਰਲ ਦੇ ਉਬਲਣ ਦੀ ਹਾਲਤ	—	https://padhopunjab.com/study/Dictionary.pdf	boiling, burble	—
+531	ਉਤਾਰ	ਢਲਾਣ	—	https://padhopunjab.com/study/Dictionary.pdf	anticlimax	—
+532	ਉਦਾਰ	ਖੁੱਲ੍ਹੇ ਦਿਲ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bounteous, broad	—
+533	ਉਦਾਸ	ਮੁਰਝਾਏ ਮਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	atrabilious, bleak	—
+534	ਉਦਾਸੀ	ਮਨ ਦੀ ਨਿਰਾਸ਼ਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	apathist	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%89%E0%A8%A6%E0%A8%BE%E0%A8%B8%E0%A9%80
+535	ਉਪੰਗ	ਮੁੱਖ ਅੰਗ ਦਾ ਸਹਾਇਕ ਹਿੱਸਾ	—	https://padhopunjab.com/study/Dictionary.pdf	appurtenance	https://punjabipedia.org/topic.aspx?txt=%E0%A8%89%E0%A8%AA%E0%A9%B0%E0%A8%97
+536	ਉਮੰਗ	ਮਨ ਦਾ ਚਾਅ	—	https://padhopunjab.com/study/Dictionary.pdf	ardency, ardour	—
+537	ਕਪਟ	ਛਲ	—	https://padhopunjab.com/study/Dictionary.pdf	affectation, art, beguilement	—
+538	ਕਪਟੀ	ਛਲ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	artful	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%AA%E0%A8%9F%E0%A9%80
+539	ਕਮਾਇਆ	ਮਿਹਨਤ ਨਾਲ ਹਾਸਲ ਕੀਤਾ	—	https://padhopunjab.com/study/Dictionary.pdf	acquired	—
+540	ਕਾਇਆ	ਸਰੀਰ	—	https://padhopunjab.com/study/Dictionary.pdf	body	—
+541	ਕਲਾਈ	ਹੱਥ ਤੇ ਬਾਂਹ ਦਾ ਜੋੜ	—	https://padhopunjab.com/study/Dictionary.pdf	carpus	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%B2%E0%A8%BE%E0%A8%88
+542	ਕਲਾਮਈ	ਕਲਾ ਦੇ ਗੁਣਾਂ ਨਾਲ ਭਰਪੂਰ	—	https://padhopunjab.com/study/Dictionary.pdf	artistic	—
+543	ਕਾਜ	ਕੰਮ	—	https://padhopunjab.com/study/Dictionary.pdf	act, buttonhole	—
+544	ਕਾਲਜ	ਉੱਚ ਸਿੱਖਿਆ ਦਾ ਅਦਾਰਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	campus	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%BE%E0%A8%B2%E0%A8%9C
+545	ਕਿਰਪਾ	ਮਿਹਰ	CP002	https://padhopunjab.com/study/Dictionary.pdf	benignity	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%BF%E0%A8%B0%E0%A8%AA%E0%A8%BE
+546	ਕਿਰਪਾਨ	ਤਲਵਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	bilbo	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%BF%E0%A8%B0%E0%A8%AA%E0%A8%BE%E0%A8%A8
+547	ਕੁੜਤੀ	ਔਰਤਾਂ ਦਾ ਪਹਿਰਾਵਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bodice	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A9%81%E0%A9%9C%E0%A8%A4%E0%A9%80
+548	ਕੁੱਤੀ	ਕੁੱਤੇ ਦੀ ਮਾਦਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bitch	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A9%81%E0%A9%B1%E0%A8%A4%E0%A9%80
+549	ਕੋਠੀ	ਵੱਡਾ ਮਕਾਨ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bungalow	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A9%8B%E0%A8%A0%E0%A9%80
+550	ਕੋਠੜੀ	ਛੋਟਾ ਕਮਰਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	cabin	—
+551	ਖਚਰਾ	ਚਲਾਕ	—	https://padhopunjab.com/study/Dictionary.pdf	arch	https://punjabipedia.org/topic.aspx?txt=%E0%A8%96%E0%A8%9A%E0%A8%B0%E0%A8%BE
+552	ਖਾਰਾ	ਲੂਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	basket, brackish	—
+553	ਖਰਾਬ	ਵਿਗੜਿਆ ਹੋਇਆ	—	https://padhopunjab.com/study/Dictionary.pdf	bad	—
+554	ਖਰਾਬੀ	ਨੁਕਸ	—	https://padhopunjab.com/study/Dictionary.pdf	breakdown, bungle	—
+555	ਖਿਝਾਉਣਾ	ਤੰਗ ਕਰਕੇ ਗੁੱਸਾ ਚੜ੍ਹਾਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	annoy, bother	—
+556	ਗਿਝਾਉਣਾ	ਆਦਤ ਪਾਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	accustom	—
+557	ਗਰਮ	ਵੱਧ ਤਾਪ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	ardent, calefactive	—
+558	ਗਰਮੀ	ਤਾਪ ਦਾ ਅਹਿਸਾਸ	CP002	https://padhopunjab.com/study/Dictionary.pdf	calefaction, caloric	—
+559	ਗੁਪਤ	ਲੁਕਿਆ ਹੋਇਆ	CP002	https://padhopunjab.com/study/Dictionary.pdf	camera	https://punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A9%81%E0%A8%AA%E0%A8%A4
+560	ਗੁੱਤ	ਗੁੰਦੇ ਹੋਏ ਵਾਲ	—	https://padhopunjab.com/study/Dictionary.pdf	braid, braiding	—
+561	ਗੁਮਨਾਮ	ਜਿਸ ਦਾ ਨਾਂ ਪਤਾ ਨਾ ਹੋਵੇ	—	https://padhopunjab.com/study/Dictionary.pdf	anonymous	—
+562	ਗੁਮਨਾਮੀ	ਪਛਾਣ ਨਾ ਹੋਣ ਦੀ ਹਾਲਤ	—	https://padhopunjab.com/study/Dictionary.pdf	anonymity	—
+563	ਗੂੜ੍ਹ	ਡੂੰਘੇ ਅਰਥ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	abstruse	—
+564	ਗੜ੍ਹ	ਕਿਲ੍ਹਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bastion	https://punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A9%9C%E0%A9%8D%E0%A8%B9
+565	ਗੱਡੀ	ਸਵਾਰੀ ਦਾ ਵਾਹਨ	CP002	https://padhopunjab.com/study/Dictionary.pdf	carriage	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A9%B1%E0%A8%A1%E0%A9%80
+566	ਗੱਪੀ	ਵਧਾ ਚੜ੍ਹਾ ਕੇ ਗੱਲਾਂ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	boastful, cackler	—
+567	ਘਮੰਡ	ਹੰਕਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	arrogance, bigness	—
+568	ਘਮੰਡੀ	ਹੰਕਾਰ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	arrogant	https://punjabipedia.org/topic.aspx?txt=%E0%A8%98%E0%A8%AE%E0%A9%B0%E0%A8%A1%E0%A9%80
+569	ਚਮਕ	ਲਿਸ਼ਕ	—	https://padhopunjab.com/study/Dictionary.pdf	brightness, brilliance	—
+570	ਚੌਕ	ਜਿੱਥੇ ਕਈ ਸੜਕਾਂ ਮਿਲਦੀਆਂ ਹਨ	—	https://padhopunjab.com/study/Dictionary.pdf	carfax	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A9%8C%E0%A8%95
+571	ਚਿੱਕੜ	ਪਾਣੀ ਨਾਲ ਰਲੀ ਮਿੱਟੀ	—	https://padhopunjab.com/study/Dictionary.pdf	bog	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A8%BF%E0%A9%B1%E0%A8%95%E0%A9%9C
+572	ਚਿੱਚੜ	ਪਸ਼ੂਆਂ ਦਾ ਲਹੂ ਚੂਸਣ ਵਾਲਾ ਜੀਵ	—	https://padhopunjab.com/study/Dictionary.pdf	arachnid	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A8%BF%E0%A9%B1%E0%A8%9A%E0%A9%9C
+573	ਛਾਉਣੀ	ਫ਼ੌਜ ਦੇ ਰਹਿਣ ਦੀ ਥਾਂ	—	https://padhopunjab.com/study/Dictionary.pdf	cantonal	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9B%E0%A8%BE%E0%A8%89%E0%A8%A3%E0%A9%80
+574	ਛਾਨਣੀ	ਆਟਾ ਛਾਣਨ ਵਾਲੀ ਜਾਲੀ	—	https://padhopunjab.com/study/Dictionary.pdf	bolter	—
+575	ਛੋਕਰਾ	ਮੁੰਡਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bantling, bellboy, brat	—
+576	ਟੋਕਰਾ	ਵੱਡੀ ਟੋਕਰੀ	—	https://padhopunjab.com/study/Dictionary.pdf	basket	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9F%E0%A9%8B%E0%A8%95%E0%A8%B0%E0%A8%BE
+577	ਜਲਦਾ	ਬਲਦਾ ਹੋਇਆ	—	https://padhopunjab.com/study/Dictionary.pdf	afire, aflame	—
+578	ਜੁਦਾ	ਵੱਖਰਾ	—	https://padhopunjab.com/study/Dictionary.pdf	aside	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%9C%E0%A9%81%E0%A8%A6%E0%A8%BE
+579	ਜ਼ਾਲਮ	ਜ਼ੁਲਮ ਕਰਨ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	atrocious	—
+580	ਜ਼ੁਲਮ	ਅਨਿਆਂ ਤੇ ਧੱਕਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	atrociousness	—
+581	ਜਾਅਲੀ	ਅਸਲੀ ਵਰਗਾ ਬਣਾਇਆ ਹੋਇਆ ਨਕਲੀ	—	https://padhopunjab.com/study/Dictionary.pdf	bogus	—
+582	ਜਾਲੀ	ਬਰੀਕ ਛੇਕਾਂ ਵਾਲਾ ਪਰਦਾ	—	https://padhopunjab.com/study/Dictionary.pdf	Brummagem	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A8%BE%E0%A8%B2%E0%A9%80
+583	ਜਾਗਣਾ	ਨੀਂਦ ਤੋਂ ਉੱਠਣਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	arise, awake	—
+584	ਜਾਪਣਾ	ਮਹਿਸੂਸ ਹੋਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	appear	—
+585	ਜਾਣੂ	ਵਾਕਫ਼	CP002	https://padhopunjab.com/study/Dictionary.pdf	aware	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A8%BE%E0%A8%A3%E0%A9%82
+586	ਜਾਦੂ	ਕਰਾਮਾਤੀ ਖੇਡ	—	https://padhopunjab.com/study/Dictionary.pdf	bewitchment, break	—
+587	ਝਾੜੀ	ਛੋਟਾ ਸੰਘਣਾ ਬੂਟਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bush	—
+588	ਝਿੜੀ	ਰੁੱਖਾਂ ਦਾ ਛੋਟਾ ਜੰਗਲ	—	https://padhopunjab.com/study/Dictionary.pdf	arbour, bosk	—
+589	ਝੂਠ	ਸੱਚ ਦੇ ਉਲਟ ਗੱਲ	—	https://padhopunjab.com/study/Dictionary.pdf	artificiality	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%9D%E0%A9%82%E0%A8%A0
+590	ਝੂਠਾ	ਸੱਚ ਨਾ ਬੋਲਣ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	aeriform, baseless, bogus	—
+591	ਠੱਗ	ਧੋਖੇਬਾਜ਼	—	https://padhopunjab.com/study/Dictionary.pdf	barker, beguiler	—
+592	ਠੱਗੀ	ਧੋਖੇ ਨਾਲ ਕਿਸੇ ਦਾ ਮਾਲ ਹਥਿਆਉਣ ਦਾ ਕੰਮ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bamboozlement, beguilement	—
+593	ਢਿੱਡ	ਪੇਟ	CP002	https://padhopunjab.com/study/Dictionary.pdf	abdomen, belly	—
+594	ਢਿੱਡਲ	ਵੱਡੇ ਪੇਟ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	abdominous	—
+595	ਤਪਸ਼	ਗਰਮੀ ਦਾ ਸੇਕ	—	https://padhopunjab.com/study/Dictionary.pdf	ardour, bosom	—
+596	ਤਾਸ਼	ਪੱਤਿਆਂ ਨਾਲ ਖੇਡੀ ਜਾਂਦੀ ਖੇਡ	—	https://padhopunjab.com/study/Dictionary.pdf	cards	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%BE%E0%A8%B6
+597	ਤਲ	ਹੇਠਲਾ ਹਿੱਸਾ	—	https://padhopunjab.com/study/Dictionary.pdf	base, basement, bed, bosom	—
+598	ਤਲਖ	ਕੌੜੇ ਸੁਭਾਅ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	acerbic, acidulous	—
+599	ਤੁਰਸ਼	ਖੱਟੇ ਸੁਆਦ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	acid	—
+600	ਤੁਰਸ਼ੀ	ਖਟਾਸ	—	https://padhopunjab.com/study/Dictionary.pdf	acidity	—
+601	ਤੜਕਣਾ	ਕੱਚ ਆਦਿ ਵਿੱਚ ਤਰੇੜ ਪੈਣੀ	—	https://padhopunjab.com/study/Dictionary.pdf	broil	—
+602	ਤੱਕਣਾ	ਗਹੁ ਨਾਲ ਦੇਖਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	behold	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A9%B1%E0%A8%95%E0%A8%A3%E0%A8%BE
+603	ਦਰੁਸਤ	ਠੀਕ	CP002	https://padhopunjab.com/study/Dictionary.pdf	accurate	—
+604	ਦਰੁਸਤੀ	ਗ਼ਲਤੀ ਠੀਕ ਕਰਨ ਦੀ ਕਿਰਿਆ	—	https://padhopunjab.com/study/Dictionary.pdf	accuracy	—
+605	ਦਲ	ਜਥਾ	—	https://padhopunjab.com/study/Dictionary.pdf	batch, bloc	—
+606	ਦਿਲ	ਹਿਰਦਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bosom, breast	—
+607	ਦਲਦਲੀ	ਚਿੱਕੜ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	boggy	—
+608	ਦਲਾਲੀ	ਸੌਦਾ ਕਰਾਉਣ ਦੀ ਫ਼ੀਸ	—	https://padhopunjab.com/study/Dictionary.pdf	brokage, brokerage	—
+609	ਦਲਾਨ	ਘਰ ਦਾ ਛੱਤਿਆ ਖੁੱਲ੍ਹਾ ਹਿੱਸਾ	—	https://padhopunjab.com/study/Dictionary.pdf	aula	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%B2%E0%A8%BE%E0%A8%A8
+610	ਦਾਨ	ਪੁੰਨ ਲਈ ਦਿੱਤੀ ਚੀਜ਼	—	https://padhopunjab.com/study/Dictionary.pdf	alms, benefaction	—
+611	ਦਾਗੀ	ਦਾਗ਼ ਲੱਗਾ ਹੋਇਆ	—	https://padhopunjab.com/study/Dictionary.pdf	branded	—
+612	ਦਾਨੀ	ਦਾਨ ਦੇਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	benefactor, bounteous	—
+613	ਦੋਸਤ	ਮਿੱਤਰ	CP002	https://padhopunjab.com/study/Dictionary.pdf	broker	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A9%8B%E0%A8%B8%E0%A8%A4
+614	ਦੋਸ਼	ਕਸੂਰ	CP002	https://padhopunjab.com/study/Dictionary.pdf	accusation, allegation, arraignment, badness, blot	—
+615	ਧੋਖਾ	ਵਿਸ਼ਵਾਸ ਤੋੜ ਕੇ ਕੀਤਾ ਛਲ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bamboozlement, beguilement, betrayal	—
+616	ਧੋਖੀ	ਦੂਜੇ ਨੂੰ ਠੱਗਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	betrayer	—
+617	ਨਖਰਾ	ਬਣਾਵਟੀ ਅਦਾ	—	https://padhopunjab.com/study/Dictionary.pdf	affectation	—
+618	ਨਿਰਾ	ਕੇਵਲ	—	https://padhopunjab.com/study/Dictionary.pdf	altogether, blank	—
+619	ਨਰਮ	ਮੁਲਾਇਮ	—	https://padhopunjab.com/study/Dictionary.pdf	bland, blandishments	—
+620	ਨਰਮੀ	ਮੁਲਾਇਮਪਣ	CP002	https://padhopunjab.com/study/Dictionary.pdf	benignancy, blandness	—
+621	ਨਾਤਾ	ਰਿਸ਼ਤਾ	—	https://padhopunjab.com/study/Dictionary.pdf	affinity, alliance	—
+622	ਨੇਤਾ	ਲੋਕਾਂ ਦੀ ਅਗਵਾਈ ਕਰਨ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bellwether	—
+623	ਨੀਚ	ਘਟੀਆ ਸੁਭਾਅ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bad, base, bastard, beggarly, caddish, caitiff	—
+624	ਨੀਲ	ਕੱਪੜਿਆਂ ਦੀ ਸਫ਼ੈਦੀ ਲਈ ਵਰਤਿਆ ਨੀਲਾ ਪਦਾਰਥ	—	https://padhopunjab.com/study/Dictionary.pdf	anil, blue	—
+625	ਨੌਕਰ	ਤਨਖ਼ਾਹ ਉੱਤੇ ਕੰਮ ਕਰਨ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	attendant, boy	—
+626	ਨੌਕਰੀ	ਤਨਖ਼ਾਹ ਵਾਲਾ ਕੰਮ	CP002	https://padhopunjab.com/study/Dictionary.pdf	berth	—
+627	ਪਤਨ	ਗਿਰਾਵਟ	—	https://padhopunjab.com/study/Dictionary.pdf	atrophy, bathos, besetment	—
+628	ਪਵਨ	ਹਵਾ	—	https://padhopunjab.com/study/Dictionary.pdf	breath	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%B5%E0%A8%A8
+629	ਪਰਬਤੀ	ਪਹਾੜਾਂ ਨਾਲ ਸੰਬੰਧਿਤ	—	https://padhopunjab.com/study/Dictionary.pdf	alpine	—
+630	ਪੂਰਤੀ	ਲੋੜ ਪੂਰੀ ਕਰਨ ਦਾ ਕੰਮ	—	https://padhopunjab.com/study/Dictionary.pdf	achievement	—
+631	ਪਰਮਾਰਥ	ਲੋਕ ਭਲਾਈ	—	https://padhopunjab.com/study/Dictionary.pdf	altruism	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%B0%E0%A8%AE%E0%A8%BE%E0%A8%B0%E0%A8%A5
+632	ਪਰਮਾਰਥੀ	ਲੋਕ ਭਲਾਈ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	altruist	—
+633	ਪਿੰਡ	ਸ਼ਹਿਰ ਤੋਂ ਛੋਟੀ ਪੇਂਡੂ ਵਸੋਂ	CP002	https://padhopunjab.com/study/Dictionary.pdf	body	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%BF%E0%A9%B0%E0%A8%A1
+634	ਪੰਡ	ਸਿਰ ਜਾਂ ਪਿੱਠ ਉੱਤੇ ਚੁੱਕਣ ਲਈ ਬੰਨ੍ਹਿਆ ਭਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	bundle	—
+635	ਪਿੱਠ	ਸਰੀਰ ਦਾ ਪਿਛਲਾ ਪਾਸਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	backside, buttock	—
+636	ਪੁੱਠ	ਕੱਪੜੇ ਦਾ ਉਲਟਾ ਪਾਸਾ	—	https://padhopunjab.com/study/Dictionary.pdf	backhanded	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A9%81%E0%A9%B1%E0%A8%A0
+637	ਫਸਾਦੀ	ਝਗੜਾ ਖੜ੍ਹਾ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	barrator, barratrous	—
+638	ਸਾਦਗੀ	ਬਣਾਵਟ ਦੀ ਘਾਟ	—	https://padhopunjab.com/study/Dictionary.pdf	artless, artlessness	—
+639	ਬਗਲਾ	ਲੰਮੀਆਂ ਲੱਤਾਂ ਵਾਲਾ ਜਲ ਪੰਛੀ	—	https://padhopunjab.com/study/Dictionary.pdf	aigrette	—
+640	ਬੰਗਲਾ	ਖੁੱਲ੍ਹੇ ਅਹਾਤੇ ਵਾਲਾ ਮਕਾਨ	—	https://padhopunjab.com/study/Dictionary.pdf	bungalow	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A9%B0%E0%A8%97%E0%A8%B2%E0%A8%BE
+641	ਬਦਨਾਮ	ਜਿਸ ਦੀ ਮਾੜੀ ਚਰਚਾ ਹੋਵੇ	—	https://padhopunjab.com/study/Dictionary.pdf	arrant	—
+642	ਬਦਾਮ	ਸੁੱਕੇ ਮੇਵੇ ਦੀ ਇੱਕ ਕਿਸਮ	—	https://padhopunjab.com/study/Dictionary.pdf	almond	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%AC%E0%A8%A6%E0%A8%BE%E0%A8%AE
+643	ਬਾਰੂਦ	ਧਮਾਕਾ ਕਰਨ ਵਾਲਾ ਪਦਾਰਥ	—	https://padhopunjab.com/study/Dictionary.pdf	ammunition	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%AC%E0%A8%BE%E0%A8%B0%E0%A9%82%E0%A8%A6
+644	ਬਾਰੂਦੀ	ਧਮਾਕਾਖੇਜ਼ ਪਦਾਰਥ ਨਾਲ ਭਰਿਆ	—	https://padhopunjab.com/study/Dictionary.pdf	camphine	—
+645	ਬਿੱਛੂ	ਡੰਗ ਮਾਰਨ ਵਾਲਾ ਜ਼ਹਿਰੀਲਾ ਜੀਵ	—	https://padhopunjab.com/study/Dictionary.pdf	arthropod	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A8%BF%E0%A9%B1%E0%A8%9B%E0%A9%82
+646	ਬਿੱਜੂ	ਬਿੱਲਾਂ ਵਿੱਚ ਰਹਿਣ ਵਾਲਾ ਥਣਧਾਰੀ ਜੀਵ	—	https://padhopunjab.com/study/Dictionary.pdf	badger	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%AC%E0%A8%BF%E0%A9%B1%E0%A8%9C%E0%A9%82
+647	ਬੇਦਰਦ	ਰਹਿਮ ਤੋਂ ਸੱਖਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	atrocious, callous	—
+648	ਬੇਦਰਦੀ	ਰਹਿਮ ਦੀ ਘਾਟ	—	https://padhopunjab.com/study/Dictionary.pdf	callousness	—
+649	ਭਰਾ	ਮਾਪਿਆਂ ਦਾ ਹੋਰ ਪੁੱਤਰ	—	https://padhopunjab.com/study/Dictionary.pdf	brother	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A8%B0%E0%A8%BE
+650	ਭੂਰਾ	ਮਿੱਟੀ ਰੰਗਾ	—	https://padhopunjab.com/study/Dictionary.pdf	auburn, brown	—
+651	ਭੰਡਣਾ	ਨਿੰਦਾ ਕਰਨੀ	—	https://padhopunjab.com/study/Dictionary.pdf	blame	—
+652	ਭੰਨਣਾ	ਤੋੜ ਦੇਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	break	—
+653	ਭੱਤਾ	ਖ਼ਾਸ ਖ਼ਰਚ ਲਈ ਤਨਖ਼ਾਹ ਤੋਂ ਵੱਖ ਮਿਲਦੀ ਰਕਮ	CP002	https://padhopunjab.com/study/Dictionary.pdf	award, benefit	—
+654	ਭੱਦਾ	ਦੇਖਣ ਜਾਂ ਸੁਣਨ ਵਿੱਚ ਕੋਝਾ	—	https://padhopunjab.com/study/Dictionary.pdf	awkward	—
+655	ਮਿਟਣਾ	ਮਿਟ ਜਾਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	annul	—
+656	ਮਿਥਣਾ	ਤੈਅ ਕਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	assume	—
+657	ਮਿਹਰ	ਕਿਰਪਾ ਜਾਂ ਦਇਆ	—	https://padhopunjab.com/study/Dictionary.pdf	benignity, blessing	—
+658	ਮੋਹਰ	ਤਸਦੀਕ ਲਈ ਲਾਇਆ ਠੱਪਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	cachet	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%AE%E0%A9%8B%E0%A8%B9%E0%A8%B0
+659	ਮੁਨੀਮ	ਵਹੀ ਖਾਤਾ ਲਿਖਣ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	accountant, bookkeeper	—
+660	ਮੁਨੀਮੀ	ਵਹੀ ਖਾਤਾ ਲਿਖਣ ਦਾ ਕੰਮ	—	https://padhopunjab.com/study/Dictionary.pdf	accountancy	—
+661	ਮੁੱਖ	ਸਭ ਤੋਂ ਅਹਿਮ	CP002	https://padhopunjab.com/study/Dictionary.pdf	arch, cardinal	—
+662	ਮੁੱਢ	ਸ਼ੁਰੂਆਤ	—	https://padhopunjab.com/study/Dictionary.pdf	beginning, birth	—
+663	ਮੰਜਾ	ਸੌਣ ਲਈ ਬੁਣਿਆ ਹੋਇਆ ਪਲੰਘ	—	https://padhopunjab.com/study/Dictionary.pdf	bed, bedstead	—
+664	ਮੰਦਾ	ਮਾੜਾ	—	https://padhopunjab.com/study/Dictionary.pdf	abject	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A9%B0%E0%A8%A6%E0%A8%BE
+665	ਰਹਿਣੀ	ਜੀਵਨ ਜਿਊਣ ਦਾ ਢੰਗ	—	https://padhopunjab.com/study/Dictionary.pdf	behaviour	—
+666	ਰਿਣੀ	ਕਰਜ਼ਦਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	beholden	—
+667	ਰੋਕ	ਰੁਕਾਵਟ	—	https://padhopunjab.com/study/Dictionary.pdf	arrestment, barrier, block, breakwater, bridle	—
+668	ਰੋਹ	ਗੁੱਸਾ	—	https://padhopunjab.com/study/Dictionary.pdf	anger, barb	—
+669	ਵਛੇਰਾ	ਘੋੜੇ ਦਾ ਬੱਚਾ	—	https://padhopunjab.com/study/Dictionary.pdf	calf	—
+670	ਵਡੇਰਾ	ਉਮਰ ਵਿੱਚ ਵੱਡਾ	—	https://padhopunjab.com/study/Dictionary.pdf	ancestor	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%A1%E0%A9%87%E0%A8%B0%E0%A8%BE
+671	ਵਿਅਸਤ	ਕੰਮ ਵਿੱਚ ਰੁੱਝਿਆ	—	https://padhopunjab.com/study/Dictionary.pdf	busy	—
+672	ਵਿਸਮਤ	ਹੈਰਾਨ	—	https://padhopunjab.com/study/Dictionary.pdf	aghast	—
+673	ਵਿਅੰਗ	ਟੇਢੇ ਢੰਗ ਨਾਲ ਕੀਤਾ ਕਟਾਖ਼ਸ਼	CP002	https://padhopunjab.com/study/Dictionary.pdf	ambages, antiphrasis	—
+674	ਵਿੰਗਾ	ਟੇਢਾ	—	https://padhopunjab.com/study/Dictionary.pdf	askew	—
+675	ਵਿਸ਼	ਜ਼ਹਿਰ	—	https://padhopunjab.com/study/Dictionary.pdf	bane	—
+676	ਵੰਸ਼	ਖ਼ਾਨਦਾਨ	—	https://padhopunjab.com/study/Dictionary.pdf	ancestry, birth	—
+677	ਵੈਰ	ਦੁਸ਼ਮਣੀ	—	https://padhopunjab.com/study/Dictionary.pdf	animus, antagonism, antipathy	—
+678	ਵੈਰੀ	ਦੁਸ਼ਮਣ	—	https://padhopunjab.com/study/Dictionary.pdf	antagonist	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A9%88%E0%A8%B0%E0%A9%80
+679	ਵੱਢਣਾ	ਦਾਤੀ ਨਾਲ ਕੱਟਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bite	—
+680	ਵੱਸਣਾ	ਕਿਸੇ ਥਾਂ ਰਹਿਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	abide	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%B5%E0%A9%B1%E0%A8%B8%E0%A8%A3%E0%A8%BE
+681	ਸਖੀ	ਸਹੇਲੀ	—	https://padhopunjab.com/study/Dictionary.pdf	bounteous, bridesmaid	—
+682	ਸਾਖੀ	ਕਿਸੇ ਘਟਨਾ ਦਾ ਬਿਰਤਾਂਤ	CP002	https://padhopunjab.com/study/Dictionary.pdf	attestation	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BE%E0%A8%96%E0%A9%80
+683	ਸਜਣਾ	ਸ਼ਿੰਗਾਰ ਕਰਕੇ ਸੋਹਣਾ ਲੱਗਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	become, beseem	—
+684	ਸਜ਼ਾ	ਕਸੂਰ ਬਦਲੇ ਮਿਲਿਆ ਦੰਡ	CP002	https://padhopunjab.com/study/Dictionary.pdf	beating	—
+685	ਸਨੇਹ	ਪਿਆਰ	—	https://padhopunjab.com/study/Dictionary.pdf	affection, attachment	—
+686	ਸਨੇਹੀ	ਪਿਆਰ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	affectionate	—
+687	ਸਫਲਤਾ	ਕਾਮਯਾਬੀ	CP002	https://padhopunjab.com/study/Dictionary.pdf	accomplishment	—
+688	ਸਰਲਤਾ	ਸੌਖੇ ਤੇ ਸਿੱਧੇ ਹੋਣ ਦਾ ਗੁਣ	—	https://padhopunjab.com/study/Dictionary.pdf	artlessness	—
+689	ਸਰਕਾਰ	ਦੇਸ਼ ਦਾ ਰਾਜ ਪ੍ਰਬੰਧ ਚਲਾਉਣ ਵਾਲੀ ਸੰਸਥਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	administration	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%B0%E0%A8%95%E0%A8%BE%E0%A8%B0
+690	ਸਰਦਾਰ	ਜਥੇ ਦਾ ਮੁਖੀ	—	https://padhopunjab.com/study/Dictionary.pdf	banner, banneret	—
+691	ਸਰਪ੍ਰਸਤ	ਦੇਖਭਾਲ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਲੈਣ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	benefactor	—
+692	ਸਰਪ੍ਰਸਤੀ	ਕਿਸੇ ਦੀ ਦੇਖਭਾਲ ਤੇ ਰੱਖਿਆ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ	—	https://padhopunjab.com/study/Dictionary.pdf	aegis	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%B0%E0%A8%AA%E0%A9%8D%E0%A8%B0%E0%A8%B8%E0%A8%A4%E0%A9%80
+693	ਸਵਰਾਜ	ਆਪਣਾ ਰਾਜ	—	https://padhopunjab.com/study/Dictionary.pdf	autonomy	—
+694	ਸਵਰਾਜੀ	ਆਪਣੇ ਦੇਸ਼ ਦੇ ਆਪਣੇ ਰਾਜ ਦਾ ਹਮਾਇਤੀ	—	https://padhopunjab.com/study/Dictionary.pdf	autonomous	—
+695	ਸ਼ਗਨ	ਸ਼ੁਭ ਸੰਕੇਤ	—	https://padhopunjab.com/study/Dictionary.pdf	augury, auspice	—
+696	ਸ਼ਰਨ	ਪਨਾਹ	—	https://padhopunjab.com/study/Dictionary.pdf	asylum	—
+697	ਸਾਇਬਾਨ	ਧੁੱਪ ਤੋਂ ਬਚਾਉਣ ਵਾਲਾ ਛੱਜਾ	—	https://padhopunjab.com/study/Dictionary.pdf	awning	—
+698	ਸਾਰਬਾਨ	ਊਠ ਚਲਾਉਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	cameleer	—
+699	ਸਾਲਸ	ਝਗੜੇ ਦਾ ਫ਼ੈਸਲਾ ਕਰਨ ਵਾਲਾ ਵਿਚੋਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	arbiter, arbitrator	—
+700	ਸਾਹਸ	ਹੌਸਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	boldness, bravery	—
+701	ਸਿੱਟਾ	ਨਤੀਜਾ	—	https://padhopunjab.com/study/Dictionary.pdf	aftermath	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BF%E0%A9%B1%E0%A8%9F%E0%A8%BE
+702	ਸਿੱਧਾ	ਭੋਲੇ ਸੁਭਾਅ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	calfish	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BF%E0%A9%B1%E0%A8%A7%E0%A8%BE
+703	ਸੇਲਾਬ	ਹੜ੍ਹ	—	https://padhopunjab.com/study/Dictionary.pdf	alluvion	—
+704	ਸੇਲਾਬੀ	ਹੜ੍ਹ ਦੇ ਪਾਣੀ ਨਾਲ ਸਿੰਜਿਆ	—	https://padhopunjab.com/study/Dictionary.pdf	alluvial	—
+705	ਹਵਾ	ਪੌਣ	—	https://padhopunjab.com/study/Dictionary.pdf	air	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%B9%E0%A8%B5%E0%A8%BE
+706	ਹਵਾਈ	ਹਵਾ ਨਾਲ ਸੰਬੰਧਿਤ	CP002	https://padhopunjab.com/study/Dictionary.pdf	aerial, aeriform, airborne, airy	—
+707	ਹਿੱਕ	ਛਾਤੀ	—	https://padhopunjab.com/study/Dictionary.pdf	bosom, breast	—
+708	ਹੁੱਕ	ਕੁੰਡੀ	—	https://padhopunjab.com/study/Dictionary.pdf	becket	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%B9%E0%A9%81%E0%A9%B1%E0%A8%95
+709	ਹੁਸੀਨ	ਸੋਹਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	beauteous	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B9%E0%A9%81%E0%A8%B8%E0%A9%80%E0%A8%A8
+710	ਹੁਸੀਨਾ	ਸੋਹਣੀ ਇਸਤਰੀ	—	https://padhopunjab.com/study/Dictionary.pdf	belle	—
+711	ਹੰਕਾਰ	ਘੁਮੰਡ	CP002	https://padhopunjab.com/study/Dictionary.pdf	arrogance	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B9%E0%A9%B0%E0%A8%95%E0%A8%BE%E0%A8%B0
+712	ਹੰਕਾਰੀ	ਆਪਣੇ ਆਪ ਨੂੰ ਵੱਡਾ ਸਮਝਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	arrogant	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%B9%E0%A9%B0%E0%A8%95%E0%A8%BE%E0%A8%B0%E0%A9%80
+713	ਅਕਵਾਹਟ	ਅਕੇਵਾਂ	—	https://padhopunjab.com/study/Dictionary.pdf	boredom	—
+714	ਕੜਵਾਹਟ	ਕੌੜਾਪਣ	—	https://padhopunjab.com/study/Dictionary.pdf	bitterness	—
+715	ਅਕੜ	ਆਕੜ ਭਰਿਆ ਰਵੱਈਆ	—	https://padhopunjab.com/study/Dictionary.pdf	arrogance, buckram	—
+716	ਅਖੜ	ਰੁੱਖੇ ਸੁਭਾਅ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	audacious	—
+717	ਅਖੀਰੀ	ਸਭ ਤੋਂ ਪਿਛਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bottom	—
+718	ਅਮੀਰੀ	ਧਨ ਦੀ ਬਹੁਤਾਤ	—	https://padhopunjab.com/study/Dictionary.pdf	affluence	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%AE%E0%A9%80%E0%A8%B0%E0%A9%80
+719	ਅਗਲਾ	ਅੱਗੇ ਆਉਣ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	anterior	https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%97%E0%A8%B2%E0%A8%BE
+720	ਅਗਾਧ	ਬਹੁਤ ਡੂੰਘਾ	—	https://padhopunjab.com/study/Dictionary.pdf	abysmal, abyssal	—
+721	ਅਫਸਰ	ਅਧਿਕਾਰੀ	—	https://padhopunjab.com/study/Dictionary.pdf	attache	—
+722	ਅਸਰ	ਪ੍ਰਭਾਵ	—	https://padhopunjab.com/study/Dictionary.pdf	action	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%B8%E0%A8%B0
+723	ਅਮਰਤਾ	ਸਦਾ ਜੀਉਂਦੇ ਰਹਿਣ ਦੀ ਅਵਸਥਾ	—	https://padhopunjab.com/study/Dictionary.pdf	athanasia	—
+724	ਅਮੂਰਤ	ਜਿਸ ਦਾ ਕੋਈ ਠੋਸ ਰੂਪ ਨਾ ਹੋਵੇ	CP002	https://padhopunjab.com/study/Dictionary.pdf	abstract	—
+725	ਅਰਥੀ	ਮ੍ਰਿਤਕ ਨੂੰ ਲਿਜਾਣ ਲਈ ਬਣਾਇਆ ਢਾਂਚਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bier	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%B0%E0%A8%A5%E0%A9%80
+726	ਅਰਬੀ	ਅਰਬ ਦੇਸ਼ਾਂ ਦੀ ਭਾਸ਼ਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	Arabian	https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%B0%E0%A8%AC%E0%A9%80
+727	ਅਵਸਥਾ	ਹਾਲਤ	CP002	https://padhopunjab.com/study/Dictionary.pdf	age	https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%B5%E0%A8%B8%E0%A8%A5%E0%A8%BE
+728	ਅਸਥਾਈ	ਜੋ ਥੋੜ੍ਹੇ ਸਮੇਂ ਲਈ ਹੋਵੇ	CP002	https://padhopunjab.com/study/Dictionary.pdf	ambulatory	https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%B8%E0%A8%A5%E0%A8%BE%E0%A8%88
+729	ਆਕਾਰ	ਕਿਸੇ ਵਸਤੂ ਦੀ ਸ਼ਕਲ ਜਾਂ ਮਾਪ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bulk	—
+730	ਆਭਾਰ	ਸ਼ੁਕਰਗੁਜ਼ਾਰੀ	—	https://padhopunjab.com/study/Dictionary.pdf	acknowledgement	—
+731	ਆਭਾ	ਚਿਹਰੇ ਦੀ ਚਮਕ	—	https://padhopunjab.com/study/Dictionary.pdf	blazonment, brilliance	—
+732	ਆਲਾ	ਕੰਧ ਵਿੱਚ ਚੀਜ਼ਾਂ ਰੱਖਣ ਦੀ ਥਾਂ	—	https://padhopunjab.com/study/Dictionary.pdf	alcove	—
+733	ਇਕੱਤਰ	ਇੱਕ ਥਾਂ ਇਕੱਠਾ	—	https://padhopunjab.com/study/Dictionary.pdf	aggregation	—
+734	ਇਕੱਲਤ	ਇਕੱਲੇ ਹੋਣ ਦੀ ਹਾਲਤ	—	https://padhopunjab.com/study/Dictionary.pdf	aloofness	—
+735	ਇੱਕ	ਸਭ ਤੋਂ ਛੋਟੀ ਧਨਾਤਮਕ ਪੂਰਨ ਸੰਖਿਆ	—	https://padhopunjab.com/study/Dictionary.pdf	agate, an, any	—
+736	ਇੱਟ	ਕੰਧ ਬਣਾਉਣ ਲਈ ਪੱਕੀ ਮਿੱਟੀ ਦਾ ਟੁਕੜਾ	—	https://padhopunjab.com/study/Dictionary.pdf	brick	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%87%E0%A9%B1%E0%A8%9F
+737	ਉਚਿਤ	ਢੁਕਵਾਂ	CP002	https://padhopunjab.com/study/Dictionary.pdf	advisable, applicable, apposite, apropos, apt, becoming, befitting, beseming	—
+738	ਚਕਿਤ	ਹੈਰਾਨ	—	https://padhopunjab.com/study/Dictionary.pdf	aback	—
+739	ਉਠਾਉਣਾ	ਉੱਪਰ ਚੁੱਕਣਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	awaken	—
+740	ਉਡਾਉਣਾ	ਹਵਾ ਵਿੱਚ ਭੇਜਣਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	blow	—
+741	ਉਧਾਰ	ਬਾਅਦ ਵਿੱਚ ਮੋੜਨ ਲਈ ਲਈ ਰਕਮ	CP002	https://padhopunjab.com/study/Dictionary.pdf	borrowing	https://punjabipedia.org/topic.aspx?txt=%E0%A8%89%E0%A8%A7%E0%A8%BE%E0%A8%B0
+742	ਉਭਾਰ	ਸਤ੍ਹਾ ਉੱਤੇ ਉੱਠਿਆ ਹਿੱਸਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bulginess	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%89%E0%A8%AD%E0%A8%BE%E0%A8%B0
+743	ਉਲਕਾ	ਅਸਮਾਨ ਵਿੱਚ ਟੁੱਟਦਾ ਤਾਰਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bolide	https://punjabipedia.org/topic.aspx?txt=%E0%A8%89%E0%A8%B2%E0%A8%95%E0%A8%BE
+744	ਉੱਕਾ	ਬਿਲਕੁਲ	—	https://padhopunjab.com/study/Dictionary.pdf	blank	https://punjabipedia.org/topic.aspx?txt=%E0%A8%89%E0%A9%B1%E0%A8%95%E0%A8%BE
+745	ਉੱਤੇ	ਉੱਪਰ	—	https://padhopunjab.com/study/Dictionary.pdf	at, atop	—
+746	ਉੱਨਤ	ਤਰੱਕੀ ਕਰ ਚੁੱਕਾ	—	https://padhopunjab.com/study/Dictionary.pdf	amelioration	—
+747	ਕਦਰ	ਸਤਿਕਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	acknowledgement, appreciation	—
+748	ਕਰ	ਸਰਕਾਰ ਨੂੰ ਦਿੱਤਾ ਟੈਕਸ	—	https://padhopunjab.com/study/Dictionary.pdf	assessment	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%B0
+749	ਕਬੂਲ	ਮਨਜ਼ੂਰ	—	https://padhopunjab.com/study/Dictionary.pdf	accredited	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%AC%E0%A9%82%E0%A8%B2
+750	ਕੰਬਲ	ਠੰਢ ਤੋਂ ਬਚਣ ਲਈ ਮੋਟਾ ਕੱਪੜਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	blanket	—
+751	ਕਮਾਈ	ਮਿਹਨਤ ਨਾਲ ਮਿਲੀ ਆਮਦਨ	CP002	https://padhopunjab.com/study/Dictionary.pdf	acquisition	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%AE%E0%A8%BE%E0%A8%88
+752	ਕਸਾਈ	ਮਾਸ ਵੇਚਣ ਲਈ ਪਸ਼ੂ ਵੱਢਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	butcher	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%B8%E0%A8%BE%E0%A8%88
+753	ਕਲਗੀ	ਪੱਗ ਦੀ ਸਜਾਵਟ ਲਈ ਖੰਭਾਂ ਦਾ ਗੁੱਛਾ	—	https://padhopunjab.com/study/Dictionary.pdf	aigrette	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%B2%E0%A8%97%E0%A9%80
+754	ਕਲੀ	ਅਣਖਿੜਿਆ ਫੁੱਲ	—	https://padhopunjab.com/study/Dictionary.pdf	bud	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%B2%E0%A9%80
+755	ਕਲਾਕਾਰ	ਕਲਾ ਦਾ ਹੁਨਰ ਰੱਖਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	artist	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%B2%E0%A8%BE%E0%A8%95%E0%A8%BE%E0%A8%B0
+756	ਕਲਾਕਾਰੀ	ਕਲਾ ਦਿਖਾਉਣ ਦਾ ਹੁਨਰ	—	https://padhopunjab.com/study/Dictionary.pdf	artistry	—
+757	ਕਸਬਾ	ਛੋਟਾ ਸ਼ਹਿਰ	—	https://padhopunjab.com/study/Dictionary.pdf	burg	—
+758	ਕੱਬਾ	ਕੌੜੇ ਸੁਭਾਅ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	cantankerous	—
+759	ਕਾਤਬ	ਲਿਖਤ ਦੀ ਨਕਲ ਉਤਾਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	calligrapher, calligraphist	—
+760	ਕਾਤਲ	ਜਾਨ ਲੈਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	assassin	—
+761	ਕੁੱਟ	ਮਾਰ ਜਾਂ ਕੁਟਾਈ	—	https://padhopunjab.com/study/Dictionary.pdf	beating	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A9%81%E0%A9%B1%E0%A8%9F
+762	ਕੁੱਬ	ਪਿੱਠ ਦਾ ਉਭਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	bulge, camber	—
+763	ਕੁੱਟਣਾ	ਸੱਟਾਂ ਮਾਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	belabour	—
+764	ਟੁੱਟਣਾ	ਟੁਕੜੇ ਹੋ ਜਾਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	break	—
+765	ਖਟਾਸ	ਤਿੱਖਾ ਤੇਜ਼ਾਬੀ ਸੁਆਦ	—	https://padhopunjab.com/study/Dictionary.pdf	acidity	—
+766	ਖੱਟਾ	ਨਿੰਬੂ ਵਰਗੇ ਸੁਆਦ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	acid, acidulous	—
+767	ਖਬਤ	ਕਿਸੇ ਗੱਲ ਦੀ ਹੱਦੋਂ ਵੱਧ ਧੁਨ	—	https://padhopunjab.com/study/Dictionary.pdf	bug	—
+768	ਖਬਤੀ	ਕਿਸੇ ਧੁਨ ਦਾ ਸ਼ਿਕਾਰ ਵਿਅਕਤੀ	—	https://padhopunjab.com/study/Dictionary.pdf	barmy, batty	—
+769	ਖਾਕੀ	ਮਿੱਟੀ ਵਰਗੇ ਰੰਗ ਦਾ	—	https://padhopunjab.com/study/Dictionary.pdf	brown	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%96%E0%A8%BE%E0%A8%95%E0%A9%80
+770	ਖਾਲੀ	ਅੰਦਰੋਂ ਸੱਖਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	blank	—
+771	ਖਾਨਦਾਨ	ਪਰਿਵਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	ancestry	—
+772	ਖਾਨਦਾਨੀ	ਪੀੜ੍ਹੀਆਂ ਤੋਂ ਚੱਲਿਆ ਆ ਰਿਹਾ	—	https://padhopunjab.com/study/Dictionary.pdf	ancestral	—
+773	ਖੁਸ਼	ਪ੍ਰਸੰਨ	—	https://padhopunjab.com/study/Dictionary.pdf	blithesome	—
+774	ਖੁਸ਼ਕ	ਨਮੀ ਤੋਂ ਰਹਿਤ	—	https://padhopunjab.com/study/Dictionary.pdf	barren	—
+775	ਖੋਖਲਾ	ਜਿਸ ਦਾ ਅੰਦਰਲਾ ਹਿੱਸਾ ਸੱਖਣਾ ਹੋਵੇ	—	https://padhopunjab.com/study/Dictionary.pdf	bladder	—
+776	ਖੋਖਾ	ਲੱਕੜ ਦੀ ਛੋਟੀ ਦੁਕਾਨ	—	https://padhopunjab.com/study/Dictionary.pdf	booth	—
+777	ਗੱਡਾ	ਬਲਦਾਂ ਨਾਲ ਚੱਲਣ ਵਾਲਾ ਵਾਹਨ	—	https://padhopunjab.com/study/Dictionary.pdf	cart	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A9%B1%E0%A8%A1%E0%A8%BE
+778	ਗੱਤਾ	ਮੋਟਾ ਸਖ਼ਤ ਕਾਗਜ਼	CP002	https://padhopunjab.com/study/Dictionary.pdf	cardboard	https://punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A9%B1%E0%A8%A4%E0%A8%BE
+779	ਘਟਣਾ	ਘੱਟ ਹੋਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	abate	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%98%E0%A8%9F%E0%A8%A3%E0%A8%BE
+780	ਘਣਾ	ਥੋੜ੍ਹੀ ਥਾਂ ਵਿੱਚ ਨੇੜੇ ਨੇੜੇ ਉੱਗਿਆ ਹੋਇਆ	—	https://padhopunjab.com/study/Dictionary.pdf	abundant	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%98%E0%A8%A3%E0%A8%BE
+781	ਚਮਕਾਉਣਾ	ਲਿਸ਼ਕ ਪੈਦਾ ਕਰਨੀ	CP002	https://padhopunjab.com/study/Dictionary.pdf	aggrandize	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A8%AE%E0%A8%95%E0%A8%BE%E0%A8%89%E0%A8%A3%E0%A8%BE
+782	ਧਮਕਾਉਣਾ	ਡਰਾਵਾ ਦੇਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	browbeat	—
+783	ਚਾਪ	ਕਮਾਨ ਵਰਗਾ ਵਕਰ	—	https://padhopunjab.com/study/Dictionary.pdf	arc, arch	—
+784	ਚਾਹ	ਕਿਸੇ ਚੀਜ਼ ਦੀ ਤਾਂਘ	—	https://padhopunjab.com/study/Dictionary.pdf	ambition, appetite	—
+785	ਚੋਗਾ	ਲੰਮਾ ਖੁੱਲ੍ਹਾ ਪਹਿਰਾਵਾ	—	https://padhopunjab.com/study/Dictionary.pdf	burnous	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A9%8B%E0%A8%97%E0%A8%BE
+786	ਚੰਗਾ	ਵਧੀਆ	—	https://padhopunjab.com/study/Dictionary.pdf	admirable	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A9%B0%E0%A8%97%E0%A8%BE
+787	ਛਲਣਾ	ਧੋਖਾ ਦੇਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bilk	—
+788	ਛਾਲਾ	ਚਮੜੀ ਉੱਤੇ ਪਾਣੀ ਵਾਲਾ ਉਭਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	blister	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9B%E0%A8%BE%E0%A8%B2%E0%A8%BE
+789	ਛਾਣਨਾ	ਛਾਣਨੀ ਨਾਲ ਵੱਖ ਕਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bolter	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%9B%E0%A8%BE%E0%A8%A3%E0%A8%A8%E0%A8%BE
+790	ਛਾਪਣਾ	ਕਾਗਜ਼ ਉੱਤੇ ਛਪਾਈ ਕਰਨੀ	—	https://padhopunjab.com/study/Dictionary.pdf	brand	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9B%E0%A8%BE%E0%A8%AA%E0%A8%A3%E0%A8%BE
+791	ਛੁਰੀ	ਛੋਟਾ ਚਾਕੂ	—	https://padhopunjab.com/study/Dictionary.pdf	bistoury, blade	—
+792	ਧੁਰੀ	ਉਹ ਡੰਡਾ ਜਿਸ ਦੁਆਲੇ ਪਹੀਆ ਘੁੰਮਦਾ ਹੈ	—	https://padhopunjab.com/study/Dictionary.pdf	axis, axle	—
+793	ਛੱਜਾ	ਕੰਧ ਤੋਂ ਬਾਹਰ ਨਿਕਲੀ ਛੱਤ	—	https://padhopunjab.com/study/Dictionary.pdf	awning	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%9B%E0%A9%B1%E0%A8%9C%E0%A8%BE
+794	ਛੱਤਾ	ਮਧੂਮੱਖੀਆਂ ਦਾ ਘਰ	—	https://padhopunjab.com/study/Dictionary.pdf	beehive	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%9B%E0%A9%B1%E0%A8%A4%E0%A8%BE
+795	ਜਲਦੀ	ਬਿਨਾਂ ਦੇਰ ਕੀਤੇ	CP002	https://padhopunjab.com/study/Dictionary.pdf	anon	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A8%B2%E0%A8%A6%E0%A9%80
+796	ਜੱਦੀ	ਪੁਰਖਿਆਂ ਤੋਂ ਮਿਲਿਆ	—	https://padhopunjab.com/study/Dictionary.pdf	ancestral	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A9%B1%E0%A8%A6%E0%A9%80
+797	ਜਹਾਜ਼	ਸਮੁੰਦਰ ਵਿੱਚ ਚੱਲਣ ਵਾਲਾ ਵੱਡਾ ਵਾਹਨ	CP002	https://padhopunjab.com/study/Dictionary.pdf	boat	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A8%B9%E0%A8%BE%E0%A9%9B
+798	ਜਾਇਜ਼	ਨਿਯਮਾਂ ਅਨੁਸਾਰ ਠੀਕ	CP002	https://padhopunjab.com/study/Dictionary.pdf	admissible	—
+799	ਝਟਕਾ	ਅਚਾਨਕ ਲੱਗਾ ਧੱਕਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bob	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9D%E0%A8%9F%E0%A8%95%E0%A8%BE
+800	ਝੋਕਾ	ਹਵਾ ਦੀ ਲਹਿਰ	—	https://padhopunjab.com/study/Dictionary.pdf	blast	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%9D%E0%A9%8B%E0%A8%95%E0%A8%BE
+801	ਟਖਣਾ	ਪੈਰ ਤੇ ਲੱਤ ਦਾ ਜੋੜ	—	https://padhopunjab.com/study/Dictionary.pdf	ankle	—
+802	ਟਲਣਾ	ਖ਼ਤਰੇ ਦਾ ਦੂਰ ਹੋ ਜਾਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	budge	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%9F%E0%A8%B2%E0%A8%A3%E0%A8%BE
+803	ਤਰਮੀਮ	ਲਿਖਤ ਵਿੱਚ ਕੀਤੀ ਸੋਧ	—	https://padhopunjab.com/study/Dictionary.pdf	amendment	—
+804	ਤਰਮੀਮੀ	ਸੋਧ ਨਾਲ ਸੰਬੰਧਿਤ	—	https://padhopunjab.com/study/Dictionary.pdf	amendatory	—
+805	ਤਿਆਗ	ਕਿਸੇ ਚੀਜ਼ ਨੂੰ ਛੱਡਣ ਦਾ ਭਾਵ	CP002	https://padhopunjab.com/study/Dictionary.pdf	asceticism	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%BF%E0%A8%86%E0%A8%97
+806	ਤਿਆਗੀ	ਮੋਹ ਮਾਇਆ ਛੱਡਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	ascetic	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%BF%E0%A8%86%E0%A8%97%E0%A9%80
+807	ਦਇਆ	ਰਹਿਮ	—	https://padhopunjab.com/study/Dictionary.pdf	benignity, bowel	—
+808	ਦੁਆ	ਅਰਦਾਸ	—	https://padhopunjab.com/study/Dictionary.pdf	benison	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A9%81%E0%A8%86
+809	ਦਬਕਾ	ਡਰਾਉਣ ਲਈ ਮਾਰੀ ਝਿੜਕ	—	https://padhopunjab.com/study/Dictionary.pdf	bravado	—
+810	ਦਰਬਾ	ਮੁਰਗੀਆਂ ਰੱਖਣ ਦੀ ਥਾਂ	—	https://padhopunjab.com/study/Dictionary.pdf	alcove	—
+811	ਦਰਬਾਰ	ਰਾਜੇ ਦੀ ਸਭਾ	—	https://padhopunjab.com/study/Dictionary.pdf	aula	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%B0%E0%A8%AC%E0%A8%BE%E0%A8%B0
+812	ਦਰਾਰ	ਕੰਧ ਵਿੱਚ ਪਈ ਤਰੇੜ	—	https://padhopunjab.com/study/Dictionary.pdf	blower	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%A6%E0%A8%B0%E0%A8%BE%E0%A8%B0
+813	ਦਾਤ	ਬਖ਼ਸ਼ਿਸ਼	—	https://padhopunjab.com/study/Dictionary.pdf	bounty	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%BE%E0%A8%A4
+814	ਦਾਵਤ	ਭੋਜਨ ਲਈ ਸੱਦਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	banquet	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%BE%E0%A8%B5%E0%A8%A4
+815	ਦੰਡ	ਸਜ਼ਾ	—	https://padhopunjab.com/study/Dictionary.pdf	amerce, amercement, award	—
+816	ਦੰਭ	ਪਖੰਡ	—	https://padhopunjab.com/study/Dictionary.pdf	affectation	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A9%B0%E0%A8%AD
+817	ਨਜੂਮ	ਤਾਰਿਆਂ ਤੋਂ ਭਵਿੱਖ ਦੱਸਣ ਦੀ ਵਿੱਦਿਆ	—	https://padhopunjab.com/study/Dictionary.pdf	astrology	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%9C%E0%A9%82%E0%A8%AE
+818	ਨਜੂਮੀ	ਤਾਰਿਆਂ ਤੋਂ ਭਵਿੱਖ ਦੱਸਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	astrologer	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%A8%E0%A8%9C%E0%A9%82%E0%A8%AE%E0%A9%80
+819	ਨਰਕ	ਸਵਰਗ ਦਾ ਉਲਟ	—	https://padhopunjab.com/study/Dictionary.pdf	abysm, abyss	—
+820	ਨੇਕ	ਭਲੇ ਸੁਭਾਅ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	beneficent	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A9%87%E0%A8%95
+821	ਨਵਾਬ	ਰਿਆਸਤ ਦੇ ਹਾਕਮ ਦਾ ਖ਼ਿਤਾਬ	—	https://padhopunjab.com/study/Dictionary.pdf	baron	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%A8%E0%A8%B5%E0%A8%BE%E0%A8%AC
+822	ਨਵਾਬੀ	ਰਿਆਸਤ ਦੇ ਹਾਕਮ ਦਾ ਅਹੁਦਾ	—	https://padhopunjab.com/study/Dictionary.pdf	baronage	—
+823	ਨਾਚੀ	ਨੱਚਣ ਵਾਲੀ ਇਸਤਰੀ	—	https://padhopunjab.com/study/Dictionary.pdf	artiste	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%9A%E0%A9%80
+824	ਨਾਲੀ	ਪਾਣੀ ਦੇ ਨਿਕਾਸ ਲਈ ਛੋਟਾ ਰਸਤਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	canal	—
+825	ਨਿਡਰ	ਡਰ ਤੋਂ ਰਹਿਤ	CP002	https://padhopunjab.com/study/Dictionary.pdf	audacious	—
+826	ਨਿਮਰ	ਹਲੀਮੀ ਨਾਲ ਪੇਸ਼ ਆਉਣ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bland	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%A8%E0%A8%BF%E0%A8%AE%E0%A8%B0
+827	ਪਤਾਲ	ਧਰਤੀ ਹੇਠਲਾ ਲੋਕ	—	https://padhopunjab.com/study/Dictionary.pdf	antipodes	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%AA%E0%A8%A4%E0%A8%BE%E0%A8%B2
+828	ਪਾਇਲ	ਗਿੱਟੇ ਦਾ ਗਹਿਣਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	anklet	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%BE%E0%A8%87%E0%A8%B2
+829	ਪਤੀਲੀ	ਰਸੋਈ ਦਾ ਛੋਟਾ ਭਾਂਡਾ	—	https://padhopunjab.com/study/Dictionary.pdf	boiler	—
+830	ਪੀਲੀ	ਹਲਦੀ ਵਰਗੇ ਰੰਗ ਵਾਲੀ	—	https://padhopunjab.com/study/Dictionary.pdf	buff	—
+831	ਪਰਲੋ	ਸੰਸਾਰ ਦਾ ਅੰਤ	—	https://padhopunjab.com/study/Dictionary.pdf	annihilation	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%B0%E0%A8%B2%E0%A9%8B
+832	ਪਰਲੋਕ	ਮੌਤ ਤੋਂ ਬਾਅਦ ਦਾ ਲੋਕ	—	https://padhopunjab.com/study/Dictionary.pdf	beyond	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%B0%E0%A8%B2%E0%A9%8B%E0%A8%95
+833	ਪਾਲਾ	ਕੜਾਕੇ ਦੀ ਠੰਢ	CP002	https://padhopunjab.com/study/Dictionary.pdf	algidity	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%BE%E0%A8%B2%E0%A8%BE
+834	ਪੁਲਾ	ਵੱਢੀ ਫ਼ਸਲ ਦਾ ਛੋਟਾ ਗੱਠਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bundle	—
+835	ਫਰਜ਼ੀ	ਬਣਾਉਟੀ	—	https://padhopunjab.com/study/Dictionary.pdf	bogus	—
+836	ਰੋਜ਼ੀ	ਗੁਜ਼ਾਰੇ ਦਾ ਸਾਧਨ	—	https://padhopunjab.com/study/Dictionary.pdf	bread, career	—
+837	ਬਖਤਰ	ਲੜਾਈ ਵੇਲੇ ਪਹਿਨਿਆ ਜਾਣ ਵਾਲਾ ਕਵਚ	—	https://padhopunjab.com/study/Dictionary.pdf	armoured	—
+838	ਬਣਤਰ	ਬਣਨ ਦਾ ਢੰਗ	CP002	https://padhopunjab.com/study/Dictionary.pdf	build	—
+839	ਬਰੀਕ	ਬਹੁਤ ਪਤਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	airy	—
+840	ਬੀਕਰ	ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਵਿੱਚ ਤਰਲ ਰੱਖਣ ਦਾ ਚੌੜੇ ਮੂੰਹ ਵਾਲਾ ਭਾਂਡਾ	—	https://padhopunjab.com/study/Dictionary.pdf	beaker	—
+841	ਬਰੇਤਾ	ਦਰਿਆ ਕੰਢੇ ਰੇਤਲੀ ਥਾਂ	—	https://padhopunjab.com/study/Dictionary.pdf	alluvion	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%AC%E0%A8%B0%E0%A9%87%E0%A8%A4%E0%A8%BE
+842	ਬੇਤਾਬ	ਬੇਚੈਨ	—	https://padhopunjab.com/study/Dictionary.pdf	anxious	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%AC%E0%A9%87%E0%A8%A4%E0%A8%BE%E0%A8%AC
+843	ਬੂਟਾ	ਛੋਟਾ ਪੌਦਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bush	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A9%82%E0%A8%9F%E0%A8%BE
+844	ਬੇਟਾ	ਪੁੱਤਰ	—	https://padhopunjab.com/study/Dictionary.pdf	bastard	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A9%87%E0%A8%9F%E0%A8%BE
+845	ਬੈਂਚ	ਕਈ ਜਣਿਆਂ ਦੇ ਬੈਠਣ ਲਈ ਲੰਮੀ ਸੀਟ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bench	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A9%88%E0%A8%82%E0%A8%9A
+846	ਬੈਂਤ	ਲਚਕੀਲੀ ਛੜੀ	—	https://padhopunjab.com/study/Dictionary.pdf	baton, caduceus	—
+847	ਬੋਤਾ	ਊਠ ਦਾ ਬੱਚਾ	—	https://padhopunjab.com/study/Dictionary.pdf	camel	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A9%8B%E0%A8%A4%E0%A8%BE
+848	ਬੋਰਾ	ਸਮਾਨ ਭਰਨ ਦਾ ਵੱਡਾ ਥੈਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bag	—
+849	ਭਲਾ	ਚੰਗਾ ਮਨੁੱਖ	—	https://padhopunjab.com/study/Dictionary.pdf	benevolence	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A8%B2%E0%A8%BE
+850	ਭੋਲਾ	ਸਿੱਧੇ ਸੁਭਾਅ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	calfish	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A9%8B%E0%A8%B2%E0%A8%BE
+851	ਭਾਣਾ	ਰੱਬ ਦੀ ਰਜ਼ਾ	—	https://padhopunjab.com/study/Dictionary.pdf	calling	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A8%BE%E0%A8%A3%E0%A8%BE
+852	ਭਾੜਾ	ਸਵਾਰੀ ਦਾ ਕਿਰਾਇਆ	CP002	https://padhopunjab.com/study/Dictionary.pdf	airfare, carriage	—
+853	ਭਾਰਾ	ਵੱਧ ਭਾਰ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bulky	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A8%BE%E0%A8%B0%E0%A8%BE
+854	ਭੋਰਾ	ਬਹੁਤ ਥੋੜ੍ਹਾ	—	https://padhopunjab.com/study/Dictionary.pdf	basement	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A9%8B%E0%A8%B0%E0%A8%BE
+855	ਭੀਤ	ਕੰਧ	—	https://padhopunjab.com/study/Dictionary.pdf	aperture	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A9%80%E0%A8%A4
+856	ਭੂਤ	ਪ੍ਰੇਤ	—	https://padhopunjab.com/study/Dictionary.pdf	bogle, cacodemon	—
+857	ਮਤ	ਰਾਇ	—	https://padhopunjab.com/study/Dictionary.pdf	article, belief	—
+858	ਮਸਤ	ਆਪਣੀ ਧੁਨ ਵਿੱਚ ਗੁਆਚਿਆ	—	https://padhopunjab.com/study/Dictionary.pdf	antinomian	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A8%B8%E0%A8%A4
+859	ਮਤਲਬ	ਅਰਥ	CP002	https://padhopunjab.com/study/Dictionary.pdf	business	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A8%A4%E0%A8%B2%E0%A8%AC
+860	ਮਤਲਬੀ	ਆਪਣਾ ਸੁਆਰਥ ਦੇਖਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	calculating	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%AE%E0%A8%A4%E0%A8%B2%E0%A8%AC%E0%A9%80
+861	ਮਹੰਤ	ਮੱਠ ਦਾ ਮੁਖੀ	—	https://padhopunjab.com/study/Dictionary.pdf	abbe	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A8%B9%E0%A9%B0%E0%A8%A4
+862	ਮੰਤਰ	ਜਪਣ ਲਈ ਪਵਿੱਤਰ ਬੋਲ	—	https://padhopunjab.com/study/Dictionary.pdf	amulet, break	—
+863	ਮਹੱਲਾ	ਸ਼ਹਿਰ ਦਾ ਰਿਹਾਇਸ਼ੀ ਹਿੱਸਾ	—	https://padhopunjab.com/study/Dictionary.pdf	block	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A8%B9%E0%A9%B1%E0%A8%B2%E0%A8%BE
+864	ਹੱਲਾ	ਅਚਾਨਕ ਕੀਤਾ ਧਾਵਾ	—	https://padhopunjab.com/study/Dictionary.pdf	aggression, bout	—
+865	ਮੂੜ੍ਹ	ਮੂਰਖ	—	https://padhopunjab.com/study/Dictionary.pdf	brainless	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A9%82%E0%A9%9C%E0%A9%8D%E0%A8%B9
+866	ਮੜ੍ਹੀ	ਯਾਦ ਵਿੱਚ ਬਣਾਈ ਸਮਾਧ	—	https://padhopunjab.com/study/Dictionary.pdf	cairn	—
+867	ਰਈਸੀ	ਅਮੀਰਾਂ ਵਾਲੀ ਠਾਠ	—	https://padhopunjab.com/study/Dictionary.pdf	baronage	—
+868	ਰੱਸੀ	ਰੇਸ਼ੇ ਵੱਟ ਕੇ ਬਣਾਈ ਡੋਰ	—	https://padhopunjab.com/study/Dictionary.pdf	cable	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B0%E0%A9%B1%E0%A8%B8%E0%A9%80
+869	ਲਾਲਚ	ਲੋਭ	CP002	https://padhopunjab.com/study/Dictionary.pdf	allure, allurement	—
+870	ਲਾਲਚੀ	ਲੋਭ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bib	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A8%BE%E0%A8%B2%E0%A8%9A%E0%A9%80
+871	ਵਿਰਾਸਤ	ਪੁਰਖਿਆਂ ਤੋਂ ਮਿਲੀ ਜਾਇਦਾਦ ਜਾਂ ਪਰੰਪਰਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	assets	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%BF%E0%A8%B0%E0%A8%BE%E0%A8%B8%E0%A8%A4
+872	ਹਿਰਾਸਤ	ਪੁਲਿਸ ਦੀ ਨਿਗਰਾਨੀ ਹੇਠ ਰੱਖੇ ਜਾਣ ਦੀ ਹਾਲਤ	—	https://padhopunjab.com/study/Dictionary.pdf	arrest	—
+873	ਵਿਵਾਦ	ਮਤਭੇਦ ਕਾਰਨ ਹੋਈ ਬਹਿਸ	CP002	https://padhopunjab.com/study/Dictionary.pdf	altercation	—
+874	ਵਿਵਾਦੀ	ਬਹਿਸ ਵਿੱਚ ਸ਼ਾਮਲ ਧਿਰ	—	https://padhopunjab.com/study/Dictionary.pdf	argumentative	—
+875	ਵੱਛਾ	ਗਾਂ ਦਾ ਨਰ ਬੱਚਾ	—	https://padhopunjab.com/study/Dictionary.pdf	calf	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A9%B1%E0%A8%9B%E0%A8%BE
+876	ਵੱਟਾ	ਤੋਲਣ ਲਈ ਨਿਰਧਾਰਤ ਭਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	agio	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A9%B1%E0%A8%9F%E0%A8%BE
+877	ਸਥਾਈ	ਪੱਕੇ ਤੌਰ ਉੱਤੇ ਰਹਿਣ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	abiding	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%A5%E0%A8%BE%E0%A8%88
+878	ਸਮਾਈ	ਕਿਸੇ ਭਾਂਡੇ ਵਿੱਚ ਆ ਸਕਣ ਵਾਲੀ ਮਾਤਰਾ	—	https://padhopunjab.com/study/Dictionary.pdf	capacity	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%AE%E0%A8%BE%E0%A8%88
+879	ਸਫੀਰ	ਰਾਜਦੂਤ	—	https://padhopunjab.com/study/Dictionary.pdf	ambassador	—
+880	ਸਰੀਰ	ਦੇਹ	—	https://padhopunjab.com/study/Dictionary.pdf	body	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%B0%E0%A9%80%E0%A8%B0
+881	ਸਲਾਹ	ਰਾਇ ਜਾਂ ਮਸ਼ਵਰਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	advice	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%B8%E0%A8%B2%E0%A8%BE%E0%A8%B9
+882	ਸਾਹ	ਸੁਆਸ	—	https://padhopunjab.com/study/Dictionary.pdf	breath	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BE%E0%A8%B9
+883	ਸਾਂਗ	ਕਿਸੇ ਦੀ ਉਤਾਰੀ ਨਕਲ	—	https://padhopunjab.com/study/Dictionary.pdf	burlesque	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BE%E0%A8%82%E0%A8%97
+884	ਸਾਂਝ	ਆਪਸੀ ਭਾਈਵਾਲੀ	CP002	https://padhopunjab.com/study/Dictionary.pdf	affinity, alliance	—
+885	ਸਾਕ	ਰਿਸ਼ਤੇਦਾਰੀ	—	https://padhopunjab.com/study/Dictionary.pdf	alliance	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%B8%E0%A8%BE%E0%A8%95
+886	ਸੜਕ	ਵਾਹਨਾਂ ਲਈ ਬਣਿਆ ਪੱਕਾ ਰਸਤਾ	—	https://padhopunjab.com/study/Dictionary.pdf	access	—
+887	ਸਾਗਰ	ਸਮੁੰਦਰ	—	https://padhopunjab.com/study/Dictionary.pdf	billow, brine	—
+888	ਸਾਰਾ	ਸਮੁੱਚਾ	—	https://padhopunjab.com/study/Dictionary.pdf	aggregate	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%B8%E0%A8%BE%E0%A8%B0%E0%A8%BE
+889	ਸਾਜ਼ਸ਼	ਗੁਪਤ ਚਾਲ	—	https://padhopunjab.com/study/Dictionary.pdf	brewage	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BE%E0%A9%9B%E0%A8%B6
+890	ਸਾਜ਼ਸ਼ੀ	ਗੁਪਤ ਚਾਲ ਚੱਲਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	caballer	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%B8%E0%A8%BE%E0%A9%9B%E0%A8%B6%E0%A9%80
+891	ਸਾਥ	ਕਿਸੇ ਦੇ ਨਾਲ ਰਹਿਣ ਜਾਂ ਮਦਦ ਕਰਨ ਦਾ ਭਾਵ	—	https://padhopunjab.com/study/Dictionary.pdf	accompaniment	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BE%E0%A8%A5
+892	ਸਾਥੀ	ਨਾਲ ਨਿਭਣ ਵਾਲਾ ਵਿਅਕਤੀ	CP002	https://padhopunjab.com/study/Dictionary.pdf	associate, brother	—
+893	ਸਾਧਨ	ਕੰਮ ਕਰਨ ਦਾ ਵਸੀਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	appliance	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BE%E0%A8%A7%E0%A8%A8
+894	ਸਾਧਨਾ	ਲਗਨ ਨਾਲ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਕੀਤਾ ਅਭਿਆਸ	—	https://padhopunjab.com/study/Dictionary.pdf	asceticism	—
+895	ਸਿਰਾ	ਅੰਤਲਾ ਹਿੱਸਾ	—	https://padhopunjab.com/study/Dictionary.pdf	apex	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BF%E0%A8%B0%E0%A8%BE
+896	ਸੂਰਾ	ਸੂਰਮਾ	—	https://padhopunjab.com/study/Dictionary.pdf	brave	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%82%E0%A8%B0%E0%A8%BE
+897	ਸੰਕਲਨ	ਚੁਣੀਆਂ ਰਚਨਾਵਾਂ ਦਾ ਸੰਗ੍ਰਹਿ	CP002	https://padhopunjab.com/study/Dictionary.pdf	addition	—
+898	ਸੰਕਲਪ	ਪੱਕਾ ਇਰਾਦਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	aim	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%B0%E0%A8%95%E0%A8%B2%E0%A8%AA
+899	ਹਾਦਸਾ	ਅਚਾਨਕ ਵਾਪਰੀ ਮਾੜੀ ਘਟਨਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	accident	—
+900	ਹਾਸਾ	ਹੱਸਣ ਦੀ ਕਿਰਿਆ	—	https://padhopunjab.com/study/Dictionary.pdf	banter	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B9%E0%A8%BE%E0%A8%B8%E0%A8%BE
+901	ਅਕਾਉਣਾ	ਉਕਤਾਹਟ ਪੈਦਾ ਕਰਨੀ	—	https://padhopunjab.com/study/Dictionary.pdf	bother	—
+902	ਕਮਾਉਣਾ	ਮਿਹਨਤ ਨਾਲ ਧਨ ਹਾਸਲ ਕਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	accumulate	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%AE%E0%A8%BE%E0%A8%89%E0%A8%A3%E0%A8%BE
+903	ਅਤਲ	ਜਿਸ ਦਾ ਤਲ ਨਾ ਲੱਭੇ	—	https://padhopunjab.com/study/Dictionary.pdf	bottomless	—
+904	ਅਮਲ	ਕਿਸੇ ਗੱਲ ਨੂੰ ਲਾਗੂ ਕਰਨ ਦੀ ਕਿਰਿਆ	—	https://padhopunjab.com/study/Dictionary.pdf	action	https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%AE%E0%A8%B2
+905	ਅਪਾਰ	ਬੇਅੰਤ	—	https://padhopunjab.com/study/Dictionary.pdf	affluent, boundless	—
+906	ਪਾਰ	ਦੂਜੇ ਪਾਸੇ	—	https://padhopunjab.com/study/Dictionary.pdf	across	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%BE%E0%A8%B0
+907	ਅਮਲੀ	ਜੋ ਅਮਲ ਵਿੱਚ ਲਿਆਂਦਾ ਜਾ ਸਕੇ	—	https://padhopunjab.com/study/Dictionary.pdf	businesslike	https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%AE%E0%A8%B2%E0%A9%80
+908	ਅਮੀਰ	ਧਨਵਾਨ	—	https://padhopunjab.com/study/Dictionary.pdf	affluent	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%AE%E0%A9%80%E0%A8%B0
+909	ਅਸਪਸ਼ਟ	ਜੋ ਸਾਫ਼ ਸਮਝ ਨਾ ਆਵੇ	CP002	https://padhopunjab.com/study/Dictionary.pdf	ambiguous	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%85%E0%A8%B8%E0%A8%AA%E0%A8%B6%E0%A8%9F
+910	ਸਪਸ਼ਟ	ਜੋ ਸਾਫ਼ ਸਮਝ ਆਵੇ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bold	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%AA%E0%A8%B6%E0%A8%9F
+911	ਅਸਲਾ	ਹਥਿਆਰ	—	https://padhopunjab.com/study/Dictionary.pdf	ammunition	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%B8%E0%A8%B2%E0%A8%BE
+912	ਅਸੂਲ	ਸਿਧਾਂਤ	—	https://padhopunjab.com/study/Dictionary.pdf	breach	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%B8%E0%A9%82%E0%A8%B2
+913	ਆਗੂ	ਅਗਵਾਈ ਕਰਨ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bellwether	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%86%E0%A8%97%E0%A9%82
+914	ਆਯੂ	ਉਮਰ	—	https://padhopunjab.com/study/Dictionary.pdf	age	https://punjabipedia.org/topic.aspx?txt=%E0%A8%86%E0%A8%AF%E0%A9%82
+915	ਉਪਾਅ	ਸਮੱਸਿਆ ਹੱਲ ਕਰਨ ਦਾ ਤਰੀਕਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	access	—
+916	ਪੜਾਅ	ਸਫ਼ਰ ਵਿੱਚ ਰੁਕਣ ਦੀ ਥਾਂ	CP002	https://padhopunjab.com/study/Dictionary.pdf	camp	—
+917	ਕਿਆਰੀ	ਬਾਗ਼ ਦਾ ਛੋਟਾ ਹਿੱਸਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bed	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%95%E0%A8%BF%E0%A8%86%E0%A8%B0%E0%A9%80
+918	ਮਿਆਰੀ	ਨਿਰਧਾਰਤ ਪੱਧਰ ਅਨੁਸਾਰ	CP002	https://padhopunjab.com/study/Dictionary.pdf	canonical	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A8%BF%E0%A8%86%E0%A8%B0%E0%A9%80
+919	ਕੁੰਡੀ	ਦਰਵਾਜ਼ਾ ਬੰਦ ਕਰਨ ਦਾ ਸਾਧਨ	CP002	https://padhopunjab.com/study/Dictionary.pdf	becket	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A9%81%E0%A9%B0%E0%A8%A1%E0%A9%80
+920	ਘੁੰਡੀ	ਬੁਝਾਰਤ ਦੀ ਲੁਕੀ ਹੋਈ ਗੱਲ	—	https://padhopunjab.com/study/Dictionary.pdf	bight	https://punjabipedia.org/topic.aspx?txt=%E0%A8%98%E0%A9%81%E0%A9%B0%E0%A8%A1%E0%A9%80
+921	ਖੁਰਨਾ	ਪਾਣੀ ਨਾਲ ਹੌਲੀ ਹੌਲੀ ਘਸਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	burrow	—
+922	ਫੁਰਨਾ	ਮਨ ਵਿੱਚ ਅਚਾਨਕ ਵਿਚਾਰ ਆਉਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	brainwave	—
+923	ਖੰਡਨ	ਦਲੀਲ ਨਾਲ ਗ਼ਲਤ ਸਾਬਤ ਕਰਨਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	annulment	—
+924	ਖੰਡਾ	ਦੋਧਾਰੀ ਤਲਵਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	broadsword	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%96%E0%A9%B0%E0%A8%A1%E0%A8%BE
+925	ਗਤੀ	ਰਫ਼ਤਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	career	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A8%A4%E0%A9%80
+926	ਗਲੀ	ਘਰਾਂ ਵਿਚਕਾਰ ਤੰਗ ਰਸਤਾ	—	https://padhopunjab.com/study/Dictionary.pdf	alley	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A8%B2%E0%A9%80
+927	ਗਰਬ	ਮਾਣ	—	https://padhopunjab.com/study/Dictionary.pdf	arrogance	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A8%B0%E0%A8%AC
+928	ਗਰਭ	ਕੁੱਖ	—	https://padhopunjab.com/study/Dictionary.pdf	afterbirth, belly	—
+929	ਗੇਂਦਾ	ਇੱਕ ਪੀਲਾ ਜਾਂ ਸੰਤਰੀ ਫੁੱਲ	—	https://padhopunjab.com/study/Dictionary.pdf	calendula	https://punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A9%87%E0%A8%82%E0%A8%A6%E0%A8%BE
+930	ਪੇਂਦਾ	ਭਾਂਡੇ ਦਾ ਸਭ ਤੋਂ ਹੇਠਲਾ ਹਿੱਸਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bilge	—
+931	ਗੱਜਣਾ	ਬੱਦਲਾਂ ਦਾ ਗੜਕਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bellow	—
+932	ਭੱਜਣਾ	ਦੌੜਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	break	—
+933	ਗੱਦਾ	ਸੌਣ ਲਈ ਨਰਮ ਵਿਛੌਣਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bed	https://punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A9%B1%E0%A8%A6%E0%A8%BE
+934	ਸੱਦਾ	ਸਮਾਗਮ ਦਾ ਬੁਲਾਵਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bid, bidding	—
+935	ਘਾਤ	ਲੁਕ ਕੇ ਵਾਰ ਕਰਨ ਦਾ ਮੌਕਾ	—	https://padhopunjab.com/study/Dictionary.pdf	ambuscade	https://punjabipedia.org/topic.aspx?txt=%E0%A8%98%E0%A8%BE%E0%A8%A4
+936	ਘਾਤਕ	ਜਾਨ ਲੈਣ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	assassin	—
+937	ਚਾਅ	ਖ਼ੁਸ਼ੀ ਭਰਿਆ ਉਤਸ਼ਾਹ	—	https://padhopunjab.com/study/Dictionary.pdf	buoyancy	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A8%BE%E0%A8%85
+938	ਬਚਾਅ	ਖ਼ਤਰੇ ਤੋਂ ਰੱਖਿਆ	CP002	https://padhopunjab.com/study/Dictionary.pdf	aegis, avoidance	—
+939	ਚੋਟ	ਸੱਟ	—	https://padhopunjab.com/study/Dictionary.pdf	bruise	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A9%8B%E0%A8%9F
+940	ਚੋਟੀ	ਪਹਾੜ ਦਾ ਸਿਖਰ	CP002	https://padhopunjab.com/study/Dictionary.pdf	amercement	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A9%8B%E0%A8%9F%E0%A9%80
+941	ਛਾਂਟਣਾ	ਚੁਣ ਕੇ ਵੱਖ ਕਰਨਾ	—	https://padhopunjab.com/study/Dictionary.pdf	assort	—
+942	ਡਾਂਟਣਾ	ਝਿੜਕਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	admonish	—
+943	ਜਤਨ	ਕੋਸ਼ਿਸ਼	—	https://padhopunjab.com/study/Dictionary.pdf	attempt	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A8%A4%E0%A8%A8
+944	ਜਲਨ	ਸੜਨ ਦਾ ਅਹਿਸਾਸ	—	https://padhopunjab.com/study/Dictionary.pdf	burning	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A8%B2%E0%A8%A8
+945	ਝੁੰਡ	ਪਸ਼ੂਆਂ ਦਾ ਸਮੂਹ	CP002	https://padhopunjab.com/study/Dictionary.pdf	bunch	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9D%E0%A9%81%E0%A9%B0%E0%A8%A1
+946	ਝੰਡੀ	ਛੋਟਾ ਝੰਡਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bunting	—
+947	ਢੰਗ	ਤਰੀਕਾ	—	https://padhopunjab.com/study/Dictionary.pdf	artifice, attitude, carriage	—
+948	ਤੰਗ	ਘੱਟ ਚੌੜਾਈ ਵਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	band	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A9%B0%E0%A8%97
+949	ਤੱਕੜੀ	ਤੋਲਣ ਵਾਲਾ ਸਾਜ਼	CP002	https://padhopunjab.com/study/Dictionary.pdf	balance	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A9%B1%E0%A8%95%E0%A9%9C%E0%A9%80
+950	ਮੱਕੜੀ	ਜਾਲਾ ਬੁਣਨ ਵਾਲਾ ਜੀਵ	—	https://padhopunjab.com/study/Dictionary.pdf	arachnid	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A9%B1%E0%A8%95%E0%A9%9C%E0%A9%80
+951	ਦਮ	ਸਾਹ	—	https://padhopunjab.com/study/Dictionary.pdf	breath	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%AE
+952	ਦਮਕ	ਚਮਕ	—	https://padhopunjab.com/study/Dictionary.pdf	beam, brilliance	—
+953	ਦਲਾਲ	ਸੌਦਾ ਕਰਾਉਣ ਵਾਲਾ ਵਿਚੋਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	broker	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%B2%E0%A8%BE%E0%A8%B2
+954	ਦਲੀਲ	ਗੱਲ ਸਿੱਧ ਕਰਨ ਲਈ ਦਿੱਤਾ ਤਰਕ	CP002	https://padhopunjab.com/study/Dictionary.pdf	argument	—
+955	ਦਾਹ	ਸਾੜਨ ਦੀ ਕਿਰਿਆ	—	https://padhopunjab.com/study/Dictionary.pdf	burning	—
+956	ਦੇਹ	ਸਰੀਰ	—	https://padhopunjab.com/study/Dictionary.pdf	body	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A9%87%E0%A8%B9
+957	ਧਨ	ਦੌਲਤ	—	https://padhopunjab.com/study/Dictionary.pdf	amount	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%A7%E0%A8%A8
+958	ਧੁਨ	ਕਿਸੇ ਕੰਮ ਦੀ ਲਗਨ	—	https://padhopunjab.com/study/Dictionary.pdf	ardour	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A7%E0%A9%81%E0%A8%A8
+959	ਧੰਦਾ	ਰੋਜ਼ੀ ਦਾ ਕੰਮ	—	https://padhopunjab.com/study/Dictionary.pdf	avocation, business	—
+960	ਫੰਦਾ	ਫਾਹਾ	—	https://padhopunjab.com/study/Dictionary.pdf	ambush	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AB%E0%A9%B0%E0%A8%A6%E0%A8%BE
+961	ਨਗਰ	ਸ਼ਹਿਰ	—	https://padhopunjab.com/study/Dictionary.pdf	borough	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%97%E0%A8%B0
+962	ਨੂਰ	ਰੌਸ਼ਨੀ	—	https://padhopunjab.com/study/Dictionary.pdf	aura	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A9%82%E0%A8%B0
+963	ਨਸ਼ਤਰ	ਚੀਰਾ ਦੇਣ ਵਾਲਾ ਸੰਦ	—	https://padhopunjab.com/study/Dictionary.pdf	bistoury	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%B6%E0%A8%A4%E0%A8%B0
+964	ਸ਼ਤੀਰ	ਛੱਤ ਦਾ ਮੋਟਾ ਲੱਕੜੀ ਦਾ ਬਾਲਾ	—	https://padhopunjab.com/study/Dictionary.pdf	beam	—
+965	ਪਿੜ	ਘੋਲ ਕਰਨ ਦੀ ਥਾਂ	—	https://padhopunjab.com/study/Dictionary.pdf	arena	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%BF%E0%A9%9C
+966	ਪੀੜ	ਸਰੀਰਕ ਦਰਦ	—	https://padhopunjab.com/study/Dictionary.pdf	ache	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A9%80%E0%A9%9C
+967	ਪੁੰਜ	ਇਕੱਠਾ ਹੋਇਆ ਸਮੂਹ	—	https://padhopunjab.com/study/Dictionary.pdf	accumulation	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%AA%E0%A9%81%E0%A9%B0%E0%A8%9C
+968	ਪੁੰਨ	ਨੇਕ ਕੰਮ	—	https://padhopunjab.com/study/Dictionary.pdf	benefaction	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A9%81%E0%A9%B0%E0%A8%A8
+969	ਬਦਲ	ਕਿਸੇ ਦੀ ਥਾਂ ਵਰਤਣ ਯੋਗ ਚੀਜ਼	—	https://padhopunjab.com/study/Dictionary.pdf	alternative	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A8%A6%E0%A8%B2
+970	ਬਲਦ	ਹਲ ਵਿੱਚ ਜੋਤਿਆ ਜਾਣ ਵਾਲਾ ਪਸ਼ੂ	—	https://padhopunjab.com/study/Dictionary.pdf	bullock	—
+971	ਬੋਗੀ	ਰੇਲ ਦਾ ਡੱਬਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bogie	—
+972	ਰੋਗੀ	ਬਿਮਾਰ ਵਿਅਕਤੀ	—	https://padhopunjab.com/study/Dictionary.pdf	ailing, bedridden	—
+973	ਭਜਨ	ਰੱਬ ਦੀ ਉਸਤਤ ਦਾ ਗੀਤ	—	https://padhopunjab.com/study/Dictionary.pdf	anthem	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A8%9C%E0%A8%A8
+974	ਭਵਨ	ਇਮਾਰਤ	—	https://padhopunjab.com/study/Dictionary.pdf	building	—
+975	ਮਗਨ	ਕਿਸੇ ਕੰਮ ਵਿੱਚ ਲੀਨ	—	https://padhopunjab.com/study/Dictionary.pdf	abstracted	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A8%97%E0%A8%A8
+976	ਮੌਨ	ਚੁੱਪ	—	https://padhopunjab.com/study/Dictionary.pdf	break	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%AE%E0%A9%8C%E0%A8%A8
+977	ਮਦਦ	ਸਹਾਇਤਾ	—	https://padhopunjab.com/study/Dictionary.pdf	assistance	—
+978	ਮਰਦ	ਪੁਰਸ਼	—	https://padhopunjab.com/study/Dictionary.pdf	boy	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A8%B0%E0%A8%A6
+979	ਮੱਝ	ਦੁੱਧ ਦੇਣ ਵਾਲਾ ਪਾਲਤੂ ਪਸ਼ੂ	—	https://padhopunjab.com/study/Dictionary.pdf	buffalo	—
+980	ਮੱਟ	ਮਿੱਟੀ ਦਾ ਵੱਡਾ ਘੜਾ	—	https://padhopunjab.com/study/Dictionary.pdf	brewer	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A9%B1%E0%A8%9F
+981	ਯੋਗ	ਕਾਬਲ	—	https://padhopunjab.com/study/Dictionary.pdf	addition, adequate, advisable, apposite, appreciable, apt, augmentation, befitting, capable	—
+982	ਸੋਗ	ਮੌਤ ਕਾਰਨ ਹੋਇਆ ਦੁੱਖ	—	https://padhopunjab.com/study/Dictionary.pdf	bereavement	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%8B%E0%A8%97
+983	ਰਕਮ	ਧਨ ਦੀ ਮਾਤਰਾ	—	https://padhopunjab.com/study/Dictionary.pdf	amount	—
+984	ਰੋਮ	ਸਰੀਰ ਦਾ ਬਰੀਕ ਵਾਲ	—	https://padhopunjab.com/study/Dictionary.pdf	alopecia	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%B0%E0%A9%8B%E0%A8%AE
+985	ਲੇਖਕ	ਰਚਨਾ ਲਿਖਣ ਵਾਲਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	author	—
+986	ਲੇਖਾ	ਹਿਸਾਬ	—	https://padhopunjab.com/study/Dictionary.pdf	account	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A9%87%E0%A8%96%E0%A8%BE
+987	ਵਰਗ	ਸ਼੍ਰੇਣੀ	—	https://padhopunjab.com/study/Dictionary.pdf	cadre	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%B0%E0%A8%97
+988	ਵੰਗ	ਗੁੱਟ ਉੱਤੇ ਪਹਿਨਿਆ ਜਾਣ ਵਾਲਾ ਗਹਿਣਾ	—	https://padhopunjab.com/study/Dictionary.pdf	bangle	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%B5%E0%A9%B0%E0%A8%97
+989	ਸੁਗਮ	ਸੌਖਾ	—	https://padhopunjab.com/study/Dictionary.pdf	accessible	—
+990	ਸੁਰਗ	ਸਵਰਗ	—	https://padhopunjab.com/study/Dictionary.pdf	bliss	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%81%E0%A8%B0%E0%A8%97
+991	ਅਤਰ	ਸੁਗੰਧ ਵਾਲਾ ਤੇਲ	—	https://padhopunjab.com/study/Dictionary.pdf	attar	https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%A4%E0%A8%B0
+992	ਅਰਕ	ਨਿਚੋੜ	—	https://padhopunjab.com/study/Dictionary.pdf	ancon	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%B0%E0%A8%95
+993	ਜਸ਼ਨ	ਖ਼ੁਸ਼ੀ ਦਾ ਸਮਾਗਮ	—	https://padhopunjab.com/study/Dictionary.pdf	binge	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A8%B6%E0%A8%A8
+994	ਵਜ਼ਨ	ਭਾਰ	CP002	https://padhopunjab.com/study/Dictionary.pdf	burden	—
+995	ਡੱਬਾ	ਚੀਜ਼ਾਂ ਰੱਖਣ ਦਾ ਬੰਦ ਭਾਂਡਾ	CP002	https://padhopunjab.com/study/Dictionary.pdf	barrel	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A1%E0%A9%B1%E0%A8%AC%E0%A8%BE
+996	ਧੱਬਾ	ਦਾਗ਼	CP002	https://padhopunjab.com/study/Dictionary.pdf	blemish	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%A7%E0%A9%B1%E0%A8%AC%E0%A8%BE
+997	ਸੋਚ	ਵਿਚਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	care	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%8B%E0%A8%9A
+998	ਸੋਧ	ਸੁਧਾਰ	—	https://padhopunjab.com/study/Dictionary.pdf	amendment	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%8B%E0%A8%A7
+999	ਏਕੜ	ਜ਼ਮੀਨ ਮਿਣਨ ਦੀ ਇਕਾਈ	—	https://padhopunjab.com/study/Dictionary.pdf	acre	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%8F%E0%A8%95%E0%A9%9C
+1000	ਔਕੜ	ਮੁਸ਼ਕਲ	—	https://padhopunjab.com/study/Dictionary.pdf	besetment	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%94%E0%A8%95%E0%A9%9C

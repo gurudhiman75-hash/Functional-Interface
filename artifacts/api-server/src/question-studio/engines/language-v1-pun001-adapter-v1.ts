@@ -25,6 +25,7 @@ import { CP015_AUTHORITY_COUNT, CP015_BATCH_LIMITS, CP015_CAPACITY, CP015_FAMILI
 import { CP016_AUTHORITY_COUNT, CP016_BATCH_LIMITS, CP016_CAPACITY, CP016_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP016";
 import { CP017_AUTHORITY_COUNT, CP017_BATCH_LIMITS, CP017_CAPACITY, CP017_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP017";
 import { CP018_AUTHORITY_COUNT, CP018_BATCH_LIMITS, CP018_CAPACITY, CP018_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP018";
+import { CP019_AUTHORITY_COUNT, CP019_BATCH_LIMITS, CP019_CAPACITY, CP019_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP019";
 import type {
   QuestionStudioEngineAdapter,
   QuestionStudioGenerationRequest,
@@ -69,6 +70,7 @@ const baseDefinitions: readonly CpDefinition[] = [
   { cpId: "PUN-001-CP016", families: CP016_FAMILIES as readonly PunjabiFamily[] },
   { cpId: "PUN-001-CP017", families: CP017_FAMILIES as readonly PunjabiFamily[] },
   { cpId: "PUN-001-CP018", families: CP018_FAMILIES as readonly PunjabiFamily[] },
+  { cpId: "PUN-001-CP019", families: CP019_FAMILIES as readonly PunjabiFamily[] },
   { cpId: "PUN-001-CP020", families: CP020_FAMILIES as readonly PunjabiFamily[] },
 ];
 
@@ -90,9 +92,9 @@ const spelling = getCP002BreadthReport();
 const FIXED_AUTHORITIES = 3024 - 375 + contextCount;
 const FIXED_CAPACITY = 9755410957 - 9731687658 + contextCapacity;
 const finiteSelectors = new Set<string>([
-  ...CP015_BATCH_LIMITS.keys(), ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...CP018_BATCH_LIMITS.keys(), ...capacities.keys(),
+  ...CP015_BATCH_LIMITS.keys(), ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...CP018_BATCH_LIMITS.keys(), ...CP019_BATCH_LIMITS.keys(), ...capacities.keys(),
 ]);
-const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...CP018_BATCH_LIMITS, ...capacities]);
+const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...CP018_BATCH_LIMITS, ...CP019_BATCH_LIMITS, ...capacities]);
 const cp003Capacity: Record<string, number> = getCP003BreadthReport().capacities;
 const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
 // The chapter runtime generates review candidates. Only an approved version
@@ -292,11 +294,11 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
     pendingEditorialCheckpoints: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
     atomicAuthorityCount: FIXED_AUTHORITIES + spelling.authorityCount + CP001_ADDED_WORDS + idioms.totalAtomicAuthorities + proverbs.totalAtomicAuthorities
       + reading.totalAtomicAuthorities
-      + CP015_AUTHORITY_COUNT + CP016_AUTHORITY_COUNT + CP017_AUTHORITY_COUNT + CP018_AUTHORITY_COUNT + CP020_AUTHORITY_COUNT + extraCapacity + addedSources,
+      + CP015_AUTHORITY_COUNT + CP016_AUTHORITY_COUNT + CP017_AUTHORITY_COUNT + CP018_AUTHORITY_COUNT + CP019_AUTHORITY_COUNT + CP020_AUTHORITY_COUNT + extraCapacity + addedSources,
     questionFamilyCount: cpDefinitions.reduce((n, cp) => n + cp.families.length, 0),
     aggregateSemanticCapacity: FIXED_CAPACITY + spelling.totalSemanticCapacity + idioms.totalSemanticCapacity + proverbs.totalSemanticCapacity
       + reading.totalSemanticCapacity
-      + CP015_CAPACITY + CP016_CAPACITY + CP017_CAPACITY + CP018_CAPACITY + CP001_ADDED_CAPACITY + CP020_CAPACITY + extraCapacity + addedCapacity,
+      + CP015_CAPACITY + CP016_CAPACITY + CP017_CAPACITY + CP018_CAPACITY + CP019_CAPACITY + CP001_ADDED_CAPACITY + CP020_CAPACITY + extraCapacity + addedCapacity,
     humanReviewApproved: false,
     chapterContentComplete: true,
     reviewOnly: false,

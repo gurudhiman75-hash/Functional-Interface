@@ -1,17 +1,18 @@
 import assert from "node:assert/strict";
 import { supplements, cpTitles, capacities } from "./index";
-import { grammar, voice, readings } from "./examples";
+import { grammar, voice } from "./examples";
 import { languageV1Pun001QuestionStudioAdapterV1 as adapter, PUN_001_PACKAGE_V1 as pkg } from "../../../../../question-studio/engines/language-v1-pun001-adapter-v1";
 import { punKey } from "../../../../../question-studio/pun-selection";
 
 import { CP016_FAMILIES } from "../CP016";
 import { CP017_FAMILIES } from "../CP017";
 import { CP018_FAMILIES } from "../CP018";
+import { CP019_FAMILIES } from "../CP019";
 import { CP020_FAMILIES } from "../CP020";
 
 const normalized = (stem:string)=>stem.normalize("NFC").toLowerCase().replace(/[^a-z0-9\u0900-\u097f\u0a00-\u0a7f]+/g," ").trim();
 const existing = new Set<string>();
-for(const f of [...CP016_FAMILIES,...CP017_FAMILIES,...CP018_FAMILIES]){
+for(const f of [...CP016_FAMILIES,...CP017_FAMILIES,...CP018_FAMILIES,...CP019_FAMILIES]){
   for(let seed=1;seed<=f.semanticCapacity;seed++){
     existing.add(normalized(f.generate(seed,f.targetDifficulties[0]!).stem));
   }
@@ -67,8 +68,6 @@ for(const cp of supplements){
         const kind=a!%2?"ਕਰਮਣੀ ਵਾਚ":"ਕਰਤਰੀ ਵਾਚ";
         expected=f.familyId==="F01"?v:f.familyId==="F02"?passive:f.familyId==="F03"?
           last(active)+" / "+last(voice[b!]![0]):a!%4>=2?kind+" / ਭਾਵ ਵਾਚ":"ਭਾਵ ਵਾਚ / "+kind;
-      }else if(n===19 && f.familyId==="F04"){
-        expected=readings[a!-20]!.slice(3).join(" / ");
       }else{
         expected=grammar[cp.topic]![a!]![0]+(b===undefined?"":" / "+grammar[cp.topic]![b]![0]);
       }
@@ -94,5 +93,5 @@ for (const cpId of pkg.cpIds.slice(15)) {
   const next = (await adapter.generate({...sample,count:9,punExcludedKeys:keys})).questions;
   assert.ok(next.every(q=>!keys.includes(punKey(q.stem,q.options))));
 }
-assert.equal(stems.size,264);
-console.log("Passed 264 questions, 14 families and 4 new checkpoint rotations");
+assert.equal(stems.size,192);
+console.log("Passed 192 questions, 10 families and 3 new checkpoint rotations");
