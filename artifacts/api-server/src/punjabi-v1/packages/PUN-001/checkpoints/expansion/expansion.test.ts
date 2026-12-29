@@ -50,17 +50,17 @@ test("context set exactly complements existing spelling coverage",()=>{
 });
 test("counts include the registered supplement",()=>{
  const m=pkg.metadata as Record<string,unknown>;
- assert.equal(m.questionFamilyCount,454);
- assert.equal(m.atomicAuthorityCount,11569);
- assert.equal(m.aggregateSemanticCapacity,7976108285029);
+ assert.equal(m.questionFamilyCount,458);
+ assert.equal(m.atomicAuthorityCount,11625);
+ assert.equal(m.aggregateSemanticCapacity,7976108285197);
 });
 for(const set of practiceSets){
  const selector=`PUN-001-${set.cp}-${set.familyId}`;
  test(selector+" replays and exhausts the new prompts before repeating",async()=>{
   const req={packageId:"PUN-001",canonicalProblemId:selector,language:"pa" as const,
     runtimeMode:"review-only",difficulty:set.difficulty,count:Math.min(50,set.rows.length*2),seed:"expansion"};
-  // CP006, CP007, CP008 and CP003 F13 reject over-capacity requests instead of recycling tasks.
-  if (set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || (set.cp==="CP003" && set.familyId==="F13")) {
+  // CP006, CP007, CP008, CP009 and CP003 F13 reject over-capacity requests instead of recycling tasks.
+  if (set.cp==="CP009" || set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || (set.cp==="CP003" && set.familyId==="F13")) {
     req.count=Math.min(50,set.rows.length);
     if(set.rows.length<50) {
       await assert.rejects(adapter.generate({...req,count:req.count+1}),{statusCode:409});

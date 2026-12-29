@@ -1,3 +1,5 @@
+import {senses} from "./senses";
+import {usage} from "./usage";
 import { createRng } from "../../../../core/deterministic-rng";
 import { semanticHash } from "../../../../core/semantic-hash";
 import type { PunjabiDifficulty,PunjabiGeneratedQuestion } from "../../../../core/types";
@@ -23,7 +25,7 @@ function assemble(input:{seed:number;difficulty:PunjabiDifficulty;familyId:strin
  const options=rng.shuffle([correct,...selected]);
  const parts=[input.familyId,input.subtype,input.difficulty,norm(input.stem),correct,[...selected].sort().join("|"),[...input.authorityIds].sort().join(",")];
  // The expanded ordered-pair set collided with a statement item under a single hash.
- // Limit the ID migration to the two pair-based families (F08 is 86,240 items).
+ // Limit the ID migration to the two pair-based families (F08 is 43,120 items).
  const extra=input.familyId==="F07"||input.familyId==="F08"?semanticHash(["SECONDARY",...parts].reverse()):"";
  const fingerprint=`CP009-${semanticHash(parts)}${extra}`;
  return {id:`PUN-001-CP009-${input.familyId}-${fingerprint}`,stem:norm(input.stem),options,correctIndex:options.indexOf(correct),explanation:norm(input.explanation),difficulty:input.difficulty,metadata:{engine:"punjabi-v1",packageId:"PUN-001",cpId:"PUN-001-CP009",familyId:input.familyId,subtype:input.subtype,difficulty:input.difficulty,language:"pa-Guru",seed:input.seed,authorityIds:input.authorityIds,generatorRevision:"2.1.0-context-breadth",fingerprint,lifecycle:"REVIEW_ONLY"}};
@@ -48,10 +50,112 @@ const examples:Readonly<Record<string,string>>={
  "ਔਖਾ":"ਜਿਹੜਾ ਕੰਮ ਪਹਿਲਾਂ ਔਖਾ ਲੱਗਦਾ ਸੀ, ਅਭਿਆਸ ਨਾਲ ਸੌਖਾ ਹੋ ਗਿਆ।",
  "ਧੁੱਪ":"ਸੜਕ ਉੱਤੇ ਧੁੱਪ ਸੀ ਤੇ ਰੁੱਖ ਹੇਠਾਂ ਛਾਂ ਸੀ।",
  "ਮਿੱਠਾ":"ਸ਼ਹਿਦ ਮਿੱਠਾ ਹੁੰਦਾ ਹੈ ਤੇ ਕਰੇਲਾ ਕੌੜਾ।",
+  "ਪ੍ਰਤੱਖ": "ਜੋ ਅੱਖੀਂ ਦਿਸੇ ਉਹ ਪ੍ਰਤੱਖ ਹੈ। ਜਿਸ ਦਾ ਪਤਾ ਕਿਸੇ ਹੋਰ ਸਾਧਨ ਰਾਹੀਂ ਲੱਗੇ ਉਹ ਅਪ੍ਰਤੱਖ ਹੈ।",
+  "ਸੂਖਮ": "ਸੂਖਮ ਕਣ ਬਹੁਤ ਬਰੀਕ ਹੁੰਦੇ ਹਨ। ਆਕਾਰ ਵਿੱਚ ਮੋਟੀ ਜਾਂ ਵੱਡੀ ਚੀਜ਼ ਲਈ ਸਥੂਲ ਵਰਤਦੇ ਹਾਂ।",
+  "ਅੰਮ੍ਰਿਤ": "ਕਥਾਵਾਂ ਵਿੱਚ ਅੰਮ੍ਰਿਤ ਜੀਵਨ ਦਿੰਦਾ ਹੈ ਤੇ ਜ਼ਹਿਰ ਜਾਨ ਲੈ ਸਕਦਾ ਹੈ।",
+  "ਸੁਖ": "ਸੁਖ ਆਰਾਮ ਦਾ ਤੇ ਦੁਖ ਤਕਲੀਫ਼ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ।",
+  "ਆਦਰ": "ਕਿਸੇ ਨੂੰ ਮਾਣ ਦੇਣਾ ਆਦਰ ਕਰਨਾ ਹੈ। ਉਸ ਦੀ ਬੇਇੱਜ਼ਤੀ ਕਰਨਾ ਨਿਰਾਦਰ ਹੈ।",
+  "ਪੁੰਨ": "ਧਾਰਮਿਕ ਭਾਵ ਵਿੱਚ ਭਲਾਈ ਦਾ ਕੰਮ ਪੁੰਨ ਤੇ ਮਾੜਾ ਕਰਮ ਪਾਪ ਕਹਾਉਂਦਾ ਹੈ।",
+  "ਆਸਤਿਕ": "ਆਸਤਿਕ ਰੱਬ ਦੀ ਹੋਂਦ ਨੂੰ ਮੰਨਦਾ ਹੈ ਤੇ ਨਾਸਤਿਕ ਨਹੀਂ ਮੰਨਦਾ।",
+  "ਅੰਦਰਲਾ": "ਕੋਟ ਦਾ ਅੰਦਰਲਾ ਪਾਸਾ ਸਰੀਰ ਵੱਲ ਤੇ ਬਾਹਰਲਾ ਪਾਸਾ ਸਰੀਰ ਤੋਂ ਬਾਹਰ ਵੱਲ ਹੁੰਦਾ ਹੈ।",
+  "ਕ੍ਰਿਤਘਣ": "ਕ੍ਰਿਤਘਣ ਕਿਸੇ ਦਾ ਕੀਤਾ ਉਪਕਾਰ ਭੁਲਾ ਦਿੰਦਾ ਹੈ। ਕ੍ਰਿਤੱਗ ਉਸ ਉਪਕਾਰ ਲਈ ਧੰਨਵਾਦੀ ਹੁੰਦਾ ਹੈ।",
+  "ਈਮਾਨਦਾਰ": "ਈਮਾਨਦਾਰ ਦੁਕਾਨਦਾਰ ਪੂਰਾ ਤੋਲਦਾ ਹੈ। ਜਾਣ ਕੇ ਘੱਟ ਤੋਲਣ ਵਾਲਾ ਬੇਈਮਾਨ ਹੈ।",
+  "ਉਧਾਰ": "ਉਧਾਰ ਖ਼ਰੀਦਣ ਵੇਲੇ ਪੈਸੇ ਬਾਅਦ ਵਿੱਚ ਦਿੰਦੇ ਹਾਂ। ਨਕਦ ਸੌਦੇ ਵਿੱਚ ਉਸੇ ਵੇਲੇ ਅਦਾਇਗੀ ਹੁੰਦੀ ਹੈ।",
+  "ਉਜਾੜਨਾ": "ਲੋਕਾਂ ਦੇ ਘਰ ਢਾਹ ਕੇ ਉਨ੍ਹਾਂ ਨੂੰ ਕੱਢਣਾ ਉਜਾੜਨਾ ਹੈ। ਉਨ੍ਹਾਂ ਨੂੰ ਮੁੜ ਰਹਿਣ ਦੀ ਥਾਂ ਦੇਣਾ ਵਸਾਉਣਾ ਹੈ।",
+  "ਆਸ": "ਆਸ ਹੋਵੇ ਤਾਂ ਚੰਗੇ ਨਤੀਜੇ ਦੀ ਉਮੀਦ ਰਹਿੰਦੀ ਹੈ। ਉਮੀਦ ਟੁੱਟਣ ਨਾਲ ਨਿਰਾਸ਼ਾ ਹੁੰਦੀ ਹੈ।",
+  "ਏਕਤਾ": "ਇਕੱਠੇ ਹੋ ਕੇ ਕੰਮ ਕਰਨਾ ਏਕਤਾ ਦੱਸਦਾ ਹੈ। ਆਪਸ ਵਿੱਚ ਧੜੇ ਬਣ ਜਾਣ ਤਾਂ ਫੁੱਟ ਪੈ ਜਾਂਦੀ ਹੈ।",
+  "ਖਰਾ": "ਪਰਖ ਵਿੱਚ ਸ਼ੁੱਧ ਨਿਕਲਿਆ ਸੋਨਾ ਖਰਾ ਹੈ। ਮਿਲਾਵਟ ਵਾਲਾ ਸੋਨਾ ਖੋਟਾ ਹੈ।",
+  "ਗੁਣ": "ਸੱਚ ਬੋਲਣਾ ਗੁਣ ਹੈ ਤੇ ਝੂਠ ਬੋਲਣਾ ਔਗੁਣ ਹੈ।",
+  "ਚੇਤਨ": "ਮਨੁੱਖ ਨੂੰ ਆਪਣੇ ਆਲੇ-ਦੁਆਲੇ ਦੀ ਸੂਝ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਉਹ ਚੇਤਨ ਹੈ। ਪੱਥਰ ਜੜ੍ਹ ਹੈ।",
+  "ਜਨਮ": "ਜਨਮ ਨਾਲ ਜ਼ਿੰਦਗੀ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ ਤੇ ਮਰਨ ਨਾਲ ਮੁੱਕਦੀ ਹੈ।",
+  "ਡਰਪੋਕ": "ਡਰਪੋਕ ਡਰ ਕੇ ਪਿੱਛੇ ਹਟਦਾ ਹੈ। ਨਿਡਰ ਖ਼ਤਰੇ ਦਾ ਸਾਹਮਣਾ ਕਰਦਾ ਹੈ।",
+  "ਤਕੜਾ": "ਜਿਸ ਵਿੱਚ ਬਹੁਤ ਬਲ ਹੈ ਉਹ ਤਕੜਾ ਹੈ। ਬਲ ਦੀ ਘਾਟ ਹੋਵੇ ਤਾਂ ਕਮਜ਼ੋਰ ਕਹਿੰਦੇ ਹਾਂ।",
+  "ਪਿਆਰ": "ਪਿਆਰ ਕਿਸੇ ਵੱਲ ਖਿੱਚਦਾ ਹੈ ਤੇ ਨਫ਼ਰਤ ਉਸ ਤੋਂ ਦੂਰ ਕਰਦੀ ਹੈ।",
+  "ਸਵਦੇਸ਼": "ਆਪਣਾ ਦੇਸ਼ ਸਵਦੇਸ਼ ਹੈ। ਦੂਜਾ ਦੇਸ਼ ਵਿਦੇਸ਼ ਹੈ।",
+  "ਭਲਾ": "ਭਲਾ ਕੰਮ ਕਿਸੇ ਦਾ ਫ਼ਾਇਦਾ ਕਰਦਾ ਹੈ ਤੇ ਬੁਰਾ ਕੰਮ ਨੁਕਸਾਨ ਕਰ ਸਕਦਾ ਹੈ।",
+  "ਸਿਆਣਾ": "ਸਿਆਣਾ ਸੋਚ ਕੇ ਫ਼ੈਸਲਾ ਕਰਦਾ ਹੈ। ਬਿਨਾਂ ਸਮਝੇ ਕੰਮ ਕਰਨ ਵਾਲੇ ਨੂੰ ਮੂਰਖ ਕਹਿੰਦੇ ਹਨ।",
+  "ਸੰਤੋਖੀ": "ਸੰਤੋਖੀ ਕੋਲ ਜੋ ਹੈ ਉਸ ਨਾਲ ਰਾਜ਼ੀ ਰਹਿੰਦਾ ਹੈ। ਲੋਭੀ ਨੂੰ ਹਮੇਸ਼ਾ ਹੋਰ ਚਾਹੀਦਾ ਹੈ।",
+  "ਵਫ਼ਾਦਾਰ": "ਵਫ਼ਾਦਾਰ ਸਾਥ ਨਿਭਾਉਂਦਾ ਹੈ। ਗ਼ੱਦਾਰ ਭਰੋਸਾ ਤੋੜਦਾ ਹੈ।",
+  "ਵਿਦਵਾਨ": "ਇੱਥੇ ਪੜ੍ਹਾਈ ਦਾ ਭਾਵ ਹੈ। ਵਿਦਵਾਨ ਨੇ ਡੂੰਘਾ ਅਧਿਐਨ ਕੀਤਾ ਹੁੰਦਾ ਹੈ ਤੇ ਅਨਪੜ੍ਹ ਨੇ ਪੜ੍ਹਨਾ ਨਹੀਂ ਸਿੱਖਿਆ ਹੁੰਦਾ।",
+  "ਸੋਗ": "ਸੋਗ ਕਿਸੇ ਘਾਟੇ ਦਾ ਗ਼ਮ ਹੈ। ਹਰਖ ਖ਼ੁਸ਼ੀ ਦਾ ਭਾਵ ਹੈ।",
+  "ਸਵਰਗ": "ਧਾਰਮਿਕ ਕਥਾਵਾਂ ਵਿੱਚ ਸਵਰਗ ਸੁਖ ਦੀ ਤੇ ਨਰਕ ਦੁੱਖ ਦੀ ਥਾਂ ਹੈ।",
+  "ਜੰਗ": "ਜੰਗ ਵੇਲੇ ਹਥਿਆਰਾਂ ਨਾਲ ਲੜਾਈ ਹੁੰਦੀ ਹੈ। ਲੜਾਈ ਮੁੱਕਣ ਨਾਲ ਅਮਨ ਬਹਾਲ ਹੁੰਦਾ ਹੈ।",
+  "ਹਨੇਰਾ": "ਦੀਵਾ ਬਾਲਦਿਆਂ ਹੀ ਕਮਰੇ ਦਾ ਹਨੇਰਾ ਦੂਰ ਹੋ ਗਿਆ ਤੇ ਚਾਨਣ ਹੋ ਗਿਆ।",
+  "ਸੁਜਾਖਾ": "ਇਹ ਜੋੜਾ ਨਜ਼ਰ ਨਾਲ ਸਬੰਧਤ ਹੈ। ਸੁਜਾਖਾ ਦੇਖ ਸਕਦਾ ਹੈ ਤੇ ਅੰਨ੍ਹਾ ਨਹੀਂ ਦੇਖ ਸਕਦਾ।",
+  "ਉਰਲਾ": "ਦਰਿਆ ਦਾ ਆਪਣੇ ਵੱਲ ਦਾ ਕੰਢਾ ਉਰਲਾ ਤੇ ਦੂਜੇ ਪਾਸੇ ਦਾ ਕੰਢਾ ਪਰਲਾ ਹੁੰਦਾ ਹੈ।",
+  "ਅਗਲਾ": "ਬੱਸ ਦਾ ਇੱਕ ਦਰਵਾਜ਼ਾ ਅਗਲਾ ਹੈ ਤੇ ਦੂਜਾ ਪਿਛਲਾ ਹੈ।",
+  "ਅਨੁਕੂਲ": "ਕੰਮ ਵਿੱਚ ਸਹਾਈ ਹਾਲਾਤ ਅਨੁਕੂਲ ਹਨ। ਰੁਕਾਵਟ ਪਾਉਣ ਵਾਲੇ ਹਾਲਾਤ ਪ੍ਰਤੀਕੂਲ ਹਨ।",
+  "ਸਵਾਰਥੀ": "ਸਵਾਰਥੀ ਆਪਣਾ ਲਾਭ ਸੋਚਦਾ ਹੈ। ਪਰਉਪਕਾਰੀ ਦੂਜਿਆਂ ਦਾ ਭਲਾ ਕਰਦਾ ਹੈ।",
+  "ਇਕੱਠ": "ਇੱਥੇ ਇਕੱਠ ਤੋਂ ਭਾਵ ਚੀਜ਼ਾਂ ਨੂੰ ਇੱਕ ਥਾਂ ਜੋੜਨਾ ਹੈ। ਵੰਡ ਨਾਲ ਉਹ ਵੱਖਰੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਚਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।",
+  "ਉੱਦਮੀ": "ਉੱਦਮੀ ਕੰਮ ਕਰਨ ਲਈ ਅੱਗੇ ਆਉਂਦਾ ਹੈ। ਆਲਸੀ ਕੰਮ ਅੱਗੇ ਪਾਉਂਦਾ ਹੈ।",
+  "ਉਜਾੜ": "ਜਿੱਥੇ ਕੋਈ ਨਾ ਵੱਸਦਾ ਹੋਵੇ ਉੱਥੇ ਉਜਾੜ ਹੈ। ਲੋਕ ਰਹਿਣ ਲੱਗਣ ਤਾਂ ਵੱਸੋਂ ਹੋ ਜਾਂਦੀ ਹੈ।",
+  "ਸਜੀਵ": "ਪੌਦੇ ਵਿੱਚ ਜਾਨ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਉਹ ਸਜੀਵ ਹੈ। ਪੱਥਰ ਨਿਰਜੀਵ ਹੈ।",
+  "ਸਦੀਵੀ": "ਸਦੀਵੀ ਉਹ ਹੈ ਜੋ ਸਦਾ ਰਹੇ। ਨਾਸ਼ਵਾਨ ਉਹ ਹੈ ਜੋ ਇੱਕ ਦਿਨ ਮੁੱਕ ਜਾਵੇ।",
+  "ਸੁਚੱਜਾ": "ਸੁਚੱਜਾ ਕੰਮ ਸਲੀਕੇ ਨਾਲ ਹੁੰਦਾ ਹੈ। ਬਿਨਾਂ ਸਲੀਕੇ ਤੋਂ ਕੀਤਾ ਕੰਮ ਕੁਚੱਜਾ ਹੁੰਦਾ ਹੈ।",
+  "ਸੁਗੰਧ": "ਮਨ ਨੂੰ ਚੰਗੀ ਲੱਗਣ ਵਾਲੀ ਮਹਿਕ ਸੁਗੰਧ ਹੈ। ਭੈੜੀ ਬੂ ਦੁਰਗੰਧ ਹੈ।",
+  "ਹਾਨੀ": "ਖ਼ਰੀਦ ਮੁੱਲ ਤੋਂ ਘੱਟ ਉੱਤੇ ਵੇਚਣ ਨਾਲ ਹਾਨੀ ਤੇ ਵੱਧ ਉੱਤੇ ਵੇਚਣ ਨਾਲ ਲਾਭ ਹੁੰਦਾ ਹੈ।",
+  "ਕੱਚਾ": "ਕੱਚਾ ਫਲ ਹਾਲੇ ਪੂਰੀ ਤਰ੍ਹਾਂ ਤਿਆਰ ਨਹੀਂ ਹੋਇਆ। ਪੱਕਾ ਫਲ ਖਾਣ ਲਈ ਤਿਆਰ ਹੈ।",
+  "ਗੁਪਤ": "ਗੁਪਤ ਗੱਲ ਲੁਕੀ ਰਹਿੰਦੀ ਹੈ। ਪ੍ਰਗਟ ਹੋਣ ਉੱਤੇ ਉਸ ਦਾ ਭੇਤ ਖੁੱਲ੍ਹ ਜਾਂਦਾ ਹੈ।",
+  "ਜੋੜਨਾ": "ਦੋ ਟੁਕੜੇ ਮਿਲਾ ਕੇ ਇੱਕ ਕਰਨਾ ਜੋੜਨਾ ਹੈ। ਇੱਕ ਚੀਜ਼ ਦੇ ਟੁਕੜੇ ਕਰਨਾ ਤੋੜਨਾ ਹੈ।",
+  "ਠੰਢਾ": "ਬਰਫ਼ ਪਾਉਣ ਨਾਲ ਪਾਣੀ ਠੰਢਾ ਹੁੰਦਾ ਹੈ ਤੇ ਅੱਗ ਉੱਤੇ ਰੱਖਣ ਨਾਲ ਤੱਤਾ।",
+  "ਢਿੱਲਾ": "ਇੱਥੇ ਕੰਮ ਦੀ ਫੁਰਤੀ ਦੀ ਗੱਲ ਹੈ। ਢਿੱਲਾ ਬੰਦਾ ਕੰਮ ਸੁਸਤੀ ਨਾਲ ਤੇ ਚੁਸਤ ਬੰਦਾ ਫੁਰਤੀ ਨਾਲ ਕਰਦਾ ਹੈ।",
+  "ਤਾਰਨਾ": "ਪਾਣੀ ਵਿੱਚ ਕਿਸੇ ਨੂੰ ਉੱਪਰ ਰੱਖ ਕੇ ਪਾਰ ਲੰਘਾਉਣਾ ਤਾਰਨਾ ਹੈ। ਪਾਣੀ ਹੇਠਾਂ ਲੈ ਜਾਣਾ ਡੋਬਣਾ ਹੈ।",
+  "ਦੂਰ": "ਦੂਰ ਜਾਣ ਨਾਲ ਫ਼ਾਸਲਾ ਵਧਦਾ ਹੈ ਤੇ ਨੇੜੇ ਆਉਣ ਨਾਲ ਘਟਦਾ ਹੈ।",
+  "ਧਰਮੀ": "ਧਰਮੀ ਧਰਮ ਦੇ ਰਾਹ ਉੱਤੇ ਚੱਲਦਾ ਹੈ। ਅਧਰਮੀ ਉਸ ਦੇ ਉਲਟ ਚੱਲਦਾ ਹੈ।",
+  "ਨਰਮ": "ਰੂੰ ਨਰਮ ਹੁੰਦੀ ਹੈ ਤੇ ਪੱਥਰ ਸਖ਼ਤ। ਫ਼ਰਕ ਦਬਾਉਣ ਨਾਲ ਪਤਾ ਲੱਗਦਾ ਹੈ।",
+  "ਨਵੀਨ": "ਨਵੀਨ ਰਚਨਾ ਨਵੇਂ ਸਮੇਂ ਦੀ ਹੁੰਦੀ ਹੈ ਤੇ ਪੁਰਾਤਨ ਰਚਨਾ ਪੁਰਾਣੇ ਸਮੇਂ ਦੀ।",
+  "ਨਿਰਮਲ": "ਨਿਰਮਲ ਪਾਣੀ ਵਿੱਚ ਮੈਲ ਨਹੀਂ ਹੁੰਦੀ। ਮੈਲ ਰਲਣ ਨਾਲ ਪਾਣੀ ਮਲੀਨ ਹੋ ਜਾਂਦਾ ਹੈ।",
+  "ਨਿਆਂ": "ਹੱਕਦਾਰ ਨੂੰ ਉਸ ਦਾ ਹੱਕ ਦੇਣਾ ਨਿਆਂ ਹੈ। ਉਸ ਦਾ ਹੱਕ ਖੋਹਣਾ ਅਨਿਆਂ ਹੈ।",
+  "ਪ੍ਰਸੰਨ": "ਚੰਗੀ ਖ਼ਬਰ ਸੁਣ ਕੇ ਮਨ ਪ੍ਰਸੰਨ ਹੁੰਦਾ ਹੈ ਤੇ ਮਾੜੀ ਸੁਣ ਕੇ ਉਦਾਸ।",
+  "ਬਹਾਦਰ": "ਬਹਾਦਰ ਹਿੰਮਤ ਨਾਲ ਖ਼ਤਰੇ ਦਾ ਸਾਹਮਣਾ ਕਰਦਾ ਹੈ ਤੇ ਕਾਇਰ ਡਰ ਕੇ ਪਿੱਛੇ ਹਟਦਾ ਹੈ।",
+  "ਭਾਰੀ": "ਪੂਰਾ ਭਰਿਆ ਥੈਲਾ ਭਾਰੀ ਹੁੰਦਾ ਹੈ। ਸਮਾਨ ਕੱਢਣ ਉੱਤੇ ਉਹ ਹੌਲਾ ਹੋ ਜਾਂਦਾ ਹੈ।",
+  "ਮਿੱਤਰਤਾ": "ਮਿੱਤਰਤਾ ਵਿੱਚ ਆਪਸੀ ਪਿਆਰ ਹੁੰਦਾ ਹੈ ਤੇ ਦੁਸ਼ਮਣੀ ਵਿੱਚ ਵੈਰ।",
+  "ਮੋਟਾ": "ਇੱਕੋ ਲੰਬਾਈ ਦੇ ਦੋ ਧਾਗਿਆਂ ਵਿੱਚੋਂ ਵੱਧ ਮੋਟਾਈ ਵਾਲਾ ਮੋਟਾ ਤੇ ਘੱਟ ਮੋਟਾਈ ਵਾਲਾ ਪਤਲਾ ਹੁੰਦਾ ਹੈ।",
+  "ਯੋਗ": "ਜੋ ਸ਼ਰਤਾਂ ਪੂਰੀਆਂ ਕਰਦਾ ਹੈ ਉਹ ਅਹੁਦੇ ਲਈ ਯੋਗ ਹੈ। ਸ਼ਰਤਾਂ ਪੂਰੀਆਂ ਨਾ ਕਰਨ ਵਾਲਾ ਅਯੋਗ ਹੈ।",
+  "ਰਾਜਾ": "ਇਸ ਰਵਾਇਤੀ ਜੋੜੇ ਵਿੱਚ ਰਾਜਾ ਧਨ ਤੇ ਰਾਜ ਦਾ ਮਾਲਕ ਹੈ ਤੇ ਰੰਕ ਬਹੁਤ ਗ਼ਰੀਬ ਮਨੁੱਖ ਹੈ।",
+  "ਵਰਦਾਨ": "ਕਥਾਵਾਂ ਵਿੱਚ ਵਰਦਾਨ ਨਾਲ ਭਲਾ ਹੁੰਦਾ ਹੈ ਤੇ ਸਰਾਪ ਨਾਲ ਬੁਰਾ।",
+  "ਸ਼ਾਂਤੀ": "ਸ਼ਾਂਤੀ ਵਿੱਚ ਮਨ ਨੂੰ ਚੈਨ ਹੁੰਦਾ ਹੈ। ਅਸ਼ਾਂਤੀ ਵਿੱਚ ਬੇਚੈਨੀ ਰਹਿੰਦੀ ਹੈ।",
+  "ਕੋਮਲ": "ਫੁੱਲ ਦੀ ਪੰਖੜੀ ਕੋਮਲ ਹੈ ਤੇ ਪੱਥਰ ਕਠੋਰ। ਇੱਥੇ ਛੋਹ ਦੀ ਗੱਲ ਹੈ।",
+  "ਆਦਿ": "ਕਹਾਣੀ ਦੇ ਮੁੱਢ ਨੂੰ ਆਦਿ ਤੇ ਸਮਾਪਤੀ ਨੂੰ ਅੰਤ ਕਹਿੰਦੇ ਹਨ।",
+  "ਸਥਿਰ": "ਸਥਿਰ ਚੀਜ਼ ਟਿਕੀ ਰਹਿੰਦੀ ਹੈ। ਅਸਥਿਰ ਚੀਜ਼ ਇੱਕ ਹਾਲਤ ਵਿੱਚ ਨਹੀਂ ਟਿਕਦੀ।",
+  "ਖ਼ਰੀਦਣਾ": "ਇੱਕੋ ਸੌਦੇ ਵਿੱਚ ਪੈਸੇ ਦੇ ਕੇ ਵਸਤੂ ਲੈਣਾ ਖ਼ਰੀਦਣਾ ਹੈ ਤੇ ਪੈਸੇ ਲੈ ਕੇ ਵਸਤੂ ਦੇਣਾ ਵੇਚਣਾ ਹੈ।",
+  "ਚੜ੍ਹਾਈ": "ਉਸੇ ਪਹਾੜੀ ਰਾਹ ਉੱਤੇ ਉੱਪਰ ਜਾਂਦਿਆਂ ਚੜ੍ਹਾਈ ਹੈ ਤੇ ਹੇਠਾਂ ਆਉਂਦਿਆਂ ਉਤਰਾਈ।",
+  "ਜਾਗਣਾ": "ਜਾਗਣਾ ਨੀਂਦ ਤੋਂ ਬਾਹਰ ਆਉਣਾ ਹੈ। ਸੌਣਾ ਨੀਂਦ ਵਿੱਚ ਜਾਣਾ ਹੈ।",
+  "ਜੀਵਨ": "ਜੀਵਨ ਜਿਊਂਦੇ ਰਹਿਣ ਦੀ ਅਵਸਥਾ ਹੈ। ਮਰਨ ਨਾਲ ਇਹ ਅਵਸਥਾ ਮੁੱਕ ਜਾਂਦੀ ਹੈ।",
+  "ਚੜ੍ਹਨਾ": "ਪੌੜੀਆਂ ਰਾਹੀਂ ਉੱਪਰ ਜਾਣਾ ਚੜ੍ਹਨਾ ਹੈ ਤੇ ਹੇਠਾਂ ਆਉਣਾ ਉਤਰਨਾ ਹੈ।",
+  "ਤੇਜ਼": "ਤੇਜ਼ ਚੱਲਣ ਨਾਲ ਇੱਕੋ ਦੂਰੀ ਘੱਟ ਸਮੇਂ ਵਿੱਚ ਤੈਅ ਹੁੰਦੀ ਹੈ। ਹੌਲਾ ਚੱਲਣ ਨਾਲ ਵੱਧ ਸਮਾਂ ਲੱਗਦਾ ਹੈ।",
+  "ਥੋੜ੍ਹਾ": "ਥੋੜ੍ਹਾ ਘੱਟ ਮਾਤਰਾ ਦੱਸਦਾ ਹੈ ਤੇ ਬਹੁਤਾ ਵੱਧ ਮਾਤਰਾ।",
+  "ਦਲੇਰ": "ਦਲੇਰ ਡਰ ਦਾ ਸਾਹਮਣਾ ਕਰਦਾ ਹੈ। ਬੁਜ਼ਦਿਲ ਡਰ ਕੇ ਪਿੱਛੇ ਹਟਦਾ ਹੈ।",
+  "ਪੁਰਾਣਾ": "ਜਿਹੜਾ ਕਾਫ਼ੀ ਸਮੇਂ ਤੋਂ ਵਰਤਿਆ ਜਾ ਰਿਹਾ ਹੈ ਉਹ ਪੁਰਾਣਾ ਹੈ। ਹੁਣੇ ਬਣਿਆ ਨਵਾਂ ਹੈ।",
+  "ਬੰਧਨ": "ਬੰਧਨ ਨਾਲ ਖੁੱਲ੍ਹ ਘਟਦੀ ਹੈ। ਬੰਧਨ ਟੁੱਟਣ ਨਾਲ ਮੁਕਤੀ ਮਿਲਦੀ ਹੈ।",
+  "ਬਿਮਾਰ": "ਬਿਮਾਰ ਮਨੁੱਖ ਨੂੰ ਰੋਗ ਹੈ। ਤੰਦਰੁਸਤ ਮਨੁੱਖ ਦੀ ਸਿਹਤ ਚੰਗੀ ਹੈ।",
+  "ਮਹਿੰਗਾ": "ਮਹਿੰਗਾ ਖ਼ਰੀਦਣ ਲਈ ਵੱਧ ਪੈਸੇ ਲੱਗਦੇ ਹਨ ਤੇ ਸਸਤਾ ਖ਼ਰੀਦਣ ਲਈ ਘੱਟ।",
+  "ਮੁਨਾਫ਼ਾ": "ਵਿਕਰੀ ਤੋਂ ਖ਼ਰਚ ਨਾਲੋਂ ਵੱਧ ਮਿਲੇ ਤਾਂ ਮੁਨਾਫ਼ਾ ਹੈ ਤੇ ਘੱਟ ਮਿਲੇ ਤਾਂ ਨੁਕਸਾਨ।",
+  "ਯਕੀਨ": "ਯਕੀਨ ਹੋਵੇ ਤਾਂ ਗੱਲ ਸੱਚੀ ਮੰਨਦੇ ਹਾਂ। ਸ਼ੱਕ ਹੋਵੇ ਤਾਂ ਮਨ ਵਿੱਚ ਦੁਬਿਧਾ ਰਹਿੰਦੀ ਹੈ।",
+  "ਰੋਣਾ": "ਦੁੱਖ ਵਿੱਚ ਅੱਖਾਂ ਭਰ ਆਉਣ ਤੇ ਰੋਣਾ ਆ ਸਕਦਾ ਹੈ। ਖ਼ੁਸ਼ੀ ਵਿੱਚ ਹੱਸਣਾ ਆਮ ਹੈ।",
+  "ਵੱਡਾ": "ਦੋ ਡੱਬਿਆਂ ਵਿੱਚੋਂ ਜਿਹੜਾ ਵੱਧ ਥਾਂ ਘੇਰਦਾ ਹੈ ਉਹ ਵੱਡਾ ਹੈ ਤੇ ਦੂਜਾ ਛੋਟਾ।",
+  "ਸਫਲ": "ਟੀਚਾ ਪੂਰਾ ਹੋਇਆ ਤਾਂ ਜਤਨ ਸਫਲ ਰਿਹਾ। ਟੀਚਾ ਪੂਰਾ ਨਾ ਹੋਇਆ ਤਾਂ ਜਤਨ ਅਸਫਲ ਰਿਹਾ।",
+  "ਸੁੱਕਾ": "ਸੁੱਕਾ ਕੱਪੜਾ ਪਾਣੀ ਵਿੱਚ ਪਾਉਣ ਨਾਲ ਗਿੱਲਾ ਹੋ ਜਾਂਦਾ ਹੈ।",
+  "ਸਵੇਰ": "ਦਿਨ ਚੜ੍ਹਨ ਵੇਲੇ ਸਵੇਰ ਹੁੰਦੀ ਹੈ ਤੇ ਦਿਨ ਢਲਣ ਵੇਲੇ ਸ਼ਾਮ।",
+  "ਅੱਗੇ": "ਕਤਾਰ ਵਿੱਚ ਮੇਰੇ ਅੱਗੇ ਖੜ੍ਹਾ ਬੰਦਾ ਪਹਿਲਾਂ ਆਵੇਗਾ ਤੇ ਪਿੱਛੇ ਖੜ੍ਹਾ ਬੰਦਾ ਬਾਅਦ ਵਿੱਚ।",
+  "ਸਿੱਧਾ": "ਕੱਪੜੇ ਦਾ ਬਾਹਰ ਵੱਲ ਪਹਿਨਣ ਵਾਲਾ ਪਾਸਾ ਸਿੱਧਾ ਤੇ ਅੰਦਰਲਾ ਪਾਸਾ ਪੁੱਠਾ ਹੈ।",
+  "ਸਵੱਛ": "ਸਵੱਛ ਥਾਂ ਸਾਫ਼ ਹੁੰਦੀ ਹੈ। ਗੰਦਗੀ ਨਾਲ ਉਹ ਮਲੀਨ ਹੋ ਜਾਂਦੀ ਹੈ।",
+  "ਸੰਜੋਗ": "ਸੰਜੋਗ ਮਿਲਣ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ ਤੇ ਵਿਜੋਗ ਵਿਛੜਨ ਦਾ।",
+  "ਸਮਰੱਥ": "ਸਮਰੱਥ ਵਿਅਕਤੀ ਕੋਲ ਕੰਮ ਕਰਨ ਦੀ ਯੋਗਤਾ ਹੈ। ਅਸਮਰੱਥ ਵਿਅਕਤੀ ਉਹ ਕੰਮ ਨਹੀਂ ਕਰ ਸਕਦਾ।",
+  "ਸ਼ੁੱਧ": "ਸ਼ੁੱਧ ਲਿਖਤ ਵਿੱਚ ਗ਼ਲਤੀ ਨਹੀਂ ਹੁੰਦੀ। ਗ਼ਲਤੀ ਵਾਲਾ ਰੂਪ ਅਸ਼ੁੱਧ ਹੁੰਦਾ ਹੈ।",
+  "ਸ਼ਾਂਤ": "ਸ਼ਾਂਤ ਮਨ ਟਿਕਿਆ ਰਹਿੰਦਾ ਹੈ। ਅਸ਼ਾਂਤ ਮਨ ਵਿੱਚ ਹਲਚਲ ਰਹਿੰਦੀ ਹੈ।",
+  "ਸ਼ੁਕਰਗੁਜ਼ਾਰ": "ਸ਼ੁਕਰਗੁਜ਼ਾਰ ਮਦਦ ਲਈ ਧੰਨਵਾਦ ਮੰਨਦਾ ਹੈ। ਨਾਸ਼ੁਕਰਾ ਮਦਦ ਦੀ ਕਦਰ ਨਹੀਂ ਕਰਦਾ।",
+  "ਖ਼ੁਸ਼ਕਿਸਮਤ": "ਚੰਗੇ ਭਾਗਾਂ ਵਾਲਾ ਖ਼ੁਸ਼ਕਿਸਮਤ ਤੇ ਮਾੜੇ ਭਾਗਾਂ ਵਾਲਾ ਬਦਕਿਸਮਤ ਕਹਾਉਂਦਾ ਹੈ।",
+  "ਗ਼ੁਲਾਮ": "ਗ਼ੁਲਾਮ ਦੂਜੇ ਦੇ ਅਧੀਨ ਹੁੰਦਾ ਹੈ। ਆਜ਼ਾਦ ਆਪਣਾ ਫ਼ੈਸਲਾ ਆਪ ਕਰ ਸਕਦਾ ਹੈ।",
+  "ਜਵਾਨੀ": "ਜਵਾਨੀ ਜੀਵਨ ਦਾ ਮੁੱਢਲਾ ਬਾਲਗ ਪੜਾਅ ਹੈ ਤੇ ਬੁਢਾਪਾ ਢਲਦੀ ਉਮਰ ਦਾ।"
 };
 function synonymNote(a:CP009SynonymAuthority,word:string){
- const extra=a.synonyms.find(x=>x!==word);
- return extra?`‘${a.headword}’, ‘${word}’ ਤੇ ‘${extra}’ ਦੇ ਅਰਥ ਆਪਸ ਵਿੱਚ ਮਿਲਦੇ ਹਨ।`:a.explanationPa;
+ if(a.headword==="ਪਾਣੀ"&&word==="ਉਦਕ")return "ਪੁਰਾਣੀ ਸਾਹਿਤਕ ਵਰਤੋਂ ਵਿੱਚ ‘ਉਦਕ’ ਦਾ ਅਰਥ ਪਾਣੀ ਹੈ। ‘ਜਲ’ ਤੇ ‘ਨੀਰ’ ਵੀ ਇਸੇ ਅਰਥ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।";
+ if(a.headword==="ਘਰ"&&word==="ਗ੍ਰਿਹ")return "ਰਹਿਣ ਦੀ ਥਾਂ ਲਈ ‘ਗ੍ਰਿਹ’ ਲਿਖਦੇ ਹਾਂ। ‘ਗ੍ਰਹਿ’ ਧਰਤੀ ਜਾਂ ਮੰਗਲ ਵਰਗੇ ਪੁਲਾੜੀ ਪਿੰਡ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।";
+ if(a.headword==="ਵਿਰੋਧ")return word==="ਰੁਕਾਵਟ"?"ਕਿਸੇ ਕੰਮ ਨੂੰ ਅੱਗੇ ਵਧਣ ਤੋਂ ਰੋਕਣ ਦੇ ਭਾਵ ਵਿੱਚ ਵਿਰੋਧ ਦਾ ਅਰਥ ਰੁਕਾਵਟ ਹੈ।":"ਕਿਸੇ ਮਤੇ ਦੇ ਖ਼ਿਲਾਫ਼ ਬੋਲਣਾ ਉਸ ਦਾ ਵਿਰੋਧ ਜਾਂ ਮੁਖ਼ਾਲਫ਼ਤ ਕਰਨਾ ਹੈ।";
+ if(a.headword==="ਮੂਰਖ"&&word==="ਬੇਅਕਲ")return "‘ਬੇਅਕਲ’ ਉਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ ਜੋ ਸਮਝ ਤੋਂ ਕੰਮ ਨਹੀਂ ਲੈਂਦਾ। ਇਸੇ ਭਾਵ ਵਿੱਚ ‘ਮੂਰਖ’ ਵਰਤਦੇ ਹਾਂ।";
+ const meaning=senses[a.headword]!;
+ return `‘${a.headword}’ ਦਾ ਭਾਵ ਹੈ ‘${meaning}’। ਇਸ ਅਰਥ ਵਿੱਚ ‘${word}’ ਵੀ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।`;
 }
 export function generateCP009F01(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Easy"],"F01");
@@ -95,7 +199,7 @@ export function generateCP009F03(seed:number,difficulty:PunjabiDifficulty){
    "ਕਿਹੜੇ ਸ਼ਬਦ-ਜੋੜੇ ਦੇ ਦੋਵੇਂ ਸ਼ਬਦ ਵਿਰੋਧੀ ਅਰਥ ਦਿੰਦੇ ਹਨ?"
   ],i),
   correctAnswer:correct,distractors,
-  explanation:a.explanationPa,
+  explanation:examples[a.word]??a.explanationPa,
   authorityIds:[a.id]
  });
 }
@@ -109,7 +213,7 @@ export function generateCP009F04(seed:number,difficulty:PunjabiDifficulty){
 export function generateCP009F05(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F05");
  const i=ord(seed,OUTSIDER_CASES.length),{authority:a,outsider}=OUTSIDER_CASES[i]!;
- return assemble({seed,difficulty,familyId:"F05",subtype:"SYNONYM_OUTSIDER",stem:pickVariant([`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸ਼ਬਦ ‘${a.headword}’ ਦਾ ਸਮਾਨਾਰਥਕ ਨਹੀਂ ਹੈ?`,`‘${a.headword}’ ਦੇ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਵੱਖਰਾ ਸ਼ਬਦ ਚੁਣੋ।`,`ਕਿਹੜਾ ਵਿਕਲਪ ‘${a.headword}’ ਦੇ ਅਰਥ-ਸਮੂਹ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦਾ?`],i),correctAnswer:outsider,distractors:a.synonyms.slice(0,3),explanation:`‘${a.synonyms.slice(0,3).join("’, ‘")}’ ‘${a.headword}’ ਦੇ ਸਮਾਨਾਰਥਕ ਹਨ, ਪਰ ‘${outsider}’ ਨਹੀਂ ਹੈ।`,authorityIds:[a.id]});
+ return assemble({seed,difficulty,familyId:"F05",subtype:"SYNONYM_OUTSIDER",stem:pickVariant([`ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸ਼ਬਦ ‘${a.headword}’ ਦਾ ਸਮਾਨਾਰਥਕ ਨਹੀਂ ਹੈ?`,`‘${a.headword}’ ਦੇ ਸਮਾਨਾਰਥਕ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਵੱਖਰਾ ਸ਼ਬਦ ਚੁਣੋ।`,`ਕਿਹੜਾ ਵਿਕਲਪ ‘${a.headword}’ ਦੇ ਅਰਥ-ਸਮੂਹ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦਾ?`],i),correctAnswer:outsider,distractors:a.synonyms.slice(0,3),explanation:`‘${a.headword}’ ਦਾ ਭਾਵ ਹੈ ‘${senses[a.headword]}’। ‘${a.synonyms.slice(0,3).join("’, ‘")}’ ‘${a.headword}’ ਦੇ ਸਮਾਨਾਰਥਕ ਹਨ, ਪਰ ‘${outsider}’ ਨਹੀਂ ਹੈ।`,authorityIds:[a.id]});
 }
 
 export function generateCP009F06(seed:number,difficulty:PunjabiDifficulty){
@@ -153,6 +257,52 @@ export function generateCP009F08(seed:number,difficulty:PunjabiDifficulty){
  return assemble({seed,difficulty,familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",stem:pickVariant([`ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਕਥਨਾਂ ਬਾਰੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,`ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਦੋਵਾਂ ਕਥਨਾਂ ਨੂੰ ਅਰਥ ਅਨੁਸਾਰ ਪਰਖ ਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,`ਕਥਨ 1: ${claim1}\nਕਥਨ 2: ${claim2}\nਦੋਵਾਂ ਕਥਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?`],r),correctAnswer:correct,distractors:VERDICTS,explanation:`ਕਥਨ 1 ${t1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${synonymNote(s,s.synonyms[0]!)}\nਕਥਨ 2 ${t2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${examples[a.word]??a.explanationPa}`,authorityIds:[s.id,a.id]});
 }
 
+// Each new task has a fixed rank. A different ordering of choices is not a new task.
+const same = usage.filter(row => row[0].startsWith("S"));
+const opposite = usage.filter(row => row[0].startsWith("A"));
+const formats = [
+  ["F10","SYNONYM_IN_SENTENCE","Medium",same],
+  ["F11","ANTONYM_IN_SENTENCE","Medium",opposite],
+  ["F12","MATCH_MEANINGS","Hard",usage],
+  ["F13","REPAIR_RELATION","Hard",usage],
+] as const;
+
+const applications = formats.map(([familyId,subtype,level,rows]) => ({
+ familyId, subtype, targetDifficulties:[level] as PunjabiDifficulty[], semanticCapacity:rows.length,
+ generate(seed:number,difficulty:PunjabiDifficulty){
+  requireDiff(difficulty,[level],familyId);
+  const i=ord(seed,rows.length);
+  const [id,,word,answer,other,sentence,reason]=rows[i]!;
+  const syn=id.startsWith("S");
+  const relation=syn?"ਸਮਾਨਾਰਥਕ":"ਵਿਰੋਧੀ";
+  const pool=syn?same:opposite;
+  const entry=(offset:number)=>pool[(i+offset)%pool.length]!;
+  const base={seed,difficulty,familyId,subtype};
+  if(familyId==="F10"||familyId==="F11"){
+   const ask=syn?"ਇਸ ਵਾਕ ਵਿੱਚ ‘"+word+"’ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਅਰਥ ਵਾਲਾ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?"
+    :"ਇਸ ਵਾਕ ਵਿੱਚ ‘"+word+"’ ਜਿਸ ਅਰਥ ਵਿੱਚ ਵਰਤਿਆ ਗਿਆ ਹੈ, ਉਸ ਦਾ ਵਿਰੋਧੀ ਸ਼ਬਦ ਚੁਣੋ।";
+   return assemble({...base,stem:"“"+sentence.replace("*","‘"+word+"’")+"”\n"+ask,
+    correctAnswer:answer,distractors:other,authorityIds:[id],
+    explanation:reason+" ‘"+word+"’ ਦਾ "+relation+" ਸ਼ਬਦ ‘"+answer+"’ ਹੈ।"});
+  }
+  if(familyId==="F12"){
+   const trio=[entry(0),entry(9),entry(17)];
+   const [a,b,c]=trio.map(x=>x[3]) as [string,string,string];
+   const sequence=(...words:string[])=>words.join(" — ");
+   return assemble({...base,authorityIds:trio.map(x=>x[0]),
+    stem:trio.map((x,k)=>(k+1)+". "+x[2]).join("\n")+"\nਇਨ੍ਹਾਂ ਸ਼ਬਦਾਂ ਦੇ "+relation+" ਸ਼ਬਦ ਉਸੇ ਕ੍ਰਮ ਵਿੱਚ ਚੁਣੋ।",
+    correctAnswer:sequence(a,b,c),distractors:[sequence(b,a,c),sequence(a,c,b),sequence(c,b,a)],
+    explanation:trio.map((x,k)=>(k+1)+". "+x[2]+" — "+x[3]+"। "+x[6]).join("\n")});
+  }
+  const group=[entry(0),entry(5),entry(13),entry(21)];
+  const wrong=other[i%other.length]!;
+  return assemble({...base,authorityIds:group.map(x=>x[0]),
+   stem:"ਹੇਠਾਂ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿਸ ਜੋੜੇ ਦੇ ਸ਼ਬਦ "+relation+" ਨਹੀਂ ਹਨ?",
+   correctAnswer:word+" — "+wrong,distractors:group.slice(1).map(x=>x[2]+" — "+x[3]),
+   explanation:"‘"+word+"’ ਨਾਲ ‘"+wrong+"’ ਦੀ ਥਾਂ ‘"+answer+"’ ਲਿਖਣਾ ਚਾਹੀਦਾ ਹੈ। "+reason});
+ }
+}));
+
 export const CP009_FAMILIES=[
  {familyId:"F01",subtype:"DIRECT_SYNONYM",targetDifficulties:["Easy"] as PunjabiDifficulty[],semanticCapacity:DIRECT_SYNONYM_CASES.length,generate:generateCP009F01},
  {familyId:"F02",subtype:"DIRECT_ANTONYM",targetDifficulties:["Easy"] as PunjabiDifficulty[],semanticCapacity:CP009_ANTONYM_AUTHORITIES.length,generate:generateCP009F02},
@@ -162,6 +312,7 @@ export const CP009_FAMILIES=[
  {familyId:"F06",subtype:"SYNONYM_SET_COMPLETION",targetDifficulties:["Medium"] as PunjabiDifficulty[],semanticCapacity:COMPLETION_CASES.length,generate:generateCP009F06},
  {familyId:"F07",subtype:"DUAL_RELATION_DIAGNOSIS",targetDifficulties:["Hard"] as PunjabiDifficulty[],semanticCapacity:CP009_SYNONYM_AUTHORITIES.length*CP009_ANTONYM_AUTHORITIES.length*2,generate:generateCP009F07},
  {familyId:"F08",subtype:"DUAL_STATEMENT_VERIFICATION",targetDifficulties:["Hard"] as PunjabiDifficulty[],semanticCapacity:CP009_SYNONYM_AUTHORITIES.length*CP009_ANTONYM_AUTHORITIES.length*4,generate:generateCP009F08},
+ ...applications,
 ] as const;
 export function generateCP009Question(seed:number,difficulty:PunjabiDifficulty="Medium",requestedFamilyId?:string){const eligible=CP009_FAMILIES.filter(f=>f.targetDifficulties.includes(difficulty));const family=requestedFamilyId?CP009_FAMILIES.find(f=>f.familyId===requestedFamilyId):eligible[ord(seed,eligible.length)];if(!family)throw new Error(`Unknown CP009 family ${requestedFamilyId}`);if(!family.targetDifficulties.includes(difficulty))throw new Error(`${family.familyId} does not support ${difficulty}`);return family.generate(seed,difficulty);}
-export function getCP009BreadthReport(){const capacities=Object.fromEntries(CP009_FAMILIES.map(f=>[f.familyId,f.semanticCapacity]));return{synonymHeadwordAuthorities:CP009_SYNONYM_AUTHORITIES.length,synonymEdgeCount:DIRECT_SYNONYM_CASES.length,deepSynonymAuthorities:DEEP_SYNONYM_AUTHORITIES.length,antonymConceptAuthorities:CP009_ANTONYM_AUTHORITIES.length,contextAuthorities:CP009_ALL_CONTEXT_AUTHORITIES.length,totalAtomicAuthorities:CP009_SYNONYM_AUTHORITIES.length+CP009_ANTONYM_AUTHORITIES.length+CP009_ALL_CONTEXT_AUTHORITIES.length,totalSemanticCapacity:CP009_FAMILIES.reduce((n,f)=>n+f.semanticCapacity,0),capacities};}
+export function getCP009BreadthReport(){const capacities=Object.fromEntries(CP009_FAMILIES.map(f=>[f.familyId,f.semanticCapacity]));return{synonymHeadwordAuthorities:CP009_SYNONYM_AUTHORITIES.length,synonymEdgeCount:DIRECT_SYNONYM_CASES.length,deepSynonymAuthorities:DEEP_SYNONYM_AUTHORITIES.length,antonymConceptAuthorities:CP009_ANTONYM_AUTHORITIES.length,contextAuthorities:CP009_ALL_CONTEXT_AUTHORITIES.length,usageAuthorities:usage.length,totalAtomicAuthorities:usage.length+CP009_SYNONYM_AUTHORITIES.length+CP009_ANTONYM_AUTHORITIES.length+CP009_ALL_CONTEXT_AUTHORITIES.length,totalSemanticCapacity:CP009_FAMILIES.reduce((n,f)=>n+f.semanticCapacity,0),capacities};}
