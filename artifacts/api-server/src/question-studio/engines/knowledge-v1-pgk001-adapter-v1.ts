@@ -1,9 +1,11 @@
+import riverRows from "../../knowledge-v1/punjab-gk/pgk-cp004-rivers-v2.json";
 import regionRows from "../../knowledge-v1/punjab-gk/pgk-cp003-regions-v2.json";
 import administrationRows from "../../knowledge-v1/punjab-gk/pgk-cp002-administration-v2.json";
 import profileRows from "../../knowledge-v1/punjab-gk/pgk-cp001-profile-v2.json";
 import {
   isPgkExtensionQuestionId,
   pgkExtensionCandidates,
+  pgkRiverGapQl,
   pgkExtensionPayload,
   replayPgkExtensionQuestion,
 } from "./knowledge-v1-pgk001-extensions-v1";
@@ -394,10 +396,18 @@ const retiredRegionGaps = new Set(regionRows.flatMap(row =>
 const regionCrossAliases = new Set(regionRows.flatMap(row =>
   row.aliases.filter(id => /^(CP|QL-)/.test(id)).map(id => "PGK-001-" + id)));
 
+const riverCp = "PGK-001-CP-004";
+const riverId = (n: number) => "PGK-001-CP004-Q" + String(n).padStart(3, "0");
+const bankedRivers = new Set([31, 34].map(riverId));
+const retiredRiverExtensions = new Set(riverRows.flatMap(row =>
+  row.aliases.filter(id => /^(GAP|MTF)-/.test(id)).map(id => "PGK-001-" + id))
+  .filter(id => !pgkRiverGapQl(id)));
+
 function retired(row: RegisteredPgkQuestion) {
   return (row.cpId === profileCp && !bankedProfile.has(row.englishQuestionId)) ||
     (row.cpId === adminCp && !bankedAdmin.has(row.englishQuestionId)) ||
-    (row.cpId === regionCp && !bankedRegions.has(row.englishQuestionId));
+    (row.cpId === regionCp && !bankedRegions.has(row.englishQuestionId)) ||
+    (row.cpId === riverCp && !bankedRivers.has(row.englishQuestionId));
 }
 
 // V1 remains the immutable replay catalogue. Revised items have their own IDs
@@ -405,7 +415,7 @@ function retired(row: RegisteredPgkQuestion) {
 function activeCorpus(language: "en" | "hi" | "pa"): readonly RegisteredPgkQuestion[] {
   const legacy = PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language];
   const register = (
-    entries: readonly (typeof profileRows[number] | typeof administrationRows[number] | typeof regionRows[number])[],
+    entries: readonly (typeof profileRows[number] | typeof administrationRows[number] | typeof regionRows[number] | typeof riverRows[number])[],
     cpId: string, makeId: (n: number) => string, prefix: string, first: number, last: number,
   ) => entries.map((entry): RegisteredPgkQuestion => {
     const profile = "key" in entry;
@@ -432,6 +442,7 @@ function activeCorpus(language: "en" | "hi" | "pa"): readonly RegisteredPgkQuest
     ...legacy.filter(row => !retired(row)),
     ...register(profileRows, profileCp, profileId, "PGK-PROFILE-", 1, 6),
     ...register(administrationRows, adminCp, adminId, "PGK-ADMIN-", 7, 13),
+    ...register(riverRows, riverCp, riverId, "PGK-RIVER-", 21, 27),
     ...register(regionRows, regionCp, regionId, "PGK-REGION-", 14, 20),
   ]);
 }
@@ -452,7 +463,7 @@ export function pgkQuestionKey(q: { stem: string; options: readonly string[] }) 
 // different choices must stay separate. Never rewrite a persisted question ID.
 const pgkEquivalentFacts: readonly (readonly string[])[] = [
   ["CP001-Q002", "CP004-Q002"],
-  ["CP001-Q003", "CP001-Q006", "CP001-Q031", "CP004-Q003", "CP004-Q009"],
+  ["CP001-Q003", "CP001-Q006", "CP001-Q031", "CP004-Q003", "CP004-Q009", "CP004-Q007", "GAP-012"],
   ["CP001-Q016", "CP001-Q017", "CP001-Q020", "CP001-Q036", "CP018-Q029"],
   ["CP001-Q019", "CP018-Q027", "CP018-Q032"],
   ["CP001-Q081", "CP018-Q028"],
@@ -473,6 +484,7 @@ const pgkEquivalentFacts: readonly (readonly string[])[] = [
   ["CP002-Q032", "CP001-Q044"],
   ["CP002-Q036", "CP001-Q045"],
   ["CP002-Q037", "CP001-Q021"],
+  ["CP004-Q031", "CP004-Q034", "CP004-Q035"],
   ["CP004-Q005", "GAP-751"],
   ["CP004-Q014", "CP005-Q016", "CP007-Q019", "QL-181-R02"],
   ["CP005-Q018", "CP005-Q020", "CP005-Q029"],
@@ -521,6 +533,13 @@ function registerAliases(rows: readonly { id: number; aliases: readonly string[]
 }
 registerAliases(administrationRows, adminId);
 registerAliases(regionRows, regionId);
+registerAliases(riverRows, riverId);
+const riverFacts = new Set([...riverRows.map(row => riverId(row.id)), ...bankedRivers]
+  .map(id => pgkFactIds.get(id)).filter(Boolean));
+function isRiverFact(id: string) {
+  const key = pgkFactIds.get(pgkBaseId(id));
+  return key !== undefined && riverFacts.has(key);
+}
 
 
 function pgkBaseId(id: string) {
@@ -725,6 +744,8 @@ export const PGK_001_PRODUCTION_PACKAGE_V1: QuestionStudioPackageDefinition = {
     englishFreezeAuthorityId: PGK_001_ENGLISH_FREEZE_AUTHORITY_V1,
     frozenPayloadsPerPermanentQl: 6,
     activePayloadsByQl: Object.fromEntries(qlIds.map(id => [id, pgkActiveCorpora.en.filter(q => q.qlId === id).length])),
+    riverQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === riverCp).length +
+      extensionsFor("en").filter(q => pgkRiverGapQl(q.questionId)).length,
     regionQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === regionCp).length,
     administrationQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === adminCp).length,
     profileQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === profileCp).length,
@@ -801,26 +822,29 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
     // Filter before grouping so a different checkpoint cannot hide a valid match.
     // Select among equivalent variants only after CP/QL/difficulty filtering.
     // Different seeds can choose either banked variant without serving both.
+    const riverDraw = cpId === riverCp || (!!qlId && riverRows.some(row =>
+      qlId === "PGK-001-QL-" + String(row.ql).padStart(3, "0")));
+    const extras = qlId && !riverDraw ? [] : extensionsFor(language).filter(q =>
+      (!cpId || q.cpId === cpId) &&
+      (!qlId || pgkRiverGapQl(q.questionId) === qlId) &&
+      !blocked.has(q.questionId) &&
+      (difficulty === "Mixed" || q.difficulty === difficulty) &&
+      !retiredAdminGaps.has(pgkBaseId(q.questionId)) &&
+      !retiredRegionGaps.has(pgkBaseId(q.questionId)) &&
+      !retiredRiverExtensions.has(pgkBaseId(q.questionId)));
+
+    // Rank banked gaps alongside revised questions before grouping. Otherwise a
+    // core variant would permanently hide the corresponding banked gap.
     const ranked = cpId === profileCp ? deterministicShuffle(candidates, seed + ":profile")
       : cpId === adminCp ? deterministicShuffle(candidates, seed + ":administration")
-      : cpId === regionCp ? deterministicShuffle(candidates, seed + ":regions") : candidates;
-    const distinct = ranked.filter(q => (excluded || q.cpId === profileCp || q.cpId === adminCp || q.cpId === regionCp ||
+      : cpId === regionCp ? deterministicShuffle(candidates, seed + ":regions")
+      : riverDraw ? deterministicShuffle([...candidates, ...extras], seed + ":rivers") : candidates;
+    const unique = ranked.filter(q => (excluded || q.cpId === profileCp || q.cpId === adminCp ||
+      q.cpId === regionCp || q.cpId === riverCp || isRiverFact(q.questionId) ||
       regionCrossAliases.has(pgkBaseId(q.questionId))) ? firstOccurrence(q) : true);
-    // Additive extension questions (match-the-following and syllabus gaps) share the pool, unless a
-    // specific question-line is requested. They are drawn per slot with probability equal to their
-    // share of the pool, so the core selection order for a seed is unchanged.
-    const extPool = qlId
-      ? []
-      : extensionsFor(language).filter(
-          (q) =>
-            // CP002 and CP003 gaps have been reviewed and replaced in their individual QLs.
-            !retiredAdminGaps.has(pgkBaseId(q.questionId)) &&
-            !retiredRegionGaps.has(pgkBaseId(q.questionId)) &&
-            !blocked.has(q.questionId) &&
-            (!cpId || q.cpId === cpId) &&
-            (difficulty === "Mixed" || q.difficulty === difficulty) &&
-            ((!excluded && !adminGapAliases.has(pgkBaseId(q.questionId))) || firstOccurrence(q)),
-        );
+    const distinct = unique.filter((q): q is RegisteredPgkQuestion => !("kind" in q));
+    const extPool = riverDraw ? unique.filter(q => "kind" in q) : extras.filter(q =>
+      (!excluded && !isRiverFact(q.questionId) && !adminGapAliases.has(pgkBaseId(q.questionId))) || firstOccurrence(q));
     if (excluded && count > distinct.length + extPool.length) {
       throw Object.assign(new Error(
         `Only ${distinct.length + extPool.length} unused Punjab GK questions remain for ${cpId ?? "this chapter"} (${difficulty}). Reduce the count or change the filters.`,

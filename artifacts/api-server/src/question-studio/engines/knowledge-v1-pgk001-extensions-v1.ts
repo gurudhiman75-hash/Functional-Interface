@@ -35,12 +35,35 @@ export const PGK_001_EXTENSION_ENABLEMENT_AUTHORITY_V1 =
 export const isPgkExtensionQuestionId = (questionId: unknown): questionId is string =>
   typeof questionId === "string" && kindOf(questionId) !== null;
 
+// Banked CP004 gaps keep their extension IDs and native replay format.
+const riverGaps = new Map<string, [string, string]>([
+  ["PGK-001-GAP-012", ["PGK-001-QL-022", "wb"]],
+  ["PGK-001-GAP-014", ["PGK-001-QL-024", "syl"]],
+  ["PGK-001-GAP-1064", ["PGK-001-QL-021", "tn"]],
+  ["PGK-001-GAP-1065", ["PGK-001-QL-021", "ba"]],
+  ["PGK-001-GAP-1275", ["PGK-001-QL-024", "c2"]],
+]);
+
+export function pgkRiverGapQl(id: string) {
+  return riverGaps.get(id.replace(/-(EN|HI|PA)$/, ""))?.[0];
+}
+
+const gapIndex = new Map<PgkGapLocaleV1, Map<string, ReturnType<typeof generatePgkSyllabusGapReviewV1>[number]>>();
+function gapRows(language: PgkGapLocaleV1) {
+  let index = gapIndex.get(language);
+  if (!index) {
+    index = new Map(generatePgkSyllabusGapReviewV1(language).map(q => [q.questionId, q] as const));
+    gapIndex.set(language, index);
+  }
+  return index;
+}
+
 export function pgkExtensionCandidates(language: PgkExtensionLanguageV1): readonly PgkExtensionCandidateV1[] {
   return [
     ...generatePgkMatchFollowingReviewV1(language as PgkMatchingLocaleV1).map((q) => ({
       kind: "MTF" as const, questionId: q.questionId, cpId: q.cpId, difficulty: q.difficulty, stem: q.stem, options: q.options,
     })),
-    ...generatePgkSyllabusGapReviewV1(language as PgkGapLocaleV1).map((q) => ({
+    ...Array.from(gapRows(language as PgkGapLocaleV1).values()).map((q) => ({
       kind: "GAP" as const, questionId: q.questionId, cpId: q.cpId, difficulty: q.difficulty, stem: q.stem, options: q.options,
     })),
   ];
@@ -71,9 +94,10 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
     if (!q) throw new Error(`Unknown PGK-001 extension question ${questionId}`);
     return { ...pgk001MatchFollowingPayloadV1(q, language as PgkMatchingLocaleV1, "PGK-001"), ...common };
   }
-  const q = generatePgkSyllabusGapReviewV1(language as PgkGapLocaleV1).find((x) => x.questionId === questionId);
+  const q = gapRows(language as PgkGapLocaleV1).get(questionId);
   if (!q) throw new Error(`Unknown PGK-001 extension question ${questionId}`);
   const canonicalProblemId = q.questionId.replace(/-(EN|HI|PA)$/, "");
+  const river = riverGaps.get(canonicalProblemId);
   const answer = q.options[q.correctIndex];
   return {
     ...lifecycle,
@@ -109,6 +133,10 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
     readOnly: false,
     productionReleased: true,
     ...common,
+    ...(river ? {
+      qlId: river[0], sourceQlIds: [river[0]],
+      sourceIds: ["PGK-RIVER-" + river[1]], sourceFactIds: [canonicalProblemId],
+    } : {}),
   };
 }
 

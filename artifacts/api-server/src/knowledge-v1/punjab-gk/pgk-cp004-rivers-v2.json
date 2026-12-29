@@ -1,0 +1,3306 @@
+[
+  {
+    "id": 101,
+    "ql": 21,
+    "difficulty": "Easy",
+    "sources": [
+      "reg"
+    ],
+    "aliases": [
+      "001"
+    ],
+    "en": {
+      "stem": "Which five rivers gave the historical Punjab its name?",
+      "options": [
+        "Indus, Beas, Ravi, Chenab and Jhelum",
+        "Sutlej, Beas, Ravi, Ghaggar and Jhelum",
+        "Sutlej, Beas, Ravi, Chenab and Jhelum",
+        "Sutlej, Yamuna, Ravi, Chenab and Jhelum"
+      ],
+      "explanation": "The five are the Sutlej, Beas, Ravi, Chenab and Jhelum. The Indus receives their combined waters but is outside the traditional five."
+    },
+    "hi": {
+      "stem": "ऐतिहासिक पंजाब का नाम किन पाँच नदियों पर पड़ा?",
+      "options": [
+        "सिंधु, ब्यास, रावी, चिनाब और झेलम",
+        "सतलुज, ब्यास, रावी, घग्गर और झेलम",
+        "सतलुज, ब्यास, रावी, चिनाब और झेलम",
+        "सतलुज, यमुना, रावी, चिनाब और झेलम"
+      ],
+      "explanation": "ये पाँच नदियाँ सतलुज, ब्यास, रावी, चिनाब और झेलम हैं। इनका पानी सिंधु में पहुँचता है पर सिंधु इन पाँच में शामिल नहीं है।"
+    },
+    "pa": {
+      "stem": "ਇਤਿਹਾਸਕ ਪੰਜਾਬ ਦਾ ਨਾਂ ਕਿਹੜੇ ਪੰਜ ਦਰਿਆਵਾਂ ਤੋਂ ਪਿਆ?",
+      "options": [
+        "ਸਿੰਧ, ਬਿਆਸ, ਰਾਵੀ, ਚਨਾਬ ਤੇ ਜੇਹਲਮ",
+        "ਸਤਲੁਜ, ਬਿਆਸ, ਰਾਵੀ, ਘੱਗਰ ਤੇ ਜੇਹਲਮ",
+        "ਸਤਲੁਜ, ਬਿਆਸ, ਰਾਵੀ, ਚਨਾਬ ਤੇ ਜੇਹਲਮ",
+        "ਸਤਲੁਜ, ਯਮੁਨਾ, ਰਾਵੀ, ਚਨਾਬ ਤੇ ਜੇਹਲਮ"
+      ],
+      "explanation": "ਇਹ ਪੰਜ ਦਰਿਆ ਸਤਲੁਜ, ਬਿਆਸ, ਰਾਵੀ, ਚਨਾਬ ਤੇ ਜੇਹਲਮ ਹਨ। ਇਨ੍ਹਾਂ ਦਾ ਪਾਣੀ ਸਿੰਧ ਵਿੱਚ ਜਾਂਦਾ ਹੈ ਪਰ ਸਿੰਧ ਇਨ੍ਹਾਂ ਪੰਜਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 102,
+    "ql": 21,
+    "difficulty": "Easy",
+    "sources": [
+      "reg"
+    ],
+    "aliases": [
+      "002"
+    ],
+    "en": {
+      "stem": "Which river flows through Punjab but is outside the traditional group of five?",
+      "options": [
+        "Ghaggar",
+        "Chenab",
+        "Beas",
+        "Jhelum"
+      ],
+      "explanation": "The Ghaggar crosses southern Punjab. The traditional list comprises the Sutlej, Beas, Ravi, Chenab and Jhelum."
+    },
+    "hi": {
+      "stem": "कौन-सी नदी पंजाब से बहती है पर पारंपरिक पाँच नदियों में शामिल नहीं है?",
+      "options": [
+        "घग्गर",
+        "चिनाब",
+        "ब्यास",
+        "झेलम"
+      ],
+      "explanation": "घग्गर दक्षिणी पंजाब से बहती है। पारंपरिक सूची में सतलुज, ब्यास, रावी, चिनाब और झेलम हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜਾ ਦਰਿਆ ਪੰਜਾਬ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ ਪਰ ਰਵਾਇਤੀ ਪੰਜ ਦਰਿਆਵਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹੈ?",
+      "options": [
+        "ਘੱਗਰ",
+        "ਚਨਾਬ",
+        "ਬਿਆਸ",
+        "ਜੇਹਲਮ"
+      ],
+      "explanation": "ਘੱਗਰ ਦੱਖਣੀ ਪੰਜਾਬ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ। ਰਵਾਇਤੀ ਸੂਚੀ ਵਿੱਚ ਸਤਲੁਜ, ਬਿਆਸ, ਰਾਵੀ, ਚਨਾਬ ਤੇ ਜੇਹਲਮ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 103,
+    "ql": 21,
+    "difficulty": "Easy",
+    "sources": [
+      "reg",
+      "wb"
+    ],
+    "aliases": [
+      "003",
+      "009",
+      "007"
+    ],
+    "en": {
+      "stem": "Which group consists entirely of rivers that flow through the present Indian state of Punjab?",
+      "options": [
+        "Sutlej, Chenab and Beas",
+        "Beas, Ravi and Jhelum",
+        "Ravi, Chenab and Jhelum",
+        "Sutlej, Beas and Ravi"
+      ],
+      "explanation": "The Sutlej, Beas and Ravi flow through the state. The Indian stretches of the Chenab and Jhelum lie outside Punjab."
+    },
+    "hi": {
+      "stem": "पारंपरिक पाँच नदियों में से कौन-सी तीन आज भारतीय पंजाब में बहती हैं?",
+      "options": [
+        "सतलुज, चिनाब और ब्यास",
+        "ब्यास, रावी और झेलम",
+        "रावी, चिनाब और झेलम",
+        "सतलुज, ब्यास और रावी"
+      ],
+      "explanation": "राज्य में सतलुज, ब्यास और रावी बहती हैं। चिनाब और झेलम के भारतीय हिस्से पंजाब के बाहर हैं।"
+    },
+    "pa": {
+      "stem": "ਰਵਾਇਤੀ ਪੰਜ ਦਰਿਆਵਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਤਿੰਨ ਅੱਜ ਭਾਰਤੀ ਪੰਜਾਬ ਵਿੱਚ ਵਗਦੇ ਹਨ?",
+      "options": [
+        "ਸਤਲੁਜ, ਚਨਾਬ ਤੇ ਬਿਆਸ",
+        "ਬਿਆਸ, ਰਾਵੀ ਤੇ ਜੇਹਲਮ",
+        "ਰਾਵੀ, ਚਨਾਬ ਤੇ ਜੇਹਲਮ",
+        "ਸਤਲੁਜ, ਬਿਆਸ ਤੇ ਰਾਵੀ"
+      ],
+      "explanation": "ਰਾਜ ਵਿੱਚ ਸਤਲੁਜ, ਬਿਆਸ ਤੇ ਰਾਵੀ ਵਗਦੇ ਹਨ। ਚਨਾਬ ਤੇ ਜੇਹਲਮ ਦੇ ਭਾਰਤੀ ਹਿੱਸੇ ਪੰਜਾਬ ਤੋਂ ਬਾਹਰ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 104,
+    "ql": 21,
+    "difficulty": "Medium",
+    "sources": [
+      "nc"
+    ],
+    "aliases": [
+      "004"
+    ],
+    "en": {
+      "stem": "Near which Tibetan lake does the Sutlej originate?",
+      "options": [
+        "Tso Moriri",
+        "Pangong Tso",
+        "Rakshastal",
+        "Wular"
+      ],
+      "explanation": "Rakshastal lies near Mansarovar. The Sutlej flows west from this area towards Shipki La."
+    },
+    "hi": {
+      "stem": "तिब्बत की किस झील के पास सतलुज का उद्गम है?",
+      "options": [
+        "त्सो मोरीरी",
+        "पैंगोंग त्सो",
+        "राक्षसताल",
+        "वुलर"
+      ],
+      "explanation": "राक्षसताल मानसरोवर के पास है। सतलुज इस इलाके से पश्चिम में शिपकी ला की ओर बहती है।"
+    },
+    "pa": {
+      "stem": "ਤਿੱਬਤ ਦੀ ਕਿਹੜੀ ਝੀਲ ਨੇੜੇ ਸਤਲੁਜ ਨਿਕਲਦਾ ਹੈ?",
+      "options": [
+        "ਤਸੋ ਮੋਰੀਰੀ",
+        "ਪੈਂਗੋਂਗ ਤਸੋ",
+        "ਰਾਕਸ਼ਸਤਾਲ",
+        "ਵੁਲਰ"
+      ],
+      "explanation": "ਰਾਕਸ਼ਸਤਾਲ ਮਾਨਸਰੋਵਰ ਨੇੜੇ ਹੈ। ਇੱਥੋਂ ਸਤਲੁਜ ਪੱਛਮ ਵੱਲ ਸ਼ਿਪਕੀ ਲਾ ਨੂੰ ਵਗਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 105,
+    "ql": 21,
+    "difficulty": "Hard",
+    "sources": [
+      "nc"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which river is called Langchen Khambab in Tibet?",
+      "options": [
+        "Sutlej",
+        "Chenab",
+        "Beas",
+        "Ravi"
+      ],
+      "explanation": "This is the Tibetan name of the upper Sutlej. It enters Himachal Pradesh through Kinnaur."
+    },
+    "hi": {
+      "stem": "तिब्बत में किस नदी को लांगचेन खंबाब कहा जाता है?",
+      "options": [
+        "सतलुज",
+        "चिनाब",
+        "ब्यास",
+        "रावी"
+      ],
+      "explanation": "यह सतलुज की ऊपरी धारा का तिब्बती नाम है। यह किन्नौर से हिमाचल प्रदेश में प्रवेश करती है।"
+    },
+    "pa": {
+      "stem": "ਤਿੱਬਤ ਵਿੱਚ ਕਿਹੜੇ ਦਰਿਆ ਨੂੰ ਲਾਂਗਚੇਨ ਖੰਬਾਬ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਸਤਲੁਜ",
+        "ਚਨਾਬ",
+        "ਬਿਆਸ",
+        "ਰਾਵੀ"
+      ],
+      "explanation": "ਇਹ ਸਤਲੁਜ ਦੇ ਉੱਪਰਲੇ ਵਹਾਅ ਦਾ ਤਿੱਬਤੀ ਨਾਂ ਹੈ। ਇਹ ਕਿੰਨੌਰ ਰਾਹੀਂ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਦਾਖ਼ਲ ਹੁੰਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 106,
+    "ql": 21,
+    "difficulty": "Medium",
+    "sources": [
+      "vl"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which river rises at Verinag spring in the Kashmir Valley?",
+      "options": [
+        "Beas",
+        "Jhelum",
+        "Ravi",
+        "Chenab"
+      ],
+      "explanation": "The Jhelum rises at Verinag at the foot of the Pir Panjal and flows through Srinagar."
+    },
+    "hi": {
+      "stem": "कश्मीर घाटी के वेरीनाग झरने से कौन-सी नदी निकलती है?",
+      "options": [
+        "ब्यास",
+        "झेलम",
+        "रावी",
+        "चिनाब"
+      ],
+      "explanation": "झेलम पीर पंजाल की तलहटी में वेरीनाग से निकलकर श्रीनगर से बहती है।"
+    },
+    "pa": {
+      "stem": "ਕਸ਼ਮੀਰ ਘਾਟੀ ਦੇ ਵੇਰੀਨਾਗ ਚਸ਼ਮੇ ਤੋਂ ਕਿਹੜਾ ਦਰਿਆ ਨਿਕਲਦਾ ਹੈ?",
+      "options": [
+        "ਬਿਆਸ",
+        "ਜੇਹਲਮ",
+        "ਰਾਵੀ",
+        "ਚਨਾਬ"
+      ],
+      "explanation": "ਜੇਹਲਮ ਪੀਰ ਪੰਜਾਲ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਵੇਰੀਨਾਗ ਤੋਂ ਨਿਕਲ ਕੇ ਸ੍ਰੀਨਗਰ ਵਿੱਚੋਂ ਵਗਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 107,
+    "ql": 21,
+    "difficulty": "Hard",
+    "sources": [
+      "cham"
+    ],
+    "aliases": [
+      "010"
+    ],
+    "en": {
+      "stem": "In which district of Himachal Pradesh is Bara Bhangal, the source region of the Ravi?",
+      "options": [
+        "Chamba",
+        "Lahaul and Spiti",
+        "Kinnaur",
+        "Kangra"
+      ],
+      "explanation": "Bara Bhangal is in Kangra district. The Ravi flows through Chamba farther downstream."
+    },
+    "hi": {
+      "stem": "रावी का उद्गम क्षेत्र बड़ा भंगाल हिमाचल प्रदेश के किस ज़िले में है?",
+      "options": [
+        "चंबा",
+        "लाहौल और स्पीति",
+        "किन्नौर",
+        "कांगड़ा"
+      ],
+      "explanation": "बड़ा भंगाल कांगड़ा ज़िले में है। रावी आगे चंबा से होकर बहती है।"
+    },
+    "pa": {
+      "stem": "ਰਾਵੀ ਦਰਿਆ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੇ ਬੜਾ ਭੰਗਾਲ ਇਲਾਕੇ ਵਿੱਚੋਂ ਨਿਕਲਦਾ ਹੈ?",
+      "options": [
+        "ਚੰਬਾ",
+        "ਲਾਹੌਲ ਤੇ ਸਪਿਤੀ",
+        "ਕਿੰਨੌਰ",
+        "ਕਾਂਗੜਾ"
+      ],
+      "explanation": "ਬੜਾ ਭੰਗਾਲ ਕਾਂਗੜਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਅੱਗੇ ਜਾ ਕੇ ਰਾਵੀ ਚੰਬੇ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 108,
+    "ql": 21,
+    "difficulty": "Medium",
+    "sources": [
+      "nc",
+      "kt"
+    ],
+    "aliases": [
+      "GAP-1066"
+    ],
+    "en": {
+      "stem": "Near which pass does the Sutlej enter India from Tibet?",
+      "options": [
+        "Baralacha La",
+        "Zoji La",
+        "Shipki La",
+        "Rohtang Pass"
+      ],
+      "explanation": "The Sutlej enters Kinnaur near Shipki La. Rohtang lies near the source of the Beas."
+    },
+    "hi": {
+      "stem": "सतलुज तिब्बत से भारत में किस दर्रे के पास प्रवेश करती है?",
+      "options": [
+        "बारालाचा ला",
+        "ज़ोजी ला",
+        "शिपकी ला",
+        "रोहतांग दर्रा"
+      ],
+      "explanation": "सतलुज शिपकी ला के पास किन्नौर में आती है। रोहतांग ब्यास के उद्गम के पास है।"
+    },
+    "pa": {
+      "stem": "ਸਤਲੁਜ ਤਿੱਬਤ ਤੋਂ ਭਾਰਤ ਵਿੱਚ ਕਿਹੜੇ ਦੱਰੇ ਨੇੜੇ ਦਾਖ਼ਲ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "ਬਾਰਾਲਾਚਾ ਲਾ",
+        "ਜ਼ੋਜੀ ਲਾ",
+        "ਸ਼ਿਪਕੀ ਲਾ",
+        "ਰੋਹਤਾਂਗ ਦੱਰਾ"
+      ],
+      "explanation": "ਸਤਲੁਜ ਸ਼ਿਪਕੀ ਲਾ ਨੇੜੇ ਕਿੰਨੌਰ ਵਿੱਚ ਆਉਂਦਾ ਹੈ। ਰੋਹਤਾਂਗ ਬਿਆਸ ਦੇ ਸੋਮੇ ਨੇੜੇ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 109,
+    "ql": 21,
+    "difficulty": "Hard",
+    "sources": [
+      "tn"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which pair of streams flows past Koksar and Keylong respectively in Lahaul?",
+      "options": [
+        "Chandra and Bhaga",
+        "Spiti and Baspa",
+        "Sainj and Tirthan",
+        "Parvati and Sainj"
+      ],
+      "explanation": "Koksar is on the Chandra and Keylong is on the Bhaga. The two streams meet at Tandi."
+    },
+    "hi": {
+      "stem": "लाहौल में कोकसर और केलांग के पास क्रमशः कौन-सी धाराएँ बहती हैं?",
+      "options": [
+        "चंद्रा और भागा",
+        "स्पीति और बस्पा",
+        "सैंज और तीर्थन",
+        "पार्वती और सैंज"
+      ],
+      "explanation": "कोकसर चंद्रा पर और केलांग भागा पर है। दोनों धाराएँ तांदी में मिलती हैं।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਲ ਵਿੱਚ ਕੋਕਸਰ ਤੇ ਕੇਲਾਂਗ ਨੇੜੇ ਕ੍ਰਮਵਾਰ ਕਿਹੜੀਆਂ ਧਾਰਾਵਾਂ ਵਗਦੀਆਂ ਹਨ?",
+      "options": [
+        "ਚੰਦਰਾ ਤੇ ਭਾਗਾ",
+        "ਸਪਿਤੀ ਤੇ ਬਸਪਾ",
+        "ਸੈਂਜ ਤੇ ਤੀਰਥਨ",
+        "ਪਾਰਬਤੀ ਤੇ ਸੈਂਜ"
+      ],
+      "explanation": "ਕੋਕਸਰ ਚੰਦਰਾ ਉੱਤੇ ਤੇ ਕੇਲਾਂਗ ਭਾਗਾ ਉੱਤੇ ਹੈ। ਦੋਵੇਂ ਧਾਰਾਵਾਂ ਤਾਂਦੀ ਵਿੱਚ ਮਿਲਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 110,
+    "ql": 21,
+    "difficulty": "Easy",
+    "sources": [
+      "nc",
+      "vl",
+      "tn"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which pair has one river rising in the Kashmir Valley and the other in Tibet, in that order?",
+      "options": [
+        "Ravi and Chenab",
+        "Jhelum and Sutlej",
+        "Beas and Chenab",
+        "Ravi and Beas"
+      ],
+      "explanation": "The Jhelum starts at Verinag in Kashmir. The Sutlej originates near Rakshastal in Tibet."
+    },
+    "hi": {
+      "stem": "किस जोड़ी की पहली नदी कश्मीर घाटी में और दूसरी तिब्बत में निकलती है?",
+      "options": [
+        "रावी और चिनाब",
+        "झेलम और सतलुज",
+        "ब्यास और चिनाब",
+        "रावी और ब्यास"
+      ],
+      "explanation": "झेलम कश्मीर के वेरीनाग से और सतलुज तिब्बत में राक्षसताल के पास से निकलती है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਜੋੜੀ ਦਾ ਪਹਿਲਾ ਦਰਿਆ ਕਸ਼ਮੀਰ ਘਾਟੀ ਵਿੱਚੋਂ ਤੇ ਦੂਜਾ ਤਿੱਬਤ ਵਿੱਚੋਂ ਨਿਕਲਦਾ ਹੈ?",
+      "options": [
+        "ਰਾਵੀ ਤੇ ਚਨਾਬ",
+        "ਜੇਹਲਮ ਤੇ ਸਤਲੁਜ",
+        "ਬਿਆਸ ਤੇ ਚਨਾਬ",
+        "ਰਾਵੀ ਤੇ ਬਿਆਸ"
+      ],
+      "explanation": "ਜੇਹਲਮ ਕਸ਼ਮੀਰ ਦੇ ਵੇਰੀਨਾਗ ਤੋਂ ਤੇ ਸਤਲੁਜ ਤਿੱਬਤ ਵਿੱਚ ਰਾਕਸ਼ਸਤਾਲ ਨੇੜਿਓਂ ਨਿਕਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 111,
+    "ql": 21,
+    "difficulty": "Hard",
+    "sources": [
+      "nc",
+      "tn",
+      "vl",
+      "cham"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each river with its source area or place of formation.\nA. Sutlej\nB. Chenab\nC. Jhelum\nD. Ravi\n\n1. Tandi\n2. Bara Bhangal\n3. Rakshastal\n4. Verinag",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–1  B–4  C–2  D–3",
+        "A–4  B–2  C–3  D–1",
+        "A–3  B–1  C–4  D–2"
+      ],
+      "explanation": "The correct matches are Sutlej — Rakshastal, Chenab — Tandi, Jhelum — Verinag, Ravi — Bara Bhangal. The Chenab is formed by two streams at Tandi. The other three clues mark source regions."
+    },
+    "hi": {
+      "stem": "प्रत्येक नदी का उसके उद्गम या बनने के स्थान से मिलान कीजिए।\nA. सतलुज\nB. चिनाब\nC. झेलम\nD. रावी\n\n1. तांदी\n2. बड़ा भंगाल\n3. राक्षसताल\n4. वेरीनाग",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–1  B–4  C–2  D–3",
+        "A–4  B–2  C–3  D–1",
+        "A–3  B–1  C–4  D–2"
+      ],
+      "explanation": "सही जोड़ियाँ हैं सतलुज — राक्षसताल, चिनाब — तांदी, झेलम — वेरीनाग, रावी — बड़ा भंगाल। तांदी में दो धाराएँ मिलकर चिनाब बनाती हैं। बाकी तीन संकेत उद्गम क्षेत्रों के हैं।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਦਰਿਆ ਨੂੰ ਉਸ ਦੇ ਸੋਮੇ ਜਾਂ ਬਣਨ ਵਾਲੀ ਥਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਸਤਲੁਜ\nB. ਚਨਾਬ\nC. ਜੇਹਲਮ\nD. ਰਾਵੀ\n\n1. ਤਾਂਦੀ\n2. ਬੜਾ ਭੰਗਾਲ\n3. ਰਾਕਸ਼ਸਤਾਲ\n4. ਵੇਰੀਨਾਗ",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–1  B–4  C–2  D–3",
+        "A–4  B–2  C–3  D–1",
+        "A–3  B–1  C–4  D–2"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਸਤਲੁਜ — ਰਾਕਸ਼ਸਤਾਲ, ਚਨਾਬ — ਤਾਂਦੀ, ਜੇਹਲਮ — ਵੇਰੀਨਾਗ, ਰਾਵੀ — ਬੜਾ ਭੰਗਾਲ। ਤਾਂਦੀ ਵਿਖੇ ਦੋ ਧਾਰਾਵਾਂ ਮਿਲ ਕੇ ਚਨਾਬ ਬਣਾਉਂਦੀਆਂ ਹਨ। ਬਾਕੀ ਤਿੰਨ ਸੰਕੇਤ ਸੋਮਿਆਂ ਦੇ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 201,
+    "ql": 22,
+    "difficulty": "Easy",
+    "sources": [
+      "wb"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which rivers did the 1960 Indus Waters Treaty classify as the western rivers?",
+      "options": [
+        "Jhelum, Chenab and Ravi",
+        "Ravi, Beas and Sutlej",
+        "Indus, Jhelum and Chenab",
+        "Indus, Sutlej and Chenab"
+      ],
+      "explanation": "The western group comprised the Indus, Jhelum and Chenab. The Ravi, Beas and Sutlej formed the eastern group."
+    },
+    "hi": {
+      "stem": "1960 की सिंधु जल संधि में किन नदियों को पश्चिमी नदियाँ कहा गया था?",
+      "options": [
+        "झेलम, चिनाब और रावी",
+        "रावी, ब्यास और सतलुज",
+        "सिंधु, झेलम और चिनाब",
+        "सिंधु, सतलुज और चिनाब"
+      ],
+      "explanation": "पश्चिमी समूह में सिंधु, झेलम और चिनाब थीं। रावी, ब्यास और सतलुज पूर्वी समूह में थीं।"
+    },
+    "pa": {
+      "stem": "1960 ਦੀ ਸਿੰਧ ਜਲ ਸੰਧੀ ਵਿੱਚ ਕਿਹੜੇ ਦਰਿਆ ਪੱਛਮੀ ਦਰਿਆ ਮੰਨੇ ਗਏ ਸਨ?",
+      "options": [
+        "ਜੇਹਲਮ, ਚਨਾਬ ਤੇ ਰਾਵੀ",
+        "ਰਾਵੀ, ਬਿਆਸ ਤੇ ਸਤਲੁਜ",
+        "ਸਿੰਧ, ਜੇਹਲਮ ਤੇ ਚਨਾਬ",
+        "ਸਿੰਧ, ਸਤਲੁਜ ਤੇ ਚਨਾਬ"
+      ],
+      "explanation": "ਪੱਛਮੀ ਗਰੁੱਪ ਵਿੱਚ ਸਿੰਧ, ਜੇਹਲਮ ਤੇ ਚਨਾਬ ਸਨ। ਰਾਵੀ, ਬਿਆਸ ਤੇ ਸਤਲੁਜ ਪੂਰਬੀ ਗਰੁੱਪ ਵਿੱਚ ਸਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 202,
+    "ql": 22,
+    "difficulty": "Medium",
+    "sources": [
+      "wb"
+    ],
+    "aliases": [
+      "GAP-013"
+    ],
+    "en": {
+      "stem": "Which institution helped broker the Indus Waters Treaty signed in 1960?",
+      "options": [
+        "Asian Development Bank",
+        "United Nations",
+        "International Monetary Fund",
+        "World Bank"
+      ],
+      "explanation": "The World Bank helped India and Pakistan negotiate the treaty. It was signed in Karachi in September 1960."
+    },
+    "hi": {
+      "stem": "1960 में हस्ताक्षरित सिंधु जल संधि में किस संस्था ने मध्यस्थता की थी?",
+      "options": [
+        "एशियाई विकास बैंक",
+        "संयुक्त राष्ट्र",
+        "अंतरराष्ट्रीय मुद्रा कोष",
+        "विश्व बैंक"
+      ],
+      "explanation": "विश्व बैंक ने भारत और पाकिस्तान के बीच बातचीत में मदद की। सितंबर 1960 में कराची में संधि पर हस्ताक्षर हुए।"
+    },
+    "pa": {
+      "stem": "1960 ਵਿੱਚ ਹੋਈ ਸਿੰਧ ਜਲ ਸੰਧੀ ਵਿੱਚ ਕਿਸ ਸੰਸਥਾ ਨੇ ਵਿਚੋਲਗੀ ਕੀਤੀ ਸੀ?",
+      "options": [
+        "ਏਸ਼ੀਆਈ ਵਿਕਾਸ ਬੈਂਕ",
+        "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ",
+        "ਕੌਮਾਂਤਰੀ ਮੁਦਰਾ ਫੰਡ",
+        "ਵਿਸ਼ਵ ਬੈਂਕ"
+      ],
+      "explanation": "ਵਿਸ਼ਵ ਬੈਂਕ ਨੇ ਭਾਰਤ ਤੇ ਪਾਕਿਸਤਾਨ ਵਿਚਕਾਰ ਗੱਲਬਾਤ ਕਰਵਾਉਣ ਵਿੱਚ ਮਦਦ ਕੀਤੀ। ਸਤੰਬਰ 1960 ਵਿੱਚ ਕਰਾਚੀ ਵਿਖੇ ਸੰਧੀ ਉੱਤੇ ਦਸਤਖ਼ਤ ਹੋਏ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 203,
+    "ql": 22,
+    "difficulty": "Easy",
+    "sources": [
+      "ba",
+      "har"
+    ],
+    "aliases": [
+      "008"
+    ],
+    "en": {
+      "stem": "Which of Punjab’s traditional five rivers completes its course within India?",
+      "options": [
+        "Beas",
+        "Ravi",
+        "Sutlej",
+        "Chenab"
+      ],
+      "explanation": "The Beas rises near Rohtang and joins the Sutlej at Harike. Both points and its entire course lie in India."
+    },
+    "hi": {
+      "stem": "पंजाब की पारंपरिक पाँच नदियों में से कौन-सी पूरी तरह भारत में बहती है?",
+      "options": [
+        "ब्यास",
+        "रावी",
+        "सतलुज",
+        "चिनाब"
+      ],
+      "explanation": "ब्यास रोहतांग के पास निकलकर हरिके में सतलुज से मिलती है। इसका पूरा मार्ग भारत में है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਰਵਾਇਤੀ ਪੰਜ ਦਰਿਆਵਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਪੂਰਾ ਭਾਰਤ ਵਿੱਚ ਹੀ ਵਗਦਾ ਹੈ?",
+      "options": [
+        "ਬਿਆਸ",
+        "ਰਾਵੀ",
+        "ਸਤਲੁਜ",
+        "ਚਨਾਬ"
+      ],
+      "explanation": "ਬਿਆਸ ਰੋਹਤਾਂਗ ਨੇੜਿਓਂ ਨਿਕਲ ਕੇ ਹਰੀਕੇ ਵਿਖੇ ਸਤਲੁਜ ਵਿੱਚ ਮਿਲਦਾ ਹੈ। ਇਸ ਦਾ ਸਾਰਾ ਵਹਾਅ ਭਾਰਤ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 204,
+    "ql": 22,
+    "difficulty": "Medium",
+    "sources": [
+      "names",
+      "v3",
+      "nc"
+    ],
+    "aliases": [
+      "005"
+    ],
+    "en": {
+      "stem": "Which river is referred to as Shutudri in Vedic texts?",
+      "options": [
+        "Chenab",
+        "Beas",
+        "Sutlej",
+        "Ravi"
+      ],
+      "explanation": "Shutudri, later called Shatadru, is the Sutlej. Its upper course lies in Tibet."
+    },
+    "hi": {
+      "stem": "वैदिक ग्रंथों में किस नदी को शुतुद्री कहा गया है?",
+      "options": [
+        "चिनाब",
+        "ब्यास",
+        "सतलुज",
+        "रावी"
+      ],
+      "explanation": "शुतुद्री, जिसे बाद में शतद्रु भी कहा गया, आज की सतलुज है। इसका ऊपरी भाग तिब्बत में है।"
+    },
+    "pa": {
+      "stem": "ਵੈਦਿਕ ਗ੍ਰੰਥਾਂ ਵਿੱਚ ਕਿਹੜੇ ਦਰਿਆ ਨੂੰ ਸ਼ੁਤੁਦਰੀ ਕਿਹਾ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਚਨਾਬ",
+        "ਬਿਆਸ",
+        "ਸਤਲੁਜ",
+        "ਰਾਵੀ"
+      ],
+      "explanation": "ਸ਼ੁਤੁਦਰੀ ਨੂੰ ਬਾਅਦ ਵਿੱਚ ਸ਼ਤਦਰੂ ਵੀ ਕਿਹਾ ਗਿਆ। ਇਹ ਅੱਜ ਦਾ ਸਤਲੁਜ ਹੈ ਜਿਸ ਦਾ ਉੱਪਰਲਾ ਹਿੱਸਾ ਤਿੱਬਤ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 205,
+    "ql": 22,
+    "difficulty": "Medium",
+    "sources": [
+      "names",
+      "v3",
+      "nc"
+    ],
+    "aliases": [
+      "006"
+    ],
+    "en": {
+      "stem": "What was the Vedic name of the Beas?",
+      "options": [
+        "Asikni",
+        "Parushni",
+        "Shutudri",
+        "Vipasa"
+      ],
+      "explanation": "Vipasa is the Vedic name of the Beas. Greek accounts refer to the same river as Hyphasis."
+    },
+    "hi": {
+      "stem": "ब्यास नदी का वैदिक नाम क्या था?",
+      "options": [
+        "असिक्नी",
+        "परुष्णी",
+        "शुतुद्री",
+        "विपाशा"
+      ],
+      "explanation": "विपाशा आज की ब्यास नदी का वैदिक नाम है। यूनानी विवरणों में इसी नदी को हाइफेसिस कहा गया है।"
+    },
+    "pa": {
+      "stem": "ਬਿਆਸ ਦਰਿਆ ਦਾ ਵੈਦਿਕ ਨਾਂ ਕੀ ਸੀ?",
+      "options": [
+        "ਅਸਿਕਨੀ",
+        "ਪਰੁਸ਼ਣੀ",
+        "ਸ਼ੁਤੁਦਰੀ",
+        "ਵਿਪਾਸ਼ਾ"
+      ],
+      "explanation": "ਵਿਪਾਸ਼ਾ ਅੱਜ ਦੇ ਬਿਆਸ ਦਰਿਆ ਦਾ ਵੈਦਿਕ ਨਾਂ ਹੈ। ਯੂਨਾਨੀ ਲਿਖਤਾਂ ਵਿੱਚ ਇਸੇ ਦਰਿਆ ਨੂੰ ਹਾਈਫ਼ੇਸਿਸ ਕਿਹਾ ਗਿਆ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 206,
+    "ql": 22,
+    "difficulty": "Medium",
+    "sources": [
+      "names",
+      "v3",
+      "nc"
+    ],
+    "aliases": [
+      "011"
+    ],
+    "en": {
+      "stem": "Which river is referred to as Parushni in Vedic texts?",
+      "options": [
+        "Ravi",
+        "Beas",
+        "Chenab",
+        "Sutlej"
+      ],
+      "explanation": "Parushni is the Vedic name of the Ravi. Greek accounts refer to the same river as Hydraotes."
+    },
+    "hi": {
+      "stem": "वैदिक ग्रंथों में किस नदी को परुष्णी कहा गया है?",
+      "options": [
+        "रावी",
+        "ब्यास",
+        "चिनाब",
+        "सतलुज"
+      ],
+      "explanation": "परुष्णी आज की रावी नदी का वैदिक नाम है। यूनानी विवरणों में इसी नदी को हाइड्राओटीज़ कहा गया है।"
+    },
+    "pa": {
+      "stem": "ਵੈਦਿਕ ਗ੍ਰੰਥਾਂ ਵਿੱਚ ਕਿਹੜੇ ਦਰਿਆ ਨੂੰ ਪਰੁਸ਼ਣੀ ਕਿਹਾ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਰਾਵੀ",
+        "ਬਿਆਸ",
+        "ਚਨਾਬ",
+        "ਸਤਲੁਜ"
+      ],
+      "explanation": "ਪਰੁਸ਼ਣੀ ਅੱਜ ਦੇ ਰਾਵੀ ਦਰਿਆ ਦਾ ਵੈਦਿਕ ਨਾਂ ਹੈ। ਯੂਨਾਨੀ ਲਿਖਤਾਂ ਵਿੱਚ ਇਸੇ ਦਰਿਆ ਨੂੰ ਹਾਈਡਰਾਓਟੀਜ਼ ਕਿਹਾ ਗਿਆ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 207,
+    "ql": 22,
+    "difficulty": "Hard",
+    "sources": [
+      "v2",
+      "v3",
+      "nc",
+      "names"
+    ],
+    "aliases": [
+      "012"
+    ],
+    "en": {
+      "stem": "What was the Vedic name of the Chenab?",
+      "options": [
+        "Parushni",
+        "Asikni",
+        "Vipasa",
+        "Shutudri"
+      ],
+      "explanation": "Asikni is the Vedic name of the Chenab. Greek accounts refer to the same river as Acesines."
+    },
+    "hi": {
+      "stem": "चिनाब नदी का वैदिक नाम क्या था?",
+      "options": [
+        "परुष्णी",
+        "असिक्नी",
+        "विपाशा",
+        "शुतुद्री"
+      ],
+      "explanation": "असिक्नी आज की चिनाब नदी का वैदिक नाम है। यूनानी विवरणों में इसी नदी को एसीसीनीज़ कहा गया है।"
+    },
+    "pa": {
+      "stem": "ਚਨਾਬ ਦਰਿਆ ਦਾ ਵੈਦਿਕ ਨਾਂ ਕੀ ਸੀ?",
+      "options": [
+        "ਪਰੁਸ਼ਣੀ",
+        "ਅਸਿਕਨੀ",
+        "ਵਿਪਾਸ਼ਾ",
+        "ਸ਼ੁਤੁਦਰੀ"
+      ],
+      "explanation": "ਅਸਿਕਨੀ ਅੱਜ ਦੇ ਚਨਾਬ ਦਰਿਆ ਦਾ ਵੈਦਿਕ ਨਾਂ ਹੈ। ਯੂਨਾਨੀ ਲਿਖਤਾਂ ਵਿੱਚ ਇਸੇ ਦਰਿਆ ਨੂੰ ਐਸੀਸੀਨੀਜ਼ ਕਿਹਾ ਗਿਆ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 208,
+    "ql": 22,
+    "difficulty": "Hard",
+    "sources": [
+      "v2",
+      "v3",
+      "nc",
+      "names"
+    ],
+    "aliases": [
+      "040"
+    ],
+    "en": {
+      "stem": "Which river is referred to as Vitasta in Vedic texts?",
+      "options": [
+        "Sutlej",
+        "Beas",
+        "Jhelum",
+        "Ravi"
+      ],
+      "explanation": "Vitasta is the Vedic name of the Jhelum. Greek accounts refer to the same river as Hydaspes."
+    },
+    "hi": {
+      "stem": "वैदिक ग्रंथों में किस नदी को वितस्ता कहा गया है?",
+      "options": [
+        "सतलुज",
+        "ब्यास",
+        "झेलम",
+        "रावी"
+      ],
+      "explanation": "वितस्ता आज की झेलम नदी का वैदिक नाम है। यूनानी विवरणों में इसी नदी को हाइडेस्पीज़ कहा गया है।"
+    },
+    "pa": {
+      "stem": "ਵੈਦਿਕ ਗ੍ਰੰਥਾਂ ਵਿੱਚ ਕਿਹੜੇ ਦਰਿਆ ਨੂੰ ਵਿਤਸਤਾ ਕਿਹਾ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਸਤਲੁਜ",
+        "ਬਿਆਸ",
+        "ਜੇਹਲਮ",
+        "ਰਾਵੀ"
+      ],
+      "explanation": "ਵਿਤਸਤਾ ਅੱਜ ਦੇ ਜੇਹਲਮ ਦਰਿਆ ਦਾ ਵੈਦਿਕ ਨਾਂ ਹੈ। ਯੂਨਾਨੀ ਲਿਖਤਾਂ ਵਿੱਚ ਇਸੇ ਦਰਿਆ ਨੂੰ ਹਾਈਡੈਸਪੀਜ਼ ਕਿਹਾ ਗਿਆ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 209,
+    "ql": 22,
+    "difficulty": "Hard",
+    "sources": [
+      "names",
+      "v3"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which Greek river name corresponds to the later Sanskrit name Iravati?",
+      "options": [
+        "Acesines",
+        "Hyphasis",
+        "Hydaspes",
+        "Hydraotes"
+      ],
+      "explanation": "Iravati is another name for the Ravi. Greek writers called this river Hydraotes, while Acesines was the Chenab."
+    },
+    "hi": {
+      "stem": "संस्कृत के इरावती नाम के लिए यूनानी विवरणों में कौन-सा नाम मिलता है?",
+      "options": [
+        "एसीसीनीज़",
+        "हाइफेसिस",
+        "हाइडेस्पीज़",
+        "हाइड्राओटीज़"
+      ],
+      "explanation": "इरावती रावी का दूसरा नाम है। यूनानी लेखकों ने रावी को हाइड्राओटीज़ और चिनाब को एसीसीनीज़ कहा।"
+    },
+    "pa": {
+      "stem": "ਸੰਸਕ੍ਰਿਤ ਦੇ ਇਰਾਵਤੀ ਨਾਂ ਲਈ ਯੂਨਾਨੀ ਲਿਖਤਾਂ ਵਿੱਚ ਕਿਹੜਾ ਨਾਂ ਮਿਲਦਾ ਹੈ?",
+      "options": [
+        "ਐਸੀਸੀਨੀਜ਼",
+        "ਹਾਈਫ਼ੇਸਿਸ",
+        "ਹਾਈਡੈਸਪੀਜ਼",
+        "ਹਾਈਡਰਾਓਟੀਜ਼"
+      ],
+      "explanation": "ਇਰਾਵਤੀ ਰਾਵੀ ਦਾ ਦੂਜਾ ਨਾਂ ਹੈ। ਯੂਨਾਨੀ ਲੇਖਕਾਂ ਨੇ ਰਾਵੀ ਨੂੰ ਹਾਈਡਰਾਓਟੀਜ਼ ਤੇ ਚਨਾਬ ਨੂੰ ਐਸੀਸੀਨੀਜ਼ ਕਿਹਾ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 210,
+    "ql": 22,
+    "difficulty": "Hard",
+    "sources": [
+      "names",
+      "v3"
+    ],
+    "aliases": [
+      "CP001-Q039"
+    ],
+    "en": {
+      "stem": "Which Vedic names correspond to Acesines and Hydraotes, respectively?",
+      "options": [
+        "Vipasa and Vitasta",
+        "Asikni and Parushni",
+        "Parushni and Asikni",
+        "Vitasta and Vipasa"
+      ],
+      "explanation": "Acesines is the Chenab, called Asikni. Hydraotes is the Ravi, called Parushni."
+    },
+    "hi": {
+      "stem": "एसीसीनीज़ और हाइड्राओटीज़ के वैदिक नाम क्रमशः क्या हैं?",
+      "options": [
+        "विपाशा और वितस्ता",
+        "असिक्नी और परुष्णी",
+        "परुष्णी और असिक्नी",
+        "वितस्ता और विपाशा"
+      ],
+      "explanation": "एसीसीनीज़ चिनाब है जिसका वैदिक नाम असिक्नी है। हाइड्राओटीज़ रावी है जिसका वैदिक नाम परुष्णी है।"
+    },
+    "pa": {
+      "stem": "ਐਸੀਸੀਨੀਜ਼ ਤੇ ਹਾਈਡਰਾਓਟੀਜ਼ ਦੇ ਵੈਦਿਕ ਨਾਂ ਕ੍ਰਮਵਾਰ ਕੀ ਹਨ?",
+      "options": [
+        "ਵਿਪਾਸ਼ਾ ਤੇ ਵਿਤਸਤਾ",
+        "ਅਸਿਕਨੀ ਤੇ ਪਰੁਸ਼ਣੀ",
+        "ਪਰੁਸ਼ਣੀ ਤੇ ਅਸਿਕਨੀ",
+        "ਵਿਤਸਤਾ ਤੇ ਵਿਪਾਸ਼ਾ"
+      ],
+      "explanation": "ਐਸੀਸੀਨੀਜ਼ ਚਨਾਬ ਹੈ ਜਿਸ ਦਾ ਵੈਦਿਕ ਨਾਂ ਅਸਿਕਨੀ ਹੈ। ਹਾਈਡਰਾਓਟੀਜ਼ ਰਾਵੀ ਹੈ ਜਿਸ ਦਾ ਵੈਦਿਕ ਨਾਂ ਪਰੁਸ਼ਣੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 211,
+    "ql": 22,
+    "difficulty": "Hard",
+    "sources": [
+      "names",
+      "v2"
+    ],
+    "aliases": [
+      "MTF-001",
+      "041",
+      "CP001-Q070"
+    ],
+    "en": {
+      "stem": "Match the Vedic names with the modern rivers.\nA. Shutudri\nB. Vipasa\nC. Parushni\nD. Asikni\n\n1. Ravi\n2. Sutlej\n3. Chenab\n4. Beas",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–1  B–3  C–2  D–4",
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–1  C–3  D–2"
+      ],
+      "explanation": "The correct matches are Shutudri — Sutlej, Vipasa — Beas, Parushni — Ravi, Asikni — Chenab. Parushni was later also known as Iravati, while Shutudri became Shatadru."
+    },
+    "hi": {
+      "stem": "वैदिक नामों का आज के नदी नामों से मिलान कीजिए।\nA. शुतुद्री\nB. विपाशा\nC. परुष्णी\nD. असिक्नी\n\n1. रावी\n2. सतलुज\n3. चिनाब\n4. ब्यास",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–1  B–3  C–2  D–4",
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–1  C–3  D–2"
+      ],
+      "explanation": "सही जोड़ियाँ हैं शुतुद्री — सतलुज, विपाशा — ब्यास, परुष्णी — रावी, असिक्नी — चिनाब। बाद में परुष्णी को इरावती और शुतुद्री को शतद्रु भी कहा गया।"
+    },
+    "pa": {
+      "stem": "ਵੈਦਿਕ ਨਾਵਾਂ ਨੂੰ ਦਰਿਆਵਾਂ ਦੇ ਅਜੋਕੇ ਨਾਵਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਸ਼ੁਤੁਦਰੀ\nB. ਵਿਪਾਸ਼ਾ\nC. ਪਰੁਸ਼ਣੀ\nD. ਅਸਿਕਨੀ\n\n1. ਰਾਵੀ\n2. ਸਤਲੁਜ\n3. ਚਨਾਬ\n4. ਬਿਆਸ",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–1  B–3  C–2  D–4",
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–1  C–3  D–2"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਸ਼ੁਤੁਦਰੀ — ਸਤਲੁਜ, ਵਿਪਾਸ਼ਾ — ਬਿਆਸ, ਪਰੁਸ਼ਣੀ — ਰਾਵੀ, ਅਸਿਕਨੀ — ਚਨਾਬ। ਬਾਅਦ ਵਿੱਚ ਪਰੁਸ਼ਣੀ ਨੂੰ ਇਰਾਵਤੀ ਤੇ ਸ਼ੁਤੁਦਰੀ ਨੂੰ ਸ਼ਤਦਰੂ ਵੀ ਕਿਹਾ ਗਿਆ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 301,
+    "ql": 23,
+    "difficulty": "Easy",
+    "sources": [
+      "har",
+      "pun"
+    ],
+    "aliases": [
+      "014",
+      "013",
+      "017"
+    ],
+    "en": {
+      "stem": "Which rivers meet at Harike in Punjab?",
+      "options": [
+        "Chenab and Ravi",
+        "Ravi and Beas",
+        "Beas and Sutlej",
+        "Sutlej and Ghaggar"
+      ],
+      "explanation": "The Beas joins the Sutlej at Harike. Below the confluence the combined river retains the name Sutlej."
+    },
+    "hi": {
+      "stem": "पंजाब के हरिके में कौन-सी नदियाँ मिलती हैं?",
+      "options": [
+        "चिनाब और रावी",
+        "रावी और ब्यास",
+        "ब्यास और सतलुज",
+        "सतलुज और घग्गर"
+      ],
+      "explanation": "हरिके में ब्यास सतलुज में मिलती है। संगम के बाद संयुक्त धारा का नाम सतलुज रहता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਹਰੀਕੇ ਵਿਖੇ ਕਿਹੜੇ ਦਰਿਆ ਮਿਲਦੇ ਹਨ?",
+      "options": [
+        "ਚਨਾਬ ਤੇ ਰਾਵੀ",
+        "ਰਾਵੀ ਤੇ ਬਿਆਸ",
+        "ਬਿਆਸ ਤੇ ਸਤਲੁਜ",
+        "ਸਤਲੁਜ ਤੇ ਘੱਗਰ"
+      ],
+      "explanation": "ਹਰੀਕੇ ਵਿਖੇ ਬਿਆਸ ਸਤਲੁਜ ਵਿੱਚ ਮਿਲਦਾ ਹੈ। ਸੰਗਮ ਤੋਂ ਅੱਗੇ ਸਾਂਝੀ ਧਾਰਾ ਦਾ ਨਾਂ ਸਤਲੁਜ ਰਹਿੰਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 302,
+    "ql": 23,
+    "difficulty": "Easy",
+    "sources": [
+      "har"
+    ],
+    "aliases": [
+      "014",
+      "015"
+    ],
+    "en": {
+      "stem": "Which river name continues downstream of the confluence at Harike?",
+      "options": [
+        "Ravi",
+        "Chenab",
+        "Beas",
+        "Sutlej"
+      ],
+      "explanation": "The Beas ends its independent course at Harike. Its water continues towards Pakistan in the Sutlej."
+    },
+    "hi": {
+      "stem": "हरिके के संगम के बाद नदी किस नाम से आगे बहती है?",
+      "options": [
+        "रावी",
+        "चिनाब",
+        "ब्यास",
+        "सतलुज"
+      ],
+      "explanation": "ब्यास की अलग धारा हरिके में समाप्त होती है। इसका पानी सतलुज में मिलकर पाकिस्तान की ओर जाता है।"
+    },
+    "pa": {
+      "stem": "ਹਰੀਕੇ ਦੇ ਸੰਗਮ ਤੋਂ ਅੱਗੇ ਦਰਿਆ ਕਿਹੜੇ ਨਾਂ ਨਾਲ ਵਗਦਾ ਹੈ?",
+      "options": [
+        "ਰਾਵੀ",
+        "ਚਨਾਬ",
+        "ਬਿਆਸ",
+        "ਸਤਲੁਜ"
+      ],
+      "explanation": "ਹਰੀਕੇ ਵਿਖੇ ਬਿਆਸ ਦਾ ਵੱਖਰਾ ਵਹਾਅ ਮੁੱਕ ਜਾਂਦਾ ਹੈ। ਇਸ ਦਾ ਪਾਣੀ ਸਤਲੁਜ ਵਿੱਚ ਮਿਲ ਕੇ ਪਾਕਿਸਤਾਨ ਵੱਲ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 303,
+    "ql": 23,
+    "difficulty": "Medium",
+    "sources": [
+      "sp",
+      "kt"
+    ],
+    "aliases": [
+      "GAP-1067"
+    ],
+    "en": {
+      "stem": "Which tributary meets the right bank of the Sutlej at Khab in Kinnaur?",
+      "options": [
+        "Parvati",
+        "Spiti",
+        "Bhaga",
+        "Baspa"
+      ],
+      "explanation": "The Spiti joins at Khab on the right. The Baspa enters farther downstream from the left at Karcham."
+    },
+    "hi": {
+      "stem": "किन्नौर के खाब में कौन-सी सहायक नदी सतलुज के दाएँ तट पर मिलती है?",
+      "options": [
+        "पार्वती",
+        "स्पीति",
+        "भागा",
+        "बस्पा"
+      ],
+      "explanation": "स्पीति खाब में दाईं ओर से मिलती है। आगे करछम में बस्पा बाईं ओर से मिलती है।"
+    },
+    "pa": {
+      "stem": "ਕਿੰਨੌਰ ਦੇ ਖਾਬ ਵਿਖੇ ਕਿਹੜੀ ਸਹਾਇਕ ਨਦੀ ਸਤਲੁਜ ਦੇ ਸੱਜੇ ਕੰਢੇ ਆ ਮਿਲਦੀ ਹੈ?",
+      "options": [
+        "ਪਾਰਬਤੀ",
+        "ਸਪਿਤੀ",
+        "ਭਾਗਾ",
+        "ਬਸਪਾ"
+      ],
+      "explanation": "ਸਪਿਤੀ ਖਾਬ ਵਿਖੇ ਸੱਜੇ ਪਾਸਿਓਂ ਮਿਲਦੀ ਹੈ। ਅੱਗੇ ਕਰਛਮ ਵਿਖੇ ਬਸਪਾ ਖੱਬੇ ਪਾਸਿਓਂ ਮਿਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 304,
+    "ql": 23,
+    "difficulty": "Medium",
+    "sources": [
+      "kt"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which tributary enters the Sutlej near Karcham from the left bank?",
+      "options": [
+        "Baspa",
+        "Spiti",
+        "Tirthan",
+        "Sainj"
+      ],
+      "explanation": "The Baspa flows through the Sangla valley before meeting the Sutlej at Karcham. The Spiti joins at Khab."
+    },
+    "hi": {
+      "stem": "करछम के पास बाईं ओर से सतलुज में कौन-सी नदी मिलती है?",
+      "options": [
+        "बस्पा",
+        "स्पीति",
+        "तीर्थन",
+        "सैंज"
+      ],
+      "explanation": "बस्पा सांगला घाटी से बहकर करछम में सतलुज से मिलती है। स्पीति खाब में मिलती है।"
+    },
+    "pa": {
+      "stem": "ਕਰਛਮ ਨੇੜੇ ਖੱਬੇ ਪਾਸਿਓਂ ਸਤਲੁਜ ਵਿੱਚ ਕਿਹੜੀ ਨਦੀ ਮਿਲਦੀ ਹੈ?",
+      "options": [
+        "ਬਸਪਾ",
+        "ਸਪਿਤੀ",
+        "ਤੀਰਥਨ",
+        "ਸੈਂਜ"
+      ],
+      "explanation": "ਬਸਪਾ ਸਾਂਗਲਾ ਘਾਟੀ ਵਿੱਚੋਂ ਵਗ ਕੇ ਕਰਛਮ ਵਿਖੇ ਸਤਲੁਜ ਵਿੱਚ ਮਿਲਦੀ ਹੈ। ਸਪਿਤੀ ਖਾਬ ਵਿਖੇ ਮਿਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 305,
+    "ql": 23,
+    "difficulty": "Medium",
+    "sources": [
+      "bh"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Where does the Parvati join the Beas in Kullu district?",
+      "options": [
+        "Tandi",
+        "Karcham",
+        "Bhuntar",
+        "Khab"
+      ],
+      "explanation": "The Parvati valley opens into the Beas valley at Bhuntar. Tandi is the meeting point of the Chandra and Bhaga."
+    },
+    "hi": {
+      "stem": "कुल्लू ज़िले में पार्वती नदी ब्यास से कहाँ मिलती है?",
+      "options": [
+        "तांदी",
+        "करछम",
+        "भुंतर",
+        "खाब"
+      ],
+      "explanation": "भुंतर में पार्वती घाटी ब्यास घाटी में खुलती है। तांदी में चंद्रा और भागा मिलती हैं।"
+    },
+    "pa": {
+      "stem": "ਕੁੱਲੂ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਪਾਰਬਤੀ ਨਦੀ ਬਿਆਸ ਵਿੱਚ ਕਿੱਥੇ ਮਿਲਦੀ ਹੈ?",
+      "options": [
+        "ਤਾਂਦੀ",
+        "ਕਰਛਮ",
+        "ਭੁੰਤਰ",
+        "ਖਾਬ"
+      ],
+      "explanation": "ਭੁੰਤਰ ਵਿਖੇ ਪਾਰਬਤੀ ਘਾਟੀ ਬਿਆਸ ਘਾਟੀ ਵਿੱਚ ਖੁੱਲ੍ਹਦੀ ਹੈ। ਤਾਂਦੀ ਵਿਖੇ ਚੰਦਰਾ ਤੇ ਭਾਗਾ ਮਿਲਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 306,
+    "ql": 23,
+    "difficulty": "Hard",
+    "sources": [
+      "bh"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which pair consists entirely of Beas tributaries in the Kullu region?",
+      "options": [
+        "Chandra and Bhaga",
+        "Spiti and Baspa",
+        "Parvati and Spiti",
+        "Sainj and Tirthan"
+      ],
+      "explanation": "The Sainj and Tirthan drain into the Beas. The Spiti and Baspa instead drain into the Sutlej."
+    },
+    "hi": {
+      "stem": "किस जोड़ी की दोनों नदियाँ कुल्लू क्षेत्र में ब्यास की सहायक हैं?",
+      "options": [
+        "चंद्रा और भागा",
+        "स्पीति और बस्पा",
+        "पार्वती और स्पीति",
+        "सैंज और तीर्थन"
+      ],
+      "explanation": "सैंज और तीर्थन ब्यास में मिलती हैं। स्पीति और बस्पा सतलुज में मिलती हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਜੋੜੀ ਦੀਆਂ ਦੋਵੇਂ ਨਦੀਆਂ ਕੁੱਲੂ ਖੇਤਰ ਵਿੱਚ ਬਿਆਸ ਦੀਆਂ ਸਹਾਇਕ ਹਨ?",
+      "options": [
+        "ਚੰਦਰਾ ਤੇ ਭਾਗਾ",
+        "ਸਪਿਤੀ ਤੇ ਬਸਪਾ",
+        "ਪਾਰਬਤੀ ਤੇ ਸਪਿਤੀ",
+        "ਸੈਂਜ ਤੇ ਤੀਰਥਨ"
+      ],
+      "explanation": "ਸੈਂਜ ਤੇ ਤੀਰਥਨ ਬਿਆਸ ਵਿੱਚ ਮਿਲਦੀਆਂ ਹਨ। ਸਪਿਤੀ ਤੇ ਬਸਪਾ ਸਤਲੁਜ ਵਿੱਚ ਮਿਲਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 307,
+    "ql": 23,
+    "difficulty": "Medium",
+    "sources": [
+      "pun"
+    ],
+    "aliases": [
+      "GAP-038"
+    ],
+    "en": {
+      "stem": "Near which town does the Sutlej enter Punjab from Himachal Pradesh?",
+      "options": [
+        "Nangal",
+        "Harike",
+        "Rupnagar",
+        "Madhopur"
+      ],
+      "explanation": "The Sutlej crosses into Punjab near Nangal below Bhakra. Rupnagar and Harike are farther downstream."
+    },
+    "hi": {
+      "stem": "सतलुज हिमाचल प्रदेश से किस नगर के पास पंजाब में प्रवेश करती है?",
+      "options": [
+        "नंगल",
+        "हरिके",
+        "रूपनगर",
+        "माधोपुर"
+      ],
+      "explanation": "भाखड़ा से आगे सतलुज नंगल के पास पंजाब में आती है। रूपनगर और हरिके इसके बाद आते हैं।"
+    },
+    "pa": {
+      "stem": "ਸਤਲੁਜ ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਤੋਂ ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੇੜੇ ਪੰਜਾਬ ਵਿੱਚ ਦਾਖ਼ਲ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "ਨੰਗਲ",
+        "ਹਰੀਕੇ",
+        "ਰੂਪਨਗਰ",
+        "ਮਾਧੋਪੁਰ"
+      ],
+      "explanation": "ਭਾਖੜਾ ਤੋਂ ਅੱਗੇ ਸਤਲੁਜ ਨੰਗਲ ਨੇੜੇ ਪੰਜਾਬ ਵਿੱਚ ਆਉਂਦਾ ਹੈ। ਰੂਪਨਗਰ ਤੇ ਹਰੀਕੇ ਇਸ ਤੋਂ ਅੱਗੇ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 308,
+    "ql": 23,
+    "difficulty": "Medium",
+    "sources": [
+      "vl"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Through which lake does the Jhelum flow after passing Srinagar?",
+      "options": [
+        "Rakshastal",
+        "Wular",
+        "Pangong Tso",
+        "Dal"
+      ],
+      "explanation": "From Verinag the Jhelum passes through Srinagar and Wular Lake before reaching Baramulla."
+    },
+    "hi": {
+      "stem": "श्रीनगर से आगे झेलम किस झील से होकर बहती है?",
+      "options": [
+        "राक्षसताल",
+        "वुलर",
+        "पैंगोंग त्सो",
+        "डल"
+      ],
+      "explanation": "वेरीनाग से निकलकर झेलम श्रीनगर और वुलर झील से होते हुए बारामूला पहुँचती है।"
+    },
+    "pa": {
+      "stem": "ਸ੍ਰੀਨਗਰ ਤੋਂ ਅੱਗੇ ਜੇਹਲਮ ਕਿਹੜੀ ਝੀਲ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ?",
+      "options": [
+        "ਰਾਕਸ਼ਸਤਾਲ",
+        "ਵੁਲਰ",
+        "ਪੈਂਗੋਂਗ ਤਸੋ",
+        "ਡੱਲ"
+      ],
+      "explanation": "ਵੇਰੀਨਾਗ ਤੋਂ ਨਿਕਲ ਕੇ ਜੇਹਲਮ ਸ੍ਰੀਨਗਰ ਤੇ ਵੁਲਰ ਝੀਲ ਵਿੱਚੋਂ ਲੰਘ ਕੇ ਬਾਰਾਮੂਲਾ ਪਹੁੰਚਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 309,
+    "ql": 23,
+    "difficulty": "Hard",
+    "sources": [
+      "west"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "After passing Lahore, which river does the Ravi join in Pakistan?",
+      "options": [
+        "Jhelum",
+        "Indus",
+        "Chenab",
+        "Sutlej"
+      ],
+      "explanation": "The Ravi flows southwest from Lahore into the Chenab. The combined waters eventually reach the Indus through the Panjnad."
+    },
+    "hi": {
+      "stem": "लाहौर से आगे पाकिस्तान में रावी किस नदी में मिलती है?",
+      "options": [
+        "झेलम",
+        "सिंधु",
+        "चिनाब",
+        "सतलुज"
+      ],
+      "explanation": "लाहौर से दक्षिण-पश्चिम की ओर बहकर रावी चिनाब में मिलती है। आगे पानी पंजनद से सिंधु में पहुँचता है।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਤੋਂ ਅੱਗੇ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਰਾਵੀ ਕਿਹੜੇ ਦਰਿਆ ਵਿੱਚ ਮਿਲਦਾ ਹੈ?",
+      "options": [
+        "ਜੇਹਲਮ",
+        "ਸਿੰਧ",
+        "ਚਨਾਬ",
+        "ਸਤਲੁਜ"
+      ],
+      "explanation": "ਲਾਹੌਰ ਤੋਂ ਦੱਖਣ-ਪੱਛਮ ਵੱਲ ਵਗ ਕੇ ਰਾਵੀ ਚਨਾਬ ਵਿੱਚ ਮਿਲਦਾ ਹੈ। ਅੱਗੇ ਪਾਣੀ ਪੰਜਨਦ ਰਾਹੀਂ ਸਿੰਧ ਵਿੱਚ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 310,
+    "ql": 23,
+    "difficulty": "Hard",
+    "sources": [
+      "west",
+      "pan"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which two rivers unite to form the Panjnad?",
+      "options": [
+        "Jhelum and Chenab",
+        "Ravi and Chenab",
+        "Beas and Sutlej",
+        "Sutlej and Chenab"
+      ],
+      "explanation": "The Sutlej already carries the Beas, and the Chenab carries the Jhelum and Ravi. Their union brings together the waters of all five rivers."
+    },
+    "hi": {
+      "stem": "किन दो नदियों के मिलने से पंजनद बनती है?",
+      "options": [
+        "झेलम और चिनाब",
+        "रावी और चिनाब",
+        "ब्यास और सतलुज",
+        "सतलुज और चिनाब"
+      ],
+      "explanation": "सतलुज में ब्यास और चिनाब में झेलम व रावी पहले ही मिल चुकी होती हैं। सतलुज और चिनाब के संगम पर पाँचों का पानी इकट्ठा होता है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਦੋ ਦਰਿਆਵਾਂ ਦੇ ਮਿਲਣ ਨਾਲ ਪੰਜਨਦ ਬਣਦਾ ਹੈ?",
+      "options": [
+        "ਜੇਹਲਮ ਤੇ ਚਨਾਬ",
+        "ਰਾਵੀ ਤੇ ਚਨਾਬ",
+        "ਬਿਆਸ ਤੇ ਸਤਲੁਜ",
+        "ਸਤਲੁਜ ਤੇ ਚਨਾਬ"
+      ],
+      "explanation": "ਸਤਲੁਜ ਵਿੱਚ ਬਿਆਸ ਤੇ ਚਨਾਬ ਵਿੱਚ ਜੇਹਲਮ ਅਤੇ ਰਾਵੀ ਪਹਿਲਾਂ ਹੀ ਮਿਲ ਚੁੱਕੇ ਹੁੰਦੇ ਹਨ। ਸਤਲੁਜ ਤੇ ਚਨਾਬ ਦੇ ਸੰਗਮ ਉੱਤੇ ਪੰਜਾਂ ਦਾ ਪਾਣੀ ਇਕੱਠਾ ਹੁੰਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 311,
+    "ql": 23,
+    "difficulty": "Medium",
+    "sources": [
+      "snd",
+      "nc"
+    ],
+    "aliases": [
+      "016"
+    ],
+    "en": {
+      "stem": "Which of Punjab’s five traditional rivers has the greatest total length from its source to its confluence?",
+      "options": [
+        "Sutlej",
+        "Jhelum",
+        "Ravi",
+        "Beas"
+      ],
+      "explanation": "The Sutlej has the longest course. Its length includes the upper reach in Tibet, the Himalayan section and its course across the plains."
+    },
+    "hi": {
+      "stem": "उद्गम से संगम तक कुल लंबाई के अनुसार पंजाब की पाँच पारंपरिक नदियों में सबसे लंबी कौन-सी है?",
+      "options": [
+        "सतलुज",
+        "झेलम",
+        "रावी",
+        "ब्यास"
+      ],
+      "explanation": "सतलुज सबसे लंबी है। इसकी कुल लंबाई में तिब्बत की ऊपरी धारा, हिमालय और मैदानों का मार्ग शामिल है।"
+    },
+    "pa": {
+      "stem": "ਸੋਮੇ ਤੋਂ ਸੰਗਮ ਤੱਕ ਕੁੱਲ ਲੰਬਾਈ ਮੁਤਾਬਕ ਪੰਜਾਬ ਦੇ ਪੰਜ ਰਵਾਇਤੀ ਦਰਿਆਵਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਲੰਮਾ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਸਤਲੁਜ",
+        "ਜੇਹਲਮ",
+        "ਰਾਵੀ",
+        "ਬਿਆਸ"
+      ],
+      "explanation": "ਸਤਲੁਜ ਸਭ ਤੋਂ ਲੰਮਾ ਹੈ। ਇਸ ਦੀ ਕੁੱਲ ਲੰਬਾਈ ਵਿੱਚ ਤਿੱਬਤ ਦਾ ਉੱਪਰਲਾ ਵਹਾਅ, ਹਿਮਾਲਿਆ ਤੇ ਮੈਦਾਨਾਂ ਦਾ ਰਾਹ ਸ਼ਾਮਲ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 312,
+    "ql": 23,
+    "difficulty": "Hard",
+    "sources": [
+      "sp",
+      "kt",
+      "bh",
+      "tn"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each stream with the place where it joins another stream.\nA. Spiti\nB. Baspa\nC. Parvati\nD. Bhaga\n\n1. Tandi\n2. Karcham\n3. Bhuntar\n4. Khab",
+      "options": [
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–2  C–3  D–1",
+        "A–2  B–3  C–1  D–4",
+        "A–1  B–3  C–2  D–4"
+      ],
+      "explanation": "The correct matches are Spiti — Khab, Baspa — Karcham, Parvati — Bhuntar, Bhaga — Tandi. Khab and Karcham are both on the Sutlej. The other two confluences are in Kullu and Lahaul."
+    },
+    "hi": {
+      "stem": "हर धारा का उसके संगम स्थल से मिलान कीजिए।\nA. स्पीति\nB. बस्पा\nC. पार्वती\nD. भागा\n\n1. तांदी\n2. करछम\n3. भुंतर\n4. खाब",
+      "options": [
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–2  C–3  D–1",
+        "A–2  B–3  C–1  D–4",
+        "A–1  B–3  C–2  D–4"
+      ],
+      "explanation": "सही जोड़ियाँ हैं स्पीति — खाब, बस्पा — करछम, पार्वती — भुंतर, भागा — तांदी। खाब और करछम दोनों सतलुज पर हैं। अन्य दो संगम कुल्लू और लाहौल में हैं।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਧਾਰਾ ਨੂੰ ਉਸ ਦੀ ਸੰਗਮ ਵਾਲੀ ਥਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਸਪਿਤੀ\nB. ਬਸਪਾ\nC. ਪਾਰਬਤੀ\nD. ਭਾਗਾ\n\n1. ਤਾਂਦੀ\n2. ਕਰਛਮ\n3. ਭੁੰਤਰ\n4. ਖਾਬ",
+      "options": [
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–2  C–3  D–1",
+        "A–2  B–3  C–1  D–4",
+        "A–1  B–3  C–2  D–4"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਸਪਿਤੀ — ਖਾਬ, ਬਸਪਾ — ਕਰਛਮ, ਪਾਰਬਤੀ — ਭੁੰਤਰ, ਭਾਗਾ — ਤਾਂਦੀ। ਖਾਬ ਤੇ ਕਰਛਮ ਦੋਵੇਂ ਸਤਲੁਜ ਉੱਤੇ ਹਨ। ਬਾਕੀ ਦੋ ਸੰਗਮ ਕੁੱਲੂ ਤੇ ਲਾਹੌਲ ਵਿੱਚ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 401,
+    "ql": 24,
+    "difficulty": "Easy",
+    "sources": [
+      "gh"
+    ],
+    "aliases": [
+      "019",
+      "020",
+      "024"
+    ],
+    "en": {
+      "stem": "When does the seasonal Ghaggar generally carry the most water in Punjab?",
+      "options": [
+        "Winter",
+        "Spring",
+        "Summer monsoon",
+        "Autumn"
+      ],
+      "explanation": "The Ghaggar depends mainly on rainfall. Runoff from its catchment increases sharply during the summer monsoon."
+    },
+    "hi": {
+      "stem": "पंजाब में मौसमी घग्गर नदी में आम तौर पर सबसे अधिक पानी कब होता है?",
+      "options": [
+        "सर्दी",
+        "वसंत",
+        "ग्रीष्मकालीन मानसून",
+        "शरद ऋतु"
+      ],
+      "explanation": "घग्गर मुख्य रूप से वर्षा पर निर्भर है। गर्मियों के मानसून में इसके जलग्रहण क्षेत्र से अधिक पानी आता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਮੌਸਮੀ ਘੱਗਰ ਦਰਿਆ ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਸਭ ਤੋਂ ਵੱਧ ਪਾਣੀ ਕਦੋਂ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "ਸਰਦੀ",
+        "ਬਸੰਤ",
+        "ਗਰਮੀਆਂ ਦੀ ਮੌਨਸੂਨ",
+        "ਪਤਝੜ"
+      ],
+      "explanation": "ਘੱਗਰ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਮੀਂਹ ਉੱਤੇ ਨਿਰਭਰ ਹੈ। ਮੌਨਸੂਨ ਵੇਲੇ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਇਲਾਕੇ ਦਾ ਪਾਣੀ ਇਸ ਵਿੱਚ ਆਉਣ ਨਾਲ ਵਹਾਅ ਵਧ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 402,
+    "ql": 24,
+    "difficulty": "Easy",
+    "sources": [
+      "bei"
+    ],
+    "aliases": [
+      "021"
+    ],
+    "en": {
+      "stem": "Who led the community campaign to clean the Kali Bein that began in 2000?",
+      "options": [
+        "Rajendra Singh",
+        "Sunderlal Bahuguna",
+        "Medha Patkar",
+        "Balbir Singh Seechewal"
+      ],
+      "explanation": "Balbir Singh Seechewal mobilised volunteers to clear the stream and restore its flow near Sultanpur Lodhi."
+    },
+    "hi": {
+      "stem": "वर्ष 2000 में शुरू हुए काली बेईं की सफ़ाई के जन अभियान का नेतृत्व किसने किया?",
+      "options": [
+        "राजेंद्र सिंह",
+        "सुंदरलाल बहुगुणा",
+        "मेधा पाटकर",
+        "बलबीर सिंह सीचेवाल"
+      ],
+      "explanation": "बलबीर सिंह सीचेवाल ने सुल्तानपुर लोधी के पास बेईं की सफ़ाई और इसका बहाव बहाल करने के लिए लोगों को जोड़ा।"
+    },
+    "pa": {
+      "stem": "ਸਾਲ 2000 ਵਿੱਚ ਕਾਲੀ ਵੇਈਂ ਦੀ ਸਫ਼ਾਈ ਲਈ ਸ਼ੁਰੂ ਹੋਈ ਲੋਕ ਮੁਹਿੰਮ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਰਾਜਿੰਦਰ ਸਿੰਘ",
+        "ਸੁੰਦਰਲਾਲ ਬਹੁਗੁਣਾ",
+        "ਮੇਧਾ ਪਾਟਕਰ",
+        "ਬਲਬੀਰ ਸਿੰਘ ਸੀਚੇਵਾਲ"
+      ],
+      "explanation": "ਬਲਬੀਰ ਸਿੰਘ ਸੀਚੇਵਾਲ ਨੇ ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ ਨੇੜੇ ਵੇਈਂ ਦੀ ਸਫ਼ਾਈ ਤੇ ਵਹਾਅ ਬਹਾਲ ਕਰਨ ਲਈ ਲੋਕਾਂ ਨੂੰ ਨਾਲ ਜੋੜਿਆ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 403,
+    "ql": 24,
+    "difficulty": "Easy",
+    "sources": [
+      "bud2"
+    ],
+    "aliases": [
+      "022"
+    ],
+    "en": {
+      "stem": "Through which city does the Buddha Nullah flow?",
+      "options": [
+        "Amritsar",
+        "Patiala",
+        "Ludhiana",
+        "Jalandhar"
+      ],
+      "explanation": "The Buddha Nullah passes through Ludhiana and drains into the Sutlej. It is distinct from the city’s Sidhwan Canal."
+    },
+    "hi": {
+      "stem": "बुड्ढा नाला किस शहर से होकर बहता है?",
+      "options": [
+        "अमृतसर",
+        "पटियाला",
+        "लुधियाना",
+        "जालंधर"
+      ],
+      "explanation": "बुड्ढा नाला लुधियाना से होकर सतलुज में मिलता है। शहर की सिधवां नहर अलग जलधारा है।"
+    },
+    "pa": {
+      "stem": "ਬੁੱਢਾ ਨਾਲਾ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਪਟਿਆਲਾ",
+        "ਲੁਧਿਆਣਾ",
+        "ਜਲੰਧਰ"
+      ],
+      "explanation": "ਬੁੱਢਾ ਨਾਲਾ ਲੁਧਿਆਣੇ ਵਿੱਚੋਂ ਲੰਘ ਕੇ ਸਤਲੁਜ ਵਿੱਚ ਮਿਲਦਾ ਹੈ। ਸ਼ਹਿਰ ਦੀ ਸਿੱਧਵਾਂ ਨਹਿਰ ਇਸ ਤੋਂ ਵੱਖਰੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 404,
+    "ql": 24,
+    "difficulty": "Easy",
+    "sources": [
+      "la",
+      "west"
+    ],
+    "aliases": [
+      "023"
+    ],
+    "en": {
+      "stem": "On which river is Lahore situated?",
+      "options": [
+        "Chenab",
+        "Beas",
+        "Jhelum",
+        "Ravi"
+      ],
+      "explanation": "Lahore stands on the Ravi in Pakistan. Farther downstream the Ravi joins the Chenab."
+    },
+    "hi": {
+      "stem": "लाहौर किस नदी के किनारे बसा है?",
+      "options": [
+        "चिनाब",
+        "ब्यास",
+        "झेलम",
+        "रावी"
+      ],
+      "explanation": "लाहौर पाकिस्तान में रावी के किनारे है। आगे रावी चिनाब से मिलती है।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਕਿਹੜੇ ਦਰਿਆ ਕੰਢੇ ਵੱਸਿਆ ਹੈ?",
+      "options": [
+        "ਚਨਾਬ",
+        "ਬਿਆਸ",
+        "ਜੇਹਲਮ",
+        "ਰਾਵੀ"
+      ],
+      "explanation": "ਲਾਹੌਰ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਰਾਵੀ ਕੰਢੇ ਹੈ। ਅੱਗੇ ਜਾ ਕੇ ਰਾਵੀ ਚਨਾਬ ਵਿੱਚ ਮਿਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 405,
+    "ql": 24,
+    "difficulty": "Medium",
+    "sources": [
+      "ben",
+      "ci"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which stream in Doaba is also called the Western Bein?",
+      "options": [
+        "Chitti Bein",
+        "Kali Bein",
+        "Buddha Nullah",
+        "Chakki"
+      ],
+      "explanation": "The Western Bein is the Kali Bein. The Eastern Bein is the Chitti Bein, also called the White Bein."
+    },
+    "hi": {
+      "stem": "दोआबा की किस धारा को पश्चिमी बेईं भी कहते हैं?",
+      "options": [
+        "चिट्टी बेईं",
+        "काली बेईं",
+        "बुड्ढा नाला",
+        "चक्की"
+      ],
+      "explanation": "पश्चिमी बेईं काली बेईं है। पूर्वी बेईं को चिट्टी या सफ़ेद बेईं कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਦੁਆਬੇ ਦੀ ਕਿਹੜੀ ਧਾਰਾ ਨੂੰ ਪੱਛਮੀ ਵੇਈਂ ਵੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਚਿੱਟੀ ਵੇਈਂ",
+        "ਕਾਲੀ ਵੇਈਂ",
+        "ਬੁੱਢਾ ਨਾਲਾ",
+        "ਚੱਕੀ"
+      ],
+      "explanation": "ਪੱਛਮੀ ਵੇਈਂ ਕਾਲੀ ਵੇਈਂ ਹੈ। ਪੂਰਬੀ ਵੇਈਂ ਨੂੰ ਚਿੱਟੀ ਵੇਈਂ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 406,
+    "ql": 24,
+    "difficulty": "Hard",
+    "sources": [
+      "ben"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In which district does the Kali Bein originate near Terkiana in Mukerian tehsil?",
+      "options": [
+        "Hoshiarpur",
+        "Jalandhar",
+        "Kapurthala",
+        "Shaheed Bhagat Singh Nagar"
+      ],
+      "explanation": "Terkiana lies in Hoshiarpur district. The Kali Bein later passes through the Kapurthala area."
+    },
+    "hi": {
+      "stem": "मुकेरियाँ तहसील के तेरकियाना के पास काली बेईं किस ज़िले में निकलती है?",
+      "options": [
+        "होशियारपुर",
+        "जालंधर",
+        "कपूरथला",
+        "शहीद भगत सिंह नगर"
+      ],
+      "explanation": "तेरकियाना होशियारपुर ज़िले में है। काली बेईं आगे कपूरथला क्षेत्र से होकर बहती है।"
+    },
+    "pa": {
+      "stem": "ਮੁਕੇਰੀਆਂ ਤਹਿਸੀਲ ਦੇ ਤੇਰਕਿਆਣਾ ਨੇੜੇ ਕਾਲੀ ਵੇਈਂ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚੋਂ ਨਿਕਲਦੀ ਹੈ?",
+      "options": [
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਜਲੰਧਰ",
+        "ਕਪੂਰਥਲਾ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ"
+      ],
+      "explanation": "ਤੇਰਕਿਆਣਾ ਹੁਸ਼ਿਆਰਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਕਾਲੀ ਵੇਈਂ ਅੱਗੇ ਕਪੂਰਥਲੇ ਦੇ ਇਲਾਕੇ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 407,
+    "ql": 24,
+    "difficulty": "Medium",
+    "sources": [
+      "kali",
+      "c2"
+    ],
+    "aliases": [
+      "GAP-1275"
+    ],
+    "en": {
+      "stem": "Which rivers receive the Kali Bein and Chitti Bein, respectively?",
+      "options": [
+        "Beas and Ravi",
+        "Ravi and Sutlej",
+        "Beas and Sutlej",
+        "Sutlej and Beas"
+      ],
+      "explanation": "The Kali Bein flows to the Beas near Harike. The Chitti Bein drains into the Sutlej on the other side of Doaba."
+    },
+    "hi": {
+      "stem": "काली बेईं और चिट्टी बेईं क्रमशः किन नदियों में मिलती हैं?",
+      "options": [
+        "ब्यास और रावी",
+        "रावी और सतलुज",
+        "ब्यास और सतलुज",
+        "सतलुज और ब्यास"
+      ],
+      "explanation": "काली बेईं हरिके के पास ब्यास में मिलती है। दोआबा के दूसरी ओर चिट्टी बेईं सतलुज में मिलती है।"
+    },
+    "pa": {
+      "stem": "ਕਾਲੀ ਵੇਈਂ ਤੇ ਚਿੱਟੀ ਵੇਈਂ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਦਰਿਆਵਾਂ ਵਿੱਚ ਮਿਲਦੀਆਂ ਹਨ?",
+      "options": [
+        "ਬਿਆਸ ਤੇ ਰਾਵੀ",
+        "ਰਾਵੀ ਤੇ ਸਤਲੁਜ",
+        "ਬਿਆਸ ਤੇ ਸਤਲੁਜ",
+        "ਸਤਲੁਜ ਤੇ ਬਿਆਸ"
+      ],
+      "explanation": "ਕਾਲੀ ਵੇਈਂ ਹਰੀਕੇ ਨੇੜੇ ਬਿਆਸ ਵਿੱਚ ਮਿਲਦੀ ਹੈ। ਦੁਆਬੇ ਦੇ ਦੂਜੇ ਪਾਸੇ ਚਿੱਟੀ ਵੇਈਂ ਸਤਲੁਜ ਵਿੱਚ ਮਿਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 408,
+    "ql": 24,
+    "difficulty": "Hard",
+    "sources": [
+      "kas"
+    ],
+    "aliases": [
+      "GAP-037"
+    ],
+    "en": {
+      "stem": "Which river does the permanent Kasowal bridge built by the Border Roads Organisation cross?",
+      "options": [
+        "Ravi",
+        "Sutlej",
+        "Beas",
+        "Ghaggar"
+      ],
+      "explanation": "The bridge crosses the Ravi. It replaced a seasonal pontoon crossing that had to be removed before the monsoon."
+    },
+    "hi": {
+      "stem": "सीमा सड़क संगठन का बनाया कसोवाल का स्थायी पुल किस नदी पर है?",
+      "options": [
+        "रावी",
+        "सतलुज",
+        "ब्यास",
+        "घग्गर"
+      ],
+      "explanation": "यह पुल रावी पर बना है। पहले यहाँ पीपों का पुल था जिसे मानसून से पहले हटाना पड़ता था।"
+    },
+    "pa": {
+      "stem": "ਸੀਮਾ ਸੜਕ ਸੰਗਠਨ ਵੱਲੋਂ ਬਣਾਇਆ ਕੱਸੋਵਾਲ ਦਾ ਪੱਕਾ ਪੁਲ ਕਿਹੜੇ ਦਰਿਆ ਉੱਤੇ ਹੈ?",
+      "options": [
+        "ਰਾਵੀ",
+        "ਸਤਲੁਜ",
+        "ਬਿਆਸ",
+        "ਘੱਗਰ"
+      ],
+      "explanation": "ਇਹ ਪੁਲ ਰਾਵੀ ਉੱਤੇ ਬਣਿਆ ਹੈ। ਪਹਿਲਾਂ ਇੱਥੇ ਪਿੱਪਿਆਂ ਦਾ ਪੁਲ ਸੀ ਜੋ ਮੌਨਸੂਨ ਤੋਂ ਪਹਿਲਾਂ ਹਟਾਉਣਾ ਪੈਂਦਾ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 409,
+    "ql": 24,
+    "difficulty": "Hard",
+    "sources": [
+      "kap"
+    ],
+    "aliases": [
+      "GAP-015"
+    ],
+    "en": {
+      "stem": "In which Punjab village was construction of the Sutlej–Yamuna Link canal inaugurated in April 1982?",
+      "options": [
+        "Nangal",
+        "Madhopur",
+        "Harike",
+        "Kapuri"
+      ],
+      "explanation": "Indira Gandhi inaugurated the work on 8 April 1982 at Kapuri village in Patiala district."
+    },
+    "hi": {
+      "stem": "अप्रैल 1982 में सतलुज–यमुना लिंक नहर के निर्माण का उद्घाटन पंजाब के किस गाँव में हुआ था?",
+      "options": [
+        "नंगल",
+        "माधोपुर",
+        "हरिके",
+        "कपूरी"
+      ],
+      "explanation": "इंदिरा गांधी ने 8 अप्रैल 1982 को पटियाला ज़िले के कपूरी गाँव में निर्माण कार्य का उद्घाटन किया था।"
+    },
+    "pa": {
+      "stem": "ਅਪ੍ਰੈਲ 1982 ਵਿੱਚ ਸਤਲੁਜ–ਯਮੁਨਾ ਲਿੰਕ ਨਹਿਰ ਦੀ ਉਸਾਰੀ ਦਾ ਉਦਘਾਟਨ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਪਿੰਡ ਵਿੱਚ ਹੋਇਆ ਸੀ?",
+      "options": [
+        "ਨੰਗਲ",
+        "ਮਾਧੋਪੁਰ",
+        "ਹਰੀਕੇ",
+        "ਕਪੂਰੀ"
+      ],
+      "explanation": "ਇੰਦਰਾ ਗਾਂਧੀ ਨੇ 8 ਅਪ੍ਰੈਲ 1982 ਨੂੰ ਪਟਿਆਲਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਕਪੂਰੀ ਪਿੰਡ ਵਿੱਚ ਉਸਾਰੀ ਦੇ ਕੰਮ ਦਾ ਉਦਘਾਟਨ ਕੀਤਾ ਸੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 410,
+    "ql": 24,
+    "difficulty": "Medium",
+    "sources": [
+      "ben",
+      "bud2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which towns lie on the Kali Bein and the Buddha Nullah, respectively?",
+      "options": [
+        "Ludhiana and Sultanpur Lodhi",
+        "Sultanpur Lodhi and Ludhiana",
+        "Sultanpur Lodhi and Amritsar",
+        "Jalandhar and Ludhiana"
+      ],
+      "explanation": "Sultanpur Lodhi stands on the Kali Bein in Doaba. Ludhiana lies on the route of the Buddha Nullah in Malwa."
+    },
+    "hi": {
+      "stem": "काली बेईं और बुड्ढा नाला क्रमशः किन शहरों से गुज़रते हैं?",
+      "options": [
+        "लुधियाना और सुल्तानपुर लोधी",
+        "सुल्तानपुर लोधी और लुधियाना",
+        "सुल्तानपुर लोधी और अमृतसर",
+        "जालंधर और लुधियाना"
+      ],
+      "explanation": "दोआबा का सुल्तानपुर लोधी काली बेईं के किनारे है। मालवा के लुधियाना से बुड्ढा नाला बहता है।"
+    },
+    "pa": {
+      "stem": "ਕਾਲੀ ਵੇਈਂ ਤੇ ਬੁੱਢਾ ਨਾਲਾ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਸ਼ਹਿਰਾਂ ਵਿੱਚੋਂ ਲੰਘਦੇ ਹਨ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ ਤੇ ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ",
+        "ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ ਤੇ ਲੁਧਿਆਣਾ",
+        "ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ ਤੇ ਅੰਮ੍ਰਿਤਸਰ",
+        "ਜਲੰਧਰ ਤੇ ਲੁਧਿਆਣਾ"
+      ],
+      "explanation": "ਦੁਆਬੇ ਦਾ ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ ਕਾਲੀ ਵੇਈਂ ਕੰਢੇ ਹੈ। ਮਾਲਵੇ ਦੇ ਲੁਧਿਆਣੇ ਵਿੱਚੋਂ ਬੁੱਢਾ ਨਾਲਾ ਲੰਘਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 411,
+    "ql": 24,
+    "difficulty": "Hard",
+    "sources": [
+      "ben",
+      "bud2",
+      "kas",
+      "la",
+      "ci",
+      "c2",
+      "kali"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the places with the watercourses that pass through or near them.\nA. Sultanpur Lodhi\nB. Ludhiana\nC. Lahore\nD. Jalandhar district\n\n1. Kali Bein\n2. Chitti Bein\n3. Buddha Nullah\n4. Ravi",
+      "options": [
+        "A–2  B–4  C–3  D–1",
+        "A–4  B–2  C–1  D–3",
+        "A–1  B–3  C–4  D–2",
+        "A–3  B–4  C–2  D–1"
+      ],
+      "explanation": "The correct matches are Sultanpur Lodhi — Kali Bein, Ludhiana — Buddha Nullah, Lahore — Ravi, Jalandhar — Chitti Bein. The Kali Bein is the western stream of Doaba and the Chitti Bein is the eastern one."
+    },
+    "hi": {
+      "stem": "हर स्थान का उससे या उसके पास से बहने वाली जलधारा से मिलान कीजिए।\nA. सुल्तानपुर लोधी\nB. लुधियाना\nC. लाहौर\nD. जालंधर ज़िला\n\n1. काली बेईं\n2. चिट्टी बेईं\n3. बुड्ढा नाला\n4. रावी",
+      "options": [
+        "A–2  B–4  C–3  D–1",
+        "A–4  B–2  C–1  D–3",
+        "A–1  B–3  C–4  D–2",
+        "A–3  B–4  C–2  D–1"
+      ],
+      "explanation": "सही जोड़ियाँ हैं सुल्तानपुर लोधी — काली बेईं, लुधियाना — बुड्ढा नाला, लाहौर — रावी, जालंधर — चिट्टी बेईं। काली बेईं दोआबा की पश्चिमी धारा है और चिट्टी बेईं पूर्वी धारा है।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਥਾਂ ਨੂੰ ਉਸ ਵਿੱਚੋਂ ਜਾਂ ਉਸ ਨੇੜਿਓਂ ਵਗਦੀ ਧਾਰਾ ਨਾਲ ਮਿਲਾਓ।\nA. ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ\nB. ਲੁਧਿਆਣਾ\nC. ਲਾਹੌਰ\nD. ਜਲੰਧਰ ਜ਼ਿਲ੍ਹਾ\n\n1. ਕਾਲੀ ਵੇਈਂ\n2. ਚਿੱਟੀ ਵੇਈਂ\n3. ਬੁੱਢਾ ਨਾਲਾ\n4. ਰਾਵੀ",
+      "options": [
+        "A–2  B–4  C–3  D–1",
+        "A–4  B–2  C–1  D–3",
+        "A–1  B–3  C–4  D–2",
+        "A–3  B–4  C–2  D–1"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ — ਕਾਲੀ ਵੇਈਂ, ਲੁਧਿਆਣਾ — ਬੁੱਢਾ ਨਾਲਾ, ਲਾਹੌਰ — ਰਾਵੀ, ਜਲੰਧਰ — ਚਿੱਟੀ ਵੇਈਂ। ਕਾਲੀ ਵੇਈਂ ਦੁਆਬੇ ਦੀ ਪੱਛਮੀ ਧਾਰਾ ਹੈ ਤੇ ਚਿੱਟੀ ਵੇਈਂ ਪੂਰਬੀ ਧਾਰਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 501,
+    "ql": 25,
+    "difficulty": "Easy",
+    "sources": [
+      "doab"
+    ],
+    "aliases": [
+      "025"
+    ],
+    "en": {
+      "stem": "What does the term ‘doab’ mean in the geography of Punjab?",
+      "options": [
+        "River bend",
+        "Land between two rivers",
+        "River confluence",
+        "River mouth"
+      ],
+      "explanation": "A doab is the tract between two rivers. Their meeting point is the confluence, which is only one point on its boundary."
+    },
+    "hi": {
+      "stem": "पंजाब के भूगोल में ‘दोआब’ किसे कहते हैं?",
+      "options": [
+        "नदी का मोड़",
+        "दो नदियों के बीच की भूमि",
+        "नदियों का संगम",
+        "नदी का मुहाना"
+      ],
+      "explanation": "दोआब दो नदियों के बीच की भूमि है। नदियों के मिलने की जगह को संगम कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਭੂਗੋਲ ਵਿੱਚ ‘ਦੁਆਬ’ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਦਰਿਆ ਦਾ ਮੋੜ",
+        "ਦੋ ਦਰਿਆਵਾਂ ਵਿਚਕਾਰਲੀ ਜ਼ਮੀਨ",
+        "ਦਰਿਆਵਾਂ ਦਾ ਸੰਗਮ",
+        "ਦਰਿਆ ਦਾ ਮੁਹਾਣਾ"
+      ],
+      "explanation": "ਦੁਆਬ ਦੋ ਦਰਿਆਵਾਂ ਵਿਚਕਾਰਲੀ ਜ਼ਮੀਨ ਹੈ। ਦਰਿਆਵਾਂ ਦੇ ਮਿਲਣ ਦੀ ਥਾਂ ਨੂੰ ਸੰਗਮ ਕਹਿੰਦੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 502,
+    "ql": 25,
+    "difficulty": "Easy",
+    "sources": [
+      "reg",
+      "doab",
+      "jdo"
+    ],
+    "aliases": [
+      "026",
+      "027",
+      "039"
+    ],
+    "en": {
+      "stem": "Which rivers bound Bist Doab?",
+      "options": [
+        "Sutlej and Beas",
+        "Beas and Ravi",
+        "Chenab and Jhelum",
+        "Ravi and Chenab"
+      ],
+      "explanation": "Bist Doab extends from the Sutlej to the Beas. West of the Beas, the next tract is Bari Doab."
+    },
+    "hi": {
+      "stem": "बिस्त दोआब की सीमाएँ कौन-सी नदियाँ बनाती हैं?",
+      "options": [
+        "सतलुज और ब्यास",
+        "ब्यास और रावी",
+        "चिनाब और झेलम",
+        "रावी और चिनाब"
+      ],
+      "explanation": "बिस्त दोआब सतलुज से ब्यास तक फैला है। ब्यास के पश्चिम में बारी दोआब है।"
+    },
+    "pa": {
+      "stem": "ਬਿਸਤ ਦੁਆਬ ਦੀਆਂ ਹੱਦਾਂ ਕਿਹੜੇ ਦਰਿਆ ਬਣਾਉਂਦੇ ਹਨ?",
+      "options": [
+        "ਸਤਲੁਜ ਤੇ ਬਿਆਸ",
+        "ਬਿਆਸ ਤੇ ਰਾਵੀ",
+        "ਚਨਾਬ ਤੇ ਜੇਹਲਮ",
+        "ਰਾਵੀ ਤੇ ਚਨਾਬ"
+      ],
+      "explanation": "ਬਿਸਤ ਦੁਆਬ ਸਤਲੁਜ ਤੋਂ ਬਿਆਸ ਤੱਕ ਹੈ। ਬਿਆਸ ਦੇ ਪੱਛਮ ਵੱਲ ਬਾਰੀ ਦੁਆਬ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 503,
+    "ql": 25,
+    "difficulty": "Easy",
+    "sources": [
+      "doab"
+    ],
+    "aliases": [
+      "028",
+      "CP003-Q105"
+    ],
+    "en": {
+      "stem": "Bari Doab lies between which two rivers?",
+      "options": [
+        "Ravi and Chenab",
+        "Sutlej and Beas",
+        "Beas and Ravi",
+        "Chenab and Jhelum"
+      ],
+      "explanation": "The Beas bounds Bari Doab on the east and the Ravi on the west. Amritsar lies within this tract."
+    },
+    "hi": {
+      "stem": "बारी दोआब किन दो नदियों के बीच है?",
+      "options": [
+        "रावी और चिनाब",
+        "सतलुज और ब्यास",
+        "ब्यास और रावी",
+        "चिनाब और झेलम"
+      ],
+      "explanation": "बारी दोआब के पूर्व में ब्यास और पश्चिम में रावी है। अमृतसर इसी क्षेत्र में है।"
+    },
+    "pa": {
+      "stem": "ਬਾਰੀ ਦੁਆਬ ਕਿਹੜੇ ਦੋ ਦਰਿਆਵਾਂ ਵਿਚਕਾਰ ਹੈ?",
+      "options": [
+        "ਰਾਵੀ ਤੇ ਚਨਾਬ",
+        "ਸਤਲੁਜ ਤੇ ਬਿਆਸ",
+        "ਬਿਆਸ ਤੇ ਰਾਵੀ",
+        "ਚਨਾਬ ਤੇ ਜੇਹਲਮ"
+      ],
+      "explanation": "ਬਾਰੀ ਦੁਆਬ ਦੇ ਪੂਰਬ ਵੱਲ ਬਿਆਸ ਤੇ ਪੱਛਮ ਵੱਲ ਰਾਵੀ ਹੈ। ਅੰਮ੍ਰਿਤਸਰ ਇਸੇ ਇਲਾਕੇ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 504,
+    "ql": 25,
+    "difficulty": "Medium",
+    "sources": [
+      "doab",
+      "reg",
+      "jdo"
+    ],
+    "aliases": [
+      "029"
+    ],
+    "en": {
+      "stem": "Which two doabs have the Beas as a common boundary?",
+      "options": [
+        "Bari Doab and Rachna Doab",
+        "Chaj Doab and Sind Sagar Doab",
+        "Rachna Doab and Chaj Doab",
+        "Bist Doab and Bari Doab"
+      ],
+      "explanation": "Bist extends from the Sutlej to the Beas and Bari from the Beas to the Ravi. Both meet the Beas."
+    },
+    "hi": {
+      "stem": "किन दो दोआबों की साझा सीमा ब्यास बनाती है?",
+      "options": [
+        "बारी दोआब और रचना दोआब",
+        "चज दोआब और सिंध सागर दोआब",
+        "रचना दोआब और चज दोआब",
+        "बिस्त दोआब और बारी दोआब"
+      ],
+      "explanation": "बिस्त सतलुज से ब्यास तक और बारी ब्यास से रावी तक है। इस तरह ब्यास दोनों की साझा सीमा है।"
+    },
+    "pa": {
+      "stem": "ਬਿਆਸ ਕਿਹੜੇ ਦੋ ਦੁਆਬਾਂ ਦੀ ਸਾਂਝੀ ਹੱਦ ਬਣਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਬਾਰੀ ਦੁਆਬ ਤੇ ਰਚਨਾ ਦੁਆਬ",
+        "ਚੱਜ ਦੁਆਬ ਤੇ ਸਿੰਧ ਸਾਗਰ ਦੁਆਬ",
+        "ਰਚਨਾ ਦੁਆਬ ਤੇ ਚੱਜ ਦੁਆਬ",
+        "ਬਿਸਤ ਦੁਆਬ ਤੇ ਬਾਰੀ ਦੁਆਬ"
+      ],
+      "explanation": "ਬਿਸਤ ਸਤਲੁਜ ਤੋਂ ਬਿਆਸ ਤੱਕ ਤੇ ਬਾਰੀ ਬਿਆਸ ਤੋਂ ਰਾਵੀ ਤੱਕ ਹੈ। ਇਸ ਤਰ੍ਹਾਂ ਬਿਆਸ ਦੋਵਾਂ ਦੀ ਸਾਂਝੀ ਹੱਦ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 505,
+    "ql": 25,
+    "difficulty": "Medium",
+    "sources": [
+      "am"
+    ],
+    "aliases": [
+      "037"
+    ],
+    "en": {
+      "stem": "In which doab is Amritsar situated?",
+      "options": [
+        "Chaj Doab",
+        "Bari Doab",
+        "Rachna Doab",
+        "Bist Doab"
+      ],
+      "explanation": "Amritsar lies between the Ravi and the Beas. This part of Bari Doab is also known as Upper Bari Doab."
+    },
+    "hi": {
+      "stem": "अमृतसर किस दोआब में है?",
+      "options": [
+        "चज दोआब",
+        "बारी दोआब",
+        "रचना दोआब",
+        "बिस्त दोआब"
+      ],
+      "explanation": "अमृतसर रावी और ब्यास के बीच है। बारी दोआब के इस हिस्से को ऊपरी बारी दोआब कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਕਿਹੜੇ ਦੁਆਬ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਚੱਜ ਦੁਆਬ",
+        "ਬਾਰੀ ਦੁਆਬ",
+        "ਰਚਨਾ ਦੁਆਬ",
+        "ਬਿਸਤ ਦੁਆਬ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਰਾਵੀ ਤੇ ਬਿਆਸ ਵਿਚਕਾਰ ਹੈ। ਬਾਰੀ ਦੁਆਬ ਦੇ ਇਸ ਹਿੱਸੇ ਨੂੰ ਉੱਪਰਲਾ ਬਾਰੀ ਦੁਆਬ ਕਹਿੰਦੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 506,
+    "ql": 25,
+    "difficulty": "Medium",
+    "sources": [
+      "ci"
+    ],
+    "aliases": [
+      "038"
+    ],
+    "en": {
+      "stem": "Which doab takes its alternative name from Jalandhar city?",
+      "options": [
+        "Bist Doab",
+        "Chaj Doab",
+        "Bari Doab",
+        "Rachna Doab"
+      ],
+      "explanation": "The Jalandhar Doab is also called Bist Doab. It lies between the Beas and Sutlej."
+    },
+    "hi": {
+      "stem": "किस दोआब का दूसरा नाम जालंधर शहर के नाम पर है?",
+      "options": [
+        "बिस्त दोआब",
+        "चज दोआब",
+        "बारी दोआब",
+        "रचना दोआब"
+      ],
+      "explanation": "जालंधर दोआब को बिस्त दोआब भी कहते हैं। यह ब्यास और सतलुज के बीच है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਦੁਆਬ ਦਾ ਦੂਜਾ ਨਾਂ ਜਲੰਧਰ ਸ਼ਹਿਰ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ?",
+      "options": [
+        "ਬਿਸਤ ਦੁਆਬ",
+        "ਚੱਜ ਦੁਆਬ",
+        "ਬਾਰੀ ਦੁਆਬ",
+        "ਰਚਨਾ ਦੁਆਬ"
+      ],
+      "explanation": "ਜਲੰਧਰ ਦੁਆਬ ਨੂੰ ਬਿਸਤ ਦੁਆਬ ਵੀ ਕਹਿੰਦੇ ਹਨ। ਇਹ ਬਿਆਸ ਤੇ ਸਤਲੁਜ ਵਿਚਕਾਰ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 507,
+    "ql": 25,
+    "difficulty": "Hard",
+    "sources": [
+      "doab",
+      "ci",
+      "jdo"
+    ],
+    "aliases": [
+      "030"
+    ],
+    "en": {
+      "stem": "Starting at the Sutlej, in what order do the doabs occur westwards up to the Jhelum?",
+      "options": [
+        "Chaj Doab → Rachna Doab → Bari Doab → Bist Doab",
+        "Bist Doab → Rachna Doab → Bari Doab → Chaj Doab",
+        "Bari Doab → Bist Doab → Rachna Doab → Chaj Doab",
+        "Bist Doab → Bari Doab → Rachna Doab → Chaj Doab"
+      ],
+      "explanation": "The successive boundaries are the Sutlej, Beas, Ravi, Chenab and Jhelum. The four intervening tracts are Bist, Bari, Rachna and Chaj."
+    },
+    "hi": {
+      "stem": "सतलुज से पश्चिम की ओर झेलम तक दोआब किस क्रम में आते हैं?",
+      "options": [
+        "चज दोआब → रचना दोआब → बारी दोआब → बिस्त दोआब",
+        "बिस्त दोआब → रचना दोआब → बारी दोआब → चज दोआब",
+        "बारी दोआब → बिस्त दोआब → रचना दोआब → चज दोआब",
+        "बिस्त दोआब → बारी दोआब → रचना दोआब → चज दोआब"
+      ],
+      "explanation": "क्रम से सतलुज, ब्यास, रावी, चिनाब और झेलम आती हैं। इनके बीच क्रमशः बिस्त, बारी, रचना और चज दोआब हैं।"
+    },
+    "pa": {
+      "stem": "ਸਤਲੁਜ ਤੋਂ ਪੱਛਮ ਵੱਲ ਜੇਹਲਮ ਤੱਕ ਦੁਆਬ ਕਿਸ ਕ੍ਰਮ ਵਿੱਚ ਆਉਂਦੇ ਹਨ?",
+      "options": [
+        "ਚੱਜ ਦੁਆਬ → ਰਚਨਾ ਦੁਆਬ → ਬਾਰੀ ਦੁਆਬ → ਬਿਸਤ ਦੁਆਬ",
+        "ਬਿਸਤ ਦੁਆਬ → ਰਚਨਾ ਦੁਆਬ → ਬਾਰੀ ਦੁਆਬ → ਚੱਜ ਦੁਆਬ",
+        "ਬਾਰੀ ਦੁਆਬ → ਬਿਸਤ ਦੁਆਬ → ਰਚਨਾ ਦੁਆਬ → ਚੱਜ ਦੁਆਬ",
+        "ਬਿਸਤ ਦੁਆਬ → ਬਾਰੀ ਦੁਆਬ → ਰਚਨਾ ਦੁਆਬ → ਚੱਜ ਦੁਆਬ"
+      ],
+      "explanation": "ਤਰਤੀਬ ਨਾਲ ਸਤਲੁਜ, ਬਿਆਸ, ਰਾਵੀ, ਚਨਾਬ ਤੇ ਜੇਹਲਮ ਆਉਂਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਵਿਚਕਾਰ ਕ੍ਰਮਵਾਰ ਬਿਸਤ, ਬਾਰੀ, ਰਚਨਾ ਤੇ ਚੱਜ ਦੁਆਬ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 508,
+    "ql": 25,
+    "difficulty": "Hard",
+    "sources": [
+      "doab",
+      "ci",
+      "jdo"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Moving west from Bari Doab into Rachna and then Chaj, which rivers are crossed in order?",
+      "options": [
+        "Sutlej and Beas",
+        "Chenab and Jhelum",
+        "Ravi and Chenab",
+        "Beas and Ravi"
+      ],
+      "explanation": "The Ravi separates Bari from Rachna. The Chenab separates Rachna from Chaj."
+    },
+    "hi": {
+      "stem": "बारी दोआब से पश्चिम में रचना और फिर चज में जाने पर क्रम से कौन-सी नदियाँ पार करनी होंगी?",
+      "options": [
+        "सतलुज और ब्यास",
+        "चिनाब और झेलम",
+        "रावी और चिनाब",
+        "ब्यास और रावी"
+      ],
+      "explanation": "रावी बारी को रचना से अलग करती है। आगे चिनाब रचना को चज से अलग करती है।"
+    },
+    "pa": {
+      "stem": "ਬਾਰੀ ਦੁਆਬ ਤੋਂ ਪੱਛਮ ਵੱਲ ਰਚਨਾ ਤੇ ਫਿਰ ਚੱਜ ਵਿੱਚ ਜਾਂਦਿਆਂ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਦਰਿਆ ਪਾਰ ਕਰਨੇ ਪੈਣਗੇ?",
+      "options": [
+        "ਸਤਲੁਜ ਤੇ ਬਿਆਸ",
+        "ਚਨਾਬ ਤੇ ਜੇਹਲਮ",
+        "ਰਾਵੀ ਤੇ ਚਨਾਬ",
+        "ਬਿਆਸ ਤੇ ਰਾਵੀ"
+      ],
+      "explanation": "ਰਾਵੀ ਬਾਰੀ ਨੂੰ ਰਚਨਾ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ। ਅੱਗੇ ਚਨਾਬ ਰਚਨਾ ਨੂੰ ਚੱਜ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 509,
+    "ql": 25,
+    "difficulty": "Medium",
+    "sources": [
+      "ci",
+      "am",
+      "jdo"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which pair has its first city in Bari Doab and its second in Bist Doab?",
+      "options": [
+        "Jalandhar and Hoshiarpur",
+        "Amritsar and Gurdaspur",
+        "Amritsar and Jalandhar",
+        "Kapurthala and Jalandhar"
+      ],
+      "explanation": "Amritsar is on the Bari side of the Beas. Jalandhar is across the river on the Bist side."
+    },
+    "hi": {
+      "stem": "किस जोड़ी का पहला शहर बारी दोआब में और दूसरा बिस्त दोआब में है?",
+      "options": [
+        "जालंधर और होशियारपुर",
+        "अमृतसर और गुरदासपुर",
+        "अमृतसर और जालंधर",
+        "कपूरथला और जालंधर"
+      ],
+      "explanation": "अमृतसर ब्यास के पश्चिम में बारी दोआब में है। नदी के पूर्व में जालंधर बिस्त दोआब में है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਜੋੜੀ ਦਾ ਪਹਿਲਾ ਸ਼ਹਿਰ ਬਾਰੀ ਦੁਆਬ ਵਿੱਚ ਤੇ ਦੂਜਾ ਬਿਸਤ ਦੁਆਬ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਜਲੰਧਰ ਤੇ ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਗੁਰਦਾਸਪੁਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਜਲੰਧਰ",
+        "ਕਪੂਰਥਲਾ ਤੇ ਜਲੰਧਰ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਬਿਆਸ ਦੇ ਬਾਰੀ ਦੁਆਬ ਵਾਲੇ ਪਾਸੇ ਹੈ। ਦਰਿਆ ਪਾਰ ਜਲੰਧਰ ਬਿਸਤ ਦੁਆਬ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 510,
+    "ql": 25,
+    "difficulty": "Hard",
+    "sources": [
+      "am",
+      "rv",
+      "la",
+      "fais",
+      "ci"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which two cities on opposite sides of the India–Pakistan border both lie in Bari Doab?",
+      "options": [
+        "Jalandhar and Lahore",
+        "Amritsar and Lahore",
+        "Amritsar and Faisalabad",
+        "Jalandhar and Faisalabad"
+      ],
+      "explanation": "Amritsar and Lahore are both in Bari Doab. Jalandhar lies in Bist and Faisalabad in Rachna."
+    },
+    "hi": {
+      "stem": "भारत–पाकिस्तान सीमा के अलग-अलग ओर बसे कौन-से दो शहर बारी दोआब में हैं?",
+      "options": [
+        "जालंधर और लाहौर",
+        "अमृतसर और लाहौर",
+        "अमृतसर और फ़ैसलाबाद",
+        "जालंधर और फ़ैसलाबाद"
+      ],
+      "explanation": "अमृतसर और लाहौर बारी दोआब में हैं। जालंधर बिस्त और फ़ैसलाबाद रचना में है।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ–ਪਾਕਿਸਤਾਨ ਹੱਦ ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਵੱਸੇ ਕਿਹੜੇ ਦੋ ਸ਼ਹਿਰ ਬਾਰੀ ਦੁਆਬ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਜਲੰਧਰ ਤੇ ਲਾਹੌਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਲਾਹੌਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਫ਼ੈਸਲਾਬਾਦ",
+        "ਜਲੰਧਰ ਤੇ ਫ਼ੈਸਲਾਬਾਦ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਲਾਹੌਰ ਬਾਰੀ ਦੁਆਬ ਵਿੱਚ ਹਨ। ਜਲੰਧਰ ਬਿਸਤ ਵਿੱਚ ਤੇ ਫ਼ੈਸਲਾਬਾਦ ਰਚਨਾ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 511,
+    "ql": 25,
+    "difficulty": "Hard",
+    "sources": [
+      "doab",
+      "ci",
+      "jdo"
+    ],
+    "aliases": [
+      "029"
+    ],
+    "en": {
+      "stem": "I. Bist and Bari share a boundary river.\nII. Bist and Rachna also share a boundary river.\nWhich statements are correct?",
+      "options": [
+        "Both I and II",
+        "II only",
+        "Neither I nor II",
+        "I only"
+      ],
+      "explanation": "The Beas separates Bist and Bari. Bari lies between Bist and Rachna, so those two have no common river boundary."
+    },
+    "hi": {
+      "stem": "I. बिस्त और बारी की एक सीमा नदी साझा है।\nII. बिस्त और रचना की भी एक सीमा नदी साझा है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "I और II दोनों",
+        "केवल II",
+        "न I, न II",
+        "केवल I"
+      ],
+      "explanation": "ब्यास बिस्त और बारी को अलग करती है। बिस्त और रचना के बीच बारी है, इसलिए दोनों की सीमा साझा नहीं है।"
+    },
+    "pa": {
+      "stem": "I. ਬਿਸਤ ਤੇ ਬਾਰੀ ਦੀ ਇੱਕ ਹੱਦ ਇੱਕੋ ਦਰਿਆ ਬਣਾਉਂਦਾ ਹੈ।\nII. ਬਿਸਤ ਤੇ ਰਚਨਾ ਦੀ ਵੀ ਇੱਕ ਹੱਦ ਇੱਕੋ ਦਰਿਆ ਬਣਾਉਂਦਾ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II",
+        "ਨਾ I ਤੇ ਨਾ II",
+        "ਸਿਰਫ਼ I"
+      ],
+      "explanation": "ਬਿਆਸ ਬਿਸਤ ਤੇ ਬਾਰੀ ਨੂੰ ਵੱਖ ਕਰਦਾ ਹੈ। ਬਿਸਤ ਤੇ ਰਚਨਾ ਵਿਚਕਾਰ ਬਾਰੀ ਹੈ, ਇਸ ਲਈ ਦੋਵਾਂ ਦੀ ਕੋਈ ਸਾਂਝੀ ਹੱਦ ਨਹੀਂ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 601,
+    "ql": 26,
+    "difficulty": "Easy",
+    "sources": [
+      "doab"
+    ],
+    "aliases": [
+      "032",
+      "036"
+    ],
+    "en": {
+      "stem": "Which river pair bounds Chaj Doab?",
+      "options": [
+        "Ravi and Chenab",
+        "Jhelum and Indus",
+        "Chenab and Jhelum",
+        "Beas and Ravi"
+      ],
+      "explanation": "Chaj lies between the Chenab and Jhelum. The Chenab separates it from Rachna, and the Jhelum from Sind Sagar."
+    },
+    "hi": {
+      "stem": "चज दोआब किन दो नदियों के बीच है?",
+      "options": [
+        "रावी और चिनाब",
+        "झेलम और सिंधु",
+        "चिनाब और झेलम",
+        "ब्यास और रावी"
+      ],
+      "explanation": "चज चिनाब और झेलम के बीच है। चिनाब इसे रचना से और झेलम सिंध सागर से अलग करती है।"
+    },
+    "pa": {
+      "stem": "ਚੱਜ ਦੁਆਬ ਕਿਹੜੇ ਦੋ ਦਰਿਆਵਾਂ ਵਿਚਕਾਰ ਹੈ?",
+      "options": [
+        "ਰਾਵੀ ਤੇ ਚਨਾਬ",
+        "ਜੇਹਲਮ ਤੇ ਸਿੰਧ",
+        "ਚਨਾਬ ਤੇ ਜੇਹਲਮ",
+        "ਬਿਆਸ ਤੇ ਰਾਵੀ"
+      ],
+      "explanation": "ਚੱਜ ਚਨਾਬ ਤੇ ਜੇਹਲਮ ਵਿਚਕਾਰ ਹੈ। ਚਨਾਬ ਇਸ ਨੂੰ ਰਚਨਾ ਤੋਂ ਤੇ ਜੇਹਲਮ ਸਿੰਧ ਸਾਗਰ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 602,
+    "ql": 26,
+    "difficulty": "Easy",
+    "sources": [
+      "doab"
+    ],
+    "aliases": [
+      "033"
+    ],
+    "en": {
+      "stem": "Which rivers enclose Sind Sagar Doab?",
+      "options": [
+        "Beas and Ravi",
+        "Chenab and Jhelum",
+        "Ravi and Chenab",
+        "Jhelum and Indus"
+      ],
+      "explanation": "The Jhelum marks its eastern side and the Indus its western side. Chaj lies across the Jhelum."
+    },
+    "hi": {
+      "stem": "सिंध सागर दोआब किन नदियों से घिरा है?",
+      "options": [
+        "ब्यास और रावी",
+        "चिनाब और झेलम",
+        "रावी और चिनाब",
+        "झेलम और सिंधु"
+      ],
+      "explanation": "इसके पूर्व में झेलम और पश्चिम में सिंधु है। झेलम के पार चज दोआब है।"
+    },
+    "pa": {
+      "stem": "ਸਿੰਧ ਸਾਗਰ ਦੁਆਬ ਕਿਹੜੇ ਦਰਿਆਵਾਂ ਵਿਚਕਾਰ ਹੈ?",
+      "options": [
+        "ਬਿਆਸ ਤੇ ਰਾਵੀ",
+        "ਚਨਾਬ ਤੇ ਜੇਹਲਮ",
+        "ਰਾਵੀ ਤੇ ਚਨਾਬ",
+        "ਜੇਹਲਮ ਤੇ ਸਿੰਧ"
+      ],
+      "explanation": "ਇਸ ਦੇ ਪੂਰਬ ਵੱਲ ਜੇਹਲਮ ਤੇ ਪੱਛਮ ਵੱਲ ਸਿੰਧ ਹੈ। ਜੇਹਲਮ ਪਾਰ ਚੱਜ ਦੁਆਬ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 603,
+    "ql": 26,
+    "difficulty": "Medium",
+    "sources": [
+      "doab"
+    ],
+    "aliases": [
+      "032"
+    ],
+    "en": {
+      "stem": "Which doab lies between Rachna and Sind Sagar?",
+      "options": [
+        "Chaj Doab",
+        "Rachna Doab",
+        "Bari Doab",
+        "Sind Sagar Doab"
+      ],
+      "explanation": "West of Rachna the Chenab leads into Chaj. Crossing the Jhelum next takes one into Sind Sagar."
+    },
+    "hi": {
+      "stem": "रचना और सिंध सागर के बीच कौन-सा दोआब है?",
+      "options": [
+        "चज दोआब",
+        "रचना दोआब",
+        "बारी दोआब",
+        "सिंध सागर दोआब"
+      ],
+      "explanation": "रचना से पश्चिम में चिनाब पार करने पर चज आता है। आगे झेलम पार करने पर सिंध सागर आता है।"
+    },
+    "pa": {
+      "stem": "ਰਚਨਾ ਤੇ ਸਿੰਧ ਸਾਗਰ ਵਿਚਕਾਰ ਕਿਹੜਾ ਦੁਆਬ ਹੈ?",
+      "options": [
+        "ਚੱਜ ਦੁਆਬ",
+        "ਰਚਨਾ ਦੁਆਬ",
+        "ਬਾਰੀ ਦੁਆਬ",
+        "ਸਿੰਧ ਸਾਗਰ ਦੁਆਬ"
+      ],
+      "explanation": "ਰਚਨਾ ਤੋਂ ਪੱਛਮ ਵੱਲ ਚਨਾਬ ਪਾਰ ਕਰ ਕੇ ਚੱਜ ਆਉਂਦਾ ਹੈ। ਅੱਗੇ ਜੇਹਲਮ ਪਾਰ ਕਰ ਕੇ ਸਿੰਧ ਸਾਗਰ ਆਉਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 604,
+    "ql": 26,
+    "difficulty": "Medium",
+    "sources": [
+      "doab"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which pair of doabs shares the Chenab as a boundary?",
+      "options": [
+        "Bist Doab and Bari Doab",
+        "Rachna Doab and Chaj Doab",
+        "Chaj Doab and Sind Sagar Doab",
+        "Bari Doab and Rachna Doab"
+      ],
+      "explanation": "Rachna ends at the Chenab on its western side. Chaj starts there and extends to the Jhelum."
+    },
+    "hi": {
+      "stem": "किन दो दोआबों की साझा सीमा चिनाब है?",
+      "options": [
+        "बिस्त दोआब और बारी दोआब",
+        "रचना दोआब और चज दोआब",
+        "चज दोआब और सिंध सागर दोआब",
+        "बारी दोआब और रचना दोआब"
+      ],
+      "explanation": "पश्चिम में रचना की सीमा चिनाब है। यहाँ से चज झेलम तक फैला है।"
+    },
+    "pa": {
+      "stem": "ਚਨਾਬ ਕਿਹੜੇ ਦੋ ਦੁਆਬਾਂ ਦੀ ਸਾਂਝੀ ਹੱਦ ਹੈ?",
+      "options": [
+        "ਬਿਸਤ ਦੁਆਬ ਤੇ ਬਾਰੀ ਦੁਆਬ",
+        "ਰਚਨਾ ਦੁਆਬ ਤੇ ਚੱਜ ਦੁਆਬ",
+        "ਚੱਜ ਦੁਆਬ ਤੇ ਸਿੰਧ ਸਾਗਰ ਦੁਆਬ",
+        "ਬਾਰੀ ਦੁਆਬ ਤੇ ਰਚਨਾ ਦੁਆਬ"
+      ],
+      "explanation": "ਪੱਛਮ ਵੱਲ ਰਚਨਾ ਦੀ ਹੱਦ ਚਨਾਬ ਹੈ। ਇੱਥੋਂ ਚੱਜ ਜੇਹਲਮ ਤੱਕ ਫੈਲਿਆ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 605,
+    "ql": 26,
+    "difficulty": "Medium",
+    "sources": [
+      "doab"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "From Sind Sagar, which river must be crossed to enter Chaj directly?",
+      "options": [
+        "Ravi",
+        "Chenab",
+        "Jhelum",
+        "Indus"
+      ],
+      "explanation": "The common river is the Jhelum. The Indus forms the opposite boundary of Sind Sagar."
+    },
+    "hi": {
+      "stem": "सिंध सागर से सीधे चज दोआब में जाने के लिए कौन-सी नदी पार करनी होगी?",
+      "options": [
+        "रावी",
+        "चिनाब",
+        "झेलम",
+        "सिंधु"
+      ],
+      "explanation": "दोनों की साझा सीमा झेलम है। सिंधु सिंध सागर की दूसरी सीमा बनाती है।"
+    },
+    "pa": {
+      "stem": "ਸਿੰਧ ਸਾਗਰ ਤੋਂ ਸਿੱਧਾ ਚੱਜ ਦੁਆਬ ਵਿੱਚ ਜਾਣ ਲਈ ਕਿਹੜਾ ਦਰਿਆ ਪਾਰ ਕਰਨਾ ਪਵੇਗਾ?",
+      "options": [
+        "ਰਾਵੀ",
+        "ਚਨਾਬ",
+        "ਜੇਹਲਮ",
+        "ਸਿੰਧ"
+      ],
+      "explanation": "ਦੋਵਾਂ ਦੀ ਸਾਂਝੀ ਹੱਦ ਜੇਹਲਮ ਹੈ। ਸਿੰਧ ਸਾਗਰ ਦੀ ਦੂਜੀ ਹੱਦ ਸਿੰਧ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 606,
+    "ql": 26,
+    "difficulty": "Hard",
+    "sources": [
+      "doab"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "How many complete doabs lie between the Ravi and the Indus in the Punjab plains?",
+      "options": [
+        "Two",
+        "Four",
+        "One",
+        "Three"
+      ],
+      "explanation": "The Chenab and Jhelum divide this stretch into three tracts. From east to west these are Rachna, Chaj and Sind Sagar."
+    },
+    "hi": {
+      "stem": "पंजाब के मैदान में रावी और सिंधु के बीच कितने पूरे दोआब हैं?",
+      "options": [
+        "दो",
+        "चार",
+        "एक",
+        "तीन"
+      ],
+      "explanation": "चिनाब और झेलम इस क्षेत्र को तीन हिस्सों में बाँटती हैं। पूर्व से पश्चिम ये रचना, चज और सिंध सागर हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਰਾਵੀ ਤੇ ਸਿੰਧ ਵਿਚਕਾਰ ਕਿੰਨੇ ਪੂਰੇ ਦੁਆਬ ਹਨ?",
+      "options": [
+        "ਦੋ",
+        "ਚਾਰ",
+        "ਇੱਕ",
+        "ਤਿੰਨ"
+      ],
+      "explanation": "ਚਨਾਬ ਤੇ ਜੇਹਲਮ ਇਸ ਇਲਾਕੇ ਨੂੰ ਤਿੰਨ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਦੇ ਹਨ। ਪੂਰਬ ਤੋਂ ਪੱਛਮ ਵੱਲ ਇਹ ਰਚਨਾ, ਚੱਜ ਤੇ ਸਿੰਧ ਸਾਗਰ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 607,
+    "ql": 26,
+    "difficulty": "Hard",
+    "sources": [
+      "doab",
+      "bar"
+    ],
+    "aliases": [
+      "CP003-Q609"
+    ],
+    "en": {
+      "stem": "In which doab of historical Punjab would a map place Sandal Bar?",
+      "options": [
+        "Rachna Doab",
+        "Sind Sagar Doab",
+        "Bari Doab",
+        "Chaj Doab"
+      ],
+      "explanation": "Sandal Bar occupied part of the Rachna tract between the Ravi and Chenab. Chaj lies farther west beyond the Chenab."
+    },
+    "hi": {
+      "stem": "ऐतिहासिक पंजाब के मानचित्र में सांदल बार किस दोआब में आता है?",
+      "options": [
+        "रचना दोआब",
+        "सिंध सागर दोआब",
+        "बारी दोआब",
+        "चज दोआब"
+      ],
+      "explanation": "सांदल बार रावी और चिनाब के बीच रचना का हिस्सा था। चिनाब के पश्चिम में चज है।"
+    },
+    "pa": {
+      "stem": "ਇਤਿਹਾਸਕ ਪੰਜਾਬ ਦੇ ਨਕਸ਼ੇ ਉੱਤੇ ਸਾਂਦਲ ਬਾਰ ਕਿਹੜੇ ਦੁਆਬ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਰਚਨਾ ਦੁਆਬ",
+        "ਸਿੰਧ ਸਾਗਰ ਦੁਆਬ",
+        "ਬਾਰੀ ਦੁਆਬ",
+        "ਚੱਜ ਦੁਆਬ"
+      ],
+      "explanation": "ਸਾਂਦਲ ਬਾਰ ਰਾਵੀ ਤੇ ਚਨਾਬ ਵਿਚਕਾਰ ਰਚਨਾ ਦਾ ਹਿੱਸਾ ਸੀ। ਚਨਾਬ ਦੇ ਪੱਛਮ ਵੱਲ ਚੱਜ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 608,
+    "ql": 26,
+    "difficulty": "Hard",
+    "sources": [
+      "doab"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Travelling east from Sind Sagar to Bari Doab, in what order would one cross the intervening rivers?",
+      "options": [
+        "Ravi → Chenab → Jhelum",
+        "Jhelum → Chenab → Ravi",
+        "Chenab → Jhelum → Ravi",
+        "Jhelum → Ravi → Chenab"
+      ],
+      "explanation": "First cross the Jhelum into Chaj, then the Chenab into Rachna and finally the Ravi into Bari."
+    },
+    "hi": {
+      "stem": "सिंध सागर से पूर्व की ओर बारी दोआब तक बीच की नदियाँ किस क्रम में पार करनी होंगी?",
+      "options": [
+        "रावी → चिनाब → झेलम",
+        "झेलम → चिनाब → रावी",
+        "चिनाब → झेलम → रावी",
+        "झेलम → रावी → चिनाब"
+      ],
+      "explanation": "झेलम पार करने पर चज, चिनाब पार करने पर रचना और रावी पार करने पर बारी आता है।"
+    },
+    "pa": {
+      "stem": "ਸਿੰਧ ਸਾਗਰ ਤੋਂ ਪੂਰਬ ਵੱਲ ਬਾਰੀ ਦੁਆਬ ਤੱਕ ਵਿਚਕਾਰਲੇ ਦਰਿਆ ਕਿਸ ਕ੍ਰਮ ਵਿੱਚ ਪਾਰ ਕਰਨੇ ਪੈਣਗੇ?",
+      "options": [
+        "ਰਾਵੀ → ਚਨਾਬ → ਜੇਹਲਮ",
+        "ਜੇਹਲਮ → ਚਨਾਬ → ਰਾਵੀ",
+        "ਚਨਾਬ → ਜੇਹਲਮ → ਰਾਵੀ",
+        "ਜੇਹਲਮ → ਰਾਵੀ → ਚਨਾਬ"
+      ],
+      "explanation": "ਜੇਹਲਮ ਪਾਰ ਕਰ ਕੇ ਚੱਜ, ਚਨਾਬ ਪਾਰ ਕਰ ਕੇ ਰਚਨਾ ਤੇ ਰਾਵੀ ਪਾਰ ਕਰ ਕੇ ਬਾਰੀ ਆਉਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 609,
+    "ql": 26,
+    "difficulty": "Medium",
+    "sources": [
+      "fais"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Faisalabad, formerly Lyallpur, developed in which doab?",
+      "options": [
+        "Sind Sagar Doab",
+        "Chaj Doab",
+        "Rachna Doab",
+        "Bari Doab"
+      ],
+      "explanation": "Faisalabad developed between the Ravi and Chenab in Rachna Doab. Its former name was Lyallpur."
+    },
+    "hi": {
+      "stem": "पुराना लायलपुर, आज का फ़ैसलाबाद, किस दोआब में विकसित हुआ?",
+      "options": [
+        "सिंध सागर दोआब",
+        "चज दोआब",
+        "रचना दोआब",
+        "बारी दोआब"
+      ],
+      "explanation": "फ़ैसलाबाद रावी और चिनाब के बीच रचना दोआब में बसा। इसका पुराना नाम लायलपुर था।"
+    },
+    "pa": {
+      "stem": "ਪੁਰਾਣਾ ਲਾਇਲਪੁਰ, ਅੱਜ ਦਾ ਫ਼ੈਸਲਾਬਾਦ, ਕਿਹੜੇ ਦੁਆਬ ਵਿੱਚ ਵੱਸਿਆ?",
+      "options": [
+        "ਸਿੰਧ ਸਾਗਰ ਦੁਆਬ",
+        "ਚੱਜ ਦੁਆਬ",
+        "ਰਚਨਾ ਦੁਆਬ",
+        "ਬਾਰੀ ਦੁਆਬ"
+      ],
+      "explanation": "ਫ਼ੈਸਲਾਬਾਦ ਰਾਵੀ ਤੇ ਚਨਾਬ ਵਿਚਕਾਰ ਰਚਨਾ ਦੁਆਬ ਵਿੱਚ ਵੱਸਿਆ। ਇਸ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਲਾਇਲਪੁਰ ਸੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 610,
+    "ql": 26,
+    "difficulty": "Medium",
+    "sources": [
+      "tha",
+      "doab"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which doab contains the Thal Desert near the Potohar Plateau?",
+      "options": [
+        "Rachna Doab",
+        "Bari Doab",
+        "Chaj Doab",
+        "Sind Sagar Doab"
+      ],
+      "explanation": "The Thal Desert lies between the Indus and the Jhelum. This tract is Sind Sagar Doab."
+    },
+    "hi": {
+      "stem": "पोठोहार पठार के पास थल मरुस्थल किस दोआब में है?",
+      "options": [
+        "रचना दोआब",
+        "बारी दोआब",
+        "चज दोआब",
+        "सिंध सागर दोआब"
+      ],
+      "explanation": "थल मरुस्थल सिंधु और झेलम के बीच है। इस भूभाग को सिंध सागर दोआब कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੋਠੋਹਾਰ ਪਠਾਰ ਨੇੜੇ ਥਲ ਮਾਰੂਥਲ ਕਿਹੜੇ ਦੁਆਬ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਰਚਨਾ ਦੁਆਬ",
+        "ਬਾਰੀ ਦੁਆਬ",
+        "ਚੱਜ ਦੁਆਬ",
+        "ਸਿੰਧ ਸਾਗਰ ਦੁਆਬ"
+      ],
+      "explanation": "ਥਲ ਮਾਰੂਥਲ ਸਿੰਧ ਤੇ ਜੇਹਲਮ ਵਿਚਕਾਰ ਹੈ। ਇਸ ਇਲਾਕੇ ਨੂੰ ਸਿੰਧ ਸਾਗਰ ਦੁਆਬ ਕਹਿੰਦੇ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 701,
+    "ql": 27,
+    "difficulty": "Easy",
+    "sources": [
+      "vl"
+    ],
+    "aliases": [
+      "308"
+    ],
+    "en": {
+      "stem": "Which sequence follows the Jhelum downstream in Kashmir?",
+      "options": [
+        "Verinag → Srinagar → Wular → Baramulla",
+        "Baramulla → Wular → Srinagar → Verinag",
+        "Srinagar → Verinag → Baramulla → Wular",
+        "Verinag → Wular → Srinagar → Baramulla"
+      ],
+      "explanation": "The river rises at Verinag, crosses Srinagar and passes through Wular before it reaches Baramulla."
+    },
+    "hi": {
+      "stem": "कश्मीर में झेलम के बहाव की दिशा में सही क्रम क्या है?",
+      "options": [
+        "वेरीनाग → श्रीनगर → वुलर → बारामूला",
+        "बारामूला → वुलर → श्रीनगर → वेरीनाग",
+        "श्रीनगर → वेरीनाग → बारामूला → वुलर",
+        "वेरीनाग → वुलर → श्रीनगर → बारामूला"
+      ],
+      "explanation": "झेलम वेरीनाग से निकलकर श्रीनगर से गुज़रती है और वुलर झील के बाद बारामूला पहुँचती है।"
+    },
+    "pa": {
+      "stem": "ਕਸ਼ਮੀਰ ਵਿੱਚ ਜੇਹਲਮ ਦੇ ਵਹਾਅ ਮੁਤਾਬਕ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਵੇਰੀਨਾਗ → ਸ੍ਰੀਨਗਰ → ਵੁਲਰ → ਬਾਰਾਮੂਲਾ",
+        "ਬਾਰਾਮੂਲਾ → ਵੁਲਰ → ਸ੍ਰੀਨਗਰ → ਵੇਰੀਨਾਗ",
+        "ਸ੍ਰੀਨਗਰ → ਵੇਰੀਨਾਗ → ਬਾਰਾਮੂਲਾ → ਵੁਲਰ",
+        "ਵੇਰੀਨਾਗ → ਵੁਲਰ → ਸ੍ਰੀਨਗਰ → ਬਾਰਾਮੂਲਾ"
+      ],
+      "explanation": "ਜੇਹਲਮ ਵੇਰੀਨਾਗ ਤੋਂ ਨਿਕਲ ਕੇ ਸ੍ਰੀਨਗਰ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ ਤੇ ਵੁਲਰ ਝੀਲ ਤੋਂ ਬਾਅਦ ਬਾਰਾਮੂਲਾ ਪਹੁੰਚਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 702,
+    "ql": 27,
+    "difficulty": "Medium",
+    "sources": [
+      "nc",
+      "pun",
+      "har"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Starting near the India–Tibet border, which order follows the Sutlej downstream?",
+      "options": [
+        "Shipki La → Rupnagar → Nangal → Harike",
+        "Shipki La → Nangal → Rupnagar → Harike",
+        "Harike → Rupnagar → Nangal → Shipki La",
+        "Nangal → Shipki La → Harike → Rupnagar"
+      ],
+      "explanation": "The Sutlej enters India near Shipki La and Punjab near Nangal. It then passes Rupnagar before meeting the Beas at Harike."
+    },
+    "hi": {
+      "stem": "भारत–तिब्बत सीमा से सतलुज के बहाव की ओर जाने पर सही क्रम क्या है?",
+      "options": [
+        "शिपकी ला → रूपनगर → नंगल → हरिके",
+        "शिपकी ला → नंगल → रूपनगर → हरिके",
+        "हरिके → रूपनगर → नंगल → शिपकी ला",
+        "नंगल → शिपकी ला → हरिके → रूपनगर"
+      ],
+      "explanation": "सतलुज शिपकी ला के पास भारत और नंगल के पास पंजाब में आती है। फिर रूपनगर से आगे हरिके में ब्यास से मिलती है।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ–ਤਿੱਬਤ ਹੱਦ ਤੋਂ ਸਤਲੁਜ ਦੇ ਵਹਾਅ ਵੱਲ ਜਾਂਦਿਆਂ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਸ਼ਿਪਕੀ ਲਾ → ਰੂਪਨਗਰ → ਨੰਗਲ → ਹਰੀਕੇ",
+        "ਸ਼ਿਪਕੀ ਲਾ → ਨੰਗਲ → ਰੂਪਨਗਰ → ਹਰੀਕੇ",
+        "ਹਰੀਕੇ → ਰੂਪਨਗਰ → ਨੰਗਲ → ਸ਼ਿਪਕੀ ਲਾ",
+        "ਨੰਗਲ → ਸ਼ਿਪਕੀ ਲਾ → ਹਰੀਕੇ → ਰੂਪਨਗਰ"
+      ],
+      "explanation": "ਸਤਲੁਜ ਸ਼ਿਪਕੀ ਲਾ ਨੇੜੇ ਭਾਰਤ ਤੇ ਨੰਗਲ ਨੇੜੇ ਪੰਜਾਬ ਵਿੱਚ ਆਉਂਦਾ ਹੈ। ਫਿਰ ਰੂਪਨਗਰ ਤੋਂ ਅੱਗੇ ਹਰੀਕੇ ਵਿਖੇ ਬਿਆਸ ਨੂੰ ਮਿਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 703,
+    "ql": 27,
+    "difficulty": "Medium",
+    "sources": [
+      "sp",
+      "kt",
+      "bh",
+      "tn"
+    ],
+    "aliases": [
+      "GAP-1067"
+    ],
+    "en": {
+      "stem": "At which place is the tributary joining the Sutlej correctly identified?",
+      "options": [
+        "Karcham — Parvati",
+        "Bhuntar — Bhaga",
+        "Tandi — Baspa",
+        "Khab — Spiti"
+      ],
+      "explanation": "The Spiti enters at Khab and the Baspa at Karcham. At Bhuntar the Parvati joins the Beas, while at Tandi the Chandra and Bhaga meet."
+    },
+    "hi": {
+      "stem": "किस स्थान के साथ वहाँ सतलुज में मिलने वाली सहायक नदी सही दी गई है?",
+      "options": [
+        "करछम — पार्वती",
+        "भुंतर — भागा",
+        "तांदी — बस्पा",
+        "खाब — स्पीति"
+      ],
+      "explanation": "खाब में स्पीति और करछम में बस्पा सतलुज में मिलती हैं। भुंतर में पार्वती ब्यास से और तांदी में चंद्रा भागा से मिलती है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਥਾਂ ਨਾਲ ਉੱਥੇ ਸਤਲੁਜ ਵਿੱਚ ਮਿਲਣ ਵਾਲੀ ਸਹਾਇਕ ਨਦੀ ਸਹੀ ਦਿੱਤੀ ਹੈ?",
+      "options": [
+        "ਕਰਛਮ — ਪਾਰਬਤੀ",
+        "ਭੁੰਤਰ — ਭਾਗਾ",
+        "ਤਾਂਦੀ — ਬਸਪਾ",
+        "ਖਾਬ — ਸਪਿਤੀ"
+      ],
+      "explanation": "ਖਾਬ ਵਿਖੇ ਸਪਿਤੀ ਤੇ ਕਰਛਮ ਵਿਖੇ ਬਸਪਾ ਸਤਲੁਜ ਵਿੱਚ ਮਿਲਦੀਆਂ ਹਨ। ਭੁੰਤਰ ਵਿਖੇ ਪਾਰਬਤੀ ਬਿਆਸ ਨੂੰ ਤੇ ਤਾਂਦੀ ਵਿਖੇ ਚੰਦਰਾ ਭਾਗਾ ਨੂੰ ਮਿਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 704,
+    "ql": 27,
+    "difficulty": "Medium",
+    "sources": [
+      "wb"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which pair places an eastern river first and a western river second under the 1960 treaty?",
+      "options": [
+        "Jhelum and Chenab",
+        "Ravi and Sutlej",
+        "Ravi and Chenab",
+        "Beas and Sutlej"
+      ],
+      "explanation": "The Ravi was in the eastern group with the Beas and Sutlej. The Chenab was in the western group with the Indus and Jhelum."
+    },
+    "hi": {
+      "stem": "1960 की संधि के अनुसार किस जोड़ी में पहली नदी पूर्वी और दूसरी पश्चिमी है?",
+      "options": [
+        "झेलम और चिनाब",
+        "रावी और सतलुज",
+        "रावी और चिनाब",
+        "ब्यास और सतलुज"
+      ],
+      "explanation": "रावी, ब्यास और सतलुज पूर्वी समूह में थीं। चिनाब, सिंधु और झेलम पश्चिमी समूह में थीं।"
+    },
+    "pa": {
+      "stem": "1960 ਦੀ ਸੰਧੀ ਅਨੁਸਾਰ ਕਿਹੜੀ ਜੋੜੀ ਵਿੱਚ ਪਹਿਲਾ ਦਰਿਆ ਪੂਰਬੀ ਤੇ ਦੂਜਾ ਪੱਛਮੀ ਹੈ?",
+      "options": [
+        "ਜੇਹਲਮ ਤੇ ਚਨਾਬ",
+        "ਰਾਵੀ ਤੇ ਸਤਲੁਜ",
+        "ਰਾਵੀ ਤੇ ਚਨਾਬ",
+        "ਬਿਆਸ ਤੇ ਸਤਲੁਜ"
+      ],
+      "explanation": "ਰਾਵੀ, ਬਿਆਸ ਤੇ ਸਤਲੁਜ ਪੂਰਬੀ ਗਰੁੱਪ ਵਿੱਚ ਸਨ। ਚਨਾਬ, ਸਿੰਧ ਤੇ ਜੇਹਲਮ ਪੱਛਮੀ ਗਰੁੱਪ ਵਿੱਚ ਸਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 705,
+    "ql": 27,
+    "difficulty": "Hard",
+    "sources": [
+      "sp",
+      "kt"
+    ],
+    "aliases": [
+      "304"
+    ],
+    "en": {
+      "stem": "I. The Spiti joins the Sutlej from the right.\nII. The Baspa joins it from the same bank.\nWhich statements are correct?",
+      "options": [
+        "I only",
+        "II only",
+        "Neither I nor II",
+        "Both I and II"
+      ],
+      "explanation": "Facing downstream, the Spiti enters from the right at Khab and the Baspa from the left at Karcham."
+    },
+    "hi": {
+      "stem": "I. स्पीति सतलुज में दाईं ओर से मिलती है।\nII. बस्पा भी उसी किनारे से मिलती है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "केवल I",
+        "केवल II",
+        "न I, न II",
+        "I और II दोनों"
+      ],
+      "explanation": "बहाव की ओर मुँह करके देखें तो खाब में स्पीति दाईं ओर से और करछम में बस्पा बाईं ओर से मिलती है।"
+    },
+    "pa": {
+      "stem": "I. ਸਪਿਤੀ ਸਤਲੁਜ ਵਿੱਚ ਸੱਜੇ ਪਾਸਿਓਂ ਮਿਲਦੀ ਹੈ।\nII. ਬਸਪਾ ਵੀ ਉਸੇ ਕੰਢੇ ਤੋਂ ਮਿਲਦੀ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "ਸਿਰਫ਼ II",
+        "ਨਾ I ਤੇ ਨਾ II",
+        "I ਤੇ II ਦੋਵੇਂ"
+      ],
+      "explanation": "ਵਹਾਅ ਵੱਲ ਮੂੰਹ ਕਰ ਕੇ ਵੇਖੀਏ ਤਾਂ ਖਾਬ ਵਿਖੇ ਸਪਿਤੀ ਸੱਜੇ ਪਾਸਿਓਂ ਤੇ ਕਰਛਮ ਵਿਖੇ ਬਸਪਾ ਖੱਬੇ ਪਾਸਿਓਂ ਮਿਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 706,
+    "ql": 27,
+    "difficulty": "Hard",
+    "sources": [
+      "tn",
+      "bh"
+    ],
+    "aliases": [
+      "305"
+    ],
+    "en": {
+      "stem": "I. The Parvati joins the Beas at Tandi.\nII. The Chandra meets the Bhaga at Bhuntar.\nWhich statements are correct?",
+      "options": [
+        "Both I and II",
+        "Neither I nor II",
+        "II only",
+        "I only"
+      ],
+      "explanation": "The two places are reversed. Bhuntar is the Parvati–Beas confluence in Kullu and Tandi is the Chandra–Bhaga confluence in Lahaul."
+    },
+    "hi": {
+      "stem": "I. पार्वती तांदी में ब्यास से मिलती है।\nII. चंद्रा भुंतर में भागा से मिलती है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "I और II दोनों",
+        "न I, न II",
+        "केवल II",
+        "केवल I"
+      ],
+      "explanation": "दोनों स्थान उलटे दिए गए हैं। कुल्लू के भुंतर में पार्वती और ब्यास मिलती हैं। लाहौल के तांदी में चंद्रा और भागा मिलती हैं।"
+    },
+    "pa": {
+      "stem": "I. ਪਾਰਬਤੀ ਤਾਂਦੀ ਵਿਖੇ ਬਿਆਸ ਨੂੰ ਮਿਲਦੀ ਹੈ।\nII. ਚੰਦਰਾ ਭੁੰਤਰ ਵਿਖੇ ਭਾਗਾ ਨੂੰ ਮਿਲਦੀ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਨਾ I ਤੇ ਨਾ II",
+        "ਸਿਰਫ਼ II",
+        "ਸਿਰਫ਼ I"
+      ],
+      "explanation": "ਦੋਵੇਂ ਥਾਵਾਂ ਉਲਟ ਦਿੱਤੀਆਂ ਹਨ। ਕੁੱਲੂ ਦੇ ਭੁੰਤਰ ਵਿਖੇ ਪਾਰਬਤੀ ਤੇ ਬਿਆਸ ਮਿਲਦੇ ਹਨ। ਲਾਹੌਲ ਦੇ ਤਾਂਦੀ ਵਿਖੇ ਚੰਦਰਾ ਤੇ ਭਾਗਾ ਮਿਲਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 707,
+    "ql": 27,
+    "difficulty": "Hard",
+    "sources": [
+      "har",
+      "west"
+    ],
+    "aliases": [
+      "309"
+    ],
+    "en": {
+      "stem": "I. The Ravi joins the Sutlej at Harike.\nII. The Ravi joins the Chenab in Pakistan.\nWhich statements are correct?",
+      "options": [
+        "I only",
+        "Neither I nor II",
+        "Both I and II",
+        "II only"
+      ],
+      "explanation": "The river joining the Sutlej at Harike is the Beas. The Ravi passes Lahore before meeting the Chenab."
+    },
+    "hi": {
+      "stem": "I. रावी हरिके में सतलुज से मिलती है।\nII. रावी पाकिस्तान में चिनाब से मिलती है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "केवल I",
+        "न I, न II",
+        "I और II दोनों",
+        "केवल II"
+      ],
+      "explanation": "हरिके में सतलुज से ब्यास मिलती है। रावी लाहौर से आगे चिनाब में मिलती है।"
+    },
+    "pa": {
+      "stem": "I. ਰਾਵੀ ਹਰੀਕੇ ਵਿਖੇ ਸਤਲੁਜ ਨੂੰ ਮਿਲਦਾ ਹੈ।\nII. ਰਾਵੀ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਚਨਾਬ ਨੂੰ ਮਿਲਦਾ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "ਨਾ I ਤੇ ਨਾ II",
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II"
+      ],
+      "explanation": "ਹਰੀਕੇ ਵਿਖੇ ਸਤਲੁਜ ਵਿੱਚ ਬਿਆਸ ਮਿਲਦਾ ਹੈ। ਰਾਵੀ ਲਾਹੌਰ ਤੋਂ ਅੱਗੇ ਚਨਾਬ ਵਿੱਚ ਮਿਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 708,
+    "ql": 27,
+    "difficulty": "Hard",
+    "sources": [
+      "names",
+      "v3",
+      "v2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each Vedic name with its Greek equivalent.\nA. Vitasta\nB. Asikni\nC. Parushni\nD. Vipasa\n\n1. Hydraotes\n2. Hyphasis\n3. Acesines\n4. Hydaspes",
+      "options": [
+        "A–3  B–1  C–2  D–4",
+        "A–2  B–1  C–3  D–4",
+        "A–4  B–3  C–1  D–2",
+        "A–1  B–2  C–4  D–3"
+      ],
+      "explanation": "The correct matches are Vitasta — Hydaspes, Asikni — Acesines, Parushni — Hydraotes, Vipasa — Hyphasis. In the order shown, the modern names are Jhelum, Chenab, Ravi and Beas."
+    },
+    "hi": {
+      "stem": "हर वैदिक नाम का उसके यूनानी नाम से मिलान कीजिए।\nA. वितस्ता\nB. असिक्नी\nC. परुष्णी\nD. विपाशा\n\n1. हाइड्राओटीज़\n2. हाइफेसिस\n3. एसीसीनीज़\n4. हाइडेस्पीज़",
+      "options": [
+        "A–3  B–1  C–2  D–4",
+        "A–2  B–1  C–3  D–4",
+        "A–4  B–3  C–1  D–2",
+        "A–1  B–2  C–4  D–3"
+      ],
+      "explanation": "सही जोड़ियाँ हैं वितस्ता — हाइडेस्पीज़, असिक्नी — एसीसीनीज़, परुष्णी — हाइड्राओटीज़, विपाशा — हाइफेसिस। इसी क्रम में आज के नाम झेलम, चिनाब, रावी और ब्यास हैं।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਵੈਦਿਕ ਨਾਂ ਨੂੰ ਉਸ ਦੇ ਯੂਨਾਨੀ ਨਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਵਿਤਸਤਾ\nB. ਅਸਿਕਨੀ\nC. ਪਰੁਸ਼ਣੀ\nD. ਵਿਪਾਸ਼ਾ\n\n1. ਹਾਈਡਰਾਓਟੀਜ਼\n2. ਹਾਈਫ਼ੇਸਿਸ\n3. ਐਸੀਸੀਨੀਜ਼\n4. ਹਾਈਡੈਸਪੀਜ਼",
+      "options": [
+        "A–3  B–1  C–2  D–4",
+        "A–2  B–1  C–3  D–4",
+        "A–4  B–3  C–1  D–2",
+        "A–1  B–2  C–4  D–3"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਵਿਤਸਤਾ — ਹਾਈਡੈਸਪੀਜ਼, ਅਸਿਕਨੀ — ਐਸੀਸੀਨੀਜ਼, ਪਰੁਸ਼ਣੀ — ਹਾਈਡਰਾਓਟੀਜ਼, ਵਿਪਾਸ਼ਾ — ਹਾਈਫ਼ੇਸਿਸ। ਇਸੇ ਕ੍ਰਮ ਵਿੱਚ ਅਜੋਕੇ ਨਾਂ ਜੇਹਲਮ, ਚਨਾਬ, ਰਾਵੀ ਤੇ ਬਿਆਸ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 709,
+    "ql": 27,
+    "difficulty": "Hard",
+    "sources": [
+      "doab",
+      "ci",
+      "jdo"
+    ],
+    "aliases": [
+      "MTF-002",
+      "042"
+    ],
+    "en": {
+      "stem": "Match the doabs with the rivers that bound them.\nA. Bist Doab\nB. Bari Doab\nC. Rachna Doab\nD. Chaj Doab\n\n1. Beas and Ravi\n2. Ravi and Chenab\n3. Sutlej and Beas\n4. Chenab and Jhelum",
+      "options": [
+        "A–3  B–1  C–2  D–4",
+        "A–1  B–2  C–4  D–3",
+        "A–4  B–2  C–1  D–3",
+        "A–2  B–4  C–3  D–1"
+      ],
+      "explanation": "The correct matches are Bist Doab — Sutlej and Beas, Bari Doab — Beas and Ravi, Rachna Doab — Ravi and Chenab, Chaj Doab — Chenab and Jhelum. From east to west the boundary rivers are Sutlej, Beas, Ravi, Chenab and Jhelum."
+    },
+    "hi": {
+      "stem": "हर दोआब का उसकी सीमा बनाने वाली नदियों से मिलान कीजिए।\nA. बिस्त दोआब\nB. बारी दोआब\nC. रचना दोआब\nD. चज दोआब\n\n1. ब्यास और रावी\n2. रावी और चिनाब\n3. सतलुज और ब्यास\n4. चिनाब और झेलम",
+      "options": [
+        "A–3  B–1  C–2  D–4",
+        "A–1  B–2  C–4  D–3",
+        "A–4  B–2  C–1  D–3",
+        "A–2  B–4  C–3  D–1"
+      ],
+      "explanation": "सही जोड़ियाँ हैं बिस्त दोआब — सतलुज और ब्यास, बारी दोआब — ब्यास और रावी, रचना दोआब — रावी और चिनाब, चज दोआब — चिनाब और झेलम। पूर्व से पश्चिम की ओर सीमा बनाने वाली नदियाँ सतलुज, ब्यास, रावी, चिनाब और झेलम हैं।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਦੁਆਬ ਨੂੰ ਉਸ ਦੀਆਂ ਹੱਦਾਂ ਬਣਾਉਣ ਵਾਲੇ ਦਰਿਆਵਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਬਿਸਤ ਦੁਆਬ\nB. ਬਾਰੀ ਦੁਆਬ\nC. ਰਚਨਾ ਦੁਆਬ\nD. ਚੱਜ ਦੁਆਬ\n\n1. ਬਿਆਸ ਤੇ ਰਾਵੀ\n2. ਰਾਵੀ ਤੇ ਚਨਾਬ\n3. ਸਤਲੁਜ ਤੇ ਬਿਆਸ\n4. ਚਨਾਬ ਤੇ ਜੇਹਲਮ",
+      "options": [
+        "A–3  B–1  C–2  D–4",
+        "A–1  B–2  C–4  D–3",
+        "A–4  B–2  C–1  D–3",
+        "A–2  B–4  C–3  D–1"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਬਿਸਤ ਦੁਆਬ — ਸਤਲੁਜ ਤੇ ਬਿਆਸ, ਬਾਰੀ ਦੁਆਬ — ਬਿਆਸ ਤੇ ਰਾਵੀ, ਰਚਨਾ ਦੁਆਬ — ਰਾਵੀ ਤੇ ਚਨਾਬ, ਚੱਜ ਦੁਆਬ — ਚਨਾਬ ਤੇ ਜੇਹਲਮ। ਪੂਰਬ ਤੋਂ ਪੱਛਮ ਵੱਲ ਹੱਦਾਂ ਬਣਾਉਣ ਵਾਲੇ ਦਰਿਆ ਸਤਲੁਜ, ਬਿਆਸ, ਰਾਵੀ, ਚਨਾਬ ਤੇ ਜੇਹਲਮ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 710,
+    "ql": 27,
+    "difficulty": "Hard",
+    "sources": [
+      "doab",
+      "fais",
+      "am",
+      "ci",
+      "tha"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each place or landform with its doab.\nA. Jalandhar\nB. Amritsar\nC. Faisalabad\nD. Thal Desert\n\n1. Sind Sagar Doab\n2. Rachna Doab\n3. Bist Doab\n4. Bari Doab",
+      "options": [
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–4  C–2  D–1",
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4"
+      ],
+      "explanation": "The correct matches are Jalandhar — Bist Doab, Amritsar — Bari Doab, Faisalabad — Rachna Doab, Thal Desert — Sind Sagar Doab. The Thal Desert lies between the Jhelum and Indus, farther west than the three cities listed."
+    },
+    "hi": {
+      "stem": "हर स्थान या भू-आकृति का उसके दोआब से मिलान कीजिए।\nA. जालंधर\nB. अमृतसर\nC. फ़ैसलाबाद\nD. थल मरुस्थल\n\n1. सिंध सागर दोआब\n2. रचना दोआब\n3. बिस्त दोआब\n4. बारी दोआब",
+      "options": [
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–4  C–2  D–1",
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4"
+      ],
+      "explanation": "सही जोड़ियाँ हैं जालंधर — बिस्त दोआब, अमृतसर — बारी दोआब, फ़ैसलाबाद — रचना दोआब, थल मरुस्थल — सिंध सागर दोआब। थल मरुस्थल झेलम और सिंधु के बीच है। यह तीनों शहरों से पश्चिम में है।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਥਾਂ ਜਾਂ ਭੂ-ਆਕ੍ਰਿਤੀ ਨੂੰ ਉਸ ਦੇ ਦੁਆਬ ਨਾਲ ਮਿਲਾਓ।\nA. ਜਲੰਧਰ\nB. ਅੰਮ੍ਰਿਤਸਰ\nC. ਫ਼ੈਸਲਾਬਾਦ\nD. ਥਲ ਮਾਰੂਥਲ\n\n1. ਸਿੰਧ ਸਾਗਰ ਦੁਆਬ\n2. ਰਚਨਾ ਦੁਆਬ\n3. ਬਿਸਤ ਦੁਆਬ\n4. ਬਾਰੀ ਦੁਆਬ",
+      "options": [
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–4  C–2  D–1",
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਜਲੰਧਰ — ਬਿਸਤ ਦੁਆਬ, ਅੰਮ੍ਰਿਤਸਰ — ਬਾਰੀ ਦੁਆਬ, ਫ਼ੈਸਲਾਬਾਦ — ਰਚਨਾ ਦੁਆਬ, ਥਲ ਮਾਰੂਥਲ — ਸਿੰਧ ਸਾਗਰ ਦੁਆਬ। ਥਲ ਮਾਰੂਥਲ ਜੇਹਲਮ ਤੇ ਸਿੰਧ ਵਿਚਕਾਰ ਹੈ। ਇਹ ਤਿੰਨਾਂ ਸ਼ਹਿਰਾਂ ਤੋਂ ਪੱਛਮ ਵੱਲ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 711,
+    "ql": 27,
+    "difficulty": "Hard",
+    "sources": [
+      "nc",
+      "vl",
+      "tn",
+      "bh",
+      "kt"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each valley or region with a river flowing through it.\nA. Kashmir Valley\nB. Kullu Valley\nC. Sangla Valley\nD. Lahaul\n\n1. Beas\n2. Jhelum\n3. Chenab\n4. Baspa",
+      "options": [
+        "A–4  B–3  C–2  D–1",
+        "A–3  B–4  C–1  D–2",
+        "A–1  B–4  C–3  D–2",
+        "A–2  B–1  C–4  D–3"
+      ],
+      "explanation": "The correct matches are Kashmir Valley — Jhelum, Kullu Valley — Beas, Sangla Valley — Baspa, Lahaul — Chenab. The Baspa is a tributary of the Sutlej, while the Chandra and Bhaga unite in Lahaul to form the Chenab."
+    },
+    "hi": {
+      "stem": "हर घाटी या क्षेत्र का वहाँ बहने वाली नदी से मिलान कीजिए।\nA. कश्मीर घाटी\nB. कुल्लू घाटी\nC. सांगला घाटी\nD. लाहौल\n\n1. ब्यास\n2. झेलम\n3. चिनाब\n4. बस्पा",
+      "options": [
+        "A–4  B–3  C–2  D–1",
+        "A–3  B–4  C–1  D–2",
+        "A–1  B–4  C–3  D–2",
+        "A–2  B–1  C–4  D–3"
+      ],
+      "explanation": "सही जोड़ियाँ हैं कश्मीर घाटी — झेलम, कुल्लू घाटी — ब्यास, सांगला घाटी — बस्पा, लाहौल — चिनाब। बस्पा सतलुज की सहायक है। लाहौल में चंद्रा और भागा मिलकर चिनाब बनाती हैं।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਘਾਟੀ ਜਾਂ ਇਲਾਕੇ ਨੂੰ ਉੱਥੇ ਵਗਦੇ ਦਰਿਆ ਨਾਲ ਮਿਲਾਓ।\nA. ਕਸ਼ਮੀਰ ਘਾਟੀ\nB. ਕੁੱਲੂ ਘਾਟੀ\nC. ਸਾਂਗਲਾ ਘਾਟੀ\nD. ਲਾਹੌਲ\n\n1. ਬਿਆਸ\n2. ਜੇਹਲਮ\n3. ਚਨਾਬ\n4. ਬਸਪਾ",
+      "options": [
+        "A–4  B–3  C–2  D–1",
+        "A–3  B–4  C–1  D–2",
+        "A–1  B–4  C–3  D–2",
+        "A–2  B–1  C–4  D–3"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਕਸ਼ਮੀਰ ਘਾਟੀ — ਜੇਹਲਮ, ਕੁੱਲੂ ਘਾਟੀ — ਬਿਆਸ, ਸਾਂਗਲਾ ਘਾਟੀ — ਬਸਪਾ, ਲਾਹੌਲ — ਚਨਾਬ। ਬਸਪਾ ਸਤਲੁਜ ਦੀ ਸਹਾਇਕ ਹੈ। ਲਾਹੌਲ ਵਿੱਚ ਚੰਦਰਾ ਤੇ ਭਾਗਾ ਮਿਲ ਕੇ ਚਨਾਬ ਬਣਾਉਂਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 712,
+    "ql": 27,
+    "difficulty": "Hard",
+    "sources": [
+      "doab",
+      "ci",
+      "jdo"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each pair of doabs with their common river boundary.\nA. Bist Doab and Bari Doab\nB. Bari Doab and Rachna Doab\nC. Rachna Doab and Chaj Doab\nD. Chaj Doab and Sind Sagar Doab\n\n1. Jhelum\n2. Ravi\n3. Beas\n4. Chenab",
+      "options": [
+        "A–4  B–1  C–3  D–2",
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–2  C–4  D–1",
+        "A–1  B–4  C–2  D–3"
+      ],
+      "explanation": "The correct matches are Bist Doab and Bari Doab — Beas, Bari Doab and Rachna Doab — Ravi, Rachna Doab and Chaj Doab — Chenab, Chaj Doab and Sind Sagar Doab — Jhelum. Each river is the western edge of the first doab and the eastern edge of the next."
+    },
+    "hi": {
+      "stem": "दोआबों की हर जोड़ी का उनकी साझा सीमा बनाने वाली नदी से मिलान कीजिए।\nA. बिस्त दोआब और बारी दोआब\nB. बारी दोआब और रचना दोआब\nC. रचना दोआब और चज दोआब\nD. चज दोआब और सिंध सागर दोआब\n\n1. झेलम\n2. रावी\n3. ब्यास\n4. चिनाब",
+      "options": [
+        "A–4  B–1  C–3  D–2",
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–2  C–4  D–1",
+        "A–1  B–4  C–2  D–3"
+      ],
+      "explanation": "सही जोड़ियाँ हैं बिस्त दोआब और बारी दोआब — ब्यास, बारी दोआब और रचना दोआब — रावी, रचना दोआब और चज दोआब — चिनाब, चज दोआब और सिंध सागर दोआब — झेलम। हर नदी पहले दोआब की पश्चिमी और अगले की पूर्वी सीमा है।"
+    },
+    "pa": {
+      "stem": "ਦੁਆਬਾਂ ਦੀ ਹਰੇਕ ਜੋੜੀ ਨੂੰ ਉਨ੍ਹਾਂ ਦੀ ਸਾਂਝੀ ਹੱਦ ਬਣਾਉਣ ਵਾਲੇ ਦਰਿਆ ਨਾਲ ਮਿਲਾਓ।\nA. ਬਿਸਤ ਦੁਆਬ ਤੇ ਬਾਰੀ ਦੁਆਬ\nB. ਬਾਰੀ ਦੁਆਬ ਤੇ ਰਚਨਾ ਦੁਆਬ\nC. ਰਚਨਾ ਦੁਆਬ ਤੇ ਚੱਜ ਦੁਆਬ\nD. ਚੱਜ ਦੁਆਬ ਤੇ ਸਿੰਧ ਸਾਗਰ ਦੁਆਬ\n\n1. ਜੇਹਲਮ\n2. ਰਾਵੀ\n3. ਬਿਆਸ\n4. ਚਨਾਬ",
+      "options": [
+        "A–4  B–1  C–3  D–2",
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–2  C–4  D–1",
+        "A–1  B–4  C–2  D–3"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਬਿਸਤ ਦੁਆਬ ਤੇ ਬਾਰੀ ਦੁਆਬ — ਬਿਆਸ, ਬਾਰੀ ਦੁਆਬ ਤੇ ਰਚਨਾ ਦੁਆਬ — ਰਾਵੀ, ਰਚਨਾ ਦੁਆਬ ਤੇ ਚੱਜ ਦੁਆਬ — ਚਨਾਬ, ਚੱਜ ਦੁਆਬ ਤੇ ਸਿੰਧ ਸਾਗਰ ਦੁਆਬ — ਜੇਹਲਮ। ਹਰੇਕ ਦਰਿਆ ਪਹਿਲੇ ਦੁਆਬ ਦੀ ਪੱਛਮੀ ਤੇ ਅਗਲੇ ਦੀ ਪੂਰਬੀ ਹੱਦ ਹੈ।"
+    },
+    "correctIndex": 2
+  }
+]
