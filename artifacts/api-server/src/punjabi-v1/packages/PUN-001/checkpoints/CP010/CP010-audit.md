@@ -25,7 +25,7 @@
 
 The new cases support F10–F13. The original pool gains 177 usage notes and 21 revised definitions relative to New-main at 078ad8e4. Excluding both orders of ਅਤੁੱਲ / ਬੇਮਿਸਾਲ and ਕੁਆਰਾ / ਛੜਾ removes 24 ambiguous ranks. Keep the terms in direct recognition. F08 avoids reusing one wrong answer for both false statements. F13 distributes the four answer counts evenly.
 
-Of 25,293 prior core IDs, 9,351 retain their answer and option index. 15,942 retire and 16,174 enter. Old exclusion lists are not migrated. Previously seen material may recur in revised form. Check replay against the same version.
+Of 25,293 prior core IDs, 9,355 retain their answer and option index. 15,938 retire and 16,170 enter. Old exclusion lists are not migrated. Previously seen material may recur in revised form. Check replay against the same version.
 
 ## Evidence and remaining checks
 
@@ -39,12 +39,12 @@ Of 25,293 prior core IDs, 9,351 retain their answer and option index. 15,942 ret
 | W · Punjabi WordNet via TransLiteral | 6 | 0 | 2 |
 | H · Mahan Kosh via Punjabi.com | 2 | 0 | 0 |
 | G · Brar and Singh glossary | 6 | 0 | 1 |
-| E · indexed lexical extract, check full entry and scope | 16 | 0 | 0 |
+| E · indexed lexical extract, check full entry and scope | 15 | 0 | 0 |
 | M · MockSutra secondary notes | 35 | 19 | 0 |
 | S · community gloss only | 4 | 0 | 0 |
 | B · school glossary or bilingual textbook | 6 | 0 | 0 |
 | L · secondary learning or Q&A source | 13 | 0 | 1 |
-| C · cross-check using multiple sources | 6 | 0 | 3 |
+| C · cross-check using multiple sources | 7 | 0 | 3 |
 
 ### Reference review at 2e4197f and follow-up
 
@@ -53,6 +53,7 @@ All 249 rows now point to external evidence. An indexed definition (E), communit
 | ID | Additional evidence and decision |
 |---|---|
 | OW-R011 | The [school dictionary under ਸ਼ੱਕ](https://punjabipedia.org/topic.aspx?txt=%E0%A8%B6%E0%A9%B1%E0%A8%95) lists ਸ਼ੰਕਾ. The course example applies the derived term to people expressing doubt. The habitual sense is an editorial inference. |
+| OW-R052 | The [ਥਲ](https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%A5%E0%A8%B2) and [ਜੀਵ](https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A9%80%E0%A8%B5) entries support the component meanings. The hyphenated compound follows the editor’s preference. A standalone dictionary entry was not located. [ਭੂਚਰ](https://punjabi.com/dictionary/search_by_alphabets?page=177&script=shahmukhi&search=%E0%A8%AD) also denotes a land dweller. |
 | OW-R044 | Punjabi University's cultural dictionary defines [ਵਿਸ਼ਵਾਸ](https://punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%BF%E0%A8%B6%E0%A8%B5%E0%A8%BE%E0%A8%B8) as trust and [ਪਾਤਰ](https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%BE%E0%A8%A4%E0%A8%B0) as deserving. The WordNet example concerns a trusted appointee. Keep the person sense distinct from reliable information. |
 | OW-R069 | The [bilingual entry](https://www.translate.com/dictionary/english-punjabi/dispensary-8665617) maps the borrowed word to [dispensary](https://dictionary.cambridge.org/dictionary/english/dispensary). The local example supports a place where patients obtain medicines. |
 | OW-R103 | [ਅਲਪ](https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%B2%E0%A8%AA) denotes a small amount. Pingalwara's example supports limited knowledge indirectly. The addak follows the cited Punjabi example. |
@@ -64,8 +65,8 @@ All 249 rows now point to external evidence. An indexed definition (E), communit
 
 ### Decisions on the original terms
 
-- OW-R049 replaces ਉਭੈ-ਚਰ with ਜਲਥਲੀ. The bilingual glossary gives both habitats. Its [NYU copy](https://docs.steinhardt.nyu.edu/pdfs/metrocenter/atn293/biology/hs_living_environment_punjabi.pdf#page=6) has noisy text extraction, so the ledger links the clearer school copy.
-- OW-R052 replaces ਥਲ-ਜੀਵ with ਭੂਚਰ. The indexed first sense specifies a land dweller. The [biology glossary](https://www.rcsdk12.org/cms/lib/NY01001156/Centricity/Domain/4194/living_environment_hs_punjabi-84p.pdf) also gives ਸਥਲੀ for terrestrial. Neither source was used to certify the old hyphenated form.
+- OW-R049 uses ਜਲ-ਥਲੀ. The school glossary prints ਜਲਥਲੀ. The [ਚਮੜੀ entry](https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A8%AE%E0%A9%9C%E0%A9%80) uses ਜਲ-ਥਲੀ ਪ੍ਰਾਣੀ, and [Class 5 study notes](https://psebsolutions.in/category/class-5/page/3/) use the hyphenated form for both habitats.
+- OW-R052 keeps ਥਲ-ਜੀਵ parallel to ਜਲ-ਜੀਵ. ਭੂਚਰ remains a synonym and must not be offered as a distractor.
 - OW-R144 and OW-R145 now contrast ਮੁਦਈ and ਮੁਦਾਲਾ for a civil claim. Compare the [legal dictionary’s entry for parties](https://punjabipedia.org/topic.aspx?txt=%E0%A8%A7%E0%A8%BF%E0%A8%B0+%E0%A8%A7%E0%A8%BF%E0%A8%B0%E0%A8%BE%E0%A8%82) and the two individual ledger entries. Retire ਮੁਦੱਈ and ਮੁੱਦਾਅਲੈਹ in this exercise without treating other spellings as universally wrong.
 - The cultural dictionary supports ਦਕਿਆਨੂਸੀ. The ਪੰਸਾਰੀ prompt now distinguishes a grocer also selling traditional medicines. For ਅਮਿੱਟ compare [the school entry for ਅਟੱਲ](https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%9F%E0%A9%B1%E0%A8%B2) for spelling and the ledger under ਅਮਿਟ for meaning.
 - For ਪੰਦਰਵਾੜਾ the school entry under ਪਖਵਾੜਾ connects the word with ਪੱਖ. The [cultural dictionary](https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A9%B1%E0%A8%96) and [15-day example](https://punjabtimesusa.com/print/CA-2022-38.pdf#page=11) support the count. The English word fortnight alone would be misleading.
@@ -74,12 +75,12 @@ F01 Easy replay, generated before and after this pass. IDs below omit the common
 
 | Seed | Previous answer and ID | Current answer and ID |
 |---|---|---|
-| 49 | ਉਭੈ-ਚਰ · e18295a9 | ਜਲਥਲੀ · 2c0e38ff |
-| 52 | ਥਲ-ਜੀਵ · 0bd0dc6a | ਭੂਚਰ · c2e98841 |
+| 49 | ਉਭੈ-ਚਰ · e18295a9 | ਜਲ-ਥਲੀ · 88715da6 |
+| 52 | ਥਲ-ਜੀਵ · 0bd0dc6a | ਥਲ-ਜੀਵ · 0bd0dc6a |
 | 144 | ਮੁਦੱਈ · f8aac782 | ਮੁਦਈ · 258093fb |
 | 145 | ਮੁੱਦਾਅਲੈਹ · 59c826d9 | ਮੁਦਾਲਾ · b48ac370 |
 
-Against 2e4197f, 23,979 core IDs retain their correct answer and index and 1,546 change. New-main comparison above uses 078ad8e4. Original authority IDs remain for provenance. The generated examples below are first-pass snapshots.
+Against 3dd05bd, 170 IDs change and 25,355 retain their answer and index. Against 2e4197f, 24,041 core IDs retain their correct answer and index and 1,484 change. New-main comparison above uses 078ad8e4. Original authority IDs remain for provenance. The generated examples below are first-pass snapshots.
 
 Use the [Clerk paper copy, Q94](https://www.careerpower.in/blog/wp-content/uploads/2026/02/14132344/PSSSB-Clerk-5-October-2024-Question-Paper.pdf#page=24) for task style only. Duplicated options in extracted text make it unsuitable for answer verification.
 
