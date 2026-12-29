@@ -1,7 +1,8 @@
 import { strict as assert } from "node:assert";
-import { COM005_ENGLISH_FREEZE_AUTHORITY_V1, COM005_LOCALIZATION_FREEZE_AUTHORITY_V1, auditCom005FreezeV1 } from "../../knowledge-v1/computer-awareness/com005-networking-freeze-v1";
+import { COM005_ENGLISH_FREEZE_AUTHORITY_V1, auditCom005FreezeV1 } from "../../knowledge-v1/computer-awareness/com005-networking-freeze-v1";
 import { COM005_GAP_EXTENSION_AUTHORITY_V1, auditCom005GapExtensionV1 } from "../../knowledge-v1/computer-awareness/com005-networking-gap-extension-v1";
 import { COM005_QUESTION_STUDIO_PACKAGE_ID_V1, COM005_STANDARD_BANK_ONLY_PACKAGE_V1, knowledgeV1Com005QuestionStudioAdapterV1 } from "./knowledge-v1-com005-adapter-v1";
+import { COMPUTER_CURATED_CONTENT_AUTHORITY_VERSION_V1 } from "./knowledge-v1-computer-curated-adapter-v1";
 import { knowledgeV1QuestionStudioAdapter } from "./knowledge-v1-adapter";
 const audit=auditCom005FreezeV1();
 const gapAudit=auditCom005GapExtensionV1();
@@ -53,5 +54,7 @@ const routed=await knowledgeV1QuestionStudioAdapter.generate({packageId:"COM-005
 assert.equal(routed.questions.length,2);
 assert.equal(routed.generationContext?.packageId,"COM-005");
 assert.ok(routed.questions.every((q:any)=>q.cpId==="COM-005-CP-001"));
-assert.equal(routed.generationContext?.localizationFreezeAuthorityId,COM005_LOCALIZATION_FREEZE_AUTHORITY_V1.authorityId);
+// The routed text is the curated corpus, so no frozen lineage is claimed for it.
+assert.equal(routed.generationContext?.localizationFreezeAuthorityId,undefined);
+assert.equal(routed.generationContext?.contentAuthorityVersion,COMPUTER_CURATED_CONTENT_AUTHORITY_VERSION_V1);
 console.log("[KNOWLEDGE-V1-COM005] PASS",{qlCount:11,questionsPerLanguage:54,languages:["en","hi","pa"],bankOnly:true});

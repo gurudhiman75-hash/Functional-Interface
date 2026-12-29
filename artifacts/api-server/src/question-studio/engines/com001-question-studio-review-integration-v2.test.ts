@@ -2,17 +2,16 @@ import { strict as assert } from "node:assert";
 
 import { getGeneratedItemApprovalDisposition } from "../../lib/admin-question-studio-approval-policy";
 import { buildRegenerationRequest } from "../../lib/question-studio-regeneration";
-import { COM001_DIFFICULTY_CLASSIFIER_VERSION_V2 } from "../../knowledge-v1/computer-awareness/com001-difficulty-routing-v2";
 import { COM001_ENGLISH_FREEZE_AUTHORITY_V2 } from "../../knowledge-v1/computer-awareness/com001-english-freeze-v2";
 import { COM001_HI_PA_LOCALIZATION_FREEZE_AUTHORITY_V2 } from "../../knowledge-v1/computer-awareness/com001-hi-pa-localization-freeze-v2";
 import { listCom001ReviewV2QlIds } from "../../knowledge-v1/computer-awareness/com001-review-synthesis-v2";
 import { listQuestionStudioPackages } from "../engine-registry";
 import { QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1 } from "../standard-lifecycle";
+import { COMPUTER_CURATED_CONTENT_AUTHORITY_VERSION_V1 } from "./knowledge-v1-computer-curated-adapter-v1";
 import { COM001_QUESTION_STUDIO_REVIEW_INTEGRATION_AUTHORITY_V2 } from "./com001-question-studio-review-integration-v2";
 import {
   COM001_QUESTION_BANK_STATUS,
   COM001_QUESTION_STUDIO_RUNTIME_MODE,
-  COM001_REVIEW_CONTENT_AUTHORITY_VERSION,
   COM001_REVISION_POLICY,
   knowledgeV1Com001QuestionStudioAdapter,
 } from "./knowledge-v1-com001-adapter";
@@ -59,11 +58,12 @@ assert.equal(registered.questionBankStatus, COM001_QUESTION_BANK_STATUS);
 assert.equal(registered.questionBankStatus, lifecycle.questionBankStatus);
 assert.equal(registered.testEligibility, lifecycle.testEligibility);
 assert.equal(registered.publiclyPublishable, false);
-assert.equal(registered.metadata?.contentAuthorityVersion, COM001_REVIEW_CONTENT_AUTHORITY_VERSION);
-assert.equal(registered.metadata?.humanReviewApproved, true);
+// Served text is the curated corpus, so the registry must not claim the older frozen lineage.
+assert.equal(registered.metadata?.contentAuthorityVersion, COMPUTER_CURATED_CONTENT_AUTHORITY_VERSION_V1);
+assert.equal(registered.metadata?.humanReviewApproved, false);
 assert.equal(registered.metadata?.revisionPolicy, COM001_REVISION_POLICY);
 assert.equal(registered.metadata?.difficultyFilterSupported, true);
-assert.equal(registered.metadata?.difficultyClassifierVersion, COM001_DIFFICULTY_CLASSIFIER_VERSION_V2);
+assert.equal(registered.metadata?.difficultyClassifierVersion, undefined);
 assert.equal(registered.metadata?.lifecycleId, lifecycle.lifecycleId);
 assert.equal(registered.metadata?.stage, "BANK_ONLY");
 assert.equal(registered.metadata?.questionBankWritable, true);
@@ -73,8 +73,8 @@ assert.equal(registered.metadata?.testEligible, false);
 assert.equal(registered.metadata?.mockTestEligible, false);
 assert.equal(registered.metadata?.productionDifficultyClaimsAuthorized, false);
 assert.equal(registered.metadata?.productionReleaseAuthorized, false);
-assert.equal(registered.metadata?.englishFreezeAuthorityId, COM001_ENGLISH_FREEZE_AUTHORITY_V2.authorityId);
-assert.equal(registered.metadata?.localizationFreezeAuthorityId, COM001_HI_PA_LOCALIZATION_FREEZE_AUTHORITY_V2.authorityId);
+assert.equal(registered.metadata?.englishFreezeAuthorityId, undefined);
+assert.equal(registered.metadata?.localizationFreezeAuthorityId, undefined);
 
 const qlIds = listCom001ReviewV2QlIds();
 assert.equal(qlIds.length, 9);
