@@ -1,3 +1,4 @@
+import {punKey} from "../../../../../question-studio/pun-selection";
 import assert from "node:assert/strict";
 import test from "node:test";
 import {addedFamilies,practiceSets,extraCapacity} from "./index";
@@ -7,7 +8,7 @@ import {languageV1Pun001QuestionStudioAdapterV1 as adapter,PUN_001_PACKAGE_V1 as
 
 test("practice IDs, prompts, options and positions are consistent",()=>{
  const stems=new Set<string>(),ids=new Set<string>(),sources=new Set<string>();
- assert.equal(extraCapacity,471);
+ assert.equal(extraCapacity,859);
  for(const set of practiceSets){
   const f=addedFamilies(set.cp).find(x=>x.familyId===set.familyId)!;
   const counts=[0,0,0,0];
@@ -49,19 +50,31 @@ test("context set exactly complements existing spelling coverage",()=>{
 });
 test("counts include the registered supplement",()=>{
  const m=pkg.metadata as Record<string,unknown>;
- assert.equal(m.questionFamilyCount,385);
- assert.equal(m.atomicAuthorityCount,9831);
- assert.equal(m.aggregateSemanticCapacity,7976108190407);
+ assert.equal(m.questionFamilyCount,407);
+ assert.equal(m.atomicAuthorityCount,10969);
+ assert.equal(m.aggregateSemanticCapacity,7976108282269);
 });
 for(const set of practiceSets){
  const selector=`PUN-001-${set.cp}-${set.familyId}`;
  test(selector+" replays and exhausts the new prompts before repeating",async()=>{
   const req={packageId:"PUN-001",canonicalProblemId:selector,language:"pa" as const,
     runtimeMode:"review-only",difficulty:set.difficulty,count:Math.min(50,set.rows.length*2),seed:"expansion"};
-  // CP003 now rejects over-capacity requests instead of recycling tasks.
-  if (set.cp==="CP003" && set.familyId==="F13") {
-    req.count=set.rows.length;
-    await assert.rejects(adapter.generate({...req,count:req.count+1}),{statusCode:409});
+  // CP006, CP007, CP008 and CP003 F13 reject over-capacity requests instead of recycling tasks.
+  if (set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || (set.cp==="CP003" && set.familyId==="F13")) {
+    req.count=Math.min(50,set.rows.length);
+    if(set.rows.length<50) {
+      await assert.rejects(adapter.generate({...req,count:req.count+1}),{statusCode:409});
+    } else {
+      const history:string[]=[];
+      while(history.length<set.rows.length){
+        const count=Math.min(50,set.rows.length-history.length);
+        const page=await adapter.generate({...req,count,punExcludedKeys:history.slice()});
+        assert.equal(page.questions.length,count);
+        history.push(...page.questions.map(q=>punKey(q.stem,q.options,q.questionId,q.correctIndex)));
+      }
+      assert.equal(new Set(history).size,set.rows.length);
+      await assert.rejects(adapter.generate({...req,count:1,punExcludedKeys:history}),{statusCode:409});
+    }
   }
   const batch=await adapter.generate(req);
   assert.deepEqual(batch,await adapter.generate(req));

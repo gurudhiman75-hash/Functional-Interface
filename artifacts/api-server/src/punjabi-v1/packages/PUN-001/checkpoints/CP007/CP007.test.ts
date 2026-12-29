@@ -13,7 +13,7 @@ assert.equal(new Set(CP007_ALL_SAMBANDHAK_AUTHORITIES.filter(x=>x.kind==="PURAN"
 assert.equal(new Set(CP007_ALL_SAMBANDHAK_AUTHORITIES.filter(x=>x.kind==="APURAN").map(x=>x.expression)).size,6);
 assert.equal(new Set(CP007_ALL_SAMBANDHAK_AUTHORITIES.filter(x=>x.kind==="DUBAJRA").map(x=>x.expression)).size,4);
 for(const form of ["ਦੀਆਂ","ਨੂੰ","ਤੀਕ","ਤੋੜੀਂ","ਥੋਂ","ਕੋਲ","ਵਾਸਤੇ"])assert(sambandhakExpressions.has(form),form+": expected source-backed ਸੰਬੰਧਕ form");
-assert.equal(CP007_YOJAK_AUTHORITIES.length,23);
+assert.equal(CP007_YOJAK_AUTHORITIES.length,95);
 assert.equal(CP007_VISMIK_AUTHORITIES.length,37);
 assert.equal(CP007_FAMILIES.length,9);
 
@@ -41,9 +41,9 @@ for(const a of CP007_VISMIK_AUTHORITIES){
 for(const weak of ["ਸਕੂਲੋਂ","ਕਿਨਾਰੇ","ਭਾਈਆ!","ਬੀਬਾ!"])assert(!CP007_KARAK_AUTHORITIES.some(x=>x.target===weak),weak+": weak-marker karak leaked");
 
 const breadth=getCP007BreadthReport();
-assert.equal(breadth.totalAtomicAuthorities,197);
-assert.deepEqual(breadth.capacities,{F01:95,F02:95,F03:95,F04:42,F05:23,F06:23,F07:37,F08:2185,F09:3864});
-assert.equal(breadth.totalSemanticCapacity,6459);
+assert.equal(breadth.totalAtomicAuthorities,269);
+assert.deepEqual(breadth.capacities,{F01:95,F02:95,F03:95,F04:42,F05:95,F06:95,F07:37,F08:2473,F09:4440});
+assert.equal(breadth.totalSemanticCapacity,7467);
 
 const global=new Set<string>(),verdicts=new Set<string>();
 for(const family of CP007_FAMILIES){
@@ -61,12 +61,12 @@ for(const family of CP007_FAMILIES){
  assert.equal(local.size,cap,family.familyId+": capacity mismatch");
  if(["F01","F02","F03"].includes(family.familyId))assert.equal(first.size,95);
  if(family.familyId==="F04")assert.equal(first.size,42);
- if(["F05","F06"].includes(family.familyId))assert.equal(first.size,23);
+ if(["F05","F06"].includes(family.familyId))assert.equal(first.size,95);
  if(family.familyId==="F07")assert.equal(first.size,37);
- if(family.familyId==="F08"){assert.equal(first.size,95);assert.equal(second.size,23);}
- if(family.familyId==="F09"){assert.equal(first.size,42);assert.equal(second.size,23);}
+ if(family.familyId==="F08"){assert.equal(first.size,95);assert.equal(second.size,95);}
+ if(family.familyId==="F09"){assert.equal(first.size,42);assert.equal(second.size,95);}
 }
-assert.equal(global.size,6459);assert.equal(verdicts.size,4);
+assert.equal(global.size,7467);assert.equal(verdicts.size,4);
 const karakKinds=new Set(CP007_KARAK_AUTHORITIES.map(x=>x.kind));assert.equal(karakKinds.size,8);
 const yKinds=new Set(CP007_YOJAK_AUTHORITIES.map(x=>x.kind));assert.equal(yKinds.size,2);
 const sKinds=new Set(CP007_ALL_SAMBANDHAK_AUTHORITIES.map(x=>x.kind));assert.equal(sKinds.size,3);for(const kind of sKinds)assert.equal(CP007_ALL_SAMBANDHAK_AUTHORITIES.filter(x=>x.kind===kind).length,14,kind+": expected balanced 14-authority sambandhak class");

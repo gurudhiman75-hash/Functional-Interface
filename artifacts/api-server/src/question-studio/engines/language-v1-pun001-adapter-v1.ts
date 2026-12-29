@@ -12,9 +12,9 @@ import { CP002_FAMILIES, CP002_LIMITS, getCP002BreadthReport, balancedDiagnosisS
 import { CP003_FAMILIES, cp003RetryStride, getCP003BreadthReport, contextCount, contextCapacity } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP003";
 import { CP004_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP004";
 import { CP005_FAMILIES, getCP005BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP005";
-import { CP006_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP006";
-import { CP007_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP007";
-import { CP008_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP008";
+import { CP006_FAMILIES, getCP006BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP006";
+import { CP007_FAMILIES, cp007PairRanks, getCP007BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP007";
+import { CP008_FAMILIES, getCP008BreadthReport, affixRank } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP008";
 import { CP009_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP009";
 import { CP010_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP010";
 import { CP011_FAMILIES, getCP011BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP011";
@@ -90,13 +90,26 @@ const reading = getCP014BreadthReport();
 // F08 is registered separately through expansion, including its 123 contexts.
 const spelling = getCP002BreadthReport();
 const modifiers = getCP005BreadthReport();
-const FIXED_AUTHORITIES = 3024 - 375 - 261 + modifiers.totalAtomicAuthorities + contextCount;
-const FIXED_CAPACITY = 9755410957 - 9731687658 - 100333 + modifiers.totalSemanticCapacity + contextCapacity;
+const verbs = getCP006BreadthReport();
+const relations = getCP007BreadthReport();
+const affixes = getCP008BreadthReport();
+const FIXED_AUTHORITIES = affixes.totalAtomicAuthorities - 503 + relations.totalAtomicAuthorities - 197 + 3024 - 331 + verbs.totalAtomicAuthorities - 375 - 261 + modifiers.totalAtomicAuthorities + contextCount;
+const FIXED_CAPACITY = affixes.totalSemanticCapacity - 38927 + relations.totalSemanticCapacity - 6459 + 9755410957 - 1462 + verbs.totalSemanticCapacity - 9731687658 - 100333 + modifiers.totalSemanticCapacity + contextCapacity;
 const finiteSelectors = new Set<string>([
   ...CP015_BATCH_LIMITS.keys(), ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...CP018_BATCH_LIMITS.keys(), ...CP019_BATCH_LIMITS.keys(), ...capacities.keys(),
 ]);
 const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...CP018_BATCH_LIMITS, ...CP019_BATCH_LIMITS, ...capacities]);
+const verbLimits = new Map<string, number>(Object.entries(verbs.capacities));
+for (const family of addedFamilies("CP006")) {
+  verbLimits.set(family.familyId, extraLimits.get(`PUN-001-CP006-${family.familyId}`)!);
+}
 const cp003Capacity: Record<string, number> = getCP003BreadthReport().capacities;
+const relationLimits = new Map<string, number>(
+  CP007_FAMILIES.map(f => [f.familyId, f.semanticCapacity] as const),
+);
+for (const f of addedFamilies("CP007")) {
+  relationLimits.set(f.familyId, extraLimits.get(`PUN-001-CP007-${f.familyId}`)!);
+}
 const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
 // The chapter runtime generates review candidates. Only an approved version
 // receives the release permissions in admin-question-conversion.
@@ -363,10 +376,19 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
     const cpOffset = stableSeed(`${baseSeed}:cp`) - 1;
     const questions: Record<string, unknown>[] = [];
     const used = request.punExcludedKeys ? new Set(request.punExcludedKeys) : undefined;
+    const verbHistory = used ?? new Set<string>();
+    const verbContexts = new Set<string>();
+    // The same finite rank can be probed repeatedly as history fills up.
+    // Keep the cache request-local and store only ranks that were visited.
+    const verbDraws = new Map<string, {question: PunjabiGeneratedQuestion; key: string} | null>();
     const selectOrigin = originBatch(used);
     const selectCompound = compoundBatch(used);
     const familyCounts = new Map<string, number>();
     const batchKeys = new Set<string>();
+    // One cursor per family. Walk finite ranks at most once per request.
+    const relationCursors = new Map<string,{rank:number; remaining:number; ranks?:number[]}>();
+    const relationHistory = used ?? new Set<string>();
+    const affixCursors = new Map<string,number>();
     let spellingIndex = 0;
     const seenByFamily = new Map<string, Set<string>>();
 
@@ -402,7 +424,84 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       let question = family.generate(generationSeed, difficulty);
       const selector = cp.cpId + "-" + family.familyId;
       const limit = batchLimits.get(selector);
-      if (cp.cpId === "PUN-001-CP002") {
+      if (cp.cpId === "PUN-001-CP008") {
+        const mixed=requestedDifficulty==="Mixed" && !!selection.cpId && !selection.familyId;
+        const pool=selection.familyId?[family]:cp.families.filter(f=>mixed||f.targetDifficulties.includes(difficulty));
+        const order=pool.map((_,i)=>at(pool,pool.indexOf(family)+i));
+        order.sort((a,b)=>(familyCounts.get(a.familyId)??0)-(familyCounts.get(b.familyId)??0));
+        let found=false;
+        for(const candidate of order){
+          const id=candidate.familyId;
+          const size=affixes.capacities[id] ?? extraLimits.get(cp.cpId+"-"+id)!;
+          const start=stableSeed(baseSeed+":"+cp.cpId+":"+id)-1;
+          const level=candidate.targetDifficulties[0]!;
+          let offset=affixCursors.get(id)??0;
+          while(offset<size){
+            const rank=affixRank(id,size,start,offset++);
+            affixCursors.set(id,offset);
+            const draw=candidate.generate(rank,level);
+            const key=punKey(draw.stem,draw.options,draw.id,draw.correctIndex);
+            if(batchKeys.has(key)||used?.has(key)||used?.has(punKey(draw.stem,draw.options)))continue;
+            batchKeys.add(key);
+            familyCounts.set(id,(familyCounts.get(id)??0)+1);
+            family=candidate;
+            question=draw;
+            generationSeed=rank;
+            difficulty=level;
+            found=true;
+            break;
+          }
+          if(found)break;
+        }
+        if(!found)throw Object.assign(new Error("No unused CP008 questions remain for this selection."),{statusCode:409});
+      } else if (cp.cpId === "PUN-001-CP006") {
+        const mixed = requestedDifficulty === "Mixed" && !!selection.cpId && !selection.familyId;
+        const pool = selection.familyId ? [family] : cp.families.filter(f =>
+          mixed || f.targetDifficulties.includes(difficulty));
+        const offset = mixed ? preliminarySeed - 1 : pool.indexOf(family);
+        const order = pool.map((_, i) => at(pool, offset + i));
+        order.sort((a,b) => (familyCounts.get(a.familyId) ?? 0) - (familyCounts.get(b.familyId) ?? 0));
+        // A complete scan distinguishes an exhausted family from an unlucky seed.
+        // Prefer unseen sentences before reusing them for another skill.
+        let found = false;
+        for (const candidate of order) {
+          const size = verbLimits.get(candidate.familyId)!;
+          const level = candidate.targetDifficulties[0]!;
+          // Both strides are coprime to their family sizes.
+          const stride = candidate.familyId === "F08" ? 353 : candidate.familyId === "F06" ? 97 : 1;
+          let best: PunjabiGeneratedQuestion | undefined;
+          let bestScore = -1;
+          for (let step = 0; step < size; step++) {
+            const rank = 1 + (generationSeed - 1 + step * stride) % size;
+            const slot = candidate.familyId + ":" + rank;
+            let cached = verbDraws.get(slot);
+            if (cached === undefined) {
+              const draw = candidate.generate(rank, level);
+              const key = punKey(draw.stem, draw.options, draw.id, draw.correctIndex);
+              cached = verbHistory.has(key) || used?.has(punKey(draw.stem, draw.options))
+                ? null : {question: draw, key};
+              verbDraws.set(slot, cached);
+            }
+            if (!cached || verbHistory.has(cached.key)) continue;
+            const draw = cached.question;
+            const sources = draw.metadata.authorityIds;
+            const score = sources.filter(id => !verbContexts.has(id)).length;
+            if (score > bestScore) { best = draw; bestScore = score; }
+            if (score === sources.length) break;
+          }
+          if (!best) continue;
+          family = candidate;
+          difficulty = level;
+          generationSeed = best.metadata.seed;
+          question = best;
+          verbHistory.add(punKey(best.stem, best.options, best.id, best.correctIndex));
+          best.metadata.authorityIds.forEach(id => verbContexts.add(id));
+          familyCounts.set(candidate.familyId, (familyCounts.get(candidate.familyId) ?? 0) + 1);
+          found = true;
+          break;
+        }
+        if (!found) throw Object.assign(new Error("No unused CP006 questions remain for this selection."), { statusCode: 409 });
+      } else if (cp.cpId === "PUN-001-CP002") {
         const mixed = requestedDifficulty === "Mixed" && !!selection.cpId && !selection.familyId;
         const eligible = selection.familyId ? [family] : cp.families.filter(f =>
           mixed || f.targetDifficulties.includes(difficulty));
@@ -485,6 +584,45 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         if (!found) throw Object.assign(new Error(
           `No unused ${difficulty} questions remain for ${selection.familyId ?? cp.cpId}. Reduce the count or change the selection.`),
           { statusCode: 409 });
+      } else if (cp.cpId === "PUN-001-CP007") {
+        const mixed = requestedDifficulty === "Mixed" && !!selection.cpId && !selection.familyId;
+        const pool = selection.familyId ? [family] : cp.families.filter(f =>
+          mixed || f.targetDifficulties.includes(difficulty));
+        const offset = mixed ? preliminarySeed - 1 : pool.indexOf(family);
+        const order = pool.map((_, i) => at(pool, offset + i));
+        order.sort((a, b) => (familyCounts.get(a.familyId) ?? 0) - (familyCounts.get(b.familyId) ?? 0));
+        let found = false;
+        for (const candidate of order) {
+          const id = candidate.familyId;
+          const size = relationLimits.get(id)!;
+          let cursor = relationCursors.get(id);
+          if (!cursor) {
+            const start = stableSeed(baseSeed + ":" + cp.cpId + ":" + id) - 1;
+            cursor = id === "F08" || id === "F09"
+              ? { rank:0, remaining:size, ranks:cp007PairRanks(id,start) }
+              : { rank:start % size, remaining:size };
+            relationCursors.set(id, cursor);
+          }
+          const level = candidate.targetDifficulties[0]!;
+          while (cursor.remaining > 0) {
+            const rank = cursor.ranks?.[cursor.rank] ?? cursor.rank + 1;
+            cursor.rank = (cursor.rank + 1) % size;
+            cursor.remaining--;
+            const draw = candidate.generate(rank, level);
+            const key = punKey(draw.stem, draw.options, draw.id, draw.correctIndex);
+            if (relationHistory.has(key) || used?.has(punKey(draw.stem, draw.options))) continue;
+            relationHistory.add(key);
+            familyCounts.set(id, (familyCounts.get(id) ?? 0) + 1);
+            family = candidate;
+            difficulty = level;
+            question = draw;
+            generationSeed = rank;
+            found = true;
+            break;
+          }
+          if (found) break;
+        }
+        if (!found) throw Object.assign(new Error("No unused CP007 questions remain for this selection."), {statusCode:409});
       } else if (finiteSelectors.has(selector)) {
         // Scan every permitted question before reporting exhaustion. Keep CP and difficulty fixed.
         const eligible = selection.familyId ? [family] : cp.families.filter(f =>

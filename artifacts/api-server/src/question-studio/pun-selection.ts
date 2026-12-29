@@ -3,6 +3,14 @@ import { createHash } from "node:crypto";
 // Generic matching prompts can have different sets of pairs. Ignore option order.
 export function punKey(stem: unknown, options: unknown, providerId?: unknown, correctIndex?: unknown): string {
   const clean = (v: unknown) => String(v).normalize("NFC").trim().replace(/\s+/gu, " ");
+  // Every verb exercise has its own prompt, including both ordered statements.
+  // Its distractors may change between draws.
+  if (/^PUN-001-CP006-F\d{2}(?:-|$)/.test(String(providerId))) {
+    return createHash("sha256").update(JSON.stringify(["CP006", clean(stem)])).digest("base64url");
+  }
+  // CP008 has a single answer per prompt, including its comparison questions.
+  if (/^PUN-001-CP008-/.test(String(providerId)))
+    return createHash("sha256").update(JSON.stringify(["CP008",clean(stem)])).digest("base64url");
   const cp3 = /^PUN-001-CP003-(F\d{2})(?:-|$)/.exec(String(providerId))?.[1];
   if (cp3) {
     // Match the task even when the generator draws new distractors or changes order.
@@ -21,6 +29,10 @@ export function punKey(stem: unknown, options: unknown, providerId?: unknown, co
       if (nouns?.length === 3) task = nouns.sort();
     }
     return createHash("sha256").update(JSON.stringify(["CP003", cp3, task])).digest("base64url");
+  }
+  // CP007 has one answer per prompt. New distractors cannot renew an old task.
+  if (/^PUN-001-CP007-F\d{2}(?:-|$)/.test(String(providerId))) {
+    return createHash("sha256").update(JSON.stringify(["CP007", clean(stem)])).digest("base64url");
   }
   const family = /^PUN-001-CP001-(F\d{2})(?:-|$)/.exec(String(providerId))?.[1];
   if (family) {
