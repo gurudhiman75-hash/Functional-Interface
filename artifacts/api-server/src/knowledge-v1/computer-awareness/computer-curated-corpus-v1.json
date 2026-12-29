@@ -8626,6 +8626,2058 @@
   }
  },
  {
+  "id": "COM-003-CUR-073",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which program of MS Office is used to build a database?",
+   "options": [
+    "Excel",
+    "Access",
+    "Word",
+    "PowerPoint"
+   ],
+   "explanation": "Its files have the extension .accdb."
+  },
+  "hi": {
+   "stem": "MS Office का कौन-सा प्रोग्राम डाटाबेस बनाने के लिए है?",
+   "options": [
+    "Excel",
+    "Access",
+    "Word",
+    "PowerPoint"
+   ],
+   "explanation": "इसकी फाइल का एक्सटेंशन .accdb होता है।"
+  },
+  "pa": {
+   "stem": "MS Office ਦਾ ਕਿਹੜਾ ਪ੍ਰੋਗਰਾਮ ਡਾਟਾਬੇਸ ਬਣਾਉਣ ਲਈ ਹੈ?",
+   "options": [
+    "Excel",
+    "Access",
+    "Word",
+    "PowerPoint"
+   ],
+   "explanation": "ਇਸ ਦੀ ਫ਼ਾਈਲ ਦਾ ਐਕਸਟੈਂਸ਼ਨ .accdb ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-074",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which of these is the spreadsheet program of LibreOffice?",
+   "options": [
+    "Writer",
+    "Impress",
+    "Base",
+    "Calc"
+   ],
+   "explanation": "Impress is for slides and Base is for databases."
+  },
+  "hi": {
+   "stem": "इनमें से LibreOffice का स्प्रेडशीट प्रोग्राम कौन-सा है?",
+   "options": [
+    "Writer",
+    "Impress",
+    "Base",
+    "Calc"
+   ],
+   "explanation": "Impress स्लाइड के लिए और Base डाटाबेस के लिए है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ LibreOffice ਦਾ ਸਪ੍ਰੈੱਡਸ਼ੀਟ ਪ੍ਰੋਗਰਾਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "Writer",
+    "Impress",
+    "Base",
+    "Calc"
+   ],
+   "explanation": "Impress ਸਲਾਈਡਾਂ ਲਈ ਅਤੇ Base ਡਾਟਾਬੇਸ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-075",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Many people can type in one Google Docs file at the same time because the file is stored",
+   "options": [
+    "on the Internet",
+    "in the ROM",
+    "on a pen drive",
+    "in the clipboard"
+   ],
+   "explanation": "This is an example of cloud software."
+  },
+  "hi": {
+   "stem": "Google Docs की एक फाइल में कई लोग एक साथ लिख सकते हैं, क्योंकि फाइल कहाँ रखी होती है?",
+   "options": [
+    "इंटरनेट पर",
+    "ROM में",
+    "पेन ड्राइव में",
+    "क्लिपबोर्ड में"
+   ],
+   "explanation": "यह क्लाउड सॉफ्टवेयर का उदाहरण है।"
+  },
+  "pa": {
+   "stem": "Google Docs ਦੀ ਇੱਕ ਫ਼ਾਈਲ ਵਿੱਚ ਕਈ ਲੋਕ ਇਕੱਠੇ ਲਿਖ ਸਕਦੇ ਹਨ, ਕਿਉਂਕਿ ਫ਼ਾਈਲ ਕਿੱਥੇ ਰੱਖੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਇੰਟਰਨੈੱਟ ਉੱਤੇ",
+    "ROM ਵਿੱਚ",
+    "ਪੈੱਨ ਡਰਾਈਵ ਵਿੱਚ",
+    "ਕਲਿੱਪਬੋਰਡ ਵਿੱਚ"
+   ],
+   "explanation": "ਇਹ ਕਲਾਉਡ ਸਾਫ਼ਟਵੇਅਰ ਦੀ ਮਿਸਾਲ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-076",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-002",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the default extension of a PowerPoint file (2007 and later)?",
+   "options": [
+    ".ppsx",
+    ".docx",
+    ".pptx",
+    ".xlsx"
+   ],
+   "explanation": "Older versions used .ppt."
+  },
+  "hi": {
+   "stem": "PowerPoint (2007 और बाद) की फाइल का सामान्य एक्सटेंशन क्या है?",
+   "options": [
+    ".ppsx",
+    ".docx",
+    ".pptx",
+    ".xlsx"
+   ],
+   "explanation": "पुराने संस्करणों में .ppt होता था।"
+  },
+  "pa": {
+   "stem": "PowerPoint (2007 ਅਤੇ ਬਾਅਦ) ਦੀ ਫ਼ਾਈਲ ਦਾ ਆਮ ਐਕਸਟੈਂਸ਼ਨ ਕੀ ਹੈ?",
+   "options": [
+    ".ppsx",
+    ".docx",
+    ".pptx",
+    ".xlsx"
+   ],
+   "explanation": "ਪੁਰਾਣੇ ਰੂਪਾਂ ਵਿੱਚ .ppt ਹੁੰਦਾ ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-077",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "An Excel file that contains macros is saved with which extension?",
+   "options": [
+    ".xlsx",
+    ".csv",
+    ".xlsm",
+    ".xltx"
+   ],
+   "explanation": "A plain .xlsx file cannot keep macros."
+  },
+  "hi": {
+   "stem": "मैक्रो वाली Excel फाइल किस एक्सटेंशन से सहेजी जाती है?",
+   "options": [
+    ".xlsx",
+    ".csv",
+    ".xlsm",
+    ".xltx"
+   ],
+   "explanation": "साधारण .xlsx फाइल में मैक्रो नहीं रहते।"
+  },
+  "pa": {
+   "stem": "ਮੈਕਰੋ ਵਾਲੀ Excel ਫ਼ਾਈਲ ਕਿਸ ਐਕਸਟੈਂਸ਼ਨ ਨਾਲ ਸਾਂਭੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    ".xlsx",
+    ".csv",
+    ".xlsm",
+    ".xltx"
+   ],
+   "explanation": "ਸਾਦੀ .xlsx ਫ਼ਾਈਲ ਵਿੱਚ ਮੈਕਰੋ ਨਹੀਂ ਰਹਿੰਦੇ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-078",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which file format keeps the same look on every computer and is best for sharing a finished document?",
+   "options": [
+    "PDF",
+    "DOCX",
+    "TXT",
+    "RTF"
+   ],
+   "explanation": "PDF stands for Portable Document Format."
+  },
+  "hi": {
+   "stem": "कौन-सा फॉर्मेट हर कंप्यूटर पर एक जैसा दिखता है और तैयार दस्तावेज भेजने के लिए सबसे अच्छा है?",
+   "options": [
+    "PDF",
+    "DOCX",
+    "TXT",
+    "RTF"
+   ],
+   "explanation": "PDF का पूरा नाम पोर्टेबल डॉक्यूमेंट फॉर्मेट है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਫਾਰਮੈਟ ਹਰ ਕੰਪਿਊਟਰ ਉੱਤੇ ਇੱਕੋ ਜਿਹਾ ਦਿਸਦਾ ਹੈ ਅਤੇ ਤਿਆਰ ਦਸਤਾਵੇਜ਼ ਭੇਜਣ ਲਈ ਸਭ ਤੋਂ ਚੰਗਾ ਹੈ?",
+   "options": [
+    "PDF",
+    "DOCX",
+    "TXT",
+    "RTF"
+   ],
+   "explanation": "PDF ਦਾ ਪੂਰਾ ਨਾਂ ਪੋਰਟੇਬਲ ਡਾਕੂਮੈਂਟ ਫਾਰਮੈਟ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-079",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Ctrl + Y in MS Office is used to",
+   "options": [
+    "undo an action",
+    "paste text",
+    "close the file",
+    "redo an action"
+   ],
+   "explanation": "It brings back what Ctrl + Z has undone."
+  },
+  "hi": {
+   "stem": "MS Office में Ctrl + Y किस काम आता है?",
+   "options": [
+    "क्रिया वापस लेने के लिए",
+    "पाठ चिपकाने के लिए",
+    "फाइल बंद करने के लिए",
+    "क्रिया दोबारा करने के लिए"
+   ],
+   "explanation": "Ctrl + Z से हटाया गया बदलाव इससे लौट आता है।"
+  },
+  "pa": {
+   "stem": "MS Office ਵਿੱਚ Ctrl + Y ਕਿਸ ਕੰਮ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਕਾਰਵਾਈ ਵਾਪਸ ਲੈਣ ਲਈ",
+    "ਲਿਖਤ ਚਿਪਕਾਉਣ ਲਈ",
+    "ਫ਼ਾਈਲ ਬੰਦ ਕਰਨ ਲਈ",
+    "ਕਾਰਵਾਈ ਮੁੜ ਕਰਨ ਲਈ"
+   ],
+   "explanation": "Ctrl + Z ਨਾਲ ਹਟਾਈ ਤਬਦੀਲੀ ਇਸ ਨਾਲ ਮੁੜ ਆਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-080",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which shortcut opens the Print window in MS Office?",
+   "options": [
+    "Ctrl + S",
+    "Ctrl + P",
+    "Ctrl + O",
+    "Ctrl + W"
+   ],
+   "explanation": "Ctrl + O opens a file and Ctrl + W closes it."
+  },
+  "hi": {
+   "stem": "MS Office में Print विंडो किस शॉर्टकट से खुलती है?",
+   "options": [
+    "Ctrl + S",
+    "Ctrl + P",
+    "Ctrl + O",
+    "Ctrl + W"
+   ],
+   "explanation": "Ctrl + O फाइल खोलता है और Ctrl + W उसे बंद करता है।"
+  },
+  "pa": {
+   "stem": "MS Office ਵਿੱਚ Print ਵਿੰਡੋ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਖੁੱਲ੍ਹਦੀ ਹੈ?",
+   "options": [
+    "Ctrl + S",
+    "Ctrl + P",
+    "Ctrl + O",
+    "Ctrl + W"
+   ],
+   "explanation": "Ctrl + O ਫ਼ਾਈਲ ਖੋਲ੍ਹਦਾ ਹੈ ਅਤੇ Ctrl + W ਉਸ ਨੂੰ ਬੰਦ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-081",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which shortcut takes the cursor to the very end of a Word document?",
+   "options": [
+    "Ctrl + End",
+    "End",
+    "Ctrl + Home",
+    "Page Down"
+   ],
+   "explanation": "The End key alone goes to the end of the line."
+  },
+  "hi": {
+   "stem": "Word दस्तावेज के बिल्कुल अंत में कर्सर किस शॉर्टकट से जाता है?",
+   "options": [
+    "Ctrl + End",
+    "End",
+    "Ctrl + Home",
+    "Page Down"
+   ],
+   "explanation": "केवल End कुंजी से कर्सर पंक्ति के अंत में जाता है।"
+  },
+  "pa": {
+   "stem": "Word ਦਸਤਾਵੇਜ਼ ਦੇ ਬਿਲਕੁਲ ਅੰਤ ਵਿੱਚ ਕਰਸਰ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "Ctrl + End",
+    "End",
+    "Ctrl + Home",
+    "Page Down"
+   ],
+   "explanation": "ਸਿਰਫ਼ End ਕੀ ਨਾਲ ਕਰਸਰ ਲਾਈਨ ਦੇ ਅੰਤ ਵਿੱਚ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-082",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which key deletes the letter to the left of the cursor?",
+   "options": [
+    "Delete",
+    "Insert",
+    "Backspace",
+    "Home"
+   ],
+   "explanation": "The Delete key removes the letter to the right."
+  },
+  "hi": {
+   "stem": "कर्सर के बाईं ओर का अक्षर किस कुंजी से हटता है?",
+   "options": [
+    "Delete",
+    "Insert",
+    "Backspace",
+    "Home"
+   ],
+   "explanation": "Delete कुंजी दाईं ओर का अक्षर हटाती है।"
+  },
+  "pa": {
+   "stem": "ਕਰਸਰ ਦੇ ਖੱਬੇ ਪਾਸੇ ਵਾਲਾ ਅੱਖਰ ਕਿਸ ਕੀ ਨਾਲ ਹਟਦਾ ਹੈ?",
+   "options": [
+    "Delete",
+    "Insert",
+    "Backspace",
+    "Home"
+   ],
+   "explanation": "Delete ਕੀ ਸੱਜੇ ਪਾਸੇ ਵਾਲਾ ਅੱਖਰ ਹਟਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-083",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which shortcut underlines the selected text?",
+   "options": [
+    "Ctrl + I",
+    "Ctrl + U",
+    "Ctrl + L",
+    "Ctrl + N"
+   ],
+   "explanation": "Ctrl + I makes it italic."
+  },
+  "hi": {
+   "stem": "चुने हुए पाठ के नीचे रेखा किस शॉर्टकट से लगती है?",
+   "options": [
+    "Ctrl + I",
+    "Ctrl + U",
+    "Ctrl + L",
+    "Ctrl + N"
+   ],
+   "explanation": "Ctrl + I से पाठ तिरछा (Italic) होता है।"
+  },
+  "pa": {
+   "stem": "ਚੁਣੀ ਹੋਈ ਲਿਖਤ ਹੇਠ ਲਕੀਰ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਲੱਗਦੀ ਹੈ?",
+   "options": [
+    "Ctrl + I",
+    "Ctrl + U",
+    "Ctrl + L",
+    "Ctrl + N"
+   ],
+   "explanation": "Ctrl + I ਨਾਲ ਲਿਖਤ ਟੇਢੀ (Italic) ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-084",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In 10², the small raised 2 is written with which format?",
+   "options": [
+    "Subscript",
+    "Strikethrough",
+    "Small Caps",
+    "Superscript"
+   ],
+   "explanation": "Its shortcut in Word is Ctrl + Shift + =."
+  },
+  "hi": {
+   "stem": "10² में ऊपर लिखा छोटा 2 किस फॉर्मेट से लिखा जाता है?",
+   "options": [
+    "Subscript",
+    "Strikethrough",
+    "Small Caps",
+    "Superscript"
+   ],
+   "explanation": "Word में इसका शॉर्टकट Ctrl + Shift + = है।"
+  },
+  "pa": {
+   "stem": "10² ਵਿੱਚ ਉੱਪਰ ਲਿਖਿਆ ਛੋਟਾ 2 ਕਿਸ ਫਾਰਮੈਟ ਨਾਲ ਲਿਖਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "Subscript",
+    "Strikethrough",
+    "Small Caps",
+    "Superscript"
+   ],
+   "explanation": "Word ਵਿੱਚ ਇਸ ਦਾ ਸ਼ਾਰਟਕੱਟ Ctrl + Shift + = ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-085",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which shortcut gives double line spacing in MS Word?",
+   "options": [
+    "Ctrl + 1",
+    "Ctrl + 5",
+    "Ctrl + D",
+    "Ctrl + 2"
+   ],
+   "explanation": "Ctrl + 1 gives single and Ctrl + 5 gives 1.5 line spacing."
+  },
+  "hi": {
+   "stem": "MS Word में पंक्तियों के बीच दोगुनी दूरी किस शॉर्टकट से होती है?",
+   "options": [
+    "Ctrl + 1",
+    "Ctrl + 5",
+    "Ctrl + D",
+    "Ctrl + 2"
+   ],
+   "explanation": "Ctrl + 1 से सिंगल और Ctrl + 5 से 1.5 की दूरी होती है।"
+  },
+  "pa": {
+   "stem": "MS Word ਵਿੱਚ ਲਾਈਨਾਂ ਵਿਚਕਾਰ ਦੁੱਗਣੀ ਵਿੱਥ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "Ctrl + 1",
+    "Ctrl + 5",
+    "Ctrl + D",
+    "Ctrl + 2"
+   ],
+   "explanation": "Ctrl + 1 ਨਾਲ ਸਿੰਗਲ ਅਤੇ Ctrl + 5 ਨਾਲ 1.5 ਦੀ ਵਿੱਥ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-086",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Triple-clicking inside a paragraph in MS Word selects",
+   "options": [
+    "one word",
+    "the whole paragraph",
+    "one line",
+    "the whole document"
+   ],
+   "explanation": "A double-click selects one word."
+  },
+  "hi": {
+   "stem": "MS Word में अनुच्छेद के अंदर तीन बार क्लिक करने से क्या चुना जाता है?",
+   "options": [
+    "एक शब्द",
+    "पूरा अनुच्छेद",
+    "एक पंक्ति",
+    "पूरा दस्तावेज"
+   ],
+   "explanation": "डबल क्लिक से एक शब्द चुना जाता है।"
+  },
+  "pa": {
+   "stem": "MS Word ਵਿੱਚ ਪੈਰੇ ਦੇ ਅੰਦਰ ਤਿੰਨ ਵਾਰ ਕਲਿੱਕ ਕਰਨ ਨਾਲ ਕੀ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਇੱਕ ਸ਼ਬਦ",
+    "ਪੂਰਾ ਪੈਰਾ",
+    "ਇੱਕ ਲਾਈਨ",
+    "ਪੂਰਾ ਦਸਤਾਵੇਜ਼"
+   ],
+   "explanation": "ਡਬਲ ਕਲਿੱਕ ਨਾਲ ਇੱਕ ਸ਼ਬਦ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-087",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-005",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "To change the word ‘Bombay’ to ‘Mumbai’ all through a document, which tool is used?",
+   "options": [
+    "Find",
+    "Go To",
+    "Replace",
+    "Paste"
+   ],
+   "explanation": "Its shortcut is Ctrl + H."
+  },
+  "hi": {
+   "stem": "पूरे दस्तावेज में ‘Bombay’ को ‘Mumbai’ से बदलने के लिए कौन-सा टूल काम आता है?",
+   "options": [
+    "Find",
+    "Go To",
+    "Replace",
+    "Paste"
+   ],
+   "explanation": "इसका शॉर्टकट Ctrl + H है।"
+  },
+  "pa": {
+   "stem": "ਪੂਰੇ ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ‘Bombay’ ਨੂੰ ‘Mumbai’ ਨਾਲ ਬਦਲਣ ਲਈ ਕਿਹੜਾ ਟੂਲ ਕੰਮ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "Find",
+    "Go To",
+    "Replace",
+    "Paste"
+   ],
+   "explanation": "ਇਸ ਦਾ ਸ਼ਾਰਟਕੱਟ Ctrl + H ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-088",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The Thesaurus of MS Word is used to find",
+   "options": [
+    "words of similar meaning",
+    "spelling mistakes",
+    "the number of words",
+    "page numbers"
+   ],
+   "explanation": "It can show words of opposite meaning too."
+  },
+  "hi": {
+   "stem": "MS Word का Thesaurus क्या खोजने के लिए है?",
+   "options": [
+    "समान अर्थ वाले शब्द",
+    "वर्तनी की गलतियाँ",
+    "शब्दों की संख्या",
+    "पृष्ठ संख्या"
+   ],
+   "explanation": "यह विपरीत अर्थ वाले शब्द भी दिखा सकता है।"
+  },
+  "pa": {
+   "stem": "MS Word ਦਾ Thesaurus ਕੀ ਲੱਭਣ ਲਈ ਹੈ?",
+   "options": [
+    "ਮਿਲਦੇ ਅਰਥਾਂ ਵਾਲੇ ਸ਼ਬਦ",
+    "ਸ਼ਬਦ-ਜੋੜਾਂ ਦੀਆਂ ਗ਼ਲਤੀਆਂ",
+    "ਸ਼ਬਦਾਂ ਦੀ ਗਿਣਤੀ",
+    "ਪੰਨਾ ਨੰਬਰ"
+   ],
+   "explanation": "ਇਹ ਉਲਟ ਅਰਥਾਂ ਵਾਲੇ ਸ਼ਬਦ ਵੀ ਵਿਖਾ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-089",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-006",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The blank space between the text and the edge of the page is called the",
+   "options": [
+    "footer",
+    "margin",
+    "column",
+    "indent"
+   ],
+   "explanation": "It is present on all four sides."
+  },
+  "hi": {
+   "stem": "पाठ और पृष्ठ के किनारे के बीच की खाली जगह क्या कहलाती है?",
+   "options": [
+    "फुटर",
+    "मार्जिन",
+    "कॉलम",
+    "इंडेंट"
+   ],
+   "explanation": "यह चारों ओर होता है।"
+  },
+  "pa": {
+   "stem": "ਲਿਖਤ ਅਤੇ ਪੰਨੇ ਦੇ ਕਿਨਾਰੇ ਵਿਚਕਾਰਲੀ ਖ਼ਾਲੀ ਥਾਂ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਫੁੱਟਰ",
+    "ਹਾਸ਼ੀਆ",
+    "ਕਾਲਮ",
+    "ਇੰਡੈਂਟ"
+   ],
+   "explanation": "ਇਹ ਚਾਰੇ ਪਾਸੇ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-090",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Only the first line of a paragraph starts a little to the right. This is called",
+   "options": [
+    "hanging indent",
+    "right alignment",
+    "gutter",
+    "first line indent"
+   ],
+   "explanation": "In a hanging indent, all lines except the first move in."
+  },
+  "hi": {
+   "stem": "अनुच्छेद की केवल पहली पंक्ति थोड़ी दाईं ओर से शुरू होती है। इसे क्या कहते हैं?",
+   "options": [
+    "हैंगिंग इंडेंट",
+    "राइट अलाइनमेंट",
+    "गटर",
+    "फर्स्ट लाइन इंडेंट"
+   ],
+   "explanation": "हैंगिंग इंडेंट में पहली को छोड़कर सभी पंक्तियाँ अंदर जाती हैं।"
+  },
+  "pa": {
+   "stem": "ਪੈਰੇ ਦੀ ਸਿਰਫ਼ ਪਹਿਲੀ ਲਾਈਨ ਥੋੜ੍ਹਾ ਸੱਜੇ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਹੈਂਗਿੰਗ ਇੰਡੈਂਟ",
+    "ਰਾਈਟ ਅਲਾਈਨਮੈਂਟ",
+    "ਗਟਰ",
+    "ਫਸਟ ਲਾਈਨ ਇੰਡੈਂਟ"
+   ],
+   "explanation": "ਹੈਂਗਿੰਗ ਇੰਡੈਂਟ ਵਿੱਚ ਪਹਿਲੀ ਤੋਂ ਬਿਨਾਂ ਸਾਰੀਆਂ ਲਾਈਨਾਂ ਅੰਦਰ ਜਾਂਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-091",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In a Word table, pressing Tab in the last cell",
+   "options": [
+    "adds a new row",
+    "deletes the table",
+    "adds a new column",
+    "closes the file"
+   ],
+   "explanation": "In other cells it moves the cursor to the next cell."
+  },
+  "hi": {
+   "stem": "Word की तालिका के अंतिम सेल में Tab दबाने से क्या होता है?",
+   "options": [
+    "नई पंक्ति जुड़ती है",
+    "तालिका हट जाती है",
+    "नया कॉलम जुड़ता है",
+    "फाइल बंद होती है"
+   ],
+   "explanation": "बाकी सेल में इससे कर्सर अगले सेल में जाता है।"
+  },
+  "pa": {
+   "stem": "Word ਦੀ ਸਾਰਣੀ ਦੇ ਆਖ਼ਰੀ ਸੈੱਲ ਵਿੱਚ Tab ਦੱਬਣ ਨਾਲ ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਨਵੀਂ ਕਤਾਰ ਜੁੜਦੀ ਹੈ",
+    "ਸਾਰਣੀ ਹਟ ਜਾਂਦੀ ਹੈ",
+    "ਨਵਾਂ ਕਾਲਮ ਜੁੜਦਾ ਹੈ",
+    "ਫ਼ਾਈਲ ਬੰਦ ਹੁੰਦੀ ਹੈ"
+   ],
+   "explanation": "ਬਾਕੀ ਸੈੱਲਾਂ ਵਿੱਚ ਇਸ ਨਾਲ ਕਰਸਰ ਅਗਲੇ ਸੈੱਲ ਵਿੱਚ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-092",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Macros in MS Office are written in which language?",
+   "options": [
+    "HTML",
+    "SQL",
+    "VBA",
+    "Java"
+   ],
+   "explanation": "VBA stands for Visual Basic for Applications."
+  },
+  "hi": {
+   "stem": "MS Office के मैक्रो किस भाषा में लिखे जाते हैं?",
+   "options": [
+    "HTML",
+    "SQL",
+    "VBA",
+    "Java"
+   ],
+   "explanation": "VBA का पूरा नाम विजुअल बेसिक फॉर एप्लीकेशंस है।"
+  },
+  "pa": {
+   "stem": "MS Office ਦੇ ਮੈਕਰੋ ਕਿਸ ਭਾਸ਼ਾ ਵਿੱਚ ਲਿਖੇ ਜਾਂਦੇ ਹਨ?",
+   "options": [
+    "HTML",
+    "SQL",
+    "VBA",
+    "Java"
+   ],
+   "explanation": "VBA ਦਾ ਪੂਰਾ ਨਾਂ ਵਿਜ਼ੂਅਲ ਬੇਸਿਕ ਫਾਰ ਐਪਲੀਕੇਸ਼ਨਜ਼ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-093",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-008",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "An Excel file, which may hold many sheets, is called a",
+   "options": [
+    "worksheet",
+    "webpage",
+    "workbook",
+    "notebook"
+   ],
+   "explanation": "Each page inside it is a worksheet."
+  },
+  "hi": {
+   "stem": "कई शीट रखने वाली Excel फाइल क्या कहलाती है?",
+   "options": [
+    "वर्कशीट",
+    "वेबपेज",
+    "वर्कबुक",
+    "नोटबुक"
+   ],
+   "explanation": "इसके अंदर का हर पृष्ठ वर्कशीट है।"
+  },
+  "pa": {
+   "stem": "ਕਈ ਸ਼ੀਟਾਂ ਰੱਖਣ ਵਾਲੀ Excel ਫ਼ਾਈਲ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਵਰਕਸ਼ੀਟ",
+    "ਵੈੱਬਪੇਜ",
+    "ਵਰਕਬੁੱਕ",
+    "ਨੋਟਬੁੱਕ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਅੰਦਰਲਾ ਹਰ ਪੰਨਾ ਵਰਕਸ਼ੀਟ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-094",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "How many rows are there in one worksheet of Excel 2007 and later?",
+   "options": [
+    "1048576",
+    "65536",
+    "16384",
+    "1000000"
+   ],
+   "explanation": "The older versions had 65536 rows."
+  },
+  "hi": {
+   "stem": "Excel 2007 और बाद की एक वर्कशीट में कितनी पंक्तियाँ होती हैं?",
+   "options": [
+    "1048576",
+    "65536",
+    "16384",
+    "1000000"
+   ],
+   "explanation": "पुराने संस्करणों में 65536 पंक्तियाँ थीं।"
+  },
+  "pa": {
+   "stem": "Excel 2007 ਅਤੇ ਬਾਅਦ ਦੀ ਇੱਕ ਵਰਕਸ਼ੀਟ ਵਿੱਚ ਕਿੰਨੀਆਂ ਕਤਾਰਾਂ ਹੁੰਦੀਆਂ ਹਨ?",
+   "options": [
+    "1048576",
+    "65536",
+    "16384",
+    "1000000"
+   ],
+   "explanation": "ਪੁਰਾਣੇ ਰੂਪਾਂ ਵਿੱਚ 65536 ਕਤਾਰਾਂ ਸਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-095",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which column of an Excel sheet comes just after column Z?",
+   "options": [
+    "ZA",
+    "A1",
+    "BA",
+    "AA"
+   ],
+   "explanation": "After AA come AB, AC and so on."
+  },
+  "hi": {
+   "stem": "Excel शीट में कॉलम Z के ठीक बाद कौन-सा कॉलम आता है?",
+   "options": [
+    "ZA",
+    "A1",
+    "BA",
+    "AA"
+   ],
+   "explanation": "AA के बाद AB, AC आदि आते हैं।"
+  },
+  "pa": {
+   "stem": "Excel ਸ਼ੀਟ ਵਿੱਚ ਕਾਲਮ Z ਤੋਂ ਠੀਕ ਬਾਅਦ ਕਿਹੜਾ ਕਾਲਮ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "ZA",
+    "A1",
+    "BA",
+    "AA"
+   ],
+   "explanation": "AA ਤੋਂ ਬਾਅਦ AB, AC ਆਦਿ ਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-096",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "How many cells are there in the Excel range B2:D6?",
+   "options": [
+    "12",
+    "15",
+    "10",
+    "20"
+   ],
+   "explanation": "There are 3 columns and 5 rows, so 3 × 5 = 15."
+  },
+  "hi": {
+   "stem": "Excel की रेंज B2:D6 में कितने सेल हैं?",
+   "options": [
+    "12",
+    "15",
+    "10",
+    "20"
+   ],
+   "explanation": "इसमें 3 कॉलम और 5 पंक्तियाँ हैं, इसलिए 3 × 5 = 15।"
+  },
+  "pa": {
+   "stem": "Excel ਦੀ ਰੇਂਜ B2:D6 ਵਿੱਚ ਕਿੰਨੇ ਸੈੱਲ ਹਨ?",
+   "options": [
+    "12",
+    "15",
+    "10",
+    "20"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ 3 ਕਾਲਮ ਅਤੇ 5 ਕਤਾਰਾਂ ਹਨ, ਇਸ ਲਈ 3 × 5 = 15।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-097",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-009",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which sign is used for multiplication in an Excel formula?",
+   "options": [
+    "*",
+    "x",
+    "^",
+    "/"
+   ],
+   "explanation": "The sign ^ is for powers and / is for division."
+  },
+  "hi": {
+   "stem": "Excel के सूत्र में गुणा के लिए कौन-सा चिह्न है?",
+   "options": [
+    "*",
+    "x",
+    "^",
+    "/"
+   ],
+   "explanation": "^ घात के लिए और / भाग के लिए है।"
+  },
+  "pa": {
+   "stem": "Excel ਦੇ ਫ਼ਾਰਮੂਲੇ ਵਿੱਚ ਗੁਣਾ ਲਈ ਕਿਹੜਾ ਚਿੰਨ੍ਹ ਹੈ?",
+   "options": [
+    "*",
+    "x",
+    "^",
+    "/"
+   ],
+   "explanation": "^ ਘਾਤ ਲਈ ਅਤੇ / ਭਾਗ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-098",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the result of =(4+2)*3-8/4 in Excel?",
+   "options": [
+    "8",
+    "2.5",
+    "16",
+    "10"
+   ],
+   "explanation": "(4 + 2) × 3 = 18, 8 ÷ 4 = 2 and 18 – 2 = 16."
+  },
+  "hi": {
+   "stem": "Excel में =(4+2)*3-8/4 का परिणाम क्या है?",
+   "options": [
+    "8",
+    "2.5",
+    "16",
+    "10"
+   ],
+   "explanation": "(4 + 2) × 3 = 18, 8 ÷ 4 = 2 और 18 – 2 = 16।"
+  },
+  "pa": {
+   "stem": "Excel ਵਿੱਚ =(4+2)*3-8/4 ਦਾ ਨਤੀਜਾ ਕੀ ਹੈ?",
+   "options": [
+    "8",
+    "2.5",
+    "16",
+    "10"
+   ],
+   "explanation": "(4 + 2) × 3 = 18, 8 ÷ 4 = 2 ਅਤੇ 18 – 2 = 16।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-099",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which sign means ‘not equal to’ in Excel?",
+   "options": [
+    "!=",
+    "<>",
+    "=!",
+    "><"
+   ],
+   "explanation": "For example, =A1<>5 gives TRUE when A1 is not 5."
+  },
+  "hi": {
+   "stem": "Excel में ‘बराबर नहीं’ के लिए कौन-सा चिह्न है?",
+   "options": [
+    "!=",
+    "<>",
+    "=!",
+    "><"
+   ],
+   "explanation": "जैसे A1 में 5 न हो, तो =A1<>5 का परिणाम TRUE होता है।"
+  },
+  "pa": {
+   "stem": "Excel ਵਿੱਚ ‘ਬਰਾਬਰ ਨਹੀਂ’ ਲਈ ਕਿਹੜਾ ਚਿੰਨ੍ਹ ਹੈ?",
+   "options": [
+    "!=",
+    "<>",
+    "=!",
+    "><"
+   ],
+   "explanation": "ਜਿਵੇਂ A1 ਵਿੱਚ 5 ਨਾ ਹੋਵੇ, ਤਾਂ =A1<>5 ਦਾ ਨਤੀਜਾ TRUE ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-100",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which error does Excel show when a function’s name is typed wrongly?",
+   "options": [
+    "#REF!",
+    "#N/A",
+    "#NUM!",
+    "#NAME?"
+   ],
+   "explanation": "#REF! appears when a cell used in the formula has been deleted."
+  },
+  "hi": {
+   "stem": "फंक्शन का नाम गलत लिखने पर Excel कौन-सी त्रुटि दिखाता है?",
+   "options": [
+    "#REF!",
+    "#N/A",
+    "#NUM!",
+    "#NAME?"
+   ],
+   "explanation": "सूत्र में प्रयुक्त सेल हटा देने पर #REF! दिखता है।"
+  },
+  "pa": {
+   "stem": "ਫੰਕਸ਼ਨ ਦਾ ਨਾਂ ਗ਼ਲਤ ਲਿਖਣ ਉੱਤੇ Excel ਕਿਹੜੀ ਗ਼ਲਤੀ ਵਿਖਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "#REF!",
+    "#N/A",
+    "#NUM!",
+    "#NAME?"
+   ],
+   "explanation": "ਫ਼ਾਰਮੂਲੇ ਵਿੱਚ ਵਰਤਿਆ ਸੈੱਲ ਹਟਾ ਦੇਣ ਉੱਤੇ #REF! ਦਿਸਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-101",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is the result of =10&5 in Excel?",
+   "options": [
+    "15",
+    "50",
+    "#VALUE!",
+    "105"
+   ],
+   "explanation": "The sign & joins the two values as text."
+  },
+  "hi": {
+   "stem": "Excel में =10&5 का परिणाम क्या है?",
+   "options": [
+    "15",
+    "50",
+    "#VALUE!",
+    "105"
+   ],
+   "explanation": "चिह्न & दोनों मानों को पाठ की तरह जोड़ देता है।"
+  },
+  "pa": {
+   "stem": "Excel ਵਿੱਚ =10&5 ਦਾ ਨਤੀਜਾ ਕੀ ਹੈ?",
+   "options": [
+    "15",
+    "50",
+    "#VALUE!",
+    "105"
+   ],
+   "explanation": "ਚਿੰਨ੍ਹ & ਦੋਵਾਂ ਮੁੱਲਾਂ ਨੂੰ ਲਿਖਤ ਵਾਂਗ ਜੋੜ ਦਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-102",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-010",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which Excel function shows only today’s date?",
+   "options": [
+    "NOW",
+    "TODAY",
+    "TIME",
+    "YEAR"
+   ],
+   "explanation": "NOW shows the date along with the time."
+  },
+  "hi": {
+   "stem": "Excel का कौन-सा फंक्शन केवल आज की तारीख दिखाता है?",
+   "options": [
+    "NOW",
+    "TODAY",
+    "TIME",
+    "YEAR"
+   ],
+   "explanation": "NOW तारीख के साथ समय भी दिखाता है।"
+  },
+  "pa": {
+   "stem": "Excel ਦਾ ਕਿਹੜਾ ਫੰਕਸ਼ਨ ਸਿਰਫ਼ ਅੱਜ ਦੀ ਤਰੀਕ ਵਿਖਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "NOW",
+    "TODAY",
+    "TIME",
+    "YEAR"
+   ],
+   "explanation": "NOW ਤਰੀਕ ਦੇ ਨਾਲ ਸਮਾਂ ਵੀ ਵਿਖਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-103",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Cells A1 to A5 hold 7, blank, Ram, 9 and 4. What is =COUNT(A1:A5)?",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "20"
+   ],
+   "explanation": "COUNT counts only the cells that hold numbers."
+  },
+  "hi": {
+   "stem": "A1 से A5 में 7, खाली, Ram, 9 और 4 हैं। =COUNT(A1:A5) का परिणाम क्या है?",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "20"
+   ],
+   "explanation": "COUNT केवल संख्या वाले सेल गिनता है।"
+  },
+  "pa": {
+   "stem": "A1 ਤੋਂ A5 ਵਿੱਚ 7, ਖ਼ਾਲੀ, Ram, 9 ਅਤੇ 4 ਹਨ। =COUNT(A1:A5) ਦਾ ਨਤੀਜਾ ਕੀ ਹੈ?",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "20"
+   ],
+   "explanation": "COUNT ਸਿਰਫ਼ ਸੰਖਿਆ ਵਾਲੇ ਸੈੱਲ ਗਿਣਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-104",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is the result of =ROUND(12.567,1) in Excel?",
+   "options": [
+    "12.6",
+    "12.5",
+    "12.57",
+    "13"
+   ],
+   "explanation": "The 1 means one digit after the decimal point."
+  },
+  "hi": {
+   "stem": "Excel में =ROUND(12.567,1) का परिणाम क्या है?",
+   "options": [
+    "12.6",
+    "12.5",
+    "12.57",
+    "13"
+   ],
+   "explanation": "यहाँ 1 का अर्थ है दशमलव के बाद एक अंक।"
+  },
+  "pa": {
+   "stem": "Excel ਵਿੱਚ =ROUND(12.567,1) ਦਾ ਨਤੀਜਾ ਕੀ ਹੈ?",
+   "options": [
+    "12.6",
+    "12.5",
+    "12.57",
+    "13"
+   ],
+   "explanation": "ਇੱਥੇ 1 ਦਾ ਅਰਥ ਹੈ ਦਸ਼ਮਲਵ ਤੋਂ ਬਾਅਦ ਇੱਕ ਅੰਕ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-105",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the result of =LEN(\"PUNJAB\") in Excel?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "1"
+   ],
+   "explanation": "LEN counts the characters in a text."
+  },
+  "hi": {
+   "stem": "Excel में =LEN(\"PUNJAB\") का परिणाम क्या है?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "1"
+   ],
+   "explanation": "LEN पाठ के अक्षर गिनता है।"
+  },
+  "pa": {
+   "stem": "Excel ਵਿੱਚ =LEN(\"PUNJAB\") ਦਾ ਨਤੀਜਾ ਕੀ ਹੈ?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "1"
+   ],
+   "explanation": "LEN ਲਿਖਤ ਦੇ ਅੱਖਰ ਗਿਣਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-106",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is the result of =LEFT(\"COMPUTER\",3) in Excel?",
+   "options": [
+    "TER",
+    "PUT",
+    "MPU",
+    "COM"
+   ],
+   "explanation": "RIGHT takes letters from the end of the text."
+  },
+  "hi": {
+   "stem": "Excel में =LEFT(\"COMPUTER\",3) का परिणाम क्या है?",
+   "options": [
+    "TER",
+    "PUT",
+    "MPU",
+    "COM"
+   ],
+   "explanation": "RIGHT पाठ के अंत से अक्षर लेता है।"
+  },
+  "pa": {
+   "stem": "Excel ਵਿੱਚ =LEFT(\"COMPUTER\",3) ਦਾ ਨਤੀਜਾ ਕੀ ਹੈ?",
+   "options": [
+    "TER",
+    "PUT",
+    "MPU",
+    "COM"
+   ],
+   "explanation": "RIGHT ਲਿਖਤ ਦੇ ਅੰਤ ਤੋਂ ਅੱਖਰ ਲੈਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-107",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which function counts only the cells that meet a condition, such as marks above 60?",
+   "options": [
+    "COUNTIF",
+    "COUNT",
+    "SUMIF",
+    "COUNTA"
+   ],
+   "explanation": "SUMIF adds the cells that meet a condition."
+  },
+  "hi": {
+   "stem": "शर्त पूरी करने वाले सेल, जैसे 60 से अधिक अंक, कौन-सा फंक्शन गिनता है?",
+   "options": [
+    "COUNTIF",
+    "COUNT",
+    "SUMIF",
+    "COUNTA"
+   ],
+   "explanation": "SUMIF शर्त पूरी करने वाले सेल जोड़ता है।"
+  },
+  "pa": {
+   "stem": "ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੇ ਸੈੱਲ, ਜਿਵੇਂ 60 ਤੋਂ ਵੱਧ ਅੰਕ, ਕਿਹੜਾ ਫੰਕਸ਼ਨ ਗਿਣਦਾ ਹੈ?",
+   "options": [
+    "COUNTIF",
+    "COUNT",
+    "SUMIF",
+    "COUNTA"
+   ],
+   "explanation": "SUMIF ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੇ ਸੈੱਲ ਜੋੜਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-108",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the result of =MOD(17,5) in Excel?",
+   "options": [
+    "3",
+    "3.4",
+    "2",
+    "85"
+   ],
+   "explanation": "MOD gives the remainder after division."
+  },
+  "hi": {
+   "stem": "Excel में =MOD(17,5) का परिणाम क्या है?",
+   "options": [
+    "3",
+    "3.4",
+    "2",
+    "85"
+   ],
+   "explanation": "MOD भाग देने पर बचा शेषफल देता है।"
+  },
+  "pa": {
+   "stem": "Excel ਵਿੱਚ =MOD(17,5) ਦਾ ਨਤੀਜਾ ਕੀ ਹੈ?",
+   "options": [
+    "3",
+    "3.4",
+    "2",
+    "85"
+   ],
+   "explanation": "MOD ਭਾਗ ਕਰਨ ਉੱਤੇ ਬਚਿਆ ਬਾਕੀ ਦਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-109",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-011",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The formula =$A$1*B1 in C1 is copied to C3. What does it become?",
+   "options": [
+    "=$A$3*B3",
+    "=$A$1*B1",
+    "=$A$1*B3",
+    "=A3*B3"
+   ],
+   "explanation": "The part with $ signs does not change."
+  },
+  "hi": {
+   "stem": "C1 का सूत्र =$A$1*B1 यदि C3 में कॉपी किया जाए, तो क्या बनेगा?",
+   "options": [
+    "=$A$3*B3",
+    "=$A$1*B1",
+    "=$A$1*B3",
+    "=A3*B3"
+   ],
+   "explanation": "$ चिह्न वाला भाग नहीं बदलता।"
+  },
+  "pa": {
+   "stem": "C1 ਦਾ ਫ਼ਾਰਮੂਲਾ =$A$1*B1 ਜੇ C3 ਵਿੱਚ ਕਾਪੀ ਕੀਤਾ ਜਾਵੇ, ਤਾਂ ਕੀ ਬਣੇਗਾ?",
+   "options": [
+    "=$A$3*B3",
+    "=$A$1*B1",
+    "=$A$1*B3",
+    "=A3*B3"
+   ],
+   "explanation": "$ ਚਿੰਨ੍ਹ ਵਾਲਾ ਭਾਗ ਨਹੀਂ ਬਦਲਦਾ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-110",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-011",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "How is cell B5 of the sheet named Sales written in a formula on another sheet?",
+   "options": [
+    "=Sales!B5",
+    "=Sales:B5",
+    "=B5@Sales",
+    "=Sales.B5"
+   ],
+   "explanation": "The sign ! separates the sheet name from the cell."
+  },
+  "hi": {
+   "stem": "दूसरी शीट के सूत्र में Sales नाम की शीट का सेल B5 कैसे लिखा जाता है?",
+   "options": [
+    "=Sales!B5",
+    "=Sales:B5",
+    "=B5@Sales",
+    "=Sales.B5"
+   ],
+   "explanation": "चिह्न ! शीट के नाम को सेल से अलग करता है।"
+  },
+  "pa": {
+   "stem": "ਦੂਜੀ ਸ਼ੀਟ ਦੇ ਫ਼ਾਰਮੂਲੇ ਵਿੱਚ Sales ਨਾਂ ਦੀ ਸ਼ੀਟ ਦਾ ਸੈੱਲ B5 ਕਿਵੇਂ ਲਿਖਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "=Sales!B5",
+    "=Sales:B5",
+    "=B5@Sales",
+    "=Sales.B5"
+   ],
+   "explanation": "ਚਿੰਨ੍ਹ ! ਸ਼ੀਟ ਦੇ ਨਾਂ ਨੂੰ ਸੈੱਲ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-111",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-012",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "‘Mon’ is typed in a cell and dragged down with the fill handle. What appears in the next cell?",
+   "options": [
+    "Mon",
+    "Monday",
+    "1",
+    "Tue"
+   ],
+   "explanation": "Excel knows lists such as days and months."
+  },
+  "hi": {
+   "stem": "सेल में ‘Mon’ लिखकर फिल हैंडल से नीचे खींचने पर अगले सेल में क्या आता है?",
+   "options": [
+    "Mon",
+    "Monday",
+    "1",
+    "Tue"
+   ],
+   "explanation": "Excel दिनों और महीनों जैसी सूचियाँ पहचानता है।"
+  },
+  "pa": {
+   "stem": "ਸੈੱਲ ਵਿੱਚ ‘Mon’ ਲਿਖ ਕੇ ਫਿੱਲ ਹੈਂਡਲ ਨਾਲ ਹੇਠਾਂ ਖਿੱਚਣ ਉੱਤੇ ਅਗਲੇ ਸੈੱਲ ਵਿੱਚ ਕੀ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "Mon",
+    "Monday",
+    "1",
+    "Tue"
+   ],
+   "explanation": "Excel ਦਿਨਾਂ ਅਤੇ ਮਹੀਨਿਆਂ ਵਰਗੀਆਂ ਸੂਚੀਆਂ ਪਛਾਣਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-112",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-012",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Two cells hold 5 and 10. Both are selected and dragged down. What is the next number?",
+   "options": [
+    "20",
+    "15",
+    "10",
+    "5"
+   ],
+   "explanation": "Excel continues the same difference of 5."
+  },
+  "hi": {
+   "stem": "दो सेल में 5 और 10 हैं। दोनों को चुनकर नीचे खींचने पर अगली संख्या क्या होगी?",
+   "options": [
+    "20",
+    "15",
+    "10",
+    "5"
+   ],
+   "explanation": "Excel 5 का वही अंतर आगे बढ़ाता है।"
+  },
+  "pa": {
+   "stem": "ਦੋ ਸੈੱਲਾਂ ਵਿੱਚ 5 ਅਤੇ 10 ਹਨ। ਦੋਵਾਂ ਨੂੰ ਚੁਣ ਕੇ ਹੇਠਾਂ ਖਿੱਚਣ ਉੱਤੇ ਅਗਲੀ ਸੰਖਿਆ ਕੀ ਹੋਵੇਗੀ?",
+   "options": [
+    "20",
+    "15",
+    "10",
+    "5"
+   ],
+   "explanation": "Excel 5 ਦਾ ਉਹੀ ਫ਼ਰਕ ਅੱਗੇ ਵਧਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-113",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-013",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which shortcut selects the whole row of the active cell in Excel?",
+   "options": [
+    "Shift + Space",
+    "Ctrl + Space",
+    "Alt + Space",
+    "Ctrl + R"
+   ],
+   "explanation": "A new row can then be added with Ctrl and the + key."
+  },
+  "hi": {
+   "stem": "Excel में सक्रिय सेल की पूरी पंक्ति किस शॉर्टकट से चुनी जाती है?",
+   "options": [
+    "Shift + Space",
+    "Ctrl + Space",
+    "Alt + Space",
+    "Ctrl + R"
+   ],
+   "explanation": "इसके बाद Ctrl और + कुंजी से नई पंक्ति जोड़ी जा सकती है।"
+  },
+  "pa": {
+   "stem": "Excel ਵਿੱਚ ਸਰਗਰਮ ਸੈੱਲ ਦੀ ਪੂਰੀ ਕਤਾਰ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਚੁਣੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "Shift + Space",
+    "Ctrl + Space",
+    "Alt + Space",
+    "Ctrl + R"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ Ctrl ਅਤੇ + ਕੀ ਨਾਲ ਨਵੀਂ ਕਤਾਰ ਜੋੜੀ ਜਾ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-114",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-013",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Double-clicking the right border of a column heading in Excel",
+   "options": [
+    "deletes the column and its data",
+    "hides the column from view",
+    "fits the width to the longest entry",
+    "sorts the column from A to Z"
+   ],
+   "explanation": "This is called AutoFit."
+  },
+  "hi": {
+   "stem": "Excel में कॉलम शीर्षक की दाईं सीमा पर डबल क्लिक करने से क्या होता है?",
+   "options": [
+    "कॉलम अपने डाटा के साथ हट जाता है",
+    "कॉलम दिखना बंद हो जाता है",
+    "चौड़ाई सबसे लंबी प्रविष्टि के बराबर हो जाती है",
+    "कॉलम A से Z क्रम में लग जाता है"
+   ],
+   "explanation": "इसे AutoFit कहते हैं।"
+  },
+  "pa": {
+   "stem": "Excel ਵਿੱਚ ਕਾਲਮ ਸਿਰਲੇਖ ਦੀ ਸੱਜੀ ਹੱਦ ਉੱਤੇ ਡਬਲ ਕਲਿੱਕ ਕਰਨ ਨਾਲ ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਕਾਲਮ ਆਪਣੇ ਡਾਟੇ ਸਮੇਤ ਹਟ ਜਾਂਦਾ ਹੈ",
+    "ਕਾਲਮ ਦਿਸਣਾ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ",
+    "ਚੌੜਾਈ ਸਭ ਤੋਂ ਲੰਮੇ ਇੰਦਰਾਜ ਮੁਤਾਬਕ ਹੋ ਜਾਂਦੀ ਹੈ",
+    "ਕਾਲਮ A ਤੋਂ Z ਤਰਤੀਬ ਵਿੱਚ ਲੱਗ ਜਾਂਦਾ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ AutoFit ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-115",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-014",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Upright bars of different heights are used in which chart?",
+   "options": [
+    "Pie chart",
+    "Column chart",
+    "Line chart",
+    "Scatter chart"
+   ],
+   "explanation": "A bar chart in Excel has lying bars."
+  },
+  "hi": {
+   "stem": "अलग-अलग ऊँचाई की खड़ी पट्टियाँ किस चार्ट में होती हैं?",
+   "options": [
+    "पाई चार्ट",
+    "कॉलम चार्ट",
+    "लाइन चार्ट",
+    "स्कैटर चार्ट"
+   ],
+   "explanation": "Excel के बार चार्ट में पट्टियाँ आड़ी होती हैं।"
+  },
+  "pa": {
+   "stem": "ਵੱਖ-ਵੱਖ ਉਚਾਈ ਦੀਆਂ ਖੜ੍ਹੀਆਂ ਪੱਟੀਆਂ ਕਿਸ ਚਾਰਟ ਵਿੱਚ ਹੁੰਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਪਾਈ ਚਾਰਟ",
+    "ਕਾਲਮ ਚਾਰਟ",
+    "ਲਾਈਨ ਚਾਰਟ",
+    "ਸਕੈਟਰ ਚਾਰਟ"
+   ],
+   "explanation": "Excel ਦੇ ਬਾਰ ਚਾਰਟ ਵਿੱਚ ਪੱਟੀਆਂ ਲੇਟਵੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-116",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-014",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The small box in a chart that tells which colour stands for what is the",
+   "options": [
+    "axis",
+    "title",
+    "gridline",
+    "legend"
+   ],
+   "explanation": "It is useful when a chart has more than one series."
+  },
+  "hi": {
+   "stem": "चार्ट का जो छोटा बॉक्स बताता है कि कौन-सा रंग किसके लिए है, वह क्या है?",
+   "options": [
+    "अक्ष",
+    "शीर्षक",
+    "ग्रिडलाइन",
+    "लेजेंड"
+   ],
+   "explanation": "एक से अधिक श्रेणी वाले चार्ट में यह उपयोगी है।"
+  },
+  "pa": {
+   "stem": "ਚਾਰਟ ਦਾ ਜਿਹੜਾ ਛੋਟਾ ਡੱਬਾ ਦੱਸਦਾ ਹੈ ਕਿ ਕਿਹੜਾ ਰੰਗ ਕਿਸ ਲਈ ਹੈ, ਉਹ ਕੀ ਹੈ?",
+   "options": [
+    "ਧੁਰਾ",
+    "ਸਿਰਲੇਖ",
+    "ਗਰਿੱਡਲਾਈਨ",
+    "ਲੈਜੰਡ"
+   ],
+   "explanation": "ਇੱਕ ਤੋਂ ਵੱਧ ਲੜੀਆਂ ਵਾਲੇ ਚਾਰਟ ਵਿੱਚ ਇਹ ਲਾਹੇਵੰਦ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-117",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-015",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which shortcut puts the present time in an Excel cell?",
+   "options": [
+    "Ctrl + T",
+    "Ctrl + F2",
+    "Alt + T",
+    "Ctrl + Shift + ;"
+   ],
+   "explanation": "Without Shift, the same keys put the date."
+  },
+  "hi": {
+   "stem": "Excel सेल में वर्तमान समय किस शॉर्टकट से आता है?",
+   "options": [
+    "Ctrl + T",
+    "Ctrl + F2",
+    "Alt + T",
+    "Ctrl + Shift + ;"
+   ],
+   "explanation": "बिना Shift के यही कुंजियाँ तारीख डालती हैं।"
+  },
+  "pa": {
+   "stem": "Excel ਸੈੱਲ ਵਿੱਚ ਮੌਜੂਦਾ ਸਮਾਂ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "Ctrl + T",
+    "Ctrl + F2",
+    "Alt + T",
+    "Ctrl + Shift + ;"
+   ],
+   "explanation": "ਬਿਨਾਂ Shift ਦੇ ਇਹੀ ਕੀਆਂ ਤਰੀਕ ਪਾਉਂਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-118",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-015",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which shortcut takes the user to cell A1 of an Excel sheet?",
+   "options": [
+    "Home",
+    "Ctrl + Home",
+    "Ctrl + End",
+    "Page Up"
+   ],
+   "explanation": "Home alone goes to the first cell of the row."
+  },
+  "hi": {
+   "stem": "Excel शीट के सेल A1 पर किस शॉर्टकट से पहुँचते हैं?",
+   "options": [
+    "Home",
+    "Ctrl + Home",
+    "Ctrl + End",
+    "Page Up"
+   ],
+   "explanation": "केवल Home से पंक्ति के पहले सेल में जाते हैं।"
+  },
+  "pa": {
+   "stem": "Excel ਸ਼ੀਟ ਦੇ ਸੈੱਲ A1 ਉੱਤੇ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਪਹੁੰਚਦੇ ਹਾਂ?",
+   "options": [
+    "Home",
+    "Ctrl + Home",
+    "Ctrl + End",
+    "Page Up"
+   ],
+   "explanation": "ਸਿਰਫ਼ Home ਨਾਲ ਕਤਾਰ ਦੇ ਪਹਿਲੇ ਸੈੱਲ ਵਿੱਚ ਜਾਂਦੇ ਹਾਂ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-119",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-015",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which shortcut moves to the next worksheet in Excel?",
+   "options": [
+    "Ctrl + Tab",
+    "Page Down",
+    "Ctrl + Page Down",
+    "Ctrl + Page Up"
+   ],
+   "explanation": "Ctrl + Page Up goes back to the previous sheet."
+  },
+  "hi": {
+   "stem": "Excel में अगली वर्कशीट पर किस शॉर्टकट से जाते हैं?",
+   "options": [
+    "Ctrl + Tab",
+    "Page Down",
+    "Ctrl + Page Down",
+    "Ctrl + Page Up"
+   ],
+   "explanation": "Ctrl + Page Up पिछली शीट पर ले जाता है।"
+  },
+  "pa": {
+   "stem": "Excel ਵਿੱਚ ਅਗਲੀ ਵਰਕਸ਼ੀਟ ਉੱਤੇ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਜਾਂਦੇ ਹਾਂ?",
+   "options": [
+    "Ctrl + Tab",
+    "Page Down",
+    "Ctrl + Page Down",
+    "Ctrl + Page Up"
+   ],
+   "explanation": "Ctrl + Page Up ਪਿਛਲੀ ਸ਼ੀਟ ਉੱਤੇ ਲੈ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-120",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-004",
+  "qlId": "COM-003-QL-016",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "PowerPoint is mainly used to make",
+   "options": [
+    "presentations",
+    "databases",
+    "spreadsheets",
+    "web browsers"
+   ],
+   "explanation": "A finished presentation is shown as a slide show."
+  },
+  "hi": {
+   "stem": "PowerPoint का मुख्य उपयोग क्या बनाने में है?",
+   "options": [
+    "प्रेजेंटेशन",
+    "डाटाबेस",
+    "स्प्रेडशीट",
+    "वेब ब्राउजर"
+   ],
+   "explanation": "तैयार प्रेजेंटेशन को स्लाइड शो के रूप में दिखाते हैं।"
+  },
+  "pa": {
+   "stem": "PowerPoint ਦੀ ਮੁੱਖ ਵਰਤੋਂ ਕੀ ਬਣਾਉਣ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਪ੍ਰੈਜ਼ੈਂਟੇਸ਼ਨ",
+    "ਡਾਟਾਬੇਸ",
+    "ਸਪ੍ਰੈੱਡਸ਼ੀਟ",
+    "ਵੈੱਬ ਬ੍ਰਾਊਜ਼ਰ"
+   ],
+   "explanation": "ਤਿਆਰ ਪ੍ਰੈਜ਼ੈਂਟੇਸ਼ਨ ਨੂੰ ਸਲਾਈਡ ਸ਼ੋਅ ਵਜੋਂ ਵਿਖਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-121",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-004",
+  "qlId": "COM-003-QL-016",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which slide layout is normally used for the first slide of a presentation?",
+   "options": [
+    "Blank",
+    "Title Slide",
+    "Two Content",
+    "Comparison"
+   ],
+   "explanation": "It has boxes for a title and a subtitle."
+  },
+  "hi": {
+   "stem": "प्रेजेंटेशन की पहली स्लाइड के लिए सामान्यतः कौन-सा लेआउट होता है?",
+   "options": [
+    "Blank",
+    "Title Slide",
+    "Two Content",
+    "Comparison"
+   ],
+   "explanation": "इसमें शीर्षक और उपशीर्षक के बॉक्स होते हैं।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੈਜ਼ੈਂਟੇਸ਼ਨ ਦੀ ਪਹਿਲੀ ਸਲਾਈਡ ਲਈ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜਾ ਲੇਆਊਟ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "Blank",
+    "Title Slide",
+    "Two Content",
+    "Comparison"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਸਿਰਲੇਖ ਅਤੇ ਉਪ-ਸਿਰਲੇਖ ਦੇ ਡੱਬੇ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-122",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-004",
+  "qlId": "COM-003-QL-017",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Several shapes must move together as one on a slide. Which command is used?",
+   "options": [
+    "Crop",
+    "Rotate",
+    "Align",
+    "Group"
+   ],
+   "explanation": "Its shortcut is Ctrl + G."
+  },
+  "hi": {
+   "stem": "स्लाइड पर कई आकृतियाँ एक साथ खिसकानी हों, तो कौन-सा कमांड काम आता है?",
+   "options": [
+    "Crop",
+    "Rotate",
+    "Align",
+    "Group"
+   ],
+   "explanation": "इसका शॉर्टकट Ctrl + G है।"
+  },
+  "pa": {
+   "stem": "ਸਲਾਈਡ ਉੱਤੇ ਕਈ ਆਕ੍ਰਿਤੀਆਂ ਇਕੱਠੀਆਂ ਖਿਸਕਾਉਣੀਆਂ ਹੋਣ, ਤਾਂ ਕਿਹੜੀ ਕਮਾਂਡ ਕੰਮ ਆਉਂਦੀ ਹੈ?",
+   "options": [
+    "Crop",
+    "Rotate",
+    "Align",
+    "Group"
+   ],
+   "explanation": "ਇਸ ਦਾ ਸ਼ਾਰਟਕੱਟ Ctrl + G ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-123",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-004",
+  "qlId": "COM-003-QL-017",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which command cuts away the unwanted outer parts of a picture?",
+   "options": [
+    "Crop",
+    "Resize",
+    "Rotate",
+    "Recolor"
+   ],
+   "explanation": "Resizing changes the size but keeps the whole picture."
+  },
+  "hi": {
+   "stem": "चित्र के बाहरी अनचाहे भाग कौन-सा कमांड काटता है?",
+   "options": [
+    "Crop",
+    "Resize",
+    "Rotate",
+    "Recolor"
+   ],
+   "explanation": "Resize से आकार बदलता है, पर पूरा चित्र रहता है।"
+  },
+  "pa": {
+   "stem": "ਤਸਵੀਰ ਦੇ ਬਾਹਰਲੇ ਅਣਚਾਹੇ ਹਿੱਸੇ ਕਿਹੜੀ ਕਮਾਂਡ ਕੱਟਦੀ ਹੈ?",
+   "options": [
+    "Crop",
+    "Resize",
+    "Rotate",
+    "Recolor"
+   ],
+   "explanation": "Resize ਨਾਲ ਆਕਾਰ ਬਦਲਦਾ ਹੈ, ਪਰ ਪੂਰੀ ਤਸਵੀਰ ਰਹਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-124",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-004",
+  "qlId": "COM-003-QL-018",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which feature copies the animation of one object to another in PowerPoint?",
+   "options": [
+    "Format Painter",
+    "Slide Sorter",
+    "Animation Painter",
+    "Selection Pane"
+   ],
+   "explanation": "Format Painter copies colours and fonts, not animation."
+  },
+  "hi": {
+   "stem": "PowerPoint में एक वस्तु का एनिमेशन दूसरी पर कौन-सी सुविधा लगाती है?",
+   "options": [
+    "Format Painter",
+    "Slide Sorter",
+    "Animation Painter",
+    "Selection Pane"
+   ],
+   "explanation": "Format Painter रंग और फॉन्ट कॉपी करता है, एनिमेशन नहीं।"
+  },
+  "pa": {
+   "stem": "PowerPoint ਵਿੱਚ ਇੱਕ ਵਸਤੂ ਦੀ ਐਨੀਮੇਸ਼ਨ ਦੂਜੀ ਉੱਤੇ ਕਿਹੜੀ ਸਹੂਲਤ ਲਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "Format Painter",
+    "Slide Sorter",
+    "Animation Painter",
+    "Selection Pane"
+   ],
+   "explanation": "Format Painter ਰੰਗ ਅਤੇ ਫੌਂਟ ਕਾਪੀ ਕਰਦਾ ਹੈ, ਐਨੀਮੇਸ਼ਨ ਨਹੀਂ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-125",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-004",
+  "qlId": "COM-003-QL-019",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which shortcut starts a slide show from the slide now open?",
+   "options": [
+    "F5",
+    "Ctrl + F5",
+    "Shift + F5",
+    "Alt + F5"
+   ],
+   "explanation": "F5 alone starts it from the first slide."
+  },
+  "hi": {
+   "stem": "खुली हुई वर्तमान स्लाइड से स्लाइड शो किस शॉर्टकट से शुरू होता है?",
+   "options": [
+    "F5",
+    "Ctrl + F5",
+    "Shift + F5",
+    "Alt + F5"
+   ],
+   "explanation": "केवल F5 से यह पहली स्लाइड से शुरू होता है।"
+  },
+  "pa": {
+   "stem": "ਖੁੱਲ੍ਹੀ ਹੋਈ ਮੌਜੂਦਾ ਸਲਾਈਡ ਤੋਂ ਸਲਾਈਡ ਸ਼ੋਅ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "F5",
+    "Ctrl + F5",
+    "Shift + F5",
+    "Alt + F5"
+   ],
+   "explanation": "ਸਿਰਫ਼ F5 ਨਾਲ ਇਹ ਪਹਿਲੀ ਸਲਾਈਡ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-126",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-004",
+  "qlId": "COM-003-QL-019",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "During a slide show, typing 7 and pressing Enter",
+   "options": [
+    "opens slide 7",
+    "plays the show for 7 minutes",
+    "deletes slide 7",
+    "makes 7 copies"
+   ],
+   "explanation": "It is a quick way to jump to any slide."
+  },
+  "hi": {
+   "stem": "स्लाइड शो के दौरान 7 लिखकर Enter दबाने से क्या होता है?",
+   "options": [
+    "स्लाइड 7 खुलती है",
+    "शो 7 मिनट चलता है",
+    "स्लाइड 7 हटती है",
+    "7 प्रतियाँ बनती हैं"
+   ],
+   "explanation": "यह किसी भी स्लाइड पर जल्दी पहुँचने का तरीका है।"
+  },
+  "pa": {
+   "stem": "ਸਲਾਈਡ ਸ਼ੋਅ ਦੌਰਾਨ 7 ਲਿਖ ਕੇ Enter ਦੱਬਣ ਨਾਲ ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਸਲਾਈਡ 7 ਖੁੱਲ੍ਹਦੀ ਹੈ",
+    "ਸ਼ੋਅ 7 ਮਿੰਟ ਚੱਲਦਾ ਹੈ",
+    "ਸਲਾਈਡ 7 ਹਟਦੀ ਹੈ",
+    "7 ਨਕਲਾਂ ਬਣਦੀਆਂ ਹਨ"
+   ],
+   "explanation": "ਇਹ ਕਿਸੇ ਵੀ ਸਲਾਈਡ ਉੱਤੇ ਛੇਤੀ ਪਹੁੰਚਣ ਦਾ ਢੰਗ ਹੈ।"
+  }
+ },
+ {
   "id": "COM-003-OFFICE-TABS-CUR-001",
   "packageId": "COM-003-OFFICE-TABS",
   "cpId": "COM-003-CP-002",
@@ -10222,6 +12274,842 @@
   }
  },
  {
+  "id": "COM-003-OFFICE-TABS-CUR-043",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-030",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Typing D50 in the Name Box and pressing Enter",
+   "options": [
+    "moves to cell D50",
+    "adds 50 columns",
+    "deletes cell D50",
+    "writes D50 in the cell"
+   ],
+   "explanation": "It is a quick way to reach a far cell."
+  },
+  "hi": {
+   "stem": "Name Box में D50 लिखकर Enter दबाने से क्या होता है?",
+   "options": [
+    "सेल D50 पर पहुँच जाते हैं",
+    "50 कॉलम जुड़ते हैं",
+    "सेल D50 हट जाता है",
+    "सेल में D50 लिखा जाता है"
+   ],
+   "explanation": "यह दूर के सेल तक जल्दी पहुँचने का तरीका है।"
+  },
+  "pa": {
+   "stem": "Name Box ਵਿੱਚ D50 ਲਿਖ ਕੇ Enter ਦੱਬਣ ਨਾਲ ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਸੈੱਲ D50 ਉੱਤੇ ਪਹੁੰਚ ਜਾਂਦੇ ਹਾਂ",
+    "50 ਕਾਲਮ ਜੁੜਦੇ ਹਨ",
+    "ਸੈੱਲ D50 ਹਟ ਜਾਂਦਾ ਹੈ",
+    "ਸੈੱਲ ਵਿੱਚ D50 ਲਿਖਿਆ ਜਾਂਦਾ ਹੈ"
+   ],
+   "explanation": "ਇਹ ਦੂਰ ਦੇ ਸੈੱਲ ਤੱਕ ਛੇਤੀ ਪਹੁੰਚਣ ਦਾ ਢੰਗ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-044",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-031",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "A cell holds 0.25. Which button on the Home tab shows it as 25%?",
+   "options": [
+    "Comma Style",
+    "Increase Decimal",
+    "Percent Style",
+    "Merge & Center"
+   ],
+   "explanation": "Only the look changes. The value stays 0.25."
+  },
+  "hi": {
+   "stem": "सेल में 0.25 है। Home टैब का कौन-सा बटन उसे 25% दिखाता है?",
+   "options": [
+    "Comma Style",
+    "Increase Decimal",
+    "Percent Style",
+    "Merge & Center"
+   ],
+   "explanation": "केवल रूप बदलता है, मान 0.25 ही रहता है।"
+  },
+  "pa": {
+   "stem": "ਸੈੱਲ ਵਿੱਚ 0.25 ਹੈ। Home ਟੈਬ ਦਾ ਕਿਹੜਾ ਬਟਨ ਉਸ ਨੂੰ 25% ਵਿਖਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "Comma Style",
+    "Increase Decimal",
+    "Percent Style",
+    "Merge & Center"
+   ],
+   "explanation": "ਸਿਰਫ਼ ਰੂਪ ਬਦਲਦਾ ਹੈ, ਮੁੱਲ 0.25 ਹੀ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-045",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-031",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Only the result of a formula, not the formula itself, must be copied. Which command is used?",
+   "options": [
+    "Format Painter",
+    "Fill Down",
+    "Paste Special – Values",
+    "Paste Special – Formats"
+   ],
+   "explanation": "The copied number will not change later."
+  },
+  "hi": {
+   "stem": "सूत्र नहीं, केवल उसका परिणाम कॉपी करना हो, तो कौन-सा कमांड काम आता है?",
+   "options": [
+    "Format Painter",
+    "Fill Down",
+    "Paste Special – Values",
+    "Paste Special – Formats"
+   ],
+   "explanation": "कॉपी की गई संख्या बाद में नहीं बदलती।"
+  },
+  "pa": {
+   "stem": "ਫ਼ਾਰਮੂਲਾ ਨਹੀਂ, ਸਿਰਫ਼ ਉਸ ਦਾ ਨਤੀਜਾ ਕਾਪੀ ਕਰਨਾ ਹੋਵੇ, ਤਾਂ ਕਿਹੜੀ ਕਮਾਂਡ ਕੰਮ ਆਉਂਦੀ ਹੈ?",
+   "options": [
+    "Format Painter",
+    "Fill Down",
+    "Paste Special – Values",
+    "Paste Special – Formats"
+   ],
+   "explanation": "ਕਾਪੀ ਕੀਤੀ ਸੰਖਿਆ ਬਾਅਦ ਵਿੱਚ ਨਹੀਂ ਬਦਲਦੀ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-046",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-032",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which shortcut changes a range of data into an Excel table?",
+   "options": [
+    "Ctrl + T",
+    "Ctrl + B",
+    "Ctrl + M",
+    "Ctrl + E"
+   ],
+   "explanation": "A table gets filter buttons and striped rows by itself."
+  },
+  "hi": {
+   "stem": "डाटा की रेंज को Excel टेबल में किस शॉर्टकट से बदलते हैं?",
+   "options": [
+    "Ctrl + T",
+    "Ctrl + B",
+    "Ctrl + M",
+    "Ctrl + E"
+   ],
+   "explanation": "टेबल में फिल्टर बटन और धारीदार पंक्तियाँ अपने आप आती हैं।"
+  },
+  "pa": {
+   "stem": "ਡਾਟੇ ਦੀ ਰੇਂਜ ਨੂੰ Excel ਟੇਬਲ ਵਿੱਚ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਬਦਲਦੇ ਹਾਂ?",
+   "options": [
+    "Ctrl + T",
+    "Ctrl + B",
+    "Ctrl + M",
+    "Ctrl + E"
+   ],
+   "explanation": "ਟੇਬਲ ਵਿੱਚ ਫਿਲਟਰ ਬਟਨ ਅਤੇ ਧਾਰੀਦਾਰ ਕਤਾਰਾਂ ਆਪਣੇ-ਆਪ ਆਉਂਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-047",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-033",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A wide Excel sheet must be printed on a single page. Which setting helps?",
+   "options": [
+    "Freeze Panes",
+    "Wrap Text",
+    "Print Titles",
+    "Scale to Fit"
+   ],
+   "explanation": "It is on the Page Layout tab and makes the print smaller."
+  },
+  "hi": {
+   "stem": "चौड़ी Excel शीट को एक ही पृष्ठ पर छापना हो, तो कौन-सी सेटिंग काम आती है?",
+   "options": [
+    "Freeze Panes",
+    "Wrap Text",
+    "Print Titles",
+    "Scale to Fit"
+   ],
+   "explanation": "यह Page Layout टैब पर है और छपाई को छोटा करती है।"
+  },
+  "pa": {
+   "stem": "ਚੌੜੀ Excel ਸ਼ੀਟ ਨੂੰ ਇੱਕੋ ਪੰਨੇ ਉੱਤੇ ਛਾਪਣਾ ਹੋਵੇ, ਤਾਂ ਕਿਹੜੀ ਸੈਟਿੰਗ ਕੰਮ ਆਉਂਦੀ ਹੈ?",
+   "options": [
+    "Freeze Panes",
+    "Wrap Text",
+    "Print Titles",
+    "Scale to Fit"
+   ],
+   "explanation": "ਇਹ Page Layout ਟੈਬ ਉੱਤੇ ਹੈ ਅਤੇ ਛਪਾਈ ਨੂੰ ਛੋਟਾ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-048",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-034",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which command shows the formulas in all cells instead of their results?",
+   "options": [
+    "Name Manager",
+    "Show Formulas",
+    "Error Checking",
+    "AutoSum"
+   ],
+   "explanation": "It is on the Formulas tab."
+  },
+  "hi": {
+   "stem": "सभी सेल में परिणाम की जगह सूत्र कौन-सा कमांड दिखाता है?",
+   "options": [
+    "Name Manager",
+    "Show Formulas",
+    "Error Checking",
+    "AutoSum"
+   ],
+   "explanation": "यह Formulas टैब पर है।"
+  },
+  "pa": {
+   "stem": "ਸਾਰੇ ਸੈੱਲਾਂ ਵਿੱਚ ਨਤੀਜੇ ਦੀ ਥਾਂ ਫ਼ਾਰਮੂਲੇ ਕਿਹੜੀ ਕਮਾਂਡ ਵਿਖਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "Name Manager",
+    "Show Formulas",
+    "Error Checking",
+    "AutoSum"
+   ],
+   "explanation": "ਇਹ Formulas ਟੈਬ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-049",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-034",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which tool gives the range A1:A20 a name such as Marks?",
+   "options": [
+    "Name Manager",
+    "Data Validation",
+    "Freeze Panes",
+    "Goal Seek"
+   ],
+   "explanation": "The formula can then be written as =SUM(Marks)."
+  },
+  "hi": {
+   "stem": "रेंज A1:A20 को Marks जैसा नाम किस टूल से देते हैं?",
+   "options": [
+    "Name Manager",
+    "Data Validation",
+    "Freeze Panes",
+    "Goal Seek"
+   ],
+   "explanation": "तब सूत्र =SUM(Marks) लिखा जा सकता है।"
+  },
+  "pa": {
+   "stem": "ਰੇਂਜ A1:A20 ਨੂੰ Marks ਵਰਗਾ ਨਾਂ ਕਿਸ ਟੂਲ ਨਾਲ ਦਿੰਦੇ ਹਾਂ?",
+   "options": [
+    "Name Manager",
+    "Data Validation",
+    "Freeze Panes",
+    "Goal Seek"
+   ],
+   "explanation": "ਫਿਰ ਫ਼ਾਰਮੂਲਾ =SUM(Marks) ਲਿਖਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-050",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-035",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which command on the Data tab deletes rows that are entered twice?",
+   "options": [
+    "Text to Columns",
+    "Consolidate",
+    "Remove Duplicates",
+    "Clear Filter"
+   ],
+   "explanation": "The first entry is kept and the others are deleted."
+  },
+  "hi": {
+   "stem": "Data टैब का कौन-सा कमांड दो बार दर्ज पंक्तियाँ हटाता है?",
+   "options": [
+    "Text to Columns",
+    "Consolidate",
+    "Remove Duplicates",
+    "Clear Filter"
+   ],
+   "explanation": "पहली प्रविष्टि रहती है और बाकी हट जाती हैं।"
+  },
+  "pa": {
+   "stem": "Data ਟੈਬ ਦੀ ਕਿਹੜੀ ਕਮਾਂਡ ਦੋ ਵਾਰ ਦਰਜ ਕਤਾਰਾਂ ਹਟਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "Text to Columns",
+    "Consolidate",
+    "Remove Duplicates",
+    "Clear Filter"
+   ],
+   "explanation": "ਪਹਿਲਾ ਇੰਦਰਾਜ ਰਹਿੰਦਾ ਹੈ ਅਤੇ ਬਾਕੀ ਹਟ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-051",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-035",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which Excel tool finds the input value needed to get a desired result?",
+   "options": [
+    "Sort",
+    "Goal Seek",
+    "Subtotal",
+    "Flash Fill"
+   ],
+   "explanation": "It is under What-If Analysis on the Data tab."
+  },
+  "hi": {
+   "stem": "मनचाहा परिणाम पाने के लिए जरूरी इनपुट मान Excel का कौन-सा टूल खोजता है?",
+   "options": [
+    "Sort",
+    "Goal Seek",
+    "Subtotal",
+    "Flash Fill"
+   ],
+   "explanation": "यह Data टैब पर What-If Analysis में है।"
+  },
+  "pa": {
+   "stem": "ਮਨਚਾਹਿਆ ਨਤੀਜਾ ਲੈਣ ਲਈ ਲੋੜੀਂਦਾ ਇਨਪੁਟ ਮੁੱਲ Excel ਦਾ ਕਿਹੜਾ ਟੂਲ ਲੱਭਦਾ ਹੈ?",
+   "options": [
+    "Sort",
+    "Goal Seek",
+    "Subtotal",
+    "Flash Fill"
+   ],
+   "explanation": "ਇਹ Data ਟੈਬ ਉੱਤੇ What-If Analysis ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-052",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-036",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A remark added to an Excel cell, without changing its value, is made from which tab?",
+   "options": [
+    "Formulas",
+    "Data",
+    "Page Layout",
+    "Review"
+   ],
+   "explanation": "The command there is New Comment."
+  },
+  "hi": {
+   "stem": "Excel सेल का मान बदले बिना उस पर टिप्पणी किस टैब से जोड़ते हैं?",
+   "options": [
+    "Formulas",
+    "Data",
+    "Page Layout",
+    "Review"
+   ],
+   "explanation": "वहाँ New Comment कमांड होता है।"
+  },
+  "pa": {
+   "stem": "Excel ਸੈੱਲ ਦਾ ਮੁੱਲ ਬਦਲੇ ਬਿਨਾਂ ਉਸ ਉੱਤੇ ਟਿੱਪਣੀ ਕਿਸ ਟੈਬ ਤੋਂ ਜੋੜਦੇ ਹਾਂ?",
+   "options": [
+    "Formulas",
+    "Data",
+    "Page Layout",
+    "Review"
+   ],
+   "explanation": "ਉੱਥੇ New Comment ਕਮਾਂਡ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-053",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-037",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which Excel view shows where the pages will be cut when printed?",
+   "options": [
+    "Normal",
+    "Full Screen",
+    "Custom Views",
+    "Page Break Preview"
+   ],
+   "explanation": "Blue lines mark the breaks, and they can be dragged."
+  },
+  "hi": {
+   "stem": "छपाई में पृष्ठ कहाँ से कटेंगे, यह Excel का कौन-सा दृश्य दिखाता है?",
+   "options": [
+    "Normal",
+    "Full Screen",
+    "Custom Views",
+    "Page Break Preview"
+   ],
+   "explanation": "नीली रेखाएँ ब्रेक बताती हैं और इन्हें खींचा जा सकता है।"
+  },
+  "pa": {
+   "stem": "ਛਪਾਈ ਵਿੱਚ ਪੰਨੇ ਕਿੱਥੋਂ ਕੱਟੇ ਜਾਣਗੇ, ਇਹ Excel ਦਾ ਕਿਹੜਾ ਦ੍ਰਿਸ਼ ਵਿਖਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "Normal",
+    "Full Screen",
+    "Custom Views",
+    "Page Break Preview"
+   ],
+   "explanation": "ਨੀਲੀਆਂ ਲਕੀਰਾਂ ਬ੍ਰੇਕ ਦੱਸਦੀਆਂ ਹਨ ਅਤੇ ਇਨ੍ਹਾਂ ਨੂੰ ਖਿੱਚਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-054",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-038",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In Excel’s Print window, which choice prints every sheet of the file?",
+   "options": [
+    "Print Active Sheets",
+    "Print Entire Workbook",
+    "Print Selection",
+    "Print Titles"
+   ],
+   "explanation": "Print Active Sheets prints only the chosen sheet."
+  },
+  "hi": {
+   "stem": "Excel की Print विंडो में फाइल की हर शीट किस विकल्प से छपती है?",
+   "options": [
+    "Print Active Sheets",
+    "Print Entire Workbook",
+    "Print Selection",
+    "Print Titles"
+   ],
+   "explanation": "Print Active Sheets से केवल चुनी हुई शीट छपती है।"
+  },
+  "pa": {
+   "stem": "Excel ਦੀ Print ਵਿੰਡੋ ਵਿੱਚ ਫ਼ਾਈਲ ਦੀ ਹਰ ਸ਼ੀਟ ਕਿਸ ਵਿਕਲਪ ਨਾਲ ਛਪਦੀ ਹੈ?",
+   "options": [
+    "Print Active Sheets",
+    "Print Entire Workbook",
+    "Print Selection",
+    "Print Titles"
+   ],
+   "explanation": "Print Active Sheets ਨਾਲ ਸਿਰਫ਼ ਚੁਣੀ ਹੋਈ ਸ਼ੀਟ ਛਪਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-055",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-039",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In Normal view, the small pictures of the slides are seen in which part of the PowerPoint window?",
+   "options": [
+    "The right corner",
+    "The Title Bar",
+    "The left pane",
+    "The Notes pane"
+   ],
+   "explanation": "Slides can be dragged there to change their order."
+  },
+  "hi": {
+   "stem": "Normal दृश्य में स्लाइडों के छोटे चित्र PowerPoint विंडो के किस भाग में दिखते हैं?",
+   "options": [
+    "दाएँ कोने में",
+    "Title Bar में",
+    "बाएँ फलक में",
+    "Notes pane में"
+   ],
+   "explanation": "वहाँ स्लाइड को खींचकर उनका क्रम बदला जा सकता है।"
+  },
+  "pa": {
+   "stem": "Normal ਦ੍ਰਿਸ਼ ਵਿੱਚ ਸਲਾਈਡਾਂ ਦੀਆਂ ਛੋਟੀਆਂ ਤਸਵੀਰਾਂ PowerPoint ਵਿੰਡੋ ਦੇ ਕਿਸ ਹਿੱਸੇ ਵਿੱਚ ਦਿਸਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਸੱਜੇ ਕੋਨੇ ਵਿੱਚ",
+    "Title Bar ਵਿੱਚ",
+    "ਖੱਬੇ ਪਾਸੇ ਦੇ ਖ਼ਾਨੇ ਵਿੱਚ",
+    "Notes pane ਵਿੱਚ"
+   ],
+   "explanation": "ਉੱਥੇ ਸਲਾਈਡਾਂ ਨੂੰ ਖਿੱਚ ਕੇ ਉਨ੍ਹਾਂ ਦੀ ਤਰਤੀਬ ਬਦਲੀ ਜਾ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-056",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-040",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "A long presentation is divided into named parts such as Introduction and Results with which command?",
+   "options": [
+    "Section",
+    "Slide Size",
+    "Reset",
+    "Outline"
+   ],
+   "explanation": "Sections can be folded to work on one part at a time."
+  },
+  "hi": {
+   "stem": "लंबे प्रेजेंटेशन को Introduction और Results जैसे नाम वाले भागों में कौन-सा कमांड बाँटता है?",
+   "options": [
+    "Section",
+    "Slide Size",
+    "Reset",
+    "Outline"
+   ],
+   "explanation": "एक भाग पर काम करते समय बाकी सेक्शन समेटे जा सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਲੰਮੀ ਪ੍ਰੈਜ਼ੈਂਟੇਸ਼ਨ ਨੂੰ Introduction ਅਤੇ Results ਵਰਗੇ ਨਾਂਵਾਂ ਵਾਲੇ ਭਾਗਾਂ ਵਿੱਚ ਕਿਹੜੀ ਕਮਾਂਡ ਵੰਡਦੀ ਹੈ?",
+   "options": [
+    "Section",
+    "Slide Size",
+    "Reset",
+    "Outline"
+   ],
+   "explanation": "ਇੱਕ ਭਾਗ ਉੱਤੇ ਕੰਮ ਕਰਦਿਆਂ ਬਾਕੀ ਸੈਕਸ਼ਨ ਸਮੇਟੇ ਜਾ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-057",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-041",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which Insert command makes a slide show out of many photographs at once?",
+   "options": [
+    "Screenshot",
+    "Photo Album",
+    "Icons",
+    "Text Box"
+   ],
+   "explanation": "It places the chosen pictures on separate slides."
+  },
+  "hi": {
+   "stem": "Insert का कौन-सा कमांड बहुत-सी तस्वीरों से एक साथ प्रेजेंटेशन बनाता है?",
+   "options": [
+    "Screenshot",
+    "Photo Album",
+    "Icons",
+    "Text Box"
+   ],
+   "explanation": "यह चुनी हुई तस्वीरों को अलग-अलग स्लाइड पर रखता है।"
+  },
+  "pa": {
+   "stem": "Insert ਦੀ ਕਿਹੜੀ ਕਮਾਂਡ ਬਹੁਤ ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ ਤੋਂ ਇੱਕੋ ਵਾਰ ਪ੍ਰੈਜ਼ੈਂਟੇਸ਼ਨ ਬਣਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "Screenshot",
+    "Photo Album",
+    "Icons",
+    "Text Box"
+   ],
+   "explanation": "ਇਹ ਚੁਣੀਆਂ ਤਸਵੀਰਾਂ ਨੂੰ ਵੱਖ-ਵੱਖ ਸਲਾਈਡਾਂ ਉੱਤੇ ਰੱਖਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-058",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-042",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The colour or picture behind the content of a slide is changed with which command?",
+   "options": [
+    "Slide Show",
+    "New Slide",
+    "Header & Footer",
+    "Format Background"
+   ],
+   "explanation": "It is on the Design tab."
+  },
+  "hi": {
+   "stem": "स्लाइड की सामग्री के पीछे का रंग या चित्र किस कमांड से बदलते हैं?",
+   "options": [
+    "Slide Show",
+    "New Slide",
+    "Header & Footer",
+    "Format Background"
+   ],
+   "explanation": "यह Design टैब पर है।"
+  },
+  "pa": {
+   "stem": "ਸਲਾਈਡ ਦੀ ਸਮੱਗਰੀ ਪਿੱਛੇ ਦਾ ਰੰਗ ਜਾਂ ਤਸਵੀਰ ਕਿਸ ਕਮਾਂਡ ਨਾਲ ਬਦਲਦੇ ਹਾਂ?",
+   "options": [
+    "Slide Show",
+    "New Slide",
+    "Header & Footer",
+    "Format Background"
+   ],
+   "explanation": "ਇਹ Design ਟੈਬ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-059",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-043",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which button gives the same transition to every slide of the presentation?",
+   "options": [
+    "Apply To All",
+    "New Slide",
+    "Reset",
+    "Hide Slide"
+   ],
+   "explanation": "It is on the Transitions tab."
+  },
+  "hi": {
+   "stem": "प्रेजेंटेशन की हर स्लाइड को एक ही ट्रांजिशन किस बटन से मिलता है?",
+   "options": [
+    "Apply To All",
+    "New Slide",
+    "Reset",
+    "Hide Slide"
+   ],
+   "explanation": "यह Transitions टैब पर है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੈਜ਼ੈਂਟੇਸ਼ਨ ਦੀ ਹਰ ਸਲਾਈਡ ਨੂੰ ਇੱਕੋ ਟ੍ਰਾਂਜ਼ੀਸ਼ਨ ਕਿਸ ਬਟਨ ਨਾਲ ਮਿਲਦੀ ਹੈ?",
+   "options": [
+    "Apply To All",
+    "New Slide",
+    "Reset",
+    "Hide Slide"
+   ],
+   "explanation": "ਇਹ Transitions ਟੈਬ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-060",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-044",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "An object that is already on the slide must grow or spin to draw attention. Which kind of animation is this?",
+   "options": [
+    "Entrance",
+    "Exit",
+    "Emphasis",
+    "Transition"
+   ],
+   "explanation": "Exit animation takes the object off the slide."
+  },
+  "hi": {
+   "stem": "स्लाइड पर पहले से मौजूद वस्तु को ध्यान खींचने के लिए बड़ा होना या घूमना हो, तो यह कैसा एनिमेशन है?",
+   "options": [
+    "Entrance",
+    "Exit",
+    "Emphasis",
+    "Transition"
+   ],
+   "explanation": "Exit एनिमेशन वस्तु को स्लाइड से हटाता है।"
+  },
+  "pa": {
+   "stem": "ਸਲਾਈਡ ਉੱਤੇ ਪਹਿਲਾਂ ਤੋਂ ਮੌਜੂਦ ਵਸਤੂ ਨੇ ਧਿਆਨ ਖਿੱਚਣ ਲਈ ਵੱਡਾ ਹੋਣਾ ਜਾਂ ਘੁੰਮਣਾ ਹੋਵੇ, ਤਾਂ ਇਹ ਕਿਹੋ ਜਿਹੀ ਐਨੀਮੇਸ਼ਨ ਹੈ?",
+   "options": [
+    "Entrance",
+    "Exit",
+    "Emphasis",
+    "Transition"
+   ],
+   "explanation": "Exit ਐਨੀਮੇਸ਼ਨ ਵਸਤੂ ਨੂੰ ਸਲਾਈਡ ਤੋਂ ਹਟਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-061",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-045",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which feature shows notes on the speaker’s screen while the audience sees only the slides?",
+   "options": [
+    "Slide Sorter",
+    "Reading View",
+    "Presenter View",
+    "Outline View"
+   ],
+   "explanation": "It also shows the next slide and a timer."
+  },
+  "hi": {
+   "stem": "वक्ता की स्क्रीन पर नोट्स दिखें और दर्शक केवल स्लाइड देखें, यह किस सुविधा से होता है?",
+   "options": [
+    "Slide Sorter",
+    "Reading View",
+    "Presenter View",
+    "Outline View"
+   ],
+   "explanation": "यह अगली स्लाइड और टाइमर भी दिखाती है।"
+  },
+  "pa": {
+   "stem": "ਬੁਲਾਰੇ ਦੀ ਸਕਰੀਨ ਉੱਤੇ ਨੋਟਸ ਦਿਸਣ ਅਤੇ ਦਰਸ਼ਕ ਸਿਰਫ਼ ਸਲਾਈਡਾਂ ਵੇਖਣ, ਇਹ ਕਿਸ ਸਹੂਲਤ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "Slide Sorter",
+    "Reading View",
+    "Presenter View",
+    "Outline View"
+   ],
+   "explanation": "ਇਹ ਅਗਲੀ ਸਲਾਈਡ ਅਤੇ ਟਾਈਮਰ ਵੀ ਵਿਖਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-062",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-046",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which key runs the spelling check in PowerPoint, as it does in Word?",
+   "options": [
+    "F7",
+    "F2",
+    "F4",
+    "F12"
+   ],
+   "explanation": "F12 opens the Save As window."
+  },
+  "hi": {
+   "stem": "Word की तरह PowerPoint में भी वर्तनी की जाँच किस कुंजी से होती है?",
+   "options": [
+    "F7",
+    "F2",
+    "F4",
+    "F12"
+   ],
+   "explanation": "F12 से Save As विंडो खुलती है।"
+  },
+  "pa": {
+   "stem": "Word ਵਾਂਗ PowerPoint ਵਿੱਚ ਵੀ ਸ਼ਬਦ-ਜੋੜਾਂ ਦੀ ਜਾਂਚ ਕਿਸ ਕੀ ਨਾਲ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "F7",
+    "F2",
+    "F4",
+    "F12"
+   ],
+   "explanation": "F12 ਨਾਲ Save As ਵਿੰਡੋ ਖੁੱਲ੍ਹਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-063",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-047",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Slide Master is opened from which tab of PowerPoint?",
+   "options": [
+    "Insert",
+    "Home",
+    "Animations",
+    "View"
+   ],
+   "explanation": "Fonts changed there change on every slide."
+  },
+  "hi": {
+   "stem": "PowerPoint के किस टैब से Slide Master खुलता है?",
+   "options": [
+    "Insert",
+    "Home",
+    "Animations",
+    "View"
+   ],
+   "explanation": "वहाँ बदला गया फॉन्ट हर स्लाइड पर बदल जाता है।"
+  },
+  "pa": {
+   "stem": "PowerPoint ਦੇ ਕਿਸ ਟੈਬ ਤੋਂ Slide Master ਖੁੱਲ੍ਹਦਾ ਹੈ?",
+   "options": [
+    "Insert",
+    "Home",
+    "Animations",
+    "View"
+   ],
+   "explanation": "ਉੱਥੇ ਬਦਲਿਆ ਫੌਂਟ ਹਰ ਸਲਾਈਡ ਉੱਤੇ ਬਦਲ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-064",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-048",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the largest number of slides that PowerPoint can print on one handout page?",
+   "options": [
+    "4",
+    "9",
+    "6",
+    "12"
+   ],
+   "explanation": "Printing 3 slides on a page leaves lines for notes beside them."
+  },
+  "hi": {
+   "stem": "PowerPoint एक हैंडआउट पृष्ठ पर अधिकतम कितनी स्लाइड छाप सकता है?",
+   "options": [
+    "4",
+    "9",
+    "6",
+    "12"
+   ],
+   "explanation": "एक पृष्ठ पर 3 स्लाइड छापने पर साथ में नोट्स के लिए रेखाएँ बनती हैं।"
+  },
+  "pa": {
+   "stem": "PowerPoint ਇੱਕ ਹੈਂਡਆਊਟ ਪੰਨੇ ਉੱਤੇ ਵੱਧ ਤੋਂ ਵੱਧ ਕਿੰਨੀਆਂ ਸਲਾਈਡਾਂ ਛਾਪ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "4",
+    "9",
+    "6",
+    "12"
+   ],
+   "explanation": "ਇੱਕ ਪੰਨੇ ਉੱਤੇ 3 ਸਲਾਈਡਾਂ ਛਾਪਣ ਉੱਤੇ ਨਾਲ ਨੋਟਸ ਲਈ ਲਕੀਰਾਂ ਬਣਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
   "id": "COM-003-WORD-TABS-CUR-001",
   "packageId": "COM-003-WORD-TABS",
   "cpId": "COM-003-CP-002",
@@ -11169,6 +14057,1070 @@
     "2-5,7"
    ],
    "explanation": "ਕੌਮਾ ਵੱਖਰੇ ਪੰਨਿਆਂ ਲਈ ਅਤੇ ਹਾਈਫਨ ਲਗਾਤਾਰ ਪੰਨਿਆਂ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-026",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-020",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which bar at the top of MS Word shows the name of the open document?",
+   "options": [
+    "Status Bar",
+    "Scroll Bar",
+    "Taskbar",
+    "Title Bar"
+   ],
+   "explanation": "The buttons to minimise and close are also on it."
+  },
+  "hi": {
+   "stem": "MS Word में सबसे ऊपर खुले दस्तावेज का नाम कौन-सी पट्टी दिखाती है?",
+   "options": [
+    "Status Bar",
+    "Scroll Bar",
+    "Taskbar",
+    "Title Bar"
+   ],
+   "explanation": "छोटा करने और बंद करने के बटन भी इसी पर होते हैं।"
+  },
+  "pa": {
+   "stem": "MS Word ਵਿੱਚ ਸਭ ਤੋਂ ਉੱਪਰ ਖੁੱਲ੍ਹੇ ਦਸਤਾਵੇਜ਼ ਦਾ ਨਾਂ ਕਿਹੜੀ ਪੱਟੀ ਵਿਖਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "Status Bar",
+    "Scroll Bar",
+    "Taskbar",
+    "Title Bar"
+   ],
+   "explanation": "ਛੋਟਾ ਕਰਨ ਅਤੇ ਬੰਦ ਕਰਨ ਦੇ ਬਟਨ ਵੀ ਇਸੇ ਉੱਤੇ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-027",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-020",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The small toolbar with Save, Undo and Redo, to which other commands can be added, is the",
+   "options": [
+    "Quick Access Toolbar",
+    "Mini Toolbar",
+    "Status Bar",
+    "Task Pane"
+   ],
+   "explanation": "It can be placed above or below the Ribbon."
+  },
+  "hi": {
+   "stem": "Save, Undo और Redo वाली छोटी टूलबार, जिसमें और कमांड जोड़े जा सकते हैं, क्या कहलाती है?",
+   "options": [
+    "Quick Access Toolbar",
+    "Mini Toolbar",
+    "Status Bar",
+    "Task Pane"
+   ],
+   "explanation": "इसे Ribbon के ऊपर या नीचे रखा जा सकता है।"
+  },
+  "pa": {
+   "stem": "Save, Undo ਅਤੇ Redo ਵਾਲੀ ਛੋਟੀ ਟੂਲਬਾਰ, ਜਿਸ ਵਿੱਚ ਹੋਰ ਕਮਾਂਡਾਂ ਜੋੜੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ, ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "Quick Access Toolbar",
+    "Mini Toolbar",
+    "Status Bar",
+    "Task Pane"
+   ],
+   "explanation": "ਇਸ ਨੂੰ Ribbon ਦੇ ਉੱਪਰ ਜਾਂ ਹੇਠਾਂ ਰੱਖਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-028",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-020",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which shortcut hides or shows the Ribbon in MS Office?",
+   "options": [
+    "Ctrl + F4",
+    "Alt + F4",
+    "Ctrl + F1",
+    "Shift + F1"
+   ],
+   "explanation": "Alt + F4 closes the program."
+  },
+  "hi": {
+   "stem": "MS Office में Ribbon को छिपाने या दिखाने का शॉर्टकट क्या है?",
+   "options": [
+    "Ctrl + F4",
+    "Alt + F4",
+    "Ctrl + F1",
+    "Shift + F1"
+   ],
+   "explanation": "Alt + F4 प्रोग्राम को बंद करता है।"
+  },
+  "pa": {
+   "stem": "MS Office ਵਿੱਚ Ribbon ਨੂੰ ਲੁਕਾਉਣ ਜਾਂ ਵਿਖਾਉਣ ਦਾ ਸ਼ਾਰਟਕੱਟ ਕੀ ਹੈ?",
+   "options": [
+    "Ctrl + F4",
+    "Alt + F4",
+    "Ctrl + F1",
+    "Shift + F1"
+   ],
+   "explanation": "Alt + F4 ਪ੍ਰੋਗਰਾਮ ਨੂੰ ਬੰਦ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-029",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-021",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Bullets and numbering are in which group of the Home tab?",
+   "options": [
+    "Font",
+    "Clipboard",
+    "Paragraph",
+    "Editing"
+   ],
+   "explanation": "Cut, Copy and Paste are in the Clipboard group."
+  },
+  "hi": {
+   "stem": "बुलेट और नंबरिंग, Home टैब के किस समूह में हैं?",
+   "options": [
+    "Font",
+    "Clipboard",
+    "Paragraph",
+    "Editing"
+   ],
+   "explanation": "Cut, Copy और Paste, Clipboard समूह में हैं।"
+  },
+  "pa": {
+   "stem": "ਬੁਲੇਟ ਅਤੇ ਨੰਬਰਿੰਗ, Home ਟੈਬ ਦੇ ਕਿਸ ਸਮੂਹ ਵਿੱਚ ਹਨ?",
+   "options": [
+    "Font",
+    "Clipboard",
+    "Paragraph",
+    "Editing"
+   ],
+   "explanation": "Cut, Copy ਅਤੇ Paste, Clipboard ਸਮੂਹ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-030",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-021",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The button with the sign ¶ on the Home tab shows",
+   "options": [
+    "paragraph marks and spaces",
+    "spelling mistakes",
+    "page numbers",
+    "hidden files"
+   ],
+   "explanation": "These marks are not printed."
+  },
+  "hi": {
+   "stem": "Home टैब का ¶ चिह्न वाला बटन क्या दिखाता है?",
+   "options": [
+    "अनुच्छेद के चिह्न और खाली स्थान",
+    "वर्तनी की गलतियाँ",
+    "पृष्ठ संख्या",
+    "छिपी फाइलें"
+   ],
+   "explanation": "ये चिह्न छपाई में नहीं आते।"
+  },
+  "pa": {
+   "stem": "Home ਟੈਬ ਦਾ ¶ ਚਿੰਨ੍ਹ ਵਾਲਾ ਬਟਨ ਕੀ ਵਿਖਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪੈਰੇ ਦੇ ਚਿੰਨ੍ਹ ਅਤੇ ਖ਼ਾਲੀ ਥਾਂਵਾਂ",
+    "ਸ਼ਬਦ-ਜੋੜਾਂ ਦੀਆਂ ਗ਼ਲਤੀਆਂ",
+    "ਪੰਨਾ ਨੰਬਰ",
+    "ਲੁਕੀਆਂ ਫ਼ਾਈਲਾਂ"
+   ],
+   "explanation": "ਇਹ ਚਿੰਨ੍ਹ ਛਪਾਈ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦੇ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-031",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-021",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Text copied from a website must take the plain look of the document. Which paste option is right?",
+   "options": [
+    "Keep Source Formatting",
+    "Picture",
+    "Paste Link",
+    "Keep Text Only"
+   ],
+   "explanation": "It leaves out the old font, colour and links."
+  },
+  "hi": {
+   "stem": "वेबसाइट से कॉपी किया पाठ दस्तावेज के सादे रूप में चाहिए। कौन-सा पेस्ट विकल्प सही है?",
+   "options": [
+    "Keep Source Formatting",
+    "Picture",
+    "Paste Link",
+    "Keep Text Only"
+   ],
+   "explanation": "इससे पुराना फॉन्ट, रंग और लिंक नहीं आते।"
+  },
+  "pa": {
+   "stem": "ਵੈੱਬਸਾਈਟ ਤੋਂ ਕਾਪੀ ਕੀਤੀ ਲਿਖਤ ਦਸਤਾਵੇਜ਼ ਦੇ ਸਾਦੇ ਰੂਪ ਵਿੱਚ ਚਾਹੀਦੀ ਹੈ। ਕਿਹੜਾ ਪੇਸਟ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "Keep Source Formatting",
+    "Picture",
+    "Paste Link",
+    "Keep Text Only"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਪੁਰਾਣਾ ਫੌਂਟ, ਰੰਗ ਅਤੇ ਲਿੰਕ ਨਹੀਂ ਆਉਂਦੇ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-032",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-021",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which command on the Home tab removes bold, colour and size changes from the selected text at once?",
+   "options": [
+    "Change Case",
+    "Clear All Formatting",
+    "Text Effects",
+    "Shading"
+   ],
+   "explanation": "The words stay. Only their look changes."
+  },
+  "hi": {
+   "stem": "Home टैब का कौन-सा कमांड चुने हुए पाठ से बोल्ड, रंग और आकार के बदलाव एक साथ हटाता है?",
+   "options": [
+    "Change Case",
+    "Clear All Formatting",
+    "Text Effects",
+    "Shading"
+   ],
+   "explanation": "शब्द बने रहते हैं, केवल उनका रूप बदलता है।"
+  },
+  "pa": {
+   "stem": "Home ਟੈਬ ਦੀ ਕਿਹੜੀ ਕਮਾਂਡ ਚੁਣੀ ਹੋਈ ਲਿਖਤ ਤੋਂ ਬੋਲਡ, ਰੰਗ ਅਤੇ ਆਕਾਰ ਦੀਆਂ ਤਬਦੀਲੀਆਂ ਇੱਕੋ ਵਾਰ ਹਟਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "Change Case",
+    "Clear All Formatting",
+    "Text Effects",
+    "Shading"
+   ],
+   "explanation": "ਸ਼ਬਦ ਰਹਿੰਦੇ ਹਨ, ਸਿਰਫ਼ ਉਨ੍ਹਾਂ ਦਾ ਰੂਪ ਬਦਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-033",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-022",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which Insert command adds a ready-made front page with a title and a date?",
+   "options": [
+    "Cover Page",
+    "Blank Page",
+    "Page Break",
+    "Header"
+   ],
+   "explanation": "It is placed at the beginning of the document."
+  },
+  "hi": {
+   "stem": "शीर्षक और तारीख वाला तैयार पहला पृष्ठ Insert के किस कमांड से जुड़ता है?",
+   "options": [
+    "Cover Page",
+    "Blank Page",
+    "Page Break",
+    "Header"
+   ],
+   "explanation": "यह दस्तावेज की शुरुआत में लगता है।"
+  },
+  "pa": {
+   "stem": "ਸਿਰਲੇਖ ਅਤੇ ਤਰੀਕ ਵਾਲਾ ਤਿਆਰ ਪਹਿਲਾ ਪੰਨਾ Insert ਦੀ ਕਿਸ ਕਮਾਂਡ ਨਾਲ ਜੁੜਦਾ ਹੈ?",
+   "options": [
+    "Cover Page",
+    "Blank Page",
+    "Page Break",
+    "Header"
+   ],
+   "explanation": "ਇਹ ਦਸਤਾਵੇਜ਼ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਲੱਗਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-034",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-022",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "A named place in a Word document to which the reader can jump later is a",
+   "options": [
+    "watermark",
+    "comment",
+    "bookmark",
+    "caption"
+   ],
+   "explanation": "It is added from the Insert tab."
+  },
+  "hi": {
+   "stem": "Word दस्तावेज में नाम देकर चिह्नित जगह, जहाँ बाद में सीधे पहुँचा जा सके, क्या कहलाती है?",
+   "options": [
+    "वॉटरमार्क",
+    "कमेंट",
+    "बुकमार्क",
+    "कैप्शन"
+   ],
+   "explanation": "इसे Insert टैब से जोड़ते हैं।"
+  },
+  "pa": {
+   "stem": "Word ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਨਾਂ ਦੇ ਕੇ ਮਿਥੀ ਥਾਂ, ਜਿੱਥੇ ਬਾਅਦ ਵਿੱਚ ਸਿੱਧਾ ਪਹੁੰਚਿਆ ਜਾ ਸਕੇ, ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਵਾਟਰਮਾਰਕ",
+    "ਕਮੈਂਟ",
+    "ਬੁੱਕਮਾਰਕ",
+    "ਕੈਪਸ਼ਨ"
+   ],
+   "explanation": "ਇਹ Insert ਟੈਬ ਤੋਂ ਜੋੜਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-035",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-022",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The formula x² + 2x + 1 is best typed in Word with which Insert command?",
+   "options": [
+    "Text Box",
+    "Equation",
+    "WordArt",
+    "Drop Cap"
+   ],
+   "explanation": "Its shortcut is Alt + =."
+  },
+  "hi": {
+   "stem": "Word में x² + 2x + 1 जैसा सूत्र Insert के किस कमांड से लिखना सबसे अच्छा है?",
+   "options": [
+    "Text Box",
+    "Equation",
+    "WordArt",
+    "Drop Cap"
+   ],
+   "explanation": "इसका शॉर्टकट Alt + = है।"
+  },
+  "pa": {
+   "stem": "Word ਵਿੱਚ x² + 2x + 1 ਵਰਗਾ ਸੂਤਰ Insert ਦੀ ਕਿਸ ਕਮਾਂਡ ਨਾਲ ਲਿਖਣਾ ਸਭ ਤੋਂ ਚੰਗਾ ਹੈ?",
+   "options": [
+    "Text Box",
+    "Equation",
+    "WordArt",
+    "Drop Cap"
+   ],
+   "explanation": "ਇਸ ਦਾ ਸ਼ਾਰਟਕੱਟ Alt + = ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-036",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-022",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which command joins two selected cells of a Word table into one?",
+   "options": [
+    "Split Cells",
+    "AutoFit",
+    "Sort",
+    "Merge Cells"
+   ],
+   "explanation": "Split Cells does the opposite."
+  },
+  "hi": {
+   "stem": "Word तालिका के दो चुने हुए सेल को मिलाकर एक कौन-सा कमांड बनाता है?",
+   "options": [
+    "Split Cells",
+    "AutoFit",
+    "Sort",
+    "Merge Cells"
+   ],
+   "explanation": "Split Cells इसका उलटा काम करता है।"
+  },
+  "pa": {
+   "stem": "Word ਸਾਰਣੀ ਦੇ ਦੋ ਚੁਣੇ ਹੋਏ ਸੈੱਲਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਇੱਕ ਕਿਹੜੀ ਕਮਾਂਡ ਬਣਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "Split Cells",
+    "AutoFit",
+    "Sort",
+    "Merge Cells"
+   ],
+   "explanation": "Split Cells ਇਸ ਦਾ ਉਲਟ ਕੰਮ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-037",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-023",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A ready set of fonts and colours for the whole Word document is chosen from the Design tab as a",
+   "options": [
+    "macro",
+    "footnote",
+    "bookmark",
+    "theme"
+   ],
+   "explanation": "Changing it changes the look of the full document."
+  },
+  "hi": {
+   "stem": "पूरे Word दस्तावेज के लिए फॉन्ट और रंगों का तैयार समूह Design टैब से किस रूप में चुनते हैं?",
+   "options": [
+    "मैक्रो",
+    "फुटनोट",
+    "बुकमार्क",
+    "थीम"
+   ],
+   "explanation": "इसे बदलने पर पूरे दस्तावेज का रूप बदल जाता है।"
+  },
+  "pa": {
+   "stem": "ਪੂਰੇ Word ਦਸਤਾਵੇਜ਼ ਲਈ ਫੌਂਟਾਂ ਅਤੇ ਰੰਗਾਂ ਦਾ ਤਿਆਰ ਸਮੂਹ Design ਟੈਬ ਤੋਂ ਕਿਸ ਰੂਪ ਵਿੱਚ ਚੁਣਦੇ ਹਾਂ?",
+   "options": [
+    "ਮੈਕਰੋ",
+    "ਫੁੱਟਨੋਟ",
+    "ਬੁੱਕਮਾਰਕ",
+    "ਥੀਮ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਬਦਲਣ ਉੱਤੇ ਪੂਰੇ ਦਸਤਾਵੇਜ਼ ਦਾ ਰੂਪ ਬਦਲ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-038",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-023",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which of these is NOT on the Design tab of MS Word?",
+   "options": [
+    "Watermark",
+    "Line and Page Breaks",
+    "Page Color",
+    "Page Borders"
+   ],
+   "explanation": "Breaks are handled from the Layout tab and paragraph settings."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सा MS Word के Design टैब पर नहीं है?",
+   "options": [
+    "Watermark",
+    "Line and Page Breaks",
+    "Page Color",
+    "Page Borders"
+   ],
+   "explanation": "ब्रेक का काम Layout टैब और अनुच्छेद की सेटिंग से होता है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਚੀਜ਼ MS Word ਦੇ Design ਟੈਬ ਉੱਤੇ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "Watermark",
+    "Line and Page Breaks",
+    "Page Color",
+    "Page Borders"
+   ],
+   "explanation": "ਬ੍ਰੇਕ ਦਾ ਕੰਮ Layout ਟੈਬ ਅਤੇ ਪੈਰੇ ਦੀ ਸੈਟਿੰਗ ਤੋਂ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-039",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-024",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Portrait and Landscape are the two choices under which command of the Layout tab?",
+   "options": [
+    "Margins",
+    "Columns",
+    "Orientation",
+    "Hyphenation"
+   ],
+   "explanation": "In Portrait, the page is taller than it is wide."
+  },
+  "hi": {
+   "stem": "Portrait और Landscape, Layout टैब के किस कमांड के दो विकल्प हैं?",
+   "options": [
+    "Margins",
+    "Columns",
+    "Orientation",
+    "Hyphenation"
+   ],
+   "explanation": "Portrait में पृष्ठ की ऊँचाई चौड़ाई से अधिक होती है।"
+  },
+  "pa": {
+   "stem": "Portrait ਅਤੇ Landscape, Layout ਟੈਬ ਦੀ ਕਿਸ ਕਮਾਂਡ ਦੇ ਦੋ ਵਿਕਲਪ ਹਨ?",
+   "options": [
+    "Margins",
+    "Columns",
+    "Orientation",
+    "Hyphenation"
+   ],
+   "explanation": "Portrait ਵਿੱਚ ਪੰਨੇ ਦੀ ਉਚਾਈ ਚੌੜਾਈ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-040",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-024",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which command prints a number before every line of a document, as in legal papers?",
+   "options": [
+    "Line Numbers",
+    "Page Numbers",
+    "Word Count",
+    "Bullets"
+   ],
+   "explanation": "It is on the Layout tab."
+  },
+  "hi": {
+   "stem": "कानूनी कागजों की तरह हर पंक्ति के आगे संख्या कौन-सा कमांड छापता है?",
+   "options": [
+    "Line Numbers",
+    "Page Numbers",
+    "Word Count",
+    "Bullets"
+   ],
+   "explanation": "यह Layout टैब पर है।"
+  },
+  "pa": {
+   "stem": "ਕਾਨੂੰਨੀ ਕਾਗ਼ਜ਼ਾਂ ਵਾਂਗ ਹਰ ਲਾਈਨ ਅੱਗੇ ਨੰਬਰ ਕਿਹੜੀ ਕਮਾਂਡ ਛਾਪਦੀ ਹੈ?",
+   "options": [
+    "Line Numbers",
+    "Page Numbers",
+    "Word Count",
+    "Bullets"
+   ],
+   "explanation": "ਇਹ Layout ਟੈਬ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-041",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-024",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which command breaks a long word at the end of a line with a small dash?",
+   "options": [
+    "Indentation",
+    "Hyphenation",
+    "Justification",
+    "Orientation"
+   ],
+   "explanation": "It avoids wide gaps between words."
+  },
+  "hi": {
+   "stem": "पंक्ति के अंत में लंबे शब्द को छोटी रेखा से कौन-सा कमांड तोड़ता है?",
+   "options": [
+    "Indentation",
+    "Hyphenation",
+    "Justification",
+    "Orientation"
+   ],
+   "explanation": "इससे शब्दों के बीच चौड़ी खाली जगह नहीं बनती।"
+  },
+  "pa": {
+   "stem": "ਲਾਈਨ ਦੇ ਅੰਤ ਵਿੱਚ ਲੰਮੇ ਸ਼ਬਦ ਨੂੰ ਛੋਟੀ ਲਕੀਰ ਨਾਲ ਕਿਹੜੀ ਕਮਾਂਡ ਤੋੜਦੀ ਹੈ?",
+   "options": [
+    "Indentation",
+    "Hyphenation",
+    "Justification",
+    "Orientation"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਸ਼ਬਦਾਂ ਵਿਚਕਾਰ ਚੌੜੀ ਖ਼ਾਲੀ ਥਾਂ ਨਹੀਂ ਬਣਦੀ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-042",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-025",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The line ‘Figure 1: Map of Punjab’ under a picture is added in Word as a",
+   "options": [
+    "header",
+    "watermark",
+    "comment",
+    "caption"
+   ],
+   "explanation": "Insert Caption is on the References tab."
+  },
+  "hi": {
+   "stem": "चित्र के नीचे ‘Figure 1: Map of Punjab’ जैसी पंक्ति Word में किस रूप में जोड़ी जाती है?",
+   "options": [
+    "हेडर",
+    "वॉटरमार्क",
+    "कमेंट",
+    "कैप्शन"
+   ],
+   "explanation": "Insert Caption, References टैब पर है।"
+  },
+  "pa": {
+   "stem": "ਤਸਵੀਰ ਹੇਠ ‘Figure 1: Map of Punjab’ ਵਰਗੀ ਲਾਈਨ Word ਵਿੱਚ ਕਿਸ ਰੂਪ ਵਿੱਚ ਜੋੜੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਹੈਡਰ",
+    "ਵਾਟਰਮਾਰਕ",
+    "ਕਮੈਂਟ",
+    "ਕੈਪਸ਼ਨ"
+   ],
+   "explanation": "Insert Caption, References ਟੈਬ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-043",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-025",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Headings were changed after the Table of Contents was made. What should be done?",
+   "options": [
+    "Use Update Table",
+    "Type it all again",
+    "Save As a new file",
+    "Turn on Track Changes"
+   ],
+   "explanation": "Word then reads the headings and page numbers afresh."
+  },
+  "hi": {
+   "stem": "विषय सूची बनने के बाद शीर्षक बदल दिए गए। अब क्या करना चाहिए?",
+   "options": [
+    "Update Table चुनना",
+    "सब दोबारा टाइप करना",
+    "नई फाइल के रूप में सहेजना",
+    "Track Changes चालू करना"
+   ],
+   "explanation": "तब Word शीर्षक और पृष्ठ संख्या फिर से पढ़ता है।"
+  },
+  "pa": {
+   "stem": "ਵਿਸ਼ਾ ਸੂਚੀ ਬਣਨ ਤੋਂ ਬਾਅਦ ਸਿਰਲੇਖ ਬਦਲ ਦਿੱਤੇ ਗਏ। ਹੁਣ ਕੀ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ?",
+   "options": [
+    "Update Table ਚੁਣਨਾ",
+    "ਸਭ ਮੁੜ ਟਾਈਪ ਕਰਨਾ",
+    "ਨਵੀਂ ਫ਼ਾਈਲ ਵਜੋਂ ਸਾਂਭਣਾ",
+    "Track Changes ਚਾਲੂ ਕਰਨਾ"
+   ],
+   "explanation": "ਫਿਰ Word ਸਿਰਲੇਖ ਅਤੇ ਪੰਨਾ ਨੰਬਰ ਮੁੜ ਪੜ੍ਹਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-044",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-025",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which shortcut inserts a footnote in MS Word?",
+   "options": [
+    "Ctrl + F",
+    "Alt + F",
+    "Alt + Ctrl + F",
+    "Shift + F3"
+   ],
+   "explanation": "Alt + Ctrl + D inserts an endnote."
+  },
+  "hi": {
+   "stem": "MS Word में फुटनोट जोड़ने का शॉर्टकट क्या है?",
+   "options": [
+    "Ctrl + F",
+    "Alt + F",
+    "Alt + Ctrl + F",
+    "Shift + F3"
+   ],
+   "explanation": "Alt + Ctrl + D से एंडनोट जुड़ता है।"
+  },
+  "pa": {
+   "stem": "MS Word ਵਿੱਚ ਫੁੱਟਨੋਟ ਜੋੜਨ ਦਾ ਸ਼ਾਰਟਕੱਟ ਕੀ ਹੈ?",
+   "options": [
+    "Ctrl + F",
+    "Alt + F",
+    "Alt + Ctrl + F",
+    "Shift + F3"
+   ],
+   "explanation": "Alt + Ctrl + D ਨਾਲ ਐਂਡਨੋਟ ਜੁੜਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-045",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-026",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In Mail Merge, the list of people who will get the letter is chosen with",
+   "options": [
+    "Insert Merge Field",
+    "Preview Results",
+    "Select Recipients",
+    "Start Enforcement"
+   ],
+   "explanation": "The list can be an Excel sheet or Outlook contacts."
+  },
+  "hi": {
+   "stem": "Mail Merge में पत्र पाने वालों की सूची किस कमांड से चुनते हैं?",
+   "options": [
+    "Insert Merge Field",
+    "Preview Results",
+    "Select Recipients",
+    "Start Enforcement"
+   ],
+   "explanation": "यह सूची Excel शीट या Outlook के संपर्क हो सकती है।"
+  },
+  "pa": {
+   "stem": "Mail Merge ਵਿੱਚ ਚਿੱਠੀ ਲੈਣ ਵਾਲਿਆਂ ਦੀ ਸੂਚੀ ਕਿਸ ਕਮਾਂਡ ਨਾਲ ਚੁਣਦੇ ਹਾਂ?",
+   "options": [
+    "Insert Merge Field",
+    "Preview Results",
+    "Select Recipients",
+    "Start Enforcement"
+   ],
+   "explanation": "ਇਹ ਸੂਚੀ Excel ਸ਼ੀਟ ਜਾਂ Outlook ਦੇ ਸੰਪਰਕ ਹੋ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-046",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-026",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In a merge letter, «Name» is an example of a",
+   "options": [
+    "merge field",
+    "header",
+    "macro",
+    "hyperlink"
+   ],
+   "explanation": "Each letter shows a different name in its place."
+  },
+  "hi": {
+   "stem": "मर्ज पत्र में «Name» किसका उदाहरण है?",
+   "options": [
+    "मर्ज फील्ड",
+    "हेडर",
+    "मैक्रो",
+    "हाइपरलिंक"
+   ],
+   "explanation": "इसकी जगह हर पत्र में अलग नाम आता है।"
+  },
+  "pa": {
+   "stem": "ਮਰਜ ਚਿੱਠੀ ਵਿੱਚ «Name» ਕਿਸ ਦੀ ਮਿਸਾਲ ਹੈ?",
+   "options": [
+    "ਮਰਜ ਫੀਲਡ",
+    "ਹੈਡਰ",
+    "ਮੈਕਰੋ",
+    "ਹਾਈਪਰਲਿੰਕ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਥਾਂ ਹਰ ਚਿੱਠੀ ਵਿੱਚ ਵੱਖਰਾ ਨਾਂ ਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-047",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-027",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which command on the Review tab shows how many words a document has?",
+   "options": [
+    "Thesaurus",
+    "Compare",
+    "Translate",
+    "Word Count"
+   ],
+   "explanation": "It also shows the number of pages and lines."
+  },
+  "hi": {
+   "stem": "Review टैब का कौन-सा कमांड बताता है कि दस्तावेज में कितने शब्द हैं?",
+   "options": [
+    "Thesaurus",
+    "Compare",
+    "Translate",
+    "Word Count"
+   ],
+   "explanation": "यह पृष्ठों और पंक्तियों की संख्या भी दिखाता है।"
+  },
+  "pa": {
+   "stem": "Review ਟੈਬ ਦੀ ਕਿਹੜੀ ਕਮਾਂਡ ਦੱਸਦੀ ਹੈ ਕਿ ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਕਿੰਨੇ ਸ਼ਬਦ ਹਨ?",
+   "options": [
+    "Thesaurus",
+    "Compare",
+    "Translate",
+    "Word Count"
+   ],
+   "explanation": "ਇਹ ਪੰਨਿਆਂ ਅਤੇ ਲਾਈਨਾਂ ਦੀ ਗਿਣਤੀ ਵੀ ਵਿਖਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-048",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-027",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Two versions of the same letter must be checked for differences. Which command helps?",
+   "options": [
+    "Combine Shapes",
+    "Compare",
+    "Split",
+    "Arrange All"
+   ],
+   "explanation": "Word marks the differences in a new document."
+  },
+  "hi": {
+   "stem": "एक ही पत्र के दो रूपों में अंतर देखना हो, तो कौन-सा कमांड काम आता है?",
+   "options": [
+    "Combine Shapes",
+    "Compare",
+    "Split",
+    "Arrange All"
+   ],
+   "explanation": "Word अंतर को एक नए दस्तावेज में चिह्नित करता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕੋ ਚਿੱਠੀ ਦੇ ਦੋ ਰੂਪਾਂ ਵਿੱਚ ਫ਼ਰਕ ਵੇਖਣਾ ਹੋਵੇ, ਤਾਂ ਕਿਹੜੀ ਕਮਾਂਡ ਕੰਮ ਆਉਂਦੀ ਹੈ?",
+   "options": [
+    "Combine Shapes",
+    "Compare",
+    "Split",
+    "Arrange All"
+   ],
+   "explanation": "Word ਫ਼ਰਕ ਨੂੰ ਇੱਕ ਨਵੇਂ ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਨਿਸ਼ਾਨਬੱਧ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-049",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-028",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In which tab of MS Word is the Zoom command found?",
+   "options": [
+    "View",
+    "Insert",
+    "Layout",
+    "Mailings"
+   ],
+   "explanation": "Zoom changes the size on the screen, not in print."
+  },
+  "hi": {
+   "stem": "Zoom कमांड MS Word के किस टैब पर है?",
+   "options": [
+    "View",
+    "Insert",
+    "Layout",
+    "Mailings"
+   ],
+   "explanation": "Zoom से स्क्रीन पर आकार बदलता है, छपाई में नहीं।"
+  },
+  "pa": {
+   "stem": "Zoom ਕਮਾਂਡ MS Word ਦੇ ਕਿਸ ਟੈਬ ਉੱਤੇ ਹੈ?",
+   "options": [
+    "View",
+    "Insert",
+    "Layout",
+    "Mailings"
+   ],
+   "explanation": "Zoom ਨਾਲ ਸਕਰੀਨ ਉੱਤੇ ਆਕਾਰ ਬਦਲਦਾ ਹੈ, ਛਪਾਈ ਵਿੱਚ ਨਹੀਂ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-050",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-028",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which view of MS Word shows only headings, so that sections can be moved easily?",
+   "options": [
+    "Print Layout",
+    "Read Mode",
+    "Outline",
+    "Web Layout"
+   ],
+   "explanation": "Read Mode is meant for reading on the screen."
+  },
+  "hi": {
+   "stem": "MS Word का कौन-सा दृश्य केवल शीर्षक दिखा सकता है, जिससे खंडों को खिसकाना आसान हो?",
+   "options": [
+    "Print Layout",
+    "Read Mode",
+    "Outline",
+    "Web Layout"
+   ],
+   "explanation": "Read Mode स्क्रीन पर पढ़ने के लिए है।"
+  },
+  "pa": {
+   "stem": "MS Word ਦਾ ਕਿਹੜਾ ਦ੍ਰਿਸ਼ ਸਿਰਫ਼ ਸਿਰਲੇਖ ਵਿਖਾ ਸਕਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਹਿੱਸੇ ਖਿਸਕਾਉਣੇ ਸੌਖੇ ਹੋਣ?",
+   "options": [
+    "Print Layout",
+    "Read Mode",
+    "Outline",
+    "Web Layout"
+   ],
+   "explanation": "Read Mode ਸਕਰੀਨ ਉੱਤੇ ਪੜ੍ਹਨ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-051",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-028",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The first and the last page of one long document must be seen together. Which View command is used?",
+   "options": [
+    "Zoom",
+    "Split",
+    "Ruler",
+    "Gridlines"
+   ],
+   "explanation": "It divides the window into two parts that scroll separately."
+  },
+  "hi": {
+   "stem": "एक लंबे दस्तावेज का पहला और अंतिम पृष्ठ एक साथ देखना हो, तो View का कौन-सा कमांड काम आता है?",
+   "options": [
+    "Zoom",
+    "Split",
+    "Ruler",
+    "Gridlines"
+   ],
+   "explanation": "यह विंडो को दो भागों में बाँटता है, जो अलग-अलग स्क्रॉल होते हैं।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਲੰਮੇ ਦਸਤਾਵੇਜ਼ ਦਾ ਪਹਿਲਾ ਅਤੇ ਆਖ਼ਰੀ ਪੰਨਾ ਇਕੱਠੇ ਵੇਖਣੇ ਹੋਣ, ਤਾਂ View ਦੀ ਕਿਹੜੀ ਕਮਾਂਡ ਕੰਮ ਆਉਂਦੀ ਹੈ?",
+   "options": [
+    "Zoom",
+    "Split",
+    "Ruler",
+    "Gridlines"
+   ],
+   "explanation": "ਇਹ ਵਿੰਡੋ ਨੂੰ ਦੋ ਭਾਗਾਂ ਵਿੱਚ ਵੰਡਦੀ ਹੈ, ਜਿਹੜੇ ਵੱਖੋ-ਵੱਖ ਸਕਰੋਲ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-052",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-029",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Open, Save, Print and Close are found under which tab of MS Word?",
+   "options": [
+    "Home",
+    "View",
+    "Insert",
+    "File"
+   ],
+   "explanation": "The screen that opens from it is called the Backstage view."
+  },
+  "hi": {
+   "stem": "Open, Save, Print और Close, MS Word के किस टैब में मिलते हैं?",
+   "options": [
+    "Home",
+    "View",
+    "Insert",
+    "File"
+   ],
+   "explanation": "इससे खुलने वाली स्क्रीन को Backstage view कहते हैं।"
+  },
+  "pa": {
+   "stem": "Open, Save, Print ਅਤੇ Close, MS Word ਦੇ ਕਿਸ ਟੈਬ ਵਿੱਚ ਮਿਲਦੇ ਹਨ?",
+   "options": [
+    "Home",
+    "View",
+    "Insert",
+    "File"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਖੁੱਲ੍ਹਣ ਵਾਲੀ ਸਕਰੀਨ ਨੂੰ Backstage view ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-053",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-029",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "How can a Word document be set so that it opens only with a password?",
+   "options": [
+    "Home – Styles",
+    "Insert – Text Box",
+    "View – Zoom",
+    "File – Info – Protect Document"
+   ],
+   "explanation": "The option there is Encrypt with Password."
+  },
+  "hi": {
+   "stem": "Word दस्तावेज को ऐसा कैसे बनाते हैं कि वह केवल पासवर्ड से खुले?",
+   "options": [
+    "Home – Styles",
+    "Insert – Text Box",
+    "View – Zoom",
+    "File – Info – Protect Document"
+   ],
+   "explanation": "वहाँ Encrypt with Password विकल्प होता है।"
+  },
+  "pa": {
+   "stem": "Word ਦਸਤਾਵੇਜ਼ ਨੂੰ ਅਜਿਹਾ ਕਿਵੇਂ ਬਣਾਉਂਦੇ ਹਾਂ ਕਿ ਉਹ ਸਿਰਫ਼ ਪਾਸਵਰਡ ਨਾਲ ਖੁੱਲ੍ਹੇ?",
+   "options": [
+    "Home – Styles",
+    "Insert – Text Box",
+    "View – Zoom",
+    "File – Info – Protect Document"
+   ],
+   "explanation": "ਉੱਥੇ Encrypt with Password ਵਿਕਲਪ ਹੁੰਦਾ ਹੈ।"
   }
  },
  {
@@ -21163,6 +25115,1716 @@
     "CREATE, UPDATE, GRANT"
    ],
    "explanation": "DML ਦਾ ਪੂਰਾ ਨਾਂ ਡਾਟਾ ਮੈਨੀਪੁਲੇਸ਼ਨ ਲੈਂਗੁਏਜ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-039",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which of these is application software?",
+   "options": [
+    "Windows 11",
+    "Linux",
+    "MS Word",
+    "Device driver"
+   ],
+   "explanation": "Windows and Linux are operating systems."
+  },
+  "hi": {
+   "stem": "इनमें से एप्लीकेशन सॉफ्टवेयर कौन-सा है?",
+   "options": [
+    "Windows 11",
+    "Linux",
+    "MS Word",
+    "डिवाइस ड्राइवर"
+   ],
+   "explanation": "Windows और Linux ऑपरेटिंग सिस्टम हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਐਪਲੀਕੇਸ਼ਨ ਸਾਫ਼ਟਵੇਅਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "Windows 11",
+    "Linux",
+    "MS Word",
+    "ਡਿਵਾਈਸ ਡਰਾਈਵਰ"
+   ],
+   "explanation": "Windows ਅਤੇ Linux ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-040",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "A set of instructions given to a computer to do a task is called a",
+   "options": [
+    "program",
+    "monitor",
+    "port",
+    "pixel"
+   ],
+   "explanation": "Many programs together are known as software."
+  },
+  "hi": {
+   "stem": "किसी काम के लिए कंप्यूटर को दिए गए निर्देशों का समूह क्या कहलाता है?",
+   "options": [
+    "प्रोग्राम",
+    "मॉनिटर",
+    "पोर्ट",
+    "पिक्सेल"
+   ],
+   "explanation": "अनेक प्रोग्राम मिलकर सॉफ्टवेयर कहलाते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਕੰਮ ਲਈ ਕੰਪਿਊਟਰ ਨੂੰ ਦਿੱਤੀਆਂ ਹਦਾਇਤਾਂ ਦਾ ਸਮੂਹ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪ੍ਰੋਗਰਾਮ",
+    "ਮਾਨੀਟਰ",
+    "ਪੋਰਟ",
+    "ਪਿਕਸਲ"
+   ],
+   "explanation": "ਬਹੁਤ ਸਾਰੇ ਪ੍ਰੋਗਰਾਮ ਮਿਲ ਕੇ ਸਾਫ਼ਟਵੇਅਰ ਕਹਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-041",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Software that may be tried free for a short time and must then be paid for is called",
+   "options": [
+    "freeware",
+    "shareware",
+    "open-source software",
+    "firmware"
+   ],
+   "explanation": "Many antivirus programs are given in this way for 30 days."
+  },
+  "hi": {
+   "stem": "थोड़े समय मुफ्त चलने और फिर पैसे माँगने वाला सॉफ्टवेयर क्या कहलाता है?",
+   "options": [
+    "फ्रीवेयर",
+    "शेयरवेयर",
+    "ओपन सोर्स सॉफ्टवेयर",
+    "फर्मवेयर"
+   ],
+   "explanation": "कई एंटीवायरस प्रोग्राम 30 दिन के लिए इसी तरह मिलते हैं।"
+  },
+  "pa": {
+   "stem": "ਥੋੜ੍ਹਾ ਸਮਾਂ ਮੁਫ਼ਤ ਚੱਲਣ ਅਤੇ ਫਿਰ ਪੈਸੇ ਮੰਗਣ ਵਾਲਾ ਸਾਫ਼ਟਵੇਅਰ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਫ੍ਰੀਵੇਅਰ",
+    "ਸ਼ੇਅਰਵੇਅਰ",
+    "ਓਪਨ ਸੋਰਸ ਸਾਫ਼ਟਵੇਅਰ",
+    "ਫਰਮਵੇਅਰ"
+   ],
+   "explanation": "ਕਈ ਐਂਟੀਵਾਇਰਸ ਪ੍ਰੋਗਰਾਮ 30 ਦਿਨਾਂ ਲਈ ਇਸੇ ਤਰ੍ਹਾਂ ਮਿਲਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-042",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What makes software ‘open source’?",
+   "options": [
+    "It works only on the Internet",
+    "It has no owner’s name",
+    "It opens without a password",
+    "Anyone can see and change its source code"
+   ],
+   "explanation": "Linux, Firefox and LibreOffice are examples."
+  },
+  "hi": {
+   "stem": "कोई सॉफ्टवेयर ‘ओपन सोर्स’ कब कहलाता है?",
+   "options": [
+    "जब वह केवल इंटरनेट पर चले",
+    "जब उस पर बनाने वाले का नाम न हो",
+    "जब वह बिना पासवर्ड के खुले",
+    "जब कोई भी उसका सोर्स कोड देख और बदल सके"
+   ],
+   "explanation": "Linux, Firefox और LibreOffice इसके उदाहरण हैं।"
+  },
+  "pa": {
+   "stem": "ਕੋਈ ਸਾਫ਼ਟਵੇਅਰ ‘ਓਪਨ ਸੋਰਸ’ ਕਦੋਂ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਜਦੋਂ ਉਹ ਸਿਰਫ਼ ਇੰਟਰਨੈੱਟ ਉੱਤੇ ਚੱਲੇ",
+    "ਜਦੋਂ ਉਸ ਉੱਤੇ ਬਣਾਉਣ ਵਾਲੇ ਦਾ ਨਾਂ ਨਾ ਹੋਵੇ",
+    "ਜਦੋਂ ਉਹ ਬਿਨਾਂ ਪਾਸਵਰਡ ਖੁੱਲ੍ਹੇ",
+    "ਜਦੋਂ ਕੋਈ ਵੀ ਉਸ ਦਾ ਸੋਰਸ ਕੋਡ ਵੇਖ ਅਤੇ ਬਦਲ ਸਕੇ"
+   ],
+   "explanation": "Linux, Firefox ਅਤੇ LibreOffice ਇਸ ਦੀਆਂ ਮਿਸਾਲਾਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-043",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Copying and selling paid software without permission is called software",
+   "options": [
+    "piracy",
+    "testing",
+    "licensing",
+    "patching"
+   ],
+   "explanation": "It is an offence under the Copyright Act."
+  },
+  "hi": {
+   "stem": "बिना अनुमति सशुल्क सॉफ्टवेयर की प्रति बनाकर बेचना क्या कहलाता है?",
+   "options": [
+    "सॉफ्टवेयर पायरेसी",
+    "सॉफ्टवेयर टेस्टिंग",
+    "सॉफ्टवेयर लाइसेंसिंग",
+    "सॉफ्टवेयर पैचिंग"
+   ],
+   "explanation": "यह कॉपीराइट अधिनियम के अंतर्गत अपराध है।"
+  },
+  "pa": {
+   "stem": "ਬਿਨਾਂ ਇਜਾਜ਼ਤ ਮੁੱਲ ਦੇ ਸਾਫ਼ਟਵੇਅਰ ਦੀ ਨਕਲ ਬਣਾ ਕੇ ਵੇਚਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਾਫ਼ਟਵੇਅਰ ਪਾਇਰੇਸੀ",
+    "ਸਾਫ਼ਟਵੇਅਰ ਟੈਸਟਿੰਗ",
+    "ਸਾਫ਼ਟਵੇਅਰ ਲਾਇਸੈਂਸਿੰਗ",
+    "ਸਾਫ਼ਟਵੇਅਰ ਪੈਚਿੰਗ"
+   ],
+   "explanation": "ਇਹ ਕਾਪੀਰਾਈਟ ਕਾਨੂੰਨ ਹੇਠ ਅਪਰਾਧ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-044",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Adobe Photoshop is mainly used for",
+   "options": [
+    "making databases",
+    "sending e-mail",
+    "editing photos",
+    "removing viruses"
+   ],
+   "explanation": "Word is for documents and Excel for calculations."
+  },
+  "hi": {
+   "stem": "Adobe Photoshop का मुख्य उपयोग किसमें है?",
+   "options": [
+    "डाटाबेस बनाने में",
+    "ई-मेल भेजने में",
+    "फोटो संपादित करने में",
+    "वायरस हटाने में"
+   ],
+   "explanation": "Word दस्तावेज के लिए और Excel गणना के लिए है।"
+  },
+  "pa": {
+   "stem": "Adobe Photoshop ਦੀ ਮੁੱਖ ਵਰਤੋਂ ਕਿਸ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਡਾਟਾਬੇਸ ਬਣਾਉਣ ਵਿੱਚ",
+    "ਈ-ਮੇਲ ਭੇਜਣ ਵਿੱਚ",
+    "ਫ਼ੋਟੋਆਂ ਸੋਧਣ ਵਿੱਚ",
+    "ਵਾਇਰਸ ਹਟਾਉਣ ਵਿੱਚ"
+   ],
+   "explanation": "Word ਦਸਤਾਵੇਜ਼ਾਂ ਲਈ ਅਤੇ Excel ਗਿਣਤੀ-ਮਿਣਤੀ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-045",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which utility makes files smaller and packs them into one?",
+   "options": [
+    "Notepad",
+    "Disk Cleanup",
+    "WinZip",
+    "Task Manager"
+   ],
+   "explanation": "The packed file often has the extension .zip."
+  },
+  "hi": {
+   "stem": "फाइलों को छोटा करके एक फाइल में बाँधने वाला यूटिलिटी प्रोग्राम कौन-सा है?",
+   "options": [
+    "Notepad",
+    "Disk Cleanup",
+    "WinZip",
+    "Task Manager"
+   ],
+   "explanation": "बँधी हुई फाइल का एक्सटेंशन अक्सर .zip होता है।"
+  },
+  "pa": {
+   "stem": "ਫ਼ਾਈਲਾਂ ਨੂੰ ਛੋਟਾ ਕਰ ਕੇ ਇੱਕ ਫ਼ਾਈਲ ਵਿੱਚ ਬੰਨ੍ਹਣ ਵਾਲਾ ਯੂਟਿਲਿਟੀ ਪ੍ਰੋਗਰਾਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "Notepad",
+    "Disk Cleanup",
+    "WinZip",
+    "Task Manager"
+   ],
+   "explanation": "ਬੰਨ੍ਹੀ ਹੋਈ ਫ਼ਾਈਲ ਦਾ ਐਕਸਟੈਂਸ਼ਨ ਅਕਸਰ .zip ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-046",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Machine language is made of",
+   "options": [
+    "0s and 1s",
+    "English words",
+    "pictures",
+    "musical notes"
+   ],
+   "explanation": "It needs no translator."
+  },
+  "hi": {
+   "stem": "मशीनी भाषा किनसे बनी होती है?",
+   "options": [
+    "0 और 1 से",
+    "अंग्रेजी शब्दों से",
+    "चित्रों से",
+    "संगीत के सुरों से"
+   ],
+   "explanation": "इसके लिए अनुवादक प्रोग्राम नहीं चाहिए।"
+  },
+  "pa": {
+   "stem": "ਮਸ਼ੀਨੀ ਭਾਸ਼ਾ ਕਿਸ ਤੋਂ ਬਣੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "0 ਅਤੇ 1 ਤੋਂ",
+    "ਅੰਗਰੇਜ਼ੀ ਸ਼ਬਦਾਂ ਤੋਂ",
+    "ਤਸਵੀਰਾਂ ਤੋਂ",
+    "ਸੰਗੀਤ ਦੇ ਸੁਰਾਂ ਤੋਂ"
+   ],
+   "explanation": "ਇਸ ਲਈ ਅਨੁਵਾਦਕ ਪ੍ਰੋਗਰਾਮ ਨਹੀਂ ਚਾਹੀਦਾ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-047",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Assembly language belongs to which generation of programming languages?",
+   "options": [
+    "First",
+    "Third",
+    "Fourth",
+    "Second"
+   ],
+   "explanation": "Machine language is the first and high-level languages are the third."
+  },
+  "hi": {
+   "stem": "असेंबली भाषा प्रोग्रामिंग भाषाओं की किस पीढ़ी की है?",
+   "options": [
+    "पहली",
+    "तीसरी",
+    "चौथी",
+    "दूसरी"
+   ],
+   "explanation": "मशीनी भाषा पहली और उच्च-स्तरीय भाषाएँ तीसरी पीढ़ी की हैं।"
+  },
+  "pa": {
+   "stem": "ਅਸੈਂਬਲੀ ਭਾਸ਼ਾ ਪ੍ਰੋਗਰਾਮਿੰਗ ਭਾਸ਼ਾਵਾਂ ਦੀ ਕਿਸ ਪੀੜ੍ਹੀ ਦੀ ਹੈ?",
+   "options": [
+    "ਪਹਿਲੀ",
+    "ਤੀਜੀ",
+    "ਚੌਥੀ",
+    "ਦੂਜੀ"
+   ],
+   "explanation": "ਮਸ਼ੀਨੀ ਭਾਸ਼ਾ ਪਹਿਲੀ ਅਤੇ ਉੱਚ-ਪੱਧਰੀ ਭਾਸ਼ਾਵਾਂ ਤੀਜੀ ਪੀੜ੍ਹੀ ਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-048",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "COBOL was made mainly for which kind of work?",
+   "options": [
+    "Games",
+    "Business",
+    "Weather forecasting",
+    "Music"
+   ],
+   "explanation": "Its full form is Common Business-Oriented Language."
+  },
+  "hi": {
+   "stem": "COBOL भाषा मुख्य रूप से किस काम के लिए बनी?",
+   "options": [
+    "खेल",
+    "व्यापार",
+    "मौसम का पूर्वानुमान",
+    "संगीत"
+   ],
+   "explanation": "इसका पूरा नाम कॉमन बिजनेस-ओरिएंटेड लैंग्वेज है।"
+  },
+  "pa": {
+   "stem": "COBOL ਭਾਸ਼ਾ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਸ ਕੰਮ ਲਈ ਬਣੀ?",
+   "options": [
+    "ਖੇਡਾਂ",
+    "ਵਪਾਰ",
+    "ਮੌਸਮ ਦੀ ਭਵਿੱਖਬਾਣੀ",
+    "ਸੰਗੀਤ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਪੂਰਾ ਨਾਂ ਕਾਮਨ ਬਿਜ਼ਨਸ-ਓਰੀਐਂਟਡ ਲੈਂਗੁਏਜ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-049",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which of these is a low-level language?",
+   "options": [
+    "Assembly language",
+    "Java",
+    "Python",
+    "BASIC"
+   ],
+   "explanation": "Low-level languages are close to the hardware."
+  },
+  "hi": {
+   "stem": "इनमें से निम्न-स्तरीय भाषा कौन-सी है?",
+   "options": [
+    "असेंबली भाषा",
+    "जावा",
+    "पाइथन",
+    "बेसिक"
+   ],
+   "explanation": "निम्न-स्तरीय भाषाएँ हार्डवेयर के निकट होती हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਹੇਠਲੇ ਪੱਧਰ ਦੀ ਭਾਸ਼ਾ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਅਸੈਂਬਲੀ ਭਾਸ਼ਾ",
+    "ਜਾਵਾ",
+    "ਪਾਈਥਨ",
+    "ਬੇਸਿਕ"
+   ],
+   "explanation": "ਹੇਠਲੇ ਪੱਧਰ ਦੀਆਂ ਭਾਸ਼ਾਵਾਂ ਹਾਰਡਵੇਅਰ ਦੇ ਨੇੜੇ ਹੁੰਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-050",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which translator changes and runs a program one line at a time?",
+   "options": [
+    "Compiler",
+    "Assembler",
+    "Interpreter",
+    "Loader"
+   ],
+   "explanation": "It stops at the first line that has an error."
+  },
+  "hi": {
+   "stem": "कौन-सा अनुवादक प्रोग्राम को एक-एक पंक्ति करके बदलता और चलाता है?",
+   "options": [
+    "कंपाइलर",
+    "असेंबलर",
+    "इंटरप्रेटर",
+    "लोडर"
+   ],
+   "explanation": "त्रुटि वाली पहली पंक्ति पर यह रुक जाता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਅਨੁਵਾਦਕ ਪ੍ਰੋਗਰਾਮ ਨੂੰ ਇੱਕ-ਇੱਕ ਲਾਈਨ ਕਰ ਕੇ ਬਦਲਦਾ ਅਤੇ ਚਲਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਕੰਪਾਈਲਰ",
+    "ਅਸੈਂਬਲਰ",
+    "ਇੰਟਰਪ੍ਰੈਟਰ",
+    "ਲੋਡਰ"
+   ],
+   "explanation": "ਗ਼ਲਤੀ ਵਾਲੀ ਪਹਿਲੀ ਲਾਈਨ ਉੱਤੇ ਇਹ ਰੁਕ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-051",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which program joins several object files into one program that can be run?",
+   "options": [
+    "Editor",
+    "Linker",
+    "Interpreter",
+    "Debugger"
+   ],
+   "explanation": "The loader then puts it into the memory."
+  },
+  "hi": {
+   "stem": "कई ऑब्जेक्ट फाइलों को जोड़कर चलने योग्य एक प्रोग्राम कौन बनाता है?",
+   "options": [
+    "एडिटर",
+    "लिंकर",
+    "इंटरप्रेटर",
+    "डिबगर"
+   ],
+   "explanation": "फिर लोडर उसे मेमोरी में रखता है।"
+  },
+  "pa": {
+   "stem": "ਕਈ ਔਬਜੈਕਟ ਫ਼ਾਈਲਾਂ ਨੂੰ ਜੋੜ ਕੇ ਚੱਲਣ ਯੋਗ ਇੱਕ ਪ੍ਰੋਗਰਾਮ ਕੌਣ ਬਣਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਐਡੀਟਰ",
+    "ਲਿੰਕਰ",
+    "ਇੰਟਰਪ੍ਰੈਟਰ",
+    "ਡੀਬੱਗਰ"
+   ],
+   "explanation": "ਫਿਰ ਲੋਡਰ ਉਸ ਨੂੰ ਮੈਮਰੀ ਵਿੱਚ ਰੱਖਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-052",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Why does a compiled program usually run faster than an interpreted one?",
+   "options": [
+    "It has fewer lines",
+    "It is kept in the ROM",
+    "It uses no memory",
+    "It is already in machine code"
+   ],
+   "explanation": "An interpreter has to translate every time the program runs."
+  },
+  "hi": {
+   "stem": "कंपाइल किया प्रोग्राम इंटरप्रेटर वाले प्रोग्राम से सामान्यतः तेज क्यों चलता है?",
+   "options": [
+    "उसमें पंक्तियाँ कम होती हैं",
+    "वह ROM में रहता है",
+    "वह मेमोरी नहीं लेता",
+    "वह पहले से मशीनी कोड में होता है"
+   ],
+   "explanation": "इंटरप्रेटर को हर बार चलाते समय अनुवाद करना पड़ता है।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਾਈਲ ਕੀਤਾ ਪ੍ਰੋਗਰਾਮ ਇੰਟਰਪ੍ਰੈਟਰ ਵਾਲੇ ਪ੍ਰੋਗਰਾਮ ਤੋਂ ਆਮ ਤੌਰ ਉੱਤੇ ਤੇਜ਼ ਕਿਉਂ ਚੱਲਦਾ ਹੈ?",
+   "options": [
+    "ਉਸ ਵਿੱਚ ਲਾਈਨਾਂ ਘੱਟ ਹੁੰਦੀਆਂ ਹਨ",
+    "ਉਹ ROM ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ",
+    "ਉਹ ਮੈਮਰੀ ਨਹੀਂ ਲੈਂਦਾ",
+    "ਉਹ ਪਹਿਲਾਂ ਹੀ ਮਸ਼ੀਨੀ ਕੋਡ ਵਿੱਚ ਹੁੰਦਾ ਹੈ"
+   ],
+   "explanation": "ਇੰਟਰਪ੍ਰੈਟਰ ਨੂੰ ਹਰ ਵਾਰ ਚਲਾਉਣ ਵੇਲੇ ਅਨੁਵਾਦ ਕਰਨਾ ਪੈਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-053",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-005",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which language gives colour, font and layout to a web page?",
+   "options": [
+    "SQL",
+    "COBOL",
+    "C",
+    "CSS"
+   ],
+   "explanation": "HTML gives the page its structure."
+  },
+  "hi": {
+   "stem": "वेब पृष्ठ को रंग, फॉन्ट और सजावट किस भाषा से मिलती है?",
+   "options": [
+    "SQL",
+    "COBOL",
+    "C",
+    "CSS"
+   ],
+   "explanation": "पृष्ठ का ढाँचा HTML से बनता है।"
+  },
+  "pa": {
+   "stem": "ਵੈੱਬ ਪੰਨੇ ਨੂੰ ਰੰਗ, ਫੌਂਟ ਅਤੇ ਸਜਾਵਟ ਕਿਸ ਭਾਸ਼ਾ ਨਾਲ ਮਿਲਦੀ ਹੈ?",
+   "options": [
+    "SQL",
+    "COBOL",
+    "C",
+    "CSS"
+   ],
+   "explanation": "ਪੰਨੇ ਦਾ ਢਾਂਚਾ HTML ਨਾਲ ਬਣਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-054",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The Python language was created by",
+   "options": [
+    "James Gosling",
+    "Guido van Rossum",
+    "Bjarne Stroustrup",
+    "Dennis Ritchie"
+   ],
+   "explanation": "It was first released in 1991."
+  },
+  "hi": {
+   "stem": "पाइथन भाषा किसने बनाई?",
+   "options": [
+    "जेम्स गोसलिंग",
+    "गुइडो वैन रोसम",
+    "ब्यार्न स्ट्रॉस्ट्रप",
+    "डेनिस रिची"
+   ],
+   "explanation": "यह पहली बार 1991 में जारी हुई।"
+  },
+  "pa": {
+   "stem": "ਪਾਈਥਨ ਭਾਸ਼ਾ ਕਿਸ ਨੇ ਬਣਾਈ?",
+   "options": [
+    "ਜੇਮਜ਼ ਗੌਸਲਿੰਗ",
+    "ਗੁਇਡੋ ਵੈਨ ਰੋਸਮ",
+    "ਬਿਆਰਨੇ ਸਟ੍ਰਾਊਸਟਰੱਪ",
+    "ਡੈਨਿਸ ਰਿਚੀ"
+   ],
+   "explanation": "ਇਹ ਪਹਿਲੀ ਵਾਰ 1991 ਵਿੱਚ ਜਾਰੀ ਹੋਈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-055",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "James Gosling at Sun Microsystems created which language?",
+   "options": [
+    "C++",
+    "Pascal",
+    "Java",
+    "PHP"
+   ],
+   "explanation": "Its early name was Oak."
+  },
+  "hi": {
+   "stem": "सन माइक्रोसिस्टम्स के जेम्स गोसलिंग ने कौन-सी भाषा बनाई?",
+   "options": [
+    "C++",
+    "Pascal",
+    "Java",
+    "PHP"
+   ],
+   "explanation": "इसका पुराना नाम Oak था।"
+  },
+  "pa": {
+   "stem": "ਸਨ ਮਾਈਕਰੋਸਿਸਟਮਜ਼ ਦੇ ਜੇਮਜ਼ ਗੌਸਲਿੰਗ ਨੇ ਕਿਹੜੀ ਭਾਸ਼ਾ ਬਣਾਈ?",
+   "options": [
+    "C++",
+    "Pascal",
+    "Java",
+    "PHP"
+   ],
+   "explanation": "ਇਸ ਦਾ ਪੁਰਾਣਾ ਨਾਂ Oak ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-056",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In HTML, which tag is used to make a link to another page?",
+   "options": [
+    "<a>",
+    "<img>",
+    "<p>",
+    "<br>"
+   ],
+   "explanation": "<img> adds a picture and <br> starts a new line."
+  },
+  "hi": {
+   "stem": "HTML में दूसरे पृष्ठ का लिंक बनाने के लिए कौन-सा टैग है?",
+   "options": [
+    "<a>",
+    "<img>",
+    "<p>",
+    "<br>"
+   ],
+   "explanation": "<img> चित्र जोड़ता है और <br> नई पंक्ति शुरू करता है।"
+  },
+  "pa": {
+   "stem": "HTML ਵਿੱਚ ਦੂਜੇ ਪੰਨੇ ਦਾ ਲਿੰਕ ਬਣਾਉਣ ਲਈ ਕਿਹੜਾ ਟੈਗ ਹੈ?",
+   "options": [
+    "<a>",
+    "<img>",
+    "<p>",
+    "<br>"
+   ],
+   "explanation": "<img> ਤਸਵੀਰ ਜੋੜਦਾ ਹੈ ਅਤੇ <br> ਨਵੀਂ ਲਾਈਨ ਸ਼ੁਰੂ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-057",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-006",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "An organised collection of related data stored in a computer is called a",
+   "options": [
+    "browser",
+    "database",
+    "compiler",
+    "network"
+   ],
+   "explanation": "A school’s record of all its students is an example."
+  },
+  "hi": {
+   "stem": "कंप्यूटर में व्यवस्थित रूप से रखा गया संबंधित डाटा का संग्रह क्या कहलाता है?",
+   "options": [
+    "ब्राउजर",
+    "डाटाबेस",
+    "कंपाइलर",
+    "नेटवर्क"
+   ],
+   "explanation": "स्कूल के सभी विद्यार्थियों का रिकॉर्ड इसका उदाहरण है।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਿਊਟਰ ਵਿੱਚ ਤਰਤੀਬ ਨਾਲ ਰੱਖਿਆ ਸੰਬੰਧਿਤ ਡਾਟੇ ਦਾ ਸੰਗ੍ਰਹਿ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਬ੍ਰਾਊਜ਼ਰ",
+    "ਡਾਟਾਬੇਸ",
+    "ਕੰਪਾਈਲਰ",
+    "ਨੈੱਟਵਰਕ"
+   ],
+   "explanation": "ਸਕੂਲ ਦੇ ਸਾਰੇ ਵਿਦਿਆਰਥੀਆਂ ਦਾ ਰਿਕਾਰਡ ਇਸ ਦੀ ਮਿਸਾਲ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-058",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A question put to a database to get only the needed records is called a",
+   "options": [
+    "field",
+    "key",
+    "schema",
+    "query"
+   ],
+   "explanation": "In SQL it is usually written with SELECT."
+  },
+  "hi": {
+   "stem": "डाटाबेस से केवल जरूरी रिकॉर्ड पाने के लिए पूछा गया प्रश्न क्या कहलाता है?",
+   "options": [
+    "फील्ड",
+    "की",
+    "स्कीमा",
+    "क्वेरी"
+   ],
+   "explanation": "SQL में इसे सामान्यतः SELECT से लिखते हैं।"
+  },
+  "pa": {
+   "stem": "ਡਾਟਾਬੇਸ ਤੋਂ ਸਿਰਫ਼ ਲੋੜੀਂਦੇ ਰਿਕਾਰਡ ਲੈਣ ਲਈ ਪੁੱਛਿਆ ਸਵਾਲ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਫੀਲਡ",
+    "ਕੀ",
+    "ਸਕੀਮਾ",
+    "ਕਿਊਰੀ"
+   ],
+   "explanation": "SQL ਵਿੱਚ ਇਸ ਨੂੰ ਆਮ ਤੌਰ ਉੱਤੇ SELECT ਨਾਲ ਲਿਖਦੇ ਹਾਂ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-059",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "MongoDB, which does not keep data in fixed tables, is an example of which kind of database?",
+   "options": [
+    "NoSQL",
+    "Relational",
+    "Spreadsheet",
+    "Flat file"
+   ],
+   "explanation": "It stores data as documents."
+  },
+  "hi": {
+   "stem": "MongoDB डाटा को तय तालिकाओं में नहीं रखता। यह किस प्रकार का डाटाबेस है?",
+   "options": [
+    "NoSQL",
+    "रिलेशनल",
+    "स्प्रेडशीट",
+    "फ्लैट फाइल"
+   ],
+   "explanation": "यह डाटा को दस्तावेजों के रूप में रखता है।"
+  },
+  "pa": {
+   "stem": "MongoDB ਡਾਟੇ ਨੂੰ ਪੱਕੀਆਂ ਸਾਰਣੀਆਂ ਵਿੱਚ ਨਹੀਂ ਰੱਖਦਾ। ਇਹ ਕਿਸ ਕਿਸਮ ਦਾ ਡਾਟਾਬੇਸ ਹੈ?",
+   "options": [
+    "NoSQL",
+    "ਰਿਲੇਸ਼ਨਲ",
+    "ਸਪ੍ਰੈੱਡਸ਼ੀਟ",
+    "ਫਲੈਟ ਫ਼ਾਈਲ"
+   ],
+   "explanation": "ਇਹ ਡਾਟੇ ਨੂੰ ਦਸਤਾਵੇਜ਼ਾਂ ਦੇ ਰੂਪ ਵਿੱਚ ਰੱਖਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-060",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-007",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "A column of a database table is also called a",
+   "options": [
+    "record",
+    "query",
+    "field",
+    "report"
+   ],
+   "explanation": "Name and date of birth are examples in a student table."
+  },
+  "hi": {
+   "stem": "डाटाबेस की तालिका का कॉलम और क्या कहलाता है?",
+   "options": [
+    "रिकॉर्ड",
+    "क्वेरी",
+    "फील्ड",
+    "रिपोर्ट"
+   ],
+   "explanation": "विद्यार्थी तालिका में नाम और जन्मतिथि इसके उदाहरण हैं।"
+  },
+  "pa": {
+   "stem": "ਡਾਟਾਬੇਸ ਦੀ ਸਾਰਣੀ ਦਾ ਕਾਲਮ ਹੋਰ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਰਿਕਾਰਡ",
+    "ਕਿਊਰੀ",
+    "ਫੀਲਡ",
+    "ਰਿਪੋਰਟ"
+   ],
+   "explanation": "ਵਿਦਿਆਰਥੀ ਸਾਰਣੀ ਵਿੱਚ ਨਾਂ ਅਤੇ ਜਨਮ ਤਰੀਕ ਇਸ ਦੀਆਂ ਮਿਸਾਲਾਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-061",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which field is the best primary key for a table of students?",
+   "options": [
+    "First name",
+    "City",
+    "Roll number",
+    "Date of birth"
+   ],
+   "explanation": "Two students can share a name, a city or a birthday."
+  },
+  "hi": {
+   "stem": "विद्यार्थियों की तालिका के लिए सबसे अच्छी प्राथमिक कुंजी कौन-सी है?",
+   "options": [
+    "पहला नाम",
+    "शहर",
+    "रोल नंबर",
+    "जन्मतिथि"
+   ],
+   "explanation": "दो विद्यार्थियों का नाम, शहर या जन्मदिन एक हो सकता है।"
+  },
+  "pa": {
+   "stem": "ਵਿਦਿਆਰਥੀਆਂ ਦੀ ਸਾਰਣੀ ਲਈ ਸਭ ਤੋਂ ਚੰਗੀ ਪ੍ਰਾਇਮਰੀ ਕੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਪਹਿਲਾ ਨਾਂ",
+    "ਸ਼ਹਿਰ",
+    "ਰੋਲ ਨੰਬਰ",
+    "ਜਨਮ ਤਰੀਕ"
+   ],
+   "explanation": "ਦੋ ਵਿਦਿਆਰਥੀਆਂ ਦਾ ਨਾਂ, ਸ਼ਹਿਰ ਜਾਂ ਜਨਮ ਦਿਨ ਇੱਕੋ ਹੋ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-062",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "A primary key made of two or more columns together is called a",
+   "options": [
+    "composite key",
+    "foreign key",
+    "public key",
+    "super user"
+   ],
+   "explanation": "Class and roll number together can form one."
+  },
+  "hi": {
+   "stem": "दो या अधिक कॉलम मिलाकर बनी प्राथमिक कुंजी क्या कहलाती है?",
+   "options": [
+    "कंपोजिट की",
+    "फॉरेन की",
+    "पब्लिक की",
+    "सुपर यूजर"
+   ],
+   "explanation": "कक्षा और रोल नंबर मिलकर ऐसी कुंजी बना सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਦੋ ਜਾਂ ਵੱਧ ਕਾਲਮ ਮਿਲਾ ਕੇ ਬਣੀ ਪ੍ਰਾਇਮਰੀ ਕੀ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਕੰਪੋਜ਼ਿਟ ਕੀ",
+    "ਫੌਰਨ ਕੀ",
+    "ਪਬਲਿਕ ਕੀ",
+    "ਸੁਪਰ ਯੂਜ਼ਰ"
+   ],
+   "explanation": "ਜਮਾਤ ਅਤੇ ਰੋਲ ਨੰਬਰ ਮਿਲ ਕੇ ਅਜਿਹੀ ਕੀ ਬਣਾ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-063",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A table has 5 columns and 20 rows of data. Its degree and cardinality are",
+   "options": [
+    "20 and 5",
+    "25 and 100",
+    "5 and 100",
+    "5 and 20"
+   ],
+   "explanation": "Degree is the number of columns and cardinality the number of rows."
+  },
+  "hi": {
+   "stem": "एक तालिका में 5 कॉलम और डाटा की 20 पंक्तियाँ हैं। इसकी डिग्री और कार्डिनैलिटी क्या हैं?",
+   "options": [
+    "20 और 5",
+    "25 और 100",
+    "5 और 100",
+    "5 और 20"
+   ],
+   "explanation": "डिग्री कॉलमों की और कार्डिनैलिटी पंक्तियों की संख्या है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਸਾਰਣੀ ਵਿੱਚ 5 ਕਾਲਮ ਅਤੇ ਡਾਟੇ ਦੀਆਂ 20 ਕਤਾਰਾਂ ਹਨ। ਇਸ ਦੀ ਡਿਗਰੀ ਅਤੇ ਕਾਰਡੀਨੈਲਿਟੀ ਕੀ ਹਨ?",
+   "options": [
+    "20 ਅਤੇ 5",
+    "25 ਅਤੇ 100",
+    "5 ਅਤੇ 100",
+    "5 ਅਤੇ 20"
+   ],
+   "explanation": "ਡਿਗਰੀ ਕਾਲਮਾਂ ਦੀ ਅਤੇ ਕਾਰਡੀਨੈਲਿਟੀ ਕਤਾਰਾਂ ਦੀ ਗਿਣਤੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-064",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-008",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which SQL command adds a new record to a table?",
+   "options": [
+    "SELECT",
+    "INSERT",
+    "DELETE",
+    "DROP"
+   ],
+   "explanation": "It is written as INSERT INTO."
+  },
+  "hi": {
+   "stem": "तालिका में नया रिकॉर्ड SQL का कौन-सा कमांड जोड़ता है?",
+   "options": [
+    "SELECT",
+    "INSERT",
+    "DELETE",
+    "DROP"
+   ],
+   "explanation": "इसे INSERT INTO के रूप में लिखते हैं।"
+  },
+  "pa": {
+   "stem": "ਸਾਰਣੀ ਵਿੱਚ ਨਵਾਂ ਰਿਕਾਰਡ SQL ਦੀ ਕਿਹੜੀ ਕਮਾਂਡ ਜੋੜਦੀ ਹੈ?",
+   "options": [
+    "SELECT",
+    "INSERT",
+    "DELETE",
+    "DROP"
+   ],
+   "explanation": "ਇਸ ਨੂੰ INSERT INTO ਵਜੋਂ ਲਿਖਦੇ ਹਾਂ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-065",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which part of an SQL query picks only the rows that meet a condition?",
+   "options": [
+    "WHERE",
+    "FROM",
+    "ORDER BY",
+    "SELECT"
+   ],
+   "explanation": "For example, WHERE marks > 60."
+  },
+  "hi": {
+   "stem": "SQL क्वेरी का कौन-सा भाग केवल शर्त पूरी करने वाली पंक्तियाँ चुनता है?",
+   "options": [
+    "WHERE",
+    "FROM",
+    "ORDER BY",
+    "SELECT"
+   ],
+   "explanation": "जैसे WHERE marks > 60।"
+  },
+  "pa": {
+   "stem": "SQL ਕਿਊਰੀ ਦਾ ਕਿਹੜਾ ਭਾਗ ਸਿਰਫ਼ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੀਆਂ ਕਤਾਰਾਂ ਚੁਣਦਾ ਹੈ?",
+   "options": [
+    "WHERE",
+    "FROM",
+    "ORDER BY",
+    "SELECT"
+   ],
+   "explanation": "ਜਿਵੇਂ WHERE marks > 60।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-066",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which SQL words arrange the result from the highest marks to the lowest?",
+   "options": [
+    "ORDER BY marks ASC",
+    "GROUP BY marks",
+    "ORDER BY marks DESC",
+    "WHERE marks DESC"
+   ],
+   "explanation": "DESC means descending order."
+  },
+  "hi": {
+   "stem": "SQL में परिणाम को अधिकतम से न्यूनतम अंकों के क्रम में किससे लगाते हैं?",
+   "options": [
+    "ORDER BY marks ASC",
+    "GROUP BY marks",
+    "ORDER BY marks DESC",
+    "WHERE marks DESC"
+   ],
+   "explanation": "DESC का अर्थ है अवरोही क्रम।"
+  },
+  "pa": {
+   "stem": "SQL ਵਿੱਚ ਨਤੀਜੇ ਨੂੰ ਵੱਧ ਤੋਂ ਘੱਟ ਅੰਕਾਂ ਦੀ ਤਰਤੀਬ ਵਿੱਚ ਕਿਸ ਨਾਲ ਲਾਉਂਦੇ ਹਾਂ?",
+   "options": [
+    "ORDER BY marks ASC",
+    "GROUP BY marks",
+    "ORDER BY marks DESC",
+    "WHERE marks DESC"
+   ],
+   "explanation": "DESC ਦਾ ਅਰਥ ਹੈ ਘਟਦੀ ਤਰਤੀਬ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-067",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which SQL function gives the number of rows?",
+   "options": [
+    "SUM( )",
+    "COUNT( )",
+    "AVG( )",
+    "MAX( )"
+   ],
+   "explanation": "SUM adds the values and AVG gives their average."
+  },
+  "hi": {
+   "stem": "SQL का कौन-सा फंक्शन पंक्तियों की संख्या बताता है?",
+   "options": [
+    "SUM( )",
+    "COUNT( )",
+    "AVG( )",
+    "MAX( )"
+   ],
+   "explanation": "SUM मानों को जोड़ता है और AVG उनका औसत देता है।"
+  },
+  "pa": {
+   "stem": "SQL ਦਾ ਕਿਹੜਾ ਫੰਕਸ਼ਨ ਕਤਾਰਾਂ ਦੀ ਗਿਣਤੀ ਦੱਸਦਾ ਹੈ?",
+   "options": [
+    "SUM( )",
+    "COUNT( )",
+    "AVG( )",
+    "MAX( )"
+   ],
+   "explanation": "SUM ਮੁੱਲਾਂ ਨੂੰ ਜੋੜਦਾ ਹੈ ਅਤੇ AVG ਉਨ੍ਹਾਂ ਦੀ ਔਸਤ ਦਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-068",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-009",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Finding and removing errors from a program is called",
+   "options": [
+    "compiling",
+    "booting",
+    "coding",
+    "debugging"
+   ],
+   "explanation": "The error itself is called a bug."
+  },
+  "hi": {
+   "stem": "प्रोग्राम से त्रुटियाँ खोजकर हटाना क्या कहलाता है?",
+   "options": [
+    "कंपाइलिंग",
+    "बूटिंग",
+    "कोडिंग",
+    "डिबगिंग"
+   ],
+   "explanation": "त्रुटि को बग कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੋਗਰਾਮ ਵਿੱਚੋਂ ਗ਼ਲਤੀਆਂ ਲੱਭ ਕੇ ਹਟਾਉਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਕੰਪਾਈਲਿੰਗ",
+    "ਬੂਟਿੰਗ",
+    "ਕੋਡਿੰਗ",
+    "ਡੀਬੱਗਿੰਗ"
+   ],
+   "explanation": "ਗ਼ਲਤੀ ਨੂੰ ਬੱਗ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-069",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-009",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In a flowchart, a decision is shown by which shape?",
+   "options": [
+    "Circle",
+    "Rectangle",
+    "Oval",
+    "Diamond"
+   ],
+   "explanation": "A rectangle shows a process and an oval shows start or stop."
+  },
+  "hi": {
+   "stem": "फ्लोचार्ट में निर्णय किस आकृति से दिखाते हैं?",
+   "options": [
+    "वृत्त से",
+    "आयत से",
+    "अंडाकार से",
+    "हीरे के आकार से"
+   ],
+   "explanation": "आयत प्रक्रिया और अंडाकार आरंभ या अंत दिखाता है।"
+  },
+  "pa": {
+   "stem": "ਫਲੋਚਾਰਟ ਵਿੱਚ ਫ਼ੈਸਲਾ ਕਿਸ ਆਕ੍ਰਿਤੀ ਨਾਲ ਵਿਖਾਉਂਦੇ ਹਾਂ?",
+   "options": [
+    "ਚੱਕਰ ਨਾਲ",
+    "ਆਇਤ ਨਾਲ",
+    "ਅੰਡਾਕਾਰ ਨਾਲ",
+    "ਹੀਰੇ ਦੇ ਆਕਾਰ ਨਾਲ"
+   ],
+   "explanation": "ਆਇਤ ਪ੍ਰਕਿਰਿਆ ਅਤੇ ਅੰਡਾਕਾਰ ਸ਼ੁਰੂ ਜਾਂ ਅੰਤ ਵਿਖਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-070",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "A missing bracket or a wrongly spelt command in a program is which kind of error?",
+   "options": [
+    "Logical error",
+    "Syntax error",
+    "Hardware error",
+    "Rounding error"
+   ],
+   "explanation": "The compiler finds it before the program runs."
+  },
+  "hi": {
+   "stem": "प्रोग्राम में छूटा हुआ कोष्ठक या गलत लिखा कमांड किस प्रकार की त्रुटि है?",
+   "options": [
+    "तार्किक त्रुटि",
+    "सिंटैक्स त्रुटि",
+    "हार्डवेयर त्रुटि",
+    "राउंडिंग त्रुटि"
+   ],
+   "explanation": "कंपाइलर इसे प्रोग्राम चलने से पहले ही पकड़ लेता है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੋਗਰਾਮ ਵਿੱਚ ਰਹਿ ਗਈ ਬਰੈਕਟ ਜਾਂ ਗ਼ਲਤ ਲਿਖੀ ਕਮਾਂਡ ਕਿਸ ਕਿਸਮ ਦੀ ਗ਼ਲਤੀ ਹੈ?",
+   "options": [
+    "ਤਾਰਕਿਕ ਗ਼ਲਤੀ",
+    "ਸਿੰਟੈਕਸ ਗ਼ਲਤੀ",
+    "ਹਾਰਡਵੇਅਰ ਗ਼ਲਤੀ",
+    "ਰਾਊਂਡਿੰਗ ਗ਼ਲਤੀ"
+   ],
+   "explanation": "ਕੰਪਾਈਲਰ ਇਸ ਨੂੰ ਪ੍ਰੋਗਰਾਮ ਚੱਲਣ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਫੜ ਲੈਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-071",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Testing done by real users before the final release is called",
+   "options": [
+    "alpha testing",
+    "unit testing",
+    "beta testing",
+    "stress testing"
+   ],
+   "explanation": "Alpha testing is done inside the company."
+  },
+  "hi": {
+   "stem": "अंतिम रिलीज से पहले असली उपयोगकर्ताओं द्वारा की गई जाँच क्या कहलाती है?",
+   "options": [
+    "अल्फा टेस्टिंग",
+    "यूनिट टेस्टिंग",
+    "बीटा टेस्टिंग",
+    "स्ट्रेस टेस्टिंग"
+   ],
+   "explanation": "अल्फा टेस्टिंग कंपनी के अंदर होती है।"
+  },
+  "pa": {
+   "stem": "ਆਖ਼ਰੀ ਰਿਲੀਜ਼ ਤੋਂ ਪਹਿਲਾਂ ਅਸਲ ਵਰਤੋਂਕਾਰਾਂ ਵੱਲੋਂ ਕੀਤੀ ਜਾਂਚ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਅਲਫ਼ਾ ਟੈਸਟਿੰਗ",
+    "ਯੂਨਿਟ ਟੈਸਟਿੰਗ",
+    "ਬੀਟਾ ਟੈਸਟਿੰਗ",
+    "ਸਟ੍ਰੈੱਸ ਟੈਸਟਿੰਗ"
+   ],
+   "explanation": "ਅਲਫ਼ਾ ਟੈਸਟਿੰਗ ਕੰਪਨੀ ਦੇ ਅੰਦਰ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-072",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Repeating a set of instructions until a condition is met is called a",
+   "options": [
+    "loop",
+    "comment",
+    "variable",
+    "header"
+   ],
+   "explanation": "‘for’ and ‘while’ are used to write it."
+  },
+  "hi": {
+   "stem": "शर्त पूरी होने तक निर्देशों को बार-बार दोहराना क्या कहलाता है?",
+   "options": [
+    "लूप",
+    "कमेंट",
+    "वेरिएबल",
+    "हेडर"
+   ],
+   "explanation": "इसे ‘for’ और ‘while’ से लिखते हैं।"
+  },
+  "pa": {
+   "stem": "ਸ਼ਰਤ ਪੂਰੀ ਹੋਣ ਤੱਕ ਹਦਾਇਤਾਂ ਨੂੰ ਵਾਰ-ਵਾਰ ਦੁਹਰਾਉਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਲੂਪ",
+    "ਕਮੈਂਟ",
+    "ਵੇਰੀਏਬਲ",
+    "ਹੈਡਰ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ‘for’ ਅਤੇ ‘while’ ਨਾਲ ਲਿਖਦੇ ਹਾਂ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-073",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In object-oriented programming, an object is an instance of a",
+   "options": [
+    "loop",
+    "class",
+    "file",
+    "query"
+   ],
+   "explanation": "If Car is a class, one particular car is an object."
+  },
+  "hi": {
+   "stem": "ऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग में ऑब्जेक्ट किसका एक उदाहरण (instance) होता है?",
+   "options": [
+    "लूप",
+    "क्लास",
+    "फाइल",
+    "क्वेरी"
+   ],
+   "explanation": "यदि Car क्लास है, तो कोई एक कार ऑब्जेक्ट है।"
+  },
+  "pa": {
+   "stem": "ਔਬਜੈਕਟ-ਓਰੀਐਂਟਡ ਪ੍ਰੋਗਰਾਮਿੰਗ ਵਿੱਚ ਔਬਜੈਕਟ ਕਿਸ ਦੀ ਇੱਕ ਮਿਸਾਲ (instance) ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਲੂਪ",
+    "ਕਲਾਸ",
+    "ਫ਼ਾਈਲ",
+    "ਕਿਊਰੀ"
+   ],
+   "explanation": "ਜੇ Car ਕਲਾਸ ਹੈ, ਤਾਂ ਕੋਈ ਇੱਕ ਕਾਰ ਔਬਜੈਕਟ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-074",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The same function name working in different ways for different data is called",
+   "options": [
+    "encapsulation",
+    "compilation",
+    "recursion",
+    "polymorphism"
+   ],
+   "explanation": "The word means ‘many forms’."
+  },
+  "hi": {
+   "stem": "एक ही फंक्शन का अलग-अलग डाटा पर अलग ढंग से काम करना क्या कहलाता है?",
+   "options": [
+    "एनकैप्सुलेशन",
+    "कंपाइलेशन",
+    "रिकर्सन",
+    "पॉलीमॉर्फिज्म"
+   ],
+   "explanation": "इस शब्द का अर्थ है ‘अनेक रूप’।"
+  },
+  "pa": {
+   "stem": "ਇੱਕੋ ਫੰਕਸ਼ਨ ਦਾ ਵੱਖ-ਵੱਖ ਡਾਟੇ ਉੱਤੇ ਵੱਖਰੇ ਢੰਗ ਨਾਲ ਕੰਮ ਕਰਨਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਐਨਕੈਪਸੂਲੇਸ਼ਨ",
+    "ਕੰਪਾਈਲੇਸ਼ਨ",
+    "ਰਿਕਰਸ਼ਨ",
+    "ਪੌਲੀਮੌਰਫਿਜ਼ਮ"
+   ],
+   "explanation": "ਇਸ ਸ਼ਬਦ ਦਾ ਅਰਥ ਹੈ ‘ਅਨੇਕ ਰੂਪ’।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-075",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Keeping data and the functions that use it together in one unit is called",
+   "options": [
+    "encapsulation",
+    "inheritance",
+    "normalisation",
+    "iteration"
+   ],
+   "explanation": "It also protects the data from outside changes."
+  },
+  "hi": {
+   "stem": "डाटा और उसका उपयोग करने वाले फंक्शनों को एक इकाई में रखना क्या कहलाता है?",
+   "options": [
+    "एनकैप्सुलेशन",
+    "इनहेरिटेंस",
+    "नॉर्मलाइजेशन",
+    "इटरेशन"
+   ],
+   "explanation": "इससे डाटा बाहरी बदलाव से भी बचता है।"
+  },
+  "pa": {
+   "stem": "ਡਾਟੇ ਅਤੇ ਉਸ ਨੂੰ ਵਰਤਣ ਵਾਲੇ ਫੰਕਸ਼ਨਾਂ ਨੂੰ ਇੱਕ ਇਕਾਈ ਵਿੱਚ ਰੱਖਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਐਨਕੈਪਸੂਲੇਸ਼ਨ",
+    "ਇਨਹੈਰੀਟੈਂਸ",
+    "ਨਾਰਮਲਾਈਜ਼ੇਸ਼ਨ",
+    "ਇਟਰੇਸ਼ਨ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਡਾਟਾ ਬਾਹਰਲੀ ਤਬਦੀਲੀ ਤੋਂ ਵੀ ਬਚਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-076",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-011",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In an ER diagram, a rectangle shows an",
+   "options": [
+    "attribute",
+    "error",
+    "entity",
+    "index"
+   ],
+   "explanation": "ER stands for Entity-Relationship. An oval shows an attribute."
+  },
+  "hi": {
+   "stem": "ER आरेख में आयत क्या दिखाता है?",
+   "options": [
+    "एट्रिब्यूट",
+    "त्रुटि",
+    "एंटिटी",
+    "इंडेक्स"
+   ],
+   "explanation": "ER का अर्थ एंटिटी-रिलेशनशिप है। अंडाकार एट्रिब्यूट दिखाता है।"
+  },
+  "pa": {
+   "stem": "ER ਚਿੱਤਰ ਵਿੱਚ ਆਇਤ ਕੀ ਵਿਖਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਐਟਰੀਬਿਊਟ",
+    "ਗ਼ਲਤੀ",
+    "ਐਂਟਿਟੀ",
+    "ਇੰਡੈਕਸ"
+   ],
+   "explanation": "ER ਦਾ ਅਰਥ ਐਂਟਿਟੀ-ਰਿਲੇਸ਼ਨਸ਼ਿਪ ਹੈ। ਅੰਡਾਕਾਰ ਐਟਰੀਬਿਊਟ ਵਿਖਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-077",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-011",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "One student can join many courses and one course can have many students. This relation is",
+   "options": [
+    "one-to-one",
+    "one-to-many",
+    "many-to-many",
+    "none"
+   ],
+   "explanation": "A country and its capital is a one-to-one relation."
+  },
+  "hi": {
+   "stem": "एक विद्यार्थी कई कोर्स ले सकता है और एक कोर्स में कई विद्यार्थी हो सकते हैं। यह कैसा संबंध है?",
+   "options": [
+    "एक-से-एक",
+    "एक-से-अनेक",
+    "अनेक-से-अनेक",
+    "कोई नहीं"
+   ],
+   "explanation": "देश और उसकी राजधानी का संबंध एक-से-एक है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਵਿਦਿਆਰਥੀ ਕਈ ਕੋਰਸ ਲੈ ਸਕਦਾ ਹੈ ਅਤੇ ਇੱਕ ਕੋਰਸ ਵਿੱਚ ਕਈ ਵਿਦਿਆਰਥੀ ਹੋ ਸਕਦੇ ਹਨ। ਇਹ ਕਿਹੋ ਜਿਹਾ ਸੰਬੰਧ ਹੈ?",
+   "options": [
+    "ਇੱਕ-ਤੋਂ-ਇੱਕ",
+    "ਇੱਕ-ਤੋਂ-ਅਨੇਕ",
+    "ਅਨੇਕ-ਤੋਂ-ਅਨੇਕ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਦੇਸ਼ ਅਤੇ ਉਸ ਦੀ ਰਾਜਧਾਨੀ ਦਾ ਸੰਬੰਧ ਇੱਕ-ਤੋਂ-ਇੱਕ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-078",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-012",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Storing the same data at many places in a database is called data",
+   "options": [
+    "redundancy",
+    "integrity",
+    "security",
+    "mining"
+   ],
+   "explanation": "It wastes space and can make the copies differ."
+  },
+  "hi": {
+   "stem": "डाटाबेस में एक ही डाटा को कई जगह रखना क्या कहलाता है?",
+   "options": [
+    "डाटा रिडंडेंसी",
+    "डाटा इंटीग्रिटी",
+    "डाटा सिक्योरिटी",
+    "डाटा माइनिंग"
+   ],
+   "explanation": "इससे जगह बेकार जाती है और प्रतियों में अंतर आ सकता है।"
+  },
+  "pa": {
+   "stem": "ਡਾਟਾਬੇਸ ਵਿੱਚ ਇੱਕੋ ਡਾਟੇ ਨੂੰ ਕਈ ਥਾਂ ਰੱਖਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਡਾਟਾ ਰਿਡੰਡੈਂਸੀ",
+    "ਡਾਟਾ ਇੰਟੈਗ੍ਰਿਟੀ",
+    "ਡਾਟਾ ਸਿਕਿਓਰਿਟੀ",
+    "ਡਾਟਾ ਮਾਈਨਿੰਗ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਥਾਂ ਬੇਕਾਰ ਜਾਂਦੀ ਹੈ ਅਤੇ ਨਕਲਾਂ ਵਿੱਚ ਫ਼ਰਕ ਆ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-079",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-012",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Finding hidden patterns in a very large amount of data is called",
+   "options": [
+    "data entry",
+    "data backup",
+    "data typing",
+    "data mining"
+   ],
+   "explanation": "Shops use it to learn what customers buy together."
+  },
+  "hi": {
+   "stem": "बहुत बड़े डाटा में छिपे पैटर्न खोजना क्या कहलाता है?",
+   "options": [
+    "डाटा एंट्री",
+    "डाटा बैकअप",
+    "डाटा टाइपिंग",
+    "डाटा माइनिंग"
+   ],
+   "explanation": "दुकानें इससे जानती हैं कि ग्राहक कौन-सी चीजें साथ खरीदते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਹੁਤ ਵੱਡੇ ਡਾਟੇ ਵਿੱਚ ਲੁਕੇ ਪੈਟਰਨ ਲੱਭਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਡਾਟਾ ਐਂਟਰੀ",
+    "ਡਾਟਾ ਬੈਕਅੱਪ",
+    "ਡਾਟਾ ਟਾਈਪਿੰਗ",
+    "ਡਾਟਾ ਮਾਈਨਿੰਗ"
+   ],
+   "explanation": "ਦੁਕਾਨਾਂ ਇਸ ਨਾਲ ਜਾਣਦੀਆਂ ਹਨ ਕਿ ਗਾਹਕ ਕਿਹੜੀਆਂ ਚੀਜ਼ਾਂ ਇਕੱਠੀਆਂ ਖ਼ਰੀਦਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-080",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-012",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In the ACID rules of a database transaction, A stands for",
+   "options": [
+    "Accuracy",
+    "Atomicity",
+    "Availability",
+    "Access"
+   ],
+   "explanation": "A transfer of money must happen fully or not at all."
+  },
+  "hi": {
+   "stem": "डाटाबेस लेन-देन के ACID नियमों में A का अर्थ क्या है?",
+   "options": [
+    "एक्यूरेसी (Accuracy)",
+    "एटॉमिसिटी (Atomicity)",
+    "अवेलेबिलिटी (Availability)",
+    "एक्सेस (Access)"
+   ],
+   "explanation": "पैसों का हस्तांतरण या तो पूरा होना चाहिए या बिल्कुल नहीं।"
+  },
+  "pa": {
+   "stem": "ਡਾਟਾਬੇਸ ਲੈਣ-ਦੇਣ ਦੇ ACID ਨਿਯਮਾਂ ਵਿੱਚ A ਦਾ ਅਰਥ ਕੀ ਹੈ?",
+   "options": [
+    "ਐਕੂਰੇਸੀ (Accuracy)",
+    "ਐਟੌਮੀਸਿਟੀ (Atomicity)",
+    "ਅਵੇਲੇਬਿਲਿਟੀ (Availability)",
+    "ਐਕਸੈੱਸ (Access)"
+   ],
+   "explanation": "ਪੈਸਿਆਂ ਦਾ ਤਬਾਦਲਾ ਜਾਂ ਤਾਂ ਪੂਰਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ ਜਾਂ ਬਿਲਕੁਲ ਨਹੀਂ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-081",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-013",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What does DDL stand for in SQL?",
+   "options": [
+    "Data Definition Language",
+    "Data Deletion Language",
+    "Database Design Logic",
+    "Direct Data Link"
+   ],
+   "explanation": "It is used to make and change the structure of tables."
+  },
+  "hi": {
+   "stem": "SQL में DDL का पूरा नाम क्या है?",
+   "options": [
+    "Data Definition Language",
+    "Data Deletion Language",
+    "Database Design Logic",
+    "Direct Data Link"
+   ],
+   "explanation": "इससे तालिकाओं का ढाँचा बनाया और बदला जाता है।"
+  },
+  "pa": {
+   "stem": "SQL ਵਿੱਚ DDL ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "Data Definition Language",
+    "Data Deletion Language",
+    "Database Design Logic",
+    "Direct Data Link"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਸਾਰਣੀਆਂ ਦਾ ਢਾਂਚਾ ਬਣਾਇਆ ਅਤੇ ਬਦਲਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-082",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-013",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which SQL command removes all rows of a table at once but keeps the empty table?",
+   "options": [
+    "DROP",
+    "ALTER",
+    "TRUNCATE",
+    "CREATE"
+   ],
+   "explanation": "DROP removes the table itself."
+  },
+  "hi": {
+   "stem": "SQL का कौन-सा कमांड तालिका की सभी पंक्तियाँ एक साथ हटाता है, पर खाली तालिका रखता है?",
+   "options": [
+    "DROP",
+    "ALTER",
+    "TRUNCATE",
+    "CREATE"
+   ],
+   "explanation": "DROP तालिका को ही हटा देता है।"
+  },
+  "pa": {
+   "stem": "SQL ਦੀ ਕਿਹੜੀ ਕਮਾਂਡ ਸਾਰਣੀ ਦੀਆਂ ਸਾਰੀਆਂ ਕਤਾਰਾਂ ਇੱਕੋ ਵਾਰ ਹਟਾਉਂਦੀ ਹੈ, ਪਰ ਖ਼ਾਲੀ ਸਾਰਣੀ ਰੱਖਦੀ ਹੈ?",
+   "options": [
+    "DROP",
+    "ALTER",
+    "TRUNCATE",
+    "CREATE"
+   ],
+   "explanation": "DROP ਸਾਰਣੀ ਨੂੰ ਹੀ ਹਟਾ ਦਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-083",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-013",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which SQL command cancels changes that have not yet been saved?",
+   "options": [
+    "COMMIT",
+    "ROLLBACK",
+    "GRANT",
+    "UPDATE"
+   ],
+   "explanation": "COMMIT saves the changes permanently."
+  },
+  "hi": {
+   "stem": "जो बदलाव अभी स्थायी नहीं हुए, उन्हें SQL का कौन-सा कमांड रद्द करता है?",
+   "options": [
+    "COMMIT",
+    "ROLLBACK",
+    "GRANT",
+    "UPDATE"
+   ],
+   "explanation": "COMMIT बदलाव को स्थायी रूप से सहेजता है।"
+  },
+  "pa": {
+   "stem": "ਜਿਹੜੀਆਂ ਤਬਦੀਲੀਆਂ ਅਜੇ ਪੱਕੀਆਂ ਨਹੀਂ ਹੋਈਆਂ, ਉਨ੍ਹਾਂ ਨੂੰ SQL ਦੀ ਕਿਹੜੀ ਕਮਾਂਡ ਰੱਦ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "COMMIT",
+    "ROLLBACK",
+    "GRANT",
+    "UPDATE"
+   ],
+   "explanation": "COMMIT ਤਬਦੀਲੀਆਂ ਨੂੰ ਪੱਕੇ ਤੌਰ ਉੱਤੇ ਸਾਂਭਦੀ ਹੈ।"
   }
  },
  {
