@@ -167,8 +167,19 @@ for(const [id,word,sense] of expectedRows){
  assert.equal(row.length,8,id);
  assert.deepEqual(row.slice(0,3),[id,word,sense],id);
  assert(row.every(field=>field.trim().length>0),id);
- assert.match(row[3]!,/^[PUKMDWEHGSRNF]$/,id);
- if(!["D","F"].includes(row[3]!))assert.match(row[5]!,/^https?:\/\//,id);
+ assert.match(row[3]!,/^[PUKMDWEHGSRNFBIL]$/,id);
+ if(row[3]==="D"){
+  const source = CP010_AUTHORITIES.find(a=>a.id===id)!;
+  assert.equal(row[5],"CP010-SOURCES.md",id);
+  assert.deepEqual(row[6]!.split(","),[...source.donorIds,...source.priorApprovedIds],id);
+ }else if(row[3]==="F"){
+  assert.equal(row[5],"../expansion/practice.ts",id);
+  assert.equal(row[6],id);
+  assert(practice.some(([key])=>key===id),id);
+ }else{
+  const url=new URL(row[5]!);
+  assert(["http:", "https:"].includes(url.protocol) && url.hostname,id);
+ }
 }
 for(const [id,stem,answer,a,b,c,reason] of practice){
  assert.equal(new Set([answer,a,b,c].map(x=>x.normalize("NFC").trim())).size,4,id);
