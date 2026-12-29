@@ -5,6 +5,7 @@ import {
 } from "../../question-studio/engines/knowledge-v1-his001-adapter-v1";
 import { HIS_001_ADDED_TOPIC_QUESTION_IDS_V1, HIS_001_ADDED_TOPIC_SOURCE_ID_V1 } from "./his-001-added-topics-v1";
 import { HIS_001_EDITORIAL_CORRECTIONS_V1 } from "./his-001-editorial-corrections-v1";
+import { HIS_001_EXAM_ADDITIONS_V1 } from "./his-001-exam-additions-v1";
 import { HIS_001_FINAL_CP_GENERATORS_V1 } from "./localization-v1/his-001-final-multilingual-corpus-v1";
 import { applyHisHindiWordingV1 } from "./localization-v1/his-hindi-wording-v1";
 import { applyHisPunjabiVocabularyV1 } from "./localization-v1/his-punjabi-vocabulary-v1";
@@ -24,8 +25,8 @@ describe("HIS-001 editorial corrections V1", () => {
     it(`keeps IDs, QL, difficulty and answer position in ${locale}, and serves the corrected text`, () => {
       const frozen = HIS_001_FINAL_CP_GENERATORS_V1.flatMap(([, generate]) => generate(locale));
       const served = HIS_001_QUESTION_STUDIO_CORPUS_V1[locale];
-      expect(served).toHaveLength(frozen.length);
-      served.forEach((q, i) => {
+      expect(served).toHaveLength(frozen.length + HIS_001_EXAM_ADDITIONS_V1.length);
+      served.slice(0, frozen.length).forEach((q, i) => {
         const before = frozen[i]!;
         const id = q.localizationV1.englishQuestionId;
         expect([q.questionId, q.cpId, q.qlId, q.difficulty, q.correctIndex]).toEqual([

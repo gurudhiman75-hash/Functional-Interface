@@ -611,10 +611,10 @@
   "en": {
    "stem": "The method of amending the Constitution of India is best described as",
    "options": [
-    "partly rigid and partly flexible",
+    "partly rigid, partly flexible",
     "impossible to change",
-    "fully rigid",
-    "fully flexible"
+    "rigid in every part",
+    "flexible in every part"
    ],
    "explanation": "Some parts change by a simple majority. Others need a special majority, and some also need the States' approval."
   },
@@ -4771,30 +4771,30 @@
   "en": {
    "stem": "What kind of body is the Law Commission of India?",
    "options": [
-    "A body set up by an order of the government",
-    "A House of Parliament",
-    "A constitutional body",
-    "A court of appeal"
+    "Set up by a government order",
+    "A third House of Parliament",
+    "Set up by the Constitution",
+    "A special court of appeal"
    ],
    "explanation": "It studies laws and advises the government on reforms."
   },
   "hi": {
    "stem": "भारत का विधि आयोग किस प्रकार का निकाय है?",
    "options": [
-    "सरकार के आदेश से बना निकाय",
-    "संसद का सदन",
-    "संवैधानिक निकाय",
-    "अपील का न्यायालय"
+    "सरकारी आदेश से बना",
+    "संसद का तीसरा सदन",
+    "संविधान से बना",
+    "अपील का विशेष न्यायालय"
    ],
    "explanation": "यह कानूनों का अध्ययन करके सरकार को सुधार की सलाह देता है।"
   },
   "pa": {
    "stem": "ਭਾਰਤ ਦਾ ਕਾਨੂੰਨ ਕਮਿਸ਼ਨ ਕਿਸ ਕਿਸਮ ਦੀ ਸੰਸਥਾ ਹੈ?",
    "options": [
-    "ਸਰਕਾਰ ਦੇ ਹੁਕਮ ਨਾਲ ਬਣੀ ਸੰਸਥਾ",
-    "ਸੰਸਦ ਦਾ ਸਦਨ",
-    "ਸੰਵਿਧਾਨਕ ਸੰਸਥਾ",
-    "ਅਪੀਲ ਦੀ ਅਦਾਲਤ"
+    "ਸਰਕਾਰੀ ਹੁਕਮ ਨਾਲ ਬਣੀ",
+    "ਸੰਸਦ ਦਾ ਤੀਜਾ ਸਦਨ",
+    "ਸੰਵਿਧਾਨ ਨਾਲ ਬਣੀ",
+    "ਅਪੀਲ ਦੀ ਖ਼ਾਸ ਅਦਾਲਤ"
    ],
    "explanation": "ਇਹ ਕਾਨੂੰਨਾਂ ਦਾ ਅਧਿਐਨ ਕਰਕੇ ਸਰਕਾਰ ਨੂੰ ਸੁਧਾਰਾਂ ਦੀ ਸਲਾਹ ਦਿੰਦਾ ਹੈ।"
   }
@@ -5172,7 +5172,7 @@
    "stem": "The Puducherry Assembly is not in session. Who can issue an Ordinance under Article 239B?",
    "options": [
     "Speaker",
-    "Administrator (Lieutenant Governor)",
+    "Lieutenant Governor",
     "Chief Secretary",
     "Chief Minister"
    ],
@@ -5182,7 +5182,7 @@
    "stem": "पुदुचेरी विधानसभा का सत्र नहीं चल रहा। अनुच्छेद 239B के अंतर्गत अध्यादेश कौन जारी कर सकता है?",
    "options": [
     "विधानसभा अध्यक्ष",
-    "प्रशासक (उपराज्यपाल)",
+    "उपराज्यपाल",
     "मुख्य सचिव",
     "मुख्यमंत्री"
    ],
@@ -5192,7 +5192,7 @@
    "stem": "ਪੁਡੂਚੇਰੀ ਵਿਧਾਨ ਸਭਾ ਦਾ ਇਜਲਾਸ ਨਹੀਂ ਚੱਲ ਰਿਹਾ। ਅਨੁਛੇਦ 239B ਅਧੀਨ ਆਰਡੀਨੈਂਸ ਕੌਣ ਜਾਰੀ ਕਰ ਸਕਦਾ ਹੈ?",
    "options": [
     "ਸਪੀਕਰ",
-    "ਪ੍ਰਸ਼ਾਸਕ (ਲੈਫ਼ਟੀਨੈਂਟ ਗਵਰਨਰ)",
+    "ਲੈਫ਼ਟੀਨੈਂਟ ਗਵਰਨਰ",
     "ਮੁੱਖ ਸਕੱਤਰ",
     "ਮੁੱਖ ਮੰਤਰੀ"
    ],
@@ -6109,12 +6109,12 @@
   "en": {
    "stem": "What is a 'Zero FIR'?",
    "options": [
-    "An FIR that needs a court order",
+    "An FIR that first needs a court order",
     "An FIR against an unknown person only",
-    "An FIR with no complaint",
-    "An FIR that any police station can register, wherever the crime took place"
+    "An FIR written without any complaint",
+    "An FIR registered at any police station"
    ],
-   "explanation": "It is then sent to the police station of the proper area."
+   "explanation": "It does not matter where the crime took place. The FIR is later sent to the proper police station."
   },
   "hi": {
    "stem": "'ज़ीरो एफ़आईआर' क्या है?",
@@ -6122,9 +6122,9 @@
     "न्यायालय के आदेश से लिखी जाने वाली एफ़आईआर",
     "केवल अज्ञात व्यक्ति पर लिखी एफ़आईआर",
     "बिना शिकायत की एफ़आईआर",
-    "ऐसी एफ़आईआर जो किसी भी थाने में लिखी जाए, अपराध कहीं भी हुआ हो"
+    "किसी भी थाने में लिखी जाने वाली एफ़आईआर"
    ],
-   "explanation": "बाद में इसे सही क्षेत्र के थाने को भेजा जाता है।"
+   "explanation": "अपराध कहीं भी हुआ हो, इसे लिखा जा सकता है। बाद में इसे सही थाने को भेजा जाता है।"
   },
   "pa": {
    "stem": "'ਜ਼ੀਰੋ ਐੱਫ.ਆਈ.ਆਰ.' ਕੀ ਹੈ?",
@@ -6132,9 +6132,9 @@
     "ਅਦਾਲਤ ਦੇ ਹੁਕਮ ਨਾਲ ਲਿਖੀ ਜਾਣ ਵਾਲੀ ਐੱਫ.ਆਈ.ਆਰ.",
     "ਸਿਰਫ਼ ਅਣਪਛਾਤੇ ਵਿਅਕਤੀ ਉੱਤੇ ਲਿਖੀ ਐੱਫ.ਆਈ.ਆਰ.",
     "ਬਿਨਾਂ ਸ਼ਿਕਾਇਤ ਦੀ ਐੱਫ.ਆਈ.ਆਰ.",
-    "ਅਜਿਹੀ ਐੱਫ.ਆਈ.ਆਰ. ਜੋ ਕਿਸੇ ਵੀ ਥਾਣੇ ਵਿੱਚ ਲਿਖੀ ਜਾਵੇ, ਜੁਰਮ ਕਿਤੇ ਵੀ ਹੋਇਆ ਹੋਵੇ"
+    "ਕਿਸੇ ਵੀ ਥਾਣੇ ਵਿੱਚ ਲਿਖੀ ਜਾਣ ਵਾਲੀ ਐੱਫ.ਆਈ.ਆਰ."
    ],
-   "explanation": "ਬਾਅਦ ਵਿੱਚ ਇਹ ਸਹੀ ਇਲਾਕੇ ਦੇ ਥਾਣੇ ਨੂੰ ਭੇਜੀ ਜਾਂਦੀ ਹੈ।"
+   "explanation": "ਜੁਰਮ ਕਿਤੇ ਵੀ ਹੋਇਆ ਹੋਵੇ, ਇਹ ਲਿਖੀ ਜਾ ਸਕਦੀ ਹੈ। ਬਾਅਦ ਵਿੱਚ ਇਹ ਸਹੀ ਥਾਣੇ ਨੂੰ ਭੇਜੀ ਜਾਂਦੀ ਹੈ।"
   }
  },
  {

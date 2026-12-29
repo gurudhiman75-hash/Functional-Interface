@@ -1,0 +1,5330 @@
+[
+ {
+  "questionId": "HIS-CP001-X1-001",
+  "cpId": "HIS-CP-001",
+  "qlId": "HIS-001-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which of these is a Neolithic site in Tamil Nadu?",
+   "options": [
+    "Chirand",
+    "Sanganakallu",
+    "Utnur",
+    "Paiyampalli"
+   ],
+   "explanation": "Utnur is in Telangana, Sanganakallu in Karnataka and Chirand in Bihar."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सा तमिलनाडु का नवपाषाण स्थल है?",
+   "options": [
+    "चिरांद",
+    "संगनकल्लू",
+    "उत्नूर",
+    "पैयमपल्ली"
+   ],
+   "explanation": "उत्नूर तेलंगाना में, संगनकल्लू कर्नाटक में और चिरांद बिहार में है।"
+  },
+  "pa": {
+   "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਤਾਮਿਲਨਾਡੂ ਦੀ ਨਵ-ਪੱਥਰ ਯੁੱਗ ਦੀ ਥਾਂ ਹੈ?",
+   "options": [
+    "ਚਿਰਾਂਦ",
+    "ਸੰਗਨਕੱਲੂ",
+    "ਉਤਨੂਰ",
+    "ਪੈਯਮਪੱਲੀ"
+   ],
+   "explanation": "ਉਤਨੂਰ ਤੇਲੰਗਾਨਾ ਵਿੱਚ, ਸੰਗਨਕੱਲੂ ਕਰਨਾਟਕ ਵਿੱਚ ਅਤੇ ਚਿਰਾਂਦ ਬਿਹਾਰ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP001-X1-002",
+  "cpId": "HIS-CP-001",
+  "qlId": "HIS-001-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Chirand, known for its Neolithic bone tools, is in which State?",
+   "options": [
+    "Bihar",
+    "Assam",
+    "Gujarat",
+    "Odisha"
+   ],
+   "explanation": "It lies near the Ganga in Saran district."
+  },
+  "hi": {
+   "stem": "हड्डी के नवपाषाण औज़ारों के लिए प्रसिद्ध चिरांद किस राज्य में है?",
+   "options": [
+    "बिहार",
+    "असम",
+    "गुजरात",
+    "ओडिशा"
+   ],
+   "explanation": "यह सारण ज़िले में गंगा के पास है।"
+  },
+  "pa": {
+   "stem": "ਹੱਡੀ ਦੇ ਨਵ-ਪੱਥਰ ਯੁੱਗ ਦੇ ਸੰਦਾਂ ਲਈ ਪ੍ਰਸਿੱਧ ਚਿਰਾਂਦ ਕਿਹੜੇ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਬਿਹਾਰ",
+    "ਅਸਾਮ",
+    "ਗੁਜਰਾਤ",
+    "ਉੜੀਸਾ"
+   ],
+   "explanation": "ਇਹ ਸਾਰਣ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਗੰਗਾ ਦੇ ਨੇੜੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP001-X1-003",
+  "cpId": "HIS-CP-001",
+  "qlId": "HIS-001-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which Harappan city was divided into three parts instead of the usual two?",
+   "options": [
+    "Lothal",
+    "Dholavira",
+    "Harappa",
+    "Kalibangan"
+   ],
+   "explanation": "It had a citadel, a middle town and a lower town."
+  },
+  "hi": {
+   "stem": "कौन-सा हड़प्पा नगर सामान्य दो के बजाय तीन भागों में बँटा था?",
+   "options": [
+    "लोथल",
+    "धोलावीरा",
+    "हड़प्पा",
+    "कालीबंगा"
+   ],
+   "explanation": "इसमें दुर्ग, मध्य नगर और निचला नगर थे।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਹੜੱਪਾ ਸ਼ਹਿਰ ਆਮ ਦੋ ਦੀ ਥਾਂ ਤਿੰਨ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡਿਆ ਹੋਇਆ ਸੀ?",
+   "options": [
+    "ਲੋਥਲ",
+    "ਧੋਲਾਵੀਰਾ",
+    "ਹੜੱਪਾ",
+    "ਕਾਲੀਬੰਗਾ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਕਿਲ੍ਹਾ, ਵਿਚਕਾਰਲਾ ਸ਼ਹਿਰ ਅਤੇ ਹੇਠਲਾ ਸ਼ਹਿਰ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP001-X1-004",
+  "cpId": "HIS-CP-001",
+  "qlId": "HIS-001-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Shortughai, a Harappan trading post, is in which present-day country?",
+   "options": [
+    "Nepal",
+    "Oman",
+    "Afghanistan",
+    "Iran"
+   ],
+   "explanation": "It was close to the lapis lazuli mines of Badakhshan."
+  },
+  "hi": {
+   "stem": "हड़प्पा सभ्यता का व्यापारिक केंद्र शोर्तुघई आज किस देश में है?",
+   "options": [
+    "नेपाल",
+    "ओमान",
+    "अफ़ग़ानिस्तान",
+    "ईरान"
+   ],
+   "explanation": "यह बदख़्शाँ की लाजवर्द खानों के पास था।"
+  },
+  "pa": {
+   "stem": "ਹੜੱਪਾ ਸੱਭਿਅਤਾ ਦਾ ਵਪਾਰਕ ਕੇਂਦਰ ਸ਼ੋਰਤੁਗਈ ਅੱਜ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਨੇਪਾਲ",
+    "ਓਮਾਨ",
+    "ਅਫ਼ਗਾਨਿਸਤਾਨ",
+    "ਈਰਾਨ"
+   ],
+   "explanation": "ਇਹ ਬਦਖ਼ਸ਼ਾਂ ਦੀਆਂ ਲਾਜਵਰਦ ਖਾਣਾਂ ਦੇ ਨੇੜੇ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP001-X1-005",
+  "cpId": "HIS-CP-001",
+  "qlId": "HIS-001-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Alamgirpur, the easternmost major Harappan site, is in which State?",
+   "options": [
+    "Rajasthan",
+    "Haryana",
+    "Punjab",
+    "Uttar Pradesh"
+   ],
+   "explanation": "It lies near the Hindon river in Meerut district."
+  },
+  "hi": {
+   "stem": "हड़प्पा सभ्यता का सबसे पूर्वी प्रमुख स्थल आलमगीरपुर किस राज्य में है?",
+   "options": [
+    "राजस्थान",
+    "हरियाणा",
+    "पंजाब",
+    "उत्तर प्रदेश"
+   ],
+   "explanation": "यह मेरठ ज़िले में हिंडन नदी के पास है।"
+  },
+  "pa": {
+   "stem": "ਹੜੱਪਾ ਸੱਭਿਅਤਾ ਦੀ ਸਭ ਤੋਂ ਪੂਰਬੀ ਮੁੱਖ ਥਾਂ ਆਲਮਗੀਰਪੁਰ ਕਿਹੜੇ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਰਾਜਸਥਾਨ",
+    "ਹਰਿਆਣਾ",
+    "ਪੰਜਾਬ",
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਮੇਰਠ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਿੰਡਨ ਨਦੀ ਦੇ ਨੇੜੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP001-X1-006",
+  "cpId": "HIS-CP-001",
+  "qlId": "HIS-001-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nI. Burzahom is a Neolithic site in Kashmir.\nII. Mehrgarh is a Neolithic site in Tamil Nadu.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Mehrgarh is in Balochistan, Pakistan."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. बुर्ज़होम कश्मीर का नवपाषाण स्थल है।\nII. मेहरगढ़ तमिलनाडु का नवपाषाण स्थल है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "मेहरगढ़ पाकिस्तान के बलूचिस्तान में है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਬੁਰਜ਼ਹੋਮ ਕਸ਼ਮੀਰ ਦੀ ਨਵ-ਪੱਥਰ ਯੁੱਗ ਦੀ ਥਾਂ ਹੈ।\nII. ਮੇਹਰਗੜ੍ਹ ਤਾਮਿਲਨਾਡੂ ਦੀ ਨਵ-ਪੱਥਰ ਯੁੱਗ ਦੀ ਥਾਂ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਮੇਹਰਗੜ੍ਹ ਪਾਕਿਸਤਾਨ ਦੇ ਬਲੋਚਿਸਤਾਨ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP001-X1-007",
+  "cpId": "HIS-CP-001",
+  "qlId": "HIS-001-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Harappans knew the use of iron.\nII. After about 1900 BCE, Harappan culture declined slowly but survived in smaller settlements.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Iron came into use much later. The Harappans used copper and bronze."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. हड़प्पावासी लोहे का प्रयोग जानते थे।\nII. लगभग 1900 ईसा पूर्व के बाद हड़प्पा संस्कृति धीरे-धीरे घटी, पर छोटी बस्तियों में बनी रही।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "लोहा बहुत बाद में आया। हड़प्पावासी ताँबे और काँसे का प्रयोग करते थे।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਹੜੱਪਾ ਵਾਸੀ ਲੋਹੇ ਦੀ ਵਰਤੋਂ ਜਾਣਦੇ ਸਨ।\nII. ਲਗਭਗ 1900 ਈਸਾ ਪੂਰਵ ਤੋਂ ਬਾਅਦ ਹੜੱਪਾ ਸੱਭਿਅਤਾ ਹੌਲੀ-ਹੌਲੀ ਘਟੀ, ਪਰ ਛੋਟੀਆਂ ਬਸਤੀਆਂ ਵਿੱਚ ਬਚੀ ਰਹੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਲੋਹਾ ਬਹੁਤ ਬਾਅਦ ਵਿੱਚ ਆਇਆ। ਹੜੱਪਾ ਵਾਸੀ ਤਾਂਬਾ ਅਤੇ ਕਾਂਸੀ ਵਰਤਦੇ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP002-X1-001",
+  "cpId": "HIS-CP-002",
+  "qlId": "HIS-002-QL-009",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which finds in the graves of the Swat Valley are linked with the coming of Indo-Aryan groups after about 1400 BCE?",
+   "options": [
+    "Iron pillars",
+    "Gold coins",
+    "Horse burials",
+    "Stone temples"
+   ],
+   "explanation": "The horse had an important place in Rigvedic life."
+  },
+  "hi": {
+   "stem": "स्वात घाटी की कब्रों में मिले कौन-से अवशेष लगभग 1400 ईसा पूर्व के बाद भारतीय-आर्य समूहों के आने से जोड़े जाते हैं?",
+   "options": [
+    "लौह स्तंभ",
+    "सोने के सिक्के",
+    "घोड़ों की कब्रें",
+    "पत्थर के मंदिर"
+   ],
+   "explanation": "ऋग्वैदिक जीवन में घोड़े का महत्वपूर्ण स्थान था।"
+  },
+  "pa": {
+   "stem": "ਸਵਾਤ ਘਾਟੀ ਦੀਆਂ ਕਬਰਾਂ ਵਿੱਚੋਂ ਮਿਲੀਆਂ ਕਿਹੜੀਆਂ ਚੀਜ਼ਾਂ ਲਗਭਗ 1400 ਈਸਾ ਪੂਰਵ ਤੋਂ ਬਾਅਦ ਭਾਰਤੀ-ਆਰੀਆ ਸਮੂਹਾਂ ਦੇ ਆਉਣ ਨਾਲ ਜੋੜੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਲੋਹੇ ਦੇ ਥੰਮ੍ਹ",
+    "ਸੋਨੇ ਦੇ ਸਿੱਕੇ",
+    "ਘੋੜਿਆਂ ਦੀਆਂ ਕਬਰਾਂ",
+    "ਪੱਥਰ ਦੇ ਮੰਦਰ"
+   ],
+   "explanation": "ਰਿਗਵੈਦਿਕ ਜੀਵਨ ਵਿੱਚ ਘੋੜੇ ਦੀ ਅਹਿਮ ਥਾਂ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP002-X1-002",
+  "cpId": "HIS-CP-002",
+  "qlId": "HIS-002-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In early Rigvedic society, the chief was mainly supported by",
+   "options": [
+    "bali, voluntary offerings",
+    "customs duty",
+    "gold coins from trade",
+    "a fixed land tax"
+   ],
+   "explanation": "Bali later became a regular tax."
+  },
+  "hi": {
+   "stem": "प्रारंभिक ऋग्वैदिक समाज में मुखिया को मुख्य रूप से क्या मिलता था?",
+   "options": [
+    "बलि (स्वैच्छिक भेंट)",
+    "सीमा शुल्क",
+    "व्यापार से सोने के सिक्के",
+    "निश्चित भूमि कर"
+   ],
+   "explanation": "बाद में बलि एक नियमित कर बन गई।"
+  },
+  "pa": {
+   "stem": "ਮੁੱਢਲੇ ਰਿਗਵੈਦਿਕ ਸਮਾਜ ਵਿੱਚ ਮੁਖੀ ਨੂੰ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕੀ ਮਿਲਦਾ ਸੀ?",
+   "options": [
+    "ਬਲੀ (ਮਰਜ਼ੀ ਦੀ ਭੇਟ)",
+    "ਸਰਹੱਦੀ ਟੈਕਸ",
+    "ਵਪਾਰ ਤੋਂ ਸੋਨੇ ਦੇ ਸਿੱਕੇ",
+    "ਪੱਕਾ ਜ਼ਮੀਨੀ ਟੈਕਸ"
+   ],
+   "explanation": "ਬਾਅਦ ਵਿੱਚ ਬਲੀ ਇੱਕ ਪੱਕਾ ਟੈਕਸ ਬਣ ਗਈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP002-X1-003",
+  "cpId": "HIS-CP-002",
+  "qlId": "HIS-002-QL-007",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "How many Puranas are called Mahapuranas (great Puranas)?",
+   "options": [
+    "108",
+    "18",
+    "4",
+    "12"
+   ],
+   "explanation": "They took their present form mostly in the Gupta period and after."
+  },
+  "hi": {
+   "stem": "कितने पुराण महापुराण कहलाते हैं?",
+   "options": [
+    "108",
+    "18",
+    "4",
+    "12"
+   ],
+   "explanation": "इनका वर्तमान रूप अधिकतर गुप्त काल और उसके बाद बना।"
+  },
+  "pa": {
+   "stem": "ਕਿੰਨੇ ਪੁਰਾਣ ਮਹਾਂਪੁਰਾਣ ਕਹਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "108",
+    "18",
+    "4",
+    "12"
+   ],
+   "explanation": "ਇਹਨਾਂ ਦਾ ਮੌਜੂਦਾ ਰੂਪ ਵਧੇਰੇ ਕਰਕੇ ਗੁਪਤ ਕਾਲ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ ਬਣਿਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP002-X1-004",
+  "cpId": "HIS-CP-002",
+  "qlId": "HIS-002-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which pair of Veda and subject is NOT correctly matched?",
+   "options": [
+    "Rigveda — Hymns to gods",
+    "Atharvaveda — Charms and spells",
+    "Samaveda — Spells against disease",
+    "Yajurveda — Rules of sacrifice"
+   ],
+   "explanation": "The Samaveda has melodies for singing."
+  },
+  "hi": {
+   "stem": "वेद और विषय का कौन-सा जोड़ा सही नहीं है?",
+   "options": [
+    "ऋग्वेद — देवताओं के सूक्त",
+    "अथर्ववेद — जादू-टोना और मंत्र",
+    "सामवेद — रोग दूर करने के मंत्र",
+    "यजुर्वेद — यज्ञ के नियम"
+   ],
+   "explanation": "सामवेद में गाने के लिए मंत्र हैं।"
+  },
+  "pa": {
+   "stem": "ਵੇਦ ਅਤੇ ਵਿਸ਼ੇ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਰਿਗਵੇਦ — ਦੇਵਤਿਆਂ ਦੀ ਉਸਤਤ",
+    "ਅਥਰਵਵੇਦ — ਜਾਦੂ-ਟੂਣਾ ਅਤੇ ਮੰਤਰ",
+    "ਸਾਮਵੇਦ — ਰੋਗ ਦੂਰ ਕਰਨ ਦੇ ਮੰਤਰ",
+    "ਯਜੁਰਵੇਦ — ਯੱਗ ਦੇ ਨਿਯਮ"
+   ],
+   "explanation": "ਸਾਮਵੇਦ ਵਿੱਚ ਗਾਉਣ ਵਾਲੇ ਮੰਤਰ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP002-X1-005",
+  "cpId": "HIS-CP-002",
+  "qlId": "HIS-002-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Samaveda is a collection of melodies.\nII. The Yajurveda deals with sacrifices.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Many verses of the Samaveda are taken from the Rigveda."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. सामवेद गाए जाने वाले मंत्रों का संग्रह है।\nII. यजुर्वेद यज्ञों के बारे में है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "सामवेद के अनेक मंत्र ऋग्वेद से लिए गए हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸਾਮਵੇਦ ਗਾਏ ਜਾਣ ਵਾਲੇ ਮੰਤਰਾਂ ਦਾ ਸੰਗ੍ਰਹਿ ਹੈ।\nII. ਯਜੁਰਵੇਦ ਯੱਗਾਂ ਬਾਰੇ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਸਾਮਵੇਦ ਦੇ ਕਈ ਮੰਤਰ ਰਿਗਵੇਦ ਤੋਂ ਲਏ ਗਏ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP002-X1-006",
+  "cpId": "HIS-CP-002",
+  "qlId": "HIS-002-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Rigveda is the latest of the four Vedas.\nII. Early Vedic people lived mainly by sea trade.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "The Rigveda is the oldest. Cattle rearing was their main work."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. ऋग्वेद चारों वेदों में सबसे बाद का है।\nII. प्रारंभिक वैदिक लोग मुख्य रूप से समुद्री व्यापार से जीते थे।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "ऋग्वेद सबसे पुराना है। पशुपालन उनका मुख्य कार्य था।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਰਿਗਵੇਦ ਚਾਰਾਂ ਵੇਦਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਬਾਅਦ ਦਾ ਹੈ।\nII. ਮੁੱਢਲੇ ਵੈਦਿਕ ਲੋਕ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਸਮੁੰਦਰੀ ਵਪਾਰ ਨਾਲ ਗੁਜ਼ਾਰਾ ਕਰਦੇ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਰਿਗਵੇਦ ਸਭ ਤੋਂ ਪੁਰਾਣਾ ਹੈ। ਪਸ਼ੂ ਪਾਲਣਾ ਉਹਨਾਂ ਦਾ ਮੁੱਖ ਕੰਮ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP003-X1-001",
+  "cpId": "HIS-CP-003",
+  "qlId": "HIS-003-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which Mahajanapada lay around Rajori and Hazara in the north-west?",
+   "options": [
+    "Kamboja",
+    "Vatsa",
+    "Chedi",
+    "Anga"
+   ],
+   "explanation": "It was famous for its horses."
+  },
+  "hi": {
+   "stem": "उत्तर-पश्चिम में राजौरी और हज़ारा के आसपास कौन-सा महाजनपद था?",
+   "options": [
+    "कम्बोज",
+    "वत्स",
+    "चेदि",
+    "अंग"
+   ],
+   "explanation": "यह अपने घोड़ों के लिए प्रसिद्ध था।"
+  },
+  "pa": {
+   "stem": "ਉੱਤਰ-ਪੱਛਮ ਵਿੱਚ ਰਾਜੌਰੀ ਅਤੇ ਹਜ਼ਾਰਾ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਕਿਹੜਾ ਮਹਾਂਜਨਪਦ ਸੀ?",
+   "options": [
+    "ਕੰਬੋਜ",
+    "ਵਤਸ",
+    "ਚੇਦੀ",
+    "ਅੰਗ"
+   ],
+   "explanation": "ਇਹ ਆਪਣੇ ਘੋੜਿਆਂ ਲਈ ਪ੍ਰਸਿੱਧ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP003-X1-002",
+  "cpId": "HIS-CP-003",
+  "qlId": "HIS-003-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Anga Mahajanapada covered which present-day area?",
+   "options": [
+    "Meerut and Delhi",
+    "Ujjain",
+    "Kaushambi",
+    "Munger and Bhagalpur"
+   ],
+   "explanation": "Its capital was Champa. Bimbisara added it to Magadha."
+  },
+  "hi": {
+   "stem": "अंग महाजनपद आज के किस क्षेत्र में था?",
+   "options": [
+    "मेरठ और दिल्ली",
+    "उज्जैन",
+    "कौशाम्बी",
+    "मुंगेर और भागलपुर"
+   ],
+   "explanation": "इसकी राजधानी चम्पा थी। बिम्बिसार ने इसे मगध में मिलाया।"
+  },
+  "pa": {
+   "stem": "ਅੰਗ ਮਹਾਂਜਨਪਦ ਅੱਜ ਦੇ ਕਿਹੜੇ ਇਲਾਕੇ ਵਿੱਚ ਸੀ?",
+   "options": [
+    "ਮੇਰਠ ਅਤੇ ਦਿੱਲੀ",
+    "ਉਜੈਨ",
+    "ਕੌਸ਼ਾਂਬੀ",
+    "ਮੁੰਗੇਰ ਅਤੇ ਭਾਗਲਪੁਰ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਰਾਜਧਾਨੀ ਚੰਪਾ ਸੀ। ਬਿੰਬੀਸਾਰ ਨੇ ਇਸ ਨੂੰ ਮਗਧ ਵਿੱਚ ਮਿਲਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP003-X1-003",
+  "cpId": "HIS-CP-003",
+  "qlId": "HIS-003-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Who presided over the Second Jain Council at Vallabhi?",
+   "options": [
+    "Mahakassapa",
+    "Bhadrabahu",
+    "Devardhigani",
+    "Sthulabhadra"
+   ],
+   "explanation": "The Jain Agamas were written down at this council."
+  },
+  "hi": {
+   "stem": "वल्लभी में हुई दूसरी जैन संगीति की अध्यक्षता किसने की?",
+   "options": [
+    "महाकस्सप",
+    "भद्रबाहु",
+    "देवर्धिगणि",
+    "स्थूलभद्र"
+   ],
+   "explanation": "इसी संगीति में जैन आगमों को लिखा गया।"
+  },
+  "pa": {
+   "stem": "ਵੱਲਭੀ ਵਿੱਚ ਹੋਈ ਦੂਜੀ ਜੈਨ ਸਭਾ ਦੀ ਪ੍ਰਧਾਨਗੀ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਮਹਾਕੱਸਪ",
+    "ਭੱਦਰਬਾਹੂ",
+    "ਦੇਵਰਧੀਗਣੀ",
+    "ਸਥੂਲਭੱਦਰ"
+   ],
+   "explanation": "ਇਸੇ ਸਭਾ ਵਿੱਚ ਜੈਨ ਆਗਮ ਲਿਖੇ ਗਏ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP003-X1-004",
+  "cpId": "HIS-CP-003",
+  "qlId": "HIS-003-QL-006",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In which language is the Sutta Pitaka written?",
+   "options": [
+    "Sanskrit",
+    "Pali",
+    "Prakrit",
+    "Tamil"
+   ],
+   "explanation": "It contains the teachings of the Buddha."
+  },
+  "hi": {
+   "stem": "सुत्त पिटक किस भाषा में है?",
+   "options": [
+    "संस्कृत",
+    "पालि",
+    "प्राकृत",
+    "तमिल"
+   ],
+   "explanation": "इसमें बुद्ध के उपदेश हैं।"
+  },
+  "pa": {
+   "stem": "ਸੁੱਤ ਪਿਟਕ ਕਿਹੜੀ ਭਾਸ਼ਾ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਸੰਸਕ੍ਰਿਤ",
+    "ਪਾਲੀ",
+    "ਪ੍ਰਾਕ੍ਰਿਤ",
+    "ਤਾਮਿਲ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਬੁੱਧ ਦੇ ਉਪਦੇਸ਼ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP003-X1-005",
+  "cpId": "HIS-CP-003",
+  "qlId": "HIS-003-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The Jataka tales tell stories of",
+   "options": [
+    "the life of Mahavira",
+    "the wars of Ashoka",
+    "the earlier births of the Buddha",
+    "the sea trade of the Cholas"
+   ],
+   "explanation": "They also give details of the social life of the time."
+  },
+  "hi": {
+   "stem": "जातक कथाओं में किसकी कहानियाँ हैं?",
+   "options": [
+    "महावीर के जीवन की",
+    "अशोक के युद्धों की",
+    "बुद्ध के पूर्व जन्मों की",
+    "चोलों के समुद्री व्यापार की"
+   ],
+   "explanation": "इनसे उस समय के सामाजिक जीवन की जानकारी भी मिलती है।"
+  },
+  "pa": {
+   "stem": "ਜਾਤਕ ਕਥਾਵਾਂ ਵਿੱਚ ਕਿਸ ਦੀਆਂ ਕਹਾਣੀਆਂ ਹਨ?",
+   "options": [
+    "ਮਹਾਵੀਰ ਦੇ ਜੀਵਨ ਦੀਆਂ",
+    "ਅਸ਼ੋਕ ਦੇ ਯੁੱਧਾਂ ਦੀਆਂ",
+    "ਬੁੱਧ ਦੇ ਪਿਛਲੇ ਜਨਮਾਂ ਦੀਆਂ",
+    "ਚੋਲਾਂ ਦੇ ਸਮੁੰਦਰੀ ਵਪਾਰ ਦੀਆਂ"
+   ],
+   "explanation": "ਇਹਨਾਂ ਤੋਂ ਉਸ ਸਮੇਂ ਦੇ ਸਮਾਜਿਕ ਜੀਵਨ ਬਾਰੇ ਵੀ ਪਤਾ ਲੱਗਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP003-X1-006",
+  "cpId": "HIS-CP-003",
+  "qlId": "HIS-003-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "At which place in the hills of Rajagriha did the Buddha give many sermons?",
+   "options": [
+    "Mount Abu",
+    "Girnar",
+    "Shravanabelagola",
+    "Gridhrakuta"
+   ],
+   "explanation": "Girnar, Shravanabelagola and Mount Abu are linked with Jainism."
+  },
+  "hi": {
+   "stem": "राजगृह की पहाड़ियों में बुद्ध ने किस स्थान पर कई उपदेश दिए?",
+   "options": [
+    "माउंट आबू",
+    "गिरनार",
+    "श्रवणबेलगोला",
+    "गृध्रकूट"
+   ],
+   "explanation": "गिरनार, श्रवणबेलगोला और माउंट आबू जैन धर्म से जुड़े हैं।"
+  },
+  "pa": {
+   "stem": "ਰਾਜਗ੍ਰਹਿ ਦੀਆਂ ਪਹਾੜੀਆਂ ਵਿੱਚ ਬੁੱਧ ਨੇ ਕਿਹੜੀ ਥਾਂ ਉੱਤੇ ਕਈ ਉਪਦੇਸ਼ ਦਿੱਤੇ?",
+   "options": [
+    "ਮਾਊਂਟ ਆਬੂ",
+    "ਗਿਰਨਾਰ",
+    "ਸ਼੍ਰਵਣਬੇਲਗੋਲਾ",
+    "ਗ੍ਰਿਧਰਕੂਟ"
+   ],
+   "explanation": "ਗਿਰਨਾਰ, ਸ਼੍ਰਵਣਬੇਲਗੋਲਾ ਅਤੇ ਮਾਊਂਟ ਆਬੂ ਜੈਨ ਧਰਮ ਨਾਲ ਜੁੜੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP003-X1-007",
+  "cpId": "HIS-CP-003",
+  "qlId": "HIS-003-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Buddha gave his first sermon at Sarnath.\nII. Mahavira was the first Tirthankara of Jainism.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Mahavira was the 24th Tirthankara. Rishabhadeva was the first."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. बुद्ध ने पहला उपदेश सारनाथ में दिया।\nII. महावीर जैन धर्म के पहले तीर्थंकर थे।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "महावीर 24वें तीर्थंकर थे। पहले ऋषभदेव थे।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਬੁੱਧ ਨੇ ਪਹਿਲਾ ਉਪਦੇਸ਼ ਸਾਰਨਾਥ ਵਿੱਚ ਦਿੱਤਾ।\nII. ਮਹਾਵੀਰ ਜੈਨ ਧਰਮ ਦੇ ਪਹਿਲੇ ਤੀਰਥੰਕਰ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਮਹਾਵੀਰ 24ਵੇਂ ਤੀਰਥੰਕਰ ਸਨ। ਪਹਿਲੇ ਰਿਸ਼ਭਦੇਵ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP003-X1-008",
+  "cpId": "HIS-CP-003",
+  "qlId": "HIS-003-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nI. Champa was the capital of Anga.\nII. Taxila was the capital of Gandhara.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Both were among the sixteen Mahajanapadas."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. चम्पा अंग की राजधानी थी।\nII. तक्षशिला गांधार की राजधानी थी।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "दोनों सोलह महाजनपदों में थे।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਚੰਪਾ ਅੰਗ ਦੀ ਰਾਜਧਾਨੀ ਸੀ।\nII. ਤਕਸ਼ਿਲਾ ਗੰਧਾਰ ਦੀ ਰਾਜਧਾਨੀ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਦੋਵੇਂ ਸੋਲ੍ਹਾਂ ਮਹਾਂਜਨਪਦਾਂ ਵਿੱਚ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP004-X1-001",
+  "cpId": "HIS-CP-004",
+  "qlId": "HIS-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The Jaugada rock edict of Ashoka is in which State?",
+   "options": [
+    "Bihar",
+    "Odisha",
+    "Gujarat",
+    "Karnataka"
+   ],
+   "explanation": "Dhauli, another Ashokan edict site, is also in Odisha."
+  },
+  "hi": {
+   "stem": "अशोक का जौगड़ शिलालेख किस राज्य में है?",
+   "options": [
+    "बिहार",
+    "ओडिशा",
+    "गुजरात",
+    "कर्नाटक"
+   ],
+   "explanation": "अशोक के शिलालेख वाला धौली भी ओडिशा में है।"
+  },
+  "pa": {
+   "stem": "ਅਸ਼ੋਕ ਦਾ ਜੌਗੜ ਸ਼ਿਲਾਲੇਖ ਕਿਹੜੇ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਬਿਹਾਰ",
+    "ਉੜੀਸਾ",
+    "ਗੁਜਰਾਤ",
+    "ਕਰਨਾਟਕ"
+   ],
+   "explanation": "ਅਸ਼ੋਕ ਦੇ ਸ਼ਿਲਾਲੇਖ ਵਾਲਾ ਧੌਲੀ ਵੀ ਉੜੀਸਾ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP004-X1-002",
+  "cpId": "HIS-CP-004",
+  "qlId": "HIS-004-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which edict gives the king's own name, 'Ashoka', and not only 'Devanampiya'?",
+   "options": [
+    "Maski edict",
+    "Junagadh inscription",
+    "Hathigumpha inscription",
+    "Aihole inscription"
+   ],
+   "explanation": "Maski is in Karnataka."
+  },
+  "hi": {
+   "stem": "किस शिलालेख में केवल 'देवानांपिय' के बजाय राजा का नाम 'अशोक' मिला?",
+   "options": [
+    "मास्की शिलालेख",
+    "जूनागढ़ अभिलेख",
+    "हाथीगुम्फा अभिलेख",
+    "ऐहोल अभिलेख"
+   ],
+   "explanation": "मास्की कर्नाटक में है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਸ਼ਿਲਾਲੇਖ ਵਿੱਚ ਸਿਰਫ਼ 'ਦੇਵਾਨਾਂਪਿਯ' ਦੀ ਥਾਂ ਰਾਜੇ ਦਾ ਨਾਂ 'ਅਸ਼ੋਕ' ਮਿਲਿਆ?",
+   "options": [
+    "ਮਾਸਕੀ ਸ਼ਿਲਾਲੇਖ",
+    "ਜੂਨਾਗੜ੍ਹ ਸ਼ਿਲਾਲੇਖ",
+    "ਹਾਥੀਗੁੰਫਾ ਸ਼ਿਲਾਲੇਖ",
+    "ਐਹੋਲ ਸ਼ਿਲਾਲੇਖ"
+   ],
+   "explanation": "ਮਾਸਕੀ ਕਰਨਾਟਕ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP004-X1-003",
+  "cpId": "HIS-CP-004",
+  "qlId": "HIS-004-QL-002",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The history of the Mauryas is told in which work by Megasthenes?",
+   "options": [
+    "Arthashastra",
+    "Rajatarangini",
+    "Indica",
+    "Mudrarakshasa"
+   ],
+   "explanation": "The original is lost. Later Greek writers quoted from it."
+  },
+  "hi": {
+   "stem": "मेगस्थनीज़ की किस रचना से मौर्यों के बारे में जानकारी मिलती है?",
+   "options": [
+    "अर्थशास्त्र",
+    "राजतरंगिणी",
+    "इंडिका",
+    "मुद्राराक्षस"
+   ],
+   "explanation": "मूल पुस्तक खो गई है। बाद के यूनानी लेखकों ने उसके अंश दिए हैं।"
+  },
+  "pa": {
+   "stem": "ਮੈਗਸਥਨੀਜ਼ ਦੀ ਕਿਹੜੀ ਰਚਨਾ ਤੋਂ ਮੌਰੀਆ ਕਾਲ ਬਾਰੇ ਜਾਣਕਾਰੀ ਮਿਲਦੀ ਹੈ?",
+   "options": [
+    "ਅਰਥਸ਼ਾਸਤਰ",
+    "ਰਾਜਤਰੰਗਿਣੀ",
+    "ਇੰਡੀਕਾ",
+    "ਮੁਦਰਾਰਾਕਸ਼ਸ"
+   ],
+   "explanation": "ਅਸਲ ਕਿਤਾਬ ਗੁਆਚ ਗਈ ਹੈ। ਬਾਅਦ ਦੇ ਯੂਨਾਨੀ ਲੇਖਕਾਂ ਨੇ ਉਸ ਦੇ ਅੰਸ਼ ਦਿੱਤੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP004-X1-004",
+  "cpId": "HIS-CP-004",
+  "qlId": "HIS-004-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Arrange these dynasties of Magadha from the earliest to the latest.",
+   "options": [
+    "Shunga → Haryanka → Nanda → Maurya",
+    "Shunga → Nanda → Maurya → Haryanka",
+    "Haryanka → Nanda → Maurya → Shunga",
+    "Maurya → Haryanka → Nanda → Shunga"
+   ],
+   "explanation": "The Shishunagas ruled between the Haryankas and the Nandas."
+  },
+  "hi": {
+   "stem": "इन मगध के वंशों को पहले से बाद के क्रम में लगाइए।",
+   "options": [
+    "शुंग → हर्यंक → नंद → मौर्य",
+    "शुंग → नंद → मौर्य → हर्यंक",
+    "हर्यंक → नंद → मौर्य → शुंग",
+    "मौर्य → हर्यंक → नंद → शुंग"
+   ],
+   "explanation": "हर्यंक और नंद वंश के बीच शिशुनाग वंश ने शासन किया।"
+  },
+  "pa": {
+   "stem": "ਇਹਨਾਂ ਮਗਧ ਦੇ ਵੰਸ਼ਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਗਾਓ।",
+   "options": [
+    "ਸ਼ੁੰਗ → ਹਰਯੰਕ → ਨੰਦ → ਮੌਰੀਆ",
+    "ਸ਼ੁੰਗ → ਨੰਦ → ਮੌਰੀਆ → ਹਰਯੰਕ",
+    "ਹਰਯੰਕ → ਨੰਦ → ਮੌਰੀਆ → ਸ਼ੁੰਗ",
+    "ਮੌਰੀਆ → ਹਰਯੰਕ → ਨੰਦ → ਸ਼ੁੰਗ"
+   ],
+   "explanation": "ਹਰਯੰਕ ਅਤੇ ਨੰਦ ਵੰਸ਼ ਵਿਚਕਾਰ ਸ਼ਿਸ਼ੁਨਾਗ ਵੰਸ਼ ਨੇ ਰਾਜ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP004-X1-005",
+  "cpId": "HIS-CP-004",
+  "qlId": "HIS-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nI. Rock Edict XIII describes the Kalinga War.\nII. Chandragupta Maurya fought the Kalinga War.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Ashoka fought it in about 261 BCE."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. तेरहवें शिलालेख में कलिंग युद्ध का वर्णन है।\nII. कलिंग युद्ध चंद्रगुप्त मौर्य ने लड़ा।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "इसे अशोक ने लगभग 261 ईसा पूर्व में लड़ा।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਤੇਰ੍ਹਵੇਂ ਸ਼ਿਲਾਲੇਖ ਵਿੱਚ ਕਲਿੰਗ ਯੁੱਧ ਦਾ ਵਰਣਨ ਹੈ।\nII. ਕਲਿੰਗ ਯੁੱਧ ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ ਨੇ ਲੜਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਇਹ ਅਸ਼ੋਕ ਨੇ ਲਗਭਗ 261 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਲੜਿਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP004-X1-006",
+  "cpId": "HIS-CP-004",
+  "qlId": "HIS-004-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nI. Ashoka's edicts were mostly in Sanskrit.\nII. Megasthenes wrote Indica.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Most of the edicts are in Prakrit."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. अशोक के शिलालेख अधिकतर संस्कृत में थे।\nII. मेगस्थनीज़ ने इंडिका लिखी।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "अधिकतर शिलालेख प्राकृत में हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਅਸ਼ੋਕ ਦੇ ਸ਼ਿਲਾਲੇਖ ਵਧੇਰੇ ਕਰਕੇ ਸੰਸਕ੍ਰਿਤ ਵਿੱਚ ਸਨ।\nII. ਮੈਗਸਥਨੀਜ਼ ਨੇ ਇੰਡੀਕਾ ਲਿਖੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਵਧੇਰੇ ਸ਼ਿਲਾਲੇਖ ਪ੍ਰਾਕ੍ਰਿਤ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP005-X1-001",
+  "cpId": "HIS-CP-005",
+  "qlId": "HIS-005-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which dynasty came after the Shungas in Magadha?",
+   "options": [
+    "Gupta",
+    "Kanva",
+    "Maukhari",
+    "Nanda"
+   ],
+   "explanation": "Vasudeva Kanva killed the last Shunga ruler, Devabhuti."
+  },
+  "hi": {
+   "stem": "मगध में शुंगों के बाद कौन-सा वंश आया?",
+   "options": [
+    "गुप्त",
+    "कण्व",
+    "मौखरि",
+    "नंद"
+   ],
+   "explanation": "वासुदेव कण्व ने अंतिम शुंग शासक देवभूति की हत्या की।"
+  },
+  "pa": {
+   "stem": "ਮਗਧ ਵਿੱਚ ਸ਼ੁੰਗਾਂ ਤੋਂ ਬਾਅਦ ਕਿਹੜਾ ਵੰਸ਼ ਆਇਆ?",
+   "options": [
+    "ਗੁਪਤ",
+    "ਕਣਵ",
+    "ਮੌਖਰੀ",
+    "ਨੰਦ"
+   ],
+   "explanation": "ਵਾਸੂਦੇਵ ਕਣਵ ਨੇ ਆਖ਼ਰੀ ਸ਼ੁੰਗ ਸ਼ਾਸਕ ਦੇਵਭੂਤੀ ਨੂੰ ਮਾਰ ਦਿੱਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP005-X1-002",
+  "cpId": "HIS-CP-005",
+  "qlId": "HIS-005-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Who wrote the Tirukkural?",
+   "options": [
+    "Thiruvalluvar",
+    "Kamban",
+    "Tolkappiyar",
+    "Ilango Adigal"
+   ],
+   "explanation": "It has 1,330 couplets on virtue, wealth and love."
+  },
+  "hi": {
+   "stem": "तिरुक्कुरल के रचयिता कौन हैं?",
+   "options": [
+    "तिरुवल्लुवर",
+    "कंबन",
+    "तोल्काप्पियर",
+    "इलंगो अडिगल"
+   ],
+   "explanation": "इसमें धर्म, अर्थ और प्रेम पर 1,330 दोहे हैं।"
+  },
+  "pa": {
+   "stem": "ਤਿਰੁੱਕੁਰਲ ਕਿਸ ਦੀ ਰਚਨਾ ਹੈ?",
+   "options": [
+    "ਤਿਰੁਵੱਲੁਵਰ",
+    "ਕੰਬਨ",
+    "ਤੋਲਕਾੱਪੀਅਰ",
+    "ਇਲਾਂਗੋ ਅਡੀਗਲ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਨੇਕੀ, ਧਨ ਅਤੇ ਪਿਆਰ ਬਾਰੇ 1,330 ਦੋਹੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP005-X1-003",
+  "cpId": "HIS-CP-005",
+  "qlId": "HIS-005-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The fish was the emblem of which Sangam-age dynasty?",
+   "options": [
+    "Cheras",
+    "Cholas",
+    "Satavahanas",
+    "Pandyas"
+   ],
+   "explanation": "The Chola emblem was the tiger and the Chera emblem was the bow."
+  },
+  "hi": {
+   "stem": "संगम काल के किस वंश का चिह्न मछली था?",
+   "options": [
+    "चेर",
+    "चोल",
+    "सातवाहन",
+    "पांड्य"
+   ],
+   "explanation": "चोलों का चिह्न बाघ और चेरों का धनुष था।"
+  },
+  "pa": {
+   "stem": "ਸੰਗਮ ਕਾਲ ਦੇ ਕਿਹੜੇ ਵੰਸ਼ ਦਾ ਨਿਸ਼ਾਨ ਮੱਛੀ ਸੀ?",
+   "options": [
+    "ਚੇਰ",
+    "ਚੋਲ",
+    "ਸਾਤਵਾਹਨ",
+    "ਪਾਂਡਯ"
+   ],
+   "explanation": "ਚੋਲਾਂ ਦਾ ਨਿਸ਼ਾਨ ਬਾਘ ਅਤੇ ਚੇਰਾਂ ਦਾ ਕਮਾਨ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP005-X1-004",
+  "cpId": "HIS-CP-005",
+  "qlId": "HIS-005-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The Kallanai (Grand Anicut) of Karikala was built to water which area?",
+   "options": [
+    "Krishna delta",
+    "Malabar coast",
+    "Kaveri delta",
+    "Raichur doab"
+   ],
+   "explanation": "It is one of the oldest water works still in use."
+  },
+  "hi": {
+   "stem": "करिकाल का कल्लनै (ग्रैंड एनीकट) किस क्षेत्र की सिंचाई के लिए बना?",
+   "options": [
+    "कृष्णा डेल्टा",
+    "मालाबार तट",
+    "कावेरी डेल्टा",
+    "रायचूर दोआब"
+   ],
+   "explanation": "यह आज भी काम आने वाले सबसे पुराने बाँधों में से है।"
+  },
+  "pa": {
+   "stem": "ਕਰਿਕਾਲ ਦਾ ਕੱਲਣਈ (ਗ੍ਰੈਂਡ ਐਨੀਕਟ) ਕਿਹੜੇ ਇਲਾਕੇ ਦੀ ਸਿੰਜਾਈ ਲਈ ਬਣਿਆ?",
+   "options": [
+    "ਕ੍ਰਿਸ਼ਨਾ ਡੈਲਟਾ",
+    "ਮਾਲਾਬਾਰ ਤੱਟ",
+    "ਕਾਵੇਰੀ ਡੈਲਟਾ",
+    "ਰਾਇਚੂਰ ਦੋਆਬ"
+   ],
+   "explanation": "ਇਹ ਅੱਜ ਵੀ ਕੰਮ ਆ ਰਹੇ ਸਭ ਤੋਂ ਪੁਰਾਣੇ ਬੰਨ੍ਹਾਂ ਵਿੱਚੋਂ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP005-X1-005",
+  "cpId": "HIS-CP-005",
+  "qlId": "HIS-005-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Junagadh inscription of Rudradaman is in Sanskrit.\nII. The Hathigumpha inscription belongs to Kharavela of Kalinga.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Rudradaman's record is one of the earliest long inscriptions in Sanskrit."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. रुद्रदामन का जूनागढ़ शिलालेख संस्कृत में है।\nII. हाथीगुम्फा शिलालेख कलिंग के खारवेल का है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "रुद्रदामन का लेख संस्कृत के सबसे पुराने लंबे शिलालेखों में है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਰੁਦਰਦਾਮਨ ਦਾ ਜੂਨਾਗੜ੍ਹ ਸ਼ਿਲਾਲੇਖ ਸੰਸਕ੍ਰਿਤ ਵਿੱਚ ਹੈ।\nII. ਹਾਥੀਗੁੰਫਾ ਸ਼ਿਲਾਲੇਖ ਕਲਿੰਗ ਦੇ ਖਾਰਵੇਲ ਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਰੁਦਰਦਾਮਨ ਦਾ ਲੇਖ ਸੰਸਕ੍ਰਿਤ ਦੇ ਸਭ ਤੋਂ ਪੁਰਾਣੇ ਲੰਮੇ ਸ਼ਿਲਾਲੇਖਾਂ ਵਿੱਚੋਂ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP005-X1-006",
+  "cpId": "HIS-CP-005",
+  "qlId": "HIS-005-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Tolkappiyam is a work on Tamil grammar.\nII. The Tirukkural was written in Prakrit.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "The Tirukkural is in Tamil. Thiruvalluvar wrote it."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. तोल्काप्पियम तमिल व्याकरण का ग्रंथ है।\nII. तिरुक्कुरल प्राकृत में लिखा गया।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "तिरुक्कुरल तमिल में है। इसे तिरुवल्लुवर ने लिखा।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਤੋਲਕਾੱਪੀਅਮ ਤਾਮਿਲ ਵਿਆਕਰਨ ਦਾ ਗ੍ਰੰਥ ਹੈ।\nII. ਤਿਰੁੱਕੁਰਲ ਪ੍ਰਾਕ੍ਰਿਤ ਵਿੱਚ ਲਿਖਿਆ ਗਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਤਿਰੁੱਕੁਰਲ ਤਾਮਿਲ ਵਿੱਚ ਹੈ। ਇਹ ਤਿਰੁਵੱਲੁਵਰ ਨੇ ਲਿਖਿਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP006-X1-001",
+  "cpId": "HIS-CP-006",
+  "qlId": "HIS-006-QL-009",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Who wrote Harshacharita, a life of Harsha?",
+   "options": [
+    "Kalidasa",
+    "Bilhana",
+    "Harisena",
+    "Banabhatta"
+   ],
+   "explanation": "He also wrote Kadambari."
+  },
+  "hi": {
+   "stem": "हर्ष की जीवनी 'हर्षचरित' किसने लिखी?",
+   "options": [
+    "कालिदास",
+    "बिल्हण",
+    "हरिषेण",
+    "बाणभट्ट"
+   ],
+   "explanation": "उन्होंने कादम्बरी भी लिखी।"
+  },
+  "pa": {
+   "stem": "ਹਰਸ਼ ਦੀ ਜੀਵਨੀ 'ਹਰਸ਼ਚਰਿਤ' ਕਿਸ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਕਾਲੀਦਾਸ",
+    "ਬਿਲਹਣ",
+    "ਹਰੀਸੇਨ",
+    "ਬਾਣਭੱਟ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਕਾਦੰਬਰੀ ਵੀ ਲਿਖੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP006-X1-002",
+  "cpId": "HIS-CP-006",
+  "qlId": "HIS-006-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Who gave rules for using zero in arithmetic in his work Brahmasphutasiddhanta?",
+   "options": [
+    "Brahmagupta",
+    "Bhaskara II",
+    "Varahamihira",
+    "Aryabhata"
+   ],
+   "explanation": "He wrote it in 628 CE at Bhillamala (Bhinmal)."
+  },
+  "hi": {
+   "stem": "अपने ग्रंथ 'ब्रह्मस्फुटसिद्धांत' में गणित में शून्य के प्रयोग के नियम किसने दिए?",
+   "options": [
+    "ब्रह्मगुप्त",
+    "भास्कर द्वितीय",
+    "वराहमिहिर",
+    "आर्यभट"
+   ],
+   "explanation": "उन्होंने इसे 628 ईस्वी में भिल्लमाल (भीनमाल) में लिखा।"
+  },
+  "pa": {
+   "stem": "ਆਪਣੇ ਗ੍ਰੰਥ 'ਬ੍ਰਹਮਸਫੁਟਸਿਧਾਂਤ' ਵਿੱਚ ਗਣਿਤ ਵਿੱਚ ਸਿਫ਼ਰ ਵਰਤਣ ਦੇ ਨਿਯਮ ਕਿਸ ਨੇ ਦਿੱਤੇ?",
+   "options": [
+    "ਬ੍ਰਹਮਗੁਪਤ",
+    "ਭਾਸਕਰ ਦੂਜਾ",
+    "ਵਰਾਹਮਿਹਿਰ",
+    "ਆਰੀਆਭੱਟ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਇਹ 628 ਈਸਵੀ ਵਿੱਚ ਭਿੱਲਮਾਲ (ਭੀਨਮਾਲ) ਵਿੱਚ ਲਿਖਿਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP006-X1-003",
+  "cpId": "HIS-CP-006",
+  "qlId": "HIS-006-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Who wrote the Kamasutra?",
+   "options": [
+    "Dandin",
+    "Vatsyayana",
+    "Sushruta",
+    "Shudraka"
+   ],
+   "explanation": "It is usually placed in or near the Gupta period."
+  },
+  "hi": {
+   "stem": "कामसूत्र के रचयिता कौन हैं?",
+   "options": [
+    "दंडी",
+    "वात्स्यायन",
+    "सुश्रुत",
+    "शूद्रक"
+   ],
+   "explanation": "इसे सामान्यतः गुप्त काल या उसके आसपास का माना जाता है।"
+  },
+  "pa": {
+   "stem": "ਕਾਮਸੂਤਰ ਕਿਸ ਦੀ ਰਚਨਾ ਹੈ?",
+   "options": [
+    "ਦੰਡੀ",
+    "ਵਾਤਸਯਾਯਨ",
+    "ਸੁਸ਼ਰੁਤ",
+    "ਸ਼ੂਦਰਕ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਆਮ ਤੌਰ ਉੱਤੇ ਗੁਪਤ ਕਾਲ ਜਾਂ ਉਸ ਦੇ ਨੇੜੇ ਦਾ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP006-X1-004",
+  "cpId": "HIS-CP-006",
+  "qlId": "HIS-006-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Arrange these Gupta rulers from the earliest to the latest.",
+   "options": [
+    "Kumaragupta I → Chandragupta I → Chandragupta II → Samudragupta",
+    "Kumaragupta I → Chandragupta I → Samudragupta → Chandragupta II",
+    "Chandragupta I → Kumaragupta I → Samudragupta → Chandragupta II",
+    "Chandragupta I → Samudragupta → Chandragupta II → Kumaragupta I"
+   ],
+   "explanation": "Skandagupta came after Kumaragupta I."
+  },
+  "hi": {
+   "stem": "इन गुप्त शासकों को पहले से बाद के क्रम में लगाइए।",
+   "options": [
+    "कुमारगुप्त प्रथम → चंद्रगुप्त प्रथम → चंद्रगुप्त द्वितीय → समुद्रगुप्त",
+    "कुमारगुप्त प्रथम → चंद्रगुप्त प्रथम → समुद्रगुप्त → चंद्रगुप्त द्वितीय",
+    "चंद्रगुप्त प्रथम → कुमारगुप्त प्रथम → समुद्रगुप्त → चंद्रगुप्त द्वितीय",
+    "चंद्रगुप्त प्रथम → समुद्रगुप्त → चंद्रगुप्त द्वितीय → कुमारगुप्त प्रथम"
+   ],
+   "explanation": "कुमारगुप्त प्रथम के बाद स्कंदगुप्त आया।"
+  },
+  "pa": {
+   "stem": "ਇਹਨਾਂ ਗੁਪਤ ਸ਼ਾਸਕਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਗਾਓ।",
+   "options": [
+    "ਕੁਮਾਰਗੁਪਤ ਪਹਿਲਾ → ਚੰਦਰਗੁਪਤ ਪਹਿਲਾ → ਚੰਦਰਗੁਪਤ ਦੂਜਾ → ਸਮੁਦਰਗੁਪਤ",
+    "ਕੁਮਾਰਗੁਪਤ ਪਹਿਲਾ → ਚੰਦਰਗੁਪਤ ਪਹਿਲਾ → ਸਮੁਦਰਗੁਪਤ → ਚੰਦਰਗੁਪਤ ਦੂਜਾ",
+    "ਚੰਦਰਗੁਪਤ ਪਹਿਲਾ → ਕੁਮਾਰਗੁਪਤ ਪਹਿਲਾ → ਸਮੁਦਰਗੁਪਤ → ਚੰਦਰਗੁਪਤ ਦੂਜਾ",
+    "ਚੰਦਰਗੁਪਤ ਪਹਿਲਾ → ਸਮੁਦਰਗੁਪਤ → ਚੰਦਰਗੁਪਤ ਦੂਜਾ → ਕੁਮਾਰਗੁਪਤ ਪਹਿਲਾ"
+   ],
+   "explanation": "ਕੁਮਾਰਗੁਪਤ ਪਹਿਲੇ ਤੋਂ ਬਾਅਦ ਸਕੰਦਗੁਪਤ ਆਇਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP006-X1-005",
+  "cpId": "HIS-CP-006",
+  "qlId": "HIS-006-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which pair of book and author is NOT correctly matched?",
+   "options": [
+    "Harshacharita — Kalidasa",
+    "Brihat Samhita — Varahamihira",
+    "Mudrarakshasa — Vishakhadatta",
+    "Mrichchhakatika — Shudraka"
+   ],
+   "explanation": "Banabhatta wrote Harshacharita."
+  },
+  "hi": {
+   "stem": "पुस्तक और लेखक का कौन-सा जोड़ा सही नहीं है?",
+   "options": [
+    "हर्षचरित — कालिदास",
+    "बृहत्संहिता — वराहमिहिर",
+    "मुद्राराक्षस — विशाखदत्त",
+    "मृच्छकटिक — शूद्रक"
+   ],
+   "explanation": "हर्षचरित बाणभट्ट ने लिखा।"
+  },
+  "pa": {
+   "stem": "ਕਿਤਾਬ ਅਤੇ ਲੇਖਕ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਹਰਸ਼ਚਰਿਤ — ਕਾਲੀਦਾਸ",
+    "ਬ੍ਰਿਹਤ ਸੰਹਿਤਾ — ਵਰਾਹਮਿਹਿਰ",
+    "ਮੁਦਰਾਰਾਕਸ਼ਸ — ਵਿਸ਼ਾਖਦੱਤ",
+    "ਮ੍ਰਿੱਛਕਟਿਕ — ਸ਼ੂਦਰਕ"
+   ],
+   "explanation": "ਹਰਸ਼ਚਰਿਤ ਬਾਣਭੱਟ ਨੇ ਲਿਖਿਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP006-X1-006",
+  "cpId": "HIS-CP-006",
+  "qlId": "HIS-006-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nI. Fa Hien visited India in the time of Harsha.\nII. Banabhatta was Harsha's court poet.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Fa Hien came in the time of Chandragupta II. Hsuan Tsang came in Harsha's time."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. फाह्यान हर्ष के समय भारत आया।\nII. बाणभट्ट हर्ष के दरबारी कवि थे।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "फाह्यान चंद्रगुप्त द्वितीय के समय आया। हर्ष के समय ह्वेनसांग आया।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਫਾਹਿਆਨ ਹਰਸ਼ ਦੇ ਸਮੇਂ ਭਾਰਤ ਆਇਆ।\nII. ਬਾਣਭੱਟ ਹਰਸ਼ ਦਾ ਦਰਬਾਰੀ ਕਵੀ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਫਾਹਿਆਨ ਚੰਦਰਗੁਪਤ ਦੂਜੇ ਦੇ ਸਮੇਂ ਆਇਆ। ਹਰਸ਼ ਦੇ ਸਮੇਂ ਹਿਊਨ ਸਾਂਗ ਆਇਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP006-X1-007",
+  "cpId": "HIS-CP-006",
+  "qlId": "HIS-006-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nI. Harisena composed the Prayaga Prashasti.\nII. The Prayaga Prashasti praises Chandragupta Maurya.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "It praises the Gupta ruler Samudragupta."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. प्रयाग प्रशस्ति की रचना हरिषेण ने की।\nII. प्रयाग प्रशस्ति में चंद्रगुप्त मौर्य की प्रशंसा है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "इसमें गुप्त शासक समुद्रगुप्त की प्रशंसा है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਪ੍ਰਯਾਗ ਪ੍ਰਸ਼ਸਤੀ ਹਰੀਸੇਨ ਨੇ ਰਚੀ।\nII. ਪ੍ਰਯਾਗ ਪ੍ਰਸ਼ਸਤੀ ਵਿੱਚ ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ ਦੀ ਵਡਿਆਈ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਗੁਪਤ ਸ਼ਾਸਕ ਸਮੁਦਰਗੁਪਤ ਦੀ ਵਡਿਆਈ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP007-X1-001",
+  "cpId": "HIS-CP-007",
+  "qlId": "HIS-007-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The last important ruler of the Pallava dynasty was",
+   "options": [
+    "Narasimhavarman I",
+    "Mahendravarman I",
+    "Simhavishnu",
+    "Aparajita"
+   ],
+   "explanation": "The Chola king Aditya I defeated him in the late ninth century."
+  },
+  "hi": {
+   "stem": "पल्लव वंश का अंतिम महत्वपूर्ण शासक कौन था?",
+   "options": [
+    "नरसिंहवर्मन प्रथम",
+    "महेंद्रवर्मन प्रथम",
+    "सिंहविष्णु",
+    "अपराजित"
+   ],
+   "explanation": "चोल राजा आदित्य प्रथम ने नौवीं सदी के अंत में उसे हराया।"
+  },
+  "pa": {
+   "stem": "ਪੱਲਵ ਵੰਸ਼ ਦਾ ਆਖ਼ਰੀ ਅਹਿਮ ਸ਼ਾਸਕ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਨਰਸਿੰਹਵਰਮਨ ਪਹਿਲਾ",
+    "ਮਹੇਂਦਰਵਰਮਨ ਪਹਿਲਾ",
+    "ਸਿੰਹਵਿਸ਼ਨੂੰ",
+    "ਅਪਰਾਜਿਤ"
+   ],
+   "explanation": "ਚੋਲ ਰਾਜੇ ਆਦਿੱਤਿਆ ਪਹਿਲੇ ਨੇ ਨੌਵੀਂ ਸਦੀ ਦੇ ਅੰਤ ਵਿੱਚ ਉਸ ਨੂੰ ਹਰਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP007-X1-002",
+  "cpId": "HIS-CP-007",
+  "qlId": "HIS-007-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which Chola ruler captured Thanjavur from the Muttaraiyars and made it his centre?",
+   "options": [
+    "Rajendra I",
+    "Vijayalaya",
+    "Karikala",
+    "Kulottunga I"
+   ],
+   "explanation": "This was in the middle of the ninth century."
+  },
+  "hi": {
+   "stem": "किस चोल शासक ने मुत्तरैयरों से तंजावुर छीनकर उसे अपना केंद्र बनाया?",
+   "options": [
+    "राजेंद्र प्रथम",
+    "विजयालय",
+    "करिकाल",
+    "कुलोत्तुंग प्रथम"
+   ],
+   "explanation": "यह नौवीं सदी के मध्य की घटना है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਚੋਲ ਸ਼ਾਸਕ ਨੇ ਮੁੱਤਰਈਯਰਾਂ ਤੋਂ ਤੰਜਾਵੁਰ ਖੋਹ ਕੇ ਉਸ ਨੂੰ ਆਪਣਾ ਕੇਂਦਰ ਬਣਾਇਆ?",
+   "options": [
+    "ਰਾਜੇਂਦਰ ਪਹਿਲਾ",
+    "ਵਿਜਯਾਲਯ",
+    "ਕਰਿਕਾਲ",
+    "ਕੁਲੋਤੁੰਗ ਪਹਿਲਾ"
+   ],
+   "explanation": "ਇਹ ਨੌਵੀਂ ਸਦੀ ਦੇ ਅੱਧ ਦੀ ਘਟਨਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP007-X1-003",
+  "cpId": "HIS-CP-007",
+  "qlId": "HIS-007-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The Durga temple at Aihole is known for which kind of plan?",
+   "options": [
+    "Curved at the back",
+    "Shaped like a star",
+    "Eight-sided",
+    "Fully circular"
+   ],
+   "explanation": "Its shape recalls the Buddhist chaitya hall."
+  },
+  "hi": {
+   "stem": "ऐहोल का दुर्गा मंदिर किस प्रकार की योजना के लिए जाना जाता है?",
+   "options": [
+    "पीछे से गोल",
+    "तारे जैसी",
+    "आठ कोनों वाली",
+    "पूरी वृत्ताकार"
+   ],
+   "explanation": "इसका आकार बौद्ध चैत्य जैसा है।"
+  },
+  "pa": {
+   "stem": "ਐਹੋਲ ਦਾ ਦੁਰਗਾ ਮੰਦਰ ਕਿਸ ਕਿਸਮ ਦੀ ਬਣਤਰ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਪਿੱਛੋਂ ਗੋਲਾਈ ਵਾਲੀ",
+    "ਤਾਰੇ ਵਰਗੀ",
+    "ਅੱਠ ਕੋਣੀ",
+    "ਗੋਲ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਸ਼ਕਲ ਬੋਧੀ ਚੈਤਿਆ ਵਰਗੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP007-X1-004",
+  "cpId": "HIS-CP-007",
+  "qlId": "HIS-007-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Devagiri (Daulatabad) was the capital of which dynasty?",
+   "options": [
+    "Pandyas",
+    "Hoysalas",
+    "Yadavas",
+    "Kakatiyas"
+   ],
+   "explanation": "Alauddin Khalji raided it in 1296."
+  },
+  "hi": {
+   "stem": "देवगिरि (दौलताबाद) किस वंश की राजधानी थी?",
+   "options": [
+    "पांड्य",
+    "होयसल",
+    "यादव",
+    "काकतीय"
+   ],
+   "explanation": "अलाउद्दीन खिलजी ने 1296 में इस पर धावा बोला।"
+  },
+  "pa": {
+   "stem": "ਦੇਵਗਿਰੀ (ਦੌਲਤਾਬਾਦ) ਕਿਹੜੇ ਵੰਸ਼ ਦੀ ਰਾਜਧਾਨੀ ਸੀ?",
+   "options": [
+    "ਪਾਂਡਯ",
+    "ਹੋਯਸਲ",
+    "ਯਾਦਵ",
+    "ਕਾਕਤੀਆ"
+   ],
+   "explanation": "ਅਲਾਉੱਦੀਨ ਖ਼ਲਜੀ ਨੇ 1296 ਵਿੱਚ ਇਸ ਉੱਤੇ ਹੱਲਾ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP007-X1-005",
+  "cpId": "HIS-CP-007",
+  "qlId": "HIS-007-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Durga temple at Aihole has an apsidal plan.\nII. Rajaraja I built the Brihadisvara temple at Thanjavur.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Apsidal means that the back of the temple is curved."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. ऐहोल का दुर्गा मंदिर गजपृष्ठाकार है।\nII. तंजावुर का बृहदीश्वर मंदिर राजराज प्रथम ने बनवाया।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "गजपृष्ठाकार का अर्थ है कि मंदिर का पिछला भाग गोल है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਐਹੋਲ ਦਾ ਦੁਰਗਾ ਮੰਦਰ ਪਿੱਛੋਂ ਗੋਲਾਈ ਵਾਲਾ ਹੈ।\nII. ਤੰਜਾਵੁਰ ਦਾ ਬ੍ਰਿਹਦੀਸ਼ਵਰ ਮੰਦਰ ਰਾਜਰਾਜ ਪਹਿਲੇ ਨੇ ਬਣਵਾਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਅਜਿਹੀ ਬਣਤਰ ਬੋਧੀ ਚੈਤਿਆ ਵਰਗੀ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP008-X1-001",
+  "cpId": "HIS-CP-008",
+  "qlId": "HIS-008-QL-008",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Who was the only woman to rule the Delhi Sultanate?",
+   "options": [
+    "Chand Bibi",
+    "Raziya",
+    "Durgavati",
+    "Nur Jahan"
+   ],
+   "explanation": "She ruled from 1236 to 1240."
+  },
+  "hi": {
+   "stem": "दिल्ली सल्तनत पर शासन करने वाली एकमात्र महिला कौन थीं?",
+   "options": [
+    "चाँद बीबी",
+    "रजिया",
+    "दुर्गावती",
+    "नूरजहाँ"
+   ],
+   "explanation": "उन्होंने 1236 से 1240 तक शासन किया।"
+  },
+  "pa": {
+   "stem": "ਦਿੱਲੀ ਸਲਤਨਤ ਉੱਤੇ ਰਾਜ ਕਰਨ ਵਾਲੀ ਇਕੱਲੀ ਔਰਤ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਚਾਂਦ ਬੀਬੀ",
+    "ਰਜ਼ੀਆ",
+    "ਦੁਰਗਾਵਤੀ",
+    "ਨੂਰਜਹਾਂ"
+   ],
+   "explanation": "ਉਸ ਨੇ 1236 ਤੋਂ 1240 ਤੱਕ ਰਾਜ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP008-X1-002",
+  "cpId": "HIS-CP-008",
+  "qlId": "HIS-008-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which of these men never became Sultan of Delhi?",
+   "options": [
+    "Malik Kafur",
+    "Jalaluddin Khalji",
+    "Balban",
+    "Bahlol Lodi"
+   ],
+   "explanation": "He was Alauddin Khalji's general and held power only as regent."
+  },
+  "hi": {
+   "stem": "इनमें से कौन कभी दिल्ली का सुल्तान नहीं बना?",
+   "options": [
+    "मलिक काफ़ूर",
+    "जलालुद्दीन खिलजी",
+    "बलबन",
+    "बहलोल लोदी"
+   ],
+   "explanation": "वह अलाउद्दीन खिलजी का सेनापति था और केवल संरक्षक के रूप में सत्ता में रहा।"
+  },
+  "pa": {
+   "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕੌਣ ਕਦੇ ਦਿੱਲੀ ਦਾ ਸੁਲਤਾਨ ਨਹੀਂ ਬਣਿਆ?",
+   "options": [
+    "ਮਲਿਕ ਕਾਫ਼ੂਰ",
+    "ਜਲਾਲੁੱਦੀਨ ਖ਼ਲਜੀ",
+    "ਬਲਬਨ",
+    "ਬਹਿਲੋਲ ਲੋਧੀ"
+   ],
+   "explanation": "ਉਹ ਅਲਾਉੱਦੀਨ ਖ਼ਲਜੀ ਦਾ ਜਰਨੈਲ ਸੀ ਅਤੇ ਸਿਰਫ਼ ਸਰਪ੍ਰਸਤ ਵਜੋਂ ਸੱਤਾ ਵਿੱਚ ਰਿਹਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP008-X1-003",
+  "cpId": "HIS-CP-008",
+  "qlId": "HIS-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What was the main aim of Alauddin Khalji's market control?",
+   "options": [
+    "To help foreign traders",
+    "To end the use of coins",
+    "To keep a large army on low pay",
+    "To stop farming in the doab"
+   ],
+   "explanation": "Fixed prices let soldiers live on a small salary."
+  },
+  "hi": {
+   "stem": "अलाउद्दीन खिलजी के बाज़ार नियंत्रण का मुख्य उद्देश्य क्या था?",
+   "options": [
+    "विदेशी व्यापारियों की मदद करना",
+    "सिक्कों का चलन बंद करना",
+    "कम वेतन पर बड़ी सेना रखना",
+    "दोआब में खेती रोकना"
+   ],
+   "explanation": "तय कीमतों से सैनिक कम वेतन में गुज़ारा कर सकते थे।"
+  },
+  "pa": {
+   "stem": "ਅਲਾਉੱਦੀਨ ਖ਼ਲਜੀ ਦੇ ਬਾਜ਼ਾਰ ਕੰਟਰੋਲ ਦਾ ਮੁੱਖ ਮਕਸਦ ਕੀ ਸੀ?",
+   "options": [
+    "ਵਿਦੇਸ਼ੀ ਵਪਾਰੀਆਂ ਦੀ ਮਦਦ ਕਰਨਾ",
+    "ਸਿੱਕਿਆਂ ਦਾ ਚਲਨ ਬੰਦ ਕਰਨਾ",
+    "ਘੱਟ ਤਨਖ਼ਾਹ ਉੱਤੇ ਵੱਡੀ ਫ਼ੌਜ ਰੱਖਣਾ",
+    "ਦੋਆਬ ਵਿੱਚ ਖੇਤੀ ਰੋਕਣਾ"
+   ],
+   "explanation": "ਤੈਅ ਕੀਮਤਾਂ ਨਾਲ ਫ਼ੌਜੀ ਘੱਟ ਤਨਖ਼ਾਹ ਵਿੱਚ ਗੁਜ਼ਾਰਾ ਕਰ ਸਕਦੇ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP008-X1-004",
+  "cpId": "HIS-CP-008",
+  "qlId": "HIS-008-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Who wrote Tabaqat-i-Nasiri, a history of the early Delhi Sultans?",
+   "options": [
+    "Ibn Battuta",
+    "Minhaj-us-Siraj",
+    "Amir Khusrau",
+    "Ziauddin Barani"
+   ],
+   "explanation": "It is named after Sultan Nasiruddin Mahmud."
+  },
+  "hi": {
+   "stem": "दिल्ली के आरंभिक सुल्तानों का इतिहास 'तबक़ात-ए-नासिरी' किसने लिखा?",
+   "options": [
+    "इब्न बतूता",
+    "मिनहाज-उस-सिराज",
+    "अमीर ख़ुसरो",
+    "ज़ियाउद्दीन बरनी"
+   ],
+   "explanation": "इसका नाम सुल्तान नासिरुद्दीन महमूद पर है।"
+  },
+  "pa": {
+   "stem": "ਦਿੱਲੀ ਦੇ ਮੁੱਢਲੇ ਸੁਲਤਾਨਾਂ ਦਾ ਇਤਿਹਾਸ 'ਤਬਕਾਤ-ਏ-ਨਾਸਿਰੀ' ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਇਬਨ ਬਤੂਤਾ",
+    "ਮਿਨਹਾਜ-ਉਸ-ਸਿਰਾਜ",
+    "ਅਮੀਰ ਖ਼ੁਸਰੋ",
+    "ਜ਼ਿਆਉੱਦੀਨ ਬਰਨੀ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਨਾਂ ਸੁਲਤਾਨ ਨਾਸਿਰੁੱਦੀਨ ਮਹਿਮੂਦ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP008-X1-005",
+  "cpId": "HIS-CP-008",
+  "qlId": "HIS-008-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Who built the city of Siri at Delhi?",
+   "options": [
+    "Iltutmish",
+    "Sikandar Lodi",
+    "Balban",
+    "Alauddin Khalji"
+   ],
+   "explanation": "It served as a defence against Mongol attacks."
+  },
+  "hi": {
+   "stem": "दिल्ली में सीरी नगर किसने बसाया?",
+   "options": [
+    "इल्तुतमिश",
+    "सिकंदर लोदी",
+    "बलबन",
+    "अलाउद्दीन खिलजी"
+   ],
+   "explanation": "यह मंगोल हमलों से बचाव के लिए बना।"
+  },
+  "pa": {
+   "stem": "ਦਿੱਲੀ ਵਿੱਚ ਸੀਰੀ ਸ਼ਹਿਰ ਕਿਸ ਨੇ ਵਸਾਇਆ?",
+   "options": [
+    "ਇਲਤੁਤਮਿਸ਼",
+    "ਸਿਕੰਦਰ ਲੋਧੀ",
+    "ਬਲਬਨ",
+    "ਅਲਾਉੱਦੀਨ ਖ਼ਲਜੀ"
+   ],
+   "explanation": "ਇਹ ਮੰਗੋਲ ਹਮਲਿਆਂ ਤੋਂ ਬਚਾਅ ਲਈ ਬਣਿਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP008-X1-006",
+  "cpId": "HIS-CP-008",
+  "qlId": "HIS-008-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What was the right to collect land revenue from an area, given to nobles and officers by the Delhi Sultans, called?",
+   "options": [
+    "Jizya",
+    "Kharaj",
+    "Iqta",
+    "Zakat"
+   ],
+   "explanation": "Iltutmish organised the system."
+  },
+  "hi": {
+   "stem": "दिल्ली सुल्तानों द्वारा अमीरों और अधिकारियों को दिया गया किसी क्षेत्र से राजस्व वसूलने का अधिकार क्या कहलाता था?",
+   "options": [
+    "जज़िया",
+    "ख़राज",
+    "इक़्ता",
+    "ज़कात"
+   ],
+   "explanation": "इल्तुतमिश ने इस व्यवस्था को संगठित किया।"
+  },
+  "pa": {
+   "stem": "ਦਿੱਲੀ ਦੇ ਸੁਲਤਾਨਾਂ ਵੱਲੋਂ ਅਮੀਰਾਂ ਅਤੇ ਅਧਿਕਾਰੀਆਂ ਨੂੰ ਦਿੱਤਾ ਕਿਸੇ ਇਲਾਕੇ ਤੋਂ ਮਾਲੀਆ ਵਸੂਲਣ ਦਾ ਹੱਕ ਕੀ ਕਹਾਉਂਦਾ ਸੀ?",
+   "options": [
+    "ਜਜ਼ੀਆ",
+    "ਖ਼ਰਾਜ",
+    "ਇਕਤਾ",
+    "ਜ਼ਕਾਤ"
+   ],
+   "explanation": "ਇਲਤੁਤਮਿਸ਼ ਨੇ ਇਸ ਪ੍ਰਬੰਧ ਨੂੰ ਸੰਗਠਿਤ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP008-X1-007",
+  "cpId": "HIS-CP-008",
+  "qlId": "HIS-008-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Arrange these dynasties of the Delhi Sultanate from the earliest to the latest.",
+   "options": [
+    "Slave → Khalji → Tughlaq → Lodi",
+    "Lodi → Khalji → Slave → Tughlaq",
+    "Khalji → Slave → Lodi → Tughlaq",
+    "Tughlaq → Slave → Lodi → Khalji"
+   ],
+   "explanation": "The Sayyids ruled between the Tughlaqs and the Lodis."
+  },
+  "hi": {
+   "stem": "इन दिल्ली सल्तनत के वंशों को पहले से बाद के क्रम में लगाइए।",
+   "options": [
+    "गुलाम → खिलजी → तुगलक → लोदी",
+    "लोदी → खिलजी → गुलाम → तुगलक",
+    "खिलजी → गुलाम → लोदी → तुगलक",
+    "तुगलक → गुलाम → लोदी → खिलजी"
+   ],
+   "explanation": "तुगलक और लोदी वंश के बीच सैयद वंश ने शासन किया।"
+  },
+  "pa": {
+   "stem": "ਇਹਨਾਂ ਦਿੱਲੀ ਸਲਤਨਤ ਦੇ ਵੰਸ਼ਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਗਾਓ।",
+   "options": [
+    "ਗ਼ੁਲਾਮ → ਖ਼ਲਜੀ → ਤੁਗਲਕ → ਲੋਧੀ",
+    "ਲੋਧੀ → ਖ਼ਲਜੀ → ਗ਼ੁਲਾਮ → ਤੁਗਲਕ",
+    "ਖ਼ਲਜੀ → ਗ਼ੁਲਾਮ → ਲੋਧੀ → ਤੁਗਲਕ",
+    "ਤੁਗਲਕ → ਗ਼ੁਲਾਮ → ਲੋਧੀ → ਖ਼ਲਜੀ"
+   ],
+   "explanation": "ਤੁਗਲਕ ਅਤੇ ਲੋਧੀ ਵੰਸ਼ ਵਿਚਕਾਰ ਸੱਯਦ ਵੰਸ਼ ਨੇ ਰਾਜ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP008-X1-008",
+  "cpId": "HIS-CP-008",
+  "qlId": "HIS-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nI. Alauddin Khalji fixed the prices of goods in the market.\nII. Balban introduced the token currency.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Muhammad bin Tughlaq introduced the token currency."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. अलाउद्दीन खिलजी ने बाज़ार में वस्तुओं की कीमतें तय कीं।\nII. सांकेतिक मुद्रा बलबन ने चलाई।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "सांकेतिक मुद्रा मुहम्मद बिन तुगलक ने चलाई।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਅਲਾਉੱਦੀਨ ਖ਼ਲਜੀ ਨੇ ਬਾਜ਼ਾਰ ਵਿੱਚ ਚੀਜ਼ਾਂ ਦੀਆਂ ਕੀਮਤਾਂ ਤੈਅ ਕੀਤੀਆਂ।\nII. ਟੋਕਨ ਮੁਦਰਾ ਬਲਬਨ ਨੇ ਚਲਾਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਟੋਕਨ ਮੁਦਰਾ ਮੁਹੰਮਦ ਬਿਨ ਤੁਗਲਕ ਨੇ ਚਲਾਈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP008-X1-009",
+  "cpId": "HIS-CP-008",
+  "qlId": "HIS-008-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nI. Ibn Battuta came from China.\nII. Iltutmish issued the silver tanka.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Ibn Battuta came from Morocco."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. इब्न बतूता चीन से आया था।\nII. चाँदी का टंका इल्तुतमिश ने चलाया।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "इब्न बतूता मोरक्को से आया था।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਇਬਨ ਬਤੂਤਾ ਚੀਨ ਤੋਂ ਆਇਆ ਸੀ।\nII. ਚਾਂਦੀ ਦਾ ਟੰਕਾ ਇਲਤੁਤਮਿਸ਼ ਨੇ ਚਲਾਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਇਬਨ ਬਤੂਤਾ ਮੋਰਾਕੋ ਤੋਂ ਆਇਆ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP009-X1-001",
+  "cpId": "HIS-CP-009",
+  "qlId": "HIS-009-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which queen of the Deccan defended Ahmednagar against Akbar's army?",
+   "options": [
+    "Rani Durgavati",
+    "Chand Bibi",
+    "Tarabai",
+    "Ahilya Bai"
+   ],
+   "explanation": "She held the fort in 1595–96."
+  },
+  "hi": {
+   "stem": "दक्कन की किस रानी ने अकबर की सेना से अहमदनगर की रक्षा की?",
+   "options": [
+    "रानी दुर्गावती",
+    "चाँद बीबी",
+    "ताराबाई",
+    "अहिल्याबाई"
+   ],
+   "explanation": "उन्होंने 1595–96 में किले को बचाया।"
+  },
+  "pa": {
+   "stem": "ਦੱਕਨ ਦੀ ਕਿਹੜੀ ਰਾਣੀ ਨੇ ਅਕਬਰ ਦੀ ਫ਼ੌਜ ਤੋਂ ਅਹਿਮਦਨਗਰ ਦੀ ਰਾਖੀ ਕੀਤੀ?",
+   "options": [
+    "ਰਾਣੀ ਦੁਰਗਾਵਤੀ",
+    "ਚਾਂਦ ਬੀਬੀ",
+    "ਤਾਰਾਬਾਈ",
+    "ਅਹਿੱਲਿਆ ਬਾਈ"
+   ],
+   "explanation": "ਉਸ ਨੇ 1595–96 ਵਿੱਚ ਕਿਲ੍ਹਾ ਬਚਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP009-X1-002",
+  "cpId": "HIS-CP-009",
+  "qlId": "HIS-009-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Who held real power in Vijayanagara when it lost the Battle of Talikota?",
+   "options": [
+    "Rama Raya",
+    "Bukka I",
+    "Harihara I",
+    "Krishnadeva Raya"
+   ],
+   "explanation": "The Deccan sultans joined hands and killed him in 1565."
+  },
+  "hi": {
+   "stem": "तालीकोटा की लड़ाई में हार के समय विजयनगर की वास्तविक सत्ता किसके पास थी?",
+   "options": [
+    "राम राय",
+    "बुक्का प्रथम",
+    "हरिहर प्रथम",
+    "कृष्णदेव राय"
+   ],
+   "explanation": "1565 में दक्कन के सुल्तानों ने मिलकर उन्हें मार डाला।"
+  },
+  "pa": {
+   "stem": "ਤਾਲੀਕੋਟਾ ਦੀ ਲੜਾਈ ਵਿੱਚ ਹਾਰ ਵੇਲੇ ਵਿਜੈਨਗਰ ਦੀ ਅਸਲ ਸੱਤਾ ਕਿਸ ਕੋਲ ਸੀ?",
+   "options": [
+    "ਰਾਮ ਰਾਇ",
+    "ਬੁੱਕਾ ਪਹਿਲਾ",
+    "ਹਰੀਹਰ ਪਹਿਲਾ",
+    "ਕ੍ਰਿਸ਼ਨਦੇਵ ਰਾਇ"
+   ],
+   "explanation": "1565 ਵਿੱਚ ਦੱਕਨ ਦੇ ਸੁਲਤਾਨਾਂ ਨੇ ਰਲ ਕੇ ਉਸ ਨੂੰ ਮਾਰ ਦਿੱਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP009-X1-003",
+  "cpId": "HIS-CP-009",
+  "qlId": "HIS-009-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nI. Harihara and Bukka founded Vijayanagara.\nII. Vijayanagara won the Battle of Talikota.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "The Deccan sultans defeated Vijayanagara in 1565."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. हरिहर और बुक्का ने विजयनगर की स्थापना की।\nII. विजयनगर ने तालीकोटा की लड़ाई जीती।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "1565 में दक्कन के सुल्तानों ने विजयनगर को हराया।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਹਰੀਹਰ ਅਤੇ ਬੁੱਕਾ ਨੇ ਵਿਜੈਨਗਰ ਦੀ ਸਥਾਪਨਾ ਕੀਤੀ।\nII. ਵਿਜੈਨਗਰ ਨੇ ਤਾਲੀਕੋਟਾ ਦੀ ਲੜਾਈ ਜਿੱਤੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "1565 ਵਿੱਚ ਦੱਕਨ ਦੇ ਸੁਲਤਾਨਾਂ ਨੇ ਵਿਜੈਨਗਰ ਨੂੰ ਹਰਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP010-X1-001",
+  "cpId": "HIS-CP-010",
+  "qlId": "HIS-010-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which ancient road did Sher Shah Suri rebuild and extend as Sadak-e-Azam?",
+   "options": [
+    "A Maratha highway",
+    "A Chola coast road",
+    "The Silk Road",
+    "An old Mauryan route"
+   ],
+   "explanation": "It is now known as the Grand Trunk Road."
+  },
+  "hi": {
+   "stem": "शेरशाह सूरी ने किस प्राचीन मार्ग को फिर से बनाकर 'सड़क-ए-आज़म' के रूप में बढ़ाया?",
+   "options": [
+    "मराठा राजमार्ग",
+    "चोल तटीय मार्ग",
+    "रेशम मार्ग",
+    "मौर्यकालीन मार्ग"
+   ],
+   "explanation": "आज इसे ग्रैंड ट्रंक रोड कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਸ਼ੇਰ ਸ਼ਾਹ ਸੂਰੀ ਨੇ ਕਿਹੜੇ ਪੁਰਾਣੇ ਰਾਹ ਨੂੰ ਮੁੜ ਬਣਾ ਕੇ 'ਸੜਕ-ਏ-ਆਜ਼ਮ' ਵਜੋਂ ਵਧਾਇਆ?",
+   "options": [
+    "ਮਰਾਠਾ ਸੜਕ",
+    "ਚੋਲਾਂ ਦਾ ਤੱਟੀ ਰਾਹ",
+    "ਰੇਸ਼ਮ ਮਾਰਗ",
+    "ਮੌਰੀਆ ਕਾਲ ਦਾ ਪੁਰਾਣਾ ਰਾਹ"
+   ],
+   "explanation": "ਅੱਜ ਇਸ ਨੂੰ ਜੀ.ਟੀ. ਰੋਡ (ਜਰਨੈਲੀ ਸੜਕ) ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP010-X1-002",
+  "cpId": "HIS-CP-010",
+  "qlId": "HIS-010-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In the Mughal mansabdari system, who were the 'khanazads'?",
+   "options": [
+    "Headmen chosen by the villages",
+    "Nobles from old Mughal-serving families",
+    "Priests of the royal temples",
+    "Traders newly arrived from Europe"
+   ],
+   "explanation": "They were proud of being hereditary servants of the emperor."
+  },
+  "hi": {
+   "stem": "मुगल मनसबदारी व्यवस्था में 'ख़ानाज़ाद' कौन थे?",
+   "options": [
+    "गाँवों के चुने हुए मुखिया",
+    "मुगलों की पुश्तैनी सेवा वाले अमीर",
+    "शाही मंदिरों के पुजारी",
+    "यूरोप से नए आए व्यापारी"
+   ],
+   "explanation": "उन्हें बादशाह के वंशानुगत सेवक होने पर गर्व था।"
+  },
+  "pa": {
+   "stem": "ਮੁਗਲ ਮਨਸਬਦਾਰੀ ਪ੍ਰਬੰਧ ਵਿੱਚ 'ਖ਼ਾਨਾਜ਼ਾਦ' ਕੌਣ ਸਨ?",
+   "options": [
+    "ਪਿੰਡਾਂ ਦੇ ਚੁਣੇ ਹੋਏ ਮੁਖੀ",
+    "ਮੁਗਲਾਂ ਦੀ ਪੁਸ਼ਤੈਨੀ ਸੇਵਾ ਵਾਲੇ ਅਮੀਰ",
+    "ਸ਼ਾਹੀ ਮੰਦਰਾਂ ਦੇ ਪੁਜਾਰੀ",
+    "ਯੂਰਪ ਤੋਂ ਨਵੇਂ ਆਏ ਵਪਾਰੀ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੂੰ ਬਾਦਸ਼ਾਹ ਦੇ ਪੁਸ਼ਤੈਨੀ ਸੇਵਕ ਹੋਣ ਦਾ ਮਾਣ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP010-X1-003",
+  "cpId": "HIS-CP-010",
+  "qlId": "HIS-010-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Fatawa-i-Alamgiri, prepared under Aurangzeb, is a book of",
+   "options": [
+    "Mughal paintings",
+    "land measurements",
+    "court poetry",
+    "Islamic law"
+   ],
+   "explanation": "A group of scholars under Shaikh Nizam prepared it."
+  },
+  "hi": {
+   "stem": "औरंगज़ेब के समय तैयार 'फ़तावा-ए-आलमगीरी' किस विषय की पुस्तक है?",
+   "options": [
+    "मुगल चित्रकला",
+    "भूमि की नाप",
+    "दरबारी कविता",
+    "इस्लामी कानून"
+   ],
+   "explanation": "इसे शेख़ निज़ाम के नेतृत्व में विद्वानों ने तैयार किया।"
+  },
+  "pa": {
+   "stem": "ਔਰੰਗਜ਼ੇਬ ਦੇ ਸਮੇਂ ਤਿਆਰ ਹੋਈ 'ਫ਼ਤਾਵਾ-ਏ-ਆਲਮਗੀਰੀ' ਕਿਸ ਵਿਸ਼ੇ ਦੀ ਕਿਤਾਬ ਹੈ?",
+   "options": [
+    "ਮੁਗਲ ਚਿੱਤਰਕਾਰੀ",
+    "ਜ਼ਮੀਨ ਦੀ ਮਿਣਤੀ",
+    "ਦਰਬਾਰੀ ਕਵਿਤਾ",
+    "ਇਸਲਾਮੀ ਕਾਨੂੰਨ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਸ਼ੇਖ਼ ਨਿਜ਼ਾਮ ਦੀ ਅਗਵਾਈ ਵਿੱਚ ਵਿਦਵਾਨਾਂ ਨੇ ਤਿਆਰ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP010-X1-004",
+  "cpId": "HIS-CP-010",
+  "qlId": "HIS-010-QL-008",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which building at Fatehpur Sikri did Akbar use for religious discussions?",
+   "options": [
+    "Buland Darwaza",
+    "Diwan-i-Aam",
+    "Ibadat Khana",
+    "Panch Mahal"
+   ],
+   "explanation": "Scholars of many faiths met there from 1575."
+  },
+  "hi": {
+   "stem": "फतेहपुर सीकरी में अकबर धार्मिक चर्चा किस भवन में करता था?",
+   "options": [
+    "बुलंद दरवाज़ा",
+    "दीवान-ए-आम",
+    "इबादत ख़ाना",
+    "पंच महल"
+   ],
+   "explanation": "1575 से वहाँ कई धर्मों के विद्वान मिलते थे।"
+  },
+  "pa": {
+   "stem": "ਫ਼ਤਿਹਪੁਰ ਸੀਕਰੀ ਵਿੱਚ ਅਕਬਰ ਧਾਰਮਿਕ ਚਰਚਾ ਕਿਹੜੀ ਇਮਾਰਤ ਵਿੱਚ ਕਰਦਾ ਸੀ?",
+   "options": [
+    "ਬੁਲੰਦ ਦਰਵਾਜ਼ਾ",
+    "ਦੀਵਾਨ-ਏ-ਆਮ",
+    "ਇਬਾਦਤ ਖ਼ਾਨਾ",
+    "ਪੰਚ ਮਹਿਲ"
+   ],
+   "explanation": "1575 ਤੋਂ ਉੱਥੇ ਕਈ ਧਰਮਾਂ ਦੇ ਵਿਦਵਾਨ ਮਿਲਦੇ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP010-X1-005",
+  "cpId": "HIS-CP-010",
+  "qlId": "HIS-010-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What does Akbar's policy of 'Sulh-i-kul' mean?",
+   "options": [
+    "Peace with all",
+    "War with all",
+    "One tax for all",
+    "One language for all"
+   ],
+   "explanation": "It gave respect to every religion."
+  },
+  "hi": {
+   "stem": "अकबर की 'सुलह-ए-कुल' नीति का अर्थ क्या है?",
+   "options": [
+    "सबके साथ शांति",
+    "सबके साथ युद्ध",
+    "सबके लिए एक कर",
+    "सबके लिए एक भाषा"
+   ],
+   "explanation": "इसमें हर धर्म का सम्मान था।"
+  },
+  "pa": {
+   "stem": "ਅਕਬਰ ਦੀ 'ਸੁਲ੍ਹਾ-ਏ-ਕੁੱਲ' ਨੀਤੀ ਦਾ ਅਰਥ ਕੀ ਹੈ?",
+   "options": [
+    "ਸਭ ਨਾਲ ਸ਼ਾਂਤੀ",
+    "ਸਭ ਨਾਲ ਜੰਗ",
+    "ਸਭ ਲਈ ਇੱਕ ਟੈਕਸ",
+    "ਸਭ ਲਈ ਇੱਕ ਭਾਸ਼ਾ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਹਰ ਧਰਮ ਦਾ ਸਤਿਕਾਰ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP010-X1-006",
+  "cpId": "HIS-CP-010",
+  "qlId": "HIS-010-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Whom did Babur defeat at the Battle of Ghaghra in 1529?",
+   "options": [
+    "The Marathas",
+    "The Rajputs",
+    "The Portuguese",
+    "The Afghans"
+   ],
+   "explanation": "It was the last major battle of Babur."
+  },
+  "hi": {
+   "stem": "1529 में घाघरा की लड़ाई में बाबर ने किसे हराया?",
+   "options": [
+    "मराठों को",
+    "राजपूतों को",
+    "पुर्तगालियों को",
+    "अफ़ग़ानों को"
+   ],
+   "explanation": "यह बाबर की अंतिम बड़ी लड़ाई थी।"
+  },
+  "pa": {
+   "stem": "1529 ਵਿੱਚ ਘਾਗਰਾ ਦੀ ਲੜਾਈ ਵਿੱਚ ਬਾਬਰ ਨੇ ਕਿਸ ਨੂੰ ਹਰਾਇਆ?",
+   "options": [
+    "ਮਰਾਠਿਆਂ ਨੂੰ",
+    "ਰਾਜਪੂਤਾਂ ਨੂੰ",
+    "ਪੁਰਤਗਾਲੀਆਂ ਨੂੰ",
+    "ਅਫ਼ਗਾਨਾਂ ਨੂੰ"
+   ],
+   "explanation": "ਇਹ ਬਾਬਰ ਦੀ ਆਖ਼ਰੀ ਵੱਡੀ ਲੜਾਈ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP010-X1-007",
+  "cpId": "HIS-CP-010",
+  "qlId": "HIS-010-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which French doctor wrote 'Travels in the Mogul Empire'?",
+   "options": [
+    "Niccolao Manucci",
+    "Francois Bernier",
+    "Thomas Roe",
+    "Ralph Fitch"
+   ],
+   "explanation": "He was in India in the time of Shah Jahan and Aurangzeb."
+  },
+  "hi": {
+   "stem": "'ट्रैवल्स इन द मुगल एम्पायर' किस फ़्रांसीसी चिकित्सक ने लिखी?",
+   "options": [
+    "निकोलाओ मनूची",
+    "फ्रांस्वा बर्नियर",
+    "टॉमस रो",
+    "राल्फ़ फिच"
+   ],
+   "explanation": "वे शाहजहाँ और औरंगज़ेब के समय भारत में थे।"
+  },
+  "pa": {
+   "stem": "'ਟ੍ਰੈਵਲਜ਼ ਇਨ ਦਾ ਮੁਗਲ ਐਂਪਾਇਰ' ਕਿਹੜੇ ਫ਼ਰਾਂਸੀਸੀ ਡਾਕਟਰ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਨਿਕੋਲਾਓ ਮਨੂਚੀ",
+    "ਫ਼ਰਾਂਸਵਾ ਬਰਨੀਅਰ",
+    "ਟੌਮਸ ਰੋ",
+    "ਰਾਲਫ਼ ਫਿੱਚ"
+   ],
+   "explanation": "ਉਹ ਸ਼ਾਹਜਹਾਂ ਅਤੇ ਔਰੰਗਜ਼ੇਬ ਦੇ ਸਮੇਂ ਭਾਰਤ ਵਿੱਚ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP010-X1-008",
+  "cpId": "HIS-CP-010",
+  "qlId": "HIS-010-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Who was the last Mughal emperor?",
+   "options": [
+    "Shah Alam II",
+    "Aurangzeb",
+    "Bahadur Shah Zafar",
+    "Akbar II"
+   ],
+   "explanation": "The British sent him to Rangoon after 1857."
+  },
+  "hi": {
+   "stem": "अंतिम मुगल बादशाह कौन था?",
+   "options": [
+    "शाह आलम द्वितीय",
+    "औरंगज़ेब",
+    "बहादुर शाह ज़फ़र",
+    "अकबर द्वितीय"
+   ],
+   "explanation": "1857 के बाद अंग्रेज़ों ने उन्हें रंगून भेज दिया।"
+  },
+  "pa": {
+   "stem": "ਆਖ਼ਰੀ ਮੁਗਲ ਬਾਦਸ਼ਾਹ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਸ਼ਾਹ ਆਲਮ ਦੂਜਾ",
+    "ਔਰੰਗਜ਼ੇਬ",
+    "ਬਹਾਦਰ ਸ਼ਾਹ ਜ਼ਫ਼ਰ",
+    "ਅਕਬਰ ਦੂਜਾ"
+   ],
+   "explanation": "1857 ਤੋਂ ਬਾਅਦ ਅੰਗਰੇਜ਼ਾਂ ਨੇ ਉਸ ਨੂੰ ਰੰਗੂਨ ਭੇਜ ਦਿੱਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP010-X1-009",
+  "cpId": "HIS-CP-010",
+  "qlId": "HIS-010-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Arrange these battles from the earliest to the latest.",
+   "options": [
+    "First Panipat → Chausa → Khanwa → Second Panipat",
+    "Khanwa → Second Panipat → Chausa → First Panipat",
+    "Chausa → Second Panipat → First Panipat → Khanwa",
+    "First Panipat → Khanwa → Chausa → Second Panipat"
+   ],
+   "explanation": "The years are 1526, 1527, 1539 and 1556."
+  },
+  "hi": {
+   "stem": "इन लड़ाइयों को पहले से बाद के क्रम में लगाइए।",
+   "options": [
+    "पानीपत की पहली → चौसा → खानवा → पानीपत की दूसरी",
+    "खानवा → पानीपत की दूसरी → चौसा → पानीपत की पहली",
+    "चौसा → पानीपत की दूसरी → पानीपत की पहली → खानवा",
+    "पानीपत की पहली → खानवा → चौसा → पानीपत की दूसरी"
+   ],
+   "explanation": "वर्ष क्रमशः 1526, 1527, 1539 और 1556 हैं।"
+  },
+  "pa": {
+   "stem": "ਇਹਨਾਂ ਲੜਾਈਆਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਗਾਓ।",
+   "options": [
+    "ਪਾਣੀਪਤ ਦੀ ਪਹਿਲੀ → ਚੌਸਾ → ਖਾਨਵਾ → ਪਾਣੀਪਤ ਦੀ ਦੂਜੀ",
+    "ਖਾਨਵਾ → ਪਾਣੀਪਤ ਦੀ ਦੂਜੀ → ਚੌਸਾ → ਪਾਣੀਪਤ ਦੀ ਪਹਿਲੀ",
+    "ਚੌਸਾ → ਪਾਣੀਪਤ ਦੀ ਦੂਜੀ → ਪਾਣੀਪਤ ਦੀ ਪਹਿਲੀ → ਖਾਨਵਾ",
+    "ਪਾਣੀਪਤ ਦੀ ਪਹਿਲੀ → ਖਾਨਵਾ → ਚੌਸਾ → ਪਾਣੀਪਤ ਦੀ ਦੂਜੀ"
+   ],
+   "explanation": "ਸਾਲ ਤਰਤੀਬਵਾਰ 1526, 1527, 1539 ਅਤੇ 1556 ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP010-X1-010",
+  "cpId": "HIS-CP-010",
+  "qlId": "HIS-010-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which pair of monument and builder is NOT correctly matched?",
+   "options": [
+    "Qutb Minar — Qutbuddin Aibak and Iltutmish",
+    "Red Fort, Delhi — Aurangzeb",
+    "Buland Darwaza — Akbar",
+    "Taj Mahal — Shah Jahan"
+   ],
+   "explanation": "Shah Jahan built the Red Fort at Delhi."
+  },
+  "hi": {
+   "stem": "स्मारक और निर्माता का कौन-सा जोड़ा सही नहीं है?",
+   "options": [
+    "क़ुतुब मीनार — कुतुबुद्दीन ऐबक और इल्तुतमिश",
+    "लाल किला, दिल्ली — औरंगज़ेब",
+    "बुलंद दरवाज़ा — अकबर",
+    "ताजमहल — शाहजहाँ"
+   ],
+   "explanation": "दिल्ली का लाल किला शाहजहाँ ने बनवाया।"
+  },
+  "pa": {
+   "stem": "ਇਮਾਰਤ ਅਤੇ ਬਣਾਉਣ ਵਾਲੇ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਕੁਤਬ ਮੀਨਾਰ — ਕੁਤਬੁੱਦੀਨ ਐਬਕ ਅਤੇ ਇਲਤੁਤਮਿਸ਼",
+    "ਲਾਲ ਕਿਲ੍ਹਾ, ਦਿੱਲੀ — ਔਰੰਗਜ਼ੇਬ",
+    "ਬੁਲੰਦ ਦਰਵਾਜ਼ਾ — ਅਕਬਰ",
+    "ਤਾਜ ਮਹਿਲ — ਸ਼ਾਹਜਹਾਂ"
+   ],
+   "explanation": "ਦਿੱਲੀ ਦਾ ਲਾਲ ਕਿਲ੍ਹਾ ਸ਼ਾਹਜਹਾਂ ਨੇ ਬਣਵਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP010-X1-011",
+  "cpId": "HIS-CP-010",
+  "qlId": "HIS-010-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nI. Sher Shah Suri introduced the silver rupiya.\nII. Sher Shah Suri rebuilt the old road from Bengal to the north-west.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "The road is now called the Grand Trunk Road."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. शेरशाह सूरी ने चाँदी का रुपया चलाया।\nII. शेरशाह सूरी ने बंगाल से उत्तर-पश्चिम तक की पुरानी सड़क फिर से बनवाई।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "इस सड़क को अब ग्रैंड ट्रंक रोड कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸ਼ੇਰ ਸ਼ਾਹ ਸੂਰੀ ਨੇ ਚਾਂਦੀ ਦਾ ਰੁਪਈਆ ਚਲਾਇਆ।\nII. ਸ਼ੇਰ ਸ਼ਾਹ ਸੂਰੀ ਨੇ ਬੰਗਾਲ ਤੋਂ ਉੱਤਰ-ਪੱਛਮ ਤੱਕ ਦੀ ਪੁਰਾਣੀ ਸੜਕ ਮੁੜ ਬਣਵਾਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਇਸ ਸੜਕ ਨੂੰ ਹੁਣ ਜੀ.ਟੀ. ਰੋਡ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP010-X1-012",
+  "cpId": "HIS-CP-010",
+  "qlId": "HIS-010-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Consider the following statements:\nI. Akbar built the Taj Mahal.\nII. Aurangzeb started the Din-i-Ilahi.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Shah Jahan built the Taj Mahal. Akbar started the Din-i-Ilahi."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. ताजमहल अकबर ने बनवाया।\nII. दीन-ए-इलाही औरंगज़ेब ने चलाया।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "ताजमहल शाहजहाँ ने बनवाया। दीन-ए-इलाही अकबर ने चलाया।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਤਾਜ ਮਹਿਲ ਅਕਬਰ ਨੇ ਬਣਵਾਇਆ।\nII. ਦੀਨ-ਏ-ਇਲਾਹੀ ਔਰੰਗਜ਼ੇਬ ਨੇ ਚਲਾਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਤਾਜ ਮਹਿਲ ਸ਼ਾਹਜਹਾਂ ਨੇ ਬਣਵਾਇਆ। ਦੀਨ-ਏ-ਇਲਾਹੀ ਅਕਬਰ ਨੇ ਚਲਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP010-X1-013",
+  "cpId": "HIS-CP-010",
+  "qlId": "HIS-010-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nI. In the mansabdari system, zat showed personal rank.\nII. The mansabdari system was started by Babur.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Akbar started the system."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. मनसबदारी में ज़ात से व्यक्तिगत पद का पता चलता था।\nII. मनसबदारी व्यवस्था बाबर ने आरंभ की।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "यह व्यवस्था अकबर ने आरंभ की।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਮਨਸਬਦਾਰੀ ਵਿੱਚ ਜ਼ਾਤ ਤੋਂ ਨਿੱਜੀ ਰੁਤਬੇ ਦਾ ਪਤਾ ਲੱਗਦਾ ਸੀ।\nII. ਮਨਸਬਦਾਰੀ ਪ੍ਰਬੰਧ ਬਾਬਰ ਨੇ ਸ਼ੁਰੂ ਕੀਤਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਇਹ ਪ੍ਰਬੰਧ ਅਕਬਰ ਨੇ ਸ਼ੁਰੂ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP011-X1-001",
+  "cpId": "HIS-CP-011",
+  "qlId": "HIS-011-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "On whose orders was Sambhaji, son of Shivaji, executed in 1689?",
+   "options": [
+    "Aurangzeb",
+    "Farrukhsiyar",
+    "Bahadur Shah I",
+    "Shah Jahan"
+   ],
+   "explanation": "His brother Rajaram then led the Marathas."
+  },
+  "hi": {
+   "stem": "शिवाजी के पुत्र संभाजी को 1689 में किसके आदेश पर मारा गया?",
+   "options": [
+    "औरंगज़ेब",
+    "फ़र्रुख़सियर",
+    "बहादुर शाह प्रथम",
+    "शाहजहाँ"
+   ],
+   "explanation": "इसके बाद उनके भाई राजाराम ने मराठों का नेतृत्व किया।"
+  },
+  "pa": {
+   "stem": "ਸ਼ਿਵਾਜੀ ਦੇ ਪੁੱਤਰ ਸੰਭਾਜੀ ਨੂੰ 1689 ਵਿੱਚ ਕਿਸ ਦੇ ਹੁਕਮ ਉੱਤੇ ਮਾਰਿਆ ਗਿਆ?",
+   "options": [
+    "ਔਰੰਗਜ਼ੇਬ",
+    "ਫ਼ਰੁੱਖ਼ਸੀਅਰ",
+    "ਬਹਾਦਰ ਸ਼ਾਹ ਪਹਿਲਾ",
+    "ਸ਼ਾਹਜਹਾਂ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਉਸ ਦੇ ਭਰਾ ਰਾਜਾਰਾਮ ਨੇ ਮਰਾਠਿਆਂ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP011-X1-002",
+  "cpId": "HIS-CP-011",
+  "qlId": "HIS-011-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nI. Chauth was one-fourth of the revenue.\nII. Sardeshmukhi was an extra one-tenth.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "The Marathas collected both."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. चौथ राजस्व का चौथाई भाग था।\nII. सरदेशमुखी अतिरिक्त दसवाँ भाग था।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "दोनों मराठे वसूलते थे।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਚੌਥ ਮਾਲੀਏ ਦਾ ਚੌਥਾ ਹਿੱਸਾ ਸੀ।\nII. ਸਰਦੇਸ਼ਮੁਖੀ ਵਾਧੂ ਦਸਵਾਂ ਹਿੱਸਾ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਦੋਵੇਂ ਮਰਾਠੇ ਵਸੂਲਦੇ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP011-X1-003",
+  "cpId": "HIS-CP-011",
+  "qlId": "HIS-011-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Consider the following statements:\nI. Shivaji was crowned at Pune.\nII. The Third Battle of Panipat was fought in 1526.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Shivaji was crowned at Raigad in 1674. The third battle was in 1761."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. शिवाजी का राज्याभिषेक पुणे में हुआ।\nII. पानीपत की तीसरी लड़ाई 1526 में हुई।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "शिवाजी का राज्याभिषेक 1674 में रायगढ़ में हुआ। तीसरी लड़ाई 1761 में हुई।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸ਼ਿਵਾਜੀ ਦੀ ਤਾਜਪੋਸ਼ੀ ਪੁਣੇ ਵਿੱਚ ਹੋਈ।\nII. ਪਾਣੀਪਤ ਦੀ ਤੀਜੀ ਲੜਾਈ 1526 ਵਿੱਚ ਹੋਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਸ਼ਿਵਾਜੀ ਦੀ ਤਾਜਪੋਸ਼ੀ 1674 ਵਿੱਚ ਰਾਏਗੜ੍ਹ ਵਿੱਚ ਹੋਈ। ਤੀਜੀ ਲੜਾਈ 1761 ਵਿੱਚ ਹੋਈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP012-X1-001",
+  "cpId": "HIS-CP-012",
+  "qlId": "HIS-012-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In which battle of 1759 did the English defeat the Dutch in Bengal?",
+   "options": [
+    "Colachel",
+    "Wandiwash",
+    "Plassey",
+    "Bedara"
+   ],
+   "explanation": "It ended Dutch hopes of power in Bengal."
+  },
+  "hi": {
+   "stem": "1759 की किस लड़ाई में अंग्रेज़ों ने बंगाल में डचों को हराया?",
+   "options": [
+    "कोलाचेल",
+    "वांडीवाश",
+    "प्लासी",
+    "बेदरा"
+   ],
+   "explanation": "इससे बंगाल में डचों की सत्ता की आशा समाप्त हुई।"
+  },
+  "pa": {
+   "stem": "1759 ਦੀ ਕਿਹੜੀ ਲੜਾਈ ਵਿੱਚ ਅੰਗਰੇਜ਼ਾਂ ਨੇ ਬੰਗਾਲ ਵਿੱਚ ਡੱਚਾਂ ਨੂੰ ਹਰਾਇਆ?",
+   "options": [
+    "ਕੋਲਾਚੇਲ",
+    "ਵਾਂਡੀਵਾਸ਼",
+    "ਪਲਾਸੀ",
+    "ਬੇਦਰਾ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਬੰਗਾਲ ਵਿੱਚ ਡੱਚਾਂ ਦੀ ਸੱਤਾ ਦੀ ਆਸ ਖ਼ਤਮ ਹੋ ਗਈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP012-X1-002",
+  "cpId": "HIS-CP-012",
+  "qlId": "HIS-012-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Between 1757 and 1765, power in Bengal passed gradually to the",
+   "options": [
+    "Mughal emperor",
+    "Marathas",
+    "English East India Company",
+    "French East India Company"
+   ],
+   "explanation": "The steps were Plassey in 1757, Buxar in 1764 and the Diwani in 1765."
+  },
+  "hi": {
+   "stem": "1757 से 1765 के बीच बंगाल की सत्ता धीरे-धीरे किसके हाथ में चली गई?",
+   "options": [
+    "मुगल बादशाह",
+    "मराठे",
+    "अंग्रेज़ी ईस्ट इंडिया कंपनी",
+    "फ़्रांसीसी ईस्ट इंडिया कंपनी"
+   ],
+   "explanation": "क्रम था: 1757 में प्लासी, 1764 में बक्सर और 1765 में दीवानी।"
+  },
+  "pa": {
+   "stem": "1757 ਤੋਂ 1765 ਵਿਚਕਾਰ ਬੰਗਾਲ ਦੀ ਸੱਤਾ ਹੌਲੀ-ਹੌਲੀ ਕਿਸ ਦੇ ਹੱਥ ਵਿੱਚ ਚਲੀ ਗਈ?",
+   "options": [
+    "ਮੁਗਲ ਬਾਦਸ਼ਾਹ",
+    "ਮਰਾਠੇ",
+    "ਅੰਗਰੇਜ਼ੀ ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ",
+    "ਫ਼ਰਾਂਸੀਸੀ ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ"
+   ],
+   "explanation": "ਕ੍ਰਮ ਸੀ: 1757 ਵਿੱਚ ਪਲਾਸੀ, 1764 ਵਿੱਚ ਬਕਸਰ ਅਤੇ 1765 ਵਿੱਚ ਦੀਵਾਨੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP012-X1-003",
+  "cpId": "HIS-CP-012",
+  "qlId": "HIS-012-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which treaty ended the Second Anglo-Mysore War in 1784?",
+   "options": [
+    "Treaty of Bassein",
+    "Treaty of Mangalore",
+    "Treaty of Srirangapatna",
+    "Treaty of Salbai"
+   ],
+   "explanation": "Tipu Sultan and the Company gave back the areas they had won."
+  },
+  "hi": {
+   "stem": "1784 में दूसरा आंग्ल-मैसूर युद्ध किस संधि से समाप्त हुआ?",
+   "options": [
+    "बसीन की संधि",
+    "मंगलौर की संधि",
+    "श्रीरंगपट्टनम की संधि",
+    "सालबाई की संधि"
+   ],
+   "explanation": "टीपू सुल्तान और कंपनी ने जीते हुए क्षेत्र लौटा दिए।"
+  },
+  "pa": {
+   "stem": "1784 ਵਿੱਚ ਦੂਜਾ ਐਂਗਲੋ-ਮੈਸੂਰ ਯੁੱਧ ਕਿਹੜੀ ਸੰਧੀ ਨਾਲ ਖ਼ਤਮ ਹੋਇਆ?",
+   "options": [
+    "ਬਸੀਨ ਦੀ ਸੰਧੀ",
+    "ਮੰਗਲੌਰ ਦੀ ਸੰਧੀ",
+    "ਸ਼੍ਰੀਰੰਗਪਟਨਮ ਦੀ ਸੰਧੀ",
+    "ਸਾਲਬਾਈ ਦੀ ਸੰਧੀ"
+   ],
+   "explanation": "ਟੀਪੂ ਸੁਲਤਾਨ ਅਤੇ ਕੰਪਨੀ ਨੇ ਜਿੱਤੇ ਹੋਏ ਇਲਾਕੇ ਵਾਪਸ ਕਰ ਦਿੱਤੇ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP012-X1-004",
+  "cpId": "HIS-CP-012",
+  "qlId": "HIS-012-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In 1600, the English East India Company was set up as",
+   "options": [
+    "a shipbuilding school",
+    "a missionary society",
+    "a trading company",
+    "a branch of the army"
+   ],
+   "explanation": "Queen Elizabeth I gave its charter."
+  },
+  "hi": {
+   "stem": "1600 में अंग्रेज़ी ईस्ट इंडिया कंपनी किस रूप में बनी थी?",
+   "options": [
+    "जहाज़ निर्माण विद्यालय",
+    "मिशनरी संस्था",
+    "व्यापारिक कंपनी",
+    "सेना की शाखा"
+   ],
+   "explanation": "इसका चार्टर महारानी एलिज़ाबेथ प्रथम ने दिया।"
+  },
+  "pa": {
+   "stem": "1600 ਵਿੱਚ ਅੰਗਰੇਜ਼ੀ ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਕਿਸ ਰੂਪ ਵਿੱਚ ਬਣੀ ਸੀ?",
+   "options": [
+    "ਜਹਾਜ਼ ਬਣਾਉਣ ਦਾ ਸਕੂਲ",
+    "ਮਿਸ਼ਨਰੀ ਸੰਸਥਾ",
+    "ਵਪਾਰਕ ਕੰਪਨੀ",
+    "ਫ਼ੌਜ ਦੀ ਸ਼ਾਖਾ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਚਾਰਟਰ ਮਹਾਰਾਣੀ ਐਲਿਜ਼ਾਬੈਥ ਪਹਿਲੀ ਨੇ ਦਿੱਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP012-X1-005",
+  "cpId": "HIS-CP-012",
+  "qlId": "HIS-012-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Arrange these events of Company rule from the earliest to the latest.",
+   "options": [
+    "Permanent Settlement → Battle of Buxar → Battle of Plassey → Regulating Act",
+    "Battle of Plassey → Battle of Buxar → Regulating Act → Permanent Settlement",
+    "Battle of Plassey → Permanent Settlement → Regulating Act → Battle of Buxar",
+    "Regulating Act → Battle of Buxar → Battle of Plassey → Permanent Settlement"
+   ],
+   "explanation": "The years are 1757, 1764, 1773 and 1793."
+  },
+  "hi": {
+   "stem": "इन कंपनी शासन की घटनाओं को पहले से बाद के क्रम में लगाइए।",
+   "options": [
+    "स्थायी बंदोबस्त → बक्सर की लड़ाई → प्लासी की लड़ाई → रेगुलेटिंग एक्ट",
+    "प्लासी की लड़ाई → बक्सर की लड़ाई → रेगुलेटिंग एक्ट → स्थायी बंदोबस्त",
+    "प्लासी की लड़ाई → स्थायी बंदोबस्त → रेगुलेटिंग एक्ट → बक्सर की लड़ाई",
+    "रेगुलेटिंग एक्ट → बक्सर की लड़ाई → प्लासी की लड़ाई → स्थायी बंदोबस्त"
+   ],
+   "explanation": "वर्ष क्रमशः 1757, 1764, 1773 और 1793 हैं।"
+  },
+  "pa": {
+   "stem": "ਇਹਨਾਂ ਕੰਪਨੀ ਰਾਜ ਦੀਆਂ ਘਟਨਾਵਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਗਾਓ।",
+   "options": [
+    "ਸਥਾਈ ਬੰਦੋਬਸਤ → ਬਕਸਰ ਦੀ ਲੜਾਈ → ਪਲਾਸੀ ਦੀ ਲੜਾਈ → ਰੈਗੂਲੇਟਿੰਗ ਐਕਟ",
+    "ਪਲਾਸੀ ਦੀ ਲੜਾਈ → ਬਕਸਰ ਦੀ ਲੜਾਈ → ਰੈਗੂਲੇਟਿੰਗ ਐਕਟ → ਸਥਾਈ ਬੰਦੋਬਸਤ",
+    "ਪਲਾਸੀ ਦੀ ਲੜਾਈ → ਸਥਾਈ ਬੰਦੋਬਸਤ → ਰੈਗੂਲੇਟਿੰਗ ਐਕਟ → ਬਕਸਰ ਦੀ ਲੜਾਈ",
+    "ਰੈਗੂਲੇਟਿੰਗ ਐਕਟ → ਬਕਸਰ ਦੀ ਲੜਾਈ → ਪਲਾਸੀ ਦੀ ਲੜਾਈ → ਸਥਾਈ ਬੰਦੋਬਸਤ"
+   ],
+   "explanation": "ਸਾਲ ਤਰਤੀਬਵਾਰ 1757, 1764, 1773 ਅਤੇ 1793 ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP012-X1-006",
+  "cpId": "HIS-CP-012",
+  "qlId": "HIS-012-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Battle of Buxar was fought in 1764.\nII. The French won the Battle of Wandiwash.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "The English won at Wandiwash in 1760."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. बक्सर की लड़ाई 1764 में हुई।\nII. वांडीवाश की लड़ाई फ़्रांसीसियों ने जीती।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "1760 में वांडीवाश में अंग्रेज़ जीते।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਬਕਸਰ ਦੀ ਲੜਾਈ 1764 ਵਿੱਚ ਹੋਈ।\nII. ਵਾਂਡੀਵਾਸ਼ ਦੀ ਲੜਾਈ ਫ਼ਰਾਂਸੀਸੀਆਂ ਨੇ ਜਿੱਤੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "1760 ਵਿੱਚ ਵਾਂਡੀਵਾਸ਼ ਵਿੱਚ ਅੰਗਰੇਜ਼ ਜਿੱਤੇ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP012-X1-007",
+  "cpId": "HIS-CP-012",
+  "qlId": "HIS-012-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nI. Lord Dalhousie introduced the Subsidiary Alliance.\nII. The Company got the Diwani of Bengal in 1765.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Lord Wellesley introduced the Subsidiary Alliance."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. सहायक संधि लॉर्ड डलहौज़ी ने चलाई।\nII. कंपनी को 1765 में बंगाल की दीवानी मिली।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "सहायक संधि लॉर्ड वेलेज़ली ने चलाई।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸਹਾਇਕ ਸੰਧੀ ਲਾਰਡ ਡਲਹੌਜ਼ੀ ਨੇ ਚਲਾਈ।\nII. ਕੰਪਨੀ ਨੂੰ 1765 ਵਿੱਚ ਬੰਗਾਲ ਦੀ ਦੀਵਾਨੀ ਮਿਲੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਸਹਾਇਕ ਸੰਧੀ ਲਾਰਡ ਵੈਲਜ਼ਲੀ ਨੇ ਚਲਾਈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP013-X1-001",
+  "cpId": "HIS-CP-013",
+  "qlId": "HIS-013-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which Charter Act separated the law-making and executive work of the Governor-General's Council?",
+   "options": [
+    "Charter Act, 1833",
+    "Charter Act, 1813",
+    "Charter Act, 1793",
+    "Charter Act, 1853"
+   ],
+   "explanation": "It also opened the civil service to a competitive exam."
+  },
+  "hi": {
+   "stem": "किस चार्टर अधिनियम ने गवर्नर-जनरल की परिषद के विधायी और कार्यकारी कार्यों को अलग किया?",
+   "options": [
+    "चार्टर अधिनियम, 1833",
+    "चार्टर अधिनियम, 1813",
+    "चार्टर अधिनियम, 1793",
+    "चार्टर अधिनियम, 1853"
+   ],
+   "explanation": "इसने सिविल सेवा के लिए प्रतियोगी परीक्षा भी खोली।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਚਾਰਟਰ ਐਕਟ ਨੇ ਗਵਰਨਰ-ਜਨਰਲ ਦੀ ਕੌਂਸਲ ਦੇ ਕਾਨੂੰਨ ਬਣਾਉਣ ਅਤੇ ਰਾਜ ਚਲਾਉਣ ਦੇ ਕੰਮ ਵੱਖ ਕੀਤੇ?",
+   "options": [
+    "ਚਾਰਟਰ ਐਕਟ, 1833",
+    "ਚਾਰਟਰ ਐਕਟ, 1813",
+    "ਚਾਰਟਰ ਐਕਟ, 1793",
+    "ਚਾਰਟਰ ਐਕਟ, 1853"
+   ],
+   "explanation": "ਇਸ ਨੇ ਸਿਵਲ ਸੇਵਾ ਲਈ ਮੁਕਾਬਲੇ ਦੀ ਪ੍ਰੀਖਿਆ ਵੀ ਸ਼ੁਰੂ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP013-X1-002",
+  "cpId": "HIS-CP-013",
+  "qlId": "HIS-013-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The Board of Control of 1784 was made up mainly of",
+   "options": [
+    "Company merchants",
+    "British ministers",
+    "Indian princes",
+    "Bengal zamindars"
+   ],
+   "explanation": "It supervised the Company's civil, military and revenue work."
+  },
+  "hi": {
+   "stem": "1784 के नियंत्रण बोर्ड में मुख्य रूप से कौन होते थे?",
+   "options": [
+    "कंपनी के व्यापारी",
+    "ब्रिटिश मंत्री",
+    "भारतीय राजा",
+    "बंगाल के ज़मींदार"
+   ],
+   "explanation": "यह कंपनी के नागरिक, सैनिक और राजस्व कार्यों की निगरानी करता था।"
+  },
+  "pa": {
+   "stem": "1784 ਦੇ ਕੰਟਰੋਲ ਬੋਰਡ ਵਿੱਚ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕੌਣ ਹੁੰਦੇ ਸਨ?",
+   "options": [
+    "ਕੰਪਨੀ ਦੇ ਵਪਾਰੀ",
+    "ਬਰਤਾਨਵੀ ਮੰਤਰੀ",
+    "ਭਾਰਤੀ ਰਾਜੇ",
+    "ਬੰਗਾਲ ਦੇ ਜ਼ਿਮੀਂਦਾਰ"
+   ],
+   "explanation": "ਇਹ ਕੰਪਨੀ ਦੇ ਸਿਵਲ, ਫ਼ੌਜੀ ਅਤੇ ਮਾਲੀਏ ਦੇ ਕੰਮਾਂ ਦੀ ਨਿਗਰਾਨੀ ਕਰਦਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP013-X1-003",
+  "cpId": "HIS-CP-013",
+  "qlId": "HIS-013-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which Act took away the legal status of slavery in India in 1843?",
+   "options": [
+    "Act V of 1843",
+    "Regulation III of 1818",
+    "Act XV of 1856",
+    "Regulation XVII of 1829"
+   ],
+   "explanation": "Slavery ended slowly, because the law was weakly enforced."
+  },
+  "hi": {
+   "stem": "1843 में किस अधिनियम ने भारत में दासता की कानूनी मान्यता समाप्त की?",
+   "options": [
+    "1843 का अधिनियम V",
+    "1818 का विनियम III",
+    "1856 का अधिनियम XV",
+    "1829 का विनियम XVII"
+   ],
+   "explanation": "कानून ठीक से लागू न होने के कारण दासता धीरे-धीरे समाप्त हुई।"
+  },
+  "pa": {
+   "stem": "1843 ਵਿੱਚ ਕਿਹੜੇ ਐਕਟ ਨੇ ਭਾਰਤ ਵਿੱਚ ਗ਼ੁਲਾਮੀ ਦੀ ਕਾਨੂੰਨੀ ਮਾਨਤਾ ਖ਼ਤਮ ਕੀਤੀ?",
+   "options": [
+    "1843 ਦਾ ਐਕਟ V",
+    "1818 ਦਾ ਰੈਗੂਲੇਸ਼ਨ III",
+    "1856 ਦਾ ਐਕਟ XV",
+    "1829 ਦਾ ਰੈਗੂਲੇਸ਼ਨ XVII"
+   ],
+   "explanation": "ਕਾਨੂੰਨ ਚੰਗੀ ਤਰ੍ਹਾਂ ਲਾਗੂ ਨਾ ਹੋਣ ਕਰਕੇ ਗ਼ੁਲਾਮੀ ਹੌਲੀ-ਹੌਲੀ ਖ਼ਤਮ ਹੋਈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP013-X1-004",
+  "cpId": "HIS-CP-013",
+  "qlId": "HIS-013-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What was the main aim of British land revenue policy in India?",
+   "options": [
+    "To grow more food for villages",
+    "To give land to the landless",
+    "To raise as much revenue as possible",
+    "To end money-lending"
+   ],
+   "explanation": "High demands pushed many peasants into debt."
+  },
+  "hi": {
+   "stem": "भारत में ब्रिटिश भूमि राजस्व नीति का मुख्य उद्देश्य क्या था?",
+   "options": [
+    "गाँवों के लिए अधिक अन्न उगाना",
+    "भूमिहीनों को ज़मीन देना",
+    "अधिक से अधिक राजस्व पाना",
+    "साहूकारी समाप्त करना"
+   ],
+   "explanation": "ऊँची माँग से कई किसान क़र्ज़ में डूब गए।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਬਰਤਾਨਵੀ ਜ਼ਮੀਨੀ ਮਾਲੀਆ ਨੀਤੀ ਦਾ ਮੁੱਖ ਮਕਸਦ ਕੀ ਸੀ?",
+   "options": [
+    "ਪਿੰਡਾਂ ਲਈ ਵੱਧ ਅਨਾਜ ਉਗਾਉਣਾ",
+    "ਬੇਜ਼ਮੀਨਿਆਂ ਨੂੰ ਜ਼ਮੀਨ ਦੇਣਾ",
+    "ਵੱਧ ਤੋਂ ਵੱਧ ਮਾਲੀਆ ਲੈਣਾ",
+    "ਸ਼ਾਹੂਕਾਰੀ ਖ਼ਤਮ ਕਰਨਾ"
+   ],
+   "explanation": "ਵੱਧ ਮੰਗ ਕਰਕੇ ਕਈ ਕਿਸਾਨ ਕਰਜ਼ੇ ਵਿੱਚ ਡੁੱਬ ਗਏ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP013-X1-005",
+  "cpId": "HIS-CP-013",
+  "qlId": "HIS-013-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which Viceroy began the portfolio system, in which each member looked after a department?",
+   "options": [
+    "Lord Curzon",
+    "Lord Ripon",
+    "Lord Lytton",
+    "Lord Canning"
+   ],
+   "explanation": "The Indian Councils Act of 1861 recognised it."
+  },
+  "hi": {
+   "stem": "किस वायसराय ने विभाग प्रणाली आरंभ की, जिसमें हर सदस्य एक विभाग देखता था?",
+   "options": [
+    "लॉर्ड कर्ज़न",
+    "लॉर्ड रिपन",
+    "लॉर्ड लिटन",
+    "लॉर्ड कैनिंग"
+   ],
+   "explanation": "इसे 1861 के भारतीय परिषद अधिनियम ने मान्यता दी।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੇ ਵਾਇਸਰਾਏ ਨੇ ਮਹਿਕਮਾ ਪ੍ਰਣਾਲੀ ਸ਼ੁਰੂ ਕੀਤੀ, ਜਿਸ ਵਿੱਚ ਹਰ ਮੈਂਬਰ ਇੱਕ ਮਹਿਕਮਾ ਵੇਖਦਾ ਸੀ?",
+   "options": [
+    "ਲਾਰਡ ਕਰਜ਼ਨ",
+    "ਲਾਰਡ ਰਿਪਨ",
+    "ਲਾਰਡ ਲਿਟਨ",
+    "ਲਾਰਡ ਕੈਨਿੰਗ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ 1861 ਦੇ ਇੰਡੀਅਨ ਕੌਂਸਲਜ਼ ਐਕਟ ਨੇ ਮਾਨਤਾ ਦਿੱਤੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP013-X1-006",
+  "cpId": "HIS-CP-013",
+  "qlId": "HIS-013-QL-010",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Who put forward the 'Drain of Wealth' theory?",
+   "options": [
+    "Dadabhai Naoroji",
+    "Lord Curzon",
+    "Bal Gangadhar Tilak",
+    "Mahatma Gandhi"
+   ],
+   "explanation": "He explained it in 'Poverty and Un-British Rule in India'."
+  },
+  "hi": {
+   "stem": "'धन के निष्कासन' का सिद्धांत किसने दिया?",
+   "options": [
+    "दादाभाई नौरोजी",
+    "लॉर्ड कर्ज़न",
+    "बाल गंगाधर तिलक",
+    "महात्मा गांधी"
+   ],
+   "explanation": "उन्होंने इसे 'पॉवर्टी एंड अन-ब्रिटिश रूल इन इंडिया' में समझाया।"
+  },
+  "pa": {
+   "stem": "'ਧਨ ਦੇ ਨਿਕਾਸ' ਦਾ ਸਿਧਾਂਤ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਦਾਦਾਭਾਈ ਨੌਰੋਜੀ",
+    "ਲਾਰਡ ਕਰਜ਼ਨ",
+    "ਬਾਲ ਗੰਗਾਧਰ ਤਿਲਕ",
+    "ਮਹਾਤਮਾ ਗਾਂਧੀ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਇਸ ਨੂੰ 'ਪਾਵਰਟੀ ਐਂਡ ਅਨ-ਬ੍ਰਿਟਿਸ਼ ਰੂਲ ਇਨ ਇੰਡੀਆ' ਵਿੱਚ ਸਮਝਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP013-X1-007",
+  "cpId": "HIS-CP-013",
+  "qlId": "HIS-013-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Who was the first chairman of the Public Service Commission set up in India in 1926?",
+   "options": [
+    "Satyendranath Tagore",
+    "Ross Barker",
+    "Charles Aitchison",
+    "Lord Lee"
+   ],
+   "explanation": "The Lee Commission had asked for such a body in 1924."
+  },
+  "hi": {
+   "stem": "1926 में भारत में बने लोक सेवा आयोग के पहले अध्यक्ष कौन थे?",
+   "options": [
+    "सत्येंद्रनाथ टैगोर",
+    "रॉस बार्कर",
+    "चार्ल्स एचिसन",
+    "लॉर्ड ली"
+   ],
+   "explanation": "ली आयोग ने 1924 में ऐसे निकाय की सिफ़ारिश की थी।"
+  },
+  "pa": {
+   "stem": "1926 ਵਿੱਚ ਭਾਰਤ ਵਿੱਚ ਬਣੇ ਲੋਕ ਸੇਵਾ ਕਮਿਸ਼ਨ ਦਾ ਪਹਿਲਾ ਚੇਅਰਮੈਨ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਸਤਿੰਦਰਨਾਥ ਟੈਗੋਰ",
+    "ਰੌਸ ਬਾਰਕਰ",
+    "ਚਾਰਲਸ ਐਚੀਸਨ",
+    "ਲਾਰਡ ਲੀ"
+   ],
+   "explanation": "ਲੀ ਕਮਿਸ਼ਨ ਨੇ 1924 ਵਿੱਚ ਅਜਿਹੀ ਸੰਸਥਾ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਕੀਤੀ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP013-X1-008",
+  "cpId": "HIS-CP-013",
+  "qlId": "HIS-013-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Arrange these Governors-General from the earliest to the latest.",
+   "options": [
+    "Cornwallis → Bentinck → Dalhousie → Wellesley",
+    "Dalhousie → Cornwallis → Wellesley → Bentinck",
+    "Cornwallis → Wellesley → Bentinck → Dalhousie",
+    "Cornwallis → Dalhousie → Wellesley → Bentinck"
+   ],
+   "explanation": "Cornwallis first took office in 1786 and Dalhousie in 1848."
+  },
+  "hi": {
+   "stem": "इन गवर्नर-जनरलों को पहले से बाद के क्रम में लगाइए।",
+   "options": [
+    "कॉर्नवालिस → बेंटिंक → डलहौज़ी → वेलेज़ली",
+    "डलहौज़ी → कॉर्नवालिस → वेलेज़ली → बेंटिंक",
+    "कॉर्नवालिस → वेलेज़ली → बेंटिंक → डलहौज़ी",
+    "कॉर्नवालिस → डलहौज़ी → वेलेज़ली → बेंटिंक"
+   ],
+   "explanation": "कॉर्नवालिस पहली बार 1786 में और डलहौज़ी 1848 में पद पर आए।"
+  },
+  "pa": {
+   "stem": "ਇਹਨਾਂ ਗਵਰਨਰ-ਜਨਰਲਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਗਾਓ।",
+   "options": [
+    "ਕਾਰਨਵਾਲਿਸ → ਬੈਂਟਿੰਕ → ਡਲਹੌਜ਼ੀ → ਵੈਲਜ਼ਲੀ",
+    "ਡਲਹੌਜ਼ੀ → ਕਾਰਨਵਾਲਿਸ → ਵੈਲਜ਼ਲੀ → ਬੈਂਟਿੰਕ",
+    "ਕਾਰਨਵਾਲਿਸ → ਵੈਲਜ਼ਲੀ → ਬੈਂਟਿੰਕ → ਡਲਹੌਜ਼ੀ",
+    "ਕਾਰਨਵਾਲਿਸ → ਡਲਹੌਜ਼ੀ → ਵੈਲਜ਼ਲੀ → ਬੈਂਟਿੰਕ"
+   ],
+   "explanation": "ਕਾਰਨਵਾਲਿਸ ਪਹਿਲੀ ਵਾਰ 1786 ਵਿੱਚ ਅਤੇ ਡਲਹੌਜ਼ੀ 1848 ਵਿੱਚ ਅਹੁਦੇ ਉੱਤੇ ਆਇਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP013-X1-009",
+  "cpId": "HIS-CP-013",
+  "qlId": "HIS-013-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which pair of Governor-General and policy is NOT correctly matched?",
+   "options": [
+    "Lord Wellesley — Subsidiary Alliance",
+    "Lord Bentinck — Ban on sati",
+    "Lord Cornwallis — Permanent Settlement",
+    "Lord Ripon — Doctrine of Lapse"
+   ],
+   "explanation": "Lord Dalhousie used the Doctrine of Lapse."
+  },
+  "hi": {
+   "stem": "गवर्नर-जनरल और नीति का कौन-सा जोड़ा सही नहीं है?",
+   "options": [
+    "लॉर्ड वेलेज़ली — सहायक संधि",
+    "लॉर्ड बेंटिंक — सती पर रोक",
+    "लॉर्ड कॉर्नवालिस — स्थायी बंदोबस्त",
+    "लॉर्ड रिपन — व्यपगत का सिद्धांत"
+   ],
+   "explanation": "व्यपगत का सिद्धांत लॉर्ड डलहौज़ी ने अपनाया।"
+  },
+  "pa": {
+   "stem": "ਗਵਰਨਰ-ਜਨਰਲ ਅਤੇ ਨੀਤੀ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਲਾਰਡ ਵੈਲਜ਼ਲੀ — ਸਹਾਇਕ ਸੰਧੀ",
+    "ਲਾਰਡ ਬੈਂਟਿੰਕ — ਸਤੀ ਉੱਤੇ ਰੋਕ",
+    "ਲਾਰਡ ਕਾਰਨਵਾਲਿਸ — ਸਥਾਈ ਬੰਦੋਬਸਤ",
+    "ਲਾਰਡ ਰਿਪਨ — ਲੈਪਸ ਦੀ ਨੀਤੀ"
+   ],
+   "explanation": "ਲੈਪਸ ਦੀ ਨੀਤੀ ਲਾਰਡ ਡਲਹੌਜ਼ੀ ਨੇ ਅਪਣਾਈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP013-X1-010",
+  "cpId": "HIS-CP-013",
+  "qlId": "HIS-013-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Regulating Act of 1773 was the first step to control the Company by law.\nII. Pitt's India Act of 1784 set up the Board of Control.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Together they brought the Company under the British government."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. 1773 का रेगुलेटिंग एक्ट कंपनी को कानून से नियंत्रित करने का पहला क़दम था।\nII. 1784 के पिट्स इंडिया एक्ट ने नियंत्रण बोर्ड बनाया।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "दोनों से कंपनी ब्रिटिश सरकार के अधीन आई।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. 1773 ਦਾ ਰੈਗੂਲੇਟਿੰਗ ਐਕਟ ਕੰਪਨੀ ਨੂੰ ਕਾਨੂੰਨ ਨਾਲ ਕੰਟਰੋਲ ਕਰਨ ਦਾ ਪਹਿਲਾ ਕਦਮ ਸੀ।\nII. 1784 ਦੇ ਪਿੱਟਸ ਇੰਡੀਆ ਐਕਟ ਨੇ ਕੰਟਰੋਲ ਬੋਰਡ ਬਣਾਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਦੋਵਾਂ ਨਾਲ ਕੰਪਨੀ ਬਰਤਾਨਵੀ ਸਰਕਾਰ ਦੇ ਅਧੀਨ ਆਈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP013-X1-011",
+  "cpId": "HIS-CP-013",
+  "qlId": "HIS-013-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nI. Lord Cornwallis introduced the Permanent Settlement in 1793.\nII. Under Ryotwari, the Company dealt with zamindars only.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Under Ryotwari, it dealt directly with the cultivator."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. स्थायी बंदोबस्त 1793 में लॉर्ड कॉर्नवालिस ने लागू किया।\nII. रैयतवाड़ी में कंपनी केवल ज़मींदारों से राजस्व लेती थी।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "रैयतवाड़ी में वह सीधे किसान से राजस्व लेती थी।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸਥਾਈ ਬੰਦੋਬਸਤ 1793 ਵਿੱਚ ਲਾਰਡ ਕਾਰਨਵਾਲਿਸ ਨੇ ਲਾਗੂ ਕੀਤਾ।\nII. ਰਈਅਤਵਾਰੀ ਵਿੱਚ ਕੰਪਨੀ ਸਿਰਫ਼ ਜ਼ਿਮੀਂਦਾਰਾਂ ਤੋਂ ਮਾਲੀਆ ਲੈਂਦੀ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਰਈਅਤਵਾਰੀ ਵਿੱਚ ਉਹ ਸਿੱਧਾ ਕਿਸਾਨ ਤੋਂ ਮਾਲੀਆ ਲੈਂਦੀ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP014-X1-001",
+  "cpId": "HIS-CP-014",
+  "qlId": "HIS-014-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The Widows' Remarriage Act was passed during the tenure of which Governor-General?",
+   "options": [
+    "Lord Dalhousie",
+    "Lord Ellenborough",
+    "Lord Canning",
+    "Lord William Bentinck"
+   ],
+   "explanation": "It was passed in July 1856. Dalhousie had left in February."
+  },
+  "hi": {
+   "stem": "विधवा पुनर्विवाह अधिनियम किस गवर्नर-जनरल के कार्यकाल में पारित हुआ?",
+   "options": [
+    "लॉर्ड डलहौज़ी",
+    "लॉर्ड एलेनबरो",
+    "लॉर्ड कैनिंग",
+    "लॉर्ड विलियम बेंटिंक"
+   ],
+   "explanation": "यह जुलाई 1856 में पारित हुआ। डलहौज़ी फ़रवरी में जा चुके थे।"
+  },
+  "pa": {
+   "stem": "ਵਿਧਵਾ ਮੁੜ-ਵਿਆਹ ਐਕਟ ਕਿਹੜੇ ਗਵਰਨਰ-ਜਨਰਲ ਦੇ ਕਾਰਜਕਾਲ ਵਿੱਚ ਪਾਸ ਹੋਇਆ?",
+   "options": [
+    "ਲਾਰਡ ਡਲਹੌਜ਼ੀ",
+    "ਲਾਰਡ ਐਲਨਬਰੋ",
+    "ਲਾਰਡ ਕੈਨਿੰਗ",
+    "ਲਾਰਡ ਵਿਲੀਅਮ ਬੈਂਟਿੰਕ"
+   ],
+   "explanation": "ਇਹ ਜੁਲਾਈ 1856 ਵਿੱਚ ਪਾਸ ਹੋਇਆ। ਡਲਹੌਜ਼ੀ ਫ਼ਰਵਰੀ ਵਿੱਚ ਜਾ ਚੁੱਕਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP014-X1-002",
+  "cpId": "HIS-CP-014",
+  "qlId": "HIS-014-QL-006",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Who founded the Brahmo Samaj?",
+   "options": [
+    "Raja Rammohan Roy",
+    "Swami Vivekananda",
+    "Jyotirao Phule",
+    "Dayananda Saraswati"
+   ],
+   "explanation": "It began in 1828 as the Brahmo Sabha."
+  },
+  "hi": {
+   "stem": "ब्रह्म समाज की स्थापना किसने की?",
+   "options": [
+    "राजा राममोहन राय",
+    "स्वामी विवेकानंद",
+    "ज्योतिराव फुले",
+    "दयानंद सरस्वती"
+   ],
+   "explanation": "इसका आरंभ 1828 में ब्रह्म सभा के रूप में हुआ।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਹਮੋ ਸਮਾਜ ਦੀ ਸਥਾਪਨਾ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਰਾਜਾ ਰਾਮਮੋਹਨ ਰਾਏ",
+    "ਸਵਾਮੀ ਵਿਵੇਕਾਨੰਦ",
+    "ਜੋਤੀਰਾਓ ਫੂਲੇ",
+    "ਦਯਾਨੰਦ ਸਰਸਵਤੀ"
+   ],
+   "explanation": "ਇਹ 1828 ਵਿੱਚ ਬ੍ਰਹਮੋ ਸਭਾ ਵਜੋਂ ਸ਼ੁਰੂ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP014-X1-003",
+  "cpId": "HIS-CP-014",
+  "qlId": "HIS-014-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Who founded the Theosophical Society along with Colonel Olcott in 1875?",
+   "options": [
+    "Margaret Noble",
+    "Madame Blavatsky",
+    "Annie Besant",
+    "Madam Cama"
+   ],
+   "explanation": "Its Indian headquarters is at Adyar, near Chennai."
+  },
+  "hi": {
+   "stem": "1875 में कर्नल ऑल्कॉट के साथ थियोसोफिकल सोसाइटी की स्थापना किसने की?",
+   "options": [
+    "मार्गरेट नोबल",
+    "मैडम ब्लावात्स्की",
+    "एनी बेसेंट",
+    "मैडम कामा"
+   ],
+   "explanation": "इसका भारतीय मुख्यालय चेन्नई के पास अड्यार में है।"
+  },
+  "pa": {
+   "stem": "1875 ਵਿੱਚ ਕਰਨਲ ਔਲਕਾਟ ਨਾਲ ਥੀਓਸੋਫ਼ੀਕਲ ਸੁਸਾਇਟੀ ਦੀ ਸਥਾਪਨਾ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਮਾਰਗਰੇਟ ਨੋਬਲ",
+    "ਮੈਡਮ ਬਲਾਵਤਸਕੀ",
+    "ਐਨੀ ਬੇਸੈਂਟ",
+    "ਮੈਡਮ ਕਾਮਾ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਭਾਰਤੀ ਮੁੱਖ ਦਫ਼ਤਰ ਚੇਨਈ ਨੇੜੇ ਅਡਿਆਰ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP014-X1-004",
+  "cpId": "HIS-CP-014",
+  "qlId": "HIS-014-QL-010",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Who started the Aligarh Movement among Muslims?",
+   "options": [
+    "Aga Khan",
+    "Muhammad Iqbal",
+    "Maulana Azad",
+    "Sir Syed Ahmad Khan"
+   ],
+   "explanation": "He opened the Muhammadan Anglo-Oriental College in 1875."
+  },
+  "hi": {
+   "stem": "मुसलमानों में अलीगढ़ आंदोलन किसने आरंभ किया?",
+   "options": [
+    "आग़ा ख़ाँ",
+    "मुहम्मद इक़बाल",
+    "मौलाना आज़ाद",
+    "सर सैयद अहमद ख़ाँ"
+   ],
+   "explanation": "उन्होंने 1875 में मोहम्मडन एंग्लो-ओरिएंटल कॉलेज खोला।"
+  },
+  "pa": {
+   "stem": "ਮੁਸਲਮਾਨਾਂ ਵਿੱਚ ਅਲੀਗੜ੍ਹ ਲਹਿਰ ਕਿਸ ਨੇ ਸ਼ੁਰੂ ਕੀਤੀ?",
+   "options": [
+    "ਆਗ਼ਾ ਖ਼ਾਂ",
+    "ਮੁਹੰਮਦ ਇਕਬਾਲ",
+    "ਮੌਲਾਨਾ ਆਜ਼ਾਦ",
+    "ਸਰ ਸੱਯਦ ਅਹਿਮਦ ਖ਼ਾਂ"
+   ],
+   "explanation": "ਉਸ ਨੇ 1875 ਵਿੱਚ ਮੁਹੰਮਡਨ ਐਂਗਲੋ-ਓਰੀਐਂਟਲ ਕਾਲਜ ਖੋਲ੍ਹਿਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP014-X1-005",
+  "cpId": "HIS-CP-014",
+  "qlId": "HIS-014-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Arrange these reform bodies by founding, from the earliest to the latest.",
+   "options": [
+    "Prarthana Samaj → Ramakrishna Mission → Brahmo Samaj → Arya Samaj",
+    "Arya Samaj → Prarthana Samaj → Brahmo Samaj → Ramakrishna Mission",
+    "Brahmo Samaj → Prarthana Samaj → Arya Samaj → Ramakrishna Mission",
+    "Brahmo Samaj → Ramakrishna Mission → Prarthana Samaj → Arya Samaj"
+   ],
+   "explanation": "The years are 1828, 1867, 1875 and 1897."
+  },
+  "hi": {
+   "stem": "इन सुधार संस्थाओं को स्थापना के अनुसार पहले से बाद के क्रम में लगाइए।",
+   "options": [
+    "प्रार्थना समाज → रामकृष्ण मिशन → ब्रह्म समाज → आर्य समाज",
+    "आर्य समाज → प्रार्थना समाज → ब्रह्म समाज → रामकृष्ण मिशन",
+    "ब्रह्म समाज → प्रार्थना समाज → आर्य समाज → रामकृष्ण मिशन",
+    "ब्रह्म समाज → रामकृष्ण मिशन → प्रार्थना समाज → आर्य समाज"
+   ],
+   "explanation": "वर्ष क्रमशः 1828, 1867, 1875 और 1897 हैं।"
+  },
+  "pa": {
+   "stem": "ਇਹਨਾਂ ਸੁਧਾਰ ਸੰਸਥਾਵਾਂ ਨੂੰ ਸਥਾਪਨਾ ਮੁਤਾਬਕ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਗਾਓ।",
+   "options": [
+    "ਪ੍ਰਾਰਥਨਾ ਸਮਾਜ → ਰਾਮਕ੍ਰਿਸ਼ਨ ਮਿਸ਼ਨ → ਬ੍ਰਹਮੋ ਸਮਾਜ → ਆਰੀਆ ਸਮਾਜ",
+    "ਆਰੀਆ ਸਮਾਜ → ਪ੍ਰਾਰਥਨਾ ਸਮਾਜ → ਬ੍ਰਹਮੋ ਸਮਾਜ → ਰਾਮਕ੍ਰਿਸ਼ਨ ਮਿਸ਼ਨ",
+    "ਬ੍ਰਹਮੋ ਸਮਾਜ → ਪ੍ਰਾਰਥਨਾ ਸਮਾਜ → ਆਰੀਆ ਸਮਾਜ → ਰਾਮਕ੍ਰਿਸ਼ਨ ਮਿਸ਼ਨ",
+    "ਬ੍ਰਹਮੋ ਸਮਾਜ → ਰਾਮਕ੍ਰਿਸ਼ਨ ਮਿਸ਼ਨ → ਪ੍ਰਾਰਥਨਾ ਸਮਾਜ → ਆਰੀਆ ਸਮਾਜ"
+   ],
+   "explanation": "ਸਾਲ ਤਰਤੀਬਵਾਰ 1828, 1867, 1875 ਅਤੇ 1897 ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP014-X1-006",
+  "cpId": "HIS-CP-014",
+  "qlId": "HIS-014-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which pair of leader of 1857 and centre is NOT correctly matched?",
+   "options": [
+    "Begum Hazrat Mahal — Lucknow",
+    "Nana Sahib — Kanpur",
+    "Kunwar Singh — Jhansi",
+    "Khan Bahadur Khan — Bareilly"
+   ],
+   "explanation": "Kunwar Singh led the revolt at Arrah in Bihar."
+  },
+  "hi": {
+   "stem": "1857 के नेता और केंद्र का कौन-सा जोड़ा सही नहीं है?",
+   "options": [
+    "बेगम हज़रत महल — लखनऊ",
+    "नाना साहब — कानपुर",
+    "कुँवर सिंह — झाँसी",
+    "ख़ान बहादुर ख़ाँ — बरेली"
+   ],
+   "explanation": "कुँवर सिंह ने बिहार के आरा में नेतृत्व किया।"
+  },
+  "pa": {
+   "stem": "1857 ਦੇ ਆਗੂ ਅਤੇ ਕੇਂਦਰ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਬੇਗਮ ਹਜ਼ਰਤ ਮਹਿਲ — ਲਖਨਊ",
+    "ਨਾਨਾ ਸਾਹਿਬ — ਕਾਨਪੁਰ",
+    "ਕੁੰਵਰ ਸਿੰਘ — ਝਾਂਸੀ",
+    "ਖ਼ਾਨ ਬਹਾਦਰ ਖ਼ਾਂ — ਬਰੇਲੀ"
+   ],
+   "explanation": "ਕੁੰਵਰ ਸਿੰਘ ਨੇ ਬਿਹਾਰ ਦੇ ਆਰਾ ਵਿੱਚ ਅਗਵਾਈ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP014-X1-007",
+  "cpId": "HIS-CP-014",
+  "qlId": "HIS-014-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Revolt of 1857 began at Delhi.\nII. Lord Canning was the Governor-General in 1857.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "The revolt began at Meerut on 10 May 1857."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. 1857 का विद्रोह दिल्ली से आरंभ हुआ।\nII. 1857 में गवर्नर-जनरल लॉर्ड कैनिंग थे।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "विद्रोह 10 मई 1857 को मेरठ से आरंभ हुआ।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. 1857 ਦਾ ਵਿਦਰੋਹ ਦਿੱਲੀ ਤੋਂ ਸ਼ੁਰੂ ਹੋਇਆ।\nII. 1857 ਵਿੱਚ ਗਵਰਨਰ-ਜਨਰਲ ਲਾਰਡ ਕੈਨਿੰਗ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਵਿਦਰੋਹ 10 ਮਈ 1857 ਨੂੰ ਮੇਰਠ ਤੋਂ ਸ਼ੁਰੂ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP014-X1-008",
+  "cpId": "HIS-CP-014",
+  "qlId": "HIS-014-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Consider the following statements:\nI. Swami Vivekananda founded the Arya Samaj.\nII. Dayananda Saraswati founded the Ramakrishna Mission.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "It is the other way round."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. आर्य समाज की स्थापना स्वामी विवेकानंद ने की।\nII. रामकृष्ण मिशन की स्थापना दयानंद सरस्वती ने की।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "बात ठीक उलटी है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਆਰੀਆ ਸਮਾਜ ਦੀ ਸਥਾਪਨਾ ਸਵਾਮੀ ਵਿਵੇਕਾਨੰਦ ਨੇ ਕੀਤੀ।\nII. ਰਾਮਕ੍ਰਿਸ਼ਨ ਮਿਸ਼ਨ ਦੀ ਸਥਾਪਨਾ ਦਯਾਨੰਦ ਸਰਸਵਤੀ ਨੇ ਕੀਤੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਗੱਲ ਬਿਲਕੁਲ ਉਲਟ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP015-X1-001",
+  "cpId": "HIS-CP-015",
+  "qlId": "HIS-015-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The Kheda Satyagraha of 1918 was mainly about",
+   "options": [
+    "higher wages for mill workers",
+    "forced farming of indigo",
+    "land revenue after crop failure",
+    "the government's salt tax"
+   ],
+   "explanation": "Mahatma Gandhi led it in Gujarat, with Vallabhbhai Patel."
+  },
+  "hi": {
+   "stem": "1918 का खेड़ा सत्याग्रह मुख्य रूप से किस बारे में था?",
+   "options": [
+    "मिल मज़दूरों का वेतन",
+    "नील की जबरन खेती",
+    "ख़राब फ़सल पर राजस्व",
+    "नमक कर"
+   ],
+   "explanation": "इसका नेतृत्व गुजरात में महात्मा गांधी ने वल्लभभाई पटेल के साथ किया।"
+  },
+  "pa": {
+   "stem": "1918 ਦਾ ਖੇੜਾ ਸੱਤਿਆਗ੍ਰਹਿ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਸ ਬਾਰੇ ਸੀ?",
+   "options": [
+    "ਮਿੱਲ ਮਜ਼ਦੂਰਾਂ ਦੀ ਤਨਖ਼ਾਹ",
+    "ਨੀਲ ਦੀ ਜਬਰੀ ਖੇਤੀ",
+    "ਖ਼ਰਾਬ ਫ਼ਸਲ ਉੱਤੇ ਮਾਲੀਆ",
+    "ਲੂਣ ਟੈਕਸ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਅਗਵਾਈ ਗੁਜਰਾਤ ਵਿੱਚ ਮਹਾਤਮਾ ਗਾਂਧੀ ਨੇ ਵੱਲਭਭਾਈ ਪਟੇਲ ਨਾਲ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP015-X1-002",
+  "cpId": "HIS-CP-015",
+  "qlId": "HIS-015-QL-008",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which leader was a founder of the Ghadar Party in San Francisco?",
+   "options": [
+    "Udham Singh",
+    "Bhagat Singh",
+    "Lala Lajpat Rai",
+    "Lala Hardayal"
+   ],
+   "explanation": "He helped to bring out its paper, Ghadar."
+  },
+  "hi": {
+   "stem": "सैन फ्रांसिस्को में ग़दर पार्टी के संस्थापकों में कौन थे?",
+   "options": [
+    "ऊधम सिंह",
+    "भगत सिंह",
+    "लाला लाजपत राय",
+    "लाला हरदयाल"
+   ],
+   "explanation": "उन्होंने इसका अख़बार 'ग़दर' निकालने में मदद की।"
+  },
+  "pa": {
+   "stem": "ਸਾਨ ਫ਼ਰਾਂਸਿਸਕੋ ਵਿੱਚ ਗ਼ਦਰ ਪਾਰਟੀ ਦੇ ਬਾਨੀਆਂ ਵਿੱਚ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਊਧਮ ਸਿੰਘ",
+    "ਭਗਤ ਸਿੰਘ",
+    "ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ",
+    "ਲਾਲਾ ਹਰਦਿਆਲ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਇਸ ਦਾ ਅਖ਼ਬਾਰ 'ਗ਼ਦਰ' ਕੱਢਣ ਵਿੱਚ ਮਦਦ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP015-X1-003",
+  "cpId": "HIS-CP-015",
+  "qlId": "HIS-015-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Who said 'Swaraj is my birthright and I shall have it'?",
+   "options": [
+    "Subhas Chandra Bose",
+    "Bal Gangadhar Tilak",
+    "Lala Lajpat Rai",
+    "Mahatma Gandhi"
+   ],
+   "explanation": "He was also called Lokmanya."
+  },
+  "hi": {
+   "stem": "'स्वराज मेरा जन्मसिद्ध अधिकार है और मैं इसे लेकर रहूँगा' किसने कहा?",
+   "options": [
+    "सुभाष चंद्र बोस",
+    "बाल गंगाधर तिलक",
+    "लाला लाजपत राय",
+    "महात्मा गांधी"
+   ],
+   "explanation": "उन्हें लोकमान्य भी कहा जाता था।"
+  },
+  "pa": {
+   "stem": "'ਸਵਰਾਜ ਮੇਰਾ ਜਨਮ-ਸਿੱਧ ਅਧਿਕਾਰ ਹੈ ਅਤੇ ਮੈਂ ਇਸ ਨੂੰ ਲੈ ਕੇ ਰਹਾਂਗਾ' ਕਿਸ ਨੇ ਕਿਹਾ?",
+   "options": [
+    "ਸੁਭਾਸ਼ ਚੰਦਰ ਬੋਸ",
+    "ਬਾਲ ਗੰਗਾਧਰ ਤਿਲਕ",
+    "ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ",
+    "ਮਹਾਤਮਾ ਗਾਂਧੀ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਲੋਕਮਾਨਿਆ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP015-X1-004",
+  "cpId": "HIS-CP-015",
+  "qlId": "HIS-015-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Arrange these events from the earliest to the latest.",
+   "options": [
+    "Partition of Bengal → Surat Split → Lucknow Pact → Champaran Satyagraha",
+    "Champaran Satyagraha → Partition of Bengal → Lucknow Pact → Surat Split",
+    "Partition of Bengal → Lucknow Pact → Champaran Satyagraha → Surat Split",
+    "Champaran Satyagraha → Lucknow Pact → Surat Split → Partition of Bengal"
+   ],
+   "explanation": "The years are 1905, 1907, 1916 and 1917."
+  },
+  "hi": {
+   "stem": "इन घटनाओं को पहले से बाद के क्रम में लगाइए।",
+   "options": [
+    "बंगाल विभाजन → सूरत विभाजन → लखनऊ समझौता → चम्पारण सत्याग्रह",
+    "चम्पारण सत्याग्रह → बंगाल विभाजन → लखनऊ समझौता → सूरत विभाजन",
+    "बंगाल विभाजन → लखनऊ समझौता → चम्पारण सत्याग्रह → सूरत विभाजन",
+    "चम्पारण सत्याग्रह → लखनऊ समझौता → सूरत विभाजन → बंगाल विभाजन"
+   ],
+   "explanation": "वर्ष क्रमशः 1905, 1907, 1916 और 1917 हैं।"
+  },
+  "pa": {
+   "stem": "ਇਹਨਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਗਾਓ।",
+   "options": [
+    "ਬੰਗਾਲ ਦੀ ਵੰਡ → ਸੂਰਤ ਦੀ ਫੁੱਟ → ਲਖਨਊ ਸਮਝੌਤਾ → ਚੰਪਾਰਨ ਸੱਤਿਆਗ੍ਰਹਿ",
+    "ਚੰਪਾਰਨ ਸੱਤਿਆਗ੍ਰਹਿ → ਬੰਗਾਲ ਦੀ ਵੰਡ → ਲਖਨਊ ਸਮਝੌਤਾ → ਸੂਰਤ ਦੀ ਫੁੱਟ",
+    "ਬੰਗਾਲ ਦੀ ਵੰਡ → ਲਖਨਊ ਸਮਝੌਤਾ → ਚੰਪਾਰਨ ਸੱਤਿਆਗ੍ਰਹਿ → ਸੂਰਤ ਦੀ ਫੁੱਟ",
+    "ਚੰਪਾਰਨ ਸੱਤਿਆਗ੍ਰਹਿ → ਲਖਨਊ ਸਮਝੌਤਾ → ਸੂਰਤ ਦੀ ਫੁੱਟ → ਬੰਗਾਲ ਦੀ ਵੰਡ"
+   ],
+   "explanation": "ਸਾਲ ਤਰਤੀਬਵਾਰ 1905, 1907, 1916 ਅਤੇ 1917 ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP015-X1-005",
+  "cpId": "HIS-CP-015",
+  "qlId": "HIS-015-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nI. W. C. Bonnerjee presided over the first Congress session.\nII. The Congress split into two groups at Lucknow in 1916.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "The split was at Surat in 1907. The two groups came together at Lucknow."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. कांग्रेस के पहले अधिवेशन की अध्यक्षता डब्ल्यू. सी. बनर्जी ने की।\nII. 1916 में लखनऊ में कांग्रेस दो गुटों में बँटी।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "विभाजन 1907 में सूरत में हुआ। लखनऊ में दोनों गुट मिल गए।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਕਾਂਗਰਸ ਦੇ ਪਹਿਲੇ ਇਜਲਾਸ ਦੀ ਪ੍ਰਧਾਨਗੀ ਡਬਲਿਊ. ਸੀ. ਬੈਨਰਜੀ ਨੇ ਕੀਤੀ।\nII. 1916 ਵਿੱਚ ਲਖਨਊ ਵਿੱਚ ਕਾਂਗਰਸ ਦੋ ਧੜਿਆਂ ਵਿੱਚ ਵੰਡੀ ਗਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਵੰਡ 1907 ਵਿੱਚ ਸੂਰਤ ਵਿੱਚ ਹੋਈ। ਲਖਨਊ ਵਿੱਚ ਦੋਵੇਂ ਧੜੇ ਰਲ ਗਏ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP015-X1-006",
+  "cpId": "HIS-CP-015",
+  "qlId": "HIS-015-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Champaran Satyagraha was about indigo farmers.\nII. The Ahmedabad Satyagraha was about mill workers.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "They took place in 1917 and 1918."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. चम्पारण सत्याग्रह नील के किसानों के बारे में था।\nII. अहमदाबाद सत्याग्रह मिल मज़दूरों के बारे में था।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "ये क्रमशः 1917 और 1918 में हुए।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਚੰਪਾਰਨ ਸੱਤਿਆਗ੍ਰਹਿ ਨੀਲ ਦੇ ਕਿਸਾਨਾਂ ਬਾਰੇ ਸੀ।\nII. ਅਹਿਮਦਾਬਾਦ ਸੱਤਿਆਗ੍ਰਹਿ ਮਿੱਲ ਮਜ਼ਦੂਰਾਂ ਬਾਰੇ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਇਹ ਤਰਤੀਬਵਾਰ 1917 ਅਤੇ 1918 ਵਿੱਚ ਹੋਏ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP016-X1-001",
+  "cpId": "HIS-CP-016",
+  "qlId": "HIS-016-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which law of 1919 was called the 'Black Act'?",
+   "options": [
+    "Rowlatt Act",
+    "Regulating Act",
+    "Ilbert Bill",
+    "Vernacular Press Act"
+   ],
+   "explanation": "It allowed people to be jailed without trial."
+  },
+  "hi": {
+   "stem": "1919 के किस कानून को 'काला कानून' कहा गया?",
+   "options": [
+    "रॉलेट एक्ट",
+    "रेगुलेटिंग एक्ट",
+    "इल्बर्ट बिल",
+    "वर्नाक्यूलर प्रेस एक्ट"
+   ],
+   "explanation": "इससे बिना मुक़दमे के जेल में डाला जा सकता था।"
+  },
+  "pa": {
+   "stem": "1919 ਦੇ ਕਿਹੜੇ ਕਾਨੂੰਨ ਨੂੰ 'ਕਾਲਾ ਕਾਨੂੰਨ' ਕਿਹਾ ਗਿਆ?",
+   "options": [
+    "ਰੌਲਟ ਐਕਟ",
+    "ਰੈਗੂਲੇਟਿੰਗ ਐਕਟ",
+    "ਇਲਬਰਟ ਬਿੱਲ",
+    "ਵਰਨੈਕੂਲਰ ਪ੍ਰੈੱਸ ਐਕਟ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਬਿਨਾਂ ਮੁਕੱਦਮੇ ਤੋਂ ਜੇਲ੍ਹ ਵਿੱਚ ਪਾਇਆ ਜਾ ਸਕਦਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP016-X1-002",
+  "cpId": "HIS-CP-016",
+  "qlId": "HIS-016-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What did the Khilafat Movement in India seek to protect?",
+   "options": [
+    "The Maratha kingdoms",
+    "The position of the Caliph of Turkey",
+    "The zamindari system",
+    "The rights of mill workers"
+   ],
+   "explanation": "The Ali brothers were its main leaders."
+  },
+  "hi": {
+   "stem": "भारत में ख़िलाफ़त आंदोलन किसकी रक्षा के लिए था?",
+   "options": [
+    "मराठा राज्यों की",
+    "तुर्की के ख़लीफ़ा के पद की",
+    "ज़मींदारी प्रथा की",
+    "मिल मज़दूरों के अधिकारों की"
+   ],
+   "explanation": "अली बंधु इसके मुख्य नेता थे।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਖ਼ਿਲਾਫ਼ਤ ਅੰਦੋਲਨ ਕਿਸ ਦੀ ਰਾਖੀ ਲਈ ਸੀ?",
+   "options": [
+    "ਮਰਾਠਾ ਰਾਜਾਂ ਦੀ",
+    "ਤੁਰਕੀ ਦੇ ਖ਼ਲੀਫ਼ੇ ਦੇ ਅਹੁਦੇ ਦੀ",
+    "ਜ਼ਿਮੀਂਦਾਰੀ ਪ੍ਰਥਾ ਦੀ",
+    "ਮਿੱਲ ਮਜ਼ਦੂਰਾਂ ਦੇ ਹੱਕਾਂ ਦੀ"
+   ],
+   "explanation": "ਅਲੀ ਭਰਾ ਇਸ ਦੇ ਮੁੱਖ ਆਗੂ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP016-X1-003",
+  "cpId": "HIS-CP-016",
+  "qlId": "HIS-016-QL-009",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which two brothers led the Khilafat Movement in India?",
+   "options": [
+    "Damodar and Balkrishna Chapekar",
+    "Harihara and Bukka",
+    "Muhammad Ali and Shaukat Ali",
+    "Sidhu and Kanhu"
+   ],
+   "explanation": "The movement joined hands with Non-Cooperation."
+  },
+  "hi": {
+   "stem": "भारत में ख़िलाफ़त आंदोलन का नेतृत्व किन दो भाइयों ने किया?",
+   "options": [
+    "दामोदर और बालकृष्ण चापेकर",
+    "हरिहर और बुक्का",
+    "मुहम्मद अली और शौकत अली",
+    "सिद्धू और कान्हू"
+   ],
+   "explanation": "यह आंदोलन असहयोग आंदोलन के साथ मिल गया।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਖ਼ਿਲਾਫ਼ਤ ਅੰਦੋਲਨ ਦੀ ਅਗਵਾਈ ਕਿਹੜੇ ਦੋ ਭਰਾਵਾਂ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਦਾਮੋਦਰ ਅਤੇ ਬਾਲਕ੍ਰਿਸ਼ਨ ਚਾਪੇਕਰ",
+    "ਹਰੀਹਰ ਅਤੇ ਬੁੱਕਾ",
+    "ਮੁਹੰਮਦ ਅਲੀ ਅਤੇ ਸ਼ੌਕਤ ਅਲੀ",
+    "ਸਿੱਧੂ ਅਤੇ ਕਾਨ੍ਹੂ"
+   ],
+   "explanation": "ਇਹ ਅੰਦੋਲਨ ਨਾ-ਮਿਲਵਰਤਨ ਲਹਿਰ ਨਾਲ ਰਲ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP016-X1-004",
+  "cpId": "HIS-CP-016",
+  "qlId": "HIS-016-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Who presided over the 1929 Lahore session, where Purna Swaraj was declared the goal?",
+   "options": [
+    "Motilal Nehru",
+    "Mahatma Gandhi",
+    "Subhas Chandra Bose",
+    "Jawaharlal Nehru"
+   ],
+   "explanation": "The first Independence Day was kept on 26 January 1930."
+  },
+  "hi": {
+   "stem": "1929 के लाहौर अधिवेशन की अध्यक्षता किसने की, जिसमें पूर्ण स्वराज को लक्ष्य घोषित किया गया?",
+   "options": [
+    "मोतीलाल नेहरू",
+    "महात्मा गांधी",
+    "सुभाष चंद्र बोस",
+    "जवाहरलाल नेहरू"
+   ],
+   "explanation": "पहला स्वतंत्रता दिवस 26 जनवरी 1930 को मनाया गया।"
+  },
+  "pa": {
+   "stem": "1929 ਦੇ ਲਾਹੌਰ ਇਜਲਾਸ ਦੀ ਪ੍ਰਧਾਨਗੀ ਕਿਸ ਨੇ ਕੀਤੀ, ਜਿਸ ਵਿੱਚ ਪੂਰਨ ਸਵਰਾਜ ਨੂੰ ਟੀਚਾ ਐਲਾਨਿਆ ਗਿਆ?",
+   "options": [
+    "ਮੋਤੀ ਲਾਲ ਨਹਿਰੂ",
+    "ਮਹਾਤਮਾ ਗਾਂਧੀ",
+    "ਸੁਭਾਸ਼ ਚੰਦਰ ਬੋਸ",
+    "ਜਵਾਹਰ ਲਾਲ ਨਹਿਰੂ"
+   ],
+   "explanation": "ਪਹਿਲਾ ਆਜ਼ਾਦੀ ਦਿਹਾੜਾ 26 ਜਨਵਰੀ 1930 ਨੂੰ ਮਨਾਇਆ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP016-X1-005",
+  "cpId": "HIS-CP-016",
+  "qlId": "HIS-016-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Under which pact of March 1931 did Gandhi agree to attend the Second Round Table Conference?",
+   "options": [
+    "Gandhi–Irwin Pact",
+    "Nehru–Liaquat Pact",
+    "Lucknow Pact",
+    "Poona Pact"
+   ],
+   "explanation": "Civil Disobedience was suspended under it."
+  },
+  "hi": {
+   "stem": "मार्च 1931 के किस समझौते के बाद गांधी दूसरे गोलमेज़ सम्मेलन में जाने को राज़ी हुए?",
+   "options": [
+    "गांधी–इरविन समझौता",
+    "नेहरू–लियाक़त समझौता",
+    "लखनऊ समझौता",
+    "पूना समझौता"
+   ],
+   "explanation": "इसके अंतर्गत सविनय अवज्ञा आंदोलन रोका गया।"
+  },
+  "pa": {
+   "stem": "ਮਾਰਚ 1931 ਦੇ ਕਿਹੜੇ ਸਮਝੌਤੇ ਤੋਂ ਬਾਅਦ ਗਾਂਧੀ ਦੂਜੀ ਗੋਲ ਮੇਜ਼ ਕਾਨਫ਼ਰੰਸ ਵਿੱਚ ਜਾਣ ਲਈ ਮੰਨੇ?",
+   "options": [
+    "ਗਾਂਧੀ–ਇਰਵਿਨ ਸਮਝੌਤਾ",
+    "ਨਹਿਰੂ–ਲਿਆਕਤ ਸਮਝੌਤਾ",
+    "ਲਖਨਊ ਸਮਝੌਤਾ",
+    "ਪੂਨਾ ਸਮਝੌਤਾ"
+   ],
+   "explanation": "ਇਸ ਅਧੀਨ ਸਿਵਲ ਨਾ-ਫ਼ਰਮਾਨੀ ਲਹਿਰ ਰੋਕੀ ਗਈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP016-X1-006",
+  "cpId": "HIS-CP-016",
+  "qlId": "HIS-016-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Who put forward the Fourteen Points in 1929?",
+   "options": [
+    "Motilal Nehru",
+    "Muhammad Iqbal",
+    "B. R. Ambedkar",
+    "M. A. Jinnah"
+   ],
+   "explanation": "They were an answer to the Nehru Report."
+  },
+  "hi": {
+   "stem": "1929 में चौदह सूत्र किसने रखे?",
+   "options": [
+    "मोतीलाल नेहरू",
+    "मुहम्मद इक़बाल",
+    "बी. आर. अम्बेडकर",
+    "एम. ए. जिन्ना"
+   ],
+   "explanation": "ये नेहरू रिपोर्ट के उत्तर में थे।"
+  },
+  "pa": {
+   "stem": "1929 ਵਿੱਚ ਚੌਦਾਂ ਨੁਕਤੇ ਕਿਸ ਨੇ ਰੱਖੇ?",
+   "options": [
+    "ਮੋਤੀ ਲਾਲ ਨਹਿਰੂ",
+    "ਮੁਹੰਮਦ ਇਕਬਾਲ",
+    "ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ",
+    "ਐੱਮ. ਏ. ਜਿਨਾਹ"
+   ],
+   "explanation": "ਇਹ ਨਹਿਰੂ ਰਿਪੋਰਟ ਦੇ ਜਵਾਬ ਵਿੱਚ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP016-X1-007",
+  "cpId": "HIS-CP-016",
+  "qlId": "HIS-016-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Who was the first woman arrested in the Salt Satyagraha?",
+   "options": [
+    "Rukmini Lakshmipathi",
+    "Usha Mehta",
+    "Matangini Hazra",
+    "Durgabai Deshmukh"
+   ],
+   "explanation": "She was arrested at Vedaranyam in Tamil Nadu."
+  },
+  "hi": {
+   "stem": "नमक सत्याग्रह में गिरफ़्तार होने वाली पहली महिला कौन थीं?",
+   "options": [
+    "रुक्मिणी लक्ष्मीपति",
+    "उषा मेहता",
+    "मातंगिनी हाज़रा",
+    "दुर्गाबाई देशमुख"
+   ],
+   "explanation": "उन्हें तमिलनाडु के वेदारण्यम में गिरफ़्तार किया गया।"
+  },
+  "pa": {
+   "stem": "ਲੂਣ ਸੱਤਿਆਗ੍ਰਹਿ ਵਿੱਚ ਗ੍ਰਿਫ਼ਤਾਰ ਹੋਣ ਵਾਲੀ ਪਹਿਲੀ ਔਰਤ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਰੁਕਮਣੀ ਲਕਸ਼ਮੀਪਤੀ",
+    "ਊਸ਼ਾ ਮਹਿਤਾ",
+    "ਮਾਤੰਗਨੀ ਹਾਜ਼ਰਾ",
+    "ਦੁਰਗਾਬਾਈ ਦੇਸ਼ਮੁਖ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਤਾਮਿਲਨਾਡੂ ਦੇ ਵੇਦਾਰਣਯਮ ਵਿੱਚ ਗ੍ਰਿਫ਼ਤਾਰ ਕੀਤਾ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP016-X1-008",
+  "cpId": "HIS-CP-016",
+  "qlId": "HIS-016-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which freedom fighter, called 'Gandhi Buri', was shot at Tamluk in 1942?",
+   "options": [
+    "Kalpana Datta",
+    "Pritilata Waddedar",
+    "Matangini Hazra",
+    "Sucheta Kripalani"
+   ],
+   "explanation": "She was leading a Quit India procession with the flag in her hand."
+  },
+  "hi": {
+   "stem": "'गांधी बूढ़ी' कही जाने वाली किस सेनानी को 1942 में तामलुक में गोली मारी गई?",
+   "options": [
+    "कल्पना दत्त",
+    "प्रीतिलता वाद्देदार",
+    "मातंगिनी हाज़रा",
+    "सुचेता कृपलानी"
+   ],
+   "explanation": "वे हाथ में झंडा लेकर भारत छोड़ो जुलूस का नेतृत्व कर रही थीं।"
+  },
+  "pa": {
+   "stem": "'ਗਾਂਧੀ ਬੁੜੀ' ਕਹੀ ਜਾਣ ਵਾਲੀ ਕਿਹੜੀ ਆਜ਼ਾਦੀ ਘੁਲਾਟਣ ਨੂੰ 1942 ਵਿੱਚ ਤਾਮਲੁਕ ਵਿੱਚ ਗੋਲੀ ਮਾਰੀ ਗਈ?",
+   "options": [
+    "ਕਲਪਨਾ ਦੱਤ",
+    "ਪ੍ਰੀਤੀਲਤਾ ਵਾਦੇਦਾਰ",
+    "ਮਾਤੰਗਨੀ ਹਾਜ਼ਰਾ",
+    "ਸੁਚੇਤਾ ਕ੍ਰਿਪਲਾਨੀ"
+   ],
+   "explanation": "ਉਹ ਹੱਥ ਵਿੱਚ ਝੰਡਾ ਲੈ ਕੇ ਭਾਰਤ ਛੱਡੋ ਜਲੂਸ ਦੀ ਅਗਵਾਈ ਕਰ ਰਹੀ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP016-X1-009",
+  "cpId": "HIS-CP-016",
+  "qlId": "HIS-016-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which province first gave women the vote in British India, in 1921?",
+   "options": [
+    "Bihar",
+    "Madras",
+    "Bengal",
+    "Punjab"
+   ],
+   "explanation": "Voting was still tied to property. Bombay followed the same year."
+  },
+  "hi": {
+   "stem": "ब्रिटिश भारत के किस प्रांत ने 1921 में सबसे पहले महिलाओं को मताधिकार दिया?",
+   "options": [
+    "बिहार",
+    "मद्रास",
+    "बंगाल",
+    "पंजाब"
+   ],
+   "explanation": "मतदान तब भी संपत्ति से जुड़ा था। उसी वर्ष बंबई ने भी यह अधिकार दिया।"
+  },
+  "pa": {
+   "stem": "ਬਰਤਾਨਵੀ ਭਾਰਤ ਦੇ ਕਿਹੜੇ ਸੂਬੇ ਨੇ 1921 ਵਿੱਚ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਔਰਤਾਂ ਨੂੰ ਵੋਟ ਦਾ ਹੱਕ ਦਿੱਤਾ?",
+   "options": [
+    "ਬਿਹਾਰ",
+    "ਮਦਰਾਸ",
+    "ਬੰਗਾਲ",
+    "ਪੰਜਾਬ"
+   ],
+   "explanation": "ਵੋਟ ਉਦੋਂ ਵੀ ਜਾਇਦਾਦ ਨਾਲ ਜੁੜੀ ਸੀ। ਉਸੇ ਸਾਲ ਬੰਬਈ ਨੇ ਵੀ ਇਹ ਹੱਕ ਦਿੱਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP016-X1-010",
+  "cpId": "HIS-CP-016",
+  "qlId": "HIS-016-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Arrange these events of the freedom struggle from the earliest to the latest.",
+   "options": [
+    "Dandi March → Jallianwala Bagh → Chauri Chaura → Quit India",
+    "Chauri Chaura → Dandi March → Quit India → Jallianwala Bagh",
+    "Jallianwala Bagh → Dandi March → Chauri Chaura → Quit India",
+    "Jallianwala Bagh → Chauri Chaura → Dandi March → Quit India"
+   ],
+   "explanation": "The years are 1919, 1922, 1930 and 1942."
+  },
+  "hi": {
+   "stem": "इन स्वतंत्रता संग्राम की घटनाओं को पहले से बाद के क्रम में लगाइए।",
+   "options": [
+    "दांडी मार्च → जलियाँवाला बाग → चौरी चौरा → भारत छोड़ो",
+    "चौरी चौरा → दांडी मार्च → भारत छोड़ो → जलियाँवाला बाग",
+    "जलियाँवाला बाग → दांडी मार्च → चौरी चौरा → भारत छोड़ो",
+    "जलियाँवाला बाग → चौरी चौरा → दांडी मार्च → भारत छोड़ो"
+   ],
+   "explanation": "वर्ष क्रमशः 1919, 1922, 1930 और 1942 हैं।"
+  },
+  "pa": {
+   "stem": "ਇਹਨਾਂ ਆਜ਼ਾਦੀ ਸੰਗਰਾਮ ਦੀਆਂ ਘਟਨਾਵਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਗਾਓ।",
+   "options": [
+    "ਦਾਂਡੀ ਮਾਰਚ → ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ → ਚੌਰੀ ਚੌਰਾ → ਭਾਰਤ ਛੱਡੋ",
+    "ਚੌਰੀ ਚੌਰਾ → ਦਾਂਡੀ ਮਾਰਚ → ਭਾਰਤ ਛੱਡੋ → ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼",
+    "ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ → ਦਾਂਡੀ ਮਾਰਚ → ਚੌਰੀ ਚੌਰਾ → ਭਾਰਤ ਛੱਡੋ",
+    "ਜਲ੍ਹਿਆਂਵਾਲਾ ਬਾਗ਼ → ਚੌਰੀ ਚੌਰਾ → ਦਾਂਡੀ ਮਾਰਚ → ਭਾਰਤ ਛੱਡੋ"
+   ],
+   "explanation": "ਸਾਲ ਤਰਤੀਬਵਾਰ 1919, 1922, 1930 ਅਤੇ 1942 ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP016-X1-011",
+  "cpId": "HIS-CP-016",
+  "qlId": "HIS-016-QL-009",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Arrange these plans for the transfer of power from the earliest to the latest.",
+   "options": [
+    "Mountbatten Plan → Cripps Mission → August Offer → Cabinet Mission",
+    "August Offer → Cripps Mission → Cabinet Mission → Mountbatten Plan",
+    "Mountbatten Plan → Cabinet Mission → August Offer → Cripps Mission",
+    "Cripps Mission → Cabinet Mission → August Offer → Mountbatten Plan"
+   ],
+   "explanation": "The years are 1940, 1942, 1946 and 1947."
+  },
+  "hi": {
+   "stem": "इन सत्ता हस्तांतरण की योजनाओं को पहले से बाद के क्रम में लगाइए।",
+   "options": [
+    "माउंटबेटन योजना → क्रिप्स मिशन → अगस्त प्रस्ताव → कैबिनेट मिशन",
+    "अगस्त प्रस्ताव → क्रिप्स मिशन → कैबिनेट मिशन → माउंटबेटन योजना",
+    "माउंटबेटन योजना → कैबिनेट मिशन → अगस्त प्रस्ताव → क्रिप्स मिशन",
+    "क्रिप्स मिशन → कैबिनेट मिशन → अगस्त प्रस्ताव → माउंटबेटन योजना"
+   ],
+   "explanation": "वर्ष क्रमशः 1940, 1942, 1946 और 1947 हैं।"
+  },
+  "pa": {
+   "stem": "ਇਹਨਾਂ ਸੱਤਾ ਸੌਂਪਣ ਦੀਆਂ ਯੋਜਨਾਵਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਗਾਓ।",
+   "options": [
+    "ਮਾਊਂਟਬੈਟਨ ਯੋਜਨਾ → ਕ੍ਰਿਪਸ ਮਿਸ਼ਨ → ਅਗਸਤ ਪੇਸ਼ਕਸ਼ → ਕੈਬਨਿਟ ਮਿਸ਼ਨ",
+    "ਅਗਸਤ ਪੇਸ਼ਕਸ਼ → ਕ੍ਰਿਪਸ ਮਿਸ਼ਨ → ਕੈਬਨਿਟ ਮਿਸ਼ਨ → ਮਾਊਂਟਬੈਟਨ ਯੋਜਨਾ",
+    "ਮਾਊਂਟਬੈਟਨ ਯੋਜਨਾ → ਕੈਬਨਿਟ ਮਿਸ਼ਨ → ਅਗਸਤ ਪੇਸ਼ਕਸ਼ → ਕ੍ਰਿਪਸ ਮਿਸ਼ਨ",
+    "ਕ੍ਰਿਪਸ ਮਿਸ਼ਨ → ਕੈਬਨਿਟ ਮਿਸ਼ਨ → ਅਗਸਤ ਪੇਸ਼ਕਸ਼ → ਮਾਊਂਟਬੈਟਨ ਯੋਜਨਾ"
+   ],
+   "explanation": "ਸਾਲ ਤਰਤੀਬਵਾਰ 1940, 1942, 1946 ਅਤੇ 1947 ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP016-X1-012",
+  "cpId": "HIS-CP-016",
+  "qlId": "HIS-016-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Quit India Movement began in 1930.\nII. Gandhi withdrew Non-Cooperation after Chauri Chaura.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Quit India began in 1942. Civil Disobedience began in 1930."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. भारत छोड़ो आंदोलन 1930 में आरंभ हुआ।\nII. चौरी चौरा के बाद गांधी ने असहयोग आंदोलन वापस लिया।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "भारत छोड़ो 1942 में और सविनय अवज्ञा 1930 में आरंभ हुआ।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਭਾਰਤ ਛੱਡੋ ਅੰਦੋਲਨ 1930 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।\nII. ਚੌਰੀ ਚੌਰਾ ਤੋਂ ਬਾਅਦ ਗਾਂਧੀ ਨੇ ਨਾ-ਮਿਲਵਰਤਨ ਲਹਿਰ ਵਾਪਸ ਲਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਭਾਰਤ ਛੱਡੋ 1942 ਵਿੱਚ ਅਤੇ ਸਿਵਲ ਨਾ-ਫ਼ਰਮਾਨੀ 1930 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP016-X1-013",
+  "cpId": "HIS-CP-016",
+  "qlId": "HIS-016-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Simon Commission had no Indian member.\nII. The Poona Pact was signed between Gandhi and Lord Irwin.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "The Poona Pact followed talks with B. R. Ambedkar in 1932."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. साइमन आयोग में कोई भारतीय सदस्य नहीं था।\nII. पूना समझौता गांधी और लॉर्ड इरविन के बीच हुआ।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "पूना समझौता 1932 में बी. आर. अम्बेडकर के साथ बातचीत के बाद हुआ।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸਾਈਮਨ ਕਮਿਸ਼ਨ ਵਿੱਚ ਕੋਈ ਭਾਰਤੀ ਮੈਂਬਰ ਨਹੀਂ ਸੀ।\nII. ਪੂਨਾ ਸਮਝੌਤਾ ਗਾਂਧੀ ਅਤੇ ਲਾਰਡ ਇਰਵਿਨ ਵਿਚਕਾਰ ਹੋਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਪੂਨਾ ਸਮਝੌਤਾ 1932 ਵਿੱਚ ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ ਨਾਲ ਗੱਲਬਾਤ ਤੋਂ ਬਾਅਦ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP018-X1-001",
+  "cpId": "HIS-CP-018",
+  "qlId": "HIS-018-QL-009",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which temple style has a curved tower called a shikhara?",
+   "options": [
+    "Nagara",
+    "Dravida",
+    "Vesara",
+    "Indo-Saracenic"
+   ],
+   "explanation": "The Dravida style has a stepped tower called a vimana."
+  },
+  "hi": {
+   "stem": "किस मंदिर शैली में वक्राकार शिखर होता है?",
+   "options": [
+    "नागर",
+    "द्रविड़",
+    "वेसर",
+    "इंडो-सारासेनिक"
+   ],
+   "explanation": "द्रविड़ शैली में सीढ़ीदार विमान होता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀ ਮੰਦਰ ਸ਼ੈਲੀ ਵਿੱਚ ਗੋਲਾਈ ਵਾਲਾ ਸ਼ਿਖਰ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਨਾਗਰ",
+    "ਦ੍ਰਾਵਿੜ",
+    "ਵੇਸਰ",
+    "ਇੰਡੋ-ਸਾਰਾਸੈਨਿਕ"
+   ],
+   "explanation": "ਦ੍ਰਾਵਿੜ ਸ਼ੈਲੀ ਵਿੱਚ ਪੌੜੀਦਾਰ ਵਿਮਾਨ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP018-X1-002",
+  "cpId": "HIS-CP-018",
+  "qlId": "HIS-018-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The Sittannavasal cave paintings in Tamil Nadu belong to which religion?",
+   "options": [
+    "Jainism",
+    "Buddhism",
+    "Shaivism",
+    "Sikhism"
+   ],
+   "explanation": "They are in a rock-cut temple in Pudukkottai district."
+  },
+  "hi": {
+   "stem": "तमिलनाडु की सित्तनवासल गुफा के चित्र किस धर्म से जुड़े हैं?",
+   "options": [
+    "जैन धर्म",
+    "बौद्ध धर्म",
+    "शैव मत",
+    "सिख धर्म"
+   ],
+   "explanation": "ये पुदुक्कोट्टई ज़िले के शैलकृत मंदिर में हैं।"
+  },
+  "pa": {
+   "stem": "ਤਾਮਿਲਨਾਡੂ ਦੀ ਸਿੱਤਨਵਾਸਲ ਗੁਫ਼ਾ ਦੇ ਚਿੱਤਰ ਕਿਹੜੇ ਧਰਮ ਨਾਲ ਜੁੜੇ ਹਨ?",
+   "options": [
+    "ਜੈਨ ਧਰਮ",
+    "ਬੁੱਧ ਧਰਮ",
+    "ਸ਼ੈਵ ਮੱਤ",
+    "ਸਿੱਖ ਧਰਮ"
+   ],
+   "explanation": "ਇਹ ਪੁਡੁੱਕੋਟਈ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਚੱਟਾਨ ਕੱਟ ਕੇ ਬਣੇ ਮੰਦਰ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP018-X1-003",
+  "cpId": "HIS-CP-018",
+  "qlId": "HIS-018-QL-006",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The Natya Shastra, an ancient work on dance and drama, is by",
+   "options": [
+    "Abhinavagupta",
+    "Bhasa",
+    "Kalidasa",
+    "Bharata Muni"
+   ],
+   "explanation": "It describes the rasas (moods) of art."
+  },
+  "hi": {
+   "stem": "नृत्य और नाटक पर प्राचीन ग्रंथ 'नाट्यशास्त्र' किसका है?",
+   "options": [
+    "अभिनवगुप्त",
+    "भास",
+    "कालिदास",
+    "भरत मुनि"
+   ],
+   "explanation": "इसमें कला के रसों का वर्णन है।"
+  },
+  "pa": {
+   "stem": "ਨਾਚ ਅਤੇ ਨਾਟਕ ਬਾਰੇ ਪੁਰਾਤਨ ਗ੍ਰੰਥ 'ਨਾਟਯ ਸ਼ਾਸਤਰ' ਕਿਸ ਦਾ ਹੈ?",
+   "options": [
+    "ਅਭਿਨਵਗੁਪਤ",
+    "ਭਾਸ",
+    "ਕਾਲੀਦਾਸ",
+    "ਭਰਤ ਮੁਨੀ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਕਲਾ ਦੇ ਰਸਾਂ ਦਾ ਵਰਣਨ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP018-X1-004",
+  "cpId": "HIS-CP-018",
+  "qlId": "HIS-018-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In Hindustani music, what is a 'gharana'?",
+   "options": [
+    "A kind of drum",
+    "A temple hall",
+    "A school of music",
+    "A set of seven notes"
+   ],
+   "explanation": "Gwalior, Agra and Kirana are examples."
+  },
+  "hi": {
+   "stem": "हिंदुस्तानी संगीत में 'घराना' क्या है?",
+   "options": [
+    "एक प्रकार का ढोल",
+    "मंदिर का कक्ष",
+    "संगीत की परंपरा",
+    "सात स्वरों का समूह"
+   ],
+   "explanation": "ग्वालियर, आगरा और किराना इसके उदाहरण हैं।"
+  },
+  "pa": {
+   "stem": "ਹਿੰਦੁਸਤਾਨੀ ਸੰਗੀਤ ਵਿੱਚ 'ਘਰਾਣਾ' ਕੀ ਹੈ?",
+   "options": [
+    "ਇੱਕ ਕਿਸਮ ਦਾ ਢੋਲ",
+    "ਮੰਦਰ ਦਾ ਕਮਰਾ",
+    "ਸੰਗੀਤ ਦੀ ਰਵਾਇਤ",
+    "ਸੱਤ ਸੁਰਾਂ ਦਾ ਸਮੂਹ"
+   ],
+   "explanation": "ਗਵਾਲੀਅਰ, ਆਗਰਾ ਅਤੇ ਕਿਰਾਨਾ ਇਸ ਦੀਆਂ ਮਿਸਾਲਾਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP018-X1-005",
+  "cpId": "HIS-CP-018",
+  "qlId": "HIS-018-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Gandhara and Mathura schools both made images of the Buddha.\nII. The Gandhara school shows Greek and Roman influence.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Mathura artists worked mostly in red sandstone."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. गांधार और मथुरा दोनों शैलियों में बुद्ध की मूर्तियाँ बनीं।\nII. गांधार शैली पर यूनानी और रोमन प्रभाव है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "मथुरा के कलाकार अधिकतर लाल बलुआ पत्थर पर काम करते थे।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਗੰਧਾਰ ਅਤੇ ਮਥੁਰਾ ਦੋਵਾਂ ਸ਼ੈਲੀਆਂ ਵਿੱਚ ਬੁੱਧ ਦੀਆਂ ਮੂਰਤੀਆਂ ਬਣੀਆਂ।\nII. ਗੰਧਾਰ ਸ਼ੈਲੀ ਉੱਤੇ ਯੂਨਾਨੀ ਅਤੇ ਰੋਮਨ ਅਸਰ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਮਥੁਰਾ ਦੇ ਕਲਾਕਾਰ ਵਧੇਰੇ ਕਰਕੇ ਲਾਲ ਪੱਥਰ ਉੱਤੇ ਕੰਮ ਕਰਦੇ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP018-X1-006",
+  "cpId": "HIS-CP-018",
+  "qlId": "HIS-018-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Nagara style belongs mainly to north India.\nII. A gopuram is a feature of Buddhist stupas.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "A gopuram is the gateway tower of a Dravida temple."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. नागर शैली मुख्य रूप से उत्तर भारत की है।\nII. गोपुरम बौद्ध स्तूपों की विशेषता है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "गोपुरम द्रविड़ मंदिर का प्रवेश-द्वार होता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਨਾਗਰ ਸ਼ੈਲੀ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਉੱਤਰੀ ਭਾਰਤ ਦੀ ਹੈ।\nII. ਗੋਪੁਰਮ ਬੋਧੀ ਸਤੂਪਾਂ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਗੋਪੁਰਮ ਦ੍ਰਾਵਿੜ ਮੰਦਰ ਦਾ ਉੱਚਾ ਦਰਵਾਜ਼ਾ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP019-X1-001",
+  "cpId": "HIS-CP-019",
+  "qlId": "HIS-019-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Who built the Sun Temple at Konark?",
+   "options": [
+    "Lalitaditya",
+    "Narasimhadeva I",
+    "Rajaraja I",
+    "Yashovarman"
+   ],
+   "explanation": "He was an Eastern Ganga king of the thirteenth century."
+  },
+  "hi": {
+   "stem": "कोणार्क का सूर्य मंदिर किसने बनवाया?",
+   "options": [
+    "ललितादित्य",
+    "नरसिंहदेव प्रथम",
+    "राजराज प्रथम",
+    "यशोवर्मन"
+   ],
+   "explanation": "वे तेरहवीं सदी के पूर्वी गंग राजा थे।"
+  },
+  "pa": {
+   "stem": "ਕੋਣਾਰਕ ਦਾ ਸੂਰਜ ਮੰਦਰ ਕਿਸ ਨੇ ਬਣਵਾਇਆ?",
+   "options": [
+    "ਲਲਿਤਾਦਿੱਤ",
+    "ਨਰਸਿੰਹਦੇਵ ਪਹਿਲਾ",
+    "ਰਾਜਰਾਜ ਪਹਿਲਾ",
+    "ਯਸ਼ੋਵਰਮਨ"
+   ],
+   "explanation": "ਉਹ ਤੇਰ੍ਹਵੀਂ ਸਦੀ ਦਾ ਪੂਰਬੀ ਗੰਗ ਰਾਜਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP019-X1-002",
+  "cpId": "HIS-CP-019",
+  "qlId": "HIS-019-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which king of Kashmir built the Martand Sun Temple?",
+   "options": [
+    "Jayasimha",
+    "Avantivarman",
+    "Lalitaditya",
+    "Zain-ul-Abidin"
+   ],
+   "explanation": "He belonged to the Karkota dynasty of the eighth century."
+  },
+  "hi": {
+   "stem": "कश्मीर के किस राजा ने मार्तंड सूर्य मंदिर बनवाया?",
+   "options": [
+    "जयसिंह",
+    "अवंतिवर्मन",
+    "ललितादित्य",
+    "ज़ैन-उल-आबिदीन"
+   ],
+   "explanation": "वे आठवीं सदी के कार्कोट वंश के थे।"
+  },
+  "pa": {
+   "stem": "ਕਸ਼ਮੀਰ ਦੇ ਕਿਹੜੇ ਰਾਜੇ ਨੇ ਮਾਰਤੰਡ ਸੂਰਜ ਮੰਦਰ ਬਣਵਾਇਆ?",
+   "options": [
+    "ਜੈਸਿੰਹ",
+    "ਅਵੰਤੀਵਰਮਨ",
+    "ਲਲਿਤਾਦਿੱਤ",
+    "ਜ਼ੈਨ-ਉਲ-ਆਬਿਦੀਨ"
+   ],
+   "explanation": "ਉਹ ਅੱਠਵੀਂ ਸਦੀ ਦੇ ਕਾਰਕੋਟ ਵੰਸ਼ ਦਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP019-X1-003",
+  "cpId": "HIS-CP-019",
+  "qlId": "HIS-019-QL-009",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Who wrote Rajatarangini, a history of the kings of Kashmir?",
+   "options": [
+    "Banabhatta",
+    "Bilhana",
+    "Chand Bardai",
+    "Kalhana"
+   ],
+   "explanation": "He wrote it in Sanskrit in the twelfth century."
+  },
+  "hi": {
+   "stem": "कश्मीर के राजाओं का इतिहास 'राजतरंगिणी' किसने लिखा?",
+   "options": [
+    "बाणभट्ट",
+    "बिल्हण",
+    "चंद बरदाई",
+    "कल्हण"
+   ],
+   "explanation": "उन्होंने इसे बारहवीं सदी में संस्कृत में लिखा।"
+  },
+  "pa": {
+   "stem": "ਕਸ਼ਮੀਰ ਦੇ ਰਾਜਿਆਂ ਦਾ ਇਤਿਹਾਸ 'ਰਾਜਤਰੰਗਿਣੀ' ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+   "options": [
+    "ਬਾਣਭੱਟ",
+    "ਬਿਲਹਣ",
+    "ਚੰਦ ਬਰਦਾਈ",
+    "ਕਲਹਣ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਇਹ ਬਾਰ੍ਹਵੀਂ ਸਦੀ ਵਿੱਚ ਸੰਸਕ੍ਰਿਤ ਵਿੱਚ ਲਿਖਿਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP019-X1-004",
+  "cpId": "HIS-CP-019",
+  "qlId": "HIS-019-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nI. The Palas supported Buddhism.\nII. The Khajuraho temples were built by the Palas.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "The Chandelas built the Khajuraho temples."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. पालों ने बौद्ध धर्म को संरक्षण दिया।\nII. खजुराहो के मंदिर पालों ने बनवाए।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "खजुराहो के मंदिर चंदेलों ने बनवाए।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਪਾਲਾਂ ਨੇ ਬੁੱਧ ਧਰਮ ਦੀ ਸਰਪ੍ਰਸਤੀ ਕੀਤੀ।\nII. ਖਜੁਰਾਹੋ ਦੇ ਮੰਦਰ ਪਾਲਾਂ ਨੇ ਬਣਵਾਏ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਖਜੁਰਾਹੋ ਦੇ ਮੰਦਰ ਚੰਦੇਲਾਂ ਨੇ ਬਣਵਾਏ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP021-X1-001",
+  "cpId": "HIS-CP-021",
+  "qlId": "HIS-021-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Who is linked with the Lingayat (Virashaiva) movement in Karnataka?",
+   "options": [
+    "Basavanna",
+    "Ramanuja",
+    "Chaitanya",
+    "Namdev"
+   ],
+   "explanation": "His sayings are called vachanas."
+  },
+  "hi": {
+   "stem": "कर्नाटक के लिंगायत (वीरशैव) आंदोलन से कौन जुड़े हैं?",
+   "options": [
+    "बसवन्ना",
+    "रामानुज",
+    "चैतन्य",
+    "नामदेव"
+   ],
+   "explanation": "उनके वचन 'वचन साहित्य' कहलाते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਰਨਾਟਕ ਦੀ ਲਿੰਗਾਇਤ (ਵੀਰਸ਼ੈਵ) ਲਹਿਰ ਨਾਲ ਕੌਣ ਜੁੜਿਆ ਹੈ?",
+   "options": [
+    "ਬਸਵੰਨਾ",
+    "ਰਾਮਾਨੁਜ",
+    "ਚੈਤੰਨਯ",
+    "ਨਾਮਦੇਵ"
+   ],
+   "explanation": "ਉਸ ਦੀਆਂ ਕਾਵਿ-ਸਤਰਾਂ ਨੂੰ 'ਵਚਨ' ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP021-X1-002",
+  "cpId": "HIS-CP-021",
+  "qlId": "HIS-021-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which saint spread Vaishnava bhakti in Assam and began the Sattriya tradition?",
+   "options": [
+    "Chaitanya",
+    "Tukaram",
+    "Shankaradeva",
+    "Ramananda"
+   ],
+   "explanation": "Sattriya is now a classical dance of India."
+  },
+  "hi": {
+   "stem": "असम में वैष्णव भक्ति फैलाने और सत्रिया परंपरा आरंभ करने वाले संत कौन थे?",
+   "options": [
+    "चैतन्य",
+    "तुकाराम",
+    "शंकरदेव",
+    "रामानंद"
+   ],
+   "explanation": "सत्रिया अब भारत का शास्त्रीय नृत्य है।"
+  },
+  "pa": {
+   "stem": "ਅਸਾਮ ਵਿੱਚ ਵੈਸ਼ਨਵ ਭਗਤੀ ਫੈਲਾਉਣ ਅਤੇ ਸੱਤਰੀਆ ਰਵਾਇਤ ਸ਼ੁਰੂ ਕਰਨ ਵਾਲਾ ਸੰਤ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਚੈਤੰਨਯ",
+    "ਤੁਕਾਰਾਮ",
+    "ਸ਼ੰਕਰਦੇਵ",
+    "ਰਾਮਾਨੰਦ"
+   ],
+   "explanation": "ਸੱਤਰੀਆ ਹੁਣ ਭਾਰਤ ਦਾ ਸ਼ਾਸਤਰੀ ਨਾਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP021-X1-003",
+  "cpId": "HIS-CP-021",
+  "qlId": "HIS-021-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which bhakti saint of Banaras, a leather worker, has 40 hymns in the Guru Granth Sahib?",
+   "options": [
+    "Vallabhacharya",
+    "Guru Ravidas",
+    "Surdas",
+    "Jnaneshwar"
+   ],
+   "explanation": "He dreamt of Begampura, a city without sorrow."
+  },
+  "hi": {
+   "stem": "बनारस के किस संत के, जो चमड़े का काम करते थे, 40 पद गुरु ग्रंथ साहिब में हैं?",
+   "options": [
+    "वल्लभाचार्य",
+    "गुरु रविदास",
+    "सूरदास",
+    "ज्ञानेश्वर"
+   ],
+   "explanation": "उन्होंने दुख से मुक्त नगर 'बेगमपुरा' की कल्पना की।"
+  },
+  "pa": {
+   "stem": "ਬਨਾਰਸ ਦੇ ਕਿਹੜੇ ਭਗਤ ਦੇ, ਜੋ ਚਮੜੇ ਦਾ ਕੰਮ ਕਰਦੇ ਸਨ, 40 ਸ਼ਬਦ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਵਿੱਚ ਹਨ?",
+   "options": [
+    "ਵੱਲਭਾਚਾਰੀਆ",
+    "ਗੁਰੂ ਰਵਿਦਾਸ",
+    "ਸੂਰਦਾਸ",
+    "ਗਿਆਨੇਸ਼ਵਰ"
+   ],
+   "explanation": "ਉਹਨਾਂ ਨੇ ਦੁੱਖਾਂ ਤੋਂ ਮੁਕਤ ਸ਼ਹਿਰ 'ਬੇਗਮਪੁਰਾ' ਦੀ ਗੱਲ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP021-X1-004",
+  "cpId": "HIS-CP-021",
+  "qlId": "HIS-021-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The Odia Ramayana called Jagamohana or Dandi Ramayana was written by",
+   "options": [
+    "Kamban",
+    "Krittibas Ojha",
+    "Tulsidas",
+    "Balarama Das"
+   ],
+   "explanation": "Krittibas wrote the Bengali Ramayana and Kamban the Tamil one."
+  },
+  "hi": {
+   "stem": "जगमोहन या दांडी रामायण नामक ओड़िया रामायण किसने लिखी?",
+   "options": [
+    "कंबन",
+    "कृत्तिवास ओझा",
+    "तुलसीदास",
+    "बलराम दास"
+   ],
+   "explanation": "कृत्तिवास ने बांग्ला और कंबन ने तमिल रामायण लिखी।"
+  },
+  "pa": {
+   "stem": "ਜਗਮੋਹਨ ਜਾਂ ਦਾਂਡੀ ਰਾਮਾਇਣ ਨਾਂ ਦੀ ਉੜੀਆ ਰਾਮਾਇਣ ਕਿਸ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਕੰਬਨ",
+    "ਕ੍ਰਿਤੀਵਾਸ ਓਝਾ",
+    "ਤੁਲਸੀਦਾਸ",
+    "ਬਲਰਾਮ ਦਾਸ"
+   ],
+   "explanation": "ਕ੍ਰਿਤੀਵਾਸ ਨੇ ਬੰਗਾਲੀ ਅਤੇ ਕੰਬਨ ਨੇ ਤਾਮਿਲ ਰਾਮਾਇਣ ਲਿਖੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP021-X1-005",
+  "cpId": "HIS-CP-021",
+  "qlId": "HIS-021-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "During the reign of which Sultan did Nizamuddin Auliya live in Delhi?",
+   "options": [
+    "Alauddin Khalji",
+    "Sikandar Lodi",
+    "Ibrahim Lodi",
+    "Iltutmish"
+   ],
+   "explanation": "He died in 1325, soon after Ghiyasuddin Tughlaq."
+  },
+  "hi": {
+   "stem": "निज़ामुद्दीन औलिया किस सुल्तान के शासनकाल में दिल्ली में रहते थे?",
+   "options": [
+    "अलाउद्दीन खिलजी",
+    "सिकंदर लोदी",
+    "इब्राहिम लोदी",
+    "इल्तुतमिश"
+   ],
+   "explanation": "उनका निधन 1325 में, ग़यासुद्दीन तुगलक के कुछ ही समय बाद हुआ।"
+  },
+  "pa": {
+   "stem": "ਨਿਜ਼ਾਮੁੱਦੀਨ ਔਲੀਆ ਕਿਹੜੇ ਸੁਲਤਾਨ ਦੇ ਰਾਜ ਵਿੱਚ ਦਿੱਲੀ ਵਿੱਚ ਰਹਿੰਦੇ ਸਨ?",
+   "options": [
+    "ਅਲਾਉੱਦੀਨ ਖ਼ਲਜੀ",
+    "ਸਿਕੰਦਰ ਲੋਧੀ",
+    "ਇਬਰਾਹੀਮ ਲੋਧੀ",
+    "ਇਲਤੁਤਮਿਸ਼"
+   ],
+   "explanation": "ਉਹ 1325 ਵਿੱਚ, ਗ਼ਿਆਸੁੱਦੀਨ ਤੁਗਲਕ ਤੋਂ ਛੇਤੀ ਬਾਅਦ, ਚਲਾਣਾ ਕਰ ਗਏ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP021-X1-006",
+  "cpId": "HIS-CP-021",
+  "qlId": "HIS-021-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nI. Kabir wrote the Ramcharitmanas.\nII. Mirabai was a devotee of Krishna.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Tulsidas wrote the Ramcharitmanas."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. रामचरितमानस कबीर ने लिखा।\nII. मीराबाई कृष्ण की भक्त थीं।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "रामचरितमानस तुलसीदास ने लिखा।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਰਾਮਚਰਿਤਮਾਨਸ ਕਬੀਰ ਨੇ ਲਿਖਿਆ।\nII. ਮੀਰਾਬਾਈ ਕ੍ਰਿਸ਼ਨ ਦੀ ਭਗਤ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਰਾਮਚਰਿਤਮਾਨਸ ਤੁਲਸੀਦਾਸ ਨੇ ਲਿਖਿਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP022-X1-001",
+  "cpId": "HIS-CP-022",
+  "qlId": "HIS-022-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In which princely State did the Telangana peasant revolt of 1946–51 take place?",
+   "options": [
+    "Hyderabad",
+    "Baroda",
+    "Mysore",
+    "Travancore"
+   ],
+   "explanation": "Peasants rose against landlords called deshmukhs."
+  },
+  "hi": {
+   "stem": "1946–51 का तेलंगाना किसान विद्रोह किस रियासत में हुआ?",
+   "options": [
+    "हैदराबाद",
+    "बड़ौदा",
+    "मैसूर",
+    "त्रावणकोर"
+   ],
+   "explanation": "किसान देशमुख कहलाने वाले ज़मींदारों के विरुद्ध उठे।"
+  },
+  "pa": {
+   "stem": "1946–51 ਦਾ ਤੇਲੰਗਾਨਾ ਕਿਸਾਨ ਵਿਦਰੋਹ ਕਿਹੜੀ ਰਿਆਸਤ ਵਿੱਚ ਹੋਇਆ?",
+   "options": [
+    "ਹੈਦਰਾਬਾਦ",
+    "ਬੜੌਦਾ",
+    "ਮੈਸੂਰ",
+    "ਤ੍ਰਾਵਣਕੋਰ"
+   ],
+   "explanation": "ਕਿਸਾਨ ਦੇਸ਼ਮੁਖ ਕਹਾਉਂਦੇ ਜ਼ਿਮੀਂਦਾਰਾਂ ਦੇ ਖ਼ਿਲਾਫ਼ ਉੱਠੇ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP022-X1-002",
+  "cpId": "HIS-CP-022",
+  "qlId": "HIS-022-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nI. Birsa Munda led the Ulgulan.\nII. Sidhu and Kanhu led the Santhal rebellion.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "The Santhal rebellion began in 1855 and the Ulgulan in 1899."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. उलगुलान का नेतृत्व बिरसा मुंडा ने किया।\nII. संथाल विद्रोह का नेतृत्व सिद्धू और कान्हू ने किया।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "संथाल विद्रोह 1855 में और उलगुलान 1899 में आरंभ हुआ।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਉਲਗੁਲਾਨ ਦੀ ਅਗਵਾਈ ਬਿਰਸਾ ਮੁੰਡਾ ਨੇ ਕੀਤੀ।\nII. ਸੰਥਾਲ ਵਿਦਰੋਹ ਦੀ ਅਗਵਾਈ ਸਿੱਧੂ ਅਤੇ ਕਾਨ੍ਹੂ ਨੇ ਕੀਤੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਸੰਥਾਲ ਵਿਦਰੋਹ 1855 ਵਿੱਚ ਅਤੇ ਉਲਗੁਲਾਨ 1899 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP023-X1-001",
+  "cpId": "HIS-CP-023",
+  "qlId": "HIS-023-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The Hunter Commission of 1882 looked into which subject?",
+   "options": [
+    "Police",
+    "Education",
+    "Railways",
+    "Famine"
+   ],
+   "explanation": "It paid special attention to primary schools."
+  },
+  "hi": {
+   "stem": "1882 का हंटर आयोग किस विषय पर था?",
+   "options": [
+    "पुलिस",
+    "शिक्षा",
+    "रेल",
+    "अकाल"
+   ],
+   "explanation": "इसने प्राथमिक विद्यालयों पर विशेष ध्यान दिया।"
+  },
+  "pa": {
+   "stem": "1882 ਦਾ ਹੰਟਰ ਕਮਿਸ਼ਨ ਕਿਸ ਵਿਸ਼ੇ ਬਾਰੇ ਸੀ?",
+   "options": [
+    "ਪੁਲਿਸ",
+    "ਸਿੱਖਿਆ",
+    "ਰੇਲਵੇ",
+    "ਅਕਾਲ"
+   ],
+   "explanation": "ਇਸ ਨੇ ਪ੍ਰਾਇਮਰੀ ਸਕੂਲਾਂ ਉੱਤੇ ਖ਼ਾਸ ਧਿਆਨ ਦਿੱਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP023-X1-002",
+  "cpId": "HIS-CP-023",
+  "qlId": "HIS-023-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which newspaper did Bipin Chandra Pal start in 1906 to spread Swadeshi ideas, with Aurobindo Ghosh also as editor?",
+   "options": [
+    "Bande Mataram",
+    "Al-Hilal",
+    "Kesari",
+    "Young India"
+   ],
+   "explanation": "Kesari was Tilak's, Al-Hilal was Maulana Azad's and Young India was edited by Gandhi."
+  },
+  "hi": {
+   "stem": "स्वदेशी विचार फैलाने के लिए बिपिन चंद्र पाल ने 1906 में कौन-सा अख़बार आरंभ किया, जिसका संपादन अरविंद घोष ने भी किया?",
+   "options": [
+    "वंदे मातरम्",
+    "अल-हिलाल",
+    "केसरी",
+    "यंग इंडिया"
+   ],
+   "explanation": "केसरी तिलक का, अल-हिलाल मौलाना आज़ाद का था और यंग इंडिया का संपादन गांधी ने किया।"
+  },
+  "pa": {
+   "stem": "ਸਵਦੇਸ਼ੀ ਵਿਚਾਰ ਫੈਲਾਉਣ ਲਈ ਬਿਪਿਨ ਚੰਦਰ ਪਾਲ ਨੇ 1906 ਵਿੱਚ ਕਿਹੜਾ ਅਖ਼ਬਾਰ ਸ਼ੁਰੂ ਕੀਤਾ, ਜਿਸ ਦਾ ਸੰਪਾਦਨ ਅਰਵਿੰਦੋ ਘੋਸ਼ ਨੇ ਵੀ ਕੀਤਾ?",
+   "options": [
+    "ਬੰਦੇ ਮਾਤਰਮ",
+    "ਅਲ-ਹਿਲਾਲ",
+    "ਕੇਸਰੀ",
+    "ਯੰਗ ਇੰਡੀਆ"
+   ],
+   "explanation": "ਕੇਸਰੀ ਤਿਲਕ ਦਾ ਅਤੇ ਅਲ-ਹਿਲਾਲ ਮੌਲਾਨਾ ਆਜ਼ਾਦ ਦਾ ਸੀ। ਯੰਗ ਇੰਡੀਆ ਦਾ ਸੰਪਾਦਨ ਗਾਂਧੀ ਨੇ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP023-X1-003",
+  "cpId": "HIS-CP-023",
+  "qlId": "HIS-023-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which pair of newspaper and editor is NOT correctly matched?",
+   "options": [
+    "Kesari — Maulana Azad",
+    "Commonweal — Annie Besant",
+    "Young India — Mahatma Gandhi",
+    "Bengal Gazette — James Augustus Hicky"
+   ],
+   "explanation": "Bal Gangadhar Tilak started Kesari."
+  },
+  "hi": {
+   "stem": "समाचार-पत्र और संपादक का कौन-सा जोड़ा सही नहीं है?",
+   "options": [
+    "केसरी — मौलाना आज़ाद",
+    "कॉमनवील — एनी बेसेंट",
+    "यंग इंडिया — महात्मा गांधी",
+    "बंगाल गजट — जेम्स ऑगस्टस हिकी"
+   ],
+   "explanation": "केसरी बाल गंगाधर तिलक ने आरंभ किया।"
+  },
+  "pa": {
+   "stem": "ਅਖ਼ਬਾਰ ਅਤੇ ਸੰਪਾਦਕ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਕੇਸਰੀ — ਮੌਲਾਨਾ ਆਜ਼ਾਦ",
+    "ਕਾਮਨਵੀਲ — ਐਨੀ ਬੇਸੈਂਟ",
+    "ਯੰਗ ਇੰਡੀਆ — ਮਹਾਤਮਾ ਗਾਂਧੀ",
+    "ਬੰਗਾਲ ਗਜ਼ਟ — ਜੇਮਜ਼ ਅਗਸਟਸ ਹਿੱਕੀ"
+   ],
+   "explanation": "ਕੇਸਰੀ ਬਾਲ ਗੰਗਾਧਰ ਤਿਲਕ ਨੇ ਸ਼ੁਰੂ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP023-X1-004",
+  "cpId": "HIS-CP-023",
+  "qlId": "HIS-023-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nI. Wood's Dispatch of 1854 dealt with education.\nII. Lord Ripon passed the Vernacular Press Act.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Lord Lytton passed it in 1878. Lord Ripon repealed it."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. 1854 का वुड डिस्पैच शिक्षा के बारे में था।\nII. वर्नाक्यूलर प्रेस एक्ट लॉर्ड रिपन ने पारित किया।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "इसे 1878 में लॉर्ड लिटन ने पारित किया। लॉर्ड रिपन ने इसे रद्द किया।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. 1854 ਦਾ ਵੁੱਡ ਡਿਸਪੈਚ ਸਿੱਖਿਆ ਬਾਰੇ ਸੀ।\nII. ਵਰਨੈਕੂਲਰ ਪ੍ਰੈੱਸ ਐਕਟ ਲਾਰਡ ਰਿਪਨ ਨੇ ਪਾਸ ਕੀਤਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਇਹ 1878 ਵਿੱਚ ਲਾਰਡ ਲਿਟਨ ਨੇ ਪਾਸ ਕੀਤਾ। ਲਾਰਡ ਰਿਪਨ ਨੇ ਇਸ ਨੂੰ ਰੱਦ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP024-X1-001",
+  "cpId": "HIS-CP-024",
+  "qlId": "HIS-024-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which woman of the Chittagong revolutionary group led the attack on the Pahartali European Club in 1932?",
+   "options": [
+    "Bina Das",
+    "Durga Bhabhi",
+    "Kalpana Datta",
+    "Pritilata Waddedar"
+   ],
+   "explanation": "She escaped arrest but lost her life."
+  },
+  "hi": {
+   "stem": "चटगाँव के क्रांतिकारी दल की किस महिला ने 1932 में पहाड़तली यूरोपियन क्लब पर हमले का नेतृत्व किया?",
+   "options": [
+    "बीना दास",
+    "दुर्गा भाभी",
+    "कल्पना दत्त",
+    "प्रीतिलता वाद्देदार"
+   ],
+   "explanation": "वे गिरफ़्तारी से बचीं, पर उनकी जान चली गई।"
+  },
+  "pa": {
+   "stem": "ਚਟਗਾਂਵ ਦੇ ਇਨਕਲਾਬੀ ਦਲ ਦੀ ਕਿਹੜੀ ਔਰਤ ਨੇ 1932 ਵਿੱਚ ਪਹਾੜਤਲੀ ਯੂਰਪੀਅਨ ਕਲੱਬ ਉੱਤੇ ਹਮਲੇ ਦੀ ਅਗਵਾਈ ਕੀਤੀ?",
+   "options": [
+    "ਬੀਨਾ ਦਾਸ",
+    "ਦੁਰਗਾ ਭਾਬੀ",
+    "ਕਲਪਨਾ ਦੱਤ",
+    "ਪ੍ਰੀਤੀਲਤਾ ਵਾਦੇਦਾਰ"
+   ],
+   "explanation": "ਉਹ ਗ੍ਰਿਫ਼ਤਾਰੀ ਤੋਂ ਬਚੀ, ਪਰ ਉਸ ਦੀ ਜਾਨ ਚਲੀ ਗਈ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP024-X1-002",
+  "cpId": "HIS-CP-024",
+  "qlId": "HIS-024-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Who gave the slogan 'Inquilab Zindabad' wide fame by raising it in the Central Assembly in 1929?",
+   "options": [
+    "V. D. Savarkar",
+    "Khudiram Bose",
+    "Bhagat Singh",
+    "Udham Singh"
+   ],
+   "explanation": "He and Batukeshwar Dutt threw harmless bombs there. Hasrat Mohani had coined the slogan."
+  },
+  "hi": {
+   "stem": "1929 में केंद्रीय असेंबली में 'इंक़लाब ज़िंदाबाद' का नारा लगाकर इसे प्रसिद्ध किसने किया?",
+   "options": [
+    "वी. डी. सावरकर",
+    "खुदीराम बोस",
+    "भगत सिंह",
+    "ऊधम सिंह"
+   ],
+   "explanation": "उन्होंने और बटुकेश्वर दत्त ने वहाँ हानिरहित बम फेंके। नारा हसरत मोहानी ने गढ़ा था।"
+  },
+  "pa": {
+   "stem": "1929 ਵਿੱਚ ਕੇਂਦਰੀ ਅਸੈਂਬਲੀ ਵਿੱਚ 'ਇਨਕਲਾਬ ਜ਼ਿੰਦਾਬਾਦ' ਦਾ ਨਾਅਰਾ ਲਾ ਕੇ ਇਸ ਨੂੰ ਮਸ਼ਹੂਰ ਕਿਸ ਨੇ ਕੀਤਾ?",
+   "options": [
+    "ਵੀ. ਡੀ. ਸਾਵਰਕਰ",
+    "ਖੁਦੀਰਾਮ ਬੋਸ",
+    "ਭਗਤ ਸਿੰਘ",
+    "ਊਧਮ ਸਿੰਘ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਅਤੇ ਬਟੁਕੇਸ਼ਵਰ ਦੱਤ ਨੇ ਉੱਥੇ ਬੇਨੁਕਸਾਨ ਬੰਬ ਸੁੱਟੇ। ਇਹ ਨਾਅਰਾ ਹਸਰਤ ਮੋਹਾਨੀ ਨੇ ਘੜਿਆ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP024-X1-003",
+  "cpId": "HIS-CP-024",
+  "qlId": "HIS-024-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Where was the Azad Hind government formed by Subhas Chandra Bose in October 1943?",
+   "options": [
+    "Tokyo",
+    "Singapore",
+    "Rangoon",
+    "Berlin"
+   ],
+   "explanation": "Rash Behari Bose had handed over the Indian Independence League to him."
+  },
+  "hi": {
+   "stem": "अक्टूबर 1943 में सुभाष चंद्र बोस ने आज़ाद हिंद सरकार कहाँ बनाई?",
+   "options": [
+    "टोक्यो",
+    "सिंगापुर",
+    "रंगून",
+    "बर्लिन"
+   ],
+   "explanation": "रास बिहारी बोस ने इंडियन इंडिपेंडेंस लीग उन्हें सौंप दी थी।"
+  },
+  "pa": {
+   "stem": "ਅਕਤੂਬਰ 1943 ਵਿੱਚ ਸੁਭਾਸ਼ ਚੰਦਰ ਬੋਸ ਨੇ ਆਜ਼ਾਦ ਹਿੰਦ ਸਰਕਾਰ ਕਿੱਥੇ ਬਣਾਈ?",
+   "options": [
+    "ਟੋਕੀਓ",
+    "ਸਿੰਗਾਪੁਰ",
+    "ਰੰਗੂਨ",
+    "ਬਰਲਿਨ"
+   ],
+   "explanation": "ਰਾਸ ਬਿਹਾਰੀ ਬੋਸ ਨੇ ਇੰਡੀਅਨ ਇੰਡੀਪੈਂਡੈਂਸ ਲੀਗ ਉਸ ਨੂੰ ਸੌਂਪ ਦਿੱਤੀ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "HIS-CP024-X1-004",
+  "cpId": "HIS-CP-024",
+  "qlId": "HIS-024-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nI. Chandrashekhar Azad founded the Forward Bloc.\nII. Subhas Chandra Bose formed the Azad Hind government in Singapore.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "I only",
+    "II only",
+    "Both I and II",
+    "Neither I nor II"
+   ],
+   "explanation": "Subhas Chandra Bose founded the Forward Bloc in 1939."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nI. फ़ॉरवर्ड ब्लॉक की स्थापना चंद्रशेखर आज़ाद ने की।\nII. सुभाष चंद्र बोस ने सिंगापुर में आज़ाद हिंद सरकार बनाई।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल I",
+    "केवल II",
+    "I और II दोनों",
+    "न तो I, न II"
+   ],
+   "explanation": "फ़ॉरवर्ड ब्लॉक की स्थापना 1939 में सुभाष चंद्र बोस ने की।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਫ਼ਾਰਵਰਡ ਬਲਾਕ ਦੀ ਸਥਾਪਨਾ ਚੰਦਰਸ਼ੇਖਰ ਆਜ਼ਾਦ ਨੇ ਕੀਤੀ।\nII. ਸੁਭਾਸ਼ ਚੰਦਰ ਬੋਸ ਨੇ ਸਿੰਗਾਪੁਰ ਵਿੱਚ ਆਜ਼ਾਦ ਹਿੰਦ ਸਰਕਾਰ ਬਣਾਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ I",
+    "ਸਿਰਫ਼ II",
+    "I ਅਤੇ II ਦੋਵੇਂ",
+    "ਨਾ I, ਨਾ II"
+   ],
+   "explanation": "ਫ਼ਾਰਵਰਡ ਬਲਾਕ ਦੀ ਸਥਾਪਨਾ 1939 ਵਿੱਚ ਸੁਭਾਸ਼ ਚੰਦਰ ਬੋਸ ਨੇ ਕੀਤੀ।"
+  }
+ }
+]
