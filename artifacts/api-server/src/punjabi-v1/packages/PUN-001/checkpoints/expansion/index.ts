@@ -1,3 +1,4 @@
+import {modifierSets} from "../CP005/application";
 import {createRng} from "../../../../core/deterministic-rng";
 import {semanticHash} from "../../../../core/semantic-hash";
 import type {PunjabiQuestionFamilyDefinition} from "../../../../core/types";
@@ -21,7 +22,7 @@ const spelling:PracticeSet={
   }),
 };
 
-export const practiceSets:readonly PracticeSet[]=[spelling,...authoredSets];
+export const practiceSets:readonly PracticeSet[]=[spelling,...authoredSets,...modifierSets];
 export const extraCapacity=practiceSets.reduce((n,s)=>n+s.rows.length,0);
 export const practiceSourceStatus="REVIEW_PENDING" as const;
 
@@ -49,9 +50,12 @@ function buildFamily(set:PracticeSet):PunjabiQuestionFamilyDefinition {
   };
 }
 
-const additions=new Map(practiceSets.map(set=>[set.cp,buildFamily(set)] as const));
+const additions=new Map<string,PunjabiQuestionFamilyDefinition[]>();
+for(const set of practiceSets){
+  additions.set(set.cp,[...(additions.get(set.cp)??[]),buildFamily(set)]);
+}
 export function addedFamilies(cp:string):readonly PunjabiQuestionFamilyDefinition[]{
   const family=additions.get(cp);
-  return family?[family]:[];
+  return family??[];
 }
 export const extraLimits=new Map(practiceSets.map(s=>[`PUN-001-${s.cp}-${s.familyId}`,s.rows.length] as const));

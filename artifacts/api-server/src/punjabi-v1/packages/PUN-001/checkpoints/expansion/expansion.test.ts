@@ -7,9 +7,9 @@ import {languageV1Pun001QuestionStudioAdapterV1 as adapter,PUN_001_PACKAGE_V1 as
 
 test("practice IDs, prompts, options and positions are consistent",()=>{
  const stems=new Set<string>(),ids=new Set<string>(),sources=new Set<string>();
- assert.equal(extraCapacity,231);
+ assert.equal(extraCapacity,471);
  for(const set of practiceSets){
-  const f=addedFamilies(set.cp)[0]!;
+  const f=addedFamilies(set.cp).find(x=>x.familyId===set.familyId)!;
   const counts=[0,0,0,0];
   for(const [i,[id,stem,answer,a,b,c,note]] of set.rows.entries()){
    const q=f.generate(i+1,set.difficulty);
@@ -49,9 +49,9 @@ test("context set exactly complements existing spelling coverage",()=>{
 });
 test("counts include the registered supplement",()=>{
  const m=pkg.metadata as Record<string,unknown>;
- assert.equal(m.questionFamilyCount,353);
- assert.equal(m.atomicAuthorityCount,9371);
- assert.equal(m.aggregateSemanticCapacity,7976108095433);
+ assert.equal(m.questionFamilyCount,365);
+ assert.equal(m.atomicAuthorityCount,9711);
+ assert.equal(m.aggregateSemanticCapacity,7976108189223);
 });
 for(const set of practiceSets){
  const selector=`PUN-001-${set.cp}-${set.familyId}`;

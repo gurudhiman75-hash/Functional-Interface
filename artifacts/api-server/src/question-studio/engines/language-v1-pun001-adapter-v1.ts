@@ -11,7 +11,7 @@ import { CP001_FAMILIES, CP001_ADDED_CAPACITY, CP001_ADDED_WORDS, getCP001Breadt
 import { CP002_FAMILIES, CP002_LIMITS, getCP002BreadthReport, balancedDiagnosisSeed } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP002";
 import { CP003_FAMILIES, cp003RetryStride, getCP003BreadthReport, contextCount, contextCapacity } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP003";
 import { CP004_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP004";
-import { CP005_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP005";
+import { CP005_FAMILIES, getCP005BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP005";
 import { CP006_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP006";
 import { CP007_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP007";
 import { CP008_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP008";
@@ -89,8 +89,9 @@ const reading = getCP014BreadthReport();
 // Frozen totals for the checkpoints whose corpora have not changed since closure.
 // F08 is registered separately through expansion, including its 123 contexts.
 const spelling = getCP002BreadthReport();
-const FIXED_AUTHORITIES = 3024 - 375 + contextCount;
-const FIXED_CAPACITY = 9755410957 - 9731687658 + contextCapacity;
+const modifiers = getCP005BreadthReport();
+const FIXED_AUTHORITIES = 3024 - 375 - 261 + modifiers.totalAtomicAuthorities + contextCount;
+const FIXED_CAPACITY = 9755410957 - 9731687658 - 100333 + modifiers.totalSemanticCapacity + contextCapacity;
 const finiteSelectors = new Set<string>([
   ...CP015_BATCH_LIMITS.keys(), ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...CP018_BATCH_LIMITS.keys(), ...CP019_BATCH_LIMITS.keys(), ...capacities.keys(),
 ]);
