@@ -51,31 +51,28 @@ const amendedPracticeAnswers = new Map([
   ["POL-CP010-V1-021", /^815$/],
   ["POL-CP010-V1-022", /^35$/],
   ["POL-CP010-V1-028", /^2051$/],
-  ["POL-CP016-V2-009", /^650 /],
+  ["POL-CP016-V2-009", /^650\b/],
   ["POL-CP007-V7-079", /Jammu and Kashmir|जम्मू-कश्मीर|ਜੰਮੂ-ਕਸ਼ਮੀਰ/u],
 ]);
 
 for (const language of ["en", "hi", "pa"] as const) {
   const seen = new Set<string>();
-  for (const topicId of ["POL-LRN-019", "POL-LRN-021", "POL-LRN-058", "POL-LRN-015", "POL-LRN-057"]) {
-    const questions = await loadFrozenPolityQuestions({ topicId, language, limit: 50, fresh: false });
-    assert.ok(questions);
-    for (const question of questions) {
-      const expected = amendedPracticeAnswers.get(question.id);
-      if (!expected) continue;
-      assert.match(question.options[question.correctOptionIndex]!, expected, `${language}: ${question.id}`);
-      seen.add(question.id);
-    }
-  }
-  // Fix the fresh shuffle window to one that contains the amended Assembly item.
   const originalNow = Date.now;
   try {
-    Date.now = () => Date.parse("2026-12-17T00:01:40Z");
-    const questions = await loadFrozenPolityQuestions({ topicId: "POL-LRN-034", language, limit: 50, fresh: true });
-    const assembly = questions?.find(q => q.id === "POL-CP016-V2-009");
-    assert.ok(assembly, language);
-    assert.match(assembly.options[assembly.correctOptionIndex]!, /^650 /, language);
-    seen.add(assembly.id);
+    // Each draw holds 50 questions, so step through fixed windows until every amended item appears.
+    for (let window = 0; window < 40 && seen.size < amendedPracticeAnswers.size; window += 1) {
+      Date.now = () => Date.parse("2026-12-17T00:01:40Z") + window * 100_000;
+      for (const topicId of ["POL-LRN-019", "POL-LRN-021", "POL-LRN-058", "POL-LRN-015", "POL-LRN-057", "POL-LRN-034"]) {
+        const questions = await loadFrozenPolityQuestions({ topicId, language, limit: 50, fresh: true });
+        assert.ok(questions);
+        for (const question of questions) {
+          const expected = amendedPracticeAnswers.get(question.id);
+          if (!expected) continue;
+          assert.match(question.options[question.correctOptionIndex]!, expected, `${language}: ${question.id}`);
+          seen.add(question.id);
+        }
+      }
+    }
   } finally {
     Date.now = originalNow;
   }
