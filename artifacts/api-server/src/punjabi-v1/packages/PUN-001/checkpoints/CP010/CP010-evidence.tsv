@@ -1,7 +1,7 @@
 ID	word	intended sense	code	source	link	locator	evidence / human review pending
-OW-R001	ਕ੍ਰਿਤਘਣ	ਜੋ ਕੀਤੇ ਉਪਕਾਰ ਨੂੰ ਨਾ ਮੰਨੇ	D	Historical corpus	CP010-SOURCES.md	OWS-006,OWS-077,OW-A004	external check pending
+OW-R001	ਕ੍ਰਿਤਘਣ	ਜੋ ਕੀਤੇ ਉਪਕਾਰ ਨੂੰ ਨਾ ਮੰਨੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਕ੍ਰਿਤਘਣ / extracted row 198	secondary corroboration, variant alongside ਅਕਿਰਤਘਣ
 OW-R002	ਅਗਾਂਹਵਧੂ	ਜੋ ਨਵੇਂ ਅਤੇ ਉੱਨਤੀਸ਼ੀਲ ਵਿਚਾਰਾਂ ਦਾ ਧਾਰਨੀ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਅਗਾਂਹਵਧੂ / extracted row 265	secondary corroboration
-OW-R003	ਅਟੱਲ	ਜੋ ਕਿਸੇ ਵੀ ਹਾਲਤ ਵਿੱਚ ਟਲ ਜਾਂ ਬਦਲ ਨਾ ਸਕੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਅਟੱਲ / extracted row 676	secondary corroboration
+OW-R003	ਅਟੱਲ	ਜੋ ਕਿਸੇ ਵੀ ਹਾਲਤ ਵਿੱਚ ਟਲ ਜਾਂ ਬਦਲ ਨਾ ਸਕੇ	U	ਪੰਜਾਬੀ ਕੋਸ਼ ਜਿਲਦ ਪਹਿਲੀ	https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%9F%E0%A9%B1%E0%A8%B2	ਅਟੱਲ	dictionary sense
 OW-R004	ਅਬਿਨਾਸੀ	ਜੋ ਕਦੇ ਨਸ਼ਟ ਨਾ ਹੋਵੇ	U	ਗੁਰੁਸ਼ਬਦ ਰਤਨਾਕਾਰ ਮਹਾਨ ਕੋਸ਼	https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%AC%E0%A8%BF%E0%A8%A8%E0%A8%BE%E0%A8%B8%E0%A9%80	ਅਬਿਨਾਸੀ	dictionary sense
 OW-R005	ਅਲਪਭਾਸ਼ੀ	ਜੋ ਬਹੁਤ ਘੱਟ ਬੋਲਦਾ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-017,OWS-068,OWS-102,OWS-187,OW-A006	external check pending
 OW-R006	ਆਸਤਿਕ	ਜੋ ਰੱਬ ਦੀ ਹੋਂਦ ਨੂੰ ਮੰਨਦਾ ਹੋਵੇ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%86%E0%A8%B8%E0%A8%A4%E0%A8%BF%E0%A8%95	ਆਸਤਿਕ	dictionary sense
@@ -14,22 +14,22 @@ OW-R012	ਸਤਿਆਵਾਦੀ	ਜੋ ਹਮੇਸ਼ਾ ਸੱਚ ਬੋਲ�
 OW-R013	ਸਦਾਚਾਰੀ	ਜਿਸ ਦਾ ਆਚਰਨ ਚੰਗਾ ਹੋਵੇ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 58, entry 13	textbook sense
 OW-R014	ਸਰਬ-ਸਾਂਝਾ	ਜੋ ਸਭ ਲਈ ਸਾਂਝਾ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-144	external check pending
 OW-R015	ਸਵੈ-ਸੇਵਕ	ਜੋ ਆਪਣੀ ਇੱਛਾ ਨਾਲ ਬਿਨਾਂ ਕਿਸੇ ਮਜਬੂਰੀ ਦੇ ਸੇਵਾ ਕਰੇ	D	Historical corpus	CP010-SOURCES.md	OWS-022	external check pending
-OW-R016	ਸੂਰਬੀਰ	ਰਣਭੂਮੀ ਵਿੱਚ ਅਦੁੱਤੀ ਵੀਰਤਾ ਵਿਖਾਉਣ ਵਾਲਾ ਜੋਧਾ	D	Historical corpus	CP010-SOURCES.md	OWS-178	external check pending
+OW-R016	ਸੂਰਬੀਰ	ਰਣਭੂਮੀ ਵਿੱਚ ਅਦੁੱਤੀ ਵੀਰਤਾ ਵਿਖਾਉਣ ਵਾਲਾ ਜੋਧਾ	E	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%82%E0%A8%B0%E0%A8%AC%E0%A9%80%E0%A8%B0	ਸੂਰਬੀਰ	indexed definition, page recheck pending
 OW-R017	ਕੰਜੂਸ	ਜੋ ਲੋੜ ਪੈਣ ’ਤੇ ਵੀ ਪੈਸੇ ਖ਼ਰਚਣ ਤੋਂ ਸੰਕੋਚ ਕਰੇ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 60, entry 51	textbook sense
-OW-R018	ਕੱਟੜਪੰਥੀ	ਜੋ ਆਪਣੇ ਮੱਤ ਤੋਂ ਬਿਨਾਂ ਹੋਰ ਕਿਸੇ ਵਿਚਾਰ ਨੂੰ ਪ੍ਰਵਾਨ ਨਾ ਕਰੇ	D	Historical corpus	CP010-SOURCES.md	OWS-111	external check pending
-OW-R019	ਕਪਟੀ	ਦੂਸਰਿਆਂ ਨੂੰ ਧੋਖਾ ਦੇ ਕੇ ਠੱਗਣ ਵਾਲਾ ਚਲਾਕ ਆਦਮੀ	D	Historical corpus	CP010-SOURCES.md	OWS-183	external check pending
+OW-R018	ਕੱਟੜਪੰਥੀ	ਜੋ ਆਪਣੇ ਮੱਤ ਤੋਂ ਬਿਨਾਂ ਹੋਰ ਕਿਸੇ ਵਿਚਾਰ ਨੂੰ ਪ੍ਰਵਾਨ ਨਾ ਕਰੇ	W	Punjabi WordNet via TransLiteral	https://www.transliteral.org/dictionary/%E0%A8%95%E0%A9%B1%E0%A8%9F%E0%A9%9C%E0%A8%AA%E0%A9%B0%E0%A8%A5%E0%A9%80/word	ਕੱਟੜਪੰਥੀ	lexical sense
+OW-R019	ਕਪਟੀ	ਦੂਸਰਿਆਂ ਨੂੰ ਧੋਖਾ ਦੇ ਕੇ ਠੱਗਣ ਵਾਲਾ ਚਲਾਕ ਆਦਮੀ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%95%E0%A8%AA%E0%A8%9F%E0%A9%80	ਕਪਟੀ	dictionary sense
 OW-R020	ਕਿਫ਼ਾਇਤੀ	ਹਿਸਾਬ-ਕਿਤਾਬ ਅਤੇ ਸੰਜਮ ਨਾਲ ਖ਼ਰਚ ਕਰਨ ਵਾਲਾ	D	Historical corpus	CP010-SOURCES.md	OWS-137	external check pending
-OW-R021	ਕ੍ਰਿਤੱਗ	ਜੋ ਕੀਤੇ ਉਪਕਾਰ ਨੂੰ ਮੰਨੇ	D	Historical corpus	CP010-SOURCES.md	OWS-005,OWS-078,OW-A005	external check pending
+OW-R021	ਕ੍ਰਿਤੱਗ	ਜੋ ਕੀਤੇ ਉਪਕਾਰ ਨੂੰ ਮੰਨੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਕ੍ਰਿਤੱਗ / extracted row 197	secondary corroboration
 OW-R022	ਖ਼ੁਦਗਰਜ਼	ਜੋ ਕੇਵਲ ਆਪਣੇ ਸਵਾਰਥ ਦੀ ਹੀ ਸੋਚੇ	D	Historical corpus	CP010-SOURCES.md	OWS-113,OWS-143	external check pending
 OW-R023	ਗੱਪੀ	ਝੂਠੀਆਂ ਅਤੇ ਅਣਹੋਣੀਆਂ ਗੱਲਾਂ ਜੋੜ ਕੇ ਸੁਣਾਉਣ ਵਾਲਾ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A9%B1%E0%A8%AA%E0%A9%80	ਗੱਪੀ	dictionary sense
 OW-R024	ਚੁਗ਼ਲਖ਼ੋਰ	ਇੱਕ ਦੀ ਗੱਲ ਦੂਜੇ ਕੋਲ ਲਾ ਕੇ ਲੜਾਈ ਕਰਵਾਉਣ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਚੁਗ਼ਲਖ਼ੋਰ / extracted row 621	secondary corroboration
 OW-R025	ਦਕੀਆਨੂਸੀ	ਜੋ ਪੁਰਾਣੇ ਅਤੇ ਰੂੜ੍ਹੀਵਾਦੀ ਖ਼ਿਆਲਾਂ ਵਿੱਚ ਬੱਝਾ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-108	external check pending
-OW-R026	ਦਿਆਲੂ	ਜਿਸ ਦੇ ਦਿਲ ਵਿੱਚ ਦਇਆ ਅਤੇ ਤਰਸ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-132	external check pending
-OW-R027	ਦੁਰਾਚਾਰੀ	ਜਿਸ ਦਾ ਆਚਰਨ ਮਾੜਾ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-162	external check pending
+OW-R026	ਦਿਆਲੂ	ਜਿਸ ਦੇ ਦਿਲ ਵਿੱਚ ਦਇਆ ਅਤੇ ਤਰਸ ਹੋਵੇ	W	Punjabi WordNet via TransLiteral	https://www.transliteral.org/dictionary/%E0%A8%A6%E0%A8%BF%E0%A8%86%E0%A8%B2%E0%A9%82/word	ਦਿਆਲੂ	lexical sense
+OW-R027	ਦੁਰਾਚਾਰੀ	ਜਿਸ ਦਾ ਆਚਰਨ ਮਾੜਾ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਦੁਰਾਚਾਰੀ / extracted row 255	secondary corroboration
 OW-R028	ਦੇਸ਼-ਧ੍ਰੋਹੀ	ਜੋ ਆਪਣੇ ਦੇਸ਼ ਨਾਲ ਗ਼ੱਦਾਰੀ ਜਾਂ ਧ੍ਰੋਹ ਕਰੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਦੇਸ਼-ਧ੍ਰੋਹੀ / extracted row 606	secondary corroboration
 OW-R029	ਦੇਸ਼-ਭਗਤ	ਆਪਣੀ ਮਾਤ-ਭੂਮੀ ਨੂੰ ਦਿਲੋਂ ਪਿਆਰ ਕਰਨ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਦੇਸ਼-ਭਗਤ / extracted row 605	secondary corroboration
 OW-R030	ਨਕਲਚੀ	ਜੋ ਦੂਸਰਿਆਂ ਦੀ ਨਕਲ ਕਰਦਾ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਨਕਲਚੀ / extracted row 725	secondary corroboration
-OW-R031	ਨਾਸਤਿਕ	ਜੋ ਰੱਬ ਦੀ ਹੋਂਦ ਨੂੰ ਨਾ ਮੰਨਦਾ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-002,OWS-159,OW-A002	external check pending
+OW-R031	ਨਾਸਤਿਕ	ਜੋ ਰੱਬ ਦੀ ਹੋਂਦ ਨੂੰ ਨਾ ਮੰਨਦਾ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਨਾਸਤਿਕ / extracted row 129	secondary corroboration
 OW-R032	ਨਿਡਰ	ਜੋ ਕਿਸੇ ਤੋਂ ਨਾ ਡਰੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਨਿਡਰ / extracted row 260	secondary corroboration
 OW-R033	ਨਿਰਸੰਕੋਚ	ਜਿਸ ਨੂੰ ਆਪਣੇ ਕੰਮ ਜਾਂ ਵਿਚਾਰ ਵਿੱਚ ਕੋਈ ਝਿਜਕ ਨਾ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-180	external check pending
 OW-R034	ਨਿਰਛਲ	ਜਿਸ ਦੇ ਮਨ ਵਿੱਚ ਕੋਈ ਕਪਟ, ਛਲ ਜਾਂ ਫ਼ਰੇਬ ਨਾ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-182	external check pending
@@ -39,13 +39,13 @@ OW-R037	ਨਿਰਲੇਪ	ਸੰਸਾਰਕ ਮੋਹ-ਮਾਇਆ ਅਤੇ �
 OW-R038	ਪੱਖਪਾਤੀ	ਕਿਸੇ ਖ਼ਾਸ ਧਿਰ ਜਾਂ ਵਿਅਕਤੀ ਦੀ ਅੰਨ੍ਹੀ ਹਮਾਇਤ ਕਰਨ ਵਾਲਾ	D	Historical corpus	CP010-SOURCES.md	OWS-170	external check pending
 OW-R039	ਪਰਉਪਕਾਰੀ	ਜੋ ਦੂਜਿਆਂ ਦੀ ਭਲਾਈ ਲਈ ਕੰਮ ਕਰੇ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 59, entry 48	textbook sense
 OW-R040	ਫ਼ਜ਼ੂਲਖ਼ਰਚ	ਜੋ ਲੋੜ ਤੋਂ ਵੱਧ ਬੇਲੋੜਾ ਖ਼ਰਚ ਕਰਦਾ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-042,OWS-136	external check pending
-OW-R041	ਭਗੌੜਾ	ਜੰਗ ਦੇ ਮੈਦਾਨ ਵਿੱਚੋਂ ਡਰ ਕੇ ਭੱਜ ਜਾਣ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਭਗੌੜਾ / extracted row 628	secondary corroboration
+OW-R041	ਭਗੌੜਾ	ਜੰਗ ਦੇ ਮੈਦਾਨ ਵਿੱਚੋਂ ਡਰ ਕੇ ਭੱਜ ਜਾਣ ਵਾਲਾ	E	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A8%97%E0%A9%8C%E0%A9%9C%E0%A8%BE	ਭਗੌੜਾ	indexed definition, page recheck pending
 OW-R042	ਰਾਜ਼ਦਾਰ	ਕਿਸੇ ਮਿੱਤਰ ਦਾ ਭੇਤ ਗੁਪਤ ਰੱਖਣ ਵਾਲਾ ਵਿਸ਼ਵਾਸੀ ਸਾਥੀ	D	Historical corpus	CP010-SOURCES.md	OWS-185	external check pending
-OW-R043	ਵਾਚਾਲ	ਜੋ ਬਹੁਤ ਜ਼ਿਆਦਾ ਬੋਲਦਾ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-018,OWS-067,OWS-101,OWS-186,OW-A007	external check pending
+OW-R043	ਵਾਚਾਲ	ਜੋ ਬਹੁਤ ਜ਼ਿਆਦਾ ਬੋਲਦਾ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਵਾਚਾਲ / extracted row 261	secondary corroboration
 OW-R044	ਵਿਸ਼ਵਾਸਪਾਤਰ	ਜਿਸ ਵਿਅਕਤੀ ਉੱਤੇ ਪੂਰਾ ਯਕੀਨ ਜਾਂ ਵਿਸ਼ਵਾਸ ਕੀਤਾ ਜਾ ਸਕੇ	D	Historical corpus	CP010-SOURCES.md	OWS-026	external check pending
 OW-R045	ਸਵੈ-ਜੀਵਨੀ	ਆਪਣੇ ਜੀਵਨ ਬਾਰੇ ਆਪ ਲਿਖੀ ਹੋਈ ਜੀਵਨੀ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਸਵੈ-ਜੀਵਨੀ / extracted row 407	secondary corroboration
-OW-R046	ਹੱਥ-ਲਿਖਤ	ਹੱਥ ਨਾਲ ਲਿਖੀ ਹੋਈ ਪੋਥੀ ਜਾਂ ਰਚਨਾ	D	Historical corpus	CP010-SOURCES.md	OWS-197	external check pending
-OW-R047	ਖਰੜਾ	ਕਿਤਾਬ ਛਾਪਣ ਤੋਂ ਪਹਿਲਾਂ ਲੇਖਕ ਵੱਲੋਂ ਤਿਆਰ ਕੱਚੀ ਲਿਖਤ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਖਰੜਾ / extracted row 406	secondary corroboration
+OW-R046	ਹੱਥ-ਲਿਖਤ	ਕਲਮ ਨਾਲ ਲਿਖੀ ਹੋਈ ਪੋਥੀ ਦੀ ਅੰਤਿਮ ਨਕਲ	D	Historical corpus	CP010-SOURCES.md	OWS-197	external check pending
+OW-R047	ਖਰੜਾ	ਕੰਪਿਊਟਰ ਉੱਤੇ ਟਾਈਪ ਕੀਤੀ ਮੁੱਢਲੀ ਲਿਖਤ ਜਿਸ ਵਿੱਚ ਅਜੇ ਸੋਧਾਂ ਕਰਨੀਆਂ ਹਨ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%96%E0%A8%B0%E0%A9%9C%E0%A8%BE	ਖਰੜਾ	prepublication sense, handwritten variant overlaps OW-R046, prompt narrowed
 OW-R048	ਜੀਵਨੀ	ਕਿਸੇ ਦੂਜੇ ਵਿਅਕਤੀ ਵੱਲੋਂ ਲਿਖਿਆ ਕਿਸੇ ਦਾ ਜੀਵਨ-ਬਿਰਤਾਂਤ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 57, entry 5	textbook sense
 OW-R049	ਉਭੈ-ਚਰ	ਜੋ ਜੀਵ ਪਾਣੀ ਤੇ ਜ਼ਮੀਨ ਦੋਵਾਂ ਉੱਤੇ ਰਹਿ ਸਕੇ	D	Historical corpus	CP010-SOURCES.md	OWS-122	external check pending
 OW-R050	ਚੌਪਾਇਆ	ਚਾਰ ਪੈਰਾਂ ਵਾਲਾ ਜਾਨਵਰ	D	Historical corpus	CP010-SOURCES.md	OWS-061,OWS-097	external check pending
@@ -53,16 +53,16 @@ OW-R051	ਜਲ-ਜੀਵ	ਜਿਸ ਜੀਵ ਦਾ ਮੁੱਖ ਵਾਸ ਪ�
 OW-R052	ਥਲ-ਜੀਵ	ਜਿਸ ਜੀਵ ਦਾ ਮੁੱਖ ਵਾਸ ਜ਼ਮੀਨ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-120	external check pending
 OW-R053	ਦੁਪਾਇਆ	ਦੋ ਪੈਰਾਂ ਵਾਲਾ ਪ੍ਰਾਣੀ	D	Historical corpus	CP010-SOURCES.md	OWS-062,OWS-098	external check pending
 OW-R054	ਨਭ-ਚਰ	ਆਕਾਸ਼ ਵਿੱਚ ਉੱਡਣ ਵਾਲਾ ਜੀਵ	D	Historical corpus	CP010-SOURCES.md	OWS-121	external check pending
-OW-R055	ਉਪਜਾਊ	ਜਿਸ ਜ਼ਮੀਨ ਵਿੱਚ ਬਹੁਤ ਵਧੀਆ ਫ਼ਸਲ ਪੈਦਾ ਹੁੰਦੀ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-070	external check pending
-OW-R056	ਅਸਤਬਲ	ਉਹ ਥਾਂ ਜਿੱਥੇ ਘੋੜੇ ਰੱਖੇ ਜਾਂਦੇ ਹਨ	D	Historical corpus	CP010-SOURCES.md	OWS-014,OWS-053,OWS-089,OWS-154,OW-A013	external check pending
+OW-R055	ਉਪਜਾਊ	ਜਿਸ ਜ਼ਮੀਨ ਵਿੱਚ ਬਹੁਤ ਵਧੀਆ ਫ਼ਸਲ ਪੈਦਾ ਹੁੰਦੀ ਹੋਵੇ	W	Punjabi WordNet via TransLiteral	https://www.transliteral.org/dictionary/%E0%A8%89%E0%A8%AA%E0%A8%9C%E0%A8%BE%E0%A8%8A/word	ਉਪਜਾਊ	lexical sense
+OW-R056	ਅਸਤਬਲ	ਉਹ ਥਾਂ ਜਿੱਥੇ ਘੋੜੇ ਰੱਖੇ ਜਾਂਦੇ ਹਨ	G	ਪੰਜਾਬੀ ਦੀ ਅਰਬੀ-ਫ਼ਾਰਸੀ ਸ਼ਬਦਸ਼ਾਲਾ / Brar and Singh	https://www.punjabi-kavita.com/Punjabi-Di-Arabi-Farsi-Shabdshala.php	ਅਸਤਬਲ	glossary sense
 OW-R057	ਅਖਾੜਾ	ਉਹ ਥਾਂ ਜਿੱਥੇ ਪਹਿਲਵਾਨ ਕੁਸ਼ਤੀ ਕਰਦੇ ਹਨ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 57, entry 2	textbook sense
 OW-R058	ਅਜਾਇਬਘਰ	ਉਹ ਥਾਂ ਜਿੱਥੇ ਪੁਰਾਤਨ ਅਤੇ ਕਲਾਤਮਕ ਵਸਤਾਂ ਸੰਭਾਲੀਆਂ ਜਾਂਦੀਆਂ ਹਨ	D	Historical corpus	CP010-SOURCES.md	OWS-032,OWS-150,OW-A011	external check pending
-OW-R059	ਆਲ੍ਹਣਾ	ਪੰਛੀਆਂ ਵੱਲੋਂ ਆਪਣੇ ਰਹਿਣ ਤੇ ਆਂਡੇ ਦੇਣ ਲਈ ਬਣਾਈ ਥਾਂ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਆਲ੍ਹਣਾ / extracted row 653	secondary corroboration
-OW-R060	ਸ਼ਮਸ਼ਾਨ	ਉਹ ਥਾਂ ਜਿੱਥੇ ਮ੍ਰਿਤਕ ਦੇਹਾਂ ਦਾ ਅਗਨੀ ਸੰਸਕਾਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਸ਼ਮਸ਼ਾਨ / extracted row 802	secondary corroboration
-OW-R061	ਸਰਾਏ	ਉਹ ਥਾਂ ਜਿੱਥੇ ਮੁਸਾਫ਼ਿਰ ਠਹਿਰਦੇ ਹਨ	D	Historical corpus	CP010-SOURCES.md	OWS-028,OWS-167,OW-A010	external check pending
-OW-R062	ਕਬਰਸਤਾਨ	ਉਹ ਥਾਂ ਜਿੱਥੇ ਮੁਰਦਿਆਂ ਨੂੰ ਦਫ਼ਨਾਇਆ ਜਾਂਦਾ ਹੈ	D	Historical corpus	CP010-SOURCES.md	OWS-055,OWS-092	external check pending
+OW-R059	ਆਲ੍ਹਣਾ	ਪੰਛੀਆਂ ਵੱਲੋਂ ਆਪਣੇ ਰਹਿਣ ਤੇ ਆਂਡੇ ਦੇਣ ਲਈ ਬਣਾਈ ਥਾਂ	E	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%86%E0%A8%B2%E0%A9%8D%E0%A8%B9%E0%A8%A3%E0%A8%BE	ਆਲ੍ਹਣਾ	indexed definition, page recheck pending
+OW-R060	ਸ਼ਮਸ਼ਾਨ	ਉਹ ਥਾਂ ਜਿੱਥੇ ਮ੍ਰਿਤਕ ਦੇਹਾਂ ਦਾ ਅਗਨੀ ਸੰਸਕਾਰ ਕੀਤਾ ਜਾਂਦਾ ਹੈ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B6%E0%A8%AE%E0%A8%B6%E0%A8%BE%E0%A8%A8	ਸ਼ਮਸ਼ਾਨ	dictionary sense
+OW-R061	ਸਰਾਏ	ਉਹ ਥਾਂ ਜਿੱਥੇ ਮੁਸਾਫ਼ਿਰ ਠਹਿਰਦੇ ਹਨ	G	ਪੰਜਾਬੀ ਦੀ ਅਰਬੀ-ਫ਼ਾਰਸੀ ਸ਼ਬਦਸ਼ਾਲਾ / Brar and Singh	https://www.punjabi-kavita.com/Punjabi-Di-Arabi-Farsi-Shabdshala.php	ਸਰਾਏ	glossary sense
+OW-R062	ਕਬਰਸਤਾਨ	ਉਹ ਥਾਂ ਜਿੱਥੇ ਮੁਰਦਿਆਂ ਨੂੰ ਦਫ਼ਨਾਇਆ ਜਾਂਦਾ ਹੈ	S	Kaikki / Wiktionary	https://kaikki.org/dictionary/Punjabi/meaning/%E0%A8%95/%E0%A8%95%E0%A8%AC/%E0%A8%95%E0%A8%AC%E0%A8%B0%E0%A8%B8%E0%A8%A4%E0%A8%BE%E0%A8%A8.html	ਕਬਰਸਤਾਨ	community gloss only, stronger source needed
 OW-R063	ਕਾਰਾਗਾਰ	ਉਹ ਥਾਂ ਜਿੱਥੇ ਕੈਦੀਆਂ ਨੂੰ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ	D	Historical corpus	CP010-SOURCES.md	OW-A016	external check pending
-OW-R064	ਖੁੱਡ	ਸੱਪ ਜਾਂ ਚੂਹੇ ਦੇ ਜ਼ਮੀਨ ਹੇਠ ਰਹਿਣ ਦਾ ਸੁਰਾਖ਼	D	Historical corpus	CP010-SOURCES.md	OWS-158	external check pending
+OW-R064	ਖੁੱਡ	ਸੱਪ ਜਾਂ ਚੂਹੇ ਦੇ ਜ਼ਮੀਨ ਹੇਠ ਰਹਿਣ ਦਾ ਸੁਰਾਖ਼	S	Wiktionary	https://en.wiktionary.org/wiki/%E0%A8%96%E0%A9%81%E0%A9%B1%E0%A8%A1	ਖੁੱਡ	community gloss only, stronger source needed
 OW-R065	ਗਊਸ਼ਾਲਾ	ਗਾਵਾਂ ਦੀ ਦੇਖਭਾਲ ਲਈ ਬਣਿਆ ਅਸਥਾਨ	U	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A8%8A%E0%A8%B6%E0%A8%BE%E0%A8%B2%E0%A8%BE	ਗਊਸ਼ਾਲਾ	dictionary sense
 OW-R066	ਚਿੜੀਆ-ਘਰ	ਜਿੱਥੇ ਜੰਗਲੀ ਜੀਵ-ਜੰਤੂ ਲੋਕਾਂ ਦੇ ਵੇਖਣ ਲਈ ਰੱਖੇ ਜਾਣ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਚਿੜੀਆ-ਘਰ / extracted row 668	secondary corroboration
 OW-R067	ਟਕਸਾਲ	ਉਹ ਥਾਂ ਜਿੱਥੇ ਸਿੱਕੇ ਢਾਲੇ ਜਾਂਦੇ ਹਨ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 59, entry 49	textbook sense
@@ -71,7 +71,7 @@ OW-R069	ਡਿਸਪੈਂਸਰੀ	ਮਰੀਜ਼ਾਂ ਨੂੰ ਦਵਾਈ
 OW-R070	ਪੁਸਤਕਾਲਾ	ਉਹ ਥਾਂ ਜਿੱਥੇ ਪੁਸਤਕਾਂ ਪੜ੍ਹਨ ਅਤੇ ਲੈਣ ਲਈ ਰੱਖੀਆਂ ਜਾਂਦੀਆਂ ਹਨ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਪੁਸਤਕਾਲਾ / extracted row 656	secondary corroboration
 OW-R071	ਬਿਰਧ-ਆਸ਼ਰਮ	ਬੇਸਹਾਰਾ ਬਜ਼ੁਰਗਾਂ ਦੀ ਦੇਖਭਾਲ ਲਈ ਬਣਿਆ ਅਸਥਾਨ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਬਿਰਧ-ਆਸ਼ਰਮ / extracted row 660	secondary corroboration
 OW-R072	ਯਤੀਮਖ਼ਾਨਾ	ਉਹ ਥਾਂ ਜਿੱਥੇ ਅਨਾਥ ਬੱਚਿਆਂ ਦੀ ਦੇਖਭਾਲ ਕੀਤੀ ਜਾਂਦੀ ਹੈ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਯਤੀਮਖ਼ਾਨਾ / extracted row 659	secondary corroboration
-OW-R073	ਵਾੜਾ	ਭੇਡਾਂ ਅਤੇ ਬੱਕਰੀਆਂ ਨੂੰ ਬੰਨ੍ਹਣ ਲਈ ਘਿਰੀ ਹੋਈ ਥਾਂ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਵਾੜਾ / extracted row 655	secondary corroboration
+OW-R073	ਵਾੜਾ	ਭੇਡਾਂ ਅਤੇ ਬੱਕਰੀਆਂ ਨੂੰ ਬੰਨ੍ਹਣ ਲਈ ਘਿਰੀ ਹੋਈ ਥਾਂ	E	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%BE%E0%A9%9C%E0%A8%BE	ਵਾੜਾ	indexed definition, page recheck pending
 OW-R074	ਸੰਪਾਦਕ	ਅਖ਼ਬਾਰ ਜਾਂ ਰਸਾਲੇ ਦੀ ਸਮੱਗਰੀ ਚੁਣ ਕੇ ਸੰਵਾਰਨ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਸੰਪਾਦਕ / extracted row 733	secondary corroboration
 OW-R075	ਸੁਨਿਆਰ	ਸੋਨੇ-ਚਾਂਦੀ ਦੇ ਗਹਿਣੇ ਬਣਾਉਣ ਵਾਲਾ ਕਾਰੀਗਰ	U	ਪੰਜਾਬੀ ਕੋਸ਼ ਜਿਲਦ ਪਹਿਲੀ	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%81%E0%A8%A8%E0%A8%BF%E0%A8%86%E0%A8%B0	ਸੁਨਿਆਰ	dictionary sense
 OW-R076	ਕਵੀ	ਕਵਿਤਾ ਰਚਣ ਵਾਲਾ ਸਾਹਿਤਕਾਰ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 58, entry 21	textbook sense
@@ -79,19 +79,19 @@ OW-R077	ਕਿਸਾਨ	ਖੇਤਾਂ ਵਿੱਚ ਫ਼ਸਲ ਪੈਦਾ �
 OW-R078	ਗੀਤਕਾਰ	ਗੀਤ ਲਿਖਣ ਵਾਲਾ ਰਚਨਾਕਾਰ	D	Historical corpus	CP010-SOURCES.md	OWS-247,OW-A059	external check pending
 OW-R079	ਘੁਮਿਆਰ	ਮਿੱਟੀ ਦੇ ਭਾਂਡੇ ਬਣਾਉਣ ਵਾਲਾ ਕਾਰੀਗਰ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਘੁਮਿਆਰ / extracted row 635	secondary corroboration
 OW-R080	ਚਿੱਤਰਕਾਰ	ਚਿੱਤਰ ਬਣਾਉਣ ਵਾਲਾ ਕਲਾਕਾਰ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 58, entry 8	textbook sense
-OW-R081	ਜੁਲਾਹਾ	ਖੱਡੀ ਉੱਤੇ ਕੱਪੜਾ ਬੁਣਨ ਵਾਲਾ ਕਾਰੀਗਰ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਜੁਲਾਹਾ / extracted row 636	secondary corroboration
-OW-R082	ਤਰਖਾਣ	ਲੱਕੜ ਦਾ ਸਾਮਾਨ ਬਣਾਉਣ ਵਾਲਾ ਕਾਰੀਗਰ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਤਰਖਾਣ / extracted row 634	secondary corroboration
+OW-R081	ਜੁਲਾਹਾ	ਖੱਡੀ ਉੱਤੇ ਕੱਪੜਾ ਬੁਣਨ ਵਾਲਾ ਕਾਰੀਗਰ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A9%81%E0%A8%B2%E0%A8%BE%E0%A8%B9%E0%A8%BE	ਜੁਲਾਹਾ	dictionary sense
+OW-R082	ਤਰਖਾਣ	ਲੱਕੜ ਦਾ ਸਾਮਾਨ ਬਣਾਉਣ ਵਾਲਾ ਕਾਰੀਗਰ	E	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%B0%E0%A8%96%E0%A8%BE%E0%A8%A3	ਤਰਖਾਣ	indexed definition, page recheck pending
 OW-R083	ਦਰਜ਼ੀ	ਕੱਪੜੇ ਸਿਊਣ ਵਾਲਾ ਕਾਰੀਗਰ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਦਰਜ਼ੀ / extracted row 765	secondary corroboration
 OW-R084	ਨਕਸ਼ਾਨਵੀਸ	ਨਕਸ਼ੇ ਬਣਾਉਣ ਵਾਲਾ ਵਿਅਕਤੀ	D	Historical corpus	CP010-SOURCES.md	OWS-252	external check pending
-OW-R085	ਨਾਈ	ਵਾਲ਼ ਕੱਟਣ ਅਤੇ ਦਾੜ੍ਹੀ ਸੰਵਾਰਨ ਵਾਲਾ ਕਾਰੀਗਰ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਨਾਈ / extracted row 771	secondary corroboration
+OW-R085	ਨਾਈ	ਵਾਲ਼ ਕੱਟਣ ਅਤੇ ਦਾੜ੍ਹੀ ਸੰਵਾਰਨ ਵਾਲਾ ਕਾਰੀਗਰ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%88	ਨਾਈ	dictionary sense
 OW-R086	ਨਾਟਕਕਾਰ	ਨਾਟਕ ਲਿਖਣ ਵਾਲਾ ਰਚਨਾਕਾਰ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 60, entry 60	textbook sense
 OW-R087	ਨਾਵਲਕਾਰ	ਨਾਵਲ ਲਿਖਣ ਵਾਲਾ ਰਚਨਾਕਾਰ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 60, entry 61	textbook sense
 OW-R088	ਪੰਸਾਰੀ	ਦੇਸੀ ਜੜ੍ਹੀਆਂ-ਬੂਟੀਆਂ ਅਤੇ ਦਵਾਈਆਂ ਵੇਚਣ ਵਾਲਾ	D	Historical corpus	CP010-SOURCES.md	OWS-253	external check pending
 OW-R089	ਪੱਤਰਕਾਰ	ਖ਼ਬਰਾਂ ਇਕੱਠੀਆਂ ਕਰਕੇ ਲੋਕਾਂ ਤੱਕ ਪਹੁੰਚਾਉਣ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਪੱਤਰਕਾਰ / extracted row 766	secondary corroboration
 OW-R090	ਮਾਹਰ	ਕਿਸੇ ਖ਼ਾਸ ਵਿਸ਼ੇ ਦਾ ਡੂੰਘਾ ਗਿਆਨ ਰੱਖਣ ਵਾਲਾ	U	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A8%BE%E0%A8%B9%E0%A8%B0	ਮਾਹਰ	dictionary sense
 OW-R091	ਮੂਰਤੀਕਾਰ	ਮੂਰਤੀਆਂ ਘੜਨ ਵਾਲਾ ਕਲਾਕਾਰ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਮੂਰਤੀਕਾਰ / extracted row 643	secondary corroboration
-OW-R092	ਮੋਚੀ	ਜੁੱਤੀਆਂ ਬਣਾਉਣ ਅਤੇ ਗੰਢਣ ਵਾਲਾ ਕਾਰੀਗਰ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਮੋਚੀ / extracted row 637	secondary corroboration
-OW-R093	ਲੁਹਾਰ	ਲੋਹੇ ਦੇ ਸੰਦ ਬਣਾਉਣ ਵਾਲਾ ਕਾਰੀਗਰ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਲੁਹਾਰ / extracted row 633	secondary corroboration
+OW-R092	ਮੋਚੀ	ਜੁੱਤੀਆਂ ਬਣਾਉਣ ਅਤੇ ਗੰਢਣ ਵਾਲਾ ਕਾਰੀਗਰ	E	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A9%8B%E0%A8%9A%E0%A9%80	ਮੋਚੀ	indexed definition, page recheck pending
+OW-R093	ਲੁਹਾਰ	ਲੋਹੇ ਦੇ ਸੰਦ ਬਣਾਉਣ ਵਾਲਾ ਕਾਰੀਗਰ	E	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%B2%E0%A9%81%E0%A8%B9%E0%A8%BE%E0%A8%B0	ਲੁਹਾਰ	indexed definition, page recheck pending
 OW-R094	ਅਸੀਮ	ਜਿਸ ਦੀ ਕੋਈ ਹੱਦ ਜਾਂ ਸੀਮਾ ਨਾ ਹੋਵੇ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%B8%E0%A9%80%E0%A8%AE	ਅਸੀਮ	dictionary sense
 OW-R095	ਅਕੱਥ	ਜੋ ਗੱਲ ਮੂੰਹੋਂ ਬਿਆਨ ਨਾ ਕੀਤੀ ਜਾ ਸਕੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਅਕੱਥ / extracted row 674	secondary corroboration
 OW-R096	ਅਜਰ	ਜੋ ਕਦੇ ਬੁੱਢਾ ਨਾ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਅਜਰ / extracted row 611	secondary corroboration
@@ -100,14 +100,14 @@ OW-R098	ਅਤੁੱਲ	ਜਿਸ ਦੀ ਕਿਸੇ ਨਾਲ ਵੀ ਤੁਲ
 OW-R099	ਅਦ੍ਰਿਸ਼	ਜਿਸ ਨੂੰ ਅੱਖਾਂ ਨਾਲ ਵੇਖਿਆ ਨਾ ਜਾ ਸਕੇ	D	Historical corpus	CP010-SOURCES.md	OW-A032	external check pending
 OW-R100	ਅਪਾਰਦਰਸ਼ੀ	ਜਿਸ ਵਸਤੂ ਵਿੱਚੋਂ ਆਰ-ਪਾਰ ਨਾ ਵੇਖਿਆ ਜਾ ਸਕੇ	D	Historical corpus	CP010-SOURCES.md	OWS-034,OW-A028	external check pending
 OW-R101	ਅਮਿੱਟ	ਜਿਸ ਨੂੰ ਮਿਟਾਇਆ ਨਾ ਜਾ ਸਕੇ	D	Historical corpus	CP010-SOURCES.md	OWS-087,OWS-126	external check pending
-OW-R102	ਅਮੁੱਲ	ਜਿਸ ਦੀ ਕੀਮਤ ਨਾ ਅੰਕੀ ਜਾ ਸਕੇ	D	Historical corpus	CP010-SOURCES.md	OWS-021,OWS-064,OWS-103,OWS-128,OW-A029	external check pending
+OW-R102	ਅਮੁੱਲ	ਜਿਸ ਦੀ ਕੀਮਤ ਨਾ ਅੰਕੀ ਜਾ ਸਕੇ	W	Punjabi WordNet via TransLiteral	https://www.transliteral.org/dictionary/%E0%A8%85%E0%A8%AE%E0%A9%81%E0%A9%B1%E0%A8%B2/word	ਅਮੁੱਲ	lexical sense
 OW-R103	ਅਲਪੱਗ	ਜੋ ਬਹੁਤ ਥੋੜ੍ਹਾ ਜਾਣਦਾ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-047,OWS-147	external check pending
 OW-R104	ਅਵਿਸ਼ਵਾਸਯੋਗ	ਜਿਸ ਗੱਲ ਜਾਂ ਜਾਣਕਾਰੀ ਉੱਤੇ ਭਰੋਸਾ ਨਾ ਕੀਤਾ ਜਾ ਸਕੇ	D	Historical corpus	CP010-SOURCES.md	OWS-086,OWS-189	external check pending
 OW-R105	ਸਰਬ-ਸ਼ਕਤੀਮਾਨ	ਜਿਸ ਕੋਲ ਸਭ ਸ਼ਕਤੀਆਂ ਹੋਣ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 59, entry 30	textbook sense
 OW-R106	ਸਰਬ-ਵਿਆਪਕ	ਜੋ ਹਰ ਥਾਂ ਮੌਜੂਦ ਹੋਵੇ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%B0%E0%A8%AC-%E0%A8%B5%E0%A8%BF%E0%A8%86%E0%A8%AA%E0%A8%95	ਸਰਬ-ਵਿਆਪਕ	dictionary sense
-OW-R107	ਸਰਬੱਗ	ਜੋ ਸਭ ਕੁਝ ਜਾਣਦਾ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-003,OWS-046,OWS-082,OWS-146	external check pending
-OW-R108	ਜ਼ਰਖ਼ੇਜ਼	ਉਹ ਧਰਤੀ ਜੋ ਬਹੁਤ ਚੰਗੀ ਫ਼ਸਲ ਦੇਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-012,OW-A026	external check pending
-OW-R109	ਪਾਰਦਰਸ਼ੀ	ਜਿਸ ਵਸਤੂ ਵਿੱਚੋਂ ਆਰ-ਪਾਰ ਵੇਖਿਆ ਜਾ ਸਕੇ	D	Historical corpus	CP010-SOURCES.md	OWS-033,OW-A027	external check pending
+OW-R107	ਸਰਬੱਗ	ਜੋ ਸਭ ਕੁਝ ਜਾਣਦਾ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਸਰਬੱਗ / extracted row 561	secondary corroboration
+OW-R108	ਜ਼ਰਖ਼ੇਜ਼	ਉਹ ਧਰਤੀ ਜੋ ਬਹੁਤ ਚੰਗੀ ਫ਼ਸਲ ਦੇਵੇ	G	ਪੰਜਾਬੀ ਦੀ ਅਰਬੀ-ਫ਼ਾਰਸੀ ਸ਼ਬਦਸ਼ਾਲਾ / Brar and Singh	https://www.punjabi-kavita.com/Punjabi-Di-Arabi-Farsi-Shabdshala.php	ਜ਼ਰਖੇਜ	glossary sense, spelling differs
+OW-R109	ਪਾਰਦਰਸ਼ੀ	ਜਿਸ ਵਸਤੂ ਵਿੱਚੋਂ ਆਰ-ਪਾਰ ਵੇਖਿਆ ਜਾ ਸਕੇ	W	Punjabi WordNet via TransLiteral	https://www.transliteral.org/dictionary/%E0%A8%AA%E0%A8%BE%E0%A8%B0%E0%A8%A6%E0%A8%B0%E0%A8%B6%E0%A9%80/word	ਪਾਰਦਰਸ਼ੀ	lexical sense
 OW-R110	ਬੰਜਰ	ਉਹ ਧਰਤੀ ਜਿਸ ਉੱਤੇ ਫ਼ਸਲ ਨਾ ਉੱਗੇ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 58, entry 11	textbook sense
 OW-R111	ਬੇਮਿਸਾਲ	ਜਿਸ ਦੀ ਕੋਈ ਬਰਾਬਰ ਦੀ ਮਿਸਾਲ ਨਾ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਬੇਮਿਸਾਲ / extracted row 682	secondary corroboration
 OW-R112	ਭੇਡ-ਚਾਲ	ਦੂਜਿਆਂ ਦੀ ਦੇਖਾ-ਦੇਖੀ ਬਿਨਾਂ ਸੋਚੇ-ਸਮਝੇ ਕੀਤਾ ਜਾਣ ਵਾਲਾ ਕੰਮ	D	Historical corpus	CP010-SOURCES.md	OWS-038	external check pending
@@ -119,12 +119,12 @@ OW-R117	ਸਾਲਾ	ਪਤਨੀ ਦਾ ਭਰਾ	K	Let Us Learn Gurmukhi II	ht
 OW-R118	ਸਾਲੀ	ਪਤਨੀ ਦੀ ਭੈਣ	K	Let Us Learn Gurmukhi II	https://apnaorg.com/books/gurmukhi/let-us-learn-gurmukhi-book-2/let-us-learn-gurmukhi-book-2.pdf#page=47	relationship 25	kinship list
 OW-R119	ਸੁਹਾਗਣ	ਜਿਸ ਔਰਤ ਦਾ ਪਤੀ ਜਿਊਂਦਾ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਸੁਹਾਗਣ / extracted row 615	secondary corroboration
 OW-R120	ਚਾਚਾ	ਪਿਤਾ ਜੀ ਦਾ ਛੋਟਾ ਭਰਾ	U	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9A%E0%A8%BE%E0%A8%9A%E0%A8%BE	ਚਾਚਾ	dictionary sense
-OW-R121	ਜਵਾਈ	ਧੀ ਦਾ ਪਤੀ	D	Historical corpus	CP010-SOURCES.md	OWS-211	external check pending
+OW-R121	ਜਵਾਈ	ਧੀ ਦਾ ਪਤੀ	H	Mahan Kosh via Punjabi.com	https://punjabi.com/dictionary/wordmeaning?search=%E0%A8%9C%E0%A8%B5%E0%A8%BE%E0%A8%88	ਜਵਾਈ	kinship sense
 OW-R122	ਜੀਜਾ	ਭੈਣ ਦਾ ਪਤੀ	U	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A9%80%E0%A8%9C%E0%A8%BE	ਜੀਜਾ	dictionary sense
 OW-R123	ਜੇਠ	ਪਤੀ ਦਾ ਵੱਡਾ ਭਰਾ	U	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%9C%E0%A9%87%E0%A8%A0	ਜੇਠ	dictionary sense
 OW-R124	ਤਾਇਆ	ਪਿਤਾ ਜੀ ਦਾ ਵੱਡਾ ਭਰਾ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A4%E0%A8%BE%E0%A8%87%E0%A8%86	ਤਾਇਆ	dictionary sense
 OW-R125	ਦਾਦਾ	ਪਿਤਾ ਜੀ ਦੇ ਪਿਤਾ ਜੀ	U	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://mail.punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A8%BE%E0%A8%A6%E0%A8%BE	ਦਾਦਾ	dictionary sense
-OW-R126	ਦੇਵਰ	ਪਤੀ ਦਾ ਛੋਟਾ ਭਰਾ	D	Historical corpus	CP010-SOURCES.md	OW-A035	external check pending
+OW-R126	ਦੇਵਰ	ਪਤੀ ਦਾ ਛੋਟਾ ਭਰਾ	H	Mahan Kosh via Punjabi.com	https://punjabi.com/dictionary/wordmeaning?script=roman&search=%E0%A8%A6%E0%A9%87%E0%A8%B5%E0%A8%B0	ਦੇਵਰ	kinship sense
 OW-R127	ਦੋਹਤਾ	ਧੀ ਦਾ ਪੁੱਤਰ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A9%8B%E0%A8%B9%E0%A8%A4%E0%A8%BE	ਦੋਹਤਾ	dictionary sense
 OW-R128	ਨਾਨਾ	ਮਾਤਾ ਜੀ ਦੇ ਪਿਤਾ ਜੀ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A8%BE%E0%A8%A8%E0%A8%BE	ਨਾਨਾ	dictionary sense
 OW-R129	ਨੂੰਹ	ਪੁੱਤਰ ਦੀ ਪਤਨੀ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%A8%E0%A9%82%E0%A9%B0%E0%A8%B9	ਨੂੰਹ	dictionary sense
@@ -132,43 +132,43 @@ OW-R130	ਪੋਤਾ	ਪੁੱਤਰ ਦਾ ਪੁੱਤਰ	D	Historical corpus	
 OW-R131	ਭਤੀਜਾ	ਭਰਾ ਦਾ ਪੁੱਤਰ	U	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A8%A4%E0%A9%80%E0%A8%9C%E0%A8%BE	ਭਤੀਜਾ	dictionary sense
 OW-R132	ਭਾਣਜਾ	ਭੈਣ ਦਾ ਪੁੱਤਰ	U	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A8%BE%E0%A8%A3%E0%A8%9C%E0%A8%BE	ਭਾਣਜਾ	dictionary sense
 OW-R133	ਭੂਆ	ਪਿਤਾ ਜੀ ਦੀ ਭੈਣ	U	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AD%E0%A9%82%E0%A8%86	ਭੂਆ	dictionary sense
-OW-R134	ਮਾਸੀ	ਮਾਤਾ ਜੀ ਦੀ ਭੈਣ	D	Historical corpus	CP010-SOURCES.md	OWS-207	external check pending
+OW-R134	ਮਾਸੀ	ਮਾਤਾ ਜੀ ਦੀ ਭੈਣ	E	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://ns1.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A8%BE%E0%A8%B8%E0%A9%80	ਮਾਸੀ	indexed definition, page recheck pending
 OW-R135	ਮਾਮਾ	ਮਾਂ ਦਾ ਭਰਾ	U	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%AE%E0%A8%BE%E0%A8%AE%E0%A8%BE	ਮਾਮਾ	dictionary sense
 OW-R136	ਆਤਮਘਾਤ	ਆਪਣੇ ਆਪ ਨੂੰ ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਮਾਰ ਲੈਣਾ	D	Historical corpus	CP010-SOURCES.md	OWS-076	external check pending
 OW-R137	ਸਰਬਸੰਮਤੀ	ਸਾਰਿਆਂ ਦੀ ਆਪਸੀ ਸਹਿਮਤੀ ਨਾਲ ਲਿਆ ਗਿਆ ਨਿਰਣਾ	D	Historical corpus	CP010-SOURCES.md	OWS-071	external check pending
 OW-R138	ਗਵਾਹ	ਅਦਾਲਤ ਵਿੱਚ ਸੱਚ ਬਿਆਨ ਕਰਨ ਲਈ ਪੇਸ਼ ਹੋਇਆ ਵਿਅਕਤੀ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://ns2.punjabipedia.org/topic.aspx?txt=%E0%A8%97%E0%A8%B5%E0%A8%BE%E0%A8%B9	ਗਵਾਹ	dictionary sense
 OW-R139	ਘੱਲੂਘਾਰਾ	ਵੱਡੇ ਪੱਧਰ ਦਾ ਕਤਲੇਆਮ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਘੱਲੂਘਾਰਾ / extracted row 710	secondary corroboration
-OW-R140	ਚਸ਼ਮਦੀਦ	ਜਿਸ ਨੇ ਆਪਣੀ ਅੱਖੀਂ ਕੋਈ ਘਟਨਾ ਜਾਂ ਵਾਰਦਾਤ ਵੇਖੀ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-196	external check pending
-OW-R141	ਦੋਸ਼ੀ	ਜਿਸ ਦਾ ਕਸੂਰ ਸਾਬਤ ਹੋ ਚੁੱਕਾ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-191	external check pending
+OW-R140	ਚਸ਼ਮਦੀਦ	ਜਿਸ ਨੇ ਆਪਣੀ ਅੱਖੀਂ ਕੋਈ ਘਟਨਾ ਜਾਂ ਵਾਰਦਾਤ ਵੇਖੀ ਹੋਵੇ	G	ਪੰਜਾਬੀ ਦੀ ਅਰਬੀ-ਫ਼ਾਰਸੀ ਸ਼ਬਦਸ਼ਾਲਾ / Brar and Singh	https://www.punjabi-kavita.com/Punjabi-Di-Arabi-Farsi-Shabdshala.php	ਚਸ਼ਮਦੀਦ	glossary sense
+OW-R141	ਦੋਸ਼ੀ	ਜਿਸ ਦਾ ਕਸੂਰ ਸਾਬਤ ਹੋ ਚੁੱਕਾ ਹੋਵੇ	S	Kaikki / Wiktionary	https://kaikki.org/dictionary/All%20languages%20combined/meaning/%E0%A8%A6/%E0%A8%A6%E0%A9%8B/%E0%A8%A6%E0%A9%8B%E0%A8%B8%E0%A8%BC%E0%A9%80.html	ਦੋਸ਼ੀ	community gloss only, stronger source needed
 OW-R142	ਨਿਰਦੋਸ਼	ਜਿਸ ਵਿਅਕਤੀ ਨੇ ਕੋਈ ਗੁਨਾਹ ਜਾਂ ਕਸੂਰ ਨਾ ਕੀਤਾ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਨਿਰਦੋਸ਼ / extracted row 617	secondary corroboration
 OW-R143	ਬਾਗ਼ੀ	ਸਥਾਪਿਤ ਰਾਜ ਜਾਂ ਹਕੂਮਤ ਵਿਰੁੱਧ ਹਥਿਆਰ ਚੁੱਕਣ ਵਾਲਾ	D	Historical corpus	CP010-SOURCES.md	OWS-174	external check pending
-OW-R144	ਮੁਦੱਈ	ਅਦਾਲਤ ਵਿੱਚ ਦਾਅਵਾ ਜਾਂ ਸ਼ਿਕਾਇਤ ਦਰਜ ਕਰਵਾਉਣ ਵਾਲਾ	D	Historical corpus	CP010-SOURCES.md	OWS-193	external check pending
+OW-R144	ਮੁਦੱਈ	ਅਦਾਲਤ ਵਿੱਚ ਦਾਅਵਾ ਜਾਂ ਸ਼ਿਕਾਇਤ ਦਰਜ ਕਰਵਾਉਣ ਵਾਲਾ	G	ਪੰਜਾਬੀ ਦੀ ਅਰਬੀ-ਫ਼ਾਰਸੀ ਸ਼ਬਦਸ਼ਾਲਾ / Brar and Singh	https://www.punjabi-kavita.com/Punjabi-Di-Arabi-Farsi-Shabdshala.php	ਮੁਦੱਈ	glossary sense
 OW-R145	ਮੁੱਦਾਅਲੈਹ	ਜਿਸ ਦੇ ਵਿਰੁੱਧ ਅਦਾਲਤ ਵਿੱਚ ਸ਼ਿਕਾਇਤ ਕੀਤੀ ਗਈ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-194	external check pending
 OW-R146	ਅਸਹਿ	ਜੋ ਦੁੱਖ ਜਾਂ ਕਸ਼ਟ ਸਹਾਰਿਆ ਨਾ ਜਾ ਸਕੇ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 60, entry 50	textbook sense
-OW-R147	ਅਜਿੱਤ	ਜਿਸ ਨੂੰ ਜਿੱਤਿਆ ਨਾ ਜਾ ਸਕੇ	D	Historical corpus	CP010-SOURCES.md	OWS-013,OWS-045,OWS-100,OW-A023	external check pending
+OW-R147	ਅਜਿੱਤ	ਜਿਸ ਨੂੰ ਜਿੱਤਿਆ ਨਾ ਜਾ ਸਕੇ	W	Punjabi WordNet via TransLiteral	https://www.transliteral.org/dictionary/%E0%A8%85%E0%A8%9C%E0%A8%BF%E0%A9%B1%E0%A8%A4/word	ਅਜਿੱਤ	lexical sense
 OW-R148	ਅਨਪੜ੍ਹ	ਜੋ ਪੜ੍ਹਨਾ ਅਤੇ ਲਿਖਣਾ ਨਾ ਜਾਣਦਾ ਹੋਵੇ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 59, entry 34	textbook sense
 OW-R149	ਅਨਾਥ	ਜਿਸ ਬੱਚੇ ਦੇ ਮਾਤਾ-ਪਿਤਾ ਨਾ ਹੋਣ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਅਨਾਥ / extracted row 616	secondary corroboration
 OW-R150	ਅਮਰ	ਜੋ ਕਦੇ ਨਾ ਮਰੇ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%AE%E0%A8%B0	ਅਮਰ	dictionary sense
-OW-R151	ਸਾਖਰ	ਜੋ ਪੜ੍ਹਨਾ ਅਤੇ ਲਿਖਣਾ ਜਾਣਦਾ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-020,OWS-051,OW-A020	external check pending
+OW-R151	ਸਾਖਰ	ਜੋ ਪੜ੍ਹਨਾ ਅਤੇ ਲਿਖਣਾ ਜਾਣਦਾ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਸਾਖਰ / extracted row 369	secondary corroboration
 OW-R152	ਕੁਆਰਾ	ਜਿਸ ਮਨੁੱਖ ਦਾ ਅਜੇ ਵਿਆਹ ਨਾ ਹੋਇਆ ਹੋਵੇ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 58, entry 7	textbook sense
 OW-R153	ਖ਼ੁਦਮੁਖ਼ਤਿਆਰ	ਜੋ ਕਿਸੇ ਦੇ ਅਧੀਨ ਨਾ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-129	external check pending
 OW-R154	ਛੜਾ	ਵੱਡੀ ਉਮਰ ਤੱਕ ਬਿਨਾਂ ਵਿਆਹਿਆ ਰਹਿਣ ਵਾਲਾ ਮਰਦ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%9B%E0%A9%9C%E0%A8%BE	ਛੜਾ	dictionary sense
 OW-R155	ਦੈਨਿਕ	ਹਰ ਰੋਜ਼ ਪ੍ਰਕਾਸ਼ਿਤ ਹੋਣ ਵਾਲਾ ਅਖ਼ਬਾਰ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਦੈਨਿਕ / extracted row 686	secondary corroboration
 OW-R156	ਬਾਂਝ	ਸੰਤਾਨ ਜਣਨ ਤੋਂ ਅਸਮਰੱਥ ਇਸਤਰੀ ਲਈ ਰਵਾਇਤੀ ਸ਼ਬਦ	U	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A8%BE%E0%A8%82%E0%A8%9D	ਬਾਂਝ	dictionary sense
-OW-R157	ਬੇਘਰ	ਜਿਸ ਕੋਲ ਰਹਿਣ ਲਈ ਆਪਣਾ ਘਰ ਨਾ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਬੇਘਰ / extracted row 738	secondary corroboration
+OW-R157	ਬੇਘਰ	ਜਿਸ ਕੋਲ ਰਹਿਣ ਲਈ ਆਪਣਾ ਘਰ ਨਾ ਹੋਵੇ	E	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A9%87%E0%A8%98%E0%A8%B0	ਬੇਘਰ	indexed definition, page recheck pending
 OW-R158	ਲਾਇਲਾਜ	ਜਿਸ ਬਿਮਾਰੀ ਦਾ ਕੋਈ ਇਲਾਜ ਨਾ ਹੋ ਸਕੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਲਾਇਲਾਜ / extracted row 677	secondary corroboration
-OW-R159	ਲਾਵਾਰਿਸ	ਜਿਸ ਵਸਤੂ ਦਾ ਕੋਈ ਮਾਲਕ ਜਾਂ ਵਾਰਿਸ ਸਾਹਮਣੇ ਨਾ ਆਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-163	external check pending
+OW-R159	ਲਾਵਾਰਿਸ	ਜਿਸ ਵਸਤੂ ਦਾ ਕੋਈ ਮਾਲਕ ਜਾਂ ਵਾਰਿਸ ਸਾਹਮਣੇ ਨਾ ਆਵੇ	G	ਪੰਜਾਬੀ ਦੀ ਅਰਬੀ-ਫ਼ਾਰਸੀ ਸ਼ਬਦਸ਼ਾਲਾ / Brar and Singh	https://www.punjabi-kavita.com/Punjabi-Di-Arabi-Farsi-Shabdshala.php	ਲਾਵਾਰਿਸ	glossary sense
 OW-R160	ਵਿਧਵਾ	ਜਿਸ ਇਸਤਰੀ ਦਾ ਪਤੀ ਮਰ ਚੁੱਕਾ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਵਿਧਵਾ / extracted row 262	secondary corroboration
 OW-R161	ਵਿਧੁਰ	ਜਿਸ ਪੁਰਸ਼ ਦੀ ਪਤਨੀ ਮਰ ਚੁੱਕੀ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਵਿਧੁਰ / extracted row 614	secondary corroboration
-OW-R162	ਸਦੀ	ਸੌ ਸਾਲਾਂ ਦਾ ਸਮਾਂ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਸਦੀ / extracted row 689	secondary corroboration
+OW-R162	ਸਦੀ	ਸੌ ਸਾਲਾਂ ਦਾ ਸਮਾਂ	G	ਪੰਜਾਬੀ ਦੀ ਅਰਬੀ-ਫ਼ਾਰਸੀ ਸ਼ਬਦਸ਼ਾਲਾ / Brar and Singh	https://www.punjabi-kavita.com/Punjabi-Di-Arabi-Farsi-Shabdshala.php	ਸਦੀ	glossary sense
 OW-R163	ਸਦੀਵੀ	ਜੋ ਕਦੇ ਵੀ ਖ਼ਤਮ ਨਾ ਹੋਵੇ ਅਤੇ ਸਦਾ ਰਹੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਸਦੀਵੀ / extracted row 820	secondary corroboration
 OW-R164	ਸਮਕਾਲੀ	ਇੱਕੋ ਸਮੇਂ ਦੇ ਹੋਣ ਵਾਲੇ ਜਾਂ ਜਿਊਣ ਵਾਲੇ ਵਿਅਕਤੀ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 59, entry 36	textbook sense
-OW-R165	ਸਾਲਾਨਾ	ਜੋ ਹਰ ਸਾਲ ਹੁੰਦਾ ਹੋਵੇ	D	Historical corpus	CP010-SOURCES.md	OWS-224,OW-A044	external check pending
+OW-R165	ਸਾਲਾਨਾ	ਜੋ ਹਰ ਸਾਲ ਹੁੰਦਾ ਹੋਵੇ	U	ਗੁਰੁਸ਼ਬਦ ਰਤਨਾਕਾਰ ਮਹਾਨ ਕੋਸ਼	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A8%BE%E0%A8%B2%E0%A8%BE%E0%A8%A8%E0%A8%BE	ਸਾਲਾਨਾ	dictionary sense
 OW-R166	ਹਫ਼ਤਾਵਾਰ	ਜੋ ਹਰ ਹਫ਼ਤੇ ਹੁੰਦਾ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਹਫ਼ਤਾਵਾਰ / extracted row 687	secondary corroboration
 OW-R167	ਛਿਮਾਹੀ	ਜੋ ਛੇ ਮਹੀਨਿਆਂ ਬਾਅਦ ਹੁੰਦਾ ਹੋਵੇ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਛਿਮਾਹੀ / extracted row 409	secondary corroboration
 OW-R168	ਤ੍ਰਿਕਾਲਾਂ	ਦਿਨ ਢਲਣ ਅਤੇ ਰਾਤ ਪੈਣ ਵਿਚਕਾਰਲਾ ਵੇਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਤ੍ਰਿਕਾਲਾਂ / extracted row 864	secondary corroboration
 OW-R169	ਥੋੜ੍ਹ-ਚਿਰਾ	ਜੋ ਥੋੜ੍ਹੇ ਸਮੇਂ ਲਈ ਰਹੇ	D	Historical corpus	CP010-SOURCES.md	OWS-235	external check pending
-OW-R170	ਦਹਾਕਾ	ਦਸ ਸਾਲਾਂ ਦਾ ਸਮਾਂ	D	Historical corpus	CP010-SOURCES.md	OWS-080,OWS-228,OW-A046	external check pending
+OW-R170	ਦਹਾਕਾ	ਦਸ ਸਾਲਾਂ ਦਾ ਸਮਾਂ	W	Punjabi WordNet via TransLiteral	https://www.transliteral.org/dictionary/%E0%A8%A6%E0%A8%B9%E0%A8%BE%E0%A8%95%E0%A8%BE/word	ਦਹਾਕਾ	lexical sense
 OW-R171	ਪੰਦਰਵਾੜਾ	ਪੰਦਰਾਂ ਦਿਨਾਂ ਦਾ ਸਮਾਂ	D	Historical corpus	CP010-SOURCES.md	OWS-114,OWS-225,OW-A048	external check pending
 OW-R172	ਪੂਰਵ-ਦੁਪਹਿਰ	ਦੁਪਹਿਰ ਤੋਂ ਪਹਿਲਾਂ ਦਾ ਸਮਾਂ	D	Historical corpus	CP010-SOURCES.md	OWS-230	external check pending
 OW-R173	ਪ੍ਰਭਾਤ	ਸੂਰਜ ਚੜ੍ਹਨ ਤੋਂ ਪਹਿਲਾਂ ਪਹੁ-ਫੁਟਾਲੇ ਦਾ ਸਮਾਂ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਪ੍ਰਭਾਤ / extracted row 859	secondary corroboration
@@ -178,7 +178,7 @@ OW-R176	ਰੋਜ਼ਾਨਾ	ਜੋ ਹਰ ਦਿਨ ਹੁੰਦਾ ਹੋਵ�
 OW-R177	ਵਰ੍ਹੇਗੰਢ	ਕਿਸੇ ਖ਼ਾਸ ਘਟਨਾ ਦੇ ਪੂਰੇ ਸਾਲ ਹੋਣ ਉੱਤੇ ਹਰ ਸਾਲ ਆਉਣ ਵਾਲਾ ਦਿਨ	D	Historical corpus	CP010-SOURCES.md	OWS-040	external check pending
 OW-X001	ਕੋਸ਼ਕਾਰ	ਸ਼ਬਦਾਂ ਦੇ ਅਰਥ ਇਕੱਠੇ ਕਰ ਕੇ ਕੋਸ਼ ਤਿਆਰ ਕਰਨ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਕੋਸ਼ਕਾਰ / extracted row 602	secondary corroboration
 OW-X002	ਇਤਿਹਾਸਕਾਰ	ਬੀਤੀਆਂ ਘਟਨਾਵਾਂ ਦੇ ਸਰੋਤ ਪਰਖ ਕੇ ਇਤਿਹਾਸ ਲਿਖਣ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਇਤਿਹਾਸਕਾਰ / extracted row 603	secondary corroboration
-OW-X003	ਅਨੁਵਾਦਕ	ਲਿਖਤ ਨੂੰ ਇੱਕ ਭਾਸ਼ਾ ਤੋਂ ਦੂਜੀ ਵਿੱਚ ਉਤਾਰਨ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਅਨੁਵਾਦਕ / extracted row 604	secondary corroboration
+OW-X003	ਅਨੁਵਾਦਕ	ਲਿਖਤ ਨੂੰ ਇੱਕ ਭਾਸ਼ਾ ਤੋਂ ਦੂਜੀ ਵਿੱਚ ਉਤਾਰਨ ਵਾਲਾ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%A8%E0%A9%81%E0%A8%B5%E0%A8%BE%E0%A8%A6%E0%A8%95	ਅਨੁਵਾਦਕ	dictionary sense
 OW-X004	ਆਲੋਚਕ	ਰਚਨਾ ਦੇ ਗੁਣ ਤੇ ਘਾਟਾਂ ਪਰਖਣ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਆਲੋਚਕ / extracted row 734	secondary corroboration
 OW-X005	ਕਹਾਣੀਕਾਰ	ਕਹਾਣੀਆਂ ਰਚਣ ਵਾਲਾ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 58, entry 20	textbook sense
 OW-X006	ਅਧਿਆਪਕ	ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਪੜ੍ਹਾਉਣ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਅਧਿਆਪਕ / extracted row 790	secondary corroboration
@@ -202,7 +202,7 @@ OW-X023	ਮਲਾਹ	ਕਿਸ਼ਤੀ ਚਲਾਉਣ ਵਾਲਾ	M	MockSutra
 OW-X024	ਗੱਡੀਵਾਨ	ਬਲਦਾਂ ਵਾਲੀ ਗੱਡੀ ਚਲਾਉਣ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਗੱਡੀਵਾਨ / extracted row 787	secondary corroboration
 OW-X025	ਖ਼ਜ਼ਾਨਚੀ	ਸੰਸਥਾ ਦੇ ਧਨ ਦੀ ਸੰਭਾਲ ਕਰਨ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਖ਼ਜ਼ਾਨਚੀ / extracted row 645	secondary corroboration
 OW-X026	ਮੁਨੀਮ	ਵਪਾਰੀ ਦਾ ਵਹੀ-ਖਾਤਾ ਲਿਖਣ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਮੁਨੀਮ / extracted row 779	secondary corroboration
-OW-X027	ਦਰਬਾਨ	ਦਰਵਾਜ਼ੇ ਉੱਤੇ ਪਹਿਰਾ ਦੇਣ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਦਰਬਾਨ / extracted row 646	secondary corroboration
+OW-X027	ਦਰਬਾਨ	ਦਰਵਾਜ਼ੇ ਉੱਤੇ ਪਹਿਰਾ ਦੇਣ ਵਾਲਾ	G	ਪੰਜਾਬੀ ਦੀ ਅਰਬੀ-ਫ਼ਾਰਸੀ ਸ਼ਬਦਸ਼ਾਲਾ / Brar and Singh	https://www.punjabi-kavita.com/Punjabi-Di-Arabi-Farsi-Shabdshala.php	ਦਰਬਾਨ	glossary sense
 OW-X028	ਪਟਵਾਰੀ	ਪਿੰਡ ਦੀ ਜ਼ਮੀਨ ਦਾ ਸਰਕਾਰੀ ਰਿਕਾਰਡ ਰੱਖਣ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਪਟਵਾਰੀ / extracted row 647	secondary corroboration
 OW-X029	ਸ਼ਾਮਲਾਟ	ਪਿੰਡ ਦੀ ਸਾਂਝੀ ਵਰਤੋਂ ਵਾਲੀ ਜ਼ਮੀਨ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 57, entry 3	textbook sense
 OW-X030	ਸੱਥ	ਪਿੰਡ ਵਿੱਚ ਲੋਕਾਂ ਦੇ ਮਿਲ ਬੈਠਣ ਦੀ ਥਾਂ	U	ਪੰਜਾਬੀ ਸਭਿਆਚਾਰ ਸ਼ਬਦਾਵਲੀ ਕੋਸ਼	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B8%E0%A9%B1%E0%A8%A5	ਸੱਥ	dictionary sense
@@ -235,8 +235,16 @@ OW-X056	ਦੋ-ਭਾਸ਼ੀ	ਜੋ ਦੋ ਭਾਸ਼ਾਵਾਂ ਵਿੱ�
 OW-X057	ਸਹਿਕਰਮੀ	ਇੱਕੋ ਕੰਮ ਵਾਲੀ ਥਾਂ ਉੱਤੇ ਨਾਲ ਕੰਮ ਕਰਨ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਸਹਿਕਰਮੀ / extracted row 743	secondary corroboration
 OW-X058	ਹਮਸਫ਼ਰ	ਸਫ਼ਰ ਵਿੱਚ ਸਾਥ ਦੇਣ ਵਾਲਾ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B9%E0%A8%AE%E0%A8%B8%E0%A9%9E%E0%A8%B0	ਹਮਸਫ਼ਰ	dictionary sense
 OW-X059	ਪਾਂਧੀ	ਪੈਦਲ ਰਾਹ ਤੈਅ ਕਰਨ ਵਾਲਾ ਮੁਸਾਫ਼ਰ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 60, entry 56	textbook sense
-OW-X060	ਵਣਜਾਰਾ	ਪਿੰਡ-ਪਿੰਡ ਫਿਰ ਕੇ ਚੂੜੀਆਂ ਵੇਚਣ ਵਾਲਾ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਵਣਜਾਰਾ / extracted row 263	secondary corroboration
+OW-X060	ਵਣਜਾਰਾ	ਪਿੰਡ-ਪਿੰਡ ਫਿਰ ਕੇ ਚੂੜੀਆਂ ਵੇਚਣ ਵਾਲਾ	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%A3%E0%A8%9C%E0%A8%BE%E0%A8%B0%E0%A8%BE	ਵਣਜਾਰਾ	dictionary sense
 OW-X061	ਔੜ	ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਮੀਂਹ ਨਾ ਪੈਣ ਦੀ ਹਾਲਤ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 59, entry 47	textbook sense
 OW-X062	ਬਰਸੀ	ਕਿਸੇ ਦੀ ਮੌਤ ਦੀ ਤਾਰੀਖ਼ ਉੱਤੇ ਹਰ ਸਾਲ ਮਨਾਇਆ ਜਾਂਦਾ ਯਾਦਗਾਰੀ ਦਿਨ	M	MockSutra one-word substitution	https://www.mocksutra.com/notes/punjabi-vocabulary/ik-shabad-one-word-substitution	ਬਰਸੀ / extracted row 716	secondary corroboration
 OW-X063	ਤ੍ਰਿੰਞਣ	ਰਲ ਕੇ ਚਰਖਾ ਕੱਤਣ ਵਾਲੀਆਂ ਕੁੜੀਆਂ ਦਾ ਇਕੱਠ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 58, entry 22	textbook sense
 OW-X064	ਪੰਚਾਇਤ	ਪੰਚਾਂ ਤੇ ਸਰਪੰਚ ਦੀ ਪਿੰਡ ਪੱਧਰ ਦੀ ਚੁਣੀ ਹੋਈ ਸੰਸਥਾ	P	PSEB Punjabi Vyakaran VI	https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=61	printed p. 60, entry 55	textbook sense
+CP010-EX-001	ਜੇਠਾ	ਪਰਿਵਾਰ ਦੇ ਪੁੱਤਰਾਂ ਵਿੱਚੋਂ ਉਮਰ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਡੇ ਪੁੱਤਰ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?	W	Punjabi WordNet via TransLiteral	https://www.transliteral.org/dictionary/%E0%A8%9C%E0%A9%87%E0%A8%A0%E0%A8%BE/word	ਜੇਠਾ / second noun sense	lexical sense
+CP010-EX-002	ਚਸ਼ਮਦੀਦ	ਗੁਰਮੀਤ ਨੇ ਟੱਕਰ ਹੁੰਦੀ ਵੇਖੀ। ਬਲਜੀਤ ਨੂੰ ਬਾਅਦ ਵਿੱਚ ਫ਼ੋਨ ਉੱਤੇ ਇਸ ਬਾਰੇ ਪਤਾ ਲੱਗਾ। ਸਿਰਫ਼ ਗੁਰਮੀਤ ਲਈ ਕਿਹੜਾ ਸ਼ਬਦ ਵਰਤਾਂਗੇ?	G	ਪੰਜਾਬੀ ਦੀ ਅਰਬੀ-ਫ਼ਾਰਸੀ ਸ਼ਬਦਸ਼ਾਲਾ / Brar and Singh	https://www.punjabi-kavita.com/Punjabi-Di-Arabi-Farsi-Shabdshala.php	ਚਸ਼ਮਦੀਦ	glossary sense
+CP010-EX-003	ਦੁਭਾਸ਼ੀਆ	ਇੱਕ ਭਾਸ਼ਾ ਵਿੱਚ ਕਹੀ ਗੱਲ ਉਸੇ ਵੇਲੇ ਦੂਜੀ ਭਾਸ਼ਾ ਵਿੱਚ ਬੋਲ ਕੇ ਸਮਝਾਉਣ ਵਾਲਾ ਵਿਅਕਤੀ ਕੌਣ ਹੈ?	N	NIOS Punjabi 310	https://cdn.nios.ac.in/cms/documents/2020/Jul/04/140_pdfsam_310-Punjabi.pdf#page=187	p. 187 / doctor and patient	indexed usage example, no lexical claim
+CP010-EX-004	ਬੇਨਾਮ	ਜਿਸ ਲਿਖਤ ਵਿੱਚ ਲੇਖਕ ਦਾ ਨਾਂ ਨਾ ਦਿੱਤਾ ਗਿਆ ਹੋਵੇ, ਉਸ ਲਈ ਢੁਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	F	Shared practice	../expansion/practice.ts	CP010-EX-004	editorial check only, independent evidence pending
+CP010-EX-005	ਬਹੁਭਾਸ਼ੀ	ਜੋ ਵਿਅਕਤੀ ਕਈ ਭਾਸ਼ਾਵਾਂ ਬੋਲ ਸਕਦਾ ਹੋਵੇ, ਉਸ ਨੂੰ ਕੀ ਆਖਦੇ ਹਨ?	R	Punjabi WordNet via TransLiteral	https://www.transliteral.org/dictionary/%E0%A8%AC%E0%A8%B9%E0%A9%81%E0%A8%AD%E0%A8%BE%E0%A8%B6%E0%A9%80/word	ਬਹੁਭਾਸ਼ੀ	related multilingual adjective only, speaker sense pending
+CP010-EX-006	ਅਭੂਤਪੂਰਵ	‘ਜਿਹੜੀ ਘਟਨਾ ਪਹਿਲਾਂ ਕਦੇ ਨਾ ਵਾਪਰੀ ਹੋਵੇ’ ਲਈ ਢੁਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	F	Shared practice	../expansion/practice.ts	CP010-EX-006	editorial check only, independent evidence pending
+CP010-EX-007	ਤਿਮਾਹੀ	ਜਿਹੜੀ ਬੈਠਕ ਹਰ ਤਿੰਨ ਮਹੀਨੇ ਬਾਅਦ ਹੋਵੇ, ਉਸ ਨੂੰ ਕਿਹੜੀ ਬੈਠਕ ਕਹਾਂਗੇ?	W	Punjabi WordNet via TransLiteral	https://www.transliteral.org/dictionary/%E0%A8%A4%E0%A8%BF%E0%A8%AE%E0%A8%BE%E0%A8%B9%E0%A9%80/word	ਤਿਮਾਹੀ	lexical sense
+CP010-EX-008	ਪਰਵਾਸੀ	ਜਿਹੜਾ ਵਿਅਕਤੀ ਪਿੰਡ ਛੱਡ ਕੇ ਕਿਸੇ ਹੋਰ ਦੇਸ਼ ਵਿੱਚ ਜਾ ਵੱਸਿਆ ਹੋਵੇ, ਉਸ ਲਈ ਢੁਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	U	ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪੰਜਾਬੀ ਕੋਸ਼ (ਸਕੂਲ ਪੱਧਰ)	https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%B0%E0%A8%B5%E0%A8%BE%E0%A8%B8%E0%A9%80	ਪਰਵਾਸੀ	dictionary sense
