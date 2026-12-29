@@ -5776,6 +5776,918 @@
   }
  },
  {
+  "id": "COM-001-CUR-153",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. RAM is volatile memory. 2. A hard disk is primary memory. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "A hard disk is secondary memory."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. RAM वोलेटाइल मेमोरी है। 2. हार्ड डिस्क प्राथमिक मेमोरी है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "हार्ड डिस्क द्वितीयक मेमोरी है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. RAM ਵੋਲੇਟਾਈਲ ਮੈਮਰੀ ਹੈ। 2. ਹਾਰਡ ਡਿਸਕ ਪ੍ਰਾਇਮਰੀ ਮੈਮਰੀ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਹਾਰਡ ਡਿਸਕ ਸੈਕੰਡਰੀ ਮੈਮਰੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-154",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. Cache memory is slower than RAM. 2. Cache memory keeps data that the CPU needs often. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Cache is faster than RAM and lies between it and the CPU."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. कैश मेमोरी RAM से धीमी होती है। 2. कैश मेमोरी वह डाटा रखती है, जिसकी CPU को बार-बार जरूरत होती है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "कैश RAM से तेज होती है और उसके तथा CPU के बीच रहती है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਕੈਸ਼ ਮੈਮਰੀ RAM ਤੋਂ ਹੌਲੀ ਹੁੰਦੀ ਹੈ। 2. ਕੈਸ਼ ਮੈਮਰੀ ਉਹ ਡਾਟਾ ਰੱਖਦੀ ਹੈ ਜਿਸ ਦੀ CPU ਨੂੰ ਵਾਰ-ਵਾਰ ਲੋੜ ਪੈਂਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਕੈਸ਼ RAM ਤੋਂ ਤੇਜ਼ ਹੁੰਦੀ ਹੈ ਅਤੇ ਉਸ ਦੇ ਅਤੇ CPU ਦੇ ਵਿਚਕਾਰ ਰਹਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-155",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "How does the CPU find one particular cell in the main memory?",
+   "options": [
+    "By its address",
+    "By its colour",
+    "By its file name",
+    "By its size"
+   ],
+   "explanation": "Every cell of the memory has its own number."
+  },
+  "hi": {
+   "stem": "CPU मुख्य मेमोरी का कोई खास सेल कैसे ढूँढ़ती है?",
+   "options": [
+    "उसके पते (Address) से",
+    "उसके रंग से",
+    "उसकी फाइल के नाम से",
+    "उसके आकार से"
+   ],
+   "explanation": "मेमोरी के हर सेल की अपनी संख्या होती है।"
+  },
+  "pa": {
+   "stem": "CPU ਮੁੱਖ ਮੈਮਰੀ ਦਾ ਕੋਈ ਖ਼ਾਸ ਸੈੱਲ ਕਿਵੇਂ ਲੱਭਦੀ ਹੈ?",
+   "options": [
+    "ਉਸ ਦੇ ਪਤੇ (Address) ਨਾਲ",
+    "ਉਸ ਦੇ ਰੰਗ ਨਾਲ",
+    "ਉਸ ਦੀ ਫ਼ਾਈਲ ਦੇ ਨਾਂ ਨਾਲ",
+    "ਉਸ ਦੇ ਆਕਾਰ ਨਾਲ"
+   ],
+   "explanation": "ਮੈਮਰੀ ਦੇ ਹਰ ਸੈੱਲ ਦਾ ਆਪਣਾ ਨੰਬਰ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-156",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider these statements. 1. An SSD makes no noise while working. 2. A hard disk stores data on magnetic plates. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "An SSD has no moving parts, so it is silent."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. SSD काम करते समय आवाज नहीं करती। 2. हार्ड डिस्क डाटा को चुंबकीय प्लेटों पर रखती है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "SSD में घूमने वाले भाग नहीं होते, इसलिए वह शांत रहती है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. SSD ਕੰਮ ਕਰਦਿਆਂ ਆਵਾਜ਼ ਨਹੀਂ ਕਰਦੀ। 2. ਹਾਰਡ ਡਿਸਕ ਡਾਟੇ ਨੂੰ ਚੁੰਬਕੀ ਪਲੇਟਾਂ ਉੱਤੇ ਰੱਖਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "SSD ਵਿੱਚ ਘੁੰਮਣ ਵਾਲੇ ਹਿੱਸੇ ਨਹੀਂ ਹੁੰਦੇ, ਇਸ ਲਈ ਉਹ ਸ਼ਾਂਤ ਰਹਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-157",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which statement about cache memory is NOT correct?",
+   "options": [
+    "It is costlier than the main memory",
+    "It is smaller than the main memory",
+    "It is slower than the main memory",
+    "It loses its data without power"
+   ],
+   "explanation": "Cache is the faster of the two."
+  },
+  "hi": {
+   "stem": "कैश मेमोरी के बारे में कौन-सा कथन सही नहीं है?",
+   "options": [
+    "यह मुख्य मेमोरी से महँगी है",
+    "यह मुख्य मेमोरी से छोटी है",
+    "यह मुख्य मेमोरी से धीमी है",
+    "बिजली के बिना इसका डाटा मिट जाता है"
+   ],
+   "explanation": "दोनों में कैश अधिक तेज है।"
+  },
+  "pa": {
+   "stem": "ਕੈਸ਼ ਮੈਮਰੀ ਬਾਰੇ ਕਿਹੜਾ ਬਿਆਨ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਇਹ ਮੁੱਖ ਮੈਮਰੀ ਤੋਂ ਮਹਿੰਗੀ ਹੈ",
+    "ਇਹ ਮੁੱਖ ਮੈਮਰੀ ਤੋਂ ਛੋਟੀ ਹੈ",
+    "ਇਹ ਮੁੱਖ ਮੈਮਰੀ ਤੋਂ ਹੌਲੀ ਹੈ",
+    "ਬਿਜਲੀ ਤੋਂ ਬਿਨਾਂ ਇਸ ਦਾ ਡਾਟਾ ਮਿਟ ਜਾਂਦਾ ਹੈ"
+   ],
+   "explanation": "ਦੋਵਾਂ ਵਿੱਚੋਂ ਕੈਸ਼ ਵੱਧ ਤੇਜ਼ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-158",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-002",
+  "qlId": "COM-001-CP-002-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "A computer can do repeated work for hours without getting tired. This quality is called",
+   "options": [
+    "diligence",
+    "versatility",
+    "accuracy",
+    "storage"
+   ],
+   "explanation": "A person makes more mistakes when tired, but a computer does not."
+  },
+  "hi": {
+   "stem": "कंप्यूटर घंटों तक बिना थके एक ही काम कर सकता है। यह गुण क्या कहलाता है?",
+   "options": [
+    "परिश्रमशीलता (Diligence)",
+    "बहुमुखी प्रतिभा (Versatility)",
+    "शुद्धता (Accuracy)",
+    "भंडारण (Storage)"
+   ],
+   "explanation": "थकने पर मनुष्य अधिक गलतियाँ करता है, पर कंप्यूटर नहीं।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਿਊਟਰ ਘੰਟਿਆਂ ਤੱਕ ਬਿਨਾਂ ਥੱਕੇ ਇੱਕੋ ਕੰਮ ਕਰ ਸਕਦਾ ਹੈ। ਇਹ ਗੁਣ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਅਣਥੱਕਤਾ (Diligence)",
+    "ਬਹੁਪੱਖੀ ਯੋਗਤਾ (Versatility)",
+    "ਸ਼ੁੱਧਤਾ (Accuracy)",
+    "ਭੰਡਾਰਨ (Storage)"
+   ],
+   "explanation": "ਥੱਕਣ ਉੱਤੇ ਮਨੁੱਖ ਵੱਧ ਗ਼ਲਤੀਆਂ ਕਰਦਾ ਹੈ, ਪਰ ਕੰਪਿਊਟਰ ਨਹੀਂ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-159",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-002",
+  "qlId": "COM-001-CP-002-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The same computer can type a letter, play music and prepare a budget. This quality is called",
+   "options": [
+    "diligence",
+    "accuracy",
+    "volatility",
+    "versatility"
+   ],
+   "explanation": "It means doing many different kinds of work."
+  },
+  "hi": {
+   "stem": "एक ही कंप्यूटर पत्र टाइप करता है, संगीत बजाता है और बजट बनाता है। यह गुण क्या कहलाता है?",
+   "options": [
+    "परिश्रमशीलता (Diligence)",
+    "शुद्धता (Accuracy)",
+    "अस्थायित्व (Volatility)",
+    "बहुमुखी प्रतिभा (Versatility)"
+   ],
+   "explanation": "इसका अर्थ है अनेक प्रकार के काम करना।"
+  },
+  "pa": {
+   "stem": "ਇੱਕੋ ਕੰਪਿਊਟਰ ਚਿੱਠੀ ਟਾਈਪ ਕਰਦਾ ਹੈ, ਸੰਗੀਤ ਚਲਾਉਂਦਾ ਹੈ ਅਤੇ ਬਜਟ ਬਣਾਉਂਦਾ ਹੈ। ਇਹ ਗੁਣ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਅਣਥੱਕਤਾ (Diligence)",
+    "ਸ਼ੁੱਧਤਾ (Accuracy)",
+    "ਅਸਥਿਰਤਾ (Volatility)",
+    "ਬਹੁਪੱਖੀ ਯੋਗਤਾ (Versatility)"
+   ],
+   "explanation": "ਇਸ ਦਾ ਅਰਥ ਹੈ ਕਈ ਕਿਸਮਾਂ ਦੇ ਕੰਮ ਕਰਨਾ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-160",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-002",
+  "qlId": "COM-001-CP-002-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Keyboard, mouse, printer and scanner joined to a computer are called its",
+   "options": [
+    "registers",
+    "peripheral devices",
+    "processors",
+    "system files"
+   ],
+   "explanation": "They bring data in, take it out or store it."
+  },
+  "hi": {
+   "stem": "कंप्यूटर से जुड़े कीबोर्ड, माउस, प्रिंटर और स्कैनर क्या कहलाते हैं?",
+   "options": [
+    "रजिस्टर",
+    "पेरिफेरल उपकरण",
+    "प्रोसेसर",
+    "सिस्टम फाइलें"
+   ],
+   "explanation": "ये डाटा अंदर लाते, बाहर देते या रखते हैं।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਿਊਟਰ ਨਾਲ ਜੁੜੇ ਕੀ-ਬੋਰਡ, ਮਾਊਸ, ਪ੍ਰਿੰਟਰ ਅਤੇ ਸਕੈਨਰ ਕੀ ਕਹਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਰਜਿਸਟਰ",
+    "ਪੈਰੀਫਿਰਲ ਯੰਤਰ",
+    "ਪ੍ਰੋਸੈੱਸਰ",
+    "ਸਿਸਟਮ ਫ਼ਾਈਲਾਂ"
+   ],
+   "explanation": "ਇਹ ਡਾਟਾ ਅੰਦਰ ਲਿਆਉਂਦੇ, ਬਾਹਰ ਦਿੰਦੇ ਜਾਂ ਰੱਖਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-161",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-002",
+  "qlId": "COM-001-CP-002-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which of these is NOT a peripheral device?",
+   "options": [
+    "CPU",
+    "Printer",
+    "Scanner",
+    "Mouse"
+   ],
+   "explanation": "The CPU is the main processing part of the computer itself."
+  },
+  "hi": {
+   "stem": "इनमें से पेरिफेरल उपकरण कौन-सा नहीं है?",
+   "options": [
+    "CPU",
+    "प्रिंटर",
+    "स्कैनर",
+    "माउस"
+   ],
+   "explanation": "CPU स्वयं कंप्यूटर का मुख्य प्रोसेसिंग भाग है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਪੈਰੀਫਿਰਲ ਯੰਤਰ ਕਿਹੜਾ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "CPU",
+    "ਪ੍ਰਿੰਟਰ",
+    "ਸਕੈਨਰ",
+    "ਮਾਊਸ"
+   ],
+   "explanation": "CPU ਆਪ ਕੰਪਿਊਟਰ ਦਾ ਮੁੱਖ ਪ੍ਰੋਸੈੱਸਿੰਗ ਹਿੱਸਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-162",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-002",
+  "qlId": "COM-001-CP-002-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Consider these statements. 1. The CPU is an output device. 2. The ALU stores files permanently. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "The CPU processes data. The ALU only calculates and compares."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. CPU आउटपुट उपकरण है। 2. ALU फाइलों को स्थायी रूप से रखती है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "CPU डाटा को प्रोसेस करती है। ALU केवल गणना और तुलना करती है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. CPU ਆਊਟਪੁਟ ਯੰਤਰ ਹੈ। 2. ALU ਫ਼ਾਈਲਾਂ ਨੂੰ ਪੱਕੇ ਤੌਰ ਉੱਤੇ ਰੱਖਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "CPU ਡਾਟੇ ਨੂੰ ਪ੍ਰੋਸੈੱਸ ਕਰਦੀ ਹੈ। ALU ਸਿਰਫ਼ ਗਿਣਤੀ ਅਤੇ ਤੁਲਨਾ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-163",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-002",
+  "qlId": "COM-001-CP-002-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What does RISC stand for in processor design?",
+   "options": [
+    "Rapid Instruction Set Computer",
+    "Reduced Instruction Set Computer",
+    "Reduced Internal System Chip",
+    "Random Instruction Storage Chip"
+   ],
+   "explanation": "ARM chips used in phones follow this design. CISC has more complex instructions."
+  },
+  "hi": {
+   "stem": "प्रोसेसर की बनावट में RISC का पूरा नाम क्या है?",
+   "options": [
+    "Rapid Instruction Set Computer",
+    "Reduced Instruction Set Computer",
+    "Reduced Internal System Chip",
+    "Random Instruction Storage Chip"
+   ],
+   "explanation": "फोन की ARM चिप इसी बनावट पर बनती है। CISC में निर्देश अधिक जटिल होते हैं।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੋਸੈੱਸਰ ਦੀ ਬਣਤਰ ਵਿੱਚ RISC ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "Rapid Instruction Set Computer",
+    "Reduced Instruction Set Computer",
+    "Reduced Internal System Chip",
+    "Random Instruction Storage Chip"
+   ],
+   "explanation": "ਫ਼ੋਨ ਦੀ ARM ਚਿੱਪ ਇਸੇ ਬਣਤਰ ਉੱਤੇ ਬਣਦੀ ਹੈ। CISC ਵਿੱਚ ਹਦਾਇਤਾਂ ਵੱਧ ਗੁੰਝਲਦਾਰ ਹੁੰਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-164",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-003",
+  "qlId": "COM-001-CP-003-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which pointing device is built into a laptop just below the keyboard?",
+   "options": [
+    "Joystick",
+    "Light pen",
+    "Trackball",
+    "Touchpad"
+   ],
+   "explanation": "The pointer moves when a finger slides on it."
+  },
+  "hi": {
+   "stem": "लैपटॉप में कीबोर्ड के ठीक नीचे कौन-सा पॉइंटिंग उपकरण बना होता है?",
+   "options": [
+    "जॉयस्टिक",
+    "लाइट पेन",
+    "ट्रैकबॉल",
+    "टचपैड"
+   ],
+   "explanation": "इस पर अँगुली फिराने से पॉइंटर चलता है।"
+  },
+  "pa": {
+   "stem": "ਲੈਪਟਾਪ ਵਿੱਚ ਕੀ-ਬੋਰਡ ਦੇ ਠੀਕ ਹੇਠਾਂ ਕਿਹੜਾ ਪੁਆਇੰਟਿੰਗ ਯੰਤਰ ਬਣਿਆ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਜਾਏਸਟਿੱਕ",
+    "ਲਾਈਟ ਪੈੱਨ",
+    "ਟ੍ਰੈਕਬਾਲ",
+    "ਟੱਚਪੈਡ"
+   ],
+   "explanation": "ਇਸ ਉੱਤੇ ਉਂਗਲ ਫੇਰਨ ਨਾਲ ਪੁਆਇੰਟਰ ਚੱਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-165",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-003",
+  "qlId": "COM-001-CP-003-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In which device is a ball on the top turned by the fingers while the device itself stays still?",
+   "options": [
+    "Optical mouse",
+    "Touchpad",
+    "Stylus",
+    "Trackball"
+   ],
+   "explanation": "It needs less desk space than a mouse."
+  },
+  "hi": {
+   "stem": "किस उपकरण में ऊपर लगी गेंद को अँगुलियों से घुमाते हैं और उपकरण स्वयं स्थिर रहता है?",
+   "options": [
+    "ऑप्टिकल माउस",
+    "टचपैड",
+    "स्टाइलस",
+    "ट्रैकबॉल"
+   ],
+   "explanation": "इसे माउस से कम जगह चाहिए।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਯੰਤਰ ਵਿੱਚ ਉੱਪਰ ਲੱਗੀ ਗੇਂਦ ਨੂੰ ਉਂਗਲਾਂ ਨਾਲ ਘੁਮਾਉਂਦੇ ਹਾਂ ਅਤੇ ਯੰਤਰ ਆਪ ਟਿਕਿਆ ਰਹਿੰਦਾ ਹੈ?",
+   "options": [
+    "ਔਪਟੀਕਲ ਮਾਊਸ",
+    "ਟੱਚਪੈਡ",
+    "ਸਟਾਈਲਸ",
+    "ਟ੍ਰੈਕਬਾਲ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਮਾਊਸ ਤੋਂ ਘੱਟ ਥਾਂ ਚਾਹੀਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-166",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-003",
+  "qlId": "COM-001-CP-003-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which list has only pointing devices?",
+   "options": [
+    "Mouse, printer, speaker",
+    "Mouse, trackball, touchpad",
+    "Keyboard, scanner, plotter",
+    "Monitor, joystick, printer"
+   ],
+   "explanation": "They move the pointer on the screen."
+  },
+  "hi": {
+   "stem": "किस सूची में केवल पॉइंटिंग उपकरण हैं?",
+   "options": [
+    "माउस, प्रिंटर, स्पीकर",
+    "माउस, ट्रैकबॉल, टचपैड",
+    "कीबोर्ड, स्कैनर, प्लॉटर",
+    "मॉनिटर, जॉयस्टिक, प्रिंटर"
+   ],
+   "explanation": "ये स्क्रीन पर पॉइंटर को चलाते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਸੂਚੀ ਵਿੱਚ ਸਿਰਫ਼ ਪੁਆਇੰਟਿੰਗ ਯੰਤਰ ਹਨ?",
+   "options": [
+    "ਮਾਊਸ, ਪ੍ਰਿੰਟਰ, ਸਪੀਕਰ",
+    "ਮਾਊਸ, ਟ੍ਰੈਕਬਾਲ, ਟੱਚਪੈਡ",
+    "ਕੀ-ਬੋਰਡ, ਸਕੈਨਰ, ਪਲੌਟਰ",
+    "ਮਾਨੀਟਰ, ਜਾਏਸਟਿੱਕ, ਪ੍ਰਿੰਟਰ"
+   ],
+   "explanation": "ਇਹ ਸਕਰੀਨ ਉੱਤੇ ਪੁਆਇੰਟਰ ਨੂੰ ਚਲਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-167",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-003",
+  "qlId": "COM-001-CP-003-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. OMR is used to check answer sheets with darkened circles. 2. MICR is used to scan the goods in a shop. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Shops use a barcode reader. MICR is used on cheques."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. गोले भरी उत्तर-पुस्तिकाएँ जाँचने में OMR काम आता है। 2. दुकान का सामान स्कैन करने में MICR काम आता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "दुकानों में बारकोड रीडर चलता है। MICR चेक पर काम आता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਗੋਲੇ ਭਰੀਆਂ ਉੱਤਰ-ਪੱਤਰੀਆਂ ਜਾਂਚਣ ਵਿੱਚ OMR ਕੰਮ ਆਉਂਦਾ ਹੈ। 2. ਦੁਕਾਨ ਦਾ ਸਮਾਨ ਸਕੈਨ ਕਰਨ ਵਿੱਚ MICR ਕੰਮ ਆਉਂਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਦੁਕਾਨਾਂ ਵਿੱਚ ਬਾਰਕੋਡ ਰੀਡਰ ਚੱਲਦਾ ਹੈ। MICR ਚੈੱਕਾਂ ਉੱਤੇ ਕੰਮ ਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-168",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-003",
+  "qlId": "COM-001-CP-003-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which device could be pointed straight at a CRT screen to draw or choose?",
+   "options": [
+    "Light pen",
+    "Barcode reader",
+    "Webcam",
+    "Trackball"
+   ],
+   "explanation": "It senses the light coming from the screen."
+  },
+  "hi": {
+   "stem": "किस उपकरण को सीधे CRT स्क्रीन पर रखकर चित्र बनाते या विकल्प चुनते थे?",
+   "options": [
+    "लाइट पेन",
+    "बारकोड रीडर",
+    "वेबकैम",
+    "ट्रैकबॉल"
+   ],
+   "explanation": "यह स्क्रीन से आने वाले प्रकाश को पहचानता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਯੰਤਰ ਨੂੰ ਸਿੱਧਾ CRT ਸਕਰੀਨ ਉੱਤੇ ਰੱਖ ਕੇ ਤਸਵੀਰ ਬਣਾਉਂਦੇ ਜਾਂ ਵਿਕਲਪ ਚੁਣਦੇ ਸਨ?",
+   "options": [
+    "ਲਾਈਟ ਪੈੱਨ",
+    "ਬਾਰਕੋਡ ਰੀਡਰ",
+    "ਵੈੱਬਕੈਮ",
+    "ਟ੍ਰੈਕਬਾਲ"
+   ],
+   "explanation": "ਇਹ ਸਕਰੀਨ ਤੋਂ ਆਉਂਦੇ ਪ੍ਰਕਾਸ਼ ਨੂੰ ਪਛਾਣਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-169",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-004",
+  "qlId": "COM-001-CP-004-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The number of times a screen redraws its picture in one second is its",
+   "options": [
+    "resolution",
+    "refresh rate",
+    "aspect ratio",
+    "brightness"
+   ],
+   "explanation": "It is measured in hertz. A common value is 60 Hz."
+  },
+  "hi": {
+   "stem": "स्क्रीन एक सेकंड में जितनी बार चित्र दोबारा बनाती है, वह क्या कहलाता है?",
+   "options": [
+    "रिजोल्यूशन",
+    "रिफ्रेश रेट",
+    "आस्पेक्ट रेशियो",
+    "ब्राइटनेस"
+   ],
+   "explanation": "इसे हर्ट्ज में मापते हैं। सामान्य मान 60 Hz है।"
+  },
+  "pa": {
+   "stem": "ਸਕਰੀਨ ਇੱਕ ਸਕਿੰਟ ਵਿੱਚ ਜਿੰਨੀ ਵਾਰ ਤਸਵੀਰ ਮੁੜ ਬਣਾਉਂਦੀ ਹੈ, ਉਹ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਰੈਜ਼ੋਲੂਸ਼ਨ",
+    "ਰਿਫ੍ਰੈੱਸ਼ ਰੇਟ",
+    "ਆਸਪੈਕਟ ਰੇਸ਼ੋ",
+    "ਬ੍ਰਾਈਟਨੈੱਸ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਹਰਟਜ਼ ਵਿੱਚ ਮਾਪਦੇ ਹਨ। ਆਮ ਮੁੱਲ 60 Hz ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-170",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-004",
+  "qlId": "COM-001-CP-004-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. A laser printer is an impact printer. 2. A dot matrix printer makes noise while printing. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "A laser printer does not strike the paper, so it is non-impact."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. लेजर प्रिंटर इम्पैक्ट प्रिंटर है। 2. डॉट मैट्रिक्स प्रिंटर छापते समय आवाज करता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "लेजर प्रिंटर कागज पर चोट नहीं करता, इसलिए वह नॉन-इम्पैक्ट है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਲੇਜ਼ਰ ਪ੍ਰਿੰਟਰ ਇੰਪੈਕਟ ਪ੍ਰਿੰਟਰ ਹੈ। 2. ਡਾਟ ਮੈਟ੍ਰਿਕਸ ਪ੍ਰਿੰਟਰ ਛਾਪਣ ਵੇਲੇ ਆਵਾਜ਼ ਕਰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਲੇਜ਼ਰ ਪ੍ਰਿੰਟਰ ਕਾਗ਼ਜ਼ ਉੱਤੇ ਸੱਟ ਨਹੀਂ ਮਾਰਦਾ, ਇਸ ਲਈ ਉਹ ਨੌਨ-ਇੰਪੈਕਟ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-171",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which person is NOT matched with the correct invention?",
+   "options": [
+    "Dennis Ritchie – computer mouse",
+    "Blaise Pascal – Pascaline",
+    "Charles Babbage – Analytical Engine",
+    "Tim Berners-Lee – World Wide Web"
+   ],
+   "explanation": "Dennis Ritchie made the C language. Douglas Engelbart invented the mouse."
+  },
+  "hi": {
+   "stem": "किस व्यक्ति का आविष्कार सही नहीं लिखा है?",
+   "options": [
+    "डेनिस रिची – कंप्यूटर माउस",
+    "ब्लेज पास्कल – पास्कलाइन",
+    "चार्ल्स बैबेज – एनालिटिकल इंजन",
+    "टिम बर्नर्स-ली – वर्ल्ड वाइड वेब"
+   ],
+   "explanation": "डेनिस रिची ने C भाषा बनाई। माउस डगलस एंगेलबार्ट ने बनाया।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਵਿਅਕਤੀ ਦੀ ਕਾਢ ਸਹੀ ਨਹੀਂ ਲਿਖੀ ਹੈ?",
+   "options": [
+    "ਡੈਨਿਸ ਰਿਚੀ – ਕੰਪਿਊਟਰ ਮਾਊਸ",
+    "ਬਲੇਜ਼ ਪਾਸਕਲ – ਪਾਸਕਲਾਈਨ",
+    "ਚਾਰਲਸ ਬੈਬੇਜ – ਐਨਾਲਿਟੀਕਲ ਇੰਜਣ",
+    "ਟਿਮ ਬਰਨਰਜ਼-ਲੀ – ਵਰਲਡ ਵਾਈਡ ਵੈੱਬ"
+   ],
+   "explanation": "ਡੈਨਿਸ ਰਿਚੀ ਨੇ C ਭਾਸ਼ਾ ਬਣਾਈ। ਮਾਊਸ ਡਗਲਸ ਐਂਗਲਬਾਰਟ ਨੇ ਬਣਾਇਆ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-172",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider these statements. 1. First-generation computers used machine language. 2. First-generation computers gave out a lot of heat. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Their vacuum tubes became very hot."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. पहली पीढ़ी के कंप्यूटर मशीनी भाषा पर चलते थे। 2. पहली पीढ़ी के कंप्यूटर बहुत गर्मी छोड़ते थे। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "उनकी वैक्यूम ट्यूब बहुत गर्म हो जाती थीं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਪਹਿਲੀ ਪੀੜ੍ਹੀ ਦੇ ਕੰਪਿਊਟਰ ਮਸ਼ੀਨੀ ਭਾਸ਼ਾ ਉੱਤੇ ਚੱਲਦੇ ਸਨ। 2. ਪਹਿਲੀ ਪੀੜ੍ਹੀ ਦੇ ਕੰਪਿਊਟਰ ਬਹੁਤ ਗਰਮੀ ਛੱਡਦੇ ਸਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਦੀਆਂ ਵੈਕਿਊਮ ਟਿਊਬਾਂ ਬਹੁਤ ਗਰਮ ਹੋ ਜਾਂਦੀਆਂ ਸਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-173",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. ENIAC was an electronic computer. 2. The Pascaline could be programmed by the user. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "The Pascaline was only a mechanical adding machine."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. ENIAC इलेक्ट्रॉनिक कंप्यूटर था। 2. पास्कलाइन को उपयोगकर्ता प्रोग्राम कर सकता था। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "पास्कलाइन केवल जोड़ने वाली यांत्रिक मशीन थी।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ENIAC ਇਲੈਕਟ੍ਰੌਨਿਕ ਕੰਪਿਊਟਰ ਸੀ। 2. ਪਾਸਕਲਾਈਨ ਨੂੰ ਵਰਤੋਂਕਾਰ ਪ੍ਰੋਗਰਾਮ ਕਰ ਸਕਦਾ ਸੀ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਪਾਸਕਲਾਈਨ ਸਿਰਫ਼ ਜੋੜਨ ਵਾਲੀ ਮਕੈਨੀਕਲ ਮਸ਼ੀਨ ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-174",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The statement that the number of transistors on a chip doubles about every two years is called",
+   "options": [
+    "Moore’s law",
+    "Ohm’s law",
+    "Newton’s law",
+    "Boyle’s law"
+   ],
+   "explanation": "Gordon Moore was one of the founders of Intel."
+  },
+  "hi": {
+   "stem": "चिप पर ट्रांजिस्टर की संख्या लगभग हर दो वर्ष में दोगुनी होती है, यह कथन क्या कहलाता है?",
+   "options": [
+    "मूर का नियम",
+    "ओम का नियम",
+    "न्यूटन का नियम",
+    "बॉयल का नियम"
+   ],
+   "explanation": "गॉर्डन मूर Intel के संस्थापकों में से एक थे।"
+  },
+  "pa": {
+   "stem": "ਚਿੱਪ ਉੱਤੇ ਟ੍ਰਾਂਜ਼ਿਸਟਰਾਂ ਦੀ ਗਿਣਤੀ ਲਗਭਗ ਹਰ ਦੋ ਸਾਲਾਂ ਵਿੱਚ ਦੁੱਗਣੀ ਹੁੰਦੀ ਹੈ, ਇਹ ਗੱਲ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਮੂਰ ਦਾ ਨਿਯਮ",
+    "ਓਹਮ ਦਾ ਨਿਯਮ",
+    "ਨਿਊਟਨ ਦਾ ਨਿਯਮ",
+    "ਬੌਇਲ ਦਾ ਨਿਯਮ"
+   ],
+   "explanation": "ਗੌਰਡਨ ਮੂਰ Intel ਦੇ ਬਾਨੀਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-175",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-007",
+  "qlId": "COM-001-CP-007-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Why is a fan or heat sink fitted on the processor?",
+   "options": [
+    "To make it louder",
+    "To store data",
+    "To clean the disk",
+    "To keep it cool"
+   ],
+   "explanation": "A processor slows down or shuts off when it gets too hot."
+  },
+  "hi": {
+   "stem": "प्रोसेसर पर पंखा या हीट सिंक क्यों लगाया जाता है?",
+   "options": [
+    "उसकी आवाज बढ़ाने के लिए",
+    "डाटा रखने के लिए",
+    "डिस्क साफ करने के लिए",
+    "उसे ठंडा रखने के लिए"
+   ],
+   "explanation": "बहुत गर्म होने पर प्रोसेसर धीमा या बंद हो जाता है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੋਸੈੱਸਰ ਉੱਤੇ ਪੱਖਾ ਜਾਂ ਹੀਟ ਸਿੰਕ ਕਿਉਂ ਲਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਉਸ ਦੀ ਆਵਾਜ਼ ਵਧਾਉਣ ਲਈ",
+    "ਡਾਟਾ ਰੱਖਣ ਲਈ",
+    "ਡਿਸਕ ਸਾਫ਼ ਕਰਨ ਲਈ",
+    "ਉਸ ਨੂੰ ਠੰਢਾ ਰੱਖਣ ਲਈ"
+   ],
+   "explanation": "ਬਹੁਤ ਗਰਮ ਹੋਣ ਉੱਤੇ ਪ੍ਰੋਸੈੱਸਰ ਹੌਲੀ ਜਾਂ ਬੰਦ ਹੋ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-176",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-007",
+  "qlId": "COM-001-CP-007-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "After it starts a DMA transfer, the CPU",
+   "options": [
+    "must copy each byte itself",
+    "is free to do other work",
+    "switches off the memory",
+    "stops until the next restart"
+   ],
+   "explanation": "The DMA controller moves the data and then informs the CPU."
+  },
+  "hi": {
+   "stem": "DMA से डाटा भेजना शुरू कराने के बाद CPU क्या करती है?",
+   "options": [
+    "हर बाइट स्वयं कॉपी करती है",
+    "दूसरे काम के लिए खाली रहती है",
+    "मेमोरी को बंद करती है",
+    "अगले रीस्टार्ट तक रुकी रहती है"
+   ],
+   "explanation": "DMA कंट्रोलर डाटा पहुँचाकर CPU को सूचना देता है।"
+  },
+  "pa": {
+   "stem": "DMA ਨਾਲ ਡਾਟਾ ਭੇਜਣਾ ਸ਼ੁਰੂ ਕਰਾਉਣ ਤੋਂ ਬਾਅਦ CPU ਕੀ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "ਹਰ ਬਾਈਟ ਆਪ ਕਾਪੀ ਕਰਦੀ ਹੈ",
+    "ਦੂਜੇ ਕੰਮ ਲਈ ਵਿਹਲੀ ਰਹਿੰਦੀ ਹੈ",
+    "ਮੈਮਰੀ ਨੂੰ ਬੰਦ ਕਰਦੀ ਹੈ",
+    "ਅਗਲੇ ਰੀਸਟਾਰਟ ਤੱਕ ਰੁਕੀ ਰਹਿੰਦੀ ਹੈ"
+   ],
+   "explanation": "DMA ਕੰਟਰੋਲਰ ਡਾਟਾ ਪਹੁੰਚਾ ਕੇ CPU ਨੂੰ ਸੂਚਨਾ ਦਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
   "id": "COM-002-CUR-001",
   "packageId": "COM-002",
   "cpId": "COM-002-CP-001",
@@ -9801,6 +10713,766 @@
     "ਤਸਵੀਰ ਬਣਾਉਣਾ, ਸਾਦੀ ਲਿਖਤ, ਅਟਕੇ ਪ੍ਰੋਗਰਾਮ ਬੰਦ ਕਰਨਾ"
    ],
    "explanation": "ਇਹ ਤਿੰਨੇ Windows ਦੇ ਨਾਲ ਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-107",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. The operating system is system software. 2. A computer can print a letter without any driver or operating system. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Printing needs the operating system and the printer driver."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. ऑपरेटिंग सिस्टम सिस्टम सॉफ्टवेयर है। 2. कंप्यूटर बिना ड्राइवर और ऑपरेटिंग सिस्टम के पत्र छाप सकता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "छपाई के लिए ऑपरेटिंग सिस्टम और प्रिंटर ड्राइवर चाहिए।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਸਿਸਟਮ ਸਾਫ਼ਟਵੇਅਰ ਹੈ। 2. ਕੰਪਿਊਟਰ ਬਿਨਾਂ ਡਰਾਈਵਰ ਅਤੇ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਦੇ ਚਿੱਠੀ ਛਾਪ ਸਕਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਛਪਾਈ ਲਈ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਅਤੇ ਪ੍ਰਿੰਟਰ ਡਰਾਈਵਰ ਚਾਹੀਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-108",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Keeping a record of the CPU time and other resources used by each user is called",
+   "options": [
+    "disk formatting",
+    "file sharing",
+    "job accounting",
+    "spooling"
+   ],
+   "explanation": "It is one of the functions of an operating system."
+  },
+  "hi": {
+   "stem": "हर उपयोगकर्ता ने कितना CPU समय और अन्य संसाधन लगाए, इसका हिसाब रखना क्या कहलाता है?",
+   "options": [
+    "डिस्क फॉर्मेटिंग",
+    "फाइल शेयरिंग",
+    "जॉब अकाउंटिंग",
+    "स्पूलिंग"
+   ],
+   "explanation": "यह ऑपरेटिंग सिस्टम के कामों में से एक है।"
+  },
+  "pa": {
+   "stem": "ਹਰ ਵਰਤੋਂਕਾਰ ਨੇ ਕਿੰਨਾ CPU ਸਮਾਂ ਅਤੇ ਹੋਰ ਸਾਧਨ ਵਰਤੇ, ਇਸ ਦਾ ਹਿਸਾਬ ਰੱਖਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਡਿਸਕ ਫਾਰਮੈਟਿੰਗ",
+    "ਫ਼ਾਈਲ ਸ਼ੇਅਰਿੰਗ",
+    "ਜੌਬ ਅਕਾਊਂਟਿੰਗ",
+    "ਸਪੂਲਿੰਗ"
+   ],
+   "explanation": "ਇਹ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਦੇ ਕੰਮਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-109",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. Linux is open-source software. 2. macOS is made by Microsoft. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "macOS is made by Apple."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. Linux ओपन सोर्स सॉफ्टवेयर है। 2. macOS को Microsoft बनाता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "macOS को Apple बनाता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. Linux ਓਪਨ ਸੋਰਸ ਸਾਫ਼ਟਵੇਅਰ ਹੈ। 2. macOS ਨੂੰ Microsoft ਬਣਾਉਂਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "macOS ਨੂੰ Apple ਬਣਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-110",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-002",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which of these is NOT an operating system?",
+   "options": [
+    "WordPress",
+    "Linux",
+    "Windows 11",
+    "Android"
+   ],
+   "explanation": "WordPress is used to build websites and blogs."
+  },
+  "hi": {
+   "stem": "इनमें से ऑपरेटिंग सिस्टम कौन-सा नहीं है?",
+   "options": [
+    "WordPress",
+    "Linux",
+    "Windows 11",
+    "Android"
+   ],
+   "explanation": "WordPress वेबसाइट और ब्लॉग बनाने के लिए है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਕਿਹੜਾ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "WordPress",
+    "Linux",
+    "Windows 11",
+    "Android"
+   ],
+   "explanation": "WordPress ਵੈੱਬਸਾਈਟਾਂ ਅਤੇ ਬਲੌਗ ਬਣਾਉਣ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-111",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Google’s operating system for light laptops that work mainly online is",
+   "options": [
+    "Android Auto",
+    "iOS",
+    "Solaris",
+    "ChromeOS"
+   ],
+   "explanation": "Such laptops are called Chromebooks."
+  },
+  "hi": {
+   "stem": "मुख्यतः ऑनलाइन काम करने वाले हल्के लैपटॉप के लिए Google का ऑपरेटिंग सिस्टम कौन-सा है?",
+   "options": [
+    "Android Auto",
+    "iOS",
+    "Solaris",
+    "ChromeOS"
+   ],
+   "explanation": "ऐसे लैपटॉप Chromebook कहलाते हैं।"
+  },
+  "pa": {
+   "stem": "ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਆਨਲਾਈਨ ਕੰਮ ਕਰਨ ਵਾਲੇ ਹਲਕੇ ਲੈਪਟਾਪਾਂ ਲਈ Google ਦਾ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "Android Auto",
+    "iOS",
+    "Solaris",
+    "ChromeOS"
+   ],
+   "explanation": "ਅਜਿਹੇ ਲੈਪਟਾਪ Chromebook ਕਹਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-112",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In Round Robin scheduling, each process gets",
+   "options": [
+    "the CPU till it ends",
+    "a fixed time slice in turn",
+    "the CPU only at night",
+    "a different computer"
+   ],
+   "explanation": "After its turn, the process goes to the end of the queue."
+  },
+  "hi": {
+   "stem": "राउंड रॉबिन शेड्यूलिंग में हर प्रोसेस को क्या मिलता है?",
+   "options": [
+    "पूरा होने तक CPU",
+    "बारी-बारी से तय समय",
+    "केवल रात में CPU",
+    "एक अलग कंप्यूटर"
+   ],
+   "explanation": "बारी के बाद प्रोसेस कतार के अंत में चला जाता है।"
+  },
+  "pa": {
+   "stem": "ਰਾਊਂਡ ਰੌਬਿਨ ਸ਼ਡਿਊਲਿੰਗ ਵਿੱਚ ਹਰ ਪ੍ਰੋਸੈੱਸ ਨੂੰ ਕੀ ਮਿਲਦਾ ਹੈ?",
+   "options": [
+    "ਪੂਰਾ ਹੋਣ ਤੱਕ CPU",
+    "ਵਾਰੀ-ਵਾਰੀ ਮਿਥਿਆ ਸਮਾਂ",
+    "ਸਿਰਫ਼ ਰਾਤ ਨੂੰ CPU",
+    "ਇੱਕ ਵੱਖਰਾ ਕੰਪਿਊਟਰ"
+   ],
+   "explanation": "ਵਾਰੀ ਤੋਂ ਬਾਅਦ ਪ੍ਰੋਸੈੱਸ ਕਤਾਰ ਦੇ ਅੰਤ ਵਿੱਚ ਚਲਾ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-113",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Dividing memory into equal small blocks so that a program can be kept in separate places is called",
+   "options": [
+    "paging",
+    "booting",
+    "spooling",
+    "scheduling"
+   ],
+   "explanation": "The matching blocks in the RAM are called frames."
+  },
+  "hi": {
+   "stem": "मेमोरी को बराबर छोटे भागों में बाँटना, ताकि प्रोग्राम अलग-अलग जगह रखा जा सके, क्या कहलाता है?",
+   "options": [
+    "पेजिंग",
+    "बूटिंग",
+    "स्पूलिंग",
+    "शेड्यूलिंग"
+   ],
+   "explanation": "RAM के ऐसे भाग फ्रेम कहलाते हैं।"
+  },
+  "pa": {
+   "stem": "ਮੈਮਰੀ ਨੂੰ ਬਰਾਬਰ ਛੋਟੇ ਭਾਗਾਂ ਵਿੱਚ ਵੰਡਣਾ, ਤਾਂ ਜੋ ਪ੍ਰੋਗਰਾਮ ਵੱਖ-ਵੱਖ ਥਾਂ ਰੱਖਿਆ ਜਾ ਸਕੇ, ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪੇਜਿੰਗ",
+    "ਬੂਟਿੰਗ",
+    "ਸਪੂਲਿੰਗ",
+    "ਸ਼ਡਿਊਲਿੰਗ"
+   ],
+   "explanation": "RAM ਦੇ ਅਜਿਹੇ ਭਾਗ ਫਰੇਮ ਕਹਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-114",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Having two operating systems on one computer and choosing one at start-up is called",
+   "options": [
+    "warm booting",
+    "multitasking",
+    "dual booting",
+    "hibernation"
+   ],
+   "explanation": "Windows and Linux are often kept together in this way."
+  },
+  "hi": {
+   "stem": "एक कंप्यूटर में दो ऑपरेटिंग सिस्टम रखकर शुरू करते समय एक चुनना क्या कहलाता है?",
+   "options": [
+    "वार्म बूटिंग",
+    "मल्टीटास्किंग",
+    "डुअल बूटिंग",
+    "हाइबरनेशन"
+   ],
+   "explanation": "Windows और Linux अक्सर इसी तरह साथ रखे जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਕੰਪਿਊਟਰ ਵਿੱਚ ਦੋ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਰੱਖ ਕੇ ਸ਼ੁਰੂ ਕਰਨ ਵੇਲੇ ਇੱਕ ਚੁਣਨਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਵਾਰਮ ਬੂਟਿੰਗ",
+    "ਮਲਟੀਟਾਸਕਿੰਗ",
+    "ਡੁਅਲ ਬੂਟਿੰਗ",
+    "ਹਾਈਬਰਨੇਸ਼ਨ"
+   ],
+   "explanation": "Windows ਅਤੇ Linux ਅਕਸਰ ਇਸੇ ਤਰ੍ਹਾਂ ਇਕੱਠੇ ਰੱਖੇ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-115",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which Windows account can install programs and change settings for all users?",
+   "options": [
+    "Guest",
+    "Administrator",
+    "Standard",
+    "Child"
+   ],
+   "explanation": "Daily work is safer from a standard account."
+  },
+  "hi": {
+   "stem": "Windows का कौन-सा खाता प्रोग्राम इंस्टॉल कर सकता है और सभी के लिए सेटिंग बदल सकता है?",
+   "options": [
+    "Guest",
+    "Administrator",
+    "Standard",
+    "Child"
+   ],
+   "explanation": "रोज का काम Standard खाते से करना अधिक सुरक्षित है।"
+  },
+  "pa": {
+   "stem": "Windows ਦਾ ਕਿਹੜਾ ਖਾਤਾ ਪ੍ਰੋਗਰਾਮ ਇੰਸਟਾਲ ਕਰ ਸਕਦਾ ਹੈ ਅਤੇ ਸਾਰਿਆਂ ਲਈ ਸੈਟਿੰਗ ਬਦਲ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "Guest",
+    "Administrator",
+    "Standard",
+    "Child"
+   ],
+   "explanation": "ਰੋਜ਼ ਦਾ ਕੰਮ Standard ਖਾਤੇ ਤੋਂ ਕਰਨਾ ਵੱਧ ਸੁਰੱਖਿਅਤ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-116",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which Windows feature takes the system settings back to an earlier date?",
+   "options": [
+    "Disk Cleanup",
+    "Recycle Bin",
+    "Task Scheduler",
+    "System Restore"
+   ],
+   "explanation": "It does not delete the user’s own documents."
+  },
+  "hi": {
+   "stem": "Windows की कौन-सी सुविधा सिस्टम की सेटिंग को पहले की तारीख पर लौटाती है?",
+   "options": [
+    "Disk Cleanup",
+    "Recycle Bin",
+    "Task Scheduler",
+    "System Restore"
+   ],
+   "explanation": "इससे उपयोगकर्ता के अपने दस्तावेज नहीं मिटते।"
+  },
+  "pa": {
+   "stem": "Windows ਦੀ ਕਿਹੜੀ ਸਹੂਲਤ ਸਿਸਟਮ ਦੀ ਸੈਟਿੰਗ ਨੂੰ ਪਹਿਲਾਂ ਦੀ ਤਰੀਕ ਉੱਤੇ ਮੋੜਦੀ ਹੈ?",
+   "options": [
+    "Disk Cleanup",
+    "Recycle Bin",
+    "Task Scheduler",
+    "System Restore"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਵਰਤੋਂਕਾਰ ਦੇ ਆਪਣੇ ਦਸਤਾਵੇਜ਼ ਨਹੀਂ ਮਿਟਦੇ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-117",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Consider these statements. 1. Two files in the same folder can have the same full name. 2. A folder cannot contain another folder. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Windows does not allow the same name twice, but folders can hold folders."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. एक ही फोल्डर में दो फाइलों का पूरा नाम एक जैसा हो सकता है। 2. एक फोल्डर में दूसरा फोल्डर नहीं रह सकता। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "Windows एक ही नाम दो बार नहीं रखने देता, पर फोल्डर में फोल्डर रह सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਇੱਕੋ ਫੋਲਡਰ ਵਿੱਚ ਦੋ ਫ਼ਾਈਲਾਂ ਦਾ ਪੂਰਾ ਨਾਂ ਇੱਕੋ ਜਿਹਾ ਹੋ ਸਕਦਾ ਹੈ। 2. ਇੱਕ ਫੋਲਡਰ ਵਿੱਚ ਦੂਜਾ ਫੋਲਡਰ ਨਹੀਂ ਰਹਿ ਸਕਦਾ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "Windows ਇੱਕੋ ਨਾਂ ਦੋ ਵਾਰ ਨਹੀਂ ਰੱਖਣ ਦਿੰਦਾ, ਪਰ ਫੋਲਡਰ ਵਿੱਚ ਫੋਲਡਰ ਰਹਿ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-118",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which list has only picture file extensions?",
+   "options": [
+    ".jpg, .mp3, .txt",
+    ".jpg, .png, .bmp",
+    ".png, .exe, .docx",
+    ".gif, .mp4, .xlsx"
+   ],
+   "explanation": ".mp3 is for sound and .mp4 is for video."
+  },
+  "hi": {
+   "stem": "किस सूची में केवल चित्र फाइल के एक्सटेंशन हैं?",
+   "options": [
+    ".jpg, .mp3, .txt",
+    ".jpg, .png, .bmp",
+    ".png, .exe, .docx",
+    ".gif, .mp4, .xlsx"
+   ],
+   "explanation": ".mp3 ध्वनि के लिए और .mp4 वीडियो के लिए है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਸੂਚੀ ਵਿੱਚ ਸਿਰਫ਼ ਤਸਵੀਰ ਫ਼ਾਈਲਾਂ ਦੇ ਐਕਸਟੈਂਸ਼ਨ ਹਨ?",
+   "options": [
+    ".jpg, .mp3, .txt",
+    ".jpg, .png, .bmp",
+    ".png, .exe, .docx",
+    ".gif, .mp4, .xlsx"
+   ],
+   "explanation": ".mp3 ਆਵਾਜ਼ ਲਈ ਅਤੇ .mp4 ਵੀਡੀਓ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-119",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-011",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. Emptying the Recycle Bin restores its files. 2. A file in the Recycle Bin can be put back in its old folder. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Emptying it deletes the files."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. Recycle Bin खाली करने से फाइलें लौट आती हैं। 2. Recycle Bin की फाइल पुराने फोल्डर में लौटाई जा सकती है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "उसे खाली करने पर फाइलें मिट जाती हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. Recycle Bin ਖ਼ਾਲੀ ਕਰਨ ਨਾਲ ਫ਼ਾਈਲਾਂ ਵਾਪਸ ਆ ਜਾਂਦੀਆਂ ਹਨ। 2. Recycle Bin ਦੀ ਫ਼ਾਈਲ ਪੁਰਾਣੇ ਫੋਲਡਰ ਵਿੱਚ ਮੋੜੀ ਜਾ ਸਕਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਖ਼ਾਲੀ ਕਰਨ ਉੱਤੇ ਫ਼ਾਈਲਾਂ ਮਿਟ ਜਾਂਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-120",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-012",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which function key starts a search for files and folders in Windows File Explorer?",
+   "options": [
+    "F3",
+    "F2",
+    "F8",
+    "F12"
+   ],
+   "explanation": "F2 is used to rename a file."
+  },
+  "hi": {
+   "stem": "Windows File Explorer में फाइल और फोल्डर खोजने की फंक्शन कुंजी कौन-सी है?",
+   "options": [
+    "F3",
+    "F2",
+    "F8",
+    "F12"
+   ],
+   "explanation": "F2 फाइल का नाम बदलने के लिए है।"
+  },
+  "pa": {
+   "stem": "Windows File Explorer ਵਿੱਚ ਫ਼ਾਈਲਾਂ ਅਤੇ ਫੋਲਡਰ ਲੱਭਣ ਵਾਲੀ ਫੰਕਸ਼ਨ ਕੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "F3",
+    "F2",
+    "F8",
+    "F12"
+   ],
+   "explanation": "F2 ਫ਼ਾਈਲ ਦਾ ਨਾਂ ਬਦਲਣ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-121",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-012",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "A window is not maximised. Which shortcut minimises it to the taskbar?",
+   "options": [
+    "Windows + Up Arrow",
+    "Windows + Down Arrow",
+    "Alt + F4",
+    "Windows + L"
+   ],
+   "explanation": "Windows + Up Arrow makes the window fill the screen."
+  },
+  "hi": {
+   "stem": "विंडो पूरी स्क्रीन पर नहीं है। उसे टास्कबार पर मिनिमाइज करने का शॉर्टकट कौन-सा है?",
+   "options": [
+    "Windows + Up Arrow",
+    "Windows + Down Arrow",
+    "Alt + F4",
+    "Windows + L"
+   ],
+   "explanation": "Windows + Up Arrow से विंडो पूरी स्क्रीन पर आती है।"
+  },
+  "pa": {
+   "stem": "ਵਿੰਡੋ ਪੂਰੀ ਸਕਰੀਨ ਉੱਤੇ ਨਹੀਂ ਹੈ। ਉਸ ਨੂੰ ਟਾਸਕਬਾਰ ਉੱਤੇ ਮਿਨੀਮਾਈਜ਼ ਕਰਨ ਦਾ ਸ਼ਾਰਟਕੱਟ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "Windows + Up Arrow",
+    "Windows + Down Arrow",
+    "Alt + F4",
+    "Windows + L"
+   ],
+   "explanation": "Windows + Up Arrow ਨਾਲ ਵਿੰਡੋ ਪੂਰੀ ਸਕਰੀਨ ਉੱਤੇ ਆਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-122",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-012",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which shortcut shows the list of items copied earlier in Windows 10 and 11?",
+   "options": [
+    "Windows + C",
+    "Ctrl + V",
+    "Windows + H",
+    "Windows + V"
+   ],
+   "explanation": "This list is called the clipboard history."
+  },
+  "hi": {
+   "stem": "Windows 10 और 11 में पहले कॉपी की गई चीजों की सूची किस शॉर्टकट से दिखती है?",
+   "options": [
+    "Windows + C",
+    "Ctrl + V",
+    "Windows + H",
+    "Windows + V"
+   ],
+   "explanation": "इस सूची को क्लिपबोर्ड हिस्ट्री कहते हैं।"
+  },
+  "pa": {
+   "stem": "Windows 10 ਅਤੇ 11 ਵਿੱਚ ਪਹਿਲਾਂ ਕਾਪੀ ਕੀਤੀਆਂ ਚੀਜ਼ਾਂ ਦੀ ਸੂਚੀ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਦਿਸਦੀ ਹੈ?",
+   "options": [
+    "Windows + C",
+    "Ctrl + V",
+    "Windows + H",
+    "Windows + V"
+   ],
+   "explanation": "ਇਸ ਸੂਚੀ ਨੂੰ ਕਲਿੱਪਬੋਰਡ ਹਿਸਟਰੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-123",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-012",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which shortcut opens the emoji panel in Windows 10 and 11?",
+   "options": [
+    "Windows + . (full stop)",
+    "Windows + E",
+    "Ctrl + E",
+    "Alt + . (full stop)"
+   ],
+   "explanation": "Windows + E opens File Explorer."
+  },
+  "hi": {
+   "stem": "Windows 10 और 11 में इमोजी पैनल किस शॉर्टकट से खुलता है?",
+   "options": [
+    "Windows + . (पूर्ण बिंदु)",
+    "Windows + E",
+    "Ctrl + E",
+    "Alt + . (पूर्ण बिंदु)"
+   ],
+   "explanation": "Windows + E से File Explorer खुलता है।"
+  },
+  "pa": {
+   "stem": "Windows 10 ਅਤੇ 11 ਵਿੱਚ ਇਮੋਜੀ ਪੈਨਲ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਖੁੱਲ੍ਹਦਾ ਹੈ?",
+   "options": [
+    "Windows + . (ਬਿੰਦੀ)",
+    "Windows + E",
+    "Ctrl + E",
+    "Alt + . (ਬਿੰਦੀ)"
+   ],
+   "explanation": "Windows + E ਨਾਲ File Explorer ਖੁੱਲ੍ਹਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-124",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-012",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which three keys together open a screen with Lock, Sign out and Task Manager?",
+   "options": [
+    "Ctrl + Shift + Delete",
+    "Alt + Shift + Tab",
+    "Ctrl + Alt + Delete",
+    "Ctrl + Alt + Tab"
+   ],
+   "explanation": "It is useful when the computer does not respond."
+  },
+  "hi": {
+   "stem": "कौन-सी तीन कुंजियाँ साथ दबाने पर Lock, Sign out और Task Manager वाली स्क्रीन खुलती है?",
+   "options": [
+    "Ctrl + Shift + Delete",
+    "Alt + Shift + Tab",
+    "Ctrl + Alt + Delete",
+    "Ctrl + Alt + Tab"
+   ],
+   "explanation": "कंप्यूटर के अटकने पर यह उपयोगी है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀਆਂ ਤਿੰਨ ਕੀਆਂ ਇਕੱਠੀਆਂ ਦੱਬਣ ਉੱਤੇ Lock, Sign out ਅਤੇ Task Manager ਵਾਲੀ ਸਕਰੀਨ ਖੁੱਲ੍ਹਦੀ ਹੈ?",
+   "options": [
+    "Ctrl + Shift + Delete",
+    "Alt + Shift + Tab",
+    "Ctrl + Alt + Delete",
+    "Ctrl + Alt + Tab"
+   ],
+   "explanation": "ਕੰਪਿਊਟਰ ਦੇ ਅਟਕਣ ਉੱਤੇ ਇਹ ਲਾਹੇਵੰਦ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-125",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-013",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider these statements. 1. F2 renames the selected file. 2. Alt + Enter opens the properties of the selected file. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "These shortcuts work in File Explorer."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. F2 से चुनी हुई फाइल का नाम बदलता है। 2. Alt + Enter से चुनी हुई फाइल की Properties खुलती है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "ये शॉर्टकट File Explorer में चलते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. F2 ਨਾਲ ਚੁਣੀ ਹੋਈ ਫ਼ਾਈਲ ਦਾ ਨਾਂ ਬਦਲਦਾ ਹੈ। 2. Alt + Enter ਨਾਲ ਚੁਣੀ ਹੋਈ ਫ਼ਾਈਲ ਦੀਆਂ Properties ਖੁੱਲ੍ਹਦੀਆਂ ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਇਹ ਸ਼ਾਰਟਕੱਟ File Explorer ਵਿੱਚ ਚੱਲਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-126",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-013",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. Alt + F4 minimises the active window. 2. Windows + Down Arrow makes a full-size window smaller. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Alt + F4 closes the active window."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. Alt + F4 सक्रिय विंडो को मिनिमाइज करता है। 2. Windows + Down Arrow पूरी स्क्रीन वाली विंडो को छोटा करता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "Alt + F4 सक्रिय विंडो को बंद करता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. Alt + F4 ਸਰਗਰਮ ਵਿੰਡੋ ਨੂੰ ਮਿਨੀਮਾਈਜ਼ ਕਰਦਾ ਹੈ। 2. Windows + Down Arrow ਪੂਰੀ ਸਕਰੀਨ ਵਾਲੀ ਵਿੰਡੋ ਨੂੰ ਛੋਟਾ ਕਰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "Alt + F4 ਸਰਗਰਮ ਵਿੰਡੋ ਨੂੰ ਬੰਦ ਕਰਦਾ ਹੈ।"
   }
  },
  {
@@ -14592,6 +16264,1336 @@
   }
  },
  {
+  "id": "COM-003-CUR-127",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Tasks in MS Outlook are mainly used to",
+   "options": [
+    "draw charts",
+    "make slides",
+    "scan for viruses",
+    "keep a list of work with due dates"
+   ],
+   "explanation": "A reminder can be set for each piece of work."
+  },
+  "hi": {
+   "stem": "MS Outlook में Tasks का मुख्य उपयोग क्या है?",
+   "options": [
+    "चार्ट बनाना",
+    "स्लाइड बनाना",
+    "वायरस खोजना",
+    "अंतिम तारीख सहित कामों की सूची रखना"
+   ],
+   "explanation": "हर काम के लिए रिमाइंडर लगाया जा सकता है।"
+  },
+  "pa": {
+   "stem": "MS Outlook ਵਿੱਚ Tasks ਦੀ ਮੁੱਖ ਵਰਤੋਂ ਕੀ ਹੈ?",
+   "options": [
+    "ਚਾਰਟ ਬਣਾਉਣਾ",
+    "ਸਲਾਈਡਾਂ ਬਣਾਉਣਾ",
+    "ਵਾਇਰਸ ਲੱਭਣਾ",
+    "ਆਖ਼ਰੀ ਤਰੀਕ ਸਮੇਤ ਕੰਮਾਂ ਦੀ ਸੂਚੀ ਰੱਖਣਾ"
+   ],
+   "explanation": "ਹਰ ਕੰਮ ਲਈ ਰਿਮਾਈਂਡਰ ਲਾਇਆ ਜਾ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-128",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which program of LibreOffice is used to make slides?",
+   "options": [
+    "Writer",
+    "Impress",
+    "Calc",
+    "Draw"
+   ],
+   "explanation": "Its own files have the extension .odp."
+  },
+  "hi": {
+   "stem": "LibreOffice का कौन-सा प्रोग्राम स्लाइड बनाने के लिए है?",
+   "options": [
+    "Writer",
+    "Impress",
+    "Calc",
+    "Draw"
+   ],
+   "explanation": "इसकी अपनी फाइल का एक्सटेंशन .odp है।"
+  },
+  "pa": {
+   "stem": "LibreOffice ਦਾ ਕਿਹੜਾ ਪ੍ਰੋਗਰਾਮ ਸਲਾਈਡਾਂ ਬਣਾਉਣ ਲਈ ਹੈ?",
+   "options": [
+    "Writer",
+    "Impress",
+    "Calc",
+    "Draw"
+   ],
+   "explanation": "ਇਸ ਦੀ ਆਪਣੀ ਫ਼ਾਈਲ ਦਾ ਐਕਸਟੈਂਸ਼ਨ .odp ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-129",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which of these is accounting software?",
+   "options": [
+    "Tally",
+    "Photoshop",
+    "MS Paint",
+    "VLC"
+   ],
+   "explanation": "Shops and firms use it to keep accounts and GST records."
+  },
+  "hi": {
+   "stem": "इनमें से लेखा (अकाउंटिंग) सॉफ्टवेयर कौन-सा है?",
+   "options": [
+    "Tally",
+    "Photoshop",
+    "MS Paint",
+    "VLC"
+   ],
+   "explanation": "दुकानें और फर्में इससे हिसाब और GST का रिकॉर्ड रखती हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਲੇਖਾ (ਅਕਾਊਂਟਿੰਗ) ਸਾਫ਼ਟਵੇਅਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "Tally",
+    "Photoshop",
+    "MS Paint",
+    "VLC"
+   ],
+   "explanation": "ਦੁਕਾਨਾਂ ਅਤੇ ਫਰਮਾਂ ਇਸ ਨਾਲ ਹਿਸਾਬ ਅਤੇ GST ਦਾ ਰਿਕਾਰਡ ਰੱਖਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-130",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider these statements. 1. .pptx is the extension of a PowerPoint file. 2. .docx is the extension of a Word file. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Both have been used since Office 2007."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. .pptx PowerPoint फाइल का एक्सटेंशन है। 2. .docx Word फाइल का एक्सटेंशन है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "दोनों Office 2007 से चल रहे हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. .pptx PowerPoint ਫ਼ਾਈਲ ਦਾ ਐਕਸਟੈਂਸ਼ਨ ਹੈ। 2. .docx Word ਫ਼ਾਈਲ ਦਾ ਐਕਸਟੈਂਸ਼ਨ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਦੋਵੇਂ Office 2007 ਤੋਂ ਚੱਲ ਰਹੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-131",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the default extension of a LibreOffice Writer file?",
+   "options": [
+    ".ods",
+    ".odt",
+    ".docx",
+    ".rtf"
+   ],
+   "explanation": ".ods is a file of LibreOffice Calc."
+  },
+  "hi": {
+   "stem": "LibreOffice Writer की फाइल का सामान्य एक्सटेंशन क्या है?",
+   "options": [
+    ".ods",
+    ".odt",
+    ".docx",
+    ".rtf"
+   ],
+   "explanation": ".ods LibreOffice Calc की फाइल है।"
+  },
+  "pa": {
+   "stem": "LibreOffice Writer ਦੀ ਫ਼ਾਈਲ ਦਾ ਆਮ ਐਕਸਟੈਂਸ਼ਨ ਕੀ ਹੈ?",
+   "options": [
+    ".ods",
+    ".odt",
+    ".docx",
+    ".rtf"
+   ],
+   "explanation": ".ods LibreOffice Calc ਦੀ ਫ਼ਾਈਲ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-132",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider these statements. 1. In MS Word, Ctrl + Z undoes the last action. 2. In MS Word, Ctrl + Y brings back an undone action. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "They are the Undo and Redo shortcuts."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. MS Word में Ctrl + Z पिछली क्रिया वापस लेता है। 2. MS Word में Ctrl + Y वापस ली गई क्रिया लौटाता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "ये Undo और Redo के शॉर्टकट हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. MS Word ਵਿੱਚ Ctrl + Z ਪਿਛਲੀ ਕਾਰਵਾਈ ਵਾਪਸ ਲੈਂਦਾ ਹੈ। 2. MS Word ਵਿੱਚ Ctrl + Y ਵਾਪਸ ਲਈ ਕਾਰਵਾਈ ਮੋੜਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਇਹ Undo ਅਤੇ Redo ਦੇ ਸ਼ਾਰਟਕੱਟ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-133",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. Ctrl + P opens the print options. 2. Ctrl + X pastes the copied text. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Ctrl + X cuts and Ctrl + V pastes."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. Ctrl + P से छपाई के विकल्प खुलते हैं। 2. Ctrl + X से कॉपी किया पाठ चिपकता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "Ctrl + X काटता है और Ctrl + V चिपकाता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. Ctrl + P ਨਾਲ ਛਪਾਈ ਦੇ ਵਿਕਲਪ ਖੁੱਲ੍ਹਦੇ ਹਨ। 2. Ctrl + X ਨਾਲ ਕਾਪੀ ਕੀਤੀ ਲਿਖਤ ਚਿਪਕਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "Ctrl + X ਕੱਟਦਾ ਹੈ ਅਤੇ Ctrl + V ਚਿਪਕਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-134",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which key repeats the last action in MS Word?",
+   "options": [
+    "F6",
+    "F4",
+    "F9",
+    "F11"
+   ],
+   "explanation": "In an Excel formula, the same key adds $ signs to a cell name."
+  },
+  "hi": {
+   "stem": "MS Word में पिछली क्रिया को कौन-सी कुंजी दोहराती है?",
+   "options": [
+    "F6",
+    "F4",
+    "F9",
+    "F11"
+   ],
+   "explanation": "Excel के सूत्र में यही कुंजी सेल के नाम में $ जोड़ती है।"
+  },
+  "pa": {
+   "stem": "MS Word ਵਿੱਚ ਪਿਛਲੀ ਕਾਰਵਾਈ ਨੂੰ ਕਿਹੜੀ ਕੀ ਦੁਹਰਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "F6",
+    "F4",
+    "F9",
+    "F11"
+   ],
+   "explanation": "Excel ਦੇ ਫ਼ਾਰਮੂਲੇ ਵਿੱਚ ਇਹੀ ਕੀ ਸੈੱਲ ਦੇ ਨਾਂ ਵਿੱਚ $ ਜੋੜਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-135",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which shortcut deletes the whole word to the left of the cursor?",
+   "options": [
+    "Ctrl + Delete",
+    "Shift + Tab",
+    "Ctrl + Backspace",
+    "Alt + Home"
+   ],
+   "explanation": "Ctrl + Delete removes the word to the right."
+  },
+  "hi": {
+   "stem": "कर्सर के बाईं ओर का पूरा शब्द किस शॉर्टकट से हटता है?",
+   "options": [
+    "Ctrl + Delete",
+    "Shift + Tab",
+    "Ctrl + Backspace",
+    "Alt + Home"
+   ],
+   "explanation": "Ctrl + Delete दाईं ओर का शब्द हटाता है।"
+  },
+  "pa": {
+   "stem": "ਕਰਸਰ ਦੇ ਖੱਬੇ ਪਾਸੇ ਵਾਲਾ ਪੂਰਾ ਸ਼ਬਦ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਹਟਦਾ ਹੈ?",
+   "options": [
+    "Ctrl + Delete",
+    "Shift + Tab",
+    "Ctrl + Backspace",
+    "Alt + Home"
+   ],
+   "explanation": "Ctrl + Delete ਸੱਜੇ ਪਾਸੇ ਵਾਲਾ ਸ਼ਬਦ ਹਟਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-136",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The Save button of MS Office shows the picture of a",
+   "options": [
+    "floppy disk",
+    "pen drive",
+    "folder",
+    "printer"
+   ],
+   "explanation": "Files were once saved on such disks."
+  },
+  "hi": {
+   "stem": "MS Office के Save बटन पर किसका चित्र होता है?",
+   "options": [
+    "फ्लॉपी डिस्क",
+    "पेन ड्राइव",
+    "फोल्डर",
+    "प्रिंटर"
+   ],
+   "explanation": "पहले फाइलें ऐसी डिस्क पर सहेजी जाती थीं।"
+  },
+  "pa": {
+   "stem": "MS Office ਦੇ Save ਬਟਨ ਉੱਤੇ ਕਿਸ ਦੀ ਤਸਵੀਰ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਫਲੌਪੀ ਡਿਸਕ",
+    "ਪੈੱਨ ਡਰਾਈਵ",
+    "ਫੋਲਡਰ",
+    "ਪ੍ਰਿੰਟਰ"
+   ],
+   "explanation": "ਪਹਿਲਾਂ ਫ਼ਾਈਲਾਂ ਅਜਿਹੀਆਂ ਡਿਸਕਾਂ ਉੱਤੇ ਸਾਂਭੀਆਂ ਜਾਂਦੀਆਂ ਸਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-137",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-001",
+  "qlId": "COM-003-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Match in order: Ctrl + B, Ctrl + S, Ctrl + F.",
+   "options": [
+    "Save, Bold, Find",
+    "Bold, Save, Find",
+    "Find, Save, Bold",
+    "Bold, Find, Save"
+   ],
+   "explanation": "All three work in MS Word."
+  },
+  "hi": {
+   "stem": "Ctrl + B, Ctrl + S और Ctrl + F के काम इसी क्रम में कौन-से हैं?",
+   "options": [
+    "Save, Bold, Find",
+    "Bold, Save, Find",
+    "Find, Save, Bold",
+    "Bold, Find, Save"
+   ],
+   "explanation": "ये तीनों MS Word में चलते हैं।"
+  },
+  "pa": {
+   "stem": "Ctrl + B, Ctrl + S ਅਤੇ Ctrl + F ਦੇ ਕੰਮ ਇਸੇ ਤਰਤੀਬ ਵਿੱਚ ਕਿਹੜੇ ਹਨ?",
+   "options": [
+    "Save, Bold, Find",
+    "Bold, Save, Find",
+    "Find, Save, Bold",
+    "Bold, Find, Save"
+   ],
+   "explanation": "ਇਹ ਤਿੰਨੇ MS Word ਵਿੱਚ ਚੱਲਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-138",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Consider these statements. 1. Ctrl + L aligns text to the right. 2. Ctrl + R aligns text to the centre. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "L is for left and R is for right. Ctrl + E is for centre."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. Ctrl + L पाठ को दाईं ओर ले जाता है। 2. Ctrl + R पाठ को बीच में लाता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "L बाईं और R दाईं ओर के लिए है। बीच के लिए Ctrl + E है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. Ctrl + L ਲਿਖਤ ਨੂੰ ਸੱਜੇ ਪਾਸੇ ਲੈ ਜਾਂਦਾ ਹੈ। 2. Ctrl + R ਲਿਖਤ ਨੂੰ ਵਿਚਕਾਰ ਲਿਆਉਂਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "L ਖੱਬੇ ਅਤੇ R ਸੱਜੇ ਪਾਸੇ ਲਈ ਹੈ। ਵਿਚਕਾਰ ਲਈ Ctrl + E ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-139",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which shortcut sets text against the right margin in MS Word?",
+   "options": [
+    "Ctrl + R",
+    "Ctrl + L",
+    "Ctrl + E",
+    "Ctrl + J"
+   ],
+   "explanation": "Ctrl + J makes both edges straight (Justify)."
+  },
+  "hi": {
+   "stem": "MS Word में पाठ को दाएँ मार्जिन से मिलाने का शॉर्टकट क्या है?",
+   "options": [
+    "Ctrl + R",
+    "Ctrl + L",
+    "Ctrl + E",
+    "Ctrl + J"
+   ],
+   "explanation": "Ctrl + J से दोनों किनारे सीधे होते हैं (Justify)।"
+  },
+  "pa": {
+   "stem": "MS Word ਵਿੱਚ ਲਿਖਤ ਨੂੰ ਸੱਜੇ ਹਾਸ਼ੀਏ ਨਾਲ ਮਿਲਾਉਣ ਦਾ ਸ਼ਾਰਟਕੱਟ ਕੀ ਹੈ?",
+   "options": [
+    "Ctrl + R",
+    "Ctrl + L",
+    "Ctrl + E",
+    "Ctrl + J"
+   ],
+   "explanation": "Ctrl + J ਨਾਲ ਦੋਵੇਂ ਕਿਨਾਰੇ ਸਿੱਧੇ ਹੁੰਦੇ ਹਨ (Justify)।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-140",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which shortcut gives single line spacing in MS Word?",
+   "options": [
+    "Ctrl + 2",
+    "Ctrl + 5",
+    "Ctrl + 1",
+    "Ctrl + 0"
+   ],
+   "explanation": "Ctrl + 0 adds or removes space before a paragraph."
+  },
+  "hi": {
+   "stem": "MS Word में पंक्तियों के बीच सिंगल दूरी किस शॉर्टकट से होती है?",
+   "options": [
+    "Ctrl + 2",
+    "Ctrl + 5",
+    "Ctrl + 1",
+    "Ctrl + 0"
+   ],
+   "explanation": "Ctrl + 0 अनुच्छेद से पहले जगह जोड़ता या हटाता है।"
+  },
+  "pa": {
+   "stem": "MS Word ਵਿੱਚ ਲਾਈਨਾਂ ਵਿਚਕਾਰ ਸਿੰਗਲ ਵਿੱਥ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "Ctrl + 2",
+    "Ctrl + 5",
+    "Ctrl + 1",
+    "Ctrl + 0"
+   ],
+   "explanation": "Ctrl + 0 ਪੈਰੇ ਤੋਂ ਪਹਿਲਾਂ ਥਾਂ ਜੋੜਦਾ ਜਾਂ ਹਟਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-141",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What does Ctrl + ] do to the selected text in MS Word?",
+   "options": [
+    "Makes it bold",
+    "Adds a bracket",
+    "Makes it 1 point larger",
+    "Moves it to the right"
+   ],
+   "explanation": "Ctrl + [ makes it 1 point smaller."
+  },
+  "hi": {
+   "stem": "MS Word में Ctrl + ] चुने हुए पाठ के साथ क्या करता है?",
+   "options": [
+    "उसे बोल्ड करता है",
+    "कोष्ठक जोड़ता है",
+    "उसे 1 पॉइंट बड़ा करता है",
+    "उसे दाईं ओर ले जाता है"
+   ],
+   "explanation": "Ctrl + [ उसे 1 पॉइंट छोटा करता है।"
+  },
+  "pa": {
+   "stem": "MS Word ਵਿੱਚ Ctrl + ] ਚੁਣੀ ਹੋਈ ਲਿਖਤ ਨਾਲ ਕੀ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਉਸ ਨੂੰ ਬੋਲਡ ਕਰਦਾ ਹੈ",
+    "ਬਰੈਕਟ ਜੋੜਦਾ ਹੈ",
+    "ਉਸ ਨੂੰ 1 ਪੁਆਇੰਟ ਵੱਡਾ ਕਰਦਾ ਹੈ",
+    "ਉਸ ਨੂੰ ਸੱਜੇ ਪਾਸੇ ਲੈ ਜਾਂਦਾ ਹੈ"
+   ],
+   "explanation": "Ctrl + [ ਉਸ ਨੂੰ 1 ਪੁਆਇੰਟ ਛੋਟਾ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-142",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which shortcut opens the Font window in MS Word?",
+   "options": [
+    "Ctrl + D",
+    "Ctrl + F",
+    "Ctrl + G",
+    "Ctrl + K"
+   ],
+   "explanation": "Ctrl + G opens the Go To box."
+  },
+  "hi": {
+   "stem": "MS Word में Font विंडो किस शॉर्टकट से खुलती है?",
+   "options": [
+    "Ctrl + D",
+    "Ctrl + F",
+    "Ctrl + G",
+    "Ctrl + K"
+   ],
+   "explanation": "Ctrl + G से Go To बॉक्स खुलता है।"
+  },
+  "pa": {
+   "stem": "MS Word ਵਿੱਚ Font ਵਿੰਡੋ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਖੁੱਲ੍ਹਦੀ ਹੈ?",
+   "options": [
+    "Ctrl + D",
+    "Ctrl + F",
+    "Ctrl + G",
+    "Ctrl + K"
+   ],
+   "explanation": "Ctrl + G ਨਾਲ Go To ਬਾਕਸ ਖੁੱਲ੍ਹਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-143",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-007",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which key takes the cursor to the next cell of a Word table?",
+   "options": [
+    "Enter",
+    "Esc",
+    "Insert",
+    "Tab"
+   ],
+   "explanation": "Shift + Tab takes it back to the previous cell."
+  },
+  "hi": {
+   "stem": "Word की तालिका में कर्सर अगले सेल में किस कुंजी से जाता है?",
+   "options": [
+    "Enter",
+    "Esc",
+    "Insert",
+    "Tab"
+   ],
+   "explanation": "Shift + Tab से वह पिछले सेल में लौटता है।"
+  },
+  "pa": {
+   "stem": "Word ਦੀ ਸਾਰਣੀ ਵਿੱਚ ਕਰਸਰ ਅਗਲੇ ਸੈੱਲ ਵਿੱਚ ਕਿਸ ਕੀ ਨਾਲ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "Enter",
+    "Esc",
+    "Insert",
+    "Tab"
+   ],
+   "explanation": "Shift + Tab ਨਾਲ ਉਹ ਪਿਛਲੇ ਸੈੱਲ ਵਿੱਚ ਮੁੜਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-144",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "An Excel sheet placed in Word must change by itself when the Excel file changes. How should it be inserted?",
+   "options": [
+    "As an embedded object",
+    "As a linked object",
+    "As a picture",
+    "As plain text"
+   ],
+   "explanation": "An embedded copy does not follow the changes in the original file."
+  },
+  "hi": {
+   "stem": "Word में रखी Excel शीट मूल फाइल बदलने पर अपने आप बदले, इसके लिए उसे कैसे जोड़ना चाहिए?",
+   "options": [
+    "एंबेडेड ऑब्जेक्ट के रूप में",
+    "लिंक्ड ऑब्जेक्ट के रूप में",
+    "चित्र के रूप में",
+    "सादे पाठ के रूप में"
+   ],
+   "explanation": "एंबेडेड प्रति मूल फाइल के बदलाव नहीं लेती।"
+  },
+  "pa": {
+   "stem": "Word ਵਿੱਚ ਰੱਖੀ Excel ਸ਼ੀਟ ਮੂਲ ਫ਼ਾਈਲ ਬਦਲਣ ਉੱਤੇ ਆਪਣੇ-ਆਪ ਬਦਲੇ, ਇਸ ਲਈ ਉਸ ਨੂੰ ਕਿਵੇਂ ਜੋੜਨਾ ਚਾਹੀਦਾ ਹੈ?",
+   "options": [
+    "ਐਂਬੈਡਡ ਔਬਜੈਕਟ ਵਜੋਂ",
+    "ਲਿੰਕਡ ਔਬਜੈਕਟ ਵਜੋਂ",
+    "ਤਸਵੀਰ ਵਜੋਂ",
+    "ਸਾਦੀ ਲਿਖਤ ਵਜੋਂ"
+   ],
+   "explanation": "ਐਂਬੈਡਡ ਨਕਲ ਮੂਲ ਫ਼ਾਈਲ ਦੀਆਂ ਤਬਦੀਲੀਆਂ ਨਹੀਂ ਲੈਂਦੀ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-145",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. Rows in Excel are named with letters. 2. A cell is named by its column and row, such as B4. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Rows have numbers and columns have letters."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. Excel में पंक्तियों के नाम अक्षरों में होते हैं। 2. सेल का नाम कॉलम और पंक्ति से बनता है, जैसे B4। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "पंक्तियों के लिए संख्याएँ और कॉलमों के लिए अक्षर होते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. Excel ਵਿੱਚ ਕਤਾਰਾਂ ਦੇ ਨਾਂ ਅੱਖਰਾਂ ਵਿੱਚ ਹੁੰਦੇ ਹਨ। 2. ਸੈੱਲ ਦਾ ਨਾਂ ਕਾਲਮ ਅਤੇ ਕਤਾਰ ਤੋਂ ਬਣਦਾ ਹੈ, ਜਿਵੇਂ B4। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਕਤਾਰਾਂ ਲਈ ਅੰਕ ਅਤੇ ਕਾਲਮਾਂ ਲਈ ਅੱਖਰ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-146",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-008",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "How are the rows of an Excel sheet named?",
+   "options": [
+    "By letters",
+    "By colours",
+    "By numbers",
+    "By dates"
+   ],
+   "explanation": "The columns are named by letters."
+  },
+  "hi": {
+   "stem": "Excel शीट की पंक्तियों के नाम कैसे होते हैं?",
+   "options": [
+    "अक्षरों में",
+    "रंगों में",
+    "संख्याओं में",
+    "तारीखों में"
+   ],
+   "explanation": "कॉलमों के नाम अक्षरों में होते हैं।"
+  },
+  "pa": {
+   "stem": "Excel ਸ਼ੀਟ ਦੀਆਂ ਕਤਾਰਾਂ ਦੇ ਨਾਂ ਕਿਵੇਂ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "ਅੱਖਰਾਂ ਵਿੱਚ",
+    "ਰੰਗਾਂ ਵਿੱਚ",
+    "ਅੰਕਾਂ ਵਿੱਚ",
+    "ਤਰੀਕਾਂ ਵਿੱਚ"
+   ],
+   "explanation": "ਕਾਲਮਾਂ ਦੇ ਨਾਂ ਅੱਖਰਾਂ ਵਿੱਚ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-147",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "A formula in cell A1 is =A1+5. What will Excel report?",
+   "options": [
+    "A spelling mistake",
+    "A circular reference",
+    "A missing sheet",
+    "Division by zero"
+   ],
+   "explanation": "The formula depends on its own cell."
+  },
+  "hi": {
+   "stem": "सेल A1 में सूत्र =A1+5 है। Excel क्या बताएगा?",
+   "options": [
+    "वर्तनी की गलती",
+    "सर्कुलर रेफरेंस",
+    "शीट नहीं मिली",
+    "शून्य से भाग"
+   ],
+   "explanation": "सूत्र अपने ही सेल पर निर्भर है।"
+  },
+  "pa": {
+   "stem": "ਸੈੱਲ A1 ਵਿੱਚ ਫ਼ਾਰਮੂਲਾ =A1+5 ਹੈ। Excel ਕੀ ਦੱਸੇਗਾ?",
+   "options": [
+    "ਸ਼ਬਦ-ਜੋੜ ਦੀ ਗ਼ਲਤੀ",
+    "ਸਰਕੂਲਰ ਰੈਫਰੈਂਸ",
+    "ਸ਼ੀਟ ਨਹੀਂ ਮਿਲੀ",
+    "ਸਿਫ਼ਰ ਨਾਲ ਭਾਗ"
+   ],
+   "explanation": "ਫ਼ਾਰਮੂਲਾ ਆਪਣੇ ਹੀ ਸੈੱਲ ਉੱਤੇ ਨਿਰਭਰ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-148",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. In Excel, SUM adds the numbers in a range. 2. In Excel, COUNT counts text entries only. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "COUNT counts the cells that hold numbers."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. Excel में SUM रेंज की संख्याओं को जोड़ता है। 2. Excel में COUNT केवल पाठ वाली प्रविष्टियाँ गिनता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "COUNT संख्या वाले सेल गिनता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. Excel ਵਿੱਚ SUM ਰੇਂਜ ਦੀਆਂ ਸੰਖਿਆਵਾਂ ਜੋੜਦਾ ਹੈ। 2. Excel ਵਿੱਚ COUNT ਸਿਰਫ਼ ਲਿਖਤ ਵਾਲੇ ਇੰਦਰਾਜ ਗਿਣਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "COUNT ਸੰਖਿਆ ਵਾਲੇ ਸੈੱਲ ਗਿਣਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-149",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Cells A1 to A5 hold 10, 50, 20, 70 and 40. What is =MEDIAN(A1:A5)?",
+   "options": [
+    "20",
+    "38",
+    "70",
+    "40"
+   ],
+   "explanation": "In order they are 10, 20, 40, 50 and 70. The middle one is the median."
+  },
+  "hi": {
+   "stem": "A1 से A5 में 10, 50, 20, 70 और 40 हैं। =MEDIAN(A1:A5) का परिणाम क्या है?",
+   "options": [
+    "20",
+    "38",
+    "70",
+    "40"
+   ],
+   "explanation": "क्रम में ये 10, 20, 40, 50 और 70 हैं। बीच वाली संख्या माध्यिका है।"
+  },
+  "pa": {
+   "stem": "A1 ਤੋਂ A5 ਵਿੱਚ 10, 50, 20, 70 ਅਤੇ 40 ਹਨ। =MEDIAN(A1:A5) ਦਾ ਨਤੀਜਾ ਕੀ ਹੈ?",
+   "options": [
+    "20",
+    "38",
+    "70",
+    "40"
+   ],
+   "explanation": "ਤਰਤੀਬ ਵਿੱਚ ਇਹ 10, 20, 40, 50 ਅਤੇ 70 ਹਨ। ਵਿਚਕਾਰਲੀ ਸੰਖਿਆ ਮੱਧਿਕਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-150",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Cells A1 to A5 hold 12, 45, 7, 38 and 20. What is =LARGE(A1:A5,2)?",
+   "options": [
+    "45",
+    "38",
+    "20",
+    "12"
+   ],
+   "explanation": "The 2 asks for the second largest number."
+  },
+  "hi": {
+   "stem": "A1 से A5 में 12, 45, 7, 38 और 20 हैं। =LARGE(A1:A5,2) का परिणाम क्या है?",
+   "options": [
+    "45",
+    "38",
+    "20",
+    "12"
+   ],
+   "explanation": "यहाँ 2 का अर्थ है दूसरी सबसे बड़ी संख्या।"
+  },
+  "pa": {
+   "stem": "A1 ਤੋਂ A5 ਵਿੱਚ 12, 45, 7, 38 ਅਤੇ 20 ਹਨ। =LARGE(A1:A5,2) ਦਾ ਨਤੀਜਾ ਕੀ ਹੈ?",
+   "options": [
+    "45",
+    "38",
+    "20",
+    "12"
+   ],
+   "explanation": "ਇੱਥੇ 2 ਦਾ ਅਰਥ ਹੈ ਦੂਜੀ ਸਭ ਤੋਂ ਵੱਡੀ ਸੰਖਿਆ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-151",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the result of =UPPER(\"ludhiana\") in Excel?",
+   "options": [
+    "Ludhiana",
+    "ludhiana",
+    "LUDHIANA",
+    "#NAME?"
+   ],
+   "explanation": "PROPER makes only the first letter capital."
+  },
+  "hi": {
+   "stem": "Excel में =UPPER(\"ludhiana\") का परिणाम क्या है?",
+   "options": [
+    "Ludhiana",
+    "ludhiana",
+    "LUDHIANA",
+    "#NAME?"
+   ],
+   "explanation": "PROPER केवल पहला अक्षर बड़ा करता है।"
+  },
+  "pa": {
+   "stem": "Excel ਵਿੱਚ =UPPER(\"ludhiana\") ਦਾ ਨਤੀਜਾ ਕੀ ਹੈ?",
+   "options": [
+    "Ludhiana",
+    "ludhiana",
+    "LUDHIANA",
+    "#NAME?"
+   ],
+   "explanation": "PROPER ਸਿਰਫ਼ ਪਹਿਲਾ ਅੱਖਰ ਵੱਡਾ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-152",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which Excel function removes extra spaces from a text?",
+   "options": [
+    "TRIM",
+    "LEN",
+    "MID",
+    "FIND"
+   ],
+   "explanation": "One space is left between two words."
+  },
+  "hi": {
+   "stem": "पाठ से फालतू खाली स्थान Excel का कौन-सा फंक्शन हटाता है?",
+   "options": [
+    "TRIM",
+    "LEN",
+    "MID",
+    "FIND"
+   ],
+   "explanation": "दो शब्दों के बीच एक खाली स्थान रहता है।"
+  },
+  "pa": {
+   "stem": "ਲਿਖਤ ਤੋਂ ਵਾਧੂ ਖ਼ਾਲੀ ਥਾਂਵਾਂ Excel ਦਾ ਕਿਹੜਾ ਫੰਕਸ਼ਨ ਹਟਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "TRIM",
+    "LEN",
+    "MID",
+    "FIND"
+   ],
+   "explanation": "ਦੋ ਸ਼ਬਦਾਂ ਵਿਚਕਾਰ ਇੱਕ ਖ਼ਾਲੀ ਥਾਂ ਰਹਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-153",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which Excel function adds only the sales of ‘Amritsar’ from a list of many cities?",
+   "options": [
+    "SUM",
+    "SUMIF",
+    "COUNTIF",
+    "MAX"
+   ],
+   "explanation": "It adds the cells that meet a condition."
+  },
+  "hi": {
+   "stem": "कई शहरों की सूची से केवल ‘Amritsar’ की बिक्री Excel का कौन-सा फंक्शन जोड़ता है?",
+   "options": [
+    "SUM",
+    "SUMIF",
+    "COUNTIF",
+    "MAX"
+   ],
+   "explanation": "यह शर्त पूरी करने वाले सेल जोड़ता है।"
+  },
+  "pa": {
+   "stem": "ਕਈ ਸ਼ਹਿਰਾਂ ਦੀ ਸੂਚੀ ਵਿੱਚੋਂ ਸਿਰਫ਼ ‘Amritsar’ ਦੀ ਵਿਕਰੀ Excel ਦਾ ਕਿਹੜਾ ਫੰਕਸ਼ਨ ਜੋੜਦਾ ਹੈ?",
+   "options": [
+    "SUM",
+    "SUMIF",
+    "COUNTIF",
+    "MAX"
+   ],
+   "explanation": "ਇਹ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੇ ਸੈੱਲ ਜੋੜਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-154",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-013",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. The default column width in Excel is 8.43 characters. 2. The default row height in Excel is 20 points. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "The default row height is 15 points in Excel 2016."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. Excel में कॉलम की सामान्य चौड़ाई 8.43 अक्षर होती है। 2. Excel में पंक्ति की सामान्य ऊँचाई 20 पॉइंट होती है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "Excel 2016 में पंक्ति की सामान्य ऊँचाई 15 पॉइंट है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. Excel ਵਿੱਚ ਕਾਲਮ ਦੀ ਆਮ ਚੌੜਾਈ 8.43 ਅੱਖਰ ਹੁੰਦੀ ਹੈ। 2. Excel ਵਿੱਚ ਕਤਾਰ ਦੀ ਆਮ ਉਚਾਈ 20 ਪੁਆਇੰਟ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "Excel 2016 ਵਿੱਚ ਕਤਾਰ ਦੀ ਆਮ ਉਚਾਈ 15 ਪੁਆਇੰਟ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-155",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-015",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which shortcut puts the SUM formula in an Excel cell at once?",
+   "options": [
+    "Alt + =",
+    "Ctrl + =",
+    "Shift + S",
+    "Ctrl + Shift + A"
+   ],
+   "explanation": "It does the work of the AutoSum button."
+  },
+  "hi": {
+   "stem": "Excel के सेल में SUM का सूत्र तुरंत किस शॉर्टकट से आता है?",
+   "options": [
+    "Alt + =",
+    "Ctrl + =",
+    "Shift + S",
+    "Ctrl + Shift + A"
+   ],
+   "explanation": "यह AutoSum बटन का काम करता है।"
+  },
+  "pa": {
+   "stem": "Excel ਦੇ ਸੈੱਲ ਵਿੱਚ SUM ਦਾ ਫ਼ਾਰਮੂਲਾ ਤੁਰੰਤ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "Alt + =",
+    "Ctrl + =",
+    "Shift + S",
+    "Ctrl + Shift + A"
+   ],
+   "explanation": "ਇਹ AutoSum ਬਟਨ ਦਾ ਕੰਮ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-156",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-015",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which shortcut opens the Insert Function box in Excel?",
+   "options": [
+    "Ctrl + F3",
+    "F3",
+    "Shift + F3",
+    "Alt + F3"
+   ],
+   "explanation": "Shift + F11 adds a new worksheet."
+  },
+  "hi": {
+   "stem": "Excel में Insert Function बॉक्स किस शॉर्टकट से खुलता है?",
+   "options": [
+    "Ctrl + F3",
+    "F3",
+    "Shift + F3",
+    "Alt + F3"
+   ],
+   "explanation": "Shift + F11 से नई वर्कशीट जुड़ती है।"
+  },
+  "pa": {
+   "stem": "Excel ਵਿੱਚ Insert Function ਬਾਕਸ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਖੁੱਲ੍ਹਦਾ ਹੈ?",
+   "options": [
+    "Ctrl + F3",
+    "F3",
+    "Shift + F3",
+    "Alt + F3"
+   ],
+   "explanation": "Shift + F11 ਨਾਲ ਨਵੀਂ ਵਰਕਸ਼ੀਟ ਜੁੜਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-157",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-003",
+  "qlId": "COM-003-QL-015",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which shortcut turns the filter on or off in Excel?",
+   "options": [
+    "Ctrl + Shift + F",
+    "Ctrl + L",
+    "Ctrl + Shift + L",
+    "Alt + L"
+   ],
+   "explanation": "Small arrows appear in the heading row."
+  },
+  "hi": {
+   "stem": "Excel में फिल्टर चालू या बंद करने का शॉर्टकट क्या है?",
+   "options": [
+    "Ctrl + Shift + F",
+    "Ctrl + L",
+    "Ctrl + Shift + L",
+    "Alt + L"
+   ],
+   "explanation": "शीर्षक वाली पंक्ति में छोटे तीर दिखते हैं।"
+  },
+  "pa": {
+   "stem": "Excel ਵਿੱਚ ਫਿਲਟਰ ਚਾਲੂ ਜਾਂ ਬੰਦ ਕਰਨ ਦਾ ਸ਼ਾਰਟਕੱਟ ਕੀ ਹੈ?",
+   "options": [
+    "Ctrl + Shift + F",
+    "Ctrl + L",
+    "Ctrl + Shift + L",
+    "Alt + L"
+   ],
+   "explanation": "ਸਿਰਲੇਖ ਵਾਲੀ ਕਤਾਰ ਵਿੱਚ ਛੋਟੇ ਤੀਰ ਦਿਸਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-158",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-004",
+  "qlId": "COM-003-QL-016",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider these statements. 1. Ctrl + M adds a new slide in PowerPoint. 2. Ctrl + D makes a copy of the selected slide. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Ctrl + N opens a new presentation."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. PowerPoint में Ctrl + M नई स्लाइड जोड़ता है। 2. Ctrl + D चुनी हुई स्लाइड की प्रति बनाता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "Ctrl + N से नया प्रेजेंटेशन खुलता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. PowerPoint ਵਿੱਚ Ctrl + M ਨਵੀਂ ਸਲਾਈਡ ਜੋੜਦਾ ਹੈ। 2. Ctrl + D ਚੁਣੀ ਹੋਈ ਸਲਾਈਡ ਦੀ ਨਕਲ ਬਣਾਉਂਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "Ctrl + N ਨਾਲ ਨਵੀਂ ਪ੍ਰੈਜ਼ੈਂਟੇਸ਼ਨ ਖੁੱਲ੍ਹਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-159",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-004",
+  "qlId": "COM-003-QL-018",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. A transition moves one object on a slide. 2. An animation can be given to a text box on a slide. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "A transition is the effect between two slides."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. ट्रांजिशन स्लाइड की एक वस्तु को हिलाता है। 2. स्लाइड के टेक्स्ट बॉक्स को एनिमेशन दिया जा सकता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "ट्रांजिशन दो स्लाइडों के बीच का प्रभाव है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਟ੍ਰਾਂਜ਼ੀਸ਼ਨ ਸਲਾਈਡ ਦੀ ਇੱਕ ਵਸਤੂ ਨੂੰ ਹਿਲਾਉਂਦੀ ਹੈ। 2. ਸਲਾਈਡ ਦੇ ਟੈਕਸਟ ਬਾਕਸ ਨੂੰ ਐਨੀਮੇਸ਼ਨ ਦਿੱਤੀ ਜਾ ਸਕਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਟ੍ਰਾਂਜ਼ੀਸ਼ਨ ਦੋ ਸਲਾਈਡਾਂ ਵਿਚਕਾਰਲਾ ਪ੍ਰਭਾਵ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-160",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-004",
+  "qlId": "COM-003-QL-019",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. F5 starts a slide show from the first slide. 2. Esc moves the show to the next slide. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Esc ends the slide show."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. F5 से स्लाइड शो पहली स्लाइड से शुरू होता है। 2. Esc से शो अगली स्लाइड पर जाता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "Esc स्लाइड शो को समाप्त करता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. F5 ਨਾਲ ਸਲਾਈਡ ਸ਼ੋਅ ਪਹਿਲੀ ਸਲਾਈਡ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ। 2. Esc ਨਾਲ ਸ਼ੋਅ ਅਗਲੀ ਸਲਾਈਡ ਉੱਤੇ ਜਾਂਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "Esc ਸਲਾਈਡ ਸ਼ੋਅ ਨੂੰ ਖ਼ਤਮ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-CUR-161",
+  "packageId": "COM-003",
+  "cpId": "COM-003-CP-004",
+  "qlId": "COM-003-QL-019",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "During a slide show, which key moves to the next slide?",
+   "options": [
+    "Right Arrow",
+    "Left Arrow",
+    "Home",
+    "Backspace"
+   ],
+   "explanation": "The Left Arrow goes back to the previous slide."
+  },
+  "hi": {
+   "stem": "स्लाइड शो के दौरान अगली स्लाइड पर कौन-सी कुंजी ले जाती है?",
+   "options": [
+    "Right Arrow",
+    "Left Arrow",
+    "Home",
+    "Backspace"
+   ],
+   "explanation": "Left Arrow पिछली स्लाइड पर ले जाती है।"
+  },
+  "pa": {
+   "stem": "ਸਲਾਈਡ ਸ਼ੋਅ ਦੌਰਾਨ ਅਗਲੀ ਸਲਾਈਡ ਉੱਤੇ ਕਿਹੜੀ ਕੀ ਲੈ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "Right Arrow",
+    "Left Arrow",
+    "Home",
+    "Backspace"
+   ],
+   "explanation": "Left Arrow ਪਿਛਲੀ ਸਲਾਈਡ ਉੱਤੇ ਲੈ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ {
   "id": "COM-003-OFFICE-TABS-CUR-001",
   "packageId": "COM-003-OFFICE-TABS",
   "cpId": "COM-003-CP-002",
@@ -17024,6 +20026,386 @@
   }
  },
  {
+  "id": "COM-003-OFFICE-TABS-CUR-065",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-031",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which alignment button puts the text at the lower edge of a tall Excel cell?",
+   "options": [
+    "Bottom Align",
+    "Top Align",
+    "Middle Align",
+    "Center"
+   ],
+   "explanation": "These buttons are on the Home tab."
+  },
+  "hi": {
+   "stem": "Excel के ऊँचे सेल में पाठ को निचले किनारे पर कौन-सा बटन रखता है?",
+   "options": [
+    "Bottom Align",
+    "Top Align",
+    "Middle Align",
+    "Center"
+   ],
+   "explanation": "ये बटन Home टैब पर हैं।"
+  },
+  "pa": {
+   "stem": "Excel ਦੇ ਉੱਚੇ ਸੈੱਲ ਵਿੱਚ ਲਿਖਤ ਨੂੰ ਹੇਠਲੇ ਕਿਨਾਰੇ ਉੱਤੇ ਕਿਹੜਾ ਬਟਨ ਰੱਖਦਾ ਹੈ?",
+   "options": [
+    "Bottom Align",
+    "Top Align",
+    "Middle Align",
+    "Center"
+   ],
+   "explanation": "ਇਹ ਬਟਨ Home ਟੈਬ ਉੱਤੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-066",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-034",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Average, Count, Max and Min are found in the drop-down list of which Excel button?",
+   "options": [
+    "Wrap Text",
+    "Freeze Panes",
+    "AutoSum",
+    "Conditional Formatting"
+   ],
+   "explanation": "The button carries the sign Σ."
+  },
+  "hi": {
+   "stem": "Average, Count, Max और Min, Excel के किस बटन की ड्रॉप-डाउन सूची में मिलते हैं?",
+   "options": [
+    "Wrap Text",
+    "Freeze Panes",
+    "AutoSum",
+    "Conditional Formatting"
+   ],
+   "explanation": "इस बटन पर Σ का चिह्न होता है।"
+  },
+  "pa": {
+   "stem": "Average, Count, Max ਅਤੇ Min, Excel ਦੇ ਕਿਸ ਬਟਨ ਦੀ ਡਰੌਪ-ਡਾਊਨ ਸੂਚੀ ਵਿੱਚ ਮਿਲਦੇ ਹਨ?",
+   "options": [
+    "Wrap Text",
+    "Freeze Panes",
+    "AutoSum",
+    "Conditional Formatting"
+   ],
+   "explanation": "ਇਸ ਬਟਨ ਉੱਤੇ Σ ਦਾ ਚਿੰਨ੍ਹ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-067",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-035",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. Filter shows only the rows that meet a condition. 2. Filter deletes the other rows from the sheet. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "The other rows are only hidden."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. Filter केवल शर्त पूरी करने वाली पंक्तियाँ दिखाता है। 2. Filter बाकी पंक्तियों को शीट से मिटा देता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "बाकी पंक्तियाँ केवल छिपती हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. Filter ਸਿਰਫ਼ ਸ਼ਰਤ ਪੂਰੀ ਕਰਨ ਵਾਲੀਆਂ ਕਤਾਰਾਂ ਵਿਖਾਉਂਦਾ ਹੈ। 2. Filter ਬਾਕੀ ਕਤਾਰਾਂ ਨੂੰ ਸ਼ੀਟ ਤੋਂ ਮਿਟਾ ਦਿੰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਬਾਕੀ ਕਤਾਰਾਂ ਸਿਰਫ਼ ਲੁਕਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-068",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-037",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider these statements. 1. Freeze Panes keeps chosen rows in view while scrolling. 2. Freeze Panes is on the View tab of Excel. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "It can also keep chosen columns in view."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. Freeze Panes स्क्रॉल करते समय चुनी हुई पंक्तियाँ सामने रखता है। 2. Freeze Panes, Excel के View टैब पर है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "यह चुने हुए कॉलम भी सामने रख सकता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. Freeze Panes ਸਕਰੋਲ ਕਰਨ ਵੇਲੇ ਚੁਣੀਆਂ ਕਤਾਰਾਂ ਸਾਹਮਣੇ ਰੱਖਦਾ ਹੈ। 2. Freeze Panes, Excel ਦੇ View ਟੈਬ ਉੱਤੇ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਇਹ ਚੁਣੇ ਹੋਏ ਕਾਲਮ ਵੀ ਸਾਹਮਣੇ ਰੱਖ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-069",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-039",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In which PowerPoint view are slides normally made and edited one at a time?",
+   "options": [
+    "Slide Sorter",
+    "Reading View",
+    "Slide Show",
+    "Normal"
+   ],
+   "explanation": "PowerPoint opens in this view by default."
+  },
+  "hi": {
+   "stem": "PowerPoint के किस दृश्य में स्लाइड सामान्यतः एक-एक करके बनाते और बदलते हैं?",
+   "options": [
+    "Slide Sorter",
+    "Reading View",
+    "Slide Show",
+    "Normal"
+   ],
+   "explanation": "PowerPoint सामान्यतः इसी दृश्य में खुलता है।"
+  },
+  "pa": {
+   "stem": "PowerPoint ਦੇ ਕਿਸ ਦ੍ਰਿਸ਼ ਵਿੱਚ ਸਲਾਈਡਾਂ ਆਮ ਤੌਰ ਉੱਤੇ ਇੱਕ-ਇੱਕ ਕਰ ਕੇ ਬਣਾਉਂਦੇ ਅਤੇ ਬਦਲਦੇ ਹਾਂ?",
+   "options": [
+    "Slide Sorter",
+    "Reading View",
+    "Slide Show",
+    "Normal"
+   ],
+   "explanation": "PowerPoint ਆਮ ਤੌਰ ਉੱਤੇ ਇਸੇ ਦ੍ਰਿਸ਼ ਵਿੱਚ ਖੁੱਲ੍ਹਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-070",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-041",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "On a blank slide, words can be typed anywhere after inserting a",
+   "options": [
+    "Header",
+    "Text Box",
+    "Hyperlink",
+    "Chart"
+   ],
+   "explanation": "It is on the Insert tab."
+  },
+  "hi": {
+   "stem": "खाली स्लाइड पर कहीं भी लिखने के लिए पहले क्या जोड़ते हैं?",
+   "options": [
+    "Header",
+    "Text Box",
+    "Hyperlink",
+    "Chart"
+   ],
+   "explanation": "यह Insert टैब पर है।"
+  },
+  "pa": {
+   "stem": "ਖ਼ਾਲੀ ਸਲਾਈਡ ਉੱਤੇ ਕਿਤੇ ਵੀ ਲਿਖਣ ਲਈ ਪਹਿਲਾਂ ਕੀ ਜੋੜਦੇ ਹਾਂ?",
+   "options": [
+    "Header",
+    "Text Box",
+    "Hyperlink",
+    "Chart"
+   ],
+   "explanation": "ਇਹ Insert ਟੈਬ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-071",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-045",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. A hidden slide is deleted from the presentation. 2. A hidden slide is skipped during the slide show. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "It stays in the file and can be shown again."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. छिपाई गई स्लाइड प्रेजेंटेशन से मिट जाती है। 2. छिपाई गई स्लाइड, स्लाइड शो में नहीं आती। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "वह फाइल में रहती है और फिर से दिखाई जा सकती है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਲੁਕਾਈ ਗਈ ਸਲਾਈਡ ਪ੍ਰੈਜ਼ੈਂਟੇਸ਼ਨ ਤੋਂ ਮਿਟ ਜਾਂਦੀ ਹੈ। 2. ਲੁਕਾਈ ਗਈ ਸਲਾਈਡ, ਸਲਾਈਡ ਸ਼ੋਅ ਵਿੱਚ ਨਹੀਂ ਆਉਂਦੀ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਉਹ ਫ਼ਾਈਲ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਮੁੜ ਵਿਖਾਈ ਜਾ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-072",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-045",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "From Beginning and From Current Slide are found on which tab of PowerPoint?",
+   "options": [
+    "Slide Show",
+    "Design",
+    "Transitions",
+    "Review"
+   ],
+   "explanation": "They start the show from the first or the present slide."
+  },
+  "hi": {
+   "stem": "From Beginning और From Current Slide, PowerPoint के किस टैब पर हैं?",
+   "options": [
+    "Slide Show",
+    "Design",
+    "Transitions",
+    "Review"
+   ],
+   "explanation": "इनसे शो पहली या वर्तमान स्लाइड से शुरू होता है।"
+  },
+  "pa": {
+   "stem": "From Beginning ਅਤੇ From Current Slide, PowerPoint ਦੇ ਕਿਸ ਟੈਬ ਉੱਤੇ ਹਨ?",
+   "options": [
+    "Slide Show",
+    "Design",
+    "Transitions",
+    "Review"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਨਾਲ ਸ਼ੋਅ ਪਹਿਲੀ ਜਾਂ ਮੌਜੂਦਾ ਸਲਾਈਡ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-073",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-047",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which PowerPoint view shows only the text of all slides as titles and points?",
+   "options": [
+    "Slide Sorter",
+    "Outline View",
+    "Reading View",
+    "Slide Master"
+   ],
+   "explanation": "Pictures and charts are not shown in it."
+  },
+  "hi": {
+   "stem": "PowerPoint का कौन-सा दृश्य सभी स्लाइडों का केवल पाठ, शीर्षक और बिंदुओं के रूप में दिखाता है?",
+   "options": [
+    "Slide Sorter",
+    "Outline View",
+    "Reading View",
+    "Slide Master"
+   ],
+   "explanation": "इसमें चित्र और चार्ट नहीं दिखते।"
+  },
+  "pa": {
+   "stem": "PowerPoint ਦਾ ਕਿਹੜਾ ਦ੍ਰਿਸ਼ ਸਾਰੀਆਂ ਸਲਾਈਡਾਂ ਦੀ ਸਿਰਫ਼ ਲਿਖਤ, ਸਿਰਲੇਖਾਂ ਅਤੇ ਨੁਕਤਿਆਂ ਵਜੋਂ ਵਿਖਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "Slide Sorter",
+    "Outline View",
+    "Reading View",
+    "Slide Master"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਤਸਵੀਰਾਂ ਅਤੇ ਚਾਰਟ ਨਹੀਂ ਦਿਸਦੇ।"
+  }
+ },
+ {
+  "id": "COM-003-OFFICE-TABS-CUR-074",
+  "packageId": "COM-003-OFFICE-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-047",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which PowerPoint view shows one slide with the speaker’s notes below it on a page?",
+   "options": [
+    "Slide Sorter",
+    "Outline View",
+    "Normal",
+    "Notes Page"
+   ],
+   "explanation": "Notes can be typed and printed in this view."
+  },
+  "hi": {
+   "stem": "PowerPoint का कौन-सा दृश्य एक पृष्ठ पर स्लाइड और उसके नीचे वक्ता के नोट्स दिखाता है?",
+   "options": [
+    "Slide Sorter",
+    "Outline View",
+    "Normal",
+    "Notes Page"
+   ],
+   "explanation": "इसमें नोट्स लिखे और छापे जा सकते हैं।"
+  },
+  "pa": {
+   "stem": "PowerPoint ਦਾ ਕਿਹੜਾ ਦ੍ਰਿਸ਼ ਇੱਕ ਪੰਨੇ ਉੱਤੇ ਸਲਾਈਡ ਅਤੇ ਉਸ ਦੇ ਹੇਠਾਂ ਬੁਲਾਰੇ ਦੇ ਨੋਟਸ ਵਿਖਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "Slide Sorter",
+    "Outline View",
+    "Normal",
+    "Notes Page"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਨੋਟਸ ਲਿਖੇ ਅਤੇ ਛਾਪੇ ਜਾ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ {
   "id": "COM-003-WORD-TABS-CUR-001",
   "packageId": "COM-003-WORD-TABS",
   "cpId": "COM-003-CP-002",
@@ -19035,6 +22417,348 @@
     "File – Info – Protect Document"
    ],
    "explanation": "ਉੱਥੇ Encrypt with Password ਵਿਕਲਪ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-054",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-021",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "A heading stands alone at the bottom of a page and its text begins on the next. Which paragraph setting cures it?",
+   "options": [
+    "Hanging indent",
+    "Keep with next",
+    "Line spacing",
+    "Drop Cap"
+   ],
+   "explanation": "The heading then moves along with its first lines."
+  },
+  "hi": {
+   "stem": "शीर्षक पृष्ठ के नीचे अकेला रह गया और उसका पाठ अगले पृष्ठ से शुरू हुआ। अनुच्छेद की कौन-सी सेटिंग इसे ठीक करेगी?",
+   "options": [
+    "Hanging indent",
+    "Keep with next",
+    "Line spacing",
+    "Drop Cap"
+   ],
+   "explanation": "तब शीर्षक अपनी पहली पंक्तियों के साथ ही जाता है।"
+  },
+  "pa": {
+   "stem": "ਸਿਰਲੇਖ ਪੰਨੇ ਦੇ ਹੇਠਾਂ ਇਕੱਲਾ ਰਹਿ ਗਿਆ ਅਤੇ ਉਸ ਦੀ ਲਿਖਤ ਅਗਲੇ ਪੰਨੇ ਤੋਂ ਸ਼ੁਰੂ ਹੋਈ। ਪੈਰੇ ਦੀ ਕਿਹੜੀ ਸੈਟਿੰਗ ਇਸ ਨੂੰ ਠੀਕ ਕਰੇਗੀ?",
+   "options": [
+    "Hanging indent",
+    "Keep with next",
+    "Line spacing",
+    "Drop Cap"
+   ],
+   "explanation": "ਫਿਰ ਸਿਰਲੇਖ ਆਪਣੀਆਂ ਪਹਿਲੀਆਂ ਲਾਈਨਾਂ ਦੇ ਨਾਲ ਹੀ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-055",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-022",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider these statements. 1. A table can be added from the Insert tab of MS Word. 2. A picture can be added from the Insert tab of MS Word. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Shapes, charts and links are also there."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. MS Word के Insert टैब से तालिका जोड़ी जा सकती है। 2. MS Word के Insert टैब से चित्र जोड़ा जा सकता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "आकृतियाँ, चार्ट और लिंक भी वहीं हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. MS Word ਦੇ Insert ਟੈਬ ਤੋਂ ਸਾਰਣੀ ਜੋੜੀ ਜਾ ਸਕਦੀ ਹੈ। 2. MS Word ਦੇ Insert ਟੈਬ ਤੋਂ ਤਸਵੀਰ ਜੋੜੀ ਜਾ ਸਕਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਆਕ੍ਰਿਤੀਆਂ, ਚਾਰਟ ਅਤੇ ਲਿੰਕ ਵੀ ਉੱਥੇ ਹੀ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-056",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-022",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "A book needs its title on even pages and the chapter name on odd pages. Which header option is used?",
+   "options": [
+    "Different Odd & Even Pages",
+    "Different First Page",
+    "Link to Previous",
+    "Page Color"
+   ],
+   "explanation": "It appears on the Header & Footer tab."
+  },
+  "hi": {
+   "stem": "पुस्तक में सम पृष्ठों पर शीर्षक और विषम पृष्ठों पर अध्याय का नाम चाहिए। हेडर का कौन-सा विकल्प चुनेंगे?",
+   "options": [
+    "Different Odd & Even Pages",
+    "Different First Page",
+    "Link to Previous",
+    "Page Color"
+   ],
+   "explanation": "यह Header & Footer टैब पर मिलता है।"
+  },
+  "pa": {
+   "stem": "ਪੁਸਤਕ ਵਿੱਚ ਜਿਸਤ ਪੰਨਿਆਂ ਉੱਤੇ ਸਿਰਲੇਖ ਅਤੇ ਟਾਂਕ ਪੰਨਿਆਂ ਉੱਤੇ ਅਧਿਆਇ ਦਾ ਨਾਂ ਚਾਹੀਦਾ ਹੈ। ਹੈਡਰ ਦਾ ਕਿਹੜਾ ਵਿਕਲਪ ਚੁਣਾਂਗੇ?",
+   "options": [
+    "Different Odd & Even Pages",
+    "Different First Page",
+    "Link to Previous",
+    "Page Color"
+   ],
+   "explanation": "ਇਹ Header & Footer ਟੈਬ ਉੱਤੇ ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-057",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-024",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Consider these statements. 1. Margins are set from the View tab of MS Word. 2. Page orientation is set from the Design tab of MS Word. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Both are on the Layout tab."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. MS Word में मार्जिन View टैब से तय होता है। 2. MS Word में पृष्ठ की दिशा Design टैब से तय होती है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "दोनों Layout टैब पर हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. MS Word ਵਿੱਚ ਹਾਸ਼ੀਆ View ਟੈਬ ਤੋਂ ਤੈਅ ਹੁੰਦਾ ਹੈ। 2. MS Word ਵਿੱਚ ਪੰਨੇ ਦੀ ਦਿਸ਼ਾ Design ਟੈਬ ਤੋਂ ਤੈਅ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਦੋਵੇਂ Layout ਟੈਬ ਉੱਤੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-058",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-025",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. A footnote is printed at the end of the whole document. 2. An endnote is printed at the end of the document or section. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "A footnote is at the bottom of the same page."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. फुटनोट पूरे दस्तावेज के अंत में छपता है। 2. एंडनोट दस्तावेज या खंड के अंत में छपता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "फुटनोट उसी पृष्ठ के नीचे होता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਫੁੱਟਨੋਟ ਪੂਰੇ ਦਸਤਾਵੇਜ਼ ਦੇ ਅੰਤ ਵਿੱਚ ਛਪਦਾ ਹੈ। 2. ਐਂਡਨੋਟ ਦਸਤਾਵੇਜ਼ ਜਾਂ ਹਿੱਸੇ ਦੇ ਅੰਤ ਵਿੱਚ ਛਪਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਫੁੱਟਨੋਟ ਉਸੇ ਪੰਨੇ ਦੇ ਹੇਠਾਂ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-059",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-027",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. Track Changes shows the edits made in a document. 2. Track Changes corrects spelling on its own. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Spelling is checked with the Spelling tool or AutoCorrect."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. Track Changes दस्तावेज में किए गए बदलाव दिखाता है। 2. Track Changes वर्तनी को अपने आप ठीक करता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "वर्तनी की जाँच Spelling टूल या AutoCorrect से होती है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. Track Changes ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਕੀਤੀਆਂ ਤਬਦੀਲੀਆਂ ਵਿਖਾਉਂਦਾ ਹੈ। 2. Track Changes ਸ਼ਬਦ-ਜੋੜਾਂ ਨੂੰ ਆਪਣੇ-ਆਪ ਠੀਕ ਕਰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਸ਼ਬਦ-ਜੋੜਾਂ ਦੀ ਜਾਂਚ Spelling ਟੂਲ ਜਾਂ AutoCorrect ਨਾਲ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-060",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-027",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Two people type in the same Word file at the same time from different places. This is called",
+   "options": [
+    "mail merge",
+    "macro recording",
+    "co-authoring",
+    "page setup"
+   ],
+   "explanation": "The file must be saved on OneDrive or SharePoint."
+  },
+  "hi": {
+   "stem": "दो लोग अलग-अलग जगह से एक साथ उसी Word फाइल में लिखते हैं। इसे क्या कहते हैं?",
+   "options": [
+    "मेल मर्ज",
+    "मैक्रो रिकॉर्डिंग",
+    "को-ऑथरिंग",
+    "पेज सेटअप"
+   ],
+   "explanation": "इसके लिए फाइल OneDrive या SharePoint पर होनी चाहिए।"
+  },
+  "pa": {
+   "stem": "ਦੋ ਲੋਕ ਵੱਖ-ਵੱਖ ਥਾਂ ਤੋਂ ਇਕੱਠੇ ਉਸੇ Word ਫ਼ਾਈਲ ਵਿੱਚ ਲਿਖਦੇ ਹਨ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਮੇਲ ਮਰਜ",
+    "ਮੈਕਰੋ ਰਿਕਾਰਡਿੰਗ",
+    "ਕੋ-ਔਥਰਿੰਗ",
+    "ਪੇਜ ਸੈੱਟਅੱਪ"
+   ],
+   "explanation": "ਇਸ ਲਈ ਫ਼ਾਈਲ OneDrive ਜਾਂ SharePoint ਉੱਤੇ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-061",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-029",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "How is a new blank document made in MS Word?",
+   "options": [
+    "Insert – Picture",
+    "View – Zoom",
+    "File – New – Blank document",
+    "Review – New Comment"
+   ],
+   "explanation": "The shortcut for it is Ctrl + N."
+  },
+  "hi": {
+   "stem": "MS Word में नया खाली दस्तावेज कैसे बनाते हैं?",
+   "options": [
+    "Insert – Picture",
+    "View – Zoom",
+    "File – New – Blank document",
+    "Review – New Comment"
+   ],
+   "explanation": "इसका शॉर्टकट Ctrl + N है।"
+  },
+  "pa": {
+   "stem": "MS Word ਵਿੱਚ ਨਵਾਂ ਖ਼ਾਲੀ ਦਸਤਾਵੇਜ਼ ਕਿਵੇਂ ਬਣਾਉਂਦੇ ਹਾਂ?",
+   "options": [
+    "Insert – Picture",
+    "View – Zoom",
+    "File – New – Blank document",
+    "Review – New Comment"
+   ],
+   "explanation": "ਇਸ ਦਾ ਸ਼ਾਰਟਕੱਟ Ctrl + N ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-003-WORD-TABS-CUR-062",
+  "packageId": "COM-003-WORD-TABS",
+  "cpId": "COM-003-CP-002",
+  "qlId": "COM-003-QL-029",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The power failed while a Word file was open. Which feature may bring back the unsaved work?",
+   "options": [
+    "AutoRecover",
+    "AutoCorrect",
+    "Track Changes",
+    "Word Count"
+   ],
+   "explanation": "It keeps a copy every few minutes."
+  },
+  "hi": {
+   "stem": "Word फाइल खुली थी और बिजली चली गई। बिना सहेजा काम कौन-सी सुविधा लौटा सकती है?",
+   "options": [
+    "AutoRecover",
+    "AutoCorrect",
+    "Track Changes",
+    "Word Count"
+   ],
+   "explanation": "यह हर कुछ मिनट पर एक प्रति रखती है।"
+  },
+  "pa": {
+   "stem": "Word ਫ਼ਾਈਲ ਖੁੱਲ੍ਹੀ ਸੀ ਅਤੇ ਬਿਜਲੀ ਚਲੀ ਗਈ। ਬਿਨਾਂ ਸਾਂਭਿਆ ਕੰਮ ਕਿਹੜੀ ਸਹੂਲਤ ਮੋੜ ਸਕਦੀ ਹੈ?",
+   "options": [
+    "AutoRecover",
+    "AutoCorrect",
+    "Track Changes",
+    "Word Count"
+   ],
+   "explanation": "ਇਹ ਹਰ ਕੁਝ ਮਿੰਟਾਂ ਬਾਅਦ ਇੱਕ ਨਕਲ ਰੱਖਦੀ ਹੈ।"
   }
  },
  {
@@ -22990,6 +26714,1108 @@
   }
  },
  {
+  "id": "COM-004-CUR-105",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "How does a broadband connection differ from an old dial-up one?",
+   "options": [
+    "It works only at night",
+    "It is always on and much faster",
+    "It needs no Internet company",
+    "It is slower but free"
+   ],
+   "explanation": "Dial-up kept the telephone line busy."
+  },
+  "hi": {
+   "stem": "ब्रॉडबैंड कनेक्शन पुराने डायल-अप से कैसे अलग है?",
+   "options": [
+    "वह केवल रात में चलता है",
+    "वह हमेशा चालू और बहुत तेज होता है",
+    "उसमें इंटरनेट कंपनी नहीं चाहिए",
+    "वह धीमा पर मुफ्त होता है"
+   ],
+   "explanation": "डायल-अप में टेलीफोन लाइन व्यस्त रहती थी।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰੌਡਬੈਂਡ ਕਨੈਕਸ਼ਨ ਪੁਰਾਣੇ ਡਾਇਲ-ਅੱਪ ਤੋਂ ਕਿਵੇਂ ਵੱਖਰਾ ਹੈ?",
+   "options": [
+    "ਉਹ ਸਿਰਫ਼ ਰਾਤ ਨੂੰ ਚੱਲਦਾ ਹੈ",
+    "ਉਹ ਹਮੇਸ਼ਾ ਚਾਲੂ ਅਤੇ ਬਹੁਤ ਤੇਜ਼ ਹੁੰਦਾ ਹੈ",
+    "ਉਸ ਵਿੱਚ ਇੰਟਰਨੈੱਟ ਕੰਪਨੀ ਨਹੀਂ ਚਾਹੀਦੀ",
+    "ਉਹ ਹੌਲੀ ਪਰ ਮੁਫ਼ਤ ਹੁੰਦਾ ਹੈ"
+   ],
+   "explanation": "ਡਾਇਲ-ਅੱਪ ਵਿੱਚ ਟੈਲੀਫ਼ੋਨ ਲਾਈਨ ਰੁੱਝੀ ਰਹਿੰਦੀ ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-106",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What does SIM stand for in mobile phones?",
+   "options": [
+    "System Internet Module",
+    "Subscriber Internal Memory",
+    "Simple Identity Machine",
+    "Subscriber Identity Module"
+   ],
+   "explanation": "It connects the phone number with the mobile company’s network."
+  },
+  "hi": {
+   "stem": "मोबाइल फोन में SIM का पूरा नाम क्या है?",
+   "options": [
+    "System Internet Module",
+    "Subscriber Internal Memory",
+    "Simple Identity Machine",
+    "Subscriber Identity Module"
+   ],
+   "explanation": "यह फोन नंबर को मोबाइल कंपनी के नेटवर्क से जोड़ता है।"
+  },
+  "pa": {
+   "stem": "ਮੋਬਾਈਲ ਫ਼ੋਨ ਵਿੱਚ SIM ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "System Internet Module",
+    "Subscriber Internal Memory",
+    "Simple Identity Machine",
+    "Subscriber Identity Module"
+   ],
+   "explanation": "ਇਹ ਫ਼ੋਨ ਨੰਬਰ ਨੂੰ ਮੋਬਾਈਲ ਕੰਪਨੀ ਦੇ ਨੈੱਟਵਰਕ ਨਾਲ ਜੋੜਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-107",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The 15-digit number that identifies each mobile phone in the world is called the",
+   "options": [
+    "IMEI",
+    "PIN",
+    "OTP",
+    "IFSC"
+   ],
+   "explanation": "It is needed to block a stolen phone."
+  },
+  "hi": {
+   "stem": "विश्व के हर मोबाइल फोन की पहचान बताने वाली 15 अंकों की संख्या क्या कहलाती है?",
+   "options": [
+    "IMEI",
+    "PIN",
+    "OTP",
+    "IFSC"
+   ],
+   "explanation": "चोरी हुए फोन को ब्लॉक कराने के लिए इसकी जरूरत होती है।"
+  },
+  "pa": {
+   "stem": "ਵਿਸ਼ਵ ਦੇ ਹਰ ਮੋਬਾਈਲ ਫ਼ੋਨ ਦੀ ਪਛਾਣ ਦੱਸਣ ਵਾਲਾ 15 ਅੰਕਾਂ ਦਾ ਨੰਬਰ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "IMEI",
+    "PIN",
+    "OTP",
+    "IFSC"
+   ],
+   "explanation": "ਚੋਰੀ ਹੋਏ ਫ਼ੋਨ ਨੂੰ ਬਲਾਕ ਕਰਾਉਣ ਲਈ ਇਸ ਦੀ ਲੋੜ ਪੈਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-108",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which code is dialled on a mobile phone to see its IMEI number?",
+   "options": [
+    "*99#",
+    "1930",
+    "*#06#",
+    "*123#"
+   ],
+   "explanation": "The number is also printed on the box of the phone."
+  },
+  "hi": {
+   "stem": "मोबाइल फोन का IMEI नंबर देखने के लिए कौन-सा कोड डायल करते हैं?",
+   "options": [
+    "*99#",
+    "1930",
+    "*#06#",
+    "*123#"
+   ],
+   "explanation": "यह नंबर फोन के डिब्बे पर भी छपा होता है।"
+  },
+  "pa": {
+   "stem": "ਮੋਬਾਈਲ ਫ਼ੋਨ ਦਾ IMEI ਨੰਬਰ ਵੇਖਣ ਲਈ ਕਿਹੜਾ ਕੋਡ ਡਾਇਲ ਕਰਦੇ ਹਾਂ?",
+   "options": [
+    "*99#",
+    "1930",
+    "*#06#",
+    "*123#"
+   ],
+   "explanation": "ਇਹ ਨੰਬਰ ਫ਼ੋਨ ਦੇ ਡੱਬੇ ਉੱਤੇ ਵੀ ਛਪਿਆ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-109",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which phone feature shares its mobile Internet with a laptop through Wi-Fi?",
+   "options": [
+    "Bluetooth headset",
+    "Airplane mode",
+    "Hotspot",
+    "Alarm"
+   ],
+   "explanation": "The laptop joins it with a password."
+  },
+  "hi": {
+   "stem": "फोन की कौन-सी सुविधा अपना मोबाइल इंटरनेट Wi-Fi से लैपटॉप को देती है?",
+   "options": [
+    "ब्लूटूथ हेडसेट",
+    "एयरप्लेन मोड",
+    "हॉटस्पॉट",
+    "अलार्म"
+   ],
+   "explanation": "लैपटॉप इससे पासवर्ड डालकर जुड़ता है।"
+  },
+  "pa": {
+   "stem": "ਫ਼ੋਨ ਦੀ ਕਿਹੜੀ ਸਹੂਲਤ ਆਪਣਾ ਮੋਬਾਈਲ ਇੰਟਰਨੈੱਟ Wi-Fi ਰਾਹੀਂ ਲੈਪਟਾਪ ਨੂੰ ਦਿੰਦੀ ਹੈ?",
+   "options": [
+    "ਬਲੂਟੁੱਥ ਹੈੱਡਸੈੱਟ",
+    "ਏਅਰਪਲੇਨ ਮੋਡ",
+    "ਹੌਟਸਪੌਟ",
+    "ਅਲਾਰਮ"
+   ],
+   "explanation": "ਲੈਪਟਾਪ ਇਸ ਨਾਲ ਪਾਸਵਰਡ ਪਾ ਕੇ ਜੁੜਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-110",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which mode of a phone switches off calls and mobile data together, as asked during a flight?",
+   "options": [
+    "Airplane mode",
+    "Silent mode",
+    "Dark mode",
+    "Power saving mode"
+   ],
+   "explanation": "Silent mode only stops the sound."
+  },
+  "hi": {
+   "stem": "फोन का कौन-सा मोड कॉल और मोबाइल डाटा एक साथ बंद करता है, जैसा उड़ान में कहा जाता है?",
+   "options": [
+    "एयरप्लेन मोड",
+    "साइलेंट मोड",
+    "डार्क मोड",
+    "पावर सेविंग मोड"
+   ],
+   "explanation": "साइलेंट मोड केवल आवाज बंद करता है।"
+  },
+  "pa": {
+   "stem": "ਫ਼ੋਨ ਦਾ ਕਿਹੜਾ ਮੋਡ ਕਾਲਾਂ ਅਤੇ ਮੋਬਾਈਲ ਡਾਟਾ ਇਕੱਠੇ ਬੰਦ ਕਰਦਾ ਹੈ, ਜਿਵੇਂ ਉਡਾਣ ਵਿੱਚ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਏਅਰਪਲੇਨ ਮੋਡ",
+    "ਸਾਈਲੈਂਟ ਮੋਡ",
+    "ਡਾਰਕ ਮੋਡ",
+    "ਪਾਵਰ ਸੇਵਿੰਗ ਮੋਡ"
+   ],
+   "explanation": "ਸਾਈਲੈਂਟ ਮੋਡ ਸਿਰਫ਼ ਆਵਾਜ਼ ਬੰਦ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-111",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Android apps are installed from files with which extension?",
+   "options": [
+    ".exe",
+    ".ipa",
+    ".zip",
+    ".apk"
+   ],
+   "explanation": "It is safer to get apps from the Play Store than from unknown links."
+  },
+  "hi": {
+   "stem": "Android ऐप किस एक्सटेंशन वाली फाइल से इंस्टॉल होते हैं?",
+   "options": [
+    ".exe",
+    ".ipa",
+    ".zip",
+    ".apk"
+   ],
+   "explanation": "अनजान लिंक की जगह Play Store से ऐप लेना अधिक सुरक्षित है।"
+  },
+  "pa": {
+   "stem": "Android ਐਪਾਂ ਕਿਸ ਐਕਸਟੈਂਸ਼ਨ ਵਾਲੀ ਫ਼ਾਈਲ ਤੋਂ ਇੰਸਟਾਲ ਹੁੰਦੀਆਂ ਹਨ?",
+   "options": [
+    ".exe",
+    ".ipa",
+    ".zip",
+    ".apk"
+   ],
+   "explanation": "ਅਣਜਾਣ ਲਿੰਕਾਂ ਦੀ ਥਾਂ Play Store ਤੋਂ ਐਪ ਲੈਣੀ ਵੱਧ ਸੁਰੱਖਿਅਤ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-112",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Changing the mobile company without changing the phone number is called",
+   "options": [
+    "roaming",
+    "number portability",
+    "tethering",
+    "call forwarding"
+   ],
+   "explanation": "To start, send ‘PORT’ and the mobile number by SMS to 1900."
+  },
+  "hi": {
+   "stem": "फोन नंबर बदले बिना मोबाइल कंपनी बदलना क्या कहलाता है?",
+   "options": [
+    "रोमिंग",
+    "नंबर पोर्टेबिलिटी",
+    "टेदरिंग",
+    "कॉल फॉरवर्डिंग"
+   ],
+   "explanation": "इसके लिए ‘PORT’ और मोबाइल नंबर लिखकर 1900 पर SMS भेजते हैं।"
+  },
+  "pa": {
+   "stem": "ਫ਼ੋਨ ਨੰਬਰ ਬਦਲੇ ਬਿਨਾਂ ਮੋਬਾਈਲ ਕੰਪਨੀ ਬਦਲਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਰੋਮਿੰਗ",
+    "ਨੰਬਰ ਪੋਰਟੇਬਿਲਿਟੀ",
+    "ਟੈਦਰਿੰਗ",
+    "ਕਾਲ ਫਾਰਵਰਡਿੰਗ"
+   ],
+   "explanation": "ਇਸ ਲਈ ‘PORT’ ਅਤੇ ਮੋਬਾਈਲ ਨੰਬਰ ਲਿਖ ਕੇ 1900 ਉੱਤੇ SMS ਭੇਜਦੇ ਹਾਂ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-113",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which is India’s single emergency number for police, fire and ambulance?",
+   "options": [
+    "112",
+    "1930",
+    "1909",
+    "139"
+   ],
+   "explanation": "1930 is for cyber fraud."
+  },
+  "hi": {
+   "stem": "पुलिस, दमकल और एंबुलेंस के लिए भारत का एक ही आपातकालीन नंबर कौन-सा है?",
+   "options": [
+    "112",
+    "1930",
+    "1909",
+    "139"
+   ],
+   "explanation": "1930 साइबर ठगी के लिए है।"
+  },
+  "pa": {
+   "stem": "ਪੁਲਿਸ, ਫਾਇਰ ਬ੍ਰਿਗੇਡ ਅਤੇ ਐਂਬੂਲੈਂਸ ਲਈ ਭਾਰਤ ਦਾ ਇੱਕੋ ਐਮਰਜੈਂਸੀ ਨੰਬਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "112",
+    "1930",
+    "1909",
+    "139"
+   ],
+   "explanation": "1930 ਸਾਈਬਰ ਠੱਗੀ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-114",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The capacity of a mobile phone’s battery is given in",
+   "options": [
+    "GHz",
+    "MP",
+    "mAh",
+    "DPI"
+   ],
+   "explanation": "MP tells about the camera."
+  },
+  "hi": {
+   "stem": "मोबाइल फोन की बैटरी की क्षमता किसमें बताई जाती है?",
+   "options": [
+    "GHz",
+    "MP",
+    "mAh",
+    "DPI"
+   ],
+   "explanation": "MP कैमरे के बारे में बताता है।"
+  },
+  "pa": {
+   "stem": "ਮੋਬਾਈਲ ਫ਼ੋਨ ਦੀ ਬੈਟਰੀ ਦੀ ਸਮਰੱਥਾ ਕਿਸ ਵਿੱਚ ਦੱਸੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "GHz",
+    "MP",
+    "mAh",
+    "DPI"
+   ],
+   "explanation": "MP ਕੈਮਰੇ ਬਾਰੇ ਦੱਸਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-115",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What does MP mean when a phone’s camera is called ‘50 MP’?",
+   "options": [
+    "Megabyte",
+    "Megapixel",
+    "Mobile Picture",
+    "Memory Power"
+   ],
+   "explanation": "One megapixel is 10 lakh dots of the picture."
+  },
+  "hi": {
+   "stem": "फोन के कैमरे को ‘50 MP’ कहने पर MP का अर्थ क्या है?",
+   "options": [
+    "मेगाबाइट",
+    "मेगापिक्सेल",
+    "मोबाइल पिक्चर",
+    "मेमोरी पावर"
+   ],
+   "explanation": "एक मेगापिक्सेल में चित्र के 10 लाख बिंदु होते हैं।"
+  },
+  "pa": {
+   "stem": "ਫ਼ੋਨ ਦੇ ਕੈਮਰੇ ਨੂੰ ‘50 MP’ ਕਹਿਣ ਉੱਤੇ MP ਦਾ ਅਰਥ ਕੀ ਹੈ?",
+   "options": [
+    "ਮੈਗਾਬਾਈਟ",
+    "ਮੈਗਾਪਿਕਸਲ",
+    "ਮੋਬਾਈਲ ਪਿਕਚਰ",
+    "ਮੈਮਰੀ ਪਾਵਰ"
+   ],
+   "explanation": "ਇੱਕ ਮੈਗਾਪਿਕਸਲ ਵਿੱਚ ਤਸਵੀਰ ਦੇ 10 ਲੱਖ ਬਿੰਦੂ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-116",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Who made the first call from a hand-held mobile phone, in 1973?",
+   "options": [
+    "Graham Bell",
+    "Steve Jobs",
+    "Marconi",
+    "Martin Cooper"
+   ],
+   "explanation": "He worked for the company Motorola."
+  },
+  "hi": {
+   "stem": "1973 में हाथ में पकड़े जाने वाले मोबाइल फोन से पहली कॉल किसने की?",
+   "options": [
+    "ग्राहम बेल",
+    "स्टीव जॉब्स",
+    "मार्कोनी",
+    "मार्टिन कूपर"
+   ],
+   "explanation": "वे Motorola कंपनी में काम करते थे।"
+  },
+  "pa": {
+   "stem": "1973 ਵਿੱਚ ਹੱਥ ਵਿੱਚ ਫੜੇ ਜਾਣ ਵਾਲੇ ਮੋਬਾਈਲ ਫ਼ੋਨ ਤੋਂ ਪਹਿਲੀ ਕਾਲ ਕਿਸ ਨੇ ਕੀਤੀ?",
+   "options": [
+    "ਗ੍ਰਾਹਮ ਬੈੱਲ",
+    "ਸਟੀਵ ਜੌਬਸ",
+    "ਮਾਰਕੋਨੀ",
+    "ਮਾਰਟਿਨ ਕੂਪਰ"
+   ],
+   "explanation": "ਉਹ Motorola ਕੰਪਨੀ ਵਿੱਚ ਕੰਮ ਕਰਦਾ ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-117",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A SIM that is built into the phone and needs no plastic card is called an",
+   "options": [
+    "microSIM",
+    "SD card",
+    "NFC tag",
+    "eSIM"
+   ],
+   "explanation": "The mobile company turns it on through a QR code or an app."
+  },
+  "hi": {
+   "stem": "फोन के अंदर बना SIM, जिसमें प्लास्टिक का कार्ड नहीं लगता, क्या कहलाता है?",
+   "options": [
+    "microSIM",
+    "SD card",
+    "NFC tag",
+    "eSIM"
+   ],
+   "explanation": "मोबाइल कंपनी इसे QR कोड या ऐप से चालू करती है।"
+  },
+  "pa": {
+   "stem": "ਫ਼ੋਨ ਦੇ ਅੰਦਰ ਬਣਿਆ SIM, ਜਿਸ ਵਿੱਚ ਪਲਾਸਟਿਕ ਦਾ ਕਾਰਡ ਨਹੀਂ ਲੱਗਦਾ, ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "microSIM",
+    "SD card",
+    "NFC tag",
+    "eSIM"
+   ],
+   "explanation": "ਮੋਬਾਈਲ ਕੰਪਨੀ ਇਸ ਨੂੰ QR ਕੋਡ ਜਾਂ ਐਪ ਨਾਲ ਚਾਲੂ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-118",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Wrong SIM PINs were entered three times and the SIM is locked. Which code opens it?",
+   "options": [
+    "OTP",
+    "PUK",
+    "CVV",
+    "UPI PIN"
+   ],
+   "explanation": "The mobile company gives this code."
+  },
+  "hi": {
+   "stem": "तीन बार गलत SIM PIN डालने से SIM लॉक हो गया। इसे कौन-सा कोड खोलता है?",
+   "options": [
+    "OTP",
+    "PUK",
+    "CVV",
+    "UPI PIN"
+   ],
+   "explanation": "यह कोड मोबाइल कंपनी देती है।"
+  },
+  "pa": {
+   "stem": "ਤਿੰਨ ਵਾਰ ਗ਼ਲਤ SIM PIN ਪਾਉਣ ਨਾਲ SIM ਲੌਕ ਹੋ ਗਿਆ। ਇਸ ਨੂੰ ਕਿਹੜਾ ਕੋਡ ਖੋਲ੍ਹਦਾ ਹੈ?",
+   "options": [
+    "OTP",
+    "PUK",
+    "CVV",
+    "UPI PIN"
+   ],
+   "explanation": "ਇਹ ਕੋਡ ਮੋਬਾਈਲ ਕੰਪਨੀ ਦਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-119",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "WhatsApp is mainly used for",
+   "options": [
+    "editing spreadsheets",
+    "removing viruses",
+    "sending messages and making calls",
+    "making databases"
+   ],
+   "explanation": "It needs an Internet connection and a phone number."
+  },
+  "hi": {
+   "stem": "WhatsApp का मुख्य उपयोग क्या है?",
+   "options": [
+    "स्प्रेडशीट बनाना",
+    "वायरस हटाना",
+    "संदेश भेजना और कॉल करना",
+    "डाटाबेस बनाना"
+   ],
+   "explanation": "इसके लिए इंटरनेट और फोन नंबर चाहिए।"
+  },
+  "pa": {
+   "stem": "WhatsApp ਦੀ ਮੁੱਖ ਵਰਤੋਂ ਕੀ ਹੈ?",
+   "options": [
+    "ਸਪ੍ਰੈੱਡਸ਼ੀਟਾਂ ਬਣਾਉਣਾ",
+    "ਵਾਇਰਸ ਹਟਾਉਣਾ",
+    "ਸੁਨੇਹੇ ਭੇਜਣਾ ਅਤੇ ਕਾਲਾਂ ਕਰਨਾ",
+    "ਡਾਟਾਬੇਸ ਬਣਾਉਣਾ"
+   ],
+   "explanation": "ਇਸ ਲਈ ਇੰਟਰਨੈੱਟ ਅਤੇ ਫ਼ੋਨ ਨੰਬਰ ਚਾਹੀਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-120",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which social media site is made mainly for jobs and professional contacts?",
+   "options": [
+    "LinkedIn",
+    "Instagram",
+    "YouTube",
+    "Snapchat"
+   ],
+   "explanation": "It is owned by Microsoft."
+  },
+  "hi": {
+   "stem": "नौकरी और पेशेवर संपर्कों के लिए मुख्यतः कौन-सी सोशल मीडिया साइट है?",
+   "options": [
+    "LinkedIn",
+    "Instagram",
+    "YouTube",
+    "Snapchat"
+   ],
+   "explanation": "इसकी मालिक कंपनी Microsoft है।"
+  },
+  "pa": {
+   "stem": "ਨੌਕਰੀ ਅਤੇ ਪੇਸ਼ੇਵਰ ਸੰਪਰਕਾਂ ਲਈ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀ ਸੋਸ਼ਲ ਮੀਡੀਆ ਸਾਈਟ ਹੈ?",
+   "options": [
+    "LinkedIn",
+    "Instagram",
+    "YouTube",
+    "Snapchat"
+   ],
+   "explanation": "ਇਸ ਦੀ ਮਾਲਕ ਕੰਪਨੀ Microsoft ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-121",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the present name of the social media site that was called Twitter?",
+   "options": [
+    "Threads",
+    "X",
+    "Meta",
+    "Koo"
+   ],
+   "explanation": "Elon Musk bought the company in 2022."
+  },
+  "hi": {
+   "stem": "जिस सोशल मीडिया साइट का नाम पहले Twitter था, उसका वर्तमान नाम क्या है?",
+   "options": [
+    "Threads",
+    "X",
+    "Meta",
+    "Koo"
+   ],
+   "explanation": "एलन मस्क ने 2022 में यह कंपनी खरीदी।"
+  },
+  "pa": {
+   "stem": "ਜਿਸ ਸੋਸ਼ਲ ਮੀਡੀਆ ਸਾਈਟ ਦਾ ਨਾਂ ਪਹਿਲਾਂ Twitter ਸੀ, ਉਸ ਦਾ ਮੌਜੂਦਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "Threads",
+    "X",
+    "Meta",
+    "Koo"
+   ],
+   "explanation": "ਈਲੋਨ ਮਸਕ ਨੇ 2022 ਵਿੱਚ ਇਹ ਕੰਪਨੀ ਖ਼ਰੀਦੀ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-122",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which parts let an Internet of Things device sense its surroundings and act on them?",
+   "options": [
+    "Fonts and themes",
+    "Rows and columns",
+    "Headers and footers",
+    "Sensors and actuators"
+   ],
+   "explanation": "A smart fan senses the heat and changes its speed."
+  },
+  "hi": {
+   "stem": "IoT उपकरण के कौन-से भाग आसपास की स्थिति पहचानते और उस पर काम करते हैं?",
+   "options": [
+    "फॉन्ट और थीम",
+    "पंक्ति और कॉलम",
+    "हेडर और फुटर",
+    "सेंसर और एक्चुएटर"
+   ],
+   "explanation": "स्मार्ट पंखा गर्मी पहचानकर अपनी गति बदलता है।"
+  },
+  "pa": {
+   "stem": "IoT ਯੰਤਰ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਆਲੇ-ਦੁਆਲੇ ਦੀ ਹਾਲਤ ਪਛਾਣਦੇ ਅਤੇ ਉਸ ਉੱਤੇ ਕੰਮ ਕਰਦੇ ਹਨ?",
+   "options": [
+    "ਫੌਂਟ ਅਤੇ ਥੀਮ",
+    "ਕਤਾਰ ਅਤੇ ਕਾਲਮ",
+    "ਹੈਡਰ ਅਤੇ ਫੁੱਟਰ",
+    "ਸੈਂਸਰ ਅਤੇ ਐਕਚੂਏਟਰ"
+   ],
+   "explanation": "ਸਮਾਰਟ ਪੱਖਾ ਗਰਮੀ ਪਛਾਣ ਕੇ ਆਪਣੀ ਰਫ਼ਤਾਰ ਬਦਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-123",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which devices are needed for a full video call from a desktop computer?",
+   "options": [
+    "Webcam, microphone and speaker",
+    "Printer, scanner and plotter",
+    "Joystick, printer and speaker",
+    "Barcode reader and scanner"
+   ],
+   "explanation": "An Internet connection is needed as well."
+  },
+  "hi": {
+   "stem": "डेस्कटॉप कंप्यूटर से पूरी वीडियो कॉल के लिए कौन-से उपकरण चाहिए?",
+   "options": [
+    "वेबकैम, माइक्रोफोन और स्पीकर",
+    "प्रिंटर, स्कैनर और प्लॉटर",
+    "जॉयस्टिक, प्रिंटर और स्पीकर",
+    "बारकोड रीडर और स्कैनर"
+   ],
+   "explanation": "साथ में इंटरनेट भी चाहिए।"
+  },
+  "pa": {
+   "stem": "ਡੈਸਕਟਾਪ ਕੰਪਿਊਟਰ ਤੋਂ ਪੂਰੀ ਵੀਡੀਓ ਕਾਲ ਲਈ ਕਿਹੜੇ ਯੰਤਰ ਚਾਹੀਦੇ ਹਨ?",
+   "options": [
+    "ਵੈੱਬਕੈਮ, ਮਾਈਕਰੋਫ਼ੋਨ ਅਤੇ ਸਪੀਕਰ",
+    "ਪ੍ਰਿੰਟਰ, ਸਕੈਨਰ ਅਤੇ ਪਲੌਟਰ",
+    "ਜਾਏਸਟਿੱਕ, ਪ੍ਰਿੰਟਰ ਅਤੇ ਸਪੀਕਰ",
+    "ਬਾਰਕੋਡ ਰੀਡਰ ਅਤੇ ਸਕੈਨਰ"
+   ],
+   "explanation": "ਨਾਲ ਇੰਟਰਨੈੱਟ ਵੀ ਚਾਹੀਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-124",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which of these is an app for online video meetings?",
+   "options": [
+    "MS Paint",
+    "Notepad",
+    "Google Meet",
+    "WinZip"
+   ],
+   "explanation": "Zoom and Microsoft Teams are also used for it."
+  },
+  "hi": {
+   "stem": "इनमें से ऑनलाइन वीडियो बैठक का ऐप कौन-सा है?",
+   "options": [
+    "MS Paint",
+    "Notepad",
+    "Google Meet",
+    "WinZip"
+   ],
+   "explanation": "Zoom और Microsoft Teams भी इसी काम आते हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਆਨਲਾਈਨ ਵੀਡੀਓ ਮੀਟਿੰਗ ਦੀ ਐਪ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "MS Paint",
+    "Notepad",
+    "Google Meet",
+    "WinZip"
+   ],
+   "explanation": "Zoom ਅਤੇ Microsoft Teams ਵੀ ਇਸੇ ਕੰਮ ਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-125",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. Google Chrome is a web browser. 2. A browser and a search engine are the same thing. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "A search engine is a website that opens in a browser."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. Google Chrome वेब ब्राउजर है। 2. ब्राउजर और सर्च इंजन एक ही चीज हैं। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "सर्च इंजन एक वेबसाइट है, जो ब्राउजर में खुलती है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. Google Chrome ਵੈੱਬ ਬ੍ਰਾਊਜ਼ਰ ਹੈ। 2. ਬ੍ਰਾਊਜ਼ਰ ਅਤੇ ਸਰਚ ਇੰਜਣ ਇੱਕੋ ਚੀਜ਼ ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਸਰਚ ਇੰਜਣ ਇੱਕ ਵੈੱਬਸਾਈਟ ਹੈ, ਜਿਹੜੀ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਖੁੱਲ੍ਹਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-126",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-005",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Google, Bing and DuckDuckGo are examples of",
+   "options": [
+    "search engines",
+    "e-mail programs",
+    "operating systems",
+    "antivirus software"
+   ],
+   "explanation": "They find web pages for the words typed."
+  },
+  "hi": {
+   "stem": "Google, Bing और DuckDuckGo किसके उदाहरण हैं?",
+   "options": [
+    "सर्च इंजन",
+    "ई-मेल प्रोग्राम",
+    "ऑपरेटिंग सिस्टम",
+    "एंटीवायरस सॉफ्टवेयर"
+   ],
+   "explanation": "ये लिखे गए शब्दों के लिए वेब पृष्ठ खोजते हैं।"
+  },
+  "pa": {
+   "stem": "Google, Bing ਅਤੇ DuckDuckGo ਕਿਸ ਦੀਆਂ ਮਿਸਾਲਾਂ ਹਨ?",
+   "options": [
+    "ਸਰਚ ਇੰਜਣ",
+    "ਈ-ਮੇਲ ਪ੍ਰੋਗਰਾਮ",
+    "ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ",
+    "ਐਂਟੀਵਾਇਰਸ ਸਾਫ਼ਟਵੇਅਰ"
+   ],
+   "explanation": "ਇਹ ਲਿਖੇ ਗਏ ਸ਼ਬਦਾਂ ਲਈ ਵੈੱਬ ਪੰਨੇ ਲੱਭਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-127",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The program with which a search engine reads web pages one after another is called a",
+   "options": [
+    "compiler",
+    "cookie",
+    "firewall",
+    "crawler"
+   ],
+   "explanation": "It is also called a spider or a bot."
+  },
+  "hi": {
+   "stem": "सर्च इंजन जिस प्रोग्राम से एक-एक करके वेब पृष्ठ पढ़ता है, वह क्या कहलाता है?",
+   "options": [
+    "कंपाइलर",
+    "कुकी",
+    "फायरवॉल",
+    "क्रॉलर"
+   ],
+   "explanation": "इसे स्पाइडर या बॉट भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਸਰਚ ਇੰਜਣ ਜਿਸ ਪ੍ਰੋਗਰਾਮ ਨਾਲ ਇੱਕ-ਇੱਕ ਕਰ ਕੇ ਵੈੱਬ ਪੰਨੇ ਪੜ੍ਹਦਾ ਹੈ, ਉਹ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਕੰਪਾਈਲਰ",
+    "ਕੁਕੀ",
+    "ਫਾਇਰਵਾਲ",
+    "ਕਰੌਲਰ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਸਪਾਈਡਰ ਜਾਂ ਬੌਟ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-128",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Consider these statements. 1. Uploading means bringing a file from the Internet to the computer. 2. Streaming needs the full film to be saved first. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Uploading sends a file to the Internet. Streaming plays it while it arrives."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. अपलोड का अर्थ है इंटरनेट से फाइल कंप्यूटर में लाना। 2. स्ट्रीमिंग के लिए पहले पूरी फिल्म सहेजनी पड़ती है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "अपलोड में फाइल इंटरनेट पर भेजते हैं। स्ट्रीमिंग में फिल्म आते-आते चलती है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਅੱਪਲੋਡ ਦਾ ਅਰਥ ਹੈ ਇੰਟਰਨੈੱਟ ਤੋਂ ਫ਼ਾਈਲ ਕੰਪਿਊਟਰ ਵਿੱਚ ਲਿਆਉਣਾ। 2. ਸਟ੍ਰੀਮਿੰਗ ਲਈ ਪਹਿਲਾਂ ਪੂਰੀ ਫ਼ਿਲਮ ਸਾਂਭਣੀ ਪੈਂਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਅੱਪਲੋਡ ਵਿੱਚ ਫ਼ਾਈਲ ਇੰਟਰਨੈੱਟ ਉੱਤੇ ਭੇਜਦੇ ਹਾਂ। ਸਟ੍ਰੀਮਿੰਗ ਵਿੱਚ ਫ਼ਿਲਮ ਆਉਂਦਿਆਂ-ਆਉਂਦਿਆਂ ਚੱਲਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-129",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-012",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In an e-mail, what does Cc stand for?",
+   "options": [
+    "Carbon Copy",
+    "Clear Copy",
+    "Computer Copy",
+    "Copy Centre"
+   ],
+   "explanation": "The name comes from the carbon paper used with typewriters."
+  },
+  "hi": {
+   "stem": "ई-मेल में Cc का पूरा नाम क्या है?",
+   "options": [
+    "कार्बन कॉपी",
+    "क्लियर कॉपी",
+    "कंप्यूटर कॉपी",
+    "कॉपी सेंटर"
+   ],
+   "explanation": "यह नाम टाइपराइटर के कार्बन पेपर से आया है।"
+  },
+  "pa": {
+   "stem": "ਈ-ਮੇਲ ਵਿੱਚ Cc ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "ਕਾਰਬਨ ਕਾਪੀ",
+    "ਕਲੀਅਰ ਕਾਪੀ",
+    "ਕੰਪਿਊਟਰ ਕਾਪੀ",
+    "ਕਾਪੀ ਸੈਂਟਰ"
+   ],
+   "explanation": "ਇਹ ਨਾਂ ਟਾਈਪਰਾਈਟਰ ਦੇ ਕਾਰਬਨ ਪੇਪਰ ਤੋਂ ਆਇਆ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-130",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-013",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider these statements. 1. People in the Cc field can see each other’s addresses. 2. People in the Bcc field stay hidden from the other receivers. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Bcc stands for Blind Carbon Copy."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. Cc में लिखे लोग एक-दूसरे के पते देख सकते हैं। 2. Bcc में लिखे लोग बाकी पाने वालों से छिपे रहते हैं। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "Bcc का पूरा नाम ब्लाइंड कार्बन कॉपी है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. Cc ਵਿੱਚ ਲਿਖੇ ਲੋਕ ਇੱਕ-ਦੂਜੇ ਦੇ ਪਤੇ ਵੇਖ ਸਕਦੇ ਹਨ। 2. Bcc ਵਿੱਚ ਲਿਖੇ ਲੋਕ ਬਾਕੀ ਲੈਣ ਵਾਲਿਆਂ ਤੋਂ ਲੁਕੇ ਰਹਿੰਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "Bcc ਦਾ ਪੂਰਾ ਨਾਂ ਬਲਾਈਂਡ ਕਾਰਬਨ ਕਾਪੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-131",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-013",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Text such as name, post and phone number that is added at the end of every e-mail by itself is the",
+   "options": [
+    "subject",
+    "signature",
+    "attachment",
+    "draft"
+   ],
+   "explanation": "It is set once in the mail settings."
+  },
+  "hi": {
+   "stem": "नाम, पद और फोन नंबर जैसा पाठ, जो हर ई-मेल के अंत में अपने आप जुड़ता है, क्या है?",
+   "options": [
+    "विषय",
+    "सिग्नेचर",
+    "अटैचमेंट",
+    "ड्राफ्ट"
+   ],
+   "explanation": "इसे मेल की सेटिंग में एक बार लगाते हैं।"
+  },
+  "pa": {
+   "stem": "ਨਾਂ, ਅਹੁਦਾ ਅਤੇ ਫ਼ੋਨ ਨੰਬਰ ਵਰਗੀ ਲਿਖਤ, ਜਿਹੜੀ ਹਰ ਈ-ਮੇਲ ਦੇ ਅੰਤ ਵਿੱਚ ਆਪਣੇ-ਆਪ ਜੁੜਦੀ ਹੈ, ਕੀ ਹੈ?",
+   "options": [
+    "ਵਿਸ਼ਾ",
+    "ਸਿਗਨੇਚਰ",
+    "ਅਟੈਚਮੈਂਟ",
+    "ਡਰਾਫਟ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਮੇਲ ਦੀ ਸੈਟਿੰਗ ਵਿੱਚ ਇੱਕ ਵਾਰ ਲਾਉਂਦੇ ਹਾਂ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-132",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-015",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. SMTP is used to download mail from the server. 2. IMAP keeps the mail on the server. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "SMTP sends mail. IMAP and POP3 bring it."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. SMTP सर्वर से मेल डाउनलोड करने के लिए है। 2. IMAP मेल को सर्वर पर रखता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "SMTP मेल भेजता है। IMAP और POP3 मेल लाते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. SMTP ਸਰਵਰ ਤੋਂ ਮੇਲ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਹੈ। 2. IMAP ਮੇਲ ਨੂੰ ਸਰਵਰ ਉੱਤੇ ਰੱਖਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "SMTP ਮੇਲ ਭੇਜਦਾ ਹੈ। IMAP ਅਤੇ POP3 ਮੇਲ ਲਿਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-133",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-016",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. RTGS is meant for payments below ₹2 lakh. 2. IMPS works on Sundays and holidays. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "RTGS is for ₹2 lakh and above."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. RTGS ₹2 लाख से कम के भुगतान के लिए है। 2. IMPS रविवार और छुट्टियों में भी चलती है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "RTGS ₹2 लाख और उससे अधिक के लिए है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. RTGS ₹2 ਲੱਖ ਤੋਂ ਘੱਟ ਦੇ ਭੁਗਤਾਨ ਲਈ ਹੈ। 2. IMPS ਐਤਵਾਰ ਅਤੇ ਛੁੱਟੀਆਂ ਵਿੱਚ ਵੀ ਚੱਲਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "RTGS ₹2 ਲੱਖ ਅਤੇ ਇਸ ਤੋਂ ਵੱਧ ਲਈ ਹੈ।"
+  }
+ },
+ {
   "id": "COM-005-CUR-001",
   "packageId": "COM-005",
   "cpId": "COM-005-CP-001",
@@ -26334,6 +31160,614 @@
   }
  },
  {
+  "id": "COM-005-CUR-089",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. A WAN covers a larger area than a LAN. 2. The Internet is an example of a LAN. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "The Internet is the largest WAN."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. WAN का क्षेत्र LAN से बड़ा होता है। 2. इंटरनेट LAN का उदाहरण है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "इंटरनेट सबसे बड़ा WAN है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. WAN ਦਾ ਖੇਤਰ LAN ਤੋਂ ਵੱਡਾ ਹੁੰਦਾ ਹੈ। 2. ਇੰਟਰਨੈੱਟ LAN ਦੀ ਮਿਸਾਲ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਇੰਟਰਨੈੱਟ ਸਭ ਤੋਂ ਵੱਡਾ WAN ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-090",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider these statements. 1. TCP makes a connection before sending data. 2. UDP sends data without making a connection. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "So UDP is faster and TCP is more reliable."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. TCP डाटा भेजने से पहले कनेक्शन बनाता है। 2. UDP बिना कनेक्शन बनाए डाटा भेजता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "इसलिए UDP तेज और TCP अधिक भरोसेमंद है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. TCP ਡਾਟਾ ਭੇਜਣ ਤੋਂ ਪਹਿਲਾਂ ਕਨੈਕਸ਼ਨ ਬਣਾਉਂਦਾ ਹੈ। 2. UDP ਕਨੈਕਸ਼ਨ ਬਣਾਏ ਬਿਨਾਂ ਡਾਟਾ ਭੇਜਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਇਸ ਲਈ UDP ਤੇਜ਼ ਅਤੇ TCP ਵੱਧ ਭਰੋਸੇਯੋਗ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-091",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which list has only e-mail protocols?",
+   "options": [
+    "SMTP, POP3, IMAP",
+    "HTTP, FTP, SMTP",
+    "DNS, DHCP, IMAP",
+    "TCP, UDP, POP3"
+   ],
+   "explanation": "SMTP sends the mail and the other two bring it."
+  },
+  "hi": {
+   "stem": "किस सूची में केवल ई-मेल के प्रोटोकॉल हैं?",
+   "options": [
+    "SMTP, POP3, IMAP",
+    "HTTP, FTP, SMTP",
+    "DNS, DHCP, IMAP",
+    "TCP, UDP, POP3"
+   ],
+   "explanation": "SMTP मेल भेजता है और बाकी दोनों उसे लाते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਸੂਚੀ ਵਿੱਚ ਸਿਰਫ਼ ਈ-ਮੇਲ ਦੇ ਪ੍ਰੋਟੋਕੋਲ ਹਨ?",
+   "options": [
+    "SMTP, POP3, IMAP",
+    "HTTP, FTP, SMTP",
+    "DNS, DHCP, IMAP",
+    "TCP, UDP, POP3"
+   ],
+   "explanation": "SMTP ਮੇਲ ਭੇਜਦਾ ਹੈ ਅਤੇ ਬਾਕੀ ਦੋਵੇਂ ਉਸ ਨੂੰ ਲਿਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-092",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which protocol is NOT matched with its correct work?",
+   "options": [
+    "FTP – transferring files",
+    "DNS – changing names into IP addresses",
+    "HTTP – sending e-mail",
+    "DHCP – giving IP addresses"
+   ],
+   "explanation": "HTTP brings web pages. SMTP sends e-mail."
+  },
+  "hi": {
+   "stem": "किस प्रोटोकॉल का काम सही नहीं लिखा है?",
+   "options": [
+    "FTP – फाइलें भेजना",
+    "DNS – नाम को IP पते में बदलना",
+    "HTTP – ई-मेल भेजना",
+    "DHCP – IP पता देना"
+   ],
+   "explanation": "HTTP वेब पृष्ठ लाता है। SMTP ई-मेल भेजता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਪ੍ਰੋਟੋਕੋਲ ਦਾ ਕੰਮ ਸਹੀ ਨਹੀਂ ਲਿਖਿਆ ਹੈ?",
+   "options": [
+    "FTP – ਫ਼ਾਈਲਾਂ ਭੇਜਣਾ",
+    "DNS – ਨਾਂ ਨੂੰ IP ਪਤੇ ਵਿੱਚ ਬਦਲਣਾ",
+    "HTTP – ਈ-ਮੇਲ ਭੇਜਣਾ",
+    "DHCP – IP ਪਤਾ ਦੇਣਾ"
+   ],
+   "explanation": "HTTP ਵੈੱਬ ਪੰਨੇ ਲਿਆਉਂਦਾ ਹੈ। SMTP ਈ-ਮੇਲ ਭੇਜਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-093",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider these statements. 1. A MAC address is fixed by the maker of the network card. 2. An IP address can change when a device joins another network. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "A MAC address has 48 bits."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. MAC पता नेटवर्क कार्ड का निर्माता तय करता है। 2. दूसरे नेटवर्क से जुड़ने पर उपकरण का IP पता बदल सकता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "MAC पते में 48 बिट होते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. MAC ਪਤਾ ਨੈੱਟਵਰਕ ਕਾਰਡ ਦਾ ਨਿਰਮਾਤਾ ਤੈਅ ਕਰਦਾ ਹੈ। 2. ਦੂਜੇ ਨੈੱਟਵਰਕ ਨਾਲ ਜੁੜਨ ਉੱਤੇ ਯੰਤਰ ਦਾ IP ਪਤਾ ਬਦਲ ਸਕਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "MAC ਪਤੇ ਵਿੱਚ 48 ਬਿੱਟ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-094",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Many devices at home reach the Internet through one public IP address with the help of",
+   "options": [
+    "NAT",
+    "POP3",
+    "HTML",
+    "UPS"
+   ],
+   "explanation": "NAT stands for Network Address Translation."
+  },
+  "hi": {
+   "stem": "घर के कई उपकरण एक ही पब्लिक IP पते से इंटरनेट पर किसकी सहायता से पहुँचते हैं?",
+   "options": [
+    "NAT",
+    "POP3",
+    "HTML",
+    "UPS"
+   ],
+   "explanation": "NAT का पूरा नाम नेटवर्क एड्रेस ट्रांसलेशन है।"
+  },
+  "pa": {
+   "stem": "ਘਰ ਦੇ ਕਈ ਯੰਤਰ ਇੱਕੋ ਪਬਲਿਕ IP ਪਤੇ ਰਾਹੀਂ ਇੰਟਰਨੈੱਟ ਉੱਤੇ ਕਿਸ ਦੀ ਮਦਦ ਨਾਲ ਪਹੁੰਚਦੇ ਹਨ?",
+   "options": [
+    "NAT",
+    "POP3",
+    "HTML",
+    "UPS"
+   ],
+   "explanation": "NAT ਦਾ ਪੂਰਾ ਨਾਂ ਨੈੱਟਵਰਕ ਐਡਰੈੱਸ ਟ੍ਰਾਂਸਲੇਸ਼ਨ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-095",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In which number system are IPv6 addresses written?",
+   "options": [
+    "Decimal",
+    "Octal",
+    "Roman",
+    "Hexadecimal"
+   ],
+   "explanation": "The groups are separated by colons."
+  },
+  "hi": {
+   "stem": "IPv6 पते किस संख्या प्रणाली में लिखे जाते हैं?",
+   "options": [
+    "दशमलव",
+    "ऑक्टल",
+    "रोमन",
+    "हेक्साडेसिमल"
+   ],
+   "explanation": "इनके समूह कोलन (:) से अलग किए जाते हैं।"
+  },
+  "pa": {
+   "stem": "IPv6 ਪਤੇ ਕਿਸ ਸੰਖਿਆ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਲਿਖੇ ਜਾਂਦੇ ਹਨ?",
+   "options": [
+    "ਦਸ਼ਮਲਵ",
+    "ਔਕਟਲ",
+    "ਰੋਮਨ",
+    "ਹੈਕਸਾਡੈਸੀਮਲ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਦੇ ਸਮੂਹ ਕੋਲਨ (:) ਨਾਲ ਵੱਖ ਕੀਤੇ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-096",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. Optical fibre carries data as light. 2. Coaxial cable is a wireless medium. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Coaxial cable has a copper wire inside."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. ऑप्टिकल फाइबर डाटा को प्रकाश के रूप में ले जाता है। 2. कोएक्सियल केबल बिना तार का माध्यम है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "कोएक्सियल केबल के अंदर ताँबे का तार होता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਔਪਟੀਕਲ ਫਾਈਬਰ ਡਾਟੇ ਨੂੰ ਪ੍ਰਕਾਸ਼ ਦੇ ਰੂਪ ਵਿੱਚ ਲਿਜਾਂਦਾ ਹੈ। 2. ਕੋਐਕਸੀਅਲ ਕੇਬਲ ਬਿਨਾਂ ਤਾਰ ਦਾ ਮਾਧਿਅਮ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਕੋਐਕਸੀਅਲ ਕੇਬਲ ਦੇ ਅੰਦਰ ਤਾਂਬੇ ਦੀ ਤਾਰ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-097",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-006",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The name of a Wi-Fi network that is shown on a phone is its",
+   "options": [
+    "SSID",
+    "IMEI",
+    "URL",
+    "BIOS"
+   ],
+   "explanation": "SSID stands for Service Set Identifier."
+  },
+  "hi": {
+   "stem": "फोन पर दिखने वाला Wi-Fi नेटवर्क का नाम क्या कहलाता है?",
+   "options": [
+    "SSID",
+    "IMEI",
+    "URL",
+    "BIOS"
+   ],
+   "explanation": "SSID का पूरा नाम सर्विस सेट आइडेंटिफायर है।"
+  },
+  "pa": {
+   "stem": "ਫ਼ੋਨ ਉੱਤੇ ਦਿਸਣ ਵਾਲਾ Wi-Fi ਨੈੱਟਵਰਕ ਦਾ ਨਾਂ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "SSID",
+    "IMEI",
+    "URL",
+    "BIOS"
+   ],
+   "explanation": "SSID ਦਾ ਪੂਰਾ ਨਾਂ ਸਰਵਿਸ ਸੈੱਟ ਆਈਡੈਂਟੀਫਾਇਰ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-098",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which of these is the safest security setting for a home Wi-Fi router?",
+   "options": [
+    "WEP",
+    "Open network",
+    "WPA3",
+    "WPS with no password"
+   ],
+   "explanation": "WEP is old and can be broken easily."
+  },
+  "hi": {
+   "stem": "घर के Wi-Fi राउटर के लिए सबसे सुरक्षित सेटिंग कौन-सी है?",
+   "options": [
+    "WEP",
+    "खुला नेटवर्क",
+    "WPA3",
+    "बिना पासवर्ड WPS"
+   ],
+   "explanation": "WEP पुराना है और आसानी से तोड़ा जा सकता है।"
+  },
+  "pa": {
+   "stem": "ਘਰ ਦੇ Wi-Fi ਰਾਊਟਰ ਲਈ ਸਭ ਤੋਂ ਸੁਰੱਖਿਅਤ ਸੈਟਿੰਗ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "WEP",
+    "ਖੁੱਲ੍ਹਾ ਨੈੱਟਵਰਕ",
+    "WPA3",
+    "ਬਿਨਾਂ ਪਾਸਵਰਡ WPS"
+   ],
+   "explanation": "WEP ਪੁਰਾਣਾ ਹੈ ਅਤੇ ਸੌਖਿਆਂ ਤੋੜਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-099",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In a home fibre connection, FTTH stands for",
+   "options": [
+    "File Transfer to Home",
+    "Fibre to the Home",
+    "Fast Transfer Home Hub",
+    "Fibre Tower to Highway"
+   ],
+   "explanation": "The fibre line comes right up to the house."
+  },
+  "hi": {
+   "stem": "घर के फाइबर कनेक्शन में FTTH का पूरा नाम क्या है?",
+   "options": [
+    "File Transfer to Home",
+    "Fibre to the Home",
+    "Fast Transfer Home Hub",
+    "Fibre Tower to Highway"
+   ],
+   "explanation": "इसमें फाइबर की लाइन सीधे घर तक आती है।"
+  },
+  "pa": {
+   "stem": "ਘਰ ਦੇ ਫਾਈਬਰ ਕਨੈਕਸ਼ਨ ਵਿੱਚ FTTH ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "File Transfer to Home",
+    "Fibre to the Home",
+    "Fast Transfer Home Hub",
+    "Fibre Tower to Highway"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਫਾਈਬਰ ਦੀ ਲਾਈਨ ਸਿੱਧੀ ਘਰ ਤੱਕ ਆਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-100",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is the main work of the Physical layer of the OSI model?",
+   "options": [
+    "Choosing the best route",
+    "Encrypting the message",
+    "Showing web pages",
+    "Changing bits into signals for the cable or air"
+   ],
+   "explanation": "Choosing the route is the work of the Network layer."
+  },
+  "hi": {
+   "stem": "OSI मॉडल की Physical परत का मुख्य काम क्या है?",
+   "options": [
+    "सबसे अच्छा रास्ता चुनना",
+    "संदेश को एन्क्रिप्ट करना",
+    "वेब पृष्ठ दिखाना",
+    "बिट को तार या हवा के सिग्नल में बदलना"
+   ],
+   "explanation": "रास्ता चुनना Network परत का काम है।"
+  },
+  "pa": {
+   "stem": "OSI ਮਾਡਲ ਦੀ Physical ਪਰਤ ਦਾ ਮੁੱਖ ਕੰਮ ਕੀ ਹੈ?",
+   "options": [
+    "ਸਭ ਤੋਂ ਚੰਗਾ ਰਸਤਾ ਚੁਣਨਾ",
+    "ਸੁਨੇਹੇ ਨੂੰ ਐਨਕ੍ਰਿਪਟ ਕਰਨਾ",
+    "ਵੈੱਬ ਪੰਨੇ ਵਿਖਾਉਣਾ",
+    "ਬਿੱਟਾਂ ਨੂੰ ਤਾਰ ਜਾਂ ਹਵਾ ਦੇ ਸਿਗਨਲਾਂ ਵਿੱਚ ਬਦਲਣਾ"
+   ],
+   "explanation": "ਰਸਤਾ ਚੁਣਨਾ Network ਪਰਤ ਦਾ ਕੰਮ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-101",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is a unit of TCP data called at the Transport layer?",
+   "options": [
+    "Frame",
+    "Bit",
+    "Page",
+    "Segment"
+   ],
+   "explanation": "It is carried inside an IP packet at the Network layer."
+  },
+  "hi": {
+   "stem": "Transport परत पर TCP डाटा की इकाई क्या कहलाती है?",
+   "options": [
+    "फ्रेम",
+    "बिट",
+    "पेज",
+    "सेगमेंट"
+   ],
+   "explanation": "Network परत पर इसे IP पैकेट के अंदर रखा जाता है।"
+  },
+  "pa": {
+   "stem": "Transport ਪਰਤ ਉੱਤੇ TCP ਡਾਟੇ ਦੀ ਇਕਾਈ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਫਰੇਮ",
+    "ਬਿੱਟ",
+    "ਪੇਜ",
+    "ਸੈਗਮੈਂਟ"
+   ],
+   "explanation": "Network ਪਰਤ ਉੱਤੇ ਇਸ ਨੂੰ IP ਪੈਕਟ ਦੇ ਅੰਦਰ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-102",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. A router works at the Physical layer. 2. A repeater makes a weak signal strong again. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "A router works at the Network layer."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. राउटर Physical परत पर काम करता है। 2. रिपीटर कमजोर सिग्नल को फिर मजबूत करता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "राउटर Network परत पर काम करता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਰਾਊਟਰ Physical ਪਰਤ ਉੱਤੇ ਕੰਮ ਕਰਦਾ ਹੈ। 2. ਰਿਪੀਟਰ ਕਮਜ਼ੋਰ ਸਿਗਨਲ ਨੂੰ ਮੁੜ ਤਾਕਤਵਰ ਕਰਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਰਾਊਟਰ Network ਪਰਤ ਉੱਤੇ ਕੰਮ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-103",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Repeater, switch and router work at which OSI layers, in that order?",
+   "options": [
+    "2, 3 and 1",
+    "3, 2 and 1",
+    "1, 2 and 3",
+    "1, 3 and 2"
+   ],
+   "explanation": "These are the Physical, Data Link and Network layers."
+  },
+  "hi": {
+   "stem": "रिपीटर, स्विच और राउटर इसी क्रम में OSI की किन परतों पर काम करते हैं?",
+   "options": [
+    "2, 3 और 1",
+    "3, 2 और 1",
+    "1, 2 और 3",
+    "1, 3 और 2"
+   ],
+   "explanation": "ये Physical, Data Link और Network परतें हैं।"
+  },
+  "pa": {
+   "stem": "ਰਿਪੀਟਰ, ਸਵਿੱਚ ਅਤੇ ਰਾਊਟਰ ਇਸੇ ਤਰਤੀਬ ਵਿੱਚ OSI ਦੀਆਂ ਕਿਹੜੀਆਂ ਪਰਤਾਂ ਉੱਤੇ ਕੰਮ ਕਰਦੇ ਹਨ?",
+   "options": [
+    "2, 3 ਅਤੇ 1",
+    "3, 2 ਅਤੇ 1",
+    "1, 2 ਅਤੇ 3",
+    "1, 3 ਅਤੇ 2"
+   ],
+   "explanation": "ਇਹ Physical, Data Link ਅਤੇ Network ਪਰਤਾਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-104",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-011",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "A 100 Mbps line will download a 100 MB file in about how many seconds at best?",
+   "options": [
+    "8",
+    "1",
+    "100",
+    "80"
+   ],
+   "explanation": "100 MB is 800 megabits, and 800 ÷ 100 = 8."
+  },
+  "hi": {
+   "stem": "100 Mbps की लाइन 100 MB की फाइल कम से कम लगभग कितने सेकंड में डाउनलोड करेगी?",
+   "options": [
+    "8",
+    "1",
+    "100",
+    "80"
+   ],
+   "explanation": "100 MB में 800 मेगाबिट होते हैं और 800 ÷ 100 = 8।"
+  },
+  "pa": {
+   "stem": "100 Mbps ਦੀ ਲਾਈਨ 100 MB ਦੀ ਫ਼ਾਈਲ ਘੱਟੋ-ਘੱਟ ਲਗਭਗ ਕਿੰਨੇ ਸਕਿੰਟਾਂ ਵਿੱਚ ਡਾਊਨਲੋਡ ਕਰੇਗੀ?",
+   "options": [
+    "8",
+    "1",
+    "100",
+    "80"
+   ],
+   "explanation": "100 MB ਵਿੱਚ 800 ਮੈਗਾਬਿੱਟ ਹੁੰਦੇ ਹਨ ਅਤੇ 800 ÷ 100 = 8।"
+  }
+ },
+ {
   "id": "COM-006-CUR-001",
   "packageId": "COM-006",
   "cpId": "COM-006-CP-001",
@@ -29257,6 +34691,576 @@
     "1 ਜਨਵਰੀ"
    ],
    "explanation": "2 ਦਸੰਬਰ ਵਿਸ਼ਵ ਕੰਪਿਊਟਰ ਸਾਖਰਤਾ ਦਿਵਸ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-078",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "A fraud in which very small amounts are taken from many accounts so that no one notices is a",
+   "options": [
+    "salami attack",
+    "denial-of-service attack",
+    "brute-force attack",
+    "zero-day attack"
+   ],
+   "explanation": "It is named after a sausage that is cut in thin slices."
+  },
+  "hi": {
+   "stem": "जिस ठगी में बहुत-से खातों से इतनी छोटी राशि निकाली जाए कि किसी को पता न चले, वह क्या है?",
+   "options": [
+    "सलामी हमला",
+    "डिनायल-ऑफ-सर्विस हमला",
+    "ब्रूट-फोर्स हमला",
+    "जीरो-डे हमला"
+   ],
+   "explanation": "इसका नाम पतले टुकड़ों में कटने वाले एक सॉसेज पर पड़ा है।"
+  },
+  "pa": {
+   "stem": "ਜਿਸ ਠੱਗੀ ਵਿੱਚ ਬਹੁਤ ਸਾਰੇ ਖਾਤਿਆਂ ਤੋਂ ਇੰਨੀ ਛੋਟੀ ਰਕਮ ਕੱਢੀ ਜਾਵੇ ਕਿ ਕਿਸੇ ਨੂੰ ਪਤਾ ਨਾ ਲੱਗੇ, ਉਹ ਕੀ ਹੈ?",
+   "options": [
+    "ਸਲਾਮੀ ਹਮਲਾ",
+    "ਡਿਨਾਇਲ-ਆਫ਼-ਸਰਵਿਸ ਹਮਲਾ",
+    "ਬਰੂਟ-ਫੋਰਸ ਹਮਲਾ",
+    "ਜ਼ੀਰੋ-ਡੇ ਹਮਲਾ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਨਾਂ ਪਤਲੇ ਟੁਕੜਿਆਂ ਵਿੱਚ ਕੱਟੇ ਜਾਣ ਵਾਲੇ ਇੱਕ ਸੌਸੇਜ ਉੱਤੇ ਪਿਆ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-079",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. A worm needs a person to open an infected file in order to spread. 2. A Trojan horse looks like a useful program. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "A worm can spread by itself over a network."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. वर्म को फैलने के लिए चाहिए कि कोई संक्रमित फाइल खोले। 2. ट्रोजन हॉर्स उपयोगी प्रोग्राम जैसा दिखता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "वर्म नेटवर्क पर अपने आप फैल सकता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਵਰਮ ਨੂੰ ਫੈਲਣ ਲਈ ਚਾਹੀਦਾ ਹੈ ਕਿ ਕੋਈ ਲਾਗ ਵਾਲੀ ਫ਼ਾਈਲ ਖੋਲ੍ਹੇ। 2. ਟ੍ਰੋਜਨ ਹੌਰਸ ਕੰਮ ਦੇ ਪ੍ਰੋਗਰਾਮ ਵਰਗਾ ਦਿਸਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਵਰਮ ਨੈੱਟਵਰਕ ਉੱਤੇ ਆਪਣੇ-ਆਪ ਫੈਲ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-080",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which malware fills memory and network lines by copying itself, though it may not destroy files?",
+   "options": [
+    "Keylogger",
+    "Worm",
+    "Rootkit",
+    "Adware"
+   ],
+   "explanation": "The computer and the network become slow."
+  },
+  "hi": {
+   "stem": "कौन-सा मैलवेयर अपनी प्रतियाँ बनाकर मेमोरी और नेटवर्क को भर देता है, चाहे फाइलें नष्ट न करे?",
+   "options": [
+    "कीलॉगर",
+    "वर्म",
+    "रूटकिट",
+    "एडवेयर"
+   ],
+   "explanation": "इससे कंप्यूटर और नेटवर्क धीमे हो जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਮਾਲਵੇਅਰ ਆਪਣੀਆਂ ਨਕਲਾਂ ਬਣਾ ਕੇ ਮੈਮਰੀ ਅਤੇ ਨੈੱਟਵਰਕ ਨੂੰ ਭਰ ਦਿੰਦਾ ਹੈ, ਭਾਵੇਂ ਫ਼ਾਈਲਾਂ ਨਸ਼ਟ ਨਾ ਕਰੇ?",
+   "options": [
+    "ਕੀਲੌਗਰ",
+    "ਵਰਮ",
+    "ਰੂਟਕਿੱਟ",
+    "ਐਡਵੇਅਰ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਕੰਪਿਊਟਰ ਅਤੇ ਨੈੱਟਵਰਕ ਹੌਲੀ ਹੋ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-081",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "A false video that shows a person saying words he never said, made with AI, is called a",
+   "options": [
+    "deepfake",
+    "cookie",
+    "patch",
+    "hash"
+   ],
+   "explanation": "It may be reported on the cyber crime portal."
+  },
+  "hi": {
+   "stem": "AI से बना झूठा वीडियो, जिसमें व्यक्ति वह बात कहता दिखे जो उसने कभी नहीं कही, क्या कहलाता है?",
+   "options": [
+    "डीपफेक",
+    "कुकी",
+    "पैच",
+    "हैश"
+   ],
+   "explanation": "इसकी शिकायत साइबर अपराध पोर्टल पर की जा सकती है।"
+  },
+  "pa": {
+   "stem": "AI ਨਾਲ ਬਣੀ ਝੂਠੀ ਵੀਡੀਓ, ਜਿਸ ਵਿੱਚ ਵਿਅਕਤੀ ਉਹ ਗੱਲ ਕਹਿੰਦਾ ਦਿਸੇ ਜਿਹੜੀ ਉਸ ਨੇ ਕਦੇ ਨਹੀਂ ਕਹੀ, ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਡੀਪਫੇਕ",
+    "ਕੁਕੀ",
+    "ਪੈਚ",
+    "ਹੈਸ਼"
+   ],
+   "explanation": "ਇਸ ਦੀ ਸ਼ਿਕਾਇਤ ਸਾਈਬਰ ਅਪਰਾਧ ਪੋਰਟਲ ਉੱਤੇ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-082",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which set is an example of multi-factor authentication?",
+   "options": [
+    "Two passwords and a user name",
+    "User name, e-mail and city",
+    "Password, OTP on the phone and fingerprint",
+    "PIN and date of birth"
+   ],
+   "explanation": "They are something known, something held and something of the body."
+  },
+  "hi": {
+   "stem": "मल्टी-फैक्टर ऑथेंटिकेशन का उदाहरण कौन-सा समूह है?",
+   "options": [
+    "दो पासवर्ड और यूजर नेम",
+    "यूजर नेम, ई-मेल और शहर",
+    "पासवर्ड, फोन पर OTP और अँगुली की छाप",
+    "PIN और जन्मतिथि"
+   ],
+   "explanation": "इनमें एक याद रखी, एक पास रखी और एक शरीर से जुड़ी चीज है।"
+  },
+  "pa": {
+   "stem": "ਮਲਟੀ-ਫੈਕਟਰ ਔਥੈਂਟੀਕੇਸ਼ਨ ਦੀ ਮਿਸਾਲ ਕਿਹੜਾ ਸਮੂਹ ਹੈ?",
+   "options": [
+    "ਦੋ ਪਾਸਵਰਡ ਅਤੇ ਯੂਜ਼ਰ ਨੇਮ",
+    "ਯੂਜ਼ਰ ਨੇਮ, ਈ-ਮੇਲ ਅਤੇ ਸ਼ਹਿਰ",
+    "ਪਾਸਵਰਡ, ਫ਼ੋਨ ਉੱਤੇ OTP ਅਤੇ ਉਂਗਲ ਦੀ ਛਾਪ",
+    "PIN ਅਤੇ ਜਨਮ ਤਰੀਕ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚ ਇੱਕ ਯਾਦ ਰੱਖੀ, ਇੱਕ ਕੋਲ ਰੱਖੀ ਅਤੇ ਇੱਕ ਸਰੀਰ ਨਾਲ ਜੁੜੀ ਚੀਜ਼ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-083",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. A firewall controls the traffic entering and leaving a network. 2. A firewall puts out a fire in the server room. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "It may be hardware, software or both."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. फायरवॉल नेटवर्क में आने-जाने वाले ट्रैफिक को नियंत्रित करती है। 2. फायरवॉल सर्वर कक्ष की आग बुझाती है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "यह हार्डवेयर, सॉफ्टवेयर या दोनों हो सकती है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਫਾਇਰਵਾਲ ਨੈੱਟਵਰਕ ਵਿੱਚ ਆਉਣ-ਜਾਣ ਵਾਲੀ ਆਵਾਜਾਈ ਨੂੰ ਕੰਟਰੋਲ ਕਰਦੀ ਹੈ। 2. ਫਾਇਰਵਾਲ ਸਰਵਰ ਵਾਲੇ ਕਮਰੇ ਦੀ ਅੱਗ ਬੁਝਾਉਂਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਇਹ ਹਾਰਡਵੇਅਰ, ਸਾਫ਼ਟਵੇਅਰ ਜਾਂ ਦੋਵੇਂ ਹੋ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-084",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A fake system set up on purpose to attract and study attackers is called a",
+   "options": [
+    "gateway",
+    "sandbox",
+    "backup server",
+    "honeypot"
+   ],
+   "explanation": "It keeps the real system away from them."
+  },
+  "hi": {
+   "stem": "हमलावरों को आकर्षित करके उनका अध्ययन करने के लिए बनाया गया नकली सिस्टम क्या कहलाता है?",
+   "options": [
+    "गेटवे",
+    "सैंडबॉक्स",
+    "बैकअप सर्वर",
+    "हनीपॉट"
+   ],
+   "explanation": "इससे असली सिस्टम उनसे दूर रहता है।"
+  },
+  "pa": {
+   "stem": "ਹਮਲਾਵਰਾਂ ਨੂੰ ਖਿੱਚ ਕੇ ਉਨ੍ਹਾਂ ਦਾ ਅਧਿਐਨ ਕਰਨ ਲਈ ਬਣਾਇਆ ਨਕਲੀ ਸਿਸਟਮ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਗੇਟਵੇ",
+    "ਸੈਂਡਬਾਕਸ",
+    "ਬੈਕਅੱਪ ਸਰਵਰ",
+    "ਹਨੀਪੌਟ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਅਸਲੀ ਸਿਸਟਮ ਉਨ੍ਹਾਂ ਤੋਂ ਦੂਰ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-085",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which statement about a firewall is NOT correct?",
+   "options": [
+    "It checks incoming data",
+    "It can block some websites",
+    "It may be software or hardware",
+    "It repairs damaged files"
+   ],
+   "explanation": "Repairing or removing infected files is the work of an antivirus."
+  },
+  "hi": {
+   "stem": "फायरवॉल के बारे में कौन-सा कथन सही नहीं है?",
+   "options": [
+    "यह आने वाले डाटा की जाँच करती है",
+    "यह कुछ वेबसाइटों को रोक सकती है",
+    "यह सॉफ्टवेयर या हार्डवेयर हो सकती है",
+    "यह खराब फाइलों को ठीक करती है"
+   ],
+   "explanation": "संक्रमित फाइलों को ठीक करना या हटाना एंटीवायरस का काम है।"
+  },
+  "pa": {
+   "stem": "ਫਾਇਰਵਾਲ ਬਾਰੇ ਕਿਹੜਾ ਬਿਆਨ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਇਹ ਆਉਣ ਵਾਲੇ ਡਾਟੇ ਦੀ ਜਾਂਚ ਕਰਦੀ ਹੈ",
+    "ਇਹ ਕੁਝ ਵੈੱਬਸਾਈਟਾਂ ਨੂੰ ਰੋਕ ਸਕਦੀ ਹੈ",
+    "ਇਹ ਸਾਫ਼ਟਵੇਅਰ ਜਾਂ ਹਾਰਡਵੇਅਰ ਹੋ ਸਕਦੀ ਹੈ",
+    "ਇਹ ਖ਼ਰਾਬ ਫ਼ਾਈਲਾਂ ਨੂੰ ਠੀਕ ਕਰਦੀ ਹੈ"
+   ],
+   "explanation": "ਲਾਗ ਵਾਲੀਆਂ ਫ਼ਾਈਲਾਂ ਨੂੰ ਠੀਕ ਕਰਨਾ ਜਾਂ ਹਟਾਉਣਾ ਐਂਟੀਵਾਇਰਸ ਦਾ ਕੰਮ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-086",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider these statements. 1. The same password should not be used for every account. 2. A public computer should not save a user’s password. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "If one account is broken into, the others stay safe."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. हर खाते के लिए एक ही पासवर्ड नहीं रखना चाहिए। 2. सार्वजनिक कंप्यूटर में पासवर्ड नहीं सहेजना चाहिए। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "एक खाता हैक होने पर भी बाकी सुरक्षित रहते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਹਰ ਖਾਤੇ ਲਈ ਇੱਕੋ ਪਾਸਵਰਡ ਨਹੀਂ ਰੱਖਣਾ ਚਾਹੀਦਾ। 2. ਜਨਤਕ ਕੰਪਿਊਟਰ ਵਿੱਚ ਪਾਸਵਰਡ ਨਹੀਂ ਸਾਂਭਣਾ ਚਾਹੀਦਾ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਇੱਕ ਖਾਤਾ ਹੈਕ ਹੋਣ ਉੱਤੇ ਵੀ ਬਾਕੀ ਸੁਰੱਖਿਅਤ ਰਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-087",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-006",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Presenting another person’s writing as one’s own without giving credit is called",
+   "options": [
+    "phishing",
+    "encryption",
+    "plagiarism",
+    "spamming"
+   ],
+   "explanation": "Naming the source of the material avoids it."
+  },
+  "hi": {
+   "stem": "दूसरे के लेखन को बिना श्रेय दिए अपना बताना क्या कहलाता है?",
+   "options": [
+    "फिशिंग",
+    "एन्क्रिप्शन",
+    "साहित्यिक चोरी (Plagiarism)",
+    "स्पैमिंग"
+   ],
+   "explanation": "सामग्री का स्रोत बताने से इससे बचा जाता है।"
+  },
+  "pa": {
+   "stem": "ਦੂਜੇ ਦੀ ਲਿਖਤ ਨੂੰ ਬਿਨਾਂ ਸਿਹਰਾ ਦਿੱਤੇ ਆਪਣੀ ਦੱਸਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਫਿਸ਼ਿੰਗ",
+    "ਐਨਕ੍ਰਿਪਸ਼ਨ",
+    "ਸਾਹਿਤਕ ਚੋਰੀ (Plagiarism)",
+    "ਸਪੈਮਿੰਗ"
+   ],
+   "explanation": "ਸਮੱਗਰੀ ਦਾ ਸਰੋਤ ਦੱਸਣ ਨਾਲ ਇਸ ਤੋਂ ਬਚਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-088",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-006",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Sending hurtful or threatening messages to a person again and again online is called",
+   "options": [
+    "cyberbullying",
+    "networking",
+    "blogging",
+    "streaming"
+   ],
+   "explanation": "The messages should be saved as proof and reported."
+  },
+  "hi": {
+   "stem": "किसी को ऑनलाइन बार-बार अपमान या धमकी भरे संदेश भेजना क्या कहलाता है?",
+   "options": [
+    "साइबर बुलिंग",
+    "नेटवर्किंग",
+    "ब्लॉगिंग",
+    "स्ट्रीमिंग"
+   ],
+   "explanation": "ऐसे संदेश सबूत के रूप में रखकर शिकायत करनी चाहिए।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਨੂੰ ਆਨਲਾਈਨ ਵਾਰ-ਵਾਰ ਬੇਇੱਜ਼ਤੀ ਜਾਂ ਧਮਕੀ ਵਾਲੇ ਸੁਨੇਹੇ ਭੇਜਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਾਈਬਰ ਬੁਲਿੰਗ",
+    "ਨੈੱਟਵਰਕਿੰਗ",
+    "ਬਲੌਗਿੰਗ",
+    "ਸਟ੍ਰੀਮਿੰਗ"
+   ],
+   "explanation": "ਅਜਿਹੇ ਸੁਨੇਹੇ ਸਬੂਤ ਵਜੋਂ ਰੱਖ ਕੇ ਸ਼ਿਕਾਇਤ ਕਰਨੀ ਚਾਹੀਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-089",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. Symmetric encryption uses the same key to lock and unlock data. 2. Asymmetric encryption uses only one key. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Asymmetric encryption uses a pair, one public and one private."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. सममित एन्क्रिप्शन में डाटा बंद करने और खोलने की कुंजी एक ही होती है। 2. असममित एन्क्रिप्शन में केवल एक कुंजी होती है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "असममित एन्क्रिप्शन में पब्लिक और प्राइवेट कुंजी का जोड़ा होता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਸਮਮਿਤ ਐਨਕ੍ਰਿਪਸ਼ਨ ਵਿੱਚ ਡਾਟਾ ਬੰਦ ਕਰਨ ਅਤੇ ਖੋਲ੍ਹਣ ਦੀ ਕੁੰਜੀ ਇੱਕੋ ਹੁੰਦੀ ਹੈ। 2. ਅਸਮਮਿਤ ਐਨਕ੍ਰਿਪਸ਼ਨ ਵਿੱਚ ਸਿਰਫ਼ ਇੱਕ ਕੁੰਜੀ ਹੁੰਦੀ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਅਸਮਮਿਤ ਐਨਕ੍ਰਿਪਸ਼ਨ ਵਿੱਚ ਪਬਲਿਕ ਅਤੇ ਪ੍ਰਾਈਵੇਟ ਕੁੰਜੀ ਦਾ ਜੋੜਾ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-090",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Symmetric encryption is also known as",
+   "options": [
+    "public-key encryption",
+    "hashing",
+    "digital signing",
+    "secret-key encryption"
+   ],
+   "explanation": "The same secret key is shared by both sides."
+  },
+  "hi": {
+   "stem": "सममित (Symmetric) एन्क्रिप्शन का दूसरा नाम क्या है?",
+   "options": [
+    "पब्लिक-की एन्क्रिप्शन",
+    "हैशिंग",
+    "डिजिटल साइनिंग",
+    "सीक्रेट-की एन्क्रिप्शन"
+   ],
+   "explanation": "दोनों पक्षों के पास एक ही गुप्त कुंजी होती है।"
+  },
+  "pa": {
+   "stem": "ਸਮਮਿਤ (Symmetric) ਐਨਕ੍ਰਿਪਸ਼ਨ ਦਾ ਦੂਜਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "ਪਬਲਿਕ-ਕੀ ਐਨਕ੍ਰਿਪਸ਼ਨ",
+    "ਹੈਸ਼ਿੰਗ",
+    "ਡਿਜੀਟਲ ਸਾਈਨਿੰਗ",
+    "ਸੀਕ੍ਰੇਟ-ਕੀ ਐਨਕ੍ਰਿਪਸ਼ਨ"
+   ],
+   "explanation": "ਦੋਵਾਂ ਧਿਰਾਂ ਕੋਲ ਇੱਕੋ ਗੁਪਤ ਕੁੰਜੀ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-091",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With which key does the receiver check a digital signature?",
+   "options": [
+    "The sender’s public key",
+    "The sender’s private key",
+    "The receiver’s private key",
+    "The bank’s PIN"
+   ],
+   "explanation": "The sender had signed it with his own private key."
+  },
+  "hi": {
+   "stem": "पाने वाला डिजिटल हस्ताक्षर की जाँच किस कुंजी से करता है?",
+   "options": [
+    "भेजने वाले की पब्लिक की से",
+    "भेजने वाले की प्राइवेट की से",
+    "पाने वाले की प्राइवेट की से",
+    "बैंक के PIN से"
+   ],
+   "explanation": "भेजने वाले ने अपनी प्राइवेट की से हस्ताक्षर किए होते हैं।"
+  },
+  "pa": {
+   "stem": "ਲੈਣ ਵਾਲਾ ਡਿਜੀਟਲ ਦਸਤਖ਼ਤ ਦੀ ਜਾਂਚ ਕਿਸ ਕੁੰਜੀ ਨਾਲ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਭੇਜਣ ਵਾਲੇ ਦੀ ਪਬਲਿਕ ਕੀ ਨਾਲ",
+    "ਭੇਜਣ ਵਾਲੇ ਦੀ ਪ੍ਰਾਈਵੇਟ ਕੀ ਨਾਲ",
+    "ਲੈਣ ਵਾਲੇ ਦੀ ਪ੍ਰਾਈਵੇਟ ਕੀ ਨਾਲ",
+    "ਬੈਂਕ ਦੇ PIN ਨਾਲ"
+   ],
+   "explanation": "ਭੇਜਣ ਵਾਲੇ ਨੇ ਆਪਣੀ ਪ੍ਰਾਈਵੇਟ ਕੀ ਨਾਲ ਦਸਤਖ਼ਤ ਕੀਤੇ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-092",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-007",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the main purpose of backup software?",
+   "options": [
+    "Making the computer faster",
+    "Blocking advertisements",
+    "Keeping a spare copy to recover lost data",
+    "Designing web pages"
+   ],
+   "explanation": "The copy is best kept on another disk or in the cloud."
+  },
+  "hi": {
+   "stem": "बैकअप सॉफ्टवेयर का मुख्य उद्देश्य क्या है?",
+   "options": [
+    "कंप्यूटर की गति बढ़ाना",
+    "विज्ञापन रोकना",
+    "खोया डाटा लौटाने के लिए अतिरिक्त प्रति रखना",
+    "वेब पृष्ठ बनाना"
+   ],
+   "explanation": "यह प्रति दूसरी डिस्क या क्लाउड पर रखना सबसे अच्छा है।"
+  },
+  "pa": {
+   "stem": "ਬੈਕਅੱਪ ਸਾਫ਼ਟਵੇਅਰ ਦਾ ਮੁੱਖ ਉਦੇਸ਼ ਕੀ ਹੈ?",
+   "options": [
+    "ਕੰਪਿਊਟਰ ਦੀ ਰਫ਼ਤਾਰ ਵਧਾਉਣਾ",
+    "ਇਸ਼ਤਿਹਾਰ ਰੋਕਣਾ",
+    "ਗੁਆਚਿਆ ਡਾਟਾ ਮੋੜਨ ਲਈ ਵਾਧੂ ਨਕਲ ਰੱਖਣਾ",
+    "ਵੈੱਬ ਪੰਨੇ ਬਣਾਉਣਾ"
+   ],
+   "explanation": "ਇਹ ਨਕਲ ਦੂਜੀ ਡਿਸਕ ਜਾਂ ਕਲਾਉਡ ਉੱਤੇ ਰੱਖਣੀ ਸਭ ਤੋਂ ਚੰਗੀ ਹੈ।"
   }
  },
  {
@@ -32411,6 +38415,652 @@
     "UPDATE"
    ],
    "explanation": "COMMIT ਤਬਦੀਲੀਆਂ ਨੂੰ ਪੱਕੇ ਤੌਰ ਉੱਤੇ ਸਾਂਭਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-084",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider these statements. 1. Application software does a task for the user. 2. System software runs the computer and its parts. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "MS Excel is an application and Windows is system software."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. एप्लीकेशन सॉफ्टवेयर उपयोगकर्ता का कोई काम करता है। 2. सिस्टम सॉफ्टवेयर कंप्यूटर और उसके भागों को चलाता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "MS Excel एप्लीकेशन है और Windows सिस्टम सॉफ्टवेयर है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਐਪਲੀਕੇਸ਼ਨ ਸਾਫ਼ਟਵੇਅਰ ਵਰਤੋਂਕਾਰ ਦਾ ਕੋਈ ਕੰਮ ਕਰਦਾ ਹੈ। 2. ਸਿਸਟਮ ਸਾਫ਼ਟਵੇਅਰ ਕੰਪਿਊਟਰ ਅਤੇ ਉਸ ਦੇ ਹਿੱਸਿਆਂ ਨੂੰ ਚਲਾਉਂਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "MS Excel ਐਪਲੀਕੇਸ਼ਨ ਹੈ ਅਤੇ Windows ਸਿਸਟਮ ਸਾਫ਼ਟਵੇਅਰ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-085",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Consider these statements. 1. Machine language is the easiest for people to read. 2. Python is a machine language. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Machine language has only 0s and 1s. Python is a high-level language."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. मशीनी भाषा पढ़ना लोगों के लिए सबसे आसान है। 2. पाइथन मशीनी भाषा है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "मशीनी भाषा में केवल 0 और 1 होते हैं। पाइथन उच्च-स्तरीय भाषा है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਮਸ਼ੀਨੀ ਭਾਸ਼ਾ ਪੜ੍ਹਨੀ ਲੋਕਾਂ ਲਈ ਸਭ ਤੋਂ ਸੌਖੀ ਹੈ। 2. ਪਾਈਥਨ ਮਸ਼ੀਨੀ ਭਾਸ਼ਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਮਸ਼ੀਨੀ ਭਾਸ਼ਾ ਵਿੱਚ ਸਿਰਫ਼ 0 ਅਤੇ 1 ਹੁੰਦੇ ਹਨ। ਪਾਈਥਨ ਉੱਚ-ਪੱਧਰੀ ਭਾਸ਼ਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-086",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which computer language is NOT matched with its correct type?",
+   "options": [
+    "C – high-level language",
+    "SQL – machine language",
+    "HTML – markup language",
+    "Assembly – low-level language"
+   ],
+   "explanation": "SQL is a language for asking a database for data."
+  },
+  "hi": {
+   "stem": "किस कंप्यूटर भाषा का प्रकार सही नहीं लिखा है?",
+   "options": [
+    "C – उच्च-स्तरीय भाषा",
+    "SQL – मशीनी भाषा",
+    "HTML – मार्कअप भाषा",
+    "असेंबली – निम्न-स्तरीय भाषा"
+   ],
+   "explanation": "SQL डाटाबेस से डाटा माँगने की भाषा है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਕੰਪਿਊਟਰ ਭਾਸ਼ਾ ਦੀ ਕਿਸਮ ਸਹੀ ਨਹੀਂ ਲਿਖੀ ਹੈ?",
+   "options": [
+    "C – ਉੱਚ-ਪੱਧਰੀ ਭਾਸ਼ਾ",
+    "SQL – ਮਸ਼ੀਨੀ ਭਾਸ਼ਾ",
+    "HTML – ਮਾਰਕਅੱਪ ਭਾਸ਼ਾ",
+    "ਅਸੈਂਬਲੀ – ਹੇਠਲੇ ਪੱਧਰ ਦੀ ਭਾਸ਼ਾ"
+   ],
+   "explanation": "SQL ਡਾਟਾਬੇਸ ਤੋਂ ਡਾਟਾ ਮੰਗਣ ਦੀ ਭਾਸ਼ਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-087",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. An interpreter changes the whole program at once. 2. An assembler changes assembly language into machine code. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "A compiler changes the whole program at once."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. इंटरप्रेटर पूरे प्रोग्राम को एक साथ बदलता है। 2. असेंबलर असेंबली भाषा को मशीनी कोड में बदलता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "पूरे प्रोग्राम को एक साथ कंपाइलर बदलता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਇੰਟਰਪ੍ਰੈਟਰ ਪੂਰੇ ਪ੍ਰੋਗਰਾਮ ਨੂੰ ਇੱਕੋ ਵਾਰ ਬਦਲਦਾ ਹੈ। 2. ਅਸੈਂਬਲਰ ਅਸੈਂਬਲੀ ਭਾਸ਼ਾ ਨੂੰ ਮਸ਼ੀਨੀ ਕੋਡ ਵਿੱਚ ਬਦਲਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਪੂਰੇ ਪ੍ਰੋਗਰਾਮ ਨੂੰ ਇੱਕੋ ਵਾਰ ਕੰਪਾਈਲਰ ਬਦਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-088",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In MS Access, which data type suits a long paragraph of remarks?",
+   "options": [
+    "Long Text",
+    "Number",
+    "Yes/No",
+    "Currency"
+   ],
+   "explanation": "Short Text can hold only up to 255 characters."
+  },
+  "hi": {
+   "stem": "MS Access में टिप्पणी के लंबे अनुच्छेद के लिए कौन-सा डाटा टाइप ठीक है?",
+   "options": [
+    "Long Text",
+    "Number",
+    "Yes/No",
+    "Currency"
+   ],
+   "explanation": "Short Text में केवल 255 अक्षर तक आते हैं।"
+  },
+  "pa": {
+   "stem": "MS Access ਵਿੱਚ ਟਿੱਪਣੀ ਦੇ ਲੰਮੇ ਪੈਰੇ ਲਈ ਕਿਹੜਾ ਡਾਟਾ ਟਾਈਪ ਠੀਕ ਹੈ?",
+   "options": [
+    "Long Text",
+    "Number",
+    "Yes/No",
+    "Currency"
+   ],
+   "explanation": "Short Text ਵਿੱਚ ਸਿਰਫ਼ 255 ਅੱਖਰਾਂ ਤੱਕ ਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-089",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which object of MS Access is made mainly for printing data in a neat layout?",
+   "options": [
+    "Query",
+    "Report",
+    "Table",
+    "Macro"
+   ],
+   "explanation": "A form is used for entering the data."
+  },
+  "hi": {
+   "stem": "MS Access का कौन-सा ऑब्जेक्ट मुख्यतः डाटा को सुंदर रूप में छापने के लिए है?",
+   "options": [
+    "Query",
+    "Report",
+    "Table",
+    "Macro"
+   ],
+   "explanation": "डाटा भरने के लिए Form होता है।"
+  },
+  "pa": {
+   "stem": "MS Access ਦਾ ਕਿਹੜਾ ਔਬਜੈਕਟ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਡਾਟੇ ਨੂੰ ਸੋਹਣੇ ਰੂਪ ਵਿੱਚ ਛਾਪਣ ਲਈ ਹੈ?",
+   "options": [
+    "Query",
+    "Report",
+    "Table",
+    "Macro"
+   ],
+   "explanation": "ਡਾਟਾ ਭਰਨ ਲਈ Form ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-090",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. A primary key cannot have two equal values. 2. A table can have three primary keys. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "A table has only one primary key, though it may use several columns."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. प्राथमिक कुंजी के दो मान एक जैसे नहीं हो सकते। 2. एक तालिका में तीन प्राथमिक कुंजियाँ हो सकती हैं। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "तालिका में एक ही प्राथमिक कुंजी होती है, चाहे वह कई कॉलमों से बनी हो।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਪ੍ਰਾਇਮਰੀ ਕੀ ਦੇ ਦੋ ਮੁੱਲ ਇੱਕੋ ਜਿਹੇ ਨਹੀਂ ਹੋ ਸਕਦੇ। 2. ਇੱਕ ਸਾਰਣੀ ਵਿੱਚ ਤਿੰਨ ਪ੍ਰਾਇਮਰੀ ਕੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਸਾਰਣੀ ਵਿੱਚ ਇੱਕੋ ਪ੍ਰਾਇਮਰੀ ਕੀ ਹੁੰਦੀ ਹੈ, ਭਾਵੇਂ ਉਹ ਕਈ ਕਾਲਮਾਂ ਤੋਂ ਬਣੀ ਹੋਵੇ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-091",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-007",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In a relational database, a tuple is another name for a",
+   "options": [
+    "row",
+    "column",
+    "table",
+    "report"
+   ],
+   "explanation": "A column is called an attribute."
+  },
+  "hi": {
+   "stem": "रिलेशनल डाटाबेस में टपल (tuple) किसका दूसरा नाम है?",
+   "options": [
+    "पंक्ति",
+    "कॉलम",
+    "तालिका",
+    "रिपोर्ट"
+   ],
+   "explanation": "कॉलम को एट्रिब्यूट कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਰਿਲੇਸ਼ਨਲ ਡਾਟਾਬੇਸ ਵਿੱਚ ਟਪਲ (tuple) ਕਿਸ ਦਾ ਦੂਜਾ ਨਾਂ ਹੈ?",
+   "options": [
+    "ਕਤਾਰ",
+    "ਕਾਲਮ",
+    "ਸਾਰਣੀ",
+    "ਰਿਪੋਰਟ"
+   ],
+   "explanation": "ਕਾਲਮ ਨੂੰ ਐਟਰੀਬਿਊਟ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-092",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Every column or set of columns that could serve as the primary key is called a",
+   "options": [
+    "foreign key",
+    "private key",
+    "candidate key",
+    "function key"
+   ],
+   "explanation": "One of them is chosen as the primary key."
+  },
+  "hi": {
+   "stem": "जो भी कॉलम या कॉलम-समूह प्राथमिक कुंजी बन सकता है, वह क्या कहलाता है?",
+   "options": [
+    "फॉरेन की",
+    "प्राइवेट की",
+    "कैंडिडेट की",
+    "फंक्शन की"
+   ],
+   "explanation": "इनमें से एक को प्राथमिक कुंजी चुना जाता है।"
+  },
+  "pa": {
+   "stem": "ਜਿਹੜਾ ਵੀ ਕਾਲਮ ਜਾਂ ਕਾਲਮਾਂ ਦਾ ਸਮੂਹ ਪ੍ਰਾਇਮਰੀ ਕੀ ਬਣ ਸਕਦਾ ਹੈ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਫੌਰਨ ਕੀ",
+    "ਪ੍ਰਾਈਵੇਟ ਕੀ",
+    "ਕੈਂਡੀਡੇਟ ਕੀ",
+    "ਫੰਕਸ਼ਨ ਕੀ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਨੂੰ ਪ੍ਰਾਇਮਰੀ ਕੀ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-093",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which SQL word removes repeated values from a result?",
+   "options": [
+    "ORDER BY",
+    "COUNT",
+    "DISTINCT",
+    "INSERT"
+   ],
+   "explanation": "It is written just after SELECT."
+  },
+  "hi": {
+   "stem": "SQL में परिणाम से दोहराए गए मान कौन-सा शब्द हटाता है?",
+   "options": [
+    "ORDER BY",
+    "COUNT",
+    "DISTINCT",
+    "INSERT"
+   ],
+   "explanation": "इसे SELECT के ठीक बाद लिखते हैं।"
+  },
+  "pa": {
+   "stem": "SQL ਵਿੱਚ ਨਤੀਜੇ ਤੋਂ ਦੁਹਰਾਏ ਗਏ ਮੁੱਲ ਕਿਹੜਾ ਸ਼ਬਦ ਹਟਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ORDER BY",
+    "COUNT",
+    "DISTINCT",
+    "INSERT"
+   ],
+   "explanation": "ਇਸ ਨੂੰ SELECT ਤੋਂ ਠੀਕ ਬਾਅਦ ਲਿਖਦੇ ਹਾਂ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-094",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-001",
+  "qlId": "COM-007-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which SQL command changes the marks already stored for a student?",
+   "options": [
+    "UPDATE",
+    "INSERT",
+    "SELECT",
+    "CREATE"
+   ],
+   "explanation": "It is used with SET, as in SET marks = 80."
+  },
+  "hi": {
+   "stem": "विद्यार्थी के पहले से दर्ज अंक SQL का कौन-सा कमांड बदलता है?",
+   "options": [
+    "UPDATE",
+    "INSERT",
+    "SELECT",
+    "CREATE"
+   ],
+   "explanation": "यह SET के साथ चलता है, जैसे SET marks = 80।"
+  },
+  "pa": {
+   "stem": "ਵਿਦਿਆਰਥੀ ਦੇ ਪਹਿਲਾਂ ਤੋਂ ਦਰਜ ਅੰਕ SQL ਦੀ ਕਿਹੜੀ ਕਮਾਂਡ ਬਦਲਦੀ ਹੈ?",
+   "options": [
+    "UPDATE",
+    "INSERT",
+    "SELECT",
+    "CREATE"
+   ],
+   "explanation": "ਇਹ SET ਦੇ ਨਾਲ ਚੱਲਦੀ ਹੈ, ਜਿਵੇਂ SET marks = 80।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-095",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A collection of values of the same type kept under one name in a program is an",
+   "options": [
+    "algorithm",
+    "operator",
+    "error",
+    "array"
+   ],
+   "explanation": "The marks of 50 students can be kept in one."
+  },
+  "hi": {
+   "stem": "प्रोग्राम में एक ही नाम के अंतर्गत रखे एक जैसे प्रकार के मानों का समूह क्या है?",
+   "options": [
+    "एल्गोरिदम",
+    "ऑपरेटर",
+    "त्रुटि",
+    "ऐरे (Array)"
+   ],
+   "explanation": "50 विद्यार्थियों के अंक एक ही ऐरे में रखे जा सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੋਗਰਾਮ ਵਿੱਚ ਇੱਕੋ ਨਾਂ ਹੇਠ ਰੱਖੇ ਇੱਕੋ ਕਿਸਮ ਦੇ ਮੁੱਲਾਂ ਦਾ ਸਮੂਹ ਕੀ ਹੈ?",
+   "options": [
+    "ਐਲਗੋਰਿਦਮ",
+    "ਔਪਰੇਟਰ",
+    "ਗ਼ਲਤੀ",
+    "ਐਰੇ (Array)"
+   ],
+   "explanation": "50 ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਅੰਕ ਇੱਕੋ ਐਰੇ ਵਿੱਚ ਰੱਖੇ ਜਾ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-096",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which data type in a program can hold only true or false?",
+   "options": [
+    "Integer",
+    "Boolean",
+    "String",
+    "Float"
+   ],
+   "explanation": "Integer holds whole numbers and float holds decimals."
+  },
+  "hi": {
+   "stem": "प्रोग्राम का कौन-सा डाटा टाइप केवल सत्य या असत्य रखता है?",
+   "options": [
+    "इंटीजर",
+    "बूलियन",
+    "स्ट्रिंग",
+    "फ्लोट"
+   ],
+   "explanation": "इंटीजर में पूर्ण संख्याएँ और फ्लोट में दशमलव संख्याएँ आती हैं।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੋਗਰਾਮ ਦਾ ਕਿਹੜਾ ਡਾਟਾ ਟਾਈਪ ਸਿਰਫ਼ ਸੱਚ ਜਾਂ ਝੂਠ ਰੱਖਦਾ ਹੈ?",
+   "options": [
+    "ਇੰਟੀਜਰ",
+    "ਬੂਲੀਅਨ",
+    "ਸਟ੍ਰਿੰਗ",
+    "ਫਲੋਟ"
+   ],
+   "explanation": "ਇੰਟੀਜਰ ਵਿੱਚ ਪੂਰਨ ਸੰਖਿਆਵਾਂ ਅਤੇ ਫਲੋਟ ਵਿੱਚ ਦਸ਼ਮਲਵ ਸੰਖਿਆਵਾਂ ਆਉਂਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-097",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The value 45.75 is best stored in which data type?",
+   "options": [
+    "Float",
+    "Integer",
+    "Boolean",
+    "Character"
+   ],
+   "explanation": "It has a decimal part, which an integer cannot keep."
+  },
+  "hi": {
+   "stem": "45.75 मान को किस डाटा टाइप में रखना सबसे सही है?",
+   "options": [
+    "फ्लोट",
+    "इंटीजर",
+    "बूलियन",
+    "कैरेक्टर"
+   ],
+   "explanation": "इसमें दशमलव भाग है, जो इंटीजर में नहीं रहता।"
+  },
+  "pa": {
+   "stem": "45.75 ਮੁੱਲ ਨੂੰ ਕਿਸ ਡਾਟਾ ਟਾਈਪ ਵਿੱਚ ਰੱਖਣਾ ਸਭ ਤੋਂ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਫਲੋਟ",
+    "ਇੰਟੀਜਰ",
+    "ਬੂਲੀਅਨ",
+    "ਕਰੈਕਟਰ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਦਸ਼ਮਲਵ ਭਾਗ ਹੈ, ਜਿਹੜਾ ਇੰਟੀਜਰ ਵਿੱਚ ਨਹੀਂ ਰਹਿੰਦਾ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-098",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "A named place in memory whose value can change while a program runs is a",
+   "options": [
+    "constant",
+    "comment",
+    "variable",
+    "loop"
+   ],
+   "explanation": "The value of a constant does not change."
+  },
+  "hi": {
+   "stem": "मेमोरी की नाम वाली जगह, जिसका मान प्रोग्राम चलते समय बदल सकता है, क्या है?",
+   "options": [
+    "कॉन्स्टेंट",
+    "कमेंट",
+    "वेरिएबल",
+    "लूप"
+   ],
+   "explanation": "कॉन्स्टेंट का मान नहीं बदलता।"
+  },
+  "pa": {
+   "stem": "ਮੈਮਰੀ ਦੀ ਨਾਂ ਵਾਲੀ ਥਾਂ, ਜਿਸ ਦਾ ਮੁੱਲ ਪ੍ਰੋਗਰਾਮ ਚੱਲਦਿਆਂ ਬਦਲ ਸਕਦਾ ਹੈ, ਕੀ ਹੈ?",
+   "options": [
+    "ਕੌਂਸਟੈਂਟ",
+    "ਕਮੈਂਟ",
+    "ਵੇਰੀਏਬਲ",
+    "ਲੂਪ"
+   ],
+   "explanation": "ਕੌਂਸਟੈਂਟ ਦਾ ਮੁੱਲ ਨਹੀਂ ਬਦਲਦਾ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-099",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In a stack, which item is taken out first?",
+   "options": [
+    "The one put in first",
+    "The one put in last",
+    "The smallest one",
+    "The middle one"
+   ],
+   "explanation": "This rule is called LIFO, like a pile of plates."
+  },
+  "hi": {
+   "stem": "स्टैक (Stack) में सबसे पहले कौन-सी वस्तु निकलती है?",
+   "options": [
+    "जो सबसे पहले रखी गई",
+    "जो सबसे बाद में रखी गई",
+    "जो सबसे छोटी है",
+    "जो बीच में है"
+   ],
+   "explanation": "इस नियम को LIFO कहते हैं, जैसे थालियों का ढेर।"
+  },
+  "pa": {
+   "stem": "ਸਟੈਕ (Stack) ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੀ ਵਸਤੂ ਨਿਕਲਦੀ ਹੈ?",
+   "options": [
+    "ਜਿਹੜੀ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਰੱਖੀ ਗਈ",
+    "ਜਿਹੜੀ ਸਭ ਤੋਂ ਬਾਅਦ ਰੱਖੀ ਗਈ",
+    "ਜਿਹੜੀ ਸਭ ਤੋਂ ਛੋਟੀ ਹੈ",
+    "ਜਿਹੜੀ ਵਿਚਕਾਰ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਨਿਯਮ ਨੂੰ LIFO ਕਹਿੰਦੇ ਹਨ, ਜਿਵੇਂ ਥਾਲੀਆਂ ਦਾ ਢੇਰ।"
+  }
+ },
+ {
+  "id": "COM-007-CUR-100",
+  "packageId": "COM-007",
+  "cpId": "COM-007-CP-002",
+  "qlId": "COM-007-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which data structure works like a line of people at a ticket window?",
+   "options": [
+    "Stack",
+    "Tree",
+    "Graph",
+    "Queue"
+   ],
+   "explanation": "The first to come is the first to leave. This is FIFO."
+  },
+  "hi": {
+   "stem": "कौन-सी डाटा संरचना टिकट खिड़की पर लगी कतार की तरह काम करती है?",
+   "options": [
+    "स्टैक (Stack)",
+    "ट्री (Tree)",
+    "ग्राफ (Graph)",
+    "क्यू (Queue)"
+   ],
+   "explanation": "जो पहले आता है, वही पहले जाता है। इसे FIFO कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀ ਡਾਟਾ ਬਣਤਰ ਟਿਕਟ ਖਿੜਕੀ ਉੱਤੇ ਲੱਗੀ ਕਤਾਰ ਵਾਂਗ ਕੰਮ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "ਸਟੈਕ (Stack)",
+    "ਟ੍ਰੀ (Tree)",
+    "ਗ੍ਰਾਫ਼ (Graph)",
+    "ਕਿਊ (Queue)"
+   ],
+   "explanation": "ਜਿਹੜਾ ਪਹਿਲਾਂ ਆਉਂਦਾ ਹੈ, ਉਹੀ ਪਹਿਲਾਂ ਜਾਂਦਾ ਹੈ। ਇਸ ਨੂੰ FIFO ਕਹਿੰਦੇ ਹਨ।"
   }
  },
  {
@@ -36477,6 +43127,158 @@
     "UTF-7"
    ],
    "explanation": "ਇਸ ਵਿੱਚ ਹਰ ਅੱਖਰ ਲਈ 1 ਤੋਂ 4 ਬਾਈਟ ਲੱਗਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-108",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements. 1. The octal number system has the base 8. 2. The digit 8 is used in octal numbers. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Octal digits run from 0 to 7."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. ऑक्टल संख्या प्रणाली का आधार 8 है। 2. ऑक्टल संख्याओं में अंक 8 आता है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "ऑक्टल के अंक 0 से 7 तक होते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਔਕਟਲ ਸੰਖਿਆ ਪ੍ਰਣਾਲੀ ਦਾ ਆਧਾਰ 8 ਹੈ। 2. ਔਕਟਲ ਸੰਖਿਆਵਾਂ ਵਿੱਚ ਅੰਕ 8 ਆਉਂਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਔਕਟਲ ਦੇ ਅੰਕ 0 ਤੋਂ 7 ਤੱਕ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-109",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. A nibble has 8 bits. 2. A byte has 8 bits. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "A nibble has 4 bits."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. एक निबल में 8 बिट होते हैं। 2. एक बाइट में 8 बिट होते हैं। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "निबल में 4 बिट होते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਇੱਕ ਨਿਬਲ ਵਿੱਚ 8 ਬਿੱਟ ਹੁੰਦੇ ਹਨ। 2. ਇੱਕ ਬਾਈਟ ਵਿੱਚ 8 ਬਿੱਟ ਹੁੰਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਨਿਬਲ ਵਿੱਚ 4 ਬਿੱਟ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-110",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider these statements. 1. In hexadecimal, A stands for 10. 2. In hexadecimal, F stands for 15. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "After 9, the letters A to F are used."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. हेक्साडेसिमल में A का मान 10 है। 2. हेक्साडेसिमल में F का मान 15 है। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "9 के बाद A से F तक के अक्षर आते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ਹੈਕਸਾਡੈਸੀਮਲ ਵਿੱਚ A ਦਾ ਮੁੱਲ 10 ਹੈ। 2. ਹੈਕਸਾਡੈਸੀਮਲ ਵਿੱਚ F ਦਾ ਮੁੱਲ 15 ਹੈ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "9 ਤੋਂ ਬਾਅਦ A ਤੋਂ F ਤੱਕ ਦੇ ਅੱਖਰ ਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-111",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. ASCII has a code for every Punjabi letter. 2. Unicode has codes for Gurmukhi letters. Which is correct?",
+   "options": [
+    "Only 1",
+    "Only 2",
+    "Both 1 and 2",
+    "Neither 1 nor 2"
+   ],
+   "explanation": "Standard ASCII has only 128 characters, mainly for English."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. ASCII में पंजाबी के हर अक्षर का कोड है। 2. यूनिकोड में गुरमुखी अक्षरों के कोड हैं। इनमें से क्या सही है?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "1 और 2 दोनों",
+    "न 1, न 2"
+   ],
+   "explanation": "मानक ASCII में केवल 128 अक्षर-चिह्न हैं, जो मुख्यतः अंग्रेजी के लिए हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. ASCII ਵਿੱਚ ਪੰਜਾਬੀ ਦੇ ਹਰ ਅੱਖਰ ਦਾ ਕੋਡ ਹੈ। 2. ਯੂਨੀਕੋਡ ਵਿੱਚ ਗੁਰਮੁਖੀ ਅੱਖਰਾਂ ਦੇ ਕੋਡ ਹਨ। ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੀ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "1 ਅਤੇ 2 ਦੋਵੇਂ",
+    "ਨਾ 1, ਨਾ 2"
+   ],
+   "explanation": "ਮਿਆਰੀ ASCII ਵਿੱਚ ਸਿਰਫ਼ 128 ਅੱਖਰ-ਚਿੰਨ੍ਹ ਹਨ, ਜਿਹੜੇ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਅੰਗਰੇਜ਼ੀ ਲਈ ਹਨ।"
   }
  }
 ]
