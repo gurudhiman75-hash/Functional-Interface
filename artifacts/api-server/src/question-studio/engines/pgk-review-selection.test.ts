@@ -11,7 +11,7 @@ import { pgkExtensionCandidates } from "./knowledge-v1-pgk001-extensions-v1";
 const request = { packageId: "PGK-001", count: 10, difficulty: "Medium" };
 test("fresh Punjab GK draws exclude saved IDs and identical questions even with the same shuffle", async () => {
   const original = (await adapter.generate(request)).questions;
-  assert.equal(original[0]?.questionId, "PGK-001-CP003-Q605");
+  assert.equal(original[0]?.questionId, "PGK-001-QL-135-R04");
   const excluded = new Set(original.map(q => String(q.questionId)));
   const next = (await adapter.generate({ ...request, pgkExcludedQuestionIds: excluded })).questions;
   assert.equal(next.length, 10);
@@ -54,7 +54,7 @@ test("PGK fresh draws retain distinct matches and protect extension IDs on save"
     const left = independent.find(q => independent.some(r => r.questionId !== q.questionId && r.stem === q.stem))!;
     const right = independent.find(q => q.questionId !== left.questionId && q.stem === left.stem)!;
     const extensions = pgkExtensionCandidates(language);
-    const keep = new Set([left.questionId, right.questionId, extensions[2]!.questionId, extensions.at(-1)!.questionId]);
+    const keep = new Set([left.questionId, right.questionId, extensions[4]!.questionId, extensions.at(-1)!.questionId]);
     assert.deepEqual(pgkConflictingIds(new Set([left.questionId]), language), [left.questionId]);
     assert.deepEqual(new Set(pgkConflictingIds(keep, language)), keep);
     const all = [...pool, ...extensions];
@@ -69,12 +69,12 @@ test("fresh draws block reviewed variants across languages without hiding unrela
     const suffix = "-" + language.toUpperCase();
     const coreSuffix = language === "en" ? "" : suffix;
     const aliases = ["049", "971"].map(n => "PGK-001-GAP-" + n + suffix);
-    const canals = ["018", "020", "029"].map(n => "PGK-001-CP005-Q" + n + coreSuffix);
-    const other = "PGK-001-CP005-Q021" + coreSuffix;
+    const canals = ["018", "020", "029", "305"].map(n => "PGK-001-CP005-Q" + n + coreSuffix);
+    const other = "PGK-001-CP005-Q306" + coreSuffix;
     const unrelated = "PGK-001-GAP-1337" + suffix;
     assert.deepEqual(new Set(pgkConflictingIds(new Set(["PGK-001-CP005-Q020-PA"]), language)), new Set(canals));
     assert.deepEqual(new Set(pgkConflictingIds(new Set(["PGK-001-GAP-971-EN"]), language)), new Set(aliases));
-    const keep = new Set([...aliases, ...canals, other, unrelated]);
+    const keep = new Set([...aliases, ...canals, "PGK-001-CP005-Q021" + coreSuffix, other, unrelated]);
     const ids = [...pools[language], ...pgkExtensionCandidates(language)].map(q => q.questionId);
     const excluded = new Set(ids.filter(id => !keep.has(id)));
     const draw = (count: number) => adapter.generate({ packageId: "PGK-001", language, count, pgkExcludedQuestionIds: excluded });
