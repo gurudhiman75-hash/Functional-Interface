@@ -1,3 +1,5 @@
+import {affixSets} from "../CP008/application";
+import {verbSets} from "../CP006/application";
 import {modifierSets} from "../CP005/application";
 import {createRng} from "../../../../core/deterministic-rng";
 import {semanticHash} from "../../../../core/semantic-hash";
@@ -6,6 +8,8 @@ import {CP002_ACTIVE_AUTHORITIES} from "../CP002/CP002-authority-pool";
 import {generateCP002F01} from "../CP002/generator";
 import {authoredSets,type PracticeSet,type PracticeRow} from "./practice";
 import {spellingContexts} from "./spelling";
+
+import {relationSets} from "../CP007/application";
 
 const targets=new Map(CP002_ACTIVE_AUTHORITIES.map((x,i)=>[x.id,{x,i}] as const));
 const spelling:PracticeSet={
@@ -22,7 +26,7 @@ const spelling:PracticeSet={
   }),
 };
 
-export const practiceSets:readonly PracticeSet[]=[spelling,...authoredSets,...modifierSets];
+export const practiceSets:readonly PracticeSet[]=[spelling,...authoredSets,...modifierSets,...verbSets,...relationSets,...affixSets];
 export const extraCapacity=practiceSets.reduce((n,s)=>n+s.rows.length,0);
 export const practiceSourceStatus="REVIEW_PENDING" as const;
 

@@ -4,7 +4,7 @@ import {CP006_FAMILIES as verbs} from "../CP006/engine";
 import {CP006_TRANSITIVITY_CONVERSIONS as pairs} from "../CP006/CP006-authorities";
 import {CP007_FAMILIES as grammar} from "../CP007/engine";
 import {CP007_YOJAK_AUTHORITIES as tokens} from "../CP007/CP007-authorities";
-import {CP008_FAMILIES as affixes} from "../CP008/engine";
+import {affixPairSeed,CP008_FAMILIES as affixes} from "../CP008/engine";
 import {CP008_PREFIX_WORDS,CP008_SUFFIX_WORDS} from "../CP008/CP008-authorities";
 import {CP009_FAMILIES as vocab} from "./engine";
 import {CP009_SYNONYM_AUTHORITIES as syn,CP009_ANTONYM_AUTHORITIES as ant} from "./CP009-authorities";
@@ -31,9 +31,12 @@ test("conjunction choices only use sentence words",()=>{
 });
 
 test("paired affixes require both decisions",()=>{
- let seed=0;
- for(const a of CP008_PREFIX_WORDS)for(const b of CP008_SUFFIX_WORDS){
-  const q=affixes[6]!.generate(++seed,"Hard");
+ const visited=new Set<number>();
+ for(const [i,a] of CP008_PREFIX_WORDS.entries())for(const [j,b] of CP008_SUFFIX_WORDS.entries()){
+  const seed=affixPairSeed(i,j);
+  assert(!visited.has(seed));
+  visited.add(seed);
+  const q=affixes[6]!.generate(seed,"Hard");
   assert.equal(q.options[q.correctIndex],a.affix+" — "+b.affix);
   assert.equal(q.options.filter(x=>x.startsWith(a.affix+" — ")).length,2);
   assert.equal(q.options.filter(x=>x.endsWith(" — "+b.affix)).length,2);

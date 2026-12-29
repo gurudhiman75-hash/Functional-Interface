@@ -8,7 +8,7 @@ import { CP006_FAMILIES,getCP006BreadthReport } from "./engine";
 
 const banned=/(ਟਕਸਾਲੀ|ਸਿੱਧੇ ਅਰਥ|ਪ੍ਰਮਾਣਿਤ|ਬਾਕੀ ਤਿੰਨ|ਬਾਕੀ ਤਿੰਨੇ|ਬਾਕੀ ਵਿਕਲਪ|ਟ੍ਰਿਕ|ਸ਼ਾਰਟਕੱਟ)/u;
 assert.equal(CP006_VERB_AUTHORITIES.length,138);
-assert.equal(CP006_TENSE_TRIPLETS.length,12);
+assert.equal(CP006_TENSE_TRIPLETS.length,60);
 assert.equal(CP006_TENSE_SHIFTS.length,72);
 assert.equal(CP006_TRANSITIVITY_CONVERSIONS.length,39);
 assert.equal(CP006_COMPOUND_VERBS.length,35);
@@ -56,15 +56,15 @@ const breadth=getCP006BreadthReport();
 assert.equal(breadth.verbAuthorityCount,138);
 assert.equal(breadth.auxiliaryAuthorityCount,57);
 assert.equal(breadth.objectAuthorityCount,72);
-assert.equal(breadth.tenseTripletCount,12);
+assert.equal(breadth.tenseTripletCount,60);
 assert.equal(breadth.tenseShiftCount,72);
 assert.equal(breadth.transitivityConversionCount,39);
 assert.equal(breadth.compoundVerbCount,35);
 assert.equal(breadth.aspectAuthorityCount,35);
-assert.equal(breadth.totalAtomicAuthorities,331);
+assert.equal(breadth.totalAtomicAuthorities,379);
 assert.equal(breadth.familyCount,12);
-assert.deepEqual(breadth.capacities,{F01:138,F02:138,F03:138,F04:57,F05:72,F06:72,F07:138,F08:528,F09:35,F10:72,F11:39,F12:35});
-assert.equal(breadth.totalSemanticCapacity,1462);
+assert.deepEqual(breadth.capacities,{F01:138,F02:138,F03:138,F04:57,F05:72,F06:360,F07:138,F08:912,F09:35,F10:72,F11:39,F12:35});
+assert.equal(breadth.totalSemanticCapacity,2134);
 
 const global=new Set<string>(),verdicts=new Set<string>();
 for(const family of CP006_FAMILIES){
@@ -88,14 +88,14 @@ for(const family of CP006_FAMILIES){
  if(["F01","F02","F03","F07"].includes(family.familyId))assert.equal(first.size,138);
  if(family.familyId==="F04")assert.equal(first.size,57);
  if(family.familyId==="F05")assert.equal(first.size,72);
- if(family.familyId==="F06")assert.equal(first.size,12);
- if(family.familyId==="F08"){assert.equal(first.size,12);assert.equal(second.size,12);}
+ if(family.familyId==="F06")assert.equal(first.size,60);
+ if(family.familyId==="F08"){assert.equal(first.size,60);assert.equal(second.size,60);}
  if(family.familyId==="F09")assert.equal(first.size,35);
  if(family.familyId==="F10")assert.equal(first.size,72);
  if(family.familyId==="F11")assert.equal(first.size,39);
  if(family.familyId==="F12")assert.equal(first.size,35);
 }
-assert.equal(global.size,1462);
+assert.equal(global.size,2134);
 assert.equal(verdicts.size,4);
 console.log("CP006 retrofit exhaustive semantic gates passed: "+global.size+" governed questions");
 console.log(JSON.stringify({...breadth,f08TruthOutcomes:[...verdicts]},null,2));

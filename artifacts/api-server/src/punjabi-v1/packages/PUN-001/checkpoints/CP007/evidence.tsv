@@ -1,0 +1,406 @@
+id	target or context	role or key	skill	sources	evidence	decision
+CP007-KR001	ਉਹ ਕੁਰਸੀ ਉੱਤੇ ਬੈਠਾ ਹੈ।	ਕੁਰਸੀ ਉੱਤੇ / ਅਧਿਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR002	ਕਮਰੇ ਵਿੱਚ ਸ਼ਾਂਤੀ ਛਾਈ ਹੋਈ ਹੈ।	ਕਮਰੇ ਵਿੱਚ / ਅਧਿਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR003	ਕਿਤਾਬ ਮੇਜ਼ ਉੱਤੇ ਪਈ ਹੈ।	ਮੇਜ਼ ਉੱਤੇ / ਅਧਿਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR004	ਦਫ਼ਤਰ ਦੇ ਅੰਦਰ ਸ਼ਾਂਤੀ ਬਣਾ ਕੇ ਰੱਖੋ।	ਦਫ਼ਤਰ ਦੇ ਅੰਦਰ / ਅਧਿਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR005	ਦਰੱਖ਼ਤ ਉੱਤੇ ਚਿੜੀਆਂ ਚਹਿਕ ਰਹੀਆਂ ਹਨ।	ਦਰੱਖ਼ਤ ਉੱਤੇ / ਅਧਿਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR006	ਪੰਛੀ ਆਲ੍ਹਣੇ ਵਿੱਚ ਆਰਾਮ ਕਰ ਰਹੇ ਹਨ।	ਆਲ੍ਹਣੇ ਵਿੱਚ / ਅਧਿਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR007	ਪੰਛੀ ਦਰੱਖ਼ਤ ਦੀ ਟਾਹਣੀ ਉੱਤੇ ਬੈਠਾ ਹੈ।	ਟਾਹਣੀ ਉੱਤੇ / ਅਧਿਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR008	ਬੱਚੇ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡ ਰਹੇ ਹਨ।	ਮੈਦਾਨ ਵਿੱਚ / ਅਧਿਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR009	ਮਕਾਨ ਦੀ ਛੱਤ ਉੱਤੇ ਕਬੂਤਰ ਬੈਠੇ ਹਨ।	ਛੱਤ ਉੱਤੇ / ਅਧਿਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR010	ਮੱਛੀਆਂ ਤਲਾਬ ਦੇ ਪਾਣੀ ਵਿੱਚ ਤਰ ਰਹੀਆਂ ਹਨ।	ਪਾਣੀ ਵਿੱਚ / ਅਧਿਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR011	ਮਿੱਟੀ ਦੇ ਘੜੇ ਵਿੱਚ ਸ਼ੀਤਲ ਪਾਣੀ ਭਰਿਆ ਹੈ।	ਘੜੇ ਵਿੱਚ / ਅਧਿਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR012	ਉਹ ਪਿੰਡ ਤੋਂ ਸ਼ਹਿਰ ਆਇਆ।	ਪਿੰਡ ਤੋਂ / ਅਪਾਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR013	ਹਾਥੀ ਝੁੰਡ ਵਿੱਚੋਂ ਅਲੱਗ ਹੋ ਗਿਆ।	ਝੁੰਡ ਵਿੱਚੋਂ / ਅਪਾਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR014	ਕੋਠੇ ਦੀ ਛੱਤ ਤੋਂ ਪਾਣੀ ਟਪਕ ਰਿਹਾ ਹੈ।	ਛੱਤ ਤੋਂ / ਅਪਾਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR015	ਗੱਡੀ ਸਟੇਸ਼ਨ ਤੋਂ ਰਵਾਨਾ ਹੋ ਚੁੱਕੀ ਸੀ।	ਸਟੇਸ਼ਨ ਤੋਂ / ਅਪਾਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR016	ਚੋਰ ਨੇ ਮੁਸਾਫ਼ਿਰ ਕੋਲੋਂ ਬਟੂਆ ਖੋਹ ਲਿਆ।	ਮੁਸਾਫ਼ਿਰ ਕੋਲੋਂ / ਅਪਾਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KE017	ਰੇਲਗੱਡੀ ਸੁਰੰਗ ਤੋਂ ਬਾਹਰ ਨਿਕਲੀ।	ਸੁਰੰਗ ਤੋਂ / ਅਪਾਦਾਨ ਕਾਰਕ	KARAK	K	authored replacement	review pending
+CP007-KR018	ਦਰੱਖ਼ਤ ਤੋਂ ਪੱਤਾ ਡਿੱਗ ਪਿਆ।	ਦਰੱਖ਼ਤ ਤੋਂ / ਅਪਾਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KE019	ਪਹਾੜ ਤੋਂ ਪੱਥਰ ਹੇਠਾਂ ਡਿੱਗੇ।	ਪਹਾੜ ਤੋਂ / ਅਪਾਦਾਨ ਕਾਰਕ	KARAK	K	authored replacement	review pending
+CP007-KR020	ਬੱਚੇ ਨੇ ਮਿੱਤਰ ਕੋਲੋਂ ਪੈਨਸਿਲ ਵਾਪਸ ਲਈ।	ਮਿੱਤਰ ਕੋਲੋਂ / ਅਪਾਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR021	ਮੁਸਾਫ਼ਰ ਬੱਸ ਅੱਡੇ ਤੋਂ ਰਵਾਨਾ ਹੋ ਗਏ।	ਬੱਸ ਅੱਡੇ ਤੋਂ / ਅਪਾਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR022	ਮੈਂ ਦੋਸਤ ਕੋਲੋਂ ਕਿਤਾਬ ਲਈ।	ਦੋਸਤ ਕੋਲੋਂ / ਅਪਾਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR023	ਯਾਤਰੀ ਰੇਲਗੱਡੀ ਤੋਂ ਹੇਠਾਂ ਉਤਰੇ।	ਰੇਲਗੱਡੀ ਤੋਂ / ਅਪਾਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR024	ਉਸ ਨੇ ਆਪਣੀ ਪੁਰਾਣੀ ਕਾਰ ਨੂੰ ਵੇਚ ਦਿੱਤਾ।	ਕਾਰ ਨੂੰ / ਕਰਮ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR025	ਅਧਿਆਪਕ ਨੇ ਵਿਦਿਆਰਥੀ ਨੂੰ ਇਨਾਮ ਦਿੱਤਾ।	ਵਿਦਿਆਰਥੀ ਨੂੰ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR026	ਅਧਿਆਪਕ ਨੇ ਵਿਦਿਆਰਥੀ ਨੂੰ ਸ਼ਾਬਾਸ਼ ਦਿੱਤੀ।	ਵਿਦਿਆਰਥੀ ਨੂੰ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR027	ਸਰਕਾਰ ਨੇ ਲੋੜਵੰਦਾਂ ਨੂੰ ਰਾਸ਼ਨ ਵੰਡਿਆ।	ਲੋੜਵੰਦਾਂ ਨੂੰ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR028	ਸਰਪੰਚ ਨੇ ਪਿੰਡ ਵਾਸੀਆਂ ਨੂੰ ਇਕੱਠਾ ਕੀਤਾ।	ਪਿੰਡ ਵਾਸੀਆਂ ਨੂੰ / ਕਰਮ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR029	ਦਾਦੀ ਜੀ ਨੇ ਪੋਤੇ ਨੂੰ ਪਿਆਰ ਕੀਤਾ।	ਪੋਤੇ ਨੂੰ / ਕਰਮ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR030	ਪੁਲਿਸ ਨੇ ਚੋਰ ਨੂੰ ਫੜ ਲਿਆ।	ਚੋਰ ਨੂੰ / ਕਰਮ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KE031	ਗੋਤਾਖੋਰ ਨੇ ਤੈਰਾਕ ਨੂੰ ਬਚਾਇਆ।	ਤੈਰਾਕ ਨੂੰ / ਕਰਮ ਕਾਰਕ	KARAK	K	authored replacement	review pending
+CP007-KR032	ਪੁਲਿਸ ਨੇ ਲੁਟੇਰੇ ਨੂੰ ਹਵਾਲਾਤ ਵਿੱਚ ਬੰਦ ਕੀਤਾ।	ਲੁਟੇਰੇ ਨੂੰ / ਕਰਮ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR033	ਮਾਂ ਨੇ ਬੱਚੇ ਨੂੰ ਬੁਲਾਇਆ।	ਬੱਚੇ ਨੂੰ / ਕਰਮ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KE034	ਸੰਸਥਾ ਨੇ ਹੜ੍ਹ ਪੀੜਤਾਂ ਨੂੰ ਕੰਬਲ ਦਿੱਤੇ।	ਹੜ੍ਹ ਪੀੜਤਾਂ ਨੂੰ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	authored replacement	review pending
+CP007-KR035	ਮਾਲੀ ਨੇ ਬੂਟਿਆਂ ਨੂੰ ਪਾਣੀ ਦਿੱਤਾ।	ਬੂਟਿਆਂ ਨੂੰ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR036	ਉਸ ਨੇ ਕਲਮ ਨਾਲ ਪੱਤਰ ਲਿਖਿਆ।	ਕਲਮ ਨਾਲ / ਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KE037	ਸੁਨੇਹਾ ਰੇਡੀਓ ਦੁਆਰਾ ਪ੍ਰਸਾਰਿਤ ਕੀਤਾ ਗਿਆ।	ਰੇਡੀਓ ਦੁਆਰਾ / ਕਰਨ ਕਾਰਕ	KARAK	K	authored replacement	review pending
+CP007-KR038	ਸੁਨੇਹਾ ਡਾਕ ਰਾਹੀਂ ਭੇਜਿਆ ਗਿਆ।	ਡਾਕ ਰਾਹੀਂ / ਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR039	ਕਲਾਕਾਰ ਨੇ ਬੁਰਸ਼ ਰਾਹੀਂ ਮਨਮੋਹਕ ਤਸਵੀਰ ਬਣਾਈ।	ਬੁਰਸ਼ ਰਾਹੀਂ / ਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR040	ਦਰਜ਼ੀ ਨੇ ਕੈਂਚੀ ਨਾਲ ਕੱਪੜਾ ਕੱਟਿਆ।	ਕੈਂਚੀ ਨਾਲ / ਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR041	ਮਿਸਤਰੀ ਨੇ ਹਥੌੜੇ ਨਾਲ ਕਿੱਲ ਠੋਕਿਆ।	ਹਥੌੜੇ ਨਾਲ / ਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR042	ਰਾਜਗੀਰ ਨੇ ਕਰਨੀ ਨਾਲ ਕੰਧ ਉਸਾਰੀ।	ਕਰਨੀ ਨਾਲ / ਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR043	ਲੱਕੜਹਾਰੇ ਨੇ ਕੁਹਾੜੀ ਨਾਲ ਰੁੱਖ ਵੱਢਿਆ।	ਕੁਹਾੜੀ ਨਾਲ / ਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR044	ਲੇਖਕ ਨੇ ਕਲਮ ਰਾਹੀਂ ਆਪਣੀ ਵੇਦਨਾ ਪ੍ਰਗਟਾਈ।	ਕਲਮ ਰਾਹੀਂ / ਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR045	ਲੋਹਾਰ ਨੇ ਹਥੌੜੇ ਨਾਲ ਗਰਮ ਲੋਹਾ ਕੁੱਟਿਆ।	ਹਥੌੜੇ ਨਾਲ / ਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KE046	ਚਿੱਤਰਕਾਰ ਨੇ ਕੋਲੇ ਨਾਲ ਰੇਖਾਵਾਂ ਖਿੱਚੀਆਂ।	ਕੋਲੇ ਨਾਲ / ਕਰਨ ਕਾਰਕ	KARAK	K	authored replacement	review pending
+CP007-KR047	ਵਿਦਿਆਰਥੀਆਂ ਨੇ ਇੰਟਰਨੈੱਟ ਰਾਹੀਂ ਦਾਖ਼ਲਾ ਫ਼ਾਰਮ ਭਰਿਆ।	ਇੰਟਰਨੈੱਟ ਰਾਹੀਂ / ਕਰਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR048	ਸਿਪਾਹੀ ਨੇ ਚੋਰ ਨੂੰ ਰੰਗੇ ਹੱਥੀਂ ਫੜ ਲਿਆ।	ਸਿਪਾਹੀ ਨੇ / ਕਰਤਾ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR049	ਕਿਸਾਨ ਨੇ ਖੇਤ ਵਿੱਚ ਹਲ ਵਾਹਿਆ।	ਕਿਸਾਨ ਨੇ / ਕਰਤਾ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR050	ਕਿਸਾਨ ਨੇ ਖੇਤ ਵਿੱਚ ਕਣਕ ਬੀਜੀ।	ਕਿਸਾਨ ਨੇ / ਕਰਤਾ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR051	ਕੁੜੀ ਨੇ ਚਿੱਠੀ ਲਿਖੀ।	ਕੁੜੀ ਨੇ / ਕਰਤਾ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR052	ਜਵਾਨਾਂ ਨੇ ਸਰਹੱਦ 'ਤੇ ਦੁਸ਼ਮਣ ਨੂੰ ਪਛਾੜਿਆ।	ਜਵਾਨਾਂ ਨੇ / ਕਰਤਾ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR053	ਡਾਕਟਰ ਨੇ ਗੰਭੀਰ ਮਰੀਜ਼ ਦਾ ਸਫਲ ਅਪਰੇਸ਼ਨ ਕੀਤਾ।	ਡਾਕਟਰ ਨੇ / ਕਰਤਾ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR054	ਦਾਦੀ ਜੀ ਨੇ ਬੱਚਿਆਂ ਨੂੰ ਸਿੱਖਿਆਦਾਇਕ ਕਹਾਣੀ ਸੁਣਾਈ।	ਦਾਦੀ ਜੀ ਨੇ / ਕਰਤਾ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR055	ਪ੍ਰਿੰਸੀਪਲ ਨੇ ਸਾਲਾਨਾ ਸਮਾਗਮ ਵਿੱਚ ਇਨਾਮ ਵੰਡੇ।	ਪ੍ਰਿੰਸੀਪਲ ਨੇ / ਕਰਤਾ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KE056	ਮਾਂ ਨੇ ਬੱਚੇ ਨੂੰ ਗੋਦੀ ਵਿੱਚ ਚੁੱਕਿਆ।	ਮਾਂ ਨੇ / ਕਰਤਾ ਕਾਰਕ	KARAK	K	authored replacement	review pending
+CP007-KR057	ਮਾਲੀ ਨੇ ਬੂਟਿਆਂ ਨੂੰ ਪਾਣੀ ਦਿੱਤਾ।	ਮਾਲੀ ਨੇ / ਕਰਤਾ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR058	ਵਕੀਲ ਨੇ ਅਦਾਲਤ ਵਿੱਚ ਆਪਣੀ ਦਲੀਲ ਪੇਸ਼ ਕੀਤੀ।	ਵਕੀਲ ਨੇ / ਕਰਤਾ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KE059	ਜੱਜ ਨੇ ਦੋਵਾਂ ਧਿਰਾਂ ਦੀ ਗੱਲ ਸੁਣੀ।	ਜੱਜ ਨੇ / ਕਰਤਾ ਕਾਰਕ	KARAK	K	authored replacement	review pending
+CP007-KR060	ਵਿਗਿਆਨੀਆਂ ਨੇ ਨਵੀਂ ਖੋਜ ਕਰ ਕੇ ਦਿਖਾਈ।	ਵਿਗਿਆਨੀਆਂ ਨੇ / ਕਰਤਾ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR061	ਵਿਦਿਆਰਥੀ ਨੇ ਕੰਪਿਊਟਰ ਉੱਤੇ ਨਵਾਂ ਪ੍ਰੋਜੈਕਟ ਪੂਰਾ ਕੀਤਾ।	ਵਿਦਿਆਰਥੀ ਨੇ / ਕਰਤਾ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR062	ਅਧਿਆਪਕ ਦੀ ਸਲਾਹ ਵਿਦਿਆਰਥੀਆਂ ਨੂੰ ਯਾਦ ਰਹੀ।	ਅਧਿਆਪਕ ਦੀ / ਸੰਬੰਧ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR063	ਅਧਿਆਪਕ ਦੀ ਗੱਲ ਸਭ ਨੂੰ ਯਾਦ ਰਹੀ।	ਅਧਿਆਪਕ ਦੀ / ਸੰਬੰਧ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR064	ਇਹ ਸਕੂਲ ਦਾ ਵੱਡਾ ਖੇਡ ਮੈਦਾਨ ਹੈ।	ਸਕੂਲ ਦਾ / ਸੰਬੰਧ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR065	ਇਹ ਸਕੂਲ ਦੇ ਪ੍ਰਿੰਸੀਪਲ ਦਾ ਦਫ਼ਤਰ ਹੈ।	ਪ੍ਰਿੰਸੀਪਲ ਦਾ / ਸੰਬੰਧ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR066	ਇਹ ਕਿਸਾਨਾਂ ਦੀ ਮਿਹਨਤ ਦਾ ਨਤੀਜਾ ਹੈ।	ਕਿਸਾਨਾਂ ਦੀ / ਸੰਬੰਧ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR067	ਇਹ ਵਿਦਿਆਰਥੀ ਦੀ ਕਿਤਾਬ ਹੈ।	ਵਿਦਿਆਰਥੀ ਦੀ / ਸੰਬੰਧ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR068	ਸਕੂਲ ਦਾ ਮੁੱਖ ਅਧਿਆਪਕ ਬਹੁਤ ਮਿਹਨਤੀ ਹੈ।	ਸਕੂਲ ਦਾ / ਸੰਬੰਧ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR069	ਸਕੂਲ ਦਾ ਮੁੱਖ ਗੇਟ ਬੰਦ ਹੈ।	ਸਕੂਲ ਦਾ / ਸੰਬੰਧ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KE070	ਇਹ ਅਜਾਇਬ ਘਰ ਦਾ ਪ੍ਰਵੇਸ਼ ਦੁਆਰ ਹੈ।	ਅਜਾਇਬ ਘਰ ਦਾ / ਸੰਬੰਧ ਕਾਰਕ	KARAK	K	authored replacement	review pending
+CP007-KR071	ਕਿਸਾਨਾਂ ਦੀਆਂ ਫ਼ਸਲਾਂ ਪੱਕ ਕੇ ਤਿਆਰ ਹਨ।	ਕਿਸਾਨਾਂ ਦੀਆਂ / ਸੰਬੰਧ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR072	ਪਿੰਡ ਦੇ ਖੇਤ ਬਹੁਤ ਉਪਜਾਊ ਹਨ।	ਪਿੰਡ ਦੇ / ਸੰਬੰਧ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR073	ਬੱਚਿਆਂ ਦੇ ਖਿਡੌਣੇ ਅਲਮਾਰੀ ਵਿੱਚ ਹਨ।	ਬੱਚਿਆਂ ਦੇ / ਸੰਬੰਧ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR074	ਓ ਬੱਚਿਓ! ਕਤਾਰ ਵਿੱਚ ਖੜ੍ਹੇ ਹੋਵੋ।	ਓ ਬੱਚਿਓ! / ਸੰਬੋਧਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR075	ਓਏ ਮੁੰਡਿਆ! ਆਪਣੀ ਪੜ੍ਹਾਈ ਵੱਲ ਧਿਆਨ ਦੇ।	ਓਏ ਮੁੰਡਿਆ! / ਸੰਬੋਧਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR076	ਹੇ ਭਾਈ! ਸਭ ਨਾਲ ਮਿੱਠਾ ਬੋਲਿਆ ਕਰੋ।	ਹੇ ਭਾਈ! / ਸੰਬੋਧਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KE077	ਹੇ ਸਾਥੀਓ! ਮਿਲ ਕੇ ਅੱਗੇ ਵਧੋ।	ਹੇ ਸਾਥੀਓ! / ਸੰਬੋਧਨ ਕਾਰਕ	KARAK	K	authored replacement	review pending
+CP007-KR078	ਹੇ ਮਿੱਤਰ! ਮੇਰੀ ਗੱਲ ਸੁਣ।	ਹੇ ਮਿੱਤਰ! / ਸੰਬੋਧਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR079	ਹੇ ਵਿਦਿਆਰਥੀ! ਧਿਆਨ ਨਾਲ ਸੁਣ।	ਹੇ ਵਿਦਿਆਰਥੀ! / ਸੰਬੋਧਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR080	ਨੀ ਕੁੜੀਓ! ਰਲ ਕੇ ਤ੍ਰਿੰਞਣ ਵਿੱਚ ਕੱਤੋ।	ਨੀ ਕੁੜੀਓ! / ਸੰਬੋਧਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR081	ਨੀ ਕੁੜੀਏ! ਇੱਥੇ ਆ।	ਨੀ ਕੁੜੀਏ! / ਸੰਬੋਧਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KE082	ਓ ਭਰਾਵੋ! ਸਾਡੀ ਬੇਨਤੀ ਸੁਣੋ।	ਓ ਭਰਾਵੋ! / ਸੰਬੋਧਨ ਕਾਰਕ	KARAK	K	authored replacement	review pending
+CP007-KR083	ਉਸ ਨੇ ਮਹਿਮਾਨਾਂ ਵਾਸਤੇ ਚਾਹ ਬਣਾਈ।	ਮਹਿਮਾਨਾਂ ਵਾਸਤੇ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR084	ਸੱਚ ਦੀ ਖ਼ਾਤਰ ਸ਼ਹੀਦਾਂ ਨੇ ਕੁਰਬਾਨੀਆਂ ਦਿੱਤੀਆਂ।	ਸੱਚ ਦੀ ਖ਼ਾਤਰ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR085	ਸਮਾਜ-ਸੇਵਕ ਗ਼ਰੀਬਾਂ ਵਾਸਤੇ ਗਰਮ ਕੱਪੜੇ ਲੈ ਕੇ ਆਏ।	ਗ਼ਰੀਬਾਂ ਵਾਸਤੇ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR086	ਸਿਪਾਹੀ ਦੇਸ਼ ਦੀ ਰੱਖਿਆ ਵਾਸਤੇ ਜਾਨ ਕੁਰਬਾਨ ਕਰਦੇ ਹਨ।	ਰੱਖਿਆ ਵਾਸਤੇ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR087	ਸਿਪਾਹੀਆਂ ਨੇ ਦੇਸ਼ ਖ਼ਾਤਰ ਕੁਰਬਾਨੀ ਦਿੱਤੀ।	ਦੇਸ਼ ਖ਼ਾਤਰ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR088	ਗ਼ਰੀਬਾਂ ਦੇ ਭਲੇ ਲਈ ਦਾਨ ਦਿੱਤਾ ਗਿਆ।	ਭਲੇ ਲਈ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR089	ਦੇਸ਼-ਭਗਤਾਂ ਨੇ ਆਜ਼ਾਦੀ ਖ਼ਾਤਰ ਆਪਣੀਆਂ ਜਾਨਾਂ ਨਿਛਾਵਰ ਕੀਤੀਆਂ।	ਆਜ਼ਾਦੀ ਖ਼ਾਤਰ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KE090	ਮਾਪਿਆਂ ਨੇ ਬੱਚਿਆਂ ਦੀ ਪੜ੍ਹਾਈ ਖ਼ਾਤਰ ਪੈਸੇ ਜੋੜੇ।	ਪੜ੍ਹਾਈ ਖ਼ਾਤਰ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	authored replacement	review pending
+CP007-KR091	ਪਿਤਾ ਜੀ ਨੇ ਬੱਚਿਆਂ ਲਈ ਕਿਤਾਬਾਂ ਖ਼ਰੀਦੀਆਂ।	ਬੱਚਿਆਂ ਲਈ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR092	ਮਰੀਜ਼ ਦੇ ਇਲਾਜ ਵਾਸਤੇ ਦਵਾਈਆਂ ਮੰਗਵਾਈਆਂ ਗਈਆਂ।	ਇਲਾਜ ਵਾਸਤੇ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR093	ਮਰੀਜ਼ ਲਈ ਤਾਜ਼ੇ ਫਲਾਂ ਦਾ ਜੂਸ ਲਿਆਂਦਾ ਗਿਆ।	ਮਰੀਜ਼ ਲਈ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR094	ਮਾਪਿਆਂ ਨੇ ਬੱਚਿਆਂ ਲਈ ਖਿਡੌਣੇ ਖ਼ਰੀਦੇ।	ਬੱਚਿਆਂ ਲਈ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-KR095	ਵੱਡੇ ਭਰਾ ਨੇ ਛੋਟੀ ਭੈਣ ਲਈ ਸੁੰਦਰ ਤੋਹਫ਼ਾ ਲਿਆਂਦਾ।	ਭੈਣ ਲਈ / ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	KARAK	K	inherited / rule screen	review pending
+CP007-SR01	ਵਿਦਿਆਰਥੀ ਦਾ ਘਰ ਨੇੜੇ ਹੈ।	ਦਾ / ਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR02	ਵਿਦਿਆਰਥੀ ਦੀ ਕਿਤਾਬ ਮੇਜ਼ ਉੱਤੇ ਹੈ।	ਦੀ / ਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR03	ਬੱਚਿਆਂ ਦੇ ਖਿਡੌਣੇ ਨਵੇਂ ਹਨ।	ਦੇ / ਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR04	ਸੜਕ ਤੋਂ ਪਰੇ ਖੇਤ ਹਨ।	ਪਰੇ / ਅਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR05	ਨਦੀ ਤੋਂ ਉਰੇ ਪਿੰਡ ਵੱਸਦਾ ਹੈ।	ਉਰੇ / ਅਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR06	ਸ਼ਹਿਰ ਤੋਂ ਦੂਰ ਇੱਕ ਪਿੰਡ ਹੈ।	ਦੂਰ / ਅਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR07	ਮੇਜ਼ ਦੇ ਉੱਤੇ ਕਿਤਾਬ ਪਈ ਹੈ।	ਦੇ ਉੱਤੇ / ਦੁਬਾਜਰਾ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR08	ਮਿਹਨਤ ਦੇ ਬਗ਼ੈਰ ਸਫਲਤਾ ਔਖੀ ਹੈ।	ਦੇ ਬਗ਼ੈਰ / ਦੁਬਾਜਰਾ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR09	ਸਕੂਲ ਦੇ ਸਾਹਮਣੇ ਬਾਗ਼ ਹੈ।	ਸਾਹਮਣੇ / ਅਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR10	ਕਿਸਾਨ ਨੇ ਖੇਤ ਜੋਤਿਆ।	ਨੇ / ਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR11	ਮੁਸਾਫ਼ਰ ਸਟੇਸ਼ਨ ਤੋਂ ਰਵਾਨਾ ਹੋਇਆ।	ਤੋਂ / ਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR12	ਅਲਮਾਰੀ ਦੀਆਂ ਕਿਤਾਬਾਂ ਸਜੀਆਂ ਹੋਈਆਂ ਹਨ।	ਦੀਆਂ / ਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR13	ਅਧਿਆਪਕ ਨੇ ਵਿਦਿਆਰਥੀ ਨੂੰ ਇਨਾਮ ਦਿੱਤਾ।	ਨੂੰ / ਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR14	ਦਫ਼ਤਰ ਸ਼ਾਮ ਤੀਕ ਖੁੱਲ੍ਹਾ ਰਹੇਗਾ।	ਤੀਕ / ਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR15	ਇਹ ਸੜਕ ਪਿੰਡ ਤੋੜੀਂ ਜਾਂਦੀ ਹੈ।	ਤੋੜੀਂ / ਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR16	ਉਹ ਘਰ ਥੋਂ ਬਾਜ਼ਾਰ ਗਿਆ।	ਥੋਂ / ਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR17	ਬਾਗ਼ ਦੇ ਫੁੱਲ ਖਿੜੇ ਹੋਏ ਹਨ।	ਦੇ / ਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR18	ਅਧਿਆਪਕ ਨੇ ਪਾਠ ਸਮਝਾਇਆ।	ਨੇ / ਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR19	ਅਸੀਂ ਬਾਜ਼ਾਰ ਤੋਂ ਫਲ ਲਿਆਏ।	ਤੋਂ / ਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR20	ਨਹਿਰ ਤੋਂ ਪਰੇ ਖੇਤ ਸ਼ੁਰੂ ਹੁੰਦੇ ਹਨ।	ਪਰੇ / ਅਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR21	ਮੁੱਖ ਸੜਕ ਤੋਂ ਦੂਰ ਨਵੀਂ ਬਸਤੀ ਹੈ।	ਦੂਰ / ਅਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR22	ਪੁਲ ਤੋਂ ਉਰੇ ਬੱਸ ਅੱਡਾ ਹੈ।	ਉਰੇ / ਅਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR23	ਸਕੂਲ ਦੇ ਕੋਲ ਪੁਸਤਕਾਲਾ ਹੈ।	ਕੋਲ / ਅਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR24	ਵਿਦਿਆਰਥੀਆਂ ਦੇ ਵਾਸਤੇ ਨਵੀਆਂ ਕਿਤਾਬਾਂ ਮੰਗਵਾਈਆਂ ਗਈਆਂ।	ਵਾਸਤੇ / ਅਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR25	ਨਦੀ ਤੋਂ ਉਰੇ ਛੋਟਾ ਪਿੰਡ ਹੈ।	ਉਰੇ / ਅਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR26	ਰੇਲ ਲਾਈਨ ਤੋਂ ਪਰੇ ਗੋਦਾਮ ਹੈ।	ਪਰੇ / ਅਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR27	ਸਕੂਲ ਤੋਂ ਦੂਰ ਖੇਡ ਮੈਦਾਨ ਬਣਿਆ ਹੈ।	ਦੂਰ / ਅਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR28	ਸੜਕ ਤੋਂ ਉਰੇ ਦੁਕਾਨਾਂ ਦੀ ਕਤਾਰ ਹੈ।	ਉਰੇ / ਅਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR29	ਨਕਸ਼ੇ ਬਗ਼ੈਰ ਰਸਤਾ ਲੱਭਣਾ ਔਖਾ ਸੀ।	ਬਗ਼ੈਰ / ਦੁਬਾਜਰਾ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR30	ਕੋਠੇ ਉੱਤੇ ਕਬੂਤਰ ਬੈਠੇ ਹਨ।	ਉੱਤੇ / ਦੁਬਾਜਰਾ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR31	ਅਲਮਾਰੀ ਦੇ ਉੱਤੇ ਡੱਬਾ ਰੱਖਿਆ ਹੈ।	ਦੇ ਉੱਤੇ / ਦੁਬਾਜਰਾ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR32	ਮਿਹਨਤ ਬਗ਼ੈਰ ਚੰਗਾ ਨਤੀਜਾ ਔਖਾ ਹੈ।	ਬਗ਼ੈਰ / ਦੁਬਾਜਰਾ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR33	ਪਾਣੀ ਦੇ ਬਗ਼ੈਰ ਜੀਵਨ ਸੰਭਵ ਨਹੀਂ।	ਦੇ ਬਗ਼ੈਰ / ਦੁਬਾਜਰਾ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR34	ਮੇਜ਼ ਉੱਤੇ ਨਕਸ਼ਾ ਪਿਆ ਹੈ।	ਉੱਤੇ / ਦੁਬਾਜਰਾ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR35	ਡੱਬੇ ਦੇ ਉੱਤੇ ਕਿਤਾਬ ਰੱਖੀ ਹੈ।	ਦੇ ਉੱਤੇ / ਦੁਬਾਜਰਾ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR36	ਟਿਕਟ ਬਗ਼ੈਰ ਅੰਦਰ ਜਾਣਾ ਮਨਾਹੀ ਹੈ।	ਬਗ਼ੈਰ / ਦੁਬਾਜਰਾ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR37	ਇਜਾਜ਼ਤ ਦੇ ਬਗ਼ੈਰ ਅੰਦਰ ਨਾ ਜਾਓ।	ਦੇ ਬਗ਼ੈਰ / ਦੁਬਾਜਰਾ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR38	ਸ਼ੈਲਫ਼ ਉੱਤੇ ਫ਼ਾਈਲਾਂ ਪਈਆਂ ਹਨ।	ਉੱਤੇ / ਦੁਬਾਜਰਾ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR39	ਮੰਚ ਦੇ ਉੱਤੇ ਕੁਰਸੀਆਂ ਲੱਗੀਆਂ ਹਨ।	ਦੇ ਉੱਤੇ / ਦੁਬਾਜਰਾ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR40	ਪੁਸਤਕਾਲੇ ਦਾ ਦਰਵਾਜ਼ਾ ਸਵੇਰੇ ਖੁੱਲ੍ਹਦਾ ਹੈ।	ਦਾ / ਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR41	ਬੱਸ ਅੱਡੇ ਤੋਂ ਦੂਰ ਸਰਕਾਰੀ ਦਫ਼ਤਰ ਹੈ।	ਦੂਰ / ਅਪੂਰਨ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-SR42	ਅਭਿਆਸ ਬਗ਼ੈਰ ਹੁਨਰ ਨਿਖਾਰਨਾ ਔਖਾ ਹੈ।	ਬਗ਼ੈਰ / ਦੁਬਾਜਰਾ ਸੰਬੰਧਕ	ALL_SAMBANDHAK	S	inherited / rule screen	review pending
+CP007-YR001	ਭੈਣ ਅਤੇ ਭਰਾ ਸਕੂਲ ਗਏ।	ਅਤੇ / ਸਮਾਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR002	ਭੈਣ ਤੇ ਭਰਾ ਬਾਜ਼ਾਰ ਗਏ।	ਤੇ / ਸਮਾਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR003	ਤੂੰ ਚਾਹ ਜਾਂ ਦੁੱਧ ਲੈ ਸਕਦਾ ਹੈਂ।	ਜਾਂ / ਸਮਾਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR004	ਉਹ ਥੱਕਿਆ ਸੀ ਪਰ ਕੰਮ ਕਰਦਾ ਰਿਹਾ।	ਪਰ / ਸਮਾਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR005	ਉਹ ਗ਼ਰੀਬ ਹੈ ਪਰੰਤੂ ਇਮਾਨਦਾਰ ਹੈ।	ਪਰੰਤੂ / ਸਮਾਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR006	ਉਹ ਕੇਵਲ ਪੜ੍ਹਦਾ ਹੀ ਨਹੀਂ, ਸਗੋਂ ਖੇਡਦਾ ਵੀ ਹੈ।	ਸਗੋਂ / ਸਮਾਨ ਯੋਜਕ	YOJAK	Y + P6	PSEB grade 6 p. 38, ਸਮਾਨ-ਯੋਜਕ example 3 / applied rule	review pending
+CP007-YR007	ਉਸ ਨੇ ਘਰ ਸਾਫ਼ ਕੀਤਾ, ਨਾਲੇ ਬਾਗ਼ ਨੂੰ ਪਾਣੀ ਦਿੱਤਾ।	ਨਾਲੇ / ਸਮਾਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR008	ਮੀਂਹ ਪੈ ਰਿਹਾ ਸੀ, ਫਿਰ ਵੀ ਉਹ ਨਿਕਲ ਪਿਆ।	ਫਿਰ ਵੀ / ਸਮਾਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR009	ਅਧਿਆਪਕ ਨੇ ਕਿਹਾ ਕਿ ਸਮੇਂ ਸਿਰ ਆਓ।	ਕਿ / ਅਧੀਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR010	ਵਿਦਿਆਰਥੀ ਸਕੂਲ ਨਹੀਂ ਆਇਆ ਕਿਉਂਕਿ ਉਹ ਬਿਮਾਰ ਸੀ।	ਕਿਉਂਕਿ / ਅਧੀਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR011	ਉਹ ਮਿਹਨਤ ਕਰਦਾ ਹੈ ਤਾਂ ਕਿ ਕਾਮਯਾਬ ਹੋ ਸਕੇ।	ਤਾਂ ਕਿ / ਅਧੀਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR012	ਜੇ ਤੂੰ ਮਿਹਨਤ ਕਰੇਂਗਾ ਤਾਂ ਸਫਲ ਹੋਵੇਂਗਾ।	ਜੇ ਤਾਂ / ਅਧੀਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR013	ਜਦ ਮੀਂਹ ਰੁਕੇਗਾ ਤਦ ਅਸੀਂ ਨਿਕਲਾਂਗੇ।	ਜਦ ਤਦ / ਅਧੀਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR014	ਭਾਵੇਂ ਉਹ ਗ਼ਰੀਬ ਹੈ, ਫਿਰ ਵੀ ਇਮਾਨਦਾਰ ਹੈ।	ਭਾਵੇਂ ਫਿਰ ਵੀ / ਅਧੀਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR015	ਜਿੱਥੇ ਉਹ ਗਿਆ, ਉੱਥੇ ਲੋਕ ਇਕੱਠੇ ਹੋ ਗਏ।	ਜਿੱਥੇ ਉੱਥੇ / ਅਧੀਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR016	ਜੋ ਮਿਹਨਤ ਕਰਦਾ ਹੈ, ਉਹ ਅੱਗੇ ਵਧਦਾ ਹੈ।	ਜੋ ਉਹ / ਅਧੀਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR017	ਵਿਦਿਆਰਥੀ ਨੇ ਕਿਤਾਬ ਪੜ੍ਹੀ ਅਤੇ ਨੋਟ ਬਣਾਏ।	ਅਤੇ / ਸਮਾਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR018	ਤੁਸੀਂ ਚਾਹ ਪੀਵੋਗੇ ਜਾਂ ਕੌਫ਼ੀ?	ਜਾਂ / ਸਮਾਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR019	ਉਸ ਨੇ ਬਹੁਤ ਯਤਨ ਕੀਤਾ ਪਰ ਸਫਲ ਨਾ ਹੋ ਸਕਿਆ।	ਪਰ / ਸਮਾਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YC020	ਅਸੀਂ ਇਸ ਲਈ ਖਿੜਕੀਆਂ ਬੰਦ ਕੀਤੀਆਂ ਕਿਉਂਕਿ ਬਾਹਰ ਧੂੜ ਉੱਡ ਰਹੀ ਸੀ।	ਇਸ ਲਈ … ਕਿਉਂਕਿ / ਅਧੀਨ ਯੋਜਕ	YOJAK	Y	authored / ਬਾਲ ਵਿਸ਼ਵਕੋਸ਼ example 10(b), cause pair	review pending
+CP007-YR021	ਮੈਂ ਸਕੂਲ ਨਹੀਂ ਜਾ ਸਕਿਆ ਕਿਉਂਕਿ ਮੈਂ ਬਿਮਾਰ ਸੀ।	ਕਿਉਂਕਿ / ਅਧੀਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR022	ਜੇਕਰ ਤੂੰ ਮਿਹਨਤ ਕਰੇਂਗਾ ਤਾਂ ਪਾਸ ਹੋ ਜਾਵੇਂਗਾ।	ਜੇਕਰ ਤਾਂ / ਅਧੀਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-YR023	ਸਵੇਰੇ ਜਲਦੀ ਉੱਠੋ ਤਾਂ ਜੋ ਸਮੇਂ ਸਿਰ ਪਹੁੰਚ ਸਕੋ।	ਤਾਂ ਜੋ / ਅਧੀਨ ਯੋਜਕ	YOJAK	Y	inherited / rule screen	review pending
+CP007-VR001	ਵਾਹ! ਤੂੰ ਬਹੁਤ ਸੋਹਣਾ ਚਿੱਤਰ ਬਣਾਇਆ ਹੈ।	ਵਾਹ! / ਪ੍ਰਸ਼ੰਸਾ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR002	ਸ਼ਾਬਾਸ਼! ਤੂੰ ਪਹਿਲਾ ਸਥਾਨ ਹਾਸਲ ਕੀਤਾ।	ਸ਼ਾਬਾਸ਼! / ਪ੍ਰਸ਼ੰਸਾ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR003	ਹਾਏ! ਮੇਰਾ ਖਿਡੌਣਾ ਟੁੱਟ ਗਿਆ।	ਹਾਏ! / ਦੁੱਖ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR004	ਉਫ਼! ਅੱਜ ਬਹੁਤ ਗਰਮੀ ਹੈ।	ਉਫ਼! / ਕਲੇਸ਼	VISMIK	V	inherited / rule screen	review pending
+CP007-VR005	ਓਹ! ਤੂੰ ਇੱਥੇ ਕਿਵੇਂ ਆ ਗਿਆ?	ਓਹ! / ਹੈਰਾਨੀ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR006	ਆਹਾ! ਕਿੰਨਾ ਸੋਹਣਾ ਮੌਸਮ ਹੈ।	ਆਹਾ! / ਖ਼ੁਸ਼ੀ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR007	ਬੱਲੇ! ਤੂੰ ਕਮਾਲ ਕਰ ਦਿੱਤਾ।	ਬੱਲੇ! / ਖ਼ੁਸ਼ੀ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR008	ਛੀ! ਕੂੜਾ ਇੱਥੇ ਨਾ ਸੁੱਟੋ।	ਛੀ! / ਘ੍ਰਿਣਾ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR009	ਹੈਂ! ਇਹ ਕਿਵੇਂ ਹੋ ਗਿਆ?	ਹੈਂ! / ਹੈਰਾਨੀ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR010	ਅਫ਼ਸੋਸ! ਅਸੀਂ ਮੈਚ ਹਾਰ ਗਏ।	ਅਫ਼ਸੋਸ! / ਦੁੱਖ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR011	ਖ਼ਬਰਦਾਰ! ਅੱਗੇ ਨਾ ਵਧਣਾ।	ਖ਼ਬਰਦਾਰ! / ਚੇਤਾਵਨੀ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR012	ਚੁੱਪ! ਕਲਾਸ ਚੱਲ ਰਹੀ ਹੈ।	ਚੁੱਪ! / ਹੁਕਮ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR013	ਵਾਹ-ਵਾਹ! ਤੁਸੀਂ ਬਹੁਤ ਸੋਹਣਾ ਗੀਤ ਗਾਇਆ।	ਵਾਹ-ਵਾਹ! / ਪ੍ਰਸ਼ੰਸਾ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR014	ਅਸ਼ਕੇ! ਤੂੰ ਬਹੁਤ ਵਧੀਆ ਖੇਡਿਆ।	ਅਸ਼ਕੇ! / ਪ੍ਰਸ਼ੰਸਾ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR015	ਸਦਕੇ! ਤੂੰ ਬਹੁਤ ਚੰਗਾ ਕੰਮ ਕੀਤਾ।	ਸਦਕੇ! / ਪ੍ਰਸ਼ੰਸਾ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR016	ਓਹ ਹੋ! ਇਹ ਤਾਂ ਅਚਾਨਕ ਹੋ ਗਿਆ।	ਓਹ ਹੋ! / ਹੈਰਾਨੀ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR017	ਕਮਾਲ ਹੈ! ਇਹ ਮਸ਼ੀਨ ਕਿੰਨੀ ਤੇਜ਼ ਚੱਲਦੀ ਹੈ।	ਕਮਾਲ ਹੈ! / ਹੈਰਾਨੀ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR018	ਧੰਨ ਭਾਗ! ਤੁਸੀਂ ਸਾਡੇ ਘਰ ਆਏ।	ਧੰਨ ਭਾਗ! / ਸਤਿਕਾਰ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR019	ਜੀ ਆਇਆਂ ਨੂੰ! ਕਿਰਪਾ ਕਰਕੇ ਅੰਦਰ ਆਓ।	ਜੀ ਆਇਆਂ ਨੂੰ! / ਸਤਿਕਾਰ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR020	ਆਓ ਜੀ! ਅੰਦਰ ਬੈਠੋ।	ਆਓ ਜੀ! / ਸਤਿਕਾਰ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR021	ਨਮਸਕਾਰ! ਤੁਹਾਨੂੰ ਮਿਲ ਕੇ ਖ਼ੁਸ਼ੀ ਹੋਈ।	ਨਮਸਕਾਰ! / ਸਤਿਕਾਰ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR022	ਸੁਆਗਤ ਹੈ! ਤੁਸੀਂ ਸਮੇਂ ਸਿਰ ਪਹੁੰਚੇ।	ਸੁਆਗਤ ਹੈ! / ਸਤਿਕਾਰ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR023	ਲੱਖ ਲਾਹਣਤ! ਉਸ ਨੇ ਭਰੋਸਾ ਤੋੜ ਦਿੱਤਾ।	ਲੱਖ ਲਾਹਣਤ! / ਫਿਟਕਾਰ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR024	ਫਿਟੇ ਮੂੰਹ! ਐਸੀ ਹਰਕਤ ਨਹੀਂ ਕਰਨੀ ਚਾਹੀਦੀ।	ਫਿਟੇ ਮੂੰਹ! / ਫਿਟਕਾਰ	VISMIK	V	inherited / rule screen	review pending
+CP007-VE025	ਲਾਹਣਤ! ਉਸ ਨੇ ਦੂਜੇ ਦੀ ਮਿਹਨਤ ਦਾ ਸਿਹਰਾ ਆਪ ਲੈ ਲਿਆ।	ਲਾਹਣਤ! / ਫਿਟਕਾਰ	VISMIK	V	authored replacement	review pending
+CP007-VR026	ਸਾਵਧਾਨ! ਅੱਗੇ ਸੜਕ ਫਿਸਲਣ ਵਾਲੀ ਹੈ।	ਸਾਵਧਾਨ! / ਚੇਤਾਵਨੀ	VISMIK	V	inherited / rule screen	review pending
+CP007-VE027	ਠਹਿਰੋ! ਅੱਗੇ ਪੁਲ ਟੁੱਟਿਆ ਹੋਇਆ ਹੈ।	ਠਹਿਰੋ! / ਚੇਤਾਵਨੀ	VISMIK	V	authored replacement	review pending
+CP007-VE028	ਨੀ! ਕੁੜੀਏ, ਇੱਥੇ ਆ ਕੇ ਮੇਰੀ ਗੱਲ ਸੁਣ।	ਨੀ! / ਸੰਬੋਧਨ	VISMIK	V	authored replacement	review pending
+CP007-VR029	ਓਏ! ਜ਼ਰਾ ਇੱਥੇ ਆ।	ਓਏ! / ਸੰਬੋਧਨ	VISMIK	V	inherited / rule screen	review pending
+CP007-VE030	ਵੇ! ਮੁੰਡਿਆ, ਮੇਰੀ ਗੱਲ ਧਿਆਨ ਨਾਲ ਸੁਣ।	ਵੇ! / ਸੰਬੋਧਨ	VISMIK	V	authored replacement	review pending
+CP007-VR031	ਹੇ ਭਾਈ! ਮੇਰੀ ਗੱਲ ਸੁਣ।	ਹੇ ਭਾਈ! / ਸੰਬੋਧਨ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR032	ਅੜੀਓ! ਜ਼ਰਾ ਇੱਧਰ ਆਓ।	ਅੜੀਓ! / ਸੰਬੋਧਨ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR033	ਕਾਸ਼! ਮੈਂ ਵੀ ਇਹ ਮੁਕਾਬਲਾ ਜਿੱਤਾਂ।	ਕਾਸ਼! / ਇੱਛਾ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR034	ਜਿਉਂਦਾ ਰਹਿ! ਹਮੇਸ਼ਾ ਤਰੱਕੀ ਕਰ।	ਜਿਉਂਦਾ ਰਹਿ! / ਅਸੀਸ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR035	ਜੁੱਗ-ਜੁੱਗ ਜੀਅ! ਤੇਰੀ ਉਮਰ ਲੰਮੀ ਹੋਵੇ।	ਜੁੱਗ-ਜੁੱਗ ਜੀਅ! / ਅਸੀਸ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR036	ਭਾਗ ਲੱਗਣ! ਤੇਰੀ ਮਿਹਨਤ ਸਫਲ ਹੋਵੇ।	ਭਾਗ ਲੱਗਣ! / ਅਸੀਸ	VISMIK	V	inherited / rule screen	review pending
+CP007-VR037	ਖ਼ੁਸ਼ ਰਹਿ! ਸਦਾ ਅੱਗੇ ਵਧਦਾ ਰਹਿ।	ਖ਼ੁਸ਼ ਰਹਿ! / ਅਸੀਸ	VISMIK	V	inherited / rule screen	review pending
+CP007-EX-001	ਨਾਂਵ ਜਾਂ ਪੜਨਾਂਵ ਦਾ ਹੋਰ ਸ਼ਬਦਾਂ ਨਾਲ ਸੰਬੰਧ ਦੱਸਣ ਵਾਲੇ ਸ਼ਬਦ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?	ਸੰਬੰਧਕ	concepts	K,S,Y,V	inherited / rule screen	review pending
+CP007-EX-002	ਦੋ ਸ਼ਬਦਾਂ ਜਾਂ ਉਪਵਾਕਾਂ ਨੂੰ ਜੋੜਨ ਵਾਲਾ ਸ਼ਬਦ ਕੀ ਅਖਵਾਉਂਦਾ ਹੈ?	ਯੋਜਕ	concepts	K,S,Y,V	inherited / rule screen	review pending
+CP007-EX-003	ਮਨ ਦਾ ਅਚਾਨਕ ਉੱਠਿਆ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨ ਵਾਲੇ ਸ਼ਬਦ ਨੂੰ ਕੀ ਆਖਦੇ ਹਨ?	ਵਿਸਮਿਕ	concepts	K,S,Y,V	inherited / rule screen	review pending
+CP007-EX-004	‘ਮੈਂ ਗਿਆ ਪਰ ਉਹ ਘਰ ਨਹੀਂ ਸੀ।’ ‘ਪਰ’ ਦਾ ਕੀ ਕੰਮ ਹੈ?	ਦੋ ਗੱਲਾਂ ਵਿੱਚ ਵਿਰੋਧ ਦਿਖਾਉਣਾ	concepts	K,S,Y,V	inherited / rule screen	review pending
+CP007-EX-005	‘ਉਹ ਅੱਜ ਨਹੀਂ ਆਇਆ ___ ਉਸ ਨੂੰ ਬੁਖ਼ਾਰ ਸੀ।’ ਕਾਰਨ ਦੱਸਣ ਲਈ ਸਹੀ ਯੋਜਕ ਚੁਣੋ।	ਕਿਉਂਕਿ	concepts	K,S,Y,V	inherited / rule screen	review pending
+CP007-EX-006	‘ਜੇ ਮੀਂਹ ਰੁਕਿਆ ___ ਖੇਡ ਸ਼ੁਰੂ ਹੋਵੇਗੀ।’ ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਚੁਣੋ।	ਤਾਂ	concepts	K,S,Y,V	inherited / rule screen	review pending
+CP007-EX-007	‘ਉਸ ਨੇ ਚਾਕੂ ਨਾਲ ਸੇਬ ਕੱਟਿਆ।’ ‘ਨਾਲ’ ਇੱਥੇ ਕੀ ਦੱਸਦਾ ਹੈ?	ਸਾਧਨ	concepts	K,S,Y,V	inherited / rule screen	review pending
+CP007-EX-008	‘ਹਾਏ! ਮੇਰਾ ਸਾਰਾ ਕੰਮ ਖ਼ਰਾਬ ਹੋ ਗਿਆ।’ ‘ਹਾਏ’ ਕਿਹੜਾ ਭਾਵ ਦੱਸਦਾ ਹੈ?	ਦੁੱਖ	concepts	K,S,Y,V	inherited / rule screen	review pending
+CP007-F11-001	1. ਡਾਕਟਰ ਨੇ ‘ਖਿਡਾਰੀ ਨੂੰ’ ਜਾਂਚਿਆ। / 2. ਕੋਚ ਨੇ ‘ਖਿਡਾਰੀ ਨੂੰ’ ਤਗਮਾ ਦਿੱਤਾ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਕਰਮ ਕਾਰਕ — ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F11-002	1. ਮਾਂ ਨੇ ‘ਬੱਚੀ ਨੂੰ’ ਸੇਬ ਦਿੱਤਾ। / 2. ਅਧਿਆਪਕ ਨੇ ‘ਵਿਦਿਆਰਥੀ ਨੂੰ’ ਕਾਪੀ ਦਿੱਤੀ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ — ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F11-003	1. ਮਾਂ ਨੇ ‘ਬੱਚੀ ਨੂੰ’ ਜਗਾਇਆ। / 2. ਅਧਿਆਪਕ ਨੇ ‘ਵਿਦਿਆਰਥੀ ਨੂੰ’ ਬੁਲਾਇਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਕਰਮ ਕਾਰਕ — ਕਰਮ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F11-004	1. ਮਾਲਕ ਨੇ ‘ਚਾਲਕ ਨੂੰ’ ਚਾਬੀ ਦਿੱਤੀ। / 2. ਪੁਲਿਸ ਨੇ ‘ਚਾਲਕ ਨੂੰ’ ਰੋਕਿਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ — ਕਰਮ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F11-005	1. ਕਪਤਾਨ ਨੇ ‘ਸਾਥੀ ਨੂੰ’ ਚੁਣਿਆ। / 2. ਨਰਸ ਨੇ ‘ਮਰੀਜ਼ ਨੂੰ’ ਸੰਭਾਲਿਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਕਰਮ ਕਾਰਕ — ਕਰਮ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F11-006	1. ਬਿੱਲੀ ਨੇ ‘ਚੂਹੇ ਨੂੰ’ ਫੜਿਆ। / 2. ਕਪਤਾਨ ਨੇ ‘ਸਾਥੀ ਨੂੰ’ ਗੇਂਦ ਫੜਾਈ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਕਰਮ ਕਾਰਕ — ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F11-007	1. ਨਰਸ ਨੇ ‘ਮਰੀਜ਼ ਨੂੰ’ ਦਵਾਈ ਦਿੱਤੀ। / 2. ਬੱਚੇ ਨੇ ‘ਕਤੂਰੇ ਨੂੰ’ ਚੁੱਕਿਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ — ਕਰਮ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F11-008	1. ਦੁਕਾਨਦਾਰ ਨੇ ‘ਗਾਹਕ ਨੂੰ’ ਰਸੀਦ ਦਿੱਤੀ। / 2. ਸੇਵਾਦਾਰ ਨੇ ‘ਰਾਹਗੀਰ ਨੂੰ’ ਪਾਣੀ ਦਿੱਤਾ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ — ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F11-009	1. ਦਾਦੀ ਨੇ ‘ਪੋਤੀ ਨੂੰ’ ਚੂੜੀਆਂ ਦਿੱਤੀਆਂ। / 2. ਦਾਦੀ ਨੇ ‘ਪੋਤੀ ਨੂੰ’ ਗਲ ਲਾਇਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ — ਕਰਮ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F11-010	1. ਮਾਲਕ ਨੇ ‘ਨੌਕਰ ਨੂੰ’ ਸੱਦਿਆ। / 2. ਗੁਆਂਢੀ ਨੇ ‘ਮੁੰਡੇ ਨੂੰ’ ਪਛਾਣਿਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਕਰਮ ਕਾਰਕ — ਕਰਮ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F11-011	1. ਮਾਲਕ ਨੇ ‘ਨੌਕਰ ਨੂੰ’ ਤਨਖ਼ਾਹ ਦਿੱਤੀ। / 2. ਗੁਆਂਢੀ ਨੇ ‘ਮੁੰਡੇ ਨੂੰ’ ਪਤੰਗ ਦਿੱਤੀ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ — ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F11-012	1. ਬੱਚੇ ਨੇ ‘ਗੁਬਾਰੇ ਨੂੰ’ ਫੋੜਿਆ। / 2. ਭੈਣ ਨੇ ‘ਭਰਾ ਨੂੰ’ ਤੋਹਫ਼ਾ ਭੇਜਿਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਕਰਮ ਕਾਰਕ — ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F11-013	1. ਸਕੂਲ ਨੇ ‘ਜੇਤੂ ਨੂੰ’ ਸਨਮਾਨ ਦਿੱਤਾ। / 2. ਅਸੀਂ ‘ਮਹਿਮਾਨ ਨੂੰ’ ਚਾਹ ਦਿੱਤੀ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ — ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F11-014	1. ਕੰਡਕਟਰ ਨੇ ‘ਯਾਤਰੀ ਨੂੰ’ ਟਿਕਟ ਦਿੱਤੀ। / 2. ਮਾਲੀ ਨੇ ‘ਬੂਟੇ ਨੂੰ’ ਪੁੱਟਿਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ — ਕਰਮ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F11-015	1. ਅਸੀਂ ‘ਮਹਿਮਾਨ ਨੂੰ’ ਵਿਦਾ ਕੀਤਾ। / 2. ਭਰਾ ਨੇ ‘ਭੈਣ ਨੂੰ’ ਕਿਤਾਬ ਭੇਜੀ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਕਰਮ ਕਾਰਕ — ਸੰਪ੍ਰਦਾਨ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F11-016	1. ਦਰਬਾਨ ਨੇ ‘ਯਾਤਰੀ ਨੂੰ’ ਰੋਕਿਆ। / 2. ਭਰਾ ਨੇ ‘ਭੈਣ ਨੂੰ’ ਹਸਾਇਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਦਾ ਕਾਰਕ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਕਰਮ ਕਾਰਕ — ਕਰਮ ਕਾਰਕ	ਨੂੰ ਦਾ ਕਾਰਕੀ ਕੰਮ	K	editorial context + rule	pending
+CP007-F12-001	1. ਮੈਂ ‘ਚਾਬੀ ਨਾਲ’ ਤਾਲਾ ਖੋਲ੍ਹਿਆ। / 2. ਮੈਂ ‘ਪਿਤਾ ਜੀ ਨਾਲ’ ਬਾਜ਼ਾਰ ਗਿਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਧਨ — ਸਾਥ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F12-002	1. ਉਹ ‘ਸਹੇਲੀ ਨਾਲ’ ਮੇਲੇ ਗਈ। / 2. ਮੁੰਡਾ ‘ਭਰਾ ਨਾਲ’ ਤੁਰਿਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਥ — ਸਾਥ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F12-003	1. ਉਸ ਨੇ ‘ਸੂਈ ਨਾਲ’ ਬਟਨ ਲਾਇਆ। / 2. ਮਿਸਤਰੀ ਨੇ ‘ਫੀਤੇ ਨਾਲ’ ਕਮਰਾ ਮਾਪਿਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਧਨ — ਸਾਧਨ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F12-004	1. ਬੱਚੀ ‘ਮਾਂ ਨਾਲ’ ਬੈਠੀ। / 2. ਮਾਂ ਨੇ ‘ਵੇਲਣੇ ਨਾਲ’ ਰੋਟੀ ਵੇਲੀ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਥ — ਸਾਧਨ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F12-005	1. ਕਾਰੀਗਰ ਨੇ ‘ਰੰਦੇ ਨਾਲ’ ਲੱਕੜ ਪੱਧਰੀ ਕੀਤੀ। / 2. ਦਾਦਾ ਜੀ ਨੇ ‘ਛੜੀ ਨਾਲ’ ਅੰਬ ਲਾਹਿਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਧਨ — ਸਾਧਨ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F12-006	1. ਬੱਚੀ ਨੇ ‘ਪੈਨਸਿਲ ਨਾਲ’ ਨਕਸ਼ਾ ਬਣਾਇਆ। / 2. ਮੈਂ ‘ਦੋਸਤ ਨਾਲ’ ਸੈਰ ਕੀਤੀ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਧਨ — ਸਾਥ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F12-007	1. ਪੋਤਾ ‘ਦਾਦਾ ਜੀ ਨਾਲ’ ਖੇਤ ਗਿਆ। / 2. ਕੁੜੀ ਨੇ ‘ਝਾੜੂ ਨਾਲ’ ਵਿਹੜਾ ਹੂੰਝਿਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਥ — ਸਾਧਨ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F12-008	1. ਖਿਡਾਰੀ ‘ਕੋਚ ਨਾਲ’ ਪਰਤਿਆ। / 2. ਕੁੜੀ ‘ਭੈਣ ਨਾਲ’ ਸਕੂਲ ਗਈ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਥ — ਸਾਥ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F12-009	1. ਬੱਚੇ ‘ਅਧਿਆਪਕ ਨਾਲ’ ਅਜਾਇਬ ਘਰ ਗਏ। / 2. ਮਾਲੀ ਨੇ ‘ਖੁਰਪੀ ਨਾਲ’ ਘਾਹ ਪੁੱਟਿਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਥ — ਸਾਧਨ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F12-010	1. ਮੈਂ ‘ਕੱਪੜੇ ਨਾਲ’ ਮੇਜ਼ ਪੂੰਝਿਆ। / 2. ਉਸ ਨੇ ‘ਛਾਣਨੀ ਨਾਲ’ ਆਟਾ ਛਾਣਿਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਧਨ — ਸਾਧਨ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F12-011	1. ਉਹ ‘ਗੁਆਂਢੀ ਨਾਲ’ ਸ਼ਹਿਰ ਗਿਆ। / 2. ਮੈਂ ‘ਚਾਚਾ ਜੀ ਨਾਲ’ ਪਿੰਡ ਆਇਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਥ — ਸਾਥ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F12-012	1. ਤਰਖਾਣ ਨੇ ‘ਆਰੇ ਨਾਲ’ ਫੱਟਾ ਚੀਰਿਆ। / 2. ਬੱਚੀ ‘ਨਾਨੀ ਨਾਲ’ ਸੈਰ ਕਰਨ ਗਈ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਧਨ — ਸਾਥ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F12-013	1. ਮਾਲੀ ‘ਪੁੱਤਰ ਨਾਲ’ ਬਾਗ਼ ਵਿੱਚ ਗਿਆ। / 2. ਦਾਦੀ ‘ਪੋਤੀ ਨਾਲ’ ਵਾਪਸ ਆਈ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਥ — ਸਾਥ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F12-014	1. ਕਵੀ ‘ਆਪਣੇ ਸਾਥੀਆਂ ਨਾਲ’ ਸਮਾਗਮ ਵਿੱਚ ਗਿਆ। / 2. ਉਸ ਨੇ ‘ਰੱਸੀ ਨਾਲ’ ਬਾਲਟੀ ਖਿੱਚੀ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਥ — ਸਾਧਨ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F12-015	1. ਮਾਂ ਨੇ ‘ਚਮਚੇ ਨਾਲ’ ਦਾਲ ਹਿਲਾਈ। / 2. ਉਹ ‘ਮਾਮਾ ਜੀ ਨਾਲ’ ਸਟੇਸ਼ਨ ਪਹੁੰਚੀ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਧਨ — ਸਾਥ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F12-016	1. ਬੱਚੇ ਨੇ ‘ਰਬੜ ਨਾਲ’ ਨਿਸ਼ਾਨ ਮਿਟਾਇਆ। / 2. ਕਿਸਾਨ ਨੇ ‘ਦਾਤੀ ਨਾਲ’ ਚਾਰਾ ਵੱਢਿਆ। / ਚਿੰਨ੍ਹੇ ਭਾਗਾਂ ਵਿੱਚ ‘ਨਾਲ’ ਦਾ ਭਾਵ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਾਧਨ — ਸਾਧਨ	ਨਾਲ ਦਾ ਭਾਵ	K,S	editorial context + rule	pending
+CP007-F13-001	1. ਦੁੱਧ ‘ਅਤੇ’ ਦਹੀਂ ਫਰਿੱਜ ਵਿੱਚ ਹਨ। / 2. ਮੈਨੂੰ ਪਤਾ ਹੈ ‘ਕਿ’ ਉਹ ਆਵੇਗਾ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਮਾਨ ਯੋਜਕ — ਅਧੀਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y	editorial context + rule	pending
+CP007-F13-002	1. ਅਸੀਂ ਰੁਕ ਗਏ ‘ਕਿਉਂਕਿ’ ਅੱਗੇ ਚਿੱਕੜ ਸੀ। / 2. ਉਸ ਨੇ ਬੱਤੀ ਜਗਾਈ ‘ਤਾਂ ਜੋ’ ਰਾਹ ਦਿਸੇ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਅਧੀਨ ਯੋਜਕ — ਅਧੀਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y	editorial context + rule	pending
+CP007-F13-003	1. ਤੂੰ ਕਲਮ ‘ਜਾਂ’ ਪੈਨਸਿਲ ਲੈ ਲੈ। / 2. ਧੁੱਪ ਨਿਕਲੀ ‘ਪਰ’ ਠੰਢ ਘਟੀ ਨਹੀਂ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਮਾਨ ਯੋਜਕ — ਸਮਾਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y	editorial context + rule	pending
+CP007-F13-004	1. ਮਾਂ ਨੇ ਕਿਹਾ ‘ਕਿ’ ਬੂਹਾ ਬੰਦ ਕਰ ਦਿਓ। / 2. ਬੱਚੇ ਖੇਡੇ ‘ਤੇ’ ਵੱਡਿਆਂ ਨੇ ਗੱਲਾਂ ਕੀਤੀਆਂ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਅਧੀਨ ਯੋਜਕ — ਸਮਾਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y	editorial context + rule	pending
+CP007-F13-005	1. ਮੈਂ ਫ਼ੋਨ ਕੀਤਾ ‘ਪਰ’ ਕਿਸੇ ਨੇ ਚੁੱਕਿਆ ਨਹੀਂ। / 2. ਅਸੀਂ ਬੱਸ ‘ਜਾਂ’ ਰੇਲ ਰਾਹੀਂ ਜਾਵਾਂਗੇ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਮਾਨ ਯੋਜਕ — ਸਮਾਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y	editorial context + rule	pending
+CP007-F13-006	1. ਕਣਕ ‘ਅਤੇ’ ਜੌਂ ਪੱਕ ਗਏ। / 2. ਗੱਡੀ ਰੁਕੀ ‘ਕਿਉਂਕਿ’ ਰਸਤਾ ਬੰਦ ਸੀ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਮਾਨ ਯੋਜਕ — ਅਧੀਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y	editorial context + rule	pending
+CP007-F13-007	1. ਉਹ ਹੌਲੀ ਬੋਲਿਆ ‘ਤਾਂ ਕਿ’ ਬੱਚਾ ਨਾ ਜਾਗੇ। / 2. ਉਹ ਥੱਕਿਆ ਨਹੀਂ ‘ਸਗੋਂ’ ਹੋਰ ਉਤਸ਼ਾਹ ਨਾਲ ਤੁਰਿਆ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਅਧੀਨ ਯੋਜਕ — ਸਮਾਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y + P6	PSEB grade 6 p. 38, ਸਮਾਨ-ਯੋਜਕ example 3 / applied rule	pending
+CP007-F13-008	1. ਉਸ ਨੇ ਸੁਣਿਆ ‘ਕਿ’ ਸਕੂਲ ਖੁੱਲ੍ਹ ਗਿਆ ਹੈ। / 2. ਮੈਂ ਛਤਰੀ ਲਈ ‘ਕਿਉਂਕਿ’ ਮੀਂਹ ਪੈ ਰਿਹਾ ਸੀ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਅਧੀਨ ਯੋਜਕ — ਅਧੀਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y	editorial context + rule	pending
+CP007-F13-009	1. ਉਸ ਨੇ ਨੋਟ ਬਣਾਏ ‘ਤਾਂ ਜੋ’ ਗੱਲ ਯਾਦ ਰਹੇ। / 2. ਤੂੰ ਇੱਥੇ ਬੈਠ ‘ਜਾਂ’ ਬਾਹਰ ਖੇਡ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਅਧੀਨ ਯੋਜਕ — ਸਮਾਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y	editorial context + rule	pending
+CP007-F13-010	1. ਬੱਦਲ ਛਾਏ ‘ਤੇ’ ਹਵਾ ਚੱਲੀ। / 2. ਬੂਹਾ ਖੁੱਲ੍ਹਾ ਸੀ ‘ਪਰ’ ਕਮਰਾ ਖ਼ਾਲੀ ਸੀ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਮਾਨ ਯੋਜਕ — ਸਮਾਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y	editorial context + rule	pending
+CP007-F13-011	1. ਖ਼ਬਰ ਆਈ ‘ਕਿ’ ਟੀਮ ਜਿੱਤ ਗਈ। / 2. ਉਹ ਜਲਦੀ ਸੌਂ ਗਿਆ ‘ਕਿਉਂਕਿ’ ਉਹ ਥੱਕਿਆ ਸੀ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਅਧੀਨ ਯੋਜਕ — ਅਧੀਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y	editorial context + rule	pending
+CP007-F13-012	1. ਲਾਲ ‘ਅਤੇ’ ਨੀਲੇ ਝੰਡੇ ਲਹਿਰਾਏ। / 2. ਮੈਂ ਖਿੜਕੀ ਖੋਲ੍ਹੀ ‘ਤਾਂ ਕਿ’ ਹਵਾ ਆਵੇ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਮਾਨ ਯੋਜਕ — ਅਧੀਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y	editorial context + rule	pending
+CP007-F13-013	1. ਉਸ ਨੂੰ ਯਕੀਨ ਸੀ ‘ਕਿ’ ਜਵਾਬ ਸਹੀ ਹੈ। / 2. ਬੱਚੇ ਹੱਸੇ ‘ਕਿਉਂਕਿ’ ਕਹਾਣੀ ਮਜ਼ੇਦਾਰ ਸੀ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਅਧੀਨ ਯੋਜਕ — ਅਧੀਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y	editorial context + rule	pending
+CP007-F13-014	1. ਅਸੀਂ ਅੱਗ ਬਾਲੀ ‘ਤਾਂ ਜੋ’ ਠੰਢ ਘਟੇ। / 2. ਮੈਂ ਕੰਮ ਮੁਕਾਇਆ ‘ਤੇ’ ਉਹ ਘਰ ਗਿਆ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਅਧੀਨ ਯੋਜਕ — ਸਮਾਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y	editorial context + rule	pending
+CP007-F13-015	1. ਤੁਸੀਂ ਅੱਜ ‘ਜਾਂ’ ਭਲਕੇ ਆ ਸਕਦੇ ਹੋ। / 2. ਮੈਂ ਜਾਣਦਾ ਹਾਂ ‘ਕਿ’ ਤੂੰ ਸੱਚ ਬੋਲਦਾ ਹੈਂ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਮਾਨ ਯੋਜਕ — ਅਧੀਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y	editorial context + rule	pending
+CP007-F13-016	1. ਉਹ ਦੌੜਿਆ ‘ਪਰ’ ਬੱਸ ਨਿਕਲ ਗਈ। / 2. ਔਰਤਾਂ ‘ਅਤੇ’ ਮਰਦ ਇਕੱਠੇ ਹੋਏ। / ਚਿੰਨ੍ਹੇ ਯੋਜਕਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ਸਮਾਨ ਯੋਜਕ — ਸਮਾਨ ਯੋਜਕ	ਯੋਜਕਾਂ ਦਾ ਤੁਲਨਾਤਮਕ ਅਧਿਐਨ	Y	editorial context + rule	pending
+CP007-F14-001	“ਮਾਸੀ ___ ਘਰ ਨੇੜੇ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦਾ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F14-002	“ਤਰਖਾਣ ___ ਆਰੀਆਂ ਤਿੱਖੀਆਂ ਹਨ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦੀਆਂ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F14-003	“ਮੁੰਡਿਆਂ ___ ਟੀਮ ਜਿੱਤ ਗਈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦੀ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F14-004	“ਧੀ ___ ਖਿਡੌਣੇ ਨਵੇਂ ਹਨ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦੇ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F14-005	“ਦੁਕਾਨ ___ ਸ਼ੀਸ਼ੇ ਚਮਕਦੇ ਹਨ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦੇ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F14-006	“ਬੱਚਿਆਂ ___ ਬੱਸ ਆ ਗਈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦੀ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F14-007	“ਕੁੜੀਆਂ ___ ਸਕੂਲ ਖੁੱਲ੍ਹ ਗਿਆ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦਾ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F14-008	“ਕਿਸਾਨ ___ ਮੱਝਾਂ ਚਰ ਰਹੀਆਂ ਹਨ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦੀਆਂ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F14-009	“ਭਰਾ ___ ਘੜੀ ਰੁਕ ਗਈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦੀ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F14-010	“ਮਾਂ ___ ਝੋਲਾ ਭਾਰੀ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦਾ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F14-011	“ਰੁੱਖ ___ ਟਾਹਣੀਆਂ ਝੁਕ ਗਈਆਂ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦੀਆਂ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F14-012	“ਚਿੜੀ ___ ਖੰਭ ਭਿੱਜ ਗਏ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦੇ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F14-013	“ਮਿਸਤਰੀ ___ ਉਂਗਲਾਂ ਉੱਤੇ ਰੰਗ ਲੱਗਾ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦੀਆਂ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F14-014	“ਮਾਸੀ ___ ਦੋ ਪੁੱਤਰ ਖੇਡ ਰਹੇ ਹਨ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦੇ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F14-015	“ਮੁੰਡੇ ___ ਪਤੰਗ ਕੱਟੀ ਗਈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦੀ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F14-016	“ਭੈਣਾਂ ___ ਕਮਰਾ ਸਾਫ਼ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸੰਬੰਧਕ ਚੁਣੋ।	ਦਾ	ਸੰਬੰਧਕ ਦਾ ਮੇਲ	S,G	editorial context + rule	pending
+CP007-F15-001	“ਸਾਵਧਾਨ! ਅੱਗੇ ਡੂੰਘਾ ਟੋਆ ਹੈ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਚੇਤਾਵਨੀ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F15-002	“ਵਾਹ! ਕਿੰਨੀ ਸੁਰੀਲੀ ਆਵਾਜ਼ ਹੈ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਪ੍ਰਸ਼ੰਸਾ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F15-003	“ਹਾਏ! ਸਾਰੀ ਫ਼ਸਲ ਗੜਿਆਂ ਨਾਲ ਤਬਾਹ ਹੋ ਗਈ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਦੁੱਖ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F15-004	“ਕਾਸ਼! ਮੈਨੂੰ ਵੀ ਖੇਡਣ ਦਾ ਮੌਕਾ ਮਿਲੇ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਇੱਛਾ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F15-005	“ਸ਼ਾਬਾਸ਼! ਤੂੰ ਔਖਾ ਸਵਾਲ ਹੱਲ ਕਰ ਲਿਆ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਪ੍ਰਸ਼ੰਸਾ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F15-006	“ਕਾਸ਼! ਮੈਂ ਵੀ ਉੱਡ ਸਕਦਾ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਇੱਛਾ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F15-007	“ਖ਼ਬਰਦਾਰ! ਤਾਰ ਨੂੰ ਹੱਥ ਨਾ ਲਾਈਂ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਚੇਤਾਵਨੀ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F15-008	“ਅਫ਼ਸੋਸ! ਸਾਡਾ ਪੁਰਾਣਾ ਸਾਥੀ ਵਿਛੜ ਗਿਆ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਦੁੱਖ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F15-009	“ਹਾਏ! ਮੇਰਾ ਪਿਆਰਾ ਬੂਟਾ ਸੁੱਕ ਗਿਆ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਦੁੱਖ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F15-010	“ਸਾਵਧਾਨ! ਪੁਲ ਉੱਤੇ ਤਿਲਕਣ ਹੈ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਚੇਤਾਵਨੀ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F15-011	“ਕਾਸ਼! ਅੱਜ ਮੀਂਹ ਪੈ ਜਾਵੇ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਇੱਛਾ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F15-012	“ਅਸ਼ਕੇ! ਤੂੰ ਵਾਅਦਾ ਨਿਭਾ ਦਿੱਤਾ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਪ੍ਰਸ਼ੰਸਾ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F15-013	“ਕਾਸ਼! ਅਸੀਂ ਫਿਰ ਇਕੱਠੇ ਹੋ ਸਕੀਏ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਇੱਛਾ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F15-014	“ਅਫ਼ਸੋਸ! ਲਾਇਬ੍ਰੇਰੀ ਦੀਆਂ ਕਿਤਾਬਾਂ ਸੜ ਗਈਆਂ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਦੁੱਖ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F15-015	“ਵਾਹ-ਵਾਹ! ਕਿੰਨੇ ਸੁੰਦਰ ਅੱਖਰ ਲਿਖੇ ਹਨ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਪ੍ਰਸ਼ੰਸਾ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F15-016	“ਖ਼ਬਰਦਾਰ! ਬਿਨਾਂ ਦੇਖੇ ਸੜਕ ਪਾਰ ਨਾ ਕਰੀਂ।” / ਵਿਸਮਿਕ ਕਿਹੜਾ ਭਾਵ ਪ੍ਰਗਟ ਕਰਦਾ ਹੈ?	ਚੇਤਾਵਨੀ	ਵਿਸਮਿਕ ਦਾ ਭਾਵ	V	editorial context + rule	pending
+CP007-F16-001	“ਕਿਸ਼ਤੀ ਨਹੀਂ ਚੱਲੀ ‘ਕਿਉਂਕਿ’ ਦਰਿਆ ਵਿੱਚ ਹੜ੍ਹ ਸੀ।” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਕਾਰਨ ਦੱਸਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F16-002	“ਉਸ ਨੇ ਘੜੀ ਉੱਤੇ ਅਲਾਰਮ ਲਾਇਆ ‘ਤਾਂ ਜੋ’ ਉਹ ਵੇਲੇ ਸਿਰ ਉੱਠ ਸਕੇ।” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਉਦੇਸ਼ ਦੱਸਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F16-003	“ਤੂੰ ਪੈਦਲ ਆਵੇਂਗਾ ‘ਜਾਂ’ ਸਾਈਕਲ ਉੱਤੇ?” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਚੋਣ ਦੇਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F16-004	“ਰਸਤਾ ਲੰਮਾ ਸੀ ‘ਪਰ’ ਅਸੀਂ ਥੱਕੇ ਨਹੀਂ।” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਵਿਰੋਧ ਦਿਖਾਉਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F16-005	“ਤੁਸੀਂ ਨਕਦ ਭੁਗਤਾਨ ਕਰੋਗੇ ‘ਜਾਂ’ ਕਾਰਡ ਰਾਹੀਂ?” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਚੋਣ ਦੇਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F16-006	“ਦੀਵਾ ਛੋਟਾ ਸੀ ‘ਪਰ’ ਸਾਰਾ ਕਮਰਾ ਰੁਸ਼ਨਾ ਗਿਆ।” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਵਿਰੋਧ ਦਿਖਾਉਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F16-007	“ਮੈਚ ਰੱਦ ਹੋਇਆ ‘ਕਿਉਂਕਿ’ ਮੈਦਾਨ ਵਿੱਚ ਪਾਣੀ ਭਰ ਗਿਆ ਸੀ।” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਕਾਰਨ ਦੱਸਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F16-008	“ਮਾਲੀ ਨੇ ਵਾੜ ਲਾਈ ‘ਤਾਂ ਕਿ’ ਪਸ਼ੂ ਅੰਦਰ ਨਾ ਆਉਣ।” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਉਦੇਸ਼ ਦੱਸਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F16-009	“ਬੱਚੀ ਨੇ ਫੁੱਲਾਂ ਨੂੰ ਪਾਣੀ ਦਿੱਤਾ ‘ਤਾਂ ਜੋ’ ਉਹ ਸੁੱਕ ਨਾ ਜਾਣ।” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਉਦੇਸ਼ ਦੱਸਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F16-010	“ਕਮਰਾ ਠੰਢਾ ਸੀ ‘ਕਿਉਂਕਿ’ ਖਿੜਕੀਆਂ ਖੁੱਲ੍ਹੀਆਂ ਸਨ।” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਕਾਰਨ ਦੱਸਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F16-011	“ਹਵਾ ਤੇਜ਼ ਸੀ ‘ਪਰ’ ਪਤੰਗ ਨਹੀਂ ਟੁੱਟੀ।” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਵਿਰੋਧ ਦਿਖਾਉਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F16-012	“ਤੂੰ ਕਹਾਣੀ ਸੁਣੇਂਗਾ ‘ਜਾਂ’ ਕਵਿਤਾ?” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਚੋਣ ਦੇਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F16-013	“ਮੈਂ ਸੁਨੇਹਾ ਭੇਜਿਆ ‘ਪਰ’ ਜਵਾਬ ਨਹੀਂ ਆਇਆ।” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਵਿਰੋਧ ਦਿਖਾਉਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F16-014	“ਅਸੀਂ ਸਵੇਰੇ ਚੱਲੀਏ ‘ਜਾਂ’ ਸ਼ਾਮ ਨੂੰ?” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਚੋਣ ਦੇਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F16-015	“ਅਸੀਂ ਛੱਤ ਉੱਤੇ ਤਰਪਾਲ ਪਾਈ ‘ਤਾਂ ਕਿ’ ਪਾਣੀ ਅੰਦਰ ਨਾ ਆਵੇ।” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਉਦੇਸ਼ ਦੱਸਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F16-016	“ਦੁਕਾਨ ਬੰਦ ਸੀ ‘ਕਿਉਂਕਿ’ ਅੱਜ ਛੁੱਟੀ ਸੀ।” / ਚਿੰਨ੍ਹੇ ਯੋਜਕ ਦਾ ਕੰਮ ਪਛਾਣੋ।	ਕਾਰਨ ਦੱਸਣਾ	ਯੋਜਕ ਦਾ ਕੰਮ	Y	editorial context + rule	pending
+CP007-F17-001	“ਤਰਖਾਣ ਨੇ ‘ਹਥੌੜੇ ਤੋਂ’ ਮੇਖ ਠੋਕੀ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਨਾਲ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F17-002	“ਜਹਾਜ਼ ‘ਹਵਾਈ ਅੱਡੇ ਨੇ’ ਉੱਡਿਆ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਤੋਂ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F17-003	“ਦਾਦਾ ਜੀ ਨੇ ‘ਪੋਤੇ ਨੇ’ ਕਿਤਾਬ ਦਿੱਤੀ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਨੂੰ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F17-004	“‘ਬੱਚੀ ਨਾਲ’ ਆਪਣੀ ਤਸਵੀਰ ਆਪ ਬਣਾਈ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਨੇ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F17-005	“‘ਦਰਜ਼ੀ ਨੂੰ’ ਕਮੀਜ਼ ਆਪ ਸਿਊਂ ਲਈ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਨੇ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F17-006	“ਮਾਂ ਨੇ ‘ਚਾਕੂ ਨੇ’ ਸੇਬ ਕੱਟਿਆ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਨਾਲ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F17-007	“ਮੀਂਹ ਦਾ ਪਾਣੀ ‘ਛੱਤ ਨੇ’ ਹੇਠਾਂ ਡਿੱਗਿਆ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਤੋਂ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F17-008	“ਡਾਕੀਏ ਨੇ ‘ਗੁਆਂਢੀ ਨੇ’ ਚਿੱਠੀ ਫੜਾਈ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਨੂੰ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F17-009	“ਖਿਡਾਰੀ ‘ਮੈਦਾਨ ਨੇ’ ਬਾਹਰ ਆਏ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਤੋਂ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F17-010	“ਕੋਚ ਨੇ ‘ਜੇਤੂ ਨੇ’ ਇਨਾਮ ਦਿੱਤਾ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਨੂੰ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F17-011	“‘ਮਿਸਤਰੀ ਨੂੰ’ ਕੰਧ ਆਪ ਉਸਾਰੀ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਨੇ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F17-012	“ਬੱਚੇ ਨੇ ‘ਬੁਰਸ਼ ਨੇ’ ਦੰਦ ਸਾਫ਼ ਕੀਤੇ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਨਾਲ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F17-013	“ਅਧਿਆਪਕ ਨੇ ‘ਬੱਚਿਆਂ ਨੇ’ ਮਠਿਆਈ ਵੰਡੀ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਨੂੰ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F17-014	“ਪੱਤਾ ‘ਟਾਹਣੀ ਨੇ’ ਟੁੱਟ ਕੇ ਹੇਠਾਂ ਆ ਡਿੱਗਿਆ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਤੋਂ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F17-015	“ਕਿਸਾਨ ਨੇ ‘ਟਰੈਕਟਰ ਨੇ’ ਖੇਤ ਵਾਹਿਆ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਨਾਲ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F17-016	“‘ਕਵੀ ਨੂੰ’ ਕਵਿਤਾ ਆਪ ਲਿਖੀ।” / ਚਿੰਨ੍ਹੇ ਭਾਗ ਵਿੱਚ ਗ਼ਲਤ ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਥਾਂ ਕੀ ਆਵੇਗਾ?	ਨੇ	ਕਾਰਕ-ਚਿੰਨ੍ਹ ਦੀ ਸੋਧ	K	editorial context + rule	pending
+CP007-F18-001	“ਘੜਾ ‘ਵਿਹੜੇ ਵਿੱਚ’ ਪਿਆ ਹੈ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਥਾਂ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-F18-002	“ਅਸੀਂ ‘ਦੁਪਹਿਰ ਤੋਂ’ ਉਡੀਕ ਕਰ ਰਹੇ ਹਾਂ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਸਮਾਂ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-F18-003	“ਮਿਸਤਰੀ ਨੇ ‘ਪੇਚਕਸ ਨਾਲ’ ਪੇਚ ਕੱਸਿਆ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਸਾਧਨ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-F18-004	“ਇਹ ਬੈਗ ‘ਮੇਰੇ ਭਰਾ ਦਾ’ ਹੈ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਮਾਲਕੀ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-F18-005	“ਮੈਂ ‘ਦੂਰਬੀਨ ਨਾਲ’ ਪੰਛੀ ਵੇਖੇ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਸਾਧਨ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-F18-006	“ਇਹ ਜ਼ਮੀਨ ‘ਸਾਡੀ ਮਾਸੀ ਦੀ’ ਹੈ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਮਾਲਕੀ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-F18-007	“ਦੁਕਾਨ ‘ਸ਼ਾਮ ਤੱਕ’ ਖੁੱਲ੍ਹੀ ਰਹੇਗੀ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਸਮਾਂ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-F18-008	“ਬਿੱਲੀ ‘ਮੰਜੇ ਹੇਠਾਂ’ ਬੈਠੀ ਹੈ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਥਾਂ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-F18-009	“ਰੇਲਗੱਡੀ ‘ਸਵੇਰ ਤੋਂ ਪਹਿਲਾਂ’ ਚੱਲੇਗੀ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਸਮਾਂ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-F18-010	“ਚਾਬੀਆਂ ‘ਦਰਾਜ਼ ਵਿੱਚ’ ਹਨ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਥਾਂ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-F18-011	“ਇਹ ਘੜੀ ‘ਮੇਰੇ ਦਾਦੇ ਦੀ’ ਹੈ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਮਾਲਕੀ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-F18-012	“ਉਸ ਨੇ ‘ਤੱਕੜੀ ਨਾਲ’ ਕਣਕ ਤੋਲੀ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਸਾਧਨ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-F18-013	“ਇਹ ਖਿਡੌਣੇ ‘ਮੇਰੀ ਭੈਣ ਦੇ’ ਹਨ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਮਾਲਕੀ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-F18-014	“ਉਸ ਨੇ ‘ਕੈਮਰੇ ਨਾਲ’ ਫ਼ੋਟੋ ਖਿੱਚੀ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਸਾਧਨ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-F18-015	“ਬੱਸ ‘ਸਕੂਲ ਦੇ ਸਾਹਮਣੇ’ ਰੁਕੀ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਥਾਂ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-F18-016	“ਉਹ ‘ਸਰਦੀਆਂ ਵਿੱਚ’ ਆਵੇਗਾ।” / ਚਿੰਨ੍ਹਿਆ ਭਾਗ ਕੀ ਦੱਸਦਾ ਹੈ?	ਸਮਾਂ	ਸੰਬੰਧਕ ਦਾ ਅਰਥ	S,K	editorial context + rule	pending
+CP007-YE001	ਕਿਸਾਨ ਨੇ ਕਣਕ ਅਤੇ ਛੋਲੇ ਬੀਜੇ।	ਅਤੇ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE002	ਉਸ ਨੇ ਕਿਹਾ ਕਿ ਬੱਸ ਲੰਘ ਗਈ ਹੈ।	ਕਿ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE003	ਘੁਮਿਆਰ ਨੇ ਘੜੇ ਤੇ ਸੁਰਾਹੀਆਂ ਬਣਾਈਆਂ।	ਤੇ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE004	ਰੱਸੀ ਟੁੱਟ ਗਈ ਕਿਉਂਕਿ ਭਾਰ ਬਹੁਤ ਜ਼ਿਆਦਾ ਸੀ।	ਕਿਉਂਕਿ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE005	ਤੁਸੀਂ ਕਵਿਤਾ ਸੁਣਾਓਗੇ ਜਾਂ ਕਹਾਣੀ ਪੜ੍ਹੋਗੇ?	ਜਾਂ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE006	ਜਿਹੜਾ ਬੂਟਾ ਸੁੱਕ ਗਿਆ ਸੀ, ਉਹ ਮੁੜ ਹਰਾ ਹੋ ਗਿਆ।	ਜਿਹੜਾ ਉਹ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE007	ਤੁਸੀਂ ਚਾਹ ਲਓਗੇ ਕਿ ਕੌਫ਼ੀ?	ਕਿ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE008	ਜਿਵੇਂ ਮਾਂ ਨੇ ਸਮਝਾਇਆ, ਤਿਵੇਂ ਧੀ ਨੇ ਕਢਾਈ ਕੀਤੀ।	ਜਿਵੇਂ ਤਿਵੇਂ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE009	ਚਿੱਠੀ ਆ ਗਈ ਪਰ ਲਿਫ਼ਾਫ਼ਾ ਖਾਲੀ ਸੀ।	ਪਰ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE010	ਭਾਵੇਂ ਹਨੇਰਾ ਹੋ ਗਿਆ ਸੀ, ਤਾਂ ਵੀ ਖੇਡ ਜਾਰੀ ਰਹੀ।	ਭਾਵੇਂ ਤਾਂ ਵੀ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE011	ਪੁਲ ਬਣ ਗਿਆ ਪਰੰਤੂ ਰਸਤਾ ਅਜੇ ਬੰਦ ਹੈ।	ਪਰੰਤੂ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE012	ਜੇ ਦਰਿਆ ਚੜ੍ਹਿਆ ਤਾਂ ਬੇੜੀ ਨਹੀਂ ਚੱਲੇਗੀ।	ਜੇ ਤਾਂ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE013	ਤਾਂਬਾ ਅਤੇ ਪਿੱਤਲ ਚੰਗੀ ਤਰ੍ਹਾਂ ਮਾਂਜੋ।	ਅਤੇ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE014	ਸਭ ਨੂੰ ਪਤਾ ਸੀ ਕਿ ਖੂਹ ਸੁੱਕ ਗਿਆ ਹੈ।	ਕਿ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE015	ਦਾਦੀ ਸੂਤ ਕੱਤਦੀ ਸੀ ਤੇ ਮਾਂ ਖੇਸ ਬੁਣਦੀ ਸੀ।	ਤੇ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE016	ਚਰਖਾ ਰੁਕ ਗਿਆ ਕਿਉਂਜੋ ਤੰਦ ਟੁੱਟ ਗਈ ਸੀ।	ਕਿਉਂਜੋ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE017	ਬੀਜ ਕਿਆਰੀ ਵਿੱਚ ਬੀਜੀਏ ਜਾਂ ਗਮਲੇ ਵਿੱਚ?	ਜਾਂ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE018	ਜੋ ਤੂੰ ਆਪ ਵੇਖਿਆ, ਸੋ ਸਾਨੂੰ ਦੱਸ।	ਜੋ ਸੋ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE019	ਮੇਲੇ ਵਿੱਚ ਕੁਸ਼ਤੀ ਪਹਿਲਾਂ ਹੋਵੇਗੀ ਕਿ ਕਬੱਡੀ?	ਕਿ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE020	ਜਿੰਨਾ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ, ਉੱਨਾ ਭਾਂਡੇ ਵਿੱਚ ਪਾ ਲਓ।	ਜਿੰਨਾ ਉੱਨਾ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE021	ਆਵਾਜ਼ ਸਾਫ਼ ਸੀ ਪਰ ਤਸਵੀਰ ਧੁੰਦਲੀ ਸੀ।	ਪਰ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE022	ਮਾਲੀ ਨੇ ਵਾੜ ਲਾਈ ਤਾਂ ਕਿ ਪਸ਼ੂ ਅੰਦਰ ਨਾ ਵੜਨ।	ਤਾਂ ਕਿ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE023	ਮੈਂ ਬੂਹਾ ਖੜਕਾਇਆ ਪਰੰਤੂ ਕਿਸੇ ਨੇ ਜਵਾਬ ਨਾ ਦਿੱਤਾ।	ਪਰੰਤੂ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE024	ਜਦ ਘੰਟੀ ਵੱਜੀ, ਤਦ ਬੱਚੇ ਬਾਹਰ ਆਏ।	ਜਦ ਤਦ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE025	ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਪੁਰਾਣੇ ਸਿੱਕੇ ਅਤੇ ਹੱਥਲਿਖਤ ਪੋਥੀਆਂ ਹਨ।	ਅਤੇ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE026	ਮੈਨੂੰ ਯਕੀਨ ਹੈ ਕਿ ਫ਼ਸਲ ਚੰਗੀ ਹੋਵੇਗੀ।	ਕਿ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE027	ਚੁੱਲ੍ਹੇ ਦੀ ਅੱਗ ਬੁਝੀ ਤੇ ਰਸੋਈ ਠੰਢੀ ਹੋ ਗਈ।	ਤੇ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE028	ਮੈਦਾਨ ਖਾਲੀ ਸੀ ਕਿਉਂਕਿ ਅੱਜ ਛੁੱਟੀ ਸੀ।	ਕਿਉਂਕਿ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE029	ਬੇਨਤੀ ਲਿਖ ਕੇ ਦਿਓ ਜਾਂ ਆਪ ਦਫ਼ਤਰ ਆਓ।	ਜਾਂ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE030	ਜਿਹੜਾ ਖਿਡਾਰੀ ਪਹਿਲਾਂ ਪਹੁੰਚਿਆ, ਉਹ ਸਾਡੀ ਟੀਮ ਦਾ ਸੀ।	ਜਿਹੜਾ ਉਹ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE031	ਇਹ ਚਿੱਤਰ ਤੂੰ ਬਣਾਇਆ ਕਿ ਤੇਰੀ ਭੈਣ ਨੇ?	ਕਿ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE032	ਜਿਵੇਂ ਉਸਤਾਦ ਨੇ ਰਾਗ ਗਾਇਆ, ਤਿਵੇਂ ਸ਼ਾਗਿਰਦ ਨੇ ਦੁਹਰਾਇਆ।	ਜਿਵੇਂ ਤਿਵੇਂ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE033	ਘੜੀ ਚੱਲਦੀ ਹੈ ਪਰ ਸਮਾਂ ਗ਼ਲਤ ਦੱਸਦੀ ਹੈ।	ਪਰ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE034	ਭਾਵੇਂ ਸਫ਼ਰ ਬਹੁਤ ਲੰਮਾ ਸੀ, ਤਾਂ ਵੀ ਬੱਚੇ ਨਹੀਂ ਥੱਕੇ।	ਭਾਵੇਂ ਤਾਂ ਵੀ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE035	ਸੂਚੀ ਲੰਮੀ ਸੀ ਪਰੰਤੂ ਮੇਰਾ ਨਾਂ ਨਹੀਂ ਸੀ।	ਪਰੰਤੂ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE036	ਜੇਕਰ ਰਸੀਦ ਮਿਲ ਗਈ ਤਾਂ ਪੈਸੇ ਵਾਪਸ ਮਿਲ ਜਾਣਗੇ।	ਜੇਕਰ ਤਾਂ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE037	ਚੌਕੀਦਾਰ ਨੇ ਤਾਲਾ ਖੋਲ੍ਹਿਆ ਅਤੇ ਮਜ਼ਦੂਰ ਅੰਦਰ ਗਏ।	ਅਤੇ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE038	ਕਿਸਾਨ ਨੇ ਵੇਖਿਆ ਕਿ ਖਾਲ ਵਿੱਚ ਪਾਣੀ ਨਹੀਂ ਸੀ।	ਕਿ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE039	ਤਾਜ਼ੀਆਂ ਸਬਜ਼ੀਆਂ ਤੇ ਪੱਕੇ ਫਲ ਵੱਖਰੇ ਰੱਖੋ।	ਤੇ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE040	ਦਰਜ਼ੀ ਨੇ ਸੂਈ ਬਦਲੀ ਕਿਉਂਜੋ ਉਸ ਦੀ ਨੋਕ ਟੁੱਟ ਗਈ ਸੀ।	ਕਿਉਂਜੋ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE041	ਸਫ਼ਰ ਅੱਜ ਸ਼ੁਰੂ ਕਰੀਏ ਜਾਂ ਭਲਕੇ?	ਜਾਂ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE042	ਜੋ ਵਾਅਦਾ ਕੀਤਾ ਹੈ, ਸੋ ਪੂਰਾ ਕਰੋ।	ਜੋ ਸੋ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE043	ਤੈਨੂੰ ਲਾਲ ਪੱਗ ਪਸੰਦ ਹੈ ਕਿ ਨੀਲੀ?	ਕਿ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE044	ਜਿੰਨਾ ਅਭਿਆਸ ਵਧਿਆ, ਉੱਨਾ ਖੇਡ ਵਿੱਚ ਸੁਧਾਰ ਆਇਆ।	ਜਿੰਨਾ ਉੱਨਾ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE045	ਬੱਦਲ ਗਰਜੇ ਪਰ ਮੀਂਹ ਨਾ ਪਿਆ।	ਪਰ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE046	ਉਸ ਨੇ ਖਿੜਕੀ ਖੋਲ੍ਹੀ ਤਾਂ ਜੋ ਕਮਰੇ ਵਿੱਚ ਰੌਸ਼ਨੀ ਆਵੇ।	ਤਾਂ ਜੋ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE047	ਕਮਰੇ ਵਿੱਚ ਧੁੱਪ ਆਉਂਦੀ ਹੈ ਪਰੰਤੂ ਹਵਾ ਨਹੀਂ ਆਉਂਦੀ।	ਪਰੰਤੂ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE048	ਜਿੱਥੇ ਪਹਿਲਾਂ ਛੱਪੜ ਸੀ, ਉੱਥੇ ਹੁਣ ਬਾਗ਼ ਹੈ।	ਜਿੱਥੇ ਉੱਥੇ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE049	ਬੱਚਿਆਂ ਨੇ ਰੰਗੀਨ ਅਤੇ ਸੁੰਦਰ ਪਤੰਗਾਂ ਬਣਾਈਆਂ।	ਅਤੇ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE050	ਅਧਿਆਪਕ ਨੇ ਦੱਸਿਆ ਕਿ ਪਾਠ ਬਦਲ ਗਿਆ ਹੈ।	ਕਿ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE051	ਉਸ ਨੇ ਹਿਸਾਬ ਜੋੜਿਆ ਤੇ ਰਕਮ ਲਿਖ ਲਈ।	ਤੇ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE052	ਕੰਧ ਢਹਿ ਗਈ ਕਿਉਂਕਿ ਨੀਂਹ ਕਮਜ਼ੋਰ ਸੀ।	ਕਿਉਂਕਿ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE053	ਪੈਸੇ ਨਕਦ ਦਿਓਗੇ ਜਾਂ ਚੈੱਕ ਰਾਹੀਂ?	ਜਾਂ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE054	ਜਿਹੜਾ ਕੱਪੜਾ ਕੱਲ੍ਹ ਰੰਗਿਆ ਸੀ, ਉਹ ਅੱਜ ਸੁੱਕ ਗਿਆ ਹੈ।	ਜਿਹੜਾ ਉਹ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE055	ਅਸੀਂ ਨਹਿਰ ਵਾਲੇ ਰਾਹ ਜਾਈਏ ਕਿ ਪਿੰਡ ਵਾਲੇ ਰਾਹ?	ਕਿ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE056	ਜਿਵੇਂ ਨਕਸ਼ੇ ਵਿੱਚ ਦਿਖਾਇਆ ਹੈ, ਤਿਵੇਂ ਕੰਧ ਬਣਾਓ।	ਜਿਵੇਂ ਤਿਵੇਂ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE057	ਘੜਾ ਭਰਿਆ ਹੋਇਆ ਸੀ ਪਰ ਪਾਣੀ ਗਰਮ ਸੀ।	ਪਰ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE058	ਭਾਵੇਂ ਉਸ ਕੋਲ ਪੂਰਾ ਸਮਾਂ ਸੀ, ਤਾਂ ਵੀ ਉਹ ਕੰਮ ਮੁਕਾ ਨਾ ਸਕੀ।	ਭਾਵੇਂ ਤਾਂ ਵੀ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE059	ਮੁਕਾਬਲਾ ਮੁੱਕ ਗਿਆ ਪਰੰਤੂ ਫ਼ੈਸਲਾ ਅਜੇ ਬਾਕੀ ਹੈ।	ਪਰੰਤੂ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE060	ਜੇ ਤੁਸੀਂ ਸਹਿਮਤ ਹੋ ਤਾਂ ਇੱਥੇ ਦਸਤਖ਼ਤ ਕਰੋ।	ਜੇ ਤਾਂ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE061	ਪੰਛੀ ਵਾਪਸ ਆ ਗਏ ਅਤੇ ਆਲ੍ਹਣੇ ਫਿਰ ਆਬਾਦ ਹੋ ਗਏ।	ਅਤੇ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE062	ਖ਼ਬਰ ਆਈ ਕਿ ਰੇਲ ਗੱਡੀ ਰੱਦ ਹੋ ਗਈ ਹੈ।	ਕਿ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE063	ਦੁਕਾਨ ਤੋਂ ਧਾਗਾ ਤੇ ਸੂਈ ਲਿਆਈਂ।	ਤੇ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE064	ਉਹ ਹੌਲੀ ਬੋਲਿਆ ਕਿਉਂਜੋ ਬੱਚਾ ਸੁੱਤਾ ਪਿਆ ਸੀ।	ਕਿਉਂਜੋ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE065	ਤੂੰ ਖੱਬੇ ਪਾਸੇ ਬੈਠੇਂਗਾ ਜਾਂ ਸੱਜੇ ਪਾਸੇ?	ਜਾਂ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE066	ਜੋ ਕਿਤਾਬ ਵਿੱਚ ਲਿਖਿਆ ਹੈ, ਸੋ ਧਿਆਨ ਨਾਲ ਪੜ੍ਹੋ।	ਜੋ ਸੋ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE067	ਤੁਸੀਂ ਰੋਟੀ ਖਾਓਗੇ ਕਿ ਚੌਲ?	ਕਿ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE068	ਜਿੰਨਾ ਗੁੜ ਪਾਓਗੇ, ਉੱਨਾ ਮਿੱਠਾ ਸ਼ਰਬਤ ਬਣੇਗਾ।	ਜਿੰਨਾ ਉੱਨਾ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE069	ਉਹ ਉਮਰ ਵਿੱਚ ਛੋਟੀ ਹੈ ਪਰ ਤਜਰਬੇ ਵਿੱਚ ਅੱਗੇ ਹੈ।	ਪਰ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE070	ਕਾਰੀਗਰ ਨੇ ਲੱਕੜ ਸੁਕਾਈ ਤਾਂ ਕਿ ਬੂਹਾ ਟੇਢਾ ਨਾ ਹੋਵੇ।	ਤਾਂ ਕਿ / ADHIN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE071	ਕਿਤਾਬ ਛਪ ਗਈ ਪਰੰਤੂ ਦੁਕਾਨਾਂ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚੀ।	ਪਰੰਤੂ / SAMAN	YOJAK	Y	authored / functional rule	review pending
+CP007-YE072	ਜੋ ਬੀਜ ਤੂੰ ਭੇਜੇ ਸਨ, ਉਹ ਸਾਰੇ ਪੁੰਗਰ ਪਏ।	ਜੋ ਉਹ / ADHIN	YOJAK	Y	authored / functional rule	review pending

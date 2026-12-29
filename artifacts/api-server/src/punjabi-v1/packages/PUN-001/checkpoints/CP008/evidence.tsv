@@ -1,0 +1,1379 @@
+id	target	skill	answer or analysis	sources	evidence	decision
+AFX-R001	ਅਣ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R002	ਅਧ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R003	ਅਧਿ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R004	ਅਨੁ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R005	ਅਪ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R006	ਅਭਿ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R007	ਅੰਤਰ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R008	ਉਤ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R009	ਉਪ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R010	ਕਮ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R011	ਕੁ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R012	ਖ਼ੁਸ਼	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R013	ਗ਼ੈਰ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R014	ਚੌ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R015	ਤ੍ਰਿ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R016	ਦਰ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R017	ਦੁ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R018	ਦੁਰ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R019	ਨਾ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R020	ਨਿਰ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R021	ਪਰ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R022	ਪੇਸ਼	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R023	ਪ੍ਰਤਿ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R024	ਬਦ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R025	ਬਹੁ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R026	ਬਾ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R027	ਬੇ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R028	ਮਹਾ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R029	ਲਾ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R030	ਵਿ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R031	ਸਰ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R032	ਸਵੈ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R033	ਸਹਿ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R034	ਸੁ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R035	ਹਮ	AFFIX PREFIX	PREFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-E036	ਪੜ	AFFIX PREFIX	PREFIX	G	editorial / rule screen	REVIEW_PENDING
+AFX-R037	ਆਈ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R038	ਆਲੂ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R039	ਕਸ਼	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R040	ਕਾਰ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R041	ਖ਼ਾਨਾ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R042	ਖ਼ੋਰ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R043	ਗਾਰ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R044	ਗੀਰ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R045	ਚੀ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R046	ਜ਼ਾਦਾ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R047	ਤਵ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R048	ਤਾ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R049	ਦਾਨ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R050	ਦਾਨੀ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R051	ਦਾਰ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R052	ਨਾਕ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R053	ਪਣ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R054	ਪਨ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R055	ਪਸੰਦ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R056	ਪੁਣਾ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R057	ਪੂਰਵਕ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R058	ਪੋਸ਼	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R059	ਬਾਜ਼	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R060	ਬੰਦ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R061	ਮੰਦ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-E062	ਆਵਟ	AFFIX SUFFIX	SUFFIX	G	editorial / rule screen	REVIEW_PENDING
+AFX-R063	ਵਾਨ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R064	ਵਾਲਾ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R065	ਸਤਾਨ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R066	ਸ਼ਾਲੀ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R067	ਸਾਰ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R068	ਹਾਰ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+AFX-R069	ਹੀਣ	AFFIX SUFFIX	SUFFIX	G	inherited / rule screen	REVIEW_PENDING
+WRD-R001	ਉਤਸ਼ਾਹ	WORD PREFIX	ਉਤ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R002	ਉਤਕ੍ਰਿਸ਼ਟ	WORD PREFIX	ਉਤ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R003	ਉਤਪਤੀ	WORD PREFIX	ਉਤ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R004	ਉਤਪਾਦਨ	WORD PREFIX	ਉਤ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R005	ਉਪ-ਕੁਲਪਤੀ	WORD PREFIX	ਉਪ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R007	ਉਪ-ਪ੍ਰਧਾਨ	WORD PREFIX	ਉਪ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R008	ਉਪ-ਬੋਲੀ	WORD PREFIX	ਉਪ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R009	ਉਪ-ਮੰਤਰੀ	WORD PREFIX	ਉਪ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R010	ਉਪ-ਮੁਖੀ	WORD PREFIX	ਉਪ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R011	ਉਪਨਾਮ	WORD PREFIX	ਉਪ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R012	ਅਣਹੋਣੀ	WORD PREFIX	ਅਣ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R013	ਅਣਗਹਿਲੀ	WORD PREFIX	ਅਣ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R014	ਅਣਜਾਣ	WORD PREFIX	ਅਣ	G+P	inherited / rule screen	REVIEW_PENDING
+WRD-R015	ਅਣਡਿੱਠ	WORD PREFIX	ਅਣ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R016	ਅਣਥੱਕ	WORD PREFIX	ਅਣ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R017	ਅੰਤਰਾਤਮਾ	WORD PREFIX	ਅੰਤਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R018	ਅੰਤਰਜਾਤੀ	WORD PREFIX	ਅੰਤਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R019	ਅੰਤਰਧਿਆਨ	WORD PREFIX	ਅੰਤਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R020	ਅੰਤਰਮੁਖੀ	WORD PREFIX	ਅੰਤਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R021	ਅੰਤਰਰਾਸ਼ਟਰੀ	WORD PREFIX	ਅੰਤਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R022	ਅੰਤਰਰਾਜੀ	WORD PREFIX	ਅੰਤਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R023	ਅਧਕਚਰਾ	WORD PREFIX	ਅਧ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R024	ਅਧਖੜ	WORD PREFIX	ਅਧ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R025	ਅਧਪੱਕਾ	WORD PREFIX	ਅਧ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R026	ਅਧਮੋਇਆ	WORD PREFIX	ਅਧ	G	inherited / rule screen	REVIEW_PENDING
+WRD-E027	ਬੇਸਹਾਰਾ	WORD PREFIX	ਬੇ	G+L2	editorial / rule screen	REVIEW_PENDING
+WRD-R028	ਅਧਿਕਾਰ	WORD PREFIX	ਅਧਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R029	ਅਧਿਕਾਰੀ	WORD PREFIX	ਅਧਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R030	ਅਧਿਨਿਯਮ	WORD PREFIX	ਅਧਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R031	ਅਧਿਵੇਸ਼ਨ	WORD PREFIX	ਅਧਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R032	ਅਨੁਸਾਰ	WORD PREFIX	ਅਨੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R033	ਅਨੁਕੂਲ	WORD PREFIX	ਅਨੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R034	ਅਨੁਵਾਦ	WORD PREFIX	ਅਨੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R035	ਅਪਸ਼ਗਨ	WORD PREFIX	ਅਪ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R036	ਅਪਸ਼ਬਦ	WORD PREFIX	ਅਪ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R037	ਅਪਜਸ	WORD PREFIX	ਅਪ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R038	ਅਪਮਾਨ	WORD PREFIX	ਅਪ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R039	ਅਭਿਨੰਦਨ	WORD PREFIX	ਅਭਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R040	ਅਭਿਮਾਨ	WORD PREFIX	ਅਭਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R041	ਅਭਿਯਾਨ	WORD PREFIX	ਅਭਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R042	ਸਹਿ-ਅਧਿਆਪਕ	WORD PREFIX	ਸਹਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R043	ਸਹਿ-ਲੇਖਕ	WORD PREFIX	ਸਹਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R044	ਸਹਿਕਰਮੀ	WORD PREFIX	ਸਹਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R045	ਸਹਿਚਾਰ	WORD PREFIX	ਸਹਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R046	ਸਹਿਪਾਠੀ	WORD PREFIX	ਸਹਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R047	ਸਹਿਮਤੀ	WORD PREFIX	ਸਹਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R048	ਸਹਿਯੋਗ	WORD PREFIX	ਸਹਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R049	ਸਹਿਯੋਗੀ	WORD PREFIX	ਸਹਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R050	ਸਰਤਾਜ	WORD PREFIX	ਸਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R051	ਸਰਦਾਰ	WORD PREFIX	ਸਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R052	ਸਰਪੰਚ	WORD PREFIX	ਸਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R053	ਸਰਪ੍ਰਸਤ	WORD PREFIX	ਸਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R054	ਸਵੈਇੱਛਾ	WORD PREFIX	ਸਵੈ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R055	ਸਵੈਸੇਵਕ	WORD PREFIX	ਸਵੈ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R056	ਸਵੈਚਾਲਕ	WORD PREFIX	ਸਵੈ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R057	ਸਵੈਜੀਵਨੀ	WORD PREFIX	ਸਵੈ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R058	ਸਵੈਮਾਣ	WORD PREFIX	ਸਵੈ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R059	ਸਵੈਰੋਜ਼ਗਾਰ	WORD PREFIX	ਸਵੈ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R060	ਸਵੈਵਿਸ਼ਵਾਸ	WORD PREFIX	ਸਵੈ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R061	ਸੁਗੰਧ	WORD PREFIX	ਸੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R062	ਸੁਚੱਜਾ	WORD PREFIX	ਸੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R063	ਸੁਪੁੱਤਰ	WORD PREFIX	ਸੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R064	ਸੁਯੋਗ	WORD PREFIX	ਸੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R065	ਸੁਲੇਖ	WORD PREFIX	ਸੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R066	ਹਮਉਮਰ	WORD PREFIX	ਹਮ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R067	ਹਮਸਫ਼ਰ	WORD PREFIX	ਹਮ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R068	ਹਮਖ਼ਿਆਲ	WORD PREFIX	ਹਮ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R069	ਹਮਜੋਲੀ	WORD PREFIX	ਹਮ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R070	ਹਮਦਰਦ	WORD PREFIX	ਹਮ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R071	ਹਮਰਾਜ਼	WORD PREFIX	ਹਮ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R072	ਹਮਵਤਨ	WORD PREFIX	ਹਮ	G	inherited / rule screen	REVIEW_PENDING
+WRD-E073	ਪੜਦਾਦਾ	WORD PREFIX	ਪੜ	G+K+P	editorial / rule screen	REVIEW_PENDING
+WRD-E074	ਪੜਦਾਦੀ	WORD PREFIX	ਪੜ	G+K	editorial / rule screen	REVIEW_PENDING
+WRD-E075	ਪੜਨਾਨਾ	WORD PREFIX	ਪੜ	G+K	editorial / rule screen	REVIEW_PENDING
+WRD-E076	ਪੜਨਾਨੀ	WORD PREFIX	ਪੜ	G+K	editorial / rule screen	REVIEW_PENDING
+WRD-E077	ਪੜਦੋਹਤਾ	WORD PREFIX	ਪੜ	G+K	editorial / rule screen	REVIEW_PENDING
+WRD-E078	ਪੜਦੋਹਤੀ	WORD PREFIX	ਪੜ	G+K	editorial / rule screen	REVIEW_PENDING
+WRD-E079	ਪੜਪੋਤਾ	WORD PREFIX	ਪੜ	G+K	editorial / rule screen	REVIEW_PENDING
+WRD-R080	ਕਮਅਕਲ	WORD PREFIX	ਕਮ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R082	ਕਮਖ਼ਰਚ	WORD PREFIX	ਕਮ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R083	ਕਮਜ਼ੋਰ	WORD PREFIX	ਕਮ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R084	ਕਮਦਿਲ	WORD PREFIX	ਕਮ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R086	ਕਮਬਖ਼ਤ	WORD PREFIX	ਕਮ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R087	ਕੁਸੰਗ	WORD PREFIX	ਕੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R088	ਕੁਕਰਮ	WORD PREFIX	ਕੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R089	ਕੁਢੰਗ	WORD PREFIX	ਕੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R090	ਕੁਪੁੱਤਰ	WORD PREFIX	ਕੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R091	ਕੁਰੀਤੀ	WORD PREFIX	ਕੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R092	ਖ਼ੁਸ਼ਹਾਲ	WORD PREFIX	ਖ਼ੁਸ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R093	ਖ਼ੁਸ਼ਕਿਸਮਤ	WORD PREFIX	ਖ਼ੁਸ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R094	ਖ਼ੁਸ਼ਖ਼ਬਰੀ	WORD PREFIX	ਖ਼ੁਸ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R095	ਖ਼ੁਸ਼ਦਿਲ	WORD PREFIX	ਖ਼ੁਸ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R096	ਖ਼ੁਸ਼ਨਸੀਬ	WORD PREFIX	ਖ਼ੁਸ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R097	ਗ਼ੈਰਸਰਕਾਰੀ	WORD PREFIX	ਗ਼ੈਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R098	ਗ਼ੈਰਹਾਜ਼ਰ	WORD PREFIX	ਗ਼ੈਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R099	ਗ਼ੈਰਕਾਨੂੰਨੀ	WORD PREFIX	ਗ਼ੈਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R100	ਗ਼ੈਰਜ਼ਰੂਰੀ	WORD PREFIX	ਗ਼ੈਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R103	ਗ਼ੈਰਮੁਲਕੀ	WORD PREFIX	ਗ਼ੈਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R104	ਗ਼ੈਰਵਾਜਬ	WORD PREFIX	ਗ਼ੈਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R105	ਚੌਗਿਰਦਾ	WORD PREFIX	ਚੌ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R106	ਚੌਪਾਇਆ	WORD PREFIX	ਚੌ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R107	ਚੌਮੁਖੀ	WORD PREFIX	ਚੌ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R108	ਚੌਰਾਹਾ	WORD PREFIX	ਚੌ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R109	ਤ੍ਰਿਕਾਲ	WORD PREFIX	ਤ੍ਰਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R110	ਤ੍ਰਿਕੋਣ	WORD PREFIX	ਤ੍ਰਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R111	ਤ੍ਰਿਭੁਜ	WORD PREFIX	ਤ੍ਰਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R112	ਤ੍ਰਿਲੋਕ	WORD PREFIX	ਤ੍ਰਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R113	ਤ੍ਰਿਵੇਣੀ	WORD PREFIX	ਤ੍ਰਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R114	ਦਰਅਸਲ	WORD PREFIX	ਦਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R115	ਦਰਕਿਨਾਰ	WORD PREFIX	ਦਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R116	ਦਰਪੇਸ਼	WORD PREFIX	ਦਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R117	ਦਰਮਿਆਨ	WORD PREFIX	ਦਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R118	ਦੁਭਾਸ਼ੀਆ	WORD PREFIX	ਦੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R119	ਦੁਮੰਜ਼ਿਲਾ	WORD PREFIX	ਦੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R120	ਦੁਰੰਗੀ	WORD PREFIX	ਦੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R121	ਦੁਰਾਹਾ	WORD PREFIX	ਦੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R122	ਦੁਰਗੰਧ	WORD PREFIX	ਦੁਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R123	ਦੁਰਘਟਨਾ	WORD PREFIX	ਦੁਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R124	ਦੁਰਦਸ਼ਾ	WORD PREFIX	ਦੁਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R125	ਦੁਰਭਾਗ	WORD PREFIX	ਦੁਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R126	ਦੁਰਲੱਭ	WORD PREFIX	ਦੁਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R127	ਦੁਰਵਿਹਾਰ	WORD PREFIX	ਦੁਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R128	ਦੁਰਾਚਾਰ	WORD PREFIX	ਦੁਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R129	ਨਾਉਮੀਦ	WORD PREFIX	ਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R130	ਨਾਕਾਮ	WORD PREFIX	ਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R131	ਨਾਕਾਮਯਾਬ	WORD PREFIX	ਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R132	ਨਾਬਾਲਗ	WORD PREFIX	ਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-E133	ਨਾਸਮਝ	WORD PREFIX	ਨਾ	G	editorial / rule screen	REVIEW_PENDING
+WRD-R134	ਨਾਮਨਜ਼ੂਰ	WORD PREFIX	ਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R135	ਨਾਵਾਕਫ਼	WORD PREFIX	ਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R136	ਨਿਰਜਲ	WORD PREFIX	ਨਿਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R137	ਨਿਰਦਈ	WORD PREFIX	ਨਿਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R138	ਨਿਰਦੋਸ਼	WORD PREFIX	ਨਿਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R139	ਨਿਰਭੈ	WORD PREFIX	ਨਿਰ	G+N	inherited / rule screen	REVIEW_PENDING
+WRD-R140	ਨਿਰਮਲ	WORD PREFIX	ਨਿਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R141	ਪਰਉਪਕਾਰ	WORD PREFIX	ਪਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-E142	ਪਰਦੇਸੀ	WORD PREFIX	ਪਰ	G	editorial / rule screen	REVIEW_PENDING
+WRD-R143	ਪਰਜੀਵੀ	WORD PREFIX	ਪਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-E144	ਪੜਪੋਤੀ	WORD PREFIX	ਪੜ	G+K	editorial / rule screen	REVIEW_PENDING
+WRD-E145	ਪਰਧਨ	WORD PREFIX	ਪਰ	G+L1	editorial / rule screen	REVIEW_PENDING
+WRD-R146	ਪਰਦੇਸ	WORD PREFIX	ਪਰ	G+L1	inherited / rule screen	REVIEW_PENDING
+WRD-R147	ਪਰਪੋਤਾ	WORD PREFIX	ਪਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R148	ਪਰਲੋਕ	WORD PREFIX	ਪਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R149	ਪੇਸ਼ਕਸ਼	WORD PREFIX	ਪੇਸ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R150	ਪੇਸ਼ਕਦਮੀ	WORD PREFIX	ਪੇਸ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R151	ਪੇਸ਼ਕਾਰ	WORD PREFIX	ਪੇਸ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R152	ਪੇਸ਼ਬੰਦੀ	WORD PREFIX	ਪੇਸ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R153	ਪੇਸ਼ੀਨਗੋਈ	WORD PREFIX	ਪੇਸ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R154	ਪ੍ਰਤਿਉੱਤਰ	WORD PREFIX	ਪ੍ਰਤਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R155	ਪ੍ਰਤਿਕੂਲ	WORD PREFIX	ਪ੍ਰਤਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R156	ਪ੍ਰਤਿਦਿਨ	WORD PREFIX	ਪ੍ਰਤਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R157	ਪ੍ਰਤਿਧੁਨੀ	WORD PREFIX	ਪ੍ਰਤਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R158	ਪ੍ਰਤਿਵਾਦੀ	WORD PREFIX	ਪ੍ਰਤਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R159	ਬਹੁਕੌਮੀ	WORD PREFIX	ਬਹੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R160	ਬਹੁਪੱਖੀ	WORD PREFIX	ਬਹੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R161	ਬਹੁਭਾਸ਼ੀ	WORD PREFIX	ਬਹੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R162	ਬਹੁਮੰਜ਼ਿਲੀ	WORD PREFIX	ਬਹੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R163	ਬਹੁਮਤ	WORD PREFIX	ਬਹੁ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R164	ਬਦਸ਼ਕਲ	WORD PREFIX	ਬਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R165	ਬਦਸਲੂਕ	WORD PREFIX	ਬਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R166	ਬਦਸੂਰਤ	WORD PREFIX	ਬਦ	G+L2	inherited / rule screen	REVIEW_PENDING
+WRD-R167	ਬਦਹਜ਼ਮੀ	WORD PREFIX	ਬਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R168	ਬਦਕਿਸਮਤ	WORD PREFIX	ਬਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R169	ਬਦਚਲਣ	WORD PREFIX	ਬਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R170	ਬਦਨਾਮ	WORD PREFIX	ਬਦ	G+L2	inherited / rule screen	REVIEW_PENDING
+WRD-R171	ਬਦਬੂ	WORD PREFIX	ਬਦ	G+L2	inherited / rule screen	REVIEW_PENDING
+WRD-R172	ਬਦਮਾਸ਼	WORD PREFIX	ਬਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R173	ਬਾਅਦਬ	WORD PREFIX	ਬਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R174	ਬਾਇੱਜ਼ਤ	WORD PREFIX	ਬਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R175	ਬਾਸ਼ਊਰ	WORD PREFIX	ਬਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R176	ਬਾਹੋਸ਼	WORD PREFIX	ਬਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R177	ਬਾਕਾਇਦਾ	WORD PREFIX	ਬਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R178	ਬੇਅਕਲ	WORD PREFIX	ਬੇ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R179	ਬੇਈਮਾਨ	WORD PREFIX	ਬੇ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R180	ਬੇਸ਼ਰਮ	WORD PREFIX	ਬੇ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R181	ਬੇਕਸੂਰ	WORD PREFIX	ਬੇ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R182	ਬੇਘਰ	WORD PREFIX	ਬੇ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R183	ਬੇਰੁਜ਼ਗਾਰ	WORD PREFIX	ਬੇ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R184	ਮਹਾਸਭਾ	WORD PREFIX	ਮਹਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R185	ਮਹਾਸਾਗਰ	WORD PREFIX	ਮਹਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R186	ਮਹਾਕਾਵਿ	WORD PREFIX	ਮਹਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-E187	ਮਹਾਦੀਪ	WORD PREFIX	ਮਹਾ	G	editorial / rule screen	REVIEW_PENDING
+WRD-E188	ਬਹੁਕੋਣ	WORD PREFIX	ਬਹੁ	G	editorial / rule screen	REVIEW_PENDING
+WRD-R189	ਮਹਾਪੁਰਖ	WORD PREFIX	ਮਹਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-E190	ਮਹਾਰਾਣੀ	WORD PREFIX	ਮਹਾ	G	editorial / rule screen	REVIEW_PENDING
+WRD-E191	ਬਹੁਗਿਣਤੀ	WORD PREFIX	ਬਹੁ	G	editorial / rule screen	REVIEW_PENDING
+WRD-R192	ਮਹਾਮੰਤਰੀ	WORD PREFIX	ਮਹਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-E193	ਮਹਾਨਗਰ	WORD PREFIX	ਮਹਾ	G	editorial / rule screen	REVIEW_PENDING
+WRD-R194	ਮਹਾਰਾਜਾ	WORD PREFIX	ਮਹਾ	G+B	inherited / rule screen	REVIEW_PENDING
+WRD-R195	ਮਹਾਵੀਰ	WORD PREFIX	ਮਹਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R196	ਲਾਇਲਾਜ	WORD PREFIX	ਲਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R197	ਲਾਚਾਰ	WORD PREFIX	ਲਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R198	ਲਾਜਵਾਬ	WORD PREFIX	ਲਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R199	ਲਾਪਤਾ	WORD PREFIX	ਲਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R200	ਲਾਪਰਵਾਹ	WORD PREFIX	ਲਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R201	ਲਾਵਾਰਿਸ	WORD PREFIX	ਲਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R202	ਵਿਦਰੋਹ	WORD PREFIX	ਵਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R203	ਵਿਦੇਸ਼	WORD PREFIX	ਵਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R204	ਵਿਨਾਸ਼	WORD PREFIX	ਵਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R205	ਵਿਯੋਗ	WORD PREFIX	ਵਿ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R206	ਚੰਗਿਆਈ	WORD SUFFIX	ਆਈ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R207	ਬੁਰਿਆਈ	WORD SUFFIX	ਆਈ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R208	ਦਿਆਲੂ	WORD SUFFIX	ਆਲੂ	G+L2	inherited / rule screen	REVIEW_PENDING
+WRD-R209	ਕਬਰਸਤਾਨ	WORD SUFFIX	ਸਤਾਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R210	ਗੁਲਸਤਾਨ	WORD SUFFIX	ਸਤਾਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R211	ਸ਼ਰਮਸਾਰ	WORD SUFFIX	ਸਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R212	ਹੰਢਣਸਾਰ	WORD SUFFIX	ਸਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R215	ਤੜਕਸਾਰ	WORD SUFFIX	ਸਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R216	ਮਿਲਣਸਾਰ	WORD SUFFIX	ਸਾਰ	G+L1	inherited / rule screen	REVIEW_PENDING
+WRD-R217	ਸ਼ਕਤੀਸ਼ਾਲੀ	WORD SUFFIX	ਸ਼ਾਲੀ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R218	ਗੌਰਵਸ਼ਾਲੀ	WORD SUFFIX	ਸ਼ਾਲੀ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R219	ਪ੍ਰਤਿਭਾਸ਼ਾਲੀ	WORD SUFFIX	ਸ਼ਾਲੀ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R220	ਪ੍ਰਭਾਵਸ਼ਾਲੀ	WORD SUFFIX	ਸ਼ਾਲੀ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R221	ਭਾਗਸ਼ਾਲੀ	WORD SUFFIX	ਸ਼ਾਲੀ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R222	ਸਿਰਜਣਹਾਰ	WORD SUFFIX	ਹਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R223	ਹੋਣਹਾਰ	WORD SUFFIX	ਹਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R224	ਖੇਡਣਹਾਰ	WORD SUFFIX	ਹਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R225	ਚੁਣਨਹਾਰ	WORD SUFFIX	ਹਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R226	ਪਾਲਣਹਾਰ	WORD SUFFIX	ਹਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R227	ਕਰਮਹੀਣ	WORD SUFFIX	ਹੀਣ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R228	ਗਿਆਨਹੀਣ	WORD SUFFIX	ਹੀਣ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R229	ਗੁਣਹੀਣ	WORD SUFFIX	ਹੀਣ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R230	ਘਰਹੀਣ	WORD SUFFIX	ਹੀਣ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R231	ਦ੍ਰਿਸ਼ਟੀਹੀਣ	WORD SUFFIX	ਹੀਣ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R232	ਧਨਹੀਣ	WORD SUFFIX	ਹੀਣ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R233	ਬਲਹੀਣ	WORD SUFFIX	ਹੀਣ	G	inherited / rule screen	REVIEW_PENDING
+WRD-E235	ਕਹਾਣੀਕਾਰ	WORD SUFFIX	ਕਾਰ	G+L2	editorial / rule screen	REVIEW_PENDING
+WRD-R236	ਦਿਲਕਸ਼	WORD SUFFIX	ਕਸ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R237	ਮਿਹਨਤਕਸ਼	WORD SUFFIX	ਕਸ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R238	ਸੰਗੀਤਕਾਰ	WORD SUFFIX	ਕਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R239	ਸਾਹਿਤਕਾਰ	WORD SUFFIX	ਕਾਰ	G+L2	inherited / rule screen	REVIEW_PENDING
+WRD-R240	ਸ਼ਿਲਪਕਾਰ	WORD SUFFIX	ਕਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R241	ਕਲਾਕਾਰ	WORD SUFFIX	ਕਾਰ	G+L1+B	inherited / rule screen	REVIEW_PENDING
+WRD-R242	ਗੀਤਕਾਰ	WORD SUFFIX	ਕਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R243	ਚਿੱਤਰਕਾਰ	WORD SUFFIX	ਕਾਰ	G+L1	inherited / rule screen	REVIEW_PENDING
+WRD-R244	ਨਾਟਕਕਾਰ	WORD SUFFIX	ਕਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R245	ਪੱਤਰਕਾਰ	WORD SUFFIX	ਕਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R246	ਸ਼ਫ਼ਾਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R247	ਕਾਰਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R248	ਕੈਦਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R249	ਜੇਲ੍ਹਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R250	ਯਤੀਮਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R251	ਡਾਕਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R252	ਤੋਸ਼ੇਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R253	ਤੋਪਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R254	ਦਵਾਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R255	ਮੈਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R256	ਆਦਮਖ਼ੋਰ	WORD SUFFIX	ਖ਼ੋਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R257	ਸੂਦਖ਼ੋਰ	WORD SUFFIX	ਖ਼ੋਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R258	ਹਰਾਮਖ਼ੋਰ	WORD SUFFIX	ਖ਼ੋਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R259	ਗ਼ਮਖ਼ੋਰ	WORD SUFFIX	ਖ਼ੋਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R260	ਰਿਸ਼ਵਤਖ਼ੋਰ	WORD SUFFIX	ਖ਼ੋਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R261	ਖ਼ਿਦਮਤਗਾਰ	WORD SUFFIX	ਗਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R262	ਗੁਨਾਹਗਾਰ	WORD SUFFIX	ਗਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R263	ਮਦਦਗਾਰ	WORD SUFFIX	ਗਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R264	ਕਲਮਗੀਰ	WORD SUFFIX	ਗੀਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R265	ਖ਼ਜ਼ਾਨਚੀ	WORD SUFFIX	ਚੀ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R266	ਤੋਪਚੀ	WORD SUFFIX	ਚੀ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R267	ਨਕਲਚੀ	WORD SUFFIX	ਚੀ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R268	ਬੰਦੂਕਚੀ	WORD SUFFIX	ਚੀ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R269	ਮਸ਼ਾਲਚੀ	WORD SUFFIX	ਚੀ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R270	ਅਮੀਰਜ਼ਾਦਾ	WORD SUFFIX	ਜ਼ਾਦਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R271	ਸ਼ਾਹਜ਼ਾਦਾ	WORD SUFFIX	ਜ਼ਾਦਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R272	ਸਾਹਿਬਜ਼ਾਦਾ	WORD SUFFIX	ਜ਼ਾਦਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-E273	ਸਰਦਾਰਜ਼ਾਦਾ	WORD SUFFIX	ਜ਼ਾਦਾ	G+H	editorial / rule screen	REVIEW_PENDING
+WRD-R274	ਨਵਾਬਜ਼ਾਦਾ	WORD SUFFIX	ਜ਼ਾਦਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R275	ਅਮਰਤਵ	WORD SUFFIX	ਤਵ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R276	ਕਵਿਤਵ	WORD SUFFIX	ਤਵ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R277	ਗੁਰੂਤਵ	WORD SUFFIX	ਤਵ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R278	ਏਕਤਾ	WORD SUFFIX	ਤਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R279	ਸਫਲਤਾ	WORD SUFFIX	ਤਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R280	ਸਰਲਤਾ	WORD SUFFIX	ਤਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R281	ਸਮਾਨਤਾ	WORD SUFFIX	ਤਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R282	ਸੁੰਦਰਤਾ	WORD SUFFIX	ਤਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R283	ਕਠੋਰਤਾ	WORD SUFFIX	ਤਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R284	ਕੋਮਲਤਾ	WORD SUFFIX	ਤਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R285	ਪ੍ਰਭੂਤਾ	WORD SUFFIX	ਤਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R286	ਮਹਾਨਤਾ	WORD SUFFIX	ਤਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R287	ਕਲਮਦਾਨ	WORD SUFFIX	ਦਾਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R289	ਚਾਹਦਾਨ	WORD SUFFIX	ਦਾਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R290	ਪਾਨਦਾਨ	WORD SUFFIX	ਦਾਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R291	ਪੀਕਦਾਨ	WORD SUFFIX	ਦਾਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R292	ਫੁੱਲਦਾਨ	WORD SUFFIX	ਦਾਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-E293	ਸਿਆਹੀਦਾਨ	WORD SUFFIX	ਦਾਨ	G+T	editorial / rule screen	REVIEW_PENDING
+WRD-R294	ਰੌਸ਼ਨਦਾਨ	WORD SUFFIX	ਦਾਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R295	ਸਾਬਣਦਾਨੀ	WORD SUFFIX	ਦਾਨੀ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R296	ਸੁਰਮੇਦਾਨੀ	WORD SUFFIX	ਦਾਨੀ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R298	ਫੁੱਲਦਾਨੀ	WORD SUFFIX	ਦਾਨੀ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R299	ਮੱਛਰਦਾਨੀ	WORD SUFFIX	ਦਾਨੀ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R300	ਈਮਾਨਦਾਰ	WORD SUFFIX	ਦਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R301	ਹੱਕਦਾਰ	WORD SUFFIX	ਦਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R302	ਹਿੱਸੇਦਾਰ	WORD SUFFIX	ਦਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R303	ਚੌਕੀਦਾਰ	WORD SUFFIX	ਦਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R304	ਥਾਣੇਦਾਰ	WORD SUFFIX	ਦਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R305	ਦੁਕਾਨਦਾਰ	WORD SUFFIX	ਦਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R306	ਮਾਲਦਾਰ	WORD SUFFIX	ਦਾਰ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R307	ਸ਼ਰਮਨਾਕ	WORD SUFFIX	ਨਾਕ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R308	ਹੈਬਤਨਾਕ	WORD SUFFIX	ਨਾਕ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R309	ਖ਼ਤਰਨਾਕ	WORD SUFFIX	ਨਾਕ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R310	ਖ਼ੌਫ਼ਨਾਕ	WORD SUFFIX	ਨਾਕ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R311	ਦਰਦਨਾਕ	WORD SUFFIX	ਨਾਕ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R312	ਅਮਨਪਸੰਦ	WORD SUFFIX	ਪਸੰਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R313	ਇਨਸਾਫ਼ਪਸੰਦ	WORD SUFFIX	ਪਸੰਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R315	ਤਰੱਕੀਪਸੰਦ	WORD SUFFIX	ਪਸੰਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R316	ਮਨਪਸੰਦ	WORD SUFFIX	ਪਸੰਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R317	ਆਪਣਾਪਣ	WORD SUFFIX	ਪਣ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R318	ਸਾਦਾਪਣ	WORD SUFFIX	ਪਣ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R319	ਚੰਗਾਪਣ	WORD SUFFIX	ਪਣ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R320	ਭੋਲਾਪਣ	WORD SUFFIX	ਪਣ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R321	ਅੰਨ੍ਹਾਪਨ	WORD SUFFIX	ਪਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R322	ਇਕੱਲਾਪਨ	WORD SUFFIX	ਪਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R323	ਪਰਾਇਆਪਨ	WORD SUFFIX	ਪਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R324	ਬਚਪਨ	WORD SUFFIX	ਪਨ	G+L1	inherited / rule screen	REVIEW_PENDING
+WRD-E325	ਪਾਗਲਪਨ	WORD SUFFIX	ਪਨ	G+B	editorial / rule screen	REVIEW_PENDING
+WRD-R327	ਕੰਜੂਸਪੁਣਾ	WORD SUFFIX	ਪੁਣਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R328	ਕਮੀਨਪੁਣਾ	WORD SUFFIX	ਪੁਣਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R330	ਪਾਗਲਪੁਣਾ	WORD SUFFIX	ਪੁਣਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-E331	ਨਾਵਲਕਾਰ	WORD SUFFIX	ਕਾਰ	G+L2	editorial / rule screen	REVIEW_PENDING
+WRD-R332	ਬਾਲਪੁਣਾ	WORD SUFFIX	ਪੁਣਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R333	ਮੂਰਖਪੁਣਾ	WORD SUFFIX	ਪੁਣਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R334	ਸਤਿਕਾਰਪੂਰਵਕ	WORD SUFFIX	ਪੂਰਵਕ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R335	ਸਫਲਤਾਪੂਰਵਕ	WORD SUFFIX	ਪੂਰਵਕ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R336	ਸ਼ਾਂਤੀਪੂਰਵਕ	WORD SUFFIX	ਪੂਰਵਕ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R337	ਧਿਆਨਪੂਰਵਕ	WORD SUFFIX	ਪੂਰਵਕ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R338	ਨਿਮਰਤਾਪੂਰਵਕ	WORD SUFFIX	ਪੂਰਵਕ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R339	ਸਫ਼ੈਦਪੋਸ਼	WORD SUFFIX	ਪੋਸ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R342	ਪਲੰਘਪੋਸ਼	WORD SUFFIX	ਪੋਸ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R343	ਮੇਜ਼ਪੋਸ਼	WORD SUFFIX	ਪੋਸ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R344	ਹਥਿਆਰਬੰਦ	WORD SUFFIX	ਬੰਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R345	ਕਮਰਬੰਦ	WORD SUFFIX	ਬੰਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R346	ਨਜ਼ਰਬੰਦ	WORD SUFFIX	ਬੰਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R347	ਚਾਲਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R349	ਦਗ਼ਾਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R350	ਧੋਖੇਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R351	ਨਸ਼ੇਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R352	ਨਿਸ਼ਾਨੇਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R353	ਪਤੰਗਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R354	ਰੰਗਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G	inherited / rule screen	REVIEW_PENDING
+WRD-R355	ਅਕਲਮੰਦ	WORD SUFFIX	ਮੰਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R356	ਸਿਹਤਮੰਦ	WORD SUFFIX	ਮੰਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R357	ਦਰਦਮੰਦ	WORD SUFFIX	ਮੰਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R358	ਫ਼ਾਇਦੇਮੰਦ	WORD SUFFIX	ਮੰਦ	G	inherited / rule screen	REVIEW_PENDING
+WRD-E359	ਸਜਾਵਟ	WORD SUFFIX	ਆਵਟ	G+L2+B	editorial / rule screen	REVIEW_PENDING
+WRD-E360	ਬਣਾਵਟ	WORD SUFFIX	ਆਵਟ	G	editorial / rule screen	REVIEW_PENDING
+WRD-E361	ਮਿਲਾਵਟ	WORD SUFFIX	ਆਵਟ	G+L2	editorial / rule screen	REVIEW_PENDING
+WRD-E362	ਰੁਕਾਵਟ	WORD SUFFIX	ਆਵਟ	G	editorial / rule screen	REVIEW_PENDING
+WRD-E363	ਲਿਖਾਵਟ	WORD SUFFIX	ਆਵਟ	G	editorial / rule screen	REVIEW_PENDING
+WRD-R364	ਗਿਆਨਵਾਨ	WORD SUFFIX	ਵਾਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R365	ਗੁਣਵਾਨ	WORD SUFFIX	ਵਾਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R366	ਦਇਆਵਾਨ	WORD SUFFIX	ਵਾਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R367	ਧਨਵਾਨ	WORD SUFFIX	ਵਾਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R368	ਬਲਵਾਨ	WORD SUFFIX	ਵਾਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R369	ਰੂਪਵਾਨ	WORD SUFFIX	ਵਾਨ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R370	ਘਰਵਾਲਾ	WORD SUFFIX	ਵਾਲਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R371	ਦੁਕਾਨਵਾਲਾ	WORD SUFFIX	ਵਾਲਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R372	ਦੁੱਧਵਾਲਾ	WORD SUFFIX	ਵਾਲਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R373	ਫਲਵਾਲਾ	WORD SUFFIX	ਵਾਲਾ	G	inherited / rule screen	REVIEW_PENDING
+WRD-R374	ਰਿਕਸ਼ੇਵਾਲਾ	WORD SUFFIX	ਵਾਲਾ	G	inherited / rule screen	REVIEW_PENDING
+DRV-R001	ਉਪ-ਕੁਲਪਤੀ	DERIVATION PREFIX	ਕੁਲਪਤੀ / ਉਪ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R002	ਉਪ-ਪ੍ਰਧਾਨ	DERIVATION PREFIX	ਪ੍ਰਧਾਨ / ਉਪ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R003	ਉਪ-ਮੰਤਰੀ	DERIVATION PREFIX	ਮੰਤਰੀ / ਉਪ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R004	ਉਪਨਾਮ	DERIVATION PREFIX	ਨਾਮ / ਉਪ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R005	ਅਣਜਾਣ	DERIVATION PREFIX	ਜਾਣ / ਅਣ	G+P	inherited / literal split checked	REVIEW_PENDING
+DRV-R006	ਸਹਿ-ਅਧਿਆਪਕ	DERIVATION PREFIX	ਅਧਿਆਪਕ / ਸਹਿ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R007	ਸਹਿ-ਲੇਖਕ	DERIVATION PREFIX	ਲੇਖਕ / ਸਹਿ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R008	ਸਹਿਕਰਮੀ	DERIVATION PREFIX	ਕਰਮੀ / ਸਹਿ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R009	ਸਹਿਪਾਠੀ	DERIVATION PREFIX	ਪਾਠੀ / ਸਹਿ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R010	ਸਵੈਸੇਵਕ	DERIVATION PREFIX	ਸੇਵਕ / ਸਵੈ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R011	ਸਵੈਚਾਲਕ	DERIVATION PREFIX	ਚਾਲਕ / ਸਵੈ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R012	ਸਵੈਜੀਵਨੀ	DERIVATION PREFIX	ਜੀਵਨੀ / ਸਵੈ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R013	ਸਵੈਵਿਸ਼ਵਾਸ	DERIVATION PREFIX	ਵਿਸ਼ਵਾਸ / ਸਵੈ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R014	ਸੁਪੁੱਤਰ	DERIVATION PREFIX	ਪੁੱਤਰ / ਸੁ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R015	ਹਮਉਮਰ	DERIVATION PREFIX	ਉਮਰ / ਹਮ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R016	ਹਮਸਫ਼ਰ	DERIVATION PREFIX	ਸਫ਼ਰ / ਹਮ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R017	ਹਮਖ਼ਿਆਲ	DERIVATION PREFIX	ਖ਼ਿਆਲ / ਹਮ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R018	ਹਮਦਰਦ	DERIVATION PREFIX	ਦਰਦ / ਹਮ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R019	ਹਮਵਤਨ	DERIVATION PREFIX	ਵਤਨ / ਹਮ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R020	ਕਮਜ਼ੋਰ	DERIVATION PREFIX	ਜ਼ੋਰ / ਕਮ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R021	ਕੁਪੁੱਤਰ	DERIVATION PREFIX	ਪੁੱਤਰ / ਕੁ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R022	ਖ਼ੁਸ਼ਕਿਸਮਤ	DERIVATION PREFIX	ਕਿਸਮਤ / ਖ਼ੁਸ਼	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R023	ਨਿਰਦੋਸ਼	DERIVATION PREFIX	ਦੋਸ਼ / ਨਿਰ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R024	ਬਦਕਿਸਮਤ	DERIVATION PREFIX	ਕਿਸਮਤ / ਬਦ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R025	ਬਦਚਲਣ	DERIVATION PREFIX	ਚਲਣ / ਬਦ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R026	ਬਦਨਾਮ	DERIVATION PREFIX	ਨਾਮ / ਬਦ	G+L2	inherited / literal split checked	REVIEW_PENDING
+DRV-R027	ਬਦਬੂ	DERIVATION PREFIX	ਬੂ / ਬਦ	G+L2	inherited / literal split checked	REVIEW_PENDING
+DRV-R028	ਬੇਅਕਲ	DERIVATION PREFIX	ਅਕਲ / ਬੇ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R029	ਬੇਈਮਾਨ	DERIVATION PREFIX	ਈਮਾਨ / ਬੇ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R030	ਬੇਕਸੂਰ	DERIVATION PREFIX	ਕਸੂਰ / ਬੇ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R031	ਬੇਘਰ	DERIVATION PREFIX	ਘਰ / ਬੇ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R032	ਬੇਰੁਜ਼ਗਾਰ	DERIVATION PREFIX	ਰੁਜ਼ਗਾਰ / ਬੇ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R033	ਲਾਵਾਰਿਸ	DERIVATION PREFIX	ਵਾਰਿਸ / ਲਾ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R034	ਆਪਣਾਪਣ	DERIVATION SUFFIX	ਆਪਣਾ / ਪਣ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R035	ਈਮਾਨਦਾਰ	DERIVATION SUFFIX	ਈਮਾਨ / ਦਾਰ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R036	ਸੰਗੀਤਕਾਰ	DERIVATION SUFFIX	ਸੰਗੀਤ / ਕਾਰ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R037	ਸਫਲਤਾ	DERIVATION SUFFIX	ਸਫਲ / ਤਾ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R038	ਸਮਾਨਤਾ	DERIVATION SUFFIX	ਸਮਾਨ / ਤਾ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R039	ਸਾਦਾਪਣ	DERIVATION SUFFIX	ਸਾਦਾ / ਪਣ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R040	ਸਿਹਤਮੰਦ	DERIVATION SUFFIX	ਸਿਹਤ / ਮੰਦ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R041	ਸ਼ਿਲਪਕਾਰ	DERIVATION SUFFIX	ਸ਼ਿਲਪ / ਕਾਰ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R042	ਸੁੰਦਰਤਾ	DERIVATION SUFFIX	ਸੁੰਦਰ / ਤਾ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R043	ਹੱਕਦਾਰ	DERIVATION SUFFIX	ਹੱਕ / ਦਾਰ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R044	ਕਲਾਕਾਰ	DERIVATION SUFFIX	ਕਲਾ / ਕਾਰ	G+L1+B	inherited / literal split checked	REVIEW_PENDING
+DRV-E045	ਦਰਦਨਾਕ	DERIVATION SUFFIX	ਦਰਦ / ਨਾਕ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-R046	ਗਿਆਨਹੀਣ	DERIVATION SUFFIX	ਗਿਆਨ / ਹੀਣ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R047	ਗਿਆਨਵਾਨ	DERIVATION SUFFIX	ਗਿਆਨ / ਵਾਨ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R048	ਗੁਣਹੀਣ	DERIVATION SUFFIX	ਗੁਣ / ਹੀਣ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R049	ਗੁਣਵਾਨ	DERIVATION SUFFIX	ਗੁਣ / ਵਾਨ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R050	ਘਰਹੀਣ	DERIVATION SUFFIX	ਘਰ / ਹੀਣ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R051	ਚੰਗਾਪਣ	DERIVATION SUFFIX	ਚੰਗਾ / ਪਣ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R052	ਦੁਕਾਨਦਾਰ	DERIVATION SUFFIX	ਦੁਕਾਨ / ਦਾਰ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R053	ਧਨਹੀਣ	DERIVATION SUFFIX	ਧਨ / ਹੀਣ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R054	ਧਨਵਾਨ	DERIVATION SUFFIX	ਧਨ / ਵਾਨ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-E055	ਪਤੰਗਬਾਜ਼	DERIVATION SUFFIX	ਪਤੰਗ / ਬਾਜ਼	G	editorial / literal split checked	REVIEW_PENDING
+DRV-R056	ਪੱਤਰਕਾਰ	DERIVATION SUFFIX	ਪੱਤਰ / ਕਾਰ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-E057	ਕੰਜੂਸਪੁਣਾ	DERIVATION SUFFIX	ਕੰਜੂਸ / ਪੁਣਾ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-R058	ਬਲਵਾਨ	DERIVATION SUFFIX	ਬਲ / ਵਾਨ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R059	ਭੋਲਾਪਣ	DERIVATION SUFFIX	ਭੋਲਾ / ਪਣ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R060	ਮਹਾਨਤਾ	DERIVATION SUFFIX	ਮਹਾਨ / ਤਾ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R061	ਮਦਦਗਾਰ	DERIVATION SUFFIX	ਮਦਦ / ਗਾਰ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-R062	ਮਾਲਦਾਰ	DERIVATION SUFFIX	ਮਾਲ / ਦਾਰ	G	inherited / literal split checked	REVIEW_PENDING
+DRV-E063	ਅਮਨਪਸੰਦ	DERIVATION SUFFIX	ਅਮਨ / ਪਸੰਦ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E064	ਪੜਦਾਦਾ	DERIVATION PREFIX	ਦਾਦਾ / ਪੜ	G+K+P	editorial / literal split checked	REVIEW_PENDING
+DRV-E065	ਪੜਦਾਦੀ	DERIVATION PREFIX	ਦਾਦੀ / ਪੜ	G+K	editorial / literal split checked	REVIEW_PENDING
+DRV-E066	ਪੜਨਾਨਾ	DERIVATION PREFIX	ਨਾਨਾ / ਪੜ	G+K	editorial / literal split checked	REVIEW_PENDING
+DRV-E067	ਪੜਪੋਤਾ	DERIVATION PREFIX	ਪੋਤਾ / ਪੜ	G+K	editorial / literal split checked	REVIEW_PENDING
+DRV-E068	ਅਪਮਾਨ	DERIVATION PREFIX	ਮਾਨ / ਅਪ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E069	ਅਪਸ਼ਬਦ	DERIVATION PREFIX	ਸ਼ਬਦ / ਅਪ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E070	ਅਪਜਸ	DERIVATION PREFIX	ਜਸ / ਅਪ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E071	ਅੰਤਰਰਾਜੀ	DERIVATION PREFIX	ਰਾਜੀ / ਅੰਤਰ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E072	ਉਪ-ਮੁਖੀ	DERIVATION PREFIX	ਮੁਖੀ / ਉਪ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E073	ਉਪ-ਬੋਲੀ	DERIVATION PREFIX	ਬੋਲੀ / ਉਪ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E074	ਕਮਅਕਲ	DERIVATION PREFIX	ਅਕਲ / ਕਮ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E076	ਕੁਕਰਮ	DERIVATION PREFIX	ਕਰਮ / ਕੁ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E077	ਕੁਸੰਗ	DERIVATION PREFIX	ਸੰਗ / ਕੁ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E078	ਕੁਢੰਗ	DERIVATION PREFIX	ਢੰਗ / ਕੁ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E079	ਖ਼ੁਸ਼ਖ਼ਬਰੀ	DERIVATION PREFIX	ਖ਼ਬਰੀ / ਖ਼ੁਸ਼	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E080	ਖ਼ੁਸ਼ਦਿਲ	DERIVATION PREFIX	ਦਿਲ / ਖ਼ੁਸ਼	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E081	ਗ਼ੈਰਸਰਕਾਰੀ	DERIVATION PREFIX	ਸਰਕਾਰੀ / ਗ਼ੈਰ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E082	ਗ਼ੈਰਹਾਜ਼ਰ	DERIVATION PREFIX	ਹਾਜ਼ਰ / ਗ਼ੈਰ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E083	ਤ੍ਰਿਕੋਣ	DERIVATION PREFIX	ਕੋਣ / ਤ੍ਰਿ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E084	ਦੁਰਗੰਧ	DERIVATION PREFIX	ਗੰਧ / ਦੁਰ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E085	ਨਾਕਾਮ	DERIVATION PREFIX	ਕਾਮ / ਨਾ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E086	ਨਾਮਨਜ਼ੂਰ	DERIVATION PREFIX	ਮਨਜ਼ੂਰ / ਨਾ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E087	ਨਾਸਮਝ	DERIVATION PREFIX	ਸਮਝ / ਨਾ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E088	ਨਿਰਜਲ	DERIVATION PREFIX	ਜਲ / ਨਿਰ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E089	ਨਿਰਭੈ	DERIVATION PREFIX	ਭੈ / ਨਿਰ	G+N	editorial / literal split checked	REVIEW_PENDING
+DRV-E090	ਪਰਦੇਸ	DERIVATION PREFIX	ਦੇਸ / ਪਰ	G+L1	editorial / literal split checked	REVIEW_PENDING
+DRV-E091	ਪ੍ਰਤਿਦਿਨ	DERIVATION PREFIX	ਦਿਨ / ਪ੍ਰਤਿ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E092	ਬਦਸੂਰਤ	DERIVATION PREFIX	ਸੂਰਤ / ਬਦ	G+L2	editorial / literal split checked	REVIEW_PENDING
+DRV-E093	ਮਹਾਸਾਗਰ	DERIVATION PREFIX	ਸਾਗਰ / ਮਹਾ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E094	ਸਵੈਮਾਣ	DERIVATION PREFIX	ਮਾਣ / ਸਵੈ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E095	ਸੁਗੰਧ	DERIVATION PREFIX	ਗੰਧ / ਸੁ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E096	ਹਮਜੋਲੀ	DERIVATION PREFIX	ਜੋਲੀ / ਹਮ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E097	ਸਾਹਿਤਕਾਰ	DERIVATION SUFFIX	ਸਾਹਿਤ / ਕਾਰ	G+L2	editorial / literal split checked	REVIEW_PENDING
+DRV-E098	ਗੀਤਕਾਰ	DERIVATION SUFFIX	ਗੀਤ / ਕਾਰ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E099	ਚਿੱਤਰਕਾਰ	DERIVATION SUFFIX	ਚਿੱਤਰ / ਕਾਰ	G+L1	editorial / literal split checked	REVIEW_PENDING
+DRV-E100	ਨਾਟਕਕਾਰ	DERIVATION SUFFIX	ਨਾਟਕ / ਕਾਰ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E101	ਕੈਦਖ਼ਾਨਾ	DERIVATION SUFFIX	ਕੈਦ / ਖ਼ਾਨਾ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E102	ਡਾਕਖ਼ਾਨਾ	DERIVATION SUFFIX	ਡਾਕ / ਖ਼ਾਨਾ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E103	ਕਲਮਦਾਨ	DERIVATION SUFFIX	ਕਲਮ / ਦਾਨ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E104	ਫੁੱਲਦਾਨ	DERIVATION SUFFIX	ਫੁੱਲ / ਦਾਨ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E105	ਸਾਬਣਦਾਨੀ	DERIVATION SUFFIX	ਸਾਬਣ / ਦਾਨੀ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E106	ਹਥਿਆਰਬੰਦ	DERIVATION SUFFIX	ਹਥਿਆਰ / ਬੰਦ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E107	ਕਮਰਬੰਦ	DERIVATION SUFFIX	ਕਮਰ / ਬੰਦ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E108	ਸ਼ਰਮਨਾਕ	DERIVATION SUFFIX	ਸ਼ਰਮ / ਨਾਕ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E109	ਕੋਮਲਤਾ	DERIVATION SUFFIX	ਕੋਮਲ / ਤਾ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E110	ਕਠੋਰਤਾ	DERIVATION SUFFIX	ਕਠੋਰ / ਤਾ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E111	ਸਰਲਤਾ	DERIVATION SUFFIX	ਸਰਲ / ਤਾ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E112	ਮੂਰਖਪੁਣਾ	DERIVATION SUFFIX	ਮੂਰਖ / ਪੁਣਾ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E113	ਨਿਮਰਤਾਪੂਰਵਕ	DERIVATION SUFFIX	ਨਿਮਰਤਾ / ਪੂਰਵਕ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E114	ਧਿਆਨਪੂਰਵਕ	DERIVATION SUFFIX	ਧਿਆਨ / ਪੂਰਵਕ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E115	ਸਤਿਕਾਰਪੂਰਵਕ	DERIVATION SUFFIX	ਸਤਿਕਾਰ / ਪੂਰਵਕ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E116	ਮੇਜ਼ਪੋਸ਼	DERIVATION SUFFIX	ਮੇਜ਼ / ਪੋਸ਼	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E117	ਅਕਲਮੰਦ	DERIVATION SUFFIX	ਅਕਲ / ਮੰਦ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E118	ਦਇਆਵਾਨ	DERIVATION SUFFIX	ਦਇਆ / ਵਾਨ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E119	ਰੂਪਵਾਨ	DERIVATION SUFFIX	ਰੂਪ / ਵਾਨ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E120	ਦੁੱਧਵਾਲਾ	DERIVATION SUFFIX	ਦੁੱਧ / ਵਾਲਾ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E121	ਫਲਵਾਲਾ	DERIVATION SUFFIX	ਫਲ / ਵਾਲਾ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E122	ਸ਼ਕਤੀਸ਼ਾਲੀ	DERIVATION SUFFIX	ਸ਼ਕਤੀ / ਸ਼ਾਲੀ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E123	ਪ੍ਰਭਾਵਸ਼ਾਲੀ	DERIVATION SUFFIX	ਪ੍ਰਭਾਵ / ਸ਼ਾਲੀ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E124	ਬਲਹੀਣ	DERIVATION SUFFIX	ਬਲ / ਹੀਣ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E125	ਕਰਮਹੀਣ	DERIVATION SUFFIX	ਕਰਮ / ਹੀਣ	G	editorial / literal split checked	REVIEW_PENDING
+DRV-E126	ਪਾਲਣਹਾਰ	DERIVATION SUFFIX	ਪਾਲਣ / ਹਾਰ	G	editorial / literal split checked	REVIEW_PENDING
+F04-1	ਅਣਜਾਣ	meaning	ਜਿਸ ਨੂੰ ਜਾਣਕਾਰੀ ਨਾ ਹੋਵੇ	G+P	authored contextual gloss	REVIEW_PENDING
+F04-2	ਅਧਪੱਕਾ	meaning	ਜੋ ਪੂਰਾ ਨਾ ਪੱਕਿਆ ਹੋਵੇ	G	authored contextual gloss	REVIEW_PENDING
+F04-3	ਅਧਿਕਾਰੀ	meaning	ਜਿਸ ਕੋਲ ਕਿਸੇ ਅਹੁਦੇ ਦੇ ਅਧਿਕਾਰ ਹੋਣ	G	authored contextual gloss	REVIEW_PENDING
+F04-4	ਅਨੁਵਾਦ	meaning	ਇੱਕ ਭਾਸ਼ਾ ਦੀ ਗੱਲ ਦੂਜੀ ਭਾਸ਼ਾ ਵਿੱਚ ਲਿਖਣੀ	G	authored contextual gloss	REVIEW_PENDING
+F04-5	ਅਪਸ਼ਬਦ	meaning	ਕਿਸੇ ਦਾ ਅਪਮਾਨ ਕਰਨ ਵਾਲਾ ਬੋਲ	G	authored contextual gloss	REVIEW_PENDING
+F04-6	ਅਭਿਨੰਦਨ	meaning	ਆਦਰ ਨਾਲ ਕਿਸੇ ਦਾ ਸੁਆਗਤ	G	authored contextual gloss	REVIEW_PENDING
+F04-7	ਅੰਤਰਰਾਜੀ	meaning	ਰਾਜਾਂ ਵਿਚਕਾਰ ਹੋਣ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-8	ਉਤਪਾਦਨ	meaning	ਵਸਤਾਂ ਪੈਦਾ ਕਰਨ ਦੀ ਕਿਰਿਆ	G	authored contextual gloss	REVIEW_PENDING
+F04-9	ਉਪ-ਪ੍ਰਧਾਨ	meaning	ਪ੍ਰਧਾਨ ਤੋਂ ਅਗਲੇ ਦਰਜੇ ਦਾ ਅਹੁਦੇਦਾਰ	G	authored contextual gloss	REVIEW_PENDING
+F04-10	ਕਮਅਕਲ	meaning	ਜਿਸ ਦੀ ਸਮਝ ਘੱਟ ਹੋਵੇ	G	authored contextual gloss	REVIEW_PENDING
+F04-11	ਕੁਸੰਗ	meaning	ਮਾੜੇ ਲੋਕਾਂ ਦੀ ਸੰਗਤ	G	authored contextual gloss	REVIEW_PENDING
+F04-12	ਖ਼ੁਸ਼ਖ਼ਬਰੀ	meaning	ਖ਼ੁਸ਼ੀ ਦੇਣ ਵਾਲੀ ਖ਼ਬਰ	G	authored contextual gloss	REVIEW_PENDING
+F04-13	ਗ਼ੈਰਸਰਕਾਰੀ	meaning	ਜੋ ਸਰਕਾਰ ਦੇ ਅਧੀਨ ਨਾ ਹੋਵੇ	G	authored contextual gloss	REVIEW_PENDING
+F04-14	ਚੌਪਾਇਆ	meaning	ਚਾਰ ਲੱਤਾਂ ਵਾਲਾ ਜੀਵ	G	authored contextual gloss	REVIEW_PENDING
+F04-15	ਤ੍ਰਿਭੁਜ	meaning	ਤਿੰਨ ਪਾਸਿਆਂ ਵਾਲੀ ਬੰਦ ਆਕ੍ਰਿਤੀ	G	authored contextual gloss	REVIEW_PENDING
+F04-16	ਦਰਅਸਲ	meaning	ਅਸਲ ਵਿੱਚ	G	authored contextual gloss	REVIEW_PENDING
+F04-17	ਦੁਭਾਸ਼ੀਆ	meaning	ਦੋ ਭਾਸ਼ਾਵਾਂ ਵਿਚਕਾਰ ਗੱਲ ਸਮਝਾਉਣ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-18	ਦੁਰਗੰਧ	meaning	ਮਾੜੀ ਗੰਧ	G	authored contextual gloss	REVIEW_PENDING
+F04-19	ਨਾਮਨਜ਼ੂਰ	meaning	ਜਿਸ ਨੂੰ ਪ੍ਰਵਾਨਗੀ ਨਾ ਮਿਲੀ ਹੋਵੇ	G	authored contextual gloss	REVIEW_PENDING
+F04-20	ਨਿਰਦੋਸ਼	meaning	ਜਿਸ ਦਾ ਕੋਈ ਦੋਸ਼ ਨਾ ਹੋਵੇ	G	authored contextual gloss	REVIEW_PENDING
+F04-21	ਪਰਦੇਸ	meaning	ਆਪਣੇ ਦੇਸ ਤੋਂ ਬਾਹਰਲਾ ਦੇਸ	G+L1	authored contextual gloss	REVIEW_PENDING
+F04-22	ਪੇਸ਼ਕਦਮੀ	meaning	ਕਿਸੇ ਕੰਮ ਲਈ ਆਪ ਅੱਗੇ ਵਧਣਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-23	ਪ੍ਰਤਿਦਿਨ	meaning	ਹਰ ਦਿਨ	G	authored contextual gloss	REVIEW_PENDING
+F04-24	ਬਦਕਿਸਮਤ	meaning	ਜਿਸ ਦੀ ਕਿਸਮਤ ਮਾੜੀ ਹੋਵੇ	G	authored contextual gloss	REVIEW_PENDING
+F04-25	ਬਹੁਭਾਸ਼ੀ	meaning	ਕਈ ਭਾਸ਼ਾਵਾਂ ਜਾਣਨ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-26	ਬਾਅਦਬ	meaning	ਆਦਰ ਨਾਲ ਪੇਸ਼ ਆਉਣ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-27	ਬੇਘਰ	meaning	ਜਿਸ ਕੋਲ ਰਹਿਣ ਲਈ ਘਰ ਨਾ ਹੋਵੇ	G	authored contextual gloss	REVIEW_PENDING
+F04-28	ਮਹਾਸਾਗਰ	meaning	ਬਹੁਤ ਵਿਸ਼ਾਲ ਸਾਗਰ	G	authored contextual gloss	REVIEW_PENDING
+F04-29	ਲਾਵਾਰਿਸ	meaning	ਜਿਸ ਦਾ ਕੋਈ ਵਾਰਿਸ ਨਾ ਹੋਵੇ	G	authored contextual gloss	REVIEW_PENDING
+F04-30	ਵਿਯੋਗ	meaning	ਆਪਣਿਆਂ ਤੋਂ ਵਿਛੋੜਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-31	ਸਰਪੰਚ	meaning	ਪੰਚਾਇਤ ਦਾ ਮੁਖੀ	G	authored contextual gloss	REVIEW_PENDING
+F04-32	ਸਵੈਜੀਵਨੀ	meaning	ਆਪਣੇ ਜੀਵਨ ਦੀ ਆਪ ਲਿਖੀ ਕਹਾਣੀ	G	authored contextual gloss	REVIEW_PENDING
+F04-33	ਸਹਿ-ਲੇਖਕ	meaning	ਕਿਸੇ ਹੋਰ ਨਾਲ ਮਿਲ ਕੇ ਲਿਖਣ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-34	ਸੁਗੰਧ	meaning	ਚੰਗੀ ਮਹਿਕ	G	authored contextual gloss	REVIEW_PENDING
+F04-35	ਹਮਉਮਰ	meaning	ਬਰਾਬਰ ਉਮਰ ਦਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-36	ਪੜਦਾਦਾ	meaning	ਦਾਦੇ ਦਾ ਪਿਤਾ	G+K+P	authored contextual gloss	REVIEW_PENDING
+F04-37	ਚੰਗਿਆਈ	meaning	ਚੰਗਾ ਹੋਣ ਦਾ ਗੁਣ	G	authored contextual gloss	REVIEW_PENDING
+F04-38	ਦਿਆਲੂ	meaning	ਦਇਆ ਕਰਨ ਵਾਲਾ	G+L2	authored contextual gloss	REVIEW_PENDING
+F04-39	ਮਿਹਨਤਕਸ਼	meaning	ਮਿਹਨਤ ਕਰ ਕੇ ਰੋਜ਼ੀ ਕਮਾਉਣ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-40	ਚਿੱਤਰਕਾਰ	meaning	ਤਸਵੀਰਾਂ ਬਣਾਉਣ ਵਾਲਾ	G+L1	authored contextual gloss	REVIEW_PENDING
+F04-41	ਡਾਕਖ਼ਾਨਾ	meaning	ਡਾਕ ਭੇਜਣ ਤੇ ਲੈਣ ਦਾ ਦਫ਼ਤਰ	G	authored contextual gloss	REVIEW_PENDING
+F04-42	ਰਿਸ਼ਵਤਖ਼ੋਰ	meaning	ਰਿਸ਼ਵਤ ਲੈਣ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-43	ਮਦਦਗਾਰ	meaning	ਸਹਾਇਤਾ ਕਰਨ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-44	ਕਲਮਗੀਰ	meaning	ਕਲਮ ਫੜਨ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-45	ਤੋਪਚੀ	meaning	ਤੋਪ ਚਲਾਉਣ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-46	ਸ਼ਾਹਜ਼ਾਦਾ	meaning	ਬਾਦਸ਼ਾਹ ਦਾ ਪੁੱਤਰ	G	authored contextual gloss	REVIEW_PENDING
+F04-47	ਅਮਰਤਵ	meaning	ਕਦੇ ਨਾ ਮਰਨ ਦੀ ਅਵਸਥਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-48	ਸੁੰਦਰਤਾ	meaning	ਸੁੰਦਰ ਹੋਣ ਦਾ ਗੁਣ	G	authored contextual gloss	REVIEW_PENDING
+F04-49	ਕਲਮਦਾਨ	meaning	ਕਲਮਾਂ ਰੱਖਣ ਦਾ ਪਾਤਰ	G	authored contextual gloss	REVIEW_PENDING
+F04-50	ਸਾਬਣਦਾਨੀ	meaning	ਸਾਬਣ ਰੱਖਣ ਦੀ ਡੱਬੀ	G	authored contextual gloss	REVIEW_PENDING
+F04-51	ਦੁਕਾਨਦਾਰ	meaning	ਦੁਕਾਨ ਚਲਾਉਣ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-52	ਦਰਦਨਾਕ	meaning	ਦੁੱਖ ਪਹੁੰਚਾਉਣ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-53	ਭੋਲਾਪਣ	meaning	ਭੋਲੇ ਸੁਭਾਅ ਦਾ ਗੁਣ	G	authored contextual gloss	REVIEW_PENDING
+F04-54	ਬਚਪਨ	meaning	ਬੱਚੇ ਦੀ ਉਮਰ ਦਾ ਸਮਾਂ	G+L1	authored contextual gloss	REVIEW_PENDING
+F04-55	ਅਮਨਪਸੰਦ	meaning	ਸ਼ਾਂਤੀ ਚਾਹੁਣ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-56	ਕੰਜੂਸਪੁਣਾ	meaning	ਲੋੜ ਪੈਣ ਉੱਤੇ ਵੀ ਖ਼ਰਚ ਨਾ ਕਰਨ ਦੀ ਆਦਤ	G	authored contextual gloss	REVIEW_PENDING
+F04-57	ਧਿਆਨਪੂਰਵਕ	meaning	ਪੂਰਾ ਧਿਆਨ ਲਾ ਕੇ	G	authored contextual gloss	REVIEW_PENDING
+F04-58	ਮੇਜ਼ਪੋਸ਼	meaning	ਮੇਜ਼ ਢੱਕਣ ਵਾਲਾ ਕੱਪੜਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-59	ਪਤੰਗਬਾਜ਼	meaning	ਪਤੰਗਾਂ ਉਡਾਉਣ ਦਾ ਸ਼ੌਕੀਨ	G	authored contextual gloss	REVIEW_PENDING
+F04-60	ਹਥਿਆਰਬੰਦ	meaning	ਜਿਸ ਕੋਲ ਹਥਿਆਰ ਹੋਣ	G	authored contextual gloss	REVIEW_PENDING
+F04-61	ਸਿਹਤਮੰਦ	meaning	ਚੰਗੀ ਸਿਹਤ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-62	ਸਜਾਵਟ	meaning	ਸਜਾਉਣ ਨਾਲ ਬਣਿਆ ਰੂਪ	G+L2+B	authored contextual gloss	REVIEW_PENDING
+F04-63	ਧਨਵਾਨ	meaning	ਬਹੁਤ ਧਨ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-64	ਦੁੱਧਵਾਲਾ	meaning	ਦੁੱਧ ਵੇਚਣ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-65	ਕਬਰਸਤਾਨ	meaning	ਕਬਰਾਂ ਲਈ ਰੱਖੀ ਥਾਂ	G	authored contextual gloss	REVIEW_PENDING
+F04-66	ਪ੍ਰਭਾਵਸ਼ਾਲੀ	meaning	ਡੂੰਘਾ ਅਸਰ ਪਾਉਣ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-67	ਮਿਲਣਸਾਰ	meaning	ਲੋਕਾਂ ਨਾਲ ਛੇਤੀ ਘੁਲਣ ਵਾਲਾ	G+L1	authored contextual gloss	REVIEW_PENDING
+F04-68	ਪਾਲਣਹਾਰ	meaning	ਪਾਲਣ ਪੋਸ਼ਣ ਕਰਨ ਵਾਲਾ	G	authored contextual gloss	REVIEW_PENDING
+F04-69	ਬਲਹੀਣ	meaning	ਜਿਸ ਵਿੱਚ ਬਲ ਨਾ ਹੋਵੇ	G	authored contextual gloss	REVIEW_PENDING
+CP008-EX-001	ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਅਗੇਤਰ ਹੈ?	AFFIX_DISCRIMINATION	ਅਣ	G	inherited exercise	REVIEW_PENDING
+CP008-EX-002	ਕਿਹੜਾ ਪਿਛੇਤਰ ਕਿਸੇ ਗੁਣ ਜਾਂ ਅਵਸਥਾ ਦਾ ਨਾਂ ਬਣਾਉਂਦਾ ਹੈ?	AFFIX_DISCRIMINATION	ਪਣ	G	inherited exercise	REVIEW_PENDING
+CP008-EX-003	ਕਿਹੜੀ ਜੋੜੀ ਦੇ ਦੋਵੇਂ ਹਿੱਸੇ ਅਗੇਤਰ ਵਜੋਂ ਵਰਤੇ ਜਾਂਦੇ ਹਨ?	AFFIX_DISCRIMINATION	ਬੇ ਤੇ ਅਣ	G	inherited exercise	REVIEW_PENDING
+CP008-EX-004	‘ਬੇਘਰ’ ਤੇ ‘ਬੇਰੁਜ਼ਗਾਰ’ ਵਿੱਚ ਸਾਂਝਾ ਅਗੇਤਰ ਕਿਹੜਾ ਹੈ?	AFFIX_DISCRIMINATION	ਬੇ	G	inherited exercise	REVIEW_PENDING
+CP008-EX-005	‘ਦੁਕਾਨਦਾਰ’ ਤੇ ‘ਦੁਕਾਨਦਾਰੀ’ ਵਿੱਚ ਦੂਜਾ ਸ਼ਬਦ ਬਣਾਉਣ ਲਈ ‘ਦੁਕਾਨਦਾਰ’ ਦੇ ਅੰਤ ਵਿੱਚ ਕੀ ਜੋੜਿਆ ਗਿਆ ਹੈ?	AFFIX_DISCRIMINATION	ਬਿਹਾਰੀ	G	inherited exercise	REVIEW_PENDING
+CP008-EX-006	‘ਉਪ’ ਅਗੇਤਰ ਲਾ ਕੇ ‘ਪ੍ਰਧਾਨ’ ਤੋਂ ਕਿਹੜਾ ਅਹੁਦਾ ਬਣੇਗਾ?	AFFIX_DISCRIMINATION	ਉਪ-ਪ੍ਰਧਾਨ	G	inherited exercise	REVIEW_PENDING
+CP008-EX-007	‘ਸਮਝ’ ਤੋਂ ਉਲਟ ਭਾਵ ਵਾਲਾ ‘ਨਾਸਮਝ’ ਬਣਾਉਣ ਲਈ ਕੀ ਜੋੜਿਆ ਗਿਆ ਹੈ?	AFFIX_DISCRIMINATION	ਨਾ ਅਗੇਤਰ	G	inherited exercise	REVIEW_PENDING
+CP008-EX-008	‘ਦੁਕਾਨਦਾਰ’ ਅਤੇ ‘ਦੁੱਧਵਾਲਾ’ ਵਿੱਚੋਂ ਪਹਿਲੇ ਸ਼ਬਦ ਦਾ ਪਿਛੇਤਰ ਕਿਹੜਾ ਹੈ?	AFFIX_DISCRIMINATION	ਦਾਰ	G	inherited exercise	REVIEW_PENDING
+CP008-EX-009	ਕਿਹੜੀ ਲੜੀ ਦੇ ਤਿੰਨਾਂ ਸ਼ਬਦਾਂ ਵਿੱਚ ਇੱਕੋ ਅਗੇਤਰ ਹੈ?	AFFIX_DISCRIMINATION	ਅਣਜਾਣ, ਅਣਗਿਣਤ, ਅਣਹੋਣੀ	G	inherited exercise	REVIEW_PENDING
+CP008-EX-010	‘ਬੇਘਰ’ ਵਾਲਾ ਅਗੇਤਰ ਕਿਹੜੇ ਜੋੜੇ ਦੇ ਦੋਵਾਂ ਸ਼ਬਦਾਂ ਵਿੱਚ ਹੈ?	AFFIX_DISCRIMINATION	ਬੇਕਸੂਰ, ਬੇਰੁਜ਼ਗਾਰ	G	inherited exercise	REVIEW_PENDING
+CP008-EX-011	‘ਦੁਕਾਨਦਾਰ, ਪਹਿਰੇਦਾਰ, ਸੇਵਾਦਾਰ’ ਵਿੱਚ ਸਾਂਝਾ ਪਿਛੇਤਰ ਕਿਹੜਾ ਹੈ?	AFFIX_DISCRIMINATION	ਦਾਰ	G	inherited exercise	REVIEW_PENDING
+CP008-EX-012	‘ਅਣਜਾਣ, ਅਣਗਿਣਤ, ਅਨਪੜ੍ਹ, ਅਣਹੋਣੀ’ ਵਿੱਚ ਵੱਖਰੇ ਅਗੇਤਰ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_DISCRIMINATION	ਅਨਪੜ੍ਹ	G	inherited exercise	REVIEW_PENDING
+CP008-F10-001	ਘਰ ਅੱਗ ਵਿੱਚ ਸੜ ਗਿਆ। ਸਾਰਾ ਪਰਿਵਾਰ ___ ਹੋ ਗਿਆ।	AFFIX_CONTEXT	ਬੇਘਰ	G	authored application	REVIEW_PENDING
+CP008-F10-002	ਸਾਡੀ ਉਮਰ ਇੱਕੋ ਜਿਹੀ ਹੈ। ਅਸੀਂ ਸਾਰੇ ___ ਹਾਂ।	AFFIX_CONTEXT	ਹਮਉਮਰ	G	authored application	REVIEW_PENDING
+CP008-F10-003	ਦੋ ਰਾਜਾਂ ਦੀਆਂ ਟੀਮਾਂ ਵਿਚਕਾਰ ਹੋਇਆ ਮੁਕਾਬਲਾ ___ ਸੀ।	AFFIX_CONTEXT	ਅੰਤਰਰਾਜੀ	G	authored application	REVIEW_PENDING
+CP008-F10-004	ਉਸ ਨੇ ਆਪਣੇ ਜੀਵਨ ਦੀ ਕਹਾਣੀ ਆਪ ਲਿਖੀ। ਇਹ ਪੁਸਤਕ ਉਸ ਦੀ ___ ਹੈ।	AFFIX_CONTEXT	ਸਵੈਜੀਵਨੀ	G	authored application	REVIEW_PENDING
+CP008-F10-005	ਅਦਾਲਤ ਵਿੱਚ ਕੋਈ ਦੋਸ਼ ਸਾਬਤ ਨਾ ਹੋਇਆ। ਮੁਲਜ਼ਮ ਨੂੰ ___ ਕਰਾਰ ਦਿੱਤਾ ਗਿਆ।	AFFIX_CONTEXT	ਨਿਰਦੋਸ਼	G	authored application	REVIEW_PENDING
+CP008-F10-006	ਕਈ ਦਿਨਾਂ ਤੋਂ ਕੋਈ ਵੀ ਇਸ ਸਾਮਾਨ ਉੱਤੇ ਆਪਣਾ ਹੱਕ ਜਤਾਉਣ ਨਹੀਂ ਆਇਆ। ਇਹ ਸਾਮਾਨ ___ ਪਿਆ ਹੈ।	AFFIX_CONTEXT	ਲਾਵਾਰਿਸ	G	authored application	REVIEW_PENDING
+CP008-F10-007	ਤਿੰਨ ਭੁਜਾਵਾਂ ਨਾਲ ਬਣੀ ਬੰਦ ਆਕ੍ਰਿਤੀ ਨੂੰ ___ ਕਹਿੰਦੇ ਹਨ।	AFFIX_CONTEXT	ਤ੍ਰਿਭੁਜ	G	authored application	REVIEW_PENDING
+CP008-F10-008	ਦੋ ਜਣਿਆਂ ਨੇ ਮਿਲ ਕੇ ਨਾਵਲ ਲਿਖਿਆ। ਹਰ ਇੱਕ ਦੂਜੇ ਦਾ ___ ਹੈ।	AFFIX_CONTEXT	ਸਹਿ-ਲੇਖਕ	G	authored application	REVIEW_PENDING
+CP008-F10-009	ਉਸ ਨੇ ਰੰਗਾਂ ਨਾਲ ਕੰਧ ਉੱਤੇ ਪਿੰਡ ਦਾ ਦ੍ਰਿਸ਼ ਬਣਾਇਆ। ਉਹ ___ ਹੈ।	AFFIX_CONTEXT	ਚਿੱਤਰਕਾਰ	G+L1	authored application	REVIEW_PENDING
+CP008-F10-010	ਮਾਂ ਨੇ ਸਾਬਣ ਵਰਤ ਕੇ ___ ਵਿੱਚ ਰੱਖ ਦਿੱਤਾ।	AFFIX_CONTEXT	ਸਾਬਣਦਾਨੀ	G	authored application	REVIEW_PENDING
+CP008-F10-011	ਉਹ ਹਰ ਝਗੜਾ ਗੱਲਬਾਤ ਨਾਲ ਨਿਬੇੜਨਾ ਚਾਹੁੰਦਾ ਹੈ। ਉਹ ___ ਇਨਸਾਨ ਹੈ।	AFFIX_CONTEXT	ਅਮਨਪਸੰਦ	G	authored application	REVIEW_PENDING
+CP008-F10-012	ਗੱਲ ਸੁਣਦਿਆਂ ਹੋਰ ਪਾਸੇ ਨਾ ਵੇਖੋ। ਸਾਰੀ ਗੱਲ ___ ਸੁਣੋ।	AFFIX_CONTEXT	ਧਿਆਨਪੂਰਵਕ	G	authored application	REVIEW_PENDING
+CP008-F10-013	ਉਸ ਕੋਲ ਬਹੁਤ ਦੌਲਤ ਹੈ। ਧਨ ਦੇ ਪੱਖੋਂ ਉਹ ___ ਹੈ।	AFFIX_CONTEXT	ਧਨਵਾਨ	G	authored application	REVIEW_PENDING
+CP008-F10-014	ਤੇਜ਼ ਬੁਖ਼ਾਰ ਨਾਲ ਉਸ ਦਾ ਸਾਰਾ ਬਲ ਜਾਂਦਾ ਰਿਹਾ। ਉਹ ___ ਹੋ ਗਿਆ।	AFFIX_CONTEXT	ਬਲਹੀਣ	G	authored application	REVIEW_PENDING
+CP008-F10-015	ਚਿੱਠੀ ਉੱਤੇ ਟਿਕਟ ਲਾਉਣ ਲਈ ਮੈਂ ਨੇੜਲੇ ___ ਵਿੱਚ ਗਿਆ।	AFFIX_CONTEXT	ਡਾਕਖ਼ਾਨੇ	G	authored application	REVIEW_PENDING
+CP008-F10-016	ਉਸ ਨੇ ਮੇਜ਼ ਢੱਕਣ ਲਈ ਨਵਾਂ ___ ਖ਼ਰੀਦਿਆ।	AFFIX_CONTEXT	ਮੇਜ਼ਪੋਸ਼	G	authored application	REVIEW_PENDING
+CP008-F11-001	‘ਧੋਖਾ’ ਤੋਂ ‘ਧੋਖੇਬਾਜ਼’ ਬਣਾਉਂਦੇ ਸਮੇਂ ‘ਬਾਜ਼’ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਮੂਲ ਰੂਪ ਦੇ ਅੰਤ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਆਇਆ?	BOUND_STEM	ਕੰਨੇ ਦੀ ਥਾਂ ਲਾਂ ਲੱਗੀਆਂ	G	authored application	REVIEW_PENDING
+CP008-F11-002	‘ਖ਼ਤਰਾ’ ਤੋਂ ‘ਖ਼ਤਰਨਾਕ’ ਬਣਾਉਂਦੇ ਸਮੇਂ ‘ਨਾਕ’ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਮੂਲ ਰੂਪ ਦੇ ਅੰਤ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਆਇਆ?	BOUND_STEM	ਕੰਨਾ ਹਟ ਗਿਆ ਤੇ ਹੋਰ ਕੋਈ ਲਗ ਨਾ ਲੱਗੀ	G	authored application	REVIEW_PENDING
+CP008-F11-003	‘ਮਿਲਣਾ’ ਤੋਂ ‘ਮਿਲਣਸਾਰ’ ਬਣਾਉਂਦੇ ਸਮੇਂ ‘ਸਾਰ’ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਮੂਲ ਰੂਪ ਦੇ ਅੰਤ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਆਇਆ?	BOUND_STEM	ਕੰਨਾ ਹਟ ਗਿਆ ਤੇ ਹੋਰ ਕੋਈ ਲਗ ਨਾ ਲੱਗੀ	G	authored application	REVIEW_PENDING
+CP008-F11-004	‘ਨਿਸ਼ਾਨਾ’ ਤੋਂ ‘ਨਿਸ਼ਾਨੇਬਾਜ਼’ ਬਣਾਉਂਦੇ ਸਮੇਂ ‘ਬਾਜ਼’ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਮੂਲ ਰੂਪ ਦੇ ਅੰਤ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਆਇਆ?	BOUND_STEM	ਕੰਨੇ ਦੀ ਥਾਂ ਲਾਂ ਲੱਗੀਆਂ	G	authored application	REVIEW_PENDING
+CP008-F11-005	‘ਥਾਣਾ’ ਤੋਂ ‘ਥਾਣੇਦਾਰ’ ਬਣਾਉਂਦੇ ਸਮੇਂ ‘ਦਾਰ’ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਮੂਲ ਰੂਪ ਦੇ ਅੰਤ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਆਇਆ?	BOUND_STEM	ਕੰਨੇ ਦੀ ਥਾਂ ਲਾਂ ਲੱਗੀਆਂ	G	authored application	REVIEW_PENDING
+CP008-F11-006	‘ਹਿੱਸਾ’ ਤੋਂ ‘ਹਿੱਸੇਦਾਰ’ ਬਣਾਉਂਦੇ ਸਮੇਂ ‘ਦਾਰ’ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਮੂਲ ਰੂਪ ਦੇ ਅੰਤ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਆਇਆ?	BOUND_STEM	ਕੰਨੇ ਦੀ ਥਾਂ ਲਾਂ ਲੱਗੀਆਂ	G	authored application	REVIEW_PENDING
+CP008-F11-007	‘ਰਿਕਸ਼ਾ’ ਤੋਂ ‘ਰਿਕਸ਼ੇਵਾਲਾ’ ਬਣਾਉਂਦੇ ਸਮੇਂ ‘ਵਾਲਾ’ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਮੂਲ ਰੂਪ ਦੇ ਅੰਤ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਆਇਆ?	BOUND_STEM	ਕੰਨੇ ਦੀ ਥਾਂ ਲਾਂ ਲੱਗੀਆਂ	G	authored application	REVIEW_PENDING
+CP008-F11-008	‘ਪਹਿਰਾ’ ਤੋਂ ‘ਪਹਿਰੇਦਾਰ’ ਬਣਾਉਂਦੇ ਸਮੇਂ ‘ਦਾਰ’ ਜੋੜਨ ਤੋਂ ਪਹਿਲਾਂ ਮੂਲ ਰੂਪ ਦੇ ਅੰਤ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਆਇਆ?	BOUND_STEM	ਕੰਨੇ ਦੀ ਥਾਂ ਲਾਂ ਲੱਗੀਆਂ	G	authored application	REVIEW_PENDING
+WRD-V006	ਉਪਸਦਨ	WORD PREFIX	ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V081	ਬੇਫ਼ਿਕਰ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V085	ਬੇਮਿਸਾਲ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V101	ਗ਼ੈਰਮਹਿਦੂਦ	WORD PREFIX	ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V102	ਬੇਮਕਸਦ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V285	ਰਿਸ਼ਤੇਦਾਰ	WORD SUFFIX	ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V294	ਸੰਧੂਰਦਾਨੀ	WORD SUFFIX	ਦਾਨੀ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V311	ਹਕੀਕਤਪਸੰਦ	WORD SUFFIX	ਪਸੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V323	ਅੜ੍ਹਬਪੁਣਾ	WORD SUFFIX	ਪੁਣਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V326	ਕੰਗਾਲਪੁਣਾ	WORD SUFFIX	ਪੁਣਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V337	ਪਰਦਾਪੋਸ਼	WORD SUFFIX	ਪੋਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V338	ਅੰਗੀਠੀਪੋਸ਼	WORD SUFFIX	ਪੋਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V345	ਹੁੱਲੜਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V372	ਅਣਕਿਹਾ	WORD PREFIX	ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V373	ਅਣਸਿੱਖਿਆ	WORD PREFIX	ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V374	ਅਣਘੜਤ	WORD PREFIX	ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V375	ਅਣਛੋਹਿਆ	WORD PREFIX	ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V376	ਅਣਧੋਤਾ	WORD PREFIX	ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V377	ਅਣਪਛਾਤਾ	WORD PREFIX	ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V378	ਅਣਮੰਗਿਆ	WORD PREFIX	ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V379	ਅਣਮਿਥਿਆ	WORD PREFIX	ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V380	ਅਣਵੰਡਿਆ	WORD PREFIX	ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V381	ਅਣਵਿਆਹਿਆ	WORD PREFIX	ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V382	ਅਣਗਿਣਤ	WORD PREFIX	ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V383	ਅਣਛਪਿਆ	WORD PREFIX	ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V384	ਅਣਤੋਲਿਆ	WORD PREFIX	ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V385	ਅਣਖਾਧਾ	WORD PREFIX	ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V386	ਅਣਕੱਟਿਆ	WORD PREFIX	ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V387	ਅਧਖਿੜਿਆ	WORD PREFIX	ਅਧ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V388	ਅਧਨੰਗਾ	WORD PREFIX	ਅਧ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V389	ਅਧਮੀਟਿਆ	WORD PREFIX	ਅਧ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V390	ਅਧਵਾਟ	WORD PREFIX	ਅਧ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V391	ਅਧਿਨਾਇਕ	WORD PREFIX	ਅਧਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V392	ਅਨੁਸਰਨ	WORD PREFIX	ਅਨੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V393	ਅਨੁਸ਼ਾਸਨ	WORD PREFIX	ਅਨੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V394	ਅਨੁਕਰਨ	WORD PREFIX	ਅਨੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V395	ਅਨੁਗਾਮੀ	WORD PREFIX	ਅਨੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V396	ਅਨੁਦਾਨ	WORD PREFIX	ਅਨੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V397	ਅਨੁਪਾਤ	WORD PREFIX	ਅਨੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V398	ਅਨੁਮਤੀ	WORD PREFIX	ਅਨੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V399	ਅਨੁਮਾਨ	WORD PREFIX	ਅਨੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V400	ਅਨੁਯਾਈ	WORD PREFIX	ਅਨੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V401	ਅਨੁਭਵ	WORD PREFIX	ਅਨੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V402	ਅਪਵਾਦ	WORD PREFIX	ਅਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V403	ਅਪਭ੍ਰੰਸ਼	WORD PREFIX	ਅਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V404	ਅਭਿਨੈ	WORD PREFIX	ਅਭਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V405	ਅਭਿਲਾਸ਼ਾ	WORD PREFIX	ਅਭਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V406	ਅਭਿਵਿਅਕਤੀ	WORD PREFIX	ਅਭਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V407	ਅੰਤਰਸੂਝ	WORD PREFIX	ਅੰਤਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V408	ਅੰਤਰਦ੍ਰਿਸ਼ਟੀ	WORD PREFIX	ਅੰਤਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V409	ਅੰਤਰਪ੍ਰੇਰਨਾ	WORD PREFIX	ਅੰਤਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V410	ਅੰਤਰਭਾਵਨਾ	WORD PREFIX	ਅੰਤਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V411	ਅੰਤਰਵਿਭਾਗੀ	WORD PREFIX	ਅੰਤਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V412	ਉਤਕਰਸ਼	WORD PREFIX	ਉਤ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V413	ਉਤਪੰਨ	WORD PREFIX	ਉਤ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V414	ਉਤਪਾਦਕ	WORD PREFIX	ਉਤ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V415	ਉਪਸਹਾਇਕ	WORD PREFIX	ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V416	ਉਪਸਕੱਤਰ	WORD PREFIX	ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V417	ਉਪਸਮਿਤੀ	WORD PREFIX	ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V418	ਉਪਸਿਧਾਂਤ	WORD PREFIX	ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V419	ਉਪਕਥਾ	WORD PREFIX	ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V420	ਉਪਕੇਂਦਰ	WORD PREFIX	ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V421	ਉਪਖੇਤਰ	WORD PREFIX	ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V422	ਉਪਗ੍ਰਹਿ	WORD PREFIX	ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V423	ਉਪਦੀਪ	WORD PREFIX	ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V424	ਉਪਧਾਰਾ	WORD PREFIX	ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V425	ਉਪਨਾਇਕ	WORD PREFIX	ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V426	ਉਪਵਾਕ	WORD PREFIX	ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V427	ਉਪਵਿਭਾਗ	WORD PREFIX	ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V428	ਕਮਸਿਨ	WORD PREFIX	ਕਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V429	ਕੁਮੇਲ	WORD PREFIX	ਕੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V430	ਕੁਸੰਗਤ	WORD PREFIX	ਕੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V431	ਖ਼ੁਸ਼ਖ਼ਤ	WORD PREFIX	ਖ਼ੁਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V432	ਖ਼ੁਸ਼ਮਿਜ਼ਾਜ	WORD PREFIX	ਖ਼ੁਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V433	ਖ਼ੁਸ਼ਫ਼ਹਿਮੀ	WORD PREFIX	ਖ਼ੁਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V434	ਖ਼ੁਸ਼ਤਬੀਅਤ	WORD PREFIX	ਖ਼ੁਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V435	ਖ਼ੁਸ਼ਨੁਮਾ	WORD PREFIX	ਖ਼ੁਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V436	ਖ਼ੁਸ਼ਗਵਾਰ	WORD PREFIX	ਖ਼ੁਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V437	ਗ਼ੈਰਕੁਦਰਤੀ	WORD PREFIX	ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V438	ਗ਼ੈਰਮੁਕੰਮਲ	WORD PREFIX	ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V439	ਗ਼ੈਰਰਸਮੀ	WORD PREFIX	ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V440	ਗ਼ੈਰਮਾਮੂਲੀ	WORD PREFIX	ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V441	ਗ਼ੈਰਯਕੀਨੀ	WORD PREFIX	ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V442	ਗ਼ੈਰਮੌਜੂਦਗੀ	WORD PREFIX	ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V443	ਗ਼ੈਰਮੁਨਾਸਬ	WORD PREFIX	ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V444	ਗ਼ੈਰਕਾਸ਼ਤਕਾਰ	WORD PREFIX	ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V445	ਗ਼ੈਰਫ਼ਾਨੀ	WORD PREFIX	ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V446	ਚੌਗੁਣਾ	WORD PREFIX	ਚੌ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V447	ਚੌਖਟਾ	WORD PREFIX	ਚੌ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V448	ਤ੍ਰਿਸ਼ੂਲ	WORD PREFIX	ਤ੍ਰਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V449	ਤ੍ਰਿਗੁਣ	WORD PREFIX	ਤ੍ਰਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V450	ਤ੍ਰਿਭਵਨ	WORD PREFIX	ਤ੍ਰਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V451	ਤ੍ਰਿਮੂਰਤੀ	WORD PREFIX	ਤ੍ਰਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V452	ਦਰਹਕੀਕਤ	WORD PREFIX	ਦਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V453	ਦਰਗੁਜ਼ਰ	WORD PREFIX	ਦਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V454	ਦੁਅਰਥੀ	WORD PREFIX	ਦੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V455	ਦੁਸਾਲਾ	WORD PREFIX	ਦੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V456	ਦੁਤਾਰਾ	WORD PREFIX	ਦੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V457	ਦੁਧਾਰੀ	WORD PREFIX	ਦੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V458	ਦੁਪੱਖੀ	WORD PREFIX	ਦੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V459	ਦੁਪਾਸਾ	WORD PREFIX	ਦੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V460	ਦੁਮਾਤ੍ਰਿਕ	WORD PREFIX	ਦੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V461	ਦੁਰਜਨ	WORD PREFIX	ਦੁਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V462	ਦੁਰਬਲ	WORD PREFIX	ਦੁਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V463	ਦੁਰਮੱਤ	WORD PREFIX	ਦੁਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V464	ਦੁਰਵਰਤੋਂ	WORD PREFIX	ਦੁਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V465	ਦੁਰਗਮ	WORD PREFIX	ਦੁਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V466	ਨਾਖ਼ੁਸ਼	WORD PREFIX	ਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V467	ਨਾਕਾਬਲ	WORD PREFIX	ਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V468	ਨਾਸ਼ੁਕਰਾ	WORD PREFIX	ਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V469	ਨਾਹਮਵਾਰ	WORD PREFIX	ਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V470	ਨਾਸ਼ਾਦ	WORD PREFIX	ਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V471	ਨਿਰਸੰਕੋਚ	WORD PREFIX	ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V472	ਨਿਰਸੰਤਾਨ	WORD PREFIX	ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V473	ਨਿਰਸੰਦੇਹ	WORD PREFIX	ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V474	ਨਿਰਹੰਕਾਰ	WORD PREFIX	ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V475	ਨਿਰਗੰਧ	WORD PREFIX	ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V476	ਨਿਰਗੁਣ	WORD PREFIX	ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V477	ਨਿਰਛਲ	WORD PREFIX	ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V478	ਨਿਰਜਨ	WORD PREFIX	ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V479	ਨਿਰਜੀਵ	WORD PREFIX	ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V480	ਨਿਰਧਨ	WORD PREFIX	ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V481	ਨਿਰਪੱਖ	WORD PREFIX	ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V482	ਨਿਰਬਲ	WORD PREFIX	ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V483	ਨਿਰਮੂਲ	WORD PREFIX	ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V484	ਪਰਨਾਰੀ	WORD PREFIX	ਪਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V485	ਪਰਪੁਰਖ	WORD PREFIX	ਪਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V486	ਪੇਸ਼ਗੀ	WORD PREFIX	ਪੇਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V487	ਪ੍ਰਤਿਸ਼ਤ	WORD PREFIX	ਪ੍ਰਤਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V488	ਪ੍ਰਤਿਕਿਰਿਆ	WORD PREFIX	ਪ੍ਰਤਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V489	ਪ੍ਰਤਿਨਾਇਕ	WORD PREFIX	ਪ੍ਰਤਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V490	ਪ੍ਰਤਿਬੰਧ	WORD PREFIX	ਪ੍ਰਤਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V491	ਪ੍ਰਤਿਗਾਮੀ	WORD PREFIX	ਪ੍ਰਤਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V492	ਬਦਜ਼ਬਾਨ	WORD PREFIX	ਬਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V493	ਬਦਦੁਆ	WORD PREFIX	ਬਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V494	ਬਦਹਾਲ	WORD PREFIX	ਬਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V495	ਬਦਗੁਮਾਨ	WORD PREFIX	ਬਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V496	ਬਦਦਿਆਨਤ	WORD PREFIX	ਬਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V497	ਬਦਸਲੂਕੀ	WORD PREFIX	ਬਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V498	ਬਹੁਭੁਜ	WORD PREFIX	ਬਹੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V499	ਬਹੁਮੁਖੀ	WORD PREFIX	ਬਹੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V500	ਬਹੁਗੁਣਾ	WORD PREFIX	ਬਹੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V501	ਬਹੁਮੁੱਲਾ	WORD PREFIX	ਬਹੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V502	ਬਹੁਰੰਗੀ	WORD PREFIX	ਬਹੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V503	ਬਹੁਸੰਮਤੀ	WORD PREFIX	ਬਹੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V504	ਬਾਅਸਰ	WORD PREFIX	ਬਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V505	ਬਾਦਲੀਲ	WORD PREFIX	ਬਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V506	ਬਾਰਸੂਖ	WORD PREFIX	ਬਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V507	ਬਾਵਰਦੀ	WORD PREFIX	ਬਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V508	ਬੇਤਰਸ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V509	ਬੇਇਲਾਜ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V510	ਬੇਹਥਿਆਰ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V511	ਬੇਹਰਕਤ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V512	ਬੇਅੰਤ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V513	ਬੇਅਦਬ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V514	ਬੇਆਸ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V515	ਬੇਇਨਸਾਫ਼ੀ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V516	ਬੇਸਬਰ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V517	ਬੇਸਮਝ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V518	ਬੇਸੁਆਦ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V519	ਬੇਸ਼ੱਕ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V520	ਬੇਹੱਦ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V521	ਬੇਹਾਲ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V522	ਬੇਹਿਸਾਬ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V523	ਬੇਹਿੰਮਤ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V524	ਬੇਹੁਨਰ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V525	ਬੇਖ਼ਤਾ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V526	ਬੇਇਲਮ	WORD PREFIX	ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V527	ਲਾਜ਼ਵਾਲ	WORD PREFIX	ਲਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V528	ਲਾਮਹਿਦੂਦ	WORD PREFIX	ਲਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V529	ਸਹਿਹੋਂਦ	WORD PREFIX	ਸਹਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V530	ਸਹਿਧਰਮੀ	WORD PREFIX	ਸਹਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V531	ਸਹਿਭੋਜ	WORD PREFIX	ਸਹਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V532	ਸਹਿਕਾਰਤਾ	WORD PREFIX	ਸਹਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V533	ਹਮਕੌਮ	WORD PREFIX	ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V534	ਹਮਜ਼ਬਾਨ	WORD PREFIX	ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V535	ਹਮਦਮ	WORD PREFIX	ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V536	ਹਮਪੇਸ਼ਾ	WORD PREFIX	ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V537	ਹਮਰਾਏ	WORD PREFIX	ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V538	ਹਮਰਾਹ	WORD PREFIX	ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V539	ਹਮਵਜ਼ਨ	WORD PREFIX	ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V540	ਹਮਕਾਫ਼ੀਆ	WORD PREFIX	ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V541	ਉਚਾਈ	WORD SUFFIX	ਆਈ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V542	ਚੜ੍ਹਾਈ	WORD SUFFIX	ਆਈ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V543	ਲੜਾਈ	WORD SUFFIX	ਆਈ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V544	ਪੜ੍ਹਾਈ	WORD SUFFIX	ਆਈ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V545	ਕਮਾਈ	WORD SUFFIX	ਆਈ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V546	ਕਢਾਈ	WORD SUFFIX	ਆਈ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V547	ਰੰਗਾਈ	WORD SUFFIX	ਆਈ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V548	ਛਪਾਈ	WORD SUFFIX	ਆਈ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V549	ਸਿਲਾਈ	WORD SUFFIX	ਆਈ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V550	ਈਰਖਾਲੂ	WORD SUFFIX	ਆਲੂ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V551	ਕਿਰਪਾਲੂ	WORD SUFFIX	ਆਲੂ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V552	ਝਗੜਾਲੂ	WORD SUFFIX	ਆਲੂ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V553	ਉਪਨਿਆਸਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V554	ਇਤਿਹਾਸਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V555	ਸਨਅਤਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V556	ਸਮੀਖਿਆਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V557	ਸਲਾਹਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V558	ਸੁਲੇਖਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V559	ਕਥਾਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V560	ਕਿੱਸਾਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V561	ਕੋਸ਼ਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V562	ਖਪਤਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V563	ਖੋਜਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V564	ਗੱਦਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V565	ਗਲਪਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V566	ਗ੍ਰੰਥਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V567	ਕਾਸ਼ਤਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V568	ਉਲਥਾਕਾਰ	WORD SUFFIX	ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V569	ਅਸਲਾਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V570	ਸਫ਼ਾਰਤਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V571	ਹਥਿਆਰਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V572	ਕਬਾੜਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V573	ਕਬੂਤਰਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V574	ਚੁੰਗੀਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V575	ਛਾਪਾਖ਼ਾਨਾ	WORD SUFFIX	ਖ਼ਾਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V576	ਗੋਸ਼ਤਖ਼ੋਰ	WORD SUFFIX	ਖ਼ੋਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V577	ਵੱਢੀਖ਼ੋਰ	WORD SUFFIX	ਖ਼ੋਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V578	ਮੁਨਾਫ਼ੇਖ਼ੋਰ	WORD SUFFIX	ਖ਼ੋਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V579	ਜਮ੍ਹਾਖ਼ੋਰ	WORD SUFFIX	ਖ਼ੋਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V580	ਤਲਬਗਾਰ	WORD SUFFIX	ਗਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V581	ਪਰਹੇਜ਼ਗਾਰ	WORD SUFFIX	ਗਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V582	ਯਾਦਗਾਰ	WORD SUFFIX	ਗਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V583	ਮਾਹੀਗੀਰ	WORD SUFFIX	ਗੀਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V584	ਰਾਹਗੀਰ	WORD SUFFIX	ਗੀਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V585	ਪੀਰਜ਼ਾਦਾ	WORD SUFFIX	ਜ਼ਾਦਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V586	ਖ਼ਾਨਜ਼ਾਦਾ	WORD SUFFIX	ਜ਼ਾਦਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V587	ਨਾਰੀਤਵ	WORD SUFFIX	ਤਵ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V588	ਵਿਅਕਤਿਤਵ	WORD SUFFIX	ਤਵ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V589	ਅਸਤਿਤਵ	WORD SUFFIX	ਤਵ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V590	ਉਚਿਤਤਾ	WORD SUFFIX	ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V591	ਉਤਸੁਕਤਾ	WORD SUFFIX	ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V592	ਉੱਤਮਤਾ	WORD SUFFIX	ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V593	ਉਦਾਰਤਾ	WORD SUFFIX	ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V594	ਉਪਯੋਗਤਾ	WORD SUFFIX	ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V595	ਪਵਿੱਤਰਤਾ	WORD SUFFIX	ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V596	ਸਪਸ਼ਟਤਾ	WORD SUFFIX	ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V597	ਸੁਤੰਤਰਤਾ	WORD SUFFIX	ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V598	ਗੰਭੀਰਤਾ	WORD SUFFIX	ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V599	ਮਨੁੱਖਤਾ	WORD SUFFIX	ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V600	ਨਿਰਭੈਤਾ	WORD SUFFIX	ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V601	ਨਿਮਰਤਾ	WORD SUFFIX	ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V602	ਮਿੱਤਰਤਾ	WORD SUFFIX	ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V603	ਸੰਧੂਰਦਾਨ	WORD SUFFIX	ਦਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V604	ਅਤਰਦਾਨੀ	WORD SUFFIX	ਦਾਨੀ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V605	ਗੂੰਦਦਾਨੀ	WORD SUFFIX	ਦਾਨੀ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V606	ਚਾਹਦਾਨੀ	WORD SUFFIX	ਦਾਨੀ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V607	ਨਮਕਦਾਨੀ	WORD SUFFIX	ਦਾਨੀ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V608	ਅਸਰਦਾਰ	WORD SUFFIX	ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V609	ਅਹੁਦੇਦਾਰ	WORD SUFFIX	ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V610	ਸਮਝਦਾਰ	WORD SUFFIX	ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V611	ਸੂਬੇਦਾਰ	WORD SUFFIX	ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V612	ਸੇਵਾਦਾਰ	WORD SUFFIX	ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V613	ਸ਼ਾਨਦਾਰ	WORD SUFFIX	ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V614	ਹਵਾਦਾਰ	WORD SUFFIX	ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V615	ਕਰਜ਼ਦਾਰ	WORD SUFFIX	ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V616	ਕਿਰਾਏਦਾਰ	WORD SUFFIX	ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V617	ਖ਼ਬਰਦਾਰ	WORD SUFFIX	ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V618	ਗੰਢਦਾਰ	WORD SUFFIX	ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V619	ਚਮਕਦਾਰ	WORD SUFFIX	ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V620	ਚੂੜੀਦਾਰ	WORD SUFFIX	ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V621	ਪਹਿਰੇਦਾਰ	WORD SUFFIX	ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V622	ਅਫ਼ਸੋਸਨਾਕ	WORD SUFFIX	ਨਾਕ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V623	ਗ਼ਮਨਾਕ	WORD SUFFIX	ਨਾਕ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V624	ਦਹਿਸ਼ਤਨਾਕ	WORD SUFFIX	ਨਾਕ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V625	ਵਹਿਸ਼ਤਨਾਕ	WORD SUFFIX	ਨਾਕ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V626	ਰੁੱਖਾਪਣ	WORD SUFFIX	ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V627	ਓਪਰਾਪਣ	WORD SUFFIX	ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V628	ਅਧੂਰਾਪਣ	WORD SUFFIX	ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V629	ਸੰਘਣਾਪਣ	WORD SUFFIX	ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V630	ਸੁਥਰਾਪਣ	WORD SUFFIX	ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V631	ਸੁਰੀਲਾਪਣ	WORD SUFFIX	ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V632	ਹਲਕਾਪਣ	WORD SUFFIX	ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V633	ਖਾਰਾਪਣ	WORD SUFFIX	ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V634	ਖੁਰਦਰਾਪਣ	WORD SUFFIX	ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V635	ਗਾੜ੍ਹਾਪਣ	WORD SUFFIX	ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V636	ਛੋਟਾਪਣ	WORD SUFFIX	ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V637	ਟੇਢਾਪਣ	WORD SUFFIX	ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V638	ਤਿੱਖਾਪਣ	WORD SUFFIX	ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V639	ਧੁੰਦਲਾਪਣ	WORD SUFFIX	ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V640	ਐਸ਼ਪਸੰਦ	WORD SUFFIX	ਪਸੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V641	ਸਫ਼ਾਈਪਸੰਦ	WORD SUFFIX	ਪਸੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V642	ਹੱਕਪਸੰਦ	WORD SUFFIX	ਪਸੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V643	ਖ਼ੁਦਪਸੰਦ	WORD SUFFIX	ਪਸੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V644	ਅੱਲ੍ਹੜਪੁਣਾ	WORD SUFFIX	ਪੁਣਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V645	ਸਾਊਪੁਣਾ	WORD SUFFIX	ਪੁਣਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V646	ਉਤਸ਼ਾਹਪੂਰਵਕ	WORD SUFFIX	ਪੂਰਵਕ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V647	ਆਦਰਪੂਰਵਕ	WORD SUFFIX	ਪੂਰਵਕ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V648	ਖੱਦਰਪੋਸ਼	WORD SUFFIX	ਪੋਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V649	ਨਿਕਾਬਪੋਸ਼	WORD SUFFIX	ਪੋਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V650	ਬੁਰਕਾਪੋਸ਼	WORD SUFFIX	ਪੋਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V651	ਸ਼ਤਰੰਜਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V652	ਸ਼ੇਖ਼ੀਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V653	ਕਬੂਤਰਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V654	ਜੰਗਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V655	ਹਵਾਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V656	ਮੁੱਕੇਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V657	ਬੱਲੇਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V658	ਬਹਾਨੇਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V659	ਸੌਦੇਬਾਜ਼	WORD SUFFIX	ਬਾਜ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V660	ਸੀਲਬੰਦ	WORD SUFFIX	ਬੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V661	ਬਕਤਰਬੰਦ	WORD SUFFIX	ਬੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V662	ਬਾਜ਼ੂਬੰਦ	WORD SUFFIX	ਬੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V663	ਡੱਬੇਬੰਦ	WORD SUFFIX	ਬੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V664	ਇਹਸਾਨਮੰਦ	WORD SUFFIX	ਮੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V665	ਹੁਨਰਮੰਦ	WORD SUFFIX	ਮੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V666	ਜ਼ਰੂਰਤਮੰਦ	WORD SUFFIX	ਮੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V667	ਦੌਲਤਮੰਦ	WORD SUFFIX	ਮੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V668	ਫ਼ਿਕਰਮੰਦ	WORD SUFFIX	ਮੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V669	ਥਕਾਵਟ	WORD SUFFIX	ਆਵਟ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V670	ਗਿਰਾਵਟ	WORD SUFFIX	ਆਵਟ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V671	ਸੰਤੋਖਵਾਨ	WORD SUFFIX	ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V672	ਸੂਝਵਾਨ	WORD SUFFIX	ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V673	ਕਲਾਵਾਨ	WORD SUFFIX	ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V674	ਚਰਿੱਤਰਵਾਨ	WORD SUFFIX	ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V675	ਤਰਸਵਾਨ	WORD SUFFIX	ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V676	ਧੀਰਜਵਾਨ	WORD SUFFIX	ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V677	ਨੀਤੀਵਾਨ	WORD SUFFIX	ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V678	ਪ੍ਰਤਿਭਾਵਾਨ	WORD SUFFIX	ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V679	ਵਿਚਾਰਵਾਨ	WORD SUFFIX	ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V680	ਗੱਡੀਵਾਨ	WORD SUFFIX	ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V681	ਕ੍ਰੋਧਵਾਨ	WORD SUFFIX	ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V682	ਸਿਦਕਵਾਨ	WORD SUFFIX	ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V683	ਸੰਪਤੀਸ਼ਾਲੀ	WORD SUFFIX	ਸ਼ਾਲੀ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V684	ਰੱਖਣਹਾਰ	WORD SUFFIX	ਹਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V685	ਸੋਖਣਹਾਰ	WORD SUFFIX	ਹਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V686	ਉਤਸ਼ਾਹਹੀਣ	WORD SUFFIX	ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V687	ਅਨੁਭਵਹੀਣ	WORD SUFFIX	ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V688	ਅਰਥਹੀਣ	WORD SUFFIX	ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V689	ਆਸਹੀਣ	WORD SUFFIX	ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V690	ਸੰਤਾਨਹੀਣ	WORD SUFFIX	ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V691	ਸਾਹਸਹੀਣ	WORD SUFFIX	ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V692	ਸੁਰਹੀਣ	WORD SUFFIX	ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V693	ਸ਼ਕਤੀਹੀਣ	WORD SUFFIX	ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V694	ਗਤੀਹੀਣ	WORD SUFFIX	ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V695	ਪ੍ਰਭਾਵਹੀਣ	WORD SUFFIX	ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V696	ਮੰਤਵਹੀਣ	WORD SUFFIX	ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V697	ਰਸਹੀਣ	WORD SUFFIX	ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V698	ਵਿਸ਼ਵਾਸਹੀਣ	WORD SUFFIX	ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V699	ਵਿਚਾਰਹੀਣ	WORD SUFFIX	ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+WRD-V700	ਯੁਕਤੀਪੂਰਵਕ	WORD SUFFIX	ਪੂਰਵਕ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V075	ਬੇਫ਼ਿਕਰ	DERIVATION PREFIX	ਫ਼ਿਕਰ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V127	ਅਣਕਿਹਾ	DERIVATION PREFIX	ਕਿਹਾ / ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V128	ਅਣਸਿੱਖਿਆ	DERIVATION PREFIX	ਸਿੱਖਿਆ / ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V129	ਅਣਧੋਤਾ	DERIVATION PREFIX	ਧੋਤਾ / ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V130	ਅਣਮਿਥਿਆ	DERIVATION PREFIX	ਮਿਥਿਆ / ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V131	ਅਣਵਿਆਹਿਆ	DERIVATION PREFIX	ਵਿਆਹਿਆ / ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V132	ਅਣਖਾਧਾ	DERIVATION PREFIX	ਖਾਧਾ / ਅਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V133	ਅਧਨੰਗਾ	DERIVATION PREFIX	ਨੰਗਾ / ਅਧ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V134	ਅਧਵਾਟ	DERIVATION PREFIX	ਵਾਟ / ਅਧ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V135	ਅੰਤਰਸੂਝ	DERIVATION PREFIX	ਸੂਝ / ਅੰਤਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V136	ਅੰਤਰਦ੍ਰਿਸ਼ਟੀ	DERIVATION PREFIX	ਦ੍ਰਿਸ਼ਟੀ / ਅੰਤਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V137	ਅੰਤਰਪ੍ਰੇਰਨਾ	DERIVATION PREFIX	ਪ੍ਰੇਰਨਾ / ਅੰਤਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V138	ਅੰਤਰਭਾਵਨਾ	DERIVATION PREFIX	ਭਾਵਨਾ / ਅੰਤਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V139	ਅੰਤਰਵਿਭਾਗੀ	DERIVATION PREFIX	ਵਿਭਾਗੀ / ਅੰਤਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V140	ਉਪਸਹਾਇਕ	DERIVATION PREFIX	ਸਹਾਇਕ / ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V141	ਉਪਸਕੱਤਰ	DERIVATION PREFIX	ਸਕੱਤਰ / ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V142	ਉਪਸਮਿਤੀ	DERIVATION PREFIX	ਸਮਿਤੀ / ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V143	ਉਪਸਿਧਾਂਤ	DERIVATION PREFIX	ਸਿਧਾਂਤ / ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V144	ਉਪਕਥਾ	DERIVATION PREFIX	ਕਥਾ / ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V145	ਉਪਕੇਂਦਰ	DERIVATION PREFIX	ਕੇਂਦਰ / ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V146	ਉਪਖੇਤਰ	DERIVATION PREFIX	ਖੇਤਰ / ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V147	ਉਪਗ੍ਰਹਿ	DERIVATION PREFIX	ਗ੍ਰਹਿ / ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V148	ਉਪਦੀਪ	DERIVATION PREFIX	ਦੀਪ / ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V149	ਉਪਧਾਰਾ	DERIVATION PREFIX	ਧਾਰਾ / ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V150	ਉਪਨਾਇਕ	DERIVATION PREFIX	ਨਾਇਕ / ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V151	ਉਪਵਾਕ	DERIVATION PREFIX	ਵਾਕ / ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V152	ਉਪਵਿਭਾਗ	DERIVATION PREFIX	ਵਿਭਾਗ / ਉਪ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V153	ਕੁਸੰਗਤ	DERIVATION PREFIX	ਸੰਗਤ / ਕੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V154	ਖ਼ੁਸ਼ਖ਼ਤ	DERIVATION PREFIX	ਖ਼ਤ / ਖ਼ੁਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V155	ਖ਼ੁਸ਼ਮਿਜ਼ਾਜ	DERIVATION PREFIX	ਮਿਜ਼ਾਜ / ਖ਼ੁਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V156	ਖ਼ੁਸ਼ਤਬੀਅਤ	DERIVATION PREFIX	ਤਬੀਅਤ / ਖ਼ੁਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V157	ਗ਼ੈਰਮੁਕੰਮਲ	DERIVATION PREFIX	ਮੁਕੰਮਲ / ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V158	ਗ਼ੈਰਰਸਮੀ	DERIVATION PREFIX	ਰਸਮੀ / ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V159	ਗ਼ੈਰਮਾਮੂਲੀ	DERIVATION PREFIX	ਮਾਮੂਲੀ / ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V160	ਗ਼ੈਰਯਕੀਨੀ	DERIVATION PREFIX	ਯਕੀਨੀ / ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V161	ਗ਼ੈਰਮੌਜੂਦਗੀ	DERIVATION PREFIX	ਮੌਜੂਦਗੀ / ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V162	ਗ਼ੈਰਮੁਨਾਸਬ	DERIVATION PREFIX	ਮੁਨਾਸਬ / ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V163	ਗ਼ੈਰਕਾਸ਼ਤਕਾਰ	DERIVATION PREFIX	ਕਾਸ਼ਤਕਾਰ / ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V164	ਗ਼ੈਰਫ਼ਾਨੀ	DERIVATION PREFIX	ਫ਼ਾਨੀ / ਗ਼ੈਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V165	ਚੌਗੁਣਾ	DERIVATION PREFIX	ਗੁਣਾ / ਚੌ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V166	ਤ੍ਰਿਗੁਣ	DERIVATION PREFIX	ਗੁਣ / ਤ੍ਰਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V167	ਤ੍ਰਿਭਵਨ	DERIVATION PREFIX	ਭਵਨ / ਤ੍ਰਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V168	ਤ੍ਰਿਮੂਰਤੀ	DERIVATION PREFIX	ਮੂਰਤੀ / ਤ੍ਰਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V169	ਦਰਹਕੀਕਤ	DERIVATION PREFIX	ਹਕੀਕਤ / ਦਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V170	ਦੁਅਰਥੀ	DERIVATION PREFIX	ਅਰਥੀ / ਦੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V171	ਦੁਤਾਰਾ	DERIVATION PREFIX	ਤਾਰਾ / ਦੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V172	ਦੁਧਾਰੀ	DERIVATION PREFIX	ਧਾਰੀ / ਦੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V173	ਦੁਪੱਖੀ	DERIVATION PREFIX	ਪੱਖੀ / ਦੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V174	ਦੁਪਾਸਾ	DERIVATION PREFIX	ਪਾਸਾ / ਦੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V175	ਦੁਰਜਨ	DERIVATION PREFIX	ਜਨ / ਦੁਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V176	ਦੁਰਬਲ	DERIVATION PREFIX	ਬਲ / ਦੁਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V177	ਦੁਰਮੱਤ	DERIVATION PREFIX	ਮੱਤ / ਦੁਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V178	ਦੁਰਵਰਤੋਂ	DERIVATION PREFIX	ਵਰਤੋਂ / ਦੁਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V179	ਨਾਖ਼ੁਸ਼	DERIVATION PREFIX	ਖ਼ੁਸ਼ / ਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V180	ਨਾਕਾਬਲ	DERIVATION PREFIX	ਕਾਬਲ / ਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V181	ਨਾਹਮਵਾਰ	DERIVATION PREFIX	ਹਮਵਾਰ / ਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V182	ਨਾਸ਼ਾਦ	DERIVATION PREFIX	ਸ਼ਾਦ / ਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V183	ਨਿਰਸੰਕੋਚ	DERIVATION PREFIX	ਸੰਕੋਚ / ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V184	ਨਿਰਸੰਤਾਨ	DERIVATION PREFIX	ਸੰਤਾਨ / ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V185	ਨਿਰਸੰਦੇਹ	DERIVATION PREFIX	ਸੰਦੇਹ / ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V186	ਨਿਰਗੰਧ	DERIVATION PREFIX	ਗੰਧ / ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V187	ਨਿਰਗੁਣ	DERIVATION PREFIX	ਗੁਣ / ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V188	ਨਿਰਜਨ	DERIVATION PREFIX	ਜਨ / ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V189	ਨਿਰਜੀਵ	DERIVATION PREFIX	ਜੀਵ / ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V190	ਨਿਰਧਨ	DERIVATION PREFIX	ਧਨ / ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V191	ਨਿਰਪੱਖ	DERIVATION PREFIX	ਪੱਖ / ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V192	ਨਿਰਬਲ	DERIVATION PREFIX	ਬਲ / ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V193	ਨਿਰਮੂਲ	DERIVATION PREFIX	ਮੂਲ / ਨਿਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V194	ਪਰਨਾਰੀ	DERIVATION PREFIX	ਨਾਰੀ / ਪਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V195	ਪ੍ਰਤਿਕਿਰਿਆ	DERIVATION PREFIX	ਕਿਰਿਆ / ਪ੍ਰਤਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V196	ਪ੍ਰਤਿਨਾਇਕ	DERIVATION PREFIX	ਨਾਇਕ / ਪ੍ਰਤਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V197	ਬਦਜ਼ਬਾਨ	DERIVATION PREFIX	ਜ਼ਬਾਨ / ਬਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V198	ਬਦਦੁਆ	DERIVATION PREFIX	ਦੁਆ / ਬਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V199	ਬਦਹਾਲ	DERIVATION PREFIX	ਹਾਲ / ਬਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V200	ਬਦਗੁਮਾਨ	DERIVATION PREFIX	ਗੁਮਾਨ / ਬਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V201	ਬਦਦਿਆਨਤ	DERIVATION PREFIX	ਦਿਆਨਤ / ਬਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V202	ਬਹੁਭੁਜ	DERIVATION PREFIX	ਭੁਜ / ਬਹੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V203	ਬਹੁਮੁਖੀ	DERIVATION PREFIX	ਮੁਖੀ / ਬਹੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V204	ਬਹੁਗੁਣਾ	DERIVATION PREFIX	ਗੁਣਾ / ਬਹੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V205	ਬਹੁਸੰਮਤੀ	DERIVATION PREFIX	ਸੰਮਤੀ / ਬਹੁ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V206	ਬਾਅਸਰ	DERIVATION PREFIX	ਅਸਰ / ਬਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V207	ਬਾਦਲੀਲ	DERIVATION PREFIX	ਦਲੀਲ / ਬਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V208	ਬਾਵਰਦੀ	DERIVATION PREFIX	ਵਰਦੀ / ਬਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V209	ਬੇਤਰਸ	DERIVATION PREFIX	ਤਰਸ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V210	ਬੇਇਲਾਜ	DERIVATION PREFIX	ਇਲਾਜ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V211	ਬੇਹਥਿਆਰ	DERIVATION PREFIX	ਹਥਿਆਰ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V212	ਬੇਹਰਕਤ	DERIVATION PREFIX	ਹਰਕਤ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V213	ਬੇਅੰਤ	DERIVATION PREFIX	ਅੰਤ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V214	ਬੇਅਦਬ	DERIVATION PREFIX	ਅਦਬ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V215	ਬੇਆਸ	DERIVATION PREFIX	ਆਸ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V216	ਬੇਸਬਰ	DERIVATION PREFIX	ਸਬਰ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V217	ਬੇਸਮਝ	DERIVATION PREFIX	ਸਮਝ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V218	ਬੇਸ਼ੱਕ	DERIVATION PREFIX	ਸ਼ੱਕ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V219	ਬੇਹੱਦ	DERIVATION PREFIX	ਹੱਦ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V220	ਬੇਹਾਲ	DERIVATION PREFIX	ਹਾਲ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V221	ਬੇਹਿਸਾਬ	DERIVATION PREFIX	ਹਿਸਾਬ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V222	ਬੇਹਿੰਮਤ	DERIVATION PREFIX	ਹਿੰਮਤ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V223	ਬੇਹੁਨਰ	DERIVATION PREFIX	ਹੁਨਰ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V224	ਬੇਖ਼ਤਾ	DERIVATION PREFIX	ਖ਼ਤਾ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V225	ਬੇਇਲਮ	DERIVATION PREFIX	ਇਲਮ / ਬੇ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V226	ਲਾਜ਼ਵਾਲ	DERIVATION PREFIX	ਜ਼ਵਾਲ / ਲਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V227	ਲਾਮਹਿਦੂਦ	DERIVATION PREFIX	ਮਹਿਦੂਦ / ਲਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V228	ਸਹਿਹੋਂਦ	DERIVATION PREFIX	ਹੋਂਦ / ਸਹਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V229	ਸਹਿਧਰਮੀ	DERIVATION PREFIX	ਧਰਮੀ / ਸਹਿ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V230	ਹਮਕੌਮ	DERIVATION PREFIX	ਕੌਮ / ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V231	ਹਮਜ਼ਬਾਨ	DERIVATION PREFIX	ਜ਼ਬਾਨ / ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V232	ਹਮਦਮ	DERIVATION PREFIX	ਦਮ / ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V233	ਹਮਪੇਸ਼ਾ	DERIVATION PREFIX	ਪੇਸ਼ਾ / ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V234	ਹਮਰਾਏ	DERIVATION PREFIX	ਰਾਏ / ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V235	ਹਮਰਾਹ	DERIVATION PREFIX	ਰਾਹ / ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V236	ਹਮਵਜ਼ਨ	DERIVATION PREFIX	ਵਜ਼ਨ / ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V237	ਹਮਕਾਫ਼ੀਆ	DERIVATION PREFIX	ਕਾਫ਼ੀਆ / ਹਮ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V238	ਉਪਨਿਆਸਕਾਰ	DERIVATION SUFFIX	ਉਪਨਿਆਸ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V239	ਇਤਿਹਾਸਕਾਰ	DERIVATION SUFFIX	ਇਤਿਹਾਸ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V240	ਸਨਅਤਕਾਰ	DERIVATION SUFFIX	ਸਨਅਤ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V241	ਸਮੀਖਿਆਕਾਰ	DERIVATION SUFFIX	ਸਮੀਖਿਆ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V242	ਸਲਾਹਕਾਰ	DERIVATION SUFFIX	ਸਲਾਹ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V243	ਸੁਲੇਖਕਾਰ	DERIVATION SUFFIX	ਸੁਲੇਖ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V244	ਕਥਾਕਾਰ	DERIVATION SUFFIX	ਕਥਾ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V245	ਕਿੱਸਾਕਾਰ	DERIVATION SUFFIX	ਕਿੱਸਾ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V246	ਕੋਸ਼ਕਾਰ	DERIVATION SUFFIX	ਕੋਸ਼ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V247	ਖਪਤਕਾਰ	DERIVATION SUFFIX	ਖਪਤ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V248	ਖੋਜਕਾਰ	DERIVATION SUFFIX	ਖੋਜ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V249	ਗੱਦਕਾਰ	DERIVATION SUFFIX	ਗੱਦ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V250	ਗਲਪਕਾਰ	DERIVATION SUFFIX	ਗਲਪ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V251	ਗ੍ਰੰਥਕਾਰ	DERIVATION SUFFIX	ਗ੍ਰੰਥ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V252	ਕਾਸ਼ਤਕਾਰ	DERIVATION SUFFIX	ਕਾਸ਼ਤ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V253	ਉਲਥਾਕਾਰ	DERIVATION SUFFIX	ਉਲਥਾ / ਕਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V254	ਅਸਲਾਖ਼ਾਨਾ	DERIVATION SUFFIX	ਅਸਲਾ / ਖ਼ਾਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V255	ਸਫ਼ਾਰਤਖ਼ਾਨਾ	DERIVATION SUFFIX	ਸਫ਼ਾਰਤ / ਖ਼ਾਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V256	ਹਥਿਆਰਖ਼ਾਨਾ	DERIVATION SUFFIX	ਹਥਿਆਰ / ਖ਼ਾਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V257	ਕਬਾੜਖ਼ਾਨਾ	DERIVATION SUFFIX	ਕਬਾੜ / ਖ਼ਾਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V258	ਕਬੂਤਰਖ਼ਾਨਾ	DERIVATION SUFFIX	ਕਬੂਤਰ / ਖ਼ਾਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V259	ਚੁੰਗੀਖ਼ਾਨਾ	DERIVATION SUFFIX	ਚੁੰਗੀ / ਖ਼ਾਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V260	ਛਾਪਾਖ਼ਾਨਾ	DERIVATION SUFFIX	ਛਾਪਾ / ਖ਼ਾਨਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V261	ਗੋਸ਼ਤਖ਼ੋਰ	DERIVATION SUFFIX	ਗੋਸ਼ਤ / ਖ਼ੋਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V262	ਵੱਢੀਖ਼ੋਰ	DERIVATION SUFFIX	ਵੱਢੀ / ਖ਼ੋਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V263	ਤਲਬਗਾਰ	DERIVATION SUFFIX	ਤਲਬ / ਗਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V264	ਪਰਹੇਜ਼ਗਾਰ	DERIVATION SUFFIX	ਪਰਹੇਜ਼ / ਗਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V265	ਯਾਦਗਾਰ	DERIVATION SUFFIX	ਯਾਦ / ਗਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V266	ਪੀਰਜ਼ਾਦਾ	DERIVATION SUFFIX	ਪੀਰ / ਜ਼ਾਦਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V267	ਖ਼ਾਨਜ਼ਾਦਾ	DERIVATION SUFFIX	ਖ਼ਾਨ / ਜ਼ਾਦਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V268	ਨਾਰੀਤਵ	DERIVATION SUFFIX	ਨਾਰੀ / ਤਵ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V269	ਉਚਿਤਤਾ	DERIVATION SUFFIX	ਉਚਿਤ / ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V270	ਉਤਸੁਕਤਾ	DERIVATION SUFFIX	ਉਤਸੁਕ / ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V271	ਉੱਤਮਤਾ	DERIVATION SUFFIX	ਉੱਤਮ / ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V272	ਉਦਾਰਤਾ	DERIVATION SUFFIX	ਉਦਾਰ / ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V273	ਉਪਯੋਗਤਾ	DERIVATION SUFFIX	ਉਪਯੋਗ / ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V274	ਪਵਿੱਤਰਤਾ	DERIVATION SUFFIX	ਪਵਿੱਤਰ / ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V275	ਸਪਸ਼ਟਤਾ	DERIVATION SUFFIX	ਸਪਸ਼ਟ / ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V276	ਸੁਤੰਤਰਤਾ	DERIVATION SUFFIX	ਸੁਤੰਤਰ / ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V277	ਗੰਭੀਰਤਾ	DERIVATION SUFFIX	ਗੰਭੀਰ / ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V278	ਮਨੁੱਖਤਾ	DERIVATION SUFFIX	ਮਨੁੱਖ / ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V279	ਨਿਮਰਤਾ	DERIVATION SUFFIX	ਨਿਮਰ / ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V280	ਮਿੱਤਰਤਾ	DERIVATION SUFFIX	ਮਿੱਤਰ / ਤਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V281	ਸੰਧੂਰਦਾਨ	DERIVATION SUFFIX	ਸੰਧੂਰ / ਦਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V282	ਅਤਰਦਾਨੀ	DERIVATION SUFFIX	ਅਤਰ / ਦਾਨੀ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V283	ਗੂੰਦਦਾਨੀ	DERIVATION SUFFIX	ਗੂੰਦ / ਦਾਨੀ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V284	ਚਾਹਦਾਨੀ	DERIVATION SUFFIX	ਚਾਹ / ਦਾਨੀ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V285	ਨਮਕਦਾਨੀ	DERIVATION SUFFIX	ਨਮਕ / ਦਾਨੀ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V286	ਅਸਰਦਾਰ	DERIVATION SUFFIX	ਅਸਰ / ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V287	ਸਮਝਦਾਰ	DERIVATION SUFFIX	ਸਮਝ / ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V288	ਸੇਵਾਦਾਰ	DERIVATION SUFFIX	ਸੇਵਾ / ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V289	ਸ਼ਾਨਦਾਰ	DERIVATION SUFFIX	ਸ਼ਾਨ / ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V290	ਹਵਾਦਾਰ	DERIVATION SUFFIX	ਹਵਾ / ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V291	ਕਰਜ਼ਦਾਰ	DERIVATION SUFFIX	ਕਰਜ਼ / ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V292	ਖ਼ਬਰਦਾਰ	DERIVATION SUFFIX	ਖ਼ਬਰ / ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V293	ਗੰਢਦਾਰ	DERIVATION SUFFIX	ਗੰਢ / ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V294	ਚਮਕਦਾਰ	DERIVATION SUFFIX	ਚਮਕ / ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V295	ਚੂੜੀਦਾਰ	DERIVATION SUFFIX	ਚੂੜੀ / ਦਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V296	ਅਫ਼ਸੋਸਨਾਕ	DERIVATION SUFFIX	ਅਫ਼ਸੋਸ / ਨਾਕ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V297	ਗ਼ਮਨਾਕ	DERIVATION SUFFIX	ਗ਼ਮ / ਨਾਕ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V298	ਦਹਿਸ਼ਤਨਾਕ	DERIVATION SUFFIX	ਦਹਿਸ਼ਤ / ਨਾਕ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V299	ਰੁੱਖਾਪਣ	DERIVATION SUFFIX	ਰੁੱਖਾ / ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V300	ਓਪਰਾਪਣ	DERIVATION SUFFIX	ਓਪਰਾ / ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V301	ਅਧੂਰਾਪਣ	DERIVATION SUFFIX	ਅਧੂਰਾ / ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V302	ਸੰਘਣਾਪਣ	DERIVATION SUFFIX	ਸੰਘਣਾ / ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V303	ਸੁਥਰਾਪਣ	DERIVATION SUFFIX	ਸੁਥਰਾ / ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V304	ਸੁਰੀਲਾਪਣ	DERIVATION SUFFIX	ਸੁਰੀਲਾ / ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V305	ਹਲਕਾਪਣ	DERIVATION SUFFIX	ਹਲਕਾ / ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V306	ਖਾਰਾਪਣ	DERIVATION SUFFIX	ਖਾਰਾ / ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V307	ਖੁਰਦਰਾਪਣ	DERIVATION SUFFIX	ਖੁਰਦਰਾ / ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V308	ਗਾੜ੍ਹਾਪਣ	DERIVATION SUFFIX	ਗਾੜ੍ਹਾ / ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V309	ਛੋਟਾਪਣ	DERIVATION SUFFIX	ਛੋਟਾ / ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V310	ਟੇਢਾਪਣ	DERIVATION SUFFIX	ਟੇਢਾ / ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V311	ਤਿੱਖਾਪਣ	DERIVATION SUFFIX	ਤਿੱਖਾ / ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V312	ਧੁੰਦਲਾਪਣ	DERIVATION SUFFIX	ਧੁੰਦਲਾ / ਪਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V313	ਐਸ਼ਪਸੰਦ	DERIVATION SUFFIX	ਐਸ਼ / ਪਸੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V314	ਸਫ਼ਾਈਪਸੰਦ	DERIVATION SUFFIX	ਸਫ਼ਾਈ / ਪਸੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V315	ਹੱਕਪਸੰਦ	DERIVATION SUFFIX	ਹੱਕ / ਪਸੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V316	ਖ਼ੁਦਪਸੰਦ	DERIVATION SUFFIX	ਖ਼ੁਦ / ਪਸੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V317	ਅੱਲ੍ਹੜਪੁਣਾ	DERIVATION SUFFIX	ਅੱਲ੍ਹੜ / ਪੁਣਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V318	ਸਾਊਪੁਣਾ	DERIVATION SUFFIX	ਸਾਊ / ਪੁਣਾ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V319	ਉਤਸ਼ਾਹਪੂਰਵਕ	DERIVATION SUFFIX	ਉਤਸ਼ਾਹ / ਪੂਰਵਕ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V320	ਆਦਰਪੂਰਵਕ	DERIVATION SUFFIX	ਆਦਰ / ਪੂਰਵਕ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V321	ਖੱਦਰਪੋਸ਼	DERIVATION SUFFIX	ਖੱਦਰ / ਪੋਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V322	ਨਿਕਾਬਪੋਸ਼	DERIVATION SUFFIX	ਨਿਕਾਬ / ਪੋਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V323	ਬੁਰਕਾਪੋਸ਼	DERIVATION SUFFIX	ਬੁਰਕਾ / ਪੋਸ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V324	ਸ਼ਤਰੰਜਬਾਜ਼	DERIVATION SUFFIX	ਸ਼ਤਰੰਜ / ਬਾਜ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V325	ਸ਼ੇਖ਼ੀਬਾਜ਼	DERIVATION SUFFIX	ਸ਼ੇਖ਼ੀ / ਬਾਜ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V326	ਕਬੂਤਰਬਾਜ਼	DERIVATION SUFFIX	ਕਬੂਤਰ / ਬਾਜ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V327	ਜੰਗਬਾਜ਼	DERIVATION SUFFIX	ਜੰਗ / ਬਾਜ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V328	ਹਵਾਬਾਜ਼	DERIVATION SUFFIX	ਹਵਾ / ਬਾਜ਼	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V329	ਸੀਲਬੰਦ	DERIVATION SUFFIX	ਸੀਲ / ਬੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V330	ਬਾਜ਼ੂਬੰਦ	DERIVATION SUFFIX	ਬਾਜ਼ੂ / ਬੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V331	ਇਹਸਾਨਮੰਦ	DERIVATION SUFFIX	ਇਹਸਾਨ / ਮੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V332	ਹੁਨਰਮੰਦ	DERIVATION SUFFIX	ਹੁਨਰ / ਮੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V333	ਜ਼ਰੂਰਤਮੰਦ	DERIVATION SUFFIX	ਜ਼ਰੂਰਤ / ਮੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V334	ਦੌਲਤਮੰਦ	DERIVATION SUFFIX	ਦੌਲਤ / ਮੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V335	ਫ਼ਿਕਰਮੰਦ	DERIVATION SUFFIX	ਫ਼ਿਕਰ / ਮੰਦ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V336	ਸੰਤੋਖਵਾਨ	DERIVATION SUFFIX	ਸੰਤੋਖ / ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V337	ਸੂਝਵਾਨ	DERIVATION SUFFIX	ਸੂਝ / ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V338	ਕਲਾਵਾਨ	DERIVATION SUFFIX	ਕਲਾ / ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V339	ਚਰਿੱਤਰਵਾਨ	DERIVATION SUFFIX	ਚਰਿੱਤਰ / ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V340	ਤਰਸਵਾਨ	DERIVATION SUFFIX	ਤਰਸ / ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V341	ਧੀਰਜਵਾਨ	DERIVATION SUFFIX	ਧੀਰਜ / ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V342	ਨੀਤੀਵਾਨ	DERIVATION SUFFIX	ਨੀਤੀ / ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V343	ਪ੍ਰਤਿਭਾਵਾਨ	DERIVATION SUFFIX	ਪ੍ਰਤਿਭਾ / ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V344	ਵਿਚਾਰਵਾਨ	DERIVATION SUFFIX	ਵਿਚਾਰ / ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V345	ਗੱਡੀਵਾਨ	DERIVATION SUFFIX	ਗੱਡੀ / ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V346	ਕ੍ਰੋਧਵਾਨ	DERIVATION SUFFIX	ਕ੍ਰੋਧ / ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V347	ਸਿਦਕਵਾਨ	DERIVATION SUFFIX	ਸਿਦਕ / ਵਾਨ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V348	ਸੰਪਤੀਸ਼ਾਲੀ	DERIVATION SUFFIX	ਸੰਪਤੀ / ਸ਼ਾਲੀ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V349	ਸੋਖਣਹਾਰ	DERIVATION SUFFIX	ਸੋਖਣ / ਹਾਰ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V350	ਉਤਸ਼ਾਹਹੀਣ	DERIVATION SUFFIX	ਉਤਸ਼ਾਹ / ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V351	ਅਨੁਭਵਹੀਣ	DERIVATION SUFFIX	ਅਨੁਭਵ / ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V352	ਅਰਥਹੀਣ	DERIVATION SUFFIX	ਅਰਥ / ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V353	ਆਸਹੀਣ	DERIVATION SUFFIX	ਆਸ / ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V354	ਸੰਤਾਨਹੀਣ	DERIVATION SUFFIX	ਸੰਤਾਨ / ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V355	ਸਾਹਸਹੀਣ	DERIVATION SUFFIX	ਸਾਹਸ / ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V356	ਸੁਰਹੀਣ	DERIVATION SUFFIX	ਸੁਰ / ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V357	ਸ਼ਕਤੀਹੀਣ	DERIVATION SUFFIX	ਸ਼ਕਤੀ / ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V358	ਗਤੀਹੀਣ	DERIVATION SUFFIX	ਗਤੀ / ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V359	ਪ੍ਰਭਾਵਹੀਣ	DERIVATION SUFFIX	ਪ੍ਰਭਾਵ / ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V360	ਮੰਤਵਹੀਣ	DERIVATION SUFFIX	ਮੰਤਵ / ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V361	ਰਸਹੀਣ	DERIVATION SUFFIX	ਰਸ / ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V362	ਵਿਸ਼ਵਾਸਹੀਣ	DERIVATION SUFFIX	ਵਿਸ਼ਵਾਸ / ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V363	ਵਿਚਾਰਹੀਣ	DERIVATION SUFFIX	ਵਿਚਾਰ / ਹੀਣ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+DRV-V364	ਯੁਕਤੀਪੂਰਵਕ	DERIVATION SUFFIX	ਯੁਕਤੀ / ਪੂਰਵਕ	G+HKS	spelling entry and rule / see word-references.tsv	REVIEW_PENDING
+CP008-F10-017	“ਹੜ੍ਹ ਮਗਰੋਂ ਮਕਾਨ ਢਹਿ ਗਏ ਤੇ ਕਈ ਪਰਿਵਾਰ ___ ਹੋ ਗਏ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਬੇਘਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-018	“ਫ਼ੈਕਟਰੀ ਬੰਦ ਹੋਣ ਨਾਲ ਕਈ ਕਾਮੇ ___ ਹੋ ਗਏ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਬੇਰੁਜ਼ਗਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-019	“ਗਵਾਹੀ ਤੋਂ ਪਤਾ ਲੱਗਾ ਕਿ ਮੁੰਡੇ ਦਾ ਕੋਈ ਕਸੂਰ ਨਹੀਂ ਸੀ। ਉਹ ___ ਸੀ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਬੇਕਸੂਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-020	“ਮੇਲੇ ਵਿੱਚ ਇੰਨੀ ਭੀੜ ਸੀ ਕਿ ਗਿਣਤੀ ਕਰਨੀ ਔਖੀ ਸੀ। ਉੱਥੇ ___ ਲੋਕ ਸਨ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਬੇਹਿਸਾਬ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-021	“ਰਾਜਿਆਂ ਦੇ ਪੁਰਾਣੇ ਸਿੱਕਿਆਂ ਤੇ ਲਿਖਤਾਂ ਤੋਂ ਬੀਤੇ ਸਮੇਂ ਦਾ ਵੇਰਵਾ ਤਿਆਰ ਕਰਨ ਵਾਲਾ ਵਿਦਵਾਨ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਇਤਿਹਾਸਕਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-022	“ਉਸ ਨੇ ਫ਼ਿਲਮ ਦੇ ਸਾਰੇ ਗੀਤ ਲਿਖੇ। ਉਹ ਫ਼ਿਲਮ ਦਾ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਗੀਤਕਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-023	“ਕਮੇਟੀ ਨੇ ਉਸ ਨੂੰ ਰਾਇ ਦੇਣ ਲਈ ਆਪਣਾ ___ ਨਿਯੁਕਤ ਕੀਤਾ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਸਲਾਹਕਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-024	“ਪ੍ਰਦਰਸ਼ਨੀ ਵਿੱਚ ਉਸ ਦੇ ਬਣਾਏ ਤੇਲ ਚਿੱਤਰ ਲੱਗੇ ਸਨ। ਉਹ ਇੱਕ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਚਿੱਤਰਕਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-025	“ਵਿਦਿਆਰਥੀ ਨੇ ਛੁੱਟੀ ਲੈਣ ਲਈ ਮੁੱਖ ਅਧਿਆਪਕ ਤੋਂ ___ ਮੰਗੀ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਅਨੁਮਤੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-026	“ਉਹ ਆਪਣੇ ਉਸਤਾਦ ਦੇ ਗਾਉਣ ਦੇ ਢੰਗ ਦਾ ___ ਕਰਦਾ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਅਨੁਕਰਨ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-027	“ਅੰਗਰੇਜ਼ੀ ਕਹਾਣੀ ਦਾ ਪੰਜਾਬੀ ਵਿੱਚ ___ ਛਪ ਗਿਆ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਅਨੁਵਾਦ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-028	“ਸਮੇਂ ਸਿਰ ਆਉਣਾ ਤੇ ਨਿਯਮਾਂ ਦੀ ਪਾਲਣਾ ਕਰਨੀ ਸਕੂਲ ਦੇ ___ ਦਾ ਹਿੱਸਾ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਅਨੁਸ਼ਾਸਨ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-029	“ਪੱਥਰ ਵਿੱਚ ਜੀਵਨ ਨਹੀਂ ਹੁੰਦਾ। ਇਹ ___ ਵਸਤੂ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਨਿਰਜੀਵ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-030	“ਫ਼ੈਸਲਾ ਕਰਨ ਵਾਲਾ ਕਿਸੇ ਧਿਰ ਦਾ ਪੱਖ ਨਾ ਲਵੇ। ਉਸ ਨੂੰ ___ ਰਹਿਣਾ ਚਾਹੀਦਾ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਨਿਰਪੱਖ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-031	“ਉਹ ਬਿਨਾਂ ਡਰੇ ਸੱਚ ਬੋਲਦੀ ਹੈ। ਉਹ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਨਿਰਭੈ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-032	“ਵਜ਼ੀਫ਼ਾ ਉਨ੍ਹਾਂ ___ ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਹੈ ਜੋ ਫ਼ੀਸ ਨਹੀਂ ਭਰ ਸਕਦੇ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਨਿਰਧਨ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-033	“ਦੋ ਦੇਸ਼ਾਂ ਵਿਚਕਾਰ ਹੋਇਆ ਵਪਾਰਕ ਸਮਝੌਤਾ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਅੰਤਰਰਾਸ਼ਟਰੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-034	“ਇੱਕੋ ਯੂਨੀਵਰਸਿਟੀ ਦੇ ਵੱਖਰੇ ਵਿਭਾਗਾਂ ਵਿਚਕਾਰ ___ ਬਹਿਸ ਹੋਈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਅੰਤਰਵਿਭਾਗੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-035	“ਉਹ ਲੋਕਾਂ ਵਿੱਚ ਘੱਟ ਬੋਲਦਾ ਹੈ ਤੇ ਆਪਣੇ ਵਿਚਾਰਾਂ ਵਿੱਚ ਮਗਨ ਰਹਿੰਦਾ ਹੈ। ਉਸ ਦਾ ਸੁਭਾਅ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਅੰਤਰਮੁਖੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-036	“ਇੱਕੋ ਦੇਸ਼ ਦੇ ਦੋ ਰਾਜਾਂ ਨੂੰ ਜੋੜਨ ਵਾਲੀ ਬੱਸ ਸੇਵਾ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਅੰਤਰਰਾਜੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-037	“ਦੁੱਧ ਵਿੱਚ ਪਾਣੀ ਪਾ ਕੇ ਵੇਚਣਾ ___ ਦੀ ਮਿਸਾਲ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਮਿਲਾਵਟ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-038	“ਮੰਡੀ ਵਿੱਚ ਕਣਕ ਦਾ ਭਾਅ ਘਟਣ ਨਾਲ ਕੀਮਤਾਂ ਵਿੱਚ ___ ਆਈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਗਿਰਾਵਟ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-039	“ਲਗਾਤਾਰ ਤੁਰਨ ਨਾਲ ਲੱਤਾਂ ਵਿੱਚ ___ ਮਹਿਸੂਸ ਹੋਈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਥਕਾਵਟ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-040	“ਸੜਕ ਉੱਤੇ ਡਿੱਗਿਆ ਰੁੱਖ ਆਵਾਜਾਈ ਵਿੱਚ ___ ਬਣ ਗਿਆ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਰੁਕਾਵਟ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-041	“ਉਹ ਹਰ ਵੇਲੇ ਹੱਸ ਕੇ ਗੱਲ ਕਰਦੀ ਹੈ। ਉਹ ਬੜੀ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਖ਼ੁਸ਼ਮਿਜ਼ਾਜ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-042	“ਧੀ ਦੀ ਚੋਣ ਦੀ ___ ਸੁਣ ਕੇ ਸਾਰੇ ਪਰਿਵਾਰ ਨੇ ਲੱਡੂ ਵੰਡੇ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਖ਼ੁਸ਼ਖ਼ਬਰੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-043	“ਚੰਗੀ ਆਮਦਨ ਤੇ ਸੁਖੀ ਜੀਵਨ ਸਦਕਾ ਪਿੰਡ ਹੁਣ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਖ਼ੁਸ਼ਹਾਲ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-044	“ਲਾਟਰੀ ਦਾ ਪਹਿਲਾ ਇਨਾਮ ਨਿਕਲਣ ਉੱਤੇ ਉਹ ਆਪਣੇ ਆਪ ਨੂੰ ___ ਸਮਝਣ ਲੱਗਾ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਖ਼ੁਸ਼ਕਿਸਮਤ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-045	“ਪੁੱਤਰ ਦੇ ਦੇਰ ਤੱਕ ਘਰ ਨਾ ਮੁੜਨ ਕਾਰਨ ਮਾਪੇ ___ ਸਨ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਫ਼ਿਕਰਮੰਦ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-046	“ਲੱਕੜ ਉੱਤੇ ਬਾਰੀਕ ਨੱਕਾਸ਼ੀ ਲਈ ___ ਕਾਰੀਗਰ ਦੀ ਲੋੜ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਹੁਨਰਮੰਦ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-047	“ਡਾਕਟਰ ਨੇ ਜਾਂਚ ਮਗਰੋਂ ਬੱਚੇ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ___ ਦੱਸਿਆ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਸਿਹਤਮੰਦ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-048	“ਉਸ ਕੋਲ ਕਈ ਮਕਾਨ ਤੇ ਬਹੁਤ ਜਾਇਦਾਦ ਹੈ। ਉਹ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਦੌਲਤਮੰਦ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-049	“ਮੁੱਖ ਕਮੇਟੀ ਨੇ ਖ਼ਰਚੇ ਦੀ ਜਾਂਚ ਲਈ ਮੈਂਬਰਾਂ ਦੀ ਛੋਟੀ ___ ਬਣਾਈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਉਪਸਮਿਤੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-050	“ਚੰਦ ਧਰਤੀ ਦਾ ਕੁਦਰਤੀ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਉਪਗ੍ਰਹਿ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-051	“ਮਿਸ਼ਰਤ ਵਾਕ ਵਿੱਚ ਮੁੱਖ ਭਾਗ ਉੱਤੇ ਨਿਰਭਰ ਭਾਗ ਨੂੰ ਅਧੀਨ ___ ਕਹਿੰਦੇ ਹਨ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਉਪਵਾਕ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-052	“ਇਸ ਕਾਨੂੰਨ ਦੀ ਧਾਰਾ ਪੰਜ ਦੇ ਦੂਜੇ ਛੋਟੇ ਭਾਗ ਨੂੰ ___ ਦੋ ਲਿਖਿਆ ਗਿਆ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਉਪਧਾਰਾ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-053	“ਜਿਸ ਸ਼ਬਦ ਦੇ ਦੋ ਅਰਥ ਨਿਕਲਦੇ ਹੋਣ, ਉਹ ___ ਹੁੰਦਾ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਦੁਅਰਥੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-054	“ਦੋਵੇਂ ਧਿਰਾਂ ਆਪਸ ਵਿੱਚ ਗੱਲ ਕਰਨ ਲਈ ਸਹਿਮਤ ਹਨ। ਇਹ ___ ਗੱਲਬਾਤ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਦੁਪੱਖੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-055	“ਦੋਹਾਂ ਪਾਸਿਆਂ ਤੋਂ ਤਿੱਖੀ ਤਲਵਾਰ ਨੂੰ ___ ਕਹਿੰਦੇ ਹਨ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਦੁਧਾਰੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-056	“ਦੋ ਸਾਲ ਦੀ ਮਿਆਦ ਵਾਲਾ ਇਹ ਕੋਰਸ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਦੁਸਾਲਾ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-057	“ਉਹ ਬਿਨਾਂ ਕਾਹਲੀ ਕੀਤੇ ਆਪਣੀ ਵਾਰੀ ਦੀ ਉਡੀਕ ਕਰਦਾ ਰਿਹਾ। ਉਹ ਬਹੁਤ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਧੀਰਜਵਾਨ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-058	“ਬੇਸਹਾਰਾ ਜੀਵਾਂ ਦਾ ਦੁੱਖ ਵੇਖ ਕੇ ਉਸ ਦਾ ਦਿਲ ਪਿਘਲ ਗਿਆ। ਉਹ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਤਰਸਵਾਨ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-059	“ਉਹ ਨਿੱਕੀ ਜਿਹੀ ਗੱਲ ਉੱਤੇ ਵੀ ਗੁੱਸੇ ਵਿੱਚ ਆ ਜਾਂਦਾ ਹੈ। ਉਸ ਦਾ ਸੁਭਾਅ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਕ੍ਰੋਧਵਾਨ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-060	“ਉਸ ਨੇ ਹਾਲਾਤ ਨੂੰ ਭਾਂਪ ਕੇ ਢੁੱਕਵਾਂ ਹੱਲ ਕੱਢਿਆ। ਉਹ ਬੜੀ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਸੂਝਵਾਨ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-061	“ਹਾਜ਼ਰੀ ਲਾਉਣ ਵੇਲੇ ਜਿਹੜਾ ਬੱਚਾ ਜਮਾਤ ਵਿੱਚ ਨਹੀਂ ਸੀ, ਉਸ ਨੂੰ ___ ਲਿਖਿਆ ਗਿਆ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਗ਼ੈਰਹਾਜ਼ਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-062	“ਸਰਕਾਰ ਦੀ ਥਾਂ ਇੱਕ ਨਿੱਜੀ ਟਰੱਸਟ ਇਹ ਸੰਸਥਾ ਚਲਾਉਂਦਾ ਹੈ। ਇਹ ___ ਸੰਸਥਾ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਗ਼ੈਰਸਰਕਾਰੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-063	“ਦੋਸਤਾਂ ਦੀ ਮੁਲਾਕਾਤ ਵਿੱਚ ਕੋਈ ਰਸਮੀ ਕਾਰਵਾਈ ਨਹੀਂ ਹੋਈ। ਇਹ ___ ਮਿਲਣੀ ਸੀ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਗ਼ੈਰਰਸਮੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-064	“ਚਿੱਤਰ ਵਿੱਚ ਰੁੱਖਾਂ ਦਾ ਨੀਲਾ ਰੰਗ ਬੜਾ ___ ਲੱਗਦਾ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਗ਼ੈਰਕੁਦਰਤੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-065	“ਜਿਸ ਨੇ ਉਧਾਰ ਲਏ ਪੈਸੇ ਅਜੇ ਮੋੜਨੇ ਹਨ, ਉਹ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਕਰਜ਼ਦਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-066	“ਹਰ ਮਹੀਨੇ ਮਕਾਨ ਦਾ ਕਿਰਾਇਆ ਦੇਣ ਵਾਲਾ ਵਿਅਕਤੀ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਕਿਰਾਏਦਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-067	“ਰਾਤ ਭਰ ਗੋਦਾਮ ਦੀ ਰਾਖੀ ਲਈ ___ ਰੱਖਿਆ ਗਿਆ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਪਹਿਰੇਦਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-068	“ਗਾਹਕ ਨੇ ਸਾਮਾਨ ਦੀ ਕੀਮਤ ਦੁਕਾਨ ਚਲਾਉਣ ਵਾਲੇ ___ ਨੂੰ ਦਿੱਤੀ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਦੁਕਾਨਦਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-069	“ਕ੍ਰਿਕਟ ਵਿੱਚ ਬੱਲੇ ਨਾਲ ਦੌੜਾਂ ਬਣਾਉਣ ਵਾਲਾ ਖਿਡਾਰੀ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਬੱਲੇਬਾਜ਼	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-070	“ਉਸ ਨੇ ਵਿਰੋਧੀ ਦੇ ਬਾਦਸ਼ਾਹ ਨੂੰ ਮਾਤ ਦਿੱਤੀ। ਉਹ ਮਾਹਰ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਸ਼ਤਰੰਜਬਾਜ਼	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-071	“ਮੁੱਕਿਆਂ ਨਾਲ ਮੁਕਾਬਲਾ ਕਰਨ ਵਾਲਾ ਖਿਡਾਰੀ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਮੁੱਕੇਬਾਜ਼	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-072	“ਲੰਗਰ ਵਿੱਚ ਬਿਨਾਂ ਮਿਹਨਤਾਨਾ ਲਏ ਸੇਵਾ ਕਰਨ ਵਾਲਾ ___ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਸੇਵਾਦਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-073	“ਸਮੁੰਦਰ ਦੇ ਪਾਣੀ ਵਿੱਚ ਘੁਲੇ ਲੂਣ ਕਾਰਨ ਉਸ ਵਿੱਚ ___ ਹੁੰਦਾ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਖਾਰਾਪਣ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-074	“ਦੁੱਧ ਨੂੰ ਕਾਫ਼ੀ ਸਮਾਂ ਕਾੜ੍ਹਨ ਨਾਲ ਉਸ ਦਾ ___ ਵਧ ਗਿਆ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਗਾੜ੍ਹਾਪਣ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-075	“ਮਿਰਚਾਂ ਜ਼ਿਆਦਾ ਪੈਣ ਨਾਲ ਸਬਜ਼ੀ ਦਾ ___ ਵਧ ਗਿਆ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਤਿੱਖਾਪਣ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-076	“ਰੁੱਖ ਬਹੁਤ ਨੇੜੇ ਹੋਣ ਕਾਰਨ ਜੰਗਲ ਦਾ ___ ਵਧ ਗਿਆ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਸੰਘਣਾਪਣ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-077	“ਆਪਣੀ ਯੋਗਤਾ ਉੱਤੇ ਭਰੋਸਾ ਰੱਖਣ ਨਾਲ ___ ਵਧਦਾ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਸਵੈਵਿਸ਼ਵਾਸ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-078	“ਉਸ ਨੇ ਕਿਸੇ ਦੇ ਦਬਾਅ ਹੇਠ ਨਹੀਂ, ਆਪਣੀ ___ ਨਾਲ ਇਹ ਕੰਮ ਚੁਣਿਆ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਸਵੈਇੱਛਾ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-079	“ਨੌਕਰੀ ਲੱਭਣ ਦੀ ਥਾਂ ਆਪਣਾ ਕਾਰੋਬਾਰ ਸ਼ੁਰੂ ਕਰਨਾ ___ ਦੀ ਮਿਸਾਲ ਹੈ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਸਵੈਰੋਜ਼ਗਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F10-080	“ਉਸ ਨੇ ਆਪਣੇ ਸਨਮਾਨ ਦੀ ਰਾਖੀ ਕੀਤੀ ਤੇ ਆਪਣਾ ___ ਕਾਇਮ ਰੱਖਿਆ।” / ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਢੁੱਕਵਾਂ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_CONTEXT	ਸਵੈਮਾਣ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-001	1. ਕਾਰ ਘਰ ਅੱਗੇ ਖੜ੍ਹੀ ਹੈ। / 2. ਚਿੱਤਰਕਾਰ ਨੇ ਰੰਗ ਚੁਣੇ। / ‘ਕਾਰ’ ਕਿੱਥੇ ਪਿਛੇਤਰ ਵਜੋਂ ਵਰਤਿਆ ਗਿਆ ਹੈ?	AFFIX_OR_LEXEME	ਕੇਵਲ ਦੂਜੇ ਵਾਕ ਵਿੱਚ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-002	1. ਮਾਂ ਨੇ ਫੁੱਲਾਂ ਦਾ ਹਾਰ ਪਾਇਆ। / 2. ਉਸ ਨੂੰ ਖੇਡ ਵਿੱਚ ਹਾਰ ਮਿਲੀ। / ‘ਹਾਰ’ ਕਿੱਥੇ ਪਿਛੇਤਰ ਵਜੋਂ ਵਰਤਿਆ ਗਿਆ ਹੈ?	AFFIX_OR_LEXEME	ਕਿਸੇ ਵੀ ਵਾਕ ਵਿੱਚ ਨਹੀਂ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-003	1. ਉਹ ਬੜਾ ਸਮਝਦਾਰ ਹੈ। / 2. ਇਹ ਕਮਰਾ ਹਵਾਦਾਰ ਹੈ। / ‘ਦਾਰ’ ਕਿੱਥੇ ਪਿਛੇਤਰ ਵਜੋਂ ਵਰਤਿਆ ਗਿਆ ਹੈ?	AFFIX_OR_LEXEME	ਦੋਵਾਂ ਵਾਕਾਂ ਵਿੱਚ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-004	1. ਜਵਾਨ ਹਥਿਆਰਬੰਦ ਸਨ। / 2. ਦੁਕਾਨ ਬੰਦ ਸੀ। / ‘ਬੰਦ’ ਕਿੱਥੇ ਪਿਛੇਤਰ ਵਜੋਂ ਵਰਤਿਆ ਗਿਆ ਹੈ?	AFFIX_OR_LEXEME	ਕੇਵਲ ਪਹਿਲੇ ਵਾਕ ਵਿੱਚ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-005	1. ਉਸ ਨੇ ਕਿਤਾਬਾਂ ਦਾਨ ਕੀਤੀਆਂ। / 2. ਉਹ ਹਰ ਸਾਲ ਦਾਨ ਕਰਦਾ ਹੈ। / ‘ਦਾਨ’ ਕਿੱਥੇ ਪਿਛੇਤਰ ਵਜੋਂ ਵਰਤਿਆ ਗਿਆ ਹੈ?	AFFIX_OR_LEXEME	ਕਿਸੇ ਵੀ ਵਾਕ ਵਿੱਚ ਨਹੀਂ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-006	1. ਇਹ ਮੇਰੀ ਪਸੰਦ ਹੈ। / 2. ਉਸ ਨੇ ਮਨਪਸੰਦ ਰੰਗ ਚੁਣਿਆ। / ‘ਪਸੰਦ’ ਕਿੱਥੇ ਪਿਛੇਤਰ ਵਜੋਂ ਵਰਤਿਆ ਗਿਆ ਹੈ?	AFFIX_OR_LEXEME	ਕੇਵਲ ਦੂਜੇ ਵਾਕ ਵਿੱਚ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-007	1. ਇਹ ਗੱਲ ਅਰਥਹੀਣ ਹੈ। / 2. ਟੀਮ ਦਾ ਪ੍ਰਦਰਸ਼ਨ ਪ੍ਰਭਾਵਹੀਣ ਸੀ। / ‘ਹੀਣ’ ਕਿੱਥੇ ਪਿਛੇਤਰ ਵਜੋਂ ਵਰਤਿਆ ਗਿਆ ਹੈ?	AFFIX_OR_LEXEME	ਦੋਵਾਂ ਵਾਕਾਂ ਵਿੱਚ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-008	1. ਸਲਾਹਕਾਰ ਨੇ ਰਾਇ ਦਿੱਤੀ। / 2. ਉਸ ਨੇ ਨਵੀਂ ਕਾਰ ਖ਼ਰੀਦੀ। / ‘ਕਾਰ’ ਕਿੱਥੇ ਪਿਛੇਤਰ ਵਜੋਂ ਵਰਤਿਆ ਗਿਆ ਹੈ?	AFFIX_OR_LEXEME	ਕੇਵਲ ਪਹਿਲੇ ਵਾਕ ਵਿੱਚ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-009	1. ਮੁਕਾਬਲੇ ਵਿੱਚ ਹਾਰ ਹੋਈ। / 2. ਮਾਂ ਬੱਚੇ ਦੀ ਪਾਲਣਹਾਰ ਹੈ। / ‘ਹਾਰ’ ਕਿੱਥੇ ਪਿਛੇਤਰ ਵਜੋਂ ਵਰਤਿਆ ਗਿਆ ਹੈ?	AFFIX_OR_LEXEME	ਕੇਵਲ ਦੂਜੇ ਵਾਕ ਵਿੱਚ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-010	1. ਡੱਬਾ ਸੀਲਬੰਦ ਹੈ। / 2. ਉਸ ਨੇ ਬਾਜ਼ੂਬੰਦ ਪਾਇਆ। / ‘ਬੰਦ’ ਕਿੱਥੇ ਪਿਛੇਤਰ ਵਜੋਂ ਵਰਤਿਆ ਗਿਆ ਹੈ?	AFFIX_OR_LEXEME	ਦੋਵਾਂ ਵਾਕਾਂ ਵਿੱਚ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-011	1. ਕਲਮਦਾਨ ਮੇਜ਼ ਉੱਤੇ ਹੈ। / 2. ਉਸ ਨੇ ਅੰਨ ਦਾ ਦਾਨ ਕੀਤਾ। / ‘ਦਾਨ’ ਕਿੱਥੇ ਪਿਛੇਤਰ ਵਜੋਂ ਵਰਤਿਆ ਗਿਆ ਹੈ?	AFFIX_OR_LEXEME	ਕੇਵਲ ਪਹਿਲੇ ਵਾਕ ਵਿੱਚ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-012	1. ਹਵਾ ਮੰਦ ਸੀ। / 2. ਦੀਵੇ ਦੀ ਲੋਅ ਮੰਦ ਪੈ ਗਈ। / ‘ਮੰਦ’ ਕਿੱਥੇ ਪਿਛੇਤਰ ਵਜੋਂ ਵਰਤਿਆ ਗਿਆ ਹੈ?	AFFIX_OR_LEXEME	ਕਿਸੇ ਵੀ ਵਾਕ ਵਿੱਚ ਨਹੀਂ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-013	‘ਰੁੱਖਾਪਣ’ ਅਤੇ ‘ਦਰਪਣ’ ਵਿੱਚੋਂ ਕਿਸ ਸ਼ਬਦ ਵਿੱਚ ‘ਪਣ’ ਪਿਛੇਤਰ ਗੁਣ ਜਾਂ ਸੁਭਾਅ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ?	AFFIX_OR_LEXEME	ਰੁੱਖਾਪਣ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-014	‘ਧੀਰਜਵਾਨ’ ਅਤੇ ‘ਪਕਵਾਨ’ ਵਿੱਚੋਂ ਕਿਸ ਸ਼ਬਦ ਵਿੱਚ ‘ਵਾਨ’ ਪਿਛੇਤਰ ਕਿਸੇ ਗੁਣ ਦਾ ਹੋਣਾ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ?	AFFIX_OR_LEXEME	ਧੀਰਜਵਾਨ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-015	‘ਗੀਤਕਾਰ’ ਅਤੇ ‘ਇਨਕਾਰ’ ਵਿੱਚੋਂ ਕਿਸ ਸ਼ਬਦ ਵਿੱਚ ‘ਕਾਰ’ ਪਿਛੇਤਰ ਕੰਮ ਕਰਨ ਵਾਲੇ ਵਿਅਕਤੀ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ?	AFFIX_OR_LEXEME	ਗੀਤਕਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F12-016	‘ਪਾਲਣਹਾਰ’ ਅਤੇ ‘ਉਪਹਾਰ’ ਵਿੱਚੋਂ ਕਿਸ ਸ਼ਬਦ ਵਿੱਚ ‘ਹਾਰ’ ਪਿਛੇਤਰ ਕੰਮ ਕਰਨ ਵਾਲੇ ਵਿਅਕਤੀ ਦਾ ਭਾਵ ਦਿੰਦਾ ਹੈ?	AFFIX_OR_LEXEME	ਪਾਲਣਹਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F13-001	“ਇਤਿਹਾਸਕਾਰ, ਕਲਮਦਾਨ, ਬਲਹੀਣ, ਅਕਲਮੰਦ” / ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਸ ਦਾ ਨਿਖੇੜ ਗ਼ਲਤ ਹੈ?	INCORRECT_FORMATION	ਇਤਿਹਾਸ + ਦਾਨ = ਇਤਿਹਾਸਕਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F13-002	“ਧਨਵਾਨ, ਅਮਨਪਸੰਦ, ਦੁੱਧਵਾਲਾ, ਖੋਜਕਾਰ” / ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਸ ਦਾ ਨਿਖੇੜ ਗ਼ਲਤ ਹੈ?	INCORRECT_FORMATION	ਅਮਨ + ਵਾਨ = ਅਮਨਪਸੰਦ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F13-003	“ਚਮਕਦਾਰ, ਹੁਨਰਮੰਦ, ਸ਼ਤਰੰਜਬਾਜ਼, ਭੋਲਾਪਣ” / ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਸ ਦਾ ਨਿਖੇੜ ਗ਼ਲਤ ਹੈ?	INCORRECT_FORMATION	ਸ਼ਤਰੰਜ + ਦਾਰ = ਸ਼ਤਰੰਜਬਾਜ਼	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F13-004	“ਉਦਾਰਤਾ, ਦਰਦਨਾਕ, ਗੁਣਹੀਣ, ਪੱਤਰਕਾਰ” / ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਸ ਦਾ ਨਿਖੇੜ ਗ਼ਲਤ ਹੈ?	INCORRECT_FORMATION	ਪੱਤਰ + ਤਾ = ਪੱਤਰਕਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F13-005	“ਸ਼ਕਤੀਸ਼ਾਲੀ, ਟੇਢਾਪਣ, ਕਬੂਤਰਬਾਜ਼, ਮਦਦਗਾਰ” / ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਸ ਦਾ ਨਿਖੇੜ ਗ਼ਲਤ ਹੈ?	INCORRECT_FORMATION	ਸ਼ਕਤੀ + ਪਣ = ਸ਼ਕਤੀਸ਼ਾਲੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F13-006	“ਮਿੱਤਰਤਾ, ਗੀਤਕਾਰ, ਹਵਾਦਾਰ, ਸੂਝਵਾਨ” / ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਸ ਦਾ ਨਿਖੇੜ ਗ਼ਲਤ ਹੈ?	INCORRECT_FORMATION	ਗੀਤ + ਤਾ = ਗੀਤਕਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F13-007	“ਬੇਘਰ, ਉਪਵਾਕ, ਬਦਨਾਮ, ਨਿਰਦੋਸ਼” / ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਸ ਦਾ ਨਿਖੇੜ ਗ਼ਲਤ ਹੈ?	INCORRECT_FORMATION	ਬੇ + ਨਾਮ = ਬਦਨਾਮ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F13-008	“ਹਮਉਮਰ, ਬਦਕਿਸਮਤ, ਸਵੈਮਾਣ, ਅਣਜਾਣ” / ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਸ ਦਾ ਨਿਖੇੜ ਗ਼ਲਤ ਹੈ?	INCORRECT_FORMATION	ਹਮ + ਜਾਣ = ਅਣਜਾਣ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F13-009	“ਕੁਸੰਗ, ਬਹੁਭੁਜ, ਪਰਦੇਸ, ਹਮਦਰਦ” / ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਸ ਦਾ ਨਿਖੇੜ ਗ਼ਲਤ ਹੈ?	INCORRECT_FORMATION	ਬਹੁ + ਸੰਗ = ਕੁਸੰਗ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F13-010	“ਸਵੈਜੀਵਨੀ, ਹਮਸਫ਼ਰ, ਪ੍ਰਤਿਦਿਨ, ਬੇਸਬਰ” / ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਸ ਦਾ ਨਿਖੇੜ ਗ਼ਲਤ ਹੈ?	INCORRECT_FORMATION	ਸਵੈ + ਸਫ਼ਰ = ਹਮਸਫ਼ਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F13-011	“ਦੁਰਗੰਧ, ਨਿਰਧਨ, ਖ਼ੁਸ਼ਖ਼ਬਰੀ, ਬੇਆਸ” / ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਸ ਦਾ ਨਿਖੇੜ ਗ਼ਲਤ ਹੈ?	INCORRECT_FORMATION	ਦੁਰ + ਖ਼ਬਰੀ = ਖ਼ੁਸ਼ਖ਼ਬਰੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F13-012	“ਨਾਮਨਜ਼ੂਰ, ਪੜਦਾਦਾ, ਸੁਪੁੱਤਰ, ਨਿਰਭੈ” / ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਸ ਦਾ ਨਿਖੇੜ ਗ਼ਲਤ ਹੈ?	INCORRECT_FORMATION	ਨਾ + ਭੈ = ਨਿਰਭੈ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F14-001	1. ਇਤਿਹਾਸ — ਇਤਿਹਾਸ ਲਿਖਣ ਵਾਲਾ / 2. ਕਲਮ — ਕਲਮ ਰੱਖਣ ਦਾ ਪਾਤਰ / ਦਿੱਤੇ ਅਰਥਾਂ ਅਨੁਸਾਰ ਦੋਵਾਂ ਮੂਲ ਸ਼ਬਦਾਂ ਲਈ ਪਿਛੇਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ROOT_MATCHING	ਕਾਰ — ਦਾਨ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F14-002	1. ਧਨ — ਧਨ ਵਾਲਾ / 2. ਅਮਨ — ਸ਼ਾਂਤੀ ਚਾਹੁਣ ਵਾਲਾ / ਦਿੱਤੇ ਅਰਥਾਂ ਅਨੁਸਾਰ ਦੋਵਾਂ ਮੂਲ ਸ਼ਬਦਾਂ ਲਈ ਪਿਛੇਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ROOT_MATCHING	ਵਾਨ — ਪਸੰਦ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F14-003	1. ਚਮਕ — ਜਿਸ ਵਿੱਚ ਚਮਕ ਹੋਵੇ / 2. ਹੁਨਰ — ਹੁਨਰ ਰੱਖਣ ਵਾਲਾ / ਦਿੱਤੇ ਅਰਥਾਂ ਅਨੁਸਾਰ ਦੋਵਾਂ ਮੂਲ ਸ਼ਬਦਾਂ ਲਈ ਪਿਛੇਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ROOT_MATCHING	ਦਾਰ — ਮੰਦ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F14-004	1. ਉਦਾਰ — ਖੁੱਲ੍ਹੇ ਦਿਲ ਦਾ ਗੁਣ / 2. ਦਰਦ — ਦੁੱਖ ਦੇਣ ਵਾਲਾ / ਦਿੱਤੇ ਅਰਥਾਂ ਅਨੁਸਾਰ ਦੋਵਾਂ ਮੂਲ ਸ਼ਬਦਾਂ ਲਈ ਪਿਛੇਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ROOT_MATCHING	ਤਾ — ਨਾਕ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F14-005	1. ਸ਼ਕਤੀ — ਬਹੁਤ ਸ਼ਕਤੀ ਵਾਲਾ / 2. ਟੇਢਾ — ਸਿੱਧਾ ਨਾ ਹੋਣ ਦਾ ਗੁਣ / ਦਿੱਤੇ ਅਰਥਾਂ ਅਨੁਸਾਰ ਦੋਵਾਂ ਮੂਲ ਸ਼ਬਦਾਂ ਲਈ ਪਿਛੇਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ROOT_MATCHING	ਸ਼ਾਲੀ — ਪਣ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F14-006	1. ਮਿੱਤਰ — ਮਿੱਤਰ ਹੋਣ ਦਾ ਭਾਵ / 2. ਗੀਤ — ਗੀਤ ਲਿਖਣ ਵਾਲਾ / ਦਿੱਤੇ ਅਰਥਾਂ ਅਨੁਸਾਰ ਦੋਵਾਂ ਮੂਲ ਸ਼ਬਦਾਂ ਲਈ ਪਿਛੇਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ROOT_MATCHING	ਤਾ — ਕਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F14-007	1. ਘਰ — ਘਰ ਤੋਂ ਵਾਂਝਾ / 2. ਵਾਕ — ਵਾਕ ਦਾ ਉਹ ਭਾਗ ਜਿਸ ਦੀ ਆਪਣੀ ਕਿਰਿਆ ਹੋਵੇ / ਦਿੱਤੇ ਅਰਥਾਂ ਅਨੁਸਾਰ ਦੋਵਾਂ ਮੂਲ ਸ਼ਬਦਾਂ ਲਈ ਅਗੇਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ROOT_MATCHING	ਬੇ — ਉਪ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F14-008	1. ਉਮਰ — ਇੱਕੋ ਉਮਰ ਦਾ / 2. ਕਿਸਮਤ — ਮਾੜੀ ਕਿਸਮਤ ਵਾਲਾ / ਦਿੱਤੇ ਅਰਥਾਂ ਅਨੁਸਾਰ ਦੋਵਾਂ ਮੂਲ ਸ਼ਬਦਾਂ ਲਈ ਅਗੇਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ROOT_MATCHING	ਹਮ — ਬਦ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F14-009	1. ਸੰਗ — ਮਾੜੀ ਸੰਗਤ / 2. ਭੁਜ — ਕਈ ਭੁਜਾਵਾਂ ਵਾਲੀ ਆਕ੍ਰਿਤੀ / ਦਿੱਤੇ ਅਰਥਾਂ ਅਨੁਸਾਰ ਦੋਵਾਂ ਮੂਲ ਸ਼ਬਦਾਂ ਲਈ ਅਗੇਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ROOT_MATCHING	ਕੁ — ਬਹੁ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F14-010	1. ਜੀਵਨੀ — ਆਪਣੀ ਲਿਖੀ ਜੀਵਨ ਕਥਾ / 2. ਸਫ਼ਰ — ਸਫ਼ਰ ਦਾ ਸਾਥੀ / ਦਿੱਤੇ ਅਰਥਾਂ ਅਨੁਸਾਰ ਦੋਵਾਂ ਮੂਲ ਸ਼ਬਦਾਂ ਲਈ ਅਗੇਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ROOT_MATCHING	ਸਵੈ — ਹਮ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F14-011	1. ਗੰਧ — ਮਾੜੀ ਮਹਿਕ / 2. ਧਨ — ਧਨ ਤੋਂ ਵਾਂਝਾ / ਦਿੱਤੇ ਅਰਥਾਂ ਅਨੁਸਾਰ ਦੋਵਾਂ ਮੂਲ ਸ਼ਬਦਾਂ ਲਈ ਅਗੇਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ROOT_MATCHING	ਦੁਰ — ਨਿਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F14-012	1. ਮਨਜ਼ੂਰ — ਪ੍ਰਵਾਨ ਨਾ ਕੀਤਾ ਹੋਇਆ / 2. ਦਾਦਾ — ਦਾਦੇ ਦਾ ਪਿਤਾ / ਦਿੱਤੇ ਅਰਥਾਂ ਅਨੁਸਾਰ ਦੋਵਾਂ ਮੂਲ ਸ਼ਬਦਾਂ ਲਈ ਅਗੇਤਰ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।	ROOT_MATCHING	ਨਾ — ਪੜ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F15-001	‘ਸਮਝ’ ਤੋਂ ‘ਸਮਝਦਾਰ’ ਤੇ ਫਿਰ ‘ਸਮਝਦਾਰੀ’ ਬਣਿਆ। ਦੋਵੇਂ ਪਿਛੇਤਰ ਕਿਹੜੇ ਕ੍ਰਮ ਵਿੱਚ ਜੁੜੇ?	LAYERED_SUFFIX	ਦਾਰ ਫਿਰ ਈ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F15-002	‘ਹੱਕ’ ਤੋਂ ‘ਹੱਕਦਾਰ’ ਤੇ ਫਿਰ ‘ਹੱਕਦਾਰੀ’ ਬਣਿਆ। ਦੋਵੇਂ ਪਿਛੇਤਰ ਕਿਹੜੇ ਕ੍ਰਮ ਵਿੱਚ ਜੁੜੇ?	LAYERED_SUFFIX	ਦਾਰ ਫਿਰ ਈ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F15-003	‘ਕਰਜ਼’ ਤੋਂ ‘ਕਰਜ਼ਦਾਰ’ ਤੇ ਫਿਰ ‘ਕਰਜ਼ਦਾਰੀ’ ਬਣਿਆ। ਦੋਵੇਂ ਪਿਛੇਤਰ ਕਿਹੜੇ ਕ੍ਰਮ ਵਿੱਚ ਜੁੜੇ?	LAYERED_SUFFIX	ਦਾਰ ਫਿਰ ਈ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F15-004	‘ਸੰਗੀਤ’ ਤੋਂ ‘ਸੰਗੀਤਕਾਰ’ ਤੇ ਫਿਰ ‘ਸੰਗੀਤਕਾਰੀ’ ਬਣਿਆ। ਦੋਵੇਂ ਪਿਛੇਤਰ ਕਿਹੜੇ ਕ੍ਰਮ ਵਿੱਚ ਜੁੜੇ?	LAYERED_SUFFIX	ਕਾਰ ਫਿਰ ਈ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F15-005	‘ਸਾਹਿਤ’ ਤੋਂ ‘ਸਾਹਿਤਕਾਰ’ ਤੇ ਫਿਰ ‘ਸਾਹਿਤਕਾਰੀ’ ਬਣਿਆ। ਦੋਵੇਂ ਪਿਛੇਤਰ ਕਿਹੜੇ ਕ੍ਰਮ ਵਿੱਚ ਜੁੜੇ?	LAYERED_SUFFIX	ਕਾਰ ਫਿਰ ਈ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F15-006	‘ਸਮੀਖਿਆ’ ਤੋਂ ‘ਸਮੀਖਿਆਕਾਰ’ ਤੇ ਫਿਰ ‘ਸਮੀਖਿਆਕਾਰੀ’ ਬਣਿਆ। ਦੋਵੇਂ ਪਿਛੇਤਰ ਕਿਹੜੇ ਕ੍ਰਮ ਵਿੱਚ ਜੁੜੇ?	LAYERED_SUFFIX	ਕਾਰ ਫਿਰ ਈ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F15-007	‘ਸ਼ਤਰੰਜ’ ਤੋਂ ‘ਸ਼ਤਰੰਜਬਾਜ਼’ ਤੇ ਫਿਰ ‘ਸ਼ਤਰੰਜਬਾਜ਼ੀ’ ਬਣਿਆ। ਦੋਵੇਂ ਪਿਛੇਤਰ ਕਿਹੜੇ ਕ੍ਰਮ ਵਿੱਚ ਜੁੜੇ?	LAYERED_SUFFIX	ਬਾਜ਼ ਫਿਰ ਈ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F15-008	‘ਕਬੂਤਰ’ ਤੋਂ ‘ਕਬੂਤਰਬਾਜ਼’ ਤੇ ਫਿਰ ‘ਕਬੂਤਰਬਾਜ਼ੀ’ ਬਣਿਆ। ਦੋਵੇਂ ਪਿਛੇਤਰ ਕਿਹੜੇ ਕ੍ਰਮ ਵਿੱਚ ਜੁੜੇ?	LAYERED_SUFFIX	ਬਾਜ਼ ਫਿਰ ਈ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F15-009	‘ਹਵਾ’ ਤੋਂ ‘ਹਵਾਬਾਜ਼’ ਤੇ ਫਿਰ ‘ਹਵਾਬਾਜ਼ੀ’ ਬਣਿਆ। ਦੋਵੇਂ ਪਿਛੇਤਰ ਕਿਹੜੇ ਕ੍ਰਮ ਵਿੱਚ ਜੁੜੇ?	LAYERED_SUFFIX	ਬਾਜ਼ ਫਿਰ ਈ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F15-010	‘ਅਕਲ’ ਤੋਂ ‘ਅਕਲਮੰਦ’ ਤੇ ਫਿਰ ‘ਅਕਲਮੰਦੀ’ ਬਣਿਆ। ਦੋਵੇਂ ਪਿਛੇਤਰ ਕਿਹੜੇ ਕ੍ਰਮ ਵਿੱਚ ਜੁੜੇ?	LAYERED_SUFFIX	ਮੰਦ ਫਿਰ ਈ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F15-011	‘ਹੁਨਰ’ ਤੋਂ ‘ਹੁਨਰਮੰਦ’ ਤੇ ਫਿਰ ‘ਹੁਨਰਮੰਦੀ’ ਬਣਿਆ। ਦੋਵੇਂ ਪਿਛੇਤਰ ਕਿਹੜੇ ਕ੍ਰਮ ਵਿੱਚ ਜੁੜੇ?	LAYERED_SUFFIX	ਮੰਦ ਫਿਰ ਈ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F15-012	‘ਸਿਹਤ’ ਤੋਂ ‘ਸਿਹਤਮੰਦ’ ਤੇ ਫਿਰ ‘ਸਿਹਤਮੰਦੀ’ ਬਣਿਆ। ਦੋਵੇਂ ਪਿਛੇਤਰ ਕਿਹੜੇ ਕ੍ਰਮ ਵਿੱਚ ਜੁੜੇ?	LAYERED_SUFFIX	ਮੰਦ ਫਿਰ ਈ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F16-001	“ਜਿਸ ਕੋਲ ਗਿਆਨ ਦੀ ਘਾਟ ਹੋਵੇ” / ‘ਗਿਆਨਵਾਨ’ ਦਾ ਪਿਛੇਤਰ ਬਦਲ ਕੇ ਨਵਾਂ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨਾ ਹੈ। ਕਿਹੜਾ ਪਿਛੇਤਰ ਢੁੱਕਵਾਂ ਹੈ?	AFFIX_SUBSTITUTION	ਹੀਣ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F16-002	“ਜਿਸ ਕੋਲ ਗੁਣ ਹੋਣ” / ‘ਗੁਣਹੀਣ’ ਦਾ ਪਿਛੇਤਰ ਬਦਲ ਕੇ ਨਵਾਂ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨਾ ਹੈ। ਕਿਹੜਾ ਪਿਛੇਤਰ ਢੁੱਕਵਾਂ ਹੈ?	AFFIX_SUBSTITUTION	ਵਾਨ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F16-003	“ਜਿਸ ਵਿੱਚ ਤਾਕਤ ਨਾ ਹੋਵੇ” / ‘ਬਲਵਾਨ’ ਦਾ ਪਿਛੇਤਰ ਬਦਲ ਕੇ ਨਵਾਂ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨਾ ਹੈ। ਕਿਹੜਾ ਪਿਛੇਤਰ ਢੁੱਕਵਾਂ ਹੈ?	AFFIX_SUBSTITUTION	ਹੀਣ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F16-004	“ਜਿਸ ਕੋਲ ਬਹੁਤ ਧਨ ਹੋਵੇ” / ‘ਧਨਹੀਣ’ ਦਾ ਪਿਛੇਤਰ ਬਦਲ ਕੇ ਨਵਾਂ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨਾ ਹੈ। ਕਿਹੜਾ ਪਿਛੇਤਰ ਢੁੱਕਵਾਂ ਹੈ?	AFFIX_SUBSTITUTION	ਵਾਨ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F16-005	“ਜਿਸ ਕੋਲ ਸਮਝ ਦੀ ਘਾਟ ਹੋਵੇ” / ‘ਸੂਝਵਾਨ’ ਦਾ ਪਿਛੇਤਰ ਬਦਲ ਕੇ ਨਵਾਂ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨਾ ਹੈ। ਕਿਹੜਾ ਪਿਛੇਤਰ ਢੁੱਕਵਾਂ ਹੈ?	AFFIX_SUBSTITUTION	ਹੀਣ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F16-006	“ਜਿਸ ਦੇ ਮਨ ਵਿੱਚ ਦਇਆ ਹੋਵੇ” / ‘ਤਰਸਹੀਣ’ ਦਾ ਪਿਛੇਤਰ ਬਦਲ ਕੇ ਨਵਾਂ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨਾ ਹੈ। ਕਿਹੜਾ ਪਿਛੇਤਰ ਢੁੱਕਵਾਂ ਹੈ?	AFFIX_SUBSTITUTION	ਵਾਨ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F16-007	“ਜਿਸ ਦਾ ਕੋਈ ਅਸਰ ਨਾ ਹੋਵੇ” / ‘ਪ੍ਰਭਾਵਸ਼ਾਲੀ’ ਦਾ ਪਿਛੇਤਰ ਬਦਲ ਕੇ ਨਵਾਂ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨਾ ਹੈ। ਕਿਹੜਾ ਪਿਛੇਤਰ ਢੁੱਕਵਾਂ ਹੈ?	AFFIX_SUBSTITUTION	ਹੀਣ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F16-008	“ਜਿਸ ਕੋਲ ਬਹੁਤ ਸ਼ਕਤੀ ਹੋਵੇ” / ‘ਸ਼ਕਤੀਹੀਣ’ ਦਾ ਪਿਛੇਤਰ ਬਦਲ ਕੇ ਨਵਾਂ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨਾ ਹੈ। ਕਿਹੜਾ ਪਿਛੇਤਰ ਢੁੱਕਵਾਂ ਹੈ?	AFFIX_SUBSTITUTION	ਸ਼ਾਲੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F16-009	“ਜਿਸ ਦੀ ਕਿਸਮਤ ਮਾੜੀ ਹੋਵੇ” / ‘ਖ਼ੁਸ਼ਕਿਸਮਤ’ ਦਾ ਅਗੇਤਰ ਬਦਲ ਕੇ ਨਵਾਂ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨਾ ਹੈ। ਕਿਹੜਾ ਅਗੇਤਰ ਢੁੱਕਵਾਂ ਹੈ?	AFFIX_SUBSTITUTION	ਬਦ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F16-010	“ਚੰਗੇ ਪੁੱਤਰ ਦਾ ਭਾਵ ਦੇਣਾ ਹੋਵੇ” / ‘ਕੁਪੁੱਤਰ’ ਦਾ ਅਗੇਤਰ ਬਦਲ ਕੇ ਨਵਾਂ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨਾ ਹੈ। ਕਿਹੜਾ ਅਗੇਤਰ ਢੁੱਕਵਾਂ ਹੈ?	AFFIX_SUBSTITUTION	ਸੁ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F16-011	“ਮਾੜੀ ਮਹਿਕ ਦਾ ਭਾਵ ਦੇਣਾ ਹੋਵੇ” / ‘ਸੁਗੰਧ’ ਦਾ ਅਗੇਤਰ ਬਦਲ ਕੇ ਨਵਾਂ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨਾ ਹੈ। ਕਿਹੜਾ ਅਗੇਤਰ ਢੁੱਕਵਾਂ ਹੈ?	AFFIX_SUBSTITUTION	ਦੁਰ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F16-012	“ਅਕਲ ਬਿਲਕੁਲ ਨਾ ਹੋਣ ਦੀ ਥਾਂ ਘੱਟ ਹੋਣ ਦਾ ਭਾਵ ਹੋਵੇ” / ‘ਬੇਅਕਲ’ ਦਾ ਅਗੇਤਰ ਬਦਲ ਕੇ ਨਵਾਂ ਭਾਵ ਪ੍ਰਗਟ ਕਰਨਾ ਹੈ। ਕਿਹੜਾ ਅਗੇਤਰ ਢੁੱਕਵਾਂ ਹੈ?	AFFIX_SUBSTITUTION	ਕਮ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F17-001	‘ਨਿਰਦੋਸ਼, ਬੇਘਰ, ਬੇਅਕਲ, ਬੇਕਸੂਰ’ ਵਿੱਚੋਂ ਵੱਖਰੇ ਅਗੇਤਰ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_OUTLIER	ਨਿਰਦੋਸ਼	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F17-002	‘ਅਣਕਿਹਾ, ਅਣਜਾਣ, ਅਣਥੱਕ, ਅਧਪੱਕਾ’ ਵਿੱਚੋਂ ਵੱਖਰੇ ਅਗੇਤਰ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_OUTLIER	ਅਧਪੱਕਾ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F17-003	‘ਉਪਵਾਕ, ਉਪਨਾਮ, ਅਨੁਵਾਦ, ਉਪਗ੍ਰਹਿ’ ਵਿੱਚੋਂ ਵੱਖਰੇ ਅਗੇਤਰ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_OUTLIER	ਅਨੁਵਾਦ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F17-004	‘ਗ਼ੈਰਹਾਜ਼ਰ, ਨਾਕਾਮ, ਗ਼ੈਰਰਸਮੀ, ਗ਼ੈਰਸਰਕਾਰੀ’ ਵਿੱਚੋਂ ਵੱਖਰੇ ਅਗੇਤਰ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_OUTLIER	ਨਾਕਾਮ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F17-005	‘ਸਹਿਪਾਠੀ, ਸਵੈਮਾਣ, ਸਵੈਜੀਵਨੀ, ਸਵੈਰੋਜ਼ਗਾਰ’ ਵਿੱਚੋਂ ਵੱਖਰੇ ਅਗੇਤਰ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_OUTLIER	ਸਹਿਪਾਠੀ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F17-006	‘ਬਹੁਕੌਮੀ, ਬਹੁਭਾਸ਼ੀ, ਬਹੁਗੁਣਾ, ਬਦਕਿਸਮਤ’ ਵਿੱਚੋਂ ਵੱਖਰੇ ਅਗੇਤਰ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_OUTLIER	ਬਦਕਿਸਮਤ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F17-007	‘ਕਲਾਕਾਰ, ਗੀਤਕਾਰ, ਹੁਨਰਮੰਦ, ਕਹਾਣੀਕਾਰ’ ਵਿੱਚੋਂ ਵੱਖਰੇ ਪਿਛੇਤਰ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_OUTLIER	ਹੁਨਰਮੰਦ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F17-008	‘ਕਮਰਬੰਦ, ਕਲਮਦਾਨ, ਹਥਿਆਰਬੰਦ, ਸੀਲਬੰਦ’ ਵਿੱਚੋਂ ਵੱਖਰੇ ਪਿਛੇਤਰ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_OUTLIER	ਕਲਮਦਾਨ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F17-009	‘ਚੰਗਿਆਈ, ਸੁੰਦਰਤਾ, ਪਵਿੱਤਰਤਾ, ਸਪਸ਼ਟਤਾ’ ਵਿੱਚੋਂ ਵੱਖਰੇ ਪਿਛੇਤਰ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_OUTLIER	ਚੰਗਿਆਈ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F17-010	‘ਭੋਲਾਪਣ, ਆਪਣਾਪਣ, ਹਲਕਾਪਣ, ਪਾਗਲਪਨ’ ਵਿੱਚੋਂ ਵੱਖਰੇ ਪਿਛੇਤਰ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_OUTLIER	ਪਾਗਲਪਨ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F17-011	‘ਗਿਆਨਹੀਣ, ਪ੍ਰਭਾਵਹੀਣ, ਧਨਵਾਨ, ਬਲਹੀਣ’ ਵਿੱਚੋਂ ਵੱਖਰੇ ਪਿਛੇਤਰ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_OUTLIER	ਧਨਵਾਨ	G	editorial application / see word and base references	REVIEW_PENDING
+CP008-F17-012	‘ਧੋਖੇਬਾਜ਼, ਚੌਕੀਦਾਰ, ਬੱਲੇਬਾਜ਼, ਕਬੂਤਰਬਾਜ਼’ ਵਿੱਚੋਂ ਵੱਖਰੇ ਪਿਛੇਤਰ ਵਾਲਾ ਸ਼ਬਦ ਚੁਣੋ।	AFFIX_OUTLIER	ਚੌਕੀਦਾਰ	G	editorial application / see word and base references	REVIEW_PENDING
