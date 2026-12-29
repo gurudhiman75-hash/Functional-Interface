@@ -14,7 +14,6 @@ const titles = [
 const code = (n: number) => "PUN-001-CP" + String(n).padStart(3, "0");
 export const cpTitles = Object.fromEntries(titles.map((title, i) => [code(i+1), title]));
 const topics = [
-  ["WORD_ORIGIN",20,1],
   ["SANDHI_COMPOUND",21,1], ["VOICE",22,1], ["MULTIPLE_MEANINGS",23,1],
 ] as const;
 type Topic = typeof topics[number][0];
@@ -24,7 +23,6 @@ type Item = { stem: string; choices: string[]; explanation: string; sources: num
 function recognition(topic: Topic, i: number, cue: string) {
   switch (topic) {
     case "MULTIPLE_MEANINGS": return "‘"+cue+"’ ਲਈ ਕਿਹੜਾ ਇੱਕੋ ਸ਼ਬਦ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?";
-    case "WORD_ORIGIN": return cue + "। ਉਤਪਤੀ ਅਨੁਸਾਰ ਇਹ ਕਿਹੜੇ ਵਰਗ ਵਿੱਚ ਆਉਂਦਾ ਹੈ?";
     case "SANDHI_COMPOUND": return i < 6 ? "‘" + cue + "’ ਦੀ ਸਵਰ ਸੰਧੀ ਨਾਲ ਕਿਹੜਾ ਸ਼ਬਦ ਬਣਦਾ ਹੈ?" :
       "‘" + cue + "’ ਲਈ ਸਮਾਸੀ ਸ਼ਬਦ ਚੁਣੋ।";
     default: throw new Error("Unsupported recognition topic");
@@ -41,8 +39,6 @@ function paired(left:string, right:string, task:string) {
 function application(topic: Topic, i: number, example: string) {
   switch (topic) {
     case "MULTIPLE_MEANINGS": return context(example,["ਦੋਵਾਂ ਖ਼ਾਲੀ ਥਾਵਾਂ ਲਈ ਇੱਕੋ ਸ਼ਬਦ ਚੁਣੋ।","ਕਿਹੜਾ ਸ਼ਬਦ ਦੋਵਾਂ ਵਾਕਾਂ ਵਿੱਚ ਵੱਖਰੇ ਅਰਥ ਦਿੰਦਾ ਹੈ?","ਇੱਕੋ ਸ਼ਬਦ ਨਾਲ ਦੋਵੇਂ ਵਾਕ ਪੂਰੇ ਕਰੋ।"][i%3]!);
-    case "WORD_ORIGIN": return /[?]|ਪਛਾਣੋ।|ਦੱਸੋ।/.test(example) ? example :
-      example + " ਉਤਪਤੀ ਅਨੁਸਾਰ ਇਸ ਪੰਜਾਬੀ ਸ਼ਬਦ ਦਾ ਵਰਗ ਚੁਣੋ।";
     default: return example;
   }
 }
@@ -83,7 +79,6 @@ function lexical(topic: Topic, i: number, level: number): Item {
   const left = cue;
   const right = other[1];
   const task = topic === "MULTIPLE_MEANINGS" ? "ਹਰੇਕ ਲੜੀ ਵਿੱਚ ਦਿੱਤੇ ਦੋਵਾਂ ਅਰਥਾਂ ਲਈ ਇੱਕ ਸ਼ਬਦ ਚੁਣੋ।" :
-    topic === "WORD_ORIGIN" ? "ਦੋਵਾਂ ਵੇਰਵਿਆਂ ਅਨੁਸਾਰ ਸ਼ਬਦਾਂ ਦੇ ਵਰਗ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।" :
     topic === "SANDHI_COMPOUND" ? "ਦੋਵਾਂ ਲਈ ਢੁੱਕਵੇਂ ਸ਼ਬਦ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।" :
     "ਦੋਵਾਂ ਵੇਰਵਿਆਂ ਨਾਲ ਮੇਲ ਖਾਂਦੇ ਸ਼ਬਦ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।";
   return {stem: paired(left,right,task),

@@ -1,0 +1,2102 @@
+[
+  {
+    "questionId": "WHI-CP008-Q001-HI",
+    "englishQuestionId": "WHI-CP008-Q001",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "प्रथम विश्व युद्ध कब शुरू हुआ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1914"
+      },
+      {
+        "key": "B",
+        "text": "1918"
+      },
+      {
+        "key": "C",
+        "text": "1939"
+      },
+      {
+        "key": "D",
+        "text": "1905"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "यह 11 नवंबर 1918 तक चला।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F001"
+  },
+  {
+    "questionId": "WHI-CP008-Q002-HI",
+    "englishQuestionId": "WHI-CP008-Q002",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "साराजेवो में किसकी हत्या से प्रथम विश्व युद्ध शुरू हुआ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "कैसर विलियम द्वितीय"
+      },
+      {
+        "key": "B",
+        "text": "जार निकोलस द्वितीय"
+      },
+      {
+        "key": "C",
+        "text": "आर्चड्यूक फ्रांज फर्डिनेंड"
+      },
+      {
+        "key": "D",
+        "text": "राजा जॉर्ज पंचम"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "वे ऑस्ट्रिया-हंगरी की गद्दी के उत्तराधिकारी थे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F002"
+  },
+  {
+    "questionId": "WHI-CP008-Q003-HI",
+    "englishQuestionId": "WHI-CP008-Q003",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "त्रिराष्ट्रीय मैत्री (ट्रिपल एंटेंट) में कौन-सी तीन शक्तियाँ थीं?",
+    "options": [
+      {
+        "key": "A",
+        "text": "जर्मनी, ऑस्ट्रिया, इटली"
+      },
+      {
+        "key": "B",
+        "text": "ब्रिटेन, फ्रांस, रूस"
+      },
+      {
+        "key": "C",
+        "text": "ब्रिटेन, अमेरिका, जापान"
+      },
+      {
+        "key": "D",
+        "text": "फ्रांस, इटली, तुर्की"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "इसके सामने त्रिगुट (ट्रिपल एलायंस) था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F003"
+  },
+  {
+    "questionId": "WHI-CP008-Q004-HI",
+    "englishQuestionId": "WHI-CP008-Q004",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1882 के त्रिगुट में जर्मनी, ऑस्ट्रिया-हंगरी और कौन था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "तुर्की"
+      },
+      {
+        "key": "B",
+        "text": "रूस"
+      },
+      {
+        "key": "C",
+        "text": "बुल्गारिया"
+      },
+      {
+        "key": "D",
+        "text": "इटली"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "1915 में इटली दूसरे पक्ष में चला गया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F004"
+  },
+  {
+    "questionId": "WHI-CP008-Q005-HI",
+    "englishQuestionId": "WHI-CP008-Q005",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "अमेरिका प्रथम विश्व युद्ध में कब शामिल हुआ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1914"
+      },
+      {
+        "key": "B",
+        "text": "1916"
+      },
+      {
+        "key": "C",
+        "text": "1918"
+      },
+      {
+        "key": "D",
+        "text": "1917"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "वुडरो विल्सन राष्ट्रपति थे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F005"
+  },
+  {
+    "questionId": "WHI-CP008-Q006-HI",
+    "englishQuestionId": "WHI-CP008-Q006",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "प्रथम विश्व युद्ध के बाद जर्मनी के साथ कौन-सी शांति संधि हुई?",
+    "options": [
+      {
+        "key": "A",
+        "text": "सेव्र की संधि"
+      },
+      {
+        "key": "B",
+        "text": "वर्साय की संधि"
+      },
+      {
+        "key": "C",
+        "text": "ट्रायनोन की संधि"
+      },
+      {
+        "key": "D",
+        "text": "पेरिस की संधि"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "इस पर 28 जून 1919 को हस्ताक्षर हुए।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F006"
+  },
+  {
+    "questionId": "WHI-CP008-Q007-HI",
+    "englishQuestionId": "WHI-CP008-Q007",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "रूस में 1917 की अक्टूबर क्रांति का नेतृत्व किसने किया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "स्टालिन"
+      },
+      {
+        "key": "B",
+        "text": "केरेन्स्की"
+      },
+      {
+        "key": "C",
+        "text": "लेनिन"
+      },
+      {
+        "key": "D",
+        "text": "कार्ल मार्क्स"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "बोल्शेविकों ने अस्थायी सरकार से सत्ता ली।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F007"
+  },
+  {
+    "questionId": "WHI-CP008-Q008-HI",
+    "englishQuestionId": "WHI-CP008-Q008",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "रूस का अंतिम जार कौन था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "निकोलस द्वितीय"
+      },
+      {
+        "key": "B",
+        "text": "अलेक्जेंडर द्वितीय"
+      },
+      {
+        "key": "C",
+        "text": "पीटर महान"
+      },
+      {
+        "key": "D",
+        "text": "अलेक्जेंडर तृतीय"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "उसने मार्च 1917 में गद्दी छोड़ी।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F008"
+  },
+  {
+    "questionId": "WHI-CP008-Q009-HI",
+    "englishQuestionId": "WHI-CP008-Q009",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘शांति, भूमि और रोटी’ किसका नारा था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "मेंशेविक"
+      },
+      {
+        "key": "B",
+        "text": "बोल्शेविक"
+      },
+      {
+        "key": "C",
+        "text": "फासीवादी"
+      },
+      {
+        "key": "D",
+        "text": "जैकोबिन"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "लेनिन ने इससे सैनिकों, किसानों और मजदूरों का समर्थन पाया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F009"
+  },
+  {
+    "questionId": "WHI-CP008-Q010-HI",
+    "englishQuestionId": "WHI-CP008-Q010",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "प्रथम विश्व युद्ध के बाद 1920 में विश्व शांति के लिए कौन-सी संस्था बनी?",
+    "options": [
+      {
+        "key": "A",
+        "text": "संयुक्त राष्ट्र"
+      },
+      {
+        "key": "B",
+        "text": "नाटो"
+      },
+      {
+        "key": "C",
+        "text": "यूरोपीय संघ"
+      },
+      {
+        "key": "D",
+        "text": "राष्ट्र संघ (लीग ऑफ नेशंस)"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "इसका मुख्यालय जिनेवा में था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F010"
+  },
+  {
+    "questionId": "WHI-CP008-Q011-HI",
+    "englishQuestionId": "WHI-CP008-Q011",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "प्रथम विश्व युद्ध की लड़ाई किस तिथि को रुकी?",
+    "options": [
+      {
+        "key": "A",
+        "text": "11 नवंबर 1918"
+      },
+      {
+        "key": "B",
+        "text": "28 जून 1919"
+      },
+      {
+        "key": "C",
+        "text": "28 जुलाई 1914"
+      },
+      {
+        "key": "D",
+        "text": "8 मई 1945"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "यह दिन युद्धविराम या स्मरण दिवस के रूप में मनाया जाता है।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F011"
+  },
+  {
+    "questionId": "WHI-CP008-Q012-HI",
+    "englishQuestionId": "WHI-CP008-Q012",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "प्रथम विश्व युद्ध के समय जर्मनी का कैसर (सम्राट) कौन था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "विलियम प्रथम"
+      },
+      {
+        "key": "B",
+        "text": "बिस्मार्क"
+      },
+      {
+        "key": "C",
+        "text": "विलियम द्वितीय"
+      },
+      {
+        "key": "D",
+        "text": "हिंडनबर्ग"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "नवंबर 1918 में वह नीदरलैंड भाग गया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F012"
+  },
+  {
+    "questionId": "WHI-CP008-Q013-HI",
+    "englishQuestionId": "WHI-CP008-Q013",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1914–18 में पश्चिमी मोर्चे का युद्ध किसमें रहकर लड़ने के लिए प्रसिद्ध है?",
+    "options": [
+      {
+        "key": "A",
+        "text": "किले"
+      },
+      {
+        "key": "B",
+        "text": "घोड़ों की पीठ"
+      },
+      {
+        "key": "C",
+        "text": "खाइयाँ"
+      },
+      {
+        "key": "D",
+        "text": "रेगिस्तानी गढ़"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "खाइयों की कतारें उत्तरी सागर से स्विट्जरलैंड तक थीं।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F013"
+  },
+  {
+    "questionId": "WHI-CP008-Q014-HI",
+    "englishQuestionId": "WHI-CP008-Q014",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "लेनिन का राजनीतिक दल कौन-सा था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "बोल्शेविक पार्टी"
+      },
+      {
+        "key": "B",
+        "text": "मेंशेविक पार्टी"
+      },
+      {
+        "key": "C",
+        "text": "लेबर पार्टी"
+      },
+      {
+        "key": "D",
+        "text": "नाजी पार्टी"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "‘बोल्शेविक’ का अर्थ है बहुमत वाला।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F014"
+  },
+  {
+    "questionId": "WHI-CP008-Q015-HI",
+    "englishQuestionId": "WHI-CP008-Q015",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1918 में शांति के लिए ‘चौदह सूत्र’ किसने दिए?",
+    "options": [
+      {
+        "key": "A",
+        "text": "लॉयड जॉर्ज"
+      },
+      {
+        "key": "B",
+        "text": "जॉर्जेस क्लेमेंसो"
+      },
+      {
+        "key": "C",
+        "text": "फ्रैंकलिन रूजवेल्ट"
+      },
+      {
+        "key": "D",
+        "text": "वुडरो विल्सन"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "वे अमेरिका के राष्ट्रपति थे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F015"
+  },
+  {
+    "questionId": "WHI-CP008-Q016-HI",
+    "englishQuestionId": "WHI-CP008-Q016",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "प्रथम विश्व युद्ध में कौन-सा साम्राज्य जर्मनी के पक्ष में लड़ा?",
+    "options": [
+      {
+        "key": "A",
+        "text": "रूसी साम्राज्य"
+      },
+      {
+        "key": "B",
+        "text": "उस्मानी साम्राज्य"
+      },
+      {
+        "key": "C",
+        "text": "ब्रिटिश साम्राज्य"
+      },
+      {
+        "key": "D",
+        "text": "जापानी साम्राज्य"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "यह 1914 के अंत में केंद्रीय शक्तियों में शामिल हुआ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F016"
+  },
+  {
+    "questionId": "WHI-CP008-Q017-HI",
+    "englishQuestionId": "WHI-CP008-Q017",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "सोवियत संघ (यूएसएसआर) कब बना?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1922"
+      },
+      {
+        "key": "B",
+        "text": "1917"
+      },
+      {
+        "key": "C",
+        "text": "1924"
+      },
+      {
+        "key": "D",
+        "text": "1945"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "रूस, यूक्रेन, बेलारूस और ट्रांसकॉकेशिया इसके पहले सदस्य थे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F017"
+  },
+  {
+    "questionId": "WHI-CP008-Q018-HI",
+    "englishQuestionId": "WHI-CP008-Q018",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1924 में लेनिन की मृत्यु के बाद सोवियत संघ का नेता कौन बना?",
+    "options": [
+      {
+        "key": "A",
+        "text": "लियोन ट्रॉट्स्की"
+      },
+      {
+        "key": "B",
+        "text": "निकिता ख्रुश्चेव"
+      },
+      {
+        "key": "C",
+        "text": "जोसेफ स्टालिन"
+      },
+      {
+        "key": "D",
+        "text": "अलेक्जेंडर केरेन्स्की"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "उसने 1953 में अपनी मृत्यु तक शासन किया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F018"
+  },
+  {
+    "questionId": "WHI-CP008-Q019-HI",
+    "englishQuestionId": "WHI-CP008-Q019",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "जुलाई 1914 में सबसे पहले किस देश ने युद्ध की घोषणा की?",
+    "options": [
+      {
+        "key": "A",
+        "text": "जर्मनी"
+      },
+      {
+        "key": "B",
+        "text": "ऑस्ट्रिया-हंगरी"
+      },
+      {
+        "key": "C",
+        "text": "रूस"
+      },
+      {
+        "key": "D",
+        "text": "ब्रिटेन"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "उसने 28 जुलाई को सर्बिया पर युद्ध की घोषणा की।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F019"
+  },
+  {
+    "questionId": "WHI-CP008-Q020-HI",
+    "englishQuestionId": "WHI-CP008-Q020",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "अगस्त 1914 में जर्मनी के किस देश पर हमले के बाद ब्रिटेन युद्ध में आया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "पोलैंड"
+      },
+      {
+        "key": "B",
+        "text": "सर्बिया"
+      },
+      {
+        "key": "C",
+        "text": "नीदरलैंड"
+      },
+      {
+        "key": "D",
+        "text": "बेल्जियम"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "1839 की संधि में बेल्जियम की तटस्थता का वचन दिया गया था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F020"
+  },
+  {
+    "questionId": "WHI-CP008-Q021-HI",
+    "englishQuestionId": "WHI-CP008-Q021",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "आर्चड्यूक को गोली मारने वाला गैवरिलो प्रिंसिप कौन था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "रूसी"
+      },
+      {
+        "key": "B",
+        "text": "जर्मन"
+      },
+      {
+        "key": "C",
+        "text": "हंगेरियाई"
+      },
+      {
+        "key": "D",
+        "text": "बोस्नियाई सर्ब"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "वह ‘यंग बोस्निया’ समूह से जुड़ा था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F021"
+  },
+  {
+    "questionId": "WHI-CP008-Q022-HI",
+    "englishQuestionId": "WHI-CP008-Q022",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "टैंकों का पहली बार प्रयोग किस युद्ध में हुआ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "वर्दुन"
+      },
+      {
+        "key": "B",
+        "text": "सोम"
+      },
+      {
+        "key": "C",
+        "text": "मार्ने"
+      },
+      {
+        "key": "D",
+        "text": "गैलीपोली"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ब्रिटेन ने सितंबर 1916 में इनका प्रयोग किया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F022"
+  },
+  {
+    "questionId": "WHI-CP008-Q023-HI",
+    "englishQuestionId": "WHI-CP008-Q023",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "प्रथम विश्व युद्ध का सबसे बड़ा नौसैनिक युद्ध कौन-सा था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ट्राफलगर"
+      },
+      {
+        "key": "B",
+        "text": "मिडवे"
+      },
+      {
+        "key": "C",
+        "text": "जटलैंड"
+      },
+      {
+        "key": "D",
+        "text": "त्सुशिमा"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "यह 1916 में ब्रिटिश और जर्मन बेड़ों के बीच हुआ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F023"
+  },
+  {
+    "questionId": "WHI-CP008-Q024-HI",
+    "englishQuestionId": "WHI-CP008-Q024",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1915 में गैलीपोली में मित्र राष्ट्रों का हमला किसके विरुद्ध विफल रहा?",
+    "options": [
+      {
+        "key": "A",
+        "text": "तुर्की"
+      },
+      {
+        "key": "B",
+        "text": "जर्मनी"
+      },
+      {
+        "key": "C",
+        "text": "बुल्गारिया"
+      },
+      {
+        "key": "D",
+        "text": "ऑस्ट्रिया"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "मुस्तफा कमाल यहाँ सेनापति के रूप में प्रसिद्ध हुए।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F024"
+  },
+  {
+    "questionId": "WHI-CP008-Q025-HI",
+    "englishQuestionId": "WHI-CP008-Q025",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1915 में बड़े पैमाने पर जहरीली गैस का पहला प्रयोग कहाँ हुआ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "सोम"
+      },
+      {
+        "key": "B",
+        "text": "ईप्र"
+      },
+      {
+        "key": "C",
+        "text": "वर्दुन"
+      },
+      {
+        "key": "D",
+        "text": "टैननबर्ग"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "जर्मन सेना ने वहाँ क्लोरीन गैस छोड़ी।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F025"
+  },
+  {
+    "questionId": "WHI-CP008-Q026-HI",
+    "englishQuestionId": "WHI-CP008-Q026",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "मई 1915 में जर्मन पनडुब्बी ने कौन-सा ब्रिटिश जहाज डुबोया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "टाइटैनिक"
+      },
+      {
+        "key": "B",
+        "text": "बिस्मार्क"
+      },
+      {
+        "key": "C",
+        "text": "एंडेवर"
+      },
+      {
+        "key": "D",
+        "text": "लुसिटानिया"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "मरने वालों में 128 अमेरिकी थे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F026"
+  },
+  {
+    "questionId": "WHI-CP008-Q027-HI",
+    "englishQuestionId": "WHI-CP008-Q027",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1917 के जिमरमान तार में अमेरिका के विरुद्ध किसे गठबंधन का प्रस्ताव दिया गया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "मेक्सिको"
+      },
+      {
+        "key": "B",
+        "text": "जापान"
+      },
+      {
+        "key": "C",
+        "text": "क्यूबा"
+      },
+      {
+        "key": "D",
+        "text": "कनाडा"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ब्रिटिश कूटभेदकों ने यह जर्मन संदेश पढ़ लिया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F027"
+  },
+  {
+    "questionId": "WHI-CP008-Q028-HI",
+    "englishQuestionId": "WHI-CP008-Q028",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "रूस किस संधि से प्रथम विश्व युद्ध से अलग हुआ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "वर्साय"
+      },
+      {
+        "key": "B",
+        "text": "सेव्र"
+      },
+      {
+        "key": "C",
+        "text": "ब्रेस्ट-लितोव्स्क"
+      },
+      {
+        "key": "D",
+        "text": "पोर्ट्समाउथ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "यह मार्च 1918 में हुई और रूस ने बड़े क्षेत्र खोए।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F028"
+  },
+  {
+    "questionId": "WHI-CP008-Q029-HI",
+    "englishQuestionId": "WHI-CP008-Q029",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "लेनिन के सत्ता लेते समय रूस की अस्थायी सरकार का प्रमुख कौन था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "लियोन ट्रॉट्स्की"
+      },
+      {
+        "key": "B",
+        "text": "रासपुतिन"
+      },
+      {
+        "key": "C",
+        "text": "अलेक्जेंडर केरेन्स्की"
+      },
+      {
+        "key": "D",
+        "text": "प्योत्र स्तोलिपिन"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "वह नवंबर 1917 में पेत्रोग्राद से भाग गया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F029"
+  },
+  {
+    "questionId": "WHI-CP008-Q030-HI",
+    "englishQuestionId": "WHI-CP008-Q030",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "रूसी गृहयुद्ध में लाल सेना का संगठन और नेतृत्व किसने किया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "लियोन ट्रॉट्स्की"
+      },
+      {
+        "key": "B",
+        "text": "जोसेफ स्टालिन"
+      },
+      {
+        "key": "C",
+        "text": "अलेक्जेंडर केरेन्स्की"
+      },
+      {
+        "key": "D",
+        "text": "एडमिरल कोल्चाक"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "बाद में स्टालिन ने उन्हें निकाल दिया और 1940 में मेक्सिको में उनकी हत्या हुई।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F030"
+  },
+  {
+    "questionId": "WHI-CP008-Q031-HI",
+    "englishQuestionId": "WHI-CP008-Q031",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1905 का ‘खूनी रविवार’ किस शहर में हुआ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "मॉस्को"
+      },
+      {
+        "key": "B",
+        "text": "कीव"
+      },
+      {
+        "key": "C",
+        "text": "वारसॉ"
+      },
+      {
+        "key": "D",
+        "text": "सेंट पीटर्सबर्ग"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "फादर गैपों के नेतृत्व में आए मजदूरों पर सैनिकों ने गोली चलाई।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F031"
+  },
+  {
+    "questionId": "WHI-CP008-Q032-HI",
+    "englishQuestionId": "WHI-CP008-Q032",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1905 के बाद जार ने जिस निर्वाचित संसद की अनुमति दी, वह क्या कहलाती थी?",
+    "options": [
+      {
+        "key": "A",
+        "text": "राइखस्टाग"
+      },
+      {
+        "key": "B",
+        "text": "ड्यूमा"
+      },
+      {
+        "key": "C",
+        "text": "डाइट"
+      },
+      {
+        "key": "D",
+        "text": "नेसेट"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "जार ने पहली ड्यूमा 75 दिनों में भंग कर दी।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F032"
+  },
+  {
+    "questionId": "WHI-CP008-Q033-HI",
+    "englishQuestionId": "WHI-CP008-Q033",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "अप्रैल 1917 की लेनिन की योजना किस नाम से जानी जाती है?",
+    "options": [
+      {
+        "key": "A",
+        "text": "अप्रैल थीसिस"
+      },
+      {
+        "key": "B",
+        "text": "चौदह सूत्र"
+      },
+      {
+        "key": "C",
+        "text": "न्यू डील"
+      },
+      {
+        "key": "D",
+        "text": "पंचवर्षीय योजना"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "उन्होंने शांति, किसानों को भूमि और बैंकों का राष्ट्रीयकरण माँगा।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F033"
+  },
+  {
+    "questionId": "WHI-CP008-Q034-HI",
+    "englishQuestionId": "WHI-CP008-Q034",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1921 की किस नीति ने सोवियत रूस में कुछ निजी व्यापार की अनुमति दी?",
+    "options": [
+      {
+        "key": "A",
+        "text": "सामूहिकीकरण"
+      },
+      {
+        "key": "B",
+        "text": "युद्ध साम्यवाद"
+      },
+      {
+        "key": "C",
+        "text": "नई आर्थिक नीति"
+      },
+      {
+        "key": "D",
+        "text": "पेरेस्त्रोइका"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "लेनिन ने गृहयुद्ध के वर्षों के बाद इसे लागू किया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F034"
+  },
+  {
+    "questionId": "WHI-CP008-Q035-HI",
+    "englishQuestionId": "WHI-CP008-Q035",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "सोवियत संघ में ‘कोलखोज’ क्या था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "गुप्त पुलिस"
+      },
+      {
+        "key": "B",
+        "text": "सामूहिक खेत"
+      },
+      {
+        "key": "C",
+        "text": "श्रम शिविर"
+      },
+      {
+        "key": "D",
+        "text": "मजदूर परिषद"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "स्टालिन ने 1929 से किसानों को इनमें शामिल होने पर विवश किया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F035"
+  },
+  {
+    "questionId": "WHI-CP008-Q036-HI",
+    "englishQuestionId": "WHI-CP008-Q036",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "सोवियत संघ की पहली पंचवर्षीय योजना कब शुरू हुई?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1917"
+      },
+      {
+        "key": "B",
+        "text": "1921"
+      },
+      {
+        "key": "C",
+        "text": "1945"
+      },
+      {
+        "key": "D",
+        "text": "1928"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "भारत की योजनाएँ कुछ हद तक इससे प्रेरित थीं।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F036"
+  },
+  {
+    "questionId": "WHI-CP008-Q037-HI",
+    "englishQuestionId": "WHI-CP008-Q037",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1919 के पेरिस शांति सम्मेलन में किस ब्रिटिश प्रधानमंत्री ने भाग लिया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "विंस्टन चर्चिल"
+      },
+      {
+        "key": "B",
+        "text": "नेविल चेम्बरलेन"
+      },
+      {
+        "key": "C",
+        "text": "क्लेमेंट एटली"
+      },
+      {
+        "key": "D",
+        "text": "डेविड लॉयड जॉर्ज"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "विल्सन, क्लेमेंसो और ओरलैंडो अन्य मुख्य नेता थे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F037"
+  },
+  {
+    "questionId": "WHI-CP008-Q038-HI",
+    "englishQuestionId": "WHI-CP008-Q038",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "वर्साय संधि के किस अनुच्छेद में युद्ध का दोष जर्मनी पर डाला गया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "अनुच्छेद 48"
+      },
+      {
+        "key": "B",
+        "text": "अनुच्छेद 231"
+      },
+      {
+        "key": "C",
+        "text": "अनुच्छेद 10"
+      },
+      {
+        "key": "D",
+        "text": "अनुच्छेद 370"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "इसे ‘युद्ध अपराध’ धारा कहते हैं।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F038"
+  },
+  {
+    "questionId": "WHI-CP008-Q039-HI",
+    "englishQuestionId": "WHI-CP008-Q039",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "वर्साय संधि ने जर्मन सेना की सीमा कितनी तय की?",
+    "options": [
+      {
+        "key": "A",
+        "text": "5,00,000 सैनिक"
+      },
+      {
+        "key": "B",
+        "text": "10,000 सैनिक"
+      },
+      {
+        "key": "C",
+        "text": "1,00,000 सैनिक"
+      },
+      {
+        "key": "D",
+        "text": "10,00,000 सैनिक"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "टैंक, पनडुब्बी और वायु सेना पर भी रोक लगी।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F039"
+  },
+  {
+    "questionId": "WHI-CP008-Q040-HI",
+    "englishQuestionId": "WHI-CP008-Q040",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1920 की किस संधि ने उस्मानी साम्राज्य को बाँट दिया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "सेव्र की संधि"
+      },
+      {
+        "key": "B",
+        "text": "वर्साय की संधि"
+      },
+      {
+        "key": "C",
+        "text": "ट्रायनोन की संधि"
+      },
+      {
+        "key": "D",
+        "text": "न्यूली की संधि"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "1923 में इसकी जगह लोजान की संधि आई।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F040"
+  },
+  {
+    "questionId": "WHI-CP008-Q041-HI",
+    "englishQuestionId": "WHI-CP008-Q041",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1923 में तुर्की गणराज्य की स्थापना किसने की?",
+    "options": [
+      {
+        "key": "A",
+        "text": "अनवर पाशा"
+      },
+      {
+        "key": "B",
+        "text": "मुस्तफा कमाल अतातुर्क"
+      },
+      {
+        "key": "C",
+        "text": "सुल्तान अब्दुल हमीद द्वितीय"
+      },
+      {
+        "key": "D",
+        "text": "इस्मत इनोनू"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "उन्होंने 1924 में खिलाफत समाप्त की।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F041"
+  },
+  {
+    "questionId": "WHI-CP008-Q042-HI",
+    "englishQuestionId": "WHI-CP008-Q042",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "प्रथम विश्व युद्ध केंद्रीय शक्तियों और किसके बीच हुआ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "धुरी राष्ट्र"
+      },
+      {
+        "key": "B",
+        "text": "पवित्र गठबंधन"
+      },
+      {
+        "key": "C",
+        "text": "वारसॉ संधि"
+      },
+      {
+        "key": "D",
+        "text": "मित्र राष्ट्र"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "मित्र राष्ट्रों में ब्रिटेन, फ्रांस, रूस, इटली और अमेरिका थे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F042"
+  },
+  {
+    "questionId": "WHI-CP008-Q043-HI",
+    "englishQuestionId": "WHI-CP008-Q043",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1916 का कौन-सा युद्ध एक फ्रांसीसी किले वाले नगर के लिए दस महीने चला?",
+    "options": [
+      {
+        "key": "A",
+        "text": "वर्दुन"
+      },
+      {
+        "key": "B",
+        "text": "सोम"
+      },
+      {
+        "key": "C",
+        "text": "ईप्र"
+      },
+      {
+        "key": "D",
+        "text": "मार्ने"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "फ्रांसीसी रक्षा का नेतृत्व जनरल पेतां ने किया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F043"
+  },
+  {
+    "questionId": "WHI-CP008-Q044-HI",
+    "englishQuestionId": "WHI-CP008-Q044",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "बेल्जियम के रास्ते फ्रांस को शीघ्र हराने की जर्मन योजना कौन-सी थी?",
+    "options": [
+      {
+        "key": "A",
+        "text": "डॉज योजना"
+      },
+      {
+        "key": "B",
+        "text": "मार्शल योजना"
+      },
+      {
+        "key": "C",
+        "text": "श्लीफेन योजना"
+      },
+      {
+        "key": "D",
+        "text": "यंग योजना"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "यह सितंबर 1914 में मार्ने के युद्ध में विफल हुई।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F044"
+  },
+  {
+    "questionId": "WHI-CP008-Q045-HI",
+    "englishQuestionId": "WHI-CP008-Q045",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "नई दिल्ली का इंडिया गेट किस युद्ध में शहीद भारतीय सैनिकों की स्मृति में है?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1857 का विद्रोह"
+      },
+      {
+        "key": "B",
+        "text": "द्वितीय विश्व युद्ध"
+      },
+      {
+        "key": "C",
+        "text": "प्रथम विश्व युद्ध"
+      },
+      {
+        "key": "D",
+        "text": "1971 का युद्ध"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "यह तीसरे अफगान युद्ध के शहीदों की भी स्मृति है। इसे एडविन लुटियंस ने बनाया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F045"
+  },
+  {
+    "questionId": "WHI-CP008-Q046-HI",
+    "englishQuestionId": "WHI-CP008-Q046",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "अक्टूबर 1914 में भारतीय सैनिकों (जिनमें अनेक सिख थे) ने यूरोप में पहला बड़ा युद्ध कहाँ लड़ा?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ईप्र, बेल्जियम"
+      },
+      {
+        "key": "B",
+        "text": "वर्दुन, फ्रांस"
+      },
+      {
+        "key": "C",
+        "text": "गैलीपोली, तुर्की"
+      },
+      {
+        "key": "D",
+        "text": "रोम, इटली"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "उनके नाम वहाँ मेनिन गेट पर खुदे हैं।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F046"
+  },
+  {
+    "questionId": "WHI-CP008-Q047-HI",
+    "englishQuestionId": "WHI-CP008-Q047",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1917 की क्रांति का केंद्र पेत्रोग्राद आज किस नाम से जाना जाता है?",
+    "options": [
+      {
+        "key": "A",
+        "text": "मॉस्को"
+      },
+      {
+        "key": "B",
+        "text": "वोल्गोग्राद"
+      },
+      {
+        "key": "C",
+        "text": "कजान"
+      },
+      {
+        "key": "D",
+        "text": "सेंट पीटर्सबर्ग"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "1924 से 1991 तक इसका नाम लेनिनग्राद था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F047"
+  },
+  {
+    "questionId": "WHI-CP008-Q048-HI",
+    "englishQuestionId": "WHI-CP008-Q048",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1918–19 की इन्फ्लूएंजा महामारी किस नाम से प्रसिद्ध है?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ब्लैक डेथ"
+      },
+      {
+        "key": "B",
+        "text": "स्पेनिश फ्लू"
+      },
+      {
+        "key": "C",
+        "text": "हांगकांग फ्लू"
+      },
+      {
+        "key": "D",
+        "text": "स्वाइन फ्लू"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "इससे युद्ध से भी अधिक लोग मारे गए। भारत में एक करोड़ से अधिक मौतें हुईं।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F048"
+  },
+  {
+    "questionId": "WHI-CP008-Q049-HI",
+    "englishQuestionId": "WHI-CP008-Q049",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "प्रथम विश्व युद्ध में इटली ने 1915 की किस गुप्त संधि के बाद पक्ष बदला?",
+    "options": [
+      {
+        "key": "A",
+        "text": "लंदन की संधि"
+      },
+      {
+        "key": "B",
+        "text": "रोम की संधि"
+      },
+      {
+        "key": "C",
+        "text": "बुखारेस्ट की संधि"
+      },
+      {
+        "key": "D",
+        "text": "सेव्र की संधि"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "मित्र राष्ट्रों ने उसे ऑस्ट्रिया-हंगरी की भूमि का वचन दिया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F049"
+  },
+  {
+    "questionId": "WHI-CP008-Q050-HI",
+    "englishQuestionId": "WHI-CP008-Q050",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "प्रथम विश्व युद्ध के बाद 1919 में ऑस्ट्रिया के साथ कौन-सी संधि हुई?",
+    "options": [
+      {
+        "key": "A",
+        "text": "वर्साय की संधि"
+      },
+      {
+        "key": "B",
+        "text": "ट्रायनोन की संधि"
+      },
+      {
+        "key": "C",
+        "text": "सेंट-जर्मेन की संधि"
+      },
+      {
+        "key": "D",
+        "text": "सेव्र की संधि"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ट्रायनोन हंगरी के साथ और न्यूली बुल्गारिया के साथ हुई।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F050"
+  },
+  {
+    "questionId": "WHI-CP008-Q051-HI",
+    "englishQuestionId": "WHI-CP008-Q051",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "टैननबर्ग का कौन-सा जर्मन सेनापति बाद में जर्मनी का राष्ट्रपति बना?",
+    "options": [
+      {
+        "key": "A",
+        "text": "लुडेनडॉर्फ"
+      },
+      {
+        "key": "B",
+        "text": "हिंडनबर्ग"
+      },
+      {
+        "key": "C",
+        "text": "मोल्टके"
+      },
+      {
+        "key": "D",
+        "text": "रोमेल"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "उन्होंने अगस्त 1914 में रूसी सेना को हराया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F051"
+  },
+  {
+    "questionId": "WHI-CP008-Q052-HI",
+    "englishQuestionId": "WHI-CP008-Q052",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1918 में मित्र सेनाओं का सर्वोच्च सेनापति कौन था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "फिलिप पेतां"
+      },
+      {
+        "key": "B",
+        "text": "डगलस हेग"
+      },
+      {
+        "key": "C",
+        "text": "जॉन पर्शिंग"
+      },
+      {
+        "key": "D",
+        "text": "फर्डिनेंड फॉश"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "युद्धविराम पर कोंपिएन में उनके रेल डिब्बे में हस्ताक्षर हुए।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F052"
+  },
+  {
+    "questionId": "WHI-CP008-Q053-HI",
+    "englishQuestionId": "WHI-CP008-Q053",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "रूस की अक्टूबर क्रांति आधुनिक कैलेंडर से नवंबर में हुई, क्योंकि रूस तब कौन-सा कैलेंडर मानता था?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ग्रेगोरियन कैलेंडर"
+      },
+      {
+        "key": "B",
+        "text": "इस्लामी कैलेंडर"
+      },
+      {
+        "key": "C",
+        "text": "चंद्र कैलेंडर"
+      },
+      {
+        "key": "D",
+        "text": "जूलियन कैलेंडर"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "यह ग्रेगोरियन कैलेंडर से 13 दिन पीछे था।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F053"
+  },
+  {
+    "questionId": "WHI-CP008-Q054-HI",
+    "englishQuestionId": "WHI-CP008-Q054",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1917 में विंटर पैलेस पर धावे का संकेत किस जहाज की गोली से मिला?",
+    "options": [
+      {
+        "key": "A",
+        "text": "पोटेमकिन"
+      },
+      {
+        "key": "B",
+        "text": "ऑरोरा"
+      },
+      {
+        "key": "C",
+        "text": "लुसिटानिया"
+      },
+      {
+        "key": "D",
+        "text": "ड्रेडनॉट"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "यह क्रूजर अब सेंट पीटर्सबर्ग में संग्रहालय है।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F054"
+  },
+  {
+    "questionId": "WHI-CP008-Q055-HI",
+    "englishQuestionId": "WHI-CP008-Q055",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "इन घटनाओं का सही क्रम कौन-सा है?",
+    "options": [
+      {
+        "key": "A",
+        "text": "सोम का युद्ध → साराजेवो हत्या → वर्साय संधि → अक्टूबर क्रांति"
+      },
+      {
+        "key": "B",
+        "text": "साराजेवो हत्या → अक्टूबर क्रांति → सोम का युद्ध → वर्साय संधि"
+      },
+      {
+        "key": "C",
+        "text": "साराजेवो हत्या → सोम का युद्ध → अक्टूबर क्रांति → वर्साय संधि"
+      },
+      {
+        "key": "D",
+        "text": "अक्टूबर क्रांति → साराजेवो हत्या → सोम का युद्ध → वर्साय संधि"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "वर्ष 1914, 1916, 1917 और 1919 हैं।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F055"
+  },
+  {
+    "questionId": "WHI-CP008-Q056-HI",
+    "englishQuestionId": "WHI-CP008-Q056",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "‘लॉरेंस ऑफ अरेबिया’ कौन थे?",
+    "options": [
+      {
+        "key": "A",
+        "text": "अरब विद्रोह की सहायता करने वाले ब्रिटिश अधिकारी"
+      },
+      {
+        "key": "B",
+        "text": "तुर्की में एक जर्मन जासूस"
+      },
+      {
+        "key": "C",
+        "text": "अफ्रीका के एक फ्रांसीसी खोजी"
+      },
+      {
+        "key": "D",
+        "text": "एक अमेरिकी तेल व्यापारी"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "टी. ई. लॉरेंस उस्मानियों के विरुद्ध अरबों के साथ लड़े।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F056"
+  },
+  {
+    "questionId": "WHI-CP008-Q057-HI",
+    "englishQuestionId": "WHI-CP008-Q057",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "अंतिम जार के परिवार पर बहुत प्रभाव रखने वाला कौन-सा साधु 1916 में मारा गया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "गैपों"
+      },
+      {
+        "key": "B",
+        "text": "रासपुतिन"
+      },
+      {
+        "key": "C",
+        "text": "केरेन्स्की"
+      },
+      {
+        "key": "D",
+        "text": "स्तोलिपिन"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "माना जाता था कि वह जार के पुत्र की बीमारी में राहत देता है।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F057"
+  },
+  {
+    "questionId": "WHI-CP008-Q058-HI",
+    "englishQuestionId": "WHI-CP008-Q058",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "प्रथम विश्व युद्ध पर उपन्यास ‘ऑल क्वाइट ऑन द वेस्टर्न फ्रंट’ किसने लिखा?",
+    "options": [
+      {
+        "key": "A",
+        "text": "अर्नेस्ट हेमिंग्वे"
+      },
+      {
+        "key": "B",
+        "text": "लियो टॉल्स्टॉय"
+      },
+      {
+        "key": "C",
+        "text": "जॉर्ज ऑरवेल"
+      },
+      {
+        "key": "D",
+        "text": "एरिक मारिया रेमार्क"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "वे स्वयं जर्मन सैनिक के रूप में लड़े थे।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F058"
+  },
+  {
+    "questionId": "WHI-CP008-Q059-HI",
+    "englishQuestionId": "WHI-CP008-Q059",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "विल्सन के चौदह सूत्रों में राष्ट्रों के संघ की माँग थी। किस देश की सीनेट ने उसमें शामिल होने से मना किया?",
+    "options": [
+      {
+        "key": "A",
+        "text": "अमेरिका"
+      },
+      {
+        "key": "B",
+        "text": "ब्रिटेन"
+      },
+      {
+        "key": "C",
+        "text": "फ्रांस"
+      },
+      {
+        "key": "D",
+        "text": "जापान"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "अमेरिकी सीनेट ने वर्साय संधि को मंजूरी नहीं दी।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F059"
+  },
+  {
+    "questionId": "WHI-CP008-Q060-HI",
+    "englishQuestionId": "WHI-CP008-Q060",
+    "checkpointId": "WHI-001-CP008",
+    "language": "hi",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "लेनिन ने 1919 में साम्यवादी दलों की कौन-सी अंतरराष्ट्रीय संस्था बनाई?",
+    "options": [
+      {
+        "key": "A",
+        "text": "कॉमिनफॉर्म"
+      },
+      {
+        "key": "B",
+        "text": "कॉमेकॉन"
+      },
+      {
+        "key": "C",
+        "text": "कॉमिन्टर्न"
+      },
+      {
+        "key": "D",
+        "text": "प्रथम इंटरनेशनल"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "स्टालिन ने 1943 में इसे भंग किया।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F060"
+  }
+]

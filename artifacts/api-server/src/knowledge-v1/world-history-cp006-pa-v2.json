@@ -1,0 +1,2102 @@
+[
+  {
+    "questionId": "WHI-CP006-Q001-PA",
+    "englishQuestionId": "WHI-CP006-Q001",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1831 ਵਿੱਚ ਗੁਪਤ ਜਥੇਬੰਦੀ ‘ਯੰਗ ਇਟਲੀ’ ਕਿਸ ਨੇ ਬਣਾਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜੂਜ਼ੇਪੇ ਮੈਜ਼ਿਨੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਕਾਊਂਟ ਕਾਵੂਰ"
+      },
+      {
+        "key": "C",
+        "text": "ਜੂਜ਼ੇਪੇ ਗੈਰੀਬਾਲਡੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਵਿਕਟਰ ਇਮੈਨੁਅਲ ਦੂਜਾ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਮੈਜ਼ਿਨੀ ਇੱਕਜੁੱਟ ਅਤੇ ਗਣਰਾਜੀ ਇਟਲੀ ਚਾਹੁੰਦਾ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F001"
+  },
+  {
+    "questionId": "WHI-CP006-Q002-PA",
+    "englishQuestionId": "WHI-CP006-Q002",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘ਖ਼ੂਨ ਅਤੇ ਲੋਹਾ’ ਦੀ ਨੀਤੀ ਕਿਸ ਦੇਸ਼ ਦੇ ਏਕੀਕਰਨ ਨਾਲ ਜੁੜੀ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਇਟਲੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਯੂਨਾਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਜਰਮਨੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਬੈਲਜੀਅਮ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਬਿਸਮਾਰਕ ਦਾ ਮੰਨਣਾ ਸੀ ਕਿ ਭਾਸ਼ਣ ਨਹੀਂ, ਜੰਗ ਜਰਮਨੀ ਨੂੰ ਇੱਕ ਕਰੇਗੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F002"
+  },
+  {
+    "questionId": "WHI-CP006-Q003-PA",
+    "englishQuestionId": "WHI-CP006-Q003",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1861 ਵਿੱਚ ਇੱਕਜੁੱਟ ਇਟਲੀ ਦਾ ਪਹਿਲਾ ਰਾਜਾ ਕੌਣ ਬਣਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਨੈਪੋਲੀਅਨ ਤੀਜਾ"
+      },
+      {
+        "key": "B",
+        "text": "ਵਿਕਟਰ ਇਮੈਨੁਅਲ ਦੂਜਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਫ਼ਰਾਂਸਿਸ ਜੋਸਫ਼ ਪਹਿਲਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਚਾਰਲਸ ਐਲਬਰਟ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਉਹ ਸਾਰਡੀਨੀਆ-ਪੀਡਮੌਂਟ ਦਾ ਰਾਜਾ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F003"
+  },
+  {
+    "questionId": "WHI-CP006-Q004-PA",
+    "englishQuestionId": "WHI-CP006-Q004",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਇੱਕਜੁੱਟ ਜਰਮਨੀ ਦਾ ਪਹਿਲਾ ਬਾਦਸ਼ਾਹ (ਕੈਸਰ) ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵਿਲੀਅਮ ਦੂਜਾ"
+      },
+      {
+        "key": "B",
+        "text": "ਫ੍ਰੈਡਰਿਕ ਵਿਲੀਅਮ ਚੌਥਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਓਟੋ ਵਾਨ ਬਿਸਮਾਰਕ"
+      },
+      {
+        "key": "D",
+        "text": "ਵਿਲੀਅਮ ਪਹਿਲਾ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਉਹ ਪ੍ਰਸ਼ੀਆ ਦਾ ਰਾਜਾ ਸੀ। ਬਿਸਮਾਰਕ ਉਸ ਦਾ ਚਾਂਸਲਰ ਬਣਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F004"
+  },
+  {
+    "questionId": "WHI-CP006-Q005-PA",
+    "englishQuestionId": "WHI-CP006-Q005",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਗੈਰੀਬਾਲਡੀ ਦੇ ਵਲੰਟੀਅਰ ਕਿਸ ਨਾਂ ਨਾਲ ਪ੍ਰਸਿੱਧ ਸਨ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਕਾਲੀਆਂ ਕਮੀਜ਼ਾਂ ਵਾਲੇ"
+      },
+      {
+        "key": "B",
+        "text": "ਭੂਰੀਆਂ ਕਮੀਜ਼ਾਂ ਵਾਲੇ"
+      },
+      {
+        "key": "C",
+        "text": "ਨੀਲੀਆਂ ਕਮੀਜ਼ਾਂ ਵਾਲੇ"
+      },
+      {
+        "key": "D",
+        "text": "ਲਾਲ ਕਮੀਜ਼ਾਂ ਵਾਲੇ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਕਾਲੀਆਂ ਕਮੀਜ਼ਾਂ ਵਾਲੇ ਮੁਸੋਲਿਨੀ ਦੇ ਅਤੇ ਭੂਰੀਆਂ ਕਮੀਜ਼ਾਂ ਵਾਲੇ ਹਿਟਲਰ ਦੇ ਬੰਦੇ ਸਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F005"
+  },
+  {
+    "questionId": "WHI-CP006-Q006-PA",
+    "englishQuestionId": "WHI-CP006-Q006",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਇਟਲੀ ਰਾਜ ਦਾ ਐਲਾਨ ਕਦੋਂ ਹੋਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1848"
+      },
+      {
+        "key": "B",
+        "text": "1861"
+      },
+      {
+        "key": "C",
+        "text": "1866"
+      },
+      {
+        "key": "D",
+        "text": "1871"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਵੇਨੇਸ਼ੀਆ 1866 ਵਿੱਚ ਅਤੇ ਰੋਮ 1870 ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F006"
+  },
+  {
+    "questionId": "WHI-CP006-Q007-PA",
+    "englishQuestionId": "WHI-CP006-Q007",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਜਰਮਨੀ ਦਾ ਏਕੀਕਰਨ ਕਦੋਂ ਪੂਰਾ ਹੋਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1848"
+      },
+      {
+        "key": "B",
+        "text": "1861"
+      },
+      {
+        "key": "C",
+        "text": "1871"
+      },
+      {
+        "key": "D",
+        "text": "1890"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਫ਼ਰਾਂਸ ਨਾਲ ਜੰਗ ਦੌਰਾਨ 18 ਜਨਵਰੀ ਨੂੰ ਜਰਮਨ ਸਾਮਰਾਜ ਦਾ ਐਲਾਨ ਹੋਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F007"
+  },
+  {
+    "questionId": "WHI-CP006-Q008-PA",
+    "englishQuestionId": "WHI-CP006-Q008",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘ਲੋਹ ਚਾਂਸਲਰ’ ਦੇ ਨਾਂ ਨਾਲ ਕੌਣ ਪ੍ਰਸਿੱਧ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਓਟੋ ਵਾਨ ਬਿਸਮਾਰਕ"
+      },
+      {
+        "key": "B",
+        "text": "ਕਲੇਮੈਂਸ ਵਾਨ ਮੈਟਰਨਿਖ"
+      },
+      {
+        "key": "C",
+        "text": "ਕਾਊਂਟ ਕਾਵੂਰ"
+      },
+      {
+        "key": "D",
+        "text": "ਅਡੋਲਫ਼ ਹਿਟਲਰ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਉਹ ਜਰਮਨ ਸਾਮਰਾਜ ਦਾ ਪਹਿਲਾ ਚਾਂਸਲਰ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F008"
+  },
+  {
+    "questionId": "WHI-CP006-Q009-PA",
+    "englishQuestionId": "WHI-CP006-Q009",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1870 ਵਿੱਚ ਸਭ ਤੋਂ ਅਖ਼ੀਰ ਵਿੱਚ ਕਿਹੜਾ ਸ਼ਹਿਰ ਇਟਲੀ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋ ਕੇ ਰਾਜਧਾਨੀ ਬਣਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵੇਨਿਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਰੋਮ"
+      },
+      {
+        "key": "C",
+        "text": "ਨੇਪਲਜ਼"
+      },
+      {
+        "key": "D",
+        "text": "ਮਿਲਾਨ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਫ਼ਰਾਂਸੀਸੀ ਫ਼ੌਜ ਪ੍ਰਸ਼ੀਆ ਨਾਲ ਲੜਨ ਗਈ ਤਾਂ ਇਟਲੀ ਨੇ ਰੋਮ ਲੈ ਲਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F009"
+  },
+  {
+    "questionId": "WHI-CP006-Q010-PA",
+    "englishQuestionId": "WHI-CP006-Q010",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਅਮਰੀਕੀ ਘਰੇਲੂ ਜੰਗ ਕਦੋਂ ਲੜੀ ਗਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1775–1783"
+      },
+      {
+        "key": "B",
+        "text": "1812–1815"
+      },
+      {
+        "key": "C",
+        "text": "1914–1918"
+      },
+      {
+        "key": "D",
+        "text": "1861–1865"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਰਾਜ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਗ਼ੁਲਾਮੀ ਦੇ ਸਵਾਲ ਉੱਤੇ ਲੜੇ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F010"
+  },
+  {
+    "questionId": "WHI-CP006-Q011-PA",
+    "englishQuestionId": "WHI-CP006-Q011",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਅਮਰੀਕੀ ਘਰੇਲੂ ਜੰਗ ਵੇਲੇ ਅਮਰੀਕਾ ਦਾ ਰਾਸ਼ਟਰਪਤੀ ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਬਰਾਹਮ ਲਿੰਕਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਜਾਰਜ ਵਾਸ਼ਿੰਗਟਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਥਾਮਸ ਜੈਫਰਸਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਵੁਡਰੋ ਵਿਲਸਨ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਉਹ 16ਵਾਂ ਰਾਸ਼ਟਰਪਤੀ ਸੀ ਅਤੇ ਉਸ ਨੇ ਸੰਘ ਨੂੰ ਟੁੱਟਣ ਤੋਂ ਬਚਾਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F011"
+  },
+  {
+    "questionId": "WHI-CP006-Q012-PA",
+    "englishQuestionId": "WHI-CP006-Q012",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1865 ਵਿੱਚ ਅਬਰਾਹਮ ਲਿੰਕਨ ਦਾ ਕਤਲ ਕਿਸ ਨੇ ਕੀਤਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਲੀ ਹਾਰਵੀ ਓਸਵਾਲਡ"
+      },
+      {
+        "key": "B",
+        "text": "ਗੈਵਰੀਲੋ ਪ੍ਰਿੰਸਿਪ"
+      },
+      {
+        "key": "C",
+        "text": "ਜੌਨ ਵਿਲਕਸ ਬੂਥ"
+      },
+      {
+        "key": "D",
+        "text": "ਰਾਬਰਟ ਈ. ਲੀ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਬੂਥ ਅਦਾਕਾਰ ਸੀ। ਉਸ ਨੇ ਵਾਸ਼ਿੰਗਟਨ ਦੇ ਇੱਕ ਥੀਏਟਰ ਵਿੱਚ ਗੋਲੀ ਮਾਰੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F012"
+  },
+  {
+    "questionId": "WHI-CP006-Q013-PA",
+    "englishQuestionId": "WHI-CP006-Q013",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਲਿੰਕਨ ਨੇ ਲੋਕਤੰਤਰ ਨੂੰ ‘ਲੋਕਾਂ ਦੀ, ਲੋਕਾਂ ਦੁਆਰਾ, ਲੋਕਾਂ ਲਈ ਸਰਕਾਰ’ ਕਿਸ ਭਾਸ਼ਣ ਵਿੱਚ ਕਿਹਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਪਹਿਲਾ ਸਹੁੰ-ਚੁੱਕ ਭਾਸ਼ਣ"
+      },
+      {
+        "key": "B",
+        "text": "ਵਿਦਾਇਗੀ ਭਾਸ਼ਣ"
+      },
+      {
+        "key": "C",
+        "text": "ਗੈਟੀਸਬਰਗ ਭਾਸ਼ਣ"
+      },
+      {
+        "key": "D",
+        "text": "ਨੋਬਲ ਭਾਸ਼ਣ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਹ ਛੋਟਾ ਭਾਸ਼ਣ ਉਸ ਨੇ ਨਵੰਬਰ 1863 ਵਿੱਚ ਦਿੱਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F013"
+  },
+  {
+    "questionId": "WHI-CP006-Q014-PA",
+    "englishQuestionId": "WHI-CP006-Q014",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘ਮਾਰੀਆਨ’ ਨਾਂ ਦੀ ਔਰਤ ਦੀ ਆਕ੍ਰਿਤੀ ਕਿਸ ਕੌਮ ਦਾ ਪ੍ਰਤੀਕ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਜਰਮਨੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਇਟਲੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਬ੍ਰਿਟੇਨ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਹ ਫ਼ਰਾਂਸ ਦੇ ਸਿੱਕਿਆਂ ਅਤੇ ਡਾਕ ਟਿਕਟਾਂ ਉੱਤੇ ਦਿਸਦੀ ਹੈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F014"
+  },
+  {
+    "questionId": "WHI-CP006-Q015-PA",
+    "englishQuestionId": "WHI-CP006-Q015",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਜਰਮਨ ਕੌਮ ਦੀ ਪ੍ਰਤੀਕ ‘ਜਰਮੇਨੀਆ’ ਕਿਸ ਦਾ ਤਾਜ ਪਹਿਨਦੀ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜ਼ੈਤੂਨ ਦੇ ਪੱਤੇ"
+      },
+      {
+        "key": "B",
+        "text": "ਗੁਲਾਬ"
+      },
+      {
+        "key": "C",
+        "text": "ਸੋਨੇ ਦੇ ਤਾਰੇ"
+      },
+      {
+        "key": "D",
+        "text": "ਬਲੂਤ ਦੇ ਪੱਤੇ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਜਰਮਨ ਰਵਾਇਤ ਵਿੱਚ ਬਲੂਤ ਬਹਾਦਰੀ ਦਾ ਪ੍ਰਤੀਕ ਹੈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F015"
+  },
+  {
+    "questionId": "WHI-CP006-Q016-PA",
+    "englishQuestionId": "WHI-CP006-Q016",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘ਲੇਡੀ ਵਿਦ ਦਿ ਲੈਂਪ’ ਫਲੋਰੈਂਸ ਨਾਈਟਿੰਗੇਲ ਕਿਸ ਜੰਗ ਵਿੱਚ ਪ੍ਰਸਿੱਧ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ"
+      },
+      {
+        "key": "B",
+        "text": "ਕ੍ਰੀਮੀਆ ਦੀ ਜੰਗ"
+      },
+      {
+        "key": "C",
+        "text": "ਬੋਅਰ ਜੰਗ"
+      },
+      {
+        "key": "D",
+        "text": "ਨੈਪੋਲੀਅਨ ਦੀਆਂ ਜੰਗਾਂ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਉਸ ਨੇ 1850 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਜ਼ਖ਼ਮੀ ਬਰਤਾਨਵੀ ਫ਼ੌਜੀਆਂ ਦੀ ਸੇਵਾ ਕੀਤੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F016"
+  },
+  {
+    "questionId": "WHI-CP006-Q017-PA",
+    "englishQuestionId": "WHI-CP006-Q017",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1820 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਯੂਨਾਨ ਕਿਸ ਸਾਮਰਾਜ ਤੋਂ ਆਜ਼ਾਦ ਹੋਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਉਸਮਾਨੀ (ਓਟੋਮਨ) ਸਾਮਰਾਜ"
+      },
+      {
+        "key": "B",
+        "text": "ਰੂਸੀ ਸਾਮਰਾਜ"
+      },
+      {
+        "key": "C",
+        "text": "ਆਸਟਰੀਆਈ ਸਾਮਰਾਜ"
+      },
+      {
+        "key": "D",
+        "text": "ਬਰਤਾਨਵੀ ਸਾਮਰਾਜ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਹ ਸੰਘਰਸ਼ 1821 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F017"
+  },
+  {
+    "questionId": "WHI-CP006-Q018-PA",
+    "englishQuestionId": "WHI-CP006-Q018",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "19ਵੀਂ ਸਦੀ ਵਿੱਚ ‘ਯੂਰਪ ਦਾ ਮਰੀਜ਼’ ਕਿਸ ਨੂੰ ਕਿਹਾ ਜਾਂਦਾ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰੂਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਪੇਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਉਸਮਾਨੀ ਤੁਰਕੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਆਸਟਰੀਆ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਬਾਲਕਨ ਵਿੱਚ ਉਸ ਦਾ ਸਾਮਰਾਜ ਹੌਲੀ-ਹੌਲੀ ਟੁੱਟ ਰਿਹਾ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F018"
+  },
+  {
+    "questionId": "WHI-CP006-Q019-PA",
+    "englishQuestionId": "WHI-CP006-Q019",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਕੂਟਨੀਤੀ ਨਾਲ ਇਟਲੀ ਨੂੰ ਇੱਕ ਕਰਨ ਵਾਲਾ ਕਾਵੂਰ ਕਿੱਥੋਂ ਦਾ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਪੋਪ ਦੇ ਰਾਜ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਾਰਡੀਨੀਆ-ਪੀਡਮੌਂਟ"
+      },
+      {
+        "key": "C",
+        "text": "ਨੇਪਲਜ਼"
+      },
+      {
+        "key": "D",
+        "text": "ਵੇਨੇਸ਼ੀਆ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਉਸ ਨੇ ਆਸਟਰੀਆ ਵਿਰੁੱਧ ਫ਼ਰਾਂਸ ਦੀ ਹਮਾਇਤ ਲਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F019"
+  },
+  {
+    "questionId": "WHI-CP006-Q020-PA",
+    "englishQuestionId": "WHI-CP006-Q020",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1834 ਵਿੱਚ ਜਰਮਨ ਰਾਜਾਂ ਦਾ ਬਣਾਇਆ ‘ਜ਼ੋਲਵੇਰਾਈਨ’ ਕੀ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਫ਼ੌਜੀ ਗੱਠਜੋੜ"
+      },
+      {
+        "key": "B",
+        "text": "ਗੁਪਤ ਜਥੇਬੰਦੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਧਾਰਮਿਕ ਸੰਘ"
+      },
+      {
+        "key": "D",
+        "text": "ਚੁੰਗੀ ਸੰਘ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਪ੍ਰਸ਼ੀਆ ਦੀ ਅਗਵਾਈ ਵਿੱਚ ਇਸ ਨੇ ਰਾਜਾਂ ਵਿਚਕਾਰ ਚੁੰਗੀਆਂ ਹਟਾਈਆਂ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F020"
+  },
+  {
+    "questionId": "WHI-CP006-Q021-PA",
+    "englishQuestionId": "WHI-CP006-Q021",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1848 ਦੀ ਚੁਣੀ ਹੋਈ ਜਰਮਨ ਸੰਸਦ ਕਿਸ ਸ਼ਹਿਰ ਦੇ ਸੇਂਟ ਪਾਲ ਚਰਚ ਵਿੱਚ ਬੈਠੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬਰਲਿਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਵੀਆਨਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਮਿਊਨਿਖ"
+      },
+      {
+        "key": "D",
+        "text": "ਫ੍ਰੈਂਕਫਰਟ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਸ ਨੇ ਇੱਕਜੁੱਟ ਜਰਮਨੀ ਲਈ ਸੰਵਿਧਾਨ ਬਣਾਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F021"
+  },
+  {
+    "questionId": "WHI-CP006-Q022-PA",
+    "englishQuestionId": "WHI-CP006-Q022",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1849 ਵਿੱਚ ਫ੍ਰੈਂਕਫਰਟ ਸੰਸਦ ਦਾ ਦਿੱਤਾ ਜਰਮਨ ਤਾਜ ਕਿਸ ਰਾਜੇ ਨੇ ਠੁਕਰਾਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵਿਲੀਅਮ ਪਹਿਲਾ"
+      },
+      {
+        "key": "B",
+        "text": "ਫ੍ਰੈਡਰਿਕ ਵਿਲੀਅਮ ਚੌਥਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਫ਼ਰਾਂਸਿਸ ਜੋਸਫ਼ ਪਹਿਲਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਲੂਈ ਫਿਲਿਪ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਪ੍ਰਸ਼ੀਆ ਦੇ ਰਾਜੇ ਨੂੰ ਚੁਣੀ ਹੋਈ ਸਭਾ ਦਾ ਦਿੱਤਾ ਤਾਜ ਮਨਜ਼ੂਰ ਨਹੀਂ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F022"
+  },
+  {
+    "questionId": "WHI-CP006-Q023-PA",
+    "englishQuestionId": "WHI-CP006-Q023",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਜਰਮਨ ਏਕੀਕਰਨ ਦੇ ਰਾਹ ਵਿੱਚ ਪ੍ਰਸ਼ੀਆ ਨੇ 1864 ਵਿੱਚ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸ ਦੇਸ਼ ਨਾਲ ਜੰਗ ਲੜੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਆਸਟਰੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "C",
+        "text": "ਡੈਨਮਾਰਕ"
+      },
+      {
+        "key": "D",
+        "text": "ਰੂਸ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਆਸਟਰੀਆ (1866) ਅਤੇ ਫ਼ਰਾਂਸ (1870–71) ਨਾਲ ਜੰਗਾਂ ਹੋਈਆਂ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F023"
+  },
+  {
+    "questionId": "WHI-CP006-Q024-PA",
+    "englishQuestionId": "WHI-CP006-Q024",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਸਾਦੋਵਾ ਦੀ ਲੜਾਈ (1866) ਵਿੱਚ ਪ੍ਰਸ਼ੀਆ ਨੇ ਕਿਸ ਨੂੰ ਹਰਾਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਆਸਟਰੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "C",
+        "text": "ਡੈਨਮਾਰਕ"
+      },
+      {
+        "key": "D",
+        "text": "ਰੂਸ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਸ ਹਾਰ ਤੋਂ ਬਾਅਦ ਆਸਟਰੀਆ ਜਰਮਨ ਮਾਮਲਿਆਂ ਤੋਂ ਬਾਹਰ ਹੋ ਗਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F024"
+  },
+  {
+    "questionId": "WHI-CP006-Q025-PA",
+    "englishQuestionId": "WHI-CP006-Q025",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1870 ਦੀ ਸੇਡਾਨ ਦੀ ਲੜਾਈ ਵਿੱਚ ਪ੍ਰਸ਼ੀਆ ਨੇ ਕਿਸ ਫ਼ਰਾਂਸੀਸੀ ਬਾਦਸ਼ਾਹ ਨੂੰ ਕੈਦ ਕੀਤਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਨੈਪੋਲੀਅਨ ਬੋਨਾਪਾਰਟ"
+      },
+      {
+        "key": "B",
+        "text": "ਨੈਪੋਲੀਅਨ ਤੀਜਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਲੂਈ ਅਠਾਰ੍ਹਵਾਂ"
+      },
+      {
+        "key": "D",
+        "text": "ਚਾਰਲਸ ਦਸਵਾਂ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਸ ਤੋਂ ਛੇਤੀ ਬਾਅਦ ਦੂਜਾ ਫ਼ਰਾਂਸੀਸੀ ਸਾਮਰਾਜ ਖ਼ਤਮ ਹੋ ਗਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F025"
+  },
+  {
+    "questionId": "WHI-CP006-Q026-PA",
+    "englishQuestionId": "WHI-CP006-Q026",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਬਿਸਮਾਰਕ ਦੀ ਬਦਲੀ ਹੋਈ ‘ਐਮਜ਼ ਤਾਰ’ ਨਾਲ ਪ੍ਰਸ਼ੀਆ ਦੀ ਕਿਸ ਨਾਲ ਜੰਗ ਛਿੜੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਆਸਟਰੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਡੈਨਮਾਰਕ"
+      },
+      {
+        "key": "C",
+        "text": "ਬ੍ਰਿਟੇਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਫ਼ਰਾਂਸ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਜੁਲਾਈ 1870 ਵਿੱਚ ਛੋਟੇ ਕੀਤੇ ਇਸ ਸੁਨੇਹੇ ਨੇ ਫ਼ਰਾਂਸ ਨੂੰ ਭੜਕਾ ਦਿੱਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F026"
+  },
+  {
+    "questionId": "WHI-CP006-Q027-PA",
+    "englishQuestionId": "WHI-CP006-Q027",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਜਨਵਰੀ 1871 ਵਿੱਚ ਜਰਮਨ ਸਾਮਰਾਜ ਦਾ ਐਲਾਨ ਕਿੱਥੇ ਹੋਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸ਼ੀਸ਼ ਮਹਿਲ, ਵਰਸਾਈ"
+      },
+      {
+        "key": "B",
+        "text": "ਰਾਈਖਸਟਾਗ, ਬਰਲਿਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਸੇਂਟ ਪਾਲ ਚਰਚ, ਫ੍ਰੈਂਕਫਰਟ"
+      },
+      {
+        "key": "D",
+        "text": "ਵੀਆਨਾ ਦਾ ਮਹਿਲ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "1919 ਵਿੱਚ ਵਰਸਾਈ ਦੀ ਸੰਧੀ ਵੀ ਇਸੇ ਹਾਲ ਵਿੱਚ ਹੋਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F027"
+  },
+  {
+    "questionId": "WHI-CP006-Q028-PA",
+    "englishQuestionId": "WHI-CP006-Q028",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1871 ਵਿੱਚ ਫ਼ਰਾਂਸ ਨੇ ਕਿਹੜਾ ਇਲਾਕਾ ਜਰਮਨੀ ਹੱਥੋਂ ਗੁਆਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬ੍ਰਿਟਨੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਨੌਰਮੰਡੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਅਲਸਾਸ-ਲੋਰੇਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਸੈਵੌਏ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਤੋਂ ਬਾਅਦ ਇਹ ਫ਼ਰਾਂਸ ਨੂੰ ਵਾਪਸ ਮਿਲਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F028"
+  },
+  {
+    "questionId": "WHI-CP006-Q029-PA",
+    "englishQuestionId": "WHI-CP006-Q029",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1853–56 ਦੀ ਕ੍ਰੀਮੀਆ ਦੀ ਜੰਗ ਵਿੱਚ ਕਿਸ ਦੇਸ਼ ਦੀ ਹਾਰ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬ੍ਰਿਟੇਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "C",
+        "text": "ਰੂਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਤੁਰਕੀ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਹ ਜੰਗ 1856 ਦੀ ਪੈਰਿਸ ਸੰਧੀ ਨਾਲ ਖ਼ਤਮ ਹੋਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F029"
+  },
+  {
+    "questionId": "WHI-CP006-Q030-PA",
+    "englishQuestionId": "WHI-CP006-Q030",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1860 ਵਿੱਚ ਗੈਰੀਬਾਲਡੀ ਦੀ ‘ਹਜ਼ਾਰ ਬੰਦਿਆਂ ਦੀ ਮੁਹਿੰਮ’ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿੱਥੇ ਉਤਰੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸਿਸਲੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਕੋਰਸਿਕਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਵੇਨਿਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਮਾਲਟਾ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਸ ਨੇ ਸਿਸਲੀ ਅਤੇ ਨੇਪਲਜ਼ ਵਿੱਚ ਬੂਰਬੋਂ ਰਾਜ ਖ਼ਤਮ ਕੀਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F030"
+  },
+  {
+    "questionId": "WHI-CP006-Q031-PA",
+    "englishQuestionId": "WHI-CP006-Q031",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1866 ਵਿੱਚ ਆਸਟਰੀਆ ਵਿਰੁੱਧ ਕਿਸ ਦਾ ਸਾਥ ਦੇ ਕੇ ਇਟਲੀ ਨੂੰ ਵੇਨੇਸ਼ੀਆ ਮਿਲਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰੂਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਬ੍ਰਿਟੇਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਤੁਰਕੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਪ੍ਰਸ਼ੀਆ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "1866 ਦੀ ਜੰਗ ਆਸਟਰੀਆ ਸੱਤ ਹਫ਼ਤਿਆਂ ਵਿੱਚ ਹਾਰ ਗਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F031"
+  },
+  {
+    "questionId": "WHI-CP006-Q032-PA",
+    "englishQuestionId": "WHI-CP006-Q032",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘ਜਦੋਂ ਫ਼ਰਾਂਸ ਛਿੱਕਦਾ ਹੈ ਤਾਂ ਬਾਕੀ ਯੂਰਪ ਨੂੰ ਜ਼ੁਕਾਮ ਹੋ ਜਾਂਦਾ ਹੈ’ ਕਿਸ ਨੇ ਕਿਹਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬਿਸਮਾਰਕ"
+      },
+      {
+        "key": "B",
+        "text": "ਮੈਟਰਨਿਖ"
+      },
+      {
+        "key": "C",
+        "text": "ਮੈਜ਼ਿਨੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਤਾਲੇਰਾਂ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਆਸਟਰੀਆ ਦੇ ਚਾਂਸਲਰ ਦਾ ਭਾਵ ਸੀ ਕਿ ਫ਼ਰਾਂਸ ਦੇ ਇਨਕਲਾਬ ਯੂਰਪ ਵਿੱਚ ਫੈਲਦੇ ਹਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F032"
+  },
+  {
+    "questionId": "WHI-CP006-Q033-PA",
+    "englishQuestionId": "WHI-CP006-Q033",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਫ਼ਰਾਂਸ ਦੇ 1830 ਦੇ ਜੁਲਾਈ ਇਨਕਲਾਬ ਨਾਲ ਕੌਣ ਰਾਜਾ ਬਣਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਲੂਈ ਫਿਲਿਪ"
+      },
+      {
+        "key": "B",
+        "text": "ਲੂਈ ਸੋਲ੍ਹਵਾਂ"
+      },
+      {
+        "key": "C",
+        "text": "ਚਾਰਲਸ ਦਸਵਾਂ"
+      },
+      {
+        "key": "D",
+        "text": "ਨੈਪੋਲੀਅਨ ਤੀਜਾ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਸ ਨੇ ਬੂਰਬੋਂ ਰਾਜੇ ਚਾਰਲਸ ਦਸਵੇਂ ਨੂੰ ਹਟਾਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F033"
+  },
+  {
+    "questionId": "WHI-CP006-Q034-PA",
+    "englishQuestionId": "WHI-CP006-Q034",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1830 ਵਿੱਚ ਬੈਲਜੀਅਮ ਕਿਸ ਦੇਸ਼ ਤੋਂ ਵੱਖ ਹੋਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਜਰਮਨੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਨੀਦਰਲੈਂਡ"
+      },
+      {
+        "key": "D",
+        "text": "ਆਸਟਰੀਆ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "1815 ਦੀ ਵੀਆਨਾ ਕਾਂਗਰਸ ਨੇ ਦੋਵਾਂ ਨੂੰ ਮਿਲਾਇਆ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F034"
+  },
+  {
+    "questionId": "WHI-CP006-Q035-PA",
+    "englishQuestionId": "WHI-CP006-Q035",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1848 ਦੇ ਫਰਵਰੀ ਇਨਕਲਾਬ ਨਾਲ ਫ਼ਰਾਂਸ ਵਿੱਚ ਕਿਹੜੀ ਸਰਕਾਰ ਬਣੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਤੀਜਾ ਗਣਰਾਜ"
+      },
+      {
+        "key": "B",
+        "text": "ਦੂਜਾ ਗਣਰਾਜ"
+      },
+      {
+        "key": "C",
+        "text": "ਡਾਇਰੈਕਟਰੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਕੌਂਸੁਲੇਟ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਸ ਨੇ ਸਾਰੇ ਬਾਲਗ ਮਰਦਾਂ ਨੂੰ ਵੋਟ ਦਾ ਹੱਕ ਦਿੱਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F035"
+  },
+  {
+    "questionId": "WHI-CP006-Q036-PA",
+    "englishQuestionId": "WHI-CP006-Q036",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1863 ਦੇ ਲਿੰਕਨ ਦੇ ਮੁਕਤੀ ਐਲਾਨਨਾਮੇ ਨੇ ਕਿੱਥੋਂ ਦੇ ਗ਼ੁਲਾਮ ਆਜ਼ਾਦ ਕੀਤੇ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਮਰੀਕਾ ਦੇ ਸਾਰੇ ਰਾਜ"
+      },
+      {
+        "key": "B",
+        "text": "ਬਰਤਾਨਵੀ ਸਾਮਰਾਜ"
+      },
+      {
+        "key": "C",
+        "text": "ਹੈਤੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਬਾਗ਼ੀ ਦੱਖਣੀ ਰਾਜ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਪੂਰੇ ਅਮਰੀਕਾ ਵਿੱਚ ਗ਼ੁਲਾਮੀ 1865 ਵਿੱਚ ਹੀ ਖ਼ਤਮ ਹੋਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F036"
+  },
+  {
+    "questionId": "WHI-CP006-Q037-PA",
+    "englishQuestionId": "WHI-CP006-Q037",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਅਮਰੀਕੀ ਸੰਵਿਧਾਨ ਦੀ ਕਿਸ ਸੋਧ ਨੇ ਗ਼ੁਲਾਮੀ ਖ਼ਤਮ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1ਲੀ"
+      },
+      {
+        "key": "B",
+        "text": "10ਵੀਂ"
+      },
+      {
+        "key": "C",
+        "text": "19ਵੀਂ"
+      },
+      {
+        "key": "D",
+        "text": "13ਵੀਂ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਸ ਨੂੰ ਦਸੰਬਰ 1865 ਵਿੱਚ ਮਨਜ਼ੂਰੀ ਮਿਲੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F037"
+  },
+  {
+    "questionId": "WHI-CP006-Q038-PA",
+    "englishQuestionId": "WHI-CP006-Q038",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਗ਼ੁਲਾਮੀ ਵਿਰੁੱਧ ਨਾਵਲ ‘ਅੰਕਲ ਟੌਮਜ਼ ਕੈਬਿਨ’ ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮਾਰਕ ਟਵੇਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਹੈਰੀਅਟ ਬੀਚਰ ਸਟੋਅ"
+      },
+      {
+        "key": "C",
+        "text": "ਚਾਰਲਸ ਡਿਕਨਜ਼"
+      },
+      {
+        "key": "D",
+        "text": "ਵਾਲਟ ਵਿਟਮੈਨ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "1852 ਵਿੱਚ ਛਪੀ ਇਸ ਕਿਤਾਬ ਨੇ ਉੱਤਰ ਵਿੱਚ ਗ਼ੁਲਾਮੀ ਵਿਰੁੱਧ ਭਾਵਨਾ ਜਗਾਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F038"
+  },
+  {
+    "questionId": "WHI-CP006-Q039-PA",
+    "englishQuestionId": "WHI-CP006-Q039",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਅਮਰੀਕੀ ਘਰੇਲੂ ਜੰਗ ਦੇ ਅੰਤ ਵਿੱਚ ਦੱਖਣ ਵੱਲੋਂ ਕਿਸ ਜਰਨੈਲ ਨੇ ਹਥਿਆਰ ਸੁੱਟੇ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਯੂਲੀਸਸ ਐੱਸ. ਗ੍ਰਾਂਟ"
+      },
+      {
+        "key": "B",
+        "text": "ਜਾਰਜ ਵਾਸ਼ਿੰਗਟਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਰਾਬਰਟ ਈ. ਲੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਵਿਲੀਅਮ ਸ਼ਰਮਨ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਲੀ ਨੇ ਅਪ੍ਰੈਲ 1865 ਵਿੱਚ ਐਪੋਮੈਟੌਕਸ ਵਿਖੇ ਗ੍ਰਾਂਟ ਅੱਗੇ ਹਥਿਆਰ ਸੁੱਟੇ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F039"
+  },
+  {
+    "questionId": "WHI-CP006-Q040-PA",
+    "englishQuestionId": "WHI-CP006-Q040",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਜੁਲਾਈ 1863 ਦੀ ਕਿਹੜੀ ਲੜਾਈ ਅਮਰੀਕੀ ਘਰੇਲੂ ਜੰਗ ਦਾ ਫ਼ੈਸਲਾਕੁੰਨ ਮੋੜ ਮੰਨੀ ਜਾਂਦੀ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਗੈਟੀਸਬਰਗ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਾਰਾਟੋਗਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਯੌਰਕਟਾਊਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਬੰਕਰ ਹਿੱਲ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇੱਥੇ ਉੱਤਰ ਵੱਲ ਦੱਖਣੀ ਫ਼ੌਜ ਦਾ ਵਧਣਾ ਰੁਕ ਗਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F040"
+  },
+  {
+    "questionId": "WHI-CP006-Q041-PA",
+    "englishQuestionId": "WHI-CP006-Q041",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਅਮਰੀਕਾ ਦੇ ਦੱਖਣੀ ਸੰਘ (ਕਨਫੈਡਰੇਟ ਰਾਜ) ਦਾ ਰਾਸ਼ਟਰਪਤੀ ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਬਰਾਹਮ ਲਿੰਕਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਜੈਫਰਸਨ ਡੇਵਿਸ"
+      },
+      {
+        "key": "C",
+        "text": "ਐਂਡਰਿਊ ਜੌਨਸਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਰਾਬਰਟ ਈ. ਲੀ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਗਿਆਰਾਂ ਦੱਖਣੀ ਰਾਜਾਂ ਨੇ ਇਹ ਸੰਘ ਬਣਾਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F041"
+  },
+  {
+    "questionId": "WHI-CP006-Q042-PA",
+    "englishQuestionId": "WHI-CP006-Q042",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1867 ਵਿੱਚ ਬਣੀ ‘ਦੋਹਰੀ ਰਾਜਸ਼ਾਹੀ’ ਵਿੱਚ ਆਸਟਰੀਆ ਨਾਲ ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜਰਮਨੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਰਬੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਇਟਲੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਹੰਗਰੀ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਫ਼ਰਾਂਸਿਸ ਜੋਸਫ਼ ਆਸਟਰੀਆ ਦਾ ਬਾਦਸ਼ਾਹ ਅਤੇ ਹੰਗਰੀ ਦਾ ਰਾਜਾ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F042"
+  },
+  {
+    "questionId": "WHI-CP006-Q043-PA",
+    "englishQuestionId": "WHI-CP006-Q043",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1878 ਦੀ ਬਰਲਿਨ ਕਾਂਗਰਸ ਦੀ ਪ੍ਰਧਾਨਗੀ ਕਿਸ ਨੇ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬਿਸਮਾਰਕ"
+      },
+      {
+        "key": "B",
+        "text": "ਮੈਟਰਨਿਖ"
+      },
+      {
+        "key": "C",
+        "text": "ਡਿਜ਼ਰਾਇਲੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਕਾਵੂਰ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਸ ਨੇ ਰੂਸ-ਤੁਰਕੀ ਜੰਗ ਤੋਂ ਬਾਅਦ ਬਾਲਕਨ ਦਾ ਮਸਲਾ ਨਿਪਟਾਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F043"
+  },
+  {
+    "questionId": "WHI-CP006-Q044-PA",
+    "englishQuestionId": "WHI-CP006-Q044",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਯੰਗ ਤੁਰਕ ਇਨਕਲਾਬ ਕਦੋਂ ਹੋਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1878"
+      },
+      {
+        "key": "B",
+        "text": "1923"
+      },
+      {
+        "key": "C",
+        "text": "1908"
+      },
+      {
+        "key": "D",
+        "text": "1889"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਸ ਨੇ ਉਸਮਾਨੀ ਸੁਲਤਾਨ ਨੂੰ ਸੰਵਿਧਾਨ ਬਹਾਲ ਕਰਨ ਲਈ ਮਜਬੂਰ ਕੀਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F044"
+  },
+  {
+    "questionId": "WHI-CP006-Q045-PA",
+    "englishQuestionId": "WHI-CP006-Q045",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਮਜ਼ਦੂਰਾਂ ਦੀ ਸਰਕਾਰ ‘ਪੈਰਿਸ ਕਮਿਊਨ’ ਨੇ ਪੈਰਿਸ ਉੱਤੇ ਕਦੋਂ ਰਾਜ ਕੀਤਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1789"
+      },
+      {
+        "key": "B",
+        "text": "1830"
+      },
+      {
+        "key": "C",
+        "text": "1871"
+      },
+      {
+        "key": "D",
+        "text": "1848"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਹ ਮਾਰਚ ਤੋਂ ਮਈ ਤੱਕ ਲਗਭਗ ਦੋ ਮਹੀਨੇ ਚੱਲੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F045"
+  },
+  {
+    "questionId": "WHI-CP006-Q046-PA",
+    "englishQuestionId": "WHI-CP006-Q046",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1861 ਵਿੱਚ ਰੂਸ ਵਿੱਚ ਕਿਸ ਜ਼ਾਰ ਨੇ ਖੇਤ-ਗ਼ੁਲਾਮੀ ਖ਼ਤਮ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਲੈਗਜ਼ੈਂਡਰ ਦੂਜਾ"
+      },
+      {
+        "key": "B",
+        "text": "ਨਿਕੋਲਸ ਦੂਜਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਪੀਟਰ ਮਹਾਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਇਵਾਨ ਚੌਥਾ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਉਸ ਨੂੰ ‘ਮੁਕਤੀਦਾਤਾ ਜ਼ਾਰ’ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F046"
+  },
+  {
+    "questionId": "WHI-CP006-Q047-PA",
+    "englishQuestionId": "WHI-CP006-Q047",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1824 ਵਿੱਚ ਯੂਨਾਨ ਦੀ ਆਜ਼ਾਦੀ ਦੀ ਜੰਗ ਵਿੱਚ ਮਦਦ ਕਰਦਿਆਂ ਕਿਸ ਅੰਗਰੇਜ਼ ਕਵੀ ਦੀ ਮੌਤ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜੌਨ ਕੀਟਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਵਿਲੀਅਮ ਵਰਡਜ਼ਵਰਥ"
+      },
+      {
+        "key": "C",
+        "text": "ਲਾਰਡ ਟੈਨੀਸਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਲਾਰਡ ਬਾਇਰਨ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਉਸ ਨੇ ਯੂਨਾਨੀਆਂ ਲਈ ਪੈਸਾ ਇਕੱਠਾ ਕੀਤਾ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F047"
+  },
+  {
+    "questionId": "WHI-CP006-Q048-PA",
+    "englishQuestionId": "WHI-CP006-Q048",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਉੱਤਰ ਦੀ ਫ਼ੌਜ ਨੂੰ ਜਿੱਤ ਦਿਵਾਉਣ ਵਾਲਾ ਕਿਹੜਾ ਜਰਨੈਲ ਬਾਅਦ ਵਿੱਚ ਅਮਰੀਕਾ ਦਾ ਰਾਸ਼ਟਰਪਤੀ ਬਣਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰਾਬਰਟ ਈ. ਲੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਯੂਲੀਸਸ ਐੱਸ. ਗ੍ਰਾਂਟ"
+      },
+      {
+        "key": "C",
+        "text": "ਸਟੋਨਵਾਲ ਜੈਕਸਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਡਵਾਈਟ ਆਈਜ਼ਨਹਾਵਰ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਉਹ 1869 ਤੋਂ 1877 ਤੱਕ 18ਵਾਂ ਰਾਸ਼ਟਰਪਤੀ ਰਿਹਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F048"
+  },
+  {
+    "questionId": "WHI-CP006-Q049-PA",
+    "englishQuestionId": "WHI-CP006-Q049",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1707 ਦੇ ਏਕਤਾ ਕਾਨੂੰਨ ਨੇ ਇੰਗਲੈਂਡ ਨੂੰ ਕਿਸ ਨਾਲ ਮਿਲਾਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸਕਾਟਲੈਂਡ"
+      },
+      {
+        "key": "B",
+        "text": "ਆਇਰਲੈਂਡ"
+      },
+      {
+        "key": "C",
+        "text": "ਵੇਲਜ਼"
+      },
+      {
+        "key": "D",
+        "text": "ਫ਼ਰਾਂਸ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਸ ਨਾਲ ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ ਆਫ ਗ੍ਰੇਟ ਬ੍ਰਿਟੇਨ ਬਣਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F049"
+  },
+  {
+    "questionId": "WHI-CP006-Q050-PA",
+    "englishQuestionId": "WHI-CP006-Q050",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1832 ਦੀ ਕਿਸ ਸੰਧੀ ਨੇ ਯੂਨਾਨ ਨੂੰ ਆਜ਼ਾਦ ਦੇਸ਼ ਮੰਨਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਪੈਰਿਸ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਬਰਲਿਨ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਕੁਸਤੁਨਤੁਨੀਆ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਵੀਆਨਾ ਦੀ ਸੰਧੀ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਬ੍ਰਿਟੇਨ, ਫ਼ਰਾਂਸ ਅਤੇ ਰੂਸ ਨੇ ਯੂਨਾਨੀਆਂ ਦਾ ਸਾਥ ਦਿੱਤਾ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F050"
+  },
+  {
+    "questionId": "WHI-CP006-Q051-PA",
+    "englishQuestionId": "WHI-CP006-Q051",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1858 ਦਾ ਗੁਪਤ ਪਲੌਂਬੀਅਰ ਸਮਝੌਤਾ ਕਾਵੂਰ ਅਤੇ ਕਿਸ ਵਿਚਕਾਰ ਹੋਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬਿਸਮਾਰਕ"
+      },
+      {
+        "key": "B",
+        "text": "ਨੈਪੋਲੀਅਨ ਤੀਜਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਗੈਰੀਬਾਲਡੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਫ਼ਰਾਂਸਿਸ ਜੋਸਫ਼ ਪਹਿਲਾ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਫ਼ਰਾਂਸ ਨੇ ਆਸਟਰੀਆ ਵਿਰੁੱਧ ਸਾਰਡੀਨੀਆ ਦੀ ਮਦਦ ਦਾ ਵਾਅਦਾ ਕੀਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F051"
+  },
+  {
+    "questionId": "WHI-CP006-Q052-PA",
+    "englishQuestionId": "WHI-CP006-Q052",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "‘ਕਾਰਬੋਨਾਰੀ’ ਕਿਸ ਦੇਸ਼ ਦੀ ਗੁਪਤ ਇਨਕਲਾਬੀ ਜਥੇਬੰਦੀ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰੂਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਆਇਰਲੈਂਡ"
+      },
+      {
+        "key": "C",
+        "text": "ਪੋਲੈਂਡ"
+      },
+      {
+        "key": "D",
+        "text": "ਇਟਲੀ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਯੰਗ ਇਟਲੀ ਬਣਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਮੈਜ਼ਿਨੀ ਇਸ ਦਾ ਮੈਂਬਰ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F052"
+  },
+  {
+    "questionId": "WHI-CP006-Q053-PA",
+    "englishQuestionId": "WHI-CP006-Q053",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1867 ਵਿੱਚ ਪ੍ਰਸ਼ੀਆ ਨੇ ਆਸਟਰੀਆ ਨੂੰ ਬਾਹਰ ਰੱਖ ਕੇ ਕਿਹੜਾ ਸੰਘ ਬਣਾਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰਾਈਨ ਸੰਘ"
+      },
+      {
+        "key": "B",
+        "text": "ਪਵਿੱਤਰ ਗੱਠਜੋੜ"
+      },
+      {
+        "key": "C",
+        "text": "ਤਿੱਕੜੀ ਗੱਠਜੋੜ"
+      },
+      {
+        "key": "D",
+        "text": "ਉੱਤਰੀ ਜਰਮਨ ਸੰਘ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਸ ਵਿੱਚ ਮਾਈਨ ਦਰਿਆ ਦੇ ਉੱਤਰ ਵਾਲੇ ਰਾਜ ਸਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F053"
+  },
+  {
+    "questionId": "WHI-CP006-Q054-PA",
+    "englishQuestionId": "WHI-CP006-Q054",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1871 ਵਿੱਚ ਫ਼ਰਾਂਸ-ਪ੍ਰਸ਼ੀਆ ਜੰਗ ਕਿਸ ਸੰਧੀ ਨਾਲ ਖ਼ਤਮ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵਰਸਾਈ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਫ੍ਰੈਂਕਫਰਟ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਪ੍ਰਾਗ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਵੀਆਨਾ ਦੀ ਸੰਧੀ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਫ਼ਰਾਂਸ ਨੇ ਅਲਸਾਸ-ਲੋਰੇਨ ਛੱਡਿਆ ਅਤੇ ਭਾਰੀ ਰਕਮ ਦਿੱਤੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F054"
+  },
+  {
+    "questionId": "WHI-CP006-Q055-PA",
+    "englishQuestionId": "WHI-CP006-Q055",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਬਰਲਿਨ ਕਾਂਗਰਸ (1878) ਨੇ ਰੂਸ ਅਤੇ ਤੁਰਕੀ ਦੀ ਕਿਸ ਸੰਧੀ ਦੀਆਂ ਸ਼ਰਤਾਂ ਬਦਲੀਆਂ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸੇਵਰ"
+      },
+      {
+        "key": "B",
+        "text": "ਲੋਜ਼ਾਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਸਾਨ ਸਟੇਫਾਨੋ"
+      },
+      {
+        "key": "D",
+        "text": "ਪੈਰਿਸ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਹੋਰ ਤਾਕਤਾਂ ਨੂੰ ਲੱਗਾ ਕਿ ਇਸ ਨਾਲ ਬੁਲਗਾਰੀਆ ਅਤੇ ਰੂਸ ਬਹੁਤ ਮਜ਼ਬੂਤ ਹੋ ਗਏ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F055"
+  },
+  {
+    "questionId": "WHI-CP006-Q056-PA",
+    "englishQuestionId": "WHI-CP006-Q056",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1882 ਵਿੱਚ ‘ਕੌਮ ਕੀ ਹੈ?’ ਨਾਂ ਦਾ ਪ੍ਰਸਿੱਧ ਭਾਸ਼ਣ ਕਿਸ ਫ਼ਰਾਂਸੀਸੀ ਵਿਚਾਰਕ ਨੇ ਦਿੱਤਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਰਨਸਟ ਰੇਨਾਂ"
+      },
+      {
+        "key": "B",
+        "text": "ਆਗਸਟ ਕੌਂਟ"
+      },
+      {
+        "key": "C",
+        "text": "ਵੋਲਟੇਅਰ"
+      },
+      {
+        "key": "D",
+        "text": "ਅਲੈਕਸੀ ਦ ਤੋਕਵਿਲ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਉਸ ਨੇ ਕਿਹਾ ਕਿ ਕੌਮ ਲੋਕਾਂ ਦੀ ਇਕੱਠੇ ਰਹਿਣ ਦੀ ਇੱਛਾ ਉੱਤੇ ਟਿਕੀ ਹੈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F056"
+  },
+  {
+    "questionId": "WHI-CP006-Q057-PA",
+    "englishQuestionId": "WHI-CP006-Q057",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਦਸੰਬਰ 1860 ਵਿੱਚ ਅਮਰੀਕੀ ਸੰਘ ਤੋਂ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜਾ ਰਾਜ ਵੱਖ ਹੋਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵਰਜੀਨੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਦੱਖਣੀ ਕੈਰੋਲਾਈਨਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਟੈਕਸਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਜਾਰਜੀਆ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਜੰਗ ਦੀਆਂ ਪਹਿਲੀਆਂ ਗੋਲੀਆਂ ਉੱਥੇ ਫੋਰਟ ਸਮਟਰ ਵਿਖੇ ਚੱਲੀਆਂ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F057"
+  },
+  {
+    "questionId": "WHI-CP006-Q058-PA",
+    "englishQuestionId": "WHI-CP006-Q058",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜਰਮਨ ਸਾਮਰਾਜ → ਇਟਲੀ ਰਾਜ → ਦੋਹਰੀ ਰਾਜਸ਼ਾਹੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਦੋਹਰੀ ਰਾਜਸ਼ਾਹੀ → ਇਟਲੀ ਰਾਜ → ਜਰਮਨ ਸਾਮਰਾਜ"
+      },
+      {
+        "key": "C",
+        "text": "ਇਟਲੀ ਰਾਜ → ਜਰਮਨ ਸਾਮਰਾਜ → ਦੋਹਰੀ ਰਾਜਸ਼ਾਹੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਇਟਲੀ ਰਾਜ → ਦੋਹਰੀ ਰਾਜਸ਼ਾਹੀ → ਜਰਮਨ ਸਾਮਰਾਜ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਸਾਲ 1861, 1867 ਅਤੇ 1871 ਹਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F058"
+  },
+  {
+    "questionId": "WHI-CP006-Q059-PA",
+    "englishQuestionId": "WHI-CP006-Q059",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਬਿਸਮਾਰਕ ਦਾ ‘ਕੁਲਟੁਰਕਾਂਫ’ ਕਿਸ ਵਿਰੁੱਧ ਸੰਘਰਸ਼ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਕੈਥੋਲਿਕ ਚਰਚ"
+      },
+      {
+        "key": "B",
+        "text": "ਪ੍ਰੋਟੈਸਟੈਂਟ ਚਰਚ"
+      },
+      {
+        "key": "C",
+        "text": "ਸਮਾਜਵਾਦੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਯਹੂਦੀ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "1870 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਉਸ ਨੇ ਸਕੂਲ ਅਤੇ ਚਰਚ ਦੇ ਅਹੁਦੇ ਰਾਜ ਅਧੀਨ ਲਿਆਉਣੇ ਚਾਹੇ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F059"
+  },
+  {
+    "questionId": "WHI-CP006-Q060-PA",
+    "englishQuestionId": "WHI-CP006-Q060",
+    "checkpointId": "WHI-001-CP006",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਬਰਲਿਨ ਸੰਧੀ (1878) ਨਾਲ ਆਸਟਰੀਆ-ਹੰਗਰੀ ਨੂੰ ਕਿਸ ਉੱਤੇ ਕਬਜ਼ਾ ਰੱਖਣ ਦਾ ਹੱਕ ਮਿਲਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬੁਲਗਾਰੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਰੋਮਾਨੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਬੋਸਨੀਆ ਅਤੇ ਹਰਜ਼ੇਗੋਵੀਨਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਯੂਨਾਨ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "1908 ਵਿੱਚ ਇਹ ਪੂਰੀ ਤਰ੍ਹਾਂ ਮਿਲਾ ਲਿਆ ਗਿਆ, ਜਿਸ ਤੋਂ ਸਰਬੀਆ ਨਾਰਾਜ਼ ਹੋਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP006-F060"
+  }
+]

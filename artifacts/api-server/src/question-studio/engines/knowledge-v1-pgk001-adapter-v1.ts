@@ -1,3 +1,5 @@
+import administrationRows from "../../knowledge-v1/punjab-gk/pgk-cp002-administration-v2.json";
+import profileRows from "../../knowledge-v1/punjab-gk/pgk-cp001-profile-v2.json";
 import {
   isPgkExtensionQuestionId,
   pgkExtensionCandidates,
@@ -372,6 +374,56 @@ export const PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1 = Object.freeze({
   pa: orderForStudio(PGK_001_QUESTION_STUDIO_PUNJABI_CORPUS_V1),
 });
 
+const profileCp = "PGK-001-CP-001";
+const profileId = (n: number) => "PGK-001-CP001-Q" + String(n).padStart(3, "0");
+const bankedProfile = new Set([3, 6, 19, 20].map(profileId));
+
+const adminCp = "PGK-001-CP-002";
+const adminId = (n: number) => "PGK-001-CP002-Q" + String(n).padStart(3, "0");
+const adminGapAliases = new Set(["PGK-001-GAP-1026", "PGK-001-GAP-1032"]);
+const retiredAdminGaps = new Set([710, 711, 712, 713, 714, 715, 1273].map(n => "PGK-001-GAP-" + n));
+const bankedAdmin = new Set([12, 14, 19, 20, 21].map(adminId));
+function retired(row: RegisteredPgkQuestion) {
+  return (row.cpId === profileCp && !bankedProfile.has(row.englishQuestionId)) ||
+    (row.cpId === adminCp && !bankedAdmin.has(row.englishQuestionId));
+}
+
+// V1 remains the immutable replay catalogue. Revised items have their own IDs
+// (Q101–Q135 refer back to Q001–Q035), so old translations cannot drift.
+function activeCorpus(language: "en" | "hi" | "pa"): readonly RegisteredPgkQuestion[] {
+  const legacy = PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language];
+  const additions = [...profileRows, ...administrationRows].map((entry): RegisteredPgkQuestion => {
+    const profile = "key" in entry;
+    const prefix = profile ? "PGK-PROFILE-" : "PGK-ADMIN-";
+    const englishQuestionId = profile ? profileId(entry.id) : adminId(entry.id);
+    const questionId = language === "en" ? englishQuestionId : englishQuestionId + "-" + language.toUpperCase();
+    const { stem, options, explanation } = entry[language];
+    const { difficulty, correctIndex } = entry;
+    if (!Number.isInteger(entry.ql) || entry.ql < (profile ? 1 : 7) || entry.ql > (profile ? 6 : 13) ||
+        !(difficulty === "Easy" || difficulty === "Medium" || difficulty === "Hard") ||
+        !stem.trim() || !explanation.trim() || !options[correctIndex] ||
+        options.length !== 4 || new Set(options.map(value => value.trim())).size !== 4) {
+      throw new Error("Invalid Punjab GK question " + questionId);
+    }
+    return Object.freeze({
+      questionId, englishQuestionId, language, cpId: profile ? profileCp : adminCp,
+      qlId: "PGK-001-QL-" + String(entry.ql).padStart(3, "0"),
+      stem, options: Object.freeze([...options]), correctIndex, explanation, difficulty,
+      canonicalAnswer: options[correctIndex]!,
+      sourceIds: Object.freeze(entry.sources.map(source => prefix + source)),
+      sourceFactIds: Object.freeze([prefix + (profile ? entry.key : entry.id)]),
+    });
+  });
+  return Object.freeze([
+    ...legacy.filter(row => !retired(row)),
+    ...additions,
+  ]);
+}
+
+export const pgkActiveCorpora = {
+  en: activeCorpus("en"), hi: activeCorpus("hi"), pa: activeCorpus("pa"),
+} as const;
+
 // Generic matching prompts recur across checkpoints. Compare choices without
 // their display order, keeping punctuation inside dates, codes and sequences.
 export function pgkQuestionKey(q: { stem: string; options: readonly string[] }) {
@@ -383,12 +435,27 @@ export function pgkQuestionKey(q: { stem: string; options: readonly string[] }) 
 // Only reviewed equivalents share a fresh-draw key. Matching prompts with
 // different choices must stay separate. Never rewrite a persisted question ID.
 const pgkEquivalentFacts: readonly (readonly string[])[] = [
-  ["CP001-Q003", "CP004-Q003"],
+  ["CP001-Q002", "CP004-Q002"],
+  ["CP001-Q003", "CP001-Q006", "CP001-Q031", "CP004-Q003", "CP004-Q009"],
+  ["CP001-Q016", "CP001-Q017", "CP001-Q020", "CP001-Q036", "CP018-Q029"],
+  ["CP001-Q019", "CP018-Q027", "CP018-Q032"],
+  ["CP001-Q081", "CP018-Q028"],
+  ["CP001-Q037", "CP010-Q020"],
+  ["CP001-Q038", "CP010-Q023"],
+  ["CP001-Q046", "CP001-Q066"],
+  ["CP001-Q059", "CP001-Q068"],
+  ["CP001-Q010", "CP001-Q033"],
+  ["CP001-Q009", "CP001-Q032"],
+  ["CP001-Q026", "CP001-Q030"],
   ["CP001-Q013", "CP003-Q001"],
   ["CP001-Q014", "QL-140-R01"],
-  ["CP001-Q015", "QL-140-R02"],
+  ["CP001-Q015", "QL-140-R02", "QL-140-R04", "GAP-1286"],
   ["CP002-Q007", "CP002-Q010"],
-  ["CP002-Q008", "CP002-Q009"],
+  ["CP002-Q008", "CP002-Q009", "CP002-Q012"],
+  ["CP002-Q019", "CP002-Q020", "CP002-Q031"],
+  ["CP002-Q032", "CP001-Q044"],
+  ["CP002-Q036", "CP001-Q045"],
+  ["CP002-Q037", "CP001-Q021"],
   ["CP004-Q005", "GAP-751"],
   ["CP004-Q014", "CP005-Q016", "CP007-Q019", "QL-181-R02"],
   ["CP005-Q018", "CP005-Q020", "CP005-Q029"],
@@ -404,12 +471,34 @@ const pgkEquivalentFacts: readonly (readonly string[])[] = [
   ["CP004-Q012", "GAP-750"],
   ["CP007-Q024", "GAP-972"],
   ["CP018-Q019", "CP018-Q021"],
-  ["QL-140-R04", "GAP-1286"],
   ["QL-177-R02", "QL-180-R04"],
 ];
 const pgkFactIds = new Map<string, string>();
 for (const group of pgkEquivalentFacts) {
   for (const member of group) pgkFactIds.set("PGK-001-" + member, group[0]!);
+}
+
+// A prior draw of either edition consumes the same fact in every locale.
+for (const { id } of profileRows) {
+  if (id < 101 || id > 135) continue;
+  const original = profileId(id - 100);
+  const key = pgkFactIds.get(original) ?? original;
+  pgkFactIds.set(original, key);
+  pgkFactIds.set(profileId(id), key);
+}
+
+// Include retired core IDs and gap questions in both read and write exclusions.
+for (const { id, aliases } of administrationRows) {
+  if (!aliases.length) continue;
+  const ids = aliases.map(alias => /^\d{3}$/.test(alias) ? adminId(Number(alias)) : "PGK-001-" + alias);
+  ids.push(adminId(id));
+  const keys = new Set(ids.map(member => pgkFactIds.get(member) ?? member));
+  const key = ids[0]!;
+  // An alias can bridge two existing groups, including a banked question.
+  for (const [member, previous] of pgkFactIds) {
+    if (keys.has(previous)) pgkFactIds.set(member, key);
+  }
+  for (const member of ids) pgkFactIds.set(member, key);
 }
 
 function pgkBaseId(id: string) {
@@ -421,19 +510,66 @@ function pgkFreshKey(q: { questionId: string; stem: string; options: readonly st
   return fact ? "fact:" + fact : pgkQuestionKey(q);
 }
 
-export function pgkConflictingIds(ids: ReadonlySet<string>, language: "en" | "hi" | "pa") {
+type PgkLanguage = keyof typeof pgkActiveCorpora;
+const extensionCache = new Map<PgkLanguage, ReturnType<typeof pgkExtensionCandidates>>();
+function extensionsFor(language: PgkLanguage) {
+  const cached = extensionCache.get(language);
+  if (cached) return cached;
+  const rows = pgkExtensionCandidates(language);
+  extensionCache.set(language, rows);
+  return rows;
+}
+
+// Cache only immutable content. Each draw still reads its own saved IDs.
+const conflictsByLanguage = new Map<PgkLanguage, Map<string, string[]>>();
+function conflictIndex(language: PgkLanguage) {
+  const cached = conflictsByLanguage.get(language);
+  if (cached) return cached;
+  const corpus = [
+    ...pgkActiveCorpora[language],
+    ...PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language].filter(retired),
+    ...extensionsFor(language),
+  ];
+  const groups = new Map<string, string[]>();
+  const byId = new Map<string, string[]>();
+  for (const q of corpus) {
+    const key = pgkFreshKey(q);
+    const group = groups.get(key) ?? [];
+    group.push(q.questionId);
+    groups.set(key, group);
+    byId.set(pgkBaseId(q.questionId), group);
+  }
+  conflictsByLanguage.set(language, byId);
+  return byId;
+}
+
+export function pgkConflictingIds(ids: ReadonlySet<string>, language: PgkLanguage) {
   if (!ids.size) return [];
-  const corpus = [...PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language], ...pgkExtensionCandidates(language)];
-  const saved = new Set(Array.from(ids, pgkBaseId));
-  const keys = new Set(corpus.filter(q => saved.has(pgkBaseId(q.questionId))).map(pgkFreshKey));
-  return corpus.filter(q => keys.has(pgkFreshKey(q))).map(q => q.questionId);
+  const index = conflictIndex(language);
+  const found = new Set<string>();
+  for (const id of ids) {
+    for (const other of index.get(pgkBaseId(id)) ?? []) found.add(other);
+  }
+  return [...found];
+}
+
+// The transactional guard must see a concurrent save even when it was
+// generated in another language. Keep the regular lookup locale-specific.
+export function pgkWriteConflictIds(ids: ReadonlySet<string>, language: "en" | "hi" | "pa") {
+  const conflicts = new Set<string>();
+  for (const id of pgkConflictingIds(ids, language)) {
+    const base = pgkBaseId(id);
+    for (const suffix of ["", "-EN", "-HI", "-PA"]) conflicts.add(base + suffix);
+  }
+  return [...conflicts];
 }
 
 /** Frozen translations are indexed by English question ID, not by the batch draw seed. */
 export function replayPgk001Question(payload: Record<string, unknown>, language: "en" | "hi" | "pa") {
   const id = payload.questionId;
   if (isPgkExtensionQuestionId(id)) return replayPgkExtensionQuestion(payload, language);
-  const row = PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language]
+  const row = pgkActiveCorpora[language].find(q => q.englishQuestionId === id)
+    ?? PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language]
     .find(q => q.englishQuestionId === id);
   if (!row || payload.packageId !== "PGK-001" || payload.language !== "en" ||
       payload.canonicalProblemId !== id || payload.questionLanguageId !== id ||
@@ -448,7 +584,7 @@ const lifecycle = PGK_001_FULL_RELEASE_LIFECYCLE_V1;
 const supportedLanguages: QuestionStudioLanguage[] = ["en", "hi", "pa"];
 const supportedDifficulties = ["Easy", "Medium", "Hard"] as const;
 
-function normalizeLanguage(language: QuestionStudioGenerationRequest["language"]): QuestionStudioLanguage {
+function normalizeLanguage(language: QuestionStudioGenerationRequest["language"]): PgkLanguage {
   if (!language || language === "en") return "en";
   if (language === "hi" || language === "pa") return language;
   throw new Error(`PGK-001 supports English, Hindi and Punjabi; ${String(language)} is unsupported`);
@@ -559,13 +695,16 @@ export const PGK_001_PRODUCTION_PACKAGE_V1: QuestionStudioPackageDefinition = {
     qlCount: qlIds.length,
     cpIds: [...cpIds],
     cpCount: cpIds.length,
-    englishQuestionCount: PGK_001_QUESTION_STUDIO_CORPUS_V1.length,
-    hindiQuestionCount: PGK_001_QUESTION_STUDIO_HINDI_CORPUS_V1.length,
-    punjabiQuestionCount: PGK_001_QUESTION_STUDIO_PUNJABI_CORPUS_V1.length,
+    englishQuestionCount: pgkActiveCorpora.en.length,
+    hindiQuestionCount: pgkActiveCorpora.hi.length,
+    punjabiQuestionCount: pgkActiveCorpora.pa.length,
     multilingualReviewSurfaceCount:
-      PGK_001_QUESTION_STUDIO_CORPUS_V1.length * supportedLanguages.length,
+      pgkActiveCorpora.en.length * supportedLanguages.length,
     englishFreezeAuthorityId: PGK_001_ENGLISH_FREEZE_AUTHORITY_V1,
-    payloadsPerPermanentQl: 6,
+    frozenPayloadsPerPermanentQl: 6,
+    activePayloadsByQl: Object.fromEntries(qlIds.map(id => [id, pgkActiveCorpora.en.filter(q => q.qlId === id).length])),
+    administrationQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === adminCp).length,
+    profileQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === profileCp).length,
     supportedDifficulties: [...supportedDifficulties],
     productionDifficultyClaimsAuthorized: false,
   },
@@ -617,8 +756,7 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
     const { qlId, cpId } = normalizeSelectors(request);
     const seed = request.seed?.trim() || "pgk-001-question-studio-freeze-v1";
 
-    const languageCorpus =
-      PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language as "en" | "hi" | "pa"];
+    const languageCorpus = pgkActiveCorpora[language];
 
     const excluded = request.pgkExcludedQuestionIds;
     const blocked = new Set(excluded ? pgkConflictingIds(excluded, language) : []);
@@ -638,18 +776,24 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
     );
 
     // Filter before grouping so a different checkpoint cannot hide a valid match.
-    const distinct = excluded ? candidates.filter(firstOccurrence) : candidates;
+    // Select among equivalent profile variants only after CP/QL/difficulty filtering.
+    // Different seeds can choose either banked variant without serving both.
+    const ranked = cpId === profileCp ? deterministicShuffle(candidates, seed + ":profile")
+      : cpId === adminCp ? deterministicShuffle(candidates, seed + ":administration") : candidates;
+    const distinct = ranked.filter(q => (excluded || q.cpId === profileCp || q.cpId === adminCp) ? firstOccurrence(q) : true);
     // Additive extension questions (match-the-following and syllabus gaps) share the pool, unless a
     // specific question-line is requested. They are drawn per slot with probability equal to their
     // share of the pool, so the core selection order for a seed is unchanged.
     const extPool = qlId
       ? []
-      : pgkExtensionCandidates(language as "en" | "hi" | "pa").filter(
+      : extensionsFor(language).filter(
           (q) =>
+            // CP002 gaps have been reviewed and replaced in their individual QLs.
+            !retiredAdminGaps.has(pgkBaseId(q.questionId)) &&
             !blocked.has(q.questionId) &&
             (!cpId || q.cpId === cpId) &&
             (difficulty === "Mixed" || q.difficulty === difficulty) &&
-            (!excluded || firstOccurrence(q)),
+            ((!excluded && !adminGapAliases.has(pgkBaseId(q.questionId))) || firstOccurrence(q)),
         );
     if (excluded && count > distinct.length + extPool.length) {
       throw Object.assign(new Error(
@@ -657,9 +801,9 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
       ), { statusCode: 422, code: "PGK_UNUSED_POOL_EXHAUSTED" });
     }
     if (!candidates.length && !extPool.length) throw new Error(`PGK-001 selectors produced no ${difficulty} frozen questions`);
-    if (count > candidates.length + extPool.length) {
+    if (count > distinct.length + extPool.length) {
       throw new Error(
-        `PGK-001 cannot fill ${count} questions from a ${candidates.length + extPool.length}-question pool without repeats`,
+        `PGK-001 cannot fill ${count} questions from a ${distinct.length + extPool.length}-question pool without repeats`,
       );
     }
 
@@ -765,7 +909,7 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
         corpusQuestionCount: languageCorpus.length,
         englishFrozenQuestionCount: PGK_001_QUESTION_STUDIO_CORPUS_V1.length,
         multilingualReviewSurfaceCount:
-          PGK_001_QUESTION_STUDIO_CORPUS_V1.length * supportedLanguages.length,
+          pgkActiveCorpora.en.length * supportedLanguages.length,
         cpCount: cpIds.length,
         qlCount: qlIds.length,
       },

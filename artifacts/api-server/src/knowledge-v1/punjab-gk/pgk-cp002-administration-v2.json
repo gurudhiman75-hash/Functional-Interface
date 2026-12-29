@@ -1,0 +1,4041 @@
+[
+  {
+    "id": 101,
+    "ql": 7,
+    "difficulty": "Easy",
+    "sources": [
+      "div"
+    ],
+    "aliases": [
+      "001",
+      "006"
+    ],
+    "en": {
+      "stem": "How many revenue divisions did Punjab have in 2022?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "explanation": "The five divisional headquarters were Faridkot, Ferozepur, Jalandhar, Patiala and Rupnagar."
+    },
+    "hi": {
+      "stem": "2022 में पंजाब में कितने राजस्व मंडल थे?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "explanation": "पाँचों मंडलों के मुख्यालय फ़रीदकोट, फ़िरोज़पुर, जालंधर, पटियाला और रूपनगर थे।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿੰਨੇ ਪ੍ਰਸ਼ਾਸਕੀ ਮੰਡਲ ਸਨ?",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "7"
+      ],
+      "explanation": "ਪੰਜਾਂ ਮੰਡਲਾਂ ਦੇ ਮੁੱਖ ਦਫ਼ਤਰ ਫ਼ਰੀਦਕੋਟ, ਫ਼ਿਰੋਜ਼ਪੁਰ, ਜਲੰਧਰ, ਪਟਿਆਲਾ ਤੇ ਰੂਪਨਗਰ ਵਿੱਚ ਸਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 102,
+    "ql": 7,
+    "difficulty": "Easy",
+    "sources": [
+      "div"
+    ],
+    "aliases": [
+      "002"
+    ],
+    "en": {
+      "stem": "Which of these Punjab districts also gives its name to a revenue division?",
+      "options": [
+        "Bathinda",
+        "Mansa",
+        "Faridkot",
+        "Moga"
+      ],
+      "explanation": "Faridkot is both a district and a division. Bathinda and Mansa are districts within that division."
+    },
+    "hi": {
+      "stem": "पंजाब के किस ज़िले के नाम पर एक राजस्व मंडल भी है?",
+      "options": [
+        "बठिंडा",
+        "मानसा",
+        "फ़रीदकोट",
+        "मोगा"
+      ],
+      "explanation": "फ़रीदकोट ज़िला भी है और मंडल भी। बठिंडा और मानसा इसी मंडल के ज़िले हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੇ ਨਾਂ ਦਾ ਇੱਕ ਪ੍ਰਸ਼ਾਸਕੀ ਮੰਡਲ ਵੀ ਹੈ?",
+      "options": [
+        "ਬਠਿੰਡਾ",
+        "ਮਾਨਸਾ",
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਮੋਗਾ"
+      ],
+      "explanation": "ਫ਼ਰੀਦਕੋਟ ਜ਼ਿਲ੍ਹਾ ਵੀ ਹੈ ਤੇ ਮੰਡਲ ਵੀ। ਬਠਿੰਡਾ ਤੇ ਮਾਨਸਾ ਇਸੇ ਮੰਡਲ ਦੇ ਜ਼ਿਲ੍ਹੇ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 103,
+    "ql": 7,
+    "difficulty": "Medium",
+    "sources": [
+      "div"
+    ],
+    "aliases": [
+      "003",
+      "005"
+    ],
+    "en": {
+      "stem": "Which group consists entirely of Punjab’s divisional headquarters?",
+      "options": [
+        "Faridkot, Hoshiarpur and Rupnagar",
+        "Ferozepur, Jalandhar and Patiala",
+        "Ferozepur, Jalandhar and Ludhiana",
+        "Bathinda, Patiala and Rupnagar"
+      ],
+      "explanation": "Ferozepur, Jalandhar and Patiala are divisional headquarters. Ludhiana, Hoshiarpur and Bathinda are district headquarters only."
+    },
+    "hi": {
+      "stem": "किस समूह के तीनों शहर पंजाब के मंडल मुख्यालय हैं?",
+      "options": [
+        "फ़रीदकोट, होशियारपुर और रूपनगर",
+        "फ़िरोज़पुर, जालंधर और पटियाला",
+        "फ़िरोज़पुर, जालंधर और लुधियाना",
+        "बठिंडा, पटियाला और रूपनगर"
+      ],
+      "explanation": "फ़िरोज़पुर, जालंधर और पटियाला मंडल मुख्यालय हैं। लुधियाना, होशियारपुर और बठिंडा ज़िला मुख्यालय हैं, मंडल मुख्यालय नहीं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸਮੂਹ ਦੇ ਤਿੰਨੇ ਸ਼ਹਿਰ ਪੰਜਾਬ ਦੇ ਮੰਡਲਾਂ ਦੇ ਮੁੱਖ ਦਫ਼ਤਰ ਹਨ?",
+      "options": [
+        "ਫ਼ਰੀਦਕੋਟ, ਹੁਸ਼ਿਆਰਪੁਰ ਤੇ ਰੂਪਨਗਰ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ, ਜਲੰਧਰ ਤੇ ਪਟਿਆਲਾ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ, ਜਲੰਧਰ ਤੇ ਲੁਧਿਆਣਾ",
+        "ਬਠਿੰਡਾ, ਪਟਿਆਲਾ ਤੇ ਰੂਪਨਗਰ"
+      ],
+      "explanation": "ਫ਼ਿਰੋਜ਼ਪੁਰ, ਜਲੰਧਰ ਤੇ ਪਟਿਆਲਾ ਵਿੱਚ ਮੰਡਲਾਂ ਦੇ ਮੁੱਖ ਦਫ਼ਤਰ ਹਨ। ਲੁਧਿਆਣਾ, ਹੁਸ਼ਿਆਰਪੁਰ ਤੇ ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹਿਆਂ ਦੇ ਮੁੱਖ ਦਫ਼ਤਰ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 104,
+    "ql": 7,
+    "difficulty": "Medium",
+    "sources": [
+      "div"
+    ],
+    "aliases": [
+      "027"
+    ],
+    "en": {
+      "stem": "Which division contained the most districts in Punjab in 2022?",
+      "options": [
+        "Ferozepur",
+        "Patiala",
+        "Rupnagar",
+        "Jalandhar"
+      ],
+      "explanation": "Jalandhar had seven districts, followed by Patiala with six. Ferozepur had four, while Faridkot and Rupnagar had three each."
+    },
+    "hi": {
+      "stem": "2022 में पंजाब के किस मंडल में सबसे अधिक ज़िले थे?",
+      "options": [
+        "फ़िरोज़पुर",
+        "पटियाला",
+        "रूपनगर",
+        "जालंधर"
+      ],
+      "explanation": "जालंधर में सात और पटियाला में छह ज़िले थे। फ़िरोज़पुर में चार तथा फ़रीदकोट और रूपनगर में तीन-तीन ज़िले थे।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਮੰਡਲ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਜ਼ਿਲ੍ਹੇ ਸਨ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਪਟਿਆਲਾ",
+        "ਰੂਪਨਗਰ",
+        "ਜਲੰਧਰ"
+      ],
+      "explanation": "ਜਲੰਧਰ ਵਿੱਚ ਸੱਤ ਤੇ ਪਟਿਆਲਾ ਵਿੱਚ ਛੇ ਜ਼ਿਲ੍ਹੇ ਸਨ। ਫ਼ਿਰੋਜ਼ਪੁਰ ਵਿੱਚ ਚਾਰ ਅਤੇ ਫ਼ਰੀਦਕੋਟ ਤੇ ਰੂਪਨਗਰ ਵਿੱਚ ਤਿੰਨ-ਤਿੰਨ ਜ਼ਿਲ੍ਹੇ ਸਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 105,
+    "ql": 7,
+    "difficulty": "Medium",
+    "sources": [
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which two divisions had the same number of districts in Punjab in 2022?",
+      "options": [
+        "Faridkot and Rupnagar",
+        "Faridkot and Ferozepur",
+        "Rupnagar and Ferozepur",
+        "Jalandhar and Patiala"
+      ],
+      "explanation": "Faridkot comprised Faridkot, Bathinda and Mansa. Rupnagar comprised Rupnagar, Sahibzada Ajit Singh Nagar and Shaheed Bhagat Singh Nagar. Both had three districts."
+    },
+    "hi": {
+      "stem": "2022 में पंजाब के किन दो मंडलों में ज़िलों की संख्या बराबर थी?",
+      "options": [
+        "फ़रीदकोट और रूपनगर",
+        "फ़रीदकोट और फ़िरोज़पुर",
+        "रूपनगर और फ़िरोज़पुर",
+        "जालंधर और पटियाला"
+      ],
+      "explanation": "फ़रीदकोट मंडल में फ़रीदकोट, बठिंडा और मानसा थे। रूपनगर मंडल में रूपनगर, साहिबज़ादा अजीत सिंह नगर और शहीद भगत सिंह नगर थे। दोनों में तीन-तीन ज़िले थे।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਦੋ ਮੰਡਲਾਂ ਵਿੱਚ ਜ਼ਿਲ੍ਹਿਆਂ ਦੀ ਗਿਣਤੀ ਬਰਾਬਰ ਸੀ?",
+      "options": [
+        "ਫ਼ਰੀਦਕੋਟ ਤੇ ਰੂਪਨਗਰ",
+        "ਫ਼ਰੀਦਕੋਟ ਤੇ ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਰੂਪਨਗਰ ਤੇ ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਜਲੰਧਰ ਤੇ ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਫ਼ਰੀਦਕੋਟ ਮੰਡਲ ਵਿੱਚ ਫ਼ਰੀਦਕੋਟ, ਬਠਿੰਡਾ ਤੇ ਮਾਨਸਾ ਸਨ। ਰੂਪਨਗਰ ਮੰਡਲ ਵਿੱਚ ਰੂਪਨਗਰ, ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਤੇ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਸਨ। ਦੋਵਾਂ ਵਿੱਚ ਤਿੰਨ-ਤਿੰਨ ਜ਼ਿਲ੍ਹੇ ਸਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 106,
+    "ql": 7,
+    "difficulty": "Easy",
+    "sources": [
+      "rr"
+    ],
+    "aliases": [
+      "030"
+    ],
+    "en": {
+      "stem": "Who heads a revenue division in Punjab?",
+      "options": [
+        "Tehsildar",
+        "Sub-Divisional Magistrate",
+        "Divisional Commissioner",
+        "Deputy Commissioner"
+      ],
+      "explanation": "The Divisional Commissioner supervises the districts in the division. Each district has its own Deputy Commissioner."
+    },
+    "hi": {
+      "stem": "पंजाब में राजस्व मंडल का प्रमुख कौन होता है?",
+      "options": [
+        "तहसीलदार",
+        "उपमंडल मजिस्ट्रेट",
+        "मंडल आयुक्त",
+        "उपायुक्त"
+      ],
+      "explanation": "मंडल आयुक्त पूरे मंडल के ज़िलों की देखरेख करता है। हर ज़िले का अपना उपायुक्त होता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਪ੍ਰਸ਼ਾਸਕੀ ਮੰਡਲ ਦਾ ਮੁਖੀ ਕੌਣ ਹੁੰਦਾ ਹੈ?",
+      "options": [
+        "ਤਹਿਸੀਲਦਾਰ",
+        "ਐੱਸ.ਡੀ.ਐੱਮ.",
+        "ਮੰਡਲ ਕਮਿਸ਼ਨਰ",
+        "ਡਿਪਟੀ ਕਮਿਸ਼ਨਰ"
+      ],
+      "explanation": "ਮੰਡਲ ਕਮਿਸ਼ਨਰ ਆਪਣੇ ਮੰਡਲ ਦੇ ਜ਼ਿਲ੍ਹਿਆਂ ਦੀ ਨਿਗਰਾਨੀ ਕਰਦਾ ਹੈ। ਹਰ ਜ਼ਿਲ੍ਹੇ ਦਾ ਆਪਣਾ ਡਿਪਟੀ ਕਮਿਸ਼ਨਰ ਹੁੰਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 107,
+    "ql": 7,
+    "difficulty": "Easy",
+    "sources": [
+      "role"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Who serves as District Collector in Punjab?",
+      "options": [
+        "Tehsildar",
+        "Deputy Commissioner",
+        "Divisional Commissioner",
+        "Sub-Divisional Magistrate"
+      ],
+      "explanation": "The Deputy Commissioner acts as the District Collector and is responsible for collecting land revenue and other government dues."
+    },
+    "hi": {
+      "stem": "पंजाब में ज़िला कलेक्टर का काम कौन करता है?",
+      "options": [
+        "तहसीलदार",
+        "उपायुक्त",
+        "मंडल आयुक्त",
+        "उपमंडल मजिस्ट्रेट"
+      ],
+      "explanation": "उपायुक्त ज़िला कलेक्टर के रूप में भू-राजस्व और अन्य सरकारी बकाया की वसूली के लिए ज़िम्मेदार होता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਜ਼ਿਲ੍ਹਾ ਕੁਲੈਕਟਰ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕੌਣ ਨਿਭਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਤਹਿਸੀਲਦਾਰ",
+        "ਡਿਪਟੀ ਕਮਿਸ਼ਨਰ",
+        "ਮੰਡਲ ਕਮਿਸ਼ਨਰ",
+        "ਐੱਸ.ਡੀ.ਐੱਮ."
+      ],
+      "explanation": "ਡਿਪਟੀ ਕਮਿਸ਼ਨਰ ਜ਼ਿਲ੍ਹਾ ਕੁਲੈਕਟਰ ਵਜੋਂ ਜ਼ਮੀਨ ਦਾ ਮਾਲੀਆ ਤੇ ਹੋਰ ਸਰਕਾਰੀ ਬਕਾਏ ਵਸੂਲ ਕਰਨ ਲਈ ਜ਼ਿੰਮੇਵਾਰ ਹੁੰਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 108,
+    "ql": 7,
+    "difficulty": "Easy",
+    "sources": [
+      "rr",
+      "role"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which sequence goes from the largest revenue unit to the smallest in Punjab?",
+      "options": [
+        "Division → Tehsil → District",
+        "District → Division → Tehsil",
+        "Tehsil → Division → District",
+        "Division → District → Tehsil"
+      ],
+      "explanation": "A division comprises districts. A district is further divided into tehsils."
+    },
+    "hi": {
+      "stem": "पंजाब की राजस्व इकाइयों का बड़े से छोटे का सही क्रम क्या है?",
+      "options": [
+        "मंडल → तहसील → ज़िला",
+        "ज़िला → मंडल → तहसील",
+        "तहसील → मंडल → ज़िला",
+        "मंडल → ज़िला → तहसील"
+      ],
+      "explanation": "एक मंडल में कई ज़िले होते हैं और एक ज़िले में कई तहसीलें होती हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀਆਂ ਮਾਲ ਇਕਾਈਆਂ ਦਾ ਵੱਡੀ ਤੋਂ ਛੋਟੀ ਵੱਲ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਮੰਡਲ → ਤਹਿਸੀਲ → ਜ਼ਿਲ੍ਹਾ",
+        "ਜ਼ਿਲ੍ਹਾ → ਮੰਡਲ → ਤਹਿਸੀਲ",
+        "ਤਹਿਸੀਲ → ਮੰਡਲ → ਜ਼ਿਲ੍ਹਾ",
+        "ਮੰਡਲ → ਜ਼ਿਲ੍ਹਾ → ਤਹਿਸੀਲ"
+      ],
+      "explanation": "ਇੱਕ ਮੰਡਲ ਵਿੱਚ ਕਈ ਜ਼ਿਲ੍ਹੇ ਹੁੰਦੇ ਹਨ ਤੇ ਇੱਕ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਕਈ ਤਹਿਸੀਲਾਂ ਹੁੰਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 109,
+    "ql": 7,
+    "difficulty": "Medium",
+    "sources": [
+      "mn"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which official routinely checks the work of patwaris in the field?",
+      "options": [
+        "Field Kanungo",
+        "Office Kanungo",
+        "Naib Tehsildar",
+        "Patwari"
+      ],
+      "explanation": "The field kanungo visits the villages in the circle to check the patwaris’ work. The office kanungo keeps records at the tehsil office."
+    },
+    "hi": {
+      "stem": "पटवारियों के काम की मौके पर नियमित जाँच कौन करता है?",
+      "options": [
+        "फील्ड कानूनगो",
+        "कार्यालय कानूनगो",
+        "नायब तहसीलदार",
+        "पटवारी"
+      ],
+      "explanation": "फील्ड कानूनगो अपने हलके में जाकर पटवारियों का काम जाँचता है। कार्यालय कानूनगो तहसील में अभिलेख सँभालता है।"
+    },
+    "pa": {
+      "stem": "ਪਟਵਾਰੀਆਂ ਦੇ ਕੰਮ ਦੀ ਮੌਕੇ ਉੱਤੇ ਬਾਕਾਇਦਾ ਜਾਂਚ ਕੌਣ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "ਫ਼ੀਲਡ ਕਾਨੂੰਗੋ",
+        "ਦਫ਼ਤਰੀ ਕਾਨੂੰਗੋ",
+        "ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ",
+        "ਪਟਵਾਰੀ"
+      ],
+      "explanation": "ਫ਼ੀਲਡ ਕਾਨੂੰਗੋ ਆਪਣੇ ਹਲਕੇ ਵਿੱਚ ਜਾ ਕੇ ਪਟਵਾਰੀਆਂ ਦਾ ਕੰਮ ਜਾਂਚਦਾ ਹੈ। ਦਫ਼ਤਰੀ ਕਾਨੂੰਗੋ ਤਹਿਸੀਲ ਵਿੱਚ ਰਿਕਾਰਡ ਸੰਭਾਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 110,
+    "ql": 7,
+    "difficulty": "Hard",
+    "sources": [
+      "mn"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Who has custody of the records received from patwaris at the tehsil office?",
+      "options": [
+        "Field Kanungo",
+        "Patwari",
+        "Office Kanungo",
+        "Naib Tehsildar"
+      ],
+      "explanation": "The office kanungo receives and preserves these records as the tehsildar’s revenue clerk."
+    },
+    "hi": {
+      "stem": "तहसील कार्यालय में पटवारियों से मिले अभिलेख सँभालने की ज़िम्मेदारी किसकी है?",
+      "options": [
+        "फील्ड कानूनगो",
+        "पटवारी",
+        "कार्यालय कानूनगो",
+        "नायब तहसीलदार"
+      ],
+      "explanation": "कार्यालय कानूनगो तहसीलदार के राजस्व लिपिक के रूप में ये अभिलेख प्राप्त करता और सँभालता है।"
+    },
+    "pa": {
+      "stem": "ਤਹਿਸੀਲ ਦਫ਼ਤਰ ਵਿੱਚ ਪਟਵਾਰੀਆਂ ਤੋਂ ਮਿਲਿਆ ਰਿਕਾਰਡ ਸੰਭਾਲਣ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕਿਸ ਦੀ ਹੈ?",
+      "options": [
+        "ਫ਼ੀਲਡ ਕਾਨੂੰਗੋ",
+        "ਪਟਵਾਰੀ",
+        "ਦਫ਼ਤਰੀ ਕਾਨੂੰਗੋ",
+        "ਨਾਇਬ ਤਹਿਸੀਲਦਾਰ"
+      ],
+      "explanation": "ਦਫ਼ਤਰੀ ਕਾਨੂੰਗੋ ਤਹਿਸੀਲਦਾਰ ਦੇ ਮਾਲ ਕਲਰਕ ਵਜੋਂ ਇਹ ਰਿਕਾਰਡ ਲੈਂਦਾ ਤੇ ਸੰਭਾਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 120,
+    "ql": 8,
+    "difficulty": "Easy",
+    "sources": [
+      "sa",
+      "sa2"
+    ],
+    "aliases": [
+      "007",
+      "010"
+    ],
+    "en": {
+      "stem": "Where is the district headquarters of Sahibzada Ajit Singh Nagar?",
+      "options": [
+        "Mohali",
+        "Zirakpur",
+        "Kharar",
+        "Dera Bassi"
+      ],
+      "explanation": "Mohali serves as the district headquarters. Kharar and Dera Bassi are other tehsil towns in the district."
+    },
+    "hi": {
+      "stem": "साहिबज़ादा अजीत सिंह नगर ज़िले का मुख्यालय कहाँ है?",
+      "options": [
+        "मोहाली",
+        "ज़ीरकपुर",
+        "खरड़",
+        "डेरा बस्सी"
+      ],
+      "explanation": "ज़िला मुख्यालय मोहाली में है। खरड़ और डेरा बस्सी इसी ज़िले की अन्य तहसीलें हैं।"
+    },
+    "pa": {
+      "stem": "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਜ਼ਿਲ੍ਹੇ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+      "options": [
+        "ਮੁਹਾਲੀ",
+        "ਜ਼ੀਰਕਪੁਰ",
+        "ਖਰੜ",
+        "ਡੇਰਾਬੱਸੀ"
+      ],
+      "explanation": "ਜ਼ਿਲ੍ਹੇ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਮੁਹਾਲੀ ਵਿੱਚ ਹੈ। ਖਰੜ ਤੇ ਡੇਰਾਬੱਸੀ ਇਸੇ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਹੋਰ ਤਹਿਸੀਲਾਂ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 121,
+    "ql": 8,
+    "difficulty": "Easy",
+    "sources": [
+      "rp2"
+    ],
+    "aliases": [
+      "004"
+    ],
+    "en": {
+      "stem": "Which Punjab district headquarters is also known as Ropar?",
+      "options": [
+        "Sahibzada Ajit Singh Nagar",
+        "Fatehgarh Sahib",
+        "Rupnagar",
+        "Shaheed Bhagat Singh Nagar"
+      ],
+      "explanation": "Ropar and Rupnagar are names for the same town. The district and the division both use the name Rupnagar."
+    },
+    "hi": {
+      "stem": "पंजाब के किस ज़िला मुख्यालय को रोपड़ भी कहते हैं?",
+      "options": [
+        "साहिबज़ादा अजीत सिंह नगर",
+        "फ़तेहगढ़ साहिब",
+        "रूपनगर",
+        "शहीद भगत सिंह नगर"
+      ],
+      "explanation": "रोपड़ और रूपनगर एक ही शहर के नाम हैं। ज़िले और मंडल दोनों का नाम रूपनगर है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹਾ ਮੁੱਖ ਦਫ਼ਤਰ ਵਾਲੇ ਸ਼ਹਿਰ ਨੂੰ ਰੋਪੜ ਵੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਰੂਪਨਗਰ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ"
+      ],
+      "explanation": "ਰੋਪੜ ਤੇ ਰੂਪਨਗਰ ਇੱਕੋ ਸ਼ਹਿਰ ਦੇ ਨਾਂ ਹਨ। ਜ਼ਿਲ੍ਹੇ ਤੇ ਮੰਡਲ ਦੋਵਾਂ ਦਾ ਨਾਂ ਰੂਪਨਗਰ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 122,
+    "ql": 8,
+    "difficulty": "Medium",
+    "sources": [
+      "sb"
+    ],
+    "aliases": [
+      "GAP-714"
+    ],
+    "en": {
+      "stem": "In which year was the decision to rename Nawanshahr district as Shaheed Bhagat Singh Nagar announced?",
+      "options": [
+        "2011",
+        "2006",
+        "1995",
+        "2008"
+      ],
+      "explanation": "The announcement was made on 27 September 2008. The district itself had been formed in 1995."
+    },
+    "hi": {
+      "stem": "नवांशहर ज़िले का नाम बदलकर शहीद भगत सिंह नगर रखने की घोषणा किस वर्ष हुई?",
+      "options": [
+        "2011",
+        "2006",
+        "1995",
+        "2008"
+      ],
+      "explanation": "घोषणा 27 सितंबर 2008 को हुई थी। ज़िले का गठन इससे पहले 1995 में हुआ था।"
+    },
+    "pa": {
+      "stem": "ਨਵਾਂਸ਼ਹਿਰ ਜ਼ਿਲ੍ਹੇ ਦਾ ਨਾਂ ਬਦਲ ਕੇ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਰੱਖਣ ਦਾ ਐਲਾਨ ਕਿਸ ਸਾਲ ਹੋਇਆ?",
+      "options": [
+        "2011",
+        "2006",
+        "1995",
+        "2008"
+      ],
+      "explanation": "ਐਲਾਨ 27 ਸਤੰਬਰ 2008 ਨੂੰ ਹੋਇਆ ਸੀ। ਜ਼ਿਲ੍ਹਾ ਇਸ ਤੋਂ ਪਹਿਲਾਂ 1995 ਵਿੱਚ ਬਣਿਆ ਸੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 123,
+    "ql": 8,
+    "difficulty": "Hard",
+    "sources": [
+      "sb"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Where was the renaming of Nawanshahr district announced in September 2008?",
+      "options": [
+        "Khatkar Kalan",
+        "Banga",
+        "Nawanshahr",
+        "Balachaur"
+      ],
+      "explanation": "The announcement was made at Khatkar Kalan, Bhagat Singh’s ancestral village. Nawanshahr remained the district headquarters."
+    },
+    "hi": {
+      "stem": "सितंबर 2008 में नवांशहर ज़िले का नाम बदलने की घोषणा कहाँ हुई थी?",
+      "options": [
+        "खटकड़ कलाँ",
+        "बंगा",
+        "नवांशहर",
+        "बलाचौर"
+      ],
+      "explanation": "घोषणा भगत सिंह के पैतृक गाँव खटकड़ कलाँ में हुई। ज़िला मुख्यालय नवांशहर ही रहा।"
+    },
+    "pa": {
+      "stem": "ਸਤੰਬਰ 2008 ਵਿੱਚ ਨਵਾਂਸ਼ਹਿਰ ਜ਼ਿਲ੍ਹੇ ਦਾ ਨਾਂ ਬਦਲਣ ਦਾ ਐਲਾਨ ਕਿੱਥੇ ਹੋਇਆ ਸੀ?",
+      "options": [
+        "ਖਟਕੜ ਕਲਾਂ",
+        "ਬੰਗਾ",
+        "ਨਵਾਂਸ਼ਹਿਰ",
+        "ਬਲਾਚੌਰ"
+      ],
+      "explanation": "ਐਲਾਨ ਭਗਤ ਸਿੰਘ ਦੇ ਜੱਦੀ ਪਿੰਡ ਖਟਕੜ ਕਲਾਂ ਵਿੱਚ ਹੋਇਆ। ਜ਼ਿਲ੍ਹੇ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਨਵਾਂਸ਼ਹਿਰ ਹੀ ਰਿਹਾ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 124,
+    "ql": 8,
+    "difficulty": "Easy",
+    "sources": [
+      "fg"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "After which Sahibzada was Fatehgarh Sahib named?",
+      "options": [
+        "Sahibzada Jujhar Singh",
+        "Sahibzada Fateh Singh",
+        "Sahibzada Ajit Singh",
+        "Sahibzada Zorawar Singh"
+      ],
+      "explanation": "The name commemorates Sahibzada Fateh Singh, the youngest son of Guru Gobind Singh."
+    },
+    "hi": {
+      "stem": "फ़तेहगढ़ साहिब का नाम किस साहिबज़ादे के नाम पर रखा गया?",
+      "options": [
+        "साहिबज़ादा जुझार सिंह",
+        "साहिबज़ादा फ़तेह सिंह",
+        "साहिबज़ादा अजीत सिंह",
+        "साहिबज़ादा ज़ोरावर सिंह"
+      ],
+      "explanation": "यह नाम गुरु गोबिंद सिंह के सबसे छोटे पुत्र साहिबज़ादा फ़तेह सिंह की याद में रखा गया।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਦਾ ਨਾਂ ਕਿਹੜੇ ਸਾਹਿਬਜ਼ਾਦੇ ਦੇ ਨਾਂ ਉੱਤੇ ਰੱਖਿਆ ਗਿਆ?",
+      "options": [
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਜੁਝਾਰ ਸਿੰਘ ਜੀ",
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਫ਼ਤਹਿ ਸਿੰਘ ਜੀ",
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਜੀ",
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਜ਼ੋਰਾਵਰ ਸਿੰਘ ਜੀ"
+      ],
+      "explanation": "ਇਹ ਨਾਂ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਸਭ ਤੋਂ ਛੋਟੇ ਪੁੱਤਰ ਸਾਹਿਬਜ਼ਾਦਾ ਫ਼ਤਹਿ ਸਿੰਘ ਜੀ ਦੀ ਯਾਦ ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 125,
+    "ql": 8,
+    "difficulty": "Medium",
+    "sources": [
+      "sa"
+    ],
+    "aliases": [
+      "035"
+    ],
+    "en": {
+      "stem": "The district with its headquarters at Mohali is named after the eldest son of which Sikh Guru?",
+      "options": [
+        "Guru Har Rai",
+        "Guru Hargobind",
+        "Guru Tegh Bahadur",
+        "Guru Gobind Singh"
+      ],
+      "explanation": "Sahibzada Ajit Singh was the eldest son of Guru Gobind Singh. His name forms the full district name, Sahibzada Ajit Singh Nagar."
+    },
+    "hi": {
+      "stem": "मोहाली मुख्यालय वाले ज़िले का नाम किस सिख गुरु के सबसे बड़े पुत्र के नाम पर है?",
+      "options": [
+        "गुरु हर राय",
+        "गुरु हरगोबिंद",
+        "गुरु तेग बहादुर",
+        "गुरु गोबिंद सिंह"
+      ],
+      "explanation": "साहिबज़ादा अजीत सिंह, गुरु गोबिंद सिंह के सबसे बड़े पुत्र थे। उन्हीं के नाम पर ज़िले का नाम साहिबज़ादा अजीत सिंह नगर रखा गया।"
+    },
+    "pa": {
+      "stem": "ਜਿਸ ਜ਼ਿਲ੍ਹੇ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਮੁਹਾਲੀ ਹੈ, ਉਸ ਦਾ ਨਾਂ ਕਿਹੜੇ ਸਿੱਖ ਗੁਰੂ ਦੇ ਸਭ ਤੋਂ ਵੱਡੇ ਪੁੱਤਰ ਦੇ ਨਾਂ ਉੱਤੇ ਰੱਖਿਆ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ",
+        "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਜੀ",
+        "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ",
+        "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ"
+      ],
+      "explanation": "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਜੀ, ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਸਭ ਤੋਂ ਵੱਡੇ ਪੁੱਤਰ ਸਨ। ਉਨ੍ਹਾਂ ਦੇ ਨਾਂ ਉੱਤੇ ਜ਼ਿਲ੍ਹੇ ਦਾ ਨਾਂ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਰੱਖਿਆ ਗਿਆ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 126,
+    "ql": 8,
+    "difficulty": "Medium",
+    "sources": [
+      "fr2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In whose honour was the town founded by Raja Mokalsi named Faridkot?",
+      "options": [
+        "Bulleh Shah",
+        "Shah Hussain",
+        "Baba Farid",
+        "Waris Shah"
+      ],
+      "explanation": "According to local tradition, Raja Mokalsi founded the town. Its present name honours Baba Farid."
+    },
+    "hi": {
+      "stem": "राजा मोकलसी के बसाए नगर का नाम किसके सम्मान में फ़रीदकोट रखा गया?",
+      "options": [
+        "बुल्ले शाह",
+        "शाह हुसैन",
+        "बाबा फ़रीद",
+        "वारिस शाह"
+      ],
+      "explanation": "स्थानीय परंपरा के अनुसार नगर राजा मोकलसी ने बसाया था। इसका वर्तमान नाम बाबा फ़रीद के सम्मान में रखा गया।"
+    },
+    "pa": {
+      "stem": "ਰਾਜਾ ਮੋਕਲਸੀ ਵੱਲੋਂ ਵਸਾਏ ਸ਼ਹਿਰ ਦਾ ਨਾਂ ਕਿਸ ਦੇ ਸਤਿਕਾਰ ਵਿੱਚ ਫ਼ਰੀਦਕੋਟ ਰੱਖਿਆ ਗਿਆ?",
+      "options": [
+        "ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ",
+        "ਸ਼ਾਹ ਹੁਸੈਨ",
+        "ਬਾਬਾ ਫ਼ਰੀਦ ਜੀ",
+        "ਵਾਰਿਸ ਸ਼ਾਹ"
+      ],
+      "explanation": "ਸਥਾਨਕ ਰਿਵਾਇਤ ਅਨੁਸਾਰ ਸ਼ਹਿਰ ਰਾਜਾ ਮੋਕਲਸੀ ਨੇ ਵਸਾਇਆ ਸੀ। ਇਸ ਦਾ ਮੌਜੂਦਾ ਨਾਂ ਬਾਬਾ ਫ਼ਰੀਦ ਜੀ ਦੇ ਸਤਿਕਾਰ ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 127,
+    "ql": 8,
+    "difficulty": "Hard",
+    "sources": [
+      "trib"
+    ],
+    "aliases": [
+      "GAP-1273"
+    ],
+    "en": {
+      "stem": "Which Punjab district headquarters is described in its district court history as a capital of the ancient kingdom of Trigarta?",
+      "options": [
+        "Kapurthala",
+        "Jalandhar",
+        "Hoshiarpur",
+        "Gurdaspur"
+      ],
+      "explanation": "The district court’s history identifies Jalandhar, formerly written as Jullundur, as the capital of the Trigartas."
+    },
+    "hi": {
+      "stem": "किस ज़िला मुख्यालय को वहाँ के ज़िला न्यायालय के इतिहास में प्राचीन त्रिगर्त राज्य की राजधानी बताया गया है?",
+      "options": [
+        "कपूरथला",
+        "जालंधर",
+        "होशियारपुर",
+        "गुरदासपुर"
+      ],
+      "explanation": "ज़िला न्यायालय के ऐतिहासिक विवरण में जालंधर को त्रिगर्तों की राजधानी बताया गया है। अंग्रेज़ी में इसका पुराना नाम जुल्लुंदर लिखा जाता था।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੂੰ ਉੱਥੋਂ ਦੀ ਜ਼ਿਲ੍ਹਾ ਅਦਾਲਤ ਦੇ ਇਤਿਹਾਸ ਵਿੱਚ ਪ੍ਰਾਚੀਨ ਤ੍ਰਿਗਰਤ ਰਾਜ ਦੀ ਰਾਜਧਾਨੀ ਦੱਸਿਆ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ",
+        "ਜਲੰਧਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਗੁਰਦਾਸਪੁਰ"
+      ],
+      "explanation": "ਜ਼ਿਲ੍ਹਾ ਅਦਾਲਤ ਦੇ ਇਤਿਹਾਸਕ ਵੇਰਵੇ ਵਿੱਚ ਜਲੰਧਰ ਨੂੰ ਤ੍ਰਿਗਰਤਾਂ ਦੀ ਰਾਜਧਾਨੀ ਦੱਸਿਆ ਗਿਆ ਹੈ। ਪਹਿਲਾਂ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਇਸ ਦਾ ਨਾਂ ਜੁਲੰਦਰ ਲਿਖਿਆ ਜਾਂਦਾ ਸੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 128,
+    "ql": 8,
+    "difficulty": "Medium",
+    "sources": [
+      "sa",
+      "sb"
+    ],
+    "aliases": [
+      "007",
+      "039"
+    ],
+    "en": {
+      "stem": "Which districts have their headquarters at Mohali and Nawanshahr, respectively?",
+      "options": [
+        "Sahibzada Ajit Singh Nagar and Shaheed Bhagat Singh Nagar",
+        "Rupnagar and Shaheed Bhagat Singh Nagar",
+        "Sahibzada Ajit Singh Nagar and Fatehgarh Sahib",
+        "Shaheed Bhagat Singh Nagar and Sahibzada Ajit Singh Nagar"
+      ],
+      "explanation": "Mohali is the headquarters of Sahibzada Ajit Singh Nagar. Nawanshahr retained its headquarters role after the district was renamed Shaheed Bhagat Singh Nagar."
+    },
+    "hi": {
+      "stem": "मोहाली और नवांशहर क्रमशः किन ज़िलों के मुख्यालय हैं?",
+      "options": [
+        "साहिबज़ादा अजीत सिंह नगर और शहीद भगत सिंह नगर",
+        "रूपनगर और शहीद भगत सिंह नगर",
+        "साहिबज़ादा अजीत सिंह नगर और फ़तेहगढ़ साहिब",
+        "शहीद भगत सिंह नगर और साहिबज़ादा अजीत सिंह नगर"
+      ],
+      "explanation": "मोहाली, साहिबज़ादा अजीत सिंह नगर का मुख्यालय है। ज़िले का नाम शहीद भगत सिंह नगर होने के बाद भी मुख्यालय नवांशहर रहा।"
+    },
+    "pa": {
+      "stem": "ਮੁਹਾਲੀ ਤੇ ਨਵਾਂਸ਼ਹਿਰ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹਿਆਂ ਦੇ ਮੁੱਖ ਦਫ਼ਤਰ ਹਨ?",
+      "options": [
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਤੇ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+        "ਰੂਪਨਗਰ ਤੇ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਤੇ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਤੇ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ"
+      ],
+      "explanation": "ਮੁਹਾਲੀ ਵਿੱਚ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਹੈ। ਜ਼ਿਲ੍ਹੇ ਦਾ ਨਾਂ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਰੱਖਣ ਮਗਰੋਂ ਵੀ ਮੁੱਖ ਦਫ਼ਤਰ ਨਵਾਂਸ਼ਹਿਰ ਹੀ ਰਿਹਾ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 129,
+    "ql": 8,
+    "difficulty": "Medium",
+    "sources": [
+      "z"
+    ],
+    "aliases": [
+      "011"
+    ],
+    "en": {
+      "stem": "Which district covers 3,767 km² according to its 2021 district report?",
+      "options": [
+        "Mansa",
+        "Fatehgarh Sahib",
+        "Malerkotla",
+        "Ludhiana"
+      ],
+      "explanation": "The report gives 3,767 km² for the entire Ludhiana district. This figure includes the rural areas outside the city."
+    },
+    "hi": {
+      "stem": "2021 की ज़िला रिपोर्ट के अनुसार किस ज़िले का क्षेत्रफल 3,767 वर्ग किमी है?",
+      "options": [
+        "मानसा",
+        "फ़तेहगढ़ साहिब",
+        "मलेरकोटला",
+        "लुधियाना"
+      ],
+      "explanation": "रिपोर्ट में पूरे लुधियाना ज़िले का क्षेत्रफल 3,767 वर्ग किमी है। इसमें शहर के बाहर के ग्रामीण क्षेत्र भी शामिल हैं।"
+    },
+    "pa": {
+      "stem": "2021 ਦੀ ਜ਼ਿਲ੍ਹਾ ਰਿਪੋਰਟ ਅਨੁਸਾਰ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦਾ ਰਕਬਾ 3,767 ਵਰਗ ਕਿਲੋਮੀਟਰ ਹੈ?",
+      "options": [
+        "ਮਾਨਸਾ",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਮਾਲੇਰਕੋਟਲਾ",
+        "ਲੁਧਿਆਣਾ"
+      ],
+      "explanation": "ਰਿਪੋਰਟ ਵਿੱਚ ਪੂਰੇ ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਦਾ ਰਕਬਾ 3,767 ਵਰਗ ਕਿਲੋਮੀਟਰ ਹੈ। ਇਸ ਵਿੱਚ ਸ਼ਹਿਰ ਤੋਂ ਬਾਹਰ ਦੇ ਪੇਂਡੂ ਇਲਾਕੇ ਵੀ ਸ਼ਾਮਲ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 150,
+    "ql": 9,
+    "difficulty": "Easy",
+    "sources": [
+      "div"
+    ],
+    "aliases": [
+      "013"
+    ],
+    "en": {
+      "stem": "In 2022, which division included Moga district?",
+      "options": [
+        "Jalandhar",
+        "Rupnagar",
+        "Ferozepur",
+        "Patiala"
+      ],
+      "explanation": "Moga was one of the 4 districts of Ferozepur division. Fazilka also came under this division."
+    },
+    "hi": {
+      "stem": "2022 में मोगा ज़िला किस मंडल में था?",
+      "options": [
+        "जालंधर",
+        "रूपनगर",
+        "फ़िरोज़पुर",
+        "पटियाला"
+      ],
+      "explanation": "मोगा, फ़िरोज़पुर मंडल के 4 ज़िलों में से एक था। फ़ाज़िल्का भी इसी मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਮੋਗਾ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜੇ ਮੰਡਲ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਰੂਪਨਗਰ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਮੋਗਾ, ਫ਼ਿਰੋਜ਼ਪੁਰ ਮੰਡਲ ਦੇ 4 ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ। ਫ਼ਾਜ਼ਿਲਕਾ ਵੀ ਇਸੇ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 151,
+    "ql": 9,
+    "difficulty": "Medium",
+    "sources": [
+      "div"
+    ],
+    "aliases": [
+      "015"
+    ],
+    "en": {
+      "stem": "Which district belonged to Jalandhar division in 2022?",
+      "options": [
+        "Amritsar",
+        "Shaheed Bhagat Singh Nagar",
+        "Mansa",
+        "Fatehgarh Sahib"
+      ],
+      "explanation": "Amritsar and Tarn Taran were both in Jalandhar division. Mansa belonged to Faridkot division."
+    },
+    "hi": {
+      "stem": "2022 में कौन-सा ज़िला जालंधर मंडल में था?",
+      "options": [
+        "अमृतसर",
+        "शहीद भगत सिंह नगर",
+        "मानसा",
+        "फ़तेहगढ़ साहिब"
+      ],
+      "explanation": "अमृतसर और तरनतारन दोनों जालंधर मंडल में थे। मानसा, फ़रीदकोट मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਕਿਹੜਾ ਜ਼ਿਲ੍ਹਾ ਜਲੰਧਰ ਮੰਡਲ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+        "ਮਾਨਸਾ",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਤਰਨ ਤਾਰਨ ਦੋਵੇਂ ਜਲੰਧਰ ਮੰਡਲ ਵਿੱਚ ਸਨ। ਮਾਨਸਾ, ਫ਼ਰੀਦਕੋਟ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 152,
+    "ql": 9,
+    "difficulty": "Easy",
+    "sources": [
+      "div"
+    ],
+    "aliases": [
+      "016"
+    ],
+    "en": {
+      "stem": "In 2022, which division included Ludhiana district?",
+      "options": [
+        "Faridkot",
+        "Patiala",
+        "Ferozepur",
+        "Rupnagar"
+      ],
+      "explanation": "Ludhiana was one of the 6 districts of Patiala division. Sangrur also came under this division."
+    },
+    "hi": {
+      "stem": "2022 में लुधियाना ज़िला किस मंडल में था?",
+      "options": [
+        "फ़रीदकोट",
+        "पटियाला",
+        "फ़िरोज़पुर",
+        "रूपनगर"
+      ],
+      "explanation": "लुधियाना, पटियाला मंडल के 6 ज़िलों में से एक था। संगरूर भी इसी मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜੇ ਮੰਡਲ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਪਟਿਆਲਾ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਰੂਪਨਗਰ"
+      ],
+      "explanation": "ਲੁਧਿਆਣਾ, ਪਟਿਆਲਾ ਮੰਡਲ ਦੇ 6 ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ। ਸੰਗਰੂਰ ਵੀ ਇਸੇ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 153,
+    "ql": 9,
+    "difficulty": "Medium",
+    "sources": [
+      "div"
+    ],
+    "aliases": [
+      "017"
+    ],
+    "en": {
+      "stem": "Which district belonged to Rupnagar division in 2022?",
+      "options": [
+        "Moga",
+        "Mansa",
+        "Sahibzada Ajit Singh Nagar",
+        "Kapurthala"
+      ],
+      "explanation": "Sahibzada Ajit Singh Nagar and Shaheed Bhagat Singh Nagar were both in Rupnagar division. Mansa belonged to Faridkot division."
+    },
+    "hi": {
+      "stem": "2022 में कौन-सा ज़िला रूपनगर मंडल में था?",
+      "options": [
+        "मोगा",
+        "मानसा",
+        "साहिबज़ादा अजीत सिंह नगर",
+        "कपूरथला"
+      ],
+      "explanation": "साहिबज़ादा अजीत सिंह नगर और शहीद भगत सिंह नगर दोनों रूपनगर मंडल में थे। मानसा, फ़रीदकोट मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਕਿਹੜਾ ਜ਼ਿਲ੍ਹਾ ਰੂਪਨਗਰ ਮੰਡਲ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਮੋਗਾ",
+        "ਮਾਨਸਾ",
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ",
+        "ਕਪੂਰਥਲਾ"
+      ],
+      "explanation": "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਤੇ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਦੋਵੇਂ ਰੂਪਨਗਰ ਮੰਡਲ ਵਿੱਚ ਸਨ। ਮਾਨਸਾ, ਫ਼ਰੀਦਕੋਟ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 154,
+    "ql": 9,
+    "difficulty": "Easy",
+    "sources": [
+      "div"
+    ],
+    "aliases": [
+      "018"
+    ],
+    "en": {
+      "stem": "In 2022, which division included Malerkotla district?",
+      "options": [
+        "Rupnagar",
+        "Jalandhar",
+        "Ferozepur",
+        "Patiala"
+      ],
+      "explanation": "Malerkotla was one of the 6 districts of Patiala division. Sangrur also came under this division."
+    },
+    "hi": {
+      "stem": "2022 में मलेरकोटला ज़िला किस मंडल में था?",
+      "options": [
+        "रूपनगर",
+        "जालंधर",
+        "फ़िरोज़पुर",
+        "पटियाला"
+      ],
+      "explanation": "मलेरकोटला, पटियाला मंडल के 6 ज़िलों में से एक था। संगरूर भी इसी मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਮਾਲੇਰਕੋਟਲਾ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜੇ ਮੰਡਲ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਰੂਪਨਗਰ",
+        "ਜਲੰਧਰ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਮਾਲੇਰਕੋਟਲਾ, ਪਟਿਆਲਾ ਮੰਡਲ ਦੇ 6 ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ। ਸੰਗਰੂਰ ਵੀ ਇਸੇ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 155,
+    "ql": 9,
+    "difficulty": "Medium",
+    "sources": [
+      "div"
+    ],
+    "aliases": [
+      "034"
+    ],
+    "en": {
+      "stem": "In 2022, which district was in the same division as Sahibzada Ajit Singh Nagar?",
+      "options": [
+        "Bathinda",
+        "Shaheed Bhagat Singh Nagar",
+        "Amritsar",
+        "Moga"
+      ],
+      "explanation": "Shaheed Bhagat Singh Nagar and Sahibzada Ajit Singh Nagar were both in Rupnagar division. Bathinda belonged to Faridkot division."
+    },
+    "hi": {
+      "stem": "2022 में कौन-सा ज़िला साहिबज़ादा अजीत सिंह नगर के साथ एक ही मंडल में था?",
+      "options": [
+        "बठिंडा",
+        "शहीद भगत सिंह नगर",
+        "अमृतसर",
+        "मोगा"
+      ],
+      "explanation": "शहीद भगत सिंह नगर और साहिबज़ादा अजीत सिंह नगर दोनों रूपनगर मंडल में थे। बठिंडा, फ़रीदकोट मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਕਿਹੜਾ ਜ਼ਿਲ੍ਹਾ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਦੇ ਨਾਲ ਇੱਕੋ ਮੰਡਲ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਬਠਿੰਡਾ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਮੋਗਾ"
+      ],
+      "explanation": "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਤੇ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਦੋਵੇਂ ਰੂਪਨਗਰ ਮੰਡਲ ਵਿੱਚ ਸਨ। ਬਠਿੰਡਾ, ਫ਼ਰੀਦਕੋਟ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 156,
+    "ql": 9,
+    "difficulty": "Easy",
+    "sources": [
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In 2022, which division included Mansa district?",
+      "options": [
+        "Faridkot",
+        "Rupnagar",
+        "Jalandhar",
+        "Ferozepur"
+      ],
+      "explanation": "Mansa was one of the 3 districts of Faridkot division. Bathinda also came under this division."
+    },
+    "hi": {
+      "stem": "2022 में मानसा ज़िला किस मंडल में था?",
+      "options": [
+        "फ़रीदकोट",
+        "रूपनगर",
+        "जालंधर",
+        "फ़िरोज़पुर"
+      ],
+      "explanation": "मानसा, फ़रीदकोट मंडल के 3 ज़िलों में से एक था। बठिंडा भी इसी मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਮਾਨਸਾ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜੇ ਮੰਡਲ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਰੂਪਨਗਰ",
+        "ਜਲੰਧਰ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ"
+      ],
+      "explanation": "ਮਾਨਸਾ, ਫ਼ਰੀਦਕੋਟ ਮੰਡਲ ਦੇ 3 ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ। ਬਠਿੰਡਾ ਵੀ ਇਸੇ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 157,
+    "ql": 9,
+    "difficulty": "Medium",
+    "sources": [
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which division administered both Fazilka and Moga districts in 2022?",
+      "options": [
+        "Faridkot",
+        "Ferozepur",
+        "Jalandhar",
+        "Patiala"
+      ],
+      "explanation": "Fazilka was one of the 4 districts of Ferozepur division. Moga also came under this division."
+    },
+    "hi": {
+      "stem": "2022 में फ़ाज़िल्का और मोगा दोनों ज़िले किस मंडल के अधीन थे?",
+      "options": [
+        "फ़रीदकोट",
+        "फ़िरोज़पुर",
+        "जालंधर",
+        "पटियाला"
+      ],
+      "explanation": "फ़ाज़िल्का, फ़िरोज़पुर मंडल के 4 ज़िलों में से एक था। मोगा भी इसी मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਫ਼ਾਜ਼ਿਲਕਾ ਤੇ ਮੋਗਾ ਦੋਵੇਂ ਜ਼ਿਲ੍ਹੇ ਕਿਹੜੇ ਮੰਡਲ ਅਧੀਨ ਸਨ?",
+      "options": [
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਜਲੰਧਰ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਫ਼ਾਜ਼ਿਲਕਾ, ਫ਼ਿਰੋਜ਼ਪੁਰ ਮੰਡਲ ਦੇ 4 ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ। ਮੋਗਾ ਵੀ ਇਸੇ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 158,
+    "ql": 9,
+    "difficulty": "Easy",
+    "sources": [
+      "div"
+    ],
+    "aliases": [
+      "158"
+    ],
+    "en": {
+      "stem": "In 2022, which division included Sri Muktsar Sahib district?",
+      "options": [
+        "Patiala",
+        "Jalandhar",
+        "Ferozepur",
+        "Rupnagar"
+      ],
+      "explanation": "Sri Muktsar Sahib was one of the 4 districts of Ferozepur division. Fazilka also came under this division."
+    },
+    "hi": {
+      "stem": "2022 में श्री मुक्तसर साहिब ज़िला किस मंडल में था?",
+      "options": [
+        "पटियाला",
+        "जालंधर",
+        "फ़िरोज़पुर",
+        "रूपनगर"
+      ],
+      "explanation": "श्री मुक्तसर साहिब, फ़िरोज़पुर मंडल के 4 ज़िलों में से एक था। फ़ाज़िल्का भी इसी मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜੇ ਮੰਡਲ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਪਟਿਆਲਾ",
+        "ਜਲੰਧਰ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਰੂਪਨਗਰ"
+      ],
+      "explanation": "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ, ਫ਼ਿਰੋਜ਼ਪੁਰ ਮੰਡਲ ਦੇ 4 ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ। ਫ਼ਾਜ਼ਿਲਕਾ ਵੀ ਇਸੇ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 159,
+    "ql": 9,
+    "difficulty": "Medium",
+    "sources": [
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In 2022, which district was in the same division as Pathankot?",
+      "options": [
+        "Gurdaspur",
+        "Moga",
+        "Bathinda",
+        "Barnala"
+      ],
+      "explanation": "Gurdaspur and Pathankot were both in Jalandhar division. Bathinda belonged to Faridkot division."
+    },
+    "hi": {
+      "stem": "2022 में कौन-सा ज़िला पठानकोट के साथ एक ही मंडल में था?",
+      "options": [
+        "गुरदासपुर",
+        "मोगा",
+        "बठिंडा",
+        "बरनाला"
+      ],
+      "explanation": "गुरदासपुर और पठानकोट दोनों जालंधर मंडल में थे। बठिंडा, फ़रीदकोट मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਕਿਹੜਾ ਜ਼ਿਲ੍ਹਾ ਪਠਾਨਕੋਟ ਦੇ ਨਾਲ ਇੱਕੋ ਮੰਡਲ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਮੋਗਾ",
+        "ਬਠਿੰਡਾ",
+        "ਬਰਨਾਲਾ"
+      ],
+      "explanation": "ਗੁਰਦਾਸਪੁਰ ਤੇ ਪਠਾਨਕੋਟ ਦੋਵੇਂ ਜਲੰਧਰ ਮੰਡਲ ਵਿੱਚ ਸਨ। ਬਠਿੰਡਾ, ਫ਼ਰੀਦਕੋਟ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 160,
+    "ql": 9,
+    "difficulty": "Easy",
+    "sources": [
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In 2022, which division included Hoshiarpur district?",
+      "options": [
+        "Faridkot",
+        "Ferozepur",
+        "Rupnagar",
+        "Jalandhar"
+      ],
+      "explanation": "Hoshiarpur was one of the 7 districts of Jalandhar division. Tarn Taran also came under this division."
+    },
+    "hi": {
+      "stem": "2022 में होशियारपुर ज़िला किस मंडल में था?",
+      "options": [
+        "फ़रीदकोट",
+        "फ़िरोज़पुर",
+        "रूपनगर",
+        "जालंधर"
+      ],
+      "explanation": "होशियारपुर, जालंधर मंडल के 7 ज़िलों में से एक था। तरनतारन भी इसी मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਹੁਸ਼ਿਆਰਪੁਰ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜੇ ਮੰਡਲ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਰੂਪਨਗਰ",
+        "ਜਲੰਧਰ"
+      ],
+      "explanation": "ਹੁਸ਼ਿਆਰਪੁਰ, ਜਲੰਧਰ ਮੰਡਲ ਦੇ 7 ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ। ਤਰਨ ਤਾਰਨ ਵੀ ਇਸੇ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 161,
+    "ql": 9,
+    "difficulty": "Medium",
+    "sources": [
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which division administered both Kapurthala and Hoshiarpur districts in 2022?",
+      "options": [
+        "Ferozepur",
+        "Patiala",
+        "Jalandhar",
+        "Faridkot"
+      ],
+      "explanation": "Kapurthala was one of the 7 districts of Jalandhar division. Hoshiarpur also came under this division."
+    },
+    "hi": {
+      "stem": "2022 में कपूरथला और होशियारपुर दोनों ज़िले किस मंडल के अधीन थे?",
+      "options": [
+        "फ़िरोज़पुर",
+        "पटियाला",
+        "जालंधर",
+        "फ़रीदकोट"
+      ],
+      "explanation": "कपूरथला, जालंधर मंडल के 7 ज़िलों में से एक था। होशियारपुर भी इसी मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਕਪੂਰਥਲਾ ਤੇ ਹੁਸ਼ਿਆਰਪੁਰ ਦੋਵੇਂ ਜ਼ਿਲ੍ਹੇ ਕਿਹੜੇ ਮੰਡਲ ਅਧੀਨ ਸਨ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਪਟਿਆਲਾ",
+        "ਜਲੰਧਰ",
+        "ਫ਼ਰੀਦਕੋਟ"
+      ],
+      "explanation": "ਕਪੂਰਥਲਾ, ਜਲੰਧਰ ਮੰਡਲ ਦੇ 7 ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ। ਹੁਸ਼ਿਆਰਪੁਰ ਵੀ ਇਸੇ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 162,
+    "ql": 9,
+    "difficulty": "Easy",
+    "sources": [
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In 2022, which division included Pathankot district?",
+      "options": [
+        "Ferozepur",
+        "Jalandhar",
+        "Rupnagar",
+        "Patiala"
+      ],
+      "explanation": "Pathankot was one of the 7 districts of Jalandhar division. Tarn Taran also came under this division."
+    },
+    "hi": {
+      "stem": "2022 में पठानकोट ज़िला किस मंडल में था?",
+      "options": [
+        "फ़िरोज़पुर",
+        "जालंधर",
+        "रूपनगर",
+        "पटियाला"
+      ],
+      "explanation": "पठानकोट, जालंधर मंडल के 7 ज़िलों में से एक था। तरनतारन भी इसी मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਪਠਾਨਕੋਟ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜੇ ਮੰਡਲ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਜਲੰਧਰ",
+        "ਰੂਪਨਗਰ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਪਠਾਨਕੋਟ, ਜਲੰਧਰ ਮੰਡਲ ਦੇ 7 ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ। ਤਰਨ ਤਾਰਨ ਵੀ ਇਸੇ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 163,
+    "ql": 9,
+    "difficulty": "Medium",
+    "sources": [
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In 2022, which district was in the same division as Amritsar?",
+      "options": [
+        "Bathinda",
+        "Moga",
+        "Barnala",
+        "Tarn Taran"
+      ],
+      "explanation": "Tarn Taran and Amritsar were both in Jalandhar division. Bathinda belonged to Faridkot division."
+    },
+    "hi": {
+      "stem": "2022 में कौन-सा ज़िला अमृतसर के साथ एक ही मंडल में था?",
+      "options": [
+        "बठिंडा",
+        "मोगा",
+        "बरनाला",
+        "तरनतारन"
+      ],
+      "explanation": "तरनतारन और अमृतसर दोनों जालंधर मंडल में थे। बठिंडा, फ़रीदकोट मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਕਿਹੜਾ ਜ਼ਿਲ੍ਹਾ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਨਾਲ ਇੱਕੋ ਮੰਡਲ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਬਠਿੰਡਾ",
+        "ਮੋਗਾ",
+        "ਬਰਨਾਲਾ",
+        "ਤਰਨ ਤਾਰਨ"
+      ],
+      "explanation": "ਤਰਨ ਤਾਰਨ ਤੇ ਅੰਮ੍ਰਿਤਸਰ ਦੋਵੇਂ ਜਲੰਧਰ ਮੰਡਲ ਵਿੱਚ ਸਨ। ਬਠਿੰਡਾ, ਫ਼ਰੀਦਕੋਟ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 164,
+    "ql": 9,
+    "difficulty": "Easy",
+    "sources": [
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In 2022, which division included Barnala district?",
+      "options": [
+        "Patiala",
+        "Ferozepur",
+        "Rupnagar",
+        "Faridkot"
+      ],
+      "explanation": "Barnala was one of the 6 districts of Patiala division. Sangrur also came under this division."
+    },
+    "hi": {
+      "stem": "2022 में बरनाला ज़िला किस मंडल में था?",
+      "options": [
+        "पटियाला",
+        "फ़िरोज़पुर",
+        "रूपनगर",
+        "फ़रीदकोट"
+      ],
+      "explanation": "बरनाला, पटियाला मंडल के 6 ज़िलों में से एक था। संगरूर भी इसी मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਬਰਨਾਲਾ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜੇ ਮੰਡਲ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਪਟਿਆਲਾ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਰੂਪਨਗਰ",
+        "ਫ਼ਰੀਦਕੋਟ"
+      ],
+      "explanation": "ਬਰਨਾਲਾ, ਪਟਿਆਲਾ ਮੰਡਲ ਦੇ 6 ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ। ਸੰਗਰੂਰ ਵੀ ਇਸੇ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 165,
+    "ql": 9,
+    "difficulty": "Medium",
+    "sources": [
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which division administered both Fatehgarh Sahib and Ludhiana districts in 2022?",
+      "options": [
+        "Ferozepur",
+        "Patiala",
+        "Jalandhar",
+        "Faridkot"
+      ],
+      "explanation": "Fatehgarh Sahib was one of the 6 districts of Patiala division. Ludhiana also came under this division."
+    },
+    "hi": {
+      "stem": "2022 में फ़तेहगढ़ साहिब और लुधियाना दोनों ज़िले किस मंडल के अधीन थे?",
+      "options": [
+        "फ़िरोज़पुर",
+        "पटियाला",
+        "जालंधर",
+        "फ़रीदकोट"
+      ],
+      "explanation": "फ़तेहगढ़ साहिब, पटियाला मंडल के 6 ज़िलों में से एक था। लुधियाना भी इसी मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਤੇ ਲੁਧਿਆਣਾ ਦੋਵੇਂ ਜ਼ਿਲ੍ਹੇ ਕਿਹੜੇ ਮੰਡਲ ਅਧੀਨ ਸਨ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਪਟਿਆਲਾ",
+        "ਜਲੰਧਰ",
+        "ਫ਼ਰੀਦਕੋਟ"
+      ],
+      "explanation": "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ, ਪਟਿਆਲਾ ਮੰਡਲ ਦੇ 6 ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ। ਲੁਧਿਆਣਾ ਵੀ ਇਸੇ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 167,
+    "ql": 9,
+    "difficulty": "Hard",
+    "sources": [
+      "div"
+    ],
+    "aliases": [
+      "026"
+    ],
+    "en": {
+      "stem": "Which group lists all the districts of Faridkot division in 2022?",
+      "options": [
+        "Faridkot, Moga and Sri Muktsar Sahib",
+        "Faridkot, Bathinda and Moga",
+        "Faridkot, Bathinda and Mansa",
+        "Faridkot, Sri Muktsar Sahib and Mansa"
+      ],
+      "explanation": "In 2022, Faridkot division comprised Faridkot, Bathinda and Mansa."
+    },
+    "hi": {
+      "stem": "2022 में फ़रीदकोट मंडल के सभी ज़िले किस समूह में हैं?",
+      "options": [
+        "फ़रीदकोट, मोगा और श्री मुक्तसर साहिब",
+        "फ़रीदकोट, बठिंडा और मोगा",
+        "फ़रीदकोट, बठिंडा और मानसा",
+        "फ़रीदकोट, श्री मुक्तसर साहिब और मानसा"
+      ],
+      "explanation": "2022 में फ़रीदकोट मंडल में फ़रीदकोट, बठिंडा और मानसा ज़िले थे।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਫ਼ਰੀਦਕੋਟ ਮੰਡਲ ਦੇ ਸਾਰੇ ਜ਼ਿਲ੍ਹੇ ਕਿਹੜੇ ਸਮੂਹ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਫ਼ਰੀਦਕੋਟ, ਮੋਗਾ ਤੇ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+        "ਫ਼ਰੀਦਕੋਟ, ਬਠਿੰਡਾ ਤੇ ਮੋਗਾ",
+        "ਫ਼ਰੀਦਕੋਟ, ਬਠਿੰਡਾ ਤੇ ਮਾਨਸਾ",
+        "ਫ਼ਰੀਦਕੋਟ, ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਤੇ ਮਾਨਸਾ"
+      ],
+      "explanation": "2022 ਵਿੱਚ ਫ਼ਰੀਦਕੋਟ ਮੰਡਲ ਵਿੱਚ ਫ਼ਰੀਦਕੋਟ, ਬਠਿੰਡਾ ਤੇ ਮਾਨਸਾ ਜ਼ਿਲ੍ਹੇ ਸਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 168,
+    "ql": 9,
+    "difficulty": "Hard",
+    "sources": [
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which three districts were in the same division in 2022?",
+      "options": [
+        "Tarn Taran, Kapurthala and Sahibzada Ajit Singh Nagar",
+        "Gurdaspur, Hoshiarpur and Shaheed Bhagat Singh Nagar",
+        "Jalandhar, Pathankot and Ludhiana",
+        "Amritsar, Pathankot and Kapurthala"
+      ],
+      "explanation": "In 2022, Jalandhar division comprised Jalandhar, Amritsar, Gurdaspur, Hoshiarpur, Kapurthala, Pathankot and Tarn Taran."
+    },
+    "hi": {
+      "stem": "2022 में कौन-से तीन ज़िले एक ही मंडल में थे?",
+      "options": [
+        "तरनतारन, कपूरथला और साहिबज़ादा अजीत सिंह नगर",
+        "गुरदासपुर, होशियारपुर और शहीद भगत सिंह नगर",
+        "जालंधर, पठानकोट और लुधियाना",
+        "अमृतसर, पठानकोट और कपूरथला"
+      ],
+      "explanation": "2022 में जालंधर मंडल में जालंधर, अमृतसर, गुरदासपुर, होशियारपुर, कपूरथला, पठानकोट और तरनतारन ज़िले थे।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਕਿਹੜੇ ਤਿੰਨ ਜ਼ਿਲ੍ਹੇ ਇੱਕੋ ਮੰਡਲ ਵਿੱਚ ਸਨ?",
+      "options": [
+        "ਤਰਨ ਤਾਰਨ, ਕਪੂਰਥਲਾ ਤੇ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ",
+        "ਗੁਰਦਾਸਪੁਰ, ਹੁਸ਼ਿਆਰਪੁਰ ਤੇ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+        "ਜਲੰਧਰ, ਪਠਾਨਕੋਟ ਤੇ ਲੁਧਿਆਣਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ, ਪਠਾਨਕੋਟ ਤੇ ਕਪੂਰਥਲਾ"
+      ],
+      "explanation": "2022 ਵਿੱਚ ਜਲੰਧਰ ਮੰਡਲ ਵਿੱਚ ਜਲੰਧਰ, ਅੰਮ੍ਰਿਤਸਰ, ਗੁਰਦਾਸਪੁਰ, ਹੁਸ਼ਿਆਰਪੁਰ, ਕਪੂਰਥਲਾ, ਪਠਾਨਕੋਟ ਤੇ ਤਰਨ ਤਾਰਨ ਜ਼ਿਲ੍ਹੇ ਸਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 169,
+    "ql": 9,
+    "difficulty": "Hard",
+    "sources": [
+      "div"
+    ],
+    "aliases": [
+      "158"
+    ],
+    "en": {
+      "stem": "Besides Ferozepur, Moga and Fazilka, which district completed Ferozepur division in 2022?",
+      "options": [
+        "Sri Muktsar Sahib",
+        "Mansa",
+        "Faridkot",
+        "Bathinda"
+      ],
+      "explanation": "In 2022, Ferozepur division comprised Ferozepur, Moga, Sri Muktsar Sahib and Fazilka."
+    },
+    "hi": {
+      "stem": "2022 में फ़िरोज़पुर मंडल में फ़िरोज़पुर, मोगा और फ़ाज़िल्का के अलावा चौथा ज़िला कौन-सा था?",
+      "options": [
+        "श्री मुक्तसर साहिब",
+        "मानसा",
+        "फ़रीदकोट",
+        "बठिंडा"
+      ],
+      "explanation": "2022 में फ़िरोज़पुर मंडल में फ़िरोज़पुर, मोगा, श्री मुक्तसर साहिब और फ़ाज़िल्का ज़िले थे।"
+    },
+    "pa": {
+      "stem": "2022 ਵਿੱਚ ਫ਼ਿਰੋਜ਼ਪੁਰ ਮੰਡਲ ਵਿੱਚ ਫ਼ਿਰੋਜ਼ਪੁਰ, ਮੋਗਾ ਤੇ ਫ਼ਾਜ਼ਿਲਕਾ ਤੋਂ ਇਲਾਵਾ ਚੌਥਾ ਜ਼ਿਲ੍ਹਾ ਕਿਹੜਾ ਸੀ?",
+      "options": [
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+        "ਮਾਨਸਾ",
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਬਠਿੰਡਾ"
+      ],
+      "explanation": "2022 ਵਿੱਚ ਫ਼ਿਰੋਜ਼ਪੁਰ ਮੰਡਲ ਵਿੱਚ ਫ਼ਿਰੋਜ਼ਪੁਰ, ਮੋਗਾ, ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਤੇ ਫ਼ਾਜ਼ਿਲਕਾ ਜ਼ਿਲ੍ਹੇ ਸਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 180,
+    "ql": 10,
+    "difficulty": "Easy",
+    "sources": [
+      "ma",
+      "div"
+    ],
+    "aliases": [
+      "GAP-710"
+    ],
+    "en": {
+      "stem": "Before becoming a district in 1992, Mansa was part of which district?",
+      "options": [
+        "Bathinda",
+        "Faridkot",
+        "Patiala",
+        "Sangrur"
+      ],
+      "explanation": "Mansa became a separate district on 13 April 1992. Until then it was part of Bathinda district."
+    },
+    "hi": {
+      "stem": "1992 में अलग ज़िला बनने से पहले मानसा किस ज़िले में था?",
+      "options": [
+        "बठिंडा",
+        "फ़रीदकोट",
+        "पटियाला",
+        "संगरूर"
+      ],
+      "explanation": "13 अप्रैल 1992 को मानसा अलग ज़िला बना। इससे पहले यह बठिंडा ज़िले का हिस्सा था।"
+    },
+    "pa": {
+      "stem": "1992 ਵਿੱਚ ਵੱਖਰਾ ਜ਼ਿਲ੍ਹਾ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ ਮਾਨਸਾ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦਾ ਹਿੱਸਾ ਸੀ?",
+      "options": [
+        "ਬਠਿੰਡਾ",
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਪਟਿਆਲਾ",
+        "ਸੰਗਰੂਰ"
+      ],
+      "explanation": "13 ਅਪ੍ਰੈਲ 1992 ਨੂੰ ਮਾਨਸਾ ਵੱਖਰਾ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਦਾ ਹਿੱਸਾ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 181,
+    "ql": 10,
+    "difficulty": "Medium",
+    "sources": [
+      "mo",
+      "div"
+    ],
+    "aliases": [
+      "024"
+    ],
+    "en": {
+      "stem": "Which district was divided to create Moga district in 1995?",
+      "options": [
+        "Bathinda",
+        "Ferozepur",
+        "Jalandhar",
+        "Faridkot"
+      ],
+      "explanation": "Moga became a separate district on 24 November 1995. Until then it was part of Faridkot district."
+    },
+    "hi": {
+      "stem": "1995 में किस ज़िले से अलग करके मोगा ज़िला बनाया गया?",
+      "options": [
+        "बठिंडा",
+        "फ़िरोज़पुर",
+        "जालंधर",
+        "फ़रीदकोट"
+      ],
+      "explanation": "24 नवंबर 1995 को मोगा अलग ज़िला बना। इससे पहले यह फ़रीदकोट ज़िले का हिस्सा था।"
+    },
+    "pa": {
+      "stem": "1995 ਵਿੱਚ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਤੋਂ ਵੱਖ ਕਰ ਕੇ ਮੋਗਾ ਜ਼ਿਲ੍ਹਾ ਬਣਾਇਆ ਗਿਆ?",
+      "options": [
+        "ਬਠਿੰਡਾ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਜਲੰਧਰ",
+        "ਫ਼ਰੀਦਕੋਟ"
+      ],
+      "explanation": "24 ਨਵੰਬਰ 1995 ਨੂੰ ਮੋਗਾ ਵੱਖਰਾ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਫ਼ਰੀਦਕੋਟ ਜ਼ਿਲ੍ਹੇ ਦਾ ਹਿੱਸਾ ਸੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 182,
+    "ql": 10,
+    "difficulty": "Easy",
+    "sources": [
+      "ta",
+      "div"
+    ],
+    "aliases": [
+      "022"
+    ],
+    "en": {
+      "stem": "Before becoming a district in 2006, Tarn Taran was part of which district?",
+      "options": [
+        "Kapurthala",
+        "Ferozepur",
+        "Amritsar",
+        "Gurdaspur"
+      ],
+      "explanation": "Tarn Taran became a separate district on 16 June 2006. Until then it was part of Amritsar district."
+    },
+    "hi": {
+      "stem": "2006 में अलग ज़िला बनने से पहले तरनतारन किस ज़िले में था?",
+      "options": [
+        "कपूरथला",
+        "फ़िरोज़पुर",
+        "अमृतसर",
+        "गुरदासपुर"
+      ],
+      "explanation": "16 जून 2006 को तरनतारन अलग ज़िला बना। इससे पहले यह अमृतसर ज़िले का हिस्सा था।"
+    },
+    "pa": {
+      "stem": "2006 ਵਿੱਚ ਵੱਖਰਾ ਜ਼ਿਲ੍ਹਾ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ ਤਰਨ ਤਾਰਨ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦਾ ਹਿੱਸਾ ਸੀ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਗੁਰਦਾਸਪੁਰ"
+      ],
+      "explanation": "16 ਜੂਨ 2006 ਨੂੰ ਤਰਨ ਤਾਰਨ ਵੱਖਰਾ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਅੰਮ੍ਰਿਤਸਰ ਜ਼ਿਲ੍ਹੇ ਦਾ ਹਿੱਸਾ ਸੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 183,
+    "ql": 10,
+    "difficulty": "Easy",
+    "sources": [
+      "fa",
+      "div"
+    ],
+    "aliases": [
+      "028"
+    ],
+    "en": {
+      "stem": "Which district was divided to create Fazilka district in 2011?",
+      "options": [
+        "Bathinda",
+        "Ferozepur",
+        "Mansa",
+        "Faridkot"
+      ],
+      "explanation": "Until the district announcement in July 2011, Fazilka was part of Ferozepur. Both belonged to Ferozepur division in 2022."
+    },
+    "hi": {
+      "stem": "2011 में किस ज़िले से अलग करके फ़ाज़िल्का ज़िला बनाया गया?",
+      "options": [
+        "बठिंडा",
+        "फ़िरोज़पुर",
+        "मानसा",
+        "फ़रीदकोट"
+      ],
+      "explanation": "जुलाई 2011 में ज़िला घोषित होने से पहले फ़ाज़िल्का, फ़िरोज़पुर का हिस्सा था। 2022 में दोनों फ़िरोज़पुर मंडल में थे।"
+    },
+    "pa": {
+      "stem": "2011 ਵਿੱਚ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਤੋਂ ਵੱਖ ਕਰ ਕੇ ਫ਼ਾਜ਼ਿਲਕਾ ਜ਼ਿਲ੍ਹਾ ਬਣਾਇਆ ਗਿਆ?",
+      "options": [
+        "ਬਠਿੰਡਾ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਮਾਨਸਾ",
+        "ਫ਼ਰੀਦਕੋਟ"
+      ],
+      "explanation": "ਜੁਲਾਈ 2011 ਵਿੱਚ ਜ਼ਿਲ੍ਹਾ ਐਲਾਨੇ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਫ਼ਾਜ਼ਿਲਕਾ, ਫ਼ਿਰੋਜ਼ਪੁਰ ਦਾ ਹਿੱਸਾ ਸੀ। 2022 ਵਿੱਚ ਦੋਵੇਂ ਫ਼ਿਰੋਜ਼ਪੁਰ ਮੰਡਲ ਵਿੱਚ ਸਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 184,
+    "ql": 10,
+    "difficulty": "Medium",
+    "sources": [
+      "mu2",
+      "div"
+    ],
+    "aliases": [
+      "033"
+    ],
+    "en": {
+      "stem": "Before becoming a district in 1995, Sri Muktsar Sahib was part of which district?",
+      "options": [
+        "Faridkot",
+        "Mansa",
+        "Bathinda",
+        "Ferozepur"
+      ],
+      "explanation": "Sri Muktsar Sahib became a district in November 1995. Its former parent district was Faridkot, but in 2022 it belonged to Ferozepur division."
+    },
+    "hi": {
+      "stem": "1995 में अलग ज़िला बनने से पहले श्री मुक्तसर साहिब किस ज़िले में था?",
+      "options": [
+        "फ़रीदकोट",
+        "मानसा",
+        "बठिंडा",
+        "फ़िरोज़पुर"
+      ],
+      "explanation": "नवंबर 1995 में श्री मुक्तसर साहिब को फ़रीदकोट से अलग ज़िला बनाया गया। 2022 में यह फ़िरोज़पुर मंडल में था।"
+    },
+    "pa": {
+      "stem": "1995 ਵਿੱਚ ਵੱਖਰਾ ਜ਼ਿਲ੍ਹਾ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦਾ ਹਿੱਸਾ ਸੀ?",
+      "options": [
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਮਾਨਸਾ",
+        "ਬਠਿੰਡਾ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ"
+      ],
+      "explanation": "ਨਵੰਬਰ 1995 ਵਿੱਚ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਨੂੰ ਫ਼ਰੀਦਕੋਟ ਤੋਂ ਵੱਖ ਕਰ ਕੇ ਜ਼ਿਲ੍ਹਾ ਬਣਾਇਆ ਗਿਆ। 2022 ਵਿੱਚ ਇਹ ਫ਼ਿਰੋਜ਼ਪੁਰ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 185,
+    "ql": 10,
+    "difficulty": "Medium",
+    "sources": [
+      "ba",
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which district was divided to create Barnala district in 2006?",
+      "options": [
+        "Ludhiana",
+        "Sangrur",
+        "Bathinda",
+        "Patiala"
+      ],
+      "explanation": "Barnala became a separate district on 19 November 2006. Until then it was part of Sangrur district."
+    },
+    "hi": {
+      "stem": "2006 में किस ज़िले से अलग करके बरनाला ज़िला बनाया गया?",
+      "options": [
+        "लुधियाना",
+        "संगरूर",
+        "बठिंडा",
+        "पटियाला"
+      ],
+      "explanation": "19 नवंबर 2006 को बरनाला अलग ज़िला बना। इससे पहले यह संगरूर ज़िले का हिस्सा था।"
+    },
+    "pa": {
+      "stem": "2006 ਵਿੱਚ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਤੋਂ ਵੱਖ ਕਰ ਕੇ ਬਰਨਾਲਾ ਜ਼ਿਲ੍ਹਾ ਬਣਾਇਆ ਗਿਆ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ",
+        "ਸੰਗਰੂਰ",
+        "ਬਠਿੰਡਾ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "19 ਨਵੰਬਰ 2006 ਨੂੰ ਬਰਨਾਲਾ ਵੱਖਰਾ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਇਹ ਸੰਗਰੂਰ ਜ਼ਿਲ੍ਹੇ ਦਾ ਹਿੱਸਾ ਸੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 186,
+    "ql": 10,
+    "difficulty": "Hard",
+    "sources": [
+      "sa"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which two districts contributed territory to form Sahibzada Ajit Singh Nagar in 2006?",
+      "options": [
+        "Patiala and Fatehgarh Sahib",
+        "Fatehgarh Sahib and Ludhiana",
+        "Ropar and Ludhiana",
+        "Ropar and Patiala"
+      ],
+      "explanation": "Punjab’s 18th district was formed on 14 April 2006 from parts of Ropar and Patiala."
+    },
+    "hi": {
+      "stem": "2006 में किन दो ज़िलों के हिस्सों को मिलाकर साहिबज़ादा अजीत सिंह नगर बनाया गया?",
+      "options": [
+        "पटियाला और फ़तेहगढ़ साहिब",
+        "फ़तेहगढ़ साहिब और लुधियाना",
+        "रोपड़ और लुधियाना",
+        "रोपड़ और पटियाला"
+      ],
+      "explanation": "14 अप्रैल 2006 को रोपड़ और पटियाला के कुछ हिस्सों को मिलाकर पंजाब का 18वाँ ज़िला बनाया गया।"
+    },
+    "pa": {
+      "stem": "2006 ਵਿੱਚ ਕਿਹੜੇ ਦੋ ਜ਼ਿਲ੍ਹਿਆਂ ਦੇ ਹਿੱਸੇ ਮਿਲਾ ਕੇ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਬਣਾਇਆ ਗਿਆ?",
+      "options": [
+        "ਪਟਿਆਲਾ ਤੇ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਤੇ ਲੁਧਿਆਣਾ",
+        "ਰੋਪੜ ਤੇ ਲੁਧਿਆਣਾ",
+        "ਰੋਪੜ ਤੇ ਪਟਿਆਲਾ"
+      ],
+      "explanation": "14 ਅਪ੍ਰੈਲ 2006 ਨੂੰ ਰੋਪੜ ਤੇ ਪਟਿਆਲਾ ਦੇ ਕੁਝ ਹਿੱਸੇ ਮਿਲਾ ਕੇ ਪੰਜਾਬ ਦਾ 18ਵਾਂ ਜ਼ਿਲ੍ਹਾ ਬਣਾਇਆ ਗਿਆ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 187,
+    "ql": 10,
+    "difficulty": "Hard",
+    "sources": [
+      "sb"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which districts contributed territory to the new Nawanshahr district in 1995?",
+      "options": [
+        "Jalandhar and Kapurthala",
+        "Rupnagar and Ludhiana",
+        "Hoshiarpur and Jalandhar",
+        "Hoshiarpur and Rupnagar"
+      ],
+      "explanation": "Nawanshahr was formed on 7 November 1995 from parts of Hoshiarpur and Jalandhar. It was later renamed Shaheed Bhagat Singh Nagar."
+    },
+    "hi": {
+      "stem": "1995 में किन ज़िलों के हिस्से मिलाकर नवांशहर ज़िला बनाया गया?",
+      "options": [
+        "जालंधर और कपूरथला",
+        "रूपनगर और लुधियाना",
+        "होशियारपुर और जालंधर",
+        "होशियारपुर और रूपनगर"
+      ],
+      "explanation": "7 नवंबर 1995 को होशियारपुर और जालंधर के हिस्से मिलाकर नवांशहर बनाया गया। बाद में इसका नाम शहीद भगत सिंह नगर रखा गया।"
+    },
+    "pa": {
+      "stem": "1995 ਵਿੱਚ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹਿਆਂ ਦੇ ਹਿੱਸੇ ਮਿਲਾ ਕੇ ਨਵਾਂਸ਼ਹਿਰ ਜ਼ਿਲ੍ਹਾ ਬਣਾਇਆ ਗਿਆ?",
+      "options": [
+        "ਜਲੰਧਰ ਤੇ ਕਪੂਰਥਲਾ",
+        "ਰੂਪਨਗਰ ਤੇ ਲੁਧਿਆਣਾ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ ਤੇ ਜਲੰਧਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ ਤੇ ਰੂਪਨਗਰ"
+      ],
+      "explanation": "7 ਨਵੰਬਰ 1995 ਨੂੰ ਹੁਸ਼ਿਆਰਪੁਰ ਤੇ ਜਲੰਧਰ ਦੇ ਹਿੱਸੇ ਮਿਲਾ ਕੇ ਨਵਾਂਸ਼ਹਿਰ ਬਣਾਇਆ ਗਿਆ। ਬਾਅਦ ਵਿੱਚ ਇਸ ਦਾ ਨਾਂ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਰੱਖਿਆ ਗਿਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 188,
+    "ql": 10,
+    "difficulty": "Hard",
+    "sources": [
+      "fr2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which two districts supplied the three tehsils of the original Faridkot district?",
+      "options": [
+        "Bathinda and Ferozepur",
+        "Bathinda and Sangrur",
+        "Ferozepur and Amritsar",
+        "Sangrur and Patiala"
+      ],
+      "explanation": "Faridkot tehsil came from Bathinda. Moga and Muktsar tehsils came from Ferozepur."
+    },
+    "hi": {
+      "stem": "फ़रीदकोट ज़िले के गठन के समय उसकी तीन तहसीलें किन दो ज़िलों से ली गई थीं?",
+      "options": [
+        "बठिंडा और फ़िरोज़पुर",
+        "बठिंडा और संगरूर",
+        "फ़िरोज़पुर और अमृतसर",
+        "संगरूर और पटियाला"
+      ],
+      "explanation": "फ़रीदकोट तहसील बठिंडा से ली गई थी। मोगा और मुक्तसर तहसीलें फ़िरोज़पुर से ली गई थीं।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਰੀਦਕੋਟ ਜ਼ਿਲ੍ਹਾ ਬਣਨ ਵੇਲੇ ਇਸ ਦੀਆਂ ਤਿੰਨ ਤਹਿਸੀਲਾਂ ਕਿਹੜੇ ਦੋ ਜ਼ਿਲ੍ਹਿਆਂ ਤੋਂ ਲਈਆਂ ਗਈਆਂ ਸਨ?",
+      "options": [
+        "ਬਠਿੰਡਾ ਤੇ ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਬਠਿੰਡਾ ਤੇ ਸੰਗਰੂਰ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ ਤੇ ਅੰਮ੍ਰਿਤਸਰ",
+        "ਸੰਗਰੂਰ ਤੇ ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਫ਼ਰੀਦਕੋਟ ਤਹਿਸੀਲ ਬਠਿੰਡਾ ਤੋਂ ਲਈ ਗਈ ਸੀ। ਮੋਗਾ ਤੇ ਮੁਕਤਸਰ ਤਹਿਸੀਲਾਂ ਫ਼ਿਰੋਜ਼ਪੁਰ ਤੋਂ ਲਈਆਂ ਗਈਆਂ ਸਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 189,
+    "ql": 10,
+    "difficulty": "Medium",
+    "sources": [
+      "fr2"
+    ],
+    "aliases": [
+      "GAP-711"
+    ],
+    "en": {
+      "stem": "On which date was Faridkot district formed?",
+      "options": [
+        "14 April 2006",
+        "13 April 1992",
+        "7 November 1995",
+        "7 August 1972"
+      ],
+      "explanation": "Faridkot became a district on 7 August 1972. At the time, its jurisdiction also covered Moga and Muktsar tehsils."
+    },
+    "hi": {
+      "stem": "फ़रीदकोट ज़िले का गठन किस तारीख को हुआ था?",
+      "options": [
+        "14 अप्रैल 2006",
+        "13 अप्रैल 1992",
+        "7 नवंबर 1995",
+        "7 अगस्त 1972"
+      ],
+      "explanation": "7 अगस्त 1972 को फ़रीदकोट ज़िला बना। उस समय मोगा और मुक्तसर तहसीलें भी इसके अधीन थीं।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਰੀਦਕੋਟ ਜ਼ਿਲ੍ਹਾ ਕਿਸ ਤਾਰੀਖ਼ ਨੂੰ ਬਣਿਆ ਸੀ?",
+      "options": [
+        "14 ਅਪ੍ਰੈਲ 2006",
+        "13 ਅਪ੍ਰੈਲ 1992",
+        "7 ਨਵੰਬਰ 1995",
+        "7 ਅਗਸਤ 1972"
+      ],
+      "explanation": "7 ਅਗਸਤ 1972 ਨੂੰ ਫ਼ਰੀਦਕੋਟ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ। ਉਸ ਵੇਲੇ ਮੋਗਾ ਤੇ ਮੁਕਤਸਰ ਤਹਿਸੀਲਾਂ ਵੀ ਇਸ ਅਧੀਨ ਸਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 190,
+    "ql": 10,
+    "difficulty": "Medium",
+    "sources": [
+      "fg"
+    ],
+    "aliases": [
+      "GAP-712"
+    ],
+    "en": {
+      "stem": "On which date was Fatehgarh Sahib district formed?",
+      "options": [
+        "14 April 2006",
+        "13 April 1992",
+        "19 November 2006",
+        "7 November 1995"
+      ],
+      "explanation": "Fatehgarh Sahib became a district on 13 April 1992. The district takes its name from Sahibzada Fateh Singh."
+    },
+    "hi": {
+      "stem": "फ़तेहगढ़ साहिब ज़िले का गठन किस तारीख को हुआ था?",
+      "options": [
+        "14 अप्रैल 2006",
+        "13 अप्रैल 1992",
+        "19 नवंबर 2006",
+        "7 नवंबर 1995"
+      ],
+      "explanation": "13 अप्रैल 1992 को फ़तेहगढ़ साहिब ज़िला बना। ज़िले का नाम साहिबज़ादा फ़तेह सिंह के नाम पर रखा गया।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹਾ ਕਿਸ ਤਾਰੀਖ਼ ਨੂੰ ਬਣਿਆ ਸੀ?",
+      "options": [
+        "14 ਅਪ੍ਰੈਲ 2006",
+        "13 ਅਪ੍ਰੈਲ 1992",
+        "19 ਨਵੰਬਰ 2006",
+        "7 ਨਵੰਬਰ 1995"
+      ],
+      "explanation": "13 ਅਪ੍ਰੈਲ 1992 ਨੂੰ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ। ਜ਼ਿਲ੍ਹੇ ਦਾ ਨਾਂ ਸਾਹਿਬਜ਼ਾਦਾ ਫ਼ਤਹਿ ਸਿੰਘ ਜੀ ਦੇ ਨਾਂ ਉੱਤੇ ਰੱਖਿਆ ਗਿਆ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 191,
+    "ql": 10,
+    "difficulty": "Medium",
+    "sources": [
+      "ba"
+    ],
+    "aliases": [
+      "023"
+    ],
+    "en": {
+      "stem": "On which date was Barnala district formed?",
+      "options": [
+        "24 November 1995",
+        "16 June 2006",
+        "19 November 2006",
+        "14 April 2006"
+      ],
+      "explanation": "Barnala became a district on 19 November 2006. Its first Deputy Commissioner took charge that day."
+    },
+    "hi": {
+      "stem": "बरनाला ज़िले का गठन किस तारीख को हुआ था?",
+      "options": [
+        "24 नवंबर 1995",
+        "16 जून 2006",
+        "19 नवंबर 2006",
+        "14 अप्रैल 2006"
+      ],
+      "explanation": "19 नवंबर 2006 को बरनाला ज़िला बना। उसी दिन पहले उपायुक्त ने कार्यभार सँभाला।"
+    },
+    "pa": {
+      "stem": "ਬਰਨਾਲਾ ਜ਼ਿਲ੍ਹਾ ਕਿਸ ਤਾਰੀਖ਼ ਨੂੰ ਬਣਿਆ ਸੀ?",
+      "options": [
+        "24 ਨਵੰਬਰ 1995",
+        "16 ਜੂਨ 2006",
+        "19 ਨਵੰਬਰ 2006",
+        "14 ਅਪ੍ਰੈਲ 2006"
+      ],
+      "explanation": "19 ਨਵੰਬਰ 2006 ਨੂੰ ਬਰਨਾਲਾ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ। ਉਸੇ ਦਿਨ ਪਹਿਲੇ ਡਿਪਟੀ ਕਮਿਸ਼ਨਰ ਨੇ ਅਹੁਦਾ ਸੰਭਾਲਿਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 192,
+    "ql": 10,
+    "difficulty": "Medium",
+    "sources": [
+      "mo"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "On which date was Moga district formed?",
+      "options": [
+        "24 November 1995",
+        "7 November 1995",
+        "13 April 1992",
+        "19 November 2006"
+      ],
+      "explanation": "Moga became a district on 24 November 1995. It became Punjab’s 17th district."
+    },
+    "hi": {
+      "stem": "मोगा ज़िले का गठन किस तारीख को हुआ था?",
+      "options": [
+        "24 नवंबर 1995",
+        "7 नवंबर 1995",
+        "13 अप्रैल 1992",
+        "19 नवंबर 2006"
+      ],
+      "explanation": "24 नवंबर 1995 को मोगा ज़िला बना। यह पंजाब का 17वाँ ज़िला बना।"
+    },
+    "pa": {
+      "stem": "ਮੋਗਾ ਜ਼ਿਲ੍ਹਾ ਕਿਸ ਤਾਰੀਖ਼ ਨੂੰ ਬਣਿਆ ਸੀ?",
+      "options": [
+        "24 ਨਵੰਬਰ 1995",
+        "7 ਨਵੰਬਰ 1995",
+        "13 ਅਪ੍ਰੈਲ 1992",
+        "19 ਨਵੰਬਰ 2006"
+      ],
+      "explanation": "24 ਨਵੰਬਰ 1995 ਨੂੰ ਮੋਗਾ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ। ਇਹ ਪੰਜਾਬ ਦਾ 17ਵਾਂ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 193,
+    "ql": 10,
+    "difficulty": "Medium",
+    "sources": [
+      "ta"
+    ],
+    "aliases": [
+      "193"
+    ],
+    "en": {
+      "stem": "On which date was Tarn Taran district formed?",
+      "options": [
+        "2 June 2021",
+        "19 November 2006",
+        "14 April 2006",
+        "16 June 2006"
+      ],
+      "explanation": "Tarn Taran became a district on 16 June 2006. It became Punjab’s 19th district on the 400th anniversary of Guru Arjan’s martyrdom."
+    },
+    "hi": {
+      "stem": "तरनतारन ज़िले का गठन किस तारीख को हुआ था?",
+      "options": [
+        "2 जून 2021",
+        "19 नवंबर 2006",
+        "14 अप्रैल 2006",
+        "16 जून 2006"
+      ],
+      "explanation": "16 जून 2006 को तरनतारन ज़िला बना। गुरु अर्जन देव के 400वें शहीदी दिवस पर यह पंजाब का 19वाँ ज़िला बना।"
+    },
+    "pa": {
+      "stem": "ਤਰਨ ਤਾਰਨ ਜ਼ਿਲ੍ਹਾ ਕਿਸ ਤਾਰੀਖ਼ ਨੂੰ ਬਣਿਆ ਸੀ?",
+      "options": [
+        "2 ਜੂਨ 2021",
+        "19 ਨਵੰਬਰ 2006",
+        "14 ਅਪ੍ਰੈਲ 2006",
+        "16 ਜੂਨ 2006"
+      ],
+      "explanation": "16 ਜੂਨ 2006 ਨੂੰ ਤਰਨ ਤਾਰਨ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ। ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ 400ਵੇਂ ਸ਼ਹੀਦੀ ਦਿਹਾੜੇ ਉੱਤੇ ਇਹ ਪੰਜਾਬ ਦਾ 19ਵਾਂ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 194,
+    "ql": 10,
+    "difficulty": "Medium",
+    "sources": [
+      "pa",
+      "fa"
+    ],
+    "aliases": [
+      "GAP-713"
+    ],
+    "en": {
+      "stem": "Which two Punjab districts were announced in July 2011?",
+      "options": [
+        "Fazilka and Malerkotla",
+        "Pathankot and Barnala",
+        "Pathankot and Fazilka",
+        "Barnala and Tarn Taran"
+      ],
+      "explanation": "Pathankot was separated from Gurdaspur and Fazilka from Ferozepur in July 2011."
+    },
+    "hi": {
+      "stem": "जुलाई 2011 में पंजाब के किन दो नए ज़िलों की घोषणा हुई थी?",
+      "options": [
+        "फ़ाज़िल्का और मलेरकोटला",
+        "पठानकोट और बरनाला",
+        "पठानकोट और फ़ाज़िल्का",
+        "बरनाला और तरनतारन"
+      ],
+      "explanation": "जुलाई 2011 में पठानकोट को गुरदासपुर से और फ़ाज़िल्का को फ़िरोज़पुर से अलग किया गया।"
+    },
+    "pa": {
+      "stem": "ਜੁਲਾਈ 2011 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਦੋ ਨਵੇਂ ਜ਼ਿਲ੍ਹਿਆਂ ਦਾ ਐਲਾਨ ਹੋਇਆ ਸੀ?",
+      "options": [
+        "ਫ਼ਾਜ਼ਿਲਕਾ ਤੇ ਮਾਲੇਰਕੋਟਲਾ",
+        "ਪਠਾਨਕੋਟ ਤੇ ਬਰਨਾਲਾ",
+        "ਪਠਾਨਕੋਟ ਤੇ ਫ਼ਾਜ਼ਿਲਕਾ",
+        "ਬਰਨਾਲਾ ਤੇ ਤਰਨ ਤਾਰਨ"
+      ],
+      "explanation": "ਜੁਲਾਈ 2011 ਵਿੱਚ ਪਠਾਨਕੋਟ ਨੂੰ ਗੁਰਦਾਸਪੁਰ ਤੋਂ ਅਤੇ ਫ਼ਾਜ਼ਿਲਕਾ ਨੂੰ ਫ਼ਿਰੋਜ਼ਪੁਰ ਤੋਂ ਵੱਖ ਕੀਤਾ ਗਿਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 210,
+    "ql": 11,
+    "difficulty": "Hard",
+    "sources": [
+      "div"
+    ],
+    "aliases": [
+      "025",
+      "013"
+    ],
+    "en": {
+      "stem": "Which district–division pair is incorrect for 2022?",
+      "options": [
+        "Bathinda — Faridkot",
+        "Moga — Patiala",
+        "Shaheed Bhagat Singh Nagar — Rupnagar",
+        "Ludhiana — Patiala"
+      ],
+      "explanation": "Moga was in Ferozepur division in 2022. Of the four districts listed, Ludhiana was the one in Patiala division."
+    },
+    "hi": {
+      "stem": "2022 के लिए ज़िले और मंडल की कौन-सी जोड़ी गलत है?",
+      "options": [
+        "बठिंडा — फ़रीदकोट",
+        "मोगा — पटियाला",
+        "शहीद भगत सिंह नगर — रूपनगर",
+        "लुधियाना — पटियाला"
+      ],
+      "explanation": "2022 में मोगा, फ़िरोज़पुर मंडल में था। दिए गए चार ज़िलों में से लुधियाना, पटियाला मंडल में था।"
+    },
+    "pa": {
+      "stem": "2022 ਅਨੁਸਾਰ ਜ਼ਿਲ੍ਹੇ ਤੇ ਮੰਡਲ ਦੀ ਕਿਹੜੀ ਜੋੜੀ ਗ਼ਲਤ ਹੈ?",
+      "options": [
+        "ਬਠਿੰਡਾ — ਫ਼ਰੀਦਕੋਟ",
+        "ਮੋਗਾ — ਪਟਿਆਲਾ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ — ਰੂਪਨਗਰ",
+        "ਲੁਧਿਆਣਾ — ਪਟਿਆਲਾ"
+      ],
+      "explanation": "2022 ਵਿੱਚ ਮੋਗਾ, ਫ਼ਿਰੋਜ਼ਪੁਰ ਮੰਡਲ ਵਿੱਚ ਸੀ। ਦਿੱਤੇ ਚਾਰ ਜ਼ਿਲ੍ਹਿਆਂ ਵਿੱਚੋਂ ਲੁਧਿਆਣਾ, ਪਟਿਆਲਾ ਮੰਡਲ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 211,
+    "ql": 11,
+    "difficulty": "Medium",
+    "sources": [
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which district is correctly paired with its division in 2022?",
+      "options": [
+        "Fatehgarh Sahib — Patiala",
+        "Fazilka — Faridkot",
+        "Tarn Taran — Patiala",
+        "Mansa — Jalandhar"
+      ],
+      "explanation": "The correct matches are Fatehgarh Sahib — Patiala, Fazilka — Ferozepur, Mansa — Faridkot, Tarn Taran — Jalandhar."
+    },
+    "hi": {
+      "stem": "2022 के अनुसार कौन-सा ज़िला अपने सही मंडल के साथ दिया गया है?",
+      "options": [
+        "फ़तेहगढ़ साहिब — पटियाला",
+        "फ़ाज़िल्का — फ़रीदकोट",
+        "तरनतारन — पटियाला",
+        "मानसा — जालंधर"
+      ],
+      "explanation": "सही जोड़ियाँ हैं फ़तेहगढ़ साहिब — पटियाला, फ़ाज़िल्का — फ़िरोज़पुर, मानसा — फ़रीदकोट, तरनतारन — जालंधर।"
+    },
+    "pa": {
+      "stem": "2022 ਅਨੁਸਾਰ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਨਾਲ ਉਸ ਦਾ ਸਹੀ ਮੰਡਲ ਦਿੱਤਾ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ — ਪਟਿਆਲਾ",
+        "ਫ਼ਾਜ਼ਿਲਕਾ — ਫ਼ਰੀਦਕੋਟ",
+        "ਤਰਨ ਤਾਰਨ — ਪਟਿਆਲਾ",
+        "ਮਾਨਸਾ — ਜਲੰਧਰ"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ — ਪਟਿਆਲਾ, ਫ਼ਾਜ਼ਿਲਕਾ — ਫ਼ਿਰੋਜ਼ਪੁਰ, ਮਾਨਸਾ — ਫ਼ਰੀਦਕੋਟ, ਤਰਨ ਤਾਰਨ — ਜਲੰਧਰ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 212,
+    "ql": 11,
+    "difficulty": "Medium",
+    "sources": [
+      "am"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In Amritsar district, which tehsil is correctly matched with a sub-tehsil under it?",
+      "options": [
+        "Lopoke — Attari",
+        "Baba Bakala — Raja Sansi",
+        "Amritsar-II — Ramdas",
+        "Ajnala — Ramdas"
+      ],
+      "explanation": "The correct matches are Ajnala — Ramdas, Baba Bakala — Beas, Lopoke — Raja Sansi, Amritsar-II — Attari."
+    },
+    "hi": {
+      "stem": "अमृतसर ज़िले में किस तहसील के साथ उसकी सही उप-तहसील दी गई है?",
+      "options": [
+        "लोपोके — अटारी",
+        "बाबा बकाला — राजासांसी",
+        "अमृतसर-II — रामदास",
+        "अजनाला — रामदास"
+      ],
+      "explanation": "सही जोड़ियाँ हैं अजनाला — रामदास, बाबा बकाला — ब्यास, लोपोके — राजासांसी, अमृतसर-II — अटारी।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਜ਼ਿਲ੍ਹੇ ਦੀ ਕਿਹੜੀ ਤਹਿਸੀਲ ਨਾਲ ਉਸ ਦੀ ਸਹੀ ਉਪ-ਤਹਿਸੀਲ ਦਿੱਤੀ ਗਈ ਹੈ?",
+      "options": [
+        "ਲੋਪੋਕੇ — ਅਟਾਰੀ",
+        "ਬਾਬਾ ਬਕਾਲਾ — ਰਾਜਾਸਾਂਸੀ",
+        "ਅੰਮ੍ਰਿਤਸਰ-II — ਰਾਮਦਾਸ",
+        "ਅਜਨਾਲਾ — ਰਾਮਦਾਸ"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਅਜਨਾਲਾ — ਰਾਮਦਾਸ, ਬਾਬਾ ਬਕਾਲਾ — ਬਿਆਸ, ਲੋਪੋਕੇ — ਰਾਜਾਸਾਂਸੀ, ਅੰਮ੍ਰਿਤਸਰ-II — ਅਟਾਰੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 213,
+    "ql": 11,
+    "difficulty": "Hard",
+    "sources": [
+      "ld2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which tehsil–sub-tehsil pair is incorrect for Ludhiana district?",
+      "options": [
+        "Ludhiana West — Mullanpur Dakha",
+        "Samrala — Machhiwara",
+        "Payal — Machhiwara",
+        "Ludhiana East — Dehlon"
+      ],
+      "explanation": "Payal has Maloud as its sub-tehsil. Machhiwara comes under Samrala, so pairing it with Payal is incorrect."
+    },
+    "hi": {
+      "stem": "लुधियाना ज़िले में तहसील और उप-तहसील की कौन-सी जोड़ी गलत है?",
+      "options": [
+        "लुधियाना पश्चिम — मुल्लांपुर दाखा",
+        "समराला — माछीवाड़ा",
+        "पायल — माछीवाड़ा",
+        "लुधियाना पूर्व — डेहलों"
+      ],
+      "explanation": "पायल की उप-तहसील मलौद है। माछीवाड़ा, समराला के अधीन है, इसलिए उसे पायल के साथ रखना गलत है।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਤਹਿਸੀਲ ਤੇ ਉਪ-ਤਹਿਸੀਲ ਦੀ ਕਿਹੜੀ ਜੋੜੀ ਗ਼ਲਤ ਹੈ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ ਪੱਛਮੀ — ਮੁੱਲਾਂਪੁਰ ਦਾਖਾ",
+        "ਸਮਰਾਲਾ — ਮਾਛੀਵਾੜਾ",
+        "ਪਾਇਲ — ਮਾਛੀਵਾੜਾ",
+        "ਲੁਧਿਆਣਾ ਪੂਰਬੀ — ਡੇਹਲੋਂ"
+      ],
+      "explanation": "ਪਾਇਲ ਦੀ ਉਪ-ਤਹਿਸੀਲ ਮਲੌਦ ਹੈ। ਮਾਛੀਵਾੜਾ, ਸਮਰਾਲਾ ਅਧੀਨ ਹੈ, ਇਸ ਲਈ ਇਸ ਨੂੰ ਪਾਇਲ ਨਾਲ ਜੋੜਨਾ ਗ਼ਲਤ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 214,
+    "ql": 11,
+    "difficulty": "Medium",
+    "sources": [
+      "ma2",
+      "rp",
+      "fg2",
+      "sa2"
+    ],
+    "aliases": [
+      "214"
+    ],
+    "en": {
+      "stem": "Which place is correctly paired with its district?",
+      "options": [
+        "Zirakpur — Mansa",
+        "Bhikhi — Mansa",
+        "Mandi Gobindgarh — Sahibzada Ajit Singh Nagar",
+        "Nurpur Bedi — Fatehgarh Sahib"
+      ],
+      "explanation": "The correct matches are Bhikhi — Mansa, Nurpur Bedi — Rupnagar, Mandi Gobindgarh — Fatehgarh Sahib, Zirakpur — Sahibzada Ajit Singh Nagar."
+    },
+    "hi": {
+      "stem": "किस स्थान के साथ उसका सही ज़िला दिया गया है?",
+      "options": [
+        "ज़ीरकपुर — मानसा",
+        "भीखी — मानसा",
+        "मंडी गोबिंदगढ़ — साहिबज़ादा अजीत सिंह नगर",
+        "नूरपुर बेदी — फ़तेहगढ़ साहिब"
+      ],
+      "explanation": "सही जोड़ियाँ हैं भीखी — मानसा, नूरपुर बेदी — रूपनगर, मंडी गोबिंदगढ़ — फ़तेहगढ़ साहिब, ज़ीरकपुर — साहिबज़ादा अजीत सिंह नगर।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਥਾਂ ਨਾਲ ਉਸ ਦਾ ਸਹੀ ਜ਼ਿਲ੍ਹਾ ਦਿੱਤਾ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਜ਼ੀਰਕਪੁਰ — ਮਾਨਸਾ",
+        "ਭੀਖੀ — ਮਾਨਸਾ",
+        "ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ — ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ",
+        "ਨੂਰਪੁਰ ਬੇਦੀ — ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਭੀਖੀ — ਮਾਨਸਾ, ਨੂਰਪੁਰ ਬੇਦੀ — ਰੂਪਨਗਰ, ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ — ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ, ਜ਼ੀਰਕਪੁਰ — ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 215,
+    "ql": 11,
+    "difficulty": "Hard",
+    "sources": [
+      "j2",
+      "mo2",
+      "tk",
+      "bt"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which tehsil has been placed in the wrong district?",
+      "options": [
+        "Phillaur — Moga",
+        "Dharamkot — Moga",
+        "Maur — Bathinda",
+        "Khadoor Sahib — Tarn Taran"
+      ],
+      "explanation": "Phillaur is a tehsil of Jalandhar district. Dharamkot is the tehsil in Moga district among the choices."
+    },
+    "hi": {
+      "stem": "कौन-सी तहसील गलत ज़िले के साथ दी गई है?",
+      "options": [
+        "फिल्लौर — मोगा",
+        "धर्मकोट — मोगा",
+        "मौड़ — बठिंडा",
+        "खडूर साहिब — तरनतारन"
+      ],
+      "explanation": "फिल्लौर, जालंधर ज़िले की तहसील है। दिए गए विकल्पों में धर्मकोट, मोगा ज़िले की तहसील है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਤਹਿਸੀਲ ਗ਼ਲਤ ਜ਼ਿਲ੍ਹੇ ਨਾਲ ਦਿੱਤੀ ਗਈ ਹੈ?",
+      "options": [
+        "ਫਿਲੌਰ — ਮੋਗਾ",
+        "ਧਰਮਕੋਟ — ਮੋਗਾ",
+        "ਮੌੜ — ਬਠਿੰਡਾ",
+        "ਖਡੂਰ ਸਾਹਿਬ — ਤਰਨ ਤਾਰਨ"
+      ],
+      "explanation": "ਫਿਲੌਰ, ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਦੀ ਤਹਿਸੀਲ ਹੈ। ਦਿੱਤੀਆਂ ਤਹਿਸੀਲਾਂ ਵਿੱਚੋਂ ਧਰਮਕੋਟ, ਮੋਗਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 216,
+    "ql": 11,
+    "difficulty": "Medium",
+    "sources": [
+      "pat",
+      "h",
+      "fz2",
+      "rp"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which subdivision or tehsil is shown under the correct district?",
+      "options": [
+        "Nangal — Patiala",
+        "Abohar — Rupnagar",
+        "Mukerian — Fazilka",
+        "Patran — Patiala"
+      ],
+      "explanation": "The correct matches are Patran — Patiala, Mukerian — Hoshiarpur, Abohar — Fazilka, Nangal — Rupnagar."
+    },
+    "hi": {
+      "stem": "किस उपमंडल या तहसील के साथ सही ज़िला दिया गया है?",
+      "options": [
+        "नंगल — पटियाला",
+        "अबोहर — रूपनगर",
+        "मुकेरियाँ — फ़ाज़िल्का",
+        "पातड़ां — पटियाला"
+      ],
+      "explanation": "सही जोड़ियाँ हैं पातड़ां — पटियाला, मुकेरियाँ — होशियारपुर, अबोहर — फ़ाज़िल्का, नंगल — रूपनगर।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਸਬ-ਡਿਵੀਜ਼ਨ ਜਾਂ ਤਹਿਸੀਲ ਨਾਲ ਸਹੀ ਜ਼ਿਲ੍ਹਾ ਦਿੱਤਾ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਨੰਗਲ — ਪਟਿਆਲਾ",
+        "ਅਬੋਹਰ — ਰੂਪਨਗਰ",
+        "ਮੁਕੇਰੀਆਂ — ਫ਼ਾਜ਼ਿਲਕਾ",
+        "ਪਾਤੜਾਂ — ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਪਾਤੜਾਂ — ਪਟਿਆਲਾ, ਮੁਕੇਰੀਆਂ — ਹੁਸ਼ਿਆਰਪੁਰ, ਅਬੋਹਰ — ਫ਼ਾਜ਼ਿਲਕਾ, ਨੰਗਲ — ਰੂਪਨਗਰ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 217,
+    "ql": 11,
+    "difficulty": "Medium",
+    "sources": [
+      "pa",
+      "ta",
+      "ma",
+      "fa"
+    ],
+    "aliases": [
+      "021",
+      "029"
+    ],
+    "en": {
+      "stem": "Which new district is correctly matched with the district from which it was separated?",
+      "options": [
+        "Mansa — Ferozepur",
+        "Tarn Taran — Bathinda",
+        "Pathankot — Gurdaspur",
+        "Fazilka — Gurdaspur"
+      ],
+      "explanation": "The correct matches are Pathankot — Gurdaspur, Tarn Taran — Amritsar, Mansa — Bathinda, Fazilka — Ferozepur."
+    },
+    "hi": {
+      "stem": "किस नए ज़िले के साथ वह ज़िला सही दिया गया है जिससे इसे अलग किया गया था?",
+      "options": [
+        "मानसा — फ़िरोज़पुर",
+        "तरनतारन — बठिंडा",
+        "पठानकोट — गुरदासपुर",
+        "फ़ाज़िल्का — गुरदासपुर"
+      ],
+      "explanation": "सही जोड़ियाँ हैं पठानकोट — गुरदासपुर, तरनतारन — अमृतसर, मानसा — बठिंडा, फ़ाज़िल्का — फ़िरोज़पुर।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਨਵੇਂ ਜ਼ਿਲ੍ਹੇ ਨਾਲ ਉਹ ਜ਼ਿਲ੍ਹਾ ਸਹੀ ਦਿੱਤਾ ਗਿਆ ਹੈ ਜਿਸ ਤੋਂ ਇਸ ਨੂੰ ਵੱਖ ਕੀਤਾ ਗਿਆ ਸੀ?",
+      "options": [
+        "ਮਾਨਸਾ — ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਤਰਨ ਤਾਰਨ — ਬਠਿੰਡਾ",
+        "ਪਠਾਨਕੋਟ — ਗੁਰਦਾਸਪੁਰ",
+        "ਫ਼ਾਜ਼ਿਲਕਾ — ਗੁਰਦਾਸਪੁਰ"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਪਠਾਨਕੋਟ — ਗੁਰਦਾਸਪੁਰ, ਤਰਨ ਤਾਰਨ — ਅੰਮ੍ਰਿਤਸਰ, ਮਾਨਸਾ — ਬਠਿੰਡਾ, ਫ਼ਾਜ਼ਿਲਕਾ — ਫ਼ਿਰੋਜ਼ਪੁਰ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 218,
+    "ql": 11,
+    "difficulty": "Hard",
+    "sources": [
+      "fg",
+      "sa",
+      "mo",
+      "fr2"
+    ],
+    "aliases": [
+      "GAP-712"
+    ],
+    "en": {
+      "stem": "Which district has been assigned an incorrect year of formation?",
+      "options": [
+        "Sahibzada Ajit Singh Nagar — 2006",
+        "Fatehgarh Sahib — 2006",
+        "Faridkot — 1972",
+        "Moga — 1995"
+      ],
+      "explanation": "Fatehgarh Sahib became a district on 13 April 1992. The year 2006 applies to Sahibzada Ajit Singh Nagar, formed on 14 April 2006."
+    },
+    "hi": {
+      "stem": "किस ज़िले का गठन वर्ष गलत दिया गया है?",
+      "options": [
+        "साहिबज़ादा अजीत सिंह नगर — 2006",
+        "फ़तेहगढ़ साहिब — 2006",
+        "फ़रीदकोट — 1972",
+        "मोगा — 1995"
+      ],
+      "explanation": "फ़तेहगढ़ साहिब 13 अप्रैल 1992 को ज़िला बना। वर्ष 2006 में साहिबज़ादा अजीत सिंह नगर बना था, जिसकी गठन तिथि 14 अप्रैल 2006 है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੇ ਬਣਨ ਦਾ ਸਾਲ ਗ਼ਲਤ ਦਿੱਤਾ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ — 2006",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ — 2006",
+        "ਫ਼ਰੀਦਕੋਟ — 1972",
+        "ਮੋਗਾ — 1995"
+      ],
+      "explanation": "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ 13 ਅਪ੍ਰੈਲ 1992 ਨੂੰ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ ਸੀ। 2006 ਵਿੱਚ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਬਣਿਆ ਸੀ ਜਿਸ ਦੇ ਬਣਨ ਦੀ ਤਾਰੀਖ਼ 14 ਅਪ੍ਰੈਲ 2006 ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 219,
+    "ql": 11,
+    "difficulty": "Medium",
+    "sources": [
+      "ta",
+      "sa",
+      "ba",
+      "mo"
+    ],
+    "aliases": [
+      "193"
+    ],
+    "en": {
+      "stem": "Which district is correctly paired with its date of formation?",
+      "options": [
+        "Tarn Taran — 16 June 2006",
+        "Barnala — 24 November 1995",
+        "Moga — 16 June 2006",
+        "Sahibzada Ajit Singh Nagar — 19 November 2006"
+      ],
+      "explanation": "The correct matches are Tarn Taran — 16 June 2006, Sahibzada Ajit Singh Nagar — 14 April 2006, Barnala — 19 November 2006, Moga — 24 November 1995."
+    },
+    "hi": {
+      "stem": "किस ज़िले के साथ उसके गठन की सही तारीख दी गई है?",
+      "options": [
+        "तरनतारन — 16 जून 2006",
+        "बरनाला — 24 नवंबर 1995",
+        "मोगा — 16 जून 2006",
+        "साहिबज़ादा अजीत सिंह नगर — 19 नवंबर 2006"
+      ],
+      "explanation": "सही जोड़ियाँ हैं तरनतारन — 16 जून 2006, साहिबज़ादा अजीत सिंह नगर — 14 अप्रैल 2006, बरनाला — 19 नवंबर 2006, मोगा — 24 नवंबर 1995।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੇ ਬਣਨ ਦੀ ਤਾਰੀਖ਼ ਸਹੀ ਦਿੱਤੀ ਗਈ ਹੈ?",
+      "options": [
+        "ਤਰਨ ਤਾਰਨ — 16 ਜੂਨ 2006",
+        "ਬਰਨਾਲਾ — 24 ਨਵੰਬਰ 1995",
+        "ਮੋਗਾ — 16 ਜੂਨ 2006",
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ — 19 ਨਵੰਬਰ 2006"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਤਰਨ ਤਾਰਨ — 16 ਜੂਨ 2006, ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ — 14 ਅਪ੍ਰੈਲ 2006, ਬਰਨਾਲਾ — 19 ਨਵੰਬਰ 2006, ਮੋਗਾ — 24 ਨਵੰਬਰ 1995।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 220,
+    "ql": 11,
+    "difficulty": "Medium",
+    "sources": [
+      "sa2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which pair consists of two sub-tehsils of Sahibzada Ajit Singh Nagar district?",
+      "options": [
+        "Kharar and Majri",
+        "Dera Bassi and Banur",
+        "Kharar and Dera Bassi",
+        "Banur and Zirakpur"
+      ],
+      "explanation": "Banur, Zirakpur and Majri are sub-tehsils. Kharar and Dera Bassi are tehsils."
+    },
+    "hi": {
+      "stem": "कौन-सी जोड़ी साहिबज़ादा अजीत सिंह नगर ज़िले की दो उप-तहसीलों की है?",
+      "options": [
+        "खरड़ और माजरी",
+        "डेरा बस्सी और बनूड़",
+        "खरड़ और डेरा बस्सी",
+        "बनूड़ और ज़ीरकपुर"
+      ],
+      "explanation": "बनूड़, ज़ीरकपुर और माजरी उप-तहसीलें हैं। खरड़ और डेरा बस्सी तहसीलें हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਜੋੜੀ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਦੋ ਉਪ-ਤਹਿਸੀਲਾਂ ਦੀ ਹੈ?",
+      "options": [
+        "ਖਰੜ ਤੇ ਮਾਜਰੀ",
+        "ਡੇਰਾਬੱਸੀ ਤੇ ਬਨੂੜ",
+        "ਖਰੜ ਤੇ ਡੇਰਾਬੱਸੀ",
+        "ਬਨੂੜ ਤੇ ਜ਼ੀਰਕਪੁਰ"
+      ],
+      "explanation": "ਬਨੂੜ, ਜ਼ੀਰਕਪੁਰ ਤੇ ਮਾਜਰੀ ਉਪ-ਤਹਿਸੀਲਾਂ ਹਨ। ਖਰੜ ਤੇ ਡੇਰਾਬੱਸੀ ਤਹਿਸੀਲਾਂ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 221,
+    "ql": 11,
+    "difficulty": "Medium",
+    "sources": [
+      "fg2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which two places have sub-tehsil status in Fatehgarh Sahib district?",
+      "options": [
+        "Amloh and Bassi Pathana",
+        "Khamano and Chanarhal Kalan",
+        "Mandi Gobindgarh and Chanarhal Kalan",
+        "Bassi Pathana and Mandi Gobindgarh"
+      ],
+      "explanation": "Mandi Gobindgarh and Chanarhal Kalan are the two sub-tehsils. Amloh, Bassi Pathana and Khamano are tehsils."
+    },
+    "hi": {
+      "stem": "फ़तेहगढ़ साहिब ज़िले में किन दो स्थानों को उप-तहसील का दर्जा प्राप्त है?",
+      "options": [
+        "अमलोह और बस्सी पठाना",
+        "खमाणों और चनारथल कलाँ",
+        "मंडी गोबिंदगढ़ और चनारथल कलाँ",
+        "बस्सी पठाना और मंडी गोबिंदगढ़"
+      ],
+      "explanation": "मंडी गोबिंदगढ़ और चनारथल कलाँ दोनों उप-तहसीलें हैं। अमलोह, बस्सी पठाना और खमाणों तहसीलें हैं।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਕਿਹੜੀਆਂ ਦੋ ਥਾਵਾਂ ਨੂੰ ਉਪ-ਤਹਿਸੀਲ ਦਾ ਦਰਜਾ ਮਿਲਿਆ ਹੋਇਆ ਹੈ?",
+      "options": [
+        "ਅਮਲੋਹ ਤੇ ਬੱਸੀ ਪਠਾਣਾਂ",
+        "ਖਮਾਣੋਂ ਤੇ ਚਨਾਰਥਲ ਕਲਾਂ",
+        "ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ ਤੇ ਚਨਾਰਥਲ ਕਲਾਂ",
+        "ਬੱਸੀ ਪਠਾਣਾਂ ਤੇ ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ"
+      ],
+      "explanation": "ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ ਤੇ ਚਨਾਰਥਲ ਕਲਾਂ ਦੋਵੇਂ ਉਪ-ਤਹਿਸੀਲਾਂ ਹਨ। ਅਮਲੋਹ, ਬੱਸੀ ਪਠਾਣਾਂ ਤੇ ਖਮਾਣੋਂ ਤਹਿਸੀਲਾਂ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 240,
+    "ql": 12,
+    "difficulty": "Medium",
+    "sources": [
+      "pat",
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which district administers both Nabha and Dudhan Sadhan?",
+      "options": [
+        "Sangrur",
+        "Patiala",
+        "Barnala",
+        "Fatehgarh Sahib"
+      ],
+      "explanation": "Nabha and Dudhan Sadhan are both in Patiala district. Samana is another subdivision of the district."
+    },
+    "hi": {
+      "stem": "नाभा और दूधन साधां दोनों किस ज़िले के अधीन हैं?",
+      "options": [
+        "संगरूर",
+        "पटियाला",
+        "बरनाला",
+        "फ़तेहगढ़ साहिब"
+      ],
+      "explanation": "नाभा और दूधन साधां दोनों पटियाला ज़िले में हैं। समाना भी इसी ज़िले का एक उपमंडल है।"
+    },
+    "pa": {
+      "stem": "ਨਾਭਾ ਤੇ ਦੂਧਨ ਸਾਧਾਂ ਦੋਵੇਂ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੇ ਅਧੀਨ ਹਨ?",
+      "options": [
+        "ਸੰਗਰੂਰ",
+        "ਪਟਿਆਲਾ",
+        "ਬਰਨਾਲਾ",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਨਾਭਾ ਤੇ ਦੂਧਨ ਸਾਧਾਂ ਦੋਵੇਂ ਪਟਿਆਲਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ। ਸਮਾਣਾ ਵੀ ਇਸੇ ਜ਼ਿਲ੍ਹੇ ਦੀ ਸਬ-ਡਿਵੀਜ਼ਨ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 241,
+    "ql": 12,
+    "difficulty": "Hard",
+    "sources": [
+      "mo2",
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "A district has its headquarters in Ferozepur division and includes Baghapurana and Nihal Singh Wala. Which district is it?",
+      "options": [
+        "Faridkot",
+        "Sri Muktsar Sahib",
+        "Ferozepur",
+        "Moga"
+      ],
+      "explanation": "Baghapurana, Nihal Singh Wala and Dharamkot are tehsils of Moga district in Ferozepur division."
+    },
+    "hi": {
+      "stem": "एक ज़िला फ़िरोज़पुर मंडल में है। इसमें बाघापुराना और निहाल सिंह वाला शामिल हैं। यह कौन-सा ज़िला है?",
+      "options": [
+        "फ़रीदकोट",
+        "श्री मुक्तसर साहिब",
+        "फ़िरोज़पुर",
+        "मोगा"
+      ],
+      "explanation": "बाघापुराना, निहाल सिंह वाला और धर्मकोट, फ़िरोज़पुर मंडल के मोगा ज़िले की तहसीलें हैं।"
+    },
+    "pa": {
+      "stem": "ਇੱਕ ਜ਼ਿਲ੍ਹਾ ਫ਼ਿਰੋਜ਼ਪੁਰ ਮੰਡਲ ਵਿੱਚ ਹੈ। ਇਸ ਵਿੱਚ ਬਾਘਾਪੁਰਾਣਾ ਤੇ ਨਿਹਾਲ ਸਿੰਘ ਵਾਲਾ ਸ਼ਾਮਲ ਹਨ। ਇਹ ਕਿਹੜਾ ਜ਼ਿਲ੍ਹਾ ਹੈ?",
+      "options": [
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਮੋਗਾ"
+      ],
+      "explanation": "ਬਾਘਾਪੁਰਾਣਾ, ਨਿਹਾਲ ਸਿੰਘ ਵਾਲਾ ਤੇ ਧਰਮਕੋਟ, ਫ਼ਿਰੋਜ਼ਪੁਰ ਮੰਡਲ ਦੇ ਮੋਗਾ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਤਹਿਸੀਲਾਂ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 242,
+    "ql": 12,
+    "difficulty": "Medium",
+    "sources": [
+      "j2",
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which district has separate tehsils at Nakodar and Shahkot?",
+      "options": [
+        "Jalandhar",
+        "Gurdaspur",
+        "Kapurthala",
+        "Hoshiarpur"
+      ],
+      "explanation": "Nakodar, Shahkot and Phillaur are tehsils of Jalandhar district in Jalandhar division."
+    },
+    "hi": {
+      "stem": "किस ज़िले में नकोदर और शाहकोट अलग-अलग तहसीलें हैं?",
+      "options": [
+        "जालंधर",
+        "गुरदासपुर",
+        "कपूरथला",
+        "होशियारपुर"
+      ],
+      "explanation": "नकोदर, शाहकोट और फिल्लौर, जालंधर मंडल के जालंधर ज़िले की तहसीलें हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਨਕੋਦਰ ਤੇ ਸ਼ਾਹਕੋਟ ਵੱਖ-ਵੱਖ ਤਹਿਸੀਲਾਂ ਹਨ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਕਪੂਰਥਲਾ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ"
+      ],
+      "explanation": "ਨਕੋਦਰ, ਸ਼ਾਹਕੋਟ ਤੇ ਫਿਲੌਰ, ਜਲੰਧਰ ਮੰਡਲ ਦੇ ਜਲੰਧਰ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਤਹਿਸੀਲਾਂ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 243,
+    "ql": 12,
+    "difficulty": "Hard",
+    "sources": [
+      "tk",
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "The district that includes Khadoor Sahib also administers Bhikhiwind. Which is its headquarters?",
+      "options": [
+        "Kapurthala",
+        "Amritsar",
+        "Tarn Taran",
+        "Ferozepur"
+      ],
+      "explanation": "Khadoor Sahib, Bhikhiwind and Patti are tehsils of Tarn Taran district in Jalandhar division."
+    },
+    "hi": {
+      "stem": "जिस ज़िले में खडूर साहिब और भिखीविंड दोनों हैं, उसका मुख्यालय कहाँ है?",
+      "options": [
+        "कपूरथला",
+        "अमृतसर",
+        "तरनतारन",
+        "फ़िरोज़पुर"
+      ],
+      "explanation": "खडूर साहिब, भिखीविंड और पट्टी, जालंधर मंडल के तरनतारन ज़िले की तहसीलें हैं।"
+    },
+    "pa": {
+      "stem": "ਜਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਖਡੂਰ ਸਾਹਿਬ ਤੇ ਭਿੱਖੀਵਿੰਡ ਦੋਵੇਂ ਹਨ, ਉਸ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਕਿੱਥੇ ਹੈ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਤਰਨ ਤਾਰਨ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ"
+      ],
+      "explanation": "ਖਡੂਰ ਸਾਹਿਬ, ਭਿੱਖੀਵਿੰਡ ਤੇ ਪੱਟੀ, ਜਲੰਧਰ ਮੰਡਲ ਦੇ ਤਰਨ ਤਾਰਨ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਤਹਿਸੀਲਾਂ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 244,
+    "ql": 12,
+    "difficulty": "Medium",
+    "sources": [
+      "fg2",
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which district administers both Bassi Pathana and Khamano?",
+      "options": [
+        "Sahibzada Ajit Singh Nagar",
+        "Fatehgarh Sahib",
+        "Rupnagar",
+        "Patiala"
+      ],
+      "explanation": "Bassi Pathana, Khamano and Amloh are tehsils of Fatehgarh Sahib district in Patiala division."
+    },
+    "hi": {
+      "stem": "बस्सी पठाना और खमाणों दोनों किस ज़िले के अधीन हैं?",
+      "options": [
+        "साहिबज़ादा अजीत सिंह नगर",
+        "फ़तेहगढ़ साहिब",
+        "रूपनगर",
+        "पटियाला"
+      ],
+      "explanation": "बस्सी पठाना, खमाणों और अमलोह, पटियाला मंडल के फ़तेहगढ़ साहिब ज़िले की तहसीलें हैं।"
+    },
+    "pa": {
+      "stem": "ਬੱਸੀ ਪਠਾਣਾਂ ਤੇ ਖਮਾਣੋਂ ਦੋਵੇਂ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੇ ਅਧੀਨ ਹਨ?",
+      "options": [
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਰੂਪਨਗਰ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਬੱਸੀ ਪਠਾਣਾਂ, ਖਮਾਣੋਂ ਤੇ ਅਮਲੋਹ, ਪਟਿਆਲਾ ਮੰਡਲ ਦੇ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਤਹਿਸੀਲਾਂ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 245,
+    "ql": 12,
+    "difficulty": "Hard",
+    "sources": [
+      "rp",
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which district has separate tehsils at Nangal and Morinda?",
+      "options": [
+        "Sahibzada Ajit Singh Nagar",
+        "Hoshiarpur",
+        "Rupnagar",
+        "Shaheed Bhagat Singh Nagar"
+      ],
+      "explanation": "Nangal, Morinda and Sri Chamkaur Sahib are tehsils of Rupnagar district in Rupnagar division."
+    },
+    "hi": {
+      "stem": "नंगल और मोरिंडा किस ज़िले की अलग-अलग तहसीलें हैं?",
+      "options": [
+        "साहिबज़ादा अजीत सिंह नगर",
+        "होशियारपुर",
+        "रूपनगर",
+        "शहीद भगत सिंह नगर"
+      ],
+      "explanation": "नंगल, मोरिंडा और श्री चमकौर साहिब, रूपनगर मंडल के रूपनगर ज़िले की तहसीलें हैं।"
+    },
+    "pa": {
+      "stem": "ਨੰਗਲ ਤੇ ਮੋਰਿੰਡਾ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਵੱਖ-ਵੱਖ ਤਹਿਸੀਲਾਂ ਹਨ?",
+      "options": [
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ",
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਰੂਪਨਗਰ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ"
+      ],
+      "explanation": "ਨੰਗਲ, ਮੋਰਿੰਡਾ ਤੇ ਸ੍ਰੀ ਚਮਕੌਰ ਸਾਹਿਬ, ਰੂਪਨਗਰ ਮੰਡਲ ਦੇ ਰੂਪਨਗਰ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਤਹਿਸੀਲਾਂ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 246,
+    "ql": 12,
+    "difficulty": "Medium",
+    "sources": [
+      "bt",
+      "div"
+    ],
+    "aliases": [
+      "GAP-1026"
+    ],
+    "en": {
+      "stem": "Which district has separate tehsils at Rampura Phul and Maur?",
+      "options": [
+        "Faridkot",
+        "Mansa",
+        "Sri Muktsar Sahib",
+        "Bathinda"
+      ],
+      "explanation": "Rampura Phul, Maur and Talwandi Sabo are tehsils of Bathinda district in Faridkot division."
+    },
+    "hi": {
+      "stem": "किस ज़िले में रामपुरा फूल और मौड़ अलग-अलग तहसीलें हैं?",
+      "options": [
+        "फ़रीदकोट",
+        "मानसा",
+        "श्री मुक्तसर साहिब",
+        "बठिंडा"
+      ],
+      "explanation": "रामपुरा फूल, मौड़ और तलवंडी साबो, फ़रीदकोट मंडल के बठिंडा ज़िले की तहसीलें हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਰਾਮਪੁਰਾ ਫੂਲ ਤੇ ਮੌੜ ਵੱਖ-ਵੱਖ ਤਹਿਸੀਲਾਂ ਹਨ?",
+      "options": [
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਮਾਨਸਾ",
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+        "ਬਠਿੰਡਾ"
+      ],
+      "explanation": "ਰਾਮਪੁਰਾ ਫੂਲ, ਮੌੜ ਤੇ ਤਲਵੰਡੀ ਸਾਬੋ, ਫ਼ਰੀਦਕੋਟ ਮੰਡਲ ਦੇ ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਤਹਿਸੀਲਾਂ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 247,
+    "ql": 12,
+    "difficulty": "Hard",
+    "sources": [
+      "h",
+      "div"
+    ],
+    "aliases": [
+      "GAP-1032"
+    ],
+    "en": {
+      "stem": "Which district has both Dasuya and Garhshankar as tehsils?",
+      "options": [
+        "Hoshiarpur",
+        "Gurdaspur",
+        "Shaheed Bhagat Singh Nagar",
+        "Jalandhar"
+      ],
+      "explanation": "Mukerian, Garhshankar and Dasuya are tehsils of Hoshiarpur district in Jalandhar division."
+    },
+    "hi": {
+      "stem": "दसूहा और गढ़शंकर दोनों किस ज़िले की तहसीलें हैं?",
+      "options": [
+        "होशियारपुर",
+        "गुरदासपुर",
+        "शहीद भगत सिंह नगर",
+        "जालंधर"
+      ],
+      "explanation": "मुकेरियाँ, गढ़शंकर और दसूहा, जालंधर मंडल के होशियारपुर ज़िले की तहसीलें हैं।"
+    },
+    "pa": {
+      "stem": "ਦਸੂਹਾ ਤੇ ਗੜ੍ਹਸ਼ੰਕਰ ਦੋਵੇਂ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਤਹਿਸੀਲਾਂ ਹਨ?",
+      "options": [
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ",
+        "ਜਲੰਧਰ"
+      ],
+      "explanation": "ਮੁਕੇਰੀਆਂ, ਗੜ੍ਹਸ਼ੰਕਰ ਤੇ ਦਸੂਹਾ, ਜਲੰਧਰ ਮੰਡਲ ਦੇ ਹੁਸ਼ਿਆਰਪੁਰ ਜ਼ਿਲ੍ਹੇ ਦੀਆਂ ਤਹਿਸੀਲਾਂ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 248,
+    "ql": 12,
+    "difficulty": "Hard",
+    "sources": [
+      "rp"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which place in Rupnagar district is both a development block and a sub-tehsil?",
+      "options": [
+        "Nangal",
+        "Nurpur Bedi",
+        "Morinda",
+        "Sri Chamkaur Sahib"
+      ],
+      "explanation": "Nurpur Bedi is the district’s only sub-tehsil and one of its five blocks. Morinda and Nangal are tehsils."
+    },
+    "hi": {
+      "stem": "रूपनगर ज़िले में किस स्थान को विकास खंड और उप-तहसील दोनों का दर्जा प्राप्त है?",
+      "options": [
+        "नंगल",
+        "नूरपुर बेदी",
+        "मोरिंडा",
+        "श्री चमकौर साहिब"
+      ],
+      "explanation": "नूरपुर बेदी ज़िले की एकमात्र उप-तहसील और पाँच विकास खंडों में से एक है। मोरिंडा और नंगल तहसीलें हैं।"
+    },
+    "pa": {
+      "stem": "ਰੂਪਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਕਿਹੜੀ ਥਾਂ ਵਿਕਾਸ ਬਲਾਕ ਵੀ ਹੈ ਤੇ ਉਪ-ਤਹਿਸੀਲ ਵੀ?",
+      "options": [
+        "ਨੰਗਲ",
+        "ਨੂਰਪੁਰ ਬੇਦੀ",
+        "ਮੋਰਿੰਡਾ",
+        "ਸ੍ਰੀ ਚਮਕੌਰ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਨੂਰਪੁਰ ਬੇਦੀ ਜ਼ਿਲ੍ਹੇ ਦੀ ਇਕਲੌਤੀ ਉਪ-ਤਹਿਸੀਲ ਤੇ ਪੰਜ ਬਲਾਕਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ। ਮੋਰਿੰਡਾ ਤੇ ਨੰਗਲ ਤਹਿਸੀਲਾਂ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 249,
+    "ql": 12,
+    "difficulty": "Hard",
+    "sources": [
+      "am"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which tehsil in Amritsar district administers both Beas and Tarsikka sub-tehsils?",
+      "options": [
+        "Lopoke",
+        "Amritsar-II",
+        "Ajnala",
+        "Baba Bakala"
+      ],
+      "explanation": "Both come under Baba Bakala. Ajnala has Ramdas and Lopoke has Raja Sansi as their respective sub-tehsils."
+    },
+    "hi": {
+      "stem": "अमृतसर ज़िले में ब्यास और तरसिक्का दोनों उप-तहसीलें किस तहसील के अधीन हैं?",
+      "options": [
+        "लोपोके",
+        "अमृतसर-II",
+        "अजनाला",
+        "बाबा बकाला"
+      ],
+      "explanation": "दोनों बाबा बकाला के अधीन हैं। अजनाला की उप-तहसील रामदास और लोपोके की राजासांसी है।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਬਿਆਸ ਤੇ ਤਰਸਿੱਕਾ ਦੋਵੇਂ ਉਪ-ਤਹਿਸੀਲਾਂ ਕਿਹੜੀ ਤਹਿਸੀਲ ਅਧੀਨ ਹਨ?",
+      "options": [
+        "ਲੋਪੋਕੇ",
+        "ਅੰਮ੍ਰਿਤਸਰ-II",
+        "ਅਜਨਾਲਾ",
+        "ਬਾਬਾ ਬਕਾਲਾ"
+      ],
+      "explanation": "ਦੋਵੇਂ ਬਾਬਾ ਬਕਾਲਾ ਅਧੀਨ ਹਨ। ਅਜਨਾਲਾ ਦੀ ਉਪ-ਤਹਿਸੀਲ ਰਾਮਦਾਸ ਹੈ ਤੇ ਲੋਪੋਕੇ ਦੀ ਰਾਜਾਸਾਂਸੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 250,
+    "ql": 12,
+    "difficulty": "Hard",
+    "sources": [
+      "ld2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which tehsil includes both Dehlon and Koom Kalan as sub-tehsils?",
+      "options": [
+        "Ludhiana East",
+        "Payal",
+        "Samrala",
+        "Ludhiana West"
+      ],
+      "explanation": "Dehlon and Koom Kalan fall under Ludhiana East. Mullanpur Dakha falls under Ludhiana West."
+    },
+    "hi": {
+      "stem": "डेहलों और कूम कलाँ किस तहसील की उप-तहसीलें हैं?",
+      "options": [
+        "लुधियाना पूर्व",
+        "पायल",
+        "समराला",
+        "लुधियाना पश्चिम"
+      ],
+      "explanation": "डेहलों और कूम कलाँ, लुधियाना पूर्व के अधीन हैं। मुल्लांपुर दाखा, लुधियाना पश्चिम के अधीन है।"
+    },
+    "pa": {
+      "stem": "ਡੇਹਲੋਂ ਤੇ ਕੂੰਮ ਕਲਾਂ ਕਿਹੜੀ ਤਹਿਸੀਲ ਦੀਆਂ ਉਪ-ਤਹਿਸੀਲਾਂ ਹਨ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ ਪੂਰਬੀ",
+        "ਪਾਇਲ",
+        "ਸਮਰਾਲਾ",
+        "ਲੁਧਿਆਣਾ ਪੱਛਮੀ"
+      ],
+      "explanation": "ਡੇਹਲੋਂ ਤੇ ਕੂੰਮ ਕਲਾਂ, ਲੁਧਿਆਣਾ ਪੂਰਬੀ ਅਧੀਨ ਹਨ। ਮੁੱਲਾਂਪੁਰ ਦਾਖਾ, ਲੁਧਿਆਣਾ ਪੱਛਮੀ ਅਧੀਨ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 251,
+    "ql": 12,
+    "difficulty": "Medium",
+    "sources": [
+      "ma2"
+    ],
+    "aliases": [
+      "214"
+    ],
+    "en": {
+      "stem": "Which tehsil includes a block of its own name as well as Bhikhi block?",
+      "options": [
+        "Bathinda",
+        "Sardulgarh",
+        "Mansa",
+        "Budhlada"
+      ],
+      "explanation": "Mansa tehsil has two blocks, Mansa and Bhikhi. Budhlada is a separate tehsil in the same district."
+    },
+    "hi": {
+      "stem": "किस तहसील में अपने नाम के विकास खंड के साथ भीखी विकास खंड भी है?",
+      "options": [
+        "बठिंडा",
+        "सरदूलगढ़",
+        "मानसा",
+        "बुढलाडा"
+      ],
+      "explanation": "मानसा तहसील के दो विकास खंड मानसा और भीखी हैं। बुढलाडा इसी ज़िले की अलग तहसील है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਤਹਿਸੀਲ ਵਿੱਚ ਆਪਣੇ ਨਾਂ ਦੇ ਬਲਾਕ ਦੇ ਨਾਲ ਭੀਖੀ ਬਲਾਕ ਵੀ ਹੈ?",
+      "options": [
+        "ਬਠਿੰਡਾ",
+        "ਸਰਦੂਲਗੜ੍ਹ",
+        "ਮਾਨਸਾ",
+        "ਬੁਢਲਾਡਾ"
+      ],
+      "explanation": "ਮਾਨਸਾ ਤਹਿਸੀਲ ਦੇ ਦੋ ਬਲਾਕ ਮਾਨਸਾ ਤੇ ਭੀਖੀ ਹਨ। ਬੁਢਲਾਡਾ ਇਸੇ ਜ਼ਿਲ੍ਹੇ ਦੀ ਵੱਖਰੀ ਤਹਿਸੀਲ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 252,
+    "ql": 12,
+    "difficulty": "Hard",
+    "sources": [
+      "ta"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which district formed in 2006 has Kapurthala to its east and Pakistan to its west?",
+      "options": [
+        "Amritsar",
+        "Tarn Taran",
+        "Gurdaspur",
+        "Fazilka"
+      ],
+      "explanation": "Tarn Taran was formed in June 2006. It borders Kapurthala to the east and also shares the international border in the west."
+    },
+    "hi": {
+      "stem": "2006 में बने किस ज़िले के पूर्व में कपूरथला और पश्चिम में पाकिस्तान है?",
+      "options": [
+        "अमृतसर",
+        "तरनतारन",
+        "गुरदासपुर",
+        "फ़ाज़िल्का"
+      ],
+      "explanation": "जून 2006 में बने तरनतारन की पूर्वी सीमा कपूरथला से और पश्चिमी सीमा पाकिस्तान से लगती है।"
+    },
+    "pa": {
+      "stem": "2006 ਵਿੱਚ ਬਣੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੇ ਪੂਰਬ ਵੱਲ ਕਪੂਰਥਲਾ ਤੇ ਪੱਛਮ ਵੱਲ ਪਾਕਿਸਤਾਨ ਹੈ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਤਰਨ ਤਾਰਨ",
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਫ਼ਾਜ਼ਿਲਕਾ"
+      ],
+      "explanation": "ਜੂਨ 2006 ਵਿੱਚ ਬਣੇ ਤਰਨ ਤਾਰਨ ਦੀ ਪੂਰਬੀ ਹੱਦ ਕਪੂਰਥਲਾ ਨਾਲ ਤੇ ਪੱਛਮੀ ਹੱਦ ਪਾਕਿਸਤਾਨ ਨਾਲ ਲੱਗਦੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 253,
+    "ql": 12,
+    "difficulty": "Hard",
+    "sources": [
+      "fa",
+      "fz2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which district includes Abohar tehsil and borders Sri Muktsar Sahib to the east?",
+      "options": [
+        "Ferozepur",
+        "Sri Muktsar Sahib",
+        "Fazilka",
+        "Bathinda"
+      ],
+      "explanation": "Abohar is a tehsil of Fazilka. Ferozepur lies to the north of this district and Sri Muktsar Sahib to its east."
+    },
+    "hi": {
+      "stem": "किस ज़िले में अबोहर तहसील है और उसकी पूर्वी सीमा श्री मुक्तसर साहिब से लगती है?",
+      "options": [
+        "फ़िरोज़पुर",
+        "श्री मुक्तसर साहिब",
+        "फ़ाज़िल्का",
+        "बठिंडा"
+      ],
+      "explanation": "अबोहर, फ़ाज़िल्का की तहसील है। इस ज़िले के उत्तर में फ़िरोज़पुर और पूर्व में श्री मुक्तसर साहिब है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਅਬੋਹਰ ਤਹਿਸੀਲ ਹੈ ਤੇ ਉਸ ਦੀ ਪੂਰਬੀ ਹੱਦ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਨਾਲ ਲੱਗਦੀ ਹੈ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+        "ਫ਼ਾਜ਼ਿਲਕਾ",
+        "ਬਠਿੰਡਾ"
+      ],
+      "explanation": "ਅਬੋਹਰ, ਫ਼ਾਜ਼ਿਲਕਾ ਦੀ ਤਹਿਸੀਲ ਹੈ। ਇਸ ਜ਼ਿਲ੍ਹੇ ਦੇ ਉੱਤਰ ਵੱਲ ਫ਼ਿਰੋਜ਼ਪੁਰ ਤੇ ਪੂਰਬ ਵੱਲ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 254,
+    "ql": 12,
+    "difficulty": "Medium",
+    "sources": [
+      "mal",
+      "div"
+    ],
+    "aliases": [
+      "040"
+    ],
+    "en": {
+      "stem": "Which district in Patiala division reports an area of 684 km² on its district portal?",
+      "options": [
+        "Malerkotla",
+        "Sangrur",
+        "Barnala",
+        "Fatehgarh Sahib"
+      ],
+      "explanation": "The Malerkotla district portal lists an area of 684 km². The figure refers to the district created in 2021, including its rural areas."
+    },
+    "hi": {
+      "stem": "पटियाला मंडल के किस ज़िले की आधिकारिक वेबसाइट पर उसका क्षेत्रफल 684 वर्ग किमी दिया गया है?",
+      "options": [
+        "मलेरकोटला",
+        "संगरूर",
+        "बरनाला",
+        "फ़तेहगढ़ साहिब"
+      ],
+      "explanation": "मलेरकोटला की ज़िला वेबसाइट पर 684 वर्ग किमी क्षेत्रफल दर्ज है। यह 2021 में बने पूरे ज़िले का क्षेत्रफल है, जिसमें ग्रामीण क्षेत्र भी शामिल हैं।"
+    },
+    "pa": {
+      "stem": "ਪਟਿਆਲਾ ਮੰਡਲ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਦੀ ਸਰਕਾਰੀ ਵੈੱਬਸਾਈਟ ਉੱਤੇ ਉਸ ਦਾ ਰਕਬਾ 684 ਵਰਗ ਕਿਲੋਮੀਟਰ ਦਿੱਤਾ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਮਾਲੇਰਕੋਟਲਾ",
+        "ਸੰਗਰੂਰ",
+        "ਬਰਨਾਲਾ",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਮਾਲੇਰਕੋਟਲਾ ਦੀ ਜ਼ਿਲ੍ਹਾ ਵੈੱਬਸਾਈਟ ਉੱਤੇ 684 ਵਰਗ ਕਿਲੋਮੀਟਰ ਰਕਬਾ ਦਰਜ ਹੈ। ਇਹ 2021 ਵਿੱਚ ਬਣੇ ਪੂਰੇ ਜ਼ਿਲ੍ਹੇ ਦਾ ਰਕਬਾ ਹੈ ਜਿਸ ਵਿੱਚ ਪੇਂਡੂ ਇਲਾਕੇ ਵੀ ਸ਼ਾਮਲ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 270,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "mo",
+      "ta",
+      "pa",
+      "mal"
+    ],
+    "aliases": [
+      "041"
+    ],
+    "en": {
+      "stem": "In what order did Tarn Taran, Pathankot, Moga and Malerkotla become districts, starting with the earliest?",
+      "options": [
+        "Tarn Taran → Pathankot → Malerkotla → Moga",
+        "Moga → Tarn Taran → Pathankot → Malerkotla",
+        "Moga → Pathankot → Tarn Taran → Malerkotla",
+        "Moga → Tarn Taran → Malerkotla → Pathankot"
+      ],
+      "explanation": "The formation dates in order are Moga (24 November 1995), Tarn Taran (16 June 2006), Pathankot (27 July 2011), Malerkotla (2 June 2021)."
+    },
+    "hi": {
+      "stem": "सबसे पहले बने ज़िले से शुरू करते हुए तरनतारन, पठानकोट, मोगा और मलेरकोटला के गठन का सही क्रम क्या है?",
+      "options": [
+        "तरनतारन → पठानकोट → मलेरकोटला → मोगा",
+        "मोगा → तरनतारन → पठानकोट → मलेरकोटला",
+        "मोगा → पठानकोट → तरनतारन → मलेरकोटला",
+        "मोगा → तरनतारन → मलेरकोटला → पठानकोट"
+      ],
+      "explanation": "गठन की तारीखों का क्रम है मोगा (24 नवंबर 1995), तरनतारन (16 जून 2006), पठानकोट (27 जुलाई 2011), मलेरकोटला (2 जून 2021)।"
+    },
+    "pa": {
+      "stem": "ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਬਣੇ ਜ਼ਿਲ੍ਹੇ ਤੋਂ ਸ਼ੁਰੂ ਕਰਦਿਆਂ ਤਰਨ ਤਾਰਨ, ਪਠਾਨਕੋਟ, ਮੋਗਾ ਤੇ ਮਾਲੇਰਕੋਟਲਾ ਦੇ ਬਣਨ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਤਰਨ ਤਾਰਨ → ਪਠਾਨਕੋਟ → ਮਾਲੇਰਕੋਟਲਾ → ਮੋਗਾ",
+        "ਮੋਗਾ → ਤਰਨ ਤਾਰਨ → ਪਠਾਨਕੋਟ → ਮਾਲੇਰਕੋਟਲਾ",
+        "ਮੋਗਾ → ਪਠਾਨਕੋਟ → ਤਰਨ ਤਾਰਨ → ਮਾਲੇਰਕੋਟਲਾ",
+        "ਮੋਗਾ → ਤਰਨ ਤਾਰਨ → ਮਾਲੇਰਕੋਟਲਾ → ਪਠਾਨਕੋਟ"
+      ],
+      "explanation": "ਜ਼ਿਲ੍ਹੇ ਬਣਨ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਦਾ ਕ੍ਰਮ ਹੈ ਮੋਗਾ (24 ਨਵੰਬਰ 1995), ਤਰਨ ਤਾਰਨ (16 ਜੂਨ 2006), ਪਠਾਨਕੋਟ (27 ਜੁਲਾਈ 2011), ਮਾਲੇਰਕੋਟਲਾ (2 ਜੂਨ 2021)।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 271,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "sa",
+      "ta",
+      "ba"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In what order did Tarn Taran, Barnala and Sahibzada Ajit Singh Nagar become districts, starting with the earliest?",
+      "options": [
+        "Tarn Taran → Sahibzada Ajit Singh Nagar → Barnala",
+        "Barnala → Sahibzada Ajit Singh Nagar → Tarn Taran",
+        "Sahibzada Ajit Singh Nagar → Barnala → Tarn Taran",
+        "Sahibzada Ajit Singh Nagar → Tarn Taran → Barnala"
+      ],
+      "explanation": "The formation dates in order are Sahibzada Ajit Singh Nagar (14 April 2006), Tarn Taran (16 June 2006), Barnala (19 November 2006)."
+    },
+    "hi": {
+      "stem": "सबसे पहले बने ज़िले से शुरू करते हुए तरनतारन, बरनाला और साहिबज़ादा अजीत सिंह नगर के गठन का सही क्रम क्या है?",
+      "options": [
+        "तरनतारन → साहिबज़ादा अजीत सिंह नगर → बरनाला",
+        "बरनाला → साहिबज़ादा अजीत सिंह नगर → तरनतारन",
+        "साहिबज़ादा अजीत सिंह नगर → बरनाला → तरनतारन",
+        "साहिबज़ादा अजीत सिंह नगर → तरनतारन → बरनाला"
+      ],
+      "explanation": "गठन की तारीखों का क्रम है साहिबज़ादा अजीत सिंह नगर (14 अप्रैल 2006), तरनतारन (16 जून 2006), बरनाला (19 नवंबर 2006)।"
+    },
+    "pa": {
+      "stem": "ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਬਣੇ ਜ਼ਿਲ੍ਹੇ ਤੋਂ ਸ਼ੁਰੂ ਕਰਦਿਆਂ ਤਰਨ ਤਾਰਨ, ਬਰਨਾਲਾ ਤੇ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਦੇ ਬਣਨ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਤਰਨ ਤਾਰਨ → ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ → ਬਰਨਾਲਾ",
+        "ਬਰਨਾਲਾ → ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ → ਤਰਨ ਤਾਰਨ",
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ → ਬਰਨਾਲਾ → ਤਰਨ ਤਾਰਨ",
+        "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ → ਤਰਨ ਤਾਰਨ → ਬਰਨਾਲਾ"
+      ],
+      "explanation": "ਜ਼ਿਲ੍ਹੇ ਬਣਨ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਦਾ ਕ੍ਰਮ ਹੈ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ (14 ਅਪ੍ਰੈਲ 2006), ਤਰਨ ਤਾਰਨ (16 ਜੂਨ 2006), ਬਰਨਾਲਾ (19 ਨਵੰਬਰ 2006)।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 272,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "ma",
+      "sb",
+      "mo"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In what order did Nawanshahr, Moga and Mansa become districts, starting with the earliest?",
+      "options": [
+        "Mansa → Nawanshahr → Moga",
+        "Nawanshahr → Mansa → Moga",
+        "Moga → Mansa → Nawanshahr",
+        "Mansa → Moga → Nawanshahr"
+      ],
+      "explanation": "The formation dates in order are Mansa (13 April 1992), Nawanshahr (7 November 1995), Moga (24 November 1995)."
+    },
+    "hi": {
+      "stem": "सबसे पहले बने ज़िले से शुरू करते हुए नवांशहर, मोगा और मानसा के गठन का सही क्रम क्या है?",
+      "options": [
+        "मानसा → नवांशहर → मोगा",
+        "नवांशहर → मानसा → मोगा",
+        "मोगा → मानसा → नवांशहर",
+        "मानसा → मोगा → नवांशहर"
+      ],
+      "explanation": "गठन की तारीखों का क्रम है मानसा (13 अप्रैल 1992), नवांशहर (7 नवंबर 1995), मोगा (24 नवंबर 1995)।"
+    },
+    "pa": {
+      "stem": "ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਬਣੇ ਜ਼ਿਲ੍ਹੇ ਤੋਂ ਸ਼ੁਰੂ ਕਰਦਿਆਂ ਨਵਾਂਸ਼ਹਿਰ, ਮੋਗਾ ਤੇ ਮਾਨਸਾ ਦੇ ਬਣਨ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਮਾਨਸਾ → ਨਵਾਂਸ਼ਹਿਰ → ਮੋਗਾ",
+        "ਨਵਾਂਸ਼ਹਿਰ → ਮਾਨਸਾ → ਮੋਗਾ",
+        "ਮੋਗਾ → ਮਾਨਸਾ → ਨਵਾਂਸ਼ਹਿਰ",
+        "ਮਾਨਸਾ → ਮੋਗਾ → ਨਵਾਂਸ਼ਹਿਰ"
+      ],
+      "explanation": "ਜ਼ਿਲ੍ਹੇ ਬਣਨ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਦਾ ਕ੍ਰਮ ਹੈ ਮਾਨਸਾ (13 ਅਪ੍ਰੈਲ 1992), ਨਵਾਂਸ਼ਹਿਰ (7 ਨਵੰਬਰ 1995), ਮੋਗਾ (24 ਨਵੰਬਰ 1995)।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 273,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "fr2",
+      "fg",
+      "ba",
+      "mal"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In what order did Fatehgarh Sahib, Barnala, Faridkot and Malerkotla become districts, starting with the earliest?",
+      "options": [
+        "Fatehgarh Sahib → Barnala → Malerkotla → Faridkot",
+        "Faridkot → Barnala → Fatehgarh Sahib → Malerkotla",
+        "Faridkot → Fatehgarh Sahib → Barnala → Malerkotla",
+        "Faridkot → Fatehgarh Sahib → Malerkotla → Barnala"
+      ],
+      "explanation": "The formation dates in order are Faridkot (7 August 1972), Fatehgarh Sahib (13 April 1992), Barnala (19 November 2006), Malerkotla (2 June 2021)."
+    },
+    "hi": {
+      "stem": "सबसे पहले बने ज़िले से शुरू करते हुए फ़तेहगढ़ साहिब, बरनाला, फ़रीदकोट और मलेरकोटला के गठन का सही क्रम क्या है?",
+      "options": [
+        "फ़तेहगढ़ साहिब → बरनाला → मलेरकोटला → फ़रीदकोट",
+        "फ़रीदकोट → बरनाला → फ़तेहगढ़ साहिब → मलेरकोटला",
+        "फ़रीदकोट → फ़तेहगढ़ साहिब → बरनाला → मलेरकोटला",
+        "फ़रीदकोट → फ़तेहगढ़ साहिब → मलेरकोटला → बरनाला"
+      ],
+      "explanation": "गठन की तारीखों का क्रम है फ़रीदकोट (7 अगस्त 1972), फ़तेहगढ़ साहिब (13 अप्रैल 1992), बरनाला (19 नवंबर 2006), मलेरकोटला (2 जून 2021)।"
+    },
+    "pa": {
+      "stem": "ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਬਣੇ ਜ਼ਿਲ੍ਹੇ ਤੋਂ ਸ਼ੁਰੂ ਕਰਦਿਆਂ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ, ਬਰਨਾਲਾ, ਫ਼ਰੀਦਕੋਟ ਤੇ ਮਾਲੇਰਕੋਟਲਾ ਦੇ ਬਣਨ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ → ਬਰਨਾਲਾ → ਮਾਲੇਰਕੋਟਲਾ → ਫ਼ਰੀਦਕੋਟ",
+        "ਫ਼ਰੀਦਕੋਟ → ਬਰਨਾਲਾ → ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ → ਮਾਲੇਰਕੋਟਲਾ",
+        "ਫ਼ਰੀਦਕੋਟ → ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ → ਬਰਨਾਲਾ → ਮਾਲੇਰਕੋਟਲਾ",
+        "ਫ਼ਰੀਦਕੋਟ → ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ → ਮਾਲੇਰਕੋਟਲਾ → ਬਰਨਾਲਾ"
+      ],
+      "explanation": "ਜ਼ਿਲ੍ਹੇ ਬਣਨ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਦਾ ਕ੍ਰਮ ਹੈ ਫ਼ਰੀਦਕੋਟ (7 ਅਗਸਤ 1972), ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ (13 ਅਪ੍ਰੈਲ 1992), ਬਰਨਾਲਾ (19 ਨਵੰਬਰ 2006), ਮਾਲੇਰਕੋਟਲਾ (2 ਜੂਨ 2021)।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 274,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "fr2",
+      "ma",
+      "mo"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which event occurred first in the administrative history of Punjab?",
+      "options": [
+        "Separation of Mansa from Bathinda",
+        "Creation of Faridkot district",
+        "Separation of Moga from Faridkot",
+        "Transfer of Bathinda district headquarters from Faridkot to Bathinda"
+      ],
+      "explanation": "The headquarters moved in 1953. Faridkot became a district in 1972, followed by Mansa in 1992 and Moga in 1995."
+    },
+    "hi": {
+      "stem": "पंजाब के प्रशासनिक इतिहास में कौन-सी घटना पहले हुई?",
+      "options": [
+        "मानसा का बठिंडा से अलग होना",
+        "फ़रीदकोट ज़िले का गठन",
+        "मोगा का फ़रीदकोट से अलग होना",
+        "बठिंडा ज़िले का मुख्यालय फ़रीदकोट से बठिंडा ले जाना"
+      ],
+      "explanation": "मुख्यालय 1953 में बदला गया। फ़रीदकोट 1972 में, मानसा 1992 में और मोगा 1995 में ज़िला बना।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਪ੍ਰਸ਼ਾਸਕੀ ਇਤਿਹਾਸ ਵਿੱਚ ਕਿਹੜੀ ਘਟਨਾ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਵਾਪਰੀ?",
+      "options": [
+        "ਮਾਨਸਾ ਦਾ ਬਠਿੰਡਾ ਤੋਂ ਵੱਖ ਹੋਣਾ",
+        "ਫ਼ਰੀਦਕੋਟ ਜ਼ਿਲ੍ਹੇ ਦਾ ਬਣਨਾ",
+        "ਮੋਗਾ ਦਾ ਫ਼ਰੀਦਕੋਟ ਤੋਂ ਵੱਖ ਹੋਣਾ",
+        "ਬਠਿੰਡਾ ਜ਼ਿਲ੍ਹੇ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਫ਼ਰੀਦਕੋਟ ਤੋਂ ਬਠਿੰਡਾ ਲਿਜਾਣਾ"
+      ],
+      "explanation": "ਮੁੱਖ ਦਫ਼ਤਰ 1953 ਵਿੱਚ ਤਬਦੀਲ ਹੋਇਆ। ਫ਼ਰੀਦਕੋਟ 1972 ਵਿੱਚ, ਮਾਨਸਾ 1992 ਵਿੱਚ ਤੇ ਮੋਗਾ 1995 ਵਿੱਚ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 275,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "fr2",
+      "ba",
+      "pa"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In what order did Barnala, Pathankot and Faridkot become districts, starting with the earliest?",
+      "options": [
+        "Pathankot → Faridkot → Barnala",
+        "Faridkot → Barnala → Pathankot",
+        "Barnala → Faridkot → Pathankot",
+        "Faridkot → Pathankot → Barnala"
+      ],
+      "explanation": "The formation dates in order are Faridkot (7 August 1972), Barnala (19 November 2006), Pathankot (27 July 2011)."
+    },
+    "hi": {
+      "stem": "सबसे पहले बने ज़िले से शुरू करते हुए बरनाला, पठानकोट और फ़रीदकोट के गठन का सही क्रम क्या है?",
+      "options": [
+        "पठानकोट → फ़रीदकोट → बरनाला",
+        "फ़रीदकोट → बरनाला → पठानकोट",
+        "बरनाला → फ़रीदकोट → पठानकोट",
+        "फ़रीदकोट → पठानकोट → बरनाला"
+      ],
+      "explanation": "गठन की तारीखों का क्रम है फ़रीदकोट (7 अगस्त 1972), बरनाला (19 नवंबर 2006), पठानकोट (27 जुलाई 2011)।"
+    },
+    "pa": {
+      "stem": "ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਬਣੇ ਜ਼ਿਲ੍ਹੇ ਤੋਂ ਸ਼ੁਰੂ ਕਰਦਿਆਂ ਬਰਨਾਲਾ, ਪਠਾਨਕੋਟ ਤੇ ਫ਼ਰੀਦਕੋਟ ਦੇ ਬਣਨ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਪਠਾਨਕੋਟ → ਫ਼ਰੀਦਕੋਟ → ਬਰਨਾਲਾ",
+        "ਫ਼ਰੀਦਕੋਟ → ਬਰਨਾਲਾ → ਪਠਾਨਕੋਟ",
+        "ਬਰਨਾਲਾ → ਫ਼ਰੀਦਕੋਟ → ਪਠਾਨਕੋਟ",
+        "ਫ਼ਰੀਦਕੋਟ → ਪਠਾਨਕੋਟ → ਬਰਨਾਲਾ"
+      ],
+      "explanation": "ਜ਼ਿਲ੍ਹੇ ਬਣਨ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਦਾ ਕ੍ਰਮ ਹੈ ਫ਼ਰੀਦਕੋਟ (7 ਅਗਸਤ 1972), ਬਰਨਾਲਾ (19 ਨਵੰਬਰ 2006), ਪਠਾਨਕੋਟ (27 ਜੁਲਾਈ 2011)।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 276,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each district with its division in 2022.\nA. Mansa\nB. Tarn Taran\nC. Malerkotla\nD. Shaheed Bhagat Singh Nagar\n\n1. Patiala\n2. Faridkot\n3. Rupnagar\n4. Jalandhar",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–1  B–3  C–2  D–4",
+        "A–4  B–1  C–3  D–2"
+      ],
+      "explanation": "The correct matches are Mansa — Faridkot, Tarn Taran — Jalandhar, Malerkotla — Patiala, Shaheed Bhagat Singh Nagar — Rupnagar."
+    },
+    "hi": {
+      "stem": "हर ज़िले का उसके 2022 के मंडल से मिलान कीजिए।\nA. मानसा\nB. तरनतारन\nC. मलेरकोटला\nD. शहीद भगत सिंह नगर\n\n1. पटियाला\n2. फ़रीदकोट\n3. रूपनगर\n4. जालंधर",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–1  B–3  C–2  D–4",
+        "A–4  B–1  C–3  D–2"
+      ],
+      "explanation": "सही जोड़ियाँ हैं मानसा — फ़रीदकोट, तरनतारन — जालंधर, मलेरकोटला — पटियाला, शहीद भगत सिंह नगर — रूपनगर।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਜ਼ਿਲ੍ਹੇ ਨੂੰ 2022 ਦੇ ਉਸ ਦੇ ਮੰਡਲ ਨਾਲ ਮਿਲਾਓ।\nA. ਮਾਨਸਾ\nB. ਤਰਨ ਤਾਰਨ\nC. ਮਾਲੇਰਕੋਟਲਾ\nD. ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ\n\n1. ਪਟਿਆਲਾ\n2. ਫ਼ਰੀਦਕੋਟ\n3. ਰੂਪਨਗਰ\n4. ਜਲੰਧਰ",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–1  B–3  C–2  D–4",
+        "A–4  B–1  C–3  D–2"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਮਾਨਸਾ — ਫ਼ਰੀਦਕੋਟ, ਤਰਨ ਤਾਰਨ — ਜਲੰਧਰ, ਮਾਲੇਰਕੋਟਲਾ — ਪਟਿਆਲਾ, ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ — ਰੂਪਨਗਰ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 277,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each division with its number of districts in 2022.\nA. Ferozepur\nB. Jalandhar\nC. Patiala\nD. Rupnagar\n\n1. 7\n2. 3\n3. 4\n4. 6",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–1  B–4  C–2  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–2  C–3  D–1"
+      ],
+      "explanation": "The correct matches are Ferozepur — 4, Jalandhar — 7, Patiala — 6, Rupnagar — 3."
+    },
+    "hi": {
+      "stem": "प्रत्येक मंडल का 2022 में उसके ज़िलों की संख्या से मिलान कीजिए।\nA. फ़िरोज़पुर\nB. जालंधर\nC. पटियाला\nD. रूपनगर\n\n1. 7\n2. 3\n3. 4\n4. 6",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–1  B–4  C–2  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–2  C–3  D–1"
+      ],
+      "explanation": "सही जोड़ियाँ हैं फ़िरोज़पुर — 4, जालंधर — 7, पटियाला — 6, रूपनगर — 3।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਮੰਡਲ ਨੂੰ 2022 ਵਿੱਚ ਉਸ ਦੇ ਜ਼ਿਲ੍ਹਿਆਂ ਦੀ ਗਿਣਤੀ ਨਾਲ ਮਿਲਾਓ।\nA. ਫ਼ਿਰੋਜ਼ਪੁਰ\nB. ਜਲੰਧਰ\nC. ਪਟਿਆਲਾ\nD. ਰੂਪਨਗਰ\n\n1. 7\n2. 3\n3. 4\n4. 6",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–1  B–4  C–2  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–4  B–2  C–3  D–1"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਫ਼ਿਰੋਜ਼ਪੁਰ — 4, ਜਲੰਧਰ — 7, ਪਟਿਆਲਾ — 6, ਰੂਪਨਗਰ — 3।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 278,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "am"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each Amritsar tehsil with its sub-tehsil.\nA. Amritsar-I\nB. Amritsar-II\nC. Ajnala\nD. Lopoke\n\n1. Attari\n2. Ramdas\n3. Raja Sansi\n4. Jandiala Guru",
+      "options": [
+        "A–2  B–3  C–4  D–1",
+        "A–4  B–1  C–2  D–3",
+        "A–1  B–2  C–3  D–4",
+        "A–3  B–2  C–1  D–4"
+      ],
+      "explanation": "The correct matches are Amritsar-I — Jandiala Guru, Amritsar-II — Attari, Ajnala — Ramdas, Lopoke — Raja Sansi."
+    },
+    "hi": {
+      "stem": "अमृतसर की प्रत्येक तहसील का उसकी उप-तहसील से मिलान कीजिए।\nA. अमृतसर-I\nB. अमृतसर-II\nC. अजनाला\nD. लोपोके\n\n1. अटारी\n2. रामदास\n3. राजासांसी\n4. जंडियाला गुरु",
+      "options": [
+        "A–2  B–3  C–4  D–1",
+        "A–4  B–1  C–2  D–3",
+        "A–1  B–2  C–3  D–4",
+        "A–3  B–2  C–1  D–4"
+      ],
+      "explanation": "सही जोड़ियाँ हैं अमृतसर-I — जंडियाला गुरु, अमृतसर-II — अटारी, अजनाला — रामदास, लोपोके — राजासांसी।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਹਰੇਕ ਤਹਿਸੀਲ ਨੂੰ ਉਸ ਦੀ ਉਪ-ਤਹਿਸੀਲ ਨਾਲ ਮਿਲਾਓ।\nA. ਅੰਮ੍ਰਿਤਸਰ-I\nB. ਅੰਮ੍ਰਿਤਸਰ-II\nC. ਅਜਨਾਲਾ\nD. ਲੋਪੋਕੇ\n\n1. ਅਟਾਰੀ\n2. ਰਾਮਦਾਸ\n3. ਰਾਜਾਸਾਂਸੀ\n4. ਜੰਡਿਆਲਾ ਗੁਰੂ",
+      "options": [
+        "A–2  B–3  C–4  D–1",
+        "A–4  B–1  C–2  D–3",
+        "A–1  B–2  C–3  D–4",
+        "A–3  B–2  C–1  D–4"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਅੰਮ੍ਰਿਤਸਰ-I — ਜੰਡਿਆਲਾ ਗੁਰੂ, ਅੰਮ੍ਰਿਤਸਰ-II — ਅਟਾਰੀ, ਅਜਨਾਲਾ — ਰਾਮਦਾਸ, ਲੋਪੋਕੇ — ਰਾਜਾਸਾਂਸੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 279,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "pat",
+      "rp",
+      "mo2",
+      "j2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each subdivision with its district.\nA. Rajpura\nB. Sri Chamkaur Sahib\nC. Nihal Singh Wala\nD. Shahkot\n\n1. Patiala\n2. Jalandhar\n3. Rupnagar\n4. Moga",
+      "options": [
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–4  C–2  D–1",
+        "A–2  B–4  C–3  D–1",
+        "A–1  B–3  C–4  D–2"
+      ],
+      "explanation": "The correct matches are Rajpura — Patiala, Sri Chamkaur Sahib — Rupnagar, Nihal Singh Wala — Moga, Shahkot — Jalandhar."
+    },
+    "hi": {
+      "stem": "प्रत्येक उपमंडल का उसके ज़िले से मिलान कीजिए।\nA. राजपुरा\nB. श्री चमकौर साहिब\nC. निहाल सिंह वाला\nD. शाहकोट\n\n1. पटियाला\n2. जालंधर\n3. रूपनगर\n4. मोगा",
+      "options": [
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–4  C–2  D–1",
+        "A–2  B–4  C–3  D–1",
+        "A–1  B–3  C–4  D–2"
+      ],
+      "explanation": "सही जोड़ियाँ हैं राजपुरा — पटियाला, श्री चमकौर साहिब — रूपनगर, निहाल सिंह वाला — मोगा, शाहकोट — जालंधर।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਸਬ-ਡਿਵੀਜ਼ਨ ਨੂੰ ਉਸ ਦੇ ਜ਼ਿਲ੍ਹੇ ਨਾਲ ਮਿਲਾਓ।\nA. ਰਾਜਪੁਰਾ\nB. ਸ੍ਰੀ ਚਮਕੌਰ ਸਾਹਿਬ\nC. ਨਿਹਾਲ ਸਿੰਘ ਵਾਲਾ\nD. ਸ਼ਾਹਕੋਟ\n\n1. ਪਟਿਆਲਾ\n2. ਜਲੰਧਰ\n3. ਰੂਪਨਗਰ\n4. ਮੋਗਾ",
+      "options": [
+        "A–4  B–2  C–1  D–3",
+        "A–3  B–4  C–2  D–1",
+        "A–2  B–4  C–3  D–1",
+        "A–1  B–3  C–4  D–2"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਰਾਜਪੁਰਾ — ਪਟਿਆਲਾ, ਸ੍ਰੀ ਚਮਕੌਰ ਸਾਹਿਬ — ਰੂਪਨਗਰ, ਨਿਹਾਲ ਸਿੰਘ ਵਾਲਾ — ਮੋਗਾ, ਸ਼ਾਹਕੋਟ — ਜਲੰਧਰ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 280,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "ma",
+      "pa",
+      "ta",
+      "mal"
+    ],
+    "aliases": [
+      "038"
+    ],
+    "en": {
+      "stem": "Match each new district with its parent district.\nA. Mansa\nB. Pathankot\nC. Tarn Taran\nD. Malerkotla\n\n1. Amritsar\n2. Gurdaspur\n3. Sangrur\n4. Bathinda",
+      "options": [
+        "A–2  B–1  C–3  D–4",
+        "A–3  B–1  C–2  D–4",
+        "A–4  B–2  C–1  D–3",
+        "A–1  B–3  C–4  D–2"
+      ],
+      "explanation": "The correct matches are Mansa — Bathinda, Pathankot — Gurdaspur, Tarn Taran — Amritsar, Malerkotla — Sangrur."
+    },
+    "hi": {
+      "stem": "हर नए ज़िले का उस ज़िले से मिलान कीजिए जिससे वह अलग हुआ था।\nA. मानसा\nB. पठानकोट\nC. तरनतारन\nD. मलेरकोटला\n\n1. अमृतसर\n2. गुरदासपुर\n3. संगरूर\n4. बठिंडा",
+      "options": [
+        "A–2  B–1  C–3  D–4",
+        "A–3  B–1  C–2  D–4",
+        "A–4  B–2  C–1  D–3",
+        "A–1  B–3  C–4  D–2"
+      ],
+      "explanation": "सही जोड़ियाँ हैं मानसा — बठिंडा, पठानकोट — गुरदासपुर, तरनतारन — अमृतसर, मलेरकोटला — संगरूर।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਨਵੇਂ ਜ਼ਿਲ੍ਹੇ ਨੂੰ ਉਸ ਜ਼ਿਲ੍ਹੇ ਨਾਲ ਮਿਲਾਓ ਜਿਸ ਤੋਂ ਇਹ ਵੱਖ ਹੋਇਆ ਸੀ।\nA. ਮਾਨਸਾ\nB. ਪਠਾਨਕੋਟ\nC. ਤਰਨ ਤਾਰਨ\nD. ਮਾਲੇਰਕੋਟਲਾ\n\n1. ਅੰਮ੍ਰਿਤਸਰ\n2. ਗੁਰਦਾਸਪੁਰ\n3. ਸੰਗਰੂਰ\n4. ਬਠਿੰਡਾ",
+      "options": [
+        "A–2  B–1  C–3  D–4",
+        "A–3  B–1  C–2  D–4",
+        "A–4  B–2  C–1  D–3",
+        "A–1  B–3  C–4  D–2"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਮਾਨਸਾ — ਬਠਿੰਡਾ, ਪਠਾਨਕੋਟ — ਗੁਰਦਾਸਪੁਰ, ਤਰਨ ਤਾਰਨ — ਅੰਮ੍ਰਿਤਸਰ, ਮਾਲੇਰਕੋਟਲਾ — ਸੰਗਰੂਰ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 281,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "ma",
+      "mo",
+      "sa",
+      "pa"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each district with its year of formation.\nA. Mansa\nB. Moga\nC. Sahibzada Ajit Singh Nagar\nD. Pathankot\n\n1. 2011\n2. 1995\n3. 1992\n4. 2006",
+      "options": [
+        "A–3  B–2  C–4  D–1",
+        "A–4  B–1  C–3  D–2",
+        "A–1  B–4  C–2  D–3",
+        "A–2  B–4  C–1  D–3"
+      ],
+      "explanation": "The correct matches are Mansa — 1992, Moga — 1995, Sahibzada Ajit Singh Nagar — 2006, Pathankot — 2011."
+    },
+    "hi": {
+      "stem": "हर ज़िले का उसके गठन के वर्ष से मिलान कीजिए।\nA. मानसा\nB. मोगा\nC. साहिबज़ादा अजीत सिंह नगर\nD. पठानकोट\n\n1. 2011\n2. 1995\n3. 1992\n4. 2006",
+      "options": [
+        "A–3  B–2  C–4  D–1",
+        "A–4  B–1  C–3  D–2",
+        "A–1  B–4  C–2  D–3",
+        "A–2  B–4  C–1  D–3"
+      ],
+      "explanation": "सही जोड़ियाँ हैं मानसा — 1992, मोगा — 1995, साहिबज़ादा अजीत सिंह नगर — 2006, पठानकोट — 2011।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਜ਼ਿਲ੍ਹੇ ਨੂੰ ਉਸ ਦੇ ਬਣਨ ਦੇ ਸਾਲ ਨਾਲ ਮਿਲਾਓ।\nA. ਮਾਨਸਾ\nB. ਮੋਗਾ\nC. ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ\nD. ਪਠਾਨਕੋਟ\n\n1. 2011\n2. 1995\n3. 1992\n4. 2006",
+      "options": [
+        "A–3  B–2  C–4  D–1",
+        "A–4  B–1  C–3  D–2",
+        "A–1  B–4  C–2  D–3",
+        "A–2  B–4  C–1  D–3"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਮਾਨਸਾ — 1992, ਮੋਗਾ — 1995, ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ — 2006, ਪਠਾਨਕੋਟ — 2011।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 282,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "sa",
+      "sb",
+      "div"
+    ],
+    "aliases": [
+      "042"
+    ],
+    "en": {
+      "stem": "I. Sahibzada Ajit Singh Nagar was created in 2006.\nII. Its headquarters is at Nawanshahr.\nWhich of the above statements is correct?",
+      "options": [
+        "Neither I nor II",
+        "Both I and II",
+        "II only",
+        "I only"
+      ],
+      "explanation": "Sahibzada Ajit Singh Nagar was formed on 14 April 2006 with headquarters at Mohali. Nawanshahr is the headquarters of Shaheed Bhagat Singh Nagar."
+    },
+    "hi": {
+      "stem": "I. साहिबज़ादा अजीत सिंह नगर का गठन 2006 में हुआ था।\nII. इसका मुख्यालय नवांशहर में है।\nउपर्युक्त कथनों में से कौन-सा सही है?",
+      "options": [
+        "न I, न II",
+        "I और II दोनों",
+        "केवल II",
+        "केवल I"
+      ],
+      "explanation": "साहिबज़ादा अजीत सिंह नगर का गठन 14 अप्रैल 2006 को हुआ और इसका मुख्यालय मोहाली है। नवांशहर, शहीद भगत सिंह नगर का मुख्यालय है।"
+    },
+    "pa": {
+      "stem": "I. ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ 2006 ਵਿੱਚ ਬਣਿਆ ਸੀ।\nII. ਇਸ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਨਵਾਂਸ਼ਹਿਰ ਵਿੱਚ ਹੈ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸਹੀ ਹੈ?",
+      "options": [
+        "ਨਾ I ਤੇ ਨਾ II",
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II",
+        "ਸਿਰਫ਼ I"
+      ],
+      "explanation": "ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ 14 ਅਪ੍ਰੈਲ 2006 ਨੂੰ ਬਣਿਆ ਸੀ ਤੇ ਇਸ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਮੁਹਾਲੀ ਹੈ। ਨਵਾਂਸ਼ਹਿਰ ਵਿੱਚ ਸ਼ਹੀਦ ਭਗਤ ਸਿੰਘ ਨਗਰ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 283,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "I. In 2022, Ferozepur division had more districts than Patiala division.\nII. Faridkot and Rupnagar divisions together had as many districts as Patiala division.\nWhich of the above statements is correct?",
+      "options": [
+        "Both I and II",
+        "II only",
+        "Neither I nor II",
+        "I only"
+      ],
+      "explanation": "Ferozepur had four districts and Patiala had six. Faridkot and Rupnagar had three each, giving a combined total of six."
+    },
+    "hi": {
+      "stem": "I. 2022 में फ़िरोज़पुर मंडल में पटियाला मंडल से अधिक ज़िले थे।\nII. फ़रीदकोट और रूपनगर मंडलों को मिलाकर उतने ही ज़िले थे जितने पटियाला मंडल में थे।\nउपर्युक्त कथनों में से कौन-सा सही है?",
+      "options": [
+        "I और II दोनों",
+        "केवल II",
+        "न I, न II",
+        "केवल I"
+      ],
+      "explanation": "फ़िरोज़पुर में चार और पटियाला में छह ज़िले थे। फ़रीदकोट और रूपनगर में तीन-तीन यानी कुल छह ज़िले थे।"
+    },
+    "pa": {
+      "stem": "I. 2022 ਵਿੱਚ ਫ਼ਿਰੋਜ਼ਪੁਰ ਮੰਡਲ ਵਿੱਚ ਪਟਿਆਲਾ ਮੰਡਲ ਨਾਲੋਂ ਵੱਧ ਜ਼ਿਲ੍ਹੇ ਸਨ।\nII. ਫ਼ਰੀਦਕੋਟ ਤੇ ਰੂਪਨਗਰ ਮੰਡਲਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਓਨੇ ਹੀ ਜ਼ਿਲ੍ਹੇ ਸਨ ਜਿੰਨੇ ਪਟਿਆਲਾ ਮੰਡਲ ਵਿੱਚ ਸਨ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸਹੀ ਹੈ?",
+      "options": [
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II",
+        "ਨਾ I ਤੇ ਨਾ II",
+        "ਸਿਰਫ਼ I"
+      ],
+      "explanation": "ਫ਼ਿਰੋਜ਼ਪੁਰ ਵਿੱਚ ਚਾਰ ਤੇ ਪਟਿਆਲਾ ਵਿੱਚ ਛੇ ਜ਼ਿਲ੍ਹੇ ਸਨ। ਫ਼ਰੀਦਕੋਟ ਤੇ ਰੂਪਨਗਰ ਵਿੱਚ ਤਿੰਨ-ਤਿੰਨ ਭਾਵ ਕੁੱਲ ਛੇ ਜ਼ਿਲ੍ਹੇ ਸਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 284,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "ma",
+      "fg",
+      "mo"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "I. Mansa and Fatehgarh Sahib became districts on the same day.\nII. Both became districts before Moga.\nWhich of the above statements is correct?",
+      "options": [
+        "I only",
+        "Neither I nor II",
+        "Both I and II",
+        "II only"
+      ],
+      "explanation": "Mansa and Fatehgarh Sahib became districts on 13 April 1992. Moga became a district over three years later, on 24 November 1995."
+    },
+    "hi": {
+      "stem": "I. मानसा और फ़तेहगढ़ साहिब एक ही दिन ज़िले बने।\nII. दोनों मोगा से पहले ज़िले बने।\nउपर्युक्त कथनों में से कौन-सा सही है?",
+      "options": [
+        "केवल I",
+        "न I, न II",
+        "I और II दोनों",
+        "केवल II"
+      ],
+      "explanation": "मानसा और फ़तेहगढ़ साहिब 13 अप्रैल 1992 को ज़िले बने। मोगा तीन साल से अधिक समय बाद 24 नवंबर 1995 को ज़िला बना।"
+    },
+    "pa": {
+      "stem": "I. ਮਾਨਸਾ ਤੇ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਇੱਕੋ ਦਿਨ ਜ਼ਿਲ੍ਹੇ ਬਣੇ।\nII. ਦੋਵੇਂ ਮੋਗਾ ਤੋਂ ਪਹਿਲਾਂ ਜ਼ਿਲ੍ਹੇ ਬਣੇ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸਹੀ ਹੈ?",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "ਨਾ I ਤੇ ਨਾ II",
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II"
+      ],
+      "explanation": "ਮਾਨਸਾ ਤੇ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ 13 ਅਪ੍ਰੈਲ 1992 ਨੂੰ ਜ਼ਿਲ੍ਹੇ ਬਣੇ। ਮੋਗਾ ਤਿੰਨ ਸਾਲ ਤੋਂ ਵੀ ਵੱਧ ਸਮੇਂ ਬਾਅਦ 24 ਨਵੰਬਰ 1995 ਨੂੰ ਜ਼ਿਲ੍ਹਾ ਬਣਿਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 285,
+    "ql": 13,
+    "difficulty": "Hard",
+    "sources": [
+      "mo",
+      "mu2",
+      "div"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "I. Moga and Sri Muktsar Sahib were created in different years.\nII. Both were in Faridkot division in 2022.\nWhich of the above statements is correct?",
+      "options": [
+        "Neither I nor II",
+        "II only",
+        "Both I and II",
+        "I only"
+      ],
+      "explanation": "Both were separated from Faridkot district in 1995. In 2022 both belonged to Ferozepur division."
+    },
+    "hi": {
+      "stem": "I. मोगा और श्री मुक्तसर साहिब अलग-अलग वर्षों में ज़िले बने।\nII. 2022 में दोनों फ़रीदकोट मंडल में थे।\nउपर्युक्त कथनों में से कौन-सा सही है?",
+      "options": [
+        "न I, न II",
+        "केवल II",
+        "I और II दोनों",
+        "केवल I"
+      ],
+      "explanation": "दोनों 1995 में फ़रीदकोट ज़िले से अलग हुए थे। 2022 में दोनों फ़िरोज़पुर मंडल में थे।"
+    },
+    "pa": {
+      "stem": "I. ਮੋਗਾ ਤੇ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਵੱਖ-ਵੱਖ ਸਾਲਾਂ ਵਿੱਚ ਜ਼ਿਲ੍ਹੇ ਬਣੇ।\nII. 2022 ਵਿੱਚ ਦੋਵੇਂ ਫ਼ਰੀਦਕੋਟ ਮੰਡਲ ਵਿੱਚ ਸਨ।\nਉਪਰੋਕਤ ਕਥਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸਹੀ ਹੈ?",
+      "options": [
+        "ਨਾ I ਤੇ ਨਾ II",
+        "ਸਿਰਫ਼ II",
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ I"
+      ],
+      "explanation": "ਦੋਵੇਂ 1995 ਵਿੱਚ ਫ਼ਰੀਦਕੋਟ ਜ਼ਿਲ੍ਹੇ ਤੋਂ ਵੱਖ ਹੋਏ ਸਨ। 2022 ਵਿੱਚ ਦੋਵੇਂ ਫ਼ਿਰੋਜ਼ਪੁਰ ਮੰਡਲ ਵਿੱਚ ਸਨ।"
+    },
+    "correctIndex": 0
+  }
+]

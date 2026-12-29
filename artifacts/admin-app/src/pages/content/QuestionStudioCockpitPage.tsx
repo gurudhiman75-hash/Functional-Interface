@@ -2505,13 +2505,51 @@ function CompactRow(props: Parameters<typeof ReviewItem>[0]) {
   </div>;
 }
 
+type DiReview = {
+  title?: string;
+  instruction?: string;
+  headers?: string[];
+  rows?: (string | number)[][];
+  passage?: string;
+  note?: string;
+  unavailable?: boolean;
+};
+
+function DiReviewFigure({ review, figures }: { review: DiReview; figures: string[] }) {
+  return <section aria-label="Data interpretation" className="mb-4 space-y-3 text-sm">
+    {review.title && <h4 className="font-semibold">{review.title}</h4>}
+    {review.instruction && <p>{review.instruction}</p>}
+    {review.unavailable && <p role="alert" className="font-medium text-destructive">
+      The data for this question is unavailable. Mark it as Needs fix.
+    </p>}
+    {figures.map((svg, index) => <div key={index} className="overflow-x-auto rounded-lg border bg-white">
+      <img src={`data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}`}
+        alt={`Data interpretation chart ${index + 1}`}
+        className="mx-auto h-auto w-full min-w-[640px] max-w-[1000px]" />
+    </div>)}
+    {review.passage && <p className="whitespace-pre-line leading-relaxed">{review.passage}</p>}
+    {review.headers && review.rows && <div className="overflow-x-auto">
+      <table className="w-full border-collapse text-center tabular-nums">
+        <thead><tr>{review.headers.map((header, i) =>
+          <th scope="col" className="border bg-muted p-2" key={i}>{header}</th>)}</tr></thead>
+        <tbody>{review.rows.map((row, i) => <tr key={i}>{row.map((value, j) =>
+          <td className="border p-2" key={j}>{value}</td>)}</tr>)}</tbody>
+      </table>
+    </div>}
+    {review.note && <p>{review.note}</p>}
+  </section>;
+}
+
 function ItemInspection({ item, quality, duplicate }: { item: QuestionStudioItem; quality: ItemQualityReport; duplicate?: DuplicateMatch }) {
   const options = itemOptionValues(item.payload);
   const stimulusSvgs = itemStimulusSvgs(item.payload);
+  const di = item.payload?.diReview as DiReview | undefined;
   const optionSvgs = itemOptionSvgs(item.payload);
   const correctIndex = itemCorrectIndex(item.payload);
   const visual = optionSvgs.length > 0;
-  return <div className="ml-8 mt-4 grid gap-4 rounded-xl border bg-background p-4 lg:ml-16 lg:grid-cols-[1fr_1fr]"><div>{stimulusSvgs.length > 0 && <div className="mb-4"><p className="mb-2 text-xs font-semibold">Question figures</p><div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-3">{stimulusSvgs.map((svg, index) => <SpatialSvgFigure key={`${item.id}-stimulus-${index}`} svg={svg} label={`Figure ${index + 1}`} />)}</div></div>}<p className="mb-2 text-xs font-semibold">Answer options</p>{visual ? <div className="grid gap-2 sm:grid-cols-2">{optionSvgs.map((svg, index) => <div key={`${item.id}-${index}`} className={cn('rounded-lg', index === correctIndex && 'ring-2 ring-success/50')}><SpatialSvgFigure svg={svg} label={`Option ${String.fromCharCode(65 + index)}`} /></div>)}</div> : <div className="space-y-2">{options.map((option, index) => <div key={`${item.id}-${index}`} className={cn('rounded-md border px-3 py-2 text-xs', index === correctIndex && 'border-success/40 bg-success/5 text-success')}><span className="mr-2 font-mono font-bold">{String.fromCharCode(65 + index)}.</span>{option || <span className="italic">Empty option</span>}</div>)}</div>}<p className="mt-4 text-xs font-semibold">Explanation</p><ExplanationDiagrams explanation={itemExplanation(item.payload)} />{itemFormulaLatex(item.payload) && <div className="math-only mt-2 overflow-x-auto text-xs"><span>{`\\(${itemFormulaLatex(item.payload)}\\)`}</span></div>}{itemExplanationSvgs(item.payload).map((svg, index) => <SpatialSvgFigure key={`${item.id}-solution-${index}`} svg={svg} label={`Solved Venn diagram ${index + 1}`} />)}</div><div><div className={cn('rounded-lg border p-3', qualityTone(quality))}><div className="flex items-center justify-between gap-3"><p className="text-xs font-semibold">Production quality gate</p><span className="text-lg font-bold">{quality.score}</span></div><p className="mt-1 text-[11px]">{quality.blockerCount} blocker(s) · {quality.warningCount} warning(s)</p></div><div className="mt-3 space-y-2">{quality.issues.length === 0 ? <div className="flex items-center gap-2 rounded-md border border-success/30 bg-success/5 p-3 text-xs text-success"><CheckCircle2 className="h-4 w-4" /> No automatic quality issues detected.</div> : quality.issues.map((issue) => <div key={`${issue.code}-${issue.field}`} className={cn('flex items-start gap-2 rounded-md border p-3 text-xs', issue.severity === 'blocker' ? 'border-destructive/30 bg-destructive/5 text-destructive' : 'border-warning/30 bg-warning/5 text-warning')}><AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" /><div><p className="font-semibold">{issue.message}</p><p className="mt-0.5 text-[10px] uppercase tracking-wide opacity-70">{issue.field} · {issue.code}</p></div></div>)}</div>{duplicate && <p className="mt-3 text-[11px] text-muted-foreground">Closest match: {duplicate.matchedRunCode} · {Math.round(duplicate.similarity * 100)}% similarity</p>}</div></div>;
+  return <div className="ml-8 mt-4 rounded-xl border bg-background p-4 lg:ml-16">
+    {di && <DiReviewFigure review={di} figures={stimulusSvgs} />}
+    <div className="grid gap-4 lg:grid-cols-[1fr_1fr]"><div>{!di && stimulusSvgs.length > 0 && <div className="mb-4"><p className="mb-2 text-xs font-semibold">Question figures</p><div className="grid gap-2 sm:grid-cols-2 xl:grid-cols-3">{stimulusSvgs.map((svg, index) => <SpatialSvgFigure key={`${item.id}-stimulus-${index}`} svg={svg} label={`Figure ${index + 1}`} />)}</div></div>}<p className="mb-2 text-xs font-semibold">Answer options</p>{visual ? <div className="grid gap-2 sm:grid-cols-2">{optionSvgs.map((svg, index) => <div key={`${item.id}-${index}`} className={cn('rounded-lg', index === correctIndex && 'ring-2 ring-success/50')}><SpatialSvgFigure svg={svg} label={`Option ${String.fromCharCode(65 + index)}`} /></div>)}</div> : <div className="space-y-2">{options.map((option, index) => <div key={`${item.id}-${index}`} className={cn('rounded-md border px-3 py-2 text-xs', index === correctIndex && 'border-success/40 bg-success/5 text-success')}><span className="mr-2 font-mono font-bold">{String.fromCharCode(65 + index)}.</span>{option || <span className="italic">Empty option</span>}</div>)}</div>}<p className="mt-4 text-xs font-semibold">Explanation</p><ExplanationDiagrams explanation={itemExplanation(item.payload)} />{itemFormulaLatex(item.payload) && <div className="math-only mt-2 overflow-x-auto text-xs"><span>{`\\(${itemFormulaLatex(item.payload)}\\)`}</span></div>}{itemExplanationSvgs(item.payload).map((svg, index) => <SpatialSvgFigure key={`${item.id}-solution-${index}`} svg={svg} label={`Solved Venn diagram ${index + 1}`} />)}</div><div><div className={cn('rounded-lg border p-3', qualityTone(quality))}><div className="flex items-center justify-between gap-3"><p className="text-xs font-semibold">Production quality gate</p><span className="text-lg font-bold">{quality.score}</span></div><p className="mt-1 text-[11px]">{quality.blockerCount} blocker(s) · {quality.warningCount} warning(s)</p></div><div className="mt-3 space-y-2">{quality.issues.length === 0 ? <div className="flex items-center gap-2 rounded-md border border-success/30 bg-success/5 p-3 text-xs text-success"><CheckCircle2 className="h-4 w-4" /> No automatic quality issues detected.</div> : quality.issues.map((issue) => <div key={`${issue.code}-${issue.field}`} className={cn('flex items-start gap-2 rounded-md border p-3 text-xs', issue.severity === 'blocker' ? 'border-destructive/30 bg-destructive/5 text-destructive' : 'border-warning/30 bg-warning/5 text-warning')}><AlertTriangle className="mt-0.5 h-3.5 w-3.5 shrink-0" /><div><p className="font-semibold">{issue.message}</p><p className="mt-0.5 text-[10px] uppercase tracking-wide opacity-70">{issue.field} · {issue.code}</p></div></div>)}</div>{duplicate && <p className="mt-3 text-[11px] text-muted-foreground">Closest match: {duplicate.matchedRunCode} · {Math.round(duplicate.similarity * 100)}% similarity</p>}</div></div></div>;
 }
 
 function RevisionEditor({ item, saving, onCancel, onSave }: { item: QuestionStudioItem; saving: boolean; onCancel: () => void; onSave: (input: { itemId: string; expectedVersionNumber: number; stem: string; explanation: string; options: string[]; correctIndex: number; changeReason: string }) => Promise<void> }) {

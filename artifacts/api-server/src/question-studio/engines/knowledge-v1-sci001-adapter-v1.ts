@@ -5,6 +5,11 @@ import {
   type ScienceFinalLocalizedQuestionV1,
   type ScienceLocaleV1,
 } from "../../knowledge-v1/science/science-final-multilingual-corpus-v1";
+import {
+  applySciEditorialV1,
+  isRetiredSciPhysicsPairV1,
+  SCI_001_ADDED_TOPIC_SOURCE_ID_V1,
+} from "../../knowledge-v1/science/sci-001-editorial-corrections-v1";
 import type {
   QuestionStudioEngineAdapter,
   QuestionStudioGenerationRequest,
@@ -27,8 +32,15 @@ const locales: Readonly<Record<ScienceLocaleV1, string>> = Object.freeze({
   pa: "pa-IN",
 });
 
+/** 5,280 authored questions less the retired physics two-statement questions. */
+const SERVED_QUESTIONS_PER_LANGUAGE = 2973;
+
 function materialize(locale: ScienceLocaleV1): readonly ScienceFinalLocalizedQuestionV1[] {
-  return Object.freeze(generateScienceFinalLocalizedCorpusV1(locale));
+  return Object.freeze(
+    generateScienceFinalLocalizedCorpusV1(locale)
+      .filter((q) => !isRetiredSciPhysicsPairV1(q.englishQuestionId))
+      .map(applySciEditorialV1),
+  );
 }
 
 export const SCI_001_QUESTION_STUDIO_CORPUS_V1: Readonly<
@@ -45,8 +57,8 @@ const qlIds = [...new Set(english.map((q) => q.qlId))].sort();
 
 for (const locale of languages) {
   const corpus = SCI_001_QUESTION_STUDIO_CORPUS_V1[locale];
-  if (corpus.length !== 5280) {
-    throw new Error(`SCI-001 ${locale} Question Studio corpus must contain 5280 questions; found ${corpus.length}`);
+  if (corpus.length !== SERVED_QUESTIONS_PER_LANGUAGE) {
+    throw new Error(`SCI-001 ${locale} Question Studio corpus must contain ${SERVED_QUESTIONS_PER_LANGUAGE} questions; found ${corpus.length}`);
   }
   if (new Set(corpus.map((q) => q.questionId)).size !== corpus.length) {
     throw new Error(`SCI-001 ${locale} corpus contains duplicate question IDs`);
@@ -88,6 +100,39 @@ for (let index = 0; index < english.length; index += 1) {
 const lifecycle = QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1;
 const supportedLanguages: QuestionStudioLanguage[] = ["en", "hi", "pa"];
 const supportedDifficulties = ["Easy", "Medium", "Hard"] as const;
+
+/** Physics "two statements" questions reuse a small set of facts, so a batch takes only a few. */
+function isRepeatedFactPair(q: ScienceFinalLocalizedQuestionV1) {
+  return q.englishQuestionId.startsWith("SCI-PHYS-V2-") && !q.sourceIds.includes(SCI_001_ADDED_TOPIC_SOURCE_ID_V1);
+}
+
+/**
+ * Pick a varied batch from an already shuffled pool: no fact twice, and at most one in five from
+ * the repeated-fact pairs. If the pool is too small for that, the rest is filled in pool order.
+ */
+function pickVaried(pool: readonly ScienceFinalLocalizedQuestionV1[], count: number) {
+  const usedFacts = new Set<string>();
+  const picked = new Set<ScienceFinalLocalizedQuestionV1>();
+  let pairs = 0;
+  for (const q of pool) {
+    if (picked.size === count) break;
+    const facts = q.sourceFactIds.map((id) => `${q.cpId}:${id}`);
+    if (facts.some((id) => usedFacts.has(id))) continue;
+    if (isRepeatedFactPair(q)) {
+      if (pairs >= Math.floor(count / 5)) continue;
+      pairs += 1;
+    }
+    facts.forEach((id) => usedFacts.add(id));
+    picked.add(q);
+  }
+  for (const repeatedPairs of [false, true]) {
+    for (const q of pool) {
+      if (picked.size === count) break;
+      if (isRepeatedFactPair(q) === repeatedPairs) picked.add(q);
+    }
+  }
+  return pool.filter((q) => picked.has(q));
+}
 
 function normalizeLanguage(language: QuestionStudioGenerationRequest["language"]): ScienceLocaleV1 {
   if (!language) return "en";
@@ -190,7 +235,9 @@ export const SCI_001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefin
     cpCount: cpIds.length,
     questionsPerLanguage: english.length,
     multilingualSurfaceCount: english.length * languages.length,
-    physicsQuestionsPerCp: 348,
+    physicsQuestionsPerCp: Object.fromEntries(
+      cpIds.slice(0, 10).map((cpId) => [cpId, english.filter((q) => q.cpId === cpId).length]),
+    ),
     cp011ToCp040QuestionsPerCp: 60,
     supportedDifficulties: [...supportedDifficulties],
     productionDifficultyClaimsAuthorized: false,
@@ -251,10 +298,10 @@ export const knowledgeV1Sci001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
       );
     }
 
-    const selected = deterministicShuffle(
-      candidates,
-      `${seed}:${cpId ?? "ALL_CPS"}:${qlId ?? "ALL_QLS"}:${difficulty}`,
-    ).slice(0, count);
+    const selected = pickVaried(
+      deterministicShuffle(candidates, `${seed}:${cpId ?? "ALL_CPS"}:${qlId ?? "ALL_QLS"}:${difficulty}`),
+      count,
+    );
 
     const questions = selected.map((q) => ({
       ...lifecycle,

@@ -1,0 +1,2102 @@
+[
+  {
+    "questionId": "WHI-CP008-Q001-PA",
+    "englishQuestionId": "WHI-CP008-Q001",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਕਦੋਂ ਸ਼ੁਰੂ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1914"
+      },
+      {
+        "key": "B",
+        "text": "1918"
+      },
+      {
+        "key": "C",
+        "text": "1939"
+      },
+      {
+        "key": "D",
+        "text": "1905"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਹ 11 ਨਵੰਬਰ 1918 ਤੱਕ ਚੱਲੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F001"
+  },
+  {
+    "questionId": "WHI-CP008-Q002-PA",
+    "englishQuestionId": "WHI-CP008-Q002",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਸਾਰਾਏਵੋ ਵਿੱਚ ਕਿਸ ਦੇ ਕਤਲ ਨਾਲ ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਸ਼ੁਰੂ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਕੈਸਰ ਵਿਲੀਅਮ ਦੂਜਾ"
+      },
+      {
+        "key": "B",
+        "text": "ਜ਼ਾਰ ਨਿਕੋਲਸ ਦੂਜਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਆਰਚਡਿਊਕ ਫ਼ਰਾਂਜ਼ ਫਰਡੀਨੈਂਡ"
+      },
+      {
+        "key": "D",
+        "text": "ਰਾਜਾ ਜਾਰਜ ਪੰਜਵਾਂ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਉਹ ਆਸਟਰੀਆ-ਹੰਗਰੀ ਦੇ ਤਖ਼ਤ ਦਾ ਵਾਰਸ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F002"
+  },
+  {
+    "questionId": "WHI-CP008-Q003-PA",
+    "englishQuestionId": "WHI-CP008-Q003",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਟ੍ਰਿਪਲ ਐਂਤਾਂਤ ਵਿੱਚ ਕਿਹੜੀਆਂ ਤਿੰਨ ਤਾਕਤਾਂ ਸਨ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜਰਮਨੀ, ਆਸਟਰੀਆ, ਇਟਲੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਬ੍ਰਿਟੇਨ, ਫ਼ਰਾਂਸ, ਰੂਸ"
+      },
+      {
+        "key": "C",
+        "text": "ਬ੍ਰਿਟੇਨ, ਅਮਰੀਕਾ, ਜਪਾਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਫ਼ਰਾਂਸ, ਇਟਲੀ, ਤੁਰਕੀ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਸ ਦੇ ਸਾਹਮਣੇ ਟ੍ਰਿਪਲ ਅਲਾਇੰਸ (ਤਿੱਕੜੀ ਗੱਠਜੋੜ) ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F003"
+  },
+  {
+    "questionId": "WHI-CP008-Q004-PA",
+    "englishQuestionId": "WHI-CP008-Q004",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1882 ਦੇ ਤਿੱਕੜੀ ਗੱਠਜੋੜ ਵਿੱਚ ਜਰਮਨੀ, ਆਸਟਰੀਆ-ਹੰਗਰੀ ਅਤੇ ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਤੁਰਕੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਰੂਸ"
+      },
+      {
+        "key": "C",
+        "text": "ਬੁਲਗਾਰੀਆ"
+      },
+      {
+        "key": "D",
+        "text": "ਇਟਲੀ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "1915 ਵਿੱਚ ਇਟਲੀ ਦੂਜੇ ਪਾਸੇ ਚਲਾ ਗਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F004"
+  },
+  {
+    "questionId": "WHI-CP008-Q005-PA",
+    "englishQuestionId": "WHI-CP008-Q005",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਅਮਰੀਕਾ ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਵਿੱਚ ਕਦੋਂ ਸ਼ਾਮਲ ਹੋਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1914"
+      },
+      {
+        "key": "B",
+        "text": "1916"
+      },
+      {
+        "key": "C",
+        "text": "1918"
+      },
+      {
+        "key": "D",
+        "text": "1917"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਵੁਡਰੋ ਵਿਲਸਨ ਰਾਸ਼ਟਰਪਤੀ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F005"
+  },
+  {
+    "questionId": "WHI-CP008-Q006-PA",
+    "englishQuestionId": "WHI-CP008-Q006",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਤੋਂ ਬਾਅਦ ਜਰਮਨੀ ਨਾਲ ਕਿਹੜੀ ਅਮਨ ਸੰਧੀ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸੇਵਰ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਵਰਸਾਈ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਟ੍ਰਾਇਨੋਨ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਪੈਰਿਸ ਦੀ ਸੰਧੀ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਸ ਉੱਤੇ 28 ਜੂਨ 1919 ਨੂੰ ਦਸਤਖ਼ਤ ਹੋਏ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F006"
+  },
+  {
+    "questionId": "WHI-CP008-Q007-PA",
+    "englishQuestionId": "WHI-CP008-Q007",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਰੂਸ ਵਿੱਚ 1917 ਦੇ ਅਕਤੂਬਰ ਇਨਕਲਾਬ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸਟਾਲਿਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਕੇਰੈਂਸਕੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਲੈਨਿਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਕਾਰਲ ਮਾਰਕਸ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਬੋਲਸ਼ੇਵਿਕਾਂ ਨੇ ਆਰਜ਼ੀ ਸਰਕਾਰ ਤੋਂ ਸੱਤਾ ਲਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F007"
+  },
+  {
+    "questionId": "WHI-CP008-Q008-PA",
+    "englishQuestionId": "WHI-CP008-Q008",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਰੂਸ ਦਾ ਆਖ਼ਰੀ ਜ਼ਾਰ ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਨਿਕੋਲਸ ਦੂਜਾ"
+      },
+      {
+        "key": "B",
+        "text": "ਅਲੈਗਜ਼ੈਂਡਰ ਦੂਜਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਪੀਟਰ ਮਹਾਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਅਲੈਗਜ਼ੈਂਡਰ ਤੀਜਾ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਉਸ ਨੇ ਮਾਰਚ 1917 ਵਿੱਚ ਤਖ਼ਤ ਛੱਡਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F008"
+  },
+  {
+    "questionId": "WHI-CP008-Q009-PA",
+    "englishQuestionId": "WHI-CP008-Q009",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘ਅਮਨ, ਜ਼ਮੀਨ ਅਤੇ ਰੋਟੀ’ ਕਿਨ੍ਹਾਂ ਦਾ ਨਾਅਰਾ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮੈਨਸ਼ੇਵਿਕ"
+      },
+      {
+        "key": "B",
+        "text": "ਬੋਲਸ਼ੇਵਿਕ"
+      },
+      {
+        "key": "C",
+        "text": "ਫਾਸ਼ੀਵਾਦੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਜੈਕੋਬਿਨ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਲੈਨਿਨ ਨੇ ਇਸ ਨਾਲ ਫ਼ੌਜੀਆਂ, ਕਿਸਾਨਾਂ ਅਤੇ ਮਜ਼ਦੂਰਾਂ ਦੀ ਹਮਾਇਤ ਲਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F009"
+  },
+  {
+    "questionId": "WHI-CP008-Q010-PA",
+    "englishQuestionId": "WHI-CP008-Q010",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਤੋਂ ਬਾਅਦ 1920 ਵਿੱਚ ਵਿਸ਼ਵ ਅਮਨ ਲਈ ਕਿਹੜੀ ਸੰਸਥਾ ਬਣੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ"
+      },
+      {
+        "key": "B",
+        "text": "ਨਾਟੋ"
+      },
+      {
+        "key": "C",
+        "text": "ਯੂਰਪੀ ਸੰਘ"
+      },
+      {
+        "key": "D",
+        "text": "ਰਾਸ਼ਟਰ ਸੰਘ (ਲੀਗ ਆਫ਼ ਨੇਸ਼ਨਜ਼)"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਸ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਜਨੇਵਾ ਵਿੱਚ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F010"
+  },
+  {
+    "questionId": "WHI-CP008-Q011-PA",
+    "englishQuestionId": "WHI-CP008-Q011",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਦੀ ਲੜਾਈ ਕਿਸ ਤਾਰੀਖ਼ ਨੂੰ ਰੁਕੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "11 ਨਵੰਬਰ 1918"
+      },
+      {
+        "key": "B",
+        "text": "28 ਜੂਨ 1919"
+      },
+      {
+        "key": "C",
+        "text": "28 ਜੁਲਾਈ 1914"
+      },
+      {
+        "key": "D",
+        "text": "8 ਮਈ 1945"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਹ ਦਿਨ ਜੰਗਬੰਦੀ ਜਾਂ ਯਾਦਗਾਰੀ ਦਿਵਸ ਵਜੋਂ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F011"
+  },
+  {
+    "questionId": "WHI-CP008-Q012-PA",
+    "englishQuestionId": "WHI-CP008-Q012",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਵੇਲੇ ਜਰਮਨੀ ਦਾ ਕੈਸਰ (ਬਾਦਸ਼ਾਹ) ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵਿਲੀਅਮ ਪਹਿਲਾ"
+      },
+      {
+        "key": "B",
+        "text": "ਬਿਸਮਾਰਕ"
+      },
+      {
+        "key": "C",
+        "text": "ਵਿਲੀਅਮ ਦੂਜਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਹਿੰਡਨਬਰਗ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਨਵੰਬਰ 1918 ਵਿੱਚ ਉਹ ਨੀਦਰਲੈਂਡ ਭੱਜ ਗਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F012"
+  },
+  {
+    "questionId": "WHI-CP008-Q013-PA",
+    "englishQuestionId": "WHI-CP008-Q013",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1914–18 ਵਿੱਚ ਪੱਛਮੀ ਮੋਰਚੇ ਦੀ ਜੰਗ ਕਿੱਥੋਂ ਲੜਨ ਲਈ ਪ੍ਰਸਿੱਧ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਕਿਲ੍ਹੇ"
+      },
+      {
+        "key": "B",
+        "text": "ਘੋੜਿਆਂ ਦੀ ਪਿੱਠ"
+      },
+      {
+        "key": "C",
+        "text": "ਖਾਈਆਂ"
+      },
+      {
+        "key": "D",
+        "text": "ਮਾਰੂਥਲੀ ਗੜ੍ਹ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਖਾਈਆਂ ਦੀਆਂ ਕਤਾਰਾਂ ਉੱਤਰੀ ਸਾਗਰ ਤੋਂ ਸਵਿਟਜ਼ਰਲੈਂਡ ਤੱਕ ਸਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F013"
+  },
+  {
+    "questionId": "WHI-CP008-Q014-PA",
+    "englishQuestionId": "WHI-CP008-Q014",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਲੈਨਿਨ ਦੀ ਸਿਆਸੀ ਪਾਰਟੀ ਕਿਹੜੀ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬੋਲਸ਼ੇਵਿਕ ਪਾਰਟੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਮੈਨਸ਼ੇਵਿਕ ਪਾਰਟੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਲੇਬਰ ਪਾਰਟੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਨਾਜ਼ੀ ਪਾਰਟੀ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "‘ਬੋਲਸ਼ੇਵਿਕ’ ਦਾ ਅਰਥ ਹੈ ਬਹੁਮਤ ਵਾਲਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F014"
+  },
+  {
+    "questionId": "WHI-CP008-Q015-PA",
+    "englishQuestionId": "WHI-CP008-Q015",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1918 ਵਿੱਚ ਅਮਨ ਲਈ ‘ਚੌਦਾਂ ਨੁਕਤੇ’ ਕਿਸ ਨੇ ਦਿੱਤੇ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਲੌਇਡ ਜਾਰਜ"
+      },
+      {
+        "key": "B",
+        "text": "ਜਾਰਜ ਕਲੇਮੈਂਸੋ"
+      },
+      {
+        "key": "C",
+        "text": "ਫਰੈਂਕਲਿਨ ਰੂਜ਼ਵੈਲਟ"
+      },
+      {
+        "key": "D",
+        "text": "ਵੁਡਰੋ ਵਿਲਸਨ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਉਹ ਅਮਰੀਕਾ ਦਾ ਰਾਸ਼ਟਰਪਤੀ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F015"
+  },
+  {
+    "questionId": "WHI-CP008-Q016-PA",
+    "englishQuestionId": "WHI-CP008-Q016",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਵਿੱਚ ਕਿਹੜਾ ਸਾਮਰਾਜ ਜਰਮਨੀ ਵੱਲੋਂ ਲੜਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰੂਸੀ ਸਾਮਰਾਜ"
+      },
+      {
+        "key": "B",
+        "text": "ਉਸਮਾਨੀ ਸਾਮਰਾਜ"
+      },
+      {
+        "key": "C",
+        "text": "ਬਰਤਾਨਵੀ ਸਾਮਰਾਜ"
+      },
+      {
+        "key": "D",
+        "text": "ਜਪਾਨੀ ਸਾਮਰਾਜ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਹ 1914 ਦੇ ਅਖ਼ੀਰ ਵਿੱਚ ਕੇਂਦਰੀ ਤਾਕਤਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F016"
+  },
+  {
+    "questionId": "WHI-CP008-Q017-PA",
+    "englishQuestionId": "WHI-CP008-Q017",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਸੋਵੀਅਤ ਸੰਘ (ਯੂਐੱਸਐੱਸਆਰ) ਕਦੋਂ ਬਣਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1922"
+      },
+      {
+        "key": "B",
+        "text": "1917"
+      },
+      {
+        "key": "C",
+        "text": "1924"
+      },
+      {
+        "key": "D",
+        "text": "1945"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਰੂਸ, ਯੂਕਰੇਨ, ਬੇਲਾਰੂਸ ਅਤੇ ਟ੍ਰਾਂਸਕੌਕੇਸ਼ੀਆ ਇਸ ਦੇ ਪਹਿਲੇ ਮੈਂਬਰ ਸਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F017"
+  },
+  {
+    "questionId": "WHI-CP008-Q018-PA",
+    "englishQuestionId": "WHI-CP008-Q018",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1924 ਵਿੱਚ ਲੈਨਿਨ ਦੀ ਮੌਤ ਤੋਂ ਬਾਅਦ ਸੋਵੀਅਤ ਸੰਘ ਦਾ ਆਗੂ ਕੌਣ ਬਣਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਲਿਓਨ ਟ੍ਰਾਟਸਕੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਨਿਕੀਤਾ ਖ਼ਰੁਸ਼ਚੇਵ"
+      },
+      {
+        "key": "C",
+        "text": "ਜੋਸਫ਼ ਸਟਾਲਿਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਅਲੈਗਜ਼ੈਂਡਰ ਕੇਰੈਂਸਕੀ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਉਸ ਨੇ 1953 ਵਿੱਚ ਆਪਣੀ ਮੌਤ ਤੱਕ ਰਾਜ ਕੀਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F018"
+  },
+  {
+    "questionId": "WHI-CP008-Q019-PA",
+    "englishQuestionId": "WHI-CP008-Q019",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਜੁਲਾਈ 1914 ਵਿੱਚ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਕਿਸ ਦੇਸ਼ ਨੇ ਜੰਗ ਦਾ ਐਲਾਨ ਕੀਤਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜਰਮਨੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਆਸਟਰੀਆ-ਹੰਗਰੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਰੂਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਬ੍ਰਿਟੇਨ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਉਸ ਨੇ 28 ਜੁਲਾਈ ਨੂੰ ਸਰਬੀਆ ਵਿਰੁੱਧ ਜੰਗ ਦਾ ਐਲਾਨ ਕੀਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F019"
+  },
+  {
+    "questionId": "WHI-CP008-Q020-PA",
+    "englishQuestionId": "WHI-CP008-Q020",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਅਗਸਤ 1914 ਵਿੱਚ ਜਰਮਨੀ ਦੇ ਕਿਸ ਦੇਸ਼ ਉੱਤੇ ਹਮਲੇ ਤੋਂ ਬਾਅਦ ਬ੍ਰਿਟੇਨ ਜੰਗ ਵਿੱਚ ਆਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਪੋਲੈਂਡ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਰਬੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਨੀਦਰਲੈਂਡ"
+      },
+      {
+        "key": "D",
+        "text": "ਬੈਲਜੀਅਮ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "1839 ਦੀ ਸੰਧੀ ਵਿੱਚ ਬੈਲਜੀਅਮ ਦੀ ਨਿਰਪੱਖਤਾ ਦਾ ਵਾਅਦਾ ਕੀਤਾ ਗਿਆ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F020"
+  },
+  {
+    "questionId": "WHI-CP008-Q021-PA",
+    "englishQuestionId": "WHI-CP008-Q021",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਆਰਚਡਿਊਕ ਨੂੰ ਗੋਲੀ ਮਾਰਨ ਵਾਲਾ ਗੈਵਰੀਲੋ ਪ੍ਰਿੰਸਿਪ ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰੂਸੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਜਰਮਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਹੰਗਰੀ ਵਾਸੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਬੋਸਨੀਆਈ ਸਰਬ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਉਹ ‘ਯੰਗ ਬੋਸਨੀਆ’ ਸਮੂਹ ਨਾਲ ਜੁੜਿਆ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F021"
+  },
+  {
+    "questionId": "WHI-CP008-Q022-PA",
+    "englishQuestionId": "WHI-CP008-Q022",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਟੈਂਕ ਪਹਿਲੀ ਵਾਰ ਕਿਸ ਲੜਾਈ ਵਿੱਚ ਵਰਤੇ ਗਏ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵਰਦੁਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਸੌਮ"
+      },
+      {
+        "key": "C",
+        "text": "ਮਾਰਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਗੈਲੀਪੋਲੀ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਬ੍ਰਿਟੇਨ ਨੇ ਸਤੰਬਰ 1916 ਵਿੱਚ ਇਨ੍ਹਾਂ ਦੀ ਵਰਤੋਂ ਕੀਤੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F022"
+  },
+  {
+    "questionId": "WHI-CP008-Q023-PA",
+    "englishQuestionId": "WHI-CP008-Q023",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਸਮੁੰਦਰੀ ਲੜਾਈ ਕਿਹੜੀ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਟ੍ਰਾਫਲਗਰ"
+      },
+      {
+        "key": "B",
+        "text": "ਮਿਡਵੇ"
+      },
+      {
+        "key": "C",
+        "text": "ਜਟਲੈਂਡ"
+      },
+      {
+        "key": "D",
+        "text": "ਸੁਸ਼ੀਮਾ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਹ 1916 ਵਿੱਚ ਬਰਤਾਨਵੀ ਅਤੇ ਜਰਮਨ ਬੇੜਿਆਂ ਵਿਚਕਾਰ ਹੋਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F023"
+  },
+  {
+    "questionId": "WHI-CP008-Q024-PA",
+    "englishQuestionId": "WHI-CP008-Q024",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1915 ਵਿੱਚ ਗੈਲੀਪੋਲੀ ਵਿਖੇ ਮਿੱਤਰ ਦੇਸ਼ਾਂ ਦਾ ਹਮਲਾ ਕਿਸ ਵਿਰੁੱਧ ਨਾਕਾਮ ਰਿਹਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਤੁਰਕੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਜਰਮਨੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਬੁਲਗਾਰੀਆ"
+      },
+      {
+        "key": "D",
+        "text": "ਆਸਟਰੀਆ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਮੁਸਤਫ਼ਾ ਕਮਾਲ ਇੱਥੇ ਕਮਾਂਡਰ ਵਜੋਂ ਪ੍ਰਸਿੱਧ ਹੋਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F024"
+  },
+  {
+    "questionId": "WHI-CP008-Q025-PA",
+    "englishQuestionId": "WHI-CP008-Q025",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1915 ਵਿੱਚ ਵੱਡੇ ਪੱਧਰ ਉੱਤੇ ਜ਼ਹਿਰੀਲੀ ਗੈਸ ਪਹਿਲੀ ਵਾਰ ਕਿੱਥੇ ਵਰਤੀ ਗਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸੌਮ"
+      },
+      {
+        "key": "B",
+        "text": "ਈਪਰ"
+      },
+      {
+        "key": "C",
+        "text": "ਵਰਦੁਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਟੈਨਨਬਰਗ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਜਰਮਨ ਫ਼ੌਜ ਨੇ ਉੱਥੇ ਕਲੋਰੀਨ ਗੈਸ ਛੱਡੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F025"
+  },
+  {
+    "questionId": "WHI-CP008-Q026-PA",
+    "englishQuestionId": "WHI-CP008-Q026",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਮਈ 1915 ਵਿੱਚ ਜਰਮਨ ਪਣਡੁੱਬੀ ਨੇ ਕਿਹੜਾ ਬਰਤਾਨਵੀ ਜਹਾਜ਼ ਡੋਬਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਟਾਈਟੈਨਿਕ"
+      },
+      {
+        "key": "B",
+        "text": "ਬਿਸਮਾਰਕ"
+      },
+      {
+        "key": "C",
+        "text": "ਐਂਡੈਵਰ"
+      },
+      {
+        "key": "D",
+        "text": "ਲੂਸੀਟਾਨੀਆ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਮਰਨ ਵਾਲਿਆਂ ਵਿੱਚ 128 ਅਮਰੀਕੀ ਸਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F026"
+  },
+  {
+    "questionId": "WHI-CP008-Q027-PA",
+    "englishQuestionId": "WHI-CP008-Q027",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1917 ਦੀ ਜ਼ਿਮਰਮਾਨ ਤਾਰ ਵਿੱਚ ਅਮਰੀਕਾ ਵਿਰੁੱਧ ਕਿਸ ਨੂੰ ਗੱਠਜੋੜ ਦੀ ਪੇਸ਼ਕਸ਼ ਕੀਤੀ ਗਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮੈਕਸੀਕੋ"
+      },
+      {
+        "key": "B",
+        "text": "ਜਪਾਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਕਿਊਬਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਕੈਨੇਡਾ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਬਰਤਾਨਵੀ ਕੋਡ ਮਾਹਰਾਂ ਨੇ ਇਹ ਜਰਮਨ ਸੁਨੇਹਾ ਪੜ੍ਹ ਲਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F027"
+  },
+  {
+    "questionId": "WHI-CP008-Q028-PA",
+    "englishQuestionId": "WHI-CP008-Q028",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਰੂਸ ਕਿਸ ਸੰਧੀ ਨਾਲ ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਤੋਂ ਵੱਖ ਹੋਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵਰਸਾਈ"
+      },
+      {
+        "key": "B",
+        "text": "ਸੇਵਰ"
+      },
+      {
+        "key": "C",
+        "text": "ਬ੍ਰੈਸਟ-ਲਿਤੋਵਸਕ"
+      },
+      {
+        "key": "D",
+        "text": "ਪੋਰਟਸਮਾਊਥ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਹ ਮਾਰਚ 1918 ਵਿੱਚ ਹੋਈ ਅਤੇ ਰੂਸ ਨੇ ਵੱਡੇ ਇਲਾਕੇ ਗੁਆਏ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F028"
+  },
+  {
+    "questionId": "WHI-CP008-Q029-PA",
+    "englishQuestionId": "WHI-CP008-Q029",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਲੈਨਿਨ ਦੇ ਸੱਤਾ ਲੈਣ ਵੇਲੇ ਰੂਸ ਦੀ ਆਰਜ਼ੀ ਸਰਕਾਰ ਦਾ ਮੁਖੀ ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਲਿਓਨ ਟ੍ਰਾਟਸਕੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਰਾਸਪੂਤਿਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਅਲੈਗਜ਼ੈਂਡਰ ਕੇਰੈਂਸਕੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਪਿਓਤਰ ਸਤੋਲੀਪਿਨ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਉਹ ਨਵੰਬਰ 1917 ਵਿੱਚ ਪੈਤਰੋਗਰਾਦ ਤੋਂ ਭੱਜ ਗਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F029"
+  },
+  {
+    "questionId": "WHI-CP008-Q030-PA",
+    "englishQuestionId": "WHI-CP008-Q030",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਰੂਸੀ ਘਰੇਲੂ ਜੰਗ ਵਿੱਚ ਲਾਲ ਫ਼ੌਜ ਕਿਸ ਨੇ ਬਣਾਈ ਅਤੇ ਉਸ ਦੀ ਅਗਵਾਈ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਲਿਓਨ ਟ੍ਰਾਟਸਕੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਜੋਸਫ਼ ਸਟਾਲਿਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਅਲੈਗਜ਼ੈਂਡਰ ਕੇਰੈਂਸਕੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਐਡਮਿਰਲ ਕੋਲਚਾਕ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਬਾਅਦ ਵਿੱਚ ਸਟਾਲਿਨ ਨੇ ਉਸ ਨੂੰ ਕੱਢ ਦਿੱਤਾ ਅਤੇ 1940 ਵਿੱਚ ਮੈਕਸੀਕੋ ਵਿੱਚ ਉਸ ਦਾ ਕਤਲ ਹੋਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F030"
+  },
+  {
+    "questionId": "WHI-CP008-Q031-PA",
+    "englishQuestionId": "WHI-CP008-Q031",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1905 ਦਾ ‘ਖ਼ੂਨੀ ਐਤਵਾਰ’ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਵਾਪਰਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮਾਸਕੋ"
+      },
+      {
+        "key": "B",
+        "text": "ਕੀਵ"
+      },
+      {
+        "key": "C",
+        "text": "ਵਾਰਸਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਸੇਂਟ ਪੀਟਰਜ਼ਬਰਗ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਪਾਦਰੀ ਗੈਪੋਨ ਦੀ ਅਗਵਾਈ ਵਿੱਚ ਆਏ ਮਜ਼ਦੂਰਾਂ ਉੱਤੇ ਫ਼ੌਜੀਆਂ ਨੇ ਗੋਲੀ ਚਲਾਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F031"
+  },
+  {
+    "questionId": "WHI-CP008-Q032-PA",
+    "englishQuestionId": "WHI-CP008-Q032",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1905 ਤੋਂ ਬਾਅਦ ਜ਼ਾਰ ਨੇ ਜਿਸ ਚੁਣੀ ਹੋਈ ਸੰਸਦ ਦੀ ਇਜਾਜ਼ਤ ਦਿੱਤੀ, ਉਹ ਕੀ ਕਹਾਉਂਦੀ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰਾਈਖਸਟਾਗ"
+      },
+      {
+        "key": "B",
+        "text": "ਡੂਮਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਡਾਇਟ"
+      },
+      {
+        "key": "D",
+        "text": "ਨੈਸੇਟ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਜ਼ਾਰ ਨੇ ਪਹਿਲੀ ਡੂਮਾ 75 ਦਿਨਾਂ ਵਿੱਚ ਭੰਗ ਕਰ ਦਿੱਤੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F032"
+  },
+  {
+    "questionId": "WHI-CP008-Q033-PA",
+    "englishQuestionId": "WHI-CP008-Q033",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਅਪ੍ਰੈਲ 1917 ਦੀ ਲੈਨਿਨ ਦੀ ਯੋਜਨਾ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣੀ ਜਾਂਦੀ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਪ੍ਰੈਲ ਥੀਸਿਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਚੌਦਾਂ ਨੁਕਤੇ"
+      },
+      {
+        "key": "C",
+        "text": "ਨਿਊ ਡੀਲ"
+      },
+      {
+        "key": "D",
+        "text": "ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਉਸ ਨੇ ਅਮਨ, ਕਿਸਾਨਾਂ ਨੂੰ ਜ਼ਮੀਨ ਅਤੇ ਬੈਂਕਾਂ ਦਾ ਕੌਮੀਕਰਨ ਮੰਗਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F033"
+  },
+  {
+    "questionId": "WHI-CP008-Q034-PA",
+    "englishQuestionId": "WHI-CP008-Q034",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1921 ਦੀ ਕਿਸ ਨੀਤੀ ਨੇ ਸੋਵੀਅਤ ਰੂਸ ਵਿੱਚ ਕੁਝ ਨਿੱਜੀ ਵਪਾਰ ਦੀ ਇਜਾਜ਼ਤ ਦਿੱਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸਮੂਹਕੀਕਰਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਜੰਗੀ ਸਾਮਵਾਦ"
+      },
+      {
+        "key": "C",
+        "text": "ਨਵੀਂ ਆਰਥਿਕ ਨੀਤੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਪੇਰੇਸਤ੍ਰੋਇਕਾ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਲੈਨਿਨ ਨੇ ਘਰੇਲੂ ਜੰਗ ਦੇ ਸਾਲਾਂ ਤੋਂ ਬਾਅਦ ਇਹ ਲਾਗੂ ਕੀਤੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F034"
+  },
+  {
+    "questionId": "WHI-CP008-Q035-PA",
+    "englishQuestionId": "WHI-CP008-Q035",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਸੋਵੀਅਤ ਸੰਘ ਵਿੱਚ ‘ਕੋਲਖੋਜ਼’ ਕੀ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਗੁਪਤ ਪੁਲਿਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਾਂਝਾ ਖੇਤ"
+      },
+      {
+        "key": "C",
+        "text": "ਮਜ਼ਦੂਰੀ ਕੈਂਪ"
+      },
+      {
+        "key": "D",
+        "text": "ਮਜ਼ਦੂਰ ਕੌਂਸਲ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਸਟਾਲਿਨ ਨੇ 1929 ਤੋਂ ਕਿਸਾਨਾਂ ਨੂੰ ਇਨ੍ਹਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣ ਲਈ ਮਜਬੂਰ ਕੀਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F035"
+  },
+  {
+    "questionId": "WHI-CP008-Q036-PA",
+    "englishQuestionId": "WHI-CP008-Q036",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਸੋਵੀਅਤ ਸੰਘ ਦੀ ਪਹਿਲੀ ਪੰਜ ਸਾਲਾ ਯੋਜਨਾ ਕਦੋਂ ਸ਼ੁਰੂ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1917"
+      },
+      {
+        "key": "B",
+        "text": "1921"
+      },
+      {
+        "key": "C",
+        "text": "1945"
+      },
+      {
+        "key": "D",
+        "text": "1928"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਭਾਰਤ ਦੀਆਂ ਯੋਜਨਾਵਾਂ ਕੁਝ ਹੱਦ ਤੱਕ ਇਸ ਤੋਂ ਪ੍ਰੇਰਿਤ ਸਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F036"
+  },
+  {
+    "questionId": "WHI-CP008-Q037-PA",
+    "englishQuestionId": "WHI-CP008-Q037",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1919 ਦੀ ਪੈਰਿਸ ਅਮਨ ਕਾਨਫ਼ਰੰਸ ਵਿੱਚ ਕਿਸ ਬਰਤਾਨਵੀ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੇ ਹਿੱਸਾ ਲਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵਿੰਸਟਨ ਚਰਚਿਲ"
+      },
+      {
+        "key": "B",
+        "text": "ਨੇਵਿਲ ਚੈਂਬਰਲੇਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਕਲੇਮੈਂਟ ਐਟਲੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਡੇਵਿਡ ਲੌਇਡ ਜਾਰਜ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਵਿਲਸਨ, ਕਲੇਮੈਂਸੋ ਅਤੇ ਓਰਲੈਂਡੋ ਹੋਰ ਮੁੱਖ ਆਗੂ ਸਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F037"
+  },
+  {
+    "questionId": "WHI-CP008-Q038-PA",
+    "englishQuestionId": "WHI-CP008-Q038",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਵਰਸਾਈ ਸੰਧੀ ਦੇ ਕਿਸ ਆਰਟੀਕਲ ਵਿੱਚ ਜੰਗ ਦਾ ਦੋਸ਼ ਜਰਮਨੀ ਉੱਤੇ ਲਾਇਆ ਗਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਆਰਟੀਕਲ 48"
+      },
+      {
+        "key": "B",
+        "text": "ਆਰਟੀਕਲ 231"
+      },
+      {
+        "key": "C",
+        "text": "ਆਰਟੀਕਲ 10"
+      },
+      {
+        "key": "D",
+        "text": "ਆਰਟੀਕਲ 370"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਸ ਨੂੰ ‘ਜੰਗੀ ਦੋਸ਼’ ਧਾਰਾ ਕਹਿੰਦੇ ਹਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F038"
+  },
+  {
+    "questionId": "WHI-CP008-Q039-PA",
+    "englishQuestionId": "WHI-CP008-Q039",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਵਰਸਾਈ ਸੰਧੀ ਨੇ ਜਰਮਨ ਫ਼ੌਜ ਦੀ ਹੱਦ ਕਿੰਨੀ ਤੈਅ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "5,00,000 ਫ਼ੌਜੀ"
+      },
+      {
+        "key": "B",
+        "text": "10,000 ਫ਼ੌਜੀ"
+      },
+      {
+        "key": "C",
+        "text": "1,00,000 ਫ਼ੌਜੀ"
+      },
+      {
+        "key": "D",
+        "text": "10,00,000 ਫ਼ੌਜੀ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਟੈਂਕਾਂ, ਪਣਡੁੱਬੀਆਂ ਅਤੇ ਹਵਾਈ ਫ਼ੌਜ ਉੱਤੇ ਵੀ ਰੋਕ ਲੱਗੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F039"
+  },
+  {
+    "questionId": "WHI-CP008-Q040-PA",
+    "englishQuestionId": "WHI-CP008-Q040",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1920 ਦੀ ਕਿਸ ਸੰਧੀ ਨੇ ਉਸਮਾਨੀ ਸਾਮਰਾਜ ਨੂੰ ਵੰਡ ਦਿੱਤਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸੇਵਰ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਵਰਸਾਈ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਟ੍ਰਾਇਨੋਨ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਨਿਊਈ ਦੀ ਸੰਧੀ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "1923 ਵਿੱਚ ਇਸ ਦੀ ਥਾਂ ਲੋਜ਼ਾਨ ਦੀ ਸੰਧੀ ਆਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F040"
+  },
+  {
+    "questionId": "WHI-CP008-Q041-PA",
+    "englishQuestionId": "WHI-CP008-Q041",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1923 ਵਿੱਚ ਤੁਰਕੀ ਗਣਰਾਜ ਕਿਸ ਨੇ ਬਣਾਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਨਵਰ ਪਾਸ਼ਾ"
+      },
+      {
+        "key": "B",
+        "text": "ਮੁਸਤਫ਼ਾ ਕਮਾਲ ਅਤਾਤੁਰਕ"
+      },
+      {
+        "key": "C",
+        "text": "ਸੁਲਤਾਨ ਅਬਦੁਲ ਹਮੀਦ ਦੂਜਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਇਸਮਤ ਇਨੋਨੂ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਉਸ ਨੇ 1924 ਵਿੱਚ ਖ਼ਿਲਾਫ਼ਤ ਖ਼ਤਮ ਕੀਤੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F041"
+  },
+  {
+    "questionId": "WHI-CP008-Q042-PA",
+    "englishQuestionId": "WHI-CP008-Q042",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਕੇਂਦਰੀ ਤਾਕਤਾਂ ਅਤੇ ਕਿਸ ਵਿਚਕਾਰ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਧੁਰੀ ਦੇਸ਼"
+      },
+      {
+        "key": "B",
+        "text": "ਪਵਿੱਤਰ ਗੱਠਜੋੜ"
+      },
+      {
+        "key": "C",
+        "text": "ਵਾਰਸਾ ਸੰਧੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਮਿੱਤਰ ਦੇਸ਼"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਮਿੱਤਰ ਦੇਸ਼ਾਂ ਵਿੱਚ ਬ੍ਰਿਟੇਨ, ਫ਼ਰਾਂਸ, ਰੂਸ, ਇਟਲੀ ਅਤੇ ਅਮਰੀਕਾ ਸਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F042"
+  },
+  {
+    "questionId": "WHI-CP008-Q043-PA",
+    "englishQuestionId": "WHI-CP008-Q043",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1916 ਦੀ ਕਿਹੜੀ ਲੜਾਈ ਫ਼ਰਾਂਸ ਦੇ ਕਿਲ੍ਹੇ ਵਾਲੇ ਸ਼ਹਿਰ ਲਈ ਦਸ ਮਹੀਨੇ ਚੱਲੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵਰਦੁਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਸੌਮ"
+      },
+      {
+        "key": "C",
+        "text": "ਈਪਰ"
+      },
+      {
+        "key": "D",
+        "text": "ਮਾਰਨ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਫ਼ਰਾਂਸੀਸੀ ਬਚਾਅ ਦੀ ਅਗਵਾਈ ਜਨਰਲ ਪੇਤਾਂ ਨੇ ਕੀਤੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F043"
+  },
+  {
+    "questionId": "WHI-CP008-Q044-PA",
+    "englishQuestionId": "WHI-CP008-Q044",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਬੈਲਜੀਅਮ ਰਾਹੀਂ ਫ਼ਰਾਂਸ ਨੂੰ ਛੇਤੀ ਹਰਾਉਣ ਦੀ ਜਰਮਨ ਯੋਜਨਾ ਕਿਹੜੀ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਡਾਅਜ਼ ਯੋਜਨਾ"
+      },
+      {
+        "key": "B",
+        "text": "ਮਾਰਸ਼ਲ ਯੋਜਨਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਸ਼ਲੀਫ਼ੇਨ ਯੋਜਨਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਯੰਗ ਯੋਜਨਾ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਹ ਸਤੰਬਰ 1914 ਵਿੱਚ ਮਾਰਨ ਦੀ ਲੜਾਈ ਵਿੱਚ ਨਾਕਾਮ ਹੋਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F044"
+  },
+  {
+    "questionId": "WHI-CP008-Q045-PA",
+    "englishQuestionId": "WHI-CP008-Q045",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਨਵੀਂ ਦਿੱਲੀ ਦਾ ਇੰਡੀਆ ਗੇਟ ਕਿਸ ਜੰਗ ਵਿੱਚ ਸ਼ਹੀਦ ਹੋਏ ਭਾਰਤੀ ਫ਼ੌਜੀਆਂ ਦੀ ਯਾਦ ਵਿੱਚ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1857 ਦੀ ਬਗ਼ਾਵਤ"
+      },
+      {
+        "key": "B",
+        "text": "ਦੂਜੀ ਵਿਸ਼ਵ ਜੰਗ"
+      },
+      {
+        "key": "C",
+        "text": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ"
+      },
+      {
+        "key": "D",
+        "text": "1971 ਦੀ ਜੰਗ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਹ ਤੀਜੀ ਅਫ਼ਗਾਨ ਜੰਗ ਦੇ ਸ਼ਹੀਦਾਂ ਦੀ ਵੀ ਯਾਦਗਾਰ ਹੈ। ਇਸ ਨੂੰ ਐਡਵਿਨ ਲੁਟੀਅਨਜ਼ ਨੇ ਬਣਾਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F045"
+  },
+  {
+    "questionId": "WHI-CP008-Q046-PA",
+    "englishQuestionId": "WHI-CP008-Q046",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਅਕਤੂਬਰ 1914 ਵਿੱਚ ਭਾਰਤੀ ਫ਼ੌਜੀਆਂ (ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਕਈ ਸਿੱਖ ਸਨ) ਨੇ ਯੂਰਪ ਵਿੱਚ ਪਹਿਲੀ ਵੱਡੀ ਲੜਾਈ ਕਿੱਥੇ ਲੜੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਈਪਰ, ਬੈਲਜੀਅਮ"
+      },
+      {
+        "key": "B",
+        "text": "ਵਰਦੁਨ, ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "C",
+        "text": "ਗੈਲੀਪੋਲੀ, ਤੁਰਕੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਰੋਮ, ਇਟਲੀ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਉਨ੍ਹਾਂ ਦੇ ਨਾਂ ਉੱਥੇ ਮੈਨਿਨ ਗੇਟ ਉੱਤੇ ਉੱਕਰੇ ਹੋਏ ਹਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F046"
+  },
+  {
+    "questionId": "WHI-CP008-Q047-PA",
+    "englishQuestionId": "WHI-CP008-Q047",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1917 ਦੇ ਇਨਕਲਾਬ ਦਾ ਕੇਂਦਰ ਪੈਤਰੋਗਰਾਦ ਅੱਜ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮਾਸਕੋ"
+      },
+      {
+        "key": "B",
+        "text": "ਵੋਲਗੋਗਰਾਦ"
+      },
+      {
+        "key": "C",
+        "text": "ਕਜ਼ਾਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਸੇਂਟ ਪੀਟਰਜ਼ਬਰਗ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "1924 ਤੋਂ 1991 ਤੱਕ ਇਸ ਦਾ ਨਾਂ ਲੈਨਿਨਗਰਾਦ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F047"
+  },
+  {
+    "questionId": "WHI-CP008-Q048-PA",
+    "englishQuestionId": "WHI-CP008-Q048",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1918–19 ਦੀ ਇਨਫਲੂਐਂਜ਼ਾ ਮਹਾਂਮਾਰੀ ਕਿਸ ਨਾਂ ਨਾਲ ਪ੍ਰਸਿੱਧ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬਲੈਕ ਡੈਥ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਪੈਨਿਸ਼ ਫਲੂ"
+      },
+      {
+        "key": "C",
+        "text": "ਹਾਂਗਕਾਂਗ ਫਲੂ"
+      },
+      {
+        "key": "D",
+        "text": "ਸਵਾਈਨ ਫਲੂ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਸ ਨਾਲ ਜੰਗ ਤੋਂ ਵੀ ਵੱਧ ਲੋਕ ਮਾਰੇ ਗਏ। ਭਾਰਤ ਵਿੱਚ ਇੱਕ ਕਰੋੜ ਤੋਂ ਵੱਧ ਮੌਤਾਂ ਹੋਈਆਂ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F048"
+  },
+  {
+    "questionId": "WHI-CP008-Q049-PA",
+    "englishQuestionId": "WHI-CP008-Q049",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਵਿੱਚ ਇਟਲੀ ਨੇ 1915 ਦੀ ਕਿਸ ਗੁਪਤ ਸੰਧੀ ਤੋਂ ਬਾਅਦ ਪਾਸਾ ਬਦਲਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਲੰਡਨ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਰੋਮ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਬੁਖ਼ਾਰੈਸਟ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਸੇਵਰ ਦੀ ਸੰਧੀ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਮਿੱਤਰ ਦੇਸ਼ਾਂ ਨੇ ਉਸ ਨੂੰ ਆਸਟਰੀਆ-ਹੰਗਰੀ ਦੀ ਜ਼ਮੀਨ ਦਾ ਵਾਅਦਾ ਕੀਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F049"
+  },
+  {
+    "questionId": "WHI-CP008-Q050-PA",
+    "englishQuestionId": "WHI-CP008-Q050",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਤੋਂ ਬਾਅਦ 1919 ਵਿੱਚ ਆਸਟਰੀਆ ਨਾਲ ਕਿਹੜੀ ਸੰਧੀ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵਰਸਾਈ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਟ੍ਰਾਇਨੋਨ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਸੇਂਟ-ਜਰਮੇਨ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਸੇਵਰ ਦੀ ਸੰਧੀ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਟ੍ਰਾਇਨੋਨ ਹੰਗਰੀ ਨਾਲ ਅਤੇ ਨਿਊਈ ਬੁਲਗਾਰੀਆ ਨਾਲ ਹੋਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F050"
+  },
+  {
+    "questionId": "WHI-CP008-Q051-PA",
+    "englishQuestionId": "WHI-CP008-Q051",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਟੈਨਨਬਰਗ ਦਾ ਕਿਹੜਾ ਜਰਮਨ ਜਰਨੈਲ ਬਾਅਦ ਵਿੱਚ ਜਰਮਨੀ ਦਾ ਰਾਸ਼ਟਰਪਤੀ ਬਣਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਲੂਡਨਡੌਰਫ਼"
+      },
+      {
+        "key": "B",
+        "text": "ਹਿੰਡਨਬਰਗ"
+      },
+      {
+        "key": "C",
+        "text": "ਮੋਲਟਕੇ"
+      },
+      {
+        "key": "D",
+        "text": "ਰੋਮੇਲ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਉਸ ਨੇ ਅਗਸਤ 1914 ਵਿੱਚ ਰੂਸੀ ਫ਼ੌਜ ਨੂੰ ਹਰਾਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F051"
+  },
+  {
+    "questionId": "WHI-CP008-Q052-PA",
+    "englishQuestionId": "WHI-CP008-Q052",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1918 ਵਿੱਚ ਮਿੱਤਰ ਫ਼ੌਜਾਂ ਦਾ ਸਰਬਉੱਚ ਕਮਾਂਡਰ ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਫਿਲਿਪ ਪੇਤਾਂ"
+      },
+      {
+        "key": "B",
+        "text": "ਡਗਲਸ ਹੇਗ"
+      },
+      {
+        "key": "C",
+        "text": "ਜੌਨ ਪਰਸ਼ਿੰਗ"
+      },
+      {
+        "key": "D",
+        "text": "ਫਰਡੀਨੈਂਡ ਫੌਸ਼"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਜੰਗਬੰਦੀ ਉੱਤੇ ਕੌਂਪੀਏਨ ਵਿੱਚ ਉਸ ਦੇ ਰੇਲ ਡੱਬੇ ਵਿੱਚ ਦਸਤਖ਼ਤ ਹੋਏ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F052"
+  },
+  {
+    "questionId": "WHI-CP008-Q053-PA",
+    "englishQuestionId": "WHI-CP008-Q053",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਰੂਸ ਦਾ ਅਕਤੂਬਰ ਇਨਕਲਾਬ ਅੱਜ ਦੇ ਕੈਲੰਡਰ ਮੁਤਾਬਕ ਨਵੰਬਰ ਵਿੱਚ ਹੋਇਆ, ਕਿਉਂਕਿ ਰੂਸ ਉਦੋਂ ਕਿਹੜਾ ਕੈਲੰਡਰ ਮੰਨਦਾ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਗ੍ਰੈਗੋਰੀਅਨ ਕੈਲੰਡਰ"
+      },
+      {
+        "key": "B",
+        "text": "ਇਸਲਾਮੀ ਕੈਲੰਡਰ"
+      },
+      {
+        "key": "C",
+        "text": "ਚੰਦਰ ਕੈਲੰਡਰ"
+      },
+      {
+        "key": "D",
+        "text": "ਜੂਲੀਅਨ ਕੈਲੰਡਰ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਹ ਗ੍ਰੈਗੋਰੀਅਨ ਕੈਲੰਡਰ ਤੋਂ 13 ਦਿਨ ਪਿੱਛੇ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F053"
+  },
+  {
+    "questionId": "WHI-CP008-Q054-PA",
+    "englishQuestionId": "WHI-CP008-Q054",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1917 ਵਿੱਚ ਵਿੰਟਰ ਪੈਲੇਸ ਉੱਤੇ ਧਾਵੇ ਦਾ ਇਸ਼ਾਰਾ ਕਿਸ ਜਹਾਜ਼ ਦੀ ਗੋਲੀ ਨਾਲ ਮਿਲਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਪੋਟੇਮਕਿਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਔਰੋਰਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਲੂਸੀਟਾਨੀਆ"
+      },
+      {
+        "key": "D",
+        "text": "ਡ੍ਰੈਡਨੌਟ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਹ ਕਰੂਜ਼ਰ ਹੁਣ ਸੇਂਟ ਪੀਟਰਜ਼ਬਰਗ ਵਿੱਚ ਅਜਾਇਬ ਘਰ ਹੈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F054"
+  },
+  {
+    "questionId": "WHI-CP008-Q055-PA",
+    "englishQuestionId": "WHI-CP008-Q055",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸੌਮ ਦੀ ਲੜਾਈ → ਸਾਰਾਏਵੋ ਕਤਲ → ਵਰਸਾਈ ਸੰਧੀ → ਅਕਤੂਬਰ ਇਨਕਲਾਬ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਾਰਾਏਵੋ ਕਤਲ → ਅਕਤੂਬਰ ਇਨਕਲਾਬ → ਸੌਮ ਦੀ ਲੜਾਈ → ਵਰਸਾਈ ਸੰਧੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਸਾਰਾਏਵੋ ਕਤਲ → ਸੌਮ ਦੀ ਲੜਾਈ → ਅਕਤੂਬਰ ਇਨਕਲਾਬ → ਵਰਸਾਈ ਸੰਧੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਅਕਤੂਬਰ ਇਨਕਲਾਬ → ਸਾਰਾਏਵੋ ਕਤਲ → ਸੌਮ ਦੀ ਲੜਾਈ → ਵਰਸਾਈ ਸੰਧੀ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਸਾਲ 1914, 1916, 1917 ਅਤੇ 1919 ਹਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F055"
+  },
+  {
+    "questionId": "WHI-CP008-Q056-PA",
+    "englishQuestionId": "WHI-CP008-Q056",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "‘ਲਾਰੈਂਸ ਆਫ਼ ਅਰੇਬੀਆ’ ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਰਬ ਬਗ਼ਾਵਤ ਦੀ ਮਦਦ ਕਰਨ ਵਾਲਾ ਬਰਤਾਨਵੀ ਅਫ਼ਸਰ"
+      },
+      {
+        "key": "B",
+        "text": "ਤੁਰਕੀ ਵਿੱਚ ਇੱਕ ਜਰਮਨ ਜਾਸੂਸ"
+      },
+      {
+        "key": "C",
+        "text": "ਅਫ਼ਰੀਕਾ ਦਾ ਇੱਕ ਫ਼ਰਾਂਸੀਸੀ ਖੋਜੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਇੱਕ ਅਮਰੀਕੀ ਤੇਲ ਵਪਾਰੀ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਟੀ. ਈ. ਲਾਰੈਂਸ ਉਸਮਾਨੀਆਂ ਵਿਰੁੱਧ ਅਰਬਾਂ ਨਾਲ ਲੜਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F056"
+  },
+  {
+    "questionId": "WHI-CP008-Q057-PA",
+    "englishQuestionId": "WHI-CP008-Q057",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਆਖ਼ਰੀ ਜ਼ਾਰ ਦੇ ਪਰਿਵਾਰ ਉੱਤੇ ਬਹੁਤ ਅਸਰ ਰੱਖਣ ਵਾਲਾ ਕਿਹੜਾ ਸਾਧੂ 1916 ਵਿੱਚ ਮਾਰਿਆ ਗਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਗੈਪੋਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਰਾਸਪੂਤਿਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਕੇਰੈਂਸਕੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਸਤੋਲੀਪਿਨ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਮੰਨਿਆ ਜਾਂਦਾ ਸੀ ਕਿ ਉਹ ਜ਼ਾਰ ਦੇ ਪੁੱਤਰ ਦੀ ਬਿਮਾਰੀ ਵਿੱਚ ਰਾਹਤ ਦਿੰਦਾ ਹੈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F057"
+  },
+  {
+    "questionId": "WHI-CP008-Q058-PA",
+    "englishQuestionId": "WHI-CP008-Q058",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਬਾਰੇ ਨਾਵਲ ‘ਆਲ ਕੁਆਇਟ ਔਨ ਦਿ ਵੈਸਟਰਨ ਫਰੰਟ’ ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਰਨੈਸਟ ਹੈਮਿੰਗਵੇ"
+      },
+      {
+        "key": "B",
+        "text": "ਲਿਓ ਤਾਲਸਤਾਏ"
+      },
+      {
+        "key": "C",
+        "text": "ਜਾਰਜ ਔਰਵੈੱਲ"
+      },
+      {
+        "key": "D",
+        "text": "ਏਰਿਕ ਮਾਰੀਆ ਰੇਮਾਰਕ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਉਹ ਆਪ ਜਰਮਨ ਫ਼ੌਜੀ ਵਜੋਂ ਲੜਿਆ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F058"
+  },
+  {
+    "questionId": "WHI-CP008-Q059-PA",
+    "englishQuestionId": "WHI-CP008-Q059",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਵਿਲਸਨ ਦੇ ਚੌਦਾਂ ਨੁਕਤਿਆਂ ਵਿੱਚ ਕੌਮਾਂ ਦੇ ਸੰਘ ਦੀ ਮੰਗ ਸੀ। ਕਿਸ ਦੇਸ਼ ਦੀ ਸੈਨੇਟ ਨੇ ਉਸ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣ ਤੋਂ ਨਾਂਹ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਮਰੀਕਾ"
+      },
+      {
+        "key": "B",
+        "text": "ਬ੍ਰਿਟੇਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਜਪਾਨ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਅਮਰੀਕੀ ਸੈਨੇਟ ਨੇ ਵਰਸਾਈ ਸੰਧੀ ਨੂੰ ਮਨਜ਼ੂਰੀ ਨਹੀਂ ਦਿੱਤੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F059"
+  },
+  {
+    "questionId": "WHI-CP008-Q060-PA",
+    "englishQuestionId": "WHI-CP008-Q060",
+    "checkpointId": "WHI-001-CP008",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਲੈਨਿਨ ਨੇ 1919 ਵਿੱਚ ਕਮਿਊਨਿਸਟ ਪਾਰਟੀਆਂ ਦੀ ਕਿਹੜੀ ਕੌਮਾਂਤਰੀ ਸੰਸਥਾ ਬਣਾਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਕੌਮਿਨਫੌਰਮ"
+      },
+      {
+        "key": "B",
+        "text": "ਕੌਮੇਕੌਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਕੌਮਿਨਟਰਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਪਹਿਲੀ ਇੰਟਰਨੈਸ਼ਨਲ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਸਟਾਲਿਨ ਨੇ 1943 ਵਿੱਚ ਇਸ ਨੂੰ ਭੰਗ ਕੀਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F060"
+  }
+]

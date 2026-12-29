@@ -49,15 +49,20 @@ test("context set exactly complements existing spelling coverage",()=>{
 });
 test("counts include the registered supplement",()=>{
  const m=pkg.metadata as Record<string,unknown>;
- assert.equal(m.questionFamilyCount,318);
- assert.equal(m.atomicAuthorityCount,5950);
- assert.equal(m.aggregateSemanticCapacity,21174580821);
+ assert.equal(m.questionFamilyCount,353);
+ assert.equal(m.atomicAuthorityCount,9371);
+ assert.equal(m.aggregateSemanticCapacity,7976108095433);
 });
 for(const set of practiceSets){
  const selector=`PUN-001-${set.cp}-${set.familyId}`;
  test(selector+" replays and exhausts the new prompts before repeating",async()=>{
   const req={packageId:"PUN-001",canonicalProblemId:selector,language:"pa" as const,
     runtimeMode:"review-only",difficulty:set.difficulty,count:Math.min(50,set.rows.length*2),seed:"expansion"};
+  // CP003 now rejects over-capacity requests instead of recycling tasks.
+  if (set.cp==="CP003" && set.familyId==="F13") {
+    req.count=set.rows.length;
+    await assert.rejects(adapter.generate({...req,count:req.count+1}),{statusCode:409});
+  }
   const batch=await adapter.generate(req);
   assert.deepEqual(batch,await adapter.generate(req));
   assert.equal(batch.questions.length,req.count);

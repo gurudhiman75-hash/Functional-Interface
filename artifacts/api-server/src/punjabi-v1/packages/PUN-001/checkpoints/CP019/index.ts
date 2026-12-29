@@ -1,3 +1,5 @@
+import { usage } from "./usage";
+import { distinctions } from "./distinctions";
 import { assembleQuestion, ordinal, requireDifficulty } from "../../../../core/assemble-question";
 import { createRng } from "../../../../core/deterministic-rng";
 import type { PunjabiDifficulty } from "../../../../core/types";
@@ -5,7 +7,7 @@ import { words, readings, contrasts } from "./words";
 
 const id=(n:number)=>"PUN-001-CP019-CONFUSABLES-A"+String(n+1).padStart(3,"0");
 // Retire A008 instead of reusing its identity for the revised interjection.
-const wordId=(i:number)=>id(i===7?92:i<20?i:i+readings.length);
+const wordId=(i:number)=>id(i===7?92:i<20?i:i+readings.length+(i>=80?1:0));
 const readingId=(i:number)=>id(20+i);
 const word=(i:number)=>words[i]![0];
 const meaning=(i:number)=>words[i]![1];
@@ -115,13 +117,48 @@ function family(familyId:string,subtype:string,difficulty:PunjabiDifficulty,rows
     generate(seed:number,requested:PunjabiDifficulty){
       requireDifficulty(requested,difficulty,"CP019 "+familyId);
       const i=ordinal(seed,semanticCapacity);
-      const q=assembleQuestion("CP019","2.0.0",{familyId,subtype,difficulty,seed:i+1,...rows[i]!});
-      const correctIndex=createRng("CP019:"+familyId+":"+Math.floor(i/4)).shuffle([0,1,2,3])[i%4]!;
+      const q=assembleQuestion("CP019","2.3.0",{familyId,subtype,difficulty,seed:i+1,...rows[i]!});
+      // The two partial blocks use complementary positions across F13 and F14.
+      const correctIndex=(familyId==="F13"||familyId==="F14") && i>=semanticCapacity-2
+        ? createRng("CP019:lexical-tail").shuffle([0,1,2,3])[(familyId==="F13"?0:2)+(i%2)]!
+        : createRng("CP019:"+familyId+":"+Math.floor(i/4)).shuffle([0,1,2,3])[i%4]!;
       const options=[...q.options];
       [options[q.correctIndex],options[correctIndex]]=[options[correctIndex]!,options[q.correctIndex]!];
       return {...q,options,correctIndex,metadata:{...q.metadata,seed}};
     }};
 }
+
+// Each target is tested in both directions with different partners.
+const lexicalId=(i:number)=>"PUN-001-CP019-LEX-"+String(i+1).padStart(3,"0");
+const matched=distinctions.map(([a,x],i)=>{
+  // Permute the terms within some pairs to vary the order of related forms.
+  const k=(i+(i%2 ? 310 : 222))%distinctions.length;
+  const j=k ^ (Math.floor(k/4)%2);
+  const [b,y]=distinctions[j]!, [c,u]=distinctions[i^1]!, [d,v]=distinctions[j^1]!;
+  const askWords=Math.floor(i/2)%2===0;
+  const prompt=askWords
+    ? lines([x,y],"ਦੋਵਾਂ ਅਰਥਾਂ ਲਈ ਢੁਕਵੇਂ ਸ਼ਬਦ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।")
+    : lines([a,b],"ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਦੇ ਸਹੀ ਅਰਥ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।");
+  const explain=(w:string,g:string,o:string,h:string)=>
+    i%3===0 ? "‘"+w+"’ — "+g+"। ‘"+o+"’ — "+h+"।" :
+    i%3===1 ? "‘"+w+"’ ਤੋਂ ਭਾਵ ਹੈ ‘"+g+"’, ਜਦਕਿ ‘"+o+"’ ਦਾ ਅਰਥ ਹੈ ‘"+h+"’।" :
+    askWords ? "‘"+g+"’ ਲਈ ‘"+w+"’ ਵਰਤਦੇ ਹਾਂ। ‘"+o+"’ ਦਾ ਅਰਥ ਹੈ ‘"+h+"’।"
+      : "‘"+w+"’ ਦਾ ਭਾਵ ਹੈ ‘"+g+"’। ਇਸ ਨਾਲ ਮਿਲਦੇ ਸ਼ਬਦ ‘"+o+"’ ਦਾ ਅਰਥ ਹੈ ‘"+h+"’।";
+  return item(prompt, askWords ? pair(a,b,c,d) : pair(x,y,u,v),
+    "1. "+explain(a,x,c,u)+"\n2. "+explain(b,y,d,v),
+    lexicalId(i),lexicalId(j),lexicalId(i^1),lexicalId(j^1));
+});
+
+const lookup=new Map<string,number>(distinctions.map(([w],i)=>[w.normalize("NFC"),i] as const));
+const applied=usage.slice(0,32).map(([a,left],i)=>{
+  const [b,right]=usage[32+((i*13+7)%32)]!;
+  const x=lookup.get(a.normalize("NFC"))!, y=lookup.get(b.normalize("NFC"))!;
+  const [c]=distinctions[x^1]!, [d]=distinctions[y^1]!;
+  const explain=(w:string,n:number)=>"‘"+w+"’ ਦਾ ਅਰਥ ਹੈ ‘"+distinctions[n]![1]+"’।";
+  return item(lines([left,right],"ਦੋਵਾਂ ਵਾਕਾਂ ਦੀਆਂ ਖ਼ਾਲੀ ਥਾਵਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਕ੍ਰਮ ਅਨੁਸਾਰ ਚੁਣੋ।"),
+    pair(a,b,c,d),"1. "+explain(a,x)+" "+explain(c,x^1)+"\n2. "+explain(b,y)+" "+explain(d,y^1),
+    lexicalId(x),lexicalId(y),lexicalId(x^1),lexicalId(y^1));
+});
 
 export const CP019_FAMILIES=[
   family("F01","CONFUSABLES_RECOGNITION","Easy",recognition),
@@ -136,8 +173,10 @@ export const CP019_FAMILIES=[
   family("F10","SINGLE_READING","Medium",meanings),
   family("F11","TWO_READINGS","Hard",comparisons),
   family("F12","PASSAGE_GAPS","Hard",editing),
+  family("F13","CONTRAST_TO_WORDS","Medium",matched.filter((_,i)=>i%4<2)),
+  family("F14","CONTRAST_TO_MEANINGS","Hard",matched.filter((_,i)=>i%4>=2)),
+  family("F15","LEXICAL_CONTEXTS","Medium",applied),
 ];
 export const CP019_BATCH_LIMITS=new Map(CP019_FAMILIES.map(f=>["PUN-001-CP019-"+f.familyId,f.semanticCapacity] as const));
 export const CP019_CAPACITY=CP019_FAMILIES.reduce((n,f)=>n+f.semanticCapacity,0);
-export const CP019_AUTHORITY_COUNT=words.length+readings.length+passages.length;
-
+export const CP019_AUTHORITY_COUNT=distinctions.length+words.length+readings.length+passages.length;

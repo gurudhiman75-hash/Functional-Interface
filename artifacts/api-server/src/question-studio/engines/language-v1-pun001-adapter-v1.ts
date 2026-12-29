@@ -1,3 +1,5 @@
+import { originBatch } from "../pun-origin-selection";
+import { CP020_AUTHORITY_COUNT, CP020_CAPACITY, CP020_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP020";
 import { cpTitles, supplements, capacities, addedCapacity, addedSources } from "../../punjabi-v1/packages/PUN-001/checkpoints/supplement";
 import { punKey } from "../pun-selection";
 import {addedFamilies, extraCapacity, extraLimits} from "../../punjabi-v1/packages/PUN-001/checkpoints/expansion";
@@ -7,7 +9,7 @@ import type {
 } from "../../punjabi-v1/core/types";
 import { CP001_FAMILIES, CP001_ADDED_CAPACITY, CP001_ADDED_WORDS, getCP001BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP001";
 import { CP002_FAMILIES, CP002_LIMITS, getCP002BreadthReport, balancedDiagnosisSeed } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP002";
-import { CP003_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP003";
+import { CP003_FAMILIES, cp003RetryStride, getCP003BreadthReport, contextCount, contextCapacity } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP003";
 import { CP004_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP004";
 import { CP005_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP005";
 import { CP006_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP006";
@@ -69,12 +71,13 @@ const baseDefinitions: readonly CpDefinition[] = [
   { cpId: "PUN-001-CP017", families: CP017_FAMILIES as readonly PunjabiFamily[] },
   { cpId: "PUN-001-CP018", families: CP018_FAMILIES as readonly PunjabiFamily[] },
   { cpId: "PUN-001-CP019", families: CP019_FAMILIES as readonly PunjabiFamily[] },
+  { cpId: "PUN-001-CP020", families: CP020_FAMILIES as readonly PunjabiFamily[] },
 ];
 
 const cpDefinitions: readonly CpDefinition[] = baseDefinitions.map(cp=>({
   ...cp, families:[...cp.families,...addedFamilies(cp.cpId.slice(-5)),
     ...supplements.filter(set=>set.cpId===cp.cpId).flatMap(set=>set.families)],
-})).concat(supplements.filter(set=>!baseDefinitions.some(cp=>cp.cpId===set.cpId)));
+})).concat(supplements.filter(set=>!baseDefinitions.some(cp=>cp.cpId===set.cpId))).sort((a,b)=>a.cpId.localeCompare(b.cpId));
 
 export const PUN_001_QUESTION_STUDIO_CP_IDS_V1 = Object.freeze(
   cpDefinitions.map((definition) => definition.cpId),
@@ -86,12 +89,13 @@ const reading = getCP014BreadthReport();
 // Frozen totals for the checkpoints whose corpora have not changed since closure.
 // F08 is registered separately through expansion, including its 123 contexts.
 const spelling = getCP002BreadthReport();
-const FIXED_AUTHORITIES = 3024 - 375;
-const FIXED_CAPACITY = 9755410957 - 9731687658;
+const FIXED_AUTHORITIES = 3024 - 375 + contextCount;
+const FIXED_CAPACITY = 9755410957 - 9731687658 + contextCapacity;
 const finiteSelectors = new Set<string>([
   ...CP015_BATCH_LIMITS.keys(), ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...CP018_BATCH_LIMITS.keys(), ...CP019_BATCH_LIMITS.keys(), ...capacities.keys(),
 ]);
 const batchLimits = new Map<string, number>([...extraLimits, ...CP014_BATCH_LIMITS, ...CP015_BATCH_LIMITS, ...CP016_BATCH_LIMITS, ...CP017_BATCH_LIMITS, ...CP018_BATCH_LIMITS, ...CP019_BATCH_LIMITS, ...capacities]);
+const cp003Capacity: Record<string, number> = getCP003BreadthReport().capacities;
 const cp001Capacity: Record<string, number> = getCP001BreadthReport().capacities;
 // The chapter runtime generates review candidates. Only an approved version
 // receives the release permissions in admin-question-conversion.
@@ -290,11 +294,11 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
     pendingEditorialCheckpoints: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
     atomicAuthorityCount: FIXED_AUTHORITIES + spelling.authorityCount + CP001_ADDED_WORDS + idioms.totalAtomicAuthorities + proverbs.totalAtomicAuthorities
       + reading.totalAtomicAuthorities
-      + CP015_AUTHORITY_COUNT + CP016_AUTHORITY_COUNT + CP017_AUTHORITY_COUNT + CP018_AUTHORITY_COUNT + CP019_AUTHORITY_COUNT + extraCapacity + addedSources,
+      + CP015_AUTHORITY_COUNT + CP016_AUTHORITY_COUNT + CP017_AUTHORITY_COUNT + CP018_AUTHORITY_COUNT + CP019_AUTHORITY_COUNT + CP020_AUTHORITY_COUNT + extraCapacity + addedSources,
     questionFamilyCount: cpDefinitions.reduce((n, cp) => n + cp.families.length, 0),
     aggregateSemanticCapacity: FIXED_CAPACITY + spelling.totalSemanticCapacity + idioms.totalSemanticCapacity + proverbs.totalSemanticCapacity
       + reading.totalSemanticCapacity
-      + CP015_CAPACITY + CP016_CAPACITY + CP017_CAPACITY + CP018_CAPACITY + CP019_CAPACITY + CP001_ADDED_CAPACITY + extraCapacity + addedCapacity,
+      + CP015_CAPACITY + CP016_CAPACITY + CP017_CAPACITY + CP018_CAPACITY + CP019_CAPACITY + CP001_ADDED_CAPACITY + CP020_CAPACITY + extraCapacity + addedCapacity,
     humanReviewApproved: false,
     chapterContentComplete: true,
     reviewOnly: false,
@@ -358,6 +362,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
     const cpOffset = stableSeed(`${baseSeed}:cp`) - 1;
     const questions: Record<string, unknown>[] = [];
     const used = request.punExcludedKeys ? new Set(request.punExcludedKeys) : undefined;
+    const selectOrigin = originBatch(used);
     const familyCounts = new Map<string, number>();
     const batchKeys = new Set<string>();
     let spellingIndex = 0;
@@ -432,7 +437,12 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           if(found)break;
         }
         if(!found)throw Object.assign(new Error("No unused CP002 questions remain for this selection."),{statusCode:409});
-      } else if (cp.cpId === "PUN-001-CP001") {
+      } else if (cp.cpId === "PUN-001-CP020") {
+        const mixed = requestedDifficulty === "Mixed" && !!selection.cpId && !selection.familyId;
+        ({ family, difficulty, generationSeed, question } = selectOrigin(
+          difficulty, mixed, selection.familyId, generationSeed, preliminarySeed - 1,
+        ));
+      } else if (cp.cpId === "PUN-001-CP001" || cp.cpId === "PUN-001-CP003") {
         // A different set of choices does not make a repeated prompt fresh.
         const mixed = requestedDifficulty === "Mixed" && !selection.familyId && !!selection.cpId && !!used;
         const eligible = selection.familyId ? [family] : cp.families.filter(f =>
@@ -449,17 +459,21 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           if (found) break;
           family = candidate;
           if (mixed) difficulty = candidate.targetDifficulties[0]!;
-          const capacity = cp001Capacity[family.familyId]!;
+          const isCP3 = cp.cpId === "PUN-001-CP003";
+          const capacity = isCP3
+            ? cp003Capacity[family.familyId] ?? batchLimits.get(cp.cpId + "-" + family.familyId)!
+            : cp001Capacity[family.familyId]!;
+          const stride = isCP3 ? cp003RetryStride(capacity) : 1;
           const attempts = Math.min(capacity, batchKeys.size + (used?.size ?? 0) + 1);
           for (let step = 0; step < attempts; step++) {
-            generationSeed = firstSeed + step;
+            generationSeed = firstSeed + (step * stride) % capacity;
             question = family.generate(generationSeed, difficulty);
             const stem = question.stem.normalize("NFC").trim();
-            if (batchKeys.has(stem)) continue;
+            if (!isCP3 && batchKeys.has(stem)) continue;
             const key = punKey(stem, question.options, question.id, question.correctIndex);
-            if (used?.has(key)) continue;
+            if (used?.has(key) || (isCP3 && batchKeys.has(key))) continue;
             familyCounts.set(family.familyId, (familyCounts.get(family.familyId) ?? 0) + 1);
-            batchKeys.add(stem);
+            batchKeys.add(isCP3 ? key : stem);
             used?.add(key);
             found = true;
             break;

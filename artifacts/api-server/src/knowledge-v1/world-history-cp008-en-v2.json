@@ -1,0 +1,2102 @@
+[
+  {
+    "questionId": "WHI-CP008-Q001",
+    "englishQuestionId": "WHI-CP008-Q001",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The First World War began in",
+    "options": [
+      {
+        "key": "A",
+        "text": "1914"
+      },
+      {
+        "key": "B",
+        "text": "1918"
+      },
+      {
+        "key": "C",
+        "text": "1939"
+      },
+      {
+        "key": "D",
+        "text": "1905"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "It lasted until 11 November 1918.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F001"
+  },
+  {
+    "questionId": "WHI-CP008-Q002",
+    "englishQuestionId": "WHI-CP008-Q002",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Whose assassination at Sarajevo started the First World War?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kaiser William II"
+      },
+      {
+        "key": "B",
+        "text": "Tsar Nicholas II"
+      },
+      {
+        "key": "C",
+        "text": "Archduke Franz Ferdinand"
+      },
+      {
+        "key": "D",
+        "text": "King George V"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "He was the heir to the throne of Austria-Hungary.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F002"
+  },
+  {
+    "questionId": "WHI-CP008-Q003",
+    "englishQuestionId": "WHI-CP008-Q003",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which three powers formed the Triple Entente?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Germany, Austria, Italy"
+      },
+      {
+        "key": "B",
+        "text": "Britain, France, Russia"
+      },
+      {
+        "key": "C",
+        "text": "Britain, USA, Japan"
+      },
+      {
+        "key": "D",
+        "text": "France, Italy, Turkey"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The Triple Alliance stood against it.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F003"
+  },
+  {
+    "questionId": "WHI-CP008-Q004",
+    "englishQuestionId": "WHI-CP008-Q004",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Triple Alliance of 1882 was made up of Germany, Austria-Hungary and",
+    "options": [
+      {
+        "key": "A",
+        "text": "Turkey"
+      },
+      {
+        "key": "B",
+        "text": "Russia"
+      },
+      {
+        "key": "C",
+        "text": "Bulgaria"
+      },
+      {
+        "key": "D",
+        "text": "Italy"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Italy joined the other side in 1915.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F004"
+  },
+  {
+    "questionId": "WHI-CP008-Q005",
+    "englishQuestionId": "WHI-CP008-Q005",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The USA entered the First World War in",
+    "options": [
+      {
+        "key": "A",
+        "text": "1914"
+      },
+      {
+        "key": "B",
+        "text": "1916"
+      },
+      {
+        "key": "C",
+        "text": "1918"
+      },
+      {
+        "key": "D",
+        "text": "1917"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Woodrow Wilson was the President.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F005"
+  },
+  {
+    "questionId": "WHI-CP008-Q006",
+    "englishQuestionId": "WHI-CP008-Q006",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which peace treaty was signed with Germany after the First World War?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Treaty of Sèvres"
+      },
+      {
+        "key": "B",
+        "text": "Treaty of Versailles"
+      },
+      {
+        "key": "C",
+        "text": "Treaty of Trianon"
+      },
+      {
+        "key": "D",
+        "text": "Treaty of Paris"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "It was signed on 28 June 1919.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F006"
+  },
+  {
+    "questionId": "WHI-CP008-Q007",
+    "englishQuestionId": "WHI-CP008-Q007",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who led the October Revolution of 1917 in Russia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Stalin"
+      },
+      {
+        "key": "B",
+        "text": "Kerensky"
+      },
+      {
+        "key": "C",
+        "text": "Lenin"
+      },
+      {
+        "key": "D",
+        "text": "Karl Marx"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "The Bolsheviks took power from the Provisional Government.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F007"
+  },
+  {
+    "questionId": "WHI-CP008-Q008",
+    "englishQuestionId": "WHI-CP008-Q008",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who was the last Tsar of Russia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Nicholas II"
+      },
+      {
+        "key": "B",
+        "text": "Alexander II"
+      },
+      {
+        "key": "C",
+        "text": "Peter the Great"
+      },
+      {
+        "key": "D",
+        "text": "Alexander III"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "He gave up the throne in March 1917.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F008"
+  },
+  {
+    "questionId": "WHI-CP008-Q009",
+    "englishQuestionId": "WHI-CP008-Q009",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘Peace, Land and Bread’ was the slogan of the",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mensheviks"
+      },
+      {
+        "key": "B",
+        "text": "Bolsheviks"
+      },
+      {
+        "key": "C",
+        "text": "Fascists"
+      },
+      {
+        "key": "D",
+        "text": "Jacobins"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Lenin used it to win the support of soldiers, peasants and workers.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F009"
+  },
+  {
+    "questionId": "WHI-CP008-Q010",
+    "englishQuestionId": "WHI-CP008-Q010",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which body for world peace was set up in 1920 after the First World War?",
+    "options": [
+      {
+        "key": "A",
+        "text": "United Nations"
+      },
+      {
+        "key": "B",
+        "text": "NATO"
+      },
+      {
+        "key": "C",
+        "text": "European Union"
+      },
+      {
+        "key": "D",
+        "text": "League of Nations"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Its headquarters were at Geneva.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F010"
+  },
+  {
+    "questionId": "WHI-CP008-Q011",
+    "englishQuestionId": "WHI-CP008-Q011",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "On which date did the fighting in the First World War stop?",
+    "options": [
+      {
+        "key": "A",
+        "text": "11 November 1918"
+      },
+      {
+        "key": "B",
+        "text": "28 June 1919"
+      },
+      {
+        "key": "C",
+        "text": "28 July 1914"
+      },
+      {
+        "key": "D",
+        "text": "8 May 1945"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "The day is kept as Armistice or Remembrance Day.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F011"
+  },
+  {
+    "questionId": "WHI-CP008-Q012",
+    "englishQuestionId": "WHI-CP008-Q012",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who ruled Germany as Kaiser during the First World War?",
+    "options": [
+      {
+        "key": "A",
+        "text": "William I"
+      },
+      {
+        "key": "B",
+        "text": "Bismarck"
+      },
+      {
+        "key": "C",
+        "text": "William II"
+      },
+      {
+        "key": "D",
+        "text": "Hindenburg"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "He fled to the Netherlands in November 1918.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F012"
+  },
+  {
+    "questionId": "WHI-CP008-Q013",
+    "englishQuestionId": "WHI-CP008-Q013",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The war of 1914–18 on the Western Front is best known for fighting from",
+    "options": [
+      {
+        "key": "A",
+        "text": "castles"
+      },
+      {
+        "key": "B",
+        "text": "horseback"
+      },
+      {
+        "key": "C",
+        "text": "trenches"
+      },
+      {
+        "key": "D",
+        "text": "desert forts"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "The trench lines ran from the North Sea to Switzerland.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F013"
+  },
+  {
+    "questionId": "WHI-CP008-Q014",
+    "englishQuestionId": "WHI-CP008-Q014",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Lenin’s political party was the",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bolshevik Party"
+      },
+      {
+        "key": "B",
+        "text": "Menshevik Party"
+      },
+      {
+        "key": "C",
+        "text": "Labour Party"
+      },
+      {
+        "key": "D",
+        "text": "Nazi Party"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "‘Bolshevik’ means a member of the majority.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F014"
+  },
+  {
+    "questionId": "WHI-CP008-Q015",
+    "englishQuestionId": "WHI-CP008-Q015",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who gave the ‘Fourteen Points’ for peace in 1918?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lloyd George"
+      },
+      {
+        "key": "B",
+        "text": "Georges Clemenceau"
+      },
+      {
+        "key": "C",
+        "text": "Franklin Roosevelt"
+      },
+      {
+        "key": "D",
+        "text": "Woodrow Wilson"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "He was the President of the USA.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F015"
+  },
+  {
+    "questionId": "WHI-CP008-Q016",
+    "englishQuestionId": "WHI-CP008-Q016",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which empire fought on the side of Germany in the First World War?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Russian Empire"
+      },
+      {
+        "key": "B",
+        "text": "Ottoman Empire"
+      },
+      {
+        "key": "C",
+        "text": "British Empire"
+      },
+      {
+        "key": "D",
+        "text": "Japanese Empire"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "It joined the Central Powers in late 1914.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F016"
+  },
+  {
+    "questionId": "WHI-CP008-Q017",
+    "englishQuestionId": "WHI-CP008-Q017",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The USSR (Soviet Union) was formed in",
+    "options": [
+      {
+        "key": "A",
+        "text": "1922"
+      },
+      {
+        "key": "B",
+        "text": "1917"
+      },
+      {
+        "key": "C",
+        "text": "1924"
+      },
+      {
+        "key": "D",
+        "text": "1945"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Russia, Ukraine, Belarus and Transcaucasia were its first members.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F017"
+  },
+  {
+    "questionId": "WHI-CP008-Q018",
+    "englishQuestionId": "WHI-CP008-Q018",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who became the leader of the Soviet Union after Lenin’s death in 1924?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Leon Trotsky"
+      },
+      {
+        "key": "B",
+        "text": "Nikita Khrushchev"
+      },
+      {
+        "key": "C",
+        "text": "Joseph Stalin"
+      },
+      {
+        "key": "D",
+        "text": "Alexander Kerensky"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "He ruled until his death in 1953.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F018"
+  },
+  {
+    "questionId": "WHI-CP008-Q019",
+    "englishQuestionId": "WHI-CP008-Q019",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which country declared war first in July 1914?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Germany"
+      },
+      {
+        "key": "B",
+        "text": "Austria-Hungary"
+      },
+      {
+        "key": "C",
+        "text": "Russia"
+      },
+      {
+        "key": "D",
+        "text": "Britain"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "It declared war on Serbia on 28 July.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F019"
+  },
+  {
+    "questionId": "WHI-CP008-Q020",
+    "englishQuestionId": "WHI-CP008-Q020",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Britain joined the war in August 1914 after Germany invaded",
+    "options": [
+      {
+        "key": "A",
+        "text": "Poland"
+      },
+      {
+        "key": "B",
+        "text": "Serbia"
+      },
+      {
+        "key": "C",
+        "text": "Netherlands"
+      },
+      {
+        "key": "D",
+        "text": "Belgium"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "A treaty of 1839 had promised Belgium’s neutrality.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F020"
+  },
+  {
+    "questionId": "WHI-CP008-Q021",
+    "englishQuestionId": "WHI-CP008-Q021",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Gavrilo Princip, who shot the Archduke, was a",
+    "options": [
+      {
+        "key": "A",
+        "text": "Russian"
+      },
+      {
+        "key": "B",
+        "text": "German"
+      },
+      {
+        "key": "C",
+        "text": "Hungarian"
+      },
+      {
+        "key": "D",
+        "text": "Bosnian Serb"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "He was linked with the group Young Bosnia.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F021"
+  },
+  {
+    "questionId": "WHI-CP008-Q022",
+    "englishQuestionId": "WHI-CP008-Q022",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "In which battle were tanks used for the first time?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Verdun"
+      },
+      {
+        "key": "B",
+        "text": "Somme"
+      },
+      {
+        "key": "C",
+        "text": "Marne"
+      },
+      {
+        "key": "D",
+        "text": "Gallipoli"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The British used them in September 1916.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F022"
+  },
+  {
+    "questionId": "WHI-CP008-Q023",
+    "englishQuestionId": "WHI-CP008-Q023",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which was the biggest naval battle of the First World War?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trafalgar"
+      },
+      {
+        "key": "B",
+        "text": "Midway"
+      },
+      {
+        "key": "C",
+        "text": "Jutland"
+      },
+      {
+        "key": "D",
+        "text": "Tsushima"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "The British and German fleets fought it in 1916.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F023"
+  },
+  {
+    "questionId": "WHI-CP008-Q024",
+    "englishQuestionId": "WHI-CP008-Q024",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Allied attack at Gallipoli in 1915 failed against",
+    "options": [
+      {
+        "key": "A",
+        "text": "Turkey"
+      },
+      {
+        "key": "B",
+        "text": "Germany"
+      },
+      {
+        "key": "C",
+        "text": "Bulgaria"
+      },
+      {
+        "key": "D",
+        "text": "Austria"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Mustafa Kemal became famous as a commander there.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F024"
+  },
+  {
+    "questionId": "WHI-CP008-Q025",
+    "englishQuestionId": "WHI-CP008-Q025",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Poison gas was first used on a large scale in 1915 at",
+    "options": [
+      {
+        "key": "A",
+        "text": "Somme"
+      },
+      {
+        "key": "B",
+        "text": "Ypres"
+      },
+      {
+        "key": "C",
+        "text": "Verdun"
+      },
+      {
+        "key": "D",
+        "text": "Tannenberg"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The German army released chlorine gas there.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F025"
+  },
+  {
+    "questionId": "WHI-CP008-Q026",
+    "englishQuestionId": "WHI-CP008-Q026",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The British ship sunk by a German submarine in May 1915 was the",
+    "options": [
+      {
+        "key": "A",
+        "text": "Titanic"
+      },
+      {
+        "key": "B",
+        "text": "Bismarck"
+      },
+      {
+        "key": "C",
+        "text": "Endeavour"
+      },
+      {
+        "key": "D",
+        "text": "Lusitania"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "The dead included 128 Americans.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F026"
+  },
+  {
+    "questionId": "WHI-CP008-Q027",
+    "englishQuestionId": "WHI-CP008-Q027",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Zimmermann Telegram of 1917 offered an alliance against the USA to",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mexico"
+      },
+      {
+        "key": "B",
+        "text": "Japan"
+      },
+      {
+        "key": "C",
+        "text": "Cuba"
+      },
+      {
+        "key": "D",
+        "text": "Canada"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "British codebreakers read the German message.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F027"
+  },
+  {
+    "questionId": "WHI-CP008-Q028",
+    "englishQuestionId": "WHI-CP008-Q028",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Russia left the First World War through the Treaty of",
+    "options": [
+      {
+        "key": "A",
+        "text": "Versailles"
+      },
+      {
+        "key": "B",
+        "text": "Sèvres"
+      },
+      {
+        "key": "C",
+        "text": "Brest-Litovsk"
+      },
+      {
+        "key": "D",
+        "text": "Portsmouth"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "It was signed in March 1918 and Russia lost large areas.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F028"
+  },
+  {
+    "questionId": "WHI-CP008-Q029",
+    "englishQuestionId": "WHI-CP008-Q029",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who headed the Provisional Government of Russia when Lenin took power?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Leon Trotsky"
+      },
+      {
+        "key": "B",
+        "text": "Rasputin"
+      },
+      {
+        "key": "C",
+        "text": "Alexander Kerensky"
+      },
+      {
+        "key": "D",
+        "text": "Pyotr Stolypin"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "He fled Petrograd in November 1917.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F029"
+  },
+  {
+    "questionId": "WHI-CP008-Q030",
+    "englishQuestionId": "WHI-CP008-Q030",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who organised and led the Red Army in the Russian Civil War?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Leon Trotsky"
+      },
+      {
+        "key": "B",
+        "text": "Joseph Stalin"
+      },
+      {
+        "key": "C",
+        "text": "Alexander Kerensky"
+      },
+      {
+        "key": "D",
+        "text": "Admiral Kolchak"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "He was later expelled by Stalin and killed in Mexico in 1940.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F030"
+  },
+  {
+    "questionId": "WHI-CP008-Q031",
+    "englishQuestionId": "WHI-CP008-Q031",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘Bloody Sunday’ of 1905 took place in which city?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Moscow"
+      },
+      {
+        "key": "B",
+        "text": "Kiev"
+      },
+      {
+        "key": "C",
+        "text": "Warsaw"
+      },
+      {
+        "key": "D",
+        "text": "St Petersburg"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Soldiers fired on workers led by Father Gapon.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F031"
+  },
+  {
+    "questionId": "WHI-CP008-Q032",
+    "englishQuestionId": "WHI-CP008-Q032",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The elected parliament that the Tsar allowed after 1905 was the",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reichstag"
+      },
+      {
+        "key": "B",
+        "text": "Duma"
+      },
+      {
+        "key": "C",
+        "text": "Diet"
+      },
+      {
+        "key": "D",
+        "text": "Knesset"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The Tsar dissolved the first one within 75 days.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F032"
+  },
+  {
+    "questionId": "WHI-CP008-Q033",
+    "englishQuestionId": "WHI-CP008-Q033",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Lenin’s plan of April 1917 for Russia is known as the",
+    "options": [
+      {
+        "key": "A",
+        "text": "April Theses"
+      },
+      {
+        "key": "B",
+        "text": "Fourteen Points"
+      },
+      {
+        "key": "C",
+        "text": "New Deal"
+      },
+      {
+        "key": "D",
+        "text": "Five-Year Plan"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "He asked for peace, land for peasants and nationalised banks.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F033"
+  },
+  {
+    "questionId": "WHI-CP008-Q034",
+    "englishQuestionId": "WHI-CP008-Q034",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which policy of 1921 allowed some private trade in Soviet Russia?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Collectivisation"
+      },
+      {
+        "key": "B",
+        "text": "War Communism"
+      },
+      {
+        "key": "C",
+        "text": "New Economic Policy"
+      },
+      {
+        "key": "D",
+        "text": "Perestroika"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Lenin brought it in after years of civil war.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F034"
+  },
+  {
+    "questionId": "WHI-CP008-Q035",
+    "englishQuestionId": "WHI-CP008-Q035",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "A ‘kolkhoz’ in the Soviet Union was a",
+    "options": [
+      {
+        "key": "A",
+        "text": "secret police force"
+      },
+      {
+        "key": "B",
+        "text": "collective farm"
+      },
+      {
+        "key": "C",
+        "text": "labour camp"
+      },
+      {
+        "key": "D",
+        "text": "workers’ council"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "Stalin forced peasants to join these from 1929.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F035"
+  },
+  {
+    "questionId": "WHI-CP008-Q036",
+    "englishQuestionId": "WHI-CP008-Q036",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The first Five-Year Plan of the Soviet Union began in",
+    "options": [
+      {
+        "key": "A",
+        "text": "1917"
+      },
+      {
+        "key": "B",
+        "text": "1921"
+      },
+      {
+        "key": "C",
+        "text": "1945"
+      },
+      {
+        "key": "D",
+        "text": "1928"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "India’s plans were partly inspired by it.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F036"
+  },
+  {
+    "questionId": "WHI-CP008-Q037",
+    "englishQuestionId": "WHI-CP008-Q037",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which British Prime Minister took part in the Paris Peace Conference of 1919?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Winston Churchill"
+      },
+      {
+        "key": "B",
+        "text": "Neville Chamberlain"
+      },
+      {
+        "key": "C",
+        "text": "Clement Attlee"
+      },
+      {
+        "key": "D",
+        "text": "David Lloyd George"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "Wilson, Clemenceau and Orlando were the other main leaders.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F037"
+  },
+  {
+    "questionId": "WHI-CP008-Q038",
+    "englishQuestionId": "WHI-CP008-Q038",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which article of the Treaty of Versailles blamed Germany for the war?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Article 48"
+      },
+      {
+        "key": "B",
+        "text": "Article 231"
+      },
+      {
+        "key": "C",
+        "text": "Article 10"
+      },
+      {
+        "key": "D",
+        "text": "Article 370"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "It is called the War Guilt Clause.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F038"
+  },
+  {
+    "questionId": "WHI-CP008-Q039",
+    "englishQuestionId": "WHI-CP008-Q039",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The Treaty of Versailles limited the German army to",
+    "options": [
+      {
+        "key": "A",
+        "text": "5,00,000 men"
+      },
+      {
+        "key": "B",
+        "text": "10,000 men"
+      },
+      {
+        "key": "C",
+        "text": "1,00,000 men"
+      },
+      {
+        "key": "D",
+        "text": "10,00,000 men"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Tanks, submarines and an air force were also banned.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F039"
+  },
+  {
+    "questionId": "WHI-CP008-Q040",
+    "englishQuestionId": "WHI-CP008-Q040",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which treaty of 1920 broke up the Ottoman Empire?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Treaty of Sèvres"
+      },
+      {
+        "key": "B",
+        "text": "Treaty of Versailles"
+      },
+      {
+        "key": "C",
+        "text": "Treaty of Trianon"
+      },
+      {
+        "key": "D",
+        "text": "Treaty of Neuilly"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "The Treaty of Lausanne replaced it in 1923.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F040"
+  },
+  {
+    "questionId": "WHI-CP008-Q041",
+    "englishQuestionId": "WHI-CP008-Q041",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Who founded the Republic of Turkey in 1923?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Enver Pasha"
+      },
+      {
+        "key": "B",
+        "text": "Mustafa Kemal Atatürk"
+      },
+      {
+        "key": "C",
+        "text": "Sultan Abdul Hamid II"
+      },
+      {
+        "key": "D",
+        "text": "Ismet Inönü"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "He ended the Caliphate in 1924.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F041"
+  },
+  {
+    "questionId": "WHI-CP008-Q042",
+    "englishQuestionId": "WHI-CP008-Q042",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The First World War was fought by the Central Powers against the",
+    "options": [
+      {
+        "key": "A",
+        "text": "Axis Powers"
+      },
+      {
+        "key": "B",
+        "text": "Holy Alliance"
+      },
+      {
+        "key": "C",
+        "text": "Warsaw Pact"
+      },
+      {
+        "key": "D",
+        "text": "Allied Powers"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "The Allied side included Britain, France, Russia, Italy and the USA.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F042"
+  },
+  {
+    "questionId": "WHI-CP008-Q043",
+    "englishQuestionId": "WHI-CP008-Q043",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which battle of 1916 was fought around a French fortress town for ten months?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Verdun"
+      },
+      {
+        "key": "B",
+        "text": "Somme"
+      },
+      {
+        "key": "C",
+        "text": "Ypres"
+      },
+      {
+        "key": "D",
+        "text": "Marne"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "General Pétain led the French defence.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F043"
+  },
+  {
+    "questionId": "WHI-CP008-Q044",
+    "englishQuestionId": "WHI-CP008-Q044",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Which German plan aimed to defeat France quickly through Belgium?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dawes Plan"
+      },
+      {
+        "key": "B",
+        "text": "Marshall Plan"
+      },
+      {
+        "key": "C",
+        "text": "Schlieffen Plan"
+      },
+      {
+        "key": "D",
+        "text": "Young Plan"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "It failed at the Battle of the Marne in September 1914.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F044"
+  },
+  {
+    "questionId": "WHI-CP008-Q045",
+    "englishQuestionId": "WHI-CP008-Q045",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "India Gate in New Delhi honours Indian soldiers who died in the",
+    "options": [
+      {
+        "key": "A",
+        "text": "Revolt of 1857"
+      },
+      {
+        "key": "B",
+        "text": "Second World War"
+      },
+      {
+        "key": "C",
+        "text": "First World War"
+      },
+      {
+        "key": "D",
+        "text": "1971 War"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "It also honours those of the Third Afghan War. Edwin Lutyens designed it.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F045"
+  },
+  {
+    "questionId": "WHI-CP008-Q046",
+    "englishQuestionId": "WHI-CP008-Q046",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "Where did Indian troops, many of them Sikhs, fight their first big battle in Europe in October 1914?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ypres, Belgium"
+      },
+      {
+        "key": "B",
+        "text": "Verdun, France"
+      },
+      {
+        "key": "C",
+        "text": "Gallipoli, Turkey"
+      },
+      {
+        "key": "D",
+        "text": "Rome, Italy"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "Their names are carved on the Menin Gate there.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F046"
+  },
+  {
+    "questionId": "WHI-CP008-Q047",
+    "englishQuestionId": "WHI-CP008-Q047",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "What is Petrograd, the centre of the 1917 revolution, called today?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Moscow"
+      },
+      {
+        "key": "B",
+        "text": "Volgograd"
+      },
+      {
+        "key": "C",
+        "text": "Kazan"
+      },
+      {
+        "key": "D",
+        "text": "St Petersburg"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "It was named Leningrad from 1924 to 1991.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F047"
+  },
+  {
+    "questionId": "WHI-CP008-Q048",
+    "englishQuestionId": "WHI-CP008-Q048",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "The influenza pandemic of 1918–19 is popularly called the",
+    "options": [
+      {
+        "key": "A",
+        "text": "Black Death"
+      },
+      {
+        "key": "B",
+        "text": "Spanish flu"
+      },
+      {
+        "key": "C",
+        "text": "Hong Kong flu"
+      },
+      {
+        "key": "D",
+        "text": "Swine flu"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "It killed more people than the war itself. India lost over a crore.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F048"
+  },
+  {
+    "questionId": "WHI-CP008-Q049",
+    "englishQuestionId": "WHI-CP008-Q049",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "In the First World War, Italy changed sides after which secret treaty of 1915?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Treaty of London"
+      },
+      {
+        "key": "B",
+        "text": "Treaty of Rome"
+      },
+      {
+        "key": "C",
+        "text": "Treaty of Bucharest"
+      },
+      {
+        "key": "D",
+        "text": "Treaty of Sèvres"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "The Allies promised it land from Austria-Hungary.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F049"
+  },
+  {
+    "questionId": "WHI-CP008-Q050",
+    "englishQuestionId": "WHI-CP008-Q050",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which treaty with Austria followed the First World War in 1919?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Treaty of Versailles"
+      },
+      {
+        "key": "B",
+        "text": "Treaty of Trianon"
+      },
+      {
+        "key": "C",
+        "text": "Treaty of Saint-Germain"
+      },
+      {
+        "key": "D",
+        "text": "Treaty of Sèvres"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Trianon was signed with Hungary and Neuilly with Bulgaria.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F050"
+  },
+  {
+    "questionId": "WHI-CP008-Q051",
+    "englishQuestionId": "WHI-CP008-Q051",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Who was the German commander at Tannenberg who later became the President of Germany?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ludendorff"
+      },
+      {
+        "key": "B",
+        "text": "Hindenburg"
+      },
+      {
+        "key": "C",
+        "text": "Moltke"
+      },
+      {
+        "key": "D",
+        "text": "Rommel"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "He defeated the Russian army in August 1914.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F051"
+  },
+  {
+    "questionId": "WHI-CP008-Q052",
+    "englishQuestionId": "WHI-CP008-Q052",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Who was the supreme commander of the Allied armies in 1918?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Philippe Pétain"
+      },
+      {
+        "key": "B",
+        "text": "Douglas Haig"
+      },
+      {
+        "key": "C",
+        "text": "John Pershing"
+      },
+      {
+        "key": "D",
+        "text": "Ferdinand Foch"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "The armistice was signed in his railway carriage at Compiègne.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F052"
+  },
+  {
+    "questionId": "WHI-CP008-Q053",
+    "englishQuestionId": "WHI-CP008-Q053",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Russia’s October Revolution took place in November by the modern calendar because Russia then used the",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gregorian calendar"
+      },
+      {
+        "key": "B",
+        "text": "Islamic calendar"
+      },
+      {
+        "key": "C",
+        "text": "Lunar calendar"
+      },
+      {
+        "key": "D",
+        "text": "Julian calendar"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "It was 13 days behind the Gregorian calendar.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F053"
+  },
+  {
+    "questionId": "WHI-CP008-Q054",
+    "englishQuestionId": "WHI-CP008-Q054",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which ship fired the signal shot for the storming of the Winter Palace in 1917?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Potemkin"
+      },
+      {
+        "key": "B",
+        "text": "Aurora"
+      },
+      {
+        "key": "C",
+        "text": "Lusitania"
+      },
+      {
+        "key": "D",
+        "text": "Dreadnought"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "The cruiser is now a museum in St Petersburg.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F054"
+  },
+  {
+    "questionId": "WHI-CP008-Q055",
+    "englishQuestionId": "WHI-CP008-Q055",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which is the correct order of these events?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Battle of the Somme → Sarajevo murder → Treaty of Versailles → October Revolution"
+      },
+      {
+        "key": "B",
+        "text": "Sarajevo murder → October Revolution → Battle of the Somme → Treaty of Versailles"
+      },
+      {
+        "key": "C",
+        "text": "Sarajevo murder → Battle of the Somme → October Revolution → Treaty of Versailles"
+      },
+      {
+        "key": "D",
+        "text": "October Revolution → Sarajevo murder → Battle of the Somme → Treaty of Versailles"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "The years are 1914, 1916, 1917 and 1919.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F055"
+  },
+  {
+    "questionId": "WHI-CP008-Q056",
+    "englishQuestionId": "WHI-CP008-Q056",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Who was ‘Lawrence of Arabia’?",
+    "options": [
+      {
+        "key": "A",
+        "text": "A British officer in the Arab revolt"
+      },
+      {
+        "key": "B",
+        "text": "A German spy in Turkey"
+      },
+      {
+        "key": "C",
+        "text": "A French explorer of Africa"
+      },
+      {
+        "key": "D",
+        "text": "An American oil trader"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "T. E. Lawrence fought beside the Arabs against the Ottomans.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F056"
+  },
+  {
+    "questionId": "WHI-CP008-Q057",
+    "englishQuestionId": "WHI-CP008-Q057",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which monk had great influence over the last Tsar’s family and was killed in 1916?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Gapon"
+      },
+      {
+        "key": "B",
+        "text": "Rasputin"
+      },
+      {
+        "key": "C",
+        "text": "Kerensky"
+      },
+      {
+        "key": "D",
+        "text": "Stolypin"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "He was believed to ease the illness of the Tsar’s son.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F057"
+  },
+  {
+    "questionId": "WHI-CP008-Q058",
+    "englishQuestionId": "WHI-CP008-Q058",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "The novel ‘All Quiet on the Western Front’ about the First World War was written by",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ernest Hemingway"
+      },
+      {
+        "key": "B",
+        "text": "Leo Tolstoy"
+      },
+      {
+        "key": "C",
+        "text": "George Orwell"
+      },
+      {
+        "key": "D",
+        "text": "Erich Maria Remarque"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "He had himself fought as a German soldier.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F058"
+  },
+  {
+    "questionId": "WHI-CP008-Q059",
+    "englishQuestionId": "WHI-CP008-Q059",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Wilson’s Fourteen Points asked for a general association of nations. Which country’s Senate refused to join it?",
+    "options": [
+      {
+        "key": "A",
+        "text": "USA"
+      },
+      {
+        "key": "B",
+        "text": "Britain"
+      },
+      {
+        "key": "C",
+        "text": "France"
+      },
+      {
+        "key": "D",
+        "text": "Japan"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "The US Senate did not approve the Treaty of Versailles.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F059"
+  },
+  {
+    "questionId": "WHI-CP008-Q060",
+    "englishQuestionId": "WHI-CP008-Q060",
+    "checkpointId": "WHI-001-CP008",
+    "language": "en",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "Which international body of Communist parties did Lenin set up in 1919?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cominform"
+      },
+      {
+        "key": "B",
+        "text": "Comecon"
+      },
+      {
+        "key": "C",
+        "text": "Comintern"
+      },
+      {
+        "key": "D",
+        "text": "First International"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "Stalin dissolved it in 1943.",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP008-F060"
+  }
+]

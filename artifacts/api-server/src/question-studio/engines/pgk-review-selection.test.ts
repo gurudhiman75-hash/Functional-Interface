@@ -3,7 +3,7 @@ import test from "node:test";
 import { hasNativeReplaySeed, nativeSourceQuestion } from "../persisted-native-review-format";
 import {
   knowledgeV1Pgk001QuestionStudioAdapterV1 as adapter,
-  PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1 as pools,
+  pgkActiveCorpora as pools,
   pgkConflictingIds, pgkQuestionKey, replayPgk001Question,
 } from "./knowledge-v1-pgk001-adapter-v1";
 import { pgkExtensionCandidates } from "./knowledge-v1-pgk001-extensions-v1";
@@ -11,7 +11,7 @@ import { pgkExtensionCandidates } from "./knowledge-v1-pgk001-extensions-v1";
 const request = { packageId: "PGK-001", count: 10, difficulty: "Medium" };
 test("fresh Punjab GK draws exclude saved IDs and identical questions even with the same shuffle", async () => {
   const original = (await adapter.generate(request)).questions;
-  assert.equal(original[0]?.questionId, "PGK-001-CP005-Q020");
+  assert.equal(original[0]?.questionId, "PGK-001-QL-140-R04");
   const excluded = new Set(original.map(q => String(q.questionId)));
   const next = (await adapter.generate({ ...request, pgkExcludedQuestionIds: excluded })).questions;
   assert.equal(next.length, 10);

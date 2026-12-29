@@ -564,6 +564,10 @@ function materialCostDraft(prototypeId: MenCp007Wave02PrototypeId, seed: string,
   const tsa = 2n * (length * breadth + breadth * height + height * length);
   const baseArea = length * breadth;
   const cost = volume * rate;
+  // When height equals the rate, pricing the base repeats the raw volume.
+  const omittedDimension: WrongAnswer = baseArea * rate === volume
+    ? { value: q(length * height * rate), misconceptionId: "OMITTED_BREADTH", explanation: "multiplying length and height by the rate but leaving out the breadth" }
+    : { value: q(baseArea * rate), misconceptionId: "OMITTED_HEIGHT", explanation: "pricing only the rectangular base area and omitting the block's height" };
   const answer = q(cost);
   return {
     state: makeState(prototypeId, seed, "₹", "UNIT", { length, breadth, height, rate, volume }, { answer }),
@@ -572,7 +576,7 @@ function materialCostDraft(prototypeId: MenCp007Wave02PrototypeId, seed: string,
     wrongAnswers: [
       { value: q(volume), misconceptionId: "REPORTED_VOLUME", explanation: "stopping at the block's volume and not applying the price per cubic metre" },
       { value: q(tsa * rate), misconceptionId: "USED_SURFACE_AREA_RATE", explanation: "multiplying total surface area by the cubic-metre rate" },
-      { value: q(baseArea * rate), misconceptionId: "OMITTED_HEIGHT", explanation: "pricing only the rectangular base area and omitting the block's height" },
+      omittedDimension,
     ],
     keyRule: "Material cost at a cubic-metre rate equals volume × rate. Keep the rate dimension aligned with the measured quantity.",
     steps: [

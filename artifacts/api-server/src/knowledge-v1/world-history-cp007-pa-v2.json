@@ -1,0 +1,2102 @@
+[
+  {
+    "questionId": "WHI-CP007-Q001-PA",
+    "englishQuestionId": "WHI-CP007-Q001",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1884–85 ਦੀ ਬਰਲਿਨ ਕਾਨਫ਼ਰੰਸ ਕਿਸ ਇਲਾਕੇ ਦੇ ਦਾਅਵੇ ਨਿਪਟਾਉਣ ਲਈ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਫ਼ਰੀਕਾ"
+      },
+      {
+        "key": "B",
+        "text": "ਚੀਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਭਾਰਤ"
+      },
+      {
+        "key": "D",
+        "text": "ਬਾਲਕਨ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਸ ਵਿੱਚ ਕਿਸੇ ਅਫ਼ਰੀਕੀ ਹਾਕਮ ਨੂੰ ਨਹੀਂ ਸੱਦਿਆ ਗਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F001"
+  },
+  {
+    "questionId": "WHI-CP007-Q002-PA",
+    "englishQuestionId": "WHI-CP007-Q002",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਕਿਸ ਮਹਾਂਦੀਪ ਨੂੰ ‘ਹਨੇਰਾ ਮਹਾਂਦੀਪ’ ਕਿਹਾ ਜਾਂਦਾ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਏਸ਼ੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਆਸਟ੍ਰੇਲੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਅਫ਼ਰੀਕਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਦੱਖਣੀ ਅਮਰੀਕਾ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "19ਵੀਂ ਸਦੀ ਤੋਂ ਪਹਿਲਾਂ ਯੂਰਪੀ ਲੋਕ ਇਸ ਦੇ ਅੰਦਰਲੇ ਹਿੱਸੇ ਬਾਰੇ ਬਹੁਤ ਘੱਟ ਜਾਣਦੇ ਸਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F002"
+  },
+  {
+    "questionId": "WHI-CP007-Q003-PA",
+    "englishQuestionId": "WHI-CP007-Q003",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਕਾਂਗੋ ਫ੍ਰੀ ਸਟੇਟ ਕਿਸ ਦੇਸ਼ ਦੇ ਰਾਜੇ ਦੀ ਨਿੱਜੀ ਜਾਇਦਾਦ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜਰਮਨੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਬੈਲਜੀਅਮ"
+      },
+      {
+        "key": "C",
+        "text": "ਇਟਲੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਪੁਰਤਗਾਲ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "1908 ਤੱਕ ਇਹ ਲਿਓਪੋਲਡ ਦੂਜੇ ਕੋਲ ਰਿਹਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F003"
+  },
+  {
+    "questionId": "WHI-CP007-Q004-PA",
+    "englishQuestionId": "WHI-CP007-Q004",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਅਫ਼ੀਮ ਦੀਆਂ ਜੰਗਾਂ ਬ੍ਰਿਟੇਨ ਅਤੇ ਕਿਸ ਵਿਚਕਾਰ ਹੋਈਆਂ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜਪਾਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਭਾਰਤ"
+      },
+      {
+        "key": "C",
+        "text": "ਬਰਮਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਚੀਨ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਚੀਨ ਨੇ ਅਫ਼ੀਮ ਦਾ ਵਪਾਰ ਰੋਕਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕੀਤੀ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F004"
+  },
+  {
+    "questionId": "WHI-CP007-Q005-PA",
+    "englishQuestionId": "WHI-CP007-Q005",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਪਹਿਲੀ ਅਫ਼ੀਮ ਜੰਗ ਤੋਂ ਬਾਅਦ ਚੀਨ ਨੇ ਬ੍ਰਿਟੇਨ ਨੂੰ ਕਿਹੜੀ ਥਾਂ ਦਿੱਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮਕਾਊ"
+      },
+      {
+        "key": "B",
+        "text": "ਸ਼ੰਘਾਈ"
+      },
+      {
+        "key": "C",
+        "text": "ਤਾਈਵਾਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਹਾਂਗਕਾਂਗ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਹ 1997 ਵਿੱਚ ਚੀਨ ਨੂੰ ਵਾਪਸ ਕੀਤੀ ਗਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F005"
+  },
+  {
+    "questionId": "WHI-CP007-Q006-PA",
+    "englishQuestionId": "WHI-CP007-Q006",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1899–1901 ਦੀ ਬੌਕਸਰ ਬਗ਼ਾਵਤ ਕਿੱਥੇ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜਪਾਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਚੀਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਕੋਰੀਆ"
+      },
+      {
+        "key": "D",
+        "text": "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਬਾਗ਼ੀਆਂ ਨੇ ਵਿਦੇਸ਼ੀਆਂ ਅਤੇ ਈਸਾਈ ਮਿਸ਼ਨਾਂ ਉੱਤੇ ਹਮਲੇ ਕੀਤੇ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F006"
+  },
+  {
+    "questionId": "WHI-CP007-Q007-PA",
+    "englishQuestionId": "WHI-CP007-Q007",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1896 ਵਿੱਚ ਅਡੋਵਾ ਦੀ ਲੜਾਈ ਵਿੱਚ ਕਿਸ ਅਫ਼ਰੀਕੀ ਦੇਸ਼ ਨੇ ਇਟਲੀ ਨੂੰ ਹਰਾਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਲੀਬੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਸੋਮਾਲੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਇਥੋਪੀਆ"
+      },
+      {
+        "key": "D",
+        "text": "ਮਿਸਰ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਜਦੋਂ ਬਹੁਤਾ ਅਫ਼ਰੀਕਾ ਬਸਤੀ ਬਣਿਆ, ਉਦੋਂ ਵੀ ਇਹ ਆਜ਼ਾਦ ਰਿਹਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F007"
+  },
+  {
+    "questionId": "WHI-CP007-Q008-PA",
+    "englishQuestionId": "WHI-CP007-Q008",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਡੱਚ ਈਸਟ ਇੰਡੀਜ਼ ਅੱਜ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਇੰਡੋਨੇਸ਼ੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਮਲੇਸ਼ੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਫਿਲੀਪੀਨਜ਼"
+      },
+      {
+        "key": "D",
+        "text": "ਸ੍ਰੀਲੰਕਾ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਸ ਉੱਤੇ ਨੀਦਰਲੈਂਡ ਦਾ ਰਾਜ ਸੀ ਅਤੇ ਇਹ ਮਸਾਲਿਆਂ ਲਈ ਪ੍ਰਸਿੱਧ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F008"
+  },
+  {
+    "questionId": "WHI-CP007-Q009-PA",
+    "englishQuestionId": "WHI-CP007-Q009",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1911 ਦੇ ਚੀਨੀ ਇਨਕਲਾਬ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮਾਓ ਜ਼ੇਦੋਂਗ"
+      },
+      {
+        "key": "B",
+        "text": "ਸੁਨ ਯਾਤ-ਸੇਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਚਿਆਂਗ ਕਾਈ-ਸ਼ੇਕ"
+      },
+      {
+        "key": "D",
+        "text": "ਚਾਊ ਐਨ-ਲਾਈ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਉਹ ਚੀਨੀ ਗਣਰਾਜ ਦਾ ਪਹਿਲਾ ਆਰਜ਼ੀ ਰਾਸ਼ਟਰਪਤੀ ਬਣਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F009"
+  },
+  {
+    "questionId": "WHI-CP007-Q010-PA",
+    "englishQuestionId": "WHI-CP007-Q010",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1912 ਤੱਕ ਚੀਨ ਉੱਤੇ ਕਿਸ ਘਰਾਣੇ ਦਾ ਰਾਜ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮਿੰਗ"
+      },
+      {
+        "key": "B",
+        "text": "ਹਾਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਯੁਆਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਛਿੰਗ (ਮਾਂਚੂ)"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਪੁਯੀ ਆਖ਼ਰੀ ਬਾਦਸ਼ਾਹ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F010"
+  },
+  {
+    "questionId": "WHI-CP007-Q011-PA",
+    "englishQuestionId": "WHI-CP007-Q011",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1904–05 ਦੀ ਜੰਗ ਵਿੱਚ ਕਿਸ ਦੇਸ਼ ਨੇ ਰੂਸ ਨੂੰ ਹਰਾਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜਪਾਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਚੀਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਜਰਮਨੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਤੁਰਕੀ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਆਧੁਨਿਕ ਇਤਿਹਾਸ ਵਿੱਚ ਪਹਿਲੀ ਵਾਰ ਏਸ਼ੀਆਈ ਤਾਕਤ ਨੇ ਯੂਰਪੀ ਤਾਕਤ ਨੂੰ ਹਰਾਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F011"
+  },
+  {
+    "questionId": "WHI-CP007-Q012-PA",
+    "englishQuestionId": "WHI-CP007-Q012",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘ਜਿਸ ਸਾਮਰਾਜ ਵਿੱਚ ਸੂਰਜ ਕਦੇ ਨਹੀਂ ਡੁੱਬਦਾ’ ਕਿਸ ਲਈ ਕਿਹਾ ਗਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰੋਮਨ ਸਾਮਰਾਜ"
+      },
+      {
+        "key": "B",
+        "text": "ਉਸਮਾਨੀ ਸਾਮਰਾਜ"
+      },
+      {
+        "key": "C",
+        "text": "ਬਰਤਾਨਵੀ ਸਾਮਰਾਜ"
+      },
+      {
+        "key": "D",
+        "text": "ਮੰਗੋਲ ਸਾਮਰਾਜ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਸ ਦੀਆਂ ਬਸਤੀਆਂ ਹਰ ਮਹਾਂਦੀਪ ਵਿੱਚ ਫੈਲੀਆਂ ਸਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F012"
+  },
+  {
+    "questionId": "WHI-CP007-Q013-PA",
+    "englishQuestionId": "WHI-CP007-Q013",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1898 ਤੋਂ ਪਹਿਲਾਂ ਫਿਲੀਪੀਨਜ਼ ਕਿਸ ਦੇਸ਼ ਦੀ ਬਸਤੀ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਮਰੀਕਾ"
+      },
+      {
+        "key": "B",
+        "text": "ਪੁਰਤਗਾਲ"
+      },
+      {
+        "key": "C",
+        "text": "ਸਪੇਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਨੀਦਰਲੈਂਡ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "1898 ਦੀ ਜੰਗ ਤੋਂ ਬਾਅਦ ਅਮਰੀਕਾ ਨੇ ਇਸ ਨੂੰ ਲੈ ਲਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F013"
+  },
+  {
+    "questionId": "WHI-CP007-Q014-PA",
+    "englishQuestionId": "WHI-CP007-Q014",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਵੀਅਤਨਾਮ, ਲਾਓਸ ਅਤੇ ਕੰਬੋਡੀਆ ਕਿਸ ਦੀਆਂ ਬਸਤੀਆਂ ਸਨ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਬ੍ਰਿਟੇਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਨੀਦਰਲੈਂਡ"
+      },
+      {
+        "key": "D",
+        "text": "ਸਪੇਨ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਨ੍ਹਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਫ਼ਰਾਂਸੀਸੀ ਇੰਡੋਚੀਨ ਕਿਹਾ ਜਾਂਦਾ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F014"
+  },
+  {
+    "questionId": "WHI-CP007-Q015-PA",
+    "englishQuestionId": "WHI-CP007-Q015",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਦੱਖਣ-ਪੂਰਬੀ ਏਸ਼ੀਆ ਦਾ ਕਿਹੜਾ ਦੇਸ਼ ਕਦੇ ਯੂਰਪੀ ਬਸਤੀ ਨਹੀਂ ਬਣਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮਿਆਂਮਾਰ"
+      },
+      {
+        "key": "B",
+        "text": "ਮਲੇਸ਼ੀਆ"
+      },
+      {
+        "key": "C",
+        "text": "ਵੀਅਤਨਾਮ"
+      },
+      {
+        "key": "D",
+        "text": "ਥਾਈਲੈਂਡ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਸ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਸਿਆਮ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F015"
+  },
+  {
+    "questionId": "WHI-CP007-Q016-PA",
+    "englishQuestionId": "WHI-CP007-Q016",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਮੱਧ ਅਫ਼ਰੀਕਾ ਦੀ ਖੋਜ ਕਰ ਕੇ ਵਿਕਟੋਰੀਆ ਝਰਨੇ ਦਾ ਨਾਂ ਕਿਸ ਨੇ ਰੱਖਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵਾਸਕੋ ਡਾ ਗਾਮਾ"
+      },
+      {
+        "key": "B",
+        "text": "ਡੇਵਿਡ ਲਿਵਿੰਗਸਟਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਜੇਮਜ਼ ਕੁੱਕ"
+      },
+      {
+        "key": "D",
+        "text": "ਮਾਰਕੋ ਪੋਲੋ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਉਹ ਸਕਾਟਲੈਂਡ ਦਾ ਮਿਸ਼ਨਰੀ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F016"
+  },
+  {
+    "questionId": "WHI-CP007-Q017-PA",
+    "englishQuestionId": "WHI-CP007-Q017",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਰੋਡੇਸ਼ੀਆ ਦਾ ਨਾਂ ਕਿਸ ਦੇ ਨਾਂ ਉੱਤੇ ਪਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸੈਸਿਲ ਰੋਡਜ਼"
+      },
+      {
+        "key": "B",
+        "text": "ਡੇਵਿਡ ਲਿਵਿੰਗਸਟਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਹੈਨਰੀ ਸਟੈਨਲੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਲਿਓਪੋਲਡ ਦੂਜਾ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਹ ਹੁਣ ਜ਼ਿੰਬਾਬਵੇ ਹੈ। ਰੋਡਜ਼ ਨੇ ਹੀਰਿਆਂ ਤੋਂ ਦੌਲਤ ਕਮਾਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F017"
+  },
+  {
+    "questionId": "WHI-CP007-Q018-PA",
+    "englishQuestionId": "WHI-CP007-Q018",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "easy",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਬ੍ਰਿਟੇਨ ਨੇ 1882 ਵਿੱਚ ਮਿਸਰ ਉੱਤੇ ਕਬਜ਼ਾ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਸ ਦੀ ਰਾਖੀ ਲਈ ਕੀਤਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਪਿਰਾਮਿਡ"
+      },
+      {
+        "key": "B",
+        "text": "ਅਸਵਾਨ ਬੰਨ੍ਹ"
+      },
+      {
+        "key": "C",
+        "text": "ਸੁਏਜ਼ ਨਹਿਰ"
+      },
+      {
+        "key": "D",
+        "text": "ਲਾਲ ਸਾਗਰ ਦੀਆਂ ਬੰਦਰਗਾਹਾਂ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਹ ਨਹਿਰ ਭਾਰਤ ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਸਮੁੰਦਰੀ ਰਸਤਾ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F018"
+  },
+  {
+    "questionId": "WHI-CP007-Q019-PA",
+    "englishQuestionId": "WHI-CP007-Q019",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1842 ਵਿੱਚ ਪਹਿਲੀ ਅਫ਼ੀਮ ਜੰਗ ਕਿਸ ਸੰਧੀ ਨਾਲ ਖ਼ਤਮ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਤੀਨਤਸਿਨ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਨਾਨਕਿੰਗ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਸ਼ਿਮੋਨੋਸੇਕੀ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਪੋਰਟਸਮਾਊਥ ਦੀ ਸੰਧੀ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਚੀਨ ਨੇ ਪੰਜ ਬੰਦਰਗਾਹਾਂ ਬਰਤਾਨਵੀ ਵਪਾਰ ਲਈ ਖੋਲ੍ਹੀਆਂ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F019"
+  },
+  {
+    "questionId": "WHI-CP007-Q020-PA",
+    "englishQuestionId": "WHI-CP007-Q020",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਤਾਈਪਿੰਗ ਬਗ਼ਾਵਤ (1850–64) ਦਾ ਆਗੂ ਕੌਣ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸੁਨ ਯਾਤ-ਸੇਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਪੁਯੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਯੁਆਨ ਸ਼ਿਕਾਈ"
+      },
+      {
+        "key": "D",
+        "text": "ਹੋਂਗ ਸ਼ਿਊਛੁਆਨ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਉਹ ਆਪਣੇ ਆਪ ਨੂੰ ਈਸਾ ਮਸੀਹ ਦਾ ਛੋਟਾ ਭਰਾ ਦੱਸਦਾ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F020"
+  },
+  {
+    "questionId": "WHI-CP007-Q021-PA",
+    "englishQuestionId": "WHI-CP007-Q021",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1899 ਵਿੱਚ ਚੀਨ ਪ੍ਰਤੀ ‘ਖੁੱਲ੍ਹੇ ਦਰਵਾਜ਼ੇ’ ਦੀ ਨੀਤੀ ਕਿਸ ਨੇ ਰੱਖੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬ੍ਰਿਟੇਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਰੂਸ"
+      },
+      {
+        "key": "C",
+        "text": "ਜਪਾਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਅਮਰੀਕਾ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਵਿਦੇਸ਼ ਮੰਤਰੀ ਜੌਨ ਹੇਅ ਨੇ ਸਾਰੀਆਂ ਤਾਕਤਾਂ ਲਈ ਵਪਾਰ ਦੇ ਬਰਾਬਰ ਹੱਕ ਮੰਗੇ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F021"
+  },
+  {
+    "questionId": "WHI-CP007-Q022-PA",
+    "englishQuestionId": "WHI-CP007-Q022",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1905 ਵਿੱਚ ਰੂਸ-ਜਪਾਨ ਜੰਗ ਕਿਸ ਸੰਧੀ ਨਾਲ ਖ਼ਤਮ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਨਾਨਕਿੰਗ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਪੋਰਟਸਮਾਊਥ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਸ਼ਿਮੋਨੋਸੇਕੀ ਦੀ ਸੰਧੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਪੈਰਿਸ ਦੀ ਸੰਧੀ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਸ ਲਈ ਅਮਰੀਕੀ ਰਾਸ਼ਟਰਪਤੀ ਥੀਓਡੋਰ ਰੂਜ਼ਵੈਲਟ ਨੂੰ ਨੋਬਲ ਸ਼ਾਂਤੀ ਇਨਾਮ ਮਿਲਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F022"
+  },
+  {
+    "questionId": "WHI-CP007-Q023-PA",
+    "englishQuestionId": "WHI-CP007-Q023",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਕਿਸ ਜੰਗ ਵਿੱਚ ਚੀਨ ਨੂੰ ਹਰਾ ਕੇ ਜਪਾਨ ਨੂੰ ਤਾਈਵਾਨ (ਫਾਰਮੋਸਾ) ਮਿਲਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1904–05"
+      },
+      {
+        "key": "B",
+        "text": "1839–42"
+      },
+      {
+        "key": "C",
+        "text": "1894–95"
+      },
+      {
+        "key": "D",
+        "text": "1937–45"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਹ ਜੰਗ ਸ਼ਿਮੋਨੋਸੇਕੀ ਦੀ ਸੰਧੀ ਨਾਲ ਖ਼ਤਮ ਹੋਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F023"
+  },
+  {
+    "questionId": "WHI-CP007-Q024-PA",
+    "englishQuestionId": "WHI-CP007-Q024",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1910 ਵਿੱਚ ਕੋਰੀਆ ਨੂੰ ਕਿਸ ਨੇ ਆਪਣੇ ਵਿੱਚ ਮਿਲਾ ਲਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜਪਾਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਚੀਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਰੂਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਅਮਰੀਕਾ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "1945 ਤੱਕ ਇਹ ਇਸੇ ਰਾਜ ਹੇਠ ਰਿਹਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F024"
+  },
+  {
+    "questionId": "WHI-CP007-Q025-PA",
+    "englishQuestionId": "WHI-CP007-Q025",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1899–1902 ਦੀ ਬੋਅਰ ਜੰਗ ਕਿੱਥੇ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮਿਸਰ"
+      },
+      {
+        "key": "B",
+        "text": "ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਕੀਨੀਆ"
+      },
+      {
+        "key": "D",
+        "text": "ਨਾਈਜੀਰੀਆ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਬੋਅਰ ਡੱਚ ਮੂਲ ਦੇ ਵਸਨੀਕ ਸਨ। ਗਾਂਧੀ ਜੀ ਨੇ ਇਸ ਵਿੱਚ ਐਂਬੂਲੈਂਸ ਦਸਤਾ ਬਣਾਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F025"
+  },
+  {
+    "questionId": "WHI-CP007-Q026-PA",
+    "englishQuestionId": "WHI-CP007-Q026",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1914 ਵਿੱਚ ਕਿਹੜੇ ਦੋ ਅਫ਼ਰੀਕੀ ਦੇਸ਼ ਯੂਰਪੀ ਰਾਜ ਹੇਠ ਨਹੀਂ ਸਨ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮਿਸਰ ਅਤੇ ਸੂਡਾਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਕੀਨੀਆ ਅਤੇ ਯੂਗਾਂਡਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਨਾਈਜੀਰੀਆ ਅਤੇ ਘਾਨਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਇਥੋਪੀਆ ਅਤੇ ਲਾਈਬੇਰੀਆ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਲਾਈਬੇਰੀਆ ਨੂੰ ਅਮਰੀਕਾ ਤੋਂ ਆਏ ਆਜ਼ਾਦ ਕੀਤੇ ਗ਼ੁਲਾਮਾਂ ਨੇ ਵਸਾਇਆ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F026"
+  },
+  {
+    "questionId": "WHI-CP007-Q027-PA",
+    "englishQuestionId": "WHI-CP007-Q027",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਅਡੋਵਾ ਵਿੱਚ ਇਥੋਪੀਆ ਨੂੰ ਕਿਸ ਬਾਦਸ਼ਾਹ ਨੇ ਜਿੱਤ ਦਿਵਾਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮੈਨੇਲਿਕ ਦੂਜਾ"
+      },
+      {
+        "key": "B",
+        "text": "ਹੇਲ ਸੇਲਾਸੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਤੇਵੋਦਰੋਸ ਦੂਜਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਯੋਹਾਨੇਸ ਚੌਥਾ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਸ ਜਿੱਤ ਨੇ ਇਥੋਪੀਆ ਨੂੰ ਅਫ਼ਰੀਕੀ ਆਜ਼ਾਦੀ ਦਾ ਪ੍ਰਤੀਕ ਬਣਾ ਦਿੱਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F027"
+  },
+  {
+    "questionId": "WHI-CP007-Q028-PA",
+    "englishQuestionId": "WHI-CP007-Q028",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਕਾਂਗੋ ਫ੍ਰੀ ਸਟੇਟ ਵਿੱਚ ਜਬਰੀ ਮਜ਼ਦੂਰੀ ਨਾਲ ਕਿਹੜੀ ਚੀਜ਼ ਇਕੱਠੀ ਕੀਤੀ ਜਾਂਦੀ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਚਾਹ"
+      },
+      {
+        "key": "B",
+        "text": "ਕੌਫ਼ੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਰਬੜ"
+      },
+      {
+        "key": "D",
+        "text": "ਕਪਾਹ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਜ਼ੁਲਮ ਦੀਆਂ ਖ਼ਬਰਾਂ ਤੋਂ ਬਾਅਦ ਬੈਲਜੀਅਮ ਨੇ 1908 ਵਿੱਚ ਇਹ ਇਲਾਕਾ ਲੈ ਲਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F028"
+  },
+  {
+    "questionId": "WHI-CP007-Q029-PA",
+    "englishQuestionId": "WHI-CP007-Q029",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਮਾਜੀ-ਮਾਜੀ ਬਗ਼ਾਵਤ (1905–07) ਕਿਸ ਬਸਤੀਵਾਦੀ ਤਾਕਤ ਵਿਰੁੱਧ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬ੍ਰਿਟੇਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "C",
+        "text": "ਜਰਮਨੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਬੈਲਜੀਅਮ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਹ ਜਰਮਨ ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ (ਹੁਣ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਤਨਜ਼ਾਨੀਆ) ਵਿੱਚ ਹੋਈ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F029"
+  },
+  {
+    "questionId": "WHI-CP007-Q030-PA",
+    "englishQuestionId": "WHI-CP007-Q030",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘ਵ੍ਹਾਈਟ ਮੈਨਜ਼ ਬਰਡਨ’ (ਗੋਰਿਆਂ ਦਾ ਭਾਰ) ਸ਼ਬਦ ਕਿਸ ਦੀ ਕਵਿਤਾ ਤੋਂ ਆਏ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰੁਡਯਾਰਡ ਕਿਪਲਿੰਗ"
+      },
+      {
+        "key": "B",
+        "text": "ਲਾਰਡ ਬਾਇਰਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਵਿਲੀਅਮ ਵਰਡਜ਼ਵਰਥ"
+      },
+      {
+        "key": "D",
+        "text": "ਟੀ. ਐੱਸ. ਐਲੀਅਟ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਉਸ ਦਾ ਜਨਮ 1865 ਵਿੱਚ ਬੰਬਈ ਵਿੱਚ ਹੋਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F030"
+  },
+  {
+    "questionId": "WHI-CP007-Q031-PA",
+    "englishQuestionId": "WHI-CP007-Q031",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘ਸਾਮਰਾਜਵਾਦ, ਸਰਮਾਏਦਾਰੀ ਦਾ ਸਿਖਰਲਾ ਪੜਾਅ’ ਕਿਤਾਬ ਕਿਸ ਨੇ ਲਿਖੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਕਾਰਲ ਮਾਰਕਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਟਾਲਿਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਟ੍ਰਾਟਸਕੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਲੈਨਿਨ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਉਸ ਨੇ ਇਹ 1916 ਵਿੱਚ ਲਿਖੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F031"
+  },
+  {
+    "questionId": "WHI-CP007-Q032-PA",
+    "englishQuestionId": "WHI-CP007-Q032",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1898 ਵਿੱਚ ਕਿਸ ਦੇਸ਼ ਨੇ ਫਿਲੀਪੀਨਜ਼, ਗੁਆਮ ਅਤੇ ਪੋਰਟੋ ਰੀਕੋ ਛੱਡੇ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਪੁਰਤਗਾਲ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਪੇਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਜਰਮਨੀ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਉਹ ਅਮਰੀਕਾ ਤੋਂ ਜੰਗ ਹਾਰ ਗਿਆ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F032"
+  },
+  {
+    "questionId": "WHI-CP007-Q033-PA",
+    "englishQuestionId": "WHI-CP007-Q033",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਫਿਲੀਪੀਨਜ਼ ਦੇ ਕਿਸ ਕੌਮੀ ਨਾਇਕ ਨੂੰ 1896 ਵਿੱਚ ਸਪੇਨ ਨੇ ਮੌਤ ਦੀ ਸਜ਼ਾ ਦਿੱਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਹੋਸੇ ਰਿਜ਼ਾਲ"
+      },
+      {
+        "key": "B",
+        "text": "ਐਮੀਲੀਓ ਅਗਿਨਾਲਦੋ"
+      },
+      {
+        "key": "C",
+        "text": "ਫਰਡੀਨੈਂਡ ਮਾਰਕੋਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਆਂਦਰੇਸ ਬੋਨੀਫਾਸੀਓ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਉਹ ਡਾਕਟਰ ਅਤੇ ਨਾਵਲਕਾਰ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F033"
+  },
+  {
+    "questionId": "WHI-CP007-Q034-PA",
+    "englishQuestionId": "WHI-CP007-Q034",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘ਲੋਕਾਂ ਦੇ ਤਿੰਨ ਸਿਧਾਂਤ’ ਕਿਸ ਨੇ ਦਿੱਤੇ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮਾਓ ਜ਼ੇਦੋਂਗ"
+      },
+      {
+        "key": "B",
+        "text": "ਹੋ ਚੀ ਮਿਨ੍ਹ"
+      },
+      {
+        "key": "C",
+        "text": "ਸੁਨ ਯਾਤ-ਸੇਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਸੁਕਾਰਨੋ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਹ ਕੌਮਵਾਦ, ਲੋਕਤੰਤਰ ਅਤੇ ਲੋਕਾਂ ਦੀ ਰੋਜ਼ੀ ਹਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F034"
+  },
+  {
+    "questionId": "WHI-CP007-Q035-PA",
+    "englishQuestionId": "WHI-CP007-Q035",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਗੁਓਮਿਨਦਾਂਗ (ਕੁਓਮਿਨਤਾਂਗ) ਪਾਰਟੀ ਕਿਸ ਦੇਸ਼ ਵਿੱਚ ਬਣੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜਪਾਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਚੀਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਵੀਅਤਨਾਮ"
+      },
+      {
+        "key": "D",
+        "text": "ਕੋਰੀਆ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਸੁਨ ਯਾਤ-ਸੇਨ ਤੋਂ ਬਾਅਦ ਚਿਆਂਗ ਕਾਈ-ਸ਼ੇਕ ਇਸ ਦਾ ਆਗੂ ਬਣਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F035"
+  },
+  {
+    "questionId": "WHI-CP007-Q036-PA",
+    "englishQuestionId": "WHI-CP007-Q036",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1919 ਦੀ ਚੀਨ ਦੀ ਚਾਰ ਮਈ ਲਹਿਰ ਕਿਸ ਦੇ ਵਿਰੋਧ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਅਫ਼ੀਮ ਦਾ ਵਪਾਰ"
+      },
+      {
+        "key": "B",
+        "text": "1937 ਦਾ ਜਪਾਨੀ ਹਮਲਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਬੌਕਸਰ ਬਗ਼ਾਵਤ"
+      },
+      {
+        "key": "D",
+        "text": "ਵਰਸਾਈ ਦੀ ਸੰਧੀ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਸ ਸੰਧੀ ਨੇ ਸ਼ਾਨਦੋਂਗ ਦੇ ਜਰਮਨ ਹੱਕ ਜਪਾਨ ਨੂੰ ਦੇ ਦਿੱਤੇ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F036"
+  },
+  {
+    "questionId": "WHI-CP007-Q037-PA",
+    "englishQuestionId": "WHI-CP007-Q037",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1868 ਤੋਂ ਪਹਿਲਾਂ ਜਪਾਨ ਵਿੱਚ ਅਸਲ ਸੱਤਾ ਕਿਸ ਕੋਲ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮੇਈਜੀ ਬਾਦਸ਼ਾਹ"
+      },
+      {
+        "key": "B",
+        "text": "ਛਿੰਗ ਬਾਦਸ਼ਾਹ"
+      },
+      {
+        "key": "C",
+        "text": "ਮਿੰਗ ਬਾਦਸ਼ਾਹ"
+      },
+      {
+        "key": "D",
+        "text": "ਤੋਕੁਗਾਵਾ ਸ਼ੋਗੁਨ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਬਾਦਸ਼ਾਹ ਕਿਓਟੋ ਵਿੱਚ ਰਹਿੰਦਾ ਸੀ ਅਤੇ ਉਸ ਕੋਲ ਬਹੁਤ ਘੱਟ ਤਾਕਤ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F037"
+  },
+  {
+    "questionId": "WHI-CP007-Q038-PA",
+    "englishQuestionId": "WHI-CP007-Q038",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਜਪਾਨ ਦੀ ਰਾਜਧਾਨੀ ਟੋਕੀਓ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਕੀ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਕਿਓਟੋ"
+      },
+      {
+        "key": "B",
+        "text": "ਏਦੋ"
+      },
+      {
+        "key": "C",
+        "text": "ਓਸਾਕਾ"
+      },
+      {
+        "key": "D",
+        "text": "ਨਾਰਾ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "1868 ਵਿੱਚ ਇਸ ਦਾ ਨਾਂ ਬਦਲਿਆ ਗਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F038"
+  },
+  {
+    "questionId": "WHI-CP007-Q039-PA",
+    "englishQuestionId": "WHI-CP007-Q039",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1830 ਤੋਂ ਅਲਜੀਰੀਆ ਉੱਤੇ ਕਿਸ ਦੇਸ਼ ਦਾ ਰਾਜ ਰਿਹਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਇਟਲੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਸਪੇਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਬ੍ਰਿਟੇਨ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਫ਼ਰਾਂਸੀਸੀ ਰਾਜ 1962 ਤੱਕ ਚੱਲਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F039"
+  },
+  {
+    "questionId": "WHI-CP007-Q040-PA",
+    "englishQuestionId": "WHI-CP007-Q040",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1911–12 ਵਿੱਚ ਇਟਲੀ ਨੇ ਲੀਬੀਆ ਕਿਸ ਤੋਂ ਲਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਉਸਮਾਨੀ ਸਾਮਰਾਜ"
+      },
+      {
+        "key": "B",
+        "text": "ਬਰਤਾਨਵੀ ਸਾਮਰਾਜ"
+      },
+      {
+        "key": "C",
+        "text": "ਫ਼ਰਾਂਸੀਸੀ ਸਾਮਰਾਜ"
+      },
+      {
+        "key": "D",
+        "text": "ਸਪੇਨੀ ਸਾਮਰਾਜ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਬਾਅਦ ਵਿੱਚ ਉਮਰ ਅਲ-ਮੁਖ਼ਤਾਰ ਨੇ ਲੀਬੀਆ ਦੇ ਟਾਕਰੇ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F040"
+  },
+  {
+    "questionId": "WHI-CP007-Q041-PA",
+    "englishQuestionId": "WHI-CP007-Q041",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1879 ਵਿੱਚ ਇਸਾਂਡਲਵਾਨਾ ਵਿਖੇ ਕਿਨ੍ਹਾਂ ਨੇ ਬਰਤਾਨਵੀ ਫ਼ੌਜ ਨੂੰ ਹਰਾਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬੋਅਰ"
+      },
+      {
+        "key": "B",
+        "text": "ਜ਼ੁਲੂ"
+      },
+      {
+        "key": "C",
+        "text": "ਅਸ਼ਾਂਤੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਮਾਓਰੀ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਉਨ੍ਹਾਂ ਦਾ ਰਾਜਾ ਸੇਤਸ਼ਵਾਯੋ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F041"
+  },
+  {
+    "questionId": "WHI-CP007-Q042-PA",
+    "englishQuestionId": "WHI-CP007-Q042",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਆਸਟ੍ਰੇਲੀਆ ਦੀ ਪਹਿਲੀ ਬਰਤਾਨਵੀ ਬਸਤੀ (1788) ਵਿੱਚ ਬਹੁਤੇ ਕੌਣ ਸਨ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਕਿਸਾਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਸੋਨਾ ਪੁੱਟਣ ਵਾਲੇ"
+      },
+      {
+        "key": "C",
+        "text": "ਫ਼ੌਜੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਸਜ਼ਾਯਾਫ਼ਤਾ ਕੈਦੀ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਹ ਅੱਜ ਦੇ ਸਿਡਨੀ ਨੇੜੇ ਵਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F042"
+  },
+  {
+    "questionId": "WHI-CP007-Q043-PA",
+    "englishQuestionId": "WHI-CP007-Q043",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਬਰਤਾਨਵੀ ਰਾਜ ਵਿੱਚ ਬਰਮਾ ਕਦੋਂ ਤੱਕ ਭਾਰਤ ਦਾ ਸੂਬਾ ਰਿਹਾ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1937"
+      },
+      {
+        "key": "B",
+        "text": "1886"
+      },
+      {
+        "key": "C",
+        "text": "1948"
+      },
+      {
+        "key": "D",
+        "text": "1911"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਬਰਮਾ ਵੱਖਰੀ ਬਸਤੀ ਬਣਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F043"
+  },
+  {
+    "questionId": "WHI-CP007-Q044-PA",
+    "englishQuestionId": "WHI-CP007-Q044",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1819 ਵਿੱਚ ਸਿੰਗਾਪੁਰ ਨੂੰ ਬਰਤਾਨਵੀ ਵਪਾਰਕ ਕੇਂਦਰ ਵਜੋਂ ਕਿਸ ਨੇ ਵਸਾਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਰਾਬਰਟ ਕਲਾਈਵ"
+      },
+      {
+        "key": "B",
+        "text": "ਸੈਸਿਲ ਰੋਡਜ਼"
+      },
+      {
+        "key": "C",
+        "text": "ਸਟੈਮਫਰਡ ਰੈਫਲਜ਼"
+      },
+      {
+        "key": "D",
+        "text": "ਜੇਮਜ਼ ਕੁੱਕ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਉਹ ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਦਾ ਅਧਿਕਾਰੀ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F044"
+  },
+  {
+    "questionId": "WHI-CP007-Q045-PA",
+    "englishQuestionId": "WHI-CP007-Q045",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "ਡੱਚ ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਕਦੋਂ ਬਣੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "1600"
+      },
+      {
+        "key": "B",
+        "text": "1498"
+      },
+      {
+        "key": "C",
+        "text": "1602"
+      },
+      {
+        "key": "D",
+        "text": "1664"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਅੰਗਰੇਜ਼ੀ ਕੰਪਨੀ ਇਸ ਤੋਂ ਦੋ ਸਾਲ ਪੁਰਾਣੀ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F045"
+  },
+  {
+    "questionId": "WHI-CP007-Q046-PA",
+    "englishQuestionId": "WHI-CP007-Q046",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "‘ਪ੍ਰਭਾਵ-ਖੇਤਰ’ ਵਿੱਚ ਕਿਸੇ ਵਿਦੇਸ਼ੀ ਤਾਕਤ ਕੋਲ ਕੀ ਹੁੰਦਾ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਵਪਾਰ ਦੇ ਖ਼ਾਸ ਹੱਕ"
+      },
+      {
+        "key": "B",
+        "text": "ਪੂਰੀ ਮਾਲਕੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਕੋਈ ਸੰਪਰਕ ਨਹੀਂ"
+      },
+      {
+        "key": "D",
+        "text": "ਸਾਂਝੀ ਸੰਸਦ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "1890 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਚੀਨ ਅਜਿਹੇ ਖੇਤਰਾਂ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F046"
+  },
+  {
+    "questionId": "WHI-CP007-Q047-PA",
+    "englishQuestionId": "WHI-CP007-Q047",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1893 ਵਿੱਚ ਕੌਮੀ ਚੋਣਾਂ ਵਿੱਚ ਔਰਤਾਂ ਨੂੰ ਵੋਟ ਦਾ ਹੱਕ ਦੇਣ ਵਾਲਾ ਪਹਿਲਾ ਦੇਸ਼ ਕਿਹੜਾ ਸੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬ੍ਰਿਟੇਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਅਮਰੀਕਾ"
+      },
+      {
+        "key": "C",
+        "text": "ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਨਿਊਜ਼ੀਲੈਂਡ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਬ੍ਰਿਟੇਨ ਨੇ 1918 ਵਿੱਚ ਕੁਝ ਔਰਤਾਂ ਨੂੰ ਅਤੇ 1928 ਵਿੱਚ ਸਾਰੇ ਬਾਲਗਾਂ ਨੂੰ ਵੋਟ ਦਾ ਹੱਕ ਦਿੱਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F047"
+  },
+  {
+    "questionId": "WHI-CP007-Q048-PA",
+    "englishQuestionId": "WHI-CP007-Q048",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "medium",
+    "questionFamily": "Exam-standard recall",
+    "stem": "1898 ਵਿੱਚ ਅਮਰੀਕਾ ਨੇ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਦੇ ਕਿਸ ਟਾਪੂ ਸਮੂਹ ਨੂੰ ਆਪਣੇ ਵਿੱਚ ਮਿਲਾਇਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਫਿਜੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਹਵਾਈ"
+      },
+      {
+        "key": "C",
+        "text": "ਸਮੋਆ"
+      },
+      {
+        "key": "D",
+        "text": "ਤਾਹਿਤੀ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਹ 1959 ਵਿੱਚ ਅਮਰੀਕਾ ਦਾ 50ਵਾਂ ਰਾਜ ਬਣਿਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F048"
+  },
+  {
+    "questionId": "WHI-CP007-Q049-PA",
+    "englishQuestionId": "WHI-CP007-Q049",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1871 ਵਿੱਚ ਲਾਪਤਾ ਖੋਜੀ ਲਿਵਿੰਗਸਟਨ ਨੂੰ ਟਾਂਗਾਨੀਕਾ ਝੀਲ ਨੇੜੇ ਕਿਸ ਨੇ ਲੱਭਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਹੈਨਰੀ ਸਟੈਨਲੀ"
+      },
+      {
+        "key": "B",
+        "text": "ਰਿਚਰਡ ਬਰਟਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਸੈਸਿਲ ਰੋਡਜ਼"
+      },
+      {
+        "key": "D",
+        "text": "ਮੁੰਗੋ ਪਾਰਕ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਉਹ ਪੱਤਰਕਾਰ ਸੀ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਕਾਂਗੋ ਵਿੱਚ ਲਿਓਪੋਲਡ ਦੂਜੇ ਲਈ ਕੰਮ ਕੀਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F049"
+  },
+  {
+    "questionId": "WHI-CP007-Q050-PA",
+    "englishQuestionId": "WHI-CP007-Q050",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1898 ਦੀ ਫ਼ਸ਼ੋਦਾ ਘਟਨਾ ਨਾਲ ਕਿਹੜੀਆਂ ਦੋ ਤਾਕਤਾਂ ਜੰਗ ਦੇ ਨੇੜੇ ਪਹੁੰਚੀਆਂ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜਰਮਨੀ ਅਤੇ ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਬ੍ਰਿਟੇਨ ਅਤੇ ਰੂਸ"
+      },
+      {
+        "key": "C",
+        "text": "ਬ੍ਰਿਟੇਨ ਅਤੇ ਫ਼ਰਾਂਸ"
+      },
+      {
+        "key": "D",
+        "text": "ਇਟਲੀ ਅਤੇ ਤੁਰਕੀ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਫ਼ਸ਼ੋਦਾ ਸੂਡਾਨ ਵਿੱਚ ਚਿੱਟੇ ਨੀਲ ਉੱਤੇ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F050"
+  },
+  {
+    "questionId": "WHI-CP007-Q051-PA",
+    "englishQuestionId": "WHI-CP007-Q051",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1839 ਵਿੱਚ ਕੈਂਟਨ ਵਿਖੇ ਬਰਤਾਨਵੀ ਅਫ਼ੀਮ ਕਿਸ ਚੀਨੀ ਅਧਿਕਾਰੀ ਨੇ ਤਬਾਹ ਕਰਵਾਈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਲੀ ਹੋਂਗਜ਼ਾਂਗ"
+      },
+      {
+        "key": "B",
+        "text": "ਲਿਨ ਜ਼ੇਸ਼ੂ"
+      },
+      {
+        "key": "C",
+        "text": "ਯੁਆਨ ਸ਼ਿਕਾਈ"
+      },
+      {
+        "key": "D",
+        "text": "ਜ਼ੇਂਗ ਗੁਓਫਾਨ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਇਸੇ ਕਾਰਵਾਈ ਨਾਲ ਪਹਿਲੀ ਅਫ਼ੀਮ ਜੰਗ ਛਿੜੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F051"
+  },
+  {
+    "questionId": "WHI-CP007-Q052-PA",
+    "englishQuestionId": "WHI-CP007-Q052",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1916 ਦੇ ਸਾਈਕਸ-ਪਿਕੋ ਸਮਝੌਤੇ ਨੇ ਬ੍ਰਿਟੇਨ ਅਤੇ ਫ਼ਰਾਂਸ ਵਿਚਕਾਰ ਕਿਹੜੇ ਇਲਾਕੇ ਗੁਪਤ ਤੌਰ ਉੱਤੇ ਵੰਡੇ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਜਰਮਨ ਅਫ਼ਰੀਕੀ ਬਸਤੀਆਂ"
+      },
+      {
+        "key": "B",
+        "text": "ਚੀਨੀ ਬੰਦਰਗਾਹਾਂ"
+      },
+      {
+        "key": "C",
+        "text": "ਬਾਲਕਨ ਰਾਜ"
+      },
+      {
+        "key": "D",
+        "text": "ਉਸਮਾਨੀ ਅਰਬ ਇਲਾਕੇ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "1917 ਦੇ ਇਨਕਲਾਬ ਤੋਂ ਬਾਅਦ ਰੂਸ ਨੇ ਇਸ ਨੂੰ ਜਨਤਕ ਕੀਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F052"
+  },
+  {
+    "questionId": "WHI-CP007-Q053-PA",
+    "englishQuestionId": "WHI-CP007-Q053",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1917 ਦੇ ਕਿਸ ਐਲਾਨ ਨੇ ਫ਼ਲਸਤੀਨ ਵਿੱਚ ਯਹੂਦੀਆਂ ਦੇ ਕੌਮੀ ਘਰ ਦੀ ਹਮਾਇਤ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਕਾਹਿਰਾ ਐਲਾਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਮੁਨਰੋ ਐਲਾਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਪੌਟਸਡੈਮ ਐਲਾਨ"
+      },
+      {
+        "key": "D",
+        "text": "ਬਾਲਫੋਰ ਐਲਾਨ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਹ ਬਰਤਾਨਵੀ ਵਿਦੇਸ਼ ਮੰਤਰੀ ਦਾ ਇੱਕ ਪੱਤਰ ਸੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F053"
+  },
+  {
+    "questionId": "WHI-CP007-Q054-PA",
+    "englishQuestionId": "WHI-CP007-Q054",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1907 ਦੇ ਅੰਗਰੇਜ਼-ਰੂਸੀ ਸਮਝੌਤੇ ਨੇ ਕਿਸ ਦੇਸ਼ ਨੂੰ ਪ੍ਰਭਾਵ-ਖੇਤਰਾਂ ਵਿੱਚ ਵੰਡਿਆ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਚੀਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਫ਼ਾਰਸ (ਈਰਾਨ)"
+      },
+      {
+        "key": "C",
+        "text": "ਤੁਰਕੀ"
+      },
+      {
+        "key": "D",
+        "text": "ਅਫ਼ਗਾਨਿਸਤਾਨ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਉੱਤਰ ਰੂਸ ਦੇ ਅਤੇ ਦੱਖਣ-ਪੂਰਬ ਬ੍ਰਿਟੇਨ ਦੇ ਹਿੱਸੇ ਆਇਆ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F054"
+  },
+  {
+    "questionId": "WHI-CP007-Q055-PA",
+    "englishQuestionId": "WHI-CP007-Q055",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮੇਈਜੀ ਬਹਾਲੀ → ਪਹਿਲੀ ਅਫ਼ੀਮ ਜੰਗ → ਬੌਕਸਰ ਬਗ਼ਾਵਤ → ਬਰਲਿਨ ਕਾਨਫ਼ਰੰਸ"
+      },
+      {
+        "key": "B",
+        "text": "ਬਰਲਿਨ ਕਾਨਫ਼ਰੰਸ → ਪਹਿਲੀ ਅਫ਼ੀਮ ਜੰਗ → ਮੇਈਜੀ ਬਹਾਲੀ → ਬੌਕਸਰ ਬਗ਼ਾਵਤ"
+      },
+      {
+        "key": "C",
+        "text": "ਪਹਿਲੀ ਅਫ਼ੀਮ ਜੰਗ → ਮੇਈਜੀ ਬਹਾਲੀ → ਬਰਲਿਨ ਕਾਨਫ਼ਰੰਸ → ਬੌਕਸਰ ਬਗ਼ਾਵਤ"
+      },
+      {
+        "key": "D",
+        "text": "ਪਹਿਲੀ ਅਫ਼ੀਮ ਜੰਗ → ਬਰਲਿਨ ਕਾਨਫ਼ਰੰਸ → ਮੇਈਜੀ ਬਹਾਲੀ → ਬੌਕਸਰ ਬਗ਼ਾਵਤ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਇਹ 1839, 1868, 1884 ਅਤੇ 1899 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈਆਂ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F055"
+  },
+  {
+    "questionId": "WHI-CP007-Q056-PA",
+    "englishQuestionId": "WHI-CP007-Q056",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਕਾਂਗੋ ਵਿੱਚ ਲਿਓਪੋਲਡ ਦੇ ਰਾਜ ਦਾ ਜ਼ੁਲਮ ਸਾਹਮਣੇ ਲਿਆਉਣ ਵਿੱਚ ਕਿਸ ਪੱਤਰਕਾਰ ਨੇ ਮਦਦ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਈ. ਡੀ. ਮੋਰੇਲ"
+      },
+      {
+        "key": "B",
+        "text": "ਹੈਨਰੀ ਸਟੈਨਲੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਰੁਡਯਾਰਡ ਕਿਪਲਿੰਗ"
+      },
+      {
+        "key": "D",
+        "text": "ਵਿੰਸਟਨ ਚਰਚਿਲ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਉਸ ਨੇ 1904 ਵਿੱਚ ਕਾਂਗੋ ਸੁਧਾਰ ਸਭਾ ਸ਼ੁਰੂ ਕੀਤੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F056"
+  },
+  {
+    "questionId": "WHI-CP007-Q057-PA",
+    "englishQuestionId": "WHI-CP007-Q057",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "ਮਹਿਦੀ ਨੇ ਮਿਸਰੀ ਅਤੇ ਬਰਤਾਨਵੀ ਰਾਜ ਵਿਰੁੱਧ ਕਿੱਥੇ ਬਗ਼ਾਵਤ ਦੀ ਅਗਵਾਈ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਲੀਬੀਆ"
+      },
+      {
+        "key": "B",
+        "text": "ਸੂਡਾਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਮੋਰਾਕੋ"
+      },
+      {
+        "key": "D",
+        "text": "ਸੋਮਾਲੀਆ"
+      }
+    ],
+    "correctOption": "B",
+    "explanation": "ਉਸ ਦੀ ਫ਼ੌਜ ਨੇ 1885 ਵਿੱਚ ਖ਼ਾਰਤੂਮ ਵਿਖੇ ਜਨਰਲ ਗੌਰਡਨ ਨੂੰ ਮਾਰ ਦਿੱਤਾ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F057"
+  },
+  {
+    "questionId": "WHI-CP007-Q058-PA",
+    "englishQuestionId": "WHI-CP007-Q058",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1905 ਅਤੇ 1911 ਦੇ ਮੋਰਾਕੋ ਸੰਕਟਾਂ ਵਿੱਚ ਕਿਹੜੀਆਂ ਦੋ ਤਾਕਤਾਂ ਟਕਰਾਈਆਂ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਬ੍ਰਿਟੇਨ ਅਤੇ ਸਪੇਨ"
+      },
+      {
+        "key": "B",
+        "text": "ਇਟਲੀ ਅਤੇ ਤੁਰਕੀ"
+      },
+      {
+        "key": "C",
+        "text": "ਰੂਸ ਅਤੇ ਆਸਟਰੀਆ"
+      },
+      {
+        "key": "D",
+        "text": "ਫ਼ਰਾਂਸ ਅਤੇ ਜਰਮਨੀ"
+      }
+    ],
+    "correctOption": "D",
+    "explanation": "ਇਨ੍ਹਾਂ ਸੰਕਟਾਂ ਨਾਲ ਬ੍ਰਿਟੇਨ ਅਤੇ ਫ਼ਰਾਂਸ ਨੇੜੇ ਆਏ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F058"
+  },
+  {
+    "questionId": "WHI-CP007-Q059-PA",
+    "englishQuestionId": "WHI-CP007-Q059",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "1934–35 ਵਿੱਚ ਚੀਨੀ ਕਮਿਊਨਿਸਟਾਂ ਦੇ ‘ਲੌਂਗ ਮਾਰਚ’ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਮਾਓ ਜ਼ੇਦੋਂਗ"
+      },
+      {
+        "key": "B",
+        "text": "ਸੁਨ ਯਾਤ-ਸੇਨ"
+      },
+      {
+        "key": "C",
+        "text": "ਚਿਆਂਗ ਕਾਈ-ਸ਼ੇਕ"
+      },
+      {
+        "key": "D",
+        "text": "ਪੁਯੀ"
+      }
+    ],
+    "correctOption": "A",
+    "explanation": "ਲਾਲ ਫ਼ੌਜ ਲਗਭਗ 6,000 ਮੀਲ ਤੁਰ ਕੇ ਯੇਨਾਨ ਪਹੁੰਚੀ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F059"
+  },
+  {
+    "questionId": "WHI-CP007-Q060-PA",
+    "englishQuestionId": "WHI-CP007-Q060",
+    "checkpointId": "WHI-001-CP007",
+    "language": "pa",
+    "difficulty": "hard",
+    "questionFamily": "Exam-standard application",
+    "stem": "‘ਕਲਚਰ ਸਿਸਟਮ’ ਵਿੱਚ ਡੱਚ ਹਾਕਮ ਜਾਵਾ ਦੇ ਕਿਸਾਨਾਂ ਤੋਂ ਕੀ ਉਗਵਾਉਂਦੇ ਸਨ?",
+    "options": [
+      {
+        "key": "A",
+        "text": "ਸਿਰਫ਼ ਚੌਲ"
+      },
+      {
+        "key": "B",
+        "text": "ਅਫ਼ੀਮ"
+      },
+      {
+        "key": "C",
+        "text": "ਬਰਾਮਦ ਵਾਲੀਆਂ ਫ਼ਸਲਾਂ"
+      },
+      {
+        "key": "D",
+        "text": "ਸਿਰਫ਼ ਰਬੜ ਦੇ ਰੁੱਖ"
+      }
+    ],
+    "correctOption": "C",
+    "explanation": "ਕੌਫ਼ੀ, ਗੰਨਾ ਅਤੇ ਨੀਲ ਮੁੱਖ ਫ਼ਸਲਾਂ ਸਨ।",
+    "sourceIds": [
+      "WHI-EDITORIAL-2026-12"
+    ],
+    "reviewOnly": true,
+    "runtimeRegistered": false,
+    "factId": "WHI-CP007-F060"
+  }
+]

@@ -1,3 +1,4 @@
+import { punKey } from "../pun-selection";
 import assert from "node:assert/strict";
 
 import { languageV1QuestionStudioAdapter } from "./language-v1-adapter";
@@ -31,9 +32,9 @@ assert.equal(metadata.approvedCombinedContentTip, "b1c416e0463dd16c4e388864ba758
 assert.equal(metadata.finalGapClosureMergeCommit, "b1c416e0463dd16c4e388864ba75877e0c727934");
 assert.equal(metadata.finalClosureDate, "2026-09-24");
 assert.equal(metadata.chapterFreezeStatus, "CP001_023_EDITORIAL_REVIEW_PENDING");
-assert.equal(metadata.atomicAuthorityCount, 5950);
-assert.equal(metadata.questionFamilyCount, 318);
-assert.equal(metadata.aggregateSemanticCapacity, 21174580821);
+assert.equal(metadata.atomicAuthorityCount, 9371);
+assert.equal(metadata.questionFamilyCount, 353);
+assert.equal(metadata.aggregateSemanticCapacity, 7976108095433);
 
 const compositePackage = languageV1QuestionStudioAdapter
   .listPackages()
@@ -72,6 +73,21 @@ const explicitRequest = {
   count: 6,
   seed: "pun001-regression-explicit",
 };
+// A history retry should change more than the outlier in an odd-one-out question.
+const oddRequest = { ...explicitRequest, canonicalProblemId: "PUN-001-CP003-F05",
+  seed: "fixed", difficulty: "Medium" as const, count: 25 };
+const firstOdd = await languageV1Pun001QuestionStudioAdapterV1.generate(oddRequest);
+const nextOdd = await languageV1Pun001QuestionStudioAdapterV1.generate({
+  ...oddRequest, punExcludedKeys: firstOdd.questions.map(q =>
+    punKey(q.stem, q.options, q.questionId, q.correctIndex)),
+});
+assert.equal(nextOdd.questions.length, 25);
+for (const [i, q] of nextOdd.questions.entries()) {
+  const prior = new Set(firstOdd.questions[i]!.authorityIds as string[]);
+  assert((q.authorityIds as string[]).filter(id => prior.has(id)).length < 3,
+    "F05 history retry repeated the same trio");
+}
+
 const explicitA = await languageV1Pun001QuestionStudioAdapterV1.generate(explicitRequest);
 const explicitB = await languageV1QuestionStudioAdapter.generate(explicitRequest);
 assert.deepEqual(explicitA, explicitB, "composite language-v1 routing must preserve PUN-001 output");
@@ -140,7 +156,7 @@ for (const question of chapter.questions) {
 // These checks use the same public adapter as Question Studio, not private generators.
 for (const [selector, expected, forbidden] of [
   ["PUN-001-CP003-F04", "ਹੇਠਾਂ ਦਿੱਤੇ ਸ਼ਬਦਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ", "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ"],
-  ["PUN-001-CP003-F06", "ਹੇਠਾਂ ਦਿੱਤੇ ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ", "ਪੜਨਾਂਵ ਪੜਨਾਂਵ"],
+  ["PUN-001-CP003-F06", "ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ ਉਧਰਣ ਚਿੰਨ੍ਹਾਂ", "ਪੜਨਾਂਵ ਪੜਨਾਂਵ"],
   ["PUN-001-CP004-F07", "ਦੇ ਅਨੁਸਾਰ", "ਦਾ ਸਹੀ ਮਿਲਾਪ"],
 ] as const) {
   const result = await languageV1Pun001QuestionStudioAdapterV1.generate({

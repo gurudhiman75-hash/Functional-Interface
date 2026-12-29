@@ -12,7 +12,7 @@ async function run() {
   assert.ok(composite.indexOf("if (isWhi011014QuestionStudioRequestV1(request))") < composite.indexOf("if (isWhi001QuestionStudioRequestV1(request))"));
 
   const packages = knowledgeV1Whi011014QuestionStudioAdapterV1.listPackages();
-  assert.deepEqual(packages.map((pkg) => pkg.packageId), ["WHI-001-CP011", "WHI-001-CP012", "WHI-001-CP013", "WHI-001-CP014"]);
+  assert.deepEqual(packages.map((pkg) => pkg.packageId), ["WHI-001-CP006", "WHI-001-CP007", "WHI-001-CP008", "WHI-001-CP009", "WHI-001-CP010", "WHI-001-CP011", "WHI-001-CP012", "WHI-001-CP013", "WHI-001-CP014", "WHI-001-CP015"]);
   for (const pkg of packages) {
     assert.deepEqual(pkg.supportedLanguages, ["en", "hi", "pa"]);
     assert.deepEqual(pkg.cpIds, [pkg.packageId]);
@@ -24,7 +24,7 @@ async function run() {
     assert.equal(pkg.productionReleaseAuthorized, false);
   }
 
-  for (const cp of ["011", "012", "013", "014"]) {
+  for (const cp of ["006", "007", "008", "009", "010", "011", "012", "013", "014", "015"]) {
     const packageId = `WHI-001-CP${cp}`;
     for (const language of ["en", "hi", "pa"] as const) {
       const result = await knowledgeV1QuestionStudioAdapter.generate({ packageId, language, count: 4, seed: `${packageId}-${language}` });
@@ -51,14 +51,14 @@ async function run() {
     assert.equal(topicRoute.questions[0]!.packageId, packageId);
   }
 
-  assert.equal(knowledgeV1QuestionStudioAdapter.listPackages().filter((pkg) => packages.some((candidate) => candidate.packageId === pkg.packageId)).length, 4);
+  assert.equal(knowledgeV1QuestionStudioAdapter.listPackages().filter((pkg) => packages.some((candidate) => candidate.packageId === pkg.packageId)).length, packages.length);
   assert.equal(isWhi011014QuestionStudioRequestV1({ packageId: "WHI-001-CP011" }), true);
   assert.equal(isWhi011014QuestionStudioRequestV1({ patternId: "WHI-CP014-Q060-HI" }), true);
   assert.equal(isWhi011014QuestionStudioRequestV1({ topic: "World History", subtopic: "Decolonization in Africa" }), true);
   assert.equal(isWhi011014QuestionStudioRequestV1({ topic: "World History" }), false);
   await assert.rejects(() => knowledgeV1Whi011014QuestionStudioAdapterV1.generate({ packageId: "WHI-001-CP011", language: "hi", count: 51 }), /between 1 and 50/);
   await assert.rejects(() => knowledgeV1Whi011014QuestionStudioAdapterV1.generate({ packageId: "WHI-001-CP011", language: "hi", count: 1, runtimeMode: "learner" }), /review-only/);
-  await assert.rejects(() => knowledgeV1Whi011014QuestionStudioAdapterV1.generate({ packageId: "WHI-001-CP011", patternId: "WHI-CP012-Q001", count: 1 }), /Conflicting WHI-001-CP011-CP014 checkpoint selectors/);
-  console.log("[WHI-011-014-QS] PASS four routed packages, en/hi/pa generation, selectors, parity and learner-release locks");
+  await assert.rejects(() => knowledgeV1Whi011014QuestionStudioAdapterV1.generate({ packageId: "WHI-001-CP011", patternId: "WHI-CP012-Q001", count: 1 }), /Conflicting WHI-001 checkpoint selectors/);
+  console.log("[WHI-011-014-QS] PASS routed packages, en/hi/pa generation, selectors, parity and learner-release locks");
 }
 void run();

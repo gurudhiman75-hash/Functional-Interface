@@ -1,3 +1,4 @@
+import { CP020_FAMILIES } from "./packages/PUN-001/checkpoints/CP020";
 /**
  * PUN-001 whole-chapter technical language audit.
  * This is a deterministic orthographic screen, NOT a dictionary or a claim of
@@ -39,7 +40,8 @@ const cpFamilies = [
  CP017_FAMILIES,
  CP018_FAMILIES,
  CP019_FAMILIES,
- ...supplements.filter(set=>set.cpId >= "PUN-001-CP020").map(set=>set.families),
+ CP020_FAMILIES,
+ ...supplements.filter(set=>set.cpId > "PUN-001-CP020").map(set=>set.families),
 ] as const;
 const report = {
   scope:"PUN-001 CP001-CP023",
@@ -104,7 +106,7 @@ for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
    }
  }
 }
-assert.equal(report.checkedFamilies,318,"All 318 PUN-001 families must be scanned");
+assert.equal(report.checkedFamilies,353,"All 353 PUN-001 families must be scanned");
 for(const a of CP001_WORD_AUTHORITIES) {
  report.checkedCp001Words++;
  if(a.kind!=="LAGA" || a.targetNamePa!=="ਮੁਕਤਾ")
@@ -147,6 +149,7 @@ for(let i=1;i<=19;i++){
  const cp="CP"+String(i).padStart(3,"0");
  scanSourceDir(join("src/punjabi-v1/packages/PUN-001/checkpoints",cp),cp);
 }
+scanSourceDir("src/punjabi-v1/packages/PUN-001/checkpoints/CP020","CP020");
 scanSourceDir("src/punjabi-v1/packages/PUN-001/checkpoints/expansion","EXPANSION");
 scanSourceDir("src/punjabi-v1/packages/PUN-001/checkpoints/supplement","SUPPLEMENT");
 mkdirSync("dist/punjabi-v1",{recursive:true});

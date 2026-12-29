@@ -47,6 +47,25 @@ assert.equal(mains.questions.length,12);
 assert.equal(new Set(mains.questions.map(q=>q.setId)).size,2);
 assert.ok(mains.questions.every(q=>q.sourceCpId==="ENG-009-CP004"));assert.ok(mains.questions.every(q=>q.humanReviewApproved===true&&q.reviewOnly===true));
 
+// Chapter mix (no checkpoint selected), as the central Generate & review cockpit sends it.
+// CP006 builds passage sets only, so single-question draws must never land on it.
+const singleCps=new Set(["ENG-009-CP001","ENG-009-CP002","ENG-009-CP003","ENG-009-CP004","ENG-009-CP005"]);
+for(const difficulty of[undefined,"Mixed","Easy","Medium","Hard"]){
+ for(const seed of[undefined,"mix:a","mix:b","mix:c"]){
+  const r=await languageV1QuestionStudioAdapter.generate({...base,difficulty,count:20,...(seed?{seed}:{})});
+  assert.equal(r.questions.length,20);
+  for(const q of r.questions){
+   assert.ok(singleCps.has(String(q.cpId)),`chapter mix drew ${q.cpId}`);
+   assert.equal((q.options as unknown[]).length,4);
+   if(difficulty&&difficulty!=="Mixed")assert.equal(q.difficulty,difficulty);
+  }
+ }
+}
+const easyMix=await languageV1QuestionStudioAdapter.generate({...base,difficulty:"Easy",count:10,seed:"mix:easy"});
+assert.ok(easyMix.questions.every(q=>q.cpId==="ENG-009-CP001"));
+const hardMix=await languageV1QuestionStudioAdapter.generate({...base,difficulty:"Hard",count:10,seed:"mix:hard"});
+assert.ok(hardMix.questions.every(q=>q.cpId!=="ENG-009-CP001"));
+
 await assert.rejects(()=>languageV1Eng009QuestionStudioAdapterV1.generate({...base,language:"hi",count:1}),/English only/i);
 await assert.rejects(()=>languageV1Eng009QuestionStudioAdapterV1.generate({...base,runtimeMode:"production",count:1}),/review-only/i);
 await assert.rejects(()=>languageV1Eng009QuestionStudioAdapterV1.generate({...base,canonicalProblemId:"ENG-009-CP002",difficulty:"Easy",count:1}),/medium\/hard/i);

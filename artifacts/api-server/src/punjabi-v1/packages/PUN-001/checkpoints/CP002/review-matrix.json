@@ -8,7 +8,7 @@
       "difficulty": [
         "Easy"
       ],
-      "semanticCapacity": 455
+      "semanticCapacity": 2000
     },
     {
       "familyId": "F02",
@@ -16,7 +16,7 @@
       "difficulty": [
         "Medium"
       ],
-      "semanticCapacity": 996
+      "semanticCapacity": 5631
     },
     {
       "familyId": "F03",
@@ -24,7 +24,7 @@
       "difficulty": [
         "Medium"
       ],
-      "semanticCapacity": 332
+      "semanticCapacity": 1877
     },
     {
       "familyId": "F04",
@@ -32,7 +32,7 @@
       "difficulty": [
         "Hard"
       ],
-      "semanticCapacity": 494514
+      "semanticCapacity": 15845634
     },
     {
       "familyId": "F05",
@@ -40,7 +40,7 @@
       "difficulty": [
         "Hard"
       ],
-      "semanticCapacity": 929565
+      "semanticCapacity": 17991000
     },
     {
       "familyId": "F06",
@@ -48,7 +48,7 @@
       "difficulty": [
         "Medium"
       ],
-      "semanticCapacity": 21148223460
+      "semanticCapacity": 7976021994000
     },
     {
       "familyId": "F07",
@@ -56,7 +56,7 @@
       "difficulty": [
         "Hard"
       ],
-      "semanticCapacity": 879136
+      "semanticCapacity": 28170016
     },
     {
       "familyId": "F08",
@@ -72,7 +72,7 @@
       "difficulty": [
         "Easy"
       ],
-      "semanticCapacity": 455
+      "semanticCapacity": 2000
     },
     {
       "familyId": "F10",
@@ -80,7 +80,7 @@
       "difficulty": [
         "Medium"
       ],
-      "semanticCapacity": 455
+      "semanticCapacity": 2000
     },
     {
       "familyId": "F11",
@@ -88,7 +88,7 @@
       "difficulty": [
         "Easy"
       ],
-      "semanticCapacity": 455
+      "semanticCapacity": 2000
     },
     {
       "familyId": "F12",
@@ -96,7 +96,7 @@
       "difficulty": [
         "Easy"
       ],
-      "semanticCapacity": 455
+      "semanticCapacity": 2000
     },
     {
       "familyId": "F13",
@@ -104,7 +104,7 @@
       "difficulty": [
         "Medium"
       ],
-      "semanticCapacity": 455
+      "semanticCapacity": 2000
     },
     {
       "familyId": "F14",
@@ -112,7 +112,7 @@
       "difficulty": [
         "Medium"
       ],
-      "semanticCapacity": 455
+      "semanticCapacity": 2000
     },
     {
       "familyId": "F15",
@@ -120,7 +120,7 @@
       "difficulty": [
         "Medium"
       ],
-      "semanticCapacity": 455
+      "semanticCapacity": 2000
     },
     {
       "familyId": "F16",
@@ -128,7 +128,7 @@
       "difficulty": [
         "Hard"
       ],
-      "semanticCapacity": 455
+      "semanticCapacity": 2000
     },
     {
       "familyId": "F17",
@@ -136,7 +136,7 @@
       "difficulty": [
         "Hard"
       ],
-      "semanticCapacity": 455
+      "semanticCapacity": 2000
     },
     {
       "familyId": "F18",
@@ -144,7 +144,7 @@
       "difficulty": [
         "Hard"
       ],
-      "semanticCapacity": 455
+      "semanticCapacity": 2000
     },
     {
       "familyId": "F19",
@@ -152,7 +152,7 @@
       "difficulty": [
         "Hard"
       ],
-      "semanticCapacity": 455
+      "semanticCapacity": 2000
     },
     {
       "familyId": "F20",
@@ -160,21 +160,21 @@
       "difficulty": [
         "Hard"
       ],
-      "semanticCapacity": 455
+      "semanticCapacity": 2000
     }
   ],
-  "authorityCount": 455,
-  "contextualAuthorityCount": 332,
+  "authorityCount": 2000,
+  "contextualAuthorityCount": 1877,
   "activeCategoryCount": 8,
   "categoryCounts": {
-    "SIHARI_BIHARI": 60,
-    "HA_PAIRIN_SOUND": 53,
-    "AUNKAR_DULANKAR": 51,
-    "LOANWORD_PHONETICS": 64,
-    "ADDAK_OMISSION": 61,
-    "TIPPI_BINDI": 65,
-    "VARG_CONFUSION": 55,
-    "HALVANT_PAIRIN": 46
+    "SIHARI_BIHARI": 442,
+    "HA_PAIRIN_SOUND": 146,
+    "AUNKAR_DULANKAR": 176,
+    "LOANWORD_PHONETICS": 238,
+    "ADDAK_OMISSION": 191,
+    "TIPPI_BINDI": 287,
+    "VARG_CONFUSION": 428,
+    "HALVANT_PAIRIN": 92
   },
   "reviewPackSize": 240,
   "reviewPackDifficultyDistribution": {
@@ -182,12 +182,17 @@
     "Medium": 96,
     "Hard": 96
   },
-  "totalSemanticCapacity": 21150534041,
+  "totalSemanticCapacity": 7976084034281,
   "optionOrderCountedAsSemanticVariation": false,
   "quarantinedDonorCategory": "TATSAM_TADBHAV",
   "authorityStatus": "REVIEW_PENDING",
   "productionPromotion": false,
   "checkpointApprovalStatus": "REVIEW_PENDING",
   "approvalBasis": "Expanded spelling bank and question formats require manual review.",
-  "additionalContextCount": 123
+  "additionalContextCount": 123,
+  "wordPracticeBands": {
+    "Easy": 500,
+    "Medium": 900,
+    "Hard": 600
+  }
 }
