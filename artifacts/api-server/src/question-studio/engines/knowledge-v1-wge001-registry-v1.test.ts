@@ -1,3 +1,4 @@
+import { WGE_EXAM_ADDITIONS_V1 } from '../../knowledge-v1/world-geography/exam-additions-v1';
 import { strict as assert } from 'node:assert';
 import { generateQuestionStudioQuestions, listQuestionStudioPackages } from '../engine-registry';
 async function run() {
@@ -18,8 +19,9 @@ async function run() {
   assert.equal(approvedNew.questions[0]!.localizationStatus, 'USER_APPROVED');
 
   for (const pkg of packages) {
-    assert.equal(pkg.metadata.authoringReviewApproved, true, `${pkg.packageId}: final authoring approval`);
-    assert.equal(pkg.metadata.localizationStatus, 'USER_APPROVED', `${pkg.packageId}: final localization approval`);
+    const waiting = pkg.packageId === 'WGE-001' || WGE_EXAM_ADDITIONS_V1.some(q => q.cpId === pkg.packageId);
+    assert.equal(pkg.metadata.authoringReviewApproved, !waiting, `${pkg.packageId}: final authoring approval`);
+    assert.equal(pkg.metadata.localizationStatus, waiting ? 'REVIEW_REQUIRED' : 'USER_APPROVED', `${pkg.packageId}: final localization approval`);
     if (pkg.metadata.variablePoolEnabled) {
       assert.equal(pkg.metadata.variablePoolStatus, 'USER_APPROVED', `${pkg.packageId}: final variable-pool approval`);
     }

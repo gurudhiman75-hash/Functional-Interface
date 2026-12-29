@@ -1,20 +1,20 @@
 import { describe, expect, it } from "vitest";
-import { GEO_RIV_001_QUESTION_STUDIO_CORPUS_V1 as RIV } from "../../../question-studio/engines/knowledge-v1-geo-riv-001-adapter-v1";
-import { GEO_PHY_001_QUESTION_STUDIO_CORPUS_V1 as PHY } from "../../../question-studio/engines/knowledge-v1-geo-phy-001-adapter-v1";
-import { GEO_LOC_001_QUESTION_STUDIO_CORPUS_V1 as LOC } from "../../../question-studio/engines/knowledge-v1-geo-loc-001-adapter-v1";
+import { GEO_RIV_001_FROZEN_CORPUS_V1 as RIV } from "../../../question-studio/engines/knowledge-v1-geo-riv-001-adapter-v1";
+import { GEO_PHY_001_FROZEN_CORPUS_V1 as PHY } from "../../../question-studio/engines/knowledge-v1-geo-phy-001-adapter-v1";
+import { GEO_LOC_001_FROZEN_CORPUS_V1 as LOC } from "../../../question-studio/engines/knowledge-v1-geo-loc-001-adapter-v1";
 import { GEO_WAT_001_QUESTION_STUDIO_CORPUS_V1 as WAT } from "../../../question-studio/engines/knowledge-v1-geo-wat-001-adapter-v1";
 import { GEO_SOI_001_QUESTION_STUDIO_CORPUS_V1 as SOI } from "../../../question-studio/engines/knowledge-v1-geo-soi-001-adapter-v1";
-import { GEO_VEG_001_QUESTION_STUDIO_CORPUS_V1 as VEG } from "../../../question-studio/engines/knowledge-v1-geo-veg-001-adapter-v1";
-import { GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1 as AGR } from "../../../question-studio/engines/knowledge-v1-geo-agr-001-adapter-v1";
-import { GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1 as MIN } from "../../../question-studio/engines/knowledge-v1-geo-min-001-adapter-v1";
+import { GEO_VEG_001_FROZEN_CORPUS_V1 as VEG } from "../../../question-studio/engines/knowledge-v1-geo-veg-001-adapter-v1";
+import { GEO_AGR_001_FROZEN_CORPUS_V1 as AGR } from "../../../question-studio/engines/knowledge-v1-geo-agr-001-adapter-v1";
+import { GEO_MIN_001_FROZEN_CORPUS_V1 as MIN } from "../../../question-studio/engines/knowledge-v1-geo-min-001-adapter-v1";
 import { GEO_IND_001_QUESTION_STUDIO_CORPUS_V1 as IND } from "../../../question-studio/engines/knowledge-v1-geo-ind-001-adapter-v1";
-import { GEO_TRN_001_QUESTION_STUDIO_CORPUS_V1 as TRN } from "../../../question-studio/engines/knowledge-v1-geo-trn-001-adapter-v1";
+import { GEO_TRN_001_FROZEN_CORPUS_V1 as TRN } from "../../../question-studio/engines/knowledge-v1-geo-trn-001-adapter-v1";
 import { GEO_PLN_001_QUESTION_STUDIO_CORPUS_V1 as PLN } from "../../../question-studio/engines/knowledge-v1-geo-pln-001-adapter-v1";
 import { GEO_LND_001_QUESTION_STUDIO_CORPUS_V1 as LND } from "../../../question-studio/engines/knowledge-v1-geo-lnd-001-adapter-v1";
 import { GEO_HAZ_001_QUESTION_STUDIO_CORPUS_V1 as HAZ } from "../../../question-studio/engines/knowledge-v1-geo-haz-001-adapter-v1";
-import { GEO_POP_001_QUESTION_STUDIO_CORPUS_V1 as POP } from "../../../question-studio/engines/knowledge-v1-geo-pop-001-adapter-v1";
-import { GEO_CLI_001_QUESTION_STUDIO_CORPUS_V1 as CLI } from "../../../question-studio/engines/knowledge-v1-geo-cli-001-adapter-v1";
-import { GEO_LAK_001_QUESTION_STUDIO_CORPUS_V1 as LAK } from "../../../question-studio/engines/knowledge-v1-geo-lak-001-adapter-v1";
+import { GEO_POP_001_FROZEN_CORPUS_V1 as POP } from "../../../question-studio/engines/knowledge-v1-geo-pop-001-adapter-v1";
+import { GEO_CLI_001_FROZEN_CORPUS_V1 as CLI } from "../../../question-studio/engines/knowledge-v1-geo-cli-001-adapter-v1";
+import { GEO_LAK_001_FROZEN_CORPUS_V1 as LAK } from "../../../question-studio/engines/knowledge-v1-geo-lak-001-adapter-v1";
 import {
   GEO_MTP_001_QUESTION_STUDIO_CORPUS_V1 as MTP,
 } from "../../../question-studio/engines/knowledge-v1-geo-mtp-001-adapter-v1";

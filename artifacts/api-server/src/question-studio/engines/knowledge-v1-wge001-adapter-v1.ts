@@ -1,13 +1,14 @@
 import { deterministicShuffle } from '../../knowledge-v1/deterministic';
 import { WGE_CORPUS, WGE_CP_TITLES, WGE_LANGUAGES, WGE_SOURCES, type WorldGeographyCpId } from '../../knowledge-v1/world-geography/corpus';
 import { WGE_VARIABLE_POOL_QUESTIONS_V1, WGE_VARIABLE_POOL_QL_IDS_V1 } from '../../knowledge-v1/world-geography/variable-pools-v1';
+import { WGE_EXAM_ADDITIONS_V1 } from '../../knowledge-v1/world-geography/exam-additions-v1';
 import type { QuestionStudioEngineAdapter, QuestionStudioGenerationRequest, QuestionStudioPackageDefinition } from '../engine-types';
 import { QUESTION_STUDIO_STANDARD_REVIEW_ONLY_LIFECYCLE_V1 as lifecycle } from '../standard-lifecycle';
 
 const packageId = 'WGE-001';
 const runtimeMode = 'review-only';
 const cpIds = Object.keys(WGE_CP_TITLES) as WorldGeographyCpId[];
-const WGE_GENERATION_POOL = [...WGE_CORPUS, ...WGE_VARIABLE_POOL_QUESTIONS_V1];
+const WGE_GENERATION_POOL = [...WGE_CORPUS, ...WGE_VARIABLE_POOL_QUESTIONS_V1, ...WGE_EXAM_ADDITIONS_V1];
 const packageIds = new Set([packageId, ...cpIds]);
 const locales = { en: 'en-IN', hi: 'hi-IN', pa: 'pa-IN' };
 const registrationAuthorityId = 'WGE-001-WORLD-GEOGRAPHY-QUESTION-STUDIO-REVIEW-V1';

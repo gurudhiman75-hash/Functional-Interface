@@ -1474,5 +1474,14 @@
     "kind": "educational-reference",
     "consultedOn": "2026-12-27",
     "retrievalStatus": "search-excerpt"
+  },
+  {
+    "id": "WGE-EDITORIAL-EXAM-ADDITION-2026-12",
+    "title": "Standard textbook facts written by the editor for recent-exam gaps",
+    "url": "https://ncert.nic.in/textbook.php",
+    "section": "Physical and world geography",
+    "kind": "editorial",
+    "consultedOn": "2026-12-29",
+    "retrievalStatus": "not-retrieved"
   }
 ]

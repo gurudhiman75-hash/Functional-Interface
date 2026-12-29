@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
 import { localizeGeoReferenceQuestionV1 } from "./geo-reference-localization-v1";
-import { GEO_LAK_001_QUESTION_STUDIO_CORPUS_V1 } from "../../question-studio/engines/knowledge-v1-geo-lak-001-adapter-v1";
+import { GEO_LAK_001_FROZEN_CORPUS_V1 } from "../../question-studio/engines/knowledge-v1-geo-lak-001-adapter-v1";
 import { GEO_MTP_001_QUESTION_STUDIO_CORPUS_V1 } from "../../question-studio/engines/knowledge-v1-geo-mtp-001-adapter-v1";
 
 const packages = [
-  ["GEO-LAK-001", GEO_LAK_001_QUESTION_STUDIO_CORPUS_V1],
+  ["GEO-LAK-001", GEO_LAK_001_FROZEN_CORPUS_V1],
   ["GEO-MTP-001", GEO_MTP_001_QUESTION_STUDIO_CORPUS_V1],
 ] as const;
 

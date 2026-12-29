@@ -1,0 +1,904 @@
+[
+ {
+  "questionId": "GEO-AGR-001-CP004-X001",
+  "packageId": "GEO-AGR-001",
+  "cpId": "GEO-AGR-001-CP004",
+  "qlId": "GEO-AGR-001-QL-088",
+  "qlName": "Environmental pressures from intensive farming",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which region suits jowar (sorghum) best?",
+    "options": [
+     "Cold hills",
+     "Mangrove coasts",
+     "Semi-arid areas",
+     "Very humid areas"
+    ],
+    "explanation": "Jowar needs little water and stands dry weather well."
+   },
+   "hi": {
+    "stem": "ज्वार की खेती के लिए कौन-सा क्षेत्र सबसे उपयुक्त है?",
+    "options": [
+     "ठंडे पहाड़",
+     "मैंग्रोव तट",
+     "अर्ध-शुष्क क्षेत्र",
+     "अति आर्द्र क्षेत्र"
+    ],
+    "explanation": "ज्वार को कम पानी चाहिए और वह सूखा सह लेती है।"
+   },
+   "pa": {
+    "stem": "ਜਵਾਰ ਦੀ ਖੇਤੀ ਲਈ ਕਿਹੜਾ ਇਲਾਕਾ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਹੈ?",
+    "options": [
+     "ਠੰਢੇ ਪਹਾੜ",
+     "ਮੈਂਗਰੋਵ ਤੱਟ",
+     "ਅਰਧ-ਖੁਸ਼ਕ ਇਲਾਕੇ",
+     "ਬਹੁਤ ਸਿੱਲ੍ਹੇ ਇਲਾਕੇ"
+    ],
+    "explanation": "ਜਵਾਰ ਨੂੰ ਘੱਟ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ ਅਤੇ ਇਹ ਸੋਕਾ ਸਹਿ ਲੈਂਦੀ ਹੈ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-AGR-001-CP002-X002",
+  "packageId": "GEO-AGR-001",
+  "cpId": "GEO-AGR-001-CP002",
+  "qlId": "GEO-AGR-001-QL-039",
+  "qlName": "Sugarcane rainfall and irrigation",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which South Asian country produces the most raw jute?",
+    "options": [
+     "India",
+     "Sri Lanka",
+     "Nepal",
+     "Bangladesh"
+    ],
+    "explanation": "Bangladesh is second, but it exports the most raw jute."
+   },
+   "hi": {
+    "stem": "दक्षिण एशिया का कौन-सा देश सबसे अधिक कच्चा जूट पैदा करता है?",
+    "options": [
+     "भारत",
+     "श्रीलंका",
+     "नेपाल",
+     "बांग्लादेश"
+    ],
+    "explanation": "बांग्लादेश दूसरे स्थान पर है, पर कच्चे जूट का सबसे बड़ा निर्यातक वही है।"
+   },
+   "pa": {
+    "stem": "ਦੱਖਣੀ ਏਸ਼ੀਆ ਦਾ ਕਿਹੜਾ ਦੇਸ਼ ਸਭ ਤੋਂ ਵੱਧ ਕੱਚਾ ਪਟਸਨ ਪੈਦਾ ਕਰਦਾ ਹੈ?",
+    "options": [
+     "ਭਾਰਤ",
+     "ਸ੍ਰੀਲੰਕਾ",
+     "ਨੇਪਾਲ",
+     "ਬੰਗਲਾਦੇਸ਼"
+    ],
+    "explanation": "ਬੰਗਲਾਦੇਸ਼ ਦੂਜੇ ਨੰਬਰ ਉੱਤੇ ਹੈ, ਪਰ ਕੱਚੇ ਪਟਸਨ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਬਰਾਮਦਕਾਰ ਉਹੀ ਹੈ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-MIN-001-CP002-X001",
+  "packageId": "GEO-MIN-001",
+  "cpId": "GEO-MIN-001-CP002",
+  "qlId": "GEO-MIN-001-QL-INTEGRATED-IRON-ORE-COMPARISON",
+  "qlName": "Integrated iron ore comparison",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The Bonai iron ore mines are in which district of Odisha?",
+    "options": [
+     "Ganjam",
+     "Puri",
+     "Khordha",
+     "Sundargarh"
+    ],
+    "explanation": "Sundargarh lies in the iron ore belt of north Odisha."
+   },
+   "hi": {
+    "stem": "बोनाई की लौह अयस्क खदानें ओडिशा के किस ज़िले में हैं?",
+    "options": [
+     "गंजाम",
+     "पुरी",
+     "खोर्धा",
+     "सुंदरगढ़"
+    ],
+    "explanation": "सुंदरगढ़ उत्तरी ओडिशा की लौह अयस्क पट्टी में है।"
+   },
+   "pa": {
+    "stem": "ਬੋਨਾਈ ਦੀਆਂ ਲੋਹੇ ਦੀਆਂ ਖਾਣਾਂ ਉੜੀਸਾ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹਨ?",
+    "options": [
+     "ਗੰਜਾਮ",
+     "ਪੁਰੀ",
+     "ਖੋਰਧਾ",
+     "ਸੁੰਦਰਗੜ੍ਹ"
+    ],
+    "explanation": "ਸੁੰਦਰਗੜ੍ਹ ਉੱਤਰੀ ਉੜੀਸਾ ਦੀ ਲੋਹੇ ਦੀ ਪੱਟੀ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-MIN-001-CP012-X002",
+  "packageId": "GEO-MIN-001",
+  "cpId": "GEO-MIN-001-CP012",
+  "qlId": "GEO-MIN-001-QL-MATCH-THE-FOLLOWING-MINERAL-LOCATIONS",
+  "qlName": "Match-the-following mineral locations",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which of these is NOT a thermal power station?",
+    "options": [
+     "Singrauli",
+     "Tarapur",
+     "Ramagundam",
+     "Talcher"
+    ],
+    "explanation": "Tarapur in Maharashtra is a nuclear power station. The others burn coal."
+   },
+   "hi": {
+    "stem": "इनमें से कौन-सा तापीय विद्युत केंद्र नहीं है?",
+    "options": [
+     "सिंगरौली",
+     "तारापुर",
+     "रामागुंडम",
+     "तालचेर"
+    ],
+    "explanation": "महाराष्ट्र का तारापुर परमाणु विद्युत केंद्र है। बाकी कोयले से चलते हैं।"
+   },
+   "pa": {
+    "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਤਾਪ ਬਿਜਲੀ ਘਰ ਨਹੀਂ ਹੈ?",
+    "options": [
+     "ਸਿੰਗਰੌਲੀ",
+     "ਤਾਰਾਪੁਰ",
+     "ਰਾਮਾਗੁੰਡਮ",
+     "ਤਾਲਚੇਰ"
+    ],
+    "explanation": "ਮਹਾਰਾਸ਼ਟਰ ਦਾ ਤਾਰਾਪੁਰ ਪਰਮਾਣੂ ਬਿਜਲੀ ਘਰ ਹੈ। ਬਾਕੀ ਕੋਲੇ ਨਾਲ ਚੱਲਦੇ ਹਨ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-VEG-001-CP009-X001",
+  "packageId": "GEO-VEG-001",
+  "cpId": "GEO-VEG-001-CP009",
+  "qlId": "GEO-VEG-001-QL-080",
+  "qlName": "Riverine and wetland reptiles",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Neora Valley National Park is in which State?",
+    "options": [
+     "Sikkim",
+     "West Bengal",
+     "Meghalaya",
+     "Himachal Pradesh"
+    ],
+    "explanation": "It is in Kalimpong district and is home to the red panda."
+   },
+   "hi": {
+    "stem": "नेओरा वैली राष्ट्रीय उद्यान किस राज्य में है?",
+    "options": [
+     "सिक्किम",
+     "पश्चिम बंगाल",
+     "मेघालय",
+     "हिमाचल प्रदेश"
+    ],
+    "explanation": "यह कालिम्पोंग ज़िले में है और लाल पांडा का घर है।"
+   },
+   "pa": {
+    "stem": "ਨੇਓਰਾ ਵੈਲੀ ਕੌਮੀ ਪਾਰਕ ਕਿਹੜੇ ਰਾਜ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਸਿੱਕਮ",
+     "ਪੱਛਮੀ ਬੰਗਾਲ",
+     "ਮੇਘਾਲਿਆ",
+     "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼"
+    ],
+    "explanation": "ਇਹ ਕਾਲਿਮਪੋਂਗ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਲਾਲ ਪਾਂਡਾ ਦਾ ਘਰ ਹੈ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-VEG-001-CP009-X002",
+  "packageId": "GEO-VEG-001",
+  "cpId": "GEO-VEG-001-CP009",
+  "qlId": "GEO-VEG-001-QL-076",
+  "qlName": "Tiger habitats and forest regions",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Balpakram National Park is in which State?",
+    "options": [
+     "Mizoram",
+     "Assam",
+     "Meghalaya",
+     "Manipur"
+    ],
+    "explanation": "It lies in the Garo Hills."
+   },
+   "hi": {
+    "stem": "बालपक्रम राष्ट्रीय उद्यान किस राज्य में है?",
+    "options": [
+     "मिज़ोरम",
+     "असम",
+     "मेघालय",
+     "मणिपुर"
+    ],
+    "explanation": "यह गारो पहाड़ियों में है।"
+   },
+   "pa": {
+    "stem": "ਬਾਲਪਕਰਮ ਕੌਮੀ ਪਾਰਕ ਕਿਹੜੇ ਰਾਜ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਮਿਜ਼ੋਰਮ",
+     "ਅਸਾਮ",
+     "ਮੇਘਾਲਿਆ",
+     "ਮਨੀਪੁਰ"
+    ],
+    "explanation": "ਇਹ ਗਾਰੋ ਪਹਾੜੀਆਂ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-VEG-001-CP010-X003",
+  "packageId": "GEO-VEG-001",
+  "cpId": "GEO-VEG-001-CP010",
+  "qlId": "GEO-VEG-001-QL-087",
+  "qlName": "Ex-situ conservation",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Shekha Jheel, a wetland known for migratory birds, is in which State?",
+    "options": [
+     "Rajasthan",
+     "Gujarat",
+     "Bihar",
+     "Uttar Pradesh"
+    ],
+    "explanation": "It is a bird sanctuary near Aligarh."
+   },
+   "hi": {
+    "stem": "प्रवासी पक्षियों के लिए प्रसिद्ध शेखा झील किस राज्य में है?",
+    "options": [
+     "राजस्थान",
+     "गुजरात",
+     "बिहार",
+     "उत्तर प्रदेश"
+    ],
+    "explanation": "यह अलीगढ़ के पास एक पक्षी अभयारण्य है।"
+   },
+   "pa": {
+    "stem": "ਪਰਵਾਸੀ ਪੰਛੀਆਂ ਲਈ ਮਸ਼ਹੂਰ ਸ਼ੇਖਾ ਝੀਲ ਕਿਹੜੇ ਰਾਜ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਰਾਜਸਥਾਨ",
+     "ਗੁਜਰਾਤ",
+     "ਬਿਹਾਰ",
+     "ਉੱਤਰ ਪ੍ਰਦੇਸ਼"
+    ],
+    "explanation": "ਇਹ ਅਲੀਗੜ੍ਹ ਦੇ ਨੇੜੇ ਇੱਕ ਪੰਛੀ ਰੱਖ ਹੈ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-VEG-001-CP004-X004",
+  "packageId": "GEO-VEG-001",
+  "cpId": "GEO-VEG-001-CP004",
+  "qlId": "GEO-VEG-001-QL-028",
+  "qlName": "Thorn forest climate",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Where are tropical moist broadleaf forests mainly found in India?",
+    "options": [
+     "Western Ghats and the North-East",
+     "Malwa and Bundelkhand",
+     "Thar Desert and Kachchh",
+     "Ladakh and Spiti"
+    ],
+    "explanation": "These areas get heavy rain for much of the year."
+   },
+   "hi": {
+    "stem": "भारत में उष्णकटिबंधीय आर्द्र चौड़ी पत्ती वाले वन मुख्य रूप से कहाँ हैं?",
+    "options": [
+     "पश्चिमी घाट और पूर्वोत्तर",
+     "मालवा और बुंदेलखंड",
+     "थार मरुस्थल और कच्छ",
+     "लद्दाख और स्पीति"
+    ],
+    "explanation": "इन क्षेत्रों में वर्ष के अधिकांश समय भारी वर्षा होती है।"
+   },
+   "pa": {
+    "stem": "ਭਾਰਤ ਵਿੱਚ ਗਰਮ ਖੰਡੀ ਸਿੱਲ੍ਹੇ ਚੌੜੇ ਪੱਤਿਆਂ ਵਾਲੇ ਜੰਗਲ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿੱਥੇ ਹਨ?",
+    "options": [
+     "ਪੱਛਮੀ ਘਾਟ ਅਤੇ ਉੱਤਰ-ਪੂਰਬ",
+     "ਮਾਲਵਾ ਅਤੇ ਬੁੰਦੇਲਖੰਡ",
+     "ਥਾਰ ਮਾਰੂਥਲ ਅਤੇ ਕੱਛ",
+     "ਲੱਦਾਖ਼ ਅਤੇ ਸਪਿਤੀ"
+    ],
+    "explanation": "ਇਹਨਾਂ ਇਲਾਕਿਆਂ ਵਿੱਚ ਸਾਲ ਦਾ ਵੱਡਾ ਹਿੱਸਾ ਭਾਰੀ ਮੀਂਹ ਪੈਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-CLI-001-CP010-X001",
+  "packageId": "GEO-CLI-001",
+  "cpId": "GEO-CLI-001-CP010",
+  "qlId": "GEO-CLI-001-QL-089",
+  "qlName": "Himalayan climate and altitude association",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "In Köppen's climate system, what does the small letter 's' mean?",
+    "options": [
+     "Dry season in winter",
+     "Rain only in winter nights",
+     "Dry season in summer",
+     "No dry season"
+    ],
+    "explanation": "The letter 'w' means a dry winter and 'f' means no dry season."
+   },
+   "hi": {
+    "stem": "कोपेन के जलवायु वर्गीकरण में छोटा अक्षर 's' क्या बताता है?",
+    "options": [
+     "सर्दी में शुष्क मौसम",
+     "केवल सर्दी की रातों में वर्षा",
+     "गर्मी में शुष्क मौसम",
+     "कोई शुष्क मौसम नहीं"
+    ],
+    "explanation": "'w' का अर्थ शुष्क सर्दी और 'f' का अर्थ कोई शुष्क मौसम नहीं है।"
+   },
+   "pa": {
+    "stem": "ਕੋਪੇਨ ਦੀ ਜਲਵਾਯੂ ਵੰਡ ਵਿੱਚ ਛੋਟਾ ਅੱਖਰ 's' ਕੀ ਦੱਸਦਾ ਹੈ?",
+    "options": [
+     "ਸਰਦੀਆਂ ਵਿੱਚ ਖੁਸ਼ਕ ਮੌਸਮ",
+     "ਸਿਰਫ਼ ਸਰਦੀਆਂ ਦੀਆਂ ਰਾਤਾਂ ਨੂੰ ਮੀਂਹ",
+     "ਗਰਮੀਆਂ ਵਿੱਚ ਖੁਸ਼ਕ ਮੌਸਮ",
+     "ਕੋਈ ਖੁਸ਼ਕ ਮੌਸਮ ਨਹੀਂ"
+    ],
+    "explanation": "'w' ਦਾ ਅਰਥ ਖੁਸ਼ਕ ਸਰਦੀ ਅਤੇ 'f' ਦਾ ਅਰਥ ਕੋਈ ਖੁਸ਼ਕ ਮੌਸਮ ਨਹੀਂ ਹੈ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-CLI-001-CP004-X002",
+  "packageId": "GEO-CLI-001",
+  "cpId": "GEO-CLI-001-CP004",
+  "qlId": "GEO-CLI-001-QL-033",
+  "qlName": "Nor'westers, Kal Baisakhi and Bardoisila",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Kalbaisakhi (Nor'westers) are storms before the monsoon in which area?",
+    "options": [
+     "West Bengal and Assam",
+     "Kerala and Karnataka",
+     "Rajasthan and Gujarat",
+     "Ladakh"
+    ],
+    "explanation": "They come in April and May and help tea, jute and rice."
+   },
+   "hi": {
+    "stem": "काल बैसाखी (नॉर्वेस्टर) मानसून से पहले किस क्षेत्र में आने वाले तूफ़ान हैं?",
+    "options": [
+     "पश्चिम बंगाल और असम",
+     "केरल और कर्नाटक",
+     "राजस्थान और गुजरात",
+     "लद्दाख"
+    ],
+    "explanation": "ये अप्रैल और मई में आते हैं और चाय, जूट तथा धान को लाभ देते हैं।"
+   },
+   "pa": {
+    "stem": "ਕਾਲ ਬੈਸਾਖੀ (ਨੌਰਵੈਸਟਰ) ਮਾਨਸੂਨ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੇ ਇਲਾਕੇ ਵਿੱਚ ਆਉਂਦੇ ਤੂਫ਼ਾਨ ਹਨ?",
+    "options": [
+     "ਪੱਛਮੀ ਬੰਗਾਲ ਅਤੇ ਅਸਾਮ",
+     "ਕੇਰਲ ਅਤੇ ਕਰਨਾਟਕ",
+     "ਰਾਜਸਥਾਨ ਅਤੇ ਗੁਜਰਾਤ",
+     "ਲੱਦਾਖ਼"
+    ],
+    "explanation": "ਇਹ ਅਪ੍ਰੈਲ ਅਤੇ ਮਈ ਵਿੱਚ ਆਉਂਦੇ ਹਨ ਅਤੇ ਚਾਹ, ਪਟਸਨ ਅਤੇ ਝੋਨੇ ਨੂੰ ਫ਼ਾਇਦਾ ਦਿੰਦੇ ਹਨ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-PHY-001-CP005-X001",
+  "packageId": "GEO-PHY-001",
+  "cpId": "GEO-PHY-001-CP005",
+  "qlId": "GEO-PHY-001-QL-044",
+  "qlName": "Incorrectly matched desert pair",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "How does the Aravalli Range affect the Thar Desert?",
+    "options": [
+     "It feeds it with snow water",
+     "It checks its spread to the east",
+     "It cuts it off from the sea",
+     "It gives it heavy rain"
+    ],
+    "explanation": "The hills also slow the sand-carrying winds."
+   },
+   "hi": {
+    "stem": "अरावली श्रेणी का थार मरुस्थल पर क्या प्रभाव है?",
+    "options": [
+     "वह इसे हिम का जल देती है",
+     "वह इसे पूर्व की ओर फैलने से रोकती है",
+     "वह इसे समुद्र से अलग करती है",
+     "वह यहाँ भारी वर्षा कराती है"
+    ],
+    "explanation": "ये पहाड़ियाँ रेत लाने वाली हवाओं को भी धीमा करती हैं।"
+   },
+   "pa": {
+    "stem": "ਅਰਾਵਲੀ ਪਹਾੜੀਆਂ ਦਾ ਥਾਰ ਮਾਰੂਥਲ ਉੱਤੇ ਕੀ ਅਸਰ ਹੈ?",
+    "options": [
+     "ਇਹ ਉਸ ਨੂੰ ਬਰਫ਼ ਦਾ ਪਾਣੀ ਦਿੰਦੀਆਂ ਹਨ",
+     "ਇਹ ਉਸ ਨੂੰ ਪੂਰਬ ਵੱਲ ਫੈਲਣ ਤੋਂ ਰੋਕਦੀਆਂ ਹਨ",
+     "ਇਹ ਉਸ ਨੂੰ ਸਮੁੰਦਰ ਤੋਂ ਵੱਖ ਕਰਦੀਆਂ ਹਨ",
+     "ਇਹ ਉੱਥੇ ਭਾਰੀ ਮੀਂਹ ਪਵਾਉਂਦੀਆਂ ਹਨ"
+    ],
+    "explanation": "ਇਹ ਪਹਾੜੀਆਂ ਰੇਤ ਲਿਆਉਣ ਵਾਲੀਆਂ ਹਵਾਵਾਂ ਨੂੰ ਵੀ ਹੌਲੀ ਕਰਦੀਆਂ ਹਨ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-PHY-001-CP011-X002",
+  "packageId": "GEO-PHY-001",
+  "cpId": "GEO-PHY-001-CP011",
+  "qlId": "GEO-PHY-001-QL-092",
+  "qlName": "How the regions were formed",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "What are the 'Duars' of West Bengal and Assam?",
+    "options": [
+     "High snow peaks",
+     "Lava plateaus",
+     "Salt marshes near the sea",
+     "Plains at the foot of the Himalaya"
+    ],
+    "explanation": "They are known for tea gardens."
+   },
+   "hi": {
+    "stem": "पश्चिम बंगाल और असम के 'दुआर' क्या हैं?",
+    "options": [
+     "ऊँची हिम चोटियाँ",
+     "लावा के पठार",
+     "समुद्र के पास नमकीन दलदल",
+     "हिमालय की तलहटी के मैदान"
+    ],
+    "explanation": "ये चाय बागानों के लिए जाने जाते हैं।"
+   },
+   "pa": {
+    "stem": "ਪੱਛਮੀ ਬੰਗਾਲ ਅਤੇ ਅਸਾਮ ਦੇ 'ਦੁਆਰ' ਕੀ ਹਨ?",
+    "options": [
+     "ਉੱਚੀਆਂ ਬਰਫ਼ੀਲੀਆਂ ਚੋਟੀਆਂ",
+     "ਲਾਵੇ ਦੇ ਪਠਾਰ",
+     "ਸਮੁੰਦਰ ਨੇੜੇ ਖਾਰੀਆਂ ਦਲਦਲਾਂ",
+     "ਹਿਮਾਲਿਆ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਮੈਦਾਨ"
+    ],
+    "explanation": "ਇਹ ਚਾਹ ਦੇ ਬਾਗ਼ਾਂ ਲਈ ਜਾਣੇ ਜਾਂਦੇ ਹਨ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-RIV-001-CP004-X001",
+  "packageId": "GEO-RIV-001",
+  "cpId": "GEO-RIV-001-CP004",
+  "qlId": "GEO-RIV-001-QL-028",
+  "qlName": "Direct course and name association",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Near which lake in Tibet does the Sutlej rise?",
+    "options": [
+     "Rakshastal",
+     "Pangong Tso",
+     "Wular",
+     "Tsomoriri"
+    ],
+    "explanation": "It enters India at Shipki La."
+   },
+   "hi": {
+    "stem": "सतलुज तिब्बत की किस झील के पास से निकलती है?",
+    "options": [
+     "राक्षसताल",
+     "पैंगोंग त्सो",
+     "वुलर",
+     "त्सोमोरीरी"
+    ],
+    "explanation": "यह शिपकी ला से भारत में प्रवेश करती है।"
+   },
+   "pa": {
+    "stem": "ਸਤਲੁਜ ਤਿੱਬਤ ਦੀ ਕਿਹੜੀ ਝੀਲ ਦੇ ਨੇੜਿਓਂ ਨਿਕਲਦਾ ਹੈ?",
+    "options": [
+     "ਰਾਕਸ਼ਸਤਾਲ",
+     "ਪੈਂਗੋਂਗ ਤਸੋ",
+     "ਵੁਲਰ",
+     "ਤਸੋਮੋਰੀਰੀ"
+    ],
+    "explanation": "ਇਹ ਸ਼ਿਪਕੀ ਲਾ ਰਾਹੀਂ ਭਾਰਤ ਵਿੱਚ ਦਾਖ਼ਲ ਹੁੰਦਾ ਹੈ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-RIV-001-CP002-X002",
+  "packageId": "GEO-RIV-001",
+  "cpId": "GEO-RIV-001-CP002",
+  "qlId": "GEO-RIV-001-QL-013",
+  "qlName": "Confluence and formation",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which river of the Indus system rises in India and joins the Sutlej within India?",
+    "options": [
+     "Jhelum",
+     "Chenab",
+     "Ravi",
+     "Beas"
+    ],
+    "explanation": "It rises near Rohtang Pass and meets the Sutlej at Harike in Punjab."
+   },
+   "hi": {
+    "stem": "सिंधु तंत्र की कौन-सी नदी भारत में निकलती है और भारत में ही सतलुज से मिलती है?",
+    "options": [
+     "झेलम",
+     "चिनाब",
+     "रावी",
+     "ब्यास"
+    ],
+    "explanation": "यह रोहतांग दर्रे के पास से निकलकर पंजाब के हरिके में सतलुज से मिलती है।"
+   },
+   "pa": {
+    "stem": "ਸਿੰਧ ਪ੍ਰਣਾਲੀ ਦਾ ਕਿਹੜਾ ਦਰਿਆ ਭਾਰਤ ਵਿੱਚੋਂ ਨਿਕਲਦਾ ਹੈ ਅਤੇ ਭਾਰਤ ਵਿੱਚ ਹੀ ਸਤਲੁਜ ਨਾਲ ਮਿਲਦਾ ਹੈ?",
+    "options": [
+     "ਜਿਹਲਮ",
+     "ਚਨਾਬ",
+     "ਰਾਵੀ",
+     "ਬਿਆਸ"
+    ],
+    "explanation": "ਇਹ ਰੋਹਤਾਂਗ ਦੱਰੇ ਨੇੜਿਓਂ ਨਿਕਲ ਕੇ ਪੰਜਾਬ ਵਿੱਚ ਹਰੀਕੇ ਵਿਖੇ ਸਤਲੁਜ ਨਾਲ ਮਿਲਦਾ ਹੈ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-LAK-001-CP003-X001",
+  "packageId": "GEO-LAK-001",
+  "cpId": "GEO-LAK-001-CP003",
+  "qlId": "GEO-LAK-001-QL-HUNDRU-FALLS",
+  "qlName": "Hundru Falls",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Kunchikal Falls, listed among the highest waterfalls of India, is in which State?",
+    "options": [
+     "Odisha",
+     "Karnataka",
+     "Kerala",
+     "Goa"
+    ],
+    "explanation": "It is on the Varahi river in Shivamogga district."
+   },
+   "hi": {
+    "stem": "भारत के सबसे ऊँचे जलप्रपातों में गिना जाने वाला कुंचिकल जलप्रपात किस राज्य में है?",
+    "options": [
+     "ओडिशा",
+     "कर्नाटक",
+     "केरल",
+     "गोवा"
+    ],
+    "explanation": "यह शिवमोग्गा ज़िले में वाराही नदी पर है।"
+   },
+   "pa": {
+    "stem": "ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਉੱਚੇ ਝਰਨਿਆਂ ਵਿੱਚ ਗਿਣਿਆ ਜਾਂਦਾ ਕੁੰਚੀਕਲ ਝਰਨਾ ਕਿਹੜੇ ਰਾਜ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਉੜੀਸਾ",
+     "ਕਰਨਾਟਕ",
+     "ਕੇਰਲ",
+     "ਗੋਆ"
+    ],
+    "explanation": "ਇਹ ਸ਼ਿਵਮੋਗਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਵਾਰਾਹੀ ਦਰਿਆ ਉੱਤੇ ਹੈ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-TRN-001-CP004-X001",
+  "packageId": "GEO-TRN-001",
+  "cpId": "GEO-TRN-001-CP004",
+  "qlId": "GEO-TRN-001-QL-LOGISTICS-HUBS-AND-FREIGHT-TERMINALS",
+  "qlName": "Logistics hubs and freight terminals",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "What does IMEC stand for?",
+    "options": [
+     "India–Myanmar Energy Corridor",
+     "Indian Maritime Export Council",
+     "India–Middle East–Europe Economic Corridor",
+     "Indian Mineral Exploration Company"
+    ],
+    "explanation": "It was announced at the G20 summit in New Delhi in 2023."
+   },
+   "hi": {
+    "stem": "IMEC का पूरा नाम क्या है?",
+    "options": [
+     "भारत–म्यांमार ऊर्जा गलियारा",
+     "भारतीय समुद्री निर्यात परिषद",
+     "भारत–मध्य पूर्व–यूरोप आर्थिक गलियारा",
+     "भारतीय खनिज खोज कंपनी"
+    ],
+    "explanation": "इसकी घोषणा 2023 में नई दिल्ली के G20 शिखर सम्मेलन में हुई।"
+   },
+   "pa": {
+    "stem": "IMEC ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+    "options": [
+     "ਭਾਰਤ–ਮਿਆਂਮਾਰ ਊਰਜਾ ਲਾਂਘਾ",
+     "ਭਾਰਤੀ ਸਮੁੰਦਰੀ ਬਰਾਮਦ ਕੌਂਸਲ",
+     "ਭਾਰਤ–ਮੱਧ ਪੂਰਬ–ਯੂਰਪ ਆਰਥਿਕ ਲਾਂਘਾ",
+     "ਭਾਰਤੀ ਖਣਿਜ ਖੋਜ ਕੰਪਨੀ"
+    ],
+    "explanation": "ਇਸ ਦਾ ਐਲਾਨ 2023 ਵਿੱਚ ਨਵੀਂ ਦਿੱਲੀ ਦੇ G20 ਸਿਖਰ ਸੰਮੇਲਨ ਵਿੱਚ ਹੋਇਆ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-POP-001-CP002-X001",
+  "packageId": "GEO-POP-001",
+  "cpId": "GEO-POP-001-CP002",
+  "qlId": "GEO-POP-001-QL-POPULATION-GROWTH",
+  "qlName": "Population growth and natural increase",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which of these does NOT directly change the size of a population?",
+    "options": [
+     "Deaths",
+     "Migration",
+     "Rise in prices",
+     "Births"
+    ],
+    "explanation": "Births, deaths and migration are the three components of population change."
+   },
+   "hi": {
+    "stem": "इनमें से कौन जनसंख्या के आकार को सीधे नहीं बदलता?",
+    "options": [
+     "मृत्यु",
+     "प्रवास",
+     "कीमतों का बढ़ना",
+     "जन्म"
+    ],
+    "explanation": "जन्म, मृत्यु और प्रवास जनसंख्या परिवर्तन के तीन घटक हैं।"
+   },
+   "pa": {
+    "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਆਬਾਦੀ ਦੇ ਆਕਾਰ ਨੂੰ ਸਿੱਧੇ ਤੌਰ ਉੱਤੇ ਨਹੀਂ ਬਦਲਦਾ?",
+    "options": [
+     "ਮੌਤ",
+     "ਪਰਵਾਸ",
+     "ਕੀਮਤਾਂ ਦਾ ਵਧਣਾ",
+     "ਜਨਮ"
+    ],
+    "explanation": "ਜਨਮ, ਮੌਤ ਅਤੇ ਪਰਵਾਸ ਆਬਾਦੀ ਬਦਲਣ ਦੇ ਤਿੰਨ ਕਾਰਨ ਹਨ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-LOC-001-CP005-X001",
+  "packageId": "GEO-LOC-001",
+  "cpId": "GEO-LOC-001-CP005",
+  "qlId": "GEO-LOC-001-QL-044",
+  "qlName": "China / Nepal / Bhutan directional comparison",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Sir Creek is a disputed strip of water between India and which country?",
+    "options": [
+     "Pakistan",
+     "Myanmar",
+     "Sri Lanka",
+     "Bangladesh"
+    ],
+    "explanation": "It lies in the marshes of the Rann of Kachchh."
+   },
+   "hi": {
+    "stem": "सर क्रीक भारत और किस देश के बीच विवादित जल पट्टी है?",
+    "options": [
+     "पाकिस्तान",
+     "म्यांमार",
+     "श्रीलंका",
+     "बांग्लादेश"
+    ],
+    "explanation": "यह कच्छ के रण के दलदल में है।"
+   },
+   "pa": {
+    "stem": "ਸਰ ਕ੍ਰੀਕ ਭਾਰਤ ਅਤੇ ਕਿਹੜੇ ਦੇਸ਼ ਵਿਚਕਾਰ ਝਗੜੇ ਵਾਲੀ ਪਾਣੀ ਦੀ ਪੱਟੀ ਹੈ?",
+    "options": [
+     "ਪਾਕਿਸਤਾਨ",
+     "ਮਿਆਂਮਾਰ",
+     "ਸ੍ਰੀਲੰਕਾ",
+     "ਬੰਗਲਾਦੇਸ਼"
+    ],
+    "explanation": "ਇਹ ਕੱਛ ਦੇ ਰਣ ਦੀ ਦਲਦਲ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-RIV-001-CP008-X003",
+  "packageId": "GEO-RIV-001",
+  "cpId": "GEO-RIV-001-CP008",
+  "qlId": "GEO-RIV-001-QL-072",
+  "qlName": "Statement I and II",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Consider the following statements:\nI. The Godavari is the longest river of peninsular India.\nII. The Narmada flows into the Bay of Bengal.\nWhich of the statements given above is/are correct?",
+    "options": [
+     "I only",
+     "II only",
+     "Both I and II",
+     "Neither I nor II"
+    ],
+    "explanation": "The Narmada flows west into the Arabian Sea."
+   },
+   "hi": {
+    "stem": "निम्न कथनों पर विचार कीजिए:\nI. गोदावरी प्रायद्वीपीय भारत की सबसे लंबी नदी है।\nII. नर्मदा बंगाल की खाड़ी में गिरती है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+    "options": [
+     "केवल I",
+     "केवल II",
+     "I और II दोनों",
+     "न तो I, न II"
+    ],
+    "explanation": "नर्मदा पश्चिम की ओर बहकर अरब सागर में गिरती है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਗੋਦਾਵਰੀ ਪ੍ਰਾਇਦੀਪੀ ਭਾਰਤ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਰਿਆ ਹੈ।\nII. ਨਰਮਦਾ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+    "options": [
+     "ਸਿਰਫ਼ I",
+     "ਸਿਰਫ਼ II",
+     "I ਅਤੇ II ਦੋਵੇਂ",
+     "ਨਾ I, ਨਾ II"
+    ],
+    "explanation": "ਨਰਮਦਾ ਪੱਛਮ ਵੱਲ ਵਗ ਕੇ ਅਰਬ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-RIV-001-CP003-X004",
+  "packageId": "GEO-RIV-001",
+  "cpId": "GEO-RIV-001-CP003",
+  "qlId": "GEO-RIV-001-QL-026",
+  "qlName": "Statement pair",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Consider the following statements:\nI. The Kosi is known for floods in Bihar.\nII. The Beas joins the Sutlej at Harike.\nWhich of the statements given above is/are correct?",
+    "options": [
+     "I only",
+     "II only",
+     "Both I and II",
+     "Neither I nor II"
+    ],
+    "explanation": "The Kosi often changes its course."
+   },
+   "hi": {
+    "stem": "निम्न कथनों पर विचार कीजिए:\nI. कोसी बिहार में बाढ़ के लिए जानी जाती है।\nII. ब्यास हरिके में सतलुज से मिलती है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+    "options": [
+     "केवल I",
+     "केवल II",
+     "I और II दोनों",
+     "न तो I, न II"
+    ],
+    "explanation": "कोसी अक्सर अपना मार्ग बदलती है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਕੋਸੀ ਬਿਹਾਰ ਵਿੱਚ ਹੜ੍ਹਾਂ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ।\nII. ਬਿਆਸ ਹਰੀਕੇ ਵਿਖੇ ਸਤਲੁਜ ਨਾਲ ਮਿਲਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+    "options": [
+     "ਸਿਰਫ਼ I",
+     "ਸਿਰਫ਼ II",
+     "I ਅਤੇ II ਦੋਵੇਂ",
+     "ਨਾ I, ਨਾ II"
+    ],
+    "explanation": "ਕੋਸੀ ਅਕਸਰ ਆਪਣਾ ਰਾਹ ਬਦਲਦਾ ਹੈ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-TRN-001-CP003-X002",
+  "packageId": "GEO-TRN-001",
+  "cpId": "GEO-TRN-001-CP003",
+  "qlId": "GEO-TRN-001-QL-KOLKATA-HALDIA-RIVERINE-PORT-SYSTEM",
+  "qlName": "Kolkata-Haldia riverine port system",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Consider the following statements:\nI. National Waterway 1 is on the Brahmaputra.\nII. National Waterway 4 includes parts of the Godavari and Krishna.\nWhich of the statements given above is/are correct?",
+    "options": [
+     "I only",
+     "II only",
+     "Both I and II",
+     "Neither I nor II"
+    ],
+    "explanation": "National Waterway 1 is on the Ganga. The Brahmaputra is National Waterway 2."
+   },
+   "hi": {
+    "stem": "निम्न कथनों पर विचार कीजिए:\nI. राष्ट्रीय जलमार्ग 1 ब्रह्मपुत्र पर है।\nII. राष्ट्रीय जलमार्ग 4 में गोदावरी और कृष्णा के भाग हैं।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+    "options": [
+     "केवल I",
+     "केवल II",
+     "I और II दोनों",
+     "न तो I, न II"
+    ],
+    "explanation": "राष्ट्रीय जलमार्ग 1 गंगा पर है। ब्रह्मपुत्र राष्ट्रीय जलमार्ग 2 है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਕੌਮੀ ਜਲ ਮਾਰਗ 1 ਬ੍ਰਹਮਪੁੱਤਰ ਉੱਤੇ ਹੈ।\nII. ਕੌਮੀ ਜਲ ਮਾਰਗ 4 ਵਿੱਚ ਗੋਦਾਵਰੀ ਅਤੇ ਕ੍ਰਿਸ਼ਨਾ ਦੇ ਹਿੱਸੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+    "options": [
+     "ਸਿਰਫ਼ I",
+     "ਸਿਰਫ਼ II",
+     "I ਅਤੇ II ਦੋਵੇਂ",
+     "ਨਾ I, ਨਾ II"
+    ],
+    "explanation": "ਕੌਮੀ ਜਲ ਮਾਰਗ 1 ਗੰਗਾ ਉੱਤੇ ਹੈ। ਬ੍ਰਹਮਪੁੱਤਰ ਕੌਮੀ ਜਲ ਮਾਰਗ 2 ਹੈ।"
+   }
+  }
+ },
+ {
+  "questionId": "GEO-PHY-001-CP009-X003",
+  "packageId": "GEO-PHY-001",
+  "cpId": "GEO-PHY-001-CP009",
+  "qlId": "GEO-PHY-001-QL-073",
+  "qlName": "Major Himalayan passes and direct route clues",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Consider the following statements:\nI. The Banihal Pass crosses the Pir Panjal Range.\nII. The Aravalli is a young fold mountain range.\nWhich of the statements given above is/are correct?",
+    "options": [
+     "I only",
+     "II only",
+     "Both I and II",
+     "Neither I nor II"
+    ],
+    "explanation": "The Aravalli is one of the oldest fold mountain ranges in the world."
+   },
+   "hi": {
+    "stem": "निम्न कथनों पर विचार कीजिए:\nI. बनिहाल दर्रा पीर पंजाल श्रेणी में है।\nII. अरावली नवीन वलित पर्वत श्रेणी है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+    "options": [
+     "केवल I",
+     "केवल II",
+     "I और II दोनों",
+     "न तो I, न II"
+    ],
+    "explanation": "अरावली विश्व की सबसे पुरानी वलित पर्वत श्रेणियों में है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਬਨਿਹਾਲ ਦੱਰਾ ਪੀਰ ਪੰਜਾਲ ਲੜੀ ਵਿੱਚ ਹੈ।\nII. ਅਰਾਵਲੀ ਨਵੇਂ ਵਲਦਾਰ ਪਹਾੜਾਂ ਦੀ ਲੜੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+    "options": [
+     "ਸਿਰਫ਼ I",
+     "ਸਿਰਫ਼ II",
+     "I ਅਤੇ II ਦੋਵੇਂ",
+     "ਨਾ I, ਨਾ II"
+    ],
+    "explanation": "ਅਰਾਵਲੀ ਦੁਨੀਆ ਦੀਆਂ ਸਭ ਤੋਂ ਪੁਰਾਣੀਆਂ ਵਲਦਾਰ ਪਹਾੜੀ ਲੜੀਆਂ ਵਿੱਚੋਂ ਹੈ।"
+   }
+  }
+ }
+]

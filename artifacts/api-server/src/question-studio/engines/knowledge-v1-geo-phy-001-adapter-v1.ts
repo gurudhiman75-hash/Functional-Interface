@@ -1,3 +1,4 @@
+import { geoExamAdditionsV1 } from "../../knowledge-v1/indian-geography/geo-exam-additions-v1";
 import { resolveGeoSourceIdsV1 } from "../../knowledge-v1/indian-geography/editorial-v1/geo-added-topics-v1";
 import { deterministicShuffle } from "../../knowledge-v1/deterministic";
 import {
@@ -85,7 +86,8 @@ const authorityByCp = Object.freeze(
 
 export const GEO_PHY_001_CONTENT_AUTHORITY_VERSION_V1 = GEO_PHY_001_CHAPTER_CLOSE_AUTHORITY_ID_V1;
 
-export const GEO_PHY_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze(
+/** The fixed corpus before exam additions; the localization audits cover exactly these. */
+export const GEO_PHY_001_FROZEN_CORPUS_V1 = Object.freeze(
   GEO_PHY_001_CP013_SOURCE_BATCHES_V1.flatMap((batch) => {
     const cpId = `GEO-PHY-001-${batch.checkpoint}`;
     return batch.questions.map((question) => {
@@ -119,6 +121,11 @@ export const GEO_PHY_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze(
     });
   }),
 );
+
+export const GEO_PHY_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze([
+  ...GEO_PHY_001_FROZEN_CORPUS_V1,
+  ...geoExamAdditionsV1("GEO-PHY-001"),
+]);
 
 const qlIds = Object.freeze([...new Set(GEO_PHY_001_QUESTION_STUDIO_CORPUS_V1.map((question) => question.qlId))]);
 

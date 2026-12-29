@@ -20,4 +20,4 @@ assert.deepEqual(en.questions.map(q=>q.sourceQuestionId??q.questionId),hi.questi
 assert.deepEqual(en.questions.map(q=>q.sourceQuestionId??q.questionId),pa.questions.map(q=>q.sourceQuestionId??q.questionId));
 assert.deepEqual(en.questions.map(q=>q.correctIndex),hi.questions.map(q=>q.correctIndex));
 assert.deepEqual(en.questions.map(q=>q.correctIndex),pa.questions.map(q=>q.correctIndex));
-assert.equal(GEO_LAK_001_QUESTION_STUDIO_CORPUS_V1.length,75);
+assert.equal(GEO_LAK_001_QUESTION_STUDIO_CORPUS_V1.length,76);

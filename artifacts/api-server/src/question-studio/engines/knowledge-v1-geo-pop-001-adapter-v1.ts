@@ -1,3 +1,4 @@
+import { geoExamAdditionsV1 } from "../../knowledge-v1/indian-geography/geo-exam-additions-v1";
 import { resolveGeoSourceIdsV1 } from "../../knowledge-v1/indian-geography/editorial-v1/geo-added-topics-v1";
 import { deterministicShuffle } from "../../knowledge-v1/deterministic";
 import { GEO_POP_001_OWNING_POOL_V1 } from "../../knowledge-v1/indian-geography/population-settlements/geo-pop-001-owning-pool-v1";
@@ -31,11 +32,17 @@ function cpIdForQuestion(questionId: string) {
   return "GEO-POP-001-CP" + match[1];
 }
 
-export const GEO_POP_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze(
+/** The fixed corpus before exam additions; the localization audits cover exactly these. */
+export const GEO_POP_001_FROZEN_CORPUS_V1 = Object.freeze(
   GEO_POP_001_OWNING_POOL_V1.map((question) => Object.freeze({ ...question, cpId: cpIdForQuestion(question.questionId) })),
 );
 
-if (GEO_POP_001_QUESTION_STUDIO_CORPUS_V1.length !== 318) throw new Error("GEO-POP-001 owning corpus must contain 318 questions");
+export const GEO_POP_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze([
+  ...GEO_POP_001_FROZEN_CORPUS_V1,
+  ...geoExamAdditionsV1("GEO-POP-001"),
+]);
+
+if (GEO_POP_001_FROZEN_CORPUS_V1.length !== 318) throw new Error("GEO-POP-001 owning corpus must contain 318 questions");
 const cpIds = Object.freeze([...new Set(GEO_POP_001_QUESTION_STUDIO_CORPUS_V1.map((q) => q.cpId))].sort());
 const qlIds = Object.freeze([...new Set(GEO_POP_001_QUESTION_STUDIO_CORPUS_V1.map((q) => q.qlId))].sort());
 if (cpIds.length !== 5) throw new Error("GEO-POP-001 must expose 5 owning CPs");

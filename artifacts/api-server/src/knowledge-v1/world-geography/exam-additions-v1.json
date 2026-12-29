@@ -1,0 +1,991 @@
+[
+ {
+  "id": "WGE-001-CP001-Q901",
+  "cpId": "WGE-001-CP001",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "What makes the Earth bulge at the Equator?",
+    "options": [
+     "The weight of the oceans",
+     "Its magnetic field",
+     "The heat of the Sun",
+     "Its rotation"
+    ],
+    "explanation": "The spin throws matter outward most strongly at the Equator."
+   },
+   "hi": {
+    "stem": "पृथ्वी भूमध्य रेखा पर क्यों उभरी हुई है?",
+    "options": [
+     "महासागरों के भार के कारण",
+     "चुंबकीय क्षेत्र के कारण",
+     "सूर्य की गर्मी के कारण",
+     "घूर्णन के कारण"
+    ],
+    "explanation": "घूमने से भूमध्य रेखा पर पदार्थ सबसे अधिक बाहर की ओर खिंचता है।"
+   },
+   "pa": {
+    "stem": "ਧਰਤੀ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਕਿਉਂ ਉੱਭਰੀ ਹੋਈ ਹੈ?",
+    "options": [
+     "ਮਹਾਂਸਾਗਰਾਂ ਦੇ ਭਾਰ ਕਰਕੇ",
+     "ਚੁੰਬਕੀ ਖੇਤਰ ਕਰਕੇ",
+     "ਸੂਰਜ ਦੀ ਗਰਮੀ ਕਰਕੇ",
+     "ਘੁੰਮਣ ਕਰਕੇ"
+    ],
+    "explanation": "ਘੁੰਮਣ ਨਾਲ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਪਦਾਰਥ ਸਭ ਤੋਂ ਵੱਧ ਬਾਹਰ ਵੱਲ ਖਿੱਚਿਆ ਜਾਂਦਾ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP009-Q901",
+  "cpId": "WGE-001-CP009",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which part of the atmosphere changes its density sharply during solar flares?",
+    "options": [
+     "Tropopause",
+     "Ionosphere",
+     "Ozone layer",
+     "Troposphere"
+    ],
+    "explanation": "This can disturb radio signals."
+   },
+   "hi": {
+    "stem": "सौर ज्वालाओं के समय वायुमंडल के किस भाग का घनत्व तेज़ी से बदलता है?",
+    "options": [
+     "क्षोभसीमा",
+     "आयनमंडल",
+     "ओज़ोन परत",
+     "क्षोभमंडल"
+    ],
+    "explanation": "इससे रेडियो संकेतों में बाधा आ सकती है।"
+   },
+   "pa": {
+    "stem": "ਸੂਰਜੀ ਲਪਟਾਂ ਵੇਲੇ ਵਾਯੂਮੰਡਲ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਦੀ ਘਣਤਾ ਤੇਜ਼ੀ ਨਾਲ ਬਦਲਦੀ ਹੈ?",
+    "options": [
+     "ਟਰੋਪੋਪੌਜ਼",
+     "ਆਇਨੋਸਫੀਅਰ",
+     "ਓਜ਼ੋਨ ਪਰਤ",
+     "ਟਰੋਪੋਸਫੀਅਰ"
+    ],
+    "explanation": "ਇਸ ਨਾਲ ਰੇਡੀਓ ਸਿਗਨਲਾਂ ਵਿੱਚ ਰੁਕਾਵਟ ਆ ਸਕਦੀ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP010-Q901",
+  "cpId": "WGE-001-CP010",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Which hot, dusty wind blows from the Sahara towards southern Europe?",
+    "options": [
+     "Mistral",
+     "Sirocco",
+     "Chinook",
+     "Bora"
+    ],
+    "explanation": "The Mistral and Bora are cold winds. The Chinook blows in North America."
+   },
+   "hi": {
+    "stem": "सहारा से दक्षिणी यूरोप की ओर कौन-सी गर्म और धूल भरी हवा चलती है?",
+    "options": [
+     "मिस्ट्रल",
+     "सिरॉको",
+     "चिनूक",
+     "बोरा"
+    ],
+    "explanation": "मिस्ट्रल और बोरा ठंडी हवाएँ हैं। चिनूक उत्तरी अमेरिका में चलती है।"
+   },
+   "pa": {
+    "stem": "ਸਹਾਰਾ ਤੋਂ ਦੱਖਣੀ ਯੂਰਪ ਵੱਲ ਕਿਹੜੀ ਗਰਮ ਅਤੇ ਧੂੜ ਭਰੀ ਹਵਾ ਚੱਲਦੀ ਹੈ?",
+    "options": [
+     "ਮਿਸਟਰਲ",
+     "ਸਿਰੋਕੋ",
+     "ਚਿਨੂਕ",
+     "ਬੋਰਾ"
+    ],
+    "explanation": "ਮਿਸਟਰਲ ਅਤੇ ਬੋਰਾ ਠੰਢੀਆਂ ਹਵਾਵਾਂ ਹਨ। ਚਿਨੂਕ ਉੱਤਰੀ ਅਮਰੀਕਾ ਵਿੱਚ ਚੱਲਦੀ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP016-Q901",
+  "cpId": "WGE-001-CP016",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Which cold current meets the warm Kuroshio near Japan?",
+    "options": [
+     "Benguela",
+     "Canary",
+     "Oyashio",
+     "Peru"
+    ],
+    "explanation": "The meeting place is one of the richest fishing grounds of the world."
+   },
+   "hi": {
+    "stem": "जापान के पास गर्म कुरोशियो धारा से कौन-सी ठंडी धारा मिलती है?",
+    "options": [
+     "बेंगुएला",
+     "कैनरी",
+     "ओयाशियो",
+     "पेरू"
+    ],
+    "explanation": "इनके मिलने का स्थान विश्व के सबसे समृद्ध मत्स्य क्षेत्रों में है।"
+   },
+   "pa": {
+    "stem": "ਜਾਪਾਨ ਨੇੜੇ ਗਰਮ ਕੁਰੋਸ਼ਿਓ ਧਾਰਾ ਨਾਲ ਕਿਹੜੀ ਠੰਢੀ ਧਾਰਾ ਮਿਲਦੀ ਹੈ?",
+    "options": [
+     "ਬੇਂਗੁਏਲਾ",
+     "ਕੈਨਰੀ",
+     "ਓਯਾਸ਼ਿਓ",
+     "ਪੇਰੂ"
+    ],
+    "explanation": "ਇਹਨਾਂ ਦੇ ਮਿਲਣ ਦੀ ਥਾਂ ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਵੱਧ ਮੱਛੀ ਵਾਲੇ ਖੇਤਰਾਂ ਵਿੱਚੋਂ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP016-Q902",
+  "cpId": "WGE-001-CP016",
+  "objective": "exam-addition-2",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Off which coast does the cold Benguela Current flow?",
+    "options": [
+     "Brazil",
+     "Japan",
+     "East Africa",
+     "South-west Africa"
+    ],
+    "explanation": "It helps to keep the Namib Desert dry."
+   },
+   "hi": {
+    "stem": "ठंडी बेंगुएला धारा किस तट के पास बहती है?",
+    "options": [
+     "पूर्वी ब्राज़ील",
+     "पूर्वी जापान",
+     "पूर्वी अफ्रीका",
+     "दक्षिण-पश्चिमी अफ्रीका"
+    ],
+    "explanation": "यह नामीब मरुस्थल को शुष्क बनाए रखने में सहायक है।"
+   },
+   "pa": {
+    "stem": "ਠੰਢੀ ਬੇਂਗੁਏਲਾ ਧਾਰਾ ਕਿਹੜੇ ਤੱਟ ਦੇ ਨੇੜੇ ਵਗਦੀ ਹੈ?",
+    "options": [
+     "ਬ੍ਰਾਜ਼ੀਲ",
+     "ਜਾਪਾਨ",
+     "ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ",
+     "ਦੱਖਣ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ"
+    ],
+    "explanation": "ਇਹ ਨਾਮੀਬ ਮਾਰੂਥਲ ਨੂੰ ਖੁਸ਼ਕ ਰੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP017-Q901",
+  "cpId": "WGE-001-CP017",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "The Bab-el-Mandeb strait joins the Red Sea with the",
+    "options": [
+     "Gulf of Aden",
+     "Black Sea",
+     "Mediterranean Sea",
+     "Persian Gulf"
+    ],
+    "explanation": "It lies between Yemen and the Horn of Africa."
+   },
+   "hi": {
+    "stem": "बाब-अल-मंदेब जलडमरूमध्य लाल सागर को किससे जोड़ता है?",
+    "options": [
+     "अदन की खाड़ी",
+     "काला सागर",
+     "भूमध्य सागर",
+     "फ़ारस की खाड़ी"
+    ],
+    "explanation": "यह यमन और हॉर्न ऑफ़ अफ्रीका के बीच है।"
+   },
+   "pa": {
+    "stem": "ਬਾਬ-ਅਲ-ਮੰਦੇਬ ਜਲਡਮਰੂ ਲਾਲ ਸਾਗਰ ਨੂੰ ਕਿਸ ਨਾਲ ਜੋੜਦਾ ਹੈ?",
+    "options": [
+     "ਅਦਨ ਦੀ ਖਾੜੀ",
+     "ਕਾਲਾ ਸਾਗਰ",
+     "ਭੂ-ਮੱਧ ਸਾਗਰ",
+     "ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ"
+    ],
+    "explanation": "ਇਹ ਯਮਨ ਅਤੇ ਹੌਰਨ ਆਫ਼ ਅਫ਼ਰੀਕਾ ਦੇ ਵਿਚਕਾਰ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP005-Q901",
+  "cpId": "WGE-001-CP005",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "The Great Rift Valley of East Africa was formed because",
+    "options": [
+     "a glacier cut the land",
+     "the crust is slowly pulling apart",
+     "the sea wore away the coast",
+     "a meteor struck the Earth"
+    ],
+    "explanation": "Lakes Tanganyika and Malawi lie in this valley system."
+   },
+   "hi": {
+    "stem": "पूर्वी अफ्रीका की महान भ्रंश घाटी क्यों बनी?",
+    "options": [
+     "हिमनद ने ज़मीन को काटा",
+     "भूपर्पटी धीरे-धीरे अलग हो रही है",
+     "समुद्र ने तट को काटा",
+     "पृथ्वी से उल्का टकराई"
+    ],
+    "explanation": "टैंगानिका और मलावी झीलें इसी घाटी तंत्र में हैं।"
+   },
+   "pa": {
+    "stem": "ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਦੀ ਮਹਾਨ ਰਿਫ਼ਟ ਘਾਟੀ ਕਿਉਂ ਬਣੀ?",
+    "options": [
+     "ਗਲੇਸ਼ੀਅਰ ਨੇ ਜ਼ਮੀਨ ਨੂੰ ਕੱਟਿਆ",
+     "ਪੇਪੜੀ ਹੌਲੀ-ਹੌਲੀ ਵੱਖ ਹੋ ਰਹੀ ਹੈ",
+     "ਸਮੁੰਦਰ ਨੇ ਤੱਟ ਨੂੰ ਖੋਰਿਆ",
+     "ਧਰਤੀ ਨਾਲ ਉਲਕਾ ਟਕਰਾਈ"
+    ],
+    "explanation": "ਟਾਂਗਾਨਿਕਾ ਅਤੇ ਮਲਾਵੀ ਝੀਲਾਂ ਇਸੇ ਘਾਟੀ ਵਿੱਚ ਹਨ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP018-Q901",
+  "cpId": "WGE-001-CP018",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "The Himalaya, Alps and Andes are examples of which type of mountains?",
+    "options": [
+     "Residual mountains",
+     "Volcanic mountains",
+     "Fold mountains",
+     "Block mountains"
+    ],
+    "explanation": "They were formed when rock layers were pressed and bent."
+   },
+   "hi": {
+    "stem": "हिमालय, आल्प्स और एंडीज़ किस प्रकार के पर्वत हैं?",
+    "options": [
+     "अवशिष्ट पर्वत",
+     "ज्वालामुखी पर्वत",
+     "वलित पर्वत",
+     "भ्रंशोत्थ पर्वत"
+    ],
+    "explanation": "ये चट्टानी परतों के दबने और मुड़ने से बने।"
+   },
+   "pa": {
+    "stem": "ਹਿਮਾਲਿਆ, ਐਲਪਸ ਅਤੇ ਐਂਡੀਜ਼ ਕਿਸ ਕਿਸਮ ਦੇ ਪਹਾੜ ਹਨ?",
+    "options": [
+     "ਬਚੇ-ਖੁਚੇ ਪਹਾੜ",
+     "ਜਵਾਲਾਮੁਖੀ ਪਹਾੜ",
+     "ਵਲਦਾਰ ਪਹਾੜ",
+     "ਬਲਾਕ ਪਹਾੜ"
+    ],
+    "explanation": "ਇਹ ਚੱਟਾਨੀ ਪਰਤਾਂ ਦੇ ਦੱਬਣ ਅਤੇ ਮੁੜਨ ਨਾਲ ਬਣੇ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP008-Q901",
+  "cpId": "WGE-001-CP008",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "What is loess?",
+    "options": [
+     "Fine dust laid down by wind",
+     "Ice at the snout of a glacier",
+     "Lava cooled under water",
+     "Salt left by the sea"
+    ],
+    "explanation": "The Loess Plateau of China is the best-known example."
+   },
+   "hi": {
+    "stem": "लोएस क्या है?",
+    "options": [
+     "हवा से जमा हुई महीन धूल",
+     "हिमनद के मुहाने की बर्फ़",
+     "पानी के नीचे ठंडा हुआ लावा",
+     "समुद्र का छोड़ा हुआ नमक"
+    ],
+    "explanation": "चीन का लोएस पठार इसका सबसे प्रसिद्ध उदाहरण है।"
+   },
+   "pa": {
+    "stem": "ਲੋਐੱਸ ਕੀ ਹੈ?",
+    "options": [
+     "ਹਵਾ ਨਾਲ ਜਮ੍ਹਾਂ ਹੋਈ ਬਰੀਕ ਧੂੜ",
+     "ਗਲੇਸ਼ੀਅਰ ਦੇ ਮੂੰਹ ਦੀ ਬਰਫ਼",
+     "ਪਾਣੀ ਹੇਠ ਠੰਢਾ ਹੋਇਆ ਲਾਵਾ",
+     "ਸਮੁੰਦਰ ਦਾ ਛੱਡਿਆ ਲੂਣ"
+    ],
+    "explanation": "ਚੀਨ ਦਾ ਲੋਐੱਸ ਪਠਾਰ ਇਸ ਦੀ ਸਭ ਤੋਂ ਮਸ਼ਹੂਰ ਮਿਸਾਲ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP022-Q901",
+  "cpId": "WGE-001-CP022",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "The Durand Line separates which two countries?",
+    "options": [
+     "North and South Korea",
+     "India and China",
+     "USA and Canada",
+     "Pakistan and Afghanistan"
+    ],
+    "explanation": "It was drawn in 1893."
+   },
+   "hi": {
+    "stem": "डूरंड रेखा किन दो देशों को अलग करती है?",
+    "options": [
+     "उत्तर और दक्षिण कोरिया",
+     "भारत और चीन",
+     "अमेरिका और कनाडा",
+     "पाकिस्तान और अफ़ग़ानिस्तान"
+    ],
+    "explanation": "यह 1893 में खींची गई।"
+   },
+   "pa": {
+    "stem": "ਡੂਰੰਡ ਰੇਖਾ ਕਿਹੜੇ ਦੋ ਦੇਸ਼ਾਂ ਨੂੰ ਵੱਖ ਕਰਦੀ ਹੈ?",
+    "options": [
+     "ਉੱਤਰੀ ਅਤੇ ਦੱਖਣੀ ਕੋਰੀਆ",
+     "ਭਾਰਤ ਅਤੇ ਚੀਨ",
+     "ਅਮਰੀਕਾ ਅਤੇ ਕੈਨੇਡਾ",
+     "ਪਾਕਿਸਤਾਨ ਅਤੇ ਅਫ਼ਗਾਨਿਸਤਾਨ"
+    ],
+    "explanation": "ਇਹ 1893 ਵਿੱਚ ਖਿੱਚੀ ਗਈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP027-Q901",
+  "cpId": "WGE-001-CP027",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Which of these African countries has a coast on the Indian Ocean?",
+    "options": [
+     "Kenya",
+     "Ghana",
+     "Senegal",
+     "Nigeria"
+    ],
+    "explanation": "Ghana, Nigeria and Senegal are on the Atlantic side."
+   },
+   "hi": {
+    "stem": "इनमें से किस अफ्रीकी देश का तट हिंद महासागर पर है?",
+    "options": [
+     "केन्या",
+     "घाना",
+     "सेनेगल",
+     "नाइजीरिया"
+    ],
+    "explanation": "घाना, नाइजीरिया और सेनेगल अटलांटिक की ओर हैं।"
+   },
+   "pa": {
+    "stem": "ਇਹਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਅਫ਼ਰੀਕੀ ਦੇਸ਼ ਦਾ ਤੱਟ ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਉੱਤੇ ਹੈ?",
+    "options": [
+     "ਕੀਨੀਆ",
+     "ਘਾਨਾ",
+     "ਸੇਨੇਗਲ",
+     "ਨਾਈਜੀਰੀਆ"
+    ],
+    "explanation": "ਘਾਨਾ, ਨਾਈਜੀਰੀਆ ਅਤੇ ਸੇਨੇਗਲ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਵੱਲ ਹਨ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP032-Q901",
+  "cpId": "WGE-001-CP032",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "What is the correct order of stages in the demographic transition?",
+    "options": [
+     "Low births and deaths → High births, low deaths → High births and deaths",
+     "High births, low deaths → High births and deaths → Low births and deaths",
+     "High births and deaths → High births, low deaths → Low births and deaths",
+     "Low births and deaths → High births and deaths → High births, low deaths"
+    ],
+    "explanation": "Population grows fastest in the middle stage."
+   },
+   "hi": {
+    "stem": "जनसांख्यिकीय संक्रमण की अवस्थाओं का सही क्रम क्या है?",
+    "options": [
+     "निम्न जन्म और मृत्यु → उच्च जन्म, निम्न मृत्यु → उच्च जन्म और मृत्यु",
+     "उच्च जन्म, निम्न मृत्यु → उच्च जन्म और मृत्यु → निम्न जन्म और मृत्यु",
+     "उच्च जन्म और मृत्यु → उच्च जन्म, निम्न मृत्यु → निम्न जन्म और मृत्यु",
+     "निम्न जन्म और मृत्यु → उच्च जन्म और मृत्यु → उच्च जन्म, निम्न मृत्यु"
+    ],
+    "explanation": "जनसंख्या बीच की अवस्था में सबसे तेज़ बढ़ती है।"
+   },
+   "pa": {
+    "stem": "ਆਬਾਦੀ ਤਬਦੀਲੀ (ਡੈਮੋਗ੍ਰਾਫ਼ਿਕ ਟ੍ਰਾਂਜ਼ੀਸ਼ਨ) ਦੇ ਪੜਾਵਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕੀ ਹੈ?",
+    "options": [
+     "ਘੱਟ ਜਨਮ ਅਤੇ ਮੌਤਾਂ → ਵੱਧ ਜਨਮ, ਘੱਟ ਮੌਤਾਂ → ਵੱਧ ਜਨਮ ਅਤੇ ਮੌਤਾਂ",
+     "ਵੱਧ ਜਨਮ, ਘੱਟ ਮੌਤਾਂ → ਵੱਧ ਜਨਮ ਅਤੇ ਮੌਤਾਂ → ਘੱਟ ਜਨਮ ਅਤੇ ਮੌਤਾਂ",
+     "ਵੱਧ ਜਨਮ ਅਤੇ ਮੌਤਾਂ → ਵੱਧ ਜਨਮ, ਘੱਟ ਮੌਤਾਂ → ਘੱਟ ਜਨਮ ਅਤੇ ਮੌਤਾਂ",
+     "ਘੱਟ ਜਨਮ ਅਤੇ ਮੌਤਾਂ → ਵੱਧ ਜਨਮ ਅਤੇ ਮੌਤਾਂ → ਵੱਧ ਜਨਮ, ਘੱਟ ਮੌਤਾਂ"
+    ],
+    "explanation": "ਆਬਾਦੀ ਵਿਚਕਾਰਲੇ ਪੜਾਅ ਵਿੱਚ ਸਭ ਤੋਂ ਤੇਜ਼ ਵਧਦੀ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP034-Q901",
+  "cpId": "WGE-001-CP034",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Which country grows the most tea?",
+    "options": [
+     "India",
+     "Kenya",
+     "Sri Lanka",
+     "China"
+    ],
+    "explanation": "India comes second."
+   },
+   "hi": {
+    "stem": "सबसे अधिक चाय किस देश में होती है?",
+    "options": [
+     "भारत",
+     "केन्या",
+     "श्रीलंका",
+     "चीन"
+    ],
+    "explanation": "भारत दूसरे स्थान पर है।"
+   },
+   "pa": {
+    "stem": "ਸਭ ਤੋਂ ਵੱਧ ਚਾਹ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੁੰਦੀ ਹੈ?",
+    "options": [
+     "ਭਾਰਤ",
+     "ਕੀਨੀਆ",
+     "ਸ੍ਰੀਲੰਕਾ",
+     "ਚੀਨ"
+    ],
+    "explanation": "ਭਾਰਤ ਦੂਜੇ ਨੰਬਰ ਉੱਤੇ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP037-Q901",
+  "cpId": "WGE-001-CP037",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Hambantota port is in which country?",
+    "options": [
+     "Bangladesh",
+     "Sri Lanka",
+     "Maldives",
+     "Iran"
+    ],
+    "explanation": "It is on the south coast, close to the main Indian Ocean shipping lane."
+   },
+   "hi": {
+    "stem": "हंबनटोटा बंदरगाह किस देश में है?",
+    "options": [
+     "बांग्लादेश",
+     "श्रीलंका",
+     "मालदीव",
+     "ईरान"
+    ],
+    "explanation": "यह दक्षिणी तट पर, हिंद महासागर के मुख्य जहाज़ मार्ग के पास है।"
+   },
+   "pa": {
+    "stem": "ਹੰਬਨਟੋਟਾ ਬੰਦਰਗਾਹ ਕਿਹੜੇ ਦੇਸ਼ ਵਿੱਚ ਹੈ?",
+    "options": [
+     "ਬੰਗਲਾਦੇਸ਼",
+     "ਸ੍ਰੀਲੰਕਾ",
+     "ਮਾਲਦੀਵ",
+     "ਈਰਾਨ"
+    ],
+    "explanation": "ਇਹ ਦੱਖਣੀ ਤੱਟ ਉੱਤੇ, ਹਿੰਦ ਮਹਾਂਸਾਗਰ ਦੇ ਮੁੱਖ ਜਹਾਜ਼ੀ ਰਾਹ ਦੇ ਨੇੜੇ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP006-Q901",
+  "cpId": "WGE-001-CP006",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "What is the belt of volcanoes and earthquakes around the Pacific Ocean called?",
+    "options": [
+     "Horse latitudes",
+     "Ring of Fire",
+     "Great Rift",
+     "Roaring Forties"
+    ],
+    "explanation": "Most of the world's active volcanoes lie in it."
+   },
+   "hi": {
+    "stem": "प्रशांत महासागर के चारों ओर ज्वालामुखियों और भूकंपों की पट्टी क्या कहलाती है?",
+    "options": [
+     "अश्व अक्षांश",
+     "अग्नि वलय",
+     "महान भ्रंश",
+     "गरजता चालीसा"
+    ],
+    "explanation": "विश्व के अधिकांश सक्रिय ज्वालामुखी इसी में हैं।"
+   },
+   "pa": {
+    "stem": "ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਦੇ ਦੁਆਲੇ ਜਵਾਲਾਮੁਖੀਆਂ ਅਤੇ ਭੂਚਾਲਾਂ ਦੀ ਪੱਟੀ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+    "options": [
+     "ਘੋੜਾ ਅਕਸ਼ਾਂਸ਼",
+     "ਅੱਗ ਦਾ ਘੇਰਾ",
+     "ਮਹਾਨ ਰਿਫ਼ਟ",
+     "ਗਰਜਦਾ ਚਾਲੀਆ"
+    ],
+    "explanation": "ਦੁਨੀਆ ਦੇ ਬਹੁਤੇ ਸਰਗਰਮ ਜਵਾਲਾਮੁਖੀ ਇਸੇ ਵਿੱਚ ਹਨ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP017-Q902",
+  "cpId": "WGE-001-CP017",
+  "objective": "exam-addition-2",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Consider the following statements:\nI. The Mozambique Channel lies between Madagascar and Mozambique.\nII. The Strait of Malacca joins the Andaman Sea and the South China Sea.\nWhich of the statements given above is/are correct?",
+    "options": [
+     "I only",
+     "II only",
+     "Both I and II",
+     "Neither I nor II"
+    ],
+    "explanation": "Malacca is one of the busiest sea routes of the world."
+   },
+   "hi": {
+    "stem": "निम्न कथनों पर विचार कीजिए:\nI. मोज़ाम्बिक चैनल मेडागास्कर और मोज़ाम्बिक के बीच है।\nII. मलक्का जलडमरूमध्य अंडमान सागर और दक्षिण चीन सागर को जोड़ता है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+    "options": [
+     "केवल I",
+     "केवल II",
+     "I और II दोनों",
+     "न तो I, न II"
+    ],
+    "explanation": "मलक्का विश्व के सबसे व्यस्त समुद्री मार्गों में है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਮੋਜ਼ਾਮਬੀਕ ਚੈਨਲ ਮੈਡਾਗਾਸਕਰ ਅਤੇ ਮੋਜ਼ਾਮਬੀਕ ਦੇ ਵਿਚਕਾਰ ਹੈ।\nII. ਮਲੱਕਾ ਜਲਡਮਰੂ ਅੰਡੇਮਾਨ ਸਾਗਰ ਅਤੇ ਦੱਖਣੀ ਚੀਨ ਸਾਗਰ ਨੂੰ ਜੋੜਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+    "options": [
+     "ਸਿਰਫ਼ I",
+     "ਸਿਰਫ਼ II",
+     "I ਅਤੇ II ਦੋਵੇਂ",
+     "ਨਾ I, ਨਾ II"
+    ],
+    "explanation": "ਮਲੱਕਾ ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਰੁੱਝੇ ਸਮੁੰਦਰੀ ਰਾਹਾਂ ਵਿੱਚੋਂ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP016-Q903",
+  "cpId": "WGE-001-CP016",
+  "objective": "exam-addition-3",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Consider the following statements:\nI. The Peru (Humboldt) Current is a cold current.\nII. The Gulf Stream is a cold current.\nWhich of the statements given above is/are correct?",
+    "options": [
+     "I only",
+     "II only",
+     "Both I and II",
+     "Neither I nor II"
+    ],
+    "explanation": "The Gulf Stream is warm. The Peru Current helps to keep the Atacama dry."
+   },
+   "hi": {
+    "stem": "निम्न कथनों पर विचार कीजिए:\nI. पेरू (हम्बोल्ट) धारा ठंडी धारा है।\nII. गल्फ़ स्ट्रीम ठंडी धारा है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+    "options": [
+     "केवल I",
+     "केवल II",
+     "I और II दोनों",
+     "न तो I, न II"
+    ],
+    "explanation": "गल्फ़ स्ट्रीम गर्म है। पेरू धारा अटाकामा को शुष्क रखने में सहायक है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਪੇਰੂ (ਹੰਬੋਲਟ) ਧਾਰਾ ਠੰਢੀ ਧਾਰਾ ਹੈ।\nII. ਗਲਫ਼ ਸਟਰੀਮ ਠੰਢੀ ਧਾਰਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+    "options": [
+     "ਸਿਰਫ਼ I",
+     "ਸਿਰਫ਼ II",
+     "I ਅਤੇ II ਦੋਵੇਂ",
+     "ਨਾ I, ਨਾ II"
+    ],
+    "explanation": "ਗਲਫ਼ ਸਟਰੀਮ ਗਰਮ ਹੈ। ਪੇਰੂ ਧਾਰਾ ਅਟਾਕਾਮਾ ਨੂੰ ਖੁਸ਼ਕ ਰੱਖਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP020-Q901",
+  "cpId": "WGE-001-CP020",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "locales": {
+   "en": {
+    "stem": "Consider the following statements:\nI. Lake Superior is the deepest lake in the world.\nII. Lake Baikal is in Russia.\nWhich of the statements given above is/are correct?",
+    "options": [
+     "I only",
+     "II only",
+     "Both I and II",
+     "Neither I nor II"
+    ],
+    "explanation": "Lake Baikal is the deepest lake."
+   },
+   "hi": {
+    "stem": "निम्न कथनों पर विचार कीजिए:\nI. सुपीरियर झील विश्व की सबसे गहरी झील है।\nII. बैकाल झील रूस में है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+    "options": [
+     "केवल I",
+     "केवल II",
+     "I और II दोनों",
+     "न तो I, न II"
+    ],
+    "explanation": "सबसे गहरी झील बैकाल है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਸੁਪੀਰੀਅਰ ਝੀਲ ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਡੂੰਘੀ ਝੀਲ ਹੈ।\nII. ਬੈਕਾਲ ਝੀਲ ਰੂਸ ਵਿੱਚ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+    "options": [
+     "ਸਿਰਫ਼ I",
+     "ਸਿਰਫ਼ II",
+     "I ਅਤੇ II ਦੋਵੇਂ",
+     "ਨਾ I, ਨਾ II"
+    ],
+    "explanation": "ਸਭ ਤੋਂ ਡੂੰਘੀ ਝੀਲ ਬੈਕਾਲ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP009-Q902",
+  "cpId": "WGE-001-CP009",
+  "objective": "exam-addition-2",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Consider the following statements:\nI. Weather changes take place mainly in the troposphere.\nII. The ozone layer lies mainly in the mesosphere.\nWhich of the statements given above is/are correct?",
+    "options": [
+     "I only",
+     "II only",
+     "Both I and II",
+     "Neither I nor II"
+    ],
+    "explanation": "Most of the ozone is in the stratosphere."
+   },
+   "hi": {
+    "stem": "निम्न कथनों पर विचार कीजिए:\nI. मौसम के बदलाव मुख्य रूप से क्षोभमंडल में होते हैं।\nII. ओज़ोन परत मुख्य रूप से मध्यमंडल में है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+    "options": [
+     "केवल I",
+     "केवल II",
+     "I और II दोनों",
+     "न तो I, न II"
+    ],
+    "explanation": "अधिकांश ओज़ोन समतापमंडल में है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਮੌਸਮ ਦੀਆਂ ਤਬਦੀਲੀਆਂ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਟਰੋਪੋਸਫੀਅਰ ਵਿੱਚ ਹੁੰਦੀਆਂ ਹਨ।\nII. ਓਜ਼ੋਨ ਪਰਤ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਮੈਸੋਸਫੀਅਰ ਵਿੱਚ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+    "options": [
+     "ਸਿਰਫ਼ I",
+     "ਸਿਰਫ਼ II",
+     "I ਅਤੇ II ਦੋਵੇਂ",
+     "ਨਾ I, ਨਾ II"
+    ],
+    "explanation": "ਬਹੁਤੀ ਓਜ਼ੋਨ ਸਟ੍ਰੈਟੋਸਫੀਅਰ ਵਿੱਚ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP004-Q901",
+  "cpId": "WGE-001-CP004",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Consider the following statements:\nI. Granite is an igneous rock.\nII. Marble is a metamorphic rock.\nWhich of the statements given above is/are correct?",
+    "options": [
+     "I only",
+     "II only",
+     "Both I and II",
+     "Neither I nor II"
+    ],
+    "explanation": "Marble forms from limestone."
+   },
+   "hi": {
+    "stem": "निम्न कथनों पर विचार कीजिए:\nI. ग्रेनाइट आग्नेय चट्टान है।\nII. संगमरमर कायांतरित चट्टान है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+    "options": [
+     "केवल I",
+     "केवल II",
+     "I और II दोनों",
+     "न तो I, न II"
+    ],
+    "explanation": "संगमरमर चूना पत्थर से बनता है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਗ੍ਰੇਨਾਈਟ ਅਗਨੀ ਚੱਟਾਨ ਹੈ।\nII. ਸੰਗਮਰਮਰ ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+    "options": [
+     "ਸਿਰਫ਼ I",
+     "ਸਿਰਫ਼ II",
+     "I ਅਤੇ II ਦੋਵੇਂ",
+     "ਨਾ I, ਨਾ II"
+    ],
+    "explanation": "ਸੰਗਮਰਮਰ ਚੂਨੇ ਦੇ ਪੱਥਰ ਤੋਂ ਬਣਦਾ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP002-Q901",
+  "cpId": "WGE-001-CP002",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "locales": {
+   "en": {
+    "stem": "Consider the following statements:\nI. The Prime Meridian passes through Paris.\nII. The Earth turns through 15° of longitude in four minutes.\nWhich of the statements given above is/are correct?",
+    "options": [
+     "I only",
+     "II only",
+     "Both I and II",
+     "Neither I nor II"
+    ],
+    "explanation": "The Prime Meridian passes through Greenwich. The Earth turns 1° in four minutes."
+   },
+   "hi": {
+    "stem": "निम्न कथनों पर विचार कीजिए:\nI. प्रधान मध्याह्न रेखा पेरिस से गुज़रती है।\nII. पृथ्वी चार मिनट में 15° देशांतर घूमती है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+    "options": [
+     "केवल I",
+     "केवल II",
+     "I और II दोनों",
+     "न तो I, न II"
+    ],
+    "explanation": "प्रधान मध्याह्न रेखा ग्रीनविच से गुज़रती है। पृथ्वी चार मिनट में 1° घूमती है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਮੁੱਖ ਮੱਧਿਆਨ ਰੇਖਾ ਪੈਰਿਸ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ।\nII. ਧਰਤੀ ਚਾਰ ਮਿੰਟਾਂ ਵਿੱਚ 15° ਦੇਸ਼ਾਂਤਰ ਘੁੰਮਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+    "options": [
+     "ਸਿਰਫ਼ I",
+     "ਸਿਰਫ਼ II",
+     "I ਅਤੇ II ਦੋਵੇਂ",
+     "ਨਾ I, ਨਾ II"
+    ],
+    "explanation": "ਮੁੱਖ ਮੱਧਿਆਨ ਰੇਖਾ ਗ੍ਰੀਨਵਿਚ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ। ਧਰਤੀ ਚਾਰ ਮਿੰਟਾਂ ਵਿੱਚ 1° ਘੁੰਮਦੀ ਹੈ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP014-Q901",
+  "cpId": "WGE-001-CP014",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "locales": {
+   "en": {
+    "stem": "Consider the following statements:\nI. The Prairies are grasslands of North America.\nII. The Pampas are grasslands of South America.\nWhich of the statements given above is/are correct?",
+    "options": [
+     "I only",
+     "II only",
+     "Both I and II",
+     "Neither I nor II"
+    ],
+    "explanation": "The Pampas lie mostly in Argentina."
+   },
+   "hi": {
+    "stem": "निम्न कथनों पर विचार कीजिए:\nI. प्रेयरी उत्तरी अमेरिका के घास के मैदान हैं।\nII. पम्पास दक्षिणी अमेरिका के घास के मैदान हैं।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+    "options": [
+     "केवल I",
+     "केवल II",
+     "I और II दोनों",
+     "न तो I, न II"
+    ],
+    "explanation": "पम्पास अधिकतर अर्जेंटीना में हैं।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਪ੍ਰੇਰੀ ਉੱਤਰੀ ਅਮਰੀਕਾ ਦੇ ਘਾਹ ਦੇ ਮੈਦਾਨ ਹਨ।\nII. ਪੰਪਾਸ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਘਾਹ ਦੇ ਮੈਦਾਨ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+    "options": [
+     "ਸਿਰਫ਼ I",
+     "ਸਿਰਫ਼ II",
+     "I ਅਤੇ II ਦੋਵੇਂ",
+     "ਨਾ I, ਨਾ II"
+    ],
+    "explanation": "ਪੰਪਾਸ ਬਹੁਤੇ ਅਰਜਨਟੀਨਾ ਵਿੱਚ ਹਨ।"
+   }
+  }
+ },
+ {
+  "id": "WGE-001-CP019-Q901",
+  "cpId": "WGE-001-CP019",
+  "objective": "exam-addition-1",
+  "sourceIds": [
+   "WGE-EDITORIAL-EXAM-ADDITION-2026-12"
+  ],
+  "authoringReviewApproved": false,
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "locales": {
+   "en": {
+    "stem": "Consider the following statements:\nI. The Nile flows into the Mediterranean Sea.\nII. The Amazon flows into the Pacific Ocean.\nWhich of the statements given above is/are correct?",
+    "options": [
+     "I only",
+     "II only",
+     "Both I and II",
+     "Neither I nor II"
+    ],
+    "explanation": "The Amazon flows into the Atlantic Ocean."
+   },
+   "hi": {
+    "stem": "निम्न कथनों पर विचार कीजिए:\nI. नील नदी भूमध्य सागर में गिरती है।\nII. अमेज़न प्रशांत महासागर में गिरती है।\nऊपर दिए गए कथनों में कौन-सा/से सही है/हैं?",
+    "options": [
+     "केवल I",
+     "केवल II",
+     "I और II दोनों",
+     "न तो I, न II"
+    ],
+    "explanation": "अमेज़न अटलांटिक महासागर में गिरती है।"
+   },
+   "pa": {
+    "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nI. ਨੀਲ ਦਰਿਆ ਭੂ-ਮੱਧ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।\nII. ਐਮਾਜ਼ਾਨ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+    "options": [
+     "ਸਿਰਫ਼ I",
+     "ਸਿਰਫ਼ II",
+     "I ਅਤੇ II ਦੋਵੇਂ",
+     "ਨਾ I, ਨਾ II"
+    ],
+    "explanation": "ਐਮਾਜ਼ਾਨ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।"
+   }
+  }
+ }
+]

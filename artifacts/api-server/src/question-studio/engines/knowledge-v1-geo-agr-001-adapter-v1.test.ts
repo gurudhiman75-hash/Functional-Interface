@@ -8,7 +8,7 @@ import {
   knowledgeV1GeoAgr001QuestionStudioAdapterV1,
 } from "./knowledge-v1-geo-agr-001-adapter-v1";
 
-assert.equal(GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1.length, 648);
+assert.equal(GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1.length, 650);
 assert.equal(new Set(GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1.map(q => q.qlId)).size, 108);
 assert.equal(new Set(GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1.map(q => q.cpId)).size, 5);
 assert.equal(GEO_AGR_001_STANDARD_REVIEW_ONLY_PACKAGE_V1.questionBankWritable, false);

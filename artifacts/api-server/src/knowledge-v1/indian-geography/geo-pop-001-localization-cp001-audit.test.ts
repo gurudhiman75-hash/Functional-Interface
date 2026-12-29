@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { auditIndianGeoLocalizationV1 } from "./indian-geo-localization-v1";
-import { GEO_POP_001_QUESTION_STUDIO_CORPUS_V1 } from "../../question-studio/engines/knowledge-v1-geo-pop-001-adapter-v1";
-const cp=GEO_POP_001_QUESTION_STUDIO_CORPUS_V1.filter(q=>q.cpId==="GEO-POP-001-CP001");
+import { GEO_POP_001_FROZEN_CORPUS_V1 } from "../../question-studio/engines/knowledge-v1-geo-pop-001-adapter-v1";
+const cp=GEO_POP_001_FROZEN_CORPUS_V1.filter(q=>q.cpId==="GEO-POP-001-CP001");
 const audit=auditIndianGeoLocalizationV1(cp,"GEO-POP-001");
 console.log(JSON.stringify({cpId:"GEO-POP-001-CP001",...audit},null,2));
 assert.equal(cp.length,60);

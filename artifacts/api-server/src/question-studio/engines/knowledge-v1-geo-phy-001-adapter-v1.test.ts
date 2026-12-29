@@ -6,6 +6,7 @@ import {
   GEO_PHY_001_CHAPTER_CLOSE_AUTHORITY_ID_V1,
   GEO_PHY_001_CONTENT_AUTHORITY_VERSION_V1,
   GEO_PHY_001_MASTERY_AUTHORITY_ID_V1,
+  GEO_PHY_001_FROZEN_CORPUS_V1,
   GEO_PHY_001_QUESTION_STUDIO_CORPUS_V1,
   GEO_PHY_001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
   isGeoPhy001QuestionStudioRequestV1,
@@ -40,7 +41,7 @@ assert.deepEqual(packageDef.supportedDifficulties, ["Easy", "Medium", "Hard"]);
 assert.deepEqual(packageDef.cpIds, expectedCpIds);
 assert.equal(packageDef.metadata?.cpCount, 12);
 assert.equal(packageDef.metadata?.qlCount, 108);
-assert.equal(packageDef.metadata?.englishQuestionCount, 648);
+assert.equal(packageDef.metadata?.englishQuestionCount, 651);
 assert.equal(packageDef.metadata?.payloadsPerPermanentQl, 6);
 assert.equal(packageDef.metadata?.exhaustiveMasterQuestionCount, 108);
 assert.equal(packageDef.metadata?.masteryPermanentQlOwner, false);
@@ -49,13 +50,13 @@ assert.equal(packageDef.metadata?.chapterCloseAuthorityId, GEO_PHY_001_CHAPTER_C
 assert.equal(packageDef.metadata?.masteryAuthorityId, GEO_PHY_001_MASTERY_AUTHORITY_ID_V1);
 assert.equal(GEO_PHY_001_CONTENT_AUTHORITY_VERSION_V1, "GEO-PHY-001-CONTENT-CLOSED-V1");
 
-assert.equal(GEO_PHY_001_QUESTION_STUDIO_CORPUS_V1.length, 648);
+assert.equal(GEO_PHY_001_QUESTION_STUDIO_CORPUS_V1.length, 651);
 const qlCounts = new Map<string, number>();
 const cpCounts = new Map<string, number>();
 const heavyLearnerWording = /physiographic|physical division|geologically|correctly classified|incorrectly classified|structurally fold|alluvial depositional|depositional surface|structural continuity|relief contrast|offshore island|major major|is old stable plateau|is dry sandy region|is river-built plain/i;
 const internalLearnerWording = /\bNCERT\b|sourceFact|review-only|runtimeRegistered|generator|qualification gate|provenance|administrative dataset/i;
 
-for (const question of GEO_PHY_001_QUESTION_STUDIO_CORPUS_V1) {
+for (const question of GEO_PHY_001_FROZEN_CORPUS_V1) {
   qlCounts.set(question.qlId, (qlCounts.get(question.qlId) ?? 0) + 1);
   cpCounts.set(question.cpId, (cpCounts.get(question.cpId) ?? 0) + 1);
   assert.equal(question.options.length, 4);

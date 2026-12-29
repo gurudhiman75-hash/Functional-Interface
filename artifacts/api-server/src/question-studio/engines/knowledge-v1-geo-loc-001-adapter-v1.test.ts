@@ -10,7 +10,7 @@ import {
   knowledgeV1GeoLoc001QuestionStudioAdapterV1,
 } from "./knowledge-v1-geo-loc-001-adapter-v1";
 
-assert.equal(GEO_LOC_001_QUESTION_STUDIO_CORPUS_V1.length, 648);
+assert.equal(GEO_LOC_001_QUESTION_STUDIO_CORPUS_V1.length, 649);
 assert.equal(new Set(GEO_LOC_001_QUESTION_STUDIO_CORPUS_V1.map(q => q.qlId)).size, 108);
 assert.equal(new Set(GEO_LOC_001_QUESTION_STUDIO_CORPUS_V1.map(q => q.cpId)).size, 12);
 const pkg = GEO_LOC_001_QUESTION_STUDIO_PACKAGE_V1;
