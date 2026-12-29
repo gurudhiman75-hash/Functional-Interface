@@ -39,17 +39,24 @@ Of 25,293 prior core IDs, 10,037 retain their answer and option index. 15,256 re
 | W · Punjabi WordNet via TransLiteral | 7 | 0 | 2 |
 | H · Mahan Kosh via Punjabi.com | 2 | 0 | 0 |
 | G · Brar and Singh glossary | 7 | 1 | 1 |
-| E · indexed dictionary definition only, reopen full entry | 9 | 0 | 0 |
+| E · indexed lexical extract, check full entry and scope | 21 | 0 | 0 |
 | M · MockSutra secondary notes | 45 | 24 | 0 |
-| S · community gloss only | 3 | 0 | 0 |
-| D · [donor records](CP010-SOURCES.md) only | 48 | 0 | 0 |
+| S · community gloss only | 5 | 0 | 0 |
+| D · [donor records](CP010-SOURCES.md) only | 3 | 0 | 0 |
 | N · indexed NIOS example | 0 | 0 | 1 |
 | R · related sense only | 0 | 0 | 1 |
-| F · shared practice only | 0 | 0 | 2 |
+| F · shared practice only | 0 | 0 | 0 |
+| B · school glossary or bilingual textbook | 5 | 0 | 0 |
+| L · secondary learning or Q&A source | 12 | 0 | 1 |
+| I · contextual usage only | 14 | 0 | 1 |
 
-The follow-up found external evidence of varying strength for 29 of 77 donor-only terms. The 48 remaining D rows still need independent checks. Seek stronger sources for E, M and S. The spelling ਜ਼ਰਖੇਜ corroborates the sense only. The glossary's unrelated meanings for ਮਾਸੀ and ਅਜਰ were excluded.
+Of the 48 inherited rows still relying on donors after the first follow-up, 45 now have external leads. Five have school glossary entries, 12 have indexed lexical extracts, 12 have secondary learning sources, two have community glosses and 14 have contextual usage only. None received human approval. Indexed excerpts and usage examples do not establish every detail of a definition.
 
-Reviewed all eight F09 prompts and choices editorially. The example for ਦੁਭਾਸ਼ੀਆ illustrates oral interpretation. The adjective ਬਹੁਭਾਸ਼ੀ still needs a source specifically describing a speaker. Verify ਬੇਨਾਮ for anonymous authorship and ਅਭੂਤਪੂਰਵ for an unprecedented event. Revised explanations for F09 rows 5–7. The eight rows include ਚਸ਼ਮਦੀਦ, already counted among core terms.
+Three donor-only rows remain. For OW-R049 (ਉਭੈ-ਚਰ), a list of aquatic organisms did not establish life on land as well. For OW-R052 (ਥਲ-ਜੀਵ), references to ਥਲਚਰ did not verify this form. For OW-R145 (ਮੁੱਦਾਅਲੈਹ), a poetic pairing with ਮੁਦਈ did not define the defendant's role. Check a Punjabi science textbook and a legal glossary for these senses.
+
+For ਪੰਦਰਵਾੜਾ the indexed Punjab Times example uses 15 days. The English gloss “fortnight” alone cannot establish that count. For ਸਹੋਦਰ, check the maternal relationship separately from the broader full-brother gloss. The spelling ਜ਼ਰਖੇਜ corroborates the sense only. The glossary's unrelated meanings for ਮਾਸੀ and ਅਜਰ were excluded.
+
+Reviewed all eight F09 prompts and choices editorially. The example for ਦੁਭਾਸ਼ੀਆ illustrates oral interpretation. The adjective ਬਹੁਭਾਸ਼ੀ still needs a source specifically describing a speaker. A secondary example supports ਬੇਨਾਮ for an anonymous letter. The PM India example illustrates ਅਭੂਤਪੂਰਵ in context. Independent definitions of both are still desirable. Revised explanations for F09 rows 5–7. The eight rows include ਚਸ਼ਮਦੀਦ, already counted among core terms.
 
 The school dictionary includes a handwritten sense under ਖਰੜਾ. Separate a final pen-written copy (ਹੱਥ-ਲਿਖਤ) from a typed draft awaiting edits (ਖਰੜਾ). This changes 81 core IDs from 28cb5cb. The other 25,444 retain their correct answers and indexes. The comparison above uses New-main at 078ad8e4. The examples below were collected in the first pass.
 
