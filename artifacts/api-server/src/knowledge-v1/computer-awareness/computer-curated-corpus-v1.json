@@ -14820,6 +14820,1982 @@
   }
  },
  {
+  "id": "COM-005-CUR-037",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A mobile phone, earphones and a laptop joined within a few metres form a",
+   "options": [
+    "LAN",
+    "MAN",
+    "WAN",
+    "PAN"
+   ],
+   "explanation": "PAN stands for Personal Area Network."
+  },
+  "hi": {
+   "stem": "कुछ मीटर के दायरे में जुड़े मोबाइल, ईयरफोन और लैपटॉप कौन-सा नेटवर्क बनाते हैं?",
+   "options": [
+    "LAN",
+    "MAN",
+    "WAN",
+    "PAN"
+   ],
+   "explanation": "PAN का पूरा नाम पर्सनल एरिया नेटवर्क है।"
+  },
+  "pa": {
+   "stem": "ਕੁਝ ਮੀਟਰਾਂ ਦੇ ਘੇਰੇ ਵਿੱਚ ਜੁੜੇ ਮੋਬਾਈਲ, ਈਅਰਫ਼ੋਨ ਅਤੇ ਲੈਪਟਾਪ ਕਿਹੜਾ ਨੈੱਟਵਰਕ ਬਣਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "LAN",
+    "MAN",
+    "WAN",
+    "PAN"
+   ],
+   "explanation": "PAN ਦਾ ਪੂਰਾ ਨਾਂ ਪਰਸਨਲ ਏਰੀਆ ਨੈੱਟਵਰਕ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-038",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "A cable television network spread over one city is an example of a",
+   "options": [
+    "LAN",
+    "MAN",
+    "PAN",
+    "WAN"
+   ],
+   "explanation": "MAN stands for Metropolitan Area Network."
+  },
+  "hi": {
+   "stem": "एक शहर में फैला केबल टीवी नेटवर्क किसका उदाहरण है?",
+   "options": [
+    "LAN",
+    "MAN",
+    "PAN",
+    "WAN"
+   ],
+   "explanation": "MAN का पूरा नाम मेट्रोपॉलिटन एरिया नेटवर्क है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਸ਼ਹਿਰ ਵਿੱਚ ਫੈਲਿਆ ਕੇਬਲ ਟੀ.ਵੀ. ਨੈੱਟਵਰਕ ਕਿਸ ਦੀ ਮਿਸਾਲ ਹੈ?",
+   "options": [
+    "LAN",
+    "MAN",
+    "PAN",
+    "WAN"
+   ],
+   "explanation": "MAN ਦਾ ਪੂਰਾ ਨਾਂ ਮੈਟਰੋਪੋਲੀਟਨ ਏਰੀਆ ਨੈੱਟਵਰਕ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-039",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which network joins storage devices to servers at high speed?",
+   "options": [
+    "PAN",
+    "MAN",
+    "SAN",
+    "VPN"
+   ],
+   "explanation": "SAN stands for Storage Area Network."
+  },
+  "hi": {
+   "stem": "स्टोरेज उपकरणों को तेज गति से सर्वरों से कौन-सा नेटवर्क जोड़ता है?",
+   "options": [
+    "PAN",
+    "MAN",
+    "SAN",
+    "VPN"
+   ],
+   "explanation": "SAN का पूरा नाम स्टोरेज एरिया नेटवर्क है।"
+  },
+  "pa": {
+   "stem": "ਸਟੋਰੇਜ ਯੰਤਰਾਂ ਨੂੰ ਤੇਜ਼ ਰਫ਼ਤਾਰ ਨਾਲ ਸਰਵਰਾਂ ਨਾਲ ਕਿਹੜਾ ਨੈੱਟਵਰਕ ਜੋੜਦਾ ਹੈ?",
+   "options": [
+    "PAN",
+    "MAN",
+    "SAN",
+    "VPN"
+   ],
+   "explanation": "SAN ਦਾ ਪੂਰਾ ਨਾਂ ਸਟੋਰੇਜ ਏਰੀਆ ਨੈੱਟਵਰਕ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-040",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is the main difference between a LAN and a WLAN?",
+   "options": [
+    "A WLAN works without cables",
+    "A WLAN covers a whole country",
+    "A LAN has no computers",
+    "A LAN works only by satellite"
+   ],
+   "explanation": "The W stands for wireless."
+  },
+  "hi": {
+   "stem": "LAN और WLAN में मुख्य अंतर क्या है?",
+   "options": [
+    "WLAN बिना तार के चलता है",
+    "WLAN पूरे देश में फैला होता है",
+    "LAN में कंप्यूटर नहीं होते",
+    "LAN केवल उपग्रह से चलता है"
+   ],
+   "explanation": "यहाँ W का अर्थ वायरलेस है।"
+  },
+  "pa": {
+   "stem": "LAN ਅਤੇ WLAN ਵਿੱਚ ਮੁੱਖ ਫ਼ਰਕ ਕੀ ਹੈ?",
+   "options": [
+    "WLAN ਬਿਨਾਂ ਤਾਰ ਤੋਂ ਚੱਲਦਾ ਹੈ",
+    "WLAN ਪੂਰੇ ਦੇਸ਼ ਵਿੱਚ ਫੈਲਿਆ ਹੁੰਦਾ ਹੈ",
+    "LAN ਵਿੱਚ ਕੰਪਿਊਟਰ ਨਹੀਂ ਹੁੰਦੇ",
+    "LAN ਸਿਰਫ਼ ਉਪਗ੍ਰਹਿ ਨਾਲ ਚੱਲਦਾ ਹੈ"
+   ],
+   "explanation": "ਇੱਥੇ W ਦਾ ਅਰਥ ਵਾਇਰਲੈੱਸ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-041",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "ARPANET, the network from which the Internet grew, was started in",
+   "options": [
+    "1991",
+    "1969",
+    "1983",
+    "1957"
+   ],
+   "explanation": "It was funded by the defence department of the USA."
+  },
+  "hi": {
+   "stem": "जिस ARPANET से इंटरनेट का विकास हुआ, वह कब शुरू हुआ?",
+   "options": [
+    "1991",
+    "1969",
+    "1983",
+    "1957"
+   ],
+   "explanation": "इसका खर्च अमेरिका के रक्षा विभाग ने उठाया था।"
+  },
+  "pa": {
+   "stem": "ਜਿਸ ARPANET ਤੋਂ ਇੰਟਰਨੈੱਟ ਦਾ ਵਿਕਾਸ ਹੋਇਆ, ਉਹ ਕਦੋਂ ਸ਼ੁਰੂ ਹੋਇਆ?",
+   "options": [
+    "1991",
+    "1969",
+    "1983",
+    "1957"
+   ],
+   "explanation": "ਇਸ ਦਾ ਖ਼ਰਚ ਅਮਰੀਕਾ ਦੇ ਰੱਖਿਆ ਵਿਭਾਗ ਨੇ ਚੁੱਕਿਆ ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-042",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "NICNET, the network that links government offices in India, is run by the",
+   "options": [
+    "Reserve Bank of India",
+    "Election Commission",
+    "Survey of India",
+    "National Informatics Centre"
+   ],
+   "explanation": "This centre builds many government websites."
+  },
+  "hi": {
+   "stem": "भारत के सरकारी कार्यालयों को जोड़ने वाला NICNET कौन चलाता है?",
+   "options": [
+    "भारतीय रिजर्व बैंक",
+    "चुनाव आयोग",
+    "भारतीय सर्वेक्षण विभाग",
+    "राष्ट्रीय सूचना विज्ञान केंद्र"
+   ],
+   "explanation": "यही केंद्र कई सरकारी वेबसाइटें बनाता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਸਰਕਾਰੀ ਦਫ਼ਤਰਾਂ ਨੂੰ ਜੋੜਨ ਵਾਲਾ NICNET ਕੌਣ ਚਲਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ",
+    "ਚੋਣ ਕਮਿਸ਼ਨ",
+    "ਭਾਰਤੀ ਸਰਵੇਖਣ ਵਿਭਾਗ",
+    "ਕੌਮੀ ਸੂਚਨਾ ਵਿਗਿਆਨ ਕੇਂਦਰ"
+   ],
+   "explanation": "ਇਹੀ ਕੇਂਦਰ ਕਈ ਸਰਕਾਰੀ ਵੈੱਬਸਾਈਟਾਂ ਬਣਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-043",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-002",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In which topology is each computer joined to the next one to form a closed circle?",
+   "options": [
+    "Ring",
+    "Star",
+    "Bus",
+    "Tree"
+   ],
+   "explanation": "Data passes from one computer to the next."
+  },
+  "hi": {
+   "stem": "किस टोपोलॉजी में हर कंप्यूटर अगले से जुड़कर बंद घेरा बनाता है?",
+   "options": [
+    "रिंग",
+    "स्टार",
+    "बस",
+    "ट्री"
+   ],
+   "explanation": "डाटा एक कंप्यूटर से अगले तक जाता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਟੌਪੋਲੌਜੀ ਵਿੱਚ ਹਰ ਕੰਪਿਊਟਰ ਅਗਲੇ ਨਾਲ ਜੁੜ ਕੇ ਬੰਦ ਘੇਰਾ ਬਣਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਰਿੰਗ",
+    "ਸਟਾਰ",
+    "ਬੱਸ",
+    "ਟ੍ਰੀ"
+   ],
+   "explanation": "ਡਾਟਾ ਇੱਕ ਕੰਪਿਊਟਰ ਤੋਂ ਅਗਲੇ ਤੱਕ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-044",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-002",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The physical or logical layout of a computer network is called its",
+   "options": [
+    "protocol",
+    "bandwidth",
+    "topology",
+    "firewall"
+   ],
+   "explanation": "Star, bus and ring are its common types."
+  },
+  "hi": {
+   "stem": "कंप्यूटर नेटवर्क की बनावट या ढाँचे को क्या कहते हैं?",
+   "options": [
+    "प्रोटोकॉल",
+    "बैंडविड्थ",
+    "टोपोलॉजी",
+    "फायरवॉल"
+   ],
+   "explanation": "स्टार, बस और रिंग इसके सामान्य प्रकार हैं।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਿਊਟਰ ਨੈੱਟਵਰਕ ਦੀ ਬਣਤਰ ਜਾਂ ਢਾਂਚੇ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਪ੍ਰੋਟੋਕੋਲ",
+    "ਬੈਂਡਵਿਡਥ",
+    "ਟੌਪੋਲੌਜੀ",
+    "ਫਾਇਰਵਾਲ"
+   ],
+   "explanation": "ਸਟਾਰ, ਬੱਸ ਅਤੇ ਰਿੰਗ ਇਸ ਦੀਆਂ ਆਮ ਕਿਸਮਾਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-045",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In a star network, what happens if the central switch fails?",
+   "options": [
+    "Only one computer stops",
+    "Nothing changes",
+    "The whole network stops",
+    "The network becomes faster"
+   ],
+   "explanation": "If one cable fails, only that computer is cut off."
+  },
+  "hi": {
+   "stem": "स्टार नेटवर्क में केंद्रीय स्विच खराब हो जाए तो क्या होगा?",
+   "options": [
+    "केवल एक कंप्यूटर रुकेगा",
+    "कुछ नहीं बदलेगा",
+    "पूरा नेटवर्क रुक जाएगा",
+    "नेटवर्क तेज हो जाएगा"
+   ],
+   "explanation": "एक तार खराब होने पर केवल वही कंप्यूटर कटता है।"
+  },
+  "pa": {
+   "stem": "ਸਟਾਰ ਨੈੱਟਵਰਕ ਵਿੱਚ ਕੇਂਦਰੀ ਸਵਿੱਚ ਖ਼ਰਾਬ ਹੋ ਜਾਵੇ ਤਾਂ ਕੀ ਹੋਵੇਗਾ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ ਕੰਪਿਊਟਰ ਰੁਕੇਗਾ",
+    "ਕੁਝ ਨਹੀਂ ਬਦਲੇਗਾ",
+    "ਪੂਰਾ ਨੈੱਟਵਰਕ ਰੁਕ ਜਾਵੇਗਾ",
+    "ਨੈੱਟਵਰਕ ਤੇਜ਼ ਹੋ ਜਾਵੇਗਾ"
+   ],
+   "explanation": "ਇੱਕ ਤਾਰ ਖ਼ਰਾਬ ਹੋਣ ਉੱਤੇ ਸਿਰਫ਼ ਉਹੀ ਕੰਪਿਊਟਰ ਕੱਟਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-046",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In which topology must a terminator be fitted at both ends of the main cable?",
+   "options": [
+    "Bus",
+    "Ring",
+    "Star",
+    "Mesh"
+   ],
+   "explanation": "It stops the signal from bouncing back."
+  },
+  "hi": {
+   "stem": "किस टोपोलॉजी में मुख्य केबल के दोनों सिरों पर टर्मिनेटर लगाना पड़ता है?",
+   "options": [
+    "बस",
+    "रिंग",
+    "स्टार",
+    "मेश"
+   ],
+   "explanation": "यह सिग्नल को वापस लौटने से रोकता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਟੌਪੋਲੌਜੀ ਵਿੱਚ ਮੁੱਖ ਤਾਰ ਦੇ ਦੋਵੇਂ ਸਿਰਿਆਂ ਉੱਤੇ ਟਰਮੀਨੇਟਰ ਲਾਉਣਾ ਪੈਂਦਾ ਹੈ?",
+   "options": [
+    "ਬੱਸ",
+    "ਰਿੰਗ",
+    "ਸਟਾਰ",
+    "ਮੈਸ਼"
+   ],
+   "explanation": "ਇਹ ਸਿਗਨਲ ਨੂੰ ਵਾਪਸ ਮੁੜਨ ਤੋਂ ਰੋਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-047",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A network that mixes two or more topologies, such as star and bus, is called",
+   "options": [
+    "simplex",
+    "virtual",
+    "wireless",
+    "hybrid"
+   ],
+   "explanation": "A tree network joins star networks to a bus."
+  },
+  "hi": {
+   "stem": "स्टार और बस जैसी दो या अधिक टोपोलॉजी को मिलाकर बना नेटवर्क क्या कहलाता है?",
+   "options": [
+    "सिंप्लेक्स",
+    "वर्चुअल",
+    "वायरलेस",
+    "हाइब्रिड"
+   ],
+   "explanation": "ट्री नेटवर्क में स्टार नेटवर्क एक बस से जुड़े होते हैं।"
+  },
+  "pa": {
+   "stem": "ਸਟਾਰ ਅਤੇ ਬੱਸ ਵਰਗੀਆਂ ਦੋ ਜਾਂ ਵੱਧ ਟੌਪੋਲੌਜੀਆਂ ਨੂੰ ਮਿਲਾ ਕੇ ਬਣਿਆ ਨੈੱਟਵਰਕ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਿੰਪਲੈਕਸ",
+    "ਵਰਚੁਅਲ",
+    "ਵਾਇਰਲੈੱਸ",
+    "ਹਾਈਬ੍ਰਿਡ"
+   ],
+   "explanation": "ਟ੍ਰੀ ਨੈੱਟਵਰਕ ਵਿੱਚ ਸਟਾਰ ਨੈੱਟਵਰਕ ਇੱਕ ਬੱਸ ਨਾਲ ਜੁੜੇ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-048",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "How many links are needed to join 6 computers in a full mesh?",
+   "options": [
+    "12",
+    "15",
+    "30",
+    "6"
+   ],
+   "explanation": "The formula is n(n – 1)/2, so 6 × 5 ÷ 2 = 15."
+  },
+  "hi": {
+   "stem": "6 कंप्यूटरों को पूर्ण मेश में जोड़ने के लिए कितने लिंक चाहिए?",
+   "options": [
+    "12",
+    "15",
+    "30",
+    "6"
+   ],
+   "explanation": "सूत्र n(n – 1)/2 है, इसलिए 6 × 5 ÷ 2 = 15।"
+  },
+  "pa": {
+   "stem": "6 ਕੰਪਿਊਟਰਾਂ ਨੂੰ ਪੂਰੇ ਮੈਸ਼ ਵਿੱਚ ਜੋੜਨ ਲਈ ਕਿੰਨੇ ਲਿੰਕ ਚਾਹੀਦੇ ਹਨ?",
+   "options": [
+    "12",
+    "15",
+    "30",
+    "6"
+   ],
+   "explanation": "ਫ਼ਾਰਮੂਲਾ n(n – 1)/2 ਹੈ, ਇਸ ਲਈ 6 × 5 ÷ 2 = 15।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-049",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The word ‘modem’ is made from",
+   "options": [
+    "modulator and demodulator",
+    "mode and memory",
+    "modern and demand",
+    "monitor and demo"
+   ],
+   "explanation": "Modulation turns digital signals into analog ones."
+  },
+  "hi": {
+   "stem": "‘मॉडेम’ शब्द किन शब्दों से बना है?",
+   "options": [
+    "मॉडुलेटर और डीमॉडुलेटर",
+    "मोड और मेमोरी",
+    "मॉडर्न और डिमांड",
+    "मॉनिटर और डेमो"
+   ],
+   "explanation": "मॉडुलेशन डिजिटल सिग्नल को एनालॉग में बदलता है।"
+  },
+  "pa": {
+   "stem": "‘ਮੋਡੈਮ’ ਸ਼ਬਦ ਕਿਨ੍ਹਾਂ ਸ਼ਬਦਾਂ ਤੋਂ ਬਣਿਆ ਹੈ?",
+   "options": [
+    "ਮੌਡੂਲੇਟਰ ਅਤੇ ਡੀਮੌਡੂਲੇਟਰ",
+    "ਮੋਡ ਅਤੇ ਮੈਮਰੀ",
+    "ਮਾਡਰਨ ਅਤੇ ਡਿਮਾਂਡ",
+    "ਮਾਨੀਟਰ ਅਤੇ ਡੈਮੋ"
+   ],
+   "explanation": "ਮੌਡੂਲੇਸ਼ਨ ਡਿਜੀਟਲ ਸਿਗਨਲ ਨੂੰ ਐਨਾਲੌਗ ਵਿੱਚ ਬਦਲਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-050",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which device lets phones and laptops join a wired network through Wi-Fi?",
+   "options": [
+    "Repeater",
+    "Scanner",
+    "Access point",
+    "Terminator"
+   ],
+   "explanation": "A home Wi-Fi router usually has one built in."
+  },
+  "hi": {
+   "stem": "फोन और लैपटॉप किस उपकरण से Wi-Fi द्वारा तार वाले नेटवर्क से जुड़ते हैं?",
+   "options": [
+    "रिपीटर",
+    "स्कैनर",
+    "एक्सेस पॉइंट",
+    "टर्मिनेटर"
+   ],
+   "explanation": "घर के Wi-Fi राउटर में यह सामान्यतः अंदर ही होता है।"
+  },
+  "pa": {
+   "stem": "ਫ਼ੋਨ ਅਤੇ ਲੈਪਟਾਪ ਕਿਸ ਯੰਤਰ ਨਾਲ Wi-Fi ਰਾਹੀਂ ਤਾਰ ਵਾਲੇ ਨੈੱਟਵਰਕ ਨਾਲ ਜੁੜਦੇ ਹਨ?",
+   "options": [
+    "ਰਿਪੀਟਰ",
+    "ਸਕੈਨਰ",
+    "ਐਕਸੈੱਸ ਪੁਆਇੰਟ",
+    "ਟਰਮੀਨੇਟਰ"
+   ],
+   "explanation": "ਘਰ ਦੇ Wi-Fi ਰਾਊਟਰ ਵਿੱਚ ਇਹ ਆਮ ਤੌਰ ਉੱਤੇ ਅੰਦਰ ਹੀ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-051",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which device sends incoming data to every port, whether it is needed there or not?",
+   "options": [
+    "Switch",
+    "Hub",
+    "Router",
+    "Gateway"
+   ],
+   "explanation": "This creates extra traffic and makes the network slow."
+  },
+  "hi": {
+   "stem": "कौन-सा उपकरण आए हुए डाटा को हर पोर्ट पर भेज देता है, चाहे वहाँ उसकी जरूरत हो या नहीं?",
+   "options": [
+    "स्विच",
+    "हब",
+    "राउटर",
+    "गेटवे"
+   ],
+   "explanation": "इससे ट्रैफिक बढ़ता है और नेटवर्क धीमा होता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਯੰਤਰ ਆਏ ਹੋਏ ਡਾਟੇ ਨੂੰ ਹਰ ਪੋਰਟ ਉੱਤੇ ਭੇਜ ਦਿੰਦਾ ਹੈ, ਭਾਵੇਂ ਉੱਥੇ ਉਸ ਦੀ ਲੋੜ ਹੋਵੇ ਜਾਂ ਨਾ?",
+   "options": [
+    "ਸਵਿੱਚ",
+    "ਹੱਬ",
+    "ਰਾਊਟਰ",
+    "ਗੇਟਵੇ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਆਵਾਜਾਈ ਵਧਦੀ ਹੈ ਅਤੇ ਨੈੱਟਵਰਕ ਹੌਲੀ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-052",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A switch uses which address to send data to the right computer?",
+   "options": [
+    "E-mail address",
+    "Web address",
+    "Memory address",
+    "MAC address"
+   ],
+   "explanation": "It keeps a table of these addresses for its ports."
+  },
+  "hi": {
+   "stem": "स्विच सही कंप्यूटर तक डाटा भेजने के लिए किस पते का उपयोग करता है?",
+   "options": [
+    "ई-मेल पता",
+    "वेब पता",
+    "मेमोरी पता",
+    "MAC पता"
+   ],
+   "explanation": "यह अपने पोर्टों के लिए इन पतों की तालिका रखता है।"
+  },
+  "pa": {
+   "stem": "ਸਵਿੱਚ ਸਹੀ ਕੰਪਿਊਟਰ ਤੱਕ ਡਾਟਾ ਭੇਜਣ ਲਈ ਕਿਹੜਾ ਪਤਾ ਵਰਤਦਾ ਹੈ?",
+   "options": [
+    "ਈ-ਮੇਲ ਪਤਾ",
+    "ਵੈੱਬ ਪਤਾ",
+    "ਮੈਮਰੀ ਪਤਾ",
+    "MAC ਪਤਾ"
+   ],
+   "explanation": "ਇਹ ਆਪਣੇ ਪੋਰਟਾਂ ਲਈ ਇਨ੍ਹਾਂ ਪਤਿਆਂ ਦੀ ਸਾਰਣੀ ਰੱਖਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-053",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A set of rules that computers follow to exchange data is called a",
+   "options": [
+    "topology",
+    "browser",
+    "cable",
+    "protocol"
+   ],
+   "explanation": "TCP/IP is the set used on the Internet."
+  },
+  "hi": {
+   "stem": "डाटा के लेन-देन के लिए कंप्यूटर जिन नियमों का पालन करते हैं, उन्हें क्या कहते हैं?",
+   "options": [
+    "टोपोलॉजी",
+    "ब्राउजर",
+    "केबल",
+    "प्रोटोकॉल"
+   ],
+   "explanation": "इंटरनेट पर TCP/IP नियमों का समूह चलता है।"
+  },
+  "pa": {
+   "stem": "ਡਾਟੇ ਦੇ ਲੈਣ-ਦੇਣ ਲਈ ਕੰਪਿਊਟਰ ਜਿਨ੍ਹਾਂ ਨਿਯਮਾਂ ਉੱਤੇ ਚੱਲਦੇ ਹਨ, ਉਨ੍ਹਾਂ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਟੌਪੋਲੌਜੀ",
+    "ਬ੍ਰਾਊਜ਼ਰ",
+    "ਕੇਬਲ",
+    "ਪ੍ਰੋਟੋਕੋਲ"
+   ],
+   "explanation": "ਇੰਟਰਨੈੱਟ ਉੱਤੇ TCP/IP ਨਿਯਮਾਂ ਦਾ ਸਮੂਹ ਚੱਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-054",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What does TCP/IP stand for?",
+   "options": [
+    "Transfer Control Program / Internet Program",
+    "Transmission Control Protocol / Internet Protocol",
+    "Total Control Protocol / Inner Protocol",
+    "Transmission Copy Protocol / Internal Protocol"
+   ],
+   "explanation": "It is the basic set of rules of the Internet."
+  },
+  "hi": {
+   "stem": "TCP/IP का पूरा नाम क्या है?",
+   "options": [
+    "Transfer Control Program / Internet Program",
+    "Transmission Control Protocol / Internet Protocol",
+    "Total Control Protocol / Inner Protocol",
+    "Transmission Copy Protocol / Internal Protocol"
+   ],
+   "explanation": "यह इंटरनेट का मूल नियम-समूह है।"
+  },
+  "pa": {
+   "stem": "TCP/IP ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "Transfer Control Program / Internet Program",
+    "Transmission Control Protocol / Internet Protocol",
+    "Total Control Protocol / Inner Protocol",
+    "Transmission Copy Protocol / Internal Protocol"
+   ],
+   "explanation": "ਇਹ ਇੰਟਰਨੈੱਟ ਦਾ ਮੂਲ ਨਿਯਮ-ਸਮੂਹ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-055",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which protocol sends data fast but does not check that it has arrived?",
+   "options": [
+    "TCP",
+    "SMTP",
+    "UDP",
+    "FTP"
+   ],
+   "explanation": "It suits live video and games. TCP checks the delivery."
+  },
+  "hi": {
+   "stem": "कौन-सा प्रोटोकॉल डाटा तेजी से भेजता है, पर उसके पहुँचने की जाँच नहीं करता?",
+   "options": [
+    "TCP",
+    "SMTP",
+    "UDP",
+    "FTP"
+   ],
+   "explanation": "यह लाइव वीडियो और खेलों के लिए ठीक है। TCP पहुँचने की जाँच करता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਪ੍ਰੋਟੋਕੋਲ ਡਾਟਾ ਤੇਜ਼ੀ ਨਾਲ ਭੇਜਦਾ ਹੈ, ਪਰ ਉਸ ਦੇ ਪਹੁੰਚਣ ਦੀ ਜਾਂਚ ਨਹੀਂ ਕਰਦਾ?",
+   "options": [
+    "TCP",
+    "SMTP",
+    "UDP",
+    "FTP"
+   ],
+   "explanation": "ਇਹ ਲਾਈਵ ਵੀਡੀਓ ਅਤੇ ਖੇਡਾਂ ਲਈ ਠੀਕ ਹੈ। TCP ਪਹੁੰਚਣ ਦੀ ਜਾਂਚ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-056",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which command checks whether another computer on the network can be reached?",
+   "options": [
+    "ping",
+    "format",
+    "copy",
+    "dir"
+   ],
+   "explanation": "It also shows the time taken by the reply."
+  },
+  "hi": {
+   "stem": "नेटवर्क का दूसरा कंप्यूटर पहुँच में है या नहीं, यह किस कमांड से जाँचते हैं?",
+   "options": [
+    "ping",
+    "format",
+    "copy",
+    "dir"
+   ],
+   "explanation": "यह उत्तर आने में लगा समय भी बताता है।"
+  },
+  "pa": {
+   "stem": "ਨੈੱਟਵਰਕ ਦਾ ਦੂਜਾ ਕੰਪਿਊਟਰ ਪਹੁੰਚ ਵਿੱਚ ਹੈ ਜਾਂ ਨਹੀਂ, ਇਹ ਕਿਸ ਕਮਾਂਡ ਨਾਲ ਜਾਂਚਦੇ ਹਾਂ?",
+   "options": [
+    "ping",
+    "format",
+    "copy",
+    "dir"
+   ],
+   "explanation": "ਇਹ ਉੱਤਰ ਆਉਣ ਵਿੱਚ ਲੱਗਾ ਸਮਾਂ ਵੀ ਦੱਸਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-057",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which protocol lets a user log in to a distant computer through an encrypted link?",
+   "options": [
+    "Telnet",
+    "SSH",
+    "HTTP",
+    "SMTP"
+   ],
+   "explanation": "Telnet does the same work but sends the data without encryption."
+  },
+  "hi": {
+   "stem": "दूर के कंप्यूटर में एन्क्रिप्टेड संपर्क से लॉग-इन किस प्रोटोकॉल से होता है?",
+   "options": [
+    "Telnet",
+    "SSH",
+    "HTTP",
+    "SMTP"
+   ],
+   "explanation": "Telnet यही काम करता है, पर डाटा बिना एन्क्रिप्शन के भेजता है।"
+  },
+  "pa": {
+   "stem": "ਦੂਰ ਦੇ ਕੰਪਿਊਟਰ ਵਿੱਚ ਐਨਕ੍ਰਿਪਟਡ ਸੰਪਰਕ ਨਾਲ ਲੌਗ-ਇਨ ਕਿਸ ਪ੍ਰੋਟੋਕੋਲ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "Telnet",
+    "SSH",
+    "HTTP",
+    "SMTP"
+   ],
+   "explanation": "Telnet ਇਹੀ ਕੰਮ ਕਰਦਾ ਹੈ, ਪਰ ਡਾਟਾ ਬਿਨਾਂ ਐਨਕ੍ਰਿਪਸ਼ਨ ਦੇ ਭੇਜਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-058",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which protocol finds the MAC address that belongs to a known IP address?",
+   "options": [
+    "DNS",
+    "FTP",
+    "POP3",
+    "ARP"
+   ],
+   "explanation": "ARP stands for Address Resolution Protocol."
+  },
+  "hi": {
+   "stem": "ज्ञात IP पते का MAC पता किस प्रोटोकॉल से मिलता है?",
+   "options": [
+    "DNS",
+    "FTP",
+    "POP3",
+    "ARP"
+   ],
+   "explanation": "ARP का पूरा नाम एड्रेस रेजोल्यूशन प्रोटोकॉल है।"
+  },
+  "pa": {
+   "stem": "IP ਪਤੇ ਤੋਂ MAC ਪਤਾ ਕਿਸ ਪ੍ਰੋਟੋਕੋਲ ਨਾਲ ਲੱਭਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "DNS",
+    "FTP",
+    "POP3",
+    "ARP"
+   ],
+   "explanation": "ARP ਦਾ ਪੂਰਾ ਨਾਂ ਐਡਰੈੱਸ ਰੈਜ਼ੋਲੂਸ਼ਨ ਪ੍ਰੋਟੋਕੋਲ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-059",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "SMTP, used for sending e-mail, normally works on port number",
+   "options": [
+    "25",
+    "21",
+    "53",
+    "80"
+   ],
+   "explanation": "FTP uses port 21 and DNS uses port 53."
+  },
+  "hi": {
+   "stem": "ई-मेल भेजने वाला SMTP सामान्यतः किस पोर्ट संख्या पर चलता है?",
+   "options": [
+    "25",
+    "21",
+    "53",
+    "80"
+   ],
+   "explanation": "FTP पोर्ट 21 और DNS पोर्ट 53 का उपयोग करता है।"
+  },
+  "pa": {
+   "stem": "ਈ-ਮੇਲ ਭੇਜਣ ਵਾਲਾ SMTP ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸ ਪੋਰਟ ਨੰਬਰ ਉੱਤੇ ਚੱਲਦਾ ਹੈ?",
+   "options": [
+    "25",
+    "21",
+    "53",
+    "80"
+   ],
+   "explanation": "FTP ਪੋਰਟ 21 ਅਤੇ DNS ਪੋਰਟ 53 ਵਰਤਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-060",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-005",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "How many bits are there in an IPv6 address?",
+   "options": [
+    "32",
+    "64",
+    "128",
+    "48"
+   ],
+   "explanation": "It was made because IPv4 addresses were running out."
+  },
+  "hi": {
+   "stem": "IPv6 पते में कितने बिट होते हैं?",
+   "options": [
+    "32",
+    "64",
+    "128",
+    "48"
+   ],
+   "explanation": "इसे इसलिए बनाया गया क्योंकि IPv4 पते समाप्त हो रहे थे।"
+  },
+  "pa": {
+   "stem": "IPv6 ਪਤੇ ਵਿੱਚ ਕਿੰਨੇ ਬਿੱਟ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "32",
+    "64",
+    "128",
+    "48"
+   ],
+   "explanation": "ਇਹ ਇਸ ਲਈ ਬਣਾਇਆ ਗਿਆ ਕਿਉਂਕਿ IPv4 ਪਤੇ ਮੁੱਕ ਰਹੇ ਸਨ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-061",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-005",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the largest number that can appear in any one part of an IPv4 address?",
+   "options": [
+    "256",
+    "999",
+    "255",
+    "128"
+   ],
+   "explanation": "Each part has 8 bits, so it runs from 0 to 255."
+  },
+  "hi": {
+   "stem": "IPv4 पते के किसी एक भाग में सबसे बड़ी संख्या कौन-सी हो सकती है?",
+   "options": [
+    "256",
+    "999",
+    "255",
+    "128"
+   ],
+   "explanation": "हर भाग में 8 बिट होते हैं, इसलिए यह 0 से 255 तक होता है।"
+  },
+  "pa": {
+   "stem": "IPv4 ਪਤੇ ਦੇ ਕਿਸੇ ਇੱਕ ਭਾਗ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਡੀ ਸੰਖਿਆ ਕਿਹੜੀ ਹੋ ਸਕਦੀ ਹੈ?",
+   "options": [
+    "256",
+    "999",
+    "255",
+    "128"
+   ],
+   "explanation": "ਹਰ ਭਾਗ ਵਿੱਚ 8 ਬਿੱਟ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਇਹ 0 ਤੋਂ 255 ਤੱਕ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-062",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The address 127.0.0.1 always refers to",
+   "options": [
+    "the same computer that is being used",
+    "the nearest router",
+    "the DNS server",
+    "every computer on the network"
+   ],
+   "explanation": "It is called the loopback address, or localhost."
+  },
+  "hi": {
+   "stem": "127.0.0.1 पता हमेशा किसे बताता है?",
+   "options": [
+    "उसी कंप्यूटर को जिस पर काम हो रहा है",
+    "सबसे पास के राउटर को",
+    "DNS सर्वर को",
+    "नेटवर्क के हर कंप्यूटर को"
+   ],
+   "explanation": "इसे लूपबैक पता या लोकलहोस्ट कहते हैं।"
+  },
+  "pa": {
+   "stem": "127.0.0.1 ਪਤਾ ਹਮੇਸ਼ਾ ਕਿਸ ਨੂੰ ਦੱਸਦਾ ਹੈ?",
+   "options": [
+    "ਉਸੇ ਕੰਪਿਊਟਰ ਨੂੰ ਜਿਸ ਉੱਤੇ ਕੰਮ ਹੋ ਰਿਹਾ ਹੈ",
+    "ਸਭ ਤੋਂ ਨੇੜਲੇ ਰਾਊਟਰ ਨੂੰ",
+    "DNS ਸਰਵਰ ਨੂੰ",
+    "ਨੈੱਟਵਰਕ ਦੇ ਹਰ ਕੰਪਿਊਟਰ ਨੂੰ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਲੂਪਬੈਕ ਪਤਾ ਜਾਂ ਲੋਕਲਹੋਸਟ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-063",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In classful addressing, the IP address 10.1.1.1 belongs to which class?",
+   "options": [
+    "Class B",
+    "Class C",
+    "Class D",
+    "Class A"
+   ],
+   "explanation": "In Class A, the first number runs from 1 to 126."
+  },
+  "hi": {
+   "stem": "वर्ग आधारित पता-प्रणाली में IP पता 10.1.1.1 किस वर्ग का है?",
+   "options": [
+    "वर्ग B",
+    "वर्ग C",
+    "वर्ग D",
+    "वर्ग A"
+   ],
+   "explanation": "वर्ग A में पहली संख्या 1 से 126 तक होती है।"
+  },
+  "pa": {
+   "stem": "ਸ਼੍ਰੇਣੀ ਆਧਾਰਿਤ ਪਤਾ-ਪ੍ਰਬੰਧ ਵਿੱਚ IP ਪਤਾ 10.1.1.1 ਕਿਸ ਸ਼੍ਰੇਣੀ ਦਾ ਹੈ?",
+   "options": [
+    "ਸ਼੍ਰੇਣੀ B",
+    "ਸ਼੍ਰੇਣੀ C",
+    "ਸ਼੍ਰੇਣੀ D",
+    "ਸ਼੍ਰੇਣੀ A"
+   ],
+   "explanation": "ਸ਼੍ਰੇਣੀ A ਵਿੱਚ ਪਹਿਲੀ ਸੰਖਿਆ 1 ਤੋਂ 126 ਤੱਕ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-064",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In which class of IPv4 address does the first number run from 192 to 223?",
+   "options": [
+    "Class A",
+    "Class C",
+    "Class B",
+    "Class E"
+   ],
+   "explanation": "Class B runs from 128 to 191."
+  },
+  "hi": {
+   "stem": "IPv4 पते के किस वर्ग में पहली संख्या 192 से 223 तक होती है?",
+   "options": [
+    "वर्ग A",
+    "वर्ग C",
+    "वर्ग B",
+    "वर्ग E"
+   ],
+   "explanation": "वर्ग B में यह 128 से 191 तक होती है।"
+  },
+  "pa": {
+   "stem": "IPv4 ਪਤੇ ਦੀ ਕਿਸ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਪਹਿਲੀ ਸੰਖਿਆ 192 ਤੋਂ 223 ਤੱਕ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਸ਼੍ਰੇਣੀ A",
+    "ਸ਼੍ਰੇਣੀ C",
+    "ਸ਼੍ਰੇਣੀ B",
+    "ਸ਼੍ਰੇਣੀ E"
+   ],
+   "explanation": "ਸ਼੍ਰੇਣੀ B ਵਿੱਚ ਇਹ 128 ਤੋਂ 191 ਤੱਕ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-065",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which Windows command shows the IP address of the computer?",
+   "options": [
+    "ipconfig",
+    "ping",
+    "tasklist",
+    "chkdsk"
+   ],
+   "explanation": "It is typed in the Command Prompt."
+  },
+  "hi": {
+   "stem": "विंडोज का कौन-सा कमांड कंप्यूटर का IP पता दिखाता है?",
+   "options": [
+    "ipconfig",
+    "ping",
+    "tasklist",
+    "chkdsk"
+   ],
+   "explanation": "इसे Command Prompt में टाइप करते हैं।"
+  },
+  "pa": {
+   "stem": "ਵਿੰਡੋਜ਼ ਦੀ ਕਿਹੜੀ ਕਮਾਂਡ ਕੰਪਿਊਟਰ ਦਾ IP ਪਤਾ ਵਿਖਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ipconfig",
+    "ping",
+    "tasklist",
+    "chkdsk"
+   ],
+   "explanation": "ਇਹ Command Prompt ਵਿੱਚ ਟਾਈਪ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-066",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "A single run of ordinary LAN (UTP) cable should not be longer than",
+   "options": [
+    "10 metres",
+    "500 metres",
+    "100 metres",
+    "1000 metres"
+   ],
+   "explanation": "Beyond this the signal becomes weak and needs a switch or repeater."
+  },
+  "hi": {
+   "stem": "सामान्य LAN (UTP) केबल का एक टुकड़ा अधिकतम कितना लंबा होना चाहिए?",
+   "options": [
+    "10 मीटर",
+    "500 मीटर",
+    "100 मीटर",
+    "1000 मीटर"
+   ],
+   "explanation": "इससे आगे सिग्नल कमजोर हो जाता है और स्विच या रिपीटर चाहिए।"
+  },
+  "pa": {
+   "stem": "ਆਮ LAN (UTP) ਕੇਬਲ ਦਾ ਇੱਕ ਟੋਟਾ ਵੱਧ ਤੋਂ ਵੱਧ ਕਿੰਨਾ ਲੰਮਾ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ?",
+   "options": [
+    "10 ਮੀਟਰ",
+    "500 ਮੀਟਰ",
+    "100 ਮੀਟਰ",
+    "1000 ਮੀਟਰ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਅੱਗੇ ਸਿਗਨਲ ਕਮਜ਼ੋਰ ਹੋ ਜਾਂਦਾ ਹੈ ਅਤੇ ਸਵਿੱਚ ਜਾਂ ਰਿਪੀਟਰ ਚਾਹੀਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-067",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-006",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which of these is a wireless medium?",
+   "options": [
+    "Coaxial cable",
+    "Radio waves",
+    "Optical fibre",
+    "Twisted pair cable"
+   ],
+   "explanation": "Mobile phones and Wi-Fi use them."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सा माध्यम बिना तार का है?",
+   "options": [
+    "कोएक्सियल केबल",
+    "रेडियो तरंगें",
+    "ऑप्टिकल फाइबर",
+    "ट्विस्टेड पेयर केबल"
+   ],
+   "explanation": "मोबाइल फोन और Wi-Fi इन्हीं से चलते हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਮਾਧਿਅਮ ਬਿਨਾਂ ਤਾਰ ਦਾ ਹੈ?",
+   "options": [
+    "ਕੋਐਕਸੀਅਲ ਕੇਬਲ",
+    "ਰੇਡੀਓ ਤਰੰਗਾਂ",
+    "ਔਪਟੀਕਲ ਫਾਈਬਰ",
+    "ਟਵਿਸਟਡ ਪੇਅਰ ਕੇਬਲ"
+   ],
+   "explanation": "ਮੋਬਾਈਲ ਫ਼ੋਨ ਅਤੇ Wi-Fi ਇਨ੍ਹਾਂ ਨਾਲ ਹੀ ਚੱਲਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-068",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Optical fibre works on which principle of light?",
+   "options": [
+    "Dispersion",
+    "Diffraction",
+    "Interference",
+    "Total internal reflection"
+   ],
+   "explanation": "Light keeps turning back from the inner wall of the glass."
+  },
+  "hi": {
+   "stem": "ऑप्टिकल फाइबर प्रकाश के किस सिद्धांत पर काम करता है?",
+   "options": [
+    "वर्ण-विक्षेपण",
+    "विवर्तन",
+    "व्यतिकरण",
+    "पूर्ण आंतरिक परावर्तन"
+   ],
+   "explanation": "प्रकाश काँच की भीतरी दीवार से बार-बार लौटता है।"
+  },
+  "pa": {
+   "stem": "ਔਪਟੀਕਲ ਫਾਈਬਰ ਪ੍ਰਕਾਸ਼ ਦੇ ਕਿਸ ਸਿਧਾਂਤ ਉੱਤੇ ਕੰਮ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਵਰਨ-ਵਿਖੇਪਣ",
+    "ਵਿਵਰਤਨ",
+    "ਵਿਘਨ",
+    "ਪੂਰਨ ਅੰਦਰੂਨੀ ਪਰਾਵਰਤਨ"
+   ],
+   "explanation": "ਪ੍ਰਕਾਸ਼ ਕੱਚ ਦੀ ਅੰਦਰਲੀ ਕੰਧ ਤੋਂ ਵਾਰ-ਵਾਰ ਮੁੜਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-069",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Why are the wires of a LAN cable twisted in pairs?",
+   "options": [
+    "To save copper",
+    "To carry light",
+    "To make it waterproof",
+    "To reduce interference"
+   ],
+   "explanation": "UTP stands for Unshielded Twisted Pair."
+  },
+  "hi": {
+   "stem": "LAN केबल के तार जोड़ों में मरोड़े हुए क्यों होते हैं?",
+   "options": [
+    "ताँबा बचाने के लिए",
+    "प्रकाश ले जाने के लिए",
+    "पानी से बचाने के लिए",
+    "बाहरी बाधा घटाने के लिए"
+   ],
+   "explanation": "UTP का पूरा नाम अनशील्डेड ट्विस्टेड पेयर है।"
+  },
+  "pa": {
+   "stem": "LAN ਕੇਬਲ ਦੀਆਂ ਤਾਰਾਂ ਜੋੜਿਆਂ ਵਿੱਚ ਵੱਟੀਆਂ ਕਿਉਂ ਹੁੰਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਤਾਂਬਾ ਬਚਾਉਣ ਲਈ",
+    "ਪ੍ਰਕਾਸ਼ ਲਿਜਾਣ ਲਈ",
+    "ਪਾਣੀ ਤੋਂ ਬਚਾਉਣ ਲਈ",
+    "ਬਾਹਰੀ ਵਿਘਨ ਘਟਾਉਣ ਲਈ"
+   ],
+   "explanation": "UTP ਦਾ ਪੂਰਾ ਨਾਂ ਅਨਸ਼ੀਲਡਡ ਟਵਿਸਟਡ ਪੇਅਰ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-070",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which technology lets a phone pay when it is held about 4 cm from a card machine?",
+   "options": [
+    "GPS",
+    "NFC",
+    "Wi-Fi",
+    "Infrared"
+   ],
+   "explanation": "NFC stands for Near Field Communication."
+  },
+  "hi": {
+   "stem": "कार्ड मशीन से लगभग 4 सेमी पास लाने पर फोन से भुगतान किस तकनीक से होता है?",
+   "options": [
+    "GPS",
+    "NFC",
+    "Wi-Fi",
+    "इन्फ्रारेड"
+   ],
+   "explanation": "NFC का पूरा नाम नियर फील्ड कम्युनिकेशन है।"
+  },
+  "pa": {
+   "stem": "ਕਾਰਡ ਮਸ਼ੀਨ ਤੋਂ ਲਗਭਗ 4 ਸੈਂਟੀਮੀਟਰ ਨੇੜੇ ਲਿਆਉਣ ਉੱਤੇ ਫ਼ੋਨ ਨਾਲ ਭੁਗਤਾਨ ਕਿਸ ਤਕਨੀਕ ਨਾਲ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "GPS",
+    "NFC",
+    "Wi-Fi",
+    "ਇਨਫਰਾਰੈੱਡ"
+   ],
+   "explanation": "NFC ਦਾ ਪੂਰਾ ਨਾਂ ਨੀਅਰ ਫੀਲਡ ਕਮਿਊਨੀਕੇਸ਼ਨ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-071",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Li-Fi sends data with the help of",
+   "options": [
+    "sound waves",
+    "copper wire",
+    "visible light",
+    "magnetic tape"
+   ],
+   "explanation": "An LED lamp switches on and off too fast for the eye to see."
+  },
+  "hi": {
+   "stem": "Li-Fi में डाटा किसकी सहायता से भेजा जाता है?",
+   "options": [
+    "ध्वनि तरंगें",
+    "ताँबे का तार",
+    "दृश्य प्रकाश",
+    "चुंबकीय टेप"
+   ],
+   "explanation": "LED लैंप इतनी तेजी से जलता-बुझता है कि आँख को दिखता नहीं।"
+  },
+  "pa": {
+   "stem": "Li-Fi ਵਿੱਚ ਡਾਟਾ ਕਿਸ ਦੀ ਮਦਦ ਨਾਲ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਧੁਨੀ ਤਰੰਗਾਂ",
+    "ਤਾਂਬੇ ਦੀ ਤਾਰ",
+    "ਦਿਸਣ ਵਾਲਾ ਪ੍ਰਕਾਸ਼",
+    "ਚੁੰਬਕੀ ਟੇਪ"
+   ],
+   "explanation": "LED ਲੈਂਪ ਇੰਨੀ ਤੇਜ਼ੀ ਨਾਲ ਜਗਦਾ-ਬੁਝਦਾ ਹੈ ਕਿ ਅੱਖ ਨੂੰ ਦਿਸਦਾ ਨਹੀਂ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-072",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-007",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Data sent from a keyboard to a computer is an example of which mode?",
+   "options": [
+    "Simplex",
+    "Half duplex",
+    "Full duplex",
+    "Multiplex"
+   ],
+   "explanation": "The data goes one way only."
+  },
+  "hi": {
+   "stem": "कीबोर्ड से कंप्यूटर को जाने वाला डाटा किस मोड का उदाहरण है?",
+   "options": [
+    "सिंप्लेक्स",
+    "हाफ डुप्लेक्स",
+    "फुल डुप्लेक्स",
+    "मल्टीप्लेक्स"
+   ],
+   "explanation": "डाटा केवल एक दिशा में जाता है।"
+  },
+  "pa": {
+   "stem": "ਕੀ-ਬੋਰਡ ਤੋਂ ਕੰਪਿਊਟਰ ਨੂੰ ਜਾਣ ਵਾਲਾ ਡਾਟਾ ਕਿਸ ਮੋਡ ਦੀ ਮਿਸਾਲ ਹੈ?",
+   "options": [
+    "ਸਿੰਪਲੈਕਸ",
+    "ਹਾਫ਼ ਡੁਪਲੈਕਸ",
+    "ਫੁੱਲ ਡੁਪਲੈਕਸ",
+    "ਮਲਟੀਪਲੈਕਸ"
+   ],
+   "explanation": "ਡਾਟਾ ਸਿਰਫ਼ ਇੱਕ ਪਾਸੇ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-073",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Sending the same data to every device on a network at once is called",
+   "options": [
+    "unicast",
+    "broadcast",
+    "multicast",
+    "download"
+   ],
+   "explanation": "Unicast goes to one device and multicast to a chosen group."
+  },
+  "hi": {
+   "stem": "एक ही डाटा नेटवर्क के हर उपकरण को एक साथ भेजना क्या कहलाता है?",
+   "options": [
+    "यूनिकास्ट",
+    "ब्रॉडकास्ट",
+    "मल्टीकास्ट",
+    "डाउनलोड"
+   ],
+   "explanation": "यूनिकास्ट एक उपकरण को और मल्टीकास्ट चुने हुए समूह को जाता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕੋ ਡਾਟਾ ਨੈੱਟਵਰਕ ਦੇ ਹਰ ਯੰਤਰ ਨੂੰ ਇਕੱਠਾ ਭੇਜਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਯੂਨੀਕਾਸਟ",
+    "ਬ੍ਰਾਡਕਾਸਟ",
+    "ਮਲਟੀਕਾਸਟ",
+    "ਡਾਊਨਲੋਡ"
+   ],
+   "explanation": "ਯੂਨੀਕਾਸਟ ਇੱਕ ਯੰਤਰ ਨੂੰ ਅਤੇ ਮਲਟੀਕਾਸਟ ਚੁਣੇ ਹੋਏ ਸਮੂਹ ਨੂੰ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-074",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-001",
+  "qlId": "COM-005-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Joining many signals so that they travel together on one line is called",
+   "options": [
+    "encryption",
+    "routing",
+    "booting",
+    "multiplexing"
+   ],
+   "explanation": "The device that does it is a multiplexer, or MUX."
+  },
+  "hi": {
+   "stem": "कई सिग्नलों को मिलाकर एक ही लाइन पर भेजना क्या कहलाता है?",
+   "options": [
+    "एन्क्रिप्शन",
+    "राउटिंग",
+    "बूटिंग",
+    "मल्टीप्लेक्सिंग"
+   ],
+   "explanation": "यह काम करने वाला उपकरण मल्टीप्लेक्सर (MUX) है।"
+  },
+  "pa": {
+   "stem": "ਕਈ ਸਿਗਨਲਾਂ ਨੂੰ ਮਿਲਾ ਕੇ ਇੱਕੋ ਲਾਈਨ ਉੱਤੇ ਭੇਜਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਐਨਕ੍ਰਿਪਸ਼ਨ",
+    "ਰਾਊਟਿੰਗ",
+    "ਬੂਟਿੰਗ",
+    "ਮਲਟੀਪਲੈਕਸਿੰਗ"
+   ],
+   "explanation": "ਇਹ ਕੰਮ ਕਰਨ ਵਾਲਾ ਯੰਤਰ ਮਲਟੀਪਲੈਕਸਰ (MUX) ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-075",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-008",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "A computer that asks a server for files or services is called a",
+   "options": [
+    "client",
+    "host",
+    "hub",
+    "gateway"
+   ],
+   "explanation": "A web browser on a phone also acts in this way."
+  },
+  "hi": {
+   "stem": "सर्वर से फाइल या सेवा माँगने वाला कंप्यूटर क्या कहलाता है?",
+   "options": [
+    "क्लाइंट",
+    "होस्ट",
+    "हब",
+    "गेटवे"
+   ],
+   "explanation": "फोन का वेब ब्राउजर भी इसी तरह काम करता है।"
+  },
+  "pa": {
+   "stem": "ਸਰਵਰ ਤੋਂ ਫ਼ਾਈਲ ਜਾਂ ਸੇਵਾ ਮੰਗਣ ਵਾਲਾ ਕੰਪਿਊਟਰ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਕਲਾਇੰਟ",
+    "ਹੋਸਟ",
+    "ਹੱਬ",
+    "ਗੇਟਵੇ"
+   ],
+   "explanation": "ਫ਼ੋਨ ਦਾ ਵੈੱਬ ਬ੍ਰਾਊਜ਼ਰ ਵੀ ਇਸੇ ਤਰ੍ਹਾਂ ਕੰਮ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-076",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which server stands between users and the Internet and can hide their IP address?",
+   "options": [
+    "Print server",
+    "Mail server",
+    "Proxy server",
+    "File server"
+   ],
+   "explanation": "It can also keep copies of web pages that are opened often."
+  },
+  "hi": {
+   "stem": "उपयोगकर्ता और इंटरनेट के बीच रहकर उसका IP पता छिपाने वाला सर्वर कौन-सा है?",
+   "options": [
+    "प्रिंट सर्वर",
+    "मेल सर्वर",
+    "प्रॉक्सी सर्वर",
+    "फाइल सर्वर"
+   ],
+   "explanation": "यह बार-बार खुलने वाले वेब पृष्ठों की प्रतियाँ भी रख सकता है।"
+  },
+  "pa": {
+   "stem": "ਵਰਤੋਂਕਾਰ ਅਤੇ ਇੰਟਰਨੈੱਟ ਦੇ ਵਿਚਕਾਰ ਰਹਿ ਕੇ ਉਸ ਦਾ IP ਪਤਾ ਲੁਕਾਉਣ ਵਾਲਾ ਸਰਵਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਪ੍ਰਿੰਟ ਸਰਵਰ",
+    "ਮੇਲ ਸਰਵਰ",
+    "ਪ੍ਰੌਕਸੀ ਸਰਵਰ",
+    "ਫ਼ਾਈਲ ਸਰਵਰ"
+   ],
+   "explanation": "ਇਹ ਵਾਰ-ਵਾਰ ਖੁੱਲ੍ਹਣ ਵਾਲੇ ਵੈੱਬ ਪੰਨਿਆਂ ਦੀਆਂ ਨਕਲਾਂ ਵੀ ਰੱਖ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-077",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which of these is an advantage of a client-server network over a peer-to-peer one?",
+   "options": [
+    "No need for any server",
+    "Lower cost for two computers",
+    "Central control of data and security",
+    "It works without any cable or signal"
+   ],
+   "explanation": "One administrator can manage users and backups from the server."
+  },
+  "hi": {
+   "stem": "पीयर-टू-पीयर की तुलना में क्लाइंट-सर्वर नेटवर्क का लाभ कौन-सा है?",
+   "options": [
+    "सर्वर की जरूरत नहीं",
+    "दो कंप्यूटरों के लिए कम खर्च",
+    "डाटा और सुरक्षा पर केंद्रीय नियंत्रण",
+    "बिना तार या सिग्नल के चलना"
+   ],
+   "explanation": "एक एडमिनिस्ट्रेटर सर्वर से ही उपयोगकर्ता और बैकअप सँभाल सकता है।"
+  },
+  "pa": {
+   "stem": "ਪੀਅਰ-ਟੂ-ਪੀਅਰ ਦੇ ਮੁਕਾਬਲੇ ਕਲਾਇੰਟ-ਸਰਵਰ ਨੈੱਟਵਰਕ ਦਾ ਲਾਭ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਸਰਵਰ ਦੀ ਲੋੜ ਨਹੀਂ",
+    "ਦੋ ਕੰਪਿਊਟਰਾਂ ਲਈ ਘੱਟ ਖ਼ਰਚ",
+    "ਡਾਟੇ ਅਤੇ ਸੁਰੱਖਿਆ ਉੱਤੇ ਕੇਂਦਰੀ ਕੰਟਰੋਲ",
+    "ਬਿਨਾਂ ਤਾਰ ਜਾਂ ਸਿਗਨਲ ਦੇ ਚੱਲਣਾ"
+   ],
+   "explanation": "ਇੱਕ ਐਡਮਿਨਿਸਟ੍ਰੇਟਰ ਸਰਵਰ ਤੋਂ ਹੀ ਵਰਤੋਂਕਾਰ ਅਤੇ ਬੈਕਅੱਪ ਸੰਭਾਲ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-078",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-009",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which is the lowest layer of the OSI model?",
+   "options": [
+    "Physical",
+    "Network",
+    "Session",
+    "Transport"
+   ],
+   "explanation": "It deals with cables and electrical signals."
+  },
+  "hi": {
+   "stem": "OSI मॉडल की सबसे निचली परत कौन-सी है?",
+   "options": [
+    "Physical",
+    "Network",
+    "Session",
+    "Transport"
+   ],
+   "explanation": "यह तारों और विद्युत सिग्नलों से संबंधित है।"
+  },
+  "pa": {
+   "stem": "OSI ਮਾਡਲ ਦੀ ਸਭ ਤੋਂ ਹੇਠਲੀ ਪਰਤ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "Physical",
+    "Network",
+    "Session",
+    "Transport"
+   ],
+   "explanation": "ਇਹ ਤਾਰਾਂ ਅਤੇ ਬਿਜਲਈ ਸਿਗਨਲਾਂ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-079",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-009",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The OSI model of networking was given by",
+   "options": [
+    "WHO",
+    "IMF",
+    "UNESCO",
+    "ISO"
+   ],
+   "explanation": "ISO is the International Organization for Standardization."
+  },
+  "hi": {
+   "stem": "नेटवर्किंग का OSI मॉडल किसने दिया?",
+   "options": [
+    "WHO",
+    "IMF",
+    "UNESCO",
+    "ISO"
+   ],
+   "explanation": "ISO अंतरराष्ट्रीय मानकीकरण संगठन है।"
+  },
+  "pa": {
+   "stem": "ਨੈੱਟਵਰਕਿੰਗ ਦਾ OSI ਮਾਡਲ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "WHO",
+    "IMF",
+    "UNESCO",
+    "ISO"
+   ],
+   "explanation": "ISO ਕੌਮਾਂਤਰੀ ਮਿਆਰੀਕਰਨ ਸੰਗਠਨ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-080",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "TCP and UDP work at which layer of the OSI model?",
+   "options": [
+    "Physical",
+    "Transport",
+    "Data Link",
+    "Presentation"
+   ],
+   "explanation": "This is the fourth layer from the bottom."
+  },
+  "hi": {
+   "stem": "TCP और UDP, OSI मॉडल की किस परत पर काम करते हैं?",
+   "options": [
+    "Physical",
+    "Transport",
+    "Data Link",
+    "Presentation"
+   ],
+   "explanation": "यह नीचे से चौथी परत है।"
+  },
+  "pa": {
+   "stem": "TCP ਅਤੇ UDP, OSI ਮਾਡਲ ਦੀ ਕਿਸ ਪਰਤ ਉੱਤੇ ਕੰਮ ਕਰਦੇ ਹਨ?",
+   "options": [
+    "Physical",
+    "Transport",
+    "Data Link",
+    "Presentation"
+   ],
+   "explanation": "ਇਹ ਹੇਠੋਂ ਚੌਥੀ ਪਰਤ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-081",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which OSI layer handles encryption and compression of data?",
+   "options": [
+    "Presentation",
+    "Network",
+    "Physical",
+    "Transport"
+   ],
+   "explanation": "It is the sixth layer from the bottom."
+  },
+  "hi": {
+   "stem": "डाटा का एन्क्रिप्शन और संपीडन OSI की कौन-सी परत सँभालती है?",
+   "options": [
+    "Presentation",
+    "Network",
+    "Physical",
+    "Transport"
+   ],
+   "explanation": "यह नीचे से छठी परत है।"
+  },
+  "pa": {
+   "stem": "ਡਾਟੇ ਦੀ ਐਨਕ੍ਰਿਪਸ਼ਨ ਅਤੇ ਕੰਪ੍ਰੈਸ਼ਨ OSI ਦੀ ਕਿਹੜੀ ਪਰਤ ਸੰਭਾਲਦੀ ਹੈ?",
+   "options": [
+    "Presentation",
+    "Network",
+    "Physical",
+    "Transport"
+   ],
+   "explanation": "ਇਹ ਹੇਠੋਂ ਛੇਵੀਂ ਪਰਤ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-082",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the unit of data at the Data Link layer of the OSI model called?",
+   "options": [
+    "Packet",
+    "Segment",
+    "Frame",
+    "Cell"
+   ],
+   "explanation": "Packet is the unit at the Network layer."
+  },
+  "hi": {
+   "stem": "OSI मॉडल की Data Link परत पर डाटा की इकाई क्या कहलाती है?",
+   "options": [
+    "पैकेट",
+    "सेगमेंट",
+    "फ्रेम",
+    "सेल"
+   ],
+   "explanation": "Network परत पर इकाई पैकेट होती है।"
+  },
+  "pa": {
+   "stem": "OSI ਮਾਡਲ ਦੀ Data Link ਪਰਤ ਉੱਤੇ ਡਾਟੇ ਦੀ ਇਕਾਈ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਪੈਕਟ",
+    "ਸੈਗਮੈਂਟ",
+    "ਫਰੇਮ",
+    "ਸੈੱਲ"
+   ],
+   "explanation": "Network ਪਰਤ ਉੱਤੇ ਇਕਾਈ ਪੈਕਟ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-083",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Bridges and switches mainly work at which layer of the OSI model?",
+   "options": [
+    "Physical",
+    "Data Link",
+    "Session",
+    "Application"
+   ],
+   "explanation": "Hubs and repeaters work at the Physical layer."
+  },
+  "hi": {
+   "stem": "ब्रिज और स्विच मुख्य रूप से OSI मॉडल की किस परत पर काम करते हैं?",
+   "options": [
+    "Physical",
+    "Data Link",
+    "Session",
+    "Application"
+   ],
+   "explanation": "हब और रिपीटर Physical परत पर काम करते हैं।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਿਜ ਅਤੇ ਸਵਿੱਚ ਮੁੱਖ ਤੌਰ ਉੱਤੇ OSI ਮਾਡਲ ਦੀ ਕਿਸ ਪਰਤ ਉੱਤੇ ਕੰਮ ਕਰਦੇ ਹਨ?",
+   "options": [
+    "Physical",
+    "Data Link",
+    "Session",
+    "Application"
+   ],
+   "explanation": "ਹੱਬ ਅਤੇ ਰਿਪੀਟਰ Physical ਪਰਤ ਉੱਤੇ ਕੰਮ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-084",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In the network settings of a computer, the ‘default gateway’ is usually the address of the",
+   "options": [
+    "printer",
+    "keyboard",
+    "monitor",
+    "router"
+   ],
+   "explanation": "Data meant for other networks goes out through it."
+  },
+  "hi": {
+   "stem": "कंप्यूटर की नेटवर्क सेटिंग में ‘डिफॉल्ट गेटवे’ सामान्यतः किसका पता होता है?",
+   "options": [
+    "प्रिंटर",
+    "कीबोर्ड",
+    "मॉनिटर",
+    "राउटर"
+   ],
+   "explanation": "दूसरे नेटवर्क का डाटा इसी से होकर बाहर जाता है।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਿਊਟਰ ਦੀ ਨੈੱਟਵਰਕ ਸੈਟਿੰਗ ਵਿੱਚ ‘ਡਿਫਾਲਟ ਗੇਟਵੇ’ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਸ ਦਾ ਪਤਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਪ੍ਰਿੰਟਰ",
+    "ਕੀ-ਬੋਰਡ",
+    "ਮਾਨੀਟਰ",
+    "ਰਾਊਟਰ"
+   ],
+   "explanation": "ਦੂਜੇ ਨੈੱਟਵਰਕਾਂ ਦਾ ਡਾਟਾ ਇਸੇ ਰਾਹੀਂ ਬਾਹਰ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-085",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-011",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The amount of data that a network line can carry in one second is its",
+   "options": [
+    "topology",
+    "resolution",
+    "latency",
+    "bandwidth"
+   ],
+   "explanation": "A line with more of it can download files faster."
+  },
+  "hi": {
+   "stem": "नेटवर्क लाइन एक सेकंड में जितना डाटा ले जा सकती है, उसे क्या कहते हैं?",
+   "options": [
+    "टोपोलॉजी",
+    "रिजोल्यूशन",
+    "लेटेंसी",
+    "बैंडविड्थ"
+   ],
+   "explanation": "यह अधिक हो तो फाइलें जल्दी डाउनलोड होती हैं।"
+  },
+  "pa": {
+   "stem": "ਨੈੱਟਵਰਕ ਲਾਈਨ ਇੱਕ ਸਕਿੰਟ ਵਿੱਚ ਜਿੰਨਾ ਡਾਟਾ ਲਿਜਾ ਸਕਦੀ ਹੈ, ਉਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਟੌਪੋਲੌਜੀ",
+    "ਰੈਜ਼ੋਲੂਸ਼ਨ",
+    "ਲੇਟੈਂਸੀ",
+    "ਬੈਂਡਵਿਡਥ"
+   ],
+   "explanation": "ਇਹ ਵੱਧ ਹੋਵੇ ਤਾਂ ਫ਼ਾਈਲਾਂ ਛੇਤੀ ਡਾਊਨਲੋਡ ਹੁੰਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-086",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-011",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The delay before data starts to arrive over a network is called",
+   "options": [
+    "bandwidth",
+    "latency",
+    "baud",
+    "parity"
+   ],
+   "explanation": "It is measured in milliseconds."
+  },
+  "hi": {
+   "stem": "नेटवर्क पर डाटा पहुँचना शुरू होने में लगी देरी क्या कहलाती है?",
+   "options": [
+    "बैंडविड्थ",
+    "लेटेंसी",
+    "बॉड",
+    "पैरिटी"
+   ],
+   "explanation": "इसे मिलीसेकंड में मापते हैं।"
+  },
+  "pa": {
+   "stem": "ਨੈੱਟਵਰਕ ਉੱਤੇ ਡਾਟਾ ਪਹੁੰਚਣਾ ਸ਼ੁਰੂ ਹੋਣ ਵਿੱਚ ਲੱਗੀ ਦੇਰੀ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਬੈਂਡਵਿਡਥ",
+    "ਲੇਟੈਂਸੀ",
+    "ਬੌਡ",
+    "ਪੈਰਿਟੀ"
+   ],
+   "explanation": "ਇਹ ਮਿਲੀਸਕਿੰਟਾਂ ਵਿੱਚ ਮਾਪੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-087",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-011",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "An ordinary telephone call over old landlines used which type of switching?",
+   "options": [
+    "Packet switching",
+    "Message switching",
+    "Circuit switching",
+    "Context switching"
+   ],
+   "explanation": "One line stayed reserved for the whole call."
+  },
+  "hi": {
+   "stem": "पुरानी लैंडलाइन पर होने वाली कॉल में किस प्रकार की स्विचिंग होती थी?",
+   "options": [
+    "पैकेट स्विचिंग",
+    "मैसेज स्विचिंग",
+    "सर्किट स्विचिंग",
+    "कॉन्टेक्स्ट स्विचिंग"
+   ],
+   "explanation": "पूरी कॉल के लिए एक लाइन आरक्षित रहती थी।"
+  },
+  "pa": {
+   "stem": "ਪੁਰਾਣੀ ਲੈਂਡਲਾਈਨ ਉੱਤੇ ਹੋਣ ਵਾਲੀ ਕਾਲ ਵਿੱਚ ਕਿਸ ਕਿਸਮ ਦੀ ਸਵਿਚਿੰਗ ਹੁੰਦੀ ਸੀ?",
+   "options": [
+    "ਪੈਕਟ ਸਵਿਚਿੰਗ",
+    "ਮੈਸੇਜ ਸਵਿਚਿੰਗ",
+    "ਸਰਕਟ ਸਵਿਚਿੰਗ",
+    "ਕੌਂਟੈਕਸਟ ਸਵਿਚਿੰਗ"
+   ],
+   "explanation": "ਪੂਰੀ ਕਾਲ ਲਈ ਇੱਕ ਲਾਈਨ ਰਾਖਵੀਂ ਰਹਿੰਦੀ ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-005-CUR-088",
+  "packageId": "COM-005",
+  "cpId": "COM-005-CP-002",
+  "qlId": "COM-005-QL-011",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In ‘5G’ mobile service, what does G stand for?",
+   "options": [
+    "Generation",
+    "Gigabyte",
+    "Global",
+    "Gateway"
+   ],
+   "explanation": "5G services were launched in India in October 2022."
+  },
+  "hi": {
+   "stem": "‘5G’ मोबाइल सेवा में G का अर्थ क्या है?",
+   "options": [
+    "जेनरेशन (पीढ़ी)",
+    "गीगाबाइट",
+    "ग्लोबल",
+    "गेटवे"
+   ],
+   "explanation": "भारत में 5G सेवा अक्टूबर 2022 में शुरू हुई।"
+  },
+  "pa": {
+   "stem": "‘5G’ ਮੋਬਾਈਲ ਸੇਵਾ ਵਿੱਚ G ਦਾ ਅਰਥ ਕੀ ਹੈ?",
+   "options": [
+    "ਜਨਰੇਸ਼ਨ (ਪੀੜ੍ਹੀ)",
+    "ਗੀਗਾਬਾਈਟ",
+    "ਗਲੋਬਲ",
+    "ਗੇਟਵੇ"
+   ],
+   "explanation": "ਭਾਰਤ ਵਿੱਚ 5G ਸੇਵਾ ਅਕਤੂਬਰ 2022 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ।"
+  }
+ },
+ {
   "id": "COM-006-CUR-001",
   "packageId": "COM-006",
   "cpId": "COM-006-CP-001",
@@ -15805,6 +17781,1944 @@
     "ਦਸਤਾਵੇਜ਼ ਕਿਸ ਨੇ ਭੇਜਿਆ ਅਤੇ ਉਹ ਬਦਲਿਆ ਨਹੀਂ ਗਿਆ"
    ],
    "explanation": "ਇਹ ਇੱਕ ਨਿੱਜੀ ਅਤੇ ਇੱਕ ਜਨਤਕ ਕੁੰਜੀ ਦੀ ਜੋੜੀ ਨਾਲ ਕੰਮ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-027",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Keeping data hidden from people who have no right to see it is called",
+   "options": [
+    "confidentiality",
+    "availability",
+    "redundancy",
+    "scalability"
+   ],
+   "explanation": "Encryption and passwords help to maintain it."
+  },
+  "hi": {
+   "stem": "जिन्हें डाटा देखने का अधिकार नहीं, उनसे उसे छिपाकर रखना क्या कहलाता है?",
+   "options": [
+    "गोपनीयता",
+    "उपलब्धता",
+    "पुनरावृत्ति",
+    "विस्तारशीलता"
+   ],
+   "explanation": "एन्क्रिप्शन और पासवर्ड इसे बनाए रखते हैं।"
+  },
+  "pa": {
+   "stem": "ਜਿਨ੍ਹਾਂ ਨੂੰ ਡਾਟਾ ਵੇਖਣ ਦਾ ਅਧਿਕਾਰ ਨਹੀਂ, ਉਨ੍ਹਾਂ ਤੋਂ ਉਸ ਨੂੰ ਲੁਕਾ ਕੇ ਰੱਖਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਗੁਪਤਤਾ",
+    "ਉਪਲਬਧਤਾ",
+    "ਦੁਹਰਾਓ",
+    "ਵਿਸਤਾਰ-ਯੋਗਤਾ"
+   ],
+   "explanation": "ਐਨਕ੍ਰਿਪਸ਼ਨ ਅਤੇ ਪਾਸਵਰਡ ਇਸ ਨੂੰ ਬਣਾਈ ਰੱਖਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-028",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In a DDoS attack, the flood of requests comes from",
+   "options": [
+    "the owner’s own computer",
+    "a single keyboard",
+    "many computers at once",
+    "the power supply"
+   ],
+   "explanation": "The first D stands for ‘distributed’."
+  },
+  "hi": {
+   "stem": "DDoS हमले में अनुरोधों की बाढ़ कहाँ से आती है?",
+   "options": [
+    "मालिक के अपने कंप्यूटर से",
+    "एक कीबोर्ड से",
+    "एक साथ कई कंप्यूटरों से",
+    "बिजली की आपूर्ति से"
+   ],
+   "explanation": "पहले D का अर्थ ‘डिस्ट्रिब्यूटेड’ है।"
+  },
+  "pa": {
+   "stem": "DDoS ਹਮਲੇ ਵਿੱਚ ਬੇਨਤੀਆਂ ਦਾ ਹੜ੍ਹ ਕਿੱਥੋਂ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਮਾਲਕ ਦੇ ਆਪਣੇ ਕੰਪਿਊਟਰ ਤੋਂ",
+    "ਇੱਕ ਕੀ-ਬੋਰਡ ਤੋਂ",
+    "ਇੱਕੋ ਸਮੇਂ ਕਈ ਕੰਪਿਊਟਰਾਂ ਤੋਂ",
+    "ਬਿਜਲੀ ਦੀ ਸਪਲਾਈ ਤੋਂ"
+   ],
+   "explanation": "ਪਹਿਲੇ D ਦਾ ਅਰਥ ‘ਡਿਸਟ੍ਰੀਬਿਊਟਡ’ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-029",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Secretly reading or changing messages while they travel between two people is called a",
+   "options": [
+    "brute-force attack",
+    "denial-of-service attack",
+    "man-in-the-middle attack",
+    "logic bomb"
+   ],
+   "explanation": "Open public Wi-Fi makes such an attack easier."
+  },
+  "hi": {
+   "stem": "दो लोगों के बीच जाते संदेशों को चुपके से पढ़ना या बदलना कौन-सा हमला है?",
+   "options": [
+    "ब्रूट-फोर्स हमला",
+    "डिनायल-ऑफ-सर्विस हमला",
+    "मैन-इन-द-मिडिल हमला",
+    "लॉजिक बम"
+   ],
+   "explanation": "खुले सार्वजनिक Wi-Fi पर ऐसा हमला आसान होता है।"
+  },
+  "pa": {
+   "stem": "ਦੋ ਲੋਕਾਂ ਵਿਚਕਾਰ ਜਾਂਦੇ ਸੁਨੇਹਿਆਂ ਨੂੰ ਚੋਰੀ-ਛਿਪੇ ਪੜ੍ਹਨਾ ਜਾਂ ਬਦਲਣਾ ਕਿਹੜਾ ਹਮਲਾ ਹੈ?",
+   "options": [
+    "ਬਰੂਟ-ਫੋਰਸ ਹਮਲਾ",
+    "ਡਿਨਾਇਲ-ਆਫ਼-ਸਰਵਿਸ ਹਮਲਾ",
+    "ਮੈਨ-ਇਨ-ਦ-ਮਿਡਲ ਹਮਲਾ",
+    "ਲੌਜਿਕ ਬੰਬ"
+   ],
+   "explanation": "ਖੁੱਲ੍ਹੇ ਜਨਤਕ Wi-Fi ਉੱਤੇ ਅਜਿਹਾ ਹਮਲਾ ਸੌਖਾ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-030",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Trying every possible password one after another is called a",
+   "options": [
+    "brute-force attack",
+    "phishing attack",
+    "spoofing attack",
+    "replay attack"
+   ],
+   "explanation": "A long password makes this attack very slow."
+  },
+  "hi": {
+   "stem": "एक के बाद एक हर संभव पासवर्ड आजमाना कौन-सा हमला कहलाता है?",
+   "options": [
+    "ब्रूट-फोर्स हमला",
+    "फिशिंग हमला",
+    "स्पूफिंग हमला",
+    "रिप्ले हमला"
+   ],
+   "explanation": "लंबा पासवर्ड इस हमले को बहुत धीमा कर देता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਤੋਂ ਬਾਅਦ ਇੱਕ ਹਰ ਸੰਭਵ ਪਾਸਵਰਡ ਅਜ਼ਮਾਉਣਾ ਕਿਹੜਾ ਹਮਲਾ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਬਰੂਟ-ਫੋਰਸ ਹਮਲਾ",
+    "ਫਿਸ਼ਿੰਗ ਹਮਲਾ",
+    "ਸਪੂਫਿੰਗ ਹਮਲਾ",
+    "ਰੀਪਲੇ ਹਮਲਾ"
+   ],
+   "explanation": "ਲੰਮਾ ਪਾਸਵਰਡ ਇਸ ਹਮਲੇ ਨੂੰ ਬਹੁਤ ਹੌਲੀ ਕਰ ਦਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-031",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A security fault that is attacked before its maker has a repair ready is called a",
+   "options": [
+    "firewall",
+    "false alarm",
+    "logic gate",
+    "zero-day vulnerability"
+   ],
+   "explanation": "The maker has had zero days to repair it."
+  },
+  "hi": {
+   "stem": "जिस सुरक्षा खामी पर निर्माता के सुधार से पहले ही हमला हो जाए, वह क्या कहलाती है?",
+   "options": [
+    "फायरवॉल",
+    "झूठी चेतावनी",
+    "लॉजिक गेट",
+    "जीरो-डे कमजोरी"
+   ],
+   "explanation": "निर्माता को सुधार के लिए एक दिन भी नहीं मिला होता।"
+  },
+  "pa": {
+   "stem": "ਜਿਸ ਸੁਰੱਖਿਆ ਖਾਮੀ ਉੱਤੇ ਨਿਰਮਾਤਾ ਦੇ ਸੁਧਾਰ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਹਮਲਾ ਹੋ ਜਾਵੇ, ਉਹ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਫਾਇਰਵਾਲ",
+    "ਝੂਠੀ ਚਿਤਾਵਨੀ",
+    "ਲੌਜਿਕ ਗੇਟ",
+    "ਜ਼ੀਰੋ-ਡੇ ਕਮਜ਼ੋਰੀ"
+   ],
+   "explanation": "ਨਿਰਮਾਤਾ ਨੂੰ ਸੁਧਾਰ ਲਈ ਇੱਕ ਦਿਨ ਵੀ ਨਹੀਂ ਮਿਲਿਆ ਹੁੰਦਾ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-032",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Typing database commands into a website’s form to reach its data is called",
+   "options": [
+    "data mining",
+    "SQL injection",
+    "defragmentation",
+    "normalisation"
+   ],
+   "explanation": "A website prevents it by checking what users type."
+  },
+  "hi": {
+   "stem": "वेबसाइट के फॉर्म में डाटाबेस कमांड डालकर उसके डाटा तक पहुँचना क्या कहलाता है?",
+   "options": [
+    "डाटा माइनिंग",
+    "SQL इंजेक्शन",
+    "डीफ्रैगमेंटेशन",
+    "नॉर्मलाइजेशन"
+   ],
+   "explanation": "उपयोगकर्ता के लिखे पाठ की जाँच करके वेबसाइट इसे रोकती है।"
+  },
+  "pa": {
+   "stem": "ਵੈੱਬਸਾਈਟ ਦੇ ਫ਼ਾਰਮ ਵਿੱਚ ਡਾਟਾਬੇਸ ਕਮਾਂਡਾਂ ਪਾ ਕੇ ਉਸ ਦੇ ਡਾਟੇ ਤੱਕ ਪਹੁੰਚਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਡਾਟਾ ਮਾਈਨਿੰਗ",
+    "SQL ਇੰਜੈਕਸ਼ਨ",
+    "ਡੀਫ੍ਰੈਗਮੈਂਟੇਸ਼ਨ",
+    "ਨਾਰਮਲਾਈਜ਼ੇਸ਼ਨ"
+   ],
+   "explanation": "ਵਰਤੋਂਕਾਰ ਦੀ ਲਿਖਤ ਦੀ ਜਾਂਚ ਕਰ ਕੇ ਵੈੱਬਸਾਈਟ ਇਸ ਨੂੰ ਰੋਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-033",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-002",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is the general name for all harmful software?",
+   "options": [
+    "Malware",
+    "Freeware",
+    "Firmware",
+    "Shareware"
+   ],
+   "explanation": "Viruses, worms and spyware are its types."
+  },
+  "hi": {
+   "stem": "हर प्रकार के हानिकारक सॉफ्टवेयर का सामान्य नाम क्या है?",
+   "options": [
+    "मैलवेयर",
+    "फ्रीवेयर",
+    "फर्मवेयर",
+    "शेयरवेयर"
+   ],
+   "explanation": "वायरस, वर्म और स्पाइवेयर इसके प्रकार हैं।"
+  },
+  "pa": {
+   "stem": "ਹਰ ਕਿਸਮ ਦੇ ਨੁਕਸਾਨਦੇਹ ਸਾਫ਼ਟਵੇਅਰ ਦਾ ਆਮ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "ਮਾਲਵੇਅਰ",
+    "ਫ੍ਰੀਵੇਅਰ",
+    "ਫਰਮਵੇਅਰ",
+    "ਸ਼ੇਅਰਵੇਅਰ"
+   ],
+   "explanation": "ਵਾਇਰਸ, ਵਰਮ ਅਤੇ ਸਪਾਈਵੇਅਰ ਇਸ ਦੀਆਂ ਕਿਸਮਾਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-034",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-002",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Software that secretly watches a user and sends the information to someone else is",
+   "options": [
+    "freeware",
+    "a device driver",
+    "spyware",
+    "a text editor"
+   ],
+   "explanation": "It may record websites, messages and passwords."
+  },
+  "hi": {
+   "stem": "उपयोगकर्ता पर चुपके से नजर रखकर जानकारी किसी और को भेजने वाला सॉफ्टवेयर क्या है?",
+   "options": [
+    "फ्रीवेयर",
+    "डिवाइस ड्राइवर",
+    "स्पाइवेयर",
+    "टेक्स्ट एडिटर"
+   ],
+   "explanation": "यह वेबसाइट, संदेश और पासवर्ड दर्ज कर सकता है।"
+  },
+  "pa": {
+   "stem": "ਵਰਤੋਂਕਾਰ ਉੱਤੇ ਚੋਰੀ-ਛਿਪੇ ਨਜ਼ਰ ਰੱਖ ਕੇ ਜਾਣਕਾਰੀ ਕਿਸੇ ਹੋਰ ਨੂੰ ਭੇਜਣ ਵਾਲਾ ਸਾਫ਼ਟਵੇਅਰ ਕੀ ਹੈ?",
+   "options": [
+    "ਫ੍ਰੀਵੇਅਰ",
+    "ਡਿਵਾਈਸ ਡਰਾਈਵਰ",
+    "ਸਪਾਈਵੇਅਰ",
+    "ਟੈਕਸਟ ਐਡੀਟਰ"
+   ],
+   "explanation": "ਇਹ ਵੈੱਬਸਾਈਟਾਂ, ਸੁਨੇਹੇ ਅਤੇ ਪਾਸਵਰਡ ਦਰਜ ਕਰ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-035",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-002",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Software that keeps showing unwanted advertisements is called",
+   "options": [
+    "firmware",
+    "adware",
+    "groupware",
+    "middleware"
+   ],
+   "explanation": "It often comes along with free programs."
+  },
+  "hi": {
+   "stem": "बार-बार अनचाहे विज्ञापन दिखाने वाला सॉफ्टवेयर क्या कहलाता है?",
+   "options": [
+    "फर्मवेयर",
+    "एडवेयर",
+    "ग्रुपवेयर",
+    "मिडलवेयर"
+   ],
+   "explanation": "यह अक्सर मुफ्त प्रोग्रामों के साथ आ जाता है।"
+  },
+  "pa": {
+   "stem": "ਵਾਰ-ਵਾਰ ਅਣਚਾਹੇ ਇਸ਼ਤਿਹਾਰ ਵਿਖਾਉਣ ਵਾਲਾ ਸਾਫ਼ਟਵੇਅਰ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਫਰਮਵੇਅਰ",
+    "ਐਡਵੇਅਰ",
+    "ਗਰੁੱਪਵੇਅਰ",
+    "ਮਿਡਲਵੇਅਰ"
+   ],
+   "explanation": "ਇਹ ਅਕਸਰ ਮੁਫ਼ਤ ਪ੍ਰੋਗਰਾਮਾਂ ਨਾਲ ਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-036",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A group of infected computers controlled secretly by one attacker is called a",
+   "options": [
+    "intranet",
+    "subnet",
+    "extranet",
+    "botnet"
+   ],
+   "explanation": "It is often used for sending spam and for DDoS attacks."
+  },
+  "hi": {
+   "stem": "एक हमलावर के गुप्त नियंत्रण में चल रहे संक्रमित कंप्यूटरों का समूह क्या कहलाता है?",
+   "options": [
+    "इंट्रानेट",
+    "सबनेट",
+    "एक्स्ट्रानेट",
+    "बॉटनेट"
+   ],
+   "explanation": "इसका उपयोग अक्सर स्पैम और DDoS हमलों में होता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਹਮਲਾਵਰ ਦੇ ਗੁਪਤ ਕੰਟਰੋਲ ਵਿੱਚ ਚੱਲ ਰਹੇ ਲਾਗ ਵਾਲੇ ਕੰਪਿਊਟਰਾਂ ਦਾ ਸਮੂਹ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਇੰਟਰਾਨੈੱਟ",
+    "ਸਬਨੈੱਟ",
+    "ਐਕਸਟਰਾਨੈੱਟ",
+    "ਬੌਟਨੈੱਟ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਵਰਤੋਂ ਅਕਸਰ ਸਪੈਮ ਅਤੇ DDoS ਹਮਲਿਆਂ ਵਿੱਚ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-037",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which malware hides deep in the system and gives an attacker full control?",
+   "options": [
+    "Cookie",
+    "Plug-in",
+    "Cache",
+    "Rootkit"
+   ],
+   "explanation": "It hides itself even from some antivirus programs."
+  },
+  "hi": {
+   "stem": "सिस्टम में गहराई से छिपकर हमलावर को पूरा नियंत्रण कौन-सा मैलवेयर देता है?",
+   "options": [
+    "कुकी",
+    "प्लग-इन",
+    "कैश",
+    "रूटकिट"
+   ],
+   "explanation": "यह कुछ एंटीवायरस प्रोग्रामों से भी छिपा रहता है।"
+  },
+  "pa": {
+   "stem": "ਸਿਸਟਮ ਵਿੱਚ ਡੂੰਘਾ ਲੁਕ ਕੇ ਹਮਲਾਵਰ ਨੂੰ ਪੂਰਾ ਕੰਟਰੋਲ ਕਿਹੜਾ ਮਾਲਵੇਅਰ ਦਿੰਦਾ ਹੈ?",
+   "options": [
+    "ਕੁਕੀ",
+    "ਪਲੱਗ-ਇਨ",
+    "ਕੈਸ਼",
+    "ਰੂਟਕਿੱਟ"
+   ],
+   "explanation": "ਇਹ ਕੁਝ ਐਂਟੀਵਾਇਰਸ ਪ੍ਰੋਗਰਾਮਾਂ ਤੋਂ ਵੀ ਲੁਕਿਆ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-038",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which virus spreads through Word and Excel files?",
+   "options": [
+    "Boot sector virus",
+    "Macro virus",
+    "Network worm",
+    "Adware"
+   ],
+   "explanation": "It runs when the commands stored in the document are allowed."
+  },
+  "hi": {
+   "stem": "Word और Excel की फाइलों से फैलने वाला वायरस कौन-सा है?",
+   "options": [
+    "बूट सेक्टर वायरस",
+    "मैक्रो वायरस",
+    "नेटवर्क वर्म",
+    "एडवेयर"
+   ],
+   "explanation": "दस्तावेज में रखे कमांड को अनुमति देने पर यह चलता है।"
+  },
+  "pa": {
+   "stem": "Word ਅਤੇ Excel ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਰਾਹੀਂ ਫੈਲਣ ਵਾਲਾ ਵਾਇਰਸ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਬੂਟ ਸੈਕਟਰ ਵਾਇਰਸ",
+    "ਮੈਕਰੋ ਵਾਇਰਸ",
+    "ਨੈੱਟਵਰਕ ਵਰਮ",
+    "ਐਡਵੇਅਰ"
+   ],
+   "explanation": "ਦਸਤਾਵੇਜ਼ ਵਿੱਚ ਰੱਖੀਆਂ ਕਮਾਂਡਾਂ ਨੂੰ ਇਜਾਜ਼ਤ ਦੇਣ ਉੱਤੇ ਇਹ ਚੱਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-039",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Harmful code that stays quiet until a set date or event is called a",
+   "options": [
+    "boot loader",
+    "patch",
+    "logic bomb",
+    "sandbox"
+   ],
+   "explanation": "One that waits for a date is also called a time bomb."
+  },
+  "hi": {
+   "stem": "तय तारीख या घटना तक चुप रहने वाला हानिकारक कोड क्या कहलाता है?",
+   "options": [
+    "बूट लोडर",
+    "पैच",
+    "लॉजिक बम",
+    "सैंडबॉक्स"
+   ],
+   "explanation": "तारीख की प्रतीक्षा करने वाले को टाइम बम भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਮਿਥੀ ਤਰੀਕ ਜਾਂ ਘਟਨਾ ਤੱਕ ਚੁੱਪ ਰਹਿਣ ਵਾਲਾ ਨੁਕਸਾਨਦੇਹ ਕੋਡ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਬੂਟ ਲੋਡਰ",
+    "ਪੈਚ",
+    "ਲੌਜਿਕ ਬੰਬ",
+    "ਸੈਂਡਬਾਕਸ"
+   ],
+   "explanation": "ਤਰੀਕ ਦੀ ਉਡੀਕ ਕਰਨ ਵਾਲੇ ਨੂੰ ਟਾਈਮ ਬੰਬ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-040",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "WannaCry, which hit computers in many countries in 2017, was a",
+   "options": [
+    "ransomware",
+    "search engine",
+    "web browser",
+    "firewall"
+   ],
+   "explanation": "It attacked Windows computers and asked for payment in Bitcoin."
+  },
+  "hi": {
+   "stem": "2017 में कई देशों के कंप्यूटरों को प्रभावित करने वाला WannaCry क्या था?",
+   "options": [
+    "रैनसमवेयर",
+    "सर्च इंजन",
+    "वेब ब्राउजर",
+    "फायरवॉल"
+   ],
+   "explanation": "इसने विंडोज कंप्यूटरों पर हमला करके बिटकॉइन में पैसे माँगे।"
+  },
+  "pa": {
+   "stem": "2017 ਵਿੱਚ ਕਈ ਦੇਸ਼ਾਂ ਦੇ ਕੰਪਿਊਟਰਾਂ ਉੱਤੇ ਅਸਰ ਪਾਉਣ ਵਾਲਾ WannaCry ਕੀ ਸੀ?",
+   "options": [
+    "ਰੈਨਸਮਵੇਅਰ",
+    "ਸਰਚ ਇੰਜਣ",
+    "ਵੈੱਬ ਬ੍ਰਾਊਜ਼ਰ",
+    "ਫਾਇਰਵਾਲ"
+   ],
+   "explanation": "ਇਸ ਨੇ ਵਿੰਡੋਜ਼ ਕੰਪਿਊਟਰਾਂ ਉੱਤੇ ਹਮਲਾ ਕਰ ਕੇ ਬਿਟਕੌਇਨ ਵਿੱਚ ਪੈਸੇ ਮੰਗੇ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-041",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which is regarded as the first virus for IBM personal computers, made in 1986?",
+   "options": [
+    "Melissa",
+    "Brain",
+    "Stuxnet",
+    "ILOVEYOU"
+   ],
+   "explanation": "It was made by two brothers in Pakistan and spread through floppy disks."
+  },
+  "hi": {
+   "stem": "1986 में बना कौन-सा वायरस IBM पर्सनल कंप्यूटर का पहला वायरस माना जाता है?",
+   "options": [
+    "Melissa",
+    "Brain",
+    "Stuxnet",
+    "ILOVEYOU"
+   ],
+   "explanation": "इसे पाकिस्तान के दो भाइयों ने बनाया और यह फ्लॉपी डिस्क से फैला।"
+  },
+  "pa": {
+   "stem": "1986 ਵਿੱਚ ਬਣਿਆ ਕਿਹੜਾ ਵਾਇਰਸ IBM ਪਰਸਨਲ ਕੰਪਿਊਟਰ ਦਾ ਪਹਿਲਾ ਵਾਇਰਸ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "Melissa",
+    "Brain",
+    "Stuxnet",
+    "ILOVEYOU"
+   ],
+   "explanation": "ਇਹ ਪਾਕਿਸਤਾਨ ਦੇ ਦੋ ਭਰਾਵਾਂ ਨੇ ਬਣਾਇਆ ਅਤੇ ਇਹ ਫਲੌਪੀ ਡਿਸਕ ਰਾਹੀਂ ਫੈਲਿਆ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-042",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Watching over someone’s shoulder to see his PIN is called",
+   "options": [
+    "spoofing",
+    "spamming",
+    "tunnelling",
+    "shoulder surfing"
+   ],
+   "explanation": "Covering the keypad with the hand prevents it."
+  },
+  "hi": {
+   "stem": "किसी के कंधे के पीछे से झाँककर उसका PIN देखना क्या कहलाता है?",
+   "options": [
+    "स्पूफिंग",
+    "स्पैमिंग",
+    "टनलिंग",
+    "शोल्डर सर्फिंग"
+   ],
+   "explanation": "कीपैड को हाथ से ढकने पर इससे बचाव होता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਦੇ ਮੋਢੇ ਪਿੱਛੋਂ ਝਾਕ ਕੇ ਉਸ ਦਾ PIN ਵੇਖਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਪੂਫਿੰਗ",
+    "ਸਪੈਮਿੰਗ",
+    "ਟਨਲਿੰਗ",
+    "ਸ਼ੋਲਡਰ ਸਰਫਿੰਗ"
+   ],
+   "explanation": "ਕੀਪੈਡ ਨੂੰ ਹੱਥ ਨਾਲ ਢਕਣ ਉੱਤੇ ਇਸ ਤੋਂ ਬਚਾਅ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-043",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "A fake SMS says ‘Your KYC has expired, click this link’. This fraud through SMS is called",
+   "options": [
+    "smishing",
+    "skimming",
+    "vishing",
+    "pharming"
+   ],
+   "explanation": "The word joins SMS and phishing."
+  },
+  "hi": {
+   "stem": "‘आपका KYC समाप्त हो गया है, इस लिंक पर क्लिक करें’ जैसे SMS से होने वाली ठगी क्या कहलाती है?",
+   "options": [
+    "स्मिशिंग",
+    "स्किमिंग",
+    "विशिंग",
+    "फार्मिंग"
+   ],
+   "explanation": "यह शब्द SMS और फिशिंग से मिलकर बना है।"
+  },
+  "pa": {
+   "stem": "‘ਤੁਹਾਡਾ KYC ਖ਼ਤਮ ਹੋ ਗਿਆ ਹੈ, ਇਸ ਲਿੰਕ ਉੱਤੇ ਕਲਿੱਕ ਕਰੋ’ ਵਰਗੇ SMS ਨਾਲ ਹੋਣ ਵਾਲੀ ਠੱਗੀ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਸਮਿਸ਼ਿੰਗ",
+    "ਸਕਿਮਿੰਗ",
+    "ਵਿਸ਼ਿੰਗ",
+    "ਫਾਰਮਿੰਗ"
+   ],
+   "explanation": "ਇਹ ਸ਼ਬਦ SMS ਅਤੇ ਫਿਸ਼ਿੰਗ ਤੋਂ ਮਿਲ ਕੇ ਬਣਿਆ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-044",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "A user types the correct bank address but is sent to a fake site. This is called",
+   "options": [
+    "skimming",
+    "spamming",
+    "pharming",
+    "zipping"
+   ],
+   "explanation": "It is done by changing DNS records or settings."
+  },
+  "hi": {
+   "stem": "उपयोगकर्ता बैंक का सही पता लिखता है, फिर भी नकली साइट खुलती है। यह क्या कहलाता है?",
+   "options": [
+    "स्किमिंग",
+    "स्पैमिंग",
+    "फार्मिंग",
+    "जिपिंग"
+   ],
+   "explanation": "यह DNS के अभिलेख या सेटिंग बदलकर किया जाता है।"
+  },
+  "pa": {
+   "stem": "ਵਰਤੋਂਕਾਰ ਬੈਂਕ ਦਾ ਸਹੀ ਪਤਾ ਲਿਖਦਾ ਹੈ, ਫਿਰ ਵੀ ਨਕਲੀ ਸਾਈਟ ਖੁੱਲ੍ਹਦੀ ਹੈ। ਇਹ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਕਿਮਿੰਗ",
+    "ਸਪੈਮਿੰਗ",
+    "ਫਾਰਮਿੰਗ",
+    "ਜ਼ਿਪਿੰਗ"
+   ],
+   "explanation": "ਇਹ DNS ਦੇ ਰਿਕਾਰਡ ਜਾਂ ਸੈਟਿੰਗ ਬਦਲ ਕੇ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-045",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Making a message seem to come from a trusted person or number is called",
+   "options": [
+    "hashing",
+    "zipping",
+    "spoofing",
+    "caching"
+   ],
+   "explanation": "A fake caller ID is a common example."
+  },
+  "hi": {
+   "stem": "संदेश को किसी भरोसेमंद व्यक्ति या नंबर से आया हुआ दिखाना क्या कहलाता है?",
+   "options": [
+    "हैशिंग",
+    "जिपिंग",
+    "स्पूफिंग",
+    "कैशिंग"
+   ],
+   "explanation": "नकली कॉलर आईडी इसका सामान्य उदाहरण है।"
+  },
+  "pa": {
+   "stem": "ਸੁਨੇਹੇ ਨੂੰ ਕਿਸੇ ਭਰੋਸੇਯੋਗ ਵਿਅਕਤੀ ਜਾਂ ਨੰਬਰ ਤੋਂ ਆਇਆ ਵਿਖਾਉਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਹੈਸ਼ਿੰਗ",
+    "ਜ਼ਿਪਿੰਗ",
+    "ਸਪੂਫਿੰਗ",
+    "ਕੈਸ਼ਿੰਗ"
+   ],
+   "explanation": "ਨਕਲੀ ਕਾਲਰ ਆਈ.ਡੀ. ਇਸ ਦੀ ਆਮ ਮਿਸਾਲ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-046",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "A phishing message written for one chosen person, using his name and job, is called",
+   "options": [
+    "spear phishing",
+    "pharming",
+    "vishing",
+    "dumpster diving"
+   ],
+   "explanation": "When the target is a top officer, it is called whaling."
+  },
+  "hi": {
+   "stem": "किसी एक चुने हुए व्यक्ति के नाम और पद का उपयोग करके भेजा गया फिशिंग संदेश क्या कहलाता है?",
+   "options": [
+    "स्पीयर फिशिंग",
+    "फार्मिंग",
+    "विशिंग",
+    "डंपस्टर डाइविंग"
+   ],
+   "explanation": "निशाना बड़ा अधिकारी हो तो इसे व्हेलिंग कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਇੱਕ ਚੁਣੇ ਹੋਏ ਵਿਅਕਤੀ ਦਾ ਨਾਂ ਅਤੇ ਅਹੁਦਾ ਵਰਤ ਕੇ ਭੇਜਿਆ ਫਿਸ਼ਿੰਗ ਸੁਨੇਹਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਪੀਅਰ ਫਿਸ਼ਿੰਗ",
+    "ਫਾਰਮਿੰਗ",
+    "ਵਿਸ਼ਿੰਗ",
+    "ਡੰਪਸਟਰ ਡਾਈਵਿੰਗ"
+   ],
+   "explanation": "ਨਿਸ਼ਾਨਾ ਵੱਡਾ ਅਧਿਕਾਰੀ ਹੋਵੇ ਤਾਂ ਇਸ ਨੂੰ ਵ੍ਹੇਲਿੰਗ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-047",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A caller on video claims to be the police, says you are under ‘digital arrest’ and asks for money. What is true?",
+   "options": [
+    "The fine must be paid at once",
+    "Only banks can order it",
+    "It is allowed at night only",
+    "Indian law has no such arrest"
+   ],
+   "explanation": "Such calls are fraud and should be reported on 1930."
+  },
+  "hi": {
+   "stem": "वीडियो कॉल पर पुलिस बनकर कोई कहता है कि आप ‘डिजिटल अरेस्ट’ में हैं और पैसे माँगता है। सही बात क्या है?",
+   "options": [
+    "जुर्माना तुरंत देना जरूरी है",
+    "इसका आदेश केवल बैंक देते हैं",
+    "यह केवल रात में हो सकती है",
+    "भारतीय कानून में ऐसी गिरफ्तारी नहीं है"
+   ],
+   "explanation": "ऐसी कॉल ठगी होती है। इसकी शिकायत 1930 पर करनी चाहिए।"
+  },
+  "pa": {
+   "stem": "ਵੀਡੀਓ ਕਾਲ ਉੱਤੇ ਪੁਲਿਸ ਬਣ ਕੇ ਕੋਈ ਕਹਿੰਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ‘ਡਿਜੀਟਲ ਅਰੈਸਟ’ ਵਿੱਚ ਹੋ ਅਤੇ ਪੈਸੇ ਮੰਗਦਾ ਹੈ। ਸਹੀ ਗੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "ਜੁਰਮਾਨਾ ਤੁਰੰਤ ਦੇਣਾ ਜ਼ਰੂਰੀ ਹੈ",
+    "ਇਸ ਦਾ ਹੁਕਮ ਸਿਰਫ਼ ਬੈਂਕ ਦਿੰਦੇ ਹਨ",
+    "ਇਹ ਸਿਰਫ਼ ਰਾਤ ਨੂੰ ਹੋ ਸਕਦੀ ਹੈ",
+    "ਭਾਰਤੀ ਕਾਨੂੰਨ ਵਿੱਚ ਅਜਿਹੀ ਗ੍ਰਿਫ਼ਤਾਰੀ ਨਹੀਂ ਹੈ"
+   ],
+   "explanation": "ਅਜਿਹੀ ਕਾਲ ਠੱਗੀ ਹੁੰਦੀ ਹੈ। ਇਸ ਦੀ ਸ਼ਿਕਾਇਤ 1930 ਉੱਤੇ ਕਰਨੀ ਚਾਹੀਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-048",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which program keeps all of a user’s passwords locked behind one master password?",
+   "options": [
+    "Task Manager",
+    "Password manager",
+    "File Manager",
+    "Device Manager"
+   ],
+   "explanation": "It can also make a strong new password for each website."
+  },
+  "hi": {
+   "stem": "कौन-सा प्रोग्राम सभी पासवर्डों को एक मास्टर पासवर्ड से सुरक्षित रखता है?",
+   "options": [
+    "टास्क मैनेजर",
+    "पासवर्ड मैनेजर",
+    "फाइल मैनेजर",
+    "डिवाइस मैनेजर"
+   ],
+   "explanation": "यह हर वेबसाइट के लिए नया मजबूत पासवर्ड भी बना सकता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਪ੍ਰੋਗਰਾਮ ਸਾਰੇ ਪਾਸਵਰਡਾਂ ਨੂੰ ਇੱਕ ਮਾਸਟਰ ਪਾਸਵਰਡ ਨਾਲ ਸੁਰੱਖਿਅਤ ਰੱਖਦਾ ਹੈ?",
+   "options": [
+    "ਟਾਸਕ ਮੈਨੇਜਰ",
+    "ਪਾਸਵਰਡ ਮੈਨੇਜਰ",
+    "ਫ਼ਾਈਲ ਮੈਨੇਜਰ",
+    "ਡਿਵਾਈਸ ਮੈਨੇਜਰ"
+   ],
+   "explanation": "ਇਹ ਹਰ ਵੈੱਬਸਾਈਟ ਲਈ ਨਵਾਂ ਮਜ਼ਬੂਤ ਪਾਸਵਰਡ ਵੀ ਬਣਾ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-049",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Unlocking a phone with a fingerprint or face is an example of",
+   "options": [
+    "biometric security",
+    "encryption",
+    "data backup",
+    "networking"
+   ],
+   "explanation": "The iris of the eye is also used in this way."
+  },
+  "hi": {
+   "stem": "अँगुली की छाप या चेहरे से फोन खोलना किसका उदाहरण है?",
+   "options": [
+    "बायोमेट्रिक सुरक्षा",
+    "एन्क्रिप्शन",
+    "डाटा बैकअप",
+    "नेटवर्किंग"
+   ],
+   "explanation": "आँख की पुतली का उपयोग भी इसी तरह होता है।"
+  },
+  "pa": {
+   "stem": "ਉਂਗਲ ਦੀ ਛਾਪ ਜਾਂ ਚਿਹਰੇ ਨਾਲ ਫ਼ੋਨ ਖੋਲ੍ਹਣਾ ਕਿਸ ਦੀ ਮਿਸਾਲ ਹੈ?",
+   "options": [
+    "ਬਾਇਓਮੈਟ੍ਰਿਕ ਸੁਰੱਖਿਆ",
+    "ਐਨਕ੍ਰਿਪਸ਼ਨ",
+    "ਡਾਟਾ ਬੈਕਅੱਪ",
+    "ਨੈੱਟਵਰਕਿੰਗ"
+   ],
+   "explanation": "ਅੱਖ ਦੀ ਪੁਤਲੀ ਦੀ ਵਰਤੋਂ ਵੀ ਇਸੇ ਤਰ੍ਹਾਂ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-050",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Checking who a user is and then deciding what he may do are called, in order,",
+   "options": [
+    "authorization and auditing",
+    "encryption and decryption",
+    "authentication and authorization",
+    "backup and recovery"
+   ],
+   "explanation": "A login proves the identity. Permissions come after it."
+  },
+  "hi": {
+   "stem": "उपयोगकर्ता की पहचान जाँचना और फिर तय करना कि वह क्या कर सकता है, क्रम से क्या कहलाते हैं?",
+   "options": [
+    "ऑथराइजेशन और ऑडिटिंग",
+    "एन्क्रिप्शन और डिक्रिप्शन",
+    "ऑथेंटिकेशन और ऑथराइजेशन",
+    "बैकअप और रिकवरी"
+   ],
+   "explanation": "लॉग-इन से पहचान सिद्ध होती है। अनुमतियाँ उसके बाद आती हैं।"
+  },
+  "pa": {
+   "stem": "ਵਰਤੋਂਕਾਰ ਦੀ ਪਛਾਣ ਜਾਂਚਣਾ ਅਤੇ ਫਿਰ ਤੈਅ ਕਰਨਾ ਕਿ ਉਹ ਕੀ ਕਰ ਸਕਦਾ ਹੈ, ਤਰਤੀਬ ਨਾਲ ਕੀ ਕਹਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਔਥੋਰਾਈਜ਼ੇਸ਼ਨ ਅਤੇ ਆਡਿਟਿੰਗ",
+    "ਐਨਕ੍ਰਿਪਸ਼ਨ ਅਤੇ ਡੀਕ੍ਰਿਪਸ਼ਨ",
+    "ਔਥੈਂਟੀਕੇਸ਼ਨ ਅਤੇ ਔਥੋਰਾਈਜ਼ੇਸ਼ਨ",
+    "ਬੈਕਅੱਪ ਅਤੇ ਰਿਕਵਰੀ"
+   ],
+   "explanation": "ਲੌਗ-ਇਨ ਨਾਲ ਪਛਾਣ ਸਾਬਤ ਹੁੰਦੀ ਹੈ। ਇਜਾਜ਼ਤਾਂ ਉਸ ਤੋਂ ਬਾਅਦ ਆਉਂਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-051",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which pair is a true example of two-factor authentication?",
+   "options": [
+    "Two different passwords",
+    "ATM card and PIN",
+    "PIN and password",
+    "User name and e-mail address"
+   ],
+   "explanation": "The card is something you have and the PIN is something you know."
+  },
+  "hi": {
+   "stem": "दो-चरणीय (टू-फैक्टर) ऑथेंटिकेशन का सही उदाहरण कौन-सा जोड़ा है?",
+   "options": [
+    "दो अलग पासवर्ड",
+    "ATM कार्ड और PIN",
+    "PIN और पासवर्ड",
+    "यूजर नेम और ई-मेल पता"
+   ],
+   "explanation": "कार्ड आपके पास की वस्तु है और PIN आपको याद रहता है।"
+  },
+  "pa": {
+   "stem": "ਟੂ-ਫੈਕਟਰ ਔਥੈਂਟੀਕੇਸ਼ਨ ਦੀ ਸਹੀ ਮਿਸਾਲ ਕਿਹੜਾ ਜੋੜਾ ਹੈ?",
+   "options": [
+    "ਦੋ ਵੱਖਰੇ ਪਾਸਵਰਡ",
+    "ATM ਕਾਰਡ ਅਤੇ PIN",
+    "PIN ਅਤੇ ਪਾਸਵਰਡ",
+    "ਯੂਜ਼ਰ ਨੇਮ ਅਤੇ ਈ-ਮੇਲ ਪਤਾ"
+   ],
+   "explanation": "ਕਾਰਡ ਤੁਹਾਡੇ ਕੋਲ ਦੀ ਚੀਜ਼ ਹੈ ਅਤੇ PIN ਤੁਹਾਨੂੰ ਯਾਦ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-052",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-005",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The main work of antivirus software is to",
+   "options": [
+    "increase the RAM",
+    "speed up the Internet",
+    "print documents",
+    "find and remove harmful programs"
+   ],
+   "explanation": "It must be updated regularly to know new viruses."
+  },
+  "hi": {
+   "stem": "एंटीवायरस सॉफ्टवेयर का मुख्य काम क्या है?",
+   "options": [
+    "RAM बढ़ाना",
+    "इंटरनेट तेज करना",
+    "दस्तावेज छापना",
+    "हानिकारक प्रोग्राम ढूँढ़कर हटाना"
+   ],
+   "explanation": "नए वायरस पहचानने के लिए इसे नियमित रूप से अपडेट करना पड़ता है।"
+  },
+  "pa": {
+   "stem": "ਐਂਟੀਵਾਇਰਸ ਸਾਫ਼ਟਵੇਅਰ ਦਾ ਮੁੱਖ ਕੰਮ ਕੀ ਹੈ?",
+   "options": [
+    "RAM ਵਧਾਉਣਾ",
+    "ਇੰਟਰਨੈੱਟ ਤੇਜ਼ ਕਰਨਾ",
+    "ਦਸਤਾਵੇਜ਼ ਛਾਪਣਾ",
+    "ਨੁਕਸਾਨਦੇਹ ਪ੍ਰੋਗਰਾਮ ਲੱਭ ਕੇ ਹਟਾਉਣਾ"
+   ],
+   "explanation": "ਨਵੇਂ ਵਾਇਰਸ ਪਛਾਣਨ ਲਈ ਇਸ ਨੂੰ ਨਿਯਮਿਤ ਤੌਰ ਉੱਤੇ ਅੱਪਡੇਟ ਕਰਨਾ ਪੈਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-053",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "When an antivirus puts a suspicious file in ‘quarantine’, the file is",
+   "options": [
+    "sent to the police",
+    "copied to all folders",
+    "printed and then deleted",
+    "kept apart so that it cannot run"
+   ],
+   "explanation": "The user can later delete it or bring it back."
+  },
+  "hi": {
+   "stem": "एंटीवायरस संदिग्ध फाइल को ‘क्वारंटीन’ में डाले, तो फाइल का क्या होता है?",
+   "options": [
+    "उसे पुलिस को भेजा जाता है",
+    "उसकी हर फोल्डर में प्रति बनती है",
+    "उसे छापकर हटाया जाता है",
+    "उसे अलग रखा जाता है ताकि वह चल न सके"
+   ],
+   "explanation": "उपयोगकर्ता बाद में उसे हटा या वापस ला सकता है।"
+  },
+  "pa": {
+   "stem": "ਐਂਟੀਵਾਇਰਸ ਸ਼ੱਕੀ ਫ਼ਾਈਲ ਨੂੰ ‘ਕੁਆਰੰਟੀਨ’ ਵਿੱਚ ਪਾਵੇ, ਤਾਂ ਫ਼ਾਈਲ ਦਾ ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਉਸ ਨੂੰ ਪੁਲਿਸ ਕੋਲ ਭੇਜਿਆ ਜਾਂਦਾ ਹੈ",
+    "ਹਰ ਫੋਲਡਰ ਵਿੱਚ ਉਸ ਦੀ ਨਕਲ ਬਣਦੀ ਹੈ",
+    "ਉਸ ਨੂੰ ਛਾਪ ਕੇ ਹਟਾਇਆ ਜਾਂਦਾ ਹੈ",
+    "ਉਸ ਨੂੰ ਵੱਖਰਾ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ ਤਾਂ ਜੋ ਉਹ ਚੱਲ ਨਾ ਸਕੇ"
+   ],
+   "explanation": "ਵਰਤੋਂਕਾਰ ਬਾਅਦ ਵਿੱਚ ਉਸ ਨੂੰ ਹਟਾ ਜਾਂ ਵਾਪਸ ਲਿਆ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-054",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which antivirus is built into Windows 10 and Windows 11?",
+   "options": [
+    "Quick Heal",
+    "Microsoft Defender",
+    "Kaspersky",
+    "McAfee"
+   ],
+   "explanation": "Quick Heal is an Indian company with its head office in Pune."
+  },
+  "hi": {
+   "stem": "Windows 10 और Windows 11 में पहले से कौन-सा एंटीवायरस होता है?",
+   "options": [
+    "Quick Heal",
+    "Microsoft Defender",
+    "Kaspersky",
+    "McAfee"
+   ],
+   "explanation": "Quick Heal पुणे की भारतीय कंपनी है।"
+  },
+  "pa": {
+   "stem": "Windows 10 ਅਤੇ Windows 11 ਵਿੱਚ ਪਹਿਲਾਂ ਤੋਂ ਕਿਹੜਾ ਐਂਟੀਵਾਇਰਸ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "Quick Heal",
+    "Microsoft Defender",
+    "Kaspersky",
+    "McAfee"
+   ],
+   "explanation": "Quick Heal ਪੁਣੇ ਦੀ ਭਾਰਤੀ ਕੰਪਨੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-055",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "A system that watches a network and warns of an attack is called an",
+   "options": [
+    "ISP",
+    "IDE",
+    "IDS",
+    "IRC"
+   ],
+   "explanation": "IDS stands for Intrusion Detection System."
+  },
+  "hi": {
+   "stem": "नेटवर्क पर नजर रखकर हमले की चेतावनी देने वाली प्रणाली क्या कहलाती है?",
+   "options": [
+    "ISP",
+    "IDE",
+    "IDS",
+    "IRC"
+   ],
+   "explanation": "IDS का पूरा नाम इंट्रूजन डिटेक्शन सिस्टम है।"
+  },
+  "pa": {
+   "stem": "ਨੈੱਟਵਰਕ ਉੱਤੇ ਨਜ਼ਰ ਰੱਖ ਕੇ ਹਮਲੇ ਦੀ ਚਿਤਾਵਨੀ ਦੇਣ ਵਾਲਾ ਪ੍ਰਬੰਧ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ISP",
+    "IDE",
+    "IDS",
+    "IRC"
+   ],
+   "explanation": "IDS ਦਾ ਪੂਰਾ ਨਾਂ ਇੰਟਰੂਜ਼ਨ ਡਿਟੈਕਸ਼ਨ ਸਿਸਟਮ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-056",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-006",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With whom may a bank customer share the OTP and PIN?",
+   "options": [
+    "No one",
+    "Bank manager",
+    "Helpline officer",
+    "Family friend"
+   ],
+   "explanation": "A bank never asks for them on a call."
+  },
+  "hi": {
+   "stem": "बैंक ग्राहक अपना OTP और PIN किसे बता सकता है?",
+   "options": [
+    "किसी को नहीं",
+    "बैंक मैनेजर को",
+    "हेल्पलाइन अधिकारी को",
+    "पारिवारिक मित्र को"
+   ],
+   "explanation": "बैंक इन्हें कॉल पर कभी नहीं पूछता।"
+  },
+  "pa": {
+   "stem": "ਬੈਂਕ ਦਾ ਗਾਹਕ ਆਪਣਾ OTP ਅਤੇ PIN ਕਿਸ ਨੂੰ ਦੱਸ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "ਕਿਸੇ ਨੂੰ ਨਹੀਂ",
+    "ਬੈਂਕ ਮੈਨੇਜਰ ਨੂੰ",
+    "ਹੈਲਪਲਾਈਨ ਅਧਿਕਾਰੀ ਨੂੰ",
+    "ਪਰਿਵਾਰਕ ਮਿੱਤਰ ਨੂੰ"
+   ],
+   "explanation": "ਬੈਂਕ ਇਹ ਕਾਲ ਉੱਤੇ ਕਦੇ ਨਹੀਂ ਪੁੱਛਦਾ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-057",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-006",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which sign in a web address shows that the connection is encrypted?",
+   "options": [
+    "http://",
+    "https://",
+    "www.",
+    ".html"
+   ],
+   "explanation": "It does not prove that the seller or site is honest."
+  },
+  "hi": {
+   "stem": "वेब पते का कौन-सा चिह्न बताता है कि संपर्क एन्क्रिप्टेड है?",
+   "options": [
+    "http://",
+    "https://",
+    "www.",
+    ".html"
+   ],
+   "explanation": "इससे यह सिद्ध नहीं होता कि विक्रेता या साइट ईमानदार है।"
+  },
+  "pa": {
+   "stem": "ਵੈੱਬ ਪਤੇ ਦਾ ਕਿਹੜਾ ਚਿੰਨ੍ਹ ਦੱਸਦਾ ਹੈ ਕਿ ਸੰਪਰਕ ਐਨਕ੍ਰਿਪਟਡ ਹੈ?",
+   "options": [
+    "http://",
+    "https://",
+    "www.",
+    ".html"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਇਹ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ ਕਿ ਵੇਚਣ ਵਾਲਾ ਜਾਂ ਸਾਈਟ ਇਮਾਨਦਾਰ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-058",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "To receive money through UPI, a person must",
+   "options": [
+    "enter the UPI PIN",
+    "share the OTP",
+    "scan the sender’s card",
+    "not enter the UPI PIN at all"
+   ],
+   "explanation": "The PIN is needed only to pay or to check the balance."
+  },
+  "hi": {
+   "stem": "UPI से पैसे पाने के लिए क्या करना होता है?",
+   "options": [
+    "UPI PIN डालना होता है",
+    "OTP बताना होता है",
+    "भेजने वाले का कार्ड स्कैन करना होता है",
+    "UPI PIN डालना ही नहीं होता"
+   ],
+   "explanation": "PIN केवल भुगतान करने या बैलेंस देखने के लिए चाहिए।"
+  },
+  "pa": {
+   "stem": "UPI ਰਾਹੀਂ ਪੈਸੇ ਲੈਣ ਲਈ ਕੀ ਕਰਨਾ ਪੈਂਦਾ ਹੈ?",
+   "options": [
+    "UPI PIN ਪਾਉਣਾ ਪੈਂਦਾ ਹੈ",
+    "OTP ਦੱਸਣਾ ਪੈਂਦਾ ਹੈ",
+    "ਭੇਜਣ ਵਾਲੇ ਦਾ ਕਾਰਡ ਸਕੈਨ ਕਰਨਾ ਪੈਂਦਾ ਹੈ",
+    "UPI PIN ਪਾਉਣਾ ਹੀ ਨਹੀਂ ਪੈਂਦਾ"
+   ],
+   "explanation": "PIN ਸਿਰਫ਼ ਭੁਗਤਾਨ ਕਰਨ ਜਾਂ ਬਕਾਇਆ ਵੇਖਣ ਲਈ ਚਾਹੀਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-059",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Why should a screen-sharing app not be installed when an unknown caller asks for it?",
+   "options": [
+    "The caller can see the OTP and passwords",
+    "It lowers the phone volume",
+    "It deletes all contacts",
+    "It stops incoming calls"
+   ],
+   "explanation": "Many bank frauds are done in this way."
+  },
+  "hi": {
+   "stem": "अनजान कॉलर के कहने पर स्क्रीन शेयरिंग ऐप क्यों नहीं डालना चाहिए?",
+   "options": [
+    "वह OTP और पासवर्ड देख सकता है",
+    "फोन की आवाज घट जाती है",
+    "सभी संपर्क मिट जाते हैं",
+    "कॉल आना बंद हो जाती है"
+   ],
+   "explanation": "बैंक की कई ठगियाँ इसी तरह होती हैं।"
+  },
+  "pa": {
+   "stem": "ਅਣਜਾਣ ਕਾਲਰ ਦੇ ਕਹਿਣ ਉੱਤੇ ਸਕਰੀਨ ਸ਼ੇਅਰਿੰਗ ਐਪ ਕਿਉਂ ਨਹੀਂ ਪਾਉਣੀ ਚਾਹੀਦੀ?",
+   "options": [
+    "ਉਹ OTP ਅਤੇ ਪਾਸਵਰਡ ਵੇਖ ਸਕਦਾ ਹੈ",
+    "ਫ਼ੋਨ ਦੀ ਆਵਾਜ਼ ਘਟ ਜਾਂਦੀ ਹੈ",
+    "ਸਾਰੇ ਸੰਪਰਕ ਮਿਟ ਜਾਂਦੇ ਹਨ",
+    "ਕਾਲਾਂ ਆਉਣੀਆਂ ਬੰਦ ਹੋ ਜਾਂਦੀਆਂ ਹਨ"
+   ],
+   "explanation": "ਬੈਂਕ ਦੀਆਂ ਕਈ ਠੱਗੀਆਂ ਇਸੇ ਤਰ੍ਹਾਂ ਹੁੰਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-060",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Stealing phone data through a public USB charging point is called",
+   "options": [
+    "skimming",
+    "phreaking",
+    "juice jacking",
+    "tailgating"
+   ],
+   "explanation": "Using one’s own charger in a wall socket avoids it."
+  },
+  "hi": {
+   "stem": "सार्वजनिक USB चार्जिंग पॉइंट से फोन का डाटा चुराना क्या कहलाता है?",
+   "options": [
+    "स्किमिंग",
+    "फ्रीकिंग",
+    "जूस जैकिंग",
+    "टेलगेटिंग"
+   ],
+   "explanation": "दीवार के सॉकेट में अपना चार्जर लगाने से इससे बचाव होता है।"
+  },
+  "pa": {
+   "stem": "ਜਨਤਕ USB ਚਾਰਜਿੰਗ ਪੁਆਇੰਟ ਰਾਹੀਂ ਫ਼ੋਨ ਦਾ ਡਾਟਾ ਚੋਰੀ ਕਰਨਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਕਿਮਿੰਗ",
+    "ਫ੍ਰੀਕਿੰਗ",
+    "ਜੂਸ ਜੈਕਿੰਗ",
+    "ਟੇਲਗੇਟਿੰਗ"
+   ],
+   "explanation": "ਕੰਧ ਦੇ ਸਾਕਟ ਵਿੱਚ ਆਪਣਾ ਚਾਰਜਰ ਲਾਉਣ ਨਾਲ ਇਸ ਤੋਂ ਬਚਾਅ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-061",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-007",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Changing coded data back into readable form is called",
+   "options": [
+    "encryption",
+    "compression",
+    "decryption",
+    "formatting"
+   ],
+   "explanation": "It needs the correct key."
+  },
+  "hi": {
+   "stem": "कूटबद्ध डाटा को फिर से पढ़ने योग्य बनाना क्या कहलाता है?",
+   "options": [
+    "एन्क्रिप्शन",
+    "कंप्रेशन",
+    "डिक्रिप्शन",
+    "फॉर्मेटिंग"
+   ],
+   "explanation": "इसके लिए सही कुंजी चाहिए।"
+  },
+  "pa": {
+   "stem": "ਕੋਡ ਵਿੱਚ ਬਦਲੇ ਡਾਟੇ ਨੂੰ ਮੁੜ ਪੜ੍ਹਨਯੋਗ ਬਣਾਉਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਐਨਕ੍ਰਿਪਸ਼ਨ",
+    "ਕੰਪ੍ਰੈਸ਼ਨ",
+    "ਡੀਕ੍ਰਿਪਸ਼ਨ",
+    "ਫਾਰਮੈਟਿੰਗ"
+   ],
+   "explanation": "ਇਸ ਲਈ ਸਹੀ ਕੁੰਜੀ ਚਾਹੀਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-062",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-007",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The science of writing and solving secret codes is called",
+   "options": [
+    "cryptography",
+    "cartography",
+    "calligraphy",
+    "topography"
+   ],
+   "explanation": "Cartography is the making of maps."
+  },
+  "hi": {
+   "stem": "गुप्त कोड लिखने और हल करने का विज्ञान क्या कहलाता है?",
+   "options": [
+    "क्रिप्टोग्राफी",
+    "कार्टोग्राफी",
+    "कैलीग्राफी",
+    "टोपोग्राफी"
+   ],
+   "explanation": "कार्टोग्राफी का अर्थ नक्शे बनाना है।"
+  },
+  "pa": {
+   "stem": "ਗੁਪਤ ਕੋਡ ਲਿਖਣ ਅਤੇ ਹੱਲ ਕਰਨ ਦਾ ਵਿਗਿਆਨ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਕ੍ਰਿਪਟੋਗ੍ਰਾਫ਼ੀ",
+    "ਕਾਰਟੋਗ੍ਰਾਫ਼ੀ",
+    "ਕੈਲੀਗ੍ਰਾਫ਼ੀ",
+    "ਟੌਪੋਗ੍ਰਾਫ਼ੀ"
+   ],
+   "explanation": "ਕਾਰਟੋਗ੍ਰਾਫ਼ੀ ਦਾ ਅਰਥ ਨਕਸ਼ੇ ਬਣਾਉਣਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-063",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In asymmetric encryption, how many keys does each user have?",
+   "options": [
+    "One",
+    "Three",
+    "Four",
+    "Two"
+   ],
+   "explanation": "They are a public key and a private key."
+  },
+  "hi": {
+   "stem": "असममित (Asymmetric) एन्क्रिप्शन में हर उपयोगकर्ता की कितनी कुंजियाँ होती हैं?",
+   "options": [
+    "एक",
+    "तीन",
+    "चार",
+    "दो"
+   ],
+   "explanation": "ये पब्लिक की और प्राइवेट की हैं।"
+  },
+  "pa": {
+   "stem": "ਅਸਮਮਿਤ (Asymmetric) ਐਨਕ੍ਰਿਪਸ਼ਨ ਵਿੱਚ ਹਰ ਵਰਤੋਂਕਾਰ ਦੀਆਂ ਕਿੰਨੀਆਂ ਕੁੰਜੀਆਂ ਹੁੰਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਇੱਕ",
+    "ਤਿੰਨ",
+    "ਚਾਰ",
+    "ਦੋ"
+   ],
+   "explanation": "ਇਹ ਪਬਲਿਕ ਕੀ ਅਤੇ ਪ੍ਰਾਈਵੇਟ ਕੀ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-064",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Asha wants to send Balwinder a secret message using public-key encryption. With which key should she encrypt it?",
+   "options": [
+    "Balwinder’s private key",
+    "Balwinder’s public key",
+    "Asha’s public key",
+    "Asha’s private key"
+   ],
+   "explanation": "Only Balwinder’s private key can then open it."
+  },
+  "hi": {
+   "stem": "आशा को पब्लिक-की एन्क्रिप्शन से बलविंदर को गुप्त संदेश भेजना है। वह किस कुंजी से एन्क्रिप्ट करे?",
+   "options": [
+    "बलविंदर की प्राइवेट की से",
+    "बलविंदर की पब्लिक की से",
+    "आशा की पब्लिक की से",
+    "आशा की प्राइवेट की से"
+   ],
+   "explanation": "फिर इसे केवल बलविंदर की प्राइवेट की ही खोल सकती है।"
+  },
+  "pa": {
+   "stem": "ਆਸ਼ਾ ਨੇ ਪਬਲਿਕ-ਕੀ ਐਨਕ੍ਰਿਪਸ਼ਨ ਨਾਲ ਬਲਵਿੰਦਰ ਨੂੰ ਗੁਪਤ ਸੁਨੇਹਾ ਭੇਜਣਾ ਹੈ। ਉਹ ਕਿਸ ਕੁੰਜੀ ਨਾਲ ਐਨਕ੍ਰਿਪਟ ਕਰੇ?",
+   "options": [
+    "ਬਲਵਿੰਦਰ ਦੀ ਪ੍ਰਾਈਵੇਟ ਕੀ ਨਾਲ",
+    "ਬਲਵਿੰਦਰ ਦੀ ਪਬਲਿਕ ਕੀ ਨਾਲ",
+    "ਆਸ਼ਾ ਦੀ ਪਬਲਿਕ ਕੀ ਨਾਲ",
+    "ਆਸ਼ਾ ਦੀ ਪ੍ਰਾਈਵੇਟ ਕੀ ਨਾਲ"
+   ],
+   "explanation": "ਫਿਰ ਇਸ ਨੂੰ ਸਿਰਫ਼ ਬਲਵਿੰਦਰ ਦੀ ਪ੍ਰਾਈਵੇਟ ਕੀ ਹੀ ਖੋਲ੍ਹ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-065",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In a simple code each letter moves 3 places ahead, so A becomes D. How is ‘CAT’ written?",
+   "options": [
+    "FDW",
+    "DBU",
+    "ZXQ",
+    "FEW"
+   ],
+   "explanation": "C becomes F, A becomes D and T becomes W. This is the Caesar cipher."
+  },
+  "hi": {
+   "stem": "एक सरल कोड में हर अक्षर 3 स्थान आगे बढ़ता है, जैसे A से D। ‘CAT’ कैसे लिखा जाएगा?",
+   "options": [
+    "FDW",
+    "DBU",
+    "ZXQ",
+    "FEW"
+   ],
+   "explanation": "C से F, A से D और T से W बनता है। यह सीजर साइफर है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਸੌਖੇ ਕੋਡ ਵਿੱਚ ਹਰ ਅੱਖਰ 3 ਥਾਂ ਅੱਗੇ ਵਧਦਾ ਹੈ, ਜਿਵੇਂ A ਤੋਂ D। ‘CAT’ ਕਿਵੇਂ ਲਿਖਿਆ ਜਾਵੇਗਾ?",
+   "options": [
+    "FDW",
+    "DBU",
+    "ZXQ",
+    "FEW"
+   ],
+   "explanation": "C ਤੋਂ F, A ਤੋਂ D ਅਤੇ T ਤੋਂ W ਬਣਦਾ ਹੈ। ਇਹ ਸੀਜ਼ਰ ਸਾਈਫਰ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-066",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Hiding a secret message inside a picture or sound file is called",
+   "options": [
+    "stenography",
+    "pagination",
+    "steganography",
+    "hashing"
+   ],
+   "explanation": "A viewer cannot even tell that a message is there."
+  },
+  "hi": {
+   "stem": "चित्र या ध्वनि फाइल के अंदर गुप्त संदेश छिपाना क्या कहलाता है?",
+   "options": [
+    "स्टेनोग्राफी",
+    "पेजिनेशन",
+    "स्टेगेनोग्राफी",
+    "हैशिंग"
+   ],
+   "explanation": "देखने वाले को पता ही नहीं चलता कि संदेश है।"
+  },
+  "pa": {
+   "stem": "ਤਸਵੀਰ ਜਾਂ ਆਵਾਜ਼ ਵਾਲੀ ਫ਼ਾਈਲ ਵਿੱਚ ਗੁਪਤ ਸੁਨੇਹਾ ਲੁਕਾਉਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਟੈਨੋਗ੍ਰਾਫ਼ੀ",
+    "ਪੇਜੀਨੇਸ਼ਨ",
+    "ਸਟੈਗਨੋਗ੍ਰਾਫ਼ੀ",
+    "ਹੈਸ਼ਿੰਗ"
+   ],
+   "explanation": "ਵੇਖਣ ਵਾਲੇ ਨੂੰ ਪਤਾ ਹੀ ਨਹੀਂ ਲੱਗਦਾ ਕਿ ਸੁਨੇਹਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-067",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which backup copies only the files changed since the last backup of any kind?",
+   "options": [
+    "Full backup",
+    "Incremental backup",
+    "Mirror backup",
+    "Cold backup"
+   ],
+   "explanation": "It is quick and takes little space."
+  },
+  "hi": {
+   "stem": "पिछले किसी भी बैकअप के बाद बदली हुई फाइलों की ही प्रति कौन-सा बैकअप बनाता है?",
+   "options": [
+    "फुल बैकअप",
+    "इंक्रीमेंटल बैकअप",
+    "मिरर बैकअप",
+    "कोल्ड बैकअप"
+   ],
+   "explanation": "यह जल्दी होता है और कम जगह लेता है।"
+  },
+  "pa": {
+   "stem": "ਪਿਛਲੇ ਕਿਸੇ ਵੀ ਬੈਕਅੱਪ ਤੋਂ ਬਾਅਦ ਬਦਲੀਆਂ ਫ਼ਾਈਲਾਂ ਦੀ ਹੀ ਨਕਲ ਕਿਹੜਾ ਬੈਕਅੱਪ ਬਣਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਫੁੱਲ ਬੈਕਅੱਪ",
+    "ਇਨਕ੍ਰੀਮੈਂਟਲ ਬੈਕਅੱਪ",
+    "ਮਿਰਰ ਬੈਕਅੱਪ",
+    "ਕੋਲਡ ਬੈਕਅੱਪ"
+   ],
+   "explanation": "ਇਹ ਛੇਤੀ ਹੁੰਦਾ ਹੈ ਅਤੇ ਘੱਟ ਥਾਂ ਲੈਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-068",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A hacker who breaks into systems for harm or money is called a",
+   "options": [
+    "white hat hacker",
+    "system analyst",
+    "webmaster",
+    "black hat hacker"
+   ],
+   "explanation": "A white hat hacker works with permission."
+  },
+  "hi": {
+   "stem": "नुकसान या पैसे के लिए सिस्टम में घुसने वाला हैकर क्या कहलाता है?",
+   "options": [
+    "व्हाइट हैट हैकर",
+    "सिस्टम एनालिस्ट",
+    "वेबमास्टर",
+    "ब्लैक हैट हैकर"
+   ],
+   "explanation": "व्हाइट हैट हैकर अनुमति लेकर काम करता है।"
+  },
+  "pa": {
+   "stem": "ਨੁਕਸਾਨ ਜਾਂ ਪੈਸੇ ਲਈ ਸਿਸਟਮ ਵਿੱਚ ਵੜਨ ਵਾਲਾ ਹੈਕਰ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਵ੍ਹਾਈਟ ਹੈਟ ਹੈਕਰ",
+    "ਸਿਸਟਮ ਐਨਾਲਿਸਟ",
+    "ਵੈੱਬਮਾਸਟਰ",
+    "ਬਲੈਕ ਹੈਟ ਹੈਕਰ"
+   ],
+   "explanation": "ਵ੍ਹਾਈਟ ਹੈਟ ਹੈਕਰ ਇਜਾਜ਼ਤ ਲੈ ਕੇ ਕੰਮ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-069",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-008",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "On which website can cyber crime be reported in India?",
+   "options": [
+    "incometax.gov.in",
+    "uidai.gov.in",
+    "eci.gov.in",
+    "cybercrime.gov.in"
+   ],
+   "explanation": "It is run by the Ministry of Home Affairs."
+  },
+  "hi": {
+   "stem": "भारत में साइबर अपराध की शिकायत किस वेबसाइट पर की जा सकती है?",
+   "options": [
+    "incometax.gov.in",
+    "uidai.gov.in",
+    "eci.gov.in",
+    "cybercrime.gov.in"
+   ],
+   "explanation": "इसे गृह मंत्रालय चलाता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਸਾਈਬਰ ਅਪਰਾਧ ਦੀ ਸ਼ਿਕਾਇਤ ਕਿਸ ਵੈੱਬਸਾਈਟ ਉੱਤੇ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ?",
+   "options": [
+    "incometax.gov.in",
+    "uidai.gov.in",
+    "eci.gov.in",
+    "cybercrime.gov.in"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਗ੍ਰਹਿ ਮੰਤਰਾਲਾ ਚਲਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-070",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "CERT-In works under which ministry?",
+   "options": [
+    "Home Affairs",
+    "Electronics and Information Technology",
+    "Defence",
+    "Finance"
+   ],
+   "explanation": "CERT-In has been working since 2004."
+  },
+  "hi": {
+   "stem": "CERT-In किस मंत्रालय के अधीन काम करता है?",
+   "options": [
+    "गृह",
+    "इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी",
+    "रक्षा",
+    "वित्त"
+   ],
+   "explanation": "CERT-In 2004 से काम कर रहा है।"
+  },
+  "pa": {
+   "stem": "CERT-In ਕਿਸ ਮੰਤਰਾਲੇ ਦੇ ਅਧੀਨ ਕੰਮ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਗ੍ਰਹਿ",
+    "ਇਲੈਕਟ੍ਰੌਨਿਕਸ ਅਤੇ ਸੂਚਨਾ ਤਕਨੀਕ",
+    "ਰੱਖਿਆ",
+    "ਵਿੱਤ"
+   ],
+   "explanation": "CERT-In 2004 ਤੋਂ ਕੰਮ ਕਰ ਰਿਹਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-071",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which Act of 2023 protects the personal digital data of people in India?",
+   "options": [
+    "Right to Information Act",
+    "Information Technology Act",
+    "Digital Personal Data Protection Act",
+    "Aadhaar Act"
+   ],
+   "explanation": "The Information Technology Act was passed in 2000."
+  },
+  "hi": {
+   "stem": "2023 का कौन-सा अधिनियम भारत में लोगों के निजी डिजिटल डाटा की रक्षा करता है?",
+   "options": [
+    "सूचना का अधिकार अधिनियम",
+    "सूचना प्रौद्योगिकी अधिनियम",
+    "डिजिटल पर्सनल डाटा प्रोटेक्शन अधिनियम",
+    "आधार अधिनियम"
+   ],
+   "explanation": "सूचना प्रौद्योगिकी अधिनियम 2000 में बना था।"
+  },
+  "pa": {
+   "stem": "2023 ਦਾ ਕਿਹੜਾ ਕਾਨੂੰਨ ਭਾਰਤ ਵਿੱਚ ਲੋਕਾਂ ਦੇ ਨਿੱਜੀ ਡਿਜੀਟਲ ਡਾਟੇ ਦੀ ਰਾਖੀ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਸੂਚਨਾ ਦਾ ਅਧਿਕਾਰ ਕਾਨੂੰਨ",
+    "ਸੂਚਨਾ ਤਕਨੀਕ ਕਾਨੂੰਨ",
+    "ਡਿਜੀਟਲ ਪਰਸਨਲ ਡਾਟਾ ਪ੍ਰੋਟੈਕਸ਼ਨ ਕਾਨੂੰਨ",
+    "ਆਧਾਰ ਕਾਨੂੰਨ"
+   ],
+   "explanation": "ਸੂਚਨਾ ਤਕਨੀਕ ਕਾਨੂੰਨ 2000 ਵਿੱਚ ਬਣਿਆ ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-072",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which section of the IT Act was struck down by the Supreme Court in the Shreya Singhal case, 2015?",
+   "options": [
+    "Section 66A",
+    "Section 66C",
+    "Section 66F",
+    "Section 43"
+   ],
+   "explanation": "It punished ‘offensive’ messages and was held to violate free speech."
+  },
+  "hi": {
+   "stem": "श्रेया सिंघल मामले (2015) में सुप्रीम कोर्ट ने IT अधिनियम की कौन-सी धारा रद्द की?",
+   "options": [
+    "धारा 66A",
+    "धारा 66C",
+    "धारा 66F",
+    "धारा 43"
+   ],
+   "explanation": "यह ‘आपत्तिजनक’ संदेशों पर सजा देती थी और अभिव्यक्ति की स्वतंत्रता के विरुद्ध मानी गई।"
+  },
+  "pa": {
+   "stem": "ਸ਼੍ਰੇਆ ਸਿੰਘਲ ਮਾਮਲੇ (2015) ਵਿੱਚ ਸੁਪਰੀਮ ਕੋਰਟ ਨੇ IT ਕਾਨੂੰਨ ਦੀ ਕਿਹੜੀ ਧਾਰਾ ਰੱਦ ਕੀਤੀ?",
+   "options": [
+    "ਧਾਰਾ 66A",
+    "ਧਾਰਾ 66C",
+    "ਧਾਰਾ 66F",
+    "ਧਾਰਾ 43"
+   ],
+   "explanation": "ਇਹ ‘ਇਤਰਾਜ਼ਯੋਗ’ ਸੁਨੇਹਿਆਂ ਉੱਤੇ ਸਜ਼ਾ ਦਿੰਦੀ ਸੀ ਅਤੇ ਪ੍ਰਗਟਾਵੇ ਦੀ ਆਜ਼ਾਦੀ ਦੇ ਵਿਰੁੱਧ ਮੰਨੀ ਗਈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-073",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which section of the IT Act, 2000 deals with cyber terrorism?",
+   "options": [
+    "Section 66B",
+    "Section 66F",
+    "Section 66E",
+    "Section 67"
+   ],
+   "explanation": "It allows a punishment up to imprisonment for life."
+  },
+  "hi": {
+   "stem": "IT अधिनियम, 2000 की कौन-सी धारा साइबर आतंकवाद से संबंधित है?",
+   "options": [
+    "धारा 66B",
+    "धारा 66F",
+    "धारा 66E",
+    "धारा 67"
+   ],
+   "explanation": "इसमें आजीवन कारावास तक की सजा हो सकती है।"
+  },
+  "pa": {
+   "stem": "IT ਕਾਨੂੰਨ, 2000 ਦੀ ਕਿਹੜੀ ਧਾਰਾ ਸਾਈਬਰ ਅੱਤਵਾਦ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ?",
+   "options": [
+    "ਧਾਰਾ 66B",
+    "ਧਾਰਾ 66F",
+    "ਧਾਰਾ 66E",
+    "ਧਾਰਾ 67"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਉਮਰ ਕੈਦ ਤੱਕ ਦੀ ਸਜ਼ਾ ਹੋ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-074",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Using another person’s password or digital signature dishonestly is punished under which section of the IT Act?",
+   "options": [
+    "Section 66A",
+    "Section 66F",
+    "Section 69",
+    "Section 66C"
+   ],
+   "explanation": "This crime is called identity theft."
+  },
+  "hi": {
+   "stem": "दूसरे के पासवर्ड या डिजिटल हस्ताक्षर का बेईमानी से उपयोग IT अधिनियम की किस धारा में दंडनीय है?",
+   "options": [
+    "धारा 66A",
+    "धारा 66F",
+    "धारा 69",
+    "धारा 66C"
+   ],
+   "explanation": "इस अपराध को पहचान की चोरी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਦੂਜੇ ਦਾ ਪਾਸਵਰਡ ਜਾਂ ਡਿਜੀਟਲ ਦਸਤਖ਼ਤ ਬੇਈਮਾਨੀ ਨਾਲ ਵਰਤਣਾ IT ਕਾਨੂੰਨ ਦੀ ਕਿਸ ਧਾਰਾ ਹੇਠ ਸਜ਼ਾਯੋਗ ਹੈ?",
+   "options": [
+    "ਧਾਰਾ 66A",
+    "ਧਾਰਾ 66F",
+    "ਧਾਰਾ 69",
+    "ਧਾਰਾ 66C"
+   ],
+   "explanation": "ਇਸ ਅਪਰਾਧ ਨੂੰ ਪਛਾਣ ਦੀ ਚੋਰੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-075",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Suspected fraud calls and messages can be reported through ‘Chakshu’ on which portal?",
+   "options": [
+    "Sanchar Saathi",
+    "DigiLocker",
+    "UMANG",
+    "IRCTC"
+   ],
+   "explanation": "Sanchar Saathi belongs to the Department of Telecommunications."
+  },
+  "hi": {
+   "stem": "ठगी वाली संदिग्ध कॉल और संदेश की सूचना ‘चक्षु’ से किस पोर्टल पर दी जाती है?",
+   "options": [
+    "संचार साथी",
+    "DigiLocker",
+    "UMANG",
+    "IRCTC"
+   ],
+   "explanation": "संचार साथी दूरसंचार विभाग का पोर्टल है।"
+  },
+  "pa": {
+   "stem": "ਠੱਗੀ ਵਾਲੀਆਂ ਸ਼ੱਕੀ ਕਾਲਾਂ ਅਤੇ ਸੁਨੇਹਿਆਂ ਦੀ ਸੂਚਨਾ ‘ਚਕਸ਼ੂ’ ਰਾਹੀਂ ਕਿਸ ਪੋਰਟਲ ਉੱਤੇ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਸੰਚਾਰ ਸਾਥੀ",
+    "DigiLocker",
+    "UMANG",
+    "IRCTC"
+   ],
+   "explanation": "ਸੰਚਾਰ ਸਾਥੀ ਦੂਰਸੰਚਾਰ ਵਿਭਾਗ ਦਾ ਪੋਰਟਲ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-076",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The Indian Cyber Crime Coordination Centre (I4C) works under the Ministry of",
+   "options": [
+    "Law and Justice",
+    "Defence",
+    "Home Affairs",
+    "Education"
+   ],
+   "explanation": "It helps the police of all States to act together against cyber crime."
+  },
+  "hi": {
+   "stem": "भारतीय साइबर अपराध समन्वय केंद्र (I4C) किस मंत्रालय के अधीन है?",
+   "options": [
+    "विधि और न्याय मंत्रालय",
+    "रक्षा मंत्रालय",
+    "गृह मंत्रालय",
+    "शिक्षा मंत्रालय"
+   ],
+   "explanation": "यह साइबर अपराध के विरुद्ध सभी राज्यों की पुलिस को साथ लाता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤੀ ਸਾਈਬਰ ਅਪਰਾਧ ਤਾਲਮੇਲ ਕੇਂਦਰ (I4C) ਕਿਸ ਮੰਤਰਾਲੇ ਦੇ ਅਧੀਨ ਹੈ?",
+   "options": [
+    "ਕਾਨੂੰਨ ਅਤੇ ਨਿਆਂ ਮੰਤਰਾਲਾ",
+    "ਰੱਖਿਆ ਮੰਤਰਾਲਾ",
+    "ਗ੍ਰਹਿ ਮੰਤਰਾਲਾ",
+    "ਸਿੱਖਿਆ ਮੰਤਰਾਲਾ"
+   ],
+   "explanation": "ਇਹ ਸਾਈਬਰ ਅਪਰਾਧ ਵਿਰੁੱਧ ਸਾਰੇ ਰਾਜਾਂ ਦੀ ਪੁਲਿਸ ਨੂੰ ਇਕੱਠਾ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-006-CUR-077",
+  "packageId": "COM-006",
+  "cpId": "COM-006-CP-001",
+  "qlId": "COM-006-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Computer Security Day is observed every year on",
+   "options": [
+    "2 December",
+    "17 May",
+    "30 November",
+    "1 January"
+   ],
+   "explanation": "2 December is World Computer Literacy Day."
+  },
+  "hi": {
+   "stem": "कंप्यूटर सुरक्षा दिवस हर वर्ष कब मनाया जाता है?",
+   "options": [
+    "2 दिसंबर",
+    "17 मई",
+    "30 नवंबर",
+    "1 जनवरी"
+   ],
+   "explanation": "2 दिसंबर विश्व कंप्यूटर साक्षरता दिवस है।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਿਊਟਰ ਸੁਰੱਖਿਆ ਦਿਵਸ ਹਰ ਸਾਲ ਕਦੋਂ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "2 ਦਸੰਬਰ",
+    "17 ਮਈ",
+    "30 ਨਵੰਬਰ",
+    "1 ਜਨਵਰੀ"
+   ],
+   "explanation": "2 ਦਸੰਬਰ ਵਿਸ਼ਵ ਕੰਪਿਊਟਰ ਸਾਖਰਤਾ ਦਿਵਸ ਹੈ।"
   }
  },
  {
@@ -18351,6 +22265,2970 @@
     "48"
    ],
    "explanation": "ਵੱਡੇ ‘A’ ਦਾ ਮੁੱਲ 65 ਅਤੇ ਅੰਕ ‘0’ ਦਾ ਮੁੱਲ 48 ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-030",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "How many digits are used in the octal number system?",
+   "options": [
+    "8",
+    "7",
+    "10",
+    "16"
+   ],
+   "explanation": "The digits run from 0 to 7."
+  },
+  "hi": {
+   "stem": "ऑक्टल संख्या प्रणाली में कितने अंक होते हैं?",
+   "options": [
+    "8",
+    "7",
+    "10",
+    "16"
+   ],
+   "explanation": "अंक 0 से 7 तक होते हैं।"
+  },
+  "pa": {
+   "stem": "ਔਕਟਲ ਸੰਖਿਆ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਕਿੰਨੇ ਅੰਕ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "8",
+    "7",
+    "10",
+    "16"
+   ],
+   "explanation": "ਅੰਕ 0 ਤੋਂ 7 ਤੱਕ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-031",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Why do computers use the binary system?",
+   "options": [
+    "Binary numbers are shorter",
+    "People read binary easily",
+    "It needs no electricity",
+    "Circuits have two states, on and off"
+   ],
+   "explanation": "The two states are written as 1 and 0."
+  },
+  "hi": {
+   "stem": "कंप्यूटर बाइनरी प्रणाली का उपयोग क्यों करते हैं?",
+   "options": [
+    "बाइनरी संख्याएँ छोटी होती हैं",
+    "लोग बाइनरी आसानी से पढ़ते हैं",
+    "इसमें बिजली नहीं लगती",
+    "परिपथ की दो अवस्थाएँ होती हैं, चालू और बंद"
+   ],
+   "explanation": "इन दो अवस्थाओं को 1 और 0 लिखते हैं।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਿਊਟਰ ਬਾਈਨਰੀ ਪ੍ਰਣਾਲੀ ਕਿਉਂ ਵਰਤਦੇ ਹਨ?",
+   "options": [
+    "ਬਾਈਨਰੀ ਸੰਖਿਆਵਾਂ ਛੋਟੀਆਂ ਹੁੰਦੀਆਂ ਹਨ",
+    "ਲੋਕ ਬਾਈਨਰੀ ਸੌਖਿਆਂ ਪੜ੍ਹਦੇ ਹਨ",
+    "ਇਸ ਵਿੱਚ ਬਿਜਲੀ ਨਹੀਂ ਲੱਗਦੀ",
+    "ਸਰਕਟ ਦੀਆਂ ਦੋ ਅਵਸਥਾਵਾਂ ਹੁੰਦੀਆਂ ਹਨ, ਚਾਲੂ ਅਤੇ ਬੰਦ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਦੋ ਅਵਸਥਾਵਾਂ ਨੂੰ 1 ਅਤੇ 0 ਲਿਖਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-032",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which of these CANNOT be a hexadecimal number?",
+   "options": [
+    "ABC",
+    "3G7",
+    "1F0",
+    "999"
+   ],
+   "explanation": "Only the letters A to F are allowed."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सी हेक्साडेसिमल संख्या नहीं हो सकती?",
+   "options": [
+    "ABC",
+    "3G7",
+    "1F0",
+    "999"
+   ],
+   "explanation": "इसमें केवल A से F तक के अक्षर आते हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀ ਹੈਕਸਾਡੈਸੀਮਲ ਸੰਖਿਆ ਨਹੀਂ ਹੋ ਸਕਦੀ?",
+   "options": [
+    "ABC",
+    "3G7",
+    "1F0",
+    "999"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਸਿਰਫ਼ A ਤੋਂ F ਤੱਕ ਦੇ ਅੱਖਰ ਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-033",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The total number of digits used in a number system is called its",
+   "options": [
+    "base",
+    "value",
+    "weight",
+    "place"
+   ],
+   "explanation": "It is also called the radix."
+  },
+  "hi": {
+   "stem": "किसी संख्या प्रणाली में प्रयुक्त अंकों की कुल संख्या क्या कहलाती है?",
+   "options": [
+    "आधार",
+    "मान",
+    "भार",
+    "स्थान"
+   ],
+   "explanation": "इसे रेडिक्स भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਸੰਖਿਆ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਵਰਤੇ ਜਾਣ ਵਾਲੇ ਅੰਕਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਆਧਾਰ",
+    "ਮੁੱਲ",
+    "ਭਾਰ",
+    "ਸਥਾਨ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਰੈਡਿਕਸ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-034",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-002",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "How many bits make one byte?",
+   "options": [
+    "4",
+    "16",
+    "8",
+    "32"
+   ],
+   "explanation": "One byte usually stores one English letter."
+  },
+  "hi": {
+   "stem": "एक बाइट कितने बिट से बनता है?",
+   "options": [
+    "4",
+    "16",
+    "8",
+    "32"
+   ],
+   "explanation": "एक बाइट में सामान्यतः अंग्रेजी का एक अक्षर आता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਬਾਈਟ ਕਿੰਨੇ ਬਿੱਟਾਂ ਤੋਂ ਬਣਦਾ ਹੈ?",
+   "options": [
+    "4",
+    "16",
+    "8",
+    "32"
+   ],
+   "explanation": "ਇੱਕ ਬਾਈਟ ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਅੰਗਰੇਜ਼ੀ ਦਾ ਇੱਕ ਅੱਖਰ ਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-035",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the largest decimal number that 8 bits can show?",
+   "options": [
+    "256",
+    "255",
+    "128",
+    "127"
+   ],
+   "explanation": "All eight bits are 1. Counting starts from 0."
+  },
+  "hi": {
+   "stem": "8 बिट से सबसे बड़ी दशमलव संख्या कौन-सी दिखाई जा सकती है?",
+   "options": [
+    "256",
+    "255",
+    "128",
+    "127"
+   ],
+   "explanation": "इसमें सभी आठ बिट 1 होते हैं। गिनती 0 से शुरू होती है।"
+  },
+  "pa": {
+   "stem": "8 ਬਿੱਟਾਂ ਨਾਲ ਸਭ ਤੋਂ ਵੱਡੀ ਦਸ਼ਮਲਵ ਸੰਖਿਆ ਕਿਹੜੀ ਵਿਖਾਈ ਜਾ ਸਕਦੀ ਹੈ?",
+   "options": [
+    "256",
+    "255",
+    "128",
+    "127"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਸਾਰੇ ਅੱਠ ਬਿੱਟ 1 ਹੁੰਦੇ ਹਨ। ਗਿਣਤੀ 0 ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-036",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "At least how many bits are needed to give a separate code to each of 100 students?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "7"
+   ],
+   "explanation": "6 bits give only 64 codes, but 7 bits give 128."
+  },
+  "hi": {
+   "stem": "100 विद्यार्थियों में से हर एक को अलग कोड देने के लिए कम से कम कितने बिट चाहिए?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "7"
+   ],
+   "explanation": "6 बिट से केवल 64 कोड बनते हैं, पर 7 बिट से 128।"
+  },
+  "pa": {
+   "stem": "100 ਵਿਦਿਆਰਥੀਆਂ ਵਿੱਚੋਂ ਹਰ ਇੱਕ ਨੂੰ ਵੱਖਰਾ ਕੋਡ ਦੇਣ ਲਈ ਘੱਟੋ-ਘੱਟ ਕਿੰਨੇ ਬਿੱਟ ਚਾਹੀਦੇ ਹਨ?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "7"
+   ],
+   "explanation": "6 ਬਿੱਟਾਂ ਨਾਲ ਸਿਰਫ਼ 64 ਕੋਡ ਬਣਦੇ ਹਨ, ਪਰ 7 ਬਿੱਟਾਂ ਨਾਲ 128।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-037",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In a binary number, the leftmost bit, which has the highest value, is called the",
+   "options": [
+    "LSB",
+    "USB",
+    "BCD",
+    "MSB"
+   ],
+   "explanation": "The rightmost bit is the LSB."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या में सबसे बाईं ओर का, सबसे अधिक मान वाला बिट क्या कहलाता है?",
+   "options": [
+    "LSB",
+    "USB",
+    "BCD",
+    "MSB"
+   ],
+   "explanation": "सबसे दाईं ओर का बिट LSB होता है।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ ਵਿੱਚ ਸਭ ਤੋਂ ਖੱਬੇ ਪਾਸੇ ਦਾ, ਸਭ ਤੋਂ ਵੱਧ ਮੁੱਲ ਵਾਲਾ ਬਿੱਟ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "LSB",
+    "USB",
+    "BCD",
+    "MSB"
+   ],
+   "explanation": "ਸਭ ਤੋਂ ਸੱਜੇ ਪਾਸੇ ਦਾ ਬਿੱਟ LSB ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-038",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "How many MB are there in 2 GB?",
+   "options": [
+    "2000",
+    "2048",
+    "1024",
+    "4096"
+   ],
+   "explanation": "2 × 1024 = 2048."
+  },
+  "hi": {
+   "stem": "2 GB में कितने MB होते हैं?",
+   "options": [
+    "2000",
+    "2048",
+    "1024",
+    "4096"
+   ],
+   "explanation": "2 × 1024 = 2048।"
+  },
+  "pa": {
+   "stem": "2 GB ਵਿੱਚ ਕਿੰਨੇ MB ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "2000",
+    "2048",
+    "1024",
+    "4096"
+   ],
+   "explanation": "2 × 1024 = 2048।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-039",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "How many bytes are there in 1 MB?",
+   "options": [
+    "1000000",
+    "1024000",
+    "1048576",
+    "8388608"
+   ],
+   "explanation": "1024 × 1024 = 1048576."
+  },
+  "hi": {
+   "stem": "1 MB में कितने बाइट होते हैं?",
+   "options": [
+    "1000000",
+    "1024000",
+    "1048576",
+    "8388608"
+   ],
+   "explanation": "1024 × 1024 = 1048576।"
+  },
+  "pa": {
+   "stem": "1 MB ਵਿੱਚ ਕਿੰਨੇ ਬਾਈਟ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "1000000",
+    "1024000",
+    "1048576",
+    "8388608"
+   ],
+   "explanation": "1024 × 1024 = 1048576।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-040",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "How much is half of 1 GB?",
+   "options": [
+    "512 MB",
+    "500 MB",
+    "256 MB",
+    "1024 MB"
+   ],
+   "explanation": "1024 ÷ 2 = 512."
+  },
+  "hi": {
+   "stem": "1 GB का आधा कितना होता है?",
+   "options": [
+    "512 MB",
+    "500 MB",
+    "256 MB",
+    "1024 MB"
+   ],
+   "explanation": "1024 ÷ 2 = 512।"
+  },
+  "pa": {
+   "stem": "1 GB ਦਾ ਅੱਧਾ ਕਿੰਨਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "512 MB",
+    "500 MB",
+    "256 MB",
+    "1024 MB"
+   ],
+   "explanation": "1024 ÷ 2 = 512।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-041",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "How many photos of 5 MB each can be stored in 16000 MB of space?",
+   "options": [
+    "3000",
+    "3200",
+    "6400",
+    "1600"
+   ],
+   "explanation": "16000 ÷ 5 = 3200."
+  },
+  "hi": {
+   "stem": "16000 MB जगह में 5 MB की कितनी फोटो रखी जा सकती हैं?",
+   "options": [
+    "3000",
+    "3200",
+    "6400",
+    "1600"
+   ],
+   "explanation": "16000 ÷ 5 = 3200।"
+  },
+  "pa": {
+   "stem": "16000 MB ਥਾਂ ਵਿੱਚ 5 MB ਵਾਲੀਆਂ ਕਿੰਨੀਆਂ ਫ਼ੋਟੋਆਂ ਰੱਖੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ?",
+   "options": [
+    "3000",
+    "3200",
+    "6400",
+    "1600"
+   ],
+   "explanation": "16000 ÷ 5 = 3200।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-042",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "1 petabyte (PB) is equal to",
+   "options": [
+    "1000 GB",
+    "1024 MB",
+    "100 TB",
+    "1024 TB"
+   ],
+   "explanation": "A terabyte in turn is 1024 GB."
+  },
+  "hi": {
+   "stem": "1 पेटाबाइट (PB) किसके बराबर है?",
+   "options": [
+    "1000 GB",
+    "1024 MB",
+    "100 TB",
+    "1024 TB"
+   ],
+   "explanation": "एक टेराबाइट में भी 1024 GB होते हैं।"
+  },
+  "pa": {
+   "stem": "1 ਪੈਟਾਬਾਈਟ (PB) ਕਿਸ ਦੇ ਬਰਾਬਰ ਹੈ?",
+   "options": [
+    "1000 GB",
+    "1024 MB",
+    "100 TB",
+    "1024 TB"
+   ],
+   "explanation": "ਇੱਕ ਟੈਰਾਬਾਈਟ ਵਿੱਚ ਵੀ 1024 GB ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-043",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which unit comes just after the exabyte?",
+   "options": [
+    "Zettabyte",
+    "Petabyte",
+    "Terabyte",
+    "Yottabyte"
+   ],
+   "explanation": "The order is PB, EB, ZB, YB."
+  },
+  "hi": {
+   "stem": "एक्साबाइट के ठीक बाद कौन-सी इकाई आती है?",
+   "options": [
+    "जेटाबाइट",
+    "पेटाबाइट",
+    "टेराबाइट",
+    "योटाबाइट"
+   ],
+   "explanation": "क्रम PB, EB, ZB, YB है।"
+  },
+  "pa": {
+   "stem": "ਐਕਸਾਬਾਈਟ ਤੋਂ ਠੀਕ ਬਾਅਦ ਕਿਹੜੀ ਇਕਾਈ ਆਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਜ਼ੈਟਾਬਾਈਟ",
+    "ਪੈਟਾਬਾਈਟ",
+    "ਟੈਰਾਬਾਈਟ",
+    "ਯੋਟਾਬਾਈਟ"
+   ],
+   "explanation": "ਕ੍ਰਮ PB, EB, ZB, YB ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-044",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In ‘50 Mbps’ and ‘50 MB’, the small b and the capital B stand for",
+   "options": [
+    "byte and bit",
+    "binary and base",
+    "bit and byte",
+    "baud and bus"
+   ],
+   "explanation": "1 byte is 8 bits, so the two are not the same."
+  },
+  "hi": {
+   "stem": "‘50 Mbps’ और ‘50 MB’ में छोटा b और बड़ा B क्या बताते हैं?",
+   "options": [
+    "बाइट और बिट",
+    "बाइनरी और बेस",
+    "बिट और बाइट",
+    "बॉड और बस"
+   ],
+   "explanation": "1 बाइट में 8 बिट होते हैं, इसलिए दोनों समान नहीं हैं।"
+  },
+  "pa": {
+   "stem": "‘50 Mbps’ ਅਤੇ ‘50 MB’ ਵਿੱਚ ਛੋਟਾ b ਅਤੇ ਵੱਡਾ B ਕੀ ਦੱਸਦੇ ਹਨ?",
+   "options": [
+    "ਬਾਈਟ ਅਤੇ ਬਿੱਟ",
+    "ਬਾਈਨਰੀ ਅਤੇ ਬੇਸ",
+    "ਬਿੱਟ ਅਤੇ ਬਾਈਟ",
+    "ਬੌਡ ਅਤੇ ਬੱਸ"
+   ],
+   "explanation": "1 ਬਾਈਟ ਵਿੱਚ 8 ਬਿੱਟ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਦੋਵੇਂ ਬਰਾਬਰ ਨਹੀਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-045",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the binary form of the decimal number 18?",
+   "options": [
+    "10001",
+    "10100",
+    "10010",
+    "1001"
+   ],
+   "explanation": "16 + 2 = 18."
+  },
+  "hi": {
+   "stem": "दशमलव संख्या 18 का बाइनरी रूप क्या है?",
+   "options": [
+    "10001",
+    "10100",
+    "10010",
+    "1001"
+   ],
+   "explanation": "16 + 2 = 18।"
+  },
+  "pa": {
+   "stem": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ 18 ਦਾ ਬਾਈਨਰੀ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "10001",
+    "10100",
+    "10010",
+    "1001"
+   ],
+   "explanation": "16 + 2 = 18।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-046",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is the binary form of the decimal number 37?",
+   "options": [
+    "100101",
+    "100011",
+    "101001",
+    "100110"
+   ],
+   "explanation": "32 + 4 + 1 = 37."
+  },
+  "hi": {
+   "stem": "दशमलव संख्या 37 का बाइनरी रूप क्या है?",
+   "options": [
+    "100101",
+    "100011",
+    "101001",
+    "100110"
+   ],
+   "explanation": "32 + 4 + 1 = 37।"
+  },
+  "pa": {
+   "stem": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ 37 ਦਾ ਬਾਈਨਰੀ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "100101",
+    "100011",
+    "101001",
+    "100110"
+   ],
+   "explanation": "32 + 4 + 1 = 37।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-047",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is the binary form of the decimal number 45?",
+   "options": [
+    "101011",
+    "110101",
+    "101110",
+    "101101"
+   ],
+   "explanation": "32 + 8 + 4 + 1 = 45."
+  },
+  "hi": {
+   "stem": "दशमलव संख्या 45 का बाइनरी रूप क्या है?",
+   "options": [
+    "101011",
+    "110101",
+    "101110",
+    "101101"
+   ],
+   "explanation": "32 + 8 + 4 + 1 = 45।"
+  },
+  "pa": {
+   "stem": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ 45 ਦਾ ਬਾਈਨਰੀ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "101011",
+    "110101",
+    "101110",
+    "101101"
+   ],
+   "explanation": "32 + 8 + 4 + 1 = 45।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-048",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the binary form of the decimal number 63?",
+   "options": [
+    "111110",
+    "111111",
+    "11111",
+    "1111111"
+   ],
+   "explanation": "32 + 16 + 8 + 4 + 2 + 1 = 63."
+  },
+  "hi": {
+   "stem": "दशमलव संख्या 63 का बाइनरी रूप क्या है?",
+   "options": [
+    "111110",
+    "111111",
+    "11111",
+    "1111111"
+   ],
+   "explanation": "32 + 16 + 8 + 4 + 2 + 1 = 63।"
+  },
+  "pa": {
+   "stem": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ 63 ਦਾ ਬਾਈਨਰੀ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "111110",
+    "111111",
+    "11111",
+    "1111111"
+   ],
+   "explanation": "32 + 16 + 8 + 4 + 2 + 1 = 63।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-049",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is the binary form of the decimal number 100?",
+   "options": [
+    "1100100",
+    "1100010",
+    "1101000",
+    "1010100"
+   ],
+   "explanation": "64 + 32 + 4 = 100."
+  },
+  "hi": {
+   "stem": "दशमलव संख्या 100 का बाइनरी रूप क्या है?",
+   "options": [
+    "1100100",
+    "1100010",
+    "1101000",
+    "1010100"
+   ],
+   "explanation": "64 + 32 + 4 = 100।"
+  },
+  "pa": {
+   "stem": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ 100 ਦਾ ਬਾਈਨਰੀ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "1100100",
+    "1100010",
+    "1101000",
+    "1010100"
+   ],
+   "explanation": "64 + 32 + 4 = 100।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-050",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the decimal value of the binary number 10101?",
+   "options": [
+    "20",
+    "19",
+    "21",
+    "42"
+   ],
+   "explanation": "16 + 4 + 1 = 21."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 10101 का दशमलव मान क्या है?",
+   "options": [
+    "20",
+    "19",
+    "21",
+    "42"
+   ],
+   "explanation": "16 + 4 + 1 = 21।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 10101 ਦਾ ਦਸ਼ਮਲਵ ਮੁੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "20",
+    "19",
+    "21",
+    "42"
+   ],
+   "explanation": "16 + 4 + 1 = 21।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-051",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the decimal value of the binary number 11011?",
+   "options": [
+    "26",
+    "27",
+    "29",
+    "54"
+   ],
+   "explanation": "16 + 8 + 2 + 1 = 27."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 11011 का दशमलव मान क्या है?",
+   "options": [
+    "26",
+    "27",
+    "29",
+    "54"
+   ],
+   "explanation": "16 + 8 + 2 + 1 = 27।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 11011 ਦਾ ਦਸ਼ਮਲਵ ਮੁੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "26",
+    "27",
+    "29",
+    "54"
+   ],
+   "explanation": "16 + 8 + 2 + 1 = 27।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-052",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is the decimal value of the binary number 101110?",
+   "options": [
+    "45",
+    "54",
+    "29",
+    "46"
+   ],
+   "explanation": "32 + 8 + 4 + 2 = 46."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 101110 का दशमलव मान क्या है?",
+   "options": [
+    "45",
+    "54",
+    "29",
+    "46"
+   ],
+   "explanation": "32 + 8 + 4 + 2 = 46।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 101110 ਦਾ ਦਸ਼ਮਲਵ ਮੁੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "45",
+    "54",
+    "29",
+    "46"
+   ],
+   "explanation": "32 + 8 + 4 + 2 = 46।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-053",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is the decimal value of the binary number 110011?",
+   "options": [
+    "49",
+    "50",
+    "102",
+    "51"
+   ],
+   "explanation": "32 + 16 + 2 + 1 = 51."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 110011 का दशमलव मान क्या है?",
+   "options": [
+    "49",
+    "50",
+    "102",
+    "51"
+   ],
+   "explanation": "32 + 16 + 2 + 1 = 51।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 110011 ਦਾ ਦਸ਼ਮਲਵ ਮੁੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "49",
+    "50",
+    "102",
+    "51"
+   ],
+   "explanation": "32 + 16 + 2 + 1 = 51।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-054",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the decimal value of the binary number 1010101?",
+   "options": [
+    "170",
+    "85",
+    "84",
+    "53"
+   ],
+   "explanation": "64 + 16 + 4 + 1 = 85."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 1010101 का दशमलव मान क्या है?",
+   "options": [
+    "170",
+    "85",
+    "84",
+    "53"
+   ],
+   "explanation": "64 + 16 + 4 + 1 = 85।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 1010101 ਦਾ ਦਸ਼ਮਲਵ ਮੁੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "170",
+    "85",
+    "84",
+    "53"
+   ],
+   "explanation": "64 + 16 + 4 + 1 = 85।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-055",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the sum of the binary numbers 1101 and 110?",
+   "options": [
+    "10001",
+    "10010",
+    "10011",
+    "10101"
+   ],
+   "explanation": "In decimal, 13 + 6 = 19."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्याओं 1101 और 110 का योग क्या है?",
+   "options": [
+    "10001",
+    "10010",
+    "10011",
+    "10101"
+   ],
+   "explanation": "दशमलव में 13 + 6 = 19।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆਵਾਂ 1101 ਅਤੇ 110 ਦਾ ਜੋੜ ਕੀ ਹੈ?",
+   "options": [
+    "10001",
+    "10010",
+    "10011",
+    "10101"
+   ],
+   "explanation": "ਦਸ਼ਮਲਵ ਵਿੱਚ 13 + 6 = 19।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-056",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is the sum of the binary numbers 1011 and 1001?",
+   "options": [
+    "10100",
+    "10010",
+    "10110",
+    "10101"
+   ],
+   "explanation": "In decimal, 11 + 9 = 20."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्याओं 1011 और 1001 का योग क्या है?",
+   "options": [
+    "10100",
+    "10010",
+    "10110",
+    "10101"
+   ],
+   "explanation": "दशमलव में 11 + 9 = 20।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆਵਾਂ 1011 ਅਤੇ 1001 ਦਾ ਜੋੜ ਕੀ ਹੈ?",
+   "options": [
+    "10100",
+    "10010",
+    "10110",
+    "10101"
+   ],
+   "explanation": "ਦਸ਼ਮਲਵ ਵਿੱਚ 11 + 9 = 20।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-057",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the sum of the binary numbers 1111 and 1?",
+   "options": [
+    "1110",
+    "10000",
+    "10001",
+    "11000"
+   ],
+   "explanation": "In decimal, 15 + 1 = 16."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्याओं 1111 और 1 का योग क्या है?",
+   "options": [
+    "1110",
+    "10000",
+    "10001",
+    "11000"
+   ],
+   "explanation": "दशमलव में 15 + 1 = 16।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆਵਾਂ 1111 ਅਤੇ 1 ਦਾ ਜੋੜ ਕੀ ਹੈ?",
+   "options": [
+    "1110",
+    "10000",
+    "10001",
+    "11000"
+   ],
+   "explanation": "ਦਸ਼ਮਲਵ ਵਿੱਚ 15 + 1 = 16।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-058",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is left when the binary number 101 is subtracted from 1100?",
+   "options": [
+    "110",
+    "1000",
+    "101",
+    "111"
+   ],
+   "explanation": "In decimal, 12 – 5 = 7."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 1100 में से 101 घटाने पर क्या बचता है?",
+   "options": [
+    "110",
+    "1000",
+    "101",
+    "111"
+   ],
+   "explanation": "दशमलव में 12 – 5 = 7।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 1100 ਵਿੱਚੋਂ 101 ਘਟਾਉਣ ਉੱਤੇ ਕੀ ਬਚਦਾ ਹੈ?",
+   "options": [
+    "110",
+    "1000",
+    "101",
+    "111"
+   ],
+   "explanation": "ਦਸ਼ਮਲਵ ਵਿੱਚ 12 – 5 = 7।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-059",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is left when the binary number 11 is subtracted from 10000?",
+   "options": [
+    "1101",
+    "1100",
+    "1110",
+    "1011"
+   ],
+   "explanation": "In decimal, 16 – 3 = 13."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 10000 में से 11 घटाने पर क्या बचता है?",
+   "options": [
+    "1101",
+    "1100",
+    "1110",
+    "1011"
+   ],
+   "explanation": "दशमलव में 16 – 3 = 13।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 10000 ਵਿੱਚੋਂ 11 ਘਟਾਉਣ ਉੱਤੇ ਕੀ ਬਚਦਾ ਹੈ?",
+   "options": [
+    "1101",
+    "1100",
+    "1110",
+    "1011"
+   ],
+   "explanation": "ਦਸ਼ਮਲਵ ਵਿੱਚ 16 – 3 = 13।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-060",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the product of the binary numbers 110 and 101?",
+   "options": [
+    "11100",
+    "11010",
+    "11110",
+    "1111"
+   ],
+   "explanation": "In decimal, 6 × 5 = 30."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्याओं 110 और 101 का गुणनफल क्या है?",
+   "options": [
+    "11100",
+    "11010",
+    "11110",
+    "1111"
+   ],
+   "explanation": "दशमलव में 6 × 5 = 30।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆਵਾਂ 110 ਅਤੇ 101 ਦਾ ਗੁਣਨਫਲ ਕੀ ਹੈ?",
+   "options": [
+    "11100",
+    "11010",
+    "11110",
+    "1111"
+   ],
+   "explanation": "ਦਸ਼ਮਲਵ ਵਿੱਚ 6 × 5 = 30।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-061",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the binary form of the decimal number 6.25?",
+   "options": [
+    "110.1",
+    "101.01",
+    "110.01",
+    "11.001"
+   ],
+   "explanation": "4 + 2 + 0.25 = 6.25."
+  },
+  "hi": {
+   "stem": "दशमलव संख्या 6.25 का बाइनरी रूप क्या है?",
+   "options": [
+    "110.1",
+    "101.01",
+    "110.01",
+    "11.001"
+   ],
+   "explanation": "4 + 2 + 0.25 = 6.25।"
+  },
+  "pa": {
+   "stem": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ 6.25 ਦਾ ਬਾਈਨਰੀ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "110.1",
+    "101.01",
+    "110.01",
+    "11.001"
+   ],
+   "explanation": "4 + 2 + 0.25 = 6.25।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-062",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is the 1’s complement of the binary number 10110010?",
+   "options": [
+    "01001101",
+    "01001110",
+    "10110011",
+    "01101101"
+   ],
+   "explanation": "Every 0 is changed to 1 and every 1 to 0."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 10110010 का 1’s कॉम्प्लिमेंट क्या है?",
+   "options": [
+    "01001101",
+    "01001110",
+    "10110011",
+    "01101101"
+   ],
+   "explanation": "हर 0 को 1 और हर 1 को 0 में बदलते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 10110010 ਦਾ 1’s ਕੰਪਲੀਮੈਂਟ ਕੀ ਹੈ?",
+   "options": [
+    "01001101",
+    "01001110",
+    "10110011",
+    "01101101"
+   ],
+   "explanation": "ਹਰ 0 ਨੂੰ 1 ਅਤੇ ਹਰ 1 ਨੂੰ 0 ਵਿੱਚ ਬਦਲਦੇ ਹਾਂ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-063",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is the 1’s complement of the binary number 00111100?",
+   "options": [
+    "11000100",
+    "00111101",
+    "11001100",
+    "11000011"
+   ],
+   "explanation": "Every 0 is changed to 1 and every 1 to 0."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 00111100 का 1’s कॉम्प्लिमेंट क्या है?",
+   "options": [
+    "11000100",
+    "00111101",
+    "11001100",
+    "11000011"
+   ],
+   "explanation": "हर 0 को 1 और हर 1 को 0 में बदलते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 00111100 ਦਾ 1’s ਕੰਪਲੀਮੈਂਟ ਕੀ ਹੈ?",
+   "options": [
+    "11000100",
+    "00111101",
+    "11001100",
+    "11000011"
+   ],
+   "explanation": "ਹਰ 0 ਨੂੰ 1 ਅਤੇ ਹਰ 1 ਨੂੰ 0 ਵਿੱਚ ਬਦਲਦੇ ਹਾਂ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-064",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the 2’s complement of the binary number 0101?",
+   "options": [
+    "1010",
+    "1011",
+    "1100",
+    "0110"
+   ],
+   "explanation": "The 1’s complement is 1010. Adding 1 gives 1011."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 0101 का 2’s कॉम्प्लिमेंट क्या है?",
+   "options": [
+    "1010",
+    "1011",
+    "1100",
+    "0110"
+   ],
+   "explanation": "1’s कॉम्प्लिमेंट 1010 है। इसमें 1 जोड़ने पर 1011 मिलता है।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 0101 ਦਾ 2’s ਕੰਪਲੀਮੈਂਟ ਕੀ ਹੈ?",
+   "options": [
+    "1010",
+    "1011",
+    "1100",
+    "0110"
+   ],
+   "explanation": "1’s ਕੰਪਲੀਮੈਂਟ 1010 ਹੈ। ਇਸ ਵਿੱਚ 1 ਜੋੜਨ ਉੱਤੇ 1011 ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-065",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is the 2’s complement of the binary number 01101100?",
+   "options": [
+    "10010100",
+    "10010011",
+    "10010101",
+    "01101101"
+   ],
+   "explanation": "The 1’s complement is 10010011. Adding 1 gives 10010100."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 01101100 का 2’s कॉम्प्लिमेंट क्या है?",
+   "options": [
+    "10010100",
+    "10010011",
+    "10010101",
+    "01101101"
+   ],
+   "explanation": "1’s कॉम्प्लिमेंट 10010011 है। इसमें 1 जोड़ने पर 10010100 मिलता है।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 01101100 ਦਾ 2’s ਕੰਪਲੀਮੈਂਟ ਕੀ ਹੈ?",
+   "options": [
+    "10010100",
+    "10010011",
+    "10010101",
+    "01101101"
+   ],
+   "explanation": "1’s ਕੰਪਲੀਮੈਂਟ 10010011 ਹੈ। ਇਸ ਵਿੱਚ 1 ਜੋੜਨ ਉੱਤੇ 10010100 ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-066",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "A binary number always ends in 0 when the decimal number is",
+   "options": [
+    "odd",
+    "prime",
+    "even",
+    "negative"
+   ],
+   "explanation": "The last bit stands for 1, so an odd number ends in 1."
+  },
+  "hi": {
+   "stem": "दशमलव संख्या कैसी हो, तो उसका बाइनरी रूप हमेशा 0 पर समाप्त होता है?",
+   "options": [
+    "विषम",
+    "अभाज्य",
+    "सम",
+    "ऋणात्मक"
+   ],
+   "explanation": "अंतिम बिट का मान 1 होता है, इसलिए विषम संख्या 1 पर समाप्त होती है।"
+  },
+  "pa": {
+   "stem": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ ਕਿਹੋ ਜਿਹੀ ਹੋਵੇ, ਤਾਂ ਉਸ ਦਾ ਬਾਈਨਰੀ ਰੂਪ ਹਮੇਸ਼ਾ 0 ਉੱਤੇ ਮੁੱਕਦਾ ਹੈ?",
+   "options": [
+    "ਟਾਂਕ",
+    "ਅਭਾਜ",
+    "ਜਿਸਤ",
+    "ਰਿਣਾਤਮਕ"
+   ],
+   "explanation": "ਆਖ਼ਰੀ ਬਿੱਟ ਦਾ ਮੁੱਲ 1 ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਟਾਂਕ ਸੰਖਿਆ 1 ਉੱਤੇ ਮੁੱਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-067",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the decimal value of the octal number 25?",
+   "options": [
+    "25",
+    "21",
+    "17",
+    "29"
+   ],
+   "explanation": "2 × 8 + 5 × 1 = 21."
+  },
+  "hi": {
+   "stem": "ऑक्टल संख्या 25 का दशमलव मान क्या है?",
+   "options": [
+    "25",
+    "21",
+    "17",
+    "29"
+   ],
+   "explanation": "2 × 8 + 5 × 1 = 21।"
+  },
+  "pa": {
+   "stem": "ਔਕਟਲ ਸੰਖਿਆ 25 ਦਾ ਦਸ਼ਮਲਵ ਮੁੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "25",
+    "21",
+    "17",
+    "29"
+   ],
+   "explanation": "2 × 8 + 5 × 1 = 21।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-068",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is the decimal value of the octal number 64?",
+   "options": [
+    "64",
+    "48",
+    "60",
+    "52"
+   ],
+   "explanation": "6 × 8 + 4 × 1 = 52."
+  },
+  "hi": {
+   "stem": "ऑक्टल संख्या 64 का दशमलव मान क्या है?",
+   "options": [
+    "64",
+    "48",
+    "60",
+    "52"
+   ],
+   "explanation": "6 × 8 + 4 × 1 = 52।"
+  },
+  "pa": {
+   "stem": "ਔਕਟਲ ਸੰਖਿਆ 64 ਦਾ ਦਸ਼ਮਲਵ ਮੁੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "64",
+    "48",
+    "60",
+    "52"
+   ],
+   "explanation": "6 × 8 + 4 × 1 = 52।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-069",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is the decimal value of the octal number 123?",
+   "options": [
+    "123",
+    "75",
+    "91",
+    "83"
+   ],
+   "explanation": "1 × 64 + 2 × 8 + 3 × 1 = 83."
+  },
+  "hi": {
+   "stem": "ऑक्टल संख्या 123 का दशमलव मान क्या है?",
+   "options": [
+    "123",
+    "75",
+    "91",
+    "83"
+   ],
+   "explanation": "1 × 64 + 2 × 8 + 3 × 1 = 83।"
+  },
+  "pa": {
+   "stem": "ਔਕਟਲ ਸੰਖਿਆ 123 ਦਾ ਦਸ਼ਮਲਵ ਮੁੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "123",
+    "75",
+    "91",
+    "83"
+   ],
+   "explanation": "1 × 64 + 2 × 8 + 3 × 1 = 83।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-070",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the octal form of the decimal number 29?",
+   "options": [
+    "29",
+    "35",
+    "31",
+    "53"
+   ],
+   "explanation": "3 × 8 + 5 × 1 = 29."
+  },
+  "hi": {
+   "stem": "दशमलव संख्या 29 का ऑक्टल रूप क्या है?",
+   "options": [
+    "29",
+    "35",
+    "31",
+    "53"
+   ],
+   "explanation": "3 × 8 + 5 × 1 = 29।"
+  },
+  "pa": {
+   "stem": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ 29 ਦਾ ਔਕਟਲ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "29",
+    "35",
+    "31",
+    "53"
+   ],
+   "explanation": "3 × 8 + 5 × 1 = 29।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-071",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the octal form of the decimal number 64?",
+   "options": [
+    "80",
+    "64",
+    "100",
+    "108"
+   ],
+   "explanation": "1 × 64 + 0 × 8 + 0 × 1 = 64."
+  },
+  "hi": {
+   "stem": "दशमलव संख्या 64 का ऑक्टल रूप क्या है?",
+   "options": [
+    "80",
+    "64",
+    "100",
+    "108"
+   ],
+   "explanation": "1 × 64 + 0 × 8 + 0 × 1 = 64।"
+  },
+  "pa": {
+   "stem": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ 64 ਦਾ ਔਕਟਲ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "80",
+    "64",
+    "100",
+    "108"
+   ],
+   "explanation": "1 × 64 + 0 × 8 + 0 × 1 = 64।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-072",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is the octal form of the decimal number 95?",
+   "options": [
+    "137",
+    "135",
+    "131",
+    "173"
+   ],
+   "explanation": "1 × 64 + 3 × 8 + 7 × 1 = 95."
+  },
+  "hi": {
+   "stem": "दशमलव संख्या 95 का ऑक्टल रूप क्या है?",
+   "options": [
+    "137",
+    "135",
+    "131",
+    "173"
+   ],
+   "explanation": "1 × 64 + 3 × 8 + 7 × 1 = 95।"
+  },
+  "pa": {
+   "stem": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ 95 ਦਾ ਔਕਟਲ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "137",
+    "135",
+    "131",
+    "173"
+   ],
+   "explanation": "1 × 64 + 3 × 8 + 7 × 1 = 95।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-073",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-005",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the decimal value of the hexadecimal number 10?",
+   "options": [
+    "10",
+    "16",
+    "2",
+    "6"
+   ],
+   "explanation": "1 × 16 + 0 × 1 = 16."
+  },
+  "hi": {
+   "stem": "हेक्साडेसिमल संख्या 10 का दशमलव मान क्या है?",
+   "options": [
+    "10",
+    "16",
+    "2",
+    "6"
+   ],
+   "explanation": "1 × 16 + 0 × 1 = 16।"
+  },
+  "pa": {
+   "stem": "ਹੈਕਸਾਡੈਸੀਮਲ ਸੰਖਿਆ 10 ਦਾ ਦਸ਼ਮਲਵ ਮੁੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "10",
+    "16",
+    "2",
+    "6"
+   ],
+   "explanation": "1 × 16 + 0 × 1 = 16।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-074",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is the decimal value of the hexadecimal number 1F?",
+   "options": [
+    "16",
+    "25",
+    "30",
+    "31"
+   ],
+   "explanation": "1 × 16 + 15 × 1 = 31."
+  },
+  "hi": {
+   "stem": "हेक्साडेसिमल संख्या 1F का दशमलव मान क्या है?",
+   "options": [
+    "16",
+    "25",
+    "30",
+    "31"
+   ],
+   "explanation": "1 × 16 + 15 × 1 = 31।"
+  },
+  "pa": {
+   "stem": "ਹੈਕਸਾਡੈਸੀਮਲ ਸੰਖਿਆ 1F ਦਾ ਦਸ਼ਮਲਵ ਮੁੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "16",
+    "25",
+    "30",
+    "31"
+   ],
+   "explanation": "1 × 16 + 15 × 1 = 31।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-075",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is the decimal value of the hexadecimal number 3C?",
+   "options": [
+    "60",
+    "56",
+    "48",
+    "62"
+   ],
+   "explanation": "3 × 16 + 12 × 1 = 60."
+  },
+  "hi": {
+   "stem": "हेक्साडेसिमल संख्या 3C का दशमलव मान क्या है?",
+   "options": [
+    "60",
+    "56",
+    "48",
+    "62"
+   ],
+   "explanation": "3 × 16 + 12 × 1 = 60।"
+  },
+  "pa": {
+   "stem": "ਹੈਕਸਾਡੈਸੀਮਲ ਸੰਖਿਆ 3C ਦਾ ਦਸ਼ਮਲਵ ਮੁੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "60",
+    "56",
+    "48",
+    "62"
+   ],
+   "explanation": "3 × 16 + 12 × 1 = 60।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-076",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the decimal value of the hexadecimal number AB?",
+   "options": [
+    "161",
+    "186",
+    "171",
+    "175"
+   ],
+   "explanation": "10 × 16 + 11 × 1 = 171."
+  },
+  "hi": {
+   "stem": "हेक्साडेसिमल संख्या AB का दशमलव मान क्या है?",
+   "options": [
+    "161",
+    "186",
+    "171",
+    "175"
+   ],
+   "explanation": "10 × 16 + 11 × 1 = 171।"
+  },
+  "pa": {
+   "stem": "ਹੈਕਸਾਡੈਸੀਮਲ ਸੰਖਿਆ AB ਦਾ ਦਸ਼ਮਲਵ ਮੁੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "161",
+    "186",
+    "171",
+    "175"
+   ],
+   "explanation": "10 × 16 + 11 × 1 = 171।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-077",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the hexadecimal form of the decimal number 26?",
+   "options": [
+    "1B",
+    "A1",
+    "1A",
+    "20"
+   ],
+   "explanation": "1 × 16 + 10 × 1 = 26."
+  },
+  "hi": {
+   "stem": "दशमलव संख्या 26 का हेक्साडेसिमल रूप क्या है?",
+   "options": [
+    "1B",
+    "A1",
+    "1A",
+    "20"
+   ],
+   "explanation": "1 × 16 + 10 × 1 = 26।"
+  },
+  "pa": {
+   "stem": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ 26 ਦਾ ਹੈਕਸਾਡੈਸੀਮਲ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "1B",
+    "A1",
+    "1A",
+    "20"
+   ],
+   "explanation": "1 × 16 + 10 × 1 = 26।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-078",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is the hexadecimal form of the decimal number 47?",
+   "options": [
+    "2F",
+    "2E",
+    "F2",
+    "3F"
+   ],
+   "explanation": "2 × 16 + 15 × 1 = 47."
+  },
+  "hi": {
+   "stem": "दशमलव संख्या 47 का हेक्साडेसिमल रूप क्या है?",
+   "options": [
+    "2F",
+    "2E",
+    "F2",
+    "3F"
+   ],
+   "explanation": "2 × 16 + 15 × 1 = 47।"
+  },
+  "pa": {
+   "stem": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ 47 ਦਾ ਹੈਕਸਾਡੈਸੀਮਲ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "2F",
+    "2E",
+    "F2",
+    "3F"
+   ],
+   "explanation": "2 × 16 + 15 × 1 = 47।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-079",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is the hexadecimal form of the decimal number 100?",
+   "options": [
+    "60",
+    "46",
+    "6A",
+    "64"
+   ],
+   "explanation": "6 × 16 + 4 × 1 = 100."
+  },
+  "hi": {
+   "stem": "दशमलव संख्या 100 का हेक्साडेसिमल रूप क्या है?",
+   "options": [
+    "60",
+    "46",
+    "6A",
+    "64"
+   ],
+   "explanation": "6 × 16 + 4 × 1 = 100।"
+  },
+  "pa": {
+   "stem": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ 100 ਦਾ ਹੈਕਸਾਡੈਸੀਮਲ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "60",
+    "46",
+    "6A",
+    "64"
+   ],
+   "explanation": "6 × 16 + 4 × 1 = 100।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-080",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the hexadecimal form of the decimal number 200?",
+   "options": [
+    "B8",
+    "C8",
+    "C6",
+    "D0"
+   ],
+   "explanation": "12 × 16 + 8 × 1 = 200."
+  },
+  "hi": {
+   "stem": "दशमलव संख्या 200 का हेक्साडेसिमल रूप क्या है?",
+   "options": [
+    "B8",
+    "C8",
+    "C6",
+    "D0"
+   ],
+   "explanation": "12 × 16 + 8 × 1 = 200।"
+  },
+  "pa": {
+   "stem": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ 200 ਦਾ ਹੈਕਸਾਡੈਸੀਮਲ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "B8",
+    "C8",
+    "C6",
+    "D0"
+   ],
+   "explanation": "12 × 16 + 8 × 1 = 200।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-081",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is the octal form of the binary number 110101?",
+   "options": [
+    "65",
+    "53",
+    "56",
+    "75"
+   ],
+   "explanation": "Bits are taken in threes: 110 = 6, 101 = 5."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 110101 का ऑक्टल रूप क्या है?",
+   "options": [
+    "65",
+    "53",
+    "56",
+    "75"
+   ],
+   "explanation": "बिट तीन-तीन के समूह में: 110 = 6, 101 = 5।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 110101 ਦਾ ਔਕਟਲ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "65",
+    "53",
+    "56",
+    "75"
+   ],
+   "explanation": "ਬਿੱਟ ਤਿੰਨ-ਤਿੰਨ ਦੇ ਸਮੂਹ ਵਿੱਚ: 110 = 6, 101 = 5।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-082",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the octal form of the binary number 1111011?",
+   "options": [
+    "123",
+    "137",
+    "173",
+    "371"
+   ],
+   "explanation": "Bits are taken in threes: 001 = 1, 111 = 7, 011 = 3."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 1111011 का ऑक्टल रूप क्या है?",
+   "options": [
+    "123",
+    "137",
+    "173",
+    "371"
+   ],
+   "explanation": "बिट तीन-तीन के समूह में: 001 = 1, 111 = 7, 011 = 3।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 1111011 ਦਾ ਔਕਟਲ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "123",
+    "137",
+    "173",
+    "371"
+   ],
+   "explanation": "ਬਿੱਟ ਤਿੰਨ-ਤਿੰਨ ਦੇ ਸਮੂਹ ਵਿੱਚ: 001 = 1, 111 = 7, 011 = 3।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-083",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the octal form of the binary number 100010?",
+   "options": [
+    "34",
+    "42",
+    "24",
+    "44"
+   ],
+   "explanation": "Bits are taken in threes: 100 = 4, 010 = 2."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 100010 का ऑक्टल रूप क्या है?",
+   "options": [
+    "34",
+    "42",
+    "24",
+    "44"
+   ],
+   "explanation": "बिट तीन-तीन के समूह में: 100 = 4, 010 = 2।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 100010 ਦਾ ਔਕਟਲ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "34",
+    "42",
+    "24",
+    "44"
+   ],
+   "explanation": "ਬਿੱਟ ਤਿੰਨ-ਤਿੰਨ ਦੇ ਸਮੂਹ ਵਿੱਚ: 100 = 4, 010 = 2।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-084",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is the binary form of the octal number 52?",
+   "options": [
+    "10101",
+    "101011",
+    "110010",
+    "101010"
+   ],
+   "explanation": "Bits are taken in threes: 101 = 5, 010 = 2."
+  },
+  "hi": {
+   "stem": "ऑक्टल संख्या 52 का बाइनरी रूप क्या है?",
+   "options": [
+    "10101",
+    "101011",
+    "110010",
+    "101010"
+   ],
+   "explanation": "बिट तीन-तीन के समूह में: 101 = 5, 010 = 2।"
+  },
+  "pa": {
+   "stem": "ਔਕਟਲ ਸੰਖਿਆ 52 ਦਾ ਬਾਈਨਰੀ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "10101",
+    "101011",
+    "110010",
+    "101010"
+   ],
+   "explanation": "ਬਿੱਟ ਤਿੰਨ-ਤਿੰਨ ਦੇ ਸਮੂਹ ਵਿੱਚ: 101 = 5, 010 = 2।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-085",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is the binary form of the octal number 74?",
+   "options": [
+    "100111",
+    "111011",
+    "110100",
+    "111100"
+   ],
+   "explanation": "Bits are taken in threes: 111 = 7, 100 = 4."
+  },
+  "hi": {
+   "stem": "ऑक्टल संख्या 74 का बाइनरी रूप क्या है?",
+   "options": [
+    "100111",
+    "111011",
+    "110100",
+    "111100"
+   ],
+   "explanation": "बिट तीन-तीन के समूह में: 111 = 7, 100 = 4।"
+  },
+  "pa": {
+   "stem": "ਔਕਟਲ ਸੰਖਿਆ 74 ਦਾ ਬਾਈਨਰੀ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "100111",
+    "111011",
+    "110100",
+    "111100"
+   ],
+   "explanation": "ਬਿੱਟ ਤਿੰਨ-ਤਿੰਨ ਦੇ ਸਮੂਹ ਵਿੱਚ: 111 = 7, 100 = 4।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-086",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the hexadecimal form of the binary number 10011101?",
+   "options": [
+    "D9",
+    "9D",
+    "9B",
+    "8D"
+   ],
+   "explanation": "Bits are taken in fours: 1001 = 9, 1101 = D."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 10011101 का हेक्साडेसिमल रूप क्या है?",
+   "options": [
+    "D9",
+    "9D",
+    "9B",
+    "8D"
+   ],
+   "explanation": "बिट चार-चार के समूह में: 1001 = 9, 1101 = D।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 10011101 ਦਾ ਹੈਕਸਾਡੈਸੀਮਲ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "D9",
+    "9D",
+    "9B",
+    "8D"
+   ],
+   "explanation": "ਬਿੱਟ ਚਾਰ-ਚਾਰ ਦੇ ਸਮੂਹ ਵਿੱਚ: 1001 = 9, 1101 = D।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-087",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the hexadecimal form of the binary number 1011100?",
+   "options": [
+    "C5",
+    "5A",
+    "5C",
+    "92"
+   ],
+   "explanation": "Bits are taken in fours: 0101 = 5, 1100 = C."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 1011100 का हेक्साडेसिमल रूप क्या है?",
+   "options": [
+    "C5",
+    "5A",
+    "5C",
+    "92"
+   ],
+   "explanation": "बिट चार-चार के समूह में: 0101 = 5, 1100 = C।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 1011100 ਦਾ ਹੈਕਸਾਡੈਸੀਮਲ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "C5",
+    "5A",
+    "5C",
+    "92"
+   ],
+   "explanation": "ਬਿੱਟ ਚਾਰ-ਚਾਰ ਦੇ ਸਮੂਹ ਵਿੱਚ: 0101 = 5, 1100 = C।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-088",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is the hexadecimal form of the binary number 11100111?",
+   "options": [
+    "E7",
+    "7E",
+    "D7",
+    "E6"
+   ],
+   "explanation": "Bits are taken in fours: 1110 = E, 0111 = 7."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 11100111 का हेक्साडेसिमल रूप क्या है?",
+   "options": [
+    "E7",
+    "7E",
+    "D7",
+    "E6"
+   ],
+   "explanation": "बिट चार-चार के समूह में: 1110 = E, 0111 = 7।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 11100111 ਦਾ ਹੈਕਸਾਡੈਸੀਮਲ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "E7",
+    "7E",
+    "D7",
+    "E6"
+   ],
+   "explanation": "ਬਿੱਟ ਚਾਰ-ਚਾਰ ਦੇ ਸਮੂਹ ਵਿੱਚ: 1110 = E, 0111 = 7।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-089",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the hexadecimal form of the binary number 111011?",
+   "options": [
+    "B3",
+    "3B",
+    "59",
+    "3D"
+   ],
+   "explanation": "Bits are taken in fours: 0011 = 3, 1011 = B."
+  },
+  "hi": {
+   "stem": "बाइनरी संख्या 111011 का हेक्साडेसिमल रूप क्या है?",
+   "options": [
+    "B3",
+    "3B",
+    "59",
+    "3D"
+   ],
+   "explanation": "बिट चार-चार के समूह में: 0011 = 3, 1011 = B।"
+  },
+  "pa": {
+   "stem": "ਬਾਈਨਰੀ ਸੰਖਿਆ 111011 ਦਾ ਹੈਕਸਾਡੈਸੀਮਲ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "B3",
+    "3B",
+    "59",
+    "3D"
+   ],
+   "explanation": "ਬਿੱਟ ਚਾਰ-ਚਾਰ ਦੇ ਸਮੂਹ ਵਿੱਚ: 0011 = 3, 1011 = B।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-090",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is the binary form of the hexadecimal number D6?",
+   "options": [
+    "11000110",
+    "11010101",
+    "10110110",
+    "11010110"
+   ],
+   "explanation": "Bits are taken in fours: 1101 = D, 0110 = 6."
+  },
+  "hi": {
+   "stem": "हेक्साडेसिमल संख्या D6 का बाइनरी रूप क्या है?",
+   "options": [
+    "11000110",
+    "11010101",
+    "10110110",
+    "11010110"
+   ],
+   "explanation": "बिट चार-चार के समूह में: 1101 = D, 0110 = 6।"
+  },
+  "pa": {
+   "stem": "ਹੈਕਸਾਡੈਸੀਮਲ ਸੰਖਿਆ D6 ਦਾ ਬਾਈਨਰੀ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "11000110",
+    "11010101",
+    "10110110",
+    "11010110"
+   ],
+   "explanation": "ਬਿੱਟ ਚਾਰ-ਚਾਰ ਦੇ ਸਮੂਹ ਵਿੱਚ: 1101 = D, 0110 = 6।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-091",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is the binary form of the hexadecimal number A5?",
+   "options": [
+    "10100101",
+    "10110101",
+    "10100110",
+    "10010101"
+   ],
+   "explanation": "Bits are taken in fours: 1010 = A, 0101 = 5."
+  },
+  "hi": {
+   "stem": "हेक्साडेसिमल संख्या A5 का बाइनरी रूप क्या है?",
+   "options": [
+    "10100101",
+    "10110101",
+    "10100110",
+    "10010101"
+   ],
+   "explanation": "बिट चार-चार के समूह में: 1010 = A, 0101 = 5।"
+  },
+  "pa": {
+   "stem": "ਹੈਕਸਾਡੈਸੀਮਲ ਸੰਖਿਆ A5 ਦਾ ਬਾਈਨਰੀ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "10100101",
+    "10110101",
+    "10100110",
+    "10010101"
+   ],
+   "explanation": "ਬਿੱਟ ਚਾਰ-ਚਾਰ ਦੇ ਸਮੂਹ ਵਿੱਚ: 1010 = A, 0101 = 5।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-092",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the binary form of the hexadecimal number 9F?",
+   "options": [
+    "10101111",
+    "10011110",
+    "10011111",
+    "10001111"
+   ],
+   "explanation": "Bits are taken in fours: 1001 = 9, 1111 = F."
+  },
+  "hi": {
+   "stem": "हेक्साडेसिमल संख्या 9F का बाइनरी रूप क्या है?",
+   "options": [
+    "10101111",
+    "10011110",
+    "10011111",
+    "10001111"
+   ],
+   "explanation": "बिट चार-चार के समूह में: 1001 = 9, 1111 = F।"
+  },
+  "pa": {
+   "stem": "ਹੈਕਸਾਡੈਸੀਮਲ ਸੰਖਿਆ 9F ਦਾ ਬਾਈਨਰੀ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "10101111",
+    "10011110",
+    "10011111",
+    "10001111"
+   ],
+   "explanation": "ਬਿੱਟ ਚਾਰ-ਚਾਰ ਦੇ ਸਮੂਹ ਵਿੱਚ: 1001 = 9, 1111 = F।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-093",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which logic gate gives 1 when any one or more of its inputs is 1?",
+   "options": [
+    "AND",
+    "NOR",
+    "OR",
+    "NOT"
+   ],
+   "explanation": "It gives 0 only when all inputs are 0."
+  },
+  "hi": {
+   "stem": "कोई एक या अधिक इनपुट 1 होने पर कौन-सा लॉजिक गेट 1 देता है?",
+   "options": [
+    "AND",
+    "NOR",
+    "OR",
+    "NOT"
+   ],
+   "explanation": "यह 0 तभी देता है जब सभी इनपुट 0 हों।"
+  },
+  "pa": {
+   "stem": "ਕੋਈ ਇੱਕ ਜਾਂ ਵੱਧ ਇਨਪੁਟ 1 ਹੋਣ ਉੱਤੇ ਕਿਹੜਾ ਲੌਜਿਕ ਗੇਟ 1 ਦਿੰਦਾ ਹੈ?",
+   "options": [
+    "AND",
+    "NOR",
+    "OR",
+    "NOT"
+   ],
+   "explanation": "ਇਹ 0 ਉਦੋਂ ਹੀ ਦਿੰਦਾ ਹੈ ਜਦੋਂ ਸਾਰੇ ਇਨਪੁਟ 0 ਹੋਣ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-094",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which two-input gate gives 1 only when the two inputs are different?",
+   "options": [
+    "XOR",
+    "XNOR",
+    "AND",
+    "NOR"
+   ],
+   "explanation": "XNOR gives 1 when the two inputs are the same."
+  },
+  "hi": {
+   "stem": "दो इनपुट वाला कौन-सा गेट केवल अलग-अलग इनपुट होने पर 1 देता है?",
+   "options": [
+    "XOR",
+    "XNOR",
+    "AND",
+    "NOR"
+   ],
+   "explanation": "XNOR दोनों इनपुट समान होने पर 1 देता है।"
+  },
+  "pa": {
+   "stem": "ਦੋ ਇਨਪੁਟ ਵਾਲਾ ਕਿਹੜਾ ਗੇਟ ਸਿਰਫ਼ ਵੱਖਰੇ-ਵੱਖਰੇ ਇਨਪੁਟ ਹੋਣ ਉੱਤੇ 1 ਦਿੰਦਾ ਹੈ?",
+   "options": [
+    "XOR",
+    "XNOR",
+    "AND",
+    "NOR"
+   ],
+   "explanation": "XNOR ਦੋਵੇਂ ਇਨਪੁਟ ਇੱਕੋ ਜਿਹੇ ਹੋਣ ਉੱਤੇ 1 ਦਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-095",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Both inputs of a NAND gate are 1. What is the output?",
+   "options": [
+    "1",
+    "2",
+    "10",
+    "0"
+   ],
+   "explanation": "NAND is AND followed by NOT."
+  },
+  "hi": {
+   "stem": "NAND गेट के दोनों इनपुट 1 हैं। आउटपुट क्या होगा?",
+   "options": [
+    "1",
+    "2",
+    "10",
+    "0"
+   ],
+   "explanation": "NAND का अर्थ है AND के बाद NOT।"
+  },
+  "pa": {
+   "stem": "NAND ਗੇਟ ਦੇ ਦੋਵੇਂ ਇਨਪੁਟ 1 ਹਨ। ਆਊਟਪੁਟ ਕੀ ਹੋਵੇਗਾ?",
+   "options": [
+    "1",
+    "2",
+    "10",
+    "0"
+   ],
+   "explanation": "NAND ਦਾ ਅਰਥ ਹੈ AND ਤੋਂ ਬਾਅਦ NOT।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-096",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "A NOR gate gives 1 when its two inputs are",
+   "options": [
+    "0 and 1",
+    "0 and 0",
+    "1 and 0",
+    "1 and 1"
+   ],
+   "explanation": "NOR is OR followed by NOT."
+  },
+  "hi": {
+   "stem": "NOR गेट 1 कब देता है, जब उसके दो इनपुट क्या हों?",
+   "options": [
+    "0 और 1",
+    "0 और 0",
+    "1 और 0",
+    "1 और 1"
+   ],
+   "explanation": "NOR का अर्थ है OR के बाद NOT।"
+  },
+  "pa": {
+   "stem": "NOR ਗੇਟ 1 ਕਦੋਂ ਦਿੰਦਾ ਹੈ, ਜਦੋਂ ਉਸ ਦੇ ਦੋ ਇਨਪੁਟ ਕੀ ਹੋਣ?",
+   "options": [
+    "0 ਅਤੇ 1",
+    "0 ਅਤੇ 0",
+    "1 ਅਤੇ 0",
+    "1 ਅਤੇ 1"
+   ],
+   "explanation": "NOR ਦਾ ਅਰਥ ਹੈ OR ਤੋਂ ਬਾਅਦ NOT।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-097",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In Boolean algebra, what is the value of A + 1?",
+   "options": [
+    "1",
+    "A",
+    "0",
+    "2A"
+   ],
+   "explanation": "Here + means OR, and anything OR 1 is 1."
+  },
+  "hi": {
+   "stem": "बूलियन बीजगणित में A + 1 का मान क्या है?",
+   "options": [
+    "1",
+    "A",
+    "0",
+    "2A"
+   ],
+   "explanation": "यहाँ + का अर्थ OR है, और किसी का भी 1 के साथ OR 1 होता है।"
+  },
+  "pa": {
+   "stem": "ਬੂਲੀਅਨ ਬੀਜਗਣਿਤ ਵਿੱਚ A + 1 ਦਾ ਮੁੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "1",
+    "A",
+    "0",
+    "2A"
+   ],
+   "explanation": "ਇੱਥੇ + ਦਾ ਅਰਥ OR ਹੈ, ਅਤੇ ਕਿਸੇ ਦਾ ਵੀ 1 ਨਾਲ OR 1 ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-098",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The algebra of true and false, used in computer circuits, is named after",
+   "options": [
+    "Charles Babbage",
+    "Blaise Pascal",
+    "George Boole",
+    "Alan Turing"
+   ],
+   "explanation": "He was an English mathematician of the 19th century."
+  },
+  "hi": {
+   "stem": "कंप्यूटर परिपथों में काम आने वाला सत्य-असत्य का बीजगणित किसके नाम पर है?",
+   "options": [
+    "चार्ल्स बैबेज",
+    "ब्लेज पास्कल",
+    "जॉर्ज बूल",
+    "एलन ट्यूरिंग"
+   ],
+   "explanation": "वे 19वीं सदी के अंग्रेज गणितज्ञ थे।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਿਊਟਰ ਸਰਕਟਾਂ ਵਿੱਚ ਕੰਮ ਆਉਣ ਵਾਲਾ ਸੱਚ-ਝੂਠ ਦਾ ਬੀਜਗਣਿਤ ਕਿਸ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ?",
+   "options": [
+    "ਚਾਰਲਸ ਬੈਬੇਜ",
+    "ਬਲੇਜ਼ ਪਾਸਕਲ",
+    "ਜਾਰਜ ਬੂਲ",
+    "ਐਲਨ ਟਿਊਰਿੰਗ"
+   ],
+   "explanation": "ਉਹ 19ਵੀਂ ਸਦੀ ਦਾ ਅੰਗਰੇਜ਼ ਗਣਿਤ-ਵਿਗਿਆਨੀ ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-099",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "How is the decimal number 59 written in BCD?",
+   "options": [
+    "0111 1001",
+    "0101 1001",
+    "1001 0101",
+    "0011 1011"
+   ],
+   "explanation": "5 = 0101, 9 = 1001."
+  },
+  "hi": {
+   "stem": "दशमलव संख्या 59 को BCD में कैसे लिखते हैं?",
+   "options": [
+    "0111 1001",
+    "0101 1001",
+    "1001 0101",
+    "0011 1011"
+   ],
+   "explanation": "5 = 0101, 9 = 1001।"
+  },
+  "pa": {
+   "stem": "ਦਸ਼ਮਲਵ ਸੰਖਿਆ 59 ਨੂੰ BCD ਵਿੱਚ ਕਿਵੇਂ ਲਿਖਦੇ ਹਾਂ?",
+   "options": [
+    "0111 1001",
+    "0101 1001",
+    "1001 0101",
+    "0011 1011"
+   ],
+   "explanation": "5 = 0101, 9 = 1001।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-100",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which code was made by IBM for its mainframe computers?",
+   "options": [
+    "ASCII",
+    "Unicode",
+    "ISCII",
+    "EBCDIC"
+   ],
+   "explanation": "It uses 8 bits for each character."
+  },
+  "hi": {
+   "stem": "IBM ने अपने मेनफ्रेम कंप्यूटरों के लिए कौन-सा कोड बनाया?",
+   "options": [
+    "ASCII",
+    "Unicode",
+    "ISCII",
+    "EBCDIC"
+   ],
+   "explanation": "इसमें हर अक्षर के लिए 8 बिट होते हैं।"
+  },
+  "pa": {
+   "stem": "IBM ਨੇ ਆਪਣੇ ਮੇਨਫ੍ਰੇਮ ਕੰਪਿਊਟਰਾਂ ਲਈ ਕਿਹੜਾ ਕੋਡ ਬਣਾਇਆ?",
+   "options": [
+    "ASCII",
+    "Unicode",
+    "ISCII",
+    "EBCDIC"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਹਰ ਅੱਖਰ ਲਈ 8 ਬਿੱਟ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-101",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which code was made for writing Indian scripts on computers?",
+   "options": [
+    "EBCDIC",
+    "ASCII",
+    "BCD",
+    "ISCII"
+   ],
+   "explanation": "Unicode has now largely taken its place."
+  },
+  "hi": {
+   "stem": "भारतीय लिपियों को कंप्यूटर पर लिखने के लिए कौन-सा कोड बनाया गया?",
+   "options": [
+    "EBCDIC",
+    "ASCII",
+    "BCD",
+    "ISCII"
+   ],
+   "explanation": "अब इसकी जगह अधिकतर यूनिकोड ने ले ली है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤੀ ਲਿਪੀਆਂ ਨੂੰ ਕੰਪਿਊਟਰ ਉੱਤੇ ਲਿਖਣ ਲਈ ਕਿਹੜਾ ਕੋਡ ਬਣਾਇਆ ਗਿਆ?",
+   "options": [
+    "EBCDIC",
+    "ASCII",
+    "BCD",
+    "ISCII"
+   ],
+   "explanation": "ਹੁਣ ਇਸ ਦੀ ਥਾਂ ਬਹੁਤਾ ਕਰਕੇ ਯੂਨੀਕੋਡ ਨੇ ਲੈ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-102",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "An extra bit added to data to find errors is called the",
+   "options": [
+    "sign bit",
+    "parity bit",
+    "start bit",
+    "carry bit"
+   ],
+   "explanation": "It makes the total number of 1s even or odd."
+  },
+  "hi": {
+   "stem": "त्रुटि पकड़ने के लिए डाटा में जोड़ा गया अतिरिक्त बिट क्या कहलाता है?",
+   "options": [
+    "साइन बिट",
+    "पैरिटी बिट",
+    "स्टार्ट बिट",
+    "कैरी बिट"
+   ],
+   "explanation": "इससे 1 की कुल संख्या सम या विषम हो जाती है।"
+  },
+  "pa": {
+   "stem": "ਗ਼ਲਤੀ ਫੜਨ ਲਈ ਡਾਟੇ ਵਿੱਚ ਜੋੜਿਆ ਵਾਧੂ ਬਿੱਟ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਾਈਨ ਬਿੱਟ",
+    "ਪੈਰਿਟੀ ਬਿੱਟ",
+    "ਸਟਾਰਟ ਬਿੱਟ",
+    "ਕੈਰੀ ਬਿੱਟ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ 1 ਦੀ ਕੁੱਲ ਗਿਣਤੀ ਜਿਸਤ ਜਾਂ ਟਾਂਕ ਹੋ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-103",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The ASCII value of ‘A’ is 65. What is the value of ‘M’?",
+   "options": [
+    "76",
+    "78",
+    "77",
+    "109"
+   ],
+   "explanation": "65 + 12 = 77."
+  },
+  "hi": {
+   "stem": "‘A’ का ASCII मान 65 है। ‘M’ का मान क्या है?",
+   "options": [
+    "76",
+    "78",
+    "77",
+    "109"
+   ],
+   "explanation": "65 + 12 = 77।"
+  },
+  "pa": {
+   "stem": "‘A’ ਦਾ ASCII ਮੁੱਲ 65 ਹੈ। ‘M’ ਦਾ ਮੁੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "76",
+    "78",
+    "77",
+    "109"
+   ],
+   "explanation": "65 + 12 = 77।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-104",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The ASCII value of ‘A’ is 65. What is the value of ‘Z’?",
+   "options": [
+    "90",
+    "91",
+    "89",
+    "122"
+   ],
+   "explanation": "65 + 25 = 90."
+  },
+  "hi": {
+   "stem": "‘A’ का ASCII मान 65 है। ‘Z’ का मान क्या है?",
+   "options": [
+    "90",
+    "91",
+    "89",
+    "122"
+   ],
+   "explanation": "65 + 25 = 90।"
+  },
+  "pa": {
+   "stem": "‘A’ ਦਾ ASCII ਮੁੱਲ 65 ਹੈ। ‘Z’ ਦਾ ਮੁੱਲ ਕੀ ਹੈ?",
+   "options": [
+    "90",
+    "91",
+    "89",
+    "122"
+   ],
+   "explanation": "65 + 25 = 90।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-105",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the difference between the ASCII values of ‘a’ and ‘A’?",
+   "options": [
+    "26",
+    "32",
+    "48",
+    "65"
+   ],
+   "explanation": "97 – 65 = 32."
+  },
+  "hi": {
+   "stem": "‘a’ और ‘A’ के ASCII मानों में कितना अंतर है?",
+   "options": [
+    "26",
+    "32",
+    "48",
+    "65"
+   ],
+   "explanation": "97 – 65 = 32।"
+  },
+  "pa": {
+   "stem": "‘a’ ਅਤੇ ‘A’ ਦੇ ASCII ਮੁੱਲਾਂ ਵਿੱਚ ਕਿੰਨਾ ਫ਼ਰਕ ਹੈ?",
+   "options": [
+    "26",
+    "32",
+    "48",
+    "65"
+   ],
+   "explanation": "97 – 65 = 32।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-106",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-008",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Extended ASCII, with 8 bits, can have how many characters?",
+   "options": [
+    "128",
+    "64",
+    "512",
+    "256"
+   ],
+   "explanation": "Standard ASCII has 7 bits."
+  },
+  "hi": {
+   "stem": "8 बिट वाले एक्सटेंडेड ASCII में कितने अक्षर-चिह्न हो सकते हैं?",
+   "options": [
+    "128",
+    "64",
+    "512",
+    "256"
+   ],
+   "explanation": "मानक ASCII में 7 बिट होते हैं।"
+  },
+  "pa": {
+   "stem": "8 ਬਿੱਟਾਂ ਵਾਲੇ ਐਕਸਟੈਂਡਡ ASCII ਵਿੱਚ ਕਿੰਨੇ ਅੱਖਰ-ਚਿੰਨ੍ਹ ਹੋ ਸਕਦੇ ਹਨ?",
+   "options": [
+    "128",
+    "64",
+    "512",
+    "256"
+   ],
+   "explanation": "ਮਿਆਰੀ ASCII ਵਿੱਚ 7 ਬਿੱਟ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-008-CUR-107",
+  "packageId": "COM-008",
+  "cpId": "COM-008-CP-001",
+  "qlId": "COM-008-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which form of Unicode is used most on web pages?",
+   "options": [
+    "UTF-8",
+    "UTF-16",
+    "UTF-32",
+    "UTF-7"
+   ],
+   "explanation": "It uses 1 to 4 bytes for each character."
+  },
+  "hi": {
+   "stem": "वेब पृष्ठों पर यूनिकोड का कौन-सा रूप सबसे अधिक चलता है?",
+   "options": [
+    "UTF-8",
+    "UTF-16",
+    "UTF-32",
+    "UTF-7"
+   ],
+   "explanation": "इसमें हर अक्षर के लिए 1 से 4 बाइट लगते हैं।"
+  },
+  "pa": {
+   "stem": "ਵੈੱਬ ਪੰਨਿਆਂ ਉੱਤੇ ਯੂਨੀਕੋਡ ਦਾ ਕਿਹੜਾ ਰੂਪ ਸਭ ਤੋਂ ਵੱਧ ਚੱਲਦਾ ਹੈ?",
+   "options": [
+    "UTF-8",
+    "UTF-16",
+    "UTF-32",
+    "UTF-7"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਹਰ ਅੱਖਰ ਲਈ 1 ਤੋਂ 4 ਬਾਈਟ ਲੱਗਦੇ ਹਨ।"
   }
  }
 ]
