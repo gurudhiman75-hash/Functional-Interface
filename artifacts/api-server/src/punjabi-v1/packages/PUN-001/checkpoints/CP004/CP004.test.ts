@@ -1,3 +1,11 @@
+import {readFileSync, existsSync} from "node:fs";
+const adjacent=new URL("./vocabulary.tsv",import.meta.url);
+const evidence=new Set(readFileSync(existsSync(adjacent)?adjacent:"src/punjabi-v1/packages/PUN-001/checkpoints/CP004/vocabulary.tsv","utf8").trimEnd().split(/\r?\n/).slice(1).map(line=>{
+  const [first,second,basis]=line.split("\t");
+  assert(basis && basis!=="-");
+  return first+"|"+second;
+}));
+assert.equal(evidence.size,204);
 import assert from "node:assert/strict";
 import {
   CP004_AGREEMENT_CONTEXTS,
@@ -9,11 +17,11 @@ import {
 import { CP004_FAMILIES, getCP004BreadthReport } from "./generator";
 
 const banned=/(ਟਕਸਾਲੀ|ਸਿੱਧੇ ਅਰਥ|ਪ੍ਰਮਾਣਿਤ|ਬਾਕੀ ਤਿੰਨ|ਬਾਕੀ ਤਿੰਨੇ|ਬਾਕੀ ਵਿਕਲਪ|ਟ੍ਰਿਕ|ਸ਼ਾਰਟਕੱਟ)/u;
-assert.equal(CP004_GENDER_PAIRS.length,58);
-assert.equal(CP004_TRANSFORM_SAFE_GENDER_PAIRS.length,39);
-assert.equal(CP004_NUMBER_PAIRS.length,66);
-assert.equal(CP004_DIRECT_NUMBER_PAIRS.length,59);
-assert.equal(CP004_AGREEMENT_CONTEXTS.length,12);
+assert.equal(CP004_GENDER_PAIRS.length,86);
+assert.equal(CP004_TRANSFORM_SAFE_GENDER_PAIRS.length,64);
+assert.equal(CP004_NUMBER_PAIRS.length,242);
+assert.equal(CP004_DIRECT_NUMBER_PAIRS.length,209);
+assert.equal(CP004_AGREEMENT_CONTEXTS.length,60);
 assert.equal(CP004_FAMILIES.length,9);
 
 const genderIds=new Set<string>(),masculine=new Set<string>(),feminine=new Set<string>();
@@ -21,25 +29,26 @@ for(const a of CP004_GENDER_PAIRS){
   assert(!genderIds.has(a.id),a.id+": duplicate gender id");genderIds.add(a.id);
   assert(!masculine.has(a.masculine),a.id+": duplicate masculine source");masculine.add(a.masculine);
   assert(!feminine.has(a.feminine),a.id+": duplicate feminine target");feminine.add(a.feminine);
-  assert(a.donorIds.length>=1||a.priorApprovedIds.length>=1,a.id+": provenance required");
+  assert(a.donorIds.length>=1||a.priorApprovedIds.length>=1||(a.id.startsWith("GEN-X")&&evidence.has(a.masculine+"|"+a.feminine)),a.id+": provenance required");
   assert.equal(a.sourceStatus,"REVIEW_PENDING");
   assert.equal(a.masculine,a.masculine.normalize("NFC"));
   assert.equal(a.feminine,a.feminine.normalize("NFC"));
   assert(!/[A-Za-z]/.test(a.masculine+a.feminine));
   if(a.transformSafe)assert.equal(a.kind,"MORPHOLOGICAL_PAIR",a.id+": only morphological pairs may transform directly");
 }
-for(const forbidden of ["ਵਰ","ਜਵਾਈ","ਸੰਤ","ਤੋਤਾ","ਸੁਨਿਆਰ"]){
+for(const forbidden of ["ਵਰ","ਜਵਾਈ","ਸੰਤ","ਸੁਨਿਆਰ"]){
   assert(!CP004_GENDER_PAIRS.some(x=>x.masculine===forbidden),forbidden+": excluded ambiguous/weak gender authority leaked");
 }
 assert(!CP004_GENDER_PAIRS.some(x=>x.masculine==="ਊਠ"&&x.feminine==="ਊਠਣੀ"),"ambiguous camel derivative leaked");
 assert(CP004_GENDER_PAIRS.some(x=>x.masculine==="ਊਠ"&&x.feminine==="ਡਾਚੀ"),"audited camel lexical counterpart missing");
 
+assert(CP004_GENDER_PAIRS.some(a=>a.masculine==="ਤੋਤਾ"&&a.feminine==="ਤੋਤੀ"));
 const numberIds=new Set<string>(),singulars=new Set<string>(),plurals=new Set<string>();
 for(const a of CP004_NUMBER_PAIRS){
   assert(!numberIds.has(a.id),a.id+": duplicate number id");numberIds.add(a.id);
   assert(!singulars.has(a.singular),a.id+": duplicate singular source");singulars.add(a.singular);
   assert(!plurals.has(a.plural),a.id+": duplicate plural target");plurals.add(a.plural);
-  assert(a.donorIds.length>=1||a.priorApprovedIds.length>=1,a.id+": provenance required");
+  assert(a.donorIds.length>=1||a.priorApprovedIds.length>=1||(a.id.startsWith("NUM-X")&&evidence.has(a.singular+"|"+a.plural)),a.id+": provenance required");
   assert.equal(a.sourceStatus,"REVIEW_PENDING");
   assert.equal(a.singular,a.singular.normalize("NFC"));
   assert.equal(a.plural,a.plural.normalize("NFC"));
@@ -61,15 +70,15 @@ for(const a of CP004_AGREEMENT_CONTEXTS){
 }
 
 const breadth=getCP004BreadthReport();
-assert.equal(breadth.genderAuthorityCount,58);
-assert.equal(breadth.transformSafeGenderCount,39);
-assert.equal(breadth.numberAuthorityCount,66);
-assert.equal(breadth.directNumberAuthorityCount,59);
-assert.equal(breadth.agreementContextCount,12);
-assert.equal(breadth.totalAtomicAuthorities,136);
+assert.equal(breadth.genderAuthorityCount,86);
+assert.equal(breadth.transformSafeGenderCount,64);
+assert.equal(breadth.numberAuthorityCount,242);
+assert.equal(breadth.directNumberAuthorityCount,209);
+assert.equal(breadth.agreementContextCount,60);
+assert.equal(breadth.totalAtomicAuthorities,388);
 assert.equal(breadth.familyCount,9);
-assert.deepEqual(breadth.capacities,{F01:78,F02:58,F03:954,F04:59,F05:59,F06:66,F07:12,F08:48,F09:528});
-assert.equal(breadth.totalSemanticCapacity,1862);
+assert.deepEqual(breadth.capacities,{F01:128,F02:86,F03:2064,F04:209,F05:209,F06:242,F07:60,F08:240,F09:14160});
+assert.equal(breadth.totalSemanticCapacity,17398);
 
 const global=new Set<string>(),stemPatterns=new Map<string,Set<string>>();
 for(const family of CP004_FAMILIES){
@@ -95,19 +104,19 @@ for(const family of CP004_FAMILIES){
     }
   }
   assert.equal(local.size,capacity,family.familyId+": capacity mismatch");
-  if(family.familyId==="F01")assert.equal(firstCoverage.size,39,"F01 must reach every transform-safe gender authority");
-  if(family.familyId==="F02"||family.familyId==="F03")assert.equal(firstCoverage.size,58,family.familyId+": all gender authorities must be reachable");
-  if(family.familyId==="F04"||family.familyId==="F05")assert.equal(firstCoverage.size,59,family.familyId+": all direct-safe number authorities must be reachable");
-  if(family.familyId==="F06")assert.equal(firstCoverage.size,66,"F06 must reach every number authority including invariable forms");
-  if(family.familyId==="F07"||family.familyId==="F08")assert.equal(firstCoverage.size,12,family.familyId+": every context must be reachable");
-  if(family.familyId==="F09"){assert.equal(firstCoverage.size,12);assert.equal(secondCoverage.size,12);}
+  if(family.familyId==="F01")assert.equal(firstCoverage.size,64,"F01 must reach every transform-safe gender authority");
+  if(family.familyId==="F02"||family.familyId==="F03")assert.equal(firstCoverage.size,86,family.familyId+": all gender authorities must be reachable");
+  if(family.familyId==="F04"||family.familyId==="F05")assert.equal(firstCoverage.size,209,family.familyId+": all direct-safe number authorities must be reachable");
+  if(family.familyId==="F06")assert.equal(firstCoverage.size,242,"F06 must reach every number authority including invariable forms");
+  if(family.familyId==="F07"||family.familyId==="F08")assert.equal(firstCoverage.size,60,family.familyId+": every context must be reachable");
+  if(family.familyId==="F09"){assert.equal(firstCoverage.size,60);assert.equal(secondCoverage.size,60);}
   assert(patterns.size>1,family.familyId+": fixed stem repetition is not allowed");
 }
-assert.equal(global.size,1862);
+assert.equal(global.size,17398);
 
 const f04=CP004_FAMILIES.find(x=>x.familyId==="F04")!;
 const f05=CP004_FAMILIES.find(x=>x.familyId==="F05")!;
-for(let seed=1;seed<=59;seed++){
+for(let seed=1;seed<=209;seed++){
   const q4=f04.generate(seed,"Easy"),a4=CP004_NUMBER_PAIRS.find(x=>x.id===q4.metadata.authorityIds[0])!;
   const q5=f05.generate(seed,"Easy"),a5=CP004_NUMBER_PAIRS.find(x=>x.id===q5.metadata.authorityIds[0])!;
   assert(a4.directSafe&&a5.directSafe,"invariable number authority leaked into direct transformation");
