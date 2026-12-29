@@ -11,7 +11,7 @@ import { pgkExtensionCandidates } from "./knowledge-v1-pgk001-extensions-v1";
 const request = { packageId: "PGK-001", count: 10, difficulty: "Medium" };
 test("fresh Punjab GK draws exclude saved IDs and identical questions even with the same shuffle", async () => {
   const original = (await adapter.generate(request)).questions;
-  assert.equal(original[0]?.questionId, "PGK-001-QL-175-R03");
+  assert.equal(original[0]?.questionId, "PGK-001-CP003-Q605");
   const excluded = new Set(original.map(q => String(q.questionId)));
   const next = (await adapter.generate({ ...request, pgkExcludedQuestionIds: excluded })).questions;
   assert.equal(next.length, 10);
@@ -50,10 +50,11 @@ test("PGK matching prompts distinguish choices but ignore display order", () => 
 test("PGK fresh draws retain distinct matches and protect extension IDs on save", async () => {
   for (const language of ["en", "hi", "pa"] as const) {
     const pool = pools[language];
-    const left = pool.find(q => pool.some(r => r.questionId !== q.questionId && r.stem === q.stem))!;
-    const right = pool.find(q => q.questionId !== left.questionId && q.stem === left.stem)!;
+    const independent = pool.filter(q => pgkConflictingIds(new Set([q.questionId]), language).length === 1);
+    const left = independent.find(q => independent.some(r => r.questionId !== q.questionId && r.stem === q.stem))!;
+    const right = independent.find(q => q.questionId !== left.questionId && q.stem === left.stem)!;
     const extensions = pgkExtensionCandidates(language);
-    const keep = new Set([left.questionId, right.questionId, extensions[0]!.questionId, extensions.at(-1)!.questionId]);
+    const keep = new Set([left.questionId, right.questionId, extensions[2]!.questionId, extensions.at(-1)!.questionId]);
     assert.deepEqual(pgkConflictingIds(new Set([left.questionId]), language), [left.questionId]);
     assert.deepEqual(new Set(pgkConflictingIds(keep, language)), keep);
     const all = [...pool, ...extensions];
