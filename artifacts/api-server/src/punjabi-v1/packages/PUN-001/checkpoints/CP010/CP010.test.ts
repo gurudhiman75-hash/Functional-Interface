@@ -5,7 +5,7 @@ import { CP010_FAMILIES,getCP010BreadthReport } from "./engine";
 const banned=/(ਟਕਸਾਲੀ|ਸਿੱਧੇ ਅਰਥ|ਪ੍ਰਮਾਣਿਤ|ਬਾਕੀ ਤਿੰਨ|ਬਾਕੀ ਵਿਕਲਪ|ਟ੍ਰਿਕ|ਸ਼ਾਰਟਕੱਟ)/u;
 assert.equal(CP010_AUTHORITIES.length,177);
 assert.equal(CP010_DOMAINS.length,10);
-assert.equal(CP010_FAMILIES.length,8);
+assert.equal(CP010_FAMILIES.length,12);
 
 const ids=new Set<string>(),words=new Set<string>(),phrases=new Set<string>();
 for(const a of CP010_AUTHORITIES){
@@ -45,11 +45,11 @@ for(const [word,phrase] of expectedCanonical){
 }
 
 const breadth=getCP010BreadthReport();
-assert.equal(breadth.totalAtomicAuthorities,177);
+assert.equal(breadth.totalAtomicAuthorities,241);
 assert.equal(breadth.totalDomains,10);
-assert.equal(breadth.orderedSameDomainPairs,4068);
-assert.equal(breadth.totalSemanticCapacity,25293);
-const expectedCapacity:Record<string,number>={F01:177,F02:177,F03:177,F04:177,F05:4068,F06:177,F07:4068,F08:16272};
+assert.equal(breadth.orderedSameDomainPairs,4064);
+assert.equal(breadth.totalSemanticCapacity,25525);
+const expectedCapacity:Record<string,number>={F01:177,F02:177,F03:177,F04:177,F05:4064,F06:177,F07:4064,F08:16256,F10:64,F11:64,F12:64,F13:64};
 
 const global=new Set<string>(),f08Outcomes=new Set<string>();
 for(const family of CP010_FAMILIES){
@@ -75,12 +75,72 @@ for(const family of CP010_FAMILIES){
   }
  }
  assert.equal(local.size,family.semanticCapacity,family.familyId+": semantic capacity mismatch");
- assert.equal(firstCoverage.size,177,family.familyId+": every authority must be reachable as the primary target");
+ assert.equal(firstCoverage.size,family.familyId>="F10"?64:177,family.familyId+": every authority must be reachable as the primary target");
  if(family.familyId==="F05"||family.familyId==="F07"||family.familyId==="F08"){
   assert.equal(secondCoverage.size,177,family.familyId+": every authority must be reachable in second position");
  }
 }
-assert.equal(global.size,25293);
+assert.equal(global.size,25525);
 assert.equal(f08Outcomes.size,4,"F08 must expose all four truth outcomes");
 console.log("CP010 retrofit exhaustive semantic gates passed: "+global.size+" governed questions");
 console.log(JSON.stringify({...breadth,domainSizes:Object.fromEntries(CP010_DOMAINS.map(d=>[d,cp010ItemsInDomain(d).length])),f08TruthOutcomes:[...f08Outcomes]},null,2));
+
+import {cases} from "./application";
+import {examples} from "./examples";
+assert.equal(cases.length,64);
+assert.equal(new Set([...words,...cases.map(x=>x.word)]).size,241);
+assert.equal(new Set(cases.map(x=>x.scene)).size,64);
+assert.equal(new Set(cases.map(x=>x.id)).size,64);
+for(const a of CP010_AUTHORITIES)assert(examples[a.id],a.id);
+const byPhrase=new Map([...CP010_AUTHORITIES.map(x=>[x.phrasePa,x.wordPa] as const),...cases.map(x=>[x.definition,x.word] as const)]);
+const verdicts=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"];
+const identities=new Set<string>();
+const totals=[0,0,0,0];
+function match(pair:string){
+ const [phrase,word]=pair.split(" — ");
+ assert(byPhrase.has(phrase!));
+ return byPhrase.get(phrase!)===word;
+}
+for(const f of CP010_FAMILIES){
+ const positions=[0,0,0,0];
+ assert(f.semanticCapacity%1009!==0);
+ for(let seed=1;seed<=f.semanticCapacity;seed++){
+  const q=f.generate(seed,f.targetDifficulties[0]!);
+  assert.deepEqual(q,f.generate(seed,q.difficulty));
+  const answer=q.options[q.correctIndex]!;
+  positions[q.correctIndex]!++;
+  const key=JSON.stringify([q.stem,[...q.options].sort()]);
+  assert(!identities.has(key),q.id);
+  identities.add(key);
+  const quoted=[...q.stem.matchAll(/‘(.*?)’(?!ਤੇ)/gu)].map(m=>m[1]!);
+  const lines=q.stem.split("\n");
+  switch(f.familyId){
+   case "F01":case "F03":assert.equal(byPhrase.get(quoted[0]!),answer);break;
+   case "F02":case "F04":assert.equal(byPhrase.get(answer),quoted[0]);break;
+   case "F05":case "F06":assert.deepEqual(q.options.filter(v=>match(v)===(f.familyId==="F06")),[answer]);break;
+   case "F07":{
+    const expected=q.metadata.authorityIds.slice(0,2).map(id=>CP010_AUTHORITIES.find(a=>a.id===id)!);
+    assert(q.stem.indexOf(expected[0]!.phrasePa)<q.stem.indexOf(expected[1]!.phrasePa));
+    assert.equal(answer,expected.map(x=>x.wordPa).join(" — "));
+    break;
+   }
+   case "F08":{
+    const score=(byPhrase.get(quoted[0]!)===quoted[1]?0:2)+(byPhrase.get(quoted[2]!)===quoted[3]?0:1);
+    assert.equal(answer,verdicts[score]);
+    assert.notEqual(quoted[1],quoted[3]);
+    break;
+   }
+   case "F10":assert.equal(cases.find(x=>q.stem.includes(x.scene))?.word,answer);break;
+   case "F11":assert.equal(cases.find(x=>x.word===quoted[0])?.scene,answer);break;
+   case "F12":assert.equal(answer,lines.slice(0,3).map(l=>byPhrase.get(l.slice(3))).join(" — "));break;
+   case "F13":{
+    const n=lines.slice(0,3).filter(l=>match(l.slice(3))).length;
+    totals[n]!++;
+    assert.equal(answer,["ਕੋਈ ਵੀ ਨਹੀਂ","ਇੱਕ","ਦੋ","ਤਿੰਨੇ"][n]);
+    break;
+   }
+  }
+ }
+ assert(positions.every(x=>x>0));
+}
+assert.deepEqual(totals,[16,16,16,16]);
