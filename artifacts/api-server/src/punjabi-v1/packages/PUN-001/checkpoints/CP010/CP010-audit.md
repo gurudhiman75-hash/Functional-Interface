@@ -3,7 +3,7 @@
 ## Copyable handoff
 
 - ExamTree audit policy v1.0, 29 December 2026. Punjabi Grammar, PUN-001, CP010.
-- gurudhiman75-hash/Functional-Interface, New-main at fe3468ae0f4d2fb5b7c823779fc1a2965638da6e. Use the [branch comparison](https://github.com/gurudhiman75-hash/Functional-Interface/compare/New-main...codex/punjabi-cp010-one-word) for the latest commit and PR. No merge or release in this pass.
+- gurudhiman75-hash/Functional-Interface, New-main at 078ad8e42a88de7b7b4ae936a427faf89ff02099. Use the [branch comparison](https://github.com/gurudhiman75-hash/Functional-Interface/compare/New-main...codex/punjabi-cp010-one-word) for the latest commit and PR. No merge or release in this pass.
 - All changes are in the branch. Run export-review.ts for 120 review questions (40 per difficulty) plus the contextual appendix. Human review is pending.
 - 177 → 241 core terms across ten domains. The eight [supplemental prompts](../expansion/practice.ts) add seven distinct words. ਚਸ਼ਮਦੀਦ appears twice, now contrasting first-hand and reported knowledge in F09. Unique answer vocabulary goes from 184 to 248. Distractors and spelling variants do not add vocabulary.
 - Nine → thirteen selectors. Capacity counts deterministic ranks, including permutations of different source pairs. It does not measure individually written items.
@@ -23,9 +23,9 @@
 | F13 | Count valid links | 0 | 64 |
 | Total | | 25301 | 25533 |
 
-The new cases support F10–F13. The original pool gains 177 usage notes and 19 definition revisions. Excluding both orders of ਅਤੁੱਲ / ਬੇਮਿਸਾਲ and ਕੁਆਰਾ / ਛੜਾ removes 24 ambiguous ranks. Keep the terms in direct recognition. F08 avoids reusing one wrong answer for both false statements. F13 distributes the four answer counts evenly.
+The new cases support F10–F13. The original pool gains 177 usage notes and 21 revised definitions relative to New-main at 078ad8e4. Excluding both orders of ਅਤੁੱਲ / ਬੇਮਿਸਾਲ and ਕੁਆਰਾ / ਛੜਾ removes 24 ambiguous ranks. Keep the terms in direct recognition. F08 avoids reusing one wrong answer for both false statements. F13 distributes the four answer counts evenly.
 
-Of 25,293 prior core IDs, 10,037 retain their answer and option index. 15,256 retire and 15,488 enter. Old exclusion lists are not migrated. Previously seen material may recur in revised form. Check replay against the same version.
+Of 25,293 prior core IDs, 9,351 retain their answer and option index. 15,942 retire and 16,174 enter. Old exclusion lists are not migrated. Previously seen material may recur in revised form. Check replay against the same version.
 
 ## Evidence and remaining checks
 
@@ -34,31 +34,52 @@ Of 25,293 prior core IDs, 10,037 retain their answer and option index. 15,256 re
 | Code and evidence | Original | Added | Shared F09 |
 |---|---:|---:|---:|
 | P · PSEB textbook | 20 | 20 | 0 |
-| U · named dictionary via PunjabiPedia | 34 | 19 | 1 |
+| U · named dictionary via PunjabiPedia | 61 | 25 | 1 |
 | K · Gurmukhi kinship lessons | 2 | 0 | 0 |
-| W · Punjabi WordNet via TransLiteral | 7 | 0 | 2 |
+| W · Punjabi WordNet via TransLiteral | 6 | 0 | 2 |
 | H · Mahan Kosh via Punjabi.com | 2 | 0 | 0 |
-| G · Brar and Singh glossary | 7 | 1 | 1 |
-| E · indexed lexical extract, check full entry and scope | 21 | 0 | 0 |
-| M · MockSutra secondary notes | 45 | 24 | 0 |
-| S · community gloss only | 5 | 0 | 0 |
-| D · [donor records](CP010-SOURCES.md) only | 3 | 0 | 0 |
-| N · indexed NIOS example | 0 | 0 | 1 |
-| R · related sense only | 0 | 0 | 1 |
-| F · shared practice only | 0 | 0 | 0 |
-| B · school glossary or bilingual textbook | 5 | 0 | 0 |
-| L · secondary learning or Q&A source | 12 | 0 | 1 |
-| I · contextual usage only | 14 | 0 | 1 |
+| G · Brar and Singh glossary | 6 | 0 | 1 |
+| E · indexed lexical extract, check full entry and scope | 16 | 0 | 0 |
+| M · MockSutra secondary notes | 35 | 19 | 0 |
+| S · community gloss only | 4 | 0 | 0 |
+| B · school glossary or bilingual textbook | 6 | 0 | 0 |
+| L · secondary learning or Q&A source | 13 | 0 | 1 |
+| C · cross-check using multiple sources | 6 | 0 | 3 |
 
-Of the 48 inherited rows still relying on donors after the first follow-up, 45 now have external leads. Five have school glossary entries, 12 have indexed lexical extracts, 12 have secondary learning sources, two have community glosses and 14 have contextual usage only. None received human approval. Indexed excerpts and usage examples do not establish every detail of a definition.
+### Reference review at 2e4197f and follow-up
 
-Three donor-only rows remain. For OW-R049 (ਉਭੈ-ਚਰ), a list of aquatic organisms did not establish life on land as well. For OW-R052 (ਥਲ-ਜੀਵ), references to ਥਲਚਰ did not verify this form. For OW-R145 (ਮੁੱਦਾਅਲੈਹ), a poetic pairing with ਮੁਦਈ did not define the defendant's role. Check a Punjabi science textbook and a legal glossary for these senses.
+All 249 rows now point to external evidence. An indexed definition (E), community gloss (S), or secondary learning resource (M or L) remains weaker than an opened dictionary entry. C combines the ledger source with the specific independent evidence below. Component meanings alone do not establish the spelling of a compound. These checks cover the intended senses, with human approval still pending.
 
-For ਪੰਦਰਵਾੜਾ the indexed Punjab Times example uses 15 days. The English gloss “fortnight” alone cannot establish that count. For ਸਹੋਦਰ, check the maternal relationship separately from the broader full-brother gloss. The spelling ਜ਼ਰਖੇਜ corroborates the sense only. The glossary's unrelated meanings for ਮਾਸੀ and ਅਜਰ were excluded.
+| ID | Additional evidence and decision |
+|---|---|
+| OW-R011 | The [school dictionary under ਸ਼ੱਕ](https://punjabipedia.org/topic.aspx?txt=%E0%A8%B6%E0%A9%B1%E0%A8%95) lists ਸ਼ੰਕਾ. The course example applies the derived term to people expressing doubt. The habitual sense is an editorial inference. |
+| OW-R044 | Punjabi University's cultural dictionary defines [ਵਿਸ਼ਵਾਸ](https://punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%BF%E0%A8%B6%E0%A8%B5%E0%A8%BE%E0%A8%B8) as trust and [ਪਾਤਰ](https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A8%BE%E0%A8%A4%E0%A8%B0) as deserving. The WordNet example concerns a trusted appointee. Keep the person sense distinct from reliable information. |
+| OW-R069 | The [bilingual entry](https://www.translate.com/dictionary/english-punjabi/dispensary-8665617) maps the borrowed word to [dispensary](https://dictionary.cambridge.org/dictionary/english/dispensary). The local example supports a place where patients obtain medicines. |
+| OW-R103 | [ਅਲਪ](https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%B2%E0%A8%AA) denotes a small amount. Pingalwara's example supports limited knowledge indirectly. The addak follows the cited Punjabi example. |
+| OW-R104 | Compare [ਵਿਸ਼ਵਾਸ](https://punjabipedia.org/topic.aspx?txt=%E0%A8%B5%E0%A8%BF%E0%A8%B6%E0%A8%B5%E0%A8%BE%E0%A8%B8) and [ਯੋਗ](https://punjabipedia.org/topic.aspx?txt=%E0%A8%AF%E0%A9%8B%E0%A8%97). The negative form in the court translation describes an unconvincing reason. Its spelling differs, so this checks meaning only. |
+| OW-R174 | The school entries [ਬਾਅਦ](https://punjabipedia.org/topic.aspx?txt=%E0%A8%AC%E0%A8%BE%E0%A8%85%E0%A8%A6) and [ਦੁਪਹਿਰ](https://punjabipedia.org/topic.aspx?txt=%E0%A8%A6%E0%A9%81%E0%A8%AA%E0%A8%B9%E0%A8%BF%E0%A8%B0) explain the municipal 2 PM example. The notice uses spaces. |
+| CP010-EX-003 | The NIOS doctor–patient example aligns with [Kingston's Punjabi interpreter label](https://moderngov.kingston.gov.uk/Data/Schools%20Forum/20050407/Agenda/AxSEN%20ConsultationAnnex%201.pdf#page=2). The prompt asks about oral communication. |
+| CP010-EX-005 | NCERT explicitly applies ਬਹੁਭਾਸ਼ੀ to people. [Cambridge](https://dictionary.cambridge.org/dictionary/english/multilingual) distinguishes a multilingual speaker from a text. [WordNet](https://www.transliteral.org/dictionary/%E0%A8%AC%E0%A8%B9%E0%A9%81%E0%A8%AD%E0%A8%BE%E0%A8%B6%E0%A9%80/word) illustrates the latter only. |
+| CP010-EX-006 | Compare the Punjabi example with the [same speech in English](https://www.pmindia.gov.in/en/news_updates/pms-address-at-the-42nd-convocation-of-anna-university-chennai/) and [unprecedented](https://dictionary.cambridge.org/dictionary/english/unprecedented?topic=new). The key is lack of a prior occurrence, not surprise. |
 
-Reviewed all eight F09 prompts and choices editorially. The example for ਦੁਭਾਸ਼ੀਆ illustrates oral interpretation. The adjective ਬਹੁਭਾਸ਼ੀ still needs a source specifically describing a speaker. A secondary example supports ਬੇਨਾਮ for an anonymous letter. The PM India example illustrates ਅਭੂਤਪੂਰਵ in context. Independent definitions of both are still desirable. Revised explanations for F09 rows 5–7. The eight rows include ਚਸ਼ਮਦੀਦ, already counted among core terms.
+### Decisions on the original terms
 
-The school dictionary includes a handwritten sense under ਖਰੜਾ. Separate a final pen-written copy (ਹੱਥ-ਲਿਖਤ) from a typed draft awaiting edits (ਖਰੜਾ). This changes 81 core IDs from 28cb5cb. The other 25,444 retain their correct answers and indexes. The comparison above uses New-main at 078ad8e4. The examples below were collected in the first pass.
+- OW-R049 replaces ਉਭੈ-ਚਰ with ਜਲਥਲੀ. The bilingual glossary gives both habitats. Its [NYU copy](https://docs.steinhardt.nyu.edu/pdfs/metrocenter/atn293/biology/hs_living_environment_punjabi.pdf#page=6) has noisy text extraction, so the ledger links the clearer school copy.
+- OW-R052 replaces ਥਲ-ਜੀਵ with ਭੂਚਰ. The indexed first sense specifies a land dweller. The [biology glossary](https://www.rcsdk12.org/cms/lib/NY01001156/Centricity/Domain/4194/living_environment_hs_punjabi-84p.pdf) also gives ਸਥਲੀ for terrestrial. Neither source was used to certify the old hyphenated form.
+- OW-R144 and OW-R145 now contrast ਮੁਦਈ and ਮੁਦਾਲਾ for a civil claim. Compare the [legal dictionary’s entry for parties](https://punjabipedia.org/topic.aspx?txt=%E0%A8%A7%E0%A8%BF%E0%A8%B0+%E0%A8%A7%E0%A8%BF%E0%A8%B0%E0%A8%BE%E0%A8%82) and the two individual ledger entries. Retire ਮੁਦੱਈ and ਮੁੱਦਾਅਲੈਹ in this exercise without treating other spellings as universally wrong.
+- The cultural dictionary supports ਦਕਿਆਨੂਸੀ. The ਪੰਸਾਰੀ prompt now distinguishes a grocer also selling traditional medicines. For ਅਮਿੱਟ compare [the school entry for ਅਟੱਲ](https://punjabipedia.org/topic.aspx?txt=%E0%A8%85%E0%A8%9F%E0%A9%B1%E0%A8%B2) for spelling and the ledger under ਅਮਿਟ for meaning.
+- For ਪੰਦਰਵਾੜਾ the school entry under ਪਖਵਾੜਾ connects the word with ਪੱਖ. The [cultural dictionary](https://punjabipedia.org/topic.aspx?txt=%E0%A8%AA%E0%A9%B1%E0%A8%96) and [15-day example](https://punjabtimesusa.com/print/CA-2022-38.pdf#page=11) support the count. The English word fortnight alone would be misleading.
+
+F01 Easy replay, generated before and after this pass. IDs below omit the common PUN-001-CP010-F01-CP010- prefix.
+
+| Seed | Previous answer and ID | Current answer and ID |
+|---|---|---|
+| 49 | ਉਭੈ-ਚਰ · e18295a9 | ਜਲਥਲੀ · 2c0e38ff |
+| 52 | ਥਲ-ਜੀਵ · 0bd0dc6a | ਭੂਚਰ · c2e98841 |
+| 144 | ਮੁਦੱਈ · f8aac782 | ਮੁਦਈ · 258093fb |
+| 145 | ਮੁੱਦਾਅਲੈਹ · 59c826d9 | ਮੁਦਾਲਾ · b48ac370 |
+
+Against 2e4197f, 23,979 core IDs retain their correct answer and index and 1,546 change. New-main comparison above uses 078ad8e4. Original authority IDs remain for provenance. The generated examples below are first-pass snapshots.
 
 Use the [Clerk paper copy, Q94](https://www.careerpower.in/blog/wp-content/uploads/2026/02/14132344/PSSSB-Clerk-5-October-2024-Question-Paper.pdf#page=24) for task style only. Duplicated options in extracted text make it unsuitable for answer verification.
 
