@@ -91,7 +91,7 @@ describe("POL-001 editorial corrections V1", () => {
     for (const [id, sourceIds] of Object.entries(POL_001_ADDED_TOPIC_SOURCE_IDS_V1)) {
       expect(english.get(id)!.sourceIds, id).toEqual(sourceIds);
     }
-    expect(POL_001_QUESTION_STUDIO_CORPUS_V1).toHaveLength(2087);
+    expect(POL_001_QUESTION_STUDIO_CORPUS_V1).toHaveLength(2258);
   });
 
   it("reaches the Question Studio and Learn surface in every language", async () => {

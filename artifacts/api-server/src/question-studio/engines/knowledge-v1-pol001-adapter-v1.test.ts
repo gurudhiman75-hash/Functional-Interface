@@ -9,6 +9,11 @@ import {
   knowledgeV1Pol001QuestionStudioAdapterV1,
 } from "./knowledge-v1-pol001-adapter-v1";
 
+import {
+  POL_001_EXAM_ADDITIONS_V1,
+  POL_001_EXAM_ADDITION_SOURCES_V1,
+} from "../../knowledge-v1/indian-polity/pol-001-exam-additions-v1";
+
 const pkg = POL_001_STANDARD_REVIEW_ONLY_PACKAGE_V1;
 
 assert.equal(pkg.packageId, "POL-001");
@@ -27,18 +32,18 @@ assert.equal(pkg.productionReleaseAuthorized, false);
 assert.deepEqual(pkg.supportedLanguages, ["en", "hi", "pa"]);
 assert.equal(pkg.metadata?.multilingualContentFrozen, true);
 assert.equal(pkg.metadata?.localeIndependentSemanticDraw, true);
-assert.equal(pkg.metadata?.questionsPerLanguage, 2087);
-assert.equal(pkg.metadata?.multilingualSurfaceCount, 6261);
+assert.equal(pkg.metadata?.questionsPerLanguage, 2258);
+assert.equal(pkg.metadata?.multilingualSurfaceCount, 6774);
 assert.deepEqual(pkg.supportedDifficulties, ["Easy", "Medium", "Hard"]);
-assert.equal(pkg.cpIds?.length, 27);
-assert.equal(new Set(pkg.cpIds).size, 27);
-assert.equal(pkg.metadata?.cpCount, 27);
-assert.equal(pkg.metadata?.englishQuestionCount, 2087);
+assert.equal(pkg.cpIds?.length, 28);
+assert.equal(new Set(pkg.cpIds).size, 28);
+assert.equal(pkg.metadata?.cpCount, 28);
+assert.equal(pkg.metadata?.englishQuestionCount, 2258);
 assert.equal(pkg.metadata?.registrationAuthorityId, POL_001_QUESTION_STUDIO_REGISTRATION_AUTHORITY_V1);
 
-assert.equal(POL_001_QUESTION_STUDIO_CORPUS_V1.length, 2087);
-assert.equal(new Set(POL_001_QUESTION_STUDIO_CORPUS_V1.map((q) => q.questionId)).size, 2087);
-assert.equal(new Set(POL_001_QUESTION_STUDIO_CORPUS_V1.map((q) => q.cpId)).size, 27);
+assert.equal(POL_001_QUESTION_STUDIO_CORPUS_V1.length, 2258);
+assert.equal(new Set(POL_001_QUESTION_STUDIO_CORPUS_V1.map((q) => q.questionId)).size, 2258);
+assert.equal(new Set(POL_001_QUESTION_STUDIO_CORPUS_V1.map((q) => q.cpId)).size, 28);
 
 const bannedStem = /^Article\s+\d+[A-Z]?\s+(mainly\s+)?deals with:$/i;
 for (const q of POL_001_QUESTION_STUDIO_CORPUS_V1) {
@@ -160,6 +165,27 @@ for (const language of ["hi", "pa"] as const) {
   }
 }
 
+const criminalLaws = POL_001_QUESTION_STUDIO_CORPUS_V1.filter((q) => q.cpId === "POL-CP-028");
+assert.equal(criminalLaws.length, 40);
+const natural = [
+  ["I only", "II only", "Both I and II", "Neither I nor II"],
+  ["केवल I", "केवल II", "I और II दोनों", "न तो I, न II"],
+  ["ਸਿਰਫ਼ I", "ਸਿਰਫ਼ II", "I ਅਤੇ II ਦੋਵੇਂ", "ਨਾ I, ਨਾ II"],
+];
+const hindiStyle = /['’]ਤੇ|ਕੇਵਲ|ਕਨੂੰਨ|ਉਪਯੋਗ|ਦੁਆਰਾ|ਕਥਨ|ਅੰਤਰਰਾਸ਼ਟਰੀ|ਸੁਵਿਧਾ|ਸੰਖੇਪ|ਮਤਦਾਨ|ਅਧਿਆਕਸ਼|ਦੰਡ/u;
+for (const q of POL_001_EXAM_ADDITIONS_V1) {
+  assert.ok(q.sourceIds.every((id) => POL_001_EXAM_ADDITION_SOURCES_V1[id]), `${q.questionId}: unknown source`);
+  assert.doesNotMatch(JSON.stringify(q.pa), hindiStyle, `${q.questionId}: Punjabi wording`);
+  for (const s of [q.en, q.hi, q.pa]) assert.equal(new Set(s.options).size, 4, q.questionId);
+  if (q.en.stem.startsWith("Consider")) {
+    assert.deepEqual([q.en.options, q.hi.options, q.pa.options], natural, `${q.questionId}: statement order`);
+  }
+}
+const stems = POL_001_QUESTION_STUDIO_CORPUS_V1.map((q) => q.stem);
+for (const q of POL_001_EXAM_ADDITIONS_V1) {
+  assert.equal(stems.filter((stem) => stem === q.en.stem).length, 1, `${q.questionId}: repeated stem`);
+}
+
 const semanticRequest = {
   packageId: "POL-001",
   difficulty: "Mixed" as const,
@@ -194,7 +220,7 @@ await assert.rejects(
 await assert.rejects(
   knowledgeV1Pol001QuestionStudioAdapterV1.generate({
     packageId: "POL-001",
-    canonicalProblemId: "POL-CP-028",
+    canonicalProblemId: "POL-CP-029",
   }),
   /Unknown POL-001 selector/i,
 );

@@ -8,6 +8,7 @@ import type {
   PolLocalizedQuestionV1,
 } from "../../knowledge-v1/indian-polity/localization-v1/pol-localization-types-v1";
 import { resolvePolAddedTopicSourcesV1 } from "../../knowledge-v1/indian-polity/pol-001-added-topics-v1";
+import { localizePolExamAdditionsV1, POL_001_EXAM_ADDITIONS_V1 } from "../../knowledge-v1/indian-polity/pol-001-exam-additions-v1";
 import { applyPolEditorialCorrectionV1 } from "../../knowledge-v1/indian-polity/pol-001-editorial-corrections-v1";
 import { applyPolityFinalEditorialStemPass } from "../../knowledge-v1/indian-polity/pol-001-final-editorial-stem-pass-v1";
 import { generatePolCp001ReviewBatchV1 } from "../../knowledge-v1/indian-polity/constitutional-history/pol-cp001-review-generator-v1";
@@ -179,15 +180,17 @@ function materializeQuestion(cpId: string, value: unknown, index: number): Froze
   });
 }
 
-export const POL_001_QUESTION_STUDIO_CORPUS_V1: readonly FrozenPolityQuestion[] = Object.freeze(
-  generators.flatMap(([cpId, generate]) => {
+export const POL_001_QUESTION_STUDIO_CORPUS_V1: readonly FrozenPolityQuestion[] = Object.freeze([
+  ...generators.flatMap(([cpId, generate]) => {
     const batch = generate() as unknown[];
     if (!Array.isArray(batch) || !batch.length) throw new Error(`${cpId} has no approved review questions`);
     return batch.map((question, index) => materializeQuestion(cpId, question, index));
   }),
-);
+  ...localizePolExamAdditionsV1("en").map((question, index) => materializeQuestion(question.cpId, question, index)),
+]);
 
-const cpIds = generators.map(([cpId]) => cpId);
+const cpIds = [...new Set(POL_001_QUESTION_STUDIO_CORPUS_V1.map((question) => question.cpId))];
+const expectedLocalizedCount = POL_001_LOCALIZED_QUESTION_COUNT_V1 + POL_001_EXAM_ADDITIONS_V1.length;
 const qlIds = [...new Set(POL_001_QUESTION_STUDIO_CORPUS_V1.map((question) => question.qlId))].sort();
 
 const locales: Readonly<Record<PolLocaleV1, string>> = Object.freeze({
@@ -199,15 +202,15 @@ const locales: Readonly<Record<PolLocaleV1, string>> = Object.freeze({
 const localizedNativeByLanguage: Readonly<
   Record<Exclude<PolLocaleV1, "en">, readonly PolLocalizedQuestionV1[]>
 > = Object.freeze({
-  hi: Object.freeze(generatePolCp001Cp027LocalizedReviewV1("hi")),
-  pa: Object.freeze(generatePolCp001Cp027LocalizedReviewV1("pa")),
+  hi: Object.freeze([...generatePolCp001Cp027LocalizedReviewV1("hi"), ...localizePolExamAdditionsV1("hi")]),
+  pa: Object.freeze([...generatePolCp001Cp027LocalizedReviewV1("pa"), ...localizePolExamAdditionsV1("pa")]),
 });
 
 for (const locale of ["hi", "pa"] as const) {
   const corpus = localizedNativeByLanguage[locale];
-  if (corpus.length !== POL_001_LOCALIZED_QUESTION_COUNT_V1) {
+  if (corpus.length !== expectedLocalizedCount) {
     throw new Error(
-      `POL-001 ${locale} localization requires ${POL_001_LOCALIZED_QUESTION_COUNT_V1} questions; found ${corpus.length}`,
+      `POL-001 ${locale} localization requires ${expectedLocalizedCount} questions; found ${corpus.length}`,
     );
   }
   if (new Set(corpus.map((question) => question.questionId)).size !== corpus.length) {
@@ -242,12 +245,12 @@ for (const locale of ["hi", "pa"] as const) {
   }
 }
 
-if (cpIds.length !== 27 || new Set(cpIds).size !== 27) {
-  throw new Error("POL-001 Question Studio registration requires 27 unique CPs");
+if (cpIds.length !== 28) {
+  throw new Error("POL-001 Question Studio registration requires 28 unique CPs");
 }
-if (POL_001_QUESTION_STUDIO_CORPUS_V1.length !== 2087) {
+if (POL_001_QUESTION_STUDIO_CORPUS_V1.length !== 2258) {
   throw new Error(
-    `POL-001 Question Studio registration requires 2087 audited questions; found ${POL_001_QUESTION_STUDIO_CORPUS_V1.length}`,
+    `POL-001 Question Studio registration requires 2258 audited questions; found ${POL_001_QUESTION_STUDIO_CORPUS_V1.length}`,
   );
 }
 if (
@@ -296,12 +299,12 @@ function selectorValues(request: QuestionStudioGenerationRequest) {
 function normalizeSelectors(request: QuestionStudioGenerationRequest) {
   const values = selectorValues(request);
   const qlMatches = values.filter((value) => qlIds.includes(value));
-  const cpMatches = values.filter((value) => cpIds.includes(value as (typeof cpIds)[number]));
+  const cpMatches = values.filter((value) => cpIds.includes(value as string));
   const unknown = values.filter(
     (value) =>
       value !== POL_001_QUESTION_STUDIO_PACKAGE_ID_V1 &&
       !qlIds.includes(value) &&
-      !cpIds.includes(value as (typeof cpIds)[number]),
+      !cpIds.includes(value as string),
   );
 
   if (unknown.length) throw new Error(`Unknown POL-001 selector ${unknown[0]}`);
@@ -326,7 +329,7 @@ export const POL_001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefin
   subject: "Static GK",
   topic: "Indian Polity",
   subtopic: "Complete Chapter",
-  label: "Static GK · Indian Polity · POL-CP-001–027 Multilingual Frozen",
+  label: "Static GK · Indian Polity · POL-CP-001–028 Multilingual Frozen",
   enabled: true,
   cpIds: [...cpIds],
   supportedLanguages,
