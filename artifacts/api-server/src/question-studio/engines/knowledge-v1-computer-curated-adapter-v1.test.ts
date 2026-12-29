@@ -1,5 +1,9 @@
 import { strict as assert } from "node:assert";
 
+import {
+  getGeneratedQuestionBankAcceptanceMode,
+  getGeneratedQuestionBankEligibilityIssue,
+} from "../../lib/admin-question-conversion";
 import { knowledgeV1QuestionStudioAdapter } from "./knowledge-v1-adapter";
 import {
   COMPUTER_CURATED_CONTENT_AUTHORITY_VERSION_V1,
@@ -30,6 +34,12 @@ async function run() {
     assert.ok(corpus.length >= 25, `${pkg.packageId}: corpus size`);
     assert.equal(pkg.metadata?.contentAuthorityVersion, COMPUTER_CURATED_CONTENT_AUTHORITY_VERSION_V1);
     assert.equal(pkg.metadata?.curatedQuestionCountPerLanguage, corpus.length);
+    assert.equal(pkg.lifecycleStage, "BANK_ONLY");
+    assert.equal(pkg.questionBankWritable, true);
+    assert.equal(pkg.questionBankAcceptanceMode, "BANK_ONLY");
+    assert.equal(pkg.manualApprovalRequired, true);
+    assert.equal(pkg.testEligible, false);
+    assert.equal(pkg.publiclyPublishable, false);
     const qlIds = pkg.metadata?.permanentQlIds as string[];
     assert.deepEqual([...new Set(corpus.map((q) => q.qlId))].sort(), [...qlIds].sort(), `${pkg.packageId}: every QL is covered`);
     assert.ok(corpus.every((q) => pkg.cpIds.includes(q.cpId)), `${pkg.packageId}: CP IDs`);
@@ -75,6 +85,8 @@ async function run() {
           assert.equal(q.difficulty, difficulty);
           assert.equal(q.questionBankWritable, pkg.questionBankWritable);
           assert.equal(q.manualApprovalRequired, true);
+          assert.equal(getGeneratedQuestionBankAcceptanceMode(q as never), "BANK_ONLY");
+          assert.equal(getGeneratedQuestionBankEligibilityIssue(q as never), null, q.questionId);
           assert.equal(q.testEligible, false);
           assert.equal(q.publiclyPublishable, false);
           assert.equal(q.questionStudioReview.humanReviewApproved, false);

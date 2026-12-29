@@ -6,12 +6,14 @@ import type {
   QuestionStudioLanguage,
   QuestionStudioPackageDefinition,
 } from "../engine-types";
+import { QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1 } from "../standard-lifecycle";
 
 /**
  * Curated Computer Awareness corpus (29 Dec 2026).
  *
  * The older Computer packages drew from seed generators and template corpora that repeated the same
- * fact in several wordings. This layer keeps every package, CP and QL ID and each package's own lifecycle,
+ * fact in several wordings. This layer keeps every package, CP and QL ID and each package's own lifecycle
+ * (except the two tab packages, see below),
  * but serves one fixed, trilingual, exam-standard question per item. The owning adapter still
  * validates each request. Its frozen corpora are left untouched as history.
  */
@@ -129,15 +131,40 @@ const LIFECYCLE_KEYS = [
   "automaticStudentPublication", "productionReleaseAuthorized",
 ] as const;
 
+/**
+ * The Word and Office tab packages were review-only. On 29 Dec 2026 the owner asked for their curated text to be
+ * opened to the Question Bank, like the rest of the chapter. Per-question manual approval still applies, and test,
+ * mock-test and public release stay closed.
+ */
+export const COMPUTER_CURATED_BANK_ONLY_PACKAGE_IDS_V1 = ["COM-003-WORD-TABS", "COM-003-OFFICE-TABS"] as const;
+const BANK_ONLY_FLAGS = {
+  ...QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1,
+  reviewOnly: false,
+  questionBankWritesAuthorized: true,
+  registrationStatus: "REGISTERED_BANK_ONLY_INTERNAL",
+};
+
+function opensToBank(packageId: string): boolean {
+  return (COMPUTER_CURATED_BANK_ONLY_PACKAGE_IDS_V1 as readonly string[]).includes(packageId);
+}
+
+function withBankOnlyLifecycle(pkg: QuestionStudioPackageDefinition): QuestionStudioPackageDefinition {
+  if (!opensToBank(pkg.packageId)) return pkg;
+  const { stage, ...lifecycle } = QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1;
+  const { reviewRunPersistenceAllowed: _run, canonicalQuestionPersistenceAllowed: _bank, ...fields } = lifecycle;
+  return { ...pkg, ...fields, lifecycleStage: stage, metadata: { ...pkg.metadata, ...BANK_ONLY_FLAGS } };
+}
+
 /** Serve the curated corpus through an existing Computer adapter. Packages without curated text are unchanged. */
 export function withComputerCuratedCorpusV1(base: QuestionStudioEngineAdapter): QuestionStudioEngineAdapter {
   return {
     engineId: base.engineId,
 
     listPackages() {
-      return base.listPackages().map((pkg) => {
-        const pool = curatedFor(pkg.packageId);
-        if (!pool.length) return pkg;
+      return base.listPackages().map((source) => {
+        const pool = curatedFor(source.packageId);
+        if (!pool.length) return source;
+        const pkg = withBankOnlyLifecycle(source);
         return {
           ...pkg,
           metadata: {
@@ -179,7 +206,10 @@ export function withComputerCuratedCorpusV1(base: QuestionStudioEngineAdapter): 
         );
       }
 
-      const context = withoutLegacyLineage(checked.generationContext ?? {});
+      const context: Record<string, unknown> = {
+        ...withoutLegacyLineage(checked.generationContext ?? {}),
+        ...(opensToBank(pkg.packageId) ? BANK_ONLY_FLAGS : {}),
+      };
       const lifecycle = Object.fromEntries(LIFECYCLE_KEYS.map((key) => [key, context[key]]));
       const seed = request.seed?.trim() || "computer-curated-v1";
       const selected = shuffled(candidates, `${seed}:${pkg.packageId}:${qlId ?? cpId ?? "ALL"}:${difficulty ?? "Mixed"}`)
