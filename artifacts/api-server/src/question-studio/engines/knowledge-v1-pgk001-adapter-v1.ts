@@ -1,5 +1,6 @@
 import irrigationRows from "../../knowledge-v1/punjab-gk/pgk-cp005-irrigation-v2.json";
 import climateRows from "../../knowledge-v1/punjab-gk/pgk-cp006-climate-v2.json";
+import wildlifeRows from "../../knowledge-v1/punjab-gk/pgk-cp007-wildlife-v2.json";
 import riverRows from "../../knowledge-v1/punjab-gk/pgk-cp004-rivers-v2.json";
 import regionRows from "../../knowledge-v1/punjab-gk/pgk-cp003-regions-v2.json";
 import administrationRows from "../../knowledge-v1/punjab-gk/pgk-cp002-administration-v2.json";
@@ -8,6 +9,7 @@ import {
   isPgkExtensionQuestionId,
   pgkExtensionCandidates,
   pgkRiverGapQl,
+  pgkWildlifeGapQl,
   pgkExtensionPayload,
   replayPgkExtensionQuestion,
 } from "./knowledge-v1-pgk001-extensions-v1";
@@ -417,11 +419,18 @@ const bankedClimate = new Set([2, 21, 23].map(climateId));
 const retiredClimateExtensions = new Set(climateRows.flatMap(row =>
   row.aliases.filter(id => /^(GAP|MTF)-/.test(id)).map(id => "PGK-001-" + id)));
 
+const wildlifeCp = "PGK-001-CP-007";
+const wildlifeId = (n: number) => "PGK-001-CP007-Q" + String(n).padStart(3, "0");
+const retiredWildlifeExtensions = new Set(wildlifeRows.flatMap(row =>
+  row.aliases.filter(id => id.startsWith("GAP-")).map(id => "PGK-001-" + id))
+  .filter(id => !pgkWildlifeGapQl(id)));
+
 function retired(row: RegisteredPgkQuestion) {
   return (row.cpId === profileCp && !bankedProfile.has(row.englishQuestionId)) ||
     (row.cpId === adminCp && !bankedAdmin.has(row.englishQuestionId)) ||
     (row.cpId === regionCp && !bankedRegions.has(row.englishQuestionId)) ||
     (row.cpId === irrigationCp && !bankedIrrigation.has(row.englishQuestionId)) ||
+    row.cpId === wildlifeCp ||
     (row.cpId === climateCp && !bankedClimate.has(row.englishQuestionId)) ||
     (row.cpId === riverCp && !bankedRivers.has(row.englishQuestionId));
 }
@@ -431,7 +440,7 @@ function retired(row: RegisteredPgkQuestion) {
 function activeCorpus(language: "en" | "hi" | "pa"): readonly RegisteredPgkQuestion[] {
   const legacy = PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language];
   const register = (
-    entries: readonly (typeof profileRows[number] | typeof administrationRows[number] | typeof regionRows[number] | typeof riverRows[number] | typeof irrigationRows[number] | typeof climateRows[number])[],
+    entries: readonly (typeof profileRows[number] | typeof administrationRows[number] | typeof regionRows[number] | typeof riverRows[number] | typeof irrigationRows[number] | typeof climateRows[number] | typeof wildlifeRows[number])[],
     cpId: string, makeId: (n: number) => string, prefix: string, first: number, last: number,
   ) => entries.map((entry): RegisteredPgkQuestion => {
     const profile = "key" in entry;
@@ -460,6 +469,7 @@ function activeCorpus(language: "en" | "hi" | "pa"): readonly RegisteredPgkQuest
     ...register(administrationRows, adminCp, adminId, "PGK-ADMIN-", 7, 13),
     ...register(irrigationRows, irrigationCp, irrigationId, "PGK-IRRIGATION-", 28, 34),
     ...register(climateRows, climateCp, climateId, "PGK-CLIMATE-", 35, 41),
+    ...register(wildlifeRows, wildlifeCp, wildlifeId, "PGK-WILDLIFE-", 42, 48),
     ...register(riverRows, riverCp, riverId, "PGK-RIVER-", 21, 27),
     ...register(regionRows, regionCp, regionId, "PGK-REGION-", 14, 20),
   ]);
@@ -555,9 +565,11 @@ registerAliases(regionRows, regionId);
 registerAliases(riverRows, riverId);
 registerAliases(irrigationRows, irrigationId);
 registerAliases(climateRows, climateId);
+registerAliases(wildlifeRows, wildlifeId);
 const reviewedFacts = new Set([
   ...riverRows.map(row => riverId(row.id)), ...bankedRivers,
   ...irrigationRows.map(row => irrigationId(row.id)), ...bankedIrrigation,
+  ...wildlifeRows.map(row => wildlifeId(row.id)),
   ...climateRows.map(row => climateId(row.id)), ...bankedClimate,
 ]
   .map(id => pgkFactIds.get(id)).filter(Boolean));
@@ -770,6 +782,8 @@ export const PGK_001_PRODUCTION_PACKAGE_V1: QuestionStudioPackageDefinition = {
     frozenPayloadsPerPermanentQl: 6,
     activePayloadsByQl: Object.fromEntries(qlIds.map(id => [id, pgkActiveCorpora.en.filter(q => q.qlId === id).length])),
     irrigationQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === irrigationCp).length,
+    wildlifeQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === wildlifeCp).length +
+      extensionsFor("en").filter(q => pgkWildlifeGapQl(q.questionId)).length,
     climateQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === climateCp).length,
     riverQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === riverCp).length +
       extensionsFor("en").filter(q => pgkRiverGapQl(q.questionId)).length,
@@ -851,15 +865,19 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
     // Different seeds can choose either banked variant without serving both.
     const riverDraw = cpId === riverCp || (!!qlId && riverRows.some(row =>
       qlId === "PGK-001-QL-" + String(row.ql).padStart(3, "0")));
-    const extras = qlId && !riverDraw ? [] : extensionsFor(language).filter(q =>
+    const wildlifeDraw = cpId === wildlifeCp || (!!qlId && wildlifeRows.some(row =>
+      qlId === "PGK-001-QL-" + String(row.ql).padStart(3, "0")));
+    const mixedDraw = riverDraw || wildlifeDraw;
+    const extras = qlId && !mixedDraw ? [] : extensionsFor(language).filter(q =>
       (!cpId || q.cpId === cpId) &&
-      (!qlId || pgkRiverGapQl(q.questionId) === qlId) &&
+      (!qlId || (pgkRiverGapQl(q.questionId) ?? pgkWildlifeGapQl(q.questionId)) === qlId) &&
       !blocked.has(q.questionId) &&
       (difficulty === "Mixed" || q.difficulty === difficulty) &&
       !retiredAdminGaps.has(pgkBaseId(q.questionId)) &&
       !retiredRegionGaps.has(pgkBaseId(q.questionId)) &&
       (q.cpId !== irrigationCp || !retiredIrrigationExtensions.has(pgkBaseId(q.questionId))) &&
       (q.cpId !== climateCp || !retiredClimateExtensions.has(pgkBaseId(q.questionId))) &&
+      (q.cpId !== wildlifeCp || !retiredWildlifeExtensions.has(pgkBaseId(q.questionId))) &&
       !retiredRiverExtensions.has(pgkBaseId(q.questionId)));
 
     // Rank banked gaps alongside revised questions before grouping. Otherwise a
@@ -869,12 +887,12 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
       : cpId === regionCp ? deterministicShuffle(candidates, seed + ":regions")
       : cpId === irrigationCp || (qlId && candidates[0]?.cpId === irrigationCp) ? deterministicShuffle(candidates, seed + ":irrigation")
       : cpId === climateCp || (qlId && candidates[0]?.cpId === climateCp) ? deterministicShuffle(candidates, seed + ":climate")
-      : riverDraw ? deterministicShuffle([...candidates, ...extras], seed + ":rivers") : candidates;
+      : mixedDraw ? deterministicShuffle([...candidates, ...extras], seed + (riverDraw ? ":rivers" : ":wildlife")) : candidates;
     const unique = ranked.filter(q => (excluded || q.cpId === profileCp || q.cpId === adminCp ||
-      q.cpId === regionCp || q.cpId === riverCp || q.cpId === irrigationCp || q.cpId === climateCp || isReviewedFact(q.questionId) ||
+      q.cpId === regionCp || q.cpId === riverCp || q.cpId === irrigationCp || q.cpId === climateCp || q.cpId === wildlifeCp || isReviewedFact(q.questionId) ||
       regionCrossAliases.has(pgkBaseId(q.questionId))) ? firstOccurrence(q) : true);
     const distinct = unique.filter((q): q is RegisteredPgkQuestion => !("kind" in q));
-    const extPool = riverDraw ? unique.filter(q => "kind" in q) : extras.filter(q =>
+    const extPool = mixedDraw ? unique.filter(q => "kind" in q) : extras.filter(q =>
       (!excluded && !isReviewedFact(q.questionId) && !adminGapAliases.has(pgkBaseId(q.questionId))) || firstOccurrence(q));
     if (excluded && count > distinct.length + extPool.length) {
       throw Object.assign(new Error(
