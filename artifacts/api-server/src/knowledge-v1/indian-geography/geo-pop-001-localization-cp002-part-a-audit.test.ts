@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { auditIndianGeoLocalizationV1 } from "./indian-geo-localization-v1";
-import { GEO_POP_001_QUESTION_STUDIO_CORPUS_V1 } from "../../question-studio/engines/knowledge-v1-geo-pop-001-adapter-v1";
-const first=GEO_POP_001_QUESTION_STUDIO_CORPUS_V1.filter(q=>q.cpId==="GEO-POP-001-CP002" && /^GEO-POP-001-CP002-Q00[1-6]$/.test(q.questionId));
+import { GEO_POP_001_FROZEN_CORPUS_V1 } from "../../question-studio/engines/knowledge-v1-geo-pop-001-adapter-v1";
+const first=GEO_POP_001_FROZEN_CORPUS_V1.filter(q=>q.cpId==="GEO-POP-001-CP002" && /^GEO-POP-001-CP002-Q00[1-6]$/.test(q.questionId));
 assert.equal(first.length,6);
 const audit=auditIndianGeoLocalizationV1(first,"GEO-POP-001");
 console.log(JSON.stringify({section:"GEO-POP-001 CP002 natural increase",...audit},null,2));
@@ -22,7 +22,7 @@ const mismatches=[
  ["COMP-LIT-MATCH","literacy rate"]
 ] as const;
 for(const [fact,phrase] of mismatches){
- const found=GEO_POP_001_QUESTION_STUDIO_CORPUS_V1.find(q=>q.cpId==="GEO-POP-001-CP002" && q.sourceFactIds?.includes(fact));
+ const found=GEO_POP_001_FROZEN_CORPUS_V1.find(q=>q.cpId==="GEO-POP-001-CP002" && q.sourceFactIds?.includes(fact));
  assert.ok(found,"Missing demographic fact "+fact);
  assert.ok(found.stem.toLowerCase().includes(phrase.toLowerCase()),fact+": stem no longer describes the answer");
 }

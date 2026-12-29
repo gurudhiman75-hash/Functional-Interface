@@ -1,3 +1,4 @@
+import { localizeGeoExamAdditionV1 } from "./geo-exam-additions-v1";
 import { applyGeoEditorialOverlayV1 } from "./editorial-v1/geo-editorial-overlay-v1";
 import { GEO_REFERENCE_STEM_OVERRIDES_V1 } from "./geo-reference-localization-stems-v1";
 
@@ -212,6 +213,8 @@ function genericExplanation(answer:string,language:"hi"|"pa",qlId:string){
  return `ਸਹੀ ਉੱਤਰ ${answer} ਹੈ। ਇਹ ${qlId.startsWith("GEO-LAK")?"ਝੀਲ/ਝਰਨੇ":"ਦਰਰੇ/ਚੋਟੀ"} ਦੇ ਸਥਾਨ ਜਾਂ ਭੂਗੋਲਿਕ ਸੰਬੰਧ ਦੀ ਸਹੀ ਪਛਾਣ ਕਰਦਾ ਹੈ।`;
 }
 export function localizeGeoReferenceQuestionV1(question:CanonicalQuestion,language:GeoReferenceLanguageV1):LocalizedGeoReferenceQuestionV1{
+ const addition=localizeGeoExamAdditionV1(question.questionId,language);
+ if(addition)return addition;
  return applyGeoEditorialOverlayV1(localizeFrozenGeoReferenceQuestionV1(question,language),question,language);
 }
 function localizeFrozenGeoReferenceQuestionV1(question:CanonicalQuestion,language:GeoReferenceLanguageV1):LocalizedGeoReferenceQuestionV1{

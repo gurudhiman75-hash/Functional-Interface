@@ -1,3 +1,4 @@
+import { localizeGeoExamAdditionV1 } from "./geo-exam-additions-v1";
 import { applyGeoEditorialOverlayV1 } from "./editorial-v1/geo-editorial-overlay-v1";
 import { GEO_NATIVE_CORRECTIONS_V1 } from "./geo-native-corrections-v1";
 import { GEO_PHY_REGION_TEXT_V1 } from "./geo-phy-001-native-region-text-v1";
@@ -1559,6 +1560,8 @@ export function localizeIndianGeoQuestionV1(
   language: IndianGeoLocalizationLanguageV1,
   packageId?: string,
 ): IndianGeoLocalizedQuestionV1 {
+  const addition = localizeGeoExamAdditionV1(question.questionId, language);
+  if (addition) return addition;
   return applyGeoEditorialOverlayV1(localizeFrozenIndianGeoQuestionV1(question, language, packageId), question, language);
 }
 

@@ -1,3 +1,4 @@
+import { geoExamAdditionsV1 } from "../../knowledge-v1/indian-geography/geo-exam-additions-v1";
 import { resolveGeoSourceIdsV1 } from "../../knowledge-v1/indian-geography/editorial-v1/geo-added-topics-v1";
 import { GEO_VEG_001_CP001_REVIEW_BATCH_V1 } from "../../knowledge-v1/indian-geography/natural-vegetation-wildlife/geo-veg-001-cp001-review-batch-v1";
 import { GEO_VEG_001_CP002_REVIEW_BATCH_V1 } from "../../knowledge-v1/indian-geography/natural-vegetation-wildlife/geo-veg-001-cp002-review-batch-v1";
@@ -61,7 +62,8 @@ const authorityByCp = Object.freeze(
   Object.fromEntries(cpIds.map((cpId) => [cpId, `${cpId}-CLOSED-REVIEW-V1`])) as Record<string, string>,
 );
 
-export const GEO_VEG_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze(
+/** The fixed corpus before exam additions; the localization audits cover exactly these. */
+export const GEO_VEG_001_FROZEN_CORPUS_V1 = Object.freeze(
   SOURCE_ROWS.map(({ cpId, question }) => {
     if (question.options.length !== 4 || new Set(question.options).size !== 4) {
       throw new Error(`GEO-VEG-001 options are not unique for ${question.questionId}`);
@@ -89,7 +91,12 @@ export const GEO_VEG_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze(
   }),
 );
 
-if (GEO_VEG_001_QUESTION_STUDIO_CORPUS_V1.length !== 648) {
+export const GEO_VEG_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze([
+  ...GEO_VEG_001_FROZEN_CORPUS_V1,
+  ...geoExamAdditionsV1("GEO-VEG-001"),
+]);
+
+if (GEO_VEG_001_FROZEN_CORPUS_V1.length !== 648) {
   throw new Error(`GEO-VEG-001 Question Studio corpus must contain 648 owning questions`);
 }
 

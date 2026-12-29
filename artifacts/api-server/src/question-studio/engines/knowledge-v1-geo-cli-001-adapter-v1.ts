@@ -1,3 +1,4 @@
+import { geoExamAdditionsV1 } from "../../knowledge-v1/indian-geography/geo-exam-additions-v1";
 import { resolveGeoSourceIdsV1 } from "../../knowledge-v1/indian-geography/editorial-v1/geo-added-topics-v1";
 import {
   GEO_CLI_001_OWNING_AUTHORITY_V3,
@@ -45,7 +46,8 @@ const authorityByCp = Object.freeze(
   Object.fromEntries(cpIds.map((cpId) => [cpId, `${cpId}-CLOSED-OWNING-V3`])) as Record<string, string>,
 );
 
-export const GEO_CLI_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze(
+/** The fixed corpus before exam additions; the localization audits cover exactly these. */
+export const GEO_CLI_001_FROZEN_CORPUS_V1 = Object.freeze(
   SOURCE_ROWS.map(({ cpId, question }) => {
     if (question.options.length !== 4 || new Set(question.options).size !== 4) {
       throw new Error(`GEO-CLI-001 options are not unique for ${question.questionId}`);
@@ -73,7 +75,12 @@ export const GEO_CLI_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze(
   }),
 );
 
-if (GEO_CLI_001_QUESTION_STUDIO_CORPUS_V1.length !== 648) {
+export const GEO_CLI_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze([
+  ...GEO_CLI_001_FROZEN_CORPUS_V1,
+  ...geoExamAdditionsV1("GEO-CLI-001"),
+]);
+
+if (GEO_CLI_001_FROZEN_CORPUS_V1.length !== 648) {
   throw new Error(`GEO-CLI-001 Question Studio corpus must contain 648 owning questions`);
 }
 

@@ -7,7 +7,7 @@ import {
   knowledgeV1GeoMin001QuestionStudioAdapterV1,
 } from "./knowledge-v1-geo-min-001-adapter-v1";
 
-assert.equal(GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1.length, 732);
+assert.equal(GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1.length, 734);
 assert.equal(new Set(GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1.map(q => q.qlId)).size, 122);
 assert.equal(new Set(GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1.map(q => q.cpId)).size, 12);
 assert.equal(GEO_MIN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1.questionBankWritable, false);
@@ -15,7 +15,7 @@ assert.equal(GEO_MIN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1.testEligible, false);
 assert.equal(GEO_MIN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1.mockTestEligible, false);
 assert.equal(GEO_MIN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1.publiclyPublishable, false);
 assert.deepEqual(GEO_MIN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1.supportedLanguages, ["en","hi","pa"]);
-assert.equal(GEO_MIN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1.metadata?.localizedVersionCount, 2196);
+assert.equal(GEO_MIN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1.metadata?.localizedVersionCount, 2202);
 assert.equal(GEO_MIN_001_STANDARD_REVIEW_ONLY_PACKAGE_V1.metadata?.localizationStatus, "QUALITY_AUDITED");
 assert.equal(isGeoMin001QuestionStudioRequestV1({ packageId: "GEO-MIN-001" }), true);
 

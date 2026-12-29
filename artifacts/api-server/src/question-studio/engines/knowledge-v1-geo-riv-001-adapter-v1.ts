@@ -1,3 +1,4 @@
+import { geoExamAdditionsV1 } from "../../knowledge-v1/indian-geography/geo-exam-additions-v1";
 import { resolveGeoSourceIdsV1 } from "../../knowledge-v1/indian-geography/editorial-v1/geo-added-topics-v1";
 import { deterministicShuffle } from "../../knowledge-v1/deterministic";
 import {
@@ -84,7 +85,8 @@ const supportedLanguages: QuestionStudioLanguage[] = ["en","hi","pa"];
 const supportedDifficulties = ["Easy", "Medium", "Hard"] as const;
 const cpIds = semanticAuthorities.map((authority) => authority.cpId);
 
-export const GEO_RIV_001_QUESTION_STUDIO_CORPUS_V1 = [
+/** The fixed corpus before exam additions; the localization audits cover exactly these. */
+export const GEO_RIV_001_FROZEN_CORPUS_V1 = [
   ...GEO_RIV_001_CP001_FROZEN_QUESTIONS_V1,
   ...GEO_RIV_001_CP002_FROZEN_QUESTIONS_V1,
   ...GEO_RIV_001_CP003_FROZEN_QUESTIONS_V1,
@@ -100,6 +102,11 @@ export const GEO_RIV_001_QUESTION_STUDIO_CORPUS_V1 = [
   ...GEO_RIV_001_CP013_FROZEN_QUESTIONS_V1,
   ...GEO_RIV_001_CP014_FROZEN_QUESTIONS_V1,
 ] as readonly any[];
+
+export const GEO_RIV_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze([
+  ...GEO_RIV_001_FROZEN_CORPUS_V1,
+  ...geoExamAdditionsV1("GEO-RIV-001"),
+]);
 
 const qlIds = [...new Set(GEO_RIV_001_QUESTION_STUDIO_CORPUS_V1.map((question) => String(question.qlId)))];
 const authorityByCp = Object.fromEntries(

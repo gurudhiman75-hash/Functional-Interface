@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import { localizeIndianGeoQuestionV1 } from "./indian-geo-localization-v1";
 import { GEO_NATIVE_CORRECTIONS_V1 } from "./geo-native-corrections-v1";
-import { GEO_PHY_001_QUESTION_STUDIO_CORPUS_V1 as phy } from "../../question-studio/engines/knowledge-v1-geo-phy-001-adapter-v1";
-import { GEO_MIN_001_QUESTION_STUDIO_CORPUS_V1 as min } from "../../question-studio/engines/knowledge-v1-geo-min-001-adapter-v1";
-import { GEO_LOC_001_QUESTION_STUDIO_CORPUS_V1 as loc } from "../../question-studio/engines/knowledge-v1-geo-loc-001-adapter-v1";
+import { GEO_PHY_001_FROZEN_CORPUS_V1 as phy } from "../../question-studio/engines/knowledge-v1-geo-phy-001-adapter-v1";
+import { GEO_MIN_001_FROZEN_CORPUS_V1 as min } from "../../question-studio/engines/knowledge-v1-geo-min-001-adapter-v1";
+import { GEO_LOC_001_FROZEN_CORPUS_V1 as loc } from "../../question-studio/engines/knowledge-v1-geo-loc-001-adapter-v1";
 
 const corpus = [...phy, ...min, ...loc];
 const reviewed = corpus.filter(q => GEO_NATIVE_CORRECTIONS_V1[q.questionId]);

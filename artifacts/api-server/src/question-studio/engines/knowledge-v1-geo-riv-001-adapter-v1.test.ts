@@ -25,7 +25,7 @@ assert.deepEqual(packageDef.supportedDifficulties, ["Easy", "Medium", "Hard"]);
 assert.deepEqual(packageDef.cpIds, expectedCpIds);
 assert.equal(packageDef.metadata?.cpCount, 14);
 assert.equal(packageDef.metadata?.qlCount, 127);
-assert.equal(packageDef.metadata?.englishQuestionCount, 762);
+assert.equal(packageDef.metadata?.englishQuestionCount, 766);
 assert.equal(packageDef.metadata?.masteryPermanentQlOwner, false);
 assert.match(String(packageDef.metadata?.chapterCloseAuthorityId), /GEO-RIV-001-CHAPTER-CLOSE-V1/);
 assert.match(String(packageDef.metadata?.masteryAuthorityId), /GEO-RIV-001-CP015-ENGLISH-FREEZE-V1/);

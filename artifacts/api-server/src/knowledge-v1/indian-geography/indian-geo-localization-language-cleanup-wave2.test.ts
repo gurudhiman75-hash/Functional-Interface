@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1 } from "../../question-studio/engines/knowledge-v1-geo-agr-001-adapter-v1";
+import { GEO_AGR_001_FROZEN_CORPUS_V1 } from "../../question-studio/engines/knowledge-v1-geo-agr-001-adapter-v1";
 import { localizeIndianGeoQuestionV1 } from "./indian-geo-localization-v1";
 
 function q(stem:string, answer:string, distractors:string[], explanation:string){
@@ -15,7 +15,7 @@ const soil=q(
 assert.equal(localizeIndianGeoQuestionV1(soil,"hi","GEO-SOI-001").stem,"मृदा अपरदन और मृदा निर्माण के बीच अंतर को कौन-सा कथन सबसे सही बताता है?");
 assert.equal(localizeIndianGeoQuestionV1(soil,"pa","GEO-SOI-001").stem,"ਮਿੱਟੀ ਕਟਾਅ ਅਤੇ ਮਿੱਟੀ ਬਣਨ ਵਿਚਲਾ ਫਰਕ ਕਿਹੜਾ ਕਥਨ ਸਭ ਤੋਂ ਸਹੀ ਦੱਸਦਾ ਹੈ?");
 
-const agr=GEO_AGR_001_QUESTION_STUDIO_CORPUS_V1.find((question) => question.questionId === "GEO-AGR-001-CP001-Q002")!;
+const agr=GEO_AGR_001_FROZEN_CORPUS_V1.find((question) => question.questionId === "GEO-AGR-001-CP001-Q002")!;
 assert.equal(localizeIndianGeoQuestionV1(agr,"hi","GEO-AGR-001").stem,"खरीफ़ फ़सलें किन महीनों में बोई जाती हैं?");
 assert.equal(localizeIndianGeoQuestionV1(agr,"pa","GEO-AGR-001").stem,"ਸਾਉਣੀ ਦੀਆਂ ਫ਼ਸਲਾਂ ਕਿਹੜੇ ਮਹੀਨਿਆਂ ਵਿੱਚ ਬੀਜੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?");
 

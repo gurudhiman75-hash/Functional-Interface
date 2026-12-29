@@ -1,3 +1,4 @@
+import { geoExamAdditionsV1 } from "../../knowledge-v1/indian-geography/geo-exam-additions-v1";
 import { resolveGeoSourceIdsV1 } from "../../knowledge-v1/indian-geography/editorial-v1/geo-added-topics-v1";
 import { deterministicShuffle } from "../../knowledge-v1/deterministic";
 import { GEO_LAK_001_OWNING_POOL_V1 } from "../../knowledge-v1/indian-geography/lakes-waterfalls/geo-lak-001-owning-pool-v1";
@@ -31,16 +32,22 @@ function cpIdForQuestion(questionId: string) {
   return "GEO-LAK-001-CP" + match[1];
 }
 
-export const GEO_LAK_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze(
+/** The fixed corpus before exam additions; the localization audits cover exactly these. */
+export const GEO_LAK_001_FROZEN_CORPUS_V1 = Object.freeze(
   GEO_LAK_001_OWNING_POOL_V1.map((question) => Object.freeze({ ...question, cpId: cpIdForQuestion(question.questionId) })),
 );
 
-if (GEO_LAK_001_QUESTION_STUDIO_CORPUS_V1.length !== 75) throw new Error("GEO-LAK-001 owning corpus must contain 75 questions");
+export const GEO_LAK_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze([
+  ...GEO_LAK_001_FROZEN_CORPUS_V1,
+  ...geoExamAdditionsV1("GEO-LAK-001"),
+]);
+
+if (GEO_LAK_001_FROZEN_CORPUS_V1.length !== 75) throw new Error("GEO-LAK-001 owning corpus must contain 75 questions");
 const cpIds = Object.freeze([...new Set(GEO_LAK_001_QUESTION_STUDIO_CORPUS_V1.map((q) => q.cpId))].sort());
 const qlIds = Object.freeze([...new Set(GEO_LAK_001_QUESTION_STUDIO_CORPUS_V1.map((q) => q.qlId))].sort());
 if (cpIds.length !== 3) throw new Error("GEO-LAK-001 must expose 3 owning CPs");
 if (qlIds.length !== 15) throw new Error("GEO-LAK-001 must expose 15 permanent semantic QLs");
-const localizationAudit = auditGeoReferenceLocalizationV1(GEO_LAK_001_QUESTION_STUDIO_CORPUS_V1);
+const localizationAudit = auditGeoReferenceLocalizationV1(GEO_LAK_001_FROZEN_CORPUS_V1);
 if (!localizationAudit.valid) throw new Error("GEO-LAK-001 localization audit failed: " + localizationAudit.issues.join(" | "));
 
 function normalizeLanguage(language: QuestionStudioGenerationRequest["language"]): QuestionStudioLanguage {

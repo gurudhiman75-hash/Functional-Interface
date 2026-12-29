@@ -1,3 +1,4 @@
+import { geoExamAdditionsV1 } from "../../knowledge-v1/indian-geography/geo-exam-additions-v1";
 import { resolveGeoSourceIdsV1 } from "../../knowledge-v1/indian-geography/editorial-v1/geo-added-topics-v1";
 import { deterministicShuffle } from "../../knowledge-v1/deterministic";
 import { GEO_LOC_001_CLOSURE_OWNING_CORPUS_V1, auditGeoLoc001ChapterClosureV1 } from "../../knowledge-v1/indian-geography/location-extent-neighbours/geo-loc-001-chapter-closure-v1";
@@ -30,10 +31,16 @@ function cpIdForQuestion(questionId: string) {
   return "GEO-LOC-001-CP" + match[1];
 }
 
-export const GEO_LOC_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze(
+/** The fixed corpus before exam additions; the localization audits cover exactly these. */
+export const GEO_LOC_001_FROZEN_CORPUS_V1 = Object.freeze(
   GEO_LOC_001_CLOSURE_OWNING_CORPUS_V1.map((question) => Object.freeze({ ...question, cpId: cpIdForQuestion(question.questionId) })),
 );
-if (GEO_LOC_001_QUESTION_STUDIO_CORPUS_V1.length !== 648) throw new Error("GEO-LOC-001 owning corpus must contain 648 questions");
+
+export const GEO_LOC_001_QUESTION_STUDIO_CORPUS_V1 = Object.freeze([
+  ...GEO_LOC_001_FROZEN_CORPUS_V1,
+  ...geoExamAdditionsV1("GEO-LOC-001"),
+]);
+if (GEO_LOC_001_FROZEN_CORPUS_V1.length !== 648) throw new Error("GEO-LOC-001 owning corpus must contain 648 questions");
 
 const cpIds = Object.freeze([...new Set(GEO_LOC_001_QUESTION_STUDIO_CORPUS_V1.map((q) => q.cpId))].sort());
 const qlIds = Object.freeze([...new Set(GEO_LOC_001_QUESTION_STUDIO_CORPUS_V1.map((q) => q.qlId))].sort());

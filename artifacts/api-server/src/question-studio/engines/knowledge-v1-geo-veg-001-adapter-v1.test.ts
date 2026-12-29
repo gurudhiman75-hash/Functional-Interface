@@ -4,6 +4,7 @@ import { auditGeoVeg001ChapterV1 } from "../../knowledge-v1/indian-geography/nat
 import { knowledgeV1QuestionStudioAdapter } from "./knowledge-v1-adapter";
 import {
   GEO_VEG_001_CONTENT_AUTHORITY_VERSION_V1,
+  GEO_VEG_001_FROZEN_CORPUS_V1,
   GEO_VEG_001_QUESTION_STUDIO_CORPUS_V1,
   GEO_VEG_001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
   isGeoVeg001QuestionStudioRequestV1,
@@ -32,15 +33,15 @@ assert.deepEqual(packageDef.supportedLanguages, ["en","hi","pa"]);
 assert.deepEqual(packageDef.supportedDifficulties, ["Easy", "Medium", "Hard"]);
 assert.equal(packageDef.metadata?.cpCount, 12);
 assert.equal(packageDef.metadata?.qlCount, 108);
-assert.equal(packageDef.metadata?.englishQuestionCount, 648);
+assert.equal(packageDef.metadata?.englishQuestionCount, 652);
 assert.equal(packageDef.metadata?.payloadsPerPermanentQl, 6);
 assert.equal(packageDef.metadata?.exhaustiveMasterQuestionCount, 108);
 assert.equal(GEO_VEG_001_CONTENT_AUTHORITY_VERSION_V1, "GEO-VEG-001-CONTENT-CLOSED-V1");
 
-assert.equal(GEO_VEG_001_QUESTION_STUDIO_CORPUS_V1.length, 648);
+assert.equal(GEO_VEG_001_QUESTION_STUDIO_CORPUS_V1.length, 652);
 const qlCounts = new Map<string, number>();
 const cpCounts = new Map<string, number>();
-for (const question of GEO_VEG_001_QUESTION_STUDIO_CORPUS_V1) {
+for (const question of GEO_VEG_001_FROZEN_CORPUS_V1) {
   qlCounts.set(question.qlId, (qlCounts.get(question.qlId) ?? 0) + 1);
   cpCounts.set(question.cpId, (cpCounts.get(question.cpId) ?? 0) + 1);
   assert.equal(question.options.length, 4);

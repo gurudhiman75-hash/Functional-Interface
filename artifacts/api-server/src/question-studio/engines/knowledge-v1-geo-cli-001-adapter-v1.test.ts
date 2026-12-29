@@ -4,6 +4,7 @@ import { auditGeoCli001OwningAuthorityV3 } from "../../knowledge-v1/indian-geogr
 import { knowledgeV1QuestionStudioAdapter } from "./knowledge-v1-adapter";
 import {
   GEO_CLI_001_CONTENT_AUTHORITY_VERSION_V1,
+  GEO_CLI_001_FROZEN_CORPUS_V1,
   GEO_CLI_001_QUESTION_STUDIO_CORPUS_V1,
   GEO_CLI_001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
   isGeoCli001QuestionStudioRequestV1,
@@ -31,15 +32,15 @@ assert.deepEqual(packageDef.supportedLanguages, ["en","hi","pa"]);
 assert.deepEqual(packageDef.supportedDifficulties, ["Easy", "Medium", "Hard"]);
 assert.equal(packageDef.metadata?.cpCount, 12);
 assert.equal(packageDef.metadata?.qlCount, 108);
-assert.equal(packageDef.metadata?.englishQuestionCount, 648);
+assert.equal(packageDef.metadata?.englishQuestionCount, 650);
 assert.equal(packageDef.metadata?.payloadsPerPermanentQl, 6);
 assert.equal(packageDef.metadata?.exhaustiveMasterQuestionCount, 108);
 assert.equal(GEO_CLI_001_CONTENT_AUTHORITY_VERSION_V1, "GEO-CLI-001-OWNING-AUTHORITY-V3");
 
-assert.equal(GEO_CLI_001_QUESTION_STUDIO_CORPUS_V1.length, 648);
+assert.equal(GEO_CLI_001_QUESTION_STUDIO_CORPUS_V1.length, 650);
 const qlCounts = new Map<string, number>();
 const cpCounts = new Map<string, number>();
-for (const question of GEO_CLI_001_QUESTION_STUDIO_CORPUS_V1) {
+for (const question of GEO_CLI_001_FROZEN_CORPUS_V1) {
   qlCounts.set(question.qlId, (qlCounts.get(question.qlId) ?? 0) + 1);
   cpCounts.set(question.cpId, (cpCounts.get(question.cpId) ?? 0) + 1);
   assert.equal(question.options.length, 4);
