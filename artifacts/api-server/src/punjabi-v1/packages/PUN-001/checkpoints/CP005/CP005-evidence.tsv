@@ -1,0 +1,101 @@
+id	target	references	papers
+ADJ-X001	ਤੇਜ਼	du,g0,g2	-
+ADJ-X002	ਹੌਲੀ	g0	p5
+ADJ-X003	ਸਾਫ਼	du,g0	p2
+ADJ-X004	ਸਿੱਧਾ	du,g0,g2,g3	-
+ADJ-X005	ਉੱਚੀ	du,g3,g5	p1
+ADJ-X006	ਮੱਧਮ	du,g5	-
+ADJ-X007	ਮਜ਼ਬੂਤ	du,g0,g3	-
+ADJ-X008	ਖਾਲੀ	du,g0,g2,g5	p1,p3,p5
+ADJ-X009	ਗੋਲ	du,g0,g2	-
+ADJ-X010	ਭੋਲਾ	-	-
+ADJ-X011	ਸ਼ਾਂਤ	du,g0	-
+ADJ-X012	ਸੁਰੀਲੀ	-	-
+ADJ-X013	ਝੂਠੀ	g0,g2	-
+ADJ-X014	ਪੁਰਾਣੀ	du,g2	-
+ADJ-X015	ਸੰਘਣੀ	g3	-
+ADJ-X016	ਚਿੱਟੀ	du	p1
+ADJ-X017	ਖੁਰਦਰੀ	-	-
+ADJ-X018	ਰੰਗੀਨ	du,g2	-
+ADJ-X019	ਕੀਮਤੀ	-	-
+ADJ-X020	ਵਿਸ਼ਾਲ	du,g0,g2	-
+ADJ-X021	ਛੇ	g5	p1,p2,p3,p5
+ADJ-X022	ਸੱਤ	de	p1,p2
+ADJ-X023	ਅੱਠ	de,g2	p1,p2,p3,p4
+ADJ-X024	ਨੌਂ	-	-
+ADJ-X025	ਬਾਰਾਂ	de,g0	p3
+ADJ-X026	ਪੰਦਰਾਂ	-	-
+ADJ-X027	ਪਹਿਲੀ	du,g0,g2,g3,g5	p1,p2,p3,p4,p5
+ADJ-X028	ਦੂਜੀ	du,g0,g3	p2,p3,p5
+ADJ-X029	ਤੀਜੀ	-	p5
+ADJ-X030	ਛੇਵਾਂ	-	-
+ADJ-X031	ਸੱਤਵਾਂ	-	-
+ADJ-X032	ਅੱਠਵੀਂ	-	p5
+ADJ-X033	ਦੋਵੇਂ	du	p1,p2,p3,p4,p5
+ADJ-X034	ਚਾਰੇ	du	p1
+ADJ-X035	ਕਈ	du	p2
+ADJ-X036	ਬਹੁਤ	de,du,g0,g3	p1,p2,p3,p5
+ADJ-X037	ਘੱਟ	du,g0,g3,g5	p1,p2,p3,p4,p5
+ADJ-X038	ਥੋੜ੍ਹੀ	-	p1
+ADJ-X039	ਕਾਫ਼ੀ	du,g0,g3	-
+ADJ-X040	ਵੱਧ	du,g0,g2,g3	p1,p2,p3,p4,p5
+ADJ-X041	ਅੱਧਾ	de,g0	p4,p5
+ADJ-X042	ਇੰਨਾ	de,g3	-
+ADJ-X043	ਥੋੜ੍ਹਾ	-	-
+ADJ-X044	ਸਾਡੇ	-	p1,p5
+ADJ-X045	ਮੇਰੇ	de	p1,p3
+ADJ-X046	ਤੁਹਾਡੀਆਂ	-	-
+ADJ-X047	ਆਪਣੀਆਂ	-	p4
+ADJ-X048	ਕਿਹੜੀਆਂ	-	p1,p3,p4,p5
+ADJ-X049	ਇਹ	de,du	p1,p2,p3,p4,p5,p6
+ADJ-X050	ਉਹ	de,du	p1,p2,p3,p4,p5
+ADV-X001	ਅੱਜ	de	p4,p5
+ADV-X002	ਭਲਕੇ	-	-
+ADV-X003	ਬੀਤੀ ਰਾਤ	-	-
+ADV-X004	ਅਗਲੇ ਹਫ਼ਤੇ	-	-
+ADV-X005	ਸਰਦੀਆਂ ਵਿੱਚ	-	-
+ADV-X006	ਸ਼ਾਮ ਨੂੰ	-	-
+ADV-X007	ਸਵੇਰ ਤੋਂ	-	-
+ADV-X008	ਹੁਣੇ	de,g0	p2
+ADV-X009	ਪਿਛਲੇ ਸਾਲ	-	-
+ADV-X010	ਅੱਧੀ ਰਾਤ ਨੂੰ	-	-
+ADV-X011	ਸੱਜੇ ਪਾਸੇ	-	-
+ADV-X012	ਖੱਬੇ ਪਾਸੇ	-	-
+ADV-X013	ਅਗਾਂਹ	g0,g3	-
+ADV-X014	ਪਿੱਛੇ ਵੱਲ	-	-
+ADV-X015	ਚੁਫੇਰੇ	du	-
+ADV-X016	ਲਾਗੇ	-	p5
+ADV-X017	ਹੇਠਾਂ	du	p1,p2,p3,p5
+ADV-X018	ਉੱਪਰ ਵੱਲ	-	-
+ADV-X019	ਇਧਰ	-	-
+ADV-X020	ਉਧਰ	-	-
+ADV-X021	ਤੇਜ਼	du,g0,g2	-
+ADV-X022	ਹੌਲੀ	g0	p5
+ADV-X023	ਸਾਫ਼	du,g0	p2
+ADV-X024	ਉੱਚੀ	du,g3,g5	p1
+ADV-X025	ਪੂਰੇ ਧਿਆਨ ਨਾਲ	-	-
+ADV-X026	ਸਾਵਧਾਨੀ ਨਾਲ	-	-
+ADV-X027	ਚੁੱਪ ਕਰਕੇ	-	-
+ADV-X028	ਸਹਿਜ ਨਾਲ	-	-
+ADV-X029	ਮੁਸਕਰਾ ਕੇ	-	-
+ADV-X030	ਬਿਨਾਂ ਝਿਜਕ	-	-
+ADV-X031	ਨਿਮਰਤਾ ਨਾਲ	-	-
+ADV-X032	ਉਤਸ਼ਾਹ ਨਾਲ	-	-
+ADV-X033	ਲੈਅ ਵਿੱਚ	-	-
+ADV-X034	ਇਕੱਠੇ	du	p1,p5
+ADV-X035	ਧੀਰੇ-ਧੀਰੇ	-	-
+ADV-X036	ਦੋ ਵਾਰ	-	-
+ADV-X037	ਤਿੰਨ ਵਾਰ	-	-
+ADV-X038	ਚਾਰ ਵਾਰ	-	-
+ADV-X039	ਪੰਜ ਵਾਰ	-	-
+ADV-X040	ਪਹਿਲੀ ਵਾਰ	-	-
+ADV-X041	ਤੀਜੀ ਵਾਰ	-	-
+ADV-X042	ਦੋ ਦਫ਼ਾ	-	-
+ADV-X043	ਅਨੇਕ ਵਾਰ	-	-
+ADV-X044	ਬਹੁਤ	de,du,g0,g3	p1,p2,p3,p5
+ADV-X045	ਘੱਟ	du,g0,g3,g5	p1,p2,p3,p4,p5
+ADV-X046	ਕਾਫ਼ੀ	du,g0,g3	-
+ADV-X047	ਵੱਧ	du,g0,g2,g3	p1,p2,p3,p4,p5
+ADV-X048	ਬਿਲਕੁਲ	du,g0	p1,p2,p3
+ADV-X049	ਬੇਹੱਦ	du	-
+ADV-X050	ਜ਼ਰਾ ਕੁ	-	-

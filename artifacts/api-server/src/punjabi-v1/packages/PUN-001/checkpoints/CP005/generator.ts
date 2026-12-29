@@ -23,7 +23,7 @@ function assemble(input: { seed:number; difficulty:PunjabiDifficulty; familyId:s
   const options = rng.shuffle([correct, ...selected]);
   const semanticParts=[input.familyId,input.subtype,input.difficulty,norm(input.stem),correct,[...selected].sort().join("|"),[...input.authorityIds].sort().join(",")];
   const fingerprint = `CP005-${semanticHash(semanticParts)}${semanticHash(["SECONDARY",...semanticParts].reverse())}`;
-  return { id:`PUN-001-CP005-${input.familyId}-${fingerprint}`, stem:norm(input.stem), options, correctIndex:options.indexOf(correct), explanation:norm(input.explanation), difficulty:input.difficulty, metadata:{ engine:"punjabi-v1", packageId:"PUN-001", cpId:"PUN-001-CP005", familyId:input.familyId, subtype:input.subtype, difficulty:input.difficulty, language:"pa-Guru", seed:input.seed, authorityIds:input.authorityIds, generatorRevision:"2.0.0-retrofit-exhaustive", fingerprint, lifecycle:"REVIEW_ONLY" } };
+  return { id:`PUN-001-CP005-${input.familyId}-${fingerprint}`, stem:norm(input.stem), options, correctIndex:options.indexOf(correct), explanation:norm(input.explanation), difficulty:input.difficulty, metadata:{ engine:"punjabi-v1", packageId:"PUN-001", cpId:"PUN-001-CP005", familyId:input.familyId, subtype:input.subtype, difficulty:input.difficulty, language:"pa-Guru", seed:input.seed, authorityIds:input.authorityIds, generatorRevision:"3.0.0-context-review", fingerprint, lifecycle:"REVIEW_ONLY" } };
 }
 
 function requireDifficulty(actual: PunjabiDifficulty, allowed: readonly PunjabiDifficulty[], id: string) { if (!allowed.includes(actual)) throw new Error(`CP005 ${id} does not support ${actual}`); }
@@ -33,7 +33,7 @@ const ADJECTIVE_ROLE_EXPLANATIONS: Record<string,string> = {
   "ਸੰਖਿਆ-ਵਾਚਕ ਵਿਸ਼ੇਸ਼ਣ": "ਗਿਣਤੀ ਜਾਂ ਕ੍ਰਮ ਦੱਸਦਾ ਹੈ",
   "ਪਰਿਮਾਣ-ਵਾਚਕ ਵਿਸ਼ੇਸ਼ਣ": "ਮਾਤਰਾ ਜਾਂ ਮਾਪ ਦੱਸਦਾ ਹੈ",
   "ਨਿਸ਼ਚੇ-ਵਾਚਕ ਵਿਸ਼ੇਸ਼ਣ": "ਕਿਸੇ ਖ਼ਾਸ ਨਾਂਵ ਵੱਲ ਸੰਕੇਤ ਕਰਦਾ ਹੈ",
-  "ਪੜਨਾਂਵੀ ਵਿਸ਼ੇਸ਼ਣ": "ਪੜਨਾਂਵ-ਮੂਲ ਰੂਪ ਨਾਲ ਨਾਂਵ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਦੱਸਦਾ ਹੈ",
+  "ਪੜਨਾਂਵੀ ਵਿਸ਼ੇਸ਼ਣ": "ਪੜਨਾਂਵ ਵਜੋਂ ਵਰਤਿਆ ਜਾਣ ਵਾਲਾ ਸ਼ਬਦ ਨਾਂਵ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਦੱਸਦਾ ਹੈ",
 };
 
 // Narrow the requested function where another modifier is also present.
@@ -65,7 +65,7 @@ export function generateCP005F01(seed:number,difficulty:PunjabiDifficulty):Punja
 
 export function generateCP005F02(seed:number,difficulty:PunjabiDifficulty):PunjabiGeneratedQuestion {
   requireDifficulty(difficulty,["Easy"],"F02"); const i=ordinal(seed,CP005_ADJECTIVES.length); const a=CP005_ADJECTIVES[i]!;
-  return assemble({seed,difficulty,familyId:"F02",subtype:"ADJECTIVE_TYPE",stem:variant([`ਵਾਕ “${a.sentence}” ਵਿੱਚ ‘${a.target}’ ਕਿਸ ਕਿਸਮ ਦਾ ਵਿਸ਼ੇਸ਼ਣ ਹੈ?`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਆਏ ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦਾ ਭੇਦ ਦੱਸੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦੀ ਕਿਸਮ ਚੁਣੋ।`],i),correctAnswer:a.typePa,distractors:CP005_TYPE_OPTIONS.adjective,explanation:`‘${a.target}’ ${a.typePa} ਹੈ; ਇਹ ${a.meaningPa}`,authorityIds:[a.id]});
+  return assemble({seed,difficulty,familyId:"F02",subtype:"ADJECTIVE_TYPE",stem:variant([`ਵਾਕ “${a.sentence}” ਵਿੱਚ ‘${a.target}’ ਕਿਸ ਕਿਸਮ ਦਾ ਵਿਸ਼ੇਸ਼ਣ ਹੈ?`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਆਏ ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦਾ ਭੇਦ ਦੱਸੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦੀ ਕਿਸਮ ਚੁਣੋ।`],i),correctAnswer:a.typePa,distractors:CP005_TYPE_OPTIONS.adjective,explanation:`‘${a.target}’ ${a.typePa} ਹੈ। ਇਹ ${a.meaningPa}`,authorityIds:[a.id]});
 }
 
 export function generateCP005F03(seed:number,difficulty:PunjabiDifficulty):PunjabiGeneratedQuestion {
@@ -83,7 +83,7 @@ export function generateCP005F04(seed:number,difficulty:PunjabiDifficulty):Punja
 
 export function generateCP005F05(seed:number,difficulty:PunjabiDifficulty):PunjabiGeneratedQuestion {
   requireDifficulty(difficulty,["Medium"],"F05"); const i=ordinal(seed,CP005_ADVERBS.length); const a=CP005_ADVERBS[i]!;
-  return assemble({seed,difficulty,familyId:"F05",subtype:"ADVERB_TYPE",stem:variant([`ਵਾਕ “${a.sentence}” ਵਿੱਚ ‘${a.target}’ ਕਿਸ ਕਿਸਮ ਦਾ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ਹੈ?`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਆਏ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦਾ ਭੇਦ ਚੁਣੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦੀ ਕਿਸਮ ਪਛਾਣੋ।`],i),correctAnswer:a.typePa,distractors:CP005_TYPE_OPTIONS.adverb,explanation:`‘${a.target}’ ${a.typePa} ਹੈ; ਇਹ ${a.meaningPa}`,authorityIds:[a.id]});
+  return assemble({seed,difficulty,familyId:"F05",subtype:"ADVERB_TYPE",stem:variant([`ਵਾਕ “${a.sentence}” ਵਿੱਚ ‘${a.target}’ ਕਿਸ ਕਿਸਮ ਦਾ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ਹੈ?`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਆਏ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦਾ ਭੇਦ ਚੁਣੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦੀ ਕਿਸਮ ਪਛਾਣੋ।`],i),correctAnswer:a.typePa,distractors:CP005_TYPE_OPTIONS.adverb,explanation:`‘${a.target}’ ${a.typePa} ਹੈ। ਇਹ ${a.meaningPa}`,authorityIds:[a.id]});
 }
 
 function pairAuthorities(seed:number, capacity=CP005_ADJECTIVES.length*CP005_ADVERBS.length) {
@@ -129,12 +129,12 @@ export function generateCP005F07(seed:number,difficulty:PunjabiDifficulty):Punja
   return assemble({seed,difficulty,familyId:"F07",subtype:"DUAL_SUBTYPE_CLASSIFICATION",
     stem:questionPair(first,second,variant(["ਚਿੰਨ੍ਹਿਤ ਸ਼ਬਦਾਂ ਦੇ ਭੇਦ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।","ਪਹਿਲੇ ਤੇ ਦੂਜੇ ਵਾਕ ਵਿੱਚ ਚਿੰਨ੍ਹਿਤ ਸ਼ਬਦ ਕਿਸ ਕਿਸਮ ਦੇ ਹਨ?"],rank)),
     correctAnswer:label(a.typePa,v.typePa),distractors:[label(wrongAdj,v.typePa),label(a.typePa,wrongAdv),label(wrongAdj,wrongAdv)],
-    explanation:`${describe(first)}\n${describe(second)}`,authorityIds:[a.id,v.id]});
+    explanation:`${describe(first)}\n${describe(second)}`,authorityIds:[first.id,second.id]});
 }
 
 export function generateCP005F08(seed:number,difficulty:PunjabiDifficulty):PunjabiGeneratedQuestion {
   requireDifficulty(difficulty,["Hard"],"F08");
-  const rank=ordinal(seed,CP005_ADJECTIVES.length*CP005_ADVERBS.length*4); const pattern=rank%4; const pairRank=Math.floor(rank/4); const ai=Math.floor(pairRank/CP005_ADVERBS.length); const vi=pairRank%CP005_ADVERBS.length; const a=CP005_ADJECTIVES[ai]!; const v=CP005_ADVERBS[vi]!;
+  const rank=ordinal(seed,CP005_ADJECTIVES.length*CP005_ADVERBS.length*4); const pairRank=Math.floor(rank/4); const pattern=(rank+pairRank+Math.floor(pairRank/7))%4; const ai=Math.floor(pairRank/CP005_ADVERBS.length); const vi=pairRank%CP005_ADVERBS.length; const a=CP005_ADJECTIVES[ai]!; const v=CP005_ADVERBS[vi]!;
   const statement1True=pattern===0||pattern===1; const statement2True=pattern===0||pattern===2;
   const wrongAdj=CP005_TYPE_OPTIONS.adjective.filter((x)=>x!==a.typePa)[ordinal(pairRank,4)]!;
   const wrongAdvOptions=CP005_TYPE_OPTIONS.adverb.filter((x)=>x!==v.typePa); const wrongAdv=wrongAdvOptions[ordinal(pairRank+1,wrongAdvOptions.length)]!;
