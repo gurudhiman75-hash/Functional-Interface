@@ -1,10 +1,10 @@
 import { strict as assert } from "node:assert";
-import { COM003_DIFFICULTY_AUTHORITY_VERSION_V1 } from "../../knowledge-v1/computer-awareness/com003-difficulty-authority-v1";
 import {
   getGeneratedQuestionBankAcceptanceMode,
   getGeneratedQuestionBankEligibilityIssue,
 } from "../../lib/admin-question-conversion";
 import { COM003_BANK_ONLY_ACTIVATION_AUTHORITY_V1 } from "./com003-bank-only-activation-authority-v1";
+import { COMPUTER_CURATED_CONTENT_AUTHORITY_VERSION_V1 } from "./knowledge-v1-computer-curated-adapter-v1";
 import { knowledgeV1QuestionStudioAdapter } from "./knowledge-v1-adapter";
 
 const packages = knowledgeV1QuestionStudioAdapter.listPackages();
@@ -22,10 +22,11 @@ assert.equal(pkg.questionBankAcceptanceAuthority, COM003_BANK_ONLY_ACTIVATION_AU
 assert.equal(pkg.manualApprovalRequired, true);
 assert.equal(pkg.difficultyFilterSupported, true);
 assert.deepEqual(pkg.supportedDifficulties, ["Easy", "Medium"]);
-assert.equal(pkg.metadata?.corpusAuthorityId, "COM-003-LOCALIZATION-V2-CHAPTER-FREEZE-V1");
-assert.equal(pkg.metadata?.englishFreezeAuthorityId, "COM-003-ENGLISH-FREEZE-V2");
-assert.equal(pkg.metadata?.localizationFreezeAuthorityId, "COM-003-LOCALIZATION-V2-CHAPTER-FREEZE-V1");
-assert.equal(pkg.metadata?.difficultyClassifierVersion, COM003_DIFFICULTY_AUTHORITY_VERSION_V1);
+// Served text is the curated corpus, so the registry must not claim the older frozen lineage.
+assert.equal(pkg.metadata?.contentAuthorityVersion, COMPUTER_CURATED_CONTENT_AUTHORITY_VERSION_V1);
+assert.equal(pkg.metadata?.englishFreezeAuthorityId, undefined);
+assert.equal(pkg.metadata?.localizationFreezeAuthorityId, undefined);
+assert.equal(pkg.metadata?.difficultyClassifierVersion, undefined);
 assert.equal(pkg.metadata?.productionDifficultyClaimsAuthorized, false);
 assert.equal(pkg.testEligible, false);
 assert.equal(pkg.mockTestEligible, false);
@@ -71,7 +72,6 @@ const paritySeed = "com003-bank-registry-v1-cross-language";
 const parityRequest = {
   packageId: "COM-003",
   runtimeMode: "review-only" as const,
-  patternId: "COM-003-QL-017",
   difficulty: "Mixed" as const,
   seed: paritySeed,
   count: 12,

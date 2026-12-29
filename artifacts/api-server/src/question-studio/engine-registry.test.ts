@@ -243,7 +243,7 @@ assert.equal(com002.questionBankWritable, true);
 assert.equal(com002.testEligible, false);
 assert.equal(com002.mockTestEligible, false);
 assert.equal(com002.publiclyPublishable, false);
-assert.equal(com002.metadata?.humanReviewApproved, true);
+assert.equal(com002.metadata?.humanReviewApproved, false);
 assert.equal(resolveQuestionStudioEngine({ packageId: "COM-002" }).engineId, "knowledge-v1");
 assert.equal(getQuestionStudioEngine("knowledge-v1").engineId, "knowledge-v1");
 

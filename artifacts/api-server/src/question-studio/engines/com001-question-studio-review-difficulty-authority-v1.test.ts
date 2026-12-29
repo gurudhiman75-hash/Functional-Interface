@@ -4,6 +4,7 @@ import { COM001_DIFFICULTY_CLASSIFIER_VERSION_V2 } from "../../knowledge-v1/comp
 import { listQuestionStudioPackages } from "../engine-registry";
 import { QUESTION_STUDIO_STANDARD_BANK_ONLY_LIFECYCLE_V1 } from "../standard-lifecycle";
 import { COM001_QUESTION_STUDIO_REVIEW_DIFFICULTY_AUTHORITY_V1 } from "./com001-question-studio-review-difficulty-authority-v1";
+import { COMPUTER_CURATED_CONTENT_AUTHORITY_VERSION_V1 } from "./knowledge-v1-computer-curated-adapter-v1";
 import { knowledgeV1Com001QuestionStudioAdapter } from "./knowledge-v1-com001-adapter";
 
 const authority = COM001_QUESTION_STUDIO_REVIEW_DIFFICULTY_AUTHORITY_V1;
@@ -45,7 +46,9 @@ assert.ok(pkg);
 assert.equal(pkg.runtimeMode, "review-only");
 assert.equal(pkg.metadata?.difficultyFilterSupported, true);
 assert.equal(pkg.metadata?.hardDifficultyAuthorized, false);
-assert.equal(pkg.metadata?.difficultyClassifierVersion, COM001_DIFFICULTY_CLASSIFIER_VERSION_V2);
+// Served text is the curated corpus, so the registry must not claim the older frozen lineage.
+assert.equal(pkg.metadata?.contentAuthorityVersion, COMPUTER_CURATED_CONTENT_AUTHORITY_VERSION_V1);
+assert.equal(pkg.metadata?.difficultyClassifierVersion, undefined);
 assert.equal(pkg.metadata?.productionDifficultyClaimsAuthorized, false);
 assert.equal(pkg.metadata?.lifecycleId, lifecycle.lifecycleId);
 assert.equal(pkg.metadata?.stage, "BANK_ONLY");

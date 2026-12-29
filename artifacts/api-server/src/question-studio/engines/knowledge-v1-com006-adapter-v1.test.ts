@@ -1,7 +1,6 @@
 import { strict as assert } from "node:assert";
 import {
   COM006_ENGLISH_FREEZE_AUTHORITY_V1,
-  COM006_LOCALIZATION_FREEZE_AUTHORITY_V1,
   auditCom006FreezeV1,
 } from "../../knowledge-v1/computer-awareness/com006-cyber-security-freeze-v1";
 import {
@@ -9,6 +8,7 @@ import {
   COM006_STANDARD_BANK_ONLY_PACKAGE_V1,
   knowledgeV1Com006QuestionStudioAdapterV1,
 } from "./knowledge-v1-com006-adapter-v1";
+import { COMPUTER_CURATED_CONTENT_AUTHORITY_VERSION_V1 } from "./knowledge-v1-computer-curated-adapter-v1";
 import { knowledgeV1QuestionStudioAdapter } from "./knowledge-v1-adapter";
 
 const audit = auditCom006FreezeV1();
@@ -103,7 +103,9 @@ const routed = await knowledgeV1QuestionStudioAdapter.generate({
 assert.equal(routed.questions.length, 2);
 assert.equal(routed.generationContext?.packageId, "COM-006");
 assert.ok(routed.questions.every((question: any) => question.cpId === "COM-006-CP-001"));
-assert.equal(routed.generationContext?.localizationFreezeAuthorityId, COM006_LOCALIZATION_FREEZE_AUTHORITY_V1.authorityId);
+// The routed text is the curated corpus, so no frozen lineage is claimed for it.
+assert.equal(routed.generationContext?.localizationFreezeAuthorityId,undefined);
+assert.equal(routed.generationContext?.contentAuthorityVersion,COMPUTER_CURATED_CONTENT_AUTHORITY_VERSION_V1);
 
 console.log("[KNOWLEDGE-V1-COM006] PASS", {
   qlCount: COM006_ENGLISH_FREEZE_AUTHORITY_V1.permanentQlIds.length,

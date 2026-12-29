@@ -3,6 +3,7 @@ import { COM003_DIFFICULTY_AUTHORITY_VERSION_V1 } from "../../knowledge-v1/compu
 import { COM003_ENGLISH_FREEZE_AUTHORITY_V2 } from "../../knowledge-v1/computer-awareness/com003-english-freeze-v2";
 import { COM003_LOCALIZATION_V2_CHAPTER_FREEZE_AUTHORITY_V1 } from "../../knowledge-v1/computer-awareness/com003-localization-v2-chapter-freeze-v1";
 import { COM003_CHAPTER_COMPLETION_AUTHORITY_V1 } from "./com003-chapter-completion-authority-v1";
+import { COMPUTER_CURATED_CONTENT_AUTHORITY_VERSION_V1 } from "./knowledge-v1-computer-curated-adapter-v1";
 import { knowledgeV1QuestionStudioAdapter } from "./knowledge-v1-adapter";
 
 const authority = COM003_CHAPTER_COMPLETION_AUTHORITY_V1;
@@ -40,12 +41,14 @@ assert.deepEqual(pkg.supportedDifficulties, ["Easy", "Medium"]);
 assert.equal(pkg.questionBankStatus, "READY_FOR_STORAGE");
 assert.equal(pkg.questionBankWritable, true);
 assert.equal(pkg.questionBankAcceptanceMode, "BANK_ONLY");
-assert.equal(pkg.metadata?.englishFreezeAuthorityId, authority.contentAuthority.englishFreezeAuthorityId);
-assert.equal(pkg.metadata?.localizationFreezeAuthorityId, authority.contentAuthority.localizationFreezeAuthorityId);
-assert.equal(pkg.metadata?.difficultyClassifierVersion, authority.contentAuthority.difficultyAuthorityVersion);
+// Served text is the curated corpus, so the registry must not claim the older frozen lineage.
+assert.equal(pkg.metadata?.contentAuthorityVersion, COMPUTER_CURATED_CONTENT_AUTHORITY_VERSION_V1);
+assert.equal(pkg.metadata?.englishFreezeAuthorityId, undefined);
+assert.equal(pkg.metadata?.localizationFreezeAuthorityId, undefined);
+assert.equal(pkg.metadata?.difficultyClassifierVersion, undefined);
 assert.equal(pkg.metadata?.productionDifficultyClaimsAuthorized, false);
 assert.equal(pkg.metadata?.reviewOnly, false);
-assert.equal(pkg.metadata?.humanReviewApproved, true);
+assert.equal(pkg.metadata?.humanReviewApproved, false);
 
 for (const [label, value] of [
   ["testEligible", pkg.testEligible],
@@ -67,9 +70,10 @@ for (const language of ["en", "hi", "pa"] as const) {
     count: 12,
   });
   assert.equal(generated.questions.length, 12);
-  assert.equal(generated.generationContext?.englishFreezeAuthorityId, authority.contentAuthority.englishFreezeAuthorityId);
-  assert.equal(generated.generationContext?.localizationFreezeAuthorityId, authority.contentAuthority.localizationFreezeAuthorityId);
-  assert.equal(generated.generationContext?.difficultyClassifierVersion, authority.contentAuthority.difficultyAuthorityVersion);
+  assert.equal(generated.generationContext?.contentAuthorityVersion, COMPUTER_CURATED_CONTENT_AUTHORITY_VERSION_V1);
+  assert.equal(generated.generationContext?.englishFreezeAuthorityId, undefined);
+  assert.equal(generated.generationContext?.localizationFreezeAuthorityId, undefined);
+  assert.equal(generated.generationContext?.difficultyClassifierVersion, undefined);
   assert.equal(generated.generationContext?.stage, "BANK_ONLY");
   assert.equal(generated.generationContext?.questionBankWritable, true);
   assert.equal(generated.generationContext?.questionBankAcceptanceMode, "BANK_ONLY");

@@ -5,6 +5,7 @@ import type {
   QuestionStudioGenerationRequest,
   QuestionStudioGenerationResult,
 } from "../engine-types";
+import { withComputerCuratedCorpusV1 } from "./knowledge-v1-computer-curated-adapter-v1";
 import { knowledgeV1Com001QuestionStudioAdapter } from "./knowledge-v1-com001-adapter";
 import { knowledgeV1Com002QuestionStudioAdapterV3 } from "./knowledge-v1-com002-adapter-v3";
 import {
@@ -141,6 +142,18 @@ import {
   knowledgeV1Sci001QuestionStudioAdapterV1,
 } from "./knowledge-v1-sci001-adapter-v1";
 
+// Computer packages serve the curated corpus; the chapter adapters still own IDs, locks and request checks.
+const com001Curated = withComputerCuratedCorpusV1(knowledgeV1Com001QuestionStudioAdapter);
+const com002Curated = withComputerCuratedCorpusV1(knowledgeV1Com002QuestionStudioAdapterV3);
+const com003Curated = withComputerCuratedCorpusV1(knowledgeV1Com003QuestionStudioAdapterV2);
+const com003WordTabsCurated = withComputerCuratedCorpusV1(knowledgeV1Com003WordTabsQuestionStudioAdapterV1);
+const com003OfficeTabsCurated = withComputerCuratedCorpusV1(knowledgeV1Com003OfficeTabsQuestionStudioAdapterV1);
+const com004Curated = withComputerCuratedCorpusV1(knowledgeV1Com004QuestionStudioAdapterV1);
+const com005Curated = withComputerCuratedCorpusV1(knowledgeV1Com005QuestionStudioAdapterV1);
+const com006Curated = withComputerCuratedCorpusV1(knowledgeV1Com006QuestionStudioAdapterV1);
+const com007Curated = withComputerCuratedCorpusV1(knowledgeV1Com007QuestionStudioAdapterV1);
+const com008Curated = withComputerCuratedCorpusV1(knowledgeV1Com008QuestionStudioAdapterV1);
+
 /**
  * Subject-family composite for knowledge-v1. Individual chapter adapters own
  * their content/freeze/lifecycle rules; this adapter only exposes them through
@@ -152,16 +165,16 @@ export const knowledgeV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
   listPackages() {
     const packages = [
       ...knowledgeV1Wge001QuestionStudioAdapterV1.listPackages(),
-      ...knowledgeV1Com001QuestionStudioAdapter.listPackages(),
-      ...knowledgeV1Com002QuestionStudioAdapterV3.listPackages(),
-      ...knowledgeV1Com003QuestionStudioAdapterV2.listPackages(),
-      ...knowledgeV1Com003WordTabsQuestionStudioAdapterV1.listPackages(),
-      ...knowledgeV1Com003OfficeTabsQuestionStudioAdapterV1.listPackages(),
-      ...knowledgeV1Com004QuestionStudioAdapterV1.listPackages(),
-      ...knowledgeV1Com005QuestionStudioAdapterV1.listPackages(),
-      ...knowledgeV1Com006QuestionStudioAdapterV1.listPackages(),
-      ...knowledgeV1Com007QuestionStudioAdapterV1.listPackages(),
-      ...knowledgeV1Com008QuestionStudioAdapterV1.listPackages(),
+      ...com001Curated.listPackages(),
+      ...com002Curated.listPackages(),
+      ...com003Curated.listPackages(),
+      ...com003WordTabsCurated.listPackages(),
+      ...com003OfficeTabsCurated.listPackages(),
+      ...com004Curated.listPackages(),
+      ...com005Curated.listPackages(),
+      ...com006Curated.listPackages(),
+      ...com007Curated.listPackages(),
+      ...com008Curated.listPackages(),
       ...knowledgeV1Env001QuestionStudioAdapterV1.listPackages(),
       ...knowledgeV1Eco001QuestionStudioAdapterV1.listPackages(),
       ...knowledgeV1GeoCli001QuestionStudioAdapterV1.listPackages(),
@@ -292,36 +305,36 @@ export const knowledgeV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       return knowledgeV1Pol001QuestionStudioAdapterV1.generate(request);
     }
     if (isCom004QuestionStudioRequestV1(request)) {
-      return knowledgeV1Com004QuestionStudioAdapterV1.generate(request);
+      return com004Curated.generate(request);
     }
     if (isCom003WordTabsQuestionStudioRequest(request)) {
-      return knowledgeV1Com003WordTabsQuestionStudioAdapterV1.generate(request);
+      return com003WordTabsCurated.generate(request);
     }
     if (isCom003OfficeTabsQuestionStudioRequest(request)) {
-      return knowledgeV1Com003OfficeTabsQuestionStudioAdapterV1.generate(request);
+      return com003OfficeTabsCurated.generate(request);
     }
     if (isCom003QuestionStudioRequestV2(request)) {
-      return knowledgeV1Com003QuestionStudioAdapterV2.generate(request);
+      return com003Curated.generate(request);
     }
     if (isCom005QuestionStudioRequestV1(request)) {
-      return knowledgeV1Com005QuestionStudioAdapterV1.generate(request);
+      return com005Curated.generate(request);
     }
     if (isCom006QuestionStudioRequestV1(request)) {
-      return knowledgeV1Com006QuestionStudioAdapterV1.generate(request);
+      return com006Curated.generate(request);
     }
     if (isCom007QuestionStudioRequestV1(request)) {
-      return knowledgeV1Com007QuestionStudioAdapterV1.generate(request);
+      return com007Curated.generate(request);
     }
     if (isCom008QuestionStudioRequestV1(request)) {
-      return knowledgeV1Com008QuestionStudioAdapterV1.generate(request);
+      return com008Curated.generate(request);
     }
     if (request.packageId === "COM-002") {
-      return knowledgeV1Com002QuestionStudioAdapterV3.generate(request);
+      return com002Curated.generate(request);
     }
 
     // Preserve the established knowledge-v1 default: requests that explicitly
     // target COM-001 or omit packageId continue through COM-001. Unknown package
     // IDs still fail closed in the owning adapter.
-    return knowledgeV1Com001QuestionStudioAdapter.generate(request);
+    return com001Curated.generate(request);
   },
 };
