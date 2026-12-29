@@ -3,10 +3,14 @@ import { supplements, capacities } from "../punjabi-v1/packages/PUN-001/checkpoi
 import type { PunjabiDifficulty } from "../punjabi-v1/core/types";
 import { punKey } from "./pun-selection";
 
-const cp21 = supplements.find((cp) => cp.cpId === "PUN-001-CP021")!;
-const compounds = cp21.families.map((f) => ({
-  ...f, semanticCapacity: capacities.get(cp21.cpId + "-" + f.familyId)!,
-}));
+function familiesFor(cpId: string) {
+  const cp = supplements.find((set) => set.cpId === cpId)!;
+  return cp.families.map((f) => ({
+    ...f, semanticCapacity: capacities.get(cpId + "-" + f.familyId)!,
+  }));
+}
+const compounds = familiesFor("PUN-001-CP021");
+const voices = familiesFor("PUN-001-CP022");
 type Family = (typeof CP020_FAMILIES)[number] | (typeof compounds)[number];
 type Entry = { key: string; ids: readonly string[] };
 // Cache only immutable selection data. Learner history stays request-local.
@@ -26,7 +30,10 @@ export function originBatch(history?: Set<string>) {
   return vocabularyBatch(CP020_FAMILIES, "PUN-001-CP020", history);
 }
 export function compoundBatch(history?: Set<string>) {
-  return vocabularyBatch(compounds, cp21.cpId, history);
+  return vocabularyBatch(compounds, "PUN-001-CP021", history);
+}
+export function voiceBatch(history?: Set<string>) {
+  return vocabularyBatch(voices, "PUN-001-CP022", history);
 }
 function vocabularyBatch(families: readonly Family[], cpId: string, history?: Set<string>) {
   const targets = new Set<string>();

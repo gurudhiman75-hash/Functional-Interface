@@ -1,6 +1,6 @@
 # Punjabi Grammar review · CP001–CP023
 
-The current supplement adds 28 families and 972 prompts from 192 entries. CP017 owns its phonetics exercises. CP016 owns its paired punctuation family, including the original twelve examples.
+The current supplement adds 75 families and 3,732 prompts from 792 entries. CP017 owns its phonetics exercises. CP016 owns its paired punctuation family, including the original twelve examples.
 
 | Checkpoint | Changes | Added prompts |
 |---|---|---:|
@@ -8,10 +8,10 @@ The current supplement adds 28 families and 972 prompts from 192 entries. CP017 
 | CP019 | All 1580 prompts moved to the dedicated CP019 generator | 0 |
 | CP020 | Word origins now live in [CP020](../CP020). | 0 |
 | CP021 | Vowel sandhi, compounds and contrasts with reduplication | 840 |
-| CP022 | Active, passive and impersonal voice | 72 |
+| CP022 | Active, passive and impersonal voice | 2,832 |
 | CP023 | Multiple meanings, moved from the draft CP018 | 60 |
 
-Originally, of the 432 draft prompts, 72 duplicated existing tasks and were removed. This also removes the disputed Sangrur dialect example. CP022 and CP023 each support 20 easy, 20 medium and at least 20 hard questions. CP022 has 12 additional hard contrasts. The counts exclude option permutations. Correct positions are balanced across each complete family. A single family or difficulty can run out before the whole checkpoint does.
+Originally, of the 432 draft prompts, 72 duplicated existing tasks and were removed. This also removes the disputed Sangrur dialect example. CP022 supports 752 easy, 1,040 medium and 1,040 hard questions. CP023 supports 20 at each level. The counts exclude option permutations. Correct positions are balanced across each complete family. A single family or difficulty can run out before the whole checkpoint does.
 
 For example, the original CP019 prompt opened with “ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?” and then gave the sentence. The revised prompt puts the context first.
 
@@ -50,3 +50,40 @@ Sanskrit forms in Gurmukhi illustrate the stated Sanskrit rules. They are not pr
 - [Punjabi University's technical dictionary entry on compounds](https://mail.punjabipedia.org/topic.aspx?txt=ਸਮਾਸ) for structure, examples such as ਘੋੜਸਵਾਰ, and the distinction from reduplication.
 - [Punjab Police, 4 June 2025, shift 1](https://testbook.com/question-answer/ques--69009eda4384c526c49130c4) and [PSPCL ALM, 23 June 2024, Q109](https://cdn.testbook.com/1777532721084-PSPCL%20ALM%20Official%20Paper%20%28Held%20On_%2023%20Jun%2C%202024%29.pdf/1777532722.pdf#page=46) informed the construction and matching tasks. These are third-party exam reproductions. The exercises are original and do not claim that every example appeared on a past paper.
 - The source check covers the rules and selected examples. Individual lexical approval is still required. All records are review-only.
+
+## CP022 · ਵਾਚ ਤੇ ਵਾਚ ਬਦਲੀ · first pass
+
+The original pool used 20 past-tense pairs and 12 impersonal examples across 72 questions. The new pool uses 120 transitive contexts, 40 impersonal examples and 40 motion sentences across 960 distinct prompts. All 24 selectors support 40 questions. Each difficulty has 320.
+
+| Families | Task |
+|---|---|
+| F01–03, F08–10, F14–16 | Single and paired blanks, active to passive in past, habitual present and future |
+| F05–07, F11–13, F17–19 | Full reverse transformations, recognition and evaluation of two proposed conversions |
+| F04, F20–21 | Impersonal construction, comparison and equivalent statement of inability |
+| F22–24 | Omitted agent, progressive action and motion versus passive auxiliary |
+
+The original 32 authority IDs keep their subject matter, with quantities added where the noun alone did not determine number. F03 now uses paired blanks because the original task exposed both requested verb forms. Seeds and fingerprints can change. Existing saved questions remain untouched. Exclusions based on older wording might not match new stems. Rotation prefers fresh examples, then unused primary targets, and always respects question history.
+
+The course uses the three-way classroom comparison in [ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਦਾ ਵਿਆਕਰਣ, §§361–364](https://upload.wikimedia.org/wikipedia/commons/c/c7/ਪੰਜਾਬੀ_ਭਾਸ਼ਾ_ਦਾ_ਵਿਆਕਰਣ.pdf#page=172). The [Punjabi University technical dictionary entry on voice](https://ns2.punjabipedia.org/topic.aspx?txt=ਵਾਚ) illustrates a different analytical grouping. No exercise asks for a universal number of voices. Recognition practice is informed by a [third-party reproduction of the Punjab Police paper, 6 August 2024, shift 1](https://testbook.com/question-answer/ques--67daf5ee5c69bb8d91786649). The questions are original exercises.
+
+Agreement examples are restricted to the illustrated sentence patterns. Each tense set has ten examples per object gender and number combination. The examples with ਨੇ use unmarked objects. The contexts do not establish general rules for marked objects, imperatives or dialect forms. CP004 owns noun inflection, CP006 tense, CP007 case markers and CP013 general transformation. These exercises test the change of voice. Independent Punjabi editorial approval remains pending.
+
+### CP022 second pass · 29 December 2026
+
+This cumulative change includes the first pass. The original 72 questions became 960, then 2,832. The original four families became 24, then 51. An item counts once per distinct task and normalized stem. The same event can support several tasks. No option permutation counts. Source records increased from 32 to 200 to 632. These are teaching records, not independently attested quotations.
+
+| Selectors | Target | Cases |
+|---|---|---:|
+| F25–29 | Present, past and future perfect | 480 |
+| F30–34 | Past and future progressive | 480 |
+| F35–39 | Possibility, advice after a request and necessity after an instruction | 480 |
+| F40–48 | Impersonal inability, direct-object boundary and mixed voice | 360 |
+| F49–51 | Speaker and actor in a short report, conversion and error | 72 |
+
+A201–488 use 96 object and verb pairings in three series. A489–608 use 40 situations across three times. A609–632 are 24 authored passages. Pronoun changes and negation are embedded in the tasks. Converting an instruction to advice or obligation explicitly changes its force. These exercises are separate from meaning-preserving voice changes. The source glossary applies to the ledger [cp022-sources.tsv](cp022-sources.tsv).
+
+- G — ਪੰਜਾਬੀ ਭਾਸ਼ਾ ਦਾ ਵਿਆਕਰਣ, voice chapter, scan pages 170–172, linked above. G364 specifies §364 for intransitive impersonal constructions.
+- R — [A Reference Grammar of Punjabi](https://pt.learnpunjabi.org/assets/A%20Reference%20Grammar_Final.pdf), verb forms and coordinated catenatives, §6.11. The event and tense combinations are derived classroom examples. This reference is not an attestation of each string.
+- P — Punjab Police Constable, 6 August 2024, shift 1, third-party reproduction linked above. It supports recognition as an exam task. The passages and distractors were newly authored.
+
+Local validation covers every selector through the adapter in pages of at most 50, replay, exhaustion, mixed difficulty, key reconstruction and position balance. Normalized exact stem comparison covers CP004, CP006, CP007, CP013 and CP016–023. Shared words and reused contexts are expected. No assertion of independent human sign-off or of complete semantic deduplication across other chapters is made.
