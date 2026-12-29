@@ -76,8 +76,18 @@ function requireDifficulty(actual: PunjabiDifficulty, expected: PunjabiDifficult
   if (actual !== expected) throw new Error(`CP004 ${familyId} supports ${expected} only`);
 }
 
+// A different textbook pairing can still be a defensible answer.
+const related = [
+  ["ਨਰ","ਪੁਰਖ","ਮਰਦ"], ["ਮੁੰਡਾ","ਬੱਚਾ","ਗੱਭਰੂ"], ["ਕੁੱਕੜ","ਮੁਰਗਾ"],
+  ["ਨਵਾਬ","ਬਾਦਸ਼ਾਹ"], ["ਲੇਖਕ","ਲਿਖਾਰੀ"], ["ਕੱਟਾ","ਵੱਛਾ"],
+  ["ਝੋਟਾ","ਬਲਦ"], ["ਨੌਕਰ","ਗ਼ੁਲਾਮ"],
+].map(group=>new Set(group.map(norm)));
+function distinctTerms(a:string,b:string) {
+  return a!==b && !related.some(group=>group.has(norm(a)) && group.has(norm(b)));
+}
+
 function sameDomainGenderPairs(pair: (typeof CP004_GENDER_PAIRS)[number]) {
-  return CP004_GENDER_PAIRS.filter((x) => x.id !== pair.id && x.domain === pair.domain);
+  return CP004_GENDER_PAIRS.filter((x) => x.domain === pair.domain && distinctTerms(x.masculine,pair.masculine));
 }
 
 /** Direct gender distractors are attested words from the same semantic domain. */
@@ -119,11 +129,9 @@ function numberDistractors(
   return unique(fallback.map((x) => x[target]));
 }
 
-function genderMismatchCases() {
-  return CP004_GENDER_PAIRS.flatMap((pair) =>
+const genderCases = CP004_GENDER_PAIRS.flatMap((pair) =>
     sameDomainGenderPairs(pair).map((wrongFeminine) => ({ pair, wrongFeminine })),
   );
-}
 
 function directGenderStem(word: string, target: "ਪੁਲਿੰਗ" | "ਇਸਤਰੀ ਲਿੰਗ", selector: number): string {
   return variant([
@@ -147,6 +155,23 @@ function directNumberStem(word: string, target: "ਇਕਵਚਨ" | "ਬਹੁ�
 
 // Direct plural in a complete clause distinguishes the oblique form.
 const pluralPractice: Record<string, [string, string, string, string]> = {
+  "ਜ਼ਿਲ੍ਹਾ": ["ਪੰਜਾਬ ਦੇ ਕਈ ___ ਇਸ ਯੋਜਨਾ ਵਿੱਚ ਸ਼ਾਮਲ ਹਨ।", "ਜ਼ਿਲ੍ਹਾ", "ਜ਼ਿਲ੍ਹਿਆਂ", "ਜ਼ਿਲ੍ਹਿਆਂ ਨੂੰ"],
+  "ਮੁਹਾਵਰਾ": ["ਵਿਦਿਆਰਥੀ ਨੇ ਤਿੰਨ ___ ਵਾਕਾਂ ਵਿੱਚ ਵਰਤੇ।", "ਮੁਹਾਵਰਾ", "ਮੁਹਾਵਰਿਆਂ", "ਮੁਹਾਵਰਿਆਂ ਨੂੰ"],
+  "ਅਹੁਦਾ": ["ਵਿਭਾਗ ਵਿੱਚ ਦੋ ___ ਖ਼ਾਲੀ ਹਨ।", "ਅਹੁਦਾ", "ਅਹੁਦਿਆਂ", "ਅਹੁਦਿਆਂ ਨੂੰ"],
+  "ਭਾਂਡਾ": ["ਰਸੋਈ ਵਿੱਚ ਸਾਰੇ ___ ਸਾਫ਼ ਹਨ।", "ਭਾਂਡਾ", "ਭਾਂਡਿਆਂ", "ਭਾਂਡਿਆਂ ਨੂੰ"],
+  "ਤਰੀਕਾ": ["ਇਸ ਸਵਾਲ ਨੂੰ ਹੱਲ ਕਰਨ ਦੇ ਦੋ ___ ਹਨ।", "ਤਰੀਕਾ", "ਤਰੀਕਿਆਂ", "ਤਰੀਕਿਆਂ ਨੂੰ"],
+  "ਸੁਨੇਹਾ": ["ਫ਼ੋਨ ਉੱਤੇ ਚਾਰ ___ ਆਏ ਹਨ।", "ਸੁਨੇਹਾ", "ਸੁਨੇਹਿਆਂ", "ਸੁਨੇਹਿਆਂ ਨੂੰ"],
+  "ਸਿੱਕਾ": ["ਮੈਨੂੰ ਤਿੰਨ ਪੁਰਾਣੇ ___ ਮਿਲੇ।", "ਸਿੱਕਾ", "ਸਿੱਕਿਆਂ", "ਸਿੱਕਿਆਂ ਨੂੰ"],
+  "ਨਕਸ਼ਾ": ["ਕੰਧ ਉੱਤੇ ਦੋ ___ ਟੰਗੇ ਹਨ।", "ਨਕਸ਼ਾ", "ਨਕਸ਼ਿਆਂ", "ਨਕਸ਼ਿਆਂ ਨੂੰ"],
+  "ਚਿੱਠੀ": ["ਡਾਕ ਰਾਹੀਂ ਤਿੰਨ ___ ਆਈਆਂ।", "ਚਿੱਠੀ", "ਚਿੱਠੀਆਂ ਨੂੰ", "ਚਿੱਠੀਆਂ ਦੀ"],
+  "ਪੌੜੀ": ["ਛੱਤ ਤੱਕ ਵੀਹ ___ ਹਨ।", "ਪੌੜੀ", "ਪੌੜੀਆਂ ਨੂੰ", "ਪੌੜੀਆਂ ਦੀ"],
+  "ਨੌਕਰੀ": ["ਮੇਲੇ ਵਿੱਚ ਕਈ ਨਵੀਆਂ ___ ਮਿਲੀਆਂ।", "ਨੌਕਰੀ", "ਨੌਕਰੀਆਂ ਨੂੰ", "ਨੌਕਰੀਆਂ ਦੀ"],
+  "ਮੱਛੀ": ["ਤਲਾਅ ਵਿੱਚ ਚਾਰ ___ ਤੈਰ ਰਹੀਆਂ ਹਨ।", "ਮੱਛੀ", "ਮੱਛੀਆਂ ਨੂੰ", "ਮੱਛੀਆਂ ਦੀ"],
+  "ਤਸਵੀਰ": ["ਇਸ ਲੇਖ ਨਾਲ ਦੋ ___ ਛਪੀਆਂ ਹਨ।", "ਤਸਵੀਰ", "ਤਸਵੀਰਾਂ ਨੂੰ", "ਤਸਵੀਰਾਂ ਦੀ"],
+  "ਇਮਾਰਤ": ["ਇਸ ਸੜਕ ਉੱਤੇ ਦੋ ਨਵੀਆਂ ___ ਬਣੀਆਂ ਹਨ।", "ਇਮਾਰਤ", "ਇਮਾਰਤਾਂ ਨੂੰ", "ਇਮਾਰਤਾਂ ਦੀ"],
+  "ਸੰਸਥਾ": ["ਇਸ ਮੁਹਿੰਮ ਵਿੱਚ ਪੰਜ ___ ਸ਼ਾਮਲ ਹਨ।", "ਸੰਸਥਾ", "ਸੰਸਥਾਵਾਂ ਨੂੰ", "ਸੰਸਥਾਵਾਂ ਦੀ"],
+  "ਪ੍ਰੀਖਿਆ": ["ਮਈ ਵਿੱਚ ਤਿੰਨ ___ ਹੋਣਗੀਆਂ।", "ਪ੍ਰੀਖਿਆ", "ਪ੍ਰੀਖਿਆਵਾਂ ਨੂੰ", "ਪ੍ਰੀਖਿਆਵਾਂ ਦੀ"],
+  "ਸਮੱਸਿਆ": ["ਗ੍ਰਾਮ ਸਭਾ ਨੇ ਦੋ ___ ਹੱਲ ਕੀਤੀਆਂ।", "ਸਮੱਸਿਆ", "ਸਮੱਸਿਆਵਾਂ ਨੂੰ", "ਸਮੱਸਿਆਵਾਂ ਦੀ"],
   "ਪੁਸਤਕ": ["ਮੇਜ਼ ਉੱਤੇ ਤਿੰਨ ___ ਪਈਆਂ ਹਨ।", "ਪੁਸਤਕ", "ਪੁਸਤਕਾਂ ਦੀ", "ਪੁਸਤਕਾਂ ਨੂੰ"],
   "ਕਿਤਾਬ": ["ਮੇਰੇ ਕੋਲ ਦੋ ___ ਹਨ।", "ਕਿਤਾਬ", "ਕਿਤਾਬਾਂ ਨੂੰ", "ਕਿਤਾਬਾਂ ਦਾ"],
   "ਮੁੰਡਾ": ["ਤਿੰਨ ___ ਖੇਡ ਰਹੇ ਹਨ।", "ਮੁੰਡਾ", "ਮੁੰਡਿਆਂ", "ਮੁੰਡੀਆਂ"],
@@ -160,6 +185,19 @@ const pluralPractice: Record<string, [string, string, string, string]> = {
   "ਗਾਂ": ["ਦੋ ___ ਘਾਹ ਚਰ ਰਹੀਆਂ ਹਨ।", "ਗਾਂ", "ਗਾਵਾਂ ਨੂੰ", "ਗਾਵਾਂ ਨੇ"],
   "ਥਾਂ": ["ਹਾਲ ਵਿੱਚ ਦੋ ___ ਖ਼ਾਲੀ ਹਨ।", "ਥਾਂ", "ਥਾਵਾਂ ਨੂੰ", "ਥਾਵਾਂ ਦੀ"],
 };
+function genderNote(pair: (typeof CP004_GENDER_PAIRS)[number], forward = true) {
+  const {masculine:m,feminine:f} = pair;
+  const answer = forward ? `‘${m}’ ਦਾ ਇਸਤਰੀ ਲਿੰਗ ‘${f}’ ਹੈ।` : `‘${f}’ ਦਾ ਪੁਲਿੰਗ ‘${m}’ ਹੈ।`;
+  if (m.endsWith("ਾ") && f===m.slice(0,-1)+"ੀ") return answer+" ਇੱਥੇ ਪੁਲਿੰਗ ਦੇ ਅੰਤਲੇ ਕੰਨੇ ਦੀ ਥਾਂ ਬਿਹਾਰੀ ਲੱਗਦੀ ਹੈ।";
+  if (f===m+"ੀ") return answer+" ਇੱਥੇ ਪੁਲਿੰਗ ਦੇ ਅੰਤ ਵਿੱਚ ਬਿਹਾਰੀ ਲੱਗਦੀ ਹੈ।";
+  for(const suffix of ["ਨੀ","ਣੀ","ਾਣੀ"]) {
+    if(f===m+suffix) return answer+` ‘${m}’ ਦੇ ਅੰਤ ਵਿੱਚ ‘${suffix==="ਾਣੀ"?"ਆਣੀ":suffix}’ ਜੋੜਦੇ ਹਾਂ।`;
+  }
+  if ((m.endsWith("ਾ")||m.endsWith("ੀ")) && f===m.slice(0,-1)+"ਨ")
+    return answer+` ${m.endsWith("ਾ")?"ਅੰਤਲਾ ਕੰਨਾ":"ਅੰਤਲੀ ਬਿਹਾਰੀ"} ਹਟਾ ਕੇ ‘ਨ’ ਲਾਉਂਦੇ ਹਾਂ।`;
+  return answer;
+}
+
 function numberNote(pair: (typeof CP004_NUMBER_PAIRS)[number]) {
   const {singular:s, plural:p} = pair;
   const example = `ਇੱਕ ${s} — ਦੋ ${p}।`;
@@ -167,7 +205,8 @@ function numberNote(pair: (typeof CP004_NUMBER_PAIRS)[number]) {
   if (p === s + "ਾਂ") return `${example} ‘${s}’ ਦੇ ਅੰਤ ਵਿੱਚ ਕੰਨਾ ਤੇ ਬਿੰਦੀ ਲੱਗਦੇ ਹਨ।`;
   if (p === s + "ਆਂ") return `${example} ‘${s}’ ਨਾਲ ‘ਆਂ’ ਜੋੜ ਕੇ ‘${p}’ ਬਣਦਾ ਹੈ।`;
   if (s.endsWith("ਾ") && p === s.slice(0,-1) + "ੇ") return `${example} ਅੰਤਲੇ ਕੰਨੇ ਦੀ ਥਾਂ ਲਾਂ ਲੱਗਦੀ ਹੈ।`;
-  if (p.endsWith("ਵਾਂ")) return `${example} ਬਹੁਵਚਨ ਵਿੱਚ ਅੰਤਲਾ ਹਿੱਸਾ ‘ਵਾਂ’ ਹੈ।`;
+  if (s.endsWith("ਾਂ") && p.endsWith("ਵਾਂ")) return `${example} ਪਹਿਲੀ ਬਿੰਦੀ ਹਟਾ ਕੇ ਅੰਤ ਵਿੱਚ ‘ਵਾਂ’ ਜੋੜਦੇ ਹਾਂ।`;
+  if (p.endsWith("ਵਾਂ")) return `${example} ‘${s}’ ਦੇ ਅੰਤ ਵਿੱਚ ‘ਵਾਂ’ ਜੋੜ ਕੇ ਬਹੁਵਚਨ ਬਣਦਾ ਹੈ।`;
   if (s === "ਬਾਂਹ" && p === "ਬਾਹਾਂ") return `${example} ‘ਬਾਂਹ’ ਵਿੱਚ ਪਹਿਲੀ ਬਿੰਦੀ ਹਟਾ ਕੇ ਅੰਤ ਵਿੱਚ ਕੰਨਾ ਤੇ ਬਿੰਦੀ ਲਾਈ ਜਾਂਦੀ ਹੈ।`;
   return `${example} ਇਹ ਬਹੁਵਚਨ ਦਾ ਵਿਸ਼ੇਸ਼ ਰੂਪ ਹੈ।`;
 }
@@ -182,9 +221,7 @@ export function generateCP004F01(seed: number, difficulty: PunjabiDifficulty): P
     stem: directGenderStem(pair[toFeminine ? "masculine" : "feminine"], toFeminine ? "ਇਸਤਰੀ ਲਿੰਗ" : "ਪੁਲਿੰਗ", rank),
     correctAnswer: toFeminine ? pair.feminine : pair.masculine,
     distractors: genderDistractors(pair, toFeminine ? "feminine" : "masculine"),
-    explanation: toFeminine
-      ? `‘${pair.masculine}’ ਦਾ ਇਸਤਰੀ ਲਿੰਗ ‘${pair.feminine}’ ਹੈ।`
-      : `‘${pair.feminine}’ ਦਾ ਪੁਲਿੰਗ ‘${pair.masculine}’ ਹੈ।`,
+    explanation: genderNote(pair,toFeminine),
     authorityIds: [pair.id],
   });
 }
@@ -194,7 +231,11 @@ export function generateCP004F02(seed: number, difficulty: PunjabiDifficulty): P
   const index = ordinal(seed, CP004_GENDER_PAIRS.length);
   const pair = CP004_GENDER_PAIRS[index]!;
   const peers = sameDomainGenderPairs(pair);
-  const distractors = peers.map((other,i) => `${other.masculine} — ${peers[(i+1)%peers.length]!.feminine}`);
+  const distractors = peers.map((other,i) => {
+    const mismatch = peers.slice(i+1).concat(peers.slice(0,i))
+      .find(x=>distinctTerms(other.masculine,x.masculine))!;
+    return `${other.masculine} — ${mismatch.feminine}`;
+  });
   const stem = variant([
     "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਸਹੀ ਲਿੰਗ-ਜੋੜਾ ਚੁਣੋ।",
     "ਕਿਹੜਾ ਲਿੰਗ-ਜੋੜਾ ਸਹੀ ਹੈ?",
@@ -206,14 +247,14 @@ export function generateCP004F02(seed: number, difficulty: PunjabiDifficulty): P
     stem,
     correctAnswer: `${pair.masculine} — ${pair.feminine}`,
     distractors,
-    explanation: `‘${pair.masculine}’ ਦਾ ਇਸਤਰੀ ਲਿੰਗ ‘${pair.feminine}’ ਹੈ।`,
+    explanation: genderNote(pair),
     authorityIds: [pair.id],
   });
 }
 
 export function generateCP004F03(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
   requireDifficulty(difficulty, "Medium", "F03");
-  const cases = genderMismatchCases();
+  const cases = genderCases;
   const caseIndex = ordinal(seed, cases.length);
   const current = cases[caseIndex]!;
   const masculinePair = current.pair;
@@ -287,15 +328,20 @@ export function generateCP004F06(seed: number, difficulty: PunjabiDifficulty): P
   });
 }
 
+function agreementSubject(sentence: string) {
+  return sentence.split(/\s+/u).slice(0,/^ਮੇਰ[ਾੀ] /u.test(sentence)?2:1).join(" ");
+}
+
 export function generateCP004F07(seed: number, difficulty: PunjabiDifficulty): PunjabiGeneratedQuestion {
   requireDifficulty(difficulty, "Medium", "F07");
   const index = ordinal(seed, CP004_AGREEMENT_CONTEXTS.length);
   const context = CP004_AGREEMENT_CONTEXTS[index]!;
+  const subject = agreementSubject(context.correct);
   const stem = variant([
-    `ਹੇਠਾਂ ਦਿੱਤੇ ਵਾਕਾਂ ਵਿੱਚੋਂ ${context.targetPa} ਦੇ ਅਨੁਸਾਰ ਸਹੀ ਵਾਕ ਚੁਣੋ।`,
-    `ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ ਕਰਤਾ ਅਤੇ ਕਿਰਿਆ ਦਾ ਰੂਪ ${context.targetPa} ਦੇ ਅਨੁਸਾਰ ਹੈ?`,
-    `ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ ${context.targetPa} ਦੇ ਅਨੁਸਾਰ ਸ਼ਬਦਾਂ ਦਾ ਮੇਲ ਸਹੀ ਹੈ?`,
-    `ਹੇਠਾਂ ਦਿੱਤੇ ਵਾਕਾਂ ਵਿੱਚੋਂ ${context.targetPa} ਦੇ ਅਨੁਸਾਰ ਵਿਆਕਰਨ ਪੱਖੋਂ ਸਹੀ ਵਾਕ ਪਛਾਣੋ।`,
+    `‘${subject}’ ਦੇ ਅਨੁਸਾਰ ਲਿੰਗ ਤੇ ਵਚਨ ਦਾ ਮੇਲ ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ ਸਹੀ ਹੈ?`,
+    `ਕਰਤਾ ‘${subject}’ ਦੇ ਅਨੁਸਾਰ ਸਹੀ ਵਾਕ ਚੁਣੋ।`,
+    `‘${subject}’ ਦੇ ਅਨੁਸਾਰ ਕਿਰਿਆ ਦਾ ਸਹੀ ਰੂਪ ਕਿਸ ਵਾਕ ਵਿੱਚ ਵਰਤਿਆ ਗਿਆ ਹੈ?`,
+    `ਕਿਹੜੇ ਵਾਕ ਵਿੱਚ ‘${subject}’ ਦੇ ਅਨੁਸਾਰ ਸ਼ਬਦਾਂ ਦਾ ਮੇਲ ਠੀਕ ਹੈ?`,
   ], index);
   return assemble({
     seed, difficulty, familyId: "F07", subtype: "CONTEXTUAL_GENDER_NUMBER_USAGE",
@@ -314,7 +360,7 @@ export function generateCP004F08(seed: number, difficulty: PunjabiDifficulty): P
   const wrongIndex = rank % 4;
   const wrong = context.incorrect[wrongIndex]!;
   // Some error sentences are shared by singular and plural exercises.
-  const subject = context.correct.split(/\s+/u).slice(0,context.correct.startsWith("ਮੇ")?2:1).join(" ");
+  const subject = agreementSubject(context.correct);
   const stem = variant([
     `ਵਾਕ “${wrong}” ਦਾ ਕਰਤਾ ‘${subject}’ ਰੱਖ ਕੇ ਸਹੀ ਵਾਕ ਚੁਣੋ।`,
     `ਕਰਤਾ ‘${subject}’ ਹੋਵੇ ਤਾਂ ਵਾਕ “${wrong}” ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
@@ -375,7 +421,7 @@ export function generateCP004F09(seed: number, difficulty: PunjabiDifficulty): P
 export function getCP004BreadthReport() {
   const nGender = CP004_GENDER_PAIRS.length;
   const nContext = CP004_AGREEMENT_CONTEXTS.length;
-  const f03Capacity = genderMismatchCases().length;
+  const f03Capacity = genderCases.length;
   const capacities = {
     F01: CP004_TRANSFORM_SAFE_GENDER_PAIRS.length * 2,
     F02: nGender,
