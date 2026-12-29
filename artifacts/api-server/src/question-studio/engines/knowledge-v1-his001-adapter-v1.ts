@@ -5,6 +5,10 @@ import {
   HIS_001_FINAL_MULTILINGUAL_FREEZE_ID_V1,
   HIS_001_FINAL_QL_IDS_V1,
 } from "../../knowledge-v1/indian-history/localization-v1/his-001-final-multilingual-corpus-v1";
+import {
+  HIS_001_EXAM_ADDITIONS_V1,
+  localizeHisExamAdditionsV1,
+} from "../../knowledge-v1/indian-history/his-001-exam-additions-v1";
 import type {
   HisLocaleV1,
   HisLocalizedQuestionV1,
@@ -31,7 +35,13 @@ const locales: Record<HisLocaleV1, string> = {
   pa: "pa-IN",
 };
 
-const corpusByLanguage = HIS_001_FINAL_MULTILINGUAL_CORPUS_V1;
+const FROZEN_QUESTION_COUNT = 1434;
+const corpusByLanguage: Readonly<Record<HisLocaleV1, readonly HisLocalizedQuestionV1[]>> = Object.freeze({
+  en: Object.freeze([...HIS_001_FINAL_MULTILINGUAL_CORPUS_V1.en, ...localizeHisExamAdditionsV1("en")]),
+  hi: Object.freeze([...HIS_001_FINAL_MULTILINGUAL_CORPUS_V1.hi, ...localizeHisExamAdditionsV1("hi")]),
+  pa: Object.freeze([...HIS_001_FINAL_MULTILINGUAL_CORPUS_V1.pa, ...localizeHisExamAdditionsV1("pa")]),
+});
+const questionCount = FROZEN_QUESTION_COUNT + HIS_001_EXAM_ADDITIONS_V1.length;
 export const HIS_001_QUESTION_STUDIO_CORPUS_V1 = corpusByLanguage;
 
 const english = corpusByLanguage.en;
@@ -40,8 +50,8 @@ const qlIds = [...HIS_001_FINAL_QL_IDS_V1];
 
 for (const locale of languages) {
   const corpus = corpusByLanguage[locale];
-  if (corpus.length !== 1434) {
-    throw new Error(`HIS-001 ${locale} Question Studio corpus must contain 1434 questions; found ${corpus.length}`);
+  if (corpus.length !== questionCount) {
+    throw new Error(`HIS-001 ${locale} Question Studio corpus must contain ${questionCount} questions; found ${corpus.length}`);
   }
   if (new Set(corpus.map((q) => q.questionId)).size !== corpus.length) {
     throw new Error(`HIS-001 ${locale} corpus contains duplicate question IDs`);
@@ -66,7 +76,7 @@ for (const locale of languages) {
   }
 
   for (const qlId of qlIds) {
-    const count = corpus.filter((q) => q.qlId === qlId).length;
+    const count = HIS_001_FINAL_MULTILINGUAL_CORPUS_V1[locale].filter((q) => q.qlId === qlId).length;
     if (count !== 6) throw new Error(`${qlId}/${locale} must expose six frozen payloads; found ${count}`);
   }
 }
@@ -197,9 +207,9 @@ export const HIS_001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefin
     qlCount: qlIds.length,
     cpIds: [...cpIds],
     cpCount: cpIds.length,
-    questionsPerLanguage: 1434,
-    multilingualSurfaceCount: 4302,
-    payloadsPerPermanentQlPerLanguage: 6,
+    questionsPerLanguage: questionCount,
+    multilingualSurfaceCount: questionCount * 3,
+    minimumPayloadsPerPermanentQlPerLanguage: 6,
     supportedDifficulties: [...supportedDifficulties],
     productionDifficultyClaimsAuthorized: false,
   },

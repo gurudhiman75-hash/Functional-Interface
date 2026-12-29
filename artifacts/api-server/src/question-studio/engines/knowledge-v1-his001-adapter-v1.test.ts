@@ -10,6 +10,10 @@ import {
   knowledgeV1His001QuestionStudioAdapterV1,
 } from "./knowledge-v1-his001-adapter-v1";
 
+import {
+  HIS_001_EXAM_ADDITIONS_V1,
+} from "../../knowledge-v1/indian-history/his-001-exam-additions-v1";
+
 const pkg = HIS_001_STANDARD_REVIEW_ONLY_PACKAGE_V1;
 assert.equal(pkg.engineId, "knowledge-v1");
 assert.equal(pkg.packageId, "HIS-001");
@@ -31,17 +35,32 @@ assert.equal(pkg.automaticStudentPublication, false);
 assert.equal(pkg.productionReleaseAuthorized, false);
 assert.equal(pkg.metadata?.cpCount, 24);
 assert.equal(pkg.metadata?.qlCount, 239);
-assert.equal(pkg.metadata?.questionsPerLanguage, 1434);
-assert.equal(pkg.metadata?.multilingualSurfaceCount, 4302);
-assert.equal(pkg.metadata?.payloadsPerPermanentQlPerLanguage, 6);
+assert.equal(pkg.metadata?.questionsPerLanguage, 1578);
+assert.equal(pkg.metadata?.multilingualSurfaceCount, 4734);
+assert.equal(pkg.metadata?.minimumPayloadsPerPermanentQlPerLanguage, 6);
 assert.equal(pkg.metadata?.registrationAuthorityId, HIS_001_QUESTION_STUDIO_REGISTRATION_AUTHORITY_V1);
 
 for (const language of ["en", "hi", "pa"] as const) {
   const corpus = HIS_001_QUESTION_STUDIO_CORPUS_V1[language];
-  assert.equal(corpus.length, 1434, `${language}: corpus count`);
-  assert.equal(new Set(corpus.map((q) => q.questionId)).size, 1434, `${language}: unique ids`);
+  assert.equal(corpus.length, 1578, `${language}: corpus count`);
+  assert.equal(new Set(corpus.map((q) => q.questionId)).size, 1578, `${language}: unique ids`);
   assert.equal(new Set(corpus.map((q) => q.cpId)).size, 24, `${language}: CP count`);
   assert.equal(new Set(corpus.map((q) => q.qlId)).size, 239, `${language}: QL count`);
+}
+
+const naturalOrder = [
+  ["I only", "II only", "Both I and II", "Neither I nor II"],
+  ["केवल I", "केवल II", "I और II दोनों", "न तो I, न II"],
+  ["ਸਿਰਫ਼ I", "ਸਿਰਫ਼ II", "I ਅਤੇ II ਦੋਵੇਂ", "ਨਾ I, ਨਾ II"],
+];
+const hindiStyle = /['’]ਤੇ|ਕੇਵਲ|ਕਨੂੰਨ|ਉਪਯੋਗ|ਆਵਿਸ਼ਕਾਰ|ਦੁਆਰਾ|ਕਥਨ|ਅੰਤਰਰਾਸ਼ਟਰੀ|ਸੁਵਿਧਾ|ਸੰਖੇਪ|ਮਤਦਾਨ|ਅਸਹਿਯੋਗ|ਵੇਤਨ/u;
+const allStems = HIS_001_QUESTION_STUDIO_CORPUS_V1.en.map((q) => q.stem);
+for (const q of HIS_001_EXAM_ADDITIONS_V1) {
+  assert.equal(allStems.filter((stem) => stem === q.en.stem).length, 1, `${q.questionId}: repeated stem`);
+  assert.doesNotMatch(JSON.stringify(q.pa), hindiStyle, `${q.questionId}: Punjabi wording`);
+  if (q.en.stem.startsWith("Consider")) {
+    assert.deepEqual([q.en.options, q.hi.options, q.pa.options], naturalOrder, `${q.questionId}: statement order`);
+  }
 }
 
 assert.equal(isHis001QuestionStudioRequestV1({ packageId: "HIS-001" }), true);
@@ -172,5 +191,5 @@ await assert.rejects(
 );
 
 console.log(
-  "[HIS-001-QUESTION-STUDIO] PASS CPs=24 QLs=239 questionsPerLanguage=1434 languages=en,hi,pa review-only",
+  "[HIS-001-QUESTION-STUDIO] PASS CPs=24 QLs=239 questionsPerLanguage=1578 languages=en,hi,pa review-only",
 );
