@@ -31,6 +31,12 @@ const forbiddenWords=new Set(["ਰੁਦਾਲੀ","ਦਰਸ਼ਨੀਕ","ਛ�
 for(const a of CP010_AUTHORITIES)assert(!forbiddenWords.has(a.wordPa),a.id+": deprecated/ambiguous variant leaked into retrofit");
 
 const expectedCanonical=new Map([
+ ["ਦਕਿਆਨੂਸੀ","ਜੋ ਪੁਰਾਣੇ ਅਤੇ ਰੂੜ੍ਹੀਵਾਦੀ ਖ਼ਿਆਲਾਂ ਵਿੱਚ ਬੱਝਾ ਹੋਵੇ"],
+ ["ਜਲਥਲੀ","ਜੋ ਜੀਵ ਜਲ ਤੇ ਥਲ ਦੋਵਾਂ ਉੱਤੇ ਰਹਿ ਸਕੇ"],
+ ["ਭੂਚਰ","ਧਰਤੀ ਉੱਤੇ ਰਹਿਣ ਤੇ ਵਿਚਰਨ ਵਾਲਾ ਜੀਵ"],
+ ["ਪੰਸਾਰੀ","ਕਰਿਆਨੇ ਦੇ ਸਾਮਾਨ ਨਾਲ ਦੇਸੀ ਦਵਾਈਆਂ ਵੀ ਵੇਚਣ ਵਾਲਾ ਦੁਕਾਨਦਾਰ"],
+ ["ਮੁਦਈ","ਦੀਵਾਨੀ ਮੁਕੱਦਮੇ ਵਿੱਚ ਦਾਅਵਾ ਕਰਨ ਵਾਲਾ ਵਿਅਕਤੀ"],
+ ["ਮੁਦਾਲਾ","ਜਿਸ ਵਿਅਕਤੀ ਵਿਰੁੱਧ ਦੀਵਾਨੀ ਦਾਅਵਾ ਕੀਤਾ ਗਿਆ ਹੋਵੇ"],
  ["ਹੱਥ-ਲਿਖਤ","ਕਲਮ ਨਾਲ ਲਿਖੀ ਹੋਈ ਪੋਥੀ ਦੀ ਅੰਤਿਮ ਨਕਲ"],
  ["ਖਰੜਾ","ਕੰਪਿਊਟਰ ਉੱਤੇ ਟਾਈਪ ਕੀਤੀ ਮੁੱਢਲੀ ਲਿਖਤ ਜਿਸ ਵਿੱਚ ਅਜੇ ਸੋਧਾਂ ਕਰਨੀਆਂ ਹਨ"],
  ["ਅਸਤਬਲ","ਉਹ ਥਾਂ ਜਿੱਥੇ ਘੋੜੇ ਰੱਖੇ ਜਾਂਦੇ ਹਨ"],
@@ -160,6 +166,7 @@ const expectedRows = [
 const ledger = readFileSync(new URL("./CP010-evidence.tsv",import.meta.url),"utf8")
  .trimEnd().split(/\r?\n/).slice(1).map(line=>line.split("\t"));
 assert.equal(ledger.length,expectedRows.length);
+const audit = readFileSync(new URL("./CP010-audit.md",import.meta.url),"utf8");
 const sources = new Map(ledger.map(row=>[row[0],row]));
 assert.equal(sources.size,ledger.length);
 for(const [id,word,sense] of expectedRows){
@@ -167,19 +174,10 @@ for(const [id,word,sense] of expectedRows){
  assert.equal(row.length,8,id);
  assert.deepEqual(row.slice(0,3),[id,word,sense],id);
  assert(row.every(field=>field.trim().length>0),id);
- assert.match(row[3]!,/^[PUKMDWEHGSRNFBIL]$/,id);
- if(row[3]==="D"){
-  const source = CP010_AUTHORITIES.find(a=>a.id===id)!;
-  assert.equal(row[5],"CP010-SOURCES.md",id);
-  assert.deepEqual(row[6]!.split(","),[...source.donorIds,...source.priorApprovedIds],id);
- }else if(row[3]==="F"){
-  assert.equal(row[5],"../expansion/practice.ts",id);
-  assert.equal(row[6],id);
-  assert(practice.some(([key])=>key===id),id);
- }else{
-  const url=new URL(row[5]!);
-  assert(["http:", "https:"].includes(url.protocol) && url.hostname,id);
- }
+ assert.match(row[3]!,/^[PUKMWEHGSBLC]$/,id);
+ const url=new URL(row[5]!);
+ assert(["http:", "https:"].includes(url.protocol) && url.hostname,id);
+ if(row[3]==="C")assert(audit.includes("| "+id+" |"),id+": missing cross-check");
 }
 for(const [id,stem,answer,a,b,c,reason] of practice){
  assert.equal(new Set([answer,a,b,c].map(x=>x.normalize("NFC").trim())).size,4,id);
