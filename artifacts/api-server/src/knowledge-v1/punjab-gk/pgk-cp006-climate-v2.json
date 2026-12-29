@@ -1,0 +1,2914 @@
+[
+  {
+    "id": 101,
+    "ql": 35,
+    "difficulty": "Easy",
+    "sources": [
+      "temp"
+    ],
+    "aliases": [
+      "001",
+      "006"
+    ],
+    "en": {
+      "stem": "Which three months form Punjab’s main hot season before the monsoon?",
+      "options": [
+        "April, May and June",
+        "October, November and December",
+        "January, February and March",
+        "July, August and September"
+      ],
+      "explanation": "Heat builds up in April and peaks before widespread rain sets in around July."
+    },
+    "hi": {
+      "stem": "पंजाब में मानसून से पहले मुख्य गर्मी किन तीन महीनों में पड़ती है?",
+      "options": [
+        "अप्रैल, मई और जून",
+        "अक्टूबर, नवंबर और दिसंबर",
+        "जनवरी, फ़रवरी और मार्च",
+        "जुलाई, अगस्त और सितंबर"
+      ],
+      "explanation": "अप्रैल से गर्मी बढ़ती है और जुलाई के आसपास व्यापक वर्षा शुरू होने से पहले चरम पर पहुँचती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਮੌਨਸੂਨ ਤੋਂ ਪਹਿਲਾਂ ਮੁੱਖ ਗਰਮੀ ਕਿਹੜੇ ਤਿੰਨ ਮਹੀਨਿਆਂ ਵਿੱਚ ਪੈਂਦੀ ਹੈ?",
+      "options": [
+        "ਅਪ੍ਰੈਲ, ਮਈ ਤੇ ਜੂਨ",
+        "ਅਕਤੂਬਰ, ਨਵੰਬਰ ਤੇ ਦਸੰਬਰ",
+        "ਜਨਵਰੀ, ਫ਼ਰਵਰੀ ਤੇ ਮਾਰਚ",
+        "ਜੁਲਾਈ, ਅਗਸਤ ਤੇ ਸਤੰਬਰ"
+      ],
+      "explanation": "ਅਪ੍ਰੈਲ ਤੋਂ ਗਰਮੀ ਵਧਦੀ ਹੈ ਤੇ ਜੁਲਾਈ ਦੇ ਨੇੜੇ ਭਰਵਾਂ ਮੀਂਹ ਪੈਣ ਤੋਂ ਪਹਿਲਾਂ ਸਿਖਰ ’ਤੇ ਪਹੁੰਚਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 102,
+    "ql": 35,
+    "difficulty": "Easy",
+    "sources": [
+      "geo",
+      "wind"
+    ],
+    "aliases": [
+      "GAP-1147"
+    ],
+    "en": {
+      "stem": "Which weather systems usually bring winter rain to Punjab’s wheat fields?",
+      "options": [
+        "Retreating monsoon",
+        "Tropical cyclones",
+        "Southwest monsoon",
+        "Western disturbances"
+      ],
+      "explanation": "Western disturbances travel eastwards into north-western India. Their rain can supply moisture to the rabi crop."
+    },
+    "hi": {
+      "stem": "पंजाब के गेहूँ के खेतों में सर्दियों की बारिश मुख्यतः किन मौसमी प्रणालियों से होती है?",
+      "options": [
+        "लौटता मानसून",
+        "उष्णकटिबंधीय चक्रवात",
+        "दक्षिण-पश्चिम मानसून",
+        "पश्चिमी विक्षोभ"
+      ],
+      "explanation": "पश्चिमी विक्षोभ पूर्व की ओर बढ़ते हुए उत्तर-पश्चिम भारत पहुँचते हैं। इनकी बारिश रबी की फ़सल को नमी देती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਕਣਕ ਦੀ ਫ਼ਸਲ ਵੇਲੇ ਸਰਦੀਆਂ ਦਾ ਮੀਂਹ ਮੁੱਖ ਤੌਰ ’ਤੇ ਕਿਸ ਕਾਰਨ ਪੈਂਦਾ ਹੈ?",
+      "options": [
+        "ਵਾਪਸ ਮੁੜਦੀ ਮੌਨਸੂਨ",
+        "ਗਰਮ ਖੰਡੀ ਚੱਕਰਵਾਤ",
+        "ਦੱਖਣ-ਪੱਛਮੀ ਮੌਨਸੂਨ",
+        "ਪੱਛਮੀ ਗੜਬੜੀਆਂ"
+      ],
+      "explanation": "ਪੱਛਮੀ ਗੜਬੜੀਆਂ ਪੂਰਬ ਵੱਲ ਵਧਦੀਆਂ ਹੋਈਆਂ ਉੱਤਰ-ਪੱਛਮੀ ਭਾਰਤ ਪਹੁੰਚਦੀਆਂ ਹਨ। ਇਨ੍ਹਾਂ ਦੇ ਮੀਂਹ ਨਾਲ ਹਾੜ੍ਹੀ ਦੀ ਫ਼ਸਲ ਨੂੰ ਨਮੀ ਮਿਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 103,
+    "ql": 35,
+    "difficulty": "Easy",
+    "sources": [
+      "geo"
+    ],
+    "aliases": [
+      "GAP-1148"
+    ],
+    "en": {
+      "stem": "What is the local name for the hot, dry afternoon wind of May and June in the Punjab plains?",
+      "options": [
+        "Chinook",
+        "Loo",
+        "Foehn",
+        "Mistral"
+      ],
+      "explanation": "Strong heating of the dry plains produces the loo before the monsoon arrives."
+    },
+    "hi": {
+      "stem": "पंजाब के मैदानों में मई-जून की दोपहर को चलने वाली गर्म और सूखी हवा को क्या कहते हैं?",
+      "options": [
+        "चिनूक",
+        "लू",
+        "फ़ॉन",
+        "मिस्ट्रल"
+      ],
+      "explanation": "मानसून से पहले सूखे मैदानों के तेज़ी से गर्म होने पर लू चलती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਮੈਦਾਨਾਂ ਵਿੱਚ ਮਈ ਤੇ ਜੂਨ ਦੀ ਦੁਪਹਿਰ ਨੂੰ ਵਗਣ ਵਾਲੀ ਗਰਮ ਤੇ ਖ਼ੁਸ਼ਕ ਹਵਾ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਚਿਨੂਕ",
+        "ਲੂ",
+        "ਫ਼ੋਨ",
+        "ਮਿਸਟਰਲ"
+      ],
+      "explanation": "ਮੌਨਸੂਨ ਤੋਂ ਪਹਿਲਾਂ ਸੁੱਕੇ ਮੈਦਾਨ ਬਹੁਤ ਤਪ ਜਾਂਦੇ ਹਨ ਤੇ ਲੂ ਵਗਦੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 104,
+    "ql": 35,
+    "difficulty": "Medium",
+    "sources": [
+      "geo"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Many western disturbances that reach Punjab in winter originate near which sea?",
+      "options": [
+        "Bay of Bengal",
+        "Caspian Sea",
+        "Mediterranean Sea",
+        "Arabian Sea"
+      ],
+      "explanation": "Westerly winds carry disturbances from the Mediterranean region across West Asia towards Punjab."
+    },
+    "hi": {
+      "stem": "पंजाब में सर्दियों के कई पश्चिमी विक्षोभ किस सागर के आसपास पैदा होते हैं?",
+      "options": [
+        "बंगाल की खाड़ी",
+        "कैस्पियन सागर",
+        "भूमध्य सागर",
+        "अरब सागर"
+      ],
+      "explanation": "पछुआ हवाएँ भूमध्य सागर क्षेत्र के विक्षोभों को पश्चिम एशिया से पंजाब तक लाती हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਸਰਦੀਆਂ ਦੀਆਂ ਕਈ ਪੱਛਮੀ ਗੜਬੜੀਆਂ ਕਿਹੜੇ ਸਾਗਰ ਦੇ ਨੇੜੇ ਪੈਦਾ ਹੁੰਦੀਆਂ ਹਨ?",
+      "options": [
+        "ਬੰਗਾਲ ਦੀ ਖਾੜੀ",
+        "ਕੈਸਪੀਅਨ ਸਾਗਰ",
+        "ਭੂਮੱਧ ਸਾਗਰ",
+        "ਅਰਬ ਸਾਗਰ"
+      ],
+      "explanation": "ਪੱਛਮ ਤੋਂ ਵਗਦੀਆਂ ਹਵਾਵਾਂ ਭੂਮੱਧ ਸਾਗਰ ਖੇਤਰ ਦੀਆਂ ਗੜਬੜੀਆਂ ਨੂੰ ਪੱਛਮੀ ਏਸ਼ੀਆ ਰਾਹੀਂ ਪੰਜਾਬ ਵੱਲ ਲਿਆਉਂਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 105,
+    "ql": 35,
+    "difficulty": "Medium",
+    "sources": [
+      "temp"
+    ],
+    "aliases": [
+      "003"
+    ],
+    "en": {
+      "stem": "In the three-season division of Punjab’s climate, which month starts the cold season after the rains?",
+      "options": [
+        "October",
+        "August",
+        "December",
+        "February"
+      ],
+      "explanation": "This division counts October to March as the cold season. October marks the transition, well before the coldest weeks."
+    },
+    "hi": {
+      "stem": "पंजाब की जलवायु को तीन ऋतुओं में बाँटने पर वर्षा के बाद ठंड का मौसम किस महीने से गिना जाता है?",
+      "options": [
+        "अक्टूबर",
+        "अगस्त",
+        "दिसंबर",
+        "फ़रवरी"
+      ],
+      "explanation": "इस वर्गीकरण में अक्तूबर से मार्च तक ठंड का मौसम है। अक्तूबर में बदलाव शुरू होता है, कड़ाके की ठंड बाद में पड़ती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਮੌਸਮ ਨੂੰ ਤਿੰਨ ਰੁੱਤਾਂ ਵਿੱਚ ਵੰਡਣ ਵੇਲੇ ਬਰਸਾਤ ਤੋਂ ਬਾਅਦ ਸਰਦੀ ਕਿਹੜੇ ਮਹੀਨੇ ਤੋਂ ਗਿਣੀ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਅਕਤੂਬਰ",
+        "ਅਗਸਤ",
+        "ਦਸੰਬਰ",
+        "ਫ਼ਰਵਰੀ"
+      ],
+      "explanation": "ਇਸ ਵੰਡ ਅਨੁਸਾਰ ਅਕਤੂਬਰ ਤੋਂ ਮਾਰਚ ਤੱਕ ਸਰਦੀ ਦੀ ਰੁੱਤ ਹੈ। ਅਕਤੂਬਰ ਵਿੱਚ ਮੌਸਮ ਬਦਲਦਾ ਹੈ ਤੇ ਕੜਾਕੇ ਦੀ ਠੰਢ ਬਾਅਦ ਵਿੱਚ ਪੈਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 106,
+    "ql": 35,
+    "difficulty": "Medium",
+    "sources": [
+      "met"
+    ],
+    "aliases": [
+      "039"
+    ],
+    "en": {
+      "stem": "After a clear, calm winter night in Ludhiana, droplets suspended near the ground cut visibility to 300 m. What has formed?",
+      "options": [
+        "Hail",
+        "Fog",
+        "Dew",
+        "Frost"
+      ],
+      "explanation": "Cooling near the ground condenses moisture into airborne droplets. Dew settles on surfaces instead."
+    },
+    "hi": {
+      "stem": "लुधियाना में साफ़ और शांत सर्द रात के बाद ज़मीन के पास हवा में तैरती बूँदों से दृश्यता 300 मीटर रह गई। क्या बना है?",
+      "options": [
+        "ओले",
+        "कोहरा",
+        "ओस",
+        "पाला"
+      ],
+      "explanation": "ज़मीन के पास हवा ठंडी होने से नमी बूँदों में बदलकर हवा में रहती है। ओस सतहों पर जमती है।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣਾ ਵਿੱਚ ਸਰਦੀ ਦੀ ਸਾਫ਼ ਤੇ ਸ਼ਾਂਤ ਰਾਤ ਮਗਰੋਂ ਹਵਾ ਵਿੱਚ ਤੈਰਦੀਆਂ ਬੂੰਦਾਂ ਕਾਰਨ ਸਿਰਫ਼ 300 ਮੀਟਰ ਤੱਕ ਦਿਸਦਾ ਹੈ। ਕੀ ਬਣਿਆ ਹੈ?",
+      "options": [
+        "ਗੜੇ",
+        "ਧੁੰਦ",
+        "ਤ੍ਰੇਲ",
+        "ਕੋਰਾ"
+      ],
+      "explanation": "ਜ਼ਮੀਨ ਨੇੜੇ ਹਵਾ ਠੰਢੀ ਹੋਣ ਨਾਲ ਨਮੀ ਬੂੰਦਾਂ ਬਣ ਕੇ ਹਵਾ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ। ਤ੍ਰੇਲ ਸਤ੍ਹਾ ਉੱਤੇ ਪੈਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 107,
+    "ql": 35,
+    "difficulty": "Easy",
+    "sources": [
+      "geo",
+      "wind"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which standing crop in Punjab typically benefits from light rain in January?",
+      "options": [
+        "Paddy",
+        "Pearl millet",
+        "Cotton",
+        "Wheat"
+      ],
+      "explanation": "Wheat grows through winter. The other three are kharif crops normally harvested before January."
+    },
+    "hi": {
+      "stem": "पंजाब में जनवरी की हल्की वर्षा का लाभ सामान्यतः किस खड़ी फ़सल को मिलता है?",
+      "options": [
+        "धान",
+        "बाजरा",
+        "कपास",
+        "गेहूँ"
+      ],
+      "explanation": "गेहूँ सर्दियों में बढ़ता है। बाकी तीनों खरीफ़ फ़सलें सामान्यतः जनवरी से पहले कट जाती हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਜਨਵਰੀ ਦੇ ਹਲਕੇ ਮੀਂਹ ਦਾ ਲਾਭ ਆਮ ਤੌਰ ’ਤੇ ਕਿਹੜੀ ਖੜ੍ਹੀ ਫ਼ਸਲ ਨੂੰ ਮਿਲਦਾ ਹੈ?",
+      "options": [
+        "ਝੋਨਾ",
+        "ਬਾਜਰਾ",
+        "ਨਰਮਾ",
+        "ਕਣਕ"
+      ],
+      "explanation": "ਕਣਕ ਸਰਦੀਆਂ ਵਿੱਚ ਵਧਦੀ ਹੈ। ਬਾਕੀ ਤਿੰਨੇ ਸਾਉਣੀ ਦੀਆਂ ਫ਼ਸਲਾਂ ਆਮ ਤੌਰ ’ਤੇ ਜਨਵਰੀ ਤੋਂ ਪਹਿਲਾਂ ਵੱਢ ਲਈਆਂ ਜਾਂਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 108,
+    "ql": 35,
+    "difficulty": "Hard",
+    "sources": [
+      "pct"
+    ],
+    "aliases": [
+      "005"
+    ],
+    "en": {
+      "stem": "Which interval does the Central Ground Water Board identify as Punjab’s winter rainfall period?",
+      "options": [
+        "December → March",
+        "April → June",
+        "July → September",
+        "September → November"
+      ],
+      "explanation": "Winter rain extends from December to March. It forms a smaller, separate spell after the summer monsoon."
+    },
+    "hi": {
+      "stem": "केंद्रीय भूजल बोर्ड के अनुसार पंजाब में सर्दियों की वर्षा की अवधि कौन-सी है?",
+      "options": [
+        "दिसंबर → मार्च",
+        "अप्रैल → जून",
+        "जुलाई → सितंबर",
+        "सितंबर → नवंबर"
+      ],
+      "explanation": "सर्दियों की वर्षा दिसंबर से मार्च तक होती है। गर्मियों के मानसून के बाद यह कम वर्षा का अलग दौर है।"
+    },
+    "pa": {
+      "stem": "ਕੇਂਦਰੀ ਭੂਜਲ ਬੋਰਡ ਅਨੁਸਾਰ ਪੰਜਾਬ ਵਿੱਚ ਸਰਦੀਆਂ ਦਾ ਮੀਂਹ ਕਿਹੜੇ ਸਮੇਂ ਦੌਰਾਨ ਪੈਂਦਾ ਹੈ?",
+      "options": [
+        "ਦਸੰਬਰ → ਮਾਰਚ",
+        "ਅਪ੍ਰੈਲ → ਜੂਨ",
+        "ਜੁਲਾਈ → ਸਤੰਬਰ",
+        "ਸਤੰਬਰ → ਨਵੰਬਰ"
+      ],
+      "explanation": "ਸਰਦੀਆਂ ਦਾ ਮੀਂਹ ਦਸੰਬਰ ਤੋਂ ਮਾਰਚ ਤੱਕ ਪੈਂਦਾ ਹੈ। ਗਰਮੀਆਂ ਦੀ ਮੌਨਸੂਨ ਮਗਰੋਂ ਇਹ ਘੱਟ ਮੀਂਹ ਵਾਲਾ ਵੱਖਰਾ ਦੌਰ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 109,
+    "ql": 35,
+    "difficulty": "Hard",
+    "sources": [
+      "met"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "I. Clear skies favour night-time cooling of Punjab’s plains.\nII. Strong winds are essential for radiation fog.\nWhich statements are correct?",
+      "options": [
+        "II only",
+        "Both I and II",
+        "I only",
+        "Neither I nor II"
+      ],
+      "explanation": "The ground loses heat on clear nights. Light winds allow moist air close to it to cool to saturation."
+    },
+    "hi": {
+      "stem": "I. साफ़ आकाश में पंजाब के मैदान रात को तेज़ी से ठंडे होते हैं।\nII. विकिरण कोहरे के लिए तेज़ हवा अनिवार्य है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "केवल II",
+        "I और II दोनों",
+        "केवल I",
+        "न I, न II"
+      ],
+      "explanation": "साफ़ रात में ज़मीन गर्मी खोती है। हल्की हवा में सतह के पास नम हवा ठंडी होकर संतृप्त हो सकती है।"
+    },
+    "pa": {
+      "stem": "I. ਆਸਮਾਨ ਸਾਫ਼ ਹੋਵੇ ਤਾਂ ਪੰਜਾਬ ਦੇ ਮੈਦਾਨ ਰਾਤ ਨੂੰ ਛੇਤੀ ਠੰਢੇ ਹੁੰਦੇ ਹਨ।\nII. ਵਿਕਿਰਨ ਨਾਲ ਬਣਦੀ ਧੁੰਦ ਲਈ ਤੇਜ਼ ਹਵਾ ਜ਼ਰੂਰੀ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ II",
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ I",
+        "ਨਾ I ਤੇ ਨਾ II"
+      ],
+      "explanation": "ਸਾਫ਼ ਰਾਤ ਨੂੰ ਜ਼ਮੀਨ ਗਰਮੀ ਛੱਡਦੀ ਹੈ। ਹਲਕੀ ਹਵਾ ਵਿੱਚ ਜ਼ਮੀਨ ਨੇੜੇ ਨਮੀ ਵਾਲੀ ਹਵਾ ਠੰਢੀ ਹੋ ਕੇ ਸੰਤ੍ਰਿਪਤ ਹੋ ਸਕਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 110,
+    "ql": 35,
+    "difficulty": "Hard",
+    "sources": [
+      "geo",
+      "pct",
+      "met"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each seasonal feature with its description.\nA. Loo\nB. Western disturbances\nC. Southwest monsoon\nD. Dew\n\n1. Winter showers\n2. Drops on cool leaves\n3. Hot dry wind\n4. Main rainy season",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–1  B–4  C–2  D–3",
+        "A–4  B–2  C–3  D–1"
+      ],
+      "explanation": "The correct matches are Loo — Hot dry wind, Western disturbances — Winter showers, Southwest monsoon — Main rainy season, Dew — Drops on cool leaves."
+    },
+    "hi": {
+      "stem": "हर मौसमी घटना का उसके विवरण से मिलान कीजिए।\nA. लू\nB. पश्चिमी विक्षोभ\nC. दक्षिण-पश्चिम मानसून\nD. ओस\n\n1. शीतकालीन वर्षा\n2. ठंडी पत्तियों पर बूँदें\n3. गर्म सूखी हवा\n4. मुख्य वर्षा ऋतु",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–1  B–4  C–2  D–3",
+        "A–4  B–2  C–3  D–1"
+      ],
+      "explanation": "सही जोड़ियाँ हैं लू — गर्म सूखी हवा, पश्चिमी विक्षोभ — शीतकालीन वर्षा, दक्षिण-पश्चिम मानसून — मुख्य वर्षा ऋतु, ओस — ठंडी पत्तियों पर बूँदें।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਮੌਸਮੀ ਵਰਤਾਰੇ ਨੂੰ ਉਸ ਦੇ ਵੇਰਵੇ ਨਾਲ ਮਿਲਾਓ।\nA. ਲੂ\nB. ਪੱਛਮੀ ਗੜਬੜੀਆਂ\nC. ਦੱਖਣ-ਪੱਛਮੀ ਮੌਨਸੂਨ\nD. ਤ੍ਰੇਲ\n\n1. ਸਰਦੀਆਂ ਦਾ ਮੀਂਹ\n2. ਠੰਢੇ ਪੱਤਿਆਂ ਉੱਤੇ ਬੂੰਦਾਂ\n3. ਗਰਮ ਖ਼ੁਸ਼ਕ ਹਵਾ\n4. ਮੁੱਖ ਬਰਸਾਤੀ ਰੁੱਤ",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–1  B–4  C–2  D–3",
+        "A–4  B–2  C–3  D–1"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਲੂ — ਗਰਮ ਖ਼ੁਸ਼ਕ ਹਵਾ, ਪੱਛਮੀ ਗੜਬੜੀਆਂ — ਸਰਦੀਆਂ ਦਾ ਮੀਂਹ, ਦੱਖਣ-ਪੱਛਮੀ ਮੌਨਸੂਨ — ਮੁੱਖ ਬਰਸਾਤੀ ਰੁੱਤ, ਤ੍ਰੇਲ — ਠੰਢੇ ਪੱਤਿਆਂ ਉੱਤੇ ਬੂੰਦਾਂ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 201,
+    "ql": 36,
+    "difficulty": "Easy",
+    "sources": [
+      "pct"
+    ],
+    "aliases": [
+      "007",
+      "008",
+      "011"
+    ],
+    "en": {
+      "stem": "From the Shivalik foothills, in which direction does average rainfall generally decrease across Punjab?",
+      "options": [
+        "Northeast",
+        "Northwest",
+        "Southeast",
+        "Southwest"
+      ],
+      "explanation": "The foothills in the northeast receive heavier rain. Fazilka in the southwest lies at the drier end of this gradient."
+    },
+    "hi": {
+      "stem": "शिवालिक की तलहटी से पंजाब में औसत वर्षा सामान्यतः किस दिशा में घटती है?",
+      "options": [
+        "उत्तर-पूर्व",
+        "उत्तर-पश्चिम",
+        "दक्षिण-पूर्व",
+        "दक्षिण-पश्चिम"
+      ],
+      "explanation": "उत्तर-पूर्व की तलहटी में अधिक वर्षा होती है। दक्षिण-पश्चिम में फ़ाज़िल्का की ओर वर्षा कम होती जाती है।"
+    },
+    "pa": {
+      "stem": "ਸ਼ਿਵਾਲਿਕ ਦੀਆਂ ਪਹਾੜੀਆਂ ਦੇ ਪੈਰਾਂ ਤੋਂ ਪੰਜਾਬ ਵਿੱਚ ਔਸਤ ਮੀਂਹ ਆਮ ਤੌਰ ’ਤੇ ਕਿਹੜੀ ਦਿਸ਼ਾ ਵੱਲ ਘਟਦਾ ਹੈ?",
+      "options": [
+        "ਉੱਤਰ-ਪੂਰਬ",
+        "ਉੱਤਰ-ਪੱਛਮ",
+        "ਦੱਖਣ-ਪੂਰਬ",
+        "ਦੱਖਣ-ਪੱਛਮ"
+      ],
+      "explanation": "ਉੱਤਰ-ਪੂਰਬ ਦੀਆਂ ਪਹਾੜੀਆਂ ਨੇੜੇ ਵੱਧ ਮੀਂਹ ਪੈਂਦਾ ਹੈ। ਦੱਖਣ-ਪੱਛਮ ਵਿੱਚ ਫ਼ਾਜ਼ਿਲਕਾ ਵੱਲ ਮੀਂਹ ਘਟਦਾ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 202,
+    "ql": 36,
+    "difficulty": "Medium",
+    "sources": [
+      "pct"
+    ],
+    "aliases": [
+      "GAP-1149"
+    ],
+    "en": {
+      "stem": "Approximately what share of Punjab’s annual rainfall does the Central Ground Water Board attribute to the summer monsoon?",
+      "options": [
+        "80%",
+        "60%",
+        "40%",
+        "20%"
+      ],
+      "explanation": "The monsoon supplies about four-fifths of the total. Winter rain accounts for much of the remainder."
+    },
+    "hi": {
+      "stem": "केंद्रीय भूजल बोर्ड के अनुसार पंजाब की सालाना वर्षा का लगभग कितना हिस्सा गर्मियों के मानसून से मिलता है?",
+      "options": [
+        "80%",
+        "60%",
+        "40%",
+        "20%"
+      ],
+      "explanation": "लगभग चार-पाँचवाँ हिस्सा मानसून से मिलता है। बाकी में बड़ा योगदान सर्दियों की बारिश का है।"
+    },
+    "pa": {
+      "stem": "ਕੇਂਦਰੀ ਭੂਜਲ ਬੋਰਡ ਅਨੁਸਾਰ ਪੰਜਾਬ ਦੇ ਸਾਲਾਨਾ ਮੀਂਹ ਦਾ ਲਗਭਗ ਕਿੰਨਾ ਹਿੱਸਾ ਗਰਮੀਆਂ ਦੀ ਮੌਨਸੂਨ ਤੋਂ ਮਿਲਦਾ ਹੈ?",
+      "options": [
+        "80%",
+        "60%",
+        "40%",
+        "20%"
+      ],
+      "explanation": "ਕੁੱਲ ਮੀਂਹ ਦਾ ਲਗਭਗ ਚਾਰ-ਪੰਜਵਾਂ ਹਿੱਸਾ ਮੌਨਸੂਨ ਵਿੱਚ ਪੈਂਦਾ ਹੈ। ਬਾਕੀ ਵਿੱਚੋਂ ਬਹੁਤਾ ਮੀਂਹ ਸਰਦੀਆਂ ਵਿੱਚ ਪੈਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 203,
+    "ql": 36,
+    "difficulty": "Easy",
+    "sources": [
+      "temp"
+    ],
+    "aliases": [
+      "037"
+    ],
+    "en": {
+      "stem": "According to the MSME state profile, in which month does Punjab record its highest temperatures?",
+      "options": [
+        "September",
+        "March",
+        "June",
+        "August"
+      ],
+      "explanation": "June falls at the end of the hot season, before frequent monsoon showers cool the plains."
+    },
+    "hi": {
+      "stem": "पंजाब के राज्य परिचय में गर्मी का सबसे ऊँचा तापमान किस महीने में दर्ज है?",
+      "options": [
+        "सितंबर",
+        "मार्च",
+        "जून",
+        "अगस्त"
+      ],
+      "explanation": "जून गर्मी का अंतिम महीना है। इसके बाद मानसून की लगातार बौछारों से मैदानों में गर्मी घटती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਰਾਜ ਪ੍ਰੋਫ਼ਾਈਲ ਅਨੁਸਾਰ ਗਰਮੀ ਦਾ ਸਭ ਤੋਂ ਵੱਧ ਤਾਪਮਾਨ ਕਿਹੜੇ ਮਹੀਨੇ ਵਿੱਚ ਦਰਜ ਹੈ?",
+      "options": [
+        "ਸਤੰਬਰ",
+        "ਮਾਰਚ",
+        "ਜੂਨ",
+        "ਅਗਸਤ"
+      ],
+      "explanation": "ਜੂਨ ਗਰਮੀ ਦੀ ਰੁੱਤ ਦਾ ਅਖੀਰਲਾ ਮਹੀਨਾ ਹੈ। ਇਸ ਤੋਂ ਬਾਅਦ ਮੌਨਸੂਨ ਦੇ ਮੀਂਹ ਨਾਲ ਮੈਦਾਨਾਂ ਦੀ ਗਰਮੀ ਘਟਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 204,
+    "ql": 36,
+    "difficulty": "Medium",
+    "sources": [
+      "temp"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which pair of stations in the MSME state profile illustrates the contrast between about 1,200 mm and under 300 mm of annual rainfall, respectively?",
+      "options": [
+        "Amritsar and Ludhiana",
+        "Pathankot and Abohar",
+        "Abohar and Pathankot",
+        "Ludhiana and Amritsar"
+      ],
+      "explanation": "Pathankot is near the wetter foothills. Abohar lies towards the dry Rajasthan border."
+    },
+    "hi": {
+      "stem": "एमएसएमई के पंजाब परिचय में क्रमशः लगभग 1,200 मिमी और 300 मिमी से कम सालाना वर्षा किन स्थानों पर बताई गई है?",
+      "options": [
+        "अमृतसर और लुधियाना",
+        "पठानकोट और अबोहर",
+        "अबोहर और पठानकोट",
+        "लुधियाना और अमृतसर"
+      ],
+      "explanation": "पठानकोट अधिक वर्षा वाली तलहटी के पास है। अबोहर राजस्थान की सूखी सीमा के पास है।"
+    },
+    "pa": {
+      "stem": "ਐੱਮਐੱਸਐੱਮਈ ਦੇ ਪੰਜਾਬ ਬਾਰੇ ਵੇਰਵੇ ਵਿੱਚ ਕ੍ਰਮਵਾਰ ਲਗਭਗ 1,200 ਮਿਲੀਮੀਟਰ ਤੇ 300 ਮਿਲੀਮੀਟਰ ਤੋਂ ਘੱਟ ਸਾਲਾਨਾ ਮੀਂਹ ਕਿਹੜੀਆਂ ਥਾਵਾਂ ’ਤੇ ਦੱਸਿਆ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਲੁਧਿਆਣਾ",
+        "ਪਠਾਨਕੋਟ ਤੇ ਅਬੋਹਰ",
+        "ਅਬੋਹਰ ਤੇ ਪਠਾਨਕੋਟ",
+        "ਲੁਧਿਆਣਾ ਤੇ ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਪਠਾਨਕੋਟ ਵੱਧ ਮੀਂਹ ਵਾਲੇ ਪਹਾੜੀ ਇਲਾਕੇ ਨੇੜੇ ਹੈ। ਅਬੋਹਰ ਰਾਜਸਥਾਨ ਦੀ ਖ਼ੁਸ਼ਕ ਹੱਦ ਨੇੜੇ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 205,
+    "ql": 36,
+    "difficulty": "Hard",
+    "sources": [
+      "pct"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In the CGWB rainfall comparison for 2022, which district recorded Punjab’s lowest rainfall?",
+      "options": [
+        "Faridkot",
+        "Barnala",
+        "Mansa",
+        "Fazilka"
+      ],
+      "explanation": "The report lists 79 mm for Faridkot in 2022. This is a single year’s observation, distinct from the long-term average."
+    },
+    "hi": {
+      "stem": "केंद्रीय भूजल बोर्ड की 2022 की तुलना में पंजाब के किस ज़िले में सबसे कम बारिश दर्ज हुई?",
+      "options": [
+        "फ़रीदकोट",
+        "बरनाला",
+        "मानसा",
+        "फ़ाज़िल्का"
+      ],
+      "explanation": "रिपोर्ट में फ़रीदकोट के लिए 2022 में 79 मिमी दर्ज है। यह एक वर्ष का आँकड़ा है, कई वर्षों का औसत नहीं।"
+    },
+    "pa": {
+      "stem": "ਕੇਂਦਰੀ ਭੂਜਲ ਬੋਰਡ ਦੀ 2022 ਦੀ ਤੁਲਨਾ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸਭ ਤੋਂ ਘੱਟ ਮੀਂਹ ਦਰਜ ਹੋਇਆ?",
+      "options": [
+        "ਫ਼ਰੀਦਕੋਟ",
+        "ਬਰਨਾਲਾ",
+        "ਮਾਨਸਾ",
+        "ਫ਼ਾਜ਼ਿਲਕਾ"
+      ],
+      "explanation": "ਰਿਪੋਰਟ ਵਿੱਚ ਫ਼ਰੀਦਕੋਟ ਲਈ 2022 ਵਿੱਚ 79 ਮਿਲੀਮੀਟਰ ਮੀਂਹ ਦਰਜ ਹੈ। ਇਹ ਇੱਕ ਸਾਲ ਦਾ ਅੰਕੜਾ ਹੈ, ਕਈ ਸਾਲਾਂ ਦੀ ਔਸਤ ਨਹੀਂ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 206,
+    "ql": 36,
+    "difficulty": "Hard",
+    "sources": [
+      "fog"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "An Amritsar observatory reports visibility of 120 m in fog. Under IMD terminology, which category applies?",
+      "options": [
+        "Light fog",
+        "Very dense fog",
+        "Dense fog",
+        "Moderate fog"
+      ],
+      "explanation": "120 m lies between 50 and 200 m, the dense fog range. Very dense fog reduces visibility below 50 m."
+    },
+    "hi": {
+      "stem": "अमृतसर में कोहरे के कारण दृश्यता 120 मीटर है। भारत मौसम विज्ञान विभाग के अनुसार यह किस श्रेणी में आता है?",
+      "options": [
+        "हल्का कोहरा",
+        "बहुत घना कोहरा",
+        "घना कोहरा",
+        "मध्यम कोहरा"
+      ],
+      "explanation": "120 मीटर, 50 और 200 मीटर के बीच है। बहुत घने कोहरे में दृश्यता 50 मीटर से कम होती है।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਧੁੰਦ ਕਾਰਨ 120 ਮੀਟਰ ਤੱਕ ਦਿਸਦਾ ਹੈ। ਭਾਰਤੀ ਮੌਸਮ ਵਿਭਾਗ ਅਨੁਸਾਰ ਇਹ ਕਿਹੜੀ ਸ਼੍ਰੇਣੀ ਹੈ?",
+      "options": [
+        "ਹਲਕੀ ਧੁੰਦ",
+        "ਬਹੁਤ ਸੰਘਣੀ ਧੁੰਦ",
+        "ਸੰਘਣੀ ਧੁੰਦ",
+        "ਦਰਮਿਆਨੀ ਧੁੰਦ"
+      ],
+      "explanation": "120 ਮੀਟਰ, 50 ਤੇ 200 ਮੀਟਰ ਵਿਚਕਾਰ ਹੈ। ਬਹੁਤ ਸੰਘਣੀ ਧੁੰਦ ਵਿੱਚ 50 ਮੀਟਰ ਤੋਂ ਵੀ ਘੱਟ ਦਿਸਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 207,
+    "ql": 36,
+    "difficulty": "Medium",
+    "sources": [
+      "irri"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "What normal annual rainfall, in millimetres, does the CGWB district profile report for Muktsar?",
+      "options": [
+        "980.5",
+        "705.0",
+        "1200.0",
+        "430.7"
+      ],
+      "explanation": "The profile gives 430.7 mm over 22 rainy days. Rainfall is unevenly spread through the year."
+    },
+    "hi": {
+      "stem": "केंद्रीय भूजल बोर्ड के ज़िला विवरण में मुक्तसर की सामान्य वार्षिक वर्षा कितने मिलीमीटर है?",
+      "options": [
+        "980.5",
+        "705.0",
+        "1200.0",
+        "430.7"
+      ],
+      "explanation": "विवरण में 22 वर्षा दिवसों में 430.7 मिमी वर्षा दर्ज है। यह पूरे वर्ष समान रूप से नहीं होती।"
+    },
+    "pa": {
+      "stem": "ਕੇਂਦਰੀ ਭੂਜਲ ਬੋਰਡ ਦੇ ਜ਼ਿਲ੍ਹਾ ਵੇਰਵੇ ਵਿੱਚ ਮੁਕਤਸਰ ਦਾ ਆਮ ਸਾਲਾਨਾ ਮੀਂਹ ਕਿੰਨੇ ਮਿਲੀਮੀਟਰ ਹੈ?",
+      "options": [
+        "980.5",
+        "705.0",
+        "1200.0",
+        "430.7"
+      ],
+      "explanation": "ਵੇਰਵੇ ਅਨੁਸਾਰ 22 ਦਿਨਾਂ ਵਿੱਚ 430.7 ਮਿਲੀਮੀਟਰ ਮੀਂਹ ਪੈਂਦਾ ਹੈ। ਇਹ ਸਾਰਾ ਸਾਲ ਇੱਕੋ ਜਿਹਾ ਨਹੀਂ ਪੈਂਦਾ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 208,
+    "ql": 36,
+    "difficulty": "Medium",
+    "sources": [
+      "temp"
+    ],
+    "aliases": [
+      "009"
+    ],
+    "en": {
+      "stem": "A Punjab station records a mean of 35°C in its warmest month and 7°C in its coldest. What is the annual temperature range in °C?",
+      "options": [
+        "42",
+        "28",
+        "14",
+        "56"
+      ],
+      "explanation": "Subtract the coldest monthly mean from the warmest. The range is 35 − 7 = 28°C."
+    },
+    "hi": {
+      "stem": "पंजाब के एक केंद्र पर सबसे गर्म और सबसे ठंडे महीने के औसत तापमान 35°C और 7°C हैं। वार्षिक तापांतर कितने °C है?",
+      "options": [
+        "42",
+        "28",
+        "14",
+        "56"
+      ],
+      "explanation": "सबसे गर्म महीने के औसत से सबसे ठंडे महीने का औसत घटाएँ। अंतर 35 − 7 = 28°C है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਇੱਕ ਕੇਂਦਰ ’ਤੇ ਸਭ ਤੋਂ ਗਰਮ ਤੇ ਸਭ ਤੋਂ ਠੰਢੇ ਮਹੀਨੇ ਦੇ ਔਸਤ ਤਾਪਮਾਨ 35°C ਤੇ 7°C ਹਨ। ਸਾਲਾਨਾ ਤਾਪਮਾਨ ਦਾ ਫ਼ਰਕ ਕਿੰਨੇ °C ਹੈ?",
+      "options": [
+        "42",
+        "28",
+        "14",
+        "56"
+      ],
+      "explanation": "ਸਭ ਤੋਂ ਗਰਮ ਮਹੀਨੇ ਦੀ ਔਸਤ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਠੰਢੇ ਮਹੀਨੇ ਦੀ ਔਸਤ ਘਟਾਓ। ਫ਼ਰਕ 35 − 7 = 28°C ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 209,
+    "ql": 36,
+    "difficulty": "Hard",
+    "sources": [
+      "temp",
+      "geo"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "I. The Thar Desert moderates Punjab’s summer heat like a sea.\nII. Punjab’s inland location contributes to a large seasonal temperature range.\nWhich statements are correct?",
+      "options": [
+        "Neither I nor II",
+        "I only",
+        "II only",
+        "Both I and II"
+      ],
+      "explanation": "Land heats and cools faster than water. Punjab lacks the sea’s moderating influence, and dry land to the southwest heats strongly."
+    },
+    "hi": {
+      "stem": "I. थार मरुस्थल समुद्र की तरह पंजाब की गर्मी कम करता है।\nII. समुद्र से दूरी पंजाब में गर्मी और सर्दी के तापमान का अंतर बढ़ाती है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "न I, न II",
+        "केवल I",
+        "केवल II",
+        "I और II दोनों"
+      ],
+      "explanation": "ज़मीन पानी से जल्दी गर्म और ठंडी होती है। पंजाब समुद्र से दूर है और दक्षिण-पश्चिम का सूखा भूभाग खूब तपता है।"
+    },
+    "pa": {
+      "stem": "I. ਥਾਰ ਮਾਰੂਥਲ ਸਮੁੰਦਰ ਵਾਂਗ ਪੰਜਾਬ ਦੀ ਗਰਮੀ ਘਟਾਉਂਦਾ ਹੈ।\nII. ਸਮੁੰਦਰ ਤੋਂ ਦੂਰੀ ਪੰਜਾਬ ਵਿੱਚ ਗਰਮੀ ਤੇ ਸਰਦੀ ਦੇ ਤਾਪਮਾਨ ਦਾ ਫ਼ਰਕ ਵਧਾਉਂਦੀ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਨਾ I ਤੇ ਨਾ II",
+        "ਸਿਰਫ਼ I",
+        "ਸਿਰਫ਼ II",
+        "I ਤੇ II ਦੋਵੇਂ"
+      ],
+      "explanation": "ਜ਼ਮੀਨ ਪਾਣੀ ਨਾਲੋਂ ਛੇਤੀ ਗਰਮ ਤੇ ਠੰਢੀ ਹੁੰਦੀ ਹੈ। ਪੰਜਾਬ ਸਮੁੰਦਰ ਤੋਂ ਦੂਰ ਹੈ ਤੇ ਦੱਖਣ-ਪੱਛਮ ਦੀ ਸੁੱਕੀ ਧਰਤੀ ਬਹੁਤ ਤਪਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 210,
+    "ql": 36,
+    "difficulty": "Hard",
+    "sources": [
+      "met",
+      "geo"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each form of atmospheric moisture with its appearance.\nA. Dew\nB. Frost\nC. Fog\nD. Hail\n\n1. Droplets suspended near the ground\n2. Drops on cool leaves\n3. Ice pellets from thunderclouds\n4. Water frozen on surfaces",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–1  B–3  C–2  D–4",
+        "A–4  B–1  C–3  D–2"
+      ],
+      "explanation": "The correct matches are Dew — Drops on cool leaves, Frost — Water frozen on surfaces, Fog — Droplets suspended near the ground, Hail — Ice pellets from thunderclouds."
+    },
+    "hi": {
+      "stem": "वायुमंडलीय नमी के हर रूप को उसकी पहचान से मिलाइए।\nA. ओस\nB. पाला\nC. कोहरा\nD. ओले\n\n1. ज़मीन के पास हवा में बूँदें\n2. ठंडी पत्तियों पर बूँदें\n3. गरज वाले बादलों से बर्फ़ के गोले\n4. सतह पर जमी बर्फ़",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–1  B–3  C–2  D–4",
+        "A–4  B–1  C–3  D–2"
+      ],
+      "explanation": "सही जोड़ियाँ हैं ओस — ठंडी पत्तियों पर बूँदें, पाला — सतह पर जमी बर्फ़, कोहरा — ज़मीन के पास हवा में बूँदें, ओले — गरज वाले बादलों से बर्फ़ के गोले।"
+    },
+    "pa": {
+      "stem": "ਹਵਾ ਦੀ ਨਮੀ ਦੇ ਹਰੇਕ ਰੂਪ ਨੂੰ ਉਸ ਦੀ ਪਛਾਣ ਨਾਲ ਮਿਲਾਓ।\nA. ਤ੍ਰੇਲ\nB. ਕੋਰਾ\nC. ਧੁੰਦ\nD. ਗੜੇ\n\n1. ਜ਼ਮੀਨ ਨੇੜੇ ਹਵਾ ਵਿੱਚ ਬੂੰਦਾਂ\n2. ਠੰਢੇ ਪੱਤਿਆਂ ਉੱਤੇ ਬੂੰਦਾਂ\n3. ਗਰਜਦੇ ਬੱਦਲਾਂ ਤੋਂ ਬਰਫ਼ ਦੇ ਗੋਲੇ\n4. ਸਤ੍ਹਾ ਉੱਤੇ ਜੰਮੀ ਬਰਫ਼",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–3  B–1  C–4  D–2",
+        "A–1  B–3  C–2  D–4",
+        "A–4  B–1  C–3  D–2"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਤ੍ਰੇਲ — ਠੰਢੇ ਪੱਤਿਆਂ ਉੱਤੇ ਬੂੰਦਾਂ, ਕੋਰਾ — ਸਤ੍ਹਾ ਉੱਤੇ ਜੰਮੀ ਬਰਫ਼, ਧੁੰਦ — ਜ਼ਮੀਨ ਨੇੜੇ ਹਵਾ ਵਿੱਚ ਬੂੰਦਾਂ, ਗੜੇ — ਗਰਜਦੇ ਬੱਦਲਾਂ ਤੋਂ ਬਰਫ਼ ਦੇ ਗੋਲੇ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 301,
+    "ql": 37,
+    "difficulty": "Easy",
+    "sources": [
+      "soil"
+    ],
+    "aliases": [
+      "013"
+    ],
+    "en": {
+      "stem": "Which soil group dominates the plains built by Punjab’s rivers?",
+      "options": [
+        "Black soil",
+        "Laterite soil",
+        "Red soil",
+        "Alluvial soil"
+      ],
+      "explanation": "Rivers deposit sand, silt and clay across the plains. These deposits form alluvial soils."
+    },
+    "hi": {
+      "stem": "पंजाब की नदियों से बने मैदानों में किस मिट्टी की प्रधानता है?",
+      "options": [
+        "काली मिट्टी",
+        "लेटराइट मिट्टी",
+        "लाल मिट्टी",
+        "जलोढ़ मिट्टी"
+      ],
+      "explanation": "नदियाँ मैदानों में रेत, गाद और चिकनी मिट्टी जमा करती हैं। इनसे जलोढ़ मिट्टी बनती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਦਰਿਆਵਾਂ ਨਾਲ ਬਣੇ ਮੈਦਾਨਾਂ ਵਿੱਚ ਕਿਹੜੀ ਮਿੱਟੀ ਸਭ ਤੋਂ ਵੱਧ ਹੈ?",
+      "options": [
+        "ਕਾਲੀ ਮਿੱਟੀ",
+        "ਲੈਟਰਾਈਟ ਮਿੱਟੀ",
+        "ਲਾਲ ਮਿੱਟੀ",
+        "ਜਲੋੜ ਮਿੱਟੀ"
+      ],
+      "explanation": "ਦਰਿਆ ਮੈਦਾਨਾਂ ਵਿੱਚ ਰੇਤ, ਗਾਰ ਤੇ ਚੀਕਣੀ ਮਿੱਟੀ ਜਮ੍ਹਾਂ ਕਰਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਤੋਂ ਜਲੋੜ ਮਿੱਟੀ ਬਣਦੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 302,
+    "ql": 37,
+    "difficulty": "Easy",
+    "sources": [
+      "soil"
+    ],
+    "aliases": [
+      "014",
+      "017"
+    ],
+    "en": {
+      "stem": "An elevated river terrace escapes ordinary floods and retains older alluvium. What is it called?",
+      "options": [
+        "Bangar",
+        "Khadar",
+        "Kandi",
+        "Bet"
+      ],
+      "explanation": "Bangar stands above the active floodplain, so floods rarely renew its surface deposits."
+    },
+    "hi": {
+      "stem": "नदी के किनारे ऊँचे भूभाग पर सामान्य बाढ़ नहीं पहुँचती और पुरानी जलोढ़ मिट्टी बनी रहती है। इसे क्या कहते हैं?",
+      "options": [
+        "बांगर",
+        "खादर",
+        "कंडी",
+        "बेट"
+      ],
+      "explanation": "बांगर सक्रिय बाढ़ क्षेत्र से ऊँचा होता है, इसलिए बाढ़ वहाँ नई परत कम ही बिछाती है।"
+    },
+    "pa": {
+      "stem": "ਦਰਿਆ ਕੰਢੇ ਉੱਚੀ ਜ਼ਮੀਨ ਤੱਕ ਆਮ ਹੜ੍ਹ ਨਹੀਂ ਪਹੁੰਚਦੇ ਤੇ ਪੁਰਾਣੀ ਜਲੋੜ ਮਿੱਟੀ ਬਣੀ ਰਹਿੰਦੀ ਹੈ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਬਾਂਗਰ",
+        "ਖਾਦਰ",
+        "ਕੰਢੀ",
+        "ਬੇਟ"
+      ],
+      "explanation": "ਬਾਂਗਰ ਹੜ੍ਹ ਵਾਲੇ ਮੈਦਾਨ ਤੋਂ ਉੱਚਾ ਹੁੰਦਾ ਹੈ। ਇਸ ਲਈ ਉੱਥੇ ਹੜ੍ਹ ਨਾਲ ਨਵੀਂ ਤਹਿ ਘੱਟ ਹੀ ਬਣਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 303,
+    "ql": 37,
+    "difficulty": "Easy",
+    "sources": [
+      "soil"
+    ],
+    "aliases": [
+      "015"
+    ],
+    "en": {
+      "stem": "Which type of alluvial tract receives fresh sediment when a river overflows its banks?",
+      "options": [
+        "Bangar",
+        "Khadar",
+        "Kandi",
+        "Tibba"
+      ],
+      "explanation": "Khadar lies low enough for floodwater to spread over it and leave fresh sediment as it recedes."
+    },
+    "hi": {
+      "stem": "नदी के किनारों से बाहर बहने पर किस जलोढ़ क्षेत्र में नई गाद जमा होती है?",
+      "options": [
+        "बांगर",
+        "खादर",
+        "कंडी",
+        "टिब्बा"
+      ],
+      "explanation": "खादर नीचा होता है। बाढ़ का पानी इस पर फैलता है और उतरते समय नई गाद छोड़ जाता है।"
+    },
+    "pa": {
+      "stem": "ਦਰਿਆ ਕੰਢਿਆਂ ਤੋਂ ਬਾਹਰ ਵਗੇ ਤਾਂ ਕਿਹੜੇ ਜਲੋੜ ਇਲਾਕੇ ਵਿੱਚ ਨਵੀਂ ਗਾਰ ਜਮ੍ਹਾਂ ਹੁੰਦੀ ਹੈ?",
+      "options": [
+        "ਬਾਂਗਰ",
+        "ਖਾਦਰ",
+        "ਕੰਢੀ",
+        "ਟਿੱਬਾ"
+      ],
+      "explanation": "ਖਾਦਰ ਨੀਵਾਂ ਹੁੰਦਾ ਹੈ। ਹੜ੍ਹ ਦਾ ਪਾਣੀ ਇਸ ਉੱਤੇ ਫੈਲਦਾ ਹੈ ਤੇ ਲਹਿਣ ਵੇਲੇ ਨਵੀਂ ਗਾਰ ਛੱਡ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 304,
+    "ql": 37,
+    "difficulty": "Medium",
+    "sources": [
+      "bet",
+      "psebClass9"
+    ],
+    "aliases": [
+      "016"
+    ],
+    "en": {
+      "stem": "Which Punjabi term denotes the low-lying floodplain along a river such as the Sutlej?",
+      "options": [
+        "Kandi",
+        "Tibba",
+        "Bet",
+        "Choe"
+      ],
+      "explanation": "Bet refers to the riverine lowland. A tibba is a raised mound of sand."
+    },
+    "hi": {
+      "stem": "सतलुज जैसी नदी के किनारे निचले बाढ़ क्षेत्र के लिए पंजाब में कौन-सा शब्द प्रचलित है?",
+      "options": [
+        "कंडी",
+        "टिब्बा",
+        "बेट",
+        "चो"
+      ],
+      "explanation": "बेट नदी किनारे की नीची ज़मीन है। टिब्बा रेत का ऊँचा टीला है।"
+    },
+    "pa": {
+      "stem": "ਸਤਲੁਜ ਵਰਗੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਨੀਵੇਂ ਹੜ੍ਹ ਵਾਲੇ ਇਲਾਕੇ ਨੂੰ ਪੰਜਾਬ ਵਿੱਚ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਕੰਢੀ",
+        "ਟਿੱਬਾ",
+        "ਬੇਟ",
+        "ਚੋਅ"
+      ],
+      "explanation": "ਬੇਟ ਦਰਿਆ ਕੰਢੇ ਦੀ ਨੀਵੀਂ ਜ਼ਮੀਨ ਹੈ। ਟਿੱਬਾ ਰੇਤ ਦਾ ਉੱਚਾ ਢੇਰ ਹੁੰਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 305,
+    "ql": 37,
+    "difficulty": "Medium",
+    "sources": [
+      "soil"
+    ],
+    "aliases": [
+      "CP003-Q408"
+    ],
+    "en": {
+      "stem": "Where are kankar nodules generally more abundant in the northern alluvial plains?",
+      "options": [
+        "Sand dunes",
+        "Khadar",
+        "Chhamb",
+        "Bangar"
+      ],
+      "explanation": "Older Bangar deposits usually contain more calcareous nodules than the younger Khadar deposits."
+    },
+    "hi": {
+      "stem": "उत्तरी जलोढ़ मैदानों में कंकर की गाँठें सामान्यतः कहाँ अधिक मिलती हैं?",
+      "options": [
+        "रेत के टीले",
+        "खादर",
+        "छंब",
+        "बांगर"
+      ],
+      "explanation": "पुरानी बांगर मिट्टी में नई खादर मिट्टी की तुलना में चूनेदार गाँठें अधिक मिलती हैं।"
+    },
+    "pa": {
+      "stem": "ਉੱਤਰੀ ਜਲੋੜ ਮੈਦਾਨਾਂ ਵਿੱਚ ਕੰਕਰ ਦੀਆਂ ਗੰਢਾਂ ਆਮ ਤੌਰ ’ਤੇ ਕਿੱਥੇ ਵੱਧ ਮਿਲਦੀਆਂ ਹਨ?",
+      "options": [
+        "ਰੇਤ ਦੇ ਟਿੱਬੇ",
+        "ਖਾਦਰ",
+        "ਛੰਭ",
+        "ਬਾਂਗਰ"
+      ],
+      "explanation": "ਪੁਰਾਣੀ ਬਾਂਗਰ ਮਿੱਟੀ ਵਿੱਚ ਨਵੀਂ ਖਾਦਰ ਮਿੱਟੀ ਨਾਲੋਂ ਚੂਨੇ ਵਾਲੀਆਂ ਗੰਢਾਂ ਵੱਧ ਮਿਲਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 306,
+    "ql": 37,
+    "difficulty": "Medium",
+    "sources": [
+      "grain"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which mineral fraction of fine earth feels gritty and allows rapid drainage when dominant?",
+      "options": [
+        "Silt",
+        "Clay",
+        "Sand",
+        "Humus"
+      ],
+      "explanation": "Sand grains are relatively coarse. The larger spaces between grains let water pass readily."
+    },
+    "hi": {
+      "stem": "मिट्टी का कौन-सा खनिज अंश छूने में खुरदरा है और अधिक होने पर पानी तेज़ी से निकलता है?",
+      "options": [
+        "गाद",
+        "चिकनी मिट्टी",
+        "रेत",
+        "ह्यूमस"
+      ],
+      "explanation": "रेत के कण मोटे होते हैं। उनके बीच बड़ी खाली जगहों से पानी आसानी से निकलता है।"
+    },
+    "pa": {
+      "stem": "ਮਿੱਟੀ ਦਾ ਕਿਹੜਾ ਖਣਿਜ ਹਿੱਸਾ ਛੂਹਣ ’ਤੇ ਖੁਰਦਰਾ ਲੱਗਦਾ ਹੈ ਤੇ ਵੱਧ ਹੋਣ ’ਤੇ ਪਾਣੀ ਛੇਤੀ ਲੰਘਦਾ ਹੈ?",
+      "options": [
+        "ਗਾਰ",
+        "ਚੀਕਣੀ ਮਿੱਟੀ",
+        "ਰੇਤ",
+        "ਮੱਲ੍ਹੜ"
+      ],
+      "explanation": "ਰੇਤ ਦੇ ਕਣ ਮੋਟੇ ਹੁੰਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਵਿਚਕਾਰ ਵੱਡੀਆਂ ਖਾਲੀ ਥਾਵਾਂ ਰਾਹੀਂ ਪਾਣੀ ਸੌਖਾ ਲੰਘਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 307,
+    "ql": 37,
+    "difficulty": "Hard",
+    "sources": [
+      "grain"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which sequence orders river deposits from the coarsest particles to the finest?",
+      "options": [
+        "Gravel → Sand → Silt → Clay",
+        "Gravel → Silt → Sand → Clay",
+        "Sand → Gravel → Clay → Silt",
+        "Clay → Silt → Sand → Gravel"
+      ],
+      "explanation": "Gravel exceeds sand in size. Silt lies between sand and clay, the finest fraction."
+    },
+    "hi": {
+      "stem": "नदी के निक्षेपों में सबसे मोटे से सबसे महीन कणों का सही क्रम क्या है?",
+      "options": [
+        "बजरी → रेत → गाद → चिकनी मिट्टी",
+        "बजरी → गाद → रेत → चिकनी मिट्टी",
+        "रेत → बजरी → चिकनी मिट्टी → गाद",
+        "चिकनी मिट्टी → गाद → रेत → बजरी"
+      ],
+      "explanation": "बजरी रेत से मोटी है। गाद के कण रेत से छोटे और चिकनी मिट्टी से बड़े हैं।"
+    },
+    "pa": {
+      "stem": "ਦਰਿਆ ਵੱਲੋਂ ਜਮ੍ਹਾਂ ਕੀਤੇ ਕਣਾਂ ਦਾ ਸਭ ਤੋਂ ਮੋਟੇ ਤੋਂ ਸਭ ਤੋਂ ਬਰੀਕ ਤੱਕ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਬਜਰੀ → ਰੇਤ → ਗਾਰ → ਚੀਕਣੀ ਮਿੱਟੀ",
+        "ਬਜਰੀ → ਗਾਰ → ਰੇਤ → ਚੀਕਣੀ ਮਿੱਟੀ",
+        "ਰੇਤ → ਬਜਰੀ → ਚੀਕਣੀ ਮਿੱਟੀ → ਗਾਰ",
+        "ਚੀਕਣੀ ਮਿੱਟੀ → ਗਾਰ → ਰੇਤ → ਬਜਰੀ"
+      ],
+      "explanation": "ਬਜਰੀ ਰੇਤ ਨਾਲੋਂ ਮੋਟੀ ਹੈ। ਗਾਰ ਦੇ ਕਣ ਰੇਤ ਨਾਲੋਂ ਛੋਟੇ ਤੇ ਚੀਕਣੀ ਮਿੱਟੀ ਨਾਲੋਂ ਵੱਡੇ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 308,
+    "ql": 37,
+    "difficulty": "Medium",
+    "sources": [
+      "irri"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "At what depth in metres does the CGWB Muktsar profile commonly place kankar in calcareous soils?",
+      "options": [
+        "4.00–5.00",
+        "0.75–1.25",
+        "2.50–3.00",
+        "0.05–0.15"
+      ],
+      "explanation": "The reported depth is 75–125 cm. Dividing by 100 gives 0.75–1.25 m."
+    },
+    "hi": {
+      "stem": "केंद्रीय भूजल बोर्ड के मुक्तसर विवरण के अनुसार चूनेदार मिट्टी में कंकर सामान्यतः कितने मीटर की गहराई पर मिलता है?",
+      "options": [
+        "4.00–5.00",
+        "0.75–1.25",
+        "2.50–3.00",
+        "0.05–0.15"
+      ],
+      "explanation": "दर्ज गहराई 75–125 सेमी है। 100 से भाग देने पर 0.75–1.25 मीटर मिलते हैं।"
+    },
+    "pa": {
+      "stem": "ਕੇਂਦਰੀ ਭੂਜਲ ਬੋਰਡ ਦੇ ਮੁਕਤਸਰ ਬਾਰੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਚੂਨੇ ਵਾਲੀ ਮਿੱਟੀ ਵਿੱਚ ਕੰਕਰ ਆਮ ਤੌਰ ’ਤੇ ਕਿੰਨੇ ਮੀਟਰ ਦੀ ਡੂੰਘਾਈ ’ਤੇ ਮਿਲਦਾ ਹੈ?",
+      "options": [
+        "4.00–5.00",
+        "0.75–1.25",
+        "2.50–3.00",
+        "0.05–0.15"
+      ],
+      "explanation": "ਦਰਜ ਡੂੰਘਾਈ 75–125 ਸੈਂਟੀਮੀਟਰ ਹੈ। 100 ਨਾਲ ਭਾਗ ਦੇਣ ’ਤੇ 0.75–1.25 ਮੀਟਰ ਬਣਦੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 309,
+    "ql": 37,
+    "difficulty": "Hard",
+    "sources": [
+      "grain",
+      "soil"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "I. Two fields on the Punjab alluvial plain can have different textures.\nII. Texture depends on the relative amounts of sand, silt and clay.\nWhich statements are correct?",
+      "options": [
+        "Neither I nor II",
+        "I only",
+        "II only",
+        "Both I and II"
+      ],
+      "explanation": "Alluvial describes the origin of the deposit. Its particle mixture varies with the way sediment settled."
+    },
+    "hi": {
+      "stem": "I. पंजाब के जलोढ़ मैदान के दो खेतों की मिट्टी की बनावट अलग हो सकती है।\nII. बनावट रेत, गाद और चिकनी मिट्टी के अनुपात पर निर्भर है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "न I, न II",
+        "केवल I",
+        "केवल II",
+        "I और II दोनों"
+      ],
+      "explanation": "जलोढ़ शब्द मिट्टी की उत्पत्ति बताता है। कणों का अनुपात जमाव की परिस्थितियों से बदलता है।"
+    },
+    "pa": {
+      "stem": "I. ਪੰਜਾਬ ਦੇ ਜਲੋੜ ਮੈਦਾਨ ਦੇ ਦੋ ਖੇਤਾਂ ਦੀ ਮਿੱਟੀ ਦੀ ਬਣਤਰ ਵੱਖਰੀ ਹੋ ਸਕਦੀ ਹੈ।\nII. ਬਣਤਰ ਰੇਤ, ਗਾਰ ਤੇ ਚੀਕਣੀ ਮਿੱਟੀ ਦੇ ਅਨੁਪਾਤ ਉੱਤੇ ਨਿਰਭਰ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਨਾ I ਤੇ ਨਾ II",
+        "ਸਿਰਫ਼ I",
+        "ਸਿਰਫ਼ II",
+        "I ਤੇ II ਦੋਵੇਂ"
+      ],
+      "explanation": "ਜਲੋੜ ਸ਼ਬਦ ਮਿੱਟੀ ਦਾ ਮੁੱਢ ਦੱਸਦਾ ਹੈ। ਕਣਾਂ ਦਾ ਅਨੁਪਾਤ ਉਨ੍ਹਾਂ ਦੇ ਜਮ੍ਹਾਂ ਹੋਣ ਦੇ ਢੰਗ ਨਾਲ ਬਦਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 310,
+    "ql": 37,
+    "difficulty": "Medium",
+    "sources": [
+      "grain"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "A Punjab soil sample contains mineral grains 0.02 mm across. How are these grains classified under USDA size limits?",
+      "options": [
+        "Gravel",
+        "Silt",
+        "Sand",
+        "Clay"
+      ],
+      "explanation": "Silt ranges from 0.002 to 0.05 mm. A diameter of 0.02 mm lies within this interval."
+    },
+    "hi": {
+      "stem": "पंजाब की मिट्टी के नमूने में 0.02 मिमी व्यास के कण हैं। यूएसडीए के आकार मानक में ये किस वर्ग में आते हैं?",
+      "options": [
+        "बजरी",
+        "गाद",
+        "रेत",
+        "चिकनी मिट्टी"
+      ],
+      "explanation": "गाद के कण 0.002 से 0.05 मिमी तक होते हैं। 0.02 मिमी इसी सीमा में है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਮਿੱਟੀ ਦੇ ਨਮੂਨੇ ਵਿੱਚ 0.02 ਮਿਲੀਮੀਟਰ ਵਿਆਸ ਦੇ ਕਣ ਹਨ। ਯੂਐੱਸਡੀਏ ਦੇ ਆਕਾਰ ਮਾਪਦੰਡ ਅਨੁਸਾਰ ਇਹ ਕਿਹੜੀ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਬਜਰੀ",
+        "ਗਾਰ",
+        "ਰੇਤ",
+        "ਚੀਕਣੀ ਮਿੱਟੀ"
+      ],
+      "explanation": "ਗਾਰ ਦੇ ਕਣ 0.002 ਤੋਂ 0.05 ਮਿਲੀਮੀਟਰ ਤੱਕ ਹੁੰਦੇ ਹਨ। 0.02 ਮਿਲੀਮੀਟਰ ਇਸੇ ਹੱਦ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 401,
+    "ql": 38,
+    "difficulty": "Easy",
+    "sources": [
+      "wet",
+      "irri",
+      "sem2"
+    ],
+    "aliases": [
+      "004"
+    ],
+    "en": {
+      "stem": "What do Punjab farmers call persistent waterlogging of farmland?",
+      "options": [
+        "Bet",
+        "Barani",
+        "Sem",
+        "Kallar"
+      ],
+      "explanation": "Sem develops where the water table stays so high that air cannot circulate freely around roots."
+    },
+    "hi": {
+      "stem": "पंजाब में खेतों में लगातार जलभराव की स्थिति को क्या कहते हैं?",
+      "options": [
+        "बेट",
+        "बारानी",
+        "सेम",
+        "कल्लर"
+      ],
+      "explanation": "सेम में जलस्तर इतना ऊपर रहता है कि जड़ों के आसपास हवा का आना-जाना घट जाता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਖੇਤਾਂ ਦੀ ਜ਼ਮੀਨ ਲਗਾਤਾਰ ਪਾਣੀ ਨਾਲ ਭਰੀ ਰਹਿਣ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਬੇਟ",
+        "ਬਰਾਨੀ",
+        "ਸੇਮ",
+        "ਕੱਲਰ"
+      ],
+      "explanation": "ਸੇਮ ਵਿੱਚ ਪਾਣੀ ਦਾ ਪੱਧਰ ਇੰਨਾ ਉੱਚਾ ਰਹਿੰਦਾ ਹੈ ਕਿ ਜੜ੍ਹਾਂ ਨੇੜੇ ਹਵਾ ਘੱਟ ਪਹੁੰਚਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 402,
+    "ql": 38,
+    "difficulty": "Easy",
+    "sources": [
+      "irri",
+      "sal"
+    ],
+    "aliases": [
+      "022"
+    ],
+    "en": {
+      "stem": "What makes brackish groundwater a problem for repeated irrigation in south-western Punjab?",
+      "options": [
+        "Dissolved salts",
+        "Dissolved oxygen",
+        "Algae",
+        "Suspended sand"
+      ],
+      "explanation": "Crops use the water, but many dissolved salts remain behind and can accumulate around the roots."
+    },
+    "hi": {
+      "stem": "दक्षिण-पश्चिम पंजाब में खारे भूजल से बार-बार सिंचाई करने में मुख्य समस्या किससे होती है?",
+      "options": [
+        "घुले हुए लवण",
+        "घुली ऑक्सीजन",
+        "शैवाल",
+        "तैरते रेत कण"
+      ],
+      "explanation": "फ़सल पानी लेती है पर बहुत से घुले लवण पीछे रह जाते हैं और जड़ों के पास जमा हो सकते हैं।"
+    },
+    "pa": {
+      "stem": "ਦੱਖਣ-ਪੱਛਮੀ ਪੰਜਾਬ ਵਿੱਚ ਖਾਰੇ ਪਾਣੀ ਨਾਲ ਵਾਰ-ਵਾਰ ਸਿੰਜਾਈ ਕਰਨ ’ਤੇ ਮੁੱਖ ਸਮੱਸਿਆ ਕਿਸ ਕਾਰਨ ਹੁੰਦੀ ਹੈ?",
+      "options": [
+        "ਘੁਲੇ ਹੋਏ ਲੂਣ",
+        "ਘੁਲੀ ਆਕਸੀਜਨ",
+        "ਕਾਈ",
+        "ਤੈਰਦੇ ਰੇਤ ਦੇ ਕਣ"
+      ],
+      "explanation": "ਫ਼ਸਲ ਪਾਣੀ ਲੈਂਦੀ ਹੈ ਪਰ ਕਈ ਘੁਲੇ ਲੂਣ ਪਿੱਛੇ ਰਹਿ ਜਾਂਦੇ ਹਨ ਤੇ ਜੜ੍ਹਾਂ ਕੋਲ ਜਮ੍ਹਾਂ ਹੋ ਸਕਦੇ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 403,
+    "ql": 38,
+    "difficulty": "Medium",
+    "sources": [
+      "sal"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which measurement provides a quick estimate of the overall salinity of tubewell water?",
+      "options": [
+        "pH",
+        "Hardness",
+        "Turbidity",
+        "Electrical conductivity"
+      ],
+      "explanation": "Dissolved ions carry electric current. More ions generally raise conductivity, whereas pH measures acidity or alkalinity."
+    },
+    "hi": {
+      "stem": "नलकूप के पानी में कुल लवणता का त्वरित अनुमान किस माप से मिलता है?",
+      "options": [
+        "pH",
+        "कठोरता",
+        "मटमैलापन",
+        "विद्युत चालकता"
+      ],
+      "explanation": "घुले आयन बिजली का प्रवाह बढ़ाते हैं। pH अम्लीय या क्षारीय प्रतिक्रिया बताता है।"
+    },
+    "pa": {
+      "stem": "ਟਿਊਬਵੈੱਲ ਦੇ ਪਾਣੀ ਦਾ ਕੁੱਲ ਖਾਰਾਪਣ ਛੇਤੀ ਜਾਣਨ ਲਈ ਕੀ ਮਾਪਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "pH",
+        "ਸਖ਼ਤੀ",
+        "ਪਾਣੀ ਦਾ ਗੰਧਲਾਪਣ",
+        "ਬਿਜਲੀ ਚਾਲਕਤਾ"
+      ],
+      "explanation": "ਘੁਲੇ ਆਇਨ ਬਿਜਲੀ ਦੇ ਵਹਾਅ ਨੂੰ ਵਧਾਉਂਦੇ ਹਨ। pH ਤੋਂ ਤੇਜ਼ਾਬੀ ਜਾਂ ਖਾਰੀ ਸੁਭਾਅ ਦਾ ਪਤਾ ਲੱਗਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 404,
+    "ql": 38,
+    "difficulty": "Medium",
+    "sources": [
+      "salt"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "An excess of which exchangeable ion disperses clay and reduces water infiltration in Punjab’s soils?",
+      "options": [
+        "Potassium",
+        "Sodium",
+        "Magnesium",
+        "Calcium"
+      ],
+      "explanation": "Excess sodium disperses clay particles. They clog fine pores and impede water entry."
+    },
+    "hi": {
+      "stem": "मिट्टी के कणों पर किस आयन की अधिकता से मिट्टी की संरचना बिगड़ती है और पानी कम समाता है?",
+      "options": [
+        "पोटैशियम",
+        "सोडियम",
+        "मैग्नीशियम",
+        "कैल्शियम"
+      ],
+      "explanation": "अधिक सोडियम चिकनी मिट्टी के कणों को बिखेरता है। ये सूक्ष्म छिद्र बंद कर देते हैं, जिससे पानी कम समाता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਮਿੱਟੀ ਦੇ ਕਣਾਂ ਉੱਤੇ ਕਿਹੜਾ ਆਇਨ ਵੱਧ ਹੋਣ ਨਾਲ ਮਿੱਟੀ ਦੀ ਬਣਤਰ ਵਿਗੜਦੀ ਤੇ ਪਾਣੀ ਘੱਟ ਸਮਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਪੋਟਾਸ਼ੀਅਮ",
+        "ਸੋਡੀਅਮ",
+        "ਮੈਗਨੀਸ਼ੀਅਮ",
+        "ਕੈਲਸ਼ੀਅਮ"
+      ],
+      "explanation": "ਵੱਧ ਸੋਡੀਅਮ ਚੀਕਣੀ ਮਿੱਟੀ ਦੇ ਕਣ ਖਿਲਾਰ ਦਿੰਦਾ ਹੈ। ਇਹ ਬਾਰੀਕ ਮੁਹਾਣੇ ਬੰਦ ਕਰਦੇ ਹਨ ਤੇ ਪਾਣੀ ਘੱਟ ਸਮਾਉਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 405,
+    "ql": 38,
+    "difficulty": "Medium",
+    "sources": [
+      "sod",
+      "salt"
+    ],
+    "aliases": [
+      "010"
+    ],
+    "en": {
+      "stem": "Which amendment is commonly prescribed after testing a sodic field in Punjab?",
+      "options": [
+        "Gypsum",
+        "Kankar",
+        "Sand",
+        "Lime"
+      ],
+      "explanation": "Gypsum supplies calcium that replaces sodium on soil particles. Drainage helps remove the displaced sodium."
+    },
+    "hi": {
+      "stem": "पंजाब में सोडिक मिट्टी की जाँच के बाद सुधार के लिए आम तौर पर क्या डाला जाता है?",
+      "options": [
+        "जिप्सम",
+        "कंकर",
+        "रेत",
+        "चूना"
+      ],
+      "explanation": "जिप्सम का कैल्शियम मिट्टी के कणों पर सोडियम की जगह लेता है। जल निकासी से निकला सोडियम बाहर जाता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਸੋਡੀਅਮ ਦੀ ਵੱਧ ਮਾਤਰਾ ਵਾਲੀ ਮਿੱਟੀ ਦੀ ਜਾਂਚ ਮਗਰੋਂ ਸੁਧਾਰ ਲਈ ਆਮ ਤੌਰ ’ਤੇ ਕੀ ਪਾਇਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਜਿਪਸਮ",
+        "ਕੰਕਰ",
+        "ਰੇਤ",
+        "ਚੂਨਾ"
+      ],
+      "explanation": "ਜਿਪਸਮ ਦਾ ਕੈਲਸ਼ੀਅਮ ਮਿੱਟੀ ਦੇ ਕਣਾਂ ਉੱਤੇ ਸੋਡੀਅਮ ਦੀ ਥਾਂ ਲੈਂਦਾ ਹੈ। ਪਾਣੀ ਦੀ ਨਿਕਾਸੀ ਨਾਲ ਸੋਡੀਅਮ ਬਾਹਰ ਨਿਕਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 406,
+    "ql": 38,
+    "difficulty": "Hard",
+    "sources": [
+      "wet",
+      "salt"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which process brings dissolved salts from shallow groundwater towards a drying soil surface in Muktsar?",
+      "options": [
+        "Infiltration",
+        "Surface runoff",
+        "Capillary rise",
+        "Leaching"
+      ],
+      "explanation": "Water rises through narrow pores. At the surface it evaporates, leaving a salt crust."
+    },
+    "hi": {
+      "stem": "मुक्तसर में उथले भूजल के घुले लवण किस प्रक्रिया से सूखती मिट्टी की सतह की ओर आते हैं?",
+      "options": [
+        "जल का मिट्टी में प्रवेश",
+        "सतही बहाव",
+        "केशिका चढ़ाव",
+        "निक्षालन"
+      ],
+      "explanation": "पानी बारीक छिद्रों से ऊपर चढ़ता है। सतह पर पानी उड़ जाता है और लवणों की पपड़ी बचती है।"
+    },
+    "pa": {
+      "stem": "ਮੁਕਤਸਰ ਵਿੱਚ ਉੱਚੇ ਜ਼ਮੀਨੀ ਪਾਣੀ ਦੇ ਘੁਲੇ ਲੂਣ ਸੁੱਕ ਰਹੀ ਮਿੱਟੀ ਦੀ ਸਤ੍ਹਾ ਵੱਲ ਕਿਵੇਂ ਆਉਂਦੇ ਹਨ?",
+      "options": [
+        "ਪਾਣੀ ਦਾ ਮਿੱਟੀ ਵਿੱਚ ਸਮਾਉਣਾ",
+        "ਸਤ੍ਹਾ ਉੱਤੇ ਵਹਾਅ",
+        "ਬਾਰੀਕ ਰੋਮਾਂ ਰਾਹੀਂ ਪਾਣੀ ਦਾ ਉੱਪਰ ਚੜ੍ਹਨਾ",
+        "ਲੂਣ ਧੋ ਕੇ ਕੱਢਣਾ"
+      ],
+      "explanation": "ਪਾਣੀ ਬਾਰੀਕ ਰੋਮਾਂ ਰਾਹੀਂ ਉੱਪਰ ਚੜ੍ਹਦਾ ਹੈ। ਸਤ੍ਹਾ ਉੱਤੇ ਪਾਣੀ ਭਾਫ਼ ਬਣ ਜਾਂਦਾ ਹੈ ਤੇ ਲੂਣ ਦੀ ਪੇਪੜੀ ਰਹਿ ਜਾਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 407,
+    "ql": 38,
+    "difficulty": "Medium",
+    "sources": [
+      "dry"
+    ],
+    "aliases": [
+      "038",
+      "CP003-Q409"
+    ],
+    "en": {
+      "stem": "Which landform does Bathinda’s planning report describe as still visible in its sandy rural areas?",
+      "options": [
+        "Floodplain",
+        "Foothill plain",
+        "Chhamb",
+        "Sand dunes"
+      ],
+      "explanation": "Wind has piled loose sand into dunes. Land levelling has altered much of this terrain."
+    },
+    "hi": {
+      "stem": "बठिंडा की योजना रिपोर्ट में रेतीले ग्रामीण इलाकों की कौन-सी भू-आकृति बताई गई है?",
+      "options": [
+        "बाढ़ का मैदान",
+        "तलहटी का मैदान",
+        "छंब",
+        "रेत के टीले"
+      ],
+      "explanation": "हवा से उड़ती रेत के ढेरों से टीले बने। ज़मीन समतल करने से इस इलाके का रूप काफ़ी बदला है।"
+    },
+    "pa": {
+      "stem": "ਬਠਿੰਡਾ ਦੀ ਯੋਜਨਾ ਰਿਪੋਰਟ ਅਨੁਸਾਰ ਰੇਤਲੇ ਪੇਂਡੂ ਇਲਾਕਿਆਂ ਵਿੱਚ ਕਿਹੜੀ ਭੂ-ਆਕ੍ਰਿਤੀ ਦਾ ਜ਼ਿਕਰ ਹੈ?",
+      "options": [
+        "ਹੜ੍ਹ ਦਾ ਮੈਦਾਨ",
+        "ਪਹਾੜਾਂ ਦੇ ਪੈਰਾਂ ਵਿਚਲਾ ਮੈਦਾਨ",
+        "ਛੰਭ",
+        "ਰੇਤ ਦੇ ਟਿੱਬੇ"
+      ],
+      "explanation": "ਹਵਾ ਨਾਲ ਉੱਡਦੀ ਰੇਤ ਇਕੱਠੀ ਹੋ ਕੇ ਟਿੱਬੇ ਬਣੇ। ਜ਼ਮੀਨ ਪੱਧਰੀ ਕਰਨ ਨਾਲ ਇਸ ਇਲਾਕੇ ਦਾ ਰੂਪ ਕਾਫ਼ੀ ਬਦਲਿਆ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 408,
+    "ql": 38,
+    "difficulty": "Hard",
+    "sources": [
+      "salt",
+      "sal"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In a well-drained saline field, what process moves soluble salts below the root zone using fresh water?",
+      "options": [
+        "Leaching",
+        "Capillary rise",
+        "Evaporation",
+        "Surface runoff"
+      ],
+      "explanation": "Leaching carries salts down with percolating water. An outlet is needed so that the salty water can leave the field."
+    },
+    "hi": {
+      "stem": "अच्छी निकासी वाले लवणीय खेत में मीठे पानी से घुलनशील लवण जड़ों के नीचे पहुँचाने की प्रक्रिया क्या कहलाती है?",
+      "options": [
+        "निक्षालन",
+        "केशिका चढ़ाव",
+        "वाष्पीकरण",
+        "सतही बहाव"
+      ],
+      "explanation": "निक्षालन में नीचे रिसता पानी लवण साथ ले जाता है। इस खारे पानी के बाहर निकलने का रास्ता भी चाहिए।"
+    },
+    "pa": {
+      "stem": "ਚੰਗੀ ਨਿਕਾਸੀ ਵਾਲੇ ਖਾਰੇ ਖੇਤ ਵਿੱਚ ਮਿੱਠੇ ਪਾਣੀ ਨਾਲ ਘੁਲਣਸ਼ੀਲ ਲੂਣ ਜੜ੍ਹਾਂ ਤੋਂ ਹੇਠਾਂ ਲਿਜਾਣ ਦੀ ਪ੍ਰਕਿਰਿਆ ਕੀ ਹੈ?",
+      "options": [
+        "ਲੂਣ ਧੋ ਕੇ ਕੱਢਣਾ",
+        "ਬਾਰੀਕ ਰੋਮਾਂ ਰਾਹੀਂ ਪਾਣੀ ਦਾ ਉੱਪਰ ਚੜ੍ਹਨਾ",
+        "ਵਾਸ਼ਪੀਕਰਨ",
+        "ਸਤ੍ਹਾ ਉੱਤੇ ਵਹਾਅ"
+      ],
+      "explanation": "ਹੇਠਾਂ ਰਿਸਦਾ ਪਾਣੀ ਲੂਣਾਂ ਨੂੰ ਧੋ ਕੇ ਨਾਲ ਲੈ ਜਾਂਦਾ ਹੈ। ਇਸ ਖਾਰੇ ਪਾਣੀ ਦੇ ਬਾਹਰ ਜਾਣ ਦਾ ਰਾਹ ਵੀ ਚਾਹੀਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 409,
+    "ql": 38,
+    "difficulty": "Hard",
+    "sources": [
+      "drain",
+      "wet"
+    ],
+    "aliases": [
+      "026",
+      "GAP-1277"
+    ],
+    "en": {
+      "stem": "I. Slow drainage and a shallow water table favour waterlogging in Muktsar.\nII. A field must have standing surface water for its root zone to be waterlogged.\nWhich statements are correct?",
+      "options": [
+        "II only",
+        "I only",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "explanation": "Poor drainage can leave the soil saturated below the surface even when no ponding is visible."
+    },
+    "hi": {
+      "stem": "I. मुक्तसर में धीमी निकासी और सतह के पास भूजल से जलभराव का खतरा बढ़ता है।\nII. जड़ों के पास जलभराव के लिए सतह पर पानी खड़ा होना ज़रूरी है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "केवल II",
+        "केवल I",
+        "I और II दोनों",
+        "न I, न II"
+      ],
+      "explanation": "खराब निकासी से सतह के नीचे मिट्टी पानी से भरी रह सकती है भले ऊपर पानी न दिखे।"
+    },
+    "pa": {
+      "stem": "I. ਮੁਕਤਸਰ ਵਿੱਚ ਮਾੜੀ ਨਿਕਾਸੀ ਤੇ ਉੱਚੇ ਜ਼ਮੀਨੀ ਪਾਣੀ ਨਾਲ ਸੇਮ ਦਾ ਖ਼ਤਰਾ ਵਧਦਾ ਹੈ।\nII. ਜੜ੍ਹਾਂ ਕੋਲ ਸੇਮ ਲਈ ਸਤ੍ਹਾ ਉੱਤੇ ਪਾਣੀ ਖੜ੍ਹਾ ਹੋਣਾ ਜ਼ਰੂਰੀ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ II",
+        "ਸਿਰਫ਼ I",
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਨਾ I ਤੇ ਨਾ II"
+      ],
+      "explanation": "ਮਾੜੀ ਨਿਕਾਸੀ ਕਾਰਨ ਸਤ੍ਹਾ ਹੇਠਲੀ ਮਿੱਟੀ ਪਾਣੀ ਨਾਲ ਭਰੀ ਰਹਿ ਸਕਦੀ ਹੈ ਭਾਵੇਂ ਉੱਪਰ ਪਾਣੀ ਨਾ ਦਿਸੇ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 501,
+    "ql": 39,
+    "difficulty": "Easy",
+    "sources": [
+      "water",
+      "ground"
+    ],
+    "aliases": [
+      "025",
+      "029",
+      "GAP-1292",
+      "CP008-Q011"
+    ],
+    "en": {
+      "stem": "If pumping consistently exceeds recharge in a central Punjab aquifer, what long-term change should nearby wells show?",
+      "options": [
+        "Surface flooding",
+        "A stable water table",
+        "A falling water table",
+        "A rising water table"
+      ],
+      "explanation": "The aquifer loses stored water each year. As the water table falls, pumps must lift water from greater depths."
+    },
+    "hi": {
+      "stem": "मध्य पंजाब में लगातार पुनर्भरण से अधिक पानी निकालने पर आसपास के कुओं में लंबे समय में क्या बदलाव दिखेगा?",
+      "options": [
+        "सतह पर बाढ़",
+        "स्थिर भूजल स्तर",
+        "भूजल स्तर में गिरावट",
+        "भूजल स्तर में वृद्धि"
+      ],
+      "explanation": "हर साल भंडार घटता है। जलस्तर गिरने पर पंपों को अधिक गहराई से पानी खींचना पड़ता है।"
+    },
+    "pa": {
+      "stem": "ਕੇਂਦਰੀ ਪੰਜਾਬ ਵਿੱਚ ਲਗਾਤਾਰ ਜ਼ਮੀਨ ਅੰਦਰ ਜਾਣ ਵਾਲੇ ਪਾਣੀ ਨਾਲੋਂ ਵੱਧ ਪਾਣੀ ਕੱਢਿਆ ਜਾਵੇ ਤਾਂ ਸਮੇਂ ਨਾਲ ਨੇੜਲੇ ਖੂਹਾਂ ਵਿੱਚ ਕੀ ਬਦਲਾਅ ਦਿਸੇਗਾ?",
+      "options": [
+        "ਜ਼ਮੀਨ ਉੱਤੇ ਹੜ੍ਹ",
+        "ਪਾਣੀ ਦਾ ਪੱਧਰ ਸਥਿਰ ਰਹਿਣਾ",
+        "ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦਾ ਪੱਧਰ ਡਿੱਗਣਾ",
+        "ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦਾ ਪੱਧਰ ਚੜ੍ਹਨਾ"
+      ],
+      "explanation": "ਹਰ ਸਾਲ ਪਾਣੀ ਦਾ ਭੰਡਾਰ ਘਟਦਾ ਹੈ। ਪੱਧਰ ਡਿੱਗਣ ਨਾਲ ਪੰਪਾਂ ਨੂੰ ਵੱਧ ਡੂੰਘਾਈ ਤੋਂ ਪਾਣੀ ਖਿੱਚਣਾ ਪੈਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 502,
+    "ql": 39,
+    "difficulty": "Easy",
+    "sources": [
+      "wet"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In a waterlogged field, the roots struggle to respire because the supply of which gas falls?",
+      "options": [
+        "Nitrogen",
+        "Hydrogen",
+        "Carbon dioxide",
+        "Oxygen"
+      ],
+      "explanation": "Water fills the pores that normally contain air. Oxygen then reaches the roots much more slowly."
+    },
+    "hi": {
+      "stem": "जलभराव वाले खेत में किस गैस की कमी से जड़ों को साँस लेने में कठिनाई होती है?",
+      "options": [
+        "नाइट्रोजन",
+        "हाइड्रोजन",
+        "कार्बन डाइऑक्साइड",
+        "ऑक्सीजन"
+      ],
+      "explanation": "मिट्टी के छिद्रों में हवा की जगह पानी भर जाता है। इससे जड़ों तक ऑक्सीजन धीमी गति से पहुँचती है।"
+    },
+    "pa": {
+      "stem": "ਸੇਮ ਵਾਲੇ ਖੇਤ ਵਿੱਚ ਕਿਹੜੀ ਗੈਸ ਦੀ ਘਾਟ ਕਾਰਨ ਜੜ੍ਹਾਂ ਨੂੰ ਸਾਹ ਲੈਣ ਵਿੱਚ ਮੁਸ਼ਕਲ ਆਉਂਦੀ ਹੈ?",
+      "options": [
+        "ਨਾਈਟ੍ਰੋਜਨ",
+        "ਹਾਈਡ੍ਰੋਜਨ",
+        "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ",
+        "ਆਕਸੀਜਨ"
+      ],
+      "explanation": "ਮਿੱਟੀ ਦੇ ਰੋਮਾਂ ਵਿੱਚ ਹਵਾ ਦੀ ਥਾਂ ਪਾਣੀ ਭਰ ਜਾਂਦਾ ਹੈ। ਇਸ ਕਰਕੇ ਜੜ੍ਹਾਂ ਤੱਕ ਆਕਸੀਜਨ ਹੌਲੀ ਪਹੁੰਚਦੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 503,
+    "ql": 39,
+    "difficulty": "Medium",
+    "sources": [
+      "root"
+    ],
+    "aliases": [
+      "027"
+    ],
+    "en": {
+      "stem": "Which process is directly hindered when dissolved salts increase the osmotic pressure of soil water?",
+      "options": [
+        "Pollination",
+        "Water uptake",
+        "Seed dispersal",
+        "Atmospheric nitrogen fixation"
+      ],
+      "explanation": "Roots must expend more energy to take up salty water. A crop can wilt even when the soil looks moist."
+    },
+    "hi": {
+      "stem": "घुले लवण मिट्टी के पानी का परासरण दाब बढ़ाते हैं। इससे सीधे कौन-सी क्रिया कठिन होती है?",
+      "options": [
+        "परागण",
+        "जल अवशोषण",
+        "बीजों का फैलाव",
+        "वायुमंडलीय नाइट्रोजन स्थिरीकरण"
+      ],
+      "explanation": "खारे पानी को सोखने में जड़ों को अधिक ऊर्जा लगती है। नम मिट्टी में भी फ़सल मुरझा सकती है।"
+    },
+    "pa": {
+      "stem": "ਘੁਲੇ ਲੂਣ ਮਿੱਟੀ ਦੇ ਪਾਣੀ ਦਾ ਪਰਾਸਰਣ ਦਬਾਅ ਵਧਾਉਂਦੇ ਹਨ। ਇਸ ਨਾਲ ਸਿੱਧੇ ਤੌਰ ’ਤੇ ਕਿਹੜੀ ਕਿਰਿਆ ਔਖੀ ਹੁੰਦੀ ਹੈ?",
+      "options": [
+        "ਪਰਾਗਣ",
+        "ਪਾਣੀ ਸੋਖਣਾ",
+        "ਬੀਜਾਂ ਦਾ ਖਿਲਾਰ",
+        "ਹਵਾ ਦੀ ਨਾਈਟ੍ਰੋਜਨ ਬੰਨ੍ਹਣਾ"
+      ],
+      "explanation": "ਖਾਰਾ ਪਾਣੀ ਸੋਖਣ ਲਈ ਜੜ੍ਹਾਂ ਨੂੰ ਵੱਧ ਊਰਜਾ ਲੱਗਦੀ ਹੈ। ਸਿੱਲ੍ਹੀ ਮਿੱਟੀ ਵਿੱਚ ਵੀ ਫ਼ਸਲ ਮੁਰਝਾ ਸਕਦੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 504,
+    "ql": 39,
+    "difficulty": "Easy",
+    "sources": [
+      "er"
+    ],
+    "aliases": [
+      "028"
+    ],
+    "en": {
+      "stem": "After heavy rain a thin, nearly uniform layer of topsoil disappears across a sloping field. Which process occurred?",
+      "options": [
+        "Sheet erosion",
+        "Gully erosion",
+        "Wind erosion",
+        "Riverbank erosion"
+      ],
+      "explanation": "Runoff spread over the field removes a sheet of soil. Concentrated flow would cut channels instead."
+    },
+    "hi": {
+      "stem": "तेज़ बारिश के बाद ढलान वाले खेत से ऊपर की मिट्टी की लगभग एकसमान पतली परत बह गई। यह कौन-सी प्रक्रिया है?",
+      "options": [
+        "परत अपरदन",
+        "अवनालिका अपरदन",
+        "पवन अपरदन",
+        "नदी तट का कटाव"
+      ],
+      "explanation": "फैला हुआ बहाव मिट्टी की परत हटाता है। एक जगह केंद्रित बहाव नालियाँ काटता है।"
+    },
+    "pa": {
+      "stem": "ਤੇਜ਼ ਮੀਂਹ ਮਗਰੋਂ ਢਲਾਣ ਵਾਲੇ ਖੇਤ ਵਿੱਚੋਂ ਉੱਪਰਲੀ ਮਿੱਟੀ ਦੀ ਲਗਭਗ ਇੱਕਸਾਰ ਪਤਲੀ ਤਹਿ ਰੁੜ੍ਹ ਗਈ। ਇਹ ਕਿਹੜੀ ਪ੍ਰਕਿਰਿਆ ਹੈ?",
+      "options": [
+        "ਪਰਤ ਦਾ ਖੁਰਨਾ",
+        "ਡੂੰਘੀਆਂ ਖੱਡਾਂ ਬਣਨ ਨਾਲ ਕਟਾਅ",
+        "ਹਵਾ ਨਾਲ ਕਟਾਅ",
+        "ਦਰਿਆ ਦੇ ਕੰਢੇ ਦਾ ਕਟਾਅ"
+      ],
+      "explanation": "ਫੈਲ ਕੇ ਵਗਦਾ ਪਾਣੀ ਮਿੱਟੀ ਦੀ ਤਹਿ ਲਾਹ ਦਿੰਦਾ ਹੈ। ਇੱਕ ਥਾਂ ਇਕੱਠਾ ਹੋ ਕੇ ਵਗੇ ਤਾਂ ਨਾਲੀਆਂ ਪੈਂਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 505,
+    "ql": 39,
+    "difficulty": "Medium",
+    "sources": [
+      "er",
+      "erosion"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Runoff repeatedly cuts deep channels into an unprotected Kandi slope. What type of erosion results?",
+      "options": [
+        "Wind erosion",
+        "Sheet erosion",
+        "Riverbank erosion",
+        "Gully erosion"
+      ],
+      "explanation": "Water gathers along the same paths and deepens them into gullies that divide the field."
+    },
+    "hi": {
+      "stem": "कंडी की खुली ढलान पर बहता पानी बार-बार गहरी नालियाँ काटता है। यह किस प्रकार का अपरदन है?",
+      "options": [
+        "पवन अपरदन",
+        "परत अपरदन",
+        "नदी तट का कटाव",
+        "अवनालिका अपरदन"
+      ],
+      "explanation": "पानी एक ही रास्ते में इकट्ठा होकर उसे गहरा करता है। खड्डें खेत को टुकड़ों में बाँट देती हैं।"
+    },
+    "pa": {
+      "stem": "ਕੰਢੀ ਦੀ ਨੰਗੀ ਢਲਾਣ ਉੱਤੇ ਵਗਦਾ ਪਾਣੀ ਵਾਰ-ਵਾਰ ਡੂੰਘੀਆਂ ਖੱਡਾਂ ਪਾਉਂਦਾ ਹੈ। ਇਹ ਕਿਹੜਾ ਕਟਾਅ ਹੈ?",
+      "options": [
+        "ਹਵਾ ਨਾਲ ਕਟਾਅ",
+        "ਪਰਤ ਦਾ ਖੁਰਨਾ",
+        "ਦਰਿਆ ਦੇ ਕੰਢੇ ਦਾ ਕਟਾਅ",
+        "ਡੂੰਘੀਆਂ ਖੱਡਾਂ ਬਣਨ ਨਾਲ ਕਟਾਅ"
+      ],
+      "explanation": "ਪਾਣੀ ਇੱਕੋ ਰਾਹ ਵਿੱਚ ਇਕੱਠਾ ਹੋ ਕੇ ਉਸ ਨੂੰ ਡੂੰਘਾ ਕਰਦਾ ਹੈ। ਖੱਡਾਂ ਖੇਤ ਨੂੰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੰਡ ਦਿੰਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 506,
+    "ql": 39,
+    "difficulty": "Medium",
+    "sources": [
+      "blocks"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "What administrative unit did the 2024 Punjab groundwater assessment use for its local resource estimates?",
+      "options": [
+        "Division",
+        "District",
+        "Block",
+        "Village"
+      ],
+      "explanation": "The assessment used blocks. A district can contain several blocks with different extraction levels."
+    },
+    "hi": {
+      "stem": "पंजाब के 2024 के भूजल आकलन में स्थानीय संसाधन का अनुमान किस प्रशासनिक इकाई के आधार पर लगा?",
+      "options": [
+        "मंडल",
+        "ज़िला",
+        "खंड",
+        "गाँव"
+      ],
+      "explanation": "आकलन खंडवार हुआ। एक ज़िले के अलग-अलग खंडों में पानी निकालने की दर अलग हो सकती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ 2024 ਦੇ ਭੂਜਲ ਮੁਲਾਂਕਣ ਵਿੱਚ ਸਥਾਨਕ ਪਾਣੀ ਦੇ ਭੰਡਾਰ ਦਾ ਅੰਦਾਜ਼ਾ ਕਿਸ ਪ੍ਰਬੰਧਕੀ ਇਕਾਈ ਅਨੁਸਾਰ ਲਾਇਆ ਗਿਆ?",
+      "options": [
+        "ਡਵੀਜ਼ਨ",
+        "ਜ਼ਿਲ੍ਹਾ",
+        "ਬਲਾਕ",
+        "ਪਿੰਡ"
+      ],
+      "explanation": "ਮੁਲਾਂਕਣ ਬਲਾਕ ਅਨੁਸਾਰ ਹੋਇਆ। ਇੱਕੋ ਜ਼ਿਲ੍ਹੇ ਦੇ ਵੱਖਰੇ ਬਲਾਕਾਂ ਵਿੱਚ ਪਾਣੀ ਕੱਢਣ ਦੀ ਦਰ ਵੱਖਰੀ ਹੋ ਸਕਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 507,
+    "ql": 39,
+    "difficulty": "Hard",
+    "sources": [
+      "blocks"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "How many of the 153 blocks assessed in Punjab in 2024 were classified as over-exploited for groundwater?",
+      "options": [
+        "115",
+        "128",
+        "153",
+        "104"
+      ],
+      "explanation": "The report classified 115 blocks as over-exploited. That is 115 ÷ 153 × 100, or about 75.16%."
+    },
+    "hi": {
+      "stem": "पंजाब में 2024 में जाँचे गए 153 खंडों में से कितने भूजल के अति-दोहन की श्रेणी में थे?",
+      "options": [
+        "115",
+        "128",
+        "153",
+        "104"
+      ],
+      "explanation": "115 खंड अति-दोहन की श्रेणी में थे। 115 ÷ 153 × 100 से लगभग 75.16% मिलता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ 2024 ਵਿੱਚ ਜਾਂਚੇ 153 ਬਲਾਕਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਲੋੜੋਂ ਵੱਧ ਭੂਜਲ ਕੱਢਣ ਦੀ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਸਨ?",
+      "options": [
+        "115",
+        "128",
+        "153",
+        "104"
+      ],
+      "explanation": "115 ਬਲਾਕਾਂ ਵਿੱਚ ਹੱਦੋਂ ਵੱਧ ਪਾਣੀ ਕੱਢਿਆ ਗਿਆ। 115 ÷ 153 × 100 ਨਾਲ ਲਗਭਗ 75.16% ਬਣਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 508,
+    "ql": 39,
+    "difficulty": "Hard",
+    "sources": [
+      "ground"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "What stage of groundwater extraction did the 2024 assessment report for Punjab as a whole?",
+      "options": [
+        "100.00%",
+        "156.87%",
+        "56.87%",
+        "63.75%"
+      ],
+      "explanation": "The report gives 156.87%. Annual extraction was about 27.66 billion m³ against an extractable resource of 17.63 billion m³."
+    },
+    "hi": {
+      "stem": "2024 के आकलन में पूरे पंजाब का भूजल दोहन स्तर कितना था?",
+      "options": [
+        "100.00%",
+        "156.87%",
+        "56.87%",
+        "63.75%"
+      ],
+      "explanation": "रिपोर्ट में 156.87% दर्ज है। सालाना निकालने योग्य 17.63 अरब घन मीटर के मुकाबले लगभग 27.66 अरब घन मीटर पानी निकाला गया।"
+    },
+    "pa": {
+      "stem": "2024 ਦੇ ਮੁਲਾਂਕਣ ਅਨੁਸਾਰ ਪੂਰੇ ਪੰਜਾਬ ਵਿੱਚ ਭੂਜਲ ਕੱਢਣ ਦੀ ਦਰ ਕਿੰਨੀ ਸੀ?",
+      "options": [
+        "100.00%",
+        "156.87%",
+        "56.87%",
+        "63.75%"
+      ],
+      "explanation": "ਰਿਪੋਰਟ ਵਿੱਚ ਦਰ 156.87% ਹੈ। ਸਾਲਾਨਾ ਕੱਢਣਯੋਗ 17.63 ਅਰਬ ਘਣ ਮੀਟਰ ਦੇ ਮੁਕਾਬਲੇ ਲਗਭਗ 27.66 ਅਰਬ ਘਣ ਮੀਟਰ ਪਾਣੀ ਕੱਢਿਆ ਗਿਆ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 509,
+    "ql": 39,
+    "difficulty": "Hard",
+    "sources": [
+      "ground"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "I. An extraction stage of 125% means 125% of the annual extractable resource remains unused.\nII. It also means the water table has fallen by 25 metres.\nWhich statements are correct?",
+      "options": [
+        "II only",
+        "Both I and II",
+        "I only",
+        "Neither I nor II"
+      ],
+      "explanation": "The ratio measures extraction against the extractable resource. At 125%, withdrawals exceed that amount by one quarter. It gives no depth in metres."
+    },
+    "hi": {
+      "stem": "I. 125% दोहन स्तर का अर्थ है कि सालाना निकालने योग्य पानी का 125% बचा है।\nII. इसका अर्थ यह भी है कि जलस्तर 25 मीटर गिरा है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "केवल II",
+        "I और II दोनों",
+        "केवल I",
+        "न I, न II"
+      ],
+      "explanation": "यह अनुपात निकाले गए पानी की तुलना निकालने योग्य मात्रा से करता है। 125% पर दोहन एक चौथाई अधिक है। इससे गहराई पता नहीं चलती।"
+    },
+    "pa": {
+      "stem": "I. 125% ਨਿਕਾਸ ਦਾ ਮਤਲਬ ਹੈ ਕਿ ਸਾਲਾਨਾ ਕੱਢਣਯੋਗ ਪਾਣੀ ਦਾ 125% ਬਚਿਆ ਹੈ।\nII. ਇਸ ਦਾ ਮਤਲਬ ਇਹ ਵੀ ਹੈ ਕਿ ਪਾਣੀ ਦਾ ਪੱਧਰ 25 ਮੀਟਰ ਡਿੱਗਿਆ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ II",
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ I",
+        "ਨਾ I ਤੇ ਨਾ II"
+      ],
+      "explanation": "ਇਹ ਦਰ ਕੱਢੇ ਪਾਣੀ ਦੀ ਤੁਲਨਾ ਕੱਢਣਯੋਗ ਮਾਤਰਾ ਨਾਲ ਕਰਦੀ ਹੈ। 125% ਉੱਤੇ ਇੱਕ ਚੌਥਾਈ ਵੱਧ ਪਾਣੀ ਕੱਢਿਆ ਗਿਆ। ਇਸ ਤੋਂ ਡੂੰਘਾਈ ਨਹੀਂ ਪਤਾ ਲੱਗਦੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 510,
+    "ql": 39,
+    "difficulty": "Medium",
+    "sources": [
+      "ground"
+    ],
+    "aliases": [
+      "508"
+    ],
+    "en": {
+      "stem": "In 2024 Punjab extracted 27.66 billion m³ of groundwater against an annual extractable resource of 17.63 billion m³. By how many billion m³ did extraction exceed this resource?",
+      "options": [
+        "27.66",
+        "45.29",
+        "10.03",
+        "17.63"
+      ],
+      "explanation": "Subtract the annual extractable amount from actual extraction. The excess was 27.66 − 17.63 = 10.03 billion m³."
+    },
+    "hi": {
+      "stem": "2024 में पंजाब में 17.63 अरब घन मीटर निकालने योग्य भूजल के मुकाबले 27.66 अरब घन मीटर निकाला गया। कितने अरब घन मीटर अधिक निकाला गया?",
+      "options": [
+        "27.66",
+        "45.29",
+        "10.03",
+        "17.63"
+      ],
+      "explanation": "वास्तविक दोहन में से निकालने योग्य मात्रा घटाएँ। अंतर 27.66 − 17.63 = 10.03 अरब घन मीटर है।"
+    },
+    "pa": {
+      "stem": "2024 ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ 17.63 ਅਰਬ ਘਣ ਮੀਟਰ ਕੱਢਣਯੋਗ ਭੂਜਲ ਦੇ ਮੁਕਾਬਲੇ 27.66 ਅਰਬ ਘਣ ਮੀਟਰ ਕੱਢਿਆ ਗਿਆ। ਕਿੰਨੇ ਅਰਬ ਘਣ ਮੀਟਰ ਵੱਧ ਕੱਢਿਆ ਗਿਆ?",
+      "options": [
+        "27.66",
+        "45.29",
+        "10.03",
+        "17.63"
+      ],
+      "explanation": "ਅਸਲ ਵਿੱਚ ਕੱਢੇ ਪਾਣੀ ਵਿੱਚੋਂ ਕੱਢਣਯੋਗ ਮਾਤਰਾ ਘਟਾਓ। ਫ਼ਰਕ 27.66 − 17.63 = 10.03 ਅਰਬ ਘਣ ਮੀਟਰ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 601,
+    "ql": 40,
+    "difficulty": "Easy",
+    "sources": [
+      "drip"
+    ],
+    "aliases": [
+      "032"
+    ],
+    "en": {
+      "stem": "An orchard near Abohar receives small doses of water through emitters beside each tree. Which method is in use?",
+      "options": [
+        "Furrow irrigation",
+        "Flood irrigation",
+        "Drip irrigation",
+        "Sprinkler irrigation"
+      ],
+      "explanation": "Drippers wet the root zone directly, leaving much of the space between trees dry."
+    },
+    "hi": {
+      "stem": "अबोहर के पास एक बाग में हर पेड़ के पास लगी छोटी टोंटी से थोड़ा-थोड़ा पानी दिया जाता है। यह कौन-सी विधि है?",
+      "options": [
+        "कूँड़ सिंचाई",
+        "बाढ़ सिंचाई",
+        "टपक सिंचाई",
+        "फव्वारा सिंचाई"
+      ],
+      "explanation": "ड्रिपर सीधे जड़ों के पास पानी देते हैं। पेड़ों के बीच की अधिकतर जगह सूखी रहती है।"
+    },
+    "pa": {
+      "stem": "ਅਬੋਹਰ ਨੇੜੇ ਇੱਕ ਬਾਗ਼ ਵਿੱਚ ਹਰ ਰੁੱਖ ਕੋਲ ਲੱਗੀ ਛੋਟੀ ਨਲੀ ਰਾਹੀਂ ਥੋੜ੍ਹਾ-ਥੋੜ੍ਹਾ ਪਾਣੀ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ। ਇਹ ਕਿਹੜਾ ਤਰੀਕਾ ਹੈ?",
+      "options": [
+        "ਖਾਲੀਆਂ ਰਾਹੀਂ ਸਿੰਜਾਈ",
+        "ਭਰਵੀਂ ਸਿੰਜਾਈ",
+        "ਤੁਪਕਾ ਸਿੰਜਾਈ",
+        "ਫੁਹਾਰਾ ਸਿੰਜਾਈ"
+      ],
+      "explanation": "ਤੁਪਕਾ ਸਿੰਜਾਈ ਵਿੱਚ ਪਾਣੀ ਸਿੱਧਾ ਜੜ੍ਹਾਂ ਕੋਲ ਪੈਂਦਾ ਹੈ। ਰੁੱਖਾਂ ਵਿਚਕਾਰਲੀ ਬਹੁਤੀ ਥਾਂ ਸੁੱਕੀ ਰਹਿੰਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 602,
+    "ql": 40,
+    "difficulty": "Easy",
+    "sources": [
+      "drip"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which irrigation method distributes pressurised water over a field like rainfall?",
+      "options": [
+        "Flood irrigation",
+        "Furrow irrigation",
+        "Drip irrigation",
+        "Sprinkler irrigation"
+      ],
+      "explanation": "Sprinkler nozzles break the water into droplets that fall over the crop."
+    },
+    "hi": {
+      "stem": "किस विधि में दबाव से पानी बारिश की तरह खेत में छिड़का जाता है?",
+      "options": [
+        "बाढ़ सिंचाई",
+        "कूँड़ सिंचाई",
+        "टपक सिंचाई",
+        "फव्वारा सिंचाई"
+      ],
+      "explanation": "फव्वारे की नोज़ल पानी को बूँदों में बाँटती है, जो फ़सल पर गिरती हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਸ ਵਿਧੀ ਵਿੱਚ ਦਬਾਅ ਨਾਲ ਪਾਣੀ ਮੀਂਹ ਵਾਂਗ ਖੇਤ ਵਿੱਚ ਛਿੜਕਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਭਰਵੀਂ ਸਿੰਜਾਈ",
+        "ਖਾਲੀਆਂ ਰਾਹੀਂ ਸਿੰਜਾਈ",
+        "ਤੁਪਕਾ ਸਿੰਜਾਈ",
+        "ਫੁਹਾਰਾ ਸਿੰਜਾਈ"
+      ],
+      "explanation": "ਫੁਹਾਰੇ ਦੀ ਨੋਜ਼ਲ ਪਾਣੀ ਨੂੰ ਬੂੰਦਾਂ ਵਿੱਚ ਵੰਡਦੀ ਹੈ ਜੋ ਫ਼ਸਲ ਉੱਤੇ ਪੈਂਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 603,
+    "ql": 40,
+    "difficulty": "Medium",
+    "sources": [
+      "er",
+      "erosion"
+    ],
+    "aliases": [
+      "034"
+    ],
+    "en": {
+      "stem": "On Kandi slopes, which measure slows runoff by placing earthen barriers across the slope?",
+      "options": [
+        "Contour bunding",
+        "Mulching",
+        "Laser land levelling",
+        "Shelter belts"
+      ],
+      "explanation": "Contour bunds run across the slope. They hold back runoff and give water time to soak in."
+    },
+    "hi": {
+      "stem": "कंडी की ढलानों पर समान ऊँचाई की रेखाओं पर मिट्टी की मेड़ें बनाकर बहाव धीमा करने का उपाय क्या है?",
+      "options": [
+        "समोच्च मेड़बंदी",
+        "पलवार बिछाना",
+        "लेज़र से खेत समतल करना",
+        "वायु अवरोधक वृक्ष-पट्टियाँ"
+      ],
+      "explanation": "समोच्च मेड़ें ढलान को आड़ा काटती हैं। वे बहाव रोककर पानी को मिट्टी में समाने का समय देती हैं।"
+    },
+    "pa": {
+      "stem": "ਕੰਢੀ ਦੀਆਂ ਢਲਾਣਾਂ ਉੱਤੇ ਇੱਕੋ ਉਚਾਈ ਵਾਲੀਆਂ ਲਾਈਨਾਂ ਨਾਲ ਮਿੱਟੀ ਦੀਆਂ ਰੋਕਾਂ ਬਣਾ ਕੇ ਵਹਾਅ ਕਿਵੇਂ ਘਟਾਇਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਬਰਾਬਰ ਉਚਾਈ ਉੱਤੇ ਵੱਟਾਂ ਬਣਾਉਣੀਆਂ",
+        "ਜ਼ਮੀਨ ਉੱਤੇ ਮਲਚ ਵਿਛਾਉਣਾ",
+        "ਲੇਜ਼ਰ ਨਾਲ ਜ਼ਮੀਨ ਪੱਧਰੀ ਕਰਨੀ",
+        "ਹਵਾ ਰੋਕਣ ਲਈ ਰੁੱਖਾਂ ਦੀਆਂ ਕਤਾਰਾਂ"
+      ],
+      "explanation": "ਵੱਟਾਂ ਢਲਾਣ ਦੇ ਆਰ-ਪਾਰ ਬਣਦੀਆਂ ਹਨ। ਇਹ ਵਹਾਅ ਰੋਕ ਕੇ ਪਾਣੀ ਨੂੰ ਮਿੱਟੀ ਵਿੱਚ ਸਮਾਉਣ ਦਾ ਸਮਾਂ ਦਿੰਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 604,
+    "ql": 40,
+    "difficulty": "Medium",
+    "sources": [
+      "rice",
+      "laser"
+    ],
+    "aliases": [
+      "035"
+    ],
+    "en": {
+      "stem": "Water collects in depressions while higher patches of a paddy field stay dry. Which operation directly corrects the uneven surface?",
+      "options": [
+        "Contour bunding",
+        "Laser land levelling",
+        "Mulching",
+        "Shelter belts"
+      ],
+      "explanation": "Laser guidance helps move soil from high spots to low ones so irrigation water spreads evenly."
+    },
+    "hi": {
+      "stem": "धान के खेत में गड्ढों में पानी भरता है पर ऊँचे हिस्से सूखे रहते हैं। कौन-सा काम सीधे यह असमानता दूर करेगा?",
+      "options": [
+        "समोच्च मेड़बंदी",
+        "लेज़र से खेत समतल करना",
+        "पलवार बिछाना",
+        "वायु अवरोधक वृक्ष-पट्टियाँ"
+      ],
+      "explanation": "लेज़र की मदद से ऊँची जगहों की मिट्टी नीचे डाली जाती है ताकि पानी बराबर फैले।"
+    },
+    "pa": {
+      "stem": "ਝੋਨੇ ਦੇ ਖੇਤ ਵਿੱਚ ਨੀਵੀਆਂ ਥਾਵਾਂ ’ਤੇ ਪਾਣੀ ਖੜ੍ਹਦਾ ਹੈ ਪਰ ਉੱਚੀਆਂ ਸੁੱਕੀਆਂ ਰਹਿੰਦੀਆਂ ਹਨ। ਇਹ ਫ਼ਰਕ ਸਿੱਧੇ ਤੌਰ ’ਤੇ ਕਿਵੇਂ ਦੂਰ ਹੋਵੇਗਾ?",
+      "options": [
+        "ਬਰਾਬਰ ਉਚਾਈ ਉੱਤੇ ਵੱਟਾਂ ਬਣਾਉਣੀਆਂ",
+        "ਲੇਜ਼ਰ ਨਾਲ ਜ਼ਮੀਨ ਪੱਧਰੀ ਕਰਨੀ",
+        "ਜ਼ਮੀਨ ਉੱਤੇ ਮਲਚ ਵਿਛਾਉਣਾ",
+        "ਹਵਾ ਰੋਕਣ ਲਈ ਰੁੱਖਾਂ ਦੀਆਂ ਕਤਾਰਾਂ"
+      ],
+      "explanation": "ਲੇਜ਼ਰ ਦੀ ਮਦਦ ਨਾਲ ਉੱਚੀਆਂ ਥਾਵਾਂ ਦੀ ਮਿੱਟੀ ਨੀਵੀਆਂ ਥਾਵਾਂ ’ਤੇ ਪਾਈ ਜਾਂਦੀ ਹੈ ਤਾਂ ਜੋ ਪਾਣੀ ਬਰਾਬਰ ਫੈਲੇ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 605,
+    "ql": 40,
+    "difficulty": "Easy",
+    "sources": [
+      "er"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which measure protects loose soil in south-western Punjab by reducing wind speed across fields?",
+      "options": [
+        "Contour bunding",
+        "Mulching",
+        "Shelter belts",
+        "Laser land levelling"
+      ],
+      "explanation": "Rows of trees slow the wind near the ground, reducing its ability to carry sand."
+    },
+    "hi": {
+      "stem": "दक्षिण-पश्चिम पंजाब में खेतों के आर-पार हवा की गति घटाकर ढीली मिट्टी को कौन-सा उपाय बचाता है?",
+      "options": [
+        "समोच्च मेड़बंदी",
+        "पलवार बिछाना",
+        "वायु अवरोधक वृक्ष-पट्टियाँ",
+        "लेज़र से खेत समतल करना"
+      ],
+      "explanation": "पेड़ों की कतारें ज़मीन के पास हवा धीमी करती हैं, जिससे कम रेत उड़ती है।"
+    },
+    "pa": {
+      "stem": "ਦੱਖਣ-ਪੱਛਮੀ ਪੰਜਾਬ ਵਿੱਚ ਖੇਤਾਂ ਵਿੱਚ ਹਵਾ ਦੀ ਰਫ਼ਤਾਰ ਘਟਾ ਕੇ ਭੁਰਭੁਰੀ ਮਿੱਟੀ ਨੂੰ ਕਿਹੜਾ ਉਪਾਅ ਬਚਾਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਬਰਾਬਰ ਉਚਾਈ ਉੱਤੇ ਵੱਟਾਂ ਬਣਾਉਣੀਆਂ",
+        "ਜ਼ਮੀਨ ਉੱਤੇ ਮਲਚ ਵਿਛਾਉਣਾ",
+        "ਹਵਾ ਰੋਕਣ ਲਈ ਰੁੱਖਾਂ ਦੀਆਂ ਕਤਾਰਾਂ",
+        "ਲੇਜ਼ਰ ਨਾਲ ਜ਼ਮੀਨ ਪੱਧਰੀ ਕਰਨੀ"
+      ],
+      "explanation": "ਰੁੱਖਾਂ ਦੀਆਂ ਕਤਾਰਾਂ ਜ਼ਮੀਨ ਨੇੜੇ ਹਵਾ ਹੌਲੀ ਕਰਦੀਆਂ ਹਨ ਤੇ ਰੇਤ ਘੱਟ ਉੱਡਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 606,
+    "ql": 40,
+    "difficulty": "Medium",
+    "sources": [
+      "rice"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which instrument helps a Punjab farmer schedule irrigation by measuring soil water tension?",
+      "options": [
+        "Tensiometer",
+        "Anemometer",
+        "Rain gauge",
+        "Hygrometer"
+      ],
+      "explanation": "A tensiometer measures how tightly the soil holds water. As soil dries, the tension increases."
+    },
+    "hi": {
+      "stem": "मिट्टी में जल तनाव मापकर किसान को सिंचाई का समय तय करने में कौन-सा यंत्र मदद करता है?",
+      "options": [
+        "टेंशियोमीटर",
+        "पवनवेगमापी",
+        "वर्षामापी",
+        "आर्द्रतामापी"
+      ],
+      "explanation": "टेंशियोमीटर बताता है कि मिट्टी पानी को कितनी मजबूती से पकड़े है। मिट्टी सूखने पर तनाव बढ़ता है।"
+    },
+    "pa": {
+      "stem": "ਮਿੱਟੀ ਵਿੱਚ ਪਾਣੀ ਦੀ ਖਿੱਚ ਮਾਪ ਕੇ ਕਿਸਾਨ ਨੂੰ ਸਿੰਜਾਈ ਦਾ ਸਮਾਂ ਤੈਅ ਕਰਨ ਵਿੱਚ ਕਿਹੜਾ ਯੰਤਰ ਮਦਦ ਕਰਦਾ ਹੈ?",
+      "options": [
+        "ਟੈਂਸ਼ੀਓਮੀਟਰ",
+        "ਹਵਾ ਦੀ ਰਫ਼ਤਾਰ ਮਾਪਣ ਵਾਲਾ ਯੰਤਰ",
+        "ਮੀਂਹ ਮਾਪਣ ਵਾਲਾ ਯੰਤਰ",
+        "ਹਵਾ ਦੀ ਨਮੀ ਮਾਪਣ ਵਾਲਾ ਯੰਤਰ"
+      ],
+      "explanation": "ਟੈਂਸ਼ੀਓਮੀਟਰ ਦੱਸਦਾ ਹੈ ਕਿ ਮਿੱਟੀ ਪਾਣੀ ਨੂੰ ਕਿੰਨੀ ਮਜ਼ਬੂਤੀ ਨਾਲ ਫੜੀ ਬੈਠੀ ਹੈ। ਮਿੱਟੀ ਸੁੱਕਣ ਨਾਲ ਖਿੱਚ ਵਧਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 607,
+    "ql": 40,
+    "difficulty": "Medium",
+    "sources": [
+      "real"
+    ],
+    "aliases": [
+      "033"
+    ],
+    "en": {
+      "stem": "Which structure lets filtered rooftop runoff soak into permeable ground to replenish groundwater?",
+      "options": [
+        "Lined storage tank",
+        "Surface drain",
+        "Canal lining",
+        "Recharge pit"
+      ],
+      "explanation": "A recharge pit directs rainwater into permeable layers. A lined tank stores it above an impermeable base."
+    },
+    "hi": {
+      "stem": "छत से आए छने हुए पानी को पारगम्य ज़मीन में सोखकर भूजल बढ़ाने के लिए कौन-सी संरचना उपयोगी है?",
+      "options": [
+        "पक्का भंडारण टैंक",
+        "सतही नाला",
+        "नहर पक्की करना",
+        "पुनर्भरण गड्ढा"
+      ],
+      "explanation": "पुनर्भरण गड्ढा पानी को पारगम्य परतों तक पहुँचाता है। पक्का टैंक पानी को रिसने से रोकता है।"
+    },
+    "pa": {
+      "stem": "ਛੱਤ ਤੋਂ ਆਇਆ ਛਾਣਿਆ ਪਾਣੀ ਜ਼ਮੀਨ ਵਿੱਚ ਸਮਾ ਕੇ ਧਰਤੀ ਹੇਠਲਾ ਪਾਣੀ ਵਧਾਉਣ ਲਈ ਕਿਹੜਾ ਢਾਂਚਾ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਪੱਕਾ ਭੰਡਾਰਨ ਟੈਂਕ",
+        "ਨਿਕਾਸੀ ਨਾਲਾ",
+        "ਨਹਿਰ ਪੱਕੀ ਕਰਨੀ",
+        "ਪਾਣੀ ਰੀਚਾਰਜ ਕਰਨ ਵਾਲਾ ਟੋਆ"
+      ],
+      "explanation": "ਰੀਚਾਰਜ ਟੋਆ ਪਾਣੀ ਨੂੰ ਸੋਖਣ ਵਾਲੀਆਂ ਤਹਿਆਂ ਤੱਕ ਪਹੁੰਚਾਉਂਦਾ ਹੈ। ਪੱਕਾ ਟੈਂਕ ਪਾਣੀ ਨੂੰ ਰਿਸਣ ਤੋਂ ਰੋਕਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 608,
+    "ql": 40,
+    "difficulty": "Hard",
+    "sources": [
+      "green"
+    ],
+    "aliases": [
+      "041"
+    ],
+    "en": {
+      "stem": "Which nutrient does dhaincha add through biological fixation when grown as a green manure before paddy?",
+      "options": [
+        "Calcium",
+        "Nitrogen",
+        "Potassium",
+        "Magnesium"
+      ],
+      "explanation": "Bacteria in dhaincha root nodules fix atmospheric nitrogen. The crop releases it as it decomposes in the soil."
+    },
+    "hi": {
+      "stem": "धान से पहले हरी खाद के लिए उगाया गया ढैंचा जैविक स्थिरीकरण से कौन-सा पोषक तत्त्व जोड़ता है?",
+      "options": [
+        "कैल्शियम",
+        "नाइट्रोजन",
+        "पोटैशियम",
+        "मैग्नीशियम"
+      ],
+      "explanation": "ढैंचे की जड़ों की गाँठों के जीवाणु हवा की नाइट्रोजन बाँधते हैं। मिट्टी में पौधा गलने पर यह उपलब्ध होती है।"
+    },
+    "pa": {
+      "stem": "ਝੋਨੇ ਤੋਂ ਪਹਿਲਾਂ ਹਰੀ ਖਾਦ ਲਈ ਬੀਜਿਆ ਢੈਂਚਾ ਜੈਵਿਕ ਕਿਰਿਆ ਨਾਲ ਹਵਾ ਵਿੱਚੋਂ ਕਿਹੜਾ ਪੌਸ਼ਟਿਕ ਤੱਤ ਮਿੱਟੀ ਵਿੱਚ ਜੋੜਦਾ ਹੈ?",
+      "options": [
+        "ਕੈਲਸ਼ੀਅਮ",
+        "ਨਾਈਟ੍ਰੋਜਨ",
+        "ਪੋਟਾਸ਼ੀਅਮ",
+        "ਮੈਗਨੀਸ਼ੀਅਮ"
+      ],
+      "explanation": "ਢੈਂਚੇ ਦੀਆਂ ਜੜ੍ਹਾਂ ਦੀਆਂ ਗੰਢਾਂ ਦੇ ਜੀਵਾਣੂ ਹਵਾ ਦੀ ਨਾਈਟ੍ਰੋਜਨ ਬੰਨ੍ਹਦੇ ਹਨ। ਬੂਟਾ ਮਿੱਟੀ ਵਿੱਚ ਗਲਣ ’ਤੇ ਇਹ ਮਿਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 609,
+    "ql": 40,
+    "difficulty": "Medium",
+    "sources": [
+      "practice",
+      "rice"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "What is the practice of leaving a protective layer of paddy straw on the soil surface called?",
+      "options": [
+        "Mulching",
+        "Contour bunding",
+        "Shelter belts",
+        "Laser land levelling"
+      ],
+      "explanation": "Straw mulch shades the soil and reduces evaporation. The residue stays on top rather than being ploughed in."
+    },
+    "hi": {
+      "stem": "मिट्टी पर धान की पराली की सुरक्षात्मक परत बिछाने को क्या कहते हैं?",
+      "options": [
+        "पलवार बिछाना",
+        "समोच्च मेड़बंदी",
+        "वायु अवरोधक वृक्ष-पट्टियाँ",
+        "लेज़र से खेत समतल करना"
+      ],
+      "explanation": "पराली की परत मिट्टी को छाया देती है और पानी कम उड़ता है। अवशेष ऊपर ही रहते हैं।"
+    },
+    "pa": {
+      "stem": "ਮਿੱਟੀ ਦੀ ਸਤ੍ਹਾ ਉੱਤੇ ਝੋਨੇ ਦੀ ਪਰਾਲੀ ਦੀ ਸੁਰੱਖਿਆ ਪਰਤ ਵਿਛਾਉਣ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਜ਼ਮੀਨ ਉੱਤੇ ਮਲਚ ਵਿਛਾਉਣਾ",
+        "ਬਰਾਬਰ ਉਚਾਈ ਉੱਤੇ ਵੱਟਾਂ ਬਣਾਉਣੀਆਂ",
+        "ਹਵਾ ਰੋਕਣ ਲਈ ਰੁੱਖਾਂ ਦੀਆਂ ਕਤਾਰਾਂ",
+        "ਲੇਜ਼ਰ ਨਾਲ ਜ਼ਮੀਨ ਪੱਧਰੀ ਕਰਨੀ"
+      ],
+      "explanation": "ਪਰਾਲੀ ਦੀ ਤਹਿ ਮਿੱਟੀ ਨੂੰ ਛਾਂ ਦਿੰਦੀ ਹੈ ਤੇ ਪਾਣੀ ਘੱਟ ਭਾਫ਼ ਬਣਦਾ ਹੈ। ਪਰਾਲੀ ਉੱਪਰ ਹੀ ਰਹਿੰਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 610,
+    "ql": 40,
+    "difficulty": "Hard",
+    "sources": [
+      "real",
+      "drain"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "I. Every waterlogged field in Punjab needs more artificial recharge.\nII. Drainage may be a priority where groundwater is already near the surface.\nWhich statements are correct?",
+      "options": [
+        "Neither I nor II",
+        "II only",
+        "Both I and II",
+        "I only"
+      ],
+      "explanation": "Adding more water can worsen saturation. Recharge is better suited to permeable areas with available underground storage."
+    },
+    "hi": {
+      "stem": "I. पंजाब के हर जलभराव वाले खेत में और कृत्रिम पुनर्भरण चाहिए।\nII. जहाँ भूजल सतह के पास है वहाँ निकासी प्राथमिकता हो सकती है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "न I, न II",
+        "केवल II",
+        "I और II दोनों",
+        "केवल I"
+      ],
+      "explanation": "अधिक पानी से जलभराव बढ़ सकता है। पुनर्भरण वहाँ उपयुक्त है जहाँ पानी रिस सके और नीचे खाली जगह हो।"
+    },
+    "pa": {
+      "stem": "I. ਪੰਜਾਬ ਦੇ ਹਰ ਸੇਮ ਵਾਲੇ ਖੇਤ ਵਿੱਚ ਹੋਰ ਪਾਣੀ ਰੀਚਾਰਜ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ।\nII. ਜਿੱਥੇ ਪਾਣੀ ਦਾ ਪੱਧਰ ਪਹਿਲਾਂ ਹੀ ਉੱਚਾ ਹੈ ਉੱਥੇ ਨਿਕਾਸੀ ਪਹਿਲ ਹੋ ਸਕਦੀ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਨਾ I ਤੇ ਨਾ II",
+        "ਸਿਰਫ਼ II",
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ I"
+      ],
+      "explanation": "ਹੋਰ ਪਾਣੀ ਪਾਉਣ ਨਾਲ ਸੇਮ ਵਧ ਸਕਦੀ ਹੈ। ਰੀਚਾਰਜ ਉੱਥੇ ਢੁਕਵਾਂ ਹੈ ਜਿੱਥੇ ਪਾਣੀ ਰਿਸ ਸਕੇ ਤੇ ਹੇਠਾਂ ਖਾਲੀ ਥਾਂ ਹੋਵੇ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 611,
+    "ql": 40,
+    "difficulty": "Hard",
+    "sources": [
+      "rice",
+      "met"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each instrument used in agricultural weather monitoring with its measurement.\nA. Tensiometer\nB. Anemometer\nC. Hygrometer\nD. Rain gauge\n\n1. Rainfall depth\n2. Wind speed\n3. Humidity of air\n4. Soil water tension",
+      "options": [
+        "A–2  B–3  C–1  D–4",
+        "A–1  B–3  C–2  D–4",
+        "A–4  B–2  C–3  D–1",
+        "A–3  B–1  C–4  D–2"
+      ],
+      "explanation": "The correct matches are Tensiometer — Soil water tension, Anemometer — Wind speed, Hygrometer — Humidity of air, Rain gauge — Rainfall depth."
+    },
+    "hi": {
+      "stem": "खेती और मौसम से जुड़े हर यंत्र को उसके माप से मिलाइए।\nA. टेंशियोमीटर\nB. पवनवेगमापी\nC. आर्द्रतामापी\nD. वर्षामापी\n\n1. वर्षा की मात्रा\n2. हवा की गति\n3. वायु की आर्द्रता\n4. मृदा जल तनाव",
+      "options": [
+        "A–2  B–3  C–1  D–4",
+        "A–1  B–3  C–2  D–4",
+        "A–4  B–2  C–3  D–1",
+        "A–3  B–1  C–4  D–2"
+      ],
+      "explanation": "सही जोड़ियाँ हैं टेंशियोमीटर — मृदा जल तनाव, पवनवेगमापी — हवा की गति, आर्द्रतामापी — वायु की आर्द्रता, वर्षामापी — वर्षा की मात्रा।"
+    },
+    "pa": {
+      "stem": "ਖੇਤੀ ਤੇ ਮੌਸਮ ਨਾਲ ਸਬੰਧਤ ਹਰੇਕ ਯੰਤਰ ਨੂੰ ਉਸ ਦੇ ਮਾਪ ਨਾਲ ਮਿਲਾਓ।\nA. ਟੈਂਸ਼ੀਓਮੀਟਰ\nB. ਹਵਾ ਦੀ ਰਫ਼ਤਾਰ ਮਾਪਣ ਵਾਲਾ ਯੰਤਰ\nC. ਹਵਾ ਦੀ ਨਮੀ ਮਾਪਣ ਵਾਲਾ ਯੰਤਰ\nD. ਮੀਂਹ ਮਾਪਣ ਵਾਲਾ ਯੰਤਰ\n\n1. ਮੀਂਹ ਦੀ ਮਾਤਰਾ\n2. ਹਵਾ ਦੀ ਰਫ਼ਤਾਰ\n3. ਹਵਾ ਦੀ ਨਮੀ\n4. ਮਿੱਟੀ ਵਿੱਚ ਪਾਣੀ ਦੀ ਖਿੱਚ",
+      "options": [
+        "A–2  B–3  C–1  D–4",
+        "A–1  B–3  C–2  D–4",
+        "A–4  B–2  C–3  D–1",
+        "A–3  B–1  C–4  D–2"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਟੈਂਸ਼ੀਓਮੀਟਰ — ਮਿੱਟੀ ਵਿੱਚ ਪਾਣੀ ਦੀ ਖਿੱਚ, ਹਵਾ ਦੀ ਰਫ਼ਤਾਰ ਮਾਪਣ ਵਾਲਾ ਯੰਤਰ — ਹਵਾ ਦੀ ਰਫ਼ਤਾਰ, ਹਵਾ ਦੀ ਨਮੀ ਮਾਪਣ ਵਾਲਾ ਯੰਤਰ — ਹਵਾ ਦੀ ਨਮੀ, ਮੀਂਹ ਮਾਪਣ ਵਾਲਾ ਯੰਤਰ — ਮੀਂਹ ਦੀ ਮਾਤਰਾ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 701,
+    "ql": 41,
+    "difficulty": "Easy",
+    "sources": [
+      "bar2"
+    ],
+    "aliases": [
+      "036"
+    ],
+    "en": {
+      "stem": "Which term in Punjab’s land records describes farmland dependent on rainfall alone?",
+      "options": [
+        "Chahi",
+        "Nehri",
+        "Bet",
+        "Barani"
+      ],
+      "explanation": "Barani cultivation depends on rain. Chahi land is watered by wells and Nehri land by canals."
+    },
+    "hi": {
+      "stem": "पंजाब के भू-अभिलेखों में केवल वर्षा पर निर्भर खेत को क्या कहते हैं?",
+      "options": [
+        "चाही",
+        "नहरी",
+        "बेट",
+        "बारानी"
+      ],
+      "explanation": "बारानी खेती वर्षा पर निर्भर है। चाही ज़मीन में कुएँ और नहरी ज़मीन में नहर से सिंचाई होती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਮਾਲ ਰਿਕਾਰਡ ਵਿੱਚ ਸਿਰਫ਼ ਮੀਂਹ ਆਸਰੇ ਵਾਹੀ ਵਾਲੀ ਜ਼ਮੀਨ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਚਾਹੀ",
+        "ਨਹਿਰੀ",
+        "ਬੇਟ",
+        "ਬਰਾਨੀ"
+      ],
+      "explanation": "ਬਰਾਨੀ ਖੇਤੀ ਮੀਂਹ ਆਸਰੇ ਹੁੰਦੀ ਹੈ। ਚਾਹੀ ਜ਼ਮੀਨ ਨੂੰ ਖੂਹ ਤੋਂ ਤੇ ਨਹਿਰੀ ਜ਼ਮੀਨ ਨੂੰ ਨਹਿਰ ਤੋਂ ਪਾਣੀ ਮਿਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 702,
+    "ql": 41,
+    "difficulty": "Medium",
+    "sources": [
+      "pot"
+    ],
+    "aliases": [
+      "012"
+    ],
+    "en": {
+      "stem": "In which Punjab district did GSI take up potash exploration in the Rajpura–Rajawali and Gidranwali–Azimgarh blocks in 2025–26?",
+      "options": [
+        "Mansa",
+        "Fazilka",
+        "Sri Muktsar Sahib",
+        "Bathinda"
+      ],
+      "explanation": "Both exploration blocks lie in Fazilka. The work concerns locating mineral deposits, a stage before commercial mining."
+    },
+    "hi": {
+      "stem": "भारतीय भूवैज्ञानिक सर्वेक्षण ने 2025–26 में राजपुरा–राजावाली और गिदड़ांवाली–अज़ीमगढ़ क्षेत्रों में पोटाश की खोज पंजाब के किस ज़िले में शुरू की?",
+      "options": [
+        "मानसा",
+        "फ़ाज़िल्का",
+        "श्री मुक्तसर साहिब",
+        "बठिंडा"
+      ],
+      "explanation": "दोनों क्षेत्र फ़ाज़िल्का में हैं। इस चरण में खनिज भंडार की खोज होती है, व्यावसायिक खनन बाद की प्रक्रिया है।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤੀ ਭੂ-ਵਿਗਿਆਨ ਸਰਵੇਖਣ ਨੇ 2025–26 ਵਿੱਚ ਰਾਜਪੁਰਾ–ਰਾਜਾਵਾਲੀ ਤੇ ਗਿੱਦੜਾਂਵਾਲੀ–ਅਜ਼ੀਮਗੜ੍ਹ ਇਲਾਕਿਆਂ ਵਿੱਚ ਪੋਟਾਸ਼ ਦੀ ਖੋਜ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸ਼ੁਰੂ ਕੀਤੀ?",
+      "options": [
+        "ਮਾਨਸਾ",
+        "ਫ਼ਾਜ਼ਿਲਕਾ",
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+        "ਬਠਿੰਡਾ"
+      ],
+      "explanation": "ਦੋਵੇਂ ਇਲਾਕੇ ਫ਼ਾਜ਼ਿਲਕਾ ਵਿੱਚ ਹਨ। ਇਸ ਪੜਾਅ ਵਿੱਚ ਖਣਿਜ ਭੰਡਾਰ ਲੱਭੇ ਜਾਂਦੇ ਹਨ। ਵਪਾਰਕ ਖੁਦਾਈ ਬਾਅਦ ਦੀ ਕਾਰਵਾਈ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 703,
+    "ql": 41,
+    "difficulty": "Medium",
+    "sources": [
+      "aq"
+    ],
+    "aliases": [
+      "040"
+    ],
+    "en": {
+      "stem": "Which constituent did the CGWB map using a 0.03 mg/L comparison level in its 2023 Punjab groundwater data for parts of Malwa?",
+      "options": [
+        "Arsenic",
+        "Fluoride",
+        "Uranium",
+        "Nitrate"
+      ],
+      "explanation": "The uranium map shows samples above this level in parts of Malwa. Sample results vary within a district."
+    },
+    "hi": {
+      "stem": "मालवा के कुछ हिस्सों के 2023 के भूजल आँकड़ों में केंद्रीय भूजल बोर्ड ने किस घटक के मानचित्र में 0.03 मिलीग्राम प्रति लीटर का स्तर लिया?",
+      "options": [
+        "आर्सेनिक",
+        "फ़्लोराइड",
+        "यूरेनियम",
+        "नाइट्रेट"
+      ],
+      "explanation": "यूरेनियम के मानचित्र में मालवा के कुछ नमूने इस स्तर से ऊपर हैं। एक ही ज़िले में भी नतीजे अलग हो सकते हैं।"
+    },
+    "pa": {
+      "stem": "ਮਾਲਵੇ ਦੇ ਕੁਝ ਹਿੱਸਿਆਂ ਦੇ 2023 ਦੇ ਭੂਜਲ ਅੰਕੜਿਆਂ ਵਿੱਚ ਕੇਂਦਰੀ ਭੂਜਲ ਬੋਰਡ ਨੇ ਕਿਹੜੇ ਤੱਤ ਦੇ ਨਕਸ਼ੇ ਲਈ 0.03 ਮਿਲੀਗ੍ਰਾਮ ਪ੍ਰਤੀ ਲੀਟਰ ਦਾ ਪੱਧਰ ਵਰਤਿਆ?",
+      "options": [
+        "ਆਰਸੈਨਿਕ",
+        "ਫਲੋਰਾਈਡ",
+        "ਯੂਰੇਨੀਅਮ",
+        "ਨਾਈਟ੍ਰੇਟ"
+      ],
+      "explanation": "ਯੂਰੇਨੀਅਮ ਦੇ ਨਕਸ਼ੇ ਵਿੱਚ ਮਾਲਵੇ ਦੇ ਕੁਝ ਨਮੂਨੇ ਇਸ ਪੱਧਰ ਤੋਂ ਉੱਪਰ ਹਨ। ਇੱਕੋ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਵੀ ਨਤੀਜੇ ਵੱਖਰੇ ਹੋ ਸਕਦੇ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 704,
+    "ql": 41,
+    "difficulty": "Easy",
+    "sources": [
+      "practice"
+    ],
+    "aliases": [
+      "042"
+    ],
+    "en": {
+      "stem": "Which residue is left in large quantities in Punjab during the short October–November interval before wheat sowing?",
+      "options": [
+        "Paddy straw",
+        "Cotton stalks",
+        "Mustard stalks",
+        "Wheat stubble"
+      ],
+      "explanation": "Paddy harvest precedes wheat sowing in the rice–wheat rotation. Its straw can be retained as mulch instead of being burnt."
+    },
+    "hi": {
+      "stem": "पंजाब में अक्तूबर-नवंबर में गेहूँ की बुवाई से ठीक पहले कौन-सा फ़सल अवशेष बड़ी मात्रा में बचता है?",
+      "options": [
+        "धान की पराली",
+        "कपास की डंठलें",
+        "सरसों के डंठल",
+        "गेहूँ की नरवाई"
+      ],
+      "explanation": "धान-गेहूँ चक्र में धान की कटाई के बाद गेहूँ बोया जाता है। धान की पराली को जलाए बिना खेत पर बिछाया जा सकता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਅਕਤੂਬਰ-ਨਵੰਬਰ ਵਿੱਚ ਕਣਕ ਦੀ ਬਿਜਾਈ ਤੋਂ ਠੀਕ ਪਹਿਲਾਂ ਕਿਹੜੀ ਫ਼ਸਲ ਦੀ ਰਹਿੰਦ-ਖੂੰਹਦ ਵੱਡੀ ਮਾਤਰਾ ਵਿੱਚ ਬਚਦੀ ਹੈ?",
+      "options": [
+        "ਝੋਨੇ ਦੀ ਪਰਾਲੀ",
+        "ਨਰਮੇ ਦੀਆਂ ਛਟੀਆਂ",
+        "ਸਰ੍ਹੋਂ ਦੇ ਡੰਡਲ",
+        "ਕਣਕ ਦਾ ਨਾੜ"
+      ],
+      "explanation": "ਝੋਨੇ ਦੀ ਵਾਢੀ ਮਗਰੋਂ ਕਣਕ ਬੀਜੀ ਜਾਂਦੀ ਹੈ। ਪਰਾਲੀ ਸਾੜਨ ਦੀ ਥਾਂ ਖੇਤ ਉੱਤੇ ਵਿਛਾਈ ਜਾ ਸਕਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 705,
+    "ql": 41,
+    "difficulty": "Medium",
+    "sources": [
+      "land"
+    ],
+    "aliases": [
+      "031"
+    ],
+    "en": {
+      "stem": "In which year was the Punjab Land Preservation Act addressing erosion enacted?",
+      "options": [
+        "2009",
+        "1887",
+        "1966",
+        "1900"
+      ],
+      "explanation": "The 1900 Act covers the displacement of soil and other material by wind or water."
+    },
+    "hi": {
+      "stem": "कटाव की रोकथाम से संबंधित पंजाब भूमि संरक्षण अधिनियम किस वर्ष बना?",
+      "options": [
+        "2009",
+        "1887",
+        "1966",
+        "1900"
+      ],
+      "explanation": "1900 के अधिनियम में हवा या पानी से मिट्टी और अन्य पदार्थों का हटना कटाव में शामिल है।"
+    },
+    "pa": {
+      "stem": "ਮਿੱਟੀ ਦਾ ਕਟਾਅ ਰੋਕਣ ਨਾਲ ਸਬੰਧਤ ਪੰਜਾਬ ਭੂਮੀ ਸੁਰੱਖਿਆ ਕਾਨੂੰਨ ਕਿਹੜੇ ਸਾਲ ਬਣਿਆ?",
+      "options": [
+        "2009",
+        "1887",
+        "1966",
+        "1900"
+      ],
+      "explanation": "1900 ਦੇ ਕਾਨੂੰਨ ਅਨੁਸਾਰ ਹਵਾ ਜਾਂ ਪਾਣੀ ਨਾਲ ਮਿੱਟੀ ਤੇ ਹੋਰ ਪਦਾਰਥਾਂ ਦਾ ਹਟਣਾ ਕਟਾਅ ਵਿੱਚ ਸ਼ਾਮਲ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 706,
+    "ql": 41,
+    "difficulty": "Medium",
+    "sources": [
+      "law"
+    ],
+    "aliases": [
+      "018"
+    ],
+    "en": {
+      "stem": "For which crop does Section 3 of Punjab’s 2009 subsoil water law regulate nursery sowing and transplanting dates?",
+      "options": [
+        "Paddy",
+        "Cotton",
+        "Wheat",
+        "Pearl millet"
+      ],
+      "explanation": "The section covers paddy. Nursery sowing and transplanting are separate operations with separate timing provisions."
+    },
+    "hi": {
+      "stem": "पंजाब के 2009 के भूजल संरक्षण कानून की धारा 3 किस फ़सल की पौध की बुवाई और रोपाई की तारीखें नियंत्रित करती है?",
+      "options": [
+        "धान",
+        "कपास",
+        "गेहूँ",
+        "बाजरा"
+      ],
+      "explanation": "धारा धान पर लागू होती है। पौध बोने और खेत में रोपने के लिए अलग-अलग समय के प्रावधान हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ 2009 ਦੇ ਭੂਜਲ ਬਚਾਅ ਕਾਨੂੰਨ ਦੀ ਧਾਰਾ 3 ਕਿਹੜੀ ਫ਼ਸਲ ਦੀ ਪਨੀਰੀ ਬੀਜਣ ਤੇ ਲਾਉਣ ਦੀਆਂ ਤਾਰੀਖ਼ਾਂ ਤੈਅ ਕਰਦੀ ਹੈ?",
+      "options": [
+        "ਝੋਨਾ",
+        "ਨਰਮਾ",
+        "ਕਣਕ",
+        "ਬਾਜਰਾ"
+      ],
+      "explanation": "ਇਹ ਧਾਰਾ ਝੋਨੇ ਬਾਰੇ ਹੈ। ਪਨੀਰੀ ਬੀਜਣ ਤੇ ਖੇਤ ਵਿੱਚ ਲਾਉਣ ਦੇ ਸਮੇਂ ਲਈ ਵੱਖਰੇ ਪ੍ਰਬੰਧ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 707,
+    "ql": 41,
+    "difficulty": "Hard",
+    "sources": [
+      "law"
+    ],
+    "aliases": [
+      "706"
+    ],
+    "en": {
+      "stem": "Which section of the Punjab Preservation of Subsoil Water Act, 2009 allows exceptions for waterlogged areas declared by the state?",
+      "options": [
+        "10",
+        "3",
+        "8",
+        "5"
+      ],
+      "explanation": "Section 3(3)(c) covers areas declared waterlogged by state notification. The declaration is the key qualification."
+    },
+    "hi": {
+      "stem": "पंजाब के 2009 के भूजल संरक्षण अधिनियम की किस धारा में राज्य द्वारा घोषित जलभराव वाले क्षेत्रों के लिए छूट का प्रावधान है?",
+      "options": [
+        "10",
+        "3",
+        "8",
+        "5"
+      ],
+      "explanation": "धारा 3(3)(ग) में राज्य की अधिसूचना से घोषित जलभराव वाले क्षेत्र आते हैं। सरकारी घोषणा आवश्यक है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ 2009 ਦੇ ਭੂਜਲ ਬਚਾਅ ਕਾਨੂੰਨ ਦੀ ਕਿਹੜੀ ਧਾਰਾ ਵਿੱਚ ਸੂਬੇ ਵੱਲੋਂ ਐਲਾਨੇ ਸੇਮ ਵਾਲੇ ਇਲਾਕਿਆਂ ਲਈ ਛੋਟ ਹੈ?",
+      "options": [
+        "10",
+        "3",
+        "8",
+        "5"
+      ],
+      "explanation": "ਧਾਰਾ 3(3)(c) ਹੇਠ ਸੂਬੇ ਦੇ ਨੋਟੀਫਿਕੇਸ਼ਨ ਰਾਹੀਂ ਐਲਾਨੇ ਸੇਮ ਵਾਲੇ ਇਲਾਕੇ ਆਉਂਦੇ ਹਨ। ਸਰਕਾਰੀ ਐਲਾਨ ਜ਼ਰੂਰੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 708,
+    "ql": 41,
+    "difficulty": "Hard",
+    "sources": [
+      "ground",
+      "drain"
+    ],
+    "aliases": [
+      "030"
+    ],
+    "en": {
+      "stem": "I. Punjab’s statewide groundwater extraction can exceed the annual extractable resource.\nII. Some south-western tracts can still have a rising water table.\nWhich statements are correct?",
+      "options": [
+        "II only",
+        "I only",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "explanation": "Both can occur together. A state total masks local differences in pumping, seepage and drainage."
+    },
+    "hi": {
+      "stem": "I. पंजाब में कुल भूजल दोहन सालाना निकालने योग्य मात्रा से ऊपर हो सकता है।\nII. फिर भी कुछ दक्षिण-पश्चिमी क्षेत्रों में जलस्तर बढ़ सकता है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "केवल II",
+        "केवल I",
+        "I और II दोनों",
+        "न I, न II"
+      ],
+      "explanation": "दोनों एक साथ संभव हैं। राज्य के कुल आँकड़े में स्थानीय निकासी, रिसाव और पानी निकालने के अंतर छिप जाते हैं।"
+    },
+    "pa": {
+      "stem": "I. ਪੰਜਾਬ ਵਿੱਚ ਸਾਲਾਨਾ ਕੱਢਣਯੋਗ ਮਾਤਰਾ ਨਾਲੋਂ ਵੱਧ ਭੂਜਲ ਕੱਢਿਆ ਜਾ ਸਕਦਾ ਹੈ।\nII. ਫਿਰ ਵੀ ਕੁਝ ਦੱਖਣ-ਪੱਛਮੀ ਇਲਾਕਿਆਂ ਵਿੱਚ ਪਾਣੀ ਦਾ ਪੱਧਰ ਚੜ੍ਹ ਸਕਦਾ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ II",
+        "ਸਿਰਫ਼ I",
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਨਾ I ਤੇ ਨਾ II"
+      ],
+      "explanation": "ਦੋਵੇਂ ਗੱਲਾਂ ਇਕੱਠੀਆਂ ਹੋ ਸਕਦੀਆਂ ਹਨ। ਸੂਬੇ ਦੇ ਕੁੱਲ ਅੰਕੜੇ ਤੋਂ ਸਥਾਨਕ ਨਿਕਾਸੀ, ਰਿਸਾਅ ਤੇ ਪਾਣੀ ਕੱਢਣ ਦੇ ਫ਼ਰਕ ਨਹੀਂ ਦਿਸਦੇ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 709,
+    "ql": 41,
+    "difficulty": "Hard",
+    "sources": [
+      "sod",
+      "er",
+      "rice",
+      "practice"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each field problem with a suitable remedy.\nA. Soil sodicity\nB. Wind erosion\nC. Uneven field surface\nD. Moisture loss from bare soil\n\n1. Shelter belts\n2. Laser land levelling\n3. Gypsum\n4. Mulching",
+      "options": [
+        "A–4  B–2  C–1  D–3",
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–4  C–3  D–1",
+        "A–3  B–1  C–2  D–4"
+      ],
+      "explanation": "The correct matches are Soil sodicity — Gypsum, Wind erosion — Shelter belts, Uneven field surface — Laser land levelling, Moisture loss from bare soil — Mulching."
+    },
+    "hi": {
+      "stem": "खेत की हर समस्या को उसके उपयुक्त उपाय से मिलाइए।\nA. मिट्टी में सोडियम की अधिकता\nB. हवा से कटाव\nC. असमतल खेत\nD. खुली मिट्टी से नमी की हानि\n\n1. वायु अवरोधक वृक्ष-पट्टियाँ\n2. लेज़र से खेत समतल करना\n3. जिप्सम\n4. पलवार बिछाना",
+      "options": [
+        "A–4  B–2  C–1  D–3",
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–4  C–3  D–1",
+        "A–3  B–1  C–2  D–4"
+      ],
+      "explanation": "सही जोड़ियाँ हैं मिट्टी में सोडियम की अधिकता — जिप्सम, हवा से कटाव — वायु अवरोधक वृक्ष-पट्टियाँ, असमतल खेत — लेज़र से खेत समतल करना, खुली मिट्टी से नमी की हानि — पलवार बिछाना।"
+    },
+    "pa": {
+      "stem": "ਖੇਤ ਦੀ ਹਰੇਕ ਸਮੱਸਿਆ ਨੂੰ ਉਸ ਦੇ ਢੁਕਵੇਂ ਉਪਾਅ ਨਾਲ ਮਿਲਾਓ।\nA. ਮਿੱਟੀ ਵਿੱਚ ਵੱਧ ਸੋਡੀਅਮ\nB. ਹਵਾ ਨਾਲ ਕਟਾਅ\nC. ਉੱਚਾ-ਨੀਵਾਂ ਖੇਤ\nD. ਨੰਗੀ ਮਿੱਟੀ ਦੀ ਨਮੀ ਘਟਣਾ\n\n1. ਹਵਾ ਰੋਕਣ ਲਈ ਰੁੱਖਾਂ ਦੀਆਂ ਕਤਾਰਾਂ\n2. ਲੇਜ਼ਰ ਨਾਲ ਜ਼ਮੀਨ ਪੱਧਰੀ ਕਰਨੀ\n3. ਜਿਪਸਮ\n4. ਜ਼ਮੀਨ ਉੱਤੇ ਮਲਚ ਵਿਛਾਉਣਾ",
+      "options": [
+        "A–4  B–2  C–1  D–3",
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–4  C–3  D–1",
+        "A–3  B–1  C–2  D–4"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਮਿੱਟੀ ਵਿੱਚ ਵੱਧ ਸੋਡੀਅਮ — ਜਿਪਸਮ, ਹਵਾ ਨਾਲ ਕਟਾਅ — ਹਵਾ ਰੋਕਣ ਲਈ ਰੁੱਖਾਂ ਦੀਆਂ ਕਤਾਰਾਂ, ਉੱਚਾ-ਨੀਵਾਂ ਖੇਤ — ਲੇਜ਼ਰ ਨਾਲ ਜ਼ਮੀਨ ਪੱਧਰੀ ਕਰਨੀ, ਨੰਗੀ ਮਿੱਟੀ ਦੀ ਨਮੀ ਘਟਣਾ — ਜ਼ਮੀਨ ਉੱਤੇ ਮਲਚ ਵਿਛਾਉਣਾ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 710,
+    "ql": 41,
+    "difficulty": "Hard",
+    "sources": [
+      "land",
+      "law",
+      "aq",
+      "pot"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the Punjab laws, survey data and exploration work with their years.\nA. Erosion control law\nB. Paddy timing law\nC. Uranium sampling year in the 2024 report\nD. Fazilka G4 potash projects at Rajpura–Rajawali\n\n1. 2025–26\n2. 2023\n3. 1900\n4. 2009",
+      "options": [
+        "A–3  B–4  C–2  D–1",
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4",
+        "A–4  B–2  C–1  D–3"
+      ],
+      "explanation": "The correct matches are Erosion control law — 1900, Paddy timing law — 2009, Uranium sampling year in the 2024 report — 2023, Fazilka G4 potash projects at Rajpura–Rajawali — 2025–26."
+    },
+    "hi": {
+      "stem": "पंजाब के कानूनों, सर्वेक्षण के आँकड़ों और खनिज खोज को उनके वर्षों से मिलाइए।\nA. कटाव नियंत्रण कानून\nB. धान की रोपाई के समय का कानून\nC. 2024 की रिपोर्ट में यूरेनियम के नमूनों का वर्ष\nD. राजपुरा–राजावाली में पोटाश की जी4 खोज\n\n1. 2025–26\n2. 2023\n3. 1900\n4. 2009",
+      "options": [
+        "A–3  B–4  C–2  D–1",
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4",
+        "A–4  B–2  C–1  D–3"
+      ],
+      "explanation": "सही जोड़ियाँ हैं कटाव नियंत्रण कानून — 1900, धान की रोपाई के समय का कानून — 2009, 2024 की रिपोर्ट में यूरेनियम के नमूनों का वर्ष — 2023, राजपुरा–राजावाली में पोटाश की जी4 खोज — 2025–26।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਾਨੂੰਨਾਂ, ਸਰਵੇਖਣ ਦੇ ਅੰਕੜਿਆਂ ਤੇ ਖਣਿਜ ਖੋਜ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਸਾਲਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਕਟਾਅ ਰੋਕਣ ਦਾ ਕਾਨੂੰਨ\nB. ਝੋਨਾ ਲਾਉਣ ਦੇ ਸਮੇਂ ਦਾ ਕਾਨੂੰਨ\nC. 2024 ਦੀ ਰਿਪੋਰਟ ਵਿੱਚ ਯੂਰੇਨੀਅਮ ਦੇ ਨਮੂਨਿਆਂ ਦਾ ਸਾਲ\nD. ਰਾਜਪੁਰਾ–ਰਾਜਾਵਾਲੀ ਵਿੱਚ ਪੋਟਾਸ਼ ਦੀ ਜੀ4 ਖੋਜ\n\n1. 2025–26\n2. 2023\n3. 1900\n4. 2009",
+      "options": [
+        "A–3  B–4  C–2  D–1",
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4",
+        "A–4  B–2  C–1  D–3"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਕਟਾਅ ਰੋਕਣ ਦਾ ਕਾਨੂੰਨ — 1900, ਝੋਨਾ ਲਾਉਣ ਦੇ ਸਮੇਂ ਦਾ ਕਾਨੂੰਨ — 2009, 2024 ਦੀ ਰਿਪੋਰਟ ਵਿੱਚ ਯੂਰੇਨੀਅਮ ਦੇ ਨਮੂਨਿਆਂ ਦਾ ਸਾਲ — 2023, ਰਾਜਪੁਰਾ–ਰਾਜਾਵਾਲੀ ਵਿੱਚ ਪੋਟਾਸ਼ ਦੀ ਜੀ4 ਖੋਜ — 2025–26।"
+    },
+    "correctIndex": 0
+  }
+]
