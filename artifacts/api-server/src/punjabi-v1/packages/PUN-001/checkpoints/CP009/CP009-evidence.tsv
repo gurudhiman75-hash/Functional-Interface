@@ -1,0 +1,605 @@
+ID	target	answer	task	source	donor or example	review
+SYN-R001	ਉੱਤਮ	ਸ਼੍ਰੇਸ਼ਠ	S	D	SYN-001	inherited / external check open
+SYN-R001	ਉੱਤਮ	ਵਧੀਆ	S	P51	SYN-001	sense checked
+SYN-R001	ਉੱਤਮ	ਆਲਾ	S	D	SYN-001	inherited / external check open
+SYN-R001	ਉੱਤਮ	ਚੰਗਾ	S	P51	SYN-001	sense checked
+SYN-R002	ਆਜ਼ਾਦੀ	ਸੁਤੰਤਰਤਾ	S	extra91 L54	SYN-002	secondary match / review pending
+SYN-R002	ਆਜ਼ਾਦੀ	ਮੁਕਤੀ	S	extra91 L54	SYN-002	secondary match / review pending
+SYN-R002	ਆਜ਼ਾਦੀ	ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ	S	D	SYN-002	inherited / external check open
+SYN-R003	ਨਿਰਮਲ	ਪਵਿੱਤਰ	S	D	SYN-003	inherited / external check open
+SYN-R003	ਨਿਰਮਲ	ਸਾਫ਼	S	P53	SYN-003	sense checked
+SYN-R003	ਨਿਰਮਲ	ਸੁਥਰਾ	S	extra90 L133	SYN-003	secondary match / review pending
+SYN-R003	ਨਿਰਮਲ	ਸਵੱਛ	S	D	SYN-003	inherited / external check open
+SYN-R004	ਬਹਾਦਰ	ਸੂਰਬੀਰ	S	more911 L76	SYN-004	secondary match / review pending
+SYN-R004	ਬਹਾਦਰ	ਦਲੇਰ	S	P53	SYN-004	sense checked
+SYN-R004	ਬਹਾਦਰ	ਨਿਡਰ	S	D	SYN-004	inherited / external check open
+SYN-R005	ਹੰਕਾਰ	ਘਮੰਡ	S	D	SYN-005	inherited / external check open
+SYN-R005	ਹੰਕਾਰ	ਆਕੜ	S	D	SYN-005	inherited / external check open
+SYN-R005	ਹੰਕਾਰ	ਗ਼ਰੂਰ	S	D	SYN-005	inherited / external check open
+SYN-R006	ਅਮੀਰ	ਦੌਲਤਮੰਦ	S	P52	SYN-006	sense checked
+SYN-R006	ਅਮੀਰ	ਧਨਾਢ	S	P52	SYN-006	sense checked
+SYN-R006	ਅਮੀਰ	ਮਾਲਦਾਰ	S	D	SYN-006	inherited / external check open
+SYN-R006	ਅਮੀਰ	ਸੰਪੰਨ	S	D	SYN-006	inherited / external check open
+SYN-R007	ਦੋਸਤ	ਮਿੱਤਰ	S	P53	SYN-007	sense checked
+SYN-R007	ਦੋਸਤ	ਸੱਜਣ	S	D	SYN-007	inherited / external check open
+SYN-R007	ਦੋਸਤ	ਬੇਲੀ	S	D	SYN-007	inherited / external check open
+SYN-R007	ਦੋਸਤ	ਯਾਰ	S	extra90 L163	SYN-007	secondary match / review pending
+SYN-R008	ਧਰਤੀ	ਜ਼ਮੀਨ	S	extra90 L121	SYN-008,SYN-054,SYN-087	secondary match / review pending
+SYN-R008	ਧਰਤੀ	ਭੂਮੀ	S	extra90 L121	SYN-008,SYN-054,SYN-087	secondary match / review pending
+SYN-R008	ਧਰਤੀ	ਪ੍ਰਿਥਵੀ	S	extra90 L121	SYN-008,SYN-054,SYN-087	secondary match / review pending
+SYN-R008	ਧਰਤੀ	ਵਸੁੰਧਰਾ	S	D	SYN-008,SYN-054,SYN-087	inherited / external check open
+SYN-R008	ਧਰਤੀ	ਧਰਾ	S	extra911 L196	SYN-008,SYN-054,SYN-087	secondary match / review pending
+SYN-R009	ਕਿਰਪਾ	ਮਿਹਰ	S	D	SYN-009,SYN-047,SYN-078	inherited / external check open
+SYN-R009	ਕਿਰਪਾ	ਦਇਆ	S	D	SYN-009,SYN-047,SYN-078	inherited / external check open
+SYN-R009	ਕਿਰਪਾ	ਬਖ਼ਸ਼ਿਸ਼	S	D	SYN-009,SYN-047,SYN-078	inherited / external check open
+SYN-R009	ਕਿਰਪਾ	ਰਹਿਮਤ	S	D	SYN-009,SYN-047,SYN-078	inherited / external check open
+SYN-R010	ਚਾਨਣ	ਰੌਸ਼ਨੀ	S	P53	SYN-010,SYN-041,SYN-095	sense checked
+SYN-R010	ਚਾਨਣ	ਪ੍ਰਕਾਸ਼	S	P53	SYN-010,SYN-041,SYN-095	sense checked
+SYN-R010	ਚਾਨਣ	ਉਜਾਲਾ	S	P53	SYN-010,SYN-041,SYN-095	sense checked
+SYN-R010	ਚਾਨਣ	ਜੋਤ	S	D	SYN-010,SYN-041,SYN-095	inherited / external check open
+SYN-R010	ਚਾਨਣ	ਨੂਰ	S	extra911 L206	SYN-010,SYN-041,SYN-095	secondary match / review pending
+SYN-R011	ਜੰਗ	ਯੁੱਧ	S	extra911 L907	SYN-011	secondary match / review pending
+SYN-R011	ਜੰਗ	ਲੜਾਈ	S	more942 L72	SYN-011	secondary match / review pending
+SYN-R011	ਜੰਗ	ਰਣ	S	D	SYN-011	inherited / external check open
+SYN-R011	ਜੰਗ	ਸੰਗਰਾਮ	S	more942 L72	SYN-011	secondary match / review pending
+SYN-R012	ਪਾਣੀ	ਜਲ	S	PA	SYN-012,SYN-051,SYN-086	sense checked
+SYN-R012	ਪਾਣੀ	ਨੀਰ	S	extra911 L197	SYN-012,SYN-051,SYN-086	secondary match / review pending
+SYN-R012	ਪਾਣੀ	ਆਬ	S	PA	SYN-012,SYN-051,SYN-086	sense checked
+SYN-R012	ਪਾਣੀ	ਉਦਕ	S	UD	SYN-012,SYN-051,SYN-086	sense checked
+SYN-R012	ਪਾਣੀ	ਸਲਿਲ	S	D	SYN-012,SYN-051,SYN-086	inherited / external check open
+SYN-R013	ਅਸਮਾਨ	ਆਕਾਸ਼	S	D	SYN-013,SYN-055,SYN-076	inherited / external check open
+SYN-R013	ਅਸਮਾਨ	ਗਗਨ	S	extra911 L195	SYN-013,SYN-055,SYN-076	secondary match / review pending
+SYN-R013	ਅਸਮਾਨ	ਅੰਬਰ	S	extra911 L195	SYN-013,SYN-055,SYN-076	secondary match / review pending
+SYN-R013	ਅਸਮਾਨ	ਫ਼ਲਕ	S	extra911 L195	SYN-013,SYN-055,SYN-076	secondary match / review pending
+SYN-R014	ਅਧਿਆਪਕ	ਉਸਤਾਦ	S	P51	SYN-014	sense checked
+SYN-R014	ਅਧਿਆਪਕ	ਗੁਰੂ	S	extra911 L368	SYN-014	secondary match / review pending
+SYN-R014	ਅਧਿਆਪਕ	ਸਿੱਖਿਅਕ	S	extra911 L368	SYN-014	secondary match / review pending
+SYN-R014	ਅਧਿਆਪਕ	ਮਾਸਟਰ	S	D	SYN-014	inherited / external check open
+SYN-R015	ਇਮਾਨਦਾਰ	ਨੇਕਚਲਣ	S	D	SYN-015	inherited / external check open
+SYN-R015	ਇਮਾਨਦਾਰ	ਸੱਚਾ	S	D	SYN-015	inherited / external check open
+SYN-R015	ਇਮਾਨਦਾਰ	ਦਿਆਨਤਦਾਰ	S	D	SYN-015	inherited / external check open
+SYN-R016	ਉੱਦਮ	ਉਪਰਾਲਾ	S	P51	SYN-016	sense checked
+SYN-R016	ਉੱਦਮ	ਯਤਨ	S	D	SYN-016	inherited / external check open
+SYN-R016	ਉੱਦਮ	ਕੋਸ਼ਿਸ਼	S	P51	SYN-016	sense checked
+SYN-R016	ਉੱਦਮ	ਮੁਸ਼ੱਕਤ	S	D	SYN-016	inherited / external check open
+SYN-R017	ਕ੍ਰੋਧ	ਗੁੱਸਾ	S	P53	SYN-017,SYN-118	sense checked
+SYN-R017	ਕ੍ਰੋਧ	ਰੋਹ	S	extra911 L833	SYN-017,SYN-118	secondary match / review pending
+SYN-R017	ਕ੍ਰੋਧ	ਤੈਸ਼	S	D	SYN-017,SYN-118	inherited / external check open
+SYN-R017	ਕ੍ਰੋਧ	ਨਾਰਾਜ਼ਗੀ	S	D	SYN-017,SYN-118	inherited / external check open
+SYN-R017	ਕ੍ਰੋਧ	ਕਰੋਪੀ	S	GU	SYN-017,SYN-118	sense checked
+SYN-R018	ਘਰ	ਮਕਾਨ	S	extra911 L208	SYN-018,SYN-105	secondary match / review pending
+SYN-R018	ਘਰ	ਗ੍ਰਿਹ	S	GR	SYN-018,SYN-105	sense checked
+SYN-R018	ਘਰ	ਨਿਵਾਸ	S	extra911 L208	SYN-018,SYN-105	secondary match / review pending
+SYN-R018	ਘਰ	ਆਵਾਸ	S	D	SYN-018,SYN-105	inherited / external check open
+SYN-R018	ਘਰ	ਡੇਰਾ	S	D	SYN-018,SYN-105	inherited / external check open
+SYN-R019	ਜੰਗਲ	ਬਨ	S	D	SYN-019,SYN-088	inherited / external check open
+SYN-R019	ਜੰਗਲ	ਕਾਨਨ	S	D	SYN-019,SYN-088	inherited / external check open
+SYN-R019	ਜੰਗਲ	ਅਰੰਨ	S	D	SYN-019,SYN-088	inherited / external check open
+SYN-R019	ਜੰਗਲ	ਬਣ	S	extra911 L788	SYN-019,SYN-088	secondary match / review pending
+SYN-R019	ਜੰਗਲ	ਅਰਣਯ	S	D	SYN-019,SYN-088	inherited / external check open
+SYN-R020	ਤਲਵਾਰ	ਕਿਰਪਾਨ	S	extra911 L885	SYN-020	secondary match / review pending
+SYN-R020	ਤਲਵਾਰ	ਖੜਗ	S	D	SYN-020	inherited / external check open
+SYN-R020	ਤਲਵਾਰ	ਸ਼ਮਸ਼ੀਰ	S	extra911 L885	SYN-020	secondary match / review pending
+SYN-R020	ਤਲਵਾਰ	ਤੇਗ਼	S	extra911 L885	SYN-020	secondary match / review pending
+SYN-R021	ਨਦੀ	ਦਰਿਆ	S	extra911 L201	SYN-021	secondary match / review pending
+SYN-R021	ਨਦੀ	ਸਰਿਤਾ	S	extra911 L201	SYN-021	secondary match / review pending
+SYN-R021	ਨਦੀ	ਤਰੰਗਿਣੀ	S	D	SYN-021	inherited / external check open
+SYN-R022	ਪੰਛੀ	ਪਰਿੰਦਾ	S	extra911 L899	SYN-022,SYN-091	secondary match / review pending
+SYN-R022	ਪੰਛੀ	ਪੰਖੇਰੂ	S	D	SYN-022,SYN-091	inherited / external check open
+SYN-R022	ਪੰਛੀ	ਖ਼ਗ	S	D	SYN-022,SYN-091	inherited / external check open
+SYN-R022	ਪੰਛੀ	ਵਿਹੰਗ	S	D	SYN-022,SYN-091	inherited / external check open
+SYN-R023	ਫੁੱਲ	ਪੁਸ਼ਪ	S	P53	SYN-023,SYN-092	sense checked
+SYN-R023	ਫੁੱਲ	ਸੁਮਨ	S	P53	SYN-023,SYN-092	sense checked
+SYN-R023	ਫੁੱਲ	ਕੁਸੁਮ	S	D	SYN-023,SYN-092	inherited / external check open
+SYN-R023	ਫੁੱਲ	ਗੁਲ	S	extra911 L202	SYN-023,SYN-092	secondary match / review pending
+SYN-R024	ਰਾਤ	ਰੈਣ	S	extra911 L205	SYN-024,SYN-104	secondary match / review pending
+SYN-R024	ਰਾਤ	ਨਿਸ਼ਾ	S	extra911 L205	SYN-024,SYN-104	secondary match / review pending
+SYN-R024	ਰਾਤ	ਸ਼ਬ	S	D	SYN-024,SYN-104	inherited / external check open
+SYN-R025	ਸੂਰਜ	ਦਿਨਕਰ	S	extra911 L194	SYN-025,SYN-048,SYN-082	secondary match / review pending
+SYN-R025	ਸੂਰਜ	ਭਾਨੂ	S	extra911 L194	SYN-025,SYN-048,SYN-082	secondary match / review pending
+SYN-R025	ਸੂਰਜ	ਆਦਿੱਤ	S	extra911 L194	SYN-025,SYN-048,SYN-082	secondary match / review pending
+SYN-R025	ਸੂਰਜ	ਆਫ਼ਤਾਬ	S	D	SYN-025,SYN-048,SYN-082	inherited / external check open
+SYN-R025	ਸੂਰਜ	ਰਵੀ	S	extra911 L194	SYN-025,SYN-048,SYN-082	secondary match / review pending
+SYN-R025	ਸੂਰਜ	ਸੂਰਯ	S	D	SYN-025,SYN-048,SYN-082	inherited / external check open
+SYN-R025	ਸੂਰਜ	ਆਦਿਤ	S	D	SYN-025,SYN-048,SYN-082	inherited / external check open
+SYN-R026	ਚੰਦਰਮਾ	ਚੰਨ	S	D	SYN-026,SYN-049	inherited / external check open
+SYN-R026	ਚੰਦਰਮਾ	ਸ਼ਸ਼ੀ	S	D	SYN-026,SYN-049	inherited / external check open
+SYN-R026	ਚੰਦਰਮਾ	ਮਹਿਤਾਬ	S	D	SYN-026,SYN-049	inherited / external check open
+SYN-R026	ਚੰਦਰਮਾ	ਰਾਕੇਸ਼	S	D	SYN-026,SYN-049	inherited / external check open
+SYN-R027	ਸੁੰਦਰ	ਮਨਮੋਹਕ	S	D	SYN-027,SYN-057,SYN-106	inherited / external check open
+SYN-R027	ਸੁੰਦਰ	ਸੋਹਣਾ	S	P53	SYN-027,SYN-057,SYN-106	sense checked
+SYN-R027	ਸੁੰਦਰ	ਖ਼ੂਬਸੂਰਤ	S	D	SYN-027,SYN-057,SYN-106	inherited / external check open
+SYN-R027	ਸੁੰਦਰ	ਦਿਲਕਸ਼	S	D	SYN-027,SYN-057,SYN-106	inherited / external check open
+SYN-R027	ਸੁੰਦਰ	ਰਮਣੀਕ	S	D	SYN-027,SYN-057,SYN-106	inherited / external check open
+SYN-R027	ਸੁੰਦਰ	ਮਨੋਹਰ	S	D	SYN-027,SYN-057,SYN-106	inherited / external check open
+SYN-R028	ਖ਼ੁਸ਼ੀ	ਪ੍ਰਸੰਨਤਾ	S	extra91 L85	SYN-028	secondary match / review pending
+SYN-R028	ਖ਼ੁਸ਼ੀ	ਅਨੰਦ	S	extra911 L764	SYN-028	secondary match / review pending
+SYN-R028	ਖ਼ੁਸ਼ੀ	ਹੁਲਾਸ	S	D	SYN-028	inherited / external check open
+SYN-R028	ਖ਼ੁਸ਼ੀ	ਖੇੜਾ	S	D	SYN-028	inherited / external check open
+SYN-R029	ਅਕਲ	ਬੁੱਧੀ	S	P52	SYN-029,SYN-121	sense checked
+SYN-R029	ਅਕਲ	ਸਮਝ	S	P52	SYN-029,SYN-121	sense checked
+SYN-R029	ਅਕਲ	ਮੱਤ	S	P52	SYN-029,SYN-121	sense checked
+SYN-R029	ਅਕਲ	ਦਾਨਾਈ	S	D	SYN-029,SYN-121	inherited / external check open
+SYN-R030	ਕਾਇਰ	ਡਰਪੋਕ	S	D	SYN-030,SYN-040	inherited / external check open
+SYN-R030	ਕਾਇਰ	ਬੁਜ਼ਦਿਲ	S	D	SYN-030,SYN-040	inherited / external check open
+SYN-R030	ਕਾਇਰ	ਕਮਦਿਲ	S	D	SYN-030,SYN-040	inherited / external check open
+SYN-R031	ਅਨਾਦਰ	ਬੇਇੱਜ਼ਤੀ	S	D	SYN-031	inherited / external check open
+SYN-R031	ਅਨਾਦਰ	ਤੌਹੀਨ	S	D	SYN-031	inherited / external check open
+SYN-R031	ਅਨਾਦਰ	ਹੱਤਕ	S	D	SYN-031	inherited / external check open
+SYN-R031	ਅਨਾਦਰ	ਨਿਰਾਦਰ	S	D	SYN-031	inherited / external check open
+SYN-R032	ਗਿਆਨ	ਵਿੱਦਿਆ	S	extra911 L912	SYN-032	secondary match / review pending
+SYN-R032	ਗਿਆਨ	ਸੋਝੀ	S	D	SYN-032	inherited / external check open
+SYN-R032	ਗਿਆਨ	ਬੋਧ	S	D	SYN-032	inherited / external check open
+SYN-R032	ਗਿਆਨ	ਇਲਮ	S	D	SYN-032	inherited / external check open
+SYN-R033	ਵੈਰੀ	ਸ਼ਤਰੂ	S	extra90 L131	SYN-033	secondary match / review pending
+SYN-R033	ਵੈਰੀ	ਦੁਸ਼ਮਣ	S	P53	SYN-033	sense checked
+SYN-R033	ਵੈਰੀ	ਹਰੀਫ਼	S	D	SYN-033	inherited / external check open
+SYN-R033	ਵੈਰੀ	ਵਿਰੋਧੀ	S	extra90 L131	SYN-033	secondary match / review pending
+SYN-R034	ਸਬਰ	ਧੀਰਜ	S	P52	SYN-034	sense checked
+SYN-R034	ਸਬਰ	ਠਰੰਮਾ	S	extra90 L115	SYN-034	secondary match / review pending
+SYN-R035	ਪ੍ਰਸਿੱਧ	ਮਸ਼ਹੂਰ	S	D	SYN-035	inherited / external check open
+SYN-R035	ਪ੍ਰਸਿੱਧ	ਨਾਮੀ	S	D	SYN-035	inherited / external check open
+SYN-R035	ਪ੍ਰਸਿੱਧ	ਜਾਣਿਆ-ਪਛਾਣਿਆ	S	D	SYN-035	inherited / external check open
+SYN-R035	ਪ੍ਰਸਿੱਧ	ਮਕਬੂਲ	S	D	SYN-035	inherited / external check open
+SYN-R036	ਸੰਸਾਰ	ਜਗਤ	S	extra911 L925	SYN-036,SYN-094	secondary match / review pending
+SYN-R036	ਸੰਸਾਰ	ਦੁਨੀਆ	S	extra911 L925	SYN-036,SYN-094	secondary match / review pending
+SYN-R036	ਸੰਸਾਰ	ਜਹਾਨ	S	extra911 L925	SYN-036,SYN-094	secondary match / review pending
+SYN-R036	ਸੰਸਾਰ	ਆਲਮ	S	D	SYN-036,SYN-094	inherited / external check open
+SYN-R036	ਸੰਸਾਰ	ਲੋਕ	S	D	SYN-036,SYN-094	inherited / external check open
+SYN-R037	ਅੱਖ	ਨੇਤਰ	S	P52	SYN-037,SYN-077	sense checked
+SYN-R037	ਅੱਖ	ਲੋਚਨ	S	P52	SYN-037,SYN-077	sense checked
+SYN-R037	ਅੱਖ	ਦੀਦੇ	S	D	SYN-037,SYN-077	inherited / external check open
+SYN-R037	ਅੱਖ	ਨੈਣ	S	P52	SYN-037,SYN-077	sense checked
+SYN-R037	ਅੱਖ	ਚੱਖ	S	D	SYN-037,SYN-077	inherited / external check open
+SYN-R038	ਕੰਨਿਆ	ਕੁੜੀ	S	D	SYN-038	inherited / external check open
+SYN-R038	ਕੰਨਿਆ	ਬਾਲਕੀ	S	D	SYN-038	inherited / external check open
+SYN-R039	ਕਾਮਯਾਬੀ	ਸਫਲਤਾ	S	D	SYN-039	inherited / external check open
+SYN-R039	ਕਾਮਯਾਬੀ	ਕਾਮਰਾਨੀ	S	D	SYN-039	inherited / external check open
+SYN-R040	ਹਨੇਰਾ	ਅੰਧਕਾਰ	S	D	SYN-042,SYN-096	inherited / external check open
+SYN-R040	ਹਨੇਰਾ	ਕਾਲਖ	S	D	SYN-042,SYN-096	inherited / external check open
+SYN-R040	ਹਨੇਰਾ	ਤਿਮਰ	S	D	SYN-042,SYN-096	inherited / external check open
+SYN-R040	ਹਨੇਰਾ	ਧੁੰਦਲਕਾ	S	D	SYN-042,SYN-096	inherited / external check open
+SYN-R040	ਹਨੇਰਾ	ਤਮ	S	D	SYN-042,SYN-096	inherited / external check open
+SYN-R041	ਦੁਸ਼ਮਣ	ਵੈਰੀ	S	P53	SYN-043,SYN-079	sense checked
+SYN-R041	ਦੁਸ਼ਮਣ	ਸ਼ਤਰੂ	S	P53	SYN-043,SYN-079	sense checked
+SYN-R041	ਦੁਸ਼ਮਣ	ਮੁਖ਼ਾਲਿਫ਼	S	D	SYN-043,SYN-079	inherited / external check open
+SYN-R041	ਦੁਸ਼ਮਣ	ਵਿਰੋਧੀ	S	P53	SYN-043,SYN-079	sense checked
+SYN-R041	ਦੁਸ਼ਮਣ	ਦੋਖੀ	S	D	SYN-043,SYN-079	inherited / external check open
+SYN-R042	ਮਿੱਤਰ	ਦੋਸਤ	S	P53	SYN-044	sense checked
+SYN-R042	ਮਿੱਤਰ	ਸੱਜਣ	S	P53	SYN-044	sense checked
+SYN-R042	ਮਿੱਤਰ	ਯਾਰ	S	P53	SYN-044	sense checked
+SYN-R042	ਮਿੱਤਰ	ਬੇਲੀ	S	P53	SYN-044	sense checked
+SYN-R042	ਮਿੱਤਰ	ਸਾਥੀ	S	D	SYN-044	inherited / external check open
+SYN-R043	ਦੁੱਖ	ਕਲੇਸ਼	S	extra911 L845	SYN-045,SYN-132	secondary match / review pending
+SYN-R043	ਦੁੱਖ	ਪੀੜਾ	S	D	SYN-045,SYN-132	inherited / external check open
+SYN-R043	ਦੁੱਖ	ਦਰਦ	S	D	SYN-045,SYN-132	inherited / external check open
+SYN-R043	ਦੁੱਖ	ਸੰਤਾਪ	S	D	SYN-045,SYN-132	inherited / external check open
+SYN-R043	ਦੁੱਖ	ਕਸ਼ਟ	S	extra911 L845	SYN-045,SYN-132	secondary match / review pending
+SYN-R043	ਦੁੱਖ	ਪੀੜ	S	extra911 L845	SYN-045,SYN-132	secondary match / review pending
+SYN-R044	ਸੁੱਖ	ਆਨੰਦ	S	D	SYN-046,SYN-133	inherited / external check open
+SYN-R044	ਸੁੱਖ	ਚੈਨ	S	D	SYN-046,SYN-133	inherited / external check open
+SYN-R044	ਸੁੱਖ	ਆਰਾਮ	S	D	SYN-046,SYN-133	inherited / external check open
+SYN-R044	ਸੁੱਖ	ਪ੍ਰਸੰਨਤਾ	S	D	SYN-046,SYN-133	inherited / external check open
+SYN-R044	ਸੁੱਖ	ਸੁਖ-ਚੈਨ	S	D	SYN-046,SYN-133	inherited / external check open
+SYN-R045	ਬੱਦਲ	ਮੇਘ	S	extra911 L803	SYN-050	secondary match / review pending
+SYN-R045	ਬੱਦਲ	ਘਟਾ	S	extra911 L803	SYN-050	secondary match / review pending
+SYN-R045	ਬੱਦਲ	ਜਲਧਰ	S	D	SYN-050	inherited / external check open
+SYN-R045	ਬੱਦਲ	ਅਬਰ	S	extra911 L803	SYN-050	secondary match / review pending
+SYN-R046	ਅੱਗ	ਅਗਨੀ	S	extra911 L198	SYN-052,SYN-085	secondary match / review pending
+SYN-R046	ਅੱਗ	ਪਾਵਕ	S	extra911 L198	SYN-052,SYN-085	secondary match / review pending
+SYN-R046	ਅੱਗ	ਅਨਲ	S	D	SYN-052,SYN-085	inherited / external check open
+SYN-R046	ਅੱਗ	ਆਤਿਸ਼	S	extra911 L198	SYN-052,SYN-085	secondary match / review pending
+SYN-R046	ਅੱਗ	ਭਾਂਬੜ	S	D	SYN-052,SYN-085	inherited / external check open
+SYN-R047	ਹਵਾ	ਪੌਣ	S	P53	SYN-053,SYN-084	sense checked
+SYN-R047	ਹਵਾ	ਵਾਯੂ	S	P53	SYN-053,SYN-084	sense checked
+SYN-R047	ਹਵਾ	ਸਮੀਰ	S	P53	SYN-053,SYN-084	sense checked
+SYN-R048	ਕੁਦਰਤ	ਪ੍ਰਕਿਰਤੀ	S	D	SYN-056	inherited / external check open
+SYN-R049	ਕਰੂਪ	ਬਦਸੂਰਤ	S	D	SYN-058	inherited / external check open
+SYN-R049	ਕਰੂਪ	ਭੈੜਾ	S	D	SYN-058	inherited / external check open
+SYN-R049	ਕਰੂਪ	ਕੋਝਾ	S	extra911 L832	SYN-058	secondary match / review pending
+SYN-R049	ਕਰੂਪ	ਬੇਢੰਗਾ	S	D	SYN-058	inherited / external check open
+SYN-R050	ਸਿਆਣਾ	ਬੁੱਧੀਮਾਨ	S	extra911 L864	SYN-059	secondary match / review pending
+SYN-R050	ਸਿਆਣਾ	ਅਕਲਮੰਦ	S	extra911 L864	SYN-059	secondary match / review pending
+SYN-R050	ਸਿਆਣਾ	ਦਾਨਾ	S	extra911 L864	SYN-059	secondary match / review pending
+SYN-R050	ਸਿਆਣਾ	ਸੂਝਵਾਨ	S	D	SYN-059	inherited / external check open
+SYN-R051	ਮੂਰਖ	ਬੇਵਕੂਫ਼	S	extra911 L855	SYN-060,SYN-122	secondary match / review pending
+SYN-R051	ਮੂਰਖ	ਬੇਅਕਲ	S	MU	SYN-060,SYN-122	sense checked
+SYN-R051	ਮੂਰਖ	ਨਾਦਾਨ	S	D	SYN-060,SYN-122	inherited / external check open
+SYN-R051	ਮੂਰਖ	ਬੇਸਮਝ	S	D	SYN-060,SYN-122	inherited / external check open
+SYN-R051	ਮੂਰਖ	ਅਗਿਆਨੀ	S	extra911 L855	SYN-060,SYN-122	secondary match / review pending
+SYN-R051	ਮੂਰਖ	ਜੜ੍ਹ	S	D	SYN-060,SYN-122	inherited / external check open
+SYN-R051	ਮੂਰਖ	ਨਿਰਬੁੱਧੀ	S	D	SYN-060,SYN-122	inherited / external check open
+SYN-R052	ਸੱਚ	ਹੱਕ	S	D	SYN-061,SYN-114	inherited / external check open
+SYN-R052	ਸੱਚ	ਸਚਾਈ	S	extra911 L867	SYN-061,SYN-114	secondary match / review pending
+SYN-R052	ਸੱਚ	ਯਥਾਰਥ	S	extra911 L867	SYN-061,SYN-114	secondary match / review pending
+SYN-R052	ਸੱਚ	ਸੱਤਿਆ	S	D	SYN-061,SYN-114	inherited / external check open
+SYN-R052	ਸੱਚ	ਅਸਲੀਅਤ	S	D	SYN-061,SYN-114	inherited / external check open
+SYN-R052	ਸੱਚ	ਵਾਸਤਵਿਕਤਾ	S	D	SYN-061,SYN-114	inherited / external check open
+SYN-R053	ਝੂਠ	ਕੂੜ	S	extra911 L840	SYN-062,SYN-115	secondary match / review pending
+SYN-R053	ਝੂਠ	ਅਸੱਤ	S	D	SYN-062,SYN-115	inherited / external check open
+SYN-R053	ਝੂਠ	ਮਿਥਿਆ	S	extra911 L840	SYN-062,SYN-115	secondary match / review pending
+SYN-R053	ਝੂਠ	ਫ਼ਰੇਬ	S	D	SYN-062,SYN-115	inherited / external check open
+SYN-R054	ਦੌਲਤ	ਧਨ	S	extra911 L892	SYN-063,SYN-102	secondary match / review pending
+SYN-R054	ਦੌਲਤ	ਸੰਪਤੀ	S	D	SYN-063,SYN-102	inherited / external check open
+SYN-R054	ਦੌਲਤ	ਮਾਇਆ	S	D	SYN-063,SYN-102	inherited / external check open
+SYN-R054	ਦੌਲਤ	ਪੂੰਜੀ	S	D	SYN-063,SYN-102	inherited / external check open
+SYN-R055	ਗ਼ਰੀਬੀ	ਨਿਰਧਨਤਾ	S	extra90 L108	SYN-064	secondary match / review pending
+SYN-R055	ਗ਼ਰੀਬੀ	ਕੰਗਾਲੀ	S	extra90 L108	SYN-064	secondary match / review pending
+SYN-R055	ਗ਼ਰੀਬੀ	ਮੁਫਲਿਸੀ	S	D	SYN-064	inherited / external check open
+SYN-R055	ਗ਼ਰੀਬੀ	ਤੰਗੀ	S	D	SYN-064	inherited / external check open
+SYN-R056	ਵਿਰੋਧ	ਮੁਖ਼ਾਲਫ਼ਤ	S	VI	SYN-065	sense checked
+SYN-R056	ਵਿਰੋਧ	ਰੁਕਾਵਟ	S	VI	SYN-065	sense checked
+SYN-R057	ਸਮਰਥਨ	ਹਿਮਾਇਤ	S	D	SYN-066	inherited / external check open
+SYN-R057	ਸਮਰਥਨ	ਸਹਿਯੋਗ	S	D	SYN-066	inherited / external check open
+SYN-R057	ਸਮਰਥਨ	ਪੱਖ	S	D	SYN-066	inherited / external check open
+SYN-R057	ਸਮਰਥਨ	ਸਹਾਇਤਾ	S	P52	SYN-066	sense checked
+SYN-R058	ਸ਼ਾਂਤੀ	ਅਮਨ	S	P52	SYN-067	sense checked
+SYN-R058	ਸ਼ਾਂਤੀ	ਚੈਨ	S	extra911 L862	SYN-067	secondary match / review pending
+SYN-R058	ਸ਼ਾਂਤੀ	ਸਕੂਨ	S	extra911 L862	SYN-067	secondary match / review pending
+SYN-R059	ਯੁੱਧ	ਜੰਗ	S	extra911 L907	SYN-068	secondary match / review pending
+SYN-R059	ਯੁੱਧ	ਲੜਾਈ	S	extra911 L907	SYN-068	secondary match / review pending
+SYN-R059	ਯੁੱਧ	ਸੰਗਰਾਮ	S	extra911 L907	SYN-068	secondary match / review pending
+SYN-R060	ਜਿੱਤ	ਵਿਜੈ	S	D	SYN-069,SYN-112	inherited / external check open
+SYN-R060	ਜਿੱਤ	ਫ਼ਤਹਿ	S	extra911 L838	SYN-069,SYN-112	secondary match / review pending
+SYN-R060	ਜਿੱਤ	ਕਾਮਯਾਬੀ	S	extra911 L838	SYN-069,SYN-112	secondary match / review pending
+SYN-R060	ਜਿੱਤ	ਜੈ	S	extra911 L838	SYN-069,SYN-112	secondary match / review pending
+SYN-R060	ਜਿੱਤ	ਜ਼ਫ਼ਰ	S	D	SYN-069,SYN-112	inherited / external check open
+SYN-R061	ਹਾਰ	ਪਰਾਜੈ	S	D	SYN-070,SYN-113	inherited / external check open
+SYN-R061	ਹਾਰ	ਸ਼ਿਕਸਤ	S	D	SYN-070,SYN-113	inherited / external check open
+SYN-R061	ਹਾਰ	ਮਾਤ	S	D	SYN-070,SYN-113	inherited / external check open
+SYN-R061	ਹਾਰ	ਅਸਫਲਤਾ	S	D	SYN-070,SYN-113	inherited / external check open
+SYN-R061	ਹਾਰ	ਨਾਕਾਮੀ	S	D	SYN-070,SYN-113	inherited / external check open
+SYN-R062	ਪ੍ਰੇਮ	ਪਿਆਰ	S	extra911 L851	SYN-071	secondary match / review pending
+SYN-R062	ਪ੍ਰੇਮ	ਮੁਹੱਬਤ	S	extra911 L851	SYN-071	secondary match / review pending
+SYN-R062	ਪ੍ਰੇਮ	ਨੇਹੁੰ	S	D	SYN-071	inherited / external check open
+SYN-R062	ਪ੍ਰੇਮ	ਇਸ਼ਕ	S	extra911 L851	SYN-071	secondary match / review pending
+SYN-R063	ਘਿਰਣਾ	ਨਫ਼ਰਤ	S	D	SYN-072	inherited / external check open
+SYN-R063	ਘਿਰਣਾ	ਖ਼ਾਰ	S	D	SYN-072	inherited / external check open
+SYN-R064	ਸਰੀਰ	ਤਨ	S	P52	SYN-073	sense checked
+SYN-R064	ਸਰੀਰ	ਦੇਹ	S	P52	SYN-073	sense checked
+SYN-R064	ਸਰੀਰ	ਜੁੱਸਾ	S	P52	SYN-073	sense checked
+SYN-R064	ਸਰੀਰ	ਕਾਇਆ	S	P52	SYN-073	sense checked
+SYN-R065	ਰੂਹ	ਆਤਮਾ	S	extra911 L874	SYN-074	secondary match / review pending
+SYN-R065	ਰੂਹ	ਜਾਨ	S	D	SYN-074	inherited / external check open
+SYN-R065	ਰੂਹ	ਪ੍ਰਾਣ	S	D	SYN-074	inherited / external check open
+SYN-R065	ਰੂਹ	ਚੇਤਨਾ	S	D	SYN-074	inherited / external check open
+SYN-R066	ਮਹਿਮਾਨ	ਪ੍ਰਾਹੁਣਾ	S	extra911 L809	SYN-075	secondary match / review pending
+SYN-R066	ਮਹਿਮਾਨ	ਅਤਿਥੀ	S	extra911 L809	SYN-075	secondary match / review pending
+SYN-R067	ਕੋਮਲ	ਨਾਜ਼ੁਕ	S	D	SYN-080	inherited / external check open
+SYN-R067	ਕੋਮਲ	ਮੁਲਾਇਮ	S	D	SYN-080	inherited / external check open
+SYN-R067	ਕੋਮਲ	ਨਰਮ	S	more942 L65	SYN-080	secondary match / review pending
+SYN-R067	ਕੋਮਲ	ਸੁਕੁਮਾਰ	S	D	SYN-080	inherited / external check open
+SYN-R068	ਕਠੋਰ	ਕਰੜਾ	S	D	SYN-081	inherited / external check open
+SYN-R068	ਕਠੋਰ	ਸਖ਼ਤ	S	D	SYN-081	inherited / external check open
+SYN-R069	ਚੰਨ	ਚੰਦਰਮਾ	S	D	SYN-083	inherited / external check open
+SYN-R069	ਚੰਨ	ਸ਼ਸ਼ੀ	S	D	SYN-083	inherited / external check open
+SYN-R069	ਚੰਨ	ਮਹਿਤਾਬ	S	D	SYN-083	inherited / external check open
+SYN-R069	ਚੰਨ	ਰਾਕੇਸ਼	S	D	SYN-083	inherited / external check open
+SYN-R070	ਰਾਹ	ਮਾਰਗ	S	extra911 L209	SYN-089	secondary match / review pending
+SYN-R070	ਰਾਹ	ਰਸਤਾ	S	extra911 L209	SYN-089	secondary match / review pending
+SYN-R070	ਰਾਹ	ਪੰਧ	S	extra911 L209	SYN-089	secondary match / review pending
+SYN-R070	ਰਾਹ	ਪਥ	S	D	SYN-089	inherited / external check open
+SYN-R071	ਮੰਜ਼ਿਲ	ਮਕਸਦ	S	D	SYN-090	inherited / external check open
+SYN-R071	ਮੰਜ਼ਿਲ	ਟੀਚਾ	S	D	SYN-090	inherited / external check open
+SYN-R071	ਮੰਜ਼ਿਲ	ਨਿਸ਼ਾਨਾ	S	D	SYN-090	inherited / external check open
+SYN-R072	ਰੁੱਖ	ਦਰੱਖ਼ਤ	S	D	SYN-093	inherited / external check open
+SYN-R072	ਰੁੱਖ	ਬਿਰਖ	S	extra911 L815	SYN-093	secondary match / review pending
+SYN-R072	ਰੁੱਖ	ਪੇੜ	S	extra911 L815	SYN-093	secondary match / review pending
+SYN-R072	ਰੁੱਖ	ਤਰੂ	S	D	SYN-093	inherited / external check open
+SYN-R073	ਕੋਸ਼ਿਸ਼	ਜਤਨ	S	D	SYN-097	inherited / external check open
+SYN-R073	ਕੋਸ਼ਿਸ਼	ਉੱਦਮ	S	P51	SYN-097	sense checked
+SYN-R073	ਕੋਸ਼ਿਸ਼	ਪ੍ਰਯਤਨ	S	D	SYN-097	inherited / external check open
+SYN-R073	ਕੋਸ਼ਿਸ਼	ਉਪਰਾਲਾ	S	D	SYN-097	inherited / external check open
+SYN-R074	ਉਦਾਸ	ਗ਼ਮਗੀਨ	S	D	SYN-098	inherited / external check open
+SYN-R074	ਉਦਾਸ	ਨਿਰਾਸ਼	S	extra90 L33	SYN-098	secondary match / review pending
+SYN-R074	ਉਦਾਸ	ਮਾਯੂਸ	S	D	SYN-098	inherited / external check open
+SYN-R074	ਉਦਾਸ	ਦੁਖੀ	S	D	SYN-098	inherited / external check open
+SYN-R075	ਪ੍ਰਸੰਨ	ਖ਼ੁਸ਼	S	D	SYN-099	inherited / external check open
+SYN-R075	ਪ੍ਰਸੰਨ	ਆਨੰਦਿਤ	S	D	SYN-099	inherited / external check open
+SYN-R075	ਪ੍ਰਸੰਨ	ਬਾਗ਼ੋ-ਬਾਗ਼	S	D	SYN-099	inherited / external check open
+SYN-R075	ਪ੍ਰਸੰਨ	ਹਰਖਿਆ	S	D	SYN-099	inherited / external check open
+SYN-R076	ਆਗਿਆ	ਹੁਕਮ	S	D	SYN-100	inherited / external check open
+SYN-R076	ਆਗਿਆ	ਫ਼ਰਮਾਨ	S	D	SYN-100	inherited / external check open
+SYN-R076	ਆਗਿਆ	ਨਿਰਦੇਸ਼	S	D	SYN-100	inherited / external check open
+SYN-R077	ਇੱਛਾ	ਚਾਹ	S	more911 L62	SYN-101	secondary match / review pending
+SYN-R077	ਇੱਛਾ	ਕਾਮਨਾ	S	D	SYN-101	inherited / external check open
+SYN-R077	ਇੱਛਾ	ਤਮੰਨਾ	S	D	SYN-101	inherited / external check open
+SYN-R077	ਇੱਛਾ	ਖ਼ਾਹਿਸ਼	S	D	SYN-101	inherited / external check open
+SYN-R078	ਦਿਨ	ਦਿਵਸ	S	extra911 L791	SYN-103	secondary match / review pending
+SYN-R078	ਦਿਨ	ਰੋਜ਼	S	extra911 L791	SYN-103	secondary match / review pending
+SYN-R078	ਦਿਨ	ਵਾਰ	S	extra911 L791	SYN-103	secondary match / review pending
+SYN-R078	ਦਿਨ	ਦਿਹਾੜਾ	S	extra911 L791	SYN-103	secondary match / review pending
+SYN-R079	ਬਦਸੂਰਤ	ਕਰੂਪ	S	D	SYN-107	inherited / external check open
+SYN-R079	ਬਦਸੂਰਤ	ਭੈੜਾ	S	D	SYN-107	inherited / external check open
+SYN-R079	ਬਦਸੂਰਤ	ਬੇਡੌਲ	S	D	SYN-107	inherited / external check open
+SYN-R079	ਬਦਸੂਰਤ	ਕੋਝਾ	S	extra911 L832	SYN-107	secondary match / review pending
+SYN-R080	ਮਿੱਠਾ	ਮਧੁਰ	S	D	SYN-108	inherited / external check open
+SYN-R080	ਮਿੱਠਾ	ਸ਼ੀਰੀਂ	S	D	SYN-108	inherited / external check open
+SYN-R081	ਕੌੜਾ	ਤਲਖ਼	S	D	SYN-109	inherited / external check open
+SYN-R081	ਕੌੜਾ	ਕੜਵਾ	S	D	SYN-109	inherited / external check open
+SYN-R081	ਕੌੜਾ	ਕਸੈਲਾ	S	D	SYN-109	inherited / external check open
+SYN-R082	ਪੁਰਾਤਨ	ਪ੍ਰਾਚੀਨ	S	D	SYN-110	inherited / external check open
+SYN-R082	ਪੁਰਾਤਨ	ਪੁਰਾਣਾ	S	D	SYN-110	inherited / external check open
+SYN-R082	ਪੁਰਾਤਨ	ਕਦੀਮੀ	S	D	SYN-110	inherited / external check open
+SYN-R082	ਪੁਰਾਤਨ	ਪੁਰਾਤਨਕਾਲੀਨ	S	D	SYN-110	inherited / external check open
+SYN-R083	ਨਵੀਨ	ਆਧੁਨਿਕ	S	D	SYN-111	inherited / external check open
+SYN-R083	ਨਵੀਨ	ਨਵਾਂ	S	D	SYN-111	inherited / external check open
+SYN-R083	ਨਵੀਨ	ਅਜੋਕਾ	S	D	SYN-111	inherited / external check open
+SYN-R083	ਨਵੀਨ	ਤਾਜ਼ਾ	S	D	SYN-111	inherited / external check open
+SYN-R084	ਅੰਮ੍ਰਿਤ	ਸੁਧਾ	S	D	SYN-116	inherited / external check open
+SYN-R084	ਅੰਮ੍ਰਿਤ	ਆਬਿ-ਹਯਾਤ	S	D	SYN-116	inherited / external check open
+SYN-R084	ਅੰਮ੍ਰਿਤ	ਪਿਯੂਸ਼	S	D	SYN-116	inherited / external check open
+SYN-R085	ਜ਼ਹਿਰ	ਵਿਸ਼	S	D	SYN-117	inherited / external check open
+SYN-R085	ਜ਼ਹਿਰ	ਗਰਲ	S	D	SYN-117	inherited / external check open
+SYN-R085	ਜ਼ਹਿਰ	ਹਲਾਹਲ	S	D	SYN-117	inherited / external check open
+SYN-R085	ਜ਼ਹਿਰ	ਮਾਹੁਰ	S	D	SYN-117	inherited / external check open
+SYN-R086	ਪਾਪ	ਗੁਨਾਹ	S	extra911 L849	SYN-119	secondary match / review pending
+SYN-R086	ਪਾਪ	ਦੋਸ਼	S	extra911 L849	SYN-119	secondary match / review pending
+SYN-R087	ਪੁੰਨ	ਨੇਕੀ	S	extra911 L850	SYN-120	secondary match / review pending
+SYN-R087	ਪੁੰਨ	ਭਲਾਈ	S	extra911 L850	SYN-120	secondary match / review pending
+SYN-R087	ਪੁੰਨ	ਧਰਮ-ਕਰਮ	S	D	SYN-120	inherited / external check open
+SYN-R087	ਪੁੰਨ	ਸੁਕ੍ਰਿਤ	S	D	SYN-120	inherited / external check open
+SYN-R088	ਵਿਦਵਾਨ	ਪੰਡਿਤ	S	D	SYN-123	inherited / external check open
+SYN-R088	ਵਿਦਵਾਨ	ਗਿਆਨੀ	S	D	SYN-123	inherited / external check open
+SYN-R088	ਵਿਦਵਾਨ	ਦਾਨਿਸ਼ਮੰਦ	S	D	SYN-123	inherited / external check open
+SYN-R088	ਵਿਦਵਾਨ	ਆਲਿਮ	S	D	SYN-123	inherited / external check open
+SYN-R089	ਚਤੁਰ	ਚਲਾਕ	S	D	SYN-124	inherited / external check open
+SYN-R089	ਚਤੁਰ	ਹੁਸ਼ਿਆਰ	S	D	SYN-124	inherited / external check open
+SYN-R089	ਚਤੁਰ	ਤੇਜ਼	S	D	SYN-124	inherited / external check open
+SYN-R089	ਚਤੁਰ	ਸਿਆਣਾ	S	extra911 L864	SYN-124	secondary match / review pending
+SYN-R090	ਭੋਲਾ	ਨਿਰਛਲ	S	D	SYN-125	inherited / external check open
+SYN-R090	ਭੋਲਾ	ਸਿੱਧਾ-ਸਾਦਾ	S	D	SYN-125	inherited / external check open
+SYN-R090	ਭੋਲਾ	ਮਾਸੂਮ	S	D	SYN-125	inherited / external check open
+SYN-R090	ਭੋਲਾ	ਨਿਰਦੋਸ਼	S	D	SYN-125	inherited / external check open
+SYN-R091	ਦਰਿਆ	ਨਦੀ	S	extra911 L201	SYN-126	secondary match / review pending
+SYN-R091	ਦਰਿਆ	ਸਰਿਤਾ	S	extra911 L790	SYN-126	secondary match / review pending
+SYN-R092	ਸਮੁੰਦਰ	ਸਾਗਰ	S	extra911 L817	SYN-127	secondary match / review pending
+SYN-R092	ਸਮੁੰਦਰ	ਬਹਿਰ	S	D	SYN-127	inherited / external check open
+SYN-R092	ਸਮੁੰਦਰ	ਸਿੰਧੂ	S	D	SYN-127	inherited / external check open
+SYN-R092	ਸਮੁੰਦਰ	ਰਤਨਾਕਰ	S	extra911 L817	SYN-127	secondary match / review pending
+SYN-R093	ਪਹਾੜ	ਪਰਬਤ	S	extra911 L200	SYN-128	secondary match / review pending
+SYN-R093	ਪਹਾੜ	ਗਿਰੀ	S	extra911 L200	SYN-128	secondary match / review pending
+SYN-R093	ਪਹਾੜ	ਨਗ	S	D	SYN-128	inherited / external check open
+SYN-R094	ਮਿੱਟੀ	ਖ਼ਾਕ	S	D	SYN-129	inherited / external check open
+SYN-R094	ਮਿੱਟੀ	ਮਿਰਤਿਕਾ	S	D	SYN-129	inherited / external check open
+SYN-R095	ਕੱਪੜਾ	ਬਸਤਰ	S	extra911 L880	SYN-130	secondary match / review pending
+SYN-R095	ਕੱਪੜਾ	ਪੁਸ਼ਾਕ	S	extra911 L880	SYN-130	secondary match / review pending
+SYN-R095	ਕੱਪੜਾ	ਲਿਬਾਸ	S	extra911 L880	SYN-130	secondary match / review pending
+SYN-R095	ਕੱਪੜਾ	ਵਸਤਰ	S	extra911 L880	SYN-130	secondary match / review pending
+SYN-R096	ਤਾਕਤ	ਬਲ	S	P53	SYN-131	sense checked
+SYN-R096	ਤਾਕਤ	ਸ਼ਕਤੀ	S	P53	SYN-131	sense checked
+SYN-R096	ਤਾਕਤ	ਜ਼ੋਰ	S	P53	SYN-131	sense checked
+SYN-R096	ਤਾਕਤ	ਸਮਰੱਥਾ	S	P53	SYN-131	sense checked
+SYN-R097	ਮੌਤ	ਕਾਲ	S	extra911 L856	SYN-134	secondary match / review pending
+SYN-R097	ਮੌਤ	ਮਰਨ	S	D	SYN-134	inherited / external check open
+SYN-R097	ਮੌਤ	ਦੇਹਾਂਤ	S	extra911 L856	SYN-134	secondary match / review pending
+SYN-R097	ਮੌਤ	ਕੂਚ	S	D	SYN-134	inherited / external check open
+SYN-R098	ਜੀਵਨ	ਜ਼ਿੰਦਗੀ	S	P54	SYN-135	sense checked
+SYN-R098	ਜੀਵਨ	ਹਯਾਤੀ	S	extra911 L839	SYN-135	secondary match / review pending
+SYN-R098	ਜੀਵਨ	ਪ੍ਰਾਣ	S	D	SYN-135	inherited / external check open
+ANT-R001	ਉਸਤਤ	ਨਿੰਦਿਆ	A	more941 L228	ANT-001	secondary match / review pending
+ANT-R002	ਆਮਦਨ	ਖ਼ਰਚ	A	more941 L238	ANT-002	secondary match / review pending
+ANT-R003	ਖ਼ੁਸ਼ਬੂ	ਬਦਬੂ	A	more941 L791	ANT-003	secondary match / review pending
+ANT-R004	ਨੇਕੀ	ਬਦੀ	A	more92 L126	ANT-004	secondary match / review pending
+ANT-R005	ਪ੍ਰਤੱਖ	ਅਪ੍ਰਤੱਖ	A	D	ANT-005	inherited / external check open
+ANT-R006	ਸੂਖਮ	ਸਥੂਲ	A	more941 L357	ANT-006,ANT-055,ANT-141	secondary match / review pending
+ANT-R007	ਉੱਚਾ	ਨੀਵਾਂ	A	P54	ANT-007,ANT-138	sense checked
+ANT-R008	ਅੰਮ੍ਰਿਤ	ਜ਼ਹਿਰ	A	more941 L754	ANT-008,ANT-047	secondary match / review pending
+ANT-R009	ਸੁਖ	ਦੁਖ	A	more941 L897	ANT-009	secondary match / review pending
+ANT-R010	ਸੱਚ	ਝੂਠ	A	P55	ANT-010,ANT-070,ANT-107	sense checked
+ANT-R011	ਆਦਰ	ਨਿਰਾਦਰ	A	P54	ANT-011,ANT-050	sense checked
+ANT-R012	ਅਸਲੀ	ਨਕਲੀ	A	P54	ANT-012	sense checked
+ANT-R013	ਜਿੱਤ	ਹਾਰ	A	P55	ANT-013,ANT-068,ANT-136	sense checked
+ANT-R014	ਪੁੰਨ	ਪਾਪ	A	more92 L116	ANT-014,ANT-084,ANT-117	secondary match / review pending
+ANT-R015	ਆਸਤਿਕ	ਨਾਸਤਿਕ	A	more941 L729	ANT-015,ANT-048,ANT-101	secondary match / review pending
+ANT-R016	ਅੰਦਰਲਾ	ਬਾਹਰਲਾ	A	more941 L728	ANT-016	secondary match / review pending
+ANT-R017	ਆਰੰਭ	ਅੰਤ	A	more941 L599	ANT-017	secondary match / review pending
+ANT-R018	ਕ੍ਰਿਤਘਣ	ਕ੍ਰਿਤੱਗ	A	D	ANT-018	inherited / external check open
+ANT-R019	ਈਮਾਨਦਾਰ	ਬੇਈਮਾਨ	A	D	ANT-019	inherited / external check open
+ANT-R020	ਉਧਾਰ	ਨਕਦ	A	P56	ANT-020	sense checked
+ANT-R021	ਉਜਾੜਨਾ	ਵਸਾਉਣਾ	A	P54	ANT-021	sense checked
+ANT-R022	ਆਸ	ਨਿਰਾਸ਼ਾ	A	D	ANT-022	inherited / external check open
+ANT-R023	ਏਕਤਾ	ਫੁੱਟ	A	P55	ANT-023	sense checked
+ANT-R024	ਔਖਾ	ਸੌਖਾ	A	more941 L634	ANT-024	secondary match / review pending
+ANT-R025	ਖਰਾ	ਖੋਟਾ	A	P55	ANT-025,ANT-063	sense checked
+ANT-R026	ਗੁਣ	ਔਗੁਣ	A	D	ANT-026	inherited / external check open
+ANT-R027	ਚੇਤਨ	ਜੜ੍ਹ	A	D	ANT-027,ANT-066,ANT-153	inherited / external check open
+ANT-R028	ਜਨਮ	ਮਰਨ	A	P56	ANT-028	sense checked
+ANT-R029	ਡਰਪੋਕ	ਨਿਡਰ	A	more92 L120	ANT-029,ANT-073,ANT-108	secondary match / review pending
+ANT-R030	ਤਕੜਾ	ਕਮਜ਼ੋਰ	A	D	ANT-030,ANT-110	inherited / external check open
+ANT-R031	ਧੁੱਪ	ਛਾਂ	A	P56	ANT-031,ANT-067,ANT-079,ANT-114	sense checked
+ANT-R032	ਪਿਆਰ	ਨਫ਼ਰਤ	A	more941 L833	ANT-032,ANT-086,ANT-118	secondary match / review pending
+ANT-R033	ਸਵਦੇਸ਼	ਵਿਦੇਸ਼	A	D	ANT-033	inherited / external check open
+ANT-R034	ਭਲਾ	ਬੁਰਾ	A	P56	ANT-034,ANT-124	sense checked
+ANT-R035	ਮਿੱਠਾ	ਕੌੜਾ	A	P55	ANT-035,ANT-061,ANT-125	sense checked
+ANT-R036	ਸਿਆਣਾ	ਮੂਰਖ	A	more941 L864	ANT-036	secondary match / review pending
+ANT-R037	ਸੰਤੋਖੀ	ਲੋਭੀ	A	more941 L871	ANT-037	secondary match / review pending
+ANT-R038	ਵਫ਼ਾਦਾਰ	ਗ਼ੱਦਾਰ	A	D	ANT-038,ANT-131	inherited / external check open
+ANT-R039	ਵਿਦਵਾਨ	ਅਨਪੜ੍ਹ	A	D	ANT-039	inherited / external check open
+ANT-R040	ਸੋਗ	ਹਰਖ	A	more941 L713	ANT-040	secondary match / review pending
+ANT-R041	ਸਵਰਗ	ਨਰਕ	A	more941 L884	ANT-041,ANT-115	secondary match / review pending
+ANT-R042	ਜੰਗ	ਅਮਨ	A	more941 L707	ANT-042	secondary match / review pending
+ANT-R043	ਹਨੇਰਾ	ਚਾਨਣ	A	P55	ANT-043,ANT-065,ANT-152	sense checked
+ANT-R044	ਸੁਜਾਖਾ	ਅੰਨ੍ਹਾ	A	P54	ANT-044	sense checked
+ANT-R045	ਉਰਲਾ	ਪਰਲਾ	A	P54	ANT-045	sense checked
+ANT-R046	ਅਗਲਾ	ਪਿਛਲਾ	A	more941 L727	ANT-046	secondary match / review pending
+ANT-R047	ਅਨੁਕੂਲ	ਪ੍ਰਤੀਕੂਲ	A	more941 L752	ANT-049	secondary match / review pending
+ANT-R048	ਸਵਾਰਥੀ	ਪਰਉਪਕਾਰੀ	A	D	ANT-051,ANT-144	inherited / external check open
+ANT-R049	ਇਕੱਠ	ਵੰਡ	A	D	ANT-052	inherited / external check open
+ANT-R050	ਉੱਦਮੀ	ਆਲਸੀ	A	P54	ANT-053	sense checked
+ANT-R051	ਉਜਾੜ	ਵੱਸੋਂ	A	D	ANT-054	inherited / external check open
+ANT-R052	ਸਜੀਵ	ਨਿਰਜੀਵ	A	P56	ANT-056	sense checked
+ANT-R053	ਸਦੀਵੀ	ਨਾਸ਼ਵਾਨ	A	D	ANT-057	inherited / external check open
+ANT-R054	ਸੁਚੱਜਾ	ਕੁਚੱਜਾ	A	more941 L630	ANT-058	secondary match / review pending
+ANT-R055	ਸੁਗੰਧ	ਦੁਰਗੰਧ	A	D	ANT-059,ANT-096	inherited / external check open
+ANT-R056	ਹਾਨੀ	ਲਾਭ	A	more941 L678	ANT-060,ANT-130	secondary match / review pending
+ANT-R057	ਕੱਚਾ	ਪੱਕਾ	A	P55	ANT-062	sense checked
+ANT-R058	ਗੁਪਤ	ਪ੍ਰਗਟ	A	P55	ANT-064,ANT-150	sense checked
+ANT-R059	ਜੋੜਨਾ	ਤੋੜਨਾ	A	D	ANT-069	inherited / external check open
+ANT-R060	ਠੰਢਾ	ਤੱਤਾ	A	more941 L822	ANT-072	secondary match / review pending
+ANT-R061	ਢਿੱਲਾ	ਚੁਸਤ	A	D	ANT-074	inherited / external check open
+ANT-R062	ਤਾਰਨਾ	ਡੋਬਣਾ	A	P56	ANT-075	sense checked
+ANT-R063	ਦੂਰ	ਨੇੜੇ	A	more941 L100	ANT-076	secondary match / review pending
+ANT-R064	ਧਰਮੀ	ਅਧਰਮੀ	A	D	ANT-078	inherited / external check open
+ANT-R065	ਨਰਮ	ਸਖ਼ਤ	A	more941 L834	ANT-080	secondary match / review pending
+ANT-R066	ਨਵੀਨ	ਪੁਰਾਤਨ	A	more92 L55	ANT-081	secondary match / review pending
+ANT-R067	ਨਿਰਮਲ	ਮਲੀਨ	A	D	ANT-082	inherited / external check open
+ANT-R068	ਨਿਆਂ	ਅਨਿਆਂ	A	D	ANT-083	inherited / external check open
+ANT-R069	ਪ੍ਰਸੰਨ	ਉਦਾਸ	A	D	ANT-085	inherited / external check open
+ANT-R070	ਬਹਾਦਰ	ਕਾਇਰ	A	more941 L782	ANT-088	secondary match / review pending
+ANT-R071	ਭਾਰੀ	ਹੌਲਾ	A	D	ANT-089,ANT-123	inherited / external check open
+ANT-R072	ਮਿੱਤਰਤਾ	ਦੁਸ਼ਮਣੀ	A	D	ANT-090	inherited / external check open
+ANT-R073	ਮੋਟਾ	ਪਤਲਾ	A	more941 L242	ANT-091	secondary match / review pending
+ANT-R074	ਯੋਗ	ਅਯੋਗ	A	more941 L867	ANT-092	secondary match / review pending
+ANT-R075	ਰਾਜਾ	ਰੰਕ	A	more941 L868	ANT-093	secondary match / review pending
+ANT-R076	ਵਰਦਾਨ	ਸਰਾਪ	A	D	ANT-094	inherited / external check open
+ANT-R077	ਸ਼ਾਂਤੀ	ਅਸ਼ਾਂਤੀ	A	P57	ANT-095	sense checked
+ANT-R078	ਕੋਮਲ	ਕਠੋਰ	A	more941 L779	ANT-097	secondary match / review pending
+ANT-R080	ਆਦਿ	ਅੰਤ	A	P54	ANT-100	sense checked
+ANT-R081	ਸਥਿਰ	ਅਸਥਿਰ	A	D	ANT-102	inherited / external check open
+ANT-R082	ਖ਼ਰੀਦਣਾ	ਵੇਚਣਾ	A	more941 L239	ANT-103	secondary match / review pending
+ANT-R083	ਚੜ੍ਹਾਈ	ਉਤਰਾਈ	A	P55	ANT-104	sense checked
+ANT-R084	ਜਾਗਣਾ	ਸੌਣਾ	A	P56	ANT-105	sense checked
+ANT-R085	ਜੀਵਨ	ਮਰਨ	A	D	ANT-106	inherited / external check open
+ANT-R086	ਚੜ੍ਹਨਾ	ਉਤਰਨਾ	A	D	ANT-109	inherited / external check open
+ANT-R087	ਤੇਜ਼	ਹੌਲਾ	A	D	ANT-111	inherited / external check open
+ANT-R088	ਥੋੜ੍ਹਾ	ਬਹੁਤਾ	A	D	ANT-112	inherited / external check open
+ANT-R089	ਦਲੇਰ	ਬੁਜ਼ਦਿਲ	A	D	ANT-113	inherited / external check open
+ANT-R090	ਪੁਰਾਣਾ	ਨਵਾਂ	A	more941 L250	ANT-119	secondary match / review pending
+ANT-R091	ਬੰਧਨ	ਮੁਕਤੀ	A	D	ANT-121	inherited / external check open
+ANT-R092	ਬਿਮਾਰ	ਤੰਦਰੁਸਤ	A	D	ANT-122	inherited / external check open
+ANT-R093	ਮਹਿੰਗਾ	ਸਸਤਾ	A	more92 L33	ANT-126	secondary match / review pending
+ANT-R094	ਮੁਨਾਫ਼ਾ	ਨੁਕਸਾਨ	A	D	ANT-127	inherited / external check open
+ANT-R095	ਯਕੀਨ	ਸ਼ੱਕ	A	P56	ANT-128	sense checked
+ANT-R096	ਰੋਣਾ	ਹੱਸਣਾ	A	P55	ANT-129	sense checked
+ANT-R097	ਵੱਡਾ	ਛੋਟਾ	A	more941 L680	ANT-132	secondary match / review pending
+ANT-R098	ਸਫਲ	ਅਸਫਲ	A	more941 L881	ANT-133	secondary match / review pending
+ANT-R099	ਸੁੱਕਾ	ਗਿੱਲਾ	A	P55	ANT-134	sense checked
+ANT-R100	ਸਵੇਰ	ਸ਼ਾਮ	A	more92 L75	ANT-135	secondary match / review pending
+ANT-R101	ਅੱਗੇ	ਪਿੱਛੇ	A	more941 L594	ANT-137	secondary match / review pending
+ANT-R102	ਸਿੱਧਾ	ਪੁੱਠਾ	A	D	ANT-139	inherited / external check open
+ANT-R103	ਸਵੱਛ	ਮਲੀਨ	A	D	ANT-140	inherited / external check open
+ANT-R104	ਸੰਜੋਗ	ਵਿਜੋਗ	A	P55	ANT-142	sense checked
+ANT-R105	ਸਮਰੱਥ	ਅਸਮਰੱਥ	A	more92 L35	ANT-143	secondary match / review pending
+ANT-R106	ਸ਼ੁੱਧ	ਅਸ਼ੁੱਧ	A	more941 L891	ANT-145	secondary match / review pending
+ANT-R107	ਸ਼ਾਂਤ	ਅਸ਼ਾਂਤ	A	more941 L888	ANT-146	secondary match / review pending
+ANT-R108	ਸ਼ੁਕਰਗੁਜ਼ਾਰ	ਨਾਸ਼ੁਕਰਾ	A	D	ANT-147	inherited / external check open
+ANT-R109	ਖ਼ੁਸ਼ਕਿਸਮਤ	ਬਦਕਿਸਮਤ	A	D	ANT-148	inherited / external check open
+ANT-R110	ਗ਼ੁਲਾਮ	ਆਜ਼ਾਦ	A	more941 L793	ANT-149	secondary match / review pending
+ANT-R111	ਜਵਾਨੀ	ਬੁਢਾਪਾ	A	D	ANT-155	inherited / external check open
+CTX-R01	ਪੰਜਾਬੀ ਨੂੰ ਪੰਜਾਬ ਦੀ ‘ਰਾਜ ____’ ਦਾ ਦਰਜਾ ਪ੍ਰਾਪਤ ਹੈ।	ਭਾਸ਼ਾ	context	E	NEAR-001	editorial
+CTX-R02	ਪੰਜਾਬੀ ਲੋਕ-ਗੀਤਾਂ ਬਾਰੇ ਉਸ ਦਾ ‘____ ਪੱਤਰ’ ਇੱਕ ਰਸਾਲੇ ਵਿੱਚ ਛਪਿਆ।	ਖੋਜ	context	E	NEAR-002	editorial
+CTX-R03	ਅਦਾਲਤ ਨੇ ਫ਼ੈਸਲਾ ਤਾਂ ਸੁਣਾ ਦਿੱਤਾ, ਪਰ ਪੀੜਤ ਪਰਿਵਾਰ ਨੂੰ ਲੱਗਾ ਕਿ ਉਸ ਨਾਲ ‘____’ ਨਹੀਂ ਹੋਇਆ।	ਨਿਆਂ	context	E	NEAR-003	editorial
+CTX-R04	ਪੰਜ ਵਿਕਾਰਾਂ ਦੀ ਸੂਚੀ ਪੂਰੀ ਕਰੋ। ਕਾਮ, ਕ੍ਰੋਧ, ਲੋਭ, ਮੋਹ ਅਤੇ ‘____’।	ਅਹੰਕਾਰ	context	E	NEAR-004	editorial
+CTX-R05	ਗੁਰਦੁਆਰਾ ਸਾਹਿਬ ਦੇ ਸਰੋਵਰ ਦਾ ਜਲ ਰੂਹਾਨੀ ਤੌਰ 'ਤੇ ਅਤਿਅੰਤ ‘____’ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।	ਪਵਿੱਤਰ	context	E	NEAR-005	editorial
+CTX-R06	15 ਅਗਸਤ ਨੂੰ ਭਾਰਤ ਵਿੱਚ ‘____ ਦਿਵਸ’ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ।	ਸੁਤੰਤਰਤਾ	context	E	NEAR-006	editorial
+CTX-R07	ਕਿਸਾਨ ਨੂੰ ਪਰਮਾਤਮਾ 'ਤੇ ਪੂਰੀ ‘____’ ਸੀ ਕਿ ਇਸ ਵਾਰ ਬਾਰਿਸ਼ ਸਮੇਂ ਸਿਰ ਹੋਵੇਗੀ।	ਆਸ	context	E	NEAR-007	editorial
+CTX-R08	ਵਿਆਹ ਦੇ ਸੱਦਾ-ਪੱਤਰ ਉੱਤੇ ਲਿਖਿਆ ਸੀ ਕਿ ਦੋਵੇਂ ਅੱਜ ਤੋਂ ਇੱਕ ਦੂਜੇ ਦੇ ‘ਜੀਵਨ ____’ ਬਣਨਗੇ।	ਸਾਥੀ	context	E	NEAR-008	editorial
+CTX-R09	ਗੁੱਸੇ ਵਿੱਚ ਆ ਕੇ ਉਹ ਆਪਣਾ ਆਪਾ ਗੁਆ ਬੈਠਾ। ਉਸ ਵੇਲੇ ਉਸ ਦੇ ਮਨ ਵਿੱਚ ਬਹੁਤ ‘____’ ਸੀ।	ਕ੍ਰੋਧ	context	E	NEAR-009	editorial
+CTX-R10	ਉਸ ਨੇ ਪੁਰਖਿਆਂ ਤੋਂ ਮਿਲੀ ਸਾਰੀ ‘____-ਦੌਲਤ’ ਦਾਨ ਕਰ ਦਿੱਤੀ।	ਧਨ	context	E	NEAR-010	editorial
+CTX-R11	ਪਹਿਲੀ ਵਾਰ ਸਮੁੰਦਰ ਦੇਖਣਾ ਮੇਰੇ ਲਈ ਬਿਲਕੁਲ ਨਵਾਂ ‘____’ ਸੀ।	ਅਨੁਭਵ	context	E	EXP-CTX-011	editorial
+CTX-R12	ਅਰਜ਼ੀ ਨਾਲ ਰਿਹਾਇਸ਼ ਦਾ ਸਬੂਤ ਦੇਣ ਲਈ ‘____ ਪ੍ਰਮਾਣ ਪੱਤਰ’ ਲਾਉਣਾ ਪਵੇਗਾ।	ਨਿਵਾਸ	context	E	EXP-CTX-012	editorial
+CTX-R13	ਧੀ ਦੀ ਕਾਮਯਾਬੀ ਉੱਤੇ ਮਾਪਿਆਂ ਨੂੰ ਬਹੁਤ ‘____’ ਹੋਇਆ।	ਮਾਣ	context	E	EXP-CTX-013	editorial
+CTX-R14	ਮੁਸ਼ਕਲ ਵੇਲੇ ਕੀਤੀ ਉਸ ਦੀ ਮਦਦ ਨੂੰ ਮੈਂ ਵੱਡਾ ‘____’ ਮੰਨਦਾ ਹਾਂ।	ਉਪਕਾਰ	context	E	EXP-CTX-014	editorial
+CTX-R15	ਅਧਿਆਪਕ ਕਮਰੇ ਵਿੱਚ ਦਾਖ਼ਲ ਹੋਇਆ ਤਾਂ ਵਿਦਿਆਰਥੀ ਤੁਰੰਤ ‘____’ ਹੋ ਗਏ।	ਚੁੱਪ	context	E	EXP-CTX-015	editorial
+CTX-R16	ਔਖੀ ਸਥਿਤੀ ਵਿੱਚ ਉਸ ਨੇ ਆਪਣੀ ‘____’ ਨਾਲ ਸਹੀ ਹੱਲ ਲੱਭ ਲਿਆ।	ਬੁੱਧੀ	context	E	EXP-CTX-016	editorial
+CTX-R17	ਦੋਹਾਂ ਦੇਸ਼ਾਂ ਦੀਆਂ ਫ਼ੌਜਾਂ ਵਿਚਕਾਰ ਤਿੰਨ ਹਫ਼ਤੇ ‘____’ ਚੱਲੀ।	ਜੰਗ	context	E	EXP-CTX-017	editorial
+CTX-R18	ਕੰਪਾਸ ਸਾਨੂੰ ਉੱਤਰ ਦੀ ‘____’ ਦੱਸਦਾ ਹੈ।	ਦਿਸ਼ਾ	context	E	EXP-CTX-018	editorial
+CTX-R19	ਸਵੇਰ ਤੋਂ ਕੁਝ ਖਾਧਾ ਨਹੀਂ ਸੀ। ਰੋਟੀ ਵੇਖਦਿਆਂ ਹੀ ਬੱਚਿਆਂ ਨੂੰ ਜ਼ੋਰ ਦੀ ‘____’ ਲੱਗੀ।	ਭੁੱਖ	context	E	EXP-CTX-019	editorial
+CTX-R20	ਜ਼ਖ਼ਮੀ ਪੰਛੀ ਨੂੰ ਵੇਖ ਕੇ ਬੱਚੇ ਦੇ ਮਨ ਵਿੱਚ ‘____’ ਜਾਗ ਪਈ।	ਦਇਆ	context	E	EXP-CTX-020	editorial
+CTX-R21	ਜਵਾਬ ਤੋਂ ਮੇਰੀ ਤਸੱਲੀ ਹੋ ਗਈ। ਇਸੇ ਭਾਵ ਦਾ ਵਾਕ ਪੂਰਾ ਕਰੋ। ਮੈਂ ਜਵਾਬ ਤੋਂ ‘____’ ਹਾਂ।	ਸੰਤੁਸ਼ਟ	context	E	EXP-CTX-021	editorial
+CTX-R22	ਮਰੀਜ਼ ਨੇ ਪੁੱਛਿਆ ਕਿ ਤੰਦਰੁਸਤ ਰਹਿਣ ਲਈ ਕੀ ਕਰੇ। ਡਾਕਟਰ ਨੇ ਉਸ ਨੂੰ ਰੋਜ਼ ਸੈਰ ਕਰਨ ਦੀ ‘____’ ਦਿੱਤੀ।	ਸਲਾਹ	context	E	EXP-CTX-022	editorial
+CTX-R23	ਵੱਡੀ ਕਾਮਯਾਬੀ ਦੇ ਬਾਵਜੂਦ ਉਹ ਆਪਣੇ ਸੁਭਾਅ ਵਿੱਚ ਬਹੁਤ ‘____’ ਰਿਹਾ।	ਨਿਮਰ	context	E	EXP-CTX-023	editorial
+CTX-R24	ਪੱਥਰ ਦੀ ਸਤ੍ਹਾ ਇੰਨੀ ‘____’ ਸੀ ਕਿ ਨਹੁੰ ਨਾਲ ਨਿਸ਼ਾਨ ਵੀ ਨਾ ਪਿਆ।	ਕਠੋਰ	context	E	EXP-CTX-024	editorial
+CTX-R25	ਹਵਾ ਇੰਨੀ ‘____’ ਚੱਲ ਰਹੀ ਸੀ ਕਿ ਦਰੱਖ਼ਤਾਂ ਦੀਆਂ ਟਾਹਣੀਆਂ ਜ਼ੋਰ ਨਾਲ ਝੂਲ ਰਹੀਆਂ ਸਨ।	ਤੇਜ਼	context	E	EXP-CTX-025	editorial
+CTX-R26	ਸ਼ਹਿਰ ਦੇ ਵਿਚਕਾਰ ਇੱਕ ‘____’ ਮੈਦਾਨ ਹੈ ਜਿੱਥੇ ਹਜ਼ਾਰਾਂ ਲੋਕ ਇਕੱਠੇ ਹੋ ਸਕਦੇ ਹਨ।	ਵਿਸ਼ਾਲ	context	E	EXP-CTX-026	editorial
+CTX-R27	ਅੰਬ ਦਾ ਸੁਆਦ ਸ਼ਹਿਦ ਵਰਗਾ ਸੀ। ਇਹ ਅੰਬ ਬਹੁਤ ‘____’ ਸੀ।	ਮਿੱਠਾ	context	E	EXP-CTX-027	editorial
+CTX-R28	ਤਰੀਕਾ ਸਮਝ ਆਉਣ ਮਗਰੋਂ ਇਹ ਸਵਾਲ ਬਹੁਤ ‘____’ ਲੱਗਦਾ ਹੈ।	ਸੌਖਾ	context	E	EXP-CTX-028	editorial
+CTX-R29	ਬਿਜਲੀ ਚਲੀ ਗਈ ਤਾਂ ਕਮਰਾ ਪੂਰੀ ਤਰ੍ਹਾਂ ‘____’ ਹੋ ਗਿਆ।	ਹਨੇਰਾ	context	E	EXP-CTX-029	editorial
+CTX-R30	ਉਸ ਨੇ ਹਰ ਪੜਾਅ ਦੀ ਮਿਸਾਲ ਦਿੱਤੀ। ਹੁਣ ਹੱਲ ਇੰਨਾ ‘____’ ਸੀ ਕਿ ਕੋਈ ਭੁਲੇਖਾ ਨਾ ਰਿਹਾ।	ਸਪਸ਼ਟ	context	E	EXP-CTX-030	editorial
+CTX-R31	ਖ਼ਤਰੇ ਨੂੰ ਸਮਝਦਿਆਂ ਵੀ ਸੱਚ ਦੀ ਗੱਲ ਕਰਨ ਵਾਲਾ ਪੱਤਰਕਾਰ ‘____’ ਸੀ।	ਨਿਰਭਉ	context	E	EXP-CTX-031	editorial
+CTX-R32	ਪਾਣੀ, ਜੰਗਲਾਂ ਅਤੇ ਖਣਿਜਾਂ ਦੀ ਬਹੁਤਾਤ ਕਾਰਨ ਇਸ ਖੇਤਰ ਨੂੰ ‘ਸਾਧਨ-____’ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।	ਸੰਪੰਨ	context	E	EXP-CTX-032	editorial
+CTX-R33	‘ਦੂਜਿਆਂ ਦਾ ਹਿਤ ਚਾਹੁਣ ਵਾਲਾ’ ਲਈ ‘ਹਿਤ’ ਤੋਂ ਬਣਿਆ ਸ਼ਬਦ ਚੁਣੋ। ਅਜਿਹਾ ਵਿਅਕਤੀ ਸਾਡਾ ‘____’ ਹੈ।	ਹਿਤੈਸ਼ੀ	context	E	EXP-CTX-033	editorial
+CTX-R34	‘ਲੋਕਾਂ ਨੂੰ ਪਿਆਰਾ’ ਦਾ ਭਾਵ ਦੇਣ ਵਾਲਾ ‘ਲੋਕ’ ਤੋਂ ਬਣਿਆ ਸ਼ਬਦ ਚੁਣੋ। ਇਹ ਗੀਤ ਬਹੁਤ ‘____’ ਹੈ।	ਲੋਕਪ੍ਰਿਯ	context	E	EXP-CTX-034	editorial
+CTX-R35	ਵਿਦਿਆਰਥੀਆਂ ਨੇ ਖੜ੍ਹੇ ਹੋ ਕੇ ਆਪਣੇ ਅਧਿਆਪਕ ਦਾ ‘____’ ਕੀਤਾ।	ਆਦਰ	context	E	EXP-CTX-035	editorial
+CTX-R36	ਲੰਬੇ ਸੰਘਰਸ਼ ਤੋਂ ਬਾਅਦ ਇਲਾਕੇ ਵਿੱਚ ਮੁੜ ‘____’ ਕਾਇਮ ਹੋਇਆ।	ਅਮਨ	context	E	EXP-CTX-036	editorial
+CTX-R37	ਡਾਕਟਰ ਨੇ ਦੱਸਿਆ ਕਿ ਮਰੀਜ਼ ਦੀ ਹਾਲਤ ਕਾਫ਼ੀ ‘____’ ਹੈ ਅਤੇ ਨਿਗਰਾਨੀ ਲੋੜੀਂਦੀ ਹੈ।	ਗੰਭੀਰ	context	E	EXP-CTX-037	editorial
+CTX-R38	ਭਵਿੱਖ ਦੀਆਂ ਲੋੜਾਂ ਨੂੰ ਪਹਿਲਾਂ ਹੀ ਸਮਝ ਲੈਣ ਦੀ ਯੋਗਤਾ ਨੂੰ ‘ਦੂਰ-____’ ਕਹਿੰਦੇ ਹਨ।	ਦ੍ਰਿਸ਼ਟੀ	context	E	EXP-CTX-038	editorial
+CTX-R39	ਉਹ ਜੋ ਕਹਿੰਦਾ ਹੈ, ਕਰ ਕੇ ਵਿਖਾਉਂਦਾ ਹੈ। ਇਸੇ ਲਈ ਲੋਕ ਉਸ ਨੂੰ ‘____ ਦਾ ਪੱਕਾ’ ਕਹਿੰਦੇ ਹਨ।	ਬਚਨ	context	E	EXP-CTX-039	editorial
+CTX-R40	ਮਜ਼ਦੂਰਾਂ ਦੇ ਹੱਕਾਂ ਨਾਲ ਸਬੰਧਤ ਸਰਕਾਰੀ ਵਿਭਾਗ ਦਾ ਨਾਂ ‘____ ਵਿਭਾਗ’ ਹੈ।	ਕਿਰਤ	context	E	EXP-CTX-040	editorial
+CTX-R41	ਮਹੀਨੇ ਦੇ ਖ਼ਰਚੇ ਕੱਢ ਕੇ ਤਨਖ਼ਾਹ ਵਿੱਚੋਂ ਜੋ ਰਕਮ ਬਚੀ, ਉਹ ਮੇਰੀ ‘____’ ਹੈ।	ਬਚਤ	context	E	EXP-CTX-041	editorial
+CTX-R42	ਉਸ ਦੀ ਉੱਚ ਸਿੱਖਿਆ ਪ੍ਰਾਪਤ ਕਰਨ ਦੀ ਸੱਚੀ ‘____’ ਸੀ।	ਇੱਛਾ	context	E	EXP-CTX-042	editorial
+CTX-R43	ਹਿਸਾਬ ਕਰਦਿਆਂ ਉਸ ਤੋਂ ਇੱਕ ਛੋਟੀ ‘____’ ਹੋ ਗਈ।	ਗ਼ਲਤੀ	context	E	EXP-CTX-043	editorial
+CTX-R44	ਵਿਧਾਨ ਸਭਾ ਵਿੱਚ ਸਰਕਾਰ ਦੇ ਮੁਕਾਬਲੇ ਬੈਠਣ ਵਾਲੀਆਂ ਧਿਰਾਂ ਲਈ ‘____ ਪੱਖ’ ਪਦ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।	ਵਿਰੋਧ	context	E	EXP-CTX-044	editorial
+CTX-R45	ਵਿਦਿਆਰਥੀ ਨੇ ਅਧਿਆਪਕ ਨੂੰ ਇੱਕ ਦਿਨ ਦੀ ਛੁੱਟੀ ਲਈ ਨਿਮਰ ‘____’ ਕੀਤੀ।	ਬੇਨਤੀ	context	E	EXP-CTX-045	editorial
+CTX-R46	ਖ਼ਤਰੇ ਵੇਲੇ ਵੀ ਉਸ ਨੇ ਹਿੰਮਤ ਨਹੀਂ ਹਾਰੀ। ਇੱਥੇ ‘ਹਿੰਮਤ’ ਦੀ ਥਾਂ ਕਿਹੜਾ ਸ਼ਬਦ ਆਵੇਗਾ? ਉਸ ਨੇ ‘____’ ਨਹੀਂ ਹਾਰਿਆ।	ਸਾਹਸ	context	E	EXP-CTX-046	editorial
+CTX-R47	ਇਸ ਸਾਲ ਮੀਂਹ ਦੀ ‘____’ ਕਾਰਨ ਫ਼ਸਲ ਪ੍ਰਭਾਵਿਤ ਹੋਈ।	ਘਾਟ	context	E	EXP-CTX-047	editorial
+CTX-R48	ਬਚਪਨ ਦੀ ਉਹ ਘਟਨਾ ਅੱਜ ਵੀ ਮੇਰੀ ‘____’ ਵਿੱਚ ਤਾਜ਼ਾ ਹੈ।	ਯਾਦ	context	E	EXP-CTX-048	editorial
+CTX-R49	ਲੋਹੜੀ ਮੌਕੇ ਅੱਗ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਇਕੱਠੇ ਹੋਣਾ ਕਈ ਥਾਵਾਂ ਦਾ ਪੁਰਾਣਾ ‘____’ ਹੈ।	ਰਿਵਾਜ	context	E	EXP-CTX-049	editorial
+CTX-R50	ਮੁਸ਼ਕਲ ਘੜੀ ਵਿੱਚ ਪਰਿਵਾਰ ਦਾ ਭਾਵਨਾਤਮਕ ‘____’ ਉਸ ਲਈ ਬਹੁਤ ਮਹੱਤਵਪੂਰਨ ਸੀ।	ਸਹਾਰਾ	context	E	EXP-CTX-050	editorial
+CTX-R51	ਮ੍ਰਿਤਕ ਨੂੰ ਸ਼ਰਧਾਂਜਲੀ ਦੇਣ ਲਈ ਸਕੂਲ ਵਿੱਚ ‘____ ਸਭਾ’ ਰੱਖੀ ਗਈ।	ਸੋਗ	context	E	EXP-CTX-051	editorial
+CTX-R52	ਪਹਾੜਾਂ ਅਤੇ ਦਰਿਆ ਨਾਲ ਘਿਰਿਆ ਉਹ ਇਲਾਕਾ ਬਹੁਤ ‘____’ ਸੀ।	ਰਮਣੀਕ	context	E	EXP-CTX-052	editorial
+CTX-R53	ਚਸ਼ਮੇ ਦਾ ਪਾਣੀ ਇੰਨਾ ‘____’ ਸੀ ਕਿ ਤਲ ਦੇ ਪੱਥਰ ਵੀ ਦਿਸ ਰਹੇ ਸਨ।	ਸਾਫ਼	context	E	EXP-CTX-053	editorial
+CTX-R54	ਪ੍ਰੀਖਿਆ ਦੇ ਨਤੀਜੇ ਬਾਰੇ ਉਸ ਨੂੰ ਹਲਕੀ ‘____’ ਸੀ, ਪਰ ਉਹ ਘਬਰਾਇਆ ਨਹੀਂ।	ਚਿੰਤਾ	context	E	EXP-CTX-054	editorial
+CTX-R55	ਇੱਕ ਕਾਪੀ 80 ਰੁਪਏ ਦੀ ਤੇ ਦੂਜੀ 90 ਰੁਪਏ ਦੀ ਹੈ। ਦੋਹਾਂ ਦੀਆਂ ਕੀਮਤਾਂ ਵਿੱਚ 10 ਰੁਪਏ ਦਾ ‘____’ ਹੈ।	ਫ਼ਰਕ	context	E	EXP-CTX-055	editorial
+CTX-R56	ਖਿਡਾਰੀ ਨੂੰ ਪਹਿਲੀ ਵਾਰ ਰਾਸ਼ਟਰੀ ਟੀਮ ਵਿੱਚ ਖੇਡਣ ਦਾ ‘____’ ਮਿਲਿਆ।	ਮੌਕਾ	context	E	EXP-CTX-056	editorial
+CTX-R57	ਮਾਂ ਦਾ ਆਪਣੇ ਬੱਚੇ ਲਈ ਨਿਸ਼ਕਾਮ ‘____’ ਬੇਮਿਸਾਲ ਹੁੰਦਾ ਹੈ।	ਪਿਆਰ	context	E	EXP-CTX-057	editorial
+CTX-R58	ਰੋਗ ਦੀ ਪਛਾਣ ਹੋਣ ਤੋਂ ਬਾਅਦ ਡਾਕਟਰ ਨੇ ਤੁਰੰਤ ‘____’ ਸ਼ੁਰੂ ਕਰ ਦਿੱਤਾ।	ਇਲਾਜ	context	E	EXP-CTX-058	editorial
+CTX-R59	ਪੜ੍ਹਾਈ ਦਾ ਮਕਸਦ ਕੇਵਲ ਰਟਣਾ ਨਹੀਂ, ਸਗੋਂ ਵਿਸ਼ੇ ਦਾ ‘____’ ਪ੍ਰਾਪਤ ਕਰਨਾ ਹੈ।	ਗਿਆਨ	context	E	EXP-CTX-059	editorial
+CTX-R60	ਉਸ ਦੀ ਇਮਾਨਦਾਰੀ ਕਾਰਨ ਸਾਰੇ ਕਰਮਚਾਰੀਆਂ ਦੇ ਮਨ ਵਿੱਚ ਉਸ ਲਈ ਡੂੰਘਾ ‘____’ ਸੀ।	ਸਤਿਕਾਰ	context	E	EXP-CTX-060	editorial
+S01	ਉਚਿਤ	ਢੁਕਵਾਂ	S	P51	ਸਵਾਲ ਦੇ ਵਿਸ਼ੇ ਨਾਲ ਮੇਲ ਖਾਂਦਾ ਜਵਾਬ ਹੀ * ਹੈ।	sense checked / original context
+S02	ਉਪਕਾਰ	ਭਲਾਈ	S	P51	ਬਿਨਾਂ ਕਿਸੇ ਲਾਲਚ ਦੇ ਦੂਜਿਆਂ ਦਾ * ਕਰਨਾ ਚੰਗੀ ਗੱਲ ਹੈ।	sense checked / original context
+S03	ਉਮੰਗ	ਤਾਂਘ	S	P52	ਉਸ ਦੇ ਮਨ ਵਿੱਚ ਮੁੜ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡਣ ਦੀ * ਜਾਗੀ।	sense checked / original context
+S04	ਉਲਟਾ	ਪੁੱਠਾ	S	P52	ਬੱਚੇ ਨੇ ਕਮੀਜ਼ ਦਾ * ਪਾਸਾ ਬਾਹਰ ਵੱਲ ਕਰ ਲਿਆ ਤਾਂ ਸਿਲਾਈਆਂ ਦਿਸਣ ਲੱਗ ਪਈਆਂ।	sense checked / original context
+S05	ਅੱਡ	ਵੱਖ	S	P52	ਭਿੱਜੇ ਹੋਏ ਕਾਗਜ਼ ਸੁੱਕੇ ਕਾਗਜ਼ਾਂ ਤੋਂ * ਰੱਖੋ।	sense checked / original context
+S06	ਅੰਤਰ	ਭੇਦ	S	P52	ਦੋਹਾਂ ਸ਼ਬਦਾਂ ਦੇ ਅਰਥਾਂ ਵਿੱਚ * ਸਮਝਣ ਲਈ ਦੋ ਵਾਕ ਪੜ੍ਹੋ।	sense checked / original context
+S07	ਅਮਨ	ਸ਼ਾਂਤੀ	S	P52	ਸਮਝੌਤੇ ਮਗਰੋਂ ਸਰਹੱਦ ਉੱਤੇ * ਕਾਇਮ ਹੋ ਗਿਆ।	sense checked / original context
+S08	ਅਰਥ	ਮਤਲਬ	S	P52	ਬੱਚੇ ਨੇ ਕੋਸ਼ ਵਿੱਚੋਂ ਨਵੇਂ ਸ਼ਬਦ ਦਾ * ਲੱਭਿਆ।	sense checked / original context
+S09	ਅਲੌਕਿਕ	ਅਨੋਖਾ	S	P52	ਬੱਦਲਾਂ ਉੱਤੇ ਆਪਣਾ ਪਰਛਾਵਾਂ ਵੇਖਣਾ ਇੱਕ * ਅਨੁਭਵ ਸੀ।	sense checked / original context
+S10	ਇਸਤਰੀ	ਮਹਿਲਾ	S	P52	ਸਭਾ ਦੀ ਪ੍ਰਧਾਨਗੀ ਇੱਕ * ਨੇ ਕੀਤੀ।	sense checked / original context
+S11	ਇਕਰਾਰ	ਵਚਨ	S	P52	ਮੈਂ ਸਮੇਂ ਸਿਰ ਪਹੁੰਚਣ ਦਾ * ਕੀਤਾ ਸੀ।	sense checked / original context
+S12	ਇਨਸਾਨ	ਮਨੁੱਖ	S	P52	ਹਰ * ਨੂੰ ਆਪਣੀ ਗੱਲ ਕਹਿਣ ਦਾ ਹੱਕ ਹੈ।	sense checked / original context
+S13	ਸਹਾਇਤਾ	ਮਦਦ	S	P52	ਪਿੰਡ ਵਾਸੀਆਂ ਨੇ ਹੜ੍ਹ ਪੀੜਤਾਂ ਨੂੰ ਰਾਸ਼ਨ ਦੇ ਕੇ ਉਨ੍ਹਾਂ ਦੀ * ਕੀਤੀ।	sense checked / original context
+S14	ਸੰਜੋਗ	ਮੇਲ	S	P52	ਕਵਿਤਾ ਵਿੱਚ ਸੁਰ ਅਤੇ ਭਾਵ ਦਾ ਸੋਹਣਾ * ਹੈ।	sense checked / original context
+S15	ਕਮਜ਼ੋਰ	ਨਿਰਬਲ	S	P53	ਲੰਮੀ ਬਿਮਾਰੀ ਮਗਰੋਂ ਉਸ ਦਾ ਸਰੀਰ ਬਹੁਤ * ਹੋ ਗਿਆ।	sense checked / original context
+S16	ਛੋਟਾ	ਨਿੱਕਾ	S	P53	ਚਿੜੀ ਦੀ ਚੁੰਝ ਵਿੱਚ ਇੱਕ * ਜਿਹਾ ਤੀਲਾ ਸੀ।	sense checked / original context
+S17	ਠੀਕ	ਦਰੁਸਤ	S	P53	ਜੋੜ ਮੁੜ ਕਰ ਕੇ ਵੇਖਿਆ ਤਾਂ ਪਹਿਲਾ ਜਵਾਬ ਹੀ * ਨਿਕਲਿਆ।	sense checked / original context
+S18	ਤਰੱਕੀ	ਉੱਨਤੀ	S	P53	ਸਿੰਜਾਈ ਦੇ ਨਵੇਂ ਢੰਗਾਂ ਨਾਲ ਖੇਤੀ ਨੇ ਬਹੁਤ * ਕੀਤੀ।	sense checked / original context
+S19	ਦੋਸਤੀ	ਯਾਰੀ	S	P53	ਦੋਹਾਂ ਦੀ ਸਕੂਲ ਵੇਲੇ ਦੀ * ਅੱਜ ਵੀ ਕਾਇਮ ਹੈ।	sense checked / original context
+S20	ਪਹਿਰਾਵਾ	ਪੁਸ਼ਾਕ	S	P53	ਮੇਲੇ ਵਿੱਚ ਉਸ ਦਾ ਰਵਾਇਤੀ * ਸਭ ਦਾ ਧਿਆਨ ਖਿੱਚ ਰਿਹਾ ਸੀ।	sense checked / original context
+S21	ਪਰਖ	ਜਾਂਚ	S	P53	ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਵਿੱਚ ਪਾਣੀ ਦੀ ਸ਼ੁੱਧਤਾ ਦੀ * ਹੋਈ।	sense checked / original context
+S22	ਮੀਂਹ	ਵਰਖਾ	S	P54	ਰਾਤ ਭਰ * ਪੈਂਦਾ ਰਿਹਾ ਤੇ ਛੱਪੜ ਭਰ ਗਿਆ।	sense checked / original context
+S23	ਮੁਸ਼ਕਲ	ਕਠਨਾਈ	S	P54	ਪੁਲ ਟੁੱਟਣ ਨਾਲ ਪਿੰਡ ਵਾਸੀਆਂ ਨੂੰ ਸ਼ਹਿਰ ਜਾਣ ਵਿੱਚ * ਆਈ।	sense checked / original context
+S24	ਸ਼ਰਮ	ਝਿਜਕ	S	P54	ਪਹਿਲੀ ਵਾਰ ਮੰਚ ਉੱਤੇ ਬੋਲਦਿਆਂ ਉਸ ਨੂੰ * ਮਹਿਸੂਸ ਹੋਈ।	sense checked / original context
+S25	ਫ਼ਿਕਰ	ਚਿੰਤਾ	S	P54	ਬੱਸ ਦੇਰ ਨਾਲ ਆਈ ਤਾਂ ਮਾਂ ਨੂੰ ਬੱਚਿਆਂ ਦਾ * ਹੋਣ ਲੱਗਾ।	sense checked / dotted form differs in text extraction
+S26	ਖ਼ਰਾਬ	ਭੈੜਾ	S	P54	ਮੌਸਮ * ਹੋਣ ਕਾਰਨ ਉਡਾਣ ਰੱਦ ਹੋ ਗਈ।	sense checked / dotted form differs in text extraction
+S27	ਸੂਖਮ	ਬਰੀਕ	S	P53	ਕੱਪੜੇ ਦੀ ਬੁਣਤੀ ਵਿੱਚ ਬਹੁਤ * ਧਾਗਾ ਵਰਤਿਆ ਹੈ।	sense checked / original context
+S28	ਪ੍ਰਸ਼ੰਸਾ	ਵਡਿਆਈ	S	P53	ਅਧਿਆਪਕ ਨੇ ਵਿਦਿਆਰਥੀ ਦੀ ਮਿਹਨਤ ਦੀ * ਕੀਤੀ।	sense checked / original context
+A01	ਅਗਾਂਹ	ਪਿਛਾਂਹ	A	P54	ਉਹ ਦੋ ਕਦਮ * ਵਧਿਆ।	sense checked / original context
+A02	ਅਨੋਖਾ	ਸਧਾਰਨ	A	P54	ਕਾਰੀਗਰ ਨੇ * ਨਮੂਨਾ ਬਣਾਇਆ।	sense checked / original context
+A03	ਉੱਠਣਾ	ਬੈਠਣਾ	A	P54	ਸਭ ਨੂੰ ਕੁਰਸੀ ਤੋਂ * ਪਿਆ।	sense checked / original context
+A04	ਅੰਦਰ	ਬਾਹਰ	A	P54	ਖਿਡਾਰੀ ਮੈਦਾਨ ਦੇ * ਸਨ।	sense checked / original context
+A05	ਉੱਪਰ	ਹੇਠਾਂ	A	P54	ਕਿਤਾਬ ਮੇਜ਼ ਦੇ * ਪਈ ਹੈ।	sense checked / original context
+A06	ਆਕੜ	ਨਿਮਰਤਾ	A	P54	ਉਸ ਦੀ ਬੋਲੀ ਵਿੱਚ * ਸੀ।	sense checked / original context
+A07	ਆਪਣਾ	ਪਰਾਇਆ	A	P54	ਉਹ ਮੈਨੂੰ * ਲੱਗਦਾ ਹੈ।	sense checked / original context
+A08	ਆਮ	ਖ਼ਾਸ	A	P54	ਇਹ ਇੱਕ * ਘਟਨਾ ਸੀ।	sense checked / dotted form differs in text extraction
+A09	ਇੱਧਰ	ਉੱਧਰ	A	P55	ਬੱਚਿਆਂ ਨੂੰ * ਬੁਲਾਓ।	sense checked / original context
+A10	ਕੁੜੱਤਣ	ਮਿਠਾਸ	A	P55	ਉਸ ਦੇ ਬੋਲਾਂ ਵਿੱਚ * ਸੀ।	sense checked / original context
+A11	ਸਰਦੀ	ਗਰਮੀ	A	P55	ਇਸ ਵਾਰ * ਬਹੁਤ ਪਈ।	sense checked / original context
+A12	ਸੰਖੇਪ	ਵਿਸਤਾਰ	A	P55	ਉਸ ਨੇ ਘਟਨਾ ਦਾ ਵੇਰਵਾ * ਵਿੱਚ ਦਿੱਤਾ।	sense checked / original context
+A13	ਖੁੱਲ੍ਹਾ	ਤੰਗ	A	P55	ਇਹ ਰਾਹ ਕਾਫ਼ੀ * ਹੈ।	sense checked / original context
+A14	ਸਾਫ਼	ਮੈਲਾ	A	P55	ਇਹ ਰੁਮਾਲ * ਹੈ।	sense checked / original context
+A15	ਸੁਸਤ	ਚੁਸਤ	A	P55	ਸਵੇਰੇ ਉਹ ਕਾਫ਼ੀ * ਸੀ।	sense checked / original context
+A16	ਘੱਟ	ਵੱਧ	A	P55	ਅੱਜ ਦੁੱਧ ਕੱਲ੍ਹ ਨਾਲੋਂ * ਹੈ।	sense checked / original context
+A17	ਸੁਖੀ	ਦੁਖੀ	A	P55	ਪਰਿਵਾਰ ਹੁਣ * ਹੈ।	sense checked / original context
+A18	ਚੜ੍ਹਦਾ	ਲਹਿੰਦਾ	A	P55	ਉਸ ਨੇ * ਸੂਰਜ ਵੇਖਿਆ।	sense checked / original context
+A19	ਦੇਸੀ	ਵਿਦੇਸੀ	A	P56	ਕਿਸਾਨ ਨੇ * ਬੀਜ ਵਰਤਿਆ।	sense checked / original context
+A20	ਠਰਨਾ	ਤਪਣਾ	A	P56	ਪਾਣੀ ਹੌਲੀ ਹੌਲੀ * ਸ਼ੁਰੂ ਹੋ ਗਿਆ।	sense checked / original context
+A21	ਧਨੀ	ਕੰਗਾਲ	A	P56	ਕਹਾਣੀ ਦਾ ਵਪਾਰੀ ਬਹੁਤ * ਸੀ।	sense checked / original context
+A22	ਭੰਡਣਾ	ਸਲਾਹੁਣਾ	A	P56	ਬਿਨਾਂ ਕਾਰਨ ਕਿਸੇ ਨੂੰ * ਠੀਕ ਨਹੀਂ।	sense checked / original context
+A23	ਭਿੱਜਿਆ	ਸੁੱਕਿਆ	A	P56	ਵਿਹੜੇ ਵਿੱਚ ਪਿਆ ਤੌਲੀਆ * ਹੋਇਆ ਸੀ।	sense checked / original context
+A24	ਮਿੱਤਰ	ਵੈਰੀ	A	P56	ਉਹ ਮੇਰਾ ਪੁਰਾਣਾ * ਹੈ।	sense checked / original context
+A25	ਫੜਨਾ	ਛੱਡਣਾ	A	P56	ਖੇਡ ਵਿੱਚ ਰੱਸੀ ਨੂੰ * ਸੀ।	sense checked / original context
+A26	ਰੱਜਿਆ	ਭੁੱਖਾ	A	P56	ਬੱਚਾ * ਸੀ।	sense checked / original context
+A27	ਬਲਵਾਨ	ਨਿਰਬਲ	A	P56	ਕਹਾਣੀ ਦਾ ਪਾਤਰ ਸਰੀਰਕ ਤੌਰ ਉੱਤੇ * ਸੀ।	sense checked / original context
+A28	ਵਧੀਆ	ਘਟੀਆ	A	P57	ਇਸ ਵਾਰ ਕੱਪੜਾ * ਨਿਕਲਿਆ।	sense checked / original context

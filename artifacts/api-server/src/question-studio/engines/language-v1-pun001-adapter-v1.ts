@@ -15,7 +15,7 @@ import { CP005_FAMILIES, getCP005BreadthReport } from "../../punjabi-v1/packages
 import { CP006_FAMILIES, getCP006BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP006";
 import { CP007_FAMILIES, cp007PairRanks, getCP007BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP007";
 import { CP008_FAMILIES, getCP008BreadthReport, affixRank } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP008";
-import { CP009_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP009";
+import { CP009_FAMILIES, getCP009BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP009";
 import { CP010_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP010";
 import { CP011_FAMILIES, getCP011BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP011";
 import { CP012_FAMILIES, getCP012BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP012";
@@ -92,9 +92,10 @@ const spelling = getCP002BreadthReport();
 const modifiers = getCP005BreadthReport();
 const verbs = getCP006BreadthReport();
 const relations = getCP007BreadthReport();
+const vocabulary = getCP009BreadthReport();
 const affixes = getCP008BreadthReport();
-const FIXED_AUTHORITIES = affixes.totalAtomicAuthorities - 503 + relations.totalAtomicAuthorities - 197 + 3024 - 331 + verbs.totalAtomicAuthorities - 375 - 261 + modifiers.totalAtomicAuthorities + contextCount;
-const FIXED_CAPACITY = affixes.totalSemanticCapacity - 38927 + relations.totalSemanticCapacity - 6459 + 9755410957 - 1462 + verbs.totalSemanticCapacity - 9731687658 - 100333 + modifiers.totalSemanticCapacity + contextCapacity;
+const FIXED_AUTHORITIES = vocabulary.totalAtomicAuthorities - 268 + affixes.totalAtomicAuthorities - 503 + relations.totalAtomicAuthorities - 197 + 3024 - 331 + verbs.totalAtomicAuthorities - 375 - 261 + modifiers.totalAtomicAuthorities + contextCount;
+const FIXED_CAPACITY = vocabulary.totalSemanticCapacity - 66463 + affixes.totalSemanticCapacity - 38927 + relations.totalSemanticCapacity - 6459 + 9755410957 - 1462 + verbs.totalSemanticCapacity - 9731687658 - 100333 + modifiers.totalSemanticCapacity + contextCapacity;
 const finiteSelectors = new Set<string>([
   ...CP015_BATCH_LIMITS.keys(), ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...CP018_BATCH_LIMITS.keys(), ...CP019_BATCH_LIMITS.keys(), ...capacities.keys(),
 ]);
@@ -389,7 +390,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
     // One cursor per family. Walk finite ranks at most once per request.
     const relationCursors = new Map<string,{rank:number; remaining:number; ranks?:number[]}>();
     const relationHistory = used ?? new Set<string>();
-    const affixCursors = new Map<string,number>();
+    const rankCursors = new Map<string,number>();
     let spellingIndex = 0;
     const seenByFamily = new Map<string, Set<string>>();
 
@@ -425,7 +426,8 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       let question = family.generate(generationSeed, difficulty);
       const selector = cp.cpId + "-" + family.familyId;
       const limit = batchLimits.get(selector);
-      if (cp.cpId === "PUN-001-CP008") {
+      if (cp.cpId === "PUN-001-CP008" || cp.cpId === "PUN-001-CP009") {
+        const vocab = cp.cpId === "PUN-001-CP009";
         const mixed=requestedDifficulty==="Mixed" && !!selection.cpId && !selection.familyId;
         const pool=selection.familyId?[family]:cp.families.filter(f=>mixed||f.targetDifficulties.includes(difficulty));
         const order=pool.map((_,i)=>at(pool,pool.indexOf(family)+i));
@@ -433,13 +435,15 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         let found=false;
         for(const candidate of order){
           const id=candidate.familyId;
-          const size=affixes.capacities[id] ?? extraLimits.get(cp.cpId+"-"+id)!;
+          const slot=cp.cpId+"-"+id;
+          const size=(vocab?vocabulary:affixes).capacities[id] ?? extraLimits.get(cp.cpId+"-"+id)!;
           const start=stableSeed(baseSeed+":"+cp.cpId+":"+id)-1;
           const level=candidate.targetDifficulties[0]!;
-          let offset=affixCursors.get(id)??0;
+          let offset=rankCursors.get(slot)??0;
           while(offset<size){
-            const rank=affixRank(id,size,start,offset++);
-            affixCursors.set(id,offset);
+            // 1009 is prime and coprime to each CP009 capacity, including F09.
+            const rank=vocab ? 1+(start+offset++*1009)%size : affixRank(id,size,start,offset++);
+            rankCursors.set(slot,offset);
             const draw=candidate.generate(rank,level);
             const key=punKey(draw.stem,draw.options,draw.id,draw.correctIndex);
             if(batchKeys.has(key)||used?.has(key)||used?.has(punKey(draw.stem,draw.options)))continue;
@@ -454,7 +458,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           }
           if(found)break;
         }
-        if(!found)throw Object.assign(new Error("No unused CP008 questions remain for this selection."),{statusCode:409});
+        if(!found)throw Object.assign(new Error("No unused "+cp.cpId.slice(-5)+" questions remain for this selection."),{statusCode:409});
       } else if (cp.cpId === "PUN-001-CP006") {
         const mixed = requestedDifficulty === "Mixed" && !!selection.cpId && !selection.familyId;
         const pool = selection.familyId ? [family] : cp.families.filter(f =>

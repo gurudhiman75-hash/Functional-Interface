@@ -67,3 +67,25 @@ test("all CP006–009 selectors require approval for release",async()=>{
   assert(result.questions.every(q=>q.humanReviewApproved===false && q.manualApprovalRequired===true && q.questionBankAcceptanceMode==="FULL_RELEASE"));
  }
 });
+
+import {punKey} from "../../../../../question-studio/pun-selection";
+test("CP009 coverage, exclusions, exhaustion and replay for every new selector",async()=>{
+ for(const f of vocab.slice(8)){
+  const req={packageId:"PUN-001",language:"pa" as const,canonicalProblemId:"PUN-001-CP009-"+f.familyId,
+    runtimeMode:"review-only",difficulty:f.targetDifficulties[0]!,seed:"vocabulary",count:14};
+  const first=await adapter.generate(req);
+  const used:string[]=[];
+  while(used.length<f.semanticCapacity){
+   const {questions}=await adapter.generate({...req,punExcludedKeys:used.slice()});
+   assert.equal(questions.length,14);
+   for(const q of questions){
+    assert.equal(q.patternId,req.canonicalProblemId);
+    assert.equal(q.testEligible,false);
+    used.push(punKey(q.stem,q.options,q.questionId,q.correctIndex));
+   }
+  }
+  assert.equal(new Set(used).size,f.semanticCapacity);
+  await assert.rejects(adapter.generate({...req,count:1,punExcludedKeys:used}),{statusCode:409});
+  assert.deepEqual(first,await adapter.generate(req));
+ }
+});

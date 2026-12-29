@@ -7,7 +7,7 @@ const banned=/(ਟਕਸਾਲੀ|ਸਿੱਧੇ ਅਰਥ|ਪ੍ਰਮਾਣ�
 assert.equal(CP009_SYNONYM_AUTHORITIES.length,98);
 assert.equal(CP009_ANTONYM_AUTHORITIES.length,110);
 assert.equal(CP009_ALL_CONTEXT_AUTHORITIES.length,60);
-assert.equal(CP009_FAMILIES.length,8);
+assert.equal(CP009_FAMILIES.length,12);
 
 const synIds=new Set<string>(),heads=new Set<string>();
 let synonymEdges=0,deepSynonyms=0,outsiderCases=0,completionCases=0;
@@ -78,10 +78,10 @@ assert.equal(breadth.synonymEdgeCount,378);
 assert.equal(breadth.deepSynonymAuthorities,86);
 assert.equal(breadth.antonymConceptAuthorities,110);
 assert.equal(breadth.contextAuthorities,60);
-assert.equal(breadth.totalAtomicAuthorities,268);
-assert.equal(breadth.totalSemanticCapacity,66463);
+assert.equal(breadth.totalAtomicAuthorities,324);
+assert.equal(breadth.totalSemanticCapacity,66631);
 
-const expectedCapacity:Record<string,number>={F01:378,F02:110,F03:488,F04:60,F05:392,F06:355,F07:21560,F08:43120};
+const expectedCapacity:Record<string,number>={F01:378,F02:110,F03:488,F04:60,F05:392,F06:355,F07:21560,F08:43120,F10:28,F11:28,F12:56,F13:56};
 const global=new Set<string>(),f08Outcomes=new Set<string>();
 for(const family of CP009_FAMILIES){
  assert.equal(family.semanticCapacity,expectedCapacity[family.familyId],family.familyId+": wrong capacity");
@@ -118,7 +118,52 @@ for(const family of CP009_FAMILIES){
   assert.equal(secondCoverage.size,110,family.familyId+": must reach all antonym authorities");
  }
 }
-assert.equal(global.size,66463);
+assert.equal(global.size,66631);
 assert.equal(f08Outcomes.size,4,"F08 must expose all four truth outcomes");
 console.log("CP009 retrofit exhaustive semantic gates passed: "+global.size+" governed questions");
 console.log(JSON.stringify({...breadth,f08TruthOutcomes:[...f08Outcomes]},null,2));
+
+import { usage } from "./usage";
+import { senses } from "./senses";
+assert.deepEqual(Object.keys(senses).sort(),[...heads].sort());
+for(const a of CP009_ALL_CONTEXT_AUTHORITIES){
+ const pair=[a.termA,a.termB];
+ assert(pair.includes(a.correctTerm)&&pair.some(x=>a.distractors.includes(x)),a.id);
+}
+for(const f of CP009_FAMILIES)assert.notEqual(f.semanticCapacity%1009,0,"CP009 traversal stride must be coprime");
+const indexed=new Map(usage.map(x=>[x[0],x]));
+assert.equal(indexed.size,56);
+for(const [id,page,word,key,others,sentence,why] of usage){
+ assert(page>=51&&page<=57);
+ assert.equal(new Set([word,key,...others]).size,5);
+ assert.equal(sentence.split("*").length,2);
+ assert(!sentence.includes(key),id);
+ assert(why.endsWith("।"));
+}
+for(const f of CP009_FAMILIES.slice(8)){
+ const counts=[0,0,0,0],seen=new Set<string>();
+ for(let seed=1;seed<=f.semanticCapacity;seed++){
+  const q=f.generate(seed,f.targetDifficulties[0]!);
+  assert.deepEqual(q,f.generate(seed,q.difficulty));
+  const rows=q.metadata.authorityIds.map(id=>indexed.get(id)!);
+  const first=rows[0]!;
+  const answer=q.options[q.correctIndex]!;
+  counts[q.correctIndex]!++;
+  if(f.familyId==="F13"){
+   const valid=new Set(rows.map(r=>r[2]+" — "+r[3]));
+   assert.deepEqual(q.options.filter(v=>!valid.has(v)),[answer]);
+   assert(q.explanation.includes(first[3]));
+  }else if(f.familyId==="F12"){
+   const ordered=q.stem.split("\n").slice(0,3).map(line=>rows.find(r=>r[2]===line.slice(3))![3]);
+   assert.equal(answer,ordered.join(" — "));
+   for(const option of q.options)assert.deepEqual(option.split(" — ").sort(),ordered.slice().sort());
+  }else{
+   assert.equal(answer,first[3]);
+   assert(q.stem.includes("‘"+first[2]+"’"));
+   assert(q.explanation.includes(answer));
+  }
+  seen.add(first[0]);
+ }
+ assert.equal(seen.size,f.semanticCapacity);
+ assert(counts.every(n=>n>0));
+}
