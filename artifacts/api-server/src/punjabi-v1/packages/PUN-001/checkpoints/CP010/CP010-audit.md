@@ -23,24 +23,43 @@
 | F13 | Count valid links | 0 | 64 |
 | Total | | 25301 | 25533 |
 
-The new cases support F10–F13. The original pool gains 177 usage notes and 17 definition revisions. Excluding both orders of ਅਤੁੱਲ / ਬੇਮਿਸਾਲ and ਕੁਆਰਾ / ਛੜਾ removes 24 ambiguous ranks. Keep the terms in direct recognition. F08 avoids reusing one wrong answer for both false statements. F13 distributes the four answer counts evenly.
+The new cases support F10–F13. The original pool gains 177 usage notes and 19 definition revisions. Excluding both orders of ਅਤੁੱਲ / ਬੇਮਿਸਾਲ and ਕੁਆਰਾ / ਛੜਾ removes 24 ambiguous ranks. Keep the terms in direct recognition. F08 avoids reusing one wrong answer for both false statements. F13 distributes the four answer counts evenly.
 
-Of 25,293 prior core IDs, 10,056 retain their answer and option index. 15,237 retire and 15,469 enter. Old exclusion lists are not migrated. Previously seen material may recur in revised form. Check replay against the same version.
+Of 25,293 prior core IDs, 10,037 retain their answer and option index. 15,256 retire and 15,488 enter. Old exclusion lists are not migrated. Previously seen material may recur in revised form. Check replay against the same version.
 
 ## Evidence and remaining checks
 
-[Evidence ledger](CP010-evidence.tsv) records intended senses and source locations. P refers to PSEB Class VI grammar, U to the named dictionary via PunjabiPedia, K to the Gurmukhi kinship lessons, M to secondary notes and D to [donor records](CP010-SOURCES.md). References were checked against extracted text. They do not certify every generated option.
+[Evidence ledger](CP010-evidence.tsv) records intended senses and source locations. Each row has a single primary evidence code. Original donor IDs remain in CP010-authorities.ts. All decisions are pending independent human review.
 
-| Group | P | U | K | M | D |
-|---|---:|---:|---:|---:|---:|
-| Original | 20 | 27 | 2 | 51 | 77 |
-| New | 20 | 17 | 0 | 27 | 0 |
+| Code and evidence | Original | Added | Shared F09 |
+|---|---:|---:|---:|
+| P · PSEB textbook | 20 | 20 | 0 |
+| U · named dictionary via PunjabiPedia | 34 | 19 | 1 |
+| K · Gurmukhi kinship lessons | 2 | 0 | 0 |
+| W · Punjabi WordNet via TransLiteral | 7 | 0 | 2 |
+| H · Mahan Kosh via Punjabi.com | 2 | 0 | 0 |
+| G · Brar and Singh glossary | 7 | 1 | 1 |
+| E · indexed dictionary definition only, reopen full entry | 9 | 0 | 0 |
+| M · MockSutra secondary notes | 45 | 24 | 0 |
+| S · community gloss only | 3 | 0 | 0 |
+| D · [donor records](CP010-SOURCES.md) only | 48 | 0 | 0 |
+| N · indexed NIOS example | 0 | 0 | 1 |
+| R · related sense only | 0 | 0 | 1 |
+| F · shared practice only | 0 | 0 | 2 |
 
-Next, independently check the 77 D entries, seek stronger sources for the 78 M entries and review the eight F09 prompts separately. The ledger covers core terms only. Use the [Clerk paper copy, Q94](https://www.careerpower.in/blog/wp-content/uploads/2026/02/14132344/PSSSB-Clerk-5-October-2024-Question-Paper.pdf#page=24) for task style only. Duplicated options in extracted text make it unsuitable for answer verification.
+The follow-up found external evidence of varying strength for 29 of 77 donor-only terms. The 48 remaining D rows still need independent checks. Seek stronger sources for E, M and S. The spelling ਜ਼ਰਖੇਜ corroborates the sense only. The glossary's unrelated meanings for ਮਾਸੀ and ਅਜਰ were excluded.
+
+Reviewed all eight F09 prompts and choices editorially. The example for ਦੁਭਾਸ਼ੀਆ illustrates oral interpretation. The adjective ਬਹੁਭਾਸ਼ੀ still needs a source specifically describing a speaker. Verify ਬੇਨਾਮ for anonymous authorship and ਅਭੂਤਪੂਰਵ for an unprecedented event. Revised explanations for F09 rows 5–7. The eight rows include ਚਸ਼ਮਦੀਦ, already counted among core terms.
+
+The school dictionary includes a handwritten sense under ਖਰੜਾ. Separate a final pen-written copy (ਹੱਥ-ਲਿਖਤ) from a typed draft awaiting edits (ਖਰੜਾ). This changes 81 core IDs from 28cb5cb. The other 25,444 retain their correct answers and indexes. The comparison above uses New-main at 078ad8e4. The examples below were collected in the first pass.
+
+Use the [Clerk paper copy, Q94](https://www.careerpower.in/blog/wp-content/uploads/2026/02/14132344/PSSSB-Clerk-5-October-2024-Question-Paper.pdf#page=24) for task style only. Duplicated options in extracted text make it unsuitable for answer verification.
 
 Overlap is intentional where a different skill is tested, including CP004 inflection, CP008 word formation, CP009 semantic relationships and CP015 time or number. No chapter-wide duplicate clearance is claimed.
 
 ## Validation
+
+Follow-up run with Node 24 and a temporary resolver passed CP010.test.ts including all 25,525 core ranks, 249 evidence rows and eight shared practice rows. The wider suites below were run in the first pass only.
 
 Local Node 24 runs used a temporary TypeScript resolver and isolated unrelated English imports for the composite adapter. 71 tests passed (51 + 14 + 6), with the standalone exhaustive CP010 suite and manual-approval integration also passing. Checked all 25,525 core ranks for repeatability, unique IDs and option sets with their stems, and answer consistency. Shared practice was tested separately. Studio checks cover selection, replay, exclusions, exhaustion and reset. Orthography sampling generated 3,696 questions across 462 families with zero warnings. No full repository typecheck or production release was performed.
 
