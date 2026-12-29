@@ -63,7 +63,7 @@ for(const [cp,capacities] of [
   ["PUN-001-CP017",[28,28,50,100,20,20,5,10,10,21,26,10,72,80,12,24,12,16,16,20,20,15,60,60,16,12,8,32,30,32,16,32]],
   ["PUN-001-CP018",[4,14,44,15,37,14,12,10,20,6,36,216,6,176,64,64,64,64,64,40,40,40,44,15,14,20,20]],
   ["PUN-001-CP019",[96,96,96,12,48,96,48,48,48,24,24,20,446,446,32]],
-  ["PUN-001-CP020",[...Array.from({length:22},(_,i)=>i===3?8:32),640,620,620,620,80,80]],
+  ["PUN-001-CP020",[...Array.from({length:22},(_,i)=>i===3?8:32),640,620,620,620,80,80,112,292]],
 ] as const){
 test(cp+" selects each family without repeating stems and exhausts cleanly",async()=>{
   for(const difficulty of ["Easy","Medium","Hard","Mixed"]){
@@ -114,15 +114,15 @@ test("CP020 covers the full mixed pool even after a difficulty runs out",async()
   const input={...request,canonicalProblemId:"PUN-001-CP020",difficulty:"Mixed",seed:"origins"};
   const history:string[]=[];
   const stems=new Set<string>();
-  while(history.length<3340){
-    const count=Math.min(50,3340-history.length);
+  while(history.length<3744){
+    const count=Math.min(50,3744-history.length);
     const {questions}=await adapter.generate({...input,count,punExcludedKeys:[...history]});
     assert.equal(questions.length,count);
     checkPunBatch(history,questions);
     history.push(...questions.map(key));
     for(const q of questions) stems.add(String(q.stem));
   }
-  assert.equal(stems.size,3340);
+  assert.equal(stems.size,3744);
   await assert.rejects(adapter.generate({...input,count:1,punExcludedKeys:history}),/No unused/);
 });
 

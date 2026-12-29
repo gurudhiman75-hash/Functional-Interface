@@ -10,6 +10,59 @@ import { CP018_FAMILIES } from "../CP018";
 import { CP019_FAMILIES } from "../CP019";
 import { CP020_FAMILIES } from "../CP020";
 
+import { data } from "./cp021-data";
+import { extraForms } from "./cp021";
+
+const pattern = (w: string) => {
+  const [a,b] = w.split("-");
+  if (a === b) return "ਪੂਰੇ ਸ਼ਬਦ ਦਾ ਦੁਹਰਾਅ";
+  if (extraForms.includes(w)) return "ਪਹਿਲੇ ਸ਼ਬਦ ਦੀ ਗੂੰਜ";
+  if ("ਦਿਨ ਸੁੱਖ ਚੰਗਾ ਜਿੱਤ ਲਾਭ ਉੱਚਾ ਛੋਟਾ ਅੰਦਰ ਉੱਪਰ ਅੱਗੇ".split(" ").includes(a!)) return "ਵਿਰੋਧੀ ਅਰਥ";
+  return "ਦੋ ਰਿਸ਼ਤੇ ਜਾਂ ਪਦਵੀਆਂ";
+};
+function check21(f: string, ids: number[], stem: string, options: string[]) {
+  const no = Number(f.slice(1));
+  const lookup = (w: string) => data.find((r) => r[0] === w)!;
+  const quotes = Array.from(stem.matchAll(/‘([^’]+)’/gu), (m) => m[1]!);
+  if (no === 19) return pattern(quotes[0]!);
+  if (no === 20) {
+    const valid = options.filter((w) => pattern(w) === pattern(quotes[0]!));
+    assert.equal(valid.length, 1);
+    return valid[0]!;
+  }
+  if (no === 21) {
+    const label = stem.split(" — ")[1]!.slice(0,-1);
+    const count = stem.split("।")[0]!.split(", ").filter((w) => pattern(w) === label).length;
+    return ["ਕੋਈ ਨਹੀਂ","ਇੱਕ","ਦੋ","ਤਿੰਨ"][count]!;
+  }
+  const [word,cue,context,rule] = data[ids[0]!]!;
+  switch ((no-1)%6) {
+    case 0: assert.equal(quotes[0],cue); return word;
+    case 1: assert.equal(stem,context); return word;
+    case 2: return stem.split("\n").slice(0,2).map((line) => data.find((r) => r[1] === line.slice(3))![0]).join(" / ");
+    case 3: return lookup(quotes[0]!)[1];
+    case 4: {
+      if (cue.includes(" + ")) {
+        const [x,y,z] = rule.split(" ");
+        return x+" + "+y+" → "+z;
+      }
+      const valid = options.filter((o) => {
+        const [w,c] = o.split(" — ");
+        return (lookup(w!)[1] === c) !== stem.includes("ਗ਼ਲਤ");
+      });
+      assert.equal(valid.length,1,stem);
+      return valid[0]!;
+    }
+    default: {
+      const a = lookup(quotes[0]!)[1] === quotes[1];
+      const b = lookup(quotes[2]!)[1] === quotes[3];
+      return a ? (b ? "ਦੋਵੇਂ ਸਹੀ" : "ਸਿਰਫ਼ ਪਹਿਲਾ ਸਹੀ") : b ? "ਸਿਰਫ਼ ਦੂਜਾ ਸਹੀ" : "ਦੋਵੇਂ ਗ਼ਲਤ";
+    }
+  }
+}
+assert.equal(new Set([...data.map((r) => r[0]), ...extraForms]).size,140);
+assert.equal(new Set(data.map((r) => r[1])).size,120);
+
 const normalized = (stem:string)=>stem.normalize("NFC").toLowerCase().replace(/[^a-z0-9\u0900-\u097f\u0a00-\u0a7f]+/g," ").trim();
 const existing = new Set<string>();
 for(const f of [...CP016_FAMILIES,...CP017_FAMILIES,...CP018_FAMILIES,...CP019_FAMILIES]){
@@ -62,7 +115,9 @@ for(const cp of supplements){
       positions[idx]=positions[idx]!+1;
       const [a,b]=(q.authorityIds as string[]).map(v=>Number(v.slice(-3))-1);
       let expected:string;
-      if(n===22){
+      if(n===21){
+        expected=check21(f.familyId,[a!,b!],stem,options);
+      }else if(n===22){
         const [active,passive,v]=voice[a!]!;
         const last=(s:string)=>s.split(" ").at(-1)!.slice(0,-1);
         const kind=a!%2?"ਕਰਮਣੀ ਵਾਚ":"ਕਰਤਰੀ ਵਾਚ";
@@ -93,5 +148,31 @@ for (const cpId of pkg.cpIds.slice(15)) {
   const next = (await adapter.generate({...sample,count:9,punExcludedKeys:keys})).questions;
   assert.ok(next.every(q=>!keys.includes(punKey(q.stem,q.options))));
 }
-assert.equal(stems.size,192);
-console.log("Passed 192 questions, 10 families and 3 new checkpoint rotations");
+assert.equal(stems.size,972);
+console.log("Passed 972 questions, 28 families and 3 new checkpoint rotations");
+
+const cp21Id = "PUN-001-CP021";
+for (const difficulty of ["Easy","Medium","Hard","Mixed"]) {
+  for (let i=0; i<12; i++) {
+    const input = {...request,canonicalProblemId:cp21Id,difficulty,count:50,seed:"cp21-"+i};
+    const { questions } = await adapter.generate(input);
+    const targets = questions.map(q => (q.authorityIds as string[])[0]);
+    assert.equal(new Set(targets).size,50,difficulty+" "+i);
+  }
+  const capacity = difficulty === "Mixed" ? 840 : 280;
+  const history: string[] = [];
+  while (history.length < capacity) {
+    const count = Math.min(50, capacity-history.length);
+    const { questions } = await adapter.generate({...request,canonicalProblemId:cp21Id,
+      difficulty,count,punExcludedKeys:[...history]});
+    assert.equal(questions.length,count);
+    for (const q of questions) {
+      if (difficulty !== "Mixed") assert.equal(q.difficulty,difficulty);
+      history.push(punKey(q.stem,q.options));
+    }
+  }
+  assert.equal(new Set(history).size,capacity);
+  await assert.rejects(adapter.generate({...request,canonicalProblemId:cp21Id,
+    difficulty,count:1,punExcludedKeys:history}),/No unused/);
+}
+console.log("CP021 passed 48 fresh batches and exhaustive exclusion checks");
