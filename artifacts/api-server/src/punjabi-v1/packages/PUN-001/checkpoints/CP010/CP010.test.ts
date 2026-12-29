@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { authoredSets } from "../expansion/practice";
 import assert from "node:assert/strict";
 import { CP010_AUTHORITIES,CP010_DOMAINS,cp010ItemsInDomain } from "./CP010-authorities";
 import { CP010_FAMILIES,getCP010BreadthReport } from "./engine";
@@ -29,6 +31,8 @@ const forbiddenWords=new Set(["ਰੁਦਾਲੀ","ਦਰਸ਼ਨੀਕ","ਛ�
 for(const a of CP010_AUTHORITIES)assert(!forbiddenWords.has(a.wordPa),a.id+": deprecated/ambiguous variant leaked into retrofit");
 
 const expectedCanonical=new Map([
+ ["ਹੱਥ-ਲਿਖਤ","ਕਲਮ ਨਾਲ ਲਿਖੀ ਹੋਈ ਪੋਥੀ ਦੀ ਅੰਤਿਮ ਨਕਲ"],
+ ["ਖਰੜਾ","ਕੰਪਿਊਟਰ ਉੱਤੇ ਟਾਈਪ ਕੀਤੀ ਮੁੱਢਲੀ ਲਿਖਤ ਜਿਸ ਵਿੱਚ ਅਜੇ ਸੋਧਾਂ ਕਰਨੀਆਂ ਹਨ"],
  ["ਅਸਤਬਲ","ਉਹ ਥਾਂ ਜਿੱਥੇ ਘੋੜੇ ਰੱਖੇ ਜਾਂਦੇ ਹਨ"],
  ["ਪੁਸਤਕਾਲਾ","ਉਹ ਥਾਂ ਜਿੱਥੇ ਪੁਸਤਕਾਂ ਪੜ੍ਹਨ ਅਤੇ ਲੈਣ ਲਈ ਰੱਖੀਆਂ ਜਾਂਦੀਆਂ ਹਨ"],
  ["ਵਿਧੁਰ","ਜਿਸ ਪੁਰਸ਼ ਦੀ ਪਤਨੀ ਮਰ ਚੁੱਕੀ ਹੋਵੇ"],
@@ -144,3 +148,30 @@ for(const f of CP010_FAMILIES){
  assert(positions.every(x=>x>0));
 }
 assert.deepEqual(totals,[16,16,16,16]);
+
+// A source must stay attached to the exact question or sense it was checked against.
+const practice = authoredSets.find(s=>s.cp==="CP010" && s.familyId==="F09")!.rows;
+assert.equal(practice.length,8);
+const expectedRows = [
+ ...CP010_AUTHORITIES.map(a=>[a.id,a.wordPa,a.phrasePa]),
+ ...cases.map(c=>[c.id,c.word,c.definition]),
+ ...practice.map(([id,stem,answer])=>[id,answer,stem]),
+];
+const ledger = readFileSync(new URL("./CP010-evidence.tsv",import.meta.url),"utf8")
+ .trimEnd().split(/\r?\n/).slice(1).map(line=>line.split("\t"));
+assert.equal(ledger.length,expectedRows.length);
+const sources = new Map(ledger.map(row=>[row[0],row]));
+assert.equal(sources.size,ledger.length);
+for(const [id,word,sense] of expectedRows){
+ const row = sources.get(id)!;
+ assert.equal(row.length,8,id);
+ assert.deepEqual(row.slice(0,3),[id,word,sense],id);
+ assert(row.every(field=>field.trim().length>0),id);
+ assert.match(row[3]!,/^[PUKMDWEHGSRNF]$/,id);
+ if(!["D","F"].includes(row[3]!))assert.match(row[5]!,/^https?:\/\//,id);
+}
+for(const [id,stem,answer,a,b,c,reason] of practice){
+ assert.equal(new Set([answer,a,b,c].map(x=>x.normalize("NFC").trim())).size,4,id);
+ assert(!stem.includes(answer),id);
+ assert(reason.includes(answer),id);
+}
