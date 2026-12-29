@@ -3458,6 +3458,2324 @@
   }
  },
  {
+  "id": "COM-001-CUR-092",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Memory that loses its contents when the power goes off is called",
+   "options": [
+    "permanent",
+    "magnetic",
+    "volatile",
+    "optical"
+   ],
+   "explanation": "RAM and cache are of this kind."
+  },
+  "hi": {
+   "stem": "बिजली जाने पर जिस मेमोरी की सामग्री मिट जाती है, वह क्या कहलाती है?",
+   "options": [
+    "स्थायी",
+    "चुंबकीय",
+    "वोलेटाइल (अस्थायी)",
+    "ऑप्टिकल"
+   ],
+   "explanation": "RAM और कैश इसी प्रकार की हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਜਲੀ ਜਾਣ ਉੱਤੇ ਜਿਸ ਮੈਮਰੀ ਦੀ ਸਮੱਗਰੀ ਮਿਟ ਜਾਂਦੀ ਹੈ, ਉਹ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਪੱਕੀ",
+    "ਚੁੰਬਕੀ",
+    "ਵੋਲੇਟਾਈਲ (ਆਰਜ਼ੀ)",
+    "ਔਪਟੀਕਲ"
+   ],
+   "explanation": "RAM ਅਤੇ ਕੈਸ਼ ਇਸੇ ਕਿਸਮ ਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-093",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "A clerk is typing a letter that is not yet saved when the power fails. The letter is lost because it was in the",
+   "options": [
+    "ROM",
+    "hard disk",
+    "RAM",
+    "pen drive"
+   ],
+   "explanation": "Saving copies it to the disk."
+  },
+  "hi": {
+   "stem": "क्लर्क पत्र टाइप कर रहा था और सहेजने से पहले बिजली चली गई। पत्र मिट गया, क्योंकि वह कहाँ था?",
+   "options": [
+    "ROM में",
+    "हार्ड डिस्क में",
+    "RAM में",
+    "पेन ड्राइव में"
+   ],
+   "explanation": "सहेजने पर इसकी प्रति डिस्क पर बनती है।"
+  },
+  "pa": {
+   "stem": "ਕਲਰਕ ਚਿੱਠੀ ਟਾਈਪ ਕਰ ਰਿਹਾ ਸੀ ਅਤੇ ਸਾਂਭਣ ਤੋਂ ਪਹਿਲਾਂ ਬਿਜਲੀ ਚਲੀ ਗਈ। ਚਿੱਠੀ ਮਿਟ ਗਈ, ਕਿਉਂਕਿ ਉਹ ਕਿੱਥੇ ਸੀ?",
+   "options": [
+    "ROM ਵਿੱਚ",
+    "ਹਾਰਡ ਡਿਸਕ ਵਿੱਚ",
+    "RAM ਵਿੱਚ",
+    "ਪੈੱਨ ਡਰਾਈਵ ਵਿੱਚ"
+   ],
+   "explanation": "ਸਾਂਭਣ ਨਾਲ ਇਸ ਦੀ ਨਕਲ ਡਿਸਕ ਉੱਤੇ ਬਣਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-094",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-002",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Hard disk, SSD and pen drive are examples of which memory?",
+   "options": [
+    "Secondary",
+    "Primary",
+    "Cache",
+    "Register"
+   ],
+   "explanation": "They keep data for a long time."
+  },
+  "hi": {
+   "stem": "हार्ड डिस्क, SSD और पेन ड्राइव किस मेमोरी के उदाहरण हैं?",
+   "options": [
+    "द्वितीयक",
+    "प्राथमिक",
+    "कैश",
+    "रजिस्टर"
+   ],
+   "explanation": "ये डाटा को लंबे समय तक रखते हैं।"
+  },
+  "pa": {
+   "stem": "ਹਾਰਡ ਡਿਸਕ, SSD ਅਤੇ ਪੈੱਨ ਡਰਾਈਵ ਕਿਸ ਮੈਮਰੀ ਦੀਆਂ ਮਿਸਾਲਾਂ ਹਨ?",
+   "options": [
+    "ਸੈਕੰਡਰੀ",
+    "ਪ੍ਰਾਇਮਰੀ",
+    "ਕੈਸ਼",
+    "ਰਜਿਸਟਰ"
+   ],
+   "explanation": "ਇਹ ਡਾਟੇ ਨੂੰ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਰੱਖਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-095",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which level of cache is the smallest and is nearest to the CPU core?",
+   "options": [
+    "L2",
+    "L3",
+    "L4",
+    "L1"
+   ],
+   "explanation": "L3 is larger, slower and usually shared by all cores."
+  },
+  "hi": {
+   "stem": "कैश का कौन-सा स्तर सबसे छोटा और CPU कोर के सबसे निकट होता है?",
+   "options": [
+    "L2",
+    "L3",
+    "L4",
+    "L1"
+   ],
+   "explanation": "L3 बड़ा और धीमा होता है और सामान्यतः सभी कोर उसे साझा करते हैं।"
+  },
+  "pa": {
+   "stem": "ਕੈਸ਼ ਦਾ ਕਿਹੜਾ ਪੱਧਰ ਸਭ ਤੋਂ ਛੋਟਾ ਅਤੇ CPU ਕੋਰ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "L2",
+    "L3",
+    "L4",
+    "L1"
+   ],
+   "explanation": "L3 ਵੱਡਾ ਅਤੇ ਹੌਲੀ ਹੁੰਦਾ ਹੈ ਅਤੇ ਆਮ ਤੌਰ ਉੱਤੇ ਸਾਰੇ ਕੋਰ ਉਸ ਨੂੰ ਸਾਂਝਾ ਵਰਤਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-096",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What does ROM stand for?",
+   "options": [
+    "Random Only Memory",
+    "Read Only Memory",
+    "Read On Machine",
+    "Run Only Memory"
+   ],
+   "explanation": "It keeps the start-up program of the computer."
+  },
+  "hi": {
+   "stem": "ROM का पूरा नाम क्या है?",
+   "options": [
+    "Random Only Memory",
+    "Read Only Memory",
+    "Read On Machine",
+    "Run Only Memory"
+   ],
+   "explanation": "इसमें कंप्यूटर का शुरुआती प्रोग्राम रहता है।"
+  },
+  "pa": {
+   "stem": "ROM ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "Random Only Memory",
+    "Read Only Memory",
+    "Read On Machine",
+    "Run Only Memory"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਕੰਪਿਊਟਰ ਦਾ ਸ਼ੁਰੂਆਤੀ ਪ੍ਰੋਗਰਾਮ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-097",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which change is most likely to help when a computer becomes slow with many programs open?",
+   "options": [
+    "Adding more RAM",
+    "Using a larger monitor",
+    "Changing the keyboard",
+    "Adding a printer"
+   ],
+   "explanation": "More programs can then stay in the main memory together."
+  },
+  "hi": {
+   "stem": "बहुत-से प्रोग्राम खोलने पर कंप्यूटर धीमा हो जाए, तो किस बदलाव से लाभ की संभावना सबसे अधिक है?",
+   "options": [
+    "अधिक RAM लगाने से",
+    "बड़ा मॉनिटर लगाने से",
+    "कीबोर्ड बदलने से",
+    "प्रिंटर जोड़ने से"
+   ],
+   "explanation": "तब अधिक प्रोग्राम एक साथ मुख्य मेमोरी में रह सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਹੁਤ ਸਾਰੇ ਪ੍ਰੋਗਰਾਮ ਖੋਲ੍ਹਣ ਉੱਤੇ ਕੰਪਿਊਟਰ ਹੌਲੀ ਹੋ ਜਾਵੇ, ਤਾਂ ਕਿਸ ਤਬਦੀਲੀ ਨਾਲ ਲਾਭ ਦੀ ਸੰਭਾਵਨਾ ਸਭ ਤੋਂ ਵੱਧ ਹੈ?",
+   "options": [
+    "ਵੱਧ RAM ਲਾਉਣ ਨਾਲ",
+    "ਵੱਡਾ ਮਾਨੀਟਰ ਲਾਉਣ ਨਾਲ",
+    "ਕੀ-ਬੋਰਡ ਬਦਲਣ ਨਾਲ",
+    "ਪ੍ਰਿੰਟਰ ਜੋੜਨ ਨਾਲ"
+   ],
+   "explanation": "ਫਿਰ ਵੱਧ ਪ੍ਰੋਗਰਾਮ ਇਕੱਠੇ ਮੁੱਖ ਮੈਮਰੀ ਵਿੱਚ ਰਹਿ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-098",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which ROM can be written only once by the user?",
+   "options": [
+    "EPROM",
+    "EEPROM",
+    "PROM",
+    "Flash ROM"
+   ],
+   "explanation": "PROM stands for Programmable Read Only Memory."
+  },
+  "hi": {
+   "stem": "उपयोगकर्ता किस ROM पर केवल एक बार लिख सकता है?",
+   "options": [
+    "EPROM",
+    "EEPROM",
+    "PROM",
+    "Flash ROM"
+   ],
+   "explanation": "PROM का पूरा नाम प्रोग्रामेबल रीड ओनली मेमोरी है।"
+  },
+  "pa": {
+   "stem": "ਵਰਤੋਂਕਾਰ ਕਿਸ ROM ਉੱਤੇ ਸਿਰਫ਼ ਇੱਕ ਵਾਰ ਲਿਖ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "EPROM",
+    "EEPROM",
+    "PROM",
+    "Flash ROM"
+   ],
+   "explanation": "PROM ਦਾ ਪੂਰਾ ਨਾਂ ਪ੍ਰੋਗਰਾਮੇਬਲ ਰੀਡ ਓਨਲੀ ਮੈਮਰੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-099",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which ROM can be erased by electric signals without taking it out of the computer?",
+   "options": [
+    "PROM",
+    "EEPROM",
+    "EPROM",
+    "Mask ROM"
+   ],
+   "explanation": "The first E in its name stands for ‘Electrically’."
+  },
+  "hi": {
+   "stem": "किस ROM को कंप्यूटर से निकाले बिना विद्युत सिग्नल से मिटाया जा सकता है?",
+   "options": [
+    "PROM",
+    "EEPROM",
+    "EPROM",
+    "Mask ROM"
+   ],
+   "explanation": "इसके नाम के पहले E का अर्थ ‘इलेक्ट्रिकली’ है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ROM ਨੂੰ ਕੰਪਿਊਟਰ ਤੋਂ ਕੱਢੇ ਬਿਨਾਂ ਬਿਜਲਈ ਸਿਗਨਲਾਂ ਨਾਲ ਮਿਟਾਇਆ ਜਾ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "PROM",
+    "EEPROM",
+    "EPROM",
+    "Mask ROM"
+   ],
+   "explanation": "ਇਸ ਦੇ ਨਾਂ ਦੇ ਪਹਿਲੇ E ਦਾ ਅਰਥ ‘ਇਲੈਕਟ੍ਰੀਕਲੀ’ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-100",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-005",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which is the usual storage capacity of a CD?",
+   "options": [
+    "4.7 GB",
+    "25 GB",
+    "1.44 MB",
+    "700 MB"
+   ],
+   "explanation": "A single-layer DVD holds 4.7 GB."
+  },
+  "hi": {
+   "stem": "CD की सामान्य भंडारण क्षमता कितनी होती है?",
+   "options": [
+    "4.7 GB",
+    "25 GB",
+    "1.44 MB",
+    "700 MB"
+   ],
+   "explanation": "एक परत वाली DVD में 4.7 GB आता है।"
+  },
+  "pa": {
+   "stem": "CD ਦੀ ਆਮ ਸਟੋਰੇਜ ਸਮਰੱਥਾ ਕਿੰਨੀ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "4.7 GB",
+    "25 GB",
+    "1.44 MB",
+    "700 MB"
+   ],
+   "explanation": "ਇੱਕ ਪਰਤ ਵਾਲੀ DVD ਵਿੱਚ 4.7 GB ਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-101",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In CD-RW, what do the letters RW mean?",
+   "options": [
+    "Read Wide",
+    "Random Write",
+    "Read and Wait",
+    "Rewritable"
+   ],
+   "explanation": "A CD-R can be written only once."
+  },
+  "hi": {
+   "stem": "CD-RW में RW का अर्थ क्या है?",
+   "options": [
+    "रीड वाइड",
+    "रैंडम राइट",
+    "रीड एंड वेट",
+    "रीराइटेबल (फिर से लिखने योग्य)"
+   ],
+   "explanation": "CD-R पर केवल एक बार लिखा जा सकता है।"
+  },
+  "pa": {
+   "stem": "CD-RW ਵਿੱਚ RW ਦਾ ਅਰਥ ਕੀ ਹੈ?",
+   "options": [
+    "ਰੀਡ ਵਾਈਡ",
+    "ਰੈਂਡਮ ਰਾਈਟ",
+    "ਰੀਡ ਐਂਡ ਵੇਟ",
+    "ਰੀਰਾਈਟੇਬਲ (ਮੁੜ ਲਿਖਣ ਯੋਗ)"
+   ],
+   "explanation": "CD-R ਉੱਤੇ ਸਿਰਫ਼ ਇੱਕ ਵਾਰ ਲਿਖਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-102",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which memory costs the most for each byte?",
+   "options": [
+    "Hard disk",
+    "Register",
+    "RAM",
+    "DVD"
+   ],
+   "explanation": "Faster memory is generally smaller and dearer."
+  },
+  "hi": {
+   "stem": "प्रति बाइट सबसे महँगी मेमोरी कौन-सी है?",
+   "options": [
+    "हार्ड डिस्क",
+    "रजिस्टर",
+    "RAM",
+    "DVD"
+   ],
+   "explanation": "तेज मेमोरी सामान्यतः छोटी और महँगी होती है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਤੀ ਬਾਈਟ ਸਭ ਤੋਂ ਮਹਿੰਗੀ ਮੈਮਰੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "ਹਾਰਡ ਡਿਸਕ",
+    "ਰਜਿਸਟਰ",
+    "RAM",
+    "DVD"
+   ],
+   "explanation": "ਤੇਜ਼ ਮੈਮਰੀ ਆਮ ਤੌਰ ਉੱਤੇ ਛੋਟੀ ਅਤੇ ਮਹਿੰਗੀ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-103",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The time taken by the head of a hard disk to reach the required track is called",
+   "options": [
+    "boot time",
+    "response time",
+    "seek time",
+    "idle time"
+   ],
+   "explanation": "Waiting for the sector to turn under the head is latency."
+  },
+  "hi": {
+   "stem": "हार्ड डिस्क के हेड को सही ट्रैक तक पहुँचने में लगा समय क्या कहलाता है?",
+   "options": [
+    "बूट टाइम",
+    "रिस्पॉन्स टाइम",
+    "सीक टाइम",
+    "आइडल टाइम"
+   ],
+   "explanation": "सेक्टर के हेड के नीचे आने की प्रतीक्षा को लेटेंसी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਹਾਰਡ ਡਿਸਕ ਦੇ ਹੈੱਡ ਨੂੰ ਸਹੀ ਟ੍ਰੈਕ ਤੱਕ ਪਹੁੰਚਣ ਵਿੱਚ ਲੱਗਾ ਸਮਾਂ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਬੂਟ ਟਾਈਮ",
+    "ਰਿਸਪੌਂਸ ਟਾਈਮ",
+    "ਸੀਕ ਟਾਈਮ",
+    "ਆਈਡਲ ਟਾਈਮ"
+   ],
+   "explanation": "ਸੈਕਟਰ ਦੇ ਹੈੱਡ ਹੇਠ ਆਉਣ ਦੀ ਉਡੀਕ ਨੂੰ ਲੇਟੈਂਸੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-104",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The speed at which the plates of a hard disk turn is given in",
+   "options": [
+    "RPM",
+    "DPI",
+    "PPM",
+    "GHz"
+   ],
+   "explanation": "Common speeds are 5400 and 7200 turns a minute."
+  },
+  "hi": {
+   "stem": "हार्ड डिस्क की प्लेटों के घूमने की गति किसमें बताई जाती है?",
+   "options": [
+    "RPM",
+    "DPI",
+    "PPM",
+    "GHz"
+   ],
+   "explanation": "सामान्य गति 5400 और 7200 चक्कर प्रति मिनट है।"
+  },
+  "pa": {
+   "stem": "ਹਾਰਡ ਡਿਸਕ ਦੀਆਂ ਪਲੇਟਾਂ ਦੇ ਘੁੰਮਣ ਦੀ ਰਫ਼ਤਾਰ ਕਿਸ ਵਿੱਚ ਦੱਸੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "RPM",
+    "DPI",
+    "PPM",
+    "GHz"
+   ],
+   "explanation": "ਆਮ ਰਫ਼ਤਾਰ 5400 ਅਤੇ 7200 ਚੱਕਰ ਪ੍ਰਤੀ ਮਿੰਟ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-105",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. SRAM is faster than DRAM. 2. DRAM is used as main memory. 3. SRAM needs constant refreshing. Which are correct?",
+   "options": [
+    "2 and 3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It is DRAM that needs refreshing."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. SRAM, DRAM से तेज है। 2. DRAM मुख्य मेमोरी में लगती है। 3. SRAM को लगातार रिफ्रेश करना पड़ता है। कौन-से सही हैं?",
+   "options": [
+    "केवल 2 और 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "रिफ्रेश DRAM को करना पड़ता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. SRAM, DRAM ਤੋਂ ਤੇਜ਼ ਹੈ। 2. DRAM ਮੁੱਖ ਮੈਮਰੀ ਵਿੱਚ ਲੱਗਦੀ ਹੈ। 3. SRAM ਨੂੰ ਲਗਾਤਾਰ ਰਿਫ੍ਰੈੱਸ਼ ਕਰਨਾ ਪੈਂਦਾ ਹੈ। ਕਿਹੜੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਰਿਫ੍ਰੈੱਸ਼ DRAM ਨੂੰ ਕਰਨਾ ਪੈਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-106",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-001",
+  "qlId": "COM-001-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "How many 8 MB songs can be stored on a 16 GB pen drive?",
+   "options": [
+    "1024",
+    "2000",
+    "4096",
+    "2048"
+   ],
+   "explanation": "16 × 1024 = 16384 MB, and 16384 ÷ 8 = 2048."
+  },
+  "hi": {
+   "stem": "16 GB की पेन ड्राइव में 8 MB वाले कितने गाने आ सकते हैं?",
+   "options": [
+    "1024",
+    "2000",
+    "4096",
+    "2048"
+   ],
+   "explanation": "16 × 1024 = 16384 MB, और 16384 ÷ 8 = 2048।"
+  },
+  "pa": {
+   "stem": "16 GB ਦੀ ਪੈੱਨ ਡਰਾਈਵ ਵਿੱਚ 8 MB ਵਾਲੇ ਕਿੰਨੇ ਗਾਣੇ ਆ ਸਕਦੇ ਹਨ?",
+   "options": [
+    "1024",
+    "2000",
+    "4096",
+    "2048"
+   ],
+   "explanation": "16 × 1024 = 16384 MB, ਅਤੇ 16384 ÷ 8 = 2048।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-107",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-002",
+  "qlId": "COM-001-CP-002-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The physical parts of a computer that can be touched are called",
+   "options": [
+    "hardware",
+    "software",
+    "firmware",
+    "data"
+   ],
+   "explanation": "The keyboard and the monitor are examples."
+  },
+  "hi": {
+   "stem": "कंप्यूटर के जिन भागों को छुआ जा सकता है, वे क्या कहलाते हैं?",
+   "options": [
+    "हार्डवेयर",
+    "सॉफ्टवेयर",
+    "फर्मवेयर",
+    "डाटा"
+   ],
+   "explanation": "कीबोर्ड और मॉनिटर इसके उदाहरण हैं।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਿਊਟਰ ਦੇ ਜਿਨ੍ਹਾਂ ਹਿੱਸਿਆਂ ਨੂੰ ਛੂਹਿਆ ਜਾ ਸਕਦਾ ਹੈ, ਉਹ ਕੀ ਕਹਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਹਾਰਡਵੇਅਰ",
+    "ਸਾਫ਼ਟਵੇਅਰ",
+    "ਫਰਮਵੇਅਰ",
+    "ਡਾਟਾ"
+   ],
+   "explanation": "ਕੀ-ਬੋਰਡ ਅਤੇ ਮਾਨੀਟਰ ਇਸ ਦੀਆਂ ਮਿਸਾਲਾਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-108",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-002",
+  "qlId": "COM-001-CP-002-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which of these is NOT a feature of a computer?",
+   "options": [
+    "High speed",
+    "Accuracy",
+    "Thinking and feeling on its own",
+    "Large storage"
+   ],
+   "explanation": "It can only follow the instructions given to it."
+  },
+  "hi": {
+   "stem": "इनमें से कंप्यूटर की विशेषता कौन-सी नहीं है?",
+   "options": [
+    "तेज गति",
+    "शुद्धता",
+    "स्वयं सोचना और महसूस करना",
+    "अधिक भंडारण"
+   ],
+   "explanation": "यह केवल दिए गए निर्देशों पर चलता है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੰਪਿਊਟਰ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਕਿਹੜੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਤੇਜ਼ ਰਫ਼ਤਾਰ",
+    "ਸ਼ੁੱਧਤਾ",
+    "ਆਪ ਸੋਚਣਾ ਅਤੇ ਮਹਿਸੂਸ ਕਰਨਾ",
+    "ਵੱਧ ਸਟੋਰੇਜ"
+   ],
+   "explanation": "ਇਹ ਸਿਰਫ਼ ਦਿੱਤੀਆਂ ਹਦਾਇਤਾਂ ਉੱਤੇ ਚੱਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-109",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-002",
+  "qlId": "COM-001-CP-002-QL-002",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What does CPU stand for?",
+   "options": [
+    "Computer Processing Unit",
+    "Central Program Unit",
+    "Central Processing Unit",
+    "Control Processing Unit"
+   ],
+   "explanation": "It is made on a chip called the microprocessor."
+  },
+  "hi": {
+   "stem": "CPU का पूरा नाम क्या है?",
+   "options": [
+    "Computer Processing Unit",
+    "Central Program Unit",
+    "Central Processing Unit",
+    "Control Processing Unit"
+   ],
+   "explanation": "यह माइक्रोप्रोसेसर नामक चिप पर बनी होती है।"
+  },
+  "pa": {
+   "stem": "CPU ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "Computer Processing Unit",
+    "Central Program Unit",
+    "Central Processing Unit",
+    "Control Processing Unit"
+   ],
+   "explanation": "ਇਹ ਮਾਈਕਰੋਪ੍ਰੋਸੈੱਸਰ ਨਾਂ ਦੀ ਚਿੱਪ ਉੱਤੇ ਬਣੀ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-110",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-002",
+  "qlId": "COM-001-CP-002-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which of these companies makes processors for computers?",
+   "options": [
+    "Intel",
+    "Adobe",
+    "Wikipedia",
+    "Oracle"
+   ],
+   "explanation": "AMD and Qualcomm also design processors."
+  },
+  "hi": {
+   "stem": "इनमें से कंप्यूटर के प्रोसेसर कौन-सी कंपनी बनाती है?",
+   "options": [
+    "Intel",
+    "Adobe",
+    "Wikipedia",
+    "Oracle"
+   ],
+   "explanation": "AMD और Qualcomm भी प्रोसेसर बनाने से जुड़ी हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੰਪਿਊਟਰ ਦੇ ਪ੍ਰੋਸੈੱਸਰ ਕਿਹੜੀ ਕੰਪਨੀ ਬਣਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "Intel",
+    "Adobe",
+    "Wikipedia",
+    "Oracle"
+   ],
+   "explanation": "AMD ਅਤੇ Qualcomm ਵੀ ਪ੍ਰੋਸੈੱਸਰ ਬਣਾਉਣ ਨਾਲ ਜੁੜੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-111",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-002",
+  "qlId": "COM-001-CP-002-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In a ‘64-bit processor’, the number 64 tells",
+   "options": [
+    "how many cores it has",
+    "the price of the chip",
+    "the size of the hard disk",
+    "how many bits it handles at one time"
+   ],
+   "explanation": "This size is called the word length."
+  },
+  "hi": {
+   "stem": "‘64-बिट प्रोसेसर’ में 64 क्या बताता है?",
+   "options": [
+    "उसमें कितने कोर हैं",
+    "चिप का मूल्य",
+    "हार्ड डिस्क का आकार",
+    "वह एक बार में कितने बिट सँभालता है"
+   ],
+   "explanation": "इस आकार को वर्ड लेंथ कहते हैं।"
+  },
+  "pa": {
+   "stem": "‘64-ਬਿੱਟ ਪ੍ਰੋਸੈੱਸਰ’ ਵਿੱਚ 64 ਕੀ ਦੱਸਦਾ ਹੈ?",
+   "options": [
+    "ਉਸ ਵਿੱਚ ਕਿੰਨੇ ਕੋਰ ਹਨ",
+    "ਚਿੱਪ ਦਾ ਮੁੱਲ",
+    "ਹਾਰਡ ਡਿਸਕ ਦਾ ਆਕਾਰ",
+    "ਉਹ ਇੱਕ ਵਾਰ ਵਿੱਚ ਕਿੰਨੇ ਬਿੱਟ ਸੰਭਾਲਦਾ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਆਕਾਰ ਨੂੰ ਵਰਡ ਲੈਂਥ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-112",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-002",
+  "qlId": "COM-001-CP-002-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What does ALU stand for?",
+   "options": [
+    "Automatic Logic Unit",
+    "Arithmetic Logic Unit",
+    "Array Logic Unit",
+    "Arithmetic Local Unit"
+   ],
+   "explanation": "It is a part of the CPU."
+  },
+  "hi": {
+   "stem": "ALU का पूरा नाम क्या है?",
+   "options": [
+    "Automatic Logic Unit",
+    "Arithmetic Logic Unit",
+    "Array Logic Unit",
+    "Arithmetic Local Unit"
+   ],
+   "explanation": "यह CPU का एक भाग है।"
+  },
+  "pa": {
+   "stem": "ALU ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "Automatic Logic Unit",
+    "Arithmetic Logic Unit",
+    "Array Logic Unit",
+    "Arithmetic Local Unit"
+   ],
+   "explanation": "ਇਹ CPU ਦਾ ਇੱਕ ਹਿੱਸਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-113",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-002",
+  "qlId": "COM-001-CP-002-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider these statements about the Control Unit. 1. It decodes instructions. 2. It adds numbers. 3. It tells other parts when to work. Which are correct?",
+   "options": [
+    "1 and 3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Adding numbers is the work of the ALU."
+  },
+  "hi": {
+   "stem": "कंट्रोल यूनिट के बारे में कथन देखिए। 1. यह निर्देशों को डिकोड करती है। 2. यह संख्याएँ जोड़ती है। 3. यह दूसरे भागों को बताती है कि कब काम करना है। कौन-से सही हैं?",
+   "options": [
+    "केवल 1 और 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "संख्याएँ जोड़ना ALU का काम है।"
+  },
+  "pa": {
+   "stem": "ਕੰਟਰੋਲ ਯੂਨਿਟ ਬਾਰੇ ਬਿਆਨ ਵੇਖੋ। 1. ਇਹ ਹਦਾਇਤਾਂ ਨੂੰ ਡੀਕੋਡ ਕਰਦੀ ਹੈ। 2. ਇਹ ਸੰਖਿਆਵਾਂ ਜੋੜਦੀ ਹੈ। 3. ਇਹ ਦੂਜੇ ਹਿੱਸਿਆਂ ਨੂੰ ਦੱਸਦੀ ਹੈ ਕਿ ਕਦੋਂ ਕੰਮ ਕਰਨਾ ਹੈ। ਕਿਹੜੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਸੰਖਿਆਵਾਂ ਜੋੜਨਾ ALU ਦਾ ਕੰਮ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-114",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-003",
+  "qlId": "COM-001-CP-003-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which is the longest key on a normal keyboard?",
+   "options": [
+    "Enter",
+    "Shift",
+    "Spacebar",
+    "Tab"
+   ],
+   "explanation": "It leaves a blank space between two words."
+  },
+  "hi": {
+   "stem": "सामान्य कीबोर्ड की सबसे लंबी कुंजी कौन-सी है?",
+   "options": [
+    "Enter",
+    "Shift",
+    "Spacebar",
+    "Tab"
+   ],
+   "explanation": "यह दो शब्दों के बीच खाली जगह छोड़ती है।"
+  },
+  "pa": {
+   "stem": "ਆਮ ਕੀ-ਬੋਰਡ ਦੀ ਸਭ ਤੋਂ ਲੰਮੀ ਕੀ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "Enter",
+    "Shift",
+    "Spacebar",
+    "Tab"
+   ],
+   "explanation": "ਇਹ ਦੋ ਸ਼ਬਦਾਂ ਵਿਚਕਾਰ ਖ਼ਾਲੀ ਥਾਂ ਛੱਡਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-115",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-003",
+  "qlId": "COM-001-CP-003-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which key is used to type all letters in capitals without holding it down?",
+   "options": [
+    "Ctrl",
+    "Caps Lock",
+    "Num Lock",
+    "Alt"
+   ],
+   "explanation": "It works as an on-off key. Such a key is called a toggle key."
+  },
+  "hi": {
+   "stem": "किस कुंजी को दबाए रखे बिना सभी अक्षर बड़े (कैपिटल) टाइप होते हैं?",
+   "options": [
+    "Ctrl",
+    "Caps Lock",
+    "Num Lock",
+    "Alt"
+   ],
+   "explanation": "यह चालू-बंद होने वाली कुंजी है। ऐसी कुंजी को टॉगल की कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਕੀ ਨੂੰ ਦੱਬੀ ਰੱਖੇ ਬਿਨਾਂ ਸਾਰੇ ਅੱਖਰ ਵੱਡੇ (ਕੈਪੀਟਲ) ਟਾਈਪ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "Ctrl",
+    "Caps Lock",
+    "Num Lock",
+    "Alt"
+   ],
+   "explanation": "ਇਹ ਚਾਲੂ-ਬੰਦ ਹੋਣ ਵਾਲੀ ਕੀ ਹੈ। ਅਜਿਹੀ ਕੀ ਨੂੰ ਟੌਗਲ ਕੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-116",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-003",
+  "qlId": "COM-001-CP-003-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The name QWERTY of the common keyboard comes from",
+   "options": [
+    "its inventor’s name",
+    "the company that made it",
+    "its first six function keys",
+    "the first six letters of its top letter row"
+   ],
+   "explanation": "The layout was made for typewriters by C. L. Sholes."
+  },
+  "hi": {
+   "stem": "सामान्य कीबोर्ड का नाम QWERTY कैसे पड़ा?",
+   "options": [
+    "आविष्कारक के नाम से",
+    "बनाने वाली कंपनी के नाम से",
+    "पहली छह फंक्शन कुंजियों से",
+    "अक्षरों की ऊपरी पंक्ति के पहले छह अक्षरों से"
+   ],
+   "explanation": "यह क्रम टाइपराइटर के लिए सी. एल. शोल्स ने बनाया था।"
+  },
+  "pa": {
+   "stem": "ਆਮ ਕੀ-ਬੋਰਡ ਦਾ ਨਾਂ QWERTY ਕਿਵੇਂ ਪਿਆ?",
+   "options": [
+    "ਕਾਢਕਾਰ ਦੇ ਨਾਂ ਤੋਂ",
+    "ਬਣਾਉਣ ਵਾਲੀ ਕੰਪਨੀ ਦੇ ਨਾਂ ਤੋਂ",
+    "ਪਹਿਲੀਆਂ ਛੇ ਫੰਕਸ਼ਨ ਕੀਆਂ ਤੋਂ",
+    "ਅੱਖਰਾਂ ਦੀ ਉੱਪਰਲੀ ਕਤਾਰ ਦੇ ਪਹਿਲੇ ਛੇ ਅੱਖਰਾਂ ਤੋਂ"
+   ],
+   "explanation": "ਇਹ ਤਰਤੀਬ ਟਾਈਪਰਾਈਟਰ ਲਈ ਸੀ. ਐੱਲ. ਸ਼ੋਲਜ਼ ਨੇ ਬਣਾਈ ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-117",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-003",
+  "qlId": "COM-001-CP-003-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Holding down the left mouse button and moving an item to another place is called",
+   "options": [
+    "right-click",
+    "scrolling",
+    "double-click",
+    "drag and drop"
+   ],
+   "explanation": "A right-click opens a shortcut menu."
+  },
+  "hi": {
+   "stem": "माउस का बायाँ बटन दबाए रखकर वस्तु को दूसरी जगह ले जाना क्या कहलाता है?",
+   "options": [
+    "राइट क्लिक",
+    "स्क्रॉलिंग",
+    "डबल क्लिक",
+    "ड्रैग एंड ड्रॉप"
+   ],
+   "explanation": "राइट क्लिक से शॉर्टकट मेन्यू खुलता है।"
+  },
+  "pa": {
+   "stem": "ਮਾਊਸ ਦਾ ਖੱਬਾ ਬਟਨ ਦੱਬੀ ਰੱਖ ਕੇ ਵਸਤੂ ਨੂੰ ਦੂਜੀ ਥਾਂ ਲੈ ਜਾਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਰਾਈਟ ਕਲਿੱਕ",
+    "ਸਕਰੋਲਿੰਗ",
+    "ਡਬਲ ਕਲਿੱਕ",
+    "ਡਰੈਗ ਐਂਡ ਡਰੌਪ"
+   ],
+   "explanation": "ਰਾਈਟ ਕਲਿੱਕ ਨਾਲ ਸ਼ਾਰਟਕੱਟ ਮੀਨੂ ਖੁੱਲ੍ਹਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-118",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-003",
+  "qlId": "COM-001-CP-003-QL-002",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which device puts a live picture of a person into the computer for a video call?",
+   "options": [
+    "Projector",
+    "Webcam",
+    "Plotter",
+    "Speaker"
+   ],
+   "explanation": "It is an input device."
+  },
+  "hi": {
+   "stem": "वीडियो कॉल के लिए व्यक्ति का सीधा चित्र कंप्यूटर में कौन-सा उपकरण डालता है?",
+   "options": [
+    "प्रोजेक्टर",
+    "वेबकैम",
+    "प्लॉटर",
+    "स्पीकर"
+   ],
+   "explanation": "यह इनपुट उपकरण है।"
+  },
+  "pa": {
+   "stem": "ਵੀਡੀਓ ਕਾਲ ਲਈ ਵਿਅਕਤੀ ਦੀ ਸਿੱਧੀ ਤਸਵੀਰ ਕੰਪਿਊਟਰ ਵਿੱਚ ਕਿਹੜਾ ਯੰਤਰ ਪਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪ੍ਰੋਜੈਕਟਰ",
+    "ਵੈੱਬਕੈਮ",
+    "ਪਲੌਟਰ",
+    "ਸਪੀਕਰ"
+   ],
+   "explanation": "ਇਹ ਇਨਪੁਟ ਯੰਤਰ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-119",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-003",
+  "qlId": "COM-001-CP-003-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The black and white lines printed on goods in a shop are called a",
+   "options": [
+    "hologram",
+    "watermark",
+    "barcode",
+    "pixel"
+   ],
+   "explanation": "A reader uses light to read the item number."
+  },
+  "hi": {
+   "stem": "दुकान के सामान पर छपी काली-सफेद रेखाएँ क्या कहलाती हैं?",
+   "options": [
+    "होलोग्राम",
+    "वॉटरमार्क",
+    "बारकोड",
+    "पिक्सेल"
+   ],
+   "explanation": "रीडर प्रकाश की सहायता से वस्तु की संख्या पढ़ता है।"
+  },
+  "pa": {
+   "stem": "ਦੁਕਾਨ ਦੇ ਸਮਾਨ ਉੱਤੇ ਛਪੀਆਂ ਕਾਲੀਆਂ-ਚਿੱਟੀਆਂ ਲਕੀਰਾਂ ਕੀ ਕਹਾਉਂਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਹੋਲੋਗ੍ਰਾਮ",
+    "ਵਾਟਰਮਾਰਕ",
+    "ਬਾਰਕੋਡ",
+    "ਪਿਕਸਲ"
+   ],
+   "explanation": "ਰੀਡਰ ਪ੍ਰਕਾਸ਼ ਦੀ ਮਦਦ ਨਾਲ ਵਸਤੂ ਦਾ ਨੰਬਰ ਪੜ੍ਹਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-120",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-003",
+  "qlId": "COM-001-CP-003-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What does OMR stand for?",
+   "options": [
+    "Optical Mark Recognition",
+    "Optical Memory Reader",
+    "Open Mark Recorder",
+    "Online Marks Report"
+   ],
+   "explanation": "OCR reads printed letters, while OMR reads only marks."
+  },
+  "hi": {
+   "stem": "OMR का पूरा नाम क्या है?",
+   "options": [
+    "Optical Mark Recognition",
+    "Optical Memory Reader",
+    "Open Mark Recorder",
+    "Online Marks Report"
+   ],
+   "explanation": "OCR छपे अक्षर पढ़ता है, जबकि OMR केवल निशान पढ़ता है।"
+  },
+  "pa": {
+   "stem": "OMR ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "Optical Mark Recognition",
+    "Optical Memory Reader",
+    "Open Mark Recorder",
+    "Online Marks Report"
+   ],
+   "explanation": "OCR ਛਪੇ ਅੱਖਰ ਪੜ੍ਹਦਾ ਹੈ, ਜਦਕਿ OMR ਸਿਰਫ਼ ਨਿਸ਼ਾਨ ਪੜ੍ਹਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-121",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-003",
+  "qlId": "COM-001-CP-003-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "FASTag on a car pays toll without stopping because it uses",
+   "options": [
+    "MICR",
+    "RFID",
+    "OCR",
+    "Bluetooth"
+   ],
+   "explanation": "The reader at the toll plaza picks up radio waves from the tag."
+  },
+  "hi": {
+   "stem": "कार पर लगा FASTag बिना रुके टोल किस तकनीक से चुकाता है?",
+   "options": [
+    "MICR",
+    "RFID",
+    "OCR",
+    "Bluetooth"
+   ],
+   "explanation": "टोल प्लाजा का रीडर टैग की रेडियो तरंगें पढ़ता है।"
+  },
+  "pa": {
+   "stem": "ਕਾਰ ਉੱਤੇ ਲੱਗਾ FASTag ਬਿਨਾਂ ਰੁਕੇ ਟੋਲ ਕਿਸ ਤਕਨੀਕ ਨਾਲ ਭਰਦਾ ਹੈ?",
+   "options": [
+    "MICR",
+    "RFID",
+    "OCR",
+    "Bluetooth"
+   ],
+   "explanation": "ਟੋਲ ਪਲਾਜ਼ੇ ਦਾ ਰੀਡਰ ਟੈਗ ਦੀਆਂ ਰੇਡੀਓ ਤਰੰਗਾਂ ਪੜ੍ਹਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-122",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-003",
+  "qlId": "COM-001-CP-003-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which device lets an artist draw on a flat pad with a special pen?",
+   "options": [
+    "Trackball",
+    "Plotter",
+    "Projector",
+    "Graphics tablet"
+   ],
+   "explanation": "It is also called a digitizer."
+  },
+  "hi": {
+   "stem": "कलाकार किस उपकरण पर विशेष पेन से समतल पैड पर चित्र बनाता है?",
+   "options": [
+    "ट्रैकबॉल",
+    "प्लॉटर",
+    "प्रोजेक्टर",
+    "ग्राफिक्स टैबलेट"
+   ],
+   "explanation": "इसे डिजिटाइजर भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਲਾਕਾਰ ਕਿਸ ਯੰਤਰ ਉੱਤੇ ਖ਼ਾਸ ਪੈੱਨ ਨਾਲ ਪੱਧਰੇ ਪੈਡ ਉੱਤੇ ਤਸਵੀਰ ਬਣਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਟ੍ਰੈਕਬਾਲ",
+    "ਪਲੌਟਰ",
+    "ਪ੍ਰੋਜੈਕਟਰ",
+    "ਗ੍ਰਾਫ਼ਿਕਸ ਟੈਬਲੈੱਟ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਡਿਜੀਟਾਈਜ਼ਰ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-123",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-004",
+  "qlId": "COM-001-CP-004-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Output printed on paper is called",
+   "options": [
+    "hard copy",
+    "soft copy",
+    "backup copy",
+    "blind copy"
+   ],
+   "explanation": "It can be read without a computer."
+  },
+  "hi": {
+   "stem": "कागज पर छपा आउटपुट क्या कहलाता है?",
+   "options": [
+    "हार्ड कॉपी",
+    "सॉफ्ट कॉपी",
+    "बैकअप कॉपी",
+    "ब्लाइंड कॉपी"
+   ],
+   "explanation": "इसे कंप्यूटर के बिना पढ़ा जा सकता है।"
+  },
+  "pa": {
+   "stem": "ਕਾਗ਼ਜ਼ ਉੱਤੇ ਛਪਿਆ ਆਊਟਪੁਟ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਹਾਰਡ ਕਾਪੀ",
+    "ਸਾਫ਼ਟ ਕਾਪੀ",
+    "ਬੈਕਅੱਪ ਕਾਪੀ",
+    "ਬਲਾਈਂਡ ਕਾਪੀ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਕੰਪਿਊਟਰ ਤੋਂ ਬਿਨਾਂ ਪੜ੍ਹਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-124",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-004",
+  "qlId": "COM-001-CP-004-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In a screen resolution of 1920 × 1080, the number 1920 shows the pixels",
+   "options": [
+    "down the height",
+    "in one inch",
+    "across the width",
+    "in the whole screen"
+   ],
+   "explanation": "This resolution is called Full HD."
+  },
+  "hi": {
+   "stem": "1920 × 1080 रिजोल्यूशन में 1920 किन पिक्सेलों की संख्या है?",
+   "options": [
+    "ऊँचाई के",
+    "एक इंच के",
+    "चौड़ाई के",
+    "पूरी स्क्रीन के"
+   ],
+   "explanation": "इस रिजोल्यूशन को फुल HD कहते हैं।"
+  },
+  "pa": {
+   "stem": "1920 × 1080 ਰੈਜ਼ੋਲੂਸ਼ਨ ਵਿੱਚ 1920 ਕਿਹੜੇ ਪਿਕਸਲਾਂ ਦੀ ਗਿਣਤੀ ਹੈ?",
+   "options": [
+    "ਉਚਾਈ ਦੇ",
+    "ਇੱਕ ਇੰਚ ਦੇ",
+    "ਚੌੜਾਈ ਦੇ",
+    "ਪੂਰੀ ਸਕਰੀਨ ਦੇ"
+   ],
+   "explanation": "ਇਸ ਰੈਜ਼ੋਲੂਸ਼ਨ ਨੂੰ ਫੁੱਲ HD ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-125",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-004",
+  "qlId": "COM-001-CP-004-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The three basic colours used by a monitor to make all others are",
+   "options": [
+    "red, yellow and blue",
+    "cyan, magenta and yellow",
+    "red, green and blue",
+    "black, white and grey"
+   ],
+   "explanation": "Colour printers use cyan, magenta, yellow and black."
+  },
+  "hi": {
+   "stem": "मॉनिटर सभी रंग किन तीन मूल रंगों से बनाता है?",
+   "options": [
+    "लाल, पीला और नीला",
+    "सियान, मैजेंटा और पीला",
+    "लाल, हरा और नीला",
+    "काला, सफेद और धूसर"
+   ],
+   "explanation": "रंगीन प्रिंटर सियान, मैजेंटा, पीले और काले रंग से छापता है।"
+  },
+  "pa": {
+   "stem": "ਮਾਨੀਟਰ ਸਾਰੇ ਰੰਗ ਕਿਹੜੇ ਤਿੰਨ ਮੂਲ ਰੰਗਾਂ ਤੋਂ ਬਣਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਲਾਲ, ਪੀਲਾ ਅਤੇ ਨੀਲਾ",
+    "ਸਾਇਆਨ, ਮੈਜੈਂਟਾ ਅਤੇ ਪੀਲਾ",
+    "ਲਾਲ, ਹਰਾ ਅਤੇ ਨੀਲਾ",
+    "ਕਾਲਾ, ਚਿੱਟਾ ਅਤੇ ਸਲੇਟੀ"
+   ],
+   "explanation": "ਰੰਗਦਾਰ ਪ੍ਰਿੰਟਰ ਸਾਇਆਨ, ਮੈਜੈਂਟਾ, ਪੀਲੇ ਅਤੇ ਕਾਲੇ ਰੰਗ ਨਾਲ ਛਾਪਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-126",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-004",
+  "qlId": "COM-001-CP-004-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The speed of a laser printer is measured in",
+   "options": [
+    "PPM",
+    "DPI",
+    "MHz",
+    "RPM"
+   ],
+   "explanation": "PPM stands for pages per minute."
+  },
+  "hi": {
+   "stem": "लेजर प्रिंटर की गति किसमें मापी जाती है?",
+   "options": [
+    "PPM",
+    "DPI",
+    "MHz",
+    "RPM"
+   ],
+   "explanation": "PPM का अर्थ है पेज प्रति मिनट।"
+  },
+  "pa": {
+   "stem": "ਲੇਜ਼ਰ ਪ੍ਰਿੰਟਰ ਦੀ ਰਫ਼ਤਾਰ ਕਿਸ ਵਿੱਚ ਮਾਪੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "PPM",
+    "DPI",
+    "MHz",
+    "RPM"
+   ],
+   "explanation": "PPM ਦਾ ਅਰਥ ਹੈ ਪੰਨੇ ਪ੍ਰਤੀ ਮਿੰਟ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-127",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-004",
+  "qlId": "COM-001-CP-004-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which printer sprays tiny drops of liquid ink on paper?",
+   "options": [
+    "Laser printer",
+    "Dot matrix printer",
+    "Thermal printer",
+    "Inkjet printer"
+   ],
+   "explanation": "It is common in homes for colour printing."
+  },
+  "hi": {
+   "stem": "कौन-सा प्रिंटर कागज पर तरल स्याही की बारीक बूँदें छिड़कता है?",
+   "options": [
+    "लेजर प्रिंटर",
+    "डॉट मैट्रिक्स प्रिंटर",
+    "थर्मल प्रिंटर",
+    "इंकजेट प्रिंटर"
+   ],
+   "explanation": "घरों में रंगीन छपाई के लिए यह आम है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਪ੍ਰਿੰਟਰ ਕਾਗ਼ਜ਼ ਉੱਤੇ ਤਰਲ ਸਿਆਹੀ ਦੀਆਂ ਬਰੀਕ ਬੂੰਦਾਂ ਛਿੜਕਦਾ ਹੈ?",
+   "options": [
+    "ਲੇਜ਼ਰ ਪ੍ਰਿੰਟਰ",
+    "ਡਾਟ ਮੈਟ੍ਰਿਕਸ ਪ੍ਰਿੰਟਰ",
+    "ਥਰਮਲ ਪ੍ਰਿੰਟਰ",
+    "ਇੰਕਜੈੱਟ ਪ੍ਰਿੰਟਰ"
+   ],
+   "explanation": "ਘਰਾਂ ਵਿੱਚ ਰੰਗਦਾਰ ਛਪਾਈ ਲਈ ਇਹ ਆਮ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-128",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-004",
+  "qlId": "COM-001-CP-004-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which printer builds a solid object layer by layer?",
+   "options": [
+    "Laser printer",
+    "3D printer",
+    "Line printer",
+    "Inkjet printer"
+   ],
+   "explanation": "It is used to make models, tools and artificial limbs."
+  },
+  "hi": {
+   "stem": "कौन-सा प्रिंटर परत-दर-परत ठोस वस्तु बनाता है?",
+   "options": [
+    "लेजर प्रिंटर",
+    "3D प्रिंटर",
+    "लाइन प्रिंटर",
+    "इंकजेट प्रिंटर"
+   ],
+   "explanation": "इससे मॉडल, औजार और कृत्रिम अंग बनाए जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਪ੍ਰਿੰਟਰ ਪਰਤ-ਦਰ-ਪਰਤ ਠੋਸ ਵਸਤੂ ਬਣਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਲੇਜ਼ਰ ਪ੍ਰਿੰਟਰ",
+    "3D ਪ੍ਰਿੰਟਰ",
+    "ਲਾਈਨ ਪ੍ਰਿੰਟਰ",
+    "ਇੰਕਜੈੱਟ ਪ੍ਰਿੰਟਰ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਮਾਡਲ, ਸੰਦ ਅਤੇ ਨਕਲੀ ਅੰਗ ਬਣਾਏ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-129",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-004",
+  "qlId": "COM-001-CP-004-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which device shows the computer’s screen on a wall for a whole class?",
+   "options": [
+    "Projector",
+    "Scanner",
+    "Webcam",
+    "Joystick"
+   ],
+   "explanation": "It is an output device."
+  },
+  "hi": {
+   "stem": "कंप्यूटर की स्क्रीन पूरी कक्षा को दीवार पर कौन-सा उपकरण दिखाता है?",
+   "options": [
+    "प्रोजेक्टर",
+    "स्कैनर",
+    "वेबकैम",
+    "जॉयस्टिक"
+   ],
+   "explanation": "यह आउटपुट उपकरण है।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਿਊਟਰ ਦੀ ਸਕਰੀਨ ਪੂਰੀ ਜਮਾਤ ਨੂੰ ਕੰਧ ਉੱਤੇ ਕਿਹੜਾ ਯੰਤਰ ਵਿਖਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪ੍ਰੋਜੈਕਟਰ",
+    "ਸਕੈਨਰ",
+    "ਵੈੱਬਕੈਮ",
+    "ਜਾਏਸਟਿੱਕ"
+   ],
+   "explanation": "ਇਹ ਆਊਟਪੁਟ ਯੰਤਰ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-130",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-005",
+  "qlId": "COM-001-CP-005-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which USB connector can be plugged in either way up?",
+   "options": [
+    "USB-A",
+    "USB-B",
+    "USB-C",
+    "Micro-USB"
+   ],
+   "explanation": "Most new phones are charged through it."
+  },
+  "hi": {
+   "stem": "कौन-सा USB कनेक्टर सीधा या उलटा, दोनों तरह लगाया जा सकता है?",
+   "options": [
+    "USB-A",
+    "USB-B",
+    "USB-C",
+    "Micro-USB"
+   ],
+   "explanation": "अधिकतर नए फोन इसी से चार्ज होते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ USB ਕਨੈਕਟਰ ਸਿੱਧਾ ਜਾਂ ਪੁੱਠਾ, ਦੋਵੇਂ ਤਰ੍ਹਾਂ ਲਾਇਆ ਜਾ ਸਕਦਾ ਹੈ?",
+   "options": [
+    "USB-A",
+    "USB-B",
+    "USB-C",
+    "Micro-USB"
+   ],
+   "explanation": "ਬਹੁਤੇ ਨਵੇਂ ਫ਼ੋਨ ਇਸੇ ਨਾਲ ਚਾਰਜ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-131",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-005",
+  "qlId": "COM-001-CP-005-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What does HDMI stand for?",
+   "options": [
+    "High-Density Media Input",
+    "High-Definition Multimedia Interface",
+    "Hard Disk Media Interface",
+    "High-Data Monitor Interface"
+   ],
+   "explanation": "VGA, in contrast, carries only the picture."
+  },
+  "hi": {
+   "stem": "HDMI का पूरा नाम क्या है?",
+   "options": [
+    "High-Density Media Input",
+    "High-Definition Multimedia Interface",
+    "Hard Disk Media Interface",
+    "High-Data Monitor Interface"
+   ],
+   "explanation": "इसके विपरीत VGA से केवल चित्र जाता है, ध्वनि नहीं।"
+  },
+  "pa": {
+   "stem": "HDMI ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "High-Density Media Input",
+    "High-Definition Multimedia Interface",
+    "Hard Disk Media Interface",
+    "High-Data Monitor Interface"
+   ],
+   "explanation": "ਇਸ ਦੇ ਉਲਟ VGA ਰਾਹੀਂ ਸਿਰਫ਼ ਤਸਵੀਰ ਜਾਂਦੀ ਹੈ, ਆਵਾਜ਼ ਨਹੀਂ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-132",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-005",
+  "qlId": "COM-001-CP-005-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A serial port sends data",
+   "options": [
+    "eight bits at a time",
+    "only as sound",
+    "only at night",
+    "one bit at a time"
+   ],
+   "explanation": "USB is also a serial connection, as its name shows."
+  },
+  "hi": {
+   "stem": "सीरियल पोर्ट डाटा कैसे भेजता है?",
+   "options": [
+    "एक बार में आठ बिट",
+    "केवल ध्वनि के रूप में",
+    "केवल रात में",
+    "एक बार में एक बिट"
+   ],
+   "explanation": "नाम के अनुसार USB भी सीरियल संपर्क है।"
+  },
+  "pa": {
+   "stem": "ਸੀਰੀਅਲ ਪੋਰਟ ਡਾਟਾ ਕਿਵੇਂ ਭੇਜਦੀ ਹੈ?",
+   "options": [
+    "ਇੱਕ ਵਾਰ ਵਿੱਚ ਅੱਠ ਬਿੱਟ",
+    "ਸਿਰਫ਼ ਆਵਾਜ਼ ਵਜੋਂ",
+    "ਸਿਰਫ਼ ਰਾਤ ਨੂੰ",
+    "ਇੱਕ ਵਾਰ ਵਿੱਚ ਇੱਕ ਬਿੱਟ"
+   ],
+   "explanation": "ਨਾਂ ਮੁਤਾਬਕ USB ਵੀ ਸੀਰੀਅਲ ਸੰਪਰਕ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-133",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Napier’s Bones, a set of rods for multiplication, was made by",
+   "options": [
+    "Blaise Pascal",
+    "Charles Babbage",
+    "William Oughtred",
+    "John Napier"
+   ],
+   "explanation": "He also gave logarithms."
+  },
+  "hi": {
+   "stem": "गुणा करने की छड़ों का सेट ‘नेपियर्स बोन्स’ किसने बनाया?",
+   "options": [
+    "ब्लेज पास्कल",
+    "चार्ल्स बैबेज",
+    "विलियम ऑट्रेड",
+    "जॉन नेपियर"
+   ],
+   "explanation": "लघुगणक (लॉगरिदम) भी उन्होंने दिए।"
+  },
+  "pa": {
+   "stem": "ਗੁਣਾ ਕਰਨ ਵਾਲੀਆਂ ਛੜਾਂ ਦਾ ਸੈੱਟ ‘ਨੇਪੀਅਰਜ਼ ਬੋਨਜ਼’ ਕਿਸ ਨੇ ਬਣਾਇਆ?",
+   "options": [
+    "ਬਲੇਜ਼ ਪਾਸਕਲ",
+    "ਚਾਰਲਸ ਬੈਬੇਜ",
+    "ਵਿਲੀਅਮ ਔਟਰੈੱਡ",
+    "ਜੌਨ ਨੇਪੀਅਰ"
+   ],
+   "explanation": "ਲਘੂਗਣਕ (ਲੌਗਰਿਦਮ) ਵੀ ਉਸ ਨੇ ਦਿੱਤੇ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-134",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Who gave the idea of the ‘Analytical Engine’ in the 1830s?",
+   "options": [
+    "Alan Turing",
+    "Charles Babbage",
+    "John von Neumann",
+    "Herman Hollerith"
+   ],
+   "explanation": "It had parts for storage and calculation, but was never completed."
+  },
+  "hi": {
+   "stem": "1830 के दशक में ‘एनालिटिकल इंजन’ का विचार किसने दिया?",
+   "options": [
+    "एलन ट्यूरिंग",
+    "चार्ल्स बैबेज",
+    "जॉन वॉन न्यूमैन",
+    "हरमन होलेरिथ"
+   ],
+   "explanation": "इसमें भंडारण और गणना के भाग थे, पर यह कभी पूरा नहीं बना।"
+  },
+  "pa": {
+   "stem": "1830 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ‘ਐਨਾਲਿਟੀਕਲ ਇੰਜਣ’ ਦਾ ਵਿਚਾਰ ਕਿਸ ਨੇ ਦਿੱਤਾ?",
+   "options": [
+    "ਐਲਨ ਟਿਊਰਿੰਗ",
+    "ਚਾਰਲਸ ਬੈਬੇਜ",
+    "ਜੌਨ ਵੌਨ ਨਿਊਮੈਨ",
+    "ਹਰਮਨ ਹੋਲਰਿਥ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਸਟੋਰੇਜ ਅਤੇ ਗਿਣਤੀ ਦੇ ਹਿੱਸੇ ਸਨ, ਪਰ ਇਹ ਕਦੇ ਪੂਰਾ ਨਹੀਂ ਬਣਿਆ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-135",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The test to judge whether a machine can answer like a human being is named after",
+   "options": [
+    "Bill Gates",
+    "Ada Lovelace",
+    "Alan Turing",
+    "Tim Berners-Lee"
+   ],
+   "explanation": "He proposed it in 1950. He is called the father of theoretical computer science."
+  },
+  "hi": {
+   "stem": "मशीन मनुष्य की तरह उत्तर दे सकती है या नहीं, यह जाँचने वाला परीक्षण किसके नाम पर है?",
+   "options": [
+    "बिल गेट्स",
+    "एडा लवलेस",
+    "एलन ट्यूरिंग",
+    "टिम बर्नर्स-ली"
+   ],
+   "explanation": "उन्होंने इसे 1950 में सुझाया। वे सैद्धांतिक कंप्यूटर विज्ञान के जनक कहलाते हैं।"
+  },
+  "pa": {
+   "stem": "ਮਸ਼ੀਨ ਮਨੁੱਖ ਵਾਂਗ ਉੱਤਰ ਦੇ ਸਕਦੀ ਹੈ ਜਾਂ ਨਹੀਂ, ਇਹ ਜਾਂਚਣ ਵਾਲਾ ਟੈਸਟ ਕਿਸ ਦੇ ਨਾਂ ਉੱਤੇ ਹੈ?",
+   "options": [
+    "ਬਿਲ ਗੇਟਸ",
+    "ਏਡਾ ਲਵਲੇਸ",
+    "ਐਲਨ ਟਿਊਰਿੰਗ",
+    "ਟਿਮ ਬਰਨਰਜ਼-ਲੀ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਇਹ 1950 ਵਿੱਚ ਸੁਝਾਇਆ। ਉਹ ਸਿਧਾਂਤਕ ਕੰਪਿਊਟਰ ਵਿਗਿਆਨ ਦਾ ਪਿਤਾਮਾ ਕਹਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-136",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Fourth-generation computers are based on",
+   "options": [
+    "microprocessors (VLSI)",
+    "transistors",
+    "vacuum tubes",
+    "gears and wheels"
+   ],
+   "explanation": "VLSI stands for Very Large Scale Integration."
+  },
+  "hi": {
+   "stem": "चौथी पीढ़ी के कंप्यूटर किस पर आधारित हैं?",
+   "options": [
+    "माइक्रोप्रोसेसर (VLSI)",
+    "ट्रांजिस्टर",
+    "वैक्यूम ट्यूब",
+    "गियर और पहिए"
+   ],
+   "explanation": "VLSI का पूरा नाम वेरी लार्ज स्केल इंटीग्रेशन है।"
+  },
+  "pa": {
+   "stem": "ਚੌਥੀ ਪੀੜ੍ਹੀ ਦੇ ਕੰਪਿਊਟਰ ਕਿਸ ਉੱਤੇ ਆਧਾਰਿਤ ਹਨ?",
+   "options": [
+    "ਮਾਈਕਰੋਪ੍ਰੋਸੈੱਸਰ (VLSI)",
+    "ਟ੍ਰਾਂਜ਼ਿਸਟਰ",
+    "ਵੈਕਿਊਮ ਟਿਊਬ",
+    "ਗੇਅਰ ਅਤੇ ਪਹੀਏ"
+   ],
+   "explanation": "VLSI ਦਾ ਪੂਰਾ ਨਾਂ ਵੈਰੀ ਲਾਰਜ ਸਕੇਲ ਇੰਟੀਗ੍ਰੇਸ਼ਨ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-137",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which is the correct order of the main parts used in computers of the first four generations?",
+   "options": [
+    "Transistor, vacuum tube, IC, microprocessor",
+    "Vacuum tube, transistor, IC, microprocessor",
+    "IC, transistor, vacuum tube, microprocessor",
+    "Vacuum tube, IC, transistor, microprocessor"
+   ],
+   "explanation": "Each change made computers smaller, faster and cheaper."
+  },
+  "hi": {
+   "stem": "पहली चार पीढ़ियों के कंप्यूटरों में प्रयुक्त मुख्य पुर्जों का सही क्रम कौन-सा है?",
+   "options": [
+    "ट्रांजिस्टर, वैक्यूम ट्यूब, IC, माइक्रोप्रोसेसर",
+    "वैक्यूम ट्यूब, ट्रांजिस्टर, IC, माइक्रोप्रोसेसर",
+    "IC, ट्रांजिस्टर, वैक्यूम ट्यूब, माइक्रोप्रोसेसर",
+    "वैक्यूम ट्यूब, IC, ट्रांजिस्टर, माइक्रोप्रोसेसर"
+   ],
+   "explanation": "हर बदलाव से कंप्यूटर छोटे, तेज और सस्ते हुए।"
+  },
+  "pa": {
+   "stem": "ਪਹਿਲੀਆਂ ਚਾਰ ਪੀੜ੍ਹੀਆਂ ਦੇ ਕੰਪਿਊਟਰਾਂ ਵਿੱਚ ਵਰਤੇ ਮੁੱਖ ਪੁਰਜ਼ਿਆਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਟ੍ਰਾਂਜ਼ਿਸਟਰ, ਵੈਕਿਊਮ ਟਿਊਬ, IC, ਮਾਈਕਰੋਪ੍ਰੋਸੈੱਸਰ",
+    "ਵੈਕਿਊਮ ਟਿਊਬ, ਟ੍ਰਾਂਜ਼ਿਸਟਰ, IC, ਮਾਈਕਰੋਪ੍ਰੋਸੈੱਸਰ",
+    "IC, ਟ੍ਰਾਂਜ਼ਿਸਟਰ, ਵੈਕਿਊਮ ਟਿਊਬ, ਮਾਈਕਰੋਪ੍ਰੋਸੈੱਸਰ",
+    "ਵੈਕਿਊਮ ਟਿਊਬ, IC, ਟ੍ਰਾਂਜ਼ਿਸਟਰ, ਮਾਈਕਰੋਪ੍ਰੋਸੈੱਸਰ"
+   ],
+   "explanation": "ਹਰ ਤਬਦੀਲੀ ਨਾਲ ਕੰਪਿਊਟਰ ਛੋਟੇ, ਤੇਜ਼ ਅਤੇ ਸਸਤੇ ਹੋਏ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-138",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "ENIAC, completed in 1945, was built in the USA by",
+   "options": [
+    "Gates and Allen",
+    "Jobs and Wozniak",
+    "Page and Brin",
+    "Eckert and Mauchly"
+   ],
+   "explanation": "It weighed about 30 tons and used about 18000 vacuum tubes."
+  },
+  "hi": {
+   "stem": "1945 में तैयार ENIAC को अमेरिका में किसने बनाया?",
+   "options": [
+    "गेट्स और एलन",
+    "जॉब्स और वोज्नियाक",
+    "पेज और ब्रिन",
+    "एकर्ट और मॉचली"
+   ],
+   "explanation": "इसका भार लगभग 30 टन था और इसमें लगभग 18000 वैक्यूम ट्यूब थीं।"
+  },
+  "pa": {
+   "stem": "1945 ਵਿੱਚ ਤਿਆਰ ENIAC ਨੂੰ ਅਮਰੀਕਾ ਵਿੱਚ ਕਿਸ ਨੇ ਬਣਾਇਆ?",
+   "options": [
+    "ਗੇਟਸ ਅਤੇ ਐਲਨ",
+    "ਜੌਬਸ ਅਤੇ ਵੋਜ਼ਨਿਆਕ",
+    "ਪੇਜ ਅਤੇ ਬ੍ਰਿਨ",
+    "ਐਕਰਟ ਅਤੇ ਮੌਕਲੀ"
+   ],
+   "explanation": "ਇਸ ਦਾ ਭਾਰ ਲਗਭਗ 30 ਟਨ ਸੀ ਅਤੇ ਇਸ ਵਿੱਚ ਲਗਭਗ 18000 ਵੈਕਿਊਮ ਟਿਊਬਾਂ ਸਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-139",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The integrated circuit (IC) was invented in 1958 by",
+   "options": [
+    "Jack Kilby",
+    "Thomas Edison",
+    "Dennis Ritchie",
+    "Douglas Engelbart"
+   ],
+   "explanation": "He got the Nobel Prize in Physics in 2000."
+  },
+  "hi": {
+   "stem": "1958 में इंटीग्रेटेड सर्किट (IC) का आविष्कार किसने किया?",
+   "options": [
+    "जैक किल्बी",
+    "थॉमस एडिसन",
+    "डेनिस रिची",
+    "डगलस एंगेलबार्ट"
+   ],
+   "explanation": "उन्हें 2000 में भौतिकी का नोबेल पुरस्कार मिला।"
+  },
+  "pa": {
+   "stem": "1958 ਵਿੱਚ ਇੰਟੀਗ੍ਰੇਟਡ ਸਰਕਟ (IC) ਦੀ ਕਾਢ ਕਿਸ ਨੇ ਕੱਢੀ?",
+   "options": [
+    "ਜੈਕ ਕਿਲਬੀ",
+    "ਥੌਮਸ ਐਡੀਸਨ",
+    "ਡੈਨਿਸ ਰਿਚੀ",
+    "ਡਗਲਸ ਐਂਗਲਬਾਰਟ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ 2000 ਵਿੱਚ ਭੌਤਿਕ ਵਿਗਿਆਨ ਦਾ ਨੋਬਲ ਪੁਰਸਕਾਰ ਮਿਲਿਆ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-140",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Computer chips are mostly made from which element?",
+   "options": [
+    "Copper",
+    "Carbon",
+    "Silicon",
+    "Aluminium"
+   ],
+   "explanation": "It is a semiconductor obtained from sand."
+  },
+  "hi": {
+   "stem": "कंप्यूटर की चिप मुख्यतः किस तत्व से बनती है?",
+   "options": [
+    "ताँबा",
+    "कार्बन",
+    "सिलिकॉन",
+    "एल्युमिनियम"
+   ],
+   "explanation": "यह रेत से मिलने वाला अर्धचालक है।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਿਊਟਰ ਦੀ ਚਿੱਪ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਸ ਤੱਤ ਤੋਂ ਬਣਦੀ ਹੈ?",
+   "options": [
+    "ਤਾਂਬਾ",
+    "ਕਾਰਬਨ",
+    "ਸਿਲੀਕਾਨ",
+    "ਐਲੂਮੀਨੀਅਮ"
+   ],
+   "explanation": "ਇਹ ਰੇਤ ਤੋਂ ਮਿਲਣ ਵਾਲਾ ਅਰਧ-ਚਾਲਕ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-141",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "India’s first electronic computer, HEC-2M, was installed in 1955 at the",
+   "options": [
+    "IIT Kanpur",
+    "Reserve Bank of India, Mumbai",
+    "Indian Statistical Institute, Kolkata",
+    "IISc, Bengaluru"
+   ],
+   "explanation": "It was brought from England."
+  },
+  "hi": {
+   "stem": "भारत का पहला इलेक्ट्रॉनिक कंप्यूटर HEC-2M 1955 में कहाँ लगाया गया?",
+   "options": [
+    "IIT कानपुर",
+    "भारतीय रिजर्व बैंक, मुंबई",
+    "भारतीय सांख्यिकी संस्थान, कोलकाता",
+    "IISc, बेंगलुरु"
+   ],
+   "explanation": "इसे इंग्लैंड से मँगाया गया था।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਇਲੈਕਟ੍ਰੌਨਿਕ ਕੰਪਿਊਟਰ HEC-2M 1955 ਵਿੱਚ ਕਿੱਥੇ ਲਾਇਆ ਗਿਆ?",
+   "options": [
+    "IIT ਕਾਨਪੁਰ",
+    "ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ, ਮੁੰਬਈ",
+    "ਭਾਰਤੀ ਅੰਕੜਾ ਸੰਸਥਾਨ, ਕੋਲਕਾਤਾ",
+    "IISc, ਬੈਂਗਲੁਰੂ"
+   ],
+   "explanation": "ਇਹ ਇੰਗਲੈਂਡ ਤੋਂ ਮੰਗਵਾਇਆ ਗਿਆ ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-142",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Who is called the father of India’s supercomputers for leading the PARAM project?",
+   "options": [
+    "Vijay P. Bhatkar",
+    "Homi J. Bhabha",
+    "C. V. Raman",
+    "Sam Pitroda"
+   ],
+   "explanation": "PARAM 8000 was ready in 1991."
+  },
+  "hi": {
+   "stem": "PARAM परियोजना का नेतृत्व करने के कारण भारत के सुपर कंप्यूटर का जनक किसे कहते हैं?",
+   "options": [
+    "विजय पी. भटकर",
+    "होमी जे. भाभा",
+    "सी. वी. रमन",
+    "सैम पित्रोदा"
+   ],
+   "explanation": "PARAM 8000 1991 में तैयार हुआ।"
+  },
+  "pa": {
+   "stem": "PARAM ਪ੍ਰੋਜੈਕਟ ਦੀ ਅਗਵਾਈ ਕਰਨ ਕਰਕੇ ਭਾਰਤ ਦੇ ਸੁਪਰ ਕੰਪਿਊਟਰ ਦਾ ਪਿਤਾਮਾ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਵਿਜੇ ਪੀ. ਭਟਕਰ",
+    "ਹੋਮੀ ਜੇ. ਭਾਭਾ",
+    "ਸੀ. ਵੀ. ਰਮਨ",
+    "ਸੈਮ ਪਿਤਰੋਦਾ"
+   ],
+   "explanation": "PARAM 8000 1991 ਵਿੱਚ ਤਿਆਰ ਹੋਇਆ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-143",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-007",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which computer is small enough to be held in the hand and has a touchscreen?",
+   "options": [
+    "Mainframe",
+    "Server",
+    "Supercomputer",
+    "Tablet"
+   ],
+   "explanation": "It works mostly without a separate keyboard."
+  },
+  "hi": {
+   "stem": "कौन-सा कंप्यूटर हाथ में पकड़ा जा सकता है और टचस्क्रीन से चलता है?",
+   "options": [
+    "मेनफ्रेम",
+    "सर्वर",
+    "सुपर कंप्यूटर",
+    "टैबलेट"
+   ],
+   "explanation": "यह अधिकतर बिना अलग कीबोर्ड के चलता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਕੰਪਿਊਟਰ ਹੱਥ ਵਿੱਚ ਫੜਿਆ ਜਾ ਸਕਦਾ ਹੈ ਅਤੇ ਟੱਚਸਕਰੀਨ ਨਾਲ ਚੱਲਦਾ ਹੈ?",
+   "options": [
+    "ਮੇਨਫ੍ਰੇਮ",
+    "ਸਰਵਰ",
+    "ਸੁਪਰ ਕੰਪਿਊਟਰ",
+    "ਟੈਬਲੈੱਟ"
+   ],
+   "explanation": "ਇਹ ਬਹੁਤਾ ਕਰਕੇ ਵੱਖਰੇ ਕੀ-ਬੋਰਡ ਤੋਂ ਬਿਨਾਂ ਚੱਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-144",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Large banks and railways use which computer to serve thousands of users at the same time?",
+   "options": [
+    "Laptop",
+    "Mainframe",
+    "Tablet",
+    "Analog computer"
+   ],
+   "explanation": "It is less powerful than a supercomputer but serves many users."
+  },
+  "hi": {
+   "stem": "बड़े बैंक और रेलवे एक साथ हजारों उपयोगकर्ताओं के लिए कौन-सा कंप्यूटर लगाते हैं?",
+   "options": [
+    "लैपटॉप",
+    "मेनफ्रेम",
+    "टैबलेट",
+    "एनालॉग कंप्यूटर"
+   ],
+   "explanation": "यह सुपर कंप्यूटर से कम शक्तिशाली है, पर अनेक उपयोगकर्ताओं को सेवा देता है।"
+  },
+  "pa": {
+   "stem": "ਵੱਡੇ ਬੈਂਕ ਅਤੇ ਰੇਲਵੇ ਇੱਕੋ ਸਮੇਂ ਹਜ਼ਾਰਾਂ ਵਰਤੋਂਕਾਰਾਂ ਲਈ ਕਿਹੜਾ ਕੰਪਿਊਟਰ ਲਾਉਂਦੇ ਹਨ?",
+   "options": [
+    "ਲੈਪਟਾਪ",
+    "ਮੇਨਫ੍ਰੇਮ",
+    "ਟੈਬਲੈੱਟ",
+    "ਐਨਾਲੌਗ ਕੰਪਿਊਟਰ"
+   ],
+   "explanation": "ਇਹ ਸੁਪਰ ਕੰਪਿਊਟਰ ਤੋਂ ਘੱਟ ਤਾਕਤਵਰ ਹੈ, ਪਰ ਬਹੁਤ ਸਾਰੇ ਵਰਤੋਂਕਾਰਾਂ ਨੂੰ ਸੇਵਾ ਦਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-145",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which supercomputer was first on the TOP500 list of November 2026?",
+   "options": [
+    "LineShine",
+    "El Capitan",
+    "Frontier",
+    "Fugaku"
+   ],
+   "explanation": "It is in China. El Capitan of the USA was second."
+  },
+  "hi": {
+   "stem": "नवंबर 2026 की TOP500 सूची में पहले स्थान पर कौन-सा सुपर कंप्यूटर था?",
+   "options": [
+    "LineShine",
+    "El Capitan",
+    "Frontier",
+    "Fugaku"
+   ],
+   "explanation": "यह चीन में है। अमेरिका का El Capitan दूसरे स्थान पर था।"
+  },
+  "pa": {
+   "stem": "ਨਵੰਬਰ 2026 ਦੀ TOP500 ਸੂਚੀ ਵਿੱਚ ਪਹਿਲੇ ਸਥਾਨ ਉੱਤੇ ਕਿਹੜਾ ਸੁਪਰ ਕੰਪਿਊਟਰ ਸੀ?",
+   "options": [
+    "LineShine",
+    "El Capitan",
+    "Frontier",
+    "Fugaku"
+   ],
+   "explanation": "ਇਹ ਚੀਨ ਵਿੱਚ ਹੈ। ਅਮਰੀਕਾ ਦਾ El Capitan ਦੂਜੇ ਸਥਾਨ ਉੱਤੇ ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-146",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-006",
+  "qlId": "COM-001-CP-006-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The basic unit of information in a quantum computer is called a",
+   "options": [
+    "byte",
+    "nibble",
+    "qubit",
+    "pixel"
+   ],
+   "explanation": "It can be 0 and 1 together, unlike an ordinary bit."
+  },
+  "hi": {
+   "stem": "क्वांटम कंप्यूटर में सूचना की मूल इकाई क्या कहलाती है?",
+   "options": [
+    "बाइट",
+    "निबल",
+    "क्यूबिट",
+    "पिक्सेल"
+   ],
+   "explanation": "साधारण बिट के विपरीत यह एक साथ 0 और 1 हो सकता है।"
+  },
+  "pa": {
+   "stem": "ਕੁਆਂਟਮ ਕੰਪਿਊਟਰ ਵਿੱਚ ਸੂਚਨਾ ਦੀ ਮੂਲ ਇਕਾਈ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਬਾਈਟ",
+    "ਨਿਬਲ",
+    "ਕਿਊਬਿਟ",
+    "ਪਿਕਸਲ"
+   ],
+   "explanation": "ਆਮ ਬਿੱਟ ਦੇ ਉਲਟ ਇਹ ਇਕੱਠਾ 0 ਅਤੇ 1 ਹੋ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-147",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-007",
+  "qlId": "COM-001-CP-007-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which register holds the address of the next instruction to be carried out?",
+   "options": [
+    "Accumulator",
+    "Program counter",
+    "Stack",
+    "Cache"
+   ],
+   "explanation": "Its value moves ahead after each instruction is fetched."
+  },
+  "hi": {
+   "stem": "अगले निर्देश का पता किस रजिस्टर में रहता है?",
+   "options": [
+    "एक्युमुलेटर",
+    "प्रोग्राम काउंटर",
+    "स्टैक",
+    "कैश"
+   ],
+   "explanation": "हर निर्देश लाने के बाद इसका मान आगे बढ़ता है।"
+  },
+  "pa": {
+   "stem": "ਅਗਲੀ ਹਦਾਇਤ ਦਾ ਪਤਾ ਕਿਸ ਰਜਿਸਟਰ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ?",
+   "options": [
+    "ਐਕਿਊਮੂਲੇਟਰ",
+    "ਪ੍ਰੋਗਰਾਮ ਕਾਊਂਟਰ",
+    "ਸਟੈਕ",
+    "ਕੈਸ਼"
+   ],
+   "explanation": "ਹਰ ਹਦਾਇਤ ਲਿਆਉਣ ਤੋਂ ਬਾਅਦ ਇਸ ਦਾ ਮੁੱਲ ਅੱਗੇ ਵਧਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-148",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-007",
+  "qlId": "COM-001-CP-007-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The small battery on the motherboard keeps running the",
+   "options": [
+    "monitor",
+    "printer",
+    "hard disk motor",
+    "clock and date"
+   ],
+   "explanation": "It is called the CMOS battery."
+  },
+  "hi": {
+   "stem": "मदरबोर्ड की छोटी बैटरी किसे चालू रखती है?",
+   "options": [
+    "मॉनिटर को",
+    "प्रिंटर को",
+    "हार्ड डिस्क की मोटर को",
+    "घड़ी और तारीख को"
+   ],
+   "explanation": "इसे CMOS बैटरी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਮਦਰਬੋਰਡ ਦੀ ਛੋਟੀ ਬੈਟਰੀ ਕਿਸ ਨੂੰ ਚਾਲੂ ਰੱਖਦੀ ਹੈ?",
+   "options": [
+    "ਮਾਨੀਟਰ ਨੂੰ",
+    "ਪ੍ਰਿੰਟਰ ਨੂੰ",
+    "ਹਾਰਡ ਡਿਸਕ ਦੀ ਮੋਟਰ ਨੂੰ",
+    "ਘੜੀ ਅਤੇ ਤਰੀਕ ਨੂੰ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ CMOS ਬੈਟਰੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-149",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-007",
+  "qlId": "COM-001-CP-007-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In the machine cycle, what happens in the ‘decode’ step?",
+   "options": [
+    "The result is saved on disk",
+    "The computer is switched off",
+    "The user types the data",
+    "The instruction is understood by the control unit"
+   ],
+   "explanation": "Execution follows after this step."
+  },
+  "hi": {
+   "stem": "मशीन चक्र के ‘डिकोड’ चरण में क्या होता है?",
+   "options": [
+    "परिणाम डिस्क पर सहेजा जाता है",
+    "कंप्यूटर बंद होता है",
+    "उपयोगकर्ता डाटा टाइप करता है",
+    "कंट्रोल यूनिट निर्देश को समझती है"
+   ],
+   "explanation": "इसके बाद निर्देश का पालन (एक्जिक्यूट) होता है।"
+  },
+  "pa": {
+   "stem": "ਮਸ਼ੀਨ ਚੱਕਰ ਦੇ ‘ਡੀਕੋਡ’ ਪੜਾਅ ਵਿੱਚ ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਨਤੀਜਾ ਡਿਸਕ ਉੱਤੇ ਸਾਂਭਿਆ ਜਾਂਦਾ ਹੈ",
+    "ਕੰਪਿਊਟਰ ਬੰਦ ਹੁੰਦਾ ਹੈ",
+    "ਵਰਤੋਂਕਾਰ ਡਾਟਾ ਟਾਈਪ ਕਰਦਾ ਹੈ",
+    "ਕੰਟਰੋਲ ਯੂਨਿਟ ਹਦਾਇਤ ਨੂੰ ਸਮਝਦੀ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਹਦਾਇਤ ਉੱਤੇ ਅਮਲ (ਐਗਜ਼ੀਕਿਊਟ) ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-150",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-007",
+  "qlId": "COM-001-CP-007-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The SMPS in a desktop computer",
+   "options": [
+    "stores files",
+    "supplies electric power to its parts",
+    "prints pages",
+    "connects to the Internet"
+   ],
+   "explanation": "It changes AC from the wall socket into DC."
+  },
+  "hi": {
+   "stem": "डेस्कटॉप कंप्यूटर में SMPS क्या करता है?",
+   "options": [
+    "फाइलें रखता है",
+    "भागों को बिजली देता है",
+    "पृष्ठ छापता है",
+    "इंटरनेट से जोड़ता है"
+   ],
+   "explanation": "यह दीवार के सॉकेट की AC को DC में बदलता है।"
+  },
+  "pa": {
+   "stem": "ਡੈਸਕਟਾਪ ਕੰਪਿਊਟਰ ਵਿੱਚ SMPS ਕੀ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਫ਼ਾਈਲਾਂ ਰੱਖਦਾ ਹੈ",
+    "ਹਿੱਸਿਆਂ ਨੂੰ ਬਿਜਲੀ ਦਿੰਦਾ ਹੈ",
+    "ਪੰਨੇ ਛਾਪਦਾ ਹੈ",
+    "ਇੰਟਰਨੈੱਟ ਨਾਲ ਜੋੜਦਾ ਹੈ"
+   ],
+   "explanation": "ਇਹ ਕੰਧ ਦੇ ਸਾਕਟ ਦੀ AC ਨੂੰ DC ਵਿੱਚ ਬਦਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-151",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-007",
+  "qlId": "COM-001-CP-007-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which bus carries the location of the data in memory?",
+   "options": [
+    "Data bus",
+    "Control bus",
+    "Address bus",
+    "Power bus"
+   ],
+   "explanation": "The data itself travels on the data bus."
+  },
+  "hi": {
+   "stem": "मेमोरी में डाटा का स्थान कौन-सी बस बताती है?",
+   "options": [
+    "डाटा बस",
+    "कंट्रोल बस",
+    "एड्रेस बस",
+    "पावर बस"
+   ],
+   "explanation": "डाटा स्वयं डाटा बस से जाता है।"
+  },
+  "pa": {
+   "stem": "ਮੈਮਰੀ ਵਿੱਚ ਡਾਟੇ ਦੀ ਥਾਂ ਕਿਹੜੀ ਬੱਸ ਦੱਸਦੀ ਹੈ?",
+   "options": [
+    "ਡਾਟਾ ਬੱਸ",
+    "ਕੰਟਰੋਲ ਬੱਸ",
+    "ਐਡਰੈੱਸ ਬੱਸ",
+    "ਪਾਵਰ ਬੱਸ"
+   ],
+   "explanation": "ਡਾਟਾ ਆਪ ਡਾਟਾ ਬੱਸ ਰਾਹੀਂ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-001-CUR-152",
+  "packageId": "COM-001",
+  "cpId": "COM-001-CP-007",
+  "qlId": "COM-001-CP-007-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Old computers, phones and batteries that are thrown away are called",
+   "options": [
+    "e-waste",
+    "malware",
+    "junk mail",
+    "freeware"
+   ],
+   "explanation": "They hold harmful metals such as lead and mercury."
+  },
+  "hi": {
+   "stem": "फेंके गए पुराने कंप्यूटर, फोन और बैटरियाँ क्या कहलाती हैं?",
+   "options": [
+    "ई-कचरा",
+    "मैलवेयर",
+    "जंक मेल",
+    "फ्रीवेयर"
+   ],
+   "explanation": "इनमें सीसा और पारा जैसी हानिकारक धातुएँ होती हैं।"
+  },
+  "pa": {
+   "stem": "ਸੁੱਟੇ ਗਏ ਪੁਰਾਣੇ ਕੰਪਿਊਟਰ, ਫ਼ੋਨ ਅਤੇ ਬੈਟਰੀਆਂ ਕੀ ਕਹਾਉਂਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਈ-ਕੂੜਾ",
+    "ਮਾਲਵੇਅਰ",
+    "ਜੰਕ ਮੇਲ",
+    "ਫ੍ਰੀਵੇਅਰ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚ ਸਿੱਕਾ ਅਤੇ ਪਾਰਾ ਵਰਗੀਆਂ ਨੁਕਸਾਨਦੇਹ ਧਾਤਾਂ ਹੁੰਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
   "id": "COM-002-CUR-001",
   "packageId": "COM-002",
   "cpId": "COM-002-CP-001",
@@ -5887,6 +8205,1602 @@
     "1, 2 ਅਤੇ 3"
    ],
    "explanation": "ਆਮ ਵਰਤੋਂ ਲਈ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਜ਼ਰੂਰੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-065",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-001",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which of these is a job of the operating system?",
+   "options": [
+    "Managing memory and files",
+    "Writing letters",
+    "Editing photos",
+    "Sending e-mail"
+   ],
+   "explanation": "Letters and photos are handled by application programs."
+  },
+  "hi": {
+   "stem": "इनमें से ऑपरेटिंग सिस्टम का काम कौन-सा है?",
+   "options": [
+    "मेमोरी और फाइलों का प्रबंधन",
+    "पत्र लिखना",
+    "फोटो संपादित करना",
+    "ई-मेल भेजना"
+   ],
+   "explanation": "पत्र और फोटो का काम एप्लीकेशन प्रोग्राम करते हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਦਾ ਕੰਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਮੈਮਰੀ ਅਤੇ ਫ਼ਾਈਲਾਂ ਦਾ ਪ੍ਰਬੰਧ",
+    "ਚਿੱਠੀਆਂ ਲਿਖਣਾ",
+    "ਫ਼ੋਟੋਆਂ ਸੋਧਣਾ",
+    "ਈ-ਮੇਲ ਭੇਜਣਾ"
+   ],
+   "explanation": "ਚਿੱਠੀਆਂ ਅਤੇ ਫ਼ੋਟੋਆਂ ਦਾ ਕੰਮ ਐਪਲੀਕੇਸ਼ਨ ਪ੍ਰੋਗਰਾਮ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-066",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "A program that is being run by the computer is called a",
+   "options": [
+    "folder",
+    "port",
+    "process",
+    "driver"
+   ],
+   "explanation": "One program can have more than one of these running."
+  },
+  "hi": {
+   "stem": "कंप्यूटर द्वारा चलाया जा रहा प्रोग्राम क्या कहलाता है?",
+   "options": [
+    "फोल्डर",
+    "पोर्ट",
+    "प्रोसेस",
+    "ड्राइवर"
+   ],
+   "explanation": "एक प्रोग्राम के एक से अधिक प्रोसेस चल सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਿਊਟਰ ਵੱਲੋਂ ਚਲਾਇਆ ਜਾ ਰਿਹਾ ਪ੍ਰੋਗਰਾਮ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਫੋਲਡਰ",
+    "ਪੋਰਟ",
+    "ਪ੍ਰੋਸੈੱਸ",
+    "ਡਰਾਈਵਰ"
+   ],
+   "explanation": "ਇੱਕ ਪ੍ਰੋਗਰਾਮ ਦੇ ਇੱਕ ਤੋਂ ਵੱਧ ਪ੍ਰੋਸੈੱਸ ਚੱਲ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-067",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Deciding which program gets the CPU next is called CPU",
+   "options": [
+    "formatting",
+    "scheduling",
+    "booting",
+    "caching"
+   ],
+   "explanation": "Round Robin and First Come First Served are its methods."
+  },
+  "hi": {
+   "stem": "अगली बार CPU किस प्रोग्राम को मिलेगी, यह तय करना क्या कहलाता है?",
+   "options": [
+    "CPU फॉर्मेटिंग",
+    "CPU शेड्यूलिंग",
+    "CPU बूटिंग",
+    "CPU कैशिंग"
+   ],
+   "explanation": "राउंड रॉबिन और फर्स्ट कम फर्स्ट सर्व्ड इसकी विधियाँ हैं।"
+  },
+  "pa": {
+   "stem": "ਅਗਲੀ ਵਾਰ CPU ਕਿਸ ਪ੍ਰੋਗਰਾਮ ਨੂੰ ਮਿਲੇਗੀ, ਇਹ ਤੈਅ ਕਰਨਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "CPU ਫਾਰਮੈਟਿੰਗ",
+    "CPU ਸ਼ਡਿਊਲਿੰਗ",
+    "CPU ਬੂਟਿੰਗ",
+    "CPU ਕੈਸ਼ਿੰਗ"
+   ],
+   "explanation": "ਰਾਊਂਡ ਰੌਬਿਨ ਅਤੇ ਫਸਟ ਕਮ ਫਸਟ ਸਰਵਡ ਇਸ ਦੇ ਢੰਗ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-068",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-002",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Android, used in most smartphones, is developed by",
+   "options": [
+    "Apple",
+    "Microsoft",
+    "Intel",
+    "Google"
+   ],
+   "explanation": "It is based on the Linux kernel."
+  },
+  "hi": {
+   "stem": "अधिकतर स्मार्टफोन में चलने वाला Android किसने विकसित किया है?",
+   "options": [
+    "Apple",
+    "Microsoft",
+    "Intel",
+    "Google"
+   ],
+   "explanation": "यह Linux कर्नेल पर आधारित है।"
+  },
+  "pa": {
+   "stem": "ਬਹੁਤੇ ਸਮਾਰਟਫ਼ੋਨਾਂ ਵਿੱਚ ਚੱਲਣ ਵਾਲਾ Android ਕਿਸ ਨੇ ਵਿਕਸਿਤ ਕੀਤਾ ਹੈ?",
+   "options": [
+    "Apple",
+    "Microsoft",
+    "Intel",
+    "Google"
+   ],
+   "explanation": "ਇਹ Linux ਕਰਨਲ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-069",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-002",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which operating system runs on Apple’s Mac computers?",
+   "options": [
+    "Windows",
+    "Android",
+    "Ubuntu",
+    "macOS"
+   ],
+   "explanation": "Apple’s iPhone uses iOS."
+  },
+  "hi": {
+   "stem": "Apple के Mac कंप्यूटरों पर कौन-सा ऑपरेटिंग सिस्टम चलता है?",
+   "options": [
+    "Windows",
+    "Android",
+    "Ubuntu",
+    "macOS"
+   ],
+   "explanation": "Apple के iPhone में iOS चलता है।"
+  },
+  "pa": {
+   "stem": "Apple ਦੇ Mac ਕੰਪਿਊਟਰਾਂ ਉੱਤੇ ਕਿਹੜਾ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਚੱਲਦਾ ਹੈ?",
+   "options": [
+    "Windows",
+    "Android",
+    "Ubuntu",
+    "macOS"
+   ],
+   "explanation": "Apple ਦੇ iPhone ਵਿੱਚ iOS ਚੱਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-070",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Ubuntu, Fedora and Debian are versions (distributions) of",
+   "options": [
+    "Windows",
+    "Linux",
+    "macOS",
+    "MS-DOS"
+   ],
+   "explanation": "They can be downloaded free of cost."
+  },
+  "hi": {
+   "stem": "Ubuntu, Fedora और Debian किसके रूप (डिस्ट्रीब्यूशन) हैं?",
+   "options": [
+    "Windows",
+    "Linux",
+    "macOS",
+    "MS-DOS"
+   ],
+   "explanation": "इन्हें बिना शुल्क डाउनलोड किया जा सकता है।"
+  },
+  "pa": {
+   "stem": "Ubuntu, Fedora ਅਤੇ Debian ਕਿਸ ਦੇ ਰੂਪ (ਡਿਸਟ੍ਰੀਬਿਊਸ਼ਨ) ਹਨ?",
+   "options": [
+    "Windows",
+    "Linux",
+    "macOS",
+    "MS-DOS"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਨੂੰ ਬਿਨਾਂ ਪੈਸੇ ਡਾਊਨਲੋਡ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-071",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Microsoft ended its regular free support for which version of Windows on 14 October 2025?",
+   "options": [
+    "Windows 7",
+    "Windows 11",
+    "Windows 10",
+    "Windows XP"
+   ],
+   "explanation": "Windows 11 came out in October 2021."
+  },
+  "hi": {
+   "stem": "Microsoft ने 14 अक्टूबर 2025 को Windows के किस संस्करण की नियमित मुफ्त सहायता समाप्त की?",
+   "options": [
+    "Windows 7",
+    "Windows 11",
+    "Windows 10",
+    "Windows XP"
+   ],
+   "explanation": "Windows 11 अक्टूबर 2021 में आया था।"
+  },
+  "pa": {
+   "stem": "Microsoft ਨੇ 14 ਅਕਤੂਬਰ 2025 ਨੂੰ Windows ਦੇ ਕਿਸ ਰੂਪ ਦੀ ਨਿਯਮਿਤ ਮੁਫ਼ਤ ਸਹਾਇਤਾ ਖ਼ਤਮ ਕੀਤੀ?",
+   "options": [
+    "Windows 7",
+    "Windows 11",
+    "Windows 10",
+    "Windows XP"
+   ],
+   "explanation": "Windows 11 ਅਕਤੂਬਰ 2021 ਵਿੱਚ ਆਇਆ ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-072",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which was the first version of Windows with the Start button and the taskbar?",
+   "options": [
+    "Windows 95",
+    "Windows 3.1",
+    "Windows XP",
+    "Windows 1.0"
+   ],
+   "explanation": "Windows 1.0 had come out in 1985."
+  },
+  "hi": {
+   "stem": "Start बटन और टास्कबार वाला Windows का पहला संस्करण कौन-सा था?",
+   "options": [
+    "Windows 95",
+    "Windows 3.1",
+    "Windows XP",
+    "Windows 1.0"
+   ],
+   "explanation": "Windows 1.0 1985 में आया था।"
+  },
+  "pa": {
+   "stem": "Start ਬਟਨ ਅਤੇ ਟਾਸਕਬਾਰ ਵਾਲਾ Windows ਦਾ ਪਹਿਲਾ ਰੂਪ ਕਿਹੜਾ ਸੀ?",
+   "options": [
+    "Windows 95",
+    "Windows 3.1",
+    "Windows XP",
+    "Windows 1.0"
+   ],
+   "explanation": "Windows 1.0 1985 ਵਿੱਚ ਆਇਆ ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-073",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-003",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "An operating system that lets many people use one computer at the same time is called",
+   "options": [
+    "single-user",
+    "multi-user",
+    "batch",
+    "embedded"
+   ],
+   "explanation": "UNIX and Linux are examples."
+  },
+  "hi": {
+   "stem": "जिस ऑपरेटिंग सिस्टम से कई लोग एक साथ एक कंप्यूटर का उपयोग कर सकें, वह क्या कहलाता है?",
+   "options": [
+    "सिंगल-यूजर",
+    "मल्टी-यूजर",
+    "बैच",
+    "एंबेडेड"
+   ],
+   "explanation": "UNIX और Linux इसके उदाहरण हैं।"
+  },
+  "pa": {
+   "stem": "ਜਿਸ ਓਪਰੇਟਿੰਗ ਸਿਸਟਮ ਨਾਲ ਕਈ ਲੋਕ ਇਕੱਠੇ ਇੱਕ ਕੰਪਿਊਟਰ ਵਰਤ ਸਕਣ, ਉਹ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਿੰਗਲ-ਯੂਜ਼ਰ",
+    "ਮਲਟੀ-ਯੂਜ਼ਰ",
+    "ਬੈਚ",
+    "ਐਂਬੈਡਡ"
+   ],
+   "explanation": "UNIX ਅਤੇ Linux ਇਸ ਦੀਆਂ ਮਿਸਾਲਾਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-074",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The CPU gives each user a small slice of time in turn. This is which kind of system?",
+   "options": [
+    "Batch",
+    "Real-time",
+    "Single-tasking",
+    "Time-sharing"
+   ],
+   "explanation": "Each user feels that the computer works for him alone."
+  },
+  "hi": {
+   "stem": "CPU हर उपयोगकर्ता को बारी-बारी से थोड़ा समय देती है। यह किस प्रकार की प्रणाली है?",
+   "options": [
+    "बैच",
+    "रियल-टाइम",
+    "सिंगल-टास्किंग",
+    "टाइम-शेयरिंग"
+   ],
+   "explanation": "हर उपयोगकर्ता को लगता है कि कंप्यूटर केवल उसी के लिए काम कर रहा है।"
+  },
+  "pa": {
+   "stem": "CPU ਹਰ ਵਰਤੋਂਕਾਰ ਨੂੰ ਵਾਰੀ-ਵਾਰੀ ਥੋੜ੍ਹਾ ਸਮਾਂ ਦਿੰਦੀ ਹੈ। ਇਹ ਕਿਸ ਕਿਸਮ ਦਾ ਪ੍ਰਬੰਧ ਹੈ?",
+   "options": [
+    "ਬੈਚ",
+    "ਰੀਅਲ-ਟਾਈਮ",
+    "ਸਿੰਗਲ-ਟਾਸਕਿੰਗ",
+    "ਟਾਈਮ-ਸ਼ੇਅਰਿੰਗ"
+   ],
+   "explanation": "ਹਰ ਵਰਤੋਂਕਾਰ ਨੂੰ ਲੱਗਦਾ ਹੈ ਕਿ ਕੰਪਿਊਟਰ ਸਿਰਫ਼ ਉਸੇ ਲਈ ਕੰਮ ਕਰ ਰਿਹਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-075",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The software that runs inside a washing machine or a microwave oven is which kind of system?",
+   "options": [
+    "Embedded",
+    "Batch",
+    "Distributed",
+    "Network"
+   ],
+   "explanation": "It is made for one fixed job."
+  },
+  "hi": {
+   "stem": "वॉशिंग मशीन या माइक्रोवेव ओवन के अंदर चलने वाला सॉफ्टवेयर किस प्रकार की प्रणाली है?",
+   "options": [
+    "एंबेडेड",
+    "बैच",
+    "डिस्ट्रिब्यूटेड",
+    "नेटवर्क"
+   ],
+   "explanation": "यह एक निश्चित काम के लिए बनी होती है।"
+  },
+  "pa": {
+   "stem": "ਕੱਪੜੇ ਧੋਣ ਵਾਲੀ ਮਸ਼ੀਨ ਜਾਂ ਮਾਈਕਰੋਵੇਵ ਓਵਨ ਦੇ ਅੰਦਰ ਚੱਲਣ ਵਾਲਾ ਸਾਫ਼ਟਵੇਅਰ ਕਿਸ ਕਿਸਮ ਦਾ ਪ੍ਰਬੰਧ ਹੈ?",
+   "options": [
+    "ਐਂਬੈਡਡ",
+    "ਬੈਚ",
+    "ਡਿਸਟ੍ਰੀਬਿਊਟਡ",
+    "ਨੈੱਟਵਰਕ"
+   ],
+   "explanation": "ਇਹ ਇੱਕ ਮਿਥੇ ਕੰਮ ਲਈ ਬਣਿਆ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-076",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "When the system spends more time moving pages between memory and disk than doing work, it is called",
+   "options": [
+    "spooling",
+    "booting",
+    "thrashing",
+    "buffering"
+   ],
+   "explanation": "Adding RAM or closing programs reduces it."
+  },
+  "hi": {
+   "stem": "जब सिस्टम काम से अधिक समय मेमोरी और डिस्क के बीच पेज लाने-ले जाने में लगाए, तो इसे क्या कहते हैं?",
+   "options": [
+    "स्पूलिंग",
+    "बूटिंग",
+    "थ्रैशिंग",
+    "बफरिंग"
+   ],
+   "explanation": "RAM बढ़ाने या प्रोग्राम बंद करने से यह घटती है।"
+  },
+  "pa": {
+   "stem": "ਜਦੋਂ ਸਿਸਟਮ ਕੰਮ ਤੋਂ ਵੱਧ ਸਮਾਂ ਮੈਮਰੀ ਅਤੇ ਡਿਸਕ ਵਿਚਕਾਰ ਪੇਜ ਲਿਆਉਣ-ਲਿਜਾਣ ਵਿੱਚ ਲਾਵੇ, ਤਾਂ ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਸਪੂਲਿੰਗ",
+    "ਬੂਟਿੰਗ",
+    "ਥ੍ਰੈਸ਼ਿੰਗ",
+    "ਬਫ਼ਰਿੰਗ"
+   ],
+   "explanation": "RAM ਵਧਾਉਣ ਜਾਂ ਪ੍ਰੋਗਰਾਮ ਬੰਦ ਕਰਨ ਨਾਲ ਇਹ ਘਟਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-077",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "A small temporary store that evens out the speed difference between two devices is a",
+   "options": [
+    "kernel",
+    "shell",
+    "buffer",
+    "folder"
+   ],
+   "explanation": "A video player fills it before the film starts."
+  },
+  "hi": {
+   "stem": "दो उपकरणों की गति का अंतर सँभालने वाला छोटा अस्थायी भंडार क्या है?",
+   "options": [
+    "कर्नेल",
+    "शेल",
+    "बफर",
+    "फोल्डर"
+   ],
+   "explanation": "वीडियो प्लेयर फिल्म शुरू होने से पहले इसे भरता है।"
+  },
+  "pa": {
+   "stem": "ਦੋ ਯੰਤਰਾਂ ਦੀ ਰਫ਼ਤਾਰ ਦਾ ਫ਼ਰਕ ਸੰਭਾਲਣ ਵਾਲਾ ਛੋਟਾ ਆਰਜ਼ੀ ਭੰਡਾਰ ਕੀ ਹੈ?",
+   "options": [
+    "ਕਰਨਲ",
+    "ਸ਼ੈੱਲ",
+    "ਬਫ਼ਰ",
+    "ਫੋਲਡਰ"
+   ],
+   "explanation": "ਵੀਡੀਓ ਪਲੇਅਰ ਫ਼ਿਲਮ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਇਸ ਨੂੰ ਭਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-078",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which MS-DOS command clears the screen?",
+   "options": [
+    "CLS",
+    "DEL",
+    "DIR",
+    "CD"
+   ],
+   "explanation": "CD is used to change the folder."
+  },
+  "hi": {
+   "stem": "MS-DOS का कौन-सा कमांड स्क्रीन साफ करता है?",
+   "options": [
+    "CLS",
+    "DEL",
+    "DIR",
+    "CD"
+   ],
+   "explanation": "CD फोल्डर बदलने के काम आता है।"
+  },
+  "pa": {
+   "stem": "MS-DOS ਦੀ ਕਿਹੜੀ ਕਮਾਂਡ ਸਕਰੀਨ ਸਾਫ਼ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "CLS",
+    "DEL",
+    "DIR",
+    "CD"
+   ],
+   "explanation": "CD ਫੋਲਡਰ ਬਦਲਣ ਦੇ ਕੰਮ ਆਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-079",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which MS-DOS command makes a new folder?",
+   "options": [
+    "RD",
+    "REN",
+    "TYPE",
+    "MD"
+   ],
+   "explanation": "RD removes an empty folder and REN renames a file."
+  },
+  "hi": {
+   "stem": "MS-DOS का कौन-सा कमांड नया फोल्डर बनाता है?",
+   "options": [
+    "RD",
+    "REN",
+    "TYPE",
+    "MD"
+   ],
+   "explanation": "RD खाली फोल्डर हटाता है और REN फाइल का नाम बदलता है।"
+  },
+  "pa": {
+   "stem": "MS-DOS ਦੀ ਕਿਹੜੀ ਕਮਾਂਡ ਨਵਾਂ ਫੋਲਡਰ ਬਣਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "RD",
+    "REN",
+    "TYPE",
+    "MD"
+   ],
+   "explanation": "RD ਖ਼ਾਲੀ ਫੋਲਡਰ ਹਟਾਉਂਦੀ ਹੈ ਅਤੇ REN ਫ਼ਾਈਲ ਦਾ ਨਾਂ ਬਦਲਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-080",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In GUI, the term WIMP stands for",
+   "options": [
+    "Words, Images, Music, Pictures",
+    "Windows, Icons, Menus, Pointer",
+    "Web, Internet, Mail, Printer",
+    "Windows, Input, Memory, Processor"
+   ],
+   "explanation": "These are the main parts of a graphical screen."
+  },
+  "hi": {
+   "stem": "GUI में WIMP का पूरा रूप क्या है?",
+   "options": [
+    "Words, Images, Music, Pictures",
+    "Windows, Icons, Menus, Pointer",
+    "Web, Internet, Mail, Printer",
+    "Windows, Input, Memory, Processor"
+   ],
+   "explanation": "ये ग्राफिकल स्क्रीन के मुख्य भाग हैं।"
+  },
+  "pa": {
+   "stem": "GUI ਵਿੱਚ WIMP ਦਾ ਪੂਰਾ ਰੂਪ ਕੀ ਹੈ?",
+   "options": [
+    "Words, Images, Music, Pictures",
+    "Windows, Icons, Menus, Pointer",
+    "Web, Internet, Mail, Printer",
+    "Windows, Input, Memory, Processor"
+   ],
+   "explanation": "ਇਹ ਗ੍ਰਾਫ਼ੀਕਲ ਸਕਰੀਨ ਦੇ ਮੁੱਖ ਹਿੱਸੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-081",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-006",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Switching on a computer that was fully off is called",
+   "options": [
+    "cold booting",
+    "warm booting",
+    "logging off",
+    "formatting"
+   ],
+   "explanation": "Restart, without cutting the power, is warm booting."
+  },
+  "hi": {
+   "stem": "पूरी तरह बंद कंप्यूटर को चालू करना क्या कहलाता है?",
+   "options": [
+    "कोल्ड बूटिंग",
+    "वार्म बूटिंग",
+    "लॉग-ऑफ",
+    "फॉर्मेटिंग"
+   ],
+   "explanation": "बिजली काटे बिना Restart करना वार्म बूटिंग है।"
+  },
+  "pa": {
+   "stem": "ਪੂਰੀ ਤਰ੍ਹਾਂ ਬੰਦ ਕੰਪਿਊਟਰ ਨੂੰ ਚਾਲੂ ਕਰਨਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਕੋਲਡ ਬੂਟਿੰਗ",
+    "ਵਾਰਮ ਬੂਟਿੰਗ",
+    "ਲੌਗ-ਆਫ਼",
+    "ਫਾਰਮੈਟਿੰਗ"
+   ],
+   "explanation": "ਬਿਜਲੀ ਕੱਟੇ ਬਿਨਾਂ Restart ਕਰਨਾ ਵਾਰਮ ਬੂਟਿੰਗ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-082",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "On new computers, BIOS has mostly been replaced by",
+   "options": [
+    "GUI",
+    "POST",
+    "UEFI",
+    "NTFS"
+   ],
+   "explanation": "It starts faster and works with very large disks."
+  },
+  "hi": {
+   "stem": "नए कंप्यूटरों में BIOS की जगह अधिकतर किसने ले ली है?",
+   "options": [
+    "GUI",
+    "POST",
+    "UEFI",
+    "NTFS"
+   ],
+   "explanation": "यह जल्दी शुरू होता है और बहुत बड़ी डिस्क के साथ काम करता है।"
+  },
+  "pa": {
+   "stem": "ਨਵੇਂ ਕੰਪਿਊਟਰਾਂ ਵਿੱਚ BIOS ਦੀ ਥਾਂ ਬਹੁਤਾ ਕਰਕੇ ਕਿਸ ਨੇ ਲੈ ਲਈ ਹੈ?",
+   "options": [
+    "GUI",
+    "POST",
+    "UEFI",
+    "NTFS"
+   ],
+   "explanation": "ਇਹ ਛੇਤੀ ਸ਼ੁਰੂ ਹੁੰਦਾ ਹੈ ਅਤੇ ਬਹੁਤ ਵੱਡੀਆਂ ਡਿਸਕਾਂ ਨਾਲ ਕੰਮ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-083",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which mode starts Windows with only the basic drivers, to find a fault?",
+   "options": [
+    "Sleep Mode",
+    "Safe Mode",
+    "Tablet Mode",
+    "Dark Mode"
+   ],
+   "explanation": "A faulty program can be removed from there."
+  },
+  "hi": {
+   "stem": "खराबी खोजने के लिए Windows केवल मूल ड्राइवरों के साथ किस मोड में खुलता है?",
+   "options": [
+    "Sleep Mode",
+    "Safe Mode",
+    "Tablet Mode",
+    "Dark Mode"
+   ],
+   "explanation": "खराब प्रोग्राम को वहाँ से हटाया जा सकता है।"
+  },
+  "pa": {
+   "stem": "ਨੁਕਸ ਲੱਭਣ ਲਈ Windows ਸਿਰਫ਼ ਮੂਲ ਡਰਾਈਵਰਾਂ ਨਾਲ ਕਿਸ ਮੋਡ ਵਿੱਚ ਖੁੱਲ੍ਹਦਾ ਹੈ?",
+   "options": [
+    "Sleep Mode",
+    "Safe Mode",
+    "Tablet Mode",
+    "Dark Mode"
+   ],
+   "explanation": "ਖ਼ਰਾਬ ਪ੍ਰੋਗਰਾਮ ਨੂੰ ਉੱਥੋਂ ਹਟਾਇਆ ਜਾ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-084",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-007",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which Windows accessory is used to type plain text without any formatting?",
+   "options": [
+    "Paint",
+    "Calculator",
+    "Snipping Tool",
+    "Notepad"
+   ],
+   "explanation": "Its files have the extension .txt."
+  },
+  "hi": {
+   "stem": "बिना सजावट का सादा पाठ लिखने के लिए Windows का कौन-सा प्रोग्राम है?",
+   "options": [
+    "Paint",
+    "Calculator",
+    "Snipping Tool",
+    "Notepad"
+   ],
+   "explanation": "इसकी फाइल का एक्सटेंशन .txt होता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਨਾਂ ਸਜਾਵਟ ਦੀ ਸਾਦੀ ਲਿਖਤ ਲਈ Windows ਦਾ ਕਿਹੜਾ ਪ੍ਰੋਗਰਾਮ ਹੈ?",
+   "options": [
+    "Paint",
+    "Calculator",
+    "Snipping Tool",
+    "Notepad"
+   ],
+   "explanation": "ਇਸ ਦੀ ਫ਼ਾਈਲ ਦਾ ਐਕਸਟੈਂਸ਼ਨ .txt ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-085",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-007",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The clock and small icons at the right end of the taskbar are in the",
+   "options": [
+    "Start menu",
+    "title bar",
+    "Recycle Bin",
+    "notification area"
+   ],
+   "explanation": "It is also called the system tray."
+  },
+  "hi": {
+   "stem": "टास्कबार के दाएँ सिरे पर घड़ी और छोटे आइकन कहाँ होते हैं?",
+   "options": [
+    "Start मेन्यू में",
+    "टाइटल बार में",
+    "Recycle Bin में",
+    "नोटिफिकेशन एरिया में"
+   ],
+   "explanation": "इसे सिस्टम ट्रे भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਟਾਸਕਬਾਰ ਦੇ ਸੱਜੇ ਸਿਰੇ ਉੱਤੇ ਘੜੀ ਅਤੇ ਛੋਟੇ ਆਈਕਨ ਕਿੱਥੇ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "Start ਮੀਨੂ ਵਿੱਚ",
+    "ਟਾਈਟਲ ਬਾਰ ਵਿੱਚ",
+    "Recycle Bin ਵਿੱਚ",
+    "ਨੋਟੀਫਿਕੇਸ਼ਨ ਏਰੀਆ ਵਿੱਚ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਸਿਸਟਮ ਟ੍ਰੇ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-086",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In which part of Windows are programs uninstalled and system settings changed?",
+   "options": [
+    "Clipboard",
+    "Control Panel",
+    "Notepad",
+    "Recycle Bin"
+   ],
+   "explanation": "Newer versions also do this through the Settings app."
+  },
+  "hi": {
+   "stem": "Windows के किस भाग से प्रोग्राम हटाते और सिस्टम की सेटिंग बदलते हैं?",
+   "options": [
+    "Clipboard",
+    "Control Panel",
+    "Notepad",
+    "Recycle Bin"
+   ],
+   "explanation": "नए संस्करणों में यह काम Settings ऐप से भी होता है।"
+  },
+  "pa": {
+   "stem": "Windows ਦੇ ਕਿਸ ਹਿੱਸੇ ਤੋਂ ਪ੍ਰੋਗਰਾਮ ਹਟਾਉਂਦੇ ਅਤੇ ਸਿਸਟਮ ਦੀ ਸੈਟਿੰਗ ਬਦਲਦੇ ਹਾਂ?",
+   "options": [
+    "Clipboard",
+    "Control Panel",
+    "Notepad",
+    "Recycle Bin"
+   ],
+   "explanation": "ਨਵੇਂ ਰੂਪਾਂ ਵਿੱਚ ਇਹ ਕੰਮ Settings ਐਪ ਤੋਂ ਵੀ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-087",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which Windows tool removes temporary files to free space on the disk?",
+   "options": [
+    "Task Manager",
+    "Paint",
+    "Disk Cleanup",
+    "Device Manager"
+   ],
+   "explanation": "Device Manager shows the hardware and its drivers."
+  },
+  "hi": {
+   "stem": "डिस्क में जगह बनाने के लिए अस्थायी फाइलें Windows का कौन-सा टूल हटाता है?",
+   "options": [
+    "Task Manager",
+    "Paint",
+    "Disk Cleanup",
+    "Device Manager"
+   ],
+   "explanation": "Device Manager हार्डवेयर और उसके ड्राइवर दिखाता है।"
+  },
+  "pa": {
+   "stem": "ਡਿਸਕ ਵਿੱਚ ਥਾਂ ਬਣਾਉਣ ਲਈ ਆਰਜ਼ੀ ਫ਼ਾਈਲਾਂ Windows ਦਾ ਕਿਹੜਾ ਟੂਲ ਹਟਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "Task Manager",
+    "Paint",
+    "Disk Cleanup",
+    "Device Manager"
+   ],
+   "explanation": "Device Manager ਹਾਰਡਵੇਅਰ ਅਤੇ ਉਸ ਦੇ ਡਰਾਈਵਰ ਵਿਖਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-088",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-001",
+  "qlId": "COM-002-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In Sleep mode, an open document is kept in the RAM. Where does Hibernate keep it?",
+   "options": [
+    "On the hard disk",
+    "In the ROM",
+    "In the cache",
+    "On the Internet"
+   ],
+   "explanation": "So Hibernate needs no power while the computer is off."
+  },
+  "hi": {
+   "stem": "Sleep मोड में खुला दस्तावेज RAM में रहता है। Hibernate उसे कहाँ रखता है?",
+   "options": [
+    "हार्ड डिस्क पर",
+    "ROM में",
+    "कैश में",
+    "इंटरनेट पर"
+   ],
+   "explanation": "इसलिए Hibernate में बंद कंप्यूटर को बिजली नहीं चाहिए।"
+  },
+  "pa": {
+   "stem": "Sleep ਮੋਡ ਵਿੱਚ ਖੁੱਲ੍ਹਾ ਦਸਤਾਵੇਜ਼ RAM ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ। Hibernate ਉਸ ਨੂੰ ਕਿੱਥੇ ਰੱਖਦਾ ਹੈ?",
+   "options": [
+    "ਹਾਰਡ ਡਿਸਕ ਉੱਤੇ",
+    "ROM ਵਿੱਚ",
+    "ਕੈਸ਼ ਵਿੱਚ",
+    "ਇੰਟਰਨੈੱਟ ਉੱਤੇ"
+   ],
+   "explanation": "ਇਸ ਲਈ Hibernate ਵਿੱਚ ਬੰਦ ਕੰਪਿਊਟਰ ਨੂੰ ਬਿਜਲੀ ਨਹੀਂ ਚਾਹੀਦੀ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-089",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-008",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "A folder that is inside another folder is called a",
+   "options": [
+    "desktop",
+    "subfolder",
+    "drive",
+    "taskbar"
+   ],
+   "explanation": "A folder can hold many of them."
+  },
+  "hi": {
+   "stem": "दूसरे फोल्डर के अंदर बना फोल्डर क्या कहलाता है?",
+   "options": [
+    "डेस्कटॉप",
+    "सब-फोल्डर",
+    "ड्राइव",
+    "टास्कबार"
+   ],
+   "explanation": "एक फोल्डर में ऐसे कई फोल्डर हो सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਦੂਜੇ ਫੋਲਡਰ ਦੇ ਅੰਦਰ ਬਣਿਆ ਫੋਲਡਰ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਡੈਸਕਟਾਪ",
+    "ਸਬ-ਫੋਲਡਰ",
+    "ਡਰਾਈਵ",
+    "ਟਾਸਕਬਾਰ"
+   ],
+   "explanation": "ਇੱਕ ਫੋਲਡਰ ਵਿੱਚ ਅਜਿਹੇ ਕਈ ਫੋਲਡਰ ਹੋ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-090",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which drive letter does Windows normally give to the main hard disk?",
+   "options": [
+    "A",
+    "B",
+    "Z",
+    "C"
+   ],
+   "explanation": "A and B were kept for floppy disk drives."
+  },
+  "hi": {
+   "stem": "Windows मुख्य हार्ड डिस्क को सामान्यतः कौन-सा ड्राइव अक्षर देता है?",
+   "options": [
+    "A",
+    "B",
+    "Z",
+    "C"
+   ],
+   "explanation": "A और B फ्लॉपी डिस्क ड्राइव के लिए थे।"
+  },
+  "pa": {
+   "stem": "Windows ਮੁੱਖ ਹਾਰਡ ਡਿਸਕ ਨੂੰ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜਾ ਡਰਾਈਵ ਅੱਖਰ ਦਿੰਦਾ ਹੈ?",
+   "options": [
+    "A",
+    "B",
+    "Z",
+    "C"
+   ],
+   "explanation": "A ਅਤੇ B ਫਲੌਪੀ ਡਿਸਕ ਡਰਾਈਵ ਲਈ ਸਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-091",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In the FAT32 file system, one file cannot be larger than about",
+   "options": [
+    "4 GB",
+    "1 GB",
+    "8 GB",
+    "32 GB"
+   ],
+   "explanation": "NTFS and exFAT allow much larger files."
+  },
+  "hi": {
+   "stem": "FAT32 फाइल सिस्टम में एक फाइल लगभग कितने से बड़ी नहीं हो सकती?",
+   "options": [
+    "4 GB",
+    "1 GB",
+    "8 GB",
+    "32 GB"
+   ],
+   "explanation": "NTFS और exFAT में इससे बहुत बड़ी फाइलें रखी जा सकती हैं।"
+  },
+  "pa": {
+   "stem": "FAT32 ਫ਼ਾਈਲ ਸਿਸਟਮ ਵਿੱਚ ਇੱਕ ਫ਼ਾਈਲ ਲਗਭਗ ਕਿੰਨੇ ਤੋਂ ਵੱਡੀ ਨਹੀਂ ਹੋ ਸਕਦੀ?",
+   "options": [
+    "4 GB",
+    "1 GB",
+    "8 GB",
+    "32 GB"
+   ],
+   "explanation": "NTFS ਅਤੇ exFAT ਵਿੱਚ ਇਸ ਤੋਂ ਬਹੁਤ ਵੱਡੀਆਂ ਫ਼ਾਈਲਾਂ ਰੱਖੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-092",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "To find all Word files on a computer, what can be typed in the search box?",
+   "options": [
+    "?.docx",
+    "docx/all",
+    "*.docx",
+    "#docx"
+   ],
+   "explanation": "The star stands for any number of characters."
+  },
+  "hi": {
+   "stem": "कंप्यूटर की सभी Word फाइलें खोजने के लिए सर्च बॉक्स में क्या लिख सकते हैं?",
+   "options": [
+    "?.docx",
+    "docx/all",
+    "*.docx",
+    "#docx"
+   ],
+   "explanation": "तारांकन (*) किसी भी संख्या में अक्षरों का स्थान लेता है।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਿਊਟਰ ਦੀਆਂ ਸਾਰੀਆਂ Word ਫ਼ਾਈਲਾਂ ਲੱਭਣ ਲਈ ਸਰਚ ਬਾਕਸ ਵਿੱਚ ਕੀ ਲਿਖ ਸਕਦੇ ਹਾਂ?",
+   "options": [
+    "?.docx",
+    "docx/all",
+    "*.docx",
+    "#docx"
+   ],
+   "explanation": "ਤਾਰਾ (*) ਕਿੰਨੇ ਵੀ ਅੱਖਰਾਂ ਦੀ ਥਾਂ ਲੈਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-093",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-009",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which extension is used for a sound file?",
+   "options": [
+    ".bmp",
+    ".docx",
+    ".mp3",
+    ".exe"
+   ],
+   "explanation": ".bmp is a picture file."
+  },
+  "hi": {
+   "stem": "ध्वनि फाइल का एक्सटेंशन कौन-सा है?",
+   "options": [
+    ".bmp",
+    ".docx",
+    ".mp3",
+    ".exe"
+   ],
+   "explanation": ".bmp चित्र फाइल है।"
+  },
+  "pa": {
+   "stem": "ਆਵਾਜ਼ ਵਾਲੀ ਫ਼ਾਈਲ ਦਾ ਐਕਸਟੈਂਸ਼ਨ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    ".bmp",
+    ".docx",
+    ".mp3",
+    ".exe"
+   ],
+   "explanation": ".bmp ਤਸਵੀਰ ਫ਼ਾਈਲ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-094",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which picture format can show a short moving image and has only 256 colours?",
+   "options": [
+    "GIF",
+    "JPEG",
+    "BMP",
+    "TIFF"
+   ],
+   "explanation": "JPEG is better for photographs."
+  },
+  "hi": {
+   "stem": "कौन-सा चित्र फॉर्मेट छोटा चलता-फिरता चित्र दिखा सकता है और उसमें केवल 256 रंग होते हैं?",
+   "options": [
+    "GIF",
+    "JPEG",
+    "BMP",
+    "TIFF"
+   ],
+   "explanation": "फोटो के लिए JPEG बेहतर है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਤਸਵੀਰ ਫਾਰਮੈਟ ਛੋਟੀ ਚੱਲਦੀ-ਫਿਰਦੀ ਤਸਵੀਰ ਵਿਖਾ ਸਕਦਾ ਹੈ ਅਤੇ ਉਸ ਵਿੱਚ ਸਿਰਫ਼ 256 ਰੰਗ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "GIF",
+    "JPEG",
+    "BMP",
+    "TIFF"
+   ],
+   "explanation": "ਫ਼ੋਟੋਆਂ ਲਈ JPEG ਬਿਹਤਰ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-095",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A picture with a transparent background is best saved as",
+   "options": [
+    "JPG",
+    "TXT",
+    "MP4",
+    "PNG"
+   ],
+   "explanation": "JPG cannot keep a transparent background."
+  },
+  "hi": {
+   "stem": "पारदर्शी पृष्ठभूमि वाला चित्र किस रूप में सहेजना सबसे अच्छा है?",
+   "options": [
+    "JPG",
+    "TXT",
+    "MP4",
+    "PNG"
+   ],
+   "explanation": "JPG में पारदर्शी पृष्ठभूमि नहीं रहती।"
+  },
+  "pa": {
+   "stem": "ਪਾਰਦਰਸ਼ੀ ਪਿਛੋਕੜ ਵਾਲੀ ਤਸਵੀਰ ਕਿਸ ਰੂਪ ਵਿੱਚ ਸਾਂਭਣੀ ਸਭ ਤੋਂ ਚੰਗੀ ਹੈ?",
+   "options": [
+    "JPG",
+    "TXT",
+    "MP4",
+    "PNG"
+   ],
+   "explanation": "JPG ਵਿੱਚ ਪਾਰਦਰਸ਼ੀ ਪਿਛੋਕੜ ਨਹੀਂ ਰਹਿੰਦਾ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-096",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-010",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Dragging a file from one folder to another on the same drive",
+   "options": [
+    "copies it",
+    "moves it",
+    "deletes it",
+    "renames it"
+   ],
+   "explanation": "Between two different drives, Windows makes a copy."
+  },
+  "hi": {
+   "stem": "एक ही ड्राइव पर फाइल को एक फोल्डर से दूसरे में खींचने पर क्या होता है?",
+   "options": [
+    "उसकी प्रति बनती है",
+    "वह वहाँ चली जाती है",
+    "वह मिट जाती है",
+    "उसका नाम बदलता है"
+   ],
+   "explanation": "दो अलग ड्राइवों के बीच Windows प्रति बनाता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕੋ ਡਰਾਈਵ ਉੱਤੇ ਫ਼ਾਈਲ ਨੂੰ ਇੱਕ ਫੋਲਡਰ ਤੋਂ ਦੂਜੇ ਵਿੱਚ ਖਿੱਚਣ ਉੱਤੇ ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਉਸ ਦੀ ਨਕਲ ਬਣਦੀ ਹੈ",
+    "ਉਹ ਉੱਥੇ ਚਲੀ ਜਾਂਦੀ ਹੈ",
+    "ਉਹ ਮਿਟ ਜਾਂਦੀ ਹੈ",
+    "ਉਸ ਦਾ ਨਾਂ ਬਦਲਦਾ ਹੈ"
+   ],
+   "explanation": "ਦੋ ਵੱਖਰੀਆਂ ਡਰਾਈਵਾਂ ਵਿਚਕਾਰ Windows ਨਕਲ ਬਣਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-097",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "To select files 3 to 10 that lie one after another, click file 3 and then click file 10 while holding",
+   "options": [
+    "Shift",
+    "Alt",
+    "Tab",
+    "Esc"
+   ],
+   "explanation": "Ctrl is used to pick files that are apart."
+  },
+  "hi": {
+   "stem": "लगातार रखी फाइल 3 से 10 चुनने के लिए फाइल 3 पर क्लिक करके कौन-सी कुंजी दबाए हुए फाइल 10 पर क्लिक करते हैं?",
+   "options": [
+    "Shift",
+    "Alt",
+    "Tab",
+    "Esc"
+   ],
+   "explanation": "अलग-अलग रखी फाइलें चुनने के लिए Ctrl है।"
+  },
+  "pa": {
+   "stem": "ਲਗਾਤਾਰ ਪਈਆਂ ਫ਼ਾਈਲਾਂ 3 ਤੋਂ 10 ਚੁਣਨ ਲਈ ਫ਼ਾਈਲ 3 ਉੱਤੇ ਕਲਿੱਕ ਕਰ ਕੇ ਕਿਹੜੀ ਕੀ ਦੱਬੀ ਰੱਖਦਿਆਂ ਫ਼ਾਈਲ 10 ਉੱਤੇ ਕਲਿੱਕ ਕਰਦੇ ਹਾਂ?",
+   "options": [
+    "Shift",
+    "Alt",
+    "Tab",
+    "Esc"
+   ],
+   "explanation": "ਵੱਖ-ਵੱਖ ਪਈਆਂ ਫ਼ਾਈਲਾਂ ਚੁਣਨ ਲਈ Ctrl ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-098",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "A file is normally not seen in File Explorer when which attribute is set?",
+   "options": [
+    "Read-only",
+    "Shared",
+    "Hidden",
+    "Archive"
+   ],
+   "explanation": "It can be seen by turning on ‘Hidden items’."
+  },
+  "hi": {
+   "stem": "कौन-सा गुण (एट्रिब्यूट) लगाने पर फाइल File Explorer में सामान्यतः नहीं दिखती?",
+   "options": [
+    "Read-only",
+    "Shared",
+    "Hidden",
+    "Archive"
+   ],
+   "explanation": "‘Hidden items’ चालू करने पर यह दिखने लगती है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਗੁਣ (ਐਟਰੀਬਿਊਟ) ਲਾਉਣ ਉੱਤੇ ਫ਼ਾਈਲ File Explorer ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਨਹੀਂ ਦਿਸਦੀ?",
+   "options": [
+    "Read-only",
+    "Shared",
+    "Hidden",
+    "Archive"
+   ],
+   "explanation": "‘Hidden items’ ਚਾਲੂ ਕਰਨ ਉੱਤੇ ਇਹ ਦਿਸਣ ਲੱਗਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-099",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-011",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which command brings a file back from the Recycle Bin to its old place?",
+   "options": [
+    "Empty Recycle Bin",
+    "Restore",
+    "Rename",
+    "Refresh"
+   ],
+   "explanation": "Emptying the Recycle Bin deletes its files for good."
+  },
+  "hi": {
+   "stem": "Recycle Bin से फाइल को उसकी पुरानी जगह कौन-सा कमांड लौटाता है?",
+   "options": [
+    "Empty Recycle Bin",
+    "Restore",
+    "Rename",
+    "Refresh"
+   ],
+   "explanation": "Recycle Bin खाली करने पर फाइलें स्थायी रूप से मिट जाती हैं।"
+  },
+  "pa": {
+   "stem": "Recycle Bin ਤੋਂ ਫ਼ਾਈਲ ਨੂੰ ਉਸ ਦੀ ਪੁਰਾਣੀ ਥਾਂ ਕਿਹੜੀ ਕਮਾਂਡ ਮੋੜਦੀ ਹੈ?",
+   "options": [
+    "Empty Recycle Bin",
+    "Restore",
+    "Rename",
+    "Refresh"
+   ],
+   "explanation": "Recycle Bin ਖ਼ਾਲੀ ਕਰਨ ਉੱਤੇ ਫ਼ਾਈਲਾਂ ਪੱਕੇ ਤੌਰ ਉੱਤੇ ਮਿਟ ਜਾਂਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-100",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-012",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which shortcut shows the desktop by minimising all windows?",
+   "options": [
+    "Windows + L",
+    "Alt + Tab",
+    "Ctrl + D",
+    "Windows + D"
+   ],
+   "explanation": "Pressing it again brings the windows back."
+  },
+  "hi": {
+   "stem": "सभी विंडो छोटी करके डेस्कटॉप किस शॉर्टकट से दिखता है?",
+   "options": [
+    "Windows + L",
+    "Alt + Tab",
+    "Ctrl + D",
+    "Windows + D"
+   ],
+   "explanation": "इसे फिर दबाने पर विंडो लौट आती हैं।"
+  },
+  "pa": {
+   "stem": "ਸਾਰੀਆਂ ਵਿੰਡੋਆਂ ਛੋਟੀਆਂ ਕਰ ਕੇ ਡੈਸਕਟਾਪ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਦਿਸਦਾ ਹੈ?",
+   "options": [
+    "Windows + L",
+    "Alt + Tab",
+    "Ctrl + D",
+    "Windows + D"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਮੁੜ ਦੱਬਣ ਉੱਤੇ ਵਿੰਡੋਆਂ ਵਾਪਸ ਆ ਜਾਂਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-101",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-012",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which key opens Help in most Windows programs?",
+   "options": [
+    "F3",
+    "F6",
+    "F10",
+    "F1"
+   ],
+   "explanation": "F5 refreshes the window."
+  },
+  "hi": {
+   "stem": "अधिकतर Windows प्रोग्रामों में Help किस कुंजी से खुलती है?",
+   "options": [
+    "F3",
+    "F6",
+    "F10",
+    "F1"
+   ],
+   "explanation": "F5 से विंडो रिफ्रेश होती है।"
+  },
+  "pa": {
+   "stem": "ਬਹੁਤੇ Windows ਪ੍ਰੋਗਰਾਮਾਂ ਵਿੱਚ Help ਕਿਸ ਕੀ ਨਾਲ ਖੁੱਲ੍ਹਦੀ ਹੈ?",
+   "options": [
+    "F3",
+    "F6",
+    "F10",
+    "F1"
+   ],
+   "explanation": "F5 ਨਾਲ ਵਿੰਡੋ ਰਿਫ੍ਰੈੱਸ਼ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-102",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-012",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which shortcut copies a chosen part of the screen in Windows 10 and 11?",
+   "options": [
+    "Windows + S",
+    "Windows + Shift + S",
+    "Ctrl + S",
+    "Alt + S"
+   ],
+   "explanation": "It opens the Snipping Tool."
+  },
+  "hi": {
+   "stem": "Windows 10 और 11 में स्क्रीन का चुना हुआ भाग किस शॉर्टकट से कॉपी होता है?",
+   "options": [
+    "Windows + S",
+    "Windows + Shift + S",
+    "Ctrl + S",
+    "Alt + S"
+   ],
+   "explanation": "इससे Snipping Tool खुलता है।"
+  },
+  "pa": {
+   "stem": "Windows 10 ਅਤੇ 11 ਵਿੱਚ ਸਕਰੀਨ ਦਾ ਚੁਣਿਆ ਹਿੱਸਾ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਕਾਪੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "Windows + S",
+    "Windows + Shift + S",
+    "Ctrl + S",
+    "Alt + S"
+   ],
+   "explanation": "ਇਸ ਨਾਲ Snipping Tool ਖੁੱਲ੍ਹਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-103",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-012",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Alt + Enter on a selected file in Windows opens its",
+   "options": [
+    "folder",
+    "copy",
+    "properties",
+    "search box"
+   ],
+   "explanation": "It shows the size, type and date of the file."
+  },
+  "hi": {
+   "stem": "Windows में चुनी हुई फाइल पर Alt + Enter दबाने से क्या खुलता है?",
+   "options": [
+    "उसका फोल्डर",
+    "उसकी प्रति",
+    "उसकी Properties",
+    "सर्च बॉक्स"
+   ],
+   "explanation": "इसमें फाइल का आकार, प्रकार और तारीख दिखती है।"
+  },
+  "pa": {
+   "stem": "Windows ਵਿੱਚ ਚੁਣੀ ਹੋਈ ਫ਼ਾਈਲ ਉੱਤੇ Alt + Enter ਦੱਬਣ ਨਾਲ ਕੀ ਖੁੱਲ੍ਹਦਾ ਹੈ?",
+   "options": [
+    "ਉਸ ਦਾ ਫੋਲਡਰ",
+    "ਉਸ ਦੀ ਨਕਲ",
+    "ਉਸ ਦੀਆਂ Properties",
+    "ਸਰਚ ਬਾਕਸ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਫ਼ਾਈਲ ਦਾ ਆਕਾਰ, ਕਿਸਮ ਅਤੇ ਤਰੀਕ ਦਿਸਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-104",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-012",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which shortcut opens the Settings app in Windows 10 and 11?",
+   "options": [
+    "Windows + I",
+    "Windows + E",
+    "Windows + R",
+    "Windows + P"
+   ],
+   "explanation": "Windows + P is used to choose the projector display."
+  },
+  "hi": {
+   "stem": "Windows 10 और 11 में Settings ऐप किस शॉर्टकट से खुलता है?",
+   "options": [
+    "Windows + I",
+    "Windows + E",
+    "Windows + R",
+    "Windows + P"
+   ],
+   "explanation": "Windows + P प्रोजेक्टर का डिस्प्ले चुनने के लिए है।"
+  },
+  "pa": {
+   "stem": "Windows 10 ਅਤੇ 11 ਵਿੱਚ Settings ਐਪ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਖੁੱਲ੍ਹਦੀ ਹੈ?",
+   "options": [
+    "Windows + I",
+    "Windows + E",
+    "Windows + R",
+    "Windows + P"
+   ],
+   "explanation": "Windows + P ਪ੍ਰੋਜੈਕਟਰ ਦਾ ਡਿਸਪਲੇ ਚੁਣਨ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-105",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-013",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider these statements. 1. Shift + Delete sends a file to the Recycle Bin. 2. Ctrl + C copies. 3. Ctrl + V pastes. Which are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Shift + Delete removes the file permanently."
+  },
+  "hi": {
+   "stem": "कथन देखिए। 1. Shift + Delete से फाइल Recycle Bin में जाती है। 2. Ctrl + C से कॉपी होता है। 3. Ctrl + V से पेस्ट होता है। कौन-से सही हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "Shift + Delete फाइल को स्थायी रूप से हटाता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਆਨ ਵੇਖੋ। 1. Shift + Delete ਨਾਲ ਫ਼ਾਈਲ Recycle Bin ਵਿੱਚ ਜਾਂਦੀ ਹੈ। 2. Ctrl + C ਨਾਲ ਕਾਪੀ ਹੁੰਦਾ ਹੈ। 3. Ctrl + V ਨਾਲ ਪੇਸਟ ਹੁੰਦਾ ਹੈ। ਕਿਹੜੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "Shift + Delete ਫ਼ਾਈਲ ਨੂੰ ਪੱਕੇ ਤੌਰ ਉੱਤੇ ਹਟਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-002-CUR-106",
+  "packageId": "COM-002",
+  "cpId": "COM-002-CP-002",
+  "qlId": "COM-002-QL-013",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Match the tools: Paint, Notepad, Task Manager, in that order.",
+   "options": [
+    "Plain text, drawing, closing hung programs",
+    "Drawing, closing hung programs, plain text",
+    "Closing hung programs, plain text, drawing",
+    "Drawing, plain text, closing hung programs"
+   ],
+   "explanation": "All three come with Windows."
+  },
+  "hi": {
+   "stem": "Paint, Notepad और Task Manager के काम इसी क्रम में कौन-से हैं?",
+   "options": [
+    "सादा पाठ, चित्र बनाना, अटके प्रोग्राम बंद करना",
+    "चित्र बनाना, अटके प्रोग्राम बंद करना, सादा पाठ",
+    "अटके प्रोग्राम बंद करना, सादा पाठ, चित्र बनाना",
+    "चित्र बनाना, सादा पाठ, अटके प्रोग्राम बंद करना"
+   ],
+   "explanation": "ये तीनों Windows के साथ आते हैं।"
+  },
+  "pa": {
+   "stem": "Paint, Notepad ਅਤੇ Task Manager ਦੇ ਕੰਮ ਇਸੇ ਤਰਤੀਬ ਵਿੱਚ ਕਿਹੜੇ ਹਨ?",
+   "options": [
+    "ਸਾਦੀ ਲਿਖਤ, ਤਸਵੀਰ ਬਣਾਉਣਾ, ਅਟਕੇ ਪ੍ਰੋਗਰਾਮ ਬੰਦ ਕਰਨਾ",
+    "ਤਸਵੀਰ ਬਣਾਉਣਾ, ਅਟਕੇ ਪ੍ਰੋਗਰਾਮ ਬੰਦ ਕਰਨਾ, ਸਾਦੀ ਲਿਖਤ",
+    "ਅਟਕੇ ਪ੍ਰੋਗਰਾਮ ਬੰਦ ਕਰਨਾ, ਸਾਦੀ ਲਿਖਤ, ਤਸਵੀਰ ਬਣਾਉਣਾ",
+    "ਤਸਵੀਰ ਬਣਾਉਣਾ, ਸਾਦੀ ਲਿਖਤ, ਅਟਕੇ ਪ੍ਰੋਗਰਾਮ ਬੰਦ ਕਰਨਾ"
+   ],
+   "explanation": "ਇਹ ਤਿੰਨੇ Windows ਦੇ ਨਾਲ ਆਉਂਦੇ ਹਨ।"
   }
  },
  {
@@ -17401,6 +21315,1678 @@
     ".org.in"
    ],
    "explanation": "ਬੈਂਕ ਦੇ ਨਾਂ ਦੀ ਨਕਲ ਕਰਨ ਵਾਲੀ, ਪਰ ਦੂਜੇ ਡੋਮੇਨ ਵਾਲੀ ਸਾਈਟ ਨਕਲੀ ਹੋ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-061",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "A network that a company opens to chosen outsiders, such as its suppliers, is called an",
+   "options": [
+    "intranet",
+    "Ethernet",
+    "extranet",
+    "ARPANET"
+   ],
+   "explanation": "An intranet is only for people inside the organisation."
+  },
+  "hi": {
+   "stem": "कंपनी जो नेटवर्क चुने हुए बाहरी लोगों, जैसे आपूर्तिकर्ताओं, के लिए खोलती है, वह क्या कहलाता है?",
+   "options": [
+    "इंट्रानेट",
+    "ईथरनेट",
+    "एक्स्ट्रानेट",
+    "अर्पानेट"
+   ],
+   "explanation": "इंट्रानेट केवल संस्था के अंदर के लोगों के लिए होता है।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਨੀ ਜਿਹੜਾ ਨੈੱਟਵਰਕ ਚੁਣੇ ਹੋਏ ਬਾਹਰਲੇ ਲੋਕਾਂ, ਜਿਵੇਂ ਮਾਲ ਸਪਲਾਈ ਕਰਨ ਵਾਲਿਆਂ, ਲਈ ਖੋਲ੍ਹਦੀ ਹੈ, ਉਹ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਇੰਟਰਾਨੈੱਟ",
+    "ਈਥਰਨੈੱਟ",
+    "ਐਕਸਟਰਾਨੈੱਟ",
+    "ਅਰਪਾਨੈੱਟ"
+   ],
+   "explanation": "ਇੰਟਰਾਨੈੱਟ ਸਿਰਫ਼ ਸੰਸਥਾ ਦੇ ਅੰਦਰਲੇ ਲੋਕਾਂ ਲਈ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-062",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-001",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which body looks after domain names and IP addresses for the whole world?",
+   "options": [
+    "ICANN",
+    "UNESCO",
+    "RBI",
+    "ISRO"
+   ],
+   "explanation": "It is a non-profit body based in the USA."
+  },
+  "hi": {
+   "stem": "पूरे विश्व के डोमेन नाम और IP पतों की व्यवस्था कौन-सी संस्था देखती है?",
+   "options": [
+    "ICANN",
+    "UNESCO",
+    "RBI",
+    "ISRO"
+   ],
+   "explanation": "यह अमेरिका में स्थित गैर-लाभकारी संस्था है।"
+  },
+  "pa": {
+   "stem": "ਪੂਰੇ ਵਿਸ਼ਵ ਦੇ ਡੋਮੇਨ ਨਾਂਵਾਂ ਅਤੇ IP ਪਤਿਆਂ ਦਾ ਪ੍ਰਬੰਧ ਕਿਹੜੀ ਸੰਸਥਾ ਵੇਖਦੀ ਹੈ?",
+   "options": [
+    "ICANN",
+    "UNESCO",
+    "RBI",
+    "ISRO"
+   ],
+   "explanation": "ਇਹ ਅਮਰੀਕਾ ਵਿੱਚ ਸਥਿਤ ਗ਼ੈਰ-ਮੁਨਾਫ਼ਾ ਸੰਸਥਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-063",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-002",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A set of related web pages kept at one address is called a",
+   "options": [
+    "web browser",
+    "web server",
+    "web camera",
+    "website"
+   ],
+   "explanation": "It opens in a browser."
+  },
+  "hi": {
+   "stem": "एक ही पते पर रखे संबंधित वेब पृष्ठों का समूह क्या कहलाता है?",
+   "options": [
+    "वेब ब्राउजर",
+    "वेब सर्वर",
+    "वेब कैमरा",
+    "वेबसाइट"
+   ],
+   "explanation": "यह ब्राउजर में खुलती है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕੋ ਪਤੇ ਉੱਤੇ ਰੱਖੇ ਸੰਬੰਧਿਤ ਵੈੱਬ ਪੰਨਿਆਂ ਦਾ ਸਮੂਹ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਵੈੱਬ ਬ੍ਰਾਊਜ਼ਰ",
+    "ਵੈੱਬ ਸਰਵਰ",
+    "ਵੈੱਬ ਕੈਮਰਾ",
+    "ਵੈੱਬਸਾਈਟ"
+   ],
+   "explanation": "ਇਹ ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਖੁੱਲ੍ਹਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-064",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-002",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "A page whose content changes with the user or the time, such as a train-status page, is",
+   "options": [
+    "static",
+    "dynamic",
+    "offline",
+    "printed"
+   ],
+   "explanation": "A static page shows the same content to everyone."
+  },
+  "hi": {
+   "stem": "जिस पृष्ठ की सामग्री उपयोगकर्ता या समय के साथ बदलती है, जैसे ट्रेन की स्थिति का पृष्ठ, वह कैसा होता है?",
+   "options": [
+    "स्टैटिक",
+    "डायनेमिक",
+    "ऑफलाइन",
+    "छपा हुआ"
+   ],
+   "explanation": "स्टैटिक पृष्ठ सबको एक ही सामग्री दिखाता है।"
+  },
+  "pa": {
+   "stem": "ਜਿਸ ਪੰਨੇ ਦੀ ਸਮੱਗਰੀ ਵਰਤੋਂਕਾਰ ਜਾਂ ਸਮੇਂ ਨਾਲ ਬਦਲਦੀ ਹੈ, ਜਿਵੇਂ ਰੇਲਗੱਡੀ ਦੀ ਸਥਿਤੀ ਦਾ ਪੰਨਾ, ਉਹ ਕਿਹੋ ਜਿਹਾ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਸਟੈਟਿਕ",
+    "ਡਾਇਨਾਮਿਕ",
+    "ਔਫਲਾਈਨ",
+    "ਛਪਿਆ ਹੋਇਆ"
+   ],
+   "explanation": "ਸਟੈਟਿਕ ਪੰਨਾ ਸਭ ਨੂੰ ਇੱਕੋ ਸਮੱਗਰੀ ਵਿਖਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-065",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "A website where one person regularly writes his views, newest first, is called a",
+   "options": [
+    "blog",
+    "wiki",
+    "portal",
+    "forum"
+   ],
+   "explanation": "The word comes from ‘web log’."
+  },
+  "hi": {
+   "stem": "जिस वेबसाइट पर कोई व्यक्ति नियमित रूप से अपने विचार लिखता है और नया लेख सबसे ऊपर आता है, वह क्या कहलाती है?",
+   "options": [
+    "ब्लॉग",
+    "विकी",
+    "पोर्टल",
+    "फोरम"
+   ],
+   "explanation": "यह शब्द ‘वेब लॉग’ से बना है।"
+  },
+  "pa": {
+   "stem": "ਜਿਸ ਵੈੱਬਸਾਈਟ ਉੱਤੇ ਕੋਈ ਵਿਅਕਤੀ ਲਗਾਤਾਰ ਆਪਣੇ ਵਿਚਾਰ ਲਿਖਦਾ ਹੈ ਅਤੇ ਨਵਾਂ ਲੇਖ ਸਭ ਤੋਂ ਉੱਪਰ ਆਉਂਦਾ ਹੈ, ਉਹ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਬਲੌਗ",
+    "ਵਿਕੀ",
+    "ਪੋਰਟਲ",
+    "ਫੋਰਮ"
+   ],
+   "explanation": "ਇਹ ਸ਼ਬਦ ‘ਵੈੱਬ ਲੌਗ’ ਤੋਂ ਬਣਿਆ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-066",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-003",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Wikipedia is an example of a",
+   "options": [
+    "search engine",
+    "web browser",
+    "wiki, which many people can edit",
+    "mail service"
+   ],
+   "explanation": "It was started in 2001 by Jimmy Wales and Larry Sanger."
+  },
+  "hi": {
+   "stem": "Wikipedia किसका उदाहरण है?",
+   "options": [
+    "सर्च इंजन",
+    "वेब ब्राउजर",
+    "विकी, जिसे कई लोग संपादित कर सकते हैं",
+    "मेल सेवा"
+   ],
+   "explanation": "इसे 2001 में जिमी वेल्स और लैरी सैंगर ने शुरू किया।"
+  },
+  "pa": {
+   "stem": "Wikipedia ਕਿਸ ਦੀ ਮਿਸਾਲ ਹੈ?",
+   "options": [
+    "ਸਰਚ ਇੰਜਣ",
+    "ਵੈੱਬ ਬ੍ਰਾਊਜ਼ਰ",
+    "ਵਿਕੀ, ਜਿਸ ਨੂੰ ਕਈ ਲੋਕ ਸੋਧ ਸਕਦੇ ਹਨ",
+    "ਮੇਲ ਸੇਵਾ"
+   ],
+   "explanation": "ਇਹ 2001 ਵਿੱਚ ਜਿੰਮੀ ਵੇਲਜ਼ ਅਤੇ ਲੈਰੀ ਸੈਂਗਰ ਨੇ ਸ਼ੁਰੂ ਕੀਤੀ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-067",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Learning a course over the Internet is called",
+   "options": [
+    "e-commerce",
+    "e-learning",
+    "e-waste",
+    "e-governance"
+   ],
+   "explanation": "SWAYAM is an Indian government portal for it."
+  },
+  "hi": {
+   "stem": "इंटरनेट से कोई पाठ्यक्रम पढ़ना क्या कहलाता है?",
+   "options": [
+    "ई-कॉमर्स",
+    "ई-लर्निंग",
+    "ई-कचरा",
+    "ई-गवर्नेंस"
+   ],
+   "explanation": "SWAYAM इसके लिए भारत सरकार का पोर्टल है।"
+  },
+  "pa": {
+   "stem": "ਇੰਟਰਨੈੱਟ ਰਾਹੀਂ ਕੋਈ ਕੋਰਸ ਪੜ੍ਹਨਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਈ-ਕਾਮਰਸ",
+    "ਈ-ਲਰਨਿੰਗ",
+    "ਈ-ਕੂੜਾ",
+    "ਈ-ਗਵਰਨੈਂਸ"
+   ],
+   "explanation": "SWAYAM ਇਸ ਲਈ ਭਾਰਤ ਸਰਕਾਰ ਦਾ ਪੋਰਟਲ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-068",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Using the Internet to give government services to people is called",
+   "options": [
+    "e-commerce",
+    "e-learning",
+    "e-sports",
+    "e-governance"
+   ],
+   "explanation": "The UMANG app puts many such services in one place."
+  },
+  "hi": {
+   "stem": "लोगों को सरकारी सेवाएँ इंटरनेट से देना क्या कहलाता है?",
+   "options": [
+    "ई-कॉमर्स",
+    "ई-लर्निंग",
+    "ई-स्पोर्ट्स",
+    "ई-गवर्नेंस"
+   ],
+   "explanation": "UMANG ऐप ऐसी कई सेवाएँ एक जगह देता है।"
+  },
+  "pa": {
+   "stem": "ਲੋਕਾਂ ਨੂੰ ਸਰਕਾਰੀ ਸੇਵਾਵਾਂ ਇੰਟਰਨੈੱਟ ਰਾਹੀਂ ਦੇਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਈ-ਕਾਮਰਸ",
+    "ਈ-ਲਰਨਿੰਗ",
+    "ਈ-ਸਪੋਰਟਸ",
+    "ਈ-ਗਵਰਨੈਂਸ"
+   ],
+   "explanation": "UMANG ਐਪ ਅਜਿਹੀਆਂ ਕਈ ਸੇਵਾਵਾਂ ਇੱਕੋ ਥਾਂ ਦਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-069",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In cloud computing, what does SaaS stand for?",
+   "options": [
+    "Storage as a System",
+    "Security as a Service",
+    "System as a Software",
+    "Software as a Service"
+   ],
+   "explanation": "Gmail and Google Docs are examples."
+  },
+  "hi": {
+   "stem": "क्लाउड कंप्यूटिंग में SaaS का पूरा नाम क्या है?",
+   "options": [
+    "Storage as a System",
+    "Security as a Service",
+    "System as a Software",
+    "Software as a Service"
+   ],
+   "explanation": "Gmail और Google Docs इसके उदाहरण हैं।"
+  },
+  "pa": {
+   "stem": "ਕਲਾਉਡ ਕੰਪਿਊਟਿੰਗ ਵਿੱਚ SaaS ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "Storage as a System",
+    "Security as a Service",
+    "System as a Software",
+    "Software as a Service"
+   ],
+   "explanation": "Gmail ਅਤੇ Google Docs ਇਸ ਦੀਆਂ ਮਿਸਾਲਾਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-070",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which of these is a cloud storage service?",
+   "options": [
+    "MS Paint",
+    "Google Drive",
+    "Notepad",
+    "Task Manager"
+   ],
+   "explanation": "OneDrive and Dropbox do the same work."
+  },
+  "hi": {
+   "stem": "इनमें से क्लाउड स्टोरेज सेवा कौन-सी है?",
+   "options": [
+    "MS Paint",
+    "Google Drive",
+    "Notepad",
+    "Task Manager"
+   ],
+   "explanation": "OneDrive और Dropbox भी यही काम करते हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਲਾਉਡ ਸਟੋਰੇਜ ਸੇਵਾ ਕਿਹੜੀ ਹੈ?",
+   "options": [
+    "MS Paint",
+    "Google Drive",
+    "Notepad",
+    "Task Manager"
+   ],
+   "explanation": "OneDrive ਅਤੇ Dropbox ਵੀ ਇਹੀ ਕੰਮ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-071",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Selling by a company directly to ordinary buyers online is which type of e-commerce?",
+   "options": [
+    "B2B",
+    "C2C",
+    "B2C",
+    "G2C"
+   ],
+   "explanation": "B2B is trade between two companies."
+  },
+  "hi": {
+   "stem": "कंपनी का सीधे आम खरीदार को ऑनलाइन बेचना किस प्रकार का ई-कॉमर्स है?",
+   "options": [
+    "B2B",
+    "C2C",
+    "B2C",
+    "G2C"
+   ],
+   "explanation": "B2B दो कंपनियों के बीच का व्यापार है।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਨੀ ਦਾ ਸਿੱਧਾ ਆਮ ਖ਼ਰੀਦਦਾਰ ਨੂੰ ਆਨਲਾਈਨ ਵੇਚਣਾ ਕਿਸ ਕਿਸਮ ਦਾ ਈ-ਕਾਮਰਸ ਹੈ?",
+   "options": [
+    "B2B",
+    "C2C",
+    "B2C",
+    "G2C"
+   ],
+   "explanation": "B2B ਦੋ ਕੰਪਨੀਆਂ ਵਿਚਕਾਰ ਵਪਾਰ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-072",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Teaching a computer to find patterns from many examples instead of fixed rules is called",
+   "options": [
+    "machine learning",
+    "word processing",
+    "booting",
+    "video editing"
+   ],
+   "explanation": "It is a branch of artificial intelligence."
+  },
+  "hi": {
+   "stem": "कंप्यूटर को तय नियमों की जगह बहुत-से उदाहरणों से पैटर्न पहचानना सिखाना क्या कहलाता है?",
+   "options": [
+    "मशीन लर्निंग",
+    "वर्ड प्रोसेसिंग",
+    "बूटिंग",
+    "वीडियो एडिटिंग"
+   ],
+   "explanation": "यह कृत्रिम बुद्धिमत्ता (AI) की शाखा है।"
+  },
+  "pa": {
+   "stem": "ਕੰਪਿਊਟਰ ਨੂੰ ਪੱਕੇ ਨਿਯਮਾਂ ਦੀ ਥਾਂ ਬਹੁਤ ਸਾਰੀਆਂ ਮਿਸਾਲਾਂ ਤੋਂ ਪੈਟਰਨ ਪਛਾਣਨਾ ਸਿਖਾਉਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਮਸ਼ੀਨ ਲਰਨਿੰਗ",
+    "ਵਰਡ ਪ੍ਰੋਸੈੱਸਿੰਗ",
+    "ਬੂਟਿੰਗ",
+    "ਵੀਡੀਓ ਐਡੀਟਿੰਗ"
+   ],
+   "explanation": "ਇਹ ਮਸਨੂਈ ਬੁੱਧੀ (AI) ਦੀ ਸ਼ਾਖਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-073",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-004",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "A headset that puts the user inside a fully computer-made world is an example of",
+   "options": [
+    "augmented reality",
+    "virtual reality",
+    "cloud storage",
+    "biometrics"
+   ],
+   "explanation": "Augmented reality adds pictures to the real view."
+  },
+  "hi": {
+   "stem": "जो हेडसेट उपयोगकर्ता को पूरी तरह कंप्यूटर से बनी दुनिया में ले जाए, वह किसका उदाहरण है?",
+   "options": [
+    "ऑगमेंटेड रियलिटी",
+    "वर्चुअल रियलिटी",
+    "क्लाउड स्टोरेज",
+    "बायोमेट्रिक्स"
+   ],
+   "explanation": "ऑगमेंटेड रियलिटी वास्तविक दृश्य में चित्र जोड़ती है।"
+  },
+  "pa": {
+   "stem": "ਜਿਹੜਾ ਹੈੱਡਸੈੱਟ ਵਰਤੋਂਕਾਰ ਨੂੰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਕੰਪਿਊਟਰ ਦੀ ਬਣਾਈ ਦੁਨੀਆ ਵਿੱਚ ਲੈ ਜਾਵੇ, ਉਹ ਕਿਸ ਦੀ ਮਿਸਾਲ ਹੈ?",
+   "options": [
+    "ਔਗਮੈਂਟਡ ਰਿਐਲਿਟੀ",
+    "ਵਰਚੁਅਲ ਰਿਐਲਿਟੀ",
+    "ਕਲਾਉਡ ਸਟੋਰੇਜ",
+    "ਬਾਇਓਮੈਟ੍ਰਿਕਸ"
+   ],
+   "explanation": "ਔਗਮੈਂਟਡ ਰਿਐਲਿਟੀ ਅਸਲ ਦ੍ਰਿਸ਼ ਵਿੱਚ ਤਸਵੀਰਾਂ ਜੋੜਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-074",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-005",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which web browser is made by Microsoft and comes with Windows 11?",
+   "options": [
+    "Safari",
+    "Chrome",
+    "Opera",
+    "Edge"
+   ],
+   "explanation": "Safari is made by Apple."
+  },
+  "hi": {
+   "stem": "Microsoft का कौन-सा वेब ब्राउजर Windows 11 के साथ आता है?",
+   "options": [
+    "Safari",
+    "Chrome",
+    "Opera",
+    "Edge"
+   ],
+   "explanation": "Safari को Apple बनाता है।"
+  },
+  "pa": {
+   "stem": "Microsoft ਦਾ ਕਿਹੜਾ ਵੈੱਬ ਬ੍ਰਾਊਜ਼ਰ Windows 11 ਦੇ ਨਾਲ ਆਉਂਦਾ ਹੈ?",
+   "options": [
+    "Safari",
+    "Chrome",
+    "Opera",
+    "Edge"
+   ],
+   "explanation": "Safari ਨੂੰ Apple ਬਣਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-075",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-005",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Putting words in double quotes in a Google search, such as \"Punjab Kesari\", finds pages with",
+   "options": [
+    "exactly those words together",
+    "any one of the words",
+    "only pictures",
+    "words of opposite meaning"
+   ],
+   "explanation": "This makes the results fewer and closer."
+  },
+  "hi": {
+   "stem": "Google सर्च में शब्दों को दोहरे उद्धरण चिह्न में रखने पर, जैसे \"Punjab Kesari\", कैसे पृष्ठ मिलते हैं?",
+   "options": [
+    "जिनमें ठीक यही शब्द साथ-साथ हों",
+    "जिनमें कोई एक शब्द हो",
+    "जिनमें केवल चित्र हों",
+    "जिनमें विपरीत अर्थ के शब्द हों"
+   ],
+   "explanation": "इससे परिणाम कम और सटीक मिलते हैं।"
+  },
+  "pa": {
+   "stem": "Google ਸਰਚ ਵਿੱਚ ਸ਼ਬਦਾਂ ਨੂੰ ਦੋਹਰੇ ਪੁੱਠੇ ਕਾਮਿਆਂ ਵਿੱਚ ਰੱਖਣ ਉੱਤੇ, ਜਿਵੇਂ \"Punjab Kesari\", ਕਿਹੋ ਜਿਹੇ ਪੰਨੇ ਮਿਲਦੇ ਹਨ?",
+   "options": [
+    "ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਠੀਕ ਇਹੀ ਸ਼ਬਦ ਨਾਲ-ਨਾਲ ਹੋਣ",
+    "ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਕੋਈ ਇੱਕ ਸ਼ਬਦ ਹੋਵੇ",
+    "ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਸਿਰਫ਼ ਤਸਵੀਰਾਂ ਹੋਣ",
+    "ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਉਲਟ ਅਰਥਾਂ ਦੇ ਸ਼ਬਦ ਹੋਣ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਨਤੀਜੇ ਘੱਟ ਅਤੇ ਸਟੀਕ ਮਿਲਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-076",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-006",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The list of web pages opened earlier in a browser is called its",
+   "options": [
+    "cache",
+    "cookie",
+    "history",
+    "tab"
+   ],
+   "explanation": "It can be cleared by the user."
+  },
+  "hi": {
+   "stem": "ब्राउजर में पहले खोले गए वेब पृष्ठों की सूची क्या कहलाती है?",
+   "options": [
+    "कैश",
+    "कुकी",
+    "हिस्ट्री",
+    "टैब"
+   ],
+   "explanation": "उपयोगकर्ता इसे मिटा सकता है।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਪਹਿਲਾਂ ਖੋਲ੍ਹੇ ਵੈੱਬ ਪੰਨਿਆਂ ਦੀ ਸੂਚੀ ਕੀ ਕਹਾਉਂਦੀ ਹੈ?",
+   "options": [
+    "ਕੈਸ਼",
+    "ਕੁਕੀ",
+    "ਹਿਸਟਰੀ",
+    "ਟੈਬ"
+   ],
+   "explanation": "ਵਰਤੋਂਕਾਰ ਇਸ ਨੂੰ ਮਿਟਾ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-077",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which shortcut opens again the browser tab that was closed last?",
+   "options": [
+    "Ctrl + T",
+    "Ctrl + W",
+    "Ctrl + Shift + T",
+    "Ctrl + R"
+   ],
+   "explanation": "Ctrl + W closes the present tab."
+  },
+  "hi": {
+   "stem": "ब्राउजर में अंत में बंद किया गया टैब किस शॉर्टकट से फिर खुलता है?",
+   "options": [
+    "Ctrl + T",
+    "Ctrl + W",
+    "Ctrl + Shift + T",
+    "Ctrl + R"
+   ],
+   "explanation": "Ctrl + W वर्तमान टैब को बंद करता है।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਸਭ ਤੋਂ ਬਾਅਦ ਬੰਦ ਕੀਤਾ ਟੈਬ ਕਿਸ ਸ਼ਾਰਟਕੱਟ ਨਾਲ ਮੁੜ ਖੁੱਲ੍ਹਦਾ ਹੈ?",
+   "options": [
+    "Ctrl + T",
+    "Ctrl + W",
+    "Ctrl + Shift + T",
+    "Ctrl + R"
+   ],
+   "explanation": "Ctrl + W ਮੌਜੂਦਾ ਟੈਬ ਨੂੰ ਬੰਦ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-078",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-006",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which key reloads the web page that is open in a browser?",
+   "options": [
+    "F5",
+    "F1",
+    "F11",
+    "F12"
+   ],
+   "explanation": "F11 shows the page on the full screen."
+  },
+  "hi": {
+   "stem": "ब्राउजर में खुले वेब पृष्ठ को कौन-सी कुंजी फिर से लोड करती है?",
+   "options": [
+    "F5",
+    "F1",
+    "F11",
+    "F12"
+   ],
+   "explanation": "F11 पृष्ठ को पूरी स्क्रीन पर दिखाती है।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ਖੁੱਲ੍ਹੇ ਵੈੱਬ ਪੰਨੇ ਨੂੰ ਕਿਹੜੀ ਕੀ ਮੁੜ ਲੋਡ ਕਰਦੀ ਹੈ?",
+   "options": [
+    "F5",
+    "F1",
+    "F11",
+    "F12"
+   ],
+   "explanation": "F11 ਪੰਨੇ ਨੂੰ ਪੂਰੀ ਸਕਰੀਨ ਉੱਤੇ ਵਿਖਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-079",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-007",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Sharing large files directly among many users’ computers in small pieces is done by",
+   "options": [
+    "Telnet",
+    "SMTP",
+    "Notepad",
+    "BitTorrent"
+   ],
+   "explanation": "It works on a peer-to-peer network."
+  },
+  "hi": {
+   "stem": "बड़ी फाइलों को छोटे टुकड़ों में सीधे कई उपयोगकर्ताओं के कंप्यूटरों के बीच कौन बाँटता है?",
+   "options": [
+    "Telnet",
+    "SMTP",
+    "Notepad",
+    "BitTorrent"
+   ],
+   "explanation": "यह पीयर-टू-पीयर नेटवर्क पर चलता है।"
+  },
+  "pa": {
+   "stem": "ਵੱਡੀਆਂ ਫ਼ਾਈਲਾਂ ਨੂੰ ਛੋਟੇ ਟੁਕੜਿਆਂ ਵਿੱਚ ਸਿੱਧਾ ਕਈ ਵਰਤੋਂਕਾਰਾਂ ਦੇ ਕੰਪਿਊਟਰਾਂ ਵਿਚਕਾਰ ਕੌਣ ਵੰਡਦਾ ਹੈ?",
+   "options": [
+    "Telnet",
+    "SMTP",
+    "Notepad",
+    "BitTorrent"
+   ],
+   "explanation": "ਇਹ ਪੀਅਰ-ਟੂ-ਪੀਅਰ ਨੈੱਟਵਰਕ ਉੱਤੇ ਚੱਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-080",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-008",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Websites of the Government of India usually end with",
+   "options": [
+    ".com",
+    ".gov.in",
+    ".edu",
+    ".net"
+   ],
+   "explanation": "The domain .com was made for commercial sites."
+  },
+  "hi": {
+   "stem": "भारत सरकार की वेबसाइटों के अंत में सामान्यतः क्या होता है?",
+   "options": [
+    ".com",
+    ".gov.in",
+    ".edu",
+    ".net"
+   ],
+   "explanation": ".com डोमेन व्यापारिक साइटों के लिए बना था।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਸਰਕਾਰ ਦੀਆਂ ਵੈੱਬਸਾਈਟਾਂ ਦੇ ਅੰਤ ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਕੀ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    ".com",
+    ".gov.in",
+    ".edu",
+    ".net"
+   ],
+   "explanation": ".com ਡੋਮੇਨ ਵਪਾਰਕ ਸਾਈਟਾਂ ਲਈ ਬਣਿਆ ਸੀ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-081",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The ending .org is mainly used by",
+   "options": [
+    "non-profit organisations",
+    "military forces",
+    "network companies",
+    "shops only"
+   ],
+   "explanation": "The ending .mil is for the armed forces of the USA."
+  },
+  "hi": {
+   "stem": ".org का उपयोग मुख्य रूप से कौन करता है?",
+   "options": [
+    "गैर-लाभकारी संस्थाएँ",
+    "सैन्य बल",
+    "नेटवर्क कंपनियाँ",
+    "केवल दुकानें"
+   ],
+   "explanation": ".mil अमेरिका की सेना के लिए है।"
+  },
+  "pa": {
+   "stem": ".org ਦੀ ਵਰਤੋਂ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕੌਣ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "ਗ਼ੈਰ-ਮੁਨਾਫ਼ਾ ਸੰਸਥਾਵਾਂ",
+    "ਫ਼ੌਜੀ ਬਲ",
+    "ਨੈੱਟਵਰਕ ਕੰਪਨੀਆਂ",
+    "ਸਿਰਫ਼ ਦੁਕਾਨਾਂ"
+   ],
+   "explanation": ".mil ਅਮਰੀਕਾ ਦੀ ਫ਼ੌਜ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-082",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-008",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which country’s domain is .uk?",
+   "options": [
+    "Ukraine",
+    "Uganda",
+    "United Kingdom",
+    "United States"
+   ],
+   "explanation": "Ukraine uses .ua and the United States uses .us."
+  },
+  "hi": {
+   "stem": ".uk किस देश का डोमेन है?",
+   "options": [
+    "यूक्रेन",
+    "युगांडा",
+    "यूनाइटेड किंगडम",
+    "संयुक्त राज्य अमेरिका"
+   ],
+   "explanation": "यूक्रेन का डोमेन .ua और संयुक्त राज्य अमेरिका का .us है।"
+  },
+  "pa": {
+   "stem": ".uk ਕਿਸ ਦੇਸ਼ ਦਾ ਡੋਮੇਨ ਹੈ?",
+   "options": [
+    "ਯੂਕਰੇਨ",
+    "ਯੁਗਾਂਡਾ",
+    "ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ",
+    "ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ"
+   ],
+   "explanation": "ਯੂਕਰੇਨ ਦਾ ਡੋਮੇਨ .ua ਅਤੇ ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ ਦਾ .us ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-083",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-009",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What does HTTP stand for?",
+   "options": [
+    "High Text Transfer Program",
+    "HyperText Transfer Protocol",
+    "HyperText Transmission Page",
+    "Home Text Transfer Protocol"
+   ],
+   "explanation": "Browsers use it to bring web pages."
+  },
+  "hi": {
+   "stem": "HTTP का पूरा नाम क्या है?",
+   "options": [
+    "High Text Transfer Program",
+    "HyperText Transfer Protocol",
+    "HyperText Transmission Page",
+    "Home Text Transfer Protocol"
+   ],
+   "explanation": "ब्राउजर इसी से वेब पृष्ठ लाते हैं।"
+  },
+  "pa": {
+   "stem": "HTTP ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "High Text Transfer Program",
+    "HyperText Transfer Protocol",
+    "HyperText Transmission Page",
+    "Home Text Transfer Protocol"
+   ],
+   "explanation": "ਬ੍ਰਾਊਜ਼ਰ ਇਸੇ ਨਾਲ ਵੈੱਬ ਪੰਨੇ ਲਿਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-084",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-009",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "An error message ‘500’ in a browser means that the fault is in the",
+   "options": [
+    "user’s keyboard",
+    "user’s monitor",
+    "web address typed",
+    "web server"
+   ],
+   "explanation": "A wrong address usually gives error 404."
+  },
+  "hi": {
+   "stem": "ब्राउजर में ‘500’ त्रुटि का अर्थ है कि खराबी कहाँ है?",
+   "options": [
+    "उपयोगकर्ता के कीबोर्ड में",
+    "उपयोगकर्ता के मॉनिटर में",
+    "लिखे गए वेब पते में",
+    "वेब सर्वर में"
+   ],
+   "explanation": "गलत पते पर सामान्यतः 404 त्रुटि आती है।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਾਊਜ਼ਰ ਵਿੱਚ ‘500’ ਗ਼ਲਤੀ ਦਾ ਅਰਥ ਹੈ ਕਿ ਨੁਕਸ ਕਿੱਥੇ ਹੈ?",
+   "options": [
+    "ਵਰਤੋਂਕਾਰ ਦੇ ਕੀ-ਬੋਰਡ ਵਿੱਚ",
+    "ਵਰਤੋਂਕਾਰ ਦੇ ਮਾਨੀਟਰ ਵਿੱਚ",
+    "ਲਿਖੇ ਗਏ ਵੈੱਬ ਪਤੇ ਵਿੱਚ",
+    "ਵੈੱਬ ਸਰਵਰ ਵਿੱਚ"
+   ],
+   "explanation": "ਗ਼ਲਤ ਪਤੇ ਉੱਤੇ ਆਮ ਤੌਰ ਉੱਤੇ 404 ਗ਼ਲਤੀ ਆਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-085",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The World Wide Web was born at which research centre?",
+   "options": [
+    "NASA",
+    "ISRO",
+    "MIT",
+    "CERN"
+   ],
+   "explanation": "CERN is in Switzerland, near Geneva."
+  },
+  "hi": {
+   "stem": "वर्ल्ड वाइड वेब का जन्म किस अनुसंधान केंद्र में हुआ?",
+   "options": [
+    "NASA",
+    "ISRO",
+    "MIT",
+    "CERN"
+   ],
+   "explanation": "CERN स्विट्जरलैंड में जिनेवा के पास है।"
+  },
+  "pa": {
+   "stem": "ਵਰਲਡ ਵਾਈਡ ਵੈੱਬ ਦਾ ਜਨਮ ਕਿਸ ਖੋਜ ਕੇਂਦਰ ਵਿੱਚ ਹੋਇਆ?",
+   "options": [
+    "NASA",
+    "ISRO",
+    "MIT",
+    "CERN"
+   ],
+   "explanation": "CERN ਸਵਿਟਜ਼ਰਲੈਂਡ ਵਿੱਚ ਜਨੇਵਾ ਦੇ ਨੇੜੇ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-086",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-010",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Facebook was started in 2004 by",
+   "options": [
+    "Elon Musk",
+    "Mark Zuckerberg",
+    "Jack Dorsey",
+    "Jeff Bezos"
+   ],
+   "explanation": "Its parent company took the name Meta in 2021."
+  },
+  "hi": {
+   "stem": "2004 में Facebook किसने शुरू किया?",
+   "options": [
+    "एलन मस्क",
+    "मार्क जकरबर्ग",
+    "जैक डोर्सी",
+    "जेफ बेजोस"
+   ],
+   "explanation": "इसकी मूल कंपनी ने 2021 में Meta नाम रखा।"
+  },
+  "pa": {
+   "stem": "2004 ਵਿੱਚ Facebook ਕਿਸ ਨੇ ਸ਼ੁਰੂ ਕੀਤਾ?",
+   "options": [
+    "ਈਲੋਨ ਮਸਕ",
+    "ਮਾਰਕ ਜ਼ੁਕਰਬਰਗ",
+    "ਜੈਕ ਡੋਰਸੀ",
+    "ਜੈੱਫ ਬੇਜ਼ੋਸ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਮੂਲ ਕੰਪਨੀ ਨੇ 2021 ਵਿੱਚ Meta ਨਾਂ ਰੱਖਿਆ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-087",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-011",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In the address ravi@example.in, what is ‘ravi’?",
+   "options": [
+    "Domain name",
+    "Protocol",
+    "User name",
+    "Password"
+   ],
+   "explanation": "The domain name comes after the @ sign."
+  },
+  "hi": {
+   "stem": "ravi@example.in पते में ‘ravi’ क्या है?",
+   "options": [
+    "डोमेन नाम",
+    "प्रोटोकॉल",
+    "उपयोगकर्ता का नाम",
+    "पासवर्ड"
+   ],
+   "explanation": "डोमेन नाम @ के बाद आता है।"
+  },
+  "pa": {
+   "stem": "ravi@example.in ਪਤੇ ਵਿੱਚ ‘ravi’ ਕੀ ਹੈ?",
+   "options": [
+    "ਡੋਮੇਨ ਨਾਂ",
+    "ਪ੍ਰੋਟੋਕੋਲ",
+    "ਵਰਤੋਂਕਾਰ ਦਾ ਨਾਂ",
+    "ਪਾਸਵਰਡ"
+   ],
+   "explanation": "ਡੋਮੇਨ ਨਾਂ @ ਤੋਂ ਬਾਅਦ ਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-088",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-011",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Hotmail, one of the first free web e-mail services, was started in 1996 by",
+   "options": [
+    "Sabeer Bhatia and Jack Smith",
+    "Larry Page and Sergey Brin",
+    "Bill Gates and Paul Allen",
+    "Steve Jobs and Steve Wozniak"
+   ],
+   "explanation": "Microsoft bought it in 1997."
+  },
+  "hi": {
+   "stem": "1996 में शुरू हुई मुफ्त वेब ई-मेल सेवा Hotmail किसने बनाई?",
+   "options": [
+    "सबीर भाटिया और जैक स्मिथ",
+    "लैरी पेज और सर्गेई ब्रिन",
+    "बिल गेट्स और पॉल एलन",
+    "स्टीव जॉब्स और स्टीव वोज्नियाक"
+   ],
+   "explanation": "1997 में इसे Microsoft ने खरीद लिया।"
+  },
+  "pa": {
+   "stem": "1996 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ ਮੁਫ਼ਤ ਵੈੱਬ ਈ-ਮੇਲ ਸੇਵਾ Hotmail ਕਿਸ ਨੇ ਬਣਾਈ?",
+   "options": [
+    "ਸਬੀਰ ਭਾਟੀਆ ਅਤੇ ਜੈਕ ਸਮਿੱਥ",
+    "ਲੈਰੀ ਪੇਜ ਅਤੇ ਸਰਗੇਈ ਬ੍ਰਿਨ",
+    "ਬਿਲ ਗੇਟਸ ਅਤੇ ਪੌਲ ਐਲਨ",
+    "ਸਟੀਵ ਜੌਬਸ ਅਤੇ ਸਟੀਵ ਵੋਜ਼ਨਿਆਕ"
+   ],
+   "explanation": "1997 ਵਿੱਚ ਇਹ Microsoft ਨੇ ਖ਼ਰੀਦ ਲਈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-089",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-012",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Fifty strangers must get the same e-mail without seeing each other’s addresses. Where are the addresses put?",
+   "options": [
+    "Cc",
+    "Bcc",
+    "To",
+    "Subject"
+   ],
+   "explanation": "Addresses in To and Cc are seen by everyone."
+  },
+  "hi": {
+   "stem": "पचास अनजान लोगों को एक ही ई-मेल भेजना है और वे एक-दूसरे के पते न देखें। पते कहाँ लिखेंगे?",
+   "options": [
+    "Cc",
+    "Bcc",
+    "To",
+    "Subject"
+   ],
+   "explanation": "To और Cc के पते सबको दिखते हैं।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਹ ਅਣਜਾਣ ਲੋਕਾਂ ਨੂੰ ਇੱਕੋ ਈ-ਮੇਲ ਭੇਜਣੀ ਹੈ ਅਤੇ ਉਹ ਇੱਕ-ਦੂਜੇ ਦੇ ਪਤੇ ਨਾ ਵੇਖਣ। ਪਤੇ ਕਿੱਥੇ ਲਿਖਾਂਗੇ?",
+   "options": [
+    "Cc",
+    "Bcc",
+    "To",
+    "Subject"
+   ],
+   "explanation": "To ਅਤੇ Cc ਦੇ ਪਤੇ ਸਭ ਨੂੰ ਦਿਸਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-090",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-013",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "E-mails that have been received are kept in the",
+   "options": [
+    "Outbox",
+    "Trash",
+    "Drafts",
+    "Inbox"
+   ],
+   "explanation": "Deleted mails go to Trash."
+  },
+  "hi": {
+   "stem": "प्राप्त ई-मेल कहाँ रखे जाते हैं?",
+   "options": [
+    "Outbox में",
+    "Trash में",
+    "Drafts में",
+    "Inbox में"
+   ],
+   "explanation": "हटाए गए मेल Trash में जाते हैं।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਾਪਤ ਹੋਈਆਂ ਈ-ਮੇਲਾਂ ਕਿੱਥੇ ਰੱਖੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+   "options": [
+    "Outbox ਵਿੱਚ",
+    "Trash ਵਿੱਚ",
+    "Drafts ਵਿੱਚ",
+    "Inbox ਵਿੱਚ"
+   ],
+   "explanation": "ਹਟਾਈਆਂ ਗਈਆਂ ਮੇਲਾਂ Trash ਵਿੱਚ ਜਾਂਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-091",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-013",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "An e-mail came to you and ten others. Which option sends your answer to the sender and all of them?",
+   "options": [
+    "Reply All",
+    "Reply",
+    "Forward",
+    "Archive"
+   ],
+   "explanation": "Reply sends it only to the sender."
+  },
+  "hi": {
+   "stem": "एक ई-मेल आपको और दस अन्य लोगों को आया। आपका उत्तर भेजने वाले और बाकी सबको किस विकल्प से जाएगा?",
+   "options": [
+    "Reply All",
+    "Reply",
+    "Forward",
+    "Archive"
+   ],
+   "explanation": "Reply से उत्तर केवल भेजने वाले को जाता है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਈ-ਮੇਲ ਤੁਹਾਨੂੰ ਅਤੇ ਦਸ ਹੋਰ ਲੋਕਾਂ ਨੂੰ ਆਈ। ਤੁਹਾਡਾ ਉੱਤਰ ਭੇਜਣ ਵਾਲੇ ਅਤੇ ਬਾਕੀ ਸਾਰਿਆਂ ਨੂੰ ਕਿਸ ਵਿਕਲਪ ਨਾਲ ਜਾਵੇਗਾ?",
+   "options": [
+    "Reply All",
+    "Reply",
+    "Forward",
+    "Archive"
+   ],
+   "explanation": "Reply ਨਾਲ ਉੱਤਰ ਸਿਰਫ਼ ਭੇਜਣ ਵਾਲੇ ਨੂੰ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-092",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-014",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "A 200 MB video is too big to attach to an e-mail. What is the best way to send it?",
+   "options": [
+    "Send it in the subject line",
+    "Rename it to .txt",
+    "Upload it to a cloud drive and send the link",
+    "Send the same mail ten times"
+   ],
+   "explanation": "Mail services allow only small attachments."
+  },
+  "hi": {
+   "stem": "200 MB का वीडियो ई-मेल में नहीं जुड़ता। इसे भेजने का सबसे अच्छा तरीका क्या है?",
+   "options": [
+    "विषय पंक्ति में भेजना",
+    "नाम बदलकर .txt करना",
+    "क्लाउड ड्राइव पर डालकर लिंक भेजना",
+    "वही मेल दस बार भेजना"
+   ],
+   "explanation": "मेल सेवाएँ केवल छोटे अटैचमेंट की अनुमति देती हैं।"
+  },
+  "pa": {
+   "stem": "200 MB ਦਾ ਵੀਡੀਓ ਈ-ਮੇਲ ਨਾਲ ਨਹੀਂ ਜੁੜਦਾ। ਇਸ ਨੂੰ ਭੇਜਣ ਦਾ ਸਭ ਤੋਂ ਚੰਗਾ ਢੰਗ ਕੀ ਹੈ?",
+   "options": [
+    "ਵਿਸ਼ਾ ਲਾਈਨ ਵਿੱਚ ਭੇਜਣਾ",
+    "ਨਾਂ ਬਦਲ ਕੇ .txt ਕਰਨਾ",
+    "ਕਲਾਉਡ ਡਰਾਈਵ ਉੱਤੇ ਪਾ ਕੇ ਲਿੰਕ ਭੇਜਣਾ",
+    "ਉਹੀ ਮੇਲ ਦਸ ਵਾਰ ਭੇਜਣਾ"
+   ],
+   "explanation": "ਮੇਲ ਸੇਵਾਵਾਂ ਸਿਰਫ਼ ਛੋਟੀਆਂ ਅਟੈਚਮੈਂਟਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦਿੰਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-093",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-015",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which protocol keeps mail on the server so that a phone and a laptop show the same Inbox?",
+   "options": [
+    "SMTP",
+    "FTP",
+    "IMAP",
+    "DHCP"
+   ],
+   "explanation": "POP3 usually downloads the mail to one device."
+  },
+  "hi": {
+   "stem": "कौन-सा प्रोटोकॉल मेल को सर्वर पर रखता है, ताकि फोन और लैपटॉप पर एक ही Inbox दिखे?",
+   "options": [
+    "SMTP",
+    "FTP",
+    "IMAP",
+    "DHCP"
+   ],
+   "explanation": "POP3 सामान्यतः मेल को एक उपकरण पर डाउनलोड करता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਪ੍ਰੋਟੋਕੋਲ ਮੇਲ ਨੂੰ ਸਰਵਰ ਉੱਤੇ ਰੱਖਦਾ ਹੈ, ਤਾਂ ਜੋ ਫ਼ੋਨ ਅਤੇ ਲੈਪਟਾਪ ਉੱਤੇ ਇੱਕੋ Inbox ਦਿਸੇ?",
+   "options": [
+    "SMTP",
+    "FTP",
+    "IMAP",
+    "DHCP"
+   ],
+   "explanation": "POP3 ਆਮ ਤੌਰ ਉੱਤੇ ਮੇਲ ਨੂੰ ਇੱਕ ਯੰਤਰ ਉੱਤੇ ਡਾਊਨਲੋਡ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-094",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-016",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "UPI and RuPay cards are run by",
+   "options": [
+    "NPCI",
+    "SEBI",
+    "LIC",
+    "ISRO"
+   ],
+   "explanation": "NPCI is the National Payments Corporation of India."
+  },
+  "hi": {
+   "stem": "UPI और RuPay कार्ड कौन चलाता है?",
+   "options": [
+    "NPCI",
+    "SEBI",
+    "LIC",
+    "ISRO"
+   ],
+   "explanation": "NPCI भारतीय राष्ट्रीय भुगतान निगम है।"
+  },
+  "pa": {
+   "stem": "UPI ਅਤੇ RuPay ਕਾਰਡ ਕੌਣ ਚਲਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "NPCI",
+    "SEBI",
+    "LIC",
+    "ISRO"
+   ],
+   "explanation": "NPCI ਭਾਰਤੀ ਕੌਮੀ ਭੁਗਤਾਨ ਨਿਗਮ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-095",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-016",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What does ATM stand for in banking?",
+   "options": [
+    "Any Time Money",
+    "Automatic Transfer Machine",
+    "Account Transfer Mode",
+    "Automated Teller Machine"
+   ],
+   "explanation": "It gives cash and shows the account balance."
+  },
+  "hi": {
+   "stem": "बैंकिंग में ATM का पूरा नाम क्या है?",
+   "options": [
+    "Any Time Money",
+    "Automatic Transfer Machine",
+    "Account Transfer Mode",
+    "Automated Teller Machine"
+   ],
+   "explanation": "इससे नकद निकलता है और खाते का बैलेंस दिखता है।"
+  },
+  "pa": {
+   "stem": "ਬੈਂਕਿੰਗ ਵਿੱਚ ATM ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "Any Time Money",
+    "Automatic Transfer Machine",
+    "Account Transfer Mode",
+    "Automated Teller Machine"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਨਕਦੀ ਨਿਕਲਦੀ ਹੈ ਅਤੇ ਖਾਤੇ ਦਾ ਬਕਾਇਆ ਦਿਸਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-096",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-016",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What does NEFT stand for?",
+   "options": [
+    "New Easy Funds Transfer",
+    "National Electronic Funds Transfer",
+    "National E-mail Funds Transfer",
+    "Net Exchange for Transfer"
+   ],
+   "explanation": "It settles payments in half-hourly batches, all day and night."
+  },
+  "hi": {
+   "stem": "NEFT का पूरा नाम क्या है?",
+   "options": [
+    "New Easy Funds Transfer",
+    "National Electronic Funds Transfer",
+    "National E-mail Funds Transfer",
+    "Net Exchange for Transfer"
+   ],
+   "explanation": "यह दिन-रात हर आधे घंटे के बैच में भुगतान निपटाता है।"
+  },
+  "pa": {
+   "stem": "NEFT ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "New Easy Funds Transfer",
+    "National Electronic Funds Transfer",
+    "National E-mail Funds Transfer",
+    "Net Exchange for Transfer"
+   ],
+   "explanation": "ਇਹ ਦਿਨ-ਰਾਤ ਹਰ ਅੱਧੇ ਘੰਟੇ ਦੇ ਬੈਚਾਂ ਵਿੱਚ ਭੁਗਤਾਨ ਨਿਪਟਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-097",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-016",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "IMPS, used for sending money by mobile, means",
+   "options": [
+    "Immediate Payment Service",
+    "Internet Money Payment System",
+    "Indian Mobile Payment Scheme",
+    "Instant Mail Post Service"
+   ],
+   "explanation": "It works at once, at any hour and on holidays."
+  },
+  "hi": {
+   "stem": "मोबाइल से पैसे भेजने वाली IMPS का पूरा नाम क्या है?",
+   "options": [
+    "Immediate Payment Service",
+    "Internet Money Payment System",
+    "Indian Mobile Payment Scheme",
+    "Instant Mail Post Service"
+   ],
+   "explanation": "यह हर समय और छुट्टियों में भी तुरंत काम करती है।"
+  },
+  "pa": {
+   "stem": "ਮੋਬਾਈਲ ਰਾਹੀਂ ਪੈਸੇ ਭੇਜਣ ਵਾਲੀ IMPS ਦਾ ਪੂਰਾ ਨਾਂ ਕੀ ਹੈ?",
+   "options": [
+    "Immediate Payment Service",
+    "Internet Money Payment System",
+    "Indian Mobile Payment Scheme",
+    "Instant Mail Post Service"
+   ],
+   "explanation": "ਇਹ ਹਰ ਵੇਲੇ ਅਤੇ ਛੁੱਟੀਆਂ ਵਿੱਚ ਵੀ ਤੁਰੰਤ ਕੰਮ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-098",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-016",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which number is dialled to use UPI on a simple phone without Internet?",
+   "options": [
+    "*100#",
+    "1930",
+    "*99#",
+    "112"
+   ],
+   "explanation": "The user then follows a menu on the screen."
+  },
+  "hi": {
+   "stem": "बिना इंटरनेट वाले साधारण फोन से UPI के लिए कौन-सा नंबर डायल करते हैं?",
+   "options": [
+    "*100#",
+    "1930",
+    "*99#",
+    "112"
+   ],
+   "explanation": "इसके बाद उपयोगकर्ता स्क्रीन के मेन्यू पर चलता है।"
+  },
+  "pa": {
+   "stem": "ਬਿਨਾਂ ਇੰਟਰਨੈੱਟ ਵਾਲੇ ਸਾਦੇ ਫ਼ੋਨ ਤੋਂ UPI ਲਈ ਕਿਹੜਾ ਨੰਬਰ ਡਾਇਲ ਕਰਦੇ ਹਾਂ?",
+   "options": [
+    "*100#",
+    "1930",
+    "*99#",
+    "112"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਵਰਤੋਂਕਾਰ ਸਕਰੀਨ ਦੇ ਮੀਨੂ ਉੱਤੇ ਚੱਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-099",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-016",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The Bharat Bill Payment System (BBPS) is used to pay",
+   "options": [
+    "foreign loans",
+    "electricity, water and phone bills",
+    "railway staff salaries",
+    "court fines only"
+   ],
+   "explanation": "Many billers can be paid from one place."
+  },
+  "hi": {
+   "stem": "भारत बिल पेमेंट सिस्टम (BBPS) से क्या चुकाया जाता है?",
+   "options": [
+    "विदेशी ऋण",
+    "बिजली, पानी और फोन के बिल",
+    "रेल कर्मचारियों का वेतन",
+    "केवल अदालती जुर्माना"
+   ],
+   "explanation": "एक ही जगह से कई बिल चुकाए जा सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਬਿੱਲ ਪੇਮੈਂਟ ਸਿਸਟਮ (BBPS) ਨਾਲ ਕੀ ਭਰਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਵਿਦੇਸ਼ੀ ਕਰਜ਼ੇ",
+    "ਬਿਜਲੀ, ਪਾਣੀ ਅਤੇ ਫ਼ੋਨ ਦੇ ਬਿੱਲ",
+    "ਰੇਲ ਮੁਲਾਜ਼ਮਾਂ ਦੀ ਤਨਖ਼ਾਹ",
+    "ਸਿਰਫ਼ ਅਦਾਲਤੀ ਜੁਰਮਾਨੇ"
+   ],
+   "explanation": "ਇੱਕੋ ਥਾਂ ਤੋਂ ਕਈ ਬਿੱਲ ਭਰੇ ਜਾ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-100",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-016",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Money drawn with a fingerprint and Aadhaar number at a banking point uses which system?",
+   "options": [
+    "RTGS",
+    "NEFT",
+    "SWIFT",
+    "AePS"
+   ],
+   "explanation": "AePS stands for Aadhaar Enabled Payment System."
+  },
+  "hi": {
+   "stem": "बैंकिंग केंद्र पर अँगुली की छाप और आधार संख्या से पैसे किस प्रणाली से निकलते हैं?",
+   "options": [
+    "RTGS",
+    "NEFT",
+    "SWIFT",
+    "AePS"
+   ],
+   "explanation": "AePS का पूरा नाम आधार सक्षम भुगतान प्रणाली है।"
+  },
+  "pa": {
+   "stem": "ਬੈਂਕਿੰਗ ਕੇਂਦਰ ਉੱਤੇ ਉਂਗਲ ਦੀ ਛਾਪ ਅਤੇ ਆਧਾਰ ਨੰਬਰ ਨਾਲ ਪੈਸੇ ਕਿਸ ਪ੍ਰਬੰਧ ਰਾਹੀਂ ਨਿਕਲਦੇ ਹਨ?",
+   "options": [
+    "RTGS",
+    "NEFT",
+    "SWIFT",
+    "AePS"
+   ],
+   "explanation": "AePS ਦਾ ਪੂਰਾ ਨਾਂ ਆਧਾਰ ਇਨੇਬਲਡ ਪੇਮੈਂਟ ਸਿਸਟਮ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-101",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-016",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The digital rupee (e₹) is issued by the",
+   "options": [
+    "NPCI",
+    "State Bank of India",
+    "SEBI",
+    "Reserve Bank of India"
+   ],
+   "explanation": "It is legal money, unlike private cryptocurrencies."
+  },
+  "hi": {
+   "stem": "डिजिटल रुपया (e₹) कौन जारी करता है?",
+   "options": [
+    "NPCI",
+    "भारतीय स्टेट बैंक",
+    "SEBI",
+    "भारतीय रिजर्व बैंक"
+   ],
+   "explanation": "निजी क्रिप्टोकरेंसी के विपरीत यह वैध मुद्रा है।"
+  },
+  "pa": {
+   "stem": "ਡਿਜੀਟਲ ਰੁਪਿਆ (e₹) ਕੌਣ ਜਾਰੀ ਕਰਦਾ ਹੈ?",
+   "options": [
+    "NPCI",
+    "ਭਾਰਤੀ ਸਟੇਟ ਬੈਂਕ",
+    "SEBI",
+    "ਭਾਰਤੀ ਰਿਜ਼ਰਵ ਬੈਂਕ"
+   ],
+   "explanation": "ਨਿੱਜੀ ਕ੍ਰਿਪਟੋ ਕਰੰਸੀਆਂ ਦੇ ਉਲਟ ਇਹ ਕਾਨੂੰਨੀ ਮੁਦਰਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-102",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-017",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Small payments through UPI Lite are made without",
+   "options": [
+    "a mobile phone",
+    "entering the UPI PIN",
+    "a bank account",
+    "the payee’s details"
+   ],
+   "explanation": "The money goes from a small balance kept in the app."
+  },
+  "hi": {
+   "stem": "UPI Lite से छोटे भुगतान किसके बिना हो जाते हैं?",
+   "options": [
+    "मोबाइल फोन के बिना",
+    "UPI PIN डाले बिना",
+    "बैंक खाते के बिना",
+    "पाने वाले के विवरण के बिना"
+   ],
+   "explanation": "पैसे ऐप में रखे छोटे बैलेंस से जाते हैं।"
+  },
+  "pa": {
+   "stem": "UPI Lite ਨਾਲ ਛੋਟੇ ਭੁਗਤਾਨ ਕਿਸ ਤੋਂ ਬਿਨਾਂ ਹੋ ਜਾਂਦੇ ਹਨ?",
+   "options": [
+    "ਮੋਬਾਈਲ ਫ਼ੋਨ ਤੋਂ ਬਿਨਾਂ",
+    "UPI PIN ਪਾਏ ਬਿਨਾਂ",
+    "ਬੈਂਕ ਖਾਤੇ ਤੋਂ ਬਿਨਾਂ",
+    "ਲੈਣ ਵਾਲੇ ਦੇ ਵੇਰਵੇ ਤੋਂ ਬਿਨਾਂ"
+   ],
+   "explanation": "ਪੈਸੇ ਐਪ ਵਿੱਚ ਰੱਖੇ ਛੋਟੇ ਬਕਾਏ ਤੋਂ ਜਾਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-103",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-017",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In online card payment, saving a code in place of the real card number is called",
+   "options": [
+    "skimming",
+    "hashing",
+    "tokenisation",
+    "zipping"
+   ],
+   "explanation": "If the shop’s data is stolen, the card number stays safe."
+  },
+  "hi": {
+   "stem": "ऑनलाइन कार्ड भुगतान में असली कार्ड संख्या की जगह कोड सहेजना क्या कहलाता है?",
+   "options": [
+    "स्किमिंग",
+    "हैशिंग",
+    "टोकनाइजेशन",
+    "जिपिंग"
+   ],
+   "explanation": "दुकान का डाटा चोरी होने पर भी कार्ड संख्या सुरक्षित रहती है।"
+  },
+  "pa": {
+   "stem": "ਆਨਲਾਈਨ ਕਾਰਡ ਭੁਗਤਾਨ ਵਿੱਚ ਅਸਲ ਕਾਰਡ ਨੰਬਰ ਦੀ ਥਾਂ ਕੋਡ ਸਾਂਭਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਸਕਿਮਿੰਗ",
+    "ਹੈਸ਼ਿੰਗ",
+    "ਟੋਕਨਾਈਜ਼ੇਸ਼ਨ",
+    "ਜ਼ਿਪਿੰਗ"
+   ],
+   "explanation": "ਦੁਕਾਨ ਦਾ ਡਾਟਾ ਚੋਰੀ ਹੋਣ ਉੱਤੇ ਵੀ ਕਾਰਡ ਨੰਬਰ ਸੁਰੱਖਿਅਤ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "id": "COM-004-CUR-104",
+  "packageId": "COM-004",
+  "cpId": "COM-004-CP-001",
+  "qlId": "COM-004-QL-017",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The first four letters of an IFSC code, such as PUNB, tell the name of the",
+   "options": [
+    "bank",
+    "city",
+    "customer",
+    "State"
+   ],
+   "explanation": "The fifth character is always 0, and the last six show the branch."
+  },
+  "hi": {
+   "stem": "IFSC कोड के पहले चार अक्षर, जैसे PUNB, क्या बताते हैं?",
+   "options": [
+    "बैंक",
+    "शहर",
+    "ग्राहक",
+    "राज्य"
+   ],
+   "explanation": "पाँचवाँ अक्षर हमेशा 0 होता है और अंतिम छह शाखा बताते हैं।"
+  },
+  "pa": {
+   "stem": "IFSC ਕੋਡ ਦੇ ਪਹਿਲੇ ਚਾਰ ਅੱਖਰ, ਜਿਵੇਂ PUNB, ਕੀ ਦੱਸਦੇ ਹਨ?",
+   "options": [
+    "ਬੈਂਕ",
+    "ਸ਼ਹਿਰ",
+    "ਗਾਹਕ",
+    "ਰਾਜ"
+   ],
+   "explanation": "ਪੰਜਵਾਂ ਅੱਖਰ ਹਮੇਸ਼ਾ 0 ਹੁੰਦਾ ਹੈ ਅਤੇ ਆਖ਼ਰੀ ਛੇ ਸ਼ਾਖਾ ਦੱਸਦੇ ਹਨ।"
   }
  },
  {
