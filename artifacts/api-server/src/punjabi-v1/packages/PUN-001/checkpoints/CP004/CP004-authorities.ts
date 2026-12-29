@@ -1,7 +1,9 @@
+import { extraGender, extraNumber } from "./vocabulary";
+import { agreement } from "./agreement";
 export type CP004AuthorityStatus = "REVIEW_PENDING";
 export type CP004GenderKind = "MORPHOLOGICAL_PAIR" | "LEXICAL_COUNTERPART";
 export type CP004GenderDomain = "ANIMAL" | "KINSHIP" | "OCCUPATION" | "GENERAL_HUMAN";
-export type CP004GenderRule = "A_TO_I" | "I_TO_AN" | "SUFFIX_NI" | "SUFFIX_ANI" | "LEXICAL";
+export type CP004GenderRule = "A_TO_I" | "I_TO_AN" | "SUFFIX_NI" | "SUFFIX_ANI" | "OTHER_FORM" | "SUFFIX_I" | "LEXICAL";
 export type CP004NumberRule = "MASC_A_TO_E" | "FEM_CONSONANT_TO_AAN" | "FEM_I_TO_IAN" | "VOWEL_TO_VAAN" | "IRREGULAR";
 
 export interface CP004GenderPair {
@@ -79,6 +81,7 @@ export const CP004_GENDER_PAIRS: readonly CP004GenderPair[] = [
   {id:"GEN-R056",donorIds:["GEN-007"],priorApprovedIds:[],masculine:"ਮੋਚੀ",feminine:"ਮੋਚਣ",domain:"OCCUPATION" as CP004GenderDomain,kind:"MORPHOLOGICAL_PAIR" as CP004GenderKind,rule:"I_TO_AN" as CP004GenderRule,transformSafe:true,sourceStatus:"REVIEW_PENDING"},
   {id:"GEN-R057",donorIds:["GEN-079"],priorApprovedIds:[],masculine:"ਰਾਜਕੁਮਾਰ",feminine:"ਰਾਜਕੁਮਾਰੀ",domain:"OCCUPATION" as CP004GenderDomain,kind:"MORPHOLOGICAL_PAIR" as CP004GenderKind,rule:"A_TO_I" as CP004GenderRule,transformSafe:true,sourceStatus:"REVIEW_PENDING"},
   {id:"GEN-R058",donorIds:["GEN-056"],priorApprovedIds:[],masculine:"ਲੁਹਾਰ",feminine:"ਲੁਹਾਰੀ",domain:"OCCUPATION" as CP004GenderDomain,kind:"MORPHOLOGICAL_PAIR" as CP004GenderKind,rule:"A_TO_I" as CP004GenderRule,transformSafe:true,sourceStatus:"REVIEW_PENDING"},
+  ...extraGender,
 ] as const;
 
 /** Exhaustive audited number concepts. Invariable pairs are retained but marked directSafe=false. */
@@ -149,13 +152,14 @@ export const CP004_NUMBER_PAIRS: readonly CP004NumberPair[] = [
   {id:"NUM-R064",donorIds:["NUM-059"],priorApprovedIds:[],singular:"ਦੁਆ",plural:"ਦੁਆਵਾਂ",rule:"VOWEL_TO_VAAN" as CP004NumberRule,directSafe:true,sourceStatus:"REVIEW_PENDING"},
   {id:"NUM-R065",donorIds:["NUM-028"],priorApprovedIds:[],singular:"ਭਾਸ਼ਾ",plural:"ਭਾਸ਼ਾਵਾਂ",rule:"VOWEL_TO_VAAN" as CP004NumberRule,directSafe:true,sourceStatus:"REVIEW_PENDING"},
   {id:"NUM-R066",donorIds:["NUM-056"],priorApprovedIds:[],singular:"ਯੋਜਨਾ",plural:"ਯੋਜਨਾਵਾਂ",rule:"VOWEL_TO_VAAN" as CP004NumberRule,directSafe:true,sourceStatus:"REVIEW_PENDING"},
+  ...extraNumber,
 ] as const;
 
 export const CP004_AGREEMENT_CONTEXTS: readonly CP004AgreementContext[] = [
   { id:"CTX-G01", dimension:"GENDER", targetPa:"ਪੁਲਿੰਗ ਇਕਵਚਨ", correct:"ਮੁੰਡਾ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡ ਰਿਹਾ ਹੈ।", incorrect:["ਮੁੰਡਾ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡ ਰਹੀ ਹੈ।","ਮੁੰਡਾ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡ ਰਹੇ ਹਨ।","ਮੁੰਡੇ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡ ਰਿਹਾ ਹੈ।","ਮੁੰਡਾ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡ ਰਹੀਆਂ ਹਨ।"], principlePa:"‘ਮੁੰਡਾ’ ਪੁਲਿੰਗ ਇਕਵਚਨ ਹੈ, ਇਸ ਲਈ ਕਿਰਿਆ ਨਾਲ ‘ਰਿਹਾ ਹੈ’ ਆਉਂਦਾ ਹੈ।", sourceStatus:"REVIEW_PENDING" },
   { id:"CTX-G02", dimension:"GENDER", targetPa:"ਇਸਤਰੀ ਲਿੰਗ ਇਕਵਚਨ", correct:"ਕੁੜੀ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ।", incorrect:["ਕੁੜੀ ਕਿਤਾਬ ਪੜ੍ਹ ਰਿਹਾ ਹੈ।","ਕੁੜੀ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੇ ਹਨ।","ਕੁੜੀਆਂ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀ ਹੈ।","ਕੁੜੀ ਕਿਤਾਬ ਪੜ੍ਹ ਰਹੀਆਂ ਹਨ।"], principlePa:"‘ਕੁੜੀ’ ਇਸਤਰੀ ਲਿੰਗ ਇਕਵਚਨ ਹੈ, ਇਸ ਲਈ ਕਿਰਿਆ ਨਾਲ ‘ਰਹੀ ਹੈ’ ਆਉਂਦਾ ਹੈ।", sourceStatus:"REVIEW_PENDING" },
-  { id:"CTX-G03", dimension:"GENDER", targetPa:"ਪੁਲਿੰਗ ਇਕਵਚਨ", correct:"ਮੇਰਾ ਭਰਾ ਘਰ ਆਇਆ ਹੈ।", incorrect:["ਮੇਰੀ ਭਰਾ ਘਰ ਆਇਆ ਹੈ।","ਮੇਰਾ ਭਰਾ ਘਰ ਆਈ ਹੈ।","ਮੇਰੇ ਭਰਾ ਘਰ ਆਈ ਹੈ।","ਮੇਰੀ ਭਰਾ ਘਰ ਆਈ ਹੈ।"], principlePa:"‘ਭਰਾ’ ਪੁਲਿੰਗ ਇਕਵਚਨ ਹੈ; ਇਸ ਲਈ ‘ਮੇਰਾ’ ਅਤੇ ‘ਆਇਆ’ ਦੋਵੇਂ ਉਸ ਨਾਲ ਮਿਲਦੇ ਹਨ।", sourceStatus:"REVIEW_PENDING" },
-  { id:"CTX-G04", dimension:"GENDER", targetPa:"ਇਸਤਰੀ ਲਿੰਗ ਇਕਵਚਨ", correct:"ਮੇਰੀ ਭੈਣ ਘਰ ਆਈ ਹੈ।", incorrect:["ਮੇਰਾ ਭੈਣ ਘਰ ਆਈ ਹੈ।","ਮੇਰੀ ਭੈਣ ਘਰ ਆਇਆ ਹੈ।","ਮੇਰੇ ਭੈਣ ਘਰ ਆਏ ਹਨ।","ਮੇਰਾ ਭੈਣ ਘਰ ਆਇਆ ਹੈ।"], principlePa:"‘ਭੈਣ’ ਇਸਤਰੀ ਲਿੰਗ ਇਕਵਚਨ ਹੈ; ਇਸ ਲਈ ‘ਮੇਰੀ’ ਅਤੇ ‘ਆਈ’ ਦੋਵੇਂ ਉਸ ਨਾਲ ਮਿਲਦੇ ਹਨ।", sourceStatus:"REVIEW_PENDING" },
+  { id:"CTX-G03", dimension:"GENDER", targetPa:"ਪੁਲਿੰਗ ਇਕਵਚਨ", correct:"ਮੇਰਾ ਭਰਾ ਘਰ ਆਇਆ ਹੈ।", incorrect:["ਮੇਰੀ ਭਰਾ ਘਰ ਆਇਆ ਹੈ।","ਮੇਰਾ ਭਰਾ ਘਰ ਆਈ ਹੈ।","ਮੇਰੇ ਭਰਾ ਘਰ ਆਈ ਹੈ।","ਮੇਰੀ ਭਰਾ ਘਰ ਆਈ ਹੈ।"], principlePa:"‘ਭਰਾ’ ਪੁਲਿੰਗ ਇਕਵਚਨ ਹੈ। ਇਸ ਲਈ ‘ਮੇਰਾ’ ਅਤੇ ‘ਆਇਆ’ ਦੋਵੇਂ ਉਸ ਨਾਲ ਮਿਲਦੇ ਹਨ।", sourceStatus:"REVIEW_PENDING" },
+  { id:"CTX-G04", dimension:"GENDER", targetPa:"ਇਸਤਰੀ ਲਿੰਗ ਇਕਵਚਨ", correct:"ਮੇਰੀ ਭੈਣ ਘਰ ਆਈ ਹੈ।", incorrect:["ਮੇਰਾ ਭੈਣ ਘਰ ਆਈ ਹੈ।","ਮੇਰੀ ਭੈਣ ਘਰ ਆਇਆ ਹੈ।","ਮੇਰੇ ਭੈਣ ਘਰ ਆਏ ਹਨ।","ਮੇਰਾ ਭੈਣ ਘਰ ਆਇਆ ਹੈ।"], principlePa:"‘ਭੈਣ’ ਇਸਤਰੀ ਲਿੰਗ ਇਕਵਚਨ ਹੈ। ਇਸ ਲਈ ‘ਮੇਰੀ’ ਅਤੇ ‘ਆਈ’ ਦੋਵੇਂ ਉਸ ਨਾਲ ਮਿਲਦੇ ਹਨ।", sourceStatus:"REVIEW_PENDING" },
   { id:"CTX-G05", dimension:"GENDER", targetPa:"ਇਸਤਰੀ ਲਿੰਗ ਇਕਵਚਨ", correct:"ਘੋੜੀ ਤੇਜ਼ ਦੌੜੀ।", incorrect:["ਘੋੜੀ ਤੇਜ਼ ਦੌੜਿਆ।","ਘੋੜਾ ਤੇਜ਼ ਦੌੜੀ।","ਘੋੜੀ ਤੇਜ਼ ਦੌੜੇ।","ਘੋੜੀਆਂ ਤੇਜ਼ ਦੌੜੀ।"], principlePa:"‘ਘੋੜੀ’ ਇਸਤਰੀ ਲਿੰਗ ਇਕਵਚਨ ਹੈ, ਇਸ ਲਈ ‘ਦੌੜੀ’ ਸਹੀ ਰੂਪ ਹੈ।", sourceStatus:"REVIEW_PENDING" },
   { id:"CTX-G06", dimension:"GENDER", targetPa:"ਇਸਤਰੀ ਲਿੰਗ ਇਕਵਚਨ", correct:"ਬੱਚੀ ਹੱਸ ਰਹੀ ਹੈ।", incorrect:["ਬੱਚੀ ਹੱਸ ਰਿਹਾ ਹੈ।","ਬੱਚਾ ਹੱਸ ਰਹੀ ਹੈ।","ਬੱਚੀ ਹੱਸ ਰਹੇ ਹਨ।","ਬੱਚੀਆਂ ਹੱਸ ਰਹੀ ਹੈ।"], principlePa:"‘ਬੱਚੀ’ ਇਸਤਰੀ ਲਿੰਗ ਇਕਵਚਨ ਹੈ, ਇਸ ਲਈ ‘ਹੱਸ ਰਹੀ ਹੈ’ ਸਹੀ ਮਿਲਾਪ ਹੈ।", sourceStatus:"REVIEW_PENDING" },
   { id:"CTX-N01", dimension:"NUMBER", targetPa:"ਪੁਲਿੰਗ ਬਹੁਵਚਨ", correct:"ਮੁੰਡੇ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡ ਰਹੇ ਹਨ।", incorrect:["ਮੁੰਡੇ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡ ਰਿਹਾ ਹੈ।","ਮੁੰਡਾ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡ ਰਹੇ ਹਨ।","ਮੁੰਡੇ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡ ਰਹੀ ਹੈ।","ਮੁੰਡੇ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡ ਰਿਹਾ ਹਨ।"], principlePa:"‘ਮੁੰਡੇ’ ਪੁਲਿੰਗ ਬਹੁਵਚਨ ਹੈ, ਇਸ ਲਈ ‘ਖੇਡ ਰਹੇ ਹਨ’ ਸਹੀ ਮਿਲਾਪ ਹੈ।", sourceStatus:"REVIEW_PENDING" },
@@ -164,6 +168,7 @@ export const CP004_AGREEMENT_CONTEXTS: readonly CP004AgreementContext[] = [
   { id:"CTX-N04", dimension:"NUMBER", targetPa:"ਇਸਤਰੀ ਲਿੰਗ ਬਹੁਵਚਨ", correct:"ਗੱਡੀਆਂ ਬਾਹਰ ਖੜ੍ਹੀਆਂ ਹਨ।", incorrect:["ਗੱਡੀਆਂ ਬਾਹਰ ਖੜ੍ਹੀ ਹੈ।","ਗੱਡੀ ਬਾਹਰ ਖੜ੍ਹੀਆਂ ਹਨ।","ਗੱਡੀਆਂ ਬਾਹਰ ਖੜ੍ਹੇ ਹਨ।","ਗੱਡੀਆਂ ਬਾਹਰ ਖੜ੍ਹਾ ਹੈ।"], principlePa:"‘ਗੱਡੀਆਂ’ ਇਸਤਰੀ ਲਿੰਗ ਬਹੁਵਚਨ ਹੈ, ਇਸ ਲਈ ‘ਖੜ੍ਹੀਆਂ ਹਨ’ ਸਹੀ ਮਿਲਾਪ ਹੈ।", sourceStatus:"REVIEW_PENDING" },
   { id:"CTX-N05", dimension:"NUMBER", targetPa:"ਪੁਲਿੰਗ ਬਹੁਵਚਨ", correct:"ਬੱਚੇ ਕਮਰੇ ਵਿੱਚ ਬੈਠੇ ਹਨ।", incorrect:["ਬੱਚੇ ਕਮਰੇ ਵਿੱਚ ਬੈਠਾ ਹੈ।","ਬੱਚਾ ਕਮਰੇ ਵਿੱਚ ਬੈਠੇ ਹਨ।","ਬੱਚੇ ਕਮਰੇ ਵਿੱਚ ਬੈਠੀ ਹੈ।","ਬੱਚੇ ਕਮਰੇ ਵਿੱਚ ਬੈਠਾ ਹਨ।"], principlePa:"‘ਬੱਚੇ’ ਪੁਲਿੰਗ ਬਹੁਵਚਨ ਹੈ, ਇਸ ਲਈ ‘ਬੈਠੇ ਹਨ’ ਸਹੀ ਮਿਲਾਪ ਹੈ।", sourceStatus:"REVIEW_PENDING" },
   { id:"CTX-N06", dimension:"NUMBER", targetPa:"ਇਸਤਰੀ ਲਿੰਗ ਬਹੁਵਚਨ", correct:"ਚਿੜੀਆਂ ਦਰੱਖ਼ਤ ਉੱਤੇ ਬੈਠੀਆਂ ਹਨ।", incorrect:["ਚਿੜੀਆਂ ਦਰੱਖ਼ਤ ਉੱਤੇ ਬੈਠੀ ਹੈ।","ਚਿੜੀ ਦਰੱਖ਼ਤ ਉੱਤੇ ਬੈਠੀਆਂ ਹਨ।","ਚਿੜੀਆਂ ਦਰੱਖ਼ਤ ਉੱਤੇ ਬੈਠੇ ਹਨ।","ਚਿੜੀਆਂ ਦਰੱਖ਼ਤ ਉੱਤੇ ਬੈਠਾ ਹੈ।"], principlePa:"‘ਚਿੜੀਆਂ’ ਇਸਤਰੀ ਲਿੰਗ ਬਹੁਵਚਨ ਹੈ, ਇਸ ਲਈ ‘ਬੈਠੀਆਂ ਹਨ’ ਸਹੀ ਮਿਲਾਪ ਹੈ।", sourceStatus:"REVIEW_PENDING" },
+  ...agreement,
 ] as const;
 
 export const CP004_TRANSFORM_SAFE_GENDER_PAIRS = CP004_GENDER_PAIRS.filter((x)=>x.transformSafe);
