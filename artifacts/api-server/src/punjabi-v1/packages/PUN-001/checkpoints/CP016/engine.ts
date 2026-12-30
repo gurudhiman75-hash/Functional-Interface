@@ -53,7 +53,7 @@ export const CP016_FAMILIES = [
   family("F01", "SYMBOL_TO_NAME", "Easy", MARKS.length, (i) => {
     const m = MARKS[i]!;
     return {
-      stem: `ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ( ${m.id === "BRACKET" ? "()" : m.symbol} ) ਦਾ ਨਾਂ ਕੀ ਹੈ?`,
+      stem: `ਹੇਠ ਦਿੱਤੇ ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ਦਾ ਨਾਂ ਕੀ ਹੈ?\n${m.symbol}`,
       correctAnswer: m.name, distractors: MARKS.filter((x) => x !== m).map((x) => x.name),
       explanation: `${claim(m.id,rule(m.id))} ਉਦਾਹਰਨ — ${examples[m.id]}`, authorityIds: [`CP016-MRK-${m.id}`],
     };
@@ -113,7 +113,7 @@ export const CP016_FAMILIES = [
   family("F06", "MARK_FOR_GAP", "Medium", GAP_SENTENCES.length, (i) => {
     const g = GAP_SENTENCES[i]!;
     return {
-      stem: `“${g.textPa}”\nਵਾਕ ਵਿੱਚ ▢ ਦੀ ਥਾਂ ਕਿਹੜਾ ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ਆਵੇਗਾ?`,
+      stem: `“${g.textPa}”\n${g.mark==="DANDI"?"ਬਿਆਨ ਪੂਰਾ ਕਰਨ ਲਈ ":""}ਵਾਕ ਵਿੱਚ ▢ ਦੀ ਥਾਂ ਕਿਹੜਾ ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ਆਵੇਗਾ?`,
       correctAnswer: label(g.mark), distractors: g.wrong.map(label),
       explanation: g.whyPa, authorityIds: [g.id],
     };
@@ -134,8 +134,13 @@ export const CP016_FAMILIES = [
   }),
   family("F08", "CORRECTLY_PUNCTUATED_SENTENCE", "Medium", sentences.length, (i) => {
     const s = sentences[i]!;
+    const task=s.id.startsWith("CP016-NOTE-")
+      ? "ਸ਼ੁਰੂ ਵਿੱਚ ਦਿੱਤੀ ਜਾਣਕਾਰੀ ਨੂੰ ਕਾਇਮ ਰੱਖਦਿਆਂ ਉਸ ਤੋਂ ਬਾਅਦ ਆਉਂਦਾ ਵਾਧੂ ਵੇਰਵਾ ਬਰੈਕਟਾਂ ਵਿੱਚ ਦਿਖਾਓ।"
+      :s.id.startsWith("CP016-BREAK-")
+        ? "ਬੋਲਣ ਵਾਲੇ ਨੇ ਪਹਿਲੀ ਗੱਲ ਅਧੂਰੀ ਛੱਡ ਕੇ ਦੂਜੀ ਗੱਲ ਸ਼ੁਰੂ ਕੀਤੀ ਹੈ। ਸਹੀ ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ਵਾਲਾ ਵਾਕ ਚੁਣੋ।"
+        : "ਇਸ ਵਾਕ ਵਿੱਚ ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ਸਹੀ ਥਾਂ ਲਾ ਕੇ ਲਿਖਿਆ ਰੂਪ ਚੁਣੋ।";
     return {
-      stem: `“${s.correct.replace(/[।,?!:;.’“”()-]/gu," ").replace(/\s+/g," ").trim()}”\nਇਸ ਵਾਕ ਵਿੱਚ ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ਸਹੀ ਥਾਂ ਲਾ ਕੇ ਲਿਖਿਆ ਰੂਪ ਚੁਣੋ।`,
+      stem: `“${s.correct.replace(/\p{P}/gu," ").replace(/\s+/g," ").trim()}”\n${task}`,
       correctAnswer: s.correct, distractors: s.wrong, explanation: s.whyPa, authorityIds: [s.id],
     };
   }),

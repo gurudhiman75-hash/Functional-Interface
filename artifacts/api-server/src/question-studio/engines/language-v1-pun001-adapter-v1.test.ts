@@ -32,9 +32,9 @@ assert.equal(metadata.approvedCombinedContentTip, "b1c416e0463dd16c4e388864ba758
 assert.equal(metadata.finalGapClosureMergeCommit, "b1c416e0463dd16c4e388864ba75877e0c727934");
 assert.equal(metadata.finalClosureDate, "2026-09-24");
 assert.equal(metadata.chapterFreezeStatus, "CP001_025_EDITORIAL_REVIEW_PENDING");
-assert.equal(metadata.atomicAuthorityCount, 12869);
+assert.equal(metadata.atomicAuthorityCount, 13113);
 assert.equal(metadata.questionFamilyCount, 502);
-assert.equal(metadata.aggregateSemanticCapacity, 7976108499098);
+assert.equal(metadata.aggregateSemanticCapacity, 7976108499750);
 
 const compositePackage = languageV1QuestionStudioAdapter
   .listPackages()
@@ -336,3 +336,42 @@ for (const [index, capacity] of [89,89,26,60,60,24,36,12,32,48,12,900,36,36,12,8
 assert.equal(numeralKeys.size, 1841);
 assert.deepEqual((await languageV1QuestionStudioAdapter.generate(numeralRequest)).questions, mixedNumeral.questions);
 console.log("CP015 Studio: 1841 questions passed");
+
+const punctuationRequest = { ...idiomRequest, canonicalProblemId: "PUN-001-CP016", seed: "punctuation-coverage", count: 50 };
+const punctuationKeys = new Set<string>();
+const mixedPunctuation = await languageV1QuestionStudioAdapter.generate(punctuationRequest);
+assert.equal(new Set(mixedPunctuation.questions.map(q => q.familyId)).size, 22);
+for (const [index, capacity] of [13,13,84,15,15,95,96,132,60,107,95,36,48,48,36,36,36,32,16,30,84,168].entries()) {
+  const id = "F" + String(index + 1).padStart(2, "0");
+  const request = { ...punctuationRequest, canonicalProblemId: "PUN-001-CP016-" + id,
+    count: Math.min(capacity, 50) };
+  const direct = await languageV1Pun001QuestionStudioAdapterV1.generate(request);
+  const keys: string[] = [];
+  while (keys.length < capacity) {
+    const count = Math.min(50, capacity - keys.length);
+    const batch = await languageV1QuestionStudioAdapter.generate({ ...request, count, punExcludedKeys: [...keys] });
+    assert.equal(batch.questions.length, count);
+    if (!keys.length) assert.deepEqual(batch.questions, direct.questions);
+    for (const q of batch.questions) {
+      assert.equal(q.familyId, id);
+      assert.equal(q.testEligible, false);
+      assert.equal(q.publiclyPublishable, false);
+      assert.equal(q.humanReviewApproved, false);
+      const key = punKey(q.stem, q.options, q.questionId, q.correctIndex);
+      assert(!punctuationKeys.has(key), id + " duplicate Studio key");
+      punctuationKeys.add(key);
+      keys.push(key);
+    }
+  }
+  const last = await languageV1QuestionStudioAdapter.generate({
+    ...request, count: 1, punExcludedKeys: keys.slice(0, -1),
+  });
+  const q = last.questions[0]!;
+  assert.equal(punKey(q.stem, q.options, q.questionId, q.correctIndex), keys.at(-1));
+  await assert.rejects(() => languageV1QuestionStudioAdapter.generate({
+    ...request, count: 1, punExcludedKeys: keys,
+  }), { statusCode: 409, message: /No unused CP016/ });
+}
+assert.equal(punctuationKeys.size, 1295);
+assert.deepEqual((await languageV1QuestionStudioAdapter.generate(punctuationRequest)).questions, mixedPunctuation.questions);
+console.log("CP016 Studio: 1295 questions passed");

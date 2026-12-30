@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { PAIR_CONTEXTS, SHORT_FORMS, GAP_SENTENCES, HYPHENATED, MARKS, MARK_USES, NOT_HYPHENATED, OVERLAPPING, PUNCTUATED_SENTENCES } from "./CP016-authorities";
-import { CP016_CAPACITY, CP016_FAMILIES } from "./engine";
+import { CP016_AUTHORITY_COUNT, CP016_CAPACITY, CP016_FAMILIES } from "./engine";
 import { checkEveryQuestion } from "../exhaustive-check";
 
 assert.equal(new Set(MARKS.map((m) => m.symbol)).size, MARKS.length);
@@ -24,7 +24,24 @@ const verdicts = new Set(all.filter((q) => q.metadata.familyId === "F09").map((q
 assert.equal(verdicts.size, 4, "all four truth outcomes");
 
 assert.equal(CP016_FAMILIES.length,22);
-assert.equal(CP016_CAPACITY,643);
+assert.equal(CP016_CAPACITY,1295);
+assert.equal(CP016_AUTHORITY_COUNT,495);
+assert.equal(new Set(all.flatMap(q=>q.metadata.authorityIds)).size,CP016_AUTHORITY_COUNT);
+// Independent expected marks in source order, grouped by editorial rule.
+const gapKeys=[
+  "!".repeat(4),"?".repeat(4),"।".repeat(4),",".repeat(4),"-".repeat(5),"..’’",
+  "????","।।।।",",,,,,,","::::","----",...Array.from("!?।,:-’.",c=>c.repeat(6)),
+].join("");
+assert.equal(gapKeys.length,GAP_SENTENCES.length);
+GAP_SENTENCES.forEach((g,i)=>assert.equal(MARKS.find(m=>m.id===g.mark)!.symbol,gapKeys[i],g.id));
+for(const source of SHORT_FORMS){
+  const short=new Map([["ਉੱਤੇ","ਤੇ"],["ਵਿੱਚ","ਚ"],["ਵਿੱਚੋਂ","ਚੋਂ"]]).get(source.full);
+  assert.equal(source.short,short,source.id);
+}
+assert.deepEqual(MARK_USES.map(u=>u.mark),[
+  "DANDI","QUESTION","EXCLAMATION","COMMA","COMMA","SEMICOLON","COLON","COLON_DASH",
+  "DASH","QUOTES","BRACKET","HYPHEN","HYPHEN","APOSTROPHE","DOT",
+]);
 assert.equal(new Set(all.map(q=>q.stem.normalize("NFC").replace(/\s+/g," "))).size,all.length);
 assert.equal(new Set(CP016_FAMILIES.map(f=>f.familyId)).size,22);
 const uses=new Map(MARK_USES.map(u=>[u.id,u]));
@@ -62,19 +79,37 @@ for(const f of CP016_FAMILIES){
       }
       case "F08":case "F17":case "F19":case "F21":
         if(f.familyId!=="F19") for(const option of q.options)assert.equal(plain(option),plain(answer));
-        if(f.familyId==="F19")assert(/^(ਡਾ|ਪ੍ਰੋ)\. /u.test(answer));
+        if(f.familyId==="F19")assert(answer.startsWith(q.stem.includes("ਡਾਕਟਰ")?"ਡਾ. ":"ਪ੍ਰੋ. "));
+        if(f.familyId==="F08"){
+          if(ids[0]!.includes("-NOTE-"))assert(/^[^()]+ \([^()]+\) [^()]+।$/u.test(answer));
+          if(ids[0]!.includes("-BREAK-"))assert.equal(answer.split(" — ").length,2);
+          if(ids[0]!.includes("-SP-"))assert(/ਨੇ ਪੁੱਛਿਆ, “.+\?”$/u.test(answer));
+          if(ids[0]!.includes("-LIST-"))assert(/^[^,]+, [^,]+ ਅਤੇ [^,]+ ਹਨ।$/u.test(answer));
+        }
         if(f.familyId==="F17")assert.equal(answer.split(",")[0],q.explanation.split("’")[0]!.slice(1));
         if(f.familyId==="F21")assert(answer.includes("?”")?answer.endsWith("।”"):answer.includes(";")&&answer.includes(","));
         break;
       case "F09":{
+        ids.forEach((id,j)=>{
+          const expected=uses.get(id)!.mark;
+          const stated=MARKS.find(m=>q.stem.split("\n")[j]!.includes("‘"+m.name+"’"))!.id;
+          if(stated!==expected)assert(!OVERLAPPING.some(pair=>pair.includes(expected)&&pair.includes(stated)),q.stem);
+        });
         const truth=ids.map((id,j)=>q.stem.split("\n")[j]!.includes("‘"+names.get(uses.get(id)!.mark)+"’"));
         assert.equal(answer,truth[0]?(truth[1]?"ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ":"ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ"):(truth[1]?"ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ":"ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"));break;
       }
       case "F10":assert.deepEqual(answer.split(" / ").map(x=>x.split(" (")[0]),ids.map(keyFor));break;
-      case "F12":assert.equal(q.stem.split("▢").length,4);assert.equal(answer.split(" / ").length,3);break;
+      case "F12":{
+        assert.equal(q.stem.split("▢").length,4);
+        const expected=q.stem.startsWith("“ਵਾਹ")?"ਵਿਸਮਿਕ ਚਿੰਨ੍ਹ / ਕਾਮਾ / ਡੰਡੀ":
+          q.stem.includes("ਤਿੰਨ ਚੀਜ਼ਾਂ")?"ਦੁਬਿੰਦੀ / ਕਾਮਾ / ਡੰਡੀ":
+          q.stem.includes("ਮੇਰੀ ਗੱਲ")?"ਕਾਮਾ / ਡੰਡੀ / ਪ੍ਰਸ਼ਨ-ਚਿੰਨ੍ਹ":"ਕਾਮਾ / ਕਾਮਾ / ਪ੍ਰਸ਼ਨ-ਚਿੰਨ੍ਹ";
+        assert.equal(answer,expected);
+        break;
+      }
       case "F13":assert.deepEqual(answer.split(" / "),q.stem.split("\n").slice(0,2).map(x=>x.includes("ਪੁੱਛਿਆ ਕਿ")?"ਡੰਡੀ":"ਪ੍ਰਸ਼ਨ-ਚਿੰਨ੍ਹ"));break;
       case "F14":assert(q.stem.includes("ਕਿਹਾ "+answer+"।"));break;
-      case "F15":assert.equal(answer.split(" / ")[0],q.stem.split("\n")[0]!.includes(" ਅਤੇ ")?"ਕਾਮਾ":"ਬਿੰਦੀ-ਕਾਮਾ");break;
+      case "F15":assert.equal(answer,q.stem.split("\n")[0]!.includes(" ਅਤੇ ")?"ਕਾਮਾ / ਬਿੰਦੀ-ਕਾਮਾ":"ਬਿੰਦੀ-ਕਾਮਾ / ਕਾਮਾ");break;
       case "F16":assert.equal(answer,q.stem.includes("1. ")?":—":":");break;
       case "F18":assert.equal(answer.endsWith("ਦੀ ਇਜਾਜ਼ਤ ਹੈ।"),q.stem.includes("ਰੋਕੋ ਨਾ,"));break;
       case "F20":assert.deepEqual(answer.split(" / ").map(x=>x.split(" (")[0]),ids.map(id=>names.get(uses.get(id)!.mark)));break;
