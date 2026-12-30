@@ -5,6 +5,7 @@ import {
   knowledgeV1Eco001QuestionStudioAdapterV1,
 } from "../../question-studio/engines/knowledge-v1-eco001-adapter-v1";
 import { ECO_001_ADDED_TOPIC_SOURCE_IDS_V1 } from "./eco-001-added-topics-v1";
+import { ECO_001_EXAM_ADDITIONS_V1 } from "./eco-001-exam-additions-v1";
 import { ECO_001_EDITORIAL_CORRECTIONS_V1 } from "./eco-001-editorial-corrections-v1";
 import { generateEcoCp001Cp028LocalizedReviewV1 } from "./localization-v1/eco-localization-generator-v1";
 import { applyEcoPunjabiVocabularyV1 } from "./localization-v1/eco-punjabi-vocabulary-v1";
@@ -12,11 +13,30 @@ import { applyEcoPunjabiVocabularyV1 } from "./localization-v1/eco-punjabi-vocab
 const correctedIds = Object.keys(ECO_001_EDITORIAL_CORRECTIONS_V1);
 const english = new Map(ECO_001_QUESTION_STUDIO_CORPUS_V1.en.map((q) => [q.questionId, q]));
 
+describe("ECO-001 exam additions V1", () => {
+  for (const locale of ["en", "hi", "pa"] as const) {
+    it(`appends well-formed additions in ${locale}`, () => {
+      const rows = ECO_001_QUESTION_STUDIO_CORPUS_V1[locale].slice(1132);
+      expect(rows).toHaveLength(ECO_001_EXAM_ADDITIONS_V1.length);
+      const frozenQls = new Set(ECO_001_QUESTION_STUDIO_CORPUS_V1.en.slice(0, 1132).map((q) => `${q.cpId}:${q.qlId}`));
+      rows.forEach((q, i) => {
+        const id = ECO_001_EXAM_ADDITIONS_V1[i]!.questionId;
+        expect(q.localizationV1.englishQuestionId).toBe(id);
+        expect(frozenQls.has(`${q.cpId}:${q.qlId}`), id).toBe(true);
+        expect(new Set(q.options).size, id).toBe(4);
+        const text = [q.stem, ...q.options, q.explanation].join(" ");
+        if (locale === "hi") expect(text, id).not.toMatch(/[\u0A00-\u0A7F]/);
+        if (locale === "pa") expect(text, id).not.toMatch(/[\u0900-\u0963]/);
+      });
+    });
+  }
+});
+
 describe("ECO-001 editorial corrections V1", () => {
   it("targets only existing questions and keeps the corpus size", () => {
     for (const id of correctedIds) expect(english.has(id), id).toBe(true);
     expect(Object.keys(ECO_001_ADDED_TOPIC_SOURCE_IDS_V1)).toHaveLength(490);
-    for (const locale of ["en", "hi", "pa"] as const) expect(ECO_001_QUESTION_STUDIO_CORPUS_V1[locale]).toHaveLength(1132);
+    for (const locale of ["en", "hi", "pa"] as const) expect(ECO_001_QUESTION_STUDIO_CORPUS_V1[locale]).toHaveLength(1132 + ECO_001_EXAM_ADDITIONS_V1.length);
   });
 
   for (const locale of ["en", "hi", "pa"] as const) {
@@ -68,17 +88,21 @@ describe("ECO-001 editorial corrections V1", () => {
   it("reaches the Question Studio surface in every language", async () => {
     const id = "ECO-CP-018-Q009";
     for (const [language, answer] of [["en", "Nine"], ["hi", "नौ"], ["pa", "ਨੌਂ"]] as const) {
-      const { questions } = await knowledgeV1Eco001QuestionStudioAdapterV1.generate({
-        packageId: "ECO-001",
-        patternId: "ECO-CP-018",
-        language,
-        count: 44,
-        seed: "eco-001-editorial-corrections",
-      });
-      const q = (questions as Array<{ sourceQuestionId: string; options: string[]; correctIndex: number }>).find(
-        (item) => item.sourceQuestionId === id,
-      )!;
-      expect(q.options[q.correctIndex]).toBe(answer);
+      // The checkpoint holds more than the 50-question request limit, so step through fixed draws.
+      type Drawn = { sourceQuestionId: string; options: string[]; correctIndex: number };
+      let q: Drawn | undefined;
+      for (let draw = 0; draw < 20 && !q; draw += 1) {
+        const { questions } = await knowledgeV1Eco001QuestionStudioAdapterV1.generate({
+          packageId: "ECO-001",
+          patternId: "ECO-CP-018",
+          language,
+          count: 44,
+          seed: `eco-001-editorial-corrections-${draw}`,
+        });
+        q = (questions as unknown as Drawn[]).find((item) => item.sourceQuestionId === id);
+      }
+      expect(q, `${id} was never drawn`).toBeDefined();
+      expect(q!.options[q!.correctIndex]).toBe(answer);
     }
   });
 });

@@ -13,10 +13,10 @@ describe("ECO-001 Question Studio multilingual review-only registration", () => 
     expect(pkg.engineId).toBe("knowledge-v1");
     expect(pkg.enabled).toBe(true);
     expect(pkg.cpIds).toHaveLength(28);
-    expect(new Set(pkg.cpIds).size).toBe(23);
+    expect(new Set(pkg.cpIds).size).toBe(28);
     expect(pkg.supportedLanguages).toEqual(["en", "hi", "pa"]);
-    expect(pkg.metadata?.questionsPerLanguage).toBe(1132);
-    expect(pkg.metadata?.multilingualSurfaceCount).toBe(3396);
+    expect(pkg.metadata?.questionsPerLanguage).toBe(1279);
+    expect(pkg.metadata?.multilingualSurfaceCount).toBe(3837);
     expect(pkg.metadata?.multilingualContentFrozen).toBe(true);
   });
 
