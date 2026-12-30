@@ -1,0 +1,4010 @@
+[
+  {
+    "id": 101,
+    "ql": 105,
+    "difficulty": "Easy",
+    "sources": [
+      "001"
+    ],
+    "aliases": [
+      "001"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who was the Maharaja of the Sikh Empire when the First Anglo-Sikh War began?",
+      "options": [
+        "Kharak Singh",
+        "Duleep Singh",
+        "Ranjit Singh",
+        "Sher Singh"
+      ],
+      "explanation": "Duleep Singh was the young Maharaja when the First Anglo-Sikh War began in 1845. His mother, Rani Jindan, served as Regent during his minority."
+    },
+    "hi": {
+      "stem": "पहला आंग्ल-सिख युद्ध शुरू होने के समय सिख साम्राज्य के महाराजा कौन थे?",
+      "options": [
+        "खड़क सिंह",
+        "दलीप सिंह",
+        "रणजीत सिंह",
+        "शेर सिंह"
+      ],
+      "explanation": "1845 में पहला आंग्ल-सिख युद्ध शुरू होने के समय दलीप सिंह अल्पायु महाराजा थे। उनकी माता रानी जिंदां उनके अल्पवयस्क होने के दौरान रीजेंट थीं।"
+    },
+    "pa": {
+      "stem": "ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਸ਼ੁਰੂ ਹੋਣ ਵੇਲੇ ਸਿੱਖ ਸਾਮਰਾਜ ਦਾ ਮਹਾਰਾਜਾ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਖੜਕ ਸਿੰਘ",
+        "ਦਲੀਪ ਸਿੰਘ",
+        "ਰਣਜੀਤ ਸਿੰਘ",
+        "ਸ਼ੇਰ ਸਿੰਘ"
+      ],
+      "explanation": "1845 ਵਿੱਚ ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਸ਼ੁਰੂ ਹੋਣ ਵੇਲੇ ਦਲੀਪ ਸਿੰਘ ਨਾਬਾਲਗ ਮਹਾਰਾਜਾ ਸੀ। ਉਸ ਦੀ ਮਾਤਾ ਰਾਣੀ ਜਿੰਦਾਂ ਉਸ ਦੀ ਨਾਬਾਲਗੀ ਦੌਰਾਨ ਰੀਜੈਂਟ ਸੀ।"
+    }
+  },
+  {
+    "id": 102,
+    "ql": 105,
+    "difficulty": "Easy",
+    "sources": [
+      "002"
+    ],
+    "aliases": [
+      "002"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who served as Regent during the minority of Maharaja Duleep Singh?",
+      "options": [
+        "Rani Chand Kaur",
+        "Rani Datar Kaur",
+        "Rani Sada Kaur",
+        "Rani Jindan"
+      ],
+      "explanation": "Rani Jindan served as Regent for the young Duleep Singh. This was the political setting in Lahore before the First Anglo-Sikh War."
+    },
+    "hi": {
+      "stem": "महाराजा दलीप सिंह के अल्पवयस्क होने के दौरान रीजेंट कौन थीं?",
+      "options": [
+        "रानी चंद कौर",
+        "रानी दातार कौर",
+        "रानी सदा कौर",
+        "रानी जिंदां"
+      ],
+      "explanation": "रानी जिंदां ने युवा दलीप सिंह के लिए रीजेंट के रूप में कार्य किया। यही पहला आंग्ल-सिख युद्ध से पहले लाहौर की राजनीतिक स्थिति थी।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਦਲੀਪ ਸਿੰਘ ਦੀ ਨਾਬਾਲਗੀ ਦੌਰਾਨ ਰੀਜੈਂਟ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਰਾਣੀ ਚੰਦ ਕੌਰ",
+        "ਰਾਣੀ ਦਾਤਾਰ ਕੌਰ",
+        "ਰਾਣੀ ਸਦਾ ਕੌਰ",
+        "ਰਾਣੀ ਜਿੰਦਾਂ"
+      ],
+      "explanation": "ਰਾਣੀ ਜਿੰਦਾਂ ਨੇ ਨੌਜਵਾਨ ਦਲੀਪ ਸਿੰਘ ਲਈ ਰੀਜੈਂਟ ਵਜੋਂ ਕੰਮ ਕੀਤਾ। ਇਹ ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਤੋਂ ਪਹਿਲਾਂ ਲਾਹੌਰ ਦੀ ਸਿਆਸੀ ਸਥਿਤੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 103,
+    "ql": 105,
+    "difficulty": "Easy",
+    "sources": [
+      "003"
+    ],
+    "aliases": [
+      "003"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "During which period was the First Anglo-Sikh War fought?",
+      "options": [
+        "1845–46",
+        "1848–49",
+        "1839–40",
+        "1857–58"
+      ],
+      "explanation": "The First Anglo-Sikh War was fought in 1845–46. It ended after the Battle of Sobraon and the Treaty of Lahore."
+    },
+    "hi": {
+      "stem": "पहला आंग्ल-सिख युद्ध किस अवधि में लड़ा गया?",
+      "options": [
+        "1845–46",
+        "1848–49",
+        "1839–40",
+        "1857–58"
+      ],
+      "explanation": "पहला आंग्ल-सिख युद्ध 1845–46 में लड़ा गया। सभराओं के युद्ध और लाहौर की संधि के बाद यह समाप्त हुआ।"
+    },
+    "pa": {
+      "stem": "ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਕਿਹੜੇ ਸਮੇਂ ਦੌਰਾਨ ਲੜੀ ਗਈ?",
+      "options": [
+        "1845–46",
+        "1848–49",
+        "1839–40",
+        "1857–58"
+      ],
+      "explanation": "ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ 1845–46 ਵਿੱਚ ਲੜੀ ਗਈ। ਸਭਰਾਉਂ ਦੀ ਲੜਾਈ ਅਤੇ ਲਾਹੌਰ ਦੀ ਸੰਧੀ ਤੋਂ ਬਾਅਦ ਇਹ ਖ਼ਤਮ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 104,
+    "ql": 105,
+    "difficulty": "Easy",
+    "sources": [
+      "004"
+    ],
+    "aliases": [
+      "004"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which river did the Khalsa army cross in December 1845 at the outbreak of the First Anglo-Sikh War?",
+      "options": [
+        "Ravi",
+        "Beas",
+        "Sutlej",
+        "Chenab"
+      ],
+      "explanation": "The Khalsa army crossed the Sutlej in December 1845. This marked the opening phase of the First Anglo-Sikh War."
+    },
+    "hi": {
+      "stem": "दिसंबर 1845 में युद्ध की शुरुआत पर खालसा सेना ने कौन-सी नदी पार की?",
+      "options": [
+        "रावी",
+        "ब्यास",
+        "सतलुज",
+        "चिनाब"
+      ],
+      "explanation": "खालसा सेना ने दिसंबर 1845 में सतलुज पार किया। इससे पहला आंग्ल-सिख युद्ध का आरंभिक चरण शुरू हुआ।"
+    },
+    "pa": {
+      "stem": "ਦਸੰਬਰ 1845 ਵਿੱਚ ਜੰਗ ਦੀ ਸ਼ੁਰੂਆਤ ਵੇਲੇ ਖ਼ਾਲਸਾ ਫ਼ੌਜ ਨੇ ਕਿਹੜਾ ਦਰਿਆ ਪਾਰ ਕੀਤਾ?",
+      "options": [
+        "ਰਾਵੀ",
+        "ਬਿਆਸ",
+        "ਸਤਲੁਜ",
+        "ਚਨਾਬ"
+      ],
+      "explanation": "ਖ਼ਾਲਸਾ ਫ਼ੌਜ ਨੇ ਦਸੰਬਰ 1845 ਵਿੱਚ ਸਤਲੁਜ ਪਾਰ ਕੀਤਾ। ਇਸ ਨਾਲ ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦਾ ਸ਼ੁਰੂਆਤੀ ਪੜਾਅ ਸ਼ੁਰੂ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 105,
+    "ql": 105,
+    "difficulty": "Medium",
+    "sources": [
+      "005"
+    ],
+    "aliases": [
+      "005"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which was the first major battle of the First Anglo-Sikh War?",
+      "options": [
+        "Aliwal",
+        "Mudki",
+        "Chillianwala",
+        "Sobraon"
+      ],
+      "explanation": "Mudki was fought on 18 December 1845 and was the first major battle of the war. Ferozeshah followed only a few days later."
+    },
+    "hi": {
+      "stem": "पहले आंग्ल-सिख युद्ध का पहला बड़ा युद्ध कौन-सा था?",
+      "options": [
+        "फिरोजशाह",
+        "मुदकी",
+        "चिल्लियाँवाला",
+        "अलीवाल"
+      ],
+      "explanation": "मुदकी का युद्ध 18 दिसंबर 1845 को हुआ और यह युद्ध का पहला बड़ा मुकाबला था। इसके कुछ दिन बाद फिरोजशाह का युद्ध हुआ।"
+    },
+    "pa": {
+      "stem": "ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦੀ ਪਹਿਲੀ ਵੱਡੀ ਲੜਾਈ ਕਿਹੜੀ ਸੀ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ",
+        "ਮੁਦਕੀ",
+        "ਚਿੱਲਿਆਂਵਾਲਾ",
+        "ਆਲੀਵਾਲ"
+      ],
+      "explanation": "ਮੁਦਕੀ ਦੀ ਲੜਾਈ 18 ਦਸੰਬਰ 1845 ਨੂੰ ਹੋਈ ਅਤੇ ਇਹ ਜੰਗ ਦੀ ਪਹਿਲੀ ਵੱਡੀ ਲੜਾਈ ਸੀ। ਕੁਝ ਦਿਨ ਬਾਅਦ ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ ਦੀ ਲੜਾਈ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 106,
+    "ql": 105,
+    "difficulty": "Hard",
+    "sources": [
+      "006"
+    ],
+    "aliases": [
+      "006"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Punjabi poet wrote a 'Jangnama' on the First Anglo-Sikh War?",
+      "options": [
+        "Shah Mohammad",
+        "Bulleh Shah",
+        "Waris Shah",
+        "Qadaryar"
+      ],
+      "explanation": "Shah Mohammad described the fighting in his Punjabi Jangnama. The poem also reflects on the decline of the Lahore kingdom."
+    },
+    "hi": {
+      "stem": "पहले अंग्रेज-सिख युद्ध पर 'जंगनामा' किस पंजाबी कवि ने लिखा?",
+      "options": [
+        "शाह मुहम्मद",
+        "बुल्ले शाह",
+        "वारिस शाह",
+        "कादरयार"
+      ],
+      "explanation": "शाह मुहम्मद ने अपने पंजाबी जंगनामे में लड़ाइयों का वर्णन किया। इसमें लाहौर राज्य के पतन का दुख भी झलकता है।"
+    },
+    "pa": {
+      "stem": "ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਬਾਰੇ 'ਜੰਗਨਾਮਾ' ਕਿਹੜੇ ਪੰਜਾਬੀ ਕਵੀ ਨੇ ਲਿਖਿਆ?",
+      "options": [
+        "ਸ਼ਾਹ ਮੁਹੰਮਦ",
+        "ਬੁੱਲ੍ਹੇ ਸ਼ਾਹ",
+        "ਵਾਰਿਸ ਸ਼ਾਹ",
+        "ਕਾਦਰਯਾਰ"
+      ],
+      "explanation": "ਸ਼ਾਹ ਮੁਹੰਮਦ ਨੇ ਆਪਣੇ ਜੰਗਨਾਮੇ ਵਿੱਚ ਜੰਗ ਦਾ ਹਾਲ ਲਿਖਿਆ। ਇਸ ਵਿੱਚ ਲਾਹੌਰ ਰਾਜ ਦੇ ਪਤਨ ਦਾ ਦੁੱਖ ਵੀ ਝਲਕਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 121,
+    "ql": 105,
+    "difficulty": "Easy",
+    "sources": [
+      "021"
+    ],
+    "aliases": [
+      "021"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who held the offices of wazir and commander-in-chief respectively at Lahore in December 1845?",
+      "options": [
+        "Sham Singh and Sher Singh",
+        "Chattar Singh and Mulraj",
+        "Lal Singh and Tej Singh",
+        "Dhian Singh and Hira Singh"
+      ],
+      "explanation": "Lal Singh was wazir and Tej Singh commanded the army. Duleep Singh was still a minor when war began."
+    },
+    "hi": {
+      "stem": "दिसंबर 1845 में लाहौर दरबार के वज़ीर और सेनापति क्रमशः कौन थे?",
+      "options": [
+        "शाम सिंह और शेर सिंह",
+        "चतर सिंह और मूलराज",
+        "लाल सिंह और तेज सिंह",
+        "ध्यान सिंह और हीरा सिंह"
+      ],
+      "explanation": "लाल सिंह वज़ीर थे और तेज सिंह सेना के प्रमुख थे। युद्ध शुरू होने पर दलीप सिंह नाबालिग थे।"
+    },
+    "pa": {
+      "stem": "ਦਸੰਬਰ 1845 ਵਿੱਚ ਲਾਹੌਰ ਦਰਬਾਰ ਦੇ ਵਜ਼ੀਰ ਅਤੇ ਫ਼ੌਜ ਦੇ ਮੁਖੀ ਕ੍ਰਮਵਾਰ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਸ਼ਾਮ ਸਿੰਘ ਅਤੇ ਸ਼ੇਰ ਸਿੰਘ",
+        "ਚਤਰ ਸਿੰਘ ਅਤੇ ਮੂਲ ਰਾਜ",
+        "ਲਾਲ ਸਿੰਘ ਅਤੇ ਤੇਜ ਸਿੰਘ",
+        "ਧਿਆਨ ਸਿੰਘ ਅਤੇ ਹੀਰਾ ਸਿੰਘ"
+      ],
+      "explanation": "ਲਾਲ ਸਿੰਘ ਵਜ਼ੀਰ ਸਨ ਤੇ ਤੇਜ ਸਿੰਘ ਫ਼ੌਜ ਦੇ ਮੁਖੀ ਸਨ। ਜੰਗ ਸ਼ੁਰੂ ਹੋਣ ਵੇਲੇ ਦਲੀਪ ਸਿੰਘ ਨਾਬਾਲਗ ਸਨ।"
+    }
+  },
+  {
+    "id": 167,
+    "ql": 105,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1311"
+    ],
+    "aliases": [
+      "GAP-1311"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "About how old was Duleep Singh when he became Maharaja in 1843?",
+      "options": [
+        "21",
+        "16",
+        "12",
+        "5"
+      ],
+      "explanation": "Born in 1838, Duleep Singh came to the throne in 1843 at about five years of age. His mother later served as regent."
+    },
+    "hi": {
+      "stem": "1843 में महाराजा बनते समय दलीप सिंह की आयु लगभग कितनी थी?",
+      "options": [
+        "21",
+        "16",
+        "12",
+        "5"
+      ],
+      "explanation": "दलीप सिंह का जन्म 1838 में हुआ। 1843 में गद्दी पर बैठते समय वे लगभग पाँच वर्ष के थे।"
+    },
+    "pa": {
+      "stem": "1843 ਵਿੱਚ ਮਹਾਰਾਜਾ ਬਣਨ ਵੇਲੇ ਦਲੀਪ ਸਿੰਘ ਦੀ ਉਮਰ ਲਗਭਗ ਕਿੰਨੇ ਸਾਲ ਸੀ?",
+      "options": [
+        "21",
+        "16",
+        "12",
+        "5"
+      ],
+      "explanation": "ਦਲੀਪ ਸਿੰਘ ਦਾ ਜਨਮ 1838 ਵਿੱਚ ਹੋਇਆ। 1843 ਵਿੱਚ ਗੱਦੀ ਉੱਤੇ ਬੈਠਣ ਵੇਲੇ ਉਹ ਲਗਭਗ ਪੰਜ ਸਾਲ ਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 109,
+    "ql": 106,
+    "difficulty": "Medium",
+    "sources": [
+      "009"
+    ],
+    "aliases": [
+      "009"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "On what date was the Battle of Aliwal fought?",
+      "options": [
+        "13 January 1849",
+        "28 January 1846",
+        "10 February 1846",
+        "18 December 1845"
+      ],
+      "explanation": "Aliwal was fought on 28 January 1846. It came after Mudki and Ferozeshah but before Sobraon."
+    },
+    "hi": {
+      "stem": "अलीवाल का युद्ध कब लड़ा गया?",
+      "options": [
+        "13 जनवरी 1849",
+        "28 जनवरी 1846",
+        "10 फरवरी 1846",
+        "18 दिसंबर 1845"
+      ],
+      "explanation": "अलीवाल का युद्ध 28 जनवरी 1846 को हुआ। यह मुदकी और फिरोजशाह के बाद, लेकिन सभराओं से पहले लड़ा गया।"
+    },
+    "pa": {
+      "stem": "ਆਲੀਵਾਲ ਦੀ ਲੜਾਈ ਕਦੋਂ ਲੜੀ ਗਈ?",
+      "options": [
+        "13 ਜਨਵਰੀ 1849",
+        "28 ਜਨਵਰੀ 1846",
+        "10 ਫ਼ਰਵਰੀ 1846",
+        "18 ਦਸੰਬਰ 1845"
+      ],
+      "explanation": "ਆਲੀਵਾਲ ਦੀ ਲੜਾਈ 28 ਜਨਵਰੀ 1846 ਨੂੰ ਹੋਈ। ਇਹ ਮੁਦਕੀ ਅਤੇ ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ ਤੋਂ ਬਾਅਦ, ਪਰ ਸਭਰਾਉਂ ਤੋਂ ਪਹਿਲਾਂ ਲੜੀ ਗਈ।"
+    }
+  },
+  {
+    "id": 110,
+    "ql": 106,
+    "difficulty": "Medium",
+    "sources": [
+      "010"
+    ],
+    "aliases": [
+      "010"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which pair correctly gives the opposing commanders at the Battle of Aliwal?",
+      "options": [
+        "Henry Hardinge — Sher Singh Attariwala",
+        "Charles Napier — Tej Singh",
+        "Hugh Gough — Mulraj",
+        "Sir Harry Smith — Ranjodh Singh Majithia"
+      ],
+      "explanation": "Sir Harry Smith led the British force at Aliwal, while Ranjodh Singh Majithia led the Sikh force. The battle was fought on 28 January 1846."
+    },
+    "hi": {
+      "stem": "अलीवाल के युद्ध में आमने-सामने के सेनापतियों की सही जोड़ी कौन-सी है?",
+      "options": [
+        "हेनरी हार्डिंग — शेर सिंह अटारीवाला",
+        "चार्ल्स नेपियर — तेज सिंह",
+        "ह्यू गफ — मूलराज",
+        "सर हैरी स्मिथ — रणजोध सिंह मजीठिया"
+      ],
+      "explanation": "अलीवाल में ब्रिटिश सेना का नेतृत्व सर हैरी स्मिथ और सिख सेना का नेतृत्व रणजोध सिंह मजीठिया ने किया। युद्ध 28 जनवरी 1846 को हुआ।"
+    },
+    "pa": {
+      "stem": "ਆਲੀਵਾਲ ਦੀ ਲੜਾਈ ਵਿੱਚ ਵਿਰੋਧੀ ਸੈਨਾਪਤੀਆਂ ਦੀ ਸਹੀ ਜੋੜੀ ਕਿਹੜੀ ਹੈ?",
+      "options": [
+        "ਹੈਨਰੀ ਹਾਰਡਿੰਗ — ਸ਼ੇਰ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ",
+        "ਚਾਰਲਜ਼ ਨੇਪਿਅਰ — ਤੇਜ ਸਿੰਘ",
+        "ਹਿਊ ਗਫ — ਮੂਲ ਰਾਜ",
+        "ਸਰ ਹੈਰੀ ਸਮਿੱਥ — ਰਣਜੋਧ ਸਿੰਘ ਮਜੀਠੀਆ"
+      ],
+      "explanation": "ਆਲੀਵਾਲ ਵਿੱਚ ਬਰਤਾਨਵੀ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਸਰ ਹੈਰੀ ਸਮਿੱਥ ਅਤੇ ਸਿੱਖ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਰਣਜੋਧ ਸਿੰਘ ਮਜੀਠੀਆ ਨੇ ਕੀਤੀ। ਲੜਾਈ 28 ਜਨਵਰੀ 1846 ਨੂੰ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 111,
+    "ql": 106,
+    "difficulty": "Easy",
+    "sources": [
+      "011"
+    ],
+    "aliases": [
+      "011"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which battle on 10 February 1846 was the final major battle of the First Anglo-Sikh War?",
+      "options": [
+        "Mudki",
+        "Sobraon",
+        "Ramnagar",
+        "Aliwal"
+      ],
+      "explanation": "Sobraon was fought on 10 February 1846. The British advance after this battle led to the Treaty of Lahore."
+    },
+    "hi": {
+      "stem": "10 फरवरी 1846 को कौन-सा युद्ध पहले आंग्ल-सिख युद्ध का अंतिम बड़ा युद्ध था?",
+      "options": [
+        "मुदकी",
+        "सभराओं",
+        "रामनगर",
+        "अलीवाल"
+      ],
+      "explanation": "सभराओं का युद्ध 10 फरवरी 1846 को हुआ। इसके बाद ब्रिटिश आगे बढ़े और लाहौर की संधि हुई।"
+    },
+    "pa": {
+      "stem": "10 ਫ਼ਰਵਰੀ 1846 ਨੂੰ ਕਿਹੜੀ ਲੜਾਈ ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦੀ ਆਖ਼ਰੀ ਵੱਡੀ ਲੜਾਈ ਸੀ?",
+      "options": [
+        "ਮੁਦਕੀ",
+        "ਸਭਰਾਉਂ",
+        "ਰਾਮਨਗਰ",
+        "ਆਲੀਵਾਲ"
+      ],
+      "explanation": "ਸਭਰਾਉਂ ਦੀ ਲੜਾਈ 10 ਫ਼ਰਵਰੀ 1846 ਨੂੰ ਹੋਈ। ਇਸ ਤੋਂ ਬਾਅਦ ਬਰਤਾਨਵੀ ਅੱਗੇ ਵਧੇ ਅਤੇ ਲਾਹੌਰ ਦੀ ਸੰਧੀ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 112,
+    "ql": 106,
+    "difficulty": "Hard",
+    "sources": [
+      "012"
+    ],
+    "aliases": [
+      "012"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which is the correct chronological order of the major battles of the First Anglo-Sikh War?",
+      "options": [
+        "Mudki → Ferozeshah → Aliwal → Sobraon",
+        "Ferozeshah → Mudki → Sobraon → Aliwal",
+        "Mudki → Aliwal → Ferozeshah → Sobraon",
+        "Aliwal → Mudki → Ferozeshah → Sobraon"
+      ],
+      "explanation": "The main sequence was Mudki, Ferozeshah, Aliwal and Sobraon. The four battles ran from December 1845 to February 1846."
+    },
+    "hi": {
+      "stem": "पहले आंग्ल-सिख युद्ध के प्रमुख युद्धों का सही क्रम कौन-सा है?",
+      "options": [
+        "मुदकी → फिरोजशाह → अलीवाल → सभराओं",
+        "फिरोजशाह → मुदकी → सभराओं → अलीवाल",
+        "मुदकी → अलीवाल → फिरोजशाह → सभराओं",
+        "अलीवाल → मुदकी → फिरोजशाह → सभराओं"
+      ],
+      "explanation": "मुख्य क्रम मुदकी, फिरोजशाह, अलीवाल और सभराओं था। ये युद्ध दिसंबर 1845 से फरवरी 1846 के बीच हुए।"
+    },
+    "pa": {
+      "stem": "ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦੀਆਂ ਮੁੱਖ ਲੜਾਈਆਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਮੁਦਕੀ → ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ → ਆਲੀਵਾਲ → ਸਭਰਾਉਂ",
+        "ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ → ਮੁਦਕੀ → ਸਭਰਾਉਂ → ਆਲੀਵਾਲ",
+        "ਮੁਦਕੀ → ਆਲੀਵਾਲ → ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ → ਸਭਰਾਉਂ",
+        "ਆਲੀਵਾਲ → ਮੁਦਕੀ → ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ → ਸਭਰਾਉਂ"
+      ],
+      "explanation": "ਮੁੱਖ ਕ੍ਰਮ ਮੁਦਕੀ, ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ, ਆਲੀਵਾਲ ਅਤੇ ਸਭਰਾਉਂ ਸੀ। ਇਹ ਲੜਾਈਆਂ ਦਸੰਬਰ 1845 ਤੋਂ ਫ਼ਰਵਰੀ 1846 ਵਿਚਕਾਰ ਹੋਈਆਂ।"
+    }
+  },
+  {
+    "id": 143,
+    "ql": 106,
+    "difficulty": "Hard",
+    "sources": [
+      "MTF-011"
+    ],
+    "aliases": [
+      "MTF-011"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Match each battle with its date.\n\nList I\nA. Mudki\nB. Ferozeshah\nC. Aliwal\nD. Sobraon\n\nList II\n1. 28 January 1846\n2. 18 December 1845\n3. 10 February 1846\n4. 21–22 December 1845",
+      "options": [
+        "A-3, B-1, C-4, D-2",
+        "A-3, B-4, C-1, D-2",
+        "A-2, B-4, C-1, D-3",
+        "A-2, B-1, C-4, D-3"
+      ],
+      "explanation": "The first two battles were only days apart in December 1845. Mudki came on 18 December and Ferozeshah on 21–22 December. Aliwal followed on 28 January 1846 and Sobraon on 10 February 1846."
+    },
+    "hi": {
+      "stem": "हर लड़ाई को उसकी तारीख से मिलाइए।\n\nसूची-1\nA. मुदकी\nB. फिरोजशाह\nC. आलीवाल\nD. सभराओं\n\nसूची-2\n1. 28 जनवरी 1846\n2. 18 दिसंबर 1845\n3. 10 फरवरी 1846\n4. 21–22 दिसंबर 1845",
+      "options": [
+        "A-3, B-1, C-4, D-2",
+        "A-3, B-4, C-1, D-2",
+        "A-2, B-4, C-1, D-3",
+        "A-2, B-1, C-4, D-3"
+      ],
+      "explanation": "पहली दो लड़ाइयाँ दिसंबर 1845 में कुछ दिनों के अंतर से हुईं। मुदकी की लड़ाई 18 दिसंबर और फिरोजशाह की 21–22 दिसंबर को हुई। इसके बाद अलीवाल की लड़ाई 28 जनवरी 1846 और सभराओं की 10 फरवरी 1846 को हुई।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਲੜਾਈ ਨੂੰ ਉਸ ਦੀ ਤਾਰੀਖ਼ ਨਾਲ ਮਿਲਾਓ।\n\nਸੂਚੀ-1\nA. ਮੁਦਕੀ\nB. ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ\nC. ਆਲੀਵਾਲ\nD. ਸਭਰਾਉਂ\n\nਸੂਚੀ-2\n1. 28 ਜਨਵਰੀ 1846\n2. 18 ਦਸੰਬਰ 1845\n3. 10 ਫ਼ਰਵਰੀ 1846\n4. 21–22 ਦਸੰਬਰ 1845",
+      "options": [
+        "A-3, B-1, C-4, D-2",
+        "A-3, B-4, C-1, D-2",
+        "A-2, B-4, C-1, D-3",
+        "A-2, B-1, C-4, D-3"
+      ],
+      "explanation": "ਪਹਿਲੀਆਂ ਦੋ ਲੜਾਈਆਂ ਦਸੰਬਰ 1845 ਵਿੱਚ ਕੁਝ ਦਿਨਾਂ ਦੇ ਫ਼ਰਕ ਨਾਲ ਹੋਈਆਂ। ਮੁਦਕੀ ਦੀ ਲੜਾਈ 18 ਦਸੰਬਰ ਅਤੇ ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ ਦੀ 21–22 ਦਸੰਬਰ ਨੂੰ ਹੋਈ। ਫਿਰ ਆਲੀਵਾਲ ਦੀ ਲੜਾਈ 28 ਜਨਵਰੀ 1846 ਅਤੇ ਸਭਰਾਉਂ ਦੀ 10 ਫ਼ਰਵਰੀ 1846 ਨੂੰ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 147,
+    "ql": 106,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-582"
+    ],
+    "aliases": [
+      "GAP-582"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who led the Sikh attack at Mudki in December 1845?",
+      "options": [
+        "Sham Singh Attariwala",
+        "Sher Singh Attariwala",
+        "Ranjodh Singh Majithia",
+        "Lal Singh"
+      ],
+      "explanation": "Lal Singh led the attack at Mudki. Ranjodh Singh Majithia later commanded the Sikh force at Aliwal."
+    },
+    "hi": {
+      "stem": "दिसंबर 1845 में मुदकी में सिखों के हमले का नेतृत्व किसने किया?",
+      "options": [
+        "शाम सिंह अटारीवाला",
+        "शेर सिंह अटारीवाला",
+        "रणजोध सिंह मजीठिया",
+        "लाल सिंह"
+      ],
+      "explanation": "मुदकी में लाल सिंह ने हमले का नेतृत्व किया। बाद में अलीवाल में रणजोध सिंह मजीठिया ने सिख सेना की कमान सँभाली।"
+    },
+    "pa": {
+      "stem": "ਦਸੰਬਰ 1845 ਵਿੱਚ ਮੁਦਕੀ ਵਿਖੇ ਸਿੱਖਾਂ ਦੇ ਹਮਲੇ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਸ਼ਾਮ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ",
+        "ਸ਼ੇਰ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ",
+        "ਰਣਜੋਧ ਸਿੰਘ ਮਜੀਠੀਆ",
+        "ਲਾਲ ਸਿੰਘ"
+      ],
+      "explanation": "ਮੁਦਕੀ ਵਿੱਚ ਲਾਲ ਸਿੰਘ ਨੇ ਹਮਲੇ ਦੀ ਅਗਵਾਈ ਕੀਤੀ। ਬਾਅਦ ਵਿੱਚ ਆਲੀਵਾਲ ਵਿਖੇ ਰਣਜੋਧ ਸਿੰਘ ਮਜੀਠੀਆ ਨੇ ਸਿੱਖ ਫ਼ੌਜ ਦੀ ਕਮਾਨ ਸੰਭਾਲੀ।"
+    }
+  },
+  {
+    "id": 148,
+    "ql": 106,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-583"
+    ],
+    "aliases": [
+      "GAP-583"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Where did Ranjodh Singh Majithia cross the Sutlej in January 1846 to threaten Ludhiana?",
+      "options": [
+        "Ropar",
+        "Phillaur",
+        "Harike",
+        "Hussainiwala"
+      ],
+      "explanation": "The crossing at Phillaur put British communications near Ludhiana at risk. Harry Smith was sent to the area."
+    },
+    "hi": {
+      "stem": "जनवरी 1846 में लुधियाना की ओर बढ़ने के लिए रणजोध सिंह मजीठिया ने सतलुज कहाँ पार किया?",
+      "options": [
+        "रोपड़",
+        "फिल्लौर",
+        "हरिके",
+        "हुसैनीवाला"
+      ],
+      "explanation": "फिल्लौर में सतलुज पार करने से लुधियाना के पास अंग्रेजों के संपर्क मार्ग खतरे में पड़ गए। हैरी स्मिथ को वहाँ भेजा गया।"
+    },
+    "pa": {
+      "stem": "ਜਨਵਰੀ 1846 ਵਿੱਚ ਲੁਧਿਆਣੇ ਵੱਲ ਵਧਣ ਲਈ ਰਣਜੋਧ ਸਿੰਘ ਮਜੀਠੀਆ ਨੇ ਸਤਲੁਜ ਕਿੱਥੇ ਪਾਰ ਕੀਤਾ?",
+      "options": [
+        "ਰੋਪੜ",
+        "ਫਿਲੌਰ",
+        "ਹਰੀਕੇ",
+        "ਹੁਸੈਨੀਵਾਲਾ"
+      ],
+      "explanation": "ਫਿਲੌਰ ਵਿਖੇ ਸਤਲੁਜ ਪਾਰ ਕਰਨ ਨਾਲ ਲੁਧਿਆਣੇ ਨੇੜੇ ਅੰਗਰੇਜ਼ਾਂ ਦੇ ਸੰਪਰਕ ਰਾਹ ਖ਼ਤਰੇ ਵਿੱਚ ਪੈ ਗਏ। ਹੈਰੀ ਸਮਿੱਥ ਨੂੰ ਉੱਥੇ ਭੇਜਿਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 149,
+    "ql": 106,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-584"
+    ],
+    "aliases": [
+      "GAP-584"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Where did Ranjodh Singh intercept Harry Smith before the Battle of Aliwal?",
+      "options": [
+        "Baddowal",
+        "Chillianwala",
+        "Sobraon",
+        "Mudki"
+      ],
+      "explanation": "The encounter at Baddowal on 21 January 1846 preceded Aliwal by one week."
+    },
+    "hi": {
+      "stem": "अलीवाल की लड़ाई से पहले रणजोध सिंह ने हैरी स्मिथ का रास्ता कहाँ रोका?",
+      "options": [
+        "बद्दोवाल",
+        "चिलियाँवाला",
+        "सभराओं",
+        "मुदकी"
+      ],
+      "explanation": "बद्दोवाल की मुठभेड़ 21 जनवरी 1846 को हुई। इसके एक सप्ताह बाद अलीवाल की लड़ाई हुई।"
+    },
+    "pa": {
+      "stem": "ਆਲੀਵਾਲ ਦੀ ਲੜਾਈ ਤੋਂ ਪਹਿਲਾਂ ਰਣਜੋਧ ਸਿੰਘ ਨੇ ਹੈਰੀ ਸਮਿੱਥ ਦਾ ਰਾਹ ਕਿੱਥੇ ਰੋਕਿਆ?",
+      "options": [
+        "ਬੱਦੋਵਾਲ",
+        "ਚਿੱਲਿਆਂਵਾਲਾ",
+        "ਸਭਰਾਉਂ",
+        "ਮੁਦਕੀ"
+      ],
+      "explanation": "ਬੱਦੋਵਾਲ ਦੀ ਝੜਪ 21 ਜਨਵਰੀ 1846 ਨੂੰ ਹੋਈ। ਇਕ ਹਫ਼ਤੇ ਬਾਅਦ ਆਲੀਵਾਲ ਦੀ ਲੜਾਈ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 150,
+    "ql": 106,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-585"
+    ],
+    "aliases": [
+      "GAP-585"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which battle of the First Anglo-Sikh War did Sardar Sham Singh Attariwala fall fighting?",
+      "options": [
+        "Aliwal",
+        "Ferozeshah",
+        "Sobraon",
+        "Mudki"
+      ],
+      "explanation": "Sham Singh Attariwala fought at Sobraon on 10 February 1846. Sikh accounts recall his white dress and white horse."
+    },
+    "hi": {
+      "stem": "पहले अंग्रेज-सिख युद्ध की किस लड़ाई में सरदार शाम सिंह अटारीवाला शहीद हुए?",
+      "options": [
+        "अलीवाल",
+        "फिरोजशाह",
+        "सभराओं",
+        "मुदकी"
+      ],
+      "explanation": "शाम सिंह अटारीवाला 10 फरवरी 1846 को सभराओं में लड़े। उनके सफेद कपड़ों और सफेद घोड़े का भी वर्णन मिलता है।"
+    },
+    "pa": {
+      "stem": "ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦੀ ਕਿਹੜੀ ਲੜਾਈ ਵਿੱਚ ਸਰਦਾਰ ਸ਼ਾਮ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ ਸ਼ਹੀਦ ਹੋਏ?",
+      "options": [
+        "ਆਲੀਵਾਲ",
+        "ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ",
+        "ਸਭਰਾਉਂ",
+        "ਮੁਦਕੀ"
+      ],
+      "explanation": "ਸ਼ਾਮ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ 10 ਫ਼ਰਵਰੀ 1846 ਨੂੰ ਸਭਰਾਉਂ ਵਿਖੇ ਲੜੇ। ਉਨ੍ਹਾਂ ਦੇ ਚਿੱਟੇ ਬਾਣੇ ਅਤੇ ਚਿੱਟੇ ਘੋੜੇ ਦਾ ਵੀ ਜ਼ਿਕਰ ਮਿਲਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 151,
+    "ql": 106,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-586"
+    ],
+    "aliases": [
+      "GAP-586"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Why was the loss of the bridge at Sobraon so serious for the Sikh army?",
+      "options": [
+        "It isolated the garrison at Multan",
+        "It prevented a crossing of the Jhelum",
+        "It blocked the road from Delhi to Agra",
+        "It cut off the main retreat across the Sutlej"
+      ],
+      "explanation": "The Sikh position depended on a bridge across the Sutlej. Its loss trapped many soldiers on the battlefield side."
+    },
+    "hi": {
+      "stem": "सभराओं में पुल टूटने से सिख सेना को इतना नुकसान क्यों हुआ?",
+      "options": [
+        "मुल्तान की छावनी का संपर्क टूट गया",
+        "झेलम पार करना असंभव हो गया",
+        "दिल्ली से आगरा का रास्ता बंद हो गया",
+        "सतलुज पार करके लौटने का मुख्य रास्ता कट गया"
+      ],
+      "explanation": "सिख सेना की वापसी सतलुज के पुल पर निर्भर थी। पुल टूटने से बहुत से सैनिक युद्ध के मैदान की ओर ही फँस गए।"
+    },
+    "pa": {
+      "stem": "ਸਭਰਾਉਂ ਵਿੱਚ ਪੁਲ ਟੁੱਟਣ ਨਾਲ ਸਿੱਖ ਫ਼ੌਜ ਨੂੰ ਇੰਨਾ ਨੁਕਸਾਨ ਕਿਉਂ ਹੋਇਆ?",
+      "options": [
+        "ਮੁਲਤਾਨ ਦੀ ਛਾਉਣੀ ਨਾਲ ਸੰਪਰਕ ਟੁੱਟ ਗਿਆ",
+        "ਜਿਹਲਮ ਪਾਰ ਕਰਨਾ ਅਸੰਭਵ ਹੋ ਗਿਆ",
+        "ਦਿੱਲੀ ਤੋਂ ਆਗਰੇ ਦਾ ਰਾਹ ਬੰਦ ਹੋ ਗਿਆ",
+        "ਸਤਲੁਜ ਪਾਰ ਕਰ ਕੇ ਮੁੜਨ ਦਾ ਮੁੱਖ ਰਾਹ ਕੱਟਿਆ ਗਿਆ"
+      ],
+      "explanation": "ਸਿੱਖ ਫ਼ੌਜ ਦੀ ਵਾਪਸੀ ਸਤਲੁਜ ਦੇ ਪੁਲ ਉੱਤੇ ਨਿਰਭਰ ਸੀ। ਪੁਲ ਟੁੱਟਣ ਨਾਲ ਕਈ ਸਿਪਾਹੀ ਜੰਗ ਦੇ ਮੈਦਾਨ ਵਾਲੇ ਪਾਸੇ ਹੀ ਫਸ ਗਏ।"
+    }
+  },
+  {
+    "id": 114,
+    "ql": 107,
+    "difficulty": "Easy",
+    "sources": [
+      "014"
+    ],
+    "aliases": [
+      "014"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "On what date was the Treaty of Lahore signed after the First Anglo-Sikh War?",
+      "options": [
+        "16 March 1846",
+        "9 March 1846",
+        "29 March 1849",
+        "10 February 1846"
+      ],
+      "explanation": "The Treaty of Lahore was signed on 9 March 1846. It formally concluded the First Anglo-Sikh War."
+    },
+    "hi": {
+      "stem": "लाहौर की संधि कब हस्ताक्षरित हुई?",
+      "options": [
+        "16 मार्च 1846",
+        "9 मार्च 1846",
+        "29 मार्च 1849",
+        "10 फरवरी 1846"
+      ],
+      "explanation": "लाहौर की संधि 9 मार्च 1846 को हस्ताक्षरित हुई। इससे पहला आंग्ल-सिख युद्ध औपचारिक रूप से समाप्त हुआ।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਦੀ ਸੰਧੀ ਉੱਤੇ ਦਸਤਖ਼ਤ ਕਦੋਂ ਹੋਏ ਸਨ?",
+      "options": [
+        "16 ਮਾਰਚ 1846",
+        "9 ਮਾਰਚ 1846",
+        "29 ਮਾਰਚ 1849",
+        "10 ਫ਼ਰਵਰੀ 1846"
+      ],
+      "explanation": "ਲਾਹੌਰ ਦੀ ਸੰਧੀ ਉੱਤੇ 9 ਮਾਰਚ 1846 ਨੂੰ ਦਸਤਖ਼ਤ ਹੋਏ ਸਨ। ਇਸ ਨਾਲ ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਰਸਮੀ ਤੌਰ ਉੱਤੇ ਖ਼ਤਮ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 117,
+    "ql": 107,
+    "difficulty": "Medium",
+    "sources": [
+      "017"
+    ],
+    "aliases": [
+      "017"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Under the Treaty of Amritsar of 1846, Gulab Singh was recognised as Maharaja of which territories?",
+      "options": [
+        "Patiala and Nabha",
+        "Peshawar and Hazara",
+        "Jammu and Kashmir",
+        "Lahore and Multan"
+      ],
+      "explanation": "The 1846 Treaty of Amritsar recognised Gulab Singh as Maharaja of Jammu and Kashmir. The agreement followed the Treaty of Lahore signed a week earlier."
+    },
+    "hi": {
+      "stem": "1846 की अमृतसर संधि में गुलाब सिंह को किस राज्य का महाराजा माना गया?",
+      "options": [
+        "पटियाला और नाभा",
+        "पेशावर और हजारा",
+        "जम्मू और कश्मीर",
+        "लाहौर और मुल्तान"
+      ],
+      "explanation": "1846 की अमृतसर संधि ने गुलाब सिंह को जम्मू और कश्मीर का महाराजा माना। यह लाहौर की संधि के एक सप्ताह बाद हुई।"
+    },
+    "pa": {
+      "stem": "1846 ਦੀ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ ਵਿੱਚ ਗੁਲਾਬ ਸਿੰਘ ਨੂੰ ਕਿਹੜੇ ਰਾਜ ਦਾ ਮਹਾਰਾਜਾ ਮੰਨਿਆ ਗਿਆ?",
+      "options": [
+        "ਪਟਿਆਲਾ ਅਤੇ ਨਾਭਾ",
+        "ਪਿਸ਼ਾਵਰ ਅਤੇ ਹਜ਼ਾਰਾ",
+        "ਜੰਮੂ ਅਤੇ ਕਸ਼ਮੀਰ",
+        "ਲਾਹੌਰ ਅਤੇ ਮੁਲਤਾਨ"
+      ],
+      "explanation": "1846 ਦੀ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ ਨੇ ਗੁਲਾਬ ਸਿੰਘ ਨੂੰ ਜੰਮੂ ਅਤੇ ਕਸ਼ਮੀਰ ਦਾ ਮਹਾਰਾਜਾ ਮੰਨਿਆ। ਇਹ ਲਾਹੌਰ ਦੀ ਸੰਧੀ ਤੋਂ ਇੱਕ ਹਫ਼ਤਾ ਬਾਅਦ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 145,
+    "ql": 107,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-035"
+    ],
+    "aliases": [
+      "GAP-035"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "How many Nanakshahi rupees was Gulab Singh to pay the British under the Treaty of Amritsar of 1846?",
+      "options": [
+        "100 lakh",
+        "75 lakh",
+        "50 lakh",
+        "25 lakh"
+      ],
+      "explanation": "Article 3 fixed the total at 75 lakh Nanakshahi rupees. Of this, 50 lakh was due on ratification and 25 lakh by 1 October 1846."
+    },
+    "hi": {
+      "stem": "1846 की अमृतसर संधि के अनुसार अंग्रेजों को गुलाब सिंह से कुल कितने नानकशाही रुपये मिलने थे?",
+      "options": [
+        "100 लाख",
+        "75 लाख",
+        "50 लाख",
+        "25 लाख"
+      ],
+      "explanation": "संधि के अनुच्छेद 3 के अनुसार कुल 75 लाख नानकशाही रुपये देने थे। इनमें से 50 लाख संधि की पुष्टि के समय और शेष 25 लाख 1 अक्तूबर 1846 तक देने थे।"
+    },
+    "pa": {
+      "stem": "1846 ਦੀ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ ਅਨੁਸਾਰ ਗੁਲਾਬ ਸਿੰਘ ਨੇ ਅੰਗਰੇਜ਼ਾਂ ਨੂੰ ਕੁੱਲ ਕਿੰਨੇ ਨਾਨਕਸ਼ਾਹੀ ਰੁਪਏ ਦੇਣੇ ਸਨ?",
+      "options": [
+        "100 ਲੱਖ",
+        "75 ਲੱਖ",
+        "50 ਲੱਖ",
+        "25 ਲੱਖ"
+      ],
+      "explanation": "ਸੰਧੀ ਦੀ ਧਾਰਾ 3 ਅਨੁਸਾਰ ਕੁੱਲ ਰਕਮ 75 ਲੱਖ ਨਾਨਕਸ਼ਾਹੀ ਰੁਪਏ ਸੀ। ਇਸ ਵਿੱਚੋਂ 50 ਲੱਖ ਸੰਧੀ ਦੀ ਪੁਸ਼ਟੀ ਵੇਲੇ ਅਤੇ ਬਾਕੀ 25 ਲੱਖ 1 ਅਕਤੂਬਰ 1846 ਤੱਕ ਦੇਣੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 152,
+    "ql": 107,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-587"
+    ],
+    "aliases": [
+      "GAP-587"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What total war indemnity did the British demand from the Lahore Darbar under the Treaty of Lahore of March 1846?",
+      "options": [
+        "₹1.5 crore",
+        "₹50 lakh",
+        "₹2 crore",
+        "₹75 lakh"
+      ],
+      "explanation": "The demand was ₹1.5 crore. The separate payment of ₹75 lakh by Gulab Singh belonged to the Treaty of Amritsar."
+    },
+    "hi": {
+      "stem": "मार्च 1846 की लाहौर संधि में अंग्रेजों ने लाहौर दरबार से युद्ध के हर्जाने के रूप में कुल कितनी राशि माँगी?",
+      "options": [
+        "₹1.5 करोड़",
+        "₹50 लाख",
+        "₹2 करोड़",
+        "₹75 लाख"
+      ],
+      "explanation": "कुल माँग ₹1.5 करोड़ थी। गुलाब सिंह से ₹75 लाख लेने की शर्त अलग से अमृतसर की संधि में थी।"
+    },
+    "pa": {
+      "stem": "ਮਾਰਚ 1846 ਦੀ ਲਾਹੌਰ ਸੰਧੀ ਵਿੱਚ ਅੰਗਰੇਜ਼ਾਂ ਨੇ ਲਾਹੌਰ ਦਰਬਾਰ ਤੋਂ ਜੰਗ ਦੇ ਹਰਜਾਨੇ ਵਜੋਂ ਕੁੱਲ ਕਿੰਨੀ ਰਕਮ ਮੰਗੀ?",
+      "options": [
+        "₹1.5 ਕਰੋੜ",
+        "₹50 ਲੱਖ",
+        "₹2 ਕਰੋੜ",
+        "₹75 ਲੱਖ"
+      ],
+      "explanation": "ਕੁੱਲ ਮੰਗ ₹1.5 ਕਰੋੜ ਸੀ। ਗੁਲਾਬ ਸਿੰਘ ਤੋਂ ₹75 ਲੱਖ ਲੈਣ ਦੀ ਸ਼ਰਤ ਵੱਖਰੀ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ ਵਿੱਚ ਸੀ।"
+    }
+  },
+  {
+    "id": 165,
+    "ql": 107,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1268"
+    ],
+    "aliases": [
+      "GAP-1268"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Under Article V of the Treaty of Lahore of March 1846, how much was the Lahore Darbar to pay in cash by the time the treaty was ratified?",
+      "options": [
+        "₹25 lakh",
+        "₹75 lakh",
+        "₹100 lakh",
+        "₹50 lakh"
+      ],
+      "explanation": "The hill territories accounted for ₹1 crore of the ₹1.5 crore indemnity. The remaining ₹50 lakh was payable in cash."
+    },
+    "hi": {
+      "stem": "मार्च 1846 की लाहौर संधि के अनुच्छेद पाँच के अनुसार संधि की पुष्टि होने तक लाहौर दरबार को कितनी रकम नकद देनी थी?",
+      "options": [
+        "₹25 लाख",
+        "₹75 लाख",
+        "₹100 लाख",
+        "₹50 लाख"
+      ],
+      "explanation": "₹1.5 करोड़ के युद्ध हर्जाने में से ₹1 करोड़ के बदले पहाड़ी इलाके दिए गए। बाकी ₹50 लाख नकद देने थे।"
+    },
+    "pa": {
+      "stem": "ਮਾਰਚ 1846 ਦੀ ਲਾਹੌਰ ਸੰਧੀ ਦੀ ਪੰਜਵੀਂ ਧਾਰਾ ਅਨੁਸਾਰ ਸੰਧੀ ਦੀ ਪੁਸ਼ਟੀ ਹੋਣ ਤੱਕ ਲਾਹੌਰ ਦਰਬਾਰ ਨੇ ਕਿੰਨੀ ਰਕਮ ਨਕਦ ਦੇਣੀ ਸੀ?",
+      "options": [
+        "₹25 ਲੱਖ",
+        "₹75 ਲੱਖ",
+        "₹100 ਲੱਖ",
+        "₹50 ਲੱਖ"
+      ],
+      "explanation": "ਜੰਗ ਦੇ ₹1.5 ਕਰੋੜ ਦੇ ਹਰਜਾਨੇ ਵਿੱਚੋਂ ₹1 ਕਰੋੜ ਬਦਲੇ ਪਹਾੜੀ ਇਲਾਕੇ ਦਿੱਤੇ ਗਏ। ਬਾਕੀ ₹50 ਲੱਖ ਨਕਦ ਦੇਣੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 119,
+    "ql": 108,
+    "difficulty": "Easy",
+    "sources": [
+      "019"
+    ],
+    "aliases": [
+      "019"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which year was the Agreement of Bhairowal concluded?",
+      "options": [
+        "1846",
+        "1848",
+        "1845",
+        "1849"
+      ],
+      "explanation": "The Agreement of Bhairowal was concluded in December 1846. It came after the Treaty of Lahore and the Treaty of Amritsar earlier that year."
+    },
+    "hi": {
+      "stem": "भैरोंवाल समझौता किस वर्ष हुआ?",
+      "options": [
+        "1846",
+        "1848",
+        "1845",
+        "1849"
+      ],
+      "explanation": "भैरोंवाल समझौता दिसंबर 1846 में हुआ। यह उसी वर्ष की लाहौर और अमृतसर संधियों के बाद हुआ।"
+    },
+    "pa": {
+      "stem": "ਭੈਰੋਵਾਲ ਸਮਝੌਤਾ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ?",
+      "options": [
+        "1846",
+        "1848",
+        "1845",
+        "1849"
+      ],
+      "explanation": "ਭੈਰੋਵਾਲ ਸਮਝੌਤਾ ਦਸੰਬਰ 1846 ਵਿੱਚ ਹੋਇਆ। ਇਹ ਉਸੇ ਸਾਲ ਦੀਆਂ ਲਾਹੌਰ ਅਤੇ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀਆਂ ਤੋਂ ਬਾਅਦ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 122,
+    "ql": 108,
+    "difficulty": "Medium",
+    "sources": [
+      "022"
+    ],
+    "aliases": [
+      "022"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who became the first British Resident at Lahore after the First Anglo-Sikh War?",
+      "options": [
+        "Charles Metcalfe",
+        "Henry Lawrence",
+        "Harry Smith",
+        "Hugh Gough"
+      ],
+      "explanation": "Henry Lawrence became the British Resident at Lahore after the First Anglo-Sikh War. The Resident's influence increased further under the Bhairowal arrangement."
+    },
+    "hi": {
+      "stem": "पहले आंग्ल-सिख युद्ध के बाद लाहौर का पहला ब्रिटिश रेजिडेंट कौन बना?",
+      "options": [
+        "चार्ल्स मेटकाफ",
+        "हेनरी लॉरेंस",
+        "हैरी स्मिथ",
+        "ह्यू गफ"
+      ],
+      "explanation": "पहले आंग्ल-सिख युद्ध के बाद हेनरी लॉरेंस लाहौर का ब्रिटिश रेजिडेंट बना। भैरोंवाल व्यवस्था में रेजिडेंट का प्रभाव और बढ़ गया।"
+    },
+    "pa": {
+      "stem": "ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਤੋਂ ਬਾਅਦ ਲਾਹੌਰ ਦਾ ਪਹਿਲਾ ਬਰਤਾਨਵੀ ਰੈਜ਼ੀਡੈਂਟ ਕੌਣ ਬਣਿਆ?",
+      "options": [
+        "ਚਾਰਲਜ਼ ਮੈਟਕਾਫ਼",
+        "ਹੈਨਰੀ ਲਾਰੈਂਸ",
+        "ਹੈਰੀ ਸਮਿੱਥ",
+        "ਹਿਊ ਗਫ"
+      ],
+      "explanation": "ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਤੋਂ ਬਾਅਦ ਹੈਨਰੀ ਲਾਰੈਂਸ ਲਾਹੌਰ ਦਾ ਬਰਤਾਨਵੀ ਰੈਜ਼ੀਡੈਂਟ ਬਣਿਆ। ਭੈਰੋਵਾਲ ਦੀ ਵਿਵਸਥਾ ਵਿੱਚ ਰੈਜ਼ੀਡੈਂਟ ਦਾ ਅਸਰ ਹੋਰ ਵਧ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 124,
+    "ql": 108,
+    "difficulty": "Hard",
+    "sources": [
+      "024"
+    ],
+    "aliases": [
+      "024"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which is the correct order of these 1846 events?",
+      "options": [
+        "Treaty of Amritsar → Sobraon → Treaty of Lahore → Bhairowal",
+        "Bhairowal → Sobraon → Treaty of Amritsar → Treaty of Lahore",
+        "Sobraon → Treaty of Lahore → Treaty of Amritsar → Bhairowal",
+        "Treaty of Lahore → Sobraon → Bhairowal → Treaty of Amritsar"
+      ],
+      "explanation": "Sobraon was fought in February 1846, followed by the Treaty of Lahore on 9 March and the Treaty of Amritsar on 16 March. The Bhairowal agreement came later in December 1846."
+    },
+    "hi": {
+      "stem": "1846 की इन घटनाओं का सही क्रम कौन-सा है?",
+      "options": [
+        "अमृतसर की संधि → सभराओं → लाहौर की संधि → भैरोंवाल",
+        "भैरोंवाल → सभराओं → अमृतसर की संधि → लाहौर की संधि",
+        "सभराओं → लाहौर की संधि → अमृतसर की संधि → भैरोंवाल",
+        "लाहौर की संधि → सभराओं → भैरोंवाल → अमृतसर की संधि"
+      ],
+      "explanation": "सभराओं फरवरी 1846 में हुआ, लाहौर की संधि 9 मार्च को और अमृतसर की संधि 16 मार्च को हुई। भैरोंवाल समझौता बाद में दिसंबर 1846 में हुआ।"
+    },
+    "pa": {
+      "stem": "1846 ਦੀਆਂ ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ → ਸਭਰਾਉਂ → ਲਾਹੌਰ ਦੀ ਸੰਧੀ → ਭੈਰੋਵਾਲ",
+        "ਭੈਰੋਵਾਲ → ਸਭਰਾਉਂ → ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ → ਲਾਹੌਰ ਦੀ ਸੰਧੀ",
+        "ਸਭਰਾਉਂ → ਲਾਹੌਰ ਦੀ ਸੰਧੀ → ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ → ਭੈਰੋਵਾਲ",
+        "ਲਾਹੌਰ ਦੀ ਸੰਧੀ → ਸਭਰਾਉਂ → ਭੈਰੋਵਾਲ → ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ"
+      ],
+      "explanation": "ਸਭਰਾਉਂ ਫ਼ਰਵਰੀ 1846 ਵਿੱਚ ਹੋਇਆ, ਲਾਹੌਰ ਦੀ ਸੰਧੀ 9 ਮਾਰਚ ਨੂੰ ਅਤੇ ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ 16 ਮਾਰਚ ਨੂੰ ਹੋਈ। ਭੈਰੋਵਾਲ ਸਮਝੌਤਾ ਬਾਅਦ ਵਿੱਚ ਦਸੰਬਰ 1846 ਵਿੱਚ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 153,
+    "ql": 108,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-588"
+    ],
+    "aliases": [
+      "GAP-588"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Why was Raja Lal Singh tried after the Treaty of Amritsar of 1846?",
+      "options": [
+        "He surrendered Multan without orders",
+        "He occupied the Jalandhar Doab",
+        "He secretly opposed the transfer of Kashmir",
+        "He refused to recognise Duleep Singh"
+      ],
+      "explanation": "Letters showed that Lal Singh had instructed Imamuddin to resist Gulab Singh’s takeover of Kashmir."
+    },
+    "hi": {
+      "stem": "1846 की अमृतसर संधि के बाद राजा लाल सिंह पर मुकदमा क्यों चला?",
+      "options": [
+        "उन्होंने बिना आदेश मुल्तान सौंप दिया",
+        "उन्होंने जालंधर दोआब पर कब्जा कर लिया",
+        "उन्होंने कश्मीर के हस्तांतरण का गुप्त विरोध किया",
+        "उन्होंने दलीप सिंह को मान्यता नहीं दी"
+      ],
+      "explanation": "पत्रों से पता चला कि लाल सिंह ने इमामुद्दीन को कश्मीर पर गुलाब सिंह का अधिकार रोकने के लिए कहा था।"
+    },
+    "pa": {
+      "stem": "1846 ਦੀ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ ਮਗਰੋਂ ਰਾਜਾ ਲਾਲ ਸਿੰਘ ਉੱਤੇ ਮੁਕੱਦਮਾ ਕਿਉਂ ਚੱਲਿਆ?",
+      "options": [
+        "ਉਨ੍ਹਾਂ ਨੇ ਬਿਨਾਂ ਹੁਕਮ ਮੁਲਤਾਨ ਸੌਂਪ ਦਿੱਤਾ",
+        "ਉਨ੍ਹਾਂ ਨੇ ਜਲੰਧਰ ਦੁਆਬ ਉੱਤੇ ਕਬਜ਼ਾ ਕਰ ਲਿਆ",
+        "ਉਨ੍ਹਾਂ ਨੇ ਕਸ਼ਮੀਰ ਸੌਂਪਣ ਦਾ ਗੁਪਤ ਵਿਰੋਧ ਕੀਤਾ",
+        "ਉਨ੍ਹਾਂ ਨੇ ਦਲੀਪ ਸਿੰਘ ਨੂੰ ਮਾਨਤਾ ਨਾ ਦਿੱਤੀ"
+      ],
+      "explanation": "ਚਿੱਠੀਆਂ ਤੋਂ ਪਤਾ ਲੱਗਾ ਕਿ ਲਾਲ ਸਿੰਘ ਨੇ ਇਮਾਮੁੱਦੀਨ ਨੂੰ ਕਸ਼ਮੀਰ ਉੱਤੇ ਗੁਲਾਬ ਸਿੰਘ ਦਾ ਕਬਜ਼ਾ ਰੋਕਣ ਲਈ ਕਿਹਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 154,
+    "ql": 108,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-589"
+    ],
+    "aliases": [
+      "GAP-589"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "How many members were on the Council of Regency set up under the Treaty of Bhairowal?",
+      "options": [
+        "5",
+        "8",
+        "7",
+        "10"
+      ],
+      "explanation": "The eight members were to assist the British Resident in administering Lahore during Duleep Singh’s minority."
+    },
+    "hi": {
+      "stem": "भैरोंवाल की संधि के तहत बनी शासन परिषद में कितने सदस्य थे?",
+      "options": [
+        "5",
+        "8",
+        "7",
+        "10"
+      ],
+      "explanation": "दलीप सिंह के नाबालिग होने के कारण आठ सदस्यों की परिषद को लाहौर के शासन में ब्रिटिश रेजिडेंट की सहायता करनी थी।"
+    },
+    "pa": {
+      "stem": "ਭੈਰੋਵਾਲ ਦੀ ਸੰਧੀ ਤਹਿਤ ਬਣੀ ਰਾਜ ਪ੍ਰਬੰਧਕ ਕੌਂਸਲ ਵਿੱਚ ਕਿੰਨੇ ਮੈਂਬਰ ਸਨ?",
+      "options": [
+        "5",
+        "8",
+        "7",
+        "10"
+      ],
+      "explanation": "ਦਲੀਪ ਸਿੰਘ ਦੇ ਨਾਬਾਲਗ ਹੋਣ ਕਰਕੇ ਅੱਠ ਮੈਂਬਰਾਂ ਦੀ ਕੌਂਸਲ ਨੇ ਲਾਹੌਰ ਦੇ ਰਾਜ ਪ੍ਰਬੰਧ ਵਿੱਚ ਅੰਗਰੇਜ਼ ਰੈਜ਼ੀਡੈਂਟ ਦੀ ਮਦਦ ਕਰਨੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 155,
+    "ql": 108,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-590"
+    ],
+    "aliases": [
+      "GAP-590"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "How much was the Lahore state required to pay each year for British troops under the Treaty of Bhairowal?",
+      "options": [
+        "₹50 lakh",
+        "₹25 lakh",
+        "₹12 lakh",
+        "₹22 lakh"
+      ],
+      "explanation": "The annual military charge of ₹22 lakh was separate from the indemnity imposed in March 1846."
+    },
+    "hi": {
+      "stem": "भैरोंवाल की संधि के अनुसार लाहौर राज्य को ब्रिटिश सेना के खर्च के लिए हर साल कितनी राशि देनी थी?",
+      "options": [
+        "₹50 लाख",
+        "₹25 लाख",
+        "₹12 लाख",
+        "₹22 लाख"
+      ],
+      "explanation": "सेना का ₹22 लाख का सालाना खर्च मार्च 1846 में तय किए गए युद्ध के हर्जाने से अलग था।"
+    },
+    "pa": {
+      "stem": "ਭੈਰੋਵਾਲ ਦੀ ਸੰਧੀ ਅਨੁਸਾਰ ਲਾਹੌਰ ਰਾਜ ਨੇ ਅੰਗਰੇਜ਼ ਫ਼ੌਜ ਦੇ ਖ਼ਰਚੇ ਲਈ ਹਰ ਸਾਲ ਕਿੰਨੀ ਰਕਮ ਦੇਣੀ ਸੀ?",
+      "options": [
+        "₹50 ਲੱਖ",
+        "₹25 ਲੱਖ",
+        "₹12 ਲੱਖ",
+        "₹22 ਲੱਖ"
+      ],
+      "explanation": "ਫ਼ੌਜ ਦਾ ₹22 ਲੱਖ ਦਾ ਸਾਲਾਨਾ ਖ਼ਰਚਾ ਮਾਰਚ 1846 ਵਿੱਚ ਤੈਅ ਹੋਏ ਜੰਗ ਦੇ ਹਰਜਾਨੇ ਤੋਂ ਵੱਖਰਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 166,
+    "ql": 108,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1281"
+    ],
+    "aliases": [
+      "GAP-1281"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Under the Treaty of Bhairowal, who could direct every department of the Lahore government during Duleep Singh’s minority?",
+      "options": [
+        "The British Resident",
+        "The commander of the Khalsa army",
+        "The ruler of Jammu",
+        "The Maharani acting alone"
+      ],
+      "explanation": "A council helped administer Lahore, but the treaty gave the British Resident control over all departments."
+    },
+    "hi": {
+      "stem": "भैरोंवाल की संधि के अनुसार दलीप सिंह के नाबालिग रहते लाहौर सरकार के सभी विभागों को निर्देश देने का अधिकार किसे था?",
+      "options": [
+        "ब्रिटिश रेजिडेंट को",
+        "खालसा सेना के सेनापति को",
+        "जम्मू के शासक को",
+        "अकेले महारानी को"
+      ],
+      "explanation": "लाहौर का शासन चलाने में एक परिषद मदद करती थी। संधि ने सभी विभागों का नियंत्रण ब्रिटिश रेजिडेंट को दिया।"
+    },
+    "pa": {
+      "stem": "ਭੈਰੋਵਾਲ ਦੀ ਸੰਧੀ ਅਨੁਸਾਰ ਦਲੀਪ ਸਿੰਘ ਦੇ ਨਾਬਾਲਗ ਹੋਣ ਵੇਲੇ ਲਾਹੌਰ ਸਰਕਾਰ ਦੇ ਸਾਰੇ ਮਹਿਕਮਿਆਂ ਨੂੰ ਹੁਕਮ ਦੇਣ ਦਾ ਅਧਿਕਾਰ ਕਿਸ ਕੋਲ ਸੀ?",
+      "options": [
+        "ਅੰਗਰੇਜ਼ ਰੈਜ਼ੀਡੈਂਟ ਕੋਲ",
+        "ਖ਼ਾਲਸਾ ਫ਼ੌਜ ਦੇ ਸੈਨਾਪਤੀ ਕੋਲ",
+        "ਜੰਮੂ ਦੇ ਰਾਜੇ ਕੋਲ",
+        "ਇਕੱਲੀ ਮਹਾਰਾਣੀ ਕੋਲ"
+      ],
+      "explanation": "ਲਾਹੌਰ ਦਾ ਰਾਜ ਚਲਾਉਣ ਵਿੱਚ ਇੱਕ ਕੌਂਸਲ ਮਦਦ ਕਰਦੀ ਸੀ। ਸੰਧੀ ਨੇ ਸਾਰੇ ਮਹਿਕਮਿਆਂ ਦਾ ਕੰਟਰੋਲ ਅੰਗਰੇਜ਼ ਰੈਜ਼ੀਡੈਂਟ ਨੂੰ ਦਿੱਤਾ।"
+    }
+  },
+  {
+    "id": 125,
+    "ql": 109,
+    "difficulty": "Easy",
+    "sources": [
+      "025"
+    ],
+    "aliases": [
+      "025"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "During which period was the Second Anglo-Sikh War fought?",
+      "options": [
+        "1839–40",
+        "1857–58",
+        "1845–46",
+        "1848–49"
+      ],
+      "explanation": "The Second Anglo-Sikh War was fought in 1848–49. It ended with the annexation of Punjab in March 1849."
+    },
+    "hi": {
+      "stem": "दूसरा आंग्ल-सिख युद्ध किस अवधि में लड़ा गया?",
+      "options": [
+        "1839–40",
+        "1857–58",
+        "1845–46",
+        "1848–49"
+      ],
+      "explanation": "दूसरा आंग्ल-सिख युद्ध 1848–49 में लड़ा गया। मार्च 1849 में पंजाब के विलय के साथ यह समाप्त हुआ।"
+    },
+    "pa": {
+      "stem": "ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਕਿਹੜੇ ਸਮੇਂ ਦੌਰਾਨ ਲੜੀ ਗਈ?",
+      "options": [
+        "1839–40",
+        "1857–58",
+        "1845–46",
+        "1848–49"
+      ],
+      "explanation": "ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ 1848–49 ਵਿੱਚ ਲੜੀ ਗਈ। ਮਾਰਚ 1849 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਬਜ਼ੇ ਨਾਲ ਇਹ ਖ਼ਤਮ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 126,
+    "ql": 109,
+    "difficulty": "Easy",
+    "sources": [
+      "026"
+    ],
+    "aliases": [
+      "026"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Where did the revolt that led to the Second Anglo-Sikh War begin?",
+      "options": [
+        "Multan",
+        "Patiala",
+        "Lahore",
+        "Amritsar"
+      ],
+      "explanation": "The wider conflict grew from the revolt at Multan in 1848. Diwan Mulraj was the central figure in that uprising."
+    },
+    "hi": {
+      "stem": "दूसरे आंग्ल-सिख युद्ध में बदलने वाला विद्रोह कहाँ शुरू हुआ?",
+      "options": [
+        "मुल्तान",
+        "पटियाला",
+        "लाहौर",
+        "अमृतसर"
+      ],
+      "explanation": "1848 में मुल्तान का विद्रोह बड़े संघर्ष में बदल गया। दीवान मूलराज इस विद्रोह का प्रमुख व्यक्ति था।"
+    },
+    "pa": {
+      "stem": "ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦਾ ਰੂਪ ਲੈਣ ਵਾਲੀ ਬਗ਼ਾਵਤ ਕਿੱਥੋਂ ਸ਼ੁਰੂ ਹੋਈ?",
+      "options": [
+        "ਮੁਲਤਾਨ",
+        "ਪਟਿਆਲਾ",
+        "ਲਾਹੌਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "1848 ਵਿੱਚ ਮੁਲਤਾਨ ਦੀ ਬਗ਼ਾਵਤ ਵੱਡੇ ਟਕਰਾਅ ਵਿੱਚ ਬਦਲ ਗਈ। ਦੀਵਾਨ ਮੂਲ ਰਾਜ ਇਸ ਬਗ਼ਾਵਤ ਦਾ ਮੁੱਖ ਵਿਅਕਤੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 127,
+    "ql": 109,
+    "difficulty": "Easy",
+    "sources": [
+      "027"
+    ],
+    "aliases": [
+      "027"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who led the 1848 revolt at Multan?",
+      "options": [
+        "Ranjodh Singh Majithia",
+        "Diwan Mulraj",
+        "Gulab Singh",
+        "Fakir Aziz-ud-Din"
+      ],
+      "explanation": "Diwan Mulraj led the revolt at Multan in 1848. The unrest there became the starting point of the Second Anglo-Sikh War."
+    },
+    "hi": {
+      "stem": "1848 में मुल्तान के विद्रोह का नेतृत्व किसने किया?",
+      "options": [
+        "रणजोध सिंह मजीठिया",
+        "दीवान मूलराज",
+        "गुलाब सिंह",
+        "फकीर अजीजुद्दीन"
+      ],
+      "explanation": "दीवान मूलराज ने 1848 में मुल्तान के विद्रोह का नेतृत्व किया। वहीं की अशांति दूसरे आंग्ल-सिख युद्ध का शुरुआती बिंदु बनी।"
+    },
+    "pa": {
+      "stem": "1848 ਵਿੱਚ ਮੁਲਤਾਨ ਦੀ ਬਗ਼ਾਵਤ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਰਣਜੋਧ ਸਿੰਘ ਮਜੀਠੀਆ",
+        "ਦੀਵਾਨ ਮੂਲ ਰਾਜ",
+        "ਗੁਲਾਬ ਸਿੰਘ",
+        "ਫ਼ਕੀਰ ਅਜ਼ੀਜ਼ਉੱਦੀਨ"
+      ],
+      "explanation": "ਦੀਵਾਨ ਮੂਲ ਰਾਜ ਨੇ 1848 ਵਿੱਚ ਮੁਲਤਾਨ ਦੀ ਬਗ਼ਾਵਤ ਦੀ ਅਗਵਾਈ ਕੀਤੀ। ਉੱਥੇ ਦੀ ਅਸ਼ਾਂਤੀ ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦੀ ਸ਼ੁਰੂਆਤ ਬਣੀ।"
+    }
+  },
+  {
+    "id": 128,
+    "ql": 109,
+    "difficulty": "Medium",
+    "sources": [
+      "028"
+    ],
+    "aliases": [
+      "028"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Sikh commander later joined the rebellion during the Second Anglo-Sikh War?",
+      "options": [
+        "Misr Diwan Chand",
+        "Jassa Singh Ahluwalia",
+        "Sher Singh Attariwala",
+        "Hari Singh Nalwa"
+      ],
+      "explanation": "Sher Singh Attariwala later joined the rebellion during the Second Anglo-Sikh War. He became one of the principal Sikh commanders in the 1848–49 campaign."
+    },
+    "hi": {
+      "stem": "दूसरे आंग्ल-सिख युद्ध में बाद में विद्रोह से जुड़ने वाला सिख सेनापति कौन था?",
+      "options": [
+        "मिसर दीवान चंद",
+        "जस्सा सिंह आहलूवालिया",
+        "शेर सिंह अटारीवाला",
+        "हरि सिंह नलवा"
+      ],
+      "explanation": "शेर सिंह अटारीवाला बाद में दूसरे आंग्ल-सिख युद्ध के विद्रोह से जुड़ गया। वह 1848–49 अभियान के प्रमुख सिख सेनापतियों में था।"
+    },
+    "pa": {
+      "stem": "ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਵਿੱਚ ਬਾਅਦ ਵਿੱਚ ਬਗ਼ਾਵਤ ਨਾਲ ਜੁੜਿਆ ਸਿੱਖ ਸੈਨਾਪਤੀ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ",
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+        "ਸ਼ੇਰ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ",
+        "ਹਰੀ ਸਿੰਘ ਨਲਵਾ"
+      ],
+      "explanation": "ਸ਼ੇਰ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ ਬਾਅਦ ਵਿੱਚ ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦੀ ਬਗ਼ਾਵਤ ਨਾਲ ਜੁੜ ਗਿਆ। ਉਹ 1848–49 ਦੀ ਮੁਹਿੰਮ ਦੇ ਮੁੱਖ ਸਿੱਖ ਸੈਨਾਪਤੀਆਂ ਵਿੱਚੋਂ ਸੀ।"
+    }
+  },
+  {
+    "id": 129,
+    "ql": 109,
+    "difficulty": "Medium",
+    "sources": [
+      "029"
+    ],
+    "aliases": [
+      "029"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "When was the Battle of Ramnagar fought during the Second Anglo-Sikh War?",
+      "options": [
+        "March 1849",
+        "December 1845",
+        "January 1846",
+        "November 1848"
+      ],
+      "explanation": "Ramnagar was fought on 22 November 1848. It came before Chillianwala and Gujrat in the Second Anglo-Sikh War."
+    },
+    "hi": {
+      "stem": "दूसरे आंग्ल-सिख युद्ध की शुरुआती प्रमुख कार्रवाई रामनगर का युद्ध कब हुआ?",
+      "options": [
+        "मार्च 1849",
+        "दिसंबर 1845",
+        "जनवरी 1846",
+        "नवंबर 1848"
+      ],
+      "explanation": "रामनगर का युद्ध 22 नवंबर 1848 को हुआ। इसके बाद चिल्लियाँवाला और गुजरात के युद्ध हुए।"
+    },
+    "pa": {
+      "stem": "ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦੀ ਸ਼ੁਰੂਆਤੀ ਵੱਡੀ ਕਾਰਵਾਈ ਰਾਮਨਗਰ ਦੀ ਲੜਾਈ ਕਦੋਂ ਹੋਈ?",
+      "options": [
+        "ਮਾਰਚ 1849",
+        "ਦਸੰਬਰ 1845",
+        "ਜਨਵਰੀ 1846",
+        "ਨਵੰਬਰ 1848"
+      ],
+      "explanation": "ਰਾਮਨਗਰ ਦੀ ਲੜਾਈ 22 ਨਵੰਬਰ 1848 ਨੂੰ ਹੋਈ। ਇਸ ਤੋਂ ਬਾਅਦ ਚਿੱਲਿਆਂਵਾਲਾ ਅਤੇ ਗੁਜਰਾਤ ਦੀਆਂ ਲੜਾਈਆਂ ਹੋਈਆਂ।"
+    }
+  },
+  {
+    "id": 156,
+    "ql": 109,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-591"
+    ],
+    "aliases": [
+      "GAP-591"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which two British officers were killed at Multan in April 1848?",
+      "options": [
+        "Vans Agnew and William Anderson",
+        "Henry Lawrence and James Abbott",
+        "Hugh Gough and Walter Gilbert",
+        "Herbert Edwardes and John Nicholson"
+      ],
+      "explanation": "Agnew and Anderson had gone to oversee the transfer of authority from Diwan Mulraj at Multan."
+    },
+    "hi": {
+      "stem": "अप्रैल 1848 में मुल्तान में किन दो ब्रिटिश अधिकारियों की हत्या हुई?",
+      "options": [
+        "वैंस एग्न्यू और विलियम एंडरसन",
+        "हेनरी लॉरेंस और जेम्स एबट",
+        "ह्यू गफ और वॉल्टर गिल्बर्ट",
+        "हर्बर्ट एडवर्ड्स और जॉन निकलसन"
+      ],
+      "explanation": "एग्न्यू और एंडरसन मुल्तान में दीवान मूलराज से प्रभार लेने की प्रक्रिया की देखरेख के लिए गए थे।"
+    },
+    "pa": {
+      "stem": "ਅਪਰੈਲ 1848 ਵਿੱਚ ਮੁਲਤਾਨ ਵਿਖੇ ਕਿਹੜੇ ਦੋ ਅੰਗਰੇਜ਼ ਅਫ਼ਸਰਾਂ ਦਾ ਕਤਲ ਹੋਇਆ?",
+      "options": [
+        "ਵੈਨਜ਼ ਐਗਨਿਊ ਅਤੇ ਵਿਲੀਅਮ ਐਂਡਰਸਨ",
+        "ਹੈਨਰੀ ਲਾਰੈਂਸ ਅਤੇ ਜੇਮਜ਼ ਐਬਟ",
+        "ਹਿਊ ਗਫ਼ ਅਤੇ ਵਾਲਟਰ ਗਿਲਬਰਟ",
+        "ਹਰਬਰਟ ਐਡਵਰਡਜ਼ ਅਤੇ ਜੌਨ ਨਿਕਲਸਨ"
+      ],
+      "explanation": "ਐਗਨਿਊ ਅਤੇ ਐਂਡਰਸਨ ਮੁਲਤਾਨ ਵਿੱਚ ਦੀਵਾਨ ਮੂਲ ਰਾਜ ਤੋਂ ਚਾਰਜ ਲੈਣ ਦੀ ਕਾਰਵਾਈ ਦੀ ਨਿਗਰਾਨੀ ਲਈ ਗਏ ਸਨ।"
+    }
+  },
+  {
+    "id": 157,
+    "ql": 109,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-592"
+    ],
+    "aliases": [
+      "GAP-592"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who was appointed to take charge of Multan after Diwan Mulraj resigned in 1848?",
+      "options": [
+        "Tej Singh",
+        "Kahan Singh",
+        "Chattar Singh",
+        "Sher Singh"
+      ],
+      "explanation": "Kahan Singh went to Multan with Vans Agnew and William Anderson to take over the administration."
+    },
+    "hi": {
+      "stem": "1848 में दीवान मूलराज के इस्तीफे के बाद मुल्तान का प्रभार किसे सौंपने का निर्णय हुआ?",
+      "options": [
+        "तेज सिंह",
+        "काहन सिंह",
+        "चतर सिंह",
+        "शेर सिंह"
+      ],
+      "explanation": "काहन सिंह प्रभार लेने के लिए वैंस एग्न्यू और विलियम एंडरसन के साथ मुल्तान गए थे।"
+    },
+    "pa": {
+      "stem": "1848 ਵਿੱਚ ਦੀਵਾਨ ਮੂਲ ਰਾਜ ਦੇ ਅਸਤੀਫ਼ੇ ਮਗਰੋਂ ਮੁਲਤਾਨ ਦਾ ਪ੍ਰਬੰਧ ਕਿਸ ਨੂੰ ਸੌਂਪਣ ਦਾ ਫ਼ੈਸਲਾ ਹੋਇਆ?",
+      "options": [
+        "ਤੇਜ ਸਿੰਘ",
+        "ਕਾਹਨ ਸਿੰਘ",
+        "ਚਤਰ ਸਿੰਘ",
+        "ਸ਼ੇਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਕਾਹਨ ਸਿੰਘ ਚਾਰਜ ਲੈਣ ਲਈ ਵੈਨਜ਼ ਐਗਨਿਊ ਅਤੇ ਵਿਲੀਅਮ ਐਂਡਰਸਨ ਨਾਲ ਮੁਲਤਾਨ ਗਏ ਸਨ।"
+    }
+  },
+  {
+    "id": 158,
+    "ql": 109,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-593"
+    ],
+    "aliases": [
+      "GAP-593"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which province was Chattar Singh Attariwala governing when he clashed with James Abbott in 1848?",
+      "options": [
+        "Peshawar",
+        "Kashmir",
+        "Hazara",
+        "Multan"
+      ],
+      "explanation": "Abbott was the British Resident’s assistant in Hazara. His dispute with Chattar Singh widened the conflict."
+    },
+    "hi": {
+      "stem": "1848 में जेम्स एबट से विवाद के समय चतर सिंह अटारीवाला किस प्रांत के गवर्नर थे?",
+      "options": [
+        "पेशावर",
+        "कश्मीर",
+        "हजारा",
+        "मुल्तान"
+      ],
+      "explanation": "एबट हजारा में ब्रिटिश रेजिडेंट के सहायक थे। चतर सिंह से उनके विवाद के कारण संघर्ष और फैल गया।"
+    },
+    "pa": {
+      "stem": "1848 ਵਿੱਚ ਜੇਮਜ਼ ਐਬਟ ਨਾਲ ਵਿਵਾਦ ਵੇਲੇ ਚਤਰ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ ਕਿਹੜੇ ਸੂਬੇ ਦੇ ਗਵਰਨਰ ਸਨ?",
+      "options": [
+        "ਪਿਸ਼ਾਵਰ",
+        "ਕਸ਼ਮੀਰ",
+        "ਹਜ਼ਾਰਾ",
+        "ਮੁਲਤਾਨ"
+      ],
+      "explanation": "ਐਬਟ ਹਜ਼ਾਰੇ ਵਿੱਚ ਅੰਗਰੇਜ਼ ਰੈਜ਼ੀਡੈਂਟ ਦੇ ਸਹਾਇਕ ਸਨ। ਚਤਰ ਸਿੰਘ ਨਾਲ ਉਨ੍ਹਾਂ ਦੇ ਵਿਵਾਦ ਕਾਰਨ ਟਕਰਾਅ ਹੋਰ ਵਧ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 159,
+    "ql": 109,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-594"
+    ],
+    "aliases": [
+      "GAP-594"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "On which river was the Battle of Ramnagar fought in November 1848?",
+      "options": [
+        "Beas",
+        "Ravi",
+        "Sutlej",
+        "Chenab"
+      ],
+      "explanation": "The rival forces faced each other across the Chenab near Ramnagar during the Second Anglo-Sikh War."
+    },
+    "hi": {
+      "stem": "नवंबर 1848 में रामनगर की लड़ाई किस नदी के किनारे हुई?",
+      "options": [
+        "ब्यास",
+        "रावी",
+        "सतलुज",
+        "चिनाब"
+      ],
+      "explanation": "दूसरे अंग्रेज-सिख युद्ध में रामनगर के पास चिनाब के दोनों किनारों पर विरोधी सेनाएँ आमने-सामने थीं।"
+    },
+    "pa": {
+      "stem": "ਨਵੰਬਰ 1848 ਵਿੱਚ ਰਾਮਨਗਰ ਦੀ ਲੜਾਈ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹੋਈ?",
+      "options": [
+        "ਬਿਆਸ",
+        "ਰਾਵੀ",
+        "ਸਤਲੁਜ",
+        "ਝਨਾਂ"
+      ],
+      "explanation": "ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਵਿੱਚ ਰਾਮਨਗਰ ਨੇੜੇ ਝਨਾਂ ਦੇ ਦੋਵਾਂ ਕੰਢਿਆਂ ਉੱਤੇ ਵਿਰੋਧੀ ਫ਼ੌਜਾਂ ਆਹਮੋ-ਸਾਹਮਣੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 130,
+    "ql": 110,
+    "difficulty": "Hard",
+    "sources": [
+      "030"
+    ],
+    "aliases": [
+      "030"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which battle of 1849 is called the 'Battle of Guns'?",
+      "options": [
+        "Gujrat",
+        "Aliwal",
+        "Ramnagar",
+        "Mudki"
+      ],
+      "explanation": "Gujrat is called the Battle of Guns because of the prolonged artillery duel. It was fought in February 1849."
+    },
+    "hi": {
+      "stem": "1849 की किस लड़ाई को 'तोपों की लड़ाई' कहते हैं?",
+      "options": [
+        "गुजरात",
+        "अलीवाल",
+        "रामनगर",
+        "मुदकी"
+      ],
+      "explanation": "लंबे समय तक चली तोपों की लड़ाई के कारण गुजरात के युद्ध को यह नाम मिला। यह फ़रवरी 1849 में हुआ।"
+    },
+    "pa": {
+      "stem": "1849 ਦੀ ਕਿਹੜੀ ਲੜਾਈ ਨੂੰ 'ਤੋਪਾਂ ਦੀ ਲੜਾਈ' ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਗੁਜਰਾਤ",
+        "ਆਲੀਵਾਲ",
+        "ਰਾਮਨਗਰ",
+        "ਮੁਦਕੀ"
+      ],
+      "explanation": "ਗੁਜਰਾਤ ਦੀ ਲੜਾਈ ਵਿੱਚ ਦੋਵਾਂ ਪਾਸਿਆਂ ਤੋਂ ਲੰਮਾ ਸਮਾਂ ਤੋਪਾਂ ਚੱਲੀਆਂ। ਇਸੇ ਲਈ ਫ਼ਰਵਰੀ 1849 ਦੀ ਇਸ ਲੜਾਈ ਨੂੰ ਇਹ ਨਾਂ ਮਿਲਿਆ।"
+    }
+  },
+  {
+    "id": 131,
+    "ql": 110,
+    "difficulty": "Easy",
+    "sources": [
+      "031"
+    ],
+    "aliases": [
+      "031"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "On what date was the Battle of Chillianwala fought?",
+      "options": [
+        "21 February 1849",
+        "13 January 1849",
+        "29 March 1849",
+        "28 January 1846"
+      ],
+      "explanation": "Chillianwala was fought on 13 January 1849 during the Second Anglo-Sikh War. It preceded the decisive Battle of Gujrat."
+    },
+    "hi": {
+      "stem": "चिल्लियाँवाला का युद्ध कब लड़ा गया?",
+      "options": [
+        "21 फरवरी 1849",
+        "13 जनवरी 1849",
+        "29 मार्च 1849",
+        "28 जनवरी 1846"
+      ],
+      "explanation": "चिल्लियाँवाला का युद्ध 13 जनवरी 1849 को दूसरे आंग्ल-सिख युद्ध में लड़ा गया। इसके बाद निर्णायक गुजरात का युद्ध हुआ।"
+    },
+    "pa": {
+      "stem": "ਚਿੱਲਿਆਂਵਾਲਾ ਦੀ ਲੜਾਈ ਕਦੋਂ ਲੜੀ ਗਈ?",
+      "options": [
+        "21 ਫ਼ਰਵਰੀ 1849",
+        "13 ਜਨਵਰੀ 1849",
+        "29 ਮਾਰਚ 1849",
+        "28 ਜਨਵਰੀ 1846"
+      ],
+      "explanation": "ਚਿੱਲਿਆਂਵਾਲਾ ਦੀ ਲੜਾਈ 13 ਜਨਵਰੀ 1849 ਨੂੰ ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਵਿੱਚ ਲੜੀ ਗਈ। ਇਸ ਤੋਂ ਬਾਅਦ ਫ਼ੈਸਲਾਕੁੰਨ ਗੁਜਰਾਤ ਦੀ ਲੜਾਈ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 132,
+    "ql": 110,
+    "difficulty": "Easy",
+    "sources": [
+      "032"
+    ],
+    "aliases": [
+      "032"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "On what date was the Battle of Gujrat fought during the Second Anglo-Sikh War?",
+      "options": [
+        "10 February 1846",
+        "9 March 1846",
+        "21 February 1849",
+        "13 January 1849"
+      ],
+      "explanation": "The Battle of Gujrat was fought on 21 February 1849. It was the decisive final major battle of the Second Anglo-Sikh War."
+    },
+    "hi": {
+      "stem": "गुजरात का युद्ध कब लड़ा गया?",
+      "options": [
+        "10 फरवरी 1846",
+        "9 मार्च 1846",
+        "21 फरवरी 1849",
+        "13 जनवरी 1849"
+      ],
+      "explanation": "गुजरात का युद्ध 21 फरवरी 1849 को हुआ। यह दूसरे आंग्ल-सिख युद्ध का निर्णायक अंतिम बड़ा युद्ध था।"
+    },
+    "pa": {
+      "stem": "ਗੁਜਰਾਤ ਦੀ ਲੜਾਈ ਕਦੋਂ ਲੜੀ ਗਈ?",
+      "options": [
+        "10 ਫ਼ਰਵਰੀ 1846",
+        "9 ਮਾਰਚ 1846",
+        "21 ਫ਼ਰਵਰੀ 1849",
+        "13 ਜਨਵਰੀ 1849"
+      ],
+      "explanation": "ਗੁਜਰਾਤ ਦੀ ਲੜਾਈ 21 ਫ਼ਰਵਰੀ 1849 ਨੂੰ ਹੋਈ। ਇਹ ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦੀ ਫ਼ੈਸਲਾਕੁੰਨ ਆਖ਼ਰੀ ਵੱਡੀ ਲੜਾਈ ਸੀ।"
+    }
+  },
+  {
+    "id": 133,
+    "ql": 110,
+    "difficulty": "Medium",
+    "sources": [
+      "033"
+    ],
+    "aliases": [
+      "033"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which battle was the decisive final major battle of the Second Anglo-Sikh War?",
+      "options": [
+        "Ramnagar",
+        "Aliwal",
+        "Chillianwala",
+        "Gujrat"
+      ],
+      "explanation": "Gujrat was the decisive final major battle of the Second Anglo-Sikh War. The remaining Sikh forces surrendered soon afterwards in March 1849."
+    },
+    "hi": {
+      "stem": "दूसरे आंग्ल-सिख युद्ध का निर्णायक अंतिम बड़ा युद्ध कौन-सा था?",
+      "options": [
+        "रामनगर",
+        "अलीवाल",
+        "चिल्लियाँवाला",
+        "गुजरात"
+      ],
+      "explanation": "गुजरात का युद्ध दूसरे आंग्ल-सिख युद्ध का निर्णायक अंतिम बड़ा युद्ध था। इसके कुछ समय बाद मार्च 1849 में शेष सिख सेना ने आत्मसमर्पण कर दिया।"
+    },
+    "pa": {
+      "stem": "ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦੀ ਫ਼ੈਸਲਾਕੁੰਨ ਆਖ਼ਰੀ ਵੱਡੀ ਲੜਾਈ ਕਿਹੜੀ ਸੀ?",
+      "options": [
+        "ਰਾਮਨਗਰ",
+        "ਆਲੀਵਾਲ",
+        "ਚਿੱਲਿਆਂਵਾਲਾ",
+        "ਗੁਜਰਾਤ"
+      ],
+      "explanation": "ਗੁਜਰਾਤ ਦੀ ਲੜਾਈ ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦੀ ਫ਼ੈਸਲਾਕੁੰਨ ਆਖ਼ਰੀ ਵੱਡੀ ਲੜਾਈ ਸੀ। ਇਸ ਤੋਂ ਕੁਝ ਸਮੇਂ ਬਾਅਦ ਮਾਰਚ 1849 ਵਿੱਚ ਬਾਕੀ ਸਿੱਖ ਫ਼ੌਜ ਨੇ ਹਥਿਆਰ ਪਾ ਦਿੱਤੇ।"
+    }
+  },
+  {
+    "id": 134,
+    "ql": 110,
+    "difficulty": "Medium",
+    "sources": [
+      "034"
+    ],
+    "aliases": [
+      "034"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Near which city did the remaining Sikh army lay down its arms in March 1849?",
+      "options": [
+        "Rawalpindi",
+        "Amritsar",
+        "Lahore",
+        "Multan"
+      ],
+      "explanation": "The surrender took place near Rawalpindi in March. The defeat at Gujrat had come the previous month."
+    },
+    "hi": {
+      "stem": "मार्च 1849 में बची हुई सिख सेना ने किस शहर के पास हथियार डाले?",
+      "options": [
+        "रावलपिंडी",
+        "अमृतसर",
+        "लाहौर",
+        "मुल्तान"
+      ],
+      "explanation": "सिख सेना ने मार्च में रावलपिंडी के पास हथियार डाले। इससे एक महीने पहले गुजरात में हार हुई थी।"
+    },
+    "pa": {
+      "stem": "ਮਾਰਚ 1849 ਵਿੱਚ ਬਾਕੀ ਬਚੀ ਸਿੱਖ ਫ਼ੌਜ ਨੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੇੜੇ ਹਥਿਆਰ ਸੁੱਟੇ?",
+      "options": [
+        "ਰਾਵਲਪਿੰਡੀ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਲਾਹੌਰ",
+        "ਮੁਲਤਾਨ"
+      ],
+      "explanation": "ਸਿੱਖ ਫ਼ੌਜ ਨੇ ਮਾਰਚ ਵਿੱਚ ਰਾਵਲਪਿੰਡੀ ਨੇੜੇ ਹਥਿਆਰ ਸੁੱਟੇ। ਇਸ ਤੋਂ ਇੱਕ ਮਹੀਨਾ ਪਹਿਲਾਂ ਗੁਜਰਾਤ ਵਿੱਚ ਹਾਰ ਹੋਈ ਸੀ।"
+    }
+  },
+  {
+    "id": 135,
+    "ql": 110,
+    "difficulty": "Easy",
+    "sources": [
+      "035"
+    ],
+    "aliases": [
+      "035"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "On what date did the East India Company annex Punjab?",
+      "options": [
+        "16 March 1846",
+        "21 February 1849",
+        "29 March 1849",
+        "9 March 1846"
+      ],
+      "explanation": "Punjab was annexed on 29 March 1849. The annexation followed the end of the Second Anglo-Sikh War."
+    },
+    "hi": {
+      "stem": "ईस्ट इंडिया कंपनी ने पंजाब को अपने राज्य में किस तारीख को मिलाया?",
+      "options": [
+        "16 मार्च 1846",
+        "21 फरवरी 1849",
+        "29 मार्च 1849",
+        "9 मार्च 1846"
+      ],
+      "explanation": "पंजाब का विलय 29 मार्च 1849 को हुआ। यह दूसरे आंग्ल-सिख युद्ध की समाप्ति के बाद हुआ।"
+    },
+    "pa": {
+      "stem": "ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਨੇ ਪੰਜਾਬ ਨੂੰ ਆਪਣੇ ਰਾਜ ਵਿੱਚ ਕਿਸ ਤਾਰੀਖ਼ ਨੂੰ ਮਿਲਾਇਆ?",
+      "options": [
+        "16 ਮਾਰਚ 1846",
+        "21 ਫ਼ਰਵਰੀ 1849",
+        "29 ਮਾਰਚ 1849",
+        "9 ਮਾਰਚ 1846"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦਾ ਕਬਜ਼ਾ 29 ਮਾਰਚ 1849 ਨੂੰ ਕੀਤਾ ਗਿਆ। ਇਹ ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦੇ ਅੰਤ ਤੋਂ ਬਾਅਦ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 136,
+    "ql": 110,
+    "difficulty": "Medium",
+    "sources": [
+      "036"
+    ],
+    "aliases": [
+      "036"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who was Governor-General when Punjab was annexed in 1849?",
+      "options": [
+        "Lord Canning",
+        "Lord Dalhousie",
+        "Henry Hardinge",
+        "Lord Auckland"
+      ],
+      "explanation": "Lord Dalhousie was Governor-General when Punjab was annexed in 1849. The annexation was proclaimed after the Second Anglo-Sikh War."
+    },
+    "hi": {
+      "stem": "1849 में पंजाब के विलय के समय गवर्नर-जनरल कौन था?",
+      "options": [
+        "लॉर्ड कैनिंग",
+        "लॉर्ड डलहौजी",
+        "हेनरी हार्डिंग",
+        "लॉर्ड ऑकलैंड"
+      ],
+      "explanation": "1849 में पंजाब के विलय के समय लॉर्ड डलहौजी गवर्नर-जनरल था। दूसरे आंग्ल-सिख युद्ध के बाद विलय की घोषणा हुई।"
+    },
+    "pa": {
+      "stem": "1849 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਬਜ਼ੇ ਸਮੇਂ ਗਵਰਨਰ-ਜਨਰਲ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਲਾਰਡ ਕੈਨਿੰਗ",
+        "ਲਾਰਡ ਡਲਹੌਜ਼ੀ",
+        "ਹੈਨਰੀ ਹਾਰਡਿੰਗ",
+        "ਲਾਰਡ ਆਕਲੈਂਡ"
+      ],
+      "explanation": "1849 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਬਜ਼ੇ ਸਮੇਂ ਲਾਰਡ ਡਲਹੌਜ਼ੀ ਗਵਰਨਰ-ਜਨਰਲ ਸੀ। ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਤੋਂ ਬਾਅਦ ਕਬਜ਼ੇ ਦੀ ਘੋਸ਼ਣਾ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 160,
+    "ql": 110,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-595"
+    ],
+    "aliases": [
+      "GAP-595"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Sikh commander faced Hugh Gough at Chillianwala in January 1849?",
+      "options": [
+        "Ranjodh Singh Majithia",
+        "Sham Singh Attariwala",
+        "Lal Singh",
+        "Sher Singh Attariwala"
+      ],
+      "explanation": "Gough attacked Sher Singh before Chattar Singh’s troops could join him. Sham Singh had died at Sobraon in 1846."
+    },
+    "hi": {
+      "stem": "जनवरी 1849 में चिलियाँवाला में ह्यू गफ का सामना किस सिख सेनापति ने किया?",
+      "options": [
+        "रणजोध सिंह मजीठिया",
+        "शाम सिंह अटारीवाला",
+        "लाल सिंह",
+        "शेर सिंह अटारीवाला"
+      ],
+      "explanation": "चतर सिंह की सेना के पहुँचने से पहले गफ ने शेर सिंह पर हमला किया। शाम सिंह 1846 में सभराओं में शहीद हो चुके थे।"
+    },
+    "pa": {
+      "stem": "ਜਨਵਰੀ 1849 ਵਿੱਚ ਚਿੱਲਿਆਂਵਾਲਾ ਵਿਖੇ ਹਿਊ ਗਫ਼ ਦਾ ਮੁਕਾਬਲਾ ਕਿਹੜੇ ਸਿੱਖ ਸੈਨਾਪਤੀ ਨੇ ਕੀਤਾ?",
+      "options": [
+        "ਰਣਜੋਧ ਸਿੰਘ ਮਜੀਠੀਆ",
+        "ਸ਼ਾਮ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ",
+        "ਲਾਲ ਸਿੰਘ",
+        "ਸ਼ੇਰ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ"
+      ],
+      "explanation": "ਚਤਰ ਸਿੰਘ ਦੀ ਫ਼ੌਜ ਪਹੁੰਚਣ ਤੋਂ ਪਹਿਲਾਂ ਗਫ਼ ਨੇ ਸ਼ੇਰ ਸਿੰਘ ਉੱਤੇ ਹਮਲਾ ਕੀਤਾ। ਸ਼ਾਮ ਸਿੰਘ 1846 ਵਿੱਚ ਸਭਰਾਉਂ ਵਿਖੇ ਸ਼ਹੀਦ ਹੋ ਚੁੱਕੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 161,
+    "ql": 110,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-596"
+    ],
+    "aliases": [
+      "GAP-596"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "At Gujrat in 1849, which arm of the British army fought a prolonged duel before Gough ordered the infantry forward?",
+      "options": [
+        "Artillery",
+        "Engineers",
+        "Infantry",
+        "Cavalry"
+      ],
+      "explanation": "The exchange of cannon fire lasted about two and a half hours before the infantry advanced."
+    },
+    "hi": {
+      "stem": "1849 में गुजरात की लड़ाई में गफ के पैदल सेना को आगे बढ़ने का आदेश देने से पहले किस सैन्य शाखा ने लंबी गोलाबारी की?",
+      "options": [
+        "तोपखाना",
+        "इंजीनियर दस्ता",
+        "पैदल सेना",
+        "घुड़सवार सेना"
+      ],
+      "explanation": "पैदल सेना के आगे बढ़ने से पहले लगभग ढाई घंटे तक दोनों ओर से तोपें चलीं।"
+    },
+    "pa": {
+      "stem": "1849 ਵਿੱਚ ਗੁਜਰਾਤ ਦੀ ਲੜਾਈ ਵੇਲੇ ਗਫ਼ ਦੇ ਪੈਦਲ ਫ਼ੌਜ ਨੂੰ ਅੱਗੇ ਵਧਣ ਦਾ ਹੁਕਮ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੀ ਫ਼ੌਜੀ ਸ਼ਾਖਾ ਨੇ ਲੰਮੀ ਗੋਲਾਬਾਰੀ ਕੀਤੀ?",
+      "options": [
+        "ਤੋਪਖ਼ਾਨਾ",
+        "ਇੰਜੀਨੀਅਰ ਦਸਤਾ",
+        "ਪੈਦਲ ਫ਼ੌਜ",
+        "ਘੋੜਸਵਾਰ ਫ਼ੌਜ"
+      ],
+      "explanation": "ਪੈਦਲ ਫ਼ੌਜ ਦੇ ਅੱਗੇ ਵਧਣ ਤੋਂ ਪਹਿਲਾਂ ਕਰੀਬ ਢਾਈ ਘੰਟੇ ਦੋਵਾਂ ਪਾਸਿਆਂ ਤੋਂ ਤੋਪਾਂ ਚੱਲੀਆਂ।"
+    }
+  },
+  {
+    "id": 162,
+    "ql": 110,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-597"
+    ],
+    "aliases": [
+      "GAP-597"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "To whom did Sher Singh and Chattar Singh formally surrender their swords near Rawalpindi in March 1849?",
+      "options": [
+        "Hugh Gough",
+        "Walter Gilbert",
+        "Harry Smith",
+        "Henry Hardinge"
+      ],
+      "explanation": "Gilbert pursued the retreating forces after Gujrat and accepted the surrender near Rawalpindi."
+    },
+    "hi": {
+      "stem": "मार्च 1849 में रावलपिंडी के पास शेर सिंह और चतर सिंह ने अपनी तलवारें किसे सौंपीं?",
+      "options": [
+        "ह्यू गफ",
+        "वॉल्टर गिल्बर्ट",
+        "हैरी स्मिथ",
+        "हेनरी हार्डिंग"
+      ],
+      "explanation": "गुजरात की लड़ाई के बाद गिल्बर्ट ने पीछे हट रही सेना का पीछा किया और रावलपिंडी के पास आत्मसमर्पण स्वीकार किया।"
+    },
+    "pa": {
+      "stem": "ਮਾਰਚ 1849 ਵਿੱਚ ਰਾਵਲਪਿੰਡੀ ਨੇੜੇ ਸ਼ੇਰ ਸਿੰਘ ਅਤੇ ਚਤਰ ਸਿੰਘ ਨੇ ਆਪਣੀਆਂ ਤਲਵਾਰਾਂ ਕਿਸ ਨੂੰ ਸੌਂਪੀਆਂ?",
+      "options": [
+        "ਹਿਊ ਗਫ਼",
+        "ਵਾਲਟਰ ਗਿਲਬਰਟ",
+        "ਹੈਰੀ ਸਮਿੱਥ",
+        "ਹੈਨਰੀ ਹਾਰਡਿੰਗ"
+      ],
+      "explanation": "ਗੁਜਰਾਤ ਦੀ ਲੜਾਈ ਮਗਰੋਂ ਗਿਲਬਰਟ ਨੇ ਪਿੱਛੇ ਹਟ ਰਹੀ ਫ਼ੌਜ ਦਾ ਪਿੱਛਾ ਕੀਤਾ। ਰਾਵਲਪਿੰਡੀ ਨੇੜੇ ਦੋਵਾਂ ਸਰਦਾਰਾਂ ਨੇ ਉਸ ਅੱਗੇ ਹਥਿਆਰ ਸੁੱਟੇ।"
+    }
+  },
+  {
+    "id": 118,
+    "ql": 111,
+    "difficulty": "Hard",
+    "sources": [
+      "018"
+    ],
+    "aliases": [
+      "018"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which city did Maharaja Duleep Singh die in 1893?",
+      "options": [
+        "Lahore",
+        "Nairobi",
+        "Paris",
+        "London"
+      ],
+      "explanation": "Duleep Singh died in Paris in 1893. His burial took place at Elveden in England."
+    },
+    "hi": {
+      "stem": "1893 में महाराजा दलीप सिंह की मृत्यु किस नगर में हुई?",
+      "options": [
+        "लाहौर",
+        "नैरोबी",
+        "पेरिस",
+        "लंदन"
+      ],
+      "explanation": "दलीप सिंह की मृत्यु 1893 में पेरिस में हुई। उन्हें इंग्लैंड के एल्वेडन में दफ़नाया गया।"
+    },
+    "pa": {
+      "stem": "1893 ਵਿੱਚ ਮਹਾਰਾਜਾ ਦਲੀਪ ਸਿੰਘ ਦੀ ਮੌਤ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੋਈ?",
+      "options": [
+        "ਲਾਹੌਰ",
+        "ਨੈਰੋਬੀ",
+        "ਪੈਰਿਸ",
+        "ਲੰਡਨ"
+      ],
+      "explanation": "ਦਲੀਪ ਸਿੰਘ ਦੀ ਮੌਤ 1893 ਵਿੱਚ ਪੈਰਿਸ ਵਿੱਚ ਹੋਈ। ਉਨ੍ਹਾਂ ਨੂੰ ਇੰਗਲੈਂਡ ਦੇ ਐਲਵੇਡਨ ਵਿੱਚ ਦਫ਼ਨਾਇਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 123,
+    "ql": 111,
+    "difficulty": "Medium",
+    "sources": [
+      "023"
+    ],
+    "aliases": [
+      "023"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which district is the Anglo-Sikh War Memorial at Ferozeshah located?",
+      "options": [
+        "Mansa",
+        "Kapurthala",
+        "Pathankot",
+        "Ferozepur"
+      ],
+      "explanation": "The memorial stands at Ferozeshah in Ferozepur district. It commemorates soldiers who fought in the Anglo-Sikh wars."
+    },
+    "hi": {
+      "stem": "फ़िरोज़शाह का एंग्लो-सिख युद्ध स्मारक किस ज़िले में है?",
+      "options": [
+        "मानसा",
+        "कपूरथला",
+        "पठानकोट",
+        "फिरोजपुर"
+      ],
+      "explanation": "यह स्मारक फ़िरोज़पुर ज़िले के फ़िरोज़शाह में है। यह अंग्रेज़-सिख युद्धों में लड़ने वाले सैनिकों की याद में बना है।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ ਵਿਖੇ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗਾਂ ਦੀ ਯਾਦਗਾਰ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਮਾਨਸਾ",
+        "ਕਪੂਰਥਲਾ",
+        "ਪਠਾਨਕੋਟ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ"
+      ],
+      "explanation": "ਇਹ ਯਾਦਗਾਰ ਫ਼ਿਰੋਜ਼ਪੁਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ ਵਿੱਚ ਹੈ। ਇਹ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗਾਂ ਵਿੱਚ ਲੜਨ ਵਾਲੇ ਫ਼ੌਜੀਆਂ ਦੀ ਯਾਦ ਵਿੱਚ ਬਣਾਈ ਗਈ ਹੈ।"
+    }
+  },
+  {
+    "id": 137,
+    "ql": 111,
+    "difficulty": "Hard",
+    "sources": [
+      "037"
+    ],
+    "aliases": [
+      "037"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which sequence correctly traces the Anglo-Sikh wars from Mudki to the annexation of Punjab?",
+      "options": [
+        "Chillianwala → Mudki → Treaty of Lahore → Gujrat → Multan revolt → annexation",
+        "Mudki → Treaty of Lahore → Multan revolt → Chillianwala → Gujrat → annexation",
+        "Mudki → Multan revolt → Treaty of Lahore → annexation → Chillianwala → Gujrat",
+        "Treaty of Lahore → Mudki → Gujrat → Multan revolt → annexation → Chillianwala"
+      ],
+      "explanation": "Mudki was fought in December 1845, the Treaty of Lahore followed in March 1846, and the Multan revolt began in 1848. Chillianwala and Gujrat were fought in 1849 before annexation on 29 March."
+    },
+    "hi": {
+      "stem": "मुदकी से पंजाब के विलय तक अंग्रेज़-सिख युद्धों की घटनाओं का सही क्रम कौन-सा है?",
+      "options": [
+        "चिल्लियाँवाला → मुदकी → लाहौर की संधि → गुजरात → मुल्तान विद्रोह → विलय",
+        "मुदकी → लाहौर की संधि → मुल्तान विद्रोह → चिल्लियाँवाला → गुजरात → विलय",
+        "मुदकी → मुल्तान विद्रोह → लाहौर की संधि → विलय → चिल्लियाँवाला → गुजरात",
+        "लाहौर की संधि → मुदकी → गुजरात → मुल्तान विद्रोह → विलय → चिल्लियाँवाला"
+      ],
+      "explanation": "मुदकी दिसंबर 1845 में हुआ, लाहौर की संधि मार्च 1846 में और मुल्तान विद्रोह 1848 में शुरू हुआ। 1849 में चिल्लियाँवाला और गुजरात के बाद 29 मार्च को विलय हुआ।"
+    },
+    "pa": {
+      "stem": "ਮੁਦਕੀ ਤੋਂ ਪੰਜਾਬ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਰਾਜ ਵਿੱਚ ਮਿਲਾਉਣ ਤੱਕ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗਾਂ ਦੀਆਂ ਘਟਨਾਵਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਚਿੱਲਿਆਂਵਾਲਾ → ਮੁਦਕੀ → ਲਾਹੌਰ ਦੀ ਸੰਧੀ → ਗੁਜਰਾਤ → ਮੁਲਤਾਨ ਬਗ਼ਾਵਤ → ਕਬਜ਼ਾ",
+        "ਮੁਦਕੀ → ਲਾਹੌਰ ਦੀ ਸੰਧੀ → ਮੁਲਤਾਨ ਬਗ਼ਾਵਤ → ਚਿੱਲਿਆਂਵਾਲਾ → ਗੁਜਰਾਤ → ਕਬਜ਼ਾ",
+        "ਮੁਦਕੀ → ਮੁਲਤਾਨ ਬਗ਼ਾਵਤ → ਲਾਹੌਰ ਦੀ ਸੰਧੀ → ਕਬਜ਼ਾ → ਚਿੱਲਿਆਂਵਾਲਾ → ਗੁਜਰਾਤ",
+        "ਲਾਹੌਰ ਦੀ ਸੰਧੀ → ਮੁਦਕੀ → ਗੁਜਰਾਤ → ਮੁਲਤਾਨ ਬਗ਼ਾਵਤ → ਕਬਜ਼ਾ → ਚਿੱਲਿਆਂਵਾਲਾ"
+      ],
+      "explanation": "ਮੁਦਕੀ ਦਸੰਬਰ 1845 ਵਿੱਚ ਹੋਈ, ਲਾਹੌਰ ਦੀ ਸੰਧੀ ਮਾਰਚ 1846 ਵਿੱਚ ਅਤੇ ਮੁਲਤਾਨ ਬਗ਼ਾਵਤ 1848 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ। 1849 ਵਿੱਚ ਚਿੱਲਿਆਂਵਾਲਾ ਅਤੇ ਗੁਜਰਾਤ ਤੋਂ ਬਾਅਦ 29 ਮਾਰਚ ਨੂੰ ਕਬਜ਼ਾ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 138,
+    "ql": 111,
+    "difficulty": "Hard",
+    "sources": [
+      "038"
+    ],
+    "aliases": [
+      "038"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which set contains only battles of the First Anglo-Sikh War?",
+      "options": [
+        "Mudki, Ferozeshah, Aliwal, Sobraon",
+        "Aliwal, Chillianwala, Gujrat, Ramnagar",
+        "Ramnagar, Chillianwala, Gujrat, Sobraon",
+        "Mudki, Ramnagar, Chillianwala, Gujrat"
+      ],
+      "explanation": "Mudki, Ferozeshah, Aliwal and Sobraon belong to the First Anglo-Sikh War of 1845–46. Ramnagar, Chillianwala and Gujrat belong to the Second War."
+    },
+    "hi": {
+      "stem": "निम्न में से किस समूह में केवल पहले आंग्ल-सिख युद्ध के युद्ध हैं?",
+      "options": [
+        "मुदकी, फिरोजशाह, अलीवाल, सभराओं",
+        "अलीवाल, चिल्लियाँवाला, गुजरात, रामनगर",
+        "रामनगर, चिल्लियाँवाला, गुजरात, सभराओं",
+        "मुदकी, रामनगर, चिल्लियाँवाला, गुजरात"
+      ],
+      "explanation": "मुदकी, फिरोजशाह, अलीवाल और सभराओं 1845–46 के पहले आंग्ल-सिख युद्ध के युद्ध हैं। रामनगर, चिल्लियाँवाला और गुजरात दूसरे युद्ध से संबंधित हैं।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸਮੂਹ ਵਿੱਚ ਸਿਰਫ਼ ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦੀਆਂ ਲੜਾਈਆਂ ਹਨ?",
+      "options": [
+        "ਮੁਦਕੀ, ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ, ਆਲੀਵਾਲ, ਸਭਰਾਉਂ",
+        "ਆਲੀਵਾਲ, ਚਿੱਲਿਆਂਵਾਲਾ, ਗੁਜਰਾਤ, ਰਾਮਨਗਰ",
+        "ਰਾਮਨਗਰ, ਚਿੱਲਿਆਂਵਾਲਾ, ਗੁਜਰਾਤ, ਸਭਰਾਉਂ",
+        "ਮੁਦਕੀ, ਰਾਮਨਗਰ, ਚਿੱਲਿਆਂਵਾਲਾ, ਗੁਜਰਾਤ"
+      ],
+      "explanation": "ਮੁਦਕੀ, ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ, ਆਲੀਵਾਲ ਅਤੇ ਸਭਰਾਉਂ 1845–46 ਦੀ ਪਹਿਲੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਦੀਆਂ ਲੜਾਈਆਂ ਹਨ। ਰਾਮਨਗਰ, ਚਿੱਲਿਆਂਵਾਲਾ ਅਤੇ ਗੁਜਰਾਤ ਦੂਜੀ ਜੰਗ ਨਾਲ ਜੁੜੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 139,
+    "ql": 111,
+    "difficulty": "Hard",
+    "sources": [
+      "039"
+    ],
+    "aliases": [
+      "039"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Where is the Koh-i-Noor diamond kept today?",
+      "options": [
+        "National Museum, New Delhi",
+        "Lahore Fort",
+        "Tower of London",
+        "Louvre, Paris"
+      ],
+      "explanation": "The Koh-i-Noor is set in the Crown of Queen Elizabeth the Queen Mother. It forms part of the Crown Jewels at the Tower of London."
+    },
+    "hi": {
+      "stem": "कोहिनूर हीरा आज कहाँ रखा है?",
+      "options": [
+        "राष्ट्रीय संग्रहालय, नई दिल्ली",
+        "लाहौर किला",
+        "टावर ऑफ लंदन",
+        "लूव्र, पेरिस"
+      ],
+      "explanation": "कोहिनूर राजमाता एलिज़ाबेथ के मुकुट में जड़ा है। यह मुकुट टावर ऑफ़ लंदन के शाही संग्रह में है।"
+    },
+    "pa": {
+      "stem": "ਕੋਹਿਨੂਰ ਹੀਰਾ ਅੱਜ ਕਿੱਥੇ ਰੱਖਿਆ ਹੈ?",
+      "options": [
+        "ਕੌਮੀ ਅਜਾਇਬ ਘਰ, ਨਵੀਂ ਦਿੱਲੀ",
+        "ਲਾਹੌਰ ਦਾ ਕਿਲ੍ਹਾ",
+        "ਟਾਵਰ ਆਫ਼ ਲੰਡਨ",
+        "ਲੂਵਰ, ਪੈਰਿਸ"
+      ],
+      "explanation": "ਕੋਹਿਨੂਰ ਰਾਜਮਾਤਾ ਐਲਿਜ਼ਾਬੈਥ ਦੇ ਤਾਜ ਵਿੱਚ ਜੜਿਆ ਹੈ। ਇਹ ਤਾਜ ਟਾਵਰ ਆਫ਼ ਲੰਡਨ ਦੇ ਸ਼ਾਹੀ ਸੰਗ੍ਰਹਿ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 140,
+    "ql": 111,
+    "difficulty": "Hard",
+    "sources": [
+      "040"
+    ],
+    "aliases": [
+      "040"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Princess Sophia, a daughter of Maharaja Duleep Singh, is remembered in Britain for which cause?",
+      "options": [
+        "Votes for women",
+        "Polar travel",
+        "Cotton trade",
+        "Railway building"
+      ],
+      "explanation": "Sophia Duleep Singh campaigned for women’s right to vote in Britain. She joined the suffragette movement and resisted paying taxes."
+    },
+    "hi": {
+      "stem": "महाराजा दलीप सिंह की पुत्री राजकुमारी सोफिया ब्रिटेन में किस काम के लिए याद की जाती हैं?",
+      "options": [
+        "महिलाओं का मताधिकार",
+        "ध्रुवीय यात्रा",
+        "कपास का व्यापार",
+        "रेलवे निर्माण"
+      ],
+      "explanation": "सोफ़िया दलीप सिंह ने ब्रिटेन में महिलाओं को वोट का अधिकार दिलाने के लिए अभियान चलाया। उन्होंने विरोध में कर देने से इनकार किया।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਦਲੀਪ ਸਿੰਘ ਦੀ ਧੀ ਰਾਜਕੁਮਾਰੀ ਸੋਫ਼ੀਆ ਬਰਤਾਨੀਆ ਵਿੱਚ ਕਿਹੜੇ ਕੰਮ ਲਈ ਯਾਦ ਕੀਤੀ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਔਰਤਾਂ ਦਾ ਵੋਟ ਅਧਿਕਾਰ",
+        "ਧਰੁਵੀ ਯਾਤਰਾ",
+        "ਕਪਾਹ ਦਾ ਵਪਾਰ",
+        "ਰੇਲਵੇ ਦੀ ਉਸਾਰੀ"
+      ],
+      "explanation": "ਸੋਫ਼ੀਆ ਦਲੀਪ ਸਿੰਘ ਨੇ ਬਰਤਾਨੀਆ ਵਿੱਚ ਔਰਤਾਂ ਨੂੰ ਵੋਟ ਦਾ ਹੱਕ ਦਿਵਾਉਣ ਲਈ ਮੁਹਿੰਮ ਚਲਾਈ। ਉਨ੍ਹਾਂ ਨੇ ਰੋਸ ਵਜੋਂ ਟੈਕਸ ਦੇਣ ਤੋਂ ਇਨਕਾਰ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 141,
+    "ql": 111,
+    "difficulty": "Hard",
+    "sources": [
+      "041"
+    ],
+    "aliases": [
+      "041"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Consider the following statements:\nI. Sobraon was fought in February 1846.\nII. The Treaty of Lahore was signed in March 1846.\nIII. Chillianwala was fought in February 1849.\nIV. Punjab was annexed in March 1849.\nWhich of the statements given above are correct?",
+      "options": [
+        "I, II and III only",
+        "I, III and IV only",
+        "I, II, III and IV",
+        "I, II and IV only"
+      ],
+      "explanation": "Sobraon in February 1846 was followed by the Treaty of Lahore in March. In 1849, Chillianwala was fought in January and Gujrat in February. The British annexed Punjab in March."
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार करें:\nⅠ. सभराओं का युद्ध फरवरी 1846 में हुआ।\nⅡ. लाहौर की संधि मार्च 1846 में हुई।\nⅢ. चिल्लियाँवाला का युद्ध फरवरी 1849 में हुआ।\nⅣ. पंजाब का विलय मार्च 1849 में हुआ।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+      "options": [
+        "केवल Ⅰ, Ⅱ और Ⅲ",
+        "केवल Ⅰ, Ⅲ और Ⅳ",
+        "Ⅰ, Ⅱ, Ⅲ और Ⅳ",
+        "केवल Ⅰ, Ⅱ और Ⅳ"
+      ],
+      "explanation": "फरवरी 1846 में सभराओं की लड़ाई के बाद मार्च में लाहौर की संधि हुई। वर्ष 1849 में चिल्लियाँवाला की लड़ाई जनवरी में और गुजरात की लड़ाई फरवरी में हुई। अंग्रेजों ने मार्च में पंजाब को अपने राज्य में मिला लिया।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nⅠ. ਸਭਰਾਉਂ ਦੀ ਲੜਾਈ ਫ਼ਰਵਰੀ 1846 ਵਿੱਚ ਹੋਈ।\nⅡ. ਲਾਹੌਰ ਦੀ ਸੰਧੀ ਮਾਰਚ 1846 ਵਿੱਚ ਹੋਈ।\nⅢ. ਚਿੱਲਿਆਂਵਾਲਾ ਦੀ ਲੜਾਈ ਫ਼ਰਵਰੀ 1849 ਵਿੱਚ ਹੋਈ।\nⅣ. ਪੰਜਾਬ ਦਾ ਕਬਜ਼ਾ ਮਾਰਚ 1849 ਵਿੱਚ ਹੋਇਆ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ Ⅰ, Ⅱ ਅਤੇ Ⅲ",
+        "ਸਿਰਫ਼ Ⅰ, Ⅲ ਅਤੇ Ⅳ",
+        "Ⅰ, Ⅱ, Ⅲ ਅਤੇ Ⅳ",
+        "ਸਿਰਫ਼ Ⅰ, Ⅱ ਅਤੇ Ⅳ"
+      ],
+      "explanation": "ਫ਼ਰਵਰੀ 1846 ਵਿੱਚ ਸਭਰਾਉਂ ਦੀ ਲੜਾਈ ਮਗਰੋਂ ਮਾਰਚ ਵਿੱਚ ਲਾਹੌਰ ਦੀ ਸੰਧੀ ਹੋਈ। ਸਾਲ 1849 ਵਿੱਚ ਚਿੱਲਿਆਂਵਾਲਾ ਦੀ ਲੜਾਈ ਜਨਵਰੀ ਵਿੱਚ ਅਤੇ ਗੁਜਰਾਤ ਦੀ ਲੜਾਈ ਫ਼ਰਵਰੀ ਵਿੱਚ ਹੋਈ। ਅੰਗਰੇਜ਼ਾਂ ਨੇ ਮਾਰਚ ਵਿੱਚ ਪੰਜਾਬ ਆਪਣੇ ਰਾਜ ਵਿੱਚ ਮਿਲਾ ਲਿਆ।"
+    }
+  },
+  {
+    "id": 142,
+    "ql": 111,
+    "difficulty": "Hard",
+    "sources": [
+      "042"
+    ],
+    "aliases": [
+      "042"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What happened to Maharaja Duleep Singh after Punjab was annexed in 1849?",
+      "options": [
+        "He led the British army at Gujrat",
+        "He was deposed",
+        "He became ruler of Jammu and Kashmir",
+        "He became Governor-General"
+      ],
+      "explanation": "Maharaja Duleep Singh was deposed after the annexation of Punjab in 1849. The Sikh state then ceased to exist as an independent kingdom."
+    },
+    "hi": {
+      "stem": "1849 में पंजाब के विलय के बाद महाराजा दलीप सिंह के साथ क्या हुआ?",
+      "options": [
+        "उन्होंने गुजरात में ब्रिटिश सेना का नेतृत्व किया",
+        "उन्हें पदच्युत कर दिया गया",
+        "वे जम्मू और कश्मीर के शासक बने",
+        "वे गवर्नर-जनरल बने"
+      ],
+      "explanation": "1849 में पंजाब के विलय के बाद महाराजा दलीप सिंह को पदच्युत कर दिया गया। इसके साथ सिख राज्य स्वतंत्र राज्य के रूप में समाप्त हो गया।"
+    },
+    "pa": {
+      "stem": "1849 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਬਜ਼ੇ ਤੋਂ ਬਾਅਦ ਮਹਾਰਾਜਾ ਦਲੀਪ ਸਿੰਘ ਨਾਲ ਕੀ ਹੋਇਆ?",
+      "options": [
+        "ਉਸ ਨੇ ਗੁਜਰਾਤ ਵਿੱਚ ਬਰਤਾਨਵੀ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਕੀਤੀ",
+        "ਉਸ ਨੂੰ ਗੱਦੀ ਤੋਂ ਹਟਾ ਦਿੱਤਾ ਗਿਆ",
+        "ਉਹ ਜੰਮੂ ਅਤੇ ਕਸ਼ਮੀਰ ਦਾ ਹਾਕਮ ਬਣਿਆ",
+        "ਉਹ ਗਵਰਨਰ-ਜਨਰਲ ਬਣਿਆ"
+      ],
+      "explanation": "1849 ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਕਬਜ਼ੇ ਤੋਂ ਬਾਅਦ ਮਹਾਰਾਜਾ ਦਲੀਪ ਸਿੰਘ ਨੂੰ ਗੱਦੀ ਤੋਂ ਹਟਾ ਦਿੱਤਾ ਗਿਆ। ਇਸ ਨਾਲ ਸਿੱਖ ਰਾਜ ਇੱਕ ਆਜ਼ਾਦ ਰਾਜ ਵਜੋਂ ਖ਼ਤਮ ਹੋ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 144,
+    "ql": 111,
+    "difficulty": "Hard",
+    "sources": [
+      "MTF-012"
+    ],
+    "aliases": [
+      "MTF-012"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Match each political event with its date.\n\nList I\nA. Treaty of Lahore\nB. Treaty of Amritsar\nC. Treaty of Bhairowal\nD. Annexation of Punjab\n\nList II\n1. 16 March 1846\n2. 29 March 1849\n3. 9 March 1846\n4. December 1846",
+      "options": [
+        "A-1, B-3, C-4, D-2",
+        "A-1, B-3, C-2, D-4",
+        "A-3, B-1, C-4, D-2",
+        "A-3, B-1, C-2, D-4"
+      ],
+      "explanation": "The treaties of Lahore and Amritsar were a week apart, on 9 March 1846 and 16 March 1846 respectively. Bhairowal followed in December 1846. Annexation came after the second war, on 29 March 1849."
+    },
+    "hi": {
+      "stem": "हर राजनीतिक घटना को उसकी तारीख से मिलाइए।\n\nसूची-1\nA. लाहौर की संधि\nB. अमृतसर की संधि\nC. भैरोंवाल की संधि\nD. पंजाब का विलय\n\nसूची-2\n1. 16 मार्च 1846\n2. 29 मार्च 1849\n3. 9 मार्च 1846\n4. दिसंबर 1846",
+      "options": [
+        "A-1, B-3, C-4, D-2",
+        "A-1, B-3, C-2, D-4",
+        "A-3, B-1, C-4, D-2",
+        "A-3, B-1, C-2, D-4"
+      ],
+      "explanation": "लाहौर की संधि 9 मार्च 1846 को हुई और एक सप्ताह बाद 16 मार्च 1846 को अमृतसर की संधि हुई। भैरोंवाल की संधि दिसंबर 1846 में हुई। दूसरे युद्ध के बाद 29 मार्च 1849 को अंग्रेजों ने पंजाब का विलय किया।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਸਿਆਸੀ ਘਟਨਾ ਨੂੰ ਉਸ ਦੀ ਤਾਰੀਖ਼ ਨਾਲ ਮਿਲਾਓ।\n\nਸੂਚੀ-1\nA. ਲਾਹੌਰ ਦੀ ਸੰਧੀ\nB. ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ\nC. ਭੈਰੋਵਾਲ ਦੀ ਸੰਧੀ\nD. ਪੰਜਾਬ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਰਾਜ ਵਿੱਚ ਮਿਲਾਉਣਾ\n\nਸੂਚੀ-2\n1. 16 ਮਾਰਚ 1846\n2. 29 ਮਾਰਚ 1849\n3. 9 ਮਾਰਚ 1846\n4. ਦਸੰਬਰ 1846",
+      "options": [
+        "A-1, B-3, C-4, D-2",
+        "A-1, B-3, C-2, D-4",
+        "A-3, B-1, C-4, D-2",
+        "A-3, B-1, C-2, D-4"
+      ],
+      "explanation": "ਲਾਹੌਰ ਦੀ ਸੰਧੀ 9 ਮਾਰਚ 1846 ਨੂੰ ਅਤੇ ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ 16 ਮਾਰਚ 1846 ਨੂੰ ਹੋਈ। ਭੈਰੋਵਾਲ ਦੀ ਸੰਧੀ ਦਸੰਬਰ 1846 ਵਿੱਚ ਹੋਈ। ਦੂਜੀ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗ ਮਗਰੋਂ ਅੰਗਰੇਜ਼ਾਂ ਨੇ 29 ਮਾਰਚ 1849 ਨੂੰ ਪੰਜਾਬ ਆਪਣੇ ਰਾਜ ਵਿੱਚ ਮਿਲਾ ਲਿਆ।"
+    }
+  },
+  {
+    "id": 146,
+    "ql": 111,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-057"
+    ],
+    "aliases": [
+      "GAP-057"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Under the 1849 Treaty of Lahore, to whom was Maharaja Duleep Singh to surrender the Koh-i-Noor?",
+      "options": [
+        "The Maharaja of Jammu",
+        "The Queen of England",
+        "The British Resident at Lahore",
+        "The East India Company"
+      ],
+      "explanation": "Article III specified the Queen of England as the recipient of the diamond. A separate article dealt with other property of the Lahore state."
+    },
+    "hi": {
+      "stem": "1849 की लाहौर संधि के अनुसार महाराजा दलीप सिंह को कोहिनूर हीरा किसे सौंपना था?",
+      "options": [
+        "जम्मू के महाराजा को",
+        "इंग्लैंड की महारानी को",
+        "लाहौर के रेजिडेंट को",
+        "ईस्ट इंडिया कंपनी को"
+      ],
+      "explanation": "संधि की तीसरी धारा में कोहिनूर हीरा इंग्लैंड की महारानी को सौंपने की शर्त थी। लाहौर राज्य की अन्य संपत्ति का उल्लेख अलग धारा में था।"
+    },
+    "pa": {
+      "stem": "1849 ਦੀ ਲਾਹੌਰ ਸੰਧੀ ਅਨੁਸਾਰ ਮਹਾਰਾਜਾ ਦਲੀਪ ਸਿੰਘ ਨੇ ਕੋਹਿਨੂਰ ਹੀਰਾ ਕਿਸ ਨੂੰ ਸੌਂਪਣਾ ਸੀ?",
+      "options": [
+        "ਜੰਮੂ ਦੇ ਮਹਾਰਾਜੇ ਨੂੰ",
+        "ਇੰਗਲੈਂਡ ਦੀ ਮਹਾਰਾਣੀ ਨੂੰ",
+        "ਲਾਹੌਰ ਦੇ ਰੈਜ਼ੀਡੈਂਟ ਨੂੰ",
+        "ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਨੂੰ"
+      ],
+      "explanation": "ਸੰਧੀ ਦੀ ਤੀਜੀ ਧਾਰਾ ਵਿੱਚ ਕੋਹਿਨੂਰ ਹੀਰਾ ਇੰਗਲੈਂਡ ਦੀ ਮਹਾਰਾਣੀ ਨੂੰ ਸੌਂਪਣ ਦੀ ਸ਼ਰਤ ਸੀ। ਲਾਹੌਰ ਰਾਜ ਦੀ ਹੋਰ ਜਾਇਦਾਦ ਬਾਰੇ ਵੱਖਰੀ ਧਾਰਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 163,
+    "ql": 111,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-598"
+    ],
+    "aliases": [
+      "GAP-598"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which fort did Maharani Jind Kaur escape from before reaching Nepal in 1849?",
+      "options": [
+        "Chunar",
+        "Attock",
+        "Gwalior",
+        "Rohtas"
+      ],
+      "explanation": "She escaped from Chunar Fort in disguise and reached Kathmandu in April 1849."
+    },
+    "hi": {
+      "stem": "1849 में नेपाल पहुँचने से पहले महारानी जिंद कौर किस किले से निकली थीं?",
+      "options": [
+        "चुनार",
+        "अटक",
+        "ग्वालियर",
+        "रोहतास"
+      ],
+      "explanation": "महारानी भेष बदलकर चुनार किले से निकलीं और अप्रैल 1849 में काठमांडू पहुँचीं।"
+    },
+    "pa": {
+      "stem": "1849 ਵਿੱਚ ਨੇਪਾਲ ਪਹੁੰਚਣ ਤੋਂ ਪਹਿਲਾਂ ਮਹਾਰਾਣੀ ਜਿੰਦ ਕੌਰ ਕਿਹੜੇ ਕਿਲ੍ਹੇ ਵਿੱਚੋਂ ਨਿਕਲੀ ਸੀ?",
+      "options": [
+        "ਚੁਨਾਰ",
+        "ਅਟਕ",
+        "ਗਵਾਲੀਅਰ",
+        "ਰੋਹਤਾਸ"
+      ],
+      "explanation": "ਮਹਾਰਾਣੀ ਭੇਸ ਬਦਲ ਕੇ ਚੁਨਾਰ ਦੇ ਕਿਲ੍ਹੇ ਵਿੱਚੋਂ ਨਿਕਲੀ ਅਤੇ ਅਪਰੈਲ 1849 ਵਿੱਚ ਕਾਠਮੰਡੂ ਪਹੁੰਚੀ।"
+    }
+  },
+  {
+    "id": 164,
+    "ql": 111,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-599"
+    ],
+    "aliases": [
+      "GAP-599"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Where was Duleep Singh sent to live in the North-Western Provinces after the annexation of Punjab?",
+      "options": [
+        "Bareilly",
+        "Agra",
+        "Meerut",
+        "Fatehgarh"
+      ],
+      "explanation": "He lived at Fatehgarh in Farrukhabad district before going to England."
+    },
+    "hi": {
+      "stem": "पंजाब के विलय के बाद दलीप सिंह को उत्तर-पश्चिमी प्रांत में कहाँ रहने के लिए भेजा गया?",
+      "options": [
+        "बरेली",
+        "आगरा",
+        "मेरठ",
+        "फतेहगढ़"
+      ],
+      "explanation": "इंग्लैंड जाने से पहले वे फर्रुखाबाद जिले के फतेहगढ़ में रहे।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਨੂੰ ਅੰਗਰੇਜ਼ੀ ਰਾਜ ਵਿੱਚ ਮਿਲਾਉਣ ਮਗਰੋਂ ਦਲੀਪ ਸਿੰਘ ਨੂੰ ਉੱਤਰ-ਪੱਛਮੀ ਸੂਬੇ ਵਿੱਚ ਕਿੱਥੇ ਰਹਿਣ ਲਈ ਭੇਜਿਆ ਗਿਆ?",
+      "options": [
+        "ਬਰੇਲੀ",
+        "ਆਗਰਾ",
+        "ਮੇਰਠ",
+        "ਫ਼ਤਹਿਗੜ੍ਹ"
+      ],
+      "explanation": "ਇੰਗਲੈਂਡ ਜਾਣ ਤੋਂ ਪਹਿਲਾਂ ਉਹ ਫ਼ਰੁਖ਼ਾਬਾਦ ਜ਼ਿਲ੍ਹੇ ਦੇ ਫ਼ਤਹਿਗੜ੍ਹ ਵਿੱਚ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 201,
+    "ql": 105,
+    "difficulty": "Medium",
+    "sources": [
+      "FIRST"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who was Governor-General when the Khalsa crossed the Sutlej in 1845?",
+      "options": [
+        "Lord Auckland",
+        "Lord Ellenborough",
+        "Henry Hardinge",
+        "Lord Dalhousie"
+      ],
+      "explanation": "Hardinge held office during the first war. Dalhousie was Governor-General during the second."
+    },
+    "hi": {
+      "stem": "1845 में खालसा सेना के सतलुज पार करने के समय गवर्नर-जनरल कौन थे?",
+      "options": [
+        "लॉर्ड ऑकलैंड",
+        "लॉर्ड एलनबरो",
+        "हेनरी हार्डिंग",
+        "लॉर्ड डलहौज़ी"
+      ],
+      "explanation": "पहले युद्ध में हार्डिंग गवर्नर-जनरल थे। दूसरे युद्ध के समय यह पद डलहौज़ी के पास था।"
+    },
+    "pa": {
+      "stem": "1845 ਵਿੱਚ ਖ਼ਾਲਸਾ ਫ਼ੌਜ ਦੇ ਸਤਲੁਜ ਪਾਰ ਕਰਨ ਵੇਲੇ ਗਵਰਨਰ-ਜਨਰਲ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਲਾਰਡ ਆਕਲੈਂਡ",
+        "ਲਾਰਡ ਐਲਨਬਰੋ",
+        "ਹੈਨਰੀ ਹਾਰਡਿੰਗ",
+        "ਲਾਰਡ ਡਲਹੌਜ਼ੀ"
+      ],
+      "explanation": "ਪਹਿਲੀ ਜੰਗ ਵੇਲੇ ਹਾਰਡਿੰਗ ਗਵਰਨਰ-ਜਨਰਲ ਸੀ। ਦੂਜੀ ਜੰਗ ਵੇਲੇ ਇਹ ਅਹੁਦਾ ਡਲਹੌਜ਼ੀ ਕੋਲ ਸੀ।"
+    }
+  },
+  {
+    "id": 202,
+    "ql": 105,
+    "difficulty": "Medium",
+    "sources": [
+      "FIRST"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which garrison were Gough and Hardinge moving to reinforce when they met Lal Singh at Mudki?",
+      "options": [
+        "Karnal",
+        "Ferozepur",
+        "Ludhiana",
+        "Ambala"
+      ],
+      "explanation": "Their destination was Ferozepur. The encounter at Mudki took place on the way there in December 1845."
+    },
+    "hi": {
+      "stem": "मुदकी में लाल सिंह से सामना होने पर गफ़ और हार्डिंग किस छावनी की मदद के लिए जा रहे थे?",
+      "options": [
+        "करनाल",
+        "फ़िरोज़पुर",
+        "लुधियाना",
+        "अंबाला"
+      ],
+      "explanation": "वे फ़िरोज़पुर जा रहे थे। रास्ते में दिसंबर 1845 में मुदकी की लड़ाई हुई।"
+    },
+    "pa": {
+      "stem": "ਮੁਦਕੀ ਵਿੱਚ ਲਾਲ ਸਿੰਘ ਨਾਲ ਟਾਕਰਾ ਹੋਣ ਵੇਲੇ ਗਫ਼ ਤੇ ਹਾਰਡਿੰਗ ਕਿਹੜੀ ਛਾਉਣੀ ਦੀ ਮਦਦ ਲਈ ਜਾ ਰਹੇ ਸਨ?",
+      "options": [
+        "ਕਰਨਾਲ",
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਲੁਧਿਆਣਾ",
+        "ਅੰਬਾਲਾ"
+      ],
+      "explanation": "ਉਹ ਫ਼ਿਰੋਜ਼ਪੁਰ ਜਾ ਰਹੇ ਸਨ। ਰਾਹ ਵਿੱਚ ਦਸੰਬਰ 1845 ਵਿੱਚ ਮੁਦਕੀ ਦੀ ਲੜਾਈ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 203,
+    "ql": 105,
+    "difficulty": "Medium",
+    "sources": [
+      "FIRST"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who was the British commander-in-chief in India during both Anglo-Sikh wars up to the victory at Gujrat?",
+      "options": [
+        "Charles Napier",
+        "William Whish",
+        "Harry Smith",
+        "Hugh Gough"
+      ],
+      "explanation": "Gough commanded at Mudki in 1845 and at Gujrat in 1849. Harry Smith led the separate force at Aliwal."
+    },
+    "hi": {
+      "stem": "दोनों अंग्रेज़-सिख युद्धों में गुजरात की जीत तक भारत में अंग्रेज़ सेना के प्रधान सेनापति कौन थे?",
+      "options": [
+        "चार्ल्स नेपियर",
+        "विलियम विश",
+        "हैरी स्मिथ",
+        "ह्यू गफ़"
+      ],
+      "explanation": "1845 में मुदकी और 1849 में गुजरात में गफ़ ने कमान संभाली। अलीवाल में अलग टुकड़ी का नेतृत्व हैरी स्मिथ ने किया।"
+    },
+    "pa": {
+      "stem": "ਦੋਵਾਂ ਅੰਗਰੇਜ਼-ਸਿੱਖ ਜੰਗਾਂ ਦੌਰਾਨ ਗੁਜਰਾਤ ਦੀ ਜਿੱਤ ਤੱਕ ਭਾਰਤ ਵਿੱਚ ਅੰਗਰੇਜ਼ ਫ਼ੌਜ ਦਾ ਮੁਖੀ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਚਾਰਲਸ ਨੇਪੀਅਰ",
+        "ਵਿਲੀਅਮ ਵਿਸ਼",
+        "ਹੈਰੀ ਸਮਿੱਥ",
+        "ਹਿਊ ਗਫ਼"
+      ],
+      "explanation": "1845 ਵਿੱਚ ਮੁਦਕੀ ਤੇ 1849 ਵਿੱਚ ਗੁਜਰਾਤ ਵਿਖੇ ਗਫ਼ ਨੇ ਕਮਾਨ ਸੰਭਾਲੀ। ਆਲੀਵਾਲ ਵਿੱਚ ਵੱਖਰੀ ਟੁਕੜੀ ਦੀ ਅਗਵਾਈ ਹੈਰੀ ਸਮਿੱਥ ਨੇ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 204,
+    "ql": 106,
+    "difficulty": "Medium",
+    "sources": [
+      "ALIWAL"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which British fort was the target of Ranjodh Singh’s diversion during the build-up to Sobraon?",
+      "options": [
+        "Ferozepur",
+        "Attock",
+        "Ludhiana",
+        "Phillaur"
+      ],
+      "explanation": "The target was Ludhiana fort. The advance also threatened British supply lines while the main Sikh force held Sobraon."
+    },
+    "hi": {
+      "stem": "सभराओं की लड़ाई से पहले अंग्रेज़ों का ध्यान बाँटने के लिए रणजोध सिंह को किस किले पर हमला करना था?",
+      "options": [
+        "फ़िरोज़पुर",
+        "अटक",
+        "लुधियाना",
+        "फिल्लौर"
+      ],
+      "explanation": "निशाना लुधियाना का किला था। इससे अंग्रेज़ों की रसद को भी ख़तरा हुआ जबकि मुख्य सिख सेना सभराओं में थी।"
+    },
+    "pa": {
+      "stem": "ਸਭਰਾਉਂ ਦੀ ਲੜਾਈ ਤੋਂ ਪਹਿਲਾਂ ਅੰਗਰੇਜ਼ਾਂ ਦਾ ਧਿਆਨ ਵੰਡਣ ਲਈ ਰਣਜੋਧ ਸਿੰਘ ਨੇ ਕਿਹੜੇ ਕਿਲ੍ਹੇ ਉੱਤੇ ਹਮਲਾ ਕਰਨਾ ਸੀ?",
+      "options": [
+        "ਫ਼ਿਰੋਜ਼ਪੁਰ",
+        "ਅਟਕ",
+        "ਲੁਧਿਆਣਾ",
+        "ਫਿਲੌਰ"
+      ],
+      "explanation": "ਨਿਸ਼ਾਨਾ ਲੁਧਿਆਣੇ ਦਾ ਕਿਲ੍ਹਾ ਸੀ। ਇਸ ਨਾਲ ਅੰਗਰੇਜ਼ਾਂ ਦੀ ਰਸਦ ਨੂੰ ਵੀ ਖ਼ਤਰਾ ਪਿਆ ਜਦੋਂ ਮੁੱਖ ਸਿੱਖ ਫ਼ੌਜ ਸਭਰਾਉਂ ਵਿੱਚ ਸੀ।"
+    }
+  },
+  {
+    "id": 205,
+    "ql": 106,
+    "difficulty": "Medium",
+    "sources": [
+      "ALIWAL"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "At Aliwal, what lay directly behind the Sikh line and restricted its retreat?",
+      "options": [
+        "Sutlej",
+        "Chenab",
+        "Ravi",
+        "Beas"
+      ],
+      "explanation": "The Sutlej ran behind the line from Aliwal to Bhundri. Retreating troops had to find a crossing."
+    },
+    "hi": {
+      "stem": "अलीवाल में सिख सेना की पंक्ति के ठीक पीछे किस प्राकृतिक बाधा से पीछे हटना कठिन हुआ?",
+      "options": [
+        "सतलुज",
+        "चिनाब",
+        "रावी",
+        "ब्यास"
+      ],
+      "explanation": "अलीवाल से भुंदड़ी तक सिख मोर्चे के पीछे सतलुज था। पीछे हटने के लिए नदी पार करने का रास्ता ढूँढ़ना पड़ा।"
+    },
+    "pa": {
+      "stem": "ਆਲੀਵਾਲ ਵਿੱਚ ਸਿੱਖ ਫ਼ੌਜ ਦੇ ਪਿੱਛੇ ਕਿਹੜੀ ਕੁਦਰਤੀ ਰੁਕਾਵਟ ਕਾਰਨ ਪਿੱਛੇ ਹਟਣਾ ਔਖਾ ਸੀ?",
+      "options": [
+        "ਸਤਲੁਜ",
+        "ਝਨਾਂ",
+        "ਰਾਵੀ",
+        "ਬਿਆਸ"
+      ],
+      "explanation": "ਆਲੀਵਾਲ ਤੋਂ ਭੂੰਦੜੀ ਤੱਕ ਸਿੱਖ ਮੋਰਚੇ ਪਿੱਛੇ ਸਤਲੁਜ ਸੀ। ਪਿੱਛੇ ਹਟਣ ਲਈ ਦਰਿਆ ਪਾਰ ਕਰਨ ਦਾ ਰਾਹ ਲੱਭਣਾ ਪਿਆ।"
+    }
+  },
+  {
+    "id": 206,
+    "ql": 107,
+    "difficulty": "Medium",
+    "sources": [
+      "LAHORE"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Under Article VII of the March 1846 Lahore treaty, what was the ordinary ceiling on regular infantry if each of the 25 battalions had 800 men?",
+      "options": [
+        "20,000",
+        "12,000",
+        "25,000",
+        "32,000"
+      ],
+      "explanation": "The infantry ceiling was 25 × 800 = 20,000. The separate allowance of 12,000 cavalry does not enter this calculation."
+    },
+    "hi": {
+      "stem": "मार्च 1846 की लाहौर संधि की धारा 7 के अनुसार 800 सैनिकों की 25 बटालियनों में नियमित पैदल सेना की सामान्य अधिकतम संख्या कितनी थी?",
+      "options": [
+        "20,000",
+        "12,000",
+        "25,000",
+        "32,000"
+      ],
+      "explanation": "पैदल सेना की सीमा 25 × 800 = 20,000 थी। 12,000 घुड़सवारों की सीमा अलग थी।"
+    },
+    "pa": {
+      "stem": "ਮਾਰਚ 1846 ਦੀ ਲਾਹੌਰ ਸੰਧੀ ਦੀ ਧਾਰਾ 7 ਅਨੁਸਾਰ 800 ਜਵਾਨਾਂ ਦੀਆਂ 25 ਬਟਾਲੀਅਨਾਂ ਵਿੱਚ ਰੈਗੂਲਰ ਪੈਦਲ ਫ਼ੌਜ ਦੀ ਆਮ ਹੱਦ ਕਿੰਨੀ ਸੀ?",
+      "options": [
+        "20,000",
+        "12,000",
+        "25,000",
+        "32,000"
+      ],
+      "explanation": "ਪੈਦਲ ਫ਼ੌਜ ਦੀ ਹੱਦ 25 × 800 = 20,000 ਸੀ। 12,000 ਘੋੜਸਵਾਰਾਂ ਦੀ ਹੱਦ ਵੱਖਰੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 207,
+    "ql": 107,
+    "difficulty": "Medium",
+    "sources": [
+      "LAHORE"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Whose consent did Lahore need to exceed the regular army limit under the Treaty of Lahore of 1846?",
+      "options": [
+        "The Nawab of Bahawalpur",
+        "The British Government",
+        "The Maharaja of Jammu",
+        "The Amir of Kabul"
+      ],
+      "explanation": "The British Government had to agree to an increase. The extra troops were to be released when the special need ended."
+    },
+    "hi": {
+      "stem": "1846 की लाहौर संधि के अनुसार नियमित सेना की तय सीमा बढ़ाने के लिए किसकी सहमति चाहिए थी?",
+      "options": [
+        "बहावलपुर के नवाब",
+        "अंग्रेज़ सरकार",
+        "जम्मू के महाराजा",
+        "काबुल के अमीर"
+      ],
+      "explanation": "अंग्रेज़ सरकार की सहमति ज़रूरी थी। विशेष ज़रूरत पूरी होने पर सेना को फिर तय सीमा में लाना था।"
+    },
+    "pa": {
+      "stem": "1846 ਦੀ ਲਾਹੌਰ ਸੰਧੀ ਅਨੁਸਾਰ ਰੈਗੂਲਰ ਫ਼ੌਜ ਦੀ ਮਿੱਥੀ ਹੱਦ ਵਧਾਉਣ ਲਈ ਕਿਸ ਦੀ ਸਹਿਮਤੀ ਚਾਹੀਦੀ ਸੀ?",
+      "options": [
+        "ਬਹਾਵਲਪੁਰ ਦੇ ਨਵਾਬ",
+        "ਅੰਗਰੇਜ਼ ਸਰਕਾਰ",
+        "ਜੰਮੂ ਦੇ ਮਹਾਰਾਜੇ",
+        "ਕਾਬੁਲ ਦੇ ਅਮੀਰ"
+      ],
+      "explanation": "ਅੰਗਰੇਜ਼ ਸਰਕਾਰ ਦੀ ਸਹਿਮਤੀ ਲਾਜ਼ਮੀ ਸੀ। ਖ਼ਾਸ ਲੋੜ ਮੁੱਕਣ ’ਤੇ ਫ਼ੌਜ ਮੁੜ ਮਿੱਥੀ ਹੱਦ ਤੱਕ ਘਟਾਉਣੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 208,
+    "ql": 107,
+    "difficulty": "Medium",
+    "sources": [
+      "LAHORE"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Under Article IX of the Lahore treaty of 1846, what share of net receipts from ferries between the two states was due to Lahore?",
+      "options": [
+        "25%",
+        "33⅓%",
+        "50%",
+        "75%"
+      ],
+      "explanation": "Lahore was due half the net proceeds. Management expenses were deducted before the division."
+    },
+    "hi": {
+      "stem": "1846 की लाहौर संधि की धारा 9 के अनुसार दोनों राज्यों के बीच के घाटों की शुद्ध आय का कितना भाग लाहौर को मिलना था?",
+      "options": [
+        "25%",
+        "33⅓%",
+        "50%",
+        "75%"
+      ],
+      "explanation": "लाहौर को आधी शुद्ध आय मिलनी थी। बँटवारे से पहले प्रबंध का खर्च घटाया जाता था।"
+    },
+    "pa": {
+      "stem": "1846 ਦੀ ਲਾਹੌਰ ਸੰਧੀ ਦੀ ਧਾਰਾ 9 ਅਨੁਸਾਰ ਦੋਵਾਂ ਰਾਜਾਂ ਵਿਚਲੇ ਪੱਤਣਾਂ ਦੀ ਸ਼ੁੱਧ ਆਮਦਨ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਲਾਹੌਰ ਨੂੰ ਮਿਲਣਾ ਸੀ?",
+      "options": [
+        "25%",
+        "33⅓%",
+        "50%",
+        "75%"
+      ],
+      "explanation": "ਲਾਹੌਰ ਨੂੰ ਅੱਧੀ ਸ਼ੁੱਧ ਆਮਦਨ ਮਿਲਣੀ ਸੀ। ਵੰਡ ਤੋਂ ਪਹਿਲਾਂ ਪ੍ਰਬੰਧ ਦਾ ਖ਼ਰਚਾ ਕੱਢਿਆ ਜਾਂਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 209,
+    "ql": 108,
+    "difficulty": "Medium",
+    "sources": [
+      "BHAIROWAL"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "At what age was Duleep Singh ordinarily to assume full authority under Article XI of Bhairowal?",
+      "options": [
+        "18",
+        "20",
+        "21",
+        "16"
+      ],
+      "explanation": "The agreement set the age at sixteen, due in September 1854. Annexation in 1849 intervened before that date."
+    },
+    "hi": {
+      "stem": "भैरोंवाल समझौते की धारा 11 के अनुसार सामान्यतः किस उम्र में दलीप सिंह को पूरा अधिकार मिलना था?",
+      "options": [
+        "18",
+        "20",
+        "21",
+        "16"
+      ],
+      "explanation": "समझौते में सोलह वर्ष की उम्र तय थी, जो सितंबर 1854 में पूरी होती। इससे पहले ही 1849 में पंजाब को अंग्रेज़ी राज में मिला लिया गया।"
+    },
+    "pa": {
+      "stem": "ਭੈਰੋਵਾਲ ਸਮਝੌਤੇ ਦੀ ਧਾਰਾ 11 ਅਨੁਸਾਰ ਆਮ ਹਾਲਾਤ ਵਿੱਚ ਦਲੀਪ ਸਿੰਘ ਨੂੰ ਪੂਰਾ ਅਧਿਕਾਰ ਕਿਸ ਉਮਰ ਵਿੱਚ ਮਿਲਣਾ ਸੀ?",
+      "options": [
+        "18",
+        "20",
+        "21",
+        "16"
+      ],
+      "explanation": "ਸਮਝੌਤੇ ਵਿੱਚ ਸੋਲਾਂ ਸਾਲ ਦੀ ਉਮਰ ਮਿੱਥੀ ਸੀ ਜੋ ਸਤੰਬਰ 1854 ਵਿੱਚ ਪੂਰੀ ਹੋਣੀ ਸੀ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਹੀ 1849 ਵਿੱਚ ਪੰਜਾਬ ਅੰਗਰੇਜ਼ੀ ਰਾਜ ਵਿੱਚ ਮਿਲਾ ਲਿਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 210,
+    "ql": 108,
+    "difficulty": "Medium",
+    "sources": [
+      "BHAIROWAL"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which official was named in the original Council of Regency under Article V of Bhairowal?",
+      "options": [
+        "Maharaja Gulab Singh",
+        "Diwan Dina Nath",
+        "Diwan Mulraj",
+        "Raja Lal Singh"
+      ],
+      "explanation": "Dina Nath was one of the eight members. Tej Singh and Sher Singh Attariwala were also named."
+    },
+    "hi": {
+      "stem": "भैरोंवाल समझौते की धारा 5 में पहली राज परिषद के सदस्यों में किसका नाम था?",
+      "options": [
+        "महाराजा गुलाब सिंह",
+        "दीवान दीना नाथ",
+        "दीवान मूलराज",
+        "राजा लाल सिंह"
+      ],
+      "explanation": "दीना नाथ आठ सदस्यों में से एक थे। तेज सिंह और शेर सिंह अटारीवाला भी परिषद में थे।"
+    },
+    "pa": {
+      "stem": "ਭੈਰੋਵਾਲ ਸਮਝੌਤੇ ਦੀ ਧਾਰਾ 5 ਵਿੱਚ ਪਹਿਲੀ ਰਾਜ ਪ੍ਰਬੰਧਕ ਕੌਂਸਲ ਦੇ ਮੈਂਬਰਾਂ ਵਿੱਚ ਕਿਸ ਦਾ ਨਾਂ ਸੀ?",
+      "options": [
+        "ਮਹਾਰਾਜਾ ਗੁਲਾਬ ਸਿੰਘ",
+        "ਦੀਵਾਨ ਦੀਨਾ ਨਾਥ",
+        "ਦੀਵਾਨ ਮੂਲ ਰਾਜ",
+        "ਰਾਜਾ ਲਾਲ ਸਿੰਘ"
+      ],
+      "explanation": "ਦੀਨਾ ਨਾਥ ਅੱਠ ਮੈਂਬਰਾਂ ਵਿੱਚੋਂ ਇੱਕ ਸਨ। ਤੇਜ ਸਿੰਘ ਤੇ ਸ਼ੇਰ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ ਵੀ ਕੌਂਸਲ ਵਿੱਚ ਸਨ।"
+    }
+  },
+  {
+    "id": 211,
+    "ql": 108,
+    "difficulty": "Medium",
+    "sources": [
+      "BHAIROWAL"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "How much was set aside annually for the Maharani and her dependants under Article X of Bhairowal?",
+      "options": [
+        "₹1,00,000",
+        "₹5,00,000",
+        "₹1,50,000",
+        "₹2,50,000"
+      ],
+      "explanation": "The annual provision was ₹1,50,000. It was separate from the payment for British troops in Article IX."
+    },
+    "hi": {
+      "stem": "भैरोंवाल समझौते की धारा 10 में महारानी और उनके आश्रितों के लिए सालाना कितनी रकम रखी गई?",
+      "options": [
+        "₹1,00,000",
+        "₹5,00,000",
+        "₹1,50,000",
+        "₹2,50,000"
+      ],
+      "explanation": "सालाना रकम डेढ़ लाख रुपये थी। धारा 9 में अंग्रेज़ सेना का खर्च अलग से तय था।"
+    },
+    "pa": {
+      "stem": "ਭੈਰੋਵਾਲ ਸਮਝੌਤੇ ਦੀ ਧਾਰਾ 10 ਅਨੁਸਾਰ ਮਹਾਰਾਣੀ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਪਰਿਵਾਰ ਦੇ ਗੁਜ਼ਾਰੇ ਲਈ ਸਾਲਾਨਾ ਕਿੰਨੀ ਰਕਮ ਰੱਖੀ ਗਈ?",
+      "options": [
+        "₹1,00,000",
+        "₹5,00,000",
+        "₹1,50,000",
+        "₹2,50,000"
+      ],
+      "explanation": "ਸਾਲਾਨਾ ਰਕਮ ਡੇਢ ਲੱਖ ਰੁਪਏ ਸੀ। ਧਾਰਾ 9 ਵਿੱਚ ਅੰਗਰੇਜ਼ ਫ਼ੌਜ ਦਾ ਖ਼ਰਚਾ ਵੱਖਰਾ ਮਿੱਥਿਆ ਗਿਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 212,
+    "ql": 109,
+    "difficulty": "Medium",
+    "sources": [
+      "SECOND"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which political officer at Bannu raised local troops against Mulraj’s supporters in June 1848?",
+      "options": [
+        "Herbert Edwardes",
+        "Henry Lawrence",
+        "Frederick Currie",
+        "James Abbott"
+      ],
+      "explanation": "Edwardes raised local troops at Bannu. He fought at Kineyri in June before Whish arrived in August."
+    },
+    "hi": {
+      "stem": "जून 1848 में बन्नू के किस राजनीतिक अधिकारी ने मूलराज के समर्थकों के विरुद्ध स्थानीय सैनिक जुटाए?",
+      "options": [
+        "हर्बर्ट एडवर्ड्स",
+        "हेनरी लॉरेंस",
+        "फ़्रेडरिक करी",
+        "जेम्स एबट"
+      ],
+      "explanation": "एडवर्ड्स ने बन्नू में सैनिक जुटाए। अगस्त में विश के आने से पहले उन्होंने जून में किनैरी में लड़ाई लड़ी।"
+    },
+    "pa": {
+      "stem": "ਜੂਨ 1848 ਵਿੱਚ ਬੰਨੂ ਦੇ ਕਿਹੜੇ ਸਿਆਸੀ ਅਫ਼ਸਰ ਨੇ ਮੂਲ ਰਾਜ ਦੇ ਹਮਾਇਤੀਆਂ ਵਿਰੁੱਧ ਸਥਾਨਕ ਫ਼ੌਜ ਇਕੱਠੀ ਕੀਤੀ?",
+      "options": [
+        "ਹਰਬਰਟ ਐਡਵਰਡਜ਼",
+        "ਹੈਨਰੀ ਲਾਰੈਂਸ",
+        "ਫਰੈਡਰਿਕ ਕਰੀ",
+        "ਜੇਮਜ਼ ਐਬਟ"
+      ],
+      "explanation": "ਐਡਵਰਡਜ਼ ਨੇ ਬੰਨੂ ਵਿੱਚ ਫ਼ੌਜ ਇਕੱਠੀ ਕੀਤੀ। ਅਗਸਤ ਵਿੱਚ ਵਿਸ਼ ਦੇ ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਉਸ ਨੇ ਜੂਨ ਵਿੱਚ ਕਿਨੈਰੀ ਵਿੱਚ ਲੜਾਈ ਲੜੀ।"
+    }
+  },
+  {
+    "id": 213,
+    "ql": 109,
+    "difficulty": "Medium",
+    "sources": [
+      "SECOND"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which princely state sent troops to help Edwardes against the Multan rebels in July 1848?",
+      "options": [
+        "Kapurthala",
+        "Bahawalpur",
+        "Patiala",
+        "Nabha"
+      ],
+      "explanation": "The Nawab of Bahawalpur sent troops from south of Multan. They helped Edwardes at Sadusam on 3 July."
+    },
+    "hi": {
+      "stem": "जुलाई 1848 में मुल्तान के विद्रोहियों के विरुद्ध एडवर्ड्स की मदद के लिए किस रियासत ने सेना भेजी?",
+      "options": [
+        "कपूरथला",
+        "बहावलपुर",
+        "पटियाला",
+        "नाभा"
+      ],
+      "explanation": "बहावलपुर के नवाब ने मुल्तान के दक्षिण से सैनिक भेजे। उन्होंने 3 जुलाई को सदूसम में एडवर्ड्स की मदद की।"
+    },
+    "pa": {
+      "stem": "ਜੁਲਾਈ 1848 ਵਿੱਚ ਮੁਲਤਾਨ ਦੇ ਬਾਗ਼ੀਆਂ ਵਿਰੁੱਧ ਐਡਵਰਡਜ਼ ਦੀ ਮਦਦ ਲਈ ਕਿਹੜੀ ਰਿਆਸਤ ਨੇ ਫ਼ੌਜ ਭੇਜੀ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ",
+        "ਬਹਾਵਲਪੁਰ",
+        "ਪਟਿਆਲਾ",
+        "ਨਾਭਾ"
+      ],
+      "explanation": "ਬਹਾਵਲਪੁਰ ਦੇ ਨਵਾਬ ਨੇ ਮੁਲਤਾਨ ਦੇ ਦੱਖਣ ਤੋਂ ਫ਼ੌਜ ਭੇਜੀ। ਇਸ ਨੇ 3 ਜੁਲਾਈ ਨੂੰ ਸਦੂਸਮ ਵਿੱਚ ਐਡਵਰਡਜ਼ ਦੀ ਮਦਦ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 214,
+    "ql": 109,
+    "difficulty": "Medium",
+    "sources": [
+      "SECOND"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who commanded the British siege force sent to Multan in August 1848?",
+      "options": [
+        "Walter Gilbert",
+        "Harry Smith",
+        "William Whish",
+        "John Littler"
+      ],
+      "explanation": "Whish brought a force to join Edwardes. The first siege was lifted when Sher Singh’s troops changed sides in September."
+    },
+    "hi": {
+      "stem": "अगस्त 1848 में मुल्तान की घेराबंदी के लिए भेजी गई अंग्रेज़ सेना की कमान किसके पास थी?",
+      "options": [
+        "वॉल्टर गिल्बर्ट",
+        "हैरी स्मिथ",
+        "विलियम विश",
+        "जॉन लिटलर"
+      ],
+      "explanation": "विश की सेना एडवर्ड्स की मदद के लिए आई। सितंबर में शेर सिंह की सेना के पक्ष बदलने पर पहला घेरा उठाना पड़ा।"
+    },
+    "pa": {
+      "stem": "ਅਗਸਤ 1848 ਵਿੱਚ ਮੁਲਤਾਨ ਦੀ ਘੇਰਾਬੰਦੀ ਲਈ ਭੇਜੀ ਅੰਗਰੇਜ਼ ਫ਼ੌਜ ਦੀ ਕਮਾਨ ਕਿਸ ਕੋਲ ਸੀ?",
+      "options": [
+        "ਵਾਲਟਰ ਗਿਲਬਰਟ",
+        "ਹੈਰੀ ਸਮਿੱਥ",
+        "ਵਿਲੀਅਮ ਵਿਸ਼",
+        "ਜੌਨ ਲਿਟਲਰ"
+      ],
+      "explanation": "ਵਿਸ਼ ਦੀ ਫ਼ੌਜ ਐਡਵਰਡਜ਼ ਦੀ ਮਦਦ ਲਈ ਆਈ। ਸਤੰਬਰ ਵਿੱਚ ਸ਼ੇਰ ਸਿੰਘ ਦੀ ਫ਼ੌਜ ਦੇ ਪਾਸਾ ਬਦਲਣ ਨਾਲ ਪਹਿਲਾ ਘੇਰਾ ਚੁੱਕਣਾ ਪਿਆ।"
+    }
+  },
+  {
+    "id": 215,
+    "ql": 110,
+    "difficulty": "Medium",
+    "sources": [
+      "SECOND"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Near which river was the Battle of Chillianwala fought?",
+      "options": [
+        "Sutlej",
+        "Chenab",
+        "Beas",
+        "Jhelum"
+      ],
+      "explanation": "Chillianwala lies near the Jhelum. The earlier encounter at Ramnagar was on the Chenab."
+    },
+    "hi": {
+      "stem": "चिलियांवाला की लड़ाई किस नदी के पास हुई?",
+      "options": [
+        "सतलुज",
+        "चिनाब",
+        "ब्यास",
+        "झेलम"
+      ],
+      "explanation": "चिलियांवाला झेलम के पास है। इससे पहले रामनगर की लड़ाई चिनाब के किनारे हुई थी।"
+    },
+    "pa": {
+      "stem": "ਚਿੱਲਿਆਂਵਾਲਾ ਦੀ ਲੜਾਈ ਕਿਹੜੇ ਦਰਿਆ ਨੇੜੇ ਹੋਈ?",
+      "options": [
+        "ਸਤਲੁਜ",
+        "ਝਨਾਂ",
+        "ਬਿਆਸ",
+        "ਜੇਹਲਮ"
+      ],
+      "explanation": "ਚਿੱਲਿਆਂਵਾਲਾ ਜੇਹਲਮ ਨੇੜੇ ਹੈ। ਇਸ ਤੋਂ ਪਹਿਲਾਂ ਰਾਮਨਗਰ ਦੀ ਲੜਾਈ ਝਨਾਂ ਕੰਢੇ ਹੋਈ ਸੀ।"
+    }
+  },
+  {
+    "id": 216,
+    "ql": 110,
+    "difficulty": "Medium",
+    "sources": [
+      "SECOND"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which fort’s fall prompted Dalhousie to urge Gough to attack before Sher Singh and Chattar Singh could unite?",
+      "options": [
+        "Phillaur",
+        "Multan",
+        "Attock",
+        "Gobindgarh"
+      ],
+      "explanation": "The fall of Attock made a junction of the two forces more likely. Gough faced Sher Singh at Chillianwala soon afterwards."
+    },
+    "hi": {
+      "stem": "किस किले के हाथ से निकलने पर डलहौज़ी ने गफ़ को शेर सिंह और चतर सिंह की सेनाओं के मिलने से पहले हमला करने को कहा?",
+      "options": [
+        "फिल्लौर",
+        "मुल्तान",
+        "अटक",
+        "गोबिंदगढ़"
+      ],
+      "explanation": "अटक के हाथ से निकलने पर दोनों सेनाओं के मिलने की संभावना बढ़ गई। इसके बाद चिलियांवाला में गफ़ और शेर सिंह का सामना हुआ।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜਾ ਕਿਲ੍ਹਾ ਹੱਥੋਂ ਨਿਕਲਣ ਮਗਰੋਂ ਡਲਹੌਜ਼ੀ ਨੇ ਗਫ਼ ਨੂੰ ਸ਼ੇਰ ਸਿੰਘ ਤੇ ਚਤਰ ਸਿੰਘ ਦੀਆਂ ਫ਼ੌਜਾਂ ਮਿਲਣ ਤੋਂ ਪਹਿਲਾਂ ਹਮਲਾ ਕਰਨ ਲਈ ਕਿਹਾ?",
+      "options": [
+        "ਫਿਲੌਰ",
+        "ਮੁਲਤਾਨ",
+        "ਅਟਕ",
+        "ਗੋਬਿੰਦਗੜ੍ਹ"
+      ],
+      "explanation": "ਅਟਕ ਹੱਥੋਂ ਨਿਕਲਣ ਨਾਲ ਦੋਵਾਂ ਫ਼ੌਜਾਂ ਦੇ ਮਿਲਣ ਦੀ ਸੰਭਾਵਨਾ ਵਧ ਗਈ। ਛੇਤੀ ਹੀ ਚਿੱਲਿਆਂਵਾਲਾ ਵਿੱਚ ਗਫ਼ ਤੇ ਸ਼ੇਰ ਸਿੰਘ ਦਾ ਟਾਕਰਾ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 217,
+    "ql": 110,
+    "difficulty": "Medium",
+    "sources": [
+      "SECOND"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which victory freed Whish’s troops to reinforce Gough before Gujrat?",
+      "options": [
+        "Battle of Sobraon",
+        "Battle of Aliwal",
+        "Capture of Lahore",
+        "Capture of Multan"
+      ],
+      "explanation": "Multan fell on 22 January 1849. Whish then marched north to join Gough before the February battle."
+    },
+    "hi": {
+      "stem": "किस जीत के बाद विश की सेना गुजरात की लड़ाई से पहले गफ़ की मदद के लिए जा सकी?",
+      "options": [
+        "सभराओं की लड़ाई",
+        "अलीवाल की लड़ाई",
+        "लाहौर पर कब्ज़ा",
+        "मुल्तान पर कब्ज़ा"
+      ],
+      "explanation": "22 जनवरी 1849 को मुल्तान पर कब्ज़ा हुआ। इसके बाद विश फ़रवरी की लड़ाई से पहले गफ़ से मिलने उत्तर की ओर बढ़े।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਜਿੱਤ ਮਗਰੋਂ ਵਿਸ਼ ਦੀ ਫ਼ੌਜ ਗੁਜਰਾਤ ਦੀ ਲੜਾਈ ਤੋਂ ਪਹਿਲਾਂ ਗਫ਼ ਦੀ ਮਦਦ ਲਈ ਜਾ ਸਕੀ?",
+      "options": [
+        "ਸਭਰਾਉਂ ਦੀ ਲੜਾਈ",
+        "ਆਲੀਵਾਲ ਦੀ ਲੜਾਈ",
+        "ਲਾਹੌਰ ਉੱਤੇ ਕਬਜ਼ਾ",
+        "ਮੁਲਤਾਨ ਉੱਤੇ ਕਬਜ਼ਾ"
+      ],
+      "explanation": "22 ਜਨਵਰੀ 1849 ਨੂੰ ਮੁਲਤਾਨ ਉੱਤੇ ਕਬਜ਼ਾ ਹੋਇਆ। ਫਿਰ ਵਿਸ਼ ਫ਼ਰਵਰੀ ਦੀ ਲੜਾਈ ਤੋਂ ਪਹਿਲਾਂ ਗਫ਼ ਨੂੰ ਮਿਲਣ ਉੱਤਰ ਵੱਲ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 501,
+    "ql": 105,
+    "difficulty": "Hard",
+    "sources": [
+      "FIRST"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Duleep Singh was a minor in 1845.\n2. The Council of Regency under Bhairowal already governed Lahore before Mudki.\n3. Jind Kaur acted as regent at the outbreak of war.",
+      "options": [
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "explanation": "Jind Kaur acted for her young son in 1845. The council came a year later, in December 1846."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. 1845 में दलीप सिंह नाबालिग थे।\n2. मुदकी से पहले ही भैरोंवाल की राज परिषद लाहौर का शासन चला रही थी।\n3. युद्ध शुरू होने पर जिंद कौर राजप्रतिनिधि थीं।",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "1845 में जिंद कौर अपने नाबालिग बेटे की ओर से शासन संभाल रही थीं। परिषद एक साल बाद दिसंबर 1846 में बनी।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. 1845 ਵਿੱਚ ਦਲੀਪ ਸਿੰਘ ਨਾਬਾਲਗ ਸਨ।\n2. ਮੁਦਕੀ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਭੈਰੋਵਾਲ ਦੀ ਕੌਂਸਲ ਲਾਹੌਰ ਦਾ ਰਾਜ ਚਲਾ ਰਹੀ ਸੀ।\n3. ਜੰਗ ਸ਼ੁਰੂ ਹੋਣ ਵੇਲੇ ਜਿੰਦ ਕੌਰ ਦਲੀਪ ਸਿੰਘ ਦੀ ਥਾਂ ਰਾਜ ਸੰਭਾਲ ਰਹੇ ਸਨ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "1845 ਵਿੱਚ ਜਿੰਦ ਕੌਰ ਆਪਣੇ ਨਾਬਾਲਗ ਪੁੱਤਰ ਦੀ ਥਾਂ ਰਾਜ ਸੰਭਾਲ ਰਹੇ ਸਨ। ਕੌਂਸਲ ਇੱਕ ਸਾਲ ਬਾਅਦ ਦਸੰਬਰ 1846 ਵਿੱਚ ਬਣੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 502,
+    "ql": 105,
+    "difficulty": "Hard",
+    "sources": [
+      "FIRST"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Duleep Singh takes the throne\n2. Battle of Mudki\n3. Death of Ranjit Singh\n4. Khalsa crosses the Sutlej in December 1845",
+      "options": [
+        "2 → 1 → 4 → 3",
+        "3 → 1 → 4 → 2",
+        "2 → 4 → 1 → 3",
+        "4 → 1 → 3 → 2"
+      ],
+      "explanation": "Ranjit Singh died in 1839 and Duleep Singh became Maharaja in 1843. The crossing preceded Mudki in December 1845."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. दलीप सिंह का गद्दी पर बैठना\n2. मुदकी का युद्ध\n3. रणजीत सिंह की मृत्यु\n4. दिसंबर 1845 में खालसा सेना का सतलुज पार करना",
+      "options": [
+        "2 → 1 → 4 → 3",
+        "3 → 1 → 4 → 2",
+        "2 → 4 → 1 → 3",
+        "4 → 1 → 3 → 2"
+      ],
+      "explanation": "रणजीत सिंह की मृत्यु 1839 में हुई और दलीप सिंह 1843 में महाराजा बने। दिसंबर 1845 में सतलुज पार करने के बाद मुदकी की लड़ाई हुई।"
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਦਲੀਪ ਸਿੰਘ ਦਾ ਗੱਦੀ ਉੱਤੇ ਬੈਠਣਾ\n2. ਮੁਦਕੀ ਦੀ ਲੜਾਈ\n3. ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਮੌਤ\n4. ਦਸੰਬਰ 1845 ਵਿੱਚ ਖ਼ਾਲਸਾ ਫ਼ੌਜ ਦਾ ਸਤਲੁਜ ਪਾਰ ਕਰਨਾ",
+      "options": [
+        "2 → 1 → 4 → 3",
+        "3 → 1 → 4 → 2",
+        "2 → 4 → 1 → 3",
+        "4 → 1 → 3 → 2"
+      ],
+      "explanation": "ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਮੌਤ 1839 ਵਿੱਚ ਹੋਈ ਤੇ ਦਲੀਪ ਸਿੰਘ 1843 ਵਿੱਚ ਮਹਾਰਾਜਾ ਬਣੇ। ਦਸੰਬਰ 1845 ਵਿੱਚ ਸਤਲੁਜ ਪਾਰ ਕਰਨ ਮਗਰੋਂ ਮੁਦਕੀ ਦੀ ਲੜਾਈ ਹੋਈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 503,
+    "ql": 106,
+    "difficulty": "Hard",
+    "sources": [
+      "ALIWAL",
+      "FIRST"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Aliwal preceded Baddowal.\n2. Ranjodh Singh threatened British supplies near Ludhiana.\n3. Smith rejoined Gough after Aliwal.",
+      "options": [
+        "1 and 2 only",
+        "1, 2 and 3",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "explanation": "Baddowal came on 21 January and Aliwal on 28 January. With the threat to supplies reduced, Smith joined Gough before Sobraon."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. अलीवाल की लड़ाई बद्दोवाल से पहले हुई।\n2. रणजोध सिंह ने लुधियाना के पास अंग्रेज़ों की रसद को ख़तरे में डाला।\n3. अलीवाल के बाद स्मिथ फिर गफ़ की सेना से मिले।",
+      "options": [
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "केवल 1 और 3",
+        "केवल 2 और 3"
+      ],
+      "explanation": "बद्दोवाल 21 जनवरी को और अलीवाल 28 जनवरी को हुआ। रसद का ख़तरा घटने पर स्मिथ सभराओं से पहले गफ़ से मिले।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਆਲੀਵਾਲ ਦੀ ਲੜਾਈ ਬੱਦੋਵਾਲ ਤੋਂ ਪਹਿਲਾਂ ਹੋਈ।\n2. ਰਣਜੋਧ ਸਿੰਘ ਨੇ ਲੁਧਿਆਣੇ ਨੇੜੇ ਅੰਗਰੇਜ਼ਾਂ ਦੀ ਰਸਦ ਨੂੰ ਖ਼ਤਰੇ ਵਿੱਚ ਪਾਇਆ।\n3. ਆਲੀਵਾਲ ਮਗਰੋਂ ਸਮਿੱਥ ਮੁੜ ਗਫ਼ ਦੀ ਫ਼ੌਜ ਨਾਲ ਜਾ ਰਲਿਆ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਬੱਦੋਵਾਲ ਦੀ ਲੜਾਈ 21 ਜਨਵਰੀ ਤੇ ਆਲੀਵਾਲ ਦੀ 28 ਜਨਵਰੀ ਨੂੰ ਹੋਈ। ਰਸਦ ਦਾ ਖ਼ਤਰਾ ਘਟਣ ’ਤੇ ਸਮਿੱਥ ਸਭਰਾਉਂ ਤੋਂ ਪਹਿਲਾਂ ਗਫ਼ ਨਾਲ ਰਲ ਗਿਆ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 504,
+    "ql": 106,
+    "difficulty": "Hard",
+    "sources": [
+      "ALIWAL",
+      "FIRST"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Death of Sham Singh Attariwala\n2. Battle of Ferozeshah\n3. Battle of Aliwal\n4. Clash at Baddowal",
+      "options": [
+        "1 → 4 → 3 → 2",
+        "2 → 4 → 3 → 1",
+        "3 → 4 → 2 → 1",
+        "2 → 1 → 3 → 4"
+      ],
+      "explanation": "Ferozeshah was fought in December. Baddowal and Aliwal followed in January, and Sham Singh fell at Sobraon in February."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. शाम सिंह अटारीवाला की मृत्यु\n2. फ़िरोज़शाह की लड़ाई\n3. अलीवाल की लड़ाई\n4. बद्दोवाल की झड़प",
+      "options": [
+        "1 → 4 → 3 → 2",
+        "2 → 4 → 3 → 1",
+        "3 → 4 → 2 → 1",
+        "2 → 1 → 3 → 4"
+      ],
+      "explanation": "दिसंबर में फ़िरोज़शाह और जनवरी में बद्दोवाल फिर अलीवाल की लड़ाइयाँ हुईं। शाम सिंह फ़रवरी में सभराओं में शहीद हुए।"
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਸ਼ਾਮ ਸਿੰਘ ਅਟਾਰੀਵਾਲਾ ਦੀ ਸ਼ਹੀਦੀ\n2. ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ ਦੀ ਲੜਾਈ\n3. ਆਲੀਵਾਲ ਦੀ ਲੜਾਈ\n4. ਬੱਦੋਵਾਲ ਦੀ ਝੜਪ",
+      "options": [
+        "1 → 4 → 3 → 2",
+        "2 → 4 → 3 → 1",
+        "3 → 4 → 2 → 1",
+        "2 → 1 → 3 → 4"
+      ],
+      "explanation": "ਦਸੰਬਰ ਵਿੱਚ ਫ਼ਿਰੋਜ਼ਸ਼ਾਹ ਤੇ ਜਨਵਰੀ ਵਿੱਚ ਪਹਿਲਾਂ ਬੱਦੋਵਾਲ ਫਿਰ ਆਲੀਵਾਲ ਦੀ ਲੜਾਈ ਹੋਈ। ਸ਼ਾਮ ਸਿੰਘ ਫ਼ਰਵਰੀ ਵਿੱਚ ਸਭਰਾਉਂ ਵਿਖੇ ਸ਼ਹੀਦ ਹੋਏ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 505,
+    "ql": 107,
+    "difficulty": "Hard",
+    "sources": [
+      "LAHORE",
+      "AMRITSAR"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. The indemnity demanded from Lahore was 150 lakh rupees.\n2. The cash component under Article V was 50 lakh rupees.\n3. Gulab Singh’s payment of 75 lakh rupees under the Amritsar treaty was an annual levy.",
+      "options": [
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "explanation": "Lahore owed 50 lakh in cash and ceded hill territories for the balance. Gulab Singh’s 75 lakh was a separate purchase payment."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. लाहौर से 150 लाख रुपये का हरजाना माँगा गया।\n2. धारा 5 के तहत नकद राशि 50 लाख रुपये थी।\n3. अमृतसर संधि में गुलाब सिंह का 75 लाख रुपये का भुगतान सालाना था।",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "लाहौर ने 50 लाख नकद देने थे और शेष के बदले पहाड़ी इलाके दिए। गुलाब सिंह के 75 लाख खरीद की अलग रकम थी।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਲਾਹੌਰ ਤੋਂ 150 ਲੱਖ ਰੁਪਏ ਹਰਜਾਨਾ ਮੰਗਿਆ ਗਿਆ।\n2. ਧਾਰਾ 5 ਹੇਠ ਨਕਦ ਰਕਮ 50 ਲੱਖ ਰੁਪਏ ਸੀ।\n3. ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ ਵਿੱਚ ਗੁਲਾਬ ਸਿੰਘ ਦਾ 75 ਲੱਖ ਰੁਪਏ ਦਾ ਭੁਗਤਾਨ ਸਾਲਾਨਾ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਲਾਹੌਰ ਨੇ 50 ਲੱਖ ਨਕਦ ਦੇਣੇ ਸਨ ਤੇ ਬਾਕੀ ਬਦਲੇ ਪਹਾੜੀ ਇਲਾਕੇ ਦਿੱਤੇ। ਗੁਲਾਬ ਸਿੰਘ ਦੇ 75 ਲੱਖ ਖ਼ਰੀਦ ਦੀ ਵੱਖਰੀ ਰਕਮ ਸੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 506,
+    "ql": 107,
+    "difficulty": "Hard",
+    "sources": [
+      "LAHORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Under the March 1846 Treaty of Lahore, which statements are correct?\n1. Article IX gave the British control over specified river tolls and ferries.\n2. Lahore government boats could no longer carry passengers.\n3. Ferry management costs were deducted before sharing receipts.",
+      "options": [
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "The March 1846 agreement protected Lahore’s passenger and trade traffic. British control of tolls and division of net ferry income were separate provisions."
+    },
+    "hi": {
+      "stem": "मार्च 1846 की लाहौर संधि के अनुसार कौन से कथन सही हैं?\n1. धारा 9 ने तय नदी मार्गों पर चुंगी और घाटों का नियंत्रण अंग्रेज़ों को दिया।\n2. लाहौर सरकार की नावें अब यात्री नहीं ले जा सकती थीं।\n3. आय बाँटने से पहले घाटों के प्रबंध का खर्च घटता था।",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "मार्च 1846 की संधि में लाहौर की नावों को यात्री और सामान ले जाने की छूट थी। चुंगी पर नियंत्रण और शुद्ध आय का बँटवारा अलग शर्तें थीं।"
+    },
+    "pa": {
+      "stem": "ਮਾਰਚ 1846 ਦੀ ਲਾਹੌਰ ਸੰਧੀ ਅਨੁਸਾਰ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਧਾਰਾ 9 ਨੇ ਮਿੱਥੇ ਦਰਿਆਈ ਰਾਹਾਂ ਉੱਤੇ ਚੁੰਗੀ ਤੇ ਪੱਤਣਾਂ ਦਾ ਕੰਟਰੋਲ ਅੰਗਰੇਜ਼ਾਂ ਨੂੰ ਦਿੱਤਾ।\n2. ਲਾਹੌਰ ਸਰਕਾਰ ਦੀਆਂ ਬੇੜੀਆਂ ਹੁਣ ਸਵਾਰੀਆਂ ਨਹੀਂ ਲਿਜਾ ਸਕਦੀਆਂ ਸਨ।\n3. ਆਮਦਨ ਵੰਡਣ ਤੋਂ ਪਹਿਲਾਂ ਪੱਤਣਾਂ ਦੇ ਪ੍ਰਬੰਧ ਦਾ ਖ਼ਰਚਾ ਕੱਢਿਆ ਜਾਂਦਾ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਮਾਰਚ 1846 ਦੀ ਸੰਧੀ ਵਿੱਚ ਲਾਹੌਰ ਦੀਆਂ ਬੇੜੀਆਂ ਨੂੰ ਸਵਾਰੀਆਂ ਤੇ ਮਾਲ ਲਿਜਾਣ ਦੀ ਖੁੱਲ੍ਹ ਸੀ। ਚੁੰਗੀ ਦਾ ਕੰਟਰੋਲ ਤੇ ਸ਼ੁੱਧ ਆਮਦਨ ਦੀ ਵੰਡ ਵੱਖਰੀਆਂ ਸ਼ਰਤਾਂ ਸਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 507,
+    "ql": 108,
+    "difficulty": "Hard",
+    "sources": [
+      "BHAIROWAL"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Bhairowal abolished the Lahore monarchy.\n2. The council had to consult the British Resident.\n3. The Governor-General could station British soldiers in Lahore’s forts.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "explanation": "Duleep Singh remained Maharaja. Articles VI and VIII provided for consultation and military occupation of posts respectively."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. भैरोंवाल समझौते ने लाहौर में राजतंत्र समाप्त कर दिया।\n2. परिषद को अंग्रेज़ रेज़िडेंट से सलाह करनी थी।\n3. गवर्नर-जनरल लाहौर राज्य के किलों में अंग्रेज़ सैनिक रख सकता था।",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "दलीप सिंह महाराजा बने रहे। धारा 6 में सलाह और धारा 8 में किलों पर सेना रखने का प्रावधान था।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਭੈਰੋਵਾਲ ਸਮਝੌਤੇ ਨੇ ਲਾਹੌਰ ਦੀ ਰਾਜਸ਼ਾਹੀ ਖ਼ਤਮ ਕਰ ਦਿੱਤੀ।\n2. ਕੌਂਸਲ ਨੇ ਅੰਗਰੇਜ਼ ਰੈਜ਼ੀਡੈਂਟ ਨਾਲ ਸਲਾਹ ਕਰਨੀ ਸੀ।\n3. ਗਵਰਨਰ-ਜਨਰਲ ਲਾਹੌਰ ਰਾਜ ਦੇ ਕਿਲ੍ਹਿਆਂ ਵਿੱਚ ਅੰਗਰੇਜ਼ ਫ਼ੌਜੀ ਰੱਖ ਸਕਦਾ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਦਲੀਪ ਸਿੰਘ ਮਹਾਰਾਜਾ ਬਣੇ ਰਹੇ। ਧਾਰਾ 6 ਵਿੱਚ ਸਲਾਹ ਕਰਨ ਤੇ ਧਾਰਾ 8 ਵਿੱਚ ਕਿਲ੍ਹਿਆਂ ਵਿੱਚ ਫ਼ੌਜ ਰੱਖਣ ਦੀ ਸ਼ਰਤ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 508,
+    "ql": 108,
+    "difficulty": "Hard",
+    "sources": [
+      "BHAIROWAL"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Bhairowal provided for two annual instalments for troop expenses.\n2. The first instalment was 13.2 lakh rupees.\n3. The second instalment was larger than the first.",
+      "options": [
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "explanation": "Article IX split 22 lakh into 13.2 lakh and 8.8 lakh. The first instalment therefore covered 60% of the annual amount."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. भैरोंवाल में सेना का सालाना खर्च दो किस्तों में देना था।\n2. पहली किस्त 13.2 लाख रुपये थी।\n3. दूसरी किस्त पहली से बड़ी थी।",
+      "options": [
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3"
+      ],
+      "explanation": "धारा 9 ने 22 लाख को 13.2 लाख और 8.8 लाख में बाँटा। पहली किस्त सालाना रकम का 60% थी।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਭੈਰੋਵਾਲ ਵਿੱਚ ਫ਼ੌਜ ਦਾ ਸਾਲਾਨਾ ਖ਼ਰਚਾ ਦੋ ਕਿਸ਼ਤਾਂ ਵਿੱਚ ਦੇਣਾ ਸੀ।\n2. ਪਹਿਲੀ ਕਿਸ਼ਤ 13.2 ਲੱਖ ਰੁਪਏ ਸੀ।\n3. ਦੂਜੀ ਕਿਸ਼ਤ ਪਹਿਲੀ ਤੋਂ ਵੱਡੀ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਧਾਰਾ 9 ਨੇ 22 ਲੱਖ ਨੂੰ 13.2 ਲੱਖ ਤੇ 8.8 ਲੱਖ ਵਿੱਚ ਵੰਡਿਆ। ਪਹਿਲੀ ਕਿਸ਼ਤ ਸਾਲਾਨਾ ਰਕਮ ਦਾ 60% ਸੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 509,
+    "ql": 109,
+    "difficulty": "Hard",
+    "sources": [
+      "SECOND"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Sher Singh changes sides at Multan\n2. Whish arrives at Multan\n3. Murder of Vans Agnew and Anderson\n4. Edwardes fights at Kineyri",
+      "options": [
+        "1 → 2 → 4 → 3",
+        "3 → 4 → 2 → 1",
+        "3 → 2 → 4 → 1",
+        "3 → 1 → 2 → 4"
+      ],
+      "explanation": "The murders occurred in April 1848 and Kineyri followed in June. Whish arrived in August before Sher Singh changed sides in September."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. मुल्तान में शेर सिंह का पक्ष बदलना\n2. विश का मुल्तान पहुँचना\n3. वैंस एग्न्यू और एंडरसन की हत्या\n4. किनैरी में एडवर्ड्स की लड़ाई",
+      "options": [
+        "1 → 2 → 4 → 3",
+        "3 → 4 → 2 → 1",
+        "3 → 2 → 4 → 1",
+        "3 → 1 → 2 → 4"
+      ],
+      "explanation": "हत्याएँ अप्रैल 1848 में हुईं और किनैरी की लड़ाई जून में हुई। अगस्त में विश आए और सितंबर में शेर सिंह ने पक्ष बदला।"
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਮੁਲਤਾਨ ਵਿੱਚ ਸ਼ੇਰ ਸਿੰਘ ਦਾ ਪਾਸਾ ਬਦਲਣਾ\n2. ਵਿਸ਼ ਦਾ ਮੁਲਤਾਨ ਪਹੁੰਚਣਾ\n3. ਵੈਨਜ਼ ਐਗਨਿਊ ਤੇ ਐਂਡਰਸਨ ਦਾ ਕਤਲ\n4. ਕਿਨੈਰੀ ਵਿੱਚ ਐਡਵਰਡਜ਼ ਦੀ ਲੜਾਈ",
+      "options": [
+        "1 → 2 → 4 → 3",
+        "3 → 4 → 2 → 1",
+        "3 → 2 → 4 → 1",
+        "3 → 1 → 2 → 4"
+      ],
+      "explanation": "ਕਤਲ ਅਪਰੈਲ 1848 ਵਿੱਚ ਹੋਏ ਤੇ ਕਿਨੈਰੀ ਦੀ ਲੜਾਈ ਜੂਨ ਵਿੱਚ ਹੋਈ। ਅਗਸਤ ਵਿੱਚ ਵਿਸ਼ ਆਇਆ ਤੇ ਸਤੰਬਰ ਵਿੱਚ ਸ਼ੇਰ ਸਿੰਘ ਨੇ ਪਾਸਾ ਬਦਲਿਆ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 510,
+    "ql": 109,
+    "difficulty": "Hard",
+    "sources": [
+      "SECOND"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Sher Singh initially joined the force besieging Multan.\n2. Mulraj surrendered before Ramnagar.\n3. Heavy guns helped breach Multan’s walls.",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "Sher Singh changed sides during the first siege. The renewed siege used heavy guns and ended in January 1849, after Ramnagar in November."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. शेर सिंह पहले मुल्तान का घेरा डालने वाली सेना में थे।\n2. मूलराज ने रामनगर की लड़ाई से पहले हथियार डाले।\n3. भारी तोपों से मुल्तान की दीवारों में दरारें डाली गईं।",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "पहले घेरे में शेर सिंह ने पक्ष बदला। दूसरे घेरे में भारी तोपें चलीं और नवंबर में रामनगर की लड़ाई के बाद जनवरी 1849 में मुल्तान गिरा।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਸ਼ੇਰ ਸਿੰਘ ਪਹਿਲਾਂ ਮੁਲਤਾਨ ਨੂੰ ਘੇਰਾ ਪਾਉਣ ਵਾਲੀ ਫ਼ੌਜ ਵਿੱਚ ਸਨ।\n2. ਮੂਲ ਰਾਜ ਨੇ ਰਾਮਨਗਰ ਦੀ ਲੜਾਈ ਤੋਂ ਪਹਿਲਾਂ ਹਥਿਆਰ ਸੁੱਟੇ।\n3. ਭਾਰੀਆਂ ਤੋਪਾਂ ਨਾਲ ਮੁਲਤਾਨ ਦੀਆਂ ਕੰਧਾਂ ਵਿੱਚ ਪਾੜ ਪਾਏ ਗਏ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਪਹਿਲੇ ਘੇਰੇ ਵਿੱਚ ਸ਼ੇਰ ਸਿੰਘ ਨੇ ਪਾਸਾ ਬਦਲਿਆ। ਦੂਜੇ ਘੇਰੇ ਵਿੱਚ ਭਾਰੀਆਂ ਤੋਪਾਂ ਚੱਲੀਆਂ ਤੇ ਨਵੰਬਰ ਦੀ ਰਾਮਨਗਰ ਦੀ ਲੜਾਈ ਮਗਰੋਂ ਜਨਵਰੀ 1849 ਵਿੱਚ ਮੁਲਤਾਨ ਹੱਥੋਂ ਨਿਕਲਿਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 511,
+    "ql": 110,
+    "difficulty": "Hard",
+    "sources": [
+      "SECOND"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Battle of Gujrat\n2. Surrender of Mulraj\n3. Surrender near Rawalpindi\n4. Battle of Chillianwala",
+      "options": [
+        "4 → 2 → 1 → 3",
+        "4 → 1 → 2 → 3",
+        "2 → 4 → 1 → 3",
+        "4 → 3 → 1 → 2"
+      ],
+      "explanation": "Chillianwala on 13 January preceded the fall of Multan on 22 January. Gujrat followed in February and the final surrender in March."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. गुजरात की लड़ाई\n2. मूलराज का आत्मसमर्पण\n3. रावलपिंडी के पास आत्मसमर्पण\n4. चिलियांवाला की लड़ाई",
+      "options": [
+        "4 → 2 → 1 → 3",
+        "4 → 1 → 2 → 3",
+        "2 → 4 → 1 → 3",
+        "4 → 3 → 1 → 2"
+      ],
+      "explanation": "13 जनवरी को चिलियांवाला के बाद 22 जनवरी को मुल्तान गिरा। फ़रवरी में गुजरात की लड़ाई और मार्च में अंतिम आत्मसमर्पण हुआ।"
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਗੁਜਰਾਤ ਦੀ ਲੜਾਈ\n2. ਮੂਲ ਰਾਜ ਵੱਲੋਂ ਹਥਿਆਰ ਸੁੱਟਣੇ\n3. ਰਾਵਲਪਿੰਡੀ ਨੇੜੇ ਹਥਿਆਰ ਸੁੱਟਣੇ\n4. ਚਿੱਲਿਆਂਵਾਲਾ ਦੀ ਲੜਾਈ",
+      "options": [
+        "4 → 2 → 1 → 3",
+        "4 → 1 → 2 → 3",
+        "2 → 4 → 1 → 3",
+        "4 → 3 → 1 → 2"
+      ],
+      "explanation": "13 ਜਨਵਰੀ ਨੂੰ ਚਿੱਲਿਆਂਵਾਲਾ ਦੀ ਲੜਾਈ ਮਗਰੋਂ 22 ਜਨਵਰੀ ਨੂੰ ਮੁਲਤਾਨ ਉੱਤੇ ਕਬਜ਼ਾ ਹੋਇਆ। ਫ਼ਰਵਰੀ ਵਿੱਚ ਗੁਜਰਾਤ ਦੀ ਲੜਾਈ ਹੋਈ ਤੇ ਮਾਰਚ ਵਿੱਚ ਫ਼ੌਜ ਨੇ ਹਥਿਆਰ ਸੁੱਟੇ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 512,
+    "ql": 110,
+    "difficulty": "Hard",
+    "sources": [
+      "SECOND"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Gough faced Sher Singh at Chillianwala.\n2. Whish reinforced Gough after the fall of Multan.\n3. Gilbert pursued the defeated army after Gujrat.",
+      "options": [
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 3 only",
+        "1 and 2 only"
+      ],
+      "explanation": "Gough fought at Chillianwala before Whish could join him. Whish helped at Gujrat and Gilbert led the subsequent pursuit."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. चिलियांवाला में गफ़ का सामना शेर सिंह से हुआ।\n2. मुल्तान पर कब्ज़े के बाद विश गफ़ की मदद के लिए आए।\n3. गुजरात के बाद गिल्बर्ट ने हारी हुई सेना का पीछा किया।",
+      "options": [
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "गफ़ ने विश के आने से पहले चिलियांवाला की लड़ाई लड़ी। विश ने गुजरात में मदद की और फिर गिल्बर्ट ने पीछा किया।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਚਿੱਲਿਆਂਵਾਲਾ ਵਿੱਚ ਗਫ਼ ਦਾ ਟਾਕਰਾ ਸ਼ੇਰ ਸਿੰਘ ਨਾਲ ਹੋਇਆ।\n2. ਮੁਲਤਾਨ ਉੱਤੇ ਕਬਜ਼ੇ ਮਗਰੋਂ ਵਿਸ਼ ਗਫ਼ ਦੀ ਮਦਦ ਲਈ ਆਇਆ।\n3. ਗੁਜਰਾਤ ਮਗਰੋਂ ਗਿਲਬਰਟ ਨੇ ਹਾਰੀ ਹੋਈ ਫ਼ੌਜ ਦਾ ਪਿੱਛਾ ਕੀਤਾ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਗਫ਼ ਨੇ ਵਿਸ਼ ਦੇ ਆਉਣ ਤੋਂ ਪਹਿਲਾਂ ਚਿੱਲਿਆਂਵਾਲਾ ਦੀ ਲੜਾਈ ਲੜੀ। ਵਿਸ਼ ਨੇ ਗੁਜਰਾਤ ਵਿੱਚ ਮਦਦ ਕੀਤੀ ਤੇ ਫਿਰ ਗਿਲਬਰਟ ਨੇ ਪਿੱਛਾ ਕੀਤਾ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 513,
+    "ql": 111,
+    "difficulty": "Hard",
+    "sources": [
+      "FIRST",
+      "SECOND"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the events from earliest to latest.\n1. Battle of Ramnagar\n2. Battle of Baddowal\n3. Kashmir transfer agreement with Gulab Singh\n4. Formation of the Bhairowal council",
+      "options": [
+        "1 → 3 → 4 → 2",
+        "3 → 2 → 4 → 1",
+        "2 → 3 → 1 → 4",
+        "2 → 3 → 4 → 1"
+      ],
+      "explanation": "Baddowal, Amritsar and Bhairowal belong to January, March and December 1846 respectively. Ramnagar came in November 1848."
+    },
+    "hi": {
+      "stem": "घटनाओं को कालक्रम में रखिए।\n1. रामनगर की लड़ाई\n2. बद्दोवाल की लड़ाई\n3. गुलाब सिंह के साथ कश्मीर के हस्तांतरण का समझौता\n4. भैरोंवाल की परिषद का गठन",
+      "options": [
+        "1 → 3 → 4 → 2",
+        "3 → 2 → 4 → 1",
+        "2 → 3 → 1 → 4",
+        "2 → 3 → 4 → 1"
+      ],
+      "explanation": "बद्दोवाल, अमृतसर और भैरोंवाल क्रमशः जनवरी, मार्च और दिसंबर 1846 में हुए। रामनगर की लड़ाई नवंबर 1848 में हुई।"
+    },
+    "pa": {
+      "stem": "ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਰਾਮਨਗਰ ਦੀ ਲੜਾਈ\n2. ਬੱਦੋਵਾਲ ਦੀ ਲੜਾਈ\n3. ਗੁਲਾਬ ਸਿੰਘ ਨਾਲ ਕਸ਼ਮੀਰ ਸੌਂਪਣ ਦਾ ਸਮਝੌਤਾ\n4. ਭੈਰੋਵਾਲ ਦੀ ਕੌਂਸਲ ਦਾ ਗਠਨ",
+      "options": [
+        "1 → 3 → 4 → 2",
+        "3 → 2 → 4 → 1",
+        "2 → 3 → 1 → 4",
+        "2 → 3 → 4 → 1"
+      ],
+      "explanation": "ਬੱਦੋਵਾਲ, ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਭੈਰੋਵਾਲ ਕ੍ਰਮਵਾਰ ਜਨਵਰੀ, ਮਾਰਚ ਤੇ ਦਸੰਬਰ 1846 ਦੀਆਂ ਘਟਨਾਵਾਂ ਹਨ। ਰਾਮਨਗਰ ਦੀ ਲੜਾਈ ਨਵੰਬਰ 1848 ਵਿੱਚ ਹੋਈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 514,
+    "ql": 111,
+    "difficulty": "Hard",
+    "sources": [
+      "FIRST",
+      "SECOND"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. Lahore lost its monarchy after Sobraon.\n2. The council under Bhairowal preceded the uprising at Multan.\n3. Annexation followed the defeat at Gujrat.",
+      "options": [
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "explanation": "Duleep Singh kept his throne in 1846 under increasing British supervision. The 1848 revolt led to the second war and annexation in 1849."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. सभराओं की हार के बाद लाहौर की राजशाही समाप्त हुई।\n2. भैरोंवाल की परिषद मुल्तान के विद्रोह से पहले बनी।\n3. गुजरात की हार के बाद पंजाब का विलय हुआ।",
+      "options": [
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3"
+      ],
+      "explanation": "1846 में अंग्रेज़ों की निगरानी बढ़ी पर दलीप सिंह गद्दी पर रहे। 1848 के विद्रोह के बाद दूसरा युद्ध और 1849 में विलय हुआ।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਸਭਰਾਉਂ ਦੀ ਹਾਰ ਮਗਰੋਂ ਲਾਹੌਰ ਦੀ ਰਾਜਸ਼ਾਹੀ ਖ਼ਤਮ ਹੋ ਗਈ।\n2. ਭੈਰੋਵਾਲ ਦੀ ਕੌਂਸਲ ਮੁਲਤਾਨ ਦੀ ਬਗ਼ਾਵਤ ਤੋਂ ਪਹਿਲਾਂ ਬਣੀ।\n3. ਗੁਜਰਾਤ ਦੀ ਹਾਰ ਮਗਰੋਂ ਪੰਜਾਬ ਅੰਗਰੇਜ਼ੀ ਰਾਜ ਵਿੱਚ ਮਿਲਾਇਆ ਗਿਆ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "1846 ਵਿੱਚ ਅੰਗਰੇਜ਼ਾਂ ਦੀ ਨਿਗਰਾਨੀ ਵਧੀ ਪਰ ਦਲੀਪ ਸਿੰਘ ਗੱਦੀ ਉੱਤੇ ਰਹੇ। 1848 ਦੀ ਬਗ਼ਾਵਤ ਮਗਰੋਂ ਦੂਜੀ ਜੰਗ ਹੋਈ ਤੇ 1849 ਵਿੱਚ ਪੰਜਾਬ ਅੰਗਰੇਜ਼ੀ ਰਾਜ ਵਿੱਚ ਮਿਲਿਆ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 515,
+    "ql": 111,
+    "difficulty": "Hard",
+    "sources": [
+      "FIRST",
+      "SECOND"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each engagement with its river.\nA. Sobraon\nB. Ramnagar\nC. Chillianwala\nD. Siege of Attock\n1. Chenab\n2. Indus\n3. Sutlej\n4. Jhelum",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–4, B–1, C–3, D–2",
+        "A–3, B–1, C–4, D–2",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "Sobraon was on the Sutlej and Ramnagar on the Chenab. Chillianwala was near the Jhelum, while Attock guarded the Indus crossing."
+    },
+    "hi": {
+      "stem": "लड़ाइयों का नदियों से मिलान कीजिए।\nA. सभराओं\nB. रामनगर\nC. चिलियांवाला\nD. अटक की घेराबंदी\n1. चिनाब\n2. सिंधु\n3. सतलुज\n4. झेलम",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–4, B–1, C–3, D–2",
+        "A–3, B–1, C–4, D–2",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "सभराओं सतलुज पर और रामनगर चिनाब पर था। चिलियांवाला झेलम के पास था और अटक का किला सिंधु के घाट पर था।"
+    },
+    "pa": {
+      "stem": "ਲੜਾਈਆਂ ਦਾ ਦਰਿਆਵਾਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਸਭਰਾਉਂ\nB. ਰਾਮਨਗਰ\nC. ਚਿੱਲਿਆਂਵਾਲਾ\nD. ਅਟਕ ਦੀ ਘੇਰਾਬੰਦੀ\n1. ਝਨਾਂ\n2. ਸਿੰਧ\n3. ਸਤਲੁਜ\n4. ਜੇਹਲਮ",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–4, B–1, C–3, D–2",
+        "A–3, B–1, C–4, D–2",
+        "A–3, B–1, C–2, D–4"
+      ],
+      "explanation": "ਸਭਰਾਉਂ ਸਤਲੁਜ ਤੇ ਰਾਮਨਗਰ ਝਨਾਂ ਕੰਢੇ ਸੀ। ਚਿੱਲਿਆਂਵਾਲਾ ਜੇਹਲਮ ਨੇੜੇ ਸੀ ਤੇ ਅਟਕ ਦਾ ਕਿਲ੍ਹਾ ਸਿੰਧ ਦੇ ਪੱਤਣ ਉੱਤੇ ਸੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 516,
+    "ql": 105,
+    "difficulty": "Hard",
+    "sources": [
+      "FIRST"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the office at the outbreak of the first war with its holder.\nA. Governor-General\nB. Wazir of Lahore\nC. British commander-in-chief\nD. Commander-in-chief of Lahore\n1. Hugh Gough\n2. Henry Hardinge\n3. Tej Singh\n4. Lal Singh",
+      "options": [
+        "A–2, B–4, C–3, D–1",
+        "A–4, B–2, C–1, D–3",
+        "A–2, B–1, C–4, D–3",
+        "A–2, B–4, C–1, D–3"
+      ],
+      "explanation": "Hardinge and Lal Singh held the civil offices. Gough and Tej Singh were the respective commanders-in-chief in 1845."
+    },
+    "hi": {
+      "stem": "पहले युद्ध की शुरुआत में पदों का उनके पदाधिकारियों से मिलान कीजिए।\nA. गवर्नर-जनरल\nB. लाहौर के वज़ीर\nC. अंग्रेज़ सेना के प्रधान सेनापति\nD. लाहौर के प्रधान सेनापति\n1. ह्यू गफ़\n2. हेनरी हार्डिंग\n3. तेज सिंह\n4. लाल सिंह",
+      "options": [
+        "A–2, B–4, C–3, D–1",
+        "A–4, B–2, C–1, D–3",
+        "A–2, B–1, C–4, D–3",
+        "A–2, B–4, C–1, D–3"
+      ],
+      "explanation": "हार्डिंग गवर्नर-जनरल और लाल सिंह वज़ीर थे। 1845 में गफ़ और तेज सिंह अपनी सेनाओं के प्रमुख थे।"
+    },
+    "pa": {
+      "stem": "ਪਹਿਲੀ ਜੰਗ ਸ਼ੁਰੂ ਹੋਣ ਵੇਲੇ ਅਹੁਦਿਆਂ ਦਾ ਅਹੁਦੇਦਾਰਾਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਗਵਰਨਰ-ਜਨਰਲ\nB. ਲਾਹੌਰ ਦਾ ਵਜ਼ੀਰ\nC. ਅੰਗਰੇਜ਼ ਫ਼ੌਜ ਦਾ ਮੁਖੀ\nD. ਲਾਹੌਰ ਦੀ ਫ਼ੌਜ ਦਾ ਮੁਖੀ\n1. ਹਿਊ ਗਫ਼\n2. ਹੈਨਰੀ ਹਾਰਡਿੰਗ\n3. ਤੇਜ ਸਿੰਘ\n4. ਲਾਲ ਸਿੰਘ",
+      "options": [
+        "A–2, B–4, C–3, D–1",
+        "A–4, B–2, C–1, D–3",
+        "A–2, B–1, C–4, D–3",
+        "A–2, B–4, C–1, D–3"
+      ],
+      "explanation": "ਹਾਰਡਿੰਗ ਗਵਰਨਰ-ਜਨਰਲ ਤੇ ਲਾਲ ਸਿੰਘ ਵਜ਼ੀਰ ਸੀ। 1845 ਵਿੱਚ ਗਫ਼ ਤੇ ਤੇਜ ਸਿੰਘ ਆਪੋ-ਆਪਣੀਆਂ ਫ਼ੌਜਾਂ ਦੇ ਮੁਖੀ ਸਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 517,
+    "ql": 107,
+    "difficulty": "Hard",
+    "sources": [
+      "LAHORE"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the articles of the Treaty of Lahore of 9 March 1846 with their subjects.\nA. Article V\nB. Article VI\nC. Article VII\nD. Article IX\n1. River tolls and ferries\n2. Ceiling on regular troops\n3. Cash indemnity\n4. Reorganisation of infantry regiments",
+      "options": [
+        "A–3, B–1, C–2, D–4",
+        "A–3, B–4, C–2, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–2, C–4, D–1"
+      ],
+      "explanation": "Article V set the cash payment. VI dealt with reorganisation, VII with troop numbers and IX with river traffic charges."
+    },
+    "hi": {
+      "stem": "9 मार्च 1846 की लाहौर संधि की धाराओं का उनके विषयों से मिलान कीजिए।\nA. धारा 5\nB. धारा 6\nC. धारा 7\nD. धारा 9\n1. नदी मार्गों की चुंगी और घाट\n2. नियमित सैनिकों की अधिकतम संख्या\n3. नकद हरजाना\n4. पैदल पलटनों का पुनर्गठन",
+      "options": [
+        "A–3, B–1, C–2, D–4",
+        "A–3, B–4, C–2, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–2, C–4, D–1"
+      ],
+      "explanation": "धारा 5 में नकद रकम, 6 में पुनर्गठन, 7 में सैनिकों की सीमा और 9 में नदी मार्गों के शुल्क तय हुए।"
+    },
+    "pa": {
+      "stem": "9 ਮਾਰਚ 1846 ਦੀ ਲਾਹੌਰ ਸੰਧੀ ਦੀਆਂ ਧਾਰਾਵਾਂ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਵਿਸ਼ਿਆਂ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਧਾਰਾ 5\nB. ਧਾਰਾ 6\nC. ਧਾਰਾ 7\nD. ਧਾਰਾ 9\n1. ਦਰਿਆਈ ਚੁੰਗੀ ਤੇ ਪੱਤਣ\n2. ਰੈਗੂਲਰ ਫ਼ੌਜ ਦੀ ਗਿਣਤੀ ਦੀ ਹੱਦ\n3. ਨਕਦ ਹਰਜਾਨਾ\n4. ਪੈਦਲ ਪਲਟਨਾਂ ਦੀ ਮੁੜ ਬਣਤਰ",
+      "options": [
+        "A–3, B–1, C–2, D–4",
+        "A–3, B–4, C–2, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–2, C–4, D–1"
+      ],
+      "explanation": "ਧਾਰਾ 5 ਨਕਦ ਰਕਮ ਬਾਰੇ ਸੀ। ਧਾਰਾ 6 ਵਿੱਚ ਮੁੜ ਬਣਤਰ, 7 ਵਿੱਚ ਫ਼ੌਜ ਦੀ ਹੱਦ ਤੇ 9 ਵਿੱਚ ਦਰਿਆਈ ਚੁੰਗੀ ਦਾ ਜ਼ਿਕਰ ਸੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 518,
+    "ql": 108,
+    "difficulty": "Hard",
+    "sources": [
+      "BHAIROWAL"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements are correct?\n1. The Bhairowal council could change its membership without outside approval.\n2. Local officers were to continue handling administrative details.\n3. The agreement ruled out termination before 1854.",
+      "options": [
+        "2 only",
+        "3 only",
+        "1 only",
+        "2 and 3 only"
+      ],
+      "explanation": "Local officers continued under the council. Membership changes required the Resident’s consent, and Article XI allowed an early end by agreement."
+    },
+    "hi": {
+      "stem": "कौन से कथन सही हैं?\n1. भैरोंवाल की परिषद बिना बाहरी मंज़ूरी के अपने सदस्य बदल सकती थी।\n2. रोज़मर्रा के प्रशासन का काम स्थानीय अधिकारियों के पास रहना था।\n3. समझौता 1854 से पहले समाप्त नहीं हो सकता था।",
+      "options": [
+        "केवल 2",
+        "केवल 3",
+        "केवल 1",
+        "केवल 2 और 3"
+      ],
+      "explanation": "स्थानीय अधिकारी परिषद के अधीन रहे। सदस्य बदलने के लिए रेज़िडेंट की सहमति चाहिए थी और धारा 11 में आपसी सहमति से समय से पहले समाप्ति संभव थी।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਭੈਰੋਵਾਲ ਦੀ ਕੌਂਸਲ ਬਿਨਾਂ ਬਾਹਰੀ ਮਨਜ਼ੂਰੀ ਆਪਣੇ ਮੈਂਬਰ ਬਦਲ ਸਕਦੀ ਸੀ।\n2. ਰੋਜ਼ਾਨਾ ਪ੍ਰਬੰਧ ਦਾ ਕੰਮ ਸਥਾਨਕ ਅਫ਼ਸਰਾਂ ਕੋਲ ਰਹਿਣਾ ਸੀ।\n3. ਸਮਝੌਤਾ 1854 ਤੋਂ ਪਹਿਲਾਂ ਖ਼ਤਮ ਨਹੀਂ ਹੋ ਸਕਦਾ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 2",
+        "ਕੇਵਲ 3",
+        "ਕੇਵਲ 1",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਸਥਾਨਕ ਅਫ਼ਸਰ ਕੌਂਸਲ ਅਧੀਨ ਰਹੇ। ਮੈਂਬਰ ਬਦਲਣ ਲਈ ਰੈਜ਼ੀਡੈਂਟ ਦੀ ਸਹਿਮਤੀ ਚਾਹੀਦੀ ਸੀ ਤੇ ਧਾਰਾ 11 ਅਨੁਸਾਰ ਆਪਸੀ ਸਹਿਮਤੀ ਨਾਲ ਸਮਝੌਤਾ ਪਹਿਲਾਂ ਵੀ ਖ਼ਤਮ ਹੋ ਸਕਦਾ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 519,
+    "ql": 109,
+    "difficulty": "Hard",
+    "sources": [
+      "SECOND"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each person with his role in the crisis of 1848.\nA. Chattar Singh\nB. Kahan Singh\nC. Herbert Edwardes\nD. William Whish\n1. Political officer at Bannu\n2. Commander of the Multan siege force\n3. Designated successor to Mulraj\n4. Governor of Hazara",
+      "options": [
+        "A–2, B–1, C–3, D–4",
+        "A–2, B–3, C–1, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "Chattar Singh governed Hazara while Kahan Singh was sent to replace Mulraj. Edwardes acted from Bannu before Whish led the siege."
+    },
+    "hi": {
+      "stem": "1848 के संकट में प्रत्येक व्यक्ति का उसकी भूमिका से मिलान कीजिए।\nA. चतर सिंह\nB. काहन सिंह\nC. हर्बर्ट एडवर्ड्स\nD. विलियम विश\n1. बन्नू के राजनीतिक अधिकारी\n2. मुल्तान की घेराबंदी के सेनापति\n3. मूलराज के नामित उत्तराधिकारी\n4. हज़ारा के गवर्नर",
+      "options": [
+        "A–2, B–1, C–3, D–4",
+        "A–2, B–3, C–1, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "चतर सिंह हज़ारा के गवर्नर थे और काहन सिंह मूलराज की जगह भेजे गए। विश की घेराबंदी से पहले एडवर्ड्स ने बन्नू से कार्रवाई की।"
+    },
+    "pa": {
+      "stem": "1848 ਦੇ ਸੰਕਟ ਵਿੱਚ ਹਰੇਕ ਵਿਅਕਤੀ ਦਾ ਉਸ ਦੀ ਭੂਮਿਕਾ ਨਾਲ ਮੇਲ ਕਰੋ।\nA. ਚਤਰ ਸਿੰਘ\nB. ਕਾਹਨ ਸਿੰਘ\nC. ਹਰਬਰਟ ਐਡਵਰਡਜ਼\nD. ਵਿਲੀਅਮ ਵਿਸ਼\n1. ਬੰਨੂ ਦਾ ਸਿਆਸੀ ਅਫ਼ਸਰ\n2. ਮੁਲਤਾਨ ਨੂੰ ਘੇਰਾ ਪਾਉਣ ਵਾਲੀ ਫ਼ੌਜ ਦਾ ਮੁਖੀ\n3. ਮੂਲ ਰਾਜ ਦੀ ਥਾਂ ਨਿਯੁਕਤ ਅਫ਼ਸਰ\n4. ਹਜ਼ਾਰਾ ਦਾ ਗਵਰਨਰ",
+      "options": [
+        "A–2, B–1, C–3, D–4",
+        "A–2, B–3, C–1, D–4",
+        "A–4, B–2, C–1, D–3",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "ਚਤਰ ਸਿੰਘ ਹਜ਼ਾਰਾ ਦੇ ਗਵਰਨਰ ਸਨ ਤੇ ਕਾਹਨ ਸਿੰਘ ਨੂੰ ਮੂਲ ਰਾਜ ਦੀ ਥਾਂ ਭੇਜਿਆ ਗਿਆ। ਵਿਸ਼ ਦੇ ਘੇਰੇ ਤੋਂ ਪਹਿਲਾਂ ਐਡਵਰਡਜ਼ ਨੇ ਬੰਨੂ ਤੋਂ ਕਾਰਵਾਈ ਕੀਤੀ।"
+    },
+    "correctIndex": 3
+  }
+]
