@@ -63,6 +63,16 @@ export function pgkAgricultureGapQl(id: string) {
   return id.replace(/-(EN|HI|PA)$/, "") === "PGK-001-GAP-039" ? "PGK-001-QL-050" : undefined;
 }
 
+// Banked CP010 items keep their native payload and replay IDs.
+const ancientGaps = new Map<string, [string, string]>([
+  ["PGK-001-GAP-728", ["PGK-001-QL-063", "soan"]],
+  ["PGK-001-GAP-749", ["PGK-001-QL-064", "river"]],
+  ["PGK-001-GAP-768", ["PGK-001-QL-069", "sil"]],
+]);
+export function pgkAncientGapQl(id: string) {
+  return ancientGaps.get(id.replace(/-(EN|HI|PA)$/, ""))?.[0];
+}
+
 const gapIndex = new Map<PgkGapLocaleV1, Map<string, ReturnType<typeof generatePgkSyllabusGapReviewV1>[number]>>();
 function gapRows(language: PgkGapLocaleV1) {
   let index = gapIndex.get(language);
@@ -114,7 +124,8 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
   const canonicalProblemId = q.questionId.replace(/-(EN|HI|PA)$/, "");
   const river = riverGaps.get(canonicalProblemId);
   const agricultureQl = pgkAgricultureGapQl(canonicalProblemId);
-  const gap = river ?? wildlifeGaps.get(canonicalProblemId) ?? (agricultureQl ? [agricultureQl, "bass"] as const : undefined);
+  const ancient = ancientGaps.get(canonicalProblemId);
+  const gap = river ?? ancient ?? wildlifeGaps.get(canonicalProblemId) ?? (agricultureQl ? [agricultureQl, "bass"] as const : undefined);
   const answer = q.options[q.correctIndex];
   return {
     ...lifecycle,
@@ -152,7 +163,7 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
     ...common,
     ...(gap ? {
       qlId: gap[0], sourceQlIds: [gap[0]],
-      sourceIds: [(river ? "PGK-RIVER-" : agricultureQl ? "PGK-AGRICULTURE-" : "PGK-WILDLIFE-") + gap[1]], sourceFactIds: [canonicalProblemId],
+      sourceIds: [(river ? "PGK-RIVER-" : ancient ? "PGK-ANCIENT-" : agricultureQl ? "PGK-AGRICULTURE-" : "PGK-WILDLIFE-") + gap[1]], sourceFactIds: [canonicalProblemId],
     } : {}),
   };
 }

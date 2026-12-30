@@ -1,0 +1,4449 @@
+[
+  {
+    "id": 101,
+    "ql": 63,
+    "sources": [
+      "asiPunjabSites"
+    ],
+    "aliases": [
+      "005"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Kotla Nihang Khan, an ancient Punjab site, is in which district?",
+      "options": [
+        "Mansa",
+        "Kapurthala",
+        "Rupnagar",
+        "Fazilka"
+      ],
+      "explanation": "Kotla Nihang Khan and Ropar both point to Rupnagar district. Sanghol, another ancient site, lies in Fatehgarh Sahib."
+    },
+    "hi": {
+      "stem": "कोटला निहंग खान नामक प्राचीन स्थल किस जिले में है?",
+      "options": [
+        "मानसा",
+        "कपूरथला",
+        "रूपनगर",
+        "फाजिल्का"
+      ],
+      "explanation": "कोटला निहंग खान रूपनगर जिले में है। इसी जिले में रोपड़ भी है, जबकि संघोल फतेहगढ़ साहिब में है।"
+    },
+    "pa": {
+      "stem": "ਕੋਟਲਾ ਨਿਹੰਗ ਖ਼ਾਨ ਨਾਂ ਦਾ ਪੁਰਾਤਨ ਸਥਾਨ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਮਾਨਸਾ",
+        "ਕਪੂਰਥਲਾ",
+        "ਰੂਪਨਗਰ",
+        "ਫ਼ਾਜ਼ਿਲਕਾ"
+      ],
+      "explanation": "ਕੋਟਲਾ ਨਿਹੰਗ ਖ਼ਾਨ ਰੂਪਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਰੋਪੜ ਵੀ ਇਸੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਜਦੋਂ ਕਿ ਸੰਘੋਲ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 102,
+    "ql": 63,
+    "sources": [
+      "hp"
+    ],
+    "aliases": [
+      "010"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which district of present-day Pakistan is the site that gave the Harappan civilisation its name?",
+      "options": [
+        "Rawalpindi",
+        "Sahiwal",
+        "Sialkot",
+        "Multan"
+      ],
+      "explanation": "Harappa is in Sahiwal district of Punjab in Pakistan. Archaeologists named the civilisation after this early excavation site."
+    },
+    "hi": {
+      "stem": "हड़प्पा सभ्यता को नाम देने वाला पुरास्थल आज पाकिस्तान के किस ज़िले में है?",
+      "options": [
+        "रावलपिंडी",
+        "साहीवाल",
+        "सियालकोट",
+        "मुल्तान"
+      ],
+      "explanation": "हड़प्पा पाकिस्तान के पंजाब प्रांत के साहीवाल ज़िले में है। आरंभिक खुदाई के इसी स्थल पर सभ्यता का नाम रखा गया।"
+    },
+    "pa": {
+      "stem": "ਹੜੱਪਾ ਸਭਿਅਤਾ ਨੂੰ ਨਾਂ ਦੇਣ ਵਾਲਾ ਪੁਰਾਤੱਤਵ ਸਥਾਨ ਅੱਜ ਪਾਕਿਸਤਾਨ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਰਾਵਲਪਿੰਡੀ",
+        "ਸਾਹੀਵਾਲ",
+        "ਸਿਆਲਕੋਟ",
+        "ਮੁਲਤਾਨ"
+      ],
+      "explanation": "ਹੜੱਪਾ ਪਾਕਿਸਤਾਨ ਦੇ ਪੰਜਾਬ ਸੂਬੇ ਦੇ ਸਾਹੀਵਾਲ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਮੁੱਢਲੀ ਖੁਦਾਈ ਵਾਲੀ ਇਸ ਥਾਂ ਤੋਂ ਹੀ ਸਭਿਅਤਾ ਦਾ ਨਾਂ ਪਿਆ।"
+    }
+  },
+  {
+    "id": 103,
+    "ql": 63,
+    "sources": [
+      "museum"
+    ],
+    "aliases": [
+      "018"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 0,
+    "en": {
+      "stem": "The Harappan site of Ropar stands on the bank of which river?",
+      "options": [
+        "Sutlej",
+        "Ravi",
+        "Beas",
+        "Ghaggar"
+      ],
+      "explanation": "Ropar, now Rupnagar, lies on the Sutlej. Harappa lies beside an old course of the Ravi."
+    },
+    "hi": {
+      "stem": "रोपड़ का हड़प्पा स्थल किस नदी के किनारे है?",
+      "options": [
+        "सतलुज",
+        "रावी",
+        "ब्यास",
+        "घग्गर"
+      ],
+      "explanation": "रोपड़ का वर्तमान नाम रूपनगर है। यह सतलुज के किनारे है जबकि हड़प्पा रावी के पुराने मार्ग के पास है।"
+    },
+    "pa": {
+      "stem": "ਰੋਪੜ ਦੀ ਹੜੱਪਾ ਕਾਲ ਦੀ ਥਾਂ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹੈ?",
+      "options": [
+        "ਸਤਲੁਜ",
+        "ਰਾਵੀ",
+        "ਬਿਆਸ",
+        "ਘੱਗਰ"
+      ],
+      "explanation": "ਰੋਪੜ ਦਾ ਅੱਜ ਦਾ ਨਾਂ ਰੂਪਨਗਰ ਹੈ। ਇਹ ਸਤਲੁਜ ਦੇ ਕੰਢੇ ਹੈ ਜਦਕਿ ਹੜੱਪਾ ਰਾਵੀ ਦੇ ਪੁਰਾਣੇ ਵਹਾਅ ਨੇੜੇ ਹੈ।"
+    }
+  },
+  {
+    "id": 104,
+    "ql": 63,
+    "sources": [
+      "wa"
+    ],
+    "aliases": [
+      "036"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 2,
+    "en": {
+      "stem": "The Late Harappan 'Bara culture' is named after a site near which Punjab town?",
+      "options": [
+        "Bathinda",
+        "Barnala",
+        "Rupnagar",
+        "Batala"
+      ],
+      "explanation": "Bara near Rupnagar gave its name to a pottery tradition of the Late Harappan period in Punjab."
+    },
+    "hi": {
+      "stem": "उत्तर हड़प्पा काल की 'बाड़ा संस्कृति' का नाम पंजाब के किस नगर के पास के स्थल पर है?",
+      "options": [
+        "बठिंडा",
+        "बरनाला",
+        "रूपनगर",
+        "बटाला"
+      ],
+      "explanation": "रूपनगर के पास बाड़ा नामक स्थल से पंजाब की उत्तर हड़प्पा कालीन मिट्टी के बर्तनों की एक परंपरा का नाम पड़ा।"
+    },
+    "pa": {
+      "stem": "ਪਿਛਲੇ ਹੜੱਪਾ ਕਾਲ ਦੇ 'ਬਾੜਾ ਸੱਭਿਆਚਾਰ' ਦਾ ਨਾਂ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੇੜਲੀ ਥਾਂ ਉੱਤੇ ਹੈ?",
+      "options": [
+        "ਬਠਿੰਡਾ",
+        "ਬਰਨਾਲਾ",
+        "ਰੂਪਨਗਰ",
+        "ਬਟਾਲਾ"
+      ],
+      "explanation": "ਰੂਪਨਗਰ ਨੇੜਲੇ ਬਾੜਾ ਪਿੰਡ ਤੋਂ ਪੰਜਾਬ ਵਿੱਚ ਹੜੱਪਾ ਕਾਲ ਦੇ ਅਖੀਰਲੇ ਪੜਾਅ ਦੀ ਭਾਂਡੇ ਬਣਾਉਣ ਦੀ ਇੱਕ ਰਵਾਇਤ ਦਾ ਨਾਂ ਪਿਆ।"
+    }
+  },
+  {
+    "id": 105,
+    "ql": 63,
+    "sources": [
+      "soan"
+    ],
+    "aliases": [
+      "GAP-729"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 0,
+    "en": {
+      "stem": "How were the characteristic pebble choppers of the early Soan tradition made?",
+      "options": [
+        "By striking flakes off rounded stones",
+        "By polishing the entire pebble",
+        "By drilling through the centre",
+        "By sawing stone into thin discs"
+      ],
+      "explanation": "Removing a few flakes from a pebble produced a cutting edge."
+    },
+    "hi": {
+      "stem": "आरंभिक सोअन संस्कृति में गोल पत्थरों से काटने के औजार कैसे बनाए जाते थे?",
+      "options": [
+        "गोल पत्थरों से टुकड़े तोड़कर",
+        "पूरे कंकड़ को चमकाकर",
+        "बीच में छेद करके",
+        "पत्थर को पतली गोल पट्टियों में काटकर"
+      ],
+      "explanation": "पत्थर के एक किनारे से कुछ टुकड़े निकालने पर धार बन जाती थी।"
+    },
+    "pa": {
+      "stem": "ਮੁੱਢਲੇ ਸੋਆਂ ਸੱਭਿਆਚਾਰ ਵਿੱਚ ਗੋਲ ਪੱਥਰਾਂ ਤੋਂ ਕੱਟਣ ਵਾਲੇ ਸੰਦ ਕਿਵੇਂ ਬਣਦੇ ਸਨ?",
+      "options": [
+        "ਗੋਲ ਪੱਥਰਾਂ ਤੋਂ ਟੁਕੜੇ ਲਾਹ ਕੇ",
+        "ਪੂਰੇ ਪੱਥਰ ਨੂੰ ਰਗੜ ਕੇ ਚਮਕਾ ਕੇ",
+        "ਵਿਚਕਾਰ ਛੇਕ ਕਰ ਕੇ",
+        "ਪੱਥਰ ਨੂੰ ਪਤਲੀਆਂ ਗੋਲ ਪੱਟੀਆਂ ਵਿੱਚ ਕੱਟ ਕੇ"
+      ],
+      "explanation": "ਪੱਥਰ ਦੇ ਇੱਕ ਪਾਸੇ ਤੋਂ ਚਿੱਪਰਾਂ ਲਾਹ ਕੇ ਧਾਰ ਬਣ ਜਾਂਦੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 106,
+    "ql": 63,
+    "sources": [
+      "hara"
+    ],
+    "aliases": [
+      "GAP-730"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 1,
+    "en": {
+      "stem": "The ruins of Harappa lie beside an old channel of which river?",
+      "options": [
+        "Chenab",
+        "Ravi",
+        "Jhelum",
+        "Sutlej"
+      ],
+      "explanation": "The mounds stand south of a dry channel of the Ravi in Pakistani Punjab."
+    },
+    "hi": {
+      "stem": "हड़प्पा के खंडहर किस नदी की पुरानी धारा के पास हैं?",
+      "options": [
+        "चिनाब",
+        "रावी",
+        "झेलम",
+        "सतलुज"
+      ],
+      "explanation": "पाकिस्तानी पंजाब में ये टीले रावी की एक सूखी धारा के दक्षिण में हैं।"
+    },
+    "pa": {
+      "stem": "ਹੜੱਪਾ ਦੇ ਖੰਡਰ ਕਿਸ ਦਰਿਆ ਦੇ ਪੁਰਾਣੇ ਵਹਿਣ ਕੋਲ ਹਨ?",
+      "options": [
+        "ਝਨਾਂ",
+        "ਰਾਵੀ",
+        "ਜੇਹਲਮ",
+        "ਸਤਲੁਜ"
+      ],
+      "explanation": "ਪਾਕਿਸਤਾਨੀ ਪੰਜਾਬ ਵਿੱਚ ਇਹ ਟਿੱਬੇ ਰਾਵੀ ਦੇ ਸੁੱਕੇ ਵਹਿਣ ਦੇ ਦੱਖਣ ਵੱਲ ਹਨ।"
+    }
+  },
+  {
+    "id": 107,
+    "ql": 63,
+    "sources": [
+      "hara",
+      "har"
+    ],
+    "aliases": [
+      "GAP-731"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who began excavating Harappa in January 1921?",
+      "options": [
+        "Y. D. Sharma",
+        "Daya Ram Sahni",
+        "R. D. Banerji",
+        "B. B. Lal"
+      ],
+      "explanation": "Sahni visited the site in 1917 and later led the excavation."
+    },
+    "hi": {
+      "stem": "जनवरी 1921 में हड़प्पा की खुदाई किसने शुरू की?",
+      "options": [
+        "वाई. डी. शर्मा",
+        "दयाराम साहनी",
+        "आर. डी. बनर्जी",
+        "बी. बी. लाल"
+      ],
+      "explanation": "साहनी 1917 में यहाँ आए थे। बाद में उन्होंने खुदाई का नेतृत्व किया।"
+    },
+    "pa": {
+      "stem": "ਜਨਵਰੀ 1921 ਵਿੱਚ ਹੜੱਪਾ ਦੀ ਖੁਦਾਈ ਕਿਸ ਨੇ ਸ਼ੁਰੂ ਕੀਤੀ?",
+      "options": [
+        "ਵਾਈ. ਡੀ. ਸ਼ਰਮਾ",
+        "ਦਇਆ ਰਾਮ ਸਾਹਨੀ",
+        "ਆਰ. ਡੀ. ਬੈਨਰਜੀ",
+        "ਬੀ. ਬੀ. ਲਾਲ"
+      ],
+      "explanation": "ਸਾਹਨੀ 1917 ਵਿੱਚ ਇੱਥੇ ਆਏ ਸਨ। ਬਾਅਦ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੀ ਅਗਵਾਈ ਹੇਠ ਖੁਦਾਈ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 108,
+    "ql": 63,
+    "sources": [
+      "har"
+    ],
+    "aliases": [
+      "GAP-732"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who announced the discovery of the Indus civilisation in The Illustrated London News in 1924?",
+      "options": [
+        "James Prinsep",
+        "Mortimer Wheeler",
+        "Alexander Cunningham",
+        "John Marshall"
+      ],
+      "explanation": "Marshall’s announcement followed the excavations at Harappa and Mohenjo-daro."
+    },
+    "hi": {
+      "stem": "1924 में द इलस्ट्रेटेड लंदन न्यूज में सिंधु सभ्यता की खोज की घोषणा किसने की?",
+      "options": [
+        "जेम्स प्रिंसेप",
+        "मॉर्टिमर व्हीलर",
+        "अलेक्जेंडर कनिंघम",
+        "जॉन मार्शल"
+      ],
+      "explanation": "हड़प्पा और मोहनजोदड़ो की खुदाई के बाद मार्शल ने यह घोषणा की।"
+    },
+    "pa": {
+      "stem": "1924 ਵਿੱਚ ਦਿ ਇਲਸਟ੍ਰੇਟਿਡ ਲੰਡਨ ਨਿਊਜ਼ ਵਿੱਚ ਸਿੰਧ ਘਾਟੀ ਦੀ ਸੱਭਿਅਤਾ ਦੀ ਖੋਜ ਦਾ ਐਲਾਨ ਕਿਸ ਨੇ ਕੀਤਾ?",
+      "options": [
+        "ਜੇਮਜ਼ ਪ੍ਰਿੰਸੈਪ",
+        "ਮੌਰਟੀਮਰ ਵੀਲਰ",
+        "ਅਲੈਗਜ਼ੈਂਡਰ ਕਨਿੰਘਮ",
+        "ਜੌਨ ਮਾਰਸ਼ਲ"
+      ],
+      "explanation": "ਹੜੱਪਾ ਅਤੇ ਮੋਹਿੰਜੋਦੜੋ ਦੀ ਖੁਦਾਈ ਮਗਰੋਂ ਮਾਰਸ਼ਲ ਨੇ ਇਹ ਐਲਾਨ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 109,
+    "ql": 63,
+    "sources": [
+      "hara"
+    ],
+    "aliases": [
+      "GAP-733"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 1,
+    "en": {
+      "stem": "What did archaeologists designate as R-37 at Harappa?",
+      "options": [
+        "A workshop",
+        "A cemetery",
+        "A gateway",
+        "A reservoir"
+      ],
+      "explanation": "The burial ground lies south of Mound AB."
+    },
+    "hi": {
+      "stem": "हड़प्पा में पुरातत्त्वविदों ने किसे आर-37 नाम दिया?",
+      "options": [
+        "कार्यशाला",
+        "कब्रिस्तान",
+        "प्रवेश द्वार",
+        "जलाशय"
+      ],
+      "explanation": "यहाँ शव दफनाने का स्थान एबी टीले के दक्षिण में था।"
+    },
+    "pa": {
+      "stem": "ਹੜੱਪਾ ਵਿੱਚ ਪੁਰਾਤੱਤਵ ਮਾਹਿਰਾਂ ਨੇ ਕਿਸ ਨੂੰ ਆਰ-37 ਨਾਂ ਦਿੱਤਾ?",
+      "options": [
+        "ਕਾਰਖ਼ਾਨਾ",
+        "ਕਬਰਿਸਤਾਨ",
+        "ਮੁੱਖ ਦਰਵਾਜ਼ਾ",
+        "ਜਲ ਭੰਡਾਰ"
+      ],
+      "explanation": "ਮ੍ਰਿਤਕਾਂ ਨੂੰ ਦਫ਼ਨਾਉਣ ਦੀ ਇਹ ਥਾਂ ਏਬੀ ਟਿੱਬੇ ਦੇ ਦੱਖਣ ਵੱਲ ਸੀ।"
+    }
+  },
+  {
+    "id": 110,
+    "ql": 63,
+    "sources": [
+      "har"
+    ],
+    "aliases": [
+      "GAP-734"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 0,
+    "en": {
+      "stem": "What was the usual ratio of length to width to thickness of a mature Harappan brick?",
+      "options": [
+        "4:2:1",
+        "3:2:1",
+        "5:2:1",
+        "4:3:1"
+      ],
+      "explanation": "A typical brick was twice as wide as it was thick and twice as long as it was wide."
+    },
+    "hi": {
+      "stem": "विकसित हड़प्पा काल की ईंट की लंबाई, चौड़ाई और मोटाई का सामान्य अनुपात क्या था?",
+      "options": [
+        "4:2:1",
+        "3:2:1",
+        "5:2:1",
+        "4:3:1"
+      ],
+      "explanation": "चौड़ाई मोटाई की दोगुनी और लंबाई चौड़ाई की दोगुनी होती थी।"
+    },
+    "pa": {
+      "stem": "ਵਿਕਸਤ ਹੜੱਪਾ ਕਾਲ ਦੀ ਇੱਟ ਦੀ ਲੰਬਾਈ, ਚੌੜਾਈ ਅਤੇ ਮੋਟਾਈ ਦਾ ਆਮ ਅਨੁਪਾਤ ਕੀ ਸੀ?",
+      "options": [
+        "4:2:1",
+        "3:2:1",
+        "5:2:1",
+        "4:3:1"
+      ],
+      "explanation": "ਚੌੜਾਈ ਮੋਟਾਈ ਤੋਂ ਦੁੱਗਣੀ ਅਤੇ ਲੰਬਾਈ ਚੌੜਾਈ ਤੋਂ ਦੁੱਗਣੀ ਹੁੰਦੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 111,
+    "ql": 63,
+    "sources": [
+      "har"
+    ],
+    "aliases": [
+      "GAP-735",
+      "GAP-1330"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Harappan object and material are correctly matched?",
+      "options": [
+        "Standard cubical weight — shell",
+        "Standard cubical weight — ivory",
+        "Typical square stamp seal — chert",
+        "Seal — steatite"
+      ],
+      "explanation": "Steatite is a soft stone suitable for engraving. Many standard weights were made of chert."
+    },
+    "hi": {
+      "stem": "हड़प्पा की वस्तु और उसकी सामग्री का कौन सा जोड़ा सही है?",
+      "options": [
+        "मानक घनाकार बाट — सीप",
+        "मानक घनाकार बाट — हाथीदाँत",
+        "सामान्य चौकोर मुहर — चर्ट",
+        "मुहर — सेलखड़ी"
+      ],
+      "explanation": "सेलखड़ी नरम पत्थर है जिस पर नक्काशी आसान है। कई बाट चर्ट पत्थर से बने थे।"
+    },
+    "pa": {
+      "stem": "ਹੜੱਪਾ ਦੀ ਵਸਤੂ ਅਤੇ ਉਸ ਦੀ ਸਮੱਗਰੀ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਹੈ?",
+      "options": [
+        "ਮਿਆਰੀ ਘਣਾਕਾਰ ਵੱਟਾ — ਸਿੱਪੀ",
+        "ਮਿਆਰੀ ਘਣਾਕਾਰ ਵੱਟਾ — ਹਾਥੀ ਦੰਦ",
+        "ਆਮ ਚੌਰਸ ਮੋਹਰ — ਚਰਟ ਪੱਥਰ",
+        "ਮੋਹਰ — ਸਾਬਣ ਪੱਥਰ"
+      ],
+      "explanation": "ਸਾਬਣ ਪੱਥਰ ਨਰਮ ਹੋਣ ਕਰਕੇ ਉਸ ਉੱਤੇ ਉੱਕਰਨਾ ਸੌਖਾ ਸੀ। ਕਈ ਵੱਟੇ ਚਰਟ ਪੱਥਰ ਦੇ ਬਣੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 112,
+    "ql": 63,
+    "sources": [
+      "har"
+    ],
+    "aliases": [
+      "GAP-736"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 2,
+    "en": {
+      "stem": "What were the small standardised cubes of chert found at Harappa used for?",
+      "options": [
+        "Stamping seals",
+        "Spinning thread",
+        "Weighing goods",
+        "Drilling beads"
+      ],
+      "explanation": "Their regular series of weights points to a common system of measurement."
+    },
+    "hi": {
+      "stem": "हड़प्पा में मिले चर्ट पत्थर के मानक घन किस काम आते थे?",
+      "options": [
+        "मुहर लगाने",
+        "धागा कातने",
+        "सामान तौलने",
+        "मनकों में छेद करने"
+      ],
+      "explanation": "इन बाटों के वजन का नियमित क्रम तौल की एक समान व्यवस्था का संकेत देता है।"
+    },
+    "pa": {
+      "stem": "ਹੜੱਪਾ ਵਿੱਚੋਂ ਮਿਲੇ ਚਰਟ ਪੱਥਰ ਦੇ ਘਣ ਆਕਾਰ ਵਾਲੇ ਟੁਕੜੇ ਕਿਸ ਕੰਮ ਆਉਂਦੇ ਸਨ?",
+      "options": [
+        "ਮੋਹਰ ਲਾਉਣ ਲਈ",
+        "ਧਾਗਾ ਕੱਤਣ ਲਈ",
+        "ਸਾਮਾਨ ਤੋਲਣ ਲਈ",
+        "ਮਣਕਿਆਂ ਵਿੱਚ ਛੇਕ ਕਰਨ ਲਈ"
+      ],
+      "explanation": "ਇਨ੍ਹਾਂ ਦਾ ਭਾਰ ਇੱਕ ਮਿੱਥੇ ਕ੍ਰਮ ਵਿੱਚ ਵਧਦਾ ਹੈ। ਇਸ ਤੋਂ ਤੋਲ ਦੀ ਸਾਂਝੀ ਪ੍ਰਣਾਲੀ ਦਾ ਪਤਾ ਲੱਗਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 113,
+    "ql": 63,
+    "sources": [
+      "har"
+    ],
+    "aliases": [
+      "GAP-737"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 2,
+    "en": {
+      "stem": "What limits our understanding of the short inscriptions on Harappan seals?",
+      "options": [
+        "No original seals survive",
+        "The signs occur only on coins",
+        "The script remains undeciphered",
+        "The seals lack repeated signs"
+      ],
+      "explanation": "Scholars have identified recurring signs, but there is no generally accepted reading."
+    },
+    "hi": {
+      "stem": "हड़प्पा की मुहरों पर छोटे लेखों को समझने में मुख्य कठिनाई क्या है?",
+      "options": [
+        "कोई मूल मुहर नहीं बची",
+        "चिह्न केवल सिक्कों पर हैं",
+        "लिपि अब तक पढ़ी नहीं जा सकी",
+        "मुहरों पर चिह्न दोहराए नहीं गए"
+      ],
+      "explanation": "कई चिह्न बार-बार मिले हैं, पर उनके पाठ पर विद्वानों की सहमति नहीं है।"
+    },
+    "pa": {
+      "stem": "ਹੜੱਪਾ ਦੀਆਂ ਮੋਹਰਾਂ ਉੱਤੇ ਛੋਟੇ ਲੇਖ ਸਮਝਣ ਵਿੱਚ ਮੁੱਖ ਔਖ ਕੀ ਹੈ?",
+      "options": [
+        "ਕੋਈ ਅਸਲੀ ਮੋਹਰ ਨਹੀਂ ਬਚੀ",
+        "ਚਿੰਨ੍ਹ ਸਿਰਫ਼ ਸਿੱਕਿਆਂ ਉੱਤੇ ਹਨ",
+        "ਲਿਪੀ ਅਜੇ ਪੜ੍ਹੀ ਨਹੀਂ ਜਾ ਸਕੀ",
+        "ਮੋਹਰਾਂ ਉੱਤੇ ਚਿੰਨ੍ਹ ਦੁਹਰਾਏ ਨਹੀਂ ਗਏ"
+      ],
+      "explanation": "ਕਈ ਚਿੰਨ੍ਹ ਵਾਰ-ਵਾਰ ਮਿਲੇ ਹਨ ਪਰ ਉਨ੍ਹਾਂ ਨੂੰ ਪੜ੍ਹਨ ਬਾਰੇ ਵਿਦਵਾਨ ਇੱਕਮਤ ਨਹੀਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 114,
+    "ql": 63,
+    "sources": [
+      "museum"
+    ],
+    "aliases": [
+      "GAP-738"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who directed the excavations at Ropar from 1952 to 1955?",
+      "options": [
+        "Y. D. Sharma",
+        "B. B. Lal",
+        "R. D. Banerji",
+        "Daya Ram Sahni"
+      ],
+      "explanation": "Sharma’s team established the relative ages of the Harappan and Painted Grey Ware layers."
+    },
+    "hi": {
+      "stem": "1952 से 1955 तक रोपड़ की खुदाई का नेतृत्व किसने किया?",
+      "options": [
+        "वाई. डी. शर्मा",
+        "बी. बी. लाल",
+        "आर. डी. बनर्जी",
+        "दयाराम साहनी"
+      ],
+      "explanation": "शर्मा की टीम ने हड़प्पा और चित्रित धूसर मृद्भांड वाली परतों का क्रम तय किया।"
+    },
+    "pa": {
+      "stem": "1952 ਤੋਂ 1955 ਤੱਕ ਰੋਪੜ ਦੀ ਖੁਦਾਈ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਵਾਈ. ਡੀ. ਸ਼ਰਮਾ",
+        "ਬੀ. ਬੀ. ਲਾਲ",
+        "ਆਰ. ਡੀ. ਬੈਨਰਜੀ",
+        "ਦਇਆ ਰਾਮ ਸਾਹਨੀ"
+      ],
+      "explanation": "ਸ਼ਰਮਾ ਦੀ ਟੀਮ ਨੇ ਹੜੱਪਾ ਕਾਲ ਅਤੇ ਚਿੱਤਰੇ ਸਲੇਟੀ ਭਾਂਡਿਆਂ ਵਾਲੀਆਂ ਪਰਤਾਂ ਦਾ ਕ੍ਰਮ ਪਤਾ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 115,
+    "ql": 63,
+    "sources": [
+      "museum"
+    ],
+    "aliases": [
+      "GAP-739"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 3,
+    "en": {
+      "stem": "What did the gap between the Harappan and Painted Grey Ware layers at Ropar indicate?",
+      "options": [
+        "A single pottery tradition",
+        "Continuous occupation",
+        "Simultaneous use of both wares",
+        "A break in settlement"
+      ],
+      "explanation": "The Harappan layer was earlier. The site remained unoccupied for a time before people settled there again."
+    },
+    "hi": {
+      "stem": "रोपड़ में हड़प्पा और चित्रित धूसर मृद्भांड की परतों के बीच का अंतर क्या बताता है?",
+      "options": [
+        "एक ही बर्तन परंपरा",
+        "लगातार बसावट",
+        "दोनों तरह के बर्तनों का एक साथ उपयोग",
+        "बसावट में विराम"
+      ],
+      "explanation": "हड़प्पा की परत पुरानी थी। फिर कुछ समय तक यह जगह खाली रही और बाद में दोबारा बसी।"
+    },
+    "pa": {
+      "stem": "ਰੋਪੜ ਵਿੱਚ ਹੜੱਪਾ ਕਾਲ ਅਤੇ ਚਿੱਤਰੇ ਸਲੇਟੀ ਭਾਂਡਿਆਂ ਵਾਲੀਆਂ ਪਰਤਾਂ ਵਿਚਲਾ ਵਕਫ਼ਾ ਕੀ ਦੱਸਦਾ ਹੈ?",
+      "options": [
+        "ਭਾਂਡੇ ਬਣਾਉਣ ਦੀ ਇੱਕੋ ਰਵਾਇਤ",
+        "ਲਗਾਤਾਰ ਵਸੋਂ",
+        "ਦੋਵੇਂ ਤਰ੍ਹਾਂ ਦੇ ਭਾਂਡਿਆਂ ਦੀ ਇਕੱਠੀ ਵਰਤੋਂ",
+        "ਕੁਝ ਸਮੇਂ ਲਈ ਵਸੋਂ ਦਾ ਉੱਠ ਜਾਣਾ"
+      ],
+      "explanation": "ਹੜੱਪਾ ਕਾਲ ਦੀ ਪਰਤ ਪੁਰਾਣੀ ਸੀ। ਫਿਰ ਕੁਝ ਸਮਾਂ ਥਾਂ ਖ਼ਾਲੀ ਰਹੀ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਮੁੜ ਵਸ ਗਈ।"
+    }
+  },
+  {
+    "id": 116,
+    "ql": 63,
+    "sources": [
+      "museum"
+    ],
+    "aliases": [
+      "GAP-740"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which museum exhibit from Ropar depicts a musician?",
+      "options": [
+        "Vina Vadini",
+        "A ring stone",
+        "A steatite seal",
+        "A copper tool"
+      ],
+      "explanation": "The Vina Vadini figure shows a woman playing a stringed instrument."
+    },
+    "hi": {
+      "stem": "रोपड़ के संग्रहालय में किस कलाकृति में एक संगीतकार दिखाई देती है?",
+      "options": [
+        "वीणावादिनी",
+        "पत्थर का छल्ला",
+        "सेलखड़ी की मुहर",
+        "ताँबे का औजार"
+      ],
+      "explanation": "वीणावादिनी प्रतिमा में एक महिला वीणा बजाती दिखाई गई है।"
+    },
+    "pa": {
+      "stem": "ਰੋਪੜ ਦੇ ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਕਿਹੜੀ ਕਲਾ ਕਿਰਤ ਵਿੱਚ ਇੱਕ ਸੰਗੀਤਕਾਰ ਦਿਖਾਈ ਦਿੰਦੀ ਹੈ?",
+      "options": [
+        "ਵੀਣਾ ਵਾਦਿਨੀ",
+        "ਪੱਥਰ ਦਾ ਛੱਲਾ",
+        "ਸਾਬਣ ਪੱਥਰ ਦੀ ਮੋਹਰ",
+        "ਤਾਂਬੇ ਦਾ ਸੰਦ"
+      ],
+      "explanation": "ਵੀਣਾ ਵਾਦਿਨੀ ਮੂਰਤੀ ਵਿੱਚ ਇੱਕ ਔਰਤ ਵੀਣਾ ਵਜਾਉਂਦੀ ਦਿਖਾਈ ਗਈ ਹੈ।"
+    }
+  },
+  {
+    "id": 117,
+    "ql": 63,
+    "sources": [
+      "sangholMuseum"
+    ],
+    "aliases": [
+      "GAP-741"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which archaeological mound in Punjab is locally called Uchha Pind?",
+      "options": [
+        "Rohira",
+        "Sunet",
+        "Ropar",
+        "Sanghol"
+      ],
+      "explanation": "The name refers to Sanghol’s raised mound near Khamano."
+    },
+    "hi": {
+      "stem": "पंजाब के किस पुरातात्त्विक टीले को स्थानीय लोग उच्चा पिंड कहते हैं?",
+      "options": [
+        "रोहिड़ा",
+        "सुनेत",
+        "रोपड़",
+        "संघोल"
+      ],
+      "explanation": "यह नाम खमाणों के पास संघोल के ऊँचे टीले के लिए प्रचलित है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਕਿਹੜੇ ਪੁਰਾਤਨ ਥੇਹ ਨੂੰ ਸਥਾਨਕ ਲੋਕ ਉੱਚਾ ਪਿੰਡ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਰੋਹਿੜਾ",
+        "ਸੁਨੇਤ",
+        "ਰੋਪੜ",
+        "ਸੰਘੋਲ"
+      ],
+      "explanation": "ਇਹ ਨਾਂ ਖਮਾਣੋਂ ਨੇੜੇ ਸੰਘੋਲ ਦੇ ਉੱਚੇ ਥੇਹ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 118,
+    "ql": 63,
+    "sources": [
+      "nmaSanghol"
+    ],
+    "aliases": [
+      "GAP-742"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which period marks the earliest occupation in the six cultural phases recorded at Sanghol?",
+      "options": [
+        "Kushan",
+        "Mauryan",
+        "Gupta",
+        "Late Harappan"
+      ],
+      "explanation": "The sequence begins in the Late Harappan period and extends to Gupta times."
+    },
+    "hi": {
+      "stem": "संघोल में मिले छह सांस्कृतिक चरणों में सबसे पुरानी बसावट किस काल की है?",
+      "options": [
+        "कुषाण",
+        "मौर्य",
+        "गुप्त",
+        "उत्तर हड़प्पा"
+      ],
+      "explanation": "यह क्रम उत्तर हड़प्पा काल से शुरू होकर गुप्त काल तक जाता है।"
+    },
+    "pa": {
+      "stem": "ਸੰਘੋਲ ਵਿੱਚ ਮਿਲੇ ਛੇ ਸੱਭਿਆਚਾਰਕ ਪੜਾਵਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਪੁਰਾਣੀ ਵਸੋਂ ਕਿਸ ਕਾਲ ਦੀ ਹੈ?",
+      "options": [
+        "ਕੁਸ਼ਾਣ ਕਾਲ",
+        "ਮੌਰੀਆ ਕਾਲ",
+        "ਗੁਪਤ ਕਾਲ",
+        "ਹੜੱਪਾ ਕਾਲ ਦਾ ਪਿਛਲਾ ਪੜਾਅ"
+      ],
+      "explanation": "ਇਹ ਕ੍ਰਮ ਹੜੱਪਾ ਕਾਲ ਦੇ ਪਿਛਲੇ ਪੜਾਅ ਤੋਂ ਗੁਪਤ ਕਾਲ ਤੱਕ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 201,
+    "ql": 64,
+    "sources": [
+      "psebClass9Punjab"
+    ],
+    "aliases": [
+      "007"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Vedic expression refers to the wider region of seven rivers that included parts of present-day Punjab?",
+      "options": [
+        "Malwa",
+        "Doaba",
+        "Pentapotamia",
+        "Sapta Sindhu"
+      ],
+      "explanation": "Sapta means seven and Sindhu can mean river. The Vedic region covered a wider area than the present state."
+    },
+    "hi": {
+      "stem": "वर्तमान पंजाब के कुछ हिस्सों सहित सात नदियों के विस्तृत क्षेत्र के लिए कौन-सा वैदिक नाम प्रयुक्त हुआ?",
+      "options": [
+        "मालवा",
+        "दोआबा",
+        "पेंटापोटामिया",
+        "सप्त सिंधु"
+      ],
+      "explanation": "सप्त का अर्थ सात और सिंधु का एक अर्थ नदी है। यह वैदिक क्षेत्र आज के पंजाब राज्य से अधिक विस्तृत था।"
+    },
+    "pa": {
+      "stem": "ਅੱਜ ਦੇ ਪੰਜਾਬ ਦੇ ਕੁਝ ਹਿੱਸਿਆਂ ਸਮੇਤ ਸੱਤ ਦਰਿਆਵਾਂ ਦੇ ਵੱਡੇ ਖੇਤਰ ਲਈ ਕਿਹੜਾ ਵੈਦਿਕ ਨਾਂ ਵਰਤਿਆ ਗਿਆ?",
+      "options": [
+        "ਮਾਲਵਾ",
+        "ਦੁਆਬਾ",
+        "ਪੈਂਟਾਪੋਟਾਮੀਆ",
+        "ਸਪਤ ਸਿੰਧੂ"
+      ],
+      "explanation": "ਸਪਤ ਦਾ ਅਰਥ ਸੱਤ ਹੈ ਤੇ ਸਿੰਧੂ ਦਾ ਇੱਕ ਅਰਥ ਦਰਿਆ ਹੈ। ਇਹ ਵੈਦਿਕ ਖੇਤਰ ਅੱਜ ਦੇ ਪੰਜਾਬ ਸੂਬੇ ਨਾਲੋਂ ਵੱਡਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 202,
+    "ql": 64,
+    "sources": [
+      "psebClass9Punjab"
+    ],
+    "aliases": [
+      "008"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Sanskrit name for Punjab combines the words for five and river?",
+      "options": [
+        "Panchnad",
+        "Magadha",
+        "Sapta Sindhu",
+        "Aryavarta"
+      ],
+      "explanation": "In Panchnad, panch means five and nad means river. Sapta Sindhu refers to seven rivers."
+    },
+    "hi": {
+      "stem": "पंजाब के किस संस्कृत नाम में पाँच और नदी के अर्थ वाले शब्द जुड़े हैं?",
+      "options": [
+        "पंचनद",
+        "मगध",
+        "सप्त सिंधु",
+        "आर्यावर्त"
+      ],
+      "explanation": "पंचनद में पंच का अर्थ पाँच और नद का अर्थ नदी है। सप्त सिंधु में सात नदियों का उल्लेख है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਕਿਹੜਾ ਸੰਸਕ੍ਰਿਤ ਨਾਂ ਪੰਜ ਤੇ ਦਰਿਆ ਦੇ ਅਰਥਾਂ ਵਾਲੇ ਸ਼ਬਦਾਂ ਤੋਂ ਬਣਿਆ ਹੈ?",
+      "options": [
+        "ਪੰਚਨਦ",
+        "ਮਗਧ",
+        "ਸਪਤ ਸਿੰਧੂ",
+        "ਆਰਿਆਵਰਤ"
+      ],
+      "explanation": "ਪੰਚਨਦ ਵਿੱਚ ਪੰਚ ਦਾ ਅਰਥ ਪੰਜ ਤੇ ਨਦ ਦਾ ਅਰਥ ਦਰਿਆ ਹੈ। ਸਪਤ ਸਿੰਧੂ ਵਿੱਚ ਸੱਤ ਦਰਿਆਵਾਂ ਦਾ ਜ਼ਿਕਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 203,
+    "ql": 64,
+    "sources": [
+      "psebClass9Punjab"
+    ],
+    "aliases": [
+      "009",
+      "012"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Greek writers used which name for the land of five rivers?",
+      "options": [
+        "Sapta Sindhu",
+        "Panchnad",
+        "Pentapotamia",
+        "Gandhara"
+      ],
+      "explanation": "Pentapotamia combines the Greek roots for five and river. Panchnad expresses the same idea in Sanskrit."
+    },
+    "hi": {
+      "stem": "यूनानी लेखकों ने पाँच नदियों की भूमि के लिए कौन-सा नाम प्रयोग किया?",
+      "options": [
+        "सप्त सिंधु",
+        "पंचनद",
+        "पेंटापोटामिया",
+        "गांधार"
+      ],
+      "explanation": "पेंटापोटामिया में पाँच और नदी के लिए यूनानी शब्द हैं। संस्कृत में पंचनद का भी यही अर्थ है।"
+    },
+    "pa": {
+      "stem": "ਯੂਨਾਨੀ ਲੇਖਕਾਂ ਨੇ ਪੰਜ ਦਰਿਆਵਾਂ ਦੀ ਧਰਤੀ ਲਈ ਕਿਹੜਾ ਨਾਂ ਵਰਤਿਆ?",
+      "options": [
+        "ਸਪਤ ਸਿੰਧੂ",
+        "ਪੰਚਨਦ",
+        "ਪੈਂਟਾਪੋਟਾਮੀਆ",
+        "ਗਾਂਧਾਰ"
+      ],
+      "explanation": "ਪੈਂਟਾਪੋਟਾਮੀਆ ਵਿੱਚ ਪੰਜ ਤੇ ਦਰਿਆ ਲਈ ਯੂਨਾਨੀ ਸ਼ਬਦ ਹਨ। ਸੰਸਕ੍ਰਿਤ ਵਿੱਚ ਪੰਚਨਦ ਦਾ ਵੀ ਇਹੋ ਅਰਥ ਹੈ।"
+    }
+  },
+  {
+    "id": 204,
+    "ql": 64,
+    "sources": [
+      "bhar"
+    ],
+    "aliases": [
+      "GAP-744"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 0,
+    "en": {
+      "stem": "What was the chief measure of wealth in early Rigvedic society?",
+      "options": [
+        "Cattle",
+        "Irrigated land",
+        "Silver coins",
+        "Gold coins"
+      ],
+      "explanation": "Pastoral families measured prosperity largely by the size of their herds."
+    },
+    "hi": {
+      "stem": "आरंभिक ऋग्वैदिक समाज में धन का मुख्य माप क्या था?",
+      "options": [
+        "गोधन",
+        "सिंचित भूमि",
+        "चाँदी के सिक्के",
+        "सोने के सिक्के"
+      ],
+      "explanation": "पशुपालक परिवारों की समृद्धि का अनुमान मुख्य रूप से उनके पशुओं की संख्या से लगाया जाता था।"
+    },
+    "pa": {
+      "stem": "ਮੁੱਢਲੇ ਰਿਗਵੈਦਿਕ ਸਮਾਜ ਵਿੱਚ ਧਨ ਦਾ ਮੁੱਖ ਪੈਮਾਨਾ ਕੀ ਸੀ?",
+      "options": [
+        "ਗਊ ਧਨ",
+        "ਸਿੰਜਾਈ ਵਾਲੀ ਜ਼ਮੀਨ",
+        "ਚਾਂਦੀ ਦੇ ਸਿੱਕੇ",
+        "ਸੋਨੇ ਦੇ ਸਿੱਕੇ"
+      ],
+      "explanation": "ਪਸ਼ੂ ਪਾਲਣ ਵਾਲੇ ਪਰਿਵਾਰਾਂ ਦੀ ਖ਼ੁਸ਼ਹਾਲੀ ਦਾ ਅੰਦਾਜ਼ਾ ਉਨ੍ਹਾਂ ਦੇ ਪਸ਼ੂਆਂ ਦੀ ਗਿਣਤੀ ਤੋਂ ਲੱਗਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 205,
+    "ql": 64,
+    "sources": [
+      "sud"
+    ],
+    "aliases": [
+      "GAP-745"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Veda describes the Battle of Ten Kings?",
+      "options": [
+        "Atharvaveda",
+        "Samaveda",
+        "Rigveda",
+        "Yajurveda"
+      ],
+      "explanation": "The Rigveda describes Sudas fighting a coalition on the Parushni."
+    },
+    "hi": {
+      "stem": "दस राजाओं के युद्ध का वर्णन किस वेद में है?",
+      "options": [
+        "अथर्ववेद",
+        "सामवेद",
+        "ऋग्वेद",
+        "यजुर्वेद"
+      ],
+      "explanation": "ऋग्वेद में परुष्णी के किनारे सुदास और राजाओं के संघ के बीच युद्ध का वर्णन है।"
+    },
+    "pa": {
+      "stem": "ਦਸ ਰਾਜਿਆਂ ਦੀ ਲੜਾਈ ਦਾ ਜ਼ਿਕਰ ਕਿਸ ਵੇਦ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਅਥਰਵਵੇਦ",
+        "ਸਾਮਵੇਦ",
+        "ਰਿਗਵੇਦ",
+        "ਯਜੁਰਵੇਦ"
+      ],
+      "explanation": "ਰਿਗਵੇਦ ਵਿੱਚ ਪਰੁਸ਼ਣੀ ਕੰਢੇ ਸੁਦਾਸ ਅਤੇ ਰਾਜਿਆਂ ਦੇ ਗੱਠਜੋੜ ਵਿਚਾਲੇ ਲੜਾਈ ਦਾ ਜ਼ਿਕਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 206,
+    "ql": 64,
+    "sources": [
+      "sud",
+      "river"
+    ],
+    "aliases": [
+      "GAP-746"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 0,
+    "en": {
+      "stem": "On the banks of which present-day river was the Battle of Ten Kings fought?",
+      "options": [
+        "Ravi",
+        "Sutlej",
+        "Jhelum",
+        "Chenab"
+      ],
+      "explanation": "The Rigvedic account names the Parushni, now called the Ravi."
+    },
+    "hi": {
+      "stem": "दस राजाओं का युद्ध आज की किस नदी के किनारे लड़ा गया था?",
+      "options": [
+        "रावी",
+        "सतलुज",
+        "झेलम",
+        "चिनाब"
+      ],
+      "explanation": "ऋग्वेद में नदी का नाम परुष्णी है। इसे अब रावी कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਦਸ ਰਾਜਿਆਂ ਦੀ ਲੜਾਈ ਅੱਜ ਦੇ ਕਿਹੜੇ ਦਰਿਆ ਕੰਢੇ ਹੋਈ ਸੀ?",
+      "options": [
+        "ਰਾਵੀ",
+        "ਸਤਲੁਜ",
+        "ਜੇਹਲਮ",
+        "ਝਨਾਂ"
+      ],
+      "explanation": "ਰਿਗਵੇਦ ਵਿੱਚ ਦਰਿਆ ਦਾ ਨਾਂ ਪਰੁਸ਼ਣੀ ਹੈ। ਹੁਣ ਇਸ ਨੂੰ ਰਾਵੀ ਕਹਿੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 207,
+    "ql": 64,
+    "sources": [
+      "su"
+    ],
+    "aliases": [
+      "GAP-747"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which king of the Bharatas fought the confederacy of ten kings?",
+      "options": [
+        "Janaka",
+        "Sudas",
+        "Bimbisara",
+        "Ajatashatru"
+      ],
+      "explanation": "Sudas led the Bharatas against the allied tribes on the Parushni."
+    },
+    "hi": {
+      "stem": "भरत जन के किस राजा ने दस राजाओं के संघ का सामना किया?",
+      "options": [
+        "जनक",
+        "सुदास",
+        "बिंबिसार",
+        "अजातशत्रु"
+      ],
+      "explanation": "परुष्णी के किनारे भरत जन का नेतृत्व सुदास ने किया था।"
+    },
+    "pa": {
+      "stem": "ਭਰਤ ਕਬੀਲੇ ਦੇ ਕਿਸ ਰਾਜੇ ਨੇ ਦਸ ਰਾਜਿਆਂ ਦੇ ਗੱਠਜੋੜ ਦਾ ਸਾਹਮਣਾ ਕੀਤਾ?",
+      "options": [
+        "ਜਨਕ",
+        "ਸੁਦਾਸ",
+        "ਬਿੰਬਿਸਾਰ",
+        "ਅਜਾਤਸ਼ਤਰੂ"
+      ],
+      "explanation": "ਪਰੁਸ਼ਣੀ ਕੰਢੇ ਭਰਤ ਕਬੀਲੇ ਦੀ ਅਗਵਾਈ ਸੁਦਾਸ ਨੇ ਕੀਤੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 208,
+    "ql": 64,
+    "sources": [
+      "su",
+      "sud"
+    ],
+    "aliases": [
+      "GAP-748"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which priest is associated with Sudas in the seventh book of the Rigveda?",
+      "options": [
+        "Bharadvaja",
+        "Vasistha",
+        "Vishvamitra",
+        "Agastya"
+      ],
+      "explanation": "The seventh book is associated with the Vasistha family. Its hymns describe Sudas and his victory over the allied tribes."
+    },
+    "hi": {
+      "stem": "ऋग्वेद के सातवें मंडल में सुदास के साथ किस पुरोहित का उल्लेख है?",
+      "options": [
+        "भरद्वाज",
+        "वसिष्ठ",
+        "विश्वामित्र",
+        "अगस्त्य"
+      ],
+      "explanation": "सातवाँ मंडल वसिष्ठ के ऋषि परिवार से जुड़ा है। इसके सूक्तों में सुदास और संघ पर उसकी विजय का वर्णन है।"
+    },
+    "pa": {
+      "stem": "ਰਿਗਵੇਦ ਦੇ ਸੱਤਵੇਂ ਮੰਡਲ ਵਿੱਚ ਸੁਦਾਸ ਨਾਲ ਕਿਹੜੇ ਪੁਰੋਹਿਤ ਦਾ ਜ਼ਿਕਰ ਹੈ?",
+      "options": [
+        "ਭਾਰਦਵਾਜ",
+        "ਵਸ਼ਿਸ਼ਠ",
+        "ਵਿਸ਼ਵਾਮਿੱਤਰ",
+        "ਅਗਸਤ"
+      ],
+      "explanation": "ਸੱਤਵਾਂ ਮੰਡਲ ਵਸ਼ਿਸ਼ਠ ਦੇ ਰਿਸ਼ੀ ਪਰਿਵਾਰ ਨਾਲ ਸਬੰਧਤ ਹੈ। ਇਸ ਦੇ ਸੂਕਤਾਂ ਵਿੱਚ ਸੁਦਾਸ ਤੇ ਕਬੀਲਿਆਂ ਦੇ ਗੱਠਜੋੜ ਉੱਤੇ ਉਸ ਦੀ ਜਿੱਤ ਦਾ ਜ਼ਿਕਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 209,
+    "ql": 64,
+    "sources": [
+      "river"
+    ],
+    "aliases": [
+      "GAP-750"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Punjab river was known as Asikni?",
+      "options": [
+        "Jhelum",
+        "Chenab",
+        "Sutlej",
+        "Ravi"
+      ],
+      "explanation": "Asikni is the Chenab, while Parushni is the Ravi."
+    },
+    "hi": {
+      "stem": "पंजाब की किस नदी का पुराना नाम असिक्नी था?",
+      "options": [
+        "झेलम",
+        "चिनाब",
+        "सतलुज",
+        "रावी"
+      ],
+      "explanation": "असिक्नी चिनाब का और परुष्णी रावी का नाम था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕਿਸ ਦਰਿਆ ਦਾ ਪੁਰਾਣਾ ਨਾਂ ਅਸਿਕਨੀ ਸੀ?",
+      "options": [
+        "ਜੇਹਲਮ",
+        "ਝਨਾਂ",
+        "ਸਤਲੁਜ",
+        "ਰਾਵੀ"
+      ],
+      "explanation": "ਅਸਿਕਨੀ ਝਨਾਂ ਦਾ ਅਤੇ ਪਰੁਸ਼ਣੀ ਰਾਵੀ ਦਾ ਨਾਂ ਸੀ।"
+    }
+  },
+  {
+    "id": 210,
+    "ql": 64,
+    "sources": [
+      "river"
+    ],
+    "aliases": [
+      "GAP-751"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which river bears the Vedic name Shutudri?",
+      "options": [
+        "Chenab",
+        "Jhelum",
+        "Sutlej",
+        "Ravi"
+      ],
+      "explanation": "Shutudri is the Sutlej, the easternmost of Punjab’s five rivers."
+    },
+    "hi": {
+      "stem": "शुतुद्री किस नदी का वैदिक नाम है?",
+      "options": [
+        "चिनाब",
+        "झेलम",
+        "सतलुज",
+        "रावी"
+      ],
+      "explanation": "शुतुद्री सतलुज है। पंजाब की पाँच नदियों में यह सबसे पूर्व में है।"
+    },
+    "pa": {
+      "stem": "ਸ਼ੁਤੁਦਰੀ ਕਿਸ ਦਰਿਆ ਦਾ ਵੈਦਿਕ ਨਾਂ ਹੈ?",
+      "options": [
+        "ਝਨਾਂ",
+        "ਜੇਹਲਮ",
+        "ਸਤਲੁਜ",
+        "ਰਾਵੀ"
+      ],
+      "explanation": "ਸ਼ੁਤੁਦਰੀ ਸਤਲੁਜ ਹੈ। ਪੰਜਾਬ ਦੇ ਪੰਜ ਦਰਿਆਵਾਂ ਵਿੱਚੋਂ ਇਹ ਸਭ ਤੋਂ ਪੂਰਬ ਵੱਲ ਹੈ।"
+    }
+  },
+  {
+    "id": 211,
+    "ql": 64,
+    "sources": [
+      "rig"
+    ],
+    "aliases": [
+      "GAP-752",
+      "213"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 3,
+    "en": {
+      "stem": "In a Rigvedic hymn, which two rivers speak to Vishvamitra?",
+      "options": [
+        "Jhelum and Chenab",
+        "Sutlej and Yamuna",
+        "Ravi and Chenab",
+        "Beas and Sutlej"
+      ],
+      "explanation": "The hymn takes the form of a conversation between the sage and the Beas and Sutlej."
+    },
+    "hi": {
+      "stem": "ऋग्वेद के एक सूक्त में विश्वामित्र किन दो नदियों से बात करते हैं?",
+      "options": [
+        "झेलम और चिनाब",
+        "सतलुज और यमुना",
+        "रावी और चिनाब",
+        "ब्यास और सतलुज"
+      ],
+      "explanation": "इस सूक्त में ऋषि और ब्यास व सतलुज नदियों का संवाद है।"
+    },
+    "pa": {
+      "stem": "ਰਿਗਵੇਦ ਦੇ ਇੱਕ ਸੂਕਤ ਵਿੱਚ ਵਿਸ਼ਵਾਮਿੱਤਰ ਕਿਹੜੇ ਦੋ ਦਰਿਆਵਾਂ ਨਾਲ ਗੱਲ ਕਰਦੇ ਹਨ?",
+      "options": [
+        "ਜੇਹਲਮ ਅਤੇ ਝਨਾਂ",
+        "ਸਤਲੁਜ ਅਤੇ ਜਮੁਨਾ",
+        "ਰਾਵੀ ਅਤੇ ਝਨਾਂ",
+        "ਬਿਆਸ ਅਤੇ ਸਤਲੁਜ"
+      ],
+      "explanation": "ਇਸ ਸੂਕਤ ਵਿੱਚ ਰਿਸ਼ੀ ਦੀ ਬਿਆਸ ਅਤੇ ਸਤਲੁਜ ਨਾਲ ਗੱਲਬਾਤ ਹੈ।"
+    }
+  },
+  {
+    "id": 212,
+    "ql": 64,
+    "sources": [
+      "sud"
+    ],
+    "aliases": [],
+    "difficulty": "Hard",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which mandala of the Rigveda contains hymn 18 describing the victory of Sudas over the confederacy of kings?",
+      "options": [
+        "10",
+        "7",
+        "9",
+        "3"
+      ],
+      "explanation": "Rigveda 7.18 records the battle on the Parushni. The first number indicates the mandala and the second the hymn."
+    },
+    "hi": {
+      "stem": "ऋग्वेद के किस मंडल के अठारहवें सूक्त में राजाओं के संघ पर सुदास की विजय का वर्णन है?",
+      "options": [
+        "10",
+        "7",
+        "9",
+        "3"
+      ],
+      "explanation": "ऋग्वेद 7.18 में परुष्णी के किनारे हुए युद्ध का वर्णन है। पहला अंक मंडल और दूसरा सूक्त बताता है।"
+    },
+    "pa": {
+      "stem": "ਰਿਗਵੇਦ ਦੇ ਕਿਹੜੇ ਮੰਡਲ ਦੇ ਅਠਾਰ੍ਹਵੇਂ ਸੂਕਤ ਵਿੱਚ ਰਾਜਿਆਂ ਦੇ ਗੱਠਜੋੜ ਉੱਤੇ ਸੁਦਾਸ ਦੀ ਜਿੱਤ ਦਾ ਵੇਰਵਾ ਹੈ?",
+      "options": [
+        "10",
+        "7",
+        "9",
+        "3"
+      ],
+      "explanation": "ਰਿਗਵੇਦ 7.18 ਵਿੱਚ ਪਰੁਸ਼ਣੀ ਦੇ ਕੰਢੇ ਹੋਈ ਲੜਾਈ ਦਾ ਵੇਰਵਾ ਹੈ। ਪਹਿਲਾ ਅੰਕ ਮੰਡਲ ਤੇ ਦੂਜਾ ਸੂਕਤ ਦੱਸਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 213,
+    "ql": 64,
+    "sources": [
+      "rig"
+    ],
+    "aliases": [],
+    "difficulty": "Medium",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which sage asks the Vipasha and Shutudri to lower their waters for a crossing in Rigveda 3.33?",
+      "options": [
+        "Atri",
+        "Vasistha",
+        "Vishvamitra",
+        "Agastya"
+      ],
+      "explanation": "Vishvamitra speaks to the rivers on behalf of the Bharatas. He asks for a passage that their wagons can cross."
+    },
+    "hi": {
+      "stem": "ऋग्वेद 3.33 में किस ऋषि ने विपाशा और शुतुद्री से पार उतरने के लिए जलस्तर घटाने की विनती की?",
+      "options": [
+        "अत्रि",
+        "वसिष्ठ",
+        "विश्वामित्र",
+        "अगस्त्य"
+      ],
+      "explanation": "विश्वामित्र भरतों की ओर से नदियों से बात करते हैं। वे बैलगाड़ियों के पार जाने के लिए रास्ता माँगते हैं।"
+    },
+    "pa": {
+      "stem": "ਰਿਗਵੇਦ 3.33 ਵਿੱਚ ਕਿਹੜੇ ਰਿਸ਼ੀ ਨੇ ਵਿਪਾਸ਼ਾ ਤੇ ਸ਼ੁਤੁਦਰੀ ਨੂੰ ਲੰਘਣ ਲਈ ਪਾਣੀ ਦਾ ਪੱਧਰ ਘਟਾਉਣ ਦੀ ਬੇਨਤੀ ਕੀਤੀ?",
+      "options": [
+        "ਅਤਰੀ",
+        "ਵਸ਼ਿਸ਼ਠ",
+        "ਵਿਸ਼ਵਾਮਿੱਤਰ",
+        "ਅਗਸਤਯ"
+      ],
+      "explanation": "ਵਿਸ਼ਵਾਮਿੱਤਰ ਭਰਤਾਂ ਵੱਲੋਂ ਦਰਿਆਵਾਂ ਨਾਲ ਗੱਲ ਕਰਦਾ ਹੈ। ਉਹ ਗੱਡਿਆਂ ਦੇ ਲੰਘਣ ਲਈ ਰਾਹ ਮੰਗਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 214,
+    "ql": 64,
+    "sources": [
+      "river",
+      "rig"
+    ],
+    "aliases": [],
+    "difficulty": "Hard",
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which pair gives the Vedic names of the Ravi and the Beas, respectively?",
+      "options": [
+        "Vipasha – Parushni",
+        "Asikni – Shutudri",
+        "Vitasta – Asikni",
+        "Parushni – Vipasha"
+      ],
+      "explanation": "The Parushni is identified with the Ravi, while Vipasha is the Beas. The Shutudri is the Sutlej."
+    },
+    "hi": {
+      "stem": "रावी और ब्यास के वैदिक नाम क्रमशः कौन-से हैं?",
+      "options": [
+        "विपाशा – परुष्णी",
+        "असिक्नी – शुतुद्री",
+        "वितस्ता – असिक्नी",
+        "परुष्णी – विपाशा"
+      ],
+      "explanation": "परुष्णी की पहचान रावी से और विपाशा की ब्यास से होती है। शुतुद्री सतलुज है।"
+    },
+    "pa": {
+      "stem": "ਰਾਵੀ ਤੇ ਬਿਆਸ ਦੇ ਵੈਦਿਕ ਨਾਂ ਕ੍ਰਮਵਾਰ ਕਿਹੜੇ ਹਨ?",
+      "options": [
+        "ਵਿਪਾਸ਼ਾ – ਪਰੁਸ਼ਣੀ",
+        "ਅਸਿਕਨੀ – ਸ਼ੁਤੁਦਰੀ",
+        "ਵਿਤਸਤਾ – ਅਸਿਕਨੀ",
+        "ਪਰੁਸ਼ਣੀ – ਵਿਪਾਸ਼ਾ"
+      ],
+      "explanation": "ਪਰੁਸ਼ਣੀ ਰਾਵੀ ਦਾ ਤੇ ਵਿਪਾਸ਼ਾ ਬਿਆਸ ਦਾ ਵੈਦਿਕ ਨਾਂ ਹੈ। ਸ਼ੁਤੁਦਰੀ ਸਤਲੁਜ ਹੈ।"
+    }
+  },
+  {
+    "id": 301,
+    "ql": 65,
+    "sources": [
+      "tax",
+      "xp"
+    ],
+    "aliases": [
+      "013"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which ancient region was Taxila situated when it flourished as a centre of learning?",
+      "options": [
+        "Kuru",
+        "Kamboja",
+        "Gandhara",
+        "Matsya"
+      ],
+      "explanation": "Taxila was a major city of Gandhara. Its ruins lie in the Punjab province of present-day Pakistan."
+    },
+    "hi": {
+      "stem": "शिक्षा के केंद्र के रूप में प्रसिद्ध तक्षशिला किस प्राचीन क्षेत्र में स्थित थी?",
+      "options": [
+        "कुरु",
+        "कंबोज",
+        "गांधार",
+        "मत्स्य"
+      ],
+      "explanation": "तक्षशिला गांधार का प्रमुख नगर था। इसके अवशेष आज पाकिस्तान के पंजाब प्रांत में हैं।"
+    },
+    "pa": {
+      "stem": "ਵਿੱਦਿਆ ਦੇ ਕੇਂਦਰ ਵਜੋਂ ਮਸ਼ਹੂਰ ਤਕਸ਼ਿਲਾ ਕਿਸ ਪ੍ਰਾਚੀਨ ਖੇਤਰ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਕੁਰੂ",
+        "ਕੰਬੋਜ",
+        "ਗੰਧਾਰ",
+        "ਮਤਸਯ"
+      ],
+      "explanation": "ਤਕਸ਼ਿਲਾ ਗੰਧਾਰ ਦਾ ਪ੍ਰਮੁੱਖ ਸ਼ਹਿਰ ਸੀ। ਇਸ ਦੇ ਖੰਡਰ ਅੱਜ ਪਾਕਿਸਤਾਨ ਦੇ ਪੰਜਾਬ ਸੂਬੇ ਵਿੱਚ ਹਨ।"
+    }
+  },
+  {
+    "id": 302,
+    "ql": 65,
+    "sources": [
+      "britannicaAlexander"
+    ],
+    "aliases": [
+      "014"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who ruled Taxila when Alexander entered the Punjab region?",
+      "options": [
+        "Abisares",
+        "Darius III",
+        "Ambhi",
+        "Porus"
+      ],
+      "explanation": "Ambhi, called Taxiles in Greek accounts, ruled Taxila at the time of Alexander's campaign."
+    },
+    "hi": {
+      "stem": "जब सिकंदर पंजाब क्षेत्र में आया, उस समय तक्षशिला का शासक कौन था?",
+      "options": [
+        "अभिसार",
+        "दारा तृतीय",
+        "आम्भी",
+        "पोरस"
+      ],
+      "explanation": "सिकंदर के अभियान के समय तक्षशिला पर आम्भी का शासन था, जिसे यूनानी स्रोतों में टैक्सिलीज कहा गया है।"
+    },
+    "pa": {
+      "stem": "ਜਦੋਂ ਸਿਕੰਦਰ ਪੰਜਾਬ ਖੇਤਰ ਵਿੱਚ ਆਇਆ, ਉਸ ਸਮੇਂ ਤਕਸ਼ਿਲਾ ਦਾ ਹਾਕਮ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਅਭਿਸਾਰ",
+        "ਦਾਰਾ ਤੀਜਾ",
+        "ਆਂਭੀ",
+        "ਪੋਰਸ"
+      ],
+      "explanation": "ਸਿਕੰਦਰ ਦੀ ਮੁਹਿੰਮ ਸਮੇਂ ਤਕਸ਼ਿਲਾ ਉੱਤੇ ਆਂਭੀ ਦਾ ਰਾਜ ਸੀ, ਜਿਸ ਨੂੰ ਯੂਨਾਨੀ ਲਿਖਤਾਂ ਵਿੱਚ ਟੈਕਸਿਲੀਜ਼ ਕਿਹਾ ਗਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 303,
+    "ql": 65,
+    "sources": [
+      "britannicaAlexander"
+    ],
+    "aliases": [
+      "015"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which year did Alexander enter the Punjab region?",
+      "options": [
+        "336 BCE",
+        "326 BCE",
+        "321 BCE",
+        "305 BCE"
+      ],
+      "explanation": "Alexander entered Punjab in 326 BCE. In that same campaign he met Porus in battle at the Hydaspes."
+    },
+    "hi": {
+      "stem": "सिकंदर पंजाब क्षेत्र में कब आया?",
+      "options": [
+        "336 ईसा पूर्व",
+        "326 ईसा पूर्व",
+        "321 ईसा पूर्व",
+        "305 ईसा पूर्व"
+      ],
+      "explanation": "सिकंदर अपने भारतीय अभियान के दौरान 326 ईसा पूर्व पंजाब क्षेत्र में आया।"
+    },
+    "pa": {
+      "stem": "ਸਿਕੰਦਰ ਪੰਜਾਬ ਖੇਤਰ ਵਿੱਚ ਕਦੋਂ ਆਇਆ?",
+      "options": [
+        "336 ਈਸਾ ਪੂਰਵ",
+        "326 ਈਸਾ ਪੂਰਵ",
+        "321 ਈਸਾ ਪੂਰਵ",
+        "305 ਈਸਾ ਪੂਰਵ"
+      ],
+      "explanation": "ਸਿਕੰਦਰ ਆਪਣੀ ਭਾਰਤੀ ਮੁਹਿੰਮ ਦੌਰਾਨ 326 ਈਸਾ ਪੂਰਵ ਪੰਜਾਬ ਖੇਤਰ ਵਿੱਚ ਆਇਆ।"
+    }
+  },
+  {
+    "id": 304,
+    "ql": 65,
+    "sources": [
+      "tax"
+    ],
+    "aliases": [
+      "016"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which country are the UNESCO-listed ruins of Taxila, including Bhir Mound and Sirkap?",
+      "options": [
+        "Afghanistan",
+        "Pakistan",
+        "Nepal",
+        "India"
+      ],
+      "explanation": "Taxila lies near Islamabad in Pakistan. The protected area includes several settlements from different periods."
+    },
+    "hi": {
+      "stem": "भीर टीले और सिरकप सहित यूनेस्को की सूची में दर्ज तक्षशिला के अवशेष किस देश में हैं?",
+      "options": [
+        "अफगानिस्तान",
+        "पाकिस्तान",
+        "नेपाल",
+        "भारत"
+      ],
+      "explanation": "तक्षशिला पाकिस्तान में इस्लामाबाद के पास है। संरक्षित क्षेत्र में अलग-अलग कालों की बस्तियाँ शामिल हैं।"
+    },
+    "pa": {
+      "stem": "ਭੀਰ ਦੇ ਟਿੱਲੇ ਤੇ ਸਿਰਕਪ ਸਮੇਤ ਯੂਨੈਸਕੋ ਦੀ ਸੂਚੀ ਵਿੱਚ ਦਰਜ ਤਕਸ਼ਿਲਾ ਦੇ ਖੰਡਰ ਕਿਸ ਦੇਸ਼ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਅਫ਼ਗਾਨਿਸਤਾਨ",
+        "ਪਾਕਿਸਤਾਨ",
+        "ਨੇਪਾਲ",
+        "ਭਾਰਤ"
+      ],
+      "explanation": "ਤਕਸ਼ਿਲਾ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਇਸਲਾਮਾਬਾਦ ਨੇੜੇ ਹੈ। ਸੁਰੱਖਿਅਤ ਖੇਤਰ ਵਿੱਚ ਵੱਖ-ਵੱਖ ਸਮਿਆਂ ਦੀਆਂ ਬਸਤੀਆਂ ਸ਼ਾਮਲ ਹਨ।"
+    }
+  },
+  {
+    "id": 305,
+    "ql": 65,
+    "sources": [
+      "jo"
+    ],
+    "aliases": [
+      "017"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 1,
+    "en": {
+      "stem": "According to Arrian, which people defended the fortified town of Sangala against Alexander?",
+      "options": [
+        "Mallians",
+        "Kathaians",
+        "Oxydracians",
+        "Aspasians"
+      ],
+      "explanation": "Arrian describes the Kathaians drawing up wagons in defensive lines near Sangala. The fighting there preceded the halt at the Beas."
+    },
+    "hi": {
+      "stem": "एरियन के अनुसार सिकंदर के विरुद्ध सांगल के किलेबंद नगर की रक्षा किस जनसमूह ने की?",
+      "options": [
+        "मल्ल",
+        "कठ",
+        "क्षुद्रक",
+        "अस्पासियाई"
+      ],
+      "explanation": "एरियन के अनुसार कठों ने सांगल के पास गाड़ियों की कतारों से मोर्चा बनाया। इसके बाद सिकंदर की सेना ब्यास तक पहुँची।"
+    },
+    "pa": {
+      "stem": "ਏਰੀਅਨ ਅਨੁਸਾਰ ਸਿਕੰਦਰ ਵਿਰੁੱਧ ਸਾਂਗਲਾ ਦੇ ਕਿਲ੍ਹੇਬੰਦ ਸ਼ਹਿਰ ਦੀ ਰਾਖੀ ਕਿਹੜੇ ਕਬੀਲੇ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਮੱਲ",
+        "ਕਠ",
+        "ਖੁੱਦਰਕ",
+        "ਅਸਪਾਸੀ"
+      ],
+      "explanation": "ਏਰੀਅਨ ਅਨੁਸਾਰ ਕਠਾਂ ਨੇ ਸਾਂਗਲਾ ਨੇੜੇ ਗੱਡਿਆਂ ਦੀਆਂ ਕਤਾਰਾਂ ਲਾ ਕੇ ਮੋਰਚਾ ਬਣਾਇਆ। ਇਸ ਤੋਂ ਬਾਅਦ ਸਿਕੰਦਰ ਦੀ ਫ਼ੌਜ ਬਿਆਸ ਤੱਕ ਪਹੁੰਚੀ।"
+    }
+  },
+  {
+    "id": 306,
+    "ql": 65,
+    "sources": [
+      "tax"
+    ],
+    "aliases": [
+      "GAP-753"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Taxila site preserves evidence of settlement as early as the Neolithic period?",
+      "options": [
+        "Saraikala",
+        "Sirkap",
+        "Bhir Mound",
+        "Sirsukh"
+      ],
+      "explanation": "Saraikala preserves prehistoric layers. The early historic city developed at Bhir Mound."
+    },
+    "hi": {
+      "stem": "तक्षशिला के किस स्थल पर नवपाषाण काल तक की पुरानी बसावट के प्रमाण मिले हैं?",
+      "options": [
+        "सरायखोला",
+        "सिरकप",
+        "भीर टीला",
+        "सिरसुख"
+      ],
+      "explanation": "सरायखोला में प्रागैतिहासिक परतें मिलीं। आरंभिक ऐतिहासिक नगर भीर टीले पर बसा।"
+    },
+    "pa": {
+      "stem": "ਤਕਸ਼ਿਲਾ ਦੀ ਕਿਹੜੀ ਥਾਂ ਤੋਂ ਨਵੇਂ ਪੱਥਰ ਯੁੱਗ ਦੀ ਵਸੋਂ ਦੇ ਸਬੂਤ ਮਿਲੇ ਹਨ?",
+      "options": [
+        "ਸਰਾਏਖੋਲਾ",
+        "ਸਿਰਕਪ",
+        "ਭੀਰ ਟਿੱਬਾ",
+        "ਸਿਰਸੁਖ"
+      ],
+      "explanation": "ਸਰਾਏਖੋਲਾ ਤੋਂ ਪੂਰਵ ਇਤਿਹਾਸਕ ਪਰਤਾਂ ਮਿਲੀਆਂ। ਮੁੱਢਲਾ ਇਤਿਹਾਸਕ ਸ਼ਹਿਰ ਭੀਰ ਟਿੱਬੇ ਉੱਤੇ ਵਸਿਆ।"
+    }
+  },
+  {
+    "id": 307,
+    "ql": 65,
+    "sources": [
+      "tax"
+    ],
+    "aliases": [
+      "GAP-754"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which mound marks the city of Taxila that Alexander entered in 326 BCE?",
+      "options": [
+        "Saraikala",
+        "Sirkap",
+        "Bhir Mound",
+        "Sirsukh"
+      ],
+      "explanation": "Bhir was the early urban centre. Sirkap and Sirsukh developed later."
+    },
+    "hi": {
+      "stem": "326 ईसा पूर्व में सिकंदर तक्षशिला के जिस नगर में पहुँचा, उसके अवशेष किस टीले पर हैं?",
+      "options": [
+        "सरायखोला",
+        "सिरकप",
+        "भीर टीला",
+        "सिरसुख"
+      ],
+      "explanation": "भीर आरंभिक नगर था। सिरकप और सिरसुख बाद में बसे।"
+    },
+    "pa": {
+      "stem": "326 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਸਿਕੰਦਰ ਤਕਸ਼ਿਲਾ ਦੇ ਜਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਪੁੱਜਿਆ, ਉਸ ਦੇ ਖੰਡਰ ਕਿਹੜੇ ਟਿੱਬੇ ਉੱਤੇ ਹਨ?",
+      "options": [
+        "ਸਰਾਏਖੋਲਾ",
+        "ਸਿਰਕਪ",
+        "ਭੀਰ ਟਿੱਬਾ",
+        "ਸਿਰਸੁਖ"
+      ],
+      "explanation": "ਭੀਰ ਮੁੱਢਲਾ ਸ਼ਹਿਰ ਸੀ। ਸਿਰਕਪ ਅਤੇ ਸਿਰਸੁਖ ਬਾਅਦ ਵਿੱਚ ਵਸੇ।"
+    }
+  },
+  {
+    "id": 308,
+    "ql": 65,
+    "sources": [
+      "tax"
+    ],
+    "aliases": [
+      "GAP-755"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which dynasty may have founded the early city at Bhir Mound, according to UNESCO’s account of Taxila?",
+      "options": [
+        "Kushans",
+        "Indo-Greeks",
+        "Mauryas",
+        "Achaemenids"
+      ],
+      "explanation": "The account suggests an Achaemenid foundation in the sixth century BCE."
+    },
+    "hi": {
+      "stem": "यूनेस्को के अनुसार तक्षशिला के भीर टीले पर आरंभिक नगर की नींव किस राजवंश ने रखी होगी?",
+      "options": [
+        "कुषाण",
+        "हिंद-यूनानी",
+        "मौर्य",
+        "हखामनी"
+      ],
+      "explanation": "यूनेस्को इसे छठी शताब्दी ईसा पूर्व के हखामनी शासन से जोड़ने की संभावना बताता है।"
+    },
+    "pa": {
+      "stem": "ਯੂਨੈਸਕੋ ਅਨੁਸਾਰ ਤਕਸ਼ਿਲਾ ਦੇ ਭੀਰ ਟਿੱਬੇ ਉੱਤੇ ਮੁੱਢਲਾ ਸ਼ਹਿਰ ਕਿਸ ਰਾਜਵੰਸ਼ ਨੇ ਵਸਾਇਆ ਹੋ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "ਕੁਸ਼ਾਣ",
+        "ਹਿੰਦ-ਯੂਨਾਨੀ",
+        "ਮੌਰੀਆ",
+        "ਹਖ਼ਾਮਨੀ"
+      ],
+      "explanation": "ਯੂਨੈਸਕੋ ਮੁਤਾਬਕ ਛੇਵੀਂ ਸਦੀ ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਹਖ਼ਾਮਨੀ ਰਾਜ ਵੇਲੇ ਇਹ ਸ਼ਹਿਰ ਵਸਿਆ ਹੋ ਸਕਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 309,
+    "ql": 65,
+    "sources": [
+      "tax"
+    ],
+    "aliases": [
+      "GAP-756"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which fortified city at Taxila had streets laid out on a Greek grid plan?",
+      "options": [
+        "Sirkap",
+        "Bhir Mound",
+        "Sirsukh",
+        "Saraikala"
+      ],
+      "explanation": "Sirkap’s houses, temples and stupas stood along a planned network of streets."
+    },
+    "hi": {
+      "stem": "तक्षशिला के किस किलेबंद नगर में यूनानी ढंग से सड़कें एक-दूसरे को समकोण पर काटती थीं?",
+      "options": [
+        "सिरकप",
+        "भीर टीला",
+        "सिरसुख",
+        "सरायखोला"
+      ],
+      "explanation": "सिरकप में मकान, मंदिर और स्तूप योजनाबद्ध सड़कों के किनारे बने थे।"
+    },
+    "pa": {
+      "stem": "ਤਕਸ਼ਿਲਾ ਦੇ ਕਿਹੜੇ ਕਿਲ੍ਹਾਬੰਦ ਸ਼ਹਿਰ ਵਿੱਚ ਯੂਨਾਨੀ ਢੰਗ ਨਾਲ ਸੜਕਾਂ ਇੱਕ ਦੂਜੀ ਨੂੰ ਸਿੱਧੇ ਕੋਣ ਉੱਤੇ ਕੱਟਦੀਆਂ ਸਨ?",
+      "options": [
+        "ਸਿਰਕਪ",
+        "ਭੀਰ ਟਿੱਬਾ",
+        "ਸਿਰਸੁਖ",
+        "ਸਰਾਏਖੋਲਾ"
+      ],
+      "explanation": "ਸਿਰਕਪ ਵਿੱਚ ਘਰ, ਮੰਦਰ ਅਤੇ ਸਤੂਪ ਵਿਉਂਤਬੱਧ ਸੜਕਾਂ ਕੰਢੇ ਬਣੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 310,
+    "ql": 65,
+    "sources": [
+      "tax"
+    ],
+    "aliases": [
+      "GAP-757"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which sequence places the settlements of Taxila in order from earliest to latest?",
+      "options": [
+        "Saraikala → Sirkap → Bhir",
+        "Saraikala → Bhir → Sirkap",
+        "Bhir → Saraikala → Sirkap",
+        "Sirkap → Bhir → Saraikala"
+      ],
+      "explanation": "Prehistoric Saraikala came first. Bhir was the earliest historic city and the fortified Sirkap came later."
+    },
+    "hi": {
+      "stem": "तक्षशिला की बस्तियों का प्राचीन से नवीन क्रम कौन सा है?",
+      "options": [
+        "सरायखोला → सिरकप → भीर",
+        "सरायखोला → भीर → सिरकप",
+        "भीर → सरायखोला → सिरकप",
+        "सिरकप → भीर → सरायखोला"
+      ],
+      "explanation": "पहले प्रागैतिहासिक सरायखोला बसा। फिर भीर नगर और बाद में किलेबंद सिरकप बसा।"
+    },
+    "pa": {
+      "stem": "ਤਕਸ਼ਿਲਾ ਦੀਆਂ ਬਸਤੀਆਂ ਦਾ ਪੁਰਾਣੀ ਤੋਂ ਨਵੀਂ ਵੱਲ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਸਰਾਏਖੋਲਾ → ਸਿਰਕਪ → ਭੀਰ",
+        "ਸਰਾਏਖੋਲਾ → ਭੀਰ → ਸਿਰਕਪ",
+        "ਭੀਰ → ਸਰਾਏਖੋਲਾ → ਸਿਰਕਪ",
+        "ਸਿਰਕਪ → ਭੀਰ → ਸਰਾਏਖੋਲਾ"
+      ],
+      "explanation": "ਪਹਿਲਾਂ ਸਰਾਏਖੋਲਾ ਵਸਿਆ। ਫਿਰ ਭੀਰ ਸ਼ਹਿਰ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ ਕਿਲ੍ਹਾਬੰਦ ਸਿਰਕਪ ਵਸਿਆ।"
+    }
+  },
+  {
+    "id": 311,
+    "ql": 65,
+    "sources": [
+      "pan"
+    ],
+    "aliases": [
+      "GAP-758"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which work of Panini sets out Sanskrit grammar in eight chapters?",
+      "options": [
+        "Ashtadhyayi",
+        "Amarakosha",
+        "Nirukta",
+        "Mahabhashya"
+      ],
+      "explanation": "The title Ashtadhyayi refers to the eight chapters of Panini’s grammar."
+    },
+    "hi": {
+      "stem": "पाणिनि के किस ग्रंथ में संस्कृत व्याकरण के नियम आठ अध्यायों में दिए गए हैं?",
+      "options": [
+        "अष्टाध्यायी",
+        "अमरकोश",
+        "निरुक्त",
+        "महाभाष्य"
+      ],
+      "explanation": "अष्टाध्यायी नाम पाणिनि के व्याकरण के आठ अध्यायों को दर्शाता है।"
+    },
+    "pa": {
+      "stem": "ਪਾਣਿਨੀ ਦੀ ਕਿਹੜੀ ਰਚਨਾ ਵਿੱਚ ਸੰਸਕ੍ਰਿਤ ਵਿਆਕਰਨ ਦੇ ਨਿਯਮ ਅੱਠ ਅਧਿਆਵਾਂ ਵਿੱਚ ਦਿੱਤੇ ਹਨ?",
+      "options": [
+        "ਅਸ਼ਟਾਧਿਆਈ",
+        "ਅਮਰਕੋਸ਼",
+        "ਨਿਰੁਕਤ",
+        "ਮਹਾਭਾਸ਼"
+      ],
+      "explanation": "ਅਸ਼ਟਾਧਿਆਈ ਨਾਂ ਪਾਣਿਨੀ ਦੀ ਵਿਆਕਰਨ ਦੇ ਅੱਠ ਅਧਿਆਵਾਂ ਵੱਲ ਸੰਕੇਤ ਕਰਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 312,
+    "ql": 65,
+    "sources": [
+      "tax"
+    ],
+    "aliases": [
+      "313"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which walled settlement at Taxila succeeded Sirkap during the Kushan period?",
+      "options": [
+        "Sirkap",
+        "Saraikala",
+        "Bhir Mound",
+        "Sirsukh"
+      ],
+      "explanation": "Sirsukh was the later Kushan city. Bhir and Sirkap represent earlier stages of urban settlement at Taxila."
+    },
+    "hi": {
+      "stem": "कुषाण काल में सिरकप के बाद तक्षशिला की कौन-सी किलेबंद बस्ती विकसित हुई?",
+      "options": [
+        "सिरकप",
+        "सरायखोला",
+        "भीर टीला",
+        "सिरसुख"
+      ],
+      "explanation": "सिरसुख कुषाण काल का बाद का नगर था। भीर और सिरकप तक्षशिला में शहरी बसावट के पहले के चरण थे।"
+    },
+    "pa": {
+      "stem": "ਕੁਸ਼ਾਣ ਕਾਲ ਵਿੱਚ ਸਿਰਕਪ ਤੋਂ ਬਾਅਦ ਤਕਸ਼ਿਲਾ ਦੀ ਕਿਹੜੀ ਕਿਲ੍ਹੇਬੰਦ ਬਸਤੀ ਵਸੀ?",
+      "options": [
+        "ਸਿਰਕਪ",
+        "ਸਰਾਏਖੋਲਾ",
+        "ਭੀਰ ਟਿੱਬਾ",
+        "ਸਿਰਸੁਖ"
+      ],
+      "explanation": "ਸਿਰਸੁਖ ਕੁਸ਼ਾਣ ਕਾਲ ਦਾ ਬਾਅਦ ਵਿੱਚ ਵਸਿਆ ਸ਼ਹਿਰ ਸੀ। ਭੀਰ ਤੇ ਸਿਰਕਪ ਤਕਸ਼ਿਲਾ ਦੀ ਸ਼ਹਿਰੀ ਵਸੋਂ ਦੇ ਪਹਿਲੇ ਪੜਾਅ ਸਨ।"
+    }
+  },
+  {
+    "id": 313,
+    "ql": 65,
+    "sources": [
+      "tax",
+      "xp"
+    ],
+    "aliases": [],
+    "difficulty": "Hard",
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which pair of Taxila settlements belongs to the Indo-Greek and Kushan phases respectively?",
+      "options": [
+        "Sirsukh – Sirkap",
+        "Sirsukh – Bhir",
+        "Bhir – Sirkap",
+        "Sirkap – Sirsukh"
+      ],
+      "explanation": "Sirkap’s planned streets reflect the Indo-Greek phase. The Kushans later developed Sirsukh north of Sirkap."
+    },
+    "hi": {
+      "stem": "तक्षशिला की कौन-सी दो बस्तियाँ क्रमशः हिंद-यूनानी और कुषाण काल से जुड़ी हैं?",
+      "options": [
+        "सिरसुख – सिरकप",
+        "सिरसुख – भीर",
+        "भीर – सिरकप",
+        "सिरकप – सिरसुख"
+      ],
+      "explanation": "सिरकप की योजनाबद्ध गलियाँ हिंद-यूनानी काल की हैं। बाद में कुषाणों ने इसके उत्तर में सिरसुख बसाया।"
+    },
+    "pa": {
+      "stem": "ਤਕਸ਼ਿਲਾ ਦੀਆਂ ਕਿਹੜੀਆਂ ਦੋ ਬਸਤੀਆਂ ਕ੍ਰਮਵਾਰ ਹਿੰਦ-ਯੂਨਾਨੀ ਤੇ ਕੁਸ਼ਾਣ ਕਾਲ ਨਾਲ ਸਬੰਧਤ ਹਨ?",
+      "options": [
+        "ਸਿਰਸੁਖ – ਸਿਰਕਪ",
+        "ਸਿਰਸੁਖ – ਭੀਰ",
+        "ਭੀਰ – ਸਿਰਕਪ",
+        "ਸਿਰਕਪ – ਸਿਰਸੁਖ"
+      ],
+      "explanation": "ਸਿਰਕਪ ਦੀਆਂ ਵਿਉਂਤਬੱਧ ਗਲੀਆਂ ਹਿੰਦ-ਯੂਨਾਨੀ ਕਾਲ ਦੀਆਂ ਹਨ। ਬਾਅਦ ਵਿੱਚ ਕੁਸ਼ਾਣਾਂ ਨੇ ਇਸ ਦੇ ਉੱਤਰ ਵੱਲ ਸਿਰਸੁਖ ਵਸਾਇਆ।"
+    }
+  },
+  {
+    "id": 401,
+    "ql": 66,
+    "sources": [
+      "alex",
+      "king"
+    ],
+    "aliases": [
+      "019",
+      "020",
+      "042"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 3,
+    "en": {
+      "stem": "In Greek accounts, on which river did Alexander defeat Porus in 326 BCE?",
+      "options": [
+        "Hyphasis",
+        "Hydraotes",
+        "Acesines",
+        "Hydaspes"
+      ],
+      "explanation": "Hydaspes was the Greek name of the Jhelum. Alexander crossed it upstream of the camp where Porus expected the attack."
+    },
+    "hi": {
+      "stem": "यूनानी विवरणों के अनुसार 326 ईसा पूर्व में सिकंदर ने पोरस को किस नदी के किनारे हराया?",
+      "options": [
+        "हाइफेसिस",
+        "हाइड्राओटीज़",
+        "एसीनीज़",
+        "हाइडेस्पीज"
+      ],
+      "explanation": "हाइडेस्पीज़ झेलम का यूनानी नाम था। सिकंदर ने उस जगह से ऊपर की ओर नदी पार की जहाँ पोरस को हमले की आशंका थी।"
+    },
+    "pa": {
+      "stem": "ਯੂਨਾਨੀ ਲਿਖਤਾਂ ਅਨੁਸਾਰ 326 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਸਿਕੰਦਰ ਨੇ ਪੋਰਸ ਨੂੰ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢੇ ਹਰਾਇਆ?",
+      "options": [
+        "ਹਾਈਫੈਸਿਸ",
+        "ਹਾਈਡਰਾਓਟੀਜ਼",
+        "ਐਸੀਨੀਜ਼",
+        "ਹਾਈਡੈਸਪੀਜ਼"
+      ],
+      "explanation": "ਹਾਈਡੈਸਪੀਜ਼ ਜੇਹਲਮ ਦਾ ਯੂਨਾਨੀ ਨਾਂ ਸੀ। ਸਿਕੰਦਰ ਨੇ ਉਸ ਥਾਂ ਤੋਂ ਉੱਪਰ ਵੱਲ ਦਰਿਆ ਪਾਰ ਕੀਤਾ ਜਿੱਥੇ ਪੋਰਸ ਨੂੰ ਹਮਲੇ ਦਾ ਖ਼ਦਸ਼ਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 402,
+    "ql": 66,
+    "sources": [
+      "king"
+    ],
+    "aliases": [
+      "021"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 2,
+    "en": {
+      "stem": "According to Arrian, how did Porus ask Alexander to treat him after his defeat?",
+      "options": [
+        "As a friend",
+        "As a soldier",
+        "As a king",
+        "As a brother"
+      ],
+      "explanation": "In Arrian’s account, Porus asked to be treated as a king. When pressed for another request, he said that this covered everything."
+    },
+    "hi": {
+      "stem": "एरियन के अनुसार हार के बाद पोरस ने सिकंदर से अपने साथ कैसा व्यवहार करने को कहा?",
+      "options": [
+        "मित्र जैसा",
+        "सैनिक जैसा",
+        "राजा जैसा",
+        "भाई जैसा"
+      ],
+      "explanation": "एरियन के अनुसार पोरस ने राजा जैसा व्यवहार माँगा। दूसरी इच्छा पूछने पर उसने कहा कि इसी में सब कुछ शामिल है।"
+    },
+    "pa": {
+      "stem": "ਏਰੀਅਨ ਅਨੁਸਾਰ ਹਾਰ ਮਗਰੋਂ ਪੋਰਸ ਨੇ ਸਿਕੰਦਰ ਨੂੰ ਆਪਣੇ ਨਾਲ ਕਿਹੋ ਜਿਹਾ ਸਲੂਕ ਕਰਨ ਲਈ ਕਿਹਾ?",
+      "options": [
+        "ਦੋਸਤਾਂ ਵਾਲਾ",
+        "ਸਿਪਾਹੀਆਂ ਵਾਲਾ",
+        "ਰਾਜਿਆਂ ਵਾਲਾ",
+        "ਭਰਾਵਾਂ ਵਾਲਾ"
+      ],
+      "explanation": "ਏਰੀਅਨ ਅਨੁਸਾਰ ਪੋਰਸ ਨੇ ਰਾਜੇ ਵਾਲਾ ਸਲੂਕ ਮੰਗਿਆ। ਹੋਰ ਇੱਛਾ ਪੁੱਛਣ ਉੱਤੇ ਉਸ ਨੇ ਕਿਹਾ ਕਿ ਇਸੇ ਵਿੱਚ ਸਭ ਕੁਝ ਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 403,
+    "ql": 66,
+    "sources": [
+      "coa"
+    ],
+    "aliases": [
+      "022",
+      "023"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 3,
+    "en": {
+      "stem": "At which river did Alexander abandon his planned advance farther east after his troops refused to march on?",
+      "options": [
+        "Chenab",
+        "Ravi",
+        "Jhelum",
+        "Beas"
+      ],
+      "explanation": "The army halted at the Beas in 326 BCE. Alexander turned back towards the Jhelum, where a fleet was prepared for the return journey."
+    },
+    "hi": {
+      "stem": "सैनिकों के आगे बढ़ने से इनकार के बाद सिकंदर ने किस नदी पर पूर्व की ओर अपना अभियान रोक दिया?",
+      "options": [
+        "चिनाब",
+        "रावी",
+        "झेलम",
+        "ब्यास"
+      ],
+      "explanation": "326 ईसा पूर्व में सेना ब्यास पर रुकी। सिकंदर झेलम की ओर लौटा जहाँ वापसी के लिए बेड़ा तैयार किया गया।"
+    },
+    "pa": {
+      "stem": "ਸਿਪਾਹੀਆਂ ਦੇ ਅੱਗੇ ਵਧਣ ਤੋਂ ਇਨਕਾਰ ਮਗਰੋਂ ਸਿਕੰਦਰ ਨੇ ਕਿਹੜੇ ਦਰਿਆ ਉੱਤੇ ਪੂਰਬ ਵੱਲ ਆਪਣੀ ਮੁਹਿੰਮ ਰੋਕ ਦਿੱਤੀ?",
+      "options": [
+        "ਚਨਾਬ",
+        "ਰਾਵੀ",
+        "ਜੇਹਲਮ",
+        "ਬਿਆਸ"
+      ],
+      "explanation": "326 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਫ਼ੌਜ ਬਿਆਸ ਉੱਤੇ ਰੁਕੀ। ਸਿਕੰਦਰ ਜੇਹਲਮ ਵੱਲ ਮੁੜਿਆ ਜਿੱਥੇ ਵਾਪਸੀ ਲਈ ਬੇੜਾ ਤਿਆਰ ਕੀਤਾ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 404,
+    "ql": 66,
+    "sources": [
+      "nnd"
+    ],
+    "aliases": [
+      "024"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which dynasty ruled Magadha when Alexander’s army reached the Beas in 326 BCE?",
+      "options": [
+        "Nandas of Magadha",
+        "Shishunagas of Magadha",
+        "Mauryas of Magadha",
+        "Haryankas of Magadha"
+      ],
+      "explanation": "The Nandas still ruled Magadha in 326 BCE. Chandragupta overthrew them a few years later and founded the Mauryan dynasty."
+    },
+    "hi": {
+      "stem": "326 ईसा पूर्व में जब सिकंदर की सेना ब्यास तक पहुँची तब मगध पर किस वंश का शासन था?",
+      "options": [
+        "मगध के नंद",
+        "मगध के शिशुनाग",
+        "मगध के मौर्य",
+        "मगध के हर्यंक"
+      ],
+      "explanation": "326 ईसा पूर्व में मगध पर नंदों का शासन था। कुछ वर्ष बाद चंद्रगुप्त ने नंदों को हटाकर मौर्य वंश की स्थापना की।"
+    },
+    "pa": {
+      "stem": "326 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਜਦੋਂ ਸਿਕੰਦਰ ਦੀ ਫ਼ੌਜ ਬਿਆਸ ਤੱਕ ਪਹੁੰਚੀ ਤਾਂ ਮਗਧ ਉੱਤੇ ਕਿਹੜੇ ਵੰਸ਼ ਦਾ ਰਾਜ ਸੀ?",
+      "options": [
+        "ਮਗਧ ਦੇ ਨੰਦ",
+        "ਮਗਧ ਦੇ ਸ਼ਿਸ਼ੂਨਾਗ",
+        "ਮਗਧ ਦੇ ਮੌਰੀਆ",
+        "ਮਗਧ ਦੇ ਹਰਿਅੰਕ"
+      ],
+      "explanation": "326 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਮਗਧ ਉੱਤੇ ਨੰਦਾਂ ਦਾ ਰਾਜ ਸੀ। ਕੁਝ ਸਾਲ ਬਾਅਦ ਚੰਦਰਗੁਪਤ ਨੇ ਨੰਦਾਂ ਨੂੰ ਹਟਾ ਕੇ ਮੌਰੀਆ ਵੰਸ਼ ਦੀ ਨੀਂਹ ਰੱਖੀ।"
+    }
+  },
+  {
+    "id": 405,
+    "ql": 66,
+    "sources": [
+      "alex"
+    ],
+    "aliases": [
+      "GAP-759"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which part of Porus’s army made Alexander especially wary of sending cavalry across the Jhelum?",
+      "options": [
+        "Archers",
+        "Spearmen",
+        "War elephants",
+        "Chariots"
+      ],
+      "explanation": "Alexander feared that the elephants on the bank would frighten his horses as they came ashore."
+    },
+    "hi": {
+      "stem": "पोरस की सेना के किस अंग के कारण सिकंदर झेलम के पार घुड़सवार भेजने में विशेष सावधानी बरत रहा था?",
+      "options": [
+        "धनुर्धर",
+        "भालाधारी",
+        "युद्ध के हाथी",
+        "रथ"
+      ],
+      "explanation": "सिकंदर को डर था कि किनारे पर खड़े हाथियों को देखकर उसके घोड़े बिदक जाएँगे।"
+    },
+    "pa": {
+      "stem": "ਪੋਰਸ ਦੀ ਫ਼ੌਜ ਦੇ ਕਿਸ ਹਿੱਸੇ ਕਾਰਨ ਸਿਕੰਦਰ ਜੇਹਲਮ ਪਾਰ ਘੋੜਸਵਾਰ ਭੇਜਣ ਵੇਲੇ ਖ਼ਾਸ ਸਾਵਧਾਨੀ ਵਰਤ ਰਿਹਾ ਸੀ?",
+      "options": [
+        "ਤੀਰਅੰਦਾਜ਼",
+        "ਨੇਜ਼ਾਧਾਰੀ",
+        "ਜੰਗੀ ਹਾਥੀ",
+        "ਰਥ"
+      ],
+      "explanation": "ਸਿਕੰਦਰ ਨੂੰ ਡਰ ਸੀ ਕਿ ਕੰਢੇ ਉੱਤੇ ਖੜ੍ਹੇ ਹਾਥੀਆਂ ਨੂੰ ਵੇਖ ਕੇ ਉਸ ਦੇ ਘੋੜੇ ਤ੍ਰਭਕ ਜਾਣਗੇ।"
+    }
+  },
+  {
+    "id": 406,
+    "ql": 66,
+    "sources": [
+      "king"
+    ],
+    "aliases": [
+      "GAP-760"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 3,
+    "en": {
+      "stem": "What did Alexander do with Porus’s kingdom after the battle?",
+      "options": [
+        "Divided it between two generals",
+        "Annexed it to Taxila",
+        "Gave it to Ambhi",
+        "Restored and enlarged it"
+      ],
+      "explanation": "Porus retained his kingdom and received additional territory beyond the Chenab."
+    },
+    "hi": {
+      "stem": "युद्ध के बाद सिकंदर ने पोरस के राज्य का क्या किया?",
+      "options": [
+        "दो सेनापतियों में बाँट दिया",
+        "तक्षशिला में मिला दिया",
+        "आंभी को दे दिया",
+        "राज्य लौटाकर उसका क्षेत्र बढ़ाया"
+      ],
+      "explanation": "पोरस को अपना राज्य वापस मिला और चिनाब के पार का अतिरिक्त क्षेत्र भी दिया गया।"
+    },
+    "pa": {
+      "stem": "ਲੜਾਈ ਮਗਰੋਂ ਸਿਕੰਦਰ ਨੇ ਪੋਰਸ ਦੇ ਰਾਜ ਦਾ ਕੀ ਕੀਤਾ?",
+      "options": [
+        "ਦੋ ਜਰਨੈਲਾਂ ਵਿੱਚ ਵੰਡ ਦਿੱਤਾ",
+        "ਤਕਸ਼ਿਲਾ ਵਿੱਚ ਮਿਲਾ ਦਿੱਤਾ",
+        "ਅੰਭੀ ਨੂੰ ਦੇ ਦਿੱਤਾ",
+        "ਰਾਜ ਮੋੜ ਕੇ ਉਸ ਦਾ ਇਲਾਕਾ ਵਧਾ ਦਿੱਤਾ"
+      ],
+      "explanation": "ਪੋਰਸ ਨੂੰ ਆਪਣਾ ਰਾਜ ਵਾਪਸ ਮਿਲਿਆ ਅਤੇ ਝਨਾਂ ਪਾਰ ਦਾ ਹੋਰ ਇਲਾਕਾ ਵੀ ਦਿੱਤਾ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 407,
+    "ql": 66,
+    "sources": [
+      "king"
+    ],
+    "aliases": [
+      "GAP-761"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which city did Alexander name in memory of his horse after fighting Porus?",
+      "options": [
+        "Bucephala",
+        "Sirkap",
+        "Sagala",
+        "Nicaea"
+      ],
+      "explanation": "Bucephala commemorated the horse Bucephalus. Alexander also founded Nicaea after the battle."
+    },
+    "hi": {
+      "stem": "पोरस से युद्ध के बाद सिकंदर ने अपने घोड़े की याद में किस नगर का नाम रखा?",
+      "options": [
+        "ब्यूसेफला",
+        "सिरकप",
+        "सागल",
+        "निकैया"
+      ],
+      "explanation": "ब्यूसेफला का नाम घोड़े ब्यूसेफलस की याद में रखा गया। सिकंदर ने निकैया भी बसाया।"
+    },
+    "pa": {
+      "stem": "ਪੋਰਸ ਨਾਲ ਲੜਾਈ ਮਗਰੋਂ ਸਿਕੰਦਰ ਨੇ ਆਪਣੇ ਘੋੜੇ ਦੀ ਯਾਦ ਵਿੱਚ ਕਿਸ ਸ਼ਹਿਰ ਦਾ ਨਾਂ ਰੱਖਿਆ?",
+      "options": [
+        "ਬਿਊਸੈਫਲਾ",
+        "ਸਿਰਕਪ",
+        "ਸਾਗਲ",
+        "ਨਿਕਾਇਆ"
+      ],
+      "explanation": "ਬਿਊਸੈਫਲਾ ਦਾ ਨਾਂ ਘੋੜੇ ਬਿਊਸੈਫਲਸ ਦੀ ਯਾਦ ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ। ਸਿਕੰਦਰ ਨੇ ਨਿਕਾਇਆ ਵੀ ਵਸਾਇਆ।"
+    }
+  },
+  {
+    "id": 408,
+    "ql": 66,
+    "sources": [
+      "return"
+    ],
+    "aliases": [
+      "GAP-762"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Against which people was Alexander seriously wounded during his return through southern Punjab?",
+      "options": [
+        "Madras",
+        "Yaudheyas",
+        "Mallians",
+        "Gandharans"
+      ],
+      "explanation": "He was wounded while storming a Mallian stronghold. Its exact location is uncertain."
+    },
+    "hi": {
+      "stem": "दक्षिणी पंजाब से लौटते समय सिकंदर किस समुदाय से लड़ते हुए गंभीर रूप से घायल हुआ?",
+      "options": [
+        "मद्रों",
+        "यौधेयों",
+        "मल्लों",
+        "गांधारियों"
+      ],
+      "explanation": "वह मल्लों के एक गढ़ पर हमले में घायल हुआ। उस गढ़ का सटीक स्थान निश्चित नहीं है।"
+    },
+    "pa": {
+      "stem": "ਦੱਖਣੀ ਪੰਜਾਬ ਵਿੱਚੋਂ ਮੁੜਦਿਆਂ ਸਿਕੰਦਰ ਕਿਸ ਕਬੀਲੇ ਨਾਲ ਲੜਦਾ ਹੋਇਆ ਗੰਭੀਰ ਜ਼ਖ਼ਮੀ ਹੋਇਆ?",
+      "options": [
+        "ਮੱਦਰ",
+        "ਯੌਧੇਯ",
+        "ਮੱਲ",
+        "ਗੰਧਾਰ ਦੇ ਲੋਕ"
+      ],
+      "explanation": "ਉਹ ਮੱਲਾਂ ਦੀ ਗੜ੍ਹੀ ਉੱਤੇ ਹਮਲੇ ਵੇਲੇ ਜ਼ਖ਼ਮੀ ਹੋਇਆ। ਗੜ੍ਹੀ ਦੀ ਪੱਕੀ ਥਾਂ ਬਾਰੇ ਮਤਭੇਦ ਹਨ।"
+    }
+  },
+  {
+    "id": 409,
+    "ql": 66,
+    "sources": [
+      "coa"
+    ],
+    "aliases": [],
+    "difficulty": "Hard",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Macedonian officer spoke for the soldiers who wanted to turn back at the Hyphasis, according to Arrian?",
+      "options": [
+        "Hephaestion",
+        "Craterus",
+        "Coenus",
+        "Nearchus"
+      ],
+      "explanation": "Coenus described the soldiers’ exhaustion and desire to see their families. His speech followed Alexander’s appeal to continue the campaign."
+    },
+    "hi": {
+      "stem": "एरियन के अनुसार हाइफेसिस पर लौटने की इच्छा रखने वाले सैनिकों की ओर से किस मकदूनियाई अधिकारी ने बात की?",
+      "options": [
+        "हेफेस्टियन",
+        "क्रेटरस",
+        "कोइनस",
+        "निआर्कस"
+      ],
+      "explanation": "सिकंदर ने अभियान जारी रखने की अपील की। जवाब में कोइनस ने सैनिकों की थकान और परिवारों से मिलने की इच्छा बताई।"
+    },
+    "pa": {
+      "stem": "ਏਰੀਅਨ ਅਨੁਸਾਰ ਹਾਈਫੈਸਿਸ ਉੱਤੇ ਵਾਪਸ ਮੁੜਨਾ ਚਾਹੁੰਦੇ ਸਿਪਾਹੀਆਂ ਵੱਲੋਂ ਕਿਹੜਾ ਮਕਦੂਨੀ ਅਫ਼ਸਰ ਬੋਲਿਆ?",
+      "options": [
+        "ਹੈਫ਼ੈਸਟੀਅਨ",
+        "ਕ੍ਰੇਟਰਸ",
+        "ਕੋਇਨਸ",
+        "ਨਿਆਰਕਸ"
+      ],
+      "explanation": "ਸਿਕੰਦਰ ਨੇ ਮੁਹਿੰਮ ਜਾਰੀ ਰੱਖਣ ਦੀ ਅਪੀਲ ਕੀਤੀ। ਜਵਾਬ ਵਿੱਚ ਕੋਇਨਸ ਨੇ ਸਿਪਾਹੀਆਂ ਦੀ ਥਕਾਵਟ ਤੇ ਪਰਿਵਾਰਾਂ ਨੂੰ ਮਿਲਣ ਦੀ ਇੱਛਾ ਦੱਸੀ।"
+    }
+  },
+  {
+    "id": 410,
+    "ql": 66,
+    "sources": [
+      "ne"
+    ],
+    "aliases": [],
+    "difficulty": "Medium",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who commanded Alexander’s fleet on its voyage from the Indus delta towards the Persian Gulf?",
+      "options": [
+        "Hephaestion",
+        "Nearchus",
+        "Craterus",
+        "Coenus"
+      ],
+      "explanation": "Nearchus led the ships along the coast. Alexander took a land route through Gedrosia."
+    },
+    "hi": {
+      "stem": "सिंधु के डेल्टा से फ़ारस की खाड़ी की ओर जाते समय सिकंदर के बेड़े की कमान किसके पास थी?",
+      "options": [
+        "हेफेस्टियन",
+        "निआर्कस",
+        "क्रेटरस",
+        "कोइनस"
+      ],
+      "explanation": "निआर्कस ने तट के साथ जहाज़ों का नेतृत्व किया। सिकंदर गेड्रोसिया से होकर थल मार्ग से गया।"
+    },
+    "pa": {
+      "stem": "ਸਿੰਧ ਦੇ ਡੈਲਟੇ ਤੋਂ ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਵੱਲ ਜਾਂਦੇ ਸਮੇਂ ਸਿਕੰਦਰ ਦੇ ਬੇੜੇ ਦੀ ਕਮਾਨ ਕਿਸ ਕੋਲ ਸੀ?",
+      "options": [
+        "ਹੈਫ਼ੈਸਟੀਅਨ",
+        "ਨਿਆਰਕਸ",
+        "ਕ੍ਰੇਟਰਸ",
+        "ਕੋਇਨਸ"
+      ],
+      "explanation": "ਨਿਆਰਕਸ ਨੇ ਤੱਟ ਦੇ ਨਾਲ-ਨਾਲ ਜਹਾਜ਼ਾਂ ਦੀ ਅਗਵਾਈ ਕੀਤੀ। ਸਿਕੰਦਰ ਗੈਡਰੋਸੀਆ ਰਾਹੀਂ ਜ਼ਮੀਨੀ ਰਸਤੇ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 411,
+    "ql": 66,
+    "sources": [
+      "tar",
+      "alex"
+    ],
+    "aliases": [],
+    "difficulty": "Hard",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Whom did Alexander leave at the main camp opposite Porus while he moved upstream to cross the Hydaspes?",
+      "options": [
+        "Coenus",
+        "Craterus",
+        "Nearchus",
+        "Hephaestion"
+      ],
+      "explanation": "Craterus stayed opposite Porus with part of the army. This kept the main camp active while Alexander sought another crossing."
+    },
+    "hi": {
+      "stem": "हाइडेस्पीज़ पार करने के लिए धारा के विपरीत जाते समय सिकंदर पोरस के सामने मुख्य शिविर में किसे छोड़ गया?",
+      "options": [
+        "कोइनस",
+        "क्रेटरस",
+        "निआर्कस",
+        "हेफेस्टियन"
+      ],
+      "explanation": "क्रेटरस सेना के एक भाग के साथ पोरस के सामने रहा। इससे मुख्य शिविर में हलचल बनी रही और सिकंदर दूसरी जगह से नदी पार कर सका।"
+    },
+    "pa": {
+      "stem": "ਹਾਈਡੈਸਪੀਜ਼ ਪਾਰ ਕਰਨ ਲਈ ਵਹਾਅ ਤੋਂ ਉਲਟ ਪਾਸੇ ਜਾਂਦੇ ਸਮੇਂ ਸਿਕੰਦਰ ਪੋਰਸ ਦੇ ਸਾਹਮਣੇ ਮੁੱਖ ਡੇਰੇ ਵਿੱਚ ਕਿਸ ਨੂੰ ਛੱਡ ਗਿਆ?",
+      "options": [
+        "ਕੋਇਨਸ",
+        "ਕ੍ਰੇਟਰਸ",
+        "ਨਿਆਰਕਸ",
+        "ਹੈਫ਼ੈਸਟੀਅਨ"
+      ],
+      "explanation": "ਕ੍ਰੇਟਰਸ ਫ਼ੌਜ ਦੇ ਇੱਕ ਹਿੱਸੇ ਨਾਲ ਪੋਰਸ ਦੇ ਸਾਹਮਣੇ ਰਿਹਾ। ਇਸ ਨਾਲ ਮੁੱਖ ਡੇਰੇ ਵਿੱਚ ਹਲਚਲ ਬਣੀ ਰਹੀ ਤੇ ਸਿਕੰਦਰ ਦੂਜੀ ਥਾਂ ਤੋਂ ਦਰਿਆ ਪਾਰ ਕਰ ਸਕਿਆ।"
+    }
+  },
+  {
+    "id": 412,
+    "ql": 66,
+    "sources": [
+      "alex",
+      "jo",
+      "coa"
+    ],
+    "aliases": [
+      "039"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 1,
+    "en": {
+      "stem": "In what order did Alexander encounter the following places while advancing east across Punjab?",
+      "options": [
+        "Taxila → Sangala → Jhelum → Beas",
+        "Taxila → Jhelum → Sangala → Beas",
+        "Jhelum → Taxila → Beas → Sangala",
+        "Taxila → Beas → Sangala → Jhelum"
+      ],
+      "explanation": "After Taxila, Alexander fought Porus on the Jhelum. He later attacked Sangala and halted at the Beas."
+    },
+    "hi": {
+      "stem": "पंजाब में पूर्व की ओर बढ़ते समय सिकंदर इन स्थानों पर किस क्रम में पहुँचा?",
+      "options": [
+        "तक्षशिला → सांगल → झेलम → ब्यास",
+        "तक्षशिला → झेलम → सांगल → ब्यास",
+        "झेलम → तक्षशिला → ब्यास → सांगल",
+        "तक्षशिला → ब्यास → सांगल → झेलम"
+      ],
+      "explanation": "तक्षशिला के बाद सिकंदर ने झेलम पर पोरस से युद्ध किया। फिर उसने सांगल पर आक्रमण किया और ब्यास पर रुका।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਪੂਰਬ ਵੱਲ ਵਧਦੇ ਸਮੇਂ ਸਿਕੰਦਰ ਇਨ੍ਹਾਂ ਥਾਵਾਂ ਉੱਤੇ ਕਿਸ ਕ੍ਰਮ ਵਿੱਚ ਪਹੁੰਚਿਆ?",
+      "options": [
+        "ਤਕਸ਼ਿਲਾ → ਸਾਂਗਲਾ → ਜੇਹਲਮ → ਬਿਆਸ",
+        "ਤਕਸ਼ਿਲਾ → ਜੇਹਲਮ → ਸਾਂਗਲਾ → ਬਿਆਸ",
+        "ਜੇਹਲਮ → ਤਕਸ਼ਿਲਾ → ਬਿਆਸ → ਸਾਂਗਲਾ",
+        "ਤਕਸ਼ਿਲਾ → ਬਿਆਸ → ਸਾਂਗਲਾ → ਜੇਹਲਮ"
+      ],
+      "explanation": "ਤਕਸ਼ਿਲਾ ਤੋਂ ਬਾਅਦ ਸਿਕੰਦਰ ਨੇ ਜੇਹਲਮ ਉੱਤੇ ਪੋਰਸ ਨਾਲ ਲੜਾਈ ਲੜੀ। ਫਿਰ ਉਸ ਨੇ ਸਾਂਗਲਾ ਉੱਤੇ ਹਮਲਾ ਕੀਤਾ ਤੇ ਬਿਆਸ ਉੱਤੇ ਰੁਕ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 501,
+    "ql": 67,
+    "sources": [
+      "ind",
+      "nnd"
+    ],
+    "aliases": [
+      "025"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who ended Nanda rule in Magadha and founded the empire that later incorporated Taxila?",
+      "options": [
+        "Bindusara",
+        "Dhana Nanda",
+        "Chandragupta Maurya",
+        "Ashoka"
+      ],
+      "explanation": "Chandragupta Maurya founded the Mauryan Empire around 321 BCE. This was a few years after Alexander entered Punjab in 326 BCE."
+    },
+    "hi": {
+      "stem": "मगध में नंद शासन समाप्त करके उस साम्राज्य की स्थापना किसने की जिसमें बाद में तक्षशिला शामिल हुआ?",
+      "options": [
+        "बिंदुसार",
+        "धनानंद",
+        "चंद्रगुप्त मौर्य",
+        "अशोक"
+      ],
+      "explanation": "चंद्रगुप्त मौर्य ने लगभग 321 ईसा पूर्व मौर्य साम्राज्य की स्थापना की। इससे कुछ वर्ष पहले 326 ईसा पूर्व में सिकंदर पंजाब आया था।"
+    },
+    "pa": {
+      "stem": "ਮਗਧ ਵਿੱਚ ਨੰਦ ਰਾਜ ਖ਼ਤਮ ਕਰ ਕੇ ਉਸ ਸਾਮਰਾਜ ਦੀ ਨੀਂਹ ਕਿਸ ਨੇ ਰੱਖੀ ਜਿਸ ਵਿੱਚ ਬਾਅਦ ਵਿੱਚ ਤਕਸ਼ਿਲਾ ਸ਼ਾਮਲ ਹੋਇਆ?",
+      "options": [
+        "ਬਿੰਦੂਸਾਰ",
+        "ਧਨਾਨੰਦ",
+        "ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ",
+        "ਅਸ਼ੋਕ"
+      ],
+      "explanation": "ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ ਨੇ ਲਗਭਗ 321 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਮੌਰੀਆ ਸਾਮਰਾਜ ਦੀ ਨੀਂਹ ਰੱਖੀ। ਇਸ ਤੋਂ ਕੁਝ ਸਾਲ ਪਹਿਲਾਂ 326 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਸਿਕੰਦਰ ਪੰਜਾਬ ਆਇਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 502,
+    "ql": 67,
+    "sources": [
+      "ind"
+    ],
+    "aliases": [
+      "026"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which name is traditionally used for Chanakya, the adviser of Chandragupta Maurya?",
+      "options": [
+        "Kautilya",
+        "Patanjali",
+        "Ashvaghosha",
+        "Panini"
+      ],
+      "explanation": "Kautilya and Chanakya are traditionally identified as the same adviser. Panini and Patanjali are known for their work on grammar."
+    },
+    "hi": {
+      "stem": "चंद्रगुप्त मौर्य के सलाहकार चाणक्य को परंपरा में किस अन्य नाम से जाना जाता है?",
+      "options": [
+        "कौटिल्य",
+        "पतंजलि",
+        "अश्वघोष",
+        "पाणिनि"
+      ],
+      "explanation": "परंपरा में कौटिल्य और चाणक्य एक ही सलाहकार के नाम हैं। पाणिनि और पतंजलि व्याकरण के लिए प्रसिद्ध हैं।"
+    },
+    "pa": {
+      "stem": "ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ ਦੇ ਸਲਾਹਕਾਰ ਚਾਣਕਿਆ ਨੂੰ ਰਵਾਇਤ ਅਨੁਸਾਰ ਹੋਰ ਕਿਸ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਕੌਟਲੀਆ",
+        "ਪਤੰਜਲੀ",
+        "ਅਸ਼ਵਘੋਸ਼",
+        "ਪਾਣਿਨੀ"
+      ],
+      "explanation": "ਰਵਾਇਤ ਅਨੁਸਾਰ ਕੌਟਿਲਯ ਤੇ ਚਾਣਕਿਆ ਇੱਕੋ ਸਲਾਹਕਾਰ ਦੇ ਨਾਂ ਹਨ। ਪਾਣਿਨੀ ਤੇ ਪਤੰਜਲੀ ਵਿਆਕਰਨ ਲਈ ਮਸ਼ਹੂਰ ਹਨ।"
+    }
+  },
+  {
+    "id": 503,
+    "ql": 67,
+    "sources": [
+      "ind"
+    ],
+    "aliases": [
+      "027"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which treatise on taxation, administration and diplomacy is traditionally attributed to Kautilya?",
+      "options": [
+        "Arthashastra",
+        "Indica",
+        "Milindapanha",
+        "Rajatarangini"
+      ],
+      "explanation": "The Arthashastra deals with running a state. Its traditional author, Kautilya, is also called Chanakya."
+    },
+    "hi": {
+      "stem": "कर व्यवस्था, प्रशासन और कूटनीति पर किस ग्रंथ का रचयिता परंपरा से कौटिल्य को माना जाता है?",
+      "options": [
+        "अर्थशास्त्र",
+        "इंडिका",
+        "मिलिंदपन्हा",
+        "राजतरंगिणी"
+      ],
+      "explanation": "अर्थशास्त्र की रचना कौटिल्य, जिन्हें चाणक्य भी कहा जाता है, से जोड़ी जाती है।"
+    },
+    "pa": {
+      "stem": "ਕਰ ਪ੍ਰਬੰਧ, ਸ਼ਾਸਨ ਤੇ ਕੂਟਨੀਤੀ ਬਾਰੇ ਕਿਹੜੇ ਗ੍ਰੰਥ ਦੀ ਰਚਨਾ ਰਵਾਇਤ ਅਨੁਸਾਰ ਕੌਟਿਲਯ ਨੇ ਕੀਤੀ ਸੀ?",
+      "options": [
+        "ਅਰਥਸ਼ਾਸਤਰ",
+        "ਇੰਡਿਕਾ",
+        "ਮਿਲਿੰਦਪੰਹਾ",
+        "ਰਾਜਤਰੰਗਣੀ"
+      ],
+      "explanation": "ਅਰਥਸ਼ਾਸਤਰ ਦੀ ਰਚਨਾ ਕੌਟਲੀਆ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਚਾਣਕੀਆ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ, ਨਾਲ ਜੋੜੀ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 504,
+    "ql": 67,
+    "sources": [
+      "ind",
+      "xp"
+    ],
+    "aliases": [
+      "029"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 3,
+    "en": {
+      "stem": "At which ancient centre of learning is Chanakya traditionally said to have taught?",
+      "options": [
+        "Ujjain",
+        "Pataliputra",
+        "Mathura",
+        "Taxila"
+      ],
+      "explanation": "Tradition places Chanakya at Taxila as a teacher before he helped Chandragupta Maurya rise to power."
+    },
+    "hi": {
+      "stem": "परंपरा के अनुसार चाणक्य किस प्राचीन शिक्षा केंद्र में पढ़ाते थे?",
+      "options": [
+        "उज्जैन",
+        "पाटलिपुत्र",
+        "मथुरा",
+        "तक्षशिला"
+      ],
+      "explanation": "माना जाता है कि चंद्रगुप्त मौर्य को सत्ता में आने में सहायता देने से पहले चाणक्य तक्षशिला में पढ़ाते थे।"
+    },
+    "pa": {
+      "stem": "ਰਵਾਇਤ ਅਨੁਸਾਰ ਚਾਣਕੀਆ ਕਿਸ ਪੁਰਾਤਨ ਸਿੱਖਿਆ ਕੇਂਦਰ ਵਿੱਚ ਪੜ੍ਹਾਉਂਦੇ ਸਨ?",
+      "options": [
+        "ਉਜੈਨ",
+        "ਪਾਟਲਿਪੁਤਰ",
+        "ਮਥੁਰਾ",
+        "ਤਕਸ਼ਿਲਾ"
+      ],
+      "explanation": "ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ ਕਿ ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ ਨੂੰ ਰਾਜ ਹਾਸਲ ਕਰਨ ਵਿੱਚ ਮਦਦ ਦੇਣ ਤੋਂ ਪਹਿਲਾਂ ਚਾਣਕੀਆ ਤਕਸ਼ਿਲਾ ਵਿੱਚ ਪੜ੍ਹਾਉਂਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 505,
+    "ql": 67,
+    "sources": [
+      "sel"
+    ],
+    "aliases": [
+      "GAP-763"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 1,
+    "en": {
+      "stem": "With which successor of Alexander did Chandragupta Maurya conclude a settlement over the north-western territories?",
+      "options": [
+        "Antigonus",
+        "Seleucus Nicator",
+        "Ptolemy",
+        "Lysimachus"
+      ],
+      "explanation": "The settlement strengthened Mauryan control in the north-west. Seleucus sent Megasthenes to court."
+    },
+    "hi": {
+      "stem": "पश्चिमोत्तर क्षेत्रों के लिए चंद्रगुप्त मौर्य ने सिकंदर के किस उत्तराधिकारी से समझौता किया?",
+      "options": [
+        "एंटीगोनस",
+        "सेल्यूकस निकेटर",
+        "टॉलेमी",
+        "लिसिमेकस"
+      ],
+      "explanation": "समझौते से पश्चिमोत्तर में मौर्य शासन मजबूत हुआ। सेल्यूकस ने मेगस्थनीज को दरबार में भेजा।"
+    },
+    "pa": {
+      "stem": "ਉੱਤਰ-ਪੱਛਮੀ ਇਲਾਕਿਆਂ ਬਾਰੇ ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ ਨੇ ਸਿਕੰਦਰ ਦੇ ਕਿਸ ਜਾਨਸ਼ੀਨ ਨਾਲ ਸਮਝੌਤਾ ਕੀਤਾ?",
+      "options": [
+        "ਐਂਟੀਗੋਨਸ",
+        "ਸੈਲਿਊਕਸ ਨਿਕੇਟਰ",
+        "ਟਾਲਮੀ",
+        "ਲਿਸੀਮੇਕਸ"
+      ],
+      "explanation": "ਸਮਝੌਤੇ ਨਾਲ ਉੱਤਰ-ਪੱਛਮ ਵਿੱਚ ਮੌਰੀਆ ਰਾਜ ਮਜ਼ਬੂਤ ਹੋਇਆ। ਸੈਲਿਊਕਸ ਨੇ ਮੈਗਸਥਨੀਜ਼ ਨੂੰ ਦਰਬਾਰ ਵਿੱਚ ਭੇਜਿਆ।"
+    }
+  },
+  {
+    "id": 506,
+    "ql": 67,
+    "sources": [
+      "sel"
+    ],
+    "aliases": [
+      "GAP-764"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 0,
+    "en": {
+      "stem": "How many war elephants did Chandragupta give Seleucus under their agreement?",
+      "options": [
+        "500",
+        "250",
+        "700",
+        "300"
+      ],
+      "explanation": "The transfer of 500 elephants strengthened Seleucus’s army for campaigns in the west."
+    },
+    "hi": {
+      "stem": "समझौते में चंद्रगुप्त ने सेल्यूकस को कितने युद्ध हाथी दिए?",
+      "options": [
+        "500",
+        "250",
+        "700",
+        "300"
+      ],
+      "explanation": "इन 500 हाथियों से पश्चिम में अभियानों के लिए सेल्यूकस की सेना मजबूत हुई।"
+    },
+    "pa": {
+      "stem": "ਸਮਝੌਤੇ ਤਹਿਤ ਚੰਦਰਗੁਪਤ ਨੇ ਸੈਲਿਊਕਸ ਨੂੰ ਕਿੰਨੇ ਜੰਗੀ ਹਾਥੀ ਦਿੱਤੇ?",
+      "options": [
+        "500",
+        "250",
+        "700",
+        "300"
+      ],
+      "explanation": "ਇਨ੍ਹਾਂ 500 ਹਾਥੀਆਂ ਨਾਲ ਪੱਛਮ ਦੀਆਂ ਮੁਹਿੰਮਾਂ ਲਈ ਸੈਲਿਊਕਸ ਦੀ ਫ਼ੌਜ ਮਜ਼ਬੂਤ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 507,
+    "ql": 67,
+    "sources": [
+      "z"
+    ],
+    "aliases": [
+      "GAP-765"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 1,
+    "en": {
+      "stem": "According to Buddhist tradition, why was Prince Ashoka sent to Taxila during Bindusara’s reign?",
+      "options": [
+        "To negotiate with the Kushans",
+        "To put down a revolt",
+        "To convene a Buddhist council",
+        "To receive a Greek embassy"
+      ],
+      "explanation": "The tradition describes unrest at Taxila before Ashoka became emperor."
+    },
+    "hi": {
+      "stem": "बौद्ध परंपरा के अनुसार बिंदुसार के शासन में राजकुमार अशोक को तक्षशिला क्यों भेजा गया?",
+      "options": [
+        "कुषाणों से संधि करने",
+        "विद्रोह दबाने",
+        "बौद्ध संगीति बुलाने",
+        "यूनानी दूतों का स्वागत करने"
+      ],
+      "explanation": "इस परंपरा में अशोक के सम्राट बनने से पहले तक्षशिला में विद्रोह का उल्लेख है।"
+    },
+    "pa": {
+      "stem": "ਬੋਧੀ ਪਰੰਪਰਾ ਅਨੁਸਾਰ ਬਿੰਦੂਸਾਰ ਦੇ ਰਾਜ ਵੇਲੇ ਰਾਜਕੁਮਾਰ ਅਸ਼ੋਕ ਨੂੰ ਤਕਸ਼ਿਲਾ ਕਿਉਂ ਭੇਜਿਆ ਗਿਆ?",
+      "options": [
+        "ਕੁਸ਼ਾਣਾਂ ਨਾਲ ਸੰਧੀ ਲਈ",
+        "ਬਗ਼ਾਵਤ ਦਬਾਉਣ ਲਈ",
+        "ਬੋਧੀ ਸਭਾ ਸੱਦਣ ਲਈ",
+        "ਯੂਨਾਨੀ ਦੂਤਾਂ ਦੇ ਸਵਾਗਤ ਲਈ"
+      ],
+      "explanation": "ਇਸ ਪਰੰਪਰਾ ਵਿੱਚ ਅਸ਼ੋਕ ਦੇ ਸਮਰਾਟ ਬਣਨ ਤੋਂ ਪਹਿਲਾਂ ਤਕਸ਼ਿਲਾ ਵਿੱਚ ਬਗ਼ਾਵਤ ਦਾ ਜ਼ਿਕਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 508,
+    "ql": 67,
+    "sources": [
+      "dh"
+    ],
+    "aliases": [
+      "GAP-766"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which emperor is traditionally credited with founding the Dharmarajika Stupa at Taxila?",
+      "options": [
+        "Chandragupta Maurya",
+        "Ashoka",
+        "Kanishka",
+        "Menander"
+      ],
+      "explanation": "The earliest foundation is attributed to Ashoka in the third century BCE."
+    },
+    "hi": {
+      "stem": "तक्षशिला के धर्मराजिका स्तूप की नींव रखने का श्रेय परंपरा में किस सम्राट को दिया जाता है?",
+      "options": [
+        "चंद्रगुप्त मौर्य",
+        "अशोक",
+        "कनिष्क",
+        "मिनांडर"
+      ],
+      "explanation": "मूल स्तूप की स्थापना तीसरी शताब्दी ईसा पूर्व में अशोक के समय की मानी जाती है।"
+    },
+    "pa": {
+      "stem": "ਤਕਸ਼ਿਲਾ ਦੇ ਧਰਮਰਾਜਿਕਾ ਸਤੂਪ ਦੀ ਨੀਂਹ ਰੱਖਣ ਦਾ ਸਿਹਰਾ ਰਵਾਇਤ ਅਨੁਸਾਰ ਕਿਸ ਸਮਰਾਟ ਨੂੰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ",
+        "ਅਸ਼ੋਕ",
+        "ਕਨਿਸ਼ਕ",
+        "ਮਿਨਾਂਡਰ"
+      ],
+      "explanation": "ਮੁੱਢਲੇ ਸਤੂਪ ਦੀ ਨੀਂਹ ਤੀਜੀ ਸਦੀ ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਅਸ਼ੋਕ ਵੇਲੇ ਰੱਖੀ ਮੰਨੀ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 509,
+    "ql": 67,
+    "sources": [
+      "ash"
+    ],
+    "aliases": [
+      "GAP-767"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which script was used for Ashoka’s rock edicts at Shahbazgarhi in the north-west?",
+      "options": [
+        "Sharada",
+        "Brahmi",
+        "Kharoshthi",
+        "Gupta"
+      ],
+      "explanation": "The fourteen edicts there are written from right to left in Kharoshthi."
+    },
+    "hi": {
+      "stem": "पश्चिमोत्तर में शाहबाजगढ़ी के अशोक के शिलालेख किस लिपि में हैं?",
+      "options": [
+        "शारदा",
+        "ब्राह्मी",
+        "खरोष्ठी",
+        "गुप्त"
+      ],
+      "explanation": "वहाँ चौदह शिलालेख खरोष्ठी में दाएँ से बाएँ लिखे गए हैं।"
+    },
+    "pa": {
+      "stem": "ਉੱਤਰ-ਪੱਛਮ ਵਿੱਚ ਸ਼ਾਹਬਾਜ਼ਗੜ੍ਹੀ ਦੇ ਅਸ਼ੋਕ ਦੇ ਸ਼ਿਲਾਲੇਖ ਕਿਹੜੀ ਲਿਪੀ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਸ਼ਾਰਦਾ",
+        "ਬ੍ਰਾਹਮੀ",
+        "ਖਰੋਸ਼ਠੀ",
+        "ਗੁਪਤ"
+      ],
+      "explanation": "ਉੱਥੇ ਚੌਦਾਂ ਸ਼ਿਲਾਲੇਖ ਖਰੋਸ਼ਠੀ ਵਿੱਚ ਸੱਜੇ ਤੋਂ ਖੱਬੇ ਲਿਖੇ ਗਏ ਹਨ।"
+    }
+  },
+  {
+    "id": 510,
+    "ql": 67,
+    "sources": [
+      "ash",
+      "edict"
+    ],
+    "aliases": [],
+    "difficulty": "Hard",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which other site, like Shahbazgarhi, preserves Ashoka’s major rock edicts in Kharoshthi?",
+      "options": [
+        "Kalsi",
+        "Mansehra",
+        "Dhauli",
+        "Girnar"
+      ],
+      "explanation": "The edicts at Mansehra and Shahbazgarhi use the north-western Kharoshthi script. It runs from right to left."
+    },
+    "hi": {
+      "stem": "शाहबाज़गढ़ी की तरह किस अन्य स्थल पर अशोक के प्रमुख शिलालेख खरोष्ठी में हैं?",
+      "options": [
+        "कालसी",
+        "मानसेहरा",
+        "धौली",
+        "गिरनार"
+      ],
+      "explanation": "मानसेहरा और शाहबाज़गढ़ी के शिलालेखों में उत्तर-पश्चिम की खरोष्ठी लिपि है। इसे दाएँ से बाएँ पढ़ते हैं।"
+    },
+    "pa": {
+      "stem": "ਸ਼ਾਹਬਾਜ਼ਗੜ੍ਹੀ ਵਾਂਗ ਹੋਰ ਕਿਹੜੀ ਥਾਂ ਉੱਤੇ ਅਸ਼ੋਕ ਦੇ ਪ੍ਰਮੁੱਖ ਸ਼ਿਲਾਲੇਖ ਖਰੋਸ਼ਠੀ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਕਾਲਸੀ",
+        "ਮਾਨਸੇਹਰਾ",
+        "ਧੌਲੀ",
+        "ਗਿਰਨਾਰ"
+      ],
+      "explanation": "ਮਾਨਸੇਹਰਾ ਤੇ ਸ਼ਾਹਬਾਜ਼ਗੜ੍ਹੀ ਦੇ ਸ਼ਿਲਾਲੇਖ ਉੱਤਰ-ਪੱਛਮ ਦੀ ਖਰੋਸ਼ਠੀ ਲਿਪੀ ਵਿੱਚ ਹਨ। ਇਹ ਸੱਜੇ ਤੋਂ ਖੱਬੇ ਪੜ੍ਹੀ ਜਾਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 511,
+    "ql": 67,
+    "sources": [
+      "insc"
+    ],
+    "aliases": [],
+    "difficulty": "Easy",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which conquest prompted the remorse described in Ashoka’s Major Rock Edict XIII?",
+      "options": [
+        "Kalinga",
+        "Avanti",
+        "Gandhara",
+        "Magadha"
+      ],
+      "explanation": "The edict describes deaths and deportations after the conquest of Kalinga. Ashoka then presents conquest through dhamma as the greater achievement."
+    },
+    "hi": {
+      "stem": "अशोक के तेरहवें प्रमुख शिलालेख में किस विजय के बाद हुए पश्चाताप का वर्णन है?",
+      "options": [
+        "कलिंग",
+        "अवंति",
+        "गांधार",
+        "मगध"
+      ],
+      "explanation": "शिलालेख में कलिंग विजय में हुई मौतों और लोगों को घरों से हटाए जाने का उल्लेख है। अशोक ने धम्म विजय को श्रेष्ठ माना।"
+    },
+    "pa": {
+      "stem": "ਅਸ਼ੋਕ ਦੇ ਤੇਰ੍ਹਵੇਂ ਪ੍ਰਮੁੱਖ ਸ਼ਿਲਾਲੇਖ ਵਿੱਚ ਕਿਹੜੀ ਜਿੱਤ ਤੋਂ ਬਾਅਦ ਹੋਏ ਪਛਤਾਵੇ ਦਾ ਜ਼ਿਕਰ ਹੈ?",
+      "options": [
+        "ਕਲਿੰਗ",
+        "ਅਵੰਤੀ",
+        "ਗੰਧਾਰ",
+        "ਮਗਧ"
+      ],
+      "explanation": "ਸ਼ਿਲਾਲੇਖ ਵਿੱਚ ਕਲਿੰਗ ਦੀ ਜਿੱਤ ਦੌਰਾਨ ਹੋਈਆਂ ਮੌਤਾਂ ਤੇ ਲੋਕਾਂ ਦੇ ਉਜਾੜੇ ਦਾ ਜ਼ਿਕਰ ਹੈ। ਅਸ਼ੋਕ ਨੇ ਧੰਮ ਰਾਹੀਂ ਜਿੱਤ ਨੂੰ ਉੱਤਮ ਮੰਨਿਆ।"
+    }
+  },
+  {
+    "id": 512,
+    "ql": 67,
+    "sources": [
+      "me"
+    ],
+    "aliases": [],
+    "difficulty": "Medium",
+    "correctIndex": 3,
+    "en": {
+      "stem": "At which imperial capital did Megasthenes attend the court of Chandragupta Maurya?",
+      "options": [
+        "Mathura",
+        "Ujjayini",
+        "Taxila",
+        "Pataliputra"
+      ],
+      "explanation": "The Mauryan court was at Pataliputra, near modern Patna. Taxila was an administrative centre in the north-west."
+    },
+    "hi": {
+      "stem": "मेगस्थनीज किस राजधानी में चंद्रगुप्त मौर्य के दरबार में गया था?",
+      "options": [
+        "मथुरा",
+        "उज्जयिनी",
+        "तक्षशिला",
+        "पाटलिपुत्र"
+      ],
+      "explanation": "मौर्य दरबार आज के पटना के पास पाटलिपुत्र में था। तक्षशिला उत्तर-पश्चिम का प्रशासनिक केंद्र था।"
+    },
+    "pa": {
+      "stem": "ਮੈਗਸਥਨੀਜ਼ ਕਿਹੜੀ ਰਾਜਧਾਨੀ ਵਿੱਚ ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ ਦੇ ਦਰਬਾਰ ਵਿੱਚ ਗਿਆ ਸੀ?",
+      "options": [
+        "ਮਥੁਰਾ",
+        "ਉਜੈਨੀ",
+        "ਤਕਸ਼ਿਲਾ",
+        "ਪਾਟਲਿਪੁੱਤਰ"
+      ],
+      "explanation": "ਮੌਰੀਆ ਦਰਬਾਰ ਅੱਜ ਦੇ ਪਟਨਾ ਨੇੜੇ ਪਾਟਲਿਪੁੱਤਰ ਵਿੱਚ ਸੀ। ਤਕਸ਼ਿਲਾ ਉੱਤਰ-ਪੱਛਮ ਦਾ ਪ੍ਰਬੰਧਕੀ ਕੇਂਦਰ ਸੀ।"
+    }
+  },
+  {
+    "id": 513,
+    "ql": 67,
+    "sources": [
+      "sub"
+    ],
+    "aliases": [],
+    "difficulty": "Hard",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which officers, mentioned in Ashoka’s fifth Major Rock Edict, were appointed specifically to promote dhamma?",
+      "options": [
+        "Pradesikas",
+        "Rajukas",
+        "Dhamma Mahamattas",
+        "Yuktas"
+      ],
+      "explanation": "The edict describes Dhamma Mahamattas working among different religious communities and attending to their welfare."
+    },
+    "hi": {
+      "stem": "अशोक के पाँचवें प्रमुख शिलालेख में किन अधिकारियों की नियुक्ति विशेष रूप से धम्म के लिए बताई गई है?",
+      "options": [
+        "प्रादेशिक",
+        "राजुक",
+        "धम्म महामात्र",
+        "युक्त"
+      ],
+      "explanation": "शिलालेख में धम्म महामात्रों को विभिन्न धार्मिक समुदायों के बीच उनके कल्याण के लिए काम करने वाला बताया गया है।"
+    },
+    "pa": {
+      "stem": "ਅਸ਼ੋਕ ਦੇ ਪੰਜਵੇਂ ਪ੍ਰਮੁੱਖ ਸ਼ਿਲਾਲੇਖ ਵਿੱਚ ਕਿਹੜੇ ਅਧਿਕਾਰੀਆਂ ਦੀ ਨਿਯੁਕਤੀ ਖ਼ਾਸ ਤੌਰ ਉੱਤੇ ਧੰਮ ਲਈ ਦੱਸੀ ਗਈ ਹੈ?",
+      "options": [
+        "ਪ੍ਰਾਦੇਸ਼ਿਕ",
+        "ਰਾਜੁਕ",
+        "ਧੰਮ ਮਹਾਮਾਤਰ",
+        "ਯੁਕਤ"
+      ],
+      "explanation": "ਸ਼ਿਲਾਲੇਖ ਅਨੁਸਾਰ ਧੰਮ ਮਹਾਮਾਤਰ ਵੱਖ-ਵੱਖ ਧਾਰਮਿਕ ਭਾਈਚਾਰਿਆਂ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੀ ਭਲਾਈ ਲਈ ਕੰਮ ਕਰਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 514,
+    "ql": 67,
+    "sources": [
+      "ind",
+      "z"
+    ],
+    "aliases": [],
+    "difficulty": "Hard",
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which sequence places these rulers of Magadha in chronological order, earliest first?",
+      "options": [
+        "Dhana Nanda → Bindusara → Chandragupta Maurya → Ashoka",
+        "Chandragupta Maurya → Dhana Nanda → Ashoka → Bindusara",
+        "Bindusara → Dhana Nanda → Chandragupta Maurya → Ashoka",
+        "Dhana Nanda → Chandragupta Maurya → Bindusara → Ashoka"
+      ],
+      "explanation": "Chandragupta replaced the Nandas. His son Bindusara succeeded him and Ashoka was Bindusara’s son."
+    },
+    "hi": {
+      "stem": "मगध के इन शासकों का सही कालक्रम कौन-सा है, सबसे पहले शासन करने वाले से शुरू करते हुए?",
+      "options": [
+        "धनानंद → बिंदुसार → चंद्रगुप्त मौर्य → अशोक",
+        "चंद्रगुप्त मौर्य → धनानंद → अशोक → बिंदुसार",
+        "बिंदुसार → धनानंद → चंद्रगुप्त मौर्य → अशोक",
+        "धनानंद → चंद्रगुप्त मौर्य → बिंदुसार → अशोक"
+      ],
+      "explanation": "नंदों के बाद चंद्रगुप्त का शासन आया। उनके उत्तराधिकारी उनके पुत्र बिंदुसार थे। अशोक बिंदुसार के पुत्र थे।"
+    },
+    "pa": {
+      "stem": "ਮਗਧ ਦੇ ਇਨ੍ਹਾਂ ਸ਼ਾਸਕਾਂ ਦਾ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਰਾਜ ਕਰਨ ਵਾਲੇ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਸਹੀ ਕਾਲਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਧਨਾਨੰਦ → ਬਿੰਦੂਸਾਰ → ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ → ਅਸ਼ੋਕ",
+        "ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ → ਧਨਾਨੰਦ → ਅਸ਼ੋਕ → ਬਿੰਦੂਸਾਰ",
+        "ਬਿੰਦੂਸਾਰ → ਧਨਾਨੰਦ → ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ → ਅਸ਼ੋਕ",
+        "ਧਨਾਨੰਦ → ਚੰਦਰਗੁਪਤ ਮੌਰੀਆ → ਬਿੰਦੂਸਾਰ → ਅਸ਼ੋਕ"
+      ],
+      "explanation": "ਨੰਦਾਂ ਤੋਂ ਬਾਅਦ ਚੰਦਰਗੁਪਤ ਦਾ ਰਾਜ ਆਇਆ। ਉਸ ਤੋਂ ਬਾਅਦ ਉਸ ਦਾ ਪੁੱਤਰ ਬਿੰਦੂਸਾਰ ਰਾਜਾ ਬਣਿਆ। ਅਸ਼ੋਕ ਬਿੰਦੂਸਾਰ ਦਾ ਪੁੱਤਰ ਸੀ।"
+    }
+  },
+  {
+    "id": 601,
+    "ql": 68,
+    "sources": [
+      "char"
+    ],
+    "aliases": [
+      "030"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 3,
+    "en": {
+      "stem": "In a later Buddhist account preserved in Chinese, which ruler is associated with a physician named Charaka?",
+      "options": [
+        "Kujula Kadphises",
+        "Vima Kadphises",
+        "Menander",
+        "Kanishka"
+      ],
+      "explanation": "The story places a physician named Charaka at Kanishka’s court. It does not establish that he was the compiler of the Charaka Samhita."
+    },
+    "hi": {
+      "stem": "चीनी भाषा में सुरक्षित एक बाद की बौद्ध कथा में चरक नाम के वैद्य का संबंध किस शासक से बताया गया है?",
+      "options": [
+        "कुजुल कडफिसेस",
+        "विम कडफिसेस",
+        "मिनांडर",
+        "कनिष्क"
+      ],
+      "explanation": "कथा में कनिष्क के दरबार के वैद्य का नाम चरक है। इससे यह सिद्ध नहीं होता कि उसी वैद्य ने चरक संहिता का संकलन किया था।"
+    },
+    "pa": {
+      "stem": "ਚੀਨੀ ਭਾਸ਼ਾ ਵਿੱਚ ਸਾਂਭੀ ਇੱਕ ਬਾਅਦ ਦੀ ਬੋਧੀ ਕਥਾ ਵਿੱਚ ਚਰਕ ਨਾਂ ਦੇ ਵੈਦ ਦਾ ਸਬੰਧ ਕਿਸ ਸ਼ਾਸਕ ਨਾਲ ਦੱਸਿਆ ਗਿਆ ਹੈ?",
+      "options": [
+        "ਕੁਜੁਲ ਕਡਫ਼ਿਸਿਸ",
+        "ਵਿਮ ਕਡਫ਼ਿਸਿਸ",
+        "ਮਿਨਾਂਡਰ",
+        "ਕਨਿਸ਼ਕ"
+      ],
+      "explanation": "ਕਥਾ ਵਿੱਚ ਕਨਿਸ਼ਕ ਦੇ ਦਰਬਾਰ ਦੇ ਵੈਦ ਦਾ ਨਾਂ ਚਰਕ ਹੈ। ਇਸ ਤੋਂ ਇਹ ਸਾਬਤ ਨਹੀਂ ਹੁੰਦਾ ਕਿ ਉਸੇ ਵੈਦ ਨੇ ਚਰਕ ਸੰਹਿਤਾ ਦਾ ਸੰਕਲਨ ਕੀਤਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 602,
+    "ql": 68,
+    "sources": [
+      "kan",
+      "rab"
+    ],
+    "aliases": [
+      "031"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which dynasty included Kujula Kadphises and Kanishka I?",
+      "options": [
+        "Indo-Greeks",
+        "Kushan",
+        "Indo-Parthians",
+        "Shakas"
+      ],
+      "explanation": "The Rabatak inscription traces Kanishka’s Kushan ancestry back to Kujula Kadphises through two intervening rulers."
+    },
+    "hi": {
+      "stem": "कुजुल कडफिसेस और कनिष्क प्रथम किस वंश के शासक थे?",
+      "options": [
+        "हिंद-यूनानी",
+        "कुषाण",
+        "हिंद-पार्थियन",
+        "शक"
+      ],
+      "explanation": "रबातक अभिलेख में कनिष्क की कुषाण वंशावली में उससे तीन पीढ़ी पहले कुजुल कडफिसेस का नाम आता है।"
+    },
+    "pa": {
+      "stem": "ਕੁਜੁਲ ਕਡਫ਼ਿਸਿਸ ਤੇ ਕਨਿਸ਼ਕ ਪਹਿਲਾ ਕਿਹੜੇ ਵੰਸ਼ ਦੇ ਸ਼ਾਸਕ ਸਨ?",
+      "options": [
+        "ਹਿੰਦ-ਯੂਨਾਨੀ",
+        "ਕੁਸ਼ਾਣ",
+        "ਹਿੰਦ-ਪਾਰਥੀ",
+        "ਸ਼ਕ"
+      ],
+      "explanation": "ਰਬਾਤਕ ਲੇਖ ਵਿੱਚ ਕਨਿਸ਼ਕ ਦੀ ਕੁਸ਼ਾਣ ਵੰਸ਼ਾਵਲੀ ਵਿੱਚ ਉਸ ਤੋਂ ਤਿੰਨ ਪੀੜ੍ਹੀਆਂ ਪਹਿਲਾਂ ਕੁਜੁਲ ਕਡਫ਼ਿਸਿਸ ਦਾ ਨਾਂ ਆਉਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 603,
+    "ql": 68,
+    "sources": [
+      "sang2",
+      "nmaSanghol"
+    ],
+    "aliases": [
+      "032",
+      "034"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 2,
+    "en": {
+      "stem": "At which site in Punjab were carved railings of a Kushan-period Buddhist stupa unearthed?",
+      "options": [
+        "Rohira",
+        "Moga",
+        "Sanghol",
+        "Abohar"
+      ],
+      "explanation": "The carved pillars and crossbars at Sanghol formed a railing around the stupa. Excavations also revealed monastic remains."
+    },
+    "hi": {
+      "stem": "पंजाब में किस स्थल पर कुषाण काल के बौद्ध स्तूप की नक्काशीदार वेदिका के अवशेष मिले हैं?",
+      "options": [
+        "रोहिरा",
+        "मोगा",
+        "संघोल",
+        "अबोहर"
+      ],
+      "explanation": "संघोल के नक्काशीदार खंभे और आड़ी पट्टियाँ स्तूप की वेदिका का हिस्सा थे। खुदाई में विहार के अवशेष भी मिले।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਕਿਹੜੀ ਥਾਂ ਤੋਂ ਕੁਸ਼ਾਣ ਕਾਲ ਦੇ ਬੋਧੀ ਸਤੂਪ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਦੀ ਨੱਕਾਸ਼ੀਦਾਰ ਵਾੜ ਦੇ ਹਿੱਸੇ ਮਿਲੇ ਹਨ?",
+      "options": [
+        "ਰੋਹੀੜਾ",
+        "ਮੋਗਾ",
+        "ਸੰਘੋਲ",
+        "ਅਬੋਹਰ"
+      ],
+      "explanation": "ਸੰਘੋਲ ਦੇ ਉੱਕਰੇ ਹੋਏ ਥੰਮ੍ਹ ਤੇ ਲੇਟਵੀਆਂ ਪੱਟੀਆਂ ਸਤੂਪ ਦੁਆਲੇ ਬਣੀ ਵਾੜ ਦਾ ਹਿੱਸਾ ਸਨ। ਖੁਦਾਈ ਵਿੱਚ ਬੋਧੀ ਮੱਠ ਦੇ ਅਵਸ਼ੇਸ਼ ਵੀ ਮਿਲੇ।"
+    }
+  },
+  {
+    "id": 604,
+    "ql": 68,
+    "sources": [
+      "coun"
+    ],
+    "aliases": [
+      "035"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 3,
+    "en": {
+      "stem": "In the northern Buddhist tradition, which council is associated with Kanishka’s patronage in Kashmir?",
+      "options": [
+        "First",
+        "Third",
+        "Second",
+        "Fourth"
+      ],
+      "explanation": "The northern tradition counts the Kashmir council as the fourth. The Theravada tradition uses a different sequence for the later councils."
+    },
+    "hi": {
+      "stem": "उत्तरी बौद्ध परंपरा में कश्मीर की किस संगीति को कनिष्क का संरक्षण प्राप्त था?",
+      "options": [
+        "पहली",
+        "तीसरी",
+        "दूसरी",
+        "चौथी"
+      ],
+      "explanation": "उत्तरी परंपरा में कश्मीर की संगीति को चौथी माना जाता है। थेरवाद परंपरा में बाद की संगीतियों की गिनती अलग है।"
+    },
+    "pa": {
+      "stem": "ਉੱਤਰੀ ਬੋਧੀ ਰਵਾਇਤ ਅਨੁਸਾਰ ਕਸ਼ਮੀਰ ਵਿੱਚ ਹੋਈ ਕਿਹੜੀ ਬੋਧੀ ਸਭਾ ਨੂੰ ਕਨਿਸ਼ਕ ਦੀ ਸਰਪ੍ਰਸਤੀ ਮਿਲੀ ਸੀ?",
+      "options": [
+        "ਪਹਿਲੀ",
+        "ਤੀਜੀ",
+        "ਦੂਜੀ",
+        "ਚੌਥੀ"
+      ],
+      "explanation": "ਉੱਤਰੀ ਰਵਾਇਤ ਵਿੱਚ ਕਸ਼ਮੀਰ ਦੀ ਸਭਾ ਨੂੰ ਚੌਥੀ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ। ਥੇਰਵਾਦ ਰਵਾਇਤ ਵਿੱਚ ਬਾਅਦ ਦੀਆਂ ਸਭਾਵਾਂ ਦੀ ਗਿਣਤੀ ਵੱਖਰੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 605,
+    "ql": 68,
+    "sources": [
+      "st"
+    ],
+    "aliases": [
+      "GAP-743",
+      "614"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 2,
+    "en": {
+      "stem": "How many carved sculptures were found packed in a pit near Sanghol’s main stupa?",
+      "options": [
+        "84",
+        "108",
+        "117",
+        "127"
+      ],
+      "explanation": "The group of 117 sculptures represents Kushan art of the Mathura school."
+    },
+    "hi": {
+      "stem": "संघोल के मुख्य स्तूप के पास एक गड्ढे में सँभालकर रखी गई कितनी मूर्तियाँ मिलीं?",
+      "options": [
+        "84",
+        "108",
+        "117",
+        "127"
+      ],
+      "explanation": "ये 117 मूर्तियाँ मथुरा शैली की कुषाण कला के नमूने हैं।"
+    },
+    "pa": {
+      "stem": "ਸੰਘੋਲ ਦੇ ਮੁੱਖ ਸਤੂਪ ਨੇੜੇ ਇੱਕ ਟੋਏ ਵਿੱਚ ਸੰਭਾਲ ਕੇ ਰੱਖੀਆਂ ਕਿੰਨੀਆਂ ਮੂਰਤੀਆਂ ਮਿਲੀਆਂ?",
+      "options": [
+        "84",
+        "108",
+        "117",
+        "127"
+      ],
+      "explanation": "ਇਹ 117 ਮੂਰਤੀਆਂ ਮਥੁਰਾ ਸ਼ੈਲੀ ਦੀ ਕੁਸ਼ਾਣ ਕਲਾ ਦੇ ਨਮੂਨੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 606,
+    "ql": 68,
+    "sources": [
+      "kan2"
+    ],
+    "aliases": [
+      "GAP-776",
+      "GAP-775"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which pair correctly identifies the imperial and secondary capitals under Kanishka, in that order?",
+      "options": [
+        "Taxila and Purushapura",
+        "Purushapura and Mathura",
+        "Sakala and Taxila",
+        "Mathura and Sakala"
+      ],
+      "explanation": "Purushapura, modern Peshawar, was Kanishka’s north-western capital. Mathura was a second centre of royal power in the Gangetic region."
+    },
+    "hi": {
+      "stem": "कनिष्क की मुख्य और दूसरी राजधानी का सही क्रम कौन सा है?",
+      "options": [
+        "तक्षशिला और पुरुषपुर",
+        "पुरुषपुर और मथुरा",
+        "शाकल और तक्षशिला",
+        "मथुरा और शाकल"
+      ],
+      "explanation": "आज का पेशावर उस समय पुरुषपुर था। यह कनिष्क की उत्तर-पश्चिमी राजधानी थी। मथुरा गंगा के मैदान में दूसरा राजकीय केंद्र था।"
+    },
+    "pa": {
+      "stem": "ਕਨਿਸ਼ਕ ਦੀ ਮੁੱਖ ਅਤੇ ਦੂਜੀ ਰਾਜਧਾਨੀ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਤਕਸ਼ਿਲਾ ਅਤੇ ਪੁਰਸ਼ਪੁਰ",
+        "ਪੁਰਸ਼ਪੁਰ ਅਤੇ ਮਥੁਰਾ",
+        "ਸ਼ਾਕਲ ਅਤੇ ਤਕਸ਼ਿਲਾ",
+        "ਮਥੁਰਾ ਅਤੇ ਸ਼ਾਕਲ"
+      ],
+      "explanation": "ਅੱਜ ਦੇ ਪਿਸ਼ਾਵਰ ਨੂੰ ਉਸ ਵੇਲੇ ਪੁਰਸ਼ਪੁਰ ਕਿਹਾ ਜਾਂਦਾ ਸੀ। ਇਹ ਕਨਿਸ਼ਕ ਦੀ ਉੱਤਰ-ਪੱਛਮੀ ਰਾਜਧਾਨੀ ਸੀ। ਮਥੁਰਾ ਗੰਗਾ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਦੂਜਾ ਰਾਜ ਕੇਂਦਰ ਸੀ।"
+    }
+  },
+  {
+    "id": 607,
+    "ql": 68,
+    "sources": [
+      "rab"
+    ],
+    "aliases": [
+      "GAP-777",
+      "721"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which inscription records Kanishka’s ancestry, including Kujula Kadphises?",
+      "options": [
+        "Rabatak inscription",
+        "Prayaga pillar inscription",
+        "Junagadh inscription",
+        "Aihole inscription"
+      ],
+      "explanation": "The Bactrian text at Rabatak helps reconstruct the succession of Kushan rulers."
+    },
+    "hi": {
+      "stem": "किस अभिलेख में कनिष्क के पूर्वजों में कुजुल कडफिसेस का नाम मिलता है?",
+      "options": [
+        "रबातक अभिलेख",
+        "प्रयाग स्तंभ लेख",
+        "जूनागढ़ अभिलेख",
+        "ऐहोल अभिलेख"
+      ],
+      "explanation": "बाख्त्री भाषा के रबातक लेख से कुषाण शासकों का क्रम समझने में मदद मिलती है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਲੇਖ ਵਿੱਚ ਕਨਿਸ਼ਕ ਦੇ ਪੂਰਵਜਾਂ ਵਿੱਚ ਕੁਜੁਲ ਕਡਫਿਸੇਸ ਦਾ ਨਾਂ ਆਉਂਦਾ ਹੈ?",
+      "options": [
+        "ਰਬਾਤਕ ਲੇਖ",
+        "ਪ੍ਰਯਾਗ ਥੰਮ੍ਹ ਲੇਖ",
+        "ਜੂਨਾਗੜ੍ਹ ਲੇਖ",
+        "ਐਹੋਲ ਲੇਖ"
+      ],
+      "explanation": "ਬਾਖ਼ਤਰੀ ਭਾਸ਼ਾ ਦੇ ਰਬਾਤਕ ਲੇਖ ਤੋਂ ਕੁਸ਼ਾਣ ਹਾਕਮਾਂ ਦਾ ਕ੍ਰਮ ਸਮਝਣ ਵਿੱਚ ਮਦਦ ਮਿਲਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 608,
+    "ql": 68,
+    "sources": [
+      "kan"
+    ],
+    "aliases": [
+      "GAP-778"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which weight standard did the Kushan gold coins described by the Metropolitan Museum follow?",
+      "options": [
+        "Roman",
+        "Persian",
+        "Chinese",
+        "Egyptian"
+      ],
+      "explanation": "The museum identifies a Roman weight standard for the series that includes Kanishka’s coin from Gandhara."
+    },
+    "hi": {
+      "stem": "मेट्रोपॉलिटन संग्रहालय के अनुसार गांधार के कुषाण सोने के सिक्कों का वजन किस मानक पर आधारित था?",
+      "options": [
+        "रोमन",
+        "फारसी",
+        "चीनी",
+        "मिस्री"
+      ],
+      "explanation": "गांधार से मिले कनिष्क के सिक्के वाली शृंखला का वजन रोमन मानक पर आधारित था।"
+    },
+    "pa": {
+      "stem": "ਮੈਟਰੋਪੋਲਿਟਨ ਅਜਾਇਬ ਘਰ ਅਨੁਸਾਰ ਗੰਧਾਰ ਦੇ ਕੁਸ਼ਾਣ ਸੋਨੇ ਦੇ ਸਿੱਕਿਆਂ ਦਾ ਭਾਰ ਕਿਸ ਮਿਆਰ ਮੁਤਾਬਕ ਸੀ?",
+      "options": [
+        "ਰੋਮਨ",
+        "ਫ਼ਾਰਸੀ",
+        "ਚੀਨੀ",
+        "ਮਿਸਰੀ"
+      ],
+      "explanation": "ਗੰਧਾਰ ਤੋਂ ਮਿਲੇ ਕਨਿਸ਼ਕ ਦੇ ਸਿੱਕੇ ਵਾਲੀ ਲੜੀ ਦਾ ਭਾਰ ਰੋਮਨ ਮਿਆਰ ਮੁਤਾਬਕ ਸੀ।"
+    }
+  },
+  {
+    "id": 609,
+    "ql": 68,
+    "sources": [
+      "nmaSanghol",
+      "st"
+    ],
+    "aliases": [
+      "GAP-1265"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 1,
+    "en": {
+      "stem": "What material was used for the rectangular pillar with carved narrative scenes found at Sanghol’s SGL-5 mound?",
+      "options": [
+        "Grey schist",
+        "Red sandstone",
+        "Black basalt",
+        "White marble"
+      ],
+      "explanation": "The Sanghol museum preserves this red sandstone pillar. Its carved panels tell a story through a sequence of scenes."
+    },
+    "hi": {
+      "stem": "संघोल के एसजीएल-5 टीले से मिले आयताकार स्तंभ पर कथा के दृश्य उकेरे गए हैं। यह स्तंभ किस पत्थर का बना है?",
+      "options": [
+        "धूसर शिस्ट",
+        "लाल बलुआ पत्थर",
+        "काला बेसाल्ट",
+        "सफेद संगमरमर"
+      ],
+      "explanation": "लाल बलुआ पत्थर का यह स्तंभ संघोल के संग्रहालय में रखा है। इस पर उकेरे गए दृश्य क्रम से एक कथा सुनाते हैं।"
+    },
+    "pa": {
+      "stem": "ਸੰਘੋਲ ਦੇ ਐੱਸਜੀਐੱਲ-5 ਟਿੱਬੇ ਤੋਂ ਮਿਲੇ ਆਇਤਾਕਾਰ ਥੰਮ੍ਹ ਉੱਤੇ ਇੱਕ ਕਹਾਣੀ ਦੇ ਦ੍ਰਿਸ਼ ਉੱਕਰੇ ਹੋਏ ਹਨ। ਇਹ ਥੰਮ੍ਹ ਕਿਸ ਪੱਥਰ ਦਾ ਬਣਿਆ ਹੈ?",
+      "options": [
+        "ਸਲੇਟੀ ਸ਼ਿਸਟ",
+        "ਲਾਲ ਰੇਤਲਾ ਪੱਥਰ",
+        "ਕਾਲਾ ਬਸਾਲਟ",
+        "ਚਿੱਟਾ ਸੰਗਮਰਮਰ"
+      ],
+      "explanation": "ਲਾਲ ਰੇਤਲੇ ਪੱਥਰ ਦਾ ਇਹ ਥੰਮ੍ਹ ਸੰਘੋਲ ਦੇ ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਰੱਖਿਆ ਹੈ। ਇਸ ਉੱਤੇ ਲੜੀਵਾਰ ਉੱਕਰੇ ਦ੍ਰਿਸ਼ ਇੱਕ ਕਹਾਣੀ ਦੱਸਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 610,
+    "ql": 68,
+    "sources": [
+      "rab",
+      "lang"
+    ],
+    "aliases": [],
+    "difficulty": "Hard",
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which language was Kanishka’s Rabatak inscription composed using Greek letters?",
+      "options": [
+        "Greek",
+        "Sanskrit",
+        "Prakrit",
+        "Bactrian"
+      ],
+      "explanation": "The inscription uses the Greek alphabet to represent Bactrian, an Iranian language. The alphabet and the language have different origins."
+    },
+    "hi": {
+      "stem": "कनिष्क का रबातक अभिलेख यूनानी अक्षरों में किस भाषा में लिखा गया था?",
+      "options": [
+        "यूनानी",
+        "संस्कृत",
+        "प्राकृत",
+        "बैक्ट्रियाई"
+      ],
+      "explanation": "लेख की भाषा बैक्ट्रियाई है जो ईरानी भाषा परिवार की है। इसे लिखने के लिए यूनानी वर्णमाला अपनाई गई।"
+    },
+    "pa": {
+      "stem": "ਕਨਿਸ਼ਕ ਦਾ ਰਬਾਤਕ ਲੇਖ ਯੂਨਾਨੀ ਅੱਖਰਾਂ ਵਿੱਚ ਕਿਹੜੀ ਭਾਸ਼ਾ ਵਿੱਚ ਲਿਖਿਆ ਗਿਆ ਸੀ?",
+      "options": [
+        "ਯੂਨਾਨੀ",
+        "ਸੰਸਕ੍ਰਿਤ",
+        "ਪ੍ਰਾਕ੍ਰਿਤ",
+        "ਬਾਖ਼ਤਰੀ"
+      ],
+      "explanation": "ਲੇਖ ਦੀ ਭਾਸ਼ਾ ਬਾਖ਼ਤਰੀ ਹੈ ਜੋ ਈਰਾਨੀ ਭਾਸ਼ਾ ਪਰਿਵਾਰ ਦੀ ਹੈ। ਇਸ ਨੂੰ ਲਿਖਣ ਲਈ ਯੂਨਾਨੀ ਅੱਖਰ ਵਰਤੇ ਗਏ।"
+    }
+  },
+  {
+    "id": 611,
+    "ql": 68,
+    "sources": [
+      "rab"
+    ],
+    "aliases": [],
+    "difficulty": "Medium",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Whom does the Rabatak inscription identify as the father of Kanishka I?",
+      "options": [
+        "Vima Kadphises",
+        "Vima Taktu",
+        "Gondophares",
+        "Kujula Kadphises"
+      ],
+      "explanation": "Vima Kadphises was Kanishka’s father. Vima Taktu and Kujula Kadphises belonged to the two preceding generations."
+    },
+    "hi": {
+      "stem": "रबातक अभिलेख के अनुसार कनिष्क प्रथम के पिता कौन थे?",
+      "options": [
+        "विम कडफिसेस",
+        "विम तक्तु",
+        "गोंडोफर्नीस",
+        "कुजुल कडफिसेस"
+      ],
+      "explanation": "विम कडफिसेस कनिष्क के पिता थे। विम तक्तु और कुजुल कडफिसेस क्रमशः उनके दादा और परदादा थे।"
+    },
+    "pa": {
+      "stem": "ਰਬਾਤਕ ਲੇਖ ਅਨੁਸਾਰ ਕਨਿਸ਼ਕ ਪਹਿਲੇ ਦੇ ਪਿਤਾ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਵਿਮ ਕਡਫ਼ਿਸਿਸ",
+        "ਵਿਮ ਤਕਤੂ",
+        "ਗੋਂਡੋਫਰਨੀਸ",
+        "ਕੁਜੁਲ ਕਡਫ਼ਿਸਿਸ"
+      ],
+      "explanation": "ਵਿਮ ਕਡਫ਼ਿਸਿਸ ਕਨਿਸ਼ਕ ਦੇ ਪਿਤਾ ਸਨ। ਵਿਮ ਤਕਤੂ ਤੇ ਕੁਜੁਲ ਕਡਫ਼ਿਸਿਸ ਕ੍ਰਮਵਾਰ ਉਸ ਦੇ ਦਾਦਾ ਤੇ ਪੜਦਾਦਾ ਸਨ।"
+    }
+  },
+  {
+    "id": 612,
+    "ql": 68,
+    "sources": [
+      "kan"
+    ],
+    "aliases": [],
+    "difficulty": "Medium",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Hindu deity appears on the reverse of the Kushan ruler Vasudeva’s coin described by the Metropolitan Museum of Art?",
+      "options": [
+        "Shiva",
+        "Brahma",
+        "Indra",
+        "Vishnu"
+      ],
+      "explanation": "The museum identifies Shiva on the reverse of Vasudeva’s coin. Kushan coinage depicts deities from several religious traditions."
+    },
+    "hi": {
+      "stem": "मेट्रोपॉलिटन म्यूज़ियम के विवरण में वासुदेव के सिक्के के पिछले भाग पर कौन-से हिंदू देवता हैं?",
+      "options": [
+        "शिव",
+        "ब्रह्मा",
+        "इंद्र",
+        "विष्णु"
+      ],
+      "explanation": "संग्रहालय ने वासुदेव के सिक्के के पिछले भाग पर शिव की पहचान की है। कुषाण सिक्कों पर कई धार्मिक परंपराओं के देवता मिलते हैं।"
+    },
+    "pa": {
+      "stem": "ਮੈਟਰੋਪੋਲਿਟਨ ਮਿਊਜ਼ੀਅਮ ਦੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਵਾਸੂਦੇਵ ਦੇ ਸਿੱਕੇ ਦੇ ਪਿਛਲੇ ਪਾਸੇ ਕਿਹੜੇ ਹਿੰਦੂ ਦੇਵਤੇ ਹਨ?",
+      "options": [
+        "ਸ਼ਿਵ",
+        "ਬ੍ਰਹਮਾ",
+        "ਇੰਦਰ",
+        "ਵਿਸ਼ਨੂੰ"
+      ],
+      "explanation": "ਅਜਾਇਬਘਰ ਨੇ ਵਾਸੂਦੇਵ ਦੇ ਸਿੱਕੇ ਦੇ ਪਿਛਲੇ ਪਾਸੇ ਸ਼ਿਵ ਦੀ ਪਛਾਣ ਕੀਤੀ ਹੈ। ਕੁਸ਼ਾਣ ਸਿੱਕਿਆਂ ਉੱਤੇ ਕਈ ਧਾਰਮਿਕ ਰਵਾਇਤਾਂ ਦੇ ਦੇਵਤੇ ਮਿਲਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 613,
+    "ql": 68,
+    "sources": [
+      "st"
+    ],
+    "aliases": [],
+    "difficulty": "Hard",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which feature is reflected in the plan of the Buddhist stupa at Sanghol’s SGL-5 mound?",
+      "options": [
+        "Bodhi tree",
+        "Lotus",
+        "Wheel of Dharma",
+        "Lion"
+      ],
+      "explanation": "The excavated plan resembles a wheel with spokes. The dharmachakra represents the Buddha’s teaching."
+    },
+    "hi": {
+      "stem": "संघोल के एसजीएल-5 टीले पर बौद्ध स्तूप की आधार योजना किस प्रतीक जैसी है?",
+      "options": [
+        "बोधि वृक्ष",
+        "कमल",
+        "धर्मचक्र",
+        "सिंह"
+      ],
+      "explanation": "खुदाई में मिली योजना तीलियों वाले पहिए जैसी है। धर्मचक्र बुद्ध के उपदेशों का प्रतीक है।"
+    },
+    "pa": {
+      "stem": "ਸੰਘੋਲ ਦੇ ਐੱਸਜੀਐੱਲ-5 ਟਿੱਲੇ ਉੱਤੇ ਬੋਧੀ ਸਤੂਪ ਦੀ ਬਣਤਰ ਕਿਸ ਚਿੰਨ੍ਹ ਵਰਗੀ ਹੈ?",
+      "options": [
+        "ਬੋਧੀ ਰੁੱਖ",
+        "ਕਮਲ",
+        "ਧਰਮ ਚੱਕਰ",
+        "ਸ਼ੇਰ"
+      ],
+      "explanation": "ਖੁਦਾਈ ਵਿੱਚ ਮਿਲੀ ਬਣਤਰ ਤੀਲੀਆਂ ਵਾਲੇ ਪਹੀਏ ਵਰਗੀ ਹੈ। ਧਰਮਚੱਕਰ ਬੁੱਧ ਦੀਆਂ ਸਿੱਖਿਆਵਾਂ ਦਾ ਪ੍ਰਤੀਕ ਹੈ।"
+    }
+  },
+  {
+    "id": 614,
+    "ql": 68,
+    "sources": [
+      "st"
+    ],
+    "aliases": [],
+    "difficulty": "Medium",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which architectural element accounted for 69 of the 117 carved stones discovered at Sanghol in 1985?",
+      "options": [
+        "Crossbars",
+        "Steps",
+        "Upright pillars",
+        "Coping stones"
+      ],
+      "explanation": "The assemblage contained 69 upright pillars, 35 crossbars and 13 coping stones. Together these formed the railing around the stupa."
+    },
+    "hi": {
+      "stem": "1985 में संघोल से मिले 117 नक्काशीदार पत्थरों में 69 किस प्रकार के वास्तु खंड थे?",
+      "options": [
+        "आड़ी पट्टियाँ",
+        "सीढ़ियाँ",
+        "खड़े खंभे",
+        "शीर्ष शिलाएँ"
+      ],
+      "explanation": "इनमें 69 खंभे, 35 आड़ी पट्टियाँ और 13 ऊपरी शिलाएँ थीं। ये स्तूप के चारों ओर बनी वेदिका के भाग थे।"
+    },
+    "pa": {
+      "stem": "1985 ਵਿੱਚ ਸੰਘੋਲ ਤੋਂ ਮਿਲੇ 117 ਉੱਕਰੇ ਹੋਏ ਪੱਥਰਾਂ ਵਿੱਚੋਂ 69 ਕਿਹੋ ਜਿਹੇ ਹਿੱਸੇ ਸਨ?",
+      "options": [
+        "ਲੇਟਵੀਆਂ ਪੱਟੀਆਂ",
+        "ਪੌੜੀਆਂ",
+        "ਖੜ੍ਹੇ ਥੰਮ੍ਹ",
+        "ਉੱਪਰਲੀਆਂ ਸਿਲਾਂ"
+      ],
+      "explanation": "ਇਨ੍ਹਾਂ ਵਿੱਚ 69 ਥੰਮ੍ਹ, 35 ਲੇਟਵੀਆਂ ਪੱਟੀਆਂ ਤੇ 13 ਉੱਪਰਲੀਆਂ ਸਿਲਾਂ ਸਨ। ਇਹ ਸਤੂਪ ਦੁਆਲੇ ਬਣੀ ਵਾੜ ਦੇ ਹਿੱਸੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 701,
+    "ql": 69,
+    "sources": [
+      "dhol"
+    ],
+    "aliases": [
+      "011"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Dholbaha, known for its old stone sculptures, is in which district of Punjab?",
+      "options": [
+        "Hoshiarpur",
+        "Mansa",
+        "Tarn Taran",
+        "Moga"
+      ],
+      "explanation": "Dholbaha lies in the Shivalik foothills of Hoshiarpur district. The sculptures from the area are preserved in the district museum."
+    },
+    "hi": {
+      "stem": "पुरानी पत्थर की मूर्तियों के लिए प्रसिद्ध ढोलबाहा पंजाब के किस जिले में है?",
+      "options": [
+        "होशियारपुर",
+        "मानसा",
+        "तरनतारन",
+        "मोगा"
+      ],
+      "explanation": "ढोलबाहा होशियारपुर ज़िले में शिवालिक की तलहटी में है। इस क्षेत्र की मूर्तियाँ ज़िला संग्रहालय में सुरक्षित हैं।"
+    },
+    "pa": {
+      "stem": "ਪੱਥਰ ਦੀਆਂ ਪੁਰਾਣੀਆਂ ਮੂਰਤੀਆਂ ਲਈ ਮਸ਼ਹੂਰ ਢੋਲਬਾਹਾ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਹੁਸ਼ਿਆਰਪੁਰ",
+        "ਮਾਨਸਾ",
+        "ਤਰਨ ਤਾਰਨ",
+        "ਮੋਗਾ"
+      ],
+      "explanation": "ਢੋਲਬਾਹਾ ਹੁਸ਼ਿਆਰਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸ਼ਿਵਾਲਿਕ ਦੀਆਂ ਪਹਾੜੀਆਂ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਹੈ। ਇੱਥੋਂ ਦੀਆਂ ਮੂਰਤੀਆਂ ਜ਼ਿਲ੍ਹੇ ਦੇ ਅਜਾਇਬਘਰ ਵਿੱਚ ਸੰਭਾਲੀਆਂ ਗਈਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 702,
+    "ql": 69,
+    "sources": [
+      "psebClass6",
+      "tax"
+    ],
+    "aliases": [
+      "037"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which sequence traces the history of ancient Punjab from earliest to latest?",
+      "options": [
+        "Vedic period → Harappan culture → Mauryan Empire → Alexander's invasion → Kushan period",
+        "Mauryan Empire → Harappan culture → Alexander's invasion → Vedic period → Kushan period",
+        "Harappan culture → Vedic period → Alexander's invasion → Mauryan Empire → Kushan period",
+        "Alexander's invasion → Harappan culture → Vedic period → Kushan period → Mauryan Empire"
+      ],
+      "explanation": "The broad sequence is Harappan, Vedic, Alexander's invasion in 326 BCE, Mauryan rule from the late fourth century BCE, and then the Kushan period."
+    },
+    "hi": {
+      "stem": "निम्न में से सही कालक्रम कौन-सा है?",
+      "options": [
+        "वैदिक काल → हड़प्पा सभ्यता → मौर्य साम्राज्य → सिकंदर का आक्रमण → कुषाण काल",
+        "मौर्य साम्राज्य → हड़प्पा सभ्यता → सिकंदर का आक्रमण → वैदिक काल → कुषाण काल",
+        "हड़प्पा सभ्यता → वैदिक काल → सिकंदर का आक्रमण → मौर्य साम्राज्य → कुषाण काल",
+        "सिकंदर का आक्रमण → हड़प्पा सभ्यता → वैदिक काल → कुषाण काल → मौर्य साम्राज्य"
+      ],
+      "explanation": "व्यापक क्रम हड़प्पा सभ्यता, वैदिक काल, 326 ईसा पूर्व सिकंदर का आक्रमण, चौथी शताब्दी ईसा पूर्व के अंत से मौर्य शासन और उसके बाद कुषाण काल है।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਸਮੇਂ ਅਨੁਸਾਰ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਵੈਦਿਕ ਕਾਲ → ਹੜੱਪਾ ਸੱਭਿਆਚਾਰ → ਮੌਰੀਆ ਸਾਮਰਾਜ → ਸਿਕੰਦਰ ਦਾ ਹਮਲਾ → ਕੁਸ਼ਾਣ ਕਾਲ",
+        "ਮੌਰੀਆ ਸਾਮਰਾਜ → ਹੜੱਪਾ ਸੱਭਿਆਚਾਰ → ਸਿਕੰਦਰ ਦਾ ਹਮਲਾ → ਵੈਦਿਕ ਕਾਲ → ਕੁਸ਼ਾਣ ਕਾਲ",
+        "ਹੜੱਪਾ ਸੱਭਿਆਚਾਰ → ਵੈਦਿਕ ਕਾਲ → ਸਿਕੰਦਰ ਦਾ ਹਮਲਾ → ਮੌਰੀਆ ਸਾਮਰਾਜ → ਕੁਸ਼ਾਣ ਕਾਲ",
+        "ਸਿਕੰਦਰ ਦਾ ਹਮਲਾ → ਹੜੱਪਾ ਸੱਭਿਆਚਾਰ → ਵੈਦਿਕ ਕਾਲ → ਕੁਸ਼ਾਣ ਕਾਲ → ਮੌਰੀਆ ਸਾਮਰਾਜ"
+      ],
+      "explanation": "ਵਿਆਪਕ ਕ੍ਰਮ ਹੜੱਪਾ ਸੱਭਿਆਚਾਰ, ਵੈਦਿਕ ਕਾਲ, 326 ਈਸਾ ਪੂਰਵ ਸਿਕੰਦਰ ਦਾ ਹਮਲਾ, ਚੌਥੀ ਸਦੀ ਈਸਾ ਪੂਰਵ ਦੇ ਅੰਤ ਤੋਂ ਮੌਰੀਆ ਰਾਜ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ ਕੁਸ਼ਾਣ ਕਾਲ ਹੈ।"
+    }
+  },
+  {
+    "id": 703,
+    "ql": 69,
+    "sources": [
+      "trib"
+    ],
+    "aliases": [
+      "038"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which form of government is associated with the ancient Yaudheya gana?",
+      "options": [
+        "By Buddhist monks",
+        "By Greek governors",
+        "By an assembly of chiefs",
+        "By one hereditary king"
+      ],
+      "explanation": "In a gana, a group of leading members shared political authority. The Yaudheyas also used their collective name on their coins."
+    },
+    "hi": {
+      "stem": "प्राचीन यौधेय गण में शासन का कौन-सा स्वरूप था?",
+      "options": [
+        "बौद्ध भिक्षुओं से",
+        "यूनानी राज्यपालों से",
+        "मुखियों की सभा से",
+        "एक वंशानुगत राजा से"
+      ],
+      "explanation": "गण में प्रमुख सदस्यों की सभा सत्ता में भागीदार थी। यौधेयों के सिक्कों पर भी उनका सामूहिक नाम मिलता है।"
+    },
+    "pa": {
+      "stem": "ਪ੍ਰਾਚੀਨ ਯੌਧੇਯ ਗਣ ਵਿੱਚ ਰਾਜ ਪ੍ਰਬੰਧ ਦਾ ਕਿਹੜਾ ਰੂਪ ਸੀ?",
+      "options": [
+        "ਬੋਧੀ ਭਿਕਸ਼ੂਆਂ ਨਾਲ",
+        "ਯੂਨਾਨੀ ਗਵਰਨਰਾਂ ਨਾਲ",
+        "ਮੁਖੀਆਂ ਦੀ ਸਭਾ ਨਾਲ",
+        "ਇੱਕ ਖ਼ਾਨਦਾਨੀ ਰਾਜੇ ਨਾਲ"
+      ],
+      "explanation": "ਗਣ ਵਿੱਚ ਮੁਖੀਆਂ ਦੀ ਸਭਾ ਰਾਜ ਪ੍ਰਬੰਧ ਵਿੱਚ ਹਿੱਸਾ ਲੈਂਦੀ ਸੀ। ਯੌਧੇਯਾਂ ਦੇ ਸਿੱਕਿਆਂ ਉੱਤੇ ਵੀ ਉਨ੍ਹਾਂ ਦਾ ਸਾਂਝਾ ਨਾਂ ਮਿਲਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 704,
+    "ql": 69,
+    "sources": [
+      "shah"
+    ],
+    "aliases": [
+      "041"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which dynasty of the north-west issued silver coins bearing a bull on one face and a horseman on the other?",
+      "options": [
+        "Indo-Greeks",
+        "Kushan",
+        "Indo-Parthians",
+        "Hindu Shahi"
+      ],
+      "explanation": "The bull and horseman design is characteristic of Shahi coinage. Later rulers also imitated this design."
+    },
+    "hi": {
+      "stem": "उत्तर-पश्चिम के किस राजवंश के चाँदी के सिक्कों पर एक ओर बैल और दूसरी ओर घुड़सवार है?",
+      "options": [
+        "हिंद-यूनानी",
+        "कुषाण",
+        "हिंद-पार्थियन",
+        "हिंदू शाही"
+      ],
+      "explanation": "बैल और घुड़सवार का चित्र शाही वंश के सिक्कों की विशेषता है। बाद के शासकों ने भी इस शैली की नकल की।"
+    },
+    "pa": {
+      "stem": "ਉੱਤਰ-ਪੱਛਮ ਦੇ ਕਿਹੜੇ ਰਾਜਵੰਸ਼ ਦੇ ਚਾਂਦੀ ਦੇ ਸਿੱਕਿਆਂ ਉੱਤੇ ਇੱਕ ਪਾਸੇ ਬਲਦ ਤੇ ਦੂਜੇ ਪਾਸੇ ਘੋੜਸਵਾਰ ਹੈ?",
+      "options": [
+        "ਹਿੰਦ-ਯੂਨਾਨੀ",
+        "ਕੁਸ਼ਾਣ",
+        "ਹਿੰਦ-ਪਾਰਥੀ",
+        "ਹਿੰਦੂ ਸ਼ਾਹੀ"
+      ],
+      "explanation": "ਬਲਦ ਤੇ ਘੋੜਸਵਾਰ ਦਾ ਚਿੱਤਰ ਸ਼ਾਹੀ ਵੰਸ਼ ਦੇ ਸਿੱਕਿਆਂ ਦੀ ਖ਼ਾਸ ਪਛਾਣ ਹੈ। ਬਾਅਦ ਦੇ ਸ਼ਾਸਕਾਂ ਨੇ ਵੀ ਇਸ ਸ਼ੈਲੀ ਦੀ ਨਕਲ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 705,
+    "ql": 69,
+    "sources": [
+      "sil"
+    ],
+    "aliases": [
+      "GAP-769"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which present-day city was Sakala, Menander’s capital?",
+      "options": [
+        "Sialkot",
+        "Peshawar",
+        "Multan",
+        "Lahore"
+      ],
+      "explanation": "Sakala, also written Sagala, is identified with Sialkot in Pakistani Punjab."
+    },
+    "hi": {
+      "stem": "मिनांडर की राजधानी शाकल आज का कौन सा शहर है?",
+      "options": [
+        "सियालकोट",
+        "पेशावर",
+        "मुल्तान",
+        "लाहौर"
+      ],
+      "explanation": "शाकल को सागल भी लिखा जाता है। इसकी पहचान पाकिस्तानी पंजाब के सियालकोट से होती है।"
+    },
+    "pa": {
+      "stem": "ਮਿਨਾਂਡਰ ਦੀ ਰਾਜਧਾਨੀ ਸ਼ਾਕਲ ਅੱਜ ਦਾ ਕਿਹੜਾ ਸ਼ਹਿਰ ਹੈ?",
+      "options": [
+        "ਸਿਆਲਕੋਟ",
+        "ਪਿਸ਼ਾਵਰ",
+        "ਮੁਲਤਾਨ",
+        "ਲਾਹੌਰ"
+      ],
+      "explanation": "ਸ਼ਾਕਲ ਨੂੰ ਸਾਗਲ ਵੀ ਲਿਖਿਆ ਜਾਂਦਾ ਹੈ। ਇਸ ਦੀ ਪਛਾਣ ਪਾਕਿਸਤਾਨੀ ਪੰਜਾਬ ਦੇ ਸਿਆਲਕੋਟ ਨਾਲ ਹੁੰਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 706,
+    "ql": 69,
+    "sources": [
+      "mil"
+    ],
+    "aliases": [
+      "GAP-770"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which monk answers the king’s questions in the Milindapanha?",
+      "options": [
+        "Nagasena",
+        "Ashvaghosha",
+        "Nagarjuna",
+        "Vasumitra"
+      ],
+      "explanation": "The work presents a dialogue between Milinda and Nagasena on Buddhist teachings."
+    },
+    "hi": {
+      "stem": "मिलिंदपञ्ह में राजा के प्रश्नों के उत्तर कौन सा भिक्षु देता है?",
+      "options": [
+        "नागसेन",
+        "अश्वघोष",
+        "नागार्जुन",
+        "वसुमित्र"
+      ],
+      "explanation": "ग्रंथ में बौद्ध शिक्षाओं पर मिलिंद और नागसेन का संवाद है।"
+    },
+    "pa": {
+      "stem": "ਮਿਲਿੰਦਪੰਹ ਵਿੱਚ ਰਾਜੇ ਦੇ ਸਵਾਲਾਂ ਦੇ ਜਵਾਬ ਕਿਹੜਾ ਭਿੱਖੂ ਦਿੰਦਾ ਹੈ?",
+      "options": [
+        "ਨਾਗਸੇਨ",
+        "ਅਸ਼ਵਘੋਸ਼",
+        "ਨਾਗਾਰਜੁਨ",
+        "ਵਸੂਮਿੱਤਰ"
+      ],
+      "explanation": "ਗ੍ਰੰਥ ਵਿੱਚ ਬੋਧੀ ਸਿੱਖਿਆਵਾਂ ਬਾਰੇ ਮਿਲਿੰਦ ਅਤੇ ਨਾਗਸੇਨ ਦੀ ਗੱਲਬਾਤ ਹੈ।"
+    }
+  },
+  {
+    "id": 707,
+    "ql": 69,
+    "sources": [
+      "men"
+    ],
+    "aliases": [
+      "GAP-771"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which two scripts commonly appeared together on bilingual Indo-Greek coins of the north-west?",
+      "options": [
+        "Kharoshthi and Gurmukhi",
+        "Greek and Sharada",
+        "Brahmi and Sharada",
+        "Greek and Kharoshthi"
+      ],
+      "explanation": "One face carried Greek lettering. The other usually gave the ruler’s name in Prakrit written in Kharoshthi."
+    },
+    "hi": {
+      "stem": "पश्चिमोत्तर के द्विभाषी हिंद-यूनानी सिक्कों पर प्रायः कौन सी दो लिपियाँ साथ मिलती हैं?",
+      "options": [
+        "खरोष्ठी और गुरमुखी",
+        "यूनानी और शारदा",
+        "ब्राह्मी और शारदा",
+        "यूनानी और खरोष्ठी"
+      ],
+      "explanation": "एक ओर यूनानी अक्षर होते थे। दूसरी ओर प्रायः राजा का नाम प्राकृत भाषा में खरोष्ठी लिपि में होता था।"
+    },
+    "pa": {
+      "stem": "ਉੱਤਰ-ਪੱਛਮ ਦੇ ਦੋ ਭਾਸ਼ਾਵਾਂ ਵਾਲੇ ਹਿੰਦ-ਯੂਨਾਨੀ ਸਿੱਕਿਆਂ ਉੱਤੇ ਆਮ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀਆਂ ਦੋ ਲਿਪੀਆਂ ਹੁੰਦੀਆਂ ਸਨ?",
+      "options": [
+        "ਖਰੋਸ਼ਠੀ ਅਤੇ ਗੁਰਮੁਖੀ",
+        "ਯੂਨਾਨੀ ਅਤੇ ਸ਼ਾਰਦਾ",
+        "ਬ੍ਰਾਹਮੀ ਅਤੇ ਸ਼ਾਰਦਾ",
+        "ਯੂਨਾਨੀ ਅਤੇ ਖਰੋਸ਼ਠੀ"
+      ],
+      "explanation": "ਇੱਕ ਪਾਸੇ ਯੂਨਾਨੀ ਅੱਖਰ ਹੁੰਦੇ ਸਨ। ਦੂਜੇ ਪਾਸੇ ਅਕਸਰ ਰਾਜੇ ਦਾ ਨਾਂ ਪ੍ਰਾਕ੍ਰਿਤ ਭਾਸ਼ਾ ਵਿੱਚ ਖਰੋਸ਼ਠੀ ਲਿਪੀ ਵਿੱਚ ਹੁੰਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 708,
+    "ql": 69,
+    "sources": [
+      "indo"
+    ],
+    "aliases": [
+      "GAP-772"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Shaka ruler established power in Gandhara and is also known as Moga?",
+      "options": [
+        "Nahapana",
+        "Rudradaman",
+        "Maues",
+        "Azes"
+      ],
+      "explanation": "Maues and Moga are forms of the same name. Azes followed him in the north-west."
+    },
+    "hi": {
+      "stem": "गांधार में सत्ता स्थापित करने वाले किस शक शासक को मोग भी कहा जाता है?",
+      "options": [
+        "नहपान",
+        "रुद्रदामन",
+        "माउएस",
+        "एजेस"
+      ],
+      "explanation": "माउएस और मोग एक ही नाम के रूप हैं। इसके बाद पश्चिमोत्तर में एजेस का शासन आया।"
+    },
+    "pa": {
+      "stem": "ਗੰਧਾਰ ਵਿੱਚ ਰਾਜ ਕਾਇਮ ਕਰਨ ਵਾਲੇ ਕਿਸ ਸ਼ਕ ਹਾਕਮ ਨੂੰ ਮੋਗ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਨਹਿਪਾਨ",
+        "ਰੁਦਰਦਾਮਨ",
+        "ਮਾਊਸ",
+        "ਏਜ਼ਸ"
+      ],
+      "explanation": "ਮਾਊਸ ਅਤੇ ਮੋਗ ਇੱਕੋ ਨਾਂ ਦੇ ਦੋ ਰੂਪ ਹਨ। ਉਸ ਤੋਂ ਬਾਅਦ ਉੱਤਰ-ਪੱਛਮ ਵਿੱਚ ਏਜ਼ਸ ਦਾ ਰਾਜ ਆਇਆ।"
+    }
+  },
+  {
+    "id": 709,
+    "ql": 69,
+    "sources": [
+      "indo",
+      "xp"
+    ],
+    "aliases": [
+      "GAP-773"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which city in the north-west was a centre of Shaka rule after the Indo-Greek phase at Sirkap?",
+      "options": [
+        "Sakala",
+        "Taxila",
+        "Mathura",
+        "Purushapura"
+      ],
+      "explanation": "Sirkap was part of ancient Taxila. Its occupation continued under the Shakas and the Indo-Parthians."
+    },
+    "hi": {
+      "stem": "सिरकप में हिंद-यूनानी काल के बाद उत्तर-पश्चिम का कौन-सा नगर शक शासन का केंद्र बना?",
+      "options": [
+        "शाकल",
+        "तक्षशिला",
+        "मथुरा",
+        "पुरुषपुर"
+      ],
+      "explanation": "सिरकप प्राचीन तक्षशिला का भाग था। शकों और हिंद-पार्थियन शासकों के काल में भी यहाँ बसावट रही।"
+    },
+    "pa": {
+      "stem": "ਸਿਰਕਪ ਵਿੱਚ ਹਿੰਦ-ਯੂਨਾਨੀ ਕਾਲ ਤੋਂ ਬਾਅਦ ਉੱਤਰ-ਪੱਛਮ ਦਾ ਕਿਹੜਾ ਸ਼ਹਿਰ ਸ਼ਕ ਰਾਜ ਦਾ ਕੇਂਦਰ ਬਣਿਆ?",
+      "options": [
+        "ਸ਼ਾਕਲ",
+        "ਤਕਸ਼ਿਲਾ",
+        "ਮਥੁਰਾ",
+        "ਪੁਰਸ਼ਪੁਰ"
+      ],
+      "explanation": "ਸਿਰਕਪ ਪ੍ਰਾਚੀਨ ਤਕਸ਼ਿਲਾ ਦਾ ਹਿੱਸਾ ਸੀ। ਸ਼ਕਾਂ ਤੇ ਹਿੰਦ-ਪਾਰਥੀ ਸ਼ਾਸਕਾਂ ਦੇ ਸਮੇਂ ਵੀ ਇੱਥੇ ਵਸੋਂ ਰਹੀ।"
+    }
+  },
+  {
+    "id": 710,
+    "ql": 69,
+    "sources": [
+      "saka"
+    ],
+    "aliases": [
+      "GAP-774"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Indo-Parthian ruler’s authority extended from Kabul into Punjab?",
+      "options": [
+        "Kanishka",
+        "Gondophares",
+        "Menander",
+        "Toramana"
+      ],
+      "explanation": "Gondophares was an Indo-Parthian ruler of the north-west. His name also occurs in the Takht-i-Bahi inscription."
+    },
+    "hi": {
+      "stem": "किस हिंद-पार्थियन शासक का राज्य काबुल से पंजाब तक फैला था?",
+      "options": [
+        "कनिष्क",
+        "गोंडोफर्नीस",
+        "मिनांडर",
+        "तोरमाण"
+      ],
+      "explanation": "गोंडोफर्नीस उत्तर-पश्चिम का हिंद-पार्थियन शासक था। तख़्त-ए-बाही अभिलेख में भी उसका नाम मिलता है।"
+    },
+    "pa": {
+      "stem": "ਕਿਸ ਹਿੰਦ-ਪਾਰਥੀ ਹਾਕਮ ਦਾ ਰਾਜ ਕਾਬੁਲ ਤੋਂ ਪੰਜਾਬ ਤੱਕ ਫੈਲਿਆ ਸੀ?",
+      "options": [
+        "ਕਨਿਸ਼ਕ",
+        "ਗੋਂਡੋਫਰਨੀਸ",
+        "ਮਿਨਾਂਡਰ",
+        "ਤੋਰਮਾਣ"
+      ],
+      "explanation": "ਗੋਂਡੋਫਰਨੀਜ਼ ਉੱਤਰ-ਪੱਛਮ ਦਾ ਹਿੰਦ-ਪਾਰਥੀ ਸ਼ਾਸਕ ਸੀ। ਤਖ਼ਤ-ਏ-ਬਾਹੀ ਦੇ ਲੇਖ ਵਿੱਚ ਵੀ ਉਸ ਦਾ ਨਾਂ ਮਿਲਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 711,
+    "ql": 69,
+    "sources": [
+      "gupta",
+      "gk"
+    ],
+    "aliases": [
+      "GAP-779"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Whose Prayaga pillar inscription lists both the Yaudheyas and the Madrakas?",
+      "options": [
+        "Samudragupta",
+        "Skandagupta",
+        "Chandragupta II",
+        "Kumaragupta I"
+      ],
+      "explanation": "The list includes these two groups among the political communities of northern India."
+    },
+    "hi": {
+      "stem": "किस शासक की प्रयाग प्रशस्ति में यौधेयों और मद्रकों दोनों का उल्लेख है?",
+      "options": [
+        "समुद्रगुप्त",
+        "स्कंदगुप्त",
+        "चंद्रगुप्त द्वितीय",
+        "कुमारगुप्त प्रथम"
+      ],
+      "explanation": "प्रशस्ति में उत्तर भारत के राजनीतिक समुदायों की सूची में दोनों के नाम हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਸ ਹਾਕਮ ਦੀ ਪ੍ਰਯਾਗ ਪ੍ਰਸ਼ਸਤੀ ਵਿੱਚ ਯੌਧੇਯਾਂ ਅਤੇ ਮੱਦਰਾਂ ਦੋਵਾਂ ਦਾ ਜ਼ਿਕਰ ਹੈ?",
+      "options": [
+        "ਸਮੁੰਦਰਗੁਪਤ",
+        "ਸਕੰਦਗੁਪਤ",
+        "ਚੰਦਰਗੁਪਤ ਦੂਜਾ",
+        "ਕੁਮਾਰਗੁਪਤ ਪਹਿਲਾ"
+      ],
+      "explanation": "ਇਸ ਲੇਖ ਵਿੱਚ ਉੱਤਰੀ ਭਾਰਤ ਦੇ ਰਾਜਨੀਤਕ ਸਮੂਹਾਂ ਦੀ ਸੂਚੀ ਵਿੱਚ ਦੋਵੇਂ ਨਾਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 712,
+    "ql": 69,
+    "sources": [
+      "gupta"
+    ],
+    "aliases": [
+      "GAP-780"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 3,
+    "en": {
+      "stem": "How does the Prayaga inscription describe the relationship of the Yaudheyas and Madrakas with Samudragupta?",
+      "options": [
+        "They ruled his capital",
+        "They commanded his navy",
+        "They appointed his successor",
+        "They paid tribute"
+      ],
+      "explanation": "The inscription lists them among the communities that acknowledged the emperor’s authority through tribute."
+    },
+    "hi": {
+      "stem": "प्रयाग प्रशस्ति में यौधेयों और मद्रकों का समुद्रगुप्त से कैसा संबंध बताया गया है?",
+      "options": [
+        "वे उसकी राजधानी चलाते थे",
+        "वे उसकी नौसेना चलाते थे",
+        "वे उसका उत्तराधिकारी चुनते थे",
+        "वे उसे कर देते थे"
+      ],
+      "explanation": "प्रशस्ति के अनुसार इन समुदायों ने कर देकर सम्राट की अधीनता स्वीकार की।"
+    },
+    "pa": {
+      "stem": "ਪ੍ਰਯਾਗ ਪ੍ਰਸ਼ਸਤੀ ਅਨੁਸਾਰ ਯੌਧੇਯਾਂ ਅਤੇ ਮੱਦਰਾਂ ਦਾ ਸਮੁੰਦਰਗੁਪਤ ਨਾਲ ਕੀ ਰਿਸ਼ਤਾ ਸੀ?",
+      "options": [
+        "ਉਹ ਉਸ ਦੀ ਰਾਜਧਾਨੀ ਦਾ ਪ੍ਰਬੰਧ ਚਲਾਉਂਦੇ ਸਨ",
+        "ਉਹ ਉਸ ਦੀ ਜਲ ਸੈਨਾ ਚਲਾਉਂਦੇ ਸਨ",
+        "ਉਹ ਉਸ ਦਾ ਵਾਰਸ ਚੁਣਦੇ ਸਨ",
+        "ਉਹ ਉਸ ਨੂੰ ਕਰ ਦਿੰਦੇ ਸਨ"
+      ],
+      "explanation": "ਲੇਖ ਅਨੁਸਾਰ ਇਨ੍ਹਾਂ ਸਮੂਹਾਂ ਨੇ ਕਰ ਦੇ ਕੇ ਸਮਰਾਟ ਦੀ ਅਧੀਨਗੀ ਮੰਨੀ।"
+    }
+  },
+  {
+    "id": 713,
+    "ql": 69,
+    "sources": [
+      "mi"
+    ],
+    "aliases": [
+      "GAP-781"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Huna ruler succeeded his father Toramana?",
+      "options": [
+        "Huvishka",
+        "Mihirakula",
+        "Maues",
+        "Rudradaman"
+      ],
+      "explanation": "Mihirakula continued the Huna campaigns in northern India after Toramana."
+    },
+    "hi": {
+      "stem": "तोरमाण के बाद उसका कौन सा पुत्र हूण शासक बना?",
+      "options": [
+        "हुविष्क",
+        "मिहिरकुल",
+        "माउएस",
+        "रुद्रदामन"
+      ],
+      "explanation": "तोरमाण के बाद मिहिरकुल ने उत्तर भारत में हूणों के अभियान जारी रखे।"
+    },
+    "pa": {
+      "stem": "ਤੋਰਮਾਣ ਤੋਂ ਬਾਅਦ ਉਸ ਦਾ ਕਿਹੜਾ ਪੁੱਤਰ ਹੂਣ ਹਾਕਮ ਬਣਿਆ?",
+      "options": [
+        "ਹੁਵਿਸ਼ਕ",
+        "ਮਿਹਿਰਕੁਲ",
+        "ਮਾਊਸ",
+        "ਰੁਦਰਦਾਮਨ"
+      ],
+      "explanation": "ਤੋਰਮਾਣ ਤੋਂ ਬਾਅਦ ਮਿਹਿਰਕੁਲ ਨੇ ਉੱਤਰੀ ਭਾਰਤ ਵਿੱਚ ਹੂਣਾਂ ਦੀਆਂ ਮੁਹਿੰਮਾਂ ਜਾਰੀ ਰੱਖੀਆਂ।"
+    }
+  },
+  {
+    "id": 714,
+    "ql": 69,
+    "sources": [
+      "mi"
+    ],
+    "aliases": [
+      "GAP-782"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which city served as Mihirakula’s capital according to Xuanzang’s account?",
+      "options": [
+        "Taxila",
+        "Purushapura",
+        "Sakala",
+        "Mathura"
+      ],
+      "explanation": "The account places his capital at Sakala, identified with Sialkot."
+    },
+    "hi": {
+      "stem": "ह्वेनसांग के विवरण के अनुसार मिहिरकुल की राजधानी कहाँ थी?",
+      "options": [
+        "तक्षशिला",
+        "पुरुषपुर",
+        "शाकल",
+        "मथुरा"
+      ],
+      "explanation": "विवरण में राजधानी शाकल है, जिसे आज सियालकोट कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਹਿਊਨ ਸਾਂਗ ਦੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਮਿਹਿਰਕੁਲ ਦੀ ਰਾਜਧਾਨੀ ਕਿੱਥੇ ਸੀ?",
+      "options": [
+        "ਤਕਸ਼ਿਲਾ",
+        "ਪੁਰਸ਼ਪੁਰ",
+        "ਸ਼ਾਕਲ",
+        "ਮਥੁਰਾ"
+      ],
+      "explanation": "ਵੇਰਵੇ ਵਿੱਚ ਰਾਜਧਾਨੀ ਸ਼ਾਕਲ ਹੈ, ਜਿਸ ਨੂੰ ਅੱਜ ਸਿਆਲਕੋਟ ਕਹਿੰਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 715,
+    "ql": 69,
+    "sources": [
+      "kng"
+    ],
+    "aliases": [
+      "GAP-783"
+    ],
+    "difficulty": "Medium",
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which ancient region included the Jalandhar and Kangra area?",
+      "options": [
+        "Vatsa",
+        "Avanti",
+        "Kalinga",
+        "Trigarta"
+      ],
+      "explanation": "The Kangra district handbook describes Kangra as part of ancient Trigarta."
+    },
+    "hi": {
+      "stem": "जालंधर और कांगड़ा का इलाका किस प्राचीन क्षेत्र में आता था?",
+      "options": [
+        "वत्स",
+        "अवंती",
+        "कलिंग",
+        "त्रिगर्त"
+      ],
+      "explanation": "कांगड़ा की जिला जनगणना पुस्तिका में इसे प्राचीन त्रिगर्त का हिस्सा बताया गया है।"
+    },
+    "pa": {
+      "stem": "ਜਲੰਧਰ ਅਤੇ ਕਾਂਗੜੇ ਦਾ ਇਲਾਕਾ ਕਿਸ ਪੁਰਾਤਨ ਖੇਤਰ ਵਿੱਚ ਆਉਂਦਾ ਸੀ?",
+      "options": [
+        "ਵਤਸ",
+        "ਅਵੰਤੀ",
+        "ਕਲਿੰਗ",
+        "ਤ੍ਰਿਗਰਤ"
+      ],
+      "explanation": "ਕਾਂਗੜੇ ਦੀ ਜ਼ਿਲ੍ਹਾ ਜਨਗਣਨਾ ਪੁਸਤਕ ਵਿੱਚ ਇਸ ਨੂੰ ਪੁਰਾਤਨ ਤ੍ਰਿਗਰਤ ਦਾ ਹਿੱਸਾ ਦੱਸਿਆ ਗਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 716,
+    "ql": 69,
+    "sources": [
+      "kng"
+    ],
+    "aliases": [
+      "GAP-784"
+    ],
+    "difficulty": "Easy",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Chinese pilgrim visited Jalandhar during Harsha’s reign?",
+      "options": [
+        "Faxian",
+        "Xuanzang",
+        "Song Yun",
+        "Yijing"
+      ],
+      "explanation": "Xuanzang described the Jalandhar region after visiting it in the seventh century."
+    },
+    "hi": {
+      "stem": "हर्ष के शासनकाल में किस चीनी यात्री ने जालंधर की यात्रा की?",
+      "options": [
+        "फाह्यान",
+        "ह्वेनसांग",
+        "सुंग युन",
+        "इत्सिंग"
+      ],
+      "explanation": "ह्वेनसांग ने सातवीं शताब्दी में यात्रा के बाद जालंधर क्षेत्र का वर्णन किया।"
+    },
+    "pa": {
+      "stem": "ਹਰਸ਼ ਦੇ ਰਾਜ ਵੇਲੇ ਕਿਹੜਾ ਚੀਨੀ ਯਾਤਰੀ ਜਲੰਧਰ ਆਇਆ?",
+      "options": [
+        "ਫਾਹਿਆਨ",
+        "ਹਿਊਨ ਸਾਂਗ",
+        "ਸੁੰਗ ਯੁਨ",
+        "ਇਤਸਿੰਗ"
+      ],
+      "explanation": "ਹਿਊਨ ਸਾਂਗ ਨੇ ਸੱਤਵੀਂ ਸਦੀ ਵਿੱਚ ਫੇਰੀ ਮਗਰੋਂ ਜਲੰਧਰ ਖੇਤਰ ਦਾ ਵੇਰਵਾ ਦਿੱਤਾ।"
+    }
+  },
+  {
+    "id": 717,
+    "ql": 69,
+    "sources": [
+      "gupta",
+      "gk"
+    ],
+    "aliases": [],
+    "difficulty": "Medium",
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who composed the Prayaga inscription that mentions the Yaudheyas and the Madrakas?",
+      "options": [
+        "Banabhatta",
+        "Ashvaghosha",
+        "Harishena",
+        "Kalidasa"
+      ],
+      "explanation": "Harishena was a poet and official at Samudragupta’s court. His Sanskrit eulogy names several communities of the north-west."
+    },
+    "hi": {
+      "stem": "यौधेयों और मद्रकों का उल्लेख करने वाली प्रयाग प्रशस्ति की रचना किसने की?",
+      "options": [
+        "बाणभट्ट",
+        "अश्वघोष",
+        "हरिषेण",
+        "कालिदास"
+      ],
+      "explanation": "हरिषेण समुद्रगुप्त के दरबार में कवि और अधिकारी थे। उनकी संस्कृत प्रशस्ति में उत्तर-पश्चिम के कई गणों का उल्लेख है।"
+    },
+    "pa": {
+      "stem": "ਯੌਧੇਯਾਂ ਤੇ ਮਦਰਕਾਂ ਦਾ ਜ਼ਿਕਰ ਕਰਨ ਵਾਲੀ ਪ੍ਰਯਾਗ ਪ੍ਰਸ਼ਸਤੀ ਕਿਸ ਨੇ ਲਿਖੀ?",
+      "options": [
+        "ਬਾਣਭੱਟ",
+        "ਅਸ਼ਵਘੋਸ਼",
+        "ਹਰਿਸ਼ੇਣ",
+        "ਕਾਲੀਦਾਸ"
+      ],
+      "explanation": "ਹਰਿਸ਼ੇਣ ਸਮੁੰਦਰਗੁਪਤ ਦੇ ਦਰਬਾਰ ਵਿੱਚ ਕਵੀ ਤੇ ਅਧਿਕਾਰੀ ਸੀ। ਉਸ ਦੀ ਸੰਸਕ੍ਰਿਤ ਪ੍ਰਸ਼ਸਤੀ ਵਿੱਚ ਉੱਤਰ-ਪੱਛਮ ਦੇ ਕਈ ਗਣਾਂ ਦਾ ਜ਼ਿਕਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 718,
+    "ql": 69,
+    "sources": [
+      "mil"
+    ],
+    "aliases": [],
+    "difficulty": "Hard",
+    "correctIndex": 3,
+    "en": {
+      "stem": "In the Milindapanha, what does Nagasena use to illustrate how a whole is named on the basis of its parts?",
+      "options": [
+        "Lamp",
+        "Clay pot",
+        "Tree",
+        "Chariot"
+      ],
+      "explanation": "Nagasena asks whether a wheel, axle or pole alone is a chariot. The name applies to the parts assembled together."
+    },
+    "hi": {
+      "stem": "मिलिंदपन्ह में नागसेन किस उदाहरण से समझाते हैं कि अलग-अलग अंगों के मेल को एक नाम दिया जाता है?",
+      "options": [
+        "दीपक",
+        "मिट्टी का घड़ा",
+        "वृक्ष",
+        "रथ"
+      ],
+      "explanation": "नागसेन पूछते हैं कि क्या पहिया, धुरी या डंडा अकेले रथ है। इन हिस्सों को जोड़ने पर बनी वस्तु को रथ कहा जाता है।"
+    },
+    "pa": {
+      "stem": "ਮਿਲਿੰਦਪਨ੍ਹ ਵਿੱਚ ਨਾਗਸੇਨ ਕਿਹੜੀ ਮਿਸਾਲ ਨਾਲ ਸਮਝਾਉਂਦਾ ਹੈ ਕਿ ਵੱਖ-ਵੱਖ ਹਿੱਸਿਆਂ ਦੇ ਜੋੜ ਨੂੰ ਇੱਕ ਨਾਂ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਦੀਵਾ",
+        "ਮਿੱਟੀ ਦਾ ਘੜਾ",
+        "ਰੁੱਖ",
+        "ਰਥ"
+      ],
+      "explanation": "ਨਾਗਸੇਨ ਪੁੱਛਦਾ ਹੈ ਕਿ ਕੀ ਇਕੱਲਾ ਪਹੀਆ, ਧੁਰਾ ਜਾਂ ਡੰਡਾ ਹੀ ਰਥ ਹੈ। ਇਨ੍ਹਾਂ ਹਿੱਸਿਆਂ ਨੂੰ ਜੋੜ ਕੇ ਬਣੀ ਚੀਜ਼ ਨੂੰ ਰਥ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 719,
+    "ql": 69,
+    "sources": [
+      "men"
+    ],
+    "aliases": [],
+    "difficulty": "Hard",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which goddess appears on the reverse of Menander I’s silver tetradrachm in the National Museum, New Delhi?",
+      "options": [
+        "Artemis",
+        "Athena",
+        "Hera",
+        "Aphrodite"
+      ],
+      "explanation": "The obverse shows Menander’s portrait. The reverse shows Athena, identified in the museum catalogue as Athena Alkidemos."
+    },
+    "hi": {
+      "stem": "राष्ट्रीय संग्रहालय, नई दिल्ली में मिनांडर प्रथम के चाँदी के टेट्राड्रैक्म के पिछले भाग पर किस देवी की आकृति है?",
+      "options": [
+        "आर्टेमिस",
+        "एथेना",
+        "हीरा",
+        "एफ़्रोडाइट"
+      ],
+      "explanation": "सिक्के के सामने वाले भाग पर मिनांडर का चित्र है। पीछे एथेना की आकृति है जिसे संग्रहालय ने एथेना अल्किडेमोस बताया है।"
+    },
+    "pa": {
+      "stem": "ਰਾਸ਼ਟਰੀ ਅਜਾਇਬਘਰ, ਨਵੀਂ ਦਿੱਲੀ ਵਿੱਚ ਮਿਨਾਂਡਰ ਪਹਿਲੇ ਦੇ ਚਾਂਦੀ ਦੇ ਟੈਟਰਾਡ੍ਰੈਕਮ ਦੇ ਪਿਛਲੇ ਪਾਸੇ ਕਿਹੜੀ ਦੇਵੀ ਦੀ ਮੂਰਤ ਹੈ?",
+      "options": [
+        "ਆਰਟੇਮਿਸ",
+        "ਅਥੀਨਾ",
+        "ਹੇਰਾ",
+        "ਐਫਰੋਡਾਈਟੀ"
+      ],
+      "explanation": "ਸਿੱਕੇ ਦੇ ਅਗਲੇ ਪਾਸੇ ਮਿਨਾਂਡਰ ਦਾ ਚਿੱਤਰ ਹੈ। ਪਿਛਲੇ ਪਾਸੇ ਅਥੀਨਾ ਦੀ ਮੂਰਤ ਹੈ ਜਿਸ ਨੂੰ ਅਜਾਇਬਘਰ ਨੇ ਅਥੀਨਾ ਅਲਕਿਡੇਮੋਸ ਦੱਸਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 720,
+    "ql": 69,
+    "sources": [
+      "men",
+      "rab",
+      "gupta",
+      "mi"
+    ],
+    "aliases": [],
+    "difficulty": "Hard",
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which sequence places these rulers in chronological order from earliest to latest?",
+      "options": [
+        "Menander → Kanishka I → Samudragupta → Mihirakula",
+        "Menander → Samudragupta → Kanishka I → Mihirakula",
+        "Kanishka I → Menander → Samudragupta → Mihirakula",
+        "Menander → Kanishka I → Mihirakula → Samudragupta"
+      ],
+      "explanation": "Menander ruled before the Kushans. Kanishka preceded the Gupta ruler Samudragupta, who in turn preceded the Huna ruler Mihirakula."
+    },
+    "hi": {
+      "stem": "इन शासकों का प्राचीन से नवीन क्रम कौन-सा है?",
+      "options": [
+        "मिनांडर → कनिष्क प्रथम → समुद्रगुप्त → मिहिरकुल",
+        "मिनांडर → समुद्रगुप्त → कनिष्क प्रथम → मिहिरकुल",
+        "कनिष्क प्रथम → मिनांडर → समुद्रगुप्त → मिहिरकुल",
+        "मिनांडर → कनिष्क प्रथम → मिहिरकुल → समुद्रगुप्त"
+      ],
+      "explanation": "मिनांडर कुषाणों से पहले हुआ। कनिष्क के बाद गुप्त शासक समुद्रगुप्त और उससे बाद में हूण शासक मिहिरकुल हुआ।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਸ਼ਾਸਕਾਂ ਦਾ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਰਾਜ ਕਰਨ ਵਾਲੇ ਤੋਂ ਸ਼ੁਰੂ ਹੁੰਦਾ ਸਹੀ ਕਾਲਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਮਿਨਾਂਡਰ → ਕਨਿਸ਼ਕ ਪਹਿਲਾ → ਸਮੁੰਦਰਗੁਪਤ → ਮਿਹਿਰਕੁਲ",
+        "ਮਿਨਾਂਡਰ → ਸਮੁੰਦਰਗੁਪਤ → ਕਨਿਸ਼ਕ ਪਹਿਲਾ → ਮਿਹਿਰਕੁਲ",
+        "ਕਨਿਸ਼ਕ ਪਹਿਲਾ → ਮਿਨਾਂਡਰ → ਸਮੁੰਦਰਗੁਪਤ → ਮਿਹਿਰਕੁਲ",
+        "ਮਿਨਾਂਡਰ → ਕਨਿਸ਼ਕ ਪਹਿਲਾ → ਮਿਹਿਰਕੁਲ → ਸਮੁੰਦਰਗੁਪਤ"
+      ],
+      "explanation": "ਮਿਨਾਂਡਰ ਦਾ ਰਾਜ ਕੁਸ਼ਾਣਾਂ ਤੋਂ ਪਹਿਲਾਂ ਸੀ। ਕਨਿਸ਼ਕ ਤੋਂ ਬਾਅਦ ਗੁਪਤ ਸ਼ਾਸਕ ਸਮੁੰਦਰਗੁਪਤ ਤੇ ਫਿਰ ਹੂਣ ਸ਼ਾਸਕ ਮਿਹਿਰਕੁਲ ਦਾ ਸਮਾਂ ਆਇਆ।"
+    }
+  },
+  {
+    "id": 721,
+    "ql": 69,
+    "sources": [
+      "ash",
+      "rab",
+      "gupta"
+    ],
+    "aliases": [
+      "040"
+    ],
+    "difficulty": "Hard",
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which inscription and ruler are correctly matched?",
+      "options": [
+        "Prayaga — Menander",
+        "Rabatak — Kanishka I",
+        "Shahbazgarhi — Samudragupta",
+        "Rabatak — Ashoka"
+      ],
+      "explanation": "Rabatak records Kanishka’s lineage. The major rock edicts at Shahbazgarhi are Ashoka’s, while the Prayaga eulogy celebrates Samudragupta."
+    },
+    "hi": {
+      "stem": "कौन-सा अभिलेख और शासक सही सुमेलित हैं?",
+      "options": [
+        "प्रयाग — मिनांडर",
+        "रबातक — कनिष्क प्रथम",
+        "शाहबाज़गढ़ी — समुद्रगुप्त",
+        "रबातक — अशोक"
+      ],
+      "explanation": "रबातक लेख कनिष्क की वंशावली देता है। शाहबाज़गढ़ी के प्रमुख शिलालेख अशोक के हैं। प्रयाग प्रशस्ति में समुद्रगुप्त की उपलब्धियाँ हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜਾ ਲੇਖ ਤੇ ਸ਼ਾਸਕ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+      "options": [
+        "ਪ੍ਰਯਾਗ — ਮਿਨਾਂਡਰ",
+        "ਰਬਾਤਕ — ਕਨਿਸ਼ਕ ਪਹਿਲਾ",
+        "ਸ਼ਾਹਬਾਜ਼ਗੜ੍ਹੀ — ਸਮੁੰਦਰਗੁਪਤ",
+        "ਰਬਾਤਕ — ਅਸ਼ੋਕ"
+      ],
+      "explanation": "ਰਬਾਤਕ ਲੇਖ ਵਿੱਚ ਕਨਿਸ਼ਕ ਦੀ ਵੰਸ਼ਾਵਲੀ ਹੈ। ਸ਼ਾਹਬਾਜ਼ਗੜ੍ਹੀ ਦੇ ਮੁੱਖ ਸ਼ਿਲਾਲੇਖ ਅਸ਼ੋਕ ਦੇ ਹਨ। ਪ੍ਰਯਾਗ ਪ੍ਰਸ਼ਸਤੀ ਵਿੱਚ ਸਮੁੰਦਰਗੁਪਤ ਦੀਆਂ ਪ੍ਰਾਪਤੀਆਂ ਹਨ।"
+    }
+  }
+]

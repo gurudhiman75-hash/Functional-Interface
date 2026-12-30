@@ -3,6 +3,7 @@ import climateRows from "../../knowledge-v1/punjab-gk/pgk-cp006-climate-v2.json"
 import wildlifeRows from "../../knowledge-v1/punjab-gk/pgk-cp007-wildlife-v2.json";
 import agricultureRows from "../../knowledge-v1/punjab-gk/pgk-cp008-agriculture-v2.json";
 import industryRows from "../../knowledge-v1/punjab-gk/pgk-cp009-industry-v2.json";
+import ancientRows from "../../knowledge-v1/punjab-gk/pgk-cp010-ancient-v2.json";
 import riverRows from "../../knowledge-v1/punjab-gk/pgk-cp004-rivers-v2.json";
 import regionRows from "../../knowledge-v1/punjab-gk/pgk-cp003-regions-v2.json";
 import administrationRows from "../../knowledge-v1/punjab-gk/pgk-cp002-administration-v2.json";
@@ -13,6 +14,7 @@ import {
   pgkRiverGapQl,
   pgkWildlifeGapQl,
   pgkAgricultureGapQl,
+  pgkAncientGapQl,
   pgkExtensionPayload,
   replayPgkExtensionQuestion,
 } from "./knowledge-v1-pgk001-extensions-v1";
@@ -430,8 +432,13 @@ const retiredWildlifeExtensions = new Set(wildlifeRows.flatMap(row =>
 
 const agricultureCp = "PGK-001-CP-008";
 const industryCp = "PGK-001-CP-009";
+const ancientCp = "PGK-001-CP-010";
 const agricultureId = (n: number) => "PGK-001-CP008-Q" + String(n).padStart(3, "0");
 const industryId = (n: number) => "PGK-001-CP009-Q" + String(n).padStart(3, "0");
+const ancientId = (n: number) => "PGK-001-CP010-Q" + String(n).padStart(3, "0");
+const bankedAncient = new Set([1, 3, 4, 6, 23, 28, 33].map(ancientId));
+const retiredAncientExtensions = new Set(ancientRows.flatMap(row =>
+  row.aliases.filter(id => id.startsWith("GAP-")).map(id => "PGK-001-" + id)));
 const bankedIndustry = new Set([industryId(33)]);
 const retiredIndustryExtensions = new Set(industryRows.flatMap(row =>
   row.aliases.filter(id => id.startsWith("GAP-")).map(id => "PGK-001-" + id)));
@@ -446,6 +453,7 @@ function retired(row: RegisteredPgkQuestion) {
     (row.cpId === irrigationCp && !bankedIrrigation.has(row.englishQuestionId)) ||
     (row.cpId === agricultureCp && !bankedAgriculture.has(row.englishQuestionId)) ||
     (row.cpId === industryCp && !bankedIndustry.has(row.englishQuestionId)) ||
+    (row.cpId === ancientCp && !bankedAncient.has(row.englishQuestionId)) ||
     row.cpId === wildlifeCp ||
     (row.cpId === climateCp && !bankedClimate.has(row.englishQuestionId)) ||
     (row.cpId === riverCp && !bankedRivers.has(row.englishQuestionId));
@@ -456,7 +464,7 @@ function retired(row: RegisteredPgkQuestion) {
 function activeCorpus(language: "en" | "hi" | "pa"): readonly RegisteredPgkQuestion[] {
   const legacy = PGK_001_QUESTION_STUDIO_MULTILINGUAL_CORPORA_V1[language];
   const register = (
-    entries: readonly (typeof profileRows[number] | typeof administrationRows[number] | typeof regionRows[number] | typeof riverRows[number] | typeof irrigationRows[number] | typeof climateRows[number] | typeof wildlifeRows[number] | typeof agricultureRows[number] | typeof industryRows[number])[],
+    entries: readonly (typeof profileRows[number] | typeof administrationRows[number] | typeof regionRows[number] | typeof riverRows[number] | typeof irrigationRows[number] | typeof climateRows[number] | typeof wildlifeRows[number] | typeof agricultureRows[number] | typeof industryRows[number] | typeof ancientRows[number])[],
     cpId: string, makeId: (n: number) => string, prefix: string, first: number, last: number,
   ) => entries.map((entry): RegisteredPgkQuestion => {
     const profile = "key" in entry;
@@ -488,6 +496,7 @@ function activeCorpus(language: "en" | "hi" | "pa"): readonly RegisteredPgkQuest
     ...register(wildlifeRows, wildlifeCp, wildlifeId, "PGK-WILDLIFE-", 42, 48),
     ...register(agricultureRows, agricultureCp, agricultureId, "PGK-AGRICULTURE-", 49, 55),
     ...register(industryRows, industryCp, industryId, "PGK-INDUSTRY-", 56, 62),
+    ...register(ancientRows, ancientCp, ancientId, "PGK-ANCIENT-", 63, 69),
     ...register(riverRows, riverCp, riverId, "PGK-RIVER-", 21, 27),
     ...register(regionRows, regionCp, regionId, "PGK-REGION-", 14, 20),
   ]);
@@ -541,6 +550,8 @@ const pgkEquivalentFacts: readonly (readonly string[])[] = [
   ["CP008-Q003", "CP008-Q006", "CP008-Q017"],
   ["CP008-Q007", "CP008-Q009", "CP008-Q012", "CP008-Q037"],
   ["CP008-Q025", "CP008-Q041"],
+  ["CP010-Q002", "CP010-Q006"],
+  ["CP004-Q208", "GAP-749"],
   ["CP012-Q033", "QL-161-R04"],
   ["CP017-Q026", "QL-165-R02"],
   ["QL-140-R03", "GAP-673"],
@@ -588,11 +599,13 @@ registerAliases(climateRows, climateId);
 registerAliases(wildlifeRows, wildlifeId);
 registerAliases(agricultureRows, agricultureId);
 registerAliases(industryRows, industryId);
+registerAliases(ancientRows, ancientId);
 const reviewedFacts = new Set([
   ...riverRows.map(row => riverId(row.id)), ...bankedRivers,
   ...irrigationRows.map(row => irrigationId(row.id)), ...bankedIrrigation,
   ...agricultureRows.map(row => agricultureId(row.id)), ...bankedAgriculture,
   ...industryRows.map(row => industryId(row.id)), ...bankedIndustry,
+  ...ancientRows.map(row => ancientId(row.id)), ...bankedAncient,
   ...wildlifeRows.map(row => wildlifeId(row.id)),
   ...climateRows.map(row => climateId(row.id)), ...bankedClimate,
 ]
@@ -806,6 +819,8 @@ export const PGK_001_PRODUCTION_PACKAGE_V1: QuestionStudioPackageDefinition = {
     frozenPayloadsPerPermanentQl: 6,
     activePayloadsByQl: Object.fromEntries(qlIds.map(id => [id, pgkActiveCorpora.en.filter(q => q.qlId === id).length])),
     irrigationQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === irrigationCp).length,
+    ancientQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === ancientCp).length +
+      extensionsFor("en").filter(q => pgkAncientGapQl(q.questionId)).length,
     industryQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === industryCp).length,
     agricultureQuestionCount: pgkActiveCorpora.en.filter(q => q.cpId === agricultureCp).length +
       extensionsFor("en").filter(q => pgkAgricultureGapQl(q.questionId)).length,
@@ -896,10 +911,12 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
       qlId === "PGK-001-QL-" + String(row.ql).padStart(3, "0")));
     const agricultureDraw = cpId === agricultureCp || (!!qlId && agricultureRows.some(row =>
       qlId === "PGK-001-QL-" + String(row.ql).padStart(3, "0")));
-    const mixedDraw = riverDraw || wildlifeDraw || agricultureDraw;
+    const ancientDraw = cpId === ancientCp || (!!qlId && ancientRows.some(row =>
+      qlId === "PGK-001-QL-" + String(row.ql).padStart(3, "0")));
+    const mixedDraw = riverDraw || wildlifeDraw || agricultureDraw || ancientDraw;
     const extras = qlId && !mixedDraw ? [] : extensionsFor(language).filter(q =>
       (!cpId || q.cpId === cpId) &&
-      (!qlId || (pgkRiverGapQl(q.questionId) ?? pgkWildlifeGapQl(q.questionId) ?? pgkAgricultureGapQl(q.questionId)) === qlId) &&
+      (!qlId || (pgkRiverGapQl(q.questionId) ?? pgkWildlifeGapQl(q.questionId) ?? pgkAgricultureGapQl(q.questionId) ?? pgkAncientGapQl(q.questionId)) === qlId) &&
       !blocked.has(q.questionId) &&
       (difficulty === "Mixed" || q.difficulty === difficulty) &&
       !retiredAdminGaps.has(pgkBaseId(q.questionId)) &&
@@ -909,6 +926,7 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
       (q.cpId !== wildlifeCp || !retiredWildlifeExtensions.has(pgkBaseId(q.questionId))) &&
       (q.cpId !== agricultureCp || !retiredAgricultureExtensions.has(pgkBaseId(q.questionId))) &&
       (q.cpId !== industryCp || !retiredIndustryExtensions.has(pgkBaseId(q.questionId))) &&
+      (q.cpId !== ancientCp || !retiredAncientExtensions.has(pgkBaseId(q.questionId))) &&
       !retiredRiverExtensions.has(pgkBaseId(q.questionId)));
 
     // Rank banked gaps alongside revised questions before grouping. Otherwise a
@@ -918,10 +936,10 @@ export const knowledgeV1Pgk001QuestionStudioAdapterV1: QuestionStudioEngineAdapt
       : cpId === regionCp ? deterministicShuffle(candidates, seed + ":regions")
       : cpId === irrigationCp || (qlId && candidates[0]?.cpId === irrigationCp) ? deterministicShuffle(candidates, seed + ":irrigation")
       : cpId === climateCp || (qlId && candidates[0]?.cpId === climateCp) ? deterministicShuffle(candidates, seed + ":climate")
-      : mixedDraw ? deterministicShuffle([...candidates, ...extras], seed + (riverDraw ? ":rivers" : agricultureDraw ? ":agriculture" : ":wildlife")) : candidates;
+      : mixedDraw ? deterministicShuffle([...candidates, ...extras], seed + (riverDraw ? ":rivers" : agricultureDraw ? ":agriculture" : ancientDraw ? ":ancient" : ":wildlife")) : candidates;
     const unique = ranked.filter(q => (excluded || q.cpId === profileCp || q.cpId === adminCp ||
       q.cpId === regionCp || q.cpId === riverCp || q.cpId === irrigationCp || q.cpId === climateCp || q.cpId === wildlifeCp ||
-      q.cpId === agricultureCp || q.cpId === industryCp || isReviewedFact(q.questionId) ||
+      q.cpId === agricultureCp || q.cpId === industryCp || q.cpId === ancientCp || isReviewedFact(q.questionId) ||
       regionCrossAliases.has(pgkBaseId(q.questionId))) ? firstOccurrence(q) : true);
     const distinct = unique.filter((q): q is RegisteredPgkQuestion => !("kind" in q));
     const extPool = mixedDraw ? unique.filter(q => "kind" in q) : extras.filter(q =>
