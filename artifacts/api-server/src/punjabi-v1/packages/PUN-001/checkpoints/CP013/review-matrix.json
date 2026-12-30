@@ -1,13 +1,13 @@
 {
   "cpId": "PUN-001-CP013",
-  "status": "HUMAN_APPROVED",
+  "status": "AWAITING_HUMAN_REVIEW",
   "authorityInventory": {
-    "classification": 89,
-    "transformation": 63,
-    "correction": 71,
-    "total": 223
+    "classification": 200,
+    "transformation": 200,
+    "correction": 250,
+    "total": 650
   },
-  "semanticCapacity": 33696,
+  "semanticCapacity": 241792,
   "totalReviewQuestions": 120,
   "difficulty": {
     "Easy": 40,
@@ -30,7 +30,7 @@
   "requirements": [
     "all 11 families represented",
     "all retained authorities reachable through each applicable family",
-    "exactly 8 strict position-aligned 1–3 token blank surfaces; broader cases excluded",
+    "242 aligned grammar blanks with terminal punctuation outside the fill",
     "all 4 F11 truth outcomes represented",
     "unique semantic fingerprints",
     "Punjabi-only learner stems and explanations",
@@ -39,7 +39,15 @@
   ],
   "blueprintGapClosure": "F09 no-error + F10 grammatical blank + F11 mixed-rule verification",
   "familyCount": 11,
-  "blankCompletionAuthorities": 8,
-  "approvedReviewedSha": "20e78288f6e4e5ee8a5488a05ed3780ea6b79cc2",
-  "approvalDate": "2026-09-24"
+  "blankCompletionAuthorities": 242,
+  "sharedPractice": {
+    "family": "F12",
+    "difficulty": "Medium",
+    "questions": 50
+  },
+  "studioCapacity": 241842,
+  "previousApproval": {
+    "sha": "20e78288f6e4e5ee8a5488a05ed3780ea6b79cc2",
+    "date": "2026-09-24"
+  }
 }

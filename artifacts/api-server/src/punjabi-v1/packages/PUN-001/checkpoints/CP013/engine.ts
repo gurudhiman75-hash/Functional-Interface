@@ -19,14 +19,17 @@ function uniq(v:readonly string[]){return [...new Set(v.map(norm).filter(Boolean
 function pickVariant(v:readonly string[],s:number){return v[ord(s+1,v.length)]!;}
 function requireDiff(actual:PunjabiDifficulty,allowed:readonly PunjabiDifficulty[],id:string){if(!allowed.includes(actual))throw new Error(`CP013 ${id} does not support ${actual}`);}
 
-function assemble(input:{seed:number;difficulty:PunjabiDifficulty;familyId:string;subtype:string;stem:string;correctAnswer:string;distractors:readonly string[];explanation:string;authorityIds:readonly string[]}):PunjabiGeneratedQuestion{
+function assemble(input:{seed:number;difficulty:PunjabiDifficulty;familyId:string;subtype:string;stem:string;correctAnswer:string;distractors:readonly string[];explanation:string;authorityIds:readonly string[];pairKey?:string}):PunjabiGeneratedQuestion{
  const rng=createRng(`CP013:${input.familyId}:${input.seed}`);
  const correct=norm(input.correctAnswer);
  const ds=uniq(input.distractors).filter(x=>x!==correct);
  if(ds.length<3)throw new Error(`CP013 ${input.familyId}: fewer than three distractors`);
  const selected=rng.pickDistinct(ds,3);
  const options=rng.shuffle([correct,...selected]);
- const fingerprint=`CP013-${semanticHash([input.familyId,input.subtype,input.difficulty,norm(input.stem),correct,[...selected].sort().join("|"),[...input.authorityIds].sort().join(",")])}`;
+ // A short content hash can collide across the expanded pair products.
+ // Include both record IDs and the truth pattern on new pairs only.
+ const suffix=input.pairKey ? "-"+input.pairKey : "";
+ const fingerprint=`CP013-${semanticHash([input.familyId,input.subtype,input.difficulty,norm(input.stem),correct,[...selected].sort().join("|"),[...input.authorityIds].sort().join(",")])}${suffix}`;
  return {
   id:`PUN-001-CP013-${input.familyId}-${fingerprint}`,
   stem:norm(input.stem),
@@ -37,7 +40,7 @@ function assemble(input:{seed:number;difficulty:PunjabiDifficulty;familyId:strin
   metadata:{
    engine:"punjabi-v1",packageId:"PUN-001",cpId:"PUN-001-CP013",familyId:input.familyId,subtype:input.subtype,
    difficulty:input.difficulty,language:"pa-Guru",seed:input.seed,authorityIds:input.authorityIds,
-   generatorRevision:"1.1.0-blueprint-gap-closure",fingerprint,lifecycle:"REVIEW_ONLY"
+   generatorRevision:"1.2.0-sentence-audit",fingerprint,lifecycle:"REVIEW_ONLY"
   }
  };
 }
@@ -46,9 +49,16 @@ function cls(seed:number){return CP013_CLASSIFICATION_ITEMS[ord(seed,CP013_CLASS
 function trf(seed:number){return CP013_TRANSFORMATION_ITEMS[ord(seed,CP013_TRANSFORMATION_ITEMS.length)]!;}
 function cor(seed:number){return CP013_CORRECTION_ITEMS[ord(seed,CP013_CORRECTION_ITEMS.length)]!;}
 
+// Keep the first audited bank stable for saved review seeds. New rows are append-only.
+const initial = { classes: 89, transformations: 63, corrections: 71 } as const;
 function transformationPeers(item:SentenceTransformationItem,count:number,seed:number){
- const same=CP013_TRANSFORMATION_ITEMS.filter(x=>x.id!==item.id&&x.originalCategory===item.originalCategory&&x.targetCategory===item.targetCategory);
- const rest=CP013_TRANSFORMATION_ITEMS.filter(x=>x.id!==item.id&&!same.some(y=>y.id===x.id));
+ // Do not offer a second formulation of the same idea in reverse lookup.
+ const related=[[3,12,53],[19,46],[29,51],[31,54],[43,61],[15,38],[26,70],[33,55],[5,34,59],[32,72],[21,50],[22,48]];
+ const cluster=related.find(group=>group.includes(Number(item.id.slice(4))));
+ const bank=seed<=initial.transformations ? CP013_TRANSFORMATION_ITEMS.slice(0,initial.transformations) : CP013_TRANSFORMATION_ITEMS;
+ const eligible=bank.filter(x=>!cluster?.includes(Number(x.id.slice(4))));
+ const same=eligible.filter(x=>x.id!==item.id&&x.originalCategory===item.originalCategory&&x.targetCategory===item.targetCategory);
+ const rest=eligible.filter(x=>x.id!==item.id&&!same.some(y=>y.id===x.id));
  const pool=[...createRng(`CP013:TRF-SAME:${seed}`).shuffle(same),...createRng(`CP013:TRF-REST:${seed}`).shuffle(rest)];
  const out:SentenceTransformationItem[]=[];
  const seenOriginal=new Set([norm(item.originalSentence)]);
@@ -62,8 +72,17 @@ function transformationPeers(item:SentenceTransformationItem,count:number,seed:n
  return out;
 }
 
+function correctionPrompt(a:SentenceCorrectionItem){
+ return a.errorType==="ਇੱਕੋ ਭਾਵ ਦਾ ਦੁਹਰਾਅ"?"ਭਾਵ ਦਾ ਦੁਹਰਾਅ ਹਟਾਉਣਾ ਹੈ। ":"ਮਿਆਰੀ ਲਿਖਤੀ ਪੰਜਾਬੀ ਅਨੁਸਾਰ ਉੱਤਰ ਦਿਓ। ";
+}
 function errorTypes(item:SentenceCorrectionItem){
- return uniq(CP013_CORRECTION_ITEMS.filter(x=>x.id!==item.id).map(x=>x.errorType)).filter(x=>x!==norm(item.errorType));
+ // A specific agreement fault can also fit a broader label.
+ const related=[
+  ["ਕਿਰਿਆ ਦਾ ਕਰਤਾ ਨਾਲ ਮੇਲ","ਸਹਾਇਕ ਕਿਰਿਆ ਦੀ ਚੋਣ","ਸਤਿਕਾਰ ਲਈ ਬਹੁਵਚਨ ਦੀ ਵਰਤੋਂ","ਭਵਿੱਖ ਦੀ ਕਿਰਿਆ ਦਾ ਪੁਰਖ","ਚਾਹੀਦਾ ਦਾ ਲਿੰਗ ਤੇ ਵਚਨ","ਕਿਰਿਆ ਦਾ ਕਰਮ ਨਾਲ ਮੇਲ","ਨੇ ਤੇ ਨੂੰ ਨਾਲ ਕਿਰਿਆ ਦਾ ਰੂਪ","ਕਰਤਾ ਦਾ ਕਾਰਕੀ ਰੂਪ"],
+  ["ਵਿਸ਼ੇਸ਼ਣ ਦਾ ਨਾਂਵ ਨਾਲ ਮੇਲ","ਸੰਬੰਧਕ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ਬਦ ਦਾ ਰੂਪ","ਦਾ, ਦੀ, ਦੇ ਜਾਂ ਦੀਆਂ ਦੀ ਚੋਣ","‘ਆਪਣਾ’ ਦੇ ਰੂਪ ਦੀ ਚੋਣ","ਪੜਨਾਂਵ ਦਾ ਕਰਮ ਰੂਪ","ਕਰਤਾ ਦਾ ਕਾਰਕੀ ਰੂਪ","ਨੇ ਤੇ ਨੂੰ ਨਾਲ ਕਿਰਿਆ ਦਾ ਰੂਪ"],
+ ];
+ return uniq([...CP013_CORRECTION_ITEMS.map(x=>x.errorType),"ਵਿਰਾਮ ਚਿੰਨ੍ਹਾਂ ਦੀ ਵਰਤੋਂ","ਸ਼ਬਦਾਂ ਦੀ ਤਰਤੀਬ"]).filter(label=>label!==item.errorType&&
+  !related.some(group=>group.includes(item.errorType)&&group.includes(label)));
 }
 
 interface CP013BlankSurface{
@@ -74,7 +93,10 @@ interface CP013BlankSurface{
  readonly explanation:string;
 }
 function buildBlankSurface(item:SentenceCorrectionItem):CP013BlankSurface|null{
- const variants=[item.correctSentence,item.incorrectSentence,...item.distractors].map(v=>norm(v).split(/\s+/));
+ // Only the three aligned alternatives belong in the cloze. A full-sentence
+ // distractor may include an extra word. Keep final punctuation in the stem.
+ const variants=[item.correctSentence,item.incorrectSentence,...item.distractors.slice(0,2)]
+  .map(v=>norm(v).replace(/([।?!])$/u," $1").split(/\s+/));
  const length=variants[0]!.length;
  if(!variants.every(v=>v.length===length))return null;
  const changed:number[]=[];
@@ -84,7 +106,7 @@ function buildBlankSurface(item:SentenceCorrectionItem):CP013BlankSurface|null{
  const start=changed[0]!,end=changed[changed.length-1]!+1;
  const fills=variants.map(v=>v.slice(start,end).join(" ").trim());
  const correct=fills[0]!,distractors=uniq(fills.slice(1)).filter(v=>v!==correct);
- if(!correct||distractors.length<3)return null;
+ if(!correct||distractors.length<3||!item.explanationPa.includes(correct))return null;
  const base=variants[0]!;
  const template=[...base.slice(0,start),"____",...base.slice(end)].join(" ").replace(/\s+([।?!,:;])/gu,"$1");
  return {authorityId:item.id,template,correct,distractors,explanation:item.explanationPa};
@@ -100,9 +122,7 @@ function wrongClassLabel(item:SentenceClassificationItem,seed:number){
 
 function classLabel(item:SentenceClassificationItem){return `${item.structureType} — ${item.functionType}`;}
 function structureReason(item:SentenceClassificationItem){
- if(item.structureType==="ਸਧਾਰਨ ਵਾਕ")return "ਇਸ ਵਿੱਚ ਇੱਕੋ ਸੁਤੰਤਰ ਉਪਵਾਕ ਹੈ। ਇਸ ਲਈ ਬਣਤਰ ਸਧਾਰਨ ਹੈ।";
- if(item.structureType==="ਸੰਯੁਕਤ ਵਾਕ")return "ਦੋਵੇਂ ਹਿੱਸੇ ਵੱਖੋ-ਵੱਖ ਵੀ ਪੂਰਾ ਅਰਥ ਦਿੰਦੇ ਹਨ। ਯੋਜਕ ਨਾਲ ਜੁੜ ਕੇ ਇਹ ਸੰਯੁਕਤ ਵਾਕ ਬਣਾਉਂਦੇ ਹਨ।";
- return "ਇੱਕ ਹਿੱਸਾ ਪੂਰੇ ਅਰਥ ਲਈ ਮੁੱਖ ਉਪਵਾਕ ਉੱਤੇ ਨਿਰਭਰ ਹੈ। ਇਸ ਲਈ ਇਹ ਮਿਸ਼ਰਤ ਵਾਕ ਹੈ।";
+ return item.explanationPa;
 }
 function functionReason(item:SentenceClassificationItem){
  return `${item.functionType}। ${item.functionReasonPa}`;
@@ -144,8 +164,8 @@ export function generateCP013F03(seed:number,difficulty:PunjabiDifficulty){
  const i=ord(seed,CP013_TRANSFORMATION_ITEMS.length),a=CP013_TRANSFORMATION_ITEMS[i]!;
  return assemble({
   seed,difficulty,familyId:"F03",subtype:"FORWARD_MEANING_PRESERVING_TRANSFORMATION",
-  stem:pickVariant([
-   `ਵਾਕ “${a.originalSentence}” ਨੂੰ ਭਾਵ ਬਿਨਾਂ ਬਦਲੇ ‘${a.targetCategory}’ ਵਿੱਚ ਬਦਲੋ।`,
+  stem:(a.originalCategory.includes("ਪ੍ਰਸ਼ਨ")?`ਇਸ ਨੂੰ ${a.originalCategory} ਮੰਨੋ। `:"")+pickVariant([
+   `ਵਾਕ “${a.originalSentence}” ਨੂੰ ਭਾਵ ਬਦਲੇ ਬਿਨਾਂ ‘${a.targetCategory}’ ਵਿੱਚ ਬਦਲੋ।`,
    `‘${a.targetCategory}’ ਵਿੱਚ “${a.originalSentence}” ਦਾ ਢੁਕਵਾਂ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
    `ਭਾਵ ਕਾਇਮ ਰੱਖਦਿਆਂ ਵਾਕ “${a.originalSentence}” ਦਾ ‘${a.targetCategory}’ ਵਿੱਚ ਸਹੀ ਰੂਪਾਂਤਰਣ ਚੁਣੋ।`
   ],i),
@@ -155,7 +175,7 @@ export function generateCP013F03(seed:number,difficulty:PunjabiDifficulty){
 
 export function generateCP013F04(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F04");
- const i=ord(seed,CP013_TRANSFORMATION_ITEMS.length),a=CP013_TRANSFORMATION_ITEMS[i]!,peers=transformationPeers(a,3,seed);
+ const i=ord(seed,CP013_TRANSFORMATION_ITEMS.length),a=CP013_TRANSFORMATION_ITEMS[i]!,peers=transformationPeers(a,3,i+1);
  return assemble({
   seed,difficulty,familyId:"F04",subtype:"REVERSE_TRANSFORMATION",
   stem:pickVariant([
@@ -174,7 +194,7 @@ export function generateCP013F05(seed:number,difficulty:PunjabiDifficulty){
  const i=ord(seed,CP013_CORRECTION_ITEMS.length),a=CP013_CORRECTION_ITEMS[i]!;
  return assemble({
   seed,difficulty,familyId:"F05",subtype:"SENTENCE_CORRECTION",
-  stem:pickVariant([
+  stem:correctionPrompt(a)+pickVariant([
    `ਅਸ਼ੁੱਧ ਵਾਕ “${a.incorrectSentence}” ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
    `“${a.incorrectSentence}” ਨੂੰ ਠੀਕ ਕਰਕੇ ਸਹੀ ਵਾਕ ਚੁਣੋ।`,
    `ਵਾਕ “${a.incorrectSentence}” ਨੂੰ ਸ਼ੁੱਧ ਕਰਨ ਉੱਤੇ ਕਿਹੜਾ ਵਾਕ ਬਣੇਗਾ?`
@@ -188,12 +208,12 @@ export function generateCP013F06(seed:number,difficulty:PunjabiDifficulty){
  const i=ord(seed,CP013_CORRECTION_ITEMS.length),a=CP013_CORRECTION_ITEMS[i]!;
  return assemble({
   seed,difficulty,familyId:"F06",subtype:"GRAMMATICAL_ERROR_DIAGNOSIS",
-  stem:pickVariant([
+  stem:"ਮਿਆਰੀ ਤੇ ਸੰਖੇਪ ਲਿਖਤ ਅਨੁਸਾਰ ਉੱਤਰ ਦਿਓ। "+pickVariant([
    `ਵਾਕ “${a.incorrectSentence}” ਵਿੱਚ ਮੁੱਖ ਵਿਆਕਰਨਕ ਗ਼ਲਤੀ ਕਿਸ ਕਿਸਮ ਦੀ ਹੈ?`,
    `“${a.incorrectSentence}” ਦੀ ਅਸ਼ੁੱਧੀ ਨੂੰ ਸਹੀ ਤਰ੍ਹਾਂ ਪਛਾਣੋ।`,
    `ਵਾਕ “${a.incorrectSentence}” ਵਿੱਚ ਕਿਹੜੀ ਵਿਆਕਰਨਕ ਅਸ਼ੁੱਧੀ ਹੈ?`
   ],i),
-  correctAnswer:a.errorType,distractors:errorTypes(a),explanation:a.explanationPa,authorityIds:[a.id]
+  correctAnswer:a.errorType,distractors:errorTypes(a),explanation:`“${a.correctSentence}” ${a.explanationPa}`,authorityIds:[a.id]
  });
 }
 
@@ -204,20 +224,33 @@ export function generateCP013F07(seed:number,difficulty:PunjabiDifficulty){
  const wrong=a.distractors.map(x=>`${a.originalSentence} → ${x}`);
  return assemble({
   seed,difficulty,familyId:"F07",subtype:"VALID_TRANSFORMATION_PAIR",
-  stem:pickVariant([
+  stem:`‘${a.originalCategory}’ ਤੋਂ ‘${a.targetCategory}’ ਵਿੱਚ ਵਟਾਂਦਰਾ ਕਰਨਾ ਹੈ। `+pickVariant([
    "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਵਾਕ-ਰੂਪਾਂਤਰਣ ਸਹੀ ਹੈ ਅਤੇ ਮੂਲ ਭਾਵ ਵੀ ਕਾਇਮ ਰੱਖਦਾ ਹੈ?",
    "ਮੂਲ ਭਾਵ ਕਾਇਮ ਰੱਖਣ ਵਾਲਾ ਸਹੀ ਵਾਕ-ਜੋੜਾ ਚੁਣੋ।",
    "ਕਿਹੜੇ ਵਿਕਲਪ ਵਿੱਚ ਵਾਕ ਦਾ ਰੂਪ ਬਦਲਿਆ ਹੈ ਪਰ ਭਾਵ ਨਹੀਂ?"
   ],i),
   correctAnswer:correct,distractors:wrong,
-  explanation:`“${a.originalSentence}” ਦਾ ‘${a.targetCategory}’ ਵਿੱਚ ਸਹੀ ਰੂਪ “${a.correctSentence}” ਹੈ।`,
+  explanation:`“${a.originalSentence}” ਦਾ ‘${a.targetCategory}’ ਵਿੱਚ ਸਹੀ ਰੂਪ “${a.correctSentence}” ਹੈ। ${a.explanationPa}`,
   authorityIds:[a.id]
  });
 }
 
+// Enumerate the original rectangle, then its new columns, then the new rows.
+// F08 columns are offsets with the diagonal removed. F11 uses correction indexes.
+function pairAt(rank:number, width:number, oldWidth:number):[number,number]{
+ const rows=initial.classes;
+ if(rank<rows*oldWidth)return [Math.floor(rank/oldWidth),rank%oldWidth];
+ if(rank<rows*width){
+  const extra=width-oldWidth, i=rank-rows*oldWidth;
+  return [Math.floor(i/extra),oldWidth+i%extra];
+ }
+ return [Math.floor(rank/width),rank%width];
+}
+
 function orderedClassificationPair(seed:number){
  const n=CP013_CLASSIFICATION_ITEMS.length;
- const cap=n*(n-1),r=ord(seed,cap),firstIndex=Math.floor(r/(n-1)),offset=r%(n-1);
+ const cap=n*(n-1),r=ord(seed,cap);
+ const [firstIndex,offset]=pairAt(r,n-1,initial.classes-1);
  const secondIndex=offset>=firstIndex?offset+1:offset;
  return {r,first:CP013_CLASSIFICATION_ITEMS[firstIndex]!,second:CP013_CLASSIFICATION_ITEMS[secondIndex]!};
 }
@@ -237,22 +270,28 @@ export function generateCP013F08(seed:number,difficulty:PunjabiDifficulty){
   ],r),
   correctAnswer:correct,distractors:allLabels,
   explanation:`1. ${structureReason(first)} ${functionReason(first)}\n2. ${structureReason(second)} ${functionReason(second)}`,
-  authorityIds:[first.id,second.id]
+  authorityIds:[first.id,second.id],
+  pairKey:r<initial.classes*(initial.classes-1) ? "" : first.id+"-"+second.id
  });
 }
 
 export function generateCP013F09(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Easy"],"F09");
  const i=ord(seed,CP013_CORRECTION_ITEMS.length),a=CP013_CORRECTION_ITEMS[i]!;
+ // Use different sentences for the no-error task. Reserve stylistic
+ // concision for explicit editing prompts, never a hidden grammar error.
+ const width=i<initial.corrections ? initial.corrections : CP013_CORRECTION_ITEMS.length;
+ const peers=[7,19,31,43,55,67].map(d=>CP013_CORRECTION_ITEMS[(i+d)%width]!)
+  .filter(v=>v.errorType!=="ਇੱਕੋ ਭਾਵ ਦਾ ਦੁਹਰਾਅ").slice(0,3);
  return assemble({
   seed,difficulty,familyId:"F09",subtype:"NO_ERROR_SENTENCE_SELECTION",
-  stem:pickVariant([
+  stem:"ਮਿਆਰੀ ਲਿਖਤੀ ਪੰਜਾਬੀ ਅਨੁਸਾਰ ਉੱਤਰ ਦਿਓ। "+pickVariant([
    "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਸ਼ੁੱਧ ਵਾਕ ਚੁਣੋ।",
    "ਕਿਹੜਾ ਵਾਕ ਵਿਆਕਰਨ ਪੱਖੋਂ ਸਹੀ ਹੈ?",
    "ਹੇਠ ਦਿੱਤੇ ਵਾਕਾਂ ਵਿੱਚੋਂ ਅਸ਼ੁੱਧੀ-ਰਹਿਤ ਵਾਕ ਕਿਹੜਾ ਹੈ?"
   ],i),
-  correctAnswer:a.correctSentence,distractors:[a.incorrectSentence,...a.distractors],
-  explanation:a.explanationPa,authorityIds:[a.id]
+  correctAnswer:a.correctSentence,distractors:peers.map(x=>x.incorrectSentence),
+  explanation:a.explanationPa,authorityIds:[a.id,...peers.map(x=>x.id)]
  });
 }
 
@@ -275,13 +314,14 @@ export function generateCP013F11(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Hard"],"F11");
  const nC=CP013_CLASSIFICATION_ITEMS.length,nR=CP013_CORRECTION_ITEMS.length,cap=nC*nR*4;
  const r=ord(seed,cap),pattern=r%4,pairIndex=Math.floor(r/4);
- const first=CP013_CLASSIFICATION_ITEMS[Math.floor(pairIndex/nR)]!;
- const second=CP013_CORRECTION_ITEMS[pairIndex%nR]!;
+ const [ci,ri]=pairAt(pairIndex,nR,initial.corrections);
+ const first=CP013_CLASSIFICATION_ITEMS[ci]!;
+ const second=CP013_CORRECTION_ITEMS[ri]!;
  const t1=pattern===0||pattern===1,t2=pattern===0||pattern===2;
  const classClaim=t1?classLabel(first):wrongClassLabel(first,r+7);
  const correctionClaim=t2?second.correctSentence:second.distractors[ord(r+11,second.distractors.length)]!;
  const claim1=`“${first.sentencePa}” ਦਾ ਸਹੀ ਵਰਗੀਕਰਨ ‘${classClaim}’ ਹੈ।`;
- const claim2=`“${second.incorrectSentence}” ਦਾ ਸ਼ੁੱਧ ਰੂਪ “${correctionClaim}” ਹੈ।`;
+ const claim2=`“${second.incorrectSentence}” ਦਾ ਮਿਆਰੀ ਤੇ ਸੰਖੇਪ ਰੂਪ “${correctionClaim}” ਹੈ।`;
  return assemble({
   seed,difficulty,familyId:"F11",subtype:"MIXED_RULE_VERIFICATION",
   stem:pickVariant([
@@ -291,7 +331,8 @@ export function generateCP013F11(seed:number,difficulty:PunjabiDifficulty){
   ],r),
   correctAnswer:VERDICTS[pattern]!,distractors:VERDICTS,
   explanation:`ਕਥਨ 1 ${t1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ${structureReason(first)} ${functionReason(first)}\nਕਥਨ 2 ${t2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। “${second.correctSentence}” ${second.explanationPa}`,
-  authorityIds:[first.id,second.id]
+  authorityIds:[first.id,second.id],
+  pairKey:pairIndex<initial.classes*initial.corrections ? "" : first.id+"-"+second.id+"-"+pattern
  });
 }
 

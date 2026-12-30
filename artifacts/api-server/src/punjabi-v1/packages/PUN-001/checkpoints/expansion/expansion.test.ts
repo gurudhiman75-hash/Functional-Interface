@@ -8,7 +8,7 @@ import {languageV1Pun001QuestionStudioAdapterV1 as adapter,PUN_001_PACKAGE_V1 as
 
 test("practice IDs, prompts, options and positions are consistent",()=>{
  const stems=new Set<string>(),ids=new Set<string>(),sources=new Set<string>();
- assert.equal(extraCapacity,859);
+ assert.equal(extraCapacity,901);
  for(const set of practiceSets){
   const f=addedFamilies(set.cp).find(x=>x.familyId===set.familyId)!;
   const counts=[0,0,0,0];
@@ -51,16 +51,16 @@ test("context set exactly complements existing spelling coverage",()=>{
 test("counts include the registered supplement",()=>{
  const m=pkg.metadata as Record<string,unknown>;
  assert.equal(m.questionFamilyCount,502);
- assert.equal(m.atomicAuthorityCount,12317);
- assert.equal(m.aggregateSemanticCapacity,7976108289669);
+ assert.equal(m.atomicAuthorityCount,12786);
+ assert.equal(m.aggregateSemanticCapacity,7976108497807);
 });
 for(const set of practiceSets){
  const selector=`PUN-001-${set.cp}-${set.familyId}`;
  test(selector+" replays and exhausts the new prompts before repeating",async()=>{
   const req={packageId:"PUN-001",canonicalProblemId:selector,language:"pa" as const,
     runtimeMode:"review-only",difficulty:set.difficulty,count:Math.min(50,set.rows.length*2),seed:"expansion"};
-  // CP006, CP007, CP008, CP009, CP010, CP011, CP012 and CP003 F13 reject over-capacity requests instead of recycling tasks.
-  if (set.cp==="CP012" || set.cp==="CP011" || set.cp==="CP010" || set.cp==="CP009" || set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || (set.cp==="CP003" && set.familyId==="F13")) {
+  // CP006, CP007, CP008, CP009, CP010, CP011, CP012, CP013 and CP003 F13 reject over-capacity requests instead of recycling tasks.
+  if (set.cp==="CP013" || set.cp==="CP012" || set.cp==="CP011" || set.cp==="CP010" || set.cp==="CP009" || set.cp==="CP008" || set.cp==="CP006" || set.cp==="CP007" || (set.cp==="CP003" && set.familyId==="F13")) {
     req.count=Math.min(50,set.rows.length);
     if(set.rows.length<50) {
       await assert.rejects(adapter.generate({...req,count:req.count+1}),{statusCode:409});
