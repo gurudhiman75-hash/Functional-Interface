@@ -64,7 +64,7 @@ export const cp024=modes.map(([id,name,level])=>{
       "‘ਕਿਰਪਾ ਕਰਕੇ’ ਤੋਂ ਬੇਨਤੀ ਦਾ ਪਤਾ ਲੱਗਦਾ ਹੈ। "+speaker+" ਨੇ "+listener+" ਨੂੰ ਕੰਮ ਕਰਨ ਲਈ ਕਿਹਾ।",
       "‘ਨਾ’ ਰੋਕ ਦੱਸਦਾ ਹੈ। "+speaker+" ਨੇ "+listener+" ਨੂੰ ਇਹ ਕੰਮ ਕਰਨ ਤੋਂ ਮਨ੍ਹਾ ਕੀਤਾ।",
     ][kind]!;
-    const context="ਕਥਨ ਦਾ ਦਿਨ "+day+" ਸੀ।\n";
+    const context="ਹੇਠਲੀ ਗੱਲ "+day+" ਨੂੰ ਕਹੀ ਗਈ ਸੀ।\n";
     const item=(stem:string,choices:string[],explanation:string)=>({stem,choices,explanation,sources:[i]});
     if(id==="ROLE"){
       const contrast=labels[kind^1]!;

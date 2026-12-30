@@ -73,7 +73,7 @@ function transformationPeers(item:SentenceTransformationItem,count:number,seed:n
 }
 
 function correctionPrompt(a:SentenceCorrectionItem){
- return a.errorType==="ਇੱਕੋ ਭਾਵ ਦਾ ਦੁਹਰਾਅ"?"ਭਾਵ ਦਾ ਦੁਹਰਾਅ ਹਟਾਉਣਾ ਹੈ। ":"ਮਿਆਰੀ ਲਿਖਤੀ ਪੰਜਾਬੀ ਅਨੁਸਾਰ ਉੱਤਰ ਦਿਓ। ";
+ return a.errorType==="ਇੱਕੋ ਭਾਵ ਦਾ ਦੁਹਰਾਅ"?"ਹੇਠਲੇ ਵਾਕ ਵਿੱਚ ਇੱਕੋ ਭਾਵ ਦੋ ਵਾਰ ਆਇਆ ਹੈ।\n":"ਹੇਠਲਾ ਵਾਕ ਪੜ੍ਹੋ।\n";
 }
 function errorTypes(item:SentenceCorrectionItem){
  // A specific agreement fault can also fit a broader label.
@@ -125,7 +125,7 @@ function structureReason(item:SentenceClassificationItem){
  return item.explanationPa;
 }
 function functionReason(item:SentenceClassificationItem){
- return `${item.functionType}। ${item.functionReasonPa}`;
+ return `ਕਾਰਜ ਪੱਖੋਂ ਇਹ ${item.functionType} ਹੈ। ${item.functionReasonPa}`;
 }
 
 export function generateCP013F01(seed:number,difficulty:PunjabiDifficulty){
@@ -137,9 +137,9 @@ export function generateCP013F01(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F01",subtype:"COMBINED_STRUCTURE_FUNCTION_CLASSIFICATION",
   stem:pickVariant([
-   `ਵਾਕ “${a.sentencePa}” ਦਾ ਬਣਤਰ ਅਤੇ ਕਾਰਜ ਪੱਖੋਂ ਸਹੀ ਵਰਗੀਕਰਨ ਕਿਹੜਾ ਹੈ?`,
-   `“${a.sentencePa}” ਨੂੰ ਬਣਤਰ ਅਤੇ ਕਾਰਜ ਦੋਵਾਂ ਪੱਖਾਂ ਤੋਂ ਪਛਾਣੋ।`,
-   `ਵਾਕ “${a.sentencePa}” ਦੀ ਬਣਤਰ ਅਤੇ ਕਾਰਜ ਪੱਖੋਂ ਸਹੀ ਕਿਸਮ ਚੁਣੋ।`
+   `“${a.sentencePa}”\nਇਸ ਵਾਕ ਦਾ ਬਣਤਰ ਅਤੇ ਕਾਰਜ ਪੱਖੋਂ ਸਹੀ ਵਰਗੀਕਰਨ ਕਿਹੜਾ ਹੈ?`,
+   `“${a.sentencePa}”\nਇਸ ਵਾਕ ਨੂੰ ਬਣਤਰ ਅਤੇ ਕਾਰਜ ਦੋਵਾਂ ਪੱਖਾਂ ਤੋਂ ਪਛਾਣੋ।`,
+   `“${a.sentencePa}”\nਇਸ ਵਾਕ ਦੀ ਬਣਤਰ ਅਤੇ ਕਾਰਜ ਪੱਖੋਂ ਸਹੀ ਕਿਸਮ ਚੁਣੋ।`
   ],i),
   correctAnswer:correct,distractors:candidates,explanation:structureReason(a)+" "+functionReason(a),authorityIds:[a.id]
  });
@@ -151,9 +151,9 @@ export function generateCP013F02(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F02",subtype:"FUNCTION_CLASSIFICATION",
   stem:pickVariant([
-   `ਕਾਰਜ ਪੱਖੋਂ ਵਾਕ “${a.sentencePa}” ਦੀ ਕਿਸਮ ਕਿਹੜੀ ਹੈ?`,
-   `ਵਾਕ “${a.sentencePa}” ਕਾਰਜ ਪੱਖੋਂ ਕਿਸ ਕਿਸਮ ਦਾ ਹੈ?`,
-   `ਵਾਕ “${a.sentencePa}” ਦੇ ਭਾਵ ਅਨੁਸਾਰ ਇਸ ਦੀ ਕਿਸਮ ਚੁਣੋ।`
+   `“${a.sentencePa}”\nਕਾਰਜ ਪੱਖੋਂ ਇਸ ਵਾਕ ਦੀ ਕਿਸਮ ਕਿਹੜੀ ਹੈ?`,
+   `“${a.sentencePa}”\nਇਹ ਵਾਕ ਕਾਰਜ ਪੱਖੋਂ ਕਿਸ ਕਿਸਮ ਦਾ ਹੈ?`,
+   `“${a.sentencePa}”\nਇਸ ਵਾਕ ਦੇ ਭਾਵ ਅਨੁਸਾਰ ਇਸ ਦੀ ਕਿਸਮ ਚੁਣੋ।`
   ],i),
   correctAnswer:a.functionType,distractors:FUNCTIONS.filter(x=>x!==a.functionType),explanation:functionReason(a),authorityIds:[a.id]
  });
@@ -164,10 +164,10 @@ export function generateCP013F03(seed:number,difficulty:PunjabiDifficulty){
  const i=ord(seed,CP013_TRANSFORMATION_ITEMS.length),a=CP013_TRANSFORMATION_ITEMS[i]!;
  return assemble({
   seed,difficulty,familyId:"F03",subtype:"FORWARD_MEANING_PRESERVING_TRANSFORMATION",
-  stem:(a.originalCategory.includes("ਪ੍ਰਸ਼ਨ")?`ਇਸ ਨੂੰ ${a.originalCategory} ਮੰਨੋ। `:"")+pickVariant([
-   `ਵਾਕ “${a.originalSentence}” ਨੂੰ ਭਾਵ ਬਦਲੇ ਬਿਨਾਂ ‘${a.targetCategory}’ ਵਿੱਚ ਬਦਲੋ।`,
-   `‘${a.targetCategory}’ ਵਿੱਚ “${a.originalSentence}” ਦਾ ਢੁਕਵਾਂ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
-   `ਭਾਵ ਕਾਇਮ ਰੱਖਦਿਆਂ ਵਾਕ “${a.originalSentence}” ਦਾ ‘${a.targetCategory}’ ਵਿੱਚ ਸਹੀ ਰੂਪਾਂਤਰਣ ਚੁਣੋ।`
+  stem:(a.originalCategory.includes("ਪ੍ਰਸ਼ਨ")?`ਹੇਠਲੇ ਵਾਕ ਨੂੰ ${a.originalCategory} ਮੰਨੋ।\n`:"")+pickVariant([
+   `“${a.originalSentence}”\nਇਸ ਵਾਕ ਨੂੰ ਭਾਵ ਬਦਲੇ ਬਿਨਾਂ ‘${a.targetCategory}’ ਵਿੱਚ ਬਦਲੋ।`,
+   `“${a.originalSentence}”\nਇਸ ਵਾਕ ਦਾ ਢੁਕਵਾਂ ‘${a.targetCategory}’ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
+   `“${a.originalSentence}”\nਭਾਵ ਕਾਇਮ ਰੱਖਦਿਆਂ ਇਸ ਵਾਕ ਦਾ ‘${a.targetCategory}’ ਵਿੱਚ ਸਹੀ ਰੂਪਾਂਤਰਣ ਚੁਣੋ।`
   ],i),
   correctAnswer:a.correctSentence,distractors:a.distractors,explanation:a.explanationPa,authorityIds:[a.id]
  });
@@ -179,12 +179,12 @@ export function generateCP013F04(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F04",subtype:"REVERSE_TRANSFORMATION",
   stem:pickVariant([
-   `ਰੂਪਾਂਤਰਿਤ ਵਾਕ “${a.correctSentence}” ਦਾ ਮੂਲ ‘${a.originalCategory}’ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
-   `“${a.correctSentence}” ਕਿਸ ਮੂਲ ਵਾਕ ਦਾ ਭਾਵ-ਸਮਾਨ ਰੂਪ ਹੈ?`,
-   `ਰੂਪਾਂਤਰਿਤ ਵਾਕ “${a.correctSentence}” ਤੋਂ ਮੂਲ ਵਾਕ ਪਛਾਣੋ।`
+   `“${a.correctSentence}”\nਇਸ ਵਾਕ ਦਾ ਮੂਲ ‘${a.originalCategory}’ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
+   `“${a.correctSentence}”\nਇਹ ਕਿਸ ਮੂਲ ਵਾਕ ਦਾ ਭਾਵ-ਸਮਾਨ ਰੂਪ ਹੈ?`,
+   `“${a.correctSentence}”\nਦਿੱਤੇ ਵਾਕ ਦਾ ਮੂਲ ਰੂਪ ਚੁਣੋ।`
   ],i),
   correctAnswer:a.originalSentence,distractors:peers.map(x=>x.originalSentence),
-  explanation:`ਇਸ ਰੂਪਾਂਤਰਣ ਦਾ ਮੂਲ ਵਾਕ “${a.originalSentence}” ਹੈ। ${a.explanationPa}`,
+  explanation:`ਮੂਲ ਵਾਕ — “${a.originalSentence}”\n${a.explanationPa}`,
   authorityIds:[a.id,...peers.map(x=>x.id)]
  });
 }
@@ -195,9 +195,9 @@ export function generateCP013F05(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F05",subtype:"SENTENCE_CORRECTION",
   stem:correctionPrompt(a)+pickVariant([
-   `ਅਸ਼ੁੱਧ ਵਾਕ “${a.incorrectSentence}” ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
-   `“${a.incorrectSentence}” ਨੂੰ ਠੀਕ ਕਰਕੇ ਸਹੀ ਵਾਕ ਚੁਣੋ।`,
-   `ਵਾਕ “${a.incorrectSentence}” ਨੂੰ ਸ਼ੁੱਧ ਕਰਨ ਉੱਤੇ ਕਿਹੜਾ ਵਾਕ ਬਣੇਗਾ?`
+   `“${a.incorrectSentence}”\nਇਸ ਵਾਕ ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
+   `“${a.incorrectSentence}”\nਇਸ ਵਾਕ ਨੂੰ ਠੀਕ ਕਰਕੇ ਸਹੀ ਵਾਕ ਚੁਣੋ।`,
+   `“${a.incorrectSentence}”\nਇਸ ਵਾਕ ਨੂੰ ਸ਼ੁੱਧ ਕਰਨ ਉੱਤੇ ਕਿਹੜਾ ਵਾਕ ਬਣੇਗਾ?`
   ],i),
   correctAnswer:a.correctSentence,distractors:a.distractors,explanation:a.explanationPa,authorityIds:[a.id]
  });
@@ -208,10 +208,10 @@ export function generateCP013F06(seed:number,difficulty:PunjabiDifficulty){
  const i=ord(seed,CP013_CORRECTION_ITEMS.length),a=CP013_CORRECTION_ITEMS[i]!;
  return assemble({
   seed,difficulty,familyId:"F06",subtype:"GRAMMATICAL_ERROR_DIAGNOSIS",
-  stem:"ਮਿਆਰੀ ਤੇ ਸੰਖੇਪ ਲਿਖਤ ਅਨੁਸਾਰ ਉੱਤਰ ਦਿਓ। "+pickVariant([
-   `ਵਾਕ “${a.incorrectSentence}” ਵਿੱਚ ਮੁੱਖ ਵਿਆਕਰਨਕ ਗ਼ਲਤੀ ਕਿਸ ਕਿਸਮ ਦੀ ਹੈ?`,
-   `“${a.incorrectSentence}” ਦੀ ਅਸ਼ੁੱਧੀ ਨੂੰ ਸਹੀ ਤਰ੍ਹਾਂ ਪਛਾਣੋ।`,
-   `ਵਾਕ “${a.incorrectSentence}” ਵਿੱਚ ਕਿਹੜੀ ਵਿਆਕਰਨਕ ਅਸ਼ੁੱਧੀ ਹੈ?`
+  stem:"ਹੇਠਲੇ ਵਾਕ ਨੂੰ ਮਿਆਰੀ ਤੇ ਸੰਖੇਪ ਲਿਖਤ ਦੇ ਪੱਖੋਂ ਪਰਖੋ।\n"+pickVariant([
+   `“${a.incorrectSentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਮੁੱਖ ਵਿਆਕਰਨਕ ਗ਼ਲਤੀ ਕਿਸ ਕਿਸਮ ਦੀ ਹੈ?`,
+   `“${a.incorrectSentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਅਸ਼ੁੱਧੀ ਦੀ ਕਿਸਮ ਪਛਾਣੋ।`,
+   `“${a.incorrectSentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਕਿਹੜੀ ਵਿਆਕਰਨਕ ਅਸ਼ੁੱਧੀ ਹੈ?`
   ],i),
   correctAnswer:a.errorType,distractors:errorTypes(a),explanation:`“${a.correctSentence}” ${a.explanationPa}`,authorityIds:[a.id]
  });
@@ -301,9 +301,9 @@ export function generateCP013F10(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F10",subtype:"GRAMMATICAL_BLANK_COMPLETION",
   stem:pickVariant([
-   `ਵਾਕ “${a.template}” ਦੀ ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਰੂਪ ਚੁਣੋ।`,
-   `ਵਾਕ “${a.template}” ਦੀ ਖ਼ਾਲੀ ਥਾਂ ਵਿਆਕਰਨ ਪੱਖੋਂ ਸ਼ੁੱਧ ਰੂਪ ਨਾਲ ਭਰੋ।`,
-   `ਵਾਕ “${a.template}” ਦੀ ਖ਼ਾਲੀ ਥਾਂ ਉੱਤੇ ਕਿਹੜਾ ਰੂਪ ਢੁਕਵਾਂ ਹੈ?`
+   `“${a.template}”\nਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਰੂਪ ਚੁਣੋ।`,
+   `“${a.template}”\nਖ਼ਾਲੀ ਥਾਂ ਵਿਆਕਰਨ ਪੱਖੋਂ ਸ਼ੁੱਧ ਰੂਪ ਨਾਲ ਭਰੋ।`,
+   `“${a.template}”\nਖ਼ਾਲੀ ਥਾਂ ਉੱਤੇ ਕਿਹੜਾ ਰੂਪ ਢੁਕਵਾਂ ਹੈ?`
   ],i),
   correctAnswer:a.correct,distractors:a.distractors,
   explanation:a.explanation,authorityIds:[a.authorityId]
@@ -320,8 +320,8 @@ export function generateCP013F11(seed:number,difficulty:PunjabiDifficulty){
  const t1=pattern===0||pattern===1,t2=pattern===0||pattern===2;
  const classClaim=t1?classLabel(first):wrongClassLabel(first,r+7);
  const correctionClaim=t2?second.correctSentence:second.distractors[ord(r+11,second.distractors.length)]!;
- const claim1=`“${first.sentencePa}” ਦਾ ਸਹੀ ਵਰਗੀਕਰਨ ‘${classClaim}’ ਹੈ।`;
- const claim2=`“${second.incorrectSentence}” ਦਾ ਮਿਆਰੀ ਤੇ ਸੰਖੇਪ ਰੂਪ “${correctionClaim}” ਹੈ।`;
+ const claim1=`“${first.sentencePa}” — ਵਰਗੀਕਰਨ: ‘${classClaim}’।`;
+ const claim2=`“${second.incorrectSentence}” — ਸੁਝਾਈ ਸੋਧ: “${correctionClaim}”`;
  return assemble({
   seed,difficulty,familyId:"F11",subtype:"MIXED_RULE_VERIFICATION",
   stem:pickVariant([

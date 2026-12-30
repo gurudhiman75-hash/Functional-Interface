@@ -1,3 +1,4 @@
+import { checkClause } from "./clause-check";
 import { checkParts } from "./parts-check";
 import { parts } from "./parts-data";
 import { checkSpeech } from "./speech-check";
@@ -140,6 +141,7 @@ for (const f of CP020_FAMILIES) {
 const stems=new Set<string>(), ids=new Set<string>();
 const request={packageId:"PUN-001",language:"pa" as const,seed:"grammar-audit",count:12};
 assert.deepEqual(pkg.cpIds,Object.keys(cpTitles));
+const clauseSets=new Set<string>(), clauseNotes=new Set<string>(), clauseSources=new Set<string>();
 const expressionPairs=new Set<string>();
 for(const cp of supplements){
   const n=Number(cp.cpId.slice(-3));
@@ -183,7 +185,35 @@ for(const cp of supplements){
       positions[idx]=positions[idx]!+1;
       const [a,b]=(q.authorityIds as string[]).map(v=>Number(v.slice(-3))-1);
       let expected:string;
-      if(n===25&&a!>=parts.length){
+      if(n===26){
+        const note=normalized(String(q.explanation));
+        assert(!clauseNotes.has(note),stem);
+        clauseNotes.add(note);
+        for(const id of q.authorityIds as string[])clauseSources.add(id);
+        const group=Array.from(stem.matchAll(/“([^”]+)”/gu),m=>normalized(m[1]!));
+        if(group.length>1){
+          const signature=group.sort().join("|");
+          assert(!clauseSets.has(signature),stem);
+          clauseSets.add(signature);
+        }
+      }
+      if(n===26&&f.familyId>="F04"){expected=checkClause(f.familyId,stem);}else if(n===26){
+        const classify=(sentence:string)=>{
+          if(sentence.includes(" ਕਿਉਂਕਿ "))return "ਕਾਰਨ ਦੱਸਣ ਵਾਲਾ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ਉਪਵਾਕ";
+          if(sentence.includes(" ਕਿ "))return "ਨਾਂਵ ਉਪਵਾਕ";
+          if(sentence.includes("ਜਦੋਂ ")&&!sentence.includes("ਉਹ ਦਿਨ"))return "ਸਮਾਂ ਦੱਸਣ ਵਾਲਾ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ਉਪਵਾਕ";
+          return "ਵਿਸ਼ੇਸ਼ਣ ਉਪਵਾਕ";
+        };
+        const lines=stem.split("\n");
+        const first=lines[0]!.split("“")[1]!.split("।”")[0]!;
+        if(f.familyId==="F02"){
+          const marker=first.match(/(?:^| )(ਕਿ|ਜੋ|ਜਿਸ|ਜਿਨ੍ਹਾਂ|ਜਿੱਥੇ|ਜਦੋਂ|ਕਿਉਂਕਿ) /u);
+          assert(marker);
+          expected=first.slice(marker.index).trim().split(", ਤਾਂ ")[0]!;
+        }else if(f.familyId==="F03"){
+          expected=classify(first)+" / "+classify(lines[1]!);
+        }else expected=classify(first);
+      }else if(n===25&&a!>=parts.length){
         expected=checkParts(f.familyId,a!-parts.length,stem);
       }else if(n===25){
         const [m,h,x,v]=parts[a!]!;
@@ -298,10 +328,13 @@ for (const cpId of pkg.cpIds.slice(15)) {
   assert.ok(next.every(q=>!keys.includes(punKey(q.stem,q.options))));
 }
 assert.equal(expressionPairs.size,72);
-assert.equal(stems.size,9160);
-console.log("Passed 9160 questions, 115 families and 5 new checkpoint rotations");
+assert.equal(clauseNotes.size,764);
+assert.equal(clauseSets.size,396);
+assert.equal(clauseSources.size,156);
+assert.equal(stems.size,9924);
+console.log("Passed 9924 questions, 128 families and 6 new checkpoint rotations");
 
-for(const [cpId,levelSize] of [["PUN-001-CP021",280],["PUN-001-CP022",320],["PUN-001-CP023",1112],["PUN-001-CP024",456],["PUN-001-CP025",256]] as const) {
+for(const [cpId,levelSize] of [["PUN-001-CP021",280],["PUN-001-CP022",320],["PUN-001-CP023",1112],["PUN-001-CP024",456],["PUN-001-CP025",256],["PUN-001-CP026",244]] as const) {
 for (const difficulty of ["Easy","Medium","Hard","Mixed"]) {
   for (let i=0; i<12; i++) {
     const input = {...request,canonicalProblemId:cpId,difficulty,count:50,seed:cpId+"-"+i};
@@ -309,7 +342,7 @@ for (const difficulty of ["Easy","Medium","Hard","Mixed"]) {
     const targets = questions.map(q => (q.authorityIds as string[])[0]);
     assert.equal(new Set(targets).size,50,difficulty+" "+i);
   }
-  const capacity = cpId.endsWith("022") ? (difficulty==="Mixed"?2832:difficulty==="Easy"?752:1040) :
+  const capacity = cpId.endsWith("026") ? (difficulty==="Mixed"?764:difficulty==="Hard"?276:244) : cpId.endsWith("022") ? (difficulty==="Mixed"?2832:difficulty==="Easy"?752:1040) :
     cpId.endsWith("023") ? (difficulty==="Mixed"?3352:difficulty==="Hard"?1128:1112) :
     difficulty === "Mixed" ? levelSize*3 : levelSize;
   const history: string[] = [];

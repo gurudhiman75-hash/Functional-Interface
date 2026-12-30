@@ -45,7 +45,7 @@ export function checkParts(id:string,index:number,stem:string){
    }
    case "F11":{
      const sentence=body.slice(0,-1);
-     const [main,sub]=sentence.startsWith("ਜਦੋਂ ")?sentence.slice("ਜਦੋਂ ".length).split(" ਤਾਂ ").reverse():sentence.split(" ਜਦੋਂ ");
+     const [main,sub]=sentence.slice("ਜਦੋਂ ".length).split(", ਤਾਂ ").reverse();
      assert(sub!.endsWith(x+" "+v+" ਰਹੀ ਸੀ")&&main!.endsWith(y+" "+w+" ਰਹੀ ਸੀ"));
      return (question.startsWith("ਮੁੱਖ")?main:sub)!.replace(" "," / ");
    }

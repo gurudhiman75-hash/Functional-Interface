@@ -1,6 +1,6 @@
-# Punjabi Grammar review · CP001–CP025
+# Punjabi Grammar review · CP001–CP026
 
-The current supplement adds 115 families and 9,160 prompts from 1,420 entries. CP017 owns its phonetics exercises. CP016 owns its paired punctuation family, including the original twelve examples.
+The current supplement adds 128 families and 9,924 prompts from 1,576 entries. CP017 owns its phonetics exercises. CP016 owns its paired punctuation family, including the original twelve examples.
 
 | Checkpoint | Changes | Added prompts |
 |---|---|---:|
@@ -12,6 +12,7 @@ The current supplement adds 115 families and 9,160 prompts from 1,420 entries. C
 | CP023 | Multiple meanings, moved from the draft CP018 | 3,352 |
 | CP024 | Direct and indirect speech, interjections and quotation punctuation | 1,368 |
 | CP025 | Subject and predicate in statements, instructions and clauses | 768 |
+| CP026 | Functions and boundaries of dependent clauses | 764 |
 
 Originally, of the 432 draft prompts, 72 duplicated existing tasks and were removed. This also removes the disputed Sangrur dialect example. CP022 supports 752 easy, 1,040 medium and 1,040 hard questions. CP023 supports 1,112 easy, 1,112 medium and 1,128 hard questions. The counts exclude option permutations. Correct positions are balanced across each complete family. A single family or difficulty can run out before the whole checkpoint does.
 
@@ -154,3 +155,18 @@ See [A Start in Punjabi](https://apnaorg.com/books/gurmukhi/a-start-in-punjabi/a
 ### CP025 editorial review
 
 F09 has 16 items each with a location first, time followed by a location, time followed by a personal pronoun, or contrasting objects first. The direct pronoun task follows the format in a [third-party reproduction of PSSSB Punjabi Paper A](https://sarkariportal360.web.app/previous-year-papers/psssb-punjabi-paper-a-official-2023-solved/). The inversion tasks are original extensions. F10 varies the order of time and place. F11 explains both parts of the selected clause. F12 pairs two possible answers for each role so identifying the listener alone cannot determine the key.
+
+## CP026 · ਅਧੀਨ ਉਪਵਾਕਾਂ ਦੇ ਭੇਦ
+
+The first draft covers noun and adjective clauses plus temporal and causal adverbial clauses. The [Class 8 grammar explanation](https://psebsolutions.in/pseb-8th-class-punjabi-vyakaran-vakam-diam-kisamam/) informs the classification. All 64 contexts are original. No previous-paper attribution is claimed. CP013 tests sentence structure and CP025 focuses on subject and predicate. Here F01 classifies a marked clause, F02 tests its complete boundary and F03 compares two clauses. The contrast between a relative clause modifying ਦਿਨ and a temporal clause tests function beyond the opening word.
+
+### CP026 expansion and source ledger
+
+All 156 contexts are original editorial examples under manual review. Each range below uses the suffix of PUN-001-CP026-CLAUSE_FUNCTION-A. A001–064 retain the previous rows in order (16 each for noun, adjective, time and cause). A065–076 test conditions, A077–088 purpose, A089–100 place, A101–112 manner and A113–124 concession. A125–132 modify time nouns and A133–140 modify place nouns. F13 also reuses adverbial examples from A033–040 and A089–096 for contrast. Shared examples are counted once.
+
+- The [Punjabi language section, REET 2015 Level 2, printed p. 31 Q53](https://wpassets.adda247.com/wp-content/uploads/multisite/sites/3/2021/02/12123012/reet-2015-Level-2-paper-.pdf#page=31) is a third-party scan. It tests sentence structure with a causal clause. This supports contextual classification for A049–064. The narrower clause roles and other exercises are editorial extensions. It provides no Punjab recruitment frequency estimate.
+- Punjabi University’s Punjabipedia entries [ਭਾਵੇਂ](https://punjabipedia.org/topic.aspx?txt=ਭਾਵੇਂ-ਕਿਰਿਆ+ਵਿਸ਼ੇਸ਼ਣੀ+ਉਪਵਾਕ) and [ਕਿਉਂਕਿ](https://punjabipedia.org/topic.aspx?txt=ਕਿਉਂਕਿ-ਕਿਰਿਆ+ਵਿਸ਼ੇਸ਼ਣੀ+ਉਪਵਾਕ), from ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਅਤੇ ਭਾਸ਼ਾ ਵਿਗਿਆਨ ਤਕਨੀਕੀ ਸ਼ਬਦਾਵਲੀ ਦਾ ਵਿਸ਼ਾ-ਕੋਸ਼, inform the distinction between adverbial markers and the causal and concessive readings. These are rule references, not individual sentence attestations.
+
+F04–06 test relation, reverse selection and completion. F07–09 correct a marked connector, isolate the odd relation and retain the full main part including any correlate. F10–12 match, count and evaluate two claims. Each uses 60 targets. F13 has 32 ordered contrasts, including same-role pairs and both directions for ਜਦੋਂ and ਜਿੱਥੇ. A repeated context tests a different operation. F07 shows a proposed incorrect connector separately from the sentence. Temporal examples put the time clause first. Each A065–124 example has a contextual clue. Difficulty is editorial.
+
+A141–156 place the exact dependent clauses from A125–140 in adverbial contexts. F13 seeds 17–32 compare these with noun modifiers. F06 requires inference from the sentence. F08 contrasts two different adverbial functions and a temporal or causal clause with one noun or adjective clause. The [Punjab Police SI 9 July 2023 paper I, shift 1, Q92–93 reproduction](https://www.mocksutra.com/exams/punjab-police/asi/previous-papers/punjab-police-si-2023-07-09-paper-1-shift-1) supports distinguishing clause structure and classifying examples. This secondary source concerns broader sentence classification. It does not establish frequency or certify the original CP026 questions.

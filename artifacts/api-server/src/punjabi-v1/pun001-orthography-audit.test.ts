@@ -44,7 +44,7 @@ const cpFamilies = [
  ...supplements.filter(set=>set.cpId > "PUN-001-CP020").map(set=>set.families),
 ] as const;
 const report = {
-  scope:"PUN-001 CP001-CP025",
+  scope:"PUN-001 CP001-CP026",
   classification:"TECHNICAL_SCREEN_NOT_HUMAN_LINGUISTIC_APPROVAL",
   checkedFamilies:0,
   checkedGeneratedQuestions:0,
@@ -81,6 +81,21 @@ function checkStemLayout(id:string,stem:string){
   assert(!/(ਚੁਣੋ|ਪਛਾਣੋ|ਦੱਸੋ|ਬਦਲੋ|ਭਰੋ|ਪਰਖੋ)।\s*\S/u.test(last),`${id}: text follows the instruction: ${stem}`);
   assert(lines.length===1 || /^(\d+\.|ਕਥਨ|ਵਾਕ \d|ਹੇਠ|“)/u.test(lines[0]!),`${id}: multi-line stem must open with its material: ${stem}`);
 }
+// Check the learner-facing wrappers, not intentional mistakes inside exercises.
+function checkPresentation(cp:string,family:string,stem:string,explanation:string){
+  const id=cp+" "+family;
+  if(["CP003","CP004","CP005","CP006","CP007","CP009","CP013","CP014"].includes(cp)){
+    assert(!/।[”’] (?:ਵਿੱਚ|ਦਾ |ਵਿਚ|ਦੇ |ਦੀ |ਨੂੰ |ਲਈ |ਤੋਂ |ਅਤੇ |ਤੇ |ਨਾਲ |ਹੈ।)/u.test(stem),id+" inline instruction: "+stem);
+  }
+  if(cp==="CP013")assert(!/। [^।]{2,19}ਵਾਕ।/u.test(explanation),id+" detached label");
+  if(cp==="CP014")assert(!/ {2,}/u.test(stem+explanation),id+" extra spaces");
+  if(cp==="CP015"&&family==="F19")assert(!stem.includes("ਇੱਕ ਜੋੜਾ ਜੁੱਤੀਆਂ"));
+  if(cp==="CP016"&&family==="F22")assert(!explanation.includes("  ")&&!explanation.includes("।।"));
+  if(cp==="CP022")assert(!stem.includes("ਹੇਠਲਾ ਪ੍ਰਸੰਗ ਪੜ੍ਹੋ। "));
+  if(cp==="CP023"&&family==="F11")assert(!stem.includes("। ("));
+  if(cp==="CP024")assert(!stem.startsWith("ਕਥਨ ਦਾ ਦਿਨ"));
+  if(cp==="CP025"&&family==="F11")assert(/^ਕਥਨ — ਜਦੋਂ .+, ਤਾਂ /u.test(stem));
+}
 for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
  const cp="CP"+String(cpIdx+1).padStart(3,"0");
  const families=[...cpFamilies[cpIdx]!,...addedFamilies(cp),
@@ -88,7 +103,11 @@ for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
  for(const family of families) {
    report.checkedFamilies++;
    for(const difficulty of family.targetDifficulties) {
-     for(let seed=1;seed<=250;seed++) checkStemLayout(`${cp} ${family.familyId} seed ${seed}`,family.generate(seed,difficulty).stem);
+     for(let seed=1;seed<=250;seed++){
+       const sample=family.generate(seed,difficulty);
+       checkStemLayout(`${cp} ${family.familyId} seed ${seed}`,sample.stem);
+       checkPresentation(cp,family.familyId,sample.stem,sample.explanation);
+     }
      for(const seed of [1,2,3,7,17,43,101,257]){
        const q=family.generate(seed,difficulty);
        report.checkedGeneratedQuestions++;
@@ -106,7 +125,7 @@ for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
    }
  }
 }
-assert.equal(report.checkedFamilies,502,"All 502 PUN-001 families must be scanned");
+assert.equal(report.checkedFamilies,515,"All 515 PUN-001 families must be scanned");
 for(const a of CP001_WORD_AUTHORITIES) {
  report.checkedCp001Words++;
  if(a.kind!=="LAGA" || a.targetNamePa!=="ਮੁਕਤਾ")

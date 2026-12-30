@@ -165,7 +165,7 @@ export const cp023=names.map((name,k)=>({name,difficulty:levels[k]!,subtype:"MUL
   }
   if(k===7)return item(two(line(left),line(u.right))+q(word)+" ਅਤੇ "+q(u.word)+" ਦੇ ਪ੍ਰਸੰਗ ਅਨੁਸਾਰ ਸਹੀ ਅਰਥ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।",four(a,u.b,b,u.a),line(left)+" ਵਿੱਚ "+q(word)+" ਤੋਂ ਭਾਵ "+q(a)+" ਹੈ। "+line(u.right)+" ਵਿੱਚ "+q(u.word)+" ਦਾ ਅਰਥ "+q(u.b)+" ਹੈ।",[i,j]);
   if(k===9)return item(line(x)+"\nਉਹ ਸ਼ਬਦ ਚੁਣੋ ਜਿਸ ਦਾ ਇੱਕ ਹੋਰ "+(word==="ਅਰਥ"?"ਭਾਵ":"ਅਰਥ")+" "+q(b)+" ਵੀ ਹੈ।",words);
-  if(k===10)return item(two(line(y+" ("+b+")"),line(u.left))+"ਪਹਿਲੀ ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸ਼ਬਦ ਅਤੇ ਦੂਜੇ ਪ੍ਰਸੰਗ ਵਿੱਚ "+q(u.word)+" ਦਾ ਅਰਥ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।",four(word,u.a,others[0]!.word,u.b),line(right)+" ਵਿੱਚ "+q(word)+" ਦਾ ਭਾਵ "+q(b)+" ਹੈ। "+line(u.left)+" ਵਿੱਚ "+q(u.word)+" ਦਾ ਭਾਵ "+q(u.a)+" ਹੈ।",[i,j]);
+  if(k===10)return item(two(line(y)+" (ਸੰਕੇਤ — "+b+")",line(u.left))+"ਪਹਿਲੀ ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸ਼ਬਦ ਅਤੇ ਦੂਜੇ ਪ੍ਰਸੰਗ ਵਿੱਚ "+q(u.word)+" ਦਾ ਅਰਥ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।",four(word,u.a,others[0]!.word,u.b),"ਪਹਿਲੇ ਵਾਕ ਵਿੱਚ "+q(word)+" ਦਾ ਭਾਵ "+q(b)+" ਹੈ।\nਦੂਜੇ ਵਾਕ ਵਿੱਚ "+q(u.word)+" ਦਾ ਭਾਵ "+q(u.a)+" ਹੈ।",[i,j]);
   if(k===11){
     const group=[v,u,get(i+61)];
     const mask=createRng("number"+i).shuffle([0,1,2]).slice(0,pos);

@@ -261,9 +261,9 @@ export function generateCP014F11(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F11",subtype:"CONTROLLED_ENGLISH_TO_PUNJABI_SENTENCE",
   stem:pickVariant([
-   `ਅੰਗਰੇਜ਼ੀ ਵਾਕ “${a.english}” ਦਾ ਭਾਵ ਸਹੀ ਰੱਖਣ ਵਾਲਾ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਚੁਣੋ।`,
-   `ਅੰਗਰੇਜ਼ੀ ਵਾਕ “${a.english}” ਦਾ ਸਹੀ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਕਿਹੜਾ ਹੈ?`,
-   `ਮੂਲ ਅਰਥ ਬਦਲੇ ਬਿਨਾਂ ਵਾਕ “${a.english}” ਦਾ ਸਹੀ ਪੰਜਾਬੀ ਰੂਪ ਚੁਣੋ।`
+   `“${a.english}”\nਇਸ ਵਾਕ ਦਾ ਭਾਵ ਸਹੀ ਰੱਖਣ ਵਾਲਾ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਚੁਣੋ।`,
+   `“${a.english}”\nਇਸ ਵਾਕ ਦਾ ਸਹੀ ਪੰਜਾਬੀ ਅਨੁਵਾਦ ਕਿਹੜਾ ਹੈ?`,
+   `“${a.english}”\nਮੂਲ ਅਰਥ ਬਦਲੇ ਬਿਨਾਂ ਇਸ ਵਾਕ ਦਾ ਸਹੀ ਪੰਜਾਬੀ ਰੂਪ ਚੁਣੋ।`
   ],i),
   correctAnswer:a.punjabi,distractors:a.wrongPunjabi,explanation:a.explanationPa,authorityIds:[a.id]
  });
@@ -320,9 +320,9 @@ export function generateCP014F12(seed:number,difficulty:PunjabiDifficulty){
  return assemble({
   seed,difficulty,familyId:"F12",subtype:"CONTROLLED_PUNJABI_TO_ENGLISH_SENTENCE",
   stem:pickVariant([
-   `ਪੰਜਾਬੀ ਵਾਕ “${a.punjabi}” ਦਾ ਭਾਵ ਸਹੀ ਰੱਖਣ ਵਾਲਾ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਚੁਣੋ।`,
-   `ਪੰਜਾਬੀ ਵਾਕ “${a.punjabi}” ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਕਿਹੜਾ ਹੈ?`,
-   `ਪੰਜਾਬੀ ਵਾਕ “${a.punjabi}” ਨਾਲ ਅਰਥ ਪੱਖੋਂ ਮੇਲ ਖਾਂਦਾ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਚੁਣੋ।`
+   `“${a.punjabi}”\nਇਸ ਵਾਕ ਦਾ ਭਾਵ ਸਹੀ ਰੱਖਣ ਵਾਲਾ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਚੁਣੋ।`,
+   `“${a.punjabi}”\nਇਸ ਵਾਕ ਦਾ ਸਹੀ ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਕਿਹੜਾ ਹੈ?`,
+   `“${a.punjabi}”\nਇਸ ਵਾਕ ਨਾਲ ਅਰਥ ਪੱਖੋਂ ਮੇਲ ਖਾਂਦਾ ਅੰਗਰੇਜ਼ੀ ਵਾਕ ਚੁਣੋ।`
   ],i),
   correctAnswer:a.english,distractors:reverseChoices(a),explanation:a.explanationPa,authorityIds:[a.id]
  });

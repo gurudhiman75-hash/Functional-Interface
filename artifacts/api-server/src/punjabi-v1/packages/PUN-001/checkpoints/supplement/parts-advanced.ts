@@ -73,10 +73,10 @@ export const advancedParts=modes.map(([subtype,name,difficulty])=>{
    }
    if(subtype==="CLAUSES"){
      const sub=first+" "+x+" "+v+" ਰਹੀ ਸੀ",main=second+" "+y+" "+w+" ਰਹੀ ਸੀ";
-     const text=flags&4?main+" ਜਦੋਂ "+sub+"।":"ਜਦੋਂ "+sub+" ਤਾਂ "+main+"।";
+     const text="ਜਦੋਂ "+sub+", ਤਾਂ "+main+"।";
      const target=!!(flags&8);
      const answer=target?main:sub;
-     return item(text,(target?"ਮੁੱਖ":"ਸਮਾਂ ਦੱਸਣ ਵਾਲੇ ਅਧੀਨ")+" ਉਪਵਾਕ ਵਿੱਚੋਂ ‘ਜਦੋਂ’ ਤੇ ‘ਤਾਂ’ ਨੂੰ ਛੱਡ ਕੇ ਉਦੇਸ਼ ਤੇ ਵਿਧੇਯ ਚੁਣੋ।",
+     return item(text,(target?"ਮੁੱਖ":"ਸਮਾਂ ਦੱਸਣ ਵਾਲੇ ਅਧੀਨ")+" ਉਪਵਾਕ ਦਾ ਉਦੇਸ਼ ਤੇ ਵਿਧੇਯ ਚੁਣੋ।",
        [pair(target?second:first,answer.slice(answer.indexOf(" ")+1)),pair(target?first:second,(target?sub:main).split(" ").slice(1).join(" ")),pair(first,y+" "+w+" ਰਹੀ ਸੀ"),pair(second,x+" "+v+" ਰਹੀ ਸੀ")],
        "‘ਜਦੋਂ’ ਨਾਲ ਸ਼ੁਰੂ ਹੋਇਆ ਭਾਗ ਸਮਾਂ ਦੱਸਦਾ ਹੈ। ਮੁੱਖ ਗੱਲ ‘"+main+"’ ਹੈ। ਪੁੱਛੇ ਗਏ ਉਪਵਾਕ ਦਾ ਉਦੇਸ਼ ‘"+(target?second:first)+"’ ਹੈ ਤੇ ਵਿਧੇਯ ‘"+answer.slice(answer.indexOf(" ")+1)+"’ ਹੈ।");
    }

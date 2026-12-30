@@ -15,27 +15,27 @@ function assemble(input:{seed:number;difficulty:PunjabiDifficulty;familyId:strin
  const semanticParts=[input.familyId,input.subtype,input.difficulty,norm(input.identityStem ?? input.stem),correct,identityChoices.sort().join("|"),[...input.authorityIds].sort().join(",")];const fingerprint=`CP006-${semanticHash(semanticParts)}${semanticHash(["SECONDARY",...semanticParts].reverse())}`;return{id:`PUN-001-CP006-${input.familyId}-${fingerprint}`,stem:norm(input.stem),options,correctIndex:options.indexOf(correct),explanation:norm(input.explanation),difficulty:input.difficulty,metadata:{engine:"punjabi-v1",packageId:"PUN-001",cpId:"PUN-001-CP006",familyId:input.familyId,subtype:input.subtype,difficulty:input.difficulty,language:"pa-Guru",seed:input.seed,authorityIds:input.authorityIds,generatorRevision:"2.1.0-verb-review",fingerprint,lifecycle:"REVIEW_ONLY"}};
 }
 
-export function generateCP006F01(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Easy"],"F01");const i=ord(seed,CP006_VERB_AUTHORITIES.length),a=CP006_VERB_AUTHORITIES[i]!;return assemble({seed,difficulty,familyId:"F01",subtype:"VERB_PHRASE_IDENTIFICATION",identityStem:pickVariant([`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਕਿਰਿਆ ਕਿਹੜੀ ਹੈ?`,`ਵਾਕ “${a.sentence}” ਵਿੱਚੋਂ ਕਿਰਿਆ-ਭਾਗ ਪਛਾਣੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਕੰਮ ਜਾਂ ਹਾਲਤ ਦੱਸਣ ਵਾਲਾ ਕਿਰਿਆ-ਰੂਪ ਚੁਣੋ।`],i),
+export function generateCP006F01(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Easy"],"F01");const i=ord(seed,CP006_VERB_AUTHORITIES.length),a=CP006_VERB_AUTHORITIES[i]!;return assemble({seed,difficulty,familyId:"F01",subtype:"VERB_PHRASE_IDENTIFICATION",identityStem:pickVariant([`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਕਿਰਿਆ ਕਿਹੜੀ ਹੈ?`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚੋਂ ਕਿਰਿਆ-ਭਾਗ ਪਛਾਣੋ।`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਕੰਮ ਜਾਂ ਹਾਲਤ ਦੱਸਣ ਵਾਲਾ ਕਿਰਿਆ-ਰੂਪ ਚੁਣੋ।`],i),
  stem:`“${a.sentence}”\nਪੂਰਾ ਕਿਰਿਆ-ਭਾਗ ਚੁਣੋ।`,correctAnswer:a.verbPhrase,distractors:a.sentenceDistractors,explanation:a.id==="VERB-R001"
  ? "‘ਉਹ ਕੀ ਕਰਨਗੇ?’ ਦਾ ਉੱਤਰ ‘ਬੋਲਣਗੇ’ ਹੈ। ‘ਉੱਚੀ-ਉੱਚੀ’ ਬੋਲਣ ਦਾ ਢੰਗ ਦੱਸਦਾ ਹੈ।"
  : a.auxiliaryVerb ? `‘${a.mainVerb}’ ਨਾਲ ਸਹਾਇਕ ਕਿਰਿਆ ‘${a.auxiliaryVerb}’ ਵੀ ਜੋੜਨੀ ਹੈ। ਪੂਰਾ ਕਿਰਿਆ-ਭਾਗ ‘${a.verbPhrase}’ ਹੈ।`
  : a.directObject ? `‘${a.directObject}’ ਕਰਮ ਹੈ। ਉਸ ਨਾਲ ਸੰਬੰਧਿਤ ਕੰਮ ‘${a.verbPhrase}’ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ।` : tenseNote(a),authorityIds:[a.id]});}
 
-export function generateCP006F02(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Easy"],"F02");const i=ord(seed,CP006_VERB_AUTHORITIES.length),a=CP006_VERB_AUTHORITIES[i]!;return assemble({seed,difficulty,familyId:"F02",subtype:"TRANSITIVITY_CLASSIFICATION",identityStem:pickVariant([`ਵਾਕ “${a.sentence}” ਵਿੱਚ ‘${a.verbPhrase}’ ਕਿਸ ਕਿਸਮ ਦੀ ਕਿਰਿਆ ਹੈ?`,`ਵਾਕ “${a.sentence}” ਦੀ ਕਿਰਿਆ ਦਾ ਭੇਦ ਚੁਣੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ‘${a.verbPhrase}’ ਨੂੰ ਸਕਰਮਕ ਜਾਂ ਅਕਰਮਕ ਹੋਣ ਦੇ ਆਧਾਰ ’ਤੇ ਪਛਾਣੋ।`],i),
+export function generateCP006F02(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Easy"],"F02");const i=ord(seed,CP006_VERB_AUTHORITIES.length),a=CP006_VERB_AUTHORITIES[i]!;return assemble({seed,difficulty,familyId:"F02",subtype:"TRANSITIVITY_CLASSIFICATION",identityStem:pickVariant([`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ‘${a.verbPhrase}’ ਕਿਸ ਕਿਸਮ ਦੀ ਕਿਰਿਆ ਹੈ?`,`“${a.sentence}”\nਇਸ ਵਾਕ ਦੀ ਕਿਰਿਆ ਦਾ ਭੇਦ ਚੁਣੋ।`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ‘${a.verbPhrase}’ ਨੂੰ ਸਕਰਮਕ ਜਾਂ ਅਕਰਮਕ ਹੋਣ ਦੇ ਆਧਾਰ ’ਤੇ ਪਛਾਣੋ।`],i),
  stem:`“${a.sentence}”\nਕਰਮ ਦੀ ਲੋੜ ਦੇ ਆਧਾਰ ’ਤੇ ‘${a.verbPhrase}’ ਦਾ ਭੇਦ ਚੁਣੋ।`,correctAnswer:CP006_VERB_TYPE_LABELS[a.verbType],distractors:[a.verbType==="SAKARMAK"?"ਅਕਰਮਕ ਕਿਰਿਆ":"ਸਕਰਮਕ ਕਿਰਿਆ","ਸਹਾਇਕ ਕਿਰਿਆ","ਸੰਯੁਕਤ ਕਿਰਿਆ"],explanation:a.explanationPa,authorityIds:[a.id]});}
 
 function tenseNote(a:(typeof CP006_VERB_AUTHORITIES)[number]) {
  const clue=a.tense==="BHAVIKHAT"?"ਕੰਮ ਆਉਣ ਵਾਲੇ ਸਮੇਂ ਵਿੱਚ ਹੋਵੇਗਾ":a.tense==="BHOOT"?"ਗੱਲ ਬੀਤੇ ਸਮੇਂ ਦੀ ਹੈ":"ਗੱਲ ਵਰਤਮਾਨ ਸਮੇਂ ਦੀ ਹੈ";
  return `‘${a.verbPhrase}’ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ${clue}। ਇਸ ਲਈ ਵਾਕ ${CP006_TENSE_LABELS[a.tense]} ਵਿੱਚ ਹੈ।`;
 }
-export function generateCP006F03(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Easy"],"F03");const i=ord(seed,CP006_VERB_AUTHORITIES.length),a=CP006_VERB_AUTHORITIES[i]!;return assemble({seed,difficulty,familyId:"F03",subtype:"TENSE_IDENTIFICATION",stem:pickVariant([`ਵਾਕ “${a.sentence}” ਦਾ ਕਾਲ ਪਛਾਣੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ‘${a.verbPhrase}’ ਕਿਹੜਾ ਕਾਲ ਦਰਸਾਉਂਦਾ ਹੈ?`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਕਿਰਿਆ ਦਾ ਕਾਲ ਦੱਸੋ।`],i),correctAnswer:CP006_TENSE_LABELS[a.tense],distractors:["ਵਰਤਮਾਨ ਕਾਲ","ਭੂਤਕਾਲ","ਭਵਿੱਖਤ ਕਾਲ","ਕਾਲ ਸਪਸ਼ਟ ਨਹੀਂ"],explanation:tenseNote(a),authorityIds:[a.id]});}
+export function generateCP006F03(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Easy"],"F03");const i=ord(seed,CP006_VERB_AUTHORITIES.length),a=CP006_VERB_AUTHORITIES[i]!;return assemble({seed,difficulty,familyId:"F03",subtype:"TENSE_IDENTIFICATION",stem:pickVariant([`“${a.sentence}”\nਇਸ ਵਾਕ ਦਾ ਕਾਲ ਪਛਾਣੋ।`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ‘${a.verbPhrase}’ ਕਿਹੜਾ ਕਾਲ ਦਰਸਾਉਂਦਾ ਹੈ?`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਕਿਰਿਆ ਦਾ ਕਾਲ ਦੱਸੋ।`],i),correctAnswer:CP006_TENSE_LABELS[a.tense],distractors:["ਵਰਤਮਾਨ ਕਾਲ","ਭੂਤਕਾਲ","ਭਵਿੱਖਤ ਕਾਲ","ਕਾਲ ਸਪਸ਼ਟ ਨਹੀਂ"],explanation:tenseNote(a),authorityIds:[a.id]});}
 
 const AUX=CP006_VERB_AUTHORITIES.filter(x=>x.auxiliaryVerb);
-export function generateCP006F04(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Medium"],"F04");const i=ord(seed,AUX.length),a=AUX[i]!;return assemble({seed,difficulty,familyId:"F04",subtype:"AUXILIARY_IDENTIFICATION",identityStem:pickVariant([`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਸਹਾਇਕ ਕਿਰਿਆ ਕਿਹੜੀ ਹੈ?`,`ਵਾਕ “${a.sentence}” ਦੇ ਕਿਰਿਆ-ਰੂਪ ‘${a.verbPhrase}’ ਵਿੱਚ ਸਹਾਇਕ ਕਿਰਿਆ ਪਛਾਣੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਮੁੱਖ ਕਿਰਿਆ ਨਾਲ ਆਇਆ ਸਹਾਇਕ ਰੂਪ ਚੁਣੋ।`],i),
+export function generateCP006F04(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Medium"],"F04");const i=ord(seed,AUX.length),a=AUX[i]!;return assemble({seed,difficulty,familyId:"F04",subtype:"AUXILIARY_IDENTIFICATION",identityStem:pickVariant([`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਸਹਾਇਕ ਕਿਰਿਆ ਕਿਹੜੀ ਹੈ?`,`“${a.sentence}”\nਇਸ ਵਾਕ ਦੇ ਕਿਰਿਆ-ਰੂਪ ‘${a.verbPhrase}’ ਵਿੱਚ ਸਹਾਇਕ ਕਿਰਿਆ ਪਛਾਣੋ।`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਮੁੱਖ ਕਿਰਿਆ ਨਾਲ ਆਇਆ ਸਹਾਇਕ ਰੂਪ ਚੁਣੋ।`],i),
  stem:`“${a.sentence}”\n‘${a.verbPhrase}’ ਵਿੱਚ ਕਾਲ ਦੱਸਣ ਵਾਲੀ ਸਹਾਇਕ ਕਿਰਿਆ ਚੁਣੋ।`,correctAnswer:a.auxiliaryVerb!,distractors:[a.mainVerb,...a.sentenceDistractors],explanation:`‘${a.verbPhrase}’ ਦੇ ਅੰਤ ਵਿੱਚ ‘${a.auxiliaryVerb}’ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਗੱਲ ${a.tense==="BHOOT"?"ਬੀਤੇ":"ਮੌਜੂਦਾ"} ਸਮੇਂ ਦੀ ਹੈ। ‘${a.mainVerb}’ ਤੋਂ ਕੰਮ ਜਾਂ ਹਾਲਤ ਦਾ ਪਤਾ ਲੱਗਦਾ ਹੈ।`,authorityIds:[a.id]});}
 
 const OBJECTS=CP006_VERB_AUTHORITIES.filter(x=>x.directObject&&x.objectDistractors);
-export function generateCP006F05(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Medium"],"F05");const i=ord(seed,OBJECTS.length),a=OBJECTS[i]!;return assemble({seed,difficulty,familyId:"F05",subtype:"DIRECT_OBJECT_IDENTIFICATION",identityStem:pickVariant([`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਕਿਰਿਆ ਦਾ ਕਰਮ ਕਿਹੜਾ ਹੈ?`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਕਿਰਿਆ ‘${a.verbPhrase}’ ਦਾ ਕਰਮ ਪਛਾਣੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਕਿਰਿਆ ਦਾ ਅਸਰ ਕਿਸ ਸ਼ਬਦ ਉੱਤੇ ਪੈਂਦਾ ਹੈ?`],i),
+export function generateCP006F05(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Medium"],"F05");const i=ord(seed,OBJECTS.length),a=OBJECTS[i]!;return assemble({seed,difficulty,familyId:"F05",subtype:"DIRECT_OBJECT_IDENTIFICATION",identityStem:pickVariant([`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਕਿਰਿਆ ਦਾ ਕਰਮ ਕਿਹੜਾ ਹੈ?`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਕਿਰਿਆ ‘${a.verbPhrase}’ ਦਾ ਕਰਮ ਪਛਾਣੋ।`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਕਿਰਿਆ ਦਾ ਅਸਰ ਕਿਸ ਸ਼ਬਦ ਉੱਤੇ ਪੈਂਦਾ ਹੈ?`],i),
  stem:`“${a.sentence}”\n‘${a.verbPhrase}’ ਦੇ ਕਰਮ ਦਾ ਮੁੱਖ ਨਾਂਵ ਚੁਣੋ।`,correctAnswer:a.directObject!,distractors:a.objectDistractors!,explanation:`‘${a.verbPhrase}’ ਨਾਲ ‘ਕੀ?’ ਜਾਂ ‘ਕਿਸ ਨੂੰ?’ ਪੁੱਛਣ ਉੱਤੇ ਜਵਾਬ ਵਿੱਚ ਮੁੱਖ ਨਾਂਵ ‘${a.directObject}’ ਆਉਂਦਾ ਹੈ। ਇਹ ਉਸ ਜੀਅ ਜਾਂ ਚੀਜ਼ ਦਾ ਨਾਂ ਹੈ ਜਿਸ ਉੱਤੇ ਕੰਮ ਦਾ ਅਸਰ ਪੈਂਦਾ ਹੈ।`,authorityIds:[a.id]});}
 
 type K="present"|"past"|"future";const N:Record<K,string>={present:"ਵਰਤਮਾਨ ਕਾਲ",past:"ਭੂਤਕਾਲ",future:"ਭਵਿੱਖਤ ਕਾਲ"};const DIR:readonly [K,K][]=[["present","past"],["present","future"],["past","present"],["past","future"],["future","present"],["future","past"]];
@@ -43,16 +43,16 @@ function shiftPrompt(sentence:string,target:string,ongoing=false) {
  const clue=ongoing?"ਕੰਮ ਜਾਰੀ ਹੋਣ ਦਾ ਭਾਵ ਰੱਖਦਿਆਂ ":target==="ਭਵਿੱਖਤ ਕਾਲ"?"ਸਧਾਰਨ ":"ਆਦਤ ਜਾਂ ਨਿਯਮਿਤ ਕੰਮ ਦੱਸਣ ਲਈ ";
  return `“${sentence}”\n${clue}${target} ਵਾਲਾ ਰੂਪ ਚੁਣੋ।`;
 }
-export function generateCP006F06(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Medium"],"F06");const r=ord(seed,CP006_TENSE_TRIPLETS.length*DIR.length),t=CP006_TENSE_TRIPLETS[Math.floor(r/DIR.length)]!,[from,to]=DIR[r%DIR.length]!;return assemble({seed,difficulty,familyId:"F06",subtype:"TENSE_TRANSFORMATION",identityStem:pickVariant([`ਵਾਕ “${t[from]}” ਨੂੰ ${N[to]} ਵਿੱਚ ਬਦਲੋ।`,`ਅਰਥ ਕਾਇਮ ਰੱਖਦਿਆਂ ਵਾਕ “${t[from]}” ਦਾ ${N[to]} ਵਾਲਾ ਰੂਪ ਚੁਣੋ।`,`${N[from]} ਦੇ ਵਾਕ “${t[from]}” ਦਾ ${N[to]} ਰੂਪ ਕਿਹੜਾ ਹੈ?`],r),
+export function generateCP006F06(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Medium"],"F06");const r=ord(seed,CP006_TENSE_TRIPLETS.length*DIR.length),t=CP006_TENSE_TRIPLETS[Math.floor(r/DIR.length)]!,[from,to]=DIR[r%DIR.length]!;return assemble({seed,difficulty,familyId:"F06",subtype:"TENSE_TRANSFORMATION",identityStem:pickVariant([`“${t[from]}”\nਇਸ ਵਾਕ ਨੂੰ ${N[to]} ਵਿੱਚ ਬਦਲੋ।`,`“${t[from]}”\nਅਰਥ ਕਾਇਮ ਰੱਖਦਿਆਂ ਇਸ ਵਾਕ ਦਾ ${N[to]} ਵਾਲਾ ਰੂਪ ਚੁਣੋ।`,`“${t[from]}”\n${N[from]} ਦੇ ਇਸ ਵਾਕ ਦਾ ${N[to]} ਰੂਪ ਕਿਹੜਾ ਹੈ?`],r),
  stem:shiftPrompt(t[from],N[to]),correctAnswer:t[to],distractors:[t.present,t.past,t.future,t.pastNearMiss,t.futureNearMiss],explanation:to==="present"
  ? `‘${t.present}’ ਆਦਤ ਦੱਸਦਾ ਹੈ। ‘${t.pastNearMiss}’ ਇਸ ਵੇਲੇ ਚੱਲਦਾ ਕੰਮ ਦੱਸਦਾ ਹੈ।`
  : `‘${t[to]}’ ${N[to]} ਦਾ ਰੂਪ ਹੈ। ${t.explanationPa}`,authorityIds:[t.id]});}
 
 const TT=["ਸਕਰਮਕ ਕਿਰਿਆ — ਵਰਤਮਾਨ ਕਾਲ","ਸਕਰਮਕ ਕਿਰਿਆ — ਭੂਤਕਾਲ","ਸਕਰਮਕ ਕਿਰਿਆ — ਭਵਿੱਖਤ ਕਾਲ","ਅਕਰਮਕ ਕਿਰਿਆ — ਵਰਤਮਾਨ ਕਾਲ","ਅਕਰਮਕ ਕਿਰਿਆ — ਭੂਤਕਾਲ","ਅਕਰਮਕ ਕਿਰਿਆ — ਭਵਿੱਖਤ ਕਾਲ"] as const;
-export function generateCP006F07(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Hard"],"F07");const i=ord(seed,CP006_VERB_AUTHORITIES.length),a=CP006_VERB_AUTHORITIES[i]!,correct=`${CP006_VERB_TYPE_LABELS[a.verbType]} — ${CP006_TENSE_LABELS[a.tense]}`;return assemble({seed,difficulty,familyId:"F07",subtype:"TYPE_TENSE_DUAL_DIAGNOSIS",stem:pickVariant([`ਵਾਕ “${a.sentence}” ਦੀ ਕਿਰਿਆ ਦਾ ਭੇਦ ਅਤੇ ਕਾਲ ਦੋਵੇਂ ਸਹੀ ਦੱਸਣ ਵਾਲਾ ਵਿਕਲਪ ਚੁਣੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ‘${a.verbPhrase}’ ਲਈ ਕਿਰਿਆ-ਭੇਦ ਅਤੇ ਕਾਲ ਦਾ ਸਹੀ ਜੋੜਾ ਕਿਹੜਾ ਹੈ?`,`ਵਾਕ “${a.sentence}” ਦੀ ਕਿਰਿਆ ਨੂੰ ਭੇਦ ਅਤੇ ਕਾਲ ਦੋਵਾਂ ਦੇ ਆਧਾਰ ’ਤੇ ਪਛਾਣੋ।`],i),correctAnswer:correct,distractors:TT,explanation:`${a.explanationPa} ${tenseNote(a)}`,authorityIds:[a.id]});}
+export function generateCP006F07(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Hard"],"F07");const i=ord(seed,CP006_VERB_AUTHORITIES.length),a=CP006_VERB_AUTHORITIES[i]!,correct=`${CP006_VERB_TYPE_LABELS[a.verbType]} — ${CP006_TENSE_LABELS[a.tense]}`;return assemble({seed,difficulty,familyId:"F07",subtype:"TYPE_TENSE_DUAL_DIAGNOSIS",stem:pickVariant([`“${a.sentence}”\nਇਸ ਵਾਕ ਦੀ ਕਿਰਿਆ ਦਾ ਭੇਦ ਅਤੇ ਕਾਲ ਦੋਵੇਂ ਸਹੀ ਦੱਸਣ ਵਾਲਾ ਵਿਕਲਪ ਚੁਣੋ।`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ‘${a.verbPhrase}’ ਲਈ ਕਿਰਿਆ-ਭੇਦ ਅਤੇ ਕਾਲ ਦਾ ਸਹੀ ਜੋੜਾ ਕਿਹੜਾ ਹੈ?`,`“${a.sentence}”\nਇਸ ਵਾਕ ਦੀ ਕਿਰਿਆ ਨੂੰ ਭੇਦ ਅਤੇ ਕਾਲ ਦੋਵਾਂ ਦੇ ਆਧਾਰ ’ਤੇ ਪਛਾਣੋ।`],i),correctAnswer:correct,distractors:TT,explanation:`${a.explanationPa} ${tenseNote(a)}`,authorityIds:[a.id]});}
 
-function trueClaim(t:(typeof CP006_TENSE_TRIPLETS)[number],s:K,to:K){return `‘${t[s]}’ ਦਾ ${N[to]} ਰੂਪ ‘${t[to]}’ ਹੈ।`;}
-function falseClaim(t:(typeof CP006_TENSE_TRIPLETS)[number],s:K,to:K){const wrong=(['present','past','future'] as K[]).find(x=>x!==to&&x!==s)!;return `‘${t[s]}’ ਦਾ ${N[to]} ਰੂਪ ‘${t[wrong]}’ ਹੈ।`;}
+function trueClaim(t:(typeof CP006_TENSE_TRIPLETS)[number],s:K,to:K){return `“${t[s]}” — ${N[to]} ਦਾ ਰੂਪ: “${t[to]}”`;}
+function falseClaim(t:(typeof CP006_TENSE_TRIPLETS)[number],s:K,to:K){const wrong=(['present','past','future'] as K[]).find(x=>x!==to&&x!==s)!;return `“${t[s]}” — ${N[to]} ਦਾ ਰੂਪ: “${t[wrong]}”`;}
 // Retain the original 132 ordered pairs in their persisted order. For each
 // additional context use two partners, one with matching and one with different
 // agreement. Avoid multiplying every new sentence by the entire catalogue.
@@ -75,7 +75,7 @@ export function generateCP006F08(seed:number,difficulty:PunjabiDifficulty){
  const a=CP006_TENSE_TRIPLETS[ai]!, b=CP006_TENSE_TRIPLETS[bi]!;
  const s1=mode===0||mode===1?trueClaim(a,"present","past"):falseClaim(a,"present","past"),s2=mode===0||mode===2?trueClaim(b,"past","future"):falseClaim(b,"past","future"),correct=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"][mode]!;return assemble({seed,difficulty,familyId:"F08",subtype:"TENSE_SHIFT_STATEMENT_ANALYSIS",stem:pickVariant([`ਕਥਨ 1: ${s1}\nਕਥਨ 2: ${s2}\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`,`ਕਥਨ 1: ${s1}\nਕਥਨ 2: ${s2}\nਦੋਵਾਂ ਕਥਨਾਂ ਦੀ ਜਾਂਚ ਕਰ ਕੇ ਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।`],p),correctAnswer:correct,distractors:["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"],explanation:`ਪਹਿਲਾ ਕਥਨ ${mode===0||mode===1?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ਭੂਤਕਾਲ ਵਿੱਚ ‘${a.past}’ ਬਣਦਾ ਹੈ। ਦੂਜਾ ਕਥਨ ${mode===0||mode===2?"ਸਹੀ":"ਗ਼ਲਤ"} ਹੈ। ਭਵਿੱਖਤ ਕਾਲ ਵਿੱਚ ‘${b.future}’ ਬਣਦਾ ਹੈ।`,authorityIds:[a.id,b.id]});}
 
-export function generateCP006F09(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Medium"],"F09");const i=ord(seed,CP006_ASPECT_AUTHORITIES.length),a=CP006_ASPECT_AUTHORITIES[i]!;return assemble({seed,difficulty,familyId:"F09",subtype:"ASPECT_IDENTIFICATION",stem:pickVariant([`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਕਿਰਿਆ ਦਾ ਪੱਖ ਪਛਾਣੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ‘${a.verbPhrase}’ ਕਿਹੜਾ ਕਿਰਿਆ-ਪੱਖ ਦਰਸਾਉਂਦਾ ਹੈ?`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਕਿਰਿਆ ਦੀ ਅਵਸਥਾ ਅਨੁਸਾਰ ਸਹੀ ਪੱਖ ਚੁਣੋ।`],i),correctAnswer:a.aspectPa,distractors:CP006_ASPECT_LABELS,explanation:a.explanationPa,authorityIds:[a.id]});}
+export function generateCP006F09(seed:number,difficulty:PunjabiDifficulty){requireDiff(difficulty,["Medium"],"F09");const i=ord(seed,CP006_ASPECT_AUTHORITIES.length),a=CP006_ASPECT_AUTHORITIES[i]!;return assemble({seed,difficulty,familyId:"F09",subtype:"ASPECT_IDENTIFICATION",stem:pickVariant([`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਕਿਰਿਆ ਦਾ ਪੱਖ ਪਛਾਣੋ।`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ‘${a.verbPhrase}’ ਕਿਹੜਾ ਕਿਰਿਆ-ਪੱਖ ਦਰਸਾਉਂਦਾ ਹੈ?`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਕਿਰਿਆ ਦੀ ਅਵਸਥਾ ਅਨੁਸਾਰ ਸਹੀ ਪੱਖ ਚੁਣੋ।`],i),correctAnswer:a.aspectPa,distractors:CP006_ASPECT_LABELS,explanation:a.explanationPa,authorityIds:[a.id]});}
 
 
 function sentencePieces(sentence:string,forbidden:readonly string[]){
@@ -90,9 +90,9 @@ function sentencePieces(sentence:string,forbidden:readonly string[]){
 export function generateCP006F10(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F10");const i=ord(seed,CP006_TENSE_SHIFTS.length),a=CP006_TENSE_SHIFTS[i]!;
  return assemble({seed,difficulty,familyId:"F10",subtype:"AUDITED_TENSE_SHIFT",identityStem:pickVariant([
-  `ਵਾਕ “${a.baseSentence}” ਦਾ ${a.targetTense} ਰੂਪ ਚੁਣੋ।`,
-  `ਮੂਲ ਅਰਥ ਕਾਇਮ ਰੱਖਦੇ ਹੋਏ ਵਾਕ “${a.baseSentence}” ਨੂੰ ${a.targetTense} ਵਿੱਚ ਬਦਲੋ।`,
-  `ਵਾਕ “${a.baseSentence}” ਦਾ ${a.targetTense} ਵਿੱਚ ਸਹੀ ਬਦਲਿਆ ਰੂਪ ਕਿਹੜਾ ਹੈ?`
+  `“${a.baseSentence}”\nਇਸ ਵਾਕ ਦਾ ${a.targetTense} ਰੂਪ ਚੁਣੋ।`,
+  `“${a.baseSentence}”\nਮੂਲ ਅਰਥ ਕਾਇਮ ਰੱਖਦੇ ਹੋਏ ਇਸ ਵਾਕ ਨੂੰ ${a.targetTense} ਵਿੱਚ ਬਦਲੋ।`,
+  `“${a.baseSentence}”\nਇਸ ਵਾਕ ਦਾ ${a.targetTense} ਵਿੱਚ ਸਹੀ ਬਦਲਿਆ ਰੂਪ ਕਿਹੜਾ ਹੈ?`
  ],i),
  stem:shiftPrompt(a.baseSentence,a.targetTense,["SHIFT-R042","SHIFT-R043","SHIFT-R050"].includes(a.id)),correctAnswer:a.convertedSentence,distractors:a.distractors,explanation:a.explanationPa,authorityIds:[a.id]});
 }
@@ -120,9 +120,9 @@ export function generateCP006F12(seed:number,difficulty:PunjabiDifficulty){
  requireDiff(difficulty,["Medium"],"F12");const i=ord(seed,CP006_COMPOUND_VERBS.length),a=CP006_COMPOUND_VERBS[i]!;
  const ds=uniq([a.mainVerb,...sentencePieces(a.sentence,[a.compoundVerb,a.sanchalakVerb])]).filter(x=>x!==a.sanchalakVerb).slice(0,3);
  return assemble({seed,difficulty,familyId:"F12",subtype:"COMPOUND_VERB_OPERATOR",stem:pickVariant([
-  `ਵਾਕ “${a.sentence}” ਵਿੱਚ ‘${a.compoundVerb}’ ਦੀ ਸੰਚਾਲਕ ਕਿਰਿਆ ਕਿਹੜੀ ਹੈ?`,
-  `ਵਾਕ “${a.sentence}” ਦੀ ਸੰਯੁਕਤ ਕਿਰਿਆ ‘${a.compoundVerb}’ ਵਿੱਚ ਮੁੱਖ ਕਿਰਿਆ ਨਾਲ ਜੁੜਿਆ ਸੰਚਾਲਕ ਰੂਪ ਚੁਣੋ।`,
-  `ਵਾਕ “${a.sentence}” ਦੀ ਸੰਯੁਕਤ ਕਿਰਿਆ ‘${a.compoundVerb}’ ਵਿੱਚ ਸੰਚਾਲਕ ਕਿਰਿਆ ਪਛਾਣੋ।`
+  `“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ‘${a.compoundVerb}’ ਦੀ ਸੰਚਾਲਕ ਕਿਰਿਆ ਕਿਹੜੀ ਹੈ?`,
+  `“${a.sentence}”\nਇਸ ਵਾਕ ਦੀ ਸੰਯੁਕਤ ਕਿਰਿਆ ‘${a.compoundVerb}’ ਵਿੱਚ ਮੁੱਖ ਕਿਰਿਆ ਨਾਲ ਜੁੜਿਆ ਸੰਚਾਲਕ ਰੂਪ ਚੁਣੋ।`,
+  `“${a.sentence}”\nਇਸ ਵਾਕ ਦੀ ਸੰਯੁਕਤ ਕਿਰਿਆ ‘${a.compoundVerb}’ ਵਿੱਚ ਸੰਚਾਲਕ ਕਿਰਿਆ ਪਛਾਣੋ।`
  ],i),correctAnswer:a.sanchalakVerb,distractors:ds,explanation:a.explanationPa,authorityIds:[a.id]});
 }
 

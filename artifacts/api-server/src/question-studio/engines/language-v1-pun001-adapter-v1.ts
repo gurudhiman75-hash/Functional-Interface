@@ -1,4 +1,4 @@
-import { originBatch, compoundBatch, voiceBatch, meaningBatch, speechBatch, partsBatch } from "../pun-origin-selection";
+import { originBatch, compoundBatch, voiceBatch, meaningBatch, speechBatch, partsBatch, clauseBatch } from "../pun-origin-selection";
 import { CP020_AUTHORITY_COUNT, CP020_CAPACITY, CP020_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP020";
 import { cpTitles, supplements, capacities, addedCapacity, addedSources } from "../../punjabi-v1/packages/PUN-001/checkpoints/supplement";
 import { punKey } from "../pun-selection";
@@ -196,7 +196,7 @@ type Selection = Readonly<{
 
 function parseSelector(value: string): Selection | null {
   if (value === PUN_001_QUESTION_STUDIO_PACKAGE_ID_V1) return {};
-  const match = value.match(/^PUN-001-CP(00[1-9]|01[0-9]|02[0-5])(?:-(F\d{2}))?$/);
+  const match = value.match(/^PUN-001-CP(00[1-9]|01[0-9]|02[0-6])(?:-(F\d{2}))?$/);
   if (!match) return null;
   return {
     cpId: `PUN-001-CP${match[1]}`,
@@ -287,7 +287,7 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
   subject: "Punjabi",
   topic: "Punjabi Grammar",
   subtopic: "Complete Chapter",
-  label: "Punjabi · Grammar · PUN-001 · CP001–CP025",
+  label: "Punjabi · Grammar · PUN-001 · CP001–CP026",
   enabled: true,
   cpIds: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
   supportedLanguages: ["pa"],
@@ -314,7 +314,7 @@ export const PUN_001_PACKAGE_V1: QuestionStudioPackageDefinition = {
     approvedCombinedContentTip: "b1c416e0463dd16c4e388864ba75877e0c727934",
     finalGapClosureMergeCommit: "b1c416e0463dd16c4e388864ba75877e0c727934",
     finalClosureDate: "2026-09-24",
-    chapterFreezeStatus: "CP001_025_EDITORIAL_REVIEW_PENDING",
+    chapterFreezeStatus: "CP001_026_EDITORIAL_REVIEW_PENDING",
     cpTitles,
     pendingEditorialCheckpoints: [...PUN_001_QUESTION_STUDIO_CP_IDS_V1],
     atomicAuthorityCount: FIXED_AUTHORITIES + spelling.authorityCount + CP001_ADDED_WORDS + idioms.totalAtomicAuthorities + proverbs.totalAtomicAuthorities
@@ -398,6 +398,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
     const selectMeaning = meaningBatch(used);
     const selectSpeech = speechBatch(used);
     const selectParts = partsBatch(used);
+    const selectClause = clauseBatch(used);
     const familyCounts = new Map<string, number>();
     const batchKeys = new Set<string>();
     // One cursor per family. Walk finite ranks at most once per request.
@@ -557,8 +558,8 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           if(found)break;
         }
         if(!found)throw Object.assign(new Error("No unused CP002 questions remain for this selection."),{statusCode:409});
-      } else if (cp.cpId === "PUN-001-CP020" || cp.cpId === "PUN-001-CP021" || cp.cpId === "PUN-001-CP022" || cp.cpId === "PUN-001-CP023" || cp.cpId === "PUN-001-CP024" || cp.cpId === "PUN-001-CP025") {
-        const selectVocabulary = cp.cpId === "PUN-001-CP020" ? selectOrigin : cp.cpId === "PUN-001-CP021" ? selectCompound : cp.cpId === "PUN-001-CP022" ? selectVoice : cp.cpId === "PUN-001-CP023" ? selectMeaning : cp.cpId === "PUN-001-CP024" ? selectSpeech : selectParts;
+      } else if (cp.cpId === "PUN-001-CP020" || cp.cpId === "PUN-001-CP021" || cp.cpId === "PUN-001-CP022" || cp.cpId === "PUN-001-CP023" || cp.cpId === "PUN-001-CP024" || cp.cpId === "PUN-001-CP025" || cp.cpId === "PUN-001-CP026") {
+        const selectVocabulary = cp.cpId === "PUN-001-CP020" ? selectOrigin : cp.cpId === "PUN-001-CP021" ? selectCompound : cp.cpId === "PUN-001-CP022" ? selectVoice : cp.cpId === "PUN-001-CP023" ? selectMeaning : cp.cpId === "PUN-001-CP024" ? selectSpeech : cp.cpId === "PUN-001-CP025" ? selectParts : selectClause;
         const mixed = requestedDifficulty === "Mixed" && !!selection.cpId && !selection.familyId;
         ({ family, difficulty, generationSeed, question } = selectVocabulary(
           difficulty, mixed, selection.familyId, generationSeed, preliminarySeed - 1,
