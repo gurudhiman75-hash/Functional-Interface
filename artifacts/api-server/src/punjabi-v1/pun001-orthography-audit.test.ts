@@ -44,7 +44,7 @@ const cpFamilies = [
  ...supplements.filter(set=>set.cpId > "PUN-001-CP020").map(set=>set.families),
 ] as const;
 const report = {
-  scope:"PUN-001 CP001-CP026",
+  scope:"PUN-001 CP001-CP027",
   classification:"TECHNICAL_SCREEN_NOT_HUMAN_LINGUISTIC_APPROVAL",
   checkedFamilies:0,
   checkedGeneratedQuestions:0,
@@ -125,7 +125,7 @@ for (let cpIdx=0;cpIdx<cpFamilies.length;cpIdx++){
    }
  }
 }
-assert.equal(report.checkedFamilies,515,"All 515 PUN-001 families must be scanned");
+assert.equal(report.checkedFamilies,533,"All 533 PUN-001 families must be scanned");
 for(const a of CP001_WORD_AUTHORITIES) {
  report.checkedCp001Words++;
  if(a.kind!=="LAGA" || a.targetNamePa!=="ਮੁਕਤਾ")

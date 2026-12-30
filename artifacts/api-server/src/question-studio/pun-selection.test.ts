@@ -3,7 +3,7 @@ import test from "node:test";
 import { checkPunBatch, punKey } from "./pun-selection";
 import { languageV1Pun001QuestionStudioAdapterV1 as adapter } from "./engines/language-v1-pun001-adapter-v1";
 
-const request = { packageId: "PUN-001", language: "pa" as const, count: 26, difficulty: "Medium" };
+const request = { packageId: "PUN-001", language: "pa" as const, count: 27, difficulty: "Medium" };
 const key = (q: Record<string, unknown>) => punKey(q.stem, q.options, q.questionId, q.correctIndex);
 
 test("fresh batches avoid previous questions even with a repeated seed", async () => {
@@ -12,12 +12,12 @@ test("fresh batches avoid previous questions even with a repeated seed", async (
     const { questions } = await adapter.generate({
       ...request, seed: "same-seed", punExcludedKeys: [...history],
     });
-    assert.equal(questions.length, 26);
-    assert.equal(new Set(questions.map(q => q.cpId)).size, 26);
+    assert.equal(questions.length, 27);
+    assert.equal(new Set(questions.map(q => q.cpId)).size, 27);
     checkPunBatch(history, questions);
     history.push(...questions.map(key));
   }
-  assert.equal(new Set(history).size, 260);
+  assert.equal(new Set(history).size, 270);
 });
 
 test("replay remains deterministic and fresh draws preserve checkpoint selection", async () => {
