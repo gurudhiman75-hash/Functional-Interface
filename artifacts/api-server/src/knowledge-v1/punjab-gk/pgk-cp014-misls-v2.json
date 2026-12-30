@@ -1,0 +1,4243 @@
+[
+  {
+    "id": 101,
+    "ql": 91,
+    "difficulty": "Easy",
+    "sources": [
+      "001"
+    ],
+    "aliases": [
+      "001"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which year was Dal Khalsa organised?",
+      "options": [
+        "1733",
+        "1748",
+        "1716",
+        "1765"
+      ],
+      "explanation": "Dal Khalsa was organised in 1748 at Amritsar. It brought Sikh fighting groups under a broader common military organisation."
+    },
+    "hi": {
+      "stem": "दल खालसा का संगठन किस वर्ष हुआ?",
+      "options": [
+        "1733",
+        "1748",
+        "1716",
+        "1765"
+      ],
+      "explanation": "दल खालसा का गठन 1748 में अमृतसर में हुआ। इसका उद्देश्य सिख लड़ाकों को एक सैन्य संगठन में एकजुट करना था।"
+    },
+    "pa": {
+      "stem": "ਦਲ ਖ਼ਾਲਸਾ ਦਾ ਗਠਨ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ?",
+      "options": [
+        "1733",
+        "1748",
+        "1716",
+        "1765"
+      ],
+      "explanation": "ਦਲ ਖ਼ਾਲਸਾ 1748 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਵਿਖੇ ਬਣਿਆ। ਇਸ ਦਾ ਮਕਸਦ ਸਿੱਖ ਜੋਧਿਆਂ ਨੂੰ ਇੱਕ ਫ਼ੌਜੀ ਸੰਗਠਨ ਵਿੱਚ ਇਕੱਠੇ ਕਰਨਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 102,
+    "ql": 91,
+    "difficulty": "Easy",
+    "sources": [
+      "002"
+    ],
+    "aliases": [
+      "002"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "At which place was Dal Khalsa organised in 1748?",
+      "options": [
+        "Amritsar",
+        "Anandpur Sahib",
+        "Sirhind",
+        "Lahore"
+      ],
+      "explanation": "Dal Khalsa was organised at Amritsar in 1748. Amritsar also remained the main meeting centre for important collective Sikh decisions."
+    },
+    "hi": {
+      "stem": "1748 में दल खालसा का गठन किस शहर में हुआ था?",
+      "options": [
+        "अमृतसर",
+        "आनंदपुर साहिब",
+        "सरहिंद",
+        "लाहौर"
+      ],
+      "explanation": "अमृतसर में 1748 में दल खालसा का गठन हुआ। सिख समुदाय के सामूहिक निर्णयों के लिए भी अमृतसर प्रमुख केंद्र था।"
+    },
+    "pa": {
+      "stem": "1748 ਵਿੱਚ ਦਲ ਖ਼ਾਲਸਾ ਕਿਸ ਸ਼ਹਿਰ ਵਿੱਚ ਬਣਿਆ ਸੀ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਅਨੰਦਪੁਰ ਸਾਹਿਬ",
+        "ਸਰਹਿੰਦ",
+        "ਲਾਹੌਰ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਵਿਖੇ 1748 ਵਿੱਚ ਦਲ ਖ਼ਾਲਸਾ ਬਣਿਆ। ਸਿੱਖ ਪੰਥ ਦੇ ਸਾਂਝੇ ਫ਼ੈਸਲਿਆਂ ਲਈ ਵੀ ਅੰਮ੍ਰਿਤਸਰ ਮੁੱਖ ਕੇਂਦਰ ਸੀ।"
+    }
+  },
+  {
+    "id": 103,
+    "ql": 91,
+    "difficulty": "Easy",
+    "sources": [
+      "003",
+      "D"
+    ],
+    "aliases": [
+      "003"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who proposed bringing the Sikh jathas under a common command at the Vaisakhi assembly of 1748?",
+      "options": [
+        "Baba Ala Singh",
+        "Charat Singh",
+        "Nawab Kapur Singh",
+        "Jassa Singh Ramgarhia"
+      ],
+      "explanation": "Nawab Kapur Singh proposed the reorganisation. Jassa Singh Ahluwalia was entrusted with field command."
+    },
+    "hi": {
+      "stem": "1748 की बैसाखी सभा में सिख जत्थों को एक कमान के अधीन लाने का प्रस्ताव किसने रखा?",
+      "options": [
+        "बाबा आला सिंह",
+        "चढ़त सिंह",
+        "नवाब कपूर सिंह",
+        "जस्सा सिंह आहलूवालिया"
+      ],
+      "explanation": "नवाब कपूर सिंह ने पुनर्गठन का प्रस्ताव रखा। सेना की कमान जस्सा सिंह आहलूवालिया को सौंपी गई।"
+    },
+    "pa": {
+      "stem": "1748 ਦੇ ਵਿਸਾਖੀ ਇਕੱਠ ਵਿੱਚ ਸਿੱਖ ਜਥਿਆਂ ਨੂੰ ਸਾਂਝੀ ਕਮਾਨ ਹੇਠ ਲਿਆਉਣ ਦੀ ਤਜਵੀਜ਼ ਕਿਸ ਨੇ ਰੱਖੀ?",
+      "options": [
+        "ਬਾਬਾ ਆਲਾ ਸਿੰਘ",
+        "ਚੜ੍ਹਤ ਸਿੰਘ",
+        "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ",
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ"
+      ],
+      "explanation": "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ ਨੇ ਜਥੇਬੰਦੀ ਵਿੱਚ ਤਬਦੀਲੀ ਦੀ ਤਜਵੀਜ਼ ਰੱਖੀ। ਫ਼ੌਜ ਦੀ ਕਮਾਨ ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ ਨੂੰ ਸੌਂਪੀ ਗਈ।"
+    }
+  },
+  {
+    "id": 104,
+    "ql": 91,
+    "difficulty": "Medium",
+    "sources": [
+      "004",
+      "D"
+    ],
+    "aliases": [
+      "004"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Sikh leader was chosen to command the Dal Khalsa in 1748?",
+      "options": [
+        "Jai Singh Kanhaiya",
+        "Jassa Singh Ahluwalia",
+        "Jassa Singh Ramgarhia",
+        "Charat Singh"
+      ],
+      "explanation": "Jassa Singh Ahluwalia took command while Nawab Kapur Singh retained senior authority. Jassa Singh Ramgarhia headed a separate misl."
+    },
+    "hi": {
+      "stem": "1748 में दल खालसा की कमान किस सिख नेता को सौंपी गई?",
+      "options": [
+        "जय सिंह कन्हैया",
+        "जस्सा सिंह आहलूवालिया",
+        "जस्सा सिंह रामगढ़िया",
+        "चढ़त सिंह"
+      ],
+      "explanation": "जस्सा सिंह आहलूवालिया ने कमान सँभाली और नवाब कपूर सिंह का वरिष्ठ नेतृत्व बना रहा। जस्सा सिंह रामगढ़िया अलग मिसल के प्रमुख थे।"
+    },
+    "pa": {
+      "stem": "1748 ਵਿੱਚ ਦਲ ਖ਼ਾਲਸਾ ਦੀ ਕਮਾਨ ਕਿਹੜੇ ਸਿੱਖ ਆਗੂ ਨੂੰ ਸੌਂਪੀ ਗਈ?",
+      "options": [
+        "ਜੈ ਸਿੰਘ ਕਨ੍ਹਈਆ",
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+        "ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ",
+        "ਚੜ੍ਹਤ ਸਿੰਘ"
+      ],
+      "explanation": "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ ਨੇ ਕਮਾਨ ਸੰਭਾਲੀ ਤੇ ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ ਦੀ ਸੀਨੀਅਰ ਆਗੂ ਵਜੋਂ ਮਾਨਤਾ ਬਣੀ ਰਹੀ। ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ ਵੱਖਰੀ ਮਿਸਲ ਦੇ ਮੁਖੀ ਸਨ।"
+    }
+  },
+  {
+    "id": 105,
+    "ql": 91,
+    "difficulty": "Easy",
+    "sources": [
+      "005",
+      "M"
+    ],
+    "aliases": [
+      "005"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Including the Phulkian house, how many major Sikh misls are traditionally counted?",
+      "options": [
+        "12",
+        "11",
+        "10",
+        "13"
+      ],
+      "explanation": "The Dal Khalsa command comprised eleven misls in 1748. Counting the Phulkian house separately brings the total to twelve."
+    },
+    "hi": {
+      "stem": "फूलकियाँ घराने को मिलाकर परंपरागत रूप से कितनी प्रमुख सिख मिसलें गिनी जाती हैं?",
+      "options": [
+        "12",
+        "11",
+        "10",
+        "13"
+      ],
+      "explanation": "1748 में दल खालसा की कमान में ग्यारह मिसलें थीं। अलग रहे फूलकियाँ घराने को जोड़ने पर संख्या बारह होती है।"
+    },
+    "pa": {
+      "stem": "ਫੂਲਕੀਆਂ ਘਰਾਣੇ ਨੂੰ ਮਿਲਾ ਕੇ ਰਵਾਇਤੀ ਤੌਰ ’ਤੇ ਕਿੰਨੀਆਂ ਪ੍ਰਮੁੱਖ ਸਿੱਖ ਮਿਸਲਾਂ ਗਿਣੀਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+      "options": [
+        "12",
+        "11",
+        "10",
+        "13"
+      ],
+      "explanation": "1748 ਵਿੱਚ ਦਲ ਖ਼ਾਲਸਾ ਦੀ ਕਮਾਨ ਹੇਠ ਗਿਆਰਾਂ ਮਿਸਲਾਂ ਸਨ। ਵੱਖਰੇ ਰਹੇ ਫੂਲਕੀਆਂ ਘਰਾਣੇ ਨੂੰ ਜੋੜ ਕੇ ਗਿਣਤੀ ਬਾਰਾਂ ਬਣਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 140,
+    "ql": 91,
+    "difficulty": "Hard",
+    "sources": [
+      "040",
+      "M"
+    ],
+    "aliases": [
+      "040"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Consider the following statements about Dal Khalsa:\nI. It was organised at Amritsar in 1748.\nII. Jassa Singh Ahluwalia became its chief commander.\nIII. The Sikh confederacy consisted of twelve major misls.\nWhich of the statements given above are correct?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I only",
+        "I, II and III"
+      ],
+      "explanation": "The Amritsar assembly chose Jassa Singh Ahluwalia in 1748. The wider count of twelve includes the Phulkian house, which remained outside the eleven-misl command."
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार करें:\nⅠ. दल खालसा का संगठन 1748 में अमृतसर में हुआ।\nⅡ. जस्सा सिंह आहलूवालिया इसके मुख्य सेनापति बने।\nⅢ. मानक सिख संघीय व्यवस्था में 12 प्रमुख मिसलें थीं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+      "options": [
+        "केवल Ⅰ और Ⅱ",
+        "केवल Ⅱ और Ⅲ",
+        "केवल Ⅰ",
+        "Ⅰ, Ⅱ और Ⅲ"
+      ],
+      "explanation": "1748 की अमृतसर सभा में जस्सा सिंह आहलूवालिया को चुना गया। बारह की गिनती में फूलकियाँ घराना भी है, जो ग्यारह मिसलों की साझा कमान से बाहर था।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nⅠ. ਦਲ ਖ਼ਾਲਸਾ ਦਾ ਗਠਨ 1748 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਹੋਇਆ।\nⅡ. ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ ਇਸ ਦੇ ਮੁੱਖ ਸੈਨਾਪਤੀ ਬਣੇ।\nⅢ. ਮਿਆਰੀ ਸਿੱਖ ਸੰਘੀ ਢਾਂਚੇ ਵਿੱਚ 12 ਮੁੱਖ ਮਿਸਲਾਂ ਸਨ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ Ⅰ ਅਤੇ Ⅱ",
+        "ਸਿਰਫ਼ Ⅱ ਅਤੇ Ⅲ",
+        "ਸਿਰਫ਼ Ⅰ",
+        "Ⅰ, Ⅱ ਅਤੇ Ⅲ"
+      ],
+      "explanation": "1748 ਦੇ ਅੰਮ੍ਰਿਤਸਰ ਇਕੱਠ ਵਿੱਚ ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ ਨੂੰ ਚੁਣਿਆ ਗਿਆ। ਬਾਰਾਂ ਦੀ ਗਿਣਤੀ ਵਿੱਚ ਫੂਲਕੀਆਂ ਘਰਾਣਾ ਵੀ ਹੈ ਜੋ ਗਿਆਰਾਂ ਮਿਸਲਾਂ ਦੀ ਸਾਂਝੀ ਕਮਾਨ ਤੋਂ ਬਾਹਰ ਸੀ।"
+    }
+  },
+  {
+    "id": 107,
+    "ql": 92,
+    "difficulty": "Easy",
+    "sources": [
+      "007"
+    ],
+    "aliases": [
+      "007"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who organised Budha Dal and Taruna Dal?",
+      "options": [
+        "Nawab Kapur Singh",
+        "Charat Singh",
+        "Jassa Singh Ramgarhia",
+        "Baba Deep Singh"
+      ],
+      "explanation": "Nawab Kapur Singh organised the Sikh fighting groups into Budha Dal and Taruna Dal. This division helped separate the older veterans from the younger fighting force."
+    },
+    "hi": {
+      "stem": "बुड्ढा दल और तरुण दल का संगठन किसने किया?",
+      "options": [
+        "नवाब कपूर सिंह",
+        "चढ़त सिंह",
+        "जस्सा सिंह रामगढ़िया",
+        "बाबा दीप सिंह"
+      ],
+      "explanation": "नवाब कपूर सिंह ने सिख युद्ध दलों को बुड्ढा दल और तरुण दल में संगठित किया।"
+    },
+    "pa": {
+      "stem": "ਬੁੱਢਾ ਦਲ ਅਤੇ ਤਰੁਣਾ ਦਲ ਦਾ ਸੰਗਠਨ ਕਿਸ ਨੇ ਕੀਤਾ?",
+      "options": [
+        "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ",
+        "ਚੜ੍ਹਤ ਸਿੰਘ",
+        "ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ",
+        "ਬਾਬਾ ਦੀਪ ਸਿੰਘ"
+      ],
+      "explanation": "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ ਨੇ ਸਿੱਖ ਲੜਾਕੂ ਜੱਥਿਆਂ ਨੂੰ ਬੁੱਢਾ ਦਲ ਅਤੇ ਤਰੁਣਾ ਦਲ ਵਿੱਚ ਸੰਗਠਿਤ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 108,
+    "ql": 92,
+    "difficulty": "Easy",
+    "sources": [
+      "008"
+    ],
+    "aliases": [
+      "008",
+      "009"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "On what basis were Sikh fighters first divided into the Budha Dal and the Taruna Dal?",
+      "options": [
+        "Place of origin",
+        "Age and experience",
+        "Landholding size",
+        "Type of weapon"
+      ],
+      "explanation": "The Budha Dal brought older, experienced fighters together. Younger fighters formed the Taruna Dal."
+    },
+    "hi": {
+      "stem": "सिख योद्धाओं को आरंभ में बुड्ढा दल और तरुणा दल में किस आधार पर बाँटा गया?",
+      "options": [
+        "मूल निवास",
+        "आयु और अनुभव",
+        "जोत का आकार",
+        "हथियार का प्रकार"
+      ],
+      "explanation": "बुड्ढा दल में अधिक उम्र के अनुभवी योद्धा थे। युवा योद्धा तरुण दल में थे।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਯੋਧਿਆਂ ਨੂੰ ਸ਼ੁਰੂ ਵਿੱਚ ਬੁੱਢਾ ਦਲ ਤੇ ਤਰੁਣਾ ਦਲ ਵਿੱਚ ਕਿਸ ਆਧਾਰ ’ਤੇ ਵੰਡਿਆ ਗਿਆ?",
+      "options": [
+        "ਜੱਦੀ ਇਲਾਕਾ",
+        "ਉਮਰ ਤੇ ਤਜਰਬਾ",
+        "ਜ਼ਮੀਨ ਦਾ ਰਕਬਾ",
+        "ਹਥਿਆਰ ਦੀ ਕਿਸਮ"
+      ],
+      "explanation": "ਬੁੱਢਾ ਦਲ ਵਡੇਰੀ ਉਮਰ ਦੇ ਤਜਰਬੇਕਾਰ ਜੋਧਿਆਂ ਦਾ ਸੀ। ਨੌਜਵਾਨ ਜੋਧੇ ਤਰੁਣਾ ਦਲ ਵਿੱਚ ਸਨ।"
+    }
+  },
+  {
+    "id": 110,
+    "ql": 92,
+    "difficulty": "Medium",
+    "sources": [
+      "010",
+      "T"
+    ],
+    "aliases": [
+      "010"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "How many jathas initially formed the Taruna Dal under Nawab Kapur Singh’s arrangement?",
+      "options": [
+        "2",
+        "12",
+        "5",
+        "8"
+      ],
+      "explanation": "The younger fighters formed five jathas with separate commanders. The later regrouping of the entire Dal Khalsa in 1748 was a wider reform."
+    },
+    "hi": {
+      "stem": "नवाब कपूर सिंह की आरंभिक व्यवस्था में तरुणा दल के कितने जत्थे थे?",
+      "options": [
+        "2",
+        "12",
+        "5",
+        "8"
+      ],
+      "explanation": "युवा योद्धाओं के पाँच जत्थों के अलग-अलग नेता थे। 1748 का पुनर्गठन पूरे दल खालसा के लिए था।"
+    },
+    "pa": {
+      "stem": "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ ਦੀ ਮੁੱਢਲੀ ਵੰਡ ਅਨੁਸਾਰ ਤਰੁਣਾ ਦਲ ਦੇ ਕਿੰਨੇ ਜਥੇ ਸਨ?",
+      "options": [
+        "2",
+        "12",
+        "5",
+        "8"
+      ],
+      "explanation": "ਨੌਜਵਾਨ ਯੋਧਿਆਂ ਦੇ ਪੰਜ ਜਥਿਆਂ ਦੇ ਵੱਖੋ-ਵੱਖਰੇ ਮੁਖੀ ਸਨ। 1748 ਦੀ ਨਵੀਂ ਵੰਡ ਸਾਰੇ ਦਲ ਖ਼ਾਲਸਾ ਲਈ ਸੀ।"
+    }
+  },
+  {
+    "id": 111,
+    "ql": 92,
+    "difficulty": "Easy",
+    "sources": [
+      "011"
+    ],
+    "aliases": [
+      "011"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What was the general assembly of the Sikhs at Amritsar called?",
+      "options": [
+        "Rakhi",
+        "Gurmata",
+        "Misldari",
+        "Sarbat Khalsa"
+      ],
+      "explanation": "The general Sikh assembly was called Sarbat Khalsa. It met at Amritsar to discuss important matters affecting the community as a whole."
+    },
+    "hi": {
+      "stem": "अमृतसर में होने वाली सामूहिक सिख सभा को क्या कहा जाता था?",
+      "options": [
+        "राखी",
+        "गुरमता",
+        "मिसलदारी",
+        "सरबत खालसा"
+      ],
+      "explanation": "सरबत खालसा सिख समुदाय की सामूहिक सभा थी, जो अमृतसर में अकाल तख्त के संदर्भ में आयोजित होती थी।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਹੋਣ ਵਾਲੀ ਸਾਂਝੀ ਸਿੱਖ ਸਭਾ ਨੂੰ ਕੀ ਕਿਹਾ ਜਾਂਦਾ ਸੀ?",
+      "options": [
+        "ਰਾਖੀ",
+        "ਗੁਰਮਤਾ",
+        "ਮਿਸਲਦਾਰੀ",
+        "ਸਰਬੱਤ ਖ਼ਾਲਸਾ"
+      ],
+      "explanation": "ਸਰਬੱਤ ਖ਼ਾਲਸਾ ਸਿੱਖ ਭਾਈਚਾਰੇ ਦੀ ਸਾਂਝੀ ਸਭਾ ਸੀ, ਜੋ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਅਕਾਲ ਤਖ਼ਤ ਦੇ ਸੰਦਰਭ ਵਿੱਚ ਹੁੰਦੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 112,
+    "ql": 92,
+    "difficulty": "Medium",
+    "sources": [
+      "012"
+    ],
+    "aliases": [
+      "012"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What was a resolution adopted by the Sarbat Khalsa called?",
+      "options": [
+        "Mansabdari",
+        "Gurmata",
+        "Misldari",
+        "Rakhi"
+      ],
+      "explanation": "The collective resolutions of the Sarbat Khalsa were called Gurmata. These decisions dealt with important common political and military matters."
+    },
+    "hi": {
+      "stem": "सरबत खालसा के सामूहिक निर्णय क्या कहलाते थे?",
+      "options": [
+        "मनसबदारी",
+        "गुरमता",
+        "मिसलदारी",
+        "राखी"
+      ],
+      "explanation": "सरबत खालसा द्वारा सामूहिक रूप से लिए गए निर्णयों को गुरमता कहा जाता था।"
+    },
+    "pa": {
+      "stem": "ਸਰਬੱਤ ਖ਼ਾਲਸਾ ਦੇ ਸਾਂਝੇ ਫ਼ੈਸਲੇ ਕੀ ਕਹਾਉਂਦੇ ਸਨ?",
+      "options": [
+        "ਮਨਸਬਦਾਰੀ",
+        "ਗੁਰਮਤਾ",
+        "ਮਿਸਲਦਾਰੀ",
+        "ਰਾਖੀ"
+      ],
+      "explanation": "ਸਰਬੱਤ ਖ਼ਾਲਸਾ ਵੱਲੋਂ ਸਾਂਝੇ ਤੌਰ ਉੱਤੇ ਲਏ ਗਏ ਫ਼ੈਸਲਿਆਂ ਨੂੰ ਗੁਰਮਤਾ ਕਿਹਾ ਜਾਂਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 137,
+    "ql": 92,
+    "difficulty": "Hard",
+    "sources": [
+      "037",
+      "G"
+    ],
+    "aliases": [
+      "037"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which sequence reflects the adoption of a gurmata at an eighteenth-century assembly?",
+      "options": [
+        "Opening ardas → Debate on proposals → Consensus → Collective assent",
+        "Opening ardas → Consensus → Debate on proposals → Collective assent",
+        "Debate on proposals → Opening ardas → Consensus → Collective assent",
+        "Debate on proposals → Consensus → Opening ardas → Collective assent"
+      ],
+      "explanation": "The assembly opened with ardas. Proposals were then discussed until agreement was reached, and those present signalled acceptance together."
+    },
+    "hi": {
+      "stem": "अठारहवीं सदी की सभा में गुरमता अपनाने का सही क्रम क्या था?",
+      "options": [
+        "आरंभिक अरदास → प्रस्तावों पर चर्चा → सहमति → सामूहिक स्वीकृति",
+        "आरंभिक अरदास → सहमति → प्रस्तावों पर चर्चा → सामूहिक स्वीकृति",
+        "प्रस्तावों पर चर्चा → आरंभिक अरदास → सहमति → सामूहिक स्वीकृति",
+        "प्रस्तावों पर चर्चा → सहमति → आरंभिक अरदास → सामूहिक स्वीकृति"
+      ],
+      "explanation": "सभा आरंभ होने पर अरदास हुई। प्रस्तावों पर विचार के बाद सहमति बनी और उपस्थित लोगों ने मिलकर स्वीकृति दी।"
+    },
+    "pa": {
+      "stem": "ਅਠਾਰ੍ਹਵੀਂ ਸਦੀ ਦੇ ਇਕੱਠ ਵਿੱਚ ਗੁਰਮਤਾ ਪਾਸ ਕਰਨ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕੀ ਸੀ?",
+      "options": [
+        "ਆਰੰਭ ਦੀ ਅਰਦਾਸ → ਤਜਵੀਜ਼ਾਂ ’ਤੇ ਵਿਚਾਰ → ਸਹਿਮਤੀ → ਸਾਂਝੀ ਪ੍ਰਵਾਨਗੀ",
+        "ਆਰੰਭ ਦੀ ਅਰਦਾਸ → ਸਹਿਮਤੀ → ਤਜਵੀਜ਼ਾਂ ’ਤੇ ਵਿਚਾਰ → ਸਾਂਝੀ ਪ੍ਰਵਾਨਗੀ",
+        "ਤਜਵੀਜ਼ਾਂ ’ਤੇ ਵਿਚਾਰ → ਆਰੰਭ ਦੀ ਅਰਦਾਸ → ਸਹਿਮਤੀ → ਸਾਂਝੀ ਪ੍ਰਵਾਨਗੀ",
+        "ਤਜਵੀਜ਼ਾਂ ’ਤੇ ਵਿਚਾਰ → ਸਹਿਮਤੀ → ਆਰੰਭ ਦੀ ਅਰਦਾਸ → ਸਾਂਝੀ ਪ੍ਰਵਾਨਗੀ"
+      ],
+      "explanation": "ਇਕੱਠ ਦੀ ਸ਼ੁਰੂਆਤ ਵੇਲੇ ਅਰਦਾਸ ਹੋਈ। ਤਜਵੀਜ਼ਾਂ ’ਤੇ ਵਿਚਾਰ ਮਗਰੋਂ ਸਹਿਮਤੀ ਬਣੀ ਤੇ ਹਾਜ਼ਰ ਸੰਗਤ ਨੇ ਇਕੱਠਿਆਂ ਪ੍ਰਵਾਨਗੀ ਦਿੱਤੀ।"
+    }
+  },
+  {
+    "id": 150,
+    "ql": 92,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-525"
+    ],
+    "aliases": [
+      "GAP-525"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "On which two occasions did the Sarbat Khalsa traditionally meet at Amritsar in the eighteenth century?",
+      "options": [
+        "Diwali and Lohri",
+        "Maghi and Holi",
+        "Vaisakhi and Diwali",
+        "Basant and Vaisakhi"
+      ],
+      "explanation": "These two annual gatherings brought scattered Sikh groups together to decide common issues."
+    },
+    "hi": {
+      "stem": "अठारहवीं सदी में सरबत खालसा का अमृतसर में किन दो अवसरों पर परंपरागत रूप से आयोजन होता था?",
+      "options": [
+        "दीवाली और लोहड़ी",
+        "माघी और होली",
+        "बैसाखी और दीवाली",
+        "बसंत और बैसाखी"
+      ],
+      "explanation": "इन दोनों अवसरों पर अलग-अलग इलाकों के सिख मिलकर साझा मामलों पर फैसले लेते थे।"
+    },
+    "pa": {
+      "stem": "ਅਠਾਰ੍ਹਵੀਂ ਸਦੀ ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਵਿਖੇ ਸਰਬੱਤ ਖ਼ਾਲਸਾ ਰਵਾਇਤੀ ਤੌਰ ਉੱਤੇ ਕਿਹੜੇ ਦੋ ਮੌਕਿਆਂ ਉੱਤੇ ਜੁੜਦਾ ਸੀ?",
+      "options": [
+        "ਦੀਵਾਲੀ ਅਤੇ ਲੋਹੜੀ",
+        "ਮਾਘੀ ਅਤੇ ਹੋਲੀ",
+        "ਵਿਸਾਖੀ ਅਤੇ ਦੀਵਾਲੀ",
+        "ਬਸੰਤ ਅਤੇ ਵਿਸਾਖੀ"
+      ],
+      "explanation": "ਇਨ੍ਹਾਂ ਦੋਵਾਂ ਮੌਕਿਆਂ ਉੱਤੇ ਵੱਖ-ਵੱਖ ਇਲਾਕਿਆਂ ਦੇ ਸਿੱਖ ਇਕੱਠੇ ਹੋ ਕੇ ਸਾਂਝੇ ਮਸਲਿਆਂ ਬਾਰੇ ਫ਼ੈਸਲੇ ਲੈਂਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 113,
+    "ql": 93,
+    "difficulty": "Easy",
+    "sources": [
+      "013",
+      "M"
+    ],
+    "aliases": [
+      "013"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which term does Sainapati use for a group of warriors in his account of Bhangani in Sri Gur Sobha?",
+      "options": [
+        "Jagir",
+        "Misl",
+        "Gurmata",
+        "Rakhi"
+      ],
+      "explanation": "Sainapati used misl for a body of fighters. The same term later denoted a larger military organisation and its territory."
+    },
+    "hi": {
+      "stem": "सैनापति ने श्री गुर सोभा में भंगाणी के युद्ध का वर्णन करते हुए योद्धाओं के दल के लिए कौन-सा शब्द प्रयोग किया?",
+      "options": [
+        "जागीर",
+        "मिसल",
+        "गुरमता",
+        "राखी"
+      ],
+      "explanation": "सैनापति ने योद्धाओं के समूह को मिसल कहा। बाद में यह शब्द बड़े सैन्य संगठन और उसके अधीन इलाके के लिए भी इस्तेमाल हुआ।"
+    },
+    "pa": {
+      "stem": "ਸੈਨਾਪਤੀ ਨੇ ਸ੍ਰੀ ਗੁਰ ਸੋਭਾ ਵਿੱਚ ਭੰਗਾਣੀ ਦੀ ਲੜਾਈ ਦਾ ਵਰਣਨ ਕਰਦਿਆਂ ਯੋਧਿਆਂ ਦੇ ਟੋਲੇ ਲਈ ਕਿਹੜਾ ਸ਼ਬਦ ਵਰਤਿਆ?",
+      "options": [
+        "ਜਾਗੀਰ",
+        "ਮਿਸਲ",
+        "ਗੁਰਮਤਾ",
+        "ਰਾਖੀ"
+      ],
+      "explanation": "ਸੈਨਾਪਤੀ ਨੇ ਯੋਧਿਆਂ ਦੇ ਟੋਲੇ ਲਈ ਮਿਸਲ ਸ਼ਬਦ ਵਰਤਿਆ। ਬਾਅਦ ਵਿੱਚ ਇਸ ਦਾ ਅਰਥ ਵੱਡੀ ਫ਼ੌਜੀ ਜਥੇਬੰਦੀ ਤੇ ਉਸ ਦੇ ਅਧੀਨ ਇਲਾਕਾ ਵੀ ਹੋ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 114,
+    "ql": 93,
+    "difficulty": "Easy",
+    "sources": [
+      "014"
+    ],
+    "aliases": [
+      "014"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What was the main purpose of the Rakhi system?",
+      "options": [
+        "Collection of pilgrimage tax",
+        "Division of land among foreign traders",
+        "Recruitment of Mughal mansabdars",
+        "Protection of villages from raids and outside attack"
+      ],
+      "explanation": "Rakhi was a protection arrangement for villages. A village paid a fixed share of revenue to a Sikh chief in return for protection from raids and outside attack."
+    },
+    "hi": {
+      "stem": "राखी व्यवस्था का मुख्य उद्देश्य क्या था?",
+      "options": [
+        "तीर्थ कर वसूलना",
+        "विदेशी व्यापारियों में भूमि बाँटना",
+        "मुगल मनसबदारों की भर्ती करना",
+        "गाँवों को लूट और बाहरी हमलों से सुरक्षा देना"
+      ],
+      "explanation": "राखी व्यवस्था में गाँव सिख सरदार को लूट, चोरी और बाहरी हमले से सुरक्षा के बदले भुगतान करता था।"
+    },
+    "pa": {
+      "stem": "ਰਾਖੀ ਪ੍ਰਣਾਲੀ ਦਾ ਮੁੱਖ ਮਕਸਦ ਕੀ ਸੀ?",
+      "options": [
+        "ਤੀਰਥ ਕਰ ਇਕੱਠਾ ਕਰਨਾ",
+        "ਵਿਦੇਸ਼ੀ ਵਪਾਰੀਆਂ ਵਿੱਚ ਜ਼ਮੀਨ ਵੰਡਣਾ",
+        "ਮੁਗ਼ਲ ਮਨਸਬਦਾਰਾਂ ਦੀ ਭਰਤੀ ਕਰਨਾ",
+        "ਪਿੰਡਾਂ ਨੂੰ ਲੁੱਟ ਅਤੇ ਬਾਹਰੀ ਹਮਲਿਆਂ ਤੋਂ ਸੁਰੱਖਿਆ ਦੇਣਾ"
+      ],
+      "explanation": "ਰਾਖੀ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਪਿੰਡ ਸਿੱਖ ਸਰਦਾਰ ਨੂੰ ਲੁੱਟ, ਚੋਰੀ ਅਤੇ ਬਾਹਰੀ ਹਮਲੇ ਤੋਂ ਸੁਰੱਖਿਆ ਦੇ ਬਦਲੇ ਭੁਗਤਾਨ ਕਰਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 115,
+    "ql": 93,
+    "difficulty": "Medium",
+    "sources": [
+      "015",
+      "R"
+    ],
+    "aliases": [
+      "015"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What proportion of assessed government revenue was usually charged as Rakhi in eighteenth-century Punjab?",
+      "options": [
+        "One-fifth",
+        "One-half",
+        "One-third",
+        "One-tenth"
+      ],
+      "explanation": "One-fifth was usual, although rates varied. The assessment was based on government revenue, and collection followed the two main harvests."
+    },
+    "hi": {
+      "stem": "अठारहवीं सदी के पंजाब में निर्धारित सरकारी लगान का कितना हिस्सा आम तौर पर राखी के रूप में लिया जाता था?",
+      "options": [
+        "एक-पाँचवाँ",
+        "एक-आधा",
+        "एक-तिहाई",
+        "एक-दसवाँ"
+      ],
+      "explanation": "सामान्य दर पाँचवाँ हिस्सा थी, हालाँकि दर बदलती थी। इसका आधार सरकारी लगान था और वसूली दो मुख्य फसलों के समय होती थी।"
+    },
+    "pa": {
+      "stem": "ਅਠਾਰ੍ਹਵੀਂ ਸਦੀ ਦੇ ਪੰਜਾਬ ਵਿੱਚ ਤੈਅ ਸਰਕਾਰੀ ਮਾਲੀਏ ਦਾ ਕਿੰਨਾ ਹਿੱਸਾ ਆਮ ਤੌਰ ’ਤੇ ਰਾਖੀ ਵਜੋਂ ਲਿਆ ਜਾਂਦਾ ਸੀ?",
+      "options": [
+        "ਇੱਕ-ਪੰਜਵਾਂ",
+        "ਇੱਕ-ਅੱਧਾ",
+        "ਇੱਕ-ਤਿਹਾਈ",
+        "ਇੱਕ-ਦਸਵਾਂ"
+      ],
+      "explanation": "ਆਮ ਦਰ ਪੰਜਵਾਂ ਹਿੱਸਾ ਸੀ ਪਰ ਇਹ ਬਦਲਦੀ ਵੀ ਸੀ। ਹਿਸਾਬ ਸਰਕਾਰੀ ਮਾਲੀਏ ਤੋਂ ਲਾਇਆ ਜਾਂਦਾ ਸੀ ਤੇ ਉਗਰਾਹੀ ਦੋ ਮੁੱਖ ਫ਼ਸਲਾਂ ਵੇਲੇ ਹੁੰਦੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 117,
+    "ql": 93,
+    "difficulty": "Medium",
+    "sources": [
+      "017",
+      "M"
+    ],
+    "aliases": [
+      "017"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which of these is a recorded dictionary meaning of the word misl?",
+      "options": [
+        "Hereditary",
+        "Independent",
+        "Equal",
+        "Tributary"
+      ],
+      "explanation": "One meaning of misl is “equal”. Other interpretations refer to a record or a group of fighters, so context matters."
+    },
+    "hi": {
+      "stem": "मिसल शब्द का कौन-सा अर्थ शब्दकोश में मिलता है?",
+      "options": [
+        "वंशानुगत",
+        "स्वतंत्र",
+        "बराबर",
+        "कर देने वाला"
+      ],
+      "explanation": "मिसल का एक अर्थ बराबर है। अलग संदर्भों में यह शब्द दस्तावेज़ या योद्धाओं के दल के लिए भी आया है।"
+    },
+    "pa": {
+      "stem": "ਮਿਸਲ ਸ਼ਬਦ ਦਾ ਕਿਹੜਾ ਅਰਥ ਸ਼ਬਦਕੋਸ਼ ਵਿੱਚ ਮਿਲਦਾ ਹੈ?",
+      "options": [
+        "ਜੱਦੀ",
+        "ਸੁਤੰਤਰ",
+        "ਬਰਾਬਰ",
+        "ਕਰ ਦੇਣ ਵਾਲਾ"
+      ],
+      "explanation": "ਮਿਸਲ ਦਾ ਇੱਕ ਅਰਥ ਬਰਾਬਰ ਹੈ। ਵੱਖਰੇ ਪ੍ਰਸੰਗਾਂ ਵਿੱਚ ਇਹ ਸ਼ਬਦ ਦਸਤਾਵੇਜ਼ ਜਾਂ ਯੋਧਿਆਂ ਦੇ ਜਥੇ ਲਈ ਵੀ ਵਰਤਿਆ ਗਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 144,
+    "ql": 93,
+    "difficulty": "Hard",
+    "sources": [
+      "MTF-008"
+    ],
+    "aliases": [
+      "MTF-008",
+      "041"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Match each Sikh institution or practice with its function.\n\nList I\nA. Sarbat Khalsa\nB. Gurmata\nC. Rakhi\nD. Dal Khalsa\n\nList II\n1. Collective decision of the Sikh assembly\n2. Confederate Sikh force organised at Amritsar in 1748\n3. Collective assembly of the Khalsa\n4. Protection arrangement in return for a share of revenue",
+      "options": [
+        "A-3, B-1, C-4, D-2",
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-4, C-1, D-3",
+        "A-3, B-4, C-1, D-2"
+      ],
+      "explanation": "Sarbat Khalsa was the assembly and a Gurmata was its collective decision. Villages paid a share of revenue for protection under Rakhi. The Dal Khalsa was the military force organised at Amritsar in 1748."
+    },
+    "hi": {
+      "stem": "प्रत्येक सिख संस्था या प्रथा को उसके कार्य से मिलाइए।\n\nसूची-1\nA. सरबत खालसा\nB. गुरमता\nC. राखी\nD. दल खालसा\n\nसूची-2\n1. सिख सभा का सामूहिक निर्णय\n2. 1748 में अमृतसर में संगठित संघीय सिख बल\n3. खालसा की सामूहिक सभा\n4. राजस्व के हिस्से से जुड़ी सुरक्षा व्यवस्था",
+      "options": [
+        "A-3, B-1, C-4, D-2",
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-4, C-1, D-3",
+        "A-3, B-4, C-1, D-2"
+      ],
+      "explanation": "सरबत खालसा सभा थी और उसका सामूहिक निर्णय गुरमता कहलाता था। राखी के तहत गाँव सुरक्षा के बदले राजस्व का हिस्सा देते थे। दल खालसा का गठन 1748 में अमृतसर में सैन्य संगठन के रूप में हुआ।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਸਿੱਖ ਸੰਸਥਾ ਜਾਂ ਪ੍ਰਥਾ ਨੂੰ ਉਸ ਦੇ ਕੰਮ ਨਾਲ ਮਿਲਾਓ।\n\nਸੂਚੀ-1\nA. ਸਰਬੱਤ ਖ਼ਾਲਸਾ\nB. ਗੁਰਮਤਾ\nC. ਰਾਖੀ\nD. ਦਲ ਖ਼ਾਲਸਾ\n\nਸੂਚੀ-2\n1. ਸਰਬੱਤ ਖ਼ਾਲਸਾ ਦਾ ਸਾਂਝਾ ਫ਼ੈਸਲਾ\n2. 1748 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਵਿਖੇ ਸੰਗਠਿਤ ਸੰਘੀ ਸਿੱਖ ਫ਼ੌਜ\n3. ਖ਼ਾਲਸੇ ਦੀ ਸਾਂਝੀ ਸਭਾ\n4. ਮਾਲੀਏ ਦੇ ਹਿੱਸੇ ਬਦਲੇ ਸੁਰੱਖਿਆ",
+      "options": [
+        "A-3, B-1, C-4, D-2",
+        "A-2, B-1, C-4, D-3",
+        "A-2, B-4, C-1, D-3",
+        "A-3, B-4, C-1, D-2"
+      ],
+      "explanation": "ਸਰਬੱਤ ਖ਼ਾਲਸਾ ਇਕੱਠ ਸੀ ਅਤੇ ਉਸ ਦਾ ਸਾਂਝਾ ਫ਼ੈਸਲਾ ਗੁਰਮਤਾ ਸੀ। ਰਾਖੀ ਪ੍ਰਥਾ ਅਧੀਨ ਪਿੰਡ ਸੁਰੱਖਿਆ ਬਦਲੇ ਮਾਲੀਏ ਦਾ ਹਿੱਸਾ ਦਿੰਦੇ ਸਨ। ਦਲ ਖ਼ਾਲਸਾ 1748 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਵਿਖੇ ਬਣਿਆ ਫ਼ੌਜੀ ਸੰਗਠਨ ਸੀ।"
+    }
+  },
+  {
+    "id": 171,
+    "ql": 93,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1333"
+    ],
+    "aliases": [
+      "GAP-1333"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Under the Dal Khalsa, in which matters did each misl retain independent authority?",
+      "options": [
+        "Appointment of every other misl’s chief",
+        "Command of the entire Dal Khalsa",
+        "Decisions binding on all misls",
+        "Its internal affairs"
+      ],
+      "explanation": "Each misl managed its own affairs. In matters common to the Panth, the misls followed the Dal Khalsa’s jathedar."
+    },
+    "hi": {
+      "stem": "दल खालसा की व्यवस्था में प्रत्येक मिसल को किन मामलों में स्वतंत्रता थी?",
+      "options": [
+        "दूसरी सभी मिसलों के मुखिया चुनने में",
+        "पूरे दल खालसा की कमान सँभालने में",
+        "सभी मिसलों पर लागू फैसले लेने में",
+        "अपने आंतरिक मामलों में"
+      ],
+      "explanation": "हर मिसल अपना प्रबंध खुद करती थी। पंथ के साझा कामों में मिसलें दल खालसा के जत्थेदार का आदेश मानती थीं।"
+    },
+    "pa": {
+      "stem": "ਦਲ ਖ਼ਾਲਸਾ ਦੇ ਪ੍ਰਬੰਧ ਹੇਠ ਹਰ ਮਿਸਲ ਨੂੰ ਕਿਹੜੇ ਮਾਮਲਿਆਂ ਵਿੱਚ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ ਸੀ?",
+      "options": [
+        "ਬਾਕੀ ਸਾਰੀਆਂ ਮਿਸਲਾਂ ਦੇ ਮੁਖੀ ਚੁਣਨ ਵਿੱਚ",
+        "ਸਾਰੇ ਦਲ ਖ਼ਾਲਸਾ ਦੀ ਕਮਾਨ ਸੰਭਾਲਣ ਵਿੱਚ",
+        "ਸਭ ਮਿਸਲਾਂ ਉੱਤੇ ਲਾਗੂ ਫ਼ੈਸਲੇ ਲੈਣ ਵਿੱਚ",
+        "ਆਪਣੇ ਅੰਦਰੂਨੀ ਮਾਮਲਿਆਂ ਵਿੱਚ"
+      ],
+      "explanation": "ਹਰ ਮਿਸਲ ਆਪਣਾ ਪ੍ਰਬੰਧ ਆਪ ਕਰਦੀ ਸੀ। ਪੰਥ ਦੇ ਸਾਂਝੇ ਕੰਮਾਂ ਲਈ ਮਿਸਲਾਂ ਦਲ ਖ਼ਾਲਸਾ ਦੇ ਜਥੇਦਾਰ ਦਾ ਹੁਕਮ ਮੰਨਦੀਆਂ ਸਨ।"
+    }
+  },
+  {
+    "id": 119,
+    "ql": 94,
+    "difficulty": "Easy",
+    "sources": [
+      "019"
+    ],
+    "aliases": [
+      "019"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who founded the Faizalpuria Misl?",
+      "options": [
+        "Charat Singh",
+        "Jai Singh Kanhaiya",
+        "Nawab Kapur Singh",
+        "Jassa Singh Ahluwalia"
+      ],
+      "explanation": "Nawab Kapur Singh founded the Faizalpuria Misl. The same misl was also called the Singhpuria Misl."
+    },
+    "hi": {
+      "stem": "फैजलपुरिया मिसल की स्थापना किसने की?",
+      "options": [
+        "चढ़त सिंह",
+        "जय सिंह कन्हैया",
+        "नवाब कपूर सिंह",
+        "जस्सा सिंह आहलूवालिया"
+      ],
+      "explanation": "नवाब कपूर सिंह ने फैजलपुरिया मिसल की स्थापना की, जिसे सिंहपुरिया मिसल भी कहा जाता था।"
+    },
+    "pa": {
+      "stem": "ਫ਼ੈਜ਼ਲਪੁਰੀਆ ਮਿਸਲ ਦੀ ਸਥਾਪਨਾ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਚੜ੍ਹਤ ਸਿੰਘ",
+        "ਜੈ ਸਿੰਘ ਕਨ੍ਹਈਆ",
+        "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ",
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ"
+      ],
+      "explanation": "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ ਨੇ ਫ਼ੈਜ਼ਲਪੁਰੀਆ ਮਿਸਲ ਦੀ ਸਥਾਪਨਾ ਕੀਤੀ, ਜਿਸ ਨੂੰ ਸਿੰਘਪੁਰੀਆ ਮਿਸਲ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 120,
+    "ql": 94,
+    "difficulty": "Easy",
+    "sources": [
+      "020"
+    ],
+    "aliases": [
+      "020"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who founded the Ahluwalia Misl?",
+      "options": [
+        "Chhajja Singh",
+        "Jassa Singh Ahluwalia",
+        "Tara Singh Gheba",
+        "Jassa Singh Ramgarhia"
+      ],
+      "explanation": "Jassa Singh Ahluwalia founded the Ahluwalia Misl. He also became a major commander of Dal Khalsa."
+    },
+    "hi": {
+      "stem": "आहलूवालिया मिसल की स्थापना किसने की?",
+      "options": [
+        "छज्जा सिंह",
+        "जस्सा सिंह आहलूवालिया",
+        "तारा सिंह घेबा",
+        "जस्सा सिंह रामगढ़िया"
+      ],
+      "explanation": "जस्सा सिंह आहलूवालिया आहलूवालिया मिसल के संस्थापक और प्रमुख नेता थे।"
+    },
+    "pa": {
+      "stem": "ਆਹਲੂਵਾਲੀਆ ਮਿਸਲ ਦੀ ਸਥਾਪਨਾ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਛੱਜਾ ਸਿੰਘ",
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+        "ਤਾਰਾ ਸਿੰਘ ਘੇਬਾ",
+        "ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ"
+      ],
+      "explanation": "ਆਹਲੂਵਾਲੀਆ ਮਿਸਲ ਦੀ ਨੀਂਹ ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ ਨੇ ਰੱਖੀ ਸੀ। ਉਹ ਇਸ ਮਿਸਲ ਦੇ ਮੁੱਖ ਆਗੂ ਵੀ ਸਨ।"
+    }
+  },
+  {
+    "id": 121,
+    "ql": 94,
+    "difficulty": "Easy",
+    "sources": [
+      "021",
+      "J"
+    ],
+    "aliases": [
+      "021"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Sikh chief held territory on both banks of the Beas and built a fort at Talwara?",
+      "options": [
+        "Jassa Singh Ramgarhia",
+        "Jassa Singh Ahluwalia",
+        "Charat Singh",
+        "Nawab Kapur Singh"
+      ],
+      "explanation": "Jassa Singh Ramgarhia fortified Talwara on the left bank of the Beas. His brother Mali Singh commanded the garrison there."
+    },
+    "hi": {
+      "stem": "किस सिख सरदार का इलाका ब्यास के दोनों किनारों पर था और उसने तलवाड़ा में किला बनवाया?",
+      "options": [
+        "जस्सा सिंह रामगढ़िया",
+        "जस्सा सिंह आहलूवालिया",
+        "चढ़त सिंह",
+        "नवाब कपूर सिंह"
+      ],
+      "explanation": "जस्सा सिंह रामगढ़िया ने ब्यास के बाएँ किनारे तलवाड़ा में किला बनवाया। वहाँ की टुकड़ी की कमान उनके भाई माली सिंह ने सँभाली।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸਿੱਖ ਸਰਦਾਰ ਦਾ ਇਲਾਕਾ ਬਿਆਸ ਦੇ ਦੋਵੇਂ ਕੰਢਿਆਂ ਉੱਤੇ ਸੀ ਤੇ ਉਸ ਨੇ ਤਲਵਾੜੇ ਕਿਲ੍ਹਾ ਬਣਵਾਇਆ?",
+      "options": [
+        "ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ",
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+        "ਚੜ੍ਹਤ ਸਿੰਘ",
+        "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ ਨੇ ਬਿਆਸ ਦੇ ਖੱਬੇ ਕੰਢੇ ਤਲਵਾੜੇ ਕਿਲ੍ਹਾ ਬਣਵਾਇਆ। ਉੱਥੋਂ ਦੀ ਟੁਕੜੀ ਦੀ ਕਮਾਨ ਉਨ੍ਹਾਂ ਦੇ ਭਰਾ ਮਾਲੀ ਸਿੰਘ ਨੇ ਸੰਭਾਲੀ।"
+    }
+  },
+  {
+    "id": 122,
+    "ql": 94,
+    "difficulty": "Easy",
+    "sources": [
+      "022"
+    ],
+    "aliases": [
+      "022"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who led the Sukerchakia Misl before his son Mahan Singh took charge?",
+      "options": [
+        "Jai Singh Kanhaiya",
+        "Chhajja Singh",
+        "Nawab Kapur Singh",
+        "Charat Singh"
+      ],
+      "explanation": "Charat Singh was succeeded by his son Mahan Singh. Ranjit Singh belonged to the next generation of this family."
+    },
+    "hi": {
+      "stem": "सुकरचकिया मिसल के किस सरदार के बाद उनके पुत्र महा सिंह ने नेतृत्व सँभाला?",
+      "options": [
+        "जय सिंह कन्हैया",
+        "छज्जा सिंह",
+        "नवाब कपूर सिंह",
+        "चढ़त सिंह"
+      ],
+      "explanation": "चढ़त सिंह के बाद उनके पुत्र महा सिंह ने नेतृत्व सँभाला। रणजीत सिंह इसी परिवार की अगली पीढ़ी के थे।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਂ ਸਿੰਘ ਤੋਂ ਪਹਿਲਾਂ ਸ਼ੁਕਰਚੱਕੀਆ ਮਿਸਲ ਦੀ ਅਗਵਾਈ ਕਰਨ ਵਾਲੇ ਉਨ੍ਹਾਂ ਦੇ ਪਿਤਾ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਜੈ ਸਿੰਘ ਕਨ੍ਹਈਆ",
+        "ਛੱਜਾ ਸਿੰਘ",
+        "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ",
+        "ਚੜ੍ਹਤ ਸਿੰਘ"
+      ],
+      "explanation": "ਚੜ੍ਹਤ ਸਿੰਘ ਮਗਰੋਂ ਉਨ੍ਹਾਂ ਦੇ ਪੁੱਤਰ ਮਹਾਂ ਸਿੰਘ ਨੇ ਅਗਵਾਈ ਸੰਭਾਲੀ। ਰਣਜੀਤ ਸਿੰਘ ਇਸੇ ਘਰਾਣੇ ਦੀ ਅਗਲੀ ਪੀੜ੍ਹੀ ਵਿੱਚੋਂ ਸਨ।"
+    }
+  },
+  {
+    "id": 124,
+    "ql": 94,
+    "difficulty": "Medium",
+    "sources": [
+      "024",
+      "B"
+    ],
+    "aliases": [
+      "024"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who founded the jatha that developed into the Bhangi Misl?",
+      "options": [
+        "Jai Singh Kanhaiya",
+        "Chhajja Singh",
+        "Nawab Kapur Singh",
+        "Jassa Singh Ramgarhia"
+      ],
+      "explanation": "Chhajja Singh of Panjwar founded the original jatha. Bhuma Singh succeeded him and Hari Singh later led the enlarged misl."
+    },
+    "hi": {
+      "stem": "जिस जत्थे से भंगी मिसल बनी, उसकी स्थापना किसने की?",
+      "options": [
+        "जय सिंह कन्हैया",
+        "छज्जा सिंह",
+        "नवाब कपूर सिंह",
+        "जस्सा सिंह रामगढ़िया"
+      ],
+      "explanation": "पंजवड़ के छज्जा सिंह ने मूल जत्था बनाया। उनके बाद भूमा सिंह और आगे चलकर हरी सिंह ने नेतृत्व सँभाला।"
+    },
+    "pa": {
+      "stem": "ਜਿਸ ਜਥੇ ਤੋਂ ਭੰਗੀ ਮਿਸਲ ਬਣੀ, ਉਸ ਦੀ ਨੀਂਹ ਕਿਸ ਨੇ ਰੱਖੀ?",
+      "options": [
+        "ਜੈ ਸਿੰਘ ਕਨ੍ਹਈਆ",
+        "ਛੱਜਾ ਸਿੰਘ",
+        "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ",
+        "ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ"
+      ],
+      "explanation": "ਪੰਜਵੜ ਦੇ ਛੱਜਾ ਸਿੰਘ ਨੇ ਮੁੱਢਲਾ ਜਥਾ ਬਣਾਇਆ। ਉਨ੍ਹਾਂ ਮਗਰੋਂ ਭੂਮਾ ਸਿੰਘ ਤੇ ਫਿਰ ਹਰੀ ਸਿੰਘ ਨੇ ਅਗਵਾਈ ਸੰਭਾਲੀ।"
+    }
+  },
+  {
+    "id": 143,
+    "ql": 94,
+    "difficulty": "Hard",
+    "sources": [
+      "MTF-007"
+    ],
+    "aliases": [
+      "MTF-007"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Match each misl with its leader.\n\nList I\nA. Ahluwalia Misl\nB. Ramgarhia Misl\nC. Sukerchakia Misl\nD. Kanhaiya Misl\n\nList II\n1. Charat Singh\n2. Jassa Singh Ahluwalia\n3. Jai Singh Kanhaiya\n4. Jassa Singh Ramgarhia",
+      "options": [
+        "A-1, B-3, C-2, D-4",
+        "A-1, B-4, C-2, D-3",
+        "A-2, B-4, C-1, D-3",
+        "A-2, B-3, C-1, D-4"
+      ],
+      "explanation": "The two leaders named Jassa Singh led different misls. Ahluwalia led the Ahluwalia Misl and Ramgarhia led the Ramgarhia Misl. Charat Singh led the Sukerchakia Misl and Jai Singh led the Kanhaiya Misl."
+    },
+    "hi": {
+      "stem": "हर मिसल को उसके नेता से मिलाइए।\n\nसूची-1\nA. आहलूवालिया मिसल\nB. रामगढ़िया मिसल\nC. शुकरचकिया मिसल\nD. कन्हैया मिसल\n\nसूची-2\n1. चढ़त सिंह\n2. जस्सा सिंह आहलूवालिया\n3. जय सिंह कन्हैया\n4. जस्सा सिंह रामगढ़िया",
+      "options": [
+        "A-1, B-3, C-2, D-4",
+        "A-1, B-4, C-2, D-3",
+        "A-2, B-4, C-1, D-3",
+        "A-2, B-3, C-1, D-4"
+      ],
+      "explanation": "जस्सा सिंह नाम के दो अलग-अलग नेता थे। जस्सा सिंह आहलूवालिया ने आहलूवालिया मिसल और जस्सा सिंह रामगढ़िया ने रामगढ़िया मिसल का नेतृत्व किया। चढ़त सिंह शुकरचकिया और जय सिंह कन्हैया मिसल के नेता थे।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਮਿਸਲ ਨੂੰ ਉਸ ਦੇ ਆਗੂ ਨਾਲ ਮਿਲਾਓ।\n\nਸੂਚੀ-1\nA. ਆਹਲੂਵਾਲੀਆ ਮਿਸਲ\nB. ਰਾਮਗੜ੍ਹੀਆ ਮਿਸਲ\nC. ਸ਼ੁਕਰਚੱਕੀਆ ਮਿਸਲ\nD. ਕਨ੍ਹਈਆ ਮਿਸਲ\n\nਸੂਚੀ-2\n1. ਚੜ੍ਹਤ ਸਿੰਘ\n2. ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ\n3. ਜੈ ਸਿੰਘ ਕਨ੍ਹਈਆ\n4. ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ",
+      "options": [
+        "A-1, B-3, C-2, D-4",
+        "A-1, B-4, C-2, D-3",
+        "A-2, B-4, C-1, D-3",
+        "A-2, B-3, C-1, D-4"
+      ],
+      "explanation": "ਜੱਸਾ ਸਿੰਘ ਨਾਂ ਦੇ ਦੋ ਵੱਖਰੇ ਆਗੂ ਸਨ। ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ ਨੇ ਆਹਲੂਵਾਲੀਆ ਮਿਸਲ ਅਤੇ ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ ਨੇ ਰਾਮਗੜ੍ਹੀਆ ਮਿਸਲ ਦੀ ਅਗਵਾਈ ਕੀਤੀ। ਚੜ੍ਹਤ ਸਿੰਘ ਸ਼ੁਕਰਚੱਕੀਆ ਅਤੇ ਜੈ ਸਿੰਘ ਕਨ੍ਹਈਆ ਮਿਸਲ ਦੇ ਆਗੂ ਸਨ।"
+    }
+  },
+  {
+    "id": 161,
+    "ql": 94,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-536"
+    ],
+    "aliases": [
+      "GAP-536"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which princely state grew out of the Ahluwalia Misl?",
+      "options": [
+        "Kapurthala",
+        "Nabha",
+        "Jind",
+        "Patiala"
+      ],
+      "explanation": "The Ahluwalia chiefs ruled Kapurthala. The other three states belonged to the Phulkian family."
+    },
+    "hi": {
+      "stem": "किस रियासत का विकास अहलूवालिया मिसल से हुआ?",
+      "options": [
+        "कपूरथला",
+        "नाभा",
+        "जींद",
+        "पटियाला"
+      ],
+      "explanation": "कपूरथला पर अहलूवालिया सरदारों ने राज किया। बाकी तीन रियासतें फूलकियाँ घराने की थीं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਰਿਆਸਤ ਆਹਲੂਵਾਲੀਆ ਮਿਸਲ ਤੋਂ ਹੋਂਦ ਵਿੱਚ ਆਈ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ",
+        "ਨਾਭਾ",
+        "ਜੀਂਦ",
+        "ਪਟਿਆਲਾ"
+      ],
+      "explanation": "ਕਪੂਰਥਲੇ ਉੱਤੇ ਆਹਲੂਵਾਲੀਆ ਸਰਦਾਰਾਂ ਨੇ ਰਾਜ ਕੀਤਾ। ਬਾਕੀ ਤਿੰਨ ਰਿਆਸਤਾਂ ਫੂਲਕੀਆ ਘਰਾਣੇ ਦੀਆਂ ਸਨ।"
+    }
+  },
+  {
+    "id": 163,
+    "ql": 94,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-538"
+    ],
+    "aliases": [
+      "GAP-538"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which town became the capital of Khushal Singh of the Singhpuria Misl?",
+      "options": [
+        "Kapurthala",
+        "Rahon",
+        "Batala",
+        "Jalandhar"
+      ],
+      "explanation": "Khushal Singh made Jalandhar his capital as the Singhpurias expanded their power in the Doaba."
+    },
+    "hi": {
+      "stem": "सिंहपुरिया मिसल के खुशहाल सिंह ने किस नगर को अपनी राजधानी बनाया?",
+      "options": [
+        "कपूरथला",
+        "राहों",
+        "बटाला",
+        "जालंधर"
+      ],
+      "explanation": "दोआबा में सिंहपुरिया मिसल का प्रभाव बढ़ने पर खुशहाल सिंह ने जालंधर को अपनी राजधानी बनाया।"
+    },
+    "pa": {
+      "stem": "ਸਿੰਘਪੁਰੀਆ ਮਿਸਲ ਦੇ ਖ਼ੁਸ਼ਹਾਲ ਸਿੰਘ ਨੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਨੂੰ ਆਪਣੀ ਰਾਜਧਾਨੀ ਬਣਾਇਆ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ",
+        "ਰਾਹੋਂ",
+        "ਬਟਾਲਾ",
+        "ਜਲੰਧਰ"
+      ],
+      "explanation": "ਦੁਆਬੇ ਵਿੱਚ ਸਿੰਘਪੁਰੀਆ ਮਿਸਲ ਦਾ ਅਸਰ ਵਧਣ ਨਾਲ ਖ਼ੁਸ਼ਹਾਲ ਸਿੰਘ ਨੇ ਜਲੰਧਰ ਨੂੰ ਆਪਣੀ ਰਾਜਧਾਨੀ ਬਣਾਇਆ।"
+    }
+  },
+  {
+    "id": 164,
+    "ql": 94,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-539"
+    ],
+    "aliases": [
+      "GAP-539"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which former Kanhaiya stronghold did Jassa Singh Ramgarhia fortify with a thick wall after regaining his territory?",
+      "options": [
+        "Kapurthala",
+        "Amritsar",
+        "Batala",
+        "Jalandhar"
+      ],
+      "explanation": "After defeating the Kanhaiyas with his allies, Jassa Singh established himself at Batala in the Bari Doab."
+    },
+    "hi": {
+      "stem": "अपना इलाका वापस पाने के बाद जस्सा सिंह रामगढ़िया ने कन्हैया मिसल के किस पुराने गढ़ के चारों ओर मोटी दीवार बनवाई?",
+      "options": [
+        "कपूरथला",
+        "अमृतसर",
+        "बटाला",
+        "जालंधर"
+      ],
+      "explanation": "सहयोगियों के साथ कन्हैया मिसल को हराकर जस्सा सिंह ने बारी दोआब के बटाला को अपना केंद्र बनाया।"
+    },
+    "pa": {
+      "stem": "ਆਪਣਾ ਇਲਾਕਾ ਵਾਪਸ ਲੈਣ ਮਗਰੋਂ ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ ਨੇ ਕਨ੍ਹਈਆ ਮਿਸਲ ਦੇ ਕਿਹੜੇ ਪੁਰਾਣੇ ਗੜ੍ਹ ਦੁਆਲੇ ਮੋਟੀ ਕੰਧ ਬਣਵਾਈ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਬਟਾਲਾ",
+        "ਜਲੰਧਰ"
+      ],
+      "explanation": "ਸਾਥੀਆਂ ਨਾਲ ਮਿਲ ਕੇ ਕਨ੍ਹਈਆ ਮਿਸਲ ਨੂੰ ਹਰਾਉਣ ਮਗਰੋਂ ਜੱਸਾ ਸਿੰਘ ਨੇ ਬਾਰੀ ਦੁਆਬ ਦੇ ਬਟਾਲੇ ਨੂੰ ਆਪਣਾ ਕੇਂਦਰ ਬਣਾਇਆ।"
+    }
+  },
+  {
+    "id": 165,
+    "ql": 94,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-540"
+    ],
+    "aliases": [
+      "GAP-540"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who rebuilt the fort at Gujranwala after its destruction by Ahmad Shah Durrani and named it Mahan Singh ki Garhi?",
+      "options": [
+        "Sahib Kaur",
+        "Mai Desan",
+        "Sada Kaur",
+        "Datar Kaur"
+      ],
+      "explanation": "Mai Desan, widow of Charat Singh, strengthened the Sukerchakia base at Gujranwala."
+    },
+    "hi": {
+      "stem": "अहमद शाह दुर्रानी के हमले में नष्ट हुए गुजरांवाला के किले को किसने दोबारा बनवाकर महान सिंह की गढ़ी नाम दिया?",
+      "options": [
+        "साहिब कौर",
+        "माई देसां",
+        "सदा कौर",
+        "दातार कौर"
+      ],
+      "explanation": "चढ़त सिंह की पत्नी माई देसां ने गुजरांवाला में सुकरचकिया मिसल का गढ़ मजबूत किया।"
+    },
+    "pa": {
+      "stem": "ਅਹਿਮਦ ਸ਼ਾਹ ਦੁਰਾਨੀ ਦੇ ਹਮਲੇ ਵਿੱਚ ਢਹਿ ਗਿਆ ਗੁਜਰਾਂਵਾਲੇ ਦਾ ਕਿਲ੍ਹਾ ਕਿਸ ਨੇ ਮੁੜ ਬਣਵਾ ਕੇ ਉਸ ਦਾ ਨਾਂ ਮਹਾਂ ਸਿੰਘ ਦੀ ਗੜ੍ਹੀ ਰੱਖਿਆ?",
+      "options": [
+        "ਸਾਹਿਬ ਕੌਰ",
+        "ਮਾਈ ਦੇਸਾਂ",
+        "ਸਦਾ ਕੌਰ",
+        "ਦਾਤਾਰ ਕੌਰ"
+      ],
+      "explanation": "ਚੜ੍ਹਤ ਸਿੰਘ ਦੀ ਪਤਨੀ ਮਾਈ ਦੇਸਾਂ ਨੇ ਗੁਜਰਾਂਵਾਲੇ ਵਿੱਚ ਸ਼ੁਕਰਚੱਕੀਆ ਮਿਸਲ ਦਾ ਗੜ੍ਹ ਮਜ਼ਬੂਤ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 166,
+    "ql": 94,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-541"
+    ],
+    "aliases": [
+      "GAP-541"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What did Mahan Singh rename Rasulnagar after defeating the Chattha chief Pir Muhammad?",
+      "options": [
+        "Ramnagar",
+        "Ramgarh",
+        "Ramnagar Kalan",
+        "Raipur"
+      ],
+      "explanation": "The Sukerchakia chief renamed the captured town Ramnagar. Ramgarh was the fort at Amritsar."
+    },
+    "hi": {
+      "stem": "चट्ठा सरदार पीर मुहम्मद को हराकर महान सिंह ने रसूलनगर का क्या नाम रखा?",
+      "options": [
+        "रामनगर",
+        "रामगढ़",
+        "रामनगर कलाँ",
+        "रायपुर"
+      ],
+      "explanation": "सुकरचकिया सरदार ने जीते हुए नगर का नाम रामनगर रखा। रामगढ़ अमृतसर का किला था।"
+    },
+    "pa": {
+      "stem": "ਚੱਠਾ ਸਰਦਾਰ ਪੀਰ ਮੁਹੰਮਦ ਨੂੰ ਹਰਾ ਕੇ ਮਹਾਂ ਸਿੰਘ ਨੇ ਰਸੂਲਨਗਰ ਦਾ ਕੀ ਨਾਂ ਰੱਖਿਆ?",
+      "options": [
+        "ਰਾਮਨਗਰ",
+        "ਰਾਮਗੜ੍ਹ",
+        "ਰਾਮਨਗਰ ਕਲਾਂ",
+        "ਰਾਇਪੁਰ"
+      ],
+      "explanation": "ਸ਼ੁਕਰਚੱਕੀਆ ਸਰਦਾਰ ਨੇ ਜਿੱਤੇ ਹੋਏ ਸ਼ਹਿਰ ਦਾ ਨਾਂ ਰਾਮਨਗਰ ਰੱਖਿਆ। ਰਾਮਗੜ੍ਹ ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਕਿਲ੍ਹਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 125,
+    "ql": 95,
+    "difficulty": "Easy",
+    "sources": [
+      "025"
+    ],
+    "aliases": [
+      "025"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "By what other name was the Faizalpuria Misl known?",
+      "options": [
+        "Panjgarhia Misl",
+        "Kanhaiya Misl",
+        "Nihang Misl",
+        "Singhpuria Misl"
+      ],
+      "explanation": "Nawab Kapur Singh’s misl appears under both names. Khushal Singh later made Jalandhar its headquarters."
+    },
+    "hi": {
+      "stem": "फैजलपुरिया मिसल को और किस नाम से जाना जाता था?",
+      "options": [
+        "पंजगढ़िया मिसल",
+        "कन्हैया मिसल",
+        "निहंग मिसल",
+        "सिंहपुरिया मिसल"
+      ],
+      "explanation": "नवाब कपूर सिंह की मिसल दोनों नामों से मिलती है। बाद में खुशहाल सिंह ने जालंधर को इसका मुख्य केंद्र बनाया।"
+    },
+    "pa": {
+      "stem": "ਫ਼ੈਜ਼ਲਪੁਰੀਆ ਮਿਸਲ ਨੂੰ ਹੋਰ ਕਿਹੜੇ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਸੀ?",
+      "options": [
+        "ਪੰਜਗੜ੍ਹੀਆ ਮਿਸਲ",
+        "ਕਨ੍ਹਈਆ ਮਿਸਲ",
+        "ਨਿਹੰਗ ਮਿਸਲ",
+        "ਸਿੰਘਪੁਰੀਆ ਮਿਸਲ"
+      ],
+      "explanation": "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ ਦੀ ਮਿਸਲ ਦੇ ਦੋਵੇਂ ਨਾਂ ਮਿਲਦੇ ਹਨ। ਬਾਅਦ ਵਿੱਚ ਖ਼ੁਸ਼ਹਾਲ ਸਿੰਘ ਨੇ ਜਲੰਧਰ ਨੂੰ ਇਸ ਦਾ ਮੁੱਖ ਕੇਂਦਰ ਬਣਾਇਆ।"
+    }
+  },
+  {
+    "id": 126,
+    "ql": 95,
+    "difficulty": "Easy",
+    "sources": [
+      "026"
+    ],
+    "aliases": [
+      "026"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "By what other name was the Karorsinghia Misl known?",
+      "options": [
+        "Singhpuria Misl",
+        "Panjgarhia Misl",
+        "Ahluwalia Misl",
+        "Nihang Misl"
+      ],
+      "explanation": "Panjgarhia was another name for the Karorsinghia Misl. Baghel Singh, who negotiated at Delhi in 1783, was one of its chiefs."
+    },
+    "hi": {
+      "stem": "करोड़सिंघिया मिसल को और किस नाम से जाना जाता था?",
+      "options": [
+        "सिंहपुरिया मिसल",
+        "पंजगढ़िया मिसल",
+        "आहलूवालिया मिसल",
+        "निहंग मिसल"
+      ],
+      "explanation": "करोड़सिंघिया मिसल का दूसरा नाम पंजगढ़िया था। 1783 में दिल्ली में बातचीत करने वाले बघेल सिंह इसी मिसल के सरदार थे।"
+    },
+    "pa": {
+      "stem": "ਕਰੋੜਸਿੰਘੀਆ ਮਿਸਲ ਨੂੰ ਹੋਰ ਕਿਹੜੇ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਸੀ?",
+      "options": [
+        "ਸਿੰਘਪੁਰੀਆ ਮਿਸਲ",
+        "ਪੰਜਗੜ੍ਹੀਆ ਮਿਸਲ",
+        "ਆਹਲੂਵਾਲੀਆ ਮਿਸਲ",
+        "ਨਿਹੰਗ ਮਿਸਲ"
+      ],
+      "explanation": "ਕਰੋੜਸਿੰਘੀਆ ਮਿਸਲ ਦਾ ਦੂਜਾ ਨਾਂ ਪੰਜਗੜ੍ਹੀਆ ਸੀ। 1783 ਵਿੱਚ ਦਿੱਲੀ ਵਿਖੇ ਗੱਲਬਾਤ ਕਰਨ ਵਾਲੇ ਬਘੇਲ ਸਿੰਘ ਇਸੇ ਮਿਸਲ ਦੇ ਸਰਦਾਰ ਸਨ।"
+    }
+  },
+  {
+    "id": 127,
+    "ql": 95,
+    "difficulty": "Easy",
+    "sources": [
+      "027",
+      "P"
+    ],
+    "aliases": [
+      "027"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "By what other name was the Shahid Misl known?",
+      "options": [
+        "Nihang Misl",
+        "Bhangi Misl",
+        "Singhpuria Misl",
+        "Panjgarhia Misl"
+      ],
+      "explanation": "Shahid Misl was also called Nihang Misl. Baba Deep Singh was one of its prominent leaders."
+    },
+    "hi": {
+      "stem": "शहीद मिसल को और किस नाम से जाना जाता था?",
+      "options": [
+        "निहंग मिसल",
+        "भंगी मिसल",
+        "सिंहपुरिया मिसल",
+        "पंजगढ़िया मिसल"
+      ],
+      "explanation": "शहीद मिसल का दूसरा नाम निहंग मिसल था। बाबा दीप सिंह जी इस मिसल के प्रमुख नेताओं में से एक थे।"
+    },
+    "pa": {
+      "stem": "ਸ਼ਹੀਦ ਮਿਸਲ ਨੂੰ ਹੋਰ ਕਿਹੜੇ ਨਾਂ ਨਾਲ ਜਾਣਿਆ ਜਾਂਦਾ ਸੀ?",
+      "options": [
+        "ਨਿਹੰਗ ਮਿਸਲ",
+        "ਭੰਗੀ ਮਿਸਲ",
+        "ਸਿੰਘਪੁਰੀਆ ਮਿਸਲ",
+        "ਪੰਜਗੜ੍ਹੀਆ ਮਿਸਲ"
+      ],
+      "explanation": "ਸ਼ਹੀਦ ਮਿਸਲ ਦਾ ਦੂਜਾ ਨਾਂ ਨਿਹੰਗ ਮਿਸਲ ਸੀ। ਬਾਬਾ ਦੀਪ ਸਿੰਘ ਜੀ ਇਸ ਮਿਸਲ ਦੇ ਮੁੱਖ ਆਗੂਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸਨ।"
+    }
+  },
+  {
+    "id": 128,
+    "ql": 95,
+    "difficulty": "Medium",
+    "sources": [
+      "028"
+    ],
+    "aliases": [
+      "028"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who was a prominent leader of the Shahid Misl?",
+      "options": [
+        "Charat Singh",
+        "Tara Singh Gheba",
+        "Baba Deep Singh",
+        "Jai Singh Kanhaiya"
+      ],
+      "explanation": "Baba Deep Singh was a prominent leader of the Shahid Misl. This misl was also called the Nihang Misl."
+    },
+    "hi": {
+      "stem": "शहीद मिसल के प्रमुख नेताओं में कौन शामिल थे?",
+      "options": [
+        "चढ़त सिंह",
+        "तारा सिंह घेबा",
+        "बाबा दीप सिंह",
+        "जय सिंह कन्हैया"
+      ],
+      "explanation": "बाबा दीप सिंह शहीद मिसल के सबसे प्रसिद्ध नेताओं में से एक थे।"
+    },
+    "pa": {
+      "stem": "ਸ਼ਹੀਦ ਮਿਸਲ ਦੇ ਮੁੱਖ ਆਗੂਆਂ ਵਿੱਚ ਕੌਣ ਸ਼ਾਮਲ ਸਨ?",
+      "options": [
+        "ਚੜ੍ਹਤ ਸਿੰਘ",
+        "ਤਾਰਾ ਸਿੰਘ ਘੇਬਾ",
+        "ਬਾਬਾ ਦੀਪ ਸਿੰਘ",
+        "ਜੈ ਸਿੰਘ ਕਨ੍ਹਈਆ"
+      ],
+      "explanation": "ਬਾਬਾ ਦੀਪ ਸਿੰਘ ਸ਼ਹੀਦ ਮਿਸਲ ਦੇ ਸਭ ਤੋਂ ਮਸ਼ਹੂਰ ਆਗੂਆਂ ਵਿੱਚੋਂ ਇੱਕ ਸਨ।"
+    }
+  },
+  {
+    "id": 129,
+    "ql": 95,
+    "difficulty": "Medium",
+    "sources": [
+      "029"
+    ],
+    "aliases": [
+      "029"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Tara Singh Gheba was a prominent leader of which misl?",
+      "options": [
+        "Ramgarhia Misl",
+        "Ahluwalia Misl",
+        "Bhangi Misl",
+        "Dallewalia Misl"
+      ],
+      "explanation": "Tara Singh Gheba led the Dallewalia Misl. His campaign across the Sutlej brought Dharamkot and Fatehgarh under his control."
+    },
+    "hi": {
+      "stem": "तारा सिंह घेबा किस मिसल के प्रमुख नेता थे?",
+      "options": [
+        "रामगढ़िया मिसल",
+        "आहलूवालिया मिसल",
+        "भंगी मिसल",
+        "डल्लेवालिया मिसल"
+      ],
+      "explanation": "तारा सिंह घेबा डल्लेवालिया मिसल के सरदार थे। सतलुज पार करके उन्होंने धरमकोट और फ़तेहगढ़ जीते।"
+    },
+    "pa": {
+      "stem": "ਤਾਰਾ ਸਿੰਘ ਘੇਬਾ ਕਿਹੜੀ ਮਿਸਲ ਦੇ ਮੁੱਖ ਆਗੂ ਸਨ?",
+      "options": [
+        "ਰਾਮਗੜ੍ਹੀਆ ਮਿਸਲ",
+        "ਆਹਲੂਵਾਲੀਆ ਮਿਸਲ",
+        "ਭੰਗੀ ਮਿਸਲ",
+        "ਡੱਲੇਵਾਲੀਆ ਮਿਸਲ"
+      ],
+      "explanation": "ਤਾਰਾ ਸਿੰਘ ਘੇਬਾ ਡੱਲੇਵਾਲੀਆ ਮਿਸਲ ਦੇ ਸਰਦਾਰ ਸਨ। ਸਤਲੁਜ ਪਾਰ ਕਰ ਕੇ ਉਨ੍ਹਾਂ ਨੇ ਧਰਮਕੋਟ ਤੇ ਫ਼ਤਹਿਗੜ੍ਹ ਜਿੱਤੇ।"
+    }
+  },
+  {
+    "id": 130,
+    "ql": 95,
+    "difficulty": "Hard",
+    "sources": [
+      "030"
+    ],
+    "aliases": [
+      "030"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who received the title 'Sultan-ul-Qaum'?",
+      "options": [
+        "Jassa Singh Ramgarhia",
+        "Jassa Singh Ahluwalia",
+        "Nawab Kapur Singh",
+        "Charat Singh"
+      ],
+      "explanation": "The Sikhs conferred the title on Jassa Singh Ahluwalia after entering Lahore in 1761. He had already commanded the Dal Khalsa."
+    },
+    "hi": {
+      "stem": "मानक पंजाब इतिहास में 'सुल्तान-उल-कौम' की उपाधि किसे दी गई?",
+      "options": [
+        "जस्सा सिंह रामगढ़िया",
+        "जस्सा सिंह आहलूवालिया",
+        "नवाब कपूर सिंह",
+        "चढ़त सिंह"
+      ],
+      "explanation": "1761 में लाहौर में प्रवेश के बाद सिखों ने जस्सा सिंह आहलूवालिया को यह उपाधि दी। वे पहले ही दल खालसा की कमान सँभाल चुके थे।"
+    },
+    "pa": {
+      "stem": "‘ਸੁਲਤਾਨ-ਉਲ-ਕੌਮ’ ਦੀ ਪਦਵੀ ਕਿਸ ਨੂੰ ਦਿੱਤੀ ਗਈ ਸੀ?",
+      "options": [
+        "ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ",
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+        "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ",
+        "ਚੜ੍ਹਤ ਸਿੰਘ"
+      ],
+      "explanation": "1761 ਵਿੱਚ ਲਾਹੌਰ ਵਿੱਚ ਦਾਖ਼ਲ ਹੋਣ ਪਿੱਛੋਂ ਸਿੱਖਾਂ ਨੇ ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ ਨੂੰ ਇਹ ਖ਼ਿਤਾਬ ਦਿੱਤਾ। ਉਹ ਪਹਿਲਾਂ ਹੀ ਦਲ ਖ਼ਾਲਸਾ ਦੀ ਕਮਾਨ ਸੰਭਾਲ ਚੁੱਕੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 139,
+    "ql": 95,
+    "difficulty": "Hard",
+    "sources": [
+      "039",
+      "M"
+    ],
+    "aliases": [
+      "039"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which pair gives both the alternative name of a misl and a princely house that emerged from it?",
+      "options": [
+        "Panjgarhia — Kalsia",
+        "Panjgarhia — Jind",
+        "Singhpuria — Kapurthala",
+        "Nihang — Nabha"
+      ],
+      "explanation": "Panjgarhia was another name for the Karorsinghia Misl, a branch of which became Kalsia. Singhpuria was the alternative name of the Faizalpuria Misl."
+    },
+    "hi": {
+      "stem": "किस जोड़े में एक ही मिसल का दूसरा नाम और उससे निकली रियासत सही दिए गए हैं?",
+      "options": [
+        "पंजगढ़िया — कलसिया",
+        "पंजगढ़िया — जींद",
+        "सिंहपुरिया — कपूरथला",
+        "निहंग — नाभा"
+      ],
+      "explanation": "पंजगढ़िया करोड़सिंघिया मिसल का दूसरा नाम था। इसी की एक शाखा से कलसिया रियासत बनी। सिंहपुरिया फ़ैज़लपुरिया मिसल का दूसरा नाम था।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਜੋੜੇ ਵਿੱਚ ਇੱਕੋ ਮਿਸਲ ਦਾ ਦੂਜਾ ਨਾਂ ਅਤੇ ਉਸ ਤੋਂ ਬਣੀ ਰਿਆਸਤ ਸਹੀ ਦਿੱਤੇ ਗਏ ਹਨ?",
+      "options": [
+        "ਪੰਜਗੜ੍ਹੀਆ — ਕਲਸੀਆ",
+        "ਪੰਜਗੜ੍ਹੀਆ — ਜੀਂਦ",
+        "ਸਿੰਘਪੁਰੀਆ — ਕਪੂਰਥਲਾ",
+        "ਨਿਹੰਗ — ਨਾਭਾ"
+      ],
+      "explanation": "ਪੰਜਗੜ੍ਹੀਆ ਕਰੋੜਸਿੰਘੀਆ ਮਿਸਲ ਦਾ ਦੂਜਾ ਨਾਂ ਸੀ। ਇਸੇ ਦੀ ਇੱਕ ਸ਼ਾਖਾ ਤੋਂ ਕਲਸੀਆ ਰਿਆਸਤ ਬਣੀ। ਸਿੰਘਪੁਰੀਆ ਫ਼ੈਜ਼ਲਪੁਰੀਆ ਮਿਸਲ ਦਾ ਦੂਜਾ ਨਾਂ ਸੀ।"
+    }
+  },
+  {
+    "id": 158,
+    "ql": 95,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-533"
+    ],
+    "aliases": [
+      "GAP-533"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Misl took its name from the Nakka region around Baherwal and Kasur?",
+      "options": [
+        "Kanhaiya",
+        "Ahluwalia",
+        "Nakai",
+        "Singhpuria"
+      ],
+      "explanation": "Hira Singh established his power around Baherwal. The territory gave the Nakai Misl its name."
+    },
+    "hi": {
+      "stem": "बहेड़वाल और कसूर के आसपास के नक्का क्षेत्र के नाम पर किस मिसल का नाम पड़ा?",
+      "options": [
+        "कन्हैया",
+        "अहलूवालिया",
+        "नकई",
+        "सिंहपुरिया"
+      ],
+      "explanation": "हीरा सिंह ने बहेड़वाल के आसपास अपना अधिकार स्थापित किया। इसी क्षेत्र से नकई मिसल को नाम मिला।"
+    },
+    "pa": {
+      "stem": "ਬਹਿੜਵਾਲ ਅਤੇ ਕਸੂਰ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਨੱਕੇ ਦੇ ਇਲਾਕੇ ਤੋਂ ਕਿਹੜੀ ਮਿਸਲ ਦਾ ਨਾਂ ਪਿਆ?",
+      "options": [
+        "ਕਨ੍ਹਈਆ",
+        "ਆਹਲੂਵਾਲੀਆ",
+        "ਨਕਈ",
+        "ਸਿੰਘਪੁਰੀਆ"
+      ],
+      "explanation": "ਹੀਰਾ ਸਿੰਘ ਨੇ ਬਹਿੜਵਾਲ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਆਪਣਾ ਰਾਜ ਕਾਇਮ ਕੀਤਾ। ਇਸ ਇਲਾਕੇ ਤੋਂ ਨਕਈ ਮਿਸਲ ਦਾ ਨਾਂ ਪਿਆ।"
+    }
+  },
+  {
+    "id": 167,
+    "ql": 95,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-542"
+    ],
+    "aliases": [
+      "GAP-542"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which two towns did Tara Singh Gheba of the Dallewalia Misl capture after crossing the Sutlej in 1760?",
+      "options": [
+        "Kasur and Chunian",
+        "Dharamkot and Fatehgarh",
+        "Batala and Kalanaur",
+        "Gujranwala and Sialkot"
+      ],
+      "explanation": "Tara Singh took Dharamkot and Fatehgarh on this expedition before returning to the Doaba."
+    },
+    "hi": {
+      "stem": "1760 में सतलुज पार करके डल्लेवालिया मिसल के तारा सिंह गेबा ने कौन से दो नगर जीते?",
+      "options": [
+        "कसूर और चूनियाँ",
+        "धरमकोट और फतेहगढ़",
+        "बटाला और कलानौर",
+        "गुजरांवाला और सियालकोट"
+      ],
+      "explanation": "इस मुहिम में तारा सिंह धरमकोट और फतेहगढ़ जीतकर दोआबा लौटे।"
+    },
+    "pa": {
+      "stem": "1760 ਵਿੱਚ ਸਤਲੁਜ ਪਾਰ ਕਰ ਕੇ ਡੱਲੇਵਾਲੀਆ ਮਿਸਲ ਦੇ ਤਾਰਾ ਸਿੰਘ ਘੇਬਾ ਨੇ ਕਿਹੜੇ ਦੋ ਸ਼ਹਿਰ ਜਿੱਤੇ?",
+      "options": [
+        "ਕਸੂਰ ਅਤੇ ਚੂਨੀਆਂ",
+        "ਧਰਮਕੋਟ ਅਤੇ ਫ਼ਤਹਿਗੜ੍ਹ",
+        "ਬਟਾਲਾ ਅਤੇ ਕਲਾਨੌਰ",
+        "ਗੁਜਰਾਂਵਾਲਾ ਅਤੇ ਸਿਆਲਕੋਟ"
+      ],
+      "explanation": "ਇਸ ਮੁਹਿੰਮ ਵਿੱਚ ਤਾਰਾ ਸਿੰਘ ਧਰਮਕੋਟ ਅਤੇ ਫ਼ਤਹਿਗੜ੍ਹ ਜਿੱਤ ਕੇ ਦੁਆਬੇ ਵਿੱਚ ਪਰਤੇ।"
+    }
+  },
+  {
+    "id": 170,
+    "ql": 95,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-545"
+    ],
+    "aliases": [
+      "GAP-545"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which chief of the Karorsinghia Misl stayed in Delhi to supervise the construction of historic gurdwaras in 1783?",
+      "options": [
+        "Tara Singh Gheba",
+        "Jassa Singh Ahluwalia",
+        "Jassa Singh Ramgarhia",
+        "Baghel Singh"
+      ],
+      "explanation": "Baghel Singh remained with a contingent after the main force withdrew. The work included Sis Ganj and Rakab Ganj."
+    },
+    "hi": {
+      "stem": "1783 में दिल्ली में ऐतिहासिक गुरुद्वारों के निर्माण की देखरेख के लिए करोड़सिंघिया मिसल के कौन से सरदार रुके?",
+      "options": [
+        "तारा सिंह गेबा",
+        "जस्सा सिंह अहलूवालिया",
+        "जस्सा सिंह रामगढ़िया",
+        "बघेल सिंह"
+      ],
+      "explanation": "मुख्य सेना के लौटने पर बघेल सिंह एक टुकड़ी के साथ रुके। इनमें सीस गंज और रकाब गंज के निर्माण का काम भी शामिल था।"
+    },
+    "pa": {
+      "stem": "1783 ਵਿੱਚ ਦਿੱਲੀ ਵਿਖੇ ਇਤਿਹਾਸਕ ਗੁਰਦੁਆਰਿਆਂ ਦੀ ਉਸਾਰੀ ਦੀ ਦੇਖ-ਰੇਖ ਲਈ ਕਰੋੜਸਿੰਘੀਆ ਮਿਸਲ ਦੇ ਕਿਹੜੇ ਸਰਦਾਰ ਰੁਕੇ?",
+      "options": [
+        "ਤਾਰਾ ਸਿੰਘ ਘੇਬਾ",
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+        "ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ",
+        "ਬਘੇਲ ਸਿੰਘ"
+      ],
+      "explanation": "ਮੁੱਖ ਫ਼ੌਜ ਦੇ ਮੁੜਨ ਮਗਰੋਂ ਬਘੇਲ ਸਿੰਘ ਇੱਕ ਟੁਕੜੀ ਨਾਲ ਰੁਕੇ। ਉਨ੍ਹਾਂ ਨੇ ਸੀਸ ਗੰਜ ਅਤੇ ਰਕਾਬ ਗੰਜ ਦੀ ਉਸਾਰੀ ਵੀ ਕਰਵਾਈ।"
+    }
+  },
+  {
+    "id": 106,
+    "ql": 96,
+    "difficulty": "Hard",
+    "sources": [
+      "006"
+    ],
+    "aliases": [
+      "006"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Sikh leader died in 1757 while marching to free Harmandir Sahib from the Afghans?",
+      "options": [
+        "Nawab Kapur Singh",
+        "Baba Ala Singh",
+        "Baba Deep Singh",
+        "Charat Singh"
+      ],
+      "explanation": "Baba Deep Singh led a force from Damdama Sahib towards Amritsar in 1757. He was martyred fighting to regain access to Harmandir Sahib."
+    },
+    "hi": {
+      "stem": "1757 में हरिमंदिर साहिब को अफगानों से मुक्त कराने जाते हुए कौन-से सिख नेता शहीद हुए?",
+      "options": [
+        "नवाब कपूर सिंह",
+        "बाबा आला सिंह",
+        "बाबा दीप सिंह",
+        "चढ़त सिंह"
+      ],
+      "explanation": "बाबा दीप सिंह 1757 में दमदमा साहिब से जत्था लेकर अमृतसर की ओर चले। हरिमंदिर साहिब को मुक्त कराने के संघर्ष में वे शहीद हुए।"
+    },
+    "pa": {
+      "stem": "1757 ਵਿੱਚ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਨੂੰ ਅਫ਼ਗਾਨਾਂ ਤੋਂ ਛੁਡਾਉਣ ਜਾਂਦਿਆਂ ਕਿਹੜੇ ਸਿੱਖ ਆਗੂ ਸ਼ਹੀਦ ਹੋਏ?",
+      "options": [
+        "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ",
+        "ਬਾਬਾ ਆਲਾ ਸਿੰਘ",
+        "ਬਾਬਾ ਦੀਪ ਸਿੰਘ",
+        "ਚੜ੍ਹਤ ਸਿੰਘ"
+      ],
+      "explanation": "ਬਾਬਾ ਦੀਪ ਸਿੰਘ ਜੀ 1757 ਵਿੱਚ ਦਮਦਮਾ ਸਾਹਿਬ ਤੋਂ ਜਥਾ ਲੈ ਕੇ ਅੰਮ੍ਰਿਤਸਰ ਵੱਲ ਤੁਰੇ। ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਨੂੰ ਆਜ਼ਾਦ ਕਰਾਉਣ ਲਈ ਲੜਦਿਆਂ ਉਹ ਸ਼ਹੀਦ ਹੋਏ।"
+    }
+  },
+  {
+    "id": 116,
+    "ql": 96,
+    "difficulty": "Medium",
+    "sources": [
+      "016"
+    ],
+    "aliases": [
+      "016"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who blew up Harmandir Sahib with gunpowder in 1762?",
+      "options": [
+        "Nadir Shah",
+        "Ahmad Shah Abdali",
+        "Aurangzeb",
+        "Mir Mannu"
+      ],
+      "explanation": "After the Vadda Ghallughara in 1762, Ahmad Shah Abdali marched to Amritsar and destroyed the shrine. The Sikhs subsequently rebuilt it."
+    },
+    "hi": {
+      "stem": "1762 में हरिमंदिर साहिब को बारूद से किसने उड़ाया?",
+      "options": [
+        "नादिर शाह",
+        "अहमद शाह अब्दाली",
+        "औरंगजेब",
+        "मीर मन्नू"
+      ],
+      "explanation": "1762 के बड़े घल्लूघारे के बाद अहमद शाह अब्दाली ने अमृतसर पहुँचकर हरिमंदिर साहिब को ध्वस्त किया। सिखों ने बाद में इसे फिर बनाया।"
+    },
+    "pa": {
+      "stem": "1762 ਵਿੱਚ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਨੂੰ ਬਾਰੂਦ ਨਾਲ ਕਿਸ ਨੇ ਉਡਾਇਆ?",
+      "options": [
+        "ਨਾਦਰ ਸ਼ਾਹ",
+        "ਅਹਿਮਦ ਸ਼ਾਹ ਅਬਦਾਲੀ",
+        "ਔਰੰਗਜ਼ੇਬ",
+        "ਮੀਰ ਮੰਨੂ"
+      ],
+      "explanation": "1762 ਦੇ ਵੱਡੇ ਘੱਲੂਘਾਰੇ ਪਿੱਛੋਂ ਅਹਿਮਦ ਸ਼ਾਹ ਅਬਦਾਲੀ ਨੇ ਅੰਮ੍ਰਿਤਸਰ ਪਹੁੰਚ ਕੇ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਢਾਹ ਦਿੱਤਾ। ਸਿੱਖਾਂ ਨੇ ਬਾਅਦ ਵਿੱਚ ਇਸ ਦੀ ਮੁੜ ਉਸਾਰੀ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 131,
+    "ql": 96,
+    "difficulty": "Medium",
+    "sources": [
+      "031",
+      "C"
+    ],
+    "aliases": [
+      "031"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "According to the Amritsar district history, which four misls exercised control in the city at different times?",
+      "options": [
+        "Ahluwalia, Ramgarhia, Kanhaiya and Bhangi",
+        "Faizalpuria, Karorsinghia, Nakai and Sukerchakia",
+        "Shahid, Nakai, Dallewalia and Phulkian",
+        "Sukerchakia, Dallewalia, Nishanwalia and Phulkian"
+      ],
+      "explanation": "The district account lists the Ahluwalia, Ramgarhia, Kanhaiya and Bhangi misls. Their influence varied across the city and over time."
+    },
+    "hi": {
+      "stem": "अमृतसर ज़िले के इतिहास के अनुसार अलग-अलग समय पर किन चार मिसलों का नगर में अधिकार रहा?",
+      "options": [
+        "आहलूवालिया, रामगढ़िया, कन्हैया और भंगी",
+        "फैजलपुरिया, करोड़सिंघिया, नकई और शुकरचकिया",
+        "शहीद, नकई, डल्लेवालिया और फुलकियाँ",
+        "शुकरचकिया, डल्लेवालिया, निशानवालिया और फुलकियाँ"
+      ],
+      "explanation": "ज़िले के इतिहास में आहलूवालिया, रामगढ़िया, कन्हैया और भंगी मिसलों के नाम हैं। अलग-अलग समय पर नगर के विभिन्न हिस्सों में उनका प्रभाव रहा।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਜ਼ਿਲ੍ਹੇ ਦੇ ਇਤਿਹਾਸ ਅਨੁਸਾਰ ਵੱਖ-ਵੱਖ ਸਮਿਆਂ ’ਤੇ ਕਿਹੜੀਆਂ ਚਾਰ ਮਿਸਲਾਂ ਦਾ ਸ਼ਹਿਰ ਵਿੱਚ ਕਬਜ਼ਾ ਰਿਹਾ?",
+      "options": [
+        "ਆਹਲੂਵਾਲੀਆ, ਰਾਮਗੜ੍ਹੀਆ, ਕਨ੍ਹਈਆ ਅਤੇ ਭੰਗੀ",
+        "ਫ਼ੈਜ਼ਲਪੁਰੀਆ, ਕਰੋੜਸਿੰਘੀਆ, ਨਕਈ ਅਤੇ ਸ਼ੁਕਰਚੱਕੀਆ",
+        "ਸ਼ਹੀਦ, ਨਕਈ, ਡੱਲੇਵਾਲੀਆ ਅਤੇ ਫੁਲਕੀਆਂ",
+        "ਸ਼ੁਕਰਚੱਕੀਆ, ਡੱਲੇਵਾਲੀਆ, ਨਿਸ਼ਾਨਵਾਲੀਆ ਅਤੇ ਫੁਲਕੀਆਂ"
+      ],
+      "explanation": "ਜ਼ਿਲ੍ਹੇ ਦੇ ਇਤਿਹਾਸ ਵਿੱਚ ਆਹਲੂਵਾਲੀਆ, ਰਾਮਗੜ੍ਹੀਆ, ਕਨ੍ਹਈਆ ਤੇ ਭੰਗੀ ਮਿਸਲਾਂ ਦੇ ਨਾਂ ਹਨ। ਵੱਖ-ਵੱਖ ਸਮਿਆਂ ਉੱਤੇ ਸ਼ਹਿਰ ਦੇ ਵੱਖਰੇ ਹਿੱਸਿਆਂ ਵਿੱਚ ਇਨ੍ਹਾਂ ਦਾ ਅਸਰ ਰਿਹਾ।"
+    }
+  },
+  {
+    "id": 133,
+    "ql": 96,
+    "difficulty": "Medium",
+    "sources": [
+      "033"
+    ],
+    "aliases": [
+      "033",
+      "034"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who rebuilt Ram Rauni and renamed it Ramgarh at Amritsar?",
+      "options": [
+        "Jassa Singh Ahluwalia",
+        "Charat Singh",
+        "Nawab Kapur Singh",
+        "Jassa Singh Ramgarhia"
+      ],
+      "explanation": "Jassa Singh Ramgarhia rebuilt Ram Rauni and renamed it Ramgarh. The Ramgarhia name later developed from this fort."
+    },
+    "hi": {
+      "stem": "अमृतसर में रामरौणी को दोबारा बनाकर उसका नाम रामगढ़ किसने रखा?",
+      "options": [
+        "जस्सा सिंह आहलूवालिया",
+        "चढ़त सिंह",
+        "नवाब कपूर सिंह",
+        "जस्सा सिंह रामगढ़िया"
+      ],
+      "explanation": "जस्सा सिंह रामगढ़िया ने अमृतसर में रामरौणी का पुनर्निर्माण किया और उसका नाम रामगढ़ रखा।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਰਾਮਰੌਣੀ ਨੂੰ ਦੁਬਾਰਾ ਬਣਾ ਕੇ ਉਸ ਦਾ ਨਾਂ ਰਾਮਗੜ੍ਹ ਕਿਸ ਨੇ ਰੱਖਿਆ?",
+      "options": [
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+        "ਚੜ੍ਹਤ ਸਿੰਘ",
+        "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ",
+        "ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ"
+      ],
+      "explanation": "ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ ਨੇ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਰਾਮਰੌਣੀ ਦਾ ਮੁੜ ਨਿਰਮਾਣ ਕੀਤਾ ਅਤੇ ਉਸ ਦਾ ਨਾਂ ਰਾਮਗੜ੍ਹ ਰੱਖਿਆ।"
+    }
+  },
+  {
+    "id": 135,
+    "ql": 96,
+    "difficulty": "Hard",
+    "sources": [
+      "035",
+      "G"
+    ],
+    "aliases": [
+      "035"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who summoned the Sikh chiefs in 1805 to consider Jaswant Rao Holkar’s request for support against the British?",
+      "options": [
+        "Baba Ala Singh",
+        "Kharak Singh",
+        "Ranjit Singh",
+        "Sher Singh"
+      ],
+      "explanation": "Ranjit Singh convened the chiefs when British forces pursued Holkar into Punjab. The consultation is often cited as a late example of political decision-making by gurmata."
+    },
+    "hi": {
+      "stem": "1805 में अंग्रेज़ों के विरुद्ध जसवंत राव होलकर की सहायता की माँग पर विचार के लिए सिख सरदारों को किसने बुलाया?",
+      "options": [
+        "बाबा आला सिंह",
+        "खड़क सिंह",
+        "रणजीत सिंह",
+        "शेर सिंह"
+      ],
+      "explanation": "अंग्रेज़ी सेना होलकर का पीछा करते हुए पंजाब पहुँची तो रणजीत सिंह ने सरदारों को बुलाया। इस बैठक को गुरमते से राजनीतिक निर्णय लेने के अंतिम उदाहरणों में गिना जाता है।"
+    },
+    "pa": {
+      "stem": "1805 ਵਿੱਚ ਅੰਗਰੇਜ਼ਾਂ ਵਿਰੁੱਧ ਜਸਵੰਤ ਰਾਓ ਹੋਲਕਰ ਦੀ ਮਦਦ ਦੀ ਮੰਗ ਬਾਰੇ ਵਿਚਾਰ ਕਰਨ ਲਈ ਸਿੱਖ ਸਰਦਾਰਾਂ ਨੂੰ ਕਿਸ ਨੇ ਸੱਦਿਆ?",
+      "options": [
+        "ਬਾਬਾ ਆਲਾ ਸਿੰਘ",
+        "ਖੜਕ ਸਿੰਘ",
+        "ਰਣਜੀਤ ਸਿੰਘ",
+        "ਸ਼ੇਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਅੰਗਰੇਜ਼ੀ ਫ਼ੌਜ ਹੋਲਕਰ ਦਾ ਪਿੱਛਾ ਕਰਦੀ ਪੰਜਾਬ ਪਹੁੰਚੀ ਤਾਂ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਸਰਦਾਰਾਂ ਨੂੰ ਸੱਦਿਆ। ਇਸ ਇਕੱਠ ਨੂੰ ਗੁਰਮਤੇ ਰਾਹੀਂ ਸਿਆਸੀ ਫ਼ੈਸਲਾ ਕਰਨ ਦੀਆਂ ਆਖ਼ਰੀ ਮਿਸਾਲਾਂ ਵਿੱਚ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 136,
+    "ql": 96,
+    "difficulty": "Hard",
+    "sources": [
+      "036",
+      "K"
+    ],
+    "aliases": [
+      "036"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which woman led the Kanhaiya Misl and helped Ranjit Singh win Lahore?",
+      "options": [
+        "Sahib Kaur",
+        "Chand Kaur",
+        "Jind Kaur",
+        "Sada Kaur"
+      ],
+      "explanation": "Sada Kaur led the Kanhaiya forces and was Ranjit Singh’s mother-in-law. Together they took Lahore from the Bhangi chiefs in July 1799."
+    },
+    "hi": {
+      "stem": "किस महिला ने कन्हैया मिसल का नेतृत्व किया और लाहौर जीतने में रणजीत सिंह की सहायता की?",
+      "options": [
+        "साहिब कौर",
+        "चंद कौर",
+        "जिंद कौर",
+        "सदा कौर"
+      ],
+      "explanation": "कन्हैया सेना की अगुवाई करने वाली सदा कौर रणजीत सिंह की सास थीं। दोनों ने जुलाई 1799 में भंगी सरदारों से लाहौर जीता।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਔਰਤ ਨੇ ਕਨ੍ਹਈਆ ਮਿਸਲ ਦੀ ਅਗਵਾਈ ਕੀਤੀ ਅਤੇ ਲਾਹੌਰ ਜਿੱਤਣ ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਮਦਦ ਕੀਤੀ?",
+      "options": [
+        "ਸਾਹਿਬ ਕੌਰ",
+        "ਚੰਦ ਕੌਰ",
+        "ਜਿੰਦ ਕੌਰ",
+        "ਸਦਾ ਕੌਰ"
+      ],
+      "explanation": "ਕਨ੍ਹਈਆ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਕਰਨ ਵਾਲੀ ਸਦਾ ਕੌਰ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਸੱਸ ਸੀ। ਦੋਵਾਂ ਨੇ ਜੁਲਾਈ 1799 ਵਿੱਚ ਭੰਗੀ ਸਰਦਾਰਾਂ ਤੋਂ ਲਾਹੌਰ ਜਿੱਤਿਆ।"
+    }
+  },
+  {
+    "id": 138,
+    "ql": 96,
+    "difficulty": "Hard",
+    "sources": [
+      "038",
+      "K"
+    ],
+    "aliases": [
+      "038"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which misl held Lahore before Ranjit Singh took it in 1799?",
+      "options": [
+        "Bhangi",
+        "Shahid",
+        "Nakai",
+        "Dallewalia"
+      ],
+      "explanation": "Mohar Singh, Sahib Singh and Chet Singh were the Bhangi chiefs holding Lahore when the forces of Ranjit Singh and Sada Kaur entered the city in 1799."
+    },
+    "hi": {
+      "stem": "1799 में रणजीत सिंह के अधिकार से पहले लाहौर किस मिसल के पास था?",
+      "options": [
+        "भंगी",
+        "शहीद",
+        "नकई",
+        "डल्लेवालिया"
+      ],
+      "explanation": "1799 में रणजीत सिंह और सदा कौर की सेना के प्रवेश से पहले लाहौर भंगी सरदार मोहर सिंह, साहिब सिंह और चेत सिंह के अधीन था।"
+    },
+    "pa": {
+      "stem": "1799 ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਕਬਜ਼ੇ ਤੋਂ ਪਹਿਲਾਂ ਲਾਹੌਰ ਕਿਹੜੀ ਮਿਸਲ ਕੋਲ ਸੀ?",
+      "options": [
+        "ਭੰਗੀ",
+        "ਸ਼ਹੀਦ",
+        "ਨਕਈ",
+        "ਡੱਲੇਵਾਲੀਆ"
+      ],
+      "explanation": "1799 ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਤੇ ਸਦਾ ਕੌਰ ਦੀ ਫ਼ੌਜ ਦੇ ਦਾਖ਼ਲੇ ਤੋਂ ਪਹਿਲਾਂ ਲਾਹੌਰ ਭੰਗੀ ਸਰਦਾਰ ਮੋਹਰ ਸਿੰਘ, ਸਾਹਿਬ ਸਿੰਘ ਤੇ ਚੇਤ ਸਿੰਘ ਦੇ ਕਬਜ਼ੇ ਵਿੱਚ ਸੀ।"
+    }
+  },
+  {
+    "id": 151,
+    "ql": 96,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-526"
+    ],
+    "aliases": [
+      "GAP-526"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Takht stands beside the tower known as Burj Baba Deep Singh Shaheed?",
+      "options": [
+        "Keshgarh Sahib",
+        "Damdama Sahib",
+        "Akal Takht",
+        "Hazur Sahib"
+      ],
+      "explanation": "The tower at Talwandi Sabo preserves the memory of Baba Deep Singh’s residence there."
+    },
+    "hi": {
+      "stem": "बुर्ज बाबा दीप सिंह शहीद किस तख्त के पास है?",
+      "options": [
+        "केसगढ़ साहिब",
+        "दमदमा साहिब",
+        "अकाल तख्त",
+        "हजूर साहिब"
+      ],
+      "explanation": "तलवंडी साबो का यह बुर्ज बाबा दीप सिंह जी के वहाँ रहने की याद दिलाता है।"
+    },
+    "pa": {
+      "stem": "ਬੁਰਜ ਬਾਬਾ ਦੀਪ ਸਿੰਘ ਸ਼ਹੀਦ ਕਿਹੜੇ ਤਖ਼ਤ ਦੇ ਕੋਲ ਹੈ?",
+      "options": [
+        "ਕੇਸਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਦਮਦਮਾ ਸਾਹਿਬ",
+        "ਅਕਾਲ ਤਖ਼ਤ",
+        "ਹਜ਼ੂਰ ਸਾਹਿਬ"
+      ],
+      "explanation": "ਤਲਵੰਡੀ ਸਾਬੋ ਦਾ ਇਹ ਬੁਰਜ ਬਾਬਾ ਦੀਪ ਸਿੰਘ ਜੀ ਦੀ ਰਿਹਾਇਸ਼ ਦੀ ਯਾਦ ਦਿਵਾਉਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 155,
+    "ql": 96,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-530"
+    ],
+    "aliases": [
+      "GAP-530"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which city did the area allotted to the Bhangi chief Gujjar Singh in 1765 become known as Qila Gujjar Singh?",
+      "options": [
+        "Sialkot",
+        "Gujranwala",
+        "Lahore",
+        "Amritsar"
+      ],
+      "explanation": "Gujjar Singh received a share of Lahore when the Sikh chiefs divided the city in 1765."
+    },
+    "hi": {
+      "stem": "1765 में भंगी सरदार गुज्जर सिंह को मिले किस शहर के हिस्से का नाम किला गुज्जर सिंह पड़ा?",
+      "options": [
+        "सियालकोट",
+        "गुजरांवाला",
+        "लाहौर",
+        "अमृतसर"
+      ],
+      "explanation": "1765 में सिख सरदारों ने लाहौर का बँटवारा किया तो शहर का एक हिस्सा गुज्जर सिंह को मिला।"
+    },
+    "pa": {
+      "stem": "1765 ਵਿੱਚ ਭੰਗੀ ਸਰਦਾਰ ਗੁੱਜਰ ਸਿੰਘ ਨੂੰ ਮਿਲੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਦੇ ਹਿੱਸੇ ਦਾ ਨਾਂ ਕਿਲ੍ਹਾ ਗੁੱਜਰ ਸਿੰਘ ਪਿਆ?",
+      "options": [
+        "ਸਿਆਲਕੋਟ",
+        "ਗੁਜਰਾਂਵਾਲਾ",
+        "ਲਾਹੌਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "1765 ਵਿੱਚ ਸਿੱਖ ਸਰਦਾਰਾਂ ਨੇ ਲਾਹੌਰ ਦੀ ਵੰਡ ਕੀਤੀ ਤਾਂ ਸ਼ਹਿਰ ਦਾ ਇੱਕ ਹਿੱਸਾ ਗੁੱਜਰ ਸਿੰਘ ਨੂੰ ਮਿਲਿਆ।"
+    }
+  },
+  {
+    "id": 157,
+    "ql": 96,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-532"
+    ],
+    "aliases": [
+      "GAP-532"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which cannon became famous as Bhangian di Top?",
+      "options": [
+        "Malik-i-Maidan",
+        "Zamzama",
+        "Jaivana",
+        "Dalmadal"
+      ],
+      "explanation": "Zamzama was cast in Lahore. Its later ownership by the Bhangi Misl gave it the Punjabi name."
+    },
+    "hi": {
+      "stem": "कौन सी तोप ‘भंगियों की तोप’ के नाम से प्रसिद्ध हुई?",
+      "options": [
+        "मलिक-ए-मैदान",
+        "जमजमा",
+        "जयवाण",
+        "दलमदल"
+      ],
+      "explanation": "जमजमा लाहौर में ढाली गई थी। बाद में यह भंगी मिसल के पास आई, इसलिए इसका यह नाम पड़ा।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਤੋਪ ‘ਭੰਗੀਆਂ ਦੀ ਤੋਪ’ ਵਜੋਂ ਮਸ਼ਹੂਰ ਹੋਈ?",
+      "options": [
+        "ਮਲਿਕ-ਏ-ਮੈਦਾਨ",
+        "ਜ਼ਮਜ਼ਮਾ",
+        "ਜੈਵਾਣ",
+        "ਦਲਮਦਲ"
+      ],
+      "explanation": "ਜ਼ਮਜ਼ਮਾ ਲਾਹੌਰ ਵਿੱਚ ਢਾਲੀ ਗਈ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਇਹ ਭੰਗੀ ਮਿਸਲ ਕੋਲ ਆ ਗਈ ਜਿਸ ਕਰਕੇ ਇਸ ਦਾ ਇਹ ਨਾਂ ਪਿਆ।"
+    }
+  },
+  {
+    "id": 118,
+    "ql": 97,
+    "difficulty": "Hard",
+    "sources": [
+      "018"
+    ],
+    "aliases": [
+      "018"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In Sikh history, what does the term Ghallughara denote in the names of the events of 1746 and 1762?",
+      "options": [
+        "Military blockade",
+        "Retaliatory raid",
+        "Forced migration",
+        "Massacre"
+      ],
+      "explanation": "The word denotes a massacre. The events at Kahnuwan in 1746 and Kup Rohira in 1762 are remembered as the Chhota and Vadda Ghallughara respectively."
+    },
+    "hi": {
+      "stem": "सिख इतिहास में 1746 और 1762 की घटनाओं के नाम में घल्लूघारा शब्द का क्या अर्थ है?",
+      "options": [
+        "सैन्य नाकाबंदी",
+        "जवाबी हमला",
+        "जबरन पलायन",
+        "नरसंहार"
+      ],
+      "explanation": "इस शब्द का अर्थ नरसंहार है। 1746 के काहनूवान और 1762 के कुप रोहीड़ा के नरसंहार क्रमशः छोटे और बड़े घल्लूघारे के रूप में याद किए जाते हैं।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਇਤਿਹਾਸ ਵਿੱਚ 1746 ਤੇ 1762 ਦੀਆਂ ਘਟਨਾਵਾਂ ਦੇ ਨਾਂ ਵਿੱਚ ਘੱਲੂਘਾਰਾ ਸ਼ਬਦ ਦਾ ਕੀ ਅਰਥ ਹੈ?",
+      "options": [
+        "ਫ਼ੌਜੀ ਨਾਕਾਬੰਦੀ",
+        "ਜਵਾਬੀ ਹਮਲਾ",
+        "ਜਬਰੀ ਉਜਾੜਾ",
+        "ਕਤਲੇਆਮ"
+      ],
+      "explanation": "ਇਸ ਸ਼ਬਦ ਦਾ ਅਰਥ ਕਤਲੇਆਮ ਹੈ। 1746 ਵਿੱਚ ਕਾਹਨੂੰਵਾਨ ਤੇ 1762 ਵਿੱਚ ਕੁੱਪ ਰੋਹੀੜਾ ਵਿਖੇ ਹੋਏ ਕਤਲੇਆਮ ਕ੍ਰਮਵਾਰ ਛੋਟੇ ਤੇ ਵੱਡੇ ਘੱਲੂਘਾਰੇ ਵਜੋਂ ਯਾਦ ਕੀਤੇ ਜਾਂਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 132,
+    "ql": 97,
+    "difficulty": "Medium",
+    "sources": [
+      "032"
+    ],
+    "aliases": [
+      "032"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who founded the princely state of Patiala?",
+      "options": [
+        "Gajpat Singh",
+        "Jassa Singh Ahluwalia",
+        "Baba Ala Singh",
+        "Nawab Kapur Singh"
+      ],
+      "explanation": "Ala Singh founded the Patiala branch of the Phulkian family. Nabha and Jind were separate states of the same lineage."
+    },
+    "hi": {
+      "stem": "पटियाला रियासत की स्थापना किसने की?",
+      "options": [
+        "गजपत सिंह",
+        "जस्सा सिंह अहलूवालिया",
+        "बाबा आला सिंह",
+        "नवाब कपूर सिंह"
+      ],
+      "explanation": "आला सिंह ने फूलकियाँ घराने की पटियाला शाखा की नींव रखी। नाभा और जींद इसी वंश की अलग रियासतें थीं।"
+    },
+    "pa": {
+      "stem": "ਪਟਿਆਲਾ ਰਿਆਸਤ ਕਿਸ ਨੇ ਕਾਇਮ ਕੀਤੀ?",
+      "options": [
+        "ਗਜਪਤ ਸਿੰਘ",
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+        "ਬਾਬਾ ਆਲਾ ਸਿੰਘ",
+        "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਆਲਾ ਸਿੰਘ ਨੇ ਫੂਲਕੀਆਂ ਘਰਾਣੇ ਦੀ ਪਟਿਆਲਾ ਸ਼ਾਖਾ ਦੀ ਨੀਂਹ ਰੱਖੀ। ਨਾਭਾ ਤੇ ਜੀਂਦ ਇਸੇ ਵੰਸ਼ ਦੀਆਂ ਵੱਖਰੀਆਂ ਰਿਆਸਤਾਂ ਸਨ।"
+    }
+  },
+  {
+    "id": 142,
+    "ql": 97,
+    "difficulty": "Hard",
+    "sources": [
+      "042"
+    ],
+    "aliases": [
+      "042"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which sequence places these developments in Punjab in order from earliest to latest?",
+      "options": [
+        "Misl confederacy → Consolidation under Ranjit Singh → Anglo-Sikh Wars",
+        "Misl confederacy → Anglo-Sikh Wars → Consolidation under Ranjit Singh",
+        "Consolidation under Ranjit Singh → Misl confederacy → Anglo-Sikh Wars",
+        "Anglo-Sikh Wars → Misl confederacy → Consolidation under Ranjit Singh"
+      ],
+      "explanation": "The Dal Khalsa and misl period came before Maharaja Ranjit Singh built the Sikh Empire. Ranjit Singh later brought many separate Sikh territories under a more centralised state."
+    },
+    "hi": {
+      "stem": "पंजाब के इन घटनाक्रमों का सही कालक्रम कौन-सा है?",
+      "options": [
+        "मिसल संघ → रणजीत सिंह के अधीन एकीकरण → अंग्रेज-सिख युद्ध",
+        "मिसल संघ → अंग्रेज-सिख युद्ध → रणजीत सिंह के अधीन एकीकरण",
+        "रणजीत सिंह के अधीन एकीकरण → मिसल संघ → अंग्रेज-सिख युद्ध",
+        "अंग्रेज-सिख युद्ध → मिसल संघ → रणजीत सिंह के अधीन एकीकरण"
+      ],
+      "explanation": "पहले अलग-अलग मिसलों के अपने क्षेत्र थे। रणजीत सिंह ने इनमें से कई क्षेत्रों को एक शासन के अधीन किया। अंग्रेज-सिख युद्ध उनकी मृत्यु के बाद शुरू हुए।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਇਨ੍ਹਾਂ ਘਟਨਾਕ੍ਰਮਾਂ ਦਾ ਮੁੱਢ ਤੋਂ ਅਖ਼ੀਰ ਤੱਕ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਮਿਸਲ ਸੰਘ → ਰਣਜੀਤ ਸਿੰਘ ਅਧੀਨ ਏਕੀਕਰਨ → ਅੰਗਰੇਜ਼-ਸਿੱਖ ਯੁੱਧ",
+        "ਮਿਸਲ ਸੰਘ → ਅੰਗਰੇਜ਼-ਸਿੱਖ ਯੁੱਧ → ਰਣਜੀਤ ਸਿੰਘ ਅਧੀਨ ਏਕੀਕਰਨ",
+        "ਰਣਜੀਤ ਸਿੰਘ ਅਧੀਨ ਏਕੀਕਰਨ → ਮਿਸਲ ਸੰਘ → ਅੰਗਰੇਜ਼-ਸਿੱਖ ਯੁੱਧ",
+        "ਅੰਗਰੇਜ਼-ਸਿੱਖ ਯੁੱਧ → ਮਿਸਲ ਸੰਘ → ਰਣਜੀਤ ਸਿੰਘ ਅਧੀਨ ਏਕੀਕਰਨ"
+      ],
+      "explanation": "ਪਹਿਲਾਂ ਵੱਖ-ਵੱਖ ਮਿਸਲਾਂ ਦੇ ਆਪਣੇ ਇਲਾਕੇ ਸਨ। ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਈ ਇਲਾਕੇ ਇੱਕ ਰਾਜ ਅਧੀਨ ਲਿਆਂਦੇ। ਅੰਗਰੇਜ਼-ਸਿੱਖ ਯੁੱਧ ਉਨ੍ਹਾਂ ਦੀ ਮੌਤ ਤੋਂ ਬਾਅਦ ਸ਼ੁਰੂ ਹੋਏ।"
+    }
+  },
+  {
+    "id": 145,
+    "ql": 97,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-054"
+    ],
+    "aliases": [
+      "GAP-054"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Where did the Chhota Ghallughara take place?",
+      "options": [
+        "Kup Rohira",
+        "The marshes of Kahnuwan",
+        "The plain of Chappar Chiri",
+        "Gurdas Nangal"
+      ],
+      "explanation": "The Chhota Ghallughara took place in the Kahnuwan area of Gurdaspur in 1746, when Yahya Khan was governor of Lahore."
+    },
+    "hi": {
+      "stem": "छोटा घल्लूघारा कहाँ हुआ था?",
+      "options": [
+        "कुप्प रोहीड़ा में",
+        "काहनूवान के दलदली क्षेत्र में",
+        "चप्पड़चिड़ी के मैदान में",
+        "गुरदास नंगल में"
+      ],
+      "explanation": "छोटा घल्लूघारा 1746 में गुरदासपुर के काहनूवान क्षेत्र में हुआ था। उस समय याहिया खान लाहौर का सूबेदार था।"
+    },
+    "pa": {
+      "stem": "ਛੋਟਾ ਘੱਲੂਘਾਰਾ ਕਿੱਥੇ ਵਾਪਰਿਆ ਸੀ?",
+      "options": [
+        "ਕੁੱਪ ਰੋਹੀੜੇ ਵਿਖੇ",
+        "ਕਾਹਨੂੰਵਾਨ ਦੇ ਛੰਭ ਵਿੱਚ",
+        "ਚੱਪੜਚਿੜੀ ਦੇ ਮੈਦਾਨ ਵਿੱਚ",
+        "ਗੁਰਦਾਸ ਨੰਗਲ ਵਿਖੇ"
+      ],
+      "explanation": "ਛੋਟਾ ਘੱਲੂਘਾਰਾ 1746 ਵਿੱਚ ਗੁਰਦਾਸਪੁਰ ਦੇ ਕਾਹਨੂੰਵਾਨ ਇਲਾਕੇ ਵਿੱਚ ਵਾਪਰਿਆ ਸੀ। ਉਸ ਵੇਲੇ ਯਾਹੀਆ ਖ਼ਾਨ ਲਾਹੌਰ ਦਾ ਸੂਬੇਦਾਰ ਸੀ।"
+    }
+  },
+  {
+    "id": 146,
+    "ql": 97,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-055"
+    ],
+    "aliases": [
+      "GAP-055"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which year did the Vadda Ghallughara take place at Kup Rohira?",
+      "options": [
+        "1762",
+        "1761",
+        "1757",
+        "1746"
+      ],
+      "explanation": "The Vadda Ghallughara took place at Kup Rohira in 1762, sixteen years after the Chhota Ghallughara."
+    },
+    "hi": {
+      "stem": "कुप्प रोहीड़ा में बड़ा घल्लूघारा किस वर्ष हुआ था?",
+      "options": [
+        "1762",
+        "1761",
+        "1757",
+        "1746"
+      ],
+      "explanation": "बड़ा घल्लूघारा 1762 में कुप्प रोहीड़ा में हुआ था। यह छोटे घल्लूघारे के 16 वर्ष बाद की घटना थी।"
+    },
+    "pa": {
+      "stem": "ਕੁੱਪ ਰੋਹੀੜੇ ਵਿਖੇ ਵੱਡਾ ਘੱਲੂਘਾਰਾ ਕਿਹੜੇ ਸਾਲ ਵਾਪਰਿਆ ਸੀ?",
+      "options": [
+        "1762",
+        "1761",
+        "1757",
+        "1746"
+      ],
+      "explanation": "ਵੱਡਾ ਘੱਲੂਘਾਰਾ 1762 ਵਿੱਚ ਕੁੱਪ ਰੋਹੀੜੇ ਵਿਖੇ ਵਾਪਰਿਆ ਸੀ। ਇਹ ਛੋਟੇ ਘੱਲੂਘਾਰੇ ਤੋਂ 16 ਸਾਲ ਬਾਅਦ ਦੀ ਘਟਨਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 147,
+    "ql": 97,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-056"
+    ],
+    "aliases": [
+      "GAP-056"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who was the diwan of Lahore governor Yahya Khan at the time of the Chhota Ghallughara?",
+      "options": [
+        "Dina Nath",
+        "Kaura Mal",
+        "Jaspat Rai",
+        "Lakhpat Rai"
+      ],
+      "explanation": "Lakhpat Rai was Yahya Khan’s diwan. His brother Jaspat Rai was the jagirdar of Eminabad."
+    },
+    "hi": {
+      "stem": "छोटे घल्लूघारे के समय लाहौर के सूबेदार याहिया खान का दीवान कौन था?",
+      "options": [
+        "दीना नाथ",
+        "कौड़ा मल",
+        "जसपत राय",
+        "लखपत राय"
+      ],
+      "explanation": "लखपत राय याहिया खान का दीवान था। उसका भाई जसपत राय ऐमनाबाद का जागीरदार था।"
+    },
+    "pa": {
+      "stem": "ਛੋਟੇ ਘੱਲੂਘਾਰੇ ਸਮੇਂ ਲਾਹੌਰ ਦੇ ਸੂਬੇਦਾਰ ਯਾਹੀਆ ਖ਼ਾਨ ਦਾ ਦੀਵਾਨ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਦੀਨਾ ਨਾਥ",
+        "ਕੌੜਾ ਮੱਲ",
+        "ਜਸਪਤ ਰਾਏ",
+        "ਲਖਪਤ ਰਾਏ"
+      ],
+      "explanation": "ਲਖਪਤ ਰਾਏ ਯਾਹੀਆ ਖ਼ਾਨ ਦਾ ਦੀਵਾਨ ਸੀ। ਜਸਪਤ ਰਾਏ ਉਸ ਦਾ ਭਰਾ ਸੀ ਅਤੇ ਐਮਨਾਬਾਦ ਦਾ ਜਾਗੀਰਦਾਰ ਸੀ।"
+    }
+  },
+  {
+    "id": 149,
+    "ql": 97,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-524"
+    ],
+    "aliases": [
+      "GAP-524"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Whose death at Eminabad prompted Lakhpat Rai to launch the campaign that led to the Chhota Ghallughara?",
+      "options": [
+        "Zakariya Khan",
+        "Yahya Khan",
+        "Jaspat Rai",
+        "Adina Beg"
+      ],
+      "explanation": "Jaspat Rai was Lakhpat Rai’s brother and the faujdar of Eminabad. His death preceded the campaign of 1746."
+    },
+    "hi": {
+      "stem": "एमनाबाद में किसकी मृत्यु के बाद लखपत राय ने वह मुहिम शुरू की जिसका परिणाम छोटा घल्लूघारा था?",
+      "options": [
+        "जकरिया खान",
+        "याहिया खान",
+        "जसपत राय",
+        "अदीना बेग"
+      ],
+      "explanation": "जसपत राय लखपत राय का भाई और एमनाबाद का फौजदार था। उसकी मृत्यु के बाद 1746 की मुहिम शुरू हुई।"
+    },
+    "pa": {
+      "stem": "ਐਮਨਾਬਾਦ ਵਿੱਚ ਕਿਸ ਦੀ ਮੌਤ ਮਗਰੋਂ ਲਖਪਤ ਰਾਏ ਨੇ ਉਹ ਮੁਹਿੰਮ ਸ਼ੁਰੂ ਕੀਤੀ ਜਿਸ ਦਾ ਨਤੀਜਾ ਛੋਟਾ ਘੱਲੂਘਾਰਾ ਸੀ?",
+      "options": [
+        "ਜ਼ਕਰੀਆ ਖ਼ਾਨ",
+        "ਯਾਹੀਆ ਖ਼ਾਨ",
+        "ਜਸਪਤ ਰਾਏ",
+        "ਅਦੀਨਾ ਬੇਗ"
+      ],
+      "explanation": "ਜਸਪਤ ਰਾਏ ਲਖਪਤ ਰਾਏ ਦਾ ਭਰਾ ਅਤੇ ਐਮਨਾਬਾਦ ਦਾ ਫ਼ੌਜਦਾਰ ਸੀ। ਉਸ ਦੀ ਮੌਤ ਮਗਰੋਂ 1746 ਦੀ ਮੁਹਿੰਮ ਸ਼ੁਰੂ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 152,
+    "ql": 97,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-527"
+    ],
+    "aliases": [
+      "GAP-527"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who led the Afghan forces that attacked the Sikhs at Kup and Rahira in 1762?",
+      "options": [
+        "Shah Shuja",
+        "Ahmad Shah Abdali",
+        "Nadir Shah",
+        "Zaman Shah"
+      ],
+      "explanation": "The attack near Malerkotla is remembered as the Vadda Ghallughara. Abdali is also known as Ahmad Shah Durrani."
+    },
+    "hi": {
+      "stem": "1762 में कुप्प और रहीड़ा में सिखों पर हमला करने वाली अफगान सेना का नेतृत्व किसने किया?",
+      "options": [
+        "शाह शुजा",
+        "अहमद शाह अब्दाली",
+        "नादिर शाह",
+        "जमान शाह"
+      ],
+      "explanation": "मलेरकोटला के पास हुआ यह हमला वड्डा घल्लूघारा कहलाता है। अब्दाली को अहमद शाह दुर्रानी भी कहते हैं।"
+    },
+    "pa": {
+      "stem": "1762 ਵਿੱਚ ਕੁੱਪ ਅਤੇ ਰਹੀੜੇ ਵਿਖੇ ਸਿੱਖਾਂ ਉੱਤੇ ਹਮਲਾ ਕਰਨ ਵਾਲੀ ਅਫ਼ਗਾਨ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਸ਼ਾਹ ਸ਼ੁਜਾ",
+        "ਅਹਿਮਦ ਸ਼ਾਹ ਅਬਦਾਲੀ",
+        "ਨਾਦਰ ਸ਼ਾਹ",
+        "ਜ਼ਮਾਨ ਸ਼ਾਹ"
+      ],
+      "explanation": "ਮਾਲੇਰਕੋਟਲੇ ਨੇੜੇ ਇਹ ਹਮਲਾ ਵੱਡੇ ਘੱਲੂਘਾਰੇ ਵਜੋਂ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ। ਅਬਦਾਲੀ ਨੂੰ ਅਹਿਮਦ ਸ਼ਾਹ ਦੁਰਾਨੀ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 153,
+    "ql": 97,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-528"
+    ],
+    "aliases": [
+      "GAP-528"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Afghan governor defended Sirhind against the Sikhs in January 1764?",
+      "options": [
+        "Mir Mannu",
+        "Adina Beg",
+        "Zain Khan",
+        "Wazir Khan"
+      ],
+      "explanation": "Zain Khan fought near Pir Jain in 1764. Wazir Khan had faced Banda Singh in 1710."
+    },
+    "hi": {
+      "stem": "जनवरी 1764 में किस अफगान सूबेदार ने सरहिंद की रक्षा के लिए सिखों का सामना किया?",
+      "options": [
+        "मीर मन्नू",
+        "अदीना बेग",
+        "जैन खान",
+        "वजीर खान"
+      ],
+      "explanation": "1764 में जैन खान पीर जैन के पास लड़ा था। वजीर खान का सामना 1710 में बंदा सिंह से हुआ था।"
+    },
+    "pa": {
+      "stem": "ਜਨਵਰੀ 1764 ਵਿੱਚ ਕਿਹੜੇ ਅਫ਼ਗਾਨ ਸੂਬੇਦਾਰ ਨੇ ਸਰਹਿੰਦ ਦੀ ਰਾਖੀ ਲਈ ਸਿੱਖਾਂ ਦਾ ਮੁਕਾਬਲਾ ਕੀਤਾ?",
+      "options": [
+        "ਮੀਰ ਮੰਨੂ",
+        "ਅਦੀਨਾ ਬੇਗ",
+        "ਜ਼ੈਨ ਖ਼ਾਨ",
+        "ਵਜ਼ੀਰ ਖ਼ਾਨ"
+      ],
+      "explanation": "1764 ਵਿੱਚ ਜ਼ੈਨ ਖ਼ਾਨ ਪੀਰ ਜੈਨ ਨੇੜੇ ਲੜਿਆ ਸੀ। ਵਜ਼ੀਰ ਖ਼ਾਨ ਦਾ ਮੁਕਾਬਲਾ 1710 ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਨਾਲ ਹੋਇਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 154,
+    "ql": 97,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-529",
+      "A"
+    ],
+    "aliases": [
+      "GAP-529"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Whose earlier seal supplied the wording for the Sikh coin commemorating the conquest of Sirhind in 1764?",
+      "options": [
+        "Jassa Singh Ahluwalia",
+        "Ala Singh",
+        "Nawab Kapur Singh",
+        "Banda Singh Bahadur"
+      ],
+      "explanation": "The inscription drew on Banda Singh Bahadur’s seal. Its reference to Deg and Tegh connected the new victory with the earlier Sikh assertion of authority."
+    },
+    "hi": {
+      "stem": "1764 में सरहिंद की विजय की याद में जारी सिख सिक्के का लेख किसकी पुरानी मुहर से लिया गया था?",
+      "options": [
+        "जस्सा सिंह आहलूवालिया",
+        "आला सिंह",
+        "नवाब कपूर सिंह",
+        "बंदा सिंह बहादुर"
+      ],
+      "explanation": "सिक्के की इबारत बंदा सिंह बहादुर की मुहर से ली गई। देग और तेग का उल्लेख नई विजय को पहले के सिख शासन की परंपरा से जोड़ता था।"
+    },
+    "pa": {
+      "stem": "1764 ਵਿੱਚ ਸਰਹਿੰਦ ਦੀ ਜਿੱਤ ਦੀ ਯਾਦ ਵਿੱਚ ਜਾਰੀ ਸਿੱਖ ਸਿੱਕੇ ਦੀ ਲਿਖਤ ਕਿਸ ਦੀ ਪੁਰਾਣੀ ਮੋਹਰ ਤੋਂ ਲਈ ਗਈ ਸੀ?",
+      "options": [
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+        "ਆਲਾ ਸਿੰਘ",
+        "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ",
+        "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ"
+      ],
+      "explanation": "ਸਿੱਕੇ ਦੀ ਲਿਖਤ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੀ ਮੋਹਰ ਤੋਂ ਲਈ ਗਈ। ਦੇਗ ਤੇ ਤੇਗ ਦਾ ਜ਼ਿਕਰ ਨਵੀਂ ਜਿੱਤ ਨੂੰ ਪਹਿਲੇ ਸਿੱਖ ਰਾਜ ਦੀ ਰਵਾਇਤ ਨਾਲ ਜੋੜਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 156,
+    "ql": 97,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-531"
+    ],
+    "aliases": [
+      "GAP-531"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which event occurred after the Vadda Ghallughara but before the Sikh chiefs divided Lahore in 1765?",
+      "options": [
+        "Defeat of Zain Khan at Sirhind",
+        "Entry of the Sikhs into the Red Fort",
+        "Grant of the title of Nawab to Kapur Singh",
+        "Formation of the Dal Khalsa"
+      ],
+      "explanation": "The Vadda Ghallughara took place in 1762. The Sikhs defeated Zain Khan in 1764 and divided Lahore the next year."
+    },
+    "hi": {
+      "stem": "वड्डे घल्लूघारे के बाद और 1765 में सिख सरदारों के बीच लाहौर के बँटवारे से पहले कौन सी घटना हुई?",
+      "options": [
+        "सरहिंद में जैन खान की हार",
+        "लाल किले में सिखों का प्रवेश",
+        "कपूर सिंह को नवाब की उपाधि मिलना",
+        "दल खालसा का गठन"
+      ],
+      "explanation": "वड्डा घल्लूघारा 1762 में हुआ। सिखों ने 1764 में जैन खान को हराया और अगले वर्ष लाहौर का बँटवारा हुआ।"
+    },
+    "pa": {
+      "stem": "ਵੱਡੇ ਘੱਲੂਘਾਰੇ ਮਗਰੋਂ ਅਤੇ 1765 ਵਿੱਚ ਸਿੱਖ ਸਰਦਾਰਾਂ ਵਿਚਕਾਰ ਲਾਹੌਰ ਦੀ ਵੰਡ ਤੋਂ ਪਹਿਲਾਂ ਕਿਹੜੀ ਘਟਨਾ ਵਾਪਰੀ?",
+      "options": [
+        "ਸਰਹਿੰਦ ਵਿੱਚ ਜ਼ੈਨ ਖ਼ਾਨ ਦੀ ਹਾਰ",
+        "ਲਾਲ ਕਿਲ੍ਹੇ ਵਿੱਚ ਸਿੱਖਾਂ ਦਾ ਪ੍ਰਵੇਸ਼",
+        "ਕਪੂਰ ਸਿੰਘ ਨੂੰ ਨਵਾਬ ਦਾ ਖ਼ਿਤਾਬ ਮਿਲਣਾ",
+        "ਦਲ ਖ਼ਾਲਸੇ ਦੀ ਸਥਾਪਨਾ"
+      ],
+      "explanation": "ਵੱਡਾ ਘੱਲੂਘਾਰਾ 1762 ਵਿੱਚ ਹੋਇਆ। ਸਿੱਖਾਂ ਨੇ 1764 ਵਿੱਚ ਜ਼ੈਨ ਖ਼ਾਨ ਨੂੰ ਹਰਾਇਆ ਅਤੇ ਅਗਲੇ ਸਾਲ ਲਾਹੌਰ ਦੀ ਵੰਡ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 160,
+    "ql": 97,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-535"
+    ],
+    "aliases": [
+      "GAP-535"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Rani Sahib Kaur, who led troops against the Marathas in 1794, belonged to which state?",
+      "options": [
+        "Kapurthala",
+        "Patiala",
+        "Malerkotla",
+        "Faridkot"
+      ],
+      "explanation": "Sahib Kaur was the sister of Patiala’s Raja Sahib Singh. She took military command during the Maratha advance in 1794."
+    },
+    "hi": {
+      "stem": "1794 में मराठों के विरुद्ध सेना का नेतृत्व करने वाली रानी साहिब कौर किस रियासत की थीं?",
+      "options": [
+        "कपूरथला",
+        "पटियाला",
+        "मलेरकोटला",
+        "फरीदकोट"
+      ],
+      "explanation": "साहिब कौर पटियाला के राजा साहिब सिंह की बहन थीं। 1794 में मराठों के आगे बढ़ने पर उन्होंने सेना की कमान सँभाली।"
+    },
+    "pa": {
+      "stem": "1794 ਵਿੱਚ ਮਰਾਠਿਆਂ ਵਿਰੁੱਧ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਕਰਨ ਵਾਲੀ ਰਾਣੀ ਸਾਹਿਬ ਕੌਰ ਕਿਹੜੀ ਰਿਆਸਤ ਦੀ ਸੀ?",
+      "options": [
+        "ਕਪੂਰਥਲਾ",
+        "ਪਟਿਆਲਾ",
+        "ਮਾਲੇਰਕੋਟਲਾ",
+        "ਫ਼ਰੀਦਕੋਟ"
+      ],
+      "explanation": "ਸਾਹਿਬ ਕੌਰ ਪਟਿਆਲੇ ਦੇ ਰਾਜਾ ਸਾਹਿਬ ਸਿੰਘ ਦੀ ਭੈਣ ਸਨ। 1794 ਵਿੱਚ ਮਰਾਠਿਆਂ ਦੇ ਅੱਗੇ ਵਧਣ ਵੇਲੇ ਉਨ੍ਹਾਂ ਨੇ ਫ਼ੌਜ ਦੀ ਕਮਾਨ ਸੰਭਾਲੀ।"
+    }
+  },
+  {
+    "id": 162,
+    "ql": 97,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-537"
+    ],
+    "aliases": [
+      "GAP-537"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "The ruling families of Patiala, Nabha and Jind traced their common ancestry to whom?",
+      "options": [
+        "Chaudhary Phul",
+        "Jai Singh Kanhaiya",
+        "Charat Singh",
+        "Baba Ala Singh"
+      ],
+      "explanation": "The three houses descended from Phul. Ala Singh founded the Patiala branch."
+    },
+    "hi": {
+      "stem": "पटियाला, नाभा और जींद के शासक घरानों का साझा पूर्वज कौन था?",
+      "options": [
+        "चौधरी फूल",
+        "जय सिंह कन्हैया",
+        "चढ़त सिंह",
+        "बाबा आला सिंह"
+      ],
+      "explanation": "तीनों घराने चौधरी फूल के वंशज थे। बाबा आला सिंह ने पटियाला रियासत की नींव रखी।"
+    },
+    "pa": {
+      "stem": "ਪਟਿਆਲਾ, ਨਾਭਾ ਅਤੇ ਜੀਂਦ ਦੇ ਸ਼ਾਹੀ ਘਰਾਣਿਆਂ ਦਾ ਸਾਂਝਾ ਵਡੇਰਾ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਚੌਧਰੀ ਫੂਲ",
+        "ਜੈ ਸਿੰਘ ਕਨ੍ਹਈਆ",
+        "ਚੜ੍ਹਤ ਸਿੰਘ",
+        "ਬਾਬਾ ਆਲਾ ਸਿੰਘ"
+      ],
+      "explanation": "ਤਿੰਨੇ ਘਰਾਣੇ ਚੌਧਰੀ ਫੂਲ ਦੇ ਵੰਸ਼ ਵਿੱਚੋਂ ਸਨ। ਬਾਬਾ ਆਲਾ ਸਿੰਘ ਨੇ ਪਟਿਆਲਾ ਰਿਆਸਤ ਦੀ ਨੀਂਹ ਰੱਖੀ।"
+    }
+  },
+  {
+    "id": 168,
+    "ql": 97,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-543"
+    ],
+    "aliases": [
+      "GAP-543"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which year did the combined Sikh forces enter the Red Fort in Delhi on 11 March?",
+      "options": [
+        "1799",
+        "1765",
+        "1772",
+        "1783"
+      ],
+      "explanation": "The entry into the Red Fort in March 1783 led to negotiations with Shah Alam II."
+    },
+    "hi": {
+      "stem": "सिखों की संयुक्त सेना ने किस वर्ष 11 मार्च को दिल्ली के लाल किले में प्रवेश किया?",
+      "options": [
+        "1799",
+        "1765",
+        "1772",
+        "1783"
+      ],
+      "explanation": "मार्च 1783 में लाल किले में प्रवेश के बाद शाह आलम द्वितीय से बातचीत हुई।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖਾਂ ਦੀ ਸਾਂਝੀ ਫ਼ੌਜ ਨੇ ਕਿਹੜੇ ਸਾਲ 11 ਮਾਰਚ ਨੂੰ ਦਿੱਲੀ ਦੇ ਲਾਲ ਕਿਲ੍ਹੇ ਵਿੱਚ ਪ੍ਰਵੇਸ਼ ਕੀਤਾ?",
+      "options": [
+        "1799",
+        "1765",
+        "1772",
+        "1783"
+      ],
+      "explanation": "ਮਾਰਚ 1783 ਵਿੱਚ ਲਾਲ ਕਿਲ੍ਹੇ ਅੰਦਰ ਦਾਖ਼ਲ ਹੋਣ ਮਗਰੋਂ ਸ਼ਾਹ ਆਲਮ ਦੂਜੇ ਨਾਲ ਗੱਲਬਾਤ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 169,
+    "ql": 97,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-544"
+    ],
+    "aliases": [
+      "GAP-544"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Whose mediation did Shah Alam II seek in the negotiations with the Sikhs at Delhi in 1783?",
+      "options": [
+        "Mai Desan",
+        "Sada Kaur",
+        "Begum Samru",
+        "Begum Hazrat Mahal"
+      ],
+      "explanation": "Begum Samru helped arrange terms for the main Sikh force to return to Punjab."
+    },
+    "hi": {
+      "stem": "1783 में दिल्ली में सिखों से बातचीत के लिए शाह आलम द्वितीय ने किसकी मध्यस्थता माँगी?",
+      "options": [
+        "माई देसां",
+        "सदा कौर",
+        "बेगम समरू",
+        "बेगम हजरत महल"
+      ],
+      "explanation": "बेगम समरू ने उस समझौते में मदद की जिसके तहत मुख्य सिख सेना पंजाब लौट गई।"
+    },
+    "pa": {
+      "stem": "1783 ਵਿੱਚ ਦਿੱਲੀ ਵਿਖੇ ਸਿੱਖਾਂ ਨਾਲ ਗੱਲਬਾਤ ਲਈ ਸ਼ਾਹ ਆਲਮ ਦੂਜੇ ਨੇ ਕਿਸ ਨੂੰ ਵਿਚੋਲਗੀ ਕਰਨ ਲਈ ਕਿਹਾ?",
+      "options": [
+        "ਮਾਈ ਦੇਸਾਂ",
+        "ਸਦਾ ਕੌਰ",
+        "ਬੇਗਮ ਸਮਰੂ",
+        "ਬੇਗਮ ਹਜ਼ਰਤ ਮਹਿਲ"
+      ],
+      "explanation": "ਬੇਗਮ ਸਮਰੂ ਨੇ ਸਮਝੌਤਾ ਕਰਵਾਉਣ ਵਿੱਚ ਮਦਦ ਕੀਤੀ ਜਿਸ ਤਹਿਤ ਸਿੱਖਾਂ ਦੀ ਮੁੱਖ ਫ਼ੌਜ ਪੰਜਾਬ ਪਰਤ ਗਈ।"
+    }
+  },
+  {
+    "id": 201,
+    "ql": 91,
+    "difficulty": "Medium",
+    "sources": [
+      "D"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "How many independent jathas were brought together to form the Dal Khalsa in 1748?",
+      "options": [
+        "11",
+        "12",
+        "65",
+        "25"
+      ],
+      "explanation": "By March 1748 the number of jathas had risen to 65. These were regrouped into eleven misls at the Vaisakhi assembly."
+    },
+    "hi": {
+      "stem": "1748 में कितने स्वतंत्र जत्थों को मिलाकर दल खालसा बनाया गया?",
+      "options": [
+        "11",
+        "12",
+        "65",
+        "25"
+      ],
+      "explanation": "मार्च 1748 तक जत्थों की संख्या 65 हो गई थी। बैसाखी की सभा में इन्हें ग्यारह मिसलों में बाँटा गया।"
+    },
+    "pa": {
+      "stem": "1748 ਵਿੱਚ ਕਿੰਨੇ ਸੁਤੰਤਰ ਜਥੇ ਇਕੱਠੇ ਕਰ ਕੇ ਦਲ ਖ਼ਾਲਸਾ ਬਣਾਇਆ ਗਿਆ?",
+      "options": [
+        "11",
+        "12",
+        "65",
+        "25"
+      ],
+      "explanation": "ਮਾਰਚ 1748 ਤੱਕ ਜਥਿਆਂ ਦੀ ਗਿਣਤੀ 65 ਹੋ ਗਈ ਸੀ। ਵਿਸਾਖੀ ਦੇ ਇਕੱਠ ਵਿੱਚ ਇਨ੍ਹਾਂ ਨੂੰ ਗਿਆਰਾਂ ਮਿਸਲਾਂ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 202,
+    "ql": 91,
+    "difficulty": "Medium",
+    "sources": [
+      "D"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Whose first invasion of India coincided with the year the Dal Khalsa was organised?",
+      "options": [
+        "Timur Shah",
+        "Ahmad Shah Durrani",
+        "Nadir Shah",
+        "Zaman Shah"
+      ],
+      "explanation": "Durrani occupied Lahore in January 1748. The Sikhs met at Amritsar that Vaisakhi, nine years after Nadir Shah’s invasion."
+    },
+    "hi": {
+      "stem": "दल खालसा के गठन वाले वर्ष में किसने भारत पर अपना पहला आक्रमण किया?",
+      "options": [
+        "तैमूर शाह",
+        "अहमद शाह दुर्रानी",
+        "नादिर शाह",
+        "ज़मान शाह"
+      ],
+      "explanation": "दुर्रानी ने जनवरी 1748 में लाहौर पर अधिकार किया। उसी बैसाखी पर सिख अमृतसर में मिले। नादिर शाह का आक्रमण नौ वर्ष पहले हुआ था।"
+    },
+    "pa": {
+      "stem": "ਦਲ ਖ਼ਾਲਸਾ ਬਣਨ ਵਾਲੇ ਸਾਲ ਕਿਸ ਨੇ ਭਾਰਤ ਉੱਤੇ ਆਪਣਾ ਪਹਿਲਾ ਹਮਲਾ ਕੀਤਾ?",
+      "options": [
+        "ਤੈਮੂਰ ਸ਼ਾਹ",
+        "ਅਹਿਮਦ ਸ਼ਾਹ ਦੁਰਾਨੀ",
+        "ਨਾਦਰ ਸ਼ਾਹ",
+        "ਜ਼ਮਾਨ ਸ਼ਾਹ"
+      ],
+      "explanation": "ਦੁਰਾਨੀ ਨੇ ਜਨਵਰੀ 1748 ਵਿੱਚ ਲਾਹੌਰ ਉੱਤੇ ਕਬਜ਼ਾ ਕੀਤਾ। ਉਸੇ ਸਾਲ ਵਿਸਾਖੀ ਉੱਤੇ ਸਿੱਖ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਮਿਲੇ। ਨਾਦਰ ਸ਼ਾਹ ਦਾ ਹਮਲਾ ਨੌਂ ਸਾਲ ਪਹਿਲਾਂ ਹੋਇਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 203,
+    "ql": 91,
+    "difficulty": "Medium",
+    "sources": [
+      "S"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "How many jathas did the Sarbat Khalsa resolve to form at Diwali in 1745?",
+      "options": [
+        "40",
+        "65",
+        "11",
+        "25"
+      ],
+      "explanation": "The 1745 resolution formed 25 bands of about a hundred fighters each. Their number grew before the next major reorganisation in 1748."
+    },
+    "hi": {
+      "stem": "1745 की दीवाली पर सरबत खालसा ने कितने जत्थे बनाने का निर्णय लिया?",
+      "options": [
+        "40",
+        "65",
+        "11",
+        "25"
+      ],
+      "explanation": "1745 में लगभग सौ-सौ योद्धाओं के 25 जत्थे बनाए गए। 1748 में अगले बड़े पुनर्गठन से पहले इनकी संख्या बढ़ गई।"
+    },
+    "pa": {
+      "stem": "1745 ਦੀ ਦੀਵਾਲੀ ਵੇਲੇ ਸਰਬੱਤ ਖ਼ਾਲਸਾ ਨੇ ਕਿੰਨੇ ਜਥੇ ਬਣਾਉਣ ਦਾ ਫ਼ੈਸਲਾ ਕੀਤਾ?",
+      "options": [
+        "40",
+        "65",
+        "11",
+        "25"
+      ],
+      "explanation": "1745 ਵਿੱਚ ਲਗਭਗ ਸੌ-ਸੌ ਯੋਧਿਆਂ ਦੇ 25 ਜਥੇ ਬਣਾਏ ਗਏ। 1748 ਦੀ ਅਗਲੀ ਵੱਡੀ ਵੰਡ ਤੋਂ ਪਹਿਲਾਂ ਇਨ੍ਹਾਂ ਦੀ ਗਿਣਤੀ ਵਧ ਗਈ।"
+    }
+  },
+  {
+    "id": 204,
+    "ql": 91,
+    "difficulty": "Medium",
+    "sources": [
+      "D"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which institution symbolised the unity of the Dal Khalsa despite the separate banners of its misls?",
+      "options": [
+        "Akal Takht",
+        "Takht Sri Patna Sahib",
+        "Anandgarh Fort",
+        "Ram Rauni"
+      ],
+      "explanation": "The Akal Takht at Amritsar represented collective authority. Ram Rauni served as a defensive fort in the same city."
+    },
+    "hi": {
+      "stem": "अलग-अलग निशानों वाली मिसलों के बावजूद कौन-सी संस्था दल खालसा की एकता का प्रतीक थी?",
+      "options": [
+        "अकाल तख्त",
+        "तख्त श्री पटना साहिब",
+        "आनंदगढ़ किला",
+        "राम रौणी"
+      ],
+      "explanation": "अमृतसर में अकाल तख्त सामूहिक सत्ता का प्रतीक था। इसी नगर में राम रौणी रक्षा के लिए बनाया गया किला था।"
+    },
+    "pa": {
+      "stem": "ਮਿਸਲਾਂ ਦੇ ਵੱਖੋ-ਵੱਖਰੇ ਨਿਸ਼ਾਨ ਹੋਣ ਦੇ ਬਾਵਜੂਦ ਕਿਹੜੀ ਸੰਸਥਾ ਦਲ ਖ਼ਾਲਸਾ ਦੀ ਏਕਤਾ ਦਾ ਪ੍ਰਤੀਕ ਸੀ?",
+      "options": [
+        "ਅਕਾਲ ਤਖ਼ਤ",
+        "ਤਖ਼ਤ ਸ੍ਰੀ ਪਟਨਾ ਸਾਹਿਬ",
+        "ਆਨੰਦਗੜ੍ਹ ਕਿਲ੍ਹਾ",
+        "ਰਾਮ ਰੌਣੀ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਅਕਾਲ ਤਖ਼ਤ ਸਾਂਝੇ ਅਧਿਕਾਰ ਦਾ ਪ੍ਰਤੀਕ ਸੀ। ਇਸੇ ਸ਼ਹਿਰ ਵਿੱਚ ਰਾਮ ਰੌਣੀ ਰਾਖੀ ਲਈ ਬਣਾਇਆ ਕਿਲ੍ਹਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 205,
+    "ql": 92,
+    "difficulty": "Medium",
+    "sources": [
+      "S"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who helped settle the dispute between the Tat Khalsa and the Bandais at the Diwali gathering of 1723?",
+      "options": [
+        "Jassa Singh Ahluwalia",
+        "Baba Ala Singh",
+        "Nawab Kapur Singh",
+        "Bhai Mani Singh"
+      ],
+      "explanation": "Bhai Mani Singh’s mediation prevented a clash. The episode illustrates the assembly’s role in settling disputes within the Panth."
+    },
+    "hi": {
+      "stem": "1723 की दीवाली के जमावड़े में तत खालसा और बंदई सिखों का विवाद किसने सुलझाया?",
+      "options": [
+        "जस्सा सिंह आहलूवालिया",
+        "बाबा आला सिंह",
+        "नवाब कपूर सिंह",
+        "भाई मनी सिंह"
+      ],
+      "explanation": "भाई मनी सिंह की मध्यस्थता से टकराव टला। यह घटना पंथ के आपसी विवाद सुलझाने में सभा की भूमिका दिखाती है।"
+    },
+    "pa": {
+      "stem": "1723 ਦੇ ਦੀਵਾਲੀ ਇਕੱਠ ਵਿੱਚ ਤੱਤ ਖ਼ਾਲਸਾ ਤੇ ਬੰਦਈ ਸਿੱਖਾਂ ਦਾ ਝਗੜਾ ਸੁਲਝਾਉਣ ਵਿੱਚ ਕਿਸ ਨੇ ਮਦਦ ਕੀਤੀ?",
+      "options": [
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+        "ਬਾਬਾ ਆਲਾ ਸਿੰਘ",
+        "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ",
+        "ਭਾਈ ਮਨੀ ਸਿੰਘ"
+      ],
+      "explanation": "ਭਾਈ ਮਨੀ ਸਿੰਘ ਜੀ ਦੀ ਵਿਚੋਲਗੀ ਨਾਲ ਟਕਰਾਅ ਟਲ ਗਿਆ। ਇਹ ਘਟਨਾ ਪੰਥ ਦੇ ਆਪਸੀ ਝਗੜੇ ਸੁਲਝਾਉਣ ਵਿੱਚ ਇਕੱਠ ਦੀ ਭੂਮਿਕਾ ਦਰਸਾਉਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 206,
+    "ql": 92,
+    "difficulty": "Medium",
+    "sources": [
+      "T"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which duty was originally assigned to the Budha Dal while the Taruna Dal remained mobile?",
+      "options": [
+        "Care of shrines at Amritsar",
+        "Defence of the Khyber Pass",
+        "Control of the Lahore mint",
+        "Collection of tribute in Delhi"
+      ],
+      "explanation": "The veterans remained at Amritsar to look after the shrines. The younger jathas could be sent wherever fighting was expected."
+    },
+    "hi": {
+      "stem": "तरुणा दल को अलग-अलग मोर्चों पर भेजने की व्यवस्था में बुड्ढा दल को आरंभ में क्या काम दिया गया?",
+      "options": [
+        "अमृतसर के धर्मस्थलों की देखभाल",
+        "खैबर दर्रे की रक्षा",
+        "लाहौर की टकसाल का प्रबंध",
+        "दिल्ली में नज़राने की वसूली"
+      ],
+      "explanation": "अनुभवी योद्धा धर्मस्थलों की देखभाल के लिए अमृतसर में रहे। युवा जत्थों को ज़रूरत के अनुसार मोर्चों पर भेजा जा सकता था।"
+    },
+    "pa": {
+      "stem": "ਤਰੁਣਾ ਦਲ ਨੂੰ ਲੋੜ ਅਨੁਸਾਰ ਵੱਖ-ਵੱਖ ਮੋਰਚਿਆਂ ’ਤੇ ਭੇਜਣ ਸਮੇਂ ਬੁੱਢਾ ਦਲ ਨੂੰ ਸ਼ੁਰੂ ਵਿੱਚ ਕਿਹੜਾ ਕੰਮ ਦਿੱਤਾ ਗਿਆ?",
+      "options": [
+        "ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਧਾਰਮਿਕ ਅਸਥਾਨਾਂ ਦੀ ਸੰਭਾਲ",
+        "ਖ਼ੈਬਰ ਦੱਰੇ ਦੀ ਰਾਖੀ",
+        "ਲਾਹੌਰ ਦੀ ਟਕਸਾਲ ਦਾ ਪ੍ਰਬੰਧ",
+        "ਦਿੱਲੀ ਵਿੱਚ ਨਜ਼ਰਾਨੇ ਦੀ ਉਗਰਾਹੀ"
+      ],
+      "explanation": "ਤਜਰਬੇਕਾਰ ਯੋਧੇ ਅਸਥਾਨਾਂ ਦੀ ਸੰਭਾਲ ਲਈ ਅੰਮ੍ਰਿਤਸਰ ਰਹੇ। ਨੌਜਵਾਨਾਂ ਦੇ ਜਥੇ ਲੋੜ ਅਨੁਸਾਰ ਮੋਰਚਿਆਂ ’ਤੇ ਭੇਜੇ ਜਾ ਸਕਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 207,
+    "ql": 92,
+    "difficulty": "Medium",
+    "sources": [
+      "T"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Lahore governor ended the truce with the Sikhs in 1735, forcing both Dals to leave Amritsar?",
+      "options": [
+        "Mir Mannu",
+        "Zakariya Khan",
+        "Yahya Khan",
+        "Adina Beg"
+      ],
+      "explanation": "Zakariya Khan had offered terms in 1733. When he resumed persecution two years later, the two Dals sought shelter in forests and hills."
+    },
+    "hi": {
+      "stem": "लाहौर के किस सूबेदार ने 1735 में सिखों से समझौता तोड़ा जिससे दोनों दलों को अमृतसर छोड़ना पड़ा?",
+      "options": [
+        "मीर मन्नू",
+        "ज़करिया खाँ",
+        "याह्या खाँ",
+        "अदीना बेग"
+      ],
+      "explanation": "ज़करिया खाँ ने 1733 में समझौते की पेशकश की थी। दो साल बाद दमन फिर शुरू हुआ तो दोनों दलों ने जंगलों और पहाड़ियों में शरण ली।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਦੇ ਕਿਹੜੇ ਸੂਬੇਦਾਰ ਨੇ 1735 ਵਿੱਚ ਸਿੱਖਾਂ ਨਾਲ ਸਮਝੌਤਾ ਤੋੜਿਆ ਜਿਸ ਕਾਰਨ ਦੋਵਾਂ ਦਲਾਂ ਨੂੰ ਅੰਮ੍ਰਿਤਸਰ ਛੱਡਣਾ ਪਿਆ?",
+      "options": [
+        "ਮੀਰ ਮੰਨੂ",
+        "ਜ਼ਕਰੀਆ ਖ਼ਾਨ",
+        "ਯਾਹੀਆ ਖ਼ਾਨ",
+        "ਅਦੀਨਾ ਬੇਗ"
+      ],
+      "explanation": "ਜ਼ਕਰੀਆ ਖ਼ਾਨ ਨੇ 1733 ਵਿੱਚ ਸਮਝੌਤੇ ਦੀ ਪੇਸ਼ਕਸ਼ ਕੀਤੀ ਸੀ। ਦੋ ਸਾਲ ਬਾਅਦ ਜ਼ੁਲਮ ਫਿਰ ਸ਼ੁਰੂ ਹੋਇਆ ਤਾਂ ਦੋਵਾਂ ਦਲਾਂ ਨੇ ਜੰਗਲਾਂ ਤੇ ਪਹਾੜਾਂ ਵਿੱਚ ਪਨਾਹ ਲਈ।"
+    }
+  },
+  {
+    "id": 208,
+    "ql": 93,
+    "difficulty": "Medium",
+    "sources": [
+      "M"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who normally kept village land records under the misls?",
+      "options": [
+        "Kotwal",
+        "Chowkidar",
+        "Patwari",
+        "Bakhshi"
+      ],
+      "explanation": "The patwari recorded land transactions. The village watchman kept an eye on suspicious activity and assisted the police."
+    },
+    "hi": {
+      "stem": "मिसलों के शासन में गाँव की ज़मीन का लेखा सामान्यतः कौन रखता था?",
+      "options": [
+        "कोतवाल",
+        "चौकीदार",
+        "पटवारी",
+        "बख्शी"
+      ],
+      "explanation": "पटवारी ज़मीन के लेन-देन दर्ज करता था। चौकीदार संदिग्ध गतिविधियों पर नज़र रखता था और पुलिस की सहायता करता था।"
+    },
+    "pa": {
+      "stem": "ਮਿਸਲਾਂ ਦੇ ਰਾਜ ਵਿੱਚ ਪਿੰਡ ਦੀ ਜ਼ਮੀਨ ਦਾ ਰਿਕਾਰਡ ਆਮ ਤੌਰ ’ਤੇ ਕੌਣ ਰੱਖਦਾ ਸੀ?",
+      "options": [
+        "ਕੋਤਵਾਲ",
+        "ਚੌਕੀਦਾਰ",
+        "ਪਟਵਾਰੀ",
+        "ਬਖ਼ਸ਼ੀ"
+      ],
+      "explanation": "ਪਟਵਾਰੀ ਜ਼ਮੀਨ ਦੇ ਲੈਣ-ਦੇਣ ਦਾ ਇੰਦਰਾਜ ਕਰਦਾ ਸੀ। ਚੌਕੀਦਾਰ ਸ਼ੱਕੀ ਹਰਕਤਾਂ ਉੱਤੇ ਨਜ਼ਰ ਰੱਖਦਾ ਤੇ ਪੁਲਿਸ ਦੀ ਮਦਦ ਕਰਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 209,
+    "ql": 93,
+    "difficulty": "Medium",
+    "sources": [
+      "M"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Above the village panchayat, who normally heard disputes in a misl’s territory?",
+      "options": [
+        "Village patwari",
+        "Misl chief",
+        "Commander of the entire Dal Khalsa",
+        "Lahore’s Mughal governor"
+      ],
+      "explanation": "The chief’s court stood above the local panchayat. It took account of evidence and the customs of the community concerned."
+    },
+    "hi": {
+      "stem": "मिसल के इलाके में ग्राम पंचायत से ऊपर विवादों की सुनवाई सामान्यतः किसके दरबार में होती थी?",
+      "options": [
+        "गाँव का पटवारी",
+        "मिसल का सरदार",
+        "पूरे दल खालसा का सेनापति",
+        "लाहौर का मुग़ल सूबेदार"
+      ],
+      "explanation": "स्थानीय पंचायत के ऊपर सरदार का दरबार था। वहाँ साक्ष्य और संबंधित समुदाय के रीति-रिवाजों पर विचार होता था।"
+    },
+    "pa": {
+      "stem": "ਮਿਸਲ ਦੇ ਇਲਾਕੇ ਵਿੱਚ ਪਿੰਡ ਦੀ ਪੰਚਾਇਤ ਤੋਂ ਉੱਪਰ ਝਗੜਿਆਂ ਦੀ ਸੁਣਵਾਈ ਆਮ ਤੌਰ ’ਤੇ ਕਿਸ ਦੇ ਦਰਬਾਰ ਵਿੱਚ ਹੁੰਦੀ ਸੀ?",
+      "options": [
+        "ਪਿੰਡ ਦਾ ਪਟਵਾਰੀ",
+        "ਮਿਸਲ ਦਾ ਸਰਦਾਰ",
+        "ਸਾਰੇ ਦਲ ਖ਼ਾਲਸਾ ਦਾ ਜਰਨੈਲ",
+        "ਲਾਹੌਰ ਦਾ ਮੁਗ਼ਲ ਸੂਬੇਦਾਰ"
+      ],
+      "explanation": "ਸਥਾਨਕ ਪੰਚਾਇਤ ਤੋਂ ਉੱਪਰ ਸਰਦਾਰ ਦਾ ਦਰਬਾਰ ਸੀ। ਉੱਥੇ ਸਬੂਤ ਤੇ ਸੰਬੰਧਿਤ ਭਾਈਚਾਰੇ ਦੇ ਰੀਤੀ-ਰਿਵਾਜ ਵਿਚਾਰੇ ਜਾਂਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 210,
+    "ql": 93,
+    "difficulty": "Medium",
+    "sources": [
+      "R"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "A village’s assessed annual revenue was 1,500 rupees. At the usual Rakhi rate, what was its total annual payment for protection?",
+      "options": [
+        "750",
+        "150",
+        "375",
+        "300"
+      ],
+      "explanation": "One-fifth of 1,500 is 300 rupees. Payment in two harvest instalments did not double the annual charge."
+    },
+    "hi": {
+      "stem": "एक गाँव का सालाना लगान 1,500 रुपये तय था। राखी की सामान्य दर से सुरक्षा के लिए साल भर में कितनी राशि देनी होती थी?",
+      "options": [
+        "750",
+        "150",
+        "375",
+        "300"
+      ],
+      "explanation": "1,500 का पाँचवाँ हिस्सा 300 रुपये है। दो फसलों पर किस्तें देने से सालाना रकम दोगुनी नहीं होती थी।"
+    },
+    "pa": {
+      "stem": "ਇੱਕ ਪਿੰਡ ਦਾ ਸਾਲਾਨਾ ਮਾਲੀਆ 1,500 ਰੁਪਏ ਤੈਅ ਸੀ। ਰਾਖੀ ਦੀ ਆਮ ਦਰ ਮੁਤਾਬਕ ਸੁਰੱਖਿਆ ਲਈ ਸਾਲ ਭਰ ਵਿੱਚ ਕਿੰਨੀ ਰਕਮ ਦੇਣੀ ਪੈਂਦੀ ਸੀ?",
+      "options": [
+        "750",
+        "150",
+        "375",
+        "300"
+      ],
+      "explanation": "1,500 ਦਾ ਪੰਜਵਾਂ ਹਿੱਸਾ 300 ਰੁਪਏ ਹੈ। ਦੋ ਫ਼ਸਲਾਂ ਵੇਲੇ ਕਿਸ਼ਤਾਂ ਦੇਣ ਨਾਲ ਸਾਲਾਨਾ ਰਕਮ ਦੁੱਗਣੀ ਨਹੀਂ ਹੁੰਦੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 211,
+    "ql": 93,
+    "difficulty": "Medium",
+    "sources": [
+      "R"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Where did the collection of Rakhi continue into the early nineteenth century after direct misl rule spread in Punjab?",
+      "options": [
+        "Lahore–Kasur tract",
+        "Multan–Shujabad tract",
+        "Delhi–Panipat tract",
+        "Amritsar–Batala tract"
+      ],
+      "explanation": "Rakhi persisted between Delhi and Panipat and in the Ganga–Yamuna Doab until 1803. In much of Punjab direct rule had replaced it by the mid-1760s."
+    },
+    "hi": {
+      "stem": "पंजाब में मिसलों का सीधा शासन फैलने के बाद उन्नीसवीं सदी के आरंभ तक राखी की वसूली कहाँ जारी रही?",
+      "options": [
+        "लाहौर–कसूर क्षेत्र",
+        "मुल्तान–शुजाबाद क्षेत्र",
+        "दिल्ली–पानीपत क्षेत्र",
+        "अमृतसर–बटाला क्षेत्र"
+      ],
+      "explanation": "दिल्ली और पानीपत के बीच तथा गंगा–यमुना दोआब में 1803 तक राखी ली गई। पंजाब के बड़े हिस्से में 1764–65 तक इसकी जगह सीधा शासन आ गया था।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਮਿਸਲਾਂ ਦਾ ਸਿੱਧਾ ਰਾਜ ਫੈਲਣ ਮਗਰੋਂ ਉੱਨੀਵੀਂ ਸਦੀ ਦੇ ਸ਼ੁਰੂ ਤੱਕ ਰਾਖੀ ਦੀ ਉਗਰਾਹੀ ਕਿੱਥੇ ਜਾਰੀ ਰਹੀ?",
+      "options": [
+        "ਲਾਹੌਰ–ਕਸੂਰ ਇਲਾਕਾ",
+        "ਮੁਲਤਾਨ–ਸ਼ੁਜਾਬਾਦ ਇਲਾਕਾ",
+        "ਦਿੱਲੀ–ਪਾਣੀਪਤ ਇਲਾਕਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ–ਬਟਾਲਾ ਇਲਾਕਾ"
+      ],
+      "explanation": "ਦਿੱਲੀ ਤੇ ਪਾਣੀਪਤ ਵਿਚਕਾਰ ਅਤੇ ਗੰਗਾ–ਯਮੁਨਾ ਦੁਆਬ ਵਿੱਚ 1803 ਤੱਕ ਰਾਖੀ ਲਈ ਗਈ। ਪੰਜਾਬ ਦੇ ਵੱਡੇ ਹਿੱਸੇ ਵਿੱਚ 1764–65 ਤੱਕ ਇਸ ਦੀ ਥਾਂ ਸਿੱਧਾ ਰਾਜ ਆ ਗਿਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 212,
+    "ql": 94,
+    "difficulty": "Medium",
+    "sources": [
+      "A"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which future misl chief grew up in Delhi under Mata Sundari’s care before returning to Punjab in 1729?",
+      "options": [
+        "Jassa Singh Ahluwalia",
+        "Charat Singh",
+        "Jai Singh Kanhaiya",
+        "Jassa Singh Ramgarhia"
+      ],
+      "explanation": "Jassa Singh Ahluwalia was taken to Delhi after his father’s death. He later joined Nawab Kapur Singh’s jatha at Kartarpur."
+    },
+    "hi": {
+      "stem": "किस भावी मिसल प्रमुख का बचपन दिल्ली में माता सुंदरी की देखरेख में बीता और जो 1729 में पंजाब लौटा?",
+      "options": [
+        "जस्सा सिंह आहलूवालिया",
+        "चढ़त सिंह",
+        "जय सिंह कन्हैया",
+        "जस्सा सिंह रामगढ़िया"
+      ],
+      "explanation": "पिता की मृत्यु के बाद जस्सा सिंह आहलूवालिया को दिल्ली ले जाया गया। बाद में वे करतारपुर में नवाब कपूर सिंह के जत्थे में शामिल हुए।"
+    },
+    "pa": {
+      "stem": "ਮਿਸਲਾਂ ਦੇ ਕਿਹੜੇ ਆਗੂ ਦਾ ਬਚਪਨ ਦਿੱਲੀ ਵਿੱਚ ਮਾਤਾ ਸੁੰਦਰੀ ਜੀ ਦੀ ਦੇਖਰੇਖ ਹੇਠ ਬੀਤਿਆ ਤੇ ਉਹ 1729 ਵਿੱਚ ਪੰਜਾਬ ਪਰਤਿਆ?",
+      "options": [
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+        "ਚੜ੍ਹਤ ਸਿੰਘ",
+        "ਜੈ ਸਿੰਘ ਕਨ੍ਹਈਆ",
+        "ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ"
+      ],
+      "explanation": "ਪਿਤਾ ਦੀ ਮੌਤ ਮਗਰੋਂ ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ ਨੂੰ ਦਿੱਲੀ ਲਿਜਾਇਆ ਗਿਆ। ਬਾਅਦ ਵਿੱਚ ਉਹ ਕਰਤਾਰਪੁਰ ਵਿਖੇ ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ ਦੇ ਜਥੇ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਏ।"
+    }
+  },
+  {
+    "id": 213,
+    "ql": 94,
+    "difficulty": "Medium",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who succeeded Chhajja Singh as leader of the early Bhangi jatha?",
+      "options": [
+        "Lehna Singh",
+        "Hari Singh",
+        "Gujjar Singh",
+        "Bhuma Singh"
+      ],
+      "explanation": "Bhuma Singh followed Chhajja Singh and fought Nadir Shah’s troops in 1739. Hari Singh belongs to a later stage of the misl’s growth."
+    },
+    "hi": {
+      "stem": "छज्जा सिंह के बाद भंगी जत्थे की अगुवाई किसने सँभाली?",
+      "options": [
+        "लहणा सिंह",
+        "हरी सिंह",
+        "गुज्जर सिंह",
+        "भूमा सिंह"
+      ],
+      "explanation": "छज्जा सिंह के बाद भूमा सिंह ने 1739 में नादिर शाह की सेना से टक्कर ली। हरी सिंह का नेतृत्व इसके बाद आया।"
+    },
+    "pa": {
+      "stem": "ਛੱਜਾ ਸਿੰਘ ਮਗਰੋਂ ਭੰਗੀ ਜਥੇ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਸੰਭਾਲੀ?",
+      "options": [
+        "ਲਹਿਣਾ ਸਿੰਘ",
+        "ਹਰੀ ਸਿੰਘ",
+        "ਗੁੱਜਰ ਸਿੰਘ",
+        "ਭੂਮਾ ਸਿੰਘ"
+      ],
+      "explanation": "ਛੱਜਾ ਸਿੰਘ ਤੋਂ ਬਾਅਦ ਭੂਮਾ ਸਿੰਘ ਨੇ 1739 ਵਿੱਚ ਨਾਦਰ ਸ਼ਾਹ ਦੀ ਫ਼ੌਜ ਨਾਲ ਟੱਕਰ ਲਈ। ਹਰੀ ਸਿੰਘ ਦੀ ਅਗਵਾਈ ਇਸ ਤੋਂ ਬਾਅਦ ਆਈ।"
+    }
+  },
+  {
+    "id": 214,
+    "ql": 94,
+    "difficulty": "Medium",
+    "sources": [
+      "J"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Whose service did Jassa Singh Ramgarhia leave to help the besieged Sikhs at Ram Rauni?",
+      "options": [
+        "Mir Mannu",
+        "Zakariya Khan",
+        "Adina Beg",
+        "Yahya Khan"
+      ],
+      "explanation": "Jassa Singh left Adina Beg and approached Diwan Kaura Mal. The diwan persuaded Mir Mannu to lift the siege."
+    },
+    "hi": {
+      "stem": "राम रौणी में घिरे सिखों की सहायता के लिए जस्सा सिंह रामगढ़िया ने किसकी सेवा छोड़ी?",
+      "options": [
+        "मीर मन्नू",
+        "ज़करिया खाँ",
+        "अदीना बेग",
+        "याह्या खाँ"
+      ],
+      "explanation": "जस्सा सिंह ने अदीना बेग की सेवा छोड़कर दीवान कौड़ा मल से सहायता माँगी। दीवान के कहने पर मीर मन्नू ने घेरा उठाया।"
+    },
+    "pa": {
+      "stem": "ਰਾਮ ਰੌਣੀ ਵਿੱਚ ਘਿਰੇ ਸਿੱਖਾਂ ਦੀ ਮਦਦ ਲਈ ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ ਨੇ ਕਿਸ ਦੀ ਨੌਕਰੀ ਛੱਡੀ?",
+      "options": [
+        "ਮੀਰ ਮੰਨੂ",
+        "ਜ਼ਕਰੀਆ ਖ਼ਾਨ",
+        "ਅਦੀਨਾ ਬੇਗ",
+        "ਯਾਹੀਆ ਖ਼ਾਨ"
+      ],
+      "explanation": "ਜੱਸਾ ਸਿੰਘ ਨੇ ਅਦੀਨਾ ਬੇਗ ਦੀ ਨੌਕਰੀ ਛੱਡ ਕੇ ਦੀਵਾਨ ਕੌੜਾ ਮੱਲ ਤੋਂ ਮਦਦ ਮੰਗੀ। ਦੀਵਾਨ ਦੇ ਕਹਿਣ ’ਤੇ ਮੀਰ ਮੰਨੂ ਨੇ ਘੇਰਾ ਚੁੱਕ ਲਿਆ।"
+    }
+  },
+  {
+    "id": 215,
+    "ql": 95,
+    "difficulty": "Medium",
+    "sources": [
+      "N"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who founded the Nishanwalia Misl and occupied Ambala after the conquest of Sirhind?",
+      "options": [
+        "Dasaundha Singh",
+        "Baghel Singh",
+        "Sangat Singh",
+        "Gulab Singh"
+      ],
+      "explanation": "Dasaundha Singh acquired Ambala and Doraha in 1764. His younger brother Sangat Singh succeeded him in 1767."
+    },
+    "hi": {
+      "stem": "किसने निशानवालिया मिसल की स्थापना की और सरहिंद की विजय के बाद अंबाला पर अधिकार किया?",
+      "options": [
+        "दसौंधा सिंह",
+        "बघेल सिंह",
+        "संगत सिंह",
+        "गुलाब सिंह"
+      ],
+      "explanation": "दसौंधा सिंह ने 1764 में अंबाला और दोराहा पर अधिकार किया। 1767 में उनके छोटे भाई संगत सिंह ने नेतृत्व सँभाला।"
+    },
+    "pa": {
+      "stem": "ਕਿਸ ਨੇ ਨਿਸ਼ਾਨਵਾਲੀਆ ਮਿਸਲ ਦੀ ਨੀਂਹ ਰੱਖੀ ਤੇ ਸਰਹਿੰਦ ਦੀ ਜਿੱਤ ਮਗਰੋਂ ਅੰਬਾਲੇ ਉੱਤੇ ਕਬਜ਼ਾ ਕੀਤਾ?",
+      "options": [
+        "ਦਸੌਂਧਾ ਸਿੰਘ",
+        "ਬਘੇਲ ਸਿੰਘ",
+        "ਸੰਗਤ ਸਿੰਘ",
+        "ਗੁਲਾਬ ਸਿੰਘ"
+      ],
+      "explanation": "ਦਸੌਂਧਾ ਸਿੰਘ ਨੇ 1764 ਵਿੱਚ ਅੰਬਾਲੇ ਤੇ ਦੋਰਾਹੇ ਉੱਤੇ ਕਬਜ਼ਾ ਕੀਤਾ। 1767 ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੇ ਛੋਟੇ ਭਰਾ ਸੰਗਤ ਸਿੰਘ ਨੇ ਅਗਵਾਈ ਸੰਭਾਲੀ।"
+    }
+  },
+  {
+    "id": 216,
+    "ql": 95,
+    "difficulty": "Medium",
+    "sources": [
+      "M"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which princely house emerged from a branch of the Karorsinghia Misl?",
+      "options": [
+        "Nabha",
+        "Kalsia",
+        "Kapurthala",
+        "Jind"
+      ],
+      "explanation": "The Kalsia house came from the Karorsinghia Misl. Kapurthala was Ahluwalia, while Nabha and Jind were Phulkian states."
+    },
+    "hi": {
+      "stem": "करोड़सिंघिया मिसल की एक शाखा से कौन-सी रियासत बनी?",
+      "options": [
+        "नाभा",
+        "कलसिया",
+        "कपूरथला",
+        "जींद"
+      ],
+      "explanation": "कलसिया का उदय करोड़सिंघिया मिसल से हुआ। कपूरथला आहलूवालिया और नाभा व जींद फूलकियाँ रियासतें थीं।"
+    },
+    "pa": {
+      "stem": "ਕਰੋੜਸਿੰਘੀਆ ਮਿਸਲ ਦੀ ਇੱਕ ਸ਼ਾਖਾ ਤੋਂ ਕਿਹੜੀ ਰਿਆਸਤ ਬਣੀ?",
+      "options": [
+        "ਨਾਭਾ",
+        "ਕਲਸੀਆ",
+        "ਕਪੂਰਥਲਾ",
+        "ਜੀਂਦ"
+      ],
+      "explanation": "ਕਲਸੀਆ ਕਰੋੜਸਿੰਘੀਆ ਮਿਸਲ ਤੋਂ ਬਣੀ। ਕਪੂਰਥਲਾ ਆਹਲੂਵਾਲੀਆ ਤੇ ਨਾਭਾ ਅਤੇ ਜੀਂਦ ਫੂਲਕੀਆਂ ਰਿਆਸਤਾਂ ਸਨ।"
+    }
+  },
+  {
+    "id": 217,
+    "ql": 95,
+    "difficulty": "Medium",
+    "sources": [
+      "M"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who headed the Dallewalia contingent in the 1748 grouping described in The Encyclopaedia of Sikhism?",
+      "options": [
+        "Karora Singh",
+        "Hira Singh",
+        "Tara Singh Gheba",
+        "Gulab Singh"
+      ],
+      "explanation": "The list names Gulab Singh as the early Dallewalia chief. Tara Singh Gheba rose to prominence later in the same misl."
+    },
+    "hi": {
+      "stem": "सिख धर्म विश्वकोश के अनुसार 1748 के पुनर्गठन में डल्लेवालिया टुकड़ी का प्रमुख कौन था?",
+      "options": [
+        "करोड़ा सिंह",
+        "हीरा सिंह",
+        "तारा सिंह घेबा",
+        "गुलाब सिंह"
+      ],
+      "explanation": "सूची में गुलाब सिंह आरंभिक डल्लेवालिया सरदार हैं। तारा सिंह घेबा बाद में इसी मिसल के प्रमुख बने।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਧਰਮ ਵਿਸ਼ਵਕੋਸ਼ ਅਨੁਸਾਰ 1748 ਦੀ ਵੰਡ ਵੇਲੇ ਡੱਲੇਵਾਲੀਆ ਜਥੇ ਦਾ ਮੁਖੀ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਕਰੋੜਾ ਸਿੰਘ",
+        "ਹੀਰਾ ਸਿੰਘ",
+        "ਤਾਰਾ ਸਿੰਘ ਘੇਬਾ",
+        "ਗੁਲਾਬ ਸਿੰਘ"
+      ],
+      "explanation": "ਸੂਚੀ ਵਿੱਚ ਗੁਲਾਬ ਸਿੰਘ ਮੁੱਢਲੇ ਡੱਲੇਵਾਲੀਆ ਸਰਦਾਰ ਹਨ। ਤਾਰਾ ਸਿੰਘ ਘੇਬਾ ਬਾਅਦ ਵਿੱਚ ਇਸੇ ਮਿਸਲ ਦੇ ਮੁਖੀ ਬਣੇ।"
+    }
+  },
+  {
+    "id": 218,
+    "ql": 96,
+    "difficulty": "Medium",
+    "sources": [
+      "J"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which misl allied with Jassa Singh Ramgarhia at Dinanagar in 1775?",
+      "options": [
+        "Bhangi",
+        "Ahluwalia",
+        "Sukerchakia",
+        "Kanhaiya"
+      ],
+      "explanation": "Ramgarhia and the Bhangi chiefs fought together at Dinanagar. The Kanhaiya and Sukerchakia forces were on the other side."
+    },
+    "hi": {
+      "stem": "1775 में दीनानगर की लड़ाई में किस मिसल ने जस्सा सिंह रामगढ़िया का साथ दिया?",
+      "options": [
+        "भंगी",
+        "आहलूवालिया",
+        "शुकरचकिया",
+        "कन्हैया"
+      ],
+      "explanation": "दीनानगर में रामगढ़िया और भंगी सरदार साथ लड़े। कन्हैया और शुकरचकिया सेनाएँ दूसरे पक्ष में थीं।"
+    },
+    "pa": {
+      "stem": "1775 ਵਿੱਚ ਦੀਨਾਨਗਰ ਦੀ ਲੜਾਈ ਵੇਲੇ ਕਿਹੜੀ ਮਿਸਲ ਨੇ ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ ਦਾ ਸਾਥ ਦਿੱਤਾ?",
+      "options": [
+        "ਭੰਗੀ",
+        "ਆਹਲੂਵਾਲੀਆ",
+        "ਸ਼ੁਕਰਚੱਕੀਆ",
+        "ਕਨ੍ਹਈਆ"
+      ],
+      "explanation": "ਦੀਨਾਨਗਰ ਵਿੱਚ ਰਾਮਗੜ੍ਹੀਆ ਤੇ ਭੰਗੀ ਸਰਦਾਰ ਇਕੱਠੇ ਲੜੇ। ਕਨ੍ਹਈਆ ਤੇ ਸ਼ੁਕਰਚੱਕੀਆ ਫ਼ੌਜਾਂ ਦੂਜੇ ਪਾਸੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 219,
+    "ql": 96,
+    "difficulty": "Medium",
+    "sources": [
+      "J"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which ruler of Kangra sided with Mahan Singh when he sought Ramgarhia support against Jai Singh Kanhaiya?",
+      "options": [
+        "Tegh Chand",
+        "Anirudh Chand",
+        "Ghamand Chand",
+        "Sansar Chand"
+      ],
+      "explanation": "Mahan Singh secured Sansar Chand’s support and invited Jassa Singh Ramgarhia back to Punjab. Their shared opponent was Jai Singh Kanhaiya."
+    },
+    "hi": {
+      "stem": "जय सिंह कन्हैया के विरुद्ध महा सिंह ने रामगढ़िया की सहायता माँगी तो कांगड़ा का कौन-सा शासक महा सिंह के साथ था?",
+      "options": [
+        "तेग चंद",
+        "अनिरुद्ध चंद",
+        "घमंड चंद",
+        "संसार चंद"
+      ],
+      "explanation": "महा सिंह ने संसार चंद का समर्थन लिया और जस्सा सिंह रामगढ़िया को पंजाब लौटने का निमंत्रण दिया। उनका साझा विरोधी जय सिंह कन्हैया था।"
+    },
+    "pa": {
+      "stem": "ਜੈ ਸਿੰਘ ਕਨ੍ਹਈਆ ਵਿਰੁੱਧ ਮਹਾਂ ਸਿੰਘ ਨੇ ਰਾਮਗੜ੍ਹੀਆ ਦੀ ਮਦਦ ਮੰਗੀ ਤਾਂ ਕਾਂਗੜੇ ਦਾ ਕਿਹੜਾ ਰਾਜਾ ਮਹਾਂ ਸਿੰਘ ਦੇ ਨਾਲ ਸੀ?",
+      "options": [
+        "ਤੇਗ ਚੰਦ",
+        "ਅਨਿਰੁੱਧ ਚੰਦ",
+        "ਘਮੰਡ ਚੰਦ",
+        "ਸੰਸਾਰ ਚੰਦ"
+      ],
+      "explanation": "ਮਹਾਂ ਸਿੰਘ ਨੇ ਸੰਸਾਰ ਚੰਦ ਦੀ ਹਮਾਇਤ ਲਈ ਤੇ ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ ਨੂੰ ਪੰਜਾਬ ਸੱਦਿਆ। ਉਨ੍ਹਾਂ ਦਾ ਸਾਂਝਾ ਵਿਰੋਧੀ ਜੈ ਸਿੰਘ ਕਨ੍ਹਈਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 220,
+    "ql": 96,
+    "difficulty": "Medium",
+    "sources": [
+      "L"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who shared control of Lahore with Gujjar Singh and Sobha Singh in 1765?",
+      "options": [
+        "Hari Singh",
+        "Jhanda Singh",
+        "Lehna Singh",
+        "Ganda Singh"
+      ],
+      "explanation": "Lehna Singh was the third chief in the division of Lahore. Gujjar Singh took the tract outside the city wall towards Shalimar."
+    },
+    "hi": {
+      "stem": "1765 में गुज्जर सिंह और सोभा सिंह के साथ लाहौर पर किसका अधिकार था?",
+      "options": [
+        "हरी सिंह",
+        "झंडा सिंह",
+        "लहणा सिंह",
+        "गंडा सिंह"
+      ],
+      "explanation": "लाहौर के बँटवारे में लहणा सिंह तीसरे सरदार थे। शहर की दीवार के बाहर शालीमार की ओर का भाग गुज्जर सिंह को मिला।"
+    },
+    "pa": {
+      "stem": "1765 ਵਿੱਚ ਗੁੱਜਰ ਸਿੰਘ ਤੇ ਸੋਭਾ ਸਿੰਘ ਦੇ ਨਾਲ ਲਾਹੌਰ ਉੱਤੇ ਕਿਸ ਦਾ ਕਬਜ਼ਾ ਸੀ?",
+      "options": [
+        "ਹਰੀ ਸਿੰਘ",
+        "ਝੰਡਾ ਸਿੰਘ",
+        "ਲਹਿਣਾ ਸਿੰਘ",
+        "ਗੰਡਾ ਸਿੰਘ"
+      ],
+      "explanation": "ਲਾਹੌਰ ਦੀ ਵੰਡ ਵਿੱਚ ਲਹਿਣਾ ਸਿੰਘ ਤੀਜੇ ਸਰਦਾਰ ਸਨ। ਸ਼ਹਿਰ ਦੀ ਕੰਧ ਤੋਂ ਬਾਹਰ ਸ਼ਾਲੀਮਾਰ ਵੱਲ ਦਾ ਹਿੱਸਾ ਗੁੱਜਰ ਸਿੰਘ ਨੂੰ ਮਿਲਿਆ।"
+    }
+  },
+  {
+    "id": 501,
+    "ql": 91,
+    "difficulty": "Hard",
+    "sources": [
+      "M",
+      "D"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements describe the 1748 Dal Khalsa command?\n1. Each misl retained its own banner.\n2. The Phulkian house remained outside the joint command.\n3. Membership of a misl was permanent for every horseman.",
+      "options": [
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "explanation": "Eleven misls kept distinct banners under a common command. The Phulkians stood apart and horsemen could change misls."
+    },
+    "hi": {
+      "stem": "1748 में दल खालसा की कमान के बारे में कौन-से कथन सही हैं?\n1. हर मिसल ने अपना निशान बनाए रखा।\n2. फूलकियाँ घराना संयुक्त कमान से बाहर रहा।\n3. हर घुड़सवार को जीवन भर एक ही मिसल में रहना पड़ता था।",
+      "options": [
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3"
+      ],
+      "explanation": "ग्यारह मिसलों ने साझा कमान में अलग निशान बनाए रखे। फूलकियाँ अलग रहे और घुड़सवार मिसल बदल सकते थे।"
+    },
+    "pa": {
+      "stem": "1748 ਵਿੱਚ ਦਲ ਖ਼ਾਲਸਾ ਦੀ ਕਮਾਨ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਹਰੇਕ ਮਿਸਲ ਨੇ ਆਪਣਾ ਨਿਸ਼ਾਨ ਕਾਇਮ ਰੱਖਿਆ।\n2. ਫੂਲਕੀਆਂ ਘਰਾਣਾ ਸਾਂਝੀ ਕਮਾਨ ਤੋਂ ਬਾਹਰ ਰਿਹਾ।\n3. ਹਰੇਕ ਘੋੜਸਵਾਰ ਨੂੰ ਸਾਰੀ ਉਮਰ ਇੱਕੋ ਮਿਸਲ ਵਿੱਚ ਰਹਿਣਾ ਪੈਂਦਾ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਗਿਆਰਾਂ ਮਿਸਲਾਂ ਨੇ ਸਾਂਝੀ ਕਮਾਨ ਹੇਠ ਵੱਖਰੇ ਨਿਸ਼ਾਨ ਰੱਖੇ। ਫੂਲਕੀਆਂ ਵੱਖ ਰਹੇ ਤੇ ਘੋੜਸਵਾਰ ਮਿਸਲ ਬਦਲ ਸਕਦੇ ਸਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 502,
+    "ql": 91,
+    "difficulty": "Hard",
+    "sources": [
+      "M"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which features helped misl troops move rapidly in the field?\n1. Reliance on heavy siege guns\n2. Predominance of cavalry\n3. Short attacks followed by rapid withdrawal",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 3 only"
+      ],
+      "explanation": "Small mounted groups could strike and withdraw quickly. Heavy artillery played little part in this style of fighting."
+    },
+    "hi": {
+      "stem": "किन विशेषताओं से मिसलों की सेना को तेज़ी से आगे बढ़ने में मदद मिली?\n1. घेराबंदी की भारी तोपों पर निर्भरता\n2. घुड़सवारों की प्रधानता\n3. छोटे हमलों के बाद तेज़ी से पीछे हटना",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 3"
+      ],
+      "explanation": "घुड़सवारों के छोटे जत्थे हमला करके तुरंत लौट सकते थे। ऐसी लड़ाई में भारी तोपों की भूमिका सीमित थी।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਸਦਕਾ ਮਿਸਲਾਂ ਦੀ ਫ਼ੌਜ ਮੈਦਾਨ ਵਿੱਚ ਤੇਜ਼ੀ ਨਾਲ ਅੱਗੇ ਵਧ ਸਕਦੀ ਸੀ?\n1. ਘੇਰਾਬੰਦੀ ਲਈ ਭਾਰੀਆਂ ਤੋਪਾਂ ਉੱਤੇ ਨਿਰਭਰਤਾ\n2. ਘੋੜਸਵਾਰਾਂ ਦੀ ਬਹੁਤਾਤ\n3. ਥੋੜ੍ਹੇ ਸਮੇਂ ਲਈ ਹਮਲਾ ਕਰ ਕੇ ਤੇਜ਼ੀ ਨਾਲ ਪਿੱਛੇ ਹਟਣਾ",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਘੋੜਸਵਾਰਾਂ ਦੇ ਛੋਟੇ ਜਥੇ ਹਮਲਾ ਕਰ ਕੇ ਝੱਟ ਪਿੱਛੇ ਹਟ ਸਕਦੇ ਸਨ। ਅਜਿਹੀ ਲੜਾਈ ਵਿੱਚ ਭਾਰੀਆਂ ਤੋਪਾਂ ਦੀ ਵਰਤੋਂ ਘੱਟ ਹੁੰਦੀ ਸੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 503,
+    "ql": 92,
+    "difficulty": "Hard",
+    "sources": [
+      "S",
+      "M"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which matters could the Sarbat Khalsa decide in the eighteenth century?\n1. Selection of a common commander\n2. Plans for joint campaigns\n3. Disputes over succession",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "The assembly chose leaders and agreed on joint strategy. Its role also extended to disputes over property and succession."
+    },
+    "hi": {
+      "stem": "अठारहवीं सदी में सरबत खालसा किन मामलों का निर्णय कर सकता था?\n1. साझा सेनापति चुनना\n2. संयुक्त अभियानों की योजना\n3. उत्तराधिकार के विवाद",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "सभा नेता चुनती और साझा रणनीति तय करती थी। संपत्ति और उत्तराधिकार के विवाद भी उसके सामने आते थे।"
+    },
+    "pa": {
+      "stem": "ਅਠਾਰ੍ਹਵੀਂ ਸਦੀ ਵਿੱਚ ਸਰਬੱਤ ਖ਼ਾਲਸਾ ਕਿਹੜੇ ਮਾਮਲਿਆਂ ਬਾਰੇ ਫ਼ੈਸਲਾ ਕਰ ਸਕਦਾ ਸੀ?\n1. ਸਾਂਝਾ ਜਰਨੈਲ ਚੁਣਨਾ\n2. ਸਾਂਝੀਆਂ ਮੁਹਿੰਮਾਂ ਦੀ ਯੋਜਨਾ\n3. ਵਾਰਸ ਚੁਣਨ ਦੇ ਝਗੜੇ",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਇਕੱਠ ਵਿੱਚ ਆਗੂ ਚੁਣੇ ਜਾਂਦੇ ਤੇ ਸਾਂਝੀ ਰਣਨੀਤੀ ਤੈਅ ਹੁੰਦੀ ਸੀ। ਜਾਇਦਾਦ ਤੇ ਵਾਰਸਾਂ ਦੇ ਝਗੜੇ ਵੀ ਵਿਚਾਰੇ ਜਾਂਦੇ ਸਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 504,
+    "ql": 92,
+    "difficulty": "Hard",
+    "sources": [
+      "T"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each early Taruna Dal jatha with its commander or commanders.\nA. Shahidanwala\nB. Amritsarian da Jatha\nC. Guru-Ansi Jatha\nD. Fifth jatha\n1. Binod Singh and Kahan Singh\n2. Deep Singh\n3. Bir Singh Ranghreta\n4. Karam Singh and Dharam Singh",
+      "options": [
+        "A–3, B–4, C–1, D–2",
+        "A–1, B–4, C–2, D–3",
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "Deep Singh led the first jatha and the Amritsar pair led the second. Binod Singh and his son led the third, while Bir Singh led the fifth."
+    },
+    "hi": {
+      "stem": "तरुणा दल के आरंभिक जत्थों को उनके जत्थेदारों से मिलाइए।\nA. शहीदाँवाला\nB. अमृतसरियाँ दा जत्था\nC. गुरु-अंशी जत्था\nD. पाँचवाँ जत्था\n1. बिनोद सिंह और काहन सिंह\n2. दीप सिंह\n3. बीर सिंह रंगरेटा\n4. करम सिंह और धरम सिंह",
+      "options": [
+        "A–3, B–4, C–1, D–2",
+        "A–1, B–4, C–2, D–3",
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "दीप सिंह पहले और अमृतसर के करम सिंह व धरम सिंह दूसरे जत्थे के मुखी थे। बिनोद सिंह और उनके पुत्र ने तीसरा तथा बीर सिंह ने पाँचवाँ जत्था सँभाला।"
+    },
+    "pa": {
+      "stem": "ਤਰੁਣਾ ਦਲ ਦੇ ਮੁੱਢਲੇ ਜਥਿਆਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਜਥੇਦਾਰਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਸ਼ਹੀਦਾਂਵਾਲਾ\nB. ਅੰਮ੍ਰਿਤਸਰੀਆਂ ਦਾ ਜਥਾ\nC. ਗੁਰੂ-ਅੰਸ਼ੀ ਜਥਾ\nD. ਪੰਜਵਾਂ ਜਥਾ\n1. ਬਿਨੋਦ ਸਿੰਘ ਤੇ ਕਾਹਨ ਸਿੰਘ\n2. ਦੀਪ ਸਿੰਘ\n3. ਬੀਰ ਸਿੰਘ ਰੰਘਰੇਟਾ\n4. ਕਰਮ ਸਿੰਘ ਤੇ ਧਰਮ ਸਿੰਘ",
+      "options": [
+        "A–3, B–4, C–1, D–2",
+        "A–1, B–4, C–2, D–3",
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "ਦੀਪ ਸਿੰਘ ਪਹਿਲੇ ਅਤੇ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਕਰਮ ਸਿੰਘ ਤੇ ਧਰਮ ਸਿੰਘ ਦੂਜੇ ਜਥੇ ਦੇ ਮੁਖੀ ਸਨ। ਬਿਨੋਦ ਸਿੰਘ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਪੁੱਤਰ ਨੇ ਤੀਜਾ ਅਤੇ ਬੀਰ ਸਿੰਘ ਨੇ ਪੰਜਵਾਂ ਜਥਾ ਸੰਭਾਲਿਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 505,
+    "ql": 93,
+    "difficulty": "Hard",
+    "sources": [
+      "R"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements about Rakhi are correct?\n1. A group of villages could seek protection together.\n2. The protecting chief had to own the village land.\n3. Instalments followed the two main harvests.",
+      "options": [
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "Villages applied alone or together, including outside a chief’s direct domain. The two harvests determined when payment fell due."
+    },
+    "hi": {
+      "stem": "राखी व्यवस्था के बारे में कौन-से कथन सही हैं?\n1. कई गाँव मिलकर सुरक्षा माँग सकते थे।\n2. रक्षा करने वाले सरदार का गाँव की ज़मीन का मालिक होना ज़रूरी था।\n3. किस्तें दो मुख्य फसलों के समय ली जाती थीं।",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "सरदार के सीधे शासन से बाहर के गाँव भी अकेले या मिलकर सुरक्षा ले सकते थे। वसूली का समय दोनों मुख्य फसलों से तय होता था।"
+    },
+    "pa": {
+      "stem": "ਰਾਖੀ ਪ੍ਰਬੰਧ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਕਈ ਪਿੰਡ ਰਲ ਕੇ ਰਾਖੀ ਮੰਗ ਸਕਦੇ ਸਨ।\n2. ਰਾਖੀ ਕਰਨ ਵਾਲੇ ਸਰਦਾਰ ਦਾ ਪਿੰਡ ਦੀ ਜ਼ਮੀਨ ਦਾ ਮਾਲਕ ਹੋਣਾ ਜ਼ਰੂਰੀ ਸੀ।\n3. ਕਿਸ਼ਤਾਂ ਦੋ ਮੁੱਖ ਫ਼ਸਲਾਂ ਵੇਲੇ ਲਈਆਂ ਜਾਂਦੀਆਂ ਸਨ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਸਰਦਾਰ ਦੇ ਸਿੱਧੇ ਰਾਜ ਤੋਂ ਬਾਹਰਲੇ ਪਿੰਡ ਵੀ ਇਕੱਲੇ ਜਾਂ ਰਲ ਕੇ ਰਾਖੀ ਲੈ ਸਕਦੇ ਸਨ। ਉਗਰਾਹੀ ਦਾ ਸਮਾਂ ਦੋ ਮੁੱਖ ਫ਼ਸਲਾਂ ਨਾਲ ਤੈਅ ਹੁੰਦਾ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 506,
+    "ql": 93,
+    "difficulty": "Hard",
+    "sources": [
+      "M"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each term in village administration under the misls with its function or meaning.\nA. Panchayat\nB. Patwari\nC. Chatti\nD. Shukrana\n1. Land records\n2. Payment by the successful party\n3. Council of village elders\n4. Fine imposed on the guilty party",
+      "options": [
+        "A–3, B–2, C–4, D–1",
+        "A–3, B–1, C–4, D–2",
+        "A–4, B–1, C–3, D–2",
+        "A–3, B–4, C–1, D–2"
+      ],
+      "explanation": "The panchayat settled local matters and the patwari kept records. The guilty party paid chatti, whereas the other party could pay shukrana in thanks."
+    },
+    "hi": {
+      "stem": "मिसल काल के ग्राम प्रशासन के शब्दों को उनके कार्य या अर्थ से मिलाइए।\nA. पंचायत\nB. पटवारी\nC. चट्टी\nD. शुकराना\n1. भूमि का लेखा\n2. मुकदमा जीतने वाले का भुगतान\n3. गाँव के बुज़ुर्गों की परिषद\n4. दोषी पर जुर्माना",
+      "options": [
+        "A–3, B–2, C–4, D–1",
+        "A–3, B–1, C–4, D–2",
+        "A–4, B–1, C–3, D–2",
+        "A–3, B–4, C–1, D–2"
+      ],
+      "explanation": "पंचायत स्थानीय मामले सुलझाती और पटवारी रिकॉर्ड रखता था। दोषी चट्टी देता था और जीतने वाला पक्ष आभार स्वरूप शुकराना दे सकता था।"
+    },
+    "pa": {
+      "stem": "ਮਿਸਲ ਕਾਲ ਦੇ ਪਿੰਡਾਂ ਦੇ ਪ੍ਰਬੰਧ ਨਾਲ ਜੁੜੇ ਸ਼ਬਦਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਕੰਮ ਜਾਂ ਅਰਥ ਨਾਲ ਮਿਲਾਓ।\nA. ਪੰਚਾਇਤ\nB. ਪਟਵਾਰੀ\nC. ਚੱਟੀ\nD. ਸ਼ੁਕਰਾਨਾ\n1. ਜ਼ਮੀਨ ਦਾ ਰਿਕਾਰਡ\n2. ਮੁਕੱਦਮਾ ਜਿੱਤਣ ਵਾਲੇ ਵੱਲੋਂ ਦਿੱਤੀ ਰਕਮ\n3. ਪਿੰਡ ਦੇ ਸਿਆਣਿਆਂ ਦੀ ਸਭਾ\n4. ਦੋਸ਼ੀ ਨੂੰ ਜੁਰਮਾਨਾ",
+      "options": [
+        "A–3, B–2, C–4, D–1",
+        "A–3, B–1, C–4, D–2",
+        "A–4, B–1, C–3, D–2",
+        "A–3, B–4, C–1, D–2"
+      ],
+      "explanation": "ਪੰਚਾਇਤ ਸਥਾਨਕ ਮਾਮਲੇ ਨਿਬੇੜਦੀ ਤੇ ਪਟਵਾਰੀ ਰਿਕਾਰਡ ਰੱਖਦਾ ਸੀ। ਦੋਸ਼ੀ ਚੱਟੀ ਦਿੰਦਾ ਸੀ ਤੇ ਜਿੱਤਣ ਵਾਲੀ ਧਿਰ ਧੰਨਵਾਦ ਵਜੋਂ ਸ਼ੁਕਰਾਨਾ ਦੇ ਸਕਦੀ ਸੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 507,
+    "ql": 94,
+    "difficulty": "Hard",
+    "sources": [
+      "J",
+      "A"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements distinguish the two chiefs named Jassa Singh?\n1. Ramgarhia grew up under Mata Sundari in Delhi.\n2. Ahluwalia joined Kapur Singh’s jatha at Kartarpur.\n3. Ramgarhia served under Adina Beg.",
+      "options": [
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "explanation": "It was Ahluwalia who lived in Delhi before joining Kapur Singh. Ramgarhia served Adina Beg before helping the defenders of Ram Rauni."
+    },
+    "hi": {
+      "stem": "जस्सा सिंह नाम के दोनों सरदारों के बारे में कौन-से कथन सही हैं?\n1. रामगढ़िया का पालन-पोषण दिल्ली में माता सुंदरी ने किया।\n2. आहलूवालिया करतारपुर में कपूर सिंह के जत्थे से जुड़े।\n3. रामगढ़िया ने अदीना बेग की सेवा की।",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "कपूर सिंह से मिलने से पहले आहलूवालिया दिल्ली में रहे थे। रामगढ़िया ने राम रौणी के रक्षकों की मदद से पहले अदीना बेग की सेवा की थी।"
+    },
+    "pa": {
+      "stem": "ਜੱਸਾ ਸਿੰਘ ਨਾਂ ਦੇ ਦੋਵਾਂ ਸਰਦਾਰਾਂ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਰਾਮਗੜ੍ਹੀਆ ਦੀ ਪਰਵਰਿਸ਼ ਦਿੱਲੀ ਵਿੱਚ ਮਾਤਾ ਸੁੰਦਰੀ ਜੀ ਨੇ ਕੀਤੀ।\n2. ਆਹਲੂਵਾਲੀਆ ਕਰਤਾਰਪੁਰ ਵਿਖੇ ਕਪੂਰ ਸਿੰਘ ਦੇ ਜਥੇ ਨਾਲ ਰਲੇ।\n3. ਰਾਮਗੜ੍ਹੀਆ ਨੇ ਅਦੀਨਾ ਬੇਗ ਦੀ ਨੌਕਰੀ ਕੀਤੀ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਕਪੂਰ ਸਿੰਘ ਨਾਲ ਰਲਣ ਤੋਂ ਪਹਿਲਾਂ ਆਹਲੂਵਾਲੀਆ ਦਿੱਲੀ ਰਹੇ ਸਨ। ਰਾਮਗੜ੍ਹੀਆ ਨੇ ਰਾਮ ਰੌਣੀ ਵਿੱਚ ਘਿਰੇ ਸਿੰਘਾਂ ਦੀ ਮਦਦ ਤੋਂ ਪਹਿਲਾਂ ਅਦੀਨਾ ਬੇਗ ਦੀ ਨੌਕਰੀ ਕੀਤੀ ਸੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 508,
+    "ql": 94,
+    "difficulty": "Hard",
+    "sources": [
+      "M"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each misl with an area in which it held territory.\nA. Kanhaiya\nB. Ramgarhia\nC. Karorsinghia\nD. Singhpuria\n1. Chhat and Banur\n2. Samrala to Jagadhri\n3. Miani and Urmar Tanda\n4. Gurdaspur and Mukerian",
+      "options": [
+        "A–4, B–3, C–2, D–1",
+        "A–4, B–1, C–2, D–3",
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–3, C–2, D–4"
+      ],
+      "explanation": "The Kanhaiyas held much of Gurdaspur and the Ramgarhias held villages near Tanda. South of the Sutlej the Karorsinghias extended to Jagadhri, while the Singhpurias held Banur."
+    },
+    "hi": {
+      "stem": "हर मिसल को उसके प्रभाव वाले क्षेत्र से मिलाइए।\nA. कन्हैया\nB. रामगढ़िया\nC. करोड़सिंघिया\nD. सिंहपुरिया\n1. छत और बनूड़\n2. समराला से जगाधरी\n3. मियानी और उड़मुड़ टांडा\n4. गुरदासपुर और मुकेरियाँ",
+      "options": [
+        "A–4, B–3, C–2, D–1",
+        "A–4, B–1, C–2, D–3",
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–3, C–2, D–4"
+      ],
+      "explanation": "कन्हैया सरदार गुरदासपुर में और रामगढ़िया टांडा के पास प्रभावी थे। सतलुज के दक्षिण में करोड़सिंघिया जगाधरी तक फैले और सिंहपुरिया बनूड़ में थे।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਮਿਸਲ ਨੂੰ ਉਸ ਦੇ ਅਧੀਨ ਰਹੇ ਇਲਾਕੇ ਨਾਲ ਮਿਲਾਓ।\nA. ਕਨ੍ਹਈਆ\nB. ਰਾਮਗੜ੍ਹੀਆ\nC. ਕਰੋੜਸਿੰਘੀਆ\nD. ਸਿੰਘਪੁਰੀਆ\n1. ਛੱਤ ਤੇ ਬਨੂੜ\n2. ਸਮਰਾਲਾ ਤੋਂ ਜਗਾਧਰੀ\n3. ਮਿਆਣੀ ਤੇ ਉੜਮੁੜ ਟਾਂਡਾ\n4. ਗੁਰਦਾਸਪੁਰ ਤੇ ਮੁਕੇਰੀਆਂ",
+      "options": [
+        "A–4, B–3, C–2, D–1",
+        "A–4, B–1, C–2, D–3",
+        "A–4, B–2, C–3, D–1",
+        "A–1, B–3, C–2, D–4"
+      ],
+      "explanation": "ਕਨ੍ਹਈਆ ਸਰਦਾਰ ਗੁਰਦਾਸਪੁਰ ਵਿੱਚ ਤੇ ਰਾਮਗੜ੍ਹੀਆ ਟਾਂਡੇ ਨੇੜੇ ਤਾਕਤਵਰ ਸਨ। ਸਤਲੁਜ ਦੇ ਦੱਖਣ ਵੱਲ ਕਰੋੜਸਿੰਘੀਆ ਜਗਾਧਰੀ ਤੱਕ ਫੈਲੇ ਤੇ ਸਿੰਘਪੁਰੀਆ ਬਨੂੜ ਵਿੱਚ ਸਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 509,
+    "ql": 95,
+    "difficulty": "Hard",
+    "sources": [
+      "M",
+      "N"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which chief–misl pairs are correctly matched for the 1748 reorganisation?\n1. Hira Singh — Nakai\n2. Gulab Singh — Nishanwalia\n3. Hari Singh — Bhangi",
+      "options": [
+        "1 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only",
+        "2 and 3 only"
+      ],
+      "explanation": "Hira Singh and Hari Singh led the Nakai and Bhangi groups respectively. Gulab Singh led the Dallewalias, while Dasaundha Singh led the Nishanwalias."
+    },
+    "hi": {
+      "stem": "1748 के पुनर्गठन में सरदार और मिसल के कौन-से जोड़े सही हैं?\n1. हीरा सिंह — नकई\n2. गुलाब सिंह — निशानवालिया\n3. हरी सिंह — भंगी",
+      "options": [
+        "केवल 1 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3"
+      ],
+      "explanation": "हीरा सिंह नकई और हरी सिंह भंगी जत्थे के मुखी थे। गुलाब सिंह डल्लेवालिया और दसौंधा सिंह निशानवालिया जत्थे के मुखी थे।"
+    },
+    "pa": {
+      "stem": "1748 ਦੀ ਵੰਡ ਅਨੁਸਾਰ ਸਰਦਾਰ ਤੇ ਮਿਸਲ ਦੇ ਕਿਹੜੇ ਜੋੜੇ ਸਹੀ ਹਨ?\n1. ਹੀਰਾ ਸਿੰਘ — ਨਕਈ\n2. ਗੁਲਾਬ ਸਿੰਘ — ਨਿਸ਼ਾਨਵਾਲੀਆ\n3. ਹਰੀ ਸਿੰਘ — ਭੰਗੀ",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਹੀਰਾ ਸਿੰਘ ਨਕਈ ਤੇ ਹਰੀ ਸਿੰਘ ਭੰਗੀ ਜਥੇ ਦੇ ਮੁਖੀ ਸਨ। ਗੁਲਾਬ ਸਿੰਘ ਡੱਲੇਵਾਲੀਆ ਤੇ ਦਸੌਂਧਾ ਸਿੰਘ ਨਿਸ਼ਾਨਵਾਲੀਆ ਜਥੇ ਦੇ ਮੁਖੀ ਸਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 510,
+    "ql": 95,
+    "difficulty": "Hard",
+    "sources": [
+      "M"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements about the territorial bases of the misls are correct?\n1. The Nakais held land between the Ravi and Sutlej south of Lahore.\n2. The Ramgarhias held territory on both banks of the Beas.\n3. The Ahluwalias held land only in the Jalandhar Doab.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "The Ravi–Sutlej tract and the Beas valley identify the first two groups. Ahluwalia possessions also included villages in Majha such as Sarhali and Vairowal."
+    },
+    "hi": {
+      "stem": "मिसलों के क्षेत्रों के बारे में कौन-से कथन सही हैं?\n1. नकई सरदारों का इलाका लाहौर के दक्षिण में रावी और सतलुज के बीच था।\n2. रामगढ़िया सरदारों के पास ब्यास के दोनों किनारों पर क्षेत्र थे।\n3. आहलूवालिया सरदारों की ज़मीन केवल जालंधर दोआब में थी।",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "केवल 1 और 2",
+        "1, 2 और 3"
+      ],
+      "explanation": "रावी–सतलुज का क्षेत्र नकई और ब्यास के दोनों किनारे रामगढ़िया सरदारों के पास थे। आहलूवालिया सरदारों के पास माझा में सरहाली और वैरोवाल जैसे गाँव भी थे।"
+    },
+    "pa": {
+      "stem": "ਮਿਸਲਾਂ ਦੇ ਇਲਾਕਿਆਂ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਨਕਈ ਸਰਦਾਰਾਂ ਦਾ ਇਲਾਕਾ ਲਾਹੌਰ ਦੇ ਦੱਖਣ ਵੱਲ ਰਾਵੀ ਤੇ ਸਤਲੁਜ ਵਿਚਕਾਰ ਸੀ।\n2. ਰਾਮਗੜ੍ਹੀਆ ਸਰਦਾਰਾਂ ਕੋਲ ਬਿਆਸ ਦੇ ਦੋਵਾਂ ਕੰਢਿਆਂ ਉੱਤੇ ਇਲਾਕੇ ਸਨ।\n3. ਆਹਲੂਵਾਲੀਆ ਸਰਦਾਰਾਂ ਦੀ ਜ਼ਮੀਨ ਸਿਰਫ਼ ਜਲੰਧਰ ਦੁਆਬ ਵਿੱਚ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਰਾਵੀ–ਸਤਲੁਜ ਵਿਚਕਾਰ ਨਕਈ ਤੇ ਬਿਆਸ ਦੇ ਦੋਵੇਂ ਕੰਢਿਆਂ ਉੱਤੇ ਰਾਮਗੜ੍ਹੀਆ ਸਰਦਾਰ ਸਨ। ਆਹਲੂਵਾਲੀਆ ਸਰਦਾਰਾਂ ਕੋਲ ਮਾਝੇ ਵਿੱਚ ਸਰਹਾਲੀ ਤੇ ਵੈਰੋਵਾਲ ਵਰਗੇ ਪਿੰਡ ਵੀ ਸਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 511,
+    "ql": 96,
+    "difficulty": "Hard",
+    "sources": [
+      "J"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the following events from earliest to latest.\n1. Death of Mir Mannu\n2. Battle of Dinanagar\n3. Kaura Mal’s intervention at Ram Rauni\n4. Rebuilding of Ram Rauni as Ramgarh",
+      "options": [
+        "3 → 4 → 1 → 2",
+        "3 → 1 → 4 → 2",
+        "1 → 3 → 4 → 2",
+        "3 → 2 → 4 → 1"
+      ],
+      "explanation": "Kaura Mal persuaded Mir Mannu to lift the siege. After Mir Mannu died in 1753 the fort was rebuilt. The battle at Dinanagar followed in 1775."
+    },
+    "hi": {
+      "stem": "इन घटनाओं को पहले से बाद के क्रम में रखिए।\n1. मीर मन्नू की मृत्यु\n2. दीनानगर की लड़ाई\n3. राम रौणी में कौड़ा मल का हस्तक्षेप\n4. राम रौणी का रामगढ़ के रूप में पुनर्निर्माण",
+      "options": [
+        "3 → 4 → 1 → 2",
+        "3 → 1 → 4 → 2",
+        "1 → 3 → 4 → 2",
+        "3 → 2 → 4 → 1"
+      ],
+      "explanation": "कौड़ा मल ने मीर मन्नू से घेरा उठवाया। 1753 में मीर मन्नू की मृत्यु के बाद किला फिर बना। दीनानगर की लड़ाई 1775 में हुई।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਮੀਰ ਮੰਨੂ ਦੀ ਮੌਤ\n2. ਦੀਨਾਨਗਰ ਦੀ ਲੜਾਈ\n3. ਰਾਮ ਰੌਣੀ ਵੇਲੇ ਕੌੜਾ ਮੱਲ ਦੀ ਵਿਚੋਲਗੀ\n4. ਰਾਮ ਰੌਣੀ ਦੀ ਰਾਮਗੜ੍ਹ ਵਜੋਂ ਮੁੜ ਉਸਾਰੀ",
+      "options": [
+        "3 → 4 → 1 → 2",
+        "3 → 1 → 4 → 2",
+        "1 → 3 → 4 → 2",
+        "3 → 2 → 4 → 1"
+      ],
+      "explanation": "ਕੌੜਾ ਮੱਲ ਨੇ ਮੀਰ ਮੰਨੂ ਤੋਂ ਘੇਰਾ ਚੁਕਵਾਇਆ। 1753 ਵਿੱਚ ਮੀਰ ਮੰਨੂ ਦੀ ਮੌਤ ਮਗਰੋਂ ਕਿਲ੍ਹਾ ਮੁੜ ਬਣਿਆ। ਦੀਨਾਨਗਰ ਦੀ ਲੜਾਈ 1775 ਵਿੱਚ ਹੋਈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 512,
+    "ql": 96,
+    "difficulty": "Hard",
+    "sources": [
+      "J"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements trace changes in Ramgarhia alliances?\n1. Jassa Singh Ramgarhia worked with Jai Singh Kanhaiya after Adina Beg’s death.\n2. The two fought on the same side at Dinanagar.\n3. Mahan Singh later helped Ramgarhia recover territory from the Kanhaiyas.",
+      "options": [
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "explanation": "The allies of 1758 opposed each other at Dinanagar in 1775. Ramgarhia subsequently joined Mahan Singh against Jai Singh at Batala."
+    },
+    "hi": {
+      "stem": "रामगढ़िया सरदारों के बदलते गठबंधनों के बारे में कौन-से कथन सही हैं?\n1. अदीना बेग की मृत्यु के बाद जस्सा सिंह रामगढ़िया ने जय सिंह कन्हैया का साथ दिया।\n2. दीनानगर में दोनों एक ही पक्ष में लड़े।\n3. बाद में महा सिंह ने कन्हैया सरदारों से इलाके वापस लेने में रामगढ़िया की मदद की।",
+      "options": [
+        "1, 2 और 3",
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3"
+      ],
+      "explanation": "1758 के सहयोगी 1775 में दीनानगर में विरोधी बने। फिर रामगढ़िया ने बटाला में जय सिंह के विरुद्ध महा सिंह का साथ दिया।"
+    },
+    "pa": {
+      "stem": "ਰਾਮਗੜ੍ਹੀਆ ਸਰਦਾਰਾਂ ਦੀਆਂ ਬਦਲਦੀਆਂ ਸਾਂਝਾਂ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਅਦੀਨਾ ਬੇਗ ਦੀ ਮੌਤ ਮਗਰੋਂ ਜੱਸਾ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ ਨੇ ਜੈ ਸਿੰਘ ਕਨ੍ਹਈਆ ਨਾਲ ਮਿਲ ਕੇ ਕੰਮ ਕੀਤਾ।\n2. ਦੀਨਾਨਗਰ ਵਿੱਚ ਦੋਵੇਂ ਇੱਕੋ ਪਾਸੇ ਲੜੇ।\n3. ਬਾਅਦ ਵਿੱਚ ਮਹਾਂ ਸਿੰਘ ਨੇ ਕਨ੍ਹਈਆ ਸਰਦਾਰਾਂ ਤੋਂ ਇਲਾਕੇ ਵਾਪਸ ਲੈਣ ਵਿੱਚ ਰਾਮਗੜ੍ਹੀਆ ਦੀ ਮਦਦ ਕੀਤੀ।",
+      "options": [
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "1758 ਦੇ ਸਾਥੀ 1775 ਵਿੱਚ ਦੀਨਾਨਗਰ ਵਿਖੇ ਵਿਰੋਧੀ ਬਣੇ। ਫਿਰ ਰਾਮਗੜ੍ਹੀਆ ਨੇ ਬਟਾਲੇ ਵਿੱਚ ਜੈ ਸਿੰਘ ਵਿਰੁੱਧ ਮਹਾਂ ਸਿੰਘ ਦਾ ਸਾਥ ਦਿੱਤਾ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 513,
+    "ql": 97,
+    "difficulty": "Hard",
+    "sources": [
+      "D",
+      "S",
+      "A"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the following events from earliest to latest.\n1. Proclamation of Jassa Singh Ahluwalia as Sultan-ul-Qaum\n2. Grant of the title of Nawab to Kapur Singh\n3. Formation of the Dal Khalsa\n4. Chhota Ghallughara",
+      "options": [
+        "1 → 4 → 3 → 2",
+        "2 → 4 → 3 → 1",
+        "4 → 2 → 3 → 1",
+        "2 → 4 → 1 → 3"
+      ],
+      "explanation": "Kapur Singh received the title in 1733. The massacre in 1746 preceded the reorganisation in 1748. Ahluwalia received his title in Lahore in 1761."
+    },
+    "hi": {
+      "stem": "इन घटनाओं को पहले से बाद के क्रम में रखिए।\n1. जस्सा सिंह आहलूवालिया को सुल्तान-उल-कौम घोषित करना\n2. कपूर सिंह को नवाब की उपाधि मिलना\n3. दल खालसा का गठन\n4. छोटा घल्लूघारा",
+      "options": [
+        "1 → 4 → 3 → 2",
+        "2 → 4 → 3 → 1",
+        "4 → 2 → 3 → 1",
+        "2 → 4 → 1 → 3"
+      ],
+      "explanation": "कपूर सिंह को 1733 में उपाधि मिली। 1746 के घल्लूघारे के बाद 1748 में पुनर्गठन हुआ। आहलूवालिया को 1761 में लाहौर में उपाधि मिली।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ ਨੂੰ ਸੁਲਤਾਨ-ਉਲ-ਕੌਮ ਐਲਾਨਣਾ\n2. ਕਪੂਰ ਸਿੰਘ ਨੂੰ ਨਵਾਬ ਦਾ ਖ਼ਿਤਾਬ ਮਿਲਣਾ\n3. ਦਲ ਖ਼ਾਲਸਾ ਦਾ ਗਠਨ\n4. ਛੋਟਾ ਘੱਲੂਘਾਰਾ",
+      "options": [
+        "1 → 4 → 3 → 2",
+        "2 → 4 → 3 → 1",
+        "4 → 2 → 3 → 1",
+        "2 → 4 → 1 → 3"
+      ],
+      "explanation": "ਕਪੂਰ ਸਿੰਘ ਨੂੰ 1733 ਵਿੱਚ ਖ਼ਿਤਾਬ ਮਿਲਿਆ। 1746 ਦੇ ਘੱਲੂਘਾਰੇ ਤੋਂ ਬਾਅਦ 1748 ਵਿੱਚ ਨਵੀਂ ਵੰਡ ਹੋਈ। ਆਹਲੂਵਾਲੀਆ ਨੂੰ 1761 ਵਿੱਚ ਲਾਹੌਰ ਵਿਖੇ ਖ਼ਿਤਾਬ ਮਿਲਿਆ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 514,
+    "ql": 97,
+    "difficulty": "Hard",
+    "sources": [
+      "D",
+      "A",
+      "L"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the following events from earliest to latest.\n1. Division of Lahore among three Sikh chiefs\n2. Defeat of Zain Khan at Sirhind\n3. Sikh entry into the Red Fort\n4. Destruction of Harmandir Sahib by Abdali",
+      "options": [
+        "4 → 2 → 1 → 3",
+        "4 → 2 → 3 → 1",
+        "1 → 2 → 4 → 3",
+        "2 → 4 → 1 → 3"
+      ],
+      "explanation": "Abdali attacked the shrine in 1762. The Sikhs took Sirhind in 1764 and divided Lahore in 1765. They entered the Red Fort in 1783."
+    },
+    "hi": {
+      "stem": "इन घटनाओं को पहले से बाद के क्रम में रखिए।\n1. तीन सिख सरदारों में लाहौर का बँटवारा\n2. सरहिंद में ज़ैन खाँ की हार\n3. लाल किले में सिखों का प्रवेश\n4. अब्दाली द्वारा हरिमंदिर साहिब का विनाश",
+      "options": [
+        "4 → 2 → 1 → 3",
+        "4 → 2 → 3 → 1",
+        "1 → 2 → 4 → 3",
+        "2 → 4 → 1 → 3"
+      ],
+      "explanation": "अब्दाली ने 1762 में हरिमंदिर साहिब को ध्वस्त किया। सिखों ने 1764 में सरहिंद जीता और 1765 में लाहौर बाँटा। लाल किले में प्रवेश 1783 में हुआ।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਤਿੰਨ ਸਿੱਖ ਸਰਦਾਰਾਂ ਵਿੱਚ ਲਾਹੌਰ ਦੀ ਵੰਡ\n2. ਸਰਹਿੰਦ ਵਿੱਚ ਜ਼ੈਨ ਖ਼ਾਨ ਦੀ ਹਾਰ\n3. ਲਾਲ ਕਿਲ੍ਹੇ ਵਿੱਚ ਸਿੱਖਾਂ ਦਾ ਦਾਖ਼ਲਾ\n4. ਅਬਦਾਲੀ ਵੱਲੋਂ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਢਾਹਿਆ ਜਾਣਾ",
+      "options": [
+        "4 → 2 → 1 → 3",
+        "4 → 2 → 3 → 1",
+        "1 → 2 → 4 → 3",
+        "2 → 4 → 1 → 3"
+      ],
+      "explanation": "ਅਬਦਾਲੀ ਨੇ 1762 ਵਿੱਚ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਢਾਹਿਆ। ਸਿੱਖਾਂ ਨੇ 1764 ਵਿੱਚ ਸਰਹਿੰਦ ਜਿੱਤਿਆ ਤੇ 1765 ਵਿੱਚ ਲਾਹੌਰ ਵੰਡਿਆ। ਲਾਲ ਕਿਲ੍ਹੇ ਵਿੱਚ ਦਾਖ਼ਲਾ 1783 ਵਿੱਚ ਹੋਇਆ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 515,
+    "ql": 97,
+    "difficulty": "Hard",
+    "sources": [
+      "M",
+      "G"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which conclusions about political authority in the misl period are justified?\n1. Joint military command ended the authority of individual chiefs.\n2. Local autonomy could coexist with collective decisions.\n3. Disputes among chiefs could weaken the common assembly.",
+      "options": [
+        "1, 2 and 3",
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only"
+      ],
+      "explanation": "Chiefs kept control of their territories while consulting the Sarbat Khalsa on common concerns. Rivalries over territory later reduced the frequency of meetings."
+    },
+    "hi": {
+      "stem": "मिसल काल की राजनीतिक सत्ता के बारे में कौन-से निष्कर्ष सही हैं?\n1. संयुक्त सैन्य कमान ने अलग-अलग सरदारों का अधिकार समाप्त कर दिया।\n2. स्थानीय स्वायत्तता और सामूहिक निर्णय एक साथ संभव थे।\n3. सरदारों के झगड़े साझा सभा को कमज़ोर कर सकते थे।",
+      "options": [
+        "1, 2 और 3",
+        "केवल 1 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3"
+      ],
+      "explanation": "सरदार अपने इलाके सँभालते और साझा विषय सरबत खालसा में विचारते थे। बाद में इलाकों के झगड़ों के कारण बैठकें कम होने लगीं।"
+    },
+    "pa": {
+      "stem": "ਮਿਸਲ ਕਾਲ ਦੀ ਸਿਆਸੀ ਤਾਕਤ ਬਾਰੇ ਕਿਹੜੇ ਸਿੱਟੇ ਸਹੀ ਹਨ?\n1. ਸਾਂਝੀ ਫ਼ੌਜੀ ਕਮਾਨ ਨੇ ਵੱਖ-ਵੱਖ ਸਰਦਾਰਾਂ ਦਾ ਅਧਿਕਾਰ ਖ਼ਤਮ ਕਰ ਦਿੱਤਾ।\n2. ਸਥਾਨਕ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ ਤੇ ਸਾਂਝੇ ਫ਼ੈਸਲੇ ਇਕੱਠੇ ਚੱਲ ਸਕਦੇ ਸਨ।\n3. ਸਰਦਾਰਾਂ ਦੇ ਝਗੜੇ ਸਾਂਝੇ ਇਕੱਠ ਨੂੰ ਕਮਜ਼ੋਰ ਕਰ ਸਕਦੇ ਸਨ।",
+      "options": [
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਸਰਦਾਰ ਆਪਣੇ ਇਲਾਕੇ ਸੰਭਾਲਦੇ ਤੇ ਸਾਂਝੇ ਮਸਲੇ ਸਰਬੱਤ ਖ਼ਾਲਸਾ ਵਿੱਚ ਵਿਚਾਰਦੇ ਸਨ। ਬਾਅਦ ਵਿੱਚ ਇਲਾਕਿਆਂ ਦੇ ਝਗੜਿਆਂ ਕਾਰਨ ਇਕੱਠ ਘੱਟ ਹੋਣ ਲੱਗੇ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 516,
+    "ql": 97,
+    "difficulty": "Hard",
+    "sources": [
+      "L",
+      "K"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each event in Lahore with the person or group involved.\nA. Proclamation as Sultan-ul-Qaum\nB. Acquisition of the tract towards Shalimar in 1765\nC. Loss of Lahore in 1799\nD. Joint command of the victorious forces in 1799\n1. Ranjit Singh and Sada Kaur\n2. Mohar Singh, Sahib Singh and Chet Singh\n3. Jassa Singh Ahluwalia\n4. Gujjar Singh",
+      "options": [
+        "A–3, B–4, C–1, D–2",
+        "A–4, B–3, C–2, D–1",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–2, C–4, D–1"
+      ],
+      "explanation": "Ahluwalia received the title in 1761. Gujjar Singh obtained his share in 1765. In 1799 Ranjit Singh and Sada Kaur defeated a later generation of Bhangi chiefs."
+    },
+    "hi": {
+      "stem": "लाहौर की घटनाओं को संबंधित व्यक्ति या समूह से मिलाइए।\nA. सुल्तान-उल-कौम की उपाधि\nB. 1765 में शालीमार की ओर का इलाका मिलना\nC. 1799 में लाहौर का अधिकार खोना\nD. 1799 की विजयी सेना की संयुक्त कमान\n1. रणजीत सिंह और सदा कौर\n2. मोहर सिंह, साहिब सिंह और चेत सिंह\n3. जस्सा सिंह आहलूवालिया\n4. गुज्जर सिंह",
+      "options": [
+        "A–3, B–4, C–1, D–2",
+        "A–4, B–3, C–2, D–1",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–2, C–4, D–1"
+      ],
+      "explanation": "आहलूवालिया को 1761 में उपाधि मिली। गुज्जर सिंह को 1765 में हिस्सा मिला। 1799 में रणजीत सिंह और सदा कौर ने भंगी सरदारों की अगली पीढ़ी को हराया।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਦੀਆਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸੰਬੰਧਿਤ ਵਿਅਕਤੀ ਜਾਂ ਸਮੂਹ ਨਾਲ ਮਿਲਾਓ।\nA. ਸੁਲਤਾਨ-ਉਲ-ਕੌਮ ਦਾ ਖ਼ਿਤਾਬ\nB. 1765 ਵਿੱਚ ਸ਼ਾਲੀਮਾਰ ਵੱਲ ਦਾ ਇਲਾਕਾ ਮਿਲਣਾ\nC. 1799 ਵਿੱਚ ਲਾਹੌਰ ਹੱਥੋਂ ਨਿਕਲਣਾ\nD. 1799 ਦੀ ਜੇਤੂ ਫ਼ੌਜ ਦੀ ਸਾਂਝੀ ਕਮਾਨ\n1. ਰਣਜੀਤ ਸਿੰਘ ਤੇ ਸਦਾ ਕੌਰ\n2. ਮੋਹਰ ਸਿੰਘ, ਸਾਹਿਬ ਸਿੰਘ ਤੇ ਚੇਤ ਸਿੰਘ\n3. ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ\n4. ਗੁੱਜਰ ਸਿੰਘ",
+      "options": [
+        "A–3, B–4, C–1, D–2",
+        "A–4, B–3, C–2, D–1",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–2, C–4, D–1"
+      ],
+      "explanation": "ਆਹਲੂਵਾਲੀਆ ਨੂੰ 1761 ਵਿੱਚ ਖ਼ਿਤਾਬ ਮਿਲਿਆ। ਗੁੱਜਰ ਸਿੰਘ ਨੂੰ 1765 ਵਿੱਚ ਹਿੱਸਾ ਮਿਲਿਆ। 1799 ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਤੇ ਸਦਾ ਕੌਰ ਨੇ ਭੰਗੀ ਸਰਦਾਰਾਂ ਦੀ ਅਗਲੀ ਪੀੜ੍ਹੀ ਨੂੰ ਹਰਾਇਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 517,
+    "ql": 91,
+    "difficulty": "Hard",
+    "sources": [
+      "M"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the misl with its commander in the 1748 list in The Encyclopaedia of Sikhism.\nA. Shahid\nB. Singhpuria\nC. Nakai\nD. Nishanwalia\n1. Dasaundha Singh\n2. Deep Singh\n3. Kapur Singh\n4. Hira Singh",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–1, C–4, D–3",
+        "A–1, B–4, C–3, D–2",
+        "A–2, B–4, C–3, D–1"
+      ],
+      "explanation": "Deep Singh headed the Shahid contingent and Kapur Singh the Singhpurias. Hira Singh led the Nakais, while Dasaundha Singh commanded the standard-bearers."
+    },
+    "hi": {
+      "stem": "सिख धर्म विश्वकोश में दी गई 1748 की सूची के अनुसार मिसल को उसके सरदार से मिलाइए।\nA. शहीद\nB. सिंहपुरिया\nC. नकई\nD. निशानवालिया\n1. दसौंधा सिंह\n2. दीप सिंह\n3. कपूर सिंह\n4. हीरा सिंह",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–1, C–4, D–3",
+        "A–1, B–4, C–3, D–2",
+        "A–2, B–4, C–3, D–1"
+      ],
+      "explanation": "दीप सिंह शहीद और कपूर सिंह सिंहपुरिया जत्थे के प्रमुख थे। हीरा सिंह नकई सरदार थे और दसौंधा सिंह निशान उठाने वाले जत्थे के मुखी थे।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਧਰਮ ਵਿਸ਼ਵਕੋਸ਼ ਵਿੱਚ ਦਿੱਤੀ 1748 ਦੀ ਸੂਚੀ ਅਨੁਸਾਰ ਮਿਸਲ ਨੂੰ ਉਸ ਦੇ ਸਰਦਾਰ ਨਾਲ ਮਿਲਾਓ।\nA. ਸ਼ਹੀਦ\nB. ਸਿੰਘਪੁਰੀਆ\nC. ਨਕਈ\nD. ਨਿਸ਼ਾਨਵਾਲੀਆ\n1. ਦਸੌਂਧਾ ਸਿੰਘ\n2. ਦੀਪ ਸਿੰਘ\n3. ਕਪੂਰ ਸਿੰਘ\n4. ਹੀਰਾ ਸਿੰਘ",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–2, B–1, C–4, D–3",
+        "A–1, B–4, C–3, D–2",
+        "A–2, B–4, C–3, D–1"
+      ],
+      "explanation": "ਦੀਪ ਸਿੰਘ ਸ਼ਹੀਦ ਤੇ ਕਪੂਰ ਸਿੰਘ ਸਿੰਘਪੁਰੀਆ ਜਥੇ ਦੇ ਮੁਖੀ ਸਨ। ਹੀਰਾ ਸਿੰਘ ਨਕਈ ਸਰਦਾਰ ਸਨ ਤੇ ਦਸੌਂਧਾ ਸਿੰਘ ਨਿਸ਼ਾਨ ਚੁੱਕਣ ਵਾਲੇ ਜਥੇ ਦੇ ਮੁਖੀ ਸਨ।"
+    },
+    "correctIndex": 0
+  }
+]
