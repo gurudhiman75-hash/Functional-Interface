@@ -1,6 +1,6 @@
 import { authoredSets } from "../expansion/practice";
 import { CP014_WORDS, CP014_LOOKALIKES } from "./CP014-word-authorities";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { CP014_ADMIN_TERMS } from "./CP014-authorities";
 import { CP014_ALL_PASSAGES } from "./CP014-passages";
@@ -103,7 +103,11 @@ for(const item of CP014_LOOKALIKES){
  assert(!item.wrong.includes(item.english));
 }
 assert.equal(new Set([...CP014_WORDS,...CP014_LOOKALIKES].map(x=>x.punjabi.normalize("NFC"))).size,191);
-const ledger=readFileSync(new URL("./CP014-SOURCES.md",import.meta.url),"utf8");
+// The CI bundle runs from api-server/dist. Source runs use adjacent files.
+const evidenceRoot=existsSync(new URL("./CP014-SOURCES.md",import.meta.url))
+ ? new URL("./",import.meta.url)
+ : new URL("../src/punjabi-v1/packages/PUN-001/checkpoints/CP014/",import.meta.url);
+const ledger=readFileSync(new URL("CP014-SOURCES.md",evidenceRoot),"utf8");
 const additions=CP014_WORDS.slice(88);
 assert.equal(additions.length,83);
 assert.equal(new Set(additions.map(w=>w.example)).size,83);
@@ -133,7 +137,7 @@ assert.equal(breadth.sentenceTranslationAuthorities,36);
 assert.equal(breadth.totalAtomicAuthorities,692);
 assert.equal(breadth.totalSemanticCapacity,2837);
 
-const audit=readFileSync(new URL("./CP014-AUDIT.tsv",import.meta.url),"utf8").trimEnd().split("\n").slice(1);
+const audit=readFileSync(new URL("CP014-AUDIT.tsv",evidenceRoot),"utf8").trimEnd().split("\n").slice(1);
 const reviewed=audit.map(line=>line.split("\t")).filter(cols=>
  ["Bilingual","Glossary sense","Meaning"].includes(cols[4]!));
 assert.equal(reviewed.length,243);
