@@ -266,7 +266,7 @@ for(const k of [0,1,2]){
   const rows=reports.map(([intro,actor,noun,verb,aux,teller,other],i)=>{
     const active=actor+" ਨੇ "+noun+" "+verb+"।";
     const passive=actor+" ਵੱਲੋਂ "+noun+" "+verb+" "+aux+"।";
-    const passage="ਹੇਠਲਾ ਪ੍ਰਸੰਗ ਪੜ੍ਹੋ। "+intro+" "+teller+" ਨੇ ਦੱਸਿਆ, “"+active+"”";
+    const passage="ਹੇਠਲਾ ਪ੍ਰਸੰਗ ਪੜ੍ਹੋ।\n"+intro+" "+teller+" ਨੇ ਦੱਸਿਆ, “"+active+"”";
     const why=quote(teller)+" ਨੇ ਖ਼ਬਰ ਦਿੱਤੀ। "+quote(actor+" ਨੇ")+" ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਹਵਾਲੇ ਵਿਚਲੇ ਵਾਕ ਦਾ ਕਰਤਾ "+quote(standalone[actor]??actor)+" ਹੈ। ਇਸ ਲਈ ਕਰਮਣੀ ਵਾਚ ਵਿੱਚ "+quote(actor+" ਵੱਲੋਂ")+" ਲਿਖਣਾ ਠੀਕ ਹੈ।";
     const sources=[608+i];
     const next=["ਗਿਆ","ਗਈ","ਗਏ","ਗਈਆਂ"].indexOf(aux);
@@ -280,7 +280,7 @@ for(const k of [0,1,2]){
       choices:[passive,changes[0]!,changes[1]!,changes[3]!],explanation:why+" "+passive,sources};
     const bad=createRng("passage"+Math.floor(i/4)).shuffle([0,1,2,3])[i%4]!;
     const message=["ਕੰਮ ਕਿਸੇ ਹੋਰ ਦੇ ਨਾਂ ਲਾ ਦਿੱਤਾ ਹੈ।","ਬੀਤੇ ਕੰਮ ਨੂੰ ਭਵਿੱਖ ਦਾ ਕੰਮ ਬਣਾ ਦਿੱਤਾ ਹੈ।","ਸਹਾਇਕ ਕਿਰਿਆ ਦਾ ਵਚਨ ਕਰਮ ਨਾਲ ਨਹੀਂ ਮਿਲਦਾ।","‘ਨਹੀਂ’ ਜੋੜਨ ਨਾਲ ਗੱਲ ਦਾ ਅਰਥ ਉਲਟ ਗਿਆ ਹੈ।"][bad]!;
-    return {stem:"1. "+passage+"\n2. ਬਦਲਿਆ ਵਾਕ — “"+changes[bad]+"”\nਹਵਾਲੇ ਦੀ ਵਾਚ ਬਦਲਣ ਵੇਲੇ ਕਿਹੜੀ ਗ਼ਲਤੀ ਹੋਈ?",
+    return {stem:passage+"\nਬਦਲਿਆ ਵਾਕ — “"+changes[bad]+"”\nਹਵਾਲੇ ਦੀ ਵਾਚ ਬਦਲਣ ਵੇਲੇ ਕਿਹੜੀ ਗ਼ਲਤੀ ਹੋਈ?",
       choices:first(role[bad]!,role),explanation:message+" ਸਹੀ ਰੂਪ ਹੈ “"+passive+"”",sources};
   });
   moreVoice.push({name:"ਹਵਾਲਾ · "+["ਕਰਤਾ","ਰੂਪ ਬਦਲੀ","ਗ਼ਲਤੀ"][k],difficulty:k===0?"Easy":k===1?"Medium":"Hard",subtype:"VOICE_REPORT_"+k,rows});

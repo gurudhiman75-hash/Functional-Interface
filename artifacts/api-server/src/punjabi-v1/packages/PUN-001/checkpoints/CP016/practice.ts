@@ -374,7 +374,7 @@ const counts=[...sentences.map(s=>({correct:s.correct,ids:[s.id]})),...paragraph
   const n=marks.length;
   const choices=[1,2,3,4,5,6].filter(x=>x!==n).sort((a,b)=>Math.abs(a-n)-Math.abs(b-n)).slice(0,3);
   return item(`1. ${s.correct}\nਲੜੀ ਨੰਬਰ ਨੂੰ ਛੱਡ ਕੇ ਹਰ ਲਿਖਿਆ ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ਵੱਖਰਾ ਗਿਣੋ। ਕੁੱਲ ਕਿੰਨੇ ਚਿੰਨ੍ਹ ਹਨ?`,
-    String(n),choices.map(String),`ਵਾਕ ਵਿੱਚ ਕ੍ਰਮਵਾਰ ਇਹ ਚਿੰਨ੍ਹ ਹਨ — ${marks.join("  ")}। ਇਨ੍ਹਾਂ ਦੀ ਕੁੱਲ ਗਿਣਤੀ ${n} ਹੈ।`,...s.ids);
+    String(n),choices.map(String),`ਵਾਕ ਵਿੱਚ ਕੁੱਲ ${n} ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ਹਨ।\n${marks.map((mark,j)=>(j+1)+". ("+mark+")").join("\n")}`,...s.ids);
 });
 export const practice=[
   ["F10","PUNCTUATION_PAIRED","Hard",paired],

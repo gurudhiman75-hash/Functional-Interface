@@ -362,10 +362,10 @@ export function generateCP004F08(seed: number, difficulty: PunjabiDifficulty): P
   // Some error sentences are shared by singular and plural exercises.
   const subject = agreementSubject(context.correct);
   const stem = variant([
-    `ਵਾਕ “${wrong}” ਦਾ ਕਰਤਾ ‘${subject}’ ਰੱਖ ਕੇ ਸਹੀ ਵਾਕ ਚੁਣੋ।`,
-    `ਕਰਤਾ ‘${subject}’ ਹੋਵੇ ਤਾਂ ਵਾਕ “${wrong}” ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
-    `ਵਾਕ “${wrong}” ਵਿੱਚ ‘${subject}’ ਅਨੁਸਾਰ ਲਿੰਗ ਤੇ ਵਚਨ ਦਾ ਮੇਲ ਠੀਕ ਕਰੋ।`,
-    `ਵਾਕ “${wrong}” ਨੂੰ ‘${subject}’ ਨਾਲ ਸ਼ੁਰੂ ਕਰ ਕੇ ਸ਼ੁੱਧ ਰੂਪ ਚੁਣੋ।`,
+    `“${wrong}”\nਇਸ ਵਾਕ ਦਾ ਕਰਤਾ ‘${subject}’ ਰੱਖ ਕੇ ਸਹੀ ਵਾਕ ਚੁਣੋ।`,
+    `“${wrong}”\nਕਰਤਾ ‘${subject}’ ਹੋਵੇ ਤਾਂ ਇਸ ਵਾਕ ਦਾ ਸ਼ੁੱਧ ਰੂਪ ਕਿਹੜਾ ਹੈ?`,
+    `“${wrong}”\nਇਸ ਵਾਕ ਵਿੱਚ ‘${subject}’ ਅਨੁਸਾਰ ਲਿੰਗ ਤੇ ਵਚਨ ਦਾ ਮੇਲ ਠੀਕ ਕਰੋ।`,
+    `“${wrong}”\nਇਸ ਵਾਕ ਨੂੰ ‘${subject}’ ਨਾਲ ਸ਼ੁਰੂ ਕਰ ਕੇ ਸ਼ੁੱਧ ਰੂਪ ਚੁਣੋ।`,
   ], rank);
   return assemble({
     seed, difficulty, familyId: "F08", subtype: "AGREEMENT_ERROR_CORRECTION",

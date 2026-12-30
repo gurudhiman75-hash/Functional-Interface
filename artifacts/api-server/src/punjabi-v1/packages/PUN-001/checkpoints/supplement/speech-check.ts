@@ -43,7 +43,7 @@ export function checkSpeech(family:string,i:number,stem:string,options:string[],
   const [s,l,task,alternative]=scenes[i]!;
   const kind=Math.floor(i/24);
   const dayNames="ਸੋਮਵਾਰ ਮੰਗਲਵਾਰ ਬੁੱਧਵਾਰ ਵੀਰਵਾਰ ਸ਼ੁੱਕਰਵਾਰ ਸ਼ਨੀਵਾਰ ਐਤਵਾਰ".split(" ");
-  const day=dayNames.indexOf(stem.split(" ")[3]!);
+  const day=dayNames.indexOf(stem.split(" ")[2]!);
   const relative=i%2===0?"ਅੱਜ":kind<2?"ਕੱਲ੍ਹ":"ਭਲਕੇ";
   const date=dayNames[(day+(relative==="ਅੱਜ"?0:relative==="ਕੱਲ੍ਹ"?6:1))%7]!;
   const correct=(predicate:(x:string)=>boolean)=>{

@@ -3,7 +3,7 @@ import test from "node:test";
 import { checkPunBatch, punKey } from "./pun-selection";
 import { languageV1Pun001QuestionStudioAdapterV1 as adapter } from "./engines/language-v1-pun001-adapter-v1";
 
-const request = { packageId: "PUN-001", language: "pa" as const, count: 25, difficulty: "Medium" };
+const request = { packageId: "PUN-001", language: "pa" as const, count: 26, difficulty: "Medium" };
 const key = (q: Record<string, unknown>) => punKey(q.stem, q.options, q.questionId, q.correctIndex);
 
 test("fresh batches avoid previous questions even with a repeated seed", async () => {
@@ -12,12 +12,12 @@ test("fresh batches avoid previous questions even with a repeated seed", async (
     const { questions } = await adapter.generate({
       ...request, seed: "same-seed", punExcludedKeys: [...history],
     });
-    assert.equal(questions.length, 25);
-    assert.equal(new Set(questions.map(q => q.cpId)).size, 25);
+    assert.equal(questions.length, 26);
+    assert.equal(new Set(questions.map(q => q.cpId)).size, 26);
     checkPunBatch(history, questions);
     history.push(...questions.map(key));
   }
-  assert.equal(new Set(history).size, 250);
+  assert.equal(new Set(history).size, 260);
 });
 
 test("replay remains deterministic and fresh draws preserve checkpoint selection", async () => {
@@ -61,7 +61,7 @@ test("CP015 respects difficulty, exclusions and small family limits",async()=>{
 for(const [cp,capacities] of [
   ["PUN-001-CP006",[138,138,138,57,72,360,138,912,35,72,39,35,8,16,16,16,16,16,16]],
   ["PUN-001-CP007",[95,95,95,42,95,95,37,2473,4440,8,16,16,16,16,16,16,16,16]],
-  ["PUN-001-CP016",[13,13,60,15,15,47,48,44,60,59,47,12,16,16,12,12,16,16,8,30,28,56]],
+  ["PUN-001-CP016",[13,13,84,15,15,95,96,132,60,107,95,36,48,48,36,36,36,32,16,30,84,168]],
   ["PUN-001-CP017",[28,28,50,100,20,20,5,10,10,21,26,10,72,80,12,24,12,16,16,20,20,15,60,60,16,12,8,32,30,32,16,32]],
   ["PUN-001-CP018",[4,14,44,15,37,14,12,10,20,6,36,216,6,176,64,64,64,64,64,40,40,40,44,15,14,20,20]],
   ["PUN-001-CP019",[96,96,96,12,48,96,48,48,48,24,24,20,446,446,32]],

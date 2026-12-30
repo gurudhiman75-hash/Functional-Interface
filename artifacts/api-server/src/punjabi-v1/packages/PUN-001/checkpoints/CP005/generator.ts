@@ -60,30 +60,30 @@ const adverbPrompts:Readonly<Record<string,string>>={
 export function generateCP005F01(seed:number,difficulty:PunjabiDifficulty):PunjabiGeneratedQuestion {
   requireDifficulty(difficulty,["Easy"],"F01"); const i=ordinal(seed,CP005_ADJECTIVES.length); const a=CP005_ADJECTIVES[i]!;
   const peers=sentenceChoices(a);
-  return assemble({seed,difficulty,familyId:"F01",subtype:"ADJECTIVE_IDENTIFICATION",stem:adjectivePrompts[a.id]?`ਵਾਕ “${a.sentence}” ਵਿੱਚ ${adjectivePrompts[a.id]}`:variant([`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਵਿਸ਼ੇਸ਼ਣ ਜਾਂ ਵਿਸ਼ੇਸ਼ਣੀ ਵਾਕੰਸ਼ ਕਿਹੜਾ ਹੈ?`,`ਵਾਕ “${a.sentence}” ਵਿੱਚੋਂ ਵਿਸ਼ੇਸ਼ਣ ਪਛਾਣੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਨਾਂਵ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਦੱਸਣ ਵਾਲਾ ਸ਼ਬਦ ਜਾਂ ਵਾਕੰਸ਼ ਚੁਣੋ।`],i),correctAnswer:a.target,distractors:peers,explanation:`‘${a.target}’ ਵਿਸ਼ੇਸ਼ਣ ਹੈ ਕਿਉਂਕਿ ਇਹ ${a.meaningPa}`,authorityIds:[a.id]});
+  return assemble({seed,difficulty,familyId:"F01",subtype:"ADJECTIVE_IDENTIFICATION",stem:adjectivePrompts[a.id]?`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ${adjectivePrompts[a.id]}`:variant([`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਵਿਸ਼ੇਸ਼ਣ ਜਾਂ ਵਿਸ਼ੇਸ਼ਣੀ ਵਾਕੰਸ਼ ਕਿਹੜਾ ਹੈ?`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚੋਂ ਵਿਸ਼ੇਸ਼ਣ ਪਛਾਣੋ।`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਨਾਂਵ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ ਦੱਸਣ ਵਾਲਾ ਸ਼ਬਦ ਜਾਂ ਵਾਕੰਸ਼ ਚੁਣੋ।`],i),correctAnswer:a.target,distractors:peers,explanation:`‘${a.target}’ ਵਿਸ਼ੇਸ਼ਣ ਹੈ ਕਿਉਂਕਿ ਇਹ ${a.meaningPa}`,authorityIds:[a.id]});
 }
 
 export function generateCP005F02(seed:number,difficulty:PunjabiDifficulty):PunjabiGeneratedQuestion {
   requireDifficulty(difficulty,["Easy"],"F02"); const i=ordinal(seed,CP005_ADJECTIVES.length); const a=CP005_ADJECTIVES[i]!;
-  return assemble({seed,difficulty,familyId:"F02",subtype:"ADJECTIVE_TYPE",stem:variant([`ਵਾਕ “${a.sentence}” ਵਿੱਚ ‘${a.target}’ ਕਿਸ ਕਿਸਮ ਦਾ ਵਿਸ਼ੇਸ਼ਣ ਹੈ?`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਆਏ ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦਾ ਭੇਦ ਦੱਸੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦੀ ਕਿਸਮ ਚੁਣੋ।`],i),correctAnswer:a.typePa,distractors:CP005_TYPE_OPTIONS.adjective,explanation:`‘${a.target}’ ${a.typePa} ਹੈ। ਇਹ ${a.meaningPa}`,authorityIds:[a.id]});
+  return assemble({seed,difficulty,familyId:"F02",subtype:"ADJECTIVE_TYPE",stem:variant([`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ‘${a.target}’ ਕਿਸ ਕਿਸਮ ਦਾ ਵਿਸ਼ੇਸ਼ਣ ਹੈ?`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਆਏ ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦਾ ਭੇਦ ਦੱਸੋ।`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦੀ ਕਿਸਮ ਚੁਣੋ।`],i),correctAnswer:a.typePa,distractors:CP005_TYPE_OPTIONS.adjective,explanation:`‘${a.target}’ ${a.typePa} ਹੈ। ਇਹ ${a.meaningPa}`,authorityIds:[a.id]});
 }
 
 export function generateCP005F03(seed:number,difficulty:PunjabiDifficulty):PunjabiGeneratedQuestion {
   requireDifficulty(difficulty,["Medium"],"F03"); const i=ordinal(seed,CP005_ADJECTIVES.length); const a=CP005_ADJECTIVES[i]!;
   const correct=`${a.typePa} — ${ADJECTIVE_ROLE_EXPLANATIONS[a.typePa]}`;
   const distractors=CP005_TYPE_OPTIONS.adjective.filter((type)=>type!==a.typePa).map((type)=>`${type} — ${ADJECTIVE_ROLE_EXPLANATIONS[type]}`);
-  return assemble({seed,difficulty,familyId:"F03",subtype:"ADJECTIVE_TYPE_AND_FUNCTION",stem:variant([`ਵਾਕ “${a.sentence}” ਵਿੱਚ ‘${a.target}’ ਦੀ ਕਿਸਮ ਅਤੇ ਕੰਮ ਦਾ ਸਹੀ ਜੋੜਾ ਚੁਣੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ‘${a.target}’ ਦੀ ਸਹੀ ਵਿਆਕਰਨਕ ਪਛਾਣ ਚੁਣੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ‘${a.target}’ ਦਾ ਸਹੀ ਭੇਦ ਅਤੇ ਕੰਮ ਦੱਸਣ ਵਾਲਾ ਵਿਕਲਪ ਚੁਣੋ।`],i),correctAnswer:correct,distractors,explanation:`‘${a.target}’ ${a.typePa} ਹੈ, ਕਿਉਂਕਿ ਇਹ ${a.meaningPa}`,authorityIds:[a.id]});
+  return assemble({seed,difficulty,familyId:"F03",subtype:"ADJECTIVE_TYPE_AND_FUNCTION",stem:variant([`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ‘${a.target}’ ਦੀ ਕਿਸਮ ਅਤੇ ਕੰਮ ਦਾ ਸਹੀ ਜੋੜਾ ਚੁਣੋ।`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ‘${a.target}’ ਦੀ ਸਹੀ ਵਿਆਕਰਨਕ ਪਛਾਣ ਚੁਣੋ।`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ‘${a.target}’ ਦਾ ਸਹੀ ਭੇਦ ਅਤੇ ਕੰਮ ਦੱਸਣ ਵਾਲਾ ਵਿਕਲਪ ਚੁਣੋ।`],i),correctAnswer:correct,distractors,explanation:`‘${a.target}’ ${a.typePa} ਹੈ, ਕਿਉਂਕਿ ਇਹ ${a.meaningPa}`,authorityIds:[a.id]});
 }
 
 export function generateCP005F04(seed:number,difficulty:PunjabiDifficulty):PunjabiGeneratedQuestion {
   requireDifficulty(difficulty,["Easy"],"F04"); const i=ordinal(seed,CP005_ADVERBS.length); const a=CP005_ADVERBS[i]!;
   const peers=sentenceChoices(a);
-  return assemble({seed,difficulty,familyId:"F04",subtype:"ADVERB_IDENTIFICATION",stem:`ਵਾਕ “${a.sentence}” ਵਿੱਚ ${adverbPrompts[a.type]}`,correctAnswer:a.target,distractors:peers,explanation:`‘${a.target}’ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ਹੈ ਕਿਉਂਕਿ ਇਹ ${a.meaningPa}`,authorityIds:[a.id]});
+  return assemble({seed,difficulty,familyId:"F04",subtype:"ADVERB_IDENTIFICATION",stem:`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ${adverbPrompts[a.type]}`,correctAnswer:a.target,distractors:peers,explanation:`‘${a.target}’ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ਹੈ ਕਿਉਂਕਿ ਇਹ ${a.meaningPa}`,authorityIds:[a.id]});
 }
 
 export function generateCP005F05(seed:number,difficulty:PunjabiDifficulty):PunjabiGeneratedQuestion {
   requireDifficulty(difficulty,["Medium"],"F05"); const i=ordinal(seed,CP005_ADVERBS.length); const a=CP005_ADVERBS[i]!;
-  return assemble({seed,difficulty,familyId:"F05",subtype:"ADVERB_TYPE",stem:variant([`ਵਾਕ “${a.sentence}” ਵਿੱਚ ‘${a.target}’ ਕਿਸ ਕਿਸਮ ਦਾ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ਹੈ?`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਆਏ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦਾ ਭੇਦ ਚੁਣੋ।`,`ਵਾਕ “${a.sentence}” ਵਿੱਚ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦੀ ਕਿਸਮ ਪਛਾਣੋ।`],i),correctAnswer:a.typePa,distractors:CP005_TYPE_OPTIONS.adverb,explanation:`‘${a.target}’ ${a.typePa} ਹੈ। ਇਹ ${a.meaningPa}`,authorityIds:[a.id]});
+  return assemble({seed,difficulty,familyId:"F05",subtype:"ADVERB_TYPE",stem:variant([`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ‘${a.target}’ ਕਿਸ ਕਿਸਮ ਦਾ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ਹੈ?`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਆਏ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦਾ ਭੇਦ ਚੁਣੋ।`,`“${a.sentence}”\nਇਸ ਵਾਕ ਵਿੱਚ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ‘${a.target}’ ਦੀ ਕਿਸਮ ਪਛਾਣੋ।`],i),correctAnswer:a.typePa,distractors:CP005_TYPE_OPTIONS.adverb,explanation:`‘${a.target}’ ${a.typePa} ਹੈ। ਇਹ ${a.meaningPa}`,authorityIds:[a.id]});
 }
 
 function pairAuthorities(seed:number, capacity=CP005_ADJECTIVES.length*CP005_ADVERBS.length) {
