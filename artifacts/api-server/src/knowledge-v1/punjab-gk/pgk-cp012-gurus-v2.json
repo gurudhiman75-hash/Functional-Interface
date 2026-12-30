@@ -1484,5 +1484,914 @@
       "explanation": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਜਨਮ 1563 ਵਿੱਚ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਦੇ ਸਮੇਂ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਨੇ 1581 ਵਿੱਚ ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਤੋਂ ਬਾਅਦ ਗੁਰਗੱਦੀ ਸੰਭਾਲੀ।"
     },
     "correctIndex": 1
+  },
+  {
+    "id": 501,
+    "ql": 77,
+    "difficulty": "Hard",
+    "sources": [
+      "nn",
+      "mg",
+      "bv"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which events took place during Guru Nanak’s lifetime?\n1. Sikandar Lodi succeeded Bahlul Lodi.\n2. Sher Shah established Sur rule in Delhi.\n3. Sher Khan defeated Humayun at Chausa.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 3 only"
+      ],
+      "explanation": "Sikandar Lodi came to power in 1489. Chausa was fought in June 1539, before Guru Nanak passed away in September. Sur rule in Delhi began in 1540."
+    },
+    "hi": {
+      "stem": "गुरु नानक देव के जीवनकाल में कौन-सी घटनाएँ हुईं?\n1. बहलोल लोदी के बाद सिकंदर लोदी गद्दी पर बैठा।\n2. शेरशाह ने दिल्ली में सूर शासन स्थापित किया।\n3. शेर खाँ ने चौसा में हुमायूँ को हराया।",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 3"
+      ],
+      "explanation": "सिकंदर लोदी 1489 में गद्दी पर बैठा। चौसा का युद्ध जून 1539 में हुआ और गुरु नानक देव उसी वर्ष सितंबर में ज्योति जोत समाए। दिल्ली में सूर शासन 1540 में शुरू हुआ।"
+    },
+    "pa": {
+      "stem": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਜੀਵਨ ਕਾਲ ਦੌਰਾਨ ਕਿਹੜੀਆਂ ਘਟਨਾਵਾਂ ਵਾਪਰੀਆਂ?\n1. ਬਹਿਲੋਲ ਲੋਧੀ ਤੋਂ ਬਾਅਦ ਸਿਕੰਦਰ ਲੋਧੀ ਗੱਦੀ ’ਤੇ ਬੈਠਾ।\n2. ਸ਼ੇਰ ਸ਼ਾਹ ਨੇ ਦਿੱਲੀ ਵਿੱਚ ਸੂਰ ਰਾਜ ਕਾਇਮ ਕੀਤਾ।\n3. ਸ਼ੇਰ ਖ਼ਾਨ ਨੇ ਚੌਸਾ ਵਿਖੇ ਹੁਮਾਯੂੰ ਨੂੰ ਹਰਾਇਆ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਸਿਕੰਦਰ ਲੋਧੀ 1489 ਵਿੱਚ ਗੱਦੀ ’ਤੇ ਬੈਠਾ। ਚੌਸਾ ਦੀ ਲੜਾਈ ਜੂਨ 1539 ਵਿੱਚ ਹੋਈ ਤੇ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਉਸੇ ਸਾਲ ਸਤੰਬਰ ਵਿੱਚ ਜੋਤੀ ਜੋਤ ਸਮਾਏ। ਦਿੱਲੀ ਵਿੱਚ ਸੂਰ ਰਾਜ 1540 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 502,
+    "ql": 77,
+    "difficulty": "Hard",
+    "sources": [
+      "jp"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements about Guru Nanak’s Japu (Japji Sahib) are correct?\n1. It is assigned to Raga Asa.\n2. It opens the Guru Granth Sahib.\n3. It is recited during the preparation of Amrit at Khande di Pahul.",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "Japu precedes the sections arranged by raga and has no prescribed raga. Besides its place in morning prayers, it is recited while Amrit is prepared."
+    },
+    "hi": {
+      "stem": "गुरु नानक देव की रचना जपुजी साहिब के बारे में कौन-से कथन सही हैं?\n1. इसके लिए राग आसा निर्धारित है।\n2. गुरु ग्रंथ साहिब का आरंभ इसी से होता है।\n3. खंडे की पाहुल के लिए अमृत तैयार करते समय इसका पाठ होता है।",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "जपुजी साहिब रागों के अनुसार व्यवस्थित भागों से पहले आता है। इसके लिए कोई राग निर्धारित नहीं है। सुबह की प्रार्थना के साथ-साथ अमृत तैयार करते समय भी इसका पाठ होता है।"
+    },
+    "pa": {
+      "stem": "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਬਾਣੀ ਜਪੁਜੀ ਸਾਹਿਬ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਇਸ ਲਈ ਰਾਗ ਆਸਾ ਨਿਰਧਾਰਤ ਹੈ।\n2. ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਦਾ ਆਰੰਭ ਇਸੇ ਬਾਣੀ ਨਾਲ ਹੁੰਦਾ ਹੈ।\n3. ਖੰਡੇ ਦੀ ਪਾਹੁਲ ਲਈ ਅੰਮ੍ਰਿਤ ਤਿਆਰ ਕਰਨ ਵੇਲੇ ਇਸ ਦਾ ਪਾਠ ਹੁੰਦਾ ਹੈ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਜਪੁਜੀ ਸਾਹਿਬ ਰਾਗਾਂ ਅਨੁਸਾਰ ਦਰਜ ਬਾਣੀ ਤੋਂ ਪਹਿਲਾਂ ਆਉਂਦੀ ਹੈ। ਇਸ ਲਈ ਕੋਈ ਰਾਗ ਨਿਰਧਾਰਤ ਨਹੀਂ ਹੈ। ਸਵੇਰ ਦੇ ਨਿਤਨੇਮ ਤੋਂ ਇਲਾਵਾ ਅੰਮ੍ਰਿਤ ਤਿਆਰ ਕਰਨ ਵੇਲੇ ਵੀ ਇਸ ਦਾ ਪਾਠ ਹੁੰਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 503,
+    "ql": 77,
+    "difficulty": "Hard",
+    "sources": [
+      "nn",
+      "ar"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements distinguish the two historic towns named Kartarpur?\n1. Bhai Lehna met Guru Nanak at the settlement on the Ravi.\n2. Guru Arjan founded the town near Jalandhar.\n3. The transfer of Guruship to Bhai Lehna took place at the Jalandhar settlement.",
+      "options": [
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "Bhai Lehna met Guru Nanak and succeeded him at Kartarpur on the Ravi in present-day Pakistan. The town near Jalandhar dates to the fifth Guru’s time."
+    },
+    "hi": {
+      "stem": "करतारपुर नाम के दो ऐतिहासिक नगरों के बारे में कौन-से कथन सही हैं?\n1. भाई लहणा रावी किनारे बसे नगर में गुरु नानक देव से मिले।\n2. जालंधर के पास का नगर गुरु अर्जन देव ने बसाया।\n3. भाई लहणा को गुरुगद्दी जालंधर के पास वाले नगर में मिली।",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "भाई लहणा की गुरु नानक देव से भेंट और उन्हें गुरुगद्दी मिलने की घटनाएँ रावी किनारे के करतारपुर में हुईं। यह आज पाकिस्तान में है। जालंधर के पास का नगर पाँचवें गुरु के समय बसा।"
+    },
+    "pa": {
+      "stem": "ਕਰਤਾਰਪੁਰ ਨਾਂ ਦੇ ਦੋ ਇਤਿਹਾਸਕ ਨਗਰਾਂ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਭਾਈ ਲਹਿਣਾ ਜੀ ਰਾਵੀ ਕੰਢੇ ਵੱਸੇ ਨਗਰ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੂੰ ਮਿਲੇ।\n2. ਜਲੰਧਰ ਨੇੜਲਾ ਨਗਰ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ ਵਸਾਇਆ।\n3. ਭਾਈ ਲਹਿਣਾ ਜੀ ਨੂੰ ਗੁਰਗੱਦੀ ਜਲੰਧਰ ਨੇੜਲੇ ਨਗਰ ਵਿੱਚ ਮਿਲੀ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਭਾਈ ਲਹਿਣਾ ਜੀ ਰਾਵੀ ਕੰਢੇ ਕਰਤਾਰਪੁਰ ਵਿਖੇ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਨੂੰ ਮਿਲੇ ਤੇ ਇੱਥੇ ਹੀ ਉਨ੍ਹਾਂ ਨੂੰ ਗੁਰਗੱਦੀ ਮਿਲੀ। ਇਹ ਨਗਰ ਅੱਜ ਪਾਕਿਸਤਾਨ ਵਿੱਚ ਹੈ। ਜਲੰਧਰ ਨੇੜਲਾ ਨਗਰ ਪੰਜਵੇਂ ਗੁਰੂ ਦੇ ਸਮੇਂ ਵੱਸਿਆ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 504,
+    "ql": 78,
+    "difficulty": "Hard",
+    "sources": [
+      "ag",
+      "a"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "According to the SGPC biographies, which statements about Goindwal are correct?\n1. Guru Angad entrusted its construction to the future third Guru.\n2. Guru Amar Das made it his headquarters.\n3. Its eighty-four-step baoli was completed before Guru Amar Das received the Guruship.",
+      "options": [
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "explanation": "Work on the town began under Guru Angad. After succeeding him in 1552, Guru Amar Das developed Goindwal as a pilgrimage centre by building the baoli."
+    },
+    "hi": {
+      "stem": "एसजीपीसी की जीवनियों के अनुसार गोइंदवाल के बारे में कौन-से कथन सही हैं?\n1. गुरु अंगद देव ने इसके निर्माण की देखरेख भावी तीसरे गुरु को सौंपी।\n2. गुरु अमर दास ने इसे अपना मुख्य केंद्र बनाया।\n3. यहाँ की चौरासी सीढ़ियों वाली बावली गुरु अमर दास को गुरुगद्दी मिलने से पहले बन गई थी।",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "नगर बसाने का काम गुरु अंगद देव के समय शुरू हुआ। 1552 में गुरुगद्दी सँभालने के बाद गुरु अमर दास ने बावली बनवाकर गोइंदवाल को तीर्थ केंद्र के रूप में विकसित किया।"
+    },
+    "pa": {
+      "stem": "ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀਆਂ ਜੀਵਨੀਆਂ ਅਨੁਸਾਰ ਗੋਇੰਦਵਾਲ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ਇਸ ਦੀ ਉਸਾਰੀ ਦੀ ਦੇਖਰੇਖ ਭਵਿੱਖ ਦੇ ਤੀਜੇ ਗੁਰੂ ਨੂੰ ਸੌਂਪੀ।\n2. ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੇ ਇਸ ਨੂੰ ਆਪਣਾ ਮੁੱਖ ਕੇਂਦਰ ਬਣਾਇਆ।\n3. ਇੱਥੋਂ ਦੀ ਚੁਰਾਸੀ ਪੌੜੀਆਂ ਵਾਲੀ ਬਾਉਲੀ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੂੰ ਗੁਰਗੱਦੀ ਮਿਲਣ ਤੋਂ ਪਹਿਲਾਂ ਬਣ ਗਈ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਨਗਰ ਵਸਾਉਣ ਦਾ ਕੰਮ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਦੇ ਸਮੇਂ ਸ਼ੁਰੂ ਹੋਇਆ। 1552 ਵਿੱਚ ਗੁਰਗੱਦੀ ਸੰਭਾਲਣ ਮਗਰੋਂ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੇ ਬਾਉਲੀ ਬਣਵਾ ਕੇ ਗੋਇੰਦਵਾਲ ਨੂੰ ਤੀਰਥ ਅਸਥਾਨ ਵਜੋਂ ਵਿਕਸਿਤ ਕੀਤਾ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 505,
+    "ql": 78,
+    "difficulty": "Hard",
+    "sources": [
+      "mg",
+      "ag",
+      "a"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange these events from earliest to latest.\n1. Guru Amar Das succeeds Guru Angad\n2. Akbar becomes emperor\n3. Sher Shah takes Delhi\n4. Humayun regains Delhi",
+      "options": [
+        "3 → 1 → 4 → 2",
+        "4 → 1 → 3 → 2",
+        "3 → 4 → 1 → 2",
+        "2 → 1 → 4 → 3"
+      ],
+      "explanation": "Sur rule began in 1540. The succession in 1552 fell within the Sur period. Humayun returned in 1555 and Akbar succeeded him in 1556."
+    },
+    "hi": {
+      "stem": "इन घटनाओं को पहले से बाद के क्रम में रखिए।\n1. गुरु अंगद देव के बाद गुरु अमर दास को गुरुगद्दी मिलना\n2. अकबर का सम्राट बनना\n3. शेरशाह का दिल्ली पर अधिकार\n4. हुमायूँ का दिल्ली पर फिर अधिकार",
+      "options": [
+        "3 → 1 → 4 → 2",
+        "4 → 1 → 3 → 2",
+        "3 → 4 → 1 → 2",
+        "2 → 1 → 4 → 3"
+      ],
+      "explanation": "सूर शासन 1540 में शुरू हुआ। 1552 में गुरुगद्दी का हस्तांतरण इसी दौर में हुआ। हुमायूँ 1555 में लौटा और 1556 में अकबर गद्दी पर बैठा।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਤੋਂ ਬਾਅਦ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੂੰ ਗੁਰਗੱਦੀ ਮਿਲਣੀ\n2. ਅਕਬਰ ਦਾ ਬਾਦਸ਼ਾਹ ਬਣਨਾ\n3. ਸ਼ੇਰ ਸ਼ਾਹ ਦਾ ਦਿੱਲੀ ’ਤੇ ਕਬਜ਼ਾ\n4. ਹੁਮਾਯੂੰ ਦਾ ਮੁੜ ਦਿੱਲੀ ’ਤੇ ਕਬਜ਼ਾ",
+      "options": [
+        "3 → 1 → 4 → 2",
+        "4 → 1 → 3 → 2",
+        "3 → 4 → 1 → 2",
+        "2 → 1 → 4 → 3"
+      ],
+      "explanation": "ਸੂਰ ਰਾਜ 1540 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ। 1552 ਵਿੱਚ ਗੁਰਗੱਦੀ ਦੀ ਤਬਦੀਲੀ ਇਸੇ ਦੌਰ ਵਿੱਚ ਹੋਈ। ਹੁਮਾਯੂੰ 1555 ਵਿੱਚ ਪਰਤਿਆ ਤੇ 1556 ਵਿੱਚ ਅਕਬਰ ਗੱਦੀ ’ਤੇ ਬੈਠਾ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 506,
+    "ql": 78,
+    "difficulty": "Hard",
+    "sources": [
+      "ag",
+      "a"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each practice under the second and third Gurus with its immediate purpose.\nA. Mall Akhara\nB. Manji system\nC. Pangat before an audience\nD. Copying the earlier Gurus’ hymns\n1. Equality at the shared meal\n2. Physical training\n3. Preservation and circulation of Bani\n4. Regional organisation of preaching",
+      "options": [
+        "A–1, B–4, C–2, D–3",
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–4, C–1, D–2"
+      ],
+      "explanation": "Guru Angad encouraged wrestling. Guru Amar Das organised preaching through manjis, required visitors to eat together and made copies of the earlier Gurus’ hymns."
+    },
+    "hi": {
+      "stem": "दूसरे और तीसरे गुरु के समय की प्रत्येक व्यवस्था को उसके सीधे उद्देश्य से मिलाइए।\nA. मल्ल अखाड़ा\nB. मंजी प्रथा\nC. दर्शन से पहले पंगत\nD. पहले गुरुओं की बाणी की प्रतियाँ बनाना\n1. भोजन में समानता\n2. शारीरिक प्रशिक्षण\n3. बाणी का संरक्षण और प्रसार\n4. क्षेत्रवार प्रचार की व्यवस्था",
+      "options": [
+        "A–1, B–4, C–2, D–3",
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–4, C–1, D–2"
+      ],
+      "explanation": "गुरु अंगद देव ने कुश्ती को बढ़ावा दिया। गुरु अमर दास ने मंजियों के ज़रिए प्रचार का प्रबंध किया, दर्शन से पहले सबको पंगत में बिठाया और पहले गुरुओं की बाणी की प्रतियाँ बनाईं।"
+    },
+    "pa": {
+      "stem": "ਦੂਜੇ ਤੇ ਤੀਜੇ ਗੁਰੂ ਦੇ ਸਮੇਂ ਦੇ ਹਰੇਕ ਪ੍ਰਬੰਧ ਨੂੰ ਉਸ ਦੇ ਮੁੱਖ ਉਦੇਸ਼ ਨਾਲ ਮਿਲਾਓ।\nA. ਮੱਲ ਅਖਾੜਾ\nB. ਮੰਜੀ ਪ੍ਰਥਾ\nC. ਦਰਸ਼ਨਾਂ ਤੋਂ ਪਹਿਲਾਂ ਪੰਗਤ\nD. ਪਹਿਲੇ ਗੁਰੂਆਂ ਦੀ ਬਾਣੀ ਦੇ ਉਤਾਰੇ ਕਰਨਾ\n1. ਰਲ ਕੇ ਛਕਣ ਵੇਲੇ ਬਰਾਬਰੀ\n2. ਸਰੀਰਕ ਸਿਖਲਾਈ\n3. ਬਾਣੀ ਦੀ ਸੰਭਾਲ ਤੇ ਪ੍ਰਸਾਰ\n4. ਇਲਾਕੇ ਅਨੁਸਾਰ ਪ੍ਰਚਾਰ ਦਾ ਪ੍ਰਬੰਧ",
+      "options": [
+        "A–1, B–4, C–2, D–3",
+        "A–2, B–3, C–1, D–4",
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–4, C–1, D–2"
+      ],
+      "explanation": "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ਕੁਸ਼ਤੀ ਨੂੰ ਉਤਸ਼ਾਹ ਦਿੱਤਾ। ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੇ ਮੰਜੀਆਂ ਰਾਹੀਂ ਪ੍ਰਚਾਰ ਦਾ ਪ੍ਰਬੰਧ ਕੀਤਾ, ਦਰਸ਼ਨਾਂ ਤੋਂ ਪਹਿਲਾਂ ਸਭ ਨੂੰ ਪੰਗਤ ਵਿੱਚ ਬਿਠਾਇਆ ਤੇ ਪਹਿਲੇ ਗੁਰੂਆਂ ਦੀ ਬਾਣੀ ਦੇ ਉਤਾਰੇ ਕੀਤੇ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 507,
+    "ql": 79,
+    "difficulty": "Hard",
+    "sources": [
+      "ar"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each place with the work undertaken there by Guru Arjan.\nA. Dabbi Bazaar, Lahore\nB. Tarn Taran\nC. Chheharta\nD. Kartarpur near Jalandhar\n1. Founding a town in the Doaba\n2. Shelter for people with leprosy\n3. Construction of a stepwell\n4. Well for irrigation",
+      "options": [
+        "A–3, B–2, C–4, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–2, C–1, D–4"
+      ],
+      "explanation": "The Lahore baoli had steps down to the water. The Chheharta well supplied fields. The shelter was at Tarn Taran, while the new Doaba settlement was Kartarpur."
+    },
+    "hi": {
+      "stem": "हर स्थान को वहाँ गुरु अर्जन देव द्वारा करवाए गए कार्य से मिलाइए।\nA. डब्बी बाज़ार, लाहौर\nB. तरन तारन\nC. छेहरटा\nD. जालंधर के पास करतारपुर\n1. दोआबा में नगर बसाना\n2. कुष्ठ रोगियों के लिए आश्रय\n3. बावली का निर्माण\n4. सिंचाई के लिए कुआँ",
+      "options": [
+        "A–3, B–2, C–4, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–2, C–1, D–4"
+      ],
+      "explanation": "लाहौर की बावली में पानी तक जाने के लिए सीढ़ियाँ थीं। छेहरटा के कुएँ से खेतों की सिंचाई होती थी। रोगियों का आश्रय तरन तारन में था और दोआबा में बसाया गया नगर करतारपुर था।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਥਾਂ ਨੂੰ ਉੱਥੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਵੱਲੋਂ ਕਰਵਾਏ ਕੰਮ ਨਾਲ ਮਿਲਾਓ।\nA. ਡੱਬੀ ਬਾਜ਼ਾਰ, ਲਾਹੌਰ\nB. ਤਰਨ ਤਾਰਨ\nC. ਛੇਹਰਟਾ\nD. ਜਲੰਧਰ ਨੇੜੇ ਕਰਤਾਰਪੁਰ\n1. ਦੁਆਬੇ ਵਿੱਚ ਨਗਰ ਵਸਾਉਣਾ\n2. ਕੋੜ੍ਹ ਦੇ ਮਰੀਜ਼ਾਂ ਲਈ ਆਸਰਾ\n3. ਬਾਉਲੀ ਦੀ ਉਸਾਰੀ\n4. ਸਿੰਜਾਈ ਲਈ ਖੂਹ",
+      "options": [
+        "A–3, B–2, C–4, D–1",
+        "A–1, B–2, C–4, D–3",
+        "A–3, B–4, C–2, D–1",
+        "A–3, B–2, C–1, D–4"
+      ],
+      "explanation": "ਲਾਹੌਰ ਦੀ ਬਾਉਲੀ ਵਿੱਚ ਪਾਣੀ ਤੱਕ ਜਾਣ ਲਈ ਪੌੜੀਆਂ ਸਨ। ਛੇਹਰਟੇ ਦੇ ਖੂਹ ਨਾਲ ਖੇਤ ਸਿੰਜੇ ਜਾਂਦੇ ਸਨ। ਮਰੀਜ਼ਾਂ ਲਈ ਆਸਰਾ ਤਰਨ ਤਾਰਨ ਵਿਖੇ ਸੀ ਤੇ ਦੁਆਬੇ ਵਿੱਚ ਵਸਾਇਆ ਨਗਰ ਕਰਤਾਰਪੁਰ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 508,
+    "ql": 79,
+    "difficulty": "Hard",
+    "sources": [
+      "mg",
+      "r",
+      "ar"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange these events from earliest to latest.\n1. Jahangir’s accession\n2. Guru Arjan succeeds Guru Ram Das\n3. Martyrdom of Guru Arjan\n4. First installation of the Adi Granth at Harmandir Sahib",
+      "options": [
+        "2 → 3 → 1 → 4",
+        "4 → 2 → 1 → 3",
+        "3 → 1 → 4 → 2",
+        "2 → 4 → 1 → 3"
+      ],
+      "explanation": "Guru Arjan received the Guruship in 1581. The first installation in 1604 fell in Akbar’s reign. Jahangir succeeded Akbar in 1605 and Guru Arjan was martyred in 1606."
+    },
+    "hi": {
+      "stem": "इन घटनाओं को पहले से बाद के क्रम में रखिए।\n1. जहाँगीर का राज्यारोहण\n2. गुरु राम दास के बाद गुरु अर्जन देव को गुरुगद्दी मिलना\n3. गुरु अर्जन देव की शहादत\n4. हरिमंदिर साहिब में आदि ग्रंथ का पहला प्रकाश",
+      "options": [
+        "2 → 3 → 1 → 4",
+        "4 → 2 → 1 → 3",
+        "3 → 1 → 4 → 2",
+        "2 → 4 → 1 → 3"
+      ],
+      "explanation": "गुरु अर्जन देव को 1581 में गुरुगद्दी मिली। 1604 में पहला प्रकाश अकबर के शासन में हुआ। 1605 में जहाँगीर गद्दी पर बैठा और 1606 में गुरु अर्जन देव की शहादत हुई।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਜਹਾਂਗੀਰ ਦਾ ਗੱਦੀ ’ਤੇ ਬੈਠਣਾ\n2. ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਤੋਂ ਬਾਅਦ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੂੰ ਗੁਰਗੱਦੀ ਮਿਲਣੀ\n3. ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਸ਼ਹੀਦੀ\n4. ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਵਿੱਚ ਆਦਿ ਗ੍ਰੰਥ ਦਾ ਪਹਿਲਾ ਪ੍ਰਕਾਸ਼",
+      "options": [
+        "2 → 3 → 1 → 4",
+        "4 → 2 → 1 → 3",
+        "3 → 1 → 4 → 2",
+        "2 → 4 → 1 → 3"
+      ],
+      "explanation": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੂੰ 1581 ਵਿੱਚ ਗੁਰਗੱਦੀ ਮਿਲੀ। 1604 ਵਿੱਚ ਪਹਿਲਾ ਪ੍ਰਕਾਸ਼ ਅਕਬਰ ਦੇ ਰਾਜ ਵਿੱਚ ਹੋਇਆ। 1605 ਵਿੱਚ ਜਹਾਂਗੀਰ ਗੱਦੀ ’ਤੇ ਬੈਠਾ ਤੇ 1606 ਵਿੱਚ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੀ ਸ਼ਹੀਦੀ ਹੋਈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 509,
+    "ql": 79,
+    "difficulty": "Hard",
+    "sources": [
+      "r"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In what order did these places first figure in Guru Ram Das’s life according to the SGPC biography?\n1. Ramdaspur\n2. Basarke\n3. Lahore\n4. Goindwal",
+      "options": [
+        "3 → 1 → 4 → 2",
+        "3 → 2 → 1 → 4",
+        "3 → 2 → 4 → 1",
+        "1 → 2 → 4 → 3"
+      ],
+      "explanation": "Born in Lahore, Bhai Jetha went to Basarke with his maternal grandmother and later settled at Goindwal. He founded Ramdaspur after becoming the fourth Guru."
+    },
+    "hi": {
+      "stem": "एसजीपीसी की जीवनी के अनुसार गुरु राम दास के जीवन में इन स्थानों का क्रम क्या था?\n1. रामदासपुर\n2. बासरके\n3. लाहौर\n4. गोइंदवाल",
+      "options": [
+        "3 → 1 → 4 → 2",
+        "3 → 2 → 1 → 4",
+        "3 → 2 → 4 → 1",
+        "1 → 2 → 4 → 3"
+      ],
+      "explanation": "लाहौर में जन्मे भाई जेठा अपनी नानी के साथ बासरके गए और बाद में गोइंदवाल में बसे। चौथे गुरु बनने के बाद उन्होंने रामदासपुर बसाया।"
+    },
+    "pa": {
+      "stem": "ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀ ਜੀਵਨੀ ਅਨੁਸਾਰ ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਦੇ ਜੀਵਨ ਵਿੱਚ ਇਹ ਥਾਵਾਂ ਪਹਿਲੀ ਵਾਰ ਕਿਸ ਕ੍ਰਮ ਵਿੱਚ ਆਈਆਂ?\n1. ਰਾਮਦਾਸਪੁਰ\n2. ਬਾਸਰਕੇ\n3. ਲਾਹੌਰ\n4. ਗੋਇੰਦਵਾਲ",
+      "options": [
+        "3 → 1 → 4 → 2",
+        "3 → 2 → 1 → 4",
+        "3 → 2 → 4 → 1",
+        "1 → 2 → 4 → 3"
+      ],
+      "explanation": "ਲਾਹੌਰ ਵਿੱਚ ਜਨਮੇ ਭਾਈ ਜੇਠਾ ਜੀ ਆਪਣੀ ਨਾਨੀ ਨਾਲ ਬਾਸਰਕੇ ਗਏ ਤੇ ਫਿਰ ਗੋਇੰਦਵਾਲ ਵੱਸ ਗਏ। ਚੌਥੇ ਗੁਰੂ ਬਣਨ ਮਗਰੋਂ ਉਨ੍ਹਾਂ ਨੇ ਰਾਮਦਾਸਪੁਰ ਵਸਾਇਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 510,
+    "ql": 80,
+    "difficulty": "Hard",
+    "sources": [
+      "h"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "According to The Encyclopaedia of Sikhism, who performed each role in Guru Hargobind’s life?\nA. Bhai Gurdas\nB. Baba Buddha\nC. Raja Kalyan Chand\nD. Baba Sri Chand\n1. Granted land for Kiratpur\n2. Broke ground for Kiratpur\n3. Taught archery and swordsmanship\n4. Taught religious texts",
+      "options": [
+        "A–2, B–3, C–1, D–4",
+        "A–1, B–3, C–4, D–2",
+        "A–4, B–2, C–1, D–3",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "Bhai Gurdas taught scripture and Baba Buddha taught martial skills. The ruler of Kahlur gave the site where Baba Sri Chand laid the foundation in 1626."
+    },
+    "hi": {
+      "stem": "सिख धर्म विश्वकोश के अनुसार गुरु हरगोबिंद के जीवन में किसने कौन-सी भूमिका निभाई?\nA. भाई गुरदास\nB. बाबा बुड्ढा\nC. राजा कल्याण चंद\nD. बाबा श्रीचंद\n1. कीरतपुर के लिए भूमि दी\n2. कीरतपुर की नींव रखी\n3. तीरंदाज़ी और तलवारबाज़ी सिखाई\n4. धार्मिक ग्रंथ पढ़ाए",
+      "options": [
+        "A–2, B–3, C–1, D–4",
+        "A–1, B–3, C–4, D–2",
+        "A–4, B–2, C–1, D–3",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "भाई गुरदास ने धार्मिक ग्रंथ पढ़ाए और बाबा बुड्ढा ने शस्त्र विद्या सिखाई। कहलूर के राजा कल्याण चंद ने भूमि दी जहाँ बाबा श्रीचंद ने 1626 में नींव रखी।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਧਰਮ ਵਿਸ਼ਵਕੋਸ਼ ਅਨੁਸਾਰ ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਦੇ ਜੀਵਨ ਵਿੱਚ ਕਿਸ ਨੇ ਕਿਹੜੀ ਭੂਮਿਕਾ ਨਿਭਾਈ?\nA. ਭਾਈ ਗੁਰਦਾਸ ਜੀ\nB. ਬਾਬਾ ਬੁੱਢਾ ਜੀ\nC. ਰਾਜਾ ਕਲਿਆਣ ਚੰਦ\nD. ਬਾਬਾ ਸ੍ਰੀ ਚੰਦ ਜੀ\n1. ਕੀਰਤਪੁਰ ਲਈ ਜ਼ਮੀਨ ਦਿੱਤੀ\n2. ਕੀਰਤਪੁਰ ਦੀ ਨੀਂਹ ਰੱਖੀ\n3. ਤੀਰਅੰਦਾਜ਼ੀ ਤੇ ਤਲਵਾਰਬਾਜ਼ੀ ਸਿਖਾਈ\n4. ਧਾਰਮਿਕ ਗ੍ਰੰਥਾਂ ਦੀ ਸਿੱਖਿਆ ਦਿੱਤੀ",
+      "options": [
+        "A–2, B–3, C–1, D–4",
+        "A–1, B–3, C–4, D–2",
+        "A–4, B–2, C–1, D–3",
+        "A–4, B–3, C–1, D–2"
+      ],
+      "explanation": "ਭਾਈ ਗੁਰਦਾਸ ਜੀ ਨੇ ਧਾਰਮਿਕ ਗ੍ਰੰਥ ਪੜ੍ਹਾਏ ਤੇ ਬਾਬਾ ਬੁੱਢਾ ਜੀ ਨੇ ਸ਼ਸਤਰ ਵਿੱਦਿਆ ਸਿਖਾਈ। ਕਹਿਲੂਰ ਦੇ ਰਾਜਾ ਕਲਿਆਣ ਚੰਦ ਨੇ ਜ਼ਮੀਨ ਦਿੱਤੀ ਜਿੱਥੇ ਬਾਬਾ ਸ੍ਰੀ ਚੰਦ ਜੀ ਨੇ 1626 ਵਿੱਚ ਨੀਂਹ ਰੱਖੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 511,
+    "ql": 80,
+    "difficulty": "Hard",
+    "sources": [
+      "h",
+      "mg"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which of these events in Guru Hargobind’s life took place during Jahangir’s reign?\n1. Battle against Mukhlis Khan at Amritsar\n2. Detention at Gwalior\n3. Battle against Painda Khan at Kartarpur",
+      "options": [
+        "2 only",
+        "1 only",
+        "3 only",
+        "2 and 3 only"
+      ],
+      "explanation": "Jahangir ordered the detention at Gwalior. His reign ended in 1627. The battles at Amritsar and Kartarpur followed under Shah Jahan in 1634 and 1635 respectively."
+    },
+    "hi": {
+      "stem": "गुरु हरगोबिंद के जीवन की कौन-सी घटनाएँ जहाँगीर के शासन में हुईं?\n1. अमृतसर में मुखलिस खाँ से युद्ध\n2. ग्वालियर में नज़रबंदी\n3. करतारपुर में पैंदा खाँ से युद्ध",
+      "options": [
+        "केवल 2",
+        "केवल 1",
+        "केवल 3",
+        "केवल 2 और 3"
+      ],
+      "explanation": "जहाँगीर ने ग्वालियर में नज़रबंद करने का आदेश दिया था। उसका शासन 1627 में समाप्त हुआ। अमृतसर और करतारपुर की लड़ाइयाँ शाहजहाँ के समय क्रमशः 1634 और 1635 में हुईं।"
+    },
+    "pa": {
+      "stem": "ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਦੇ ਜੀਵਨ ਦੀ ਕਿਹੜੀਆਂ ਘਟਨਾਵਾਂ ਜਹਾਂਗੀਰ ਦੇ ਰਾਜ ਦੌਰਾਨ ਵਾਪਰੀਆਂ?\n1. ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਮੁਖਲਿਸ ਖ਼ਾਨ ਨਾਲ ਲੜਾਈ\n2. ਗਵਾਲੀਅਰ ਵਿੱਚ ਨਜ਼ਰਬੰਦੀ\n3. ਕਰਤਾਰਪੁਰ ਵਿੱਚ ਪੈਂਦੇ ਖ਼ਾਨ ਨਾਲ ਲੜਾਈ",
+      "options": [
+        "ਕੇਵਲ 2",
+        "ਕੇਵਲ 1",
+        "ਕੇਵਲ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਗਵਾਲੀਅਰ ਵਿੱਚ ਨਜ਼ਰਬੰਦ ਕਰਨ ਦਾ ਹੁਕਮ ਜਹਾਂਗੀਰ ਨੇ ਦਿੱਤਾ ਸੀ। ਉਸ ਦਾ ਰਾਜ 1627 ਵਿੱਚ ਮੁੱਕ ਗਿਆ। ਅੰਮ੍ਰਿਤਸਰ ਤੇ ਕਰਤਾਰਪੁਰ ਦੀਆਂ ਲੜਾਈਆਂ ਸ਼ਾਹਜਹਾਂ ਦੇ ਸਮੇਂ ਕ੍ਰਮਵਾਰ 1634 ਤੇ 1635 ਵਿੱਚ ਹੋਈਆਂ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 512,
+    "ql": 80,
+    "difficulty": "Hard",
+    "sources": [
+      "h"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "According to The Encyclopaedia of Sikhism, which statements describe Guru Hargobind’s movements after the Battle of Amritsar in 1634?\n1. He went to Darauli near Moga.\n2. He took the Granth from Darauli to the battlefield at Lahira.\n3. He fought near Mehraj in Malwa.",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "At Darauli the Guru sent the Granth with his family to Kartarpur. He himself proceeded through Malwa and fought at Lahira near Mehraj."
+    },
+    "hi": {
+      "stem": "सिख धर्म विश्वकोश के अनुसार 1634 के अमृतसर युद्ध के बाद गुरु हरगोबिंद की यात्रा के बारे में कौन-से कथन सही हैं?\n1. वे मोगा के पास डरोली गए।\n2. वे डरोली से ग्रंथ को लहिरा के युद्धक्षेत्र में ले गए।\n3. उन्होंने मालवा में महिराज के पास युद्ध किया।",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "डरोली से गुरु ने ग्रंथ को परिवार के साथ करतारपुर भेज दिया। वे स्वयं मालवा में आगे बढ़े और महिराज के पास लहिरा में लड़े।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਧਰਮ ਵਿਸ਼ਵਕੋਸ਼ ਅਨੁਸਾਰ 1634 ਦੀ ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਲੜਾਈ ਪਿੱਛੋਂ ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ ਸਾਹਿਬ ਜੀ ਦੀ ਯਾਤਰਾ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਉਹ ਮੋਗੇ ਨੇੜੇ ਡਰੋਲੀ ਗਏ।\n2. ਉਹ ਡਰੋਲੀ ਤੋਂ ਗ੍ਰੰਥ ਲਹਿਰਾ ਦੇ ਜੰਗ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਲੈ ਗਏ।\n3. ਉਨ੍ਹਾਂ ਨੇ ਮਾਲਵੇ ਵਿੱਚ ਮਹਿਰਾਜ ਨੇੜੇ ਲੜਾਈ ਲੜੀ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਡਰੋਲੀ ਤੋਂ ਗੁਰੂ ਜੀ ਨੇ ਗ੍ਰੰਥ ਪਰਿਵਾਰ ਨਾਲ ਕਰਤਾਰਪੁਰ ਭੇਜ ਦਿੱਤਾ। ਉਹ ਆਪ ਮਾਲਵੇ ਵਿੱਚ ਅੱਗੇ ਵਧੇ ਤੇ ਮਹਿਰਾਜ ਨੇੜੇ ਲਹਿਰਾ ਵਿਖੇ ਲੜਾਈ ਲੜੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 513,
+    "ql": 81,
+    "difficulty": "Hard",
+    "sources": [
+      "hr",
+      "hk",
+      "tt"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the figures in the accounts of the seventh, eighth and ninth Gurus with their roles.\nA. Dara Shikoh\nB. Ram Rai\nC. Raja Jai Singh\nD. Raja Ram Singh of Amber\n1. Challenged the succession of Guru Har Krishan\n2. Led an expedition against the Ahoms\n3. Received medicine from Guru Har Rai\n4. Urged the eighth Guru to visit Delhi",
+      "options": [
+        "A–3, B–1, C–2, D–4",
+        "A–3, B–1, C–4, D–2",
+        "A–3, B–4, C–1, D–2",
+        "A–2, B–1, C–4, D–3"
+      ],
+      "explanation": "Dara received medicine from the seventh Guru. Ram Rai’s complaint led to the summons conveyed through Jai Singh. Ram Singh figures in accounts of the ninth Guru’s journey to Assam."
+    },
+    "hi": {
+      "stem": "सातवें, आठवें और नौवें गुरु के वृत्तांतों में आए व्यक्तियों को उनकी भूमिकाओं से मिलाइए।\nA. दारा शिकोह\nB. राम राय\nC. राजा जय सिंह\nD. आमेर के राजा राम सिंह\n1. गुरु हरिकृष्ण के उत्तराधिकार पर आपत्ति की\n2. अहोमों के विरुद्ध अभियान चलाया\n3. गुरु हरि राय से दवा मिली\n4. आठवें गुरु से दिल्ली आने का आग्रह किया",
+      "options": [
+        "A–3, B–1, C–2, D–4",
+        "A–3, B–1, C–4, D–2",
+        "A–3, B–4, C–1, D–2",
+        "A–2, B–1, C–4, D–3"
+      ],
+      "explanation": "सातवें गुरु ने दारा को दवा भेजी। राम राय की शिकायत पर जय सिंह के ज़रिए आठवें गुरु को दिल्ली बुलाया गया। राम सिंह का उल्लेख नौवें गुरु की असम यात्रा के वृत्तांत में है।"
+    },
+    "pa": {
+      "stem": "ਸੱਤਵੇਂ, ਅੱਠਵੇਂ ਤੇ ਨੌਵੇਂ ਗੁਰੂ ਦੇ ਬਿਰਤਾਂਤਾਂ ਵਿੱਚ ਆਏ ਵਿਅਕਤੀਆਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੀਆਂ ਭੂਮਿਕਾਵਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਦਾਰਾ ਸ਼ਿਕੋਹ\nB. ਰਾਮ ਰਾਇ\nC. ਰਾਜਾ ਜੈ ਸਿੰਘ\nD. ਆਮੇਰ ਦੇ ਰਾਜਾ ਰਾਮ ਸਿੰਘ\n1. ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਨੂੰ ਗੁਰਗੱਦੀ ਮਿਲਣ ’ਤੇ ਇਤਰਾਜ਼ ਕੀਤਾ\n2. ਅਹੋਮਾਂ ਵਿਰੁੱਧ ਮੁਹਿੰਮ ਦੀ ਅਗਵਾਈ ਕੀਤੀ\n3. ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਤੋਂ ਦਵਾਈ ਮਿਲੀ\n4. ਅੱਠਵੇਂ ਗੁਰੂ ਨੂੰ ਦਿੱਲੀ ਆਉਣ ਦੀ ਬੇਨਤੀ ਕੀਤੀ",
+      "options": [
+        "A–3, B–1, C–2, D–4",
+        "A–3, B–1, C–4, D–2",
+        "A–3, B–4, C–1, D–2",
+        "A–2, B–1, C–4, D–3"
+      ],
+      "explanation": "ਸੱਤਵੇਂ ਗੁਰੂ ਨੇ ਦਾਰਾ ਨੂੰ ਦਵਾਈ ਭੇਜੀ। ਰਾਮ ਰਾਇ ਦੀ ਸ਼ਿਕਾਇਤ ’ਤੇ ਜੈ ਸਿੰਘ ਰਾਹੀਂ ਅੱਠਵੇਂ ਗੁਰੂ ਨੂੰ ਦਿੱਲੀ ਸੱਦਿਆ ਗਿਆ। ਰਾਮ ਸਿੰਘ ਦਾ ਜ਼ਿਕਰ ਨੌਵੇਂ ਗੁਰੂ ਦੀ ਅਸਾਮ ਯਾਤਰਾ ਦੇ ਬਿਰਤਾਂਤ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 514,
+    "ql": 81,
+    "difficulty": "Hard",
+    "sources": [
+      "tt"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements about Dhubri in Sikh tradition are correct?\n1. It stands on the left bank of the Brahmaputra.\n2. It commemorates visits by both the first and ninth Gurus.\n3. Accounts of the ninth Guru’s visit mention a Mughal campaign in Assam.",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3",
+        "2 and 3 only"
+      ],
+      "explanation": "Dhubri lies on the right bank of the Brahmaputra. Traditions recall Guru Nanak’s visit and place Guru Tegh Bahadur there during the expedition against the Ahoms."
+    },
+    "hi": {
+      "stem": "सिख परंपरा में धुबरी के बारे में कौन-से कथन सही हैं?\n1. यह ब्रह्मपुत्र के बाएँ किनारे पर है।\n2. यहाँ पहले और नौवें गुरु की यात्राओं की याद सँजोई गई है।\n3. नौवें गुरु की यात्रा के वृत्तांत में असम में मुग़ल अभियान का उल्लेख है।",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 1 और 3",
+        "1, 2 और 3",
+        "केवल 2 और 3"
+      ],
+      "explanation": "धुबरी ब्रह्मपुत्र के दाएँ किनारे पर है। परंपरा में गुरु नानक देव की यात्रा और अहोमों के विरुद्ध अभियान के समय गुरु तेग बहादुर के वहाँ आने का वर्णन है।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਪਰੰਪਰਾ ਵਿੱਚ ਧੁਬਰੀ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਇਹ ਬ੍ਰਹਮਪੁੱਤਰ ਦੇ ਖੱਬੇ ਕੰਢੇ ’ਤੇ ਹੈ।\n2. ਇੱਥੇ ਪਹਿਲੇ ਤੇ ਨੌਵੇਂ ਗੁਰੂ ਦੀਆਂ ਯਾਤਰਾਵਾਂ ਦੀ ਯਾਦ ਸਾਂਭੀ ਹੋਈ ਹੈ।\n3. ਨੌਵੇਂ ਗੁਰੂ ਦੀ ਯਾਤਰਾ ਦੇ ਬਿਰਤਾਂਤ ਵਿੱਚ ਅਸਾਮ ਦੀ ਮੁਗ਼ਲ ਮੁਹਿੰਮ ਦਾ ਜ਼ਿਕਰ ਹੈ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਧੁਬਰੀ ਬ੍ਰਹਮਪੁੱਤਰ ਦੇ ਸੱਜੇ ਕੰਢੇ ’ਤੇ ਹੈ। ਪਰੰਪਰਾ ਵਿੱਚ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਯਾਤਰਾ ਤੇ ਅਹੋਮਾਂ ਵਿਰੁੱਧ ਮੁਹਿੰਮ ਵੇਲੇ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਦੇ ਇੱਥੇ ਆਉਣ ਦਾ ਜ਼ਿਕਰ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 515,
+    "ql": 81,
+    "difficulty": "Hard",
+    "sources": [
+      "hr",
+      "hk"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "According to the SGPC biographies, which statements about the Mughal court and the seventh and eighth Gurus are correct?\n1. Guru Har Rai declined a jagir offered after Dara Shikoh’s recovery.\n2. Raja Jai Singh sent a messenger to Kiratpur on imperial orders.\n3. Guru Har Krishan asked the larger group accompanying him to turn back at Panjokhra.",
+      "options": [
+        "1 and 2 only",
+        "1, 2 and 3",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "explanation": "The jagir was offered under Shah Jahan. Later, Aurangzeb summoned the eighth Guru from Kiratpur. From Panjokhra near Ambala he continued to Delhi with a few relatives."
+    },
+    "hi": {
+      "stem": "एसजीपीसी की जीवनियों के अनुसार मुग़ल दरबार और सातवें व आठवें गुरु के बारे में कौन-से कथन सही हैं?\n1. दारा शिकोह के स्वस्थ होने पर गुरु हरि राय ने जागीर का प्रस्ताव ठुकरा दिया।\n2. शाही आदेश पर राजा जय सिंह ने कीरतपुर में दूत भेजा।\n3. गुरु हरिकृष्ण ने साथ चल रही संगत को पंजोखरा से लौटने को कहा।",
+      "options": [
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "केवल 1 और 3",
+        "केवल 2 और 3"
+      ],
+      "explanation": "जागीर का प्रस्ताव शाहजहाँ के समय मिला। बाद में औरंगज़ेब ने आठवें गुरु को कीरतपुर से बुलाया। अंबाला के पास पंजोखरा से वे परिवार के कुछ सदस्यों के साथ दिल्ली गए।"
+    },
+    "pa": {
+      "stem": "ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀਆਂ ਜੀਵਨੀਆਂ ਅਨੁਸਾਰ ਮੁਗ਼ਲ ਦਰਬਾਰ ਅਤੇ ਸੱਤਵੇਂ ਤੇ ਅੱਠਵੇਂ ਗੁਰੂ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਦਾਰਾ ਸ਼ਿਕੋਹ ਦੇ ਠੀਕ ਹੋਣ ’ਤੇ ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਨੇ ਜਾਗੀਰ ਲੈਣ ਤੋਂ ਇਨਕਾਰ ਕੀਤਾ।\n2. ਸ਼ਾਹੀ ਹੁਕਮ ’ਤੇ ਰਾਜਾ ਜੈ ਸਿੰਘ ਨੇ ਕੀਰਤਪੁਰ ਦੂਤ ਭੇਜਿਆ।\n3. ਗੁਰੂ ਹਰਿਕ੍ਰਿਸ਼ਨ ਜੀ ਨੇ ਨਾਲ ਆਈ ਸੰਗਤ ਨੂੰ ਪੰਜੋਖਰੇ ਤੋਂ ਮੁੜਨ ਲਈ ਕਿਹਾ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਜਾਗੀਰ ਦੀ ਪੇਸ਼ਕਸ਼ ਸ਼ਾਹਜਹਾਂ ਵੇਲੇ ਹੋਈ। ਬਾਅਦ ਵਿੱਚ ਔਰੰਗਜ਼ੇਬ ਨੇ ਅੱਠਵੇਂ ਗੁਰੂ ਨੂੰ ਕੀਰਤਪੁਰ ਤੋਂ ਸੱਦਿਆ। ਅੰਬਾਲੇ ਨੇੜੇ ਪੰਜੋਖਰੇ ਤੋਂ ਉਹ ਪਰਿਵਾਰ ਦੇ ਕੁਝ ਜੀਆਂ ਨਾਲ ਦਿੱਲੀ ਗਏ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 516,
+    "ql": 82,
+    "difficulty": "Hard",
+    "sources": [
+      "g"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "According to the SGPC biography, in what order did these developments occur during Guru Gobind Singh’s leadership?\n1. Creation of the Khalsa\n2. Prince Muazzam’s appointment as viceroy in the north-west\n3. Instructions to bypass the masands\n4. Battle of Nadaun",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "4 → 2 → 3 → 1",
+        "4 → 3 → 2 → 1",
+        "2 → 4 → 3 → 1"
+      ],
+      "explanation": "Nadaun was fought in 1691 and Muazzam was appointed in 1694. In 1698 the Guru asked Sikhs to bring offerings personally to Anandpur, before the Khalsa was formed in 1699."
+    },
+    "hi": {
+      "stem": "एसजीपीसी की जीवनी के अनुसार गुरु गोबिंद सिंह के नेतृत्व में ये घटनाएँ किस क्रम में हुईं?\n1. खालसा की स्थापना\n2. उत्तर-पश्चिम में शहज़ादा मुअज़्ज़म की सूबेदार के रूप में नियुक्ति\n3. मसंदों के बिना सीधे गुरु तक पहुँचने का निर्देश\n4. नादौन का युद्ध",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "4 → 2 → 3 → 1",
+        "4 → 3 → 2 → 1",
+        "2 → 4 → 3 → 1"
+      ],
+      "explanation": "नादौन का युद्ध 1691 में हुआ और मुअज़्ज़म की नियुक्ति 1694 में हुई। 1698 में गुरु ने सिखों को भेंट स्वयं आनंदपुर लाने को कहा। अगले वर्ष 1699 में खालसा की स्थापना हुई।"
+    },
+    "pa": {
+      "stem": "ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੀ ਜੀਵਨੀ ਅਨੁਸਾਰ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੀ ਅਗਵਾਈ ਹੇਠ ਇਹ ਘਟਨਾਵਾਂ ਕਿਸ ਕ੍ਰਮ ਵਿੱਚ ਵਾਪਰੀਆਂ?\n1. ਖ਼ਾਲਸੇ ਦੀ ਸਾਜਨਾ\n2. ਉੱਤਰ-ਪੱਛਮ ਵਿੱਚ ਸ਼ਹਿਜ਼ਾਦਾ ਮੁਅੱਜ਼ਮ ਦੀ ਸੂਬੇਦਾਰ ਵਜੋਂ ਨਿਯੁਕਤੀ\n3. ਮਸੰਦਾਂ ਦੀ ਥਾਂ ਸਿੱਧਾ ਗੁਰੂ ਕੋਲ ਆਉਣ ਦਾ ਹੁਕਮ\n4. ਨਦੌਣ ਦੀ ਲੜਾਈ",
+      "options": [
+        "1 → 2 → 3 → 4",
+        "4 → 2 → 3 → 1",
+        "4 → 3 → 2 → 1",
+        "2 → 4 → 3 → 1"
+      ],
+      "explanation": "ਨਦੌਣ ਦੀ ਲੜਾਈ 1691 ਵਿੱਚ ਹੋਈ ਤੇ ਮੁਅੱਜ਼ਮ ਦੀ ਨਿਯੁਕਤੀ 1694 ਵਿੱਚ ਹੋਈ। 1698 ਵਿੱਚ ਗੁਰੂ ਜੀ ਨੇ ਸਿੱਖਾਂ ਨੂੰ ਭੇਟਾ ਆਪ ਆਨੰਦਪੁਰ ਲਿਆਉਣ ਲਈ ਕਿਹਾ। ਅਗਲੇ ਸਾਲ 1699 ਵਿੱਚ ਖ਼ਾਲਸੇ ਦੀ ਸਾਜਨਾ ਹੋਈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 517,
+    "ql": 82,
+    "difficulty": "Hard",
+    "sources": [
+      "g"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which pairs of works and subject matter are correctly matched?\n1. Chandi di Var — A martial narrative drawn from the Markandeya Purana\n2. Bachittar Natak — An account of the Battle of Nadaun\n3. Zafarnama — An appeal to Bahadur Shah after his victory at Jajau",
+      "options": [
+        "1 and 3 only",
+        "2 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "Chandi di Var draws on a Puranic battle, whereas Bachittar Natak recounts the fighting at Nadaun. The Zafarnama was addressed to Aurangzeb over broken pledges at Anandpur, before the succession struggle."
+    },
+    "hi": {
+      "stem": "रचना और विषय के कौन-से जोड़े सही हैं?\n1. चंडी दी वार — मार्कण्डेय पुराण पर आधारित युद्ध कथा\n2. बचित्तर नाटक — नादौन के युद्ध का वर्णन\n3. ज़फ़रनामा — जाजऊ की जीत के बाद बहादुर शाह को संबोधित अपील",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "1, 2 और 3"
+      ],
+      "explanation": "चंडी दी वार का आधार पौराणिक युद्ध है। बचित्तर नाटक में नादौन का युद्ध आता है। ज़फ़रनामा उत्तराधिकार की लड़ाई से पहले आनंदपुर में वादाखिलाफ़ी को लेकर औरंगज़ेब को लिखा गया था।"
+    },
+    "pa": {
+      "stem": "ਰਚਨਾ ਤੇ ਵਿਸ਼ੇ ਦੇ ਕਿਹੜੇ ਜੋੜੇ ਸਹੀ ਹਨ?\n1. ਚੰਡੀ ਦੀ ਵਾਰ — ਮਾਰਕੰਡੇ ਪੁਰਾਣ ’ਤੇ ਆਧਾਰਿਤ ਯੁੱਧ ਕਥਾ\n2. ਬਚਿੱਤਰ ਨਾਟਕ — ਨਦੌਣ ਦੀ ਲੜਾਈ ਦਾ ਵਰਣਨ\n3. ਜ਼ਫ਼ਰਨਾਮਾ — ਜਾਜਊ ਦੀ ਜਿੱਤ ਮਗਰੋਂ ਬਹਾਦਰ ਸ਼ਾਹ ਨੂੰ ਸੰਬੋਧਿਤ ਅਪੀਲ",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਚੰਡੀ ਦੀ ਵਾਰ ਦਾ ਆਧਾਰ ਪੁਰਾਣਾਂ ਦੀ ਯੁੱਧ ਕਥਾ ਹੈ। ਬਚਿੱਤਰ ਨਾਟਕ ਵਿੱਚ ਨਦੌਣ ਦੀ ਲੜਾਈ ਦਾ ਵਰਣਨ ਹੈ। ਜ਼ਫ਼ਰਨਾਮਾ ਗੱਦੀ ਦੀ ਲੜਾਈ ਤੋਂ ਪਹਿਲਾਂ ਆਨੰਦਪੁਰ ਵਿਖੇ ਵਾਅਦਾਖ਼ਿਲਾਫ਼ੀ ਬਾਰੇ ਔਰੰਗਜ਼ੇਬ ਨੂੰ ਲਿਖਿਆ ਗਿਆ ਸੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 518,
+    "ql": 82,
+    "difficulty": "Hard",
+    "sources": [
+      "g"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In the SGPC account of Guru Gobind Singh’s journey with Bahadur Shah, which sequence is chronological?\n1. Arrival on the Godavari at Nanded\n2. Crossing the Ban-Ganga\n3. Meeting at Agra\n4. Crossing the Tapti",
+      "options": [
+        "1 → 4 → 2 → 3",
+        "2 → 4 → 3 → 1",
+        "3 → 4 → 2 → 1",
+        "3 → 2 → 4 → 1"
+      ],
+      "explanation": "The Guru met Bahadur Shah at Agra in July 1707. On the southward march in 1708 the camps crossed the Tapti in June and the Ban-Ganga in August before reaching Nanded."
+    },
+    "hi": {
+      "stem": "एसजीपीसी के वृत्तांत के अनुसार बहादुर शाह के साथ गुरु गोबिंद सिंह की यात्रा की घटनाओं का समयक्रम क्या था?\n1. नांदेड़ में गोदावरी के किनारे पहुँचना\n2. बाणगंगा पार करना\n3. आगरा में भेंट\n4. ताप्ती पार करना",
+      "options": [
+        "1 → 4 → 2 → 3",
+        "2 → 4 → 3 → 1",
+        "3 → 4 → 2 → 1",
+        "3 → 2 → 4 → 1"
+      ],
+      "explanation": "गुरु जुलाई 1707 में आगरा में बहादुर शाह से मिले। 1708 में दक्षिण की यात्रा में काफ़िले ने जून में ताप्ती और अगस्त में बाणगंगा पार की। इसके बाद काफ़िला नांदेड़ पहुँचा।"
+    },
+    "pa": {
+      "stem": "ਸ਼੍ਰੋਮਣੀ ਕਮੇਟੀ ਦੇ ਬਿਰਤਾਂਤ ਅਨੁਸਾਰ ਬਹਾਦਰ ਸ਼ਾਹ ਨਾਲ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੀ ਯਾਤਰਾ ਦੀਆਂ ਘਟਨਾਵਾਂ ਦਾ ਸਮਾਂ ਕ੍ਰਮ ਕੀ ਸੀ?\n1. ਨਾਂਦੇੜ ਵਿਖੇ ਗੋਦਾਵਰੀ ਕੰਢੇ ਪਹੁੰਚਣਾ\n2. ਬਾਣਗੰਗਾ ਪਾਰ ਕਰਨੀ\n3. ਆਗਰੇ ਵਿੱਚ ਮੁਲਾਕਾਤ\n4. ਤਾਪਤੀ ਪਾਰ ਕਰਨੀ",
+      "options": [
+        "1 → 4 → 2 → 3",
+        "2 → 4 → 3 → 1",
+        "3 → 4 → 2 → 1",
+        "3 → 2 → 4 → 1"
+      ],
+      "explanation": "ਗੁਰੂ ਜੀ ਜੁਲਾਈ 1707 ਵਿੱਚ ਆਗਰੇ ਵਿਖੇ ਬਹਾਦਰ ਸ਼ਾਹ ਨੂੰ ਮਿਲੇ। 1708 ਵਿੱਚ ਦੱਖਣ ਵੱਲ ਜਾਂਦਿਆਂ ਨਾਂਦੇੜ ਪਹੁੰਚਣ ਤੋਂ ਪਹਿਲਾਂ ਕਾਫ਼ਲੇ ਨੇ ਜੂਨ ਵਿੱਚ ਤਾਪਤੀ ਤੇ ਅਗਸਤ ਵਿੱਚ ਬਾਣਗੰਗਾ ਪਾਰ ਕੀਤੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 519,
+    "ql": 83,
+    "difficulty": "Hard",
+    "sources": [
+      "mg",
+      "a",
+      "r",
+      "ar",
+      "hr",
+      "hk",
+      "tg",
+      "g"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "For which Gurus did the entire period of Guruship fall within a single Mughal emperor’s reign?\n1. Guru Har Rai\n2. Guru Ram Das\n3. Guru Tegh Bahadur",
+      "options": [
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3",
+        "2 and 3 only"
+      ],
+      "explanation": "Guru Ram Das served from 1574 to 1581 under Akbar and Guru Tegh Bahadur from 1664 to 1675 under Aurangzeb. Guru Har Rai’s tenure (1644–1661) spanned the change from Shah Jahan to Aurangzeb in 1658."
+    },
+    "hi": {
+      "stem": "किन गुरुओं का पूरा गुरुगद्दी काल एक ही मुग़ल सम्राट के शासन में बीता?\n1. गुरु हरि राय\n2. गुरु राम दास\n3. गुरु तेग बहादुर",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 1 और 3",
+        "1, 2 और 3",
+        "केवल 2 और 3"
+      ],
+      "explanation": "गुरु राम दास का कार्यकाल 1574 से 1581 तक अकबर के शासन में और गुरु तेग बहादुर का 1664 से 1675 तक औरंगज़ेब के शासन में रहा। गुरु हरि राय के कार्यकाल (1644–1661) में 1658 में शाहजहाँ की जगह औरंगज़ेब गद्दी पर बैठा।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦਾ ਗੁਰਗੱਦੀ ਦਾ ਸਾਰਾ ਸਮਾਂ ਇੱਕੋ ਮੁਗ਼ਲ ਬਾਦਸ਼ਾਹ ਦੇ ਰਾਜ ਅੰਦਰ ਆਉਂਦਾ ਹੈ?\n1. ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ\n2. ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ\n3. ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਦਾ ਗੁਰਗੱਦੀ ਕਾਲ 1574 ਤੋਂ 1581 ਤੱਕ ਅਕਬਰ ਦੇ ਰਾਜ ਵਿੱਚ ਤੇ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਦਾ 1664 ਤੋਂ 1675 ਤੱਕ ਔਰੰਗਜ਼ੇਬ ਦੇ ਰਾਜ ਵਿੱਚ ਸੀ। ਗੁਰੂ ਹਰਿ ਰਾਇ ਜੀ ਦੇ ਗੁਰਗੱਦੀ ਕਾਲ (1644–1661) ਦੌਰਾਨ 1658 ਵਿੱਚ ਸ਼ਾਹਜਹਾਂ ਦੀ ਥਾਂ ਔਰੰਗਜ਼ੇਬ ਗੱਦੀ ’ਤੇ ਬੈਠਾ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 520,
+    "ql": 83,
+    "difficulty": "Hard",
+    "sources": [
+      "ag",
+      "a",
+      "ar",
+      "h",
+      "g"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each stage in the transmission of Sikh scripture with the Guru responsible.\nA. Passed Guru Nanak’s writings to Guru Amar Das\nB. Made copies of the first two Gurus’ hymns\nC. Compiled the Adi Granth\nD. Conferred Guruship on the Granth\n1. Guru Gobind Singh\n2. Guru Angad\n3. Guru Amar Das\n4. Guru Arjan",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–3, B–2, C–4, D–1",
+        "A–2, B–1, C–4, D–3",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "Guru Angad handed the writings to Guru Amar Das, who had copies made. Guru Arjan compiled the Adi Granth in 1604. Guru Gobind Singh conferred Guruship on the Granth in 1708."
+    },
+    "hi": {
+      "stem": "सिख धर्मग्रंथों को सँभालने और आगे पहुँचाने के प्रत्येक कार्य को संबंधित गुरु से मिलाइए।\nA. गुरु नानक देव की बाणी गुरु अमर दास को सौंपी\nB. पहले दो गुरुओं की बाणी की प्रतियाँ बनाईं\nC. आदि ग्रंथ का संकलन किया\nD. ग्रंथ को गुरुगद्दी दी\n1. गुरु गोबिंद सिंह\n2. गुरु अंगद देव\n3. गुरु अमर दास\n4. गुरु अर्जन देव",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–3, B–2, C–4, D–1",
+        "A–2, B–1, C–4, D–3",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "गुरु अंगद देव ने बाणी गुरु अमर दास को सौंपी, जिन्होंने उसकी प्रतियाँ तैयार कराईं। गुरु अर्जन देव ने 1604 में आदि ग्रंथ का संकलन किया। गुरु गोबिंद सिंह ने 1708 में ग्रंथ को गुरुगद्दी दी।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਬਾਣੀ ਦੀ ਸੰਭਾਲ ਤੇ ਇਸ ਨੂੰ ਅੱਗੇ ਪਹੁੰਚਾਉਣ ਦੇ ਹਰੇਕ ਕਾਰਜ ਨੂੰ ਸੰਬੰਧਿਤ ਗੁਰੂ ਨਾਲ ਮਿਲਾਓ।\nA. ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੀ ਬਾਣੀ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੂੰ ਸੌਂਪੀ\nB. ਪਹਿਲੇ ਦੋ ਗੁਰੂਆਂ ਦੀ ਬਾਣੀ ਦੇ ਉਤਾਰੇ ਕੀਤੇ\nC. ਆਦਿ ਗ੍ਰੰਥ ਦੀ ਸੰਪਾਦਨਾ ਕੀਤੀ\nD. ਗ੍ਰੰਥ ਨੂੰ ਗੁਰਗੱਦੀ ਦਿੱਤੀ\n1. ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ\n2. ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ\n3. ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ\n4. ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ",
+      "options": [
+        "A–2, B–3, C–4, D–1",
+        "A–3, B–2, C–4, D–1",
+        "A–2, B–1, C–4, D–3",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਜੀ ਨੇ ਬਾਣੀ ਗੁਰੂ ਅਮਰ ਦਾਸ ਜੀ ਨੂੰ ਸੌਂਪੀ, ਜਿਨ੍ਹਾਂ ਨੇ ਇਸ ਦੇ ਉਤਾਰੇ ਕਰਵਾਏ। ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਨੇ 1604 ਵਿੱਚ ਆਦਿ ਗ੍ਰੰਥ ਦੀ ਸੰਪਾਦਨਾ ਕੀਤੀ। ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ 1708 ਵਿੱਚ ਗ੍ਰੰਥ ਨੂੰ ਗੁਰਗੱਦੀ ਦਿੱਤੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 521,
+    "ql": 83,
+    "difficulty": "Hard",
+    "sources": [
+      "ar",
+      "g"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements correctly distinguish dasvandh from the masand system?\n1. Dasvandh concerned the share of earnings set aside.\n2. Ending the role of masands meant an end to offerings.\n3. Guru Gobind Singh’s instructions changed how offerings reached the Guru.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "Under Guru Arjan, masands collected contributions from distant congregations. Dasvandh meant a tenth of earnings. Guru Gobind Singh removed the intermediaries and asked Sikhs to bring offerings themselves."
+    },
+    "hi": {
+      "stem": "दसवंध और मसंद प्रथा में अंतर के बारे में कौन-से कथन सही हैं?\n1. दसवंध का संबंध कमाई में से अलग रखे जाने वाले हिस्से से था।\n2. मसंदों की भूमिका समाप्त होने से भेंट देने की प्रथा भी समाप्त हो गई।\n3. गुरु गोबिंद सिंह के निर्देश से भेंट पहुँचाने का तरीका बदल गया।",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "गुरु अर्जन देव के समय मसंद दूर की संगतों से भेंट इकट्ठी करते थे। दसवंध कमाई का दसवाँ हिस्सा था। गुरु गोबिंद सिंह ने बिचौलियों को हटाकर सिखों से भेंट स्वयं लाने को कहा।"
+    },
+    "pa": {
+      "stem": "ਦਸਵੰਧ ਤੇ ਮਸੰਦ ਪ੍ਰਥਾ ਵਿਚਲਾ ਫ਼ਰਕ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਦੱਸਦੇ ਹਨ?\n1. ਦਸਵੰਧ ਦਾ ਸੰਬੰਧ ਕਮਾਈ ਵਿੱਚੋਂ ਵੱਖ ਰੱਖੇ ਜਾਣ ਵਾਲੇ ਹਿੱਸੇ ਨਾਲ ਸੀ।\n2. ਮਸੰਦਾਂ ਦੀ ਭੂਮਿਕਾ ਖ਼ਤਮ ਹੋਣ ਨਾਲ ਭੇਟਾ ਦੇਣ ਦਾ ਰਿਵਾਜ ਵੀ ਮੁੱਕ ਗਿਆ।\n3. ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਹੁਕਮ ਨਾਲ ਭੇਟਾ ਪਹੁੰਚਾਉਣ ਦਾ ਤਰੀਕਾ ਬਦਲ ਗਿਆ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦੇ ਸਮੇਂ ਮਸੰਦ ਦੂਰ ਦੀਆਂ ਸੰਗਤਾਂ ਤੋਂ ਭੇਟਾ ਇਕੱਠੀ ਕਰਦੇ ਸਨ। ਦਸਵੰਧ ਕਮਾਈ ਦਾ ਦਸਵਾਂ ਹਿੱਸਾ ਸੀ। ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਵਿਚੋਲਿਆਂ ਨੂੰ ਹਟਾ ਕੇ ਸਿੱਖਾਂ ਨੂੰ ਭੇਟਾ ਆਪ ਲਿਆਉਣ ਲਈ ਕਿਹਾ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 522,
+    "ql": 83,
+    "difficulty": "Hard",
+    "sources": [
+      "r",
+      "ar",
+      "hk",
+      "tg",
+      "g"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange these events in the lives of the Gurus in chronological order.\n1. Guru Tegh Bahadur receives the Guruship\n2. Bhai Jetha becomes the fourth Guru\n3. Birth of Gobind Rai at Patna\n4. Birth of Guru Arjan at Goindwal",
+      "options": [
+        "4 → 2 → 1 → 3",
+        "4 → 2 → 3 → 1",
+        "4 → 3 → 1 → 2",
+        "2 → 4 → 1 → 3"
+      ],
+      "explanation": "Guru Arjan was born in 1563, before his father became Guru Ram Das in 1574. In the later pair the order is reversed. Guru Tegh Bahadur received the Guruship in 1664 and his son was born in 1666."
+    },
+    "hi": {
+      "stem": "गुरुओं के जीवन की इन घटनाओं को कालक्रम में रखिए।\n1. गुरु तेग बहादुर को गुरुगद्दी मिलना\n2. भाई जेठा का चौथे गुरु बनना\n3. पटना में गोबिंद राय का जन्म\n4. गोइंदवाल में गुरु अर्जन देव का जन्म",
+      "options": [
+        "4 → 2 → 1 → 3",
+        "4 → 2 → 3 → 1",
+        "4 → 3 → 1 → 2",
+        "2 → 4 → 1 → 3"
+      ],
+      "explanation": "गुरु अर्जन देव का जन्म 1563 में हुआ, जबकि उनके पिता 1574 में गुरु राम दास बने। दूसरी जोड़ी में क्रम उलटा है। गुरु तेग बहादुर को 1664 में गुरुगद्दी मिली और उनके पुत्र का जन्म 1666 में हुआ।"
+    },
+    "pa": {
+      "stem": "ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੇ ਜੀਵਨ ਦੀਆਂ ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਅਨੁਸਾਰ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੂੰ ਗੁਰਗੱਦੀ ਮਿਲਣੀ\n2. ਭਾਈ ਜੇਠਾ ਜੀ ਦਾ ਚੌਥੇ ਗੁਰੂ ਬਣਨਾ\n3. ਪਟਨਾ ਵਿਖੇ ਗੋਬਿੰਦ ਰਾਇ ਜੀ ਦਾ ਜਨਮ\n4. ਗੋਇੰਦਵਾਲ ਵਿਖੇ ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਜਨਮ",
+      "options": [
+        "4 → 2 → 1 → 3",
+        "4 → 2 → 3 → 1",
+        "4 → 3 → 1 → 2",
+        "2 → 4 → 1 → 3"
+      ],
+      "explanation": "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਜੀ ਦਾ ਜਨਮ 1563 ਵਿੱਚ ਹੋਇਆ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਪਿਤਾ 1574 ਵਿੱਚ ਗੁਰੂ ਰਾਮ ਦਾਸ ਜੀ ਬਣੇ। ਦੂਜੀ ਜੋੜੀ ਵਿੱਚ ਕ੍ਰਮ ਉਲਟ ਹੈ। ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਨੂੰ 1664 ਵਿੱਚ ਗੁਰਗੱਦੀ ਮਿਲੀ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਪੁੱਤਰ ਦਾ ਜਨਮ 1666 ਵਿੱਚ ਹੋਇਆ।"
+    },
+    "correctIndex": 0
   }
 ]
