@@ -1,0 +1,3650 @@
+[
+  {
+    "id": 101,
+    "ql": 49,
+    "difficulty": "Easy",
+    "sources": [
+      "tools"
+    ],
+    "aliases": [
+      "GAP-994"
+    ],
+    "en": {
+      "stem": "Which part of a traditional plough team rests across the necks of the two bullocks and keeps them apart?",
+      "options": [
+        "Tangli",
+        "Suhaga",
+        "Jandra",
+        "Panjali"
+      ],
+      "explanation": "The panjali is the yoke. It keeps the bullocks side by side and connects them to the plough."
+    },
+    "hi": {
+      "stem": "हल खींचने वाले दो बैलों की गर्दनों पर कौन-सा उपकरण रखकर उनके बीच की दूरी बनाए रखी जाती है?",
+      "options": [
+        "तंगली",
+        "सुहागा",
+        "जंदरा",
+        "पंजाली"
+      ],
+      "explanation": "पंजाली बैलों का जुआ है। इससे दोनों बैल साथ चलते हैं और हल इसी से जुड़ता है।"
+    },
+    "pa": {
+      "stem": "ਹਲ ਖਿੱਚਣ ਵਾਲੇ ਦੋ ਬਲਦਾਂ ਦੀਆਂ ਧੌਣਾਂ ਉੱਤੇ ਕਿਹੜਾ ਸੰਦ ਰੱਖ ਕੇ ਉਨ੍ਹਾਂ ਵਿਚਲੀ ਵਿੱਥ ਕਾਇਮ ਰੱਖੀ ਜਾਂਦੀ ਹੈ?",
+      "options": [
+        "ਤੰਗਲੀ",
+        "ਸੁਹਾਗਾ",
+        "ਜੰਦਰਾ",
+        "ਪੰਜਾਲੀ"
+      ],
+      "explanation": "ਪੰਜਾਲੀ ਦੋਵਾਂ ਬਲਦਾਂ ਨੂੰ ਇੱਕੋ ਵਿੱਥ ਉੱਤੇ ਰੱਖਦੀ ਹੈ। ਹਲ ਦੀ ਵੇਲ ਇਸੇ ਨਾਲ ਬੰਨ੍ਹੀ ਜਾਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 102,
+    "ql": 49,
+    "difficulty": "Easy",
+    "sources": [
+      "tools"
+    ],
+    "aliases": [
+      "GAP-995"
+    ],
+    "en": {
+      "stem": "After ploughing, a farmer stands on a broad wooden plank drawn by bullocks to break clods. What is the plank called?",
+      "options": [
+        "Datri",
+        "Tangli",
+        "Suhaga",
+        "Panjali"
+      ],
+      "explanation": "A suhaga breaks clods and levels the soil. The farmer’s weight presses the plank down."
+    },
+    "hi": {
+      "stem": "जुताई के बाद किसान मिट्टी के ढेले तोड़ने के लिए बैलों से खिंचने वाले चौड़े तख्ते पर खड़ा होता है। इस तख्ते को क्या कहते हैं?",
+      "options": [
+        "दातरी",
+        "तंगली",
+        "सुहागा",
+        "पंजाली"
+      ],
+      "explanation": "सुहागा ढेले तोड़कर मिट्टी समतल करता है। किसान के वजन से तख्ते पर दबाव बढ़ता है।"
+    },
+    "pa": {
+      "stem": "ਵਾਹੀ ਮਗਰੋਂ ਕਿਸਾਨ ਢੀਮਾਂ ਭੰਨਣ ਲਈ ਬਲਦਾਂ ਪਿੱਛੇ ਜੋੜੇ ਚੌੜੇ ਫੱਟੇ ਉੱਤੇ ਖੜ੍ਹਦਾ ਹੈ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਦਾਤਰੀ",
+        "ਤੰਗਲੀ",
+        "ਸੁਹਾਗਾ",
+        "ਪੰਜਾਲੀ"
+      ],
+      "explanation": "ਸੁਹਾਗਾ ਢੀਮਾਂ ਭੰਨ ਕੇ ਖੇਤ ਪੱਧਰਾ ਕਰਦਾ ਹੈ। ਕਿਸਾਨ ਦੇ ਭਾਰ ਨਾਲ ਫੱਟੇ ਉੱਤੇ ਦਬਾਅ ਵਧਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 103,
+    "ql": 49,
+    "difficulty": "Medium",
+    "sources": [
+      "tools"
+    ],
+    "aliases": [
+      "GAP-996"
+    ],
+    "en": {
+      "stem": "Which long-handled implement with curved wooden prongs was used to toss threshed material into the wind?",
+      "options": [
+        "Tangli",
+        "Jandra",
+        "Khurpa",
+        "Datri"
+      ],
+      "explanation": "A tangli lifts the threshed mixture. The wind carries the lighter straw farther than the grain."
+    },
+    "hi": {
+      "stem": "गहाई के बाद दाने और भूसे को हवा में उछालने के लिए लंबे हत्थे और लकड़ी के मुड़े दाँतों वाला कौन-सा औजार इस्तेमाल होता था?",
+      "options": [
+        "तंगली",
+        "जंदरा",
+        "खुरपा",
+        "दातरी"
+      ],
+      "explanation": "तंगली से गाही हुई फसल उछाली जाती है। हवा हल्के भूसे को दानों से ज्यादा दूर ले जाती है।"
+    },
+    "pa": {
+      "stem": "ਗਾਹੀ ਮਗਰੋਂ ਧੜ ਹਵਾ ਵਿੱਚ ਉਡਾਉਣ ਲਈ ਲੰਮੇ ਹੱਥੇ ਅਤੇ ਲੱਕੜ ਦੇ ਵਿੰਗੇ ਦੰਦਿਆਂ ਵਾਲਾ ਕਿਹੜਾ ਸੰਦ ਵਰਤਿਆ ਜਾਂਦਾ ਸੀ?",
+      "options": [
+        "ਤੰਗਲੀ",
+        "ਜੰਦਰਾ",
+        "ਖੁਰਪਾ",
+        "ਦਾਤਰੀ"
+      ],
+      "explanation": "ਤੰਗਲੀ ਨਾਲ ਗਾਹੀ ਹੋਈ ਧੜ ਉਛਾਲੀ ਜਾਂਦੀ ਹੈ। ਹਵਾ ਹਲਕੀ ਤੂੜੀ ਨੂੰ ਦਾਣਿਆਂ ਤੋਂ ਦੂਰ ਲੈ ਜਾਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 104,
+    "ql": 49,
+    "difficulty": "Hard",
+    "sources": [
+      "tools"
+    ],
+    "aliases": [
+      "GAP-997"
+    ],
+    "en": {
+      "stem": "Which traditional implement was pulled with a rope by one person while another guided its handle to shape irrigation beds?",
+      "options": [
+        "Panjali",
+        "Jandra",
+        "Suhaga",
+        "Tangli"
+      ],
+      "explanation": "The jandra has a board that draws soil together to form the ridges separating the beds."
+    },
+    "hi": {
+      "stem": "सिंचाई की क्यारियाँ बनाने के लिए किस औजार को एक व्यक्ति रस्सी से खींचता था और दूसरा हत्थे से सँभालता था?",
+      "options": [
+        "पंजाली",
+        "जंदरा",
+        "सुहागा",
+        "तंगली"
+      ],
+      "explanation": "जंदरे के तख्ते से मिट्टी खींचकर क्यारियों के बीच मेड़ बनाई जाती थी।"
+    },
+    "pa": {
+      "stem": "ਪਾਣੀ ਲਾਉਣ ਲਈ ਕਿਆਰੇ ਬਣਾਉਂਦਿਆਂ ਕਿਹੜੇ ਸੰਦ ਨੂੰ ਇੱਕ ਜਣਾ ਰੱਸੇ ਨਾਲ ਖਿੱਚਦਾ ਅਤੇ ਦੂਜਾ ਹੱਥੇ ਤੋਂ ਫੜ ਕੇ ਚਲਾਉਂਦਾ ਸੀ?",
+      "options": [
+        "ਪੰਜਾਲੀ",
+        "ਜੰਦਰਾ",
+        "ਸੁਹਾਗਾ",
+        "ਤੰਗਲੀ"
+      ],
+      "explanation": "ਜੰਦਰੇ ਦੇ ਫੱਟੇ ਨਾਲ ਮਿੱਟੀ ਖਿੱਚ ਕੇ ਕਿਆਰਿਆਂ ਵਿਚਕਾਰ ਵੱਟ ਬਣਾਈ ਜਾਂਦੀ ਸੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 105,
+    "ql": 49,
+    "difficulty": "Easy",
+    "sources": [
+      "tools"
+    ],
+    "aliases": [
+      "GAP-998"
+    ],
+    "en": {
+      "stem": "Which hand tool with a curved blade is used to cut ripe wheat stalks close to the ground?",
+      "options": [
+        "Khurpa",
+        "Tangli",
+        "Panjali",
+        "Datri"
+      ],
+      "explanation": "The datri is a sickle. The reaper holds a handful of stalks and draws the curved blade through them."
+    },
+    "hi": {
+      "stem": "पके गेहूँ के डंठलों को जमीन के पास से काटने के लिए मुड़े फल वाला कौन-सा औजार इस्तेमाल होता है?",
+      "options": [
+        "खुरपा",
+        "तंगली",
+        "पंजाली",
+        "दातरी"
+      ],
+      "explanation": "दातरी यानी हँसिया चलाते समय एक हाथ से डंठल पकड़कर दूसरे से उन्हें काटते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੱਕੀ ਕਣਕ ਦੇ ਨਾੜ ਨੂੰ ਜ਼ਮੀਨ ਦੇ ਨੇੜਿਓਂ ਵੱਢਣ ਲਈ ਵਿੰਗੇ ਫਲ ਵਾਲਾ ਕਿਹੜਾ ਸੰਦ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਖੁਰਪਾ",
+        "ਤੰਗਲੀ",
+        "ਪੰਜਾਲੀ",
+        "ਦਾਤਰੀ"
+      ],
+      "explanation": "ਦਾਤਰੀ ਨਾਲ ਵਾਢੀ ਕਰਦਿਆਂ ਇੱਕ ਹੱਥ ਨਾਲ ਕਣਕ ਦੀ ਮੁੱਠੀ ਫੜ ਕੇ ਦੂਜੇ ਨਾਲ ਵੱਢੀ ਜਾਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 106,
+    "ql": 49,
+    "difficulty": "Medium",
+    "sources": [
+      "tools"
+    ],
+    "aliases": [
+      "GAP-1132"
+    ],
+    "en": {
+      "stem": "In Punjabi farming vocabulary, what does laab mean in the context of transplanting paddy?",
+      "options": [
+        "Unhusked seed grain",
+        "Harvested paddy",
+        "Rice seedlings",
+        "Rice straw"
+      ],
+      "explanation": "Laab refers to the young rice plants raised in a nursery and moved to the main field."
+    },
+    "hi": {
+      "stem": "पंजाब में धान की रोपाई के समय किसान ‘लाब’ किसे कहते हैं?",
+      "options": [
+        "बीज के लिए रखा धान",
+        "कटा हुआ धान",
+        "धान की पौध",
+        "धान की पराली"
+      ],
+      "explanation": "नर्सरी में उगाए गए धान के छोटे पौधों को लाब कहते हैं। इन्हें उखाड़कर मुख्य खेत में लगाया जाता है।"
+    },
+    "pa": {
+      "stem": "ਝੋਨਾ ਲਾਉਣ ਵੇਲੇ ਕਿਸਾਨ ‘ਲਾਬ’ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਬੀਜ ਲਈ ਰੱਖਿਆ ਝੋਨਾ",
+        "ਵੱਢਿਆ ਹੋਇਆ ਝੋਨਾ",
+        "ਝੋਨੇ ਦੀ ਪਨੀਰੀ",
+        "ਝੋਨੇ ਦੀ ਪਰਾਲੀ"
+      ],
+      "explanation": "ਲਾਬ ਝੋਨੇ ਦੀ ਪਨੀਰੀ ਹੁੰਦੀ ਹੈ। ਇਸ ਨੂੰ ਪੁੱਟ ਕੇ ਮੁੱਖ ਖੇਤ ਵਿੱਚ ਲਾਇਆ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 107,
+    "ql": 49,
+    "difficulty": "Medium",
+    "sources": [
+      "tools"
+    ],
+    "aliases": [
+      "GAP-1133"
+    ],
+    "en": {
+      "stem": "What does a Punjabi farmer mean by khalwara at harvest time?",
+      "options": [
+        "The cut crop gathered for threshing",
+        "The crop standing ready to cut",
+        "The cleaned grain stored in bins",
+        "The seed set aside for sowing"
+      ],
+      "explanation": "A khalwara is formed after cutting the crop and before threshing separates the grain from the stalks."
+    },
+    "hi": {
+      "stem": "पंजाबी में ‘खलवाड़ा’ फसल की किस अवस्था को कहते हैं?",
+      "options": [
+        "गहाई के लिए इकट्ठी की गई कटी फसल",
+        "कटाई के लिए तैयार खड़ी फसल",
+        "कोठी में रखा साफ अनाज",
+        "बुवाई के लिए अलग रखा बीज"
+      ],
+      "explanation": "कटाई के बाद फसल को गहाई के लिए इकट्ठा किया जाता है। इस ढेर को खलवाड़ा कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਵਾਢੀ ਵੇਲੇ ਕਿਸਾਨ ‘ਖਲਵਾੜਾ’ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਗਾਹੁਣ ਲਈ ਇਕੱਠੀ ਕੀਤੀ ਵੱਢੀ ਹੋਈ ਫ਼ਸਲ",
+        "ਵਾਢੀ ਲਈ ਤਿਆਰ ਖੜ੍ਹੀ ਫ਼ਸਲ",
+        "ਕੋਠੀ ਵਿੱਚ ਰੱਖਿਆ ਸਾਫ਼ ਅਨਾਜ",
+        "ਬਿਜਾਈ ਲਈ ਵੱਖਰਾ ਰੱਖਿਆ ਬੀਜ"
+      ],
+      "explanation": "ਵਾਢੀ ਮਗਰੋਂ ਫ਼ਸਲ ਗਾਹੁਣ ਲਈ ਇੱਕ ਥਾਂ ਇਕੱਠੀ ਕੀਤੀ ਜਾਂਦੀ ਹੈ। ਇਸ ਢੇਰ ਨੂੰ ਖਲਵਾੜਾ ਕਹਿੰਦੇ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 108,
+    "ql": 49,
+    "difficulty": "Easy",
+    "sources": [
+      "tools"
+    ],
+    "aliases": [
+      "GAP-1134"
+    ],
+    "en": {
+      "stem": "Which residue is known as toori in traditional Punjabi farming?",
+      "options": [
+        "Sugarcane fibre after crushing",
+        "Wheat straw after threshing",
+        "Stalks left after picking cotton",
+        "Maize cobs after shelling"
+      ],
+      "explanation": "Threshing separates wheat grain from the stalks. The chopped straw is called toori."
+    },
+    "hi": {
+      "stem": "पंजाब की खेती में ‘तूड़ी’ किसे कहते हैं?",
+      "options": [
+        "रस निकालने के बाद बची गन्ने की खोई",
+        "गहाई के बाद बचा गेहूँ का भूसा",
+        "चुगाई के बाद बची कपास की डंडियाँ",
+        "दाने निकालने के बाद बचे भुट्टे"
+      ],
+      "explanation": "गहाई से गेहूँ के दाने डंठलों से अलग हो जाते हैं। बारीक कटे डंठलों को तूड़ी कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਖੇਤੀ ਵਿੱਚ ‘ਤੂੜੀ’ ਕਿਸ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਰਸ ਕੱਢਣ ਮਗਰੋਂ ਬਚੀ ਗੰਨੇ ਦੀ ਰਹਿੰਦ-ਖੂੰਹਦ",
+        "ਗਹਾਈ ਮਗਰੋਂ ਬਚਿਆ ਕਣਕ ਦਾ ਕੁਤਰਿਆ ਨਾੜ",
+        "ਚੁਗਾਈ ਮਗਰੋਂ ਬਚੀਆਂ ਕਪਾਹ ਦੀਆਂ ਛਟੀਆਂ",
+        "ਦਾਣੇ ਲਾਹੁਣ ਮਗਰੋਂ ਬਚੇ ਮੱਕੀ ਦੇ ਤੁੱਕੇ"
+      ],
+      "explanation": "ਗਹਾਈ ਵੇਲੇ ਕਣਕ ਦੇ ਦਾਣੇ ਨਾੜ ਤੋਂ ਵੱਖ ਹੋ ਜਾਂਦੇ ਹਨ। ਬਾਰੀਕ ਕੁਤਰੇ ਹੋਏ ਨਾੜ ਨੂੰ ਤੂੜੀ ਕਹਿੰਦੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 109,
+    "ql": 49,
+    "difficulty": "Easy",
+    "sources": [
+      "pauRabi",
+      "pauKharif"
+    ],
+    "aliases": [
+      "001"
+    ],
+    "en": {
+      "stem": "Which pair consists of two cereals grown in Punjab’s cool Rabi season?",
+      "options": [
+        "Barley and Pearl millet",
+        "Maize and Paddy",
+        "Paddy and Wheat",
+        "Wheat and Barley"
+      ],
+      "explanation": "Wheat and barley are sown in the cooler months. Paddy and pearl millet are mainly monsoon crops."
+    },
+    "hi": {
+      "stem": "पंजाब में रबी के ठंडे मौसम में उगाए जाने वाले दो अनाज कौन-से हैं?",
+      "options": [
+        "जौ और बाजरा",
+        "मक्का और धान",
+        "धान और गेहूँ",
+        "गेहूँ और जौ"
+      ],
+      "explanation": "गेहूँ और जौ ठंड के महीनों में बोए जाते हैं। धान और बाजरा मुख्यतः खरीफ़ के अनाज हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਹਾੜ੍ਹੀ ਦੀ ਠੰਢੀ ਰੁੱਤ ਵਿੱਚ ਕਿਹੜੇ ਦੋ ਅਨਾਜ ਉਗਾਏ ਜਾਂਦੇ ਹਨ?",
+      "options": [
+        "ਜੌਂ ਤੇ ਬਾਜਰਾ",
+        "ਮੱਕੀ ਤੇ ਝੋਨਾ",
+        "ਝੋਨਾ ਤੇ ਕਣਕ",
+        "ਕਣਕ ਤੇ ਜੌਂ"
+      ],
+      "explanation": "ਕਣਕ ਤੇ ਜੌਂ ਠੰਢ ਵਿੱਚ ਬੀਜੇ ਜਾਂਦੇ ਹਨ। ਝੋਨਾ ਤੇ ਬਾਜਰਾ ਮੁੱਖ ਤੌਰ ’ਤੇ ਸਾਉਣੀ ਦੇ ਅਨਾਜ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 110,
+    "ql": 49,
+    "difficulty": "Medium",
+    "sources": [
+      "pauRabi",
+      "pauKharif"
+    ],
+    "aliases": [
+      "004",
+      "021"
+    ],
+    "en": {
+      "stem": "Which pair gives a Rabi pulse followed by a Rabi oilseed in Punjab?",
+      "options": [
+        "Gram and Mustard",
+        "Pigeon pea and Groundnut",
+        "Gram and Paddy",
+        "Mustard and Wheat"
+      ],
+      "explanation": "Gram supplies a pulse and mustard supplies edible oil. Both grow in the cool season."
+    },
+    "hi": {
+      "stem": "किस जोड़ी में पहले रबी की दलहनी और फिर रबी की तिलहनी फ़सल है?",
+      "options": [
+        "चना और सरसों",
+        "अरहर और मूँगफली",
+        "चना और धान",
+        "सरसों और गेहूँ"
+      ],
+      "explanation": "चना दलहन है और सरसों तिलहन। दोनों रबी में उगते हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਜੋੜੀ ਵਿੱਚ ਪਹਿਲਾਂ ਹਾੜ੍ਹੀ ਦੀ ਦਾਲ ਤੇ ਫਿਰ ਹਾੜ੍ਹੀ ਦੀ ਤੇਲ ਬੀਜ ਫ਼ਸਲ ਹੈ?",
+      "options": [
+        "ਛੋਲੇ ਤੇ ਸਰ੍ਹੋਂ",
+        "ਅਰਹਰ ਤੇ ਮੂੰਗਫਲੀ",
+        "ਛੋਲੇ ਤੇ ਝੋਨਾ",
+        "ਸਰ੍ਹੋਂ ਤੇ ਕਣਕ"
+      ],
+      "explanation": "ਛੋਲੇ ਦਾਲਾਂ ਵਿੱਚ ਤੇ ਸਰ੍ਹੋਂ ਤੇਲ ਬੀਜਾਂ ਵਿੱਚ ਆਉਂਦੇ ਹਨ। ਦੋਵੇਂ ਹਾੜ੍ਹੀ ਦੀਆਂ ਫ਼ਸਲਾਂ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 111,
+    "ql": 49,
+    "difficulty": "Medium",
+    "sources": [
+      "pauKharif",
+      "pauRabi"
+    ],
+    "aliases": [
+      "002"
+    ],
+    "en": {
+      "stem": "Which two crops are normally sown or transplanted during the monsoon season in Punjab?",
+      "options": [
+        "Paddy and Lentil",
+        "Wheat and Gram",
+        "Paddy and Pearl millet",
+        "Barley and Mustard"
+      ],
+      "explanation": "Paddy and pearl millet are Kharif crops. Lentil, gram and barley belong to the winter season."
+    },
+    "hi": {
+      "stem": "पंजाब में मानसून के मौसम में सामान्यतः किन दो फ़सलों की बुवाई या रोपाई होती है?",
+      "options": [
+        "धान और मसूर",
+        "गेहूँ और चना",
+        "धान और बाजरा",
+        "जौ और सरसों"
+      ],
+      "explanation": "धान और बाजरा खरीफ़ की फ़सलें हैं। मसूर, चना और जौ रबी में उगते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਮੌਨਸੂਨ ਦੀ ਰੁੱਤ ਵਿੱਚ ਆਮ ਤੌਰ ’ਤੇ ਕਿਹੜੀਆਂ ਦੋ ਫ਼ਸਲਾਂ ਬੀਜੀਆਂ ਜਾਂ ਲਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ?",
+      "options": [
+        "ਝੋਨਾ ਤੇ ਮਸਰ",
+        "ਕਣਕ ਤੇ ਛੋਲੇ",
+        "ਝੋਨਾ ਤੇ ਬਾਜਰਾ",
+        "ਜੌਂ ਤੇ ਸਰ੍ਹੋਂ"
+      ],
+      "explanation": "ਝੋਨਾ ਤੇ ਬਾਜਰਾ ਸਾਉਣੀ ਦੀਆਂ ਫ਼ਸਲਾਂ ਹਨ। ਮਸਰ, ਛੋਲੇ ਤੇ ਜੌਂ ਹਾੜ੍ਹੀ ਵਿੱਚ ਉਗਾਏ ਜਾਂਦੇ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 112,
+    "ql": 49,
+    "difficulty": "Medium",
+    "sources": [
+      "whe"
+    ],
+    "aliases": [
+      "039"
+    ],
+    "en": {
+      "stem": "Which month falls in the normal sowing window for irrigated wheat after paddy harvest in Punjab?",
+      "options": [
+        "August",
+        "November",
+        "March",
+        "June"
+      ],
+      "explanation": "November sowing lets wheat grow through winter and reach maturity before intense summer heat."
+    },
+    "hi": {
+      "stem": "पंजाब में धान की कटाई के बाद सिंचित गेहूँ की सामान्य बुवाई किस महीने में होती है?",
+      "options": [
+        "अगस्त",
+        "नवंबर",
+        "मार्च",
+        "जून"
+      ],
+      "explanation": "नवंबर की बुवाई से गेहूँ को सर्दियों में बढ़ने और तेज़ गर्मी से पहले पकने का समय मिलता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਝੋਨੇ ਦੀ ਵਾਢੀ ਮਗਰੋਂ ਸਿੰਜਾਈ ਵਾਲੀ ਕਣਕ ਦੀ ਆਮ ਬਿਜਾਈ ਕਿਹੜੇ ਮਹੀਨੇ ਹੁੰਦੀ ਹੈ?",
+      "options": [
+        "ਅਗਸਤ",
+        "ਨਵੰਬਰ",
+        "ਮਾਰਚ",
+        "ਜੂਨ"
+      ],
+      "explanation": "ਨਵੰਬਰ ਵਿੱਚ ਬੀਜੀ ਕਣਕ ਨੂੰ ਸਰਦੀ ਵਿੱਚ ਵਧਣ ਤੇ ਤੇਜ਼ ਗਰਮੀ ਤੋਂ ਪਹਿਲਾਂ ਪੱਕਣ ਦਾ ਸਮਾਂ ਮਿਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 113,
+    "ql": 49,
+    "difficulty": "Hard",
+    "sources": [
+      "tools",
+      "tools2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each traditional Punjabi farm implement with its use.\nA. Panjali\nB. Jandra\nC. Tangli\nD. Datri\n\n1. Making field ridges\n2. Cutting stalks\n3. Yoking bullocks\n4. Winnowing",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–1  B–4  C–2  D–3",
+        "A–4  B–2  C–3  D–1",
+        "A–3  B–1  C–4  D–2"
+      ],
+      "explanation": "The correct matches are Panjali — Yoking bullocks, Jandra — Making field ridges, Tangli — Winnowing, Datri — Cutting stalks."
+    },
+    "hi": {
+      "stem": "पंजाब के पारंपरिक खेती के औज़ारों को उनके उपयोग से मिलाइए।\nA. पंजाली\nB. जंदरा\nC. तंगली\nD. दातरी\n\n1. मेड़ बनाना\n2. डंठल काटना\n3. बैलों को जोतना\n4. अनाज फटकना",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–1  B–4  C–2  D–3",
+        "A–4  B–2  C–3  D–1",
+        "A–3  B–1  C–4  D–2"
+      ],
+      "explanation": "सही जोड़ियाँ हैं पंजाली — बैलों को जोतना, जंदरा — मेड़ बनाना, तंगली — अनाज फटकना, दातरी — डंठल काटना।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਰਵਾਇਤੀ ਖੇਤੀ ਸੰਦਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਕੰਮ ਨਾਲ ਮਿਲਾਓ।\nA. ਪੰਜਾਲੀ\nB. ਜੰਦਰਾ\nC. ਤੰਗਲੀ\nD. ਦਾਤਰੀ\n\n1. ਵੱਟਾਂ ਬਣਾਉਣੀਆਂ\n2. ਫ਼ਸਲ ਵੱਢਣੀ\n3. ਬਲਦ ਜੋੜਨੇ\n4. ਧੜ ਉਡਾਉਣੀ",
+      "options": [
+        "A–2  B–4  C–1  D–3",
+        "A–1  B–4  C–2  D–3",
+        "A–4  B–2  C–3  D–1",
+        "A–3  B–1  C–4  D–2"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਪੰਜਾਲੀ — ਬਲਦ ਜੋੜਨੇ, ਜੰਦਰਾ — ਵੱਟਾਂ ਬਣਾਉਣੀਆਂ, ਤੰਗਲੀ — ਧੜ ਉਡਾਉਣੀ, ਦਾਤਰੀ — ਫ਼ਸਲ ਵੱਢਣੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 114,
+    "ql": 49,
+    "difficulty": "Medium",
+    "sources": [
+      "pulse",
+      "pauRabi",
+      "pauKharif"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Starting with a winter cereal, which sequence fits a Punjab farm using a short summer pulse before a monsoon cereal?",
+      "options": [
+        "Wheat → Green gram → Paddy",
+        "Green gram → Wheat → Barley",
+        "Paddy → Barley → Wheat",
+        "Wheat → Gram → Paddy"
+      ],
+      "explanation": "Wheat is harvested in spring. Summer moong fits before the next paddy crop, while gram needs the cool season."
+    },
+    "hi": {
+      "stem": "सर्दी के अनाज से शुरू करके, गर्मी की कम अवधि वाली दाल और फिर मानसूनी अनाज का सही क्रम क्या है?",
+      "options": [
+        "गेहूँ → मूँग → धान",
+        "मूँग → गेहूँ → जौ",
+        "धान → जौ → गेहूँ",
+        "गेहूँ → चना → धान"
+      ],
+      "explanation": "वसंत में गेहूँ कटता है। अगली धान की फ़सल से पहले गर्मी की मूँग उग सकती है। चने को ठंडा मौसम चाहिए।"
+    },
+    "pa": {
+      "stem": "ਸਰਦੀ ਦੇ ਅਨਾਜ ਤੋਂ ਸ਼ੁਰੂ ਕਰਦਿਆਂ ਗਰਮੀ ਦੀ ਘੱਟ ਸਮੇਂ ਵਾਲੀ ਦਾਲ ਤੇ ਫਿਰ ਸਾਉਣੀ ਦੇ ਅਨਾਜ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਕਣਕ → ਮੂੰਗੀ → ਝੋਨਾ",
+        "ਮੂੰਗੀ → ਕਣਕ → ਜੌਂ",
+        "ਝੋਨਾ → ਜੌਂ → ਕਣਕ",
+        "ਕਣਕ → ਛੋਲੇ → ਝੋਨਾ"
+      ],
+      "explanation": "ਬਸੰਤ ਵਿੱਚ ਕਣਕ ਵੱਢੀ ਜਾਂਦੀ ਹੈ। ਝੋਨੇ ਤੋਂ ਪਹਿਲਾਂ ਗਰਮੀ ਦੀ ਮੂੰਗੀ ਬੀਜ ਸਕਦੇ ਹਾਂ। ਛੋਲਿਆਂ ਨੂੰ ਠੰਢੀ ਰੁੱਤ ਚਾਹੀਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 201,
+    "ql": 50,
+    "difficulty": "Medium",
+    "sources": [
+      "punjabAgPolicy"
+    ],
+    "aliases": [
+      "011",
+      "CP006-Q501"
+    ],
+    "en": {
+      "stem": "In Punjab's rice–wheat belt, what is depleted when tube wells draw water faster than it is replenished?",
+      "options": [
+        "Pond water",
+        "Canal water",
+        "Reservoir water",
+        "Groundwater"
+      ],
+      "explanation": "Paddy needs frequent irrigation. When farmers pump more water from wells than rainfall can replace, the water table falls."
+    },
+    "hi": {
+      "stem": "पंजाब के धान–गेहूँ क्षेत्र में नलकूपों से पानी निकालने की दर उसकी भरपाई से अधिक हो तो किसका भंडार घटता है?",
+      "options": [
+        "तालाब का पानी",
+        "नहर का पानी",
+        "जलाशय का पानी",
+        "भूजल"
+      ],
+      "explanation": "धान की बार-बार सिंचाई करनी पड़ती है। जब नलकूपों से निकाला गया पानी बारिश से हुई भरपाई से अधिक होता है, तो भूजल का स्तर गिरता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਝੋਨਾ–ਕਣਕ ਖੇਤਰ ਵਿੱਚ ਜੇ ਟਿਊਬਵੈੱਲਾਂ ਰਾਹੀਂ ਪਾਣੀ ਕੱਢਣ ਦੀ ਰਫ਼ਤਾਰ ਇਸ ਦੀ ਭਰਪਾਈ ਨਾਲੋਂ ਵੱਧ ਹੋਵੇ ਤਾਂ ਕਿਹੜਾ ਭੰਡਾਰ ਘਟਦਾ ਹੈ?",
+      "options": [
+        "ਛੱਪੜ ਦਾ ਪਾਣੀ",
+        "ਨਹਿਰੀ ਪਾਣੀ",
+        "ਜਲ ਭੰਡਾਰ ਦਾ ਪਾਣੀ",
+        "ਧਰਤੀ ਹੇਠਲਾ ਪਾਣੀ"
+      ],
+      "explanation": "ਝੋਨੇ ਨੂੰ ਵਾਰ-ਵਾਰ ਪਾਣੀ ਦੇਣਾ ਪੈਂਦਾ ਹੈ। ਜਦੋਂ ਟਿਊਬਵੈੱਲਾਂ ਰਾਹੀਂ ਕੱਢੇ ਪਾਣੀ ਦੀ ਭਰਪਾਈ ਮੀਂਹ ਨਾਲ ਨਹੀਂ ਹੁੰਦੀ ਤਾਂ ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦਾ ਪੱਧਰ ਡਿੱਗਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 202,
+    "ql": 50,
+    "difficulty": "Hard",
+    "sources": [
+      "gr",
+      "borr"
+    ],
+    "aliases": [
+      "GAP-719"
+    ],
+    "en": {
+      "stem": "Which American scientist developed the Mexican dwarf wheats used in Punjab's Green Revolution?",
+      "options": [
+        "Edwin Mead",
+        "Norman Borlaug",
+        "Luther Burbank",
+        "George Beadle"
+      ],
+      "explanation": "Norman Borlaug bred high-yielding dwarf wheats in Mexico. M. S. Swaminathan helped introduce them in India."
+    },
+    "hi": {
+      "stem": "पंजाब की हरित क्रांति में काम आए मैक्सिकन बौने गेहूँ किस अमेरिकी वैज्ञानिक ने विकसित किए?",
+      "options": [
+        "एडविन मीड",
+        "नॉर्मन बोरलॉग",
+        "लूथर बरबैंक",
+        "जॉर्ज बीडल"
+      ],
+      "explanation": "नॉर्मन बोरलॉग ने मेक्सिको में अधिक उपज वाली बौनी गेहूँ की किस्में विकसित कीं। एम. एस. स्वामीनाथन ने इन्हें भारत में लाने में मदद की।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਹਰੀ ਕ੍ਰਾਂਤੀ ਵਿੱਚ ਵਰਤੀਆਂ ਮੈਕਸੀਕੋ ਦੀਆਂ ਮਧਰੀਆਂ ਕਣਕਾਂ ਕਿਹੜੇ ਅਮਰੀਕੀ ਵਿਗਿਆਨੀ ਨੇ ਤਿਆਰ ਕੀਤੀਆਂ?",
+      "options": [
+        "ਐਡਵਿਨ ਮੀਡ",
+        "ਨੌਰਮਨ ਬੋਰਲੌਗ",
+        "ਲੂਥਰ ਬਰਬੈਂਕ",
+        "ਜੌਰਜ ਬੀਡਲ"
+      ],
+      "explanation": "ਨੌਰਮਨ ਬੋਰਲੌਗ ਨੇ ਮੈਕਸੀਕੋ ਵਿੱਚ ਵੱਧ ਝਾੜ ਵਾਲੀਆਂ ਮਧਰੀਆਂ ਕਣਕਾਂ ਵਿਕਸਿਤ ਕੀਤੀਆਂ। ਐੱਮ. ਐੱਸ. ਸਵਾਮੀਨਾਥਨ ਨੇ ਇਨ੍ਹਾਂ ਨੂੰ ਭਾਰਤ ਲਿਆਉਣ ਵਿੱਚ ਮਦਦ ਕੀਤੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 203,
+    "ql": 50,
+    "difficulty": "Easy",
+    "sources": [
+      "punjabAgPolicy"
+    ],
+    "aliases": [
+      "GAP-721"
+    ],
+    "en": {
+      "stem": "Which condition helped Punjab join the first phase of the Green Revolution?",
+      "options": [
+        "Assured irrigation",
+        "Expansion of grazing land",
+        "Dependence on seasonal rain",
+        "A shift to rainfed millets"
+      ],
+      "explanation": "The new seeds needed a reliable water supply to produce high yields."
+    },
+    "hi": {
+      "stem": "हरित क्रांति के पहले चरण में पंजाब को किस सुविधा का लाभ मिला?",
+      "options": [
+        "सिंचाई की पक्की व्यवस्था",
+        "चरागाहों का विस्तार",
+        "मौसमी बारिश पर निर्भरता",
+        "वर्षा पर आधारित बाजरे की खेती"
+      ],
+      "explanation": "नए बीजों से अधिक उपज लेने के लिए समय पर पानी मिलना जरूरी था।"
+    },
+    "pa": {
+      "stem": "ਹਰੀ ਕ੍ਰਾਂਤੀ ਦੇ ਪਹਿਲੇ ਪੜਾਅ ਵਿੱਚ ਪੰਜਾਬ ਨੂੰ ਕਿਹੜੀ ਸਹੂਲਤ ਦਾ ਲਾਭ ਮਿਲਿਆ?",
+      "options": [
+        "ਸਿੰਜਾਈ ਦਾ ਪੱਕਾ ਪ੍ਰਬੰਧ",
+        "ਚਰਾਂਦਾਂ ਦਾ ਵਾਧਾ",
+        "ਮੌਸਮੀ ਮੀਂਹ ਉੱਤੇ ਨਿਰਭਰਤਾ",
+        "ਮੀਂਹ ਆਸਰੇ ਬਾਜਰੇ ਦੀ ਖੇਤੀ"
+      ],
+      "explanation": "ਨਵੇਂ ਬੀਜਾਂ ਤੋਂ ਵੱਧ ਝਾੜ ਲੈਣ ਲਈ ਸਮੇਂ ਸਿਰ ਪਾਣੀ ਮਿਲਣਾ ਜ਼ਰੂਰੀ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 204,
+    "ql": 50,
+    "difficulty": "Medium",
+    "sources": [
+      "punjabAgPolicy"
+    ],
+    "aliases": [
+      "GAP-722"
+    ],
+    "en": {
+      "stem": "Why did larger Punjab farmers often benefit earlier from high-yielding seeds?",
+      "options": [
+        "They were exempt from fertiliser costs",
+        "They needed less irrigation per crop",
+        "They could afford the full set of inputs",
+        "They received a higher official price per quintal"
+      ],
+      "explanation": "Fertiliser, pesticides and irrigation raised cultivation costs. Farmers with more capital could pay these costs earlier."
+    },
+    "hi": {
+      "stem": "पंजाब में बड़े किसानों को अधिक उपज देने वाले बीजों का लाभ अक्सर पहले क्यों मिला?",
+      "options": [
+        "उन्हें खाद मुफ्त मिलती थी",
+        "उन्हें फसल के लिए कम सिंचाई की जरूरत थी",
+        "वे खेती के सभी जरूरी खर्च उठा सकते थे",
+        "उन्हें प्रति क्विंटल ज्यादा सरकारी भाव मिलता था"
+      ],
+      "explanation": "खाद, कीटनाशक और सिंचाई से लागत बढ़ी। अधिक पूँजी वाले किसान ये खर्च पहले उठा सके।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਵੱਡੇ ਕਿਸਾਨਾਂ ਨੂੰ ਵੱਧ ਝਾੜ ਦੇਣ ਵਾਲੇ ਬੀਜਾਂ ਦਾ ਲਾਭ ਅਕਸਰ ਪਹਿਲਾਂ ਕਿਉਂ ਮਿਲਿਆ?",
+      "options": [
+        "ਉਨ੍ਹਾਂ ਨੂੰ ਖਾਦ ਮੁਫ਼ਤ ਮਿਲਦੀ ਸੀ",
+        "ਉਨ੍ਹਾਂ ਦੀ ਫ਼ਸਲ ਨੂੰ ਘੱਟ ਪਾਣੀ ਦੀ ਲੋੜ ਸੀ",
+        "ਉਹ ਖੇਤੀ ਦੇ ਸਾਰੇ ਲੋੜੀਂਦੇ ਖ਼ਰਚੇ ਚੁੱਕ ਸਕਦੇ ਸਨ",
+        "ਉਨ੍ਹਾਂ ਨੂੰ ਪ੍ਰਤੀ ਕੁਇੰਟਲ ਵੱਧ ਸਰਕਾਰੀ ਭਾਅ ਮਿਲਦਾ ਸੀ"
+      ],
+      "explanation": "ਖਾਦਾਂ, ਕੀਟਨਾਸ਼ਕਾਂ ਅਤੇ ਸਿੰਜਾਈ ਨਾਲ ਲਾਗਤ ਵਧੀ। ਵੱਧ ਪੂੰਜੀ ਵਾਲੇ ਕਿਸਾਨ ਇਹ ਖ਼ਰਚੇ ਪਹਿਲਾਂ ਚੁੱਕ ਸਕੇ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 205,
+    "ql": 50,
+    "difficulty": "Medium",
+    "sources": [
+      "gr"
+    ],
+    "aliases": [
+      "GAP-723"
+    ],
+    "en": {
+      "stem": "From which country did India obtain the semi-dwarf wheat varieties Sonora 64 and Lerma Rojo 64?",
+      "options": [
+        "Australia",
+        "Japan",
+        "Philippines",
+        "Mexico"
+      ],
+      "explanation": "The Mexican wheats outyielded the Indian varieties used for comparison in early trials."
+    },
+    "hi": {
+      "stem": "भारत को सोनोरा 64 और लर्मा रोजो 64 नाम की कम कद वाली गेहूँ की किस्में किस देश से मिलीं?",
+      "options": [
+        "ऑस्ट्रेलिया",
+        "जापान",
+        "फिलीपींस",
+        "मेक्सिको"
+      ],
+      "explanation": "शुरुआती परीक्षणों में इनकी उपज तुलना के लिए बोई गई भारतीय किस्मों से अधिक थी।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਨੂੰ ਸੋਨੋਰਾ 64 ਅਤੇ ਲਰਮਾ ਰੋਜੋ 64 ਨਾਂ ਦੀਆਂ ਮਧਰੇ ਕੱਦ ਵਾਲੀਆਂ ਕਣਕ ਦੀਆਂ ਕਿਸਮਾਂ ਕਿਸ ਦੇਸ਼ ਤੋਂ ਮਿਲੀਆਂ?",
+      "options": [
+        "ਆਸਟਰੇਲੀਆ",
+        "ਜਪਾਨ",
+        "ਫਿਲੀਪੀਨਜ਼",
+        "ਮੈਕਸੀਕੋ"
+      ],
+      "explanation": "ਮੁੱਢਲੇ ਤਜਰਬਿਆਂ ਵਿੱਚ ਇਨ੍ਹਾਂ ਦਾ ਝਾੜ ਤੁਲਨਾ ਲਈ ਬੀਜੀਆਂ ਭਾਰਤੀ ਕਿਸਮਾਂ ਨਾਲੋਂ ਵੱਧ ਸੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 206,
+    "ql": 50,
+    "difficulty": "Hard",
+    "sources": [
+      "gr"
+    ],
+    "aliases": [
+      "GAP-724"
+    ],
+    "en": {
+      "stem": "Which disease limited the cultivation of Sonora 64 wheat in Punjab?",
+      "options": [
+        "Yellow rust",
+        "Loose smut",
+        "Powdery mildew",
+        "Karnal bunt"
+      ],
+      "explanation": "Sonora 64 was susceptible to yellow rust. Lerma Rojo 64 gained wider acceptance in Punjab."
+    },
+    "hi": {
+      "stem": "पंजाब में सोनोरा 64 गेहूँ का प्रसार किस रोग के कारण सीमित रहा?",
+      "options": [
+        "पीला रतुआ",
+        "अनावृत कंडुआ",
+        "चूर्णिल आसिता",
+        "करनाल बंट"
+      ],
+      "explanation": "सोनोरा 64 में पीला रतुआ आसानी से लग जाता था। पंजाब में लर्मा रोजो 64 अधिक अपनाई गई।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਸੋਨੋਰਾ 64 ਕਣਕ ਦੀ ਕਾਸ਼ਤ ਕਿਸ ਬਿਮਾਰੀ ਕਾਰਨ ਸੀਮਤ ਰਹੀ?",
+      "options": [
+        "ਪੀਲੀ ਕੁੰਗੀ",
+        "ਕਾਂਗਿਆਰੀ",
+        "ਚਿੱਟੋਂ",
+        "ਕਰਨਾਲ ਬੰਟ"
+      ],
+      "explanation": "ਸੋਨੋਰਾ 64 ਨੂੰ ਪੀਲੀ ਕੁੰਗੀ ਛੇਤੀ ਲੱਗ ਜਾਂਦੀ ਸੀ। ਪੰਜਾਬ ਵਿੱਚ ਲਰਮਾ ਰੋਜੋ 64 ਵੱਧ ਅਪਣਾਈ ਗਈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 207,
+    "ql": 50,
+    "difficulty": "Easy",
+    "sources": [
+      "gr"
+    ],
+    "aliases": [
+      "GAP-725"
+    ],
+    "en": {
+      "stem": "Kalyan Sona and Sonalika helped increase the yield of which crop during the Green Revolution?",
+      "options": [
+        "Barley",
+        "Wheat",
+        "Maize",
+        "Rice"
+      ],
+      "explanation": "Both were semi-dwarf wheat varieties introduced during the late 1960s."
+    },
+    "hi": {
+      "stem": "हरित क्रांति में कल्याण सोना और सोनालिका से किस फसल की उपज बढ़ी?",
+      "options": [
+        "जौ",
+        "गेहूँ",
+        "मक्का",
+        "धान"
+      ],
+      "explanation": "दोनों कम कद वाली गेहूँ की किस्में थीं जो 1960 के दशक के अंत में आईं।"
+    },
+    "pa": {
+      "stem": "ਹਰੀ ਕ੍ਰਾਂਤੀ ਵੇਲੇ ਕਲਿਆਣ ਸੋਨਾ ਅਤੇ ਸੋਨਾਲਿਕਾ ਨਾਲ ਕਿਹੜੀ ਫ਼ਸਲ ਦਾ ਝਾੜ ਵਧਿਆ?",
+      "options": [
+        "ਜੌਂ",
+        "ਕਣਕ",
+        "ਮੱਕੀ",
+        "ਝੋਨਾ"
+      ],
+      "explanation": "ਦੋਵੇਂ ਮਧਰੇ ਕੱਦ ਵਾਲੀਆਂ ਕਣਕ ਦੀਆਂ ਕਿਸਮਾਂ ਸਨ ਜੋ 1960 ਦੇ ਦਹਾਕੇ ਦੇ ਅਖੀਰ ਵਿੱਚ ਆਈਆਂ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 208,
+    "ql": 50,
+    "difficulty": "Medium",
+    "sources": [
+      "gr",
+      "rg"
+    ],
+    "aliases": [
+      "GAP-726"
+    ],
+    "en": {
+      "stem": "Which rice variety became popular in Punjab in the late 1960s for its short stature and high yield?",
+      "options": [
+        "PR 114",
+        "PR 106",
+        "IR 8",
+        "PR 120"
+      ],
+      "explanation": "Punjab Agricultural University lists IR 8 for 1968. The other varieties came later."
+    },
+    "hi": {
+      "stem": "1960 के दशक के अंत में धान की कौन सी किस्म कम ऊँचाई और अधिक उपज के कारण पंजाब में लोकप्रिय हुई?",
+      "options": [
+        "पीआर 114",
+        "पीआर 106",
+        "आईआर 8",
+        "पीआर 120"
+      ],
+      "explanation": "पंजाब कृषि विश्वविद्यालय की सूची में आईआर 8 का वर्ष 1968 है। बाकी किस्में बाद में आईं।"
+    },
+    "pa": {
+      "stem": "1960 ਦੇ ਦਹਾਕੇ ਦੇ ਅਖੀਰ ਵਿੱਚ ਝੋਨੇ ਦੀ ਕਿਹੜੀ ਕਿਸਮ ਮਧਰੇ ਕੱਦ ਅਤੇ ਵੱਧ ਝਾੜ ਕਾਰਨ ਪੰਜਾਬ ਵਿੱਚ ਹਰਮਨਪਿਆਰੀ ਹੋਈ?",
+      "options": [
+        "ਪੀਆਰ 114",
+        "ਪੀਆਰ 106",
+        "ਆਈਆਰ 8",
+        "ਪੀਆਰ 120"
+      ],
+      "explanation": "ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਸੂਚੀ ਵਿੱਚ ਆਈਆਰ 8 ਦਾ ਸਾਲ 1968 ਹੈ। ਬਾਕੀ ਕਿਸਮਾਂ ਬਾਅਦ ਵਿੱਚ ਆਈਆਂ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 209,
+    "ql": 50,
+    "difficulty": "Hard",
+    "sources": [
+      "gr",
+      "rg"
+    ],
+    "aliases": [
+      "GAP-727"
+    ],
+    "en": {
+      "stem": "In 1976, Punjab released PR 106. What type of rice is it?",
+      "options": [
+        "Coarse-grained rice",
+        "Short-grained aromatic rice",
+        "Aromatic basmati rice",
+        "Fine-grained non-basmati rice"
+      ],
+      "explanation": "PR 106 is a high-yielding non-basmati variety with long, slender grains."
+    },
+    "hi": {
+      "stem": "1976 में पंजाब में जारी पीआर 106 किस तरह के धान की किस्म है?",
+      "options": [
+        "मोटे दाने वाला धान",
+        "छोटे दाने वाला सुगंधित धान",
+        "सुगंधित बासमती",
+        "महीन दाने वाला गैर-बासमती"
+      ],
+      "explanation": "पीआर 106 लंबे और पतले दानों वाली अधिक उपज देने वाली गैर-बासमती किस्म है।"
+    },
+    "pa": {
+      "stem": "1976 ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਜਾਰੀ ਹੋਈ ਪੀਆਰ 106 ਝੋਨੇ ਦੀ ਕਿਸ ਤਰ੍ਹਾਂ ਦੀ ਕਿਸਮ ਹੈ?",
+      "options": [
+        "ਮੋਟੇ ਦਾਣੇ ਵਾਲੀ",
+        "ਛੋਟੇ ਦਾਣੇ ਵਾਲੀ ਖ਼ੁਸ਼ਬੂਦਾਰ ਕਿਸਮ",
+        "ਖ਼ੁਸ਼ਬੂਦਾਰ ਬਾਸਮਤੀ",
+        "ਬਰੀਕ ਦਾਣੇ ਵਾਲੀ ਗ਼ੈਰ-ਬਾਸਮਤੀ"
+      ],
+      "explanation": "ਪੀਆਰ 106 ਲੰਮੇ ਅਤੇ ਪਤਲੇ ਦਾਣਿਆਂ ਵਾਲੀ ਵੱਧ ਝਾੜ ਦੇਣ ਵਾਲੀ ਗ਼ੈਰ-ਬਾਸਮਤੀ ਕਿਸਮ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 210,
+    "ql": 50,
+    "difficulty": "Medium",
+    "sources": [
+      "gk"
+    ],
+    "aliases": [
+      "008"
+    ],
+    "en": {
+      "stem": "Which Indian scientist helped introduce Mexican semi-dwarf wheats and is known as the father of India’s Green Revolution?",
+      "options": [
+        "M. S. Swaminathan",
+        "Verghese Kurien",
+        "R. S. Paroda",
+        "B. P. Pal"
+      ],
+      "explanation": "Swaminathan helped assess the new wheats under Indian conditions. Kurien led the dairy cooperative movement."
+    },
+    "hi": {
+      "stem": "मेक्सिको की अर्धबौनी गेहूँ की किस्मों को भारत में लाने में सहायक किस वैज्ञानिक को भारत की हरित क्रांति का जनक कहा जाता है?",
+      "options": [
+        "एम. एस. स्वामीनाथन",
+        "वर्गीज़ कुरियन",
+        "आर. एस. परोदा",
+        "बी. पी. पाल"
+      ],
+      "explanation": "स्वामीनाथन ने नई किस्मों को भारतीय परिस्थितियों में परखने में मदद की। कुरियन ने डेयरी सहकारी आंदोलन का नेतृत्व किया।"
+    },
+    "pa": {
+      "stem": "ਮੈਕਸੀਕੋ ਦੀਆਂ ਮਧਰੇ ਕੱਦ ਵਾਲੀਆਂ ਕਣਕਾਂ ਭਾਰਤ ਲਿਆਉਣ ਵਿੱਚ ਮਦਦ ਕਰਨ ਵਾਲੇ ਕਿਹੜੇ ਵਿਗਿਆਨੀ ਨੂੰ ਭਾਰਤ ਦੀ ਹਰੀ ਕ੍ਰਾਂਤੀ ਦਾ ਮੋਢੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਐੱਮ. ਐੱਸ. ਸਵਾਮੀਨਾਥਨ",
+        "ਵਰਗੀਜ਼ ਕੁਰੀਅਨ",
+        "ਆਰ. ਐੱਸ. ਪਰੋਦਾ",
+        "ਬੀ. ਪੀ. ਪਾਲ"
+      ],
+      "explanation": "ਸਵਾਮੀਨਾਥਨ ਨੇ ਨਵੀਆਂ ਕਿਸਮਾਂ ਨੂੰ ਭਾਰਤੀ ਹਾਲਾਤ ਵਿੱਚ ਪਰਖਣ ਵਿੱਚ ਮਦਦ ਕੀਤੀ। ਕੁਰੀਅਨ ਨੇ ਦੁੱਧ ਸਹਿਕਾਰੀ ਲਹਿਰ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 211,
+    "ql": 50,
+    "difficulty": "Hard",
+    "sources": [
+      "gr"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which bread wheat variety was the first released for Punjab after PAU was established, according to its history of crop improvement?",
+      "options": [
+        "Sonalika",
+        "C 306",
+        "Kalyan Sona",
+        "PBW 343"
+      ],
+      "explanation": "C 306 was released in 1965 for its grain quality. Kalyan Sona and Sonalika came later."
+    },
+    "hi": {
+      "stem": "पीएयू के फ़सल सुधार इतिहास के अनुसार विश्वविद्यालय की स्थापना के बाद पंजाब के लिए सामान्य गेहूँ की पहली कौन-सी किस्म जारी हुई?",
+      "options": [
+        "सोनालिका",
+        "C 306",
+        "कल्याण सोना",
+        "PBW 343"
+      ],
+      "explanation": "दाने की अच्छी गुणवत्ता वाली सी 306 वर्ष 1965 में जारी हुई। कल्याण सोना और सोनालिका बाद में आईं।"
+    },
+    "pa": {
+      "stem": "ਪੀਏਯੂ ਦੇ ਫ਼ਸਲ ਸੁਧਾਰ ਦੇ ਇਤਿਹਾਸ ਅਨੁਸਾਰ ਯੂਨੀਵਰਸਿਟੀ ਬਣਨ ਮਗਰੋਂ ਪੰਜਾਬ ਲਈ ਆਮ ਕਣਕ ਦੀ ਪਹਿਲੀ ਕਿਹੜੀ ਕਿਸਮ ਜਾਰੀ ਹੋਈ?",
+      "options": [
+        "ਸੋਨਾਲਿਕਾ",
+        "C 306",
+        "ਕਲਿਆਣ ਸੋਨਾ",
+        "PBW 343"
+      ],
+      "explanation": "ਚੰਗੇ ਦਾਣੇ ਵਾਲੀ ਸੀ 306 ਸਾਲ 1965 ਵਿੱਚ ਜਾਰੀ ਹੋਈ। ਕਲਿਆਣ ਸੋਨਾ ਤੇ ਸੋਨਾਲਿਕਾ ਬਾਅਦ ਵਿੱਚ ਆਈਆਂ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 212,
+    "ql": 50,
+    "difficulty": "Easy",
+    "sources": [
+      "grn"
+    ],
+    "aliases": [
+      "010",
+      "040"
+    ],
+    "en": {
+      "stem": "Which two cereals account for Punjab’s reputation as a major supplier of foodgrains to India’s central pool?",
+      "options": [
+        "Paddy and Pearl millet",
+        "Wheat and Gram",
+        "Wheat and Paddy",
+        "Maize and Barley"
+      ],
+      "explanation": "Wheat and rice procurement grew with the spread of high-yielding varieties and irrigation during the Green Revolution."
+    },
+    "hi": {
+      "stem": "केंद्रीय खाद्यान्न भंडार में पंजाब के बड़े योगदान का आधार कौन-से दो अनाज हैं?",
+      "options": [
+        "धान और बाजरा",
+        "गेहूँ और चना",
+        "गेहूँ और धान",
+        "मक्का और जौ"
+      ],
+      "explanation": "हरित क्रांति में अधिक उपज वाली किस्मों और सिंचाई के विस्तार से गेहूँ और चावल की सरकारी खरीद बढ़ी।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਦੇ ਕੇਂਦਰੀ ਅਨਾਜ ਭੰਡਾਰ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਵੱਡੇ ਯੋਗਦਾਨ ਦਾ ਆਧਾਰ ਕਿਹੜੇ ਦੋ ਅਨਾਜ ਹਨ?",
+      "options": [
+        "ਝੋਨਾ ਤੇ ਬਾਜਰਾ",
+        "ਕਣਕ ਤੇ ਛੋਲੇ",
+        "ਕਣਕ ਤੇ ਝੋਨਾ",
+        "ਮੱਕੀ ਤੇ ਜੌਂ"
+      ],
+      "explanation": "ਹਰੀ ਕ੍ਰਾਂਤੀ ਵੇਲੇ ਵੱਧ ਝਾੜ ਵਾਲੀਆਂ ਕਿਸਮਾਂ ਤੇ ਸਿੰਜਾਈ ਦੇ ਪਸਾਰ ਨਾਲ ਕਣਕ ਤੇ ਚੌਲਾਂ ਦੀ ਸਰਕਾਰੀ ਖ਼ਰੀਦ ਵਧੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 213,
+    "ql": 50,
+    "difficulty": "Hard",
+    "sources": [
+      "gr",
+      "uni",
+      "rg",
+      "baj"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match PAU’s establishment and the three Punjab variety releases with their years.\nA. Punjab Agricultural University\nB. C 306\nC. IR 8\nD. PR 106\n\n1. 1968\n2. 1962\n3. 1976\n4. 1965",
+      "options": [
+        "A–4  B–1  C–3  D–2",
+        "A–3  B–1  C–4  D–2",
+        "A–1  B–3  C–2  D–4",
+        "A–2  B–4  C–1  D–3"
+      ],
+      "explanation": "The correct matches are Punjab Agricultural University — 1962, C 306 — 1965, IR 8 — 1968, PR 106 — 1976."
+    },
+    "hi": {
+      "stem": "पीएयू की स्थापना और पंजाब में तीन किस्मों के जारी होने के वर्ष मिलाइए।\nA. पंजाब कृषि विश्वविद्यालय\nB. C 306\nC. IR 8\nD. PR 106\n\n1. 1968\n2. 1962\n3. 1976\n4. 1965",
+      "options": [
+        "A–4  B–1  C–3  D–2",
+        "A–3  B–1  C–4  D–2",
+        "A–1  B–3  C–2  D–4",
+        "A–2  B–4  C–1  D–3"
+      ],
+      "explanation": "सही जोड़ियाँ हैं पंजाब कृषि विश्वविद्यालय — 1962, C 306 — 1965, IR 8 — 1968, PR 106 — 1976।"
+    },
+    "pa": {
+      "stem": "ਪੀਏਯੂ ਦੀ ਸਥਾਪਨਾ ਤੇ ਪੰਜਾਬ ਵਿੱਚ ਤਿੰਨ ਕਿਸਮਾਂ ਜਾਰੀ ਹੋਣ ਦੇ ਸਾਲ ਮਿਲਾਓ।\nA. ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ\nB. C 306\nC. IR 8\nD. PR 106\n\n1. 1968\n2. 1962\n3. 1976\n4. 1965",
+      "options": [
+        "A–4  B–1  C–3  D–2",
+        "A–3  B–1  C–4  D–2",
+        "A–1  B–3  C–2  D–4",
+        "A–2  B–4  C–1  D–3"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ — 1962, C 306 — 1965, IR 8 — 1968, PR 106 — 1976।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 214,
+    "ql": 50,
+    "difficulty": "Hard",
+    "sources": [
+      "borr"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In which year was Norman Borlaug awarded the Nobel Peace Prize for his contribution to food production?",
+      "options": [
+        "1970",
+        "1972",
+        "1965",
+        "1968"
+      ],
+      "explanation": "The 1970 prize recognised work on high-yielding wheat that improved food security in countries including India."
+    },
+    "hi": {
+      "stem": "खाद्य उत्पादन में योगदान के लिए नॉर्मन बोरलॉग को नोबेल शांति पुरस्कार किस वर्ष मिला?",
+      "options": [
+        "1970",
+        "1972",
+        "1965",
+        "1968"
+      ],
+      "explanation": "1970 के पुरस्कार ने अधिक उपज वाली गेहूँ पर उनके काम को मान्यता दी। इससे भारत सहित कई देशों की खाद्य सुरक्षा बेहतर हुई।"
+    },
+    "pa": {
+      "stem": "ਖੁਰਾਕ ਉਤਪਾਦਨ ਵਿੱਚ ਯੋਗਦਾਨ ਲਈ ਨੌਰਮਨ ਬੋਰਲੌਗ ਨੂੰ ਨੋਬਲ ਸ਼ਾਂਤੀ ਪੁਰਸਕਾਰ ਕਿਹੜੇ ਸਾਲ ਮਿਲਿਆ?",
+      "options": [
+        "1970",
+        "1972",
+        "1965",
+        "1968"
+      ],
+      "explanation": "1970 ਦਾ ਇਨਾਮ ਵੱਧ ਝਾੜ ਵਾਲੀ ਕਣਕ ਉੱਤੇ ਉਨ੍ਹਾਂ ਦੇ ਕੰਮ ਲਈ ਮਿਲਿਆ। ਇਸ ਨਾਲ ਭਾਰਤ ਸਮੇਤ ਕਈ ਦੇਸ਼ਾਂ ਵਿੱਚ ਖੁਰਾਕ ਸੁਰੱਖਿਆ ਵਧੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 301,
+    "ql": 51,
+    "difficulty": "Medium",
+    "sources": [
+      "pauCotton"
+    ],
+    "aliases": [
+      "014",
+      "013"
+    ],
+    "en": {
+      "stem": "Which set contains four major cotton-growing districts of south-western Punjab?",
+      "options": [
+        "Ludhiana, Fatehgarh Sahib, SAS Nagar and Patiala",
+        "Amritsar, Tarn Taran, Kapurthala and Jalandhar",
+        "Bathinda, Mansa, Fazilka and Sri Muktsar Sahib",
+        "Pathankot, Rupnagar, Hoshiarpur and Gurdaspur"
+      ],
+      "explanation": "Bathinda, Mansa, Fazilka and Sri Muktsar Sahib form the core of Punjab's cotton belt."
+    },
+    "hi": {
+      "stem": "कौन-सा समूह दक्षिण-पश्चिमी पंजाब के चार प्रमुख कपास उत्पादक जिलों का है?",
+      "options": [
+        "लुधियाना, फतेहगढ़ साहिब, एस.ए.एस. नगर और पटियाला",
+        "अमृतसर, तरनतारन, कपूरथला और जालंधर",
+        "बठिंडा, मानसा, फाजिल्का और श्री मुक्तसर साहिब",
+        "पठानकोट, रूपनगर, होशियारपुर और गुरदासपुर"
+      ],
+      "explanation": "बठिंडा, मानसा, फाजिल्का और श्री मुक्तसर साहिब पंजाब के मुख्य कपास क्षेत्र का हिस्सा हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜਾ ਸਮੂਹ ਦੱਖਣ-ਪੱਛਮੀ ਪੰਜਾਬ ਦੇ ਚਾਰ ਮੁੱਖ ਕਪਾਹ ਉਗਾਉਣ ਵਾਲੇ ਜ਼ਿਲ੍ਹਿਆਂ ਦਾ ਹੈ?",
+      "options": [
+        "ਲੁਧਿਆਣਾ, ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ, ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ ਅਤੇ ਪਟਿਆਲਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ, ਤਰਨ ਤਾਰਨ, ਕਪੂਰਥਲਾ ਅਤੇ ਜਲੰਧਰ",
+        "ਬਠਿੰਡਾ, ਮਾਨਸਾ, ਫ਼ਾਜ਼ਿਲਕਾ ਅਤੇ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+        "ਪਠਾਨਕੋਟ, ਰੂਪਨਗਰ, ਹੁਸ਼ਿਆਰਪੁਰ ਅਤੇ ਗੁਰਦਾਸਪੁਰ"
+      ],
+      "explanation": "ਬਠਿੰਡਾ, ਮਾਨਸਾ, ਫ਼ਾਜ਼ਿਲਕਾ ਅਤੇ ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਕਪਾਹ ਖੇਤਰ ਦਾ ਹਿੱਸਾ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 302,
+    "ql": 51,
+    "difficulty": "Easy",
+    "sources": [
+      "pauSouthwest"
+    ],
+    "aliases": [
+      "015",
+      "301"
+    ],
+    "en": {
+      "stem": "Which district is NOT part of Punjab's core south-western cotton belt?",
+      "options": [
+        "Mansa",
+        "Bathinda",
+        "Fazilka",
+        "Pathankot"
+      ],
+      "explanation": "Pathankot lies in north Punjab, while Bathinda, Mansa and Fazilka are major cotton districts in the southwest."
+    },
+    "hi": {
+      "stem": "निम्न में से कौन-सा जिला पंजाब के मुख्य दक्षिण-पश्चिमी कपास क्षेत्र का हिस्सा नहीं है?",
+      "options": [
+        "मानसा",
+        "बठिंडा",
+        "फाजिल्का",
+        "पठानकोट"
+      ],
+      "explanation": "पठानकोट उत्तर पंजाब में है, जबकि बठिंडा, मानसा और फाजिल्का प्रमुख कपास उत्पादक जिलों में आते हैं।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਜ਼ਿਲ੍ਹਾ ਪੰਜਾਬ ਦੇ ਮੁੱਖ ਦੱਖਣ-ਪੱਛਮੀ ਕਪਾਹ ਖੇਤਰ ਦਾ ਹਿੱਸਾ ਨਹੀਂ ਹੈ?",
+      "options": [
+        "ਮਾਨਸਾ",
+        "ਬਠਿੰਡਾ",
+        "ਫ਼ਾਜ਼ਿਲਕਾ",
+        "ਪਠਾਨਕੋਟ"
+      ],
+      "explanation": "ਪਠਾਨਕੋਟ ਉੱਤਰੀ ਪੰਜਾਬ ਵਿੱਚ ਹੈ, ਜਦਕਿ ਬਠਿੰਡਾ, ਮਾਨਸਾ ਅਤੇ ਫ਼ਾਜ਼ਿਲਕਾ ਮੁੱਖ ਕਪਾਹ ਉਗਾਉਣ ਵਾਲੇ ਜ਼ਿਲ੍ਹੇ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 303,
+    "ql": 51,
+    "difficulty": "Hard",
+    "sources": [
+      "c1"
+    ],
+    "aliases": [
+      "034"
+    ],
+    "en": {
+      "stem": "PAU Bt 1 was developed for which crop?",
+      "options": [
+        "Sugarcane",
+        "Cotton",
+        "Rice",
+        "Wheat"
+      ],
+      "explanation": "PAU lists PAU Bt 1 under American cotton, the group locally called narma. Its Bt trait targets certain bollworms."
+    },
+    "hi": {
+      "stem": "पी.ए.यू. बी.टी. 1 किस फसल के लिए विकसित की गई थी?",
+      "options": [
+        "गन्ना",
+        "कपास",
+        "धान",
+        "गेहूँ"
+      ],
+      "explanation": "पीएयू बीटी 1 अमेरिकी कपास यानी नरमा की किस्म है। इसका बीटी गुण कुछ सुंडियों से बचाव देता है।"
+    },
+    "pa": {
+      "stem": "ਪੀ.ਏ.ਯੂ. ਬੀ.ਟੀ. 1 ਕਿਸ ਫ਼ਸਲ ਲਈ ਵਿਕਸਤ ਕੀਤੀ ਗਈ ਸੀ?",
+      "options": [
+        "ਗੰਨਾ",
+        "ਕਪਾਹ",
+        "ਝੋਨਾ",
+        "ਕਣਕ"
+      ],
+      "explanation": "ਪੀਏਯੂ ਬੀਟੀ 1 ਨਰਮੇ ਦੀ ਕਿਸਮ ਹੈ। ਇਸ ਦਾ ਬੀਟੀ ਗੁਣ ਕੁਝ ਸੁੰਡੀਆਂ ਤੋਂ ਬਚਾਅ ਕਰਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 304,
+    "ql": 51,
+    "difficulty": "Medium",
+    "sources": [
+      "cot"
+    ],
+    "aliases": [
+      "036"
+    ],
+    "en": {
+      "stem": "Which sap-sucking pest caused extensive losses in Punjab’s cotton belt in 2015?",
+      "options": [
+        "Jassid",
+        "Pink bollworm",
+        "Whitefly",
+        "Thrips"
+      ],
+      "explanation": "Whitefly reached epidemic levels in 2015. It feeds on the underside of cotton leaves and weakens the plant."
+    },
+    "hi": {
+      "stem": "2015 में पंजाब के कपास क्षेत्र में किस रस चूसने वाले कीट ने भारी नुकसान किया?",
+      "options": [
+        "हरा तेला",
+        "गुलाबी सुंडी",
+        "सफ़ेद मक्खी",
+        "थ्रिप्स"
+      ],
+      "explanation": "2015 में सफ़ेद मक्खी का प्रकोप बहुत बढ़ गया था। यह पत्तियों की निचली सतह से रस चूसकर पौधा कमज़ोर करती है।"
+    },
+    "pa": {
+      "stem": "2015 ਵਿੱਚ ਪੰਜਾਬ ਦੀ ਨਰਮਾ ਪੱਟੀ ਵਿੱਚ ਕਿਹੜੇ ਰਸ ਚੂਸਣ ਵਾਲੇ ਕੀੜੇ ਨੇ ਭਾਰੀ ਨੁਕਸਾਨ ਕੀਤਾ?",
+      "options": [
+        "ਹਰਾ ਤੇਲਾ",
+        "ਗੁਲਾਬੀ ਸੁੰਡੀ",
+        "ਚਿੱਟੀ ਮੱਖੀ",
+        "ਥ੍ਰਿਪਸ"
+      ],
+      "explanation": "2015 ਵਿੱਚ ਚਿੱਟੀ ਮੱਖੀ ਦਾ ਹਮਲਾ ਬਹੁਤ ਵਧ ਗਿਆ ਸੀ। ਇਹ ਪੱਤਿਆਂ ਦੇ ਹੇਠਲੇ ਪਾਸੇ ਤੋਂ ਰਸ ਚੂਸ ਕੇ ਬੂਟਾ ਕਮਜ਼ੋਰ ਕਰਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 305,
+    "ql": 51,
+    "difficulty": "Easy",
+    "sources": [
+      "cotn",
+      "c1"
+    ],
+    "aliases": [
+      "042"
+    ],
+    "en": {
+      "stem": "In Punjab’s cotton markets, which fibre crop is called ‘narma’?",
+      "options": [
+        "Jute",
+        "American cotton",
+        "Flax",
+        "Desi cotton"
+      ],
+      "explanation": "Narma refers to American cotton. Farmers distinguish it from desi cotton, commonly called kapah."
+    },
+    "hi": {
+      "stem": "पंजाब की मंडियों में किस रेशेदार फ़सल को ‘नरमा’ कहते हैं?",
+      "options": [
+        "पटसन",
+        "अमेरिकी कपास",
+        "अलसी",
+        "देसी कपास"
+      ],
+      "explanation": "नरमा अमेरिकी कपास है। किसान देसी कपास को आम तौर पर कपाह कहते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀਆਂ ਮੰਡੀਆਂ ਵਿੱਚ ‘ਨਰਮਾ’ ਕਿਸ ਰੇਸ਼ੇ ਵਾਲੀ ਫ਼ਸਲ ਨੂੰ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਪਟਸਨ",
+        "ਅਮਰੀਕੀ ਕਪਾਹ",
+        "ਅਲਸੀ",
+        "ਦੇਸੀ ਕਪਾਹ"
+      ],
+      "explanation": "ਨਰਮਾ ਅਮਰੀਕੀ ਕਪਾਹ ਹੈ। ਕਿਸਾਨ ਦੇਸੀ ਕਿਸਮ ਨੂੰ ਆਮ ਤੌਰ ’ਤੇ ਕਪਾਹ ਆਖਦੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 306,
+    "ql": 51,
+    "difficulty": "Hard",
+    "sources": [
+      "c2"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "A cotton flower remains partly closed because its petals are tied together. Which pest causes this rosette symptom?",
+      "options": [
+        "Thrips",
+        "Whitefly",
+        "Jassid",
+        "Pink bollworm"
+      ],
+      "explanation": "Pink bollworm larvae bind the petals together. The damaged flower takes on a rosette shape."
+    },
+    "hi": {
+      "stem": "कपास के फूल की पंखुड़ियाँ आपस में जुड़ने से फूल पूरा नहीं खुलता। यह रोसेट लक्षण किस कीट का है?",
+      "options": [
+        "थ्रिप्स",
+        "सफ़ेद मक्खी",
+        "हरा तेला",
+        "गुलाबी सुंडी"
+      ],
+      "explanation": "गुलाबी सुंडी पंखुड़ियों को जोड़ देती है। इससे फूल का आकार गुलाब जैसा हो जाता है।"
+    },
+    "pa": {
+      "stem": "ਨਰਮੇ ਦੇ ਫੁੱਲ ਦੀਆਂ ਪੱਤੀਆਂ ਜੁੜਨ ਕਰਕੇ ਫੁੱਲ ਪੂਰਾ ਨਹੀਂ ਖੁੱਲ੍ਹਦਾ। ਇਹ ਗੁਲਾਬ ਵਰਗਾ ਫੁੱਲ ਕਿਸ ਕੀੜੇ ਦੇ ਹਮਲੇ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ?",
+      "options": [
+        "ਥ੍ਰਿਪਸ",
+        "ਚਿੱਟੀ ਮੱਖੀ",
+        "ਹਰਾ ਤੇਲਾ",
+        "ਗੁਲਾਬੀ ਸੁੰਡੀ"
+      ],
+      "explanation": "ਗੁਲਾਬੀ ਸੁੰਡੀ ਫੁੱਲ ਦੀਆਂ ਪੱਤੀਆਂ ਜੋੜ ਦਿੰਦੀ ਹੈ। ਇਸ ਕਰਕੇ ਫੁੱਲ ਗੁਲਾਬ ਵਰਗਾ ਦਿਸਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 307,
+    "ql": 51,
+    "difficulty": "Medium",
+    "sources": [
+      "cot4"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which operation separates cotton fibre from seed after the crop reaches a processing unit?",
+      "options": [
+        "Ginning",
+        "Spinning",
+        "Weaving",
+        "Carding"
+      ],
+      "explanation": "Ginning separates lint from cottonseed. Spinning comes later and converts the fibre into yarn."
+    },
+    "hi": {
+      "stem": "कारखाने में कच्ची कपास के रेशे को बीज से अलग करने की प्रक्रिया क्या कहलाती है?",
+      "options": [
+        "ओटाई",
+        "कताई",
+        "बुनाई",
+        "धुनाई"
+      ],
+      "explanation": "ओटाई में रुई और बिनौले अलग होते हैं। बाद में कताई से रुई का धागा बनता है।"
+    },
+    "pa": {
+      "stem": "ਕਾਰਖਾਨੇ ਵਿੱਚ ਕਪਾਹ ਦਾ ਰੇਸ਼ਾ ਵੜੇਵਿਆਂ ਤੋਂ ਵੱਖ ਕਰਨ ਦੀ ਕਿਰਿਆ ਕੀ ਅਖਵਾਉਂਦੀ ਹੈ?",
+      "options": [
+        "ਵੇਲਾਈ",
+        "ਕਤਾਈ",
+        "ਬੁਣਾਈ",
+        "ਪਿੰਜਾਈ"
+      ],
+      "explanation": "ਵੇਲਾਈ ਨਾਲ ਰੂੰ ਤੇ ਵੜੇਵੇਂ ਵੱਖ ਹੁੰਦੇ ਹਨ। ਬਾਅਦ ਵਿੱਚ ਕਤਾਈ ਨਾਲ ਰੂੰ ਦਾ ਧਾਗਾ ਬਣਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 308,
+    "ql": 51,
+    "difficulty": "Hard",
+    "sources": [
+      "c1"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which pair does PAU list under desi cotton varieties?",
+      "options": [
+        "LD 949 and PAU Bt 1",
+        "F 2228 and LD 1019",
+        "LD 1019 and LD 949",
+        "F 2383 and F 2228"
+      ],
+      "explanation": "LD 1019 and LD 949 are desi cotton varieties. F 2228, F 2383 and PAU Bt 1 belong to American cotton."
+    },
+    "hi": {
+      "stem": "पीएयू की सूची में दोनों किस्में देसी कपास की किस जोड़ी में हैं?",
+      "options": [
+        "LD 949 और PAU Bt 1",
+        "F 2228 और LD 1019",
+        "LD 1019 और LD 949",
+        "F 2383 और F 2228"
+      ],
+      "explanation": "एलडी 1019 और एलडी 949 देसी कपास की हैं। एफ 2228, एफ 2383 और पीएयू बीटी 1 अमेरिकी कपास की हैं।"
+    },
+    "pa": {
+      "stem": "ਪੀਏਯੂ ਦੀ ਸੂਚੀ ਅਨੁਸਾਰ ਕਿਹੜੀ ਜੋੜੀ ਦੀਆਂ ਦੋਵੇਂ ਕਿਸਮਾਂ ਦੇਸੀ ਕਪਾਹ ਦੀਆਂ ਹਨ?",
+      "options": [
+        "LD 949 ਤੇ PAU Bt 1",
+        "F 2228 ਤੇ LD 1019",
+        "LD 1019 ਤੇ LD 949",
+        "F 2383 ਤੇ F 2228"
+      ],
+      "explanation": "ਐੱਲਡੀ 1019 ਤੇ ਐੱਲਡੀ 949 ਦੇਸੀ ਕਪਾਹ ਦੀਆਂ ਹਨ। ਐੱਫ 2228, ਐੱਫ 2383 ਤੇ ਪੀਏਯੂ ਬੀਟੀ 1 ਨਰਮੇ ਦੀਆਂ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 309,
+    "ql": 51,
+    "difficulty": "Easy",
+    "sources": [
+      "pauSouthwest"
+    ],
+    "aliases": [
+      "016",
+      "CP002-Q253"
+    ],
+    "en": {
+      "stem": "Which district contains the agricultural trading centre of Abohar?",
+      "options": [
+        "Mansa",
+        "Bathinda",
+        "Sri Muktsar Sahib",
+        "Fazilka"
+      ],
+      "explanation": "Abohar is a tehsil of Fazilka district in the south-western cotton and citrus belt."
+    },
+    "hi": {
+      "stem": "अबोहर की कृषि मंडी किस ज़िले में है?",
+      "options": [
+        "मानसा",
+        "बठिंडा",
+        "श्री मुक्तसर साहिब",
+        "फ़ाज़िल्का"
+      ],
+      "explanation": "अबोहर दक्षिण-पश्चिम की कपास और नींबूवर्गीय फलों की पट्टी में फ़ाज़िल्का ज़िले की तहसील है।"
+    },
+    "pa": {
+      "stem": "ਅਬੋਹਰ ਦੀ ਖੇਤੀ ਮੰਡੀ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਮਾਨਸਾ",
+        "ਬਠਿੰਡਾ",
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ",
+        "ਫ਼ਾਜ਼ਿਲਕਾ"
+      ],
+      "explanation": "ਅਬੋਹਰ ਦੱਖਣ-ਪੱਛਮ ਦੀ ਨਰਮਾ ਤੇ ਕਿੰਨੂ ਪੱਟੀ ਵਿੱਚ ਫ਼ਾਜ਼ਿਲਕਾ ਜ਼ਿਲ੍ਹੇ ਦੀ ਤਹਿਸੀਲ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 310,
+    "ql": 51,
+    "difficulty": "Hard",
+    "sources": [
+      "c1",
+      "cot"
+    ],
+    "aliases": [
+      "036"
+    ],
+    "en": {
+      "stem": "I. PAU Bt 1 belongs to the American cotton group.\nII. The 2015 cotton losses in Punjab were caused mainly by a fungal disease.\nWhich statements are correct?",
+      "options": [
+        "I only",
+        "II only",
+        "Both I and II",
+        "Neither I nor II"
+      ],
+      "explanation": "PAU lists its Bt 1 variety under American cotton. Whitefly, a sap-sucking insect, caused the 2015 outbreak."
+    },
+    "hi": {
+      "stem": "I. पीएयू बीटी 1 अमेरिकी कपास समूह की है।\nII. 2015 में पंजाब में कपास का भारी नुकसान मुख्यतः फफूंद रोग से हुआ।\nकौन-से कथन सही हैं?",
+      "options": [
+        "केवल I",
+        "केवल II",
+        "I और II दोनों",
+        "न I, न II"
+      ],
+      "explanation": "पीएयू की सूची में बीटी 1 अमेरिकी कपास है। 2015 में रस चूसने वाली सफ़ेद मक्खी का प्रकोप था।"
+    },
+    "pa": {
+      "stem": "I. ਪੀਏਯੂ ਬੀਟੀ 1 ਨਰਮੇ ਦੀ ਕਿਸਮ ਹੈ।\nII. 2015 ਵਿੱਚ ਪੰਜਾਬ ਵਿੱਚ ਨਰਮੇ ਦਾ ਭਾਰੀ ਨੁਕਸਾਨ ਮੁੱਖ ਤੌਰ ’ਤੇ ਉੱਲੀ ਰੋਗ ਕਾਰਨ ਹੋਇਆ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "ਸਿਰਫ਼ II",
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਨਾ I ਤੇ ਨਾ II"
+      ],
+      "explanation": "ਪੀਏਯੂ ਦੀ ਸੂਚੀ ਵਿੱਚ ਬੀਟੀ 1 ਨਰਮਾ ਹੈ। 2015 ਵਿੱਚ ਰਸ ਚੂਸਣ ਵਾਲੀ ਚਿੱਟੀ ਮੱਖੀ ਦਾ ਹਮਲਾ ਹੋਇਆ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 311,
+    "ql": 51,
+    "difficulty": "Hard",
+    "sources": [
+      "c1",
+      "baj",
+      "r1",
+      "veg"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match these Punjab cultivar codes with the crops they represent.\nA. LD 1019\nB. HB 1\nC. PL 891\nD. PTH-2\n\n1. Tomato\n2. Barley\n3. Cotton\n4. Pearl millet",
+      "options": [
+        "A–1  B–2  C–4  D–3",
+        "A–3  B–4  C–2  D–1",
+        "A–2  B–1  C–3  D–4",
+        "A–4  B–2  C–1  D–3"
+      ],
+      "explanation": "The correct matches are LD 1019 — Cotton, HB 1 — Pearl millet, PL 891 — Barley, PTH-2 — Tomato."
+    },
+    "hi": {
+      "stem": "पंजाब की इन किस्मों का उनकी फ़सलों से मिलान कीजिए।\nA. LD 1019\nB. HB 1\nC. PL 891\nD. PTH-2\n\n1. टमाटर\n2. जौ\n3. कपास\n4. बाजरा",
+      "options": [
+        "A–1  B–2  C–4  D–3",
+        "A–3  B–4  C–2  D–1",
+        "A–2  B–1  C–3  D–4",
+        "A–4  B–2  C–1  D–3"
+      ],
+      "explanation": "सही जोड़ियाँ हैं LD 1019 — कपास, HB 1 — बाजरा, PL 891 — जौ, PTH-2 — टमाटर।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀਆਂ ਇਨ੍ਹਾਂ ਕਿਸਮਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੀਆਂ ਫ਼ਸਲਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. LD 1019\nB. HB 1\nC. PL 891\nD. PTH-2\n\n1. ਟਮਾਟਰ\n2. ਜੌਂ\n3. ਕਪਾਹ\n4. ਬਾਜਰਾ",
+      "options": [
+        "A–1  B–2  C–4  D–3",
+        "A–3  B–4  C–2  D–1",
+        "A–2  B–1  C–3  D–4",
+        "A–4  B–2  C–1  D–3"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ LD 1019 — ਕਪਾਹ, HB 1 — ਬਾਜਰਾ, PL 891 — ਜੌਂ, PTH-2 — ਟਮਾਟਰ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 312,
+    "ql": 51,
+    "difficulty": "Hard",
+    "sources": [
+      "cot4"
+    ],
+    "aliases": [
+      "307"
+    ],
+    "en": {
+      "stem": "Which sequence follows the fibre from a Punjab cotton field to a weaving unit?",
+      "options": [
+        "Cotton lint → Seed cotton → Yarn → Fabric",
+        "Seed cotton → Yarn → Cotton lint → Fabric",
+        "Seed cotton → Cotton lint → Yarn → Fabric",
+        "Seed cotton → Cottonseed → Yarn → Fabric"
+      ],
+      "explanation": "Ginning removes the seeds. Spinning turns lint into yarn and weaving turns yarn into fabric."
+    },
+    "hi": {
+      "stem": "पंजाब के कपास के खेत से बुनाई इकाई तक रेशे का सही क्रम क्या है?",
+      "options": [
+        "रुई → कच्ची कपास → धागा → कपड़ा",
+        "कच्ची कपास → धागा → रुई → कपड़ा",
+        "कच्ची कपास → रुई → धागा → कपड़ा",
+        "कच्ची कपास → बिनौला → धागा → कपड़ा"
+      ],
+      "explanation": "ओटाई से बिनौले अलग होते हैं। कताई से रुई का धागा और बुनाई से धागे का कपड़ा बनता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਨਰਮੇ ਦੇ ਖੇਤ ਤੋਂ ਬੁਣਾਈ ਤੱਕ ਰੇਸ਼ਾ ਕਿਹੜੇ ਕ੍ਰਮ ਵਿੱਚ ਬਦਲਦਾ ਹੈ?",
+      "options": [
+        "ਰੂੰ → ਚੁਗੀ ਕਪਾਹ → ਧਾਗਾ → ਕੱਪੜਾ",
+        "ਚੁਗੀ ਕਪਾਹ → ਧਾਗਾ → ਰੂੰ → ਕੱਪੜਾ",
+        "ਚੁਗੀ ਕਪਾਹ → ਰੂੰ → ਧਾਗਾ → ਕੱਪੜਾ",
+        "ਚੁਗੀ ਕਪਾਹ → ਵੜੇਵੇਂ → ਧਾਗਾ → ਕੱਪੜਾ"
+      ],
+      "explanation": "ਵੇਲਾਈ ਨਾਲ ਵੜੇਵੇਂ ਵੱਖ ਹੁੰਦੇ ਹਨ। ਕਤਾਈ ਨਾਲ ਰੂੰ ਦਾ ਧਾਗਾ ਤੇ ਬੁਣਾਈ ਨਾਲ ਧਾਗੇ ਦਾ ਕੱਪੜਾ ਬਣਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 401,
+    "ql": 52,
+    "difficulty": "Hard",
+    "sources": [
+      "pauRabi",
+      "pauKharif"
+    ],
+    "aliases": [
+      "024"
+    ],
+    "en": {
+      "stem": "Consider the following statements:\nI. Maize is an important Kharif crop.\nII. Gram is mainly a Kharif pulse in Punjab.\nIII. Rapeseed-mustard is a Rabi oilseed.\nWhich of the statements given above are correct?",
+      "options": [
+        "I and II only",
+        "II and III only",
+        "I, II and III",
+        "I and III only"
+      ],
+      "explanation": "Gram and mustard are both Rabi crops. Gram is a pulse and mustard is an oilseed. Maize is an important Kharif cereal."
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार करें:\nⅠ. मक्का एक महत्त्वपूर्ण खरीफ फसल है।\nⅡ. पंजाब में चना मुख्यतः खरीफ की दलहन है।\nⅢ. सरसों–तोरिया रबी तिलहन हैं।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+      "options": [
+        "केवल Ⅰ और Ⅱ",
+        "केवल Ⅱ और Ⅲ",
+        "Ⅰ, Ⅱ और Ⅲ",
+        "केवल Ⅰ और Ⅲ"
+      ],
+      "explanation": "चना और सरसों दोनों रबी की फसलें हैं। चना दलहन और सरसों तिलहन है। मक्का खरीफ की प्रमुख अनाज फसल है।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nⅠ. ਮੱਕੀ ਇੱਕ ਅਹਿਮ ਸਾਉਣੀ ਦੀ ਫ਼ਸਲ ਹੈ।\nⅡ. ਪੰਜਾਬ ਵਿੱਚ ਛੋਲੇ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਸਾਉਣੀ ਦੀ ਦਾਲ ਵਾਲੀ ਫ਼ਸਲ ਹਨ।\nⅢ. ਸਰ੍ਹੋਂ–ਤੋਰੀਆ ਹਾੜ੍ਹੀ ਦੀਆਂ ਤੇਲ ਬੀਜ ਫ਼ਸਲਾਂ ਹਨ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ Ⅰ ਅਤੇ Ⅱ",
+        "ਸਿਰਫ਼ Ⅱ ਅਤੇ Ⅲ",
+        "Ⅰ, Ⅱ ਅਤੇ Ⅲ",
+        "ਸਿਰਫ਼ Ⅰ ਅਤੇ Ⅲ"
+      ],
+      "explanation": "ਛੋਲੇ ਅਤੇ ਸਰ੍ਹੋਂ ਦੋਵੇਂ ਹਾੜ੍ਹੀ ਦੀਆਂ ਫ਼ਸਲਾਂ ਹਨ। ਛੋਲੇ ਦਾਲਾਂ ਵਿੱਚ ਅਤੇ ਸਰ੍ਹੋਂ ਤੇਲ ਬੀਜਾਂ ਵਿੱਚ ਆਉਂਦੀ ਹੈ। ਮੱਕੀ ਸਾਉਣੀ ਦੀ ਮੁੱਖ ਅਨਾਜ ਫ਼ਸਲ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 402,
+    "ql": 52,
+    "difficulty": "Easy",
+    "sources": [
+      "pauMaizeKandi",
+      "maiz"
+    ],
+    "aliases": [
+      "005",
+      "019"
+    ],
+    "en": {
+      "stem": "For which Kharif cereal does PAU recommend PMH hybrids for Punjab’s Kandi belt?",
+      "options": [
+        "Barley",
+        "Paddy",
+        "Maize",
+        "Wheat"
+      ],
+      "explanation": "PMH denotes Punjab maize hybrids. PAU distinguishes varieties suited to rainfed foothills from those requiring assured irrigation."
+    },
+    "hi": {
+      "stem": "पंजाब के कंडी क्षेत्र के लिए पीएयू किस खरीफ़ अनाज की पीएमएच संकर किस्में सुझाता है?",
+      "options": [
+        "जौ",
+        "धान",
+        "मक्का",
+        "गेहूँ"
+      ],
+      "explanation": "पीएमएच पंजाब की संकर मक्का किस्में हैं। वर्षा आधारित तलहटी और सुनिश्चित सिंचाई वाले खेतों के लिए किस्मों का चयन अलग होता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਕੰਢੀ ਇਲਾਕੇ ਲਈ ਪੀਏਯੂ ਸਾਉਣੀ ਦੇ ਕਿਹੜੇ ਅਨਾਜ ਦੀਆਂ ਪੀਐੱਮਐੱਚ ਹਾਈਬ੍ਰਿਡ ਕਿਸਮਾਂ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਕਰਦੀ ਹੈ?",
+      "options": [
+        "ਜੌਂ",
+        "ਝੋਨਾ",
+        "ਮੱਕੀ",
+        "ਕਣਕ"
+      ],
+      "explanation": "ਪੀਐੱਮਐੱਚ ਪੰਜਾਬ ਦੀਆਂ ਹਾਈਬ੍ਰਿਡ ਮੱਕੀਆਂ ਹਨ। ਬਰਾਨੀ ਕੰਢੀ ਖੇਤਰ ਤੇ ਪੱਕੀ ਸਿੰਜਾਈ ਵਾਲੇ ਖੇਤਾਂ ਲਈ ਕਿਸਮਾਂ ਦੀ ਚੋਣ ਵੱਖ ਹੁੰਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 403,
+    "ql": 52,
+    "difficulty": "Easy",
+    "sources": [
+      "sug"
+    ],
+    "aliases": [
+      "020"
+    ],
+    "en": {
+      "stem": "Which commercial crop supplies stalk juice for making both gur and refined sugar in Punjab?",
+      "options": [
+        "Sugarcane",
+        "Groundnut",
+        "Maize",
+        "Cotton"
+      ],
+      "explanation": "Sugarcane stalks are crushed to extract juice. Boiling concentrates the juice for gur, while mills separate sugar crystals."
+    },
+    "hi": {
+      "stem": "पंजाब में किस नकदी फ़सल के तने के रस से गुड़ और चीनी दोनों बनते हैं?",
+      "options": [
+        "गन्ना",
+        "मूँगफली",
+        "मक्का",
+        "कपास"
+      ],
+      "explanation": "गन्ने की पेराई से रस निकलता है। उसे गाढ़ा करके गुड़ बनता है और मिलों में चीनी के कण अलग किए जाते हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਕਿਹੜੀ ਨਕਦੀ ਫ਼ਸਲ ਦੇ ਤਣੇ ਦਾ ਰਸ ਕੱਢ ਕੇ ਗੁੜ ਤੇ ਖੰਡ ਦੋਵੇਂ ਬਣਾਏ ਜਾਂਦੇ ਹਨ?",
+      "options": [
+        "ਗੰਨਾ",
+        "ਮੂੰਗਫਲੀ",
+        "ਮੱਕੀ",
+        "ਕਪਾਹ"
+      ],
+      "explanation": "ਗੰਨਾ ਪੀੜ ਕੇ ਰਸ ਕੱਢਿਆ ਜਾਂਦਾ ਹੈ। ਰਸ ਕਾੜ੍ਹ ਕੇ ਗੁੜ ਬਣਦਾ ਹੈ ਤੇ ਮਿੱਲਾਂ ਵਿੱਚ ਖੰਡ ਦੇ ਦਾਣੇ ਵੱਖ ਕੀਤੇ ਜਾਂਦੇ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 404,
+    "ql": 52,
+    "difficulty": "Medium",
+    "sources": [
+      "sug"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "A grower harvests sugarcane and lets a second stand develop from the remaining stubble. What is this next crop called?",
+      "options": [
+        "Mixed crop",
+        "Ratoon crop",
+        "Catch crop",
+        "Cover crop"
+      ],
+      "explanation": "A ratoon develops from buds on the old stubble. It saves the need to plant fresh cane setts."
+    },
+    "hi": {
+      "stem": "गन्ना काटने के बाद किसान बचे ठूँठों से अगली फ़सल लेता है। इसे क्या कहते हैं?",
+      "options": [
+        "मिश्रित फ़सल",
+        "पेड़ी फ़सल",
+        "अंतराल फ़सल",
+        "आवरण फ़सल"
+      ],
+      "explanation": "पेड़ी पुराने ठूँठ की कलियों से निकलती है। इसके लिए गन्ने के नए टुकड़े नहीं बोने पड़ते।"
+    },
+    "pa": {
+      "stem": "ਗੰਨਾ ਵੱਢਣ ਮਗਰੋਂ ਕਿਸਾਨ ਬਚੇ ਮੁੱਢਾਂ ਤੋਂ ਅਗਲੀ ਫ਼ਸਲ ਲੈਂਦਾ ਹੈ। ਇਸ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਹਨ?",
+      "options": [
+        "ਰਲਵੀਂ ਫ਼ਸਲ",
+        "ਮੁੱਢੀ ਫ਼ਸਲ",
+        "ਵਿਚਕਾਰਲੀ ਫ਼ਸਲ",
+        "ਢਕਵੀਂ ਫ਼ਸਲ"
+      ],
+      "explanation": "ਮੁੱਢੀ ਫ਼ਸਲ ਪੁਰਾਣੇ ਮੁੱਢਾਂ ਦੀਆਂ ਅੱਖਾਂ ਤੋਂ ਫੁੱਟਦੀ ਹੈ। ਇਸ ਲਈ ਗੰਨੇ ਦੀਆਂ ਨਵੀਆਂ ਗੁੱਲੀਆਂ ਨਹੀਂ ਬੀਜਣੀਆਂ ਪੈਂਦੀਆਂ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 405,
+    "ql": 52,
+    "difficulty": "Medium",
+    "sources": [
+      "pulse"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which pulse has a short-duration variety called SML 668 that can fit between wheat harvest and paddy transplanting?",
+      "options": [
+        "Green gram",
+        "Gram",
+        "Lentil",
+        "Pigeon pea"
+      ],
+      "explanation": "SML 668 is summer green gram. It matures in about 60 days, fitting the short gap between cereals."
+    },
+    "hi": {
+      "stem": "किस दलहन की कम अवधि वाली एसएमएल 668 किस्म गेहूँ की कटाई और धान की रोपाई के बीच उगाई जा सकती है?",
+      "options": [
+        "मूँग",
+        "चना",
+        "मसूर",
+        "अरहर"
+      ],
+      "explanation": "एसएमएल 668 गर्मी की मूँग है। लगभग 60 दिन में पकने के कारण यह दोनों अनाजों के बीच उग सकती है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਦਾਲ ਦੀ ਘੱਟ ਸਮੇਂ ਵਾਲੀ ਐੱਸਐੱਮਐੱਲ 668 ਕਿਸਮ ਕਣਕ ਦੀ ਵਾਢੀ ਤੇ ਝੋਨਾ ਲਾਉਣ ਵਿਚਕਾਰ ਬੀਜੀ ਜਾ ਸਕਦੀ ਹੈ?",
+      "options": [
+        "ਮੂੰਗੀ",
+        "ਛੋਲੇ",
+        "ਮਸਰ",
+        "ਅਰਹਰ"
+      ],
+      "explanation": "ਐੱਸਐੱਮਐੱਲ 668 ਗਰਮੀ ਦੀ ਮੂੰਗੀ ਹੈ। ਇਹ ਲਗਭਗ 60 ਦਿਨਾਂ ਵਿੱਚ ਪੱਕ ਜਾਂਦੀ ਹੈ ਤੇ ਦੋਵਾਂ ਫ਼ਸਲਾਂ ਵਿਚਕਾਰ ਆ ਜਾਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 406,
+    "ql": 52,
+    "difficulty": "Medium",
+    "sources": [
+      "oils"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "GSC 6 and GSC 7 belong to which oilseed crop in PAU’s Rabi recommendations?",
+      "options": [
+        "Groundnut",
+        "Raya (Indian mustard)",
+        "Sunflower",
+        "Gobhi sarson"
+      ],
+      "explanation": "Both are canola-quality gobhi sarson varieties. RLC 3 belongs to raya."
+    },
+    "hi": {
+      "stem": "पीएयू की रबी सिफ़ारिशों में जीएससी 6 और जीएससी 7 किस तिलहन की किस्में हैं?",
+      "options": [
+        "मूँगफली",
+        "राया (भारतीय सरसों)",
+        "सूरजमुखी",
+        "गोभी सरसों"
+      ],
+      "explanation": "दोनों कैनोला गुणवत्ता वाली गोभी सरसों की किस्में हैं। आरएलसी 3 राया की किस्म है।"
+    },
+    "pa": {
+      "stem": "ਪੀਏਯੂ ਦੀਆਂ ਹਾੜ੍ਹੀ ਦੀਆਂ ਸਿਫ਼ਾਰਸ਼ਾਂ ਵਿੱਚ ਜੀਐੱਸਸੀ 6 ਤੇ ਜੀਐੱਸਸੀ 7 ਕਿਹੜੀ ਤੇਲ ਬੀਜ ਫ਼ਸਲ ਦੀਆਂ ਕਿਸਮਾਂ ਹਨ?",
+      "options": [
+        "ਮੂੰਗਫਲੀ",
+        "ਰਾਇਆ",
+        "ਸੂਰਜਮੁਖੀ",
+        "ਗੋਭੀ ਸਰ੍ਹੋਂ"
+      ],
+      "explanation": "ਦੋਵੇਂ ਕੈਨੋਲਾ ਗੁਣਵੱਤਾ ਵਾਲੀ ਗੋਭੀ ਸਰ੍ਹੋਂ ਦੀਆਂ ਕਿਸਮਾਂ ਹਨ। ਆਰਐੱਲਸੀ 3 ਰਾਏ ਦੀ ਕਿਸਮ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 407,
+    "ql": 52,
+    "difficulty": "Hard",
+    "sources": [
+      "oils"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which canola-quality gobhi sarson hybrid was released in 2024 for timely sown irrigated conditions in Punjab?",
+      "options": [
+        "RLC 3",
+        "PGSH 2155",
+        "GSC 6",
+        "GSC 7"
+      ],
+      "explanation": "PAU lists PGSH 2155 as the 2024 hybrid. GSC 6 and GSC 7 are varieties rather than this hybrid."
+    },
+    "hi": {
+      "stem": "पंजाब में समय पर बुवाई और सिंचित दशाओं के लिए 2024 में गोभी सरसों का कौन-सा कैनोला संकर जारी हुआ?",
+      "options": [
+        "RLC 3",
+        "PGSH 2155",
+        "GSC 6",
+        "GSC 7"
+      ],
+      "explanation": "पीएयू ने पीजीएसएच 2155 को 2024 के संकर के रूप में दर्ज किया है। जीएससी 6 और जीएससी 7 अलग किस्में हैं।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਸਮੇਂ ਸਿਰ ਬਿਜਾਈ ਤੇ ਸਿੰਜਾਈ ਵਾਲੇ ਖੇਤਾਂ ਲਈ 2024 ਵਿੱਚ ਗੋਭੀ ਸਰ੍ਹੋਂ ਦਾ ਕਿਹੜਾ ਕੈਨੋਲਾ ਹਾਈਬ੍ਰਿਡ ਜਾਰੀ ਹੋਇਆ?",
+      "options": [
+        "RLC 3",
+        "PGSH 2155",
+        "GSC 6",
+        "GSC 7"
+      ],
+      "explanation": "ਪੀਏਯੂ ਨੇ ਪੀਜੀਐੱਸਐੱਚ 2155 ਨੂੰ 2024 ਦੇ ਹਾਈਬ੍ਰਿਡ ਵਜੋਂ ਦਰਜ ਕੀਤਾ ਹੈ। ਜੀਐੱਸਸੀ 6 ਤੇ ਜੀਐੱਸਸੀ 7 ਵੱਖਰੀਆਂ ਕਿਸਮਾਂ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 408,
+    "ql": 52,
+    "difficulty": "Hard",
+    "sources": [
+      "r1"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "PL 891 is a hulless food variety of which cereal recommended for the North-Western Plains Zone including Punjab?",
+      "options": [
+        "Wheat",
+        "Pearl millet",
+        "Barley",
+        "Maize"
+      ],
+      "explanation": "PL 891 is food barley. Its hull separates readily from the grain during threshing."
+    },
+    "hi": {
+      "stem": "पंजाब सहित उत्तर-पश्चिमी मैदानी क्षेत्र के लिए अनुशंसित पीएल 891 किस अनाज की छिलकारहित खाद्य किस्म है?",
+      "options": [
+        "गेहूँ",
+        "बाजरा",
+        "जौ",
+        "मक्का"
+      ],
+      "explanation": "पीएल 891 खाने वाला जौ है। गहाई के दौरान छिलका आसानी से दाने से अलग हो जाता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਸਮੇਤ ਉੱਤਰ-ਪੱਛਮੀ ਮੈਦਾਨੀ ਖੇਤਰ ਲਈ ਸਿਫ਼ਾਰਸ਼ ਕੀਤੀ ਪੀਐੱਲ 891 ਕਿਹੜੇ ਅਨਾਜ ਦੀ ਬਿਨਾਂ ਛਿਲਕੇ ਵਾਲੀ ਖਾਣਯੋਗ ਕਿਸਮ ਹੈ?",
+      "options": [
+        "ਕਣਕ",
+        "ਬਾਜਰਾ",
+        "ਜੌਂ",
+        "ਮੱਕੀ"
+      ],
+      "explanation": "ਪੀਐੱਲ 891 ਖਾਣ ਵਾਲੇ ਜੌਂ ਦੀ ਕਿਸਮ ਹੈ। ਗਹਾਈ ਵੇਲੇ ਛਿਲਕਾ ਦਾਣੇ ਤੋਂ ਸੌਖਾ ਵੱਖ ਹੋ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 409,
+    "ql": 52,
+    "difficulty": "Medium",
+    "sources": [
+      "sug"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which PAU variety is identified by tall, thick canes with a zigzag arrangement of internodes?",
+      "options": [
+        "SML 668",
+        "CoPb 95",
+        "PMH 2",
+        "PGSH 2155"
+      ],
+      "explanation": "CoPb 95 is the sugarcane variety with this stalk structure. The other codes refer to oilseed, maize or pulse cultivars."
+    },
+    "hi": {
+      "stem": "पीएयू की किस किस्म में लंबे, मोटे गन्ने और टेढ़े-मेढ़े क्रम में पोरियाँ होती हैं?",
+      "options": [
+        "SML 668",
+        "CoPb 95",
+        "PMH 2",
+        "PGSH 2155"
+      ],
+      "explanation": "सीओपीबी 95 में गन्ने के तने की यह बनावट होती है। बाकी नाम तिलहन, मक्का या दलहन की किस्मों के हैं।"
+    },
+    "pa": {
+      "stem": "ਪੀਏਯੂ ਦੀ ਕਿਹੜੀ ਕਿਸਮ ਦੇ ਗੰਨੇ ਲੰਮੇ ਤੇ ਮੋਟੇ ਹੁੰਦੇ ਹਨ ਅਤੇ ਪੋਰੀਆਂ ਵਿੰਗੇ-ਟੇਢੇ ਢੰਗ ਨਾਲ ਜੁੜੀਆਂ ਹੁੰਦੀਆਂ ਹਨ?",
+      "options": [
+        "SML 668",
+        "CoPb 95",
+        "PMH 2",
+        "PGSH 2155"
+      ],
+      "explanation": "ਸੀਓਪੀਬੀ 95 ਦੇ ਗੰਨੇ ਦੀ ਇਹ ਬਣਤਰ ਹੈ। ਬਾਕੀ ਨਾਂ ਤੇਲ ਬੀਜ, ਮੱਕੀ ਜਾਂ ਦਾਲ ਦੀਆਂ ਕਿਸਮਾਂ ਦੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 410,
+    "ql": 52,
+    "difficulty": "Hard",
+    "sources": [
+      "oils",
+      "sug",
+      "kh",
+      "pulse"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each hybrid or variety with its crop.\nA. PGSH 2155\nB. CoPb 95\nC. PMH 2\nD. SML 668\n\n1. Sugarcane\n2. Gobhi sarson\n3. Green gram\n4. Maize",
+      "options": [
+        "A–2  B–1  C–4  D–3",
+        "A–4  B–3  C–2  D–1",
+        "A–3  B–4  C–1  D–2",
+        "A–1  B–4  C–3  D–2"
+      ],
+      "explanation": "The correct matches are PGSH 2155 — Gobhi sarson, CoPb 95 — Sugarcane, PMH 2 — Maize, SML 668 — Green gram."
+    },
+    "hi": {
+      "stem": "हर संकर या किस्म को उसकी फ़सल से मिलाइए।\nA. PGSH 2155\nB. CoPb 95\nC. PMH 2\nD. SML 668\n\n1. गन्ना\n2. गोभी सरसों\n3. मूँग\n4. मक्का",
+      "options": [
+        "A–2  B–1  C–4  D–3",
+        "A–4  B–3  C–2  D–1",
+        "A–3  B–4  C–1  D–2",
+        "A–1  B–4  C–3  D–2"
+      ],
+      "explanation": "सही जोड़ियाँ हैं PGSH 2155 — गोभी सरसों, CoPb 95 — गन्ना, PMH 2 — मक्का, SML 668 — मूँग।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਹਾਈਬ੍ਰਿਡ ਜਾਂ ਕਿਸਮ ਨੂੰ ਉਸ ਦੀ ਫ਼ਸਲ ਨਾਲ ਮਿਲਾਓ।\nA. PGSH 2155\nB. CoPb 95\nC. PMH 2\nD. SML 668\n\n1. ਗੰਨਾ\n2. ਗੋਭੀ ਸਰ੍ਹੋਂ\n3. ਮੂੰਗੀ\n4. ਮੱਕੀ",
+      "options": [
+        "A–2  B–1  C–4  D–3",
+        "A–4  B–3  C–2  D–1",
+        "A–3  B–4  C–1  D–2",
+        "A–1  B–4  C–3  D–2"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ PGSH 2155 — ਗੋਭੀ ਸਰ੍ਹੋਂ, CoPb 95 — ਗੰਨਾ, PMH 2 — ਮੱਕੀ, SML 668 — ਮੂੰਗੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 411,
+    "ql": 52,
+    "difficulty": "Hard",
+    "sources": [
+      "pauKharif",
+      "pauRabi"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each crop with its principal agricultural use.\nA. Maize\nB. Gram\nC. Mustard\nD. Cotton\n\n1. Oilseed\n2. Fibre crop\n3. Pulse\n4. Cereal",
+      "options": [
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4",
+        "A–3  B–1  C–2  D–4",
+        "A–4  B–3  C–1  D–2"
+      ],
+      "explanation": "The correct matches are Maize — Cereal, Gram — Pulse, Mustard — Oilseed, Cotton — Fibre crop."
+    },
+    "hi": {
+      "stem": "हर फ़सल को उसके प्रमुख उपयोग से मिलाइए।\nA. मक्का\nB. चना\nC. सरसों\nD. कपास\n\n1. तिलहन\n2. रेशेदार फ़सल\n3. दलहन\n4. अनाज",
+      "options": [
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4",
+        "A–3  B–1  C–2  D–4",
+        "A–4  B–3  C–1  D–2"
+      ],
+      "explanation": "सही जोड़ियाँ हैं मक्का — अनाज, चना — दलहन, सरसों — तिलहन, कपास — रेशेदार फ़सल।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਫ਼ਸਲ ਨੂੰ ਉਸ ਦੀ ਮੁੱਖ ਵਰਤੋਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਮੱਕੀ\nB. ਛੋਲੇ\nC. ਸਰ੍ਹੋਂ\nD. ਕਪਾਹ\n\n1. ਤੇਲ ਬੀਜ\n2. ਰੇਸ਼ੇ ਵਾਲੀ ਫ਼ਸਲ\n3. ਦਾਲ\n4. ਅਨਾਜ",
+      "options": [
+        "A–1  B–2  C–4  D–3",
+        "A–2  B–1  C–3  D–4",
+        "A–3  B–1  C–2  D–4",
+        "A–4  B–3  C–1  D–2"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਮੱਕੀ — ਅਨਾਜ, ਛੋਲੇ — ਦਾਲ, ਸਰ੍ਹੋਂ — ਤੇਲ ਬੀਜ, ਕਪਾਹ — ਰੇਸ਼ੇ ਵਾਲੀ ਫ਼ਸਲ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 412,
+    "ql": 52,
+    "difficulty": "Hard",
+    "sources": [
+      "oils",
+      "pulse"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "I. RLC 3 is a canola-quality raya variety.\nII. SML 668 is a summer pulse variety.\nWhich statements are correct?",
+      "options": [
+        "Neither I nor II",
+        "I only",
+        "Both I and II",
+        "II only"
+      ],
+      "explanation": "RLC 3 is an oilseed variety of Indian mustard. SML 668 is a short-duration green gram, so both statements hold."
+    },
+    "hi": {
+      "stem": "I. आरएलसी 3 कैनोला गुणवत्ता वाली राया की किस्म है।\nII. एसएमएल 668 गर्मी की दलहनी किस्म है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "न I, न II",
+        "केवल I",
+        "I और II दोनों",
+        "केवल II"
+      ],
+      "explanation": "आरएलसी 3 तिलहन राया की किस्म है। एसएमएल 668 कम समय में पकने वाली मूँग है। दोनों कथन सही हैं।"
+    },
+    "pa": {
+      "stem": "I. ਆਰਐੱਲਸੀ 3 ਕੈਨੋਲਾ ਗੁਣਵੱਤਾ ਵਾਲੇ ਰਾਏ ਦੀ ਕਿਸਮ ਹੈ।\nII. ਐੱਸਐੱਮਐੱਲ 668 ਗਰਮੀ ਦੀ ਦਾਲ ਦੀ ਕਿਸਮ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਨਾ I ਤੇ ਨਾ II",
+        "ਸਿਰਫ਼ I",
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II"
+      ],
+      "explanation": "ਆਰਐੱਲਸੀ 3 ਤੇਲ ਬੀਜ ਰਾਏ ਦੀ ਕਿਸਮ ਹੈ। ਐੱਸਐੱਮਐੱਲ 668 ਘੱਟ ਸਮੇਂ ਵਿੱਚ ਪੱਕਣ ਵਾਲੀ ਮੂੰਗੀ ਹੈ। ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 501,
+    "ql": 53,
+    "difficulty": "Medium",
+    "sources": [
+      "pauFruits"
+    ],
+    "aliases": [
+      "028"
+    ],
+    "en": {
+      "stem": "Which set consists only of fruits suited to the Kandi area of Punjab?",
+      "options": [
+        "Cherry, Ber, Amla, Mango and Galgal",
+        "Guava, Apple, Amla, Mango and Galgal",
+        "Guava, Ber, Amla, Mango and Galgal",
+        "Guava, Ber, Walnut, Mango and Galgal"
+      ],
+      "explanation": "Guava, ber, amla, mango and galgal suit the Kandi belt. The other sets include a temperate fruit such as walnut, apple or cherry."
+    },
+    "hi": {
+      "stem": "कौन-सा समूह केवल पंजाब के कंडी क्षेत्र के लिए उपयुक्त फलों का है?",
+      "options": [
+        "चेरी, बेर, आँवला, आम और गलगल",
+        "अमरूद, सेब, आँवला, आम और गलगल",
+        "अमरूद, बेर, आँवला, आम और गलगल",
+        "अमरूद, बेर, अखरोट, आम और गलगल"
+      ],
+      "explanation": "अमरूद, बेर, आँवला, आम और गलगल कंडी क्षेत्र के अनुकूल हैं। बाकी समूहों में अखरोट, सेब या चेरी जैसा ठंडे क्षेत्र का फल भी है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸਮੂਹ ਵਿੱਚ ਸਿਰਫ਼ ਪੰਜਾਬ ਦੇ ਕੰਢੀ ਖੇਤਰ ਲਈ ਢੁੱਕਵੇਂ ਫਲ ਹਨ?",
+      "options": [
+        "ਚੈਰੀ, ਬੇਰ, ਔਲਾ, ਅੰਬ ਤੇ ਗਲਗਲ",
+        "ਅਮਰੂਦ, ਸੇਬ, ਔਲਾ, ਅੰਬ ਤੇ ਗਲਗਲ",
+        "ਅਮਰੂਦ, ਬੇਰ, ਔਲਾ, ਅੰਬ ਤੇ ਗਲਗਲ",
+        "ਅਮਰੂਦ, ਬੇਰ, ਅਖਰੋਟ, ਅੰਬ ਤੇ ਗਲਗਲ"
+      ],
+      "explanation": "ਅਮਰੂਦ, ਬੇਰ, ਔਲਾ, ਅੰਬ ਤੇ ਗਲਗਲ ਕੰਢੀ ਖੇਤਰ ਲਈ ਢੁਕਵੇਂ ਹਨ। ਬਾਕੀ ਸਮੂਹਾਂ ਵਿੱਚ ਅਖਰੋਟ, ਸੇਬ ਜਾਂ ਚੈਰੀ ਵਰਗਾ ਠੰਢੇ ਇਲਾਕੇ ਦਾ ਫਲ ਵੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 502,
+    "ql": 53,
+    "difficulty": "Easy",
+    "sources": [
+      "lic"
+    ],
+    "aliases": [
+      "022"
+    ],
+    "en": {
+      "stem": "Which fruit is featured as Pathankot’s One District One Product selection on India’s national portal?",
+      "options": [
+        "Litchi",
+        "Ber",
+        "Kinnow",
+        "Pear"
+      ],
+      "explanation": "Pathankot’s litchi orchards benefit from the foothill climate. The fruit is also processed into juice and jelly."
+    },
+    "hi": {
+      "stem": "भारत के राष्ट्रीय पोर्टल पर पठानकोट के ‘एक ज़िला एक उत्पाद’ के रूप में कौन-सा फल दिखाया गया है?",
+      "options": [
+        "लीची",
+        "बेर",
+        "किन्नू",
+        "नाशपाती"
+      ],
+      "explanation": "पठानकोट की तलहटी की जलवायु लीची के बागों के अनुकूल है। इसके रस और जेली भी बनते हैं।"
+    },
+    "pa": {
+      "stem": "ਭਾਰਤ ਦੇ ਕੌਮੀ ਪੋਰਟਲ ਉੱਤੇ ਪਠਾਨਕੋਟ ਲਈ ‘ਇੱਕ ਜ਼ਿਲ੍ਹਾ ਇੱਕ ਉਤਪਾਦ’ ਹੇਠ ਕਿਹੜਾ ਫਲ ਦਰਜ ਹੈ?",
+      "options": [
+        "ਲੀਚੀ",
+        "ਬੇਰ",
+        "ਕਿੰਨੂ",
+        "ਨਾਸ਼ਪਾਤੀ"
+      ],
+      "explanation": "ਪਠਾਨਕੋਟ ਦੇ ਪਹਾੜੀ ਪੈਰਾਂ ਦਾ ਮੌਸਮ ਲੀਚੀ ਦੇ ਬਾਗ਼ਾਂ ਲਈ ਢੁਕਵਾਂ ਹੈ। ਇਸ ਤੋਂ ਜੂਸ ਤੇ ਜੈਲੀ ਵੀ ਬਣਦੇ ਹਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 503,
+    "ql": 53,
+    "difficulty": "Medium",
+    "sources": [
+      "kin"
+    ],
+    "aliases": [
+      "023"
+    ],
+    "en": {
+      "stem": "Which two mandarin cultivars were crossed to produce Kinnow?",
+      "options": [
+        "King and Dancy",
+        "Willow Leaf and Satsuma",
+        "Dancy and Satsuma",
+        "King and Willow Leaf"
+      ],
+      "explanation": "Kinnow is the hybrid of King and Willow Leaf. Both parents belong to the mandarin group of citrus fruits."
+    },
+    "hi": {
+      "stem": "किन दो मैंडरिन किस्मों के संकरण से किन्नू बना?",
+      "options": [
+        "किंग और डैंसी",
+        "विलो लीफ़ और सत्सुमा",
+        "डैंसी और सत्सुमा",
+        "किंग और विलो लीफ़"
+      ],
+      "explanation": "किंग और विलो लीफ़ के मेल से किन्नू बना। दोनों नींबूवर्गीय फलों के मैंडरिन समूह की किस्में हैं।"
+    },
+    "pa": {
+      "stem": "ਮੈਂਡਰਿਨ ਦੀਆਂ ਕਿਹੜੀਆਂ ਦੋ ਕਿਸਮਾਂ ਦੇ ਮੇਲ ਤੋਂ ਕਿੰਨੂ ਬਣਿਆ?",
+      "options": [
+        "ਕਿੰਗ ਤੇ ਡੈਂਸੀ",
+        "ਵਿਲੋ ਲੀਫ਼ ਤੇ ਸਤਸੂਮਾ",
+        "ਡੈਂਸੀ ਤੇ ਸਤਸੂਮਾ",
+        "ਕਿੰਗ ਤੇ ਵਿਲੋ ਲੀਫ਼"
+      ],
+      "explanation": "ਕਿੰਗ ਤੇ ਵਿਲੋ ਲੀਫ਼ ਦੇ ਮੇਲ ਤੋਂ ਕਿੰਨੂ ਬਣਿਆ। ਦੋਵੇਂ ਨਿੰਬੂ ਜਾਤੀ ਦੇ ਫਲਾਂ ਦੇ ਮੈਂਡਰਿਨ ਸਮੂਹ ਦੀਆਂ ਕਿਸਮਾਂ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 504,
+    "ql": 53,
+    "difficulty": "Medium",
+    "sources": [
+      "hort"
+    ],
+    "aliases": [
+      "035"
+    ],
+    "en": {
+      "stem": "Which fruit-quality trait distinguishes PAU Kinnow 1 from ordinary Kinnow?",
+      "options": [
+        "Thicker rind",
+        "Fewer seeds",
+        "Later ripening",
+        "Higher acidity"
+      ],
+      "explanation": "PAU Kinnow 1 typically has only two to six seeds per fruit. Low seed content makes the fruit easier to eat."
+    },
+    "hi": {
+      "stem": "फल की किस विशेषता के कारण पीएयू किन्नू 1 साधारण किन्नू से अलग है?",
+      "options": [
+        "मोटा छिलका",
+        "कम बीज",
+        "देर से पकना",
+        "अधिक अम्लता"
+      ],
+      "explanation": "पीएयू किन्नू 1 में आम तौर पर प्रति फल दो से छह बीज होते हैं। कम बीज होने से इसे खाना आसान है।"
+    },
+    "pa": {
+      "stem": "ਫਲ ਦੇ ਕਿਹੜੇ ਗੁਣ ਕਾਰਨ ਪੀਏਯੂ ਕਿੰਨੂ 1 ਆਮ ਕਿੰਨੂ ਤੋਂ ਵੱਖਰਾ ਹੈ?",
+      "options": [
+        "ਮੋਟਾ ਛਿਲਕਾ",
+        "ਘੱਟ ਬੀਜ",
+        "ਦੇਰ ਨਾਲ ਪੱਕਣਾ",
+        "ਵੱਧ ਖਟਾਸ"
+      ],
+      "explanation": "ਪੀਏਯੂ ਕਿੰਨੂ 1 ਦੇ ਹਰ ਫਲ ਵਿੱਚ ਆਮ ਤੌਰ ’ਤੇ ਦੋ ਤੋਂ ਛੇ ਬੀਜ ਹੁੰਦੇ ਹਨ। ਘੱਟ ਬੀਜਾਂ ਕਾਰਨ ਇਹ ਖਾਣਾ ਸੌਖਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 505,
+    "ql": 53,
+    "difficulty": "Medium",
+    "sources": [
+      "fruit",
+      "hort"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Punjab Pink and Punjab Kiran are pink-fleshed cultivars of which fruit?",
+      "options": [
+        "Litchi",
+        "Pear",
+        "Mango",
+        "Guava"
+      ],
+      "explanation": "Both are guavas. The coloured pulp makes these varieties useful for juice processing."
+    },
+    "hi": {
+      "stem": "पंजाब पिंक और पंजाब किरण किस फल की गुलाबी गूदे वाली किस्में हैं?",
+      "options": [
+        "लीची",
+        "नाशपाती",
+        "आम",
+        "अमरूद"
+      ],
+      "explanation": "दोनों अमरूद की किस्में हैं। इनका रंगीन गूदा रस बनाने के लिए उपयुक्त है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਪਿੰਕ ਤੇ ਪੰਜਾਬ ਕਿਰਨ ਕਿਹੜੇ ਫਲ ਦੀਆਂ ਗੁਲਾਬੀ ਗੁੱਦੇ ਵਾਲੀਆਂ ਕਿਸਮਾਂ ਹਨ?",
+      "options": [
+        "ਲੀਚੀ",
+        "ਨਾਸ਼ਪਾਤੀ",
+        "ਅੰਬ",
+        "ਅਮਰੂਦ"
+      ],
+      "explanation": "ਦੋਵੇਂ ਅਮਰੂਦ ਦੀਆਂ ਕਿਸਮਾਂ ਹਨ। ਇਨ੍ਹਾਂ ਦਾ ਰੰਗਦਾਰ ਗੁੱਦਾ ਜੂਸ ਬਣਾਉਣ ਲਈ ਢੁਕਵਾਂ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 506,
+    "ql": 53,
+    "difficulty": "Medium",
+    "sources": [
+      "fruit"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Patharnakh and Punjab Beauty differ in flesh firmness but belong to which fruit crop?",
+      "options": [
+        "Mango",
+        "Guava",
+        "Pear",
+        "Ber"
+      ],
+      "explanation": "Patharnakh is a hard pear. Punjab Beauty belongs to the semi-soft pear group."
+    },
+    "hi": {
+      "stem": "पत्थरनाख और पंजाब ब्यूटी के गूदे की कठोरता अलग है। दोनों किस फल की किस्में हैं?",
+      "options": [
+        "आम",
+        "अमरूद",
+        "नाशपाती",
+        "बेर"
+      ],
+      "explanation": "पत्थरनाख कठोर नाशपाती है। पंजाब ब्यूटी अर्धनरम नाशपाती के समूह में आती है।"
+    },
+    "pa": {
+      "stem": "ਪੱਥਰਨਾਖ ਤੇ ਪੰਜਾਬ ਬਿਊਟੀ ਦੇ ਗੁੱਦੇ ਦੀ ਸਖ਼ਤੀ ਵੱਖਰੀ ਹੈ। ਦੋਵੇਂ ਕਿਹੜੇ ਫਲ ਦੀਆਂ ਕਿਸਮਾਂ ਹਨ?",
+      "options": [
+        "ਅੰਬ",
+        "ਅਮਰੂਦ",
+        "ਨਾਸ਼ਪਾਤੀ",
+        "ਬੇਰ"
+      ],
+      "explanation": "ਪੱਥਰਨਾਖ ਸਖ਼ਤ ਨਾਸ਼ਪਾਤੀ ਹੈ। ਪੰਜਾਬ ਬਿਊਟੀ ਅੱਧ-ਨਰਮ ਨਾਸ਼ਪਾਤੀਆਂ ਦੇ ਸਮੂਹ ਵਿੱਚ ਆਉਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 507,
+    "ql": 53,
+    "difficulty": "Easy",
+    "sources": [
+      "pot"
+    ],
+    "aliases": [
+      "018"
+    ],
+    "en": {
+      "stem": "In which Punjab city is the regional station of ICAR’s Central Potato Research Institute located?",
+      "options": [
+        "Jalandhar",
+        "Patiala",
+        "Bathinda",
+        "Pathankot"
+      ],
+      "explanation": "The station at Jalandhar supports potato research and seed production in the north-western plains."
+    },
+    "hi": {
+      "stem": "आईसीएआर के केंद्रीय आलू अनुसंधान संस्थान का क्षेत्रीय केंद्र पंजाब के किस शहर में है?",
+      "options": [
+        "जालंधर",
+        "पटियाला",
+        "बठिंडा",
+        "पठानकोट"
+      ],
+      "explanation": "जालंधर का केंद्र उत्तर-पश्चिमी मैदानों में आलू अनुसंधान और बीज उत्पादन में सहयोग करता है।"
+    },
+    "pa": {
+      "stem": "ਆਈਸੀਏਆਰ ਦੇ ਕੇਂਦਰੀ ਆਲੂ ਖੋਜ ਸੰਸਥਾਨ ਦਾ ਖੇਤਰੀ ਕੇਂਦਰ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਪਟਿਆਲਾ",
+        "ਬਠਿੰਡਾ",
+        "ਪਠਾਨਕੋਟ"
+      ],
+      "explanation": "ਜਲੰਧਰ ਦਾ ਕੇਂਦਰ ਉੱਤਰ-ਪੱਛਮੀ ਮੈਦਾਨਾਂ ਵਿੱਚ ਆਲੂ ਦੀ ਖੋਜ ਤੇ ਬੀਜ ਉਤਪਾਦਨ ਵਿੱਚ ਸਹਾਇਤਾ ਕਰਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 508,
+    "ql": 53,
+    "difficulty": "Medium",
+    "sources": [
+      "veg"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "PTH-2, released by PAU in 2019, is a hybrid of which vegetable?",
+      "options": [
+        "Pea",
+        "Tomato",
+        "Onion",
+        "Potato"
+      ],
+      "explanation": "PTH-2 is a tomato hybrid. It has determinate plants whose main shoots stop growing after forming flower clusters."
+    },
+    "hi": {
+      "stem": "पीएयू द्वारा 2019 में जारी पीटीएच-2 किस सब्ज़ी का संकर है?",
+      "options": [
+        "मटर",
+        "टमाटर",
+        "प्याज़",
+        "आलू"
+      ],
+      "explanation": "पीटीएच-2 टमाटर का संकर है। इसके पौधों में फूलों के गुच्छे बनने पर मुख्य तने की बढ़त रुक जाती है।"
+    },
+    "pa": {
+      "stem": "ਪੀਏਯੂ ਵੱਲੋਂ 2019 ਵਿੱਚ ਜਾਰੀ ਪੀਟੀਐੱਚ-2 ਕਿਹੜੀ ਸਬਜ਼ੀ ਦਾ ਹਾਈਬ੍ਰਿਡ ਹੈ?",
+      "options": [
+        "ਮਟਰ",
+        "ਟਮਾਟਰ",
+        "ਪਿਆਜ਼",
+        "ਆਲੂ"
+      ],
+      "explanation": "ਪੀਟੀਐੱਚ-2 ਟਮਾਟਰ ਦਾ ਹਾਈਬ੍ਰਿਡ ਹੈ। ਇਸ ਦੇ ਬੂਟਿਆਂ ਵਿੱਚ ਫੁੱਲਾਂ ਦੇ ਗੁੱਛੇ ਬਣਨ ਮਗਰੋਂ ਮੁੱਖ ਤਣੇ ਦਾ ਵਾਧਾ ਰੁਕ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 509,
+    "ql": 53,
+    "difficulty": "Medium",
+    "sources": [
+      "bass",
+      "maj"
+    ],
+    "aliases": [
+      "026"
+    ],
+    "en": {
+      "stem": "Which group of districts lies in the Majha belt associated with Punjab’s basmati cultivation?",
+      "options": [
+        "Malerkotla, Sangrur and Barnala",
+        "Bathinda, Mansa and Fazilka",
+        "Sri Muktsar Sahib, Fazilka and Bathinda",
+        "Amritsar, Tarn Taran and Gurdaspur"
+      ],
+      "explanation": "Amritsar, Tarn Taran and Gurdaspur lie in Majha. Bathinda, Mansa and Fazilka are in the south-western belt."
+    },
+    "hi": {
+      "stem": "ज़िलों का कौन-सा समूह पंजाब के बासमती उगाने वाले माझा क्षेत्र में है?",
+      "options": [
+        "मलेरकोटला, संगरूर और बरनाला",
+        "बठिंडा, मानसा और फ़ाज़िल्का",
+        "श्री मुक्तसर साहिब, फ़ाज़िल्का और बठिंडा",
+        "अमृतसर, तरनतारन और गुरदासपुर"
+      ],
+      "explanation": "अमृतसर, तरनतारन और गुरदासपुर माझा में हैं। बठिंडा, मानसा और फ़ाज़िल्का दक्षिण-पश्चिम में हैं।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਜ਼ਿਲ੍ਹਿਆਂ ਦਾ ਸਮੂਹ ਪੰਜਾਬ ਦੇ ਬਾਸਮਤੀ ਉਗਾਉਣ ਵਾਲੇ ਮਾਝੇ ਵਿੱਚ ਪੈਂਦਾ ਹੈ?",
+      "options": [
+        "ਮਾਲੇਰਕੋਟਲਾ, ਸੰਗਰੂਰ ਤੇ ਬਰਨਾਲਾ",
+        "ਬਠਿੰਡਾ, ਮਾਨਸਾ ਤੇ ਫ਼ਾਜ਼ਿਲਕਾ",
+        "ਸ੍ਰੀ ਮੁਕਤਸਰ ਸਾਹਿਬ, ਫ਼ਾਜ਼ਿਲਕਾ ਤੇ ਬਠਿੰਡਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ, ਤਰਨ ਤਾਰਨ ਤੇ ਗੁਰਦਾਸਪੁਰ"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ, ਤਰਨ ਤਾਰਨ ਤੇ ਗੁਰਦਾਸਪੁਰ ਮਾਝੇ ਵਿੱਚ ਹਨ। ਬਠਿੰਡਾ, ਮਾਨਸਾ ਤੇ ਫ਼ਾਜ਼ਿਲਕਾ ਦੱਖਣ-ਪੱਛਮ ਵਿੱਚ ਹਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 510,
+    "ql": 53,
+    "difficulty": "Hard",
+    "sources": [
+      "fruit",
+      "hort"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each fruit cultivar with its fruit crop.\nA. Punjab Pink\nB. Punjab Beauty\nC. PAU Kinnow 1\nD. Umran\n\n1. Ber\n2. Guava\n3. Kinnow\n4. Pear",
+      "options": [
+        "A–2  B–4  C–3  D–1",
+        "A–1  B–3  C–4  D–2",
+        "A–4  B–3  C–1  D–2",
+        "A–3  B–1  C–2  D–4"
+      ],
+      "explanation": "The correct matches are Punjab Pink — Guava, Punjab Beauty — Pear, PAU Kinnow 1 — Kinnow, Umran — Ber."
+    },
+    "hi": {
+      "stem": "हर बाग़वानी किस्म को उसके फल से मिलाइए।\nA. पंजाब पिंक\nB. पंजाब ब्यूटी\nC. पीएयू किन्नू 1\nD. उमरान\n\n1. बेर\n2. अमरूद\n3. किन्नू\n4. नाशपाती",
+      "options": [
+        "A–2  B–4  C–3  D–1",
+        "A–1  B–3  C–4  D–2",
+        "A–4  B–3  C–1  D–2",
+        "A–3  B–1  C–2  D–4"
+      ],
+      "explanation": "सही जोड़ियाँ हैं पंजाब पिंक — अमरूद, पंजाब ब्यूटी — नाशपाती, पीएयू किन्नू 1 — किन्नू, उमरान — बेर।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਬਾਗ਼ਬਾਨੀ ਕਿਸਮ ਨੂੰ ਉਸ ਦੇ ਫਲ ਨਾਲ ਮਿਲਾਓ।\nA. ਪੰਜਾਬ ਪਿੰਕ\nB. ਪੰਜਾਬ ਬਿਊਟੀ\nC. ਪੀਏਯੂ ਕਿੰਨੂ 1\nD. ਉਮਰਾਨ\n\n1. ਬੇਰ\n2. ਅਮਰੂਦ\n3. ਕਿੰਨੂ\n4. ਨਾਸ਼ਪਾਤੀ",
+      "options": [
+        "A–2  B–4  C–3  D–1",
+        "A–1  B–3  C–4  D–2",
+        "A–4  B–3  C–1  D–2",
+        "A–3  B–1  C–2  D–4"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਪੰਜਾਬ ਪਿੰਕ — ਅਮਰੂਦ, ਪੰਜਾਬ ਬਿਊਟੀ — ਨਾਸ਼ਪਾਤੀ, ਪੀਏਯੂ ਕਿੰਨੂ 1 — ਕਿੰਨੂ, ਉਮਰਾਨ — ਬੇਰ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 511,
+    "ql": 53,
+    "difficulty": "Hard",
+    "sources": [
+      "fruit",
+      "hort"
+    ],
+    "aliases": [
+      "505"
+    ],
+    "en": {
+      "stem": "I. Punjab Beauty is a semi-soft pear.\nII. Punjab Pink is a citrus cultivar.\nWhich statements are correct?",
+      "options": [
+        "Both I and II",
+        "II only",
+        "I only",
+        "Neither I nor II"
+      ],
+      "explanation": "Punjab Beauty belongs to the pear group. Punjab Pink is a pink-fleshed guava, so only the first classification is correct."
+    },
+    "hi": {
+      "stem": "I. पंजाब ब्यूटी अर्धनरम नाशपाती है।\nII. पंजाब पिंक नींबूवर्गीय फल की किस्म है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "I और II दोनों",
+        "केवल II",
+        "केवल I",
+        "न I, न II"
+      ],
+      "explanation": "पंजाब ब्यूटी नाशपाती है। पंजाब पिंक गुलाबी गूदे वाला अमरूद है, इसलिए केवल पहला वर्गीकरण सही है।"
+    },
+    "pa": {
+      "stem": "I. ਪੰਜਾਬ ਬਿਊਟੀ ਅੱਧ-ਨਰਮ ਨਾਸ਼ਪਾਤੀ ਹੈ।\nII. ਪੰਜਾਬ ਪਿੰਕ ਨਿੰਬੂ ਜਾਤੀ ਦੇ ਫਲ ਦੀ ਕਿਸਮ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II",
+        "ਸਿਰਫ਼ I",
+        "ਨਾ I ਤੇ ਨਾ II"
+      ],
+      "explanation": "ਪੰਜਾਬ ਬਿਊਟੀ ਨਾਸ਼ਪਾਤੀ ਹੈ। ਪੰਜਾਬ ਪਿੰਕ ਗੁਲਾਬੀ ਗੁੱਦੇ ਵਾਲਾ ਅਮਰੂਦ ਹੈ, ਇਸ ਲਈ ਪਹਿਲੀ ਵੰਡ ਹੀ ਸਹੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 601,
+    "ql": 54,
+    "difficulty": "Hard",
+    "sources": [
+      "inst"
+    ],
+    "aliases": [
+      "030"
+    ],
+    "en": {
+      "stem": "In which Punjab city are the national institutes for maize research and post-harvest technology?",
+      "options": [
+        "Jalandhar",
+        "Ludhiana",
+        "Amritsar",
+        "Mohali"
+      ],
+      "explanation": "Ludhiana hosts ICAR’s Indian Institute of Maize Research and Central Institute of Post-Harvest Engineering and Technology."
+    },
+    "hi": {
+      "stem": "मक्का अनुसंधान और कटाई-उपरांत प्रौद्योगिकी के राष्ट्रीय संस्थान पंजाब के किस शहर में हैं?",
+      "options": [
+        "जालंधर",
+        "लुधियाना",
+        "अमृतसर",
+        "मोहाली"
+      ],
+      "explanation": "लुधियाना में आईसीएआर का भारतीय मक्का अनुसंधान संस्थान और केंद्रीय कटाई उपरांत अभियांत्रिकी एवं प्रौद्योगिकी संस्थान हैं।"
+    },
+    "pa": {
+      "stem": "ਮੱਕੀ ਖੋਜ ਅਤੇ ਵਾਢੀ ਤੋਂ ਬਾਅਦ ਦੀ ਤਕਨੀਕ ਦੇ ਕੌਮੀ ਅਦਾਰੇ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹਨ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਲੁਧਿਆਣਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਮੋਹਾਲੀ"
+      ],
+      "explanation": "ਲੁਧਿਆਣਾ ਵਿੱਚ ਆਈਸੀਏਆਰ ਦੇ ਮੱਕੀ ਖੋਜ ਅਤੇ ਵਾਢੀ ਮਗਰੋਂ ਫ਼ਸਲ ਸੰਭਾਲ ਦੀ ਇੰਜੀਨੀਅਰਿੰਗ ਤੇ ਤਕਨਾਲੋਜੀ ਦੇ ਕੇਂਦਰੀ ਅਦਾਰੇ ਹਨ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 602,
+    "ql": 54,
+    "difficulty": "Medium",
+    "sources": [
+      "pauInstitution"
+    ],
+    "aliases": [
+      "032"
+    ],
+    "en": {
+      "stem": "Which Punjab institution played a major role in India's Green Revolution through agricultural research and extension?",
+      "options": [
+        "Punjabi University Patiala",
+        "Panjab University Chandigarh",
+        "IIT Ropar",
+        "Punjab Agricultural University"
+      ],
+      "explanation": "Punjab Agricultural University at Ludhiana played a major role in the Green Revolution through crop research, education and extension."
+    },
+    "hi": {
+      "stem": "किस पंजाब संस्थान ने कृषि अनुसंधान और प्रसार के माध्यम से भारत की हरित क्रांति में प्रमुख भूमिका निभाई?",
+      "options": [
+        "पंजाबी विश्वविद्यालय पटियाला",
+        "पंजाब विश्वविद्यालय चंडीगढ़",
+        "आई.आई.टी. रोपड़",
+        "पंजाब कृषि विश्वविद्यालय"
+      ],
+      "explanation": "लुधियाना स्थित पंजाब कृषि विश्वविद्यालय ने फसल अनुसंधान, शिक्षा और कृषि प्रसार के माध्यम से हरित क्रांति में प्रमुख भूमिका निभाई।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਕਿਹੜੀ ਸੰਸਥਾ ਨੇ ਖੇਤੀਬਾੜੀ ਬਾਰੇ ਖੋਜ ਕਰ ਕੇ ਅਤੇ ਉਸ ਦੇ ਨਤੀਜੇ ਕਿਸਾਨਾਂ ਤੱਕ ਪਹੁੰਚਾ ਕੇ ਹਰੀ ਕ੍ਰਾਂਤੀ ਵਿੱਚ ਅਹਿਮ ਭੂਮਿਕਾ ਨਿਭਾਈ?",
+      "options": [
+        "ਪੰਜਾਬੀ ਯੂਨੀਵਰਸਿਟੀ ਪਟਿਆਲਾ",
+        "ਪੰਜਾਬ ਯੂਨੀਵਰਸਿਟੀ ਚੰਡੀਗੜ੍ਹ",
+        "ਆਈ.ਆਈ.ਟੀ. ਰੋਪੜ",
+        "ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ"
+      ],
+      "explanation": "ਲੁਧਿਆਣਾ ਸਥਿਤ ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਨੇ ਫ਼ਸਲ ਖੋਜ, ਸਿੱਖਿਆ ਅਤੇ ਖੇਤੀ ਪਸਾਰ ਰਾਹੀਂ ਹਰੀ ਕ੍ਰਾਂਤੀ ਵਿੱਚ ਮੁੱਖ ਭੂਮਿਕਾ ਨਿਭਾਈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 603,
+    "ql": 54,
+    "difficulty": "Easy",
+    "sources": [
+      "uni"
+    ],
+    "aliases": [
+      "GAP-716"
+    ],
+    "en": {
+      "stem": "In which year was Punjab Agricultural University established at Ludhiana?",
+      "options": [
+        "1970",
+        "1961",
+        "1962",
+        "1957"
+      ],
+      "explanation": "The state legislature passed the university law in 1961. The university was established the following year."
+    },
+    "hi": {
+      "stem": "लुधियाना में पंजाब कृषि विश्वविद्यालय की स्थापना किस वर्ष हुई?",
+      "options": [
+        "1970",
+        "1961",
+        "1962",
+        "1957"
+      ],
+      "explanation": "राज्य के विधानमंडल ने 1961 में कानून पारित किया। अगले साल विश्वविद्यालय की स्थापना हुई।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣਾ ਵਿੱਚ ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਕਿਹੜੇ ਸਾਲ ਸਥਾਪਤ ਹੋਈ?",
+      "options": [
+        "1970",
+        "1961",
+        "1962",
+        "1957"
+      ],
+      "explanation": "ਰਾਜ ਦੇ ਵਿਧਾਨ ਮੰਡਲ ਨੇ 1961 ਵਿੱਚ ਕਾਨੂੰਨ ਪਾਸ ਕੀਤਾ। ਅਗਲੇ ਸਾਲ ਯੂਨੀਵਰਸਿਟੀ ਬਣੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 604,
+    "ql": 54,
+    "difficulty": "Medium",
+    "sources": [
+      "uni"
+    ],
+    "aliases": [
+      "GAP-717"
+    ],
+    "en": {
+      "stem": "Punjab Agricultural University traces its origins to an agricultural college founded in 1906 in which city?",
+      "options": [
+        "Lyallpur",
+        "Lahore",
+        "Rawalpindi",
+        "Multan"
+      ],
+      "explanation": "The college began in Lyallpur, now Faisalabad. It reopened in Amritsar after Partition."
+    },
+    "hi": {
+      "stem": "पंजाब कृषि विश्वविद्यालय की शुरुआत किस शहर में 1906 में बने कृषि कॉलेज से मानी जाती है?",
+      "options": [
+        "लायलपुर",
+        "लाहौर",
+        "रावलपिंडी",
+        "मुल्तान"
+      ],
+      "explanation": "कॉलेज लायलपुर में खुला था, जिसे अब फैसलाबाद कहते हैं। बँटवारे के बाद कॉलेज अमृतसर में फिर खुला।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਮੁੱਢ 1906 ਵਿੱਚ ਕਿਹੜੇ ਸ਼ਹਿਰ ’ਚ ਖੁੱਲ੍ਹੇ ਖੇਤੀਬਾੜੀ ਕਾਲਜ ਤੋਂ ਬੱਝਿਆ?",
+      "options": [
+        "ਲਾਇਲਪੁਰ",
+        "ਲਾਹੌਰ",
+        "ਰਾਵਲਪਿੰਡੀ",
+        "ਮੁਲਤਾਨ"
+      ],
+      "explanation": "ਕਾਲਜ ਲਾਇਲਪੁਰ ਵਿੱਚ ਖੁੱਲ੍ਹਿਆ ਸੀ, ਜਿਸ ਨੂੰ ਹੁਣ ਫ਼ੈਸਲਾਬਾਦ ਕਹਿੰਦੇ ਹਨ। ਵੰਡ ਮਗਰੋਂ ਕਾਲਜ ਅੰਮ੍ਰਿਤਸਰ ਵਿੱਚ ਮੁੜ ਖੁੱਲ੍ਹਿਆ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 605,
+    "ql": 54,
+    "difficulty": "Medium",
+    "sources": [
+      "uni"
+    ],
+    "aliases": [
+      "GAP-718"
+    ],
+    "en": {
+      "stem": "Which country’s land-grant university system served as the model for Punjab Agricultural University?",
+      "options": [
+        "United Kingdom",
+        "United States",
+        "Australia",
+        "Canada"
+      ],
+      "explanation": "The American model brings agricultural teaching, research and outreach to farmers together."
+    },
+    "hi": {
+      "stem": "पंजाब कृषि विश्वविद्यालय किस देश के लैंड ग्रांट विश्वविद्यालयों के ढाँचे पर बना?",
+      "options": [
+        "ब्रिटेन",
+        "अमेरिका",
+        "ऑस्ट्रेलिया",
+        "कनाडा"
+      ],
+      "explanation": "अमेरिकी ढाँचे में कृषि की पढ़ाई, शोध और किसानों तक नई जानकारी पहुँचाने का काम साथ होता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਕਿਸ ਦੇਸ਼ ਦੀਆਂ ਲੈਂਡ ਗ੍ਰਾਂਟ ਯੂਨੀਵਰਸਿਟੀਆਂ ਦੇ ਨਮੂਨੇ ਉੱਤੇ ਬਣੀ?",
+      "options": [
+        "ਬਰਤਾਨੀਆ",
+        "ਅਮਰੀਕਾ",
+        "ਆਸਟਰੇਲੀਆ",
+        "ਕੈਨੇਡਾ"
+      ],
+      "explanation": "ਅਮਰੀਕੀ ਢੰਗ ਵਿੱਚ ਖੇਤੀ ਦੀ ਪੜ੍ਹਾਈ, ਖੋਜ ਅਤੇ ਕਿਸਾਨਾਂ ਤੱਕ ਨਵੀਂ ਜਾਣਕਾਰੀ ਪੁਚਾਉਣ ਦਾ ਕੰਮ ਇਕੱਠਾ ਹੁੰਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 606,
+    "ql": 54,
+    "difficulty": "Medium",
+    "sources": [
+      "uni"
+    ],
+    "aliases": [
+      "GAP-720"
+    ],
+    "en": {
+      "stem": "In which year did the Hisar campus become part of a separate Haryana Agricultural University?",
+      "options": [
+        "1968",
+        "1972",
+        "1966",
+        "1970"
+      ],
+      "explanation": "Punjab was reorganised in 1966. Parliament divided the agricultural university in February 1970."
+    },
+    "hi": {
+      "stem": "हिसार परिसर किस वर्ष अलग हरियाणा कृषि विश्वविद्यालय का हिस्सा बना?",
+      "options": [
+        "1968",
+        "1972",
+        "1966",
+        "1970"
+      ],
+      "explanation": "पंजाब का पुनर्गठन 1966 में हुआ। संसद ने कृषि विश्वविद्यालय का विभाजन फरवरी 1970 में किया।"
+    },
+    "pa": {
+      "stem": "ਹਿਸਾਰ ਕੈਂਪਸ ਕਿਹੜੇ ਸਾਲ ਵੱਖਰੀ ਹਰਿਆਣਾ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਹਿੱਸਾ ਬਣਿਆ?",
+      "options": [
+        "1968",
+        "1972",
+        "1966",
+        "1970"
+      ],
+      "explanation": "ਪੰਜਾਬ ਦਾ ਪੁਨਰਗਠਨ 1966 ਵਿੱਚ ਹੋਇਆ। ਸੰਸਦ ਨੇ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਵੰਡ ਫ਼ਰਵਰੀ 1970 ਵਿੱਚ ਕੀਤੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 607,
+    "ql": 54,
+    "difficulty": "Easy",
+    "sources": [
+      "baj"
+    ],
+    "aliases": [
+      "033"
+    ],
+    "en": {
+      "stem": "HB 1, released by Punjab Agricultural University in 1965, marked a breakthrough in hybrid breeding of which cereal?",
+      "options": [
+        "Pearl millet",
+        "Paddy",
+        "Barley",
+        "Wheat"
+      ],
+      "explanation": "HB 1 was a grain pearl millet hybrid. Its higher yield encouraged farmers to expand the area under bajra."
+    },
+    "hi": {
+      "stem": "पंजाब कृषि विश्वविद्यालय ने 1965 में एचबी 1 जारी करके किस अनाज के संकर विकास में सफलता हासिल की?",
+      "options": [
+        "बाजरा",
+        "धान",
+        "जौ",
+        "गेहूँ"
+      ],
+      "explanation": "एचबी 1 दाने के लिए उगाए जाने वाले बाजरे का संकर था। अधिक उपज से बाजरे का क्षेत्र बढ़ा।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਨੇ 1965 ਵਿੱਚ ਐੱਚਬੀ 1 ਜਾਰੀ ਕਰਕੇ ਕਿਹੜੇ ਅਨਾਜ ਦੀ ਹਾਈਬ੍ਰਿਡ ਕਿਸਮ ਵਿਕਸਿਤ ਕਰਨ ਵਿੱਚ ਸਫ਼ਲਤਾ ਹਾਸਲ ਕੀਤੀ?",
+      "options": [
+        "ਬਾਜਰਾ",
+        "ਝੋਨਾ",
+        "ਜੌਂ",
+        "ਕਣਕ"
+      ],
+      "explanation": "ਐੱਚਬੀ 1 ਦਾਣੇ ਲਈ ਬੀਜੇ ਜਾਂਦੇ ਬਾਜਰੇ ਦਾ ਹਾਈਬ੍ਰਿਡ ਸੀ। ਵੱਧ ਝਾੜ ਕਾਰਨ ਬਾਜਰੇ ਦਾ ਰਕਬਾ ਵਧਿਆ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 608,
+    "ql": 54,
+    "difficulty": "Medium",
+    "sources": [
+      "gv"
+    ],
+    "aliases": [
+      "029"
+    ],
+    "en": {
+      "stem": "In which year was Guru Angad Dev Veterinary and Animal Sciences University established at Ludhiana?",
+      "options": [
+        "1970",
+        "1962",
+        "2005",
+        "2006"
+      ],
+      "explanation": "The university was established on 9 August 2005 and began functioning on 21 April 2006. The question asks for the establishment year."
+    },
+    "hi": {
+      "stem": "लुधियाना में गुरु अंगद देव पशु चिकित्सा एवं पशु विज्ञान विश्वविद्यालय की स्थापना किस वर्ष हुई?",
+      "options": [
+        "1970",
+        "1962",
+        "2005",
+        "2006"
+      ],
+      "explanation": "विश्वविद्यालय 9 अगस्त 2005 को स्थापित हुआ और 21 अप्रैल 2006 को काम शुरू हुआ। स्थापना का वर्ष 2005 है।"
+    },
+    "pa": {
+      "stem": "ਲੁਧਿਆਣਾ ਵਿੱਚ ਗੁਰੂ ਅੰਗਦ ਦੇਵ ਵੈਟਰਨਰੀ ਅਤੇ ਐਨੀਮਲ ਸਾਇੰਸਿਜ਼ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਸਥਾਪਨਾ ਕਿਹੜੇ ਸਾਲ ਹੋਈ?",
+      "options": [
+        "1970",
+        "1962",
+        "2005",
+        "2006"
+      ],
+      "explanation": "ਯੂਨੀਵਰਸਿਟੀ 9 ਅਗਸਤ 2005 ਨੂੰ ਬਣੀ ਤੇ 21 ਅਪ੍ਰੈਲ 2006 ਨੂੰ ਕੰਮ ਸ਼ੁਰੂ ਹੋਇਆ। ਸਥਾਪਨਾ ਦਾ ਸਾਲ 2005 ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 609,
+    "ql": 54,
+    "difficulty": "Medium",
+    "sources": [
+      "nr"
+    ],
+    "aliases": [
+      "027"
+    ],
+    "en": {
+      "stem": "Which buffalo breed takes its name from two populations traditionally raised in the Sutlej and Ravi valleys?",
+      "options": [
+        "Murrah",
+        "Nili-Ravi",
+        "Surti",
+        "Mehsana"
+      ],
+      "explanation": "The Nili population was associated with the Sutlej valley and the Ravi population with the Ravi valley. Together they are known as Nili-Ravi."
+    },
+    "hi": {
+      "stem": "सतलुज और रावी की घाटियों में पाली जाने वाली भैंसों के दो समूहों से किस नस्ल का नाम बना है?",
+      "options": [
+        "मुर्रा",
+        "नीली-रावी",
+        "सुरती",
+        "मेहसाणा"
+      ],
+      "explanation": "नीली समूह सतलुज घाटी और रावी समूह रावी घाटी का था। दोनों को मिलाकर नीली-रावी कहा जाता है।"
+    },
+    "pa": {
+      "stem": "ਸਤਲੁਜ ਤੇ ਰਾਵੀ ਦੀਆਂ ਵਾਦੀਆਂ ਵਿੱਚ ਪਾਲੀਆਂ ਜਾਂਦੀਆਂ ਮੱਝਾਂ ਦੇ ਦੋ ਸਮੂਹਾਂ ਤੋਂ ਕਿਹੜੀ ਨਸਲ ਦਾ ਨਾਂ ਬਣਿਆ ਹੈ?",
+      "options": [
+        "ਮੁਰ੍ਹਾ",
+        "ਨੀਲੀ ਰਾਵੀ",
+        "ਸੁਰਤੀ",
+        "ਮਹਿਸਾਣਾ"
+      ],
+      "explanation": "ਨੀਲੀ ਮੱਝਾਂ ਸਤਲੁਜ ਦੀ ਵਾਦੀ ਵਿੱਚ ਤੇ ਰਾਵੀ ਮੱਝਾਂ ਰਾਵੀ ਦੀ ਵਾਦੀ ਵਿੱਚ ਪਾਲੀਆਂ ਜਾਂਦੀਆਂ ਸਨ। ਦੋਵਾਂ ਦਾ ਸਾਂਝਾ ਨਾਂ ਨੀਲੀ ਰਾਵੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 610,
+    "ql": 54,
+    "difficulty": "Easy",
+    "sources": [
+      "uni"
+    ],
+    "aliases": [
+      "031"
+    ],
+    "en": {
+      "stem": "In which city was the main campus of Punjab Agricultural University established in 1962?",
+      "options": [
+        "Jalandhar",
+        "Patiala",
+        "Ludhiana",
+        "Amritsar"
+      ],
+      "explanation": "The agricultural college had already moved to Ludhiana in 1957. It became part of the new university there in 1962."
+    },
+    "hi": {
+      "stem": "1962 में स्थापना के समय पंजाब कृषि विश्वविद्यालय का मुख्य परिसर किस शहर में था?",
+      "options": [
+        "जालंधर",
+        "पटियाला",
+        "लुधियाना",
+        "अमृतसर"
+      ],
+      "explanation": "कृषि कॉलेज 1957 में लुधियाना आ गया था। 1962 में वहीं नए कृषि विश्वविद्यालय की स्थापना हुई।"
+    },
+    "pa": {
+      "stem": "1962 ਵਿੱਚ ਸਥਾਪਨਾ ਵੇਲੇ ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਮੁੱਖ ਕੈਂਪਸ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਜਲੰਧਰ",
+        "ਪਟਿਆਲਾ",
+        "ਲੁਧਿਆਣਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਖੇਤੀਬਾੜੀ ਕਾਲਜ 1957 ਵਿੱਚ ਲੁਧਿਆਣੇ ਆ ਗਿਆ ਸੀ। 1962 ਵਿੱਚ ਇਹ ਉੱਥੇ ਬਣੀ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਹਿੱਸਾ ਬਣਿਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 611,
+    "ql": 54,
+    "difficulty": "Hard",
+    "sources": [
+      "inst",
+      "pot",
+      "bu"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each ICAR institute with its research field.\nA. ICAR–IIMR\nB. ICAR–CIPHET\nC. ICAR–CPRI\nD. ICAR–CIRB\n\n1. Buffalo research\n2. Harvest and post-harvest technology\n3. Potato research\n4. Maize research",
+      "options": [
+        "A–3  B–1  C–4  D–2",
+        "A–1  B–3  C–2  D–4",
+        "A–2  B–3  C–1  D–4",
+        "A–4  B–2  C–3  D–1"
+      ],
+      "explanation": "The correct matches are ICAR–IIMR — Maize research, ICAR–CIPHET — Harvest and post-harvest technology, ICAR–CPRI — Potato research, ICAR–CIRB — Buffalo research."
+    },
+    "hi": {
+      "stem": "आईसीएआर के हर संस्थान को उसके अनुसंधान क्षेत्र से मिलाइए।\nA. ICAR–IIMR\nB. ICAR–CIPHET\nC. ICAR–CPRI\nD. ICAR–CIRB\n\n1. भैंस अनुसंधान\n2. कटाई और कटाई के बाद की तकनीक\n3. आलू अनुसंधान\n4. मक्का अनुसंधान",
+      "options": [
+        "A–3  B–1  C–4  D–2",
+        "A–1  B–3  C–2  D–4",
+        "A–2  B–3  C–1  D–4",
+        "A–4  B–2  C–3  D–1"
+      ],
+      "explanation": "सही जोड़ियाँ हैं ICAR–IIMR — मक्का अनुसंधान, ICAR–CIPHET — कटाई और कटाई के बाद की तकनीक, ICAR–CPRI — आलू अनुसंधान, ICAR–CIRB — भैंस अनुसंधान।"
+    },
+    "pa": {
+      "stem": "ਆਈਸੀਏਆਰ ਦੀ ਹਰੇਕ ਸੰਸਥਾ ਨੂੰ ਉਸ ਦੇ ਖੋਜ ਖੇਤਰ ਨਾਲ ਮਿਲਾਓ।\nA. ICAR–IIMR\nB. ICAR–CIPHET\nC. ICAR–CPRI\nD. ICAR–CIRB\n\n1. ਮੱਝਾਂ ਬਾਰੇ ਖੋਜ\n2. ਵਾਢੀ ਅਤੇ ਵਾਢੀ ਤੋਂ ਬਾਅਦ ਦੀ ਤਕਨੀਕ\n3. ਆਲੂ ਬਾਰੇ ਖੋਜ\n4. ਮੱਕੀ ਬਾਰੇ ਖੋਜ",
+      "options": [
+        "A–3  B–1  C–4  D–2",
+        "A–1  B–3  C–2  D–4",
+        "A–2  B–3  C–1  D–4",
+        "A–4  B–2  C–3  D–1"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ICAR–IIMR — ਮੱਕੀ ਬਾਰੇ ਖੋਜ, ICAR–CIPHET — ਵਾਢੀ ਅਤੇ ਵਾਢੀ ਤੋਂ ਬਾਅਦ ਦੀ ਤਕਨੀਕ, ICAR–CPRI — ਆਲੂ ਬਾਰੇ ਖੋਜ, ICAR–CIRB — ਮੱਝਾਂ ਬਾਰੇ ਖੋਜ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 612,
+    "ql": 54,
+    "difficulty": "Hard",
+    "sources": [
+      "bu"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "At which Punjab town does ICAR’s Central Institute for Research on Buffaloes maintain its Nili-Ravi sub-campus?",
+      "options": [
+        "Nabha",
+        "Ludhiana",
+        "Abohar",
+        "Jalandhar"
+      ],
+      "explanation": "The sub-campus is at Nabha in Patiala district. The institute’s headquarters are at Hisar in Haryana."
+    },
+    "hi": {
+      "stem": "केंद्रीय भैंस अनुसंधान संस्थान का नीली-रावी उप-परिसर पंजाब के किस शहर में है?",
+      "options": [
+        "नाभा",
+        "लुधियाना",
+        "अबोहर",
+        "जालंधर"
+      ],
+      "explanation": "उप-परिसर पटियाला ज़िले के नाभा में है। संस्थान का मुख्यालय हरियाणा के हिसार में है।"
+    },
+    "pa": {
+      "stem": "ਕੇਂਦਰੀ ਮੱਝ ਖੋਜ ਸੰਸਥਾਨ ਦਾ ਨੀਲੀ ਰਾਵੀ ਉਪ-ਕੈਂਪਸ ਪੰਜਾਬ ਦੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਨਾਭਾ",
+        "ਲੁਧਿਆਣਾ",
+        "ਅਬੋਹਰ",
+        "ਜਲੰਧਰ"
+      ],
+      "explanation": "ਉਪ-ਕੈਂਪਸ ਪਟਿਆਲਾ ਜ਼ਿਲ੍ਹੇ ਦੇ ਨਾਭੇ ਵਿੱਚ ਹੈ। ਸੰਸਥਾ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਹਰਿਆਣਾ ਦੇ ਹਿਸਾਰ ਵਿੱਚ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 701,
+    "ql": 55,
+    "difficulty": "Easy",
+    "sources": [
+      "ds"
+    ],
+    "aliases": [
+      "GAP-1249",
+      "038"
+    ],
+    "en": {
+      "stem": "Which operation does direct seeding of rice eliminate in Punjab’s paddy fields?",
+      "options": [
+        "Applying fertiliser",
+        "Controlling weeds",
+        "Irrigating the crop",
+        "Transplanting seedlings"
+      ],
+      "explanation": "Farmers sow seed directly in the main field. They need no separate nursery from which to transplant seedlings."
+    },
+    "hi": {
+      "stem": "पंजाब में धान की सीधी बुआई से किस काम की जरूरत नहीं रहती?",
+      "options": [
+        "खाद डालना",
+        "खरपतवार की रोकथाम",
+        "फसल की सिंचाई",
+        "पौध की रोपाई"
+      ],
+      "explanation": "किसान सीधे मुख्य खेत में बीज बोते हैं। अलग से नर्सरी तैयार करके पौध की रोपाई नहीं करनी पड़ती।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਵਿੱਚ ਝੋਨੇ ਦੀ ਸਿੱਧੀ ਬਿਜਾਈ ਕਰਨ ਨਾਲ ਕਿਹੜਾ ਕੰਮ ਕਰਨ ਦੀ ਲੋੜ ਨਹੀਂ ਰਹਿੰਦੀ?",
+      "options": [
+        "ਖਾਦ ਪਾਉਣਾ",
+        "ਨਦੀਨਾਂ ਦੀ ਰੋਕਥਾਮ",
+        "ਫ਼ਸਲ ਨੂੰ ਪਾਣੀ ਲਾਉਣਾ",
+        "ਪਨੀਰੀ ਦੀ ਲੁਆਈ"
+      ],
+      "explanation": "ਕਿਸਾਨ ਸਿੱਧੇ ਖੇਤ ਵਿੱਚ ਬੀਜ ਬੀਜਦੇ ਹਨ। ਵੱਖਰੀ ਪਨੀਰੀ ਤਿਆਰ ਕਰ ਕੇ ਉਸ ਦੀ ਲੁਆਈ ਨਹੀਂ ਕਰਨੀ ਪੈਂਦੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 702,
+    "ql": 55,
+    "difficulty": "Medium",
+    "sources": [
+      "ds"
+    ],
+    "aliases": [
+      "GAP-1250"
+    ],
+    "en": {
+      "stem": "When does Punjab Agricultural University generally recommend the first irrigation after sowing rice by the tar-wattar method?",
+      "options": [
+        "About 21 days",
+        "About 14 days",
+        "About 7 days",
+        "About 28 days"
+      ],
+      "explanation": "The seed is sown in moist soil. Under this method the first irrigation usually comes about three weeks after sowing."
+    },
+    "hi": {
+      "stem": "पंजाब कृषि विश्वविद्यालय के अनुसार तर-वत्तर विधि से धान की सीधी बुआई के लगभग कितने दिन बाद पहली सिंचाई करनी चाहिए?",
+      "options": [
+        "लगभग 21 दिन",
+        "लगभग 14 दिन",
+        "लगभग 7 दिन",
+        "लगभग 28 दिन"
+      ],
+      "explanation": "इस विधि में नम मिट्टी में बीज बोया जाता है। पहली सिंचाई आम तौर पर बुआई के लगभग तीन सप्ताह बाद होती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਅਨੁਸਾਰ ਤਰ-ਵੱਤਰ ਵਿਧੀ ਨਾਲ ਝੋਨੇ ਦੀ ਸਿੱਧੀ ਬਿਜਾਈ ਤੋਂ ਕਿੰਨੇ ਦਿਨਾਂ ਬਾਅਦ ਪਹਿਲਾ ਪਾਣੀ ਲਾਉਣ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਹੈ?",
+      "options": [
+        "ਲਗਭਗ 21 ਦਿਨ",
+        "ਲਗਭਗ 14 ਦਿਨ",
+        "ਲਗਭਗ 7 ਦਿਨ",
+        "ਲਗਭਗ 28 ਦਿਨ"
+      ],
+      "explanation": "ਇਸ ਵਿਧੀ ਵਿੱਚ ਬੀਜ ਵੱਤਰ ਵਾਲੀ ਜ਼ਮੀਨ ਵਿੱਚ ਬੀਜਿਆ ਜਾਂਦਾ ਹੈ। ਪਹਿਲਾ ਪਾਣੀ ਆਮ ਕਰਕੇ ਬਿਜਾਈ ਤੋਂ ਤਕਰੀਬਨ ਤਿੰਨ ਹਫ਼ਤੇ ਪਿੱਛੋਂ ਲਾਇਆ ਜਾਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 703,
+    "ql": 55,
+    "difficulty": "Medium",
+    "sources": [
+      "sms"
+    ],
+    "aliases": [
+      "GAP-1251"
+    ],
+    "en": {
+      "stem": "Which machine sows wheat and leaves cut paddy straw over the sown rows as mulch in the same pass?",
+      "options": [
+        "Straw baler",
+        "Rotavator",
+        "Happy Seeder",
+        "Straw rake"
+      ],
+      "explanation": "The Happy Seeder cuts stubble ahead of the seed openers. The straw left on the surface helps conserve moisture."
+    },
+    "hi": {
+      "stem": "कौन-सी मशीन एक ही बार में गेहूँ बोती है और धान की कटी पराली से बोई गई कतारों को ढक देती है?",
+      "options": [
+        "स्ट्रॉ बेलर",
+        "रोटावेटर",
+        "हैप्पी सीडर",
+        "स्ट्रॉ रेक"
+      ],
+      "explanation": "हैप्पी सीडर बीज डालने से पहले धान के बचे हुए डंठल काटता है। ऊपर बिछी पराली मिट्टी की नमी बनाए रखती है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੀ ਮਸ਼ੀਨ ਇੱਕੋ ਗੇੜੇ ਵਿੱਚ ਕਣਕ ਬੀਜ ਕੇ ਬੀਜੀਆਂ ਕਤਾਰਾਂ ਉੱਤੇ ਝੋਨੇ ਦੀ ਕੱਟੀ ਪਰਾਲੀ ਵਿਛਾ ਦਿੰਦੀ ਹੈ?",
+      "options": [
+        "ਪਰਾਲੀ ਦਾ ਬੇਲਰ",
+        "ਰੋਟਾਵੇਟਰ",
+        "ਹੈਪੀ ਸੀਡਰ",
+        "ਪਰਾਲੀ ਦਾ ਰੇਕ"
+      ],
+      "explanation": "ਹੈਪੀ ਸੀਡਰ ਬੀਜ ਪਾਉਣ ਤੋਂ ਪਹਿਲਾਂ ਖੜ੍ਹੇ ਮੁੱਢ ਕੱਟਦਾ ਹੈ। ਉੱਪਰ ਵਿਛੀ ਪਰਾਲੀ ਜ਼ਮੀਨ ਵਿੱਚ ਨਮੀ ਬਚਾਉਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 704,
+    "ql": 55,
+    "difficulty": "Medium",
+    "sources": [
+      "sms"
+    ],
+    "aliases": [
+      "GAP-1252"
+    ],
+    "en": {
+      "stem": "Where is the Super Straw Management System fitted to spread paddy straw evenly at harvest?",
+      "options": [
+        "On the cutting header of the combine",
+        "At the rear of the combine harvester",
+        "In front of the baler",
+        "Behind the seed drill"
+      ],
+      "explanation": "The rear attachment spreads straw as it leaves the combine. This prepares the field for sowing with a Happy Seeder."
+    },
+    "hi": {
+      "stem": "कटाई के समय धान की पराली समान रूप से फैलाने के लिए सुपर स्ट्रॉ मैनेजमेंट सिस्टम कहाँ लगाया जाता है?",
+      "options": [
+        "कंबाइन के अगले कटर पर",
+        "कंबाइन हार्वेस्टर के पीछे",
+        "बेलर के आगे",
+        "सीड ड्रिल के पीछे"
+      ],
+      "explanation": "कंबाइन के पीछे लगा उपकरण बाहर निकलती पराली को फैलाता है। इससे हैप्पी सीडर से बुआई आसान होती है।"
+    },
+    "pa": {
+      "stem": "ਝੋਨੇ ਦੀ ਵਾਢੀ ਵੇਲੇ ਪਰਾਲੀ ਇਕਸਾਰ ਖਿਲਾਰਨ ਲਈ ਸੁਪਰ ਸਟਰਾਅ ਮੈਨੇਜਮੈਂਟ ਸਿਸਟਮ ਕਿੱਥੇ ਲਾਇਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਕੰਬਾਈਨ ਦੇ ਅਗਲੇ ਕਟਰ ਉੱਤੇ",
+        "ਕੰਬਾਈਨ ਦੇ ਪਿਛਲੇ ਪਾਸੇ",
+        "ਬੇਲਰ ਦੇ ਅੱਗੇ",
+        "ਸੀਡ ਡਰਿੱਲ ਦੇ ਪਿੱਛੇ"
+      ],
+      "explanation": "ਕੰਬਾਈਨ ਦੇ ਪਿੱਛੇ ਲੱਗਾ ਯੰਤਰ ਬਾਹਰ ਨਿਕਲਦੀ ਪਰਾਲੀ ਖਿਲਾਰ ਦਿੰਦਾ ਹੈ। ਇਸ ਨਾਲ ਹੈਪੀ ਸੀਡਰ ਰਾਹੀਂ ਬਿਜਾਈ ਸੌਖੀ ਹੋ ਜਾਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 705,
+    "ql": 55,
+    "difficulty": "Medium",
+    "sources": [
+      "sms"
+    ],
+    "aliases": [
+      "GAP-1253"
+    ],
+    "en": {
+      "stem": "After harvesting rice, a farmer drills wheat seed into the soil without first ploughing the field. Which practice is this?",
+      "options": [
+        "Zero tillage",
+        "Summer ploughing",
+        "Puddling",
+        "Deep tillage"
+      ],
+      "explanation": "A zero-till drill opens narrow slots for seed. The farmer saves the time and fuel needed to plough the whole field."
+    },
+    "hi": {
+      "stem": "धान काटने के बाद किसान बिना जुताई किए ड्रिल से गेहूँ बोता है। यह कौन-सी विधि है?",
+      "options": [
+        "शून्य जुताई",
+        "गर्मियों की जुताई",
+        "गीले खेत की मचाई",
+        "गहरी जुताई"
+      ],
+      "explanation": "जीरो टिल ड्रिल बीज के लिए पतली लकीरें खोलती है। पूरे खेत की जुताई का समय और ईंधन बचता है।"
+    },
+    "pa": {
+      "stem": "ਝੋਨਾ ਵੱਢਣ ਮਗਰੋਂ ਕਿਸਾਨ ਬਿਨਾਂ ਵਾਹੇ ਖੇਤ ਵਿੱਚ ਡਰਿੱਲ ਨਾਲ ਕਣਕ ਬੀਜਦਾ ਹੈ। ਇਹ ਕਿਹੜੀ ਵਿਧੀ ਹੈ?",
+      "options": [
+        "ਜ਼ੀਰੋ ਟਿੱਲੇਜ",
+        "ਗਰਮੀਆਂ ਦੀ ਵਾਹੀ",
+        "ਕੱਦੂ ਕਰਨਾ",
+        "ਡੂੰਘੀ ਵਾਹੀ"
+      ],
+      "explanation": "ਜ਼ੀਰੋ ਟਿੱਲ ਡਰਿੱਲ ਬੀਜ ਪਾਉਣ ਲਈ ਤੰਗ ਖੁੱਡਾਂ ਬਣਾਉਂਦੀ ਹੈ। ਸਾਰਾ ਖੇਤ ਵਾਹੁਣ ਦਾ ਸਮਾਂ ਅਤੇ ਤੇਲ ਬਚਦਾ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 706,
+    "ql": 55,
+    "difficulty": "Medium",
+    "sources": [
+      "punjabAgPolicy"
+    ],
+    "aliases": [
+      "GAP-1278"
+    ],
+    "en": {
+      "stem": "Which change diversifies the kharif crop on a Punjab farm previously growing only paddy?",
+      "options": [
+        "Growing early and late rice varieties",
+        "Direct seeding of rice",
+        "Growing maize on part of the land",
+        "Transplanting rice by machine"
+      ],
+      "explanation": "Maize replaces paddy on part of the farm and reduces irrigation demand. Direct seeding changes how rice is sown."
+    },
+    "hi": {
+      "stem": "पंजाब के एक खेत में खरीफ में केवल धान उगाया जाता था। किस बदलाव से दूसरी फसल भी उगाई जाएगी?",
+      "options": [
+        "धान की अगेती और पछेती किस्में लगाना",
+        "धान की सीधी बुवाई करना",
+        "कुछ हिस्से में मक्का बोना",
+        "मशीन से धान की रोपाई करना"
+      ],
+      "explanation": "कुछ रकबे में मक्का लगाने से धान का रकबा और सिंचाई की जरूरत घटती है। सीधी बुवाई में धान बोने का तरीका बदलता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਇੱਕ ਕਿਸਾਨ ਸਾਉਣੀ ਵਿੱਚ ਸਿਰਫ਼ ਝੋਨਾ ਲਾਉਂਦਾ ਸੀ। ਕਿਹੜੀ ਤਬਦੀਲੀ ਨਾਲ ਉਸ ਦੇ ਖੇਤ ਵਿੱਚ ਫ਼ਸਲੀ ਵੰਨ-ਸੁਵੰਨਤਾ ਆਵੇਗੀ?",
+      "options": [
+        "ਝੋਨੇ ਦੀਆਂ ਅਗੇਤੀਆਂ ਅਤੇ ਪਛੇਤੀਆਂ ਕਿਸਮਾਂ ਲਾਉਣ ਨਾਲ",
+        "ਝੋਨੇ ਦੀ ਸਿੱਧੀ ਬਿਜਾਈ ਨਾਲ",
+        "ਕੁਝ ਰਕਬੇ ਵਿੱਚ ਮੱਕੀ ਬੀਜਣ ਨਾਲ",
+        "ਮਸ਼ੀਨ ਨਾਲ ਝੋਨਾ ਲਾਉਣ ਨਾਲ"
+      ],
+      "explanation": "ਕੁਝ ਰਕਬੇ ਵਿੱਚ ਮੱਕੀ ਬੀਜਣ ਨਾਲ ਝੋਨੇ ਦਾ ਰਕਬਾ ਅਤੇ ਸਿੰਜਾਈ ਦੀ ਲੋੜ ਘਟਦੀ ਹੈ। ਸਿੱਧੀ ਬਿਜਾਈ ਨਾਲ ਝੋਨਾ ਬੀਜਣ ਦਾ ਢੰਗ ਬਦਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 707,
+    "ql": 55,
+    "difficulty": "Medium",
+    "sources": [
+      "lea"
+    ],
+    "aliases": [
+      "GAP-1301"
+    ],
+    "en": {
+      "stem": "A Punjab farmer compares the colour of basmati leaves with the PAU Leaf Colour Chart. Which nutrient requirement is being assessed?",
+      "options": [
+        "Phosphorus",
+        "Potassium",
+        "Zinc",
+        "Nitrogen"
+      ],
+      "explanation": "Leaf greenness helps the farmer decide whether to apply more urea, which supplies nitrogen."
+    },
+    "hi": {
+      "stem": "पंजाब का एक किसान बासमती की पत्तियों का रंग पंजाब कृषि विश्वविद्यालय के रंग चार्ट से मिलाता है। वह किस पोषक तत्व की जरूरत का पता लगा रहा है?",
+      "options": [
+        "फॉस्फोरस",
+        "पोटैशियम",
+        "जस्ता",
+        "नाइट्रोजन"
+      ],
+      "explanation": "पत्तियों का हरापन देखकर किसान तय करता है कि और यूरिया डालने की जरूरत है या नहीं। यूरिया से नाइट्रोजन मिलती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦਾ ਇੱਕ ਕਿਸਾਨ ਬਾਸਮਤੀ ਦੇ ਪੱਤਿਆਂ ਦਾ ਰੰਗ ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦੇ ਰੰਗ ਚਾਰਟ ਨਾਲ ਮਿਲਾਉਂਦਾ ਹੈ। ਉਹ ਕਿਸ ਖ਼ੁਰਾਕੀ ਤੱਤ ਦੀ ਲੋੜ ਦਾ ਪਤਾ ਲਾ ਰਿਹਾ ਹੈ?",
+      "options": [
+        "ਫਾਸਫੋਰਸ",
+        "ਪੋਟਾਸ਼ੀਅਮ",
+        "ਜ਼ਿੰਕ",
+        "ਨਾਈਟ੍ਰੋਜਨ"
+      ],
+      "explanation": "ਪੱਤਿਆਂ ਦਾ ਹਰਾਪਣ ਵੇਖ ਕੇ ਕਿਸਾਨ ਫ਼ੈਸਲਾ ਕਰਦਾ ਹੈ ਕਿ ਹੋਰ ਯੂਰੀਆ ਪਾਉਣ ਦੀ ਲੋੜ ਹੈ ਜਾਂ ਨਹੀਂ। ਯੂਰੀਆ ਤੋਂ ਨਾਈਟ੍ਰੋਜਨ ਮਿਲਦੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 708,
+    "ql": 55,
+    "difficulty": "Medium",
+    "sources": [
+      "rice"
+    ],
+    "aliases": [
+      "GAP-1302",
+      "CP006-Q606"
+    ],
+    "en": {
+      "stem": "Which instrument helps a Punjab paddy grower decide when to irrigate by measuring how tightly the soil holds water?",
+      "options": [
+        "Water flow meter",
+        "Tensiometer",
+        "Rain gauge",
+        "Hygrometer"
+      ],
+      "explanation": "A tensiometer measures soil water tension. As the soil dries, roots must work harder to draw water."
+    },
+    "hi": {
+      "stem": "मिट्टी पानी को कितनी मजबूती से थामे हुए है, यह मापकर धान की सिंचाई का समय तय करने में कौन-सा यंत्र मदद करता है?",
+      "options": [
+        "जल प्रवाहमापी",
+        "टेंशियोमीटर",
+        "वर्षामापी",
+        "वायु आर्द्रतामापी"
+      ],
+      "explanation": "टेंशियोमीटर से मिट्टी में पानी खींचने के लिए जरूरी बल का अनुमान मिलता है। मिट्टी सूखने पर जड़ों को पानी खींचने के लिए अधिक बल लगाना पड़ता है।"
+    },
+    "pa": {
+      "stem": "ਮਿੱਟੀ ਨੇ ਪਾਣੀ ਨੂੰ ਕਿੰਨੀ ਮਜ਼ਬੂਤੀ ਨਾਲ ਫੜਿਆ ਹੋਇਆ ਹੈ, ਇਹ ਮਾਪ ਕੇ ਝੋਨੇ ਨੂੰ ਪਾਣੀ ਦੇਣ ਦਾ ਸਮਾਂ ਤੈਅ ਕਰਨ ਲਈ ਕਿਹੜਾ ਯੰਤਰ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ?",
+      "options": [
+        "ਪਾਣੀ ਦਾ ਵਹਾਅ ਮਾਪਣ ਵਾਲਾ ਯੰਤਰ",
+        "ਟੈਂਸ਼ੀਓਮੀਟਰ",
+        "ਮੀਂਹ ਮਾਪਣ ਵਾਲਾ ਯੰਤਰ",
+        "ਹਵਾ ਦੀ ਨਮੀ ਮਾਪਣ ਵਾਲਾ ਯੰਤਰ"
+      ],
+      "explanation": "ਟੈਂਸ਼ੀਓਮੀਟਰ ਮਿੱਟੀ ਵਿੱਚ ਪਾਣੀ ਦੀ ਖਿੱਚ ਮਾਪਦਾ ਹੈ। ਮਿੱਟੀ ਸੁੱਕਣ ਨਾਲ ਜੜ੍ਹਾਂ ਨੂੰ ਪਾਣੀ ਖਿੱਚਣ ਲਈ ਵੱਧ ਜ਼ੋਰ ਲਾਉਣਾ ਪੈਂਦਾ ਹੈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 709,
+    "ql": 55,
+    "difficulty": "Medium",
+    "sources": [
+      "laser"
+    ],
+    "aliases": [
+      "GAP-1303",
+      "CP006-Q604"
+    ],
+    "en": {
+      "stem": "Water collects in low patches of a Punjab field while higher patches stay dry. Which operation directly corrects the uneven surface?",
+      "options": [
+        "Deep ploughing",
+        "Straw mulching",
+        "Zero tillage",
+        "Laser land levelling"
+      ],
+      "explanation": "A laser-guided scraper moves soil from high spots to low ones so irrigation water spreads evenly."
+    },
+    "hi": {
+      "stem": "पंजाब के एक खेत में नीची जगहों पर पानी भर जाता है और ऊँची जगहें सूखी रहती हैं। खेत की ऊँचाई का यह अंतर किस विधि से दूर होगा?",
+      "options": [
+        "गहरी जुताई",
+        "पराली बिछाना",
+        "बिना जुताई के बुवाई",
+        "लेजर से खेत समतल करना"
+      ],
+      "explanation": "लेजर की मदद से कराहा ऊँची जगहों से मिट्टी हटाकर नीची जगहों पर डालता है। इससे पानी पूरे खेत में समान रूप से फैलता है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੇ ਇੱਕ ਖੇਤ ਵਿੱਚ ਨੀਵੀਆਂ ਥਾਵਾਂ ਉੱਤੇ ਪਾਣੀ ਖੜ੍ਹ ਜਾਂਦਾ ਹੈ ਅਤੇ ਉੱਚੀਆਂ ਥਾਵਾਂ ਸੁੱਕੀਆਂ ਰਹਿ ਜਾਂਦੀਆਂ ਹਨ। ਖੇਤ ਨੂੰ ਪੱਧਰਾ ਕਿਵੇਂ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ?",
+      "options": [
+        "ਡੂੰਘਾ ਹਲ ਵਾਹ ਕੇ",
+        "ਪਰਾਲੀ ਵਿਛਾ ਕੇ",
+        "ਬਿਨਾਂ ਵਾਹੇ ਬਿਜਾਈ ਕਰ ਕੇ",
+        "ਲੇਜ਼ਰ ਵਾਲਾ ਕਰਾਹਾ ਲਾ ਕੇ"
+      ],
+      "explanation": "ਲੇਜ਼ਰ ਵਾਲਾ ਕਰਾਹਾ ਉੱਚੀਆਂ ਥਾਵਾਂ ਤੋਂ ਮਿੱਟੀ ਚੁੱਕ ਕੇ ਨੀਵੀਆਂ ਥਾਵਾਂ ਉੱਤੇ ਪਾਉਂਦਾ ਹੈ। ਇਸ ਨਾਲ ਪਾਣੀ ਸਾਰੇ ਖੇਤ ਵਿੱਚ ਇਕਸਾਰ ਫੈਲਦਾ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 710,
+    "ql": 55,
+    "difficulty": "Medium",
+    "sources": [
+      "seed"
+    ],
+    "aliases": [
+      "GAP-1304"
+    ],
+    "en": {
+      "stem": "In PAU’s combine-mounted surface seeding method, what is broadcast while paddy is being harvested?",
+      "options": [
+        "Wheat seed and basal fertiliser",
+        "Paddy seed and herbicide",
+        "Paddy seed and basal fertiliser",
+        "Wheat seed and herbicide"
+      ],
+      "explanation": "The attachment spreads wheat seed and fertiliser as the combine cuts paddy. The straw left on the field serves as mulch."
+    },
+    "hi": {
+      "stem": "पंजाब कृषि विश्वविद्यालय की सतही बुवाई विधि में धान की कटाई के समय कंबाइन से जुड़े यंत्र से क्या बिखेरा जाता है?",
+      "options": [
+        "गेहूँ का बीज और बुवाई की खाद",
+        "धान का बीज और खरपतवारनाशी",
+        "धान का बीज और बुवाई की खाद",
+        "गेहूँ का बीज और खरपतवारनाशी"
+      ],
+      "explanation": "धान की कटाई के साथ ही यंत्र गेहूँ का बीज और खाद बिखेरता है। खेत में बची पराली मिट्टी को ढक लेती है।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਖੇਤੀਬਾੜੀ ਯੂਨੀਵਰਸਿਟੀ ਦੀ ਸਤਹੀ ਬਿਜਾਈ ਵਿਧੀ ਵਿੱਚ ਝੋਨਾ ਵੱਢਣ ਵੇਲੇ ਕੰਬਾਈਨ ਨਾਲ ਲੱਗਾ ਯੰਤਰ ਖੇਤ ਵਿੱਚ ਕੀ ਖਿਲਾਰਦਾ ਹੈ?",
+      "options": [
+        "ਕਣਕ ਦਾ ਬੀਜ ਅਤੇ ਬਿਜਾਈ ਵੇਲੇ ਪਾਈ ਜਾਣ ਵਾਲੀ ਖਾਦ",
+        "ਝੋਨੇ ਦਾ ਬੀਜ ਅਤੇ ਨਦੀਨਨਾਸ਼ਕ",
+        "ਝੋਨੇ ਦਾ ਬੀਜ ਅਤੇ ਬਿਜਾਈ ਵੇਲੇ ਪਾਈ ਜਾਣ ਵਾਲੀ ਖਾਦ",
+        "ਕਣਕ ਦਾ ਬੀਜ ਅਤੇ ਨਦੀਨਨਾਸ਼ਕ"
+      ],
+      "explanation": "ਝੋਨਾ ਵੱਢਣ ਦੇ ਨਾਲ ਹੀ ਯੰਤਰ ਕਣਕ ਦਾ ਬੀਜ ਅਤੇ ਖਾਦ ਖਿਲਾਰਦਾ ਹੈ। ਖੇਤ ਵਿੱਚ ਰਹਿ ਗਈ ਪਰਾਲੀ ਮਿੱਟੀ ਨੂੰ ਢੱਕ ਲੈਂਦੀ ਹੈ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 711,
+    "ql": 55,
+    "difficulty": "Hard",
+    "sources": [
+      "ds",
+      "sms"
+    ],
+    "aliases": [
+      "GAP-1249"
+    ],
+    "en": {
+      "stem": "I. Direct seeding of paddy requires a separate transplanting nursery.\nII. Zero-till wheat can be drilled after paddy harvest without first ploughing the field.\nWhich statements are correct?",
+      "options": [
+        "I only",
+        "Both I and II",
+        "II only",
+        "Neither I nor II"
+      ],
+      "explanation": "Direct seeding removes the nursery stage. Zero tillage avoids preparatory ploughing, a different operation."
+    },
+    "hi": {
+      "stem": "I. धान की सीधी बुवाई में रोपाई के लिए अलग नर्सरी चाहिए।\nII. धान की कटाई के बाद बिना जुताई के ज़ीरो टिल ड्रिल से गेहूँ बोया जा सकता है।\nकौन-से कथन सही हैं?",
+      "options": [
+        "केवल I",
+        "I और II दोनों",
+        "केवल II",
+        "न I, न II"
+      ],
+      "explanation": "सीधी बुवाई में पौध तैयार नहीं करनी पड़ती। ज़ीरो टिलेज में बुवाई से पहले जुताई नहीं होती।"
+    },
+    "pa": {
+      "stem": "I. ਝੋਨੇ ਦੀ ਸਿੱਧੀ ਬਿਜਾਈ ਲਈ ਵੱਖਰੀ ਪਨੀਰੀ ਚਾਹੀਦੀ ਹੈ।\nII. ਝੋਨਾ ਵੱਢਣ ਮਗਰੋਂ ਬਿਨਾਂ ਵਾਹੇ ਜ਼ੀਰੋ ਟਿੱਲ ਡਰਿੱਲ ਨਾਲ ਕਣਕ ਬੀਜੀ ਜਾ ਸਕਦੀ ਹੈ।\nਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ I",
+        "I ਤੇ II ਦੋਵੇਂ",
+        "ਸਿਰਫ਼ II",
+        "ਨਾ I ਤੇ ਨਾ II"
+      ],
+      "explanation": "ਸਿੱਧੀ ਬਿਜਾਈ ਵਿੱਚ ਪਨੀਰੀ ਨਹੀਂ ਬੀਜਣੀ ਪੈਂਦੀ। ਜ਼ੀਰੋ ਟਿੱਲ ਵਿਧੀ ਵਿੱਚ ਬਿਜਾਈ ਤੋਂ ਪਹਿਲਾਂ ਵਾਹੀ ਨਹੀਂ ਹੁੰਦੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 712,
+    "ql": 55,
+    "difficulty": "Hard",
+    "sources": [
+      "pot",
+      "lic",
+      "pauFruits",
+      "bu"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each Punjab centre with its crop or livestock research speciality.\nA. Jalandhar\nB. Pathankot\nC. Abohar\nD. Nabha\n\n1. Litchi\n2. Kinnow\n3. Potato\n4. Buffalo research",
+      "options": [
+        "A–1  B–2  C–4  D–3",
+        "A–3  B–1  C–2  D–4",
+        "A–2  B–4  C–3  D–1",
+        "A–4  B–2  C–1  D–3"
+      ],
+      "explanation": "The correct matches are Jalandhar — Potato, Pathankot — Litchi, Abohar — Kinnow, Nabha — Buffalo research."
+    },
+    "hi": {
+      "stem": "पंजाब के प्रत्येक स्थान को उसकी प्रमुख फ़सल या पशुधन अनुसंधान से मिलाइए।\nA. जालंधर\nB. पठानकोट\nC. अबोहर\nD. नाभा\n\n1. लीची\n2. किन्नू\n3. आलू\n4. भैंस अनुसंधान",
+      "options": [
+        "A–1  B–2  C–4  D–3",
+        "A–3  B–1  C–2  D–4",
+        "A–2  B–4  C–3  D–1",
+        "A–4  B–2  C–1  D–3"
+      ],
+      "explanation": "सही जोड़ियाँ हैं जालंधर — आलू, पठानकोट — लीची, अबोहर — किन्नू, नाभा — भैंस अनुसंधान।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਦੀ ਹਰੇਕ ਥਾਂ ਨੂੰ ਉਸ ਦੀ ਫ਼ਸਲ ਜਾਂ ਪਸ਼ੂਧਨ ਖੋਜ ਨਾਲ ਮਿਲਾਓ।\nA. ਜਲੰਧਰ\nB. ਪਠਾਨਕੋਟ\nC. ਅਬੋਹਰ\nD. ਨਾਭਾ\n\n1. ਲੀਚੀ\n2. ਕਿੰਨੂ\n3. ਆਲੂ\n4. ਮੱਝਾਂ ਬਾਰੇ ਖੋਜ",
+      "options": [
+        "A–1  B–2  C–4  D–3",
+        "A–3  B–1  C–2  D–4",
+        "A–2  B–4  C–3  D–1",
+        "A–4  B–2  C–1  D–3"
+      ],
+      "explanation": "ਸਹੀ ਜੋੜੀਆਂ ਹਨ ਜਲੰਧਰ — ਆਲੂ, ਪਠਾਨਕੋਟ — ਲੀਚੀ, ਅਬੋਹਰ — ਕਿੰਨੂ, ਨਾਭਾ — ਮੱਝਾਂ ਬਾਰੇ ਖੋਜ।"
+    },
+    "correctIndex": 1
+  }
+]
