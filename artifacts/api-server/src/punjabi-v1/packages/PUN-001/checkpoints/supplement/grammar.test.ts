@@ -1,3 +1,5 @@
+import { scenes27, marked27 } from "./phraseContexts";
+import { examples27 } from "./cp027";
 import { checkClause } from "./clause-check";
 import { checkParts } from "./parts-check";
 import { parts } from "./parts-data";
@@ -141,6 +143,7 @@ for (const f of CP020_FAMILIES) {
 const stems=new Set<string>(), ids=new Set<string>();
 const request={packageId:"PUN-001",language:"pa" as const,seed:"grammar-audit",count:12};
 assert.deepEqual(pkg.cpIds,Object.keys(cpTitles));
+const notes27=new Set<string>(), sources27=new Set<string>();
 const clauseSets=new Set<string>(), clauseNotes=new Set<string>(), clauseSources=new Set<string>();
 const expressionPairs=new Set<string>();
 for(const cp of supplements){
@@ -197,7 +200,64 @@ for(const cp of supplements){
           clauseSets.add(signature);
         }
       }
-      if(n===26&&f.familyId>="F04"){expected=checkClause(f.familyId,stem);}else if(n===26){
+      if(n===27){
+        const note=normalized(String(q.explanation));
+        assert(!notes27.has(note),stem);
+        notes27.add(note);
+        for(const id of q.authorityIds as string[]) sources27.add(id);
+        assert(stem.includes("\n") && !/  |\n\n/.test(stem),stem);
+      }
+      if(n===27 && f.familyId>"F06"){
+        const rec=scenes27[(a!-60)%40]!;
+        const [place,actor,manner,,adj,noun,gender]=rec;
+        const g=Number(gender), np=adj+" "+noun;
+        const lines=stem.split("\n").slice(0,-1).map(s=>s.replace(/^\d+\. /,""));
+        const relative=[["ਜਿਹੜਾ","ਜਿਹੜੀ","ਜਿਹੜੇ","ਜਿਹੜੀਆਂ"][g],noun,adj,g>=2?"ਹਨ":"ਹੈ"].join(" ");
+        switch(f.familyId){
+          case "F07":expected=adj!;break;
+          case "F08":expected=manner!;break;
+          case "F09":expected=place!;break;
+          case "F10":expected=["ਕਿਹੜਾ","ਕਿਹੜੀ","ਕਿਹੜੇ","ਕਿਹੜੀਆਂ"][g]!;break;
+          case "F11":assert(stem.includes(relative));expected=np;break;
+          case "F12":expected=[actor,place,manner].map(x=>lines.indexOf(x!)).join(" / ");break;
+          case "F13":expected=manner!;break;
+          case "F14":expected=["ਦੂਜਾ","ਦੂਜੀ","ਦੂਜੇ","ਦੂਜੀਆਂ"][g]+" "+noun;assert(!stem.includes(expected));break;
+          case "F15":expected=lines.map(l=>{assert(l.includes(np));return l.startsWith("“"+np+" ")?"ਕਰਤਾ":"ਕਰਮ"}).join(" / ");break;
+          case "F16":expected=["ਕੋਈ ਨਹੀਂ","ਇੱਕ","ਦੋ","ਤਿੰਨ"][lines.filter(l=>/ (ਹੈ|ਹਨ)$/.test(l)||(l.startsWith("ਜਦੋਂ ")&&l.endsWith(rec[8]!))).length]!;break;
+          case "F17":expected=relative+", ਉਹ "+rec[8]+"।";break;
+          case "F18":
+            expected=marked27[a!-100]![3]!;
+            assert(options.every(option=>lines[0]!.includes(option)),stem);
+            assert(options.some(option=>option!==expected && expected.endsWith(" "+option) && option.endsWith(" ਨੂੰ")),stem);
+            assert(options.some(option=>option!==expected && option.includes(expected)),stem);
+            break;
+          default:throw Error(f.familyId);
+        }
+      }else if(n===27){
+        const [subject,object,verb]=examples27[a!]!;
+        assert(stem.includes(examples27[a!]!.join(" ")+"।"));
+        const lines=stem.split("\n");
+        switch(f.familyId){
+          case "F01": {
+            const marked=lines[1]!.split("‘")[1]!.split("’")[0];
+            assert(marked===subject||marked===object);
+            expected=marked===subject?"ਕਰਤਾ":"ਕਰਮ";break;
+          }
+          case "F02":expected=verb;break;
+          case "F03":expected=object;break;
+          case "F04":expected=[subject,object,verb].join(" / ");break;
+          case "F05":{
+            const first=lines[1]!.includes("‘"+subject+"’"),second=lines[2]!.includes("‘"+verb+"’");
+            expected=first?(second?"ਦੋਵੇਂ ਸਹੀ":"ਕੇਵਲ ਪਹਿਲਾ ਸਹੀ"):(second?"ਕੇਵਲ ਦੂਜਾ ਸਹੀ":"ਦੋਵੇਂ ਗ਼ਲਤ");break;
+          }
+          case "F06":{
+            const other=examples27[b!]!;
+            assert(lines[1]!.includes(other.join(" ")));
+            expected=object+" / "+other[0];break;
+          }
+          default:throw Error(f.familyId);
+        }
+      }else if(n===26&&f.familyId>="F04"){expected=checkClause(f.familyId,stem);}else if(n===26){
         const classify=(sentence:string)=>{
           if(sentence.includes(" ਕਿਉਂਕਿ "))return "ਕਾਰਨ ਦੱਸਣ ਵਾਲਾ ਕਿਰਿਆ-ਵਿਸ਼ੇਸ਼ਣ ਉਪਵਾਕ";
           if(sentence.includes(" ਕਿ "))return "ਨਾਂਵ ਉਪਵਾਕ";
@@ -328,13 +388,15 @@ for (const cpId of pkg.cpIds.slice(15)) {
   assert.ok(next.every(q=>!keys.includes(punKey(q.stem,q.options))));
 }
 assert.equal(expressionPairs.size,72);
+assert.equal(notes27.size,840);
+assert.equal(sources27.size,140);
 assert.equal(clauseNotes.size,764);
 assert.equal(clauseSets.size,396);
 assert.equal(clauseSources.size,156);
-assert.equal(stems.size,9924);
-console.log("Passed 9924 questions, 128 families and 6 new checkpoint rotations");
+assert.equal(stems.size,10764);
+console.log("Passed 10764 questions, 146 families and 7 new checkpoint rotations");
 
-for(const [cpId,levelSize] of [["PUN-001-CP021",280],["PUN-001-CP022",320],["PUN-001-CP023",1112],["PUN-001-CP024",456],["PUN-001-CP025",256],["PUN-001-CP026",244]] as const) {
+for(const [cpId,levelSize] of [["PUN-001-CP021",280],["PUN-001-CP022",320],["PUN-001-CP023",1112],["PUN-001-CP024",456],["PUN-001-CP025",256],["PUN-001-CP026",244],["PUN-001-CP027",280]] as const) {
 for (const difficulty of ["Easy","Medium","Hard","Mixed"]) {
   for (let i=0; i<12; i++) {
     const input = {...request,canonicalProblemId:cpId,difficulty,count:50,seed:cpId+"-"+i};

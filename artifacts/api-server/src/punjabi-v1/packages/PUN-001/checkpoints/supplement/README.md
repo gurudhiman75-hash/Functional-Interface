@@ -1,6 +1,6 @@
-# Punjabi Grammar review · CP001–CP026
+# Punjabi Grammar review · CP001–CP027
 
-The current supplement adds 128 families and 9,924 prompts from 1,576 entries. CP017 owns its phonetics exercises. CP016 owns its paired punctuation family, including the original twelve examples.
+The current supplement adds 146 families and 10,764 prompts from 1,716 entries. CP017 owns its phonetics exercises. CP016 owns its paired punctuation family, including the original twelve examples.
 
 | Checkpoint | Changes | Added prompts |
 |---|---|---:|
@@ -13,6 +13,7 @@ The current supplement adds 128 families and 9,924 prompts from 1,576 entries. C
 | CP024 | Direct and indirect speech, interjections and quotation punctuation | 1,368 |
 | CP025 | Subject and predicate in statements, instructions and clauses | 768 |
 | CP026 | Functions and boundaries of dependent clauses | 764 |
+| CP027 | Phrase roles, agreement, boundaries and transformation | 840 |
 
 Originally, of the 432 draft prompts, 72 duplicated existing tasks and were removed. This also removes the disputed Sangrur dialect example. CP022 supports 752 easy, 1,040 medium and 1,040 hard questions. CP023 supports 1,112 easy, 1,112 medium and 1,128 hard questions. The counts exclude option permutations. Correct positions are balanced across each complete family. A single family or difficulty can run out before the whole checkpoint does.
 
@@ -170,3 +171,38 @@ All 156 contexts are original editorial examples under manual review. Each range
 F04–06 test relation, reverse selection and completion. F07–09 correct a marked connector, isolate the odd relation and retain the full main part including any correlate. F10–12 match, count and evaluate two claims. Each uses 60 targets. F13 has 32 ordered contrasts, including same-role pairs and both directions for ਜਦੋਂ and ਜਿੱਥੇ. A repeated context tests a different operation. F07 shows a proposed incorrect connector separately from the sentence. Temporal examples put the time clause first. Each A065–124 example has a contextual clue. Difficulty is editorial.
 
 A141–156 place the exact dependent clauses from A125–140 in adverbial contexts. F13 seeds 17–32 compare these with noun modifiers. F06 requires inference from the sentence. F08 contrasts two different adverbial functions and a temporal or causal clause with one noun or adjective clause. The [Punjab Police SI 9 July 2023 paper I, shift 1, Q92–93 reproduction](https://www.mocksutra.com/exams/punjab-police/asi/previous-papers/punjab-police-si-2023-07-09-paper-1-shift-1) supports distinguishing clause structure and classifying examples. This secondary source concerns broader sentence classification. It does not establish frequency or certify the original CP026 questions.
+
+## CP027 · ਵਾਕੰਸ਼ਾਂ ਦੀ ਪਛਾਣ ਤੇ ਵਰਤੋਂ
+
+A001–A060 are original review examples with explicit subjects and unmarked direct objects. F01–F06 test noun phrase roles, complete verbal groups, object extent, segmentation, paired claims and comparison across sentences. The same contexts recur across tasks. These first six families give 120 questions per difficulty. CP025 covers subject and predicate and CP026 covers dependent clauses.
+
+Terminology reference: Punjabipedia, [ਕਰਤਾ ਨਾਂਵ ਵਾਕੰਸ਼](https://punjabipedia.org/topic.aspx?txt=ਕਰਤਾ+ਨਾਂਵ++ਵਾਕੰਸ਼). REET 2015 Level 2, p. 31 Q52 addresses a related verb phrase topic. These questions are original and have no verified Punjab exam attribution.
+
+### CP027 expansion · 30 December 2026
+
+The first 360 stems and keys were retained. The final editorial pass revised explanations, strengthened all 40 marked-object option sets and clarified A110, which received a new question fingerprint. All answer positions were retained. Each new family adds 40 tasks, bringing each difficulty to 280. Difficulty is editorial. All 140 authority records are original teaching examples pending independent approval. A061–A100 each group a setting with related noun and verb material, not a single sentence. A101–A140 each record a time, place, agent, marked object and verb. IDs follow the one-based row order in phraseContexts.ts after A060. See the authorityIds on each generated question for secondary references.
+
+| Family | Prior tasks | Decision and task | Independent check |
+|---|---:|---|---|
+| F01 | 60 | Retain role identification | Compare marked span to subject |
+| F02 | 60 | Retain complete verbal group | Compare recorded verb |
+| F03 | 60 | Retain unmarked object | Compare full object |
+| F04 | 60 | Retain boundaries | Reconstruct all three spans |
+| F05 | 60 | Retain statement evaluation | Evaluate both claims |
+| F06 | 60 | Retain cross-sentence matching | Compare both sources |
+| F07 | 0 | Add adjective extent including degree | Compare adjective group |
+| F08 | 0 | Distinguish manner from place | Check manner field |
+| F09 | 0 | Identify complete postpositional span | Check location field |
+| F10 | 0 | Supply interrogative agreeing with noun | Derive gender and number form |
+| F11 | 0 | Reduce relative clause preserving degree | Rebuild noun phrase |
+| F12 | 0 | Match agent, place and manner | Locate numbered spans |
+| F13 | 0 | Identify exception among locations | Compare manner |
+| F14 | 0 | Repair deliberately incorrect agreement | Reject input form and verify correction |
+| F15 | 0 | Contrast identical span across roles | Check both lines and all four outcomes |
+| F16 | 0 | Count clauses among three groups | Identify finite endings including past tense |
+| F17 | 0 | Expand modifier inside a full sentence | Rebuild relative and main clauses |
+| F18 | 0 | Identify marked object under inversion | Compare patient field |
+
+Terminology and rule references on Punjabipedia, ਪੰਜਾਬੀ ਵਿਆਕਰਨ ਅਤੇ ਭਾਸ਼ਾ ਵਿਗਿਆਨ ਤਕਨੀਕੀ ਸ਼ਬਦਾਵਲੀ ਦਾ ਵਿਸ਼ਾ-ਕੋਸ਼, indexed by entry title. See ਕਰਤਾ ਨਾਂਵ ਵਾਕੰਸ਼ above for F01–06, F15 and F18. See [ਵਿਸ਼ੇਸ਼ਣ ਵਾਕੰਸ਼](https://ns1.punjabipedia.org/topic.aspx?txt=ਵਿਸ਼ੇਸ਼ਣ+ਵਾਕੰਸ਼) for F07 and modifier boundaries in F11/F17, and [ਕਿਰਿਆ ਵਿਸ਼ੇਸ਼ਣ ਵਾਕੰਸ਼ / ਸਬੰਧਕੀ ਵਾਕੰਸ਼](https://punjabipedia.org/topic.aspx?txt=ਕਿਰਿਆ+ਵਿਸ਼ੇਸ਼ਣ++ਵਾਕੰਸ਼%5Cਸਬੰਧਕੀ+ਵਾਕੰਸ਼) for F08–09 and F12–13. F10, F14 and F16 are editorial rule exercises. No Punjab paper or official answer key attribution is claimed.
+
+Reused settings support distinct operations. F11 shortens an isolated clause while F17 restores the full sentence. CP025 addresses subject and predicate and CP026 analyzes clause function. In the 79,960 earlier generated samples screened, no exact normalized CP027 prompt matched. This comparison is a sample across earlier checkpoints, not proof of semantic uniqueness.

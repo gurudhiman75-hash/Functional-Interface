@@ -12,6 +12,8 @@ function familiesFor(cpId: string) {
 const compounds = familiesFor("PUN-001-CP021");
 const voices = familiesFor("PUN-001-CP022");
 const meanings = familiesFor("PUN-001-CP023");
+const phrases27 = familiesFor("PUN-001-CP027");
+export function phraseBatch(history?: Set<string>) { return vocabularyBatch(phrases27,"PUN-001-CP027",history); }
 const clauses = familiesFor("PUN-001-CP026");
 export function clauseBatch(history?: Set<string>) { return vocabularyBatch(clauses,"PUN-001-CP026",history); }
 const parts = familiesFor("PUN-001-CP025");
