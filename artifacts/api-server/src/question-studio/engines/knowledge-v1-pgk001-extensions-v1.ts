@@ -73,6 +73,19 @@ export function pgkAncientGapQl(id: string) {
   return ancientGaps.get(id.replace(/-(EN|HI|PA)$/, ""))?.[0];
 }
 
+// Keep saved CP011 extension identities intact when selecting a single lane.
+const medievalGaps = new Map<string, [string, string]>([
+  ["PGK-001-GAP-234", ["PGK-001-QL-076", "bhat2"]],
+  ["PGK-001-GAP-802", ["PGK-001-QL-071", "lodi"]],
+  ["PGK-001-GAP-845", ["PGK-001-QL-075", "bhakti"]],
+  ["PGK-001-GAP-895", ["PGK-001-QL-071", "chis2"]],
+  ["PGK-001-GAP-930", ["PGK-001-QL-076", "chis2"]],
+  ["PGK-001-GAP-1306", ["PGK-001-QL-072", "sher"]],
+]);
+export function pgkMedievalGapQl(id: string) {
+  return medievalGaps.get(id.replace(/-(EN|HI|PA)$/, ""))?.[0];
+}
+
 const gapIndex = new Map<PgkGapLocaleV1, Map<string, ReturnType<typeof generatePgkSyllabusGapReviewV1>[number]>>();
 function gapRows(language: PgkGapLocaleV1) {
   let index = gapIndex.get(language);
@@ -125,7 +138,8 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
   const river = riverGaps.get(canonicalProblemId);
   const agricultureQl = pgkAgricultureGapQl(canonicalProblemId);
   const ancient = ancientGaps.get(canonicalProblemId);
-  const gap = river ?? ancient ?? wildlifeGaps.get(canonicalProblemId) ?? (agricultureQl ? [agricultureQl, "bass"] as const : undefined);
+  const medieval = medievalGaps.get(canonicalProblemId);
+  const gap = medieval ?? river ?? ancient ?? wildlifeGaps.get(canonicalProblemId) ?? (agricultureQl ? [agricultureQl, "bass"] as const : undefined);
   const answer = q.options[q.correctIndex];
   return {
     ...lifecycle,
@@ -163,7 +177,7 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
     ...common,
     ...(gap ? {
       qlId: gap[0], sourceQlIds: [gap[0]],
-      sourceIds: [(river ? "PGK-RIVER-" : ancient ? "PGK-ANCIENT-" : agricultureQl ? "PGK-AGRICULTURE-" : "PGK-WILDLIFE-") + gap[1]], sourceFactIds: [canonicalProblemId],
+      sourceIds: [(medieval ? "PGK-MEDIEVAL-" : river ? "PGK-RIVER-" : ancient ? "PGK-ANCIENT-" : agricultureQl ? "PGK-AGRICULTURE-" : "PGK-WILDLIFE-") + gap[1]], sourceFactIds: [canonicalProblemId],
     } : {}),
   };
 }
