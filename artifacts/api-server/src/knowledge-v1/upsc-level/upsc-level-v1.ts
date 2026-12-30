@@ -1,5 +1,6 @@
 import upscEco001 from "./upsc-eco-001-v1.json";
 import upscEnv001 from "./upsc-env-001-v1.json";
+import upscSci001 from "./upsc-sci-001-v1.json";
 import upscGeo001 from "./upsc-geo-001-v1.json";
 import upscHis001 from "./upsc-his-001-v1.json";
 import upscPol001 from "./upsc-pol-001-v1.json";
@@ -83,6 +84,15 @@ const ENVIRONMENT_TITLES = [
   "Global Agreements", "Disasters and Health",
 ];
 
+const SCIENCE_TITLES = [
+  "Motion, Fluids and Heat", "Light, Sound and Waves", "Nuclear Science and Energy", "Quantum and Particle Physics",
+  "Materials and Electronics", "Chemistry in Use", "Batteries and Fuels", "Genes and Gene Technology",
+  "Crops and Farm Biotechnology", "Vaccines and Immunity", "Microbes, Diseases and Medicines",
+  "Human Body and Nutrition", "Stars and the Solar System", "Satellites and Rockets", "India's Space Programme",
+  "Artificial Intelligence and Digital Technology", "Communication and Navigation", "Defence Technology",
+  "Medical Tests and Treatments", "Plants and Animals",
+];
+
 function pack(
   code: string, topic: string, titles: readonly string[], raw: unknown,
 ): UpscPackV1 {
@@ -106,4 +116,5 @@ export const UPSC_PACKS_V1: readonly UpscPackV1[] = Object.freeze([
   pack("WGE", "World Geography", WORLD_GEOGRAPHY_TITLES, upscWge001),
   pack("ECO", "Indian Economy", ECONOMY_TITLES, upscEco001),
   pack("ENV", "Environment & Ecology", ENVIRONMENT_TITLES, upscEnv001),
+  pack("SCI", "General Science", SCIENCE_TITLES, upscSci001),
 ]);
