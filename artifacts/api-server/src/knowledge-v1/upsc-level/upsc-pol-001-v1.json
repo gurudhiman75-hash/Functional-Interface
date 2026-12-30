@@ -1,0 +1,2444 @@
+[
+ {
+  "questionId": "UPSC-POL-CP001-001",
+  "cpId": "UPSC-POL-CP-001",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Government of India Act, 1935, consider the following statements:\n1. It ended dyarchy in the provinces and proposed it at the Centre.\n2. The All-India Federation that it proposed never came into being.\n3. It set up two-House legislatures in all the provinces.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Only six of the eleven provinces got two Houses. The Federation failed because the princely states did not join."
+  },
+  "hi": {
+   "stem": "भारत शासन अधिनियम, 1935 के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसने प्रांतों में द्वैध शासन समाप्त किया और केंद्र में इसका प्रस्ताव रखा।\n2. इसमें प्रस्तावित अखिल भारतीय संघ कभी नहीं बना।\n3. इसने सभी प्रांतों में दो सदनों वाले विधानमंडल बनाए।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ग्यारह में से केवल छह प्रांतों में दो सदन बने। देशी रियासतों के शामिल न होने से संघ नहीं बना।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1935 ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਨੇ ਸੂਬਿਆਂ ਵਿੱਚ ਦੋਹਰਾ ਰਾਜ ਖ਼ਤਮ ਕੀਤਾ ਅਤੇ ਕੇਂਦਰ ਵਿੱਚ ਇਸ ਦੀ ਤਜਵੀਜ਼ ਰੱਖੀ।\n2. ਇਸ ਵਿੱਚ ਤਜਵੀਜ਼ ਕੀਤਾ ਸਰਬ-ਭਾਰਤੀ ਸੰਘ ਕਦੇ ਨਹੀਂ ਬਣਿਆ।\n3. ਇਸ ਨੇ ਸਾਰੇ ਸੂਬਿਆਂ ਵਿੱਚ ਦੋ ਸਦਨਾਂ ਵਾਲੇ ਵਿਧਾਨ ਮੰਡਲ ਬਣਾਏ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਗਿਆਰਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਛੇ ਸੂਬਿਆਂ ਵਿੱਚ ਦੋ ਸਦਨ ਬਣੇ। ਰਿਆਸਤਾਂ ਦੇ ਸ਼ਾਮਲ ਨਾ ਹੋਣ ਕਰਕੇ ਸੰਘ ਨਹੀਂ ਬਣਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP001-002",
+  "cpId": "UPSC-POL-CP-001",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Act and what it introduced):\n1. Indian Councils Act, 1892 – right to discuss the budget\n2. Indian Councils Act, 1909 – two Houses at the Centre\n3. Government of India Act, 1919 – provincial autonomy\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The 1909 Act brought separate electorates. Two Houses came in 1919 and provincial autonomy in 1935."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (अधिनियम और उससे हुई शुरुआत):\n1. भारतीय परिषद अधिनियम, 1892 – बजट पर चर्चा का अधिकार\n2. भारतीय परिषद अधिनियम, 1909 – केंद्र में दो सदन\n3. भारत शासन अधिनियम, 1919 – प्रांतीय स्वायत्तता\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "1909 के अधिनियम से पृथक निर्वाचन मंडल आए। दो सदन 1919 में और प्रांतीय स्वायत्तता 1935 में आई।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਐਕਟ ਅਤੇ ਉਸ ਨਾਲ ਹੋਈ ਸ਼ੁਰੂਆਤ):\n1. ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1892 – ਬਜਟ ਉੱਤੇ ਚਰਚਾ ਦਾ ਅਧਿਕਾਰ\n2. ਭਾਰਤੀ ਕੌਂਸਲ ਐਕਟ, 1909 – ਕੇਂਦਰ ਵਿੱਚ ਦੋ ਸਦਨ\n3. ਭਾਰਤ ਸਰਕਾਰ ਐਕਟ, 1919 – ਸੂਬਾਈ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "1909 ਦੇ ਐਕਟ ਨਾਲ ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ ਆਏ। ਦੋ ਸਦਨ 1919 ਵਿੱਚ ਅਤੇ ਸੂਬਾਈ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰੀ 1935 ਵਿੱਚ ਆਈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP002-001",
+  "cpId": "UPSC-POL-CP-002",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Constituent Assembly of India, consider the following statements:\n1. Its members were directly elected by universal adult franchise.\n2. The Drafting Committee was set up on 29 August 1947.\n3. Some provisions of the Constitution, such as those on citizenship, came into force on 26 November 1949.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Provincial assemblies elected the members indirectly, and the princely states sent their own nominees. The rest of the Constitution came into force on 26 January 1950."
+  },
+  "hi": {
+   "stem": "भारत की संविधान सभा के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसके सदस्य सार्वभौमिक वयस्क मताधिकार से सीधे चुने गए थे।\n2. प्रारूप समिति 29 अगस्त 1947 को बनी।\n3. नागरिकता जैसे संविधान के कुछ प्रावधान 26 नवंबर 1949 को लागू हो गए।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "सदस्यों को प्रांतीय विधानसभाओं ने अप्रत्यक्ष रूप से चुना और रियासतों ने अपने मनोनीत सदस्य भेजे। बाकी संविधान 26 जनवरी 1950 को लागू हुआ।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੀ ਸੰਵਿਧਾਨ ਸਭਾ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦੇ ਮੈਂਬਰ ਸਰਬ-ਵਿਆਪਕ ਬਾਲਗ ਵੋਟ ਅਧਿਕਾਰ ਨਾਲ ਸਿੱਧੇ ਚੁਣੇ ਗਏ ਸਨ।\n2. ਖਰੜਾ ਕਮੇਟੀ 29 ਅਗਸਤ 1947 ਨੂੰ ਬਣੀ।\n3. ਨਾਗਰਿਕਤਾ ਵਰਗੇ ਸੰਵਿਧਾਨ ਦੇ ਕੁਝ ਪ੍ਰਬੰਧ 26 ਨਵੰਬਰ 1949 ਨੂੰ ਲਾਗੂ ਹੋ ਗਏ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਮੈਂਬਰਾਂ ਨੂੰ ਸੂਬਾਈ ਵਿਧਾਨ ਸਭਾਵਾਂ ਨੇ ਅਸਿੱਧੇ ਤੌਰ ਉੱਤੇ ਚੁਣਿਆ ਅਤੇ ਰਿਆਸਤਾਂ ਨੇ ਆਪਣੇ ਨਾਮਜ਼ਦ ਮੈਂਬਰ ਭੇਜੇ। ਬਾਕੀ ਸੰਵਿਧਾਨ 26 ਜਨਵਰੀ 1950 ਨੂੰ ਲਾਗੂ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP003-001",
+  "cpId": "UPSC-POL-CP-003",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Preamble to the Constitution of India, consider the following statements:\n1. It has been amended only once.\n2. The Supreme Court has held that it is a part of the Constitution.\n3. A citizen can go to court to enforce the Preamble directly.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "3 only",
+    "1 and 2 only"
+   ],
+   "explanation": "The 42nd Amendment (1976) changed it. The Kesavananda Bharati case (1973) held it a part of the Constitution, but it is not enforceable on its own."
+  },
+  "hi": {
+   "stem": "भारत के संविधान की प्रस्तावना के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसमें केवल एक बार संशोधन हुआ है।\n2. सर्वोच्च न्यायालय ने इसे संविधान का भाग माना है।\n3. नागरिक प्रस्तावना को सीधे लागू कराने के लिए न्यायालय जा सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 2"
+   ],
+   "explanation": "42वें संशोधन (1976) ने इसे बदला। केशवानंद भारती मामले (1973) में इसे संविधान का भाग माना गया, पर यह अपने आप में लागू कराने योग्य नहीं है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਸੰਵਿਧਾਨ ਦੀ ਪ੍ਰਸਤਾਵਨਾ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਵਿੱਚ ਸਿਰਫ਼ ਇੱਕ ਵਾਰ ਸੋਧ ਹੋਈ ਹੈ।\n2. ਸੁਪਰੀਮ ਕੋਰਟ ਨੇ ਇਸ ਨੂੰ ਸੰਵਿਧਾਨ ਦਾ ਹਿੱਸਾ ਮੰਨਿਆ ਹੈ।\n3. ਨਾਗਰਿਕ ਪ੍ਰਸਤਾਵਨਾ ਨੂੰ ਸਿੱਧੇ ਲਾਗੂ ਕਰਾਉਣ ਲਈ ਅਦਾਲਤ ਜਾ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2"
+   ],
+   "explanation": "42ਵੀਂ ਸੋਧ (1976) ਨੇ ਇਸ ਨੂੰ ਬਦਲਿਆ। ਕੇਸ਼ਵਾਨੰਦ ਭਾਰਤੀ ਮਾਮਲੇ (1973) ਵਿੱਚ ਇਸ ਨੂੰ ਸੰਵਿਧਾਨ ਦਾ ਹਿੱਸਾ ਮੰਨਿਆ ਗਿਆ, ਪਰ ਇਹ ਆਪਣੇ-ਆਪ ਵਿੱਚ ਲਾਗੂ ਕਰਾਉਣ ਯੋਗ ਨਹੀਂ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP003-002",
+  "cpId": "UPSC-POL-CP-003",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to citizenship under the Constitution, consider the following statements:\n1. Part II says who became citizens when the Constitution began.\n2. Parliament can make laws on how citizenship is gained and lost.\n3. A person who willingly takes the citizenship of a foreign state can stay a citizen of India.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Parliament's power is in Article 11. Article 9 and the Citizenship Act, 1955 do not allow dual citizenship."
+  },
+  "hi": {
+   "stem": "संविधान के अंतर्गत नागरिकता के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. भाग II बताता है कि संविधान लागू होने पर कौन नागरिक बने।\n2. नागरिकता मिलने और समाप्त होने पर संसद कानून बना सकती है।\n3. स्वेच्छा से विदेशी राज्य की नागरिकता लेने वाला व्यक्ति भारत का नागरिक बना रह सकता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "संसद की यह शक्ति अनुच्छेद 11 में है। अनुच्छेद 9 और नागरिकता अधिनियम, 1955 दोहरी नागरिकता की अनुमति नहीं देते।"
+  },
+  "pa": {
+   "stem": "ਸੰਵਿਧਾਨ ਅਧੀਨ ਨਾਗਰਿਕਤਾ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਭਾਗ II ਦੱਸਦਾ ਹੈ ਕਿ ਸੰਵਿਧਾਨ ਲਾਗੂ ਹੋਣ ਵੇਲੇ ਕੌਣ ਨਾਗਰਿਕ ਬਣੇ।\n2. ਨਾਗਰਿਕਤਾ ਮਿਲਣ ਅਤੇ ਖ਼ਤਮ ਹੋਣ ਬਾਰੇ ਸੰਸਦ ਕਾਨੂੰਨ ਬਣਾ ਸਕਦੀ ਹੈ।\n3. ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਵਿਦੇਸ਼ੀ ਰਾਜ ਦੀ ਨਾਗਰਿਕਤਾ ਲੈਣ ਵਾਲਾ ਵਿਅਕਤੀ ਭਾਰਤ ਦਾ ਨਾਗਰਿਕ ਬਣਿਆ ਰਹਿ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸੰਸਦ ਦੀ ਇਹ ਸ਼ਕਤੀ ਅਨੁਛੇਦ 11 ਵਿੱਚ ਹੈ। ਅਨੁਛੇਦ 9 ਅਤੇ ਨਾਗਰਿਕਤਾ ਐਕਟ, 1955 ਦੋਹਰੀ ਨਾਗਰਿਕਤਾ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਦਿੰਦੇ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP004-001",
+  "cpId": "UPSC-POL-CP-004",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the meaning of 'law' in Article 13, consider the following statements:\n1. It includes a custom that has the force of law.\n2. It includes an ordinance.\n3. It includes a constitutional amendment made under Article 368.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Article 13(4), added by the 24th Amendment, keeps constitutional amendments out of Article 13. They are tested against the basic structure instead."
+  },
+  "hi": {
+   "stem": "अनुच्छेद 13 में 'विधि' के अर्थ के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसमें कानून की शक्ति रखने वाली प्रथा शामिल है।\n2. इसमें अध्यादेश शामिल है।\n3. इसमें अनुच्छेद 368 के अंतर्गत किया गया संविधान संशोधन शामिल है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "24वें संशोधन से जुड़ा अनुच्छेद 13(4) संविधान संशोधनों को अनुच्छेद 13 से बाहर रखता है। उनकी जाँच मूल संरचना के आधार पर होती है।"
+  },
+  "pa": {
+   "stem": "ਅਨੁਛੇਦ 13 ਵਿੱਚ 'ਕਾਨੂੰਨ' ਦੇ ਅਰਥ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਵਿੱਚ ਕਾਨੂੰਨ ਦੀ ਤਾਕਤ ਰੱਖਣ ਵਾਲਾ ਰਿਵਾਜ ਸ਼ਾਮਲ ਹੈ।\n2. ਇਸ ਵਿੱਚ ਆਰਡੀਨੈਂਸ ਸ਼ਾਮਲ ਹੈ।\n3. ਇਸ ਵਿੱਚ ਅਨੁਛੇਦ 368 ਅਧੀਨ ਕੀਤੀ ਸੰਵਿਧਾਨ ਸੋਧ ਸ਼ਾਮਲ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "24ਵੀਂ ਸੋਧ ਨਾਲ ਜੁੜਿਆ ਅਨੁਛੇਦ 13(4) ਸੰਵਿਧਾਨ ਸੋਧਾਂ ਨੂੰ ਅਨੁਛੇਦ 13 ਤੋਂ ਬਾਹਰ ਰੱਖਦਾ ਹੈ। ਉਨ੍ਹਾਂ ਦੀ ਪਰਖ ਮੂਲ ਢਾਂਚੇ ਦੇ ਆਧਾਰ ਉੱਤੇ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP004-002",
+  "cpId": "UPSC-POL-CP-004",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the freedoms in Article 19, consider the following statements:\n1. They are available only to citizens.\n2. Freedom of the press is mentioned in it by name.\n3. The State can restrict them by an executive order that has no support of law.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Courts have read press freedom into freedom of speech, Article 19(1)(a). Any limit must be a reasonable restriction imposed by law."
+  },
+  "hi": {
+   "stem": "अनुच्छेद 19 की स्वतंत्रताओं के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये केवल नागरिकों को मिलती हैं।\n2. इसमें प्रेस की स्वतंत्रता का नाम लेकर उल्लेख है।\n3. राज्य बिना किसी कानूनी आधार के कार्यपालक आदेश से इन पर रोक लगा सकता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "न्यायालयों ने प्रेस की स्वतंत्रता को अनुच्छेद 19(1)(a) की अभिव्यक्ति की स्वतंत्रता का भाग माना है। कोई भी सीमा कानून द्वारा लगाया उचित प्रतिबंध होनी चाहिए।"
+  },
+  "pa": {
+   "stem": "ਅਨੁਛੇਦ 19 ਦੀਆਂ ਆਜ਼ਾਦੀਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਸਿਰਫ਼ ਨਾਗਰਿਕਾਂ ਨੂੰ ਮਿਲਦੀਆਂ ਹਨ।\n2. ਇਸ ਵਿੱਚ ਪ੍ਰੈੱਸ ਦੀ ਆਜ਼ਾਦੀ ਦਾ ਨਾਂ ਲੈ ਕੇ ਜ਼ਿਕਰ ਹੈ।\n3. ਰਾਜ ਬਿਨਾਂ ਕਿਸੇ ਕਾਨੂੰਨੀ ਆਧਾਰ ਦੇ ਕਾਰਜਕਾਰੀ ਹੁਕਮ ਨਾਲ ਇਨ੍ਹਾਂ ਉੱਤੇ ਰੋਕ ਲਾ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਅਦਾਲਤਾਂ ਨੇ ਪ੍ਰੈੱਸ ਦੀ ਆਜ਼ਾਦੀ ਨੂੰ ਅਨੁਛੇਦ 19(1)(a) ਦੀ ਬੋਲਣ ਦੀ ਆਜ਼ਾਦੀ ਦਾ ਹਿੱਸਾ ਮੰਨਿਆ ਹੈ। ਕੋਈ ਵੀ ਹੱਦ ਕਾਨੂੰਨ ਰਾਹੀਂ ਲਾਈ ਵਾਜਬ ਰੋਕ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP004-003",
+  "cpId": "UPSC-POL-CP-004",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Fundamental Rights of foreigners in India, consider the following statements:\n1. They have the right to equality before law under Article 14.\n2. They have the right to equal opportunity in public jobs under Article 16.\n3. They have the right to life and personal liberty under Article 21.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Articles 15, 16, 19, 29 and 30 protect only citizens."
+  },
+  "hi": {
+   "stem": "भारत में विदेशियों के मौलिक अधिकारों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. उन्हें अनुच्छेद 14 में कानून के समक्ष समता का अधिकार है।\n2. उन्हें अनुच्छेद 16 में सरकारी नौकरियों में अवसर की समता का अधिकार है।\n3. उन्हें अनुच्छेद 21 में जीवन और दैहिक स्वतंत्रता का अधिकार है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "अनुच्छेद 15, 16, 19, 29 और 30 केवल नागरिकों की रक्षा करते हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਵਿਦੇਸ਼ੀਆਂ ਦੇ ਮੌਲਿਕ ਅਧਿਕਾਰਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਉਨ੍ਹਾਂ ਨੂੰ ਅਨੁਛੇਦ 14 ਵਿੱਚ ਕਾਨੂੰਨ ਅੱਗੇ ਬਰਾਬਰੀ ਦਾ ਅਧਿਕਾਰ ਹੈ।\n2. ਉਨ੍ਹਾਂ ਨੂੰ ਅਨੁਛੇਦ 16 ਵਿੱਚ ਸਰਕਾਰੀ ਨੌਕਰੀਆਂ ਵਿੱਚ ਬਰਾਬਰ ਮੌਕੇ ਦਾ ਅਧਿਕਾਰ ਹੈ।\n3. ਉਨ੍ਹਾਂ ਨੂੰ ਅਨੁਛੇਦ 21 ਵਿੱਚ ਜੀਵਨ ਅਤੇ ਨਿੱਜੀ ਆਜ਼ਾਦੀ ਦਾ ਅਧਿਕਾਰ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਅਨੁਛੇਦ 15, 16, 19, 29 ਅਤੇ 30 ਸਿਰਫ਼ ਨਾਗਰਿਕਾਂ ਦੀ ਰਾਖੀ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP004-004",
+  "cpId": "UPSC-POL-CP-004",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Dr B. R. Ambedkar called Article 32 the heart and soul of the Constitution.\nStatement-II: Article 32 lets a person go straight to the Supreme Court to enforce Fundamental Rights, without which the rights would have little value.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "The right to a remedy is itself a Fundamental Right. That is why he gave it this place."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: डॉ. बी. आर. अंबेडकर ने अनुच्छेद 32 को संविधान का हृदय और आत्मा कहा।\nकथन-II: अनुच्छेद 32 से व्यक्ति मौलिक अधिकार लागू कराने के लिए सीधे सर्वोच्च न्यायालय जा सकता है, जिसके बिना इन अधिकारों का मूल्य बहुत कम रह जाता।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "उपचार पाने का अधिकार स्वयं एक मौलिक अधिकार है। इसी कारण उन्होंने इसे यह स्थान दिया।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਡਾ. ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ ਨੇ ਅਨੁਛੇਦ 32 ਨੂੰ ਸੰਵਿਧਾਨ ਦਾ ਦਿਲ ਅਤੇ ਰੂਹ ਕਿਹਾ।\nਬਿਆਨ-II: ਅਨੁਛੇਦ 32 ਨਾਲ ਵਿਅਕਤੀ ਮੌਲਿਕ ਅਧਿਕਾਰ ਲਾਗੂ ਕਰਾਉਣ ਲਈ ਸਿੱਧਾ ਸੁਪਰੀਮ ਕੋਰਟ ਜਾ ਸਕਦਾ ਹੈ, ਜਿਸ ਤੋਂ ਬਿਨਾਂ ਇਨ੍ਹਾਂ ਅਧਿਕਾਰਾਂ ਦਾ ਮੁੱਲ ਬਹੁਤ ਘੱਟ ਰਹਿ ਜਾਂਦਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਉਪਾਅ ਲੈਣ ਦਾ ਅਧਿਕਾਰ ਆਪ ਇੱਕ ਮੌਲਿਕ ਅਧਿਕਾਰ ਹੈ। ਇਸੇ ਕਰਕੇ ਉਨ੍ਹਾਂ ਨੇ ਇਸ ਨੂੰ ਇਹ ਥਾਂ ਦਿੱਤੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP004-005",
+  "cpId": "UPSC-POL-CP-004",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to preventive detention under Article 22, consider the following statements:\n1. The detained person must be produced before a magistrate within 24 hours.\n2. The person must be told the grounds of detention as soon as may be.\n3. The authority may hold back facts whose disclosure would harm the public interest.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The 24-hour rule is for ordinary arrests. It does not apply to preventive detention or to an enemy alien."
+  },
+  "hi": {
+   "stem": "अनुच्छेद 22 में निवारक निरोध के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. निरुद्ध व्यक्ति को 24 घंटे के भीतर मजिस्ट्रेट के सामने पेश करना अनिवार्य है।\n2. व्यक्ति को निरोध के आधार यथाशीघ्र बताने होते हैं।\n3. प्राधिकारी ऐसे तथ्य रोक सकता है जिन्हें बताना लोकहित के विरुद्ध हो।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "24 घंटे का नियम सामान्य गिरफ्तारी के लिए है। यह निवारक निरोध या शत्रु देश के नागरिक पर लागू नहीं होता।"
+  },
+  "pa": {
+   "stem": "ਅਨੁਛੇਦ 22 ਵਿੱਚ ਰੋਕਥਾਮੀ ਨਜ਼ਰਬੰਦੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਨਜ਼ਰਬੰਦ ਵਿਅਕਤੀ ਨੂੰ 24 ਘੰਟਿਆਂ ਅੰਦਰ ਮੈਜਿਸਟਰੇਟ ਅੱਗੇ ਪੇਸ਼ ਕਰਨਾ ਲਾਜ਼ਮੀ ਹੈ।\n2. ਵਿਅਕਤੀ ਨੂੰ ਨਜ਼ਰਬੰਦੀ ਦੇ ਆਧਾਰ ਛੇਤੀ ਤੋਂ ਛੇਤੀ ਦੱਸਣੇ ਪੈਂਦੇ ਹਨ।\n3. ਅਧਿਕਾਰੀ ਅਜਿਹੇ ਤੱਥ ਰੋਕ ਸਕਦਾ ਹੈ ਜਿਨ੍ਹਾਂ ਨੂੰ ਦੱਸਣਾ ਲੋਕ ਹਿੱਤ ਦੇ ਵਿਰੁੱਧ ਹੋਵੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "24 ਘੰਟੇ ਦਾ ਨਿਯਮ ਆਮ ਗ੍ਰਿਫ਼ਤਾਰੀ ਲਈ ਹੈ। ਇਹ ਰੋਕਥਾਮੀ ਨਜ਼ਰਬੰਦੀ ਜਾਂ ਦੁਸ਼ਮਣ ਦੇਸ਼ ਦੇ ਨਾਗਰਿਕ ਉੱਤੇ ਲਾਗੂ ਨਹੀਂ ਹੁੰਦਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP005-001",
+  "cpId": "UPSC-POL-CP-005",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Directive Principles of State Policy, consider the following statements:\n1. No court can enforce them.\n2. Free legal aid was added to them by the 42nd Amendment.\n3. Article 31C protects laws that give effect to Article 39(b) and (c).\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Free legal aid is Article 39A. In 2024 a nine-judge bench confirmed that Article 31C, to this limited extent, is still in force."
+  },
+  "hi": {
+   "stem": "राज्य के नीति निदेशक तत्वों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इन्हें कोई न्यायालय लागू नहीं करा सकता।\n2. निःशुल्क कानूनी सहायता 42वें संशोधन से इनमें जोड़ी गई।\n3. अनुच्छेद 31C अनुच्छेद 39(b) और (c) को लागू करने वाले कानूनों की रक्षा करता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "निःशुल्क कानूनी सहायता अनुच्छेद 39A में है। 2024 में नौ न्यायाधीशों की पीठ ने पुष्टि की कि इस सीमित रूप में अनुच्छेद 31C लागू है।"
+  },
+  "pa": {
+   "stem": "ਰਾਜ ਨੀਤੀ ਦੇ ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਨੂੰ ਕੋਈ ਅਦਾਲਤ ਲਾਗੂ ਨਹੀਂ ਕਰਾ ਸਕਦੀ।\n2. ਮੁਫ਼ਤ ਕਾਨੂੰਨੀ ਸਹਾਇਤਾ 42ਵੀਂ ਸੋਧ ਨਾਲ ਇਨ੍ਹਾਂ ਵਿੱਚ ਜੋੜੀ ਗਈ।\n3. ਅਨੁਛੇਦ 31C ਅਨੁਛੇਦ 39(b) ਅਤੇ (c) ਨੂੰ ਲਾਗੂ ਕਰਨ ਵਾਲੇ ਕਾਨੂੰਨਾਂ ਦੀ ਰਾਖੀ ਕਰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਮੁਫ਼ਤ ਕਾਨੂੰਨੀ ਸਹਾਇਤਾ ਅਨੁਛੇਦ 39A ਵਿੱਚ ਹੈ। 2024 ਵਿੱਚ ਨੌਂ ਜੱਜਾਂ ਦੇ ਬੈਂਚ ਨੇ ਪੁਸ਼ਟੀ ਕੀਤੀ ਕਿ ਇਸ ਸੀਮਤ ਰੂਪ ਵਿੱਚ ਅਨੁਛੇਦ 31C ਲਾਗੂ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP005-002",
+  "cpId": "UPSC-POL-CP-005",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Fundamental Duties, consider the following statements:\n1. They were part of the original Constitution of 1950.\n2. They apply only to citizens.\n3. Paying taxes is one of them.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The 42nd Amendment (1976) added ten duties and the 86th (2002) added the eleventh. Paying taxes and voting are not in the list."
+  },
+  "hi": {
+   "stem": "मौलिक कर्तव्यों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये 1950 के मूल संविधान का भाग थे।\n2. ये केवल नागरिकों पर लागू होते हैं।\n3. कर देना इनमें से एक है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "42वें संशोधन (1976) ने दस कर्तव्य जोड़े और 86वें (2002) ने ग्यारहवाँ। कर देना और मतदान इस सूची में नहीं हैं।"
+  },
+  "pa": {
+   "stem": "ਮੌਲਿਕ ਫ਼ਰਜ਼ਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ 1950 ਦੇ ਮੂਲ ਸੰਵਿਧਾਨ ਦਾ ਹਿੱਸਾ ਸਨ।\n2. ਇਹ ਸਿਰਫ਼ ਨਾਗਰਿਕਾਂ ਉੱਤੇ ਲਾਗੂ ਹੁੰਦੇ ਹਨ।\n3. ਟੈਕਸ ਦੇਣਾ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "42ਵੀਂ ਸੋਧ (1976) ਨੇ ਦਸ ਫ਼ਰਜ਼ ਜੋੜੇ ਅਤੇ 86ਵੀਂ (2002) ਨੇ ਗਿਆਰਵਾਂ। ਟੈਕਸ ਦੇਣਾ ਅਤੇ ਵੋਟ ਪਾਉਣਾ ਇਸ ਸੂਚੀ ਵਿੱਚ ਨਹੀਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP005-003",
+  "cpId": "UPSC-POL-CP-005",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Directive Principle and Article):\n1. Village panchayats – Article 40\n2. Uniform civil code – Article 44\n3. Protection of monuments – Article 50\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Monuments are in Article 49. Article 50 is about separating the judiciary from the executive."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (नीति निदेशक तत्व और अनुच्छेद):\n1. ग्राम पंचायतें – अनुच्छेद 40\n2. समान नागरिक संहिता – अनुच्छेद 44\n3. स्मारकों की रक्षा – अनुच्छेद 50\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "स्मारक अनुच्छेद 49 में हैं। अनुच्छेद 50 न्यायपालिका को कार्यपालिका से अलग करने के बारे में है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਅਤੇ ਅਨੁਛੇਦ):\n1. ਪਿੰਡ ਪੰਚਾਇਤਾਂ – ਅਨੁਛੇਦ 40\n2. ਇਕਸਾਰ ਸਿਵਲ ਕੋਡ – ਅਨੁਛੇਦ 44\n3. ਯਾਦਗਾਰਾਂ ਦੀ ਰਾਖੀ – ਅਨੁਛੇਦ 50\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਯਾਦਗਾਰਾਂ ਅਨੁਛੇਦ 49 ਵਿੱਚ ਹਨ। ਅਨੁਛੇਦ 50 ਨਿਆਂਪਾਲਿਕਾ ਨੂੰ ਕਾਰਜਪਾਲਿਕਾ ਤੋਂ ਵੱਖ ਕਰਨ ਬਾਰੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP006-001",
+  "cpId": "UPSC-POL-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to a Bill to amend the Constitution under Article 368, consider the following statements:\n1. It can be introduced in either House of Parliament.\n2. It needs the prior permission of the President to be introduced.\n3. If the two Houses disagree on it, a joint sitting can be called.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only"
+   ],
+   "explanation": "Each House must pass it separately by a special majority. The President must then give assent."
+  },
+  "hi": {
+   "stem": "अनुच्छेद 368 के अंतर्गत संविधान संशोधन विधेयक के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसे संसद के किसी भी सदन में पेश किया जा सकता है।\n2. इसे पेश करने के लिए राष्ट्रपति की पूर्व अनुमति चाहिए।\n3. दोनों सदनों में असहमति होने पर संयुक्त बैठक बुलाई जा सकती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3"
+   ],
+   "explanation": "हर सदन को इसे अलग-अलग विशेष बहुमत से पारित करना होता है। फिर राष्ट्रपति को स्वीकृति देनी ही होती है।"
+  },
+  "pa": {
+   "stem": "ਅਨੁਛੇਦ 368 ਅਧੀਨ ਸੰਵਿਧਾਨ ਸੋਧ ਬਿੱਲ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਨੂੰ ਸੰਸਦ ਦੇ ਕਿਸੇ ਵੀ ਸਦਨ ਵਿੱਚ ਪੇਸ਼ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।\n2. ਇਸ ਨੂੰ ਪੇਸ਼ ਕਰਨ ਲਈ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਪਹਿਲਾਂ ਮਨਜ਼ੂਰੀ ਚਾਹੀਦੀ ਹੈ।\n3. ਦੋਵਾਂ ਸਦਨਾਂ ਵਿੱਚ ਅਸਹਿਮਤੀ ਹੋਣ ਉੱਤੇ ਸਾਂਝੀ ਬੈਠਕ ਸੱਦੀ ਜਾ ਸਕਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਹਰ ਸਦਨ ਨੂੰ ਇਸ ਨੂੰ ਵੱਖਰੇ ਤੌਰ ਉੱਤੇ ਵਿਸ਼ੇਸ਼ ਬਹੁਮਤ ਨਾਲ ਪਾਸ ਕਰਨਾ ਪੈਂਦਾ ਹੈ। ਫਿਰ ਰਾਸ਼ਟਰਪਤੀ ਨੂੰ ਮਨਜ਼ੂਰੀ ਦੇਣੀ ਹੀ ਪੈਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP006-002",
+  "cpId": "UPSC-POL-CP-006",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to constitutional changes that must be ratified by at least half of the States, consider the following statements:\n1. A change in the manner of electing the President needs it.\n2. Creating or abolishing a State Legislative Council needs it.\n3. A change in the lists of the Seventh Schedule needs it.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A Legislative Council is created or abolished by an ordinary law of Parliament after the State Assembly passes a resolution (Article 169)."
+  },
+  "hi": {
+   "stem": "कम-से-कम आधे राज्यों की पुष्टि चाहने वाले संविधान संशोधनों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. राष्ट्रपति के चुनाव की विधि में बदलाव के लिए यह ज़रूरी है।\n2. राज्य की विधान परिषद बनाने या समाप्त करने के लिए यह ज़रूरी है।\n3. सातवीं अनुसूची की सूचियों में बदलाव के लिए यह ज़रूरी है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "विधान परिषद राज्य विधानसभा के संकल्प के बाद संसद के साधारण कानून से बनती या समाप्त होती है (अनुच्छेद 169)।"
+  },
+  "pa": {
+   "stem": "ਘੱਟੋ-ਘੱਟ ਅੱਧੇ ਰਾਜਾਂ ਦੀ ਪੁਸ਼ਟੀ ਚਾਹੁਣ ਵਾਲੀਆਂ ਸੰਵਿਧਾਨ ਸੋਧਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਦੇ ਢੰਗ ਵਿੱਚ ਤਬਦੀਲੀ ਲਈ ਇਹ ਜ਼ਰੂਰੀ ਹੈ।\n2. ਰਾਜ ਦੀ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਬਣਾਉਣ ਜਾਂ ਖ਼ਤਮ ਕਰਨ ਲਈ ਇਹ ਜ਼ਰੂਰੀ ਹੈ।\n3. ਸੱਤਵੀਂ ਅਨੁਸੂਚੀ ਦੀਆਂ ਸੂਚੀਆਂ ਵਿੱਚ ਤਬਦੀਲੀ ਲਈ ਇਹ ਜ਼ਰੂਰੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਰਾਜ ਵਿਧਾਨ ਸਭਾ ਦੇ ਮਤੇ ਤੋਂ ਬਾਅਦ ਸੰਸਦ ਦੇ ਸਧਾਰਨ ਕਾਨੂੰਨ ਨਾਲ ਬਣਦੀ ਜਾਂ ਖ਼ਤਮ ਹੁੰਦੀ ਹੈ (ਅਨੁਛੇਦ 169)।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP006-003",
+  "cpId": "UPSC-POL-CP-006",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Parliament cannot use Article 368 to destroy the basic structure of the Constitution.\nStatement-II: The Constitution itself gives a list of the features that form its basic structure.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "The doctrine comes from the Kesavananda Bharati case (1973). Courts decide its features case by case, for example judicial review and secularism."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: संसद अनुच्छेद 368 का प्रयोग करके संविधान की मूल संरचना को नष्ट नहीं कर सकती।\nकथन-II: संविधान में स्वयं उन विशेषताओं की सूची दी गई है जो मूल संरचना बनाती हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "यह सिद्धांत केशवानंद भारती मामले (1973) से आया। इसकी विशेषताएँ न्यायालय हर मामले में तय करते हैं, जैसे न्यायिक समीक्षा और पंथनिरपेक्षता।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਸੰਸਦ ਅਨੁਛੇਦ 368 ਵਰਤ ਕੇ ਸੰਵਿਧਾਨ ਦੇ ਮੂਲ ਢਾਂਚੇ ਨੂੰ ਨਸ਼ਟ ਨਹੀਂ ਕਰ ਸਕਦੀ।\nਬਿਆਨ-II: ਸੰਵਿਧਾਨ ਵਿੱਚ ਆਪ ਉਨ੍ਹਾਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਦੀ ਸੂਚੀ ਦਿੱਤੀ ਗਈ ਹੈ ਜੋ ਮੂਲ ਢਾਂਚਾ ਬਣਾਉਂਦੀਆਂ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਹ ਸਿਧਾਂਤ ਕੇਸ਼ਵਾਨੰਦ ਭਾਰਤੀ ਮਾਮਲੇ (1973) ਤੋਂ ਆਇਆ। ਇਸ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਦਾਲਤਾਂ ਹਰ ਮਾਮਲੇ ਵਿੱਚ ਤੈਅ ਕਰਦੀਆਂ ਹਨ, ਜਿਵੇਂ ਨਿਆਂਇਕ ਸਮੀਖਿਆ ਅਤੇ ਧਰਮ ਨਿਰਪੱਖਤਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP006-004",
+  "cpId": "UPSC-POL-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Constitution (107th Amendment) Act, 2026, consider the following statements:\n1. It raised the maximum strength of the Lok Sabha to 850.\n2. It did not need ratification by the States.\n3. It changed Articles 81 and 82 of the Constitution.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It also changed Article 54 on the President's election, so at least half of the States had to ratify it. It came into force on 12 December 2026."
+  },
+  "hi": {
+   "stem": "संविधान (107वाँ संशोधन) अधिनियम, 2026 के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसने लोकसभा की अधिकतम सदस्य संख्या 850 कर दी।\n2. इसके लिए राज्यों की पुष्टि ज़रूरी नहीं थी।\n3. इसने संविधान के अनुच्छेद 81 और 82 में बदलाव किया।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "इसने राष्ट्रपति के चुनाव वाले अनुच्छेद 54 को भी बदला, इसलिए कम-से-कम आधे राज्यों की पुष्टि ज़रूरी थी। यह 12 दिसंबर 2026 से लागू हुआ।"
+  },
+  "pa": {
+   "stem": "ਸੰਵਿਧਾਨ (107ਵੀਂ ਸੋਧ) ਐਕਟ, 2026 ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਨੇ ਲੋਕ ਸਭਾ ਦੀ ਵੱਧ ਤੋਂ ਵੱਧ ਮੈਂਬਰ ਗਿਣਤੀ 850 ਕਰ ਦਿੱਤੀ।\n2. ਇਸ ਲਈ ਰਾਜਾਂ ਦੀ ਪੁਸ਼ਟੀ ਜ਼ਰੂਰੀ ਨਹੀਂ ਸੀ।\n3. ਇਸ ਨੇ ਸੰਵਿਧਾਨ ਦੇ ਅਨੁਛੇਦ 81 ਅਤੇ 82 ਵਿੱਚ ਤਬਦੀਲੀ ਕੀਤੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਨੇ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਵਾਲੇ ਅਨੁਛੇਦ 54 ਨੂੰ ਵੀ ਬਦਲਿਆ, ਇਸ ਲਈ ਘੱਟੋ-ਘੱਟ ਅੱਧੇ ਰਾਜਾਂ ਦੀ ਪੁਸ਼ਟੀ ਜ਼ਰੂਰੀ ਸੀ। ਇਹ 12 ਦਸੰਬਰ 2026 ਤੋਂ ਲਾਗੂ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP006-005",
+  "cpId": "UPSC-POL-CP-006",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Arrange these constitutional changes in the order in which they were made:\n1. Right to property removed from the Fundamental Rights\n2. Voting age lowered to 18\n3. Fundamental Duties added\n4. Tenth Schedule on defection added\nSelect the correct order.",
+   "options": [
+    "3 → 1 → 4 → 2",
+    "1 → 3 → 4 → 2",
+    "4 → 1 → 3 → 2",
+    "3 → 1 → 2 → 4"
+   ],
+   "explanation": "These were the 42nd (1976), 44th (1978), 52nd (1985) and 61st (1988) Amendments."
+  },
+  "hi": {
+   "stem": "इन संविधान संशोधनों को उनके होने के क्रम में लगाइए:\n1. संपत्ति का अधिकार मौलिक अधिकारों से हटाया गया\n2. मतदान की आयु घटाकर 18 की गई\n3. मौलिक कर्तव्य जोड़े गए\n4. दल-बदल पर दसवीं अनुसूची जोड़ी गई\nसही क्रम चुनिए।",
+   "options": [
+    "3 → 1 → 4 → 2",
+    "1 → 3 → 4 → 2",
+    "4 → 1 → 3 → 2",
+    "3 → 1 → 2 → 4"
+   ],
+   "explanation": "ये क्रमशः 42वाँ (1976), 44वाँ (1978), 52वाँ (1985) और 61वाँ (1988) संशोधन थे।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਸੰਵਿਧਾਨ ਸੋਧਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਹੋਣ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਾਓ:\n1. ਜਾਇਦਾਦ ਦਾ ਅਧਿਕਾਰ ਮੌਲਿਕ ਅਧਿਕਾਰਾਂ ਵਿੱਚੋਂ ਹਟਾਇਆ ਗਿਆ\n2. ਵੋਟ ਪਾਉਣ ਦੀ ਉਮਰ ਘਟਾ ਕੇ 18 ਕੀਤੀ ਗਈ\n3. ਮੌਲਿਕ ਫ਼ਰਜ਼ ਜੋੜੇ ਗਏ\n4. ਦਲ-ਬਦਲੀ ਬਾਰੇ ਦਸਵੀਂ ਅਨੁਸੂਚੀ ਜੋੜੀ ਗਈ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "3 → 1 → 4 → 2",
+    "1 → 3 → 4 → 2",
+    "4 → 1 → 3 → 2",
+    "3 → 1 → 2 → 4"
+   ],
+   "explanation": "ਇਹ ਵਾਰੀ ਸਿਰ 42ਵੀਂ (1976), 44ਵੀਂ (1978), 52ਵੀਂ (1985) ਅਤੇ 61ਵੀਂ (1988) ਸੋਧ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP007-001",
+  "cpId": "UPSC-POL-CP-007",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the election of the President of India, consider the following statements:\n1. Nominated members of the Rajya Sabha can vote in it.\n2. Elected members of the Assemblies of Delhi and Puducherry can vote in it.\n3. It cannot be challenged because there was a vacancy in the electoral college.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Only elected members of Parliament and of the Assemblies vote. Article 71(4) covers vacancies, for example when an Assembly stands dissolved."
+  },
+  "hi": {
+   "stem": "भारत के राष्ट्रपति के चुनाव के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. राज्यसभा के मनोनीत सदस्य इसमें मतदान कर सकते हैं।\n2. दिल्ली और पुडुचेरी की विधानसभाओं के निर्वाचित सदस्य इसमें मतदान कर सकते हैं।\n3. निर्वाचक मंडल में रिक्ति होने के आधार पर इसे चुनौती नहीं दी जा सकती।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "केवल संसद और विधानसभाओं के निर्वाचित सदस्य मतदान करते हैं। रिक्ति की बात अनुच्छेद 71(4) में है, जैसे किसी विधानसभा का भंग होना।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਾਜ ਸਭਾ ਦੇ ਨਾਮਜ਼ਦ ਮੈਂਬਰ ਇਸ ਵਿੱਚ ਵੋਟ ਪਾ ਸਕਦੇ ਹਨ।\n2. ਦਿੱਲੀ ਅਤੇ ਪੁਡੂਚੇਰੀ ਦੀਆਂ ਵਿਧਾਨ ਸਭਾਵਾਂ ਦੇ ਚੁਣੇ ਮੈਂਬਰ ਇਸ ਵਿੱਚ ਵੋਟ ਪਾ ਸਕਦੇ ਹਨ।\n3. ਚੋਣ ਮੰਡਲ ਵਿੱਚ ਖ਼ਾਲੀ ਥਾਂ ਹੋਣ ਦੇ ਆਧਾਰ ਉੱਤੇ ਇਸ ਨੂੰ ਚੁਣੌਤੀ ਨਹੀਂ ਦਿੱਤੀ ਜਾ ਸਕਦੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸਿਰਫ਼ ਸੰਸਦ ਅਤੇ ਵਿਧਾਨ ਸਭਾਵਾਂ ਦੇ ਚੁਣੇ ਮੈਂਬਰ ਵੋਟ ਪਾਉਂਦੇ ਹਨ। ਖ਼ਾਲੀ ਥਾਂ ਦੀ ਗੱਲ ਅਨੁਛੇਦ 71(4) ਵਿੱਚ ਹੈ, ਜਿਵੇਂ ਕਿਸੇ ਵਿਧਾਨ ਸਭਾ ਦਾ ਭੰਗ ਹੋਣਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP007-002",
+  "cpId": "UPSC-POL-CP-007",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the President's power over Bills passed by Parliament, consider the following statements:\n1. The President can send back a Money Bill for reconsideration.\n2. The Constitution fixes no time limit for the President to act on an ordinary Bill.\n3. The President must give assent to a Constitution Amendment Bill.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Article 111 does not allow a Money Bill to be returned. The 24th Amendment (1971) made assent to amendment Bills compulsory."
+  },
+  "hi": {
+   "stem": "संसद से पारित विधेयकों पर राष्ट्रपति की शक्ति के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. राष्ट्रपति धन विधेयक को पुनर्विचार के लिए लौटा सकते हैं।\n2. साधारण विधेयक पर निर्णय के लिए संविधान ने राष्ट्रपति के लिए कोई समय-सीमा तय नहीं की है।\n3. संविधान संशोधन विधेयक को राष्ट्रपति को स्वीकृति देनी ही होती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "अनुच्छेद 111 धन विधेयक लौटाने की अनुमति नहीं देता। 24वें संशोधन (1971) ने संशोधन विधेयकों पर स्वीकृति अनिवार्य की।"
+  },
+  "pa": {
+   "stem": "ਸੰਸਦ ਵੱਲੋਂ ਪਾਸ ਬਿੱਲਾਂ ਉੱਤੇ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਸ਼ਕਤੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਾਸ਼ਟਰਪਤੀ ਧਨ ਬਿੱਲ ਨੂੰ ਮੁੜ ਵਿਚਾਰ ਲਈ ਮੋੜ ਸਕਦੇ ਹਨ।\n2. ਸਧਾਰਨ ਬਿੱਲ ਉੱਤੇ ਫ਼ੈਸਲੇ ਲਈ ਸੰਵਿਧਾਨ ਨੇ ਰਾਸ਼ਟਰਪਤੀ ਲਈ ਕੋਈ ਸਮਾਂ-ਹੱਦ ਤੈਅ ਨਹੀਂ ਕੀਤੀ।\n3. ਸੰਵਿਧਾਨ ਸੋਧ ਬਿੱਲ ਨੂੰ ਰਾਸ਼ਟਰਪਤੀ ਨੂੰ ਮਨਜ਼ੂਰੀ ਦੇਣੀ ਹੀ ਪੈਂਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਅਨੁਛੇਦ 111 ਧਨ ਬਿੱਲ ਮੋੜਨ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਦਿੰਦਾ। 24ਵੀਂ ਸੋਧ (1971) ਨੇ ਸੋਧ ਬਿੱਲਾਂ ਉੱਤੇ ਮਨਜ਼ੂਰੀ ਲਾਜ਼ਮੀ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP007-003",
+  "cpId": "UPSC-POL-CP-007",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to an ordinance issued by the President, consider the following statements:\n1. It can be issued when only one House of Parliament is in session.\n2. It can be used to amend the Constitution.\n3. It can take away a Fundamental Right because it is not a law of Parliament.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "An ordinance has the same force and the same limits as an Act of Parliament (Article 123). It cannot be issued only when both Houses are in session."
+  },
+  "hi": {
+   "stem": "राष्ट्रपति द्वारा जारी अध्यादेश के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसे तब जारी किया जा सकता है जब संसद का केवल एक सदन सत्र में हो।\n2. इससे संविधान में संशोधन किया जा सकता है।\n3. यह मौलिक अधिकार छीन सकता है क्योंकि यह संसद का कानून नहीं है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अध्यादेश की शक्ति और सीमाएँ संसद के अधिनियम जैसी ही हैं (अनुच्छेद 123)। केवल दोनों सदनों के सत्र में होने पर इसे जारी नहीं किया जा सकता।"
+  },
+  "pa": {
+   "stem": "ਰਾਸ਼ਟਰਪਤੀ ਵੱਲੋਂ ਜਾਰੀ ਆਰਡੀਨੈਂਸ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਨੂੰ ਉਦੋਂ ਜਾਰੀ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ ਜਦੋਂ ਸੰਸਦ ਦਾ ਸਿਰਫ਼ ਇੱਕ ਸਦਨ ਸੈਸ਼ਨ ਵਿੱਚ ਹੋਵੇ।\n2. ਇਸ ਨਾਲ ਸੰਵਿਧਾਨ ਵਿੱਚ ਸੋਧ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ।\n3. ਇਹ ਮੌਲਿਕ ਅਧਿਕਾਰ ਖੋਹ ਸਕਦਾ ਹੈ ਕਿਉਂਕਿ ਇਹ ਸੰਸਦ ਦਾ ਕਾਨੂੰਨ ਨਹੀਂ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਆਰਡੀਨੈਂਸ ਦੀ ਤਾਕਤ ਅਤੇ ਹੱਦਾਂ ਸੰਸਦ ਦੇ ਐਕਟ ਵਰਗੀਆਂ ਹੀ ਹਨ (ਅਨੁਛੇਦ 123)। ਸਿਰਫ਼ ਦੋਵਾਂ ਸਦਨਾਂ ਦੇ ਸੈਸ਼ਨ ਵਿੱਚ ਹੋਣ ਉੱਤੇ ਇਸ ਨੂੰ ਜਾਰੀ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP007-004",
+  "cpId": "UPSC-POL-CP-007",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the power of pardon, consider the following statements:\n1. The President can pardon a sentence given by a court martial.\n2. The Governor can also pardon a sentence given by a court martial.\n3. The President uses this power at personal discretion, without the advice of ministers.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Article 72 covers court-martial cases, but Article 161 does not. The Maru Ram case (1980) held that the power is used on ministerial advice."
+  },
+  "hi": {
+   "stem": "क्षमादान की शक्ति के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. राष्ट्रपति सैन्य न्यायालय की सज़ा माफ कर सकते हैं।\n2. राज्यपाल भी सैन्य न्यायालय की सज़ा माफ कर सकते हैं।\n3. राष्ट्रपति इस शक्ति का प्रयोग मंत्रियों की सलाह के बिना अपने विवेक से करते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "अनुच्छेद 72 में सैन्य न्यायालय के मामले आते हैं, अनुच्छेद 161 में नहीं। मारू राम मामले (1980) में माना गया कि यह शक्ति मंत्रियों की सलाह पर चलती है।"
+  },
+  "pa": {
+   "stem": "ਮਾਫ਼ੀ ਦੇਣ ਦੀ ਸ਼ਕਤੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਾਸ਼ਟਰਪਤੀ ਫ਼ੌਜੀ ਅਦਾਲਤ ਦੀ ਸਜ਼ਾ ਮਾਫ਼ ਕਰ ਸਕਦੇ ਹਨ।\n2. ਰਾਜਪਾਲ ਵੀ ਫ਼ੌਜੀ ਅਦਾਲਤ ਦੀ ਸਜ਼ਾ ਮਾਫ਼ ਕਰ ਸਕਦੇ ਹਨ।\n3. ਰਾਸ਼ਟਰਪਤੀ ਇਸ ਸ਼ਕਤੀ ਦੀ ਵਰਤੋਂ ਮੰਤਰੀਆਂ ਦੀ ਸਲਾਹ ਤੋਂ ਬਿਨਾਂ ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਕਰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਅਨੁਛੇਦ 72 ਵਿੱਚ ਫ਼ੌਜੀ ਅਦਾਲਤ ਦੇ ਮਾਮਲੇ ਆਉਂਦੇ ਹਨ, ਅਨੁਛੇਦ 161 ਵਿੱਚ ਨਹੀਂ। ਮਾਰੂ ਰਾਮ ਮਾਮਲੇ (1980) ਵਿੱਚ ਮੰਨਿਆ ਗਿਆ ਕਿ ਇਹ ਸ਼ਕਤੀ ਮੰਤਰੀਆਂ ਦੀ ਸਲਾਹ ਉੱਤੇ ਚੱਲਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP007-005",
+  "cpId": "UPSC-POL-CP-007",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The President of India is elected by proportional representation with the single transferable vote.\nStatement-II: The people of India vote directly in the election of the President.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "The election is indirect. The electoral college in Article 54 has only elected MPs and MLAs."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: भारत के राष्ट्रपति का चुनाव आनुपातिक प्रतिनिधित्व और एकल संक्रमणीय मत से होता है।\nकथन-II: राष्ट्रपति के चुनाव में भारत की जनता सीधे मतदान करती है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "यह चुनाव अप्रत्यक्ष है। अनुच्छेद 54 के निर्वाचक मंडल में केवल निर्वाचित सांसद और विधायक होते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਭਾਰਤ ਦੇ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਅਨੁਪਾਤਕ ਨੁਮਾਇੰਦਗੀ ਅਤੇ ਇਕਹਿਰੀ ਤਬਾਦਲਾਯੋਗ ਵੋਟ ਨਾਲ ਹੁੰਦੀ ਹੈ।\nਬਿਆਨ-II: ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਚੋਣ ਵਿੱਚ ਭਾਰਤ ਦੇ ਲੋਕ ਸਿੱਧੇ ਵੋਟ ਪਾਉਂਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਹ ਚੋਣ ਅਸਿੱਧੀ ਹੈ। ਅਨੁਛੇਦ 54 ਦੇ ਚੋਣ ਮੰਡਲ ਵਿੱਚ ਸਿਰਫ਼ ਚੁਣੇ ਸੰਸਦ ਮੈਂਬਰ ਅਤੇ ਵਿਧਾਇਕ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP008-001",
+  "cpId": "UPSC-POL-CP-008",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Vice-President of India, consider the following statements:\n1. Nominated members of Parliament can vote in the election to this office.\n2. A resolution for removal can begin only in the Rajya Sabha.\n3. The Constitution gives no specific ground for removal.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "All members of both Houses vote (Article 66). Article 67 needs a majority of all the then members of the Rajya Sabha and the agreement of the Lok Sabha."
+  },
+  "hi": {
+   "stem": "भारत के उपराष्ट्रपति के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इस पद के चुनाव में संसद के मनोनीत सदस्य मतदान कर सकते हैं।\n2. हटाने का संकल्प केवल राज्यसभा में शुरू हो सकता है।\n3. संविधान में हटाने का कोई विशेष आधार नहीं दिया गया है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "दोनों सदनों के सभी सदस्य मतदान करते हैं (अनुच्छेद 66)। अनुच्छेद 67 में राज्यसभा के तत्कालीन सभी सदस्यों का बहुमत और लोकसभा की सहमति चाहिए।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਉਪ-ਰਾਸ਼ਟਰਪਤੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਅਹੁਦੇ ਦੀ ਚੋਣ ਵਿੱਚ ਸੰਸਦ ਦੇ ਨਾਮਜ਼ਦ ਮੈਂਬਰ ਵੋਟ ਪਾ ਸਕਦੇ ਹਨ।\n2. ਹਟਾਉਣ ਦਾ ਮਤਾ ਸਿਰਫ਼ ਰਾਜ ਸਭਾ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋ ਸਕਦਾ ਹੈ।\n3. ਸੰਵਿਧਾਨ ਵਿੱਚ ਹਟਾਉਣ ਦਾ ਕੋਈ ਖ਼ਾਸ ਆਧਾਰ ਨਹੀਂ ਦਿੱਤਾ ਗਿਆ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਦੋਵਾਂ ਸਦਨਾਂ ਦੇ ਸਾਰੇ ਮੈਂਬਰ ਵੋਟ ਪਾਉਂਦੇ ਹਨ (ਅਨੁਛੇਦ 66)। ਅਨੁਛੇਦ 67 ਵਿੱਚ ਰਾਜ ਸਭਾ ਦੇ ਉਸ ਵੇਲੇ ਦੇ ਸਾਰੇ ਮੈਂਬਰਾਂ ਦਾ ਬਹੁਮਤ ਅਤੇ ਲੋਕ ਸਭਾ ਦੀ ਸਹਿਮਤੀ ਚਾਹੀਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP009-001",
+  "cpId": "UPSC-POL-CP-009",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Union Council of Ministers, consider the following statements:\n1. It cannot have more than 15% of the total strength of the Lok Sabha.\n2. It is collectively responsible to both Houses of Parliament.\n3. A person who is not a member of Parliament can be a minister for up to six months.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The 91st Amendment (2003) set the 15% limit, which includes the Prime Minister. Collective responsibility is only to the Lok Sabha, Article 75(3)."
+  },
+  "hi": {
+   "stem": "केंद्रीय मंत्रिपरिषद के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसकी संख्या लोकसभा की कुल सदस्य संख्या के 15% से अधिक नहीं हो सकती।\n2. यह सामूहिक रूप से संसद के दोनों सदनों के प्रति उत्तरदायी है।\n3. जो व्यक्ति संसद का सदस्य नहीं है, वह छह महीने तक मंत्री रह सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "91वें संशोधन (2003) ने 15% की सीमा तय की, जिसमें प्रधानमंत्री भी आते हैं। सामूहिक उत्तरदायित्व केवल लोकसभा के प्रति है, अनुच्छेद 75(3)।"
+  },
+  "pa": {
+   "stem": "ਕੇਂਦਰੀ ਮੰਤਰੀ ਮੰਡਲ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦੀ ਗਿਣਤੀ ਲੋਕ ਸਭਾ ਦੀ ਕੁੱਲ ਮੈਂਬਰ ਗਿਣਤੀ ਦੇ 15% ਤੋਂ ਵੱਧ ਨਹੀਂ ਹੋ ਸਕਦੀ।\n2. ਇਹ ਸਮੂਹਕ ਤੌਰ ਉੱਤੇ ਸੰਸਦ ਦੇ ਦੋਵਾਂ ਸਦਨਾਂ ਪ੍ਰਤੀ ਜਵਾਬਦੇਹ ਹੈ।\n3. ਜੋ ਵਿਅਕਤੀ ਸੰਸਦ ਦਾ ਮੈਂਬਰ ਨਹੀਂ ਹੈ, ਉਹ ਛੇ ਮਹੀਨੇ ਤੱਕ ਮੰਤਰੀ ਰਹਿ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "91ਵੀਂ ਸੋਧ (2003) ਨੇ 15% ਦੀ ਹੱਦ ਤੈਅ ਕੀਤੀ, ਜਿਸ ਵਿੱਚ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਵੀ ਆਉਂਦੇ ਹਨ। ਸਮੂਹਕ ਜਵਾਬਦੇਹੀ ਸਿਰਫ਼ ਲੋਕ ਸਭਾ ਪ੍ਰਤੀ ਹੈ, ਅਨੁਛੇਦ 75(3)।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP009-002",
+  "cpId": "UPSC-POL-CP-009",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: A member of the Rajya Sabha can become the Prime Minister of India.\nStatement-II: The Constitution requires a minister to be a member of either House of Parliament, not of the Lok Sabha alone.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Dr Manmohan Singh was a Rajya Sabha member during his whole time as Prime Minister."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: राज्यसभा का सदस्य भारत का प्रधानमंत्री बन सकता है।\nकथन-II: संविधान के अनुसार मंत्री को संसद के किसी भी सदन का सदस्य होना चाहिए, केवल लोकसभा का नहीं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "डॉ. मनमोहन सिंह प्रधानमंत्री रहते हुए पूरे समय राज्यसभा के सदस्य थे।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਰਾਜ ਸਭਾ ਦਾ ਮੈਂਬਰ ਭਾਰਤ ਦਾ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਬਣ ਸਕਦਾ ਹੈ।\nਬਿਆਨ-II: ਸੰਵਿਧਾਨ ਅਨੁਸਾਰ ਮੰਤਰੀ ਨੂੰ ਸੰਸਦ ਦੇ ਕਿਸੇ ਵੀ ਸਦਨ ਦਾ ਮੈਂਬਰ ਹੋਣਾ ਚਾਹੀਦਾ ਹੈ, ਸਿਰਫ਼ ਲੋਕ ਸਭਾ ਦਾ ਨਹੀਂ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਡਾ. ਮਨਮੋਹਨ ਸਿੰਘ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਰਹਿੰਦਿਆਂ ਪੂਰਾ ਸਮਾਂ ਰਾਜ ਸਭਾ ਦੇ ਮੈਂਬਰ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP010-001",
+  "cpId": "UPSC-POL-CP-010",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Speaker of the Lok Sabha, consider the following statements:\n1. The Constitution requires the Speaker to leave his or her party after election.\n2. The Speaker resigns by writing to the Deputy Speaker.\n3. The Speaker leaves office as soon as the Lok Sabha is dissolved.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Speaker stays in office until just before the first meeting of the new Lok Sabha (Article 94). The Tenth Schedule only allows a Speaker to leave the party; it does not require it."
+  },
+  "hi": {
+   "stem": "लोकसभा अध्यक्ष के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. संविधान के अनुसार चुने जाने पर अध्यक्ष को अपना दल छोड़ना होता है।\n2. अध्यक्ष अपना त्यागपत्र उपाध्यक्ष को देते हैं।\n3. लोकसभा भंग होते ही अध्यक्ष पद छोड़ देते हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अध्यक्ष नई लोकसभा की पहली बैठक से ठीक पहले तक पद पर रहते हैं (अनुच्छेद 94)। दसवीं अनुसूची दल छोड़ने की छूट देती है, इसे अनिवार्य नहीं बनाती।"
+  },
+  "pa": {
+   "stem": "ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸੰਵਿਧਾਨ ਅਨੁਸਾਰ ਚੁਣੇ ਜਾਣ ਉੱਤੇ ਸਪੀਕਰ ਨੂੰ ਆਪਣੀ ਪਾਰਟੀ ਛੱਡਣੀ ਪੈਂਦੀ ਹੈ।\n2. ਸਪੀਕਰ ਆਪਣਾ ਅਸਤੀਫ਼ਾ ਡਿਪਟੀ ਸਪੀਕਰ ਨੂੰ ਦਿੰਦੇ ਹਨ।\n3. ਲੋਕ ਸਭਾ ਭੰਗ ਹੁੰਦਿਆਂ ਹੀ ਸਪੀਕਰ ਅਹੁਦਾ ਛੱਡ ਦਿੰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸਪੀਕਰ ਨਵੀਂ ਲੋਕ ਸਭਾ ਦੀ ਪਹਿਲੀ ਬੈਠਕ ਤੋਂ ਠੀਕ ਪਹਿਲਾਂ ਤੱਕ ਅਹੁਦੇ ਉੱਤੇ ਰਹਿੰਦੇ ਹਨ (ਅਨੁਛੇਦ 94)। ਦਸਵੀਂ ਅਨੁਸੂਚੀ ਪਾਰਟੀ ਛੱਡਣ ਦੀ ਛੋਟ ਦਿੰਦੀ ਹੈ, ਇਸ ਨੂੰ ਲਾਜ਼ਮੀ ਨਹੀਂ ਬਣਾਉਂਦੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP010-002",
+  "cpId": "UPSC-POL-CP-010",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the special powers of the Rajya Sabha, consider the following statements:\n1. It can allow Parliament to make a law on a State List subject in the national interest.\n2. It can allow the creation of new All-India Services.\n3. It can reject a Money Bill passed by the Lok Sabha.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The first two powers are in Articles 249 and 312. Both need two-thirds of the members present and voting. A Money Bill can only be delayed by 14 days."
+  },
+  "hi": {
+   "stem": "राज्यसभा की विशेष शक्तियों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह राष्ट्रीय हित में संसद को राज्य सूची के विषय पर कानून बनाने की अनुमति दे सकती है।\n2. यह नई अखिल भारतीय सेवाएँ बनाने की अनुमति दे सकती है।\n3. यह लोकसभा से पारित धन विधेयक को अस्वीकार कर सकती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "पहली दो शक्तियाँ अनुच्छेद 249 और 312 में हैं। दोनों में उपस्थित और मतदान करने वाले सदस्यों के दो-तिहाई मत चाहिए। धन विधेयक को केवल 14 दिन रोका जा सकता है।"
+  },
+  "pa": {
+   "stem": "ਰਾਜ ਸਭਾ ਦੀਆਂ ਵਿਸ਼ੇਸ਼ ਸ਼ਕਤੀਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਕੌਮੀ ਹਿੱਤ ਵਿੱਚ ਸੰਸਦ ਨੂੰ ਰਾਜ ਸੂਚੀ ਦੇ ਵਿਸ਼ੇ ਉੱਤੇ ਕਾਨੂੰਨ ਬਣਾਉਣ ਦੀ ਇਜਾਜ਼ਤ ਦੇ ਸਕਦੀ ਹੈ।\n2. ਇਹ ਨਵੀਆਂ ਸਰਬ-ਭਾਰਤੀ ਸੇਵਾਵਾਂ ਬਣਾਉਣ ਦੀ ਇਜਾਜ਼ਤ ਦੇ ਸਕਦੀ ਹੈ।\n3. ਇਹ ਲੋਕ ਸਭਾ ਵੱਲੋਂ ਪਾਸ ਧਨ ਬਿੱਲ ਨੂੰ ਰੱਦ ਕਰ ਸਕਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਪਹਿਲੀਆਂ ਦੋ ਸ਼ਕਤੀਆਂ ਅਨੁਛੇਦ 249 ਅਤੇ 312 ਵਿੱਚ ਹਨ। ਦੋਵਾਂ ਵਿੱਚ ਹਾਜ਼ਰ ਅਤੇ ਵੋਟ ਪਾਉਣ ਵਾਲੇ ਮੈਂਬਰਾਂ ਦੀਆਂ ਦੋ-ਤਿਹਾਈ ਵੋਟਾਂ ਚਾਹੀਦੀਆਂ ਹਨ। ਧਨ ਬਿੱਲ ਸਿਰਫ਼ 14 ਦਿਨ ਰੋਕਿਆ ਜਾ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP010-003",
+  "cpId": "UPSC-POL-CP-010",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The Rajya Sabha is a permanent House and is never dissolved.\nStatement-II: Only about one-third of its members retire every second year, so the House always has members.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Article 83(1) provides for both. Each member serves for six years."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: राज्यसभा स्थायी सदन है और कभी भंग नहीं होती।\nकथन-II: हर दूसरे वर्ष इसके लगभग एक-तिहाई सदस्य ही सेवानिवृत्त होते हैं, इसलिए सदन में सदा सदस्य रहते हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "दोनों बातें अनुच्छेद 83(1) में हैं। हर सदस्य का कार्यकाल छह वर्ष है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਰਾਜ ਸਭਾ ਸਥਾਈ ਸਦਨ ਹੈ ਅਤੇ ਕਦੇ ਭੰਗ ਨਹੀਂ ਹੁੰਦੀ।\nਬਿਆਨ-II: ਹਰ ਦੂਜੇ ਸਾਲ ਇਸ ਦੇ ਲਗਭਗ ਇੱਕ-ਤਿਹਾਈ ਮੈਂਬਰ ਹੀ ਸੇਵਾਮੁਕਤ ਹੁੰਦੇ ਹਨ, ਇਸ ਲਈ ਸਦਨ ਵਿੱਚ ਹਮੇਸ਼ਾ ਮੈਂਬਰ ਰਹਿੰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਦੋਵੇਂ ਗੱਲਾਂ ਅਨੁਛੇਦ 83(1) ਵਿੱਚ ਹਨ। ਹਰ ਮੈਂਬਰ ਦਾ ਕਾਰਜਕਾਲ ਛੇ ਸਾਲ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP011-001",
+  "cpId": "UPSC-POL-CP-011",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to a Money Bill, consider the following statements:\n1. The Speaker of the Lok Sabha certifies whether a Bill is a Money Bill.\n2. A joint sitting can be called if the Rajya Sabha disagrees with it.\n3. It can be introduced only on the recommendation of the President.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "The Rajya Sabha can only suggest changes, which the Lok Sabha may reject. So there is no deadlock and no joint sitting."
+  },
+  "hi": {
+   "stem": "धन विधेयक के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. कोई विधेयक धन विधेयक है या नहीं, यह लोकसभा अध्यक्ष प्रमाणित करते हैं।\n2. राज्यसभा के असहमत होने पर संयुक्त बैठक बुलाई जा सकती है।\n3. इसे केवल राष्ट्रपति की सिफारिश पर पेश किया जा सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "राज्यसभा केवल सुझाव दे सकती है, जिन्हें लोकसभा अस्वीकार कर सकती है। इसलिए गतिरोध या संयुक्त बैठक का प्रश्न नहीं उठता।"
+  },
+  "pa": {
+   "stem": "ਧਨ ਬਿੱਲ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕੋਈ ਬਿੱਲ ਧਨ ਬਿੱਲ ਹੈ ਜਾਂ ਨਹੀਂ, ਇਹ ਲੋਕ ਸਭਾ ਦੇ ਸਪੀਕਰ ਤਸਦੀਕ ਕਰਦੇ ਹਨ।\n2. ਰਾਜ ਸਭਾ ਦੇ ਅਸਹਿਮਤ ਹੋਣ ਉੱਤੇ ਸਾਂਝੀ ਬੈਠਕ ਸੱਦੀ ਜਾ ਸਕਦੀ ਹੈ।\n3. ਇਸ ਨੂੰ ਸਿਰਫ਼ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਉੱਤੇ ਪੇਸ਼ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਰਾਜ ਸਭਾ ਸਿਰਫ਼ ਸੁਝਾਅ ਦੇ ਸਕਦੀ ਹੈ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਲੋਕ ਸਭਾ ਰੱਦ ਕਰ ਸਕਦੀ ਹੈ। ਇਸ ਲਈ ਅੜਿੱਕੇ ਜਾਂ ਸਾਂਝੀ ਬੈਠਕ ਦਾ ਸਵਾਲ ਨਹੀਂ ਉੱਠਦਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP011-002",
+  "cpId": "UPSC-POL-CP-011",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the committees of Parliament, consider the following statements:\n1. The Estimates Committee has members only from the Lok Sabha.\n2. A minister can be a member of the Public Accounts Committee.\n3. The Public Accounts Committee can stop the government from spending money.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Public Accounts Committee looks at spending after it is over, using the CAG's reports. Its findings are advice, not orders."
+  },
+  "hi": {
+   "stem": "संसद की समितियों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. प्राक्कलन समिति में केवल लोकसभा के सदस्य होते हैं।\n2. मंत्री लोक लेखा समिति का सदस्य हो सकता है।\n3. लोक लेखा समिति सरकार को धन खर्च करने से रोक सकती है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "लोक लेखा समिति CAG की रिपोर्टों के आधार पर खर्च हो जाने के बाद जाँच करती है। इसके निष्कर्ष सलाह हैं, आदेश नहीं।"
+  },
+  "pa": {
+   "stem": "ਸੰਸਦ ਦੀਆਂ ਕਮੇਟੀਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਅਨੁਮਾਨ ਕਮੇਟੀ ਵਿੱਚ ਸਿਰਫ਼ ਲੋਕ ਸਭਾ ਦੇ ਮੈਂਬਰ ਹੁੰਦੇ ਹਨ।\n2. ਮੰਤਰੀ ਲੋਕ ਲੇਖਾ ਕਮੇਟੀ ਦਾ ਮੈਂਬਰ ਹੋ ਸਕਦਾ ਹੈ।\n3. ਲੋਕ ਲੇਖਾ ਕਮੇਟੀ ਸਰਕਾਰ ਨੂੰ ਪੈਸਾ ਖ਼ਰਚਣ ਤੋਂ ਰੋਕ ਸਕਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਲੋਕ ਲੇਖਾ ਕਮੇਟੀ CAG ਦੀਆਂ ਰਿਪੋਰਟਾਂ ਦੇ ਆਧਾਰ ਉੱਤੇ ਖ਼ਰਚ ਹੋ ਜਾਣ ਤੋਂ ਬਾਅਦ ਪੜਤਾਲ ਕਰਦੀ ਹੈ। ਇਸ ਦੇ ਨਤੀਜੇ ਸਲਾਹ ਹਨ, ਹੁਕਮ ਨਹੀਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP011-003",
+  "cpId": "UPSC-POL-CP-011",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the fate of Bills when the Lok Sabha is dissolved, consider the following statements:\n1. A Bill pending in the Rajya Sabha that the Lok Sabha has not passed lapses.\n2. A Bill passed by the Lok Sabha but pending in the Rajya Sabha lapses.\n3. A Bill passed by both Houses and waiting for the President's assent lapses.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "A Bill lapses if it has gone through the Lok Sabha but not the Rajya Sabha, or is still pending in the Lok Sabha."
+  },
+  "hi": {
+   "stem": "लोकसभा भंग होने पर विधेयकों की स्थिति के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. राज्यसभा में लंबित वह विधेयक समाप्त हो जाता है जिसे लोकसभा ने पारित नहीं किया।\n2. लोकसभा से पारित पर राज्यसभा में लंबित विधेयक समाप्त हो जाता है।\n3. दोनों सदनों से पारित और राष्ट्रपति की स्वीकृति की प्रतीक्षा वाला विधेयक समाप्त हो जाता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "वह विधेयक समाप्त होता है जो लोकसभा से निकल चुका पर राज्यसभा से पारित नहीं हुआ, या जो लोकसभा में ही लंबित है।"
+  },
+  "pa": {
+   "stem": "ਲੋਕ ਸਭਾ ਭੰਗ ਹੋਣ ਉੱਤੇ ਬਿੱਲਾਂ ਦੀ ਸਥਿਤੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਾਜ ਸਭਾ ਵਿੱਚ ਲਟਕਦਾ ਉਹ ਬਿੱਲ ਖ਼ਤਮ ਹੋ ਜਾਂਦਾ ਹੈ ਜਿਸ ਨੂੰ ਲੋਕ ਸਭਾ ਨੇ ਪਾਸ ਨਹੀਂ ਕੀਤਾ।\n2. ਲੋਕ ਸਭਾ ਵੱਲੋਂ ਪਾਸ ਪਰ ਰਾਜ ਸਭਾ ਵਿੱਚ ਲਟਕਦਾ ਬਿੱਲ ਖ਼ਤਮ ਹੋ ਜਾਂਦਾ ਹੈ।\n3. ਦੋਵਾਂ ਸਦਨਾਂ ਵੱਲੋਂ ਪਾਸ ਅਤੇ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਮਨਜ਼ੂਰੀ ਦੀ ਉਡੀਕ ਵਾਲਾ ਬਿੱਲ ਖ਼ਤਮ ਹੋ ਜਾਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਉਹ ਬਿੱਲ ਖ਼ਤਮ ਹੁੰਦਾ ਹੈ ਜੋ ਲੋਕ ਸਭਾ ਵਿੱਚੋਂ ਲੰਘ ਚੁੱਕਾ ਪਰ ਰਾਜ ਸਭਾ ਵੱਲੋਂ ਪਾਸ ਨਹੀਂ ਹੋਇਆ, ਜਾਂ ਜੋ ਲੋਕ ਸਭਾ ਵਿੱਚ ਹੀ ਲਟਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP011-004",
+  "cpId": "UPSC-POL-CP-011",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Union budget, consider the following statements:\n1. The Constitution calls it the 'annual financial statement' and does not use the word 'budget'.\n2. Expenditure charged on the Consolidated Fund of India can be discussed in Parliament but not voted on.\n3. The Rajya Sabha votes on the demands for grants.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "These rules are in Articles 112 and 113. Only the Lok Sabha votes on demands for grants."
+  },
+  "hi": {
+   "stem": "केंद्रीय बजट के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. संविधान इसे 'वार्षिक वित्तीय विवरण' कहता है और 'बजट' शब्द का प्रयोग नहीं करता।\n2. भारत की संचित निधि पर भारित व्यय पर संसद में चर्चा हो सकती है, मतदान नहीं।\n3. अनुदान की माँगों पर राज्यसभा मतदान करती है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ये नियम अनुच्छेद 112 और 113 में हैं। अनुदान की माँगों पर केवल लोकसभा मतदान करती है।"
+  },
+  "pa": {
+   "stem": "ਕੇਂਦਰੀ ਬਜਟ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸੰਵਿਧਾਨ ਇਸ ਨੂੰ 'ਸਾਲਾਨਾ ਵਿੱਤੀ ਬਿਆਨ' ਕਹਿੰਦਾ ਹੈ ਅਤੇ 'ਬਜਟ' ਸ਼ਬਦ ਨਹੀਂ ਵਰਤਦਾ।\n2. ਭਾਰਤ ਦੇ ਸੰਚਿਤ ਫ਼ੰਡ ਉੱਤੇ ਲਾਜ਼ਮੀ (ਚਾਰਜਡ) ਖ਼ਰਚ ਬਾਰੇ ਸੰਸਦ ਵਿੱਚ ਚਰਚਾ ਹੋ ਸਕਦੀ ਹੈ, ਵੋਟਿੰਗ ਨਹੀਂ।\n3. ਗ੍ਰਾਂਟਾਂ ਦੀਆਂ ਮੰਗਾਂ ਉੱਤੇ ਰਾਜ ਸਭਾ ਵੋਟਿੰਗ ਕਰਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਨਿਯਮ ਅਨੁਛੇਦ 112 ਅਤੇ 113 ਵਿੱਚ ਹਨ। ਗ੍ਰਾਂਟਾਂ ਦੀਆਂ ਮੰਗਾਂ ਉੱਤੇ ਸਿਰਫ਼ ਲੋਕ ਸਭਾ ਵੋਟਿੰਗ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP012-001",
+  "cpId": "UPSC-POL-CP-012",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the jurisdiction of the Supreme Court, consider the following statements:\n1. Its advisory opinion under Article 143 is binding on the President.\n2. A dispute between the Union and a State goes to it directly.\n3. It can review its own judgments.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Original jurisdiction is in Article 131 and review in Article 137. The Court may also decline to answer a reference under Article 143(1)."
+  },
+  "hi": {
+   "stem": "सर्वोच्च न्यायालय के अधिकार-क्षेत्र के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. अनुच्छेद 143 में दी गई इसकी सलाह राष्ट्रपति पर बाध्यकारी है।\n2. केंद्र और राज्य के बीच का विवाद सीधे इसके पास जाता है।\n3. यह अपने ही निर्णयों की समीक्षा कर सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "मूल अधिकार-क्षेत्र अनुच्छेद 131 में और समीक्षा अनुच्छेद 137 में है। न्यायालय अनुच्छेद 143(1) के संदर्भ का उत्तर देने से मना भी कर सकता है।"
+  },
+  "pa": {
+   "stem": "ਸੁਪਰੀਮ ਕੋਰਟ ਦੇ ਅਧਿਕਾਰ ਖੇਤਰ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਅਨੁਛੇਦ 143 ਵਿੱਚ ਦਿੱਤੀ ਇਸ ਦੀ ਸਲਾਹ ਰਾਸ਼ਟਰਪਤੀ ਉੱਤੇ ਲਾਜ਼ਮੀ ਹੈ।\n2. ਕੇਂਦਰ ਅਤੇ ਰਾਜ ਵਿਚਕਾਰ ਝਗੜਾ ਸਿੱਧਾ ਇਸ ਕੋਲ ਜਾਂਦਾ ਹੈ।\n3. ਇਹ ਆਪਣੇ ਹੀ ਫ਼ੈਸਲਿਆਂ ਦੀ ਸਮੀਖਿਆ ਕਰ ਸਕਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਮੂਲ ਅਧਿਕਾਰ ਖੇਤਰ ਅਨੁਛੇਦ 131 ਵਿੱਚ ਅਤੇ ਸਮੀਖਿਆ ਅਨੁਛੇਦ 137 ਵਿੱਚ ਹੈ। ਅਦਾਲਤ ਅਨੁਛੇਦ 143(1) ਦੇ ਹਵਾਲੇ ਦਾ ਜਵਾਬ ਦੇਣ ਤੋਂ ਨਾਂਹ ਵੀ ਕਰ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP012-002",
+  "cpId": "UPSC-POL-CP-012",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the judges of the Supreme Court, consider the following statements:\n1. The Constitution fixes no minimum age for appointment.\n2. A distinguished jurist can be appointed as a judge.\n3. After retirement, a judge cannot practise in any court in India.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "All three come from Article 124. No distinguished jurist has yet been appointed directly under this clause."
+  },
+  "hi": {
+   "stem": "सर्वोच्च न्यायालय के न्यायाधीशों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. संविधान ने नियुक्ति के लिए कोई न्यूनतम आयु तय नहीं की है।\n2. प्रतिष्ठित विधिवेत्ता को न्यायाधीश नियुक्त किया जा सकता है।\n3. सेवानिवृत्ति के बाद न्यायाधीश भारत के किसी न्यायालय में वकालत नहीं कर सकते।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "तीनों बातें अनुच्छेद 124 में हैं। अब तक इस खंड से किसी प्रतिष्ठित विधिवेत्ता की सीधी नियुक्ति नहीं हुई है।"
+  },
+  "pa": {
+   "stem": "ਸੁਪਰੀਮ ਕੋਰਟ ਦੇ ਜੱਜਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸੰਵਿਧਾਨ ਨੇ ਨਿਯੁਕਤੀ ਲਈ ਕੋਈ ਘੱਟੋ-ਘੱਟ ਉਮਰ ਤੈਅ ਨਹੀਂ ਕੀਤੀ।\n2. ਉੱਘੇ ਕਾਨੂੰਨਦਾਨ ਨੂੰ ਜੱਜ ਨਿਯੁਕਤ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।\n3. ਸੇਵਾਮੁਕਤੀ ਤੋਂ ਬਾਅਦ ਜੱਜ ਭਾਰਤ ਦੀ ਕਿਸੇ ਅਦਾਲਤ ਵਿੱਚ ਵਕਾਲਤ ਨਹੀਂ ਕਰ ਸਕਦੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਤਿੰਨੇ ਗੱਲਾਂ ਅਨੁਛੇਦ 124 ਵਿੱਚ ਹਨ। ਹੁਣ ਤੱਕ ਇਸ ਧਾਰਾ ਅਧੀਨ ਕਿਸੇ ਉੱਘੇ ਕਾਨੂੰਨਦਾਨ ਦੀ ਸਿੱਧੀ ਨਿਯੁਕਤੀ ਨਹੀਂ ਹੋਈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP012-003",
+  "cpId": "UPSC-POL-CP-012",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to Supreme Court judgments of 2024, consider the following statements:\n1. A legislator has no immunity from prosecution for taking a bribe to vote or speak in the House.\n2. States can make sub-groups within the Scheduled Castes for reservation.\n3. Every private property is a 'material resource of the community' under Article 39(b).\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "The cases are Sita Soren, Davinder Singh (from Punjab) and Property Owners' Association. In the last, the Court held that only some private property can qualify."
+  },
+  "hi": {
+   "stem": "सर्वोच्च न्यायालय के 2024 के निर्णयों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. सदन में मत या भाषण के लिए रिश्वत लेने पर विधायक या सांसद को अभियोजन से छूट नहीं है।\n2. राज्य आरक्षण के लिए अनुसूचित जातियों के भीतर उप-वर्ग बना सकते हैं।\n3. अनुच्छेद 39(b) में हर निजी संपत्ति 'समुदाय का भौतिक संसाधन' है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "ये मामले हैं: सीता सोरेन, दविंदर सिंह (पंजाब से) और प्रॉपर्टी ओनर्स एसोसिएशन। अंतिम मामले में माना गया कि केवल कुछ निजी संपत्ति ही इसमें आ सकती है।"
+  },
+  "pa": {
+   "stem": "ਸੁਪਰੀਮ ਕੋਰਟ ਦੇ 2024 ਦੇ ਫ਼ੈਸਲਿਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਦਨ ਵਿੱਚ ਵੋਟ ਜਾਂ ਭਾਸ਼ਣ ਲਈ ਰਿਸ਼ਵਤ ਲੈਣ ਉੱਤੇ ਵਿਧਾਇਕ ਜਾਂ ਸੰਸਦ ਮੈਂਬਰ ਨੂੰ ਮੁਕੱਦਮੇ ਤੋਂ ਛੋਟ ਨਹੀਂ ਹੈ।\n2. ਰਾਜ ਰਾਖਵੇਂਕਰਨ ਲਈ ਅਨੁਸੂਚਿਤ ਜਾਤੀਆਂ ਦੇ ਅੰਦਰ ਉਪ-ਵਰਗ ਬਣਾ ਸਕਦੇ ਹਨ।\n3. ਅਨੁਛੇਦ 39(b) ਵਿੱਚ ਹਰ ਨਿੱਜੀ ਜਾਇਦਾਦ 'ਭਾਈਚਾਰੇ ਦਾ ਪਦਾਰਥਕ ਸਰੋਤ' ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਮਾਮਲੇ ਹਨ: ਸੀਤਾ ਸੋਰੇਨ, ਦਵਿੰਦਰ ਸਿੰਘ (ਪੰਜਾਬ ਤੋਂ) ਅਤੇ ਪ੍ਰਾਪਰਟੀ ਓਨਰਜ਼ ਐਸੋਸੀਏਸ਼ਨ। ਆਖ਼ਰੀ ਮਾਮਲੇ ਵਿੱਚ ਮੰਨਿਆ ਗਿਆ ਕਿ ਸਿਰਫ਼ ਕੁਝ ਨਿੱਜੀ ਜਾਇਦਾਦ ਹੀ ਇਸ ਵਿੱਚ ਆ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP012-004",
+  "cpId": "UPSC-POL-CP-012",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The Supreme Court is a court of record.\nStatement-II: The salaries of its judges are charged on the Consolidated Fund of India.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "It is a court of record because its records have the value of evidence and it can punish for contempt (Article 129). The way salaries are paid protects its independence."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: सर्वोच्च न्यायालय अभिलेख न्यायालय है।\nकथन-II: इसके न्यायाधीशों का वेतन भारत की संचित निधि पर भारित है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "यह अभिलेख न्यायालय इसलिए है कि इसके अभिलेख साक्ष्य माने जाते हैं और यह अवमानना पर दंड दे सकता है (अनुच्छेद 129)। वेतन की व्यवस्था इसकी स्वतंत्रता की रक्षा करती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਸੁਪਰੀਮ ਕੋਰਟ ਰਿਕਾਰਡ ਅਦਾਲਤ ਹੈ।\nਬਿਆਨ-II: ਇਸ ਦੇ ਜੱਜਾਂ ਦੀ ਤਨਖ਼ਾਹ ਭਾਰਤ ਦੇ ਸੰਚਿਤ ਫ਼ੰਡ ਉੱਤੇ ਲਾਜ਼ਮੀ ਖ਼ਰਚ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਹ ਰਿਕਾਰਡ ਅਦਾਲਤ ਇਸ ਲਈ ਹੈ ਕਿ ਇਸ ਦੇ ਰਿਕਾਰਡ ਸਬੂਤ ਮੰਨੇ ਜਾਂਦੇ ਹਨ ਅਤੇ ਇਹ ਤੌਹੀਨ ਲਈ ਸਜ਼ਾ ਦੇ ਸਕਦੀ ਹੈ (ਅਨੁਛੇਦ 129)। ਤਨਖ਼ਾਹ ਦਾ ਪ੍ਰਬੰਧ ਇਸ ਦੀ ਆਜ਼ਾਦੀ ਦੀ ਰਾਖੀ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP013-001",
+  "cpId": "UPSC-POL-CP-013",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to writs, consider the following statements:\n1. Habeas corpus can be issued against a private person.\n2. Only a person who has been harmed can ask for quo warranto.\n3. Mandamus cannot be issued against the President or a Governor.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Any person can seek quo warranto, because it is in the public interest that no one holds a public office without the right to it."
+  },
+  "hi": {
+   "stem": "रिटों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. बंदी प्रत्यक्षीकरण निजी व्यक्ति के विरुद्ध भी जारी हो सकती है।\n2. अधिकार-पृच्छा की माँग केवल पीड़ित व्यक्ति कर सकता है।\n3. परमादेश राष्ट्रपति या राज्यपाल के विरुद्ध जारी नहीं हो सकता।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अधिकार-पृच्छा कोई भी माँग सकता है, क्योंकि लोकहित में कोई व्यक्ति बिना अधिकार सार्वजनिक पद पर नहीं रहना चाहिए।"
+  },
+  "pa": {
+   "stem": "ਰਿੱਟਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਹੇਬੀਅਸ ਕਾਰਪਸ ਨਿੱਜੀ ਵਿਅਕਤੀ ਵਿਰੁੱਧ ਵੀ ਜਾਰੀ ਹੋ ਸਕਦੀ ਹੈ।\n2. ਕਵੋ ਵਾਰੰਟੋ ਦੀ ਮੰਗ ਸਿਰਫ਼ ਪੀੜਤ ਵਿਅਕਤੀ ਕਰ ਸਕਦਾ ਹੈ।\n3. ਮੈਂਡੇਮਸ ਰਾਸ਼ਟਰਪਤੀ ਜਾਂ ਰਾਜਪਾਲ ਵਿਰੁੱਧ ਜਾਰੀ ਨਹੀਂ ਹੋ ਸਕਦੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਵੋ ਵਾਰੰਟੋ ਕੋਈ ਵੀ ਮੰਗ ਸਕਦਾ ਹੈ, ਕਿਉਂਕਿ ਲੋਕ ਹਿੱਤ ਵਿੱਚ ਕੋਈ ਵਿਅਕਤੀ ਬਿਨਾਂ ਅਧਿਕਾਰ ਸਰਕਾਰੀ ਅਹੁਦੇ ਉੱਤੇ ਨਹੀਂ ਰਹਿਣਾ ਚਾਹੀਦਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP013-002",
+  "cpId": "UPSC-POL-CP-013",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The writ power of a High Court is wider than that of the Supreme Court.\nStatement-II: A High Court can issue writs for Fundamental Rights and also for other legal rights.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Article 226 says 'for any other purpose'. Article 32 is only for enforcing Fundamental Rights."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: उच्च न्यायालय की रिट शक्ति सर्वोच्च न्यायालय से अधिक व्यापक है।\nकथन-II: उच्च न्यायालय मौलिक अधिकारों के साथ अन्य कानूनी अधिकारों के लिए भी रिट जारी कर सकता है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "अनुच्छेद 226 में 'किसी अन्य प्रयोजन के लिए' शब्द हैं। अनुच्छेद 32 केवल मौलिक अधिकार लागू कराने के लिए है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਹਾਈ ਕੋਰਟ ਦੀ ਰਿੱਟ ਸ਼ਕਤੀ ਸੁਪਰੀਮ ਕੋਰਟ ਨਾਲੋਂ ਵੱਧ ਵਿਸ਼ਾਲ ਹੈ।\nਬਿਆਨ-II: ਹਾਈ ਕੋਰਟ ਮੌਲਿਕ ਅਧਿਕਾਰਾਂ ਦੇ ਨਾਲ ਹੋਰ ਕਾਨੂੰਨੀ ਅਧਿਕਾਰਾਂ ਲਈ ਵੀ ਰਿੱਟ ਜਾਰੀ ਕਰ ਸਕਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਅਨੁਛੇਦ 226 ਵਿੱਚ 'ਕਿਸੇ ਹੋਰ ਮਕਸਦ ਲਈ' ਸ਼ਬਦ ਹਨ। ਅਨੁਛੇਦ 32 ਸਿਰਫ਼ ਮੌਲਿਕ ਅਧਿਕਾਰ ਲਾਗੂ ਕਰਾਉਣ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP013-003",
+  "cpId": "UPSC-POL-CP-013",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the subordinate courts, consider the following statements:\n1. The Governor appoints district judges in consultation with the High Court.\n2. Control over the subordinate courts lies with the State government.\n3. An advocate needs at least seven years of practice to be appointed directly as a district judge.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Article 233 covers district judges. Article 235 gives control over the subordinate courts to the High Court."
+  },
+  "hi": {
+   "stem": "अधीनस्थ न्यायालयों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. राज्यपाल उच्च न्यायालय के परामर्श से जिला न्यायाधीश नियुक्त करते हैं।\n2. अधीनस्थ न्यायालयों पर नियंत्रण राज्य सरकार का होता है।\n3. सीधे जिला न्यायाधीश बनने के लिए अधिवक्ता को कम-से-कम सात वर्ष की वकालत चाहिए।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "जिला न्यायाधीश अनुच्छेद 233 में हैं। अनुच्छेद 235 अधीनस्थ न्यायालयों का नियंत्रण उच्च न्यायालय को देता है।"
+  },
+  "pa": {
+   "stem": "ਅਧੀਨ ਅਦਾਲਤਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਾਜਪਾਲ ਹਾਈ ਕੋਰਟ ਦੀ ਸਲਾਹ ਨਾਲ ਜ਼ਿਲ੍ਹਾ ਜੱਜ ਨਿਯੁਕਤ ਕਰਦੇ ਹਨ।\n2. ਅਧੀਨ ਅਦਾਲਤਾਂ ਉੱਤੇ ਕੰਟਰੋਲ ਰਾਜ ਸਰਕਾਰ ਦਾ ਹੁੰਦਾ ਹੈ।\n3. ਸਿੱਧੇ ਜ਼ਿਲ੍ਹਾ ਜੱਜ ਬਣਨ ਲਈ ਵਕੀਲ ਨੂੰ ਘੱਟੋ-ਘੱਟ ਸੱਤ ਸਾਲ ਦੀ ਵਕਾਲਤ ਚਾਹੀਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਜ਼ਿਲ੍ਹਾ ਜੱਜ ਅਨੁਛੇਦ 233 ਵਿੱਚ ਹਨ। ਅਨੁਛੇਦ 235 ਅਧੀਨ ਅਦਾਲਤਾਂ ਦਾ ਕੰਟਰੋਲ ਹਾਈ ਕੋਰਟ ਨੂੰ ਦਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP014-001",
+  "cpId": "UPSC-POL-CP-014",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Supreme Court's opinion of November 2025 on Governors and State Bills, consider the following statements:\n1. Courts cannot fix a timeline for a Governor to act on a Bill.\n2. If a Governor delays, a court can declare that the Bill has received assent.\n3. A long and unexplained failure to act is open to limited judicial review.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The opinion was given on a reference by the President under Article 143. It rejected the idea of 'deemed assent'."
+  },
+  "hi": {
+   "stem": "राज्यपालों और राज्य विधेयकों पर सर्वोच्च न्यायालय की नवंबर 2025 की राय के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. न्यायालय विधेयक पर निर्णय के लिए राज्यपाल की समय-सीमा तय नहीं कर सकते।\n2. राज्यपाल देरी करें तो न्यायालय विधेयक को स्वीकृत घोषित कर सकता है।\n3. लंबे समय तक बिना कारण बताए निर्णय न लेने पर सीमित न्यायिक समीक्षा हो सकती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह राय अनुच्छेद 143 में राष्ट्रपति के संदर्भ पर दी गई। इसमें 'मानी हुई स्वीकृति' का विचार अस्वीकार किया गया।"
+  },
+  "pa": {
+   "stem": "ਰਾਜਪਾਲਾਂ ਅਤੇ ਰਾਜ ਬਿੱਲਾਂ ਬਾਰੇ ਸੁਪਰੀਮ ਕੋਰਟ ਦੀ ਨਵੰਬਰ 2025 ਦੀ ਰਾਇ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਅਦਾਲਤਾਂ ਬਿੱਲ ਉੱਤੇ ਫ਼ੈਸਲੇ ਲਈ ਰਾਜਪਾਲ ਦੀ ਸਮਾਂ-ਹੱਦ ਤੈਅ ਨਹੀਂ ਕਰ ਸਕਦੀਆਂ।\n2. ਰਾਜਪਾਲ ਦੇਰੀ ਕਰਨ ਤਾਂ ਅਦਾਲਤ ਬਿੱਲ ਨੂੰ ਮਨਜ਼ੂਰ ਹੋਇਆ ਐਲਾਨ ਸਕਦੀ ਹੈ।\n3. ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਬਿਨਾਂ ਕਾਰਨ ਦੱਸੇ ਫ਼ੈਸਲਾ ਨਾ ਲੈਣ ਉੱਤੇ ਸੀਮਤ ਨਿਆਂਇਕ ਸਮੀਖਿਆ ਹੋ ਸਕਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਰਾਇ ਅਨੁਛੇਦ 143 ਵਿੱਚ ਰਾਸ਼ਟਰਪਤੀ ਦੇ ਹਵਾਲੇ ਉੱਤੇ ਦਿੱਤੀ ਗਈ। ਇਸ ਵਿੱਚ 'ਮੰਨੀ ਗਈ ਮਨਜ਼ੂਰੀ' ਦਾ ਵਿਚਾਰ ਰੱਦ ਕੀਤਾ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP014-002",
+  "cpId": "UPSC-POL-CP-014",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Governor of a State, consider the following statements:\n1. One person can be the Governor of two or more States.\n2. The Constitution lists the grounds on which a Governor can be removed.\n3. No criminal case can be started against a Governor during the term of office.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A Governor holds office during the pleasure of the President (Article 156). The immunity is in Article 361."
+  },
+  "hi": {
+   "stem": "राज्य के राज्यपाल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. एक व्यक्ति दो या अधिक राज्यों का राज्यपाल हो सकता है।\n2. संविधान में राज्यपाल को हटाने के आधार दिए गए हैं।\n3. पद पर रहते हुए राज्यपाल के विरुद्ध आपराधिक मामला शुरू नहीं किया जा सकता।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "राज्यपाल राष्ट्रपति के प्रसादपर्यंत पद पर रहते हैं (अनुच्छेद 156)। यह छूट अनुच्छेद 361 में है।"
+  },
+  "pa": {
+   "stem": "ਰਾਜ ਦੇ ਰਾਜਪਾਲ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇੱਕ ਵਿਅਕਤੀ ਦੋ ਜਾਂ ਵੱਧ ਰਾਜਾਂ ਦਾ ਰਾਜਪਾਲ ਹੋ ਸਕਦਾ ਹੈ।\n2. ਸੰਵਿਧਾਨ ਵਿੱਚ ਰਾਜਪਾਲ ਨੂੰ ਹਟਾਉਣ ਦੇ ਆਧਾਰ ਦਿੱਤੇ ਗਏ ਹਨ।\n3. ਅਹੁਦੇ ਉੱਤੇ ਰਹਿੰਦਿਆਂ ਰਾਜਪਾਲ ਵਿਰੁੱਧ ਫ਼ੌਜਦਾਰੀ ਮਾਮਲਾ ਸ਼ੁਰੂ ਨਹੀਂ ਕੀਤਾ ਜਾ ਸਕਦਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਰਾਜਪਾਲ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਮਰਜ਼ੀ ਤੱਕ ਅਹੁਦੇ ਉੱਤੇ ਰਹਿੰਦੇ ਹਨ (ਅਨੁਛੇਦ 156)। ਇਹ ਛੋਟ ਅਨੁਛੇਦ 361 ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP016-001",
+  "cpId": "UPSC-POL-CP-016",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to a State Legislative Council, consider the following statements:\n1. Its strength cannot be more than one-third of the Legislative Assembly.\n2. The Legislative Assembly can abolish it by its own resolution.\n3. A joint sitting settles its disagreements with the Assembly.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Parliament passes the law to abolish it after the Assembly's resolution. States have no joint sitting. The Council can delay an ordinary Bill by four months at most."
+  },
+  "hi": {
+   "stem": "राज्य की विधान परिषद के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसकी सदस्य संख्या विधानसभा के एक-तिहाई से अधिक नहीं हो सकती।\n2. विधानसभा अपने संकल्प से ही इसे समाप्त कर सकती है।\n3. विधानसभा से इसके मतभेद संयुक्त बैठक में सुलझाए जाते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "विधानसभा के संकल्प के बाद संसद इसे समाप्त करने का कानून बनाती है। राज्यों में संयुक्त बैठक नहीं होती। परिषद साधारण विधेयक को अधिकतम चार महीने रोक सकती है।"
+  },
+  "pa": {
+   "stem": "ਰਾਜ ਦੀ ਵਿਧਾਨ ਪਰਿਸ਼ਦ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦੀ ਮੈਂਬਰ ਗਿਣਤੀ ਵਿਧਾਨ ਸਭਾ ਦੇ ਇੱਕ-ਤਿਹਾਈ ਤੋਂ ਵੱਧ ਨਹੀਂ ਹੋ ਸਕਦੀ।\n2. ਵਿਧਾਨ ਸਭਾ ਆਪਣੇ ਮਤੇ ਨਾਲ ਹੀ ਇਸ ਨੂੰ ਖ਼ਤਮ ਕਰ ਸਕਦੀ ਹੈ।\n3. ਵਿਧਾਨ ਸਭਾ ਨਾਲ ਇਸ ਦੇ ਮਤਭੇਦ ਸਾਂਝੀ ਬੈਠਕ ਵਿੱਚ ਸੁਲਝਾਏ ਜਾਂਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਵਿਧਾਨ ਸਭਾ ਦੇ ਮਤੇ ਤੋਂ ਬਾਅਦ ਸੰਸਦ ਇਸ ਨੂੰ ਖ਼ਤਮ ਕਰਨ ਦਾ ਕਾਨੂੰਨ ਬਣਾਉਂਦੀ ਹੈ। ਰਾਜਾਂ ਵਿੱਚ ਸਾਂਝੀ ਬੈਠਕ ਨਹੀਂ ਹੁੰਦੀ। ਪਰਿਸ਼ਦ ਸਧਾਰਨ ਬਿੱਲ ਨੂੰ ਵੱਧ ਤੋਂ ਵੱਧ ਚਾਰ ਮਹੀਨੇ ਰੋਕ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP017-001",
+  "cpId": "UPSC-POL-CP-017",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to bodies for Centre–State cooperation, consider the following statements:\n1. The Inter-State Council is provided for in the Constitution.\n2. The Zonal Councils are constitutional bodies.\n3. NITI Aayog was set up by an Act of Parliament.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Inter-State Council is in Article 263. The States Reorganisation Act, 1956 set up the Zonal Councils, and a Cabinet resolution of 2015 set up NITI Aayog."
+  },
+  "hi": {
+   "stem": "केंद्र-राज्य सहयोग के निकायों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. अंतर-राज्य परिषद का प्रावधान संविधान में है।\n2. क्षेत्रीय परिषदें संवैधानिक निकाय हैं।\n3. नीति आयोग संसद के अधिनियम से बना।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अंतर-राज्य परिषद अनुच्छेद 263 में है। क्षेत्रीय परिषदें राज्य पुनर्गठन अधिनियम, 1956 से और नीति आयोग 2015 के मंत्रिमंडल संकल्प से बना।"
+  },
+  "pa": {
+   "stem": "ਕੇਂਦਰ-ਰਾਜ ਸਹਿਯੋਗ ਦੀਆਂ ਸੰਸਥਾਵਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਅੰਤਰ-ਰਾਜੀ ਕੌਂਸਲ ਦਾ ਪ੍ਰਬੰਧ ਸੰਵਿਧਾਨ ਵਿੱਚ ਹੈ।\n2. ਖੇਤਰੀ ਕੌਂਸਲਾਂ ਸੰਵਿਧਾਨਕ ਸੰਸਥਾਵਾਂ ਹਨ।\n3. ਨੀਤੀ ਆਯੋਗ ਸੰਸਦ ਦੇ ਐਕਟ ਨਾਲ ਬਣਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਅੰਤਰ-ਰਾਜੀ ਕੌਂਸਲ ਅਨੁਛੇਦ 263 ਵਿੱਚ ਹੈ। ਖੇਤਰੀ ਕੌਂਸਲਾਂ ਰਾਜ ਪੁਨਰਗਠਨ ਐਕਟ, 1956 ਨਾਲ ਅਤੇ ਨੀਤੀ ਆਯੋਗ 2015 ਦੇ ਕੈਬਨਿਟ ਮਤੇ ਨਾਲ ਬਣਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP017-002",
+  "cpId": "UPSC-POL-CP-017",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to law-making by the Centre and the States, consider the following statements:\n1. Parliament has the residuary power to make laws.\n2. A State law on a Concurrent List subject can prevail in that State if it has the President's assent.\n3. Parliament can never change such a State law later.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Article 254(2) lets the State law prevail, but its proviso lets Parliament add to, amend or repeal it at any time."
+  },
+  "hi": {
+   "stem": "केंद्र और राज्यों की विधायी शक्तियों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. अवशिष्ट विषयों पर कानून बनाने की शक्ति संसद के पास है।\n2. समवर्ती सूची के विषय पर राज्य का कानून राष्ट्रपति की स्वीकृति मिलने पर उस राज्य में प्रभावी रह सकता है।\n3. संसद बाद में ऐसे राज्य कानून को कभी नहीं बदल सकती।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "अनुच्छेद 254(2) राज्य के कानून को प्रभावी रहने देता है, पर इसका परंतुक संसद को उसे कभी भी बदलने या निरस्त करने देता है।"
+  },
+  "pa": {
+   "stem": "ਕੇਂਦਰ ਅਤੇ ਰਾਜਾਂ ਦੀਆਂ ਕਾਨੂੰਨ ਬਣਾਉਣ ਦੀਆਂ ਸ਼ਕਤੀਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਬਾਕੀ ਬਚੇ ਵਿਸ਼ਿਆਂ ਉੱਤੇ ਕਾਨੂੰਨ ਬਣਾਉਣ ਦੀ ਸ਼ਕਤੀ ਸੰਸਦ ਕੋਲ ਹੈ।\n2. ਸਮਵਰਤੀ ਸੂਚੀ ਦੇ ਵਿਸ਼ੇ ਉੱਤੇ ਰਾਜ ਦਾ ਕਾਨੂੰਨ ਰਾਸ਼ਟਰਪਤੀ ਦੀ ਮਨਜ਼ੂਰੀ ਮਿਲਣ ਉੱਤੇ ਉਸ ਰਾਜ ਵਿੱਚ ਲਾਗੂ ਰਹਿ ਸਕਦਾ ਹੈ।\n3. ਸੰਸਦ ਬਾਅਦ ਵਿੱਚ ਅਜਿਹੇ ਰਾਜ ਕਾਨੂੰਨ ਨੂੰ ਕਦੇ ਨਹੀਂ ਬਦਲ ਸਕਦੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਅਨੁਛੇਦ 254(2) ਰਾਜ ਦੇ ਕਾਨੂੰਨ ਨੂੰ ਲਾਗੂ ਰਹਿਣ ਦਿੰਦਾ ਹੈ, ਪਰ ਇਸ ਦੀ ਸ਼ਰਤ ਸੰਸਦ ਨੂੰ ਉਸ ਨੂੰ ਕਦੇ ਵੀ ਬਦਲਣ ਜਾਂ ਰੱਦ ਕਰਨ ਦਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP017-003",
+  "cpId": "UPSC-POL-CP-017",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to financial relations between the Centre and the States, consider the following statements:\n1. The recommendations of the Finance Commission are binding on the Centre.\n2. The Centre must share the money from surcharges with the States.\n3. The Centre's vote has one-third weight in the GST Council.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Finance Commission advice is not binding. Surcharges and cesses stay outside the shared pool (Article 270). GST Council decisions need three-fourths of the weighted votes."
+  },
+  "hi": {
+   "stem": "केंद्र और राज्यों के वित्तीय संबंधों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. वित्त आयोग की सिफारिशें केंद्र पर बाध्यकारी हैं।\n2. केंद्र को अधिभार से मिली राशि राज्यों से बाँटनी होती है।\n3. GST परिषद में केंद्र के मत का भार एक-तिहाई है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "वित्त आयोग की सलाह बाध्यकारी नहीं है। अधिभार और उपकर साझा कोष से बाहर रहते हैं (अनुच्छेद 270)। GST परिषद के निर्णयों में भारित मतों का तीन-चौथाई चाहिए।"
+  },
+  "pa": {
+   "stem": "ਕੇਂਦਰ ਅਤੇ ਰਾਜਾਂ ਦੇ ਵਿੱਤੀ ਸੰਬੰਧਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਵਿੱਤ ਕਮਿਸ਼ਨ ਦੀਆਂ ਸਿਫ਼ਾਰਸ਼ਾਂ ਕੇਂਦਰ ਉੱਤੇ ਲਾਜ਼ਮੀ ਹਨ।\n2. ਕੇਂਦਰ ਨੂੰ ਸਰਚਾਰਜ ਤੋਂ ਮਿਲਿਆ ਪੈਸਾ ਰਾਜਾਂ ਨਾਲ ਵੰਡਣਾ ਪੈਂਦਾ ਹੈ।\n3. GST ਕੌਂਸਲ ਵਿੱਚ ਕੇਂਦਰ ਦੀ ਵੋਟ ਦਾ ਭਾਰ ਇੱਕ-ਤਿਹਾਈ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਵਿੱਤ ਕਮਿਸ਼ਨ ਦੀ ਸਲਾਹ ਲਾਜ਼ਮੀ ਨਹੀਂ ਹੈ। ਸਰਚਾਰਜ ਅਤੇ ਸੈੱਸ ਸਾਂਝੇ ਫ਼ੰਡ ਤੋਂ ਬਾਹਰ ਰਹਿੰਦੇ ਹਨ (ਅਨੁਛੇਦ 270)। GST ਕੌਂਸਲ ਦੇ ਫ਼ੈਸਲਿਆਂ ਲਈ ਭਾਰਿਤ ਵੋਟਾਂ ਦਾ ਤਿੰਨ-ਚੌਥਾਈ ਚਾਹੀਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP018-001",
+  "cpId": "UPSC-POL-CP-018",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to a National Emergency under Article 352, consider the following statements:\n1. It can be declared before a war actually begins.\n2. It can be declared on the ground of 'internal disturbance'.\n3. The enforcement of Articles 20 and 21 can be suspended during it.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The 44th Amendment (1978) replaced 'internal disturbance' with 'armed rebellion' and protected Articles 20 and 21."
+  },
+  "hi": {
+   "stem": "अनुच्छेद 352 के राष्ट्रीय आपातकाल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसे युद्ध वास्तव में शुरू होने से पहले भी घोषित किया जा सकता है।\n2. इसे 'आंतरिक अशांति' के आधार पर घोषित किया जा सकता है।\n3. इसके दौरान अनुच्छेद 20 और 21 का प्रवर्तन निलंबित किया जा सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "44वें संशोधन (1978) ने 'आंतरिक अशांति' की जगह 'सशस्त्र विद्रोह' रखा और अनुच्छेद 20 और 21 को सुरक्षित किया।"
+  },
+  "pa": {
+   "stem": "ਅਨੁਛੇਦ 352 ਦੀ ਕੌਮੀ ਐਮਰਜੈਂਸੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਨੂੰ ਜੰਗ ਅਸਲ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਵੀ ਐਲਾਨਿਆ ਜਾ ਸਕਦਾ ਹੈ।\n2. ਇਸ ਨੂੰ 'ਅੰਦਰੂਨੀ ਗੜਬੜ' ਦੇ ਆਧਾਰ ਉੱਤੇ ਐਲਾਨਿਆ ਜਾ ਸਕਦਾ ਹੈ।\n3. ਇਸ ਦੌਰਾਨ ਅਨੁਛੇਦ 20 ਅਤੇ 21 ਨੂੰ ਲਾਗੂ ਕਰਾਉਣਾ ਮੁਅੱਤਲ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "44ਵੀਂ ਸੋਧ (1978) ਨੇ 'ਅੰਦਰੂਨੀ ਗੜਬੜ' ਦੀ ਥਾਂ 'ਹਥਿਆਰਬੰਦ ਬਗ਼ਾਵਤ' ਰੱਖਿਆ ਅਤੇ ਅਨੁਛੇਦ 20 ਅਤੇ 21 ਨੂੰ ਸੁਰੱਖਿਅਤ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP018-002",
+  "cpId": "UPSC-POL-CP-018",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to President's Rule in a State, consider the following statements:\n1. Parliament must approve it within two months.\n2. It can last for three years at the most.\n3. The President can take over the powers of the High Court during it.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A simple majority is enough for approval. Article 356 clearly protects the powers of the High Court."
+  },
+  "hi": {
+   "stem": "किसी राज्य में राष्ट्रपति शासन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. संसद को इसे दो महीने के भीतर अनुमोदित करना होता है।\n2. यह अधिकतम तीन वर्ष चल सकता है।\n3. इसके दौरान राष्ट्रपति उच्च न्यायालय की शक्तियाँ ले सकते हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अनुमोदन के लिए साधारण बहुमत काफी है। अनुच्छेद 356 उच्च न्यायालय की शक्तियों को स्पष्ट रूप से सुरक्षित रखता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸੇ ਰਾਜ ਵਿੱਚ ਰਾਸ਼ਟਰਪਤੀ ਰਾਜ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸੰਸਦ ਨੂੰ ਇਸ ਨੂੰ ਦੋ ਮਹੀਨਿਆਂ ਅੰਦਰ ਮਨਜ਼ੂਰੀ ਦੇਣੀ ਪੈਂਦੀ ਹੈ।\n2. ਇਹ ਵੱਧ ਤੋਂ ਵੱਧ ਤਿੰਨ ਸਾਲ ਚੱਲ ਸਕਦਾ ਹੈ।\n3. ਇਸ ਦੌਰਾਨ ਰਾਸ਼ਟਰਪਤੀ ਹਾਈ ਕੋਰਟ ਦੀਆਂ ਸ਼ਕਤੀਆਂ ਲੈ ਸਕਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਮਨਜ਼ੂਰੀ ਲਈ ਸਧਾਰਨ ਬਹੁਮਤ ਕਾਫ਼ੀ ਹੈ। ਅਨੁਛੇਦ 356 ਹਾਈ ਕੋਰਟ ਦੀਆਂ ਸ਼ਕਤੀਆਂ ਨੂੰ ਸਾਫ਼ ਤੌਰ ਉੱਤੇ ਸੁਰੱਖਿਅਤ ਰੱਖਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP018-003",
+  "cpId": "UPSC-POL-CP-018",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to a Financial Emergency, consider the following statements:\n1. It has been declared once in India.\n2. After Parliament approves it, it continues until it is revoked.\n3. The salaries of Supreme Court judges can be reduced during it.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only"
+   ],
+   "explanation": "It is provided for in Article 360 and has never been used, not even in the crisis of 1991."
+  },
+  "hi": {
+   "stem": "वित्तीय आपातकाल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह भारत में एक बार घोषित हो चुका है।\n2. संसद के अनुमोदन के बाद यह वापस लिए जाने तक जारी रहता है।\n3. इसके दौरान सर्वोच्च न्यायालय के न्यायाधीशों का वेतन घटाया जा सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3"
+   ],
+   "explanation": "इसका प्रावधान अनुच्छेद 360 में है और इसका कभी प्रयोग नहीं हुआ, 1991 के संकट में भी नहीं।"
+  },
+  "pa": {
+   "stem": "ਵਿੱਤੀ ਐਮਰਜੈਂਸੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਭਾਰਤ ਵਿੱਚ ਇੱਕ ਵਾਰ ਐਲਾਨੀ ਜਾ ਚੁੱਕੀ ਹੈ।\n2. ਸੰਸਦ ਦੀ ਮਨਜ਼ੂਰੀ ਤੋਂ ਬਾਅਦ ਇਹ ਵਾਪਸ ਲਏ ਜਾਣ ਤੱਕ ਜਾਰੀ ਰਹਿੰਦੀ ਹੈ।\n3. ਇਸ ਦੌਰਾਨ ਸੁਪਰੀਮ ਕੋਰਟ ਦੇ ਜੱਜਾਂ ਦੀ ਤਨਖ਼ਾਹ ਘਟਾਈ ਜਾ ਸਕਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਦਾ ਪ੍ਰਬੰਧ ਅਨੁਛੇਦ 360 ਵਿੱਚ ਹੈ ਅਤੇ ਇਸ ਦੀ ਵਰਤੋਂ ਕਦੇ ਨਹੀਂ ਹੋਈ, 1991 ਦੇ ਸੰਕਟ ਵਿੱਚ ਵੀ ਨਹੀਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP018-004",
+  "cpId": "UPSC-POL-CP-018",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The 44th Amendment made it harder to declare a National Emergency.\nStatement-II: The President can now declare it only after the Union Cabinet gives its decision in writing.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "In 1975 the Prime Minister advised the President without first consulting the Cabinet. The written decision was made compulsory to prevent this."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: 44वें संशोधन ने राष्ट्रीय आपातकाल घोषित करना कठिन बनाया।\nकथन-II: अब राष्ट्रपति इसे केवल केंद्रीय मंत्रिमंडल का लिखित निर्णय मिलने पर घोषित कर सकते हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "1975 में प्रधानमंत्री ने मंत्रिमंडल से पहले परामर्श किए बिना राष्ट्रपति को सलाह दी थी। इसे रोकने के लिए लिखित निर्णय अनिवार्य किया गया।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: 44ਵੀਂ ਸੋਧ ਨੇ ਕੌਮੀ ਐਮਰਜੈਂਸੀ ਐਲਾਨਣਾ ਔਖਾ ਬਣਾ ਦਿੱਤਾ।\nਬਿਆਨ-II: ਹੁਣ ਰਾਸ਼ਟਰਪਤੀ ਇਸ ਨੂੰ ਸਿਰਫ਼ ਕੇਂਦਰੀ ਕੈਬਨਿਟ ਦਾ ਲਿਖਤੀ ਫ਼ੈਸਲਾ ਮਿਲਣ ਉੱਤੇ ਐਲਾਨ ਸਕਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "1975 ਵਿੱਚ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੇ ਕੈਬਨਿਟ ਨਾਲ ਪਹਿਲਾਂ ਸਲਾਹ ਕੀਤੇ ਬਿਨਾਂ ਰਾਸ਼ਟਰਪਤੀ ਨੂੰ ਸਲਾਹ ਦਿੱਤੀ ਸੀ। ਇਸ ਨੂੰ ਰੋਕਣ ਲਈ ਲਿਖਤੀ ਫ਼ੈਸਲਾ ਲਾਜ਼ਮੀ ਕੀਤਾ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP019-001",
+  "cpId": "UPSC-POL-CP-019",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to Panchayats under Part IX of the Constitution, consider the following statements:\n1. Every State must have three levels of Panchayats.\n2. A person aged 21 can contest a Panchayat election.\n3. The Election Commission of India conducts Panchayat elections.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A State with a population of up to 20 lakh may leave out the middle level. The State Election Commission conducts the elections (Article 243K)."
+  },
+  "hi": {
+   "stem": "संविधान के भाग IX की पंचायतों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. हर राज्य में पंचायतों के तीन स्तर होना अनिवार्य है।\n2. 21 वर्ष का व्यक्ति पंचायत चुनाव लड़ सकता है।\n3. पंचायत चुनाव भारत निर्वाचन आयोग कराता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "20 लाख तक की जनसंख्या वाला राज्य मध्यवर्ती स्तर छोड़ सकता है। चुनाव राज्य निर्वाचन आयोग कराता है (अनुच्छेद 243K)।"
+  },
+  "pa": {
+   "stem": "ਸੰਵਿਧਾਨ ਦੇ ਭਾਗ IX ਦੀਆਂ ਪੰਚਾਇਤਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਹਰ ਰਾਜ ਵਿੱਚ ਪੰਚਾਇਤਾਂ ਦੇ ਤਿੰਨ ਪੱਧਰ ਹੋਣਾ ਲਾਜ਼ਮੀ ਹੈ।\n2. 21 ਸਾਲ ਦਾ ਵਿਅਕਤੀ ਪੰਚਾਇਤ ਚੋਣ ਲੜ ਸਕਦਾ ਹੈ।\n3. ਪੰਚਾਇਤ ਚੋਣਾਂ ਭਾਰਤ ਦਾ ਚੋਣ ਕਮਿਸ਼ਨ ਕਰਾਉਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "20 ਲੱਖ ਤੱਕ ਦੀ ਅਬਾਦੀ ਵਾਲਾ ਰਾਜ ਵਿਚਕਾਰਲਾ ਪੱਧਰ ਛੱਡ ਸਕਦਾ ਹੈ। ਚੋਣਾਂ ਰਾਜ ਚੋਣ ਕਮਿਸ਼ਨ ਕਰਾਉਂਦਾ ਹੈ (ਅਨੁਛੇਦ 243K)।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP019-002",
+  "cpId": "UPSC-POL-CP-019",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the PESA Act, 1996, consider the following statements:\n1. It extends Part IX, with changes, to the Fifth Schedule areas.\n2. It applies to the tribal areas of the Sixth Schedule.\n3. The Gram Sabha or Panchayat must be consulted before land is acquired there for development projects.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Sixth Schedule areas have their own Autonomous District Councils. The Bhuria Committee's report led to this Act."
+  },
+  "hi": {
+   "stem": "पेसा (PESA) अधिनियम, 1996 के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह भाग IX को कुछ बदलावों के साथ पाँचवीं अनुसूची के क्षेत्रों पर लागू करता है।\n2. यह छठी अनुसूची के जनजातीय क्षेत्रों पर लागू होता है।\n3. वहाँ विकास परियोजनाओं के लिए भूमि अधिग्रहण से पहले ग्राम सभा या पंचायत से परामर्श ज़रूरी है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "छठी अनुसूची के क्षेत्रों में अपनी स्वायत्त जिला परिषदें हैं। यह अधिनियम भूरिया समिति की रिपोर्ट के बाद बना।"
+  },
+  "pa": {
+   "stem": "ਪੇਸਾ (PESA) ਐਕਟ, 1996 ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਭਾਗ IX ਨੂੰ ਕੁਝ ਤਬਦੀਲੀਆਂ ਨਾਲ ਪੰਜਵੀਂ ਅਨੁਸੂਚੀ ਦੇ ਖੇਤਰਾਂ ਉੱਤੇ ਲਾਗੂ ਕਰਦਾ ਹੈ।\n2. ਇਹ ਛੇਵੀਂ ਅਨੁਸੂਚੀ ਦੇ ਕਬਾਇਲੀ ਖੇਤਰਾਂ ਉੱਤੇ ਲਾਗੂ ਹੁੰਦਾ ਹੈ।\n3. ਉੱਥੇ ਵਿਕਾਸ ਪ੍ਰੋਜੈਕਟਾਂ ਲਈ ਜ਼ਮੀਨ ਲੈਣ ਤੋਂ ਪਹਿਲਾਂ ਗ੍ਰਾਮ ਸਭਾ ਜਾਂ ਪੰਚਾਇਤ ਨਾਲ ਸਲਾਹ ਜ਼ਰੂਰੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਛੇਵੀਂ ਅਨੁਸੂਚੀ ਦੇ ਖੇਤਰਾਂ ਵਿੱਚ ਆਪਣੀਆਂ ਖ਼ੁਦਮੁਖ਼ਤਿਆਰ ਜ਼ਿਲ੍ਹਾ ਕੌਂਸਲਾਂ ਹਨ। ਇਹ ਐਕਟ ਭੂਰੀਆ ਕਮੇਟੀ ਦੀ ਰਿਪੋਰਟ ਤੋਂ ਬਾਅਦ ਬਣਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP020-001",
+  "cpId": "UPSC-POL-CP-020",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to planning committees under the 74th Amendment, consider the following statements:\n1. At least four-fifths of a District Planning Committee must be elected members.\n2. At least four-fifths of a Metropolitan Planning Committee must be elected members.\n3. A metropolitan area has a population of 10 lakh or more.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "For a Metropolitan Planning Committee the share is at least two-thirds. The two committees are in Articles 243ZD and 243ZE."
+  },
+  "hi": {
+   "stem": "74वें संशोधन की योजना समितियों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. जिला योजना समिति के कम-से-कम चार-पाँचवें सदस्य निर्वाचित होने चाहिए।\n2. महानगर योजना समिति के कम-से-कम चार-पाँचवें सदस्य निर्वाचित होने चाहिए।\n3. महानगर क्षेत्र की जनसंख्या 10 लाख या उससे अधिक होती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "महानगर योजना समिति में यह हिस्सा कम-से-कम दो-तिहाई है। दोनों समितियाँ अनुच्छेद 243ZD और 243ZE में हैं।"
+  },
+  "pa": {
+   "stem": "74ਵੀਂ ਸੋਧ ਦੀਆਂ ਯੋਜਨਾ ਕਮੇਟੀਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਜ਼ਿਲ੍ਹਾ ਯੋਜਨਾ ਕਮੇਟੀ ਦੇ ਘੱਟੋ-ਘੱਟ ਚਾਰ-ਪੰਜਵੇਂ ਹਿੱਸੇ ਦੇ ਮੈਂਬਰ ਚੁਣੇ ਹੋਏ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ।\n2. ਮਹਾਨਗਰ ਯੋਜਨਾ ਕਮੇਟੀ ਦੇ ਘੱਟੋ-ਘੱਟ ਚਾਰ-ਪੰਜਵੇਂ ਹਿੱਸੇ ਦੇ ਮੈਂਬਰ ਚੁਣੇ ਹੋਏ ਹੋਣੇ ਚਾਹੀਦੇ ਹਨ।\n3. ਮਹਾਨਗਰ ਖੇਤਰ ਦੀ ਅਬਾਦੀ 10 ਲੱਖ ਜਾਂ ਉਸ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਮਹਾਨਗਰ ਯੋਜਨਾ ਕਮੇਟੀ ਵਿੱਚ ਇਹ ਹਿੱਸਾ ਘੱਟੋ-ਘੱਟ ਦੋ-ਤਿਹਾਈ ਹੈ। ਦੋਵੇਂ ਕਮੇਟੀਆਂ ਅਨੁਛੇਦ 243ZD ਅਤੇ 243ZE ਵਿੱਚ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP021-001",
+  "cpId": "UPSC-POL-CP-021",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to disqualification for defection under the Tenth Schedule, consider the following statements:\n1. The President decides it on the opinion of the Election Commission.\n2. The decision of the presiding officer is open to judicial review.\n3. The Schedule fixes no time limit for the decision.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The Speaker or Chairman decides. The Kihoto Hollohan case (1992) allowed judicial review. The President decides the other disqualifications, under Article 103."
+  },
+  "hi": {
+   "stem": "दसवीं अनुसूची के अंतर्गत दल-बदल पर अयोग्यता के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसका निर्णय राष्ट्रपति निर्वाचन आयोग की राय पर करते हैं।\n2. पीठासीन अधिकारी के निर्णय की न्यायिक समीक्षा हो सकती है।\n3. अनुसूची में निर्णय के लिए कोई समय-सीमा नहीं है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "निर्णय अध्यक्ष या सभापति करते हैं। किहोतो होलोहन मामले (1992) ने न्यायिक समीक्षा की अनुमति दी। अन्य अयोग्यताओं पर राष्ट्रपति अनुच्छेद 103 में निर्णय करते हैं।"
+  },
+  "pa": {
+   "stem": "ਦਸਵੀਂ ਅਨੁਸੂਚੀ ਅਧੀਨ ਦਲ-ਬਦਲੀ ਉੱਤੇ ਅਯੋਗਤਾ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦਾ ਫ਼ੈਸਲਾ ਰਾਸ਼ਟਰਪਤੀ ਚੋਣ ਕਮਿਸ਼ਨ ਦੀ ਰਾਇ ਉੱਤੇ ਕਰਦੇ ਹਨ।\n2. ਸਦਨ ਦੇ ਪ੍ਰਧਾਨਗੀ ਅਧਿਕਾਰੀ ਦੇ ਫ਼ੈਸਲੇ ਦੀ ਨਿਆਂਇਕ ਸਮੀਖਿਆ ਹੋ ਸਕਦੀ ਹੈ।\n3. ਅਨੁਸੂਚੀ ਵਿੱਚ ਫ਼ੈਸਲੇ ਲਈ ਕੋਈ ਸਮਾਂ-ਹੱਦ ਨਹੀਂ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਫ਼ੈਸਲਾ ਸਪੀਕਰ ਜਾਂ ਚੇਅਰਮੈਨ ਕਰਦੇ ਹਨ। ਕਿਹੋਤੋ ਹੋਲੋਹਨ ਮਾਮਲੇ (1992) ਨੇ ਨਿਆਂਇਕ ਸਮੀਖਿਆ ਦੀ ਇਜਾਜ਼ਤ ਦਿੱਤੀ। ਬਾਕੀ ਅਯੋਗਤਾਵਾਂ ਉੱਤੇ ਰਾਸ਼ਟਰਪਤੀ ਅਨੁਛੇਦ 103 ਵਿੱਚ ਫ਼ੈਸਲਾ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP021-002",
+  "cpId": "UPSC-POL-CP-021",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Election Commission of India, consider the following statements:\n1. The Constitution lays down the qualifications of its members.\n2. The Chief Election Commissioner can be removed only in the way a Supreme Court judge is removed.\n3. Other Election Commissioners can be removed only on the recommendation of the Chief Election Commissioner.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Removal is covered by Article 324(5). The qualifications come from an Act of Parliament of 2023, not from the Constitution."
+  },
+  "hi": {
+   "stem": "भारत निर्वाचन आयोग के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. संविधान इसके सदस्यों की योग्यताएँ तय करता है।\n2. मुख्य निर्वाचन आयुक्त को केवल सर्वोच्च न्यायालय के न्यायाधीश की तरह हटाया जा सकता है।\n3. अन्य निर्वाचन आयुक्तों को केवल मुख्य निर्वाचन आयुक्त की सिफारिश पर हटाया जा सकता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "हटाने का प्रावधान अनुच्छेद 324(5) में है। योग्यताएँ संविधान में नहीं, संसद के 2023 के अधिनियम में हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਚੋਣ ਕਮਿਸ਼ਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸੰਵਿਧਾਨ ਇਸ ਦੇ ਮੈਂਬਰਾਂ ਦੀਆਂ ਯੋਗਤਾਵਾਂ ਤੈਅ ਕਰਦਾ ਹੈ।\n2. ਮੁੱਖ ਚੋਣ ਕਮਿਸ਼ਨਰ ਨੂੰ ਸਿਰਫ਼ ਸੁਪਰੀਮ ਕੋਰਟ ਦੇ ਜੱਜ ਵਾਂਗ ਹਟਾਇਆ ਜਾ ਸਕਦਾ ਹੈ।\n3. ਹੋਰ ਚੋਣ ਕਮਿਸ਼ਨਰਾਂ ਨੂੰ ਸਿਰਫ਼ ਮੁੱਖ ਚੋਣ ਕਮਿਸ਼ਨਰ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਉੱਤੇ ਹਟਾਇਆ ਜਾ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਹਟਾਉਣ ਦਾ ਪ੍ਰਬੰਧ ਅਨੁਛੇਦ 324(5) ਵਿੱਚ ਹੈ। ਯੋਗਤਾਵਾਂ ਸੰਵਿਧਾਨ ਵਿੱਚ ਨਹੀਂ, ਸੰਸਦ ਦੇ 2023 ਦੇ ਐਕਟ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP021-003",
+  "cpId": "UPSC-POL-CP-021",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the selection of Election Commissioners under the Act of 2023, consider the following statements:\n1. The Chief Justice of India is a member of the Selection Committee.\n2. The Leader of the Opposition in the Lok Sabha is a member of the Selection Committee.\n3. The President makes the appointment on the Committee's recommendation.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The Committee has the Prime Minister, the Leader of the Opposition and a Union Cabinet Minister chosen by the Prime Minister."
+  },
+  "hi": {
+   "stem": "2023 के अधिनियम में निर्वाचन आयुक्तों के चयन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. भारत के मुख्य न्यायाधीश चयन समिति के सदस्य हैं।\n2. लोकसभा में विपक्ष के नेता चयन समिति के सदस्य हैं।\n3. समिति की सिफारिश पर नियुक्ति राष्ट्रपति करते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "समिति में प्रधानमंत्री, विपक्ष के नेता और प्रधानमंत्री द्वारा चुने गए एक केंद्रीय कैबिनेट मंत्री होते हैं।"
+  },
+  "pa": {
+   "stem": "2023 ਦੇ ਐਕਟ ਵਿੱਚ ਚੋਣ ਕਮਿਸ਼ਨਰਾਂ ਦੀ ਚੋਣ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਭਾਰਤ ਦੇ ਚੀਫ਼ ਜਸਟਿਸ ਚੋਣ ਕਮੇਟੀ ਦੇ ਮੈਂਬਰ ਹਨ।\n2. ਲੋਕ ਸਭਾ ਵਿੱਚ ਵਿਰੋਧੀ ਧਿਰ ਦੇ ਆਗੂ ਚੋਣ ਕਮੇਟੀ ਦੇ ਮੈਂਬਰ ਹਨ।\n3. ਕਮੇਟੀ ਦੀ ਸਿਫ਼ਾਰਸ਼ ਉੱਤੇ ਨਿਯੁਕਤੀ ਰਾਸ਼ਟਰਪਤੀ ਕਰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਕਮੇਟੀ ਵਿੱਚ ਪ੍ਰਧਾਨ ਮੰਤਰੀ, ਵਿਰੋਧੀ ਧਿਰ ਦੇ ਆਗੂ ਅਤੇ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਵੱਲੋਂ ਚੁਣੇ ਇੱਕ ਕੇਂਦਰੀ ਕੈਬਨਿਟ ਮੰਤਰੀ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP022-001",
+  "cpId": "UPSC-POL-CP-022",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Constitutional body and Article):\n1. Comptroller and Auditor General – Article 148\n2. Finance Commission – Article 324\n3. National Commission for Scheduled Tribes – Article 338A\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Finance Commission is in Article 280. Article 324 is about the Election Commission."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (संवैधानिक निकाय और अनुच्छेद):\n1. नियंत्रक और महालेखापरीक्षक – अनुच्छेद 148\n2. वित्त आयोग – अनुच्छेद 324\n3. राष्ट्रीय अनुसूचित जनजाति आयोग – अनुच्छेद 338A\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "वित्त आयोग अनुच्छेद 280 में है। अनुच्छेद 324 निर्वाचन आयोग के बारे में है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸੰਵਿਧਾਨਕ ਸੰਸਥਾ ਅਤੇ ਅਨੁਛੇਦ):\n1. ਕੰਪਟਰੋਲਰ ਅਤੇ ਆਡੀਟਰ ਜਨਰਲ – ਅਨੁਛੇਦ 148\n2. ਵਿੱਤ ਕਮਿਸ਼ਨ – ਅਨੁਛੇਦ 324\n3. ਕੌਮੀ ਅਨੁਸੂਚਿਤ ਕਬੀਲਾ ਕਮਿਸ਼ਨ – ਅਨੁਛੇਦ 338A\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਵਿੱਤ ਕਮਿਸ਼ਨ ਅਨੁਛੇਦ 280 ਵਿੱਚ ਹੈ। ਅਨੁਛੇਦ 324 ਚੋਣ ਕਮਿਸ਼ਨ ਬਾਰੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP022-002",
+  "cpId": "UPSC-POL-CP-022",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Attorney General and the CAG, consider the following statements:\n1. The Attorney General can speak in either House of Parliament but cannot vote.\n2. The Constitution bars the Attorney General from private legal practice.\n3. The CAG cannot take any other government office after leaving the post.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "The Attorney General's right to speak is in Article 88. The bar on the CAG is in Article 148(4)."
+  },
+  "hi": {
+   "stem": "महान्यायवादी और CAG के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. महान्यायवादी संसद के किसी भी सदन में बोल सकते हैं पर मतदान नहीं कर सकते।\n2. संविधान महान्यायवादी को निजी वकालत से रोकता है।\n3. पद छोड़ने के बाद CAG कोई अन्य सरकारी पद नहीं ले सकते।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "महान्यायवादी का बोलने का अधिकार अनुच्छेद 88 में है। CAG पर रोक अनुच्छेद 148(4) में है।"
+  },
+  "pa": {
+   "stem": "ਅਟਾਰਨੀ ਜਨਰਲ ਅਤੇ CAG ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਅਟਾਰਨੀ ਜਨਰਲ ਸੰਸਦ ਦੇ ਕਿਸੇ ਵੀ ਸਦਨ ਵਿੱਚ ਬੋਲ ਸਕਦੇ ਹਨ ਪਰ ਵੋਟ ਨਹੀਂ ਪਾ ਸਕਦੇ।\n2. ਸੰਵਿਧਾਨ ਅਟਾਰਨੀ ਜਨਰਲ ਨੂੰ ਨਿੱਜੀ ਵਕਾਲਤ ਤੋਂ ਰੋਕਦਾ ਹੈ।\n3. ਅਹੁਦਾ ਛੱਡਣ ਤੋਂ ਬਾਅਦ CAG ਕੋਈ ਹੋਰ ਸਰਕਾਰੀ ਅਹੁਦਾ ਨਹੀਂ ਲੈ ਸਕਦੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਅਟਾਰਨੀ ਜਨਰਲ ਦਾ ਬੋਲਣ ਦਾ ਅਧਿਕਾਰ ਅਨੁਛੇਦ 88 ਵਿੱਚ ਹੈ। CAG ਉੱਤੇ ਰੋਕ ਅਨੁਛੇਦ 148(4) ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP023-001",
+  "cpId": "UPSC-POL-CP-023",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to constitutional bodies, consider the following statements:\n1. The National Commission for Backward Classes is a constitutional body.\n2. The National Human Rights Commission is a constitutional body.\n3. The Central Information Commission is a constitutional body.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The 102nd Amendment (2018) put the Backward Classes Commission in Article 338B. The other two were set up by Acts of 1993 and 2005."
+  },
+  "hi": {
+   "stem": "संवैधानिक निकायों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. राष्ट्रीय पिछड़ा वर्ग आयोग एक संवैधानिक निकाय है।\n2. राष्ट्रीय मानवाधिकार आयोग एक संवैधानिक निकाय है।\n3. केंद्रीय सूचना आयोग एक संवैधानिक निकाय है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "102वें संशोधन (2018) ने पिछड़ा वर्ग आयोग को अनुच्छेद 338B में रखा। बाकी दो 1993 और 2005 के अधिनियमों से बने।"
+  },
+  "pa": {
+   "stem": "ਸੰਵਿਧਾਨਕ ਸੰਸਥਾਵਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕੌਮੀ ਪਛੜਿਆ ਵਰਗ ਕਮਿਸ਼ਨ ਇੱਕ ਸੰਵਿਧਾਨਕ ਸੰਸਥਾ ਹੈ।\n2. ਕੌਮੀ ਮਨੁੱਖੀ ਅਧਿਕਾਰ ਕਮਿਸ਼ਨ ਇੱਕ ਸੰਵਿਧਾਨਕ ਸੰਸਥਾ ਹੈ।\n3. ਕੇਂਦਰੀ ਸੂਚਨਾ ਕਮਿਸ਼ਨ ਇੱਕ ਸੰਵਿਧਾਨਕ ਸੰਸਥਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "102ਵੀਂ ਸੋਧ (2018) ਨੇ ਪਛੜਿਆ ਵਰਗ ਕਮਿਸ਼ਨ ਨੂੰ ਅਨੁਛੇਦ 338B ਵਿੱਚ ਰੱਖਿਆ। ਬਾਕੀ ਦੋ 1993 ਅਤੇ 2005 ਦੇ ਐਕਟਾਂ ਨਾਲ ਬਣੀਆਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP023-002",
+  "cpId": "UPSC-POL-CP-023",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the National Human Rights Commission, consider the following statements:\n1. The government must follow its recommendations.\n2. It cannot inquire into a matter more than one year after the event.\n3. A former judge of the Supreme Court can be its Chairperson.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It can only recommend. Before the 2019 change in the law, only a former Chief Justice of India could be the Chairperson."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय मानवाधिकार आयोग के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. सरकार को इसकी सिफारिशें माननी ही होती हैं।\n2. यह घटना के एक वर्ष बाद किसी मामले की जाँच नहीं कर सकता।\n3. सर्वोच्च न्यायालय के पूर्व न्यायाधीश इसके अध्यक्ष हो सकते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह केवल सिफारिश कर सकता है। 2019 में कानून बदलने से पहले केवल भारत के पूर्व मुख्य न्यायाधीश ही अध्यक्ष हो सकते थे।"
+  },
+  "pa": {
+   "stem": "ਕੌਮੀ ਮਨੁੱਖੀ ਅਧਿਕਾਰ ਕਮਿਸ਼ਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਰਕਾਰ ਨੂੰ ਇਸ ਦੀਆਂ ਸਿਫ਼ਾਰਸ਼ਾਂ ਮੰਨਣੀਆਂ ਹੀ ਪੈਂਦੀਆਂ ਹਨ।\n2. ਇਹ ਘਟਨਾ ਤੋਂ ਇੱਕ ਸਾਲ ਬਾਅਦ ਕਿਸੇ ਮਾਮਲੇ ਦੀ ਪੜਤਾਲ ਨਹੀਂ ਕਰ ਸਕਦਾ।\n3. ਸੁਪਰੀਮ ਕੋਰਟ ਦੇ ਸਾਬਕਾ ਜੱਜ ਇਸ ਦੇ ਚੇਅਰਪਰਸਨ ਹੋ ਸਕਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਸਿਰਫ਼ ਸਿਫ਼ਾਰਸ਼ ਕਰ ਸਕਦਾ ਹੈ। 2019 ਵਿੱਚ ਕਾਨੂੰਨ ਬਦਲਣ ਤੋਂ ਪਹਿਲਾਂ ਸਿਰਫ਼ ਭਾਰਤ ਦੇ ਸਾਬਕਾ ਚੀਫ਼ ਜਸਟਿਸ ਹੀ ਚੇਅਰਪਰਸਨ ਹੋ ਸਕਦੇ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP023-003",
+  "cpId": "UPSC-POL-CP-023",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Arrange these bodies in the order in which they were set up:\n1. Central Information Commission\n2. National Commission for Women\n3. National Green Tribunal\n4. National Human Rights Commission\nSelect the correct order.",
+   "options": [
+    "3 → 4 → 1 → 2",
+    "2 → 3 → 1 → 4",
+    "2 → 4 → 1 → 3",
+    "1 → 4 → 2 → 3"
+   ],
+   "explanation": "They were set up in 1992, 1993, 2005 and 2010."
+  },
+  "hi": {
+   "stem": "इन निकायों को उनकी स्थापना के क्रम में लगाइए:\n1. केंद्रीय सूचना आयोग\n2. राष्ट्रीय महिला आयोग\n3. राष्ट्रीय हरित अधिकरण\n4. राष्ट्रीय मानवाधिकार आयोग\nसही क्रम चुनिए।",
+   "options": [
+    "3 → 4 → 1 → 2",
+    "2 → 3 → 1 → 4",
+    "2 → 4 → 1 → 3",
+    "1 → 4 → 2 → 3"
+   ],
+   "explanation": "इनकी स्थापना 1992, 1993, 2005 और 2010 में हुई।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਸੰਸਥਾਵਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੀ ਸਥਾਪਨਾ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਾਓ:\n1. ਕੇਂਦਰੀ ਸੂਚਨਾ ਕਮਿਸ਼ਨ\n2. ਕੌਮੀ ਮਹਿਲਾ ਕਮਿਸ਼ਨ\n3. ਨੈਸ਼ਨਲ ਗ੍ਰੀਨ ਟ੍ਰਿਬਿਊਨਲ\n4. ਕੌਮੀ ਮਨੁੱਖੀ ਅਧਿਕਾਰ ਕਮਿਸ਼ਨ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "3 → 4 → 1 → 2",
+    "2 → 3 → 1 → 4",
+    "2 → 4 → 1 → 3",
+    "1 → 4 → 2 → 3"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਦੀ ਸਥਾਪਨਾ 1992, 1993, 2005 ਅਤੇ 2010 ਵਿੱਚ ਹੋਈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP024-001",
+  "cpId": "UPSC-POL-CP-024",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Fifth and Sixth Schedules, consider the following statements:\n1. The Sixth Schedule covers tribal areas in Assam, Meghalaya, Tripura and Mizoram.\n2. A State government loses its executive power over a Scheduled Area of the Fifth Schedule.\n3. The Governor can direct that an Act of Parliament will not apply to a Scheduled Area.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "The State's executive power extends to Scheduled Areas. The Centre can give the State directions on running them."
+  },
+  "hi": {
+   "stem": "पाँचवीं और छठी अनुसूची के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. छठी अनुसूची में असम, मेघालय, त्रिपुरा और मिज़ोरम के जनजातीय क्षेत्र आते हैं।\n2. पाँचवीं अनुसूची के अनुसूचित क्षेत्र पर राज्य सरकार की कार्यपालिका शक्ति समाप्त हो जाती है।\n3. राज्यपाल निर्देश दे सकते हैं कि संसद का कोई अधिनियम अनुसूचित क्षेत्र पर लागू नहीं होगा।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "राज्य की कार्यपालिका शक्ति अनुसूचित क्षेत्रों तक है। केंद्र इनके प्रशासन पर राज्य को निर्देश दे सकता है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਵੀਂ ਅਤੇ ਛੇਵੀਂ ਅਨੁਸੂਚੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਛੇਵੀਂ ਅਨੁਸੂਚੀ ਵਿੱਚ ਅਸਾਮ, ਮੇਘਾਲਿਆ, ਤ੍ਰਿਪੁਰਾ ਅਤੇ ਮਿਜ਼ੋਰਮ ਦੇ ਕਬਾਇਲੀ ਖੇਤਰ ਆਉਂਦੇ ਹਨ।\n2. ਪੰਜਵੀਂ ਅਨੁਸੂਚੀ ਦੇ ਅਨੁਸੂਚਿਤ ਖੇਤਰ ਉੱਤੇ ਰਾਜ ਸਰਕਾਰ ਦੀ ਕਾਰਜਕਾਰੀ ਸ਼ਕਤੀ ਖ਼ਤਮ ਹੋ ਜਾਂਦੀ ਹੈ।\n3. ਰਾਜਪਾਲ ਹਦਾਇਤ ਦੇ ਸਕਦੇ ਹਨ ਕਿ ਸੰਸਦ ਦਾ ਕੋਈ ਐਕਟ ਅਨੁਸੂਚਿਤ ਖੇਤਰ ਉੱਤੇ ਲਾਗੂ ਨਹੀਂ ਹੋਵੇਗਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਰਾਜ ਦੀ ਕਾਰਜਕਾਰੀ ਸ਼ਕਤੀ ਅਨੁਸੂਚਿਤ ਖੇਤਰਾਂ ਤੱਕ ਹੈ। ਕੇਂਦਰ ਇਨ੍ਹਾਂ ਦੇ ਪ੍ਰਬੰਧ ਬਾਰੇ ਰਾਜ ਨੂੰ ਹਦਾਇਤਾਂ ਦੇ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP024-002",
+  "cpId": "UPSC-POL-CP-024",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to languages in the Constitution, consider the following statements:\n1. The Constitution declares Hindi the national language of India.\n2. English is one of the languages of the Eighth Schedule.\n3. Proceedings in the Supreme Court must be in Hindi.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Hindi in Devanagari script is the official language of the Union (Article 343). The Supreme Court works in English unless Parliament provides otherwise (Article 348)."
+  },
+  "hi": {
+   "stem": "संविधान में भाषाओं के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. संविधान हिंदी को भारत की राष्ट्रभाषा घोषित करता है।\n2. अंग्रेज़ी आठवीं अनुसूची की भाषाओं में से एक है।\n3. सर्वोच्च न्यायालय की कार्यवाही हिंदी में होनी चाहिए।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "देवनागरी लिपि में हिंदी संघ की राजभाषा है (अनुच्छेद 343)। संसद अन्यथा न कहे तो सर्वोच्च न्यायालय का काम अंग्रेज़ी में होता है (अनुच्छेद 348)।"
+  },
+  "pa": {
+   "stem": "ਸੰਵਿਧਾਨ ਵਿੱਚ ਭਾਸ਼ਾਵਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸੰਵਿਧਾਨ ਹਿੰਦੀ ਨੂੰ ਭਾਰਤ ਦੀ ਰਾਸ਼ਟਰ-ਭਾਸ਼ਾ ਐਲਾਨਦਾ ਹੈ।\n2. ਅੰਗਰੇਜ਼ੀ ਅੱਠਵੀਂ ਅਨੁਸੂਚੀ ਦੀਆਂ ਭਾਸ਼ਾਵਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।\n3. ਸੁਪਰੀਮ ਕੋਰਟ ਦੀ ਕਾਰਵਾਈ ਹਿੰਦੀ ਵਿੱਚ ਹੋਣੀ ਚਾਹੀਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਦੇਵਨਾਗਰੀ ਲਿਪੀ ਵਿੱਚ ਹਿੰਦੀ ਸੰਘ ਦੀ ਸਰਕਾਰੀ ਭਾਸ਼ਾ ਹੈ (ਅਨੁਛੇਦ 343)। ਸੰਸਦ ਹੋਰ ਨਾ ਕਹੇ ਤਾਂ ਸੁਪਰੀਮ ਕੋਰਟ ਦਾ ਕੰਮ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਹੁੰਦਾ ਹੈ (ਅਨੁਛੇਦ 348)।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP025-001",
+  "cpId": "UPSC-POL-CP-025",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the government of Delhi under Article 239AA, consider the following statements:\n1. The Delhi Assembly cannot make laws on police, public order and land.\n2. The Lieutenant Governor appoints the Chief Minister of Delhi.\n3. Delhi became a full State through the 69th Amendment.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The President appoints the Chief Minister of Delhi. The 69th Amendment (1991) gave it an Assembly, but it is still a Union Territory."
+  },
+  "hi": {
+   "stem": "अनुच्छेद 239AA में दिल्ली के शासन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. दिल्ली विधानसभा पुलिस, लोक व्यवस्था और भूमि पर कानून नहीं बना सकती।\n2. दिल्ली के मुख्यमंत्री की नियुक्ति उपराज्यपाल करते हैं।\n3. 69वें संशोधन से दिल्ली पूर्ण राज्य बन गई।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "दिल्ली के मुख्यमंत्री की नियुक्ति राष्ट्रपति करते हैं। 69वें संशोधन (1991) ने इसे विधानसभा दी, पर यह अब भी केंद्र शासित प्रदेश है।"
+  },
+  "pa": {
+   "stem": "ਅਨੁਛੇਦ 239AA ਵਿੱਚ ਦਿੱਲੀ ਦੇ ਸ਼ਾਸਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਦਿੱਲੀ ਵਿਧਾਨ ਸਭਾ ਪੁਲਿਸ, ਅਮਨ-ਕਾਨੂੰਨ ਅਤੇ ਜ਼ਮੀਨ ਬਾਰੇ ਕਾਨੂੰਨ ਨਹੀਂ ਬਣਾ ਸਕਦੀ।\n2. ਦਿੱਲੀ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਦੀ ਨਿਯੁਕਤੀ ਉਪ-ਰਾਜਪਾਲ ਕਰਦੇ ਹਨ।\n3. 69ਵੀਂ ਸੋਧ ਨਾਲ ਦਿੱਲੀ ਪੂਰਾ ਰਾਜ ਬਣ ਗਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਦਿੱਲੀ ਦੇ ਮੁੱਖ ਮੰਤਰੀ ਦੀ ਨਿਯੁਕਤੀ ਰਾਸ਼ਟਰਪਤੀ ਕਰਦੇ ਹਨ। 69ਵੀਂ ਸੋਧ (1991) ਨੇ ਇਸ ਨੂੰ ਵਿਧਾਨ ਸਭਾ ਦਿੱਤੀ, ਪਰ ਇਹ ਹੁਣ ਵੀ ਕੇਂਦਰ ਸ਼ਾਸਤ ਪ੍ਰਦੇਸ਼ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP026-001",
+  "cpId": "UPSC-POL-CP-026",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to public services and tribunals, consider the following statements:\n1. A State government can dismiss an IAS officer.\n2. Only Parliament can set up administrative tribunals under Article 323A.\n3. Orders of the Central Administrative Tribunal cannot be challenged in a High Court.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Only the Centre can dismiss an All-India Service officer. The L. Chandra Kumar case (1997) allowed appeals from tribunals to go to a High Court bench."
+  },
+  "hi": {
+   "stem": "लोक सेवाओं और अधिकरणों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. राज्य सरकार किसी IAS अधिकारी को बर्खास्त कर सकती है।\n2. अनुच्छेद 323A के प्रशासनिक अधिकरण केवल संसद बना सकती है।\n3. केंद्रीय प्रशासनिक अधिकरण के आदेशों को उच्च न्यायालय में चुनौती नहीं दी जा सकती।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अखिल भारतीय सेवा के अधिकारी को केवल केंद्र बर्खास्त कर सकता है। एल. चंद्र कुमार मामले (1997) ने अधिकरणों के आदेश उच्च न्यायालय की खंडपीठ में ले जाने की अनुमति दी।"
+  },
+  "pa": {
+   "stem": "ਲੋਕ ਸੇਵਾਵਾਂ ਅਤੇ ਟ੍ਰਿਬਿਊਨਲਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਾਜ ਸਰਕਾਰ ਕਿਸੇ IAS ਅਧਿਕਾਰੀ ਨੂੰ ਬਰਖ਼ਾਸਤ ਕਰ ਸਕਦੀ ਹੈ।\n2. ਅਨੁਛੇਦ 323A ਦੇ ਪ੍ਰਸ਼ਾਸਕੀ ਟ੍ਰਿਬਿਊਨਲ ਸਿਰਫ਼ ਸੰਸਦ ਬਣਾ ਸਕਦੀ ਹੈ।\n3. ਕੇਂਦਰੀ ਪ੍ਰਸ਼ਾਸਕੀ ਟ੍ਰਿਬਿਊਨਲ ਦੇ ਹੁਕਮਾਂ ਨੂੰ ਹਾਈ ਕੋਰਟ ਵਿੱਚ ਚੁਣੌਤੀ ਨਹੀਂ ਦਿੱਤੀ ਜਾ ਸਕਦੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸਰਬ-ਭਾਰਤੀ ਸੇਵਾ ਦੇ ਅਧਿਕਾਰੀ ਨੂੰ ਸਿਰਫ਼ ਕੇਂਦਰ ਬਰਖ਼ਾਸਤ ਕਰ ਸਕਦਾ ਹੈ। ਐੱਲ. ਚੰਦਰ ਕੁਮਾਰ ਮਾਮਲੇ (1997) ਨੇ ਟ੍ਰਿਬਿਊਨਲਾਂ ਦੇ ਹੁਕਮ ਹਾਈ ਕੋਰਟ ਦੇ ਬੈਂਚ ਕੋਲ ਲਿਜਾਣ ਦੀ ਇਜਾਜ਼ਤ ਦਿੱਤੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-POL-CP027-001",
+  "cpId": "UPSC-POL-CP-027",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to cooperative societies in the Constitution, consider the following statements:\n1. The right to form cooperative societies is in Article 19(1)(c).\n2. Promoting cooperative societies is a Directive Principle.\n3. In 2021 the Supreme Court upheld Part IXB for cooperatives working within a single State.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only"
+   ],
+   "explanation": "The 97th Amendment made these changes. The Court struck down Part IXB for single-State cooperatives because half of the States had not ratified it."
+  },
+  "hi": {
+   "stem": "संविधान में सहकारी समितियों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. सहकारी समितियाँ बनाने का अधिकार अनुच्छेद 19(1)(c) में है।\n2. सहकारी समितियों को बढ़ावा देना एक नीति निदेशक तत्व है।\n3. 2021 में सर्वोच्च न्यायालय ने एक ही राज्य में काम करने वाली समितियों के लिए भाग IXB को वैध माना।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3"
+   ],
+   "explanation": "ये बदलाव 97वें संशोधन से हुए। न्यायालय ने एक राज्य वाली समितियों के लिए भाग IXB रद्द किया, क्योंकि आधे राज्यों ने इसकी पुष्टि नहीं की थी।"
+  },
+  "pa": {
+   "stem": "ਸੰਵਿਧਾਨ ਵਿੱਚ ਸਹਿਕਾਰੀ ਸਭਾਵਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਹਿਕਾਰੀ ਸਭਾਵਾਂ ਬਣਾਉਣ ਦਾ ਅਧਿਕਾਰ ਅਨੁਛੇਦ 19(1)(c) ਵਿੱਚ ਹੈ।\n2. ਸਹਿਕਾਰੀ ਸਭਾਵਾਂ ਨੂੰ ਹੱਲਾਸ਼ੇਰੀ ਦੇਣਾ ਇੱਕ ਨਿਰਦੇਸ਼ਕ ਸਿਧਾਂਤ ਹੈ।\n3. 2021 ਵਿੱਚ ਸੁਪਰੀਮ ਕੋਰਟ ਨੇ ਇੱਕੋ ਰਾਜ ਵਿੱਚ ਕੰਮ ਕਰਨ ਵਾਲੀਆਂ ਸਭਾਵਾਂ ਲਈ ਭਾਗ IXB ਨੂੰ ਜਾਇਜ਼ ਮੰਨਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਤਬਦੀਲੀਆਂ 97ਵੀਂ ਸੋਧ ਨਾਲ ਹੋਈਆਂ। ਅਦਾਲਤ ਨੇ ਇੱਕ ਰਾਜ ਵਾਲੀਆਂ ਸਭਾਵਾਂ ਲਈ ਭਾਗ IXB ਰੱਦ ਕੀਤਾ, ਕਿਉਂਕਿ ਅੱਧੇ ਰਾਜਾਂ ਨੇ ਇਸ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਕੀਤੀ ਸੀ।"
+  }
+ }
+]
