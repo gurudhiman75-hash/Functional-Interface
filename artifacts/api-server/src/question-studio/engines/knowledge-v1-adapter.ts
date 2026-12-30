@@ -1,4 +1,5 @@
 import { isWge001QuestionStudioRequestV1, knowledgeV1Wge001QuestionStudioAdapterV1 } from './knowledge-v1-wge001-adapter-v1';
+import { isUpscLevelQuestionStudioRequestV1, knowledgeV1UpscLevelQuestionStudioAdapterV1 } from "./knowledge-v1-upsc-level-adapter-v1";
 import { enrichQuestionStudioPackageCpTitles } from "../package-metadata";
 import type {
   QuestionStudioEngineAdapter,
@@ -205,6 +206,7 @@ export const knowledgeV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       ...knowledgeV1Whi016QuestionStudioAdapterV1.listPackages(),
       ...knowledgeV1Pol001QuestionStudioAdapterV1.listPackages(),
       ...knowledgeV1Sci001QuestionStudioAdapterV1.listPackages(),
+      ...knowledgeV1UpscLevelQuestionStudioAdapterV1.listPackages(),
     ];
     const ids = packages.map((pkg) => pkg.packageId);
     if (new Set(ids).size !== ids.length) {
@@ -214,6 +216,9 @@ export const knowledgeV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
   },
 
   async generate(request: QuestionStudioGenerationRequest): Promise<QuestionStudioGenerationResult> {
+    if (isUpscLevelQuestionStudioRequestV1(request)) {
+      return knowledgeV1UpscLevelQuestionStudioAdapterV1.generate(request);
+    }
     if (isWge001QuestionStudioRequestV1(request)) {
       return knowledgeV1Wge001QuestionStudioAdapterV1.generate(request);
     }

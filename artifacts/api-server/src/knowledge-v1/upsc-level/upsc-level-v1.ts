@@ -1,0 +1,65 @@
+import upscPol001 from "./upsc-pol-001-v1.json";
+
+/**
+ * UPSC and State PCS level question packs.
+ *
+ * These sit beside the ordinary chapter banks, never inside them: the Learn page and SSC practice
+ * draw mixed difficulty from the chapter packages, and must not pick up civil-services questions.
+ * Formats follow the 2024-2026 UPSC prelims and December 2026 UP PCS papers: "how many are
+ * correct", statement codes, pairs, ordering and Statement-I/Statement-II.
+ */
+export type UpscLocaleV1 = "en" | "hi" | "pa";
+type Surface = Readonly<{ stem: string; options: readonly string[]; explanation: string }>;
+
+export type UpscQuestionV1 = Readonly<{
+  questionId: string;
+  cpId: string;
+  format: "HOW_MANY" | "STATEMENT_CODES" | "PAIRS" | "ORDER" | "STATEMENT_RELATION";
+  difficulty: "Hard";
+  correctIndex: number;
+  en: Surface;
+  hi: Surface;
+  pa: Surface;
+}>;
+
+export type UpscPackV1 = Readonly<{
+  packageId: string;
+  topic: string;
+  sourceId: string;
+  cpTitles: Readonly<Record<string, string>>;
+  questions: readonly UpscQuestionV1[];
+}>;
+
+export const UPSC_LEVEL_SUBTOPIC_V1 = "UPSC & State PCS Level" as const;
+export const UPSC_EXAM_LEVEL_V1 = "UPSC_STATE_PCS" as const;
+
+const POLITY_TITLES = [
+  "Constitutional History", "Constituent Assembly", "Preamble and Citizenship", "Fundamental Rights",
+  "Directive Principles and Duties", "Amendments and Basic Structure", "President", "Vice-President",
+  "Prime Minister and Council of Ministers", "Parliament: Structure and Officers",
+  "Parliament: Procedure and Finance", "Supreme Court", "High Courts and Writs", "Governor",
+  "Chief Minister", "State Legislature", "Centre-State Relations", "Emergency Provisions",
+  "Panchayati Raj", "Municipalities", "Elections and Anti-Defection", "Constitutional Bodies",
+  "Statutory and Executive Bodies", "Languages and Scheduled Areas", "Union Territories",
+  "Public Services and Tribunals", "Trade and Cooperative Societies",
+];
+
+function pack(
+  code: string, topic: string, titles: readonly string[], raw: unknown,
+): UpscPackV1 {
+  const questions = Object.freeze(raw as UpscQuestionV1[]);
+  const used = new Set(questions.map((question) => question.cpId));
+  const cpTitles: Record<string, string> = {};
+  titles.forEach((title, index) => {
+    const cpId = `UPSC-${code}-CP-${String(index + 1).padStart(3, "0")}`;
+    if (used.has(cpId)) cpTitles[cpId] = title;
+  });
+  return Object.freeze({
+    packageId: `UPSC-${code}-001`, topic, sourceId: `UPSC-${code}-EDITORIAL-2026-12`,
+    cpTitles: Object.freeze(cpTitles), questions,
+  });
+}
+
+export const UPSC_PACKS_V1: readonly UpscPackV1[] = Object.freeze([
+  pack("POL", "Indian Polity", POLITY_TITLES, upscPol001),
+]);
