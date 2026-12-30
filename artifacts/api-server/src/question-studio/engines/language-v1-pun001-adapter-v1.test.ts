@@ -25,16 +25,16 @@ assert.equal(pkg.automaticStudentPublication, false);
 assert.equal(pkg.productionReleaseAuthorized, false);
 assert.deepEqual(pkg.supportedLanguages, ["pa"]);
 assert.deepEqual(pkg.supportedDifficulties, ["Easy", "Medium", "Hard"]);
-assert.equal(pkg.cpIds.length, 24);
+assert.equal(pkg.cpIds.length, 25);
 assert.deepEqual(pkg.cpIds, PUN_001_QUESTION_STUDIO_CP_IDS_V1);
 const metadata = pkg.metadata as Record<string, unknown>;
 assert.equal(metadata.approvedCombinedContentTip, "b1c416e0463dd16c4e388864ba75877e0c727934");
 assert.equal(metadata.finalGapClosureMergeCommit, "b1c416e0463dd16c4e388864ba75877e0c727934");
 assert.equal(metadata.finalClosureDate, "2026-09-24");
-assert.equal(metadata.chapterFreezeStatus, "CP001_024_EDITORIAL_REVIEW_PENDING");
-assert.equal(metadata.atomicAuthorityCount, 12658);
-assert.equal(metadata.questionFamilyCount, 490);
-assert.equal(metadata.aggregateSemanticCapacity, 7976108497039);
+assert.equal(metadata.chapterFreezeStatus, "CP001_025_EDITORIAL_REVIEW_PENDING");
+assert.equal(metadata.atomicAuthorityCount, 12786);
+assert.equal(metadata.questionFamilyCount, 502);
+assert.equal(metadata.aggregateSemanticCapacity, 7976108497807);
 
 const compositePackage = languageV1QuestionStudioAdapter
   .listPackages()
@@ -177,15 +177,15 @@ const chapterRequest = {
   language: "pa" as const,
   difficulty: "Mixed" as const,
   runtimeMode: "review-only",
-  count: 24,
+  count: 25,
   seed: "pun001-regression-chapter",
 };
 const chapter = await languageV1QuestionStudioAdapter.generate(chapterRequest);
-assert.equal(chapter.questions.length, 24);
+assert.equal(chapter.questions.length, 25);
 assert.deepEqual(
   [...new Set(chapter.questions.map((question) => String(question.cpId)))].sort(),
   [...PUN_001_QUESTION_STUDIO_CP_IDS_V1].sort(),
-  "a 24-question chapter rotation must touch every PUN-001 checkpoint exactly once",
+  "a 25-question chapter rotation must touch every PUN-001 checkpoint exactly once",
 );
 assert.deepEqual(
   [...new Set(chapter.questions.map((question) => String(question.difficulty)))].sort(),
@@ -251,7 +251,7 @@ await assert.rejects(
   () =>
     languageV1Pun001QuestionStudioAdapterV1.generate({
       packageId: "PUN-001",
-      canonicalProblemId: "PUN-001-CP025",
+      canonicalProblemId: "PUN-001-CP026",
       language: "pa",
       count: 1,
     }),

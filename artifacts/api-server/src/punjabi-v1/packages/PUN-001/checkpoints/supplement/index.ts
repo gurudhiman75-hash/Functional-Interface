@@ -1,3 +1,7 @@
+import { advancedParts } from "./parts-advanced";
+import { settings25 } from "./parts-scenes";
+import { cp025 } from "./cp025";
+import { parts } from "./parts-data";
 import { expressionFamilies } from "./expressions";
 import { examples } from "./expression-data";
 import { dialogueCount, dialogueFamilies } from "./dialogues";
@@ -19,17 +23,17 @@ const titles = [
   "ਸਮਾਨਾਰਥਕ ਤੇ ਵਿਰੋਧੀ ਸ਼ਬਦ", "ਬਹੁਤੇ ਸ਼ਬਦਾਂ ਦੀ ਥਾਂ ਇੱਕ ਸ਼ਬਦ", "ਮੁਹਾਵਰੇ", "ਅਖਾਣ",
   "ਵਾਕ-ਵਟਾਂਦਰਾ ਤੇ ਸ਼ੁੱਧੀ", "ਪਾਠ-ਬੋਧ, ਦਫ਼ਤਰੀ ਸ਼ਬਦਾਵਲੀ ਤੇ ਅਨੁਵਾਦ",
   "ਗਿਣਤੀ, ਭਿੰਨਾਂ ਤੇ ਦੇਸੀ ਮਹੀਨੇ", "ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ", "ਭਾਸ਼ਾ, ਉਪਭਾਸ਼ਾਵਾਂ ਤੇ ਧੁਨੀ ਵਿਗਿਆਨ", "ਗੁਰਬਾਣੀ ਤੇ ਵਿਆਕਰਨ", "ਸਮਰੂਪੀ ਭਿੰਨਾਰਥਕ ਸ਼ਬਦ", "ਤਤਸਮ, ਤਦਭਵ, ਦੇਸੀ ਤੇ ਵਿਦੇਸ਼ੀ ਸ਼ਬਦ",
-  "ਸੰਧੀ ਤੇ ਸਮਾਸ", "ਵਾਚ ਤੇ ਵਾਚ ਬਦਲੀ", "ਬਹੁਅਰਥਕ ਸ਼ਬਦ", "ਸਿੱਧਾ ਤੇ ਅਸਿੱਧਾ ਕਥਨ",
+  "ਸੰਧੀ ਤੇ ਸਮਾਸ", "ਵਾਚ ਤੇ ਵਾਚ ਬਦਲੀ", "ਬਹੁਅਰਥਕ ਸ਼ਬਦ", "ਸਿੱਧਾ ਤੇ ਅਸਿੱਧਾ ਕਥਨ", "ਵਾਕ ਦੇ ਅੰਗ — ਉਦੇਸ਼ ਤੇ ਵਿਧੇਯ",
 ];
 const code = (n: number) => "PUN-001-CP" + String(n).padStart(3, "0");
 export const cpTitles = Object.fromEntries(titles.map((title, i) => [code(i+1), title]));
 const topics = [
-  ["SANDHI_COMPOUND",21,1], ["VOICE",22,1], [ "MULTIPLE_MEANINGS",23,1], ["REPORTED_SPEECH",24,1],
+  ["SANDHI_COMPOUND",21,1], ["VOICE",22,1], [ "MULTIPLE_MEANINGS",23,1], ["REPORTED_SPEECH",24,1], ["SENTENCE_PARTS",25,1],
 ] as const;
 export const capacities = new Map<string,number>();
 export const supplements = topics.map(([topic,cp,first])=>{
   const cpId = code(cp);
-  const sets = cp===21 ? cp021 : cp===22 ? cp022 : cp===23 ? cp023 : [...cp024,...dialogueFamilies,...expressionFamilies];
+  const sets = cp===25 ? [...cp025,...advancedParts] : cp===21 ? cp021 : cp===22 ? cp022 : cp===23 ? cp023 : [...cp024,...dialogueFamilies,...expressionFamilies];
   const difficulties: PunjabiDifficulty[] = sets.map(set => set.difficulty);
   const families = difficulties.map((difficulty,level): PunjabiQuestionFamilyDefinition=>{
     const familyId = "F"+String(first+level).padStart(2,"0");
@@ -51,12 +55,12 @@ export const supplements = topics.map(([topic,cp,first])=>{
         return {id:cpId+"-"+familyId+"-"+fingerprint,stem,options,correctIndex,explanation,difficulty,
           metadata:{engine:"punjabi-v1",packageId:"PUN-001",cpId,familyId,subtype,difficulty,language:"pa-Guru",
             seed,authorityIds:sources.map(n=>cpId+"-"+topic+"-A"+String(n+1).padStart(3,"0")),
-            generatorRevision:cp===24 ? (level<6?"1.2.0-speech":level<12?"1.2.0-dialogue":"1.3.0-expression") : cp===22 ? "2.1.0-voice" : cp===23 ? "2.0.0-meanings" : "2.0.0-sandhi",fingerprint,lifecycle:"REVIEW_ONLY"}};
+            generatorRevision:cp===25 ? (level<6?"1.0.0-parts":"1.2.0-clauses") : cp===24 ? (level<6?"1.2.0-speech":level<12?"1.2.0-dialogue":"1.3.0-expression") : cp===22 ? "2.1.0-voice" : cp===23 ? "2.0.0-meanings" : "2.0.0-sandhi",fingerprint,lifecycle:"REVIEW_ONLY"}};
       }};
   });
   return {cpId,topic,families};
 });
 
 export const addedCapacity = [...capacities.values()].reduce((a,b)=>a+b,0);
-export const addedSources = examples.length + dialogueCount + scenes.length + senses.length
+export const addedSources = settings25.length + parts.length + examples.length + dialogueCount + scenes.length + senses.length
   + data.length + extraForms.length + events.length + ability.length + motion.length + 432;
