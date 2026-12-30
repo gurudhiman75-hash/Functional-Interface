@@ -1,5 +1,6 @@
 import { deterministicShuffle } from "../../knowledge-v1/deterministic";
 import { generateEcoCp001Cp028LocalizedReviewV1 } from "../../knowledge-v1/indian-economy/localization-v1/eco-localization-generator-v1";
+import { localizeEcoExamAdditionsV1 } from "../../knowledge-v1/indian-economy/eco-001-exam-additions-v1";
 import type {
   EcoLocaleV1,
   EcoLocalizedQuestionV1,
@@ -50,7 +51,10 @@ function rotateCorrectPositions(
 }
 
 function materialize(locale: EcoLocaleV1): readonly EcoLocalizedQuestionV1[] {
-  return Object.freeze(rotateCorrectPositions(generateEcoCp001Cp028LocalizedReviewV1(locale)));
+  return Object.freeze([
+    ...rotateCorrectPositions(generateEcoCp001Cp028LocalizedReviewV1(locale)),
+    ...localizeEcoExamAdditionsV1(locale),
+  ]);
 }
 
 const corpusByLanguage: Readonly<Record<EcoLocaleV1, readonly EcoLocalizedQuestionV1[]>> =
@@ -68,8 +72,8 @@ const qlIds = [...new Set(english.map((question) => question.qlId))].sort();
 
 for (const locale of languages) {
   const corpus = corpusByLanguage[locale];
-  if (corpus.length !== 1132) {
-    throw new Error(`ECO-001 ${locale} Question Studio corpus must contain 1132 questions; found ${corpus.length}`);
+  if (corpus.length !== 1279) {
+    throw new Error(`ECO-001 ${locale} Question Studio corpus must contain 1279 questions; found ${corpus.length}`);
   }
   if (new Set(corpus.map((question) => question.questionId)).size !== corpus.length) {
     throw new Error(`ECO-001 ${locale} corpus contains duplicate question IDs`);
@@ -216,8 +220,8 @@ export const ECO_001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefin
     qlCount: qlIds.length,
     cpIds: [...cpIds],
     cpCount: cpIds.length,
-    questionsPerLanguage: 1132,
-    multilingualSurfaceCount: 3396,
+    questionsPerLanguage: 1279,
+    multilingualSurfaceCount: 3837,
     supportedDifficulties: [...supportedDifficulties],
     productionDifficultyClaimsAuthorized: false,
   },
