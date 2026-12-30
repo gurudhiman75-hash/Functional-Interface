@@ -34,7 +34,7 @@ assert.equal(metadata.finalClosureDate, "2026-09-24");
 assert.equal(metadata.chapterFreezeStatus, "CP001_023_EDITORIAL_REVIEW_PENDING");
 assert.equal(metadata.atomicAuthorityCount, 11689);
 assert.equal(metadata.questionFamilyCount, 462);
-assert.equal(metadata.aggregateSemanticCapacity, 7976108285429);
+assert.equal(metadata.aggregateSemanticCapacity, 7976108284685);
 
 const compositePackage = languageV1QuestionStudioAdapter
   .listPackages()
@@ -74,6 +74,29 @@ const explicitRequest = {
   seed: "pun001-regression-explicit",
 };
 // A history retry should change more than the outlier in an odd-one-out question.
+const idiomAdapter = languageV1Pun001QuestionStudioAdapterV1;
+const idiomRequest = {packageId:"PUN-001",canonicalProblemId:"PUN-001-CP011-F03",
+  language:"pa" as const,difficulty:"Medium" as const,seed:"idioms-coverage",count:50};
+const idiomKeys = new Set<string>();
+const replay = await idiomAdapter.generate(idiomRequest);
+for(const count of [50,50,50,50,4]){
+  const batch = await idiomAdapter.generate({...idiomRequest,count,punExcludedKeys:[...idiomKeys]});
+  if(!idiomKeys.size)assert.deepEqual(batch.questions.map(q=>q.questionId),replay.questions.map(q=>q.questionId));
+  assert.equal(batch.questions.length,count);
+  for(const q of batch.questions){
+    assert(!String(q.stem).includes("____"));
+    const key=punKey(q.stem,q.options,q.questionId,q.correctIndex);
+    assert(!idiomKeys.has(key));
+    idiomKeys.add(key);
+  }
+}
+assert.equal(idiomKeys.size,204);
+await assert.rejects(()=>idiomAdapter.generate({...idiomRequest,count:1,punExcludedKeys:[...idiomKeys]}),/No unused CP011/);
+const idiomReset = await idiomAdapter.generate(idiomRequest);
+assert.deepEqual(idiomReset.questions.map(q=>q.questionId),replay.questions.map(q=>q.questionId));
+const idiomMixed = await idiomAdapter.generate({...idiomRequest,canonicalProblemId:"PUN-001-CP011",difficulty:"Mixed",count:27});
+assert.equal(new Set(idiomMixed.questions.map(q=>q.familyId)).size,9);
+
 const oddRequest = { ...explicitRequest, canonicalProblemId: "PUN-001-CP003-F05",
   seed: "fixed", difficulty: "Medium" as const, count: 25 };
 const firstOdd = await languageV1Pun001QuestionStudioAdapterV1.generate(oddRequest);
