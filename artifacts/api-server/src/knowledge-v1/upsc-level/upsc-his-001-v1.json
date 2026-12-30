@@ -1,0 +1,2555 @@
+[
+ {
+  "questionId": "UPSC-HIS-CP001-001",
+  "cpId": "UPSC-HIS-CP-001",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Harappan civilisation, consider the following statements:\n1. Its lower weights followed a binary system.\n2. Its people used iron tools in farming.\n3. The 'Dancing Girl' was cast in bronze by the lost-wax method.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The weights ran 1, 2, 4, 8, 16, 32 and so on. It was a Bronze Age culture and iron was not known."
+  },
+  "hi": {
+   "stem": "हड़प्पा सभ्यता के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसके छोटे बाट द्विआधारी (दुगुने) क्रम में थे।\n2. इसके लोग खेती में लोहे के औज़ार प्रयोग करते थे।\n3. 'नर्तकी' की मूर्ति काँसे की है और लुप्त-मोम विधि से ढाली गई।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "बाट 1, 2, 4, 8, 16, 32 के क्रम में थे। यह कांस्य युग की सभ्यता थी और लोहा ज्ञात नहीं था।"
+  },
+  "pa": {
+   "stem": "ਹੜੱਪਾ ਸੱਭਿਅਤਾ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦੇ ਛੋਟੇ ਵੱਟੇ ਦੁੱਗਣੇ ਹੋਣ ਵਾਲੇ (ਬਾਈਨਰੀ) ਕ੍ਰਮ ਵਿੱਚ ਸਨ।\n2. ਇਸ ਦੇ ਲੋਕ ਖੇਤੀ ਵਿੱਚ ਲੋਹੇ ਦੇ ਸੰਦ ਵਰਤਦੇ ਸਨ।\n3. 'ਨੱਚਦੀ ਕੁੜੀ' ਦੀ ਮੂਰਤੀ ਕਾਂਸੀ ਦੀ ਹੈ ਅਤੇ ਗਲੇ-ਮੋਮ ਵਾਲੇ ਢੰਗ ਨਾਲ ਢਾਲੀ ਗਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਵੱਟੇ 1, 2, 4, 8, 16, 32 ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਸਨ। ਇਹ ਕਾਂਸੀ ਯੁੱਗ ਦੀ ਸੱਭਿਅਤਾ ਸੀ ਅਤੇ ਲੋਹੇ ਦਾ ਪਤਾ ਨਹੀਂ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP001-002",
+  "cpId": "UPSC-HIS-CP-001",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Harappan site and what was found there):\n1. Dholavira – a dockyard\n2. Kalibangan – a ploughed field\n3. Lothal – the Great Bath\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The dockyard is at Lothal and the Great Bath at Mohenjo-daro. Dholavira is known for its large water reservoirs."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (हड़प्पा स्थल और वहाँ मिली वस्तु):\n1. धोलावीरा – गोदीबाड़ा\n2. कालीबंगा – जुता हुआ खेत\n3. लोथल – विशाल स्नानागार\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "गोदीबाड़ा लोथल में और विशाल स्नानागार मोहनजोदड़ो में है। धोलावीरा बड़े जलाशयों के लिए प्रसिद्ध है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਹੜੱਪਾ ਸਥਾਨ ਅਤੇ ਉੱਥੋਂ ਮਿਲੀ ਚੀਜ਼):\n1. ਧੋਲਾਵੀਰਾ – ਗੋਦੀ (ਬੰਦਰਗਾਹ)\n2. ਕਾਲੀਬੰਗਾ – ਵਾਹਿਆ ਹੋਇਆ ਖੇਤ\n3. ਲੋਥਲ – ਵੱਡਾ ਇਸ਼ਨਾਨ ਘਰ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਗੋਦੀ ਲੋਥਲ ਵਿੱਚ ਅਤੇ ਵੱਡਾ ਇਸ਼ਨਾਨ ਘਰ ਮੋਹਿੰਜੋਦੜੋ ਵਿੱਚ ਹੈ। ਧੋਲਾਵੀਰਾ ਵੱਡੇ ਪਾਣੀ ਦੇ ਭੰਡਾਰਾਂ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP001-003",
+  "cpId": "UPSC-HIS-CP-001",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to Stone Age sites, consider the following statements:\n1. Mehrgarh gives early evidence of wheat and barley farming.\n2. Burzahom, known for its pit houses, is in Rajasthan.\n3. The Bhimbetka rock shelters are in Madhya Pradesh.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Burzahom is in Kashmir. Its people lived in pits, which kept them warm in winter."
+  },
+  "hi": {
+   "stem": "पाषाण युग के स्थलों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. मेहरगढ़ से गेहूँ और जौ की खेती के आरंभिक प्रमाण मिले हैं।\n2. गड्ढे वाले घरों के लिए प्रसिद्ध बुर्ज़होम राजस्थान में है।\n3. भीमबेटका के शैलाश्रय मध्य प्रदेश में हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "बुर्ज़होम कश्मीर में है। वहाँ के लोग गड्ढों में रहते थे, जिससे सर्दी में गर्मी मिलती थी।"
+  },
+  "pa": {
+   "stem": "ਪੱਥਰ ਯੁੱਗ ਦੇ ਸਥਾਨਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਮੇਹਰਗੜ੍ਹ ਤੋਂ ਕਣਕ ਅਤੇ ਜੌਂ ਦੀ ਖੇਤੀ ਦੇ ਮੁੱਢਲੇ ਸਬੂਤ ਮਿਲੇ ਹਨ।\n2. ਟੋਏ ਵਾਲੇ ਘਰਾਂ ਲਈ ਮਸ਼ਹੂਰ ਬੁਰਜ਼ਹੋਮ ਰਾਜਸਥਾਨ ਵਿੱਚ ਹੈ।\n3. ਭੀਮਬੇਟਕਾ ਦੀਆਂ ਚੱਟਾਨੀ ਪਨਾਹਗਾਹਾਂ ਮੱਧ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਬੁਰਜ਼ਹੋਮ ਕਸ਼ਮੀਰ ਵਿੱਚ ਹੈ। ਉੱਥੋਂ ਦੇ ਲੋਕ ਟੋਇਆਂ ਵਿੱਚ ਰਹਿੰਦੇ ਸਨ, ਜਿਸ ਨਾਲ ਸਰਦੀ ਵਿੱਚ ਨਿੱਘ ਰਹਿੰਦਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP002-001",
+  "cpId": "UPSC-HIS-CP-002",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Rigvedic period, consider the following statements:\n1. Cattle were the main form of wealth.\n2. The Rigveda mentions iron by the name 'krishna ayas'.\n3. The four varnas are mentioned in the Purusha Sukta of the tenth Mandala.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "'Krishna ayas' or 'shyama ayas' for iron appears in later Vedic texts. The tenth Mandala is a later part of the Rigveda."
+  },
+  "hi": {
+   "stem": "ऋग्वैदिक काल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. पशु, विशेषकर गायें, धन का मुख्य रूप थे।\n2. ऋग्वेद में 'कृष्ण अयस' नाम से लोहे का उल्लेख है।\n3. चार वर्णों का उल्लेख दसवें मंडल के पुरुष सूक्त में है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "लोहे के लिए 'कृष्ण अयस' या 'श्याम अयस' उत्तर वैदिक ग्रंथों में मिलता है। दसवाँ मंडल ऋग्वेद का बाद का भाग है।"
+  },
+  "pa": {
+   "stem": "ਰਿਗਵੈਦਿਕ ਕਾਲ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਪਸ਼ੂ, ਖ਼ਾਸ ਕਰਕੇ ਗਾਵਾਂ, ਦੌਲਤ ਦਾ ਮੁੱਖ ਰੂਪ ਸਨ।\n2. ਰਿਗਵੇਦ ਵਿੱਚ 'ਕ੍ਰਿਸ਼ਨ ਅਯਸ' ਨਾਂ ਨਾਲ ਲੋਹੇ ਦਾ ਜ਼ਿਕਰ ਹੈ।\n3. ਚਾਰ ਵਰਣਾਂ ਦਾ ਜ਼ਿਕਰ ਦਸਵੇਂ ਮੰਡਲ ਦੇ ਪੁਰਸ਼ ਸੂਕਤ ਵਿੱਚ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਲੋਹੇ ਲਈ 'ਕ੍ਰਿਸ਼ਨ ਅਯਸ' ਜਾਂ 'ਸ਼ਿਆਮ ਅਯਸ' ਪਿਛਲੇ ਵੈਦਿਕ ਗ੍ਰੰਥਾਂ ਵਿੱਚ ਮਿਲਦਾ ਹੈ। ਦਸਵਾਂ ਮੰਡਲ ਰਿਗਵੇਦ ਦਾ ਬਾਅਦ ਵਾਲਾ ਹਿੱਸਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP002-002",
+  "cpId": "UPSC-HIS-CP-002",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Vedic name of a river and its modern name):\n1. Vitasta – Jhelum\n2. Asikni – Chenab\n3. Parushni – Beas\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Parushni is the Ravi, where the Battle of Ten Kings was fought. The Beas was Vipasha."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (नदी का वैदिक नाम और आधुनिक नाम):\n1. वितस्ता – झेलम\n2. असिक्नी – चिनाब\n3. परुष्णी – ब्यास\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "परुष्णी रावी है, जिसके तट पर दस राजाओं का युद्ध हुआ। ब्यास का नाम विपाशा था।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਦਰਿਆ ਦਾ ਵੈਦਿਕ ਨਾਂ ਅਤੇ ਅੱਜ ਦਾ ਨਾਂ):\n1. ਵਿਤਸਤਾ – ਜਿਹਲਮ\n2. ਅਸਿਕਨੀ – ਚਨਾਬ\n3. ਪਰੂਸ਼ਣੀ – ਬਿਆਸ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਪਰੂਸ਼ਣੀ ਰਾਵੀ ਹੈ, ਜਿਸ ਦੇ ਕੰਢੇ ਦਸ ਰਾਜਿਆਂ ਦੀ ਲੜਾਈ ਹੋਈ। ਬਿਆਸ ਦਾ ਨਾਂ ਵਿਪਾਸ਼ਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP002-003",
+  "cpId": "UPSC-HIS-CP-002",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Vedic age, consider the following statements:\n1. The sabha and the samiti were assemblies of the people.\n2. The Rigvedic king kept a regular standing army.\n3. 'Satyameva Jayate' comes from the Mundaka Upanishad.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The tribe itself took up arms when there was a war. 'Bali' was then a gift to the king, not a fixed tax."
+  },
+  "hi": {
+   "stem": "वैदिक काल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. सभा और समिति लोगों की सभाएँ थीं।\n2. ऋग्वैदिक राजा नियमित स्थायी सेना रखता था।\n3. 'सत्यमेव जयते' मुंडक उपनिषद से लिया गया है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "युद्ध होने पर कबीले के लोग ही हथियार उठाते थे। 'बलि' तब राजा को दी जाने वाली भेंट थी, निश्चित कर नहीं।"
+  },
+  "pa": {
+   "stem": "ਵੈਦਿਕ ਕਾਲ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਭਾ ਅਤੇ ਸਮਿਤੀ ਲੋਕਾਂ ਦੀਆਂ ਸਭਾਵਾਂ ਸਨ।\n2. ਰਿਗਵੈਦਿਕ ਰਾਜਾ ਪੱਕੀ ਸਥਾਈ ਫ਼ੌਜ ਰੱਖਦਾ ਸੀ।\n3. 'ਸਤਿਆਮੇਵ ਜਯਤੇ' ਮੁੰਡਕ ਉਪਨਿਸ਼ਦ ਤੋਂ ਲਿਆ ਗਿਆ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਜੰਗ ਹੋਣ ਉੱਤੇ ਕਬੀਲੇ ਦੇ ਲੋਕ ਹੀ ਹਥਿਆਰ ਚੁੱਕਦੇ ਸਨ। 'ਬਲੀ' ਉਦੋਂ ਰਾਜੇ ਨੂੰ ਦਿੱਤੀ ਭੇਟ ਸੀ, ਪੱਕਾ ਟੈਕਸ ਨਹੀਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP003-001",
+  "cpId": "UPSC-HIS-CP-003",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Mahajanapada and its capital):\n1. Vatsa – Kaushambi\n2. Anga – Champa\n3. Avanti – Ujjayini\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Avanti had two capitals: Ujjayini in the north and Mahishmati in the south."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (महाजनपद और उसकी राजधानी):\n1. वत्स – कौशांबी\n2. अंग – चंपा\n3. अवंति – उज्जयिनी\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अवंति की दो राजधानियाँ थीं: उत्तर में उज्जयिनी और दक्षिण में माहिष्मती।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਮਹਾਜਨਪਦ ਅਤੇ ਉਸ ਦੀ ਰਾਜਧਾਨੀ):\n1. ਵਤਸ – ਕੌਸ਼ਾਂਬੀ\n2. ਅੰਗ – ਚੰਪਾ\n3. ਅਵੰਤੀ – ਉੱਜਯਿਨੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਅਵੰਤੀ ਦੀਆਂ ਦੋ ਰਾਜਧਾਨੀਆਂ ਸਨ: ਉੱਤਰ ਵਿੱਚ ਉੱਜਯਿਨੀ ਅਤੇ ਦੱਖਣ ਵਿੱਚ ਮਾਹਿਸ਼ਮਤੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP003-002",
+  "cpId": "UPSC-HIS-CP-003",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to Jainism, consider the following statements:\n1. Mahavira was the first Tirthankara.\n2. The three jewels are right faith, right knowledge and right conduct.\n3. The first Jain council was held at Pataliputra.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Rishabhanatha was the first Tirthankara and Mahavira the twenty-fourth. Sthulabhadra led the council at Pataliputra."
+  },
+  "hi": {
+   "stem": "जैन धर्म के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. महावीर पहले तीर्थंकर थे।\n2. तीन रत्न हैं: सम्यक दर्शन, सम्यक ज्ञान और सम्यक चरित्र।\n3. पहली जैन सभा पाटलिपुत्र में हुई।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "ऋषभनाथ पहले और महावीर चौबीसवें तीर्थंकर थे। पाटलिपुत्र की सभा का नेतृत्व स्थूलभद्र ने किया।"
+  },
+  "pa": {
+   "stem": "ਜੈਨ ਧਰਮ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਮਹਾਵੀਰ ਪਹਿਲੇ ਤੀਰਥੰਕਰ ਸਨ।\n2. ਤਿੰਨ ਰਤਨ ਹਨ: ਸਹੀ ਵਿਸ਼ਵਾਸ, ਸਹੀ ਗਿਆਨ ਅਤੇ ਸਹੀ ਆਚਰਨ।\n3. ਪਹਿਲੀ ਜੈਨ ਸਭਾ ਪਾਟਲੀਪੁੱਤਰ ਵਿੱਚ ਹੋਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਰਿਸ਼ਭਨਾਥ ਪਹਿਲੇ ਅਤੇ ਮਹਾਵੀਰ ਚੌਵੀਵੇਂ ਤੀਰਥੰਕਰ ਸਨ। ਪਾਟਲੀਪੁੱਤਰ ਦੀ ਸਭਾ ਦੀ ਅਗਵਾਈ ਸਥੂਲਭੱਦਰ ਨੇ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP003-003",
+  "cpId": "UPSC-HIS-CP-003",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to early Buddhism, consider the following statements:\n1. The first Buddhist council was held at Rajagriha.\n2. The Vinaya Pitaka deals mainly with philosophy.\n3. The third Buddhist council was held under Kanishka.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Vinaya Pitaka has rules for monks and nuns; philosophy is in the Abhidhamma Pitaka. The third council was under Ashoka and the fourth under Kanishka."
+  },
+  "hi": {
+   "stem": "आरंभिक बौद्ध धर्म के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. पहली बौद्ध संगीति राजगृह में हुई।\n2. विनय पिटक मुख्यतः दर्शन के बारे में है।\n3. तीसरी बौद्ध संगीति कनिष्क के समय हुई।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "विनय पिटक में भिक्षु-भिक्षुणियों के नियम हैं; दर्शन अभिधम्म पिटक में है। तीसरी संगीति अशोक और चौथी कनिष्क के समय हुई।"
+  },
+  "pa": {
+   "stem": "ਮੁੱਢਲੇ ਬੁੱਧ ਧਰਮ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਪਹਿਲੀ ਬੋਧੀ ਸਭਾ ਰਾਜਗ੍ਰਹਿ ਵਿੱਚ ਹੋਈ।\n2. ਵਿਨਯ ਪਿਟਕ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਦਰਸ਼ਨ ਬਾਰੇ ਹੈ।\n3. ਤੀਜੀ ਬੋਧੀ ਸਭਾ ਕਨਿਸ਼ਕ ਦੇ ਸਮੇਂ ਹੋਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਵਿਨਯ ਪਿਟਕ ਵਿੱਚ ਭਿਖਸ਼ੂਆਂ ਅਤੇ ਭਿਖਸ਼ਣੀਆਂ ਦੇ ਨਿਯਮ ਹਨ; ਦਰਸ਼ਨ ਅਭਿਧੰਮ ਪਿਟਕ ਵਿੱਚ ਹੈ। ਤੀਜੀ ਸਭਾ ਅਸ਼ੋਕ ਅਤੇ ਚੌਥੀ ਕਨਿਸ਼ਕ ਦੇ ਸਮੇਂ ਹੋਈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP003-004",
+  "cpId": "UPSC-HIS-CP-003",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Buddhism spread quickly among ordinary people.\nStatement-II: The Buddha taught in the language of the people instead of Sanskrit and did not support caste barriers.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Royal support, the sangha and simple teaching in the people's speech all helped its spread."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: बौद्ध धर्म आम लोगों में तेज़ी से फैला।\nकथन-II: बुद्ध ने संस्कृत की जगह जनभाषा में उपदेश दिए और जाति के बंधनों का समर्थन नहीं किया।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "राजाओं का समर्थन, संघ और जनभाषा में सरल उपदेश, सबने इसके प्रसार में मदद की।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਬੁੱਧ ਧਰਮ ਆਮ ਲੋਕਾਂ ਵਿੱਚ ਤੇਜ਼ੀ ਨਾਲ ਫੈਲਿਆ।\nਬਿਆਨ-II: ਬੁੱਧ ਨੇ ਸੰਸਕ੍ਰਿਤ ਦੀ ਥਾਂ ਲੋਕਾਂ ਦੀ ਬੋਲੀ ਵਿੱਚ ਉਪਦੇਸ਼ ਦਿੱਤੇ ਅਤੇ ਜਾਤ ਦੇ ਬੰਧਨਾਂ ਦਾ ਸਮਰਥਨ ਨਹੀਂ ਕੀਤਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਰਾਜਿਆਂ ਦੀ ਸਰਪ੍ਰਸਤੀ, ਸੰਘ ਅਤੇ ਲੋਕਾਂ ਦੀ ਬੋਲੀ ਵਿੱਚ ਸੌਖੇ ਉਪਦੇਸ਼, ਸਭ ਨੇ ਇਸ ਦੇ ਫੈਲਣ ਵਿੱਚ ਮਦਦ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP004-001",
+  "cpId": "UPSC-HIS-CP-004",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the inscriptions of Ashoka, consider the following statements:\n1. Most of them are in the Prakrit language.\n2. Some in the north-west are in the Kharosthi script.\n3. All of them call the king by the name Ashoka.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Most call him 'Devanampiya Piyadasi'. The name Ashoka appears in only a few, such as Maski."
+  },
+  "hi": {
+   "stem": "अशोक के अभिलेखों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. अधिकतर अभिलेख प्राकृत भाषा में हैं।\n2. उत्तर-पश्चिम के कुछ अभिलेख खरोष्ठी लिपि में हैं।\n3. सभी में राजा को अशोक नाम से पुकारा गया है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "अधिकतर में उन्हें 'देवानांपिय पियदसि' कहा गया है। अशोक नाम मास्की जैसे कुछ ही अभिलेखों में है।"
+  },
+  "pa": {
+   "stem": "ਅਸ਼ੋਕ ਦੇ ਸ਼ਿਲਾਲੇਖਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਬਹੁਤੇ ਸ਼ਿਲਾਲੇਖ ਪ੍ਰਾਕ੍ਰਿਤ ਭਾਸ਼ਾ ਵਿੱਚ ਹਨ।\n2. ਉੱਤਰ-ਪੱਛਮ ਦੇ ਕੁਝ ਸ਼ਿਲਾਲੇਖ ਖਰੋਸ਼ਠੀ ਲਿਪੀ ਵਿੱਚ ਹਨ।\n3. ਸਾਰਿਆਂ ਵਿੱਚ ਰਾਜੇ ਨੂੰ ਅਸ਼ੋਕ ਨਾਂ ਨਾਲ ਬੁਲਾਇਆ ਗਿਆ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਬਹੁਤਿਆਂ ਵਿੱਚ ਉਸ ਨੂੰ 'ਦੇਵਾਨਾਂਪਿਯ ਪਿਯਦਸੀ' ਕਿਹਾ ਗਿਆ ਹੈ। ਅਸ਼ੋਕ ਨਾਂ ਮਸਕੀ ਵਰਗੇ ਕੁਝ ਹੀ ਸ਼ਿਲਾਲੇਖਾਂ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP004-002",
+  "cpId": "UPSC-HIS-CP-004",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to sources for the Mauryan period, consider the following statements:\n1. Megasthenes wrote the 'Indica'.\n2. R. Shamasastry found the text of the Arthashastra in 1905.\n3. The Sohgaura copper plate speaks of storehouses to be used in times of need.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The 'Indica' is lost, but later Greek and Roman writers quoted from it. Sohgaura is in Gorakhpur district."
+  },
+  "hi": {
+   "stem": "मौर्य काल के स्रोतों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. मेगस्थनीज ने 'इंडिका' लिखी।\n2. आर. शामशास्त्री को अर्थशास्त्र की पांडुलिपि 1905 में मिली।\n3. सोहगौरा ताम्रपत्र में संकट के समय काम आने वाले अन्न भंडारों का उल्लेख है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "'इंडिका' अब उपलब्ध नहीं है, पर बाद के यूनानी और रोमन लेखकों ने उसके अंश दिए हैं। सोहगौरा गोरखपुर जिले में है।"
+  },
+  "pa": {
+   "stem": "ਮੌਰੀਆ ਕਾਲ ਦੇ ਸਰੋਤਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਮੈਗਸਥਨੀਜ਼ ਨੇ 'ਇੰਡੀਕਾ' ਲਿਖੀ।\n2. ਆਰ. ਸ਼ਾਮਾਸ਼ਾਸਤਰੀ ਨੂੰ ਅਰਥਸ਼ਾਸਤਰ ਦੀ ਹੱਥ-ਲਿਖਤ 1905 ਵਿੱਚ ਮਿਲੀ।\n3. ਸੋਹਗੌਰਾ ਤਾਂਬੇ ਦੀ ਪੱਤਰੀ ਵਿੱਚ ਔਖੇ ਸਮੇਂ ਵਰਤੇ ਜਾਣ ਵਾਲੇ ਅੰਨ ਭੰਡਾਰਾਂ ਦਾ ਜ਼ਿਕਰ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "'ਇੰਡੀਕਾ' ਹੁਣ ਨਹੀਂ ਮਿਲਦੀ, ਪਰ ਬਾਅਦ ਦੇ ਯੂਨਾਨੀ ਅਤੇ ਰੋਮਨ ਲੇਖਕਾਂ ਨੇ ਉਸ ਦੇ ਹਿੱਸੇ ਦਿੱਤੇ ਹਨ। ਸੋਹਗੌਰਾ ਗੋਰਖਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP004-003",
+  "cpId": "UPSC-HIS-CP-004",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Ashokan inscription and its subject):\n1. Major Rock Edict XIII – the Kalinga war\n2. Rummindei pillar – lower tax for Lumbini\n3. Bhabru edict – the duties of district officers\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Bhabru edict states Ashoka's faith in the Buddha, the Dhamma and the Sangha."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (अशोक का अभिलेख और उसका विषय):\n1. वृहद शिलालेख XIII – कलिंग युद्ध\n2. रुम्मिनदेई स्तंभ – लुंबिनी का कर घटाना\n3. भाब्रू अभिलेख – जिला अधिकारियों के कर्तव्य\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "भाब्रू अभिलेख में बुद्ध, धम्म और संघ में अशोक की आस्था बताई गई है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਅਸ਼ੋਕ ਦਾ ਸ਼ਿਲਾਲੇਖ ਅਤੇ ਉਸ ਦਾ ਵਿਸ਼ਾ):\n1. ਵੱਡਾ ਸ਼ਿਲਾਲੇਖ XIII – ਕਲਿੰਗ ਦੀ ਜੰਗ\n2. ਰੁੰਮਿਨਦੇਈ ਥੰਮ੍ਹ – ਲੁੰਬਿਨੀ ਦਾ ਟੈਕਸ ਘਟਾਉਣਾ\n3. ਭਾਬਰੂ ਸ਼ਿਲਾਲੇਖ – ਜ਼ਿਲ੍ਹਾ ਅਧਿਕਾਰੀਆਂ ਦੇ ਫ਼ਰਜ਼\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਭਾਬਰੂ ਸ਼ਿਲਾਲੇਖ ਵਿੱਚ ਬੁੱਧ, ਧੰਮ ਅਤੇ ਸੰਘ ਵਿੱਚ ਅਸ਼ੋਕ ਦੀ ਸ਼ਰਧਾ ਦੱਸੀ ਗਈ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP004-004",
+  "cpId": "UPSC-HIS-CP-004",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Ashoka sent Buddhist missions to other lands, including Sri Lanka.\nStatement-II: India's national emblem is taken from the Lion Capital at Sarnath.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Both are true, but they are separate facts. Mahendra and Sanghamitra went to Sri Lanka to spread the Dhamma."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: अशोक ने श्रीलंका सहित अन्य देशों में बौद्ध प्रचारक भेजे।\nकथन-II: भारत का राष्ट्रीय चिह्न सारनाथ के सिंह शीर्ष से लिया गया है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "दोनों सही हैं, पर ये अलग-अलग तथ्य हैं। धम्म के प्रचार के लिए महेंद्र और संघमित्रा श्रीलंका गए थे।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਅਸ਼ੋਕ ਨੇ ਸ੍ਰੀਲੰਕਾ ਸਮੇਤ ਹੋਰ ਦੇਸ਼ਾਂ ਵਿੱਚ ਬੋਧੀ ਪ੍ਰਚਾਰਕ ਭੇਜੇ।\nਬਿਆਨ-II: ਭਾਰਤ ਦਾ ਕੌਮੀ ਚਿੰਨ੍ਹ ਸਾਰਨਾਥ ਦੇ ਸ਼ੇਰਾਂ ਵਾਲੇ ਸਿਖਰ ਤੋਂ ਲਿਆ ਗਿਆ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ ਇਹ ਵੱਖ-ਵੱਖ ਤੱਥ ਹਨ। ਧੰਮ ਦੇ ਪ੍ਰਚਾਰ ਲਈ ਮਹਿੰਦਰ ਅਤੇ ਸੰਘਮਿੱਤਰਾ ਸ੍ਰੀਲੰਕਾ ਗਏ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP005-001",
+  "cpId": "UPSC-HIS-CP-005",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to post-Mauryan rulers, consider the following statements:\n1. The Kushanas issued gold coins on a large scale.\n2. Several Satavahana kings used their mother's name with their own.\n3. The Junagadh inscription of Rudradaman is in Prakrit.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It is one of the earliest long inscriptions in chaste Sanskrit and speaks of the repair of Sudarshana lake. Gautamiputra Satakarni is an example of the mother's name."
+  },
+  "hi": {
+   "stem": "मौर्योत्तर शासकों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. कुषाणों ने बड़े पैमाने पर सोने के सिक्के चलाए।\n2. कई सातवाहन राजा अपने नाम के साथ माता का नाम जोड़ते थे।\n3. रुद्रदामन का जूनागढ़ अभिलेख प्राकृत में है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह शुद्ध संस्कृत के सबसे पुराने लंबे अभिलेखों में से है और इसमें सुदर्शन झील की मरम्मत का उल्लेख है। माता के नाम का उदाहरण गौतमीपुत्र सातकर्णि है।"
+  },
+  "pa": {
+   "stem": "ਮੌਰੀਆ ਕਾਲ ਤੋਂ ਬਾਅਦ ਦੇ ਸ਼ਾਸਕਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕੁਸ਼ਾਣਾਂ ਨੇ ਵੱਡੇ ਪੱਧਰ ਉੱਤੇ ਸੋਨੇ ਦੇ ਸਿੱਕੇ ਚਲਾਏ।\n2. ਕਈ ਸਾਤਵਾਹਨ ਰਾਜੇ ਆਪਣੇ ਨਾਂ ਨਾਲ ਮਾਂ ਦਾ ਨਾਂ ਜੋੜਦੇ ਸਨ।\n3. ਰੁਦਰਦਾਮਨ ਦਾ ਜੂਨਾਗੜ੍ਹ ਸ਼ਿਲਾਲੇਖ ਪ੍ਰਾਕ੍ਰਿਤ ਵਿੱਚ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਸ਼ੁੱਧ ਸੰਸਕ੍ਰਿਤ ਦੇ ਸਭ ਤੋਂ ਪੁਰਾਣੇ ਲੰਮੇ ਸ਼ਿਲਾਲੇਖਾਂ ਵਿੱਚੋਂ ਹੈ ਅਤੇ ਇਸ ਵਿੱਚ ਸੁਦਰਸ਼ਨ ਝੀਲ ਦੀ ਮੁਰੰਮਤ ਦਾ ਜ਼ਿਕਰ ਹੈ। ਮਾਂ ਦੇ ਨਾਂ ਦੀ ਉਦਾਹਰਨ ਗੌਤਮੀਪੁੱਤਰ ਸਾਤਕਰਣੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP005-002",
+  "cpId": "UPSC-HIS-CP-005",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Sangam age, consider the following statements:\n1. The Tolkappiyam tells the story of Kovalan and Kannagi.\n2. The three crowned kings were the Cheras, the Cholas and the Pandyas.\n3. Arikamedu gives evidence of trade with Rome.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Tolkappiyam is a work on Tamil grammar and poetics. The story of Kovalan and Kannagi is in the Silappadikaram."
+  },
+  "hi": {
+   "stem": "संगम काल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. तोल्काप्पियम में कोवलन और कन्नगी की कथा है।\n2. तीन मुकुटधारी राजवंश चेर, चोल और पांड्य थे।\n3. अरिकामेडु से रोम के साथ व्यापार के प्रमाण मिले हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "तोल्काप्पियम तमिल व्याकरण और काव्यशास्त्र का ग्रंथ है। कोवलन और कन्नगी की कथा शिलप्पदिकारम में है।"
+  },
+  "pa": {
+   "stem": "ਸੰਗਮ ਕਾਲ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਤੋਲਕਾੱਪਿਅਮ ਵਿੱਚ ਕੋਵਲਨ ਅਤੇ ਕੰਨਗੀ ਦੀ ਕਥਾ ਹੈ।\n2. ਤਿੰਨ ਮੁਕਟਧਾਰੀ ਰਾਜਵੰਸ਼ ਚੇਰ, ਚੋਲ ਅਤੇ ਪਾਂਡਿਆ ਸਨ।\n3. ਅਰਿਕਾਮੇਡੂ ਤੋਂ ਰੋਮ ਨਾਲ ਵਪਾਰ ਦੇ ਸਬੂਤ ਮਿਲੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਤੋਲਕਾੱਪਿਅਮ ਤਾਮਿਲ ਵਿਆਕਰਨ ਅਤੇ ਕਾਵਿ-ਸ਼ਾਸਤਰ ਦਾ ਗ੍ਰੰਥ ਹੈ। ਕੋਵਲਨ ਅਤੇ ਕੰਨਗੀ ਦੀ ਕਥਾ ਸ਼ਿਲੱਪਦਿਕਾਰਮ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP005-003",
+  "cpId": "UPSC-HIS-CP-005",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (School of sculpture and its feature):\n1. Gandhara – Greek and Roman influence\n2. Mathura – whitish limestone\n3. Amaravati – the Narmada valley\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Mathura used spotted red sandstone. Amaravati is in the lower Krishna valley, and its sculptors used the whitish limestone."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (मूर्तिकला शैली और उसकी विशेषता):\n1. गांधार – यूनानी और रोमन प्रभाव\n2. मथुरा – सफेद-सा चूना पत्थर\n3. अमरावती – नर्मदा घाटी\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "मथुरा में चित्तीदार लाल बलुआ पत्थर का प्रयोग हुआ। अमरावती निचली कृष्णा घाटी में है और सफेद-सा चूना पत्थर वहाँ प्रयोग हुआ।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਮੂਰਤੀਕਲਾ ਸ਼ੈਲੀ ਅਤੇ ਉਸ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ):\n1. ਗੰਧਾਰ – ਯੂਨਾਨੀ ਅਤੇ ਰੋਮਨ ਪ੍ਰਭਾਵ\n2. ਮਥੁਰਾ – ਚਿੱਟਾ ਜਿਹਾ ਚੂਨਾ ਪੱਥਰ\n3. ਅਮਰਾਵਤੀ – ਨਰਮਦਾ ਘਾਟੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਮਥੁਰਾ ਵਿੱਚ ਦਾਗ਼ਦਾਰ ਲਾਲ ਰੇਤਲਾ ਪੱਥਰ ਵਰਤਿਆ ਗਿਆ। ਅਮਰਾਵਤੀ ਹੇਠਲੀ ਕ੍ਰਿਸ਼ਨਾ ਘਾਟੀ ਵਿੱਚ ਹੈ ਅਤੇ ਚਿੱਟਾ ਜਿਹਾ ਚੂਨਾ ਪੱਥਰ ਉੱਥੇ ਵਰਤਿਆ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP006-001",
+  "cpId": "UPSC-HIS-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Gupta period, consider the following statements:\n1. Harishena composed the Allahabad pillar inscription in praise of Samudragupta.\n2. The Guptas issued no gold coins.\n3. Fa-Hien came to India in the reign of Chandragupta II.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Gupta gold coins were called dinaras. Some show Samudragupta playing the veena."
+  },
+  "hi": {
+   "stem": "गुप्त काल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. हरिषेण ने समुद्रगुप्त की प्रशंसा में इलाहाबाद स्तंभ लेख रचा।\n2. गुप्त शासकों ने सोने के सिक्के नहीं चलाए।\n3. फाह्यान चंद्रगुप्त द्वितीय के शासनकाल में भारत आए।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "गुप्तों के सोने के सिक्के दीनार कहलाते थे। कुछ पर समुद्रगुप्त वीणा बजाते दिखते हैं।"
+  },
+  "pa": {
+   "stem": "ਗੁਪਤ ਕਾਲ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਹਰੀਸ਼ੇਣ ਨੇ ਸਮੁਦਰਗੁਪਤ ਦੀ ਸਿਫ਼ਤ ਵਿੱਚ ਇਲਾਹਾਬਾਦ ਥੰਮ੍ਹ ਦਾ ਲੇਖ ਰਚਿਆ।\n2. ਗੁਪਤ ਸ਼ਾਸਕਾਂ ਨੇ ਸੋਨੇ ਦੇ ਸਿੱਕੇ ਨਹੀਂ ਚਲਾਏ।\n3. ਫਾਹਿਯਾਨ ਚੰਦਰਗੁਪਤ ਦੂਜੇ ਦੇ ਰਾਜ ਸਮੇਂ ਭਾਰਤ ਆਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਗੁਪਤਾਂ ਦੇ ਸੋਨੇ ਦੇ ਸਿੱਕੇ ਦੀਨਾਰ ਕਹਾਉਂਦੇ ਸਨ। ਕੁਝ ਉੱਤੇ ਸਮੁਦਰਗੁਪਤ ਵੀਣਾ ਵਜਾਉਂਦਾ ਦਿਸਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP006-002",
+  "cpId": "UPSC-HIS-CP-006",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to King Harsha, consider the following statements:\n1. Kalidasa wrote his life story, the 'Harshacharita'.\n2. Xuanzang visited India in his reign.\n3. He defeated Pulakeshin II on the Narmada.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Banabhatta wrote the 'Harshacharita'. The Aihole inscription records that the Chalukya king Pulakeshin II stopped Harsha."
+  },
+  "hi": {
+   "stem": "राजा हर्ष के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. कालिदास ने उनकी जीवनी 'हर्षचरित' लिखी।\n2. ह्वेनसांग उनके शासनकाल में भारत आए।\n3. उन्होंने नर्मदा पर पुलकेशिन द्वितीय को हराया।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "'हर्षचरित' बाणभट्ट ने लिखी। ऐहोल अभिलेख के अनुसार चालुक्य राजा पुलकेशिन द्वितीय ने हर्ष को रोका।"
+  },
+  "pa": {
+   "stem": "ਰਾਜਾ ਹਰਸ਼ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕਾਲੀਦਾਸ ਨੇ ਉਸ ਦੀ ਜੀਵਨੀ 'ਹਰਸ਼ਚਰਿਤ' ਲਿਖੀ।\n2. ਹਿਊਨਸਾਂਗ ਉਸ ਦੇ ਰਾਜ ਸਮੇਂ ਭਾਰਤ ਆਇਆ।\n3. ਉਸ ਨੇ ਨਰਮਦਾ ਉੱਤੇ ਪੁਲਕੇਸ਼ਿਨ ਦੂਜੇ ਨੂੰ ਹਰਾਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "'ਹਰਸ਼ਚਰਿਤ' ਬਾਣਭੱਟ ਨੇ ਲਿਖੀ। ਐਹੋਲ ਦੇ ਸ਼ਿਲਾਲੇਖ ਅਨੁਸਾਰ ਚਾਲੁਕਿਆ ਰਾਜੇ ਪੁਲਕੇਸ਼ਿਨ ਦੂਜੇ ਨੇ ਹਰਸ਼ ਨੂੰ ਰੋਕਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP006-003",
+  "cpId": "UPSC-HIS-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to scientists of ancient India, consider the following statements:\n1. Aryabhata said that the Earth turns on its own axis.\n2. Varahamihira wrote the 'Brihat Samhita'.\n3. Brahmagupta lived in the Mauryan period.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Brahmagupta belongs to the 7th century CE. His 'Brahmasphutasiddhanta' (628 CE) gives rules for using zero."
+  },
+  "hi": {
+   "stem": "प्राचीन भारत के वैज्ञानिकों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. आर्यभट ने कहा कि पृथ्वी अपने अक्ष पर घूमती है।\n2. वराहमिहिर ने 'बृहत् संहिता' लिखी।\n3. ब्रह्मगुप्त मौर्य काल में हुए।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "ब्रह्मगुप्त 7वीं शताब्दी ईस्वी के हैं। उनके 'ब्रह्मस्फुटसिद्धांत' (628 ई.) में शून्य के नियम हैं।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਾਚੀਨ ਭਾਰਤ ਦੇ ਵਿਗਿਆਨੀਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਆਰੀਆਭੱਟ ਨੇ ਕਿਹਾ ਕਿ ਧਰਤੀ ਆਪਣੇ ਧੁਰੇ ਉੱਤੇ ਘੁੰਮਦੀ ਹੈ।\n2. ਵਰਾਹਮਿਹਿਰ ਨੇ 'ਬ੍ਰਿਹਤ ਸੰਹਿਤਾ' ਲਿਖੀ।\n3. ਬ੍ਰਹਮਗੁਪਤ ਮੌਰੀਆ ਕਾਲ ਵਿੱਚ ਹੋਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਬ੍ਰਹਮਗੁਪਤ 7ਵੀਂ ਸਦੀ ਈਸਵੀ ਦਾ ਹੈ। ਉਸ ਦੇ 'ਬ੍ਰਹਮਸਫੁਟਸਿਧਾਂਤ' (628 ਈ.) ਵਿੱਚ ਸਿਫ਼ਰ ਦੇ ਨਿਯਮ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP007-001",
+  "cpId": "UPSC-HIS-CP-007",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Ruler and what he is known for):\n1. Mahendravarman I – 'Mattavilasa Prahasana'\n2. Rajendra Chola I – title 'Gangaikonda'\n3. Krishna I – Shore Temple, Mahabalipuram\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Krishna I, a Rashtrakuta, built the Kailasa temple at Ellora. The Pallavas built the Shore Temple."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (शासक और उसकी पहचान):\n1. महेंद्रवर्मन प्रथम – 'मत्तविलास प्रहसन'\n2. राजेंद्र चोल प्रथम – 'गंगैकोंड' उपाधि\n3. कृष्ण प्रथम – तट मंदिर, महाबलीपुरम\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "राष्ट्रकूट राजा कृष्ण प्रथम ने एलोरा का कैलास मंदिर बनवाया। तट मंदिर पल्लवों ने बनवाया।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸ਼ਾਸਕ ਅਤੇ ਉਸ ਦੀ ਪਛਾਣ):\n1. ਮਹਿੰਦਰਵਰਮਨ ਪਹਿਲਾ – 'ਮੱਤਵਿਲਾਸ ਪ੍ਰਹਸਨ'\n2. ਰਾਜੇਂਦਰ ਚੋਲ ਪਹਿਲਾ – 'ਗੰਗਈਕੋਂਡ' ਖ਼ਿਤਾਬ\n3. ਕ੍ਰਿਸ਼ਨ ਪਹਿਲਾ – ਤੱਟ ਮੰਦਰ, ਮਹਾਬਲੀਪੁਰਮ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਰਾਸ਼ਟਰਕੂਟ ਰਾਜੇ ਕ੍ਰਿਸ਼ਨ ਪਹਿਲੇ ਨੇ ਐਲੋਰਾ ਦਾ ਕੈਲਾਸ ਮੰਦਰ ਬਣਵਾਇਆ। ਤੱਟ ਮੰਦਰ ਪੱਲਵਾਂ ਨੇ ਬਣਵਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP007-002",
+  "cpId": "UPSC-HIS-CP-007",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Cholas, consider the following statements:\n1. The Uttaramerur inscriptions describe village self-government.\n2. Members of village committees were chosen by drawing lots from a pot.\n3. Rajaraja I led the naval campaign against Srivijaya.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "3 only",
+    "1 and 2 only"
+   ],
+   "explanation": "His son Rajendra I attacked Srivijaya in about 1025. The draw of lots was called kudavolai."
+  },
+  "hi": {
+   "stem": "चोल शासन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. उत्तरमेरूर अभिलेखों में ग्राम स्वशासन का वर्णन है।\n2. ग्राम समितियों के सदस्य घड़े से पर्ची निकालकर चुने जाते थे।\n3. श्रीविजय के विरुद्ध नौसैनिक अभियान राजराज प्रथम ने चलाया।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 2"
+   ],
+   "explanation": "उनके पुत्र राजेंद्र प्रथम ने लगभग 1025 में श्रीविजय पर हमला किया। पर्ची की इस विधि को कुडवोलै कहते थे।"
+  },
+  "pa": {
+   "stem": "ਚੋਲ ਰਾਜ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਉੱਤਰਮੇਰੂਰ ਦੇ ਸ਼ਿਲਾਲੇਖਾਂ ਵਿੱਚ ਪਿੰਡ ਦੇ ਸਵੈ-ਸ਼ਾਸਨ ਦਾ ਵਰਣਨ ਹੈ।\n2. ਪਿੰਡ ਦੀਆਂ ਕਮੇਟੀਆਂ ਦੇ ਮੈਂਬਰ ਘੜੇ ਵਿੱਚੋਂ ਪਰਚੀ ਕੱਢ ਕੇ ਚੁਣੇ ਜਾਂਦੇ ਸਨ।\n3. ਸ੍ਰੀਵਿਜਯ ਵਿਰੁੱਧ ਸਮੁੰਦਰੀ ਮੁਹਿੰਮ ਰਾਜਰਾਜ ਪਹਿਲੇ ਨੇ ਚਲਾਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2"
+   ],
+   "explanation": "ਉਸ ਦੇ ਪੁੱਤਰ ਰਾਜੇਂਦਰ ਪਹਿਲੇ ਨੇ ਲਗਭਗ 1025 ਵਿੱਚ ਸ੍ਰੀਵਿਜਯ ਉੱਤੇ ਹਮਲਾ ਕੀਤਾ। ਪਰਚੀ ਦੇ ਇਸ ਢੰਗ ਨੂੰ ਕੁਡਵੋਲਈ ਕਹਿੰਦੇ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP007-003",
+  "cpId": "UPSC-HIS-CP-007",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The Palas, the Pratiharas and the Rashtrakutas fought one another for a long time.\nStatement-II: Each wanted to control Kannauj and the rich lands of the Ganga valley.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "This is known as the tripartite struggle. It weakened all three powers."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: पाल, प्रतिहार और राष्ट्रकूट लंबे समय तक आपस में लड़ते रहे।\nकथन-II: हर एक कन्नौज और गंगा घाटी की उपजाऊ भूमि पर अधिकार चाहता था।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "इसे त्रिपक्षीय संघर्ष कहते हैं। इससे तीनों शक्तियाँ कमज़ोर हुईं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਪਾਲ, ਪ੍ਰਤੀਹਾਰ ਅਤੇ ਰਾਸ਼ਟਰਕੂਟ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਆਪਸ ਵਿੱਚ ਲੜਦੇ ਰਹੇ।\nਬਿਆਨ-II: ਹਰ ਇੱਕ ਕੰਨੌਜ ਅਤੇ ਗੰਗਾ ਘਾਟੀ ਦੀ ਉਪਜਾਊ ਜ਼ਮੀਨ ਉੱਤੇ ਕਬਜ਼ਾ ਚਾਹੁੰਦਾ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਤਿੰਨ-ਧਿਰੀ ਸੰਘਰਸ਼ ਕਹਿੰਦੇ ਹਨ। ਇਸ ਨਾਲ ਤਿੰਨੇ ਤਾਕਤਾਂ ਕਮਜ਼ੋਰ ਹੋਈਆਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP008-001",
+  "cpId": "UPSC-HIS-CP-008",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to Alauddin Khalji, consider the following statements:\n1. He fixed the prices of goods in the markets of Delhi.\n2. He had horses branded and soldiers' descriptions recorded.\n3. He built the Alai Darwaza near the Qutub Minar.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The price controls helped him keep a large army on low pay. The branding of horses was called dagh, and the soldiers' descriptions were called chehra."
+  },
+  "hi": {
+   "stem": "अलाउद्दीन खिलजी के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. उसने दिल्ली के बाज़ारों में वस्तुओं के दाम तय किए।\n2. उसने घोड़ों को दागने और सैनिकों का हुलिया दर्ज करने की व्यवस्था की।\n3. उसने कुतुब मीनार के पास अलाई दरवाज़ा बनवाया।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "दाम तय होने से वह कम वेतन पर बड़ी सेना रख सका। घोड़े दागने को दाग और सैनिकों के हुलिये को चेहरा कहते थे।"
+  },
+  "pa": {
+   "stem": "ਅਲਾਉੱਦੀਨ ਖਿਲਜੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਉਸ ਨੇ ਦਿੱਲੀ ਦੀਆਂ ਮੰਡੀਆਂ ਵਿੱਚ ਚੀਜ਼ਾਂ ਦੇ ਭਾਅ ਤੈਅ ਕੀਤੇ।\n2. ਉਸ ਨੇ ਘੋੜਿਆਂ ਨੂੰ ਦਾਗ਼ਣ ਅਤੇ ਫ਼ੌਜੀਆਂ ਦਾ ਹੁਲੀਆ ਦਰਜ ਕਰਨ ਦਾ ਪ੍ਰਬੰਧ ਕੀਤਾ।\n3. ਉਸ ਨੇ ਕੁਤਬ ਮੀਨਾਰ ਕੋਲ ਅਲਾਈ ਦਰਵਾਜ਼ਾ ਬਣਵਾਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਭਾਅ ਤੈਅ ਹੋਣ ਨਾਲ ਉਹ ਘੱਟ ਤਨਖ਼ਾਹ ਉੱਤੇ ਵੱਡੀ ਫ਼ੌਜ ਰੱਖ ਸਕਿਆ। ਘੋੜੇ ਦਾਗ਼ਣ ਨੂੰ ਦਾਗ਼ ਅਤੇ ਫ਼ੌਜੀਆਂ ਦੇ ਹੁਲੀਏ ਨੂੰ ਚਿਹਰਾ ਕਹਿੰਦੇ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP008-002",
+  "cpId": "UPSC-HIS-CP-008",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to Muhammad bin Tughlaq, consider the following statements:\n1. He issued a token currency of brass and copper.\n2. He set up the Diwan-i-Bandagan, a department for slaves.\n3. Ibn Battuta served him as the qazi of Delhi.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Firuz Shah Tughlaq set up the department for slaves. Muhammad's own farm department was the Diwan-i-Kohi."
+  },
+  "hi": {
+   "stem": "मुहम्मद बिन तुगलक के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. उसने पीतल और ताँबे की सांकेतिक मुद्रा चलाई।\n2. उसने गुलामों का विभाग दीवान-ए-बंदगान बनाया।\n3. इब्न बतूता ने उसके अधीन दिल्ली के काज़ी का पद संभाला।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "गुलामों का विभाग फिरोज़ शाह तुगलक ने बनाया। मुहम्मद का कृषि विभाग दीवान-ए-कोही था।"
+  },
+  "pa": {
+   "stem": "ਮੁਹੰਮਦ ਬਿਨ ਤੁਗ਼ਲਕ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਉਸ ਨੇ ਪਿੱਤਲ ਅਤੇ ਤਾਂਬੇ ਦੀ ਸੰਕੇਤਕ ਮੁਦਰਾ ਚਲਾਈ।\n2. ਉਸ ਨੇ ਗ਼ੁਲਾਮਾਂ ਦਾ ਵਿਭਾਗ ਦੀਵਾਨ-ਏ-ਬੰਦਗਾਨ ਬਣਾਇਆ।\n3. ਇਬਨ ਬਤੂਤਾ ਉਸ ਦੇ ਅਧੀਨ ਦਿੱਲੀ ਦਾ ਕਾਜ਼ੀ ਰਿਹਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਗ਼ੁਲਾਮਾਂ ਦਾ ਵਿਭਾਗ ਫ਼ਿਰੋਜ਼ ਸ਼ਾਹ ਤੁਗ਼ਲਕ ਨੇ ਬਣਾਇਆ। ਮੁਹੰਮਦ ਦਾ ਖੇਤੀ ਵਿਭਾਗ ਦੀਵਾਨ-ਏ-ਕੋਹੀ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP008-003",
+  "cpId": "UPSC-HIS-CP-008",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Arrange these monuments of Delhi from the oldest to the newest:\n1. Alai Darwaza\n2. Humayun's Tomb\n3. Quwwat-ul-Islam mosque\n4. Tughlaqabad Fort\nSelect the correct order.",
+   "options": [
+    "2 → 1 → 4 → 3",
+    "1 → 3 → 4 → 2",
+    "3 → 2 → 4 → 1",
+    "3 → 1 → 4 → 2"
+   ],
+   "explanation": "The mosque was begun in the 1190s, the Alai Darwaza was built in 1311, Tughlaqabad in the 1320s and Humayun's Tomb around 1570."
+  },
+  "hi": {
+   "stem": "दिल्ली के इन स्मारकों को सबसे पुराने से सबसे नए के क्रम में लगाइए:\n1. अलाई दरवाज़ा\n2. हुमायूँ का मकबरा\n3. कुव्वत-उल-इस्लाम मस्जिद\n4. तुगलकाबाद किला\nसही क्रम चुनिए।",
+   "options": [
+    "2 → 1 → 4 → 3",
+    "1 → 3 → 4 → 2",
+    "3 → 2 → 4 → 1",
+    "3 → 1 → 4 → 2"
+   ],
+   "explanation": "मस्जिद 1190 के दशक में शुरू हुई, अलाई दरवाज़ा 1311 में, तुगलकाबाद 1320 के दशक में और हुमायूँ का मकबरा लगभग 1570 में बना।"
+  },
+  "pa": {
+   "stem": "ਦਿੱਲੀ ਦੀਆਂ ਇਨ੍ਹਾਂ ਇਮਾਰਤਾਂ ਨੂੰ ਸਭ ਤੋਂ ਪੁਰਾਣੀ ਤੋਂ ਸਭ ਤੋਂ ਨਵੀਂ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਾਓ:\n1. ਅਲਾਈ ਦਰਵਾਜ਼ਾ\n2. ਹੁਮਾਯੂੰ ਦਾ ਮਕਬਰਾ\n3. ਕੁੱਵਤ-ਉਲ-ਇਸਲਾਮ ਮਸਜਿਦ\n4. ਤੁਗ਼ਲਕਾਬਾਦ ਕਿਲ੍ਹਾ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "2 → 1 → 4 → 3",
+    "1 → 3 → 4 → 2",
+    "3 → 2 → 4 → 1",
+    "3 → 1 → 4 → 2"
+   ],
+   "explanation": "ਮਸਜਿਦ 1190 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ, ਅਲਾਈ ਦਰਵਾਜ਼ਾ 1311 ਵਿੱਚ, ਤੁਗ਼ਲਕਾਬਾਦ 1320 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਅਤੇ ਹੁਮਾਯੂੰ ਦਾ ਮਕਬਰਾ ਲਗਭਗ 1570 ਵਿੱਚ ਬਣਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP009-001",
+  "cpId": "UPSC-HIS-CP-009",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Vijayanagara Empire, consider the following statements:\n1. Harihara and Bukka founded it in 1336.\n2. Krishnadevaraya wrote the 'Amuktamalyada' in Telugu.\n3. It won the Battle of Talikota in 1565.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only"
+   ],
+   "explanation": "A league of Deccan Sultanates defeated it at Talikota, and the city of Hampi was destroyed."
+  },
+  "hi": {
+   "stem": "विजयनगर साम्राज्य के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. हरिहर और बुक्का ने 1336 में इसकी स्थापना की।\n2. कृष्णदेवराय ने 'आमुक्तमाल्यद' तेलुगु में लिखी।\n3. इसने 1565 में तालीकोटा का युद्ध जीता।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3"
+   ],
+   "explanation": "तालीकोटा में दक्कन की सल्तनतों के संघ ने इसे हराया और हंपी नगर नष्ट हुआ।"
+  },
+  "pa": {
+   "stem": "ਵਿਜੈਨਗਰ ਸਾਮਰਾਜ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਹਰੀਹਰ ਅਤੇ ਬੁੱਕਾ ਨੇ 1336 ਵਿੱਚ ਇਸ ਦੀ ਨੀਂਹ ਰੱਖੀ।\n2. ਕ੍ਰਿਸ਼ਨਦੇਵਰਾਇ ਨੇ 'ਆਮੁਕਤਮਾਲਿਅਦ' ਤੇਲਗੂ ਵਿੱਚ ਲਿਖੀ।\n3. ਇਸ ਨੇ 1565 ਵਿੱਚ ਤਾਲੀਕੋਟਾ ਦੀ ਲੜਾਈ ਜਿੱਤੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਤਾਲੀਕੋਟਾ ਵਿੱਚ ਦੱਖਣ ਦੀਆਂ ਸਲਤਨਤਾਂ ਦੇ ਗੱਠਜੋੜ ਨੇ ਇਸ ਨੂੰ ਹਰਾਇਆ ਅਤੇ ਹੰਪੀ ਸ਼ਹਿਰ ਤਬਾਹ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP009-002",
+  "cpId": "UPSC-HIS-CP-009",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Traveller to Vijayanagara and where he came from):\n1. Nicolo Conti – Italy\n2. Abdur Razzaq – Persia\n3. Domingo Paes – Portugal\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Razzaq came in 1443 in the reign of Deva Raya II. Paes came around 1520 in the reign of Krishnadevaraya."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (विजयनगर आने वाला यात्री और उसका मूल स्थान):\n1. निकोलो कॉन्टी – इटली\n2. अब्दुर रज़्ज़ाक – फारस\n3. डोमिंगो पेस – पुर्तगाल\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "रज़्ज़ाक 1443 में देवराय द्वितीय के समय आए। पेस लगभग 1520 में कृष्णदेवराय के समय आए।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਵਿਜੈਨਗਰ ਆਉਣ ਵਾਲਾ ਯਾਤਰੀ ਅਤੇ ਉਸ ਦਾ ਮੂਲ ਦੇਸ਼):\n1. ਨਿਕੋਲੋ ਕੌਂਟੀ – ਇਟਲੀ\n2. ਅਬਦੁਰ ਰੱਜ਼ਾਕ – ਫ਼ਾਰਸ\n3. ਡੋਮਿੰਗੋ ਪੇਸ – ਪੁਰਤਗਾਲ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਰੱਜ਼ਾਕ 1443 ਵਿੱਚ ਦੇਵਰਾਇ ਦੂਜੇ ਦੇ ਸਮੇਂ ਆਇਆ। ਪੇਸ ਲਗਭਗ 1520 ਵਿੱਚ ਕ੍ਰਿਸ਼ਨਦੇਵਰਾਇ ਦੇ ਸਮੇਂ ਆਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP010-001",
+  "cpId": "UPSC-HIS-CP-010",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the reign of Akbar, consider the following statements:\n1. He ended the jizya in 1564.\n2. A mansab passed from father to son by right.\n3. All nobles had to join the Din-i-Ilahi.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The emperor granted each mansab, and it was not hereditary. Very few people joined the Din-i-Ilahi; Birbal was one."
+  },
+  "hi": {
+   "stem": "अकबर के शासनकाल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. उसने 1564 में जज़िया समाप्त किया।\n2. मनसब पिता से पुत्र को अधिकार के रूप में मिलता था।\n3. सभी अमीरों के लिए दीन-ए-इलाही अपनाना अनिवार्य था।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "मनसब बादशाह देता था और यह वंशानुगत नहीं था। दीन-ए-इलाही बहुत कम लोगों ने अपनाया; बीरबल उनमें से एक थे।"
+  },
+  "pa": {
+   "stem": "ਅਕਬਰ ਦੇ ਰਾਜ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਉਸ ਨੇ 1564 ਵਿੱਚ ਜਜ਼ੀਆ ਖ਼ਤਮ ਕੀਤਾ।\n2. ਮਨਸਬ ਪਿਤਾ ਤੋਂ ਪੁੱਤਰ ਨੂੰ ਹੱਕ ਵਜੋਂ ਮਿਲਦਾ ਸੀ।\n3. ਸਾਰੇ ਅਮੀਰਾਂ ਲਈ ਦੀਨ-ਏ-ਇਲਾਹੀ ਅਪਣਾਉਣਾ ਲਾਜ਼ਮੀ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਮਨਸਬ ਬਾਦਸ਼ਾਹ ਦਿੰਦਾ ਸੀ ਅਤੇ ਇਹ ਖ਼ਾਨਦਾਨੀ ਨਹੀਂ ਸੀ। ਦੀਨ-ਏ-ਇਲਾਹੀ ਬਹੁਤ ਥੋੜ੍ਹੇ ਲੋਕਾਂ ਨੇ ਅਪਣਾਇਆ; ਬੀਰਬਲ ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP010-002",
+  "cpId": "UPSC-HIS-CP-010",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to Mughal painting, consider the following statements:\n1. The Hamzanama was illustrated under Akbar.\n2. It reached its highest point under Aurangzeb.\n3. Ustad Mansur was famous for pictures of birds and animals.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "It reached its peak under Jahangir, whose court painter Mansur was. Many artists left when Aurangzeb withdrew support."
+  },
+  "hi": {
+   "stem": "मुगल चित्रकला के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. हम्ज़ानामा का चित्रण अकबर के समय हुआ।\n2. यह औरंगज़ेब के समय अपने शिखर पर पहुँची।\n3. उस्ताद मंसूर पशु-पक्षियों के चित्रों के लिए प्रसिद्ध थे।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "यह जहाँगीर के समय शिखर पर पहुँची, जिसके दरबारी चित्रकार मंसूर थे। औरंगज़ेब के समर्थन हटाने पर कई कलाकार चले गए।"
+  },
+  "pa": {
+   "stem": "ਮੁਗ਼ਲ ਚਿੱਤਰਕਲਾ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਹਮਜ਼ਾਨਾਮਾ ਦੇ ਚਿੱਤਰ ਅਕਬਰ ਦੇ ਸਮੇਂ ਬਣੇ।\n2. ਇਹ ਔਰੰਗਜ਼ੇਬ ਦੇ ਸਮੇਂ ਆਪਣੇ ਸਿਖਰ ਉੱਤੇ ਪਹੁੰਚੀ।\n3. ਉਸਤਾਦ ਮਨਸੂਰ ਪਸ਼ੂ-ਪੰਛੀਆਂ ਦੇ ਚਿੱਤਰਾਂ ਲਈ ਮਸ਼ਹੂਰ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਜਹਾਂਗੀਰ ਦੇ ਸਮੇਂ ਸਿਖਰ ਉੱਤੇ ਪਹੁੰਚੀ, ਜਿਸ ਦਾ ਦਰਬਾਰੀ ਚਿੱਤਰਕਾਰ ਮਨਸੂਰ ਸੀ। ਔਰੰਗਜ਼ੇਬ ਦੇ ਸਰਪ੍ਰਸਤੀ ਹਟਾਉਣ ਉੱਤੇ ਕਈ ਕਲਾਕਾਰ ਚਲੇ ਗਏ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP010-003",
+  "cpId": "UPSC-HIS-CP-010",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to Mughal land revenue, consider the following statements:\n1. The dahsala system used the average of the last ten years.\n2. Polaj land was cultivated every year.\n3. Banjar land was the most fertile land.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Banjar land had not been farmed for five years or more. Raja Todar Mal is linked with the dahsala system."
+  },
+  "hi": {
+   "stem": "मुगल भू-राजस्व के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. दहसाला प्रणाली में पिछले दस वर्षों का औसत लिया जाता था।\n2. पोलज भूमि पर हर वर्ष खेती होती थी।\n3. बंजर सबसे उपजाऊ भूमि थी।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "बंजर वह भूमि थी जिस पर पाँच वर्ष या अधिक समय से खेती नहीं हुई थी। दहसाला प्रणाली राजा टोडरमल से जुड़ी है।"
+  },
+  "pa": {
+   "stem": "ਮੁਗ਼ਲ ਜ਼ਮੀਨੀ ਲਗਾਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਦਹਿਸਾਲਾ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਪਿਛਲੇ ਦਸ ਸਾਲਾਂ ਦੀ ਔਸਤ ਲਈ ਜਾਂਦੀ ਸੀ।\n2. ਪੋਲਜ ਜ਼ਮੀਨ ਉੱਤੇ ਹਰ ਸਾਲ ਖੇਤੀ ਹੁੰਦੀ ਸੀ।\n3. ਬੰਜਰ ਸਭ ਤੋਂ ਉਪਜਾਊ ਜ਼ਮੀਨ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਬੰਜਰ ਉਹ ਜ਼ਮੀਨ ਸੀ ਜਿਸ ਉੱਤੇ ਪੰਜ ਸਾਲ ਜਾਂ ਵੱਧ ਸਮੇਂ ਤੋਂ ਖੇਤੀ ਨਹੀਂ ਹੋਈ ਸੀ। ਦਹਿਸਾਲਾ ਪ੍ਰਣਾਲੀ ਰਾਜਾ ਟੋਡਰ ਮੱਲ ਨਾਲ ਜੁੜੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP010-004",
+  "cpId": "UPSC-HIS-CP-010",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Aurangzeb brought back the jizya in 1679.\nStatement-II: Akbar was the first ruler to collect the jizya in India.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Akbar ended the tax. It had been collected in India long before him, for example under the Delhi Sultans."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: औरंगज़ेब ने 1679 में जज़िया फिर लगाया।\nकथन-II: भारत में जज़िया वसूलने वाला पहला शासक अकबर था।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "अकबर ने यह कर समाप्त किया था। भारत में यह उससे बहुत पहले से लिया जाता था, जैसे दिल्ली के सुल्तानों के समय।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਔਰੰਗਜ਼ੇਬ ਨੇ 1679 ਵਿੱਚ ਜਜ਼ੀਆ ਮੁੜ ਲਾਇਆ।\nਬਿਆਨ-II: ਭਾਰਤ ਵਿੱਚ ਜਜ਼ੀਆ ਵਸੂਲਣ ਵਾਲਾ ਪਹਿਲਾ ਸ਼ਾਸਕ ਅਕਬਰ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਅਕਬਰ ਨੇ ਇਹ ਟੈਕਸ ਖ਼ਤਮ ਕੀਤਾ ਸੀ। ਭਾਰਤ ਵਿੱਚ ਇਹ ਉਸ ਤੋਂ ਬਹੁਤ ਪਹਿਲਾਂ ਤੋਂ ਲਿਆ ਜਾਂਦਾ ਸੀ, ਜਿਵੇਂ ਦਿੱਲੀ ਦੇ ਸੁਲਤਾਨਾਂ ਦੇ ਸਮੇਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP011-001",
+  "cpId": "UPSC-HIS-CP-011",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Bhakti movement, consider the following statements:\n1. Kabir worshipped a formless God.\n2. Shankaradeva spread the movement in Assam.\n3. The Alvars were devotees of Shiva.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The Alvars were devoted to Vishnu and the Nayanars to Shiva. Both were poet-saints of the Tamil country."
+  },
+  "hi": {
+   "stem": "भक्ति आंदोलन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. कबीर निराकार ईश्वर के उपासक थे।\n2. शंकरदेव ने असम में आंदोलन फैलाया।\n3. आलवार शिव के भक्त थे।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "आलवार विष्णु के और नयनार शिव के भक्त थे। दोनों तमिल क्षेत्र के संत-कवि थे।"
+  },
+  "pa": {
+   "stem": "ਭਗਤੀ ਲਹਿਰ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕਬੀਰ ਜੀ ਨਿਰਾਕਾਰ ਰੱਬ ਦੇ ਉਪਾਸ਼ਕ ਸਨ।\n2. ਸ਼ੰਕਰਦੇਵ ਨੇ ਅਸਾਮ ਵਿੱਚ ਲਹਿਰ ਫੈਲਾਈ।\n3. ਆਲਵਾਰ ਸ਼ਿਵ ਦੇ ਭਗਤ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਆਲਵਾਰ ਵਿਸ਼ਨੂੰ ਦੇ ਅਤੇ ਨਯਨਾਰ ਸ਼ਿਵ ਦੇ ਭਗਤ ਸਨ। ਦੋਵੇਂ ਤਾਮਿਲ ਖੇਤਰ ਦੇ ਸੰਤ-ਕਵੀ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP011-002",
+  "cpId": "UPSC-HIS-CP-011",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Sufi order and saint):\n1. Chishti – Baba Farid\n2. Suhrawardi – Bahauddin Zakariya\n3. Naqshbandi – Shaikh Ahmad Sirhindi\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Nizamuddin Auliya, a disciple of Baba Farid, was also a Chishti saint. Bahauddin Zakariya was based at Multan."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (सूफी सिलसिला और संत):\n1. चिश्ती – बाबा फरीद\n2. सुहरावर्दी – बहाउद्दीन ज़करिया\n3. नक्शबंदी – शेख अहमद सरहिंदी\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "बाबा फरीद के शिष्य निज़ामुद्दीन औलिया भी चिश्ती संत थे। बहाउद्दीन ज़करिया का केंद्र मुल्तान था।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸੂਫ਼ੀ ਸਿਲਸਿਲਾ ਅਤੇ ਸੰਤ):\n1. ਚਿਸ਼ਤੀ – ਬਾਬਾ ਫ਼ਰੀਦ\n2. ਸੁਹਰਾਵਰਦੀ – ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ\n3. ਨਕਸ਼ਬੰਦੀ – ਸ਼ੇਖ਼ ਅਹਿਮਦ ਸਰਹਿੰਦੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਬਾਬਾ ਫ਼ਰੀਦ ਦੇ ਮੁਰੀਦ ਨਿਜ਼ਾਮੁੱਦੀਨ ਔਲੀਆ ਵੀ ਚਿਸ਼ਤੀ ਸੰਤ ਸਨ। ਬਹਾਉੱਦੀਨ ਜ਼ਕਰੀਆ ਦਾ ਕੇਂਦਰ ਮੁਲਤਾਨ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP011-003",
+  "cpId": "UPSC-HIS-CP-011",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to books written in medieval India, consider the following statements:\n1. Kalhana's 'Rajatarangini' is a history of Kashmir.\n2. Babur wrote his memoirs in Persian.\n3. Tulsidas wrote the 'Padmavat'.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Babur wrote in Chagatai Turkish; Abdur Rahim Khan-i-Khanan translated it into Persian. Malik Muhammad Jayasi wrote the 'Padmavat' in Awadhi."
+  },
+  "hi": {
+   "stem": "मध्यकालीन भारत में लिखी पुस्तकों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. कल्हण की 'राजतरंगिणी' कश्मीर का इतिहास है।\n2. बाबर ने अपनी आत्मकथा फारसी में लिखी।\n3. तुलसीदास ने 'पद्मावत' लिखी।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "बाबर ने चगताई तुर्की में लिखा; अब्दुर्रहीम खानखाना ने उसका फारसी अनुवाद किया। 'पद्मावत' मलिक मुहम्मद जायसी ने अवधी में लिखी।"
+  },
+  "pa": {
+   "stem": "ਮੱਧਕਾਲੀ ਭਾਰਤ ਵਿੱਚ ਲਿਖੀਆਂ ਕਿਤਾਬਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕਲਹਣ ਦੀ 'ਰਾਜਤਰੰਗਿਣੀ' ਕਸ਼ਮੀਰ ਦਾ ਇਤਿਹਾਸ ਹੈ।\n2. ਬਾਬਰ ਨੇ ਆਪਣੀ ਆਤਮਕਥਾ ਫ਼ਾਰਸੀ ਵਿੱਚ ਲਿਖੀ।\n3. ਤੁਲਸੀਦਾਸ ਨੇ 'ਪਦਮਾਵਤ' ਲਿਖੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਬਾਬਰ ਨੇ ਚਗਤਾਈ ਤੁਰਕੀ ਵਿੱਚ ਲਿਖਿਆ; ਅਬਦੁਰ ਰਹੀਮ ਖ਼ਾਨ-ਏ-ਖ਼ਾਨਾਂ ਨੇ ਉਸ ਦਾ ਫ਼ਾਰਸੀ ਅਨੁਵਾਦ ਕੀਤਾ। 'ਪਦਮਾਵਤ' ਮਲਿਕ ਮੁਹੰਮਦ ਜਾਇਸੀ ਨੇ ਅਵਧੀ ਵਿੱਚ ਲਿਖੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP012-001",
+  "cpId": "UPSC-HIS-CP-012",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Marathas, consider the following statements:\n1. Shivaji was helped by a council of eight ministers.\n2. The office of Peshwa was hereditary in Shivaji's time.\n3. Chauth was one-fourth of the land revenue of an area.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The office became hereditary from Balaji Vishwanath in the 18th century. Sardeshmukhi was a further one-tenth."
+  },
+  "hi": {
+   "stem": "मराठा शासन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. शिवाजी की सहायता आठ मंत्रियों की परिषद करती थी।\n2. शिवाजी के समय पेशवा का पद वंशानुगत था।\n3. चौथ किसी क्षेत्र के भू-राजस्व का एक-चौथाई भाग था।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह पद 18वीं शताब्दी में बालाजी विश्वनाथ से वंशानुगत हुआ। सरदेशमुखी अतिरिक्त दसवाँ भाग था।"
+  },
+  "pa": {
+   "stem": "ਮਰਾਠਾ ਰਾਜ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸ਼ਿਵਾਜੀ ਦੀ ਮਦਦ ਅੱਠ ਮੰਤਰੀਆਂ ਦੀ ਸਭਾ ਕਰਦੀ ਸੀ।\n2. ਸ਼ਿਵਾਜੀ ਦੇ ਸਮੇਂ ਪੇਸ਼ਵਾ ਦਾ ਅਹੁਦਾ ਖ਼ਾਨਦਾਨੀ ਸੀ।\n3. ਚੌਥ ਕਿਸੇ ਖੇਤਰ ਦੇ ਜ਼ਮੀਨੀ ਲਗਾਨ ਦਾ ਚੌਥਾ ਹਿੱਸਾ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਅਹੁਦਾ 18ਵੀਂ ਸਦੀ ਵਿੱਚ ਬਾਲਾਜੀ ਵਿਸ਼ਵਨਾਥ ਤੋਂ ਖ਼ਾਨਦਾਨੀ ਹੋਇਆ। ਸਰਦੇਸ਼ਮੁਖੀ ਵਾਧੂ ਦਸਵਾਂ ਹਿੱਸਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP012-002",
+  "cpId": "UPSC-HIS-CP-012",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to Sikh history, consider the following statements:\n1. Guru Gobind Singh founded the Khalsa in 1699.\n2. Banda Singh Bahadur issued coins in the name of the Gurus.\n3. Maharaja Ranjit Singh signed the Treaty of Amritsar (1809) with the Marathas.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The treaty was with the English East India Company. It made the Sutlej the limit of his expansion."
+  },
+  "hi": {
+   "stem": "सिख इतिहास के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. गुरु गोबिंद सिंह ने 1699 में खालसा की स्थापना की।\n2. बंदा सिंह बहादुर ने गुरुओं के नाम पर सिक्के चलाए।\n3. महाराजा रणजीत सिंह ने अमृतसर की संधि (1809) मराठों से की।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह संधि अंग्रेज़ी ईस्ट इंडिया कंपनी से हुई। इससे सतलुज उनके विस्तार की सीमा बनी।"
+  },
+  "pa": {
+   "stem": "ਸਿੱਖ ਇਤਿਹਾਸ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ 1699 ਵਿੱਚ ਖ਼ਾਲਸਾ ਪੰਥ ਦੀ ਸਾਜਨਾ ਕੀਤੀ।\n2. ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੇ ਨਾਂ ਉੱਤੇ ਸਿੱਕੇ ਚਲਾਏ।\n3. ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ (1809) ਮਰਾਠਿਆਂ ਨਾਲ ਕੀਤੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਸੰਧੀ ਅੰਗਰੇਜ਼ੀ ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਨਾਲ ਹੋਈ। ਇਸ ਨਾਲ ਸਤਲੁਜ ਉਨ੍ਹਾਂ ਦੇ ਵਿਸਤਾਰ ਦੀ ਹੱਦ ਬਣਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP012-003",
+  "cpId": "UPSC-HIS-CP-012",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (State of the 18th century and its founder):\n1. Hyderabad – Nizam-ul-Mulk Asaf Jah\n2. Awadh – Murshid Quli Khan\n3. Bengal – Haidar Ali\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Saadat Khan founded Awadh and Murshid Quli Khan founded Bengal. Haidar Ali ruled Mysore."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (18वीं शताब्दी का राज्य और संस्थापक):\n1. हैदराबाद – निज़ाम-उल-मुल्क आसफ जाह\n2. अवध – मुर्शिद कुली खान\n3. बंगाल – हैदर अली\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अवध के संस्थापक सआदत खान और बंगाल के मुर्शिद कुली खान थे। हैदर अली मैसूर के शासक थे।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (18ਵੀਂ ਸਦੀ ਦਾ ਰਾਜ ਅਤੇ ਉਸ ਦਾ ਬਾਨੀ):\n1. ਹੈਦਰਾਬਾਦ – ਨਿਜ਼ਾਮ-ਉਲ-ਮੁਲਕ ਆਸਫ਼ ਜਾਹ\n2. ਅਵਧ – ਮੁਰਸ਼ਿਦ ਕੁਲੀ ਖ਼ਾਨ\n3. ਬੰਗਾਲ – ਹੈਦਰ ਅਲੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਅਵਧ ਦਾ ਬਾਨੀ ਸਆਦਤ ਖ਼ਾਨ ਅਤੇ ਬੰਗਾਲ ਦਾ ਮੁਰਸ਼ਿਦ ਕੁਲੀ ਖ਼ਾਨ ਸੀ। ਹੈਦਰ ਅਲੀ ਮੈਸੂਰ ਦਾ ਸ਼ਾਸਕ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP013-001",
+  "cpId": "UPSC-HIS-CP-013",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Arrange these European trading posts in India in the order in which they were set up:\n1. Dutch at Masulipatnam\n2. French at Pondicherry\n3. Portuguese at Cochin\n4. English at Madras\nSelect the correct order.",
+   "options": [
+    "3 → 1 → 4 → 2",
+    "3 → 1 → 2 → 4",
+    "3 → 4 → 1 → 2",
+    "2 → 1 → 4 → 3"
+   ],
+   "explanation": "The years are 1503, 1605, 1639 and 1674."
+  },
+  "hi": {
+   "stem": "भारत में इन यूरोपीय व्यापारिक केंद्रों को उनकी स्थापना के क्रम में लगाइए:\n1. मसूलीपट्टनम में डच\n2. पांडिचेरी में फ्रांसीसी\n3. कोचीन में पुर्तगाली\n4. मद्रास में अंग्रेज़\nसही क्रम चुनिए।",
+   "options": [
+    "3 → 1 → 4 → 2",
+    "3 → 1 → 2 → 4",
+    "3 → 4 → 1 → 2",
+    "2 → 1 → 4 → 3"
+   ],
+   "explanation": "वर्ष हैं: 1503, 1605, 1639 और 1674।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਇਨ੍ਹਾਂ ਯੂਰਪੀ ਵਪਾਰਕ ਕੇਂਦਰਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੀ ਸਥਾਪਨਾ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਾਓ:\n1. ਮਸੂਲੀਪਟਨਮ ਵਿੱਚ ਡੱਚ\n2. ਪਾਂਡੀਚਰੀ ਵਿੱਚ ਫ਼ਰਾਂਸੀਸੀ\n3. ਕੋਚੀਨ ਵਿੱਚ ਪੁਰਤਗਾਲੀ\n4. ਮਦਰਾਸ ਵਿੱਚ ਅੰਗਰੇਜ਼\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "3 → 1 → 4 → 2",
+    "3 → 1 → 2 → 4",
+    "3 → 4 → 1 → 2",
+    "2 → 1 → 4 → 3"
+   ],
+   "explanation": "ਸਾਲ ਹਨ: 1503, 1605, 1639 ਅਤੇ 1674।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP013-002",
+  "cpId": "UPSC-HIS-CP-013",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Subsidiary Alliance, consider the following statements:\n1. Lord Dalhousie expanded it as his main policy.\n2. The Indian ruler paid for the British troops kept in his state.\n3. The ruler could not employ other Europeans without British approval.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Lord Wellesley is linked with it. The Nizam of Hyderabad was the first major ruler to accept it, in 1798."
+  },
+  "hi": {
+   "stem": "सहायक संधि के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. लॉर्ड डलहौज़ी ने इसे अपनी मुख्य नीति के रूप में फैलाया।\n2. अपने राज्य में रखी ब्रिटिश सेना का खर्च भारतीय शासक देता था।\n3. शासक ब्रिटिश अनुमति के बिना अन्य यूरोपीय लोगों को नहीं रख सकता था।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह लॉर्ड वेलेज़ली से जुड़ी है। 1798 में हैदराबाद के निज़ाम इसे स्वीकार करने वाले पहले बड़े शासक थे।"
+  },
+  "pa": {
+   "stem": "ਸਹਾਇਕ ਸੰਧੀ (ਸਬਸਿਡਰੀ ਅਲਾਇੰਸ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਲਾਰਡ ਡਲਹੌਜ਼ੀ ਨੇ ਇਸ ਨੂੰ ਆਪਣੀ ਮੁੱਖ ਨੀਤੀ ਵਜੋਂ ਫੈਲਾਇਆ।\n2. ਆਪਣੇ ਰਾਜ ਵਿੱਚ ਰੱਖੀ ਬਰਤਾਨਵੀ ਫ਼ੌਜ ਦਾ ਖ਼ਰਚ ਭਾਰਤੀ ਸ਼ਾਸਕ ਦਿੰਦਾ ਸੀ।\n3. ਸ਼ਾਸਕ ਬਰਤਾਨਵੀ ਮਨਜ਼ੂਰੀ ਤੋਂ ਬਿਨਾਂ ਹੋਰ ਯੂਰਪੀ ਲੋਕਾਂ ਨੂੰ ਨਹੀਂ ਰੱਖ ਸਕਦਾ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਲਾਰਡ ਵੈਲਜ਼ਲੀ ਨਾਲ ਜੁੜੀ ਹੈ। 1798 ਵਿੱਚ ਹੈਦਰਾਬਾਦ ਦਾ ਨਿਜ਼ਾਮ ਇਸ ਨੂੰ ਮੰਨਣ ਵਾਲਾ ਪਹਿਲਾ ਵੱਡਾ ਸ਼ਾਸਕ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP013-003",
+  "cpId": "UPSC-HIS-CP-013",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Doctrine of Lapse, consider the following statements:\n1. Satara was the first state annexed under it by Lord Dalhousie.\n2. Awadh was annexed under it.\n3. Punjab was annexed under it.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Awadh was taken in 1856 on the charge of misrule. Punjab was annexed in 1849 after the Second Anglo-Sikh War."
+  },
+  "hi": {
+   "stem": "हड़प नीति (व्यपगत सिद्धांत) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. लॉर्ड डलहौज़ी ने इसके अंतर्गत सबसे पहले सतारा को मिलाया।\n2. अवध को इसके अंतर्गत मिलाया गया।\n3. पंजाब को इसके अंतर्गत मिलाया गया।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अवध 1856 में कुशासन के आरोप पर लिया गया। पंजाब 1849 में दूसरे आंग्ल-सिख युद्ध के बाद मिलाया गया।"
+  },
+  "pa": {
+   "stem": "ਲੈਪਸ ਦੀ ਨੀਤੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਲਾਰਡ ਡਲਹੌਜ਼ੀ ਨੇ ਇਸ ਅਧੀਨ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਸਤਾਰਾ ਨੂੰ ਮਿਲਾਇਆ।\n2. ਅਵਧ ਨੂੰ ਇਸ ਅਧੀਨ ਮਿਲਾਇਆ ਗਿਆ।\n3. ਪੰਜਾਬ ਨੂੰ ਇਸ ਅਧੀਨ ਮਿਲਾਇਆ ਗਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਅਵਧ 1856 ਵਿੱਚ ਮਾੜੇ ਰਾਜ ਦੇ ਦੋਸ਼ ਉੱਤੇ ਲਿਆ ਗਿਆ। ਪੰਜਾਬ 1849 ਵਿੱਚ ਦੂਜੀ ਐਂਗਲੋ-ਸਿੱਖ ਜੰਗ ਤੋਂ ਬਾਅਦ ਮਿਲਾਇਆ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP013-004",
+  "cpId": "UPSC-HIS-CP-013",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The Battle of Buxar gave the East India Company the Diwani of Bengal, Bihar and Orissa.\nStatement-II: Siraj-ud-Daulah led the Indian side at Buxar.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Mir Qasim, Shuja-ud-Daulah and Shah Alam II fought at Buxar in 1764. Siraj-ud-Daulah had lost at Plassey in 1757. The Diwani came by the Treaty of Allahabad (1765)."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: बक्सर के युद्ध से ईस्ट इंडिया कंपनी को बंगाल, बिहार और उड़ीसा की दीवानी मिली।\nकथन-II: बक्सर में भारतीय पक्ष का नेतृत्व सिराजुद्दौला ने किया।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "1764 में बक्सर में मीर कासिम, शुजाउद्दौला और शाह आलम द्वितीय लड़े। सिराजुद्दौला 1757 में प्लासी में हार चुके थे। दीवानी इलाहाबाद की संधि (1765) से मिली।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਬਕਸਰ ਦੀ ਲੜਾਈ ਨਾਲ ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਨੂੰ ਬੰਗਾਲ, ਬਿਹਾਰ ਅਤੇ ਉੜੀਸਾ ਦੀ ਦੀਵਾਨੀ ਮਿਲੀ।\nਬਿਆਨ-II: ਬਕਸਰ ਵਿੱਚ ਭਾਰਤੀ ਧਿਰ ਦੀ ਅਗਵਾਈ ਸਿਰਾਜੁੱਦੌਲਾ ਨੇ ਕੀਤੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "1764 ਵਿੱਚ ਬਕਸਰ ਵਿੱਚ ਮੀਰ ਕਾਸਿਮ, ਸ਼ੁਜਾਉੱਦੌਲਾ ਅਤੇ ਸ਼ਾਹ ਆਲਮ ਦੂਜਾ ਲੜੇ। ਸਿਰਾਜੁੱਦੌਲਾ 1757 ਵਿੱਚ ਪਲਾਸੀ ਵਿੱਚ ਹਾਰ ਚੁੱਕਾ ਸੀ। ਦੀਵਾਨੀ ਇਲਾਹਾਬਾਦ ਦੀ ਸੰਧੀ (1765) ਨਾਲ ਮਿਲੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP013-005",
+  "cpId": "UPSC-HIS-CP-013",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Battle of Plassey, consider the following statements:\n1. It was fought in 1764.\n2. Lord Wellesley led the Company's army.\n3. Mir Qasim became Nawab immediately after it.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Robert Clive won it in 1757 against Siraj-ud-Daulah. Mir Jafar became Nawab, and Mir Qasim came after him in 1760."
+  },
+  "hi": {
+   "stem": "प्लासी के युद्ध के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह 1764 में लड़ा गया।\n2. कंपनी की सेना का नेतृत्व लॉर्ड वेलेज़ली ने किया।\n3. इसके तुरंत बाद मीर कासिम नवाब बना।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "रॉबर्ट क्लाइव ने इसे 1757 में सिराजुद्दौला के विरुद्ध जीता। मीर जाफर नवाब बना और मीर कासिम उसके बाद 1760 में।"
+  },
+  "pa": {
+   "stem": "ਪਲਾਸੀ ਦੀ ਲੜਾਈ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ 1764 ਵਿੱਚ ਲੜੀ ਗਈ।\n2. ਕੰਪਨੀ ਦੀ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਲਾਰਡ ਵੈਲਜ਼ਲੀ ਨੇ ਕੀਤੀ।\n3. ਇਸ ਤੋਂ ਤੁਰੰਤ ਬਾਅਦ ਮੀਰ ਕਾਸਿਮ ਨਵਾਬ ਬਣਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਰਾਬਰਟ ਕਲਾਈਵ ਨੇ ਇਹ 1757 ਵਿੱਚ ਸਿਰਾਜੁੱਦੌਲਾ ਵਿਰੁੱਧ ਜਿੱਤੀ। ਮੀਰ ਜਾਫ਼ਰ ਨਵਾਬ ਬਣਿਆ ਅਤੇ ਮੀਰ ਕਾਸਿਮ ਉਸ ਤੋਂ ਬਾਅਦ 1760 ਵਿੱਚ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP014-001",
+  "cpId": "UPSC-HIS-CP-014",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Ryotwari settlement, consider the following statements:\n1. The government dealt directly with the cultivator.\n2. The revenue was fixed for ever.\n3. It is linked with Thomas Munro.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "The revenue was revised after a period, usually 20 to 30 years. The Permanent Settlement of 1793 fixed it for ever."
+  },
+  "hi": {
+   "stem": "रैयतवाड़ी बंदोबस्त के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. सरकार सीधे किसान से बंदोबस्त करती थी।\n2. राजस्व सदा के लिए तय कर दिया गया था।\n3. यह थॉमस मुनरो से जुड़ा है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "राजस्व की कुछ समय बाद, प्रायः 20 से 30 वर्ष में, समीक्षा होती थी। सदा के लिए राजस्व 1793 के स्थायी बंदोबस्त में तय हुआ था।"
+  },
+  "pa": {
+   "stem": "ਰਈਅਤਵਾੜੀ ਬੰਦੋਬਸਤ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਰਕਾਰ ਸਿੱਧਾ ਕਿਸਾਨ ਨਾਲ ਬੰਦੋਬਸਤ ਕਰਦੀ ਸੀ।\n2. ਲਗਾਨ ਹਮੇਸ਼ਾ ਲਈ ਤੈਅ ਕਰ ਦਿੱਤਾ ਗਿਆ ਸੀ।\n3. ਇਹ ਥਾਮਸ ਮੁਨਰੋ ਨਾਲ ਜੁੜਿਆ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਲਗਾਨ ਦੀ ਕੁਝ ਸਮੇਂ ਬਾਅਦ, ਆਮ ਤੌਰ ਉੱਤੇ 20 ਤੋਂ 30 ਸਾਲਾਂ ਵਿੱਚ, ਮੁੜ ਜਾਂਚ ਹੁੰਦੀ ਸੀ। ਹਮੇਸ਼ਾ ਲਈ ਲਗਾਨ 1793 ਦੇ ਸਥਾਈ ਬੰਦੋਬਸਤ ਵਿੱਚ ਤੈਅ ਹੋਇਆ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP014-002",
+  "cpId": "UPSC-HIS-CP-014",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Land settlement and main area):\n1. Permanent Settlement – Bengal and Bihar\n2. Ryotwari – Madras and Bombay Presidencies\n3. Mahalwari – Malabar coast\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Mahalwari was used in the North-Western Provinces, Punjab and parts of Central India. The village (mahal) was the unit."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (भूमि बंदोबस्त और मुख्य क्षेत्र):\n1. स्थायी बंदोबस्त – बंगाल और बिहार\n2. रैयतवाड़ी – मद्रास और बंबई प्रेसीडेंसी\n3. महालवाड़ी – मालाबार तट\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "महालवाड़ी उत्तर-पश्चिमी प्रांत, पंजाब और मध्य भारत के कुछ भागों में थी। इसकी इकाई गाँव (महाल) थी।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਜ਼ਮੀਨੀ ਬੰਦੋਬਸਤ ਅਤੇ ਮੁੱਖ ਖੇਤਰ):\n1. ਸਥਾਈ ਬੰਦੋਬਸਤ – ਬੰਗਾਲ ਅਤੇ ਬਿਹਾਰ\n2. ਰਈਅਤਵਾੜੀ – ਮਦਰਾਸ ਅਤੇ ਬੰਬਈ ਪ੍ਰੈਜ਼ੀਡੈਂਸੀ\n3. ਮਹਿਲਵਾੜੀ – ਮਾਲਾਬਾਰ ਤੱਟ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਮਹਿਲਵਾੜੀ ਉੱਤਰ-ਪੱਛਮੀ ਸੂਬਿਆਂ, ਪੰਜਾਬ ਅਤੇ ਮੱਧ ਭਾਰਤ ਦੇ ਕੁਝ ਹਿੱਸਿਆਂ ਵਿੱਚ ਸੀ। ਇਸ ਦੀ ਇਕਾਈ ਪਿੰਡ (ਮਹਿਲ) ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP014-003",
+  "cpId": "UPSC-HIS-CP-014",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to writers on the Indian economy under British rule, consider the following statements:\n1. Dadabhai Naoroji put forward the 'drain of wealth' theory.\n2. R. C. Dutt wrote 'Poverty and Un-British Rule in India'.\n3. M. G. Ranade said that India needed no industries of its own.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Naoroji wrote that book; Dutt wrote 'The Economic History of India'. Ranade strongly argued for industrial growth."
+  },
+  "hi": {
+   "stem": "ब्रिटिश शासन में भारतीय अर्थव्यवस्था पर लिखने वालों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. दादाभाई नौरोजी ने 'धन के निष्कासन' का सिद्धांत दिया।\n2. आर. सी. दत्त ने 'पॉवर्टी एंड अन-ब्रिटिश रूल इन इंडिया' लिखी।\n3. एम. जी. रानाडे का मत था कि भारत को अपने उद्योगों की ज़रूरत नहीं है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह पुस्तक नौरोजी ने लिखी; दत्त ने 'द इकोनॉमिक हिस्ट्री ऑफ इंडिया' लिखी। रानाडे औद्योगिक विकास के प्रबल समर्थक थे।"
+  },
+  "pa": {
+   "stem": "ਬਰਤਾਨਵੀ ਰਾਜ ਵਿੱਚ ਭਾਰਤੀ ਆਰਥਿਕਤਾ ਬਾਰੇ ਲਿਖਣ ਵਾਲਿਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਦਾਦਾਭਾਈ ਨੌਰੋਜੀ ਨੇ 'ਧਨ ਦੇ ਨਿਕਾਸ' ਦਾ ਸਿਧਾਂਤ ਦਿੱਤਾ।\n2. ਆਰ. ਸੀ. ਦੱਤ ਨੇ 'ਪਾਵਰਟੀ ਐਂਡ ਅਨ-ਬ੍ਰਿਟਿਸ਼ ਰੂਲ ਇਨ ਇੰਡੀਆ' ਲਿਖੀ।\n3. ਐੱਮ. ਜੀ. ਰਾਨਾਡੇ ਦਾ ਵਿਚਾਰ ਸੀ ਕਿ ਭਾਰਤ ਨੂੰ ਆਪਣੇ ਉਦਯੋਗਾਂ ਦੀ ਲੋੜ ਨਹੀਂ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਕਿਤਾਬ ਨੌਰੋਜੀ ਨੇ ਲਿਖੀ; ਦੱਤ ਨੇ 'ਦਿ ਇਕਨਾਮਿਕ ਹਿਸਟਰੀ ਆਫ਼ ਇੰਡੀਆ' ਲਿਖੀ। ਰਾਨਾਡੇ ਉਦਯੋਗਿਕ ਵਿਕਾਸ ਦਾ ਪੱਕਾ ਸਮਰਥਕ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP014-004",
+  "cpId": "UPSC-HIS-CP-014",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Indian handicrafts declined in the 19th century.\nStatement-II: Cheap machine-made goods from Britain entered India almost free of duty.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Indian cloth faced high duties in Britain at the same time. The loss of royal patrons also hurt the artisans."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: 19वीं शताब्दी में भारतीय हस्तशिल्प का पतन हुआ।\nकथन-II: ब्रिटेन का मशीन से बना सस्ता माल लगभग बिना शुल्क के भारत आता था।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "उसी समय भारतीय कपड़े पर ब्रिटेन में भारी शुल्क लगता था। राजाओं का संरक्षण घटने से भी कारीगरों को हानि हुई।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: 19ਵੀਂ ਸਦੀ ਵਿੱਚ ਭਾਰਤੀ ਦਸਤਕਾਰੀ ਦਾ ਪਤਨ ਹੋਇਆ।\nਬਿਆਨ-II: ਬ੍ਰਿਟੇਨ ਦਾ ਮਸ਼ੀਨਾਂ ਨਾਲ ਬਣਿਆ ਸਸਤਾ ਮਾਲ ਲਗਭਗ ਬਿਨਾਂ ਮਹਿਸੂਲ ਭਾਰਤ ਆਉਂਦਾ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਉਸੇ ਸਮੇਂ ਭਾਰਤੀ ਕੱਪੜੇ ਉੱਤੇ ਬ੍ਰਿਟੇਨ ਵਿੱਚ ਭਾਰੀ ਮਹਿਸੂਲ ਲੱਗਦਾ ਸੀ। ਰਾਜਿਆਂ ਦੀ ਸਰਪ੍ਰਸਤੀ ਘਟਣ ਨਾਲ ਵੀ ਕਾਰੀਗਰਾਂ ਨੂੰ ਨੁਕਸਾਨ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP015-001",
+  "cpId": "UPSC-HIS-CP-015",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Uprising and its leader):\n1. Santhal – Sidhu and Kanhu\n2. Munda – Birsa Munda\n3. Rampa (1922–24) – Titu Mir\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Alluri Sitarama Raju led the Rampa revolt in Andhra. Titu Mir led peasants in Bengal and died in 1831."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (विद्रोह और उसका नेता):\n1. संथाल – सिद्धू और कान्हू\n2. मुंडा – बिरसा मुंडा\n3. रंपा (1922–24) – तीतू मीर\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "आंध्र में रंपा विद्रोह के नेता अल्लूरी सीताराम राजू थे। तीतू मीर बंगाल के किसानों के नेता थे और 1831 में मारे गए।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਵਿਦਰੋਹ ਅਤੇ ਉਸ ਦਾ ਆਗੂ):\n1. ਸੰਥਾਲ – ਸਿੱਧੂ ਅਤੇ ਕਾਨ੍ਹੂ\n2. ਮੁੰਡਾ – ਬਿਰਸਾ ਮੁੰਡਾ\n3. ਰੰਪਾ (1922–24) – ਤੀਤੂ ਮੀਰ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਆਂਧਰਾ ਵਿੱਚ ਰੰਪਾ ਵਿਦਰੋਹ ਦਾ ਆਗੂ ਅੱਲੂਰੀ ਸੀਤਾਰਾਮ ਰਾਜੂ ਸੀ। ਤੀਤੂ ਮੀਰ ਬੰਗਾਲ ਦੇ ਕਿਸਾਨਾਂ ਦਾ ਆਗੂ ਸੀ ਅਤੇ 1831 ਵਿੱਚ ਮਾਰਿਆ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP015-002",
+  "cpId": "UPSC-HIS-CP-015",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Revolt of 1857, consider the following statements:\n1. The rebels declared Bahadur Shah II the emperor of India.\n2. Lord Canning was the Governor-General at the time.\n3. Begum Hazrat Mahal led the revolt at Lucknow.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The revolt began at Meerut on 10 May 1857. Canning became the first Viceroy in 1858."
+  },
+  "hi": {
+   "stem": "1857 के विद्रोह के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. विद्रोहियों ने बहादुर शाह द्वितीय को भारत का सम्राट घोषित किया।\n2. उस समय लॉर्ड कैनिंग गवर्नर-जनरल थे।\n3. लखनऊ में विद्रोह का नेतृत्व बेगम हज़रत महल ने किया।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "विद्रोह 10 मई 1857 को मेरठ से शुरू हुआ। कैनिंग 1858 में पहले वायसराय बने।"
+  },
+  "pa": {
+   "stem": "1857 ਦੇ ਵਿਦਰੋਹ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਵਿਦਰੋਹੀਆਂ ਨੇ ਬਹਾਦਰ ਸ਼ਾਹ ਦੂਜੇ ਨੂੰ ਭਾਰਤ ਦਾ ਬਾਦਸ਼ਾਹ ਐਲਾਨਿਆ।\n2. ਉਸ ਸਮੇਂ ਲਾਰਡ ਕੈਨਿੰਗ ਗਵਰਨਰ-ਜਨਰਲ ਸੀ।\n3. ਲਖਨਊ ਵਿੱਚ ਵਿਦਰੋਹ ਦੀ ਅਗਵਾਈ ਬੇਗਮ ਹਜ਼ਰਤ ਮਹਿਲ ਨੇ ਕੀਤੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਵਿਦਰੋਹ 10 ਮਈ 1857 ਨੂੰ ਮੇਰਠ ਤੋਂ ਸ਼ੁਰੂ ਹੋਇਆ। ਕੈਨਿੰਗ 1858 ਵਿੱਚ ਪਹਿਲਾ ਵਾਇਸਰਾਏ ਬਣਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP015-003",
+  "cpId": "UPSC-HIS-CP-015",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to changes made after the Revolt of 1857, consider the following statements:\n1. Power passed from the Company to the British Crown.\n2. The share of European soldiers in the army was reduced.\n3. The Queen's Proclamation promised no further annexation of princely states.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The share of European soldiers was increased, and the artillery was kept mostly in European hands."
+  },
+  "hi": {
+   "stem": "1857 के विद्रोह के बाद हुए बदलावों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. सत्ता कंपनी से ब्रिटिश ताज के पास चली गई।\n2. सेना में यूरोपीय सैनिकों का अनुपात घटाया गया।\n3. महारानी की घोषणा में देशी रियासतों को और न मिलाने का वादा किया गया।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यूरोपीय सैनिकों का अनुपात बढ़ाया गया और तोपखाना मुख्यतः यूरोपीय हाथों में रखा गया।"
+  },
+  "pa": {
+   "stem": "1857 ਦੇ ਵਿਦਰੋਹ ਤੋਂ ਬਾਅਦ ਹੋਈਆਂ ਤਬਦੀਲੀਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸੱਤਾ ਕੰਪਨੀ ਤੋਂ ਬਰਤਾਨਵੀ ਤਾਜ ਕੋਲ ਚਲੀ ਗਈ।\n2. ਫ਼ੌਜ ਵਿੱਚ ਯੂਰਪੀ ਸਿਪਾਹੀਆਂ ਦਾ ਅਨੁਪਾਤ ਘਟਾਇਆ ਗਿਆ।\n3. ਮਹਾਰਾਣੀ ਦੇ ਐਲਾਨਨਾਮੇ ਵਿੱਚ ਰਿਆਸਤਾਂ ਨੂੰ ਹੋਰ ਨਾ ਮਿਲਾਉਣ ਦਾ ਵਾਅਦਾ ਕੀਤਾ ਗਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਯੂਰਪੀ ਸਿਪਾਹੀਆਂ ਦਾ ਅਨੁਪਾਤ ਵਧਾਇਆ ਗਿਆ ਅਤੇ ਤੋਪਖ਼ਾਨਾ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਯੂਰਪੀ ਹੱਥਾਂ ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP016-001",
+  "cpId": "UPSC-HIS-CP-016",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to social reformers of the 19th century, consider the following statements:\n1. Swami Dayanand Saraswati supported idol worship.\n2. Jyotirao Phule founded the Satyashodhak Samaj.\n3. Raja Ram Mohan Roy respected Eastern philosophy and also wanted modern science to be taught.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Dayanand opposed idol worship and gave the call 'Go back to the Vedas'. He founded the Arya Samaj in 1875."
+  },
+  "hi": {
+   "stem": "19वीं शताब्दी के समाज सुधारकों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. स्वामी दयानंद सरस्वती मूर्ति पूजा के समर्थक थे।\n2. ज्योतिराव फुले ने सत्यशोधक समाज की स्थापना की।\n3. राजा राममोहन राय पूर्वी दर्शन का सम्मान करते थे और आधुनिक विज्ञान की शिक्षा भी चाहते थे।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "दयानंद मूर्ति पूजा के विरोधी थे और उन्होंने 'वेदों की ओर लौटो' का नारा दिया। उन्होंने 1875 में आर्य समाज बनाया।"
+  },
+  "pa": {
+   "stem": "19ਵੀਂ ਸਦੀ ਦੇ ਸਮਾਜ ਸੁਧਾਰਕਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਵਾਮੀ ਦਯਾਨੰਦ ਸਰਸਵਤੀ ਮੂਰਤੀ ਪੂਜਾ ਦੇ ਸਮਰਥਕ ਸਨ।\n2. ਜੋਤੀਰਾਓ ਫੂਲੇ ਨੇ ਸੱਤਿਆਸ਼ੋਧਕ ਸਮਾਜ ਦੀ ਸਥਾਪਨਾ ਕੀਤੀ।\n3. ਰਾਜਾ ਰਾਮ ਮੋਹਨ ਰਾਏ ਪੂਰਬੀ ਦਰਸ਼ਨ ਦਾ ਸਤਿਕਾਰ ਕਰਦੇ ਸਨ ਅਤੇ ਆਧੁਨਿਕ ਵਿਗਿਆਨ ਦੀ ਪੜ੍ਹਾਈ ਵੀ ਚਾਹੁੰਦੇ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਦਯਾਨੰਦ ਮੂਰਤੀ ਪੂਜਾ ਦੇ ਵਿਰੋਧੀ ਸਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੇ 'ਵੇਦਾਂ ਵੱਲ ਮੁੜੋ' ਦਾ ਨਾਅਰਾ ਦਿੱਤਾ। ਉਨ੍ਹਾਂ ਨੇ 1875 ਵਿੱਚ ਆਰੀਆ ਸਮਾਜ ਬਣਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP016-002",
+  "cpId": "UPSC-HIS-CP-016",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Newspaper and person linked with it):\n1. Sambad Kaumudi – Raja Ram Mohan Roy\n2. Kesari – Bal Gangadhar Tilak\n3. Bengal Gazette (1780) – Dadabhai Naoroji\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "James Augustus Hicky started the Bengal Gazette, the first newspaper printed in India. Naoroji started Rast Goftar."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (समाचार-पत्र और उससे जुड़ा व्यक्ति):\n1. संवाद कौमुदी – राजा राममोहन राय\n2. केसरी – बाल गंगाधर तिलक\n3. बंगाल गज़ट (1780) – दादाभाई नौरोजी\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "भारत का पहला मुद्रित समाचार-पत्र बंगाल गज़ट जेम्स ऑगस्टस हिकी ने शुरू किया। नौरोजी ने रास्त गोफ्तार शुरू किया।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਅਖ਼ਬਾਰ ਅਤੇ ਉਸ ਨਾਲ ਜੁੜਿਆ ਵਿਅਕਤੀ):\n1. ਸੰਬਾਦ ਕੌਮੁਦੀ – ਰਾਜਾ ਰਾਮ ਮੋਹਨ ਰਾਏ\n2. ਕੇਸਰੀ – ਬਾਲ ਗੰਗਾਧਰ ਤਿਲਕ\n3. ਬੰਗਾਲ ਗਜ਼ਟ (1780) – ਦਾਦਾਭਾਈ ਨੌਰੋਜੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਛਪਿਆ ਅਖ਼ਬਾਰ ਬੰਗਾਲ ਗਜ਼ਟ ਜੇਮਜ਼ ਔਗਸਟਸ ਹਿੱਕੀ ਨੇ ਸ਼ੁਰੂ ਕੀਤਾ। ਨੌਰੋਜੀ ਨੇ ਰਾਸਤ ਗੁਫ਼ਤਾਰ ਸ਼ੁਰੂ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP016-003",
+  "cpId": "UPSC-HIS-CP-016",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to laws and policies of British India, consider the following statements:\n1. Lord William Bentinck banned sati in Bengal in 1829.\n2. Lord Ripon passed the Vernacular Press Act of 1878.\n3. Wood's Despatch of 1854 led to universities at Calcutta, Bombay and Madras.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Lord Lytton passed the Press Act and Lord Ripon repealed it in 1882. The three universities opened in 1857."
+  },
+  "hi": {
+   "stem": "ब्रिटिश भारत के कानूनों और नीतियों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. लॉर्ड विलियम बेंटिंक ने 1829 में बंगाल में सती प्रथा पर रोक लगाई।\n2. 1878 का वर्नाक्युलर प्रेस एक्ट लॉर्ड रिपन ने पारित किया।\n3. 1854 के वुड्स डिस्पैच से कलकत्ता, बंबई और मद्रास में विश्वविद्यालय बने।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "प्रेस एक्ट लॉर्ड लिटन ने पारित किया और लॉर्ड रिपन ने 1882 में इसे रद्द किया। तीनों विश्वविद्यालय 1857 में खुले।"
+  },
+  "pa": {
+   "stem": "ਬਰਤਾਨਵੀ ਭਾਰਤ ਦੇ ਕਾਨੂੰਨਾਂ ਅਤੇ ਨੀਤੀਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਲਾਰਡ ਵਿਲੀਅਮ ਬੈਂਟਿੰਕ ਨੇ 1829 ਵਿੱਚ ਬੰਗਾਲ ਵਿੱਚ ਸਤੀ ਪ੍ਰਥਾ ਉੱਤੇ ਰੋਕ ਲਾਈ।\n2. 1878 ਦਾ ਵਰਨੈਕੂਲਰ ਪ੍ਰੈੱਸ ਐਕਟ ਲਾਰਡ ਰਿਪਨ ਨੇ ਪਾਸ ਕੀਤਾ।\n3. 1854 ਦੇ ਵੁੱਡਜ਼ ਡਿਸਪੈਚ ਨਾਲ ਕਲਕੱਤਾ, ਬੰਬਈ ਅਤੇ ਮਦਰਾਸ ਵਿੱਚ ਯੂਨੀਵਰਸਿਟੀਆਂ ਬਣੀਆਂ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਪ੍ਰੈੱਸ ਐਕਟ ਲਾਰਡ ਲਿਟਨ ਨੇ ਪਾਸ ਕੀਤਾ ਅਤੇ ਲਾਰਡ ਰਿਪਨ ਨੇ 1882 ਵਿੱਚ ਇਸ ਨੂੰ ਰੱਦ ਕੀਤਾ। ਤਿੰਨੇ ਯੂਨੀਵਰਸਿਟੀਆਂ 1857 ਵਿੱਚ ਖੁੱਲ੍ਹੀਆਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP017-001",
+  "cpId": "UPSC-HIS-CP-017",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the early Indian National Congress, consider the following statements:\n1. W. C. Bonnerjee presided over its first session in 1885.\n2. Sarojini Naidu was its first woman president.\n3. Badruddin Tyabji was its first Muslim president.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Annie Besant was the first woman president, in 1917. Sarojini Naidu became the first Indian woman president in 1925."
+  },
+  "hi": {
+   "stem": "आरंभिक भारतीय राष्ट्रीय कांग्रेस के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. 1885 के पहले अधिवेशन की अध्यक्षता डब्ल्यू. सी. बनर्जी ने की।\n2. सरोजिनी नायडू इसकी पहली महिला अध्यक्ष थीं।\n3. बदरुद्दीन तैयबजी इसके पहले मुस्लिम अध्यक्ष थे।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "1917 में एनी बेसेंट पहली महिला अध्यक्ष बनीं। सरोजिनी नायडू 1925 में पहली भारतीय महिला अध्यक्ष बनीं।"
+  },
+  "pa": {
+   "stem": "ਮੁੱਢਲੀ ਇੰਡੀਅਨ ਨੈਸ਼ਨਲ ਕਾਂਗਰਸ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. 1885 ਦੇ ਪਹਿਲੇ ਇਜਲਾਸ ਦੀ ਪ੍ਰਧਾਨਗੀ ਡਬਲਯੂ. ਸੀ. ਬੈਨਰਜੀ ਨੇ ਕੀਤੀ।\n2. ਸਰੋਜਿਨੀ ਨਾਇਡੂ ਇਸ ਦੀ ਪਹਿਲੀ ਮਹਿਲਾ ਪ੍ਰਧਾਨ ਸੀ।\n3. ਬਦਰੁੱਦੀਨ ਤੱਯਬਜੀ ਇਸ ਦਾ ਪਹਿਲਾ ਮੁਸਲਿਮ ਪ੍ਰਧਾਨ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "1917 ਵਿੱਚ ਐਨੀ ਬੇਸੈਂਟ ਪਹਿਲੀ ਮਹਿਲਾ ਪ੍ਰਧਾਨ ਬਣੀ। ਸਰੋਜਿਨੀ ਨਾਇਡੂ 1925 ਵਿੱਚ ਪਹਿਲੀ ਭਾਰਤੀ ਮਹਿਲਾ ਪ੍ਰਧਾਨ ਬਣੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP017-002",
+  "cpId": "UPSC-HIS-CP-017",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Swadeshi movement, consider the following statements:\n1. It grew out of the protest against the Partition of Bengal.\n2. Lord Hardinge ordered the Partition of Bengal.\n3. The Congress split at Surat in 1907, while the movement was going on.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Lord Curzon divided Bengal in 1905. The partition was cancelled in 1911, when Lord Hardinge was Viceroy."
+  },
+  "hi": {
+   "stem": "स्वदेशी आंदोलन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह बंगाल विभाजन के विरोध से उभरा।\n2. बंगाल विभाजन का आदेश लॉर्ड हार्डिंग ने दिया।\n3. आंदोलन के दौरान ही 1907 में सूरत में कांग्रेस का विभाजन हुआ।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "लॉर्ड कर्ज़न ने 1905 में बंगाल का विभाजन किया। 1911 में, जब लॉर्ड हार्डिंग वायसराय थे, यह रद्द हुआ।"
+  },
+  "pa": {
+   "stem": "ਸਵਦੇਸ਼ੀ ਲਹਿਰ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਬੰਗਾਲ ਦੀ ਵੰਡ ਦੇ ਵਿਰੋਧ ਤੋਂ ਉੱਭਰੀ।\n2. ਬੰਗਾਲ ਦੀ ਵੰਡ ਦਾ ਹੁਕਮ ਲਾਰਡ ਹਾਰਡਿੰਗ ਨੇ ਦਿੱਤਾ।\n3. ਲਹਿਰ ਦੌਰਾਨ ਹੀ 1907 ਵਿੱਚ ਸੂਰਤ ਵਿੱਚ ਕਾਂਗਰਸ ਵਿੱਚ ਫੁੱਟ ਪਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਲਾਰਡ ਕਰਜ਼ਨ ਨੇ 1905 ਵਿੱਚ ਬੰਗਾਲ ਵੰਡਿਆ। 1911 ਵਿੱਚ, ਜਦੋਂ ਲਾਰਡ ਹਾਰਡਿੰਗ ਵਾਇਸਰਾਏ ਸੀ, ਇਹ ਰੱਦ ਹੋਈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP017-003",
+  "cpId": "UPSC-HIS-CP-017",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Lucknow session of 1916, consider the following statements:\n1. The Congress and the Muslim League made a pact.\n2. The Congress accepted separate electorates for Muslims.\n3. The Moderates and the Extremists came together again.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Ambika Charan Mazumdar presided. Tilak and Annie Besant worked for the reunion."
+  },
+  "hi": {
+   "stem": "1916 के लखनऊ अधिवेशन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. कांग्रेस और मुस्लिम लीग में समझौता हुआ।\n2. कांग्रेस ने मुसलमानों के लिए पृथक निर्वाचन मंडल मान लिए।\n3. नरमपंथी और गरमपंथी फिर एक हुए।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "अध्यक्षता अंबिका चरण मजूमदार ने की। तिलक और एनी बेसेंट ने एकता के लिए काम किया।"
+  },
+  "pa": {
+   "stem": "1916 ਦੇ ਲਖਨਊ ਇਜਲਾਸ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕਾਂਗਰਸ ਅਤੇ ਮੁਸਲਿਮ ਲੀਗ ਵਿੱਚ ਸਮਝੌਤਾ ਹੋਇਆ।\n2. ਕਾਂਗਰਸ ਨੇ ਮੁਸਲਮਾਨਾਂ ਲਈ ਵੱਖਰੇ ਚੋਣ ਮੰਡਲ ਮੰਨ ਲਏ।\n3. ਨਰਮ ਦਲ ਅਤੇ ਗਰਮ ਦਲ ਮੁੜ ਇੱਕ ਹੋਏ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਪ੍ਰਧਾਨਗੀ ਅੰਬਿਕਾ ਚਰਨ ਮਜੂਮਦਾਰ ਨੇ ਕੀਤੀ। ਤਿਲਕ ਅਤੇ ਐਨੀ ਬੇਸੈਂਟ ਨੇ ਏਕਤਾ ਲਈ ਕੰਮ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP017-004",
+  "cpId": "UPSC-HIS-CP-017",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The Ghadar Party planned an armed revolt in India in 1915.\nStatement-II: It believed that Britain, busy with the First World War, could then be driven out.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "The plan leaked out and was crushed. Kartar Singh Sarabha was hanged in the first Lahore Conspiracy Case."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: ग़दर पार्टी ने 1915 में भारत में सशस्त्र विद्रोह की योजना बनाई।\nकथन-II: उसका मानना था कि प्रथम विश्व युद्ध में फँसे ब्रिटेन को तब निकाला जा सकता है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "योजना का भेद खुल गया और उसे दबा दिया गया। पहले लाहौर षड्यंत्र केस में करतार सिंह सराभा को फाँसी हुई।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਗ਼ਦਰ ਪਾਰਟੀ ਨੇ 1915 ਵਿੱਚ ਭਾਰਤ ਵਿੱਚ ਹਥਿਆਰਬੰਦ ਵਿਦਰੋਹ ਦੀ ਯੋਜਨਾ ਬਣਾਈ।\nਬਿਆਨ-II: ਉਸ ਦਾ ਵਿਸ਼ਵਾਸ ਸੀ ਕਿ ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਵਿੱਚ ਫਸੇ ਬ੍ਰਿਟੇਨ ਨੂੰ ਉਦੋਂ ਕੱਢਿਆ ਜਾ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਯੋਜਨਾ ਦਾ ਭੇਤ ਖੁੱਲ੍ਹ ਗਿਆ ਅਤੇ ਉਸ ਨੂੰ ਦਬਾ ਦਿੱਤਾ ਗਿਆ। ਪਹਿਲੇ ਲਾਹੌਰ ਸਾਜ਼ਿਸ਼ ਕੇਸ ਵਿੱਚ ਕਰਤਾਰ ਸਿੰਘ ਸਰਾਭਾ ਨੂੰ ਫਾਂਸੀ ਹੋਈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP018-001",
+  "cpId": "UPSC-HIS-CP-018",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Non-Cooperation Movement, consider the following statements:\n1. It called for a boycott of law courts and foreign cloth.\n2. People could keep British titles if they did not use them in public.\n3. Panchayats were to be set up to settle disputes.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Titles were to be given up. Gandhi himself returned his Kaisar-i-Hind medal in 1920."
+  },
+  "hi": {
+   "stem": "असहयोग आंदोलन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसमें न्यायालयों और विदेशी कपड़े के बहिष्कार का आह्वान था।\n2. लोग ब्रिटिश उपाधियाँ रख सकते थे, बशर्ते सार्वजनिक रूप से प्रयोग न करें।\n3. विवाद सुलझाने के लिए पंचायतें बनाई जानी थीं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "उपाधियाँ लौटानी थीं। गांधीजी ने स्वयं 1920 में कैसर-ए-हिंद पदक लौटाया।"
+  },
+  "pa": {
+   "stem": "ਨਾ-ਮਿਲਵਰਤਨ ਲਹਿਰ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਵਿੱਚ ਅਦਾਲਤਾਂ ਅਤੇ ਵਿਦੇਸ਼ੀ ਕੱਪੜੇ ਦੇ ਬਾਈਕਾਟ ਦਾ ਸੱਦਾ ਸੀ।\n2. ਲੋਕ ਬਰਤਾਨਵੀ ਖ਼ਿਤਾਬ ਰੱਖ ਸਕਦੇ ਸਨ, ਜੇ ਉਨ੍ਹਾਂ ਨੂੰ ਲੋਕਾਂ ਵਿੱਚ ਨਾ ਵਰਤਣ।\n3. ਝਗੜੇ ਨਿਬੇੜਨ ਲਈ ਪੰਚਾਇਤਾਂ ਬਣਾਈਆਂ ਜਾਣੀਆਂ ਸਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਖ਼ਿਤਾਬ ਮੋੜਨੇ ਸਨ। ਗਾਂਧੀ ਜੀ ਨੇ ਆਪ 1920 ਵਿੱਚ ਕੈਸਰ-ਏ-ਹਿੰਦ ਤਮਗ਼ਾ ਮੋੜਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP018-002",
+  "cpId": "UPSC-HIS-CP-018",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Eka Movement and the Bardoli Satyagraha, consider the following statements:\n1. The Eka Movement in Awadh was against high rents.\n2. The Bardoli Satyagraha was against an increase in land revenue.\n3. Madari Pasi led the Bardoli Satyagraha.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Vallabhbhai Patel led Bardoli in 1928. Madari Pasi was a leader of the Eka Movement of 1921–22."
+  },
+  "hi": {
+   "stem": "एका आंदोलन और बारदोली सत्याग्रह के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. अवध का एका आंदोलन ऊँचे लगान (किराये) के विरुद्ध था।\n2. बारदोली सत्याग्रह भू-राजस्व में वृद्धि के विरुद्ध था।\n3. बारदोली सत्याग्रह का नेतृत्व मदारी पासी ने किया।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "1928 में बारदोली का नेतृत्व वल्लभभाई पटेल ने किया। मदारी पासी 1921–22 के एका आंदोलन के नेता थे।"
+  },
+  "pa": {
+   "stem": "ਏਕਾ ਲਹਿਰ ਅਤੇ ਬਾਰਦੋਲੀ ਸੱਤਿਆਗ੍ਰਹਿ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਅਵਧ ਦੀ ਏਕਾ ਲਹਿਰ ਉੱਚੇ ਲਗਾਨ (ਕਿਰਾਏ) ਵਿਰੁੱਧ ਸੀ।\n2. ਬਾਰਦੋਲੀ ਸੱਤਿਆਗ੍ਰਹਿ ਜ਼ਮੀਨੀ ਮਾਲੀਏ ਵਿੱਚ ਵਾਧੇ ਵਿਰੁੱਧ ਸੀ।\n3. ਬਾਰਦੋਲੀ ਸੱਤਿਆਗ੍ਰਹਿ ਦੀ ਅਗਵਾਈ ਮਦਾਰੀ ਪਾਸੀ ਨੇ ਕੀਤੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "1928 ਵਿੱਚ ਬਾਰਦੋਲੀ ਦੀ ਅਗਵਾਈ ਵੱਲਭਭਾਈ ਪਟੇਲ ਨੇ ਕੀਤੀ। ਮਦਾਰੀ ਪਾਸੀ 1921–22 ਦੀ ਏਕਾ ਲਹਿਰ ਦਾ ਆਗੂ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP018-003",
+  "cpId": "UPSC-HIS-CP-018",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to events before the Civil Disobedience Movement, consider the following statements:\n1. The Simon Commission had no Indian member.\n2. The Nehru Report of 1928 demanded complete independence.\n3. The Lahore session of 1929 made Purna Swaraj the goal.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The Nehru Report asked for Dominion Status. Jawaharlal Nehru presided at Lahore."
+  },
+  "hi": {
+   "stem": "सविनय अवज्ञा आंदोलन से पहले की घटनाओं के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. साइमन कमीशन में कोई भारतीय सदस्य नहीं था।\n2. 1928 की नेहरू रिपोर्ट ने पूर्ण स्वतंत्रता की माँग की।\n3. 1929 के लाहौर अधिवेशन ने पूर्ण स्वराज को लक्ष्य बनाया।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "नेहरू रिपोर्ट ने डोमिनियन दर्जे की माँग की। लाहौर में अध्यक्षता जवाहरलाल नेहरू ने की।"
+  },
+  "pa": {
+   "stem": "ਸਿਵਲ ਨਾ-ਫ਼ੁਰਮਾਨੀ ਲਹਿਰ ਤੋਂ ਪਹਿਲਾਂ ਦੀਆਂ ਘਟਨਾਵਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਾਈਮਨ ਕਮਿਸ਼ਨ ਵਿੱਚ ਕੋਈ ਭਾਰਤੀ ਮੈਂਬਰ ਨਹੀਂ ਸੀ।\n2. 1928 ਦੀ ਨਹਿਰੂ ਰਿਪੋਰਟ ਨੇ ਪੂਰਨ ਆਜ਼ਾਦੀ ਦੀ ਮੰਗ ਕੀਤੀ।\n3. 1929 ਦੇ ਲਾਹੌਰ ਇਜਲਾਸ ਨੇ ਪੂਰਨ ਸਵਰਾਜ ਨੂੰ ਟੀਚਾ ਬਣਾਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਨਹਿਰੂ ਰਿਪੋਰਟ ਨੇ ਡੋਮੀਨੀਅਨ ਦਰਜੇ ਦੀ ਮੰਗ ਕੀਤੀ। ਲਾਹੌਰ ਵਿੱਚ ਪ੍ਰਧਾਨਗੀ ਜਵਾਹਰ ਲਾਲ ਨਹਿਰੂ ਨੇ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP018-004",
+  "cpId": "UPSC-HIS-CP-018",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Round Table Conferences, consider the following statements:\n1. The Congress took part only in the second one.\n2. Dr B. R. Ambedkar attended all three.\n3. The Gandhi–Irwin Pact was signed after the second one.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The pact came first, in March 1931, and made it possible for Gandhi to attend the second conference later that year."
+  },
+  "hi": {
+   "stem": "गोलमेज सम्मेलनों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. कांग्रेस ने केवल दूसरे सम्मेलन में भाग लिया।\n2. डॉ. बी. आर. अंबेडकर तीनों में शामिल हुए।\n3. गांधी-इरविन समझौता दूसरे सम्मेलन के बाद हुआ।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "समझौता पहले, मार्च 1931 में हुआ, और इसी से गांधीजी उसी वर्ष दूसरे सम्मेलन में जा सके।"
+  },
+  "pa": {
+   "stem": "ਗੋਲਮੇਜ਼ ਕਾਨਫ਼ਰੰਸਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕਾਂਗਰਸ ਨੇ ਸਿਰਫ਼ ਦੂਜੀ ਕਾਨਫ਼ਰੰਸ ਵਿੱਚ ਹਿੱਸਾ ਲਿਆ।\n2. ਡਾ. ਬੀ. ਆਰ. ਅੰਬੇਡਕਰ ਤਿੰਨਾਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਏ।\n3. ਗਾਂਧੀ-ਇਰਵਿਨ ਸਮਝੌਤਾ ਦੂਜੀ ਕਾਨਫ਼ਰੰਸ ਤੋਂ ਬਾਅਦ ਹੋਇਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸਮਝੌਤਾ ਪਹਿਲਾਂ, ਮਾਰਚ 1931 ਵਿੱਚ ਹੋਇਆ, ਅਤੇ ਇਸੇ ਨਾਲ ਗਾਂਧੀ ਜੀ ਉਸੇ ਸਾਲ ਦੂਜੀ ਕਾਨਫ਼ਰੰਸ ਵਿੱਚ ਜਾ ਸਕੇ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP018-005",
+  "cpId": "UPSC-HIS-CP-018",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Arrange these events in the order in which they happened:\n1. Dandi March\n2. Chauri Chaura incident\n3. Poona Pact\n4. Kakori train action\nSelect the correct order.",
+   "options": [
+    "1 → 4 → 2 → 3",
+    "3 → 4 → 1 → 2",
+    "2 → 4 → 1 → 3",
+    "2 → 3 → 1 → 4"
+   ],
+   "explanation": "The years are 1922, 1925, 1930 and 1932."
+  },
+  "hi": {
+   "stem": "इन घटनाओं को उनके होने के क्रम में लगाइए:\n1. दांडी मार्च\n2. चौरी चौरा की घटना\n3. पूना समझौता\n4. काकोरी ट्रेन कार्रवाई\nसही क्रम चुनिए।",
+   "options": [
+    "1 → 4 → 2 → 3",
+    "3 → 4 → 1 → 2",
+    "2 → 4 → 1 → 3",
+    "2 → 3 → 1 → 4"
+   ],
+   "explanation": "वर्ष हैं: 1922, 1925, 1930 और 1932।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਵਾਪਰਨ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਾਓ:\n1. ਡਾਂਡੀ ਮਾਰਚ\n2. ਚੌਰੀ ਚੌਰਾ ਦੀ ਘਟਨਾ\n3. ਪੂਨਾ ਸਮਝੌਤਾ\n4. ਕਾਕੋਰੀ ਰੇਲ ਕਾਰਵਾਈ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "1 → 4 → 2 → 3",
+    "3 → 4 → 1 → 2",
+    "2 → 4 → 1 → 3",
+    "2 → 3 → 1 → 4"
+   ],
+   "explanation": "ਸਾਲ ਹਨ: 1922, 1925, 1930 ਅਤੇ 1932।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP019-001",
+  "cpId": "UPSC-HIS-CP-019",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Cripps Mission, consider the following statements:\n1. It offered Dominion Status after the war.\n2. It allowed a province to stay out of the proposed Indian Union.\n3. The Congress accepted its proposals.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Both the Congress and the Muslim League rejected the offer of 1942. The Quit India Movement followed in August."
+  },
+  "hi": {
+   "stem": "क्रिप्स मिशन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसने युद्ध के बाद डोमिनियन दर्जा देने का प्रस्ताव रखा।\n2. इसने किसी प्रांत को प्रस्तावित भारतीय संघ से बाहर रहने की छूट दी।\n3. कांग्रेस ने इसके प्रस्ताव स्वीकार किए।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "1942 के इस प्रस्ताव को कांग्रेस और मुस्लिम लीग दोनों ने ठुकराया। इसके बाद अगस्त में भारत छोड़ो आंदोलन हुआ।"
+  },
+  "pa": {
+   "stem": "ਕ੍ਰਿਪਸ ਮਿਸ਼ਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਨੇ ਜੰਗ ਤੋਂ ਬਾਅਦ ਡੋਮੀਨੀਅਨ ਦਰਜਾ ਦੇਣ ਦੀ ਪੇਸ਼ਕਸ਼ ਕੀਤੀ।\n2. ਇਸ ਨੇ ਕਿਸੇ ਸੂਬੇ ਨੂੰ ਤਜਵੀਜ਼ ਕੀਤੇ ਭਾਰਤੀ ਸੰਘ ਤੋਂ ਬਾਹਰ ਰਹਿਣ ਦੀ ਛੋਟ ਦਿੱਤੀ।\n3. ਕਾਂਗਰਸ ਨੇ ਇਸ ਦੀਆਂ ਤਜਵੀਜ਼ਾਂ ਮੰਨ ਲਈਆਂ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "1942 ਦੀ ਇਸ ਪੇਸ਼ਕਸ਼ ਨੂੰ ਕਾਂਗਰਸ ਅਤੇ ਮੁਸਲਿਮ ਲੀਗ ਦੋਵਾਂ ਨੇ ਠੁਕਰਾਇਆ। ਇਸ ਤੋਂ ਬਾਅਦ ਅਗਸਤ ਵਿੱਚ ਭਾਰਤ ਛੱਡੋ ਅੰਦੋਲਨ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP019-002",
+  "cpId": "UPSC-HIS-CP-019",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Quit India Movement, consider the following statements:\n1. Lord Wavell was the Viceroy when it began.\n2. The Muslim League supported it.\n3. Parallel governments were set up in places such as Satara and Tamluk.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Lord Linlithgow was the Viceroy in August 1942. The Muslim League and the Communist Party stayed away from the movement."
+  },
+  "hi": {
+   "stem": "भारत छोड़ो आंदोलन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसके आरंभ के समय लॉर्ड वेवेल वायसराय थे।\n2. मुस्लिम लीग ने इसका समर्थन किया।\n3. सतारा और तामलुक जैसे स्थानों पर समानांतर सरकारें बनीं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अगस्त 1942 में वायसराय लॉर्ड लिनलिथगो थे। मुस्लिम लीग और कम्युनिस्ट पार्टी आंदोलन से अलग रहीं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਛੱਡੋ ਅੰਦੋਲਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦੇ ਸ਼ੁਰੂ ਹੋਣ ਸਮੇਂ ਲਾਰਡ ਵੇਵਲ ਵਾਇਸਰਾਏ ਸੀ।\n2. ਮੁਸਲਿਮ ਲੀਗ ਨੇ ਇਸ ਦਾ ਸਮਰਥਨ ਕੀਤਾ।\n3. ਸਤਾਰਾ ਅਤੇ ਤਾਮਲੁਕ ਵਰਗੀਆਂ ਥਾਵਾਂ ਉੱਤੇ ਬਰਾਬਰ ਦੀਆਂ ਸਰਕਾਰਾਂ ਬਣੀਆਂ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਅਗਸਤ 1942 ਵਿੱਚ ਵਾਇਸਰਾਏ ਲਾਰਡ ਲਿਨਲਿਥਗੋ ਸੀ। ਮੁਸਲਿਮ ਲੀਗ ਅਤੇ ਕਮਿਊਨਿਸਟ ਪਾਰਟੀ ਅੰਦੋਲਨ ਤੋਂ ਵੱਖ ਰਹੀਆਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP019-003",
+  "cpId": "UPSC-HIS-CP-019",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Party or movement and the person linked with it):\n1. Forward Bloc – Subhas Chandra Bose\n2. First individual satyagrahi – Vinoba Bhave\n3. Congress Socialist Party – Vallabhbhai Patel\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Jayaprakash Narayan and Acharya Narendra Dev formed the Congress Socialist Party in 1934."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (दल या आंदोलन और उससे जुड़ा व्यक्ति):\n1. फॉरवर्ड ब्लॉक – सुभाष चंद्र बोस\n2. पहले व्यक्तिगत सत्याग्रही – विनोबा भावे\n3. कांग्रेस सोशलिस्ट पार्टी – वल्लभभाई पटेल\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "1934 में जयप्रकाश नारायण और आचार्य नरेंद्र देव ने कांग्रेस सोशलिस्ट पार्टी बनाई।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਪਾਰਟੀ ਜਾਂ ਲਹਿਰ ਅਤੇ ਉਸ ਨਾਲ ਜੁੜਿਆ ਵਿਅਕਤੀ):\n1. ਫਾਰਵਰਡ ਬਲਾਕ – ਸੁਭਾਸ਼ ਚੰਦਰ ਬੋਸ\n2. ਪਹਿਲਾ ਵਿਅਕਤੀਗਤ ਸੱਤਿਆਗ੍ਰਹੀ – ਵਿਨੋਬਾ ਭਾਵੇ\n3. ਕਾਂਗਰਸ ਸੋਸ਼ਲਿਸਟ ਪਾਰਟੀ – ਵੱਲਭਭਾਈ ਪਟੇਲ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "1934 ਵਿੱਚ ਜੈਪ੍ਰਕਾਸ਼ ਨਰਾਇਣ ਅਤੇ ਆਚਾਰੀਆ ਨਰੇਂਦਰ ਦੇਵ ਨੇ ਕਾਂਗਰਸ ਸੋਸ਼ਲਿਸਟ ਪਾਰਟੀ ਬਣਾਈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP019-004",
+  "cpId": "UPSC-HIS-CP-019",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Cabinet Mission of 1946, consider the following statements:\n1. It rejected the demand for a separate Pakistan.\n2. It proposed three groups of provinces.\n3. Lord Mountbatten was one of its members.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Its members were Pethick-Lawrence, Stafford Cripps and A. V. Alexander. Lord Wavell was then the Viceroy."
+  },
+  "hi": {
+   "stem": "1946 के कैबिनेट मिशन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसने अलग पाकिस्तान की माँग अस्वीकार की।\n2. इसने प्रांतों के तीन समूहों का प्रस्ताव रखा।\n3. लॉर्ड माउंटबेटन इसके सदस्य थे।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "इसके सदस्य पेथिक-लॉरेंस, स्टैफर्ड क्रिप्स और ए. वी. अलेक्ज़ेंडर थे। तब वायसराय लॉर्ड वेवेल थे।"
+  },
+  "pa": {
+   "stem": "1946 ਦੇ ਕੈਬਨਿਟ ਮਿਸ਼ਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਨੇ ਵੱਖਰੇ ਪਾਕਿਸਤਾਨ ਦੀ ਮੰਗ ਰੱਦ ਕੀਤੀ।\n2. ਇਸ ਨੇ ਸੂਬਿਆਂ ਦੇ ਤਿੰਨ ਸਮੂਹਾਂ ਦੀ ਤਜਵੀਜ਼ ਰੱਖੀ।\n3. ਲਾਰਡ ਮਾਊਂਟਬੈਟਨ ਇਸ ਦਾ ਮੈਂਬਰ ਸੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਦੇ ਮੈਂਬਰ ਪੈਥਿਕ-ਲਾਰੈਂਸ, ਸਟੈਫ਼ਰਡ ਕ੍ਰਿਪਸ ਅਤੇ ਏ. ਵੀ. ਅਲੈਗਜ਼ੈਂਡਰ ਸਨ। ਉਦੋਂ ਵਾਇਸਰਾਏ ਲਾਰਡ ਵੇਵਲ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP020-001",
+  "cpId": "UPSC-HIS-CP-020",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to temple architecture in India, consider the following statements:\n1. The Nagara style has a curved tower called the shikhara.\n2. The Dravida style has a stepped, pyramid-like vimana.\n3. The temples of Khajuraho are in the Dravida style.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The Khajuraho temples, built by the Chandelas, are in the Nagara style. The Brihadeeswarar temple at Thanjavur is Dravida."
+  },
+  "hi": {
+   "stem": "भारत की मंदिर वास्तुकला के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. नागर शैली में शिखर नामक वक्राकार ऊपरी भाग होता है।\n2. द्रविड़ शैली में सीढ़ीदार पिरामिड जैसा विमान होता है।\n3. खजुराहो के मंदिर द्रविड़ शैली में हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "चंदेलों के बनवाए खजुराहो के मंदिर नागर शैली में हैं। तंजावुर का बृहदीश्वर मंदिर द्रविड़ शैली का है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੀ ਮੰਦਰ ਕਲਾ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਨਾਗਰ ਸ਼ੈਲੀ ਵਿੱਚ ਸ਼ਿਖਰ ਨਾਂ ਦਾ ਗੋਲਾਈ ਵਾਲਾ ਉੱਚਾ ਸਿਖਰ ਹੁੰਦਾ ਹੈ।\n2. ਦ੍ਰਾਵਿੜ ਸ਼ੈਲੀ ਵਿੱਚ ਪੌੜੀਦਾਰ ਪਿਰਾਮਿਡ ਵਰਗਾ ਵਿਮਾਨ ਹੁੰਦਾ ਹੈ।\n3. ਖਜੁਰਾਹੋ ਦੇ ਮੰਦਰ ਦ੍ਰਾਵਿੜ ਸ਼ੈਲੀ ਵਿੱਚ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਚੰਦੇਲਾਂ ਦੇ ਬਣਵਾਏ ਖਜੁਰਾਹੋ ਦੇ ਮੰਦਰ ਨਾਗਰ ਸ਼ੈਲੀ ਵਿੱਚ ਹਨ। ਤੰਜਾਵੁਰ ਦਾ ਬ੍ਰਿਹਦੀਸ਼ਵਰ ਮੰਦਰ ਦ੍ਰਾਵਿੜ ਸ਼ੈਲੀ ਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP020-002",
+  "cpId": "UPSC-HIS-CP-020",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Classical dance and State):\n1. Kuchipudi – Tamil Nadu\n2. Sattriya – Assam\n3. Mohiniyattam – Karnataka\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Kuchipudi comes from Andhra Pradesh and Mohiniyattam from Kerala. Sattriya grew in the Vaishnava monasteries of Assam."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (शास्त्रीय नृत्य और राज्य):\n1. कुचिपुड़ी – तमिलनाडु\n2. सत्रिया – असम\n3. मोहिनीअट्टम – कर्नाटक\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कुचिपुड़ी आंध्र प्रदेश का और मोहिनीअट्टम केरल का है। सत्रिया असम के वैष्णव मठों (सत्रों) में विकसित हुआ।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸ਼ਾਸਤਰੀ ਨਾਚ ਅਤੇ ਰਾਜ):\n1. ਕੁਚੀਪੁੜੀ – ਤਾਮਿਲਨਾਡੂ\n2. ਸੱਤਰੀਆ – ਅਸਾਮ\n3. ਮੋਹਿਨੀਅੱਟਮ – ਕਰਨਾਟਕ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕੁਚੀਪੁੜੀ ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼ ਦਾ ਅਤੇ ਮੋਹਿਨੀਅੱਟਮ ਕੇਰਲ ਦਾ ਹੈ। ਸੱਤਰੀਆ ਅਸਾਮ ਦੇ ਵੈਸ਼ਨਵ ਮੱਠਾਂ (ਸੱਤਰਾਂ) ਵਿੱਚ ਵਿਕਸਿਤ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-HIS-CP020-003",
+  "cpId": "UPSC-HIS-CP-020",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to World Heritage Sites in India, consider the following statements:\n1. The Moidams of Assam were forts of the Ahom kings.\n2. The Ramappa temple in Telangana was built under the Kakatiyas.\n3. Santiniketan is linked with Rabindranath Tagore.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Moidams at Charaideo are burial mounds of Ahom royalty. They joined the list in 2024."
+  },
+  "hi": {
+   "stem": "भारत के विश्व धरोहर स्थलों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. असम के मोइदाम अहोम राजाओं के किले थे।\n2. तेलंगाना का रामप्पा मंदिर काकतीय शासन में बना।\n3. शांतिनिकेतन रवींद्रनाथ टैगोर से जुड़ा है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "चराईदेव के मोइदाम अहोम राजपरिवार के समाधि टीले हैं। ये 2024 में सूची में आए।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਵਿਸ਼ਵ ਵਿਰਾਸਤੀ ਸਥਾਨਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਅਸਾਮ ਦੇ ਮੋਇਦਾਮ ਅਹੋਮ ਰਾਜਿਆਂ ਦੇ ਕਿਲ੍ਹੇ ਸਨ।\n2. ਤੇਲੰਗਾਨਾ ਦਾ ਰਾਮੱਪਾ ਮੰਦਰ ਕਾਕਤੀਆ ਰਾਜ ਵਿੱਚ ਬਣਿਆ।\n3. ਸ਼ਾਂਤੀਨਿਕੇਤਨ ਰਬਿੰਦਰਨਾਥ ਟੈਗੋਰ ਨਾਲ ਜੁੜਿਆ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਚਰਾਈਦੇਵ ਦੇ ਮੋਇਦਾਮ ਅਹੋਮ ਸ਼ਾਹੀ ਪਰਿਵਾਰ ਦੇ ਦਫ਼ਨਾਉਣ ਵਾਲੇ ਟਿੱਲੇ ਹਨ। ਇਹ 2024 ਵਿੱਚ ਸੂਚੀ ਵਿੱਚ ਆਏ।"
+  }
+ }
+]
