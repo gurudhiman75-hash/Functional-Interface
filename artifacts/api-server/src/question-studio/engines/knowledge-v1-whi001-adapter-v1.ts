@@ -3,6 +3,7 @@ import en from "../../knowledge-v1/world-history-cp001-en-v1.json";
 import hi from "../../knowledge-v1/world-history-cp001-hi-v1.json";
 import pa from "../../knowledge-v1/world-history-cp001-pa-v1.json";
 import { applyWhiEditorialV1 } from "../../knowledge-v1/world-history/whi-001-editorial-corrections-v1";
+import { whiExamAdditionsV1 } from "../../knowledge-v1/world-history/whi-001-exam-additions-v1";
 import type {
   QuestionStudioEngineAdapter,
   QuestionStudioGenerationRequest,
@@ -32,7 +33,7 @@ type LocalizedQuestion = {
   options: string[]; correctIndex: number; canonicalAnswer: string; explanation: string; sourceIds: string[];
 };
 function normalizeCorpus(rows: readonly RawQuestion[], language: QuestionStudioLanguage): readonly LocalizedQuestion[] {
-  return Object.freeze(rows.map((row) => {
+  const frozen = rows.map((row) => {
     const q = applyWhiEditorialV1(row, language);
     const correctIndex = q.options.findIndex((option) => option.key === q.correctOption);
     const options = q.options.map((option) => option.text);
@@ -44,7 +45,9 @@ function normalizeCorpus(rows: readonly RawQuestion[], language: QuestionStudioL
       questionFamily: q.questionFamily, stem: q.stem, options, correctIndex,
       canonicalAnswer: options[correctIndex]!, explanation: q.explanation, sourceIds: [...q.sourceIds],
     });
-  }));
+  });
+  if (frozen.length !== 60) throw new Error(`WHI-001-CP001 ${language} frozen corpus must contain 60 items`);
+  return Object.freeze([...frozen, ...whiExamAdditionsV1("001", language)]);
 }
 const corpusByLanguage = Object.freeze({ en: normalizeCorpus(en as RawQuestion[], "en"), hi: normalizeCorpus(hi as RawQuestion[], "hi"), pa: normalizeCorpus(pa as RawQuestion[], "pa") });
 const cpId = "WHI-001-CP001";
@@ -52,7 +55,7 @@ const english = corpusByLanguage.en;
 
 for (const language of languages) {
   const corpus = corpusByLanguage[language];
-  if (corpus.length !== 60) throw new Error(`WHI-001-CP001 ${language} corpus must contain 60 items`);
+  if (corpus.length !== english.length) throw new Error(`WHI-001-CP001 ${language} count does not match English`);
   if (new Set(corpus.map((q) => q.questionId)).size !== corpus.length) throw new Error(`WHI-001-CP001 ${language} has duplicate question IDs`);
   for (const q of corpus) {
     if (q.options.length !== 4 || new Set(q.options).size !== 4) throw new Error(`${q.questionId}: expected four unique options`);
@@ -105,7 +108,7 @@ export const WHI_001_CP001_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefiniti
     localizationStatus: "REVIEW_REQUIRED",
     reviewOnly: true,
     immutableCorpus: true,
-    questionCountPerLanguage: 60,
+    questionCountPerLanguage: english.length,
     supportedDifficulties: [...supportedDifficulties],
     correctIndexAndDifficultyParityRequired: true,
     permanentQlIdsAllocated: false,

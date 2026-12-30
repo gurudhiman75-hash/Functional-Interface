@@ -30,7 +30,7 @@ async function run() {
     assert.ok(result.questions.every((q) => q.difficulty === difficulty));
     assert.equal(result.questions.length, expected);
   }
-  assert.deepEqual(Object.fromEntries(counts), { Easy: 18, Medium: 30, Hard: 12 });
+  assert.deepEqual(Object.fromEntries(counts), { Easy: 18, Medium: 35, Hard: 13 });
 
   const one = await knowledgeV1Whi002QuestionStudioAdapterV1.generate({ packageId: "WHI-002", language: "en", count: 1, patternId: "WHI-CP002-Q055", seed: "whi002-selector" });
   assert.equal(one.questions[0]!.questionId, "WHI-CP002-Q055");

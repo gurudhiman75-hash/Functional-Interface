@@ -3,6 +3,7 @@ import en from "../../knowledge-v1/world-history-cp002-en-v1.json";
 import hi from "../../knowledge-v1/world-history-cp002-hi-v1.json";
 import pa from "../../knowledge-v1/world-history-cp002-pa-v1.json";
 import { applyWhiEditorialV1 } from "../../knowledge-v1/world-history/whi-001-editorial-corrections-v1";
+import { whiExamAdditionsV1 } from "../../knowledge-v1/world-history/whi-001-exam-additions-v1";
 import type {
   QuestionStudioEngineAdapter,
   QuestionStudioGenerationRequest,
@@ -81,7 +82,7 @@ function normalizeCorpus(language: QuestionStudioLanguage): readonly Question[] 
       throw new Error(`${q.questionId}: answer key mismatch`);
     }
   }
-  return Object.freeze(normalized);
+  return Object.freeze([...normalized, ...whiExamAdditionsV1("002", language)]);
 }
 const corpusByLanguage: Readonly<Record<QuestionStudioLanguage, readonly Question[]>> = {
   en: normalizeCorpus("en"),
@@ -136,7 +137,7 @@ export const WHI_002_CP002_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefiniti
     localizationStatus: "REVIEW_REQUIRED",
     reviewOnly: true,
     immutableCorpus: true,
-    questionCountPerLanguage: 60,
+    questionCountPerLanguage: corpusByLanguage.en.length,
     supportedDifficulties: [...difficulties],
     correctIndexAndDifficultyParityRequired: true,
     nativeLanguageProofreadingRequired: true,
