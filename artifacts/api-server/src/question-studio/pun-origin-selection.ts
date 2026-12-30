@@ -11,6 +11,8 @@ function familiesFor(cpId: string) {
 }
 const compounds = familiesFor("PUN-001-CP021");
 const voices = familiesFor("PUN-001-CP022");
+const meanings = familiesFor("PUN-001-CP023");
+export function meaningBatch(history?: Set<string>) { return vocabularyBatch(meanings,"PUN-001-CP023",history); }
 type Family = (typeof CP020_FAMILIES)[number] | (typeof compounds)[number];
 type Entry = { key: string; ids: readonly string[] };
 // Cache only immutable selection data. Learner history stays request-local.

@@ -1,4 +1,4 @@
-import { originBatch, compoundBatch, voiceBatch } from "../pun-origin-selection";
+import { originBatch, compoundBatch, voiceBatch, meaningBatch } from "../pun-origin-selection";
 import { CP020_AUTHORITY_COUNT, CP020_CAPACITY, CP020_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP020";
 import { cpTitles, supplements, capacities, addedCapacity, addedSources } from "../../punjabi-v1/packages/PUN-001/checkpoints/supplement";
 import { punKey } from "../pun-selection";
@@ -386,6 +386,7 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
     const selectOrigin = originBatch(used);
     const selectCompound = compoundBatch(used);
     const selectVoice = voiceBatch(used);
+    const selectMeaning = meaningBatch(used);
     const familyCounts = new Map<string, number>();
     const batchKeys = new Set<string>();
     // One cursor per family. Walk finite ranks at most once per request.
@@ -544,8 +545,8 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
           if(found)break;
         }
         if(!found)throw Object.assign(new Error("No unused CP002 questions remain for this selection."),{statusCode:409});
-      } else if (cp.cpId === "PUN-001-CP020" || cp.cpId === "PUN-001-CP021" || cp.cpId === "PUN-001-CP022") {
-        const selectVocabulary = cp.cpId === "PUN-001-CP020" ? selectOrigin : cp.cpId === "PUN-001-CP021" ? selectCompound : selectVoice;
+      } else if (cp.cpId === "PUN-001-CP020" || cp.cpId === "PUN-001-CP021" || cp.cpId === "PUN-001-CP022" || cp.cpId === "PUN-001-CP023") {
+        const selectVocabulary = cp.cpId === "PUN-001-CP020" ? selectOrigin : cp.cpId === "PUN-001-CP021" ? selectCompound : cp.cpId === "PUN-001-CP022" ? selectVoice : selectMeaning;
         const mixed = requestedDifficulty === "Mixed" && !!selection.cpId && !selection.familyId;
         ({ family, difficulty, generationSeed, question } = selectVocabulary(
           difficulty, mixed, selection.familyId, generationSeed, preliminarySeed - 1,
