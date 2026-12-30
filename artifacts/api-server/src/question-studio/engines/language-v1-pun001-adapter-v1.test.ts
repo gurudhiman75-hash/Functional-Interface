@@ -32,9 +32,9 @@ assert.equal(metadata.approvedCombinedContentTip, "b1c416e0463dd16c4e388864ba758
 assert.equal(metadata.finalGapClosureMergeCommit, "b1c416e0463dd16c4e388864ba75877e0c727934");
 assert.equal(metadata.finalClosureDate, "2026-09-24");
 assert.equal(metadata.chapterFreezeStatus, "CP001_027_EDITORIAL_REVIEW_PENDING");
-assert.equal(metadata.atomicAuthorityCount, 13409);
+assert.equal(metadata.atomicAuthorityCount, 13489);
 assert.equal(metadata.questionFamilyCount, 533);
-assert.equal(metadata.aggregateSemanticCapacity, 7976108501354);
+assert.equal(metadata.aggregateSemanticCapacity, 7976108501699);
 
 const compositePackage = languageV1QuestionStudioAdapter
   .listPackages()
@@ -375,3 +375,42 @@ for (const [index, capacity] of [13,13,84,15,15,95,96,132,60,107,95,36,48,48,36,
 assert.equal(punctuationKeys.size, 1295);
 assert.deepEqual((await languageV1QuestionStudioAdapter.generate(punctuationRequest)).questions, mixedPunctuation.questions);
 console.log("CP016 Studio: 1295 questions passed");
+
+const phoneticsRequest = { ...idiomRequest, canonicalProblemId: "PUN-001-CP017", seed: "phonetics-coverage", count: 50 };
+const phoneticsKeys = new Set<string>();
+const mixedPhonetics = await languageV1QuestionStudioAdapter.generate(phoneticsRequest);
+assert.equal(new Set(mixedPhonetics.questions.map(q => q.familyId)).size, 32);
+for (const [index, capacity] of [28,28,50,100,20,20,5,10,10,21,26,10,72,80,12,24,12,16,16,20,100,75,220,105,16,12,8,32,30,32,16,32].entries()) {
+  const id = "F" + String(index + 1).padStart(2, "0");
+  const request = { ...phoneticsRequest, canonicalProblemId: "PUN-001-CP017-" + id,
+    count: Math.min(capacity, 50) };
+  const direct = await languageV1Pun001QuestionStudioAdapterV1.generate(request);
+  const keys: string[] = [];
+  while (keys.length < capacity) {
+    const count = Math.min(50, capacity - keys.length);
+    const batch = await languageV1QuestionStudioAdapter.generate({ ...request, count, punExcludedKeys: [...keys] });
+    assert.equal(batch.questions.length, count);
+    if (!keys.length) assert.deepEqual(batch.questions, direct.questions);
+    for (const q of batch.questions) {
+      assert.equal(q.familyId, id);
+      assert.equal(q.testEligible, false);
+      assert.equal(q.publiclyPublishable, false);
+      assert.equal(q.humanReviewApproved, false);
+      const key = punKey(q.stem, q.options, q.questionId, q.correctIndex);
+      assert(!phoneticsKeys.has(key), id + " duplicate Studio key");
+      phoneticsKeys.add(key);
+      keys.push(key);
+    }
+  }
+  const last = await languageV1QuestionStudioAdapter.generate({
+    ...request, count: 1, punExcludedKeys: keys.slice(0, -1),
+  });
+  const q = last.questions[0]!;
+  assert.equal(punKey(q.stem, q.options, q.questionId, q.correctIndex), keys.at(-1));
+  await assert.rejects(() => languageV1QuestionStudioAdapter.generate({
+    ...request, count: 1, punExcludedKeys: keys,
+  }), { statusCode: 409, message: /No unused CP017/ });
+}
+assert.equal(phoneticsKeys.size, 1258);
+assert.deepEqual((await languageV1QuestionStudioAdapter.generate(phoneticsRequest)).questions, mixedPhonetics.questions);
+console.log("CP017 Studio: 1258 questions passed");

@@ -1,0 +1,322 @@
+id	reading	basis	sources	families
+CP017-DF-01	ਟਕਸਾਲੀ ਪੰਜਾਬੀ ਦਾ ਆਧਾਰ ਮਾਝੀ ਹੈ।	regional clue	D	F12
+CP017-DF-02	ਬਿਆਸ ਤੇ ਰਾਵੀ ਦੇ ਵਿਚਕਾਰ ਮਾਝਾ ਹੈ। ਇੱਥੇ ਮਾਝੀ ਬੋਲੀ ਜਾਂਦੀ ਹੈ।	regional clue	D	F12
+CP017-DF-03	ਮਾਝੀ ਵਿੱਚ ਰਵਾਇਤੀ ਵਰਣਨ ਅਨੁਸਾਰ ਪੰਜੇ ਨਾਸਿਕੀ ਵਿਅੰਜਨ ਮਿਲਦੇ ਹਨ।	regional clue	I	F12
+CP017-DF-04	ਦੋ ਦਰਿਆਵਾਂ ਵਿਚਕਾਰਲੀ ਧਰਤੀ ਨੂੰ ਦੁਆਬਾ ਕਹਿੰਦੇ ਹਨ। ਇੱਥੋਂ ਦੀ ਬੋਲੀ ਦੁਆਬੀ ਹੈ।	regional clue	E	F12
+CP017-DF-05	ਹੁਸ਼ਿਆਰਪੁਰ ਦੁਆਬੇ ਵਿੱਚ ਹੈ। ਇੱਥੇ ਭੂਤ ਕਾਲ ਲਈ ‘ਸੀਗਾ’ ਤੇ ‘ਸੀਗੀ’ ਵਰਗੇ ਰੂਪ ਵੀ ਵਰਤੇ ਜਾਂਦੇ ਹਨ।	regional clue	AA	F12
+CP017-DF-06	ਦੁਆਬੀ ਵਿੱਚ ਸ਼ਬਦ ਦੇ ਸ਼ੁਰੂ ਦਾ ‘ਵ’ ਅਕਸਰ ‘ਬ’ ਬੋਲਿਆ ਜਾਂਦਾ ਹੈ।	regional clue	E	F12
+CP017-DF-07	ਮਲਵਈ ਵਿੱਚ ਕਈ ਸ਼ਬਦਾਂ ਵਿੱਚ ‘ਵ’ ਦੀ ਥਾਂ ‘ਮ’ ਬੋਲਿਆ ਜਾਂਦਾ ਹੈ।	regional clue	F	F12
+CP017-DF-08	ਪੁਆਧੀ ਦੇ ਕੁਝ ਖੇਤਰਾਂ ਵਿੱਚ ‘ਸਾਨੂੰ’ ਦੀ ਥਾਂ ‘ਹਮਾਨੂੰ’ ਸੁਣਨ ਨੂੰ ਮਿਲਦਾ ਹੈ।	regional clue	H	F12
+CP017-DF-09	ਪੁਆਧ ਦੇ ਕੁਝ ਇਲਾਕਿਆਂ ਵਿੱਚ ‘ਇਬ’ ਦਾ ਅਰਥ ‘ਹੁਣ’ ਹੈ।	regional clue	H	F12
+CP017-DF-10	ਪੁਆਧੀ ਪੰਜਾਬ ਦੇ ਪੂਰਬੀ ਪਾਸੇ, ਸਤਲੁਜ ਤੇ ਘੱਗਰ ਦੇ ਵਿਚਕਾਰ ਬੋਲੀ ਜਾਂਦੀ ਹੈ।	regional clue	G H	F12
+CP017-EX-0	‘ਮਾਂ’ ਵਿੱਚ ਆ ਦੀ ਧੁਨੀ ਉਚਾਰਦਿਆਂ ਹਵਾ ਨੱਕ ਰਾਹੀਂ ਵੀ ਲੰਘਦੀ ਹੈ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਨਾਸਿਕਤਾ	rule application	S X T	F25
+CP017-EX-1	‘ਗਾਂ’ ਵਿੱਚ ਅੰਤਲੇ ਸਵਰ ਨੂੰ ਨੱਕ ਦੀ ਗੂੰਜ ਨਾਲ ਬੋਲਿਆ ਜਾਂਦਾ ਹੈ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਨਾਸਿਕਤਾ	rule application	S X T	F25
+CP017-EX-10	‘ਕਮਲ’ ਵਿੱਚ ਕ ਬੋਲਣ ਲਈ ਹਵਾ ਦਾ ਰਾਹ ਬੰਦ ਕਰ ਕੇ ਅਚਾਨਕ ਖੋਲ੍ਹਦੇ ਹਾਂ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਡੱਕਵਾਂ ਵਿਅੰਜਨ	rule application	S X T	F25
+CP017-EX-11	‘ਪਲ’ ਵਿੱਚ ਪ ਉਚਾਰਨ ਲਈ ਹੋਠ ਬੰਦ ਕਰ ਕੇ ਹਵਾ ਇਕਦਮ ਛੱਡਦੇ ਹਾਂ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਡੱਕਵਾਂ ਵਿਅੰਜਨ	rule application	S X T	F25
+CP017-EX-12	‘ਘੋੜਾ’ ਵਿੱਚ ‘ਕੋੜਾ’ ਦੇ ਮੁਕਾਬਲੇ ਆਵਾਜ਼ ਦੀ ਉਚਾਈ ਘੱਟ ਹੁੰਦੀ ਹੈ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਸੁਰ	rule application	S X T	F25
+CP017-EX-13	‘ਕੋੜਾ’ ਵਿੱਚ ‘ਘੋੜਾ’ ਨਾਲੋਂ ਪੱਧਰੀ ਆਵਾਜ਼ ਇਸ ਦੇ ਅਰਥ ਨੂੰ ਵੱਖ ਕਰਦੀ ਹੈ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਸੁਰ	rule application	S X T	F25
+CP017-EX-14	‘ਕਿਤਾਬ’ ਵਿੱਚ ਦੂਜੇ ਉਚਾਰਖੰਡ ਨੂੰ ਪਹਿਲੇ ਨਾਲੋਂ ਵੱਧ ਜ਼ੋਰ ਨਾਲ ਬੋਲਿਆ ਗਿਆ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਬਲ	rule application	S X T	F25
+CP017-EX-15	‘ਪਾਣੀ’ ਵਿੱਚ ਬੁਲਾਰੇ ਨੇ ਪਹਿਲੇ ਉਚਾਰਖੰਡ ਉੱਤੇ ਵੱਧ ਜ਼ੋਰ ਦਿੱਤਾ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਬਲ	rule application	S X T	F25
+CP017-EX-2	‘ਹਾਂ’ ਵਿੱਚ ਆ ਦੇ ਉਚਾਰਨ ਵਿੱਚ ਮੂੰਹ ਦੇ ਨਾਲ ਨੱਕ ਦੀ ਵੀ ਵਰਤੋਂ ਹੁੰਦੀ ਹੈ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਨਾਸਿਕਤਾ	rule application	S X T	F25
+CP017-EX-3	‘ਮੀਂਹ’ ਵਿੱਚ ਈ ਦੇ ਨਾਲ ਨੱਕ ਦੀ ਗੂੰਜ ਵੀ ਸੁਣਦੀ ਹੈ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਨਾਸਿਕਤਾ	rule application	S X T	F25
+CP017-EX-4	‘ਸੱਪ’ ਵਿੱਚ ਪ ਦੀ ਧੁਨੀ ਦੁੱਗਣੀ ਉਚਾਰੀ ਜਾਂਦੀ ਹੈ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਦੁੱਤਤਾ	rule application	S X T	F25
+CP017-EX-5	‘ਅੱਖ’ ਵਿੱਚ ਖ ਦਾ ਉਚਾਰਨ ਦੁੱਗਣਾ ਹੈ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਦੁੱਤਤਾ	rule application	S X T	F25
+CP017-EX-6	‘ਸੱਚ’ ਵਿੱਚ ਚ ਨੂੰ ਦੁੱਗਣਾ ਬੋਲਦੇ ਹਾਂ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਦੁੱਤਤਾ	rule application	S X T	F25
+CP017-EX-7	‘ਪੱਕਾ’ ਵਿੱਚ ਕ ਦਾ ਉਚਾਰਨ ਦੁੱਗਣਾ ਹੋਇਆ ਹੈ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਦੁੱਤਤਾ	rule application	S X T	F25
+CP017-EX-8	‘ਸ਼ੇਰ’ ਵਿੱਚ ਪਹਿਲੀ ਧੁਨੀ ਵੇਲੇ ਹਵਾ ਤੰਗ ਰਾਹ ਵਿੱਚੋਂ ਰਗੜ ਖਾਂਦੀ ਹੈ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਰਗੜਵਾਂ ਵਿਅੰਜਨ	rule application	S X T	F25
+CP017-EX-9	‘ਸੇਬ’ ਵਿੱਚ ਸ ਦੀ ਧੁਨੀ ਵਿੱਚ ਹਵਾ ਦਾ ਰਾਹ ਤੰਗ ਹੈ ਪਰ ਪੂਰੀ ਤਰ੍ਹਾਂ ਬੰਦ ਨਹੀਂ। ਦਿੱਤੇ ਵੇਰਵੇ ਅਨੁਸਾਰ ਕਿਹੜਾ ਲੱਛਣ ਜਾਂ ਧੁਨੀ ਵਰਗ ਲਾਗੂ ਹੁੰਦਾ ਹੈ? → ਰਗੜਵਾਂ ਵਿਅੰਜਨ	rule application	S X T	F25
+CP017-LOCAL-0	“ਮੈਂ ਮੇਲਾ ਡਿੱਠਾ।” → ਵੇਖਿਆ	editorial context	D	F18,F19,F30
+CP017-LOCAL-1	“ਉਹ ਕੀ ਅਹਾਂਦਾ ਹੈ?” → ਆਖਦਾ	editorial context	D	F18,F19,F30
+CP017-LOCAL-10	“ਬਾਈ, ਮੇਰੀ ਗੱਲ ਸੁਣ।” → ਭਾਈ	editorial context	F Z	F18,F19,F30
+CP017-LOCAL-11	“ਉਹ ਤੀਮੀਂ ਖੇਤ ਵਿੱਚ ਹੈ।” → ਔਰਤ	editorial context	F	F18,F19,F30
+CP017-LOCAL-12	“ਇਬ ਚੱਲੀਏ।” → ਹੁਣ	editorial context	H	F18,F19,F30
+CP017-LOCAL-13	“ਹਮਾਨੂੰ ਵੀ ਦੱਸੋ।” → ਸਾਨੂੰ	editorial context	H	F18,F19,F30
+CP017-LOCAL-14	“ਉਹ ਕੱਲ੍ਹ ਆਇਆ ਤੀ।” → ਆਇਆ ਸੀ	editorial context	G	F18,F19,F30
+CP017-LOCAL-15	“ਮੁੰਡਾ ਸਕੂਲ ਗਿਆ ਤੀ।” → ਗਿਆ ਸੀ	editorial context	G	F18,F19,F30
+CP017-LOCAL-2	“ਭਾਉ, ਜ਼ਰਾ ਇੱਧਰ ਆ।” → ਭਾਈ	editorial context	D	F18,F19,F30
+CP017-LOCAL-3	“ਕੱਪੜਾ ਧਿੱਪਾ ਹੈ।” → ਭਿੱਜਿਆ	editorial context	D	F18,F19,F30
+CP017-LOCAL-4	“ਮੁੰਡਾ ਘਰ ਸੀਗਾ।” → ਸੀ	editorial context	AA	F18,F19,F30
+CP017-LOCAL-5	“ਕੁੜੀ ਸਕੂਲ ਸੀਗੀ।” → ਸੀ	editorial context	AA	F18,F19,F30
+CP017-LOCAL-6	“ਬੱਚੇ ਗਏ ਹੋਏ ਆ।” → ਹਨ	editorial context	E	F18,F19,F30
+CP017-LOCAL-7	“ਤੁਸੀਂ ਆਏ ਦੇ ਨੀਂ।” → ਹੀ ਨਹੀਂ	editorial context	E	F18,F19,F30
+CP017-LOCAL-8	“ਅਸੀਂ ਤੜਕੇ ਰਵਾਨਾ ਹੋਏ।” → ਸਵੇਰੇ	editorial context	Z AC	F18,F19,F30
+CP017-LOCAL-9	“ਆਥਣ ਨੂੰ ਘਰ ਮੁੜ ਆਈਂ।” → ਸ਼ਾਮ	editorial context	AC	F18,F19,F30
+CP017-MIN-0	ਕਾਲ / ਜਾਲ → ਕ ਤੋਂ ਜ	rule application	N	F20
+CP017-MIN-1	ਦਾਲ / ਤਾਲ → ਦ ਤੋਂ ਤ	rule application	N	F20
+CP017-MIN-10	ਕਰ / ਡਰ → ਕ ਤੋਂ ਡ	rule application	N	F20
+CP017-MIN-11	ਕਲਮ / ਕਸਮ → ਲ ਤੋਂ ਸ	rule application	N	F20
+CP017-MIN-12	ਹਾਲ / ਚਾਲ → ਹ ਤੋਂ ਚ	rule application	N	F20
+CP017-MIN-13	ਸਾਲ / ਦਾਲ → ਸ ਤੋਂ ਦ	rule application	N	F20
+CP017-MIN-14	ਬਲ / ਪਲ → ਬ ਤੋਂ ਪ	rule application	N	F20
+CP017-MIN-15	ਨਾਮ / ਦਾਮ → ਨ ਤੋਂ ਦ	rule application	N	F20
+CP017-MIN-16	ਚਾਰ / ਪਾਰ → ਚ ਤੋਂ ਪ	rule application	N	F20
+CP017-MIN-17	ਰੰਗ / ਜੰਗ → ਰ ਤੋਂ ਜ	rule application	N	F20
+CP017-MIN-18	ਪਾਣੀ / ਰਾਣੀ → ਪ ਤੋਂ ਰ	rule application	N	F20
+CP017-MIN-19	ਦਿਲ / ਤਿਲ → ਦ ਤੋਂ ਤ	rule application	N	F20
+CP017-MIN-2	ਨਾਲ / ਮਾਲ → ਨ ਤੋਂ ਮ	rule application	N	F20
+CP017-MIN-3	ਚਾਲ / ਤਾਲ → ਚ ਤੋਂ ਤ	rule application	N	F20
+CP017-MIN-4	ਹਾਰ / ਤਾਰ → ਹ ਤੋਂ ਤ	rule application	N	F20
+CP017-MIN-5	ਦਾਨ / ਮਾਨ → ਦ ਤੋਂ ਮ	rule application	N	F20
+CP017-MIN-6	ਰਾਤ / ਬਾਤ → ਰ ਤੋਂ ਬ	rule application	N	F20
+CP017-MIN-7	ਮੇਲ / ਤੇਲ → ਮ ਤੋਂ ਤ	rule application	N	F20
+CP017-MIN-8	ਜਲ / ਬਲ → ਜ ਤੋਂ ਬ	rule application	N	F20
+CP017-MIN-9	ਤਨ / ਮਨ → ਤ ਤੋਂ ਮ	rule application	N	F20
+CP017-MOR-0	ਦੁਕਾਨ / ਦੁਕਾਨਾਂ	rule application	M	F26
+CP017-MOR-1	ਰਾਤ / ਰਾਤਾਂ	rule application	M	F26
+CP017-MOR-10	ਕੁਰਸੀ / ਕੁਰਸੀਆਂ	rule application	M	F26
+CP017-MOR-11	ਚਿੱਠੀ / ਚਿੱਠੀਆਂ	rule application	M	F26
+CP017-MOR-2	ਗੱਲ / ਗੱਲਾਂ	rule application	M	F26
+CP017-MOR-3	ਕਿਤਾਬ / ਕਿਤਾਬਾਂ	rule application	M	F26
+CP017-MOR-4	ਕਾਪੀ / ਕਾਪੀਆਂ	rule application	M	F26
+CP017-MOR-5	ਕੁੜੀ / ਕੁੜੀਆਂ	rule application	M	F26
+CP017-MOR-6	ਸੜਕ / ਸੜਕਾਂ	rule application	M	F26
+CP017-MOR-7	ਬੱਸ / ਬੱਸਾਂ	rule application	M	F26
+CP017-MOR-8	ਨਦੀ / ਨਦੀਆਂ	rule application	M	F26
+CP017-MOR-9	ਖੇਡ / ਖੇਡਾਂ	rule application	M	F26
+CP017-OBS-0	“ਇੱਕੋ ਸ਼ਬਦ ਦੇ ਪਹਿਲੇ ਉਚਾਰਖੰਡ ਨੂੰ ਬਾਕੀਆਂ ਨਾਲੋਂ ਵੱਧ ਜ਼ੋਰ ਨਾਲ ਬੋਲਿਆ ਗਿਆ।” → ਉਚਾਰਖੰਡ ਉੱਤੇ ਪੈਣ ਵਾਲਾ ਜ਼ੋਰ ਬਲ ਹੈ।	rule application	S T Y	F31,F32
+CP017-OBS-1	“ਦੂਜੇ ਉਚਾਰਖੰਡ ਨੂੰ ਉਭਾਰਨਾ ਸੀ। ਬੁਲਾਰੇ ਨੇ ਉਸ ਹਿੱਸੇ ਉੱਤੇ ਵਧੇਰੇ ਜ਼ੋਰ ਦਿੱਤਾ।” → ਉਚਾਰਖੰਡ ਉੱਤੇ ਪੈਣ ਵਾਲਾ ਜ਼ੋਰ ਬਲ ਹੈ।	rule application	S T Y	F31,F32
+CP017-OBS-10	“ਬੁਲਾਰੇ ਨੇ ‘ਹਾਂ’ ਦੇ ਆ ਨੂੰ ਨੱਕ ਦੀ ਗੂੰਜ ਨਾਲ ਉਚਾਰਿਆ।” → ਸਵਰ ਵਿੱਚ ਨੱਕ ਦੀ ਗੂੰਜ ਨੂੰ ਨਾਸਿਕਤਾ ਕਹਿੰਦੇ ਹਾਂ।	rule application	S T Y	F31,F32
+CP017-OBS-11	“ਸਵਰ ਦੀ ਲੰਬਾਈ ਤੇ ਪਿੱਚ ਉਹੀ ਰਹੀ ਪਰ ਹਵਾ ਦਾ ਕੁਝ ਹਿੱਸਾ ਨੱਕ ਰਾਹੀਂ ਨਿਕਲਿਆ।” → ਸਵਰ ਵਿੱਚ ਨੱਕ ਦੀ ਗੂੰਜ ਨੂੰ ਨਾਸਿਕਤਾ ਕਹਿੰਦੇ ਹਾਂ।	rule application	S T Y	F31,F32
+CP017-OBS-12	“‘ਪਤਾ’ ਤੋਂ ‘ਪੱਤਾ’ ਬਣਨ ਵੇਲੇ ਤ ਦਾ ਉਚਾਰਨ ਦੁੱਗਣਾ ਹੋਇਆ।” → ਵਿਅੰਜਨ ਦੇ ਦੁੱਗਣੇ ਉਚਾਰਨ ਨੂੰ ਦੁੱਤਤਾ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।	rule application	S T Y	F31,F32
+CP017-OBS-13	“‘ਕੱਚਾ’ ਬੋਲਦਿਆਂ ਚ ਦੀ ਧੁਨੀ ਦੁੱਗਣੀ ਉਚਾਰੀ ਜਾਂਦੀ ਹੈ।” → ਵਿਅੰਜਨ ਦੇ ਦੁੱਗਣੇ ਉਚਾਰਨ ਨੂੰ ਦੁੱਤਤਾ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।	rule application	S T Y	F31,F32
+CP017-OBS-14	“‘ਸੱਤ’ ਵਿੱਚ ਅੱਧਕ ਨੇ ਅਗਲੇ ਵਿਅੰਜਨ ਦੇ ਉਚਾਰਨ ਨੂੰ ਦੁੱਗਣਾ ਕੀਤਾ।” → ਵਿਅੰਜਨ ਦੇ ਦੁੱਗਣੇ ਉਚਾਰਨ ਨੂੰ ਦੁੱਤਤਾ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।	rule application	S T Y	F31,F32
+CP017-OBS-15	“‘ਮਿੱਟੀ’ ਬੋਲਦਿਆਂ ਟ ਦੇ ਉਚਾਰਨ ਦੀ ਮਿਆਦ ਵਧਦੀ ਹੈ।” → ਵਿਅੰਜਨ ਦੇ ਦੁੱਗਣੇ ਉਚਾਰਨ ਨੂੰ ਦੁੱਤਤਾ ਕਿਹਾ ਜਾਂਦਾ ਹੈ।	rule application	S T Y	F31,F32
+CP017-OBS-2	“ਦੋ ਉਚਾਰਖੰਡਾਂ ਦੀ ਲੰਬਾਈ ਇੱਕੋ ਹੈ ਪਰ ਪਹਿਲੇ ਉੱਤੇ ਜ਼ੋਰ ਵੱਧ ਹੈ।” → ਉਚਾਰਖੰਡ ਉੱਤੇ ਪੈਣ ਵਾਲਾ ਜ਼ੋਰ ਬਲ ਹੈ।	rule application	S T Y	F31,F32
+CP017-OBS-3	“ਸ਼ਬਦ ਦਾ ਆਖ਼ਰੀ ਉਚਾਰਖੰਡ ਵੱਧ ਜ਼ੋਰ ਨਾਲ ਸੁਣਾਈ ਦਿੰਦਾ ਹੈ।” → ਉਚਾਰਖੰਡ ਉੱਤੇ ਪੈਣ ਵਾਲਾ ਜ਼ੋਰ ਬਲ ਹੈ।	rule application	S T Y	F31,F32
+CP017-OBS-4	“‘ਘੋੜਾ’ ਅਤੇ ‘ਕੋੜਾ’ ਵਿੱਚ ਆਵਾਜ਼ ਦੀ ਉਚਾਈ ਦਾ ਫ਼ਰਕ ਅਰਥ ਬਦਲ ਦਿੰਦਾ ਹੈ।” → ਆਵਾਜ਼ ਦੀ ਉਚਾਈ ਨਾਲ ਅਰਥ ਵੱਖ ਕਰਨ ਵਾਲਾ ਲੱਛਣ ਸੁਰ ਹੈ।	rule application	S T Y	F31,F32
+CP017-OBS-5	“ਉਚਾਰਨ ਵਿੱਚ ਨੀਵੀਂ, ਪੱਧਰੀ ਤੇ ਉੱਚੀ ਆਵਾਜ਼ ਨਾਲ ਸ਼ਬਦਾਂ ਦਾ ਨਿਖੇੜਾ ਕੀਤਾ ਗਿਆ।” → ਆਵਾਜ਼ ਦੀ ਉਚਾਈ ਨਾਲ ਅਰਥ ਵੱਖ ਕਰਨ ਵਾਲਾ ਲੱਛਣ ਸੁਰ ਹੈ।	rule application	S T Y	F31,F32
+CP017-OBS-6	“ਦੋ ਸ਼ਬਦਾਂ ਦੀ ਪਛਾਣ ਲਈ ਉਨ੍ਹਾਂ ਦੀ ਪਿੱਚ ਦਾ ਉਤਰਾਅ-ਚੜ੍ਹਾਅ ਸੁਣਿਆ ਗਿਆ।” → ਆਵਾਜ਼ ਦੀ ਉਚਾਈ ਨਾਲ ਅਰਥ ਵੱਖ ਕਰਨ ਵਾਲਾ ਲੱਛਣ ਸੁਰ ਹੈ।	rule application	S T Y	F31,F32
+CP017-OBS-7	“‘ਕੋੜਾ’ ਦਾ ਪੱਧਰਾ ਅਤੇ ‘ਕੋਹੜਾ’ ਦਾ ਉੱਚਾ ਉਚਾਰਨ ਦੋ ਅਰਥਾਂ ਨੂੰ ਵੱਖ ਕਰਦਾ ਹੈ।” → ਆਵਾਜ਼ ਦੀ ਉਚਾਈ ਨਾਲ ਅਰਥ ਵੱਖ ਕਰਨ ਵਾਲਾ ਲੱਛਣ ਸੁਰ ਹੈ।	rule application	S T Y	F31,F32
+CP017-OBS-8	“‘ਮਾਂ’ ਦੇ ਅੰਤਲੇ ਸਵਰ ਨੂੰ ਬੋਲਦਿਆਂ ਹਵਾ ਮੂੰਹ ਤੇ ਨੱਕ ਦੋਵਾਂ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ।” → ਸਵਰ ਵਿੱਚ ਨੱਕ ਦੀ ਗੂੰਜ ਨੂੰ ਨਾਸਿਕਤਾ ਕਹਿੰਦੇ ਹਾਂ।	rule application	S T Y	F31,F32
+CP017-OBS-9	“‘ਗਾਂ’ ਦੇ ਅੰਤ ਵਿੱਚ ਵੱਖਰਾ ਨ ਬੋਲਣ ਦੀ ਥਾਂ ਸਵਰ ਵਿੱਚ ਹੀ ਨੱਕ ਦੀ ਗੂੰਜ ਹੈ।” → ਸਵਰ ਵਿੱਚ ਨੱਕ ਦੀ ਗੂੰਜ ਨੂੰ ਨਾਸਿਕਤਾ ਕਹਿੰਦੇ ਹਾਂ।	rule application	S T Y	F31,F32
+CP017-PLC-ਅੰਮ੍ਰਿਤਸਰ	ਅੰਮ੍ਰਿਤਸਰ / ਮਾਝੀ	traditional association	D AB	F10,F11,F13,F14,F19,F28
+CP017-PLC-ਊਧਮਪੁਰ	ਊਧਮਪੁਰ / ਡੋਗਰੀ	traditional association	L	F10,F14
+CP017-PLC-ਕਪੂਰਥਲਾ	ਕਪੂਰਥਲਾ / ਦੁਆਬੀ	traditional association	E AA	F10,F11,F13,F14,F19,F28
+CP017-PLC-ਖਰੜ	ਖਰੜ / ਪੁਆਧੀ	traditional association	G H	F10,F11,F13,F14,F19,F28
+CP017-PLC-ਗੁਰਦਾਸਪੁਰ	ਗੁਰਦਾਸਪੁਰ / ਮਾਝੀ	traditional association	D AB	F10,F11,F13,F14,F19,F28
+CP017-PLC-ਜਲੰਧਰ	ਜਲੰਧਰ / ਦੁਆਬੀ	traditional association	E AA	F10,F11,F13,F14,F19,F28
+CP017-PLC-ਜਿਹਲਮ	ਜਿਹਲਮ / ਪੋਠੋਹਾਰੀ	traditional association	J	F10,F14
+CP017-PLC-ਜੰਮੂ	ਜੰਮੂ / ਡੋਗਰੀ	traditional association	L	F10,F14
+CP017-PLC-ਤਰਨਤਾਰਨ	ਤਰਨਤਾਰਨ / ਮਾਝੀ	traditional association	D AB	F10,F11,F13,F14,F19,F28
+CP017-PLC-ਨਵਾਂਸ਼ਹਿਰ	ਨਵਾਂਸ਼ਹਿਰ / ਦੁਆਬੀ	traditional association	E AA	F10,F11,F13,F14,F19,F28
+CP017-PLC-ਫ਼ਰੀਦਕੋਟ	ਫ਼ਰੀਦਕੋਟ / ਮਲਵਈ	traditional association	Z F	F10,F11,F13,F14,F19,F28
+CP017-PLC-ਬਠਿੰਡਾ	ਬਠਿੰਡਾ / ਮਲਵਈ	traditional association	Z F	F10,F11,F13,F14,F28
+CP017-PLC-ਬਰਨਾਲਾ	ਬਰਨਾਲਾ / ਮਲਵਈ	traditional association	Z F	F10,F11,F13,F14,F19,F28
+CP017-PLC-ਮਾਨਸਾ	ਮਾਨਸਾ / ਮਲਵਈ	traditional association	Z F	F10,F11,F13,F14,F28
+CP017-PLC-ਮੁਕਤਸਰ	ਮੁਕਤਸਰ / ਮਲਵਈ	traditional association	Z F	F10,F11,F13,F14,F19,F28
+CP017-PLC-ਮੁਲਤਾਨ	ਮੁਲਤਾਨ / ਮੁਲਤਾਨੀ	traditional association	K	F10,F14
+CP017-PLC-ਮੋਗਾ	ਮੋਗਾ / ਮਲਵਈ	traditional association	Z F	F10,F11,F13,F14,F19,F28
+CP017-PLC-ਰਾਜਪੁਰਾ	ਰਾਜਪੁਰਾ / ਪੁਆਧੀ	traditional association	G H	F10,F11,F13,F14,F19,F28
+CP017-PLC-ਰਾਵਲਪਿੰਡੀ	ਰਾਵਲਪਿੰਡੀ / ਪੋਠੋਹਾਰੀ	traditional association	J	F10,F14
+CP017-PLC-ਰੋਪੜ	ਰੋਪੜ / ਪੁਆਧੀ	traditional association	G H	F10,F11,F13,F14,F19,F28
+CP017-PLC-ਹੁਸ਼ਿਆਰਪੁਰ	ਹੁਸ਼ਿਆਰਪੁਰ / ਦੁਆਬੀ	traditional association	E AA	F10,F11,F13,F14,F19,F28
+CP017-ROLE-0	ਮਾਤ ਭਾਸ਼ਾ	rule application	O P V	F17
+CP017-ROLE-1	ਮਾਤ ਭਾਸ਼ਾ	rule application	O P V	F17
+CP017-ROLE-10	ਲਿਪੀ	rule application	O P V	F17
+CP017-ROLE-11	ਲਿਪੀ	rule application	O P V	F17
+CP017-ROLE-2	ਸੰਪਰਕ ਭਾਸ਼ਾ	rule application	O P V	F17
+CP017-ROLE-3	ਸੰਪਰਕ ਭਾਸ਼ਾ	rule application	O P V	F17
+CP017-ROLE-4	ਰਾਜ ਭਾਸ਼ਾ	rule application	O P V	F17
+CP017-ROLE-5	ਰਾਜ ਭਾਸ਼ਾ	rule application	O P V	F17
+CP017-ROLE-6	ਟਕਸਾਲੀ ਭਾਸ਼ਾ	rule application	O P V	F17
+CP017-ROLE-7	ਟਕਸਾਲੀ ਭਾਸ਼ਾ	rule application	O P V	F17
+CP017-ROLE-8	ਉਪਭਾਸ਼ਾ	rule application	O P V	F17
+CP017-ROLE-9	ਉਪਭਾਸ਼ਾ	rule application	O P V	F17
+CP017-ROW-1	ਕੰਠੀ ਕ ਖ ਗ ਘ ਙ	group alias	A	F03,F04
+CP017-ROW-2	ਤਾਲਵੀ ਚ ਛ ਜ ਝ ਞ	group alias	A	F03,F04
+CP017-ROW-3	ਉਲਟ-ਜੀਭੀ ਟ ਠ ਡ ਢ ਣ	group alias	A	F03,F04
+CP017-ROW-4	ਦੰਤੀ ਤ ਥ ਦ ਧ ਨ	group alias	A	F03,F04
+CP017-ROW-5	ਹੋਠੀ ਪ ਫ ਬ ਭ ਮ	group alias	A	F03,F04
+CP017-SCRIPT-0	“ਇੱਕ ਪੰਜਾਬੀ ਕਹਾਣੀ ਦੀਆਂ ਗੁਰਮੁਖੀ ਤੇ ਸ਼ਾਹਮੁਖੀ ਵਿੱਚ ਦੋ ਛਾਪਾਂ ਹਨ।” → ਭਾਸ਼ਾ ਇੱਕ ਹੈ ਪਰ ਲਿਪੀਆਂ ਦੋ ਹਨ।	rule application	V D P	F27
+CP017-SCRIPT-1	“ਇੱਕੋ ਪੰਜਾਬੀ ਗੀਤ ਦੇ ਬੋਲ ਪਹਿਲਾਂ ਸ਼ਾਹਮੁਖੀ ਤੇ ਫਿਰ ਗੁਰਮੁਖੀ ਵਿੱਚ ਲਿਖੇ ਹਨ।” → ਭਾਸ਼ਾ ਇੱਕ ਹੈ ਪਰ ਲਿਪੀਆਂ ਦੋ ਹਨ।	rule application	V D P	F27
+CP017-SCRIPT-2	“ਇੱਕ ਪੰਜਾਬੀ ਲੇਖ ਵਿੱਚ ‘ਮਾਂ’ ਦੀ ਥਾਂ ‘ਮਾਤਾ’ ਲਿਖਿਆ ਹੈ।” → ਸ਼ਬਦ ਬਦਲਿਆ ਹੈ ਪਰ ਲਿਪੀ ਉਹੀ ਹੈ।	rule application	V D P	F27
+CP017-SCRIPT-3	“ਪੰਜਾਬੀ ਦੇ ਇੱਕ ਵਾਕ ਵਿੱਚ ‘ਜਲ’ ਦੀ ਥਾਂ ‘ਪਾਣੀ’ ਲਿਖਿਆ ਹੈ।” → ਸ਼ਬਦ ਬਦਲਿਆ ਹੈ ਪਰ ਲਿਪੀ ਉਹੀ ਹੈ।	rule application	V D P	F27
+CP017-SCRIPT-4	“ਇੱਕੋ ਕਹਾਣੀ ਮਾਝੀ ਤੇ ਮਲਵਈ ਵਿੱਚ ਸੁਣਾਈ ਗਈ।” → ਭਾਸ਼ਾ ਦੇ ਖੇਤਰੀ ਰੂਪ ਬਦਲੇ ਹਨ।	rule application	V D P	F27
+CP017-SCRIPT-5	“ਇੱਕ ਗੱਲ ਪਹਿਲਾਂ ਦੁਆਬੀ ਤੇ ਫਿਰ ਪੁਆਧੀ ਵਿੱਚ ਕਹੀ ਗਈ।” → ਭਾਸ਼ਾ ਦੇ ਖੇਤਰੀ ਰੂਪ ਬਦਲੇ ਹਨ।	rule application	V D P	F27
+CP017-SCRIPT-6	“ਇੱਕ ਪੰਜਾਬੀ ਕਵਿਤਾ ਦਾ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਅਨੁਵਾਦ ਕੀਤਾ ਗਿਆ।” → ਭਾਸ਼ਾ ਬਦਲ ਕੇ ਅਰਥ ਪੇਸ਼ ਕੀਤੇ ਹਨ।	rule application	V D P	F27
+CP017-SCRIPT-7	“ਪੰਜਾਬੀ ਭਾਸ਼ਣ ਦਾ ਹਿੰਦੀ ਵਿੱਚ ਅਨੁਵਾਦ ਸੁਣਾਇਆ ਗਿਆ।” → ਭਾਸ਼ਾ ਬਦਲ ਕੇ ਅਰਥ ਪੇਸ਼ ਕੀਤੇ ਹਨ।	rule application	V D P	F27
+CP017-SF-01	ਬ੍ਰਹਮੀ	convention	U	F09
+CP017-SF-02	ਸ਼ਾਹਮੁਖੀ	convention	V	F09
+CP017-SF-03	ਗੁਰਮੁਖੀ	convention	V	F09
+CP017-SF-04	ਦਸ	convention	W X	F09
+CP017-SF-05	ਨੀਵੀਂ, ਪੱਧਰੀ, ਉੱਚੀ	convention	T	F09
+CP017-SF-06	ਨੀਵੀਂ ਅਤੇ ਪੱਧਰੀ	convention	T	F09
+CP017-SF-07	ਕੋਹੜਾ	convention	T	F09
+CP017-SF-08	ਅਖੰਡੀ ਧੁਨੀਆਂ	convention	S	F09
+CP017-SF-09	ਖੰਡੀ ਧੁਨੀਆਂ	convention	S	F09
+CP017-SF-10	ਘ, ਝ, ਢ, ਧ, ਭ	convention	T	F09
+CP017-SND-1-1	ਕ ਅਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ	chart	A B C	F05,F06,F14,F24,F29
+CP017-SND-1-2	ਖ ਅਘੋਸ਼ ਮਹਾਂ-ਪ੍ਰਾਣ	chart	A B C	F05,F06,F14,F24,F29
+CP017-SND-1-3	ਗ ਸਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ	chart	A B C	F05,F06,F14,F24,F29
+CP017-SND-1-5	ਙ ਨਾਸਿਕੀ	chart	A B C	F05,F06,F14
+CP017-SND-2-1	ਚ ਅਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ	chart	A B C	F05,F06,F14,F24,F29
+CP017-SND-2-2	ਛ ਅਘੋਸ਼ ਮਹਾਂ-ਪ੍ਰਾਣ	chart	A B C	F05,F06,F14,F24,F29
+CP017-SND-2-3	ਜ ਸਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ	chart	A B C	F05,F06,F14,F24,F29
+CP017-SND-2-5	ਞ ਨਾਸਿਕੀ	chart	A B C	F05,F06,F14
+CP017-SND-3-1	ਟ ਅਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ	chart	A B C	F05,F06,F14,F24,F29
+CP017-SND-3-2	ਠ ਅਘੋਸ਼ ਮਹਾਂ-ਪ੍ਰਾਣ	chart	A B C	F05,F06,F14,F24,F29
+CP017-SND-3-3	ਡ ਸਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ	chart	A B C	F05,F06,F14,F24,F29
+CP017-SND-3-5	ਣ ਨਾਸਿਕੀ	chart	A B C	F05,F06,F14
+CP017-SND-4-1	ਤ ਅਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ	chart	A B C	F05,F06,F14,F24,F29
+CP017-SND-4-2	ਥ ਅਘੋਸ਼ ਮਹਾਂ-ਪ੍ਰਾਣ	chart	A B C	F05,F06,F14,F24,F29
+CP017-SND-4-3	ਦ ਸਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ	chart	A B C	F05,F06,F14,F24,F29
+CP017-SND-4-5	ਨ ਨਾਸਿਕੀ	chart	A B C	F05,F06,F14
+CP017-SND-5-1	ਪ ਅਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ	chart	A B C	F05,F06,F14,F24,F29
+CP017-SND-5-2	ਫ ਅਘੋਸ਼ ਮਹਾਂ-ਪ੍ਰਾਣ	chart	A B C	F05,F06,F14,F24,F29
+CP017-SND-5-3	ਬ ਸਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ	chart	A B C	F05,F06,F14,F24,F29
+CP017-SND-5-5	ਮ ਨਾਸਿਕੀ	chart	A B C	F05,F06,F14
+CP017-TON-1	ਘ	tone letter	A T	F07
+CP017-TON-2	ਝ	tone letter	A T	F07
+CP017-TON-3	ਢ	tone letter	A T	F07
+CP017-TON-4	ਧ	tone letter	A T	F07
+CP017-TON-5	ਭ	tone letter	A T	F07
+CP017-TRM-ANTAR	ਅੰਤਰਰਾਸ਼ਟਰੀ ਭਾਸ਼ਾ	concept	O	F01,F02
+CP017-TRM-BHAVANSH	ਭਾਵਾਂਸ਼	concept	M	F01,F02
+CP017-TRM-BOUND	ਬੰਧੇਜੀ ਭਾਵਾਂਸ਼	concept	M	F01,F02
+CP017-TRM-CONTACT	ਸੰਪਰਕ ਭਾਸ਼ਾ	concept	P O	F01,F02
+CP017-TRM-DHUNI	ਧੁਨੀ	concept	X	F01,F02
+CP017-TRM-DOUBLE	ਦੁੱਤਤਾ	concept	S	F01,F02
+CP017-TRM-FREE	ਸੁਤੰਤਰ ਭਾਵਾਂਸ਼	concept	M	F01,F02
+CP017-TRM-FRICTION	ਰਗੜਵਾਂ ਵਿਅੰਜਨ	concept	X	F01,F02
+CP017-TRM-LIPI	ਲਿਪੀ	concept	V	F01,F02
+CP017-TRM-MAT	ਮਾਤ ਭਾਸ਼ਾ	concept	O	F01,F02
+CP017-TRM-NASALITY	ਨਾਸਿਕਤਾ	concept	S	F01,F02
+CP017-TRM-NIRARTHAK	ਨਿਰਾਰਥਕ ਸ਼ਬਦ	concept	R	F01,F02
+CP017-TRM-OFFICIAL	ਰਾਜ ਭਾਸ਼ਾ	concept	O	F01,F02
+CP017-TRM-PHONEME	ਧੁਨੀਗ੍ਰਾਮ	concept	N	F01,F02
+CP017-TRM-PIDGIN	ਪਿਜਿਨ ਭਾਸ਼ਾ	concept	P	F01,F02
+CP017-TRM-SARTHAK	ਸਾਰਥਕ ਸ਼ਬਦ	concept	R	F01,F02
+CP017-TRM-STOP	ਡੱਕਵਾਂ ਵਿਅੰਜਨ	concept	X	F01,F02
+CP017-TRM-STRESS	ਬਲ	concept	S Y	F01,F02
+CP017-TRM-SVAR	ਸਵਰ	concept	X	F01,F02
+CP017-TRM-SYLLABLE	ਉਚਾਰਖੰਡ	concept	Y	F01,F02
+CP017-TRM-TADBHAV	ਤਦਭਵ ਸ਼ਬਦ	concept	Q	F01,F02
+CP017-TRM-TAKSALI	ਟਕਸਾਲੀ ਭਾਸ਼ਾ	concept	P	F01,F02
+CP017-TRM-TATSAM	ਤਤਸਮ ਸ਼ਬਦ	concept	Q	F01,F02
+CP017-TRM-TONE	ਸੁਰ	concept	S T	F01,F02
+CP017-TRM-UPBHASHA	ਉਪਭਾਸ਼ਾ	concept	D P	F01,F02
+CP017-TRM-VAK	ਵਾਕ	concept	R	F01,F02
+CP017-TRM-VIAKARAN	ਵਿਆਕਰਨ	concept	R	F01,F02
+CP017-TRM-VIANJAN	ਵਿਅੰਜਨ	concept	X	F01,F02
+CP017-VOW-1	ਅ / ਲਘੂ	vowel	W X	F08
+CP017-VOW-10	ਔ / ਦੀਰਘ	vowel	W X	F08
+CP017-VOW-2	ਇ / ਲਘੂ	vowel	W X	F08
+CP017-VOW-3	ਉ / ਲਘੂ	vowel	W X	F08
+CP017-VOW-4	ਆ / ਦੀਰਘ	vowel	W X	F08
+CP017-VOW-5	ਈ / ਦੀਰਘ	vowel	W X	F08
+CP017-VOW-6	ਊ / ਦੀਰਘ	vowel	W X	F08
+CP017-VOW-7	ਏ / ਦੀਰਘ	vowel	W X	F08
+CP017-VOW-8	ਐ / ਦੀਰਘ	vowel	W X	F08
+CP017-VOW-9	ਓ / ਦੀਰਘ	vowel	W X	F08
+CP017-WORD-0-0	ਕਣਕ → ਕ / ਕੰਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-0-0-1	ਕਾਗਜ਼ → ਕ / ਕੰਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-0-0-2	ਕੁੜੀ → ਕ / ਕੰਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-0-0-3	ਕਿਤਾਬ → ਕ / ਕੰਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-0-0-4	ਕੰਧ → ਕ / ਕੰਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-0-1	ਖੇਤ → ਖ / ਕੰਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-0-1-1	ਖੰਭ → ਖ / ਕੰਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-0-1-2	ਖੂਹ → ਖ / ਕੰਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-0-1-3	ਖੇਡ → ਖ / ਕੰਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-0-1-4	ਖਿੜਕੀ → ਖ / ਕੰਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-0-2	ਗਾਂ → ਗ / ਕੰਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-0-2-1	ਗੱਡੀ → ਗ / ਕੰਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-0-2-2	ਗੁੜ → ਗ / ਕੰਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-0-2-3	ਗੇਂਦ → ਗ / ਕੰਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-0-2-4	ਗੋਭੀ → ਗ / ਕੰਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-0-3	ਘਰ → ਘ / ਕੰਠੀ	rule application	A T	F21,F23
+CP017-WORD-0-3-1	ਘੜੀ → ਘ / ਕੰਠੀ	rule application	A T	F21,F23
+CP017-WORD-0-3-2	ਘੋੜਾ → ਘ / ਕੰਠੀ	rule application	A T	F21,F23
+CP017-WORD-0-3-3	ਘਾਹ → ਘ / ਕੰਠੀ	rule application	A T	F21,F23
+CP017-WORD-0-3-4	ਘੜਾ → ਘ / ਕੰਠੀ	rule application	A T	F21,F23
+CP017-WORD-1-0	ਚਾਹ → ਚ / ਤਾਲਵੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-1-0-1	ਚਮਚਾ → ਚ / ਤਾਲਵੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-1-0-2	ਚੰਦ → ਚ / ਤਾਲਵੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-1-0-3	ਚਿੜੀ → ਚ / ਤਾਲਵੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-1-0-4	ਚਾਵਲ → ਚ / ਤਾਲਵੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-1-1	ਛੱਤ → ਛ / ਤਾਲਵੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-1-1-1	ਛਾਂ → ਛ / ਤਾਲਵੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-1-1-2	ਛੜੀ → ਛ / ਤਾਲਵੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-1-1-3	ਛਿਲਕਾ → ਛ / ਤਾਲਵੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-1-1-4	ਛੋਲਾ → ਛ / ਤਾਲਵੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-1-2	ਜਲ → ਜ / ਤਾਲਵੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-1-2-1	ਜੰਗਲ → ਜ / ਤਾਲਵੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-1-2-2	ਜੁੱਤੀ → ਜ / ਤਾਲਵੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-1-2-3	ਜਹਾਜ਼ → ਜ / ਤਾਲਵੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-1-2-4	ਜਾਲ → ਜ / ਤਾਲਵੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-1-3	ਝੰਡਾ → ਝ / ਤਾਲਵੀ	rule application	A T	F21,F23
+CP017-WORD-1-3-1	ਝੀਲ → ਝ / ਤਾਲਵੀ	rule application	A T	F21,F23
+CP017-WORD-1-3-2	ਝੂਲਾ → ਝ / ਤਾਲਵੀ	rule application	A T	F21,F23
+CP017-WORD-1-3-3	ਝਾੜੂ → ਝ / ਤਾਲਵੀ	rule application	A T	F21,F23
+CP017-WORD-1-3-4	ਝਰਨਾ → ਝ / ਤਾਲਵੀ	rule application	A T	F21,F23
+CP017-WORD-2-0	ਟੋਕਰੀ → ਟ / ਉਲਟ-ਜੀਭੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-2-0-1	ਟਾਹਣੀ → ਟ / ਉਲਟ-ਜੀਭੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-2-0-2	ਟਮਾਟਰ → ਟ / ਉਲਟ-ਜੀਭੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-2-0-3	ਟੋਪੀ → ਟ / ਉਲਟ-ਜੀਭੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-2-0-4	ਟਾਪੂ → ਟ / ਉਲਟ-ਜੀਭੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-2-1	ਠੰਢ → ਠ / ਉਲਟ-ਜੀਭੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-2-1-1	ਠੰਢਾ → ਠ / ਉਲਟ-ਜੀਭੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-2-1-2	ਠੋਕਰ → ਠ / ਉਲਟ-ਜੀਭੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-2-1-3	ਠੇਲਾ → ਠ / ਉਲਟ-ਜੀਭੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-2-1-4	ਠਿਕਾਣਾ → ਠ / ਉਲਟ-ਜੀਭੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-2-2	ਡੱਬਾ → ਡ / ਉਲਟ-ਜੀਭੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-2-2-1	ਡਾਕ → ਡ / ਉਲਟ-ਜੀਭੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-2-2-2	ਡੋਰੀ → ਡ / ਉਲਟ-ਜੀਭੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-2-2-3	ਡੰਡਾ → ਡ / ਉਲਟ-ਜੀਭੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-2-2-4	ਡੱਡੂ → ਡ / ਉਲਟ-ਜੀਭੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-2-3	ਢੋਲ → ਢ / ਉਲਟ-ਜੀਭੀ	rule application	A T	F21,F23
+CP017-WORD-2-3-1	ਢੱਕਣ → ਢ / ਉਲਟ-ਜੀਭੀ	rule application	A T	F21,F23
+CP017-WORD-2-3-2	ਢਾਲ → ਢ / ਉਲਟ-ਜੀਭੀ	rule application	A T	F21,F23
+CP017-WORD-2-3-3	ਢੇਰ → ਢ / ਉਲਟ-ਜੀਭੀ	rule application	A T	F21,F23
+CP017-WORD-2-3-4	ਢਲਾਣ → ਢ / ਉਲਟ-ਜੀਭੀ	rule application	A T	F21,F23
+CP017-WORD-3-0	ਤਾਰ → ਤ / ਦੰਤੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-3-0-1	ਤੋਤਾ → ਤ / ਦੰਤੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-3-0-2	ਤਿਤਲੀ → ਤ / ਦੰਤੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-3-0-3	ਤਾਰਾ → ਤ / ਦੰਤੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-3-0-4	ਤਸਵੀਰ → ਤ / ਦੰਤੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-3-1	ਥਾਲ → ਥ / ਦੰਤੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-3-1-1	ਥੈਲਾ → ਥ / ਦੰਤੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-3-1-2	ਥਾਲੀ → ਥ / ਦੰਤੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-3-1-3	ਥਾਂ → ਥ / ਦੰਤੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-3-1-4	ਥਾਪ → ਥ / ਦੰਤੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-3-2	ਦਾਲ → ਦ / ਦੰਤੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-3-2-1	ਦੁੱਧ → ਦ / ਦੰਤੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-3-2-2	ਦਿਨ → ਦ / ਦੰਤੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-3-2-3	ਦੀਵਾ → ਦ / ਦੰਤੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-3-2-4	ਦਰਿਆ → ਦ / ਦੰਤੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-3-3	ਧਾਗਾ → ਧ / ਦੰਤੀ	rule application	A T	F21,F23
+CP017-WORD-3-3-1	ਧੁੱਪ → ਧ / ਦੰਤੀ	rule application	A T	F21,F23
+CP017-WORD-3-3-2	ਧਰਤੀ → ਧ / ਦੰਤੀ	rule application	A T	F21,F23
+CP017-WORD-3-3-3	ਧਨ → ਧ / ਦੰਤੀ	rule application	A T	F21,F23
+CP017-WORD-3-3-4	ਧੂੰਆਂ → ਧ / ਦੰਤੀ	rule application	A T	F21,F23
+CP017-WORD-4-0	ਪਾਣੀ → ਪ / ਹੋਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-4-0-1	ਪੱਤਾ → ਪ / ਹੋਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-4-0-2	ਪਿੰਡ → ਪ / ਹੋਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-4-0-3	ਪਹਾੜ → ਪ / ਹੋਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-4-0-4	ਪਤੰਗ → ਪ / ਹੋਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-4-1	ਫਲ → ਫ / ਹੋਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-4-1-1	ਫੁੱਲ → ਫ / ਹੋਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-4-1-2	ਫੱਟੀ → ਫ / ਹੋਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-4-1-3	ਫੁਲਕਾ → ਫ / ਹੋਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-4-1-4	ਫੁਹਾਰ → ਫ / ਹੋਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-4-2	ਬਾਗ਼ → ਬ / ਹੋਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-4-2-1	ਬੱਚਾ → ਬ / ਹੋਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-4-2-2	ਬੱਦਲ → ਬ / ਹੋਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-4-2-3	ਬੂਟਾ → ਬ / ਹੋਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-4-2-4	ਬੱਕਰੀ → ਬ / ਹੋਠੀ	rule application	A B C	F21,F22,F23
+CP017-WORD-4-3	ਭਰਾ → ਭ / ਹੋਠੀ	rule application	A T	F21,F23
+CP017-WORD-4-3-1	ਭੈਣ → ਭ / ਹੋਠੀ	rule application	A T	F21,F23
+CP017-WORD-4-3-2	ਭਾਰ → ਭ / ਹੋਠੀ	rule application	A T	F21,F23
+CP017-WORD-4-3-3	ਭੋਜਨ → ਭ / ਹੋਠੀ	rule application	A T	F21,F23
+CP017-WORD-4-3-4	ਭੁੱਖ → ਭ / ਹੋਠੀ	rule application	A T	F21,F23
+PUN-001-CP017-PHONETICS-A001	ਨਾਸਿਕ ਵਿਅੰਜਨ	rule application	A B C X	F15,F16
+PUN-001-CP017-PHONETICS-A002	ਸਵਰ	rule application	A B C X	F15,F16
+PUN-001-CP017-PHONETICS-A003	ਅਲਪ-ਪ੍ਰਾਣ	rule application	A B C X	F15,F16
+PUN-001-CP017-PHONETICS-A004	ਮਹਾਂ-ਪ੍ਰਾਣ	rule application	A B C X	F15,F16
+PUN-001-CP017-PHONETICS-A005	ਸਘੋਸ਼	rule application	A B C X	F15,F16
+PUN-001-CP017-PHONETICS-A006	ਅਘੋਸ਼	rule application	A B C X	F15,F16
+PUN-001-CP017-PHONETICS-A007	ਰਗੜਵਾਂ ਵਿਅੰਜਨ	rule application	A B C X	F15,F16
+PUN-001-CP017-PHONETICS-A008	ਡੱਕਵਾਂ ਵਿਅੰਜਨ	rule application	A B C X	F15,F16
+PUN-001-CP017-PHONETICS-A009	ਨਾਸਿਕਤਾ	rule application	S T Y	F15,F16
+PUN-001-CP017-PHONETICS-A010	ਦੁੱਤਤਾ	rule application	S T Y	F15,F16
+PUN-001-CP017-PHONETICS-A011	ਸੁਰ	rule application	S T Y	F15,F16
+PUN-001-CP017-PHONETICS-A012	ਬਲ	rule application	S T Y	F15,F16

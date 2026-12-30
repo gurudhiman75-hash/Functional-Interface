@@ -4,9 +4,7 @@ Manual editorial review remains required before Question Bank approval.
 
 ## Coverage
 
-The earlier checkpoint counted 910 questions plus 24 supplemental questions.
-F15 and F16 now live here. The 32 families supply 913 distinct stems, including
-397 in F17–F32. Option permutations do not increase capacity.
+The 32 families supply 1,258 distinct stems, up from 913. The 316 source records include 100 word examples. See the [audit ledger](CP017-AUDIT.tsv) and [reference notes](CP017-SOURCES.md). F24 counts a consonant pair once regardless of order. Old seeds may resolve to different prompts. No saved questions are rewritten.
 
 | Families | Exercise | Questions in family order |
 | --- | --- | --- |
@@ -17,7 +15,7 @@ F15 and F16 now live here. The 32 families supply 913 distinct stems, including
 | F13–14 | Match places in order and evaluate two claims | 72, 80 |
 | F15–16 | Recognize one or two phonetic features | 12, 24 |
 | F17–19 | Language roles, standard equivalents and regional usage | 12, 16, 16 |
-| F20–24 | Contrast words, identify articulators and compare sounds | 20, 20, 15, 60, 60 |
+| F20–24 | Contrast words, identify articulators and compare sounds | 20, 100, 75, 220, 105 |
 | F25–27 | Features in context, morphemes and writing systems | 16, 12, 8 |
 | F28–30 | Incorrect regional pair, three claims and paired readings | 32, 30, 32 |
 | F31–32 | Interpret single and paired speech observations | 16, 32 |
@@ -25,7 +23,7 @@ F15 and F16 now live here. The 32 families supply 913 distinct stems, including
 F13 previously used six answer orders across 216 prompts. Each of the 24
 orders now occurs three times. F14 previously reused each pair of premises
 under four truth patterns. It now uses 80 different pairs once each.
-The other families together grew from 318 to 761 prompts.
+Studio tests cover mixed replay and all 32 family selectors through exhaustion.
 
 ## Editorial boundaries
 
