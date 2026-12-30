@@ -95,42 +95,57 @@ const initials=[
   ["ਟੋਕਰੀ","ਠੰਢ","ਡੱਬਾ","ਢੋਲ"],["ਤਾਰ","ਥਾਲ","ਦਾਲ","ਧਾਗਾ"],
   ["ਪਾਣੀ","ਫਲ","ਬਾਗ਼","ਭਰਾ"],
 ] as const;
-const locations=initials.flatMap((words,r)=>words.slice(0,4).map((w,c)=>{
+// Each set follows the five traditional rows. Keep the existing set first.
+const wordSets=[
+  initials,
+  [["ਕਾਗਜ਼","ਖੰਭ","ਗੱਡੀ","ਘੜੀ"],["ਚਮਚਾ","ਛਾਂ","ਜੰਗਲ","ਝੀਲ"],
+   ["ਟਾਹਣੀ","ਠੰਢਾ","ਡਾਕ","ਢੱਕਣ"],["ਤੋਤਾ","ਥੈਲਾ","ਦੁੱਧ","ਧੁੱਪ"],["ਪੱਤਾ","ਫੁੱਲ","ਬੱਚਾ","ਭੈਣ"]],
+  [["ਕੁੜੀ","ਖੂਹ","ਗੁੜ","ਘੋੜਾ"],["ਚੰਦ","ਛੜੀ","ਜੁੱਤੀ","ਝੂਲਾ"],
+   ["ਟਮਾਟਰ","ਠੋਕਰ","ਡੋਰੀ","ਢਾਲ"],["ਤਿਤਲੀ","ਥਾਲੀ","ਦਿਨ","ਧਰਤੀ"],["ਪਿੰਡ","ਫੱਟੀ","ਬੱਦਲ","ਭਾਰ"]],
+  [["ਕਿਤਾਬ","ਖੇਡ","ਗੇਂਦ","ਘਾਹ"],["ਚਿੜੀ","ਛਿਲਕਾ","ਜਹਾਜ਼","ਝਾੜੂ"],
+   ["ਟੋਪੀ","ਠੇਲਾ","ਡੰਡਾ","ਢੇਰ"],["ਤਾਰਾ","ਥਾਂ","ਦੀਵਾ","ਧਨ"],["ਪਹਾੜ","ਫੁਲਕਾ","ਬੂਟਾ","ਭੋਜਨ"]],
+  [["ਕੰਧ","ਖਿੜਕੀ","ਗੋਭੀ","ਘੜਾ"],["ਚਾਵਲ","ਛੋਲਾ","ਜਾਲ","ਝਰਨਾ"],
+   ["ਟਾਪੂ","ਠਿਕਾਣਾ","ਡੱਡੂ","ਢਲਾਣ"],["ਤਸਵੀਰ","ਥਾਪ","ਦਰਿਆ","ਧੂੰਆਂ"],["ਪਤੰਗ","ਫੁਹਾਰ","ਬੱਕਰੀ","ਭੁੱਖ"]],
+] as const;
+const words=wordSets.flatMap((set,k)=>set.flatMap((row,r)=>row.map((w,c)=>({
+  w,r,c,id:k===0?`CP017-WORD-${r}-${c}`:`CP017-WORD-${r}-${c}-${k}`,
+}))));
+const locations=words.map(({w,r,c,id})=>{
   const row=SOUND_ROWS[r]!;
   return item(`‘${w}’ ਦੀ ਪਹਿਲੀ ਧੁਨੀ ਬੋਲਣ ਵੇਲੇ ਉਚਾਰਨ ਅੰਗਾਂ ਦੀ ਕਿਹੜੀ ਹਰਕਤ ਹੁੰਦੀ ਹੈ?`,
     PLACE_NOTES[r]!,PLACE_NOTES.filter((_,j)=>r!==j),
     `‘${w}’ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ‘${row.letters[c]}’ ਹੈ। ਇਹ ${row.placePa} ਧੁਨੀ ਹੈ। ਇਸ ਦੇ ਉਚਾਰਨ ਵੇਲੇ ${PLACE_NOTES[r]}।`,
-    `CP017-WORD-${r}-${c}`);
-}));
-const diagnosis=initials.flatMap((words,r)=>words.slice(0,3).map((w,c)=>{
+    id);
+});
+const diagnosis=words.filter(({c})=>c<3).map(({w,r,c,id})=>{
   const k=SOUND_KINDS[c]!;
   return item(`‘${w}’ ਸ਼ਬਦ ਦੇ ਪਹਿਲੇ ਵਿਅੰਜਨ ਨੂੰ ਘੋਸ਼ ਅਤੇ ਪ੍ਰਾਣ ਅਨੁਸਾਰ ਕਿਵੇਂ ਵੰਡੋਗੇ?`,
     k.namePa,[...SOUND_KINDS.slice(0,3).filter(x=>x!==k).map(x=>x.namePa),"ਸਵਰ"],
     `‘${w}’ ਦੀ ਪਹਿਲੀ ਧੁਨੀ ‘${SOUND_ROWS[r]!.letters[c]}’ ਹੈ। ${k.whyPa}। ਇਸ ਲਈ ਇਹ ${k.namePa} ਹੈ।`,
-    `CP017-WORD-${r}-${c}`);
-}));
-const combined=locations.flatMap((a,i)=>[1,5,9].map(step=>{
-  const j=(i+step)%locations.length;
-  const r=Math.floor(i/4),s=Math.floor(j/4);
+    id);
+});
+// Preserve the first 60 pairs. New sets contrast two different places per word.
+const combined=locations.flatMap((a,i)=>(i<20?[1,5,9]:[5,9]).map(step=>{
+  const j=i-i%20+(i+step)%20;
+  const r=words[i]!.r,s=words[j]!.r;
   const b=locations[j]!;
   const key=SOUND_ROWS[r]!.placePa,other=SOUND_ROWS[s]!.placePa;
   const x=SOUND_ROWS[(r+1)%5]!.placePa,y=SOUND_ROWS[(s+2)%5]!.placePa;
-  return item(`‘${initials[r]![i%4]}’ ਅਤੇ ‘${initials[s]![j%4]}’ ਦੀਆਂ ਪਹਿਲੀਆਂ ਧੁਨੀਆਂ ਦੇ ਉਚਾਰਨ ਸਥਾਨ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।`,
+  return item(`‘${words[i]!.w}’ ਅਤੇ ‘${words[j]!.w}’ ਦੀਆਂ ਪਹਿਲੀਆਂ ਧੁਨੀਆਂ ਦੇ ਉਚਾਰਨ ਸਥਾਨ ਕ੍ਰਮਵਾਰ ਚੁਣੋ।`,
     pair(key,other),[pair(x,other),pair(key,y),pair(x,y)],
     `1. ${a.explanation}\n2. ${b.explanation}`,...a.authorityIds,...b.authorityIds);
 }));
-const contrasts=SOUND_ROWS.flatMap((row,r)=>SOUND_ROWS.flatMap((other,j)=>{
-  if(j===r)return [];
-  return [0,1,2].map(c=>{
-    const d=(c+j+2*r)%3;
+// Compare each unordered pair once, including contrasts within the same place.
+const sounds=SOUND_ROWS.flatMap((row,r)=>[0,1,2].map(c=>({row,r,c})));
+const contrasts=sounds.flatMap(({row,r,c},i)=>
+  sounds.slice(i+1).map(({row:other,r:j,c:d})=>{
     const left=row.letters[c]!,right=other.letters[d]!;
     const a=SOUND_KINDS[c]!,b=SOUND_KINDS[d]!;
     return item(`‘${left}’ ਅਤੇ ‘${right}’ ਲਈ ਘੋਸ਼ ਤੇ ਪ੍ਰਾਣ ਦਾ ਸਹੀ ਮੇਲ ਕਿਹੜਾ ਹੈ?`,pair(a.namePa,b.namePa),
       [pair(SOUND_KINDS[(c+1)%3]!.namePa,b.namePa),pair(a.namePa,SOUND_KINDS[(d+2)%3]!.namePa),pair(SOUND_KINDS[(c+1)%3]!.namePa,SOUND_KINDS[(d+2)%3]!.namePa)],
       `‘${left}’ ${a.namePa} ਹੈ। ${a.whyPa}।\n‘${right}’ ${b.namePa} ਹੈ। ${b.whyPa}।`,
       `CP017-SND-${r+1}-${c+1}`,`CP017-SND-${j+1}-${d+1}`);
-  });
-}));
+  }));
 const examples=[
   ["ਮਾਂ","ਆ ਦੀ ਧੁਨੀ ਉਚਾਰਦਿਆਂ ਹਵਾ ਨੱਕ ਰਾਹੀਂ ਵੀ ਲੰਘਦੀ ਹੈ",8],
   ["ਗਾਂ","ਅੰਤਲੇ ਸਵਰ ਨੂੰ ਨੱਕ ਦੀ ਗੂੰਜ ਨਾਲ ਬੋਲਿਆ ਜਾਂਦਾ ਹੈ",8],

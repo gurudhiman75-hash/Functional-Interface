@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { PLACE_NOTES, DIALECT_FACTS, DIALECTS, LONG_VOWELS, SHORT_VOWELS, SOUND_ROWS, TERMS } from "./CP017-authorities";
-import { CP017_CAPACITY, CP017_FAMILIES } from "./engine";
+import { CP017_AUTHORITY_COUNT, CP017_CAPACITY, CP017_FAMILIES } from "./engine";
 import { checkEveryQuestion } from "../exhaustive-check";
 
 assert.equal(new Set(SOUND_ROWS.flatMap((r) => r.letters)).size, 25);
@@ -55,7 +55,7 @@ for (const q of all) {
 }
 
 assert.equal(CP017_FAMILIES.length,32);
-assert.equal(CP017_CAPACITY,913);
+assert.equal(CP017_CAPACITY,1258);
 assert.equal(new Set(all.map(q=>q.stem.normalize("NFC").replace(/\s+/gu," "))).size,all.length);
 const slots=[0,0,0,0], groups=new Set<string>(), orders=new Set<string>(), claims=new Set<string>();
 const labels=["ਅਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ","ਅਘੋਸ਼ ਮਹਾਂ-ਪ੍ਰਾਣ","ਸਘੋਸ਼ ਅਲਪ-ਪ੍ਰਾਣ","ਸੁਰ","ਨਾਸਿਕੀ"];
@@ -126,4 +126,37 @@ assert.equal(groups.size,26);
 assert.equal(orders.size,24);
 assert.equal(claims.size,80);
 
+
+
+// Independent school classification. A reversed pair is the same comparison.
+const chart=["ਕਖਗਘ","ਚਛਜਝ","ਟਠਡਢ","ਤਥਦਧ","ਪਫਬਭ"];
+const targets=chart.flatMap(row=>Array.from(row.slice(0,3)));
+const pairs=new Set<string>(),wordPairs=new Set<string>(),counts=new Map<string,number>();
+for(const q of all){
+  const id=q.metadata.familyId;
+  if(!["F21","F22","F23","F24"].includes(id))continue;
+  const words=Array.from(q.stem.matchAll(/‘([^’]+)’/gu),m=>m[1]!);
+  const answer=q.options[q.correctIndex]!;
+  const places=words.map(w=>chart.findIndex(row=>row.includes(w[0]!)));
+  assert(places.every(r=>r>=0));
+  const kinds=words.map((w,i)=>chart[places[i]!]!.indexOf(w[0]!));
+  if(id==="F21"){
+    counts.set(words[0]![0]!,1+(counts.get(words[0]![0]!)??0));
+    assert.equal(answer,PLACE_NOTES[places[0]!]);
+  }else if(id==="F23"){
+    wordPairs.add(words.sort().join("|"));
+    assert.equal(answer,places.map(r=>["ਕੰਠੀ","ਤਾਲਵੀ","ਉਲਟ-ਜੀਭੀ","ਦੰਤੀ","ਹੋਠੀ"][r]).join(" / "));
+  }else{
+    assert(kinds.every(c=>c>=0&&c<3));
+    assert.equal(answer,kinds.map(c=>labels[c]).join(" / "));
+    if(id==="F24")pairs.add(words.sort().join("|"));
+  }
+}
+for(const letter of chart.join(""))assert.equal(counts.get(letter),5);
+assert.equal(wordPairs.size,220);
+assert.equal(pairs.size,105);
+for(const [i,a] of targets.entries())for(const b of targets.slice(i+1))
+  assert(pairs.has([a,b].sort().join("|")));
+assert.equal(CP017_AUTHORITY_COUNT,316);
+assert.equal(new Set(all.flatMap(q=>q.metadata.authorityIds)).size,321);
 console.log(`CP017 passed: ${all.length} questions in ${CP017_FAMILIES.length} families`);
