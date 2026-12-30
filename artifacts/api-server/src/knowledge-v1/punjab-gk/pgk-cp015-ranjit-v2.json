@@ -1,0 +1,4523 @@
+[
+  {
+    "id": 101,
+    "ql": 98,
+    "difficulty": "Easy",
+    "sources": [
+      "001"
+    ],
+    "aliases": [
+      "001"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Maharaja Ranjit Singh was born in which year?",
+      "options": [
+        "1765",
+        "1780",
+        "1799",
+        "1801"
+      ],
+      "explanation": "Maharaja Ranjit Singh was born in 1780. He later rose from the Sukerchakia Misl to establish a kingdom centred at Lahore."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह का जन्म किस वर्ष हुआ?",
+      "options": [
+        "1765",
+        "1780",
+        "1799",
+        "1801"
+      ],
+      "explanation": "महाराजा रणजीत सिंह का जन्म 1780 में हुआ। बाद में उन्होंने शुकरचकिया मिसल से उभरकर लाहौर केंद्रित राज्य स्थापित किया।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦਾ ਜਨਮ ਕਿਹੜੇ ਸਾਲ ਹੋਇਆ?",
+      "options": [
+        "1765",
+        "1780",
+        "1799",
+        "1801"
+      ],
+      "explanation": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦਾ ਜਨਮ 1780 ਵਿੱਚ ਹੋਇਆ। ਬਾਅਦ ਵਿੱਚ ਉਹ ਸ਼ੁਕਰਚੱਕੀਆ ਮਿਸਲ ਤੋਂ ਉਭਰ ਕੇ ਲਾਹੌਰ ਕੇਂਦਰਿਤ ਰਾਜ ਦੇ ਹਾਕਮ ਬਣੇ।"
+    }
+  },
+  {
+    "id": 102,
+    "ql": 98,
+    "difficulty": "Easy",
+    "sources": [
+      "002"
+    ],
+    "aliases": [
+      "002"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Where was Maharaja Ranjit Singh born?",
+      "options": [
+        "Lahore",
+        "Multan",
+        "Amritsar",
+        "Gujranwala"
+      ],
+      "explanation": "Ranjit Singh was born at Gujranwala in 1780. Gujranwala was an important centre of the Sukerchakia Misl."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह का जन्म कहाँ हुआ?",
+      "options": [
+        "लाहौर",
+        "मुल्तान",
+        "अमृतसर",
+        "गुजरांवाला"
+      ],
+      "explanation": "रणजीत सिंह का जन्म 1780 में गुजरांवाला में हुआ। गुजरांवाला शुकरचकिया मिसल का महत्त्वपूर्ण केंद्र था।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦਾ ਜਨਮ ਕਿੱਥੇ ਹੋਇਆ?",
+      "options": [
+        "ਲਾਹੌਰ",
+        "ਮੁਲਤਾਨ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਗੁਜਰਾਂਵਾਲਾ"
+      ],
+      "explanation": "ਰਣਜੀਤ ਸਿੰਘ ਦਾ ਜਨਮ 1780 ਵਿੱਚ ਗੁਜਰਾਂਵਾਲਾ ਵਿੱਚ ਹੋਇਆ। ਗੁਜਰਾਂਵਾਲਾ ਸ਼ੁਕਰਚੱਕੀਆ ਮਿਸਲ ਦਾ ਅਹਿਮ ਕੇਂਦਰ ਸੀ।"
+    }
+  },
+  {
+    "id": 103,
+    "ql": 98,
+    "difficulty": "Easy",
+    "sources": [
+      "003"
+    ],
+    "aliases": [
+      "003"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who was the father of Maharaja Ranjit Singh?",
+      "options": [
+        "Mahan Singh",
+        "Charat Singh",
+        "Jassa Singh Ahluwalia",
+        "Nawab Kapur Singh"
+      ],
+      "explanation": "Mahan Singh was the father of Ranjit Singh. He headed the Sukerchakia Misl before Ranjit Singh succeeded to its leadership."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह के पिता कौन थे?",
+      "options": [
+        "महान सिंह",
+        "चढ़त सिंह",
+        "जस्सा सिंह आहलूवालिया",
+        "नवाब कपूर सिंह"
+      ],
+      "explanation": "महान सिंह रणजीत सिंह के पिता थे। रणजीत सिंह से पहले वे शुकरचकिया मिसल के प्रमुख थे।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਪਿਤਾ ਕੌਣ ਸਨ?",
+      "options": [
+        "ਮਹਾਂ ਸਿੰਘ",
+        "ਚੜ੍ਹਤ ਸਿੰਘ",
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+        "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਮਹਾਂ ਸਿੰਘ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਪਿਤਾ ਸਨ। ਰਣਜੀਤ ਸਿੰਘ ਤੋਂ ਪਹਿਲਾਂ ਉਹ ਸ਼ੁਕਰਚੱਕੀਆ ਮਿਸਲ ਦੇ ਮੁਖੀ ਸਨ।"
+    }
+  },
+  {
+    "id": 104,
+    "ql": 98,
+    "difficulty": "Easy",
+    "sources": [
+      "004"
+    ],
+    "aliases": [
+      "004"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Ranjit Singh belonged to which Sikh Misl?",
+      "options": [
+        "Bhangi Misl",
+        "Ramgarhia Misl",
+        "Sukerchakia Misl",
+        "Ahluwalia Misl"
+      ],
+      "explanation": "Ranjit Singh belonged to the Sukerchakia Misl. His father Mahan Singh had led the same misl before him."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह किस सिख मिसल से संबंधित थे?",
+      "options": [
+        "भंगी मिसल",
+        "रामगढ़िया मिसल",
+        "शुकरचकिया मिसल",
+        "आहलूवालिया मिसल"
+      ],
+      "explanation": "रणजीत सिंह शुकरचकिया मिसल से संबंधित थे। उनके पिता महान सिंह भी इसी मिसल के प्रमुख थे।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਕਿਹੜੀ ਸਿੱਖ ਮਿਸਲ ਨਾਲ ਸੰਬੰਧਿਤ ਸਨ?",
+      "options": [
+        "ਭੰਗੀ ਮਿਸਲ",
+        "ਰਾਮਗੜ੍ਹੀਆ ਮਿਸਲ",
+        "ਸ਼ੁਕਰਚੱਕੀਆ ਮਿਸਲ",
+        "ਆਹਲੂਵਾਲੀਆ ਮਿਸਲ"
+      ],
+      "explanation": "ਰਣਜੀਤ ਸਿੰਘ ਸ਼ੁਕਰਚੱਕੀਆ ਮਿਸਲ ਨਾਲ ਸੰਬੰਧਿਤ ਸਨ। ਉਨ੍ਹਾਂ ਦੇ ਪਿਤਾ ਮਹਾਂ ਸਿੰਘ ਵੀ ਇਸੇ ਮਿਸਲ ਦੇ ਮੁਖੀ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 105,
+    "ql": 98,
+    "difficulty": "Medium",
+    "sources": [
+      "005"
+    ],
+    "aliases": [
+      "005"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which year did Ranjit Singh capture Lahore?",
+      "options": [
+        "1809",
+        "1799",
+        "1801",
+        "1818"
+      ],
+      "explanation": "Ranjit Singh captured Lahore in 1799. Lahore then became the political centre and capital of his expanding kingdom."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह ने लाहौर पर किस वर्ष कब्जा किया?",
+      "options": [
+        "1809",
+        "1799",
+        "1801",
+        "1818"
+      ],
+      "explanation": "रणजीत सिंह ने 1799 में लाहौर पर कब्जा किया। इसके बाद लाहौर उनके बढ़ते राज्य का राजनीतिक केंद्र और राजधानी बना।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਲਾਹੌਰ ਉੱਤੇ ਕਿਹੜੇ ਸਾਲ ਕਬਜ਼ਾ ਕੀਤਾ?",
+      "options": [
+        "1809",
+        "1799",
+        "1801",
+        "1818"
+      ],
+      "explanation": "ਰਣਜੀਤ ਸਿੰਘ ਨੇ 1799 ਵਿੱਚ ਲਾਹੌਰ ਉੱਤੇ ਕਬਜ਼ਾ ਕੀਤਾ। ਇਸ ਤੋਂ ਬਾਅਦ ਲਾਹੌਰ ਉਨ੍ਹਾਂ ਦੇ ਵਧਦੇ ਰਾਜ ਦਾ ਸਿਆਸੀ ਕੇਂਦਰ ਅਤੇ ਰਾਜਧਾਨੀ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 106,
+    "ql": 98,
+    "difficulty": "Hard",
+    "sources": [
+      "006"
+    ],
+    "aliases": [
+      "006"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who applied the ceremonial saffron mark to Ranjit Singh’s forehead when he was proclaimed Maharaja at Lahore?",
+      "options": [
+        "Akali Phula Singh",
+        "Fateh Singh Ahluwalia",
+        "Fakir Aziz-ud-Din",
+        "Sahib Singh Bedi"
+      ],
+      "explanation": "Sahib Singh Bedi performed the ceremony at Lahore on 12 April 1801. He was a descendant of Guru Nanak."
+    },
+    "hi": {
+      "stem": "लाहौर में रणजीत सिंह को महाराजा घोषित करते समय उनके माथे पर केसर का तिलक किसने लगाया?",
+      "options": [
+        "अकाली फूल सिंह",
+        "फ़तेह सिंह आहलूवालिया",
+        "फ़कीर अज़ीज़ुद्दीन",
+        "साहिब सिंह बेदी"
+      ],
+      "explanation": "साहिब सिंह बेदी ने 12 अप्रैल 1801 को लाहौर में यह रस्म निभाई। वे गुरु नानक देव के वंशज थे।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਨੂੰ ਮਹਾਰਾਜਾ ਐਲਾਨਣ ਵੇਲੇ ਉਨ੍ਹਾਂ ਦੇ ਮੱਥੇ ਉੱਤੇ ਕੇਸਰ ਦਾ ਤਿਲਕ ਕਿਸ ਨੇ ਲਾਇਆ?",
+      "options": [
+        "ਅਕਾਲੀ ਫੂਲਾ ਸਿੰਘ",
+        "ਫ਼ਤਹਿ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+        "ਫ਼ਕੀਰ ਅਜ਼ੀਜ਼ੁੱਦੀਨ",
+        "ਸਾਹਿਬ ਸਿੰਘ ਬੇਦੀ"
+      ],
+      "explanation": "ਸਾਹਿਬ ਸਿੰਘ ਬੇਦੀ ਨੇ 12 ਅਪਰੈਲ 1801 ਨੂੰ ਲਾਹੌਰ ਵਿਖੇ ਇਹ ਰਸਮ ਨਿਭਾਈ। ਉਹ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਦੇ ਵੰਸ਼ ਵਿੱਚੋਂ ਸਨ।"
+    }
+  },
+  {
+    "id": 124,
+    "ql": 98,
+    "difficulty": "Hard",
+    "sources": [
+      "024"
+    ],
+    "aliases": [
+      "024"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which disease in childhood cost Ranjit Singh the sight of his left eye?",
+      "options": [
+        "Smallpox",
+        "Cholera",
+        "Malaria",
+        "Plague"
+      ],
+      "explanation": "An attack of smallpox in infancy left Ranjit Singh blind in his left eye and scarred his face."
+    },
+    "hi": {
+      "stem": "बचपन में किस रोग से रणजीत सिंह की बाईं आँख की रोशनी चली गई?",
+      "options": [
+        "चेचक",
+        "हैजा",
+        "मलेरिया",
+        "प्लेग"
+      ],
+      "explanation": "बचपन में चेचक से रणजीत सिंह की बाईं आँख की रोशनी चली गई और चेहरे पर निशान रह गए।"
+    },
+    "pa": {
+      "stem": "ਬਚਪਨ ਵਿੱਚ ਕਿਹੜੀ ਬਿਮਾਰੀ ਨਾਲ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਖੱਬੀ ਅੱਖ ਦੀ ਰੋਸ਼ਨੀ ਚਲੀ ਗਈ?",
+      "options": [
+        "ਚੇਚਕ",
+        "ਹੈਜ਼ਾ",
+        "ਮਲੇਰੀਆ",
+        "ਪਲੇਗ"
+      ],
+      "explanation": "ਬਚਪਨ ਵਿੱਚ ਚੇਚਕ ਕਾਰਨ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਖੱਬੀ ਅੱਖ ਦੀ ਰੌਸ਼ਨੀ ਚਲੀ ਗਈ ਤੇ ਚਿਹਰੇ ਉੱਤੇ ਨਿਸ਼ਾਨ ਰਹਿ ਗਏ।"
+    }
+  },
+  {
+    "id": 130,
+    "ql": 98,
+    "difficulty": "Hard",
+    "sources": [
+      "030"
+    ],
+    "aliases": [
+      "030"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "By which popular title is Maharaja Ranjit Singh known?",
+      "options": [
+        "Punjab Kesari",
+        "Ganj Bakhsh",
+        "Sher-e-Punjab",
+        "Sultan-ul-Qaum"
+      ],
+      "explanation": "Sher-e-Punjab means Lion of Punjab. The similar title Punjab Kesari is commonly used for Lala Lajpat Rai."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह किस लोकप्रिय उपाधि से जाने जाते हैं?",
+      "options": [
+        "पंजाब केसरी",
+        "गंज बख्श",
+        "शेर-ए-पंजाब",
+        "सुल्तान-उल-कौम"
+      ],
+      "explanation": "शेर-ए-पंजाब का अर्थ पंजाब का शेर है। इससे मिलता-जुलता नाम पंजाब केसरी आम तौर पर लाला लाजपत राय के लिए इस्तेमाल होता है।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਕਿਹੜੇ ਮਸ਼ਹੂਰ ਖ਼ਿਤਾਬ ਨਾਲ ਜਾਣੇ ਜਾਂਦੇ ਹਨ?",
+      "options": [
+        "ਪੰਜਾਬ ਕੇਸਰੀ",
+        "ਗੰਜ ਬਖ਼ਸ਼",
+        "ਸ਼ੇਰ-ਏ-ਪੰਜਾਬ",
+        "ਸੁਲਤਾਨ-ਉਲ-ਕੌਮ"
+      ],
+      "explanation": "ਸ਼ੇਰ-ਏ-ਪੰਜਾਬ ਦਾ ਅਰਥ ਪੰਜਾਬ ਦਾ ਸ਼ੇਰ ਹੈ। ਇਸ ਨਾਲ ਮਿਲਦਾ ਨਾਂ ਪੰਜਾਬ ਕੇਸਰੀ ਆਮ ਤੌਰ ’ਤੇ ਲਾਲਾ ਲਾਜਪਤ ਰਾਏ ਲਈ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 146,
+    "ql": 98,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-546"
+    ],
+    "aliases": [
+      "GAP-546"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Ranjit Singh’s marriage to Mehtab Kaur united the Sukerchakias with which Misl?",
+      "options": [
+        "Bhangi",
+        "Kanhaiya",
+        "Ahluwalia",
+        "Nakai"
+      ],
+      "explanation": "Mehtab Kaur was the daughter of Gurbakhsh Singh Kanhaiya and Sada Kaur."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह के मेहताब कौर से विवाह के कारण सुकरचकिया मिसल का किस मिसल से रिश्ता बना?",
+      "options": [
+        "भंगी",
+        "कन्हैया",
+        "अहलूवालिया",
+        "नकई"
+      ],
+      "explanation": "मेहताब कौर गुरबख्श सिंह कन्हैया और सदा कौर की बेटी थीं।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਮਹਿਤਾਬ ਕੌਰ ਨਾਲ ਵਿਆਹ ਕਾਰਨ ਸ਼ੁਕਰਚੱਕੀਆ ਮਿਸਲ ਦੀ ਕਿਹੜੀ ਮਿਸਲ ਨਾਲ ਰਿਸ਼ਤੇਦਾਰੀ ਬਣੀ?",
+      "options": [
+        "ਭੰਗੀ",
+        "ਕਨ੍ਹਈਆ",
+        "ਆਹਲੂਵਾਲੀਆ",
+        "ਨਕਈ"
+      ],
+      "explanation": "ਮਹਿਤਾਬ ਕੌਰ ਗੁਰਬਖ਼ਸ਼ ਸਿੰਘ ਕਨ੍ਹਈਆ ਅਤੇ ਸਦਾ ਕੌਰ ਦੀ ਧੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 147,
+    "ql": 98,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-547"
+    ],
+    "aliases": [
+      "GAP-547"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which queen of Ranjit Singh was known as Mai Nakain and was the mother of Kharak Singh?",
+      "options": [
+        "Jind Kaur",
+        "Mehtab Kaur",
+        "Chand Kaur",
+        "Datar Kaur"
+      ],
+      "explanation": "Datar Kaur was the daughter of Ran Singh Nakai. Her father’s Misl explains the name Mai Nakain."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह की कौन सी रानी माई नकैं के नाम से जानी जाती थीं और खड़क सिंह की माता थीं?",
+      "options": [
+        "जिंद कौर",
+        "मेहताब कौर",
+        "चाँद कौर",
+        "दातार कौर"
+      ],
+      "explanation": "दातार कौर रण सिंह नकई की बेटी थीं। पिता की मिसल के कारण उन्हें माई नकैं कहा गया।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਕਿਹੜੀ ਰਾਣੀ ਮਾਈ ਨਕੈਣ ਵਜੋਂ ਮਸ਼ਹੂਰ ਸੀ ਅਤੇ ਖੜਕ ਸਿੰਘ ਦੀ ਮਾਤਾ ਸੀ?",
+      "options": [
+        "ਜਿੰਦ ਕੌਰ",
+        "ਮਹਿਤਾਬ ਕੌਰ",
+        "ਚੰਦ ਕੌਰ",
+        "ਦਾਤਾਰ ਕੌਰ"
+      ],
+      "explanation": "ਦਾਤਾਰ ਕੌਰ ਰਣ ਸਿੰਘ ਨਕਈ ਦੀ ਧੀ ਸੀ। ਪਿਤਾ ਦੀ ਮਿਸਲ ਕਰਕੇ ਉਨ੍ਹਾਂ ਨੂੰ ਮਾਈ ਨਕੈਣ ਕਿਹਾ ਜਾਂਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 149,
+    "ql": 98,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-549"
+    ],
+    "aliases": [
+      "GAP-549"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Where near Lahore did Ranjit Singh face a coalition that included Nizamuddin of Kasur?",
+      "options": [
+        "Bhasin",
+        "Naushera",
+        "Shopian",
+        "Attock"
+      ],
+      "explanation": "The coalition was repulsed at Bhasin. Ranjit Singh then sent a force against Kasur."
+    },
+    "hi": {
+      "stem": "लाहौर के पास रणजीत सिंह ने कसूर के निजामुद्दीन और उसके सहयोगियों का सामना कहाँ किया?",
+      "options": [
+        "भसीन",
+        "नौशहरा",
+        "शोपियाँ",
+        "अटक"
+      ],
+      "explanation": "भसीन में विरोधी दल पीछे हट गया। इसके बाद रणजीत सिंह ने कसूर के विरुद्ध सेना भेजी।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਨੇੜੇ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਕਸੂਰ ਦੇ ਨਿਜ਼ਾਮੁੱਦੀਨ ਅਤੇ ਉਸ ਦੇ ਸਾਥੀਆਂ ਦਾ ਮੁਕਾਬਲਾ ਕਿੱਥੇ ਕੀਤਾ?",
+      "options": [
+        "ਭਸੀਨ",
+        "ਨੌਸ਼ਹਿਰਾ",
+        "ਸ਼ੋਪੀਆਂ",
+        "ਅਟਕ"
+      ],
+      "explanation": "ਭਸੀਨ ਵਿੱਚ ਵਿਰੋਧੀ ਧਿਰ ਪਿੱਛੇ ਹਟ ਗਈ। ਇਸ ਮਗਰੋਂ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਕਸੂਰ ਵੱਲ ਫ਼ੌਜ ਭੇਜੀ।"
+    }
+  },
+  {
+    "id": 150,
+    "ql": 98,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-550"
+    ],
+    "aliases": [
+      "GAP-550"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "On which festival did Sahib Singh Bedi proclaim Ranjit Singh Maharaja at Lahore in 1801?",
+      "options": [
+        "Maghi",
+        "Hola Mohalla",
+        "Vaisakhi",
+        "Diwali"
+      ],
+      "explanation": "The coronation took place on Vaisakhi, 12 April 1801, nearly two years after the capture of Lahore."
+    },
+    "hi": {
+      "stem": "1801 में किस त्योहार पर साहिब सिंह बेदी ने लाहौर में रणजीत सिंह को महाराजा घोषित किया?",
+      "options": [
+        "माघी",
+        "होला मोहल्ला",
+        "बैसाखी",
+        "दीवाली"
+      ],
+      "explanation": "लाहौर विजय के लगभग दो वर्ष बाद 12 अप्रैल 1801 को बैसाखी के दिन राज्याभिषेक हुआ।"
+    },
+    "pa": {
+      "stem": "1801 ਵਿੱਚ ਕਿਹੜੇ ਤਿਉਹਾਰ ਮੌਕੇ ਸਾਹਿਬ ਸਿੰਘ ਬੇਦੀ ਨੇ ਲਾਹੌਰ ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਨੂੰ ਮਹਾਰਾਜਾ ਐਲਾਨਿਆ?",
+      "options": [
+        "ਮਾਘੀ",
+        "ਹੋਲਾ ਮਹੱਲਾ",
+        "ਵਿਸਾਖੀ",
+        "ਦੀਵਾਲੀ"
+      ],
+      "explanation": "ਲਾਹੌਰ ਦੀ ਜਿੱਤ ਤੋਂ ਲਗਭਗ ਦੋ ਸਾਲ ਬਾਅਦ 12 ਅਪਰੈਲ 1801 ਨੂੰ ਵਿਸਾਖੀ ਵਾਲੇ ਦਿਨ ਤਾਜਪੋਸ਼ੀ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 151,
+    "ql": 98,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-551"
+    ],
+    "aliases": [
+      "GAP-551"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which statement describes the coinage issued by Ranjit Singh on assuming sovereignty?",
+      "options": [
+        "It named the British monarch",
+        "It invoked the Gurus",
+        "It bore the title of the Afghan ruler",
+        "It bore the Maharaja’s portrait"
+      ],
+      "explanation": "Ranjit Singh chose to honour the Gurus on his coins and omitted his own royal title."
+    },
+    "hi": {
+      "stem": "राजसत्ता सँभालते समय रणजीत सिंह ने जो सिक्के चलाए उनकी क्या विशेषता थी?",
+      "options": [
+        "उन पर ब्रिटिश राजा का नाम था",
+        "उन पर गुरु साहिबान का नाम था",
+        "उन पर अफगान शासक की उपाधि थी",
+        "उन पर महाराजा का चित्र था"
+      ],
+      "explanation": "रणजीत सिंह ने सिक्कों पर गुरु साहिबान का नाम अंकित करवाया और अपनी राजकीय उपाधि नहीं लिखवाई।"
+    },
+    "pa": {
+      "stem": "ਰਾਜ ਸੰਭਾਲਣ ਵੇਲੇ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਜਿਹੜੇ ਸਿੱਕੇ ਚਲਾਏ ਉਨ੍ਹਾਂ ਦੀ ਕੀ ਖ਼ਾਸੀਅਤ ਸੀ?",
+      "options": [
+        "ਉਨ੍ਹਾਂ ਉੱਤੇ ਅੰਗਰੇਜ਼ ਬਾਦਸ਼ਾਹ ਦਾ ਨਾਂ ਸੀ",
+        "ਉਨ੍ਹਾਂ ਉੱਤੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦਾ ਨਾਂ ਸੀ",
+        "ਉਨ੍ਹਾਂ ਉੱਤੇ ਅਫ਼ਗਾਨ ਹਾਕਮ ਦਾ ਖ਼ਿਤਾਬ ਸੀ",
+        "ਉਨ੍ਹਾਂ ਉੱਤੇ ਮਹਾਰਾਜੇ ਦੀ ਤਸਵੀਰ ਸੀ"
+      ],
+      "explanation": "ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਸਿੱਕਿਆਂ ਉੱਤੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦਾ ਨਾਂ ਲਿਖਵਾਇਆ ਅਤੇ ਆਪਣਾ ਸ਼ਾਹੀ ਖ਼ਿਤਾਬ ਨਹੀਂ ਲਿਖਵਾਇਆ।"
+    }
+  },
+  {
+    "id": 107,
+    "ql": 99,
+    "difficulty": "Easy",
+    "sources": [
+      "007"
+    ],
+    "aliases": [
+      "007"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which year does The Encyclopaedia of Sikhism’s biography of Ranjit Singh place his capture of Amritsar?",
+      "options": [
+        "1809",
+        "1802",
+        "1819",
+        "1799"
+      ],
+      "explanation": "The biography dates the capture to 1802 and mentions Sada Kaur and Fateh Singh Ahluwalia as allies. Sohan Lal Suri gives 1805 in his account."
+    },
+    "hi": {
+      "stem": "सिख धर्म विश्वकोश में रणजीत सिंह की जीवनी के अनुसार उन्होंने अमृतसर किस वर्ष जीता?",
+      "options": [
+        "1809",
+        "1802",
+        "1819",
+        "1799"
+      ],
+      "explanation": "विश्वकोश में 1802 का वर्ष और सहयोगियों के रूप में सदा कौर व फ़तेह सिंह आहलूवालिया के नाम मिलते हैं। सोहन लाल सूरी ने अपने वृत्तांत में 1805 लिखा है।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਧਰਮ ਵਿਸ਼ਵਕੋਸ਼ ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਜੀਵਨੀ ਅਨੁਸਾਰ ਉਨ੍ਹਾਂ ਨੇ ਅੰਮ੍ਰਿਤਸਰ ਕਿਹੜੇ ਸਾਲ ਜਿੱਤਿਆ?",
+      "options": [
+        "1809",
+        "1802",
+        "1819",
+        "1799"
+      ],
+      "explanation": "ਵਿਸ਼ਵਕੋਸ਼ ਵਿੱਚ 1802 ਦਾ ਸਾਲ ਤੇ ਸਾਥੀਆਂ ਵਜੋਂ ਸਦਾ ਕੌਰ ਅਤੇ ਫ਼ਤਹਿ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ ਦੇ ਨਾਂ ਮਿਲਦੇ ਹਨ। ਸੋਹਣ ਲਾਲ ਸੂਰੀ ਨੇ ਆਪਣੇ ਬਿਰਤਾਂਤ ਵਿੱਚ 1805 ਲਿਖਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 108,
+    "ql": 99,
+    "difficulty": "Medium",
+    "sources": [
+      "008"
+    ],
+    "aliases": [
+      "008"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which fort at Amritsar was strengthened by Maharaja Ranjit Singh?",
+      "options": [
+        "Lahore Fort",
+        "Kangra Fort",
+        "Attock Fort",
+        "Gobindgarh Fort"
+      ],
+      "explanation": "Ranjit Singh strengthened Gobindgarh Fort at Amritsar on modern lines. The fort became an important defensive centre of the city."
+    },
+    "hi": {
+      "stem": "अमृतसर के किस किले को महाराजा रणजीत सिंह ने मजबूत किया?",
+      "options": [
+        "लाहौर किला",
+        "कांगड़ा किला",
+        "अटक किला",
+        "गोबिंदगढ़ किला"
+      ],
+      "explanation": "रणजीत सिंह ने अमृतसर के गोबिंदगढ़ किले को आधुनिक ढंग से मजबूत किया। यह शहर की रक्षा का महत्त्वपूर्ण केंद्र बना।"
+    },
+    "pa": {
+      "stem": "ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਕਿਹੜੇ ਕਿਲ੍ਹੇ ਨੂੰ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਮਜ਼ਬੂਤ ਕੀਤਾ?",
+      "options": [
+        "ਲਾਹੌਰ ਕਿਲ੍ਹਾ",
+        "ਕਾਂਗੜਾ ਕਿਲ੍ਹਾ",
+        "ਅਟਕ ਕਿਲ੍ਹਾ",
+        "ਗੋਬਿੰਦਗੜ੍ਹ ਕਿਲ੍ਹਾ"
+      ],
+      "explanation": "ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਗੋਬਿੰਦਗੜ੍ਹ ਕਿਲ੍ਹੇ ਨੂੰ ਆਧੁਨਿਕ ਢੰਗ ਨਾਲ ਮਜ਼ਬੂਤ ਕੀਤਾ। ਇਹ ਸ਼ਹਿਰ ਦੀ ਰੱਖਿਆ ਦਾ ਅਹਿਮ ਕੇਂਦਰ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 109,
+    "ql": 99,
+    "difficulty": "Easy",
+    "sources": [
+      "009"
+    ],
+    "aliases": [
+      "009"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which year did Ranjit Singh and the British conclude the Treaty of Amritsar?",
+      "options": [
+        "1801",
+        "1831",
+        "1809",
+        "1813"
+      ],
+      "explanation": "The Treaty of Amritsar was concluded in 1809. It regulated relations between Ranjit Singh and the British East India Company."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह और अंग्रेजों के बीच अमृतसर की संधि किस वर्ष हुई?",
+      "options": [
+        "1801",
+        "1831",
+        "1809",
+        "1813"
+      ],
+      "explanation": "अमृतसर की संधि 1809 में हुई। इसने रणजीत सिंह और ब्रिटिश ईस्ट इंडिया कंपनी के संबंधों को व्यवस्थित किया।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਅਤੇ ਅੰਗਰੇਜ਼ਾਂ ਵਿਚਕਾਰ ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ ਕਿਹੜੇ ਸਾਲ ਹੋਈ?",
+      "options": [
+        "1801",
+        "1831",
+        "1809",
+        "1813"
+      ],
+      "explanation": "ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ 1809 ਵਿੱਚ ਹੋਈ। ਇਸ ਨੇ ਰਣਜੀਤ ਸਿੰਘ ਅਤੇ ਬਰਤਾਨਵੀ ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਦੇ ਸੰਬੰਧਾਂ ਨੂੰ ਨਿਯਮਤ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 110,
+    "ql": 99,
+    "difficulty": "Medium",
+    "sources": [
+      "010"
+    ],
+    "aliases": [
+      "010"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who represented the British in negotiations leading to the Treaty of Amritsar (1809)?",
+      "options": [
+        "John Nicholson",
+        "Henry Lawrence",
+        "Lord Dalhousie",
+        "Charles Metcalfe"
+      ],
+      "explanation": "Charles Metcalfe represented the British in the negotiations with Ranjit Singh. The resulting Treaty of Amritsar was concluded in 1809."
+    },
+    "hi": {
+      "stem": "1809 की अमृतसर संधि की वार्ता में अंग्रेजों का प्रतिनिधित्व किसने किया?",
+      "options": [
+        "जॉन निकोलसन",
+        "हेनरी लॉरेंस",
+        "लॉर्ड डलहौजी",
+        "चार्ल्स मेटकाफ"
+      ],
+      "explanation": "चार्ल्स मेटकाफ ने रणजीत सिंह से हुई वार्ता में अंग्रेजों का प्रतिनिधित्व किया। इसके परिणामस्वरूप 1809 की अमृतसर संधि हुई।"
+    },
+    "pa": {
+      "stem": "1809 ਦੀ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ ਦੀ ਗੱਲਬਾਤ ਵਿੱਚ ਅੰਗਰੇਜ਼ਾਂ ਦੀ ਨੁਮਾਇੰਦਗੀ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਜਾਨ ਨਿਕਲਸਨ",
+        "ਹੈਨਰੀ ਲਾਰੈਂਸ",
+        "ਲਾਰਡ ਡਲਹੌਜ਼ੀ",
+        "ਚਾਰਲਜ਼ ਮੈਟਕਾਫ਼"
+      ],
+      "explanation": "ਚਾਰਲਜ਼ ਮੈਟਕਾਫ਼ ਨੇ ਰਣਜੀਤ ਸਿੰਘ ਨਾਲ ਹੋਈ ਗੱਲਬਾਤ ਵਿੱਚ ਅੰਗਰੇਜ਼ਾਂ ਦੀ ਨੁਮਾਇੰਦਗੀ ਕੀਤੀ। ਇਸ ਦਾ ਨਤੀਜਾ 1809 ਦੀ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 152,
+    "ql": 99,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-552"
+    ],
+    "aliases": [
+      "GAP-552"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Maratha chief’s arrival in Punjab led to negotiations between Ranjit Singh and Lord Lake in 1805–06?",
+      "options": [
+        "Raghuji Bhonsle II",
+        "Jaswant Rao Holkar",
+        "Baji Rao II",
+        "Daulat Rao Scindia"
+      ],
+      "explanation": "Holkar sought refuge in Punjab while the British pursued him. An agreement followed in 1806."
+    },
+    "hi": {
+      "stem": "1805–06 में किस मराठा सरदार के पंजाब आने से रणजीत सिंह और लॉर्ड लेक के बीच बातचीत हुई?",
+      "options": [
+        "रघुजी भोंसले द्वितीय",
+        "जसवंत राव होलकर",
+        "बाजीराव द्वितीय",
+        "दौलत राव सिंधिया"
+      ],
+      "explanation": "अंग्रेजों के पीछा करने पर होलकर ने पंजाब में शरण माँगी। इसके बाद 1806 में समझौता हुआ।"
+    },
+    "pa": {
+      "stem": "1805–06 ਵਿੱਚ ਕਿਹੜੇ ਮਰਾਠਾ ਸਰਦਾਰ ਦੇ ਪੰਜਾਬ ਆਉਣ ਕਾਰਨ ਰਣਜੀਤ ਸਿੰਘ ਅਤੇ ਲਾਰਡ ਲੇਕ ਵਿਚਕਾਰ ਗੱਲਬਾਤ ਹੋਈ?",
+      "options": [
+        "ਰਘੂਜੀ ਭੌਂਸਲੇ ਦੂਜਾ",
+        "ਜਸਵੰਤ ਰਾਓ ਹੋਲਕਰ",
+        "ਬਾਜੀ ਰਾਓ ਦੂਜਾ",
+        "ਦੌਲਤ ਰਾਓ ਸਿੰਧੀਆ"
+      ],
+      "explanation": "ਅੰਗਰੇਜ਼ਾਂ ਵੱਲੋਂ ਪਿੱਛਾ ਕੀਤੇ ਜਾਣ ਉੱਤੇ ਹੋਲਕਰ ਨੇ ਪੰਜਾਬ ਵਿੱਚ ਪਨਾਹ ਮੰਗੀ। ਇਸ ਮਗਰੋਂ 1806 ਵਿੱਚ ਸਮਝੌਤਾ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 174,
+    "ql": 99,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-574"
+    ],
+    "aliases": [
+      "GAP-574"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "During Ranjit Singh’s reign, which metal plates were covered with gold leaf on the upper storeys of Harmandir Sahib?",
+      "options": [
+        "Silver",
+        "Brass",
+        "Copper",
+        "Iron"
+      ],
+      "explanation": "The craftsmen applied a thin layer of gold over copper plates to gild the upper storeys."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह के शासन में हरिमंदिर साहिब की ऊपरी मंजिलों पर किस धातु की चादरों पर सोने का वर्क चढ़ाया गया?",
+      "options": [
+        "चाँदी",
+        "पीतल",
+        "ताँबा",
+        "लोहा"
+      ],
+      "explanation": "कारीगरों ने ऊपरी मंजिलों पर लगी ताँबे की चादरों पर सोने की पतली परत चढ़ाई।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਰਾਜ ਵੇਲੇ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਦੀਆਂ ਉੱਪਰਲੀਆਂ ਮੰਜ਼ਿਲਾਂ ਉੱਤੇ ਕਿਹੜੀ ਧਾਤ ਦੀਆਂ ਚਾਦਰਾਂ ਉੱਤੇ ਸੋਨੇ ਦਾ ਵਰਕ ਚੜ੍ਹਾਇਆ ਗਿਆ?",
+      "options": [
+        "ਚਾਂਦੀ",
+        "ਪਿੱਤਲ",
+        "ਤਾਂਬਾ",
+        "ਲੋਹਾ"
+      ],
+      "explanation": "ਕਾਰੀਗਰਾਂ ਨੇ ਉੱਪਰਲੀਆਂ ਮੰਜ਼ਿਲਾਂ ਉੱਤੇ ਲੱਗੀਆਂ ਤਾਂਬੇ ਦੀਆਂ ਚਾਦਰਾਂ ਉੱਤੇ ਸੋਨੇ ਦੀ ਪਤਲੀ ਪਰਤ ਚੜ੍ਹਾਈ।"
+    }
+  },
+  {
+    "id": 113,
+    "ql": 100,
+    "difficulty": "Easy",
+    "sources": [
+      "013"
+    ],
+    "aliases": [
+      "013"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which year did Kangra Fort come under Maharaja Ranjit Singh’s control?",
+      "options": [
+        "1809",
+        "1799",
+        "1818",
+        "1834"
+      ],
+      "explanation": "Kangra came under Ranjit Singh in 1809. This extended his influence into the hill region of Punjab."
+    },
+    "hi": {
+      "stem": "कांगड़ा महाराजा रणजीत सिंह के अधीन किस वर्ष आया?",
+      "options": [
+        "1809",
+        "1799",
+        "1818",
+        "1834"
+      ],
+      "explanation": "कांगड़ा 1809 में रणजीत सिंह के अधीन आया। इससे पंजाब के पहाड़ी क्षेत्र में उनका प्रभाव बढ़ा।"
+    },
+    "pa": {
+      "stem": "ਕਾਂਗੜਾ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਅਧੀਨ ਕਿਹੜੇ ਸਾਲ ਆਇਆ?",
+      "options": [
+        "1809",
+        "1799",
+        "1818",
+        "1834"
+      ],
+      "explanation": "ਕਾਂਗੜਾ 1809 ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਅਧੀਨ ਆਇਆ। ਇਸ ਨਾਲ ਪੰਜਾਬ ਦੇ ਪਹਾੜੀ ਇਲਾਕੇ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦਾ ਅਸਰ ਵਧਿਆ।"
+    }
+  },
+  {
+    "id": 114,
+    "ql": 100,
+    "difficulty": "Medium",
+    "sources": [
+      "014"
+    ],
+    "aliases": [
+      "014"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Ranjit Singh acquired Attock in which year?",
+      "options": [
+        "1818",
+        "1819",
+        "1809",
+        "1813"
+      ],
+      "explanation": "Attock came under Ranjit Singh in 1813. It strengthened his position toward the north-western frontier."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह ने अटक किस वर्ष प्राप्त किया?",
+      "options": [
+        "1818",
+        "1819",
+        "1809",
+        "1813"
+      ],
+      "explanation": "अटक 1813 में रणजीत सिंह के अधीन आया। इससे उत्तर-पश्चिमी सीमा की ओर उनकी स्थिति मजबूत हुई।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਅਟਕ ਕਿਹੜੇ ਸਾਲ ਹਾਸਲ ਕੀਤਾ?",
+      "options": [
+        "1818",
+        "1819",
+        "1809",
+        "1813"
+      ],
+      "explanation": "ਅਟਕ 1813 ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਅਧੀਨ ਆਇਆ। ਇਸ ਨਾਲ ਉੱਤਰ-ਪੱਛਮੀ ਸਰਹੱਦ ਵੱਲ ਉਨ੍ਹਾਂ ਦੀ ਸਥਿਤੀ ਮਜ਼ਬੂਤ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 115,
+    "ql": 100,
+    "difficulty": "Medium",
+    "sources": [
+      "015"
+    ],
+    "aliases": [
+      "015"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "From whom did Maharaja Ranjit Singh obtain the Koh-i-Noor diamond?",
+      "options": [
+        "Wazir Khan",
+        "Shah Shuja",
+        "Ahmad Shah Abdali",
+        "Dost Muhammad Khan"
+      ],
+      "explanation": "Ranjit Singh obtained the Koh-i-Noor from Shah Shuja in 1813. The event took place during the period of his westward expansion."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह को कोहिनूर हीरा किससे मिला?",
+      "options": [
+        "वजीर खान",
+        "शाह शुजा",
+        "अहमद शाह अब्दाली",
+        "दोस्त मुहम्मद खान"
+      ],
+      "explanation": "रणजीत सिंह ने 1813 में शाह शुजा से कोहिनूर प्राप्त किया। यह उनके पश्चिम की ओर विस्तार के दौर की घटना थी।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਨੂੰ ਕੋਹਿਨੂਰ ਹੀਰਾ ਕਿਸ ਤੋਂ ਮਿਲਿਆ?",
+      "options": [
+        "ਵਜ਼ੀਰ ਖ਼ਾਨ",
+        "ਸ਼ਾਹ ਸ਼ੁਜਾ",
+        "ਅਹਿਮਦ ਸ਼ਾਹ ਅਬਦਾਲੀ",
+        "ਦੋਸਤ ਮੁਹੰਮਦ ਖ਼ਾਨ"
+      ],
+      "explanation": "ਰਣਜੀਤ ਸਿੰਘ ਨੇ 1813 ਵਿੱਚ ਸ਼ਾਹ ਸ਼ੁਜਾ ਤੋਂ ਕੋਹਿਨੂਰ ਹਾਸਲ ਕੀਤਾ। ਇਹ ਉਨ੍ਹਾਂ ਦੇ ਪੱਛਮ ਵੱਲ ਵਿਸਥਾਰ ਦੇ ਸਮੇਂ ਦੀ ਘਟਨਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 117,
+    "ql": 100,
+    "difficulty": "Easy",
+    "sources": [
+      "017"
+    ],
+    "aliases": [
+      "017"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which year did Maharaja Ranjit Singh annex Kashmir?",
+      "options": [
+        "1819",
+        "1818",
+        "1834",
+        "1813"
+      ],
+      "explanation": "Kashmir was annexed in 1819. Its conquest followed the capture of Multan in 1818."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह ने कश्मीर का विलय किस वर्ष किया?",
+      "options": [
+        "1819",
+        "1818",
+        "1834",
+        "1813"
+      ],
+      "explanation": "कश्मीर 1819 में सिख साम्राज्य में शामिल हुआ। यह 1818 की मुल्तान विजय के बाद हुआ।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਕਸ਼ਮੀਰ ਕਿਹੜੇ ਸਾਲ ਆਪਣੇ ਰਾਜ ਵਿੱਚ ਮਿਲਾਇਆ?",
+      "options": [
+        "1819",
+        "1818",
+        "1834",
+        "1813"
+      ],
+      "explanation": "ਕਸ਼ਮੀਰ 1819 ਵਿੱਚ ਸਿੱਖ ਸਾਮਰਾਜ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਇਆ। ਇਹ 1818 ਦੀ ਮੁਲਤਾਨ ਜਿੱਤ ਤੋਂ ਬਾਅਦ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 118,
+    "ql": 100,
+    "difficulty": "Hard",
+    "sources": [
+      "018"
+    ],
+    "aliases": [
+      "018"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which sequence orders these acquisitions by Ranjit Singh, taking Peshawar’s acquisition to mean the start of direct rule?",
+      "options": [
+        "Attock → Kangra → Kashmir → Multan → Peshawar",
+        "Kangra → Multan → Attock → Kashmir → Peshawar",
+        "Multan → Attock → Kangra → Peshawar → Kashmir",
+        "Kangra → Attock → Multan → Kashmir → Peshawar"
+      ],
+      "explanation": "Kangra came first in 1809, then Attock in 1813, Multan in 1818 and Kashmir in 1819. Peshawar was brought under direct rule in 1834 after a period of tribute."
+    },
+    "hi": {
+      "stem": "पेशावर पर सीधे शासन की शुरुआत को उसकी विजय मानते हुए रणजीत सिंह की इन विजयों का सही क्रम क्या है?",
+      "options": [
+        "अटक → कांगड़ा → कश्मीर → मुल्तान → पेशावर",
+        "कांगड़ा → मुल्तान → अटक → कश्मीर → पेशावर",
+        "मुल्तान → अटक → कांगड़ा → पेशावर → कश्मीर",
+        "कांगड़ा → अटक → मुल्तान → कश्मीर → पेशावर"
+      ],
+      "explanation": "पहले कांगड़ा 1809 में, फिर अटक 1813 में, मुल्तान 1818 में और कश्मीर 1819 में जीता गया। पेशावर से पहले नज़राना लिया जाता था। वहाँ सीधा शासन 1834 में शुरू हुआ।"
+    },
+    "pa": {
+      "stem": "ਪਿਸ਼ਾਵਰ ਉੱਤੇ ਸਿੱਧੇ ਰਾਜ ਦੀ ਸ਼ੁਰੂਆਤ ਨੂੰ ਉਸ ਦੀ ਜਿੱਤ ਮੰਨਦਿਆਂ ਰਣਜੀਤ ਸਿੰਘ ਦੀਆਂ ਇਨ੍ਹਾਂ ਜਿੱਤਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕੀ ਹੈ?",
+      "options": [
+        "ਅਟਕ → ਕਾਂਗੜਾ → ਕਸ਼ਮੀਰ → ਮੁਲਤਾਨ → ਪਿਸ਼ਾਵਰ",
+        "ਕਾਂਗੜਾ → ਮੁਲਤਾਨ → ਅਟਕ → ਕਸ਼ਮੀਰ → ਪਿਸ਼ਾਵਰ",
+        "ਮੁਲਤਾਨ → ਅਟਕ → ਕਾਂਗੜਾ → ਪਿਸ਼ਾਵਰ → ਕਸ਼ਮੀਰ",
+        "ਕਾਂਗੜਾ → ਅਟਕ → ਮੁਲਤਾਨ → ਕਸ਼ਮੀਰ → ਪਿਸ਼ਾਵਰ"
+      ],
+      "explanation": "ਪਹਿਲਾਂ ਕਾਂਗੜਾ 1809 ਵਿੱਚ, ਫਿਰ ਅਟਕ 1813 ਵਿੱਚ, ਮੁਲਤਾਨ 1818 ਵਿੱਚ ਤੇ ਕਸ਼ਮੀਰ 1819 ਵਿੱਚ ਜਿੱਤੇ ਗਏ। ਪਿਸ਼ਾਵਰ ਤੋਂ ਪਹਿਲਾਂ ਨਜ਼ਰਾਨਾ ਲਿਆ ਜਾਂਦਾ ਸੀ। ਉੱਥੇ ਸਿੱਧਾ ਰਾਜ 1834 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 136,
+    "ql": 100,
+    "difficulty": "Hard",
+    "sources": [
+      "036"
+    ],
+    "aliases": [
+      "036"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which commander played a leading role in the conquest of Multan in 1818?",
+      "options": [
+        "Charles Metcalfe",
+        "Imam Baksh",
+        "Misr Diwan Chand",
+        "Sahib Singh Bedi"
+      ],
+      "explanation": "Misr Diwan Chand played a leading role in the 1818 Multan campaign. Multan became one of the important western provinces of the Sikh Empire."
+    },
+    "hi": {
+      "stem": "1818 की मुल्तान विजय में किस सेनापति ने प्रमुख भूमिका निभाई?",
+      "options": [
+        "चार्ल्स मेटकाफ",
+        "इमाम बख्श",
+        "मिसर दीवान चंद",
+        "साहिब सिंह बेदी"
+      ],
+      "explanation": "मिसर दीवान चंद ने 1818 के मुल्तान अभियान में प्रमुख भूमिका निभाई। बाद में मुल्तान सिख साम्राज्य का महत्त्वपूर्ण पश्चिमी सूबा बना।"
+    },
+    "pa": {
+      "stem": "1818 ਦੀ ਮੁਲਤਾਨ ਜਿੱਤ ਵਿੱਚ ਕਿਸ ਸੈਨਾਪਤੀ ਨੇ ਮੁੱਖ ਭੂਮਿਕਾ ਨਿਭਾਈ?",
+      "options": [
+        "ਚਾਰਲਜ਼ ਮੈਟਕਾਫ਼",
+        "ਇਮਾਮ ਬਖ਼ਸ਼",
+        "ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ",
+        "ਸਾਹਿਬ ਸਿੰਘ ਬੇਦੀ"
+      ],
+      "explanation": "ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ ਨੇ 1818 ਦੀ ਮੁਲਤਾਨ ਮੁਹਿੰਮ ਵਿੱਚ ਮੁੱਖ ਭੂਮਿਕਾ ਨਿਭਾਈ। ਬਾਅਦ ਵਿੱਚ ਮੁਲਤਾਨ ਸਿੱਖ ਸਾਮਰਾਜ ਦਾ ਅਹਿਮ ਪੱਛਮੀ ਸੂਬਾ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 154,
+    "ql": 100,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-554"
+    ],
+    "aliases": [
+      "GAP-554"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which ruler asked Ranjit Singh for help against the Gurkhas besieging Kangra Fort?",
+      "options": [
+        "Anirudh Chand",
+        "Sansar Chand",
+        "Gulab Singh",
+        "Amar Singh Thapa"
+      ],
+      "explanation": "Sansar Chand of the Katoch dynasty sought help after a prolonged siege. Ranjit Singh defeated the Gurkhas and took the fort."
+    },
+    "hi": {
+      "stem": "कांगड़ा किले को घेरने वाले गोरखों के विरुद्ध किस शासक ने रणजीत सिंह से सहायता माँगी?",
+      "options": [
+        "अनिरुद्ध चंद",
+        "संसार चंद",
+        "गुलाब सिंह",
+        "अमर सिंह थापा"
+      ],
+      "explanation": "लंबी घेराबंदी के बाद कटोच वंश के संसार चंद ने सहायता माँगी। रणजीत सिंह ने गोरखों को हराकर किला अपने अधिकार में ले लिया।"
+    },
+    "pa": {
+      "stem": "ਕਾਂਗੜੇ ਦੇ ਕਿਲ੍ਹੇ ਨੂੰ ਘੇਰਾ ਪਾਉਣ ਵਾਲੇ ਗੋਰਖਿਆਂ ਵਿਰੁੱਧ ਕਿਹੜੇ ਹਾਕਮ ਨੇ ਰਣਜੀਤ ਸਿੰਘ ਤੋਂ ਮਦਦ ਮੰਗੀ?",
+      "options": [
+        "ਅਨਿਰੁੱਧ ਚੰਦ",
+        "ਸੰਸਾਰ ਚੰਦ",
+        "ਗੁਲਾਬ ਸਿੰਘ",
+        "ਅਮਰ ਸਿੰਘ ਥਾਪਾ"
+      ],
+      "explanation": "ਲੰਮੀ ਘੇਰਾਬੰਦੀ ਮਗਰੋਂ ਕਟੋਚ ਘਰਾਣੇ ਦੇ ਸੰਸਾਰ ਚੰਦ ਨੇ ਮਦਦ ਮੰਗੀ। ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਗੋਰਖਿਆਂ ਨੂੰ ਹਰਾ ਕੇ ਕਿਲ੍ਹਾ ਆਪਣੇ ਕਬਜ਼ੇ ਵਿੱਚ ਲੈ ਲਿਆ।"
+    }
+  },
+  {
+    "id": 155,
+    "ql": 100,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-555"
+    ],
+    "aliases": [
+      "GAP-555"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which commander defeated the Afghan wazir Fateh Khan near Attock in 1813?",
+      "options": [
+        "Diwan Mokham Chand",
+        "Misr Diwan Chand",
+        "Zorawar Singh",
+        "Jean-Baptiste Ventura"
+      ],
+      "explanation": "Mokham Chand relieved Attock when Fateh Khan laid siege to it. Misr Diwan Chand later led the Multan campaign."
+    },
+    "hi": {
+      "stem": "1813 में अटक के पास अफगान वजीर फतेह खान को किस सेनापति ने हराया?",
+      "options": [
+        "दीवान मोहकम चंद",
+        "मिसर दीवान चंद",
+        "जोरावर सिंह",
+        "जाँ बपतिस्त वेंचुरा"
+      ],
+      "explanation": "मोहकम चंद ने अटक से फतेह खान का घेरा हटवाया। मिसर दीवान चंद ने बाद में मुल्तान की मुहिम का नेतृत्व किया।"
+    },
+    "pa": {
+      "stem": "1813 ਵਿੱਚ ਅਟਕ ਨੇੜੇ ਅਫ਼ਗਾਨ ਵਜ਼ੀਰ ਫ਼ਤਿਹ ਖ਼ਾਨ ਨੂੰ ਕਿਹੜੇ ਸੈਨਾਪਤੀ ਨੇ ਹਰਾਇਆ?",
+      "options": [
+        "ਦੀਵਾਨ ਮੋਹਕਮ ਚੰਦ",
+        "ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ",
+        "ਜ਼ੋਰਾਵਰ ਸਿੰਘ",
+        "ਜਾਂ ਬਪਤਿਸਤ ਵੈਂਚੂਰਾ"
+      ],
+      "explanation": "ਮੋਹਕਮ ਚੰਦ ਨੇ ਅਟਕ ਤੋਂ ਫ਼ਤਿਹ ਖ਼ਾਨ ਦਾ ਘੇਰਾ ਚੁਕਵਾਇਆ। ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ ਨੇ ਬਾਅਦ ਵਿੱਚ ਮੁਲਤਾਨ ਦੀ ਮੁਹਿੰਮ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 156,
+    "ql": 100,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-556"
+    ],
+    "aliases": [
+      "GAP-556"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Nawab died defending Multan Fort against the Lahore army in 1818?",
+      "options": [
+        "Yar Muhammad Khan",
+        "Azim Khan",
+        "Jabbar Khan",
+        "Muzaffar Khan"
+      ],
+      "explanation": "Nawab Muzaffar Khan and two of his sons died during the final assault on the fort."
+    },
+    "hi": {
+      "stem": "1818 में लाहौर की सेना के विरुद्ध मुल्तान किले की रक्षा करते हुए कौन सा नवाब मारा गया?",
+      "options": [
+        "यार मुहम्मद खान",
+        "अजीम खान",
+        "जब्बार खान",
+        "मुजफ्फर खान"
+      ],
+      "explanation": "किले पर अंतिम हमले में नवाब मुजफ्फर खान और उसके दो बेटे मारे गए।"
+    },
+    "pa": {
+      "stem": "1818 ਵਿੱਚ ਲਾਹੌਰ ਦੀ ਫ਼ੌਜ ਵਿਰੁੱਧ ਮੁਲਤਾਨ ਦੇ ਕਿਲ੍ਹੇ ਦੀ ਰਾਖੀ ਕਰਦਿਆਂ ਕਿਹੜਾ ਨਵਾਬ ਮਾਰਿਆ ਗਿਆ?",
+      "options": [
+        "ਯਾਰ ਮੁਹੰਮਦ ਖ਼ਾਨ",
+        "ਅਜ਼ੀਮ ਖ਼ਾਨ",
+        "ਜੱਬਾਰ ਖ਼ਾਨ",
+        "ਮੁਜ਼ੱਫ਼ਰ ਖ਼ਾਨ"
+      ],
+      "explanation": "ਕਿਲ੍ਹੇ ਉੱਤੇ ਆਖ਼ਰੀ ਹਮਲੇ ਵਿੱਚ ਨਵਾਬ ਮੁਜ਼ੱਫ਼ਰ ਖ਼ਾਨ ਅਤੇ ਉਸ ਦੇ ਦੋ ਪੁੱਤਰ ਮਾਰੇ ਗਏ।"
+    }
+  },
+  {
+    "id": 157,
+    "ql": 100,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-557"
+    ],
+    "aliases": [
+      "GAP-557"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which Afghan governor opposed Misr Diwan Chand during the conquest of Kashmir in 1819?",
+      "options": [
+        "Fateh Khan",
+        "Jabbar Khan",
+        "Dost Muhammad Khan",
+        "Muzaffar Khan"
+      ],
+      "explanation": "Jabbar Khan defended the approaches to Kashmir. Prince Kharak Singh commanded a supporting column of the Lahore army."
+    },
+    "hi": {
+      "stem": "1819 में कश्मीर विजय के दौरान किस अफगान सूबेदार ने मिसर दीवान चंद का सामना किया?",
+      "options": [
+        "फतेह खान",
+        "जब्बार खान",
+        "दोस्त मुहम्मद खान",
+        "मुजफ्फर खान"
+      ],
+      "explanation": "जब्बार खान ने कश्मीर में प्रवेश के रास्तों की रक्षा की। कँवर खड़क सिंह लाहौर की सहायक टुकड़ी के सेनापति थे।"
+    },
+    "pa": {
+      "stem": "1819 ਵਿੱਚ ਕਸ਼ਮੀਰ ਦੀ ਜਿੱਤ ਵੇਲੇ ਕਿਹੜੇ ਅਫ਼ਗਾਨ ਸੂਬੇਦਾਰ ਨੇ ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ ਦਾ ਮੁਕਾਬਲਾ ਕੀਤਾ?",
+      "options": [
+        "ਫ਼ਤਿਹ ਖ਼ਾਨ",
+        "ਜੱਬਾਰ ਖ਼ਾਨ",
+        "ਦੋਸਤ ਮੁਹੰਮਦ ਖ਼ਾਨ",
+        "ਮੁਜ਼ੱਫ਼ਰ ਖ਼ਾਨ"
+      ],
+      "explanation": "ਜੱਬਾਰ ਖ਼ਾਨ ਨੇ ਕਸ਼ਮੀਰ ਨੂੰ ਜਾਂਦੇ ਰਾਹਾਂ ਦੀ ਰਾਖੀ ਕੀਤੀ। ਕੰਵਰ ਖੜਕ ਸਿੰਘ ਲਾਹੌਰ ਦੀ ਸਹਾਇਕ ਟੁਕੜੀ ਦੇ ਸੈਨਾਪਤੀ ਸਨ।"
+    }
+  },
+  {
+    "id": 158,
+    "ql": 100,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-558"
+    ],
+    "aliases": [
+      "GAP-558"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which battle was Akali Phula Singh martyred in 1823?",
+      "options": [
+        "Multan",
+        "Attock",
+        "Naushera",
+        "Jamrud"
+      ],
+      "explanation": "Akali Phula Singh led the Akali contingent in the fighting at Pir Sabak near Naushera."
+    },
+    "hi": {
+      "stem": "1823 में अकाली फूला सिंह किस लड़ाई में शहीद हुए?",
+      "options": [
+        "मुल्तान",
+        "अटक",
+        "नौशहरा",
+        "जमरूद"
+      ],
+      "explanation": "अकाली फूला सिंह ने नौशहरा के पास पीर सबक में अकाली जथ्थे का नेतृत्व किया।"
+    },
+    "pa": {
+      "stem": "1823 ਵਿੱਚ ਅਕਾਲੀ ਫੂਲਾ ਸਿੰਘ ਕਿਹੜੀ ਲੜਾਈ ਵਿੱਚ ਸ਼ਹੀਦ ਹੋਏ?",
+      "options": [
+        "ਮੁਲਤਾਨ",
+        "ਅਟਕ",
+        "ਨੌਸ਼ਹਿਰਾ",
+        "ਜਮਰੌਦ"
+      ],
+      "explanation": "ਅਕਾਲੀ ਫੂਲਾ ਸਿੰਘ ਨੇ ਨੌਸ਼ਹਿਰੇ ਨੇੜੇ ਪੀਰ ਸਬਕ ਵਿੱਚ ਅਕਾਲੀ ਜਥੇ ਦੀ ਅਗਵਾਈ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 159,
+    "ql": 100,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-559"
+    ],
+    "aliases": [
+      "GAP-559"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "On the banks of which river did the Afghan army take up positions at Naushera in 1823?",
+      "options": [
+        "Kabul",
+        "Indus",
+        "Chenab",
+        "Jhelum"
+      ],
+      "explanation": "Azim Khan’s army occupied positions on both banks of the Kabul River near Naushera."
+    },
+    "hi": {
+      "stem": "1823 में नौशहरा में अफगान सेना ने किस नदी के किनारों पर मोर्चे बनाए?",
+      "options": [
+        "काबुल",
+        "सिंधु",
+        "चिनाब",
+        "झेलम"
+      ],
+      "explanation": "अजीम खान की सेना ने नौशहरा के पास काबुल नदी के दोनों किनारों पर मोर्चे बनाए।"
+    },
+    "pa": {
+      "stem": "1823 ਵਿੱਚ ਨੌਸ਼ਹਿਰੇ ਵਿਖੇ ਅਫ਼ਗਾਨ ਫ਼ੌਜ ਨੇ ਕਿਹੜੇ ਦਰਿਆ ਦੇ ਕੰਢਿਆਂ ਉੱਤੇ ਮੋਰਚੇ ਲਾਏ?",
+      "options": [
+        "ਕਾਬੁਲ",
+        "ਸਿੰਧ",
+        "ਝਨਾਂ",
+        "ਜਿਹਲਮ"
+      ],
+      "explanation": "ਅਜ਼ੀਮ ਖ਼ਾਨ ਦੀ ਫ਼ੌਜ ਨੇ ਨੌਸ਼ਹਿਰੇ ਨੇੜੇ ਕਾਬੁਲ ਦਰਿਆ ਦੇ ਦੋਵਾਂ ਕੰਢਿਆਂ ਉੱਤੇ ਮੋਰਚੇ ਲਾਏ।"
+    }
+  },
+  {
+    "id": 161,
+    "ql": 100,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-561"
+    ],
+    "aliases": [
+      "GAP-561"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who led the Dogra expedition into Ladakh in 1834 under Gulab Singh of Jammu?",
+      "options": [
+        "Hari Singh Nalwa",
+        "Diwan Mokham Chand",
+        "Akali Phula Singh",
+        "Zorawar Singh"
+      ],
+      "explanation": "Zorawar Singh launched the expedition from Kishtwar while Jammu was under the authority of the Lahore Darbar."
+    },
+    "hi": {
+      "stem": "1834 में जम्मू के गुलाब सिंह के अधीन लद्दाख की ओर डोगरा मुहिम का नेतृत्व किसने किया?",
+      "options": [
+        "हरि सिंह नलवा",
+        "दीवान मोहकम चंद",
+        "अकाली फूला सिंह",
+        "जोरावर सिंह"
+      ],
+      "explanation": "जोरावर सिंह ने किश्तवाड़ से मुहिम शुरू की। उस समय जम्मू लाहौर दरबार के अधीन था।"
+    },
+    "pa": {
+      "stem": "1834 ਵਿੱਚ ਜੰਮੂ ਦੇ ਗੁਲਾਬ ਸਿੰਘ ਅਧੀਨ ਲੱਦਾਖ ਵੱਲ ਡੋਗਰਾ ਮੁਹਿੰਮ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਹਰੀ ਸਿੰਘ ਨਲੂਆ",
+        "ਦੀਵਾਨ ਮੋਹਕਮ ਚੰਦ",
+        "ਅਕਾਲੀ ਫੂਲਾ ਸਿੰਘ",
+        "ਜ਼ੋਰਾਵਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਜ਼ੋਰਾਵਰ ਸਿੰਘ ਨੇ ਕਿਸ਼ਤਵਾੜ ਤੋਂ ਮੁਹਿੰਮ ਸ਼ੁਰੂ ਕੀਤੀ। ਉਸ ਵੇਲੇ ਜੰਮੂ ਲਾਹੌਰ ਦਰਬਾਰ ਦੇ ਅਧੀਨ ਸੀ।"
+    }
+  },
+  {
+    "id": 162,
+    "ql": 100,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-562"
+    ],
+    "aliases": [
+      "GAP-562"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "The fort built by Hari Singh Nalwa at Jamrud guarded the entrance to which pass?",
+      "options": [
+        "Shipki La",
+        "Khyber",
+        "Zoji La",
+        "Bolan"
+      ],
+      "explanation": "Jamrud stood at the eastern entrance to the Khyber Pass on the route from Peshawar towards Kabul."
+    },
+    "hi": {
+      "stem": "हरि सिंह नलवा ने जमरूद का किला किस दर्रे के प्रवेश मार्ग की रक्षा के लिए बनवाया?",
+      "options": [
+        "शिपकी ला",
+        "खैबर",
+        "जोजी ला",
+        "बोलन"
+      ],
+      "explanation": "जमरूद पेशावर से काबुल जाने वाले रास्ते पर खैबर दर्रे के पूर्वी छोर पर था।"
+    },
+    "pa": {
+      "stem": "ਹਰੀ ਸਿੰਘ ਨਲੂਆ ਨੇ ਜਮਰੌਦ ਦਾ ਕਿਲ੍ਹਾ ਕਿਹੜੇ ਦੱਰੇ ਦੇ ਲਾਂਘੇ ਦੀ ਰਾਖੀ ਲਈ ਬਣਵਾਇਆ?",
+      "options": [
+        "ਸ਼ਿਪਕੀ ਲਾ",
+        "ਖ਼ੈਬਰ",
+        "ਜ਼ੋਜੀ ਲਾ",
+        "ਬੋਲਾਨ"
+      ],
+      "explanation": "ਜਮਰੌਦ ਪਿਸ਼ਾਵਰ ਤੋਂ ਕਾਬੁਲ ਜਾਂਦੇ ਰਾਹ ਉੱਤੇ ਖ਼ੈਬਰ ਦੱਰੇ ਦੇ ਪੂਰਬੀ ਸਿਰੇ ਉੱਤੇ ਸੀ।"
+    }
+  },
+  {
+    "id": 163,
+    "ql": 100,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-563"
+    ],
+    "aliases": [
+      "GAP-563"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which commander of the Lahore Darbar died fighting the Afghans at Jamrud in April 1837?",
+      "options": [
+        "Akali Phula Singh",
+        "Zorawar Singh",
+        "Hari Singh Nalwa",
+        "Misr Diwan Chand"
+      ],
+      "explanation": "Hari Singh Nalwa died on 30 April 1837. Akali Phula Singh had fallen at Naushera in 1823."
+    },
+    "hi": {
+      "stem": "अप्रैल 1837 में जमरूद में अफगानों से लड़ते हुए लाहौर दरबार के कौन से सेनापति शहीद हुए?",
+      "options": [
+        "अकाली फूला सिंह",
+        "जोरावर सिंह",
+        "हरि सिंह नलवा",
+        "मिसर दीवान चंद"
+      ],
+      "explanation": "हरि सिंह नलवा 30 अप्रैल 1837 को शहीद हुए। अकाली फूला सिंह 1823 में नौशहरा में शहीद हुए थे।"
+    },
+    "pa": {
+      "stem": "ਅਪਰੈਲ 1837 ਵਿੱਚ ਜਮਰੌਦ ਵਿਖੇ ਅਫ਼ਗਾਨਾਂ ਨਾਲ ਲੜਦਿਆਂ ਲਾਹੌਰ ਦਰਬਾਰ ਦੇ ਕਿਹੜੇ ਸੈਨਾਪਤੀ ਸ਼ਹੀਦ ਹੋਏ?",
+      "options": [
+        "ਅਕਾਲੀ ਫੂਲਾ ਸਿੰਘ",
+        "ਜ਼ੋਰਾਵਰ ਸਿੰਘ",
+        "ਹਰੀ ਸਿੰਘ ਨਲੂਆ",
+        "ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ"
+      ],
+      "explanation": "ਹਰੀ ਸਿੰਘ ਨਲੂਆ 30 ਅਪਰੈਲ 1837 ਨੂੰ ਸ਼ਹੀਦ ਹੋਏ। ਅਕਾਲੀ ਫੂਲਾ ਸਿੰਘ 1823 ਵਿੱਚ ਨੌਸ਼ਹਿਰੇ ਵਿਖੇ ਸ਼ਹੀਦ ਹੋਏ ਸਨ।"
+    }
+  },
+  {
+    "id": 112,
+    "ql": 101,
+    "difficulty": "Hard",
+    "sources": [
+      "012"
+    ],
+    "aliases": [
+      "012"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What was Maharaja Ranjit Singh's government called?",
+      "options": [
+        "Fauj-i-Khas",
+        "Sarkar-i-Khalsa",
+        "Sarbat Khalsa",
+        "Dal Khalsa"
+      ],
+      "explanation": "Sarkar-i-Khalsa was the name used for the government. The ruler’s personal name was absent from the state seal as well."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह की सरकार क्या कहलाती थी?",
+      "options": [
+        "फ़ौज-ए-ख़ास",
+        "सरकार-ए-खालसा",
+        "सरबत खालसा",
+        "दल खालसा"
+      ],
+      "explanation": "सरकार को सरकार-ए-खालसा कहा जाता था। राजकीय मुहर पर भी महाराजा का निजी नाम नहीं था।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਸਰਕਾਰ ਨੂੰ ਕੀ ਕਹਿੰਦੇ ਸਨ?",
+      "options": [
+        "ਫ਼ੌਜ-ਏ-ਖ਼ਾਸ",
+        "ਸਰਕਾਰ-ਏ-ਖ਼ਾਲਸਾ",
+        "ਸਰਬੱਤ ਖ਼ਾਲਸਾ",
+        "ਦਲ ਖ਼ਾਲਸਾ"
+      ],
+      "explanation": "ਰਾਜ ਪ੍ਰਬੰਧ ਨੂੰ ਸਰਕਾਰ-ਏ-ਖ਼ਾਲਸਾ ਕਿਹਾ ਜਾਂਦਾ ਸੀ। ਸਰਕਾਰੀ ਮੋਹਰ ਉੱਤੇ ਵੀ ਮਹਾਰਾਜੇ ਦਾ ਆਪਣਾ ਨਾਂ ਨਹੀਂ ਸੀ।"
+    }
+  },
+  {
+    "id": 121,
+    "ql": 101,
+    "difficulty": "Easy",
+    "sources": [
+      "021"
+    ],
+    "aliases": [
+      "021"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who was the Foreign Minister of Maharaja Ranjit Singh?",
+      "options": [
+        "Fakir Aziz-ud-Din",
+        "Misr Diwan Chand",
+        "Imam Baksh",
+        "Raja Dhian Singh"
+      ],
+      "explanation": "Fakir Aziz-ud-Din served as Foreign Minister. He handled important diplomatic matters for the Lahore Darbar."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह के विदेश मंत्री कौन थे?",
+      "options": [
+        "फकीर अजीजुद्दीन",
+        "मिसर दीवान चंद",
+        "इमाम बख्श",
+        "राजा ध्यान सिंह"
+      ],
+      "explanation": "फकीर अजीजुद्दीन विदेश मंत्री थे। वे लाहौर दरबार के महत्त्वपूर्ण कूटनीतिक मामलों को संभालते थे।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦਾ ਵਿਦੇਸ਼ ਮੰਤਰੀ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਫ਼ਕੀਰ ਅਜ਼ੀਜ਼ਉੱਦੀਨ",
+        "ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ",
+        "ਇਮਾਮ ਬਖ਼ਸ਼",
+        "ਰਾਜਾ ਧਿਆਨ ਸਿੰਘ"
+      ],
+      "explanation": "ਫ਼ਕੀਰ ਅਜ਼ੀਜ਼ਉੱਦੀਨ ਵਿਦੇਸ਼ ਮੰਤਰੀ ਸੀ। ਉਹ ਲਾਹੌਰ ਦਰਬਾਰ ਦੇ ਅਹਿਮ ਕੂਟਨੀਤਿਕ ਮਾਮਲੇ ਸੰਭਾਲਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 135,
+    "ql": 101,
+    "difficulty": "Medium",
+    "sources": [
+      "035"
+    ],
+    "aliases": [
+      "035"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who held the office of Deorhiwala under Maharaja Ranjit Singh?",
+      "options": [
+        "Imam Baksh",
+        "Misr Diwan Chand",
+        "Khushal Singh",
+        "Fakir Aziz-ud-Din"
+      ],
+      "explanation": "Khushal Singh served as Deorhiwala at the royal court. The kotwal, Imam Bakhsh, was responsible for policing Lahore city."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह के अधीन ड्योढ़ीवाला का पद किसके पास था?",
+      "options": [
+        "इमाम बख्श",
+        "मिसर दीवान चंद",
+        "खुशहाल सिंह",
+        "फकीर अजीजुद्दीन"
+      ],
+      "explanation": "खुशाल सिंह राजदरबार के ड्योढ़ीवाला थे। लाहौर शहर की पुलिस का ज़िम्मा कोतवाल इमाम बख़्श के पास था।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਅਧੀਨ ਡਿਉੜੀਵਾਲਾ ਦਾ ਅਹੁਦਾ ਕਿਸ ਕੋਲ ਸੀ?",
+      "options": [
+        "ਇਮਾਮ ਬਖ਼ਸ਼",
+        "ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ",
+        "ਖੁਸ਼ਹਾਲ ਸਿੰਘ",
+        "ਫ਼ਕੀਰ ਅਜ਼ੀਜ਼ਉੱਦੀਨ"
+      ],
+      "explanation": "ਖ਼ੁਸ਼ਹਾਲ ਸਿੰਘ ਸ਼ਾਹੀ ਦਰਬਾਰ ਦੇ ਡਿਓਢੀਵਾਲਾ ਸਨ। ਲਾਹੌਰ ਸ਼ਹਿਰ ਦੀ ਪੁਲਿਸ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕੋਤਵਾਲ ਇਮਾਮ ਬਖ਼ਸ਼ ਕੋਲ ਸੀ।"
+    }
+  },
+  {
+    "id": 143,
+    "ql": 101,
+    "difficulty": "Hard",
+    "sources": [
+      "MTF-009"
+    ],
+    "aliases": [
+      "MTF-009"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Match the Lahore Darbar officials with their roles.\n\nList I\nA. Raja Dhian Singh\nB. Fakir Aziz-ud-Din\nC. Diwan Bhiwani Das\nD. Hari Singh Nalwa\n\nList II\n1. Foreign Minister\n2. Military commander\n3. Prime Minister\n4. Finance Minister",
+      "options": [
+        "A-1, B-3, C-4, D-2",
+        "A-3, B-1, C-2, D-4",
+        "A-1, B-3, C-2, D-4",
+        "A-3, B-1, C-4, D-2"
+      ],
+      "explanation": "Fakir Aziz-ud-Din managed foreign relations and Diwan Bhiwani Das managed revenue and expenditure. Raja Dhian Singh was prime minister and Hari Singh Nalwa commanded troops."
+    },
+    "hi": {
+      "stem": "लाहौर दरबार के अधिकारियों को उनके काम से मिलाइए।\n\nसूची-1\nA. राजा ध्यान सिंह\nB. फकीर अजीजुद्दीन\nC. दीवान भवानी दास\nD. हरि सिंह नलवा\n\nसूची-2\n1. विदेश मंत्री\n2. सैन्य कमांडर\n3. प्रधान मंत्री\n4. वित्त मंत्री",
+      "options": [
+        "A-1, B-3, C-4, D-2",
+        "A-3, B-1, C-2, D-4",
+        "A-1, B-3, C-2, D-4",
+        "A-3, B-1, C-4, D-2"
+      ],
+      "explanation": "विदेश और वित्त विभाग अलग थे। फकीर अजीजुद्दीन विदेशी संबंध और दीवान भवानी दास आय-व्यय संभालते थे। राजा ध्यान सिंह प्रधानमंत्री और हरि सिंह नलवा सेनापति थे।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਦਰਬਾਰ ਦੇ ਅਧਿਕਾਰੀਆਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਕੰਮ ਨਾਲ ਮਿਲਾਓ।\n\nਸੂਚੀ-1\nA. ਰਾਜਾ ਧਿਆਨ ਸਿੰਘ\nB. ਫ਼ਕੀਰ ਅਜ਼ੀਜ਼ਉੱਦੀਨ\nC. ਦੀਵਾਨ ਭਵਾਨੀ ਦਾਸ\nD. ਹਰੀ ਸਿੰਘ ਨਲਵਾ\n\nਸੂਚੀ-2\n1. ਵਿਦੇਸ਼ ਮੰਤਰੀ\n2. ਫ਼ੌਜੀ ਕਮਾਂਡਰ\n3. ਪ੍ਰਧਾਨ ਮੰਤਰੀ\n4. ਵਿੱਤ ਮੰਤਰੀ",
+      "options": [
+        "A-1, B-3, C-4, D-2",
+        "A-3, B-1, C-2, D-4",
+        "A-1, B-3, C-2, D-4",
+        "A-3, B-1, C-4, D-2"
+      ],
+      "explanation": "ਵਿਦੇਸ਼ ਅਤੇ ਵਿੱਤ ਦੇ ਮਹਿਕਮੇ ਵੱਖਰੇ ਸਨ। ਫ਼ਕੀਰ ਅਜ਼ੀਜ਼ਉੱਦੀਨ ਵਿਦੇਸ਼ੀ ਸੰਬੰਧ ਅਤੇ ਦੀਵਾਨ ਭਵਾਨੀ ਦਾਸ ਆਮਦਨ ਅਤੇ ਖ਼ਰਚ ਸੰਭਾਲਦੇ ਸਨ। ਰਾਜਾ ਧਿਆਨ ਸਿੰਘ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਸਨ ਅਤੇ ਹਰੀ ਸਿੰਘ ਨਲਵਾ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਕਰਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 148,
+    "ql": 101,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-548"
+    ],
+    "aliases": [
+      "GAP-548"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which language was used for official work at Ranjit Singh's court?",
+      "options": [
+        "Punjabi",
+        "Persian",
+        "Sanskrit",
+        "English"
+      ],
+      "explanation": "Persian was used for official correspondence and accounts. The Khalsa Darbar Records preserve examples of this administrative practice."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह के दरबार में सरकारी काम किस भाषा में होता था?",
+      "options": [
+        "पंजाबी",
+        "फारसी",
+        "संस्कृत",
+        "अंग्रेजी"
+      ],
+      "explanation": "सरकारी पत्राचार और हिसाब-किताब फ़ारसी में होता था। खालसा दरबार के अभिलेखों में इसके उदाहरण मिलते हैं।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਦਰਬਾਰ ਵਿੱਚ ਸਰਕਾਰੀ ਕੰਮ ਕਿਹੜੀ ਭਾਸ਼ਾ ਵਿੱਚ ਹੁੰਦਾ ਸੀ?",
+      "options": [
+        "ਪੰਜਾਬੀ",
+        "ਫ਼ਾਰਸੀ",
+        "ਸੰਸਕ੍ਰਿਤ",
+        "ਅੰਗਰੇਜ਼ੀ"
+      ],
+      "explanation": "ਸਰਕਾਰੀ ਚਿੱਠੀ-ਪੱਤਰ ਤੇ ਹਿਸਾਬ-ਕਿਤਾਬ ਫ਼ਾਰਸੀ ਵਿੱਚ ਹੁੰਦਾ ਸੀ। ਖ਼ਾਲਸਾ ਦਰਬਾਰ ਦੇ ਰਿਕਾਰਡਾਂ ਵਿੱਚ ਇਸ ਦੀਆਂ ਮਿਸਾਲਾਂ ਮਿਲਦੀਆਂ ਹਨ।"
+    }
+  },
+  {
+    "id": 171,
+    "ql": 101,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-571"
+    ],
+    "aliases": [
+      "GAP-571"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which member of the Fakir family was put in charge of Lahore’s dispensaries when Ranjit Singh became Maharaja in 1801?",
+      "options": [
+        "Fakir Nuruddin",
+        "Fakir Wahiduddin",
+        "Fakir Imamuddin",
+        "Fakir Azizuddin"
+      ],
+      "explanation": "Nuruddin served as court physician and supervised the city’s dispensaries. Azizuddin was known for diplomacy."
+    },
+    "hi": {
+      "stem": "1801 में रणजीत सिंह के महाराजा बनने पर फकीर परिवार के किस सदस्य को लाहौर के दवाखानों की जिम्मेदारी मिली?",
+      "options": [
+        "फकीर नूरुद्दीन",
+        "फकीर वहीदुद्दीन",
+        "फकीर इमामुद्दीन",
+        "फकीर अजीजुद्दीन"
+      ],
+      "explanation": "नूरुद्दीन दरबारी हकीम थे और शहर के दवाखानों का प्रबंध देखते थे। अजीजुद्दीन कूटनीति के लिए जाने जाते थे।"
+    },
+    "pa": {
+      "stem": "1801 ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਮਹਾਰਾਜਾ ਬਣਨ ਵੇਲੇ ਫ਼ਕੀਰ ਪਰਿਵਾਰ ਦੇ ਕਿਸ ਜੀਅ ਨੂੰ ਲਾਹੌਰ ਦੇ ਦਵਾਖ਼ਾਨਿਆਂ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਮਿਲੀ?",
+      "options": [
+        "ਫ਼ਕੀਰ ਨੂਰੁੱਦੀਨ",
+        "ਫ਼ਕੀਰ ਵਹੀਦੁੱਦੀਨ",
+        "ਫ਼ਕੀਰ ਇਮਾਮੁੱਦੀਨ",
+        "ਫ਼ਕੀਰ ਅਜ਼ੀਜ਼ੁੱਦੀਨ"
+      ],
+      "explanation": "ਨੂਰੁੱਦੀਨ ਦਰਬਾਰੀ ਹਕੀਮ ਸਨ ਅਤੇ ਸ਼ਹਿਰ ਦੇ ਦਵਾਖ਼ਾਨਿਆਂ ਦਾ ਪ੍ਰਬੰਧ ਵੇਖਦੇ ਸਨ। ਅਜ਼ੀਜ਼ੁੱਦੀਨ ਕੂਟਨੀਤੀ ਲਈ ਜਾਣੇ ਜਾਂਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 172,
+    "ql": 101,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-572"
+    ],
+    "aliases": [
+      "GAP-572"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who wrote Umdat-ut-Tawarikh, the Persian chronicle of the Lahore Darbar?",
+      "options": [
+        "Ganesh Das Wadhera",
+        "Ratan Singh Bhangu",
+        "Khafi Khan",
+        "Sohan Lal Suri"
+      ],
+      "explanation": "Sohan Lal Suri recorded the reign of Ranjit Singh and the events under his successors."
+    },
+    "hi": {
+      "stem": "लाहौर दरबार का फारसी इतिहास उमदत-उत-तवारीख किसने लिखा?",
+      "options": [
+        "गणेश दास वढेरा",
+        "रतन सिंह भंगू",
+        "खाफी खान",
+        "सोहन लाल सूरी"
+      ],
+      "explanation": "सोहन लाल सूरी ने रणजीत सिंह और उनके उत्तराधिकारियों के शासन की घटनाएँ दर्ज कीं।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਦਰਬਾਰ ਦਾ ਫ਼ਾਰਸੀ ਇਤਿਹਾਸ ਉਮਦਤ-ਉਤ-ਤਵਾਰੀਖ਼ ਕਿਸ ਨੇ ਲਿਖਿਆ?",
+      "options": [
+        "ਗਣੇਸ਼ ਦਾਸ ਵਢੇਰਾ",
+        "ਰਤਨ ਸਿੰਘ ਭੰਗੂ",
+        "ਖ਼ਾਫ਼ੀ ਖ਼ਾਨ",
+        "ਸੋਹਣ ਲਾਲ ਸੂਰੀ"
+      ],
+      "explanation": "ਸੋਹਣ ਲਾਲ ਸੂਰੀ ਨੇ ਰਣਜੀਤ ਸਿੰਘ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਵਾਰਸਾਂ ਦੇ ਰਾਜ ਦੀਆਂ ਘਟਨਾਵਾਂ ਦਰਜ ਕੀਤੀਆਂ।"
+    }
+  },
+  {
+    "id": 184,
+    "ql": 101,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1332"
+    ],
+    "aliases": [
+      "GAP-1332"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "At Ranjit Singh’s court, which official kept the royal robes and also had custody of treaties and important orders?",
+      "options": [
+        "Kotwal",
+        "Kardar",
+        "Darogha of the Toshakhana",
+        "Qanungo"
+      ],
+      "explanation": "The Toshakhana held the royal regalia. Its head also preserved state documents, including copies of royal orders."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह के दरबार में शाही पोशाकों के साथ संधियाँ और महत्त्वपूर्ण आदेश किस अधिकारी की देखरेख में रहते थे?",
+      "options": [
+        "कोतवाल",
+        "कारदार",
+        "तोशाखाने का दारोगा",
+        "कानूनगो"
+      ],
+      "explanation": "तोशाखाने में शाही सामान रखा जाता था। इसका दारोगा शाही आदेशों की प्रतियों समेत राजकीय दस्तावेज भी सँभालता था।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਦਰਬਾਰ ਵਿੱਚ ਸ਼ਾਹੀ ਪੁਸ਼ਾਕਾਂ ਦੇ ਨਾਲ ਸੰਧੀਆਂ ਅਤੇ ਅਹਿਮ ਹੁਕਮ ਕਿਹੜਾ ਅਧਿਕਾਰੀ ਸੰਭਾਲਦਾ ਸੀ?",
+      "options": [
+        "ਕੋਤਵਾਲ",
+        "ਕਾਰਦਾਰ",
+        "ਤੋਸ਼ਾਖਾਨੇ ਦਾ ਦਾਰੋਗਾ",
+        "ਕਾਨੂੰਗੋ"
+      ],
+      "explanation": "ਤੋਸ਼ਾਖਾਨੇ ਵਿੱਚ ਸ਼ਾਹੀ ਸਾਮਾਨ ਰੱਖਿਆ ਜਾਂਦਾ ਸੀ। ਇਸ ਦਾ ਦਾਰੋਗਾ ਸ਼ਾਹੀ ਹੁਕਮਾਂ ਦੀਆਂ ਨਕਲਾਂ ਸਮੇਤ ਸਰਕਾਰੀ ਦਸਤਾਵੇਜ਼ ਵੀ ਸੰਭਾਲਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 125,
+    "ql": 102,
+    "difficulty": "Easy",
+    "sources": [
+      "025"
+    ],
+    "aliases": [
+      "025"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "How many major provinces were there in Maharaja Ranjit Singh's empire?",
+      "options": [
+        "4",
+        "2",
+        "5",
+        "8"
+      ],
+      "explanation": "The empire was divided into four major provinces. These were Lahore, Multan, Kashmir and Peshawar."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह के साम्राज्य में कितने प्रमुख सूबे थे?",
+      "options": [
+        "4",
+        "2",
+        "5",
+        "8"
+      ],
+      "explanation": "साम्राज्य को 4 प्रमुख सूबों में बाँटा गया था। ये लाहौर, मुल्तान, कश्मीर और पेशावर थे।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਸਾਮਰਾਜ ਵਿੱਚ ਕਿੰਨੇ ਮੁੱਖ ਸੂਬੇ ਸਨ?",
+      "options": [
+        "4",
+        "2",
+        "5",
+        "8"
+      ],
+      "explanation": "ਸਾਮਰਾਜ ਨੂੰ 4 ਮੁੱਖ ਸੂਬਿਆਂ ਵਿੱਚ ਵੰਡਿਆ ਗਿਆ ਸੀ। ਇਹ ਲਾਹੌਰ, ਮੁਲਤਾਨ, ਕਸ਼ਮੀਰ ਅਤੇ ਪਿਸ਼ਾਵਰ ਸਨ।"
+    }
+  },
+  {
+    "id": 126,
+    "ql": 102,
+    "difficulty": "Medium",
+    "sources": [
+      "026"
+    ],
+    "aliases": [
+      "026"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which province included Amritsar in the later years of Ranjit Singh’s reign?",
+      "options": [
+        "Peshawar",
+        "Kashmir",
+        "Lahore",
+        "Multan"
+      ],
+      "explanation": "The Lahore province included the Majha region and both Lahore and Amritsar. The other three principal provinces were Multan, Kashmir and Peshawar."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह के शासन के अंतिम वर्षों में अमृतसर किस सूबे में था?",
+      "options": [
+        "पेशावर",
+        "कश्मीर",
+        "लाहौर",
+        "मुल्तान"
+      ],
+      "explanation": "लाहौर सूबे में माझा क्षेत्र सहित लाहौर और अमृतसर दोनों शहर थे। बाकी तीन मुख्य सूबे मुल्तान, कश्मीर और पेशावर थे।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਰਾਜ ਦੇ ਆਖ਼ਰੀ ਸਾਲਾਂ ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਕਿਹੜੇ ਸੂਬੇ ਵਿੱਚ ਸੀ?",
+      "options": [
+        "ਪਿਸ਼ਾਵਰ",
+        "ਕਸ਼ਮੀਰ",
+        "ਲਾਹੌਰ",
+        "ਮੁਲਤਾਨ"
+      ],
+      "explanation": "ਲਾਹੌਰ ਸੂਬੇ ਵਿੱਚ ਮਾਝੇ ਸਮੇਤ ਲਾਹੌਰ ਤੇ ਅੰਮ੍ਰਿਤਸਰ ਦੋਵੇਂ ਸ਼ਹਿਰ ਸਨ। ਬਾਕੀ ਤਿੰਨ ਮੁੱਖ ਸੂਬੇ ਮੁਲਤਾਨ, ਕਸ਼ਮੀਰ ਤੇ ਪਿਸ਼ਾਵਰ ਸਨ।"
+    }
+  },
+  {
+    "id": 127,
+    "ql": 102,
+    "difficulty": "Easy",
+    "sources": [
+      "027"
+    ],
+    "aliases": [
+      "027"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What was the head of a Suba called under Maharaja Ranjit Singh?",
+      "options": [
+        "Kotwal",
+        "Nazim",
+        "Muqaddam",
+        "Deorhiwala"
+      ],
+      "explanation": "A Suba was headed by a Nazim. The Suba was one of the major units of provincial administration."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह के शासन में सूबे का प्रमुख क्या कहलाता था?",
+      "options": [
+        "कोतवाल",
+        "नाजिम",
+        "मुकद्दम",
+        "ड्योढ़ीवाला"
+      ],
+      "explanation": "सूबे का प्रमुख नाजिम कहलाता था। सूबा प्रांतीय प्रशासन की प्रमुख इकाइयों में था।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਰਾਜ ਵਿੱਚ ਸੂਬੇ ਦਾ ਮੁਖੀ ਕੀ ਕਹਾਉਂਦਾ ਸੀ?",
+      "options": [
+        "ਕੋਤਵਾਲ",
+        "ਨਾਜ਼ਿਮ",
+        "ਮੁਕੱਦਮ",
+        "ਡਿਉੜੀਵਾਲਾ"
+      ],
+      "explanation": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਰਾਜ ਵਿੱਚ ਸੂਬੇ ਦੇ ਪ੍ਰਸ਼ਾਸਨ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਨਾਜ਼ਿਮ ਦੀ ਹੁੰਦੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 128,
+    "ql": 102,
+    "difficulty": "Easy",
+    "sources": [
+      "028"
+    ],
+    "aliases": [
+      "028"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What was the smallest unit of administration under Maharaja Ranjit Singh?",
+      "options": [
+        "Suba",
+        "Taluqa",
+        "Pargana",
+        "Mauza"
+      ],
+      "explanation": "Mauza was the smallest administrative unit. It corresponded to the village level of administration."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह के शासन की सबसे छोटी प्रशासनिक इकाई क्या थी?",
+      "options": [
+        "सूबा",
+        "तालुका",
+        "परगना",
+        "मौजा"
+      ],
+      "explanation": "मौजा सबसे छोटी प्रशासनिक इकाई थी। यह गाँव स्तर की प्रशासनिक इकाई थी।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਰਾਜ ਦੀ ਸਭ ਤੋਂ ਛੋਟੀ ਪ੍ਰਸ਼ਾਸਕੀ ਇਕਾਈ ਕੀ ਸੀ?",
+      "options": [
+        "ਸੂਬਾ",
+        "ਤਾਲੁਕਾ",
+        "ਪਰਗਣਾ",
+        "ਮੌਜਾ"
+      ],
+      "explanation": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਰਾਜ ਵਿੱਚ ਸਭ ਤੋਂ ਛੋਟੀ ਪ੍ਰਸ਼ਾਸਕੀ ਇਕਾਈ ਪਿੰਡ ਸੀ। ਇਸ ਨੂੰ ਮੌਜਾ ਕਿਹਾ ਜਾਂਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 129,
+    "ql": 102,
+    "difficulty": "Medium",
+    "sources": [
+      "029"
+    ],
+    "aliases": [
+      "029"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which village official collected land revenue under Ranjit Singh?",
+      "options": [
+        "Muqaddam",
+        "Nazim",
+        "Qanungo",
+        "Chaudhri"
+      ],
+      "explanation": "The muqaddam collected the village revenue. A chaudhri looked after a group of villages and a qanungo kept the fiscal records."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह के शासन में गाँव के स्तर पर लगान कौन वसूलता था?",
+      "options": [
+        "मुकद्दम",
+        "नाज़िम",
+        "कानूनगो",
+        "चौधरी"
+      ],
+      "explanation": "मुकद्दम गाँव का लगान वसूलता था। चौधरी कई गाँवों का काम देखता था और कानूनगो लगान का रिकॉर्ड रखता था।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਰਾਜ ਵੇਲੇ ਪਿੰਡ ਪੱਧਰ ਉੱਤੇ ਮਾਲੀਆ ਕੌਣ ਉਗਰਾਹੁੰਦਾ ਸੀ?",
+      "options": [
+        "ਮੁਕੱਦਮ",
+        "ਨਾਜ਼ਿਮ",
+        "ਕਾਨੂੰਗੋ",
+        "ਚੌਧਰੀ"
+      ],
+      "explanation": "ਮੁਕੱਦਮ ਪਿੰਡ ਦਾ ਮਾਲੀਆ ਉਗਰਾਹੁੰਦਾ ਸੀ। ਚੌਧਰੀ ਕਈ ਪਿੰਡਾਂ ਦਾ ਕੰਮ ਵੇਖਦਾ ਸੀ ਤੇ ਕਾਨੂੰਗੋ ਮਾਲੀਏ ਦਾ ਰਿਕਾਰਡ ਰੱਖਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 134,
+    "ql": 102,
+    "difficulty": "Medium",
+    "sources": [
+      "034"
+    ],
+    "aliases": [
+      "034"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who was the Kotwal of Lahore under Maharaja Ranjit Singh?",
+      "options": [
+        "Hari Singh Nalwa",
+        "Khushal Singh",
+        "Imam Baksh",
+        "Raja Dhian Singh"
+      ],
+      "explanation": "Imam Bakhsh supervised policing in Lahore as kotwal. Fakir Imam-ud-Din held a different post at Gobindgarh Fort in Amritsar."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह के अधीन लाहौर का कोतवाल कौन था?",
+      "options": [
+        "हरि सिंह नलवा",
+        "खुशहाल सिंह",
+        "इमाम बख्श",
+        "राजा ध्यान सिंह"
+      ],
+      "explanation": "कोतवाल इमाम बख़्श लाहौर की पुलिस व्यवस्था देखते थे। फ़कीर इमामुद्दीन अमृतसर के गोबिंदगढ़ किले के प्रभारी थे।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਅਧੀਨ ਲਾਹੌਰ ਦਾ ਕੋਤਵਾਲ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਹਰੀ ਸਿੰਘ ਨਲਵਾ",
+        "ਖੁਸ਼ਹਾਲ ਸਿੰਘ",
+        "ਇਮਾਮ ਬਖ਼ਸ਼",
+        "ਰਾਜਾ ਧਿਆਨ ਸਿੰਘ"
+      ],
+      "explanation": "ਕੋਤਵਾਲ ਇਮਾਮ ਬਖ਼ਸ਼ ਲਾਹੌਰ ਦੀ ਪੁਲਿਸ ਦਾ ਪ੍ਰਬੰਧ ਵੇਖਦੇ ਸਨ। ਫ਼ਕੀਰ ਇਮਾਮੁੱਦੀਨ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਗੋਬਿੰਦਗੜ੍ਹ ਕਿਲ੍ਹੇ ਦੇ ਇੰਚਾਰਜ ਸਨ।"
+    }
+  },
+  {
+    "id": 144,
+    "ql": 102,
+    "difficulty": "Hard",
+    "sources": [
+      "MTF-010"
+    ],
+    "aliases": [
+      "MTF-010"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Match the administrative or military unit with its officer.\n\nList I\nA. Suba\nB. Mauza\nC. Fauj-i-Khas\nD. Lahore city police\n\nList II\n1. General Ventura\n2. Nazim\n3. Kotwal Imam Bakhsh\n4. Muqaddam",
+      "options": [
+        "A-2, B-3, C-1, D-4",
+        "A-2, B-4, C-1, D-3",
+        "A-1, B-4, C-2, D-3",
+        "A-1, B-3, C-2, D-4"
+      ],
+      "explanation": "A Suba was a province under a Nazim, while a Mauza was a village under a Muqaddam. Ventura helped train the Fauj-i-Khas. Kotwal Imam Bakhsh oversaw policing in Lahore."
+    },
+    "hi": {
+      "stem": "प्रशासनिक या सैन्य इकाई को उसके अधिकारी से मिलाइए।\n\nसूची-1\nA. सूबा\nB. मौजा\nC. फौज-ए-खास\nD. लाहौर नगर पुलिस\n\nसूची-2\n1. जनरल वेंतूरा\n2. नाजिम\n3. कोतवाल इमाम बख्श\n4. मुकद्दम",
+      "options": [
+        "A-2, B-3, C-1, D-4",
+        "A-2, B-4, C-1, D-3",
+        "A-1, B-4, C-2, D-3",
+        "A-1, B-3, C-2, D-4"
+      ],
+      "explanation": "सूबा एक प्रांत था जिसका प्रमुख नाजिम था। मौजा गाँव था जिसका मुखिया मुकद्दम था। वेंतूरा ने फौज-ए-खास को प्रशिक्षण दिया और कोतवाल इमाम बख्श ने लाहौर की पुलिस व्यवस्था संभाली।"
+    },
+    "pa": {
+      "stem": "ਪ੍ਰਬੰਧਕੀ ਜਾਂ ਫ਼ੌਜੀ ਇਕਾਈ ਨੂੰ ਉਸ ਦੇ ਅਫ਼ਸਰ ਨਾਲ ਮਿਲਾਓ।\n\nਸੂਚੀ-1\nA. ਸੂਬਾ\nB. ਮੌਜਾ\nC. ਫ਼ੌਜ-ਏ-ਖ਼ਾਸ\nD. ਲਾਹੌਰ ਦੀ ਪੁਲਿਸ\n\nਸੂਚੀ-2\n1. ਜਨਰਲ ਵੈਂਤੂਰਾ\n2. ਨਾਜ਼ਿਮ\n3. ਕੋਤਵਾਲ ਇਮਾਮ ਬਖ਼ਸ਼\n4. ਮੁਕੱਦਮ",
+      "options": [
+        "A-2, B-3, C-1, D-4",
+        "A-2, B-4, C-1, D-3",
+        "A-1, B-4, C-2, D-3",
+        "A-1, B-3, C-2, D-4"
+      ],
+      "explanation": "ਸੂਬੇ ਦਾ ਮੁਖੀ ਨਾਜ਼ਿਮ ਸੀ ਅਤੇ ਮੌਜਾ ਭਾਵ ਪਿੰਡ ਦਾ ਮੁਖੀ ਮੁਕੱਦਮ ਸੀ। ਵੈਂਤੂਰਾ ਨੇ ਫ਼ੌਜ-ਏ-ਖ਼ਾਸ ਨੂੰ ਸਿਖਲਾਈ ਦਿੱਤੀ। ਕੋਤਵਾਲ ਇਮਾਮ ਬਖ਼ਸ਼ ਲਾਹੌਰ ਦੀ ਪੁਲਿਸ ਦਾ ਕੰਮ ਸੰਭਾਲਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 160,
+    "ql": 102,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-560"
+    ],
+    "aliases": [
+      "GAP-560"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which town did Hari Singh Nalwa found while administering Hazara?",
+      "options": [
+        "Attock",
+        "Wazirabad",
+        "Peshawar",
+        "Haripur"
+      ],
+      "explanation": "Haripur developed into a trading centre in Hazara during Sikh rule."
+    },
+    "hi": {
+      "stem": "हजारा का प्रबंध सँभालते समय हरि सिंह नलवा ने कौन सा नगर बसाया?",
+      "options": [
+        "अटक",
+        "वजीराबाद",
+        "पेशावर",
+        "हरिपुर"
+      ],
+      "explanation": "सिख शासन में हरिपुर हजारा का एक व्यापारिक केंद्र बना।"
+    },
+    "pa": {
+      "stem": "ਹਜ਼ਾਰੇ ਦਾ ਪ੍ਰਬੰਧ ਸੰਭਾਲਦਿਆਂ ਹਰੀ ਸਿੰਘ ਨਲੂਆ ਨੇ ਕਿਹੜਾ ਸ਼ਹਿਰ ਵਸਾਇਆ?",
+      "options": [
+        "ਅਟਕ",
+        "ਵਜ਼ੀਰਾਬਾਦ",
+        "ਪਿਸ਼ਾਵਰ",
+        "ਹਰੀਪੁਰ"
+      ],
+      "explanation": "ਸਿੱਖ ਰਾਜ ਵੇਲੇ ਹਰੀਪੁਰ ਹਜ਼ਾਰੇ ਵਿੱਚ ਵਪਾਰ ਦਾ ਇੱਕ ਕੇਂਦਰ ਬਣ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 167,
+    "ql": 102,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-567"
+    ],
+    "aliases": [
+      "GAP-567"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who maintained the fiscal records of a pargana under Ranjit Singh?",
+      "options": [
+        "Qanungo",
+        "Nazim",
+        "Kotwal",
+        "Deorhiwala"
+      ],
+      "explanation": "The qanungo maintained revenue records. The village muqaddam helped collect revenue."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह के शासन में परगने के राजस्व अभिलेख कौन रखता था?",
+      "options": [
+        "कानूनगो",
+        "नाजिम",
+        "कोतवाल",
+        "ड्योढ़ीवाला"
+      ],
+      "explanation": "कानूनगो लगान का रिकॉर्ड रखता था। गाँव का मुकद्दम लगान वसूलने में मदद करता था।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਰਾਜ ਵਿੱਚ ਪਰਗਣੇ ਦੇ ਮਾਲੀਏ ਦਾ ਰਿਕਾਰਡ ਕੌਣ ਰੱਖਦਾ ਸੀ?",
+      "options": [
+        "ਕਾਨੂੰਨਗੋ",
+        "ਨਾਜ਼ਿਮ",
+        "ਕੋਤਵਾਲ",
+        "ਡਿਓਢੀਵਾਲਾ"
+      ],
+      "explanation": "ਕਾਨੂੰਨਗੋ ਮਾਲੀਏ ਦਾ ਰਿਕਾਰਡ ਰੱਖਦਾ ਸੀ। ਪਿੰਡ ਦਾ ਮੁਕੱਦਮ ਮਾਲੀਆ ਵਸੂਲਣ ਵਿੱਚ ਮਦਦ ਕਰਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 168,
+    "ql": 102,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-568"
+    ],
+    "aliases": [
+      "GAP-568"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who was in charge of a group of villages called a tappa or taluqa in Ranjit Singh’s revenue administration?",
+      "options": [
+        "Muqaddam",
+        "Kotwal",
+        "Granthi",
+        "Chaudhri"
+      ],
+      "explanation": "A muqaddam worked at village level. A chaudhri looked after a group of villages."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह की राजस्व व्यवस्था में टप्पा या तालुका कहलाने वाले गाँवों के समूह का प्रभारी कौन था?",
+      "options": [
+        "मुकद्दम",
+        "कोतवाल",
+        "ग्रंथी",
+        "चौधरी"
+      ],
+      "explanation": "मुकद्दम एक गाँव का काम देखता था। चौधरी कई गाँवों का काम सँभालता था।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਮਾਲ ਪ੍ਰਬੰਧ ਵਿੱਚ ਟੱਪਾ ਜਾਂ ਤਾਲੁਕਾ ਕਹੇ ਜਾਂਦੇ ਪਿੰਡਾਂ ਦੇ ਸਮੂਹ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਕਿਸ ਕੋਲ ਸੀ?",
+      "options": [
+        "ਮੁਕੱਦਮ",
+        "ਕੋਤਵਾਲ",
+        "ਗ੍ਰੰਥੀ",
+        "ਚੌਧਰੀ"
+      ],
+      "explanation": "ਮੁਕੱਦਮ ਇੱਕ ਪਿੰਡ ਦਾ ਕੰਮ ਵੇਖਦਾ ਸੀ। ਚੌਧਰੀ ਕਈ ਪਿੰਡਾਂ ਦਾ ਕੰਮ ਸੰਭਾਲਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 170,
+    "ql": 102,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-570"
+    ],
+    "aliases": [
+      "GAP-570"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which European officer administered Wazirabad and later became governor of Peshawar after Hari Singh Nalwa’s death?",
+      "options": [
+        "Jean-François Allard",
+        "Claude Auguste Court",
+        "Paolo Avitabile",
+        "Jean-Baptiste Ventura"
+      ],
+      "explanation": "Avitabile took charge of Wazirabad in 1829 and became governor of Peshawar in 1837."
+    },
+    "hi": {
+      "stem": "कौन सा यूरोपीय अधिकारी वजीराबाद का प्रबंध सँभालने के बाद हरि सिंह नलवा की मृत्यु पर पेशावर का गवर्नर बना?",
+      "options": [
+        "जाँ फ्रांस्वा अलार्ड",
+        "क्लोद ऑगुस्त कोर्ट",
+        "पाओलो एविटाबिले",
+        "जाँ बपतिस्त वेंचुरा"
+      ],
+      "explanation": "एविटाबिले ने 1829 में वजीराबाद का प्रबंध सँभाला और 1837 में पेशावर के गवर्नर बने।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜਾ ਯੂਰਪੀ ਅਫ਼ਸਰ ਵਜ਼ੀਰਾਬਾਦ ਦਾ ਪ੍ਰਬੰਧ ਸੰਭਾਲਣ ਤੋਂ ਬਾਅਦ ਹਰੀ ਸਿੰਘ ਨਲੂਆ ਦੀ ਸ਼ਹੀਦੀ ਮਗਰੋਂ ਪਿਸ਼ਾਵਰ ਦਾ ਗਵਰਨਰ ਬਣਿਆ?",
+      "options": [
+        "ਜਾਂ ਫ਼ਰਾਂਸਵਾ ਅਲਾਰਡ",
+        "ਕਲੋਦ ਔਗੁਸਤ ਕੋਰਟ",
+        "ਪਾਓਲੋ ਐਵਿਟਾਬਿਲੇ",
+        "ਜਾਂ ਬਪਤਿਸਤ ਵੈਂਚੂਰਾ"
+      ],
+      "explanation": "ਐਵਿਟਾਬਿਲੇ ਨੇ 1829 ਵਿੱਚ ਵਜ਼ੀਰਾਬਾਦ ਦਾ ਪ੍ਰਬੰਧ ਸੰਭਾਲਿਆ ਅਤੇ 1837 ਵਿੱਚ ਪਿਸ਼ਾਵਰ ਦੇ ਗਵਰਨਰ ਬਣੇ।"
+    }
+  },
+  {
+    "id": 182,
+    "ql": 102,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1266"
+    ],
+    "aliases": [
+      "GAP-1266"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Under Maharaja Ranjit Singh, which officer collected revenue and heard cases at the pargana level?",
+      "options": [
+        "Kotwal",
+        "Kardar",
+        "Qanungo",
+        "Patwari"
+      ],
+      "explanation": "The kardar combined revenue collection with judicial duties. The qanungo kept revenue records."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह के शासन में परगने का कौन-सा अधिकारी लगान वसूलने के साथ मुकदमों की सुनवाई भी करता था?",
+      "options": [
+        "कोतवाल",
+        "कारदार",
+        "कानूनगो",
+        "पटवारी"
+      ],
+      "explanation": "कारदार लगान वसूलता था और मुकदमे भी सुनता था। कानूनगो लगान का रिकॉर्ड रखता था।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਰਾਜ ਵਿੱਚ ਪਰਗਣੇ ਦਾ ਕਿਹੜਾ ਅਧਿਕਾਰੀ ਮਾਲੀਆ ਉਗਰਾਹੁਣ ਦੇ ਨਾਲ ਮੁਕੱਦਮੇ ਵੀ ਸੁਣਦਾ ਸੀ?",
+      "options": [
+        "ਕੋਤਵਾਲ",
+        "ਕਾਰਦਾਰ",
+        "ਕਾਨੂੰਗੋ",
+        "ਪਟਵਾਰੀ"
+      ],
+      "explanation": "ਕਾਰਦਾਰ ਮਾਲੀਆ ਉਗਰਾਹੁੰਦਾ ਸੀ ਅਤੇ ਮੁਕੱਦਮੇ ਵੀ ਸੁਣਦਾ ਸੀ। ਕਾਨੂੰਗੋ ਮਾਲੀਏ ਦਾ ਹਿਸਾਬ ਰੱਖਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 123,
+    "ql": 103,
+    "difficulty": "Medium",
+    "sources": [
+      "023"
+    ],
+    "aliases": [
+      "023"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which commander governed Hazara and later took charge of Peshawar under Ranjit Singh?",
+      "options": [
+        "Hari Singh Nalwa",
+        "Diwan Mokham Chand",
+        "Paolo Avitabile",
+        "Misr Diwan Chand"
+      ],
+      "explanation": "Hari Singh Nalwa served as governor in Hazara and Peshawar. Avitabile succeeded him at Peshawar after his death in 1837."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह के किस सेनापति ने हज़ारा और बाद में पेशावर का प्रशासन सँभाला?",
+      "options": [
+        "हरी सिंह नलवा",
+        "दीवान मोहकम चंद",
+        "पाओलो अविताबिले",
+        "मिसर दीवान चंद"
+      ],
+      "explanation": "हरी सिंह नलवा हज़ारा और पेशावर के गवर्नर रहे। 1837 में उनकी मृत्यु के बाद अविताबिले ने पेशावर का प्रभार लिया।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਕਿਹੜੇ ਜਰਨੈਲ ਨੇ ਹਜ਼ਾਰਾ ਤੇ ਬਾਅਦ ਵਿੱਚ ਪਿਸ਼ਾਵਰ ਦਾ ਪ੍ਰਬੰਧ ਸੰਭਾਲਿਆ?",
+      "options": [
+        "ਹਰੀ ਸਿੰਘ ਨਲਵਾ",
+        "ਦੀਵਾਨ ਮੋਹਕਮ ਚੰਦ",
+        "ਪਾਓਲੋ ਅਵਿਤਾਬੀਲੇ",
+        "ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ"
+      ],
+      "explanation": "ਹਰੀ ਸਿੰਘ ਨਲਵਾ ਹਜ਼ਾਰਾ ਤੇ ਪਿਸ਼ਾਵਰ ਦੇ ਗਵਰਨਰ ਰਹੇ। 1837 ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੀ ਮੌਤ ਮਗਰੋਂ ਅਵਿਤਾਬੀਲੇ ਨੇ ਪਿਸ਼ਾਵਰ ਦਾ ਪ੍ਰਬੰਧ ਸੰਭਾਲਿਆ।"
+    }
+  },
+  {
+    "id": 131,
+    "ql": 103,
+    "difficulty": "Easy",
+    "sources": [
+      "031"
+    ],
+    "aliases": [
+      "031"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which officer trained the infantry battalions of Ranjit Singh’s Fauj-i-Khas?",
+      "options": [
+        "Alexander Gardner",
+        "Jean-François Allard",
+        "Claude Auguste Court",
+        "Jean-Baptiste Ventura"
+      ],
+      "explanation": "Ventura trained the infantry and Allard trained the cavalry. Both entered the Maharaja’s service in 1822."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह की फ़ौज-ए-ख़ास की पैदल पलटनों को किस अफ़सर ने प्रशिक्षण दिया?",
+      "options": [
+        "अलेक्ज़ेंडर गार्डनर",
+        "ज्याँ फ़्रांस्वा अलार्ड",
+        "क्लॉड ऑगस्ट कोर्ट",
+        "ज्याँ बैप्टिस्ट वेंचुरा"
+      ],
+      "explanation": "वेंचुरा ने पैदल सेना और अलार्ड ने घुड़सवार सेना को प्रशिक्षण दिया। दोनों 1822 में महाराजा की सेवा में आए।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਫ਼ੌਜ-ਏ-ਖ਼ਾਸ ਦੀਆਂ ਪੈਦਲ ਪਲਟਨਾਂ ਨੂੰ ਕਿਸ ਅਫ਼ਸਰ ਨੇ ਸਿਖਲਾਈ ਦਿੱਤੀ?",
+      "options": [
+        "ਅਲੈਗਜ਼ੈਂਡਰ ਗਾਰਡਨਰ",
+        "ਜਾਂ ਫ਼ਰਾਂਸਵਾ ਅਲਾਰਡ",
+        "ਕਲੌਡ ਔਗਸਟ ਕੋਰਟ",
+        "ਜਾਂ ਬੈਪਟਿਸਟ ਵੈਂਚੂਰਾ"
+      ],
+      "explanation": "ਵੈਂਚੂਰਾ ਨੇ ਪੈਦਲ ਫ਼ੌਜ ਤੇ ਅਲਾਰਡ ਨੇ ਘੋੜਸਵਾਰ ਫ਼ੌਜ ਨੂੰ ਸਿਖਲਾਈ ਦਿੱਤੀ। ਦੋਵੇਂ 1822 ਵਿੱਚ ਮਹਾਰਾਜੇ ਦੀ ਸੇਵਾ ਵਿੱਚ ਆਏ।"
+    }
+  },
+  {
+    "id": 132,
+    "ql": 103,
+    "difficulty": "Medium",
+    "sources": [
+      "032"
+    ],
+    "aliases": [
+      "032"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which group contains only European officers who served Maharaja Ranjit Singh?",
+      "options": [
+        "Dhian Singh, Aziz-ud-Din and Nalwa",
+        "Metcalfe, Dalhousie and Lawrence",
+        "Ventura, Allard and Avitabile",
+        "Mahan Singh, Charat Singh and Jassa Singh"
+      ],
+      "explanation": "Ventura, Allard and Avitabile served in Ranjit Singh's forces. European officers helped train and reorganise parts of the Sikh army."
+    },
+    "hi": {
+      "stem": "निम्न में से किस समूह में केवल वे यूरोपीय अधिकारी हैं जिन्होंने महाराजा रणजीत सिंह की सेवा की?",
+      "options": [
+        "ध्यान सिंह, अजीज-उद-दीन और नलवा",
+        "मेटकाफ, डलहौजी और लॉरेंस",
+        "वेंतूरा, अलार्ड और अवीताबिल",
+        "महान सिंह, चढ़त सिंह और जस्सा सिंह"
+      ],
+      "explanation": "वेंतूरा, अलार्ड और अवीताबिल ने रणजीत सिंह की सेना में सेवा की। यूरोपीय अधिकारियों ने सिख सेना के कुछ हिस्सों को प्रशिक्षण और नई संगठन पद्धति दी।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖਿਆਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਸਮੂਹ ਵਿੱਚ ਸਿਰਫ਼ ਉਹ ਯੂਰਪੀ ਅਧਿਕਾਰੀ ਹਨ ਜਿਨ੍ਹਾਂ ਨੇ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਸੇਵਾ ਕੀਤੀ?",
+      "options": [
+        "ਧਿਆਨ ਸਿੰਘ, ਅਜ਼ੀਜ਼-ਉਦ-ਦੀਨ ਅਤੇ ਨਲਵਾ",
+        "ਮੈਟਕਾਫ, ਡਲਹੌਜ਼ੀ ਅਤੇ ਲਾਰੈਂਸ",
+        "ਵੈਂਤੂਰਾ, ਅਲਾਰਡ ਅਤੇ ਅਵੀਤਾਬੀਲ",
+        "ਮਹਾਂ ਸਿੰਘ, ਚੜ੍ਹਤ ਸਿੰਘ ਅਤੇ ਜੱਸਾ ਸਿੰਘ"
+      ],
+      "explanation": "ਵੈਂਤੂਰਾ, ਅਲਾਰਡ ਅਤੇ ਅਵੀਤਾਬੀਲ ਨੇ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਫ਼ੌਜ ਵਿੱਚ ਸੇਵਾ ਕੀਤੀ। ਯੂਰਪੀ ਅਧਿਕਾਰੀਆਂ ਨੇ ਸਿੱਖ ਫ਼ੌਜ ਦੇ ਕੁਝ ਹਿੱਸਿਆਂ ਨੂੰ ਸਿਖਲਾਈ ਅਤੇ ਨਵੇਂ ਢੰਗ ਨਾਲ ਸੰਗਠਿਤ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 169,
+    "ql": 103,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-569"
+    ],
+    "aliases": [
+      "GAP-569"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which branch of the Lahore army did the French officer Claude Auguste Court serve?",
+      "options": [
+        "Artillery",
+        "Cavalry",
+        "Camel corps",
+        "Infantry"
+      ],
+      "explanation": "Ranjit Singh employed Court in the artillery because of his technical training."
+    },
+    "hi": {
+      "stem": "फ्रांसीसी अधिकारी क्लोद ऑगुस्त कोर्ट ने लाहौर की सेना की किस शाखा में सेवा की?",
+      "options": [
+        "तोपखाना",
+        "घुड़सवार सेना",
+        "ऊँट सवार दस्ता",
+        "पैदल सेना"
+      ],
+      "explanation": "कोर्ट के तकनीकी प्रशिक्षण को देखते हुए रणजीत सिंह ने उन्हें तोपखाने में नियुक्त किया।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਰਾਂਸੀਸੀ ਅਫ਼ਸਰ ਕਲੋਦ ਔਗੁਸਤ ਕੋਰਟ ਨੇ ਲਾਹੌਰ ਦੀ ਫ਼ੌਜ ਦੀ ਕਿਹੜੀ ਸ਼ਾਖਾ ਵਿੱਚ ਸੇਵਾ ਕੀਤੀ?",
+      "options": [
+        "ਤੋਪਖ਼ਾਨਾ",
+        "ਘੋੜਸਵਾਰ ਫ਼ੌਜ",
+        "ਊਠ ਸਵਾਰ ਦਸਤਾ",
+        "ਪੈਦਲ ਫ਼ੌਜ"
+      ],
+      "explanation": "ਕੋਰਟ ਦੀ ਤਕਨੀਕੀ ਸਿਖਲਾਈ ਨੂੰ ਵੇਖਦਿਆਂ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਉਨ੍ਹਾਂ ਨੂੰ ਤੋਪਖ਼ਾਨੇ ਵਿੱਚ ਨਿਯੁਕਤ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 183,
+    "ql": 103,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-1267"
+    ],
+    "aliases": [
+      "GAP-1267"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which branch of Ranjit Singh's army did General Allard train?",
+      "options": [
+        "Navy",
+        "Cavalry",
+        "Artillery",
+        "Camel corps"
+      ],
+      "explanation": "Allard trained the regular cavalry after arriving in Lahore in 1822. Ventura took responsibility for the infantry battalions."
+    },
+    "hi": {
+      "stem": "जनरल अलार्ड ने रणजीत सिंह की सेना की किस शाखा को प्रशिक्षण दिया?",
+      "options": [
+        "नौसेना",
+        "घुड़सवार सेना",
+        "तोपखाना",
+        "ऊँट दस्ता"
+      ],
+      "explanation": "1822 में लाहौर पहुँचकर अलार्ड ने नियमित घुड़सवार सेना को प्रशिक्षण दिया। पैदल पलटनों की ज़िम्मेदारी वेंचुरा ने सँभाली।"
+    },
+    "pa": {
+      "stem": "ਜਨਰਲ ਅਲਾਰਡ ਨੇ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਫ਼ੌਜ ਦੇ ਕਿਹੜੇ ਹਿੱਸੇ ਨੂੰ ਸਿਖਲਾਈ ਦਿੱਤੀ?",
+      "options": [
+        "ਜਲ ਸੈਨਾ",
+        "ਘੋੜਸਵਾਰ ਫ਼ੌਜ",
+        "ਤੋਪਖ਼ਾਨਾ",
+        "ਊਠ ਦਸਤਾ"
+      ],
+      "explanation": "1822 ਵਿੱਚ ਲਾਹੌਰ ਆ ਕੇ ਅਲਾਰਡ ਨੇ ਨਿਯਮਤ ਘੋੜਸਵਾਰ ਫ਼ੌਜ ਨੂੰ ਸਿਖਲਾਈ ਦਿੱਤੀ। ਪੈਦਲ ਪਲਟਨਾਂ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ ਵੈਂਚੂਰਾ ਨੇ ਸੰਭਾਲੀ।"
+    }
+  },
+  {
+    "id": 137,
+    "ql": 104,
+    "difficulty": "Hard",
+    "sources": [
+      "037"
+    ],
+    "aliases": [
+      "037"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which sequence traces Ranjit Singh’s rise from the capture of Lahore to the annexation of Kashmir?",
+      "options": [
+        "Capture of Lahore → Coronation → Treaty of Amritsar → Conquest of Kashmir → Conquest of Multan",
+        "Capture of Lahore → Coronation → Treaty of Amritsar → Conquest of Multan → Conquest of Kashmir",
+        "Coronation → Capture of Lahore → Treaty of Amritsar → Conquest of Multan → Conquest of Kashmir",
+        "Capture of Lahore → Treaty of Amritsar → Coronation → Conquest of Multan → Conquest of Kashmir"
+      ],
+      "explanation": "The correct sequence is Lahore in 1799, coronation in 1801, Treaty of Amritsar in 1809, Multan in 1818 and Kashmir in 1819. These events show the political consolidation and expansion of Ranjit Singh's state."
+    },
+    "hi": {
+      "stem": "लाहौर पर अधिकार से कश्मीर के विलय तक रणजीत सिंह के शासन की घटनाओं का सही क्रम क्या है?",
+      "options": [
+        "लाहौर पर अधिकार → राज्याभिषेक → अमृतसर की संधि → कश्मीर पर विजय → मुल्तान पर विजय",
+        "लाहौर पर अधिकार → राज्याभिषेक → अमृतसर की संधि → मुल्तान पर विजय → कश्मीर पर विजय",
+        "राज्याभिषेक → लाहौर पर अधिकार → अमृतसर की संधि → मुल्तान पर विजय → कश्मीर पर विजय",
+        "लाहौर पर अधिकार → अमृतसर की संधि → राज्याभिषेक → मुल्तान पर विजय → कश्मीर पर विजय"
+      ],
+      "explanation": "सही क्रम है: लाहौर 1799, राज्याभिषेक 1801, अमृतसर की संधि 1809, मुल्तान 1818 और कश्मीर 1819। यह रणजीत सिंह के राज्य के राजनीतिक एकीकरण और विस्तार को दिखाता है।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਉੱਤੇ ਕਬਜ਼ੇ ਤੋਂ ਕਸ਼ਮੀਰ ਨੂੰ ਰਾਜ ਵਿੱਚ ਮਿਲਾਉਣ ਤੱਕ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਰਾਜ ਦੀਆਂ ਘਟਨਾਵਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕੀ ਹੈ?",
+      "options": [
+        "ਲਾਹੌਰ ਉੱਤੇ ਕਬਜ਼ਾ → ਤਾਜਪੋਸ਼ੀ → ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ → ਕਸ਼ਮੀਰ ਦੀ ਜਿੱਤ → ਮੁਲਤਾਨ ਦੀ ਜਿੱਤ",
+        "ਲਾਹੌਰ ਉੱਤੇ ਕਬਜ਼ਾ → ਤਾਜਪੋਸ਼ੀ → ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ → ਮੁਲਤਾਨ ਦੀ ਜਿੱਤ → ਕਸ਼ਮੀਰ ਦੀ ਜਿੱਤ",
+        "ਤਾਜਪੋਸ਼ੀ → ਲਾਹੌਰ ਉੱਤੇ ਕਬਜ਼ਾ → ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ → ਮੁਲਤਾਨ ਦੀ ਜਿੱਤ → ਕਸ਼ਮੀਰ ਦੀ ਜਿੱਤ",
+        "ਲਾਹੌਰ ਉੱਤੇ ਕਬਜ਼ਾ → ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ → ਤਾਜਪੋਸ਼ੀ → ਮੁਲਤਾਨ ਦੀ ਜਿੱਤ → ਕਸ਼ਮੀਰ ਦੀ ਜਿੱਤ"
+      ],
+      "explanation": "ਸਹੀ ਕ੍ਰਮ ਹੈ: ਲਾਹੌਰ 1799, ਤਾਜਪੋਸ਼ੀ 1801, ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ 1809, ਮੁਲਤਾਨ 1818 ਅਤੇ ਕਸ਼ਮੀਰ 1819। ਇਹ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਰਾਜ ਦੇ ਸਿਆਸੀ ਇਕੱਠ ਅਤੇ ਵਿਸਥਾਰ ਨੂੰ ਦਰਸਾਉਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 138,
+    "ql": 104,
+    "difficulty": "Hard",
+    "sources": [
+      "038"
+    ],
+    "aliases": [
+      "038"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Where is the samadhi of Maharaja Ranjit Singh?",
+      "options": [
+        "Lahore",
+        "Peshawar",
+        "Amritsar",
+        "Gujranwala"
+      ],
+      "explanation": "Ranjit Singh died at Lahore in June 1839. His samadhi stands near Lahore Fort and the Badshahi Mosque."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह की समाधि कहाँ है?",
+      "options": [
+        "लाहौर",
+        "पेशावर",
+        "अमृतसर",
+        "गुजराँवाला"
+      ],
+      "explanation": "रणजीत सिंह का निधन जून 1839 में लाहौर में हुआ। उनकी समाधि लाहौर किले और बादशाही मस्जिद के पास है।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਸਮਾਧ ਕਿੱਥੇ ਹੈ?",
+      "options": [
+        "ਲਾਹੌਰ",
+        "ਪਿਸ਼ਾਵਰ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਗੁਜਰਾਂਵਾਲਾ"
+      ],
+      "explanation": "ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਮੌਤ ਜੂਨ 1839 ਵਿੱਚ ਲਾਹੌਰ ਵਿਖੇ ਹੋਈ। ਉਨ੍ਹਾਂ ਦੀ ਸਮਾਧ ਲਾਹੌਰ ਦੇ ਕਿਲ੍ਹੇ ਤੇ ਬਾਦਸ਼ਾਹੀ ਮਸਜਿਦ ਨੇੜੇ ਹੈ।"
+    }
+  },
+  {
+    "id": 139,
+    "ql": 104,
+    "difficulty": "Hard",
+    "sources": [
+      "039"
+    ],
+    "aliases": [
+      "039"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Consider the following pairs:\nI. Charles Metcalfe — Treaty of Amritsar\nII. Fakir Aziz-ud-Din — Finance Minister\nIII. Ventura — Fauj-i-Khas\nIV. Hari Singh Nalwa — Peshawar\nWhich of the pairs given above are correctly matched?",
+      "options": [
+        "I, II and IV only",
+        "I, II and III only",
+        "I, III and IV only",
+        "I, II, III and IV"
+      ],
+      "explanation": "Fakir Aziz-ud-Din handled foreign affairs, while Diwan Bhiwani Das handled finance. Metcalfe negotiated the Treaty of Amritsar, Ventura trained the Fauj-i-Khas and Hari Singh Nalwa governed Peshawar."
+    },
+    "hi": {
+      "stem": "निम्न जोड़ियों पर विचार करें:\nⅠ. चार्ल्स मेटकाफ — अमृतसर की संधि\nⅡ. फकीर अजीजुद्दीन — वित्त मंत्री\nⅢ. वेंतूरा — फौज-ए-खास\nⅣ. हरि सिंह नलवा — पेशावर\nउपर्युक्त में से कौन-सी जोड़ियाँ सही हैं?",
+      "options": [
+        "केवल Ⅰ, Ⅱ और Ⅳ",
+        "केवल Ⅰ, Ⅱ और Ⅲ",
+        "केवल Ⅰ, Ⅲ और Ⅳ",
+        "Ⅰ, Ⅱ, Ⅲ और Ⅳ"
+      ],
+      "explanation": "फकीर अजीजुद्दीन विदेश मामले और दीवान भवानी दास वित्त संभालते थे। मेटकाफ ने अमृतसर की संधि पर बातचीत की, वेंतूरा ने फौज-ए-खास को प्रशिक्षण दिया और हरि सिंह नलवा पेशावर के गवर्नर थे।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੀਆਂ ਜੋੜੀਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nⅠ. ਚਾਰਲਜ਼ ਮੈਟਕਾਫ਼ — ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ\nⅡ. ਫ਼ਕੀਰ ਅਜ਼ੀਜ਼ਉੱਦੀਨ — ਵਿੱਤ ਮੰਤਰੀ\nⅢ. ਵੈਂਤੂਰਾ — ਫ਼ੌਜ-ਏ-ਖ਼ਾਸ\nⅣ. ਹਰੀ ਸਿੰਘ ਨਲਵਾ — ਪਿਸ਼ਾਵਰ\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੀਆਂ ਜੋੜੀਆਂ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ Ⅰ, Ⅱ ਅਤੇ Ⅳ",
+        "ਸਿਰਫ਼ Ⅰ, Ⅱ ਅਤੇ Ⅲ",
+        "ਸਿਰਫ਼ Ⅰ, Ⅲ ਅਤੇ Ⅳ",
+        "Ⅰ, Ⅱ, Ⅲ ਅਤੇ Ⅳ"
+      ],
+      "explanation": "ਫ਼ਕੀਰ ਅਜ਼ੀਜ਼ਉੱਦੀਨ ਵਿਦੇਸ਼ੀ ਮਾਮਲੇ ਅਤੇ ਦੀਵਾਨ ਭਵਾਨੀ ਦਾਸ ਵਿੱਤ ਸੰਭਾਲਦੇ ਸਨ। ਮੈਟਕਾਫ਼ ਨੇ ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ ਲਈ ਗੱਲਬਾਤ ਕੀਤੀ, ਵੈਂਤੂਰਾ ਨੇ ਫ਼ੌਜ-ਏ-ਖ਼ਾਸ ਨੂੰ ਸਿਖਲਾਈ ਦਿੱਤੀ ਅਤੇ ਹਰੀ ਸਿੰਘ ਨਲਵਾ ਪਿਸ਼ਾਵਰ ਦੇ ਗਵਰਨਰ ਸਨ।"
+    }
+  },
+  {
+    "id": 140,
+    "ql": 104,
+    "difficulty": "Hard",
+    "sources": [
+      "040"
+    ],
+    "aliases": [
+      "040"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Consider the following statements:\nI. Lahore was captured in 1799.\nII. Ranjit Singh was crowned in 1802.\nIII. The Treaty of Amritsar was concluded in 1813.\nIV. Ranjit Singh died in 1839.\nWhich of the statements given above are correct?",
+      "options": [
+        "I and II only",
+        "II and IV only",
+        "I and III only",
+        "I and IV only"
+      ],
+      "explanation": "Ranjit Singh took Lahore in 1799 and was crowned in 1801. He signed the Treaty of Amritsar in 1809 and died in 1839."
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार करें:\nⅠ. लाहौर पर 1799 में कब्जा किया गया।\nⅡ. रणजीत सिंह का राज्याभिषेक 1802 में हुआ।\nⅢ. अमृतसर की संधि 1813 में हुई।\nⅣ. रणजीत सिंह की मृत्यु 1839 में हुई।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+      "options": [
+        "केवल Ⅰ और Ⅱ",
+        "केवल Ⅱ और Ⅳ",
+        "केवल Ⅰ और Ⅲ",
+        "केवल Ⅰ और Ⅳ"
+      ],
+      "explanation": "रणजीत सिंह ने 1799 में लाहौर जीता और 1801 में उनका राज्याभिषेक हुआ। उन्होंने 1809 में अमृतसर की संधि की और 1839 में उनका निधन हुआ।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nⅠ. ਲਾਹੌਰ ਉੱਤੇ 1799 ਵਿੱਚ ਕਬਜ਼ਾ ਕੀਤਾ ਗਿਆ।\nⅡ. ਰਣਜੀਤ ਸਿੰਘ ਦਾ ਤਾਜਪੋਸ਼ੀ 1802 ਵਿੱਚ ਹੋਇਆ।\nⅢ. ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ 1813 ਵਿੱਚ ਹੋਈ।\nⅣ. ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਮੌਤ 1839 ਵਿੱਚ ਹੋਈ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ Ⅰ ਅਤੇ Ⅱ",
+        "ਸਿਰਫ਼ Ⅱ ਅਤੇ Ⅳ",
+        "ਸਿਰਫ਼ Ⅰ ਅਤੇ Ⅲ",
+        "ਸਿਰਫ਼ Ⅰ ਅਤੇ Ⅳ"
+      ],
+      "explanation": "ਰਣਜੀਤ ਸਿੰਘ ਨੇ 1799 ਵਿੱਚ ਲਾਹੌਰ ਜਿੱਤਿਆ ਅਤੇ 1801 ਵਿੱਚ ਉਨ੍ਹਾਂ ਦਾ ਤਾਜਪੋਸ਼ੀ ਹੋਇਆ। ਉਨ੍ਹਾਂ ਨੇ 1809 ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ ਕੀਤੀ ਅਤੇ 1839 ਵਿੱਚ ਉਨ੍ਹਾਂ ਦਾ ਦੇਹਾਂਤ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 141,
+    "ql": 104,
+    "difficulty": "Hard",
+    "sources": [
+      "041"
+    ],
+    "aliases": [
+      "041"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which prized horse did Ranjit Singh seek from the rulers of Peshawar?",
+      "options": [
+        "Laili",
+        "Badal",
+        "Chetak",
+        "Bakki"
+      ],
+      "explanation": "Laili was the celebrated mare brought from Peshawar to Lahore after repeated efforts by the Maharaja’s officers."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह पेशावर के शासकों से किस मशहूर घोड़ी को हासिल करना चाहते थे?",
+      "options": [
+        "लैली",
+        "बादल",
+        "चेतक",
+        "बक्की"
+      ],
+      "explanation": "लैली वह प्रसिद्ध घोड़ी थी जिसे महाराजा के अफ़सरों के कई प्रयासों के बाद पेशावर से लाहौर लाया गया।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਪਿਸ਼ਾਵਰ ਦੇ ਹਾਕਮਾਂ ਤੋਂ ਕਿਹੜੀ ਮਸ਼ਹੂਰ ਘੋੜੀ ਹਾਸਲ ਕਰਨਾ ਚਾਹੁੰਦੇ ਸਨ?",
+      "options": [
+        "ਲੈਲੀ",
+        "ਬਾਦਲ",
+        "ਚੇਤਕ",
+        "ਬੱਕੀ"
+      ],
+      "explanation": "ਲੈਲੀ ਉਹ ਮਸ਼ਹੂਰ ਘੋੜੀ ਸੀ ਜਿਸ ਨੂੰ ਮਹਾਰਾਜੇ ਦੇ ਅਫ਼ਸਰਾਂ ਦੀਆਂ ਕਈ ਕੋਸ਼ਿਸ਼ਾਂ ਮਗਰੋਂ ਪਿਸ਼ਾਵਰ ਤੋਂ ਲਾਹੌਰ ਲਿਆਂਦਾ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 142,
+    "ql": 104,
+    "difficulty": "Hard",
+    "sources": [
+      "042"
+    ],
+    "aliases": [
+      "042"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Outside which museum does the Zamzama gun stand today?",
+      "options": [
+        "Partition Museum, Amritsar",
+        "Lahore Museum",
+        "Victoria Memorial, Kolkata",
+        "Sanghol Museum"
+      ],
+      "explanation": "Zamzama stands outside Lahore Museum. The cannon, also called Bhangian di Top, appears in the opening scene of Rudyard Kipling’s novel Kim."
+    },
+    "hi": {
+      "stem": "जमजमा तोप आज किस संग्रहालय के बाहर रखी है?",
+      "options": [
+        "विभाजन संग्रहालय, अमृतसर",
+        "लाहौर संग्रहालय",
+        "विक्टोरिया मेमोरियल, कोलकाता",
+        "संघोल संग्रहालय"
+      ],
+      "explanation": "ज़मज़मा लाहौर संग्रहालय के बाहर है। भंगियाँ दी तोप के नाम से भी जानी जाने वाली इस तोप का ज़िक्र रुडयार्ड किपलिंग के उपन्यास किम के आरंभ में आता है।"
+    },
+    "pa": {
+      "stem": "ਜ਼ਮਜ਼ਮਾ ਤੋਪ ਅੱਜ ਕਿਹੜੇ ਅਜਾਇਬ ਘਰ ਦੇ ਬਾਹਰ ਰੱਖੀ ਹੈ?",
+      "options": [
+        "ਵੰਡ ਅਜਾਇਬ ਘਰ, ਅੰਮ੍ਰਿਤਸਰ",
+        "ਲਾਹੌਰ ਅਜਾਇਬ ਘਰ",
+        "ਵਿਕਟੋਰੀਆ ਮੈਮੋਰੀਅਲ, ਕੋਲਕਾਤਾ",
+        "ਸੰਘੋਲ ਅਜਾਇਬ ਘਰ"
+      ],
+      "explanation": "ਜ਼ਮਜ਼ਮਾ ਲਾਹੌਰ ਦੇ ਅਜਾਇਬ ਘਰ ਦੇ ਬਾਹਰ ਹੈ। ਭੰਗੀਆਂ ਦੀ ਤੋਪ ਵਜੋਂ ਵੀ ਜਾਣੀ ਜਾਂਦੀ ਇਸ ਤੋਪ ਦਾ ਜ਼ਿਕਰ ਰੁਡਯਾਰਡ ਕਿਪਲਿੰਗ ਦੇ ਨਾਵਲ ਕਿਮ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 145,
+    "ql": 104,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-036"
+    ],
+    "aliases": [
+      "GAP-036"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Maharaja Ranjit Singh donated gold for the dome of which temple in Varanasi?",
+      "options": [
+        "Durga Temple",
+        "Annapurna Temple",
+        "Kashi Vishwanath Temple",
+        "Sankat Mochan Temple"
+      ],
+      "explanation": "Ahilyabai Holkar rebuilt the Kashi Vishwanath Temple. Maharaja Ranjit Singh later donated gold for its dome."
+    },
+    "hi": {
+      "stem": "महाराजा रणजीत सिंह ने वाराणसी के किस मंदिर के गुंबद के लिए सोना दान किया था?",
+      "options": [
+        "दुर्गा मंदिर",
+        "अन्नपूर्णा मंदिर",
+        "काशी विश्वनाथ मंदिर",
+        "संकट मोचन मंदिर"
+      ],
+      "explanation": "अहिल्याबाई होलकर ने काशी विश्वनाथ मंदिर का पुनर्निर्माण कराया था। बाद में महाराजा रणजीत सिंह ने इसके गुंबद के लिए सोना दान किया।"
+    },
+    "pa": {
+      "stem": "ਵਾਰਾਣਸੀ ਦੇ ਕਿਸ ਮੰਦਰ ਦੇ ਗੁੰਬਦ ਲਈ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਸੋਨਾ ਦਾਨ ਕੀਤਾ ਸੀ?",
+      "options": [
+        "ਦੁਰਗਾ ਮੰਦਰ",
+        "ਅੰਨਪੂਰਨਾ ਮੰਦਰ",
+        "ਕਾਸ਼ੀ ਵਿਸ਼ਵਨਾਥ ਮੰਦਰ",
+        "ਸੰਕਟ ਮੋਚਨ ਮੰਦਰ"
+      ],
+      "explanation": "ਅਹਿਲਿਆਬਾਈ ਹੋਲਕਰ ਨੇ ਕਾਸ਼ੀ ਵਿਸ਼ਵਨਾਥ ਮੰਦਰ ਮੁੜ ਬਣਵਾਇਆ ਸੀ। ਬਾਅਦ ਵਿੱਚ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਇਸ ਦੇ ਗੁੰਬਦ ਲਈ ਸੋਨਾ ਦਾਨ ਕੀਤਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 153,
+    "ql": 104,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-553"
+    ],
+    "aliases": [
+      "GAP-553"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "In which city's museum is Ranjit Singh's golden throne kept today?",
+      "options": [
+        "New Delhi",
+        "Paris",
+        "Lahore",
+        "London"
+      ],
+      "explanation": "The golden throne of Ranjit Singh belongs to the Victoria and Albert Museum in London. It is part of the museum’s South Asian collection."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह का स्वर्ण सिंहासन आज किस नगर के संग्रहालय में है?",
+      "options": [
+        "नई दिल्ली",
+        "पेरिस",
+        "लाहौर",
+        "लंदन"
+      ],
+      "explanation": "रणजीत सिंह का स्वर्ण सिंहासन लंदन के विक्टोरिया एंड अल्बर्ट संग्रहालय के दक्षिण एशियाई संग्रह में है।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦਾ ਸੋਨੇ ਦਾ ਤਖ਼ਤ ਅੱਜ ਕਿਹੜੇ ਸ਼ਹਿਰ ਦੇ ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਨਵੀਂ ਦਿੱਲੀ",
+        "ਪੈਰਿਸ",
+        "ਲਾਹੌਰ",
+        "ਲੰਡਨ"
+      ],
+      "explanation": "ਰਣਜੀਤ ਸਿੰਘ ਦਾ ਸੁਨਹਿਰੀ ਸਿੰਘਾਸਣ ਲੰਡਨ ਦੇ ਵਿਕਟੋਰੀਆ ਐਂਡ ਐਲਬਰਟ ਅਜਾਇਬ ਘਰ ਦੇ ਦੱਖਣੀ ਏਸ਼ਿਆਈ ਸੰਗ੍ਰਹਿ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 164,
+    "ql": 104,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-564"
+    ],
+    "aliases": [
+      "GAP-564"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "At Ropar in October 1831, which Governor-General received Maharaja Ranjit Singh?",
+      "options": [
+        "Lord William Bentinck",
+        "Lord Auckland",
+        "Lord Amherst",
+        "Lord Hastings"
+      ],
+      "explanation": "Bentinck met the Maharaja at Ropar as the British sought to expand trade along the Indus."
+    },
+    "hi": {
+      "stem": "अक्तूबर 1831 में रोपड़ में किस गवर्नर-जनरल ने महाराजा रणजीत सिंह का स्वागत किया?",
+      "options": [
+        "लॉर्ड विलियम बेंटिंक",
+        "लॉर्ड ऑकलैंड",
+        "लॉर्ड एमहर्स्ट",
+        "लॉर्ड हेस्टिंग्स"
+      ],
+      "explanation": "बेंटिंक की रोपड़ में महाराजा से भेंट उस समय हुई जब अंग्रेज सिंधु नदी के रास्ते व्यापार बढ़ाना चाहते थे।"
+    },
+    "pa": {
+      "stem": "ਅਕਤੂਬਰ 1831 ਵਿੱਚ ਰੋਪੜ ਵਿਖੇ ਕਿਸ ਗਵਰਨਰ-ਜਨਰਲ ਨੇ ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ ਦਾ ਸਵਾਗਤ ਕੀਤਾ?",
+      "options": [
+        "ਲਾਰਡ ਵਿਲੀਅਮ ਬੈਂਟਿੰਕ",
+        "ਲਾਰਡ ਆਕਲੈਂਡ",
+        "ਲਾਰਡ ਐਮਹਰਸਟ",
+        "ਲਾਰਡ ਹੇਸਟਿੰਗਜ਼"
+      ],
+      "explanation": "ਬੈਂਟਿੰਕ ਦੀ ਰੋਪੜ ਵਿੱਚ ਮਹਾਰਾਜੇ ਨਾਲ ਮੁਲਾਕਾਤ ਉਸ ਵੇਲੇ ਹੋਈ ਜਦੋਂ ਅੰਗਰੇਜ਼ ਸਿੰਧ ਦਰਿਆ ਰਾਹੀਂ ਵਪਾਰ ਵਧਾਉਣਾ ਚਾਹੁੰਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 165,
+    "ql": 104,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-565"
+    ],
+    "aliases": [
+      "GAP-565"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who was the Afghan party to the Tripartite Treaty of 1838 with Ranjit Singh and the British?",
+      "options": [
+        "Mahmud Shah",
+        "Shah Shuja",
+        "Zaman Shah",
+        "Dost Muhammad Khan"
+      ],
+      "explanation": "The treaty supported Shah Shuja’s restoration to the throne of Kabul."
+    },
+    "hi": {
+      "stem": "1838 में रणजीत सिंह और अंग्रेजों के साथ त्रिपक्षीय संधि में अफगान पक्ष कौन था?",
+      "options": [
+        "महमूद शाह",
+        "शाह शुजा",
+        "जमान शाह",
+        "दोस्त मुहम्मद खान"
+      ],
+      "explanation": "संधि का उद्देश्य शाह शुजा को फिर से काबुल की गद्दी पर बैठाना था।"
+    },
+    "pa": {
+      "stem": "1838 ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਅਤੇ ਅੰਗਰੇਜ਼ਾਂ ਨਾਲ ਤਿੰਨ ਧਿਰੀ ਸੰਧੀ ਵਿੱਚ ਅਫ਼ਗਾਨ ਧਿਰ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਮਹਿਮੂਦ ਸ਼ਾਹ",
+        "ਸ਼ਾਹ ਸ਼ੁਜਾ",
+        "ਜ਼ਮਾਨ ਸ਼ਾਹ",
+        "ਦੋਸਤ ਮੁਹੰਮਦ ਖ਼ਾਨ"
+      ],
+      "explanation": "ਸੰਧੀ ਦਾ ਮਕਸਦ ਸ਼ਾਹ ਸ਼ੁਜਾ ਨੂੰ ਮੁੜ ਕਾਬੁਲ ਦੀ ਗੱਦੀ ਉੱਤੇ ਬਿਠਾਉਣਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 166,
+    "ql": 104,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-566"
+    ],
+    "aliases": [
+      "GAP-566"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which event fell between the Ropar meeting and the Tripartite Treaty?",
+      "options": [
+        "Death of Ranjit Singh",
+        "Battle of Naushera",
+        "Conquest of Kashmir",
+        "Battle of Jamrud"
+      ],
+      "explanation": "The Ropar meeting was in 1831, the Battle of Jamrud in 1837 and the Tripartite Treaty in 1838."
+    },
+    "hi": {
+      "stem": "रोपड़ की मुलाकात और त्रिपक्षीय संधि के बीच कौन सी घटना हुई?",
+      "options": [
+        "रणजीत सिंह की मृत्यु",
+        "नौशहरा की लड़ाई",
+        "कश्मीर विजय",
+        "जमरूद की लड़ाई"
+      ],
+      "explanation": "रोपड़ की मुलाकात 1831 में, जमरूद की लड़ाई 1837 में और त्रिपक्षीय संधि 1838 में हुई।"
+    },
+    "pa": {
+      "stem": "ਰੋਪੜ ਦੀ ਮੁਲਾਕਾਤ ਅਤੇ ਤਿੰਨ ਧਿਰੀ ਸੰਧੀ ਵਿਚਕਾਰ ਕਿਹੜੀ ਘਟਨਾ ਵਾਪਰੀ?",
+      "options": [
+        "ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਮੌਤ",
+        "ਨੌਸ਼ਹਿਰੇ ਦੀ ਲੜਾਈ",
+        "ਕਸ਼ਮੀਰ ਦੀ ਜਿੱਤ",
+        "ਜਮਰੌਦ ਦੀ ਲੜਾਈ"
+      ],
+      "explanation": "ਰੋਪੜ ਦੀ ਮੁਲਾਕਾਤ 1831 ਵਿੱਚ, ਜਮਰੌਦ ਦੀ ਲੜਾਈ 1837 ਵਿੱਚ ਅਤੇ ਤਿੰਨ ਧਿਰੀ ਸੰਧੀ 1838 ਵਿੱਚ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 177,
+    "ql": 104,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-577"
+    ],
+    "aliases": [
+      "GAP-577"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Maharani claimed the Lahore throne after the deaths of Kharak Singh and Nau Nihal Singh?",
+      "options": [
+        "Datar Kaur",
+        "Mehtab Kaur",
+        "Chand Kaur",
+        "Jind Kaur"
+      ],
+      "explanation": "Chand Kaur was Nau Nihal Singh’s mother. Sher Singh was her rival for the throne."
+    },
+    "hi": {
+      "stem": "खड़क सिंह और नौ निहाल सिंह की मृत्यु के बाद किस महारानी ने लाहौर की गद्दी पर दावा किया?",
+      "options": [
+        "दातार कौर",
+        "मेहताब कौर",
+        "चाँद कौर",
+        "जिंद कौर"
+      ],
+      "explanation": "चाँद कौर नौ निहाल सिंह की माता थीं। गद्दी के दूसरे दावेदार शेर सिंह थे।"
+    },
+    "pa": {
+      "stem": "ਖੜਕ ਸਿੰਘ ਅਤੇ ਨੌਨਿਹਾਲ ਸਿੰਘ ਦੀ ਮੌਤ ਮਗਰੋਂ ਕਿਹੜੀ ਮਹਾਰਾਣੀ ਨੇ ਲਾਹੌਰ ਦੀ ਗੱਦੀ ਉੱਤੇ ਦਾਅਵਾ ਕੀਤਾ?",
+      "options": [
+        "ਦਾਤਾਰ ਕੌਰ",
+        "ਮਹਿਤਾਬ ਕੌਰ",
+        "ਚੰਦ ਕੌਰ",
+        "ਜਿੰਦ ਕੌਰ"
+      ],
+      "explanation": "ਚੰਦ ਕੌਰ ਨੌਨਿਹਾਲ ਸਿੰਘ ਦੀ ਮਾਤਾ ਸੀ। ਗੱਦੀ ਦੇ ਦੂਜੇ ਦਾਅਵੇਦਾਰ ਸ਼ੇਰ ਸਿੰਘ ਸਨ।"
+    }
+  },
+  {
+    "id": 178,
+    "ql": 104,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-578"
+    ],
+    "aliases": [
+      "GAP-578"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who shot Maharaja Sher Singh at Lahore in September 1843?",
+      "options": [
+        "Ajit Singh Sandhanwalia",
+        "Hira Singh Dogra",
+        "Tej Singh",
+        "Jawahar Singh"
+      ],
+      "explanation": "Ajit Singh Sandhanwalia shot the Maharaja at the Baradari of Shah Bilawal."
+    },
+    "hi": {
+      "stem": "सितंबर 1843 में लाहौर में महाराजा शेर सिंह को किसने गोली मारी?",
+      "options": [
+        "अजीत सिंह संधावालिया",
+        "हीरा सिंह डोगरा",
+        "तेज सिंह",
+        "जवाहर सिंह"
+      ],
+      "explanation": "अजीत सिंह संधावालिया ने शाह बिलावल की बारादरी में महाराजा को गोली मारी थी।"
+    },
+    "pa": {
+      "stem": "ਸਤੰਬਰ 1843 ਵਿੱਚ ਲਾਹੌਰ ਵਿਖੇ ਮਹਾਰਾਜਾ ਸ਼ੇਰ ਸਿੰਘ ਨੂੰ ਕਿਸ ਨੇ ਗੋਲੀ ਮਾਰੀ?",
+      "options": [
+        "ਅਜੀਤ ਸਿੰਘ ਸੰਧਾਵਾਲੀਆ",
+        "ਹੀਰਾ ਸਿੰਘ ਡੋਗਰਾ",
+        "ਤੇਜ ਸਿੰਘ",
+        "ਜਵਾਹਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਅਜੀਤ ਸਿੰਘ ਸੰਧਾਵਾਲੀਆ ਨੇ ਸ਼ਾਹ ਬਿਲਾਵਲ ਦੀ ਬਾਰਾਂਦਰੀ ਵਿੱਚ ਮਹਾਰਾਜੇ ਨੂੰ ਗੋਲੀ ਮਾਰੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 179,
+    "ql": 104,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-579"
+    ],
+    "aliases": [
+      "GAP-579"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which wazir of the Lahore Darbar was killed on the same day as Maharaja Sher Singh?",
+      "options": [
+        "Lal Singh",
+        "Dhian Singh",
+        "Hira Singh",
+        "Gulab Singh"
+      ],
+      "explanation": "The Sandhanwalia chiefs killed Sher Singh, his son Partap Singh and Wazir Dhian Singh in September 1843."
+    },
+    "hi": {
+      "stem": "महाराजा शेर सिंह की हत्या वाले दिन लाहौर दरबार के किस वजीर की भी हत्या हुई?",
+      "options": [
+        "लाल सिंह",
+        "ध्यान सिंह",
+        "हीरा सिंह",
+        "गुलाब सिंह"
+      ],
+      "explanation": "सितंबर 1843 में संधावालिया सरदारों ने शेर सिंह, उनके पुत्र प्रताप सिंह और वजीर ध्यान सिंह की हत्या की।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਰਾਜਾ ਸ਼ੇਰ ਸਿੰਘ ਦੇ ਕਤਲ ਵਾਲੇ ਦਿਨ ਲਾਹੌਰ ਦਰਬਾਰ ਦੇ ਕਿਹੜੇ ਵਜ਼ੀਰ ਦਾ ਵੀ ਕਤਲ ਹੋਇਆ?",
+      "options": [
+        "ਲਾਲ ਸਿੰਘ",
+        "ਧਿਆਨ ਸਿੰਘ",
+        "ਹੀਰਾ ਸਿੰਘ",
+        "ਗੁਲਾਬ ਸਿੰਘ"
+      ],
+      "explanation": "ਸਤੰਬਰ 1843 ਵਿੱਚ ਸੰਧਾਵਾਲੀਆ ਸਰਦਾਰਾਂ ਨੇ ਸ਼ੇਰ ਸਿੰਘ, ਉਨ੍ਹਾਂ ਦੇ ਪੁੱਤਰ ਪ੍ਰਤਾਪ ਸਿੰਘ ਅਤੇ ਵਜ਼ੀਰ ਧਿਆਨ ਸਿੰਘ ਦਾ ਕਤਲ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 180,
+    "ql": 104,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-580"
+    ],
+    "aliases": [
+      "GAP-580"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who became wazir when the young Duleep Singh came to the throne in 1843?",
+      "options": [
+        "Tej Singh",
+        "Lal Singh",
+        "Hira Singh",
+        "Jawahar Singh"
+      ],
+      "explanation": "Hira Singh held office at the beginning of Duleep Singh’s reign. Jawahar Singh and Lal Singh served later."
+    },
+    "hi": {
+      "stem": "1843 में बालक दलीप सिंह के गद्दी पर बैठने पर कौन वजीर बना?",
+      "options": [
+        "तेज सिंह",
+        "लाल सिंह",
+        "हीरा सिंह",
+        "जवाहर सिंह"
+      ],
+      "explanation": "दलीप सिंह के शासन के आरंभ में हीरा सिंह वजीर थे। जवाहर सिंह और लाल सिंह बाद में इस पद पर आए।"
+    },
+    "pa": {
+      "stem": "1843 ਵਿੱਚ ਬਾਲਕ ਦਲੀਪ ਸਿੰਘ ਦੇ ਗੱਦੀ ਉੱਤੇ ਬੈਠਣ ਵੇਲੇ ਕੌਣ ਵਜ਼ੀਰ ਬਣਿਆ?",
+      "options": [
+        "ਤੇਜ ਸਿੰਘ",
+        "ਲਾਲ ਸਿੰਘ",
+        "ਹੀਰਾ ਸਿੰਘ",
+        "ਜਵਾਹਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਦਲੀਪ ਸਿੰਘ ਦੇ ਰਾਜ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਹੀਰਾ ਸਿੰਘ ਵਜ਼ੀਰ ਸਨ। ਜਵਾਹਰ ਸਿੰਘ ਅਤੇ ਲਾਲ ਸਿੰਘ ਬਾਅਦ ਵਿੱਚ ਇਸ ਅਹੁਦੇ ਉੱਤੇ ਆਏ।"
+    }
+  },
+  {
+    "id": 181,
+    "ql": 104,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-581"
+    ],
+    "aliases": [
+      "GAP-581"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which sequence places these rulers of Lahore in the order in which they first took the throne after Ranjit Singh?",
+      "options": [
+        "Sher Singh → Kharak Singh → Duleep Singh",
+        "Duleep Singh → Sher Singh → Kharak Singh",
+        "Kharak Singh → Duleep Singh → Sher Singh",
+        "Kharak Singh → Sher Singh → Duleep Singh"
+      ],
+      "explanation": "Kharak Singh succeeded in 1839, Sher Singh took power in 1841 and Duleep Singh became Maharaja in 1843."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह के बाद लाहौर की गद्दी पर बैठने वाले इन शासकों का सही कालक्रम कौन सा है?",
+      "options": [
+        "शेर सिंह → खड़क सिंह → दलीप सिंह",
+        "दलीप सिंह → शेर सिंह → खड़क सिंह",
+        "खड़क सिंह → दलीप सिंह → शेर सिंह",
+        "खड़क सिंह → शेर सिंह → दलीप सिंह"
+      ],
+      "explanation": "खड़क सिंह 1839 में, शेर सिंह 1841 में और दलीप सिंह 1843 में गद्दी पर बैठे।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਮਗਰੋਂ ਲਾਹੌਰ ਦੀ ਗੱਦੀ ਉੱਤੇ ਬੈਠਣ ਵਾਲੇ ਇਨ੍ਹਾਂ ਹਾਕਮਾਂ ਦਾ ਸਹੀ ਸਮਾਂ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਸ਼ੇਰ ਸਿੰਘ → ਖੜਕ ਸਿੰਘ → ਦਲੀਪ ਸਿੰਘ",
+        "ਦਲੀਪ ਸਿੰਘ → ਸ਼ੇਰ ਸਿੰਘ → ਖੜਕ ਸਿੰਘ",
+        "ਖੜਕ ਸਿੰਘ → ਦਲੀਪ ਸਿੰਘ → ਸ਼ੇਰ ਸਿੰਘ",
+        "ਖੜਕ ਸਿੰਘ → ਸ਼ੇਰ ਸਿੰਘ → ਦਲੀਪ ਸਿੰਘ"
+      ],
+      "explanation": "ਖੜਕ ਸਿੰਘ 1839 ਵਿੱਚ, ਸ਼ੇਰ ਸਿੰਘ 1841 ਵਿੱਚ ਅਤੇ ਦਲੀਪ ਸਿੰਘ 1843 ਵਿੱਚ ਗੱਦੀ ਉੱਤੇ ਬੈਠੇ।"
+    }
+  },
+  {
+    "id": 201,
+    "ql": 98,
+    "difficulty": "Medium",
+    "sources": [
+      "R"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "What name was Ranjit Singh given at birth?",
+      "options": [
+        "Dal Singh",
+        "Fateh Singh",
+        "Budh Singh",
+        "Charat Singh"
+      ],
+      "explanation": "His first name was Budh Singh. His father changed it to Ranjit Singh to commemorate a military victory."
+    },
+    "hi": {
+      "stem": "जन्म के समय रणजीत सिंह का क्या नाम रखा गया था?",
+      "options": [
+        "दल सिंह",
+        "फ़तेह सिंह",
+        "बुध सिंह",
+        "चढ़त सिंह"
+      ],
+      "explanation": "पहले उनका नाम बुध सिंह था। उनके पिता ने एक सैन्य विजय की याद में नाम बदलकर रणजीत सिंह रखा।"
+    },
+    "pa": {
+      "stem": "ਜਨਮ ਵੇਲੇ ਰਣਜੀਤ ਸਿੰਘ ਦਾ ਕੀ ਨਾਂ ਰੱਖਿਆ ਗਿਆ ਸੀ?",
+      "options": [
+        "ਦਲ ਸਿੰਘ",
+        "ਫ਼ਤਹਿ ਸਿੰਘ",
+        "ਬੁੱਧ ਸਿੰਘ",
+        "ਚੜ੍ਹਤ ਸਿੰਘ"
+      ],
+      "explanation": "ਪਹਿਲਾਂ ਉਨ੍ਹਾਂ ਦਾ ਨਾਂ ਬੁੱਧ ਸਿੰਘ ਸੀ। ਪਿਤਾ ਨੇ ਇੱਕ ਫ਼ੌਜੀ ਜਿੱਤ ਦੀ ਯਾਦ ਵਿੱਚ ਨਾਂ ਬਦਲ ਕੇ ਰਣਜੀਤ ਸਿੰਘ ਰੱਖਿਆ।"
+    }
+  },
+  {
+    "id": 202,
+    "ql": 98,
+    "difficulty": "Medium",
+    "sources": [
+      "R"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Through his mother Raj Kaur, Ranjit Singh was the grandson of which ruler?",
+      "options": [
+        "Hamir Singh of Nabha",
+        "Ala Singh of Patiala",
+        "Jai Singh Kanhaiya",
+        "Gajpat Singh of Jind"
+      ],
+      "explanation": "Raj Kaur was the daughter of Gajpat Singh of Jind. Ranjit Singh’s paternal grandfather was Charat Singh of the Sukerchakia Misl."
+    },
+    "hi": {
+      "stem": "माता राज कौर की ओर से रणजीत सिंह के नाना कौन थे?",
+      "options": [
+        "नाभा के हमीर सिंह",
+        "पटियाला के आला सिंह",
+        "जय सिंह कन्हैया",
+        "जींद के गजपत सिंह"
+      ],
+      "explanation": "राज कौर जींद के गजपत सिंह की पुत्री थीं। रणजीत सिंह के दादा शुकरचकिया मिसल के चढ़त सिंह थे।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਮਾਤਾ ਰਾਜ ਕੌਰ ਦੇ ਪਿਤਾ ਕਿਹੜੇ ਰਾਜਾ ਸਨ?",
+      "options": [
+        "ਨਾਭੇ ਦੇ ਹਮੀਰ ਸਿੰਘ",
+        "ਪਟਿਆਲੇ ਦੇ ਆਲਾ ਸਿੰਘ",
+        "ਜੈ ਸਿੰਘ ਕਨ੍ਹਈਆ",
+        "ਜੀਂਦ ਦੇ ਗਜਪਤ ਸਿੰਘ"
+      ],
+      "explanation": "ਰਾਜ ਕੌਰ ਜੀਂਦ ਦੇ ਗਜਪਤ ਸਿੰਘ ਦੀ ਧੀ ਸਨ। ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਦਾਦਾ ਸ਼ੁਕਰਚੱਕੀਆ ਮਿਸਲ ਦੇ ਚੜ੍ਹਤ ਸਿੰਘ ਸਨ।"
+    }
+  },
+  {
+    "id": 203,
+    "ql": 98,
+    "difficulty": "Medium",
+    "sources": [
+      "R"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who helped Raj Kaur manage the Sukerchakia estates immediately after Mahan Singh’s death?",
+      "options": [
+        "Lakhpat Rai",
+        "Khushal Singh",
+        "Misr Diwan Chand",
+        "Dhian Singh"
+      ],
+      "explanation": "Lakhpat Rai had managed Mahan Singh’s estates. He continued to look after them with Raj Kaur while Ranjit Singh was young."
+    },
+    "hi": {
+      "stem": "महा सिंह की मृत्यु के तुरंत बाद शुकरचकिया जागीरों की देखरेख में राज कौर की मदद किसने की?",
+      "options": [
+        "लखपत राय",
+        "खुशहाल सिंह",
+        "मिसर दीवान चंद",
+        "धियान सिंह"
+      ],
+      "explanation": "लखपत राय महा सिंह की जागीरों का काम देखते थे। रणजीत सिंह की छोटी उम्र में उन्होंने राज कौर के साथ यह काम जारी रखा।"
+    },
+    "pa": {
+      "stem": "ਮਹਾਂ ਸਿੰਘ ਦੀ ਮੌਤ ਮਗਰੋਂ ਸ਼ੁਕਰਚੱਕੀਆ ਜਾਇਦਾਦਾਂ ਦੀ ਸੰਭਾਲ ਵਿੱਚ ਰਾਜ ਕੌਰ ਦੀ ਮਦਦ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਲਖਪਤ ਰਾਏ",
+        "ਖ਼ੁਸ਼ਹਾਲ ਸਿੰਘ",
+        "ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ",
+        "ਧਿਆਨ ਸਿੰਘ"
+      ],
+      "explanation": "ਲਖਪਤ ਰਾਏ ਮਹਾਂ ਸਿੰਘ ਦੀਆਂ ਜਾਇਦਾਦਾਂ ਦਾ ਪ੍ਰਬੰਧ ਕਰਦੇ ਸਨ। ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਛੋਟੀ ਉਮਰ ਵੇਲੇ ਉਨ੍ਹਾਂ ਨੇ ਰਾਜ ਕੌਰ ਨਾਲ ਇਹ ਕੰਮ ਜਾਰੀ ਰੱਖਿਆ।"
+    }
+  },
+  {
+    "id": 204,
+    "ql": 99,
+    "difficulty": "Medium",
+    "sources": [
+      "H"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which chief joined Ranjit Singh in the January 1806 agreement with the East India Company after the Holkar affair?",
+      "options": [
+        "Sahib Singh of Patiala",
+        "Fateh Singh Ahluwalia",
+        "Jodh Singh Ramgarhia",
+        "Jassa Singh Ahluwalia"
+      ],
+      "explanation": "Fateh Singh of Kapurthala joined the 1806 agreement concerning Holkar. The treaty governing relations across the Sutlej followed in 1809."
+    },
+    "hi": {
+      "stem": "होलकर प्रकरण के बाद जनवरी 1806 में ईस्ट इंडिया कंपनी से समझौते में रणजीत सिंह के साथ कौन-सा सरदार शामिल था?",
+      "options": [
+        "पटियाला के साहिब सिंह",
+        "फ़तेह सिंह आहलूवालिया",
+        "जोध सिंह रामगढ़िया",
+        "जस्सा सिंह आहलूवालिया"
+      ],
+      "explanation": "कपूरथला के फ़तेह सिंह 1806 के होलकर संबंधी समझौते में शामिल थे। सतलुज के दोनों ओर के क्षेत्रों से संबंधित संधि 1809 में हुई।"
+    },
+    "pa": {
+      "stem": "ਹੋਲਕਰ ਦੇ ਮਾਮਲੇ ਮਗਰੋਂ ਜਨਵਰੀ 1806 ਵਿੱਚ ਈਸਟ ਇੰਡੀਆ ਕੰਪਨੀ ਨਾਲ ਸਮਝੌਤੇ ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਨਾਲ ਕਿਹੜਾ ਸਰਦਾਰ ਸ਼ਾਮਲ ਸੀ?",
+      "options": [
+        "ਪਟਿਆਲੇ ਦੇ ਸਾਹਿਬ ਸਿੰਘ",
+        "ਫ਼ਤਹਿ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ",
+        "ਜੋਧ ਸਿੰਘ ਰਾਮਗੜ੍ਹੀਆ",
+        "ਜੱਸਾ ਸਿੰਘ ਆਹਲੂਵਾਲੀਆ"
+      ],
+      "explanation": "ਕਪੂਰਥਲੇ ਦੇ ਫ਼ਤਹਿ ਸਿੰਘ 1806 ਦੇ ਹੋਲਕਰ ਸੰਬੰਧੀ ਸਮਝੌਤੇ ਵਿੱਚ ਸ਼ਾਮਲ ਸਨ। ਸਤਲੁਜ ਦੇ ਦੋਵੇਂ ਪਾਸਿਆਂ ਦੇ ਇਲਾਕਿਆਂ ਬਾਰੇ ਸੰਧੀ 1809 ਵਿੱਚ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 205,
+    "ql": 99,
+    "difficulty": "Medium",
+    "sources": [
+      "T"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Where did Charles Metcalfe first meet Ranjit Singh on his mission in September 1808?",
+      "options": [
+        "Khem Karan",
+        "Ropar",
+        "Ludhiana",
+        "Amritsar"
+      ],
+      "explanation": "Metcalfe met the Maharaja in camp at Khem Karan near Kasur. The negotiations ended with the treaty at Amritsar the next April."
+    },
+    "hi": {
+      "stem": "सितंबर 1808 के राजनयिक मिशन में चार्ल्स मेटकाफ़ की रणजीत सिंह से पहली भेंट कहाँ हुई?",
+      "options": [
+        "खेमकरण",
+        "रोपड़",
+        "लुधियाना",
+        "अमृतसर"
+      ],
+      "explanation": "मेटकाफ़ कसूर के पास खेमकरण में महाराजा के शिविर में मिले। वार्ता अगले अप्रैल में अमृतसर की संधि के साथ पूरी हुई।"
+    },
+    "pa": {
+      "stem": "ਸਤੰਬਰ 1808 ਦੇ ਸਫ਼ਾਰਤੀ ਦੌਰੇ ਦੌਰਾਨ ਚਾਰਲਸ ਮੈਟਕਾਫ਼ ਦੀ ਰਣਜੀਤ ਸਿੰਘ ਨਾਲ ਪਹਿਲੀ ਮੁਲਾਕਾਤ ਕਿੱਥੇ ਹੋਈ?",
+      "options": [
+        "ਖੇਮਕਰਨ",
+        "ਰੋਪੜ",
+        "ਲੁਧਿਆਣਾ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਮੈਟਕਾਫ਼ ਕਸੂਰ ਨੇੜੇ ਖੇਮਕਰਨ ਵਿੱਚ ਮਹਾਰਾਜੇ ਦੇ ਡੇਰੇ ਵਿੱਚ ਮਿਲਿਆ। ਗੱਲਬਾਤ ਅਗਲੇ ਅਪਰੈਲ ਵਿੱਚ ਅੰਮ੍ਰਿਤਸਰ ਦੀ ਸੰਧੀ ਨਾਲ ਮੁੱਕੀ।"
+    }
+  },
+  {
+    "id": 206,
+    "ql": 99,
+    "difficulty": "Medium",
+    "sources": [
+      "T"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What concern initially prompted the British to send Metcalfe to Ranjit Singh in 1808?",
+      "options": [
+        "A Gurkha attack on Delhi",
+        "A Russian fleet in Bengal",
+        "A Maratha attack on Kabul",
+        "A French advance through Afghanistan"
+      ],
+      "explanation": "Napoleon’s victories raised fears of a French advance by the north-western route. The British therefore sought the friendship of the Lahore Darbar."
+    },
+    "hi": {
+      "stem": "1808 में अंग्रेज़ों ने किस आशंका के कारण मेटकाफ़ को रणजीत सिंह के पास भेजा था?",
+      "options": [
+        "दिल्ली पर गोरखा आक्रमण",
+        "बंगाल में रूसी बेड़े का आगमन",
+        "काबुल पर मराठा आक्रमण",
+        "अफ़ग़ानिस्तान के रास्ते फ़्रांसीसी चढ़ाई"
+      ],
+      "explanation": "नेपोलियन की जीतों से उत्तर-पश्चिम के रास्ते फ़्रांसीसी हमले की आशंका हुई। इसलिए अंग्रेज़ों ने लाहौर दरबार से मित्रता चाही।"
+    },
+    "pa": {
+      "stem": "1808 ਵਿੱਚ ਅੰਗਰੇਜ਼ਾਂ ਨੇ ਕਿਹੜੇ ਖ਼ਦਸ਼ੇ ਕਾਰਨ ਮੈਟਕਾਫ਼ ਨੂੰ ਰਣਜੀਤ ਸਿੰਘ ਕੋਲ ਭੇਜਿਆ ਸੀ?",
+      "options": [
+        "ਦਿੱਲੀ ਉੱਤੇ ਗੋਰਖਿਆਂ ਦਾ ਹਮਲਾ",
+        "ਬੰਗਾਲ ਵਿੱਚ ਰੂਸੀ ਬੇੜੇ ਦੀ ਆਮਦ",
+        "ਕਾਬੁਲ ਉੱਤੇ ਮਰਾਠਿਆਂ ਦਾ ਹਮਲਾ",
+        "ਅਫ਼ਗਾਨਿਸਤਾਨ ਰਾਹੀਂ ਫ਼ਰਾਂਸੀਸੀ ਹਮਲਾ"
+      ],
+      "explanation": "ਨੈਪੋਲੀਅਨ ਦੀਆਂ ਜਿੱਤਾਂ ਕਾਰਨ ਉੱਤਰ-ਪੱਛਮ ਵੱਲੋਂ ਫ਼ਰਾਂਸੀਸੀ ਹਮਲੇ ਦਾ ਖ਼ਦਸ਼ਾ ਬਣਿਆ। ਇਸ ਲਈ ਅੰਗਰੇਜ਼ਾਂ ਨੇ ਲਾਹੌਰ ਦਰਬਾਰ ਨਾਲ ਦੋਸਤੀ ਚਾਹੀ।"
+    }
+  },
+  {
+    "id": 207,
+    "ql": 99,
+    "difficulty": "Medium",
+    "sources": [
+      "T"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which British officer took up position at Ludhiana during the negotiations preceding the 1809 treaty?",
+      "options": [
+        "Gerard Lake",
+        "Charles Metcalfe",
+        "David Ochterlony",
+        "John Malcolm"
+      ],
+      "explanation": "Ochterlony commanded the force sent towards the Sutlej. Metcalfe handled negotiations with Ranjit Singh."
+    },
+    "hi": {
+      "stem": "1809 की संधि से पहले बातचीत के दौरान किस अंग्रेज़ अफ़सर ने लुधियाना में मोर्चा सँभाला?",
+      "options": [
+        "जेरार्ड लेक",
+        "चार्ल्स मेटकाफ़",
+        "डेविड ऑक्टरलोनी",
+        "जॉन मैल्कम"
+      ],
+      "explanation": "सतलुज की ओर भेजी गई सेना की कमान ऑक्टरलोनी के पास थी। मेटकाफ़ ने रणजीत सिंह से बातचीत की।"
+    },
+    "pa": {
+      "stem": "1809 ਦੀ ਸੰਧੀ ਤੋਂ ਪਹਿਲਾਂ ਗੱਲਬਾਤ ਦੌਰਾਨ ਕਿਸ ਅੰਗਰੇਜ਼ ਅਫ਼ਸਰ ਨੇ ਲੁਧਿਆਣੇ ਵਿੱਚ ਮੋਰਚਾ ਸੰਭਾਲਿਆ?",
+      "options": [
+        "ਜੈਰਾਰਡ ਲੇਕ",
+        "ਚਾਰਲਸ ਮੈਟਕਾਫ਼",
+        "ਡੇਵਿਡ ਆਕਟਰਲੋਨੀ",
+        "ਜੌਨ ਮੈਲਕਮ"
+      ],
+      "explanation": "ਸਤਲੁਜ ਵੱਲ ਭੇਜੀ ਫ਼ੌਜ ਦੀ ਕਮਾਨ ਆਕਟਰਲੋਨੀ ਕੋਲ ਸੀ। ਮੈਟਕਾਫ਼ ਨੇ ਰਣਜੀਤ ਸਿੰਘ ਨਾਲ ਗੱਲਬਾਤ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 208,
+    "ql": 100,
+    "difficulty": "Medium",
+    "sources": [
+      "R"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who commanded the Gurkha forces in the Kangra valley when Sansar Chand appealed to Ranjit Singh?",
+      "options": [
+        "Balbhadra Kunwar",
+        "Amar Singh Thapa",
+        "Bhimsen Thapa",
+        "Bhakti Thapa"
+      ],
+      "explanation": "Amar Singh Thapa’s advance led Sansar Chand to seek help. Ranjit Singh defeated the Gurkhas at Ganesh Ghati and occupied Kangra Fort in 1809."
+    },
+    "hi": {
+      "stem": "संसार चंद ने रणजीत सिंह से सहायता माँगी तो कांगड़ा घाटी में गोरखा सेना की कमान किसके पास थी?",
+      "options": [
+        "बलभद्र कुँवर",
+        "अमर सिंह थापा",
+        "भीमसेन थापा",
+        "भक्ति थापा"
+      ],
+      "explanation": "अमर सिंह थापा की चढ़ाई पर संसार चंद ने सहायता माँगी। रणजीत सिंह ने गणेश घाटी में गोरखों को हराकर 1809 में कांगड़ा किला लिया।"
+    },
+    "pa": {
+      "stem": "ਸੰਸਾਰ ਚੰਦ ਨੇ ਰਣਜੀਤ ਸਿੰਘ ਤੋਂ ਮਦਦ ਮੰਗੀ ਤਾਂ ਕਾਂਗੜਾ ਵਾਦੀ ਵਿੱਚ ਗੋਰਖਾ ਫ਼ੌਜ ਦੀ ਕਮਾਨ ਕਿਸ ਕੋਲ ਸੀ?",
+      "options": [
+        "ਬਲਭੱਦਰ ਕੁੰਵਰ",
+        "ਅਮਰ ਸਿੰਘ ਥਾਪਾ",
+        "ਭੀਮਸੈਨ ਥਾਪਾ",
+        "ਭਗਤੀ ਥਾਪਾ"
+      ],
+      "explanation": "ਅਮਰ ਸਿੰਘ ਥਾਪਾ ਦੀ ਚੜ੍ਹਾਈ ਵੇਲੇ ਸੰਸਾਰ ਚੰਦ ਨੇ ਮਦਦ ਮੰਗੀ। ਰਣਜੀਤ ਸਿੰਘ ਨੇ ਗਣੇਸ਼ ਘਾਟੀ ਵਿੱਚ ਗੋਰਖਿਆਂ ਨੂੰ ਹਰਾ ਕੇ 1809 ਵਿੱਚ ਕਾਂਗੜੇ ਦਾ ਕਿਲ੍ਹਾ ਲਿਆ।"
+    }
+  },
+  {
+    "id": 209,
+    "ql": 100,
+    "difficulty": "Medium",
+    "sources": [
+      "D"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who commanded the supporting column behind Misr Diwan Chand’s main army in the Kashmir campaign of 1819?",
+      "options": [
+        "Diwan Mokham Chand",
+        "Prince Sher Singh",
+        "Prince Kharak Singh",
+        "Zorawar Singh"
+      ],
+      "explanation": "Kharak Singh led the supporting force. Misr Diwan Chand took the main column forward against Jabbar Khan."
+    },
+    "hi": {
+      "stem": "1819 के कश्मीर अभियान में मिसर दीवान चंद की मुख्य सेना के पीछे चलने वाली सहायक टुकड़ी का नेतृत्व किसने किया?",
+      "options": [
+        "दीवान मोहकम चंद",
+        "शहज़ादा शेर सिंह",
+        "शहज़ादा खड़क सिंह",
+        "ज़ोरावर सिंह"
+      ],
+      "explanation": "खड़क सिंह ने सहायक सेना का नेतृत्व किया। मिसर दीवान चंद मुख्य सेना लेकर जब्बार खाँ के विरुद्ध आगे बढ़े।"
+    },
+    "pa": {
+      "stem": "1819 ਦੀ ਕਸ਼ਮੀਰ ਮੁਹਿੰਮ ਵਿੱਚ ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ ਦੀ ਮੁੱਖ ਫ਼ੌਜ ਪਿੱਛੇ ਚੱਲ ਰਹੀ ਸਹਾਇਕ ਟੁਕੜੀ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਦੀਵਾਨ ਮੋਹਕਮ ਚੰਦ",
+        "ਸ਼ਹਿਜ਼ਾਦਾ ਸ਼ੇਰ ਸਿੰਘ",
+        "ਸ਼ਹਿਜ਼ਾਦਾ ਖੜਕ ਸਿੰਘ",
+        "ਜ਼ੋਰਾਵਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਖੜਕ ਸਿੰਘ ਨੇ ਸਹਾਇਕ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਕੀਤੀ। ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ ਮੁੱਖ ਫ਼ੌਜ ਲੈ ਕੇ ਜੱਬਾਰ ਖ਼ਾਨ ਵਿਰੁੱਧ ਅੱਗੇ ਵਧੇ।"
+    }
+  },
+  {
+    "id": 210,
+    "ql": 100,
+    "difficulty": "Medium",
+    "sources": [
+      "M"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "At which battlefield did Diwan Mokham Chand defeat Fateh Khan during the struggle for Attock?",
+      "options": [
+        "Naushera",
+        "Shopian",
+        "Jamrud",
+        "Haidru"
+      ],
+      "explanation": "Fateh Khan besieged Attock in 1813. Mokham Chand defeated the Afghan force at Haidru, securing the fort for Lahore."
+    },
+    "hi": {
+      "stem": "अटक के संघर्ष में दीवान मोहकम चंद ने फ़तेह खाँ को किस स्थान पर हराया?",
+      "options": [
+        "नौशहरा",
+        "शोपियाँ",
+        "जमरूद",
+        "हैदरू"
+      ],
+      "explanation": "1813 में फ़तेह खाँ ने अटक को घेरा। मोहकम चंद ने हैदरू में अफ़ग़ान सेना को हराकर किला लाहौर दरबार के पास बनाए रखा।"
+    },
+    "pa": {
+      "stem": "ਅਟਕ ਦੀ ਲੜਾਈ ਵੇਲੇ ਦੀਵਾਨ ਮੋਹਕਮ ਚੰਦ ਨੇ ਫ਼ਤਹਿ ਖ਼ਾਨ ਨੂੰ ਕਿਹੜੀ ਥਾਂ ਹਰਾਇਆ?",
+      "options": [
+        "ਨੌਸ਼ਹਿਰਾ",
+        "ਸ਼ੋਪੀਆਂ",
+        "ਜਮਰੌਦ",
+        "ਹੈਦਰੂ"
+      ],
+      "explanation": "1813 ਵਿੱਚ ਫ਼ਤਹਿ ਖ਼ਾਨ ਨੇ ਅਟਕ ਨੂੰ ਘੇਰਾ ਪਾਇਆ। ਮੋਹਕਮ ਚੰਦ ਨੇ ਹੈਦਰੂ ਵਿੱਚ ਅਫ਼ਗਾਨ ਫ਼ੌਜ ਨੂੰ ਹਰਾ ਕੇ ਕਿਲ੍ਹਾ ਲਾਹੌਰ ਦਰਬਾਰ ਕੋਲ ਰੱਖਿਆ।"
+    }
+  },
+  {
+    "id": 211,
+    "ql": 101,
+    "difficulty": "Medium",
+    "sources": [
+      "F"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What first brought Fakir Aziz-ud-Din to Ranjit Singh’s attention?",
+      "options": [
+        "Translating a treaty",
+        "Treating an eye ailment",
+        "Training gunners",
+        "Surveying land"
+      ],
+      "explanation": "Trained by Hakim Rai, he attended to the Maharaja’s eye. Diplomatic assignments came later."
+    },
+    "hi": {
+      "stem": "फ़कीर अज़ीज़ुद्दीन पहली बार किस काम से रणजीत सिंह के संपर्क में आए?",
+      "options": [
+        "संधि का अनुवाद",
+        "आँख का इलाज",
+        "तोपचियों का प्रशिक्षण",
+        "भूमि की पैमाइश"
+      ],
+      "explanation": "हकीम राय से चिकित्सा सीखने के बाद उन्होंने महाराजा की आँख का इलाज किया। कूटनीतिक ज़िम्मेदारियाँ उन्हें बाद में मिलीं।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਕੀਰ ਅਜ਼ੀਜ਼ੁੱਦੀਨ ਪਹਿਲੀ ਵਾਰ ਕਿਸ ਕੰਮ ਲਈ ਰਣਜੀਤ ਸਿੰਘ ਨੂੰ ਮਿਲੇ?",
+      "options": [
+        "ਸੰਧੀ ਦਾ ਅਨੁਵਾਦ",
+        "ਅੱਖ ਦਾ ਇਲਾਜ",
+        "ਤੋਪਚੀਆਂ ਦੀ ਸਿਖਲਾਈ",
+        "ਜ਼ਮੀਨ ਦੀ ਪੈਮਾਇਸ਼"
+      ],
+      "explanation": "ਹਕੀਮ ਰਾਏ ਤੋਂ ਹਿਕਮਤ ਸਿੱਖ ਕੇ ਉਨ੍ਹਾਂ ਨੇ ਮਹਾਰਾਜੇ ਦੀ ਅੱਖ ਦਾ ਇਲਾਜ ਕੀਤਾ। ਕੂਟਨੀਤੀ ਦੀਆਂ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਉਨ੍ਹਾਂ ਨੂੰ ਬਾਅਦ ਵਿੱਚ ਮਿਲੀਆਂ।"
+    }
+  },
+  {
+    "id": 212,
+    "ql": 101,
+    "difficulty": "Medium",
+    "sources": [
+      "K"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In which script style were the Persian records of the Khalsa Darbar generally written?",
+      "options": [
+        "Shikasta",
+        "Naskh",
+        "Thuluth",
+        "Kufic"
+      ],
+      "explanation": "Shikasta is a flowing hand with joined and abbreviated forms. Persian was the language of these records."
+    },
+    "hi": {
+      "stem": "खालसा दरबार के फ़ारसी अभिलेख प्रायः किस लेखन शैली में लिखे गए?",
+      "options": [
+        "शिकस्ता",
+        "नस्ख़",
+        "सुलुस",
+        "कूफ़ी"
+      ],
+      "explanation": "शिकस्ता में अक्षर जुड़े और संक्षिप्त रूप में लिखे जाते हैं। इन अभिलेखों की भाषा फ़ारसी थी।"
+    },
+    "pa": {
+      "stem": "ਖ਼ਾਲਸਾ ਦਰਬਾਰ ਦੇ ਫ਼ਾਰਸੀ ਰਿਕਾਰਡ ਆਮ ਤੌਰ ’ਤੇ ਕਿਸ ਲਿਖਾਈ ਵਿੱਚ ਲਿਖੇ ਗਏ?",
+      "options": [
+        "ਸ਼ਿਕਸਤਾ",
+        "ਨਸਖ਼",
+        "ਸੁਲੁਸ",
+        "ਕੂਫ਼ੀ"
+      ],
+      "explanation": "ਸ਼ਿਕਸਤਾ ਲਿਖਾਈ ਵਿੱਚ ਅੱਖਰ ਜੋੜ ਕੇ ਤੇ ਸੰਖੇਪ ਰੂਪ ਵਿੱਚ ਲਿਖੇ ਜਾਂਦੇ ਹਨ। ਇਨ੍ਹਾਂ ਰਿਕਾਰਡਾਂ ਦੀ ਭਾਸ਼ਾ ਫ਼ਾਰਸੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 213,
+    "ql": 101,
+    "difficulty": "Medium",
+    "sources": [
+      "K"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who compiled the catalogue of the Khalsa Darbar Records whose first volume appeared in 1919?",
+      "options": [
+        "Karam Singh",
+        "Ganda Singh",
+        "Khushwant Singh",
+        "Sita Ram Kohli"
+      ],
+      "explanation": "Kohli organised the Lahore records by department. His catalogue helps researchers locate the original accounts."
+    },
+    "hi": {
+      "stem": "खालसा दरबार के अभिलेखों की जिस सूची का पहला खंड 1919 में छपा, उसे किसने तैयार किया?",
+      "options": [
+        "करम सिंह",
+        "गंडा सिंह",
+        "खुशवंत सिंह",
+        "सीता राम कोहली"
+      ],
+      "explanation": "कोहली ने लाहौर के अभिलेखों को विभागवार सूचीबद्ध किया। इस सूची से मूल खाते खोजने में मदद मिलती है।"
+    },
+    "pa": {
+      "stem": "ਖ਼ਾਲਸਾ ਦਰਬਾਰ ਦੇ ਰਿਕਾਰਡਾਂ ਦੀ ਜਿਸ ਸੂਚੀ ਦਾ ਪਹਿਲਾ ਭਾਗ 1919 ਵਿੱਚ ਛਪਿਆ, ਉਹ ਕਿਸ ਨੇ ਤਿਆਰ ਕੀਤੀ?",
+      "options": [
+        "ਕਰਮ ਸਿੰਘ",
+        "ਗੰਡਾ ਸਿੰਘ",
+        "ਖ਼ੁਸ਼ਵੰਤ ਸਿੰਘ",
+        "ਸੀਤਾ ਰਾਮ ਕੋਹਲੀ"
+      ],
+      "explanation": "ਕੋਹਲੀ ਨੇ ਲਾਹੌਰ ਦੇ ਰਿਕਾਰਡਾਂ ਦੀ ਵਿਭਾਗਵਾਰ ਸੂਚੀ ਬਣਾਈ। ਇਸ ਨਾਲ ਅਸਲ ਖਾਤੇ ਲੱਭਣ ਵਿੱਚ ਮਦਦ ਮਿਲਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 214,
+    "ql": 102,
+    "difficulty": "Medium",
+    "sources": [
+      "R"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Under Ranjit Singh, which body usually settled minor disputes between villagers locally?",
+      "options": [
+        "Adalat-i-Ala",
+        "Lahore Darbar",
+        "Village panchayat",
+        "Provincial governor"
+      ],
+      "explanation": "Panchayats arbitrated minor civil and criminal matters. The Adalat-i-Ala sat in the capital."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह के शासन में ग्रामीणों के छोटे विवाद आम तौर पर स्थानीय स्तर पर कौन सुलझाता था?",
+      "options": [
+        "अदालत-ए-आला",
+        "लाहौर दरबार",
+        "ग्राम पंचायत",
+        "सूबेदार"
+      ],
+      "explanation": "पंचायतें छोटे दीवानी और फौजदारी मामले सुलझाती थीं। अदालत-ए-आला राजधानी में थी।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਰਾਜ ਵਿੱਚ ਪਿੰਡ ਵਾਸੀਆਂ ਦੇ ਛੋਟੇ ਝਗੜੇ ਆਮ ਤੌਰ ’ਤੇ ਸਥਾਨਕ ਪੱਧਰ ’ਤੇ ਕੌਣ ਨਿਬੇੜਦਾ ਸੀ?",
+      "options": [
+        "ਅਦਾਲਤ-ਏ-ਆਲਾ",
+        "ਲਾਹੌਰ ਦਰਬਾਰ",
+        "ਪਿੰਡ ਦੀ ਪੰਚਾਇਤ",
+        "ਸੂਬੇਦਾਰ"
+      ],
+      "explanation": "ਪੰਚਾਇਤਾਂ ਛੋਟੇ ਦੀਵਾਨੀ ਤੇ ਫ਼ੌਜਦਾਰੀ ਮਾਮਲੇ ਨਿਬੇੜਦੀਆਂ ਸਨ। ਅਦਾਲਤ-ਏ-ਆਲਾ ਰਾਜਧਾਨੀ ਵਿੱਚ ਸੀ।"
+    }
+  },
+  {
+    "id": 215,
+    "ql": 102,
+    "difficulty": "Medium",
+    "sources": [
+      "R"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "To whom did tributary hill chiefs under Ranjit Singh normally pay their tribute directly?",
+      "options": [
+        "Village muqaddam",
+        "Central government",
+        "Local chaudhri",
+        "Pargana qanungo"
+      ],
+      "explanation": "The chiefs retained local authority and paid tribute to the Lahore state. Village officers collected ordinary land revenue."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह के अधीन पहाड़ी राजा अपना वार्षिक कर सीधे किसे देते थे?",
+      "options": [
+        "गाँव के मुकद्दम",
+        "केंद्र सरकार",
+        "स्थानीय चौधरी",
+        "परगने के कानूनगो"
+      ],
+      "explanation": "पहाड़ी राजाओं के पास स्थानीय अधिकार रहे और वे लाहौर सरकार को कर देते थे। गाँव के अधिकारी सामान्य भू-राजस्व वसूलते थे।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਅਧੀਨ ਪਹਾੜੀ ਰਾਜੇ ਸਾਲਾਨਾ ਨਜ਼ਰਾਨਾ ਸਿੱਧਾ ਕਿਸ ਨੂੰ ਦਿੰਦੇ ਸਨ?",
+      "options": [
+        "ਪਿੰਡ ਦੇ ਮੁਕੱਦਮ",
+        "ਕੇਂਦਰੀ ਸਰਕਾਰ",
+        "ਸਥਾਨਕ ਚੌਧਰੀ",
+        "ਪਰਗਣੇ ਦੇ ਕਾਨੂੰਗੋ"
+      ],
+      "explanation": "ਪਹਾੜੀ ਰਾਜਿਆਂ ਕੋਲ ਸਥਾਨਕ ਅਧਿਕਾਰ ਰਹੇ ਤੇ ਉਹ ਲਾਹੌਰ ਸਰਕਾਰ ਨੂੰ ਨਜ਼ਰਾਨਾ ਦਿੰਦੇ ਸਨ। ਪਿੰਡ ਦੇ ਅਧਿਕਾਰੀ ਜ਼ਮੀਨ ਦਾ ਮਾਲੀਆ ਉਗਰਾਹੁੰਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 216,
+    "ql": 103,
+    "difficulty": "Medium",
+    "sources": [
+      "A"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What type of weapon was a zamburak in the Lahore army?",
+      "options": [
+        "Elephant-drawn siege guns",
+        "Horse-drawn field guns",
+        "Infantry muskets",
+        "Camel-mounted swivel guns"
+      ],
+      "explanation": "A zamburak was a light gun mounted on a camel’s saddle. Its swivel allowed the gunner to change direction."
+    },
+    "hi": {
+      "stem": "लाहौर की सेना के ज़म्बूरक किस प्रकार के हथियार थे?",
+      "options": [
+        "हाथियों से खींची जाने वाली घेराबंदी की तोपें",
+        "घोड़ों से खींची जाने वाली मैदानी तोपें",
+        "पैदल सैनिकों की बंदूकें",
+        "ऊँटों पर लगी घूमने वाली तोपें"
+      ],
+      "explanation": "ज़म्बूरक ऊँट की काठी पर लगी हल्की तोप थी। इसका घुमावदार आधार निशाने की दिशा बदलने देता था।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਦੀ ਫ਼ੌਜ ਦੇ ਜ਼ੰਬੂਰਕ ਕਿਸ ਕਿਸਮ ਦੇ ਹਥਿਆਰ ਸਨ?",
+      "options": [
+        "ਹਾਥੀਆਂ ਨਾਲ ਖਿੱਚੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਘੇਰਾਬੰਦੀ ਦੀਆਂ ਤੋਪਾਂ",
+        "ਘੋੜਿਆਂ ਨਾਲ ਖਿੱਚੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਮੈਦਾਨੀ ਤੋਪਾਂ",
+        "ਪੈਦਲ ਸਿਪਾਹੀਆਂ ਦੀਆਂ ਬੰਦੂਕਾਂ",
+        "ਊਠਾਂ ਉੱਤੇ ਲੱਗੀਆਂ ਘੁੰਮਣ ਵਾਲੀਆਂ ਤੋਪਾਂ"
+      ],
+      "explanation": "ਜ਼ੰਬੂਰਕ ਊਠ ਦੀ ਕਾਠੀ ਉੱਤੇ ਲੱਗੀ ਹਲਕੀ ਤੋਪ ਸੀ। ਇਸ ਦਾ ਆਧਾਰ ਘੁਮਾ ਕੇ ਨਿਸ਼ਾਨੇ ਦੀ ਦਿਸ਼ਾ ਬਦਲੀ ਜਾ ਸਕਦੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 217,
+    "ql": 103,
+    "difficulty": "Medium",
+    "sources": [
+      "A"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "How many companies normally formed a regular infantry battalion in Ranjit Singh’s reorganised army?",
+      "options": [
+        "10",
+        "6",
+        "8",
+        "4"
+      ],
+      "explanation": "Eight companies of about 100 men each gave a battalion a nominal strength of about 800."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह की पुनर्गठित सेना में नियमित पैदल बटालियन में सामान्यतः कितनी कंपनियाँ थीं?",
+      "options": [
+        "10",
+        "6",
+        "8",
+        "4"
+      ],
+      "explanation": "लगभग 100 सैनिकों की आठ कंपनियों से बटालियन की निर्धारित संख्या लगभग 800 बनती थी।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਮੁੜ ਜਥੇਬੰਦ ਕੀਤੀ ਫ਼ੌਜ ਵਿੱਚ ਪੈਦਲ ਫ਼ੌਜ ਦੀ ਨਿਯਮਤ ਬਟਾਲੀਅਨ ਵਿੱਚ ਆਮ ਤੌਰ ’ਤੇ ਕਿੰਨੀਆਂ ਕੰਪਨੀਆਂ ਸਨ?",
+      "options": [
+        "10",
+        "6",
+        "8",
+        "4"
+      ],
+      "explanation": "ਲਗਭਗ 100 ਸਿਪਾਹੀਆਂ ਦੀਆਂ ਅੱਠ ਕੰਪਨੀਆਂ ਨਾਲ ਬਟਾਲੀਅਨ ਦੀ ਤੈਅ ਗਿਣਤੀ ਲਗਭਗ 800 ਬਣਦੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 218,
+    "ql": 103,
+    "difficulty": "Medium",
+    "sources": [
+      "A"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which term distinguished irregular troops from the Fauj-i-Ain in the Lahore army?",
+      "options": [
+        "Fauj-i-Beqavaid",
+        "Daftar-i-Fauj",
+        "Topkhana-i-Jinsi",
+        "Fauj-i-Khas"
+      ],
+      "explanation": "The irregular force included mounted ghorcharhas. The Fauj-i-Ain followed a regular system of drill."
+    },
+    "hi": {
+      "stem": "लाहौर की सेना में फ़ौज-ए-ऐन से अलग अनियमित सैनिकों के लिए कौन-सा शब्द था?",
+      "options": [
+        "फ़ौज-ए-बेक़वायद",
+        "दफ़्तर-ए-फ़ौज",
+        "तोपख़ाना-ए-जिन्सी",
+        "फ़ौज-ए-ख़ास"
+      ],
+      "explanation": "अनियमित सेना में घुड़चढ़े शामिल थे। फ़ौज-ए-ऐन में नियमित कवायद होती थी।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਦੀ ਫ਼ੌਜ ਵਿੱਚ ਫ਼ੌਜ-ਏ-ਐਨ ਤੋਂ ਵੱਖ ਅਨਿਯਮਤ ਦਸਤਿਆਂ ਨੂੰ ਕੀ ਕਿਹਾ ਜਾਂਦਾ ਸੀ?",
+      "options": [
+        "ਫ਼ੌਜ-ਏ-ਬੇਕਵਾਇਦ",
+        "ਦਫ਼ਤਰ-ਏ-ਫ਼ੌਜ",
+        "ਤੋਪਖ਼ਾਨਾ-ਏ-ਜਿਨਸੀ",
+        "ਫ਼ੌਜ-ਏ-ਖ਼ਾਸ"
+      ],
+      "explanation": "ਅਨਿਯਮਤ ਫ਼ੌਜ ਵਿੱਚ ਘੁੜਚੜ੍ਹੇ ਸ਼ਾਮਲ ਸਨ। ਫ਼ੌਜ-ਏ-ਐਨ ਵਿੱਚ ਬਾਕਾਇਦਾ ਕਵਾਇਦ ਹੁੰਦੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 219,
+    "ql": 103,
+    "difficulty": "Medium",
+    "sources": [
+      "A"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who worked on preparing gunpowder for Ranjit Singh’s artillery despite being better known as a physician?",
+      "options": [
+        "Paolo Avitabile",
+        "Johann Martin Honigberger",
+        "Jean-Baptiste Ventura",
+        "Jean-François Allard"
+      ],
+      "explanation": "Honigberger’s work included mixing gunpowder. Allard and Ventura specialised in training cavalry and infantry respectively."
+    },
+    "hi": {
+      "stem": "चिकित्सक के रूप में प्रसिद्ध किस व्यक्ति ने रणजीत सिंह के तोपखाने के लिए बारूद तैयार करने का काम भी किया?",
+      "options": [
+        "पाओलो अविताबिले",
+        "योहान मार्टिन होनिगबर्गर",
+        "ज्याँ बैप्टिस्ट वेंचुरा",
+        "ज्याँ फ़्रांस्वा अलार्ड"
+      ],
+      "explanation": "होनिगबर्गर बारूद का मिश्रण भी बनाते थे। अलार्ड घुड़सवार और वेंचुरा पैदल सेना को प्रशिक्षण देते थे।"
+    },
+    "pa": {
+      "stem": "ਹਕੀਮ ਵਜੋਂ ਮਸ਼ਹੂਰ ਕਿਸ ਵਿਅਕਤੀ ਨੇ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਤੋਪਖ਼ਾਨੇ ਲਈ ਬਾਰੂਦ ਤਿਆਰ ਕਰਨ ਦਾ ਕੰਮ ਵੀ ਕੀਤਾ?",
+      "options": [
+        "ਪਾਓਲੋ ਅਵਿਤਾਬਿਲੇ",
+        "ਯੋਹਾਨ ਮਾਰਟਿਨ ਹੋਨਿਗਬਰਗਰ",
+        "ਜਾਂ ਬੈਪਟਿਸਟ ਵੈਂਚੂਰਾ",
+        "ਜਾਂ ਫ਼ਰਾਂਸਵਾ ਅਲਾਰਡ"
+      ],
+      "explanation": "ਹੋਨਿਗਬਰਗਰ ਬਾਰੂਦ ਦਾ ਮਿਸ਼ਰਣ ਵੀ ਬਣਾਉਂਦੇ ਸਨ। ਅਲਾਰਡ ਘੋੜਸਵਾਰ ਤੇ ਵੈਂਚੂਰਾ ਪੈਦਲ ਫ਼ੌਜ ਨੂੰ ਸਿਖਲਾਈ ਦਿੰਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 501,
+    "ql": 98,
+    "difficulty": "Hard",
+    "sources": [
+      "R"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements describe Ranjit Singh’s use of royal symbols in 1801?\n1. The coins invoked the Gurus.\n2. His portrait appeared on the coins.\n3. The official seal omitted his personal name.",
+      "options": [
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "explanation": "The coins invoked the Gurus and bore no portrait of the ruler. His name was also absent from the seal."
+    },
+    "hi": {
+      "stem": "1801 में रणजीत सिंह के राजचिह्नों के बारे में कौन-से कथन सही हैं?\n1. सिक्कों पर गुरुओं का उल्लेख था।\n2. सिक्कों पर उनका चित्र था।\n3. राजकीय मुहर पर उनका निजी नाम नहीं था।",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "सिक्कों पर गुरुओं का उल्लेख था और महाराजा का चित्र नहीं था। मुहर पर भी उनका नाम नहीं था।"
+    },
+    "pa": {
+      "stem": "1801 ਵਿੱਚ ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਸ਼ਾਹੀ ਚਿੰਨ੍ਹਾਂ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਸਿੱਕਿਆਂ ਉੱਤੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦਾ ਜ਼ਿਕਰ ਸੀ।\n2. ਸਿੱਕਿਆਂ ਉੱਤੇ ਉਨ੍ਹਾਂ ਦੀ ਤਸਵੀਰ ਸੀ।\n3. ਸਰਕਾਰੀ ਮੋਹਰ ਉੱਤੇ ਉਨ੍ਹਾਂ ਦਾ ਆਪਣਾ ਨਾਂ ਨਹੀਂ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਸਿੱਕਿਆਂ ਉੱਤੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦਾ ਜ਼ਿਕਰ ਸੀ ਤੇ ਮਹਾਰਾਜੇ ਦੀ ਤਸਵੀਰ ਨਹੀਂ ਸੀ। ਮੋਹਰ ਉੱਤੇ ਵੀ ਉਨ੍ਹਾਂ ਦਾ ਨਾਂ ਨਹੀਂ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 502,
+    "ql": 98,
+    "difficulty": "Hard",
+    "sources": [
+      "R"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "In what order did these events mark the rise of the Sukerchakia chief?\n1. Confrontation at Bhasin\n2. Marriage to Mehtab Kaur\n3. Proclamation as Maharaja\n4. Capture of Lahore",
+      "options": [
+        "3 → 4 → 1 → 2",
+        "2 → 4 → 1 → 3",
+        "3 → 1 → 4 → 2",
+        "1 → 4 → 2 → 3"
+      ],
+      "explanation": "The marriage in 1796 preceded Lahore in 1799. Bhasin followed in 1800 and the proclamation in 1801."
+    },
+    "hi": {
+      "stem": "सुकरचकिया सरदार के उदय से जुड़ी ये घटनाएँ किस क्रम में हुईं?\n1. भसीन में टकराव\n2. मेहताब कौर से विवाह\n3. महाराजा की घोषणा\n4. लाहौर पर अधिकार",
+      "options": [
+        "3 → 4 → 1 → 2",
+        "2 → 4 → 1 → 3",
+        "3 → 1 → 4 → 2",
+        "1 → 4 → 2 → 3"
+      ],
+      "explanation": "1796 में विवाह के बाद 1799 में लाहौर पर अधिकार हुआ। भसीन में टकराव 1800 में और महाराजा की घोषणा 1801 में हुई।"
+    },
+    "pa": {
+      "stem": "ਸ਼ੁਕਰਚੱਕੀਆ ਸਰਦਾਰ ਦੇ ਉਭਾਰ ਨਾਲ ਜੁੜੀਆਂ ਇਹ ਘਟਨਾਵਾਂ ਕਿਸ ਕ੍ਰਮ ਵਿੱਚ ਵਾਪਰੀਆਂ?\n1. ਭਸੀਨ ਵਿੱਚ ਟਕਰਾਅ\n2. ਮਹਿਤਾਬ ਕੌਰ ਨਾਲ ਵਿਆਹ\n3. ਮਹਾਰਾਜਾ ਐਲਾਨਿਆ ਜਾਣਾ\n4. ਲਾਹੌਰ ਉੱਤੇ ਕਬਜ਼ਾ",
+      "options": [
+        "3 → 4 → 1 → 2",
+        "2 → 4 → 1 → 3",
+        "3 → 1 → 4 → 2",
+        "1 → 4 → 2 → 3"
+      ],
+      "explanation": "1796 ਵਿੱਚ ਵਿਆਹ ਮਗਰੋਂ 1799 ਵਿੱਚ ਲਾਹੌਰ ਉੱਤੇ ਕਬਜ਼ਾ ਹੋਇਆ। ਭਸੀਨ ਵਿੱਚ ਟਕਰਾਅ 1800 ਵਿੱਚ ਹੋਇਆ ਤੇ 1801 ਵਿੱਚ ਮਹਾਰਾਜਾ ਐਲਾਨਿਆ ਗਿਆ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 503,
+    "ql": 99,
+    "difficulty": "Hard",
+    "sources": [
+      "T"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which measures were consistent with Article II of the 1809 Treaty of Amritsar?\n1. Annexing neighbouring chiefs’ lands on the left bank of the Sutlej\n2. Retaining possessions already held on that bank\n3. Keeping only the troops needed for internal duties there",
+      "options": [
+        "1 and 2 only",
+        "1, 2 and 3",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "explanation": "Article II limited troop strength in existing possessions and barred encroachment on neighbouring chiefs."
+    },
+    "hi": {
+      "stem": "कौन-से कदम 1809 की अमृतसर संधि के अनुच्छेद II के अनुरूप थे?\n1. सतलुज के बाएँ तट पर पड़ोसी सरदारों के क्षेत्र मिलाना\n2. उस तट के मौजूदा अधिकार वाले क्षेत्र रखना\n3. वहाँ केवल आंतरिक व्यवस्था के लिए ज़रूरी सैनिक रखना",
+      "options": [
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "केवल 1 और 3",
+        "केवल 2 और 3"
+      ],
+      "explanation": "अनुच्छेद II ने मौजूदा क्षेत्रों में सैनिक संख्या सीमित की और पड़ोसी सरदारों के इलाकों में अतिक्रमण रोका।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਕਦਮ 1809 ਦੀ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ ਦੀ ਦੂਜੀ ਧਾਰਾ ਅਨੁਸਾਰ ਸਨ?\n1. ਸਤਲੁਜ ਦੇ ਖੱਬੇ ਕੰਢੇ ਗੁਆਂਢੀ ਸਰਦਾਰਾਂ ਦੇ ਇਲਾਕੇ ਆਪਣੇ ਰਾਜ ਵਿੱਚ ਮਿਲਾਉਣੇ\n2. ਉਸ ਕੰਢੇ ਪਹਿਲਾਂ ਤੋਂ ਆਪਣੇ ਅਧੀਨ ਇਲਾਕੇ ਰੱਖਣੇ\n3. ਉੱਥੇ ਸਿਰਫ਼ ਅੰਦਰੂਨੀ ਪ੍ਰਬੰਧ ਲਈ ਲੋੜੀਂਦੇ ਸਿਪਾਹੀ ਰੱਖਣੇ",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਦੂਜੀ ਧਾਰਾ ਨੇ ਮੌਜੂਦਾ ਇਲਾਕਿਆਂ ਵਿੱਚ ਫ਼ੌਜ ਦੀ ਗਿਣਤੀ ਸੀਮਤ ਕੀਤੀ ਤੇ ਗੁਆਂਢੀ ਸਰਦਾਰਾਂ ਦੇ ਇਲਾਕੇ ਹਥਿਆਉਣ ਤੋਂ ਰੋਕਿਆ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 504,
+    "ql": 99,
+    "difficulty": "Hard",
+    "sources": [
+      "T"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements correctly interpret the 1809 treaty text?\n1. The Company pledged non-interference north of the Sutlej in the Maharaja’s territories.\n2. A breach could invalidate the treaty.\n3. The signed copies were in English and Punjabi.",
+      "options": [
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "explanation": "Article I covered non-interference and III dealt with breach. Article IV specified English and Persian."
+    },
+    "hi": {
+      "stem": "1809 की अमृतसर संधि के पाठ के अनुसार कौन-से कथन सही हैं?\n1. कंपनी ने सतलुज के उत्तर में महाराजा के क्षेत्रों में दखल न देने का वचन दिया।\n2. उल्लंघन से संधि अमान्य हो सकती थी।\n3. हस्ताक्षरित प्रतियाँ अंग्रेज़ी और पंजाबी में थीं।",
+      "options": [
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3"
+      ],
+      "explanation": "अनुच्छेद I में अहस्तक्षेप और III में उल्लंघन का प्रावधान था। अनुच्छेद IV में अंग्रेज़ी और फ़ारसी का उल्लेख था।"
+    },
+    "pa": {
+      "stem": "1809 ਦੀ ਅੰਮ੍ਰਿਤਸਰ ਸੰਧੀ ਦੀ ਲਿਖਤ ਅਨੁਸਾਰ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਕੰਪਨੀ ਨੇ ਸਤਲੁਜ ਦੇ ਉੱਤਰ ਵੱਲ ਮਹਾਰਾਜੇ ਦੇ ਇਲਾਕਿਆਂ ਵਿੱਚ ਦਖ਼ਲ ਨਾ ਦੇਣ ਦਾ ਵਾਅਦਾ ਕੀਤਾ।\n2. ਉਲੰਘਣਾ ਨਾਲ ਸੰਧੀ ਰੱਦ ਹੋ ਸਕਦੀ ਸੀ।\n3. ਦਸਤਖ਼ਤ ਕੀਤੀਆਂ ਕਾਪੀਆਂ ਅੰਗਰੇਜ਼ੀ ਤੇ ਪੰਜਾਬੀ ਵਿੱਚ ਸਨ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਪਹਿਲੀ ਧਾਰਾ ਦਖ਼ਲ ਨਾ ਦੇਣ ਤੇ ਤੀਜੀ ਉਲੰਘਣਾ ਬਾਰੇ ਸੀ। ਚੌਥੀ ਧਾਰਾ ਵਿੱਚ ਅੰਗਰੇਜ਼ੀ ਤੇ ਫ਼ਾਰਸੀ ਦਾ ਜ਼ਿਕਰ ਸੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 505,
+    "ql": 100,
+    "difficulty": "Hard",
+    "sources": [
+      "D",
+      "M",
+      "R"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each campaign with an opposing leader.\nA. Kangra\nB. Attock\nC. Multan\nD. Kashmir\n1. Fateh Khan\n2. Jabbar Khan\n3. Amar Singh Thapa\n4. Muzaffar Khan",
+      "options": [
+        "A–3, B–1, C–4, D–2",
+        "A–3, B–1, C–2, D–4",
+        "A–4, B–1, C–3, D–2",
+        "A–2, B–4, C–1, D–3"
+      ],
+      "explanation": "Thapa besieged Kangra and Fateh Khan fought near Attock. Muzaffar Khan defended Multan and Jabbar Khan opposed the Kashmir expedition."
+    },
+    "hi": {
+      "stem": "प्रत्येक अभियान को विरोधी पक्ष के नेता से मिलाइए।\nA. कांगड़ा\nB. अटक\nC. मुल्तान\nD. कश्मीर\n1. फ़तेह ख़ान\n2. जब्बार ख़ान\n3. अमर सिंह थापा\n4. मुज़फ़्फ़र ख़ान",
+      "options": [
+        "A–3, B–1, C–4, D–2",
+        "A–3, B–1, C–2, D–4",
+        "A–4, B–1, C–3, D–2",
+        "A–2, B–4, C–1, D–3"
+      ],
+      "explanation": "थापा ने कांगड़ा घेरा और फ़तेह ख़ान अटक के पास लड़े। मुज़फ़्फ़र ख़ान ने मुल्तान की रक्षा की और जब्बार ख़ान ने कश्मीर अभियान का विरोध किया।"
+    },
+    "pa": {
+      "stem": "ਹਰੇਕ ਮੁਹਿੰਮ ਦਾ ਮੇਲ ਵਿਰੋਧੀ ਧਿਰ ਦੇ ਆਗੂ ਨਾਲ ਕਰੋ।\nA. ਕਾਂਗੜਾ\nB. ਅਟਕ\nC. ਮੁਲਤਾਨ\nD. ਕਸ਼ਮੀਰ\n1. ਫ਼ਤਿਹ ਖ਼ਾਨ\n2. ਜੱਬਾਰ ਖ਼ਾਨ\n3. ਅਮਰ ਸਿੰਘ ਥਾਪਾ\n4. ਮੁਜ਼ੱਫ਼ਰ ਖ਼ਾਨ",
+      "options": [
+        "A–3, B–1, C–4, D–2",
+        "A–3, B–1, C–2, D–4",
+        "A–4, B–1, C–3, D–2",
+        "A–2, B–4, C–1, D–3"
+      ],
+      "explanation": "ਥਾਪਾ ਨੇ ਕਾਂਗੜਾ ਘੇਰਿਆ ਤੇ ਫ਼ਤਿਹ ਖ਼ਾਨ ਅਟਕ ਕੋਲ ਲੜਿਆ। ਮੁਜ਼ੱਫ਼ਰ ਖ਼ਾਨ ਨੇ ਮੁਲਤਾਨ ਦੀ ਰਾਖੀ ਕੀਤੀ ਤੇ ਜੱਬਾਰ ਖ਼ਾਨ ਨੇ ਕਸ਼ਮੀਰ ਮੁਹਿੰਮ ਦਾ ਵਿਰੋਧ ਕੀਤਾ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 506,
+    "ql": 100,
+    "difficulty": "Hard",
+    "sources": [
+      "D",
+      "M"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements about the Kashmir campaign of 1819 are correct?\n1. Misr Diwan Chand led the main column.\n2. Diwan Mokham Chand led the reinforcements.\n3. Prince Kharak Singh supported the expedition.",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "Kharak Singh supported Misr Diwan Chand. Mokham Chand, the victor near Attock, had died in 1814."
+    },
+    "hi": {
+      "stem": "1819 के कश्मीर अभियान के बारे में कौन-से कथन सही हैं?\n1. मिसर दीवान चंद ने मुख्य टुकड़ी की कमान संभाली।\n2. दीवान मोहकम चंद ने सहायक सेना की कमान संभाली।\n3. राजकुमार खड़क सिंह ने अभियान में सहायता की।",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "खड़क सिंह ने मिसर दीवान चंद की सहायता की। अटक के पास जीतने वाले मोहकम चंद का निधन 1814 में हो चुका था।"
+    },
+    "pa": {
+      "stem": "1819 ਦੀ ਕਸ਼ਮੀਰ ਮੁਹਿੰਮ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ ਨੇ ਮੁੱਖ ਦਸਤੇ ਦੀ ਕਮਾਨ ਸੰਭਾਲੀ।\n2. ਦੀਵਾਨ ਮੋਹਕਮ ਚੰਦ ਨੇ ਸਹਾਇਕ ਫ਼ੌਜ ਦੀ ਕਮਾਨ ਸੰਭਾਲੀ।\n3. ਸ਼ਹਿਜ਼ਾਦਾ ਖੜਕ ਸਿੰਘ ਮੁਹਿੰਮ ਵਿੱਚ ਸਹਾਇਤਾ ਲਈ ਗਿਆ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਖੜਕ ਸਿੰਘ ਨੇ ਮਿਸਰ ਦੀਵਾਨ ਚੰਦ ਦੀ ਮਦਦ ਕੀਤੀ। ਅਟਕ ਕੋਲ ਜਿੱਤ ਹਾਸਲ ਕਰਨ ਵਾਲੇ ਮੋਹਕਮ ਚੰਦ ਦੀ ਮੌਤ 1814 ਵਿੱਚ ਹੋ ਚੁੱਕੀ ਸੀ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 507,
+    "ql": 101,
+    "difficulty": "Hard",
+    "sources": [
+      "K"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which searches in the Khalsa Darbar Records use the appropriate department?\n1. Army pay rolls — Daftar-i-Fauj\n2. Revenue accounts — Daftar-i-Mal\n3. Royal robes — Daftar-i-Jagirat",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3",
+        "1 and 3 only"
+      ],
+      "explanation": "Army pay and revenue had separate departments. Royal garments belonged to the Toshakhana, while Jagirat dealt with land assignments."
+    },
+    "hi": {
+      "stem": "खालसा दरबार के अभिलेखों में किन दस्तावेज़ों के लिए सही विभाग चुना गया है?\n1. सैनिक वेतन सूची — दफ़्तर-ए-फ़ौज\n2. राजस्व खाते — दफ़्तर-ए-माल\n3. शाही पोशाकें — दफ़्तर-ए-जागीरात",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "केवल 1 और 3"
+      ],
+      "explanation": "सैनिक वेतन और राजस्व के अलग विभाग थे। शाही पोशाकें तोशाखाने में थीं और जागीरात विभाग जागीरों का काम देखता था।"
+    },
+    "pa": {
+      "stem": "ਖ਼ਾਲਸਾ ਦਰਬਾਰ ਦੇ ਰਿਕਾਰਡਾਂ ਵਿੱਚ ਕਿਹੜੇ ਦਸਤਾਵੇਜ਼ ਲੱਭਣ ਲਈ ਸਹੀ ਵਿਭਾਗ ਚੁਣਿਆ ਗਿਆ ਹੈ?\n1. ਫ਼ੌਜ ਦੀਆਂ ਤਨਖ਼ਾਹਾਂ ਦੀ ਸੂਚੀ — ਦਫ਼ਤਰ-ਏ-ਫ਼ੌਜ\n2. ਮਾਲੀਏ ਦੇ ਖਾਤੇ — ਦਫ਼ਤਰ-ਏ-ਮਾਲ\n3. ਸ਼ਾਹੀ ਪੁਸ਼ਾਕਾਂ — ਦਫ਼ਤਰ-ਏ-ਜਾਗੀਰਾਤ",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਫ਼ੌਜੀ ਤਨਖ਼ਾਹਾਂ ਤੇ ਮਾਲੀਏ ਦੇ ਵੱਖਰੇ ਵਿਭਾਗ ਸਨ। ਸ਼ਾਹੀ ਪੁਸ਼ਾਕਾਂ ਤੋਸ਼ਾਖ਼ਾਨੇ ਵਿੱਚ ਸਨ ਤੇ ਜਾਗੀਰਾਤ ਵਿਭਾਗ ਜਾਗੀਰਾਂ ਦਾ ਕੰਮ ਵੇਖਦਾ ਸੀ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 508,
+    "ql": 101,
+    "difficulty": "Hard",
+    "sources": [
+      "F"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which members of the Fakir family are correctly paired with their duties?\n1. Aziz-ud-Din — command of the regular cavalry\n2. Nur-ud-Din — supervision of dispensaries\n3. Imam-ud-Din — command of Gobindgarh",
+      "options": [
+        "1 and 3 only",
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 2 only"
+      ],
+      "explanation": "Imam-ud-Din commanded the fort. Nur-ud-Din supervised dispensaries and Aziz-ud-Din conducted diplomatic negotiations."
+    },
+    "hi": {
+      "stem": "फ़कीर परिवार के किन सदस्यों का उनके कार्यों से सही मिलान है?\n1. अज़ीज़ुद्दीन — नियमित घुड़सवार सेना की कमान\n2. नूरुद्दीन — दवाखानों की देखरेख\n3. इमामुद्दीन — गोबिंदगढ़ की कमान",
+      "options": [
+        "केवल 1 और 3",
+        "1, 2 और 3",
+        "केवल 2 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "इमामुद्दीन किले के प्रभारी थे। नूरुद्दीन दवाखाने देखते थे और अज़ीज़ुद्दीन कूटनीतिक वार्ताएँ करते थे।"
+    },
+    "pa": {
+      "stem": "ਫ਼ਕੀਰ ਪਰਿਵਾਰ ਦੇ ਕਿਹੜੇ ਮੈਂਬਰਾਂ ਦਾ ਉਨ੍ਹਾਂ ਦੇ ਕੰਮਾਂ ਨਾਲ ਸਹੀ ਮੇਲ ਹੈ?\n1. ਅਜ਼ੀਜ਼ੁੱਦੀਨ — ਨਿਯਮਤ ਘੋੜਸਵਾਰ ਫ਼ੌਜ ਦੀ ਕਮਾਨ\n2. ਨੂਰੁੱਦੀਨ — ਦਵਾਖ਼ਾਨਿਆਂ ਦੀ ਦੇਖਭਾਲ\n3. ਇਮਾਮੁੱਦੀਨ — ਗੋਬਿੰਦਗੜ੍ਹ ਦੀ ਕਮਾਨ",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਇਮਾਮੁੱਦੀਨ ਕਿਲ੍ਹੇ ਦੇ ਇੰਚਾਰਜ ਸਨ। ਨੂਰੁੱਦੀਨ ਦਵਾਖ਼ਾਨੇ ਵੇਖਦੇ ਸਨ ਤੇ ਅਜ਼ੀਜ਼ੁੱਦੀਨ ਕੂਟਨੀਤਕ ਗੱਲਬਾਤ ਕਰਦੇ ਸਨ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 509,
+    "ql": 102,
+    "difficulty": "Hard",
+    "sources": [
+      "R"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each area with its province under Ranjit Singh.\nA. Jhang\nB. Muzaffarabad\nC. Majha\nD. Yusufzai territory\n1. Lahore\n2. Multan\n3. Peshawar\n4. Kashmir",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–1, C–4, D–2",
+        "A–2, B–1, C–4, D–3",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "Jhang fell under Multan and Muzaffarabad under Kashmir. Majha formed part of Lahore, while Yusufzai territory beyond the Indus came under Peshawar."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह के शासन में प्रत्येक क्षेत्र को उसके सूबे से मिलाइए।\nA. झंग\nB. मुज़फ़्फ़राबाद\nC. माझा\nD. यूसुफ़ज़ई क्षेत्र\n1. लाहौर\n2. मुल्तान\n3. पेशावर\n4. कश्मीर",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–1, C–4, D–2",
+        "A–2, B–1, C–4, D–3",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "झंग मुल्तान और मुज़फ़्फ़राबाद कश्मीर में था। माझा लाहौर में और सिंधु पार का यूसुफ़ज़ई क्षेत्र पेशावर में था।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਰਾਜ ਵਿੱਚ ਹਰੇਕ ਇਲਾਕੇ ਦਾ ਮੇਲ ਉਸ ਦੇ ਸੂਬੇ ਨਾਲ ਕਰੋ।\nA. ਝੰਗ\nB. ਮੁਜ਼ੱਫ਼ਰਾਬਾਦ\nC. ਮਾਝਾ\nD. ਯੂਸਫ਼ਜ਼ਈ ਇਲਾਕਾ\n1. ਲਾਹੌਰ\n2. ਮੁਲਤਾਨ\n3. ਪਿਸ਼ਾਵਰ\n4. ਕਸ਼ਮੀਰ",
+      "options": [
+        "A–2, B–4, C–1, D–3",
+        "A–3, B–1, C–4, D–2",
+        "A–2, B–1, C–4, D–3",
+        "A–2, B–3, C–1, D–4"
+      ],
+      "explanation": "ਝੰਗ ਮੁਲਤਾਨ ਤੇ ਮੁਜ਼ੱਫ਼ਰਾਬਾਦ ਕਸ਼ਮੀਰ ਵਿੱਚ ਸੀ। ਮਾਝਾ ਲਾਹੌਰ ਵਿੱਚ ਤੇ ਸਿੰਧ ਪਾਰ ਦਾ ਯੂਸਫ਼ਜ਼ਈ ਇਲਾਕਾ ਪਿਸ਼ਾਵਰ ਵਿੱਚ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 510,
+    "ql": 102,
+    "difficulty": "Hard",
+    "sources": [
+      "R"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which features of local government under Ranjit Singh are correctly described?\n1. The central government appointed kardars.\n2. A uniform written code replaced local customs.\n3. Revenue could be assessed on standing crops.",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3",
+        "1 and 3 only"
+      ],
+      "explanation": "Kardars received central appointments and crops could be assessed before harvest. Custom continued to guide local justice."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह के स्थानीय शासन की कौन-सी विशेषताएँ सही बताई गई हैं?\n1. केंद्र सरकार कारदार नियुक्त करती थी।\n2. एक समान लिखित संहिता ने स्थानीय प्रथाओं की जगह ले ली।\n3. खड़ी फसल पर लगान तय हो सकता था।",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "केवल 1 और 3"
+      ],
+      "explanation": "कारदारों की नियुक्ति केंद्र से होती थी और कटाई से पहले लगान तय हो सकता था। स्थानीय न्याय में प्रथाएँ भी मान्य थीं।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਸਥਾਨਕ ਪ੍ਰਬੰਧ ਦੀਆਂ ਕਿਹੜੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਸਹੀ ਦੱਸੀਆਂ ਗਈਆਂ ਹਨ?\n1. ਕੇਂਦਰੀ ਸਰਕਾਰ ਕਾਰਦਾਰ ਨਿਯੁਕਤ ਕਰਦੀ ਸੀ।\n2. ਇੱਕੋ ਲਿਖਤੀ ਕਾਨੂੰਨ ਨੇ ਸਥਾਨਕ ਰਿਵਾਜਾਂ ਦੀ ਥਾਂ ਲੈ ਲਈ।\n3. ਖੜ੍ਹੀ ਫ਼ਸਲ ਉੱਤੇ ਮਾਲੀਆ ਤੈਅ ਹੋ ਸਕਦਾ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਕਾਰਦਾਰ ਕੇਂਦਰ ਵੱਲੋਂ ਨਿਯੁਕਤ ਹੁੰਦੇ ਸਨ ਤੇ ਵਾਢੀ ਤੋਂ ਪਹਿਲਾਂ ਮਾਲੀਆ ਤੈਅ ਹੋ ਸਕਦਾ ਸੀ। ਸਥਾਨਕ ਨਿਆਂ ਵਿੱਚ ਰਿਵਾਜ ਵੀ ਮੰਨੇ ਜਾਂਦੇ ਸਨ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 511,
+    "ql": 103,
+    "difficulty": "Hard",
+    "sources": [
+      "A"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which pairs identify how guns were transported in Ranjit Singh’s artillery?\n1. Aspi — horses\n2. Gavi — oxen\n3. Fili — elephants",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "The names refer to draught animals. Asp means horse, gav refers to cattle and fil means elephant."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह के तोपखाने में तोपें खींचने के साधनों के कौन-से जोड़े सही हैं?\n1. अस्पी — घोड़े\n2. गावी — बैल\n3. फ़ीली — हाथी",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "ये नाम तोपें खींचने वाले पशुओं से बने हैं। अस्प का अर्थ घोड़ा, गाव का अर्थ गोवंश और फ़ील का अर्थ हाथी है।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੇ ਤੋਪਖ਼ਾਨੇ ਵਿੱਚ ਤੋਪਾਂ ਖਿੱਚਣ ਦੇ ਸਾਧਨਾਂ ਦੇ ਕਿਹੜੇ ਜੋੜੇ ਸਹੀ ਹਨ?\n1. ਅਸਪੀ — ਘੋੜੇ\n2. ਗਾਵੀ — ਬਲਦ\n3. ਫ਼ੀਲੀ — ਹਾਥੀ",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਇਹ ਨਾਂ ਤੋਪਾਂ ਖਿੱਚਣ ਵਾਲੇ ਜਾਨਵਰਾਂ ਤੋਂ ਬਣੇ ਹਨ। ਅਸਪ ਦਾ ਅਰਥ ਘੋੜਾ, ਗਾਵ ਦਾ ਭਾਵ ਗਊ ਵੰਸ਼ ਤੇ ਫ਼ੀਲ ਦਾ ਅਰਥ ਹਾਥੀ ਹੈ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 512,
+    "ql": 103,
+    "difficulty": "Hard",
+    "sources": [
+      "A"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange these developments in the Lahore army chronologically.\n1. Arrival of Alexander Gardner\n2. Arrival of Allard and Ventura\n3. Introduction of horse artillery\n4. Arrival of Claude Auguste Court",
+      "options": [
+        "3 → 2 → 1 → 4",
+        "3 → 1 → 4 → 2",
+        "3 → 2 → 4 → 1",
+        "2 → 3 → 4 → 1"
+      ],
+      "explanation": "Horse artillery appeared in 1810. Allard and Ventura arrived in 1822, Court in 1827 and Gardner in 1832."
+    },
+    "hi": {
+      "stem": "लाहौर की सेना के इन घटनाक्रमों को कालक्रम में रखिए।\n1. अलेक्ज़ेंडर गार्डनर का आगमन\n2. अलार्ड और वेंचुरा का आगमन\n3. घुड़सवार तोपखाने की शुरुआत\n4. क्लॉड ऑगस्ट कोर्ट का आगमन",
+      "options": [
+        "3 → 2 → 1 → 4",
+        "3 → 1 → 4 → 2",
+        "3 → 2 → 4 → 1",
+        "2 → 3 → 4 → 1"
+      ],
+      "explanation": "घुड़सवार तोपखाना 1810 में शुरू हुआ। अलार्ड और वेंचुरा 1822 में, कोर्ट 1827 में और गार्डनर 1832 में आए।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਦੀ ਫ਼ੌਜ ਨਾਲ ਜੁੜੀਆਂ ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਸਮੇਂ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਅਲੈਗਜ਼ੈਂਡਰ ਗਾਰਡਨਰ ਦੀ ਆਮਦ\n2. ਅਲਾਰਡ ਤੇ ਵੈਂਚੂਰਾ ਦੀ ਆਮਦ\n3. ਘੋੜਿਆਂ ਨਾਲ ਖਿੱਚੇ ਜਾਣ ਵਾਲੇ ਤੋਪਖ਼ਾਨੇ ਦੀ ਸ਼ੁਰੂਆਤ\n4. ਕਲੌਡ ਔਗਸਟ ਕੋਰਟ ਦੀ ਆਮਦ",
+      "options": [
+        "3 → 2 → 1 → 4",
+        "3 → 1 → 4 → 2",
+        "3 → 2 → 4 → 1",
+        "2 → 3 → 4 → 1"
+      ],
+      "explanation": "ਘੋੜਿਆਂ ਵਾਲਾ ਤੋਪਖ਼ਾਨਾ 1810 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ। ਅਲਾਰਡ ਤੇ ਵੈਂਚੂਰਾ 1822 ਵਿੱਚ, ਕੋਰਟ 1827 ਵਿੱਚ ਤੇ ਗਾਰਡਨਰ 1832 ਵਿੱਚ ਆਏ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 513,
+    "ql": 103,
+    "difficulty": "Hard",
+    "sources": [
+      "A"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which features fit the usual battle formation of Ranjit Singh’s regular army?\n1. Guns opened the engagement.\n2. Cavalry covered the outer flanks.\n3. Infantry formed a screen ahead of the central guns at the opening.",
+      "options": [
+        "1 and 2 only",
+        "1, 2 and 3",
+        "1 and 3 only",
+        "2 and 3 only"
+      ],
+      "explanation": "The central guns fired first with infantry behind them. Cavalry protected the outer wings."
+    },
+    "hi": {
+      "stem": "रणजीत सिंह की नियमित सेना की सामान्य युद्ध रचना से कौन-सी बातें मेल खाती हैं?\n1. तोपों की गोलाबारी से लड़ाई शुरू होती थी।\n2. घुड़सवार दोनों बाहरी छोर सँभालते थे।\n3. शुरू में पैदल सेना बीच की तोपों के आगे तैनात रहती थी।",
+      "options": [
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "केवल 1 और 3",
+        "केवल 2 और 3"
+      ],
+      "explanation": "बीच की तोपें पहले गोले दागती थीं और पैदल सेना उनके पीछे होती थी। घुड़सवार दोनों छोरों की रक्षा करते थे।"
+    },
+    "pa": {
+      "stem": "ਰਣਜੀਤ ਸਿੰਘ ਦੀ ਨਿਯਮਤ ਫ਼ੌਜ ਦੀ ਆਮ ਜੰਗੀ ਤਰਤੀਬ ਨਾਲ ਕਿਹੜੀਆਂ ਗੱਲਾਂ ਮੇਲ ਖਾਂਦੀਆਂ ਹਨ?\n1. ਤੋਪਾਂ ਦੀ ਗੋਲਾਬਾਰੀ ਨਾਲ ਲੜਾਈ ਸ਼ੁਰੂ ਹੁੰਦੀ ਸੀ।\n2. ਘੋੜਸਵਾਰ ਦੋਵੇਂ ਬਾਹਰਲੇ ਪਾਸੇ ਸੰਭਾਲਦੇ ਸਨ।\n3. ਸ਼ੁਰੂ ਵਿੱਚ ਪੈਦਲ ਫ਼ੌਜ ਵਿਚਕਾਰਲੀਆਂ ਤੋਪਾਂ ਦੇ ਅੱਗੇ ਤਾਇਨਾਤ ਹੁੰਦੀ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਵਿਚਕਾਰਲੀਆਂ ਤੋਪਾਂ ਪਹਿਲਾਂ ਗੋਲੇ ਦਾਗਦੀਆਂ ਸਨ ਤੇ ਪੈਦਲ ਫ਼ੌਜ ਉਨ੍ਹਾਂ ਪਿੱਛੇ ਹੁੰਦੀ ਸੀ। ਘੋੜਸਵਾਰ ਦੋਵੇਂ ਪਾਸਿਆਂ ਦੀ ਰਾਖੀ ਕਰਦੇ ਸਨ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 514,
+    "ql": 104,
+    "difficulty": "Hard",
+    "sources": [
+      "R",
+      "GAP-564",
+      "GAP-561",
+      "GAP-563",
+      "GAP-565"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which sequence connects Lahore’s diplomacy and frontier campaigns in the 1830s?\n1. Battle of Jamrud\n2. Tripartite Treaty\n3. Zorawar Singh’s first Ladakh campaign\n4. Ropar meeting",
+      "options": [
+        "4 → 3 → 2 → 1",
+        "4 → 3 → 1 → 2",
+        "1 → 3 → 4 → 2",
+        "3 → 4 → 1 → 2"
+      ],
+      "explanation": "Ropar in 1831 preceded the Ladakh campaign of 1834. Jamrud in 1837 came a year before the treaty of 1838."
+    },
+    "hi": {
+      "stem": "1830 के दशक में लाहौर की कूटनीति और सीमावर्ती अभियानों का सही क्रम क्या है?\n1. जमरूद का युद्ध\n2. त्रिपक्षीय संधि\n3. ज़ोरावर सिंह का पहला लद्दाख अभियान\n4. रोपड़ की भेंट",
+      "options": [
+        "4 → 3 → 2 → 1",
+        "4 → 3 → 1 → 2",
+        "1 → 3 → 4 → 2",
+        "3 → 4 → 1 → 2"
+      ],
+      "explanation": "1831 की रोपड़ भेंट के बाद 1834 में लद्दाख अभियान हुआ। जमरूद का युद्ध 1837 में और संधि 1838 में हुई।"
+    },
+    "pa": {
+      "stem": "1830 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਲਾਹੌਰ ਦੀ ਕੂਟਨੀਤੀ ਤੇ ਸਰਹੱਦੀ ਮੁਹਿੰਮਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕੀ ਹੈ?\n1. ਜਮਰੌਦ ਦੀ ਲੜਾਈ\n2. ਤਿੰਨ ਧਿਰੀ ਸੰਧੀ\n3. ਜ਼ੋਰਾਵਰ ਸਿੰਘ ਦੀ ਪਹਿਲੀ ਲੱਦਾਖ ਮੁਹਿੰਮ\n4. ਰੋਪੜ ਦੀ ਮੁਲਾਕਾਤ",
+      "options": [
+        "4 → 3 → 2 → 1",
+        "4 → 3 → 1 → 2",
+        "1 → 3 → 4 → 2",
+        "3 → 4 → 1 → 2"
+      ],
+      "explanation": "1831 ਦੀ ਰੋਪੜ ਮੁਲਾਕਾਤ ਮਗਰੋਂ 1834 ਵਿੱਚ ਲੱਦਾਖ ਮੁਹਿੰਮ ਹੋਈ। ਜਮਰੌਦ ਦੀ ਲੜਾਈ 1837 ਵਿੱਚ ਤੇ ਸੰਧੀ 1838 ਵਿੱਚ ਹੋਈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 515,
+    "ql": 104,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-575",
+      "GAP-576",
+      "GAP-577",
+      "GAP-579",
+      "GAP-580"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements about the Lahore succession crisis are correct?\n1. Chand Kaur claimed the throne before Kharak Singh’s accession.\n2. Dhian Singh and Sher Singh were killed on the same day.\n3. Hira Singh became wazir when Duleep Singh took the throne.",
+      "options": [
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 3 only",
+        "1 and 2 only"
+      ],
+      "explanation": "Chand Kaur’s claim followed the deaths of Kharak Singh and Nau Nihal Singh in 1840. The two killings and Hira Singh’s appointment came in 1843."
+    },
+    "hi": {
+      "stem": "लाहौर के उत्तराधिकार संकट के बारे में कौन-से कथन सही हैं?\n1. चाँद कौर ने खड़क सिंह के गद्दी सँभालने से पहले दावा किया।\n2. ध्यान सिंह और शेर सिंह एक ही दिन मारे गए।\n3. दलीप सिंह के गद्दी सँभालने पर हीरा सिंह वज़ीर बने।",
+      "options": [
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "चाँद कौर ने 1840 में खड़क सिंह और नौनिहाल सिंह की मृत्यु के बाद दावा किया। दोनों हत्याएँ और हीरा सिंह की नियुक्ति 1843 में हुईं।"
+    },
+    "pa": {
+      "stem": "ਲਾਹੌਰ ਦੀ ਗੱਦੀ ਦੇ ਸੰਕਟ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਚੰਦ ਕੌਰ ਨੇ ਖੜਕ ਸਿੰਘ ਦੇ ਗੱਦੀ ਸੰਭਾਲਣ ਤੋਂ ਪਹਿਲਾਂ ਦਾਅਵਾ ਕੀਤਾ।\n2. ਧਿਆਨ ਸਿੰਘ ਤੇ ਸ਼ੇਰ ਸਿੰਘ ਇੱਕੋ ਦਿਨ ਮਾਰੇ ਗਏ।\n3. ਦਲੀਪ ਸਿੰਘ ਦੇ ਗੱਦੀ ਸੰਭਾਲਣ ਵੇਲੇ ਹੀਰਾ ਸਿੰਘ ਵਜ਼ੀਰ ਬਣਿਆ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਚੰਦ ਕੌਰ ਨੇ 1840 ਵਿੱਚ ਖੜਕ ਸਿੰਘ ਤੇ ਨੌਨਿਹਾਲ ਸਿੰਘ ਦੀ ਮੌਤ ਮਗਰੋਂ ਦਾਅਵਾ ਕੀਤਾ। ਦੋਵੇਂ ਕਤਲ ਤੇ ਹੀਰਾ ਸਿੰਘ ਦੀ ਨਿਯੁਕਤੀ 1843 ਵਿੱਚ ਹੋਏ।"
+    },
+    "correctIndex": 0
+  }
+]
