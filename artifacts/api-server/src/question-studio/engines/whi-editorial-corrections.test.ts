@@ -4,6 +4,7 @@ import {
   WHI_001_EDITORIAL_CORRECTIONS_V1,
   WHI_001_EDITORIAL_SOURCE_ID_V1,
 } from "../../knowledge-v1/world-history/whi-001-editorial-corrections-v1";
+import { WHI_001_EXAM_ADDITIONS_V1 } from "../../knowledge-v1/world-history/whi-001-exam-additions-v1";
 import { applyWhiHindiWordingV1, applyWhiPunjabiWordingV1 } from "../../knowledge-v1/world-history/whi-001-localized-wording-v1";
 import { knowledgeV1QuestionStudioAdapter } from "./knowledge-v1-adapter";
 
@@ -13,6 +14,8 @@ type Served = {
 };
 const languages = ["en", "hi", "pa"] as const;
 const mix = [["Easy", 18], ["Medium", 30], ["Hard", 12]] as const;
+const added = (cpId: string, difficulty: string) =>
+  WHI_001_EXAM_ADDITIONS_V1.filter((q) => q.cpId === cpId && q.difficulty === difficulty).length;
 
 async function run() {
   const packages = knowledgeV1QuestionStudioAdapter.listPackages().filter((pkg) => pkg.topic === "World History");
@@ -20,7 +23,8 @@ async function run() {
   const found = new Set<string>();
   const stems = new Set<string>();
   for (const pkg of packages) {
-    for (const [difficulty, count] of mix) {
+    for (const [difficulty, frozenCount] of mix) {
+      const count = frozenCount + added(pkg.cpIds[0]!, difficulty);
       const byLanguage = new Map<string, Map<string, Served>>();
       for (const language of languages) {
         const result = await knowledgeV1QuestionStudioAdapter.generate({ packageId: pkg.packageId, language, difficulty, count, seed: "all" });
@@ -62,6 +66,7 @@ async function run() {
       }
     }
   }
+  assert.equal(new Set(WHI_001_EXAM_ADDITIONS_V1.map((q) => q.questionId)).size, WHI_001_EXAM_ADDITIONS_V1.length);
   assert.deepEqual([...corrected].filter((id) => !found.has(id)), [], "every correction must be served");
   assert.equal(applyWhiPunjabiWordingV1("1955 ’ਚ ਸ਼ੀਤ ਯੁੱਧ ’ਤੇ"), "1955 ’ਚ ਠੰਢੀ ਜੰਗ ਉੱਤੇ");
   assert.equal(applyWhiHindiWordingV1("Luther का फ़रमान"), "लूथर का फरमान");

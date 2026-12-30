@@ -1,0 +1,2666 @@
+[
+ {
+  "questionId": "WHI-CP001-Q901",
+  "cpId": "WHI-001-CP001",
+  "questionFamily": "exam-style",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What was a ziggurat in ancient Mesopotamia?",
+   "options": [
+    "A royal tomb",
+    "A clay writing tablet",
+    "A stepped temple tower",
+    "A city gate"
+   ],
+   "explanation": "Ziggurats were built in cities such as Ur in honour of the city's god."
+  },
+  "hi": {
+   "stem": "प्राचीन मेसोपोटामिया में ज़िगुरत क्या था?",
+   "options": [
+    "शाही मकबरा",
+    "मिट्टी की पट्टिका",
+    "सीढ़ीदार मंदिर",
+    "नगर का द्वार"
+   ],
+   "explanation": "उर जैसे नगरों में नगर देवता के सम्मान में ज़िगुरत बनाए जाते थे।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਾਚੀਨ ਮੈਸੋਪੋਟਾਮੀਆ ਵਿੱਚ ਜ਼ਿਗੁਰਤ ਕੀ ਸੀ?",
+   "options": [
+    "ਸ਼ਾਹੀ ਮਕਬਰਾ",
+    "ਮਿੱਟੀ ਦੀ ਫੱਟੀ",
+    "ਪੌੜੀਆਂ ਵਾਲਾ ਮੰਦਰ",
+    "ਸ਼ਹਿਰ ਦਾ ਦਰਵਾਜ਼ਾ"
+   ],
+   "explanation": "ਊਰ ਵਰਗੇ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਸ਼ਹਿਰ ਦੇ ਦੇਵਤੇ ਦੇ ਸਨਮਾਨ ਵਿੱਚ ਜ਼ਿਗੁਰਤ ਬਣਾਏ ਜਾਂਦੇ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP001-Q902",
+  "cpId": "WHI-001-CP001",
+  "questionFamily": "exam-style",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "On which plant-based material did the ancient Egyptians write?",
+   "options": [
+    "Papyrus",
+    "Silk",
+    "Birch bark",
+    "Bamboo strips"
+   ],
+   "explanation": "Papyrus was made from a reed that grew along the Nile. The word 'paper' comes from it."
+  },
+  "hi": {
+   "stem": "प्राचीन मिस्रवासी पौधे से बनी किस वस्तु पर लिखते थे?",
+   "options": [
+    "पेपिरस",
+    "रेशम",
+    "भोजपत्र",
+    "बाँस की पट्टियाँ"
+   ],
+   "explanation": "पेपिरस नील नदी के किनारे उगने वाले सरकंडे से बनता था। अंग्रेज़ी शब्द 'पेपर' इसी से बना है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਾਚੀਨ ਮਿਸਰ ਦੇ ਲੋਕ ਪੌਦੇ ਤੋਂ ਬਣੀ ਕਿਸ ਚੀਜ਼ ਉੱਤੇ ਲਿਖਦੇ ਸਨ?",
+   "options": [
+    "ਪਪਾਇਰਸ",
+    "ਰੇਸ਼ਮ",
+    "ਭੋਜਪੱਤਰ",
+    "ਬਾਂਸ ਦੀਆਂ ਪੱਟੀਆਂ"
+   ],
+   "explanation": "ਪਪਾਇਰਸ ਨੀਲ ਦਰਿਆ ਕੰਢੇ ਉੱਗਣ ਵਾਲੇ ਕਾਨੇ ਤੋਂ ਬਣਦਾ ਸੀ। ਅੰਗਰੇਜ਼ੀ ਸ਼ਬਦ 'ਪੇਪਰ' ਇਸੇ ਤੋਂ ਬਣਿਆ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP001-Q903",
+  "cpId": "WHI-001-CP001",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Why did the ancient Egyptians make mummies?",
+   "options": [
+    "They wanted to study disease",
+    "They feared attacks by enemies",
+    "They had no land for graves",
+    "They believed in life after death"
+   ],
+   "explanation": "They thought the dead person would need the body in the next life."
+  },
+  "hi": {
+   "stem": "प्राचीन मिस्रवासी ममी क्यों बनाते थे?",
+   "options": [
+    "वे रोगों का अध्ययन करना चाहते थे",
+    "उन्हें शत्रु के हमले का डर था",
+    "उनके पास कब्र की भूमि नहीं थी",
+    "वे मृत्यु के बाद जीवन मानते थे"
+   ],
+   "explanation": "वे मानते थे कि अगले जीवन में मृतक को शरीर की ज़रूरत होगी।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਾਚੀਨ ਮਿਸਰ ਦੇ ਲੋਕ ਮਮੀ ਕਿਉਂ ਬਣਾਉਂਦੇ ਸਨ?",
+   "options": [
+    "ਉਹ ਰੋਗਾਂ ਦਾ ਅਧਿਐਨ ਕਰਨਾ ਚਾਹੁੰਦੇ ਸਨ",
+    "ਉਨ੍ਹਾਂ ਨੂੰ ਦੁਸ਼ਮਣ ਦੇ ਹਮਲੇ ਦਾ ਡਰ ਸੀ",
+    "ਉਨ੍ਹਾਂ ਕੋਲ ਕਬਰਾਂ ਲਈ ਜ਼ਮੀਨ ਨਹੀਂ ਸੀ",
+    "ਉਹ ਮੌਤ ਤੋਂ ਬਾਅਦ ਜੀਵਨ ਮੰਨਦੇ ਸਨ"
+   ],
+   "explanation": "ਉਹ ਮੰਨਦੇ ਸਨ ਕਿ ਅਗਲੇ ਜੀਵਨ ਵਿੱਚ ਮਰੇ ਹੋਏ ਨੂੰ ਸਰੀਰ ਦੀ ਲੋੜ ਪਵੇਗੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP001-Q904",
+  "cpId": "WHI-001-CP001",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which general of Carthage crossed the Alps with elephants to attack Rome?",
+   "options": [
+    "Pompey",
+    "Hannibal",
+    "Spartacus",
+    "Mark Antony"
+   ],
+   "explanation": "This was in 218 BCE, during the Second Punic War."
+  },
+  "hi": {
+   "stem": "कार्थेज के किस सेनापति ने हाथियों के साथ आल्प्स पार करके रोम पर हमला किया?",
+   "options": [
+    "पॉम्पी",
+    "हैनिबल",
+    "स्पार्टाकस",
+    "मार्क एंटनी"
+   ],
+   "explanation": "यह 218 ईसा पूर्व में दूसरे प्यूनिक युद्ध के दौरान हुआ।"
+  },
+  "pa": {
+   "stem": "ਕਾਰਥੇਜ ਦੇ ਕਿਸ ਸੈਨਾਪਤੀ ਨੇ ਹਾਥੀਆਂ ਨਾਲ ਐਲਪਸ ਪਾਰ ਕਰ ਕੇ ਰੋਮ ਉੱਤੇ ਹਮਲਾ ਕੀਤਾ?",
+   "options": [
+    "ਪੌਂਪੀ",
+    "ਹੈਨੀਬਲ",
+    "ਸਪਾਰਟਾਕਸ",
+    "ਮਾਰਕ ਐਂਟਨੀ"
+   ],
+   "explanation": "ਇਹ 218 ਈਸਾ ਪੂਰਵ ਵਿੱਚ ਦੂਜੀ ਪਿਊਨਿਕ ਜੰਗ ਦੌਰਾਨ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP001-Q905",
+  "cpId": "WHI-001-CP001",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What was the Silk Road?",
+   "options": [
+    "A sea route round Africa",
+    "Trade routes linking China with the West",
+    "A long military road made by Napoleon",
+    "A canal dug across Egypt"
+   ],
+   "explanation": "Silk, spices, paper and also ideas such as Buddhism travelled along it."
+  },
+  "hi": {
+   "stem": "रेशम मार्ग क्या था?",
+   "options": [
+    "अफ्रीका का चक्कर लगाता समुद्री मार्ग",
+    "चीन को पश्चिम से जोड़ने वाले व्यापार मार्ग",
+    "नेपोलियन की बनाई एक लंबी सड़क",
+    "मिस्र के पार जाने वाली नहर"
+   ],
+   "explanation": "इससे रेशम, मसाले, कागज़ और बौद्ध धर्म जैसे विचार भी एक जगह से दूसरी जगह पहुँचे।"
+  },
+  "pa": {
+   "stem": "ਰੇਸ਼ਮ ਮਾਰਗ ਕੀ ਸੀ?",
+   "options": [
+    "ਅਫ਼ਰੀਕਾ ਦੁਆਲੇ ਜਾਂਦਾ ਸਮੁੰਦਰੀ ਰਾਹ",
+    "ਚੀਨ ਨੂੰ ਪੱਛਮ ਨਾਲ ਜੋੜਨ ਵਾਲੇ ਵਪਾਰਕ ਰਾਹ",
+    "ਨੈਪੋਲੀਅਨ ਦੀ ਬਣਾਈ ਇੱਕ ਲੰਮੀ ਸੜਕ",
+    "ਮਿਸਰ ਦੇ ਪਾਰ ਜਾਣ ਵਾਲੀ ਨਹਿਰ"
+   ],
+   "explanation": "ਇਸ ਰਾਹੀਂ ਰੇਸ਼ਮ, ਮਸਾਲੇ, ਕਾਗ਼ਜ਼ ਅਤੇ ਬੁੱਧ ਧਰਮ ਵਰਗੇ ਵਿਚਾਰ ਵੀ ਇੱਕ ਥਾਂ ਤੋਂ ਦੂਜੀ ਥਾਂ ਪਹੁੰਚੇ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP001-Q906",
+  "cpId": "WHI-001-CP001",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Assertion (A): Early civilisations such as Egypt and Mesopotamia grew up beside rivers.\nReason (R): Rivers gave water, fertile soil and a way to travel.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "River floods left rich soil, so farmers could grow extra food for cities."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): मिस्र और मेसोपोटामिया जैसी आरंभिक सभ्यताएँ नदियों के किनारे बसीं।\nकारण (R): नदियों से पानी, उपजाऊ मिट्टी और यात्रा का साधन मिलता था।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "बाढ़ से उपजाऊ मिट्टी आती थी, इसलिए किसान नगरों के लिए अधिक अन्न उगा पाते थे।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਮਿਸਰ ਅਤੇ ਮੈਸੋਪੋਟਾਮੀਆ ਵਰਗੀਆਂ ਮੁੱਢਲੀਆਂ ਸੱਭਿਅਤਾਵਾਂ ਦਰਿਆਵਾਂ ਕੰਢੇ ਵਸੀਆਂ।\nਕਾਰਨ (R): ਦਰਿਆਵਾਂ ਤੋਂ ਪਾਣੀ, ਉਪਜਾਊ ਮਿੱਟੀ ਅਤੇ ਆਉਣ-ਜਾਣ ਦਾ ਸਾਧਨ ਮਿਲਦਾ ਸੀ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਹੜ੍ਹਾਂ ਨਾਲ ਉਪਜਾਊ ਮਿੱਟੀ ਆਉਂਦੀ ਸੀ, ਇਸ ਲਈ ਕਿਸਾਨ ਸ਼ਹਿਰਾਂ ਲਈ ਵਾਧੂ ਅੰਨ ਉਗਾ ਸਕਦੇ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP002-Q901",
+  "cpId": "WHI-001-CP002",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "How did the printing press help the Reformation?",
+   "options": [
+    "It closed the universities",
+    "It printed money for the Church",
+    "It spread Luther's ideas quickly",
+    "It made Latin compulsory"
+   ],
+   "explanation": "Cheap printed copies carried his writings across Germany within weeks."
+  },
+  "hi": {
+   "stem": "मुद्रण यंत्र ने धर्मसुधार आंदोलन में कैसे मदद की?",
+   "options": [
+    "विश्वविद्यालय बंद हो गए",
+    "चर्च के लिए नोट छपे",
+    "लूथर के विचार तेज़ी से फैले",
+    "लैटिन अनिवार्य हो गई"
+   ],
+   "explanation": "सस्ती छपी प्रतियों से उनके लेख कुछ ही सप्ताह में जर्मनी भर में पहुँच गए।"
+  },
+  "pa": {
+   "stem": "ਛਾਪੇਖ਼ਾਨੇ ਨੇ ਧਰਮ ਸੁਧਾਰ ਲਹਿਰ ਵਿੱਚ ਕਿਵੇਂ ਮਦਦ ਕੀਤੀ?",
+   "options": [
+    "ਯੂਨੀਵਰਸਿਟੀਆਂ ਬੰਦ ਹੋ ਗਈਆਂ",
+    "ਚਰਚ ਲਈ ਨੋਟ ਛਪੇ",
+    "ਲੂਥਰ ਦੇ ਵਿਚਾਰ ਤੇਜ਼ੀ ਨਾਲ ਫੈਲੇ",
+    "ਲਾਤੀਨੀ ਲਾਜ਼ਮੀ ਹੋ ਗਈ"
+   ],
+   "explanation": "ਸਸਤੀਆਂ ਛਪੀਆਂ ਕਾਪੀਆਂ ਨਾਲ ਉਸ ਦੀਆਂ ਲਿਖਤਾਂ ਕੁਝ ਹਫ਼ਤਿਆਂ ਵਿੱਚ ਹੀ ਸਾਰੇ ਜਰਮਨੀ ਵਿੱਚ ਪਹੁੰਚ ਗਈਆਂ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP002-Q902",
+  "cpId": "WHI-001-CP002",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Why did Europeans look for a sea route to India in the 15th century?",
+   "options": [
+    "To escape a great famine",
+    "To sell cotton cloth there",
+    "To find coal for factories",
+    "To buy spices without middlemen"
+   ],
+   "explanation": "The land trade passed through Arab and Venetian traders, which made spices costly."
+  },
+  "hi": {
+   "stem": "15वीं शताब्दी में यूरोपीय भारत के लिए समुद्री मार्ग क्यों खोज रहे थे?",
+   "options": [
+    "बड़े अकाल से बचने के लिए",
+    "वहाँ सूती कपड़ा बेचने के लिए",
+    "कारखानों के लिए कोयला पाने के लिए",
+    "बिचौलियों के बिना मसाले खरीदने के लिए"
+   ],
+   "explanation": "स्थल व्यापार अरब और वेनिस के व्यापारियों से होकर जाता था, जिससे मसाले महँगे पड़ते थे।"
+  },
+  "pa": {
+   "stem": "15ਵੀਂ ਸਦੀ ਵਿੱਚ ਯੂਰਪੀ ਲੋਕ ਭਾਰਤ ਲਈ ਸਮੁੰਦਰੀ ਰਾਹ ਕਿਉਂ ਲੱਭ ਰਹੇ ਸਨ?",
+   "options": [
+    "ਵੱਡੇ ਕਾਲ ਤੋਂ ਬਚਣ ਲਈ",
+    "ਉੱਥੇ ਸੂਤੀ ਕੱਪੜਾ ਵੇਚਣ ਲਈ",
+    "ਕਾਰਖ਼ਾਨਿਆਂ ਲਈ ਕੋਲਾ ਲੈਣ ਲਈ",
+    "ਵਿਚੋਲਿਆਂ ਤੋਂ ਬਿਨਾਂ ਮਸਾਲੇ ਖ਼ਰੀਦਣ ਲਈ"
+   ],
+   "explanation": "ਜ਼ਮੀਨੀ ਵਪਾਰ ਅਰਬ ਅਤੇ ਵੇਨਿਸ ਦੇ ਵਪਾਰੀਆਂ ਰਾਹੀਂ ਹੁੰਦਾ ਸੀ, ਜਿਸ ਨਾਲ ਮਸਾਲੇ ਮਹਿੰਗੇ ਪੈਂਦੇ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP002-Q903",
+  "cpId": "WHI-001-CP002",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which European power won the naval Battle of Diu in 1509?",
+   "options": [
+    "Portugal",
+    "France",
+    "Britain",
+    "Netherlands"
+   ],
+   "explanation": "Viceroy Francisco de Almeida defeated the fleets of Egypt and Gujarat."
+  },
+  "hi": {
+   "stem": "1509 में दीव के नौसैनिक युद्ध में किस यूरोपीय शक्ति की जीत हुई?",
+   "options": [
+    "पुर्तगाल",
+    "फ्रांस",
+    "ब्रिटेन",
+    "नीदरलैंड"
+   ],
+   "explanation": "वायसराय फ्रांसिस्को डी अल्मेडा ने मिस्र और गुजरात के बेड़ों को हराया।"
+  },
+  "pa": {
+   "stem": "1509 ਵਿੱਚ ਦੀਵ ਦੀ ਸਮੁੰਦਰੀ ਲੜਾਈ ਵਿੱਚ ਕਿਸ ਯੂਰਪੀ ਤਾਕਤ ਦੀ ਜਿੱਤ ਹੋਈ?",
+   "options": [
+    "ਪੁਰਤਗਾਲ",
+    "ਫ਼ਰਾਂਸ",
+    "ਬ੍ਰਿਟੇਨ",
+    "ਨੀਦਰਲੈਂਡਜ਼"
+   ],
+   "explanation": "ਵਾਇਸਰਾਏ ਫਰਾਂਸਿਸਕੋ ਦ ਅਲਮੇਡਾ ਨੇ ਮਿਸਰ ਅਤੇ ਗੁਜਰਾਤ ਦੇ ਬੇੜਿਆਂ ਨੂੰ ਹਰਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP002-Q904",
+  "cpId": "WHI-001-CP002",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Why was Galileo put on trial by the Church in 1633?",
+   "options": [
+    "He led a revolt in Rome",
+    "He said the Earth moves round the Sun",
+    "He refused to pay the tithe",
+    "He translated the Bible into German"
+   ],
+   "explanation": "He was made to give up this view and was kept under house arrest."
+  },
+  "hi": {
+   "stem": "1633 में चर्च ने गैलीलियो पर मुकदमा क्यों चलाया?",
+   "options": [
+    "उसने रोम में एक विद्रोह का नेतृत्व किया",
+    "उसने कहा कि पृथ्वी सूर्य का चक्कर लगाती है",
+    "उसने चर्च को धार्मिक कर देने से मना किया",
+    "उसने बाइबिल का जर्मन में अनुवाद किया था"
+   ],
+   "explanation": "उसे यह विचार छोड़ने को मजबूर किया गया और घर में नज़रबंद रखा गया।"
+  },
+  "pa": {
+   "stem": "1633 ਵਿੱਚ ਚਰਚ ਨੇ ਗੈਲੀਲੀਓ ਉੱਤੇ ਮੁਕੱਦਮਾ ਕਿਉਂ ਚਲਾਇਆ?",
+   "options": [
+    "ਉਸ ਨੇ ਰੋਮ ਵਿੱਚ ਇੱਕ ਬਗ਼ਾਵਤ ਦੀ ਅਗਵਾਈ ਕੀਤੀ",
+    "ਉਸ ਨੇ ਕਿਹਾ ਕਿ ਧਰਤੀ ਸੂਰਜ ਦੁਆਲੇ ਘੁੰਮਦੀ ਹੈ",
+    "ਉਸ ਨੇ ਚਰਚ ਨੂੰ ਧਾਰਮਿਕ ਕਰ ਦੇਣ ਤੋਂ ਨਾਂਹ ਕੀਤੀ",
+    "ਉਸ ਨੇ ਬਾਈਬਲ ਦਾ ਜਰਮਨ ਵਿੱਚ ਅਨੁਵਾਦ ਕੀਤਾ ਸੀ"
+   ],
+   "explanation": "ਉਸ ਨੂੰ ਇਹ ਵਿਚਾਰ ਛੱਡਣ ਲਈ ਮਜਬੂਰ ਕੀਤਾ ਗਿਆ ਅਤੇ ਘਰ ਵਿੱਚ ਨਜ਼ਰਬੰਦ ਰੱਖਿਆ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP002-Q905",
+  "cpId": "WHI-001-CP002",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which pair of explorer and achievement is NOT correct?",
+   "options": [
+    "Dias – Cape of Good Hope",
+    "Cabral – Brazil",
+    "Cook – east coast of Australia",
+    "Columbus – sea route to India"
+   ],
+   "explanation": "Vasco da Gama found the sea route to India. Columbus reached the Americas."
+  },
+  "hi": {
+   "stem": "खोजकर्ता और उपलब्धि का कौन-सा जोड़ा सही नहीं है?",
+   "options": [
+    "डायस – केप ऑफ गुड होप",
+    "कैब्राल – ब्राज़ील",
+    "कुक – ऑस्ट्रेलिया का पूर्वी तट",
+    "कोलंबस – भारत का समुद्री मार्ग"
+   ],
+   "explanation": "भारत का समुद्री मार्ग वास्को द गामा ने खोजा। कोलंबस अमेरिका पहुँचा था।"
+  },
+  "pa": {
+   "stem": "ਖੋਜੀ ਅਤੇ ਪ੍ਰਾਪਤੀ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਡਿਆਜ਼ – ਕੇਪ ਆਫ਼ ਗੁੱਡ ਹੋਪ",
+    "ਕਾਬਰਾਲ – ਬ੍ਰਾਜ਼ੀਲ",
+    "ਕੁੱਕ – ਆਸਟ੍ਰੇਲੀਆ ਦਾ ਪੂਰਬੀ ਤੱਟ",
+    "ਕੋਲੰਬਸ – ਭਾਰਤ ਦਾ ਸਮੁੰਦਰੀ ਰਾਹ"
+   ],
+   "explanation": "ਭਾਰਤ ਦਾ ਸਮੁੰਦਰੀ ਰਾਹ ਵਾਸਕੋ ਦਾ ਗਾਮਾ ਨੇ ਲੱਭਿਆ। ਕੋਲੰਬਸ ਅਮਰੀਕਾ ਪਹੁੰਚਿਆ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP002-Q906",
+  "cpId": "WHI-001-CP002",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Assertion (A): The Renaissance began in Italy.\nReason (R): Johannes Gutenberg printed the Bible in Mainz.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "Rich trading cities, Roman remains and patrons such as the Medici explain why it began in Italy. Mainz is in Germany."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): पुनर्जागरण इटली में शुरू हुआ।\nकारण (R): योहानेस गुटेनबर्ग ने माइंज में बाइबिल छापी।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "धनी व्यापारिक नगरों, रोमन अवशेषों और मेदिची जैसे संरक्षकों के कारण यह इटली में शुरू हुआ। माइंज जर्मनी में है।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਪੁਨਰਜਾਗਰਣ ਇਟਲੀ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ।\nਕਾਰਨ (R): ਯੋਹਾਨਸ ਗੁਟਨਬਰਗ ਨੇ ਮਾਈਨਜ਼ ਵਿੱਚ ਬਾਈਬਲ ਛਾਪੀ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਅਮੀਰ ਵਪਾਰਕ ਸ਼ਹਿਰਾਂ, ਰੋਮਨ ਨਿਸ਼ਾਨੀਆਂ ਅਤੇ ਮੈਡੀਚੀ ਵਰਗੇ ਸਰਪ੍ਰਸਤਾਂ ਕਰਕੇ ਇਹ ਇਟਲੀ ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਇਆ। ਮਾਈਨਜ਼ ਜਰਮਨੀ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP003-Q901",
+  "cpId": "WHI-001-CP003",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In which year did the Stamp Act Congress meet in New York?",
+   "options": [
+    "1776",
+    "1773",
+    "1765",
+    "1783"
+   ],
+   "explanation": "Nine colonies sent members to protest against the Stamp Act. Britain withdrew it in 1766."
+  },
+  "hi": {
+   "stem": "न्यूयॉर्क में स्टाम्प एक्ट कांग्रेस किस वर्ष हुई?",
+   "options": [
+    "1776",
+    "1773",
+    "1765",
+    "1783"
+   ],
+   "explanation": "नौ उपनिवेशों ने स्टाम्प एक्ट के विरोध में प्रतिनिधि भेजे। ब्रिटेन ने 1766 में इसे वापस लिया।"
+  },
+  "pa": {
+   "stem": "ਨਿਊਯਾਰਕ ਵਿੱਚ ਸਟੈਂਪ ਐਕਟ ਕਾਂਗਰਸ ਕਿਸ ਸਾਲ ਹੋਈ?",
+   "options": [
+    "1776",
+    "1773",
+    "1765",
+    "1783"
+   ],
+   "explanation": "ਨੌਂ ਬਸਤੀਆਂ ਨੇ ਸਟੈਂਪ ਐਕਟ ਦੇ ਵਿਰੋਧ ਵਿੱਚ ਪ੍ਰਤੀਨਿਧ ਭੇਜੇ। ਬ੍ਰਿਟੇਨ ਨੇ 1766 ਵਿੱਚ ਇਸ ਨੂੰ ਵਾਪਸ ਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP003-Q902",
+  "cpId": "WHI-001-CP003",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which three rights are named in the American Declaration of Independence?",
+   "options": [
+    "Life, liberty and the pursuit of happiness",
+    "Liberty, equality and fraternity",
+    "Peace, land and bread",
+    "Work, food and shelter"
+   ],
+   "explanation": "Thomas Jefferson called these rights 'unalienable', which means they cannot be taken away."
+  },
+  "hi": {
+   "stem": "अमेरिकी स्वतंत्रता घोषणा में किन तीन अधिकारों का उल्लेख है?",
+   "options": [
+    "जीवन, स्वतंत्रता और सुख की खोज",
+    "स्वतंत्रता, समानता और बंधुत्व",
+    "शांति, भूमि और रोटी",
+    "काम, भोजन और आवास"
+   ],
+   "explanation": "थॉमस जेफरसन ने इन्हें ऐसे अधिकार कहा जो छीने नहीं जा सकते।"
+  },
+  "pa": {
+   "stem": "ਅਮਰੀਕੀ ਆਜ਼ਾਦੀ ਦੇ ਐਲਾਨਨਾਮੇ ਵਿੱਚ ਕਿਹੜੇ ਤਿੰਨ ਅਧਿਕਾਰਾਂ ਦਾ ਜ਼ਿਕਰ ਹੈ?",
+   "options": [
+    "ਜੀਵਨ, ਆਜ਼ਾਦੀ ਅਤੇ ਖ਼ੁਸ਼ੀ ਦੀ ਭਾਲ",
+    "ਆਜ਼ਾਦੀ, ਬਰਾਬਰੀ ਅਤੇ ਭਾਈਚਾਰਾ",
+    "ਅਮਨ, ਜ਼ਮੀਨ ਅਤੇ ਰੋਟੀ",
+    "ਕੰਮ, ਭੋਜਨ ਅਤੇ ਘਰ"
+   ],
+   "explanation": "ਥਾਮਸ ਜੈਫਰਸਨ ਨੇ ਇਨ੍ਹਾਂ ਨੂੰ ਅਜਿਹੇ ਅਧਿਕਾਰ ਕਿਹਾ ਜੋ ਖੋਹੇ ਨਹੀਂ ਜਾ ਸਕਦੇ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP003-Q903",
+  "cpId": "WHI-001-CP003",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "How did the American War of Independence push France towards its own revolution?",
+   "options": [
+    "It made Louis XVI leave France",
+    "It gave France new colonies in India",
+    "It ended the French nobility",
+    "It left the French treasury in heavy debt"
+   ],
+   "explanation": "France spent large sums helping the Americans, and the king then needed new taxes."
+  },
+  "hi": {
+   "stem": "अमेरिकी स्वतंत्रता युद्ध ने फ्रांस को क्रांति की ओर कैसे बढ़ाया?",
+   "options": [
+    "लुई सोलहवाँ फ्रांस छोड़कर चला गया",
+    "फ्रांस को भारत में नए उपनिवेश मिल गए",
+    "फ्रांस के कुलीन वर्ग का अंत हो गया",
+    "फ्रांस का खजाना भारी कर्ज में डूब गया"
+   ],
+   "explanation": "फ्रांस ने अमेरिकियों की मदद में बहुत धन खर्च किया और राजा को नए कर लगाने पड़े।"
+  },
+  "pa": {
+   "stem": "ਅਮਰੀਕੀ ਆਜ਼ਾਦੀ ਦੀ ਜੰਗ ਨੇ ਫ਼ਰਾਂਸ ਨੂੰ ਇਨਕਲਾਬ ਵੱਲ ਕਿਵੇਂ ਤੋਰਿਆ?",
+   "options": [
+    "ਲੂਈ ਸੋਲ੍ਹਵਾਂ ਫ਼ਰਾਂਸ ਛੱਡ ਕੇ ਚਲਾ ਗਿਆ",
+    "ਫ਼ਰਾਂਸ ਨੂੰ ਭਾਰਤ ਵਿੱਚ ਨਵੀਆਂ ਬਸਤੀਆਂ ਮਿਲ ਗਈਆਂ",
+    "ਫ਼ਰਾਂਸ ਦੇ ਕੁਲੀਨ ਵਰਗ ਦਾ ਅੰਤ ਹੋ ਗਿਆ",
+    "ਫ਼ਰਾਂਸ ਦਾ ਖ਼ਜ਼ਾਨਾ ਭਾਰੀ ਕਰਜ਼ੇ ਵਿੱਚ ਡੁੱਬ ਗਿਆ"
+   ],
+   "explanation": "ਫ਼ਰਾਂਸ ਨੇ ਅਮਰੀਕੀਆਂ ਦੀ ਮਦਦ ਵਿੱਚ ਬਹੁਤ ਪੈਸਾ ਖ਼ਰਚਿਆ ਅਤੇ ਰਾਜੇ ਨੂੰ ਨਵੇਂ ਕਰ ਲਾਉਣੇ ਪਏ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP003-Q904",
+  "cpId": "WHI-001-CP003",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which thinker and idea pair is correct?",
+   "options": [
+    "Voltaire – class struggle",
+    "Locke – divine right of kings",
+    "Montesquieu – separation of powers",
+    "Rousseau – laissez-faire"
+   ],
+   "explanation": "Laissez-faire is linked with Adam Smith and class struggle with Karl Marx. Locke opposed divine right."
+  },
+  "hi": {
+   "stem": "विचारक और विचार का कौन-सा जोड़ा सही है?",
+   "options": [
+    "वोल्तेयर – वर्ग संघर्ष",
+    "लॉक – राजा का दैवी अधिकार",
+    "मोंटेस्क्यू – शक्तियों का पृथक्करण",
+    "रूसो – मुक्त व्यापार नीति"
+   ],
+   "explanation": "मुक्त व्यापार एडम स्मिथ से और वर्ग संघर्ष कार्ल मार्क्स से जुड़ा है। लॉक दैवी अधिकार के विरोधी थे।"
+  },
+  "pa": {
+   "stem": "ਵਿਚਾਰਕ ਅਤੇ ਵਿਚਾਰ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਵੋਲਟੇਅਰ – ਜਮਾਤੀ ਸੰਘਰਸ਼",
+    "ਲੌਕ – ਰਾਜੇ ਦਾ ਰੱਬੀ ਅਧਿਕਾਰ",
+    "ਮੌਂਤੈਸਕਿਊ – ਸ਼ਕਤੀਆਂ ਦੀ ਵੰਡ",
+    "ਰੂਸੋ – ਖੁੱਲ੍ਹੇ ਵਪਾਰ ਦੀ ਨੀਤੀ"
+   ],
+   "explanation": "ਖੁੱਲ੍ਹਾ ਵਪਾਰ ਐਡਮ ਸਮਿਥ ਨਾਲ ਅਤੇ ਜਮਾਤੀ ਸੰਘਰਸ਼ ਕਾਰਲ ਮਾਰਕਸ ਨਾਲ ਜੁੜਿਆ ਹੈ। ਲੌਕ ਰੱਬੀ ਅਧਿਕਾਰ ਦਾ ਵਿਰੋਧੀ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP003-Q905",
+  "cpId": "WHI-001-CP003",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Assertion (A): The American colonies refused to pay taxes made by the British Parliament.\nReason (R): The colonies had no members in the British Parliament.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "This gave the slogan 'No taxation without representation'."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): अमेरिकी उपनिवेशों ने ब्रिटिश संसद के लगाए कर देने से मना किया।\nकारण (R): ब्रिटिश संसद में उपनिवेशों का कोई सदस्य नहीं था।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "इसी से 'प्रतिनिधित्व नहीं तो कर नहीं' का नारा बना।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਅਮਰੀਕੀ ਬਸਤੀਆਂ ਨੇ ਬ੍ਰਿਟਿਸ਼ ਸੰਸਦ ਦੇ ਲਾਏ ਕਰ ਦੇਣ ਤੋਂ ਨਾਂਹ ਕੀਤੀ।\nਕਾਰਨ (R): ਬ੍ਰਿਟਿਸ਼ ਸੰਸਦ ਵਿੱਚ ਬਸਤੀਆਂ ਦਾ ਕੋਈ ਮੈਂਬਰ ਨਹੀਂ ਸੀ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਸੇ ਤੋਂ 'ਪ੍ਰਤੀਨਿਧਤਾ ਨਹੀਂ ਤਾਂ ਕਰ ਨਹੀਂ' ਦਾ ਨਾਅਰਾ ਬਣਿਆ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP004-Q901",
+  "cpId": "WHI-001-CP004",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which direct tax on the common people of France was not paid by nobles and clergy before 1789?",
+   "options": [
+    "Chauth",
+    "Taille",
+    "Jizya",
+    "Zakat"
+   ],
+   "explanation": "The Third Estate paid the taille to the State and the tithe to the Church."
+  },
+  "hi": {
+   "stem": "1789 से पहले फ्रांस में आम लोगों पर लगने वाला कौन-सा प्रत्यक्ष कर कुलीन और पादरी नहीं देते थे?",
+   "options": [
+    "चौथ",
+    "टाइल",
+    "जज़िया",
+    "ज़कात"
+   ],
+   "explanation": "तृतीय एस्टेट राज्य को टाइल और चर्च को टाइद देता था।"
+  },
+  "pa": {
+   "stem": "1789 ਤੋਂ ਪਹਿਲਾਂ ਫ਼ਰਾਂਸ ਵਿੱਚ ਆਮ ਲੋਕਾਂ ਉੱਤੇ ਲੱਗਣ ਵਾਲਾ ਕਿਹੜਾ ਸਿੱਧਾ ਕਰ ਕੁਲੀਨ ਅਤੇ ਪਾਦਰੀ ਨਹੀਂ ਦਿੰਦੇ ਸਨ?",
+   "options": [
+    "ਚੌਥ",
+    "ਤਾਈ",
+    "ਜਜ਼ੀਆ",
+    "ਜ਼ਕਾਤ"
+   ],
+   "explanation": "ਤੀਜਾ ਵਰਗ ਰਾਜ ਨੂੰ ਤਾਈ ਅਤੇ ਚਰਚ ਨੂੰ ਟਾਈਦ ਕਰ ਦਿੰਦਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP004-Q902",
+  "cpId": "WHI-001-CP004",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Why did the Third Estate walk out of the Estates-General in June 1789?",
+   "options": [
+    "It was refused one vote per member",
+    "It was asked to join the army",
+    "It wanted Napoleon as king",
+    "It was not paid any salary"
+   ],
+   "explanation": "Each Estate had only one vote, so the first two Estates could always win by 2 to 1."
+  },
+  "hi": {
+   "stem": "जून 1789 में तृतीय एस्टेट ने एस्टेट्स-जनरल क्यों छोड़ दी?",
+   "options": [
+    "प्रति सदस्य एक मत की माँग नहीं मानी गई",
+    "उसे सेना में भर्ती होने को कहा गया",
+    "वह नेपोलियन को राजा बनाना चाहता था",
+    "उसके सदस्यों को वेतन नहीं दिया गया"
+   ],
+   "explanation": "हर एस्टेट का केवल एक मत था, इसलिए पहले दो एस्टेट 2-1 से सदा जीत सकते थे।"
+  },
+  "pa": {
+   "stem": "ਜੂਨ 1789 ਵਿੱਚ ਤੀਜੇ ਵਰਗ ਨੇ ਐਸਟੇਟਸ-ਜਨਰਲ ਕਿਉਂ ਛੱਡ ਦਿੱਤੀ?",
+   "options": [
+    "ਹਰ ਮੈਂਬਰ ਦੀ ਇੱਕ ਵੋਟ ਦੀ ਮੰਗ ਨਾ ਮੰਨੀ ਗਈ",
+    "ਉਸ ਨੂੰ ਫ਼ੌਜ ਵਿੱਚ ਭਰਤੀ ਹੋਣ ਲਈ ਕਿਹਾ ਗਿਆ",
+    "ਉਹ ਨੈਪੋਲੀਅਨ ਨੂੰ ਰਾਜਾ ਬਣਾਉਣਾ ਚਾਹੁੰਦਾ ਸੀ",
+    "ਉਸ ਦੇ ਮੈਂਬਰਾਂ ਨੂੰ ਤਨਖ਼ਾਹ ਨਹੀਂ ਦਿੱਤੀ ਗਈ"
+   ],
+   "explanation": "ਹਰ ਵਰਗ ਦੀ ਸਿਰਫ਼ ਇੱਕ ਵੋਟ ਸੀ, ਇਸ ਲਈ ਪਹਿਲੇ ਦੋ ਵਰਗ 2-1 ਨਾਲ ਹਮੇਸ਼ਾ ਜਿੱਤ ਸਕਦੇ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP004-Q903",
+  "cpId": "WHI-001-CP004",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Who were the 'sans-culottes' in the French Revolution?",
+   "options": [
+    "Spies sent by Austria",
+    "Working people of Paris",
+    "Bishops of the Church",
+    "Officers of the royal army"
+   ],
+   "explanation": "The name means 'without knee breeches'. They wore long trousers, unlike the nobles."
+  },
+  "hi": {
+   "stem": "फ्रांसीसी क्रांति में 'सौं-क्यूलॉत' कौन थे?",
+   "options": [
+    "ऑस्ट्रिया के जासूस",
+    "पेरिस के मेहनतकश लोग",
+    "चर्च के बिशप",
+    "शाही सेना के अधिकारी"
+   ],
+   "explanation": "इस नाम का अर्थ है 'घुटन्ना रहित'। वे कुलीनों के विपरीत लंबी पतलून पहनते थे।"
+  },
+  "pa": {
+   "stem": "ਫ਼ਰਾਂਸੀਸੀ ਇਨਕਲਾਬ ਵਿੱਚ 'ਸਾਂ-ਕਿਊਲੋਤ' ਕੌਣ ਸਨ?",
+   "options": [
+    "ਆਸਟਰੀਆ ਦੇ ਜਾਸੂਸ",
+    "ਪੈਰਿਸ ਦੇ ਕਿਰਤੀ ਲੋਕ",
+    "ਚਰਚ ਦੇ ਬਿਸ਼ਪ",
+    "ਸ਼ਾਹੀ ਫ਼ੌਜ ਦੇ ਅਫ਼ਸਰ"
+   ],
+   "explanation": "ਇਸ ਨਾਮ ਦਾ ਅਰਥ ਹੈ 'ਗੋਡਿਆਂ ਤੱਕ ਦੇ ਪਜਾਮੇ ਤੋਂ ਬਿਨਾਂ'। ਉਹ ਕੁਲੀਨਾਂ ਦੇ ਉਲਟ ਲੰਮੀ ਪਤਲੂਨ ਪਾਉਂਦੇ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP004-Q904",
+  "cpId": "WHI-001-CP004",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What was the main reason for the failure of Napoleon's Russian campaign of 1812?",
+   "options": [
+    "Cold, hunger and long distances",
+    "Defeat by the British navy",
+    "A revolt in Paris",
+    "Shortage of generals"
+   ],
+   "explanation": "The Russians burnt their stores as they fell back, and the French army was ruined on the retreat from Moscow."
+  },
+  "hi": {
+   "stem": "1812 में नेपोलियन के रूसी अभियान की विफलता का मुख्य कारण क्या था?",
+   "options": [
+    "ठंड, भूख और लंबी दूरी",
+    "ब्रिटिश नौसेना से हार",
+    "पेरिस में हुआ विद्रोह",
+    "सेनापतियों की कमी"
+   ],
+   "explanation": "रूसियों ने पीछे हटते हुए भंडार जला दिए और मॉस्को से लौटती फ्रांसीसी सेना बर्बाद हो गई।"
+  },
+  "pa": {
+   "stem": "1812 ਵਿੱਚ ਨੈਪੋਲੀਅਨ ਦੀ ਰੂਸੀ ਮੁਹਿੰਮ ਦੇ ਫ਼ੇਲ੍ਹ ਹੋਣ ਦਾ ਮੁੱਖ ਕਾਰਨ ਕੀ ਸੀ?",
+   "options": [
+    "ਠੰਢ, ਭੁੱਖ ਅਤੇ ਲੰਮੀ ਦੂਰੀ",
+    "ਬ੍ਰਿਟਿਸ਼ ਸਮੁੰਦਰੀ ਫ਼ੌਜ ਤੋਂ ਹਾਰ",
+    "ਪੈਰਿਸ ਵਿੱਚ ਹੋਈ ਬਗ਼ਾਵਤ",
+    "ਸੈਨਾਪਤੀਆਂ ਦੀ ਘਾਟ"
+   ],
+   "explanation": "ਰੂਸੀਆਂ ਨੇ ਪਿੱਛੇ ਹਟਦਿਆਂ ਭੰਡਾਰ ਸਾੜ ਦਿੱਤੇ ਅਤੇ ਮਾਸਕੋ ਤੋਂ ਮੁੜਦੀ ਫ਼ਰਾਂਸੀਸੀ ਫ਼ੌਜ ਤਬਾਹ ਹੋ ਗਈ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP004-Q905",
+  "cpId": "WHI-001-CP004",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which of these powers was NOT a member of the Third Coalition against Napoleon in 1805?",
+   "options": [
+    "Russia",
+    "Britain",
+    "Prussia",
+    "Austria"
+   ],
+   "explanation": "Prussia stayed neutral in 1805. It fought Napoleon in 1806 and lost at Jena."
+  },
+  "hi": {
+   "stem": "1805 में नेपोलियन के विरुद्ध तीसरे गठबंधन का सदस्य कौन नहीं था?",
+   "options": [
+    "रूस",
+    "ब्रिटेन",
+    "प्रशा",
+    "ऑस्ट्रिया"
+   ],
+   "explanation": "1805 में प्रशा तटस्थ रहा। वह 1806 में नेपोलियन से लड़ा और येना में हारा।"
+  },
+  "pa": {
+   "stem": "1805 ਵਿੱਚ ਨੈਪੋਲੀਅਨ ਦੇ ਵਿਰੁੱਧ ਤੀਜੇ ਗੱਠਜੋੜ ਦਾ ਮੈਂਬਰ ਕੌਣ ਨਹੀਂ ਸੀ?",
+   "options": [
+    "ਰੂਸ",
+    "ਬ੍ਰਿਟੇਨ",
+    "ਪ੍ਰਸ਼ੀਆ",
+    "ਆਸਟਰੀਆ"
+   ],
+   "explanation": "1805 ਵਿੱਚ ਪ੍ਰਸ਼ੀਆ ਨਿਰਪੱਖ ਰਿਹਾ। ਉਹ 1806 ਵਿੱਚ ਨੈਪੋਲੀਅਨ ਨਾਲ ਲੜਿਆ ਅਤੇ ਯੇਨਾ ਵਿੱਚ ਹਾਰਿਆ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP004-Q906",
+  "cpId": "WHI-001-CP004",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Assertion (A): The Third Estate was unhappy in France before 1789.\nReason (R): It paid most of the taxes but had few rights.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "The clergy and the nobles were free from many taxes."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): 1789 से पहले फ्रांस में तृतीय एस्टेट असंतुष्ट था।\nकारण (R): वह अधिकतर कर देता था पर उसके अधिकार कम थे।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "पादरी और कुलीन कई करों से मुक्त थे।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): 1789 ਤੋਂ ਪਹਿਲਾਂ ਫ਼ਰਾਂਸ ਵਿੱਚ ਤੀਜਾ ਵਰਗ ਨਾਖ਼ੁਸ਼ ਸੀ।\nਕਾਰਨ (R): ਉਹ ਜ਼ਿਆਦਾਤਰ ਕਰ ਦਿੰਦਾ ਸੀ ਪਰ ਉਸ ਦੇ ਅਧਿਕਾਰ ਥੋੜ੍ਹੇ ਸਨ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਪਾਦਰੀ ਅਤੇ ਕੁਲੀਨ ਕਈ ਕਰਾਂ ਤੋਂ ਮੁਕਤ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP004-Q907",
+  "cpId": "WHI-001-CP004",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Assertion (A): Napoleon was finally defeated at Waterloo in 1815.\nReason (R): After Waterloo he was sent to the island of Elba.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "After Waterloo he was sent to Saint Helena. Elba was his first exile, in 1814."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): 1815 में वाटरलू में नेपोलियन की अंतिम हार हुई।\nकारण (R): वाटरलू के बाद उसे एल्बा द्वीप भेजा गया।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "वाटरलू के बाद उसे सेंट हेलेना भेजा गया। एल्बा 1814 का उसका पहला निर्वासन था।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): 1815 ਵਿੱਚ ਵਾਟਰਲੂ ਵਿੱਚ ਨੈਪੋਲੀਅਨ ਦੀ ਆਖ਼ਰੀ ਹਾਰ ਹੋਈ।\nਕਾਰਨ (R): ਵਾਟਰਲੂ ਤੋਂ ਬਾਅਦ ਉਸ ਨੂੰ ਐਲਬਾ ਟਾਪੂ ਭੇਜਿਆ ਗਿਆ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਵਾਟਰਲੂ ਤੋਂ ਬਾਅਦ ਉਸ ਨੂੰ ਸੇਂਟ ਹੇਲੇਨਾ ਭੇਜਿਆ ਗਿਆ। ਐਲਬਾ 1814 ਦਾ ਉਸ ਦਾ ਪਹਿਲਾ ਦੇਸ਼ ਨਿਕਾਲਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP005-Q901",
+  "cpId": "WHI-001-CP005",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Who were the Luddites of early 19th-century England?",
+   "options": [
+    "Owners of cotton mills",
+    "Members of Parliament",
+    "Builders of canals",
+    "Workers who broke machines"
+   ],
+   "explanation": "They feared that the new machines would take away their work."
+  },
+  "hi": {
+   "stem": "19वीं शताब्दी के आरंभ में इंग्लैंड के लुडाइट कौन थे?",
+   "options": [
+    "सूती मिलों के मालिक",
+    "संसद के सदस्य",
+    "नहरें बनाने वाले",
+    "मशीनें तोड़ने वाले मज़दूर"
+   ],
+   "explanation": "उन्हें डर था कि नई मशीनें उनका काम छीन लेंगी।"
+  },
+  "pa": {
+   "stem": "19ਵੀਂ ਸਦੀ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਇੰਗਲੈਂਡ ਦੇ ਲੁਡਾਈਟ ਕੌਣ ਸਨ?",
+   "options": [
+    "ਸੂਤੀ ਮਿੱਲਾਂ ਦੇ ਮਾਲਕ",
+    "ਸੰਸਦ ਦੇ ਮੈਂਬਰ",
+    "ਨਹਿਰਾਂ ਬਣਾਉਣ ਵਾਲੇ",
+    "ਮਸ਼ੀਨਾਂ ਤੋੜਨ ਵਾਲੇ ਮਜ਼ਦੂਰ"
+   ],
+   "explanation": "ਉਨ੍ਹਾਂ ਨੂੰ ਡਰ ਸੀ ਕਿ ਨਵੀਆਂ ਮਸ਼ੀਨਾਂ ਉਨ੍ਹਾਂ ਦਾ ਕੰਮ ਖੋਹ ਲੈਣਗੀਆਂ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP005-Q902",
+  "cpId": "WHI-001-CP005",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which of these was NOT a reason why the Industrial Revolution began in Britain?",
+   "options": [
+    "Money earned from colonies",
+    "Plenty of coal and iron",
+    "A ban on foreign trade",
+    "Good ports and rivers"
+   ],
+   "explanation": "Britain had wide foreign trade, which gave it raw material and markets."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सा ब्रिटेन में औद्योगिक क्रांति शुरू होने का कारण नहीं था?",
+   "options": [
+    "उपनिवेशों से मिला धन",
+    "कोयले और लोहे की अधिकता",
+    "विदेशी व्यापार पर रोक",
+    "अच्छे बंदरगाह और नदियाँ"
+   ],
+   "explanation": "ब्रिटेन का विदेशी व्यापार बहुत फैला था, जिससे उसे कच्चा माल और बाज़ार मिले।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਬ੍ਰਿਟੇਨ ਵਿੱਚ ਉਦਯੋਗਿਕ ਇਨਕਲਾਬ ਸ਼ੁਰੂ ਹੋਣ ਦਾ ਕਾਰਨ ਨਹੀਂ ਸੀ?",
+   "options": [
+    "ਬਸਤੀਆਂ ਤੋਂ ਮਿਲਿਆ ਪੈਸਾ",
+    "ਕੋਲੇ ਅਤੇ ਲੋਹੇ ਦੀ ਬਹੁਤਾਤ",
+    "ਵਿਦੇਸ਼ੀ ਵਪਾਰ ਉੱਤੇ ਰੋਕ",
+    "ਚੰਗੀਆਂ ਬੰਦਰਗਾਹਾਂ ਅਤੇ ਦਰਿਆ"
+   ],
+   "explanation": "ਬ੍ਰਿਟੇਨ ਦਾ ਵਿਦੇਸ਼ੀ ਵਪਾਰ ਬਹੁਤ ਫੈਲਿਆ ਹੋਇਆ ਸੀ, ਜਿਸ ਤੋਂ ਉਸ ਨੂੰ ਕੱਚਾ ਮਾਲ ਅਤੇ ਮੰਡੀਆਂ ਮਿਲੀਆਂ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP005-Q903",
+  "cpId": "WHI-001-CP005",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which British historian made the term 'Industrial Revolution' popular in English?",
+   "options": [
+    "Edward Gibbon",
+    "Thomas Carlyle",
+    "Edmund Burke",
+    "Arnold Toynbee"
+   ],
+   "explanation": "He used it in his lectures at Oxford, published in 1884."
+  },
+  "hi": {
+   "stem": "किस ब्रिटिश इतिहासकार ने अंग्रेज़ी में 'औद्योगिक क्रांति' शब्द को लोकप्रिय बनाया?",
+   "options": [
+    "एडवर्ड गिबन",
+    "थॉमस कार्लाइल",
+    "एडमंड बर्क",
+    "अर्नोल्ड टॉयनबी"
+   ],
+   "explanation": "उन्होंने ऑक्सफोर्ड के अपने व्याख्यानों में इसका प्रयोग किया, जो 1884 में छपे।"
+  },
+  "pa": {
+   "stem": "ਕਿਸ ਬ੍ਰਿਟਿਸ਼ ਇਤਿਹਾਸਕਾਰ ਨੇ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ 'ਉਦਯੋਗਿਕ ਇਨਕਲਾਬ' ਸ਼ਬਦ ਨੂੰ ਪ੍ਰਚਲਿਤ ਕੀਤਾ?",
+   "options": [
+    "ਐਡਵਰਡ ਗਿਬਨ",
+    "ਥਾਮਸ ਕਾਰਲਾਈਲ",
+    "ਐਡਮੰਡ ਬਰਕ",
+    "ਅਰਨੋਲਡ ਟੋਇਨਬੀ"
+   ],
+   "explanation": "ਉਸ ਨੇ ਆਕਸਫੋਰਡ ਦੇ ਆਪਣੇ ਭਾਸ਼ਣਾਂ ਵਿੱਚ ਇਸ ਨੂੰ ਵਰਤਿਆ, ਜੋ 1884 ਵਿੱਚ ਛਪੇ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP005-Q904",
+  "cpId": "WHI-001-CP005",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "How did the Industrial Revolution in Britain harm Indian weavers?",
+   "options": [
+    "Cheap machine-made cloth filled the market",
+    "Indian cotton stopped growing",
+    "Weavers were moved to London",
+    "Britain banned machines in India"
+   ],
+   "explanation": "Cloth from British mills was cheaper, and Indian cloth faced high duties in Britain."
+  },
+  "hi": {
+   "stem": "ब्रिटेन की औद्योगिक क्रांति से भारतीय बुनकरों को हानि कैसे हुई?",
+   "options": [
+    "बाज़ार मशीन के सस्ते कपड़े से भर गया",
+    "भारत में कपास उगना बंद हो गया",
+    "बुनकरों को लंदन भेज दिया गया",
+    "ब्रिटेन ने भारत में मशीनें रोक दीं"
+   ],
+   "explanation": "ब्रिटिश मिलों का कपड़ा सस्ता था और ब्रिटेन में भारतीय कपड़े पर भारी शुल्क लगता था।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਿਟੇਨ ਦੇ ਉਦਯੋਗਿਕ ਇਨਕਲਾਬ ਨਾਲ ਭਾਰਤੀ ਜੁਲਾਹਿਆਂ ਨੂੰ ਨੁਕਸਾਨ ਕਿਵੇਂ ਹੋਇਆ?",
+   "options": [
+    "ਮੰਡੀ ਮਸ਼ੀਨੀ ਸਸਤੇ ਕੱਪੜੇ ਨਾਲ ਭਰ ਗਈ",
+    "ਭਾਰਤ ਵਿੱਚ ਕਪਾਹ ਉੱਗਣੀ ਬੰਦ ਹੋ ਗਈ",
+    "ਜੁਲਾਹਿਆਂ ਨੂੰ ਲੰਡਨ ਭੇਜ ਦਿੱਤਾ ਗਿਆ",
+    "ਬ੍ਰਿਟੇਨ ਨੇ ਭਾਰਤ ਵਿੱਚ ਮਸ਼ੀਨਾਂ ਰੋਕ ਦਿੱਤੀਆਂ"
+   ],
+   "explanation": "ਬ੍ਰਿਟਿਸ਼ ਮਿੱਲਾਂ ਦਾ ਕੱਪੜਾ ਸਸਤਾ ਸੀ ਅਤੇ ਬ੍ਰਿਟੇਨ ਵਿੱਚ ਭਾਰਤੀ ਕੱਪੜੇ ਉੱਤੇ ਭਾਰੀ ਮਹਿਸੂਲ ਲੱਗਦਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP005-Q905",
+  "cpId": "WHI-001-CP005",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which inventor and invention pair is NOT correct?",
+   "options": [
+    "John Kay – flying shuttle",
+    "James Watt – spinning jenny",
+    "Edmund Cartwright – power loom",
+    "Eli Whitney – cotton gin"
+   ],
+   "explanation": "James Hargreaves made the spinning jenny. James Watt improved the steam engine."
+  },
+  "hi": {
+   "stem": "आविष्कारक और आविष्कार का कौन-सा जोड़ा सही नहीं है?",
+   "options": [
+    "जॉन के – फ्लाइंग शटल",
+    "जेम्स वाट – स्पिनिंग जेनी",
+    "एडमंड कार्टराइट – पावर लूम",
+    "एली व्हिटनी – कॉटन जिन"
+   ],
+   "explanation": "स्पिनिंग जेनी जेम्स हारग्रीव्स ने बनाई। जेम्स वाट ने भाप के इंजन को सुधारा।"
+  },
+  "pa": {
+   "stem": "ਖੋਜੀ ਅਤੇ ਕਾਢ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਜੌਨ ਕੇਅ – ਫਲਾਇੰਗ ਸ਼ਟਲ",
+    "ਜੇਮਜ਼ ਵਾਟ – ਸਪਿਨਿੰਗ ਜੈਨੀ",
+    "ਐਡਮੰਡ ਕਾਰਟਰਾਈਟ – ਪਾਵਰ ਲੂਮ",
+    "ਏਲੀ ਵਿਟਨੀ – ਕੌਟਨ ਜਿੰਨ"
+   ],
+   "explanation": "ਸਪਿਨਿੰਗ ਜੈਨੀ ਜੇਮਜ਼ ਹਾਰਗ੍ਰੀਵਜ਼ ਨੇ ਬਣਾਈ। ਜੇਮਜ਼ ਵਾਟ ਨੇ ਭਾਫ਼ ਦੇ ਇੰਜਣ ਵਿੱਚ ਸੁਧਾਰ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP005-Q906",
+  "cpId": "WHI-001-CP005",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Assertion (A): Many people moved from villages to towns during the Industrial Revolution in Britain.\nReason (R): New factories in towns gave jobs, while enclosure took away common land.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "Towns such as Manchester grew very fast in this period."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): ब्रिटेन की औद्योगिक क्रांति में बहुत लोग गाँवों से नगरों में आए।\nकारण (R): नगरों के नए कारखानों में काम मिला और बाड़ाबंदी से गाँव की साझी भूमि छिन गई।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "इस समय मैनचेस्टर जैसे नगर बहुत तेज़ी से बढ़े।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਬ੍ਰਿਟੇਨ ਦੇ ਉਦਯੋਗਿਕ ਇਨਕਲਾਬ ਵਿੱਚ ਬਹੁਤ ਲੋਕ ਪਿੰਡਾਂ ਤੋਂ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਆਏ।\nਕਾਰਨ (R): ਸ਼ਹਿਰਾਂ ਦੇ ਨਵੇਂ ਕਾਰਖ਼ਾਨਿਆਂ ਵਿੱਚ ਕੰਮ ਮਿਲਿਆ ਅਤੇ ਵਾੜਬੰਦੀ ਨਾਲ ਪਿੰਡ ਦੀ ਸਾਂਝੀ ਜ਼ਮੀਨ ਖੁੱਸ ਗਈ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਸਮੇਂ ਮੈਨਚੈਸਟਰ ਵਰਗੇ ਸ਼ਹਿਰ ਬਹੁਤ ਤੇਜ਼ੀ ਨਾਲ ਵਧੇ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP006-Q901",
+  "cpId": "WHI-001-CP006",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which leader and role in Italian unification is correctly matched?",
+   "options": [
+    "Garibaldi – the sword",
+    "Victor Emmanuel II – the soul",
+    "Mazzini – the sword",
+    "Cavour – the soul"
+   ],
+   "explanation": "Mazzini is called the soul, Cavour the brain and Garibaldi the sword of Italian unification."
+  },
+  "hi": {
+   "stem": "इटली के एकीकरण में नेता और भूमिका का कौन-सा जोड़ा सही है?",
+   "options": [
+    "गैरीबाल्डी – तलवार",
+    "विक्टर इमैनुएल द्वितीय – आत्मा",
+    "मैत्सिनी – तलवार",
+    "कावूर – आत्मा"
+   ],
+   "explanation": "मैत्सिनी को आत्मा, कावूर को मस्तिष्क और गैरीबाल्डी को इटली के एकीकरण की तलवार कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਇਟਲੀ ਦੇ ਏਕੀਕਰਨ ਵਿੱਚ ਆਗੂ ਅਤੇ ਭੂਮਿਕਾ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਗੈਰੀਬਾਲਡੀ – ਤਲਵਾਰ",
+    "ਵਿਕਟਰ ਇਮੈਨੁਅਲ ਦੂਜਾ – ਰੂਹ",
+    "ਮੈਜ਼ੀਨੀ – ਤਲਵਾਰ",
+    "ਕਾਵੂਰ – ਰੂਹ"
+   ],
+   "explanation": "ਮੈਜ਼ੀਨੀ ਨੂੰ ਰੂਹ, ਕਾਵੂਰ ਨੂੰ ਦਿਮਾਗ਼ ਅਤੇ ਗੈਰੀਬਾਲਡੀ ਨੂੰ ਇਟਲੀ ਦੇ ਏਕੀਕਰਨ ਦੀ ਤਲਵਾਰ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP006-Q902",
+  "cpId": "WHI-001-CP006",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What was the main cause of the American Civil War?",
+   "options": [
+    "The right of women to vote",
+    "The dispute over slavery",
+    "War with Mexico",
+    "A tax on tea"
+   ],
+   "explanation": "The southern States wanted to keep slavery and left the Union after Lincoln was elected."
+  },
+  "hi": {
+   "stem": "अमेरिकी गृहयुद्ध का मुख्य कारण क्या था?",
+   "options": [
+    "महिलाओं का मताधिकार",
+    "दास प्रथा पर विवाद",
+    "मेक्सिको से युद्ध",
+    "चाय पर लगा कर"
+   ],
+   "explanation": "दक्षिणी राज्य दास प्रथा रखना चाहते थे और लिंकन के चुने जाने पर संघ से अलग हो गए।"
+  },
+  "pa": {
+   "stem": "ਅਮਰੀਕੀ ਘਰੇਲੂ ਜੰਗ ਦਾ ਮੁੱਖ ਕਾਰਨ ਕੀ ਸੀ?",
+   "options": [
+    "ਔਰਤਾਂ ਦਾ ਵੋਟ ਦਾ ਹੱਕ",
+    "ਗ਼ੁਲਾਮੀ ਪ੍ਰਥਾ ਦਾ ਝਗੜਾ",
+    "ਮੈਕਸੀਕੋ ਨਾਲ ਜੰਗ",
+    "ਚਾਹ ਉੱਤੇ ਲੱਗਾ ਕਰ"
+   ],
+   "explanation": "ਦੱਖਣੀ ਰਾਜ ਗ਼ੁਲਾਮੀ ਪ੍ਰਥਾ ਰੱਖਣਾ ਚਾਹੁੰਦੇ ਸਨ ਅਤੇ ਲਿੰਕਨ ਦੇ ਚੁਣੇ ਜਾਣ ਉੱਤੇ ਸੰਘ ਤੋਂ ਵੱਖ ਹੋ ਗਏ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP006-Q903",
+  "cpId": "WHI-001-CP006",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which wars, in correct order, did Prussia fight to unite Germany?",
+   "options": [
+    "Denmark → France → Austria",
+    "France → Denmark → Austria",
+    "Austria → France → Denmark",
+    "Denmark → Austria → France"
+   ],
+   "explanation": "These wars were fought in 1864, 1866 and 1870–71."
+  },
+  "hi": {
+   "stem": "जर्मनी के एकीकरण के लिए प्रशा के युद्धों का सही क्रम कौन-सा है?",
+   "options": [
+    "डेनमार्क → फ्रांस → ऑस्ट्रिया",
+    "फ्रांस → डेनमार्क → ऑस्ट्रिया",
+    "ऑस्ट्रिया → फ्रांस → डेनमार्क",
+    "डेनमार्क → ऑस्ट्रिया → फ्रांस"
+   ],
+   "explanation": "ये युद्ध 1864, 1866 और 1870–71 में हुए।"
+  },
+  "pa": {
+   "stem": "ਜਰਮਨੀ ਦੇ ਏਕੀਕਰਨ ਲਈ ਪ੍ਰਸ਼ੀਆ ਦੀਆਂ ਜੰਗਾਂ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਡੈਨਮਾਰਕ → ਫ਼ਰਾਂਸ → ਆਸਟਰੀਆ",
+    "ਫ਼ਰਾਂਸ → ਡੈਨਮਾਰਕ → ਆਸਟਰੀਆ",
+    "ਆਸਟਰੀਆ → ਫ਼ਰਾਂਸ → ਡੈਨਮਾਰਕ",
+    "ਡੈਨਮਾਰਕ → ਆਸਟਰੀਆ → ਫ਼ਰਾਂਸ"
+   ],
+   "explanation": "ਇਹ ਜੰਗਾਂ 1864, 1866 ਅਤੇ 1870–71 ਵਿੱਚ ਹੋਈਆਂ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP007-Q901",
+  "cpId": "WHI-001-CP007",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Who became President of the Republic of China in 1912 after Sun Yat-sen stepped down?",
+   "options": [
+    "Zhou Enlai",
+    "Chiang Kai-shek",
+    "Yuan Shikai",
+    "Mao Zedong"
+   ],
+   "explanation": "Sun was provisional President for a few weeks. Yuan controlled the northern army."
+  },
+  "hi": {
+   "stem": "1912 में सुन यात-सेन के हटने पर चीन गणराज्य का राष्ट्रपति कौन बना?",
+   "options": [
+    "झोउ एनलाई",
+    "च्यांग काई-शेक",
+    "युआन शिकाई",
+    "माओ त्से-तुंग"
+   ],
+   "explanation": "सुन कुछ सप्ताह अस्थायी राष्ट्रपति रहे। उत्तरी सेना युआन के हाथ में थी।"
+  },
+  "pa": {
+   "stem": "1912 ਵਿੱਚ ਸੁਨ ਯਾਤ-ਸੇਨ ਦੇ ਹਟਣ ਉੱਤੇ ਚੀਨ ਗਣਰਾਜ ਦਾ ਰਾਸ਼ਟਰਪਤੀ ਕੌਣ ਬਣਿਆ?",
+   "options": [
+    "ਝੋਊ ਐਨਲਾਈ",
+    "ਚਿਆਂਗ ਕਾਈ-ਸ਼ੇਕ",
+    "ਯੁਆਨ ਸ਼ਿਕਾਈ",
+    "ਮਾਓ ਜ਼ੇਦੋਂਗ"
+   ],
+   "explanation": "ਸੁਨ ਕੁਝ ਹਫ਼ਤੇ ਅਸਥਾਈ ਰਾਸ਼ਟਰਪਤੀ ਰਿਹਾ। ਉੱਤਰੀ ਫ਼ੌਜ ਯੁਆਨ ਦੇ ਹੱਥ ਵਿੱਚ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP007-Q902",
+  "cpId": "WHI-001-CP007",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Why did Britain sell opium to China?",
+   "options": [
+    "To buy Chinese cotton mills",
+    "To help Chinese hospitals",
+    "To please the Qing emperor",
+    "To pay for Chinese tea and silk"
+   ],
+   "explanation": "The opium was grown in India. Its sale brought back the silver Britain spent on tea."
+  },
+  "hi": {
+   "stem": "ब्रिटेन चीन को अफीम क्यों बेचता था?",
+   "options": [
+    "चीन की सूती मिलें खरीदने के लिए",
+    "चीनी अस्पतालों की मदद के लिए",
+    "चिंग सम्राट को खुश करने के लिए",
+    "चीनी चाय और रेशम का दाम चुकाने के लिए"
+   ],
+   "explanation": "अफीम भारत में उगाई जाती थी। इसकी बिक्री से चाय पर खर्च हुई चाँदी लौट आती थी।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਿਟੇਨ ਚੀਨ ਨੂੰ ਅਫ਼ੀਮ ਕਿਉਂ ਵੇਚਦਾ ਸੀ?",
+   "options": [
+    "ਚੀਨ ਦੀਆਂ ਸੂਤੀ ਮਿੱਲਾਂ ਖ਼ਰੀਦਣ ਲਈ",
+    "ਚੀਨੀ ਹਸਪਤਾਲਾਂ ਦੀ ਮਦਦ ਲਈ",
+    "ਚਿੰਗ ਬਾਦਸ਼ਾਹ ਨੂੰ ਖ਼ੁਸ਼ ਕਰਨ ਲਈ",
+    "ਚੀਨੀ ਚਾਹ ਅਤੇ ਰੇਸ਼ਮ ਦਾ ਮੁੱਲ ਤਾਰਨ ਲਈ"
+   ],
+   "explanation": "ਅਫ਼ੀਮ ਭਾਰਤ ਵਿੱਚ ਉਗਾਈ ਜਾਂਦੀ ਸੀ। ਇਸ ਦੀ ਵਿਕਰੀ ਨਾਲ ਚਾਹ ਉੱਤੇ ਖ਼ਰਚੀ ਚਾਂਦੀ ਵਾਪਸ ਆ ਜਾਂਦੀ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP007-Q903",
+  "cpId": "WHI-001-CP007",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Why did industrial nations of Europe want colonies in the 19th century?",
+   "options": [
+    "To spread Asian languages",
+    "For raw materials and markets",
+    "To learn farming methods",
+    "To reduce their armies"
+   ],
+   "explanation": "Factories needed cotton, rubber and minerals, and also buyers for their goods."
+  },
+  "hi": {
+   "stem": "19वीं शताब्दी में यूरोप के औद्योगिक देश उपनिवेश क्यों चाहते थे?",
+   "options": [
+    "एशियाई भाषाएँ फैलाने के लिए",
+    "कच्चे माल और बाज़ार के लिए",
+    "खेती के तरीके सीखने के लिए",
+    "अपनी सेना घटाने के लिए"
+   ],
+   "explanation": "कारखानों को कपास, रबर और खनिज चाहिए थे तथा माल के खरीदार भी।"
+  },
+  "pa": {
+   "stem": "19ਵੀਂ ਸਦੀ ਵਿੱਚ ਯੂਰਪ ਦੇ ਉਦਯੋਗਿਕ ਦੇਸ਼ ਬਸਤੀਆਂ ਕਿਉਂ ਚਾਹੁੰਦੇ ਸਨ?",
+   "options": [
+    "ਏਸ਼ੀਆਈ ਭਾਸ਼ਾਵਾਂ ਫੈਲਾਉਣ ਲਈ",
+    "ਕੱਚੇ ਮਾਲ ਅਤੇ ਮੰਡੀਆਂ ਲਈ",
+    "ਖੇਤੀ ਦੇ ਢੰਗ ਸਿੱਖਣ ਲਈ",
+    "ਆਪਣੀ ਫ਼ੌਜ ਘਟਾਉਣ ਲਈ"
+   ],
+   "explanation": "ਕਾਰਖ਼ਾਨਿਆਂ ਨੂੰ ਕਪਾਹ, ਰਬੜ ਅਤੇ ਖਣਿਜ ਚਾਹੀਦੇ ਸਨ ਅਤੇ ਮਾਲ ਦੇ ਖ਼ਰੀਦਦਾਰ ਵੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP007-Q904",
+  "cpId": "WHI-001-CP007",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Why did Japan's win over Russia in 1905 excite people in India?",
+   "options": [
+    "Russia had ruled a part of India",
+    "Japan had promised to free India",
+    "An Asian country had beaten a European power",
+    "Japan was a colony of Britain"
+   ],
+   "explanation": "It showed that European rulers were not unbeatable and gave hope to nationalists."
+  },
+  "hi": {
+   "stem": "1905 में रूस पर जापान की जीत से भारत के लोग उत्साहित क्यों हुए?",
+   "options": [
+    "रूस भारत के एक भाग पर राज करता था",
+    "जापान ने भारत को आज़ाद कराने का वादा किया था",
+    "एक एशियाई देश ने यूरोपीय शक्ति को हराया था",
+    "जापान ब्रिटेन का उपनिवेश था"
+   ],
+   "explanation": "इससे लगा कि यूरोपीय शासक अजेय नहीं हैं और राष्ट्रवादियों को आशा मिली।"
+  },
+  "pa": {
+   "stem": "1905 ਵਿੱਚ ਰੂਸ ਉੱਤੇ ਜਪਾਨ ਦੀ ਜਿੱਤ ਨਾਲ ਭਾਰਤ ਦੇ ਲੋਕਾਂ ਵਿੱਚ ਜੋਸ਼ ਕਿਉਂ ਆਇਆ?",
+   "options": [
+    "ਰੂਸ ਭਾਰਤ ਦੇ ਇੱਕ ਹਿੱਸੇ ਉੱਤੇ ਰਾਜ ਕਰਦਾ ਸੀ",
+    "ਜਪਾਨ ਨੇ ਭਾਰਤ ਨੂੰ ਆਜ਼ਾਦ ਕਰਾਉਣ ਦਾ ਵਾਅਦਾ ਕੀਤਾ ਸੀ",
+    "ਇੱਕ ਏਸ਼ੀਆਈ ਦੇਸ਼ ਨੇ ਯੂਰਪੀ ਤਾਕਤ ਨੂੰ ਹਰਾਇਆ ਸੀ",
+    "ਜਪਾਨ ਬ੍ਰਿਟੇਨ ਦੀ ਬਸਤੀ ਸੀ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਲੱਗਾ ਕਿ ਯੂਰਪੀ ਹਾਕਮ ਹਰਾਏ ਜਾ ਸਕਦੇ ਹਨ ਅਤੇ ਦੇਸ਼-ਭਗਤਾਂ ਨੂੰ ਆਸ ਮਿਲੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP007-Q905",
+  "cpId": "WHI-001-CP007",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Assertion (A): Thailand was a colony of France.\nReason (R): Thailand lay between British Burma and French Indochina.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "Thailand (Siam) was never colonised. It stayed as a buffer between the two powers."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): थाईलैंड फ्रांस का उपनिवेश था।\nकारण (R): थाईलैंड ब्रिटिश बर्मा और फ्रांसीसी इंडोचीन के बीच था।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "थाईलैंड (स्याम) कभी उपनिवेश नहीं बना। वह दोनों शक्तियों के बीच का देश बना रहा।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਥਾਈਲੈਂਡ ਫ਼ਰਾਂਸ ਦੀ ਬਸਤੀ ਸੀ।\nਕਾਰਨ (R): ਥਾਈਲੈਂਡ ਬ੍ਰਿਟਿਸ਼ ਬਰਮਾ ਅਤੇ ਫ਼ਰਾਂਸੀਸੀ ਹਿੰਦ-ਚੀਨ ਦੇ ਵਿਚਕਾਰ ਸੀ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਥਾਈਲੈਂਡ (ਸਿਆਮ) ਕਦੇ ਬਸਤੀ ਨਹੀਂ ਬਣਿਆ। ਉਹ ਦੋਵਾਂ ਤਾਕਤਾਂ ਵਿਚਕਾਰਲਾ ਦੇਸ਼ ਬਣਿਆ ਰਿਹਾ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP008-Q901",
+  "cpId": "WHI-001-CP008",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which French Prime Minister, called 'the Tiger', led France at the Paris Peace Conference?",
+   "options": [
+    "Georges Clemenceau",
+    "Philippe Pétain",
+    "Charles de Gaulle",
+    "Napoleon III"
+   ],
+   "explanation": "He wanted a harsh peace so that Germany could not attack France again."
+  },
+  "hi": {
+   "stem": "'टाइगर' कहलाने वाले किस फ्रांसीसी प्रधानमंत्री ने पेरिस शांति सम्मेलन में फ्रांस का नेतृत्व किया?",
+   "options": [
+    "जॉर्ज क्लेमेंसो",
+    "फिलिप पेतां",
+    "चार्ल्स द गॉल",
+    "नेपोलियन तृतीय"
+   ],
+   "explanation": "वे कड़ी शर्तें चाहते थे ताकि जर्मनी फिर फ्रांस पर हमला न कर सके।"
+  },
+  "pa": {
+   "stem": "'ਟਾਈਗਰ' ਕਹਾਉਣ ਵਾਲੇ ਕਿਸ ਫ਼ਰਾਂਸੀਸੀ ਪ੍ਰਧਾਨ ਮੰਤਰੀ ਨੇ ਪੈਰਿਸ ਅਮਨ ਕਾਨਫ਼ਰੰਸ ਵਿੱਚ ਫ਼ਰਾਂਸ ਦੀ ਅਗਵਾਈ ਕੀਤੀ?",
+   "options": [
+    "ਜੌਰਜ ਕਲੇਮੈਂਸੋ",
+    "ਫਿਲਿਪ ਪੇਤਾਂ",
+    "ਚਾਰਲਸ ਦ ਗੌਲ",
+    "ਨੈਪੋਲੀਅਨ ਤੀਜਾ"
+   ],
+   "explanation": "ਉਹ ਸਖ਼ਤ ਸ਼ਰਤਾਂ ਚਾਹੁੰਦਾ ਸੀ ਤਾਂ ਜੋ ਜਰਮਨੀ ਮੁੜ ਫ਼ਰਾਂਸ ਉੱਤੇ ਹਮਲਾ ਨਾ ਕਰ ਸਕੇ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP008-Q902",
+  "cpId": "WHI-001-CP008",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which was NOT a cause of the First World War?",
+   "options": [
+    "Secret alliances",
+    "The arms race",
+    "Rivalry for colonies",
+    "The rise of Hitler"
+   ],
+   "explanation": "Hitler came to power in 1933. His rise is a cause of the Second World War."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सा प्रथम विश्व युद्ध का कारण नहीं था?",
+   "options": [
+    "गुप्त संधियाँ",
+    "हथियारों की होड़",
+    "उपनिवेशों की होड़",
+    "हिटलर का उदय"
+   ],
+   "explanation": "हिटलर 1933 में सत्ता में आया। उसका उदय द्वितीय विश्व युद्ध का कारण है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਦਾ ਕਾਰਨ ਨਹੀਂ ਸੀ?",
+   "options": [
+    "ਗੁਪਤ ਸੰਧੀਆਂ",
+    "ਹਥਿਆਰਾਂ ਦੀ ਦੌੜ",
+    "ਬਸਤੀਆਂ ਲਈ ਮੁਕਾਬਲਾ",
+    "ਹਿਟਲਰ ਦਾ ਉਭਾਰ"
+   ],
+   "explanation": "ਹਿਟਲਰ 1933 ਵਿੱਚ ਸੱਤਾ ਵਿੱਚ ਆਇਆ। ਉਸ ਦਾ ਉਭਾਰ ਦੂਜੀ ਵਿਸ਼ਵ ਜੰਗ ਦਾ ਕਾਰਨ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP008-Q903",
+  "cpId": "WHI-001-CP008",
+  "questionFamily": "exam-style",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What does the Russian word 'soviet' mean?",
+   "options": [
+    "Army",
+    "Factory",
+    "Council",
+    "Freedom"
+   ],
+   "explanation": "Soviets were councils of workers, soldiers and peasants."
+  },
+  "hi": {
+   "stem": "रूसी शब्द 'सोवियत' का क्या अर्थ है?",
+   "options": [
+    "सेना",
+    "कारखाना",
+    "परिषद",
+    "स्वतंत्रता"
+   ],
+   "explanation": "सोवियत मज़दूरों, सैनिकों और किसानों की परिषदें थीं।"
+  },
+  "pa": {
+   "stem": "ਰੂਸੀ ਸ਼ਬਦ 'ਸੋਵੀਅਤ' ਦਾ ਕੀ ਅਰਥ ਹੈ?",
+   "options": [
+    "ਫ਼ੌਜ",
+    "ਕਾਰਖ਼ਾਨਾ",
+    "ਸਭਾ",
+    "ਆਜ਼ਾਦੀ"
+   ],
+   "explanation": "ਸੋਵੀਅਤ ਮਜ਼ਦੂਰਾਂ, ਫ਼ੌਜੀਆਂ ਅਤੇ ਕਿਸਾਨਾਂ ਦੀਆਂ ਸਭਾਵਾਂ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP008-Q904",
+  "cpId": "WHI-001-CP008",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "How did the Bolsheviks differ from the Mensheviks?",
+   "options": [
+    "They wanted the Tsar to stay in power",
+    "They wanted a small party of trained revolutionaries",
+    "They were against any revolution",
+    "They were a party of landlords"
+   ],
+   "explanation": "The Mensheviks wanted a party open to all. The Russian Social Democratic Party split on this in 1903."
+  },
+  "hi": {
+   "stem": "बोल्शेविक मेंशेविकों से किस बात में अलग थे?",
+   "options": [
+    "वे चाहते थे कि जार सत्ता में बना रहे",
+    "वे प्रशिक्षित क्रांतिकारियों का छोटा दल चाहते थे",
+    "वे हर प्रकार की क्रांति के विरुद्ध थे",
+    "वे बड़े ज़मींदारों का दल थे"
+   ],
+   "explanation": "मेंशेविक सबके लिए खुला दल चाहते थे। 1903 में रूसी दल इसी पर बँट गया।"
+  },
+  "pa": {
+   "stem": "ਬੋਲਸ਼ੇਵਿਕ ਮੈਨਸ਼ੇਵਿਕਾਂ ਤੋਂ ਕਿਸ ਗੱਲ ਵਿੱਚ ਵੱਖਰੇ ਸਨ?",
+   "options": [
+    "ਉਹ ਚਾਹੁੰਦੇ ਸਨ ਕਿ ਜ਼ਾਰ ਸੱਤਾ ਵਿੱਚ ਰਹੇ",
+    "ਉਹ ਸਿੱਖੇ ਇਨਕਲਾਬੀਆਂ ਦੀ ਛੋਟੀ ਪਾਰਟੀ ਚਾਹੁੰਦੇ ਸਨ",
+    "ਉਹ ਹਰ ਕਿਸਮ ਦੇ ਇਨਕਲਾਬ ਦੇ ਵਿਰੁੱਧ ਸਨ",
+    "ਉਹ ਵੱਡੇ ਜ਼ਿਮੀਂਦਾਰਾਂ ਦੀ ਪਾਰਟੀ ਸਨ"
+   ],
+   "explanation": "ਮੈਨਸ਼ੇਵਿਕ ਸਭ ਲਈ ਖੁੱਲ੍ਹੀ ਪਾਰਟੀ ਚਾਹੁੰਦੇ ਸਨ। 1903 ਵਿੱਚ ਰੂਸੀ ਪਾਰਟੀ ਇਸੇ ਗੱਲ ਉੱਤੇ ਵੰਡੀ ਗਈ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP008-Q905",
+  "cpId": "WHI-001-CP008",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which treaty and country pair after the First World War is NOT correct?",
+   "options": [
+    "Trianon – Bulgaria",
+    "Saint-Germain – Austria",
+    "Sèvres – Ottoman Turkey",
+    "Versailles – Germany"
+   ],
+   "explanation": "Trianon was signed with Hungary. Bulgaria signed the Treaty of Neuilly."
+  },
+  "hi": {
+   "stem": "प्रथम विश्व युद्ध के बाद संधि और देश का कौन-सा जोड़ा सही नहीं है?",
+   "options": [
+    "त्रियानों – बुल्गारिया",
+    "सेंट जर्मेन – ऑस्ट्रिया",
+    "सेव्र – उस्मानी तुर्की",
+    "वर्साय – जर्मनी"
+   ],
+   "explanation": "त्रियानों की संधि हंगरी से हुई। बुल्गारिया ने न्यूली की संधि की।"
+  },
+  "pa": {
+   "stem": "ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਤੋਂ ਬਾਅਦ ਸੰਧੀ ਅਤੇ ਦੇਸ਼ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਤ੍ਰਿਆਨੋਂ – ਬੁਲਗਾਰੀਆ",
+    "ਸੇਂਟ ਜਰਮੇਨ – ਆਸਟਰੀਆ",
+    "ਸੇਵਰ – ਉਸਮਾਨੀ ਤੁਰਕੀ",
+    "ਵਰਸਾਈ – ਜਰਮਨੀ"
+   ],
+   "explanation": "ਤ੍ਰਿਆਨੋਂ ਦੀ ਸੰਧੀ ਹੰਗਰੀ ਨਾਲ ਹੋਈ। ਬੁਲਗਾਰੀਆ ਨੇ ਨਿਊਈ ਦੀ ਸੰਧੀ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP008-Q906",
+  "cpId": "WHI-001-CP008",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Assertion (A): The First World War quickly spread across Europe in 1914.\nReason (R): The big powers were tied to one another by alliances.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "When Austria-Hungary attacked Serbia, allies on both sides joined in within days."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): 1914 में प्रथम विश्व युद्ध जल्दी ही पूरे यूरोप में फैल गया।\nकारण (R): बड़ी शक्तियाँ गठबंधनों से आपस में बँधी थीं।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "ऑस्ट्रिया-हंगरी के सर्बिया पर हमले के कुछ ही दिनों में दोनों ओर के साथी युद्ध में आ गए।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): 1914 ਵਿੱਚ ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਛੇਤੀ ਹੀ ਸਾਰੇ ਯੂਰਪ ਵਿੱਚ ਫੈਲ ਗਈ।\nਕਾਰਨ (R): ਵੱਡੀਆਂ ਤਾਕਤਾਂ ਗੱਠਜੋੜਾਂ ਨਾਲ ਆਪਸ ਵਿੱਚ ਬੱਝੀਆਂ ਹੋਈਆਂ ਸਨ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਆਸਟਰੀਆ-ਹੰਗਰੀ ਦੇ ਸਰਬੀਆ ਉੱਤੇ ਹਮਲੇ ਤੋਂ ਕੁਝ ਹੀ ਦਿਨਾਂ ਵਿੱਚ ਦੋਵੇਂ ਪਾਸਿਆਂ ਦੇ ਸਾਥੀ ਜੰਗ ਵਿੱਚ ਆ ਗਏ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP008-Q907",
+  "cpId": "WHI-001-CP008",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Assertion (A): Russia left the First World War in 1918.\nReason (R): Russia left because it had won the war.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "The new Bolshevik government wanted peace and signed the Treaty of Brest-Litovsk, giving up much land."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): रूस 1918 में प्रथम विश्व युद्ध से बाहर हो गया।\nकारण (R): रूस इसलिए बाहर हुआ क्योंकि वह युद्ध जीत चुका था।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "नई बोल्शेविक सरकार शांति चाहती थी। उसने ब्रेस्ट-लितोव्स्क की संधि की और बहुत भूमि छोड़ी।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਰੂਸ 1918 ਵਿੱਚ ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ ਤੋਂ ਬਾਹਰ ਹੋ ਗਿਆ।\nਕਾਰਨ (R): ਰੂਸ ਇਸ ਲਈ ਬਾਹਰ ਹੋਇਆ ਕਿਉਂਕਿ ਉਹ ਜੰਗ ਜਿੱਤ ਚੁੱਕਾ ਸੀ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਨਵੀਂ ਬੋਲਸ਼ੇਵਿਕ ਸਰਕਾਰ ਅਮਨ ਚਾਹੁੰਦੀ ਸੀ। ਉਸ ਨੇ ਬ੍ਰੈਸਟ-ਲਿਤੋਵਸਕ ਦੀ ਸੰਧੀ ਕੀਤੀ ਅਤੇ ਬਹੁਤ ਜ਼ਮੀਨ ਛੱਡੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP009-Q901",
+  "cpId": "WHI-001-CP009",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "How did the Great Depression help Hitler gain power?",
+   "options": [
+    "It ended the Treaty of Versailles",
+    "It brought back the Kaiser",
+    "Jobless Germans turned to his promises",
+    "It made Germany very rich"
+   ],
+   "explanation": "About six million Germans were out of work by 1932, and the Nazi vote rose sharply."
+  },
+  "hi": {
+   "stem": "महामंदी से हिटलर को सत्ता पाने में कैसे मदद मिली?",
+   "options": [
+    "इससे वर्साय की संधि समाप्त हो गई",
+    "इससे कैसर वापस आ गया",
+    "बेरोज़गार जर्मन उसके वादों की ओर मुड़े",
+    "इससे जर्मनी बहुत धनी हो गया"
+   ],
+   "explanation": "1932 तक लगभग साठ लाख जर्मन बेरोज़गार थे और नाज़ी मत तेज़ी से बढ़े।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਂਮੰਦੀ ਨਾਲ ਹਿਟਲਰ ਨੂੰ ਸੱਤਾ ਲੈਣ ਵਿੱਚ ਕਿਵੇਂ ਮਦਦ ਮਿਲੀ?",
+   "options": [
+    "ਇਸ ਨਾਲ ਵਰਸਾਈ ਦੀ ਸੰਧੀ ਖ਼ਤਮ ਹੋ ਗਈ",
+    "ਇਸ ਨਾਲ ਕੈਸਰ ਵਾਪਸ ਆ ਗਿਆ",
+    "ਬੇਰੁਜ਼ਗਾਰ ਜਰਮਨ ਉਸ ਦੇ ਵਾਅਦਿਆਂ ਵੱਲ ਮੁੜੇ",
+    "ਇਸ ਨਾਲ ਜਰਮਨੀ ਬਹੁਤ ਅਮੀਰ ਹੋ ਗਿਆ"
+   ],
+   "explanation": "1932 ਤੱਕ ਲਗਭਗ ਸੱਠ ਲੱਖ ਜਰਮਨ ਬੇਰੁਜ਼ਗਾਰ ਸਨ ਅਤੇ ਨਾਜ਼ੀ ਵੋਟਾਂ ਤੇਜ਼ੀ ਨਾਲ ਵਧੀਆਂ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP009-Q902",
+  "cpId": "WHI-001-CP009",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What was the policy of appeasement?",
+   "options": [
+    "Breaking off all foreign trade",
+    "Giving in to demands to avoid war",
+    "Attacking an enemy without warning",
+    "Sharing colonies equally"
+   ],
+   "explanation": "Britain and France followed it towards Hitler. The Munich Agreement of 1938 is the best-known case."
+  },
+  "hi": {
+   "stem": "तुष्टीकरण की नीति क्या थी?",
+   "options": [
+    "सारा विदेशी व्यापार बंद कर देना",
+    "युद्ध टालने के लिए माँगें मान लेना",
+    "बिना चेतावनी शत्रु पर हमला करना",
+    "उपनिवेशों को बराबर बाँटना"
+   ],
+   "explanation": "ब्रिटेन और फ्रांस ने हिटलर के प्रति इसे अपनाया। 1938 का म्यूनिख समझौता इसका प्रसिद्ध उदाहरण है।"
+  },
+  "pa": {
+   "stem": "ਖ਼ੁਸ਼ ਰੱਖਣ (ਤੁਸ਼ਟੀਕਰਨ) ਦੀ ਨੀਤੀ ਕੀ ਸੀ?",
+   "options": [
+    "ਸਾਰਾ ਵਿਦੇਸ਼ੀ ਵਪਾਰ ਬੰਦ ਕਰ ਦੇਣਾ",
+    "ਜੰਗ ਟਾਲਣ ਲਈ ਮੰਗਾਂ ਮੰਨ ਲੈਣਾ",
+    "ਬਿਨਾਂ ਚਿਤਾਵਨੀ ਦੁਸ਼ਮਣ ਉੱਤੇ ਹਮਲਾ ਕਰਨਾ",
+    "ਬਸਤੀਆਂ ਨੂੰ ਬਰਾਬਰ ਵੰਡਣਾ"
+   ],
+   "explanation": "ਬ੍ਰਿਟੇਨ ਅਤੇ ਫ਼ਰਾਂਸ ਨੇ ਹਿਟਲਰ ਪ੍ਰਤੀ ਇਹ ਨੀਤੀ ਅਪਣਾਈ। 1938 ਦਾ ਮਿਊਨਿਖ ਸਮਝੌਤਾ ਇਸ ਦੀ ਮਸ਼ਹੂਰ ਉਦਾਹਰਨ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP009-Q903",
+  "cpId": "WHI-001-CP009",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Who was the first Secretary-General of the League of Nations?",
+   "options": [
+    "Eric Drummond",
+    "Woodrow Wilson",
+    "Trygve Lie",
+    "Joseph Avenol"
+   ],
+   "explanation": "Drummond, a British diplomat, served from 1920 to 1933."
+  },
+  "hi": {
+   "stem": "राष्ट्र संघ (लीग ऑफ नेशंस) का पहला महासचिव कौन था?",
+   "options": [
+    "एरिक ड्रमंड",
+    "वुडरो विल्सन",
+    "त्रिग्वे ली",
+    "जोसेफ एवेनोल"
+   ],
+   "explanation": "ब्रिटिश राजनयिक ड्रमंड 1920 से 1933 तक इस पद पर रहे।"
+  },
+  "pa": {
+   "stem": "ਰਾਸ਼ਟਰ ਸੰਘ (ਲੀਗ ਆਫ਼ ਨੇਸ਼ਨਜ਼) ਦਾ ਪਹਿਲਾ ਸਕੱਤਰ-ਜਨਰਲ ਕੌਣ ਸੀ?",
+   "options": [
+    "ਐਰਿਕ ਡਰੰਮੰਡ",
+    "ਵੁਡਰੋ ਵਿਲਸਨ",
+    "ਤ੍ਰਿਗਵੇ ਲੀ",
+    "ਜੋਜ਼ਫ਼ ਐਵੇਨੋਲ"
+   ],
+   "explanation": "ਬ੍ਰਿਟਿਸ਼ ਡਿਪਲੋਮੈਟ ਡਰੰਮੰਡ 1920 ਤੋਂ 1933 ਤੱਕ ਇਸ ਅਹੁਦੇ ਉੱਤੇ ਰਿਹਾ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP009-Q904",
+  "cpId": "WHI-001-CP009",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Assertion (A): Many Germans were angry with the Treaty of Versailles.\nReason (R): It blamed Germany for the war and made it pay heavy damages.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "Hitler used this anger to win support."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): बहुत से जर्मन वर्साय की संधि से नाराज़ थे।\nकारण (R): इसमें युद्ध का दोष जर्मनी पर डाला गया और उससे भारी हर्जाना लिया गया।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "हिटलर ने इस नाराज़गी से समर्थन पाया।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਬਹੁਤ ਸਾਰੇ ਜਰਮਨ ਵਰਸਾਈ ਦੀ ਸੰਧੀ ਤੋਂ ਨਾਰਾਜ਼ ਸਨ।\nਕਾਰਨ (R): ਇਸ ਵਿੱਚ ਜੰਗ ਦਾ ਦੋਸ਼ ਜਰਮਨੀ ਉੱਤੇ ਲਾਇਆ ਗਿਆ ਅਤੇ ਉਸ ਤੋਂ ਭਾਰੀ ਹਰਜਾਨਾ ਲਿਆ ਗਿਆ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਹਿਟਲਰ ਨੇ ਇਸ ਨਾਰਾਜ਼ਗੀ ਤੋਂ ਸਮਰਥਨ ਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP010-Q901",
+  "cpId": "WHI-001-CP010",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In the Battle of Britain of 1940, the fighting was mainly between which forces?",
+   "options": [
+    "Tank armies",
+    "Submarines",
+    "The two navies",
+    "The two air forces"
+   ],
+   "explanation": "The Royal Air Force stopped the German Luftwaffe, so Hitler put off his plan to invade."
+  },
+  "hi": {
+   "stem": "1940 का ब्रिटेन का युद्ध (बैटल ऑफ ब्रिटेन) मुख्यतः किनके बीच लड़ा गया?",
+   "options": [
+    "टैंक सेनाएँ",
+    "पनडुब्बियाँ",
+    "दोनों नौसेनाएँ",
+    "दोनों वायु सेनाएँ"
+   ],
+   "explanation": "ब्रिटिश वायु सेना ने जर्मन वायु सेना को रोका, इसलिए हिटलर ने आक्रमण की योजना टाल दी।"
+  },
+  "pa": {
+   "stem": "1940 ਦੀ ਬ੍ਰਿਟੇਨ ਦੀ ਲੜਾਈ (ਬੈਟਲ ਆਫ਼ ਬ੍ਰਿਟੇਨ) ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਨ੍ਹਾਂ ਵਿਚਕਾਰ ਲੜੀ ਗਈ?",
+   "options": [
+    "ਟੈਂਕ ਫ਼ੌਜਾਂ",
+    "ਪਣਡੁੱਬੀਆਂ",
+    "ਦੋਵੇਂ ਸਮੁੰਦਰੀ ਫ਼ੌਜਾਂ",
+    "ਦੋਵੇਂ ਹਵਾਈ ਫ਼ੌਜਾਂ"
+   ],
+   "explanation": "ਬ੍ਰਿਟਿਸ਼ ਹਵਾਈ ਫ਼ੌਜ ਨੇ ਜਰਮਨ ਹਵਾਈ ਫ਼ੌਜ ਨੂੰ ਰੋਕਿਆ, ਇਸ ਲਈ ਹਿਟਲਰ ਨੇ ਹਮਲੇ ਦੀ ਯੋਜਨਾ ਟਾਲ ਦਿੱਤੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP010-Q902",
+  "cpId": "WHI-001-CP010",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Why was the Battle of Stalingrad (1942–43) a turning point?",
+   "options": [
+    "A whole German army surrendered there",
+    "Hitler was captured there",
+    "Italy joined the Allies there",
+    "Japan left the war after it"
+   ],
+   "explanation": "After it, the German army in the east was mostly in retreat."
+  },
+  "hi": {
+   "stem": "स्टालिनग्राद का युद्ध (1942–43) निर्णायक मोड़ क्यों था?",
+   "options": [
+    "वहाँ एक पूरी जर्मन सेना ने आत्मसमर्पण किया",
+    "वहाँ हिटलर को पकड़ लिया गया",
+    "वहाँ इटली मित्र राष्ट्रों में मिल गया",
+    "इसके बाद जापान युद्ध से अलग हो गया"
+   ],
+   "explanation": "इसके बाद पूर्व में जर्मन सेना अधिकतर पीछे ही हटती रही।"
+  },
+  "pa": {
+   "stem": "ਸਟਾਲਿਨਗ੍ਰਾਦ ਦੀ ਲੜਾਈ (1942–43) ਫ਼ੈਸਲਾਕੁਨ ਮੋੜ ਕਿਉਂ ਸੀ?",
+   "options": [
+    "ਉੱਥੇ ਇੱਕ ਪੂਰੀ ਜਰਮਨ ਫ਼ੌਜ ਨੇ ਹਥਿਆਰ ਸੁੱਟੇ",
+    "ਉੱਥੇ ਹਿਟਲਰ ਨੂੰ ਫੜ ਲਿਆ ਗਿਆ",
+    "ਉੱਥੇ ਇਟਲੀ ਮਿੱਤਰ ਦੇਸ਼ਾਂ ਨਾਲ ਰਲ ਗਿਆ",
+    "ਇਸ ਤੋਂ ਬਾਅਦ ਜਪਾਨ ਜੰਗ ਤੋਂ ਵੱਖ ਹੋ ਗਿਆ"
+   ],
+   "explanation": "ਇਸ ਤੋਂ ਬਾਅਦ ਪੂਰਬ ਵਿੱਚ ਜਰਮਨ ਫ਼ੌਜ ਜ਼ਿਆਦਾਤਰ ਪਿੱਛੇ ਹੀ ਹਟਦੀ ਰਹੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP010-Q903",
+  "cpId": "WHI-001-CP010",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What was the American 'Lend-Lease' plan of 1941?",
+   "options": [
+    "Giving large loans to Germany",
+    "Sending war supplies to the Allies",
+    "Leasing ships to Japan",
+    "Renting out farm land to settlers"
+   ],
+   "explanation": "It let Britain, the Soviet Union and others get arms and food without paying at once."
+  },
+  "hi": {
+   "stem": "1941 की अमेरिकी 'लेंड-लीज़' योजना क्या थी?",
+   "options": [
+    "जर्मनी को बड़े ऋण देना",
+    "मित्र राष्ट्रों को युद्ध सामग्री देना",
+    "जापान को जहाज़ पट्टे पर देना",
+    "किसानों को भूमि किराये पर देना"
+   ],
+   "explanation": "इससे ब्रिटेन, सोवियत संघ आदि को तुरंत भुगतान किए बिना हथियार और भोजन मिला।"
+  },
+  "pa": {
+   "stem": "1941 ਦੀ ਅਮਰੀਕੀ 'ਲੈਂਡ-ਲੀਜ਼' ਯੋਜਨਾ ਕੀ ਸੀ?",
+   "options": [
+    "ਜਰਮਨੀ ਨੂੰ ਵੱਡੇ ਕਰਜ਼ੇ ਦੇਣਾ",
+    "ਮਿੱਤਰ ਦੇਸ਼ਾਂ ਨੂੰ ਜੰਗੀ ਸਮਾਨ ਦੇਣਾ",
+    "ਜਪਾਨ ਨੂੰ ਜਹਾਜ਼ ਪਟੇ ਉੱਤੇ ਦੇਣਾ",
+    "ਕਿਸਾਨਾਂ ਨੂੰ ਜ਼ਮੀਨ ਕਿਰਾਏ ਉੱਤੇ ਦੇਣਾ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਬ੍ਰਿਟੇਨ, ਸੋਵੀਅਤ ਸੰਘ ਆਦਿ ਨੂੰ ਤੁਰੰਤ ਪੈਸੇ ਦਿੱਤੇ ਬਿਨਾਂ ਹਥਿਆਰ ਅਤੇ ਭੋਜਨ ਮਿਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP010-Q904",
+  "cpId": "WHI-001-CP010",
+  "questionFamily": "exam-style",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What was the code name of the atom bomb dropped on Nagasaki?",
+   "options": [
+    "Little Boy",
+    "Enola Gay",
+    "Trinity",
+    "Fat Man"
+   ],
+   "explanation": "Fat Man used plutonium. Little Boy, dropped on Hiroshima, used uranium."
+  },
+  "hi": {
+   "stem": "नागासाकी पर गिराए गए परमाणु बम का कूट नाम क्या था?",
+   "options": [
+    "लिटिल बॉय",
+    "एनोला गे",
+    "ट्रिनिटी",
+    "फैट मैन"
+   ],
+   "explanation": "फैट मैन में प्लूटोनियम था। हिरोशिमा पर गिराए लिटिल बॉय में यूरेनियम था।"
+  },
+  "pa": {
+   "stem": "ਨਾਗਾਸਾਕੀ ਉੱਤੇ ਸੁੱਟੇ ਪਰਮਾਣੂ ਬੰਬ ਦਾ ਗੁਪਤ ਨਾਮ ਕੀ ਸੀ?",
+   "options": [
+    "ਲਿਟਲ ਬੁਆਏ",
+    "ਐਨੋਲਾ ਗੇਅ",
+    "ਟ੍ਰਿਨਿਟੀ",
+    "ਫੈਟ ਮੈਨ"
+   ],
+   "explanation": "ਫੈਟ ਮੈਨ ਵਿੱਚ ਪਲੂਟੋਨੀਅਮ ਸੀ। ਹੀਰੋਸ਼ੀਮਾ ਉੱਤੇ ਸੁੱਟੇ ਲਿਟਲ ਬੁਆਏ ਵਿੱਚ ਯੂਰੇਨੀਅਮ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP010-Q905",
+  "cpId": "WHI-001-CP010",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Assertion (A): The USA entered the Second World War in December 1941.\nReason (R): The USA dropped atom bombs on Japan in 1945.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "The USA entered because Japan attacked Pearl Harbor."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): अमेरिका दिसंबर 1941 में द्वितीय विश्व युद्ध में शामिल हुआ।\nकारण (R): अमेरिका ने 1945 में जापान पर परमाणु बम गिराए।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "अमेरिका इसलिए शामिल हुआ क्योंकि जापान ने पर्ल हार्बर पर हमला किया।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਅਮਰੀਕਾ ਦਸੰਬਰ 1941 ਵਿੱਚ ਦੂਜੀ ਵਿਸ਼ਵ ਜੰਗ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਇਆ।\nਕਾਰਨ (R): ਅਮਰੀਕਾ ਨੇ 1945 ਵਿੱਚ ਜਪਾਨ ਉੱਤੇ ਪਰਮਾਣੂ ਬੰਬ ਸੁੱਟੇ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਅਮਰੀਕਾ ਇਸ ਲਈ ਸ਼ਾਮਲ ਹੋਇਆ ਕਿਉਂਕਿ ਜਪਾਨ ਨੇ ਪਰਲ ਹਾਰਬਰ ਉੱਤੇ ਹਮਲਾ ਕੀਤਾ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP011-Q901",
+  "cpId": "WHI-001-CP011",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Why did the League of Nations fail to stop wars in the 1930s?",
+   "options": [
+    "It was controlled by Germany",
+    "It met only once in ten years",
+    "It had no army and big powers ignored it",
+    "It had too many soldiers"
+   ],
+   "explanation": "Japan, Germany and Italy left it, and the USA never joined. The UN was planned to be stronger."
+  },
+  "hi": {
+   "stem": "राष्ट्र संघ (लीग ऑफ नेशंस) 1930 के दशक में युद्ध रोकने में असफल क्यों रहा?",
+   "options": [
+    "उस पर शुरू से अंत तक जर्मनी का नियंत्रण था",
+    "उसकी बैठक दस वर्ष में केवल एक बार होती थी",
+    "उसकी सेना नहीं थी और बड़ी शक्तियाँ उसे नहीं मानती थीं",
+    "उसके पास बहुत अधिक सैनिक थे और वह आपस में ही लड़ता था"
+   ],
+   "explanation": "जापान, जर्मनी और इटली ने इसे छोड़ दिया और अमेरिका कभी सदस्य नहीं बना।"
+  },
+  "pa": {
+   "stem": "ਰਾਸ਼ਟਰ ਸੰਘ (ਲੀਗ ਆਫ਼ ਨੇਸ਼ਨਜ਼) 1930 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਜੰਗਾਂ ਰੋਕਣ ਵਿੱਚ ਨਾਕਾਮ ਕਿਉਂ ਰਿਹਾ?",
+   "options": [
+    "ਉਸ ਉੱਤੇ ਸ਼ੁਰੂ ਤੋਂ ਅੰਤ ਤੱਕ ਜਰਮਨੀ ਦਾ ਕੰਟਰੋਲ ਸੀ",
+    "ਉਸ ਦੀ ਬੈਠਕ ਦਸ ਸਾਲਾਂ ਵਿੱਚ ਸਿਰਫ਼ ਇੱਕ ਵਾਰ ਹੁੰਦੀ ਸੀ",
+    "ਉਸ ਦੀ ਫ਼ੌਜ ਨਹੀਂ ਸੀ ਅਤੇ ਵੱਡੀਆਂ ਤਾਕਤਾਂ ਉਸ ਨੂੰ ਨਹੀਂ ਮੰਨਦੀਆਂ ਸਨ",
+    "ਉਸ ਕੋਲ ਬਹੁਤ ਜ਼ਿਆਦਾ ਫ਼ੌਜੀ ਸਨ ਅਤੇ ਉਹ ਆਪਸ ਵਿੱਚ ਹੀ ਲੜਦਾ ਸੀ"
+   ],
+   "explanation": "ਜਪਾਨ, ਜਰਮਨੀ ਅਤੇ ਇਟਲੀ ਨੇ ਇਸ ਨੂੰ ਛੱਡ ਦਿੱਤਾ ਅਤੇ ਅਮਰੀਕਾ ਕਦੇ ਮੈਂਬਰ ਨਹੀਂ ਬਣਿਆ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP011-Q902",
+  "cpId": "WHI-001-CP011",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which UN agency and headquarters pair is NOT correct?",
+   "options": [
+    "WHO – Paris",
+    "ILO – Geneva",
+    "UNICEF – New York",
+    "FAO – Rome"
+   ],
+   "explanation": "The WHO has its headquarters in Geneva. UNESCO is in Paris."
+  },
+  "hi": {
+   "stem": "संयुक्त राष्ट्र की एजेंसी और मुख्यालय का कौन-सा जोड़ा सही नहीं है?",
+   "options": [
+    "WHO – पेरिस",
+    "ILO – जिनेवा",
+    "UNICEF – न्यूयॉर्क",
+    "FAO – रोम"
+   ],
+   "explanation": "WHO का मुख्यालय जिनेवा में है। UNESCO पेरिस में है।"
+  },
+  "pa": {
+   "stem": "ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦੀ ਏਜੰਸੀ ਅਤੇ ਮੁੱਖ ਦਫ਼ਤਰ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "WHO – ਪੈਰਿਸ",
+    "ILO – ਜਨੇਵਾ",
+    "UNICEF – ਨਿਊਯਾਰਕ",
+    "FAO – ਰੋਮ"
+   ],
+   "explanation": "WHO ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਜਨੇਵਾ ਵਿੱਚ ਹੈ। UNESCO ਪੈਰਿਸ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP011-Q903",
+  "cpId": "WHI-001-CP011",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Assertion (A): A resolution can fail in the UN Security Council even with 14 votes in favour.\nReason (R): Every member of the Security Council has a veto.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "Only the five permanent members have the veto. One such 'no' is enough to stop a resolution."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): संयुक्त राष्ट्र सुरक्षा परिषद में 14 मत पक्ष में होने पर भी प्रस्ताव गिर सकता है।\nकारण (R): सुरक्षा परिषद के हर सदस्य के पास वीटो है।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "वीटो केवल पाँच स्थायी सदस्यों के पास है। उनमें से एक का 'नहीं' प्रस्ताव रोक देता है।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਸੁਰੱਖਿਆ ਪ੍ਰੀਸ਼ਦ ਵਿੱਚ 14 ਵੋਟਾਂ ਹੱਕ ਵਿੱਚ ਹੋਣ ਉੱਤੇ ਵੀ ਮਤਾ ਡਿੱਗ ਸਕਦਾ ਹੈ।\nਕਾਰਨ (R): ਸੁਰੱਖਿਆ ਪ੍ਰੀਸ਼ਦ ਦੇ ਹਰ ਮੈਂਬਰ ਕੋਲ ਵੀਟੋ ਹੈ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਵੀਟੋ ਸਿਰਫ਼ ਪੰਜ ਸਥਾਈ ਮੈਂਬਰਾਂ ਕੋਲ ਹੈ। ਉਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਦੀ 'ਨਾਂਹ' ਮਤਾ ਰੋਕ ਦਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP012-Q901",
+  "cpId": "WHI-001-CP012",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "On which date did Pakistani forces surrender at Dhaka, ending the Bangladesh Liberation War?",
+   "options": [
+    "26 March 1971",
+    "16 December 1965",
+    "16 December 1971",
+    "15 August 1972"
+   ],
+   "explanation": "General Niazi surrendered to Lt General J. S. Aurora of India. 26 March 1971 is the date independence was declared."
+  },
+  "hi": {
+   "stem": "बांग्लादेश मुक्ति युद्ध का अंत करते हुए ढाका में पाकिस्तानी सेना ने किस तारीख को आत्मसमर्पण किया?",
+   "options": [
+    "26 मार्च 1971",
+    "16 दिसंबर 1965",
+    "16 दिसंबर 1971",
+    "15 अगस्त 1972"
+   ],
+   "explanation": "जनरल नियाज़ी ने भारत के लेफ्टिनेंट जनरल जे. एस. अरोड़ा के सामने आत्मसमर्पण किया। 26 मार्च 1971 को स्वतंत्रता घोषित हुई थी।"
+  },
+  "pa": {
+   "stem": "ਬੰਗਲਾਦੇਸ਼ ਮੁਕਤੀ ਜੰਗ ਨੂੰ ਖ਼ਤਮ ਕਰਦਿਆਂ ਢਾਕਾ ਵਿੱਚ ਪਾਕਿਸਤਾਨੀ ਫ਼ੌਜ ਨੇ ਕਿਸ ਤਾਰੀਖ਼ ਨੂੰ ਹਥਿਆਰ ਸੁੱਟੇ?",
+   "options": [
+    "26 ਮਾਰਚ 1971",
+    "16 ਦਸੰਬਰ 1965",
+    "16 ਦਸੰਬਰ 1971",
+    "15 ਅਗਸਤ 1972"
+   ],
+   "explanation": "ਜਨਰਲ ਨਿਆਜ਼ੀ ਨੇ ਭਾਰਤ ਦੇ ਲੈਫ਼ਟੀਨੈਂਟ ਜਨਰਲ ਜੇ. ਐੱਸ. ਅਰੋੜਾ ਅੱਗੇ ਹਥਿਆਰ ਸੁੱਟੇ। 26 ਮਾਰਚ 1971 ਨੂੰ ਆਜ਼ਾਦੀ ਦਾ ਐਲਾਨ ਹੋਇਆ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP012-Q902",
+  "cpId": "WHI-001-CP012",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which is NOT one of the five principles of Panchsheel?",
+   "options": [
+    "Equality and mutual benefit",
+    "Joint defence against enemies",
+    "Mutual non-aggression",
+    "Peaceful coexistence"
+   ],
+   "explanation": "The other two are respect for each other's territory and non-interference in internal affairs."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सा पंचशील का सिद्धांत नहीं है?",
+   "options": [
+    "समानता और आपसी लाभ",
+    "शत्रुओं के विरुद्ध साझी रक्षा",
+    "एक-दूसरे पर आक्रमण न करना",
+    "शांतिपूर्ण सह-अस्तित्व"
+   ],
+   "explanation": "बाकी दो हैं: एक-दूसरे की भूमि का सम्मान और आंतरिक मामलों में दखल न देना।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਪੰਚਸ਼ੀਲ ਦਾ ਸਿਧਾਂਤ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਬਰਾਬਰੀ ਅਤੇ ਆਪਸੀ ਲਾਭ",
+    "ਦੁਸ਼ਮਣਾਂ ਵਿਰੁੱਧ ਸਾਂਝੀ ਰੱਖਿਆ",
+    "ਇੱਕ-ਦੂਜੇ ਉੱਤੇ ਹਮਲਾ ਨਾ ਕਰਨਾ",
+    "ਅਮਨ ਨਾਲ ਮਿਲ ਕੇ ਰਹਿਣਾ"
+   ],
+   "explanation": "ਬਾਕੀ ਦੋ ਹਨ: ਇੱਕ-ਦੂਜੇ ਦੀ ਧਰਤੀ ਦਾ ਸਤਿਕਾਰ ਅਤੇ ਅੰਦਰੂਨੀ ਮਾਮਲਿਆਂ ਵਿੱਚ ਦਖ਼ਲ ਨਾ ਦੇਣਾ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP012-Q903",
+  "cpId": "WHI-001-CP012",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which country and its freedom leader are correctly matched?",
+   "options": [
+    "Malaya – Aung San",
+    "Vietnam – Sun Yat-sen",
+    "Myanmar – Ho Chi Minh",
+    "Indonesia – Sukarno"
+   ],
+   "explanation": "Ho Chi Minh led Vietnam and Aung San led Burma (Myanmar)."
+  },
+  "hi": {
+   "stem": "देश और उसके स्वतंत्रता नेता का कौन-सा जोड़ा सही है?",
+   "options": [
+    "मलाया – आंग सान",
+    "वियतनाम – सुन यात-सेन",
+    "म्यांमार – हो ची मिन्ह",
+    "इंडोनेशिया – सुकर्णो"
+   ],
+   "explanation": "वियतनाम के नेता हो ची मिन्ह और बर्मा (म्यांमार) के आंग सान थे।"
+  },
+  "pa": {
+   "stem": "ਦੇਸ਼ ਅਤੇ ਉਸ ਦੇ ਆਜ਼ਾਦੀ ਆਗੂ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਮਲਾਇਆ – ਆਂਗ ਸਾਨ",
+    "ਵੀਅਤਨਾਮ – ਸੁਨ ਯਾਤ-ਸੇਨ",
+    "ਮਿਆਂਮਾਰ – ਹੋ ਚੀ ਮਿਨ੍ਹ",
+    "ਇੰਡੋਨੇਸ਼ੀਆ – ਸੁਕਾਰਨੋ"
+   ],
+   "explanation": "ਵੀਅਤਨਾਮ ਦਾ ਆਗੂ ਹੋ ਚੀ ਮਿਨ੍ਹ ਅਤੇ ਬਰਮਾ (ਮਿਆਂਮਾਰ) ਦਾ ਆਂਗ ਸਾਨ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP013-Q901",
+  "cpId": "WHI-001-CP013",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which country and its freedom leader are NOT correctly matched?",
+   "options": [
+    "Tanzania – Julius Nyerere",
+    "Zambia – Kenneth Kaunda",
+    "Kenya – Kwame Nkrumah",
+    "Congo – Patrice Lumumba"
+   ],
+   "explanation": "Nkrumah led Ghana. Kenya's leader was Jomo Kenyatta."
+  },
+  "hi": {
+   "stem": "देश और उसके स्वतंत्रता नेता का कौन-सा जोड़ा सही नहीं है?",
+   "options": [
+    "तंजानिया – जूलियस न्येरेरे",
+    "जाम्बिया – केनेथ कौंडा",
+    "केन्या – क्वामे एनक्रूमा",
+    "कांगो – पैट्रिस लुमुंबा"
+   ],
+   "explanation": "एनक्रूमा घाना के नेता थे। केन्या के नेता जोमो केन्याटा थे।"
+  },
+  "pa": {
+   "stem": "ਦੇਸ਼ ਅਤੇ ਉਸ ਦੇ ਆਜ਼ਾਦੀ ਆਗੂ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਤਨਜ਼ਾਨੀਆ – ਜੂਲੀਅਸ ਨਯੇਰੇਰੇ",
+    "ਜ਼ੈਂਬੀਆ – ਕੈਨੇਥ ਕੌਂਡਾ",
+    "ਕੀਨੀਆ – ਕਵਾਮੇ ਨਕਰੂਮਾ",
+    "ਕਾਂਗੋ – ਪੈਟ੍ਰਿਸ ਲੁਮੁੰਬਾ"
+   ],
+   "explanation": "ਨਕਰੂਮਾ ਘਾਨਾ ਦਾ ਆਗੂ ਸੀ। ਕੀਨੀਆ ਦਾ ਆਗੂ ਜੋਮੋ ਕੀਨੀਆਟਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP013-Q902",
+  "cpId": "WHI-001-CP013",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "How did other countries put pressure on South Africa to end apartheid?",
+   "options": [
+    "Sending an army there",
+    "Giving it a UN veto",
+    "Closing the Suez Canal",
+    "Trade and sports boycotts"
+   ],
+   "explanation": "India was the first to cut trade ties, in 1946. South Africa was also kept out of the Olympics from 1964."
+  },
+  "hi": {
+   "stem": "रंगभेद खत्म करने के लिए अन्य देशों ने दक्षिण अफ्रीका पर दबाव कैसे डाला?",
+   "options": [
+    "वहाँ सेना भेजना",
+    "उसे वीटो अधिकार देना",
+    "स्वेज नहर बंद करना",
+    "व्यापार और खेलों का बहिष्कार"
+   ],
+   "explanation": "1946 में भारत ने सबसे पहले व्यापार संबंध तोड़े। 1964 से दक्षिण अफ्रीका ओलंपिक से भी बाहर रहा।"
+  },
+  "pa": {
+   "stem": "ਨਸਲੀ ਵਿਤਕਰਾ (ਅਪਾਰਥਾਈਡ) ਖ਼ਤਮ ਕਰਨ ਲਈ ਹੋਰ ਦੇਸ਼ਾਂ ਨੇ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਉੱਤੇ ਦਬਾਅ ਕਿਵੇਂ ਪਾਇਆ?",
+   "options": [
+    "ਉੱਥੇ ਫ਼ੌਜ ਭੇਜਣਾ",
+    "ਉਸ ਨੂੰ ਵੀਟੋ ਅਧਿਕਾਰ ਦੇਣਾ",
+    "ਸਵੇਜ਼ ਨਹਿਰ ਬੰਦ ਕਰਨਾ",
+    "ਵਪਾਰ ਅਤੇ ਖੇਡਾਂ ਦਾ ਬਾਈਕਾਟ"
+   ],
+   "explanation": "1946 ਵਿੱਚ ਭਾਰਤ ਨੇ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਵਪਾਰਕ ਸੰਬੰਧ ਤੋੜੇ। 1964 ਤੋਂ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਓਲੰਪਿਕ ਤੋਂ ਵੀ ਬਾਹਰ ਰਿਹਾ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP014-Q901",
+  "cpId": "WHI-001-CP014",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Why is the Cold War called 'cold'?",
+   "options": [
+    "The rivals never fought directly",
+    "It was fought in the Arctic",
+    "No weapons were made during it",
+    "It took place only in winter"
+   ],
+   "explanation": "The USA and the Soviet Union used spying, propaganda, an arms race and wars in other countries such as Korea and Vietnam."
+  },
+  "hi": {
+   "stem": "शीत युद्ध को 'शीत' क्यों कहते हैं?",
+   "options": [
+    "दोनों महाशक्तियाँ सीधे आपस में नहीं लड़ीं",
+    "यह आर्कटिक क्षेत्र में लड़ा गया था",
+    "इस दौरान कोई हथियार नहीं बने",
+    "यह केवल सर्दियों में होता था"
+   ],
+   "explanation": "अमेरिका और सोवियत संघ ने जासूसी, प्रचार, हथियारों की होड़ और कोरिया व वियतनाम जैसे देशों के युद्धों का सहारा लिया।"
+  },
+  "pa": {
+   "stem": "ਠੰਢੀ ਜੰਗ ਨੂੰ 'ਠੰਢੀ' ਕਿਉਂ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਦੋਵੇਂ ਤਾਕਤਾਂ ਸਿੱਧੀਆਂ ਨਹੀਂ ਲੜੀਆਂ",
+    "ਇਹ ਆਰਕਟਿਕ ਖੇਤਰ ਵਿੱਚ ਲੜੀ ਗਈ ਸੀ",
+    "ਇਸ ਦੌਰਾਨ ਕੋਈ ਹਥਿਆਰ ਨਹੀਂ ਬਣੇ",
+    "ਇਹ ਸਿਰਫ਼ ਸਰਦੀਆਂ ਵਿੱਚ ਹੁੰਦੀ ਸੀ"
+   ],
+   "explanation": "ਅਮਰੀਕਾ ਅਤੇ ਸੋਵੀਅਤ ਸੰਘ ਨੇ ਜਾਸੂਸੀ, ਪ੍ਰਚਾਰ, ਹਥਿਆਰਾਂ ਦੀ ਦੌੜ ਅਤੇ ਕੋਰੀਆ ਅਤੇ ਵੀਅਤਨਾਮ ਵਰਗੇ ਦੇਸ਼ਾਂ ਦੀਆਂ ਜੰਗਾਂ ਦਾ ਸਹਾਰਾ ਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP014-Q902",
+  "cpId": "WHI-001-CP014",
+  "questionFamily": "exam-style",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which leader is NOT counted among the founders of the Non-Aligned Movement?",
+   "options": [
+    "Josip Broz Tito",
+    "Winston Churchill",
+    "Gamal Abdel Nasser",
+    "Jawaharlal Nehru"
+   ],
+   "explanation": "The five founders were Nehru, Tito, Nasser, Sukarno and Nkrumah."
+  },
+  "hi": {
+   "stem": "गुटनिरपेक्ष आंदोलन के संस्थापकों में किसकी गिनती नहीं होती?",
+   "options": [
+    "जोसिप ब्रोज टीटो",
+    "विंस्टन चर्चिल",
+    "गमाल अब्देल नासिर",
+    "जवाहरलाल नेहरू"
+   ],
+   "explanation": "पाँच संस्थापक थे: नेहरू, टीटो, नासिर, सुकर्णो और एनक्रूमा।"
+  },
+  "pa": {
+   "stem": "ਗੁੱਟ-ਨਿਰਲੇਪ ਲਹਿਰ ਦੇ ਬਾਨੀਆਂ ਵਿੱਚ ਕਿਸ ਦੀ ਗਿਣਤੀ ਨਹੀਂ ਹੁੰਦੀ?",
+   "options": [
+    "ਜੋਸਿਪ ਬਰੋਜ਼ ਟੀਟੋ",
+    "ਵਿੰਸਟਨ ਚਰਚਿਲ",
+    "ਗਮਾਲ ਅਬਦਲ ਨਾਸਰ",
+    "ਜਵਾਹਰ ਲਾਲ ਨਹਿਰੂ"
+   ],
+   "explanation": "ਪੰਜ ਬਾਨੀ ਸਨ: ਨਹਿਰੂ, ਟੀਟੋ, ਨਾਸਰ, ਸੁਕਾਰਨੋ ਅਤੇ ਨਕਰੂਮਾ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP014-Q903",
+  "cpId": "WHI-001-CP014",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which military bloc and leading power pair is correct?",
+   "options": [
+    "NATO – Soviet Union",
+    "SEATO – China",
+    "CENTO – India",
+    "Warsaw Pact – Soviet Union"
+   ],
+   "explanation": "NATO, SEATO and CENTO were all backed by the Western powers."
+  },
+  "hi": {
+   "stem": "सैन्य गुट और उसकी अगुवा शक्ति का कौन-सा जोड़ा सही है?",
+   "options": [
+    "NATO – सोवियत संघ",
+    "SEATO – चीन",
+    "CENTO – भारत",
+    "वारसा संधि – सोवियत संघ"
+   ],
+   "explanation": "NATO, SEATO और CENTO तीनों को पश्चिमी शक्तियों का समर्थन था।"
+  },
+  "pa": {
+   "stem": "ਫ਼ੌਜੀ ਗੁੱਟ ਅਤੇ ਉਸ ਦੀ ਮੋਹਰੀ ਤਾਕਤ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਹੈ?",
+   "options": [
+    "NATO – ਸੋਵੀਅਤ ਸੰਘ",
+    "SEATO – ਚੀਨ",
+    "CENTO – ਭਾਰਤ",
+    "ਵਾਰਸਾ ਸੰਧੀ – ਸੋਵੀਅਤ ਸੰਘ"
+   ],
+   "explanation": "NATO, SEATO ਅਤੇ CENTO ਤਿੰਨਾਂ ਨੂੰ ਪੱਛਮੀ ਤਾਕਤਾਂ ਦਾ ਸਮਰਥਨ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP014-Q904",
+  "cpId": "WHI-001-CP014",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Assertion (A): India joined NATO in 1949.\nReason (R): India followed a policy of non-alignment.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "India did not join any military bloc of the Cold War."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): भारत 1949 में NATO में शामिल हुआ।\nकारण (R): भारत ने गुटनिरपेक्षता की नीति अपनाई।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "भारत शीत युद्ध के किसी सैन्य गुट में शामिल नहीं हुआ।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਭਾਰਤ 1949 ਵਿੱਚ NATO ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਇਆ।\nਕਾਰਨ (R): ਭਾਰਤ ਨੇ ਗੁੱਟ-ਨਿਰਲੇਪਤਾ ਦੀ ਨੀਤੀ ਅਪਣਾਈ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਭਾਰਤ ਠੰਢੀ ਜੰਗ ਦੇ ਕਿਸੇ ਫ਼ੌਜੀ ਗੁੱਟ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹੋਇਆ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP015-Q901",
+  "cpId": "WHI-001-CP015",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which was NOT a reason for the break-up of the Soviet Union?",
+   "options": [
+    "The cost of the arms race",
+    "A military defeat by the USA",
+    "Demands for freedom in the republics",
+    "A weak economy"
+   ],
+   "explanation": "The USA and the Soviet Union never fought a direct war."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सा सोवियत संघ के टूटने का कारण नहीं था?",
+   "options": [
+    "हथियारों की होड़ का खर्च",
+    "अमेरिका से सैन्य हार",
+    "गणराज्यों में आज़ादी की माँग",
+    "कमज़ोर अर्थव्यवस्था"
+   ],
+   "explanation": "अमेरिका और सोवियत संघ में सीधा युद्ध कभी नहीं हुआ।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਸੋਵੀਅਤ ਸੰਘ ਦੇ ਟੁੱਟਣ ਦਾ ਕਾਰਨ ਨਹੀਂ ਸੀ?",
+   "options": [
+    "ਹਥਿਆਰਾਂ ਦੀ ਦੌੜ ਦਾ ਖ਼ਰਚ",
+    "ਅਮਰੀਕਾ ਤੋਂ ਫ਼ੌਜੀ ਹਾਰ",
+    "ਗਣਰਾਜਾਂ ਵਿੱਚ ਆਜ਼ਾਦੀ ਦੀ ਮੰਗ",
+    "ਕਮਜ਼ੋਰ ਆਰਥਿਕਤਾ"
+   ],
+   "explanation": "ਅਮਰੀਕਾ ਅਤੇ ਸੋਵੀਅਤ ਸੰਘ ਵਿਚਕਾਰ ਸਿੱਧੀ ਜੰਗ ਕਦੇ ਨਹੀਂ ਹੋਈ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP015-Q902",
+  "cpId": "WHI-001-CP015",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Why did East Germany build the Berlin Wall?",
+   "options": [
+    "To stop its people leaving for the West",
+    "To protect the city from floods",
+    "To mark a Roman boundary",
+    "To keep out Soviet troops"
+   ],
+   "explanation": "About 30 lakh people had left East Germany by 1961, many of them skilled workers."
+  },
+  "hi": {
+   "stem": "पूर्वी जर्मनी ने बर्लिन की दीवार क्यों बनाई?",
+   "options": [
+    "अपने लोगों को पश्चिम जाने से रोकने के लिए",
+    "शहर को बाढ़ से बचाने के लिए",
+    "रोमन सीमा दिखाने के लिए",
+    "सोवियत सेना को बाहर रखने के लिए"
+   ],
+   "explanation": "1961 तक लगभग 30 लाख लोग पूर्वी जर्मनी छोड़ चुके थे, जिनमें कई कुशल कर्मी थे।"
+  },
+  "pa": {
+   "stem": "ਪੂਰਬੀ ਜਰਮਨੀ ਨੇ ਬਰਲਿਨ ਦੀ ਕੰਧ ਕਿਉਂ ਬਣਾਈ?",
+   "options": [
+    "ਆਪਣੇ ਲੋਕਾਂ ਨੂੰ ਪੱਛਮ ਜਾਣ ਤੋਂ ਰੋਕਣ ਲਈ",
+    "ਸ਼ਹਿਰ ਨੂੰ ਹੜ੍ਹਾਂ ਤੋਂ ਬਚਾਉਣ ਲਈ",
+    "ਰੋਮਨ ਹੱਦ ਦਿਖਾਉਣ ਲਈ",
+    "ਸੋਵੀਅਤ ਫ਼ੌਜ ਨੂੰ ਬਾਹਰ ਰੱਖਣ ਲਈ"
+   ],
+   "explanation": "1961 ਤੱਕ ਲਗਭਗ 30 ਲੱਖ ਲੋਕ ਪੂਰਬੀ ਜਰਮਨੀ ਛੱਡ ਚੁੱਕੇ ਸਨ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਕਈ ਹੁਨਰਮੰਦ ਕਾਮੇ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP015-Q903",
+  "cpId": "WHI-001-CP015",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Assertion (A): The fall of the Berlin Wall in 1989 is seen as a symbol of the end of the Cold War.\nReason (R): The Wall had divided the Communist East from the West for 28 years.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "Germany was reunited within a year of its fall."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): 1989 में बर्लिन की दीवार गिरना शीत युद्ध के अंत का प्रतीक माना जाता है।\nकारण (R): इस दीवार ने 28 वर्ष तक साम्यवादी पूर्व को पश्चिम से बाँट रखा था।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "इसके गिरने के एक वर्ष के भीतर जर्मनी फिर एक हो गया।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): 1989 ਵਿੱਚ ਬਰਲਿਨ ਦੀ ਕੰਧ ਡਿੱਗਣਾ ਠੰਢੀ ਜੰਗ ਦੇ ਅੰਤ ਦਾ ਪ੍ਰਤੀਕ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।\nਕਾਰਨ (R): ਇਸ ਕੰਧ ਨੇ 28 ਸਾਲ ਕਮਿਊਨਿਸਟ ਪੂਰਬ ਨੂੰ ਪੱਛਮ ਤੋਂ ਵੰਡ ਕੇ ਰੱਖਿਆ ਸੀ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਦੇ ਡਿੱਗਣ ਤੋਂ ਇੱਕ ਸਾਲ ਦੇ ਅੰਦਰ ਜਰਮਨੀ ਮੁੜ ਇੱਕ ਹੋ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP016-Q901",
+  "cpId": "WHI-001-CP016",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which slogan and event pair is correct?",
+   "options": [
+    "No taxation without representation – Chinese Revolution",
+    "Blood and Iron – French Revolution",
+    "Peace, Land and Bread – Russian Revolution",
+    "Liberty, Equality, Fraternity – American Revolution"
+   ],
+   "explanation": "Blood and Iron was Bismarck's policy. 'No taxation without representation' came from the American colonies."
+  },
+  "hi": {
+   "stem": "नारे और घटना का कौन-सा जोड़ा सही है?",
+   "options": [
+    "प्रतिनिधित्व नहीं तो कर नहीं – चीनी क्रांति",
+    "रक्त और लौह – फ्रांसीसी क्रांति",
+    "शांति, भूमि और रोटी – रूसी क्रांति",
+    "स्वतंत्रता, समानता, बंधुत्व – अमेरिकी क्रांति"
+   ],
+   "explanation": "रक्त और लौह बिस्मार्क की नीति थी। 'प्रतिनिधित्व नहीं तो कर नहीं' अमेरिकी उपनिवेशों का नारा था।"
+  },
+  "pa": {
+   "stem": "ਨਾਅਰੇ ਅਤੇ ਘਟਨਾ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਪ੍ਰਤੀਨਿਧਤਾ ਨਹੀਂ ਤਾਂ ਕਰ ਨਹੀਂ – ਚੀਨੀ ਇਨਕਲਾਬ",
+    "ਖ਼ੂਨ ਅਤੇ ਲੋਹਾ – ਫ਼ਰਾਂਸੀਸੀ ਇਨਕਲਾਬ",
+    "ਅਮਨ, ਜ਼ਮੀਨ ਅਤੇ ਰੋਟੀ – ਰੂਸੀ ਇਨਕਲਾਬ",
+    "ਆਜ਼ਾਦੀ, ਬਰਾਬਰੀ, ਭਾਈਚਾਰਾ – ਅਮਰੀਕੀ ਇਨਕਲਾਬ"
+   ],
+   "explanation": "ਖ਼ੂਨ ਅਤੇ ਲੋਹਾ ਬਿਸਮਾਰਕ ਦੀ ਨੀਤੀ ਸੀ। 'ਪ੍ਰਤੀਨਿਧਤਾ ਨਹੀਂ ਤਾਂ ਕਰ ਨਹੀਂ' ਅਮਰੀਕੀ ਬਸਤੀਆਂ ਦਾ ਨਾਅਰਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP016-Q902",
+  "cpId": "WHI-001-CP016",
+  "questionFamily": "exam-style",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which book and author pair is NOT correct?",
+   "options": [
+    "The Social Contract – Rousseau",
+    "The Prince – Machiavelli",
+    "Mein Kampf – Hitler",
+    "Das Kapital – Lenin"
+   ],
+   "explanation": "Das Kapital was written by Karl Marx. Its first volume came out in 1867."
+  },
+  "hi": {
+   "stem": "पुस्तक और लेखक का कौन-सा जोड़ा सही नहीं है?",
+   "options": [
+    "द सोशल कॉन्ट्रैक्ट – रूसो",
+    "द प्रिंस – मैकियावेली",
+    "मीन काम्फ – हिटलर",
+    "दास कैपिटल – लेनिन"
+   ],
+   "explanation": "दास कैपिटल कार्ल मार्क्स ने लिखी। इसका पहला खंड 1867 में छपा।"
+  },
+  "pa": {
+   "stem": "ਕਿਤਾਬ ਅਤੇ ਲੇਖਕ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਦਿ ਸੋਸ਼ਲ ਕੰਟਰੈਕਟ – ਰੂਸੋ",
+    "ਦਿ ਪ੍ਰਿੰਸ – ਮੈਕਿਆਵੇਲੀ",
+    "ਮਾਈਨ ਕੈਂਫ – ਹਿਟਲਰ",
+    "ਦਾਸ ਕੈਪੀਟਲ – ਲੈਨਿਨ"
+   ],
+   "explanation": "ਦਾਸ ਕੈਪੀਟਲ ਕਾਰਲ ਮਾਰਕਸ ਨੇ ਲਿਖੀ। ਇਸ ਦੀ ਪਹਿਲੀ ਜਿਲਦ 1867 ਵਿੱਚ ਛਪੀ।"
+  }
+ },
+ {
+  "questionId": "WHI-CP016-Q903",
+  "cpId": "WHI-001-CP016",
+  "questionFamily": "exam-style",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Arrange these events from earliest to latest: fall of Constantinople, French Revolution, First World War, fall of the Berlin Wall.",
+   "options": [
+    "Constantinople → French Revolution → First World War → Berlin Wall",
+    "Constantinople → First World War → French Revolution → Berlin Wall",
+    "French Revolution → Constantinople → First World War → Berlin Wall",
+    "Berlin Wall → First World War → French Revolution → Constantinople"
+   ],
+   "explanation": "The years are 1453, 1789, 1914 and 1989."
+  },
+  "hi": {
+   "stem": "इन घटनाओं को पहले से बाद के क्रम में लगाइए: कुस्तुनतुनिया का पतन, फ्रांसीसी क्रांति, प्रथम विश्व युद्ध, बर्लिन की दीवार का गिरना।",
+   "options": [
+    "कुस्तुनतुनिया → फ्रांसीसी क्रांति → प्रथम विश्व युद्ध → बर्लिन की दीवार",
+    "कुस्तुनतुनिया → प्रथम विश्व युद्ध → फ्रांसीसी क्रांति → बर्लिन की दीवार",
+    "फ्रांसीसी क्रांति → कुस्तुनतुनिया → प्रथम विश्व युद्ध → बर्लिन की दीवार",
+    "बर्लिन की दीवार → प्रथम विश्व युद्ध → फ्रांसीसी क्रांति → कुस्तुनतुनिया"
+   ],
+   "explanation": "वर्ष हैं: 1453, 1789, 1914 और 1989।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਾਓ: ਕੁਸਤੁਨਤੁਨੀਆ ਦਾ ਪਤਨ, ਫ਼ਰਾਂਸੀਸੀ ਇਨਕਲਾਬ, ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ, ਬਰਲਿਨ ਦੀ ਕੰਧ ਦਾ ਡਿੱਗਣਾ।",
+   "options": [
+    "ਕੁਸਤੁਨਤੁਨੀਆ → ਫ਼ਰਾਂਸੀਸੀ ਇਨਕਲਾਬ → ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ → ਬਰਲਿਨ ਦੀ ਕੰਧ",
+    "ਕੁਸਤੁਨਤੁਨੀਆ → ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ → ਫ਼ਰਾਂਸੀਸੀ ਇਨਕਲਾਬ → ਬਰਲਿਨ ਦੀ ਕੰਧ",
+    "ਫ਼ਰਾਂਸੀਸੀ ਇਨਕਲਾਬ → ਕੁਸਤੁਨਤੁਨੀਆ → ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ → ਬਰਲਿਨ ਦੀ ਕੰਧ",
+    "ਬਰਲਿਨ ਦੀ ਕੰਧ → ਪਹਿਲੀ ਵਿਸ਼ਵ ਜੰਗ → ਫ਼ਰਾਂਸੀਸੀ ਇਨਕਲਾਬ → ਕੁਸਤੁਨਤੁਨੀਆ"
+   ],
+   "explanation": "ਸਾਲ ਹਨ: 1453, 1789, 1914 ਅਤੇ 1989।"
+  }
+ }
+]

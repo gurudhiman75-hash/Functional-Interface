@@ -30,6 +30,7 @@ import cp015En from "../../knowledge-v1/world-history-cp015-en-v2.json";
 import cp015Hi from "../../knowledge-v1/world-history-cp015-hi-v2.json";
 import cp015Pa from "../../knowledge-v1/world-history-cp015-pa-v2.json";
 import { applyWhiEditorialV1 } from "../../knowledge-v1/world-history/whi-001-editorial-corrections-v1";
+import { whiExamAdditionsV1 } from "../../knowledge-v1/world-history/whi-001-exam-additions-v1";
 import type {
   QuestionStudioEngineAdapter,
   QuestionStudioGenerationRequest,
@@ -133,7 +134,7 @@ function normalizeCorpus(rows: readonly RawQuestion[], cp: string, language: Que
     }
     if (!difficulties.includes(q.difficulty) || q.options[q.correctIndex] !== q.canonicalAnswer) throw new Error(`${q.questionId}: invalid difficulty or keyed answer`);
   }
-  return Object.freeze(normalized);
+  return Object.freeze([...normalized, ...whiExamAdditionsV1(cp, language)]);
 }
 
 type CheckpointCorpus = Readonly<Record<QuestionStudioLanguage, readonly Question[]>>;
@@ -192,7 +193,7 @@ function makePackage(spec: Checkpoint): QuestionStudioPackageDefinition {
       reviewOnly: true,
       runtimeRegistered: false,
       immutableCorpus: true,
-      questionCountPerLanguage: 60,
+      questionCountPerLanguage: corpusByCp.get(spec.cp)!.en.length,
       supportedDifficulties: [...difficulties],
       correctIndexAndDifficultyParityRequired: true,
       permanentQlIdsAllocated: false,

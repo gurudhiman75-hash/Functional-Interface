@@ -9,6 +9,7 @@ import cp005en from "../../knowledge-v1/world-history-cp005-en-v1.json";
 import cp005hi from "../../knowledge-v1/world-history-cp005-hi-v1.json";
 import cp005pa from "../../knowledge-v1/world-history-cp005-pa-v1.json";
 import { applyWhiEditorialV1 } from "../../knowledge-v1/world-history/whi-001-editorial-corrections-v1";
+import { whiExamAdditionsV1 } from "../../knowledge-v1/world-history/whi-001-exam-additions-v1";
 import type {
   QuestionStudioEngineAdapter,
   QuestionStudioGenerationRequest,
@@ -87,7 +88,7 @@ function normalize(config: Config, language: QuestionStudioLanguage): readonly Q
       throw new Error(`${q.questionId}: invalid checkpoint, language, options, or source provenance`);
     }
   }
-  return Object.freeze(rows);
+  return Object.freeze([...rows, ...whiExamAdditionsV1(config.cp.slice(2), language)]);
 }
 
 const corpora = new Map<Config, Readonly<Record<QuestionStudioLanguage, readonly Question[]>>>();
@@ -119,7 +120,7 @@ const packages: readonly QuestionStudioPackageDefinition[] = configs.map((config
   metadata: {
     ...lifecycle, registrationAuthorityId: `WHI-001-${config.cp}-EN-HI-PA-REVIEW-CORPORA-V1`,
     authoringReviewApproved: config.authoringReviewApproved, localizationStatus: "REVIEW_REQUIRED", reviewOnly: true, immutableCorpus: true,
-    questionCountPerLanguage: 60, supportedDifficulties: [...difficulties], nativeLanguageProofreadingRequired: true,
+    questionCountPerLanguage: corpora.get(config)!.en.length, supportedDifficulties: [...difficulties], nativeLanguageProofreadingRequired: true,
     correctIndexAndDifficultyParityRequired: true, permanentQlIdsAllocated: false, studentPublicationAuthorized: false,
     corpusStatus: config.cp === "CP005" ? "COMPLETE_PENDING_EDITORIAL_AND_LOCALIZATION_REVIEW" : "REVIEW_READY",
   },
