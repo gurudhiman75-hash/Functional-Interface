@@ -1,6 +1,6 @@
-# Punjabi Grammar review · CP001–CP024
+# Punjabi Grammar review · CP001–CP025
 
-The current supplement adds 103 families and 8,392 prompts from 1,292 entries. CP017 owns its phonetics exercises. CP016 owns its paired punctuation family, including the original twelve examples.
+The current supplement adds 115 families and 9,160 prompts from 1,420 entries. CP017 owns its phonetics exercises. CP016 owns its paired punctuation family, including the original twelve examples.
 
 | Checkpoint | Changes | Added prompts |
 |---|---|---:|
@@ -11,6 +11,7 @@ The current supplement adds 103 families and 8,392 prompts from 1,292 entries. C
 | CP022 | Active, passive and impersonal voice | 2,832 |
 | CP023 | Multiple meanings, moved from the draft CP018 | 3,352 |
 | CP024 | Direct and indirect speech, interjections and quotation punctuation | 1,368 |
+| CP025 | Subject and predicate in statements, instructions and clauses | 768 |
 
 Originally, of the 432 draft prompts, 72 duplicated existing tasks and were removed. This also removes the disputed Sangrur dialect example. CP022 supports 752 easy, 1,040 medium and 1,040 hard questions. CP023 supports 1,112 easy, 1,112 medium and 1,128 hard questions. The counts exclude option permutations. Correct positions are balanced across each complete family. A single family or difficulty can run out before the whole checkpoint does.
 
@@ -137,3 +138,19 @@ The pool stays at 192 contexts and 1,152 questions. F03, F04, F09 and F10 cross 
 A193–264 add eight contexts for each of the nine interjection categories in [PSEB Punjabi grammar 6, pp. 44–45](https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=44). F13 classifies a quoted interjection. F14 checks both quotation boundaries and punctuation. F15 tests the ordered interpretation of two quotations, covering all 72 ordered pairs of distinct categories once. Each difficulty has 456 prompts. F06 avoids repeating the day rule. F07–F12 use the reported event to explain delight.
 
 The [2023 Patwari joint paper copy, Q21](https://files.houseofaspirants.in/content/previous-year-questions/psssb-patwari/2023-question-paper-joint-exam.pdf#page=5) and [Punjab Police Constable 6 August 2024 shift 1 reproduction](https://testbook.com/question-answer/%E0%A8%B8%E0%A8%B9%E0%A9%80-%E0%A8%B5%E0%A8%BF%E0%A8%B8%E0%A8%BC%E0%A8%B0%E0%A8%BE%E0%A8%AE-%E0%A8%9A%E0%A8%BF%E0%A9%B0%E0%A8%A8%E0%A9%8D%E0%A8%B9--67daf38e007a377922881a1a) informed F13 and F14 respectively. F15 extends those skills. All examples are original. The reproductions do not establish conversion frequency or certify the new answers. Tests compare visible answers against authored data and cannot replace linguistic review.
+
+## CP025 · ਵਾਕ ਦੇ ਅੰਗ — ਉਦੇਸ਼ ਤੇ ਵਿਧੇਯ
+
+The CP025 selector was previously rejected. CP013 covers sentence classification. The first six families focus on boundaries inside a simple sentence following the distinction in [PSEB Punjabi grammar 6–8, ਵਾਕ-ਭੇਦ](https://static.pseb.ac.in/media/1668575281_Punjabi%20Vyakaran%20ate%20lekh%20rachna-6.pdf#page=46). The 64 original examples use overt subjects in ordinary subject-first order. The rule should not be extended mechanically to inverted sentences or omitted subjects.
+
+F01 and F02 distinguish a head noun from its full subject. F03 asks for the full predicate and F04 asks where to divide the sentence. F05 tests two proposed analyses and F06 combines the subject of one sentence with the predicate of another. Each family contributes 64 prompts, with 16 keys per position. Six uses of the same source do not represent six independent sentences. No exam frequency or official question attribution is claimed.
+
+### CP025 second pass
+
+A065–128 add 64 settings with two tasks each. The names identify female participants in the progressive examples. The six new families each contribute 64 questions. F07 identifies coordinated subjects. F08 resolves the omitted addressee in a polite instruction from the reporting clause. F09 places the location before the subject. F10 keeps time and place inside the predicate. F11 alternates the order of temporal and main clauses. F12 contrasts an instruction with an observed action. No conclusion about completion follows from an instruction alone.
+
+See [A Start in Punjabi](https://apnaorg.com/books/gurmukhi/a-start-in-punjabi/a-start-in-punjabi.pdf#page=96) for imperative forms and [Columbia University](https://punjabi.lrc.columbia.edu/?page_id=101) for basic sentence structure. These are original questions. The place-first examples do not cover every inversion pattern. The checker reads the displayed clauses independently of the selection seed.
+
+### CP025 editorial review
+
+F09 has 16 items each with a location first, time followed by a location, time followed by a personal pronoun, or contrasting objects first. The direct pronoun task follows the format in a [third-party reproduction of PSSSB Punjabi Paper A](https://sarkariportal360.web.app/previous-year-papers/psssb-punjabi-paper-a-official-2023-solved/). The inversion tasks are original extensions. F10 varies the order of time and place. F11 explains both parts of the selected clause. F12 pairs two possible answers for each role so identifying the listener alone cannot determine the key.
