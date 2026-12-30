@@ -8,10 +8,9 @@ Status: **REVIEW_ONLY / AWAITING_HUMAN_REVIEW**
 - authored situation for every proverb
 - three reviewed meaning distractors per authority
 
-The legacy CP012/V2 donor was inspected exhaustively. The parsed donor exposed 200 usable records and 155 distinct proverb strings. Orthographic/wording variants were clustered into 133 distinct proverb concepts, and all 133 surviving concepts are retained. No fixed authority cap is applied.
+See [the source ledger](CP012-SOURCES.md) for the 156 active readings, 12 shared exercises and 24 retired donor readings. The 23 PSSSB-labelled rows retain their original provenance. The audit checks published language usage without certifying an official exam key.
 
-## PSSSB previous-year additions (2026-12-28)
-23 proverbs that appeared in PSSSB papers were added, taking the pool from 133 to 156. Each lists `nearIds`: other entries close enough in meaning to be a second right answer. The engine never offers those as wrong options. These additions have not been reviewed by a person, so the earlier approval does not cover them.
+The engine excludes related meanings in both directions. Every core proverb occurs as both a first and a second target in F07 and F08. Each combination uses two different meanings. The eight contrasts per target are selected once and reused.
 
 ## Families
 - F01 Direct proverb → meaning — Easy
@@ -22,9 +21,10 @@ The legacy CP012/V2 donor was inspected exhaustively. The parsed donor exposed 2
 - F06 Correct proverb–meaning mapping — Medium
 - F07 Ordered two-meaning → proverb mapping — Hard
 - F08 Two-statement proverb verification — Hard
+- F09 Shared proverb applications — Medium
 
 ## Governed semantic breadth
-7,176 semantic combinations before option-order permutations.
+The 7,176 core questions plus 12 shared applications give 7,188 distinct Studio history keys. Reordering options adds no capacity.
 
 Difficulty is structural:
 - Easy uses one target proverb for direct recognition/completion.
@@ -35,4 +35,4 @@ Difficulty is structural:
 Approval of the earlier corpus: PR #2009 chapter integration on 2026-09-20. Runtime remains REVIEW_ONLY.
 
 ## Lifecycle
-No permanent QL allocation, Question Studio registration, Question Bank write, test/mock eligibility, or public/student publication is authorized by this checkpoint.
+The existing Question Studio adapter supports manual review. Generation does not write to the bank, approve a question, enable test use or publish to students.

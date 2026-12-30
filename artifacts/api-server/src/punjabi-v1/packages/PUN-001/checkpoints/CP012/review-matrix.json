@@ -30,6 +30,12 @@
   },
   "semanticCapacity": 7176,
   "totalReviewQuestions": 120,
-  "earlierApprovalBasis": "Owner-approved chapter integration PR #2009; this checkpoint was included in the approved combined content tip and had no later learner-facing change before final freeze.",
-  "earlierApprovalDate": "2026-09-20"
+  "earlierApprovalBasis": "Chapter integration PR #2009 predates this revision. Current content awaits human review.",
+  "earlierApprovalDate": "2026-09-20",
+  "sharedPractice": {
+    "family": "F09",
+    "difficulty": "Medium",
+    "questions": 12
+  },
+  "studioCapacity": 7188
 }

@@ -36,9 +36,22 @@ const breadth=getCP012BreadthReport();
 assert.equal(breadth.totalAtomicAuthorities,156);
 assert.equal(breadth.totalSemanticCapacity,7176);
 
+const byProverb=new Map(CP012_AUTHORITIES.map(a=>[a.proverbPa,a]));
+const byMeaning=new Map(CP012_AUTHORITIES.map(a=>[a.meaningPa,a]));
+for(const a of CP012_AUTHORITIES){
+ assert.equal(a.proverbPa.replaceAll(",",""),(a.firstPartPa+" "+a.secondPartPa).replaceAll(",",""));
+ assert(/[।?]$/u.test(a.situationPa),a.id);
+ for(const value of a.distractors){
+  const b=byMeaning.get(value)!;
+  assert(b&&!a.nearIds?.includes(b.id)&&!b.nearIds?.includes(a.id),a.id);
+ }
+}
+const verdicts=["ਦੋਵੇਂ ਕਥਨ ਸਹੀ ਹਨ","ਕੇਵਲ ਕਥਨ 1 ਸਹੀ ਹੈ","ਕੇਵਲ ਕਥਨ 2 ਸਹੀ ਹੈ","ਦੋਵੇਂ ਕਥਨ ਗ਼ਲਤ ਹਨ"];
+const distribution=[0,0,0,0];
 const global=new Set<string>();
 const f08Verdicts=new Set<string>();
 for(const family of CP012_FAMILIES){
+ const second=new Set<string>();
  const local=new Set<string>();
  const targetAuthorityCoverage=new Set<string>();
  for(const difficulty of family.targetDifficulties){
@@ -53,24 +66,78 @@ for(const family of CP012_FAMILIES){
    assert(!/[A-Za-z]/.test(q.stem),`${q.id}: English leaked into stem`);
    assert(!/[A-Za-z]/.test(q.explanation),`${q.id}: English leaked into explanation`);
    assert(!/(ਬਾਕੀ ਵਿਕਲਪ|ਬਾਕੀ ਤਿੰਨੇ|ਸਿੱਧੇ ਅਰਥ|ਪ੍ਰਮਾਣਿਤ|ਟਕਸਾਲੀ|ਟ੍ਰਿਕ|ਸ਼ਾਰਟਕੱਟ)/u.test(`${q.stem} ${q.explanation}`),`${q.id}: editorial filler`);
-   if(family.familyId==="F05"){
-    const authority=CP012_AUTHORITIES.find(a=>a.id===q.metadata.authorityIds[0])!;
-    assert(q.stem.includes(authority.situationPa.replace(/।$/u,"")),`${q.id}: situation family must use authored authority situation`);
+   const target=byId.get(q.metadata.authorityIds[0]!)!;
+   const answer=q.options[q.correctIndex]!;
+   const sources=new Set([target.id]);
+   function contrast(a:typeof target,b:typeof target){
+    assert(a&&b&&a!==b,q.id);
+    assert(!a.nearIds?.includes(b.id)&&!b.nearIds?.includes(a.id),q.id);
+    sources.add(a.id);sources.add(b.id);
    }
+   switch(family.familyId){
+    case "F01":
+     assert.equal(answer,target.meaningPa);
+     for(const option of q.options)if(option!==answer)assert(target.distractors.includes(option));
+     break;
+    case "F02":case "F03":case "F04":case "F05":{
+     const field=family.familyId==="F02"?"secondPartPa":family.familyId==="F04"?"firstPartPa":"proverbPa";
+     assert.equal(answer,target[field]);
+     assert(q.stem.includes(family.familyId==="F02"?target.firstPartPa:family.familyId==="F04"?target.secondPartPa:family.familyId==="F03"?target.meaningPa:target.situationPa),q.id);
+     for(const option of q.options)if(option!==answer)contrast(target,CP012_AUTHORITIES.find(a=>a[field]===option)!);
+     break;
+    }
+    case "F06":
+     assert.equal(new Set(q.options.map(o=>o.split(" — ")[1])).size,4,q.id);
+     for(const option of q.options){
+      const [proverb,meaning]=option.split(" — ");
+      const a=byProverb.get(proverb!)!,b=byMeaning.get(meaning!)!;
+      assert.equal(a===b,option===answer,q.id);
+      if(a===b)assert.equal(a,target);
+      else contrast(a,b);
+     }
+     break;
+    case "F07":{
+     const other=byId.get(q.metadata.authorityIds[1]!)!;
+     contrast(target,other);second.add(other.id);
+     assert(q.stem.includes("1. "+target.meaningPa+"\n2. "+other.meaningPa));
+     assert.equal(answer,target.proverbPa+" — "+other.proverbPa);
+     for(const option of q.options){
+      const [x,y]=option.split(" — ");
+      if(x!==target.proverbPa)contrast(target,byProverb.get(x!)!);
+      if(y!==other.proverbPa)contrast(other,byProverb.get(y!)!);
+     }
+     break;
+    }
+    case "F08":{
+     const claims=q.stem.split("\n").slice(0,2).map(line=>{
+      const match=line.match(/‘(.+)’ ਦਾ ਭਾਵ ‘(.+)’ ਹੈ।$/u);
+      assert(match,line);
+      const a=byProverb.get(match[1]!)!,b=byMeaning.get(match[2]!)!;
+      if(a!==b)contrast(a,b);
+      return {a,b};
+     });
+     const left=claims[0]!,right=claims[1]!;
+     assert.equal(left.a,target);assert.equal(right.a.id,q.metadata.authorityIds[1]);
+     contrast(left.a,right.a);second.add(right.a.id);
+     assert.notEqual(left.b,right.b,q.id);
+     const score=(left.a===left.b?0:2)+(right.a===right.b?0:1);
+     assert.equal(answer,verdicts[score],q.id);
+     distribution[score]!++;
+    }
+   }
+   assert.deepEqual(new Set(q.metadata.authorityIds),sources,q.id);
+   assert.deepEqual(family.generate(seed,difficulty),q);
    assert(!local.has(q.metadata.fingerprint),`${q.id}: duplicate family fingerprint`);local.add(q.metadata.fingerprint);
    assert(!global.has(q.metadata.fingerprint),`${q.id}: cross-family collision`);global.add(q.metadata.fingerprint);
-   if(["F03","F05"].includes(family.familyId)){
-    const target=byId.get(q.metadata.authorityIds[0]!)!;
-    for(const other of CP012_AUTHORITIES)if(target.nearIds?.includes(other.id)||other.nearIds?.includes(target.id))
-     assert(!q.options.includes(other.proverbPa),`${q.id}: ${other.id} is also a right answer`);
-   }
    targetAuthorityCoverage.add(q.metadata.authorityIds[0]!);
    if(family.familyId==="F08")f08Verdicts.add(q.options[q.correctIndex]!);
   }
  }
+ if(family.familyId==="F07"||family.familyId==="F08")assert.equal(second.size,156);
  assert.equal(local.size,family.semanticCapacity,`${family.familyId}: semantic capacity mismatch`);
  assert.equal(targetAuthorityCoverage.size,156,`${family.familyId}: every exhaustive CP012 authority must be exercised as a target`);
 }
+assert.deepEqual(distribution,[1248,1248,1248,1248]);
 assert.equal(global.size,7176);
 assert.equal(f08Verdicts.size,4,"F08 must expose all four truth outcomes");
 
