@@ -2,6 +2,7 @@ import { strict as assert } from "node:assert";
 
 import { getGeneratedItemApprovalDisposition } from "../../lib/admin-question-studio-approval-policy";
 import { generateQuestionStudioQuestions, listQuestionStudioPackages } from "../engine-registry";
+import { SCI_001_EXAM_ADDITIONS_V1 } from "../../knowledge-v1/science/sci-001-exam-additions-v1";
 import {
   SCI_001_QUESTION_STUDIO_CORPUS_V1,
   SCI_001_STANDARD_REVIEW_ONLY_PACKAGE_V1,
@@ -29,15 +30,25 @@ assert.equal(pkg.publiclyPublishable, false);
 assert.equal(pkg.automaticStudentPublication, false);
 assert.equal(pkg.productionReleaseAuthorized, false);
 assert.equal(pkg.metadata?.cpCount, 40);
-assert.equal(pkg.metadata?.questionsPerLanguage, 2973);
-assert.equal(pkg.metadata?.multilingualSurfaceCount, 8919);
+assert.equal(pkg.metadata?.questionsPerLanguage, 3167);
+assert.equal(pkg.metadata?.multilingualSurfaceCount, 9501);
 assert.ok(Number(pkg.metadata?.qlCount) > 0);
 
 for (const language of ["en", "hi", "pa"] as const) {
   const corpus = SCI_001_QUESTION_STUDIO_CORPUS_V1[language];
-  assert.equal(corpus.length, 2973, `${language}: corpus count`);
-  assert.equal(new Set(corpus.map((q) => q.questionId)).size, 2973, `${language}: unique ids`);
+  assert.equal(corpus.length, 3167, `${language}: corpus count`);
+  assert.equal(new Set(corpus.map((q) => q.questionId)).size, 3167, `${language}: unique ids`);
   assert.equal(new Set(corpus.map((q) => q.cpId)).size, 40, `${language}: CP count`);
+  const additions = corpus.slice(2973);
+  assert.equal(additions.length, SCI_001_EXAM_ADDITIONS_V1.length, `${language}: additions follow the frozen questions`);
+  const frozenQls = new Set(corpus.slice(0, 2973).map((q) => `${q.cpId}:${q.qlId}`));
+  for (const q of additions) {
+    assert.ok(q.englishQuestionId.includes("-X1-"), q.questionId);
+    assert.ok(frozenQls.has(`${q.cpId}:${q.qlId}`), `${q.questionId}: known question family`);
+    const text = [q.stem, ...q.options, q.explanation].join(" ");
+    if (language === "hi") assert.doesNotMatch(text, /[\u0A00-\u0A7F]/, q.questionId);
+    if (language === "pa") assert.doesNotMatch(text, /[\u0900-\u0963]/, q.questionId);
+  }
 }
 
 assert.equal(isSci001QuestionStudioRequestV1({ packageId: "SCI-001" }), true);
@@ -167,4 +178,4 @@ await assert.rejects(
   /only supports review-only runtime/i,
 );
 
-console.log("[SCI-001-QUESTION-STUDIO] PASS CPs=40 questionsPerLanguage=2973 languages=en,hi,pa review-only");
+console.log("[SCI-001-QUESTION-STUDIO] PASS CPs=40 questionsPerLanguage=3167 languages=en,hi,pa review-only");
