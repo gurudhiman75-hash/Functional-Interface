@@ -4,6 +4,7 @@ import {
   ENV_001_ADDED_TOPIC_SOURCE_ID_V1,
   ENV_001_EDITORIAL_CORRECTIONS_V1,
 } from "../../knowledge-v1/environment-ecology/env-001-editorial-corrections-v1";
+import { ENV_001_EXAM_ADDITIONS_V1 } from "../../knowledge-v1/environment-ecology/env-001-exam-additions-v1";
 import {
   applyEnvHindiWordingV1,
   applyEnvPunjabiVocabularyV1,
@@ -22,7 +23,14 @@ const source = Array.from({ length: 20 }, (_, i) =>
 
 const ids = new Set(source.map((q) => q.questionId));
 for (const id of Object.keys(ENV_001_EDITORIAL_CORRECTIONS_V1)) assert.ok(ids.has(id), `${id}: unknown question`);
-assert.equal(served.en.length, source.length);
+assert.equal(served.en.length, source.length + ENV_001_EXAM_ADDITIONS_V1.length);
+for (const locale of ["en", "hi", "pa"] as const) {
+  for (const q of served[locale].slice(source.length)) {
+    assert.equal(new Set(q.options).size, 4, `${q.questionId}: options`);
+    assert.equal(q.canonicalAnswer, q.options[q.correctIndex]);
+    assert.doesNotMatch(q.stem, /[:：]$/u, `${q.questionId}: stem must not end with a colon`);
+  }
+}
 
 source.forEach((before, index) => {
   const after = served.en[index]!;

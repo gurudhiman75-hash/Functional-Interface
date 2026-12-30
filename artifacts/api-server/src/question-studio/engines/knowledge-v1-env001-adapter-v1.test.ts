@@ -30,14 +30,14 @@ assert.equal(pkg.automaticStudentPublication, false);
 assert.equal(pkg.productionReleaseAuthorized, false);
 assert.equal(pkg.metadata?.cpCount, 20);
 assert.equal(pkg.metadata?.qlCount, 255);
-assert.equal(pkg.metadata?.questionsPerLanguage, 1020);
-assert.equal(pkg.metadata?.multilingualSurfaceCount, 3060);
+assert.equal(pkg.metadata?.questionsPerLanguage, 1169);
+assert.equal(pkg.metadata?.multilingualSurfaceCount, 3507);
 assert.equal(pkg.metadata?.payloadsPerPermanentQlPerLanguage, 4);
 
 for (const language of ["en", "hi", "pa"] as const) {
   const corpus = ENV_001_QUESTION_STUDIO_CORPUS_V1[language];
-  assert.equal(corpus.length, 1020, `${language}: corpus count`);
-  assert.equal(new Set(corpus.map((q) => q.questionId)).size, 1020, `${language}: unique ids`);
+  assert.equal(corpus.length, 1169, `${language}: corpus count`);
+  assert.equal(new Set(corpus.map((q) => q.questionId)).size, 1169, `${language}: unique ids`);
   assert.equal(new Set(corpus.map((q) => q.cpId)).size, 20, `${language}: CP count`);
   assert.equal(new Set(corpus.map((q) => q.qlId)).size, 255, `${language}: QL count`);
 }
@@ -160,4 +160,4 @@ await assert.rejects(
   /only supports review-only runtime/i,
 );
 
-console.log("[ENV-001-QUESTION-STUDIO] PASS CPs=20 QLs=255 questionsPerLanguage=1020 languages=en,hi,pa review-only");
+console.log("[ENV-001-QUESTION-STUDIO] PASS CPs=20 QLs=255 questionsPerLanguage=1169 languages=en,hi,pa review-only");

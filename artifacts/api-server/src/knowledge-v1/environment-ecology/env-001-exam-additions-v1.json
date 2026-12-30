@@ -1,0 +1,5664 @@
+[
+ {
+  "questionId": "ENV-CP001-X1-001",
+  "cpId": "ENV-CP-001",
+  "qlId": "ENV-001-QL-003",
+  "qlName": "Identify an ecological level from a situation",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "A pond had 40 lotus plants last year and 12 new plants grew this year. What is the birth rate per plant per year?",
+   "options": [
+    "0.3",
+    "3.3",
+    "0.4",
+    "0.12"
+   ],
+   "explanation": "Birth rate = new plants ÷ original plants = 12 ÷ 40 = 0.3."
+  },
+  "hi": {
+   "stem": "एक तालाब में पिछले वर्ष 40 कमल के पौधे थे और इस वर्ष 12 नए पौधे उगे। प्रति पौधा प्रति वर्ष जन्म दर कितनी है?",
+   "options": [
+    "0.3",
+    "3.3",
+    "0.4",
+    "0.12"
+   ],
+   "explanation": "जन्म दर = नए पौधे ÷ मूल पौधे = 12 ÷ 40 = 0.3।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਛੱਪੜ ਵਿੱਚ ਪਿਛਲੇ ਸਾਲ 40 ਕਮਲ ਦੇ ਪੌਦੇ ਸਨ ਅਤੇ ਇਸ ਸਾਲ 12 ਨਵੇਂ ਪੌਦੇ ਉੱਗੇ। ਪ੍ਰਤੀ ਪੌਦਾ ਪ੍ਰਤੀ ਸਾਲ ਜਨਮ ਦਰ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "0.3",
+    "3.3",
+    "0.4",
+    "0.12"
+   ],
+   "explanation": "ਜਨਮ ਦਰ = ਨਵੇਂ ਪੌਦੇ ÷ ਮੂਲ ਪੌਦੇ = 12 ÷ 40 = 0.3।"
+  }
+ },
+ {
+  "questionId": "ENV-CP001-X1-002",
+  "cpId": "ENV-CP-001",
+  "qlId": "ENV-001-QL-003",
+  "qlName": "Identify an ecological level from a situation",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A forest had 200 deer. In one year 40 were born, 25 died, 10 came in and 5 left. How many deer are there now?",
+   "options": [
+    "230",
+    "210",
+    "215",
+    "220"
+   ],
+   "explanation": "200 + 40 − 25 + 10 − 5 = 220."
+  },
+  "hi": {
+   "stem": "एक वन में 200 हिरण थे। एक वर्ष में 40 पैदा हुए, 25 मरे, 10 बाहर से आए और 5 चले गए। अब कितने हिरण हैं?",
+   "options": [
+    "230",
+    "210",
+    "215",
+    "220"
+   ],
+   "explanation": "200 + 40 − 25 + 10 − 5 = 220।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਜੰਗਲ ਵਿੱਚ 200 ਹਿਰਨ ਸਨ। ਇੱਕ ਸਾਲ ਵਿੱਚ 40 ਜੰਮੇ, 25 ਮਰੇ, 10 ਬਾਹਰੋਂ ਆਏ ਅਤੇ 5 ਚਲੇ ਗਏ। ਹੁਣ ਕਿੰਨੇ ਹਿਰਨ ਹਨ?",
+   "options": [
+    "230",
+    "210",
+    "215",
+    "220"
+   ],
+   "explanation": "200 + 40 − 25 + 10 − 5 = 220।"
+  }
+ },
+ {
+  "questionId": "ENV-CP002-X1-001",
+  "cpId": "ENV-CP-002",
+  "qlId": "ENV-002-QL-008",
+  "qlName": "Correct ecological role pair",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The gross primary productivity of a forest is 900 units and its plants use 350 units in respiration. What is the net primary productivity?",
+   "options": [
+    "1,250 units",
+    "550 units",
+    "900 units",
+    "350 units"
+   ],
+   "explanation": "Net primary productivity = gross productivity − respiration = 900 − 350 = 550 units."
+  },
+  "hi": {
+   "stem": "एक वन की सकल प्राथमिक उत्पादकता 900 इकाई है और पौधे श्वसन में 350 इकाई खर्च करते हैं। शुद्ध प्राथमिक उत्पादकता कितनी है?",
+   "options": [
+    "1,250 इकाई",
+    "550 इकाई",
+    "900 इकाई",
+    "350 इकाई"
+   ],
+   "explanation": "शुद्ध प्राथमिक उत्पादकता = सकल उत्पादकता − श्वसन = 900 − 350 = 550 इकाई।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਜੰਗਲ ਦੀ ਕੁੱਲ ਮੁੱਢਲੀ ਉਤਪਾਦਕਤਾ 900 ਇਕਾਈਆਂ ਹੈ ਅਤੇ ਪੌਦੇ ਸਾਹ ਕਿਰਿਆ ਵਿੱਚ 350 ਇਕਾਈਆਂ ਖ਼ਰਚਦੇ ਹਨ। ਸ਼ੁੱਧ ਮੁੱਢਲੀ ਉਤਪਾਦਕਤਾ ਕਿੰਨੀ ਹੈ?",
+   "options": [
+    "1,250 ਇਕਾਈਆਂ",
+    "550 ਇਕਾਈਆਂ",
+    "900 ਇਕਾਈਆਂ",
+    "350 ਇਕਾਈਆਂ"
+   ],
+   "explanation": "ਸ਼ੁੱਧ ਮੁੱਢਲੀ ਉਤਪਾਦਕਤਾ = ਕੁੱਲ ਉਤਪਾਦਕਤਾ − ਸਾਹ ਕਿਰਿਆ = 900 − 350 = 550 ਇਕਾਈਆਂ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP003-X1-001",
+  "cpId": "ENV-CP-003",
+  "qlId": "ENV-003-QL-011",
+  "qlName": "Statement evaluation",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In a food chain, plants hold 20,000 J of energy. By the 10% law, how much energy reaches the herbivores?",
+   "options": [
+    "10,000 J",
+    "200 J",
+    "2,000 J",
+    "20 J"
+   ],
+   "explanation": "Only about 10% of the energy passes to the next level: 10% of 20,000 J = 2,000 J."
+  },
+  "hi": {
+   "stem": "एक खाद्य श्रृंखला में पौधों के पास 20,000 J ऊर्जा है। 10% नियम के अनुसार शाकाहारियों तक कितनी ऊर्जा पहुँचेगी?",
+   "options": [
+    "10,000 J",
+    "200 J",
+    "2,000 J",
+    "20 J"
+   ],
+   "explanation": "अगले स्तर तक लगभग 10% ऊर्जा ही जाती है: 20,000 J का 10% = 2,000 J।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਭੋਜਨ ਲੜੀ ਵਿੱਚ ਪੌਦਿਆਂ ਕੋਲ 20,000 J ਊਰਜਾ ਹੈ। 10% ਨਿਯਮ ਅਨੁਸਾਰ ਸ਼ਾਕਾਹਾਰੀਆਂ ਤੱਕ ਕਿੰਨੀ ਊਰਜਾ ਪਹੁੰਚੇਗੀ?",
+   "options": [
+    "10,000 J",
+    "200 J",
+    "2,000 J",
+    "20 J"
+   ],
+   "explanation": "ਅਗਲੇ ਪੱਧਰ ਤੱਕ ਲਗਭਗ 10% ਊਰਜਾ ਹੀ ਜਾਂਦੀ ਹੈ: 20,000 J ਦਾ 10% = 2,000 J।"
+  }
+ },
+ {
+  "questionId": "ENV-CP003-X1-002",
+  "cpId": "ENV-CP-003",
+  "qlId": "ENV-003-QL-011",
+  "qlName": "Statement evaluation",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In grass → grasshopper → frog → snake, the snake gets 5 J of energy. By the 10% law, how much energy did the grass have?",
+   "options": [
+    "50,000 J",
+    "500 J",
+    "50 J",
+    "5,000 J"
+   ],
+   "explanation": "There are three transfers, so multiply by 10 three times: 5 × 1,000 = 5,000 J."
+  },
+  "hi": {
+   "stem": "घास → टिड्डा → मेंढक → साँप में साँप को 5 J ऊर्जा मिलती है। 10% नियम के अनुसार घास में कितनी ऊर्जा थी?",
+   "options": [
+    "50,000 J",
+    "500 J",
+    "50 J",
+    "5,000 J"
+   ],
+   "explanation": "ऊर्जा तीन बार आगे जाती है, इसलिए तीन बार 10 से गुणा करें: 5 × 1,000 = 5,000 J।"
+  },
+  "pa": {
+   "stem": "ਘਾਹ → ਟਿੱਡਾ → ਡੱਡੂ → ਸੱਪ ਵਿੱਚ ਸੱਪ ਨੂੰ 5 J ਊਰਜਾ ਮਿਲਦੀ ਹੈ। 10% ਨਿਯਮ ਅਨੁਸਾਰ ਘਾਹ ਵਿੱਚ ਕਿੰਨੀ ਊਰਜਾ ਸੀ?",
+   "options": [
+    "50,000 J",
+    "500 J",
+    "50 J",
+    "5,000 J"
+   ],
+   "explanation": "ਊਰਜਾ ਤਿੰਨ ਵਾਰ ਅੱਗੇ ਜਾਂਦੀ ਹੈ, ਇਸ ਲਈ ਤਿੰਨ ਵਾਰ 10 ਨਾਲ ਗੁਣਾ ਕਰੋ: 5 × 1,000 = 5,000 J।"
+  }
+ },
+ {
+  "questionId": "ENV-CP003-X1-003",
+  "cpId": "ENV-CP-003",
+  "qlId": "ENV-003-QL-008",
+  "qlName": "Predator–prey relation",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "A pesticide kills most of the fish in a pond, and mosquitoes then increase sharply. Why?",
+   "options": [
+    "The water becomes colder",
+    "Fewer fish are left to eat the larvae",
+    "Dead fish turn into mosquitoes",
+    "The pesticide feeds the mosquitoes"
+   ],
+   "explanation": "Fish eat mosquito larvae. When the predator falls, the prey increases."
+  },
+  "hi": {
+   "stem": "कीटनाशक से एक तालाब की अधिकतर मछलियाँ मर जाती हैं और फिर मच्छर तेज़ी से बढ़ जाते हैं। क्यों?",
+   "options": [
+    "पानी अधिक ठंडा हो जाता है",
+    "लार्वा खाने वाली मछलियाँ कम हो गईं",
+    "मरी मछलियाँ मच्छर बन जाती हैं",
+    "कीटनाशक मच्छरों का भोजन है"
+   ],
+   "explanation": "मछलियाँ मच्छर के लार्वा खाती हैं। शिकारी घटने पर शिकार बढ़ता है।"
+  },
+  "pa": {
+   "stem": "ਕੀਟਨਾਸ਼ਕ ਨਾਲ ਇੱਕ ਛੱਪੜ ਦੀਆਂ ਬਹੁਤੀਆਂ ਮੱਛੀਆਂ ਮਰ ਜਾਂਦੀਆਂ ਹਨ ਅਤੇ ਫਿਰ ਮੱਛਰ ਤੇਜ਼ੀ ਨਾਲ ਵਧ ਜਾਂਦੇ ਹਨ। ਕਿਉਂ?",
+   "options": [
+    "ਪਾਣੀ ਵੱਧ ਠੰਢਾ ਹੋ ਜਾਂਦਾ ਹੈ",
+    "ਲਾਰਵਾ ਖਾਣ ਵਾਲੀਆਂ ਮੱਛੀਆਂ ਘਟ ਗਈਆਂ",
+    "ਮਰੀਆਂ ਮੱਛੀਆਂ ਮੱਛਰ ਬਣ ਜਾਂਦੀਆਂ ਹਨ",
+    "ਕੀਟਨਾਸ਼ਕ ਮੱਛਰਾਂ ਦਾ ਭੋਜਨ ਹੈ"
+   ],
+   "explanation": "ਮੱਛੀਆਂ ਮੱਛਰ ਦੇ ਲਾਰਵੇ ਖਾਂਦੀਆਂ ਹਨ। ਸ਼ਿਕਾਰੀ ਘਟਣ ਉੱਤੇ ਸ਼ਿਕਾਰ ਵਧਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP003-X1-004",
+  "cpId": "ENV-CP-003",
+  "qlId": "ENV-003-QL-011",
+  "qlName": "Statement evaluation",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "A lichen is a partnership between a fungus and which other organism?",
+   "options": [
+    "An alga",
+    "A moss",
+    "An insect",
+    "A virus"
+   ],
+   "explanation": "The alga (or a cyanobacterium) makes food and the fungus gives shelter and water."
+  },
+  "hi": {
+   "stem": "लाइकेन एक कवक और किस अन्य जीव की साझेदारी है?",
+   "options": [
+    "शैवाल",
+    "मॉस",
+    "कीट",
+    "विषाणु"
+   ],
+   "explanation": "शैवाल (या नील-हरित जीवाणु) भोजन बनाता है और कवक आश्रय व पानी देता है।"
+  },
+  "pa": {
+   "stem": "ਲਾਈਕੇਨ ਉੱਲੀ ਅਤੇ ਕਿਸ ਹੋਰ ਜੀਵ ਦੀ ਸਾਂਝ ਹੈ?",
+   "options": [
+    "ਕਾਈ (ਐਲਗੀ)",
+    "ਮੌਸ",
+    "ਕੀੜਾ",
+    "ਵਿਸ਼ਾਣੂ"
+   ],
+   "explanation": "ਕਾਈ (ਜਾਂ ਨੀਲੇ-ਹਰੇ ਜੀਵਾਣੂ) ਭੋਜਨ ਬਣਾਉਂਦੀ ਹੈ ਅਤੇ ਉੱਲੀ ਆਸਰਾ ਅਤੇ ਪਾਣੀ ਦਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP003-X1-005",
+  "cpId": "ENV-CP-003",
+  "qlId": "ENV-003-QL-009",
+  "qlName": "Correct pair",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Cuscuta (dodder) growing on a hedge and taking food from it is an example of which relation?",
+   "options": [
+    "Commensalism",
+    "Mutualism",
+    "Parasitism",
+    "Predation"
+   ],
+   "explanation": "Cuscuta gains food while the hedge plant is harmed."
+  },
+  "hi": {
+   "stem": "बाड़ पर उगकर उससे भोजन लेने वाली अमरबेल किस संबंध का उदाहरण है?",
+   "options": [
+    "सहभोजिता",
+    "सहोपकारिता",
+    "परजीविता",
+    "परभक्षण"
+   ],
+   "explanation": "अमरबेल को भोजन मिलता है और बाड़ के पौधे को हानि होती है।"
+  },
+  "pa": {
+   "stem": "ਵਾੜ ਉੱਤੇ ਉੱਗ ਕੇ ਉਸ ਤੋਂ ਭੋਜਨ ਲੈਣ ਵਾਲੀ ਅਮਰਵੇਲ ਕਿਸ ਸੰਬੰਧ ਦੀ ਉਦਾਹਰਨ ਹੈ?",
+   "options": [
+    "ਇੱਕ-ਪਾਸੜ ਲਾਭ ਦਾ ਸੰਬੰਧ",
+    "ਆਪਸੀ ਲਾਭ ਦਾ ਸੰਬੰਧ",
+    "ਪਰਜੀਵੀ ਸੰਬੰਧ",
+    "ਸ਼ਿਕਾਰ"
+   ],
+   "explanation": "ਅਮਰਵੇਲ ਨੂੰ ਭੋਜਨ ਮਿਲਦਾ ਹੈ ਅਤੇ ਵਾੜ ਦੇ ਪੌਦੇ ਨੂੰ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP003-X1-006",
+  "cpId": "ENV-CP-003",
+  "qlId": "ENV-003-QL-010",
+  "qlName": "Incorrect pair",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A cattle egret eats insects stirred up by grazing cattle, and the cattle are not affected. What is this relation called?",
+   "options": [
+    "Amensalism",
+    "Competition",
+    "Parasitism",
+    "Commensalism"
+   ],
+   "explanation": "One gains and the other is neither helped nor harmed."
+  },
+  "hi": {
+   "stem": "बगुला चरते हुए पशुओं के चलने से उड़े कीट खाता है और पशुओं पर कोई असर नहीं होता। यह कौन-सा संबंध है?",
+   "options": [
+    "अमेंसलिज़्म",
+    "प्रतिस्पर्धा",
+    "परजीविता",
+    "सहभोजिता"
+   ],
+   "explanation": "एक को लाभ होता है और दूसरे को न लाभ, न हानि।"
+  },
+  "pa": {
+   "stem": "ਬਗਲਾ ਚਰਦੇ ਪਸ਼ੂਆਂ ਦੇ ਤੁਰਨ ਨਾਲ ਉੱਡੇ ਕੀੜੇ ਖਾਂਦਾ ਹੈ ਅਤੇ ਪਸ਼ੂਆਂ ਉੱਤੇ ਕੋਈ ਅਸਰ ਨਹੀਂ ਹੁੰਦਾ। ਇਹ ਕਿਹੜਾ ਸੰਬੰਧ ਹੈ?",
+   "options": [
+    "ਇੱਕ-ਪਾਸੜ ਨੁਕਸਾਨ ਦਾ ਸੰਬੰਧ",
+    "ਮੁਕਾਬਲਾ",
+    "ਪਰਜੀਵੀ ਸੰਬੰਧ",
+    "ਇੱਕ-ਪਾਸੜ ਲਾਭ ਦਾ ਸੰਬੰਧ"
+   ],
+   "explanation": "ਇੱਕ ਨੂੰ ਲਾਭ ਹੁੰਦਾ ਹੈ ਅਤੇ ਦੂਜੇ ਨੂੰ ਨਾ ਲਾਭ, ਨਾ ਨੁਕਸਾਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP003-X1-007",
+  "cpId": "ENV-CP-003",
+  "qlId": "ENV-003-QL-004",
+  "qlName": "Food web",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Vultures feeding on dead animals are best described as which of these?",
+   "options": [
+    "Parasites",
+    "Herbivores",
+    "Scavengers",
+    "Producers"
+   ],
+   "explanation": "Scavengers eat animals that are already dead and keep the area clean."
+  },
+  "hi": {
+   "stem": "मरे हुए पशुओं को खाने वाले गिद्ध किस वर्ग में आते हैं?",
+   "options": [
+    "परजीवी",
+    "शाकाहारी",
+    "मुर्दाखोर",
+    "उत्पादक"
+   ],
+   "explanation": "मुर्दाखोर पहले से मरे जीवों को खाते हैं और क्षेत्र को साफ रखते हैं।"
+  },
+  "pa": {
+   "stem": "ਮਰੇ ਹੋਏ ਪਸ਼ੂਆਂ ਨੂੰ ਖਾਣ ਵਾਲੀਆਂ ਗਿਰਝਾਂ ਕਿਸ ਵਰਗ ਵਿੱਚ ਆਉਂਦੀਆਂ ਹਨ?",
+   "options": [
+    "ਪਰਜੀਵੀ",
+    "ਸ਼ਾਕਾਹਾਰੀ",
+    "ਮੁਰਦਾਰਖੋਰ",
+    "ਉਤਪਾਦਕ"
+   ],
+   "explanation": "ਮੁਰਦਾਰਖੋਰ ਪਹਿਲਾਂ ਤੋਂ ਮਰੇ ਜੀਵ ਖਾਂਦੇ ਹਨ ਅਤੇ ਇਲਾਕਾ ਸਾਫ਼ ਰੱਖਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP003-X1-008",
+  "cpId": "ENV-CP-003",
+  "qlId": "ENV-003-QL-006",
+  "qlName": "Energy-flow direction",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Assertion (A): The pyramid of energy is always upright.\nReason (R): Some energy is lost as heat at every trophic level.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "So each higher level has less energy than the one below it."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): ऊर्जा का पिरामिड सदा सीधा होता है।\nकारण (R): हर पोषण स्तर पर कुछ ऊर्जा ऊष्मा के रूप में नष्ट होती है।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "इसलिए हर ऊपरी स्तर में निचले स्तर से कम ऊर्जा होती है।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਊਰਜਾ ਦਾ ਪਿਰਾਮਿਡ ਹਮੇਸ਼ਾ ਸਿੱਧਾ ਹੁੰਦਾ ਹੈ।\nਕਾਰਨ (R): ਹਰ ਪੋਸ਼ਣ ਪੱਧਰ ਉੱਤੇ ਕੁਝ ਊਰਜਾ ਗਰਮੀ ਵਜੋਂ ਨਸ਼ਟ ਹੁੰਦੀ ਹੈ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਲਈ ਹਰ ਉੱਪਰਲੇ ਪੱਧਰ ਵਿੱਚ ਹੇਠਲੇ ਪੱਧਰ ਨਾਲੋਂ ਘੱਟ ਊਰਜਾ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP004-X1-001",
+  "cpId": "ENV-CP-004",
+  "qlId": "ENV-004-QL-009",
+  "qlName": "Correct process pair",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Why do farmers grow a pulse crop between two cereal crops?",
+   "options": [
+    "It makes the soil acidic",
+    "It adds nitrogen to the soil",
+    "It removes all the weeds",
+    "It uses no water"
+   ],
+   "explanation": "Rhizobium in the root nodules of pulses fixes nitrogen from the air."
+  },
+  "hi": {
+   "stem": "किसान दो अनाज फसलों के बीच दलहन क्यों उगाते हैं?",
+   "options": [
+    "यह मिट्टी को अम्लीय बनाता है",
+    "यह मिट्टी में नाइट्रोजन बढ़ाता है",
+    "यह सारे खरपतवार हटा देता है",
+    "इसे पानी नहीं चाहिए"
+   ],
+   "explanation": "दलहन की जड़ ग्रंथियों में राइज़ोबियम हवा की नाइट्रोजन को स्थिर करता है।"
+  },
+  "pa": {
+   "stem": "ਕਿਸਾਨ ਅਨਾਜ ਦੀਆਂ ਦੋ ਫ਼ਸਲਾਂ ਵਿਚਕਾਰ ਦਾਲਾਂ ਕਿਉਂ ਬੀਜਦੇ ਹਨ?",
+   "options": [
+    "ਇਹ ਮਿੱਟੀ ਨੂੰ ਤੇਜ਼ਾਬੀ ਬਣਾਉਂਦੀਆਂ ਹਨ",
+    "ਇਹ ਮਿੱਟੀ ਵਿੱਚ ਨਾਈਟ੍ਰੋਜਨ ਵਧਾਉਂਦੀਆਂ ਹਨ",
+    "ਇਹ ਸਾਰੇ ਨਦੀਨ ਖ਼ਤਮ ਕਰ ਦਿੰਦੀਆਂ ਹਨ",
+    "ਇਨ੍ਹਾਂ ਨੂੰ ਪਾਣੀ ਨਹੀਂ ਚਾਹੀਦਾ"
+   ],
+   "explanation": "ਦਾਲਾਂ ਦੀਆਂ ਜੜ੍ਹ-ਗੰਢਾਂ ਵਿੱਚ ਰਾਈਜ਼ੋਬੀਅਮ ਹਵਾ ਦੀ ਨਾਈਟ੍ਰੋਜਨ ਨੂੰ ਬੰਨ੍ਹਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP005-X1-001",
+  "cpId": "ENV-CP-005",
+  "qlId": "ENV-005-QL-011",
+  "qlName": "Statement evaluation",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Why do conifers of the taiga have a cone-like shape?",
+   "options": [
+    "Snow slides off easily",
+    "To store water in the trunk",
+    "To attract insects",
+    "To catch more rain"
+   ],
+   "explanation": "Sloping branches let snow slide off, so they do not break."
+  },
+  "hi": {
+   "stem": "टैगा के शंकुधारी वृक्षों का आकार शंकु जैसा क्यों होता है?",
+   "options": [
+    "बर्फ आसानी से फिसल जाती है",
+    "तने में पानी जमा करने के लिए",
+    "कीटों को आकर्षित करने के लिए",
+    "अधिक वर्षा पकड़ने के लिए"
+   ],
+   "explanation": "झुकी शाखाओं से बर्फ फिसल जाती है और शाखाएँ टूटती नहीं।"
+  },
+  "pa": {
+   "stem": "ਟਾਇਗਾ ਦੇ ਸ਼ੰਕੂਦਾਰ ਰੁੱਖਾਂ ਦੀ ਸ਼ਕਲ ਸ਼ੰਕੂ ਵਰਗੀ ਕਿਉਂ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਬਰਫ਼ ਸੌਖਿਆਂ ਹੀ ਤਿਲਕ ਜਾਂਦੀ ਹੈ",
+    "ਤਣੇ ਵਿੱਚ ਪਾਣੀ ਜਮ੍ਹਾਂ ਕਰਨ ਲਈ",
+    "ਕੀੜਿਆਂ ਨੂੰ ਖਿੱਚਣ ਲਈ",
+    "ਵੱਧ ਮੀਂਹ ਫੜਨ ਲਈ"
+   ],
+   "explanation": "ਝੁਕੀਆਂ ਟਾਹਣੀਆਂ ਤੋਂ ਬਰਫ਼ ਤਿਲਕ ਜਾਂਦੀ ਹੈ ਅਤੇ ਟਾਹਣੀਆਂ ਟੁੱਟਦੀਆਂ ਨਹੀਂ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP005-X1-002",
+  "cpId": "ENV-CP-005",
+  "qlId": "ENV-005-QL-003",
+  "qlName": "Grassland and desert",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Why do many desert plants have thick stems and spines instead of leaves?",
+   "options": [
+    "To grow faster",
+    "To store water and lose less of it",
+    "To make more flowers",
+    "To take in more sunlight"
+   ],
+   "explanation": "The stem stores water, and spines lose far less water than leaves."
+  },
+  "hi": {
+   "stem": "कई मरुस्थलीय पौधों में मोटे तने और पत्तियों की जगह काँटे क्यों होते हैं?",
+   "options": [
+    "तेज़ी से बढ़ने के लिए",
+    "पानी जमा करने और बचाने के लिए",
+    "अधिक फूल बनाने के लिए",
+    "अधिक धूप लेने के लिए"
+   ],
+   "explanation": "तना पानी जमा करता है और काँटों से पत्तियों की तुलना में बहुत कम पानी उड़ता है।"
+  },
+  "pa": {
+   "stem": "ਕਈ ਮਾਰੂਥਲੀ ਪੌਦਿਆਂ ਦੇ ਤਣੇ ਮੋਟੇ ਅਤੇ ਪੱਤਿਆਂ ਦੀ ਥਾਂ ਕੰਡੇ ਕਿਉਂ ਹੁੰਦੇ ਹਨ?",
+   "options": [
+    "ਤੇਜ਼ੀ ਨਾਲ ਵਧਣ ਲਈ",
+    "ਪਾਣੀ ਜਮ੍ਹਾਂ ਕਰਨ ਅਤੇ ਬਚਾਉਣ ਲਈ",
+    "ਵੱਧ ਫੁੱਲ ਬਣਾਉਣ ਲਈ",
+    "ਵੱਧ ਧੁੱਪ ਲੈਣ ਲਈ"
+   ],
+   "explanation": "ਤਣਾ ਪਾਣੀ ਜਮ੍ਹਾਂ ਕਰਦਾ ਹੈ ਅਤੇ ਕੰਡਿਆਂ ਤੋਂ ਪੱਤਿਆਂ ਨਾਲੋਂ ਬਹੁਤ ਘੱਟ ਪਾਣੀ ਉੱਡਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP005-X1-003",
+  "cpId": "ENV-CP-005",
+  "qlId": "ENV-005-QL-010",
+  "qlName": "Incorrect pair",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "MISHTI, a scheme of the Government of India launched in 2023, is about growing which of these?",
+   "options": [
+    "Bamboo",
+    "Medicinal plants",
+    "Millets",
+    "Mangroves"
+   ],
+   "explanation": "MISHTI stands for Mangrove Initiative for Shoreline Habitats and Tangible Incomes."
+  },
+  "hi": {
+   "stem": "2023 में शुरू भारत सरकार की MISHTI योजना किसे उगाने से जुड़ी है?",
+   "options": [
+    "बाँस",
+    "औषधीय पौधे",
+    "मोटे अनाज",
+    "मैंग्रोव"
+   ],
+   "explanation": "MISHTI का उद्देश्य तटों पर मैंग्रोव लगाना और स्थानीय लोगों की आय बढ़ाना है।"
+  },
+  "pa": {
+   "stem": "2023 ਵਿੱਚ ਸ਼ੁਰੂ ਹੋਈ ਭਾਰਤ ਸਰਕਾਰ ਦੀ MISHTI ਯੋਜਨਾ ਕੀ ਉਗਾਉਣ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ?",
+   "options": [
+    "ਬਾਂਸ",
+    "ਦਵਾਈਆਂ ਵਾਲੇ ਪੌਦੇ",
+    "ਮੋਟੇ ਅਨਾਜ",
+    "ਮੈਂਗਰੋਵ"
+   ],
+   "explanation": "MISHTI ਦਾ ਮਕਸਦ ਤੱਟਾਂ ਉੱਤੇ ਮੈਂਗਰੋਵ ਲਾਉਣਾ ਅਤੇ ਸਥਾਨਕ ਲੋਕਾਂ ਦੀ ਆਮਦਨ ਵਧਾਉਣਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP005-X1-004",
+  "cpId": "ENV-CP-005",
+  "qlId": "ENV-005-QL-003",
+  "qlName": "Grassland and desert",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Assertion (A): Mangrove forests reduce damage from cyclones and tsunamis.\nReason (R): Their dense roots and trunks break the force of waves.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "They also hold the soil and check coastal erosion."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): मैंग्रोव वन चक्रवात और सुनामी से होने वाली हानि घटाते हैं।\nकारण (R): उनकी घनी जड़ें और तने लहरों का ज़ोर तोड़ देते हैं।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "वे मिट्टी को भी थामते हैं और तट का कटाव रोकते हैं।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਮੈਂਗਰੋਵ ਜੰਗਲ ਚੱਕਰਵਾਤ ਅਤੇ ਸੁਨਾਮੀ ਤੋਂ ਹੋਣ ਵਾਲਾ ਨੁਕਸਾਨ ਘਟਾਉਂਦੇ ਹਨ।\nਕਾਰਨ (R): ਉਨ੍ਹਾਂ ਦੀਆਂ ਸੰਘਣੀਆਂ ਜੜ੍ਹਾਂ ਅਤੇ ਤਣੇ ਲਹਿਰਾਂ ਦਾ ਜ਼ੋਰ ਤੋੜ ਦਿੰਦੇ ਹਨ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਉਹ ਮਿੱਟੀ ਨੂੰ ਵੀ ਫੜਦੇ ਹਨ ਅਤੇ ਤੱਟ ਦਾ ਖੋਰਾ ਰੋਕਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP006-X1-001",
+  "cpId": "ENV-CP-006",
+  "qlId": "ENV-006-QL-012",
+  "qlName": "Applied biodiversity distinction",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The pygmy hog, the world's smallest pig, is found in the wild mainly in which State?",
+   "options": [
+    "Assam",
+    "Gujarat",
+    "Punjab",
+    "Kerala"
+   ],
+   "explanation": "It lives in the tall grasslands of Manas National Park and nearby areas."
+  },
+  "hi": {
+   "stem": "दुनिया का सबसे छोटा सूअर पिग्मी हॉग जंगल में मुख्यतः किस राज्य में मिलता है?",
+   "options": [
+    "असम",
+    "गुजरात",
+    "पंजाब",
+    "केरल"
+   ],
+   "explanation": "यह मानस राष्ट्रीय उद्यान और आसपास की ऊँची घास में रहता है।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਸੂਰ ਪਿਗਮੀ ਹੌਗ ਜੰਗਲ ਵਿੱਚ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਸ ਰਾਜ ਵਿੱਚ ਮਿਲਦਾ ਹੈ?",
+   "options": [
+    "ਅਸਾਮ",
+    "ਗੁਜਰਾਤ",
+    "ਪੰਜਾਬ",
+    "ਕੇਰਲ"
+   ],
+   "explanation": "ਇਹ ਮਾਨਸ ਨੈਸ਼ਨਲ ਪਾਰਕ ਅਤੇ ਨੇੜਲੇ ਉੱਚੇ ਘਾਹ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP006-X1-002",
+  "cpId": "ENV-CP-006",
+  "qlId": "ENV-006-QL-010",
+  "qlName": "Concept pairs",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which is the only ape found in India?",
+   "options": [
+    "Golden langur",
+    "Slow loris",
+    "Hoolock gibbon",
+    "Lion-tailed macaque"
+   ],
+   "explanation": "The hoolock gibbon has no tail and lives in the forests of the North-East."
+  },
+  "hi": {
+   "stem": "भारत में पाया जाने वाला एकमात्र कपि (एप) कौन-सा है?",
+   "options": [
+    "सुनहरा लंगूर",
+    "स्लो लोरिस",
+    "हूलॉक गिब्बन",
+    "सिंहपुच्छी मकाक"
+   ],
+   "explanation": "हूलॉक गिब्बन की पूँछ नहीं होती और यह पूर्वोत्तर के वनों में रहता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਮਿਲਣ ਵਾਲਾ ਇੱਕੋ-ਇੱਕ ਏਪ (ਬਿਨਾਂ ਪੂਛ ਵਾਲਾ ਬਾਂਦਰ-ਵਰਗੀ ਜੀਵ) ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਸੁਨਹਿਰੀ ਲੰਗੂਰ",
+    "ਸਲੋ ਲੋਰਿਸ",
+    "ਹੂਲੌਕ ਗਿੱਬਨ",
+    "ਸ਼ੇਰ-ਪੂਛ ਮਕਾਕ"
+   ],
+   "explanation": "ਹੂਲੌਕ ਗਿੱਬਨ ਦੀ ਪੂਛ ਨਹੀਂ ਹੁੰਦੀ ਅਤੇ ਇਹ ਉੱਤਰ-ਪੂਰਬ ਦੇ ਜੰਗਲਾਂ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP006-X1-003",
+  "cpId": "ENV-CP-006",
+  "qlId": "ENV-006-QL-012",
+  "qlName": "Applied biodiversity distinction",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The Hoollongapar sanctuary in Assam is best known for which animal?",
+   "options": [
+    "Blackbuck",
+    "Hoolock gibbon",
+    "Snow leopard",
+    "Asiatic lion"
+   ],
+   "explanation": "This sanctuary in Jorhat district is named after the hollong tree."
+  },
+  "hi": {
+   "stem": "असम का होलोंगापार अभयारण्य किस जीव के लिए सबसे अधिक जाना जाता है?",
+   "options": [
+    "काला हिरण",
+    "हूलॉक गिब्बन",
+    "हिम तेंदुआ",
+    "एशियाई शेर"
+   ],
+   "explanation": "जोरहाट जिले के इस अभयारण्य का नाम होलोंग वृक्ष पर पड़ा है।"
+  },
+  "pa": {
+   "stem": "ਅਸਾਮ ਦੀ ਹੋਲੌਂਗਾਪਾਰ ਰੱਖ ਕਿਸ ਜੀਵ ਲਈ ਸਭ ਤੋਂ ਵੱਧ ਜਾਣੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਕਾਲਾ ਹਿਰਨ",
+    "ਹੂਲੌਕ ਗਿੱਬਨ",
+    "ਬਰਫ਼ੀਲਾ ਤੇਂਦੂਆ",
+    "ਏਸ਼ੀਆਈ ਸ਼ੇਰ"
+   ],
+   "explanation": "ਜੋਰਹਾਟ ਜ਼ਿਲ੍ਹੇ ਦੀ ਇਸ ਰੱਖ ਦਾ ਨਾਮ ਹੋਲੌਂਗ ਰੁੱਖ ਉੱਤੇ ਪਿਆ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP006-X1-004",
+  "cpId": "ENV-CP-006",
+  "qlId": "ENV-006-QL-010",
+  "qlName": "Concept pairs",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Parthenium (congress grass) came to India as an unwanted weed. What kind of species is it?",
+   "options": [
+    "Flagship species",
+    "Keystone species",
+    "Endemic species",
+    "Invasive alien species"
+   ],
+   "explanation": "It came from tropical America, spreads fast and causes skin allergy."
+  },
+  "hi": {
+   "stem": "पार्थेनियम (गाजर घास) भारत में एक अवांछित खरपतवार के रूप में आई। यह किस प्रकार की प्रजाति है?",
+   "options": [
+    "प्रतीक प्रजाति",
+    "आधार प्रजाति",
+    "स्थानिक प्रजाति",
+    "आक्रामक विदेशी प्रजाति"
+   ],
+   "explanation": "यह उष्णकटिबंधीय अमेरिका से आई, तेज़ी से फैलती है और त्वचा में एलर्जी करती है।"
+  },
+  "pa": {
+   "stem": "ਪਾਰਥੀਨੀਅਮ (ਕਾਂਗਰਸ ਘਾਹ) ਭਾਰਤ ਵਿੱਚ ਇੱਕ ਅਣਚਾਹੇ ਨਦੀਨ ਵਜੋਂ ਆਇਆ। ਇਹ ਕਿਸ ਕਿਸਮ ਦੀ ਪ੍ਰਜਾਤੀ ਹੈ?",
+   "options": [
+    "ਪ੍ਰਤੀਕ ਪ੍ਰਜਾਤੀ",
+    "ਮੁੱਖ ਥੰਮ੍ਹ ਪ੍ਰਜਾਤੀ",
+    "ਸਥਾਨਕ ਪ੍ਰਜਾਤੀ",
+    "ਹਮਲਾਵਰ ਵਿਦੇਸ਼ੀ ਪ੍ਰਜਾਤੀ"
+   ],
+   "explanation": "ਇਹ ਗਰਮ ਅਮਰੀਕੀ ਇਲਾਕਿਆਂ ਤੋਂ ਆਇਆ, ਤੇਜ਼ੀ ਨਾਲ ਫੈਲਦਾ ਹੈ ਅਤੇ ਚਮੜੀ ਦੀ ਐਲਰਜੀ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP006-X1-005",
+  "cpId": "ENV-CP-006",
+  "qlId": "ENV-006-QL-007",
+  "qlName": "Invasive alien species",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Assertion (A): Water hyacinth is harmful to ponds and lakes in India.\nReason (R): Water hyacinth is a plant native to India.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "It came from South America. It covers the water and cuts off light and oxygen."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): जलकुंभी भारत के तालाबों और झीलों के लिए हानिकारक है।\nकारण (R): जलकुंभी भारत का मूल पौधा है।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "यह दक्षिण अमेरिका से आई। यह पानी को ढककर प्रकाश और ऑक्सीजन रोक देती है।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਜਲਕੁੰਭੀ ਭਾਰਤ ਦੇ ਛੱਪੜਾਂ ਅਤੇ ਝੀਲਾਂ ਲਈ ਹਾਨੀਕਾਰਕ ਹੈ।\nਕਾਰਨ (R): ਜਲਕੁੰਭੀ ਭਾਰਤ ਦਾ ਮੂਲ ਪੌਦਾ ਹੈ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਹ ਦੱਖਣੀ ਅਮਰੀਕਾ ਤੋਂ ਆਈ। ਇਹ ਪਾਣੀ ਨੂੰ ਢੱਕ ਕੇ ਰੌਸ਼ਨੀ ਅਤੇ ਆਕਸੀਜਨ ਰੋਕ ਦਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP008-X1-001",
+  "cpId": "ENV-CP-008",
+  "qlId": "ENV-008-QL-002",
+  "qlName": "Threatened categories",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The pangolin is hunted illegally mainly for which part of its body?",
+   "options": [
+    "Tusks",
+    "Horns",
+    "Scales",
+    "Feathers"
+   ],
+   "explanation": "The pangolin is the only mammal with true scales over its body."
+  },
+  "hi": {
+   "stem": "पैंगोलिन का अवैध शिकार मुख्यतः उसके किस भाग के लिए होता है?",
+   "options": [
+    "हाथी-दाँत जैसे दाँत",
+    "सींग",
+    "शल्क",
+    "पंख"
+   ],
+   "explanation": "पैंगोलिन शरीर पर असली शल्क वाला एकमात्र स्तनधारी है।"
+  },
+  "pa": {
+   "stem": "ਪੈਂਗੋਲਿਨ ਦਾ ਗ਼ੈਰ-ਕਾਨੂੰਨੀ ਸ਼ਿਕਾਰ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਉਸ ਦੇ ਕਿਸ ਹਿੱਸੇ ਲਈ ਹੁੰਦਾ ਹੈ?",
+   "options": [
+    "ਬਾਹਰਲੇ ਲੰਮੇ ਦੰਦ",
+    "ਸਿੰਗ",
+    "ਚਾਨੇ (ਸਕੇਲ)",
+    "ਖੰਭ"
+   ],
+   "explanation": "ਪੈਂਗੋਲਿਨ ਸਰੀਰ ਉੱਤੇ ਅਸਲੀ ਚਾਨਿਆਂ ਵਾਲਾ ਇੱਕੋ-ਇੱਕ ਥਣਧਾਰੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP008-X1-002",
+  "cpId": "ENV-CP-008",
+  "qlId": "ENV-008-QL-008",
+  "qlName": "In-situ conservation",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Olive ridley turtles come in huge numbers to lay eggs at Gahirmatha beach. In which State is it?",
+   "options": [
+    "Odisha",
+    "Gujarat",
+    "Kerala",
+    "Goa"
+   ],
+   "explanation": "This mass nesting is called arribada. It is also seen at Rushikulya in Odisha."
+  },
+  "hi": {
+   "stem": "ओलिव रिडले कछुए गहिरमाथा तट पर बड़ी संख्या में अंडे देने आते हैं। यह तट किस राज्य में है?",
+   "options": [
+    "ओडिशा",
+    "गुजरात",
+    "केरल",
+    "गोवा"
+   ],
+   "explanation": "इस सामूहिक घोंसले को अरिबाडा कहते हैं। यह ओडिशा के ऋषिकुल्या में भी होता है।"
+  },
+  "pa": {
+   "stem": "ਓਲਿਵ ਰਿਡਲੇ ਕੱਛੂ ਗਹਿਰਮਾਥਾ ਤੱਟ ਉੱਤੇ ਵੱਡੀ ਗਿਣਤੀ ਵਿੱਚ ਆਂਡੇ ਦੇਣ ਆਉਂਦੇ ਹਨ। ਇਹ ਤੱਟ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਓਡੀਸ਼ਾ",
+    "ਗੁਜਰਾਤ",
+    "ਕੇਰਲ",
+    "ਗੋਆ"
+   ],
+   "explanation": "ਇਸ ਸਮੂਹਿਕ ਆਂਡੇ ਦੇਣ ਨੂੰ ਅਰਿਬਾਡਾ ਕਹਿੰਦੇ ਹਨ। ਇਹ ਓਡੀਸ਼ਾ ਦੇ ਰਿਸ਼ੀਕੁਲਿਆ ਵਿੱਚ ਵੀ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP008-X1-003",
+  "cpId": "ENV-CP-008",
+  "qlId": "ENV-008-QL-001",
+  "qlName": "IUCN Red List purpose",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What is the IUCN status of the Asiatic elephant?",
+   "options": [
+    "Endangered",
+    "Least Concern",
+    "Critically Endangered",
+    "Vulnerable"
+   ],
+   "explanation": "The Asian elephant is Endangered on the IUCN Red List."
+  },
+  "hi": {
+   "stem": "एशियाई हाथी की IUCN स्थिति क्या है?",
+   "options": [
+    "संकटापन्न",
+    "कम चिंता",
+    "गंभीर रूप से संकटग्रस्त",
+    "संकटग्रस्त"
+   ],
+   "explanation": "एशियाई हाथी IUCN लाल सूची में संकटापन्न (Endangered) है।"
+  },
+  "pa": {
+   "stem": "ਏਸ਼ੀਆਈ ਹਾਥੀ ਦਾ IUCN ਦਰਜਾ ਕੀ ਹੈ?",
+   "options": [
+    "ਖ਼ਤਰੇ ਵਿੱਚ",
+    "ਘੱਟ ਚਿੰਤਾ",
+    "ਅਤਿ ਗੰਭੀਰ ਖ਼ਤਰੇ ਵਿੱਚ",
+    "ਅਸੁਰੱਖਿਅਤ"
+   ],
+   "explanation": "ਏਸ਼ੀਆਈ ਹਾਥੀ IUCN ਲਾਲ ਸੂਚੀ ਵਿੱਚ ਖ਼ਤਰੇ ਵਿੱਚ (Endangered) ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP008-X1-004",
+  "cpId": "ENV-CP-008",
+  "qlId": "ENV-008-QL-011",
+  "qlName": "Correct / incorrect concept pair",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is the IUCN status of the snow leopard?",
+   "options": [
+    "Endangered",
+    "Data Deficient",
+    "Vulnerable",
+    "Extinct in the Wild"
+   ],
+   "explanation": "It was moved from Endangered to Vulnerable in 2017."
+  },
+  "hi": {
+   "stem": "हिम तेंदुए की IUCN स्थिति क्या है?",
+   "options": [
+    "संकटापन्न",
+    "अपर्याप्त आँकड़े",
+    "संकटग्रस्त",
+    "वन्य अवस्था में विलुप्त"
+   ],
+   "explanation": "2017 में इसे संकटापन्न से संकटग्रस्त (Vulnerable) श्रेणी में लाया गया।"
+  },
+  "pa": {
+   "stem": "ਬਰਫ਼ੀਲੇ ਤੇਂਦੂਏ ਦਾ IUCN ਦਰਜਾ ਕੀ ਹੈ?",
+   "options": [
+    "ਖ਼ਤਰੇ ਵਿੱਚ",
+    "ਨਾਕਾਫ਼ੀ ਅੰਕੜੇ",
+    "ਅਸੁਰੱਖਿਅਤ",
+    "ਜੰਗਲ ਵਿੱਚੋਂ ਲੁਪਤ"
+   ],
+   "explanation": "2017 ਵਿੱਚ ਇਸ ਨੂੰ ਖ਼ਤਰੇ ਵਿੱਚ ਤੋਂ ਅਸੁਰੱਖਿਅਤ (Vulnerable) ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਲਿਆਂਦਾ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP008-X1-005",
+  "cpId": "ENV-CP-008",
+  "qlId": "ENV-008-QL-003",
+  "qlName": "CR-EN-VU risk order",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What is the IUCN status of the Great Indian Bustard?",
+   "options": [
+    "Least Concern",
+    "Critically Endangered",
+    "Near Threatened",
+    "Vulnerable"
+   ],
+   "explanation": "Very few birds are left, mostly in the Jaisalmer area of Rajasthan."
+  },
+  "hi": {
+   "stem": "गोडावण (ग्रेट इंडियन बस्टर्ड) की IUCN स्थिति क्या है?",
+   "options": [
+    "कम चिंता",
+    "गंभीर रूप से संकटग्रस्त",
+    "निकट संकटग्रस्त",
+    "संकटग्रस्त"
+   ],
+   "explanation": "बहुत कम पक्षी बचे हैं, अधिकतर राजस्थान के जैसलमेर क्षेत्र में।"
+  },
+  "pa": {
+   "stem": "ਗੋਡਾਵਣ (ਗ੍ਰੇਟ ਇੰਡੀਅਨ ਬਸਟਰਡ) ਦਾ IUCN ਦਰਜਾ ਕੀ ਹੈ?",
+   "options": [
+    "ਘੱਟ ਚਿੰਤਾ",
+    "ਅਤਿ ਗੰਭੀਰ ਖ਼ਤਰੇ ਵਿੱਚ",
+    "ਖ਼ਤਰੇ ਦੇ ਨੇੜੇ",
+    "ਅਸੁਰੱਖਿਅਤ"
+   ],
+   "explanation": "ਬਹੁਤ ਥੋੜ੍ਹੇ ਪੰਛੀ ਬਚੇ ਹਨ, ਜ਼ਿਆਦਾਤਰ ਰਾਜਸਥਾਨ ਦੇ ਜੈਸਲਮੇਰ ਖੇਤਰ ਵਿੱਚ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP008-X1-006",
+  "cpId": "ENV-CP-008",
+  "qlId": "ENV-008-QL-015",
+  "qlName": "Project Elephant integrated conservation",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The Jatinga valley, known for birds falling to the ground at night, is in which State?",
+   "options": [
+    "Sikkim",
+    "Manipur",
+    "Kerala",
+    "Assam"
+   ],
+   "explanation": "It is in Dima Hasao district. Birds come towards lights on foggy, moonless nights."
+  },
+  "hi": {
+   "stem": "रात में पक्षियों के गिरने की घटना के लिए प्रसिद्ध जटिंगा घाटी किस राज्य में है?",
+   "options": [
+    "सिक्किम",
+    "मणिपुर",
+    "केरल",
+    "असम"
+   ],
+   "explanation": "यह दीमा हसाओ जिले में है। कोहरे वाली अँधेरी रातों में पक्षी रोशनी की ओर आते हैं।"
+  },
+  "pa": {
+   "stem": "ਰਾਤ ਨੂੰ ਪੰਛੀਆਂ ਦੇ ਡਿੱਗਣ ਦੀ ਘਟਨਾ ਲਈ ਮਸ਼ਹੂਰ ਜਟਿੰਗਾ ਘਾਟੀ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਸਿੱਕਮ",
+    "ਮਣੀਪੁਰ",
+    "ਕੇਰਲ",
+    "ਅਸਾਮ"
+   ],
+   "explanation": "ਇਹ ਦੀਮਾ ਹਸਾਓ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਧੁੰਦ ਵਾਲੀਆਂ ਹਨੇਰੀਆਂ ਰਾਤਾਂ ਵਿੱਚ ਪੰਛੀ ਰੌਸ਼ਨੀ ਵੱਲ ਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP008-X1-007",
+  "cpId": "ENV-CP-008",
+  "qlId": "ENV-008-QL-005",
+  "qlName": "NT and LC",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The village of Pangti in Nagaland is famous for the arrival of which bird?",
+   "options": [
+    "Flamingo",
+    "Siberian crane",
+    "Black-necked crane",
+    "Amur falcon"
+   ],
+   "explanation": "Amur falcons rest near the Doyang reservoir on their way from East Asia to Africa."
+  },
+  "hi": {
+   "stem": "नागालैंड का पांगती गाँव किस पक्षी के आगमन के लिए प्रसिद्ध है?",
+   "options": [
+    "राजहंस (फ्लेमिंगो)",
+    "साइबेरियाई सारस",
+    "काली गर्दन वाला सारस",
+    "अमूर बाज़"
+   ],
+   "explanation": "अमूर बाज़ पूर्वी एशिया से अफ्रीका जाते समय दोयांग जलाशय के पास रुकते हैं।"
+  },
+  "pa": {
+   "stem": "ਨਾਗਾਲੈਂਡ ਦਾ ਪਾਂਗਤੀ ਪਿੰਡ ਕਿਸ ਪੰਛੀ ਦੇ ਆਉਣ ਲਈ ਮਸ਼ਹੂਰ ਹੈ?",
+   "options": [
+    "ਫਲੈਮਿੰਗੋ",
+    "ਸਾਈਬੇਰੀਆਈ ਕੂੰਜ",
+    "ਕਾਲੀ ਗਰਦਨ ਵਾਲੀ ਕੂੰਜ",
+    "ਅਮੂਰ ਬਾਜ਼"
+   ],
+   "explanation": "ਅਮੂਰ ਬਾਜ਼ ਪੂਰਬੀ ਏਸ਼ੀਆ ਤੋਂ ਅਫ਼ਰੀਕਾ ਜਾਂਦੇ ਹੋਏ ਦੋਯਾਂਗ ਜਲ ਭੰਡਾਰ ਨੇੜੇ ਰੁਕਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP008-X1-008",
+  "cpId": "ENV-CP-008",
+  "qlId": "ENV-008-QL-003",
+  "qlName": "CR-EN-VU risk order",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The black-necked crane is the State bird of which Union Territory?",
+   "options": [
+    "Puducherry",
+    "Ladakh",
+    "Lakshadweep",
+    "Chandigarh"
+   ],
+   "explanation": "It breeds in the high wetlands of Ladakh, such as Tso Kar."
+  },
+  "hi": {
+   "stem": "काली गर्दन वाला सारस किस केंद्र शासित प्रदेश का राज्य पक्षी है?",
+   "options": [
+    "पुडुचेरी",
+    "लद्दाख",
+    "लक्षद्वीप",
+    "चंडीगढ़"
+   ],
+   "explanation": "यह लद्दाख की ऊँची आर्द्रभूमियों जैसे त्सो कर में प्रजनन करता है।"
+  },
+  "pa": {
+   "stem": "ਕਾਲੀ ਗਰਦਨ ਵਾਲੀ ਕੂੰਜ ਕਿਸ ਕੇਂਦਰ ਸ਼ਾਸਤ ਪ੍ਰਦੇਸ਼ ਦਾ ਰਾਜ ਪੰਛੀ ਹੈ?",
+   "options": [
+    "ਪੁਡੂਚੇਰੀ",
+    "ਲੱਦਾਖ",
+    "ਲਕਸ਼ਦੀਪ",
+    "ਚੰਡੀਗੜ੍ਹ"
+   ],
+   "explanation": "ਇਹ ਲੱਦਾਖ ਦੀਆਂ ਉੱਚੀਆਂ ਜਲਗਾਹਾਂ ਜਿਵੇਂ ਸੋ ਕਾਰ ਵਿੱਚ ਬੱਚੇ ਦਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP008-X1-009",
+  "cpId": "ENV-CP-008",
+  "qlId": "ENV-008-QL-010",
+  "qlName": "In-situ vs ex-situ examples",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The National Chambal Sanctuary, a stronghold of the gharial, is shared by Rajasthan, Madhya Pradesh and which other State?",
+   "options": [
+    "Uttar Pradesh",
+    "Gujarat",
+    "Haryana",
+    "Chhattisgarh"
+   ],
+   "explanation": "The Chambal forms the boundary of these three States for long stretches."
+  },
+  "hi": {
+   "stem": "घड़ियाल का प्रमुख ठिकाना राष्ट्रीय चंबल अभयारण्य राजस्थान, मध्य प्रदेश और किस अन्य राज्य में फैला है?",
+   "options": [
+    "उत्तर प्रदेश",
+    "गुजरात",
+    "हरियाणा",
+    "छत्तीसगढ़"
+   ],
+   "explanation": "चंबल नदी इन तीन राज्यों से होकर और उनकी सीमा पर बहती है।"
+  },
+  "pa": {
+   "stem": "ਘੜਿਆਲ ਦਾ ਮੁੱਖ ਟਿਕਾਣਾ ਨੈਸ਼ਨਲ ਚੰਬਲ ਰੱਖ ਰਾਜਸਥਾਨ, ਮੱਧ ਪ੍ਰਦੇਸ਼ ਅਤੇ ਕਿਸ ਹੋਰ ਰਾਜ ਵਿੱਚ ਫੈਲੀ ਹੈ?",
+   "options": [
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+    "ਗੁਜਰਾਤ",
+    "ਹਰਿਆਣਾ",
+    "ਛੱਤੀਸਗੜ੍ਹ"
+   ],
+   "explanation": "ਚੰਬਲ ਦਰਿਆ ਇਨ੍ਹਾਂ ਤਿੰਨ ਰਾਜਾਂ ਵਿੱਚੋਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀ ਹੱਦ ਉੱਤੇ ਵਗਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP008-X1-010",
+  "cpId": "ENV-CP-008",
+  "qlId": "ENV-008-QL-006",
+  "qlName": "DD and NE",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which bird is called 'nature's cleaner' because it eats dead animals?",
+   "options": [
+    "Kingfisher",
+    "Peacock",
+    "Vulture",
+    "Parrot"
+   ],
+   "explanation": "Vultures remove dead animals quickly and so check the spread of disease."
+  },
+  "hi": {
+   "stem": "मरे हुए पशु खाने के कारण किस पक्षी को 'प्रकृति का सफाईकर्मी' कहते हैं?",
+   "options": [
+    "किंगफिशर",
+    "मोर",
+    "गिद्ध",
+    "तोता"
+   ],
+   "explanation": "गिद्ध मरे पशुओं को जल्दी हटाकर रोग फैलने से रोकते हैं।"
+  },
+  "pa": {
+   "stem": "ਮਰੇ ਪਸ਼ੂ ਖਾਣ ਕਰਕੇ ਕਿਸ ਪੰਛੀ ਨੂੰ 'ਕੁਦਰਤ ਦਾ ਸਫ਼ਾਈ ਸੇਵਕ' ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਕਿੰਗਫਿਸ਼ਰ",
+    "ਮੋਰ",
+    "ਗਿਰਝ",
+    "ਤੋਤਾ"
+   ],
+   "explanation": "ਗਿਰਝਾਂ ਮਰੇ ਪਸ਼ੂ ਛੇਤੀ ਹਟਾ ਕੇ ਰੋਗ ਫੈਲਣ ਤੋਂ ਰੋਕਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP008-X1-011",
+  "cpId": "ENV-CP-008",
+  "qlId": "ENV-008-QL-010",
+  "qlName": "In-situ vs ex-situ examples",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In which river of Punjab were gharials released again from 2017?",
+   "options": [
+    "Beas",
+    "Ravi",
+    "Sutlej",
+    "Ghaggar"
+   ],
+   "explanation": "The gharial had disappeared from Punjab. It was brought back to the Beas Conservation Reserve."
+  },
+  "hi": {
+   "stem": "2017 से पंजाब की किस नदी में घड़ियाल फिर से छोड़े गए?",
+   "options": [
+    "ब्यास",
+    "रावी",
+    "सतलुज",
+    "घग्गर"
+   ],
+   "explanation": "पंजाब से घड़ियाल लुप्त हो गया था। इसे ब्यास संरक्षण आरक्षित क्षेत्र में वापस लाया गया।"
+  },
+  "pa": {
+   "stem": "2017 ਤੋਂ ਪੰਜਾਬ ਦੇ ਕਿਸ ਦਰਿਆ ਵਿੱਚ ਘੜਿਆਲ ਮੁੜ ਛੱਡੇ ਗਏ?",
+   "options": [
+    "ਬਿਆਸ",
+    "ਰਾਵੀ",
+    "ਸਤਲੁਜ",
+    "ਘੱਗਰ"
+   ],
+   "explanation": "ਪੰਜਾਬ ਵਿੱਚੋਂ ਘੜਿਆਲ ਅਲੋਪ ਹੋ ਗਿਆ ਸੀ। ਇਸ ਨੂੰ ਬਿਆਸ ਸੰਭਾਲ ਰਾਖਵੇਂ ਖੇਤਰ ਵਿੱਚ ਵਾਪਸ ਲਿਆਂਦਾ ਗਿਆ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP008-X1-012",
+  "cpId": "ENV-CP-008",
+  "qlId": "ENV-008-QL-006",
+  "qlName": "DD and NE",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Assertion (A): The number of vultures in India fell sharply from the 1990s.\nReason (R): Vultures died after eating cattle treated with diclofenac.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "India banned the veterinary use of diclofenac in 2006."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): 1990 के दशक से भारत में गिद्धों की संख्या तेज़ी से घटी।\nकारण (R): डाइक्लोफेनाक दिए गए पशुओं का मांस खाने से गिद्ध मरे।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "भारत ने 2006 में पशुओं में डाइक्लोफेनाक के प्रयोग पर रोक लगाई।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): 1990 ਦੇ ਦਹਾਕੇ ਤੋਂ ਭਾਰਤ ਵਿੱਚ ਗਿਰਝਾਂ ਦੀ ਗਿਣਤੀ ਤੇਜ਼ੀ ਨਾਲ ਘਟੀ।\nਕਾਰਨ (R): ਡਾਈਕਲੋਫੀਨੈਕ ਦਿੱਤੇ ਪਸ਼ੂਆਂ ਦਾ ਮਾਸ ਖਾਣ ਨਾਲ ਗਿਰਝਾਂ ਮਰੀਆਂ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਭਾਰਤ ਨੇ 2006 ਵਿੱਚ ਪਸ਼ੂਆਂ ਲਈ ਡਾਈਕਲੋਫੀਨੈਕ ਦੀ ਵਰਤੋਂ ਉੱਤੇ ਰੋਕ ਲਾਈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP008-X1-013",
+  "cpId": "ENV-CP-008",
+  "qlId": "ENV-008-QL-007",
+  "qlName": "IUCN abbreviations",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Assertion (A): The gharial is a Critically Endangered animal.\nReason (R): The gharial eats mainly fish.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "Its numbers fell because of loss of river habitat, fishing nets and hunting, not because of its food."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): घड़ियाल गंभीर रूप से संकटग्रस्त जीव है।\nकारण (R): घड़ियाल मुख्यतः मछली खाता है।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "इसकी संख्या नदी आवास घटने, मछली के जालों और शिकार से घटी, भोजन के कारण नहीं।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਘੜਿਆਲ ਅਤਿ ਗੰਭੀਰ ਖ਼ਤਰੇ ਵਾਲਾ ਜੀਵ ਹੈ।\nਕਾਰਨ (R): ਘੜਿਆਲ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਮੱਛੀ ਖਾਂਦਾ ਹੈ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਦੀ ਗਿਣਤੀ ਦਰਿਆਈ ਟਿਕਾਣਾ ਘਟਣ, ਮੱਛੀ ਜਾਲਾਂ ਅਤੇ ਸ਼ਿਕਾਰ ਨਾਲ ਘਟੀ, ਭੋਜਨ ਕਰਕੇ ਨਹੀਂ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP009-X1-001",
+  "cpId": "ENV-CP-009",
+  "qlId": "ENV-009-QL-007",
+  "qlName": "Biosphere-reserve distinction",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Panna Biosphere Reserve is in which State?",
+   "options": [
+    "Rajasthan",
+    "Madhya Pradesh",
+    "Bihar",
+    "Uttar Pradesh"
+   ],
+   "explanation": "Madhya Pradesh also has the Pachmarhi Biosphere Reserve."
+  },
+  "hi": {
+   "stem": "पन्ना जैवमंडल आरक्षित क्षेत्र किस राज्य में है?",
+   "options": [
+    "राजस्थान",
+    "मध्य प्रदेश",
+    "बिहार",
+    "उत्तर प्रदेश"
+   ],
+   "explanation": "मध्य प्रदेश में पचमढ़ी जैवमंडल आरक्षित क्षेत्र भी है।"
+  },
+  "pa": {
+   "stem": "ਪੰਨਾ ਜੀਵ-ਮੰਡਲ ਰਾਖਵਾਂ ਖੇਤਰ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਰਾਜਸਥਾਨ",
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+    "ਬਿਹਾਰ",
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਮੱਧ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਪਚਮੜ੍ਹੀ ਜੀਵ-ਮੰਡਲ ਰਾਖਵਾਂ ਖੇਤਰ ਵੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP009-X1-002",
+  "cpId": "ENV-CP-009",
+  "qlId": "ENV-009-QL-001",
+  "qlName": "Protected-area definition",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The Agasthyamalai Biosphere Reserve is spread over Kerala and which other State?",
+   "options": [
+    "Tamil Nadu",
+    "Goa",
+    "Andhra Pradesh",
+    "Karnataka"
+   ],
+   "explanation": "It lies at the southern end of the Western Ghats."
+  },
+  "hi": {
+   "stem": "अगस्त्यमलै जैवमंडल आरक्षित क्षेत्र केरल और किस अन्य राज्य में फैला है?",
+   "options": [
+    "तमिलनाडु",
+    "गोवा",
+    "आंध्र प्रदेश",
+    "कर्नाटक"
+   ],
+   "explanation": "यह पश्चिमी घाट के दक्षिणी सिरे पर है।"
+  },
+  "pa": {
+   "stem": "ਅਗਸਤਿਆਮਲਾਈ ਜੀਵ-ਮੰਡਲ ਰਾਖਵਾਂ ਖੇਤਰ ਕੇਰਲ ਅਤੇ ਕਿਸ ਹੋਰ ਰਾਜ ਵਿੱਚ ਫੈਲਿਆ ਹੈ?",
+   "options": [
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਗੋਆ",
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਕਰਨਾਟਕ"
+   ],
+   "explanation": "ਇਹ ਪੱਛਮੀ ਘਾਟ ਦੇ ਦੱਖਣੀ ਸਿਰੇ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP009-X1-003",
+  "cpId": "ENV-CP-009",
+  "qlId": "ENV-009-QL-010",
+  "qlName": "Incorrect pair",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The Seshachalam Biosphere Reserve, home of red sanders, is in which State?",
+   "options": [
+    "Odisha",
+    "Kerala",
+    "Telangana",
+    "Andhra Pradesh"
+   ],
+   "explanation": "Red sanders is a costly wood tree that grows in the hills around Tirupati."
+  },
+  "hi": {
+   "stem": "लाल चंदन का घर शेषाचलम जैवमंडल आरक्षित क्षेत्र किस राज्य में है?",
+   "options": [
+    "ओडिशा",
+    "केरल",
+    "तेलंगाना",
+    "आंध्र प्रदेश"
+   ],
+   "explanation": "लाल चंदन महँगी लकड़ी वाला वृक्ष है जो तिरुपति के आसपास की पहाड़ियों में उगता है।"
+  },
+  "pa": {
+   "stem": "ਲਾਲ ਚੰਦਨ ਦਾ ਘਰ ਸ਼ੇਸ਼ਾਚਲਮ ਜੀਵ-ਮੰਡਲ ਰਾਖਵਾਂ ਖੇਤਰ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਓਡੀਸ਼ਾ",
+    "ਕੇਰਲ",
+    "ਤੇਲੰਗਾਨਾ",
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਲਾਲ ਚੰਦਨ ਮਹਿੰਗੀ ਲੱਕੜ ਵਾਲਾ ਰੁੱਖ ਹੈ ਜੋ ਤਿਰੂਪਤੀ ਨੇੜਲੀਆਂ ਪਹਾੜੀਆਂ ਵਿੱਚ ਉੱਗਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP009-X1-004",
+  "cpId": "ENV-CP-009",
+  "qlId": "ENV-009-QL-007",
+  "qlName": "Biosphere-reserve distinction",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The Dehang-Dibang Biosphere Reserve is in which State?",
+   "options": [
+    "Meghalaya",
+    "Assam",
+    "Arunachal Pradesh",
+    "Nagaland"
+   ],
+   "explanation": "It lies in the Eastern Himalaya, in the Siang and Dibang valley area."
+  },
+  "hi": {
+   "stem": "देहांग-दिबांग जैवमंडल आरक्षित क्षेत्र किस राज्य में है?",
+   "options": [
+    "मेघालय",
+    "असम",
+    "अरुणाचल प्रदेश",
+    "नागालैंड"
+   ],
+   "explanation": "यह पूर्वी हिमालय में सियांग और दिबांग घाटी क्षेत्र में है।"
+  },
+  "pa": {
+   "stem": "ਦੇਹਾਂਗ-ਦਿਬਾਂਗ ਜੀਵ-ਮੰਡਲ ਰਾਖਵਾਂ ਖੇਤਰ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮੇਘਾਲਿਆ",
+    "ਅਸਾਮ",
+    "ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਨਾਗਾਲੈਂਡ"
+   ],
+   "explanation": "ਇਹ ਪੂਰਬੀ ਹਿਮਾਲਿਆ ਵਿੱਚ ਸਿਆਂਗ ਅਤੇ ਦਿਬਾਂਗ ਘਾਟੀ ਦੇ ਖੇਤਰ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP009-X1-005",
+  "cpId": "ENV-CP-009",
+  "qlId": "ENV-009-QL-001",
+  "qlName": "Protected-area definition",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The Gulf of Mannar Biosphere Reserve, known for coral reefs and sea cows, lies off the coast of which State?",
+   "options": [
+    "Odisha",
+    "Gujarat",
+    "Tamil Nadu",
+    "Maharashtra"
+   ],
+   "explanation": "The sea cow is the dugong. The reserve lies between India and Sri Lanka."
+  },
+  "hi": {
+   "stem": "मूँगे की चट्टानों और समुद्री गाय के लिए प्रसिद्ध मन्नार की खाड़ी जैवमंडल क्षेत्र किस राज्य के तट पर है?",
+   "options": [
+    "ओडिशा",
+    "गुजरात",
+    "तमिलनाडु",
+    "महाराष्ट्र"
+   ],
+   "explanation": "समुद्री गाय को ड्यूगोंग कहते हैं। यह क्षेत्र भारत और श्रीलंका के बीच है।"
+  },
+  "pa": {
+   "stem": "ਮੂੰਗਾ ਚੱਟਾਨਾਂ ਅਤੇ ਸਮੁੰਦਰੀ ਗਾਂ ਲਈ ਮਸ਼ਹੂਰ ਮੰਨਾਰ ਦੀ ਖਾੜੀ ਜੀਵ-ਮੰਡਲ ਖੇਤਰ ਕਿਸ ਰਾਜ ਦੇ ਤੱਟ ਉੱਤੇ ਹੈ?",
+   "options": [
+    "ਓਡੀਸ਼ਾ",
+    "ਗੁਜਰਾਤ",
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਮਹਾਰਾਸ਼ਟਰ"
+   ],
+   "explanation": "ਸਮੁੰਦਰੀ ਗਾਂ ਨੂੰ ਡਿਊਗੌਂਗ ਕਹਿੰਦੇ ਹਨ। ਇਹ ਖੇਤਰ ਭਾਰਤ ਅਤੇ ਸ੍ਰੀਲੰਕਾ ਵਿਚਕਾਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP009-X1-006",
+  "cpId": "ENV-CP-009",
+  "qlId": "ENV-009-QL-009",
+  "qlName": "Correct pair",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which is the smallest biosphere reserve in India by area?",
+   "options": [
+    "Similipal",
+    "Nokrek",
+    "Panna",
+    "Dibru-Saikhowa"
+   ],
+   "explanation": "Dibru-Saikhowa in Assam covers 765 sq km. Nokrek covers 820 sq km."
+  },
+  "hi": {
+   "stem": "क्षेत्रफल में भारत का सबसे छोटा जैवमंडल आरक्षित क्षेत्र कौन-सा है?",
+   "options": [
+    "सिमिलिपाल",
+    "नोकरेक",
+    "पन्ना",
+    "डिब्रू-सैखोवा"
+   ],
+   "explanation": "असम का डिब्रू-सैखोवा 765 वर्ग किमी में है। नोकरेक 820 वर्ग किमी में है।"
+  },
+  "pa": {
+   "stem": "ਖੇਤਰਫਲ ਵਿੱਚ ਭਾਰਤ ਦਾ ਸਭ ਤੋਂ ਛੋਟਾ ਜੀਵ-ਮੰਡਲ ਰਾਖਵਾਂ ਖੇਤਰ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਸਿਮਲੀਪਾਲ",
+    "ਨੋਕਰੇਕ",
+    "ਪੰਨਾ",
+    "ਡਿਬਰੂ-ਸੈਖੋਵਾ"
+   ],
+   "explanation": "ਅਸਾਮ ਦਾ ਡਿਬਰੂ-ਸੈਖੋਵਾ 765 ਵਰਗ ਕਿਲੋਮੀਟਰ ਵਿੱਚ ਹੈ। ਨੋਕਰੇਕ 820 ਵਰਗ ਕਿਲੋਮੀਟਰ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP009-X1-007",
+  "cpId": "ENV-CP-009",
+  "qlId": "ENV-009-QL-010",
+  "qlName": "Incorrect pair",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Assertion (A): Grazing is freely allowed in every part of a national park.\nReason (R): A national park gives stronger protection than a wildlife sanctuary.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "Livestock grazing is not allowed in a national park. A sanctuary may permit some activities."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): राष्ट्रीय उद्यान के हर भाग में चराई की खुली अनुमति होती है।\nकारण (R): राष्ट्रीय उद्यान में वन्यजीव अभयारण्य से अधिक कड़ा संरक्षण होता है।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "राष्ट्रीय उद्यान में पशु चराई की अनुमति नहीं है। अभयारण्य में कुछ गतिविधियों की अनुमति दी जा सकती है।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਨੈਸ਼ਨਲ ਪਾਰਕ ਦੇ ਹਰ ਹਿੱਸੇ ਵਿੱਚ ਪਸ਼ੂ ਚਾਰਨ ਦੀ ਖੁੱਲ੍ਹੀ ਇਜਾਜ਼ਤ ਹੁੰਦੀ ਹੈ।\nਕਾਰਨ (R): ਨੈਸ਼ਨਲ ਪਾਰਕ ਵਿੱਚ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਨਾਲੋਂ ਵੱਧ ਸਖ਼ਤ ਸੁਰੱਖਿਆ ਹੁੰਦੀ ਹੈ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਨੈਸ਼ਨਲ ਪਾਰਕ ਵਿੱਚ ਪਸ਼ੂ ਚਾਰਨ ਦੀ ਇਜਾਜ਼ਤ ਨਹੀਂ ਹੈ। ਰੱਖ ਵਿੱਚ ਕੁਝ ਕੰਮਾਂ ਦੀ ਇਜਾਜ਼ਤ ਦਿੱਤੀ ਜਾ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-001",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In which State is Neora Valley National Park located?",
+   "options": [
+    "West Bengal",
+    "Arunachal Pradesh",
+    "Sikkim",
+    "Assam"
+   ],
+   "explanation": "It lies in Kalimpong district and shelters the red panda."
+  },
+  "hi": {
+   "stem": "नेओरा घाटी राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "पश्चिम बंगाल",
+    "अरुणाचल प्रदेश",
+    "सिक्किम",
+    "असम"
+   ],
+   "explanation": "यह कालिम्पोंग जिले में है और यहाँ लाल पांडा मिलता है।"
+  },
+  "pa": {
+   "stem": "ਨਿਓਰਾ ਘਾਟੀ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਪੱਛਮੀ ਬੰਗਾਲ",
+    "ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਸਿੱਕਮ",
+    "ਅਸਾਮ"
+   ],
+   "explanation": "ਇਹ ਕਾਲਿਮਪੋਂਗ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਇੱਥੇ ਲਾਲ ਪਾਂਡਾ ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-002",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In which State is Balpakram National Park located?",
+   "options": [
+    "Mizoram",
+    "Nagaland",
+    "Tripura",
+    "Meghalaya"
+   ],
+   "explanation": "It is in the South Garo Hills, a plateau known for its strong winds."
+  },
+  "hi": {
+   "stem": "बालपक्रम राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "मिज़ोरम",
+    "नागालैंड",
+    "त्रिपुरा",
+    "मेघालय"
+   ],
+   "explanation": "यह दक्षिण गारो पहाड़ियों में है और तेज़ हवाओं वाले पठार के लिए जाना जाता है।"
+  },
+  "pa": {
+   "stem": "ਬਾਲਪਕਰਮ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮਿਜ਼ੋਰਮ",
+    "ਨਾਗਾਲੈਂਡ",
+    "ਤ੍ਰਿਪੁਰਾ",
+    "ਮੇਘਾਲਿਆ"
+   ],
+   "explanation": "ਇਹ ਦੱਖਣੀ ਗਾਰੋ ਪਹਾੜੀਆਂ ਵਿੱਚ ਹੈ ਅਤੇ ਤੇਜ਼ ਹਵਾਵਾਂ ਵਾਲੇ ਪਠਾਰ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-003",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In which State is Jaldapara National Park located?",
+   "options": [
+    "Bihar",
+    "Odisha",
+    "West Bengal",
+    "Assam"
+   ],
+   "explanation": "It is in Alipurduar district and is known for the one-horned rhinoceros."
+  },
+  "hi": {
+   "stem": "जलदापाड़ा राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "बिहार",
+    "ओडिशा",
+    "पश्चिम बंगाल",
+    "असम"
+   ],
+   "explanation": "यह अलीपुरद्वार जिले में है और एक सींग वाले गैंडे के लिए प्रसिद्ध है।"
+  },
+  "pa": {
+   "stem": "ਜਲਦਾਪਾੜਾ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਬਿਹਾਰ",
+    "ਓਡੀਸ਼ਾ",
+    "ਪੱਛਮੀ ਬੰਗਾਲ",
+    "ਅਸਾਮ"
+   ],
+   "explanation": "ਇਹ ਅਲੀਪੁਰਦੁਆਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਇੱਕ ਸਿੰਗ ਵਾਲੇ ਗੈਂਡੇ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-004",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In which State is Dibru-Saikhowa National Park located?",
+   "options": [
+    "Arunachal Pradesh",
+    "Assam",
+    "West Bengal",
+    "Meghalaya"
+   ],
+   "explanation": "It lies on the Brahmaputra plain and is known for its wild (feral) horses."
+  },
+  "hi": {
+   "stem": "डिब्रू-सैखोवा राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "अरुणाचल प्रदेश",
+    "असम",
+    "पश्चिम बंगाल",
+    "मेघालय"
+   ],
+   "explanation": "यह ब्रह्मपुत्र के मैदान में है और जंगली घोड़ों के लिए जाना जाता है।"
+  },
+  "pa": {
+   "stem": "ਡਿਬਰੂ-ਸੈਖੋਵਾ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਅਸਾਮ",
+    "ਪੱਛਮੀ ਬੰਗਾਲ",
+    "ਮੇਘਾਲਿਆ"
+   ],
+   "explanation": "ਇਹ ਬ੍ਰਹਮਪੁੱਤਰ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਹੈ ਅਤੇ ਜੰਗਲੀ ਘੋੜਿਆਂ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-005",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In which State is Orang National Park located?",
+   "options": [
+    "Uttar Pradesh",
+    "West Bengal",
+    "Assam",
+    "Bihar"
+   ],
+   "explanation": "It stands on the north bank of the Brahmaputra and has rhinos and tigers."
+  },
+  "hi": {
+   "stem": "ओरांग राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "उत्तर प्रदेश",
+    "पश्चिम बंगाल",
+    "असम",
+    "बिहार"
+   ],
+   "explanation": "यह ब्रह्मपुत्र के उत्तरी तट पर है और यहाँ गैंडे और बाघ मिलते हैं।"
+  },
+  "pa": {
+   "stem": "ਓਰਾਂਗ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+    "ਪੱਛਮੀ ਬੰਗਾਲ",
+    "ਅਸਾਮ",
+    "ਬਿਹਾਰ"
+   ],
+   "explanation": "ਇਹ ਬ੍ਰਹਮਪੁੱਤਰ ਦੇ ਉੱਤਰੀ ਕੰਢੇ ਉੱਤੇ ਹੈ ਅਤੇ ਇੱਥੇ ਗੈਂਡੇ ਅਤੇ ਬਾਘ ਮਿਲਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-006",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In which State is Nameri National Park located?",
+   "options": [
+    "Manipur",
+    "Assam",
+    "Nagaland",
+    "Tripura"
+   ],
+   "explanation": "It is in Sonitpur district and touches the Pakke reserve of Arunachal Pradesh."
+  },
+  "hi": {
+   "stem": "नामेरी राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "मणिपुर",
+    "असम",
+    "नागालैंड",
+    "त्रिपुरा"
+   ],
+   "explanation": "यह सोनितपुर जिले में है और अरुणाचल प्रदेश के पक्के रिज़र्व से लगा हुआ है।"
+  },
+  "pa": {
+   "stem": "ਨਾਮੇਰੀ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮਣੀਪੁਰ",
+    "ਅਸਾਮ",
+    "ਨਾਗਾਲੈਂਡ",
+    "ਤ੍ਰਿਪੁਰਾ"
+   ],
+   "explanation": "ਇਹ ਸੋਨਿਤਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼ ਦੇ ਪੱਕੇ ਰਾਖਵੇਂ ਖੇਤਰ ਨਾਲ ਲੱਗਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-007",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In which State is Ntangki (Intanki) National Park located?",
+   "options": [
+    "Mizoram",
+    "Meghalaya",
+    "Manipur",
+    "Nagaland"
+   ],
+   "explanation": "It is the only national park of Nagaland."
+  },
+  "hi": {
+   "stem": "न्तांगकी (इंटंकी) राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "मिज़ोरम",
+    "मेघालय",
+    "मणिपुर",
+    "नागालैंड"
+   ],
+   "explanation": "यह नागालैंड का एकमात्र राष्ट्रीय उद्यान है।"
+  },
+  "pa": {
+   "stem": "ਨਤਾਂਗਕੀ (ਇੰਟਾਂਕੀ) ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮਿਜ਼ੋਰਮ",
+    "ਮੇਘਾਲਿਆ",
+    "ਮਣੀਪੁਰ",
+    "ਨਾਗਾਲੈਂਡ"
+   ],
+   "explanation": "ਇਹ ਨਾਗਾਲੈਂਡ ਦਾ ਇੱਕੋ-ਇੱਕ ਨੈਸ਼ਨਲ ਪਾਰਕ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-008",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In which State is Murlen National Park located?",
+   "options": [
+    "Mizoram",
+    "Tripura",
+    "Nagaland",
+    "Sikkim"
+   ],
+   "explanation": "Mizoram has two national parks, Murlen and Phawngpui."
+  },
+  "hi": {
+   "stem": "मुरलेन राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "मिज़ोरम",
+    "त्रिपुरा",
+    "नागालैंड",
+    "सिक्किम"
+   ],
+   "explanation": "मिज़ोरम में दो राष्ट्रीय उद्यान हैं, मुरलेन और फॉंगपुई।"
+  },
+  "pa": {
+   "stem": "ਮੁਰਲੇਨ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮਿਜ਼ੋਰਮ",
+    "ਤ੍ਰਿਪੁਰਾ",
+    "ਨਾਗਾਲੈਂਡ",
+    "ਸਿੱਕਮ"
+   ],
+   "explanation": "ਮਿਜ਼ੋਰਮ ਵਿੱਚ ਦੋ ਨੈਸ਼ਨਲ ਪਾਰਕ ਹਨ, ਮੁਰਲੇਨ ਅਤੇ ਫੌਂਗਪੁਈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-009",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In which State is Mouling National Park located?",
+   "options": [
+    "Nagaland",
+    "Arunachal Pradesh",
+    "Sikkim",
+    "Meghalaya"
+   ],
+   "explanation": "Arunachal Pradesh has two national parks, Namdapha and Mouling."
+  },
+  "hi": {
+   "stem": "मौलिंग राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "नागालैंड",
+    "अरुणाचल प्रदेश",
+    "सिक्किम",
+    "मेघालय"
+   ],
+   "explanation": "अरुणाचल प्रदेश में दो राष्ट्रीय उद्यान हैं, नामदफा और मौलिंग।"
+  },
+  "pa": {
+   "stem": "ਮੌਲਿੰਗ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਨਾਗਾਲੈਂਡ",
+    "ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਸਿੱਕਮ",
+    "ਮੇਘਾਲਿਆ"
+   ],
+   "explanation": "ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਦੋ ਨੈਸ਼ਨਲ ਪਾਰਕ ਹਨ, ਨਾਮਦਫਾ ਅਤੇ ਮੌਲਿੰਗ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-010",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In which State is Clouded Leopard National Park located?",
+   "options": [
+    "Mizoram",
+    "Manipur",
+    "Tripura",
+    "Assam"
+   ],
+   "explanation": "It is part of the Sepahijala area of Tripura."
+  },
+  "hi": {
+   "stem": "क्लाउडेड लेपर्ड राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "मिज़ोरम",
+    "मणिपुर",
+    "त्रिपुरा",
+    "असम"
+   ],
+   "explanation": "यह त्रिपुरा के सिपाहीजाला क्षेत्र में है।"
+  },
+  "pa": {
+   "stem": "ਕਲਾਊਡਿਡ ਲੈਪਰਡ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮਿਜ਼ੋਰਮ",
+    "ਮਣੀਪੁਰ",
+    "ਤ੍ਰਿਪੁਰਾ",
+    "ਅਸਾਮ"
+   ],
+   "explanation": "ਇਹ ਤ੍ਰਿਪੁਰਾ ਦੇ ਸਿਪਾਹੀਜਾਲਾ ਖੇਤਰ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-011",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-006",
+  "qlName": "Sundarbans and Great Himalayan",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In which State is Bandhavgarh National Park located?",
+   "options": [
+    "Rajasthan",
+    "Maharashtra",
+    "Chhattisgarh",
+    "Madhya Pradesh"
+   ],
+   "explanation": "It is in Umaria district and is known for its many tigers."
+  },
+  "hi": {
+   "stem": "बांधवगढ़ राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "राजस्थान",
+    "महाराष्ट्र",
+    "छत्तीसगढ़",
+    "मध्य प्रदेश"
+   ],
+   "explanation": "यह उमरिया जिले में है और बाघों की अधिक संख्या के लिए जाना जाता है।"
+  },
+  "pa": {
+   "stem": "ਬਾਂਧਵਗੜ੍ਹ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਰਾਜਸਥਾਨ",
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਛੱਤੀਸਗੜ੍ਹ",
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਉਮਰੀਆ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਬਾਘਾਂ ਦੀ ਵੱਧ ਗਿਣਤੀ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-012",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-007",
+  "qlName": "Silent Valley and Kanha",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In which State is Panna National Park located?",
+   "options": [
+    "Madhya Pradesh",
+    "Uttar Pradesh",
+    "Chhattisgarh",
+    "Rajasthan"
+   ],
+   "explanation": "The Ken river flows through it."
+  },
+  "hi": {
+   "stem": "पन्ना राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "मध्य प्रदेश",
+    "उत्तर प्रदेश",
+    "छत्तीसगढ़",
+    "राजस्थान"
+   ],
+   "explanation": "इससे होकर केन नदी बहती है।"
+  },
+  "pa": {
+   "stem": "ਪੰਨਾ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+    "ਛੱਤੀਸਗੜ੍ਹ",
+    "ਰਾਜਸਥਾਨ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚੋਂ ਕੇਨ ਦਰਿਆ ਵਗਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-013",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In which State is Nagarhole National Park located?",
+   "options": [
+    "Tamil Nadu",
+    "Kerala",
+    "Karnataka",
+    "Maharashtra"
+   ],
+   "explanation": "It is also called Rajiv Gandhi National Park."
+  },
+  "hi": {
+   "stem": "नागरहोल राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "तमिलनाडु",
+    "केरल",
+    "कर्नाटक",
+    "महाराष्ट्र"
+   ],
+   "explanation": "इसे राजीव गांधी राष्ट्रीय उद्यान भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਨਾਗਰਹੋਲ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਕੇਰਲ",
+    "ਕਰਨਾਟਕ",
+    "ਮਹਾਰਾਸ਼ਟਰ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਰਾਜੀਵ ਗਾਂਧੀ ਨੈਸ਼ਨਲ ਪਾਰਕ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-014",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-004",
+  "qlName": "Corbett and Kaziranga",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In which State is Bannerghatta National Park located?",
+   "options": [
+    "Andhra Pradesh",
+    "Tamil Nadu",
+    "Telangana",
+    "Karnataka"
+   ],
+   "explanation": "It is near Bengaluru and has India's first butterfly park."
+  },
+  "hi": {
+   "stem": "बन्नेरघट्टा राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "आंध्र प्रदेश",
+    "तमिलनाडु",
+    "तेलंगाना",
+    "कर्नाटक"
+   ],
+   "explanation": "यह बेंगलुरु के पास है और यहाँ भारत का पहला तितली उद्यान है।"
+  },
+  "pa": {
+   "stem": "ਬੰਨੇਰਘੱਟਾ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਤੇਲੰਗਾਨਾ",
+    "ਕਰਨਾਟਕ"
+   ],
+   "explanation": "ਇਹ ਬੈਂਗਲੁਰੂ ਦੇ ਨੇੜੇ ਹੈ ਅਤੇ ਇੱਥੇ ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਤਿਤਲੀ ਪਾਰਕ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-015",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-007",
+  "qlName": "Silent Valley and Kanha",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In which State is Kudremukh National Park located?",
+   "options": [
+    "Maharashtra",
+    "Karnataka",
+    "Goa",
+    "Kerala"
+   ],
+   "explanation": "It lies in the Western Ghats. Kudremukh was once known for iron ore mining."
+  },
+  "hi": {
+   "stem": "कुद्रेमुख राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "महाराष्ट्र",
+    "कर्नाटक",
+    "गोवा",
+    "केरल"
+   ],
+   "explanation": "यह पश्चिमी घाट में है। कुद्रेमुख पहले लौह अयस्क खनन के लिए जाना जाता था।"
+  },
+  "pa": {
+   "stem": "ਕੁਦਰੇਮੁਖ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਕਰਨਾਟਕ",
+    "ਗੋਆ",
+    "ਕੇਰਲ"
+   ],
+   "explanation": "ਇਹ ਪੱਛਮੀ ਘਾਟ ਵਿੱਚ ਹੈ। ਕੁਦਰੇਮੁਖ ਪਹਿਲਾਂ ਕੱਚੇ ਲੋਹੇ ਦੀ ਖੁਦਾਈ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-016",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In which State is Mudumalai National Park located?",
+   "options": [
+    "Tamil Nadu",
+    "Kerala",
+    "Andhra Pradesh",
+    "Karnataka"
+   ],
+   "explanation": "It is in the Nilgiris district, where Tamil Nadu, Karnataka and Kerala meet."
+  },
+  "hi": {
+   "stem": "मुदुमलै राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "तमिलनाडु",
+    "केरल",
+    "आंध्र प्रदेश",
+    "कर्नाटक"
+   ],
+   "explanation": "यह नीलगिरि जिले में है, जहाँ तमिलनाडु, कर्नाटक और केरल मिलते हैं।"
+  },
+  "pa": {
+   "stem": "ਮੁਦੁਮਲਾਈ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਕੇਰਲ",
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਕਰਨਾਟਕ"
+   ],
+   "explanation": "ਇਹ ਨੀਲਗਿਰੀ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ, ਜਿੱਥੇ ਤਾਮਿਲਨਾਡੂ, ਕਰਨਾਟਕ ਅਤੇ ਕੇਰਲ ਮਿਲਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-017",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In which State is Guindy National Park located?",
+   "options": [
+    "Tamil Nadu",
+    "Andhra Pradesh",
+    "Karnataka",
+    "Telangana"
+   ],
+   "explanation": "It is a small national park inside the city of Chennai."
+  },
+  "hi": {
+   "stem": "गिंडी राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "तमिलनाडु",
+    "आंध्र प्रदेश",
+    "कर्नाटक",
+    "तेलंगाना"
+   ],
+   "explanation": "यह चेन्नई शहर के अंदर एक छोटा राष्ट्रीय उद्यान है।"
+  },
+  "pa": {
+   "stem": "ਗਿੰਡੀ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਕਰਨਾਟਕ",
+    "ਤੇਲੰਗਾਨਾ"
+   ],
+   "explanation": "ਇਹ ਚੇਨਈ ਸ਼ਹਿਰ ਦੇ ਅੰਦਰ ਇੱਕ ਛੋਟਾ ਨੈਸ਼ਨਲ ਪਾਰਕ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-018",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In which State is Indravati National Park located?",
+   "options": [
+    "Telangana",
+    "Chhattisgarh",
+    "Odisha",
+    "Jharkhand"
+   ],
+   "explanation": "It is in Bijapur district and is known for wild buffaloes and tigers."
+  },
+  "hi": {
+   "stem": "इंद्रावती राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "तेलंगाना",
+    "छत्तीसगढ़",
+    "ओडिशा",
+    "झारखंड"
+   ],
+   "explanation": "यह बीजापुर जिले में है और जंगली भैंसों और बाघों के लिए जाना जाता है।"
+  },
+  "pa": {
+   "stem": "ਇੰਦਰਾਵਤੀ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਤੇਲੰਗਾਨਾ",
+    "ਛੱਤੀਸਗੜ੍ਹ",
+    "ਓਡੀਸ਼ਾ",
+    "ਝਾਰਖੰਡ"
+   ],
+   "explanation": "ਇਹ ਬੀਜਾਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਜੰਗਲੀ ਮੱਝਾਂ ਅਤੇ ਬਾਘਾਂ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-019",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In which State is Betla National Park located?",
+   "options": [
+    "Chhattisgarh",
+    "Bihar",
+    "Jharkhand",
+    "Odisha"
+   ],
+   "explanation": "It is part of the Palamu Tiger Reserve."
+  },
+  "hi": {
+   "stem": "बेतला राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "छत्तीसगढ़",
+    "बिहार",
+    "झारखंड",
+    "ओडिशा"
+   ],
+   "explanation": "यह पलामू टाइगर रिज़र्व का भाग है।"
+  },
+  "pa": {
+   "stem": "ਬੇਤਲਾ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਛੱਤੀਸਗੜ੍ਹ",
+    "ਬਿਹਾਰ",
+    "ਝਾਰਖੰਡ",
+    "ਓਡੀਸ਼ਾ"
+   ],
+   "explanation": "ਇਹ ਪਲਾਮੂ ਬਾਘ ਰਾਖਵੇਂ ਖੇਤਰ ਦਾ ਹਿੱਸਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-020",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In which State is Valmiki National Park located?",
+   "options": [
+    "West Bengal",
+    "Jharkhand",
+    "Uttar Pradesh",
+    "Bihar"
+   ],
+   "explanation": "It is in West Champaran and is Bihar's only tiger reserve."
+  },
+  "hi": {
+   "stem": "वाल्मीकि राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "पश्चिम बंगाल",
+    "झारखंड",
+    "उत्तर प्रदेश",
+    "बिहार"
+   ],
+   "explanation": "यह पश्चिम चंपारण में है और बिहार का एकमात्र टाइगर रिज़र्व है।"
+  },
+  "pa": {
+   "stem": "ਵਾਲਮੀਕਿ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਪੱਛਮੀ ਬੰਗਾਲ",
+    "ਝਾਰਖੰਡ",
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+    "ਬਿਹਾਰ"
+   ],
+   "explanation": "ਇਹ ਪੱਛਮੀ ਚੰਪਾਰਨ ਵਿੱਚ ਹੈ ਅਤੇ ਬਿਹਾਰ ਦਾ ਇੱਕੋ-ਇੱਕ ਬਾਘ ਰਾਖਵਾਂ ਖੇਤਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-021",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In which State is Rajaji National Park located?",
+   "options": [
+    "Uttarakhand",
+    "Uttar Pradesh",
+    "Himachal Pradesh",
+    "Haryana"
+   ],
+   "explanation": "It is near Haridwar and Dehradun and is known for elephants."
+  },
+  "hi": {
+   "stem": "राजाजी राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "उत्तराखंड",
+    "उत्तर प्रदेश",
+    "हिमाचल प्रदेश",
+    "हरियाणा"
+   ],
+   "explanation": "यह हरिद्वार और देहरादून के पास है और हाथियों के लिए जाना जाता है।"
+  },
+  "pa": {
+   "stem": "ਰਾਜਾਜੀ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਉੱਤਰਾਖੰਡ",
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਹਰਿਆਣਾ"
+   ],
+   "explanation": "ਇਹ ਹਰਿਦੁਆਰ ਅਤੇ ਦੇਹਰਾਦੂਨ ਦੇ ਨੇੜੇ ਹੈ ਅਤੇ ਹਾਥੀਆਂ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-022",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "In which State is Desert National Park located?",
+   "options": [
+    "Haryana",
+    "Gujarat",
+    "Rajasthan",
+    "Madhya Pradesh"
+   ],
+   "explanation": "It is near Jaisalmer and is a home of the Great Indian Bustard."
+  },
+  "hi": {
+   "stem": "डेज़र्ट (मरु) राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "हरियाणा",
+    "गुजरात",
+    "राजस्थान",
+    "मध्य प्रदेश"
+   ],
+   "explanation": "यह जैसलमेर के पास है और गोडावण (ग्रेट इंडियन बस्टर्ड) का निवास है।"
+  },
+  "pa": {
+   "stem": "ਡੈਜ਼ਰਟ (ਮਾਰੂਥਲ) ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਹਰਿਆਣਾ",
+    "ਗੁਜਰਾਤ",
+    "ਰਾਜਸਥਾਨ",
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਜੈਸਲਮੇਰ ਦੇ ਨੇੜੇ ਹੈ ਅਤੇ ਗੋਡਾਵਣ (ਗ੍ਰੇਟ ਇੰਡੀਅਨ ਬਸਟਰਡ) ਦਾ ਟਿਕਾਣਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-023",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In which State is Sultanpur National Park located?",
+   "options": [
+    "Uttar Pradesh",
+    "Haryana",
+    "Punjab",
+    "Rajasthan"
+   ],
+   "explanation": "It is in Gurugram district and is famous for migratory birds."
+  },
+  "hi": {
+   "stem": "सुल्तानपुर राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "उत्तर प्रदेश",
+    "हरियाणा",
+    "पंजाब",
+    "राजस्थान"
+   ],
+   "explanation": "यह गुरुग्राम जिले में है और प्रवासी पक्षियों के लिए प्रसिद्ध है।"
+  },
+  "pa": {
+   "stem": "ਸੁਲਤਾਨਪੁਰ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+    "ਹਰਿਆਣਾ",
+    "ਪੰਜਾਬ",
+    "ਰਾਜਸਥਾਨ"
+   ],
+   "explanation": "ਇਹ ਗੁਰੂਗ੍ਰਾਮ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਪਰਵਾਸੀ ਪੰਛੀਆਂ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-024",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In which State is Kalesar National Park located?",
+   "options": [
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Punjab",
+    "Haryana"
+   ],
+   "explanation": "It is in Yamunanagar district, in the Shivalik foothills."
+  },
+  "hi": {
+   "stem": "कलेसर राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "हिमाचल प्रदेश",
+    "उत्तराखंड",
+    "पंजाब",
+    "हरियाणा"
+   ],
+   "explanation": "यह यमुनानगर जिले में शिवालिक की तलहटी में है।"
+  },
+  "pa": {
+   "stem": "ਕਲੇਸਰ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਉੱਤਰਾਖੰਡ",
+    "ਪੰਜਾਬ",
+    "ਹਰਿਆਣਾ"
+   ],
+   "explanation": "ਇਹ ਯਮੁਨਾਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-025",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In which State is Papikonda National Park located?",
+   "options": [
+    "Chhattisgarh",
+    "Andhra Pradesh",
+    "Odisha",
+    "Telangana"
+   ],
+   "explanation": "The Godavari river cuts through these hills."
+  },
+  "hi": {
+   "stem": "पापिकोंडा राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "छत्तीसगढ़",
+    "आंध्र प्रदेश",
+    "ओडिशा",
+    "तेलंगाना"
+   ],
+   "explanation": "गोदावरी नदी इन पहाड़ियों को काटकर बहती है।"
+  },
+  "pa": {
+   "stem": "ਪਾਪੀਕੋਂਡਾ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਛੱਤੀਸਗੜ੍ਹ",
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਓਡੀਸ਼ਾ",
+    "ਤੇਲੰਗਾਨਾ"
+   ],
+   "explanation": "ਗੋਦਾਵਰੀ ਦਰਿਆ ਇਨ੍ਹਾਂ ਪਹਾੜੀਆਂ ਵਿੱਚੋਂ ਲੰਘਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-026",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In which State is Similipal National Park located?",
+   "options": [
+    "West Bengal",
+    "Chhattisgarh",
+    "Jharkhand",
+    "Odisha"
+   ],
+   "explanation": "It is in Mayurbhanj district and is also a tiger reserve."
+  },
+  "hi": {
+   "stem": "सिमिलिपाल राष्ट्रीय उद्यान किस राज्य में है?",
+   "options": [
+    "पश्चिम बंगाल",
+    "छत्तीसगढ़",
+    "झारखंड",
+    "ओडिशा"
+   ],
+   "explanation": "यह मयूरभंज जिले में है और एक टाइगर रिज़र्व भी है।"
+  },
+  "pa": {
+   "stem": "ਸਿਮਲੀਪਾਲ ਨੈਸ਼ਨਲ ਪਾਰਕ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਪੱਛਮੀ ਬੰਗਾਲ",
+    "ਛੱਤੀਸਗੜ੍ਹ",
+    "ਝਾਰਖੰਡ",
+    "ਓਡੀਸ਼ਾ"
+   ],
+   "explanation": "ਇਹ ਮਯੂਰਭੰਜ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਬਾਘ ਰਾਖਵਾਂ ਖੇਤਰ ਵੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-027",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-010",
+  "qlName": "Correct / incorrect pair",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Wayanad Wildlife Sanctuary is in which State?",
+   "options": [
+    "Kerala",
+    "Goa",
+    "Tamil Nadu",
+    "Karnataka"
+   ],
+   "explanation": "It is part of the Nilgiri Biosphere Reserve."
+  },
+  "hi": {
+   "stem": "वायनाड वन्यजीव अभयारण्य किस राज्य में है?",
+   "options": [
+    "केरल",
+    "गोवा",
+    "तमिलनाडु",
+    "कर्नाटक"
+   ],
+   "explanation": "यह नीलगिरि जैवमंडल आरक्षित क्षेत्र का भाग है।"
+  },
+  "pa": {
+   "stem": "ਵਾਇਨਾਡ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਕੇਰਲ",
+    "ਗੋਆ",
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਕਰਨਾਟਕ"
+   ],
+   "explanation": "ਇਹ ਨੀਲਗਿਰੀ ਜੀਵ-ਮੰਡਲ ਰਾਖਵੇਂ ਖੇਤਰ ਦਾ ਹਿੱਸਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-028",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-010",
+  "qlName": "Correct / incorrect pair",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Chinnar Wildlife Sanctuary is in which State?",
+   "options": [
+    "Andhra Pradesh",
+    "Karnataka",
+    "Kerala",
+    "Tamil Nadu"
+   ],
+   "explanation": "It is in Idukki district, in a rain-shadow part of the Western Ghats."
+  },
+  "hi": {
+   "stem": "चिन्नार वन्यजीव अभयारण्य किस राज्य में है?",
+   "options": [
+    "आंध्र प्रदेश",
+    "कर्नाटक",
+    "केरल",
+    "तमिलनाडु"
+   ],
+   "explanation": "यह इडुक्की जिले में पश्चिमी घाट के वृष्टि-छाया क्षेत्र में है।"
+  },
+  "pa": {
+   "stem": "ਚਿੰਨਾਰ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਕਰਨਾਟਕ",
+    "ਕੇਰਲ",
+    "ਤਾਮਿਲਨਾਡੂ"
+   ],
+   "explanation": "ਇਹ ਇਡੁੱਕੀ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਪੱਛਮੀ ਘਾਟ ਦੇ ਘੱਟ ਮੀਂਹ ਵਾਲੇ ਪਾਸੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-029",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Dandeli Wildlife Sanctuary is in which State?",
+   "options": [
+    "Maharashtra",
+    "Goa",
+    "Kerala",
+    "Karnataka"
+   ],
+   "explanation": "It is part of the Kali Tiger Reserve in Uttara Kannada."
+  },
+  "hi": {
+   "stem": "दांडेली वन्यजीव अभयारण्य किस राज्य में है?",
+   "options": [
+    "महाराष्ट्र",
+    "गोवा",
+    "केरल",
+    "कर्नाटक"
+   ],
+   "explanation": "यह उत्तर कन्नड़ के काली टाइगर रिज़र्व का भाग है।"
+  },
+  "pa": {
+   "stem": "ਦਾਂਡੇਲੀ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਗੋਆ",
+    "ਕੇਰਲ",
+    "ਕਰਨਾਟਕ"
+   ],
+   "explanation": "ਇਹ ਉੱਤਰ ਕੰਨੜ ਦੇ ਕਾਲੀ ਬਾਘ ਰਾਖਵੇਂ ਖੇਤਰ ਦਾ ਹਿੱਸਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-030",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-009",
+  "qlName": "Reverse location identification",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Ranganathittu Bird Sanctuary is in which State?",
+   "options": [
+    "Karnataka",
+    "Andhra Pradesh",
+    "Kerala",
+    "Tamil Nadu"
+   ],
+   "explanation": "It is on islands of the Kaveri river near Srirangapatna."
+  },
+  "hi": {
+   "stem": "रंगनाथिट्टु पक्षी अभयारण्य किस राज्य में है?",
+   "options": [
+    "कर्नाटक",
+    "आंध्र प्रदेश",
+    "केरल",
+    "तमिलनाडु"
+   ],
+   "explanation": "यह श्रीरंगपट्टन के पास कावेरी नदी के टापुओं पर है।"
+  },
+  "pa": {
+   "stem": "ਰੰਗਨਾਥਿੱਟੂ ਪੰਛੀ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਕਰਨਾਟਕ",
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਕੇਰਲ",
+    "ਤਾਮਿਲਨਾਡੂ"
+   ],
+   "explanation": "ਇਹ ਸ੍ਰੀਰੰਗਾਪਟਨਾ ਦੇ ਨੇੜੇ ਕਾਵੇਰੀ ਦਰਿਆ ਦੇ ਟਾਪੂਆਂ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-031",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-010",
+  "qlName": "Correct / incorrect pair",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Vedanthangal Bird Sanctuary is in which State?",
+   "options": [
+    "Andhra Pradesh",
+    "Karnataka",
+    "Tamil Nadu",
+    "Kerala"
+   ],
+   "explanation": "It is one of the oldest bird sanctuaries in India."
+  },
+  "hi": {
+   "stem": "वेदांतंगल पक्षी अभयारण्य किस राज्य में है?",
+   "options": [
+    "आंध्र प्रदेश",
+    "कर्नाटक",
+    "तमिलनाडु",
+    "केरल"
+   ],
+   "explanation": "यह भारत के सबसे पुराने पक्षी अभयारण्यों में से एक है।"
+  },
+  "pa": {
+   "stem": "ਵੇਦਾਂਤੰਗਲ ਪੰਛੀ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਕਰਨਾਟਕ",
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਕੇਰਲ"
+   ],
+   "explanation": "ਇਹ ਭਾਰਤ ਦੀਆਂ ਸਭ ਤੋਂ ਪੁਰਾਣੀਆਂ ਪੰਛੀ ਰੱਖਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-032",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Kumbhalgarh Wildlife Sanctuary is in which State?",
+   "options": [
+    "Madhya Pradesh",
+    "Rajasthan",
+    "Haryana",
+    "Gujarat"
+   ],
+   "explanation": "It surrounds the Kumbhalgarh fort in the Aravalli hills."
+  },
+  "hi": {
+   "stem": "कुंभलगढ़ वन्यजीव अभयारण्य किस राज्य में है?",
+   "options": [
+    "मध्य प्रदेश",
+    "राजस्थान",
+    "हरियाणा",
+    "गुजरात"
+   ],
+   "explanation": "यह अरावली पहाड़ियों में कुंभलगढ़ किले के चारों ओर है।"
+  },
+  "pa": {
+   "stem": "ਕੁੰਭਲਗੜ੍ਹ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+    "ਰਾਜਸਥਾਨ",
+    "ਹਰਿਆਣਾ",
+    "ਗੁਜਰਾਤ"
+   ],
+   "explanation": "ਇਹ ਅਰਾਵਲੀ ਪਹਾੜੀਆਂ ਵਿੱਚ ਕੁੰਭਲਗੜ੍ਹ ਕਿਲ੍ਹੇ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-033",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Tal Chhapar Wildlife Sanctuary is in which State?",
+   "options": [
+    "Gujarat",
+    "Punjab",
+    "Rajasthan",
+    "Haryana"
+   ],
+   "explanation": "It is in Churu district and is known for blackbuck."
+  },
+  "hi": {
+   "stem": "ताल छापर वन्यजीव अभयारण्य किस राज्य में है?",
+   "options": [
+    "गुजरात",
+    "पंजाब",
+    "राजस्थान",
+    "हरियाणा"
+   ],
+   "explanation": "यह चूरू जिले में है और काले हिरण के लिए प्रसिद्ध है।"
+  },
+  "pa": {
+   "stem": "ਤਾਲ ਛਾਪਰ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਗੁਜਰਾਤ",
+    "ਪੰਜਾਬ",
+    "ਰਾਜਸਥਾਨ",
+    "ਹਰਿਆਣਾ"
+   ],
+   "explanation": "ਇਹ ਚੁਰੂ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਕਾਲੇ ਹਿਰਨ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-034",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Easy",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Nal Sarovar Bird Sanctuary is in which State?",
+   "options": [
+    "Maharashtra",
+    "Madhya Pradesh",
+    "Rajasthan",
+    "Gujarat"
+   ],
+   "explanation": "It is near Ahmedabad and was Gujarat's first Ramsar Site."
+  },
+  "hi": {
+   "stem": "नल सरोवर पक्षी अभयारण्य किस राज्य में है?",
+   "options": [
+    "महाराष्ट्र",
+    "मध्य प्रदेश",
+    "राजस्थान",
+    "गुजरात"
+   ],
+   "explanation": "यह अहमदाबाद के पास है और गुजरात का पहला रामसर स्थल था।"
+  },
+  "pa": {
+   "stem": "ਨਲ ਸਰੋਵਰ ਪੰਛੀ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+    "ਰਾਜਸਥਾਨ",
+    "ਗੁਜਰਾਤ"
+   ],
+   "explanation": "ਇਹ ਅਹਿਮਦਾਬਾਦ ਦੇ ਨੇੜੇ ਹੈ ਅਤੇ ਗੁਜਰਾਤ ਦਾ ਪਹਿਲਾ ਰਾਮਸਰ ਸਥਾਨ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-035",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-009",
+  "qlName": "Reverse location identification",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Chandraprabha Wildlife Sanctuary is in which State?",
+   "options": [
+    "Bihar",
+    "Uttar Pradesh",
+    "Uttarakhand",
+    "Madhya Pradesh"
+   ],
+   "explanation": "It is in Chandauli district, near Varanasi."
+  },
+  "hi": {
+   "stem": "चंद्रप्रभा वन्यजीव अभयारण्य किस राज्य में है?",
+   "options": [
+    "बिहार",
+    "उत्तर प्रदेश",
+    "उत्तराखंड",
+    "मध्य प्रदेश"
+   ],
+   "explanation": "यह वाराणसी के पास चंदौली जिले में है।"
+  },
+  "pa": {
+   "stem": "ਚੰਦਰਪ੍ਰਭਾ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਬਿਹਾਰ",
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+    "ਉੱਤਰਾਖੰਡ",
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਵਾਰਾਣਸੀ ਦੇ ਨੇੜੇ ਚੰਦੌਲੀ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-036",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-009",
+  "qlName": "Reverse location identification",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Nelapattu Bird Sanctuary is in which State?",
+   "options": [
+    "Andhra Pradesh",
+    "Telangana",
+    "Tamil Nadu",
+    "Odisha"
+   ],
+   "explanation": "It is near Pulicat Lake and is a nesting place of pelicans."
+  },
+  "hi": {
+   "stem": "नेलापट्टू पक्षी अभयारण्य किस राज्य में है?",
+   "options": [
+    "आंध्र प्रदेश",
+    "तेलंगाना",
+    "तमिलनाडु",
+    "ओडिशा"
+   ],
+   "explanation": "यह पुलिकट झील के पास है और हवासील (पेलिकन) यहाँ घोंसले बनाते हैं।"
+  },
+  "pa": {
+   "stem": "ਨੇਲਾਪੱਟੂ ਪੰਛੀ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਤੇਲੰਗਾਨਾ",
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਓਡੀਸ਼ਾ"
+   ],
+   "explanation": "ਇਹ ਪੁਲੀਕਟ ਝੀਲ ਦੇ ਨੇੜੇ ਹੈ ਅਤੇ ਪੈਲੀਕਨ ਪੰਛੀ ਇੱਥੇ ਆਲ੍ਹਣੇ ਬਣਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-037",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-010",
+  "qlName": "Correct / incorrect pair",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Radhanagari Wildlife Sanctuary is in which State?",
+   "options": [
+    "Madhya Pradesh",
+    "Karnataka",
+    "Maharashtra",
+    "Goa"
+   ],
+   "explanation": "It is in Kolhapur district and is known for the gaur (Indian bison)."
+  },
+  "hi": {
+   "stem": "राधानगरी वन्यजीव अभयारण्य किस राज्य में है?",
+   "options": [
+    "मध्य प्रदेश",
+    "कर्नाटक",
+    "महाराष्ट्र",
+    "गोवा"
+   ],
+   "explanation": "यह कोल्हापुर जिले में है और गौर (भारतीय बाइसन) के लिए जाना जाता है।"
+  },
+  "pa": {
+   "stem": "ਰਾਧਾਨਗਰੀ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+    "ਕਰਨਾਟਕ",
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਗੋਆ"
+   ],
+   "explanation": "ਇਹ ਕੋਲ੍ਹਾਪੁਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਗੌਰ (ਭਾਰਤੀ ਬਾਈਸਨ) ਲਈ ਜਾਣੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-038",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-010",
+  "qlName": "Correct / incorrect pair",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Dalma Wildlife Sanctuary is in which State?",
+   "options": [
+    "Bihar",
+    "Odisha",
+    "West Bengal",
+    "Jharkhand"
+   ],
+   "explanation": "It is near Jamshedpur and is known for elephants."
+  },
+  "hi": {
+   "stem": "दलमा वन्यजीव अभयारण्य किस राज्य में है?",
+   "options": [
+    "बिहार",
+    "ओडिशा",
+    "पश्चिम बंगाल",
+    "झारखंड"
+   ],
+   "explanation": "यह जमशेदपुर के पास है और हाथियों के लिए जाना जाता है।"
+  },
+  "pa": {
+   "stem": "ਦਲਮਾ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਬਿਹਾਰ",
+    "ਓਡੀਸ਼ਾ",
+    "ਪੱਛਮੀ ਬੰਗਾਲ",
+    "ਝਾਰਖੰਡ"
+   ],
+   "explanation": "ਇਹ ਜਮਸ਼ੇਦਪੁਰ ਦੇ ਨੇੜੇ ਹੈ ਅਤੇ ਹਾਥੀਆਂ ਲਈ ਜਾਣੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-039",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Bhagwan Mahavir Wildlife Sanctuary is in which State?",
+   "options": [
+    "Maharashtra",
+    "Goa",
+    "Karnataka",
+    "Kerala"
+   ],
+   "explanation": "The Dudhsagar falls lie in this area."
+  },
+  "hi": {
+   "stem": "भगवान महावीर वन्यजीव अभयारण्य किस राज्य में है?",
+   "options": [
+    "महाराष्ट्र",
+    "गोवा",
+    "कर्नाटक",
+    "केरल"
+   ],
+   "explanation": "दूधसागर जलप्रपात इसी क्षेत्र में है।"
+  },
+  "pa": {
+   "stem": "ਭਗਵਾਨ ਮਹਾਵੀਰ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਗੋਆ",
+    "ਕਰਨਾਟਕ",
+    "ਕੇਰਲ"
+   ],
+   "explanation": "ਦੁੱਧਸਾਗਰ ਝਰਨਾ ਇਸੇ ਖੇਤਰ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-040",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Pobitora Wildlife Sanctuary is in which State?",
+   "options": [
+    "Assam",
+    "Meghalaya",
+    "West Bengal",
+    "Bihar"
+   ],
+   "explanation": "It is near Guwahati and has a very dense rhino population."
+  },
+  "hi": {
+   "stem": "पोबितोरा वन्यजीव अभयारण्य किस राज्य में है?",
+   "options": [
+    "असम",
+    "मेघालय",
+    "पश्चिम बंगाल",
+    "बिहार"
+   ],
+   "explanation": "यह गुवाहाटी के पास है और यहाँ गैंडों का घनत्व बहुत अधिक है।"
+  },
+  "pa": {
+   "stem": "ਪੋਬਿਤੋਰਾ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਅਸਾਮ",
+    "ਮੇਘਾਲਿਆ",
+    "ਪੱਛਮੀ ਬੰਗਾਲ",
+    "ਬਿਹਾਰ"
+   ],
+   "explanation": "ਇਹ ਗੁਹਾਟੀ ਦੇ ਨੇੜੇ ਹੈ ਅਤੇ ਇੱਥੇ ਗੈਂਡਿਆਂ ਦੀ ਸੰਘਣੀ ਅਬਾਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-041",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-009",
+  "qlName": "Reverse location identification",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Eaglenest Wildlife Sanctuary is in which State?",
+   "options": [
+    "Nagaland",
+    "Assam",
+    "Manipur",
+    "Arunachal Pradesh"
+   ],
+   "explanation": "It is in West Kameng district and is known for its rich bird life."
+  },
+  "hi": {
+   "stem": "ईगलनेस्ट वन्यजीव अभयारण्य किस राज्य में है?",
+   "options": [
+    "नागालैंड",
+    "असम",
+    "मणिपुर",
+    "अरुणाचल प्रदेश"
+   ],
+   "explanation": "यह पश्चिम कामेंग जिले में है और पक्षियों की विविधता के लिए जाना जाता है।"
+  },
+  "pa": {
+   "stem": "ਈਗਲਨੈਸਟ ਜੰਗਲੀ ਜੀਵ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਨਾਗਾਲੈਂਡ",
+    "ਅਸਾਮ",
+    "ਮਣੀਪੁਰ",
+    "ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਪੱਛਮੀ ਕਾਮੇਂਗ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਪੰਛੀਆਂ ਦੀ ਭਰਪੂਰਤਾ ਲਈ ਜਾਣੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-042",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-010",
+  "qlName": "Correct / incorrect pair",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The Dr Salim Ali Bird Sanctuary on Chorao Island is in which State?",
+   "options": [
+    "Goa",
+    "Kerala",
+    "Karnataka",
+    "Gujarat"
+   ],
+   "explanation": "It is a mangrove area on the Mandovi river. Thattekad in Kerala also carries Salim Ali's name."
+  },
+  "hi": {
+   "stem": "चोराओ द्वीप पर डॉ. सलीम अली पक्षी अभयारण्य किस राज्य में है?",
+   "options": [
+    "गोवा",
+    "केरल",
+    "कर्नाटक",
+    "गुजरात"
+   ],
+   "explanation": "यह मांडवी नदी का मैंग्रोव क्षेत्र है। केरल का थट्टेकड़ भी सलीम अली के नाम पर है।"
+  },
+  "pa": {
+   "stem": "ਚੋਰਾਓ ਟਾਪੂ ਉੱਤੇ ਡਾ. ਸਲੀਮ ਅਲੀ ਪੰਛੀ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਗੋਆ",
+    "ਕੇਰਲ",
+    "ਕਰਨਾਟਕ",
+    "ਗੁਜਰਾਤ"
+   ],
+   "explanation": "ਇਹ ਮਾਂਡਵੀ ਦਰਿਆ ਦਾ ਮੈਂਗਰੋਵ ਖੇਤਰ ਹੈ। ਕੇਰਲ ਦੀ ਥੱਟੇਕਾਡ ਰੱਖ ਵੀ ਸਲੀਮ ਅਲੀ ਦੇ ਨਾਮ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-043",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-007",
+  "qlName": "Silent Valley and Kanha",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which national park is spread over both Madhya Pradesh and Maharashtra?",
+   "options": [
+    "Panna",
+    "Pench",
+    "Gir",
+    "Kanha"
+   ],
+   "explanation": "The Pench river flows through it, and both States have a Pench Tiger Reserve."
+  },
+  "hi": {
+   "stem": "कौन-सा राष्ट्रीय उद्यान मध्य प्रदेश और महाराष्ट्र दोनों में फैला है?",
+   "options": [
+    "पन्ना",
+    "पेंच",
+    "गिर",
+    "कान्हा"
+   ],
+   "explanation": "पेंच नदी इससे होकर बहती है और दोनों राज्यों में पेंच टाइगर रिज़र्व है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜਾ ਨੈਸ਼ਨਲ ਪਾਰਕ ਮੱਧ ਪ੍ਰਦੇਸ਼ ਅਤੇ ਮਹਾਰਾਸ਼ਟਰ ਦੋਵਾਂ ਵਿੱਚ ਫੈਲਿਆ ਹੈ?",
+   "options": [
+    "ਪੰਨਾ",
+    "ਪੇਂਚ",
+    "ਗਿਰ",
+    "ਕਾਨ੍ਹਾ"
+   ],
+   "explanation": "ਪੇਂਚ ਦਰਿਆ ਇਸ ਵਿੱਚੋਂ ਵਗਦਾ ਹੈ ਅਤੇ ਦੋਵਾਂ ਰਾਜਾਂ ਵਿੱਚ ਪੇਂਚ ਬਾਘ ਰਾਖਵਾਂ ਖੇਤਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-044",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-004",
+  "qlName": "Corbett and Kaziranga",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "What was Jim Corbett National Park called when it was set up in 1936?",
+   "options": [
+    "Rajaji National Park",
+    "Hailey National Park",
+    "Dudhwa National Park",
+    "Ramganga National Park"
+   ],
+   "explanation": "It was later called Ramganga and got the name Corbett in the 1950s."
+  },
+  "hi": {
+   "stem": "1936 में स्थापना के समय जिम कॉर्बेट राष्ट्रीय उद्यान का नाम क्या था?",
+   "options": [
+    "राजाजी राष्ट्रीय उद्यान",
+    "हेली राष्ट्रीय उद्यान",
+    "दुधवा राष्ट्रीय उद्यान",
+    "रामगंगा राष्ट्रीय उद्यान"
+   ],
+   "explanation": "बाद में इसे रामगंगा कहा गया और 1950 के दशक में कॉर्बेट नाम मिला।"
+  },
+  "pa": {
+   "stem": "1936 ਵਿੱਚ ਸਥਾਪਨਾ ਵੇਲੇ ਜਿਮ ਕਾਰਬੈੱਟ ਨੈਸ਼ਨਲ ਪਾਰਕ ਦਾ ਨਾਮ ਕੀ ਸੀ?",
+   "options": [
+    "ਰਾਜਾਜੀ ਨੈਸ਼ਨਲ ਪਾਰਕ",
+    "ਹੇਲੀ ਨੈਸ਼ਨਲ ਪਾਰਕ",
+    "ਦੁਧਵਾ ਨੈਸ਼ਨਲ ਪਾਰਕ",
+    "ਰਾਮਗੰਗਾ ਨੈਸ਼ਨਲ ਪਾਰਕ"
+   ],
+   "explanation": "ਬਾਅਦ ਵਿੱਚ ਇਸ ਨੂੰ ਰਾਮਗੰਗਾ ਕਿਹਾ ਗਿਆ ਅਤੇ 1950 ਦੇ ਦਹਾਕੇ ਵਿੱਚ ਕਾਰਬੈੱਟ ਨਾਮ ਮਿਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-045",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-001",
+  "qlName": "Protected area — State/UT",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which pair of national park and State is NOT correct?",
+   "options": [
+    "Panna – Madhya Pradesh",
+    "Betla – Jharkhand",
+    "Guindy – Tamil Nadu",
+    "Balpakram – Nagaland"
+   ],
+   "explanation": "Balpakram is in the Garo Hills of Meghalaya."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय उद्यान और राज्य का कौन-सा जोड़ा सही नहीं है?",
+   "options": [
+    "पन्ना – मध्य प्रदेश",
+    "बेतला – झारखंड",
+    "गिंडी – तमिलनाडु",
+    "बालपक्रम – नागालैंड"
+   ],
+   "explanation": "बालपक्रम मेघालय की गारो पहाड़ियों में है।"
+  },
+  "pa": {
+   "stem": "ਨੈਸ਼ਨਲ ਪਾਰਕ ਅਤੇ ਰਾਜ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਪੰਨਾ – ਮੱਧ ਪ੍ਰਦੇਸ਼",
+    "ਬੇਤਲਾ – ਝਾਰਖੰਡ",
+    "ਗਿੰਡੀ – ਤਾਮਿਲਨਾਡੂ",
+    "ਬਾਲਪਕਰਮ – ਨਾਗਾਲੈਂਡ"
+   ],
+   "explanation": "ਬਾਲਪਕਰਮ ਮੇਘਾਲਿਆ ਦੀਆਂ ਗਾਰੋ ਪਹਾੜੀਆਂ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-046",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-004",
+  "qlName": "Corbett and Kaziranga",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which pair of protected area and animal is correct?",
+   "options": [
+    "Dachigam – hangul",
+    "Gir – rhinoceros",
+    "Velavadar – lion",
+    "Kaziranga – wild ass"
+   ],
+   "explanation": "The hangul, or Kashmir stag, lives in Dachigam. Velavadar is known for blackbuck."
+  },
+  "hi": {
+   "stem": "संरक्षित क्षेत्र और जीव का कौन-सा जोड़ा सही है?",
+   "options": [
+    "दाचीगाम – हंगुल",
+    "गिर – गैंडा",
+    "वेलावदर – शेर",
+    "काजीरंगा – जंगली गधा"
+   ],
+   "explanation": "हंगुल यानी कश्मीरी हिरण दाचीगाम में रहता है। वेलावदर काले हिरण के लिए प्रसिद्ध है।"
+  },
+  "pa": {
+   "stem": "ਸੁਰੱਖਿਅਤ ਖੇਤਰ ਅਤੇ ਜੀਵ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਦਾਚੀਗਾਮ – ਹੰਗੁਲ",
+    "ਗਿਰ – ਗੈਂਡਾ",
+    "ਵੇਲਾਵਦਰ – ਸ਼ੇਰ",
+    "ਕਾਜ਼ੀਰੰਗਾ – ਜੰਗਲੀ ਗਧਾ"
+   ],
+   "explanation": "ਹੰਗੁਲ ਯਾਨੀ ਕਸ਼ਮੀਰੀ ਹਿਰਨ ਦਾਚੀਗਾਮ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ। ਵੇਲਾਵਦਰ ਕਾਲੇ ਹਿਰਨ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP010-X1-047",
+  "cpId": "ENV-CP-010",
+  "qlId": "ENV-010-QL-012",
+  "qlName": "Applied protected-area clues",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The Abohar sanctuary in Fazilka district of Punjab is known for which animal?",
+   "options": [
+    "Red panda",
+    "Gharial",
+    "Blackbuck",
+    "Elephant"
+   ],
+   "explanation": "It covers farmland of Bishnoi villages, where the blackbuck is protected."
+  },
+  "hi": {
+   "stem": "पंजाब के फाजिल्का जिले का अबोहर अभयारण्य किस जीव के लिए जाना जाता है?",
+   "options": [
+    "लाल पांडा",
+    "घड़ियाल",
+    "काला हिरण",
+    "हाथी"
+   ],
+   "explanation": "इसमें बिश्नोई गाँवों की खेती की ज़मीन आती है, जहाँ काले हिरण की रक्षा की जाती है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਦੇ ਫ਼ਾਜ਼ਿਲਕਾ ਜ਼ਿਲ੍ਹੇ ਦੀ ਅਬੋਹਰ ਰੱਖ ਕਿਸ ਜੀਵ ਲਈ ਜਾਣੀ ਜਾਂਦੀ ਹੈ?",
+   "options": [
+    "ਲਾਲ ਪਾਂਡਾ",
+    "ਘੜਿਆਲ",
+    "ਕਾਲਾ ਹਿਰਨ",
+    "ਹਾਥੀ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਬਿਸ਼ਨੋਈ ਪਿੰਡਾਂ ਦੀ ਖੇਤੀ ਵਾਲੀ ਜ਼ਮੀਨ ਆਉਂਦੀ ਹੈ, ਜਿੱਥੇ ਕਾਲੇ ਹਿਰਨ ਦੀ ਰਾਖੀ ਕੀਤੀ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP011-X1-001",
+  "cpId": "ENV-CP-011",
+  "qlId": "ENV-011-QL-010",
+  "qlName": "Pollution prevention and waste hierarchy",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Why does air pollution in Delhi and Punjab get worse in winter?",
+   "options": [
+    "Vehicles use no fuel in summer",
+    "Cold air near the ground traps the smoke",
+    "Trees release more smoke in winter",
+    "Rain brings more dust"
+   ],
+   "explanation": "A layer of warm air lies above the cold air (temperature inversion), so smoke cannot rise and spread."
+  },
+  "hi": {
+   "stem": "दिल्ली और पंजाब में सर्दियों में वायु प्रदूषण क्यों बढ़ जाता है?",
+   "options": [
+    "गर्मी में वाहन ईंधन नहीं जलाते",
+    "ज़मीन के पास ठंडी हवा धुएँ को रोक लेती है",
+    "सर्दी में पेड़ अधिक धुआँ छोड़ते हैं",
+    "वर्षा अधिक धूल लाती है"
+   ],
+   "explanation": "ठंडी हवा के ऊपर गर्म हवा की परत (ताप व्युत्क्रमण) बन जाती है, इसलिए धुआँ ऊपर उठकर फैल नहीं पाता।"
+  },
+  "pa": {
+   "stem": "ਦਿੱਲੀ ਅਤੇ ਪੰਜਾਬ ਵਿੱਚ ਸਰਦੀਆਂ ਵਿੱਚ ਹਵਾ ਪ੍ਰਦੂਸ਼ਣ ਕਿਉਂ ਵਧ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਗਰਮੀ ਵਿੱਚ ਵਾਹਨ ਬਾਲਣ ਨਹੀਂ ਬਾਲਦੇ",
+    "ਜ਼ਮੀਨ ਨੇੜੇ ਠੰਢੀ ਹਵਾ ਧੂੰਏਂ ਨੂੰ ਰੋਕ ਲੈਂਦੀ ਹੈ",
+    "ਸਰਦੀ ਵਿੱਚ ਰੁੱਖ ਵੱਧ ਧੂੰਆਂ ਛੱਡਦੇ ਹਨ",
+    "ਮੀਂਹ ਵੱਧ ਧੂੜ ਲਿਆਉਂਦਾ ਹੈ"
+   ],
+   "explanation": "ਠੰਢੀ ਹਵਾ ਉੱਤੇ ਗਰਮ ਹਵਾ ਦੀ ਪਰਤ ਬਣ ਜਾਂਦੀ ਹੈ, ਇਸ ਲਈ ਧੂੰਆਂ ਉੱਪਰ ਉੱਠ ਕੇ ਫੈਲ ਨਹੀਂ ਸਕਦਾ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP011-X1-002",
+  "cpId": "ENV-CP-011",
+  "qlId": "ENV-011-QL-001",
+  "qlName": "Pollution types",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Burning of paddy straw in fields mainly causes which problem?",
+   "options": [
+    "Steady rise in the ground water",
+    "More earthworms in the soil",
+    "Smoke with fine particles in the air",
+    "Fall in carbon dioxide in the air"
+   ],
+   "explanation": "It also kills useful soil organisms and wastes nutrients held in the straw."
+  },
+  "hi": {
+   "stem": "खेतों में पराली जलाने से मुख्यतः कौन-सी समस्या होती है?",
+   "options": [
+    "भूजल में वृद्धि",
+    "मिट्टी में अधिक केंचुए",
+    "हवा में महीन कणों वाला धुआँ",
+    "कार्बन डाइऑक्साइड में कमी"
+   ],
+   "explanation": "इससे मिट्टी के लाभदायक जीव भी मरते हैं और पराली के पोषक तत्व नष्ट होते हैं।"
+  },
+  "pa": {
+   "stem": "ਖੇਤਾਂ ਵਿੱਚ ਪਰਾਲੀ ਸਾੜਨ ਨਾਲ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕਿਹੜੀ ਸਮੱਸਿਆ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਜ਼ਮੀਨੀ ਪਾਣੀ ਵਿੱਚ ਵਾਧਾ",
+    "ਮਿੱਟੀ ਵਿੱਚ ਵੱਧ ਗੰਡੋਏ",
+    "ਹਵਾ ਵਿੱਚ ਬਰੀਕ ਕਣਾਂ ਵਾਲਾ ਧੂੰਆਂ",
+    "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਵਿੱਚ ਕਮੀ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਮਿੱਟੀ ਦੇ ਲਾਭਦਾਇਕ ਜੀਵ ਵੀ ਮਰਦੇ ਹਨ ਅਤੇ ਪਰਾਲੀ ਦੇ ਪੋਸ਼ਕ ਤੱਤ ਨਸ਼ਟ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP011-X1-003",
+  "cpId": "ENV-CP-011",
+  "qlId": "ENV-011-QL-010",
+  "qlName": "Pollution prevention and waste hierarchy",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "What is the job of the Happy Seeder machine used in Punjab?",
+   "options": [
+    "Pumping ground water to fields",
+    "Spraying pesticide on cotton",
+    "Harvesting sugar cane without labour",
+    "Sowing wheat without burning paddy straw"
+   ],
+   "explanation": "It cuts and lifts the straw, sows wheat and leaves the straw on the field as cover."
+  },
+  "hi": {
+   "stem": "पंजाब में प्रयुक्त हैप्पी सीडर मशीन का काम क्या है?",
+   "options": [
+    "खेत तक भूजल पहुँचाना",
+    "कपास पर कीटनाशक छिड़कना",
+    "गन्ने की कटाई करना",
+    "पराली जलाए बिना गेहूँ बोना"
+   ],
+   "explanation": "यह पराली काटकर उठाती है, गेहूँ बोती है और पराली को खेत में ढकने के लिए छोड़ देती है।"
+  },
+  "pa": {
+   "stem": "ਪੰਜਾਬ ਵਿੱਚ ਵਰਤੀ ਜਾਂਦੀ ਹੈਪੀ ਸੀਡਰ ਮਸ਼ੀਨ ਦਾ ਕੰਮ ਕੀ ਹੈ?",
+   "options": [
+    "ਖੇਤ ਤੱਕ ਜ਼ਮੀਨੀ ਪਾਣੀ ਪਹੁੰਚਾਉਣਾ",
+    "ਨਰਮੇ ਉੱਤੇ ਕੀਟਨਾਸ਼ਕ ਛਿੜਕਣਾ",
+    "ਗੰਨੇ ਦੀ ਕਟਾਈ ਕਰਨਾ",
+    "ਪਰਾਲੀ ਸਾੜੇ ਬਿਨਾਂ ਕਣਕ ਬੀਜਣਾ"
+   ],
+   "explanation": "ਇਹ ਪਰਾਲੀ ਕੱਟ ਕੇ ਚੁੱਕਦੀ ਹੈ, ਕਣਕ ਬੀਜਦੀ ਹੈ ਅਤੇ ਪਰਾਲੀ ਨੂੰ ਖੇਤ ਵਿੱਚ ਢੱਕਣ ਲਈ ਛੱਡ ਦਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP011-X1-004",
+  "cpId": "ENV-CP-011",
+  "qlId": "ENV-011-QL-004",
+  "qlName": "Soil-pollution sources",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "What AQI value range is called 'Good' in India?",
+   "options": [
+    "0–50",
+    "201–300",
+    "101–200",
+    "51–100"
+   ],
+   "explanation": "AQI 51–100 is Satisfactory and 101–200 is Moderate."
+  },
+  "hi": {
+   "stem": "भारत में AQI का कौन-सा मान 'अच्छा' माना जाता है?",
+   "options": [
+    "0–50",
+    "201–300",
+    "101–200",
+    "51–100"
+   ],
+   "explanation": "51–100 संतोषजनक और 101–200 मध्यम है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ AQI ਦਾ ਕਿਹੜਾ ਮੁੱਲ 'ਚੰਗਾ' ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "0–50",
+    "201–300",
+    "101–200",
+    "51–100"
+   ],
+   "explanation": "51–100 ਤਸੱਲੀਬਖ਼ਸ਼ ਅਤੇ 101–200 ਦਰਮਿਆਨਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP011-X1-005",
+  "cpId": "ENV-CP-011",
+  "qlId": "ENV-011-QL-004",
+  "qlName": "Soil-pollution sources",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The AQI of a city is 430. In which category does it fall in India's index?",
+   "options": [
+    "Poor",
+    "Severe",
+    "Moderate",
+    "Very Poor"
+   ],
+   "explanation": "401–500 is Severe and 301–400 is Very Poor."
+  },
+  "hi": {
+   "stem": "एक शहर का AQI 430 है। भारतीय सूचकांक में यह किस श्रेणी में आएगा?",
+   "options": [
+    "खराब",
+    "गंभीर",
+    "मध्यम",
+    "बहुत खराब"
+   ],
+   "explanation": "401–500 गंभीर और 301–400 बहुत खराब है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਸ਼ਹਿਰ ਦਾ AQI 430 ਹੈ। ਭਾਰਤੀ ਸੂਚਕ ਅੰਕ ਵਿੱਚ ਇਹ ਕਿਸ ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਆਵੇਗਾ?",
+   "options": [
+    "ਮਾੜਾ",
+    "ਗੰਭੀਰ",
+    "ਦਰਮਿਆਨਾ",
+    "ਬਹੁਤ ਮਾੜਾ"
+   ],
+   "explanation": "401–500 ਗੰਭੀਰ ਅਤੇ 301–400 ਬਹੁਤ ਮਾੜਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP011-X1-006",
+  "cpId": "ENV-CP-011",
+  "qlId": "ENV-011-QL-007",
+  "qlName": "Primary vs secondary pollutant",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What does the '2.5' in PM2.5 show?",
+   "options": [
+    "Number of polluting gases",
+    "Weight of the particles in grams",
+    "Size of the particles in micrometres",
+    "Hours of exposure"
+   ],
+   "explanation": "PM2.5 particles are 2.5 micrometres or smaller."
+  },
+  "hi": {
+   "stem": "PM2.5 में '2.5' क्या बताता है?",
+   "options": [
+    "प्रदूषक गैसों की संख्या",
+    "कणों का भार ग्राम में",
+    "कणों का आकार माइक्रोमीटर में",
+    "संपर्क के घंटे"
+   ],
+   "explanation": "PM2.5 कणों का व्यास 2.5 माइक्रोमीटर या उससे कम होता है।"
+  },
+  "pa": {
+   "stem": "PM2.5 ਵਿੱਚ '2.5' ਕੀ ਦੱਸਦਾ ਹੈ?",
+   "options": [
+    "ਪ੍ਰਦੂਸ਼ਕ ਗੈਸਾਂ ਦੀ ਗਿਣਤੀ",
+    "ਕਣਾਂ ਦਾ ਭਾਰ ਗ੍ਰਾਮ ਵਿੱਚ",
+    "ਕਣਾਂ ਦਾ ਆਕਾਰ ਮਾਈਕ੍ਰੋਮੀਟਰ ਵਿੱਚ",
+    "ਸੰਪਰਕ ਦੇ ਘੰਟੇ"
+   ],
+   "explanation": "PM2.5 ਕਣਾਂ ਦਾ ਵਿਆਸ 2.5 ਮਾਈਕ੍ਰੋਮੀਟਰ ਜਾਂ ਉਸ ਤੋਂ ਘੱਟ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP011-X1-007",
+  "cpId": "ENV-CP-011",
+  "qlId": "ENV-011-QL-012",
+  "qlName": "Statements and applied identification",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Hot water released by a power plant kills fish in a river. What is the main reason?",
+   "options": [
+    "Warm water is always acidic",
+    "Warm water holds less oxygen",
+    "Warm water has more salt",
+    "Warm water has no sunlight"
+   ],
+   "explanation": "This is thermal pollution. The dissolved oxygen falls as water gets warmer."
+  },
+  "hi": {
+   "stem": "बिजलीघर से छोड़े गए गर्म पानी से नदी की मछलियाँ मर जाती हैं। मुख्य कारण क्या है?",
+   "options": [
+    "गर्म पानी सदा अम्लीय होता है",
+    "गर्म पानी में कम ऑक्सीजन घुलती है",
+    "गर्म पानी में नमक अधिक होता है",
+    "गर्म पानी में धूप नहीं पहुँचती"
+   ],
+   "explanation": "यह तापीय प्रदूषण है। पानी गर्म होने पर घुली ऑक्सीजन घटती है।"
+  },
+  "pa": {
+   "stem": "ਬਿਜਲੀ ਘਰ ਤੋਂ ਛੱਡੇ ਗਰਮ ਪਾਣੀ ਨਾਲ ਦਰਿਆ ਦੀਆਂ ਮੱਛੀਆਂ ਮਰ ਜਾਂਦੀਆਂ ਹਨ। ਮੁੱਖ ਕਾਰਨ ਕੀ ਹੈ?",
+   "options": [
+    "ਗਰਮ ਪਾਣੀ ਹਮੇਸ਼ਾ ਤੇਜ਼ਾਬੀ ਹੁੰਦਾ ਹੈ",
+    "ਗਰਮ ਪਾਣੀ ਵਿੱਚ ਘੱਟ ਆਕਸੀਜਨ ਘੁਲਦੀ ਹੈ",
+    "ਗਰਮ ਪਾਣੀ ਵਿੱਚ ਲੂਣ ਵੱਧ ਹੁੰਦਾ ਹੈ",
+    "ਗਰਮ ਪਾਣੀ ਵਿੱਚ ਧੁੱਪ ਨਹੀਂ ਪਹੁੰਚਦੀ"
+   ],
+   "explanation": "ਇਹ ਤਾਪ ਪ੍ਰਦੂਸ਼ਣ ਹੈ। ਪਾਣੀ ਗਰਮ ਹੋਣ ਉੱਤੇ ਘੁਲੀ ਆਕਸੀਜਨ ਘਟਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP011-X1-008",
+  "cpId": "ENV-CP-011",
+  "qlId": "ENV-011-QL-010",
+  "qlName": "Pollution prevention and waste hierarchy",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Making compost with the help of earthworms is called what?",
+   "options": [
+    "Vermicomposting",
+    "Landfilling",
+    "Incineration",
+    "Pyrolysis"
+   ],
+   "explanation": "Earthworms turn kitchen and farm waste into rich manure."
+  },
+  "hi": {
+   "stem": "केंचुओं की सहायता से खाद बनाना क्या कहलाता है?",
+   "options": [
+    "वर्मीकंपोस्टिंग",
+    "भूमि भराव",
+    "भस्मीकरण",
+    "पायरोलिसिस"
+   ],
+   "explanation": "केंचुए रसोई और खेत के कचरे को अच्छी खाद में बदलते हैं।"
+  },
+  "pa": {
+   "stem": "ਗੰਡੋਇਆਂ ਦੀ ਮਦਦ ਨਾਲ ਖਾਦ ਬਣਾਉਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਵਰਮੀਕੰਪੋਸਟਿੰਗ",
+    "ਕੂੜਾ ਟੋਏ ਵਿੱਚ ਦੱਬਣਾ",
+    "ਭੱਠੀ ਵਿੱਚ ਸਾੜਨਾ",
+    "ਪਾਇਰੋਲਿਸਿਸ"
+   ],
+   "explanation": "ਗੰਡੋਏ ਰਸੋਈ ਅਤੇ ਖੇਤ ਦੇ ਕੂੜੇ ਨੂੰ ਵਧੀਆ ਖਾਦ ਵਿੱਚ ਬਦਲਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP011-X1-009",
+  "cpId": "ENV-CP-011",
+  "qlId": "ENV-011-QL-002",
+  "qlName": "Air-pollution sources",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Why is burning plastic waste dangerous?",
+   "options": [
+    "It adds oxygen to the air",
+    "It cools the air",
+    "It releases toxic dioxins",
+    "It makes the soil fertile"
+   ],
+   "explanation": "Dioxins can cause cancer and stay in the environment for a long time."
+  },
+  "hi": {
+   "stem": "प्लास्टिक कचरा जलाना खतरनाक क्यों है?",
+   "options": [
+    "इससे हवा में ऑक्सीजन बढ़ती है",
+    "इससे हवा ठंडी हो जाती है",
+    "विषैले डाइऑक्सिन निकलते हैं",
+    "इससे मिट्टी उपजाऊ होती है"
+   ],
+   "explanation": "डाइऑक्सिन से कैंसर हो सकता है और ये लंबे समय तक पर्यावरण में रहते हैं।"
+  },
+  "pa": {
+   "stem": "ਪਲਾਸਟਿਕ ਕੂੜਾ ਸਾੜਨਾ ਖ਼ਤਰਨਾਕ ਕਿਉਂ ਹੈ?",
+   "options": [
+    "ਇਸ ਨਾਲ ਹਵਾ ਵਿੱਚ ਆਕਸੀਜਨ ਵਧਦੀ ਹੈ",
+    "ਇਸ ਨਾਲ ਹਵਾ ਠੰਢੀ ਹੋ ਜਾਂਦੀ ਹੈ",
+    "ਜ਼ਹਿਰੀਲੇ ਡਾਇਔਕਸਿਨ ਨਿਕਲਦੇ ਹਨ",
+    "ਇਸ ਨਾਲ ਮਿੱਟੀ ਉਪਜਾਊ ਹੁੰਦੀ ਹੈ"
+   ],
+   "explanation": "ਡਾਇਔਕਸਿਨ ਨਾਲ ਕੈਂਸਰ ਹੋ ਸਕਦਾ ਹੈ ਅਤੇ ਇਹ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਵਾਤਾਵਰਨ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP011-X1-010",
+  "cpId": "ENV-CP-011",
+  "qlId": "ENV-011-QL-007",
+  "qlName": "Primary vs secondary pollutant",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "A catalytic converter in a car changes carbon monoxide into which gas?",
+   "options": [
+    "Methane",
+    "Hydrogen",
+    "Oxygen",
+    "Carbon dioxide"
+   ],
+   "explanation": "It also turns nitrogen oxides into nitrogen. Platinum, palladium and rhodium are used in it."
+  },
+  "hi": {
+   "stem": "कार का उत्प्रेरक परिवर्तक कार्बन मोनोऑक्साइड को किस गैस में बदलता है?",
+   "options": [
+    "मीथेन",
+    "हाइड्रोजन",
+    "ऑक्सीजन",
+    "कार्बन डाइऑक्साइड"
+   ],
+   "explanation": "यह नाइट्रोजन ऑक्साइड को नाइट्रोजन में भी बदलता है। इसमें प्लैटिनम, पैलेडियम और रोडियम लगते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਾਰ ਦਾ ਕੈਟਾਲਿਟਿਕ ਕਨਵਰਟਰ ਕਾਰਬਨ ਮੋਨੋਆਕਸਾਈਡ ਨੂੰ ਕਿਸ ਗੈਸ ਵਿੱਚ ਬਦਲਦਾ ਹੈ?",
+   "options": [
+    "ਮੀਥੇਨ",
+    "ਹਾਈਡ੍ਰੋਜਨ",
+    "ਆਕਸੀਜਨ",
+    "ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ"
+   ],
+   "explanation": "ਇਹ ਨਾਈਟ੍ਰੋਜਨ ਆਕਸਾਈਡਾਂ ਨੂੰ ਨਾਈਟ੍ਰੋਜਨ ਵਿੱਚ ਵੀ ਬਦਲਦਾ ਹੈ। ਇਸ ਵਿੱਚ ਪਲੈਟੀਨਮ, ਪੈਲੇਡੀਅਮ ਅਤੇ ਰੋਡੀਅਮ ਲੱਗਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP011-X1-011",
+  "cpId": "ENV-CP-011",
+  "qlId": "ENV-011-QL-010",
+  "qlName": "Pollution prevention and waste hierarchy",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "In which bin should kitchen waste like peels and leftover food be put?",
+   "options": [
+    "Blue",
+    "Green",
+    "Black",
+    "Red"
+   ],
+   "explanation": "Green is for wet waste and blue is for dry waste such as paper and plastic."
+  },
+  "hi": {
+   "stem": "छिलके और बचा भोजन जैसा रसोई का कचरा किस रंग के कूड़ेदान में डालना चाहिए?",
+   "options": [
+    "नीला",
+    "हरा",
+    "काला",
+    "लाल"
+   ],
+   "explanation": "हरा गीले कचरे और नीला कागज़ व प्लास्टिक जैसे सूखे कचरे के लिए है।"
+  },
+  "pa": {
+   "stem": "ਛਿਲਕੇ ਅਤੇ ਬਚਿਆ ਭੋਜਨ ਵਰਗਾ ਰਸੋਈ ਦਾ ਕੂੜਾ ਕਿਸ ਰੰਗ ਦੇ ਕੂੜੇਦਾਨ ਵਿੱਚ ਪਾਉਣਾ ਚਾਹੀਦਾ ਹੈ?",
+   "options": [
+    "ਨੀਲਾ",
+    "ਹਰਾ",
+    "ਕਾਲਾ",
+    "ਲਾਲ"
+   ],
+   "explanation": "ਹਰਾ ਗਿੱਲੇ ਕੂੜੇ ਅਤੇ ਨੀਲਾ ਕਾਗ਼ਜ਼ ਅਤੇ ਪਲਾਸਟਿਕ ਵਰਗੇ ਸੁੱਕੇ ਕੂੜੇ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP011-X1-012",
+  "cpId": "ENV-CP-011",
+  "qlId": "ENV-011-QL-011",
+  "qlName": "Correct / incorrect pair",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Assertion (A): Smog forms more easily in cities on calm winter days.\nReason (R): Pollutants do not spread out when there is little wind.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "Fog mixes with the trapped smoke and gases to form smog."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): सर्दियों के शांत दिनों में शहरों में धूम-कोहरा आसानी से बनता है।\nकारण (R): हवा कम चलने पर प्रदूषक फैल नहीं पाते।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "कोहरा रुके हुए धुएँ और गैसों से मिलकर धूम-कोहरा बनाता है।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਸਰਦੀਆਂ ਦੇ ਸ਼ਾਂਤ ਦਿਨਾਂ ਵਿੱਚ ਸ਼ਹਿਰਾਂ ਵਿੱਚ ਧੂੰਆਂ-ਧੁੰਦ ਸੌਖਿਆਂ ਬਣਦੀ ਹੈ।\nਕਾਰਨ (R): ਹਵਾ ਘੱਟ ਚੱਲਣ ਉੱਤੇ ਪ੍ਰਦੂਸ਼ਕ ਫੈਲ ਨਹੀਂ ਸਕਦੇ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਧੁੰਦ ਰੁਕੇ ਹੋਏ ਧੂੰਏਂ ਅਤੇ ਗੈਸਾਂ ਨਾਲ ਮਿਲ ਕੇ ਧੂੰਆਂ-ਧੁੰਦ ਬਣਾਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP012-X1-001",
+  "cpId": "ENV-CP-012",
+  "qlId": "ENV-012-QL-002",
+  "qlName": "BOD and dissolved oxygen",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Two rivers have BOD of 3 mg/L and 40 mg/L. Which statement is correct?",
+   "options": [
+    "BOD tells nothing about sewage",
+    "The river with 3 mg/L is more polluted",
+    "The river with 40 mg/L is more polluted",
+    "Both are equally polluted"
+   ],
+   "explanation": "More organic waste needs more oxygen for its breakdown, so BOD rises."
+  },
+  "hi": {
+   "stem": "दो नदियों की BOD 3 mg/L और 40 mg/L है। कौन-सा कथन सही है?",
+   "options": [
+    "BOD से मलजल का पता नहीं चलता",
+    "3 mg/L वाली नदी अधिक प्रदूषित है",
+    "40 mg/L वाली नदी अधिक प्रदूषित है",
+    "दोनों समान रूप से प्रदूषित हैं"
+   ],
+   "explanation": "जैविक कचरा अधिक हो तो उसे तोड़ने में अधिक ऑक्सीजन लगती है, इसलिए BOD बढ़ती है।"
+  },
+  "pa": {
+   "stem": "ਦੋ ਦਰਿਆਵਾਂ ਦੀ BOD 3 mg/L ਅਤੇ 40 mg/L ਹੈ। ਕਿਹੜਾ ਬਿਆਨ ਸਹੀ ਹੈ?",
+   "options": [
+    "BOD ਤੋਂ ਸੀਵਰੇਜ ਦਾ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ",
+    "3 mg/L ਵਾਲਾ ਦਰਿਆ ਵੱਧ ਪ੍ਰਦੂਸ਼ਿਤ ਹੈ",
+    "40 mg/L ਵਾਲਾ ਦਰਿਆ ਵੱਧ ਪ੍ਰਦੂਸ਼ਿਤ ਹੈ",
+    "ਦੋਵੇਂ ਬਰਾਬਰ ਪ੍ਰਦੂਸ਼ਿਤ ਹਨ"
+   ],
+   "explanation": "ਜੈਵਿਕ ਕੂੜਾ ਵੱਧ ਹੋਵੇ ਤਾਂ ਉਸ ਨੂੰ ਤੋੜਨ ਵਿੱਚ ਵੱਧ ਆਕਸੀਜਨ ਲੱਗਦੀ ਹੈ, ਇਸ ਲਈ BOD ਵਧਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP012-X1-002",
+  "cpId": "ENV-CP-012",
+  "qlId": "ENV-012-QL-004",
+  "qlName": "Carbon monoxide",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Why should you not sleep in a closed room with a burning coal stove?",
+   "options": [
+    "Carbon monoxide can collect and kill",
+    "The room becomes too humid",
+    "Coal releases ozone",
+    "Oxygen rises too much"
+   ],
+   "explanation": "Coal burning in little air gives carbon monoxide, which has no colour or smell."
+  },
+  "hi": {
+   "stem": "जलती अँगीठी के साथ बंद कमरे में क्यों नहीं सोना चाहिए?",
+   "options": [
+    "कार्बन मोनोऑक्साइड भरकर जान ले सकती है",
+    "कमरे में नमी बहुत बढ़ जाती है",
+    "कोयले से ओजोन निकलती है",
+    "ऑक्सीजन बहुत बढ़ जाती है"
+   ],
+   "explanation": "कम हवा में कोयला जलने से कार्बन मोनोऑक्साइड बनती है, जिसका रंग या गंध नहीं होती।"
+  },
+  "pa": {
+   "stem": "ਬਲਦੀ ਅੰਗੀਠੀ ਨਾਲ ਬੰਦ ਕਮਰੇ ਵਿੱਚ ਕਿਉਂ ਨਹੀਂ ਸੌਣਾ ਚਾਹੀਦਾ?",
+   "options": [
+    "ਕਾਰਬਨ ਮੋਨੋਆਕਸਾਈਡ ਭਰ ਕੇ ਜਾਨ ਲੈ ਸਕਦੀ ਹੈ",
+    "ਕਮਰੇ ਵਿੱਚ ਨਮੀ ਬਹੁਤ ਵਧ ਜਾਂਦੀ ਹੈ",
+    "ਕੋਲੇ ਤੋਂ ਓਜ਼ੋਨ ਨਿਕਲਦੀ ਹੈ",
+    "ਆਕਸੀਜਨ ਬਹੁਤ ਵਧ ਜਾਂਦੀ ਹੈ"
+   ],
+   "explanation": "ਘੱਟ ਹਵਾ ਵਿੱਚ ਕੋਲਾ ਬਲਣ ਨਾਲ ਕਾਰਬਨ ਮੋਨੋਆਕਸਾਈਡ ਬਣਦੀ ਹੈ, ਜਿਸ ਦਾ ਰੰਗ ਜਾਂ ਗੰਧ ਨਹੀਂ ਹੁੰਦੀ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP012-X1-003",
+  "cpId": "ENV-CP-012",
+  "qlId": "ENV-012-QL-011",
+  "qlName": "Correct / incorrect pollutant-effect pair",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Water has 0.02 ppm of DDT and fish-eating birds in the same lake have 20 ppm. How many times has DDT increased?",
+   "options": [
+    "10 times",
+    "100 times",
+    "10,000 times",
+    "1,000 times"
+   ],
+   "explanation": "20 ÷ 0.02 = 1,000. This rise along the food chain is biomagnification."
+  },
+  "hi": {
+   "stem": "एक झील के पानी में DDT 0.02 ppm है और वहाँ की मछली खाने वाली चिड़ियों में 20 ppm। DDT कितने गुना बढ़ा?",
+   "options": [
+    "10 गुना",
+    "100 गुना",
+    "10,000 गुना",
+    "1,000 गुना"
+   ],
+   "explanation": "20 ÷ 0.02 = 1,000। खाद्य श्रृंखला में यह वृद्धि जैव आवर्धन है।"
+  },
+  "pa": {
+   "stem": "ਇੱਕ ਝੀਲ ਦੇ ਪਾਣੀ ਵਿੱਚ DDT 0.02 ppm ਹੈ ਅਤੇ ਉੱਥੋਂ ਦੇ ਮੱਛੀ ਖਾਣ ਵਾਲੇ ਪੰਛੀਆਂ ਵਿੱਚ 20 ppm। DDT ਕਿੰਨੇ ਗੁਣਾ ਵਧਿਆ?",
+   "options": [
+    "10 ਗੁਣਾ",
+    "100 ਗੁਣਾ",
+    "10,000 ਗੁਣਾ",
+    "1,000 ਗੁਣਾ"
+   ],
+   "explanation": "20 ÷ 0.02 = 1,000। ਭੋਜਨ ਲੜੀ ਵਿੱਚ ਇਹ ਵਾਧਾ ਜੈਵਿਕ ਵਡਦਰਸ਼ਨ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP012-X1-004",
+  "cpId": "ENV-CP-012",
+  "qlId": "ENV-012-QL-007",
+  "qlName": "Lead",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Assertion (A): Too much fertilizer flowing into a pond can kill its fish.\nReason (R): Dead algae use up the dissolved oxygen as they decay.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "The fertilizer causes an algal bloom. Its decay lowers the oxygen in the water."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): तालाब में बहुत अधिक उर्वरक पहुँचने से मछलियाँ मर सकती हैं।\nकारण (R): मरे शैवाल सड़ते समय पानी की घुली ऑक्सीजन खर्च कर देते हैं।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "उर्वरक से शैवाल बहुत बढ़ते हैं। उनके सड़ने से पानी की ऑक्सीजन घटती है।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਛੱਪੜ ਵਿੱਚ ਬਹੁਤ ਵੱਧ ਖਾਦ ਪਹੁੰਚਣ ਨਾਲ ਮੱਛੀਆਂ ਮਰ ਸਕਦੀਆਂ ਹਨ।\nਕਾਰਨ (R): ਮਰੀ ਕਾਈ ਗਲਣ ਵੇਲੇ ਪਾਣੀ ਦੀ ਘੁਲੀ ਆਕਸੀਜਨ ਖ਼ਰਚ ਕਰ ਦਿੰਦੀ ਹੈ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਖਾਦ ਨਾਲ ਕਾਈ ਬਹੁਤ ਵਧਦੀ ਹੈ। ਉਸ ਦੇ ਗਲਣ ਨਾਲ ਪਾਣੀ ਦੀ ਆਕਸੀਜਨ ਘਟਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP013-X1-001",
+  "cpId": "ENV-CP-013",
+  "qlId": "ENV-013-QL-009",
+  "qlName": "Greenhouse effect",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Why is a closed car parked in the sun much hotter inside than outside?",
+   "options": [
+    "The tyres absorb cold air",
+    "The glass produces heat",
+    "The car makes ozone",
+    "The glass traps heat inside"
+   ],
+   "explanation": "Sunlight passes through the glass, but the heat given out inside is trapped, as in the greenhouse effect."
+  },
+  "hi": {
+   "stem": "धूप में खड़ी बंद कार अंदर से बाहर की तुलना में अधिक गर्म क्यों होती है?",
+   "options": [
+    "टायर ठंडी हवा सोख लेते हैं",
+    "काँच स्वयं ऊष्मा बनाता है",
+    "कार ओजोन बनाती है",
+    "काँच ऊष्मा को अंदर रोक लेता है"
+   ],
+   "explanation": "धूप काँच से अंदर आती है, पर अंदर निकली ऊष्मा फँस जाती है, जैसे हरितगृह प्रभाव में।"
+  },
+  "pa": {
+   "stem": "ਧੁੱਪ ਵਿੱਚ ਖੜ੍ਹੀ ਬੰਦ ਕਾਰ ਅੰਦਰੋਂ ਬਾਹਰ ਨਾਲੋਂ ਵੱਧ ਗਰਮ ਕਿਉਂ ਹੁੰਦੀ ਹੈ?",
+   "options": [
+    "ਟਾਇਰ ਠੰਢੀ ਹਵਾ ਸੋਖ ਲੈਂਦੇ ਹਨ",
+    "ਸ਼ੀਸ਼ਾ ਆਪ ਗਰਮੀ ਬਣਾਉਂਦਾ ਹੈ",
+    "ਕਾਰ ਓਜ਼ੋਨ ਬਣਾਉਂਦੀ ਹੈ",
+    "ਸ਼ੀਸ਼ਾ ਗਰਮੀ ਨੂੰ ਅੰਦਰ ਰੋਕ ਲੈਂਦਾ ਹੈ"
+   ],
+   "explanation": "ਧੁੱਪ ਸ਼ੀਸ਼ੇ ਰਾਹੀਂ ਅੰਦਰ ਆਉਂਦੀ ਹੈ, ਪਰ ਅੰਦਰ ਨਿਕਲੀ ਗਰਮੀ ਫਸ ਜਾਂਦੀ ਹੈ, ਜਿਵੇਂ ਗ੍ਰੀਨਹਾਊਸ ਪ੍ਰਭਾਵ ਵਿੱਚ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP013-X1-002",
+  "cpId": "ENV-CP-013",
+  "qlId": "ENV-013-QL-010",
+  "qlName": "Greenhouse gases",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which gas is called laughing gas and is also a greenhouse gas?",
+   "options": [
+    "Sulphur dioxide",
+    "Nitrous oxide",
+    "Carbon monoxide",
+    "Ammonia"
+   ],
+   "explanation": "Nitrogen fertilizers used on farms are a major source of it."
+  },
+  "hi": {
+   "stem": "कौन-सी गैस हँसाने वाली गैस कहलाती है और हरितगृह गैस भी है?",
+   "options": [
+    "सल्फर डाइऑक्साइड",
+    "नाइट्रस ऑक्साइड",
+    "कार्बन मोनोऑक्साइड",
+    "अमोनिया"
+   ],
+   "explanation": "खेती में डाली जाने वाली नाइट्रोजन खाद इसका बड़ा स्रोत है।"
+  },
+  "pa": {
+   "stem": "ਕਿਹੜੀ ਗੈਸ ਹਸਾਉਣ ਵਾਲੀ ਗੈਸ ਕਹਾਉਂਦੀ ਹੈ ਅਤੇ ਗ੍ਰੀਨਹਾਊਸ ਗੈਸ ਵੀ ਹੈ?",
+   "options": [
+    "ਸਲਫਰ ਡਾਈਆਕਸਾਈਡ",
+    "ਨਾਈਟ੍ਰਸ ਆਕਸਾਈਡ",
+    "ਕਾਰਬਨ ਮੋਨੋਆਕਸਾਈਡ",
+    "ਅਮੋਨੀਆ"
+   ],
+   "explanation": "ਖੇਤੀ ਵਿੱਚ ਪਾਈ ਜਾਂਦੀ ਨਾਈਟ੍ਰੋਜਨ ਖਾਦ ਇਸ ਦਾ ਵੱਡਾ ਸਰੋਤ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP013-X1-003",
+  "cpId": "ENV-CP-013",
+  "qlId": "ENV-013-QL-006",
+  "qlName": "Stratospheric vs ground-level ozone",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Why does the ozone hole over Antarctica form mainly in spring (September–October)?",
+   "options": [
+    "Returning sunlight starts the reaction",
+    "Volcanoes erupt only then",
+    "Ice releases oxygen",
+    "Penguins release gases"
+   ],
+   "explanation": "Chlorine is set free on polar cloud particles in winter. The spring sun then makes it active and it destroys ozone."
+  },
+  "hi": {
+   "stem": "अंटार्कटिका पर ओजोन छिद्र मुख्यतः वसंत (सितंबर–अक्टूबर) में क्यों बनता है?",
+   "options": [
+    "लौटती धूप क्रिया शुरू करती है",
+    "ज्वालामुखी तभी फटते हैं",
+    "बर्फ से ऑक्सीजन निकलती है",
+    "पेंगुइन गैसें छोड़ते हैं"
+   ],
+   "explanation": "सर्दी में ध्रुवीय बादलों के कणों पर क्लोरीन मुक्त होती है। वसंत की धूप उसे सक्रिय करती है और वह ओजोन नष्ट करती है।"
+  },
+  "pa": {
+   "stem": "ਅੰਟਾਰਕਟਿਕਾ ਉੱਤੇ ਓਜ਼ੋਨ ਛੇਕ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਬਸੰਤ (ਸਤੰਬਰ–ਅਕਤੂਬਰ) ਵਿੱਚ ਕਿਉਂ ਬਣਦਾ ਹੈ?",
+   "options": [
+    "ਮੁੜਦੀ ਧੁੱਪ ਕਿਰਿਆ ਸ਼ੁਰੂ ਕਰਦੀ ਹੈ",
+    "ਜਵਾਲਾਮੁਖੀ ਉਦੋਂ ਹੀ ਫਟਦੇ ਹਨ",
+    "ਬਰਫ਼ ਤੋਂ ਆਕਸੀਜਨ ਨਿਕਲਦੀ ਹੈ",
+    "ਪੈਂਗੁਇਨ ਗੈਸਾਂ ਛੱਡਦੇ ਹਨ"
+   ],
+   "explanation": "ਸਰਦੀ ਵਿੱਚ ਧਰੁਵੀ ਬੱਦਲਾਂ ਦੇ ਕਣਾਂ ਉੱਤੇ ਕਲੋਰੀਨ ਮੁਕਤ ਹੁੰਦੀ ਹੈ। ਬਸੰਤ ਦੀ ਧੁੱਪ ਉਸ ਨੂੰ ਸਰਗਰਮ ਕਰਦੀ ਹੈ ਅਤੇ ਉਹ ਓਜ਼ੋਨ ਨਸ਼ਟ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP013-X1-004",
+  "cpId": "ENV-CP-013",
+  "qlId": "ENV-013-QL-005",
+  "qlName": "Ozone and ultraviolet protection",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Assertion (A): Ozone in the stratosphere protects life on the Earth.\nReason (R): Ozone absorbs most of the visible light of the Sun.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "Ozone absorbs harmful ultraviolet rays, not visible light."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): समताप मंडल की ओजोन पृथ्वी पर जीवन की रक्षा करती है।\nकारण (R): ओजोन सूर्य के अधिकतर दृश्य प्रकाश को सोख लेती है।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "ओजोन हानिकारक पराबैंगनी किरणें सोखती है, दृश्य प्रकाश नहीं।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਸਟ੍ਰੈਟੋਸਫੀਅਰ ਦੀ ਓਜ਼ੋਨ ਧਰਤੀ ਉੱਤੇ ਜੀਵਨ ਦੀ ਰਾਖੀ ਕਰਦੀ ਹੈ।\nਕਾਰਨ (R): ਓਜ਼ੋਨ ਸੂਰਜ ਦੇ ਬਹੁਤੇ ਦਿਸਣ ਵਾਲੇ ਪ੍ਰਕਾਸ਼ ਨੂੰ ਸੋਖ ਲੈਂਦੀ ਹੈ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਓਜ਼ੋਨ ਹਾਨੀਕਾਰਕ ਪਰਾਬੈਂਗਣੀ ਕਿਰਨਾਂ ਸੋਖਦੀ ਹੈ, ਦਿਸਣ ਵਾਲਾ ਪ੍ਰਕਾਸ਼ ਨਹੀਂ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP014-X1-001",
+  "cpId": "ENV-CP-014",
+  "qlId": "ENV-014-QL-007",
+  "qlName": "Climate-change impacts",
+  "difficulty": "Easy",
+  "correctIndex": 2,
+  "en": {
+   "stem": "How much carbon dioxide equivalent do 250 carbon credits stand for?",
+   "options": [
+    "25 tonnes",
+    "2,500 tonnes",
+    "250 tonnes",
+    "250 kilograms"
+   ],
+   "explanation": "One carbon credit is one tonne of CO2 equivalent."
+  },
+  "hi": {
+   "stem": "250 कार्बन क्रेडिट कितने CO2 समतुल्य को दर्शाते हैं?",
+   "options": [
+    "25 टन",
+    "2,500 टन",
+    "250 टन",
+    "250 किलोग्राम"
+   ],
+   "explanation": "एक कार्बन क्रेडिट एक टन CO2 समतुल्य के बराबर है।"
+  },
+  "pa": {
+   "stem": "250 ਕਾਰਬਨ ਕ੍ਰੈਡਿਟ ਕਿੰਨੇ CO2 ਦੇ ਬਰਾਬਰ ਹਨ?",
+   "options": [
+    "25 ਟਨ",
+    "2,500 ਟਨ",
+    "250 ਟਨ",
+    "250 ਕਿਲੋਗ੍ਰਾਮ"
+   ],
+   "explanation": "ਇੱਕ ਕਾਰਬਨ ਕ੍ਰੈਡਿਟ ਇੱਕ ਟਨ CO2 ਦੇ ਬਰਾਬਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP014-X1-002",
+  "cpId": "ENV-CP-014",
+  "qlId": "ENV-014-QL-013",
+  "qlName": "NAPCC fundamentals",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which State was the first in India to be declared fully organic, in 2016?",
+   "options": [
+    "Himachal Pradesh",
+    "Punjab",
+    "Sikkim",
+    "Kerala"
+   ],
+   "explanation": "Sikkim stopped the use of chemical fertilizers and pesticides on its farmland."
+  },
+  "hi": {
+   "stem": "2016 में भारत का पहला पूर्ण जैविक राज्य कौन-सा घोषित हुआ?",
+   "options": [
+    "हिमाचल प्रदेश",
+    "पंजाब",
+    "सिक्किम",
+    "केरल"
+   ],
+   "explanation": "सिक्किम ने खेती में रासायनिक खाद और कीटनाशक का प्रयोग बंद किया।"
+  },
+  "pa": {
+   "stem": "2016 ਵਿੱਚ ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਪੂਰੀ ਤਰ੍ਹਾਂ ਜੈਵਿਕ ਰਾਜ ਕਿਹੜਾ ਐਲਾਨਿਆ ਗਿਆ?",
+   "options": [
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਪੰਜਾਬ",
+    "ਸਿੱਕਮ",
+    "ਕੇਰਲ"
+   ],
+   "explanation": "ਸਿੱਕਮ ਨੇ ਖੇਤੀ ਵਿੱਚ ਰਸਾਇਣਕ ਖਾਦਾਂ ਅਤੇ ਕੀਟਨਾਸ਼ਕਾਂ ਦੀ ਵਰਤੋਂ ਬੰਦ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP014-X1-003",
+  "cpId": "ENV-CP-014",
+  "qlId": "ENV-014-QL-008",
+  "qlName": "Mitigation",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which of these is a renewable source of energy?",
+   "options": [
+    "Wind",
+    "Petroleum",
+    "Coal",
+    "Natural gas"
+   ],
+   "explanation": "Wind does not run out. Coal, petroleum and natural gas take millions of years to form."
+  },
+  "hi": {
+   "stem": "इनमें से ऊर्जा का नवीकरणीय स्रोत कौन-सा है?",
+   "options": [
+    "पवन",
+    "पेट्रोलियम",
+    "कोयला",
+    "प्राकृतिक गैस"
+   ],
+   "explanation": "पवन समाप्त नहीं होती। कोयला, पेट्रोलियम और प्राकृतिक गैस बनने में लाखों वर्ष लगते हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਊਰਜਾ ਦਾ ਨਵਿਆਉਣਯੋਗ ਸਰੋਤ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਹਵਾ",
+    "ਪੈਟਰੋਲੀਅਮ",
+    "ਕੋਲਾ",
+    "ਕੁਦਰਤੀ ਗੈਸ"
+   ],
+   "explanation": "ਹਵਾ ਕਦੇ ਮੁੱਕਦੀ ਨਹੀਂ। ਕੋਲਾ, ਪੈਟਰੋਲੀਅਮ ਅਤੇ ਕੁਦਰਤੀ ਗੈਸ ਬਣਨ ਵਿੱਚ ਲੱਖਾਂ ਸਾਲ ਲੱਗਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP014-X1-004",
+  "cpId": "ENV-CP-014",
+  "qlId": "ENV-014-QL-010",
+  "qlName": "Mitigation vs adaptation and sinks",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Why does cutting forests add to global warming?",
+   "options": [
+    "Trees make carbon dioxide only at noon",
+    "Fewer trees take in carbon dioxide",
+    "Rainfall becomes acidic",
+    "Bare land produces ozone"
+   ],
+   "explanation": "Trees store carbon. When they are cut or burnt, that carbon goes back to the air."
+  },
+  "hi": {
+   "stem": "वनों की कटाई से वैश्विक तापन क्यों बढ़ता है?",
+   "options": [
+    "पेड़ केवल दोपहर में CO2 बनाते हैं",
+    "CO2 सोखने वाले पेड़ घट जाते हैं",
+    "वर्षा अम्लीय हो जाती है",
+    "खाली भूमि ओजोन बनाती है"
+   ],
+   "explanation": "पेड़ कार्बन जमा रखते हैं। कटने या जलने पर वह कार्बन हवा में लौट जाता है।"
+  },
+  "pa": {
+   "stem": "ਜੰਗਲ ਕੱਟਣ ਨਾਲ ਆਲਮੀ ਤਪਸ਼ ਕਿਉਂ ਵਧਦੀ ਹੈ?",
+   "options": [
+    "ਰੁੱਖ ਸਿਰਫ਼ ਦੁਪਹਿਰ ਨੂੰ CO2 ਬਣਾਉਂਦੇ ਹਨ",
+    "CO2 ਸੋਖਣ ਵਾਲੇ ਰੁੱਖ ਘਟ ਜਾਂਦੇ ਹਨ",
+    "ਮੀਂਹ ਤੇਜ਼ਾਬੀ ਹੋ ਜਾਂਦਾ ਹੈ",
+    "ਖ਼ਾਲੀ ਜ਼ਮੀਨ ਓਜ਼ੋਨ ਬਣਾਉਂਦੀ ਹੈ"
+   ],
+   "explanation": "ਰੁੱਖ ਕਾਰਬਨ ਜਮ੍ਹਾਂ ਰੱਖਦੇ ਹਨ। ਕੱਟਣ ਜਾਂ ਸਾੜਨ ਉੱਤੇ ਉਹ ਕਾਰਬਨ ਹਵਾ ਵਿੱਚ ਮੁੜ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP014-X1-005",
+  "cpId": "ENV-CP-014",
+  "qlId": "ENV-014-QL-003",
+  "qlName": "Sea-level rise",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Assertion (A): Melting of floating sea ice is the main cause of sea-level rise.\nReason (R): Water expands when it becomes warmer.\nChoose the correct option.",
+   "options": [
+    "Both A and R are true, and R explains A",
+    "Both A and R are true, but R does not explain A",
+    "A is true, but R is false",
+    "A is false, but R is true"
+   ],
+   "explanation": "Floating ice hardly changes the sea level. Warming water and melting land ice raise it."
+  },
+  "hi": {
+   "stem": "अभिकथन (A): तैरती समुद्री बर्फ का पिघलना समुद्र तल बढ़ने का मुख्य कारण है।\nकारण (R): गर्म होने पर पानी फैलता है।\nसही विकल्प चुनिए।",
+   "options": [
+    "A और R दोनों सत्य हैं और R, A की व्याख्या करता है",
+    "A और R दोनों सत्य हैं, पर R, A की व्याख्या नहीं करता",
+    "A सत्य है, पर R असत्य है",
+    "A असत्य है, पर R सत्य है"
+   ],
+   "explanation": "तैरती बर्फ से समुद्र तल लगभग नहीं बदलता। गर्म होता पानी और भूमि की पिघलती बर्फ इसे बढ़ाते हैं।"
+  },
+  "pa": {
+   "stem": "ਦਾਅਵਾ (A): ਤੈਰਦੀ ਸਮੁੰਦਰੀ ਬਰਫ਼ ਦਾ ਪਿਘਲਣਾ ਸਮੁੰਦਰ ਦਾ ਪੱਧਰ ਵਧਣ ਦਾ ਮੁੱਖ ਕਾਰਨ ਹੈ।\nਕਾਰਨ (R): ਗਰਮ ਹੋਣ ਉੱਤੇ ਪਾਣੀ ਫੈਲਦਾ ਹੈ।\nਸਹੀ ਵਿਕਲਪ ਚੁਣੋ।",
+   "options": [
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ R, A ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "A ਅਤੇ R ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ R, A ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "A ਸਹੀ ਹੈ, ਪਰ R ਗਲਤ ਹੈ",
+    "A ਗਲਤ ਹੈ, ਪਰ R ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਤੈਰਦੀ ਬਰਫ਼ ਨਾਲ ਸਮੁੰਦਰ ਦਾ ਪੱਧਰ ਲਗਭਗ ਨਹੀਂ ਬਦਲਦਾ। ਗਰਮ ਹੁੰਦਾ ਪਾਣੀ ਅਤੇ ਜ਼ਮੀਨ ਦੀ ਪਿਘਲਦੀ ਬਰਫ਼ ਇਸ ਨੂੰ ਵਧਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP015-X1-001",
+  "cpId": "ENV-CP-015",
+  "qlId": "ENV-015-QL-004",
+  "qlName": "Wildlife protection law",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which law came first?",
+   "options": [
+    "Wild Life (Protection) Act, 1972",
+    "Air Act, 1981",
+    "Indian Forest Act, 1927",
+    "Wild Birds and Animals Protection Act, 1912"
+   ],
+   "explanation": "The 1912 Act was an early British law on wildlife. The 1972 Act replaced such laws."
+  },
+  "hi": {
+   "stem": "इनमें से कौन-सा कानून सबसे पहले बना?",
+   "options": [
+    "वन्यजीव (संरक्षण) अधिनियम, 1972",
+    "वायु अधिनियम, 1981",
+    "भारतीय वन अधिनियम, 1927",
+    "वन्य पक्षी और पशु संरक्षण अधिनियम, 1912"
+   ],
+   "explanation": "1912 का अधिनियम वन्यजीवों पर अंग्रेज़ी काल का शुरुआती कानून था। 1972 के अधिनियम ने ऐसे कानूनों की जगह ली।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ ਕਾਨੂੰਨ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਬਣਿਆ?",
+   "options": [
+    "ਜੰਗਲੀ ਜੀਵ (ਸੁਰੱਖਿਆ) ਐਕਟ, 1972",
+    "ਹਵਾ ਐਕਟ, 1981",
+    "ਭਾਰਤੀ ਜੰਗਲਾਤ ਐਕਟ, 1927",
+    "ਜੰਗਲੀ ਪੰਛੀ ਅਤੇ ਪਸ਼ੂ ਸੁਰੱਖਿਆ ਐਕਟ, 1912"
+   ],
+   "explanation": "1912 ਦਾ ਐਕਟ ਜੰਗਲੀ ਜੀਵਾਂ ਬਾਰੇ ਅੰਗਰੇਜ਼ੀ ਰਾਜ ਦਾ ਮੁੱਢਲਾ ਕਾਨੂੰਨ ਸੀ। 1972 ਦੇ ਐਕਟ ਨੇ ਅਜਿਹੇ ਕਾਨੂੰਨਾਂ ਦੀ ਥਾਂ ਲਈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP015-X1-002",
+  "cpId": "ENV-CP-015",
+  "qlId": "ENV-015-QL-004",
+  "qlName": "Wildlife protection law",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "In the Wild Life (Protection) Act after 2022, which Schedule lists animals with the highest protection?",
+   "options": [
+    "Schedule IV",
+    "Schedule III",
+    "Schedule II",
+    "Schedule I"
+   ],
+   "explanation": "Schedule II has animals with lesser protection, III has plants, and IV has CITES species."
+  },
+  "hi": {
+   "stem": "2022 के बाद वन्यजीव (संरक्षण) अधिनियम की किस अनुसूची में सबसे अधिक संरक्षण वाले जीव हैं?",
+   "options": [
+    "अनुसूची IV",
+    "अनुसूची III",
+    "अनुसूची II",
+    "अनुसूची I"
+   ],
+   "explanation": "अनुसूची II में कम संरक्षण वाले जीव, III में पौधे और IV में CITES प्रजातियाँ हैं।"
+  },
+  "pa": {
+   "stem": "2022 ਤੋਂ ਬਾਅਦ ਜੰਗਲੀ ਜੀਵ (ਸੁਰੱਖਿਆ) ਐਕਟ ਦੀ ਕਿਸ ਅਨੁਸੂਚੀ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਸੁਰੱਖਿਆ ਵਾਲੇ ਜੀਵ ਹਨ?",
+   "options": [
+    "ਅਨੁਸੂਚੀ IV",
+    "ਅਨੁਸੂਚੀ III",
+    "ਅਨੁਸੂਚੀ II",
+    "ਅਨੁਸੂਚੀ I"
+   ],
+   "explanation": "ਅਨੁਸੂਚੀ II ਵਿੱਚ ਘੱਟ ਸੁਰੱਖਿਆ ਵਾਲੇ ਜੀਵ, III ਵਿੱਚ ਪੌਦੇ ਅਤੇ IV ਵਿੱਚ CITES ਪ੍ਰਜਾਤੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP016-X1-001",
+  "cpId": "ENV-CP-016",
+  "qlId": "ENV-016-QL-015",
+  "qlName": "Indian environmental movements integrated",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What was the Jungle Bachao Andolan of the early 1980s against?",
+   "options": [
+    "Mining of coal near villages",
+    "Building of a large river dam",
+    "Replacing sal forests with teak",
+    "Use of pesticides on crops"
+   ],
+   "explanation": "Tribal people of Singhbhum, now in Jharkhand, depended on the natural sal forest."
+  },
+  "hi": {
+   "stem": "1980 के दशक के आरंभ का जंगल बचाओ आंदोलन किसके विरुद्ध था?",
+   "options": [
+    "गाँवों के पास कोयले का खनन",
+    "नदी पर बाँध का निर्माण",
+    "साल वन की जगह सागौन लगाना",
+    "फसलों पर कीटनाशकों का प्रयोग"
+   ],
+   "explanation": "सिंहभूम (अब झारखंड) के आदिवासी प्राकृतिक साल वन पर निर्भर थे।"
+  },
+  "pa": {
+   "stem": "1980 ਦੇ ਦਹਾਕੇ ਦੇ ਸ਼ੁਰੂ ਦਾ ਜੰਗਲ ਬਚਾਓ ਅੰਦੋਲਨ ਕਿਸ ਦੇ ਵਿਰੁੱਧ ਸੀ?",
+   "options": [
+    "ਪਿੰਡਾਂ ਨੇੜੇ ਕੋਲੇ ਦੀ ਖੁਦਾਈ",
+    "ਦਰਿਆ ਉੱਤੇ ਡੈਮ ਬਣਾਉਣਾ",
+    "ਸਾਲ ਜੰਗਲ ਦੀ ਥਾਂ ਸਾਗਵਾਨ ਲਾਉਣਾ",
+    "ਫ਼ਸਲਾਂ ਉੱਤੇ ਕੀਟਨਾਸ਼ਕਾਂ ਦੀ ਵਰਤੋਂ"
+   ],
+   "explanation": "ਸਿੰਘਭੂਮ (ਹੁਣ ਝਾਰਖੰਡ) ਦੇ ਆਦਿਵਾਸੀ ਕੁਦਰਤੀ ਸਾਲ ਜੰਗਲ ਉੱਤੇ ਨਿਰਭਰ ਸਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP016-X1-002",
+  "cpId": "ENV-CP-016",
+  "qlId": "ENV-016-QL-008",
+  "qlName": "Forest Survey of India",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "In which year did the Chipko movement begin in Chamoli district?",
+   "options": [
+    "1973",
+    "1991",
+    "2005",
+    "1950"
+   ],
+   "explanation": "Villagers of Mandal hugged trees to stop them from being cut."
+  },
+  "hi": {
+   "stem": "चमोली जिले में चिपको आंदोलन किस वर्ष शुरू हुआ?",
+   "options": [
+    "1973",
+    "1991",
+    "2005",
+    "1950"
+   ],
+   "explanation": "मंडल गाँव के लोगों ने पेड़ों को कटने से बचाने के लिए उन्हें गले लगाया।"
+  },
+  "pa": {
+   "stem": "ਚਮੋਲੀ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਚਿਪਕੋ ਅੰਦੋਲਨ ਕਿਸ ਸਾਲ ਸ਼ੁਰੂ ਹੋਇਆ?",
+   "options": [
+    "1973",
+    "1991",
+    "2005",
+    "1950"
+   ],
+   "explanation": "ਮੰਡਲ ਪਿੰਡ ਦੇ ਲੋਕਾਂ ਨੇ ਰੁੱਖਾਂ ਨੂੰ ਕੱਟਣ ਤੋਂ ਬਚਾਉਣ ਲਈ ਉਨ੍ਹਾਂ ਨੂੰ ਜੱਫੀ ਪਾਈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP016-X1-003",
+  "cpId": "ENV-CP-016",
+  "qlId": "ENV-016-QL-013",
+  "qlName": "Chipko and Appiko movements",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Who started the Appiko movement in Karnataka in 1983?",
+   "options": [
+    "Medha Patkar",
+    "Panduranga Hegde",
+    "Anna Hazare",
+    "Baba Amte"
+   ],
+   "explanation": "'Appiko' means 'to hug' in Kannada."
+  },
+  "hi": {
+   "stem": "1983 में कर्नाटक में अप्पिको आंदोलन किसने शुरू किया?",
+   "options": [
+    "मेधा पाटकर",
+    "पांडुरंग हेगड़े",
+    "अन्ना हज़ारे",
+    "बाबा आमटे"
+   ],
+   "explanation": "कन्नड़ में 'अप्पिको' का अर्थ है 'गले लगाना'।"
+  },
+  "pa": {
+   "stem": "1983 ਵਿੱਚ ਕਰਨਾਟਕ ਵਿੱਚ ਅੱਪੀਕੋ ਅੰਦੋਲਨ ਕਿਸ ਨੇ ਸ਼ੁਰੂ ਕੀਤਾ?",
+   "options": [
+    "ਮੇਧਾ ਪਾਟਕਰ",
+    "ਪਾਂਡੂਰੰਗ ਹੇਗੜੇ",
+    "ਅੰਨਾ ਹਜ਼ਾਰੇ",
+    "ਬਾਬਾ ਆਮਟੇ"
+   ],
+   "explanation": "ਕੰਨੜ ਵਿੱਚ 'ਅੱਪੀਕੋ' ਦਾ ਅਰਥ ਹੈ 'ਜੱਫੀ ਪਾਉਣਾ'।"
+  }
+ },
+ {
+  "questionId": "ENV-CP016-X1-004",
+  "cpId": "ENV-CP-016",
+  "qlId": "ENV-016-QL-012",
+  "qlName": "Integrated institution identification",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which bird scientist wrote the autobiography 'The Fall of a Sparrow'?",
+   "options": [
+    "Salim Ali",
+    "Romulus Whitaker",
+    "Kailash Sankhala",
+    "Jim Corbett"
+   ],
+   "explanation": "Salim Ali is called the 'Birdman of India'."
+  },
+  "hi": {
+   "stem": "'द फॉल ऑफ अ स्पैरो' आत्मकथा किस पक्षी विज्ञानी ने लिखी?",
+   "options": [
+    "सलीम अली",
+    "रोमुलस व्हिटेकर",
+    "कैलाश सांखला",
+    "जिम कॉर्बेट"
+   ],
+   "explanation": "सलीम अली को 'भारत का बर्डमैन' कहते हैं।"
+  },
+  "pa": {
+   "stem": "'ਦ ਫਾਲ ਆਫ਼ ਅ ਸਪੈਰੋ' ਸਵੈ-ਜੀਵਨੀ ਕਿਸ ਪੰਛੀ ਵਿਗਿਆਨੀ ਨੇ ਲਿਖੀ?",
+   "options": [
+    "ਸਲੀਮ ਅਲੀ",
+    "ਰੋਮੁਲਸ ਵ੍ਹਿਟੇਕਰ",
+    "ਕੈਲਾਸ਼ ਸਾਂਖਲਾ",
+    "ਜਿਮ ਕਾਰਬੈੱਟ"
+   ],
+   "explanation": "ਸਲੀਮ ਅਲੀ ਨੂੰ 'ਭਾਰਤ ਦਾ ਪੰਛੀ ਮਨੁੱਖ' ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP017-X1-001",
+  "cpId": "ENV-CP-017",
+  "qlId": "ENV-017-QL-003",
+  "qlName": "CMS / Bonn Convention",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Which treaty and subject pair is NOT correct?",
+   "options": [
+    "Ramsar – wetlands",
+    "Minamata – mercury",
+    "CITES – wildlife trade",
+    "Basel – migratory birds"
+   ],
+   "explanation": "The Basel Convention is about hazardous waste. Migratory animals come under the Bonn Convention."
+  },
+  "hi": {
+   "stem": "संधि और विषय का कौन-सा जोड़ा सही नहीं है?",
+   "options": [
+    "रामसर – आर्द्रभूमि",
+    "मिनामाता – पारा",
+    "CITES – वन्यजीव व्यापार",
+    "बेसल – प्रवासी पक्षी"
+   ],
+   "explanation": "बेसल अभिसमय खतरनाक अपशिष्ट से जुड़ा है। प्रवासी जीव बॉन अभिसमय में आते हैं।"
+  },
+  "pa": {
+   "stem": "ਸੰਧੀ ਅਤੇ ਵਿਸ਼ੇ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਨਹੀਂ ਹੈ?",
+   "options": [
+    "ਰਾਮਸਰ – ਜਲਗਾਹਾਂ",
+    "ਮਿਨਾਮਾਟਾ – ਪਾਰਾ",
+    "CITES – ਜੰਗਲੀ ਜੀਵ ਵਪਾਰ",
+    "ਬੇਸਲ – ਪਰਵਾਸੀ ਪੰਛੀ"
+   ],
+   "explanation": "ਬੇਸਲ ਸੰਧੀ ਖ਼ਤਰਨਾਕ ਕੂੜੇ ਨਾਲ ਸੰਬੰਧਿਤ ਹੈ। ਪਰਵਾਸੀ ਜੀਵ ਬੌਨ ਸੰਧੀ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP018-X1-001",
+  "cpId": "ENV-CP-018",
+  "qlId": "ENV-018-QL-010",
+  "qlName": "Protection and anti-poaching",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which pair of tiger reserve and State is correct?",
+   "options": [
+    "Buxa – Himachal Pradesh",
+    "Sahyadri – Kerala",
+    "Pakke – Arunachal Pradesh",
+    "Pilibhit – Bihar"
+   ],
+   "explanation": "Buxa is in West Bengal, Pilibhit in Uttar Pradesh and Sahyadri in Maharashtra."
+  },
+  "hi": {
+   "stem": "टाइगर रिज़र्व और राज्य का कौन-सा जोड़ा सही है?",
+   "options": [
+    "बक्सा – हिमाचल प्रदेश",
+    "सह्याद्रि – केरल",
+    "पक्के – अरुणाचल प्रदेश",
+    "पीलीभीत – बिहार"
+   ],
+   "explanation": "बक्सा पश्चिम बंगाल, पीलीभीत उत्तर प्रदेश और सह्याद्रि महाराष्ट्र में है।"
+  },
+  "pa": {
+   "stem": "ਬਾਘ ਰਾਖਵੇਂ ਖੇਤਰ ਅਤੇ ਰਾਜ ਦਾ ਕਿਹੜਾ ਜੋੜਾ ਸਹੀ ਹੈ?",
+   "options": [
+    "ਬਕਸਾ – ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਸਹਿਆਦਰੀ – ਕੇਰਲ",
+    "ਪੱਕੇ – ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਪੀਲੀਭੀਤ – ਬਿਹਾਰ"
+   ],
+   "explanation": "ਬਕਸਾ ਪੱਛਮੀ ਬੰਗਾਲ, ਪੀਲੀਭੀਤ ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਅਤੇ ਸਹਿਆਦਰੀ ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP018-X1-002",
+  "cpId": "ENV-CP-018",
+  "qlId": "ENV-018-QL-008",
+  "qlName": "M-STrIPES tools and modules",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "How is one tiger told apart from another in camera-trap pictures?",
+   "options": [
+    "By its roar",
+    "By its stripe pattern",
+    "By its tail length",
+    "By its eye colour"
+   ],
+   "explanation": "No two tigers have the same stripes, just as no two people have the same fingerprints."
+  },
+  "hi": {
+   "stem": "कैमरा ट्रैप की तस्वीरों में एक बाघ को दूसरे से कैसे पहचानते हैं?",
+   "options": [
+    "दहाड़ से",
+    "धारियों के पैटर्न से",
+    "पूँछ की लंबाई से",
+    "आँखों के रंग से"
+   ],
+   "explanation": "दो बाघों की धारियाँ एक जैसी नहीं होतीं, जैसे दो लोगों के उँगलियों के निशान।"
+  },
+  "pa": {
+   "stem": "ਕੈਮਰਾ ਟ੍ਰੈਪ ਦੀਆਂ ਤਸਵੀਰਾਂ ਵਿੱਚ ਇੱਕ ਬਾਘ ਨੂੰ ਦੂਜੇ ਤੋਂ ਕਿਵੇਂ ਪਛਾਣਦੇ ਹਨ?",
+   "options": [
+    "ਦਹਾੜ ਤੋਂ",
+    "ਧਾਰੀਆਂ ਦੇ ਨਮੂਨੇ ਤੋਂ",
+    "ਪੂਛ ਦੀ ਲੰਬਾਈ ਤੋਂ",
+    "ਅੱਖਾਂ ਦੇ ਰੰਗ ਤੋਂ"
+   ],
+   "explanation": "ਦੋ ਬਾਘਾਂ ਦੀਆਂ ਧਾਰੀਆਂ ਇੱਕੋ ਜਿਹੀਆਂ ਨਹੀਂ ਹੁੰਦੀਆਂ, ਜਿਵੇਂ ਦੋ ਲੋਕਾਂ ਦੇ ਉਂਗਲਾਂ ਦੇ ਨਿਸ਼ਾਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-001",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-007",
+  "qlName": "Punjab Ramsar wetlands",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The Ramsar Site Chhari-Dhand is in which State?",
+   "options": [
+    "Maharashtra",
+    "Rajasthan",
+    "Gujarat",
+    "Andhra Pradesh"
+   ],
+   "explanation": "It is a seasonal wetland near the Banni grassland of Kutch. It joined the list in January 2026."
+  },
+  "hi": {
+   "stem": "रामसर स्थल छारी-ढंढ किस राज्य में है?",
+   "options": [
+    "महाराष्ट्र",
+    "राजस्थान",
+    "गुजरात",
+    "आंध्र प्रदेश"
+   ],
+   "explanation": "यह कच्छ के बन्नी घासस्थल के पास एक मौसमी आर्द्रभूमि है। यह जनवरी 2026 में सूची में आई।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਛਾਰੀ-ਢੰਡ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮਹਾਰਾਸ਼ਟਰ",
+    "ਰਾਜਸਥਾਨ",
+    "ਗੁਜਰਾਤ",
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਕੱਛ ਦੇ ਬੰਨੀ ਘਾਹ ਦੇ ਮੈਦਾਨ ਨੇੜੇ ਇੱਕ ਮੌਸਮੀ ਜਲਗਾਹ ਹੈ। ਇਹ ਜਨਵਰੀ 2026 ਵਿੱਚ ਸੂਚੀ ਵਿੱਚ ਆਈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-002",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-008",
+  "qlName": "Deepor Beel",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The Ramsar Site Patna Bird Sanctuary is in which State?",
+   "options": [
+    "Uttar Pradesh",
+    "Bihar",
+    "Madhya Pradesh",
+    "Punjab"
+   ],
+   "explanation": "It is in Etah district of Uttar Pradesh, not in Patna city. It joined the list in January 2026."
+  },
+  "hi": {
+   "stem": "रामसर स्थल पटना पक्षी अभयारण्य किस राज्य में है?",
+   "options": [
+    "उत्तर प्रदेश",
+    "बिहार",
+    "मध्य प्रदेश",
+    "पंजाब"
+   ],
+   "explanation": "यह उत्तर प्रदेश के एटा जिले में है, पटना शहर में नहीं। यह जनवरी 2026 में सूची में आया।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਪਟਨਾ ਪੰਛੀ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+    "ਬਿਹਾਰ",
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+    "ਪੰਜਾਬ"
+   ],
+   "explanation": "ਇਹ ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਦੇ ਏਟਾ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ, ਪਟਨਾ ਸ਼ਹਿਰ ਵਿੱਚ ਨਹੀਂ। ਇਹ ਜਨਵਰੀ 2026 ਵਿੱਚ ਸੂਚੀ ਵਿੱਚ ਆਈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-003",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-008",
+  "qlName": "Deepor Beel",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The Ramsar Site Shekha Jheel Bird Sanctuary is in which State?",
+   "options": [
+    "Madhya Pradesh",
+    "Uttar Pradesh",
+    "Gujarat",
+    "Rajasthan"
+   ],
+   "explanation": "It is in Aligarh district and became India's 99th Ramsar Site in April 2026."
+  },
+  "hi": {
+   "stem": "रामसर स्थल शेखा झील पक्षी अभयारण्य किस राज्य में है?",
+   "options": [
+    "मध्य प्रदेश",
+    "उत्तर प्रदेश",
+    "गुजरात",
+    "राजस्थान"
+   ],
+   "explanation": "यह अलीगढ़ जिले में है और अप्रैल 2026 में भारत का 99वाँ रामसर स्थल बना।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਸ਼ੇਖਾ ਝੀਲ ਪੰਛੀ ਰੱਖ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+    "ਗੁਜਰਾਤ",
+    "ਰਾਜਸਥਾਨ"
+   ],
+   "explanation": "ਇਹ ਅਲੀਗੜ੍ਹ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਅਪਰੈਲ 2026 ਵਿੱਚ ਭਾਰਤ ਦਾ 99ਵਾਂ ਰਾਮਸਰ ਸਥਾਨ ਬਣੀ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-004",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-002",
+  "qlName": "India and the Ramsar system",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The Ramsar Site Glaw Lake is in which State?",
+   "options": [
+    "Assam",
+    "Sikkim",
+    "Meghalaya",
+    "Arunachal Pradesh"
+   ],
+   "explanation": "It is in Lohit district and is the State's first Ramsar Site."
+  },
+  "hi": {
+   "stem": "रामसर स्थल ग्लॉ झील किस राज्य में है?",
+   "options": [
+    "असम",
+    "सिक्किम",
+    "मेघालय",
+    "अरुणाचल प्रदेश"
+   ],
+   "explanation": "यह लोहित जिले में है और इस राज्य का पहला रामसर स्थल है।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਗਲਾਅ ਝੀਲ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਅਸਾਮ",
+    "ਸਿੱਕਮ",
+    "ਮੇਘਾਲਿਆ",
+    "ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਲੋਹਿਤ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਇਸ ਰਾਜ ਦਾ ਪਹਿਲਾ ਰਾਮਸਰ ਸਥਾਨ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-005",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-010",
+  "qlName": "Sambhar and Kolleru",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The Ramsar Site Sauj Jheel is in which State?",
+   "options": [
+    "Bihar",
+    "Uttar Pradesh",
+    "Haryana",
+    "Uttarakhand"
+   ],
+   "explanation": "It is in Mainpuri district and joined the list in October 2026."
+  },
+  "hi": {
+   "stem": "रामसर स्थल सौज झील किस राज्य में है?",
+   "options": [
+    "बिहार",
+    "उत्तर प्रदेश",
+    "हरियाणा",
+    "उत्तराखंड"
+   ],
+   "explanation": "यह मैनपुरी जिले में है और अक्टूबर 2026 में सूची में आई।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਸੌਜ ਝੀਲ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਬਿਹਾਰ",
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼",
+    "ਹਰਿਆਣਾ",
+    "ਉੱਤਰਾਖੰਡ"
+   ],
+   "explanation": "ਇਹ ਮੈਨਪੁਰੀ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਅਕਤੂਬਰ 2026 ਵਿੱਚ ਸੂਚੀ ਵਿੱਚ ਆਈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-006",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-008",
+  "qlName": "Deepor Beel",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The Ramsar Site Pichavaram Mangrove is in which State?",
+   "options": [
+    "Tamil Nadu",
+    "Andhra Pradesh",
+    "Odisha",
+    "Kerala"
+   ],
+   "explanation": "It is near Chidambaram, on the coast of the Bay of Bengal."
+  },
+  "hi": {
+   "stem": "रामसर स्थल पिचावरम मैंग्रोव किस राज्य में है?",
+   "options": [
+    "तमिलनाडु",
+    "आंध्र प्रदेश",
+    "ओडिशा",
+    "केरल"
+   ],
+   "explanation": "यह बंगाल की खाड़ी के तट पर चिदंबरम के पास है।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਪਿਚਾਵਰਮ ਮੈਂਗਰੋਵ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਓਡੀਸ਼ਾ",
+    "ਕੇਰਲ"
+   ],
+   "explanation": "ਇਹ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਦੇ ਤੱਟ ਉੱਤੇ ਚਿਦੰਬਰਮ ਦੇ ਨੇੜੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-007",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-003",
+  "qlName": "Chilika Lake",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The Ramsar Site Renuka Wetland is in which State?",
+   "options": [
+    "Haryana",
+    "Punjab",
+    "Himachal Pradesh",
+    "Uttarakhand"
+   ],
+   "explanation": "It is in Sirmaur district and is one of India's smallest Ramsar Sites."
+  },
+  "hi": {
+   "stem": "रामसर स्थल रेणुका आर्द्रभूमि किस राज्य में है?",
+   "options": [
+    "हरियाणा",
+    "पंजाब",
+    "हिमाचल प्रदेश",
+    "उत्तराखंड"
+   ],
+   "explanation": "यह सिरमौर जिले में है और भारत के सबसे छोटे रामसर स्थलों में से एक है।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਰੇਣੁਕਾ ਜਲਗਾਹ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਹਰਿਆਣਾ",
+    "ਪੰਜਾਬ",
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਉੱਤਰਾਖੰਡ"
+   ],
+   "explanation": "ਇਹ ਸਿਰਮੌਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਭਾਰਤ ਦੇ ਸਭ ਤੋਂ ਛੋਟੇ ਰਾਮਸਰ ਸਥਾਨਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-008",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-007",
+  "qlName": "Punjab Ramsar wetlands",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The Ramsar Site Pong Dam Lake is in which State?",
+   "options": [
+    "Himachal Pradesh",
+    "Haryana",
+    "Punjab",
+    "Uttarakhand"
+   ],
+   "explanation": "It is a reservoir on the Beas, also called Maharana Pratap Sagar."
+  },
+  "hi": {
+   "stem": "रामसर स्थल पौंग बाँध झील किस राज्य में है?",
+   "options": [
+    "हिमाचल प्रदेश",
+    "हरियाणा",
+    "पंजाब",
+    "उत्तराखंड"
+   ],
+   "explanation": "यह ब्यास पर बना जलाशय है, जिसे महाराणा प्रताप सागर भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਪੌਂਗ ਡੈਮ ਝੀਲ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਹਰਿਆਣਾ",
+    "ਪੰਜਾਬ",
+    "ਉੱਤਰਾਖੰਡ"
+   ],
+   "explanation": "ਇਹ ਬਿਆਸ ਉੱਤੇ ਬਣਿਆ ਜਲ ਭੰਡਾਰ ਹੈ, ਜਿਸ ਨੂੰ ਮਹਾਰਾਣਾ ਪ੍ਰਤਾਪ ਸਾਗਰ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-009",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-007",
+  "qlName": "Punjab Ramsar wetlands",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The Ramsar Site Chandertal is in which State?",
+   "options": [
+    "Arunachal Pradesh",
+    "Sikkim",
+    "Uttarakhand",
+    "Himachal Pradesh"
+   ],
+   "explanation": "It is a high-altitude lake in the Lahaul-Spiti area."
+  },
+  "hi": {
+   "stem": "रामसर स्थल चंद्रताल किस राज्य में है?",
+   "options": [
+    "अरुणाचल प्रदेश",
+    "सिक्किम",
+    "उत्तराखंड",
+    "हिमाचल प्रदेश"
+   ],
+   "explanation": "यह लाहौल-स्पीति क्षेत्र की एक ऊँची झील है।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਚੰਦਰਤਾਲ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼",
+    "ਸਿੱਕਮ",
+    "ਉੱਤਰਾਖੰਡ",
+    "ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਲਾਹੌਲ-ਸਪੀਤੀ ਖੇਤਰ ਦੀ ਇੱਕ ਉੱਚੀ ਝੀਲ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-010",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-007",
+  "qlName": "Punjab Ramsar wetlands",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The Ramsar Site Rudrasagar Lake is in which State?",
+   "options": [
+    "Assam",
+    "Tripura",
+    "Mizoram",
+    "Manipur"
+   ],
+   "explanation": "The water palace Neermahal stands in this lake."
+  },
+  "hi": {
+   "stem": "रामसर स्थल रुद्रसागर झील किस राज्य में है?",
+   "options": [
+    "असम",
+    "त्रिपुरा",
+    "मिज़ोरम",
+    "मणिपुर"
+   ],
+   "explanation": "जल महल नीरमहल इसी झील में है।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਰੁਦਰਸਾਗਰ ਝੀਲ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਅਸਾਮ",
+    "ਤ੍ਰਿਪੁਰਾ",
+    "ਮਿਜ਼ੋਰਮ",
+    "ਮਣੀਪੁਰ"
+   ],
+   "explanation": "ਪਾਣੀ ਵਿਚਲਾ ਮਹਿਲ ਨੀਰਮਹਿਲ ਇਸੇ ਝੀਲ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-011",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-007",
+  "qlName": "Punjab Ramsar wetlands",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The Ramsar Site Bhoj Wetland is in which State?",
+   "options": [
+    "Chhattisgarh",
+    "Rajasthan",
+    "Madhya Pradesh",
+    "Uttar Pradesh"
+   ],
+   "explanation": "It is made up of the two lakes of Bhopal."
+  },
+  "hi": {
+   "stem": "रामसर स्थल भोज आर्द्रभूमि किस राज्य में है?",
+   "options": [
+    "छत्तीसगढ़",
+    "राजस्थान",
+    "मध्य प्रदेश",
+    "उत्तर प्रदेश"
+   ],
+   "explanation": "यह भोपाल की दो झीलों से मिलकर बनी है।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਭੋਜ ਜਲਗਾਹ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਛੱਤੀਸਗੜ੍ਹ",
+    "ਰਾਜਸਥਾਨ",
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਭੋਪਾਲ ਦੀਆਂ ਦੋ ਝੀਲਾਂ ਨਾਲ ਬਣੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-012",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-007",
+  "qlName": "Punjab Ramsar wetlands",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The Ramsar Site Ashtamudi Wetland is in which State?",
+   "options": [
+    "Goa",
+    "Tamil Nadu",
+    "Karnataka",
+    "Kerala"
+   ],
+   "explanation": "It is in Kollam district. The name means 'eight branches'."
+  },
+  "hi": {
+   "stem": "रामसर स्थल अष्टमुडी आर्द्रभूमि किस राज्य में है?",
+   "options": [
+    "गोवा",
+    "तमिलनाडु",
+    "कर्नाटक",
+    "केरल"
+   ],
+   "explanation": "यह कोल्लम जिले में है। नाम का अर्थ है 'आठ शाखाएँ'।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਅਸ਼ਟਮੁਡੀ ਜਲਗਾਹ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਗੋਆ",
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਕਰਨਾਟਕ",
+    "ਕੇਰਲ"
+   ],
+   "explanation": "ਇਹ ਕੋਲਮ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਨਾਮ ਦਾ ਅਰਥ ਹੈ 'ਅੱਠ ਸ਼ਾਖਾਵਾਂ'।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-013",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-002",
+  "qlName": "India and the Ramsar system",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The Ramsar Site Kabartal (Kanwar Jheel) is in which State?",
+   "options": [
+    "Bihar",
+    "Jharkhand",
+    "West Bengal",
+    "Uttar Pradesh"
+   ],
+   "explanation": "It is in Begusarai district and was Bihar's first Ramsar Site."
+  },
+  "hi": {
+   "stem": "रामसर स्थल कांवर झील (काबरताल) किस राज्य में है?",
+   "options": [
+    "बिहार",
+    "झारखंड",
+    "पश्चिम बंगाल",
+    "उत्तर प्रदेश"
+   ],
+   "explanation": "यह बेगूसराय जिले में है और बिहार का पहला रामसर स्थल था।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਕਾਬਰਤਾਲ (ਕਾਂਵਰ ਝੀਲ) ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਬਿਹਾਰ",
+    "ਝਾਰਖੰਡ",
+    "ਪੱਛਮੀ ਬੰਗਾਲ",
+    "ਉੱਤਰ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਬੇਗੂਸਰਾਏ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਬਿਹਾਰ ਦਾ ਪਹਿਲਾ ਰਾਮਸਰ ਸਥਾਨ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-014",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-002",
+  "qlName": "India and the Ramsar system",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The Ramsar Site Pala Wetland is in which State?",
+   "options": [
+    "Nagaland",
+    "Mizoram",
+    "Tripura",
+    "Manipur"
+   ],
+   "explanation": "It is Mizoram's first Ramsar Site."
+  },
+  "hi": {
+   "stem": "रामसर स्थल पाला आर्द्रभूमि किस राज्य में है?",
+   "options": [
+    "नागालैंड",
+    "मिज़ोरम",
+    "त्रिपुरा",
+    "मणिपुर"
+   ],
+   "explanation": "यह मिज़ोरम का पहला रामसर स्थल है।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਪਾਲਾ ਜਲਗਾਹ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਨਾਗਾਲੈਂਡ",
+    "ਮਿਜ਼ੋਰਮ",
+    "ਤ੍ਰਿਪੁਰਾ",
+    "ਮਣੀਪੁਰ"
+   ],
+   "explanation": "ਇਹ ਮਿਜ਼ੋਰਮ ਦਾ ਪਹਿਲਾ ਰਾਮਸਰ ਸਥਾਨ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-015",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-002",
+  "qlName": "India and the Ramsar system",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The Ramsar Site Khecheopalri is in which State?",
+   "options": [
+    "Meghalaya",
+    "Uttarakhand",
+    "Sikkim",
+    "Arunachal Pradesh"
+   ],
+   "explanation": "It is a sacred lake and Sikkim's first Ramsar Site."
+  },
+  "hi": {
+   "stem": "रामसर स्थल खेचेओपलरी किस राज्य में है?",
+   "options": [
+    "मेघालय",
+    "उत्तराखंड",
+    "सिक्किम",
+    "अरुणाचल प्रदेश"
+   ],
+   "explanation": "यह एक पवित्र झील और सिक्किम का पहला रामसर स्थल है।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਖੇਚੇਓਪਾਲਰੀ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਮੇਘਾਲਿਆ",
+    "ਉੱਤਰਾਖੰਡ",
+    "ਸਿੱਕਮ",
+    "ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼"
+   ],
+   "explanation": "ਇਹ ਇੱਕ ਪਵਿੱਤਰ ਝੀਲ ਅਤੇ ਸਿੱਕਮ ਦਾ ਪਹਿਲਾ ਰਾਮਸਰ ਸਥਾਨ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-016",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-002",
+  "qlName": "India and the Ramsar system",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "The Ramsar Site Udhwa Lake is in which State?",
+   "options": [
+    "Bihar",
+    "Jharkhand",
+    "Odisha",
+    "West Bengal"
+   ],
+   "explanation": "It is in Sahibganj district and is Jharkhand's first Ramsar Site."
+  },
+  "hi": {
+   "stem": "रामसर स्थल उधवा झील किस राज्य में है?",
+   "options": [
+    "बिहार",
+    "झारखंड",
+    "ओडिशा",
+    "पश्चिम बंगाल"
+   ],
+   "explanation": "यह साहिबगंज जिले में है और झारखंड का पहला रामसर स्थल है।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਉਧਵਾ ਝੀਲ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਬਿਹਾਰ",
+    "ਝਾਰਖੰਡ",
+    "ਓਡੀਸ਼ਾ",
+    "ਪੱਛਮੀ ਬੰਗਾਲ"
+   ],
+   "explanation": "ਇਹ ਸਾਹਿਬਗੰਜ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ ਅਤੇ ਝਾਰਖੰਡ ਦਾ ਪਹਿਲਾ ਰਾਮਸਰ ਸਥਾਨ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-017",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-004",
+  "qlName": "Keoladeo and the Montreux Record",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "The Ramsar Site Kopra Jalashay is in which State?",
+   "options": [
+    "Odisha",
+    "Madhya Pradesh",
+    "Chhattisgarh",
+    "Telangana"
+   ],
+   "explanation": "It joined the list in December 2025 as Chhattisgarh's first Ramsar Site."
+  },
+  "hi": {
+   "stem": "रामसर स्थल कोपरा जलाशय किस राज्य में है?",
+   "options": [
+    "ओडिशा",
+    "मध्य प्रदेश",
+    "छत्तीसगढ़",
+    "तेलंगाना"
+   ],
+   "explanation": "यह दिसंबर 2025 में छत्तीसगढ़ के पहले रामसर स्थल के रूप में सूची में आया।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਕੋਪਰਾ ਜਲ ਭੰਡਾਰ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਓਡੀਸ਼ਾ",
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+    "ਛੱਤੀਸਗੜ੍ਹ",
+    "ਤੇਲੰਗਾਨਾ"
+   ],
+   "explanation": "ਇਹ ਦਸੰਬਰ 2025 ਵਿੱਚ ਛੱਤੀਸਗੜ੍ਹ ਦੇ ਪਹਿਲੇ ਰਾਮਸਰ ਸਥਾਨ ਵਜੋਂ ਸੂਚੀ ਵਿੱਚ ਆਇਆ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-018",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-010",
+  "qlName": "Sambhar and Kolleru",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The Ramsar Site Siliserh Lake is in which State?",
+   "options": [
+    "Haryana",
+    "Gujarat",
+    "Madhya Pradesh",
+    "Rajasthan"
+   ],
+   "explanation": "It is near Alwar, beside the Sariska Tiger Reserve."
+  },
+  "hi": {
+   "stem": "रामसर स्थल सिलीसेढ़ झील किस राज्य में है?",
+   "options": [
+    "हरियाणा",
+    "गुजरात",
+    "मध्य प्रदेश",
+    "राजस्थान"
+   ],
+   "explanation": "यह अलवर के पास, सरिस्का टाइगर रिज़र्व के किनारे है।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਸਿਲੀਸੇੜ੍ਹ ਝੀਲ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਹਰਿਆਣਾ",
+    "ਗੁਜਰਾਤ",
+    "ਮੱਧ ਪ੍ਰਦੇਸ਼",
+    "ਰਾਜਸਥਾਨ"
+   ],
+   "explanation": "ਇਹ ਅਲਵਰ ਦੇ ਨੇੜੇ, ਸਰਿਸਕਾ ਬਾਘ ਰਾਖਵੇਂ ਖੇਤਰ ਦੇ ਨਾਲ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-019",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-006",
+  "qlName": "Wular Lake",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "The Ramsar Site Kolleru Lake is in which State?",
+   "options": [
+    "Andhra Pradesh",
+    "Odisha",
+    "Tamil Nadu",
+    "Telangana"
+   ],
+   "explanation": "It is a freshwater lake between the deltas of the Krishna and the Godavari."
+  },
+  "hi": {
+   "stem": "रामसर स्थल कोल्लेरु झील किस राज्य में है?",
+   "options": [
+    "आंध्र प्रदेश",
+    "ओडिशा",
+    "तमिलनाडु",
+    "तेलंगाना"
+   ],
+   "explanation": "यह कृष्णा और गोदावरी के डेल्टाओं के बीच मीठे पानी की झील है।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਕੋਲੇਰੂ ਝੀਲ ਕਿਸ ਰਾਜ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਆਂਧਰਾ ਪ੍ਰਦੇਸ਼",
+    "ਓਡੀਸ਼ਾ",
+    "ਤਾਮਿਲਨਾਡੂ",
+    "ਤੇਲੰਗਾਨਾ"
+   ],
+   "explanation": "ਇਹ ਕ੍ਰਿਸ਼ਨਾ ਅਤੇ ਗੋਦਾਵਰੀ ਦੇ ਡੈਲਟਿਆਂ ਵਿਚਕਾਰ ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਝੀਲ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-020",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-012",
+  "qlName": "Integrated Ramsar-site identification",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "The Keshopur-Miani wetland, a Ramsar Site, is in which district of Punjab?",
+   "options": [
+    "Bathinda",
+    "Ludhiana",
+    "Patiala",
+    "Gurdaspur"
+   ],
+   "explanation": "It is a community reserve where sarus and common cranes are seen."
+  },
+  "hi": {
+   "stem": "रामसर स्थल केशोपुर-मियानी आर्द्रभूमि पंजाब के किस जिले में है?",
+   "options": [
+    "बठिंडा",
+    "लुधियाना",
+    "पटियाला",
+    "गुरदासपुर"
+   ],
+   "explanation": "यह एक सामुदायिक आरक्षित क्षेत्र है जहाँ सारस और कुरजाँ दिखते हैं।"
+  },
+  "pa": {
+   "stem": "ਰਾਮਸਰ ਸਥਾਨ ਕੇਸ਼ੋਪੁਰ-ਮਿਆਣੀ ਜਲਗਾਹ ਪੰਜਾਬ ਦੇ ਕਿਸ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+   "options": [
+    "ਬਠਿੰਡਾ",
+    "ਲੁਧਿਆਣਾ",
+    "ਪਟਿਆਲਾ",
+    "ਗੁਰਦਾਸਪੁਰ"
+   ],
+   "explanation": "ਇਹ ਇੱਕ ਭਾਈਚਾਰਕ ਰਾਖਵਾਂ ਖੇਤਰ ਹੈ ਜਿੱਥੇ ਸਾਰਸ ਅਤੇ ਕੂੰਜਾਂ ਦਿਸਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-021",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-008",
+  "qlName": "Deepor Beel",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Which is the largest Ramsar Site in Punjab by area?",
+   "options": [
+    "Kanjli Wetland",
+    "Nangal Wildlife Sanctuary",
+    "Beas Conservation Reserve",
+    "Harike Wetland"
+   ],
+   "explanation": "Beas covers about 6,429 hectares and Harike about 4,100 hectares."
+  },
+  "hi": {
+   "stem": "क्षेत्रफल में पंजाब का सबसे बड़ा रामसर स्थल कौन-सा है?",
+   "options": [
+    "कांजली आर्द्रभूमि",
+    "नंगल वन्यजीव अभयारण्य",
+    "ब्यास संरक्षण आरक्षित क्षेत्र",
+    "हरिके आर्द्रभूमि"
+   ],
+   "explanation": "ब्यास लगभग 6,429 हेक्टेयर और हरिके लगभग 4,100 हेक्टेयर में है।"
+  },
+  "pa": {
+   "stem": "ਖੇਤਰਫਲ ਵਿੱਚ ਪੰਜਾਬ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਰਾਮਸਰ ਸਥਾਨ ਕਿਹੜਾ ਹੈ?",
+   "options": [
+    "ਕਾਂਜਲੀ ਜਲਗਾਹ",
+    "ਨੰਗਲ ਜੰਗਲੀ ਜੀਵ ਰੱਖ",
+    "ਬਿਆਸ ਸੰਭਾਲ ਰਾਖਵਾਂ ਖੇਤਰ",
+    "ਹਰੀਕੇ ਜਲਗਾਹ"
+   ],
+   "explanation": "ਬਿਆਸ ਲਗਭਗ 6,429 ਹੈਕਟੇਅਰ ਅਤੇ ਹਰੀਕੇ ਲਗਭਗ 4,100 ਹੈਕਟੇਅਰ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-022",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-008",
+  "qlName": "Deepor Beel",
+  "difficulty": "Medium",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Which site became India's 100th Ramsar Site on World Environment Day 2026?",
+   "options": [
+    "Shekha Jheel Bird Sanctuary",
+    "Jai Prakash Narayan Bird Sanctuary",
+    "Glaw Lake",
+    "Chhari-Dhand"
+   ],
+   "explanation": "It is also called Surha Tal and lies in Ballia district of Uttar Pradesh."
+  },
+  "hi": {
+   "stem": "विश्व पर्यावरण दिवस 2026 पर भारत का 100वाँ रामसर स्थल कौन-सा बना?",
+   "options": [
+    "शेखा झील पक्षी अभयारण्य",
+    "जय प्रकाश नारायण पक्षी अभयारण्य",
+    "ग्लॉ झील",
+    "छारी-ढंढ"
+   ],
+   "explanation": "इसे सुरहा ताल भी कहते हैं और यह उत्तर प्रदेश के बलिया जिले में है।"
+  },
+  "pa": {
+   "stem": "ਵਿਸ਼ਵ ਵਾਤਾਵਰਨ ਦਿਵਸ 2026 ਉੱਤੇ ਭਾਰਤ ਦਾ 100ਵਾਂ ਰਾਮਸਰ ਸਥਾਨ ਕਿਹੜਾ ਬਣਿਆ?",
+   "options": [
+    "ਸ਼ੇਖਾ ਝੀਲ ਪੰਛੀ ਰੱਖ",
+    "ਜੈ ਪ੍ਰਕਾਸ਼ ਨਰਾਇਣ ਪੰਛੀ ਰੱਖ",
+    "ਗਲਾਅ ਝੀਲ",
+    "ਛਾਰੀ-ਢੰਡ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਸੁਰਹਾ ਤਾਲ ਵੀ ਕਹਿੰਦੇ ਹਨ ਅਤੇ ਇਹ ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਦੇ ਬਲੀਆ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-023",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-010",
+  "qlName": "Sambhar and Kolleru",
+  "difficulty": "Medium",
+  "correctIndex": 0,
+  "en": {
+   "stem": "How many Ramsar Sites did India add in 2026?",
+   "options": [
+    "Seven",
+    "Fifteen",
+    "Eleven",
+    "Three"
+   ],
+   "explanation": "The total went from 96 to 103 in 2026. Four of the seven are in Uttar Pradesh."
+  },
+  "hi": {
+   "stem": "2026 में भारत के कितने नए रामसर स्थल जुड़े?",
+   "options": [
+    "सात",
+    "पंद्रह",
+    "ग्यारह",
+    "तीन"
+   ],
+   "explanation": "2026 में कुल संख्या 96 से 103 हुई। सात में से चार उत्तर प्रदेश में हैं।"
+  },
+  "pa": {
+   "stem": "2026 ਵਿੱਚ ਭਾਰਤ ਦੇ ਕਿੰਨੇ ਨਵੇਂ ਰਾਮਸਰ ਸਥਾਨ ਜੁੜੇ?",
+   "options": [
+    "ਸੱਤ",
+    "ਪੰਦਰਾਂ",
+    "ਗਿਆਰਾਂ",
+    "ਤਿੰਨ"
+   ],
+   "explanation": "2026 ਵਿੱਚ ਕੁੱਲ ਗਿਣਤੀ 96 ਤੋਂ 103 ਹੋਈ। ਸੱਤਾਂ ਵਿੱਚੋਂ ਚਾਰ ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP019-X1-024",
+  "cpId": "ENV-CP-019",
+  "qlId": "ENV-019-QL-001",
+  "qlName": "Wetland definition and types",
+  "difficulty": "Medium",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Why are wetlands called the 'kidneys of the landscape'?",
+   "options": [
+    "They store only sea water",
+    "They are shaped like kidneys",
+    "They produce salt",
+    "They filter and clean water"
+   ],
+   "explanation": "Plants and mud in a wetland trap waste, silt and extra nutrients."
+  },
+  "hi": {
+   "stem": "आर्द्रभूमियों को 'भूदृश्य के गुर्दे' क्यों कहते हैं?",
+   "options": [
+    "उनमें केवल समुद्री पानी होता है",
+    "उनका आकार गुर्दे जैसा है",
+    "वे नमक बनाती हैं",
+    "वे पानी को छानकर साफ करती हैं"
+   ],
+   "explanation": "आर्द्रभूमि के पौधे और कीचड़ गंदगी, गाद और अतिरिक्त पोषक तत्व रोक लेते हैं।"
+  },
+  "pa": {
+   "stem": "ਜਲਗਾਹਾਂ ਨੂੰ 'ਧਰਤੀ ਦੇ ਗੁਰਦੇ' ਕਿਉਂ ਕਹਿੰਦੇ ਹਨ?",
+   "options": [
+    "ਉਨ੍ਹਾਂ ਵਿੱਚ ਸਿਰਫ਼ ਸਮੁੰਦਰੀ ਪਾਣੀ ਹੁੰਦਾ ਹੈ",
+    "ਉਨ੍ਹਾਂ ਦੀ ਸ਼ਕਲ ਗੁਰਦੇ ਵਰਗੀ ਹੈ",
+    "ਉਹ ਲੂਣ ਬਣਾਉਂਦੀਆਂ ਹਨ",
+    "ਉਹ ਪਾਣੀ ਨੂੰ ਛਾਣ ਕੇ ਸਾਫ਼ ਕਰਦੀਆਂ ਹਨ"
+   ],
+   "explanation": "ਜਲਗਾਹ ਦੇ ਪੌਦੇ ਅਤੇ ਗਾਰਾ ਗੰਦਗੀ, ਗਾਦ ਅਤੇ ਵਾਧੂ ਪੋਸ਼ਕ ਤੱਤ ਰੋਕ ਲੈਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP020-X1-001",
+  "cpId": "ENV-CP-020",
+  "qlId": "ENV-020-QL-011",
+  "qlName": "International environmental conventions",
+  "difficulty": "Medium",
+  "correctIndex": 2,
+  "en": {
+   "stem": "What is a Blue Flag certificate given to?",
+   "options": [
+    "Large organic farms",
+    "Well-kept tiger reserves",
+    "Clean and safe beaches",
+    "Hill stations"
+   ],
+   "explanation": "It is given by the Foundation for Environmental Education, based in Denmark."
+  },
+  "hi": {
+   "stem": "ब्लू फ्लैग प्रमाणपत्र किसे दिया जाता है?",
+   "options": [
+    "बड़े जैविक खेत",
+    "अच्छे टाइगर रिज़र्व",
+    "साफ और सुरक्षित समुद्र तट",
+    "पर्वतीय नगर"
+   ],
+   "explanation": "इसे डेनमार्क स्थित फाउंडेशन फॉर एनवायरनमेंटल एजुकेशन देता है।"
+  },
+  "pa": {
+   "stem": "ਬਲੂ ਫਲੈਗ ਪ੍ਰਮਾਣ-ਪੱਤਰ ਕਿਸ ਨੂੰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ?",
+   "options": [
+    "ਜੈਵਿਕ ਖੇਤ",
+    "ਬਾਘਾਂ ਦੇ ਵੱਡੇ ਰਾਖਵੇਂ ਖੇਤਰ",
+    "ਸਾਫ਼ ਅਤੇ ਸੁਰੱਖਿਅਤ ਸਮੁੰਦਰੀ ਤੱਟ",
+    "ਪਹਾੜੀ ਸ਼ਹਿਰ"
+   ],
+   "explanation": "ਇਹ ਡੈਨਮਾਰਕ ਸਥਿਤ ਫਾਊਂਡੇਸ਼ਨ ਫਾਰ ਐਨਵਾਇਰਨਮੈਂਟਲ ਐਜੂਕੇਸ਼ਨ ਦਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP020-X1-002",
+  "cpId": "ENV-CP-020",
+  "qlId": "ENV-020-QL-008",
+  "qlName": "Biodiversity governance and surveys",
+  "difficulty": "Easy",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Planting trees on bare and common land for the use of local people is known as what?",
+   "options": [
+    "Clear felling",
+    "Social forestry",
+    "Shifting cultivation",
+    "Horticulture"
+   ],
+   "explanation": "It gives fuel wood, fodder and shade and takes pressure off natural forests."
+  },
+  "hi": {
+   "stem": "स्थानीय लोगों के उपयोग के लिए खाली और सामुदायिक भूमि पर पेड़ लगाना क्या कहलाता है?",
+   "options": [
+    "पूर्ण कटाई",
+    "सामाजिक वानिकी",
+    "झूम खेती",
+    "बागवानी"
+   ],
+   "explanation": "इससे ईंधन, चारा और छाया मिलती है तथा प्राकृतिक वनों पर दबाव घटता है।"
+  },
+  "pa": {
+   "stem": "ਸਥਾਨਕ ਲੋਕਾਂ ਦੀ ਵਰਤੋਂ ਲਈ ਖ਼ਾਲੀ ਅਤੇ ਸਾਂਝੀ ਜ਼ਮੀਨ ਉੱਤੇ ਰੁੱਖ ਲਾਉਣਾ ਕੀ ਕਹਾਉਂਦਾ ਹੈ?",
+   "options": [
+    "ਪੂਰੀ ਕਟਾਈ",
+    "ਸਮਾਜਿਕ ਜੰਗਲਾਤ",
+    "ਝੂਮ ਖੇਤੀ",
+    "ਬਾਗ਼ਬਾਨੀ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਬਾਲਣ, ਚਾਰਾ ਅਤੇ ਛਾਂ ਮਿਲਦੀ ਹੈ ਅਤੇ ਕੁਦਰਤੀ ਜੰਗਲਾਂ ਉੱਤੇ ਦਬਾਅ ਘਟਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "ENV-CP020-X1-003",
+  "cpId": "ENV-CP-020",
+  "qlId": "ENV-020-QL-002",
+  "qlName": "Biomes and biodiversity",
+  "difficulty": "Easy",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Which three words make up the '3 Rs' of waste management?",
+   "options": [
+    "Reduce, Reuse, Recycle",
+    "Remove, Refill, Replace",
+    "Reduce, Repair, Release",
+    "Read, Repair, Return"
+   ],
+   "explanation": "Reducing waste comes first, then using things again, and then recycling."
+  },
+  "hi": {
+   "stem": "कचरा प्रबंधन के '3 R' कौन-से हैं?",
+   "options": [
+    "रिड्यूस, रीयूज़, रीसाइकल",
+    "रिमूव, रीफिल, रिप्लेस",
+    "रिड्यूस, रिपेयर, रिलीज़",
+    "रीड, रिपेयर, रिटर्न"
+   ],
+   "explanation": "पहले कचरा कम करना, फिर दोबारा उपयोग और फिर पुनर्चक्रण आता है।"
+  },
+  "pa": {
+   "stem": "ਕੂੜਾ ਪ੍ਰਬੰਧ ਦੇ '3 R' ਕਿਹੜੇ ਹਨ?",
+   "options": [
+    "ਰਿਡਿਊਸ, ਰੀਯੂਜ਼, ਰੀਸਾਈਕਲ",
+    "ਰਿਮੂਵ, ਰੀਫਿਲ, ਰਿਪਲੇਸ",
+    "ਰਿਡਿਊਸ, ਰਿਪੇਅਰ, ਰਿਲੀਜ਼",
+    "ਰੀਡ, ਰਿਪੇਅਰ, ਰਿਟਰਨ"
+   ],
+   "explanation": "ਪਹਿਲਾਂ ਕੂੜਾ ਘਟਾਉਣਾ, ਫਿਰ ਮੁੜ ਵਰਤੋਂ ਅਤੇ ਫਿਰ ਮੁੜ ਨਵਾਂ ਬਣਾਉਣਾ ਆਉਂਦਾ ਹੈ।"
+  }
+ }
+]

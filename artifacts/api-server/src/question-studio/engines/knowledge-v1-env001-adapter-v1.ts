@@ -1,5 +1,6 @@
 import { deterministicShuffle } from "../../knowledge-v1/deterministic";
 import { applyEnvEditorialV1 } from "../../knowledge-v1/environment-ecology/env-001-editorial-corrections-v1";
+import { localizeEnvExamAdditionsV1 } from "../../knowledge-v1/environment-ecology/env-001-exam-additions-v1";
 import * as envLocalization from "../../knowledge-v1/environment-ecology/localization-v1/env-localization-generator-v1";
 import type {
   EnvLocaleV1,
@@ -40,14 +41,24 @@ function materialize(locale: EnvLocaleV1): readonly EnvLocalizedQuestionV1[] {
   return Object.freeze(generators.flatMap((generate) => generate(locale)).map(applyEnvEditorialV1));
 }
 
-const corpusByLanguage: Readonly<Record<EnvLocaleV1, readonly EnvLocalizedQuestionV1[]>> =
+const frozenByLanguage: Readonly<Record<EnvLocaleV1, readonly EnvLocalizedQuestionV1[]>> =
   Object.freeze({
     en: materialize("en"),
     hi: materialize("hi"),
     pa: materialize("pa"),
   });
 
+/** Frozen questions first, then the exam additions, so every frozen position stays the same. */
+const corpusByLanguage: Readonly<Record<EnvLocaleV1, readonly EnvLocalizedQuestionV1[]>> =
+  Object.freeze({
+    en: Object.freeze([...frozenByLanguage.en, ...localizeEnvExamAdditionsV1("en")]),
+    hi: Object.freeze([...frozenByLanguage.hi, ...localizeEnvExamAdditionsV1("hi")]),
+    pa: Object.freeze([...frozenByLanguage.pa, ...localizeEnvExamAdditionsV1("pa")]),
+  });
+
 export const ENV_001_QUESTION_STUDIO_CORPUS_V1 = corpusByLanguage;
+export const ENV_001_FROZEN_QUESTIONS_PER_LANGUAGE_V1 = 1020;
+export const ENV_001_SERVED_QUESTIONS_PER_LANGUAGE_V1 = 1169;
 
 const english = corpusByLanguage.en;
 const cpIds = [...new Set(english.map((q) => q.cpId))].sort();
@@ -63,8 +74,12 @@ const expectedCpCounts = new Map<string, number>(
 
 for (const locale of languages) {
   const corpus = corpusByLanguage[locale];
-  if (corpus.length !== 1020) {
-    throw new Error(`ENV-001 ${locale} Question Studio corpus must contain 1020 questions; found ${corpus.length}`);
+  const frozen = frozenByLanguage[locale];
+  if (frozen.length !== ENV_001_FROZEN_QUESTIONS_PER_LANGUAGE_V1) {
+    throw new Error(`ENV-001 ${locale} frozen corpus must contain 1020 questions; found ${frozen.length}`);
+  }
+  if (corpus.length !== ENV_001_SERVED_QUESTIONS_PER_LANGUAGE_V1) {
+    throw new Error(`ENV-001 ${locale} Question Studio corpus must contain 1169 questions; found ${corpus.length}`);
   }
   if (new Set(corpus.map((q) => q.questionId)).size !== corpus.length) {
     throw new Error(`ENV-001 ${locale} corpus contains duplicate question IDs`);
@@ -82,7 +97,7 @@ for (const locale of languages) {
   }
 
   for (const [cpId, expected] of expectedCpCounts) {
-    const count = corpus.filter((q) => q.cpId === cpId).length;
+    const count = frozen.filter((q) => q.cpId === cpId).length;
     if (count !== expected) {
       throw new Error(`ENV-001 ${locale} ${cpId} must expose ${expected} questions; found ${count}`);
     }
@@ -94,7 +109,7 @@ if (qlIds.length !== 255) throw new Error(`ENV-001 requires 255 QLs; found ${qlI
 
 for (const qlId of qlIds) {
   for (const locale of languages) {
-    const count = corpusByLanguage[locale].filter((q) => q.qlId === qlId).length;
+    const count = frozenByLanguage[locale].filter((q) => q.qlId === qlId).length;
     if (count !== 4) throw new Error(`${qlId}/${locale} must expose four frozen payloads; found ${count}`);
   }
 }
@@ -220,8 +235,10 @@ export const ENV_001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefin
     qlCount: qlIds.length,
     cpIds: [...cpIds],
     cpCount: cpIds.length,
-    questionsPerLanguage: 1020,
-    multilingualSurfaceCount: 3060,
+    questionsPerLanguage: ENV_001_SERVED_QUESTIONS_PER_LANGUAGE_V1,
+    multilingualSurfaceCount: ENV_001_SERVED_QUESTIONS_PER_LANGUAGE_V1 * 3,
+    frozenQuestionsPerLanguage: ENV_001_FROZEN_QUESTIONS_PER_LANGUAGE_V1,
+    examAdditionsPerLanguage: ENV_001_SERVED_QUESTIONS_PER_LANGUAGE_V1 - ENV_001_FROZEN_QUESTIONS_PER_LANGUAGE_V1,
     payloadsPerPermanentQlPerLanguage: 4,
     supportedDifficulties: [...supportedDifficulties],
     productionDifficultyClaimsAuthorized: false,

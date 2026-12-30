@@ -324,7 +324,7 @@ assert.equal(env001.mockTestEligible, false);
 assert.equal(env001.publiclyPublishable, false);
 assert.equal(env001.productionReleaseAuthorized, false);
 assert.equal(env001.metadata?.qlCount, 255);
-assert.equal(env001.metadata?.questionsPerLanguage, 1020);
+assert.equal(env001.metadata?.questionsPerLanguage, 1169);
 assert.equal(resolveQuestionStudioEngine({ packageId: "ENV-001" }).engineId, "knowledge-v1");
 
 const env001Result = await generateQuestionStudioQuestions({
