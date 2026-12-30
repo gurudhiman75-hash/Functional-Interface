@@ -5,6 +5,7 @@ import {
   type ScienceFinalLocalizedQuestionV1,
   type ScienceLocaleV1,
 } from "../../knowledge-v1/science/science-final-multilingual-corpus-v1";
+import { localizeSciExamAdditionsV1, SCI_001_EXAM_ADDITIONS_V1 } from "../../knowledge-v1/science/sci-001-exam-additions-v1";
 import {
   applySciEditorialV1,
   isRetiredSciPhysicsPairV1,
@@ -32,15 +33,16 @@ const locales: Readonly<Record<ScienceLocaleV1, string>> = Object.freeze({
   pa: "pa-IN",
 });
 
-/** 5,280 authored questions less the retired physics two-statement questions. */
-const SERVED_QUESTIONS_PER_LANGUAGE = 2973;
+/** 5,280 authored questions less the retired physics two-statement questions (2,973), plus 194 exam additions. */
+const SERVED_QUESTIONS_PER_LANGUAGE = 3167;
 
 function materialize(locale: ScienceLocaleV1): readonly ScienceFinalLocalizedQuestionV1[] {
-  return Object.freeze(
-    generateScienceFinalLocalizedCorpusV1(locale)
+  return Object.freeze([
+    ...generateScienceFinalLocalizedCorpusV1(locale)
       .filter((q) => !isRetiredSciPhysicsPairV1(q.englishQuestionId))
       .map(applySciEditorialV1),
-  );
+    ...localizeSciExamAdditionsV1(locale),
+  ]);
 }
 
 export const SCI_001_QUESTION_STUDIO_CORPUS_V1: Readonly<
@@ -238,7 +240,8 @@ export const SCI_001_STANDARD_REVIEW_ONLY_PACKAGE_V1: QuestionStudioPackageDefin
     physicsQuestionsPerCp: Object.fromEntries(
       cpIds.slice(0, 10).map((cpId) => [cpId, english.filter((q) => q.cpId === cpId).length]),
     ),
-    cp011ToCp040QuestionsPerCp: 60,
+    cp011ToCp040FrozenQuestionsPerCp: 60,
+    examAdditionsPerLanguage: SCI_001_EXAM_ADDITIONS_V1.length,
     supportedDifficulties: [...supportedDifficulties],
     productionDifficultyClaimsAuthorized: false,
   },
