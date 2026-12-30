@@ -59,7 +59,7 @@ test("PGK fresh draws retain distinct matches and protect extension IDs on save"
     assert.notEqual(pgkQuestionKey(left), pgkQuestionKey(right));
     const keep = new Set([left.questionId, right.questionId,
       extensions.find(q => q.questionId.includes("GAP-047-"))!.questionId,
-      pool.find(q => q.questionId.includes("CP013-Q037"))!.questionId,
+      pool.find(q => q.questionId.includes("CP013-Q201"))!.questionId,
       pool.find(q => q.questionId.includes("CP015-Q037"))!.questionId,
     ]);
     assert.deepEqual(pgkConflictingIds(new Set([left.questionId]), language), [left.questionId]);

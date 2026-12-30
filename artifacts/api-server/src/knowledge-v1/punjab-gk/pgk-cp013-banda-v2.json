@@ -1,0 +1,3855 @@
+[
+  {
+    "id": 101,
+    "ql": 84,
+    "difficulty": "Easy",
+    "sources": [
+      "001"
+    ],
+    "aliases": [
+      "001"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "What was the childhood name of Banda Singh Bahadur?",
+      "options": [
+        "Madho Das",
+        "Ajay Singh",
+        "Baj Singh",
+        "Lachhman Dev"
+      ],
+      "explanation": "Lachhman Dev was Banda Singh Bahadur's childhood name. He later lived as an ascetic under the name Madho Das."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर का बचपन का नाम क्या था?",
+      "options": [
+        "माधो दास",
+        "अजय सिंह",
+        "बाज सिंह",
+        "लछमन देव"
+      ],
+      "explanation": "पंजाब के विद्यालयी इतिहास में बंदा सिंह बहादुर का बचपन का नाम लछमन देव बताया गया है।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦਾ ਬਚਪਨ ਦਾ ਨਾਂ ਕੀ ਸੀ?",
+      "options": [
+        "ਮਾਧੋ ਦਾਸ",
+        "ਅਜੈ ਸਿੰਘ",
+        "ਬਾਜ ਸਿੰਘ",
+        "ਲਛਮਣ ਦੇਵ"
+      ],
+      "explanation": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੇ ਬਚਪਨ ਦਾ ਨਾਂ ਲਛਮਣ ਦੇਵ ਸੀ। ਬੈਰਾਗੀ ਬਣਨ ਮਗਰੋਂ ਉਹ ਮਾਧੋ ਦਾਸ ਦੇ ਨਾਂ ਨਾਲ ਜਾਣੇ ਜਾਣ ਲੱਗੇ।"
+    }
+  },
+  {
+    "id": 102,
+    "ql": 84,
+    "difficulty": "Easy",
+    "sources": [
+      "002"
+    ],
+    "aliases": [
+      "002"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "By which name was Banda Singh Bahadur known as an ascetic before meeting Guru Gobind Singh?",
+      "options": [
+        "Madho Das",
+        "Lachhman Dev",
+        "Binod Singh",
+        "Ajay Singh"
+      ],
+      "explanation": "Before meeting Guru Gobind Singh at Nanded, he was an ascetic known as Madho Das."
+    },
+    "hi": {
+      "stem": "गुरु गोबिंद सिंह से मिलने से पहले संन्यासी के रूप में बंदा सिंह बहादुर किस नाम से जाने जाते थे?",
+      "options": [
+        "माधो दास",
+        "लछमन देव",
+        "बिनोद सिंह",
+        "अजय सिंह"
+      ],
+      "explanation": "नांदेड़ में गुरु गोबिंद सिंह से मिलने से पहले वे माधो दास नामक संन्यासी के रूप में जाने जाते थे।"
+    },
+    "pa": {
+      "stem": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੂੰ ਮਿਲਣ ਤੋਂ ਪਹਿਲਾਂ ਸੰਨਿਆਸੀ ਵਜੋਂ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਕਿਹੜੇ ਨਾਂ ਨਾਲ ਜਾਣੇ ਜਾਂਦੇ ਸਨ?",
+      "options": [
+        "ਮਾਧੋ ਦਾਸ",
+        "ਲਛਮਣ ਦੇਵ",
+        "ਬਿਨੋਦ ਸਿੰਘ",
+        "ਅਜੈ ਸਿੰਘ"
+      ],
+      "explanation": "ਨਾਂਦੇੜ ਵਿੱਚ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੂੰ ਮਿਲਣ ਤੋਂ ਪਹਿਲਾਂ ਉਹ ਮਾਧੋ ਦਾਸ ਨਾਂ ਦੇ ਸੰਨਿਆਸੀ ਵਜੋਂ ਜਾਣੇ ਜਾਂਦੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 103,
+    "ql": 84,
+    "difficulty": "Easy",
+    "sources": [
+      "003"
+    ],
+    "aliases": [
+      "003"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Where did Madho Das meet Guru Gobind Singh in 1708?",
+      "options": [
+        "Sirhind",
+        "Nanded",
+        "Anandpur Sahib",
+        "Amritsar"
+      ],
+      "explanation": "Madho Das met Guru Gobind Singh at Nanded in 1708. He later led campaigns in Punjab as Banda Singh Bahadur."
+    },
+    "hi": {
+      "stem": "1708 में माधो दास की गुरु गोबिंद सिंह से मुलाकात कहाँ हुई?",
+      "options": [
+        "सरहिंद",
+        "नांदेड़",
+        "आनंदपुर साहिब",
+        "अमृतसर"
+      ],
+      "explanation": "माधो दास की गुरु गोबिंद सिंह से मुलाकात 1708 में नांदेड़ में हुई।"
+    },
+    "pa": {
+      "stem": "1708 ਵਿੱਚ ਮਾਧੋ ਦਾਸ ਦੀ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨਾਲ ਮੁਲਾਕਾਤ ਕਿੱਥੇ ਹੋਈ?",
+      "options": [
+        "ਸਰਹਿੰਦ",
+        "ਨਾਂਦੇੜ",
+        "ਅਨੰਦਪੁਰ ਸਾਹਿਬ",
+        "ਅੰਮ੍ਰਿਤਸਰ"
+      ],
+      "explanation": "ਮਾਧੋ ਦਾਸ ਦੀ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨਾਲ ਮੁਲਾਕਾਤ 1708 ਵਿੱਚ ਨਾਂਦੇੜ ਵਿੱਚ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 104,
+    "ql": 84,
+    "difficulty": "Easy",
+    "sources": [
+      "004"
+    ],
+    "aliases": [
+      "004"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which year did Guru Gobind Singh meet Madho Das at Nanded?",
+      "options": [
+        "1710",
+        "1709",
+        "1708",
+        "1699"
+      ],
+      "explanation": "The meeting at Nanded took place in 1708, shortly before Banda Singh Bahadur left for Punjab."
+    },
+    "hi": {
+      "stem": "गुरु गोबिंद सिंह की माधो दास से नांदेड़ में मुलाकात किस वर्ष हुई?",
+      "options": [
+        "1710",
+        "1709",
+        "1708",
+        "1699"
+      ],
+      "explanation": "नांदेड़ की यह मुलाकात 1708 में हुई, जिसके कुछ समय बाद बंदा सिंह बहादुर पंजाब के लिए रवाना हुए।"
+    },
+    "pa": {
+      "stem": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੀ ਮਾਧੋ ਦਾਸ ਨਾਲ ਨਾਂਦੇੜ ਵਿੱਚ ਮੁਲਾਕਾਤ ਕਿਹੜੇ ਸਾਲ ਹੋਈ?",
+      "options": [
+        "1710",
+        "1709",
+        "1708",
+        "1699"
+      ],
+      "explanation": "ਨਾਂਦੇੜ ਦੀ ਇਹ ਮੁਲਾਕਾਤ 1708 ਵਿੱਚ ਹੋਈ, ਜਿਸ ਤੋਂ ਕੁਝ ਸਮੇਂ ਬਾਅਦ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਪੰਜਾਬ ਵੱਲ ਰਵਾਨਾ ਹੋਏ।"
+    }
+  },
+  {
+    "id": 105,
+    "ql": 84,
+    "difficulty": "Medium",
+    "sources": [
+      "005"
+    ],
+    "aliases": [
+      "005"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who commissioned Banda Singh Bahadur to lead the Sikh campaign in Punjab in 1708?",
+      "options": [
+        "Guru Gobind Singh",
+        "Bahadur Shah I",
+        "Guru Tegh Bahadur",
+        "Farrukhsiyar"
+      ],
+      "explanation": "Guru Gobind Singh entrusted him with the mission at Nanded and sent five Sikhs with him to Punjab."
+    },
+    "hi": {
+      "stem": "1708 में पंजाब में सिख अभियान का नेतृत्व किसने बंदा सिंह बहादुर को सौंपा था?",
+      "options": [
+        "गुरु गोबिंद सिंह",
+        "बहादुर शाह प्रथम",
+        "गुरु तेग बहादुर",
+        "फर्रुखसियर"
+      ],
+      "explanation": "गुरु गोबिंद सिंह ने नांदेड़ में उन्हें यह ज़िम्मेदारी दी और पाँच सिखों को उनके साथ पंजाब भेजा।"
+    },
+    "pa": {
+      "stem": "1708 ਵਿੱਚ ਪੰਜਾਬ ਅੰਦਰ ਸਿੱਖ ਮੁਹਿੰਮ ਦੀ ਅਗਵਾਈ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੂੰ ਕਿਸ ਨੇ ਸੌਂਪੀ ਸੀ?",
+      "options": [
+        "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ",
+        "ਬਹਾਦਰ ਸ਼ਾਹ ਪਹਿਲਾ",
+        "ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ",
+        "ਫ਼ਰੁਖ਼ਸੀਅਰ"
+      ],
+      "explanation": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਨਾਂਦੇੜ ਵਿਖੇ ਉਨ੍ਹਾਂ ਨੂੰ ਇਹ ਜ਼ਿੰਮੇਵਾਰੀ ਸੌਂਪੀ ਤੇ ਪੰਜ ਸਿੱਖ ਉਨ੍ਹਾਂ ਨਾਲ ਪੰਜਾਬ ਭੇਜੇ।"
+    }
+  },
+  {
+    "id": 106,
+    "ql": 84,
+    "difficulty": "Hard",
+    "sources": [
+      "006"
+    ],
+    "aliases": [
+      "006"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which sequence traces Banda Singh Bahadur’s life up to his departure for Punjab?",
+      "options": [
+        "Lachhman Dev → Meeting at Nanded → Madho Das → Mission to Punjab",
+        "Madho Das → Lachhman Dev → Meeting at Nanded → Mission to Punjab",
+        "Lachhman Dev → Madho Das → Mission to Punjab → Meeting at Nanded",
+        "Lachhman Dev → Madho Das → Meeting at Nanded → Mission to Punjab"
+      ],
+      "explanation": "He is described first as Lachhman Dev, later as the ascetic Madho Das, and after the Nanded meeting he was sent toward Punjab."
+    },
+    "hi": {
+      "stem": "पंजाब रवाना होने तक बंदा सिंह बहादुर के जीवन का सही क्रम कौन-सा है?",
+      "options": [
+        "लछमन देव → नांदेड़ में भेंट → माधो दास → पंजाब की मुहिम",
+        "माधो दास → लछमन देव → नांदेड़ में भेंट → पंजाब की मुहिम",
+        "लछमन देव → माधो दास → पंजाब की मुहिम → नांदेड़ में भेंट",
+        "लछमन देव → माधो दास → नांदेड़ में भेंट → पंजाब की मुहिम"
+      ],
+      "explanation": "पहले उनका नाम लछमन देव बताया जाता है, बाद में वे माधो दास संन्यासी बने और नांदेड़ की मुलाकात के बाद उन्हें पंजाब भेजा गया।"
+    },
+    "pa": {
+      "stem": "ਪੰਜਾਬ ਲਈ ਰਵਾਨਾ ਹੋਣ ਤੱਕ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੇ ਜੀਵਨ ਦਾ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਲਛਮਣ ਦੇਵ → ਨਾਂਦੇੜ ਵਿਖੇ ਮੁਲਾਕਾਤ → ਮਾਧੋ ਦਾਸ → ਪੰਜਾਬ ਦੀ ਮੁਹਿੰਮ",
+        "ਮਾਧੋ ਦਾਸ → ਲਛਮਣ ਦੇਵ → ਨਾਂਦੇੜ ਵਿਖੇ ਮੁਲਾਕਾਤ → ਪੰਜਾਬ ਦੀ ਮੁਹਿੰਮ",
+        "ਲਛਮਣ ਦੇਵ → ਮਾਧੋ ਦਾਸ → ਪੰਜਾਬ ਦੀ ਮੁਹਿੰਮ → ਨਾਂਦੇੜ ਵਿਖੇ ਮੁਲਾਕਾਤ",
+        "ਲਛਮਣ ਦੇਵ → ਮਾਧੋ ਦਾਸ → ਨਾਂਦੇੜ ਵਿਖੇ ਮੁਲਾਕਾਤ → ਪੰਜਾਬ ਦੀ ਮੁਹਿੰਮ"
+      ],
+      "explanation": "ਪਹਿਲਾਂ ਉਨ੍ਹਾਂ ਦਾ ਨਾਂ ਲਛਮਣ ਦੇਵ ਦੱਸਿਆ ਜਾਂਦਾ ਹੈ, ਬਾਅਦ ਵਿੱਚ ਉਹ ਮਾਧੋ ਦਾਸ ਸੰਨਿਆਸੀ ਬਣੇ ਅਤੇ ਨਾਂਦੇੜ ਦੀ ਮੁਲਾਕਾਤ ਤੋਂ ਬਾਅਦ ਉਨ੍ਹਾਂ ਨੂੰ ਪੰਜਾਬ ਭੇਜਿਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 125,
+    "ql": 84,
+    "difficulty": "Medium",
+    "sources": [
+      "025"
+    ],
+    "aliases": [
+      "025"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What did Guru Gobind Singh's hukamnamas ask Punjab Sikhs to do during Banda Singh Bahadur's campaign?",
+      "options": [
+        "Send supplies to the Deccan",
+        "Join Banda Singh Bahadur’s campaign",
+        "Concentrate at Anandpur until his return",
+        "Negotiate with Sirhind’s faujdar"
+      ],
+      "explanation": "The hukamnamas asked the Sikhs of Punjab to support Banda Singh Bahadur. They helped bring people together under one leader for the campaign."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर के अभियान के समय गुरु गोबिंद सिंह के हुकमनामों में पंजाब के सिखों से क्या करने को कहा गया?",
+      "options": [
+        "दक्कन में रसद भेजें",
+        "बंदा सिंह बहादुर की मुहिम में शामिल हों",
+        "उनकी वापसी तक आनंदपुर में जमा हों",
+        "सरहिंद के फ़ौजदार से बातचीत करें"
+      ],
+      "explanation": "हुकमनामों में पंजाब के सिखों को बंदा सिंह बहादुर का साथ देने के लिए कहा गया था। इससे अभियान के लिए लोग एक नेतृत्व के अधीन एकजुट हुए।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੀ ਮੁਹਿੰਮ ਸਮੇਂ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਹੁਕਮਨਾਮਿਆਂ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਸਿੱਖਾਂ ਨੂੰ ਕੀ ਕਰਨ ਲਈ ਕਿਹਾ ਗਿਆ?",
+      "options": [
+        "ਦੱਖਣ ਵੱਲ ਰਸਦ ਭੇਜਣ",
+        "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੀ ਮੁਹਿੰਮ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣ",
+        "ਉਨ੍ਹਾਂ ਦੀ ਵਾਪਸੀ ਤੱਕ ਆਨੰਦਪੁਰ ਇਕੱਠੇ ਹੋਣ",
+        "ਸਰਹਿੰਦ ਦੇ ਫ਼ੌਜਦਾਰ ਨਾਲ ਗੱਲਬਾਤ ਕਰਨ"
+      ],
+      "explanation": "ਹੁਕਮਨਾਮਿਆਂ ਵਿੱਚ ਪੰਜਾਬ ਦੇ ਸਿੱਖਾਂ ਨੂੰ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦਾ ਸਾਥ ਦੇਣ ਲਈ ਕਿਹਾ ਗਿਆ ਸੀ। ਇਸ ਨਾਲ ਮੁਹਿੰਮ ਲਈ ਲੋਕ ਇੱਕ ਆਗੂ ਹੇਠ ਇਕੱਠੇ ਹੋਏ।"
+    }
+  },
+  {
+    "id": 154,
+    "ql": 84,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-508"
+    ],
+    "aliases": [
+      "GAP-508"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Where was Banda Singh Bahadur born?",
+      "options": [
+        "Reasi",
+        "Jammu",
+        "Rajouri",
+        "Poonch"
+      ],
+      "explanation": "He was born at Rajouri in 1670, long before his move to the Deccan."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर का जन्म कहाँ हुआ था?",
+      "options": [
+        "रियासी",
+        "जम्मू",
+        "राजौरी",
+        "पुंछ"
+      ],
+      "explanation": "उनका जन्म 1670 में राजौरी में हुआ था। वे बाद में दक्कन गए।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦਾ ਜਨਮ ਕਿੱਥੇ ਹੋਇਆ ਸੀ?",
+      "options": [
+        "ਰਿਆਸੀ",
+        "ਜੰਮੂ",
+        "ਰਾਜੌਰੀ",
+        "ਪੁਣਛ"
+      ],
+      "explanation": "ਉਨ੍ਹਾਂ ਦਾ ਜਨਮ 1670 ਵਿੱਚ ਰਾਜੌਰੀ ਵਿਖੇ ਹੋਇਆ ਸੀ। ਉਹ ਬਾਅਦ ਵਿੱਚ ਦੱਖਣ ਵੱਲ ਗਏ।"
+    }
+  },
+  {
+    "id": 155,
+    "ql": 84,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-509"
+    ],
+    "aliases": [
+      "GAP-509"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which gurdwara in Nanded marks the site of Madho Das’s ashram?",
+      "options": [
+        "Shikar Ghat",
+        "Hira Ghat",
+        "Sangat Sahib",
+        "Banda Ghat"
+      ],
+      "explanation": "Banda Ghat stands by the Godavari where Madho Das met Guru Gobind Singh."
+    },
+    "hi": {
+      "stem": "नांदेड़ में माधो दास के आश्रम की जगह कौन सा गुरुद्वारा है?",
+      "options": [
+        "शिकार घाट",
+        "हीरा घाट",
+        "संगत साहिब",
+        "बंदा घाट"
+      ],
+      "explanation": "गोदावरी के किनारे बंदा घाट में माधो दास की भेंट गुरु गोबिंद सिंह जी से हुई थी।"
+    },
+    "pa": {
+      "stem": "ਨਾਂਦੇੜ ਵਿੱਚ ਮਾਧੋ ਦਾਸ ਦੇ ਡੇਰੇ ਵਾਲੀ ਥਾਂ ਕਿਹੜਾ ਗੁਰਦੁਆਰਾ ਹੈ?",
+      "options": [
+        "ਸ਼ਿਕਾਰ ਘਾਟ",
+        "ਹੀਰਾ ਘਾਟ",
+        "ਸੰਗਤ ਸਾਹਿਬ",
+        "ਬੰਦਾ ਘਾਟ"
+      ],
+      "explanation": "ਗੋਦਾਵਰੀ ਕੰਢੇ ਬੰਦਾ ਘਾਟ ਵਿਖੇ ਮਾਧੋ ਦਾਸ ਦੀ ਮੁਲਾਕਾਤ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨਾਲ ਹੋਈ ਸੀ।"
+    }
+  },
+  {
+    "id": 156,
+    "ql": 84,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-510"
+    ],
+    "aliases": [
+      "GAP-510"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who was among the five Sikhs sent from the Deccan with Banda Singh Bahadur in 1708?",
+      "options": [
+        "Baj Singh",
+        "Kapur Singh",
+        "Charat Singh",
+        "Baghel Singh"
+      ],
+      "explanation": "Baj Singh accompanied Banda Singh to Punjab and later fought at Chappar Chiri."
+    },
+    "hi": {
+      "stem": "1708 में बंदा सिंह बहादुर के साथ दक्कन से भेजे गए पाँच सिखों में कौन शामिल थे?",
+      "options": [
+        "बाज सिंह",
+        "कपूर सिंह",
+        "चढ़त सिंह",
+        "बघेल सिंह"
+      ],
+      "explanation": "बाज सिंह बंदा सिंह के साथ पंजाब आए और बाद में चप्पड़चिड़ी में लड़े।"
+    },
+    "pa": {
+      "stem": "1708 ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨਾਲ ਦੱਖਣ ਤੋਂ ਭੇਜੇ ਗਏ ਪੰਜ ਸਿੱਖਾਂ ਵਿੱਚ ਕੌਣ ਸ਼ਾਮਲ ਸਨ?",
+      "options": [
+        "ਬਾਜ ਸਿੰਘ",
+        "ਕਪੂਰ ਸਿੰਘ",
+        "ਚੜ੍ਹਤ ਸਿੰਘ",
+        "ਬਘੇਲ ਸਿੰਘ"
+      ],
+      "explanation": "ਬਾਜ ਸਿੰਘ ਬੰਦਾ ਸਿੰਘ ਨਾਲ ਪੰਜਾਬ ਆਏ ਅਤੇ ਬਾਅਦ ਵਿੱਚ ਚੱਪੜ ਚਿੜੀ ਵਿਖੇ ਲੜੇ।"
+    }
+  },
+  {
+    "id": 107,
+    "ql": 85,
+    "difficulty": "Easy",
+    "sources": [
+      "007"
+    ],
+    "aliases": [
+      "007"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which town north of Delhi did Banda Singh Bahadur attack before advancing on Samana in 1709?",
+      "options": [
+        "Sonipat",
+        "Lahore",
+        "Panipat",
+        "Multan"
+      ],
+      "explanation": "Sonipat was an early target on the route north from Delhi. The attack on Samana followed in November 1709."
+    },
+    "hi": {
+      "stem": "1709 में समाना की ओर बढ़ने से पहले बंदा सिंह बहादुर ने दिल्ली के उत्तर में किस नगर पर हमला किया?",
+      "options": [
+        "सोनीपत",
+        "लाहौर",
+        "पानीपत",
+        "मुल्तान"
+      ],
+      "explanation": "दिल्ली से उत्तर की ओर बढ़ते हुए पहले सोनीपत पर हमला हुआ। इसके बाद नवंबर 1709 में समाना पर चढ़ाई हुई।"
+    },
+    "pa": {
+      "stem": "1709 ਵਿੱਚ ਸਮਾਣੇ ਵੱਲ ਵਧਣ ਤੋਂ ਪਹਿਲਾਂ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਦਿੱਲੀ ਦੇ ਉੱਤਰ ਵੱਲ ਕਿਹੜੇ ਨਗਰ ’ਤੇ ਹਮਲਾ ਕੀਤਾ?",
+      "options": [
+        "ਸੋਨੀਪਤ",
+        "ਲਾਹੌਰ",
+        "ਪਾਣੀਪਤ",
+        "ਮੁਲਤਾਨ"
+      ],
+      "explanation": "ਦਿੱਲੀ ਤੋਂ ਉੱਤਰ ਵੱਲ ਵਧਦਿਆਂ ਪਹਿਲਾਂ ਸੋਨੀਪਤ ’ਤੇ ਹਮਲਾ ਹੋਇਆ। ਇਸ ਤੋਂ ਬਾਅਦ ਨਵੰਬਰ 1709 ਵਿੱਚ ਸਮਾਣੇ ’ਤੇ ਚੜ੍ਹਾਈ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 109,
+    "ql": 85,
+    "difficulty": "Medium",
+    "sources": [
+      "009"
+    ],
+    "aliases": [
+      "009"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who ruled Sadhaura during Banda Singh Bahadur's early campaign?",
+      "options": [
+        "Wazir Khan",
+        "Usman Khan",
+        "Abdus Samad Khan",
+        "Qadam-ud-Din"
+      ],
+      "explanation": "Usman Khan held Sadhaura. The campaign there followed the attack on Kapuri, where Qadam-ud-Din was in charge."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर के प्रारंभिक अभियान के समय सढौरा का शासक कौन था?",
+      "options": [
+        "वजीर खान",
+        "उस्मान खान",
+        "अब्दुस समद खान",
+        "कदम-उद-दीन"
+      ],
+      "explanation": "सढौरा उस्मान खाँ के अधीन था। वहाँ की मुहिम कपूरी पर हमले के बाद हुई, जहाँ क़दमुद्दीन का शासन था।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੀ ਸ਼ੁਰੂਆਤੀ ਮੁਹਿੰਮ ਸਮੇਂ ਸਢੌਰਾ ਦਾ ਹਾਕਮ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਵਜ਼ੀਰ ਖ਼ਾਨ",
+        "ਉਸਮਾਨ ਖ਼ਾਨ",
+        "ਅਬਦੁਸ ਸਮਦ ਖ਼ਾਨ",
+        "ਕਦਮ-ਉਦ-ਦੀਨ"
+      ],
+      "explanation": "ਸਢੌਰਾ ਉਸਮਾਨ ਖ਼ਾਨ ਦੇ ਅਧੀਨ ਸੀ। ਉੱਥੇ ਚੜ੍ਹਾਈ ਕਪੂਰੀ ਉੱਤੇ ਹਮਲੇ ਮਗਰੋਂ ਹੋਈ ਜਿੱਥੇ ਕਦਮੁੱਦੀਨ ਦਾ ਰਾਜ ਸੀ।"
+    }
+  },
+  {
+    "id": 110,
+    "ql": 85,
+    "difficulty": "Medium",
+    "sources": [
+      "010"
+    ],
+    "aliases": [
+      "010"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who ruled Kapuri during Banda Singh Bahadur's campaign?",
+      "options": [
+        "Abdus Samad Khan",
+        "Wazir Khan",
+        "Usman Khan",
+        "Qadam-ud-Din"
+      ],
+      "explanation": "Qadam-ud-Din ruled Kapuri. Usman Khan ruled Sadhaura and Wazir Khan governed Sirhind."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर के अभियान के समय कपूरी का शासक कौन था?",
+      "options": [
+        "अब्दुस समद खाँ",
+        "वजीर खान",
+        "उस्मान खान",
+        "कदम-उद-दीन"
+      ],
+      "explanation": "कपूरी पर कदमुद्दीन का शासन था। सढौरा का शासक उस्मान खान और सरहिंद का सूबेदार वजीर खान था।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੀ ਮੁਹਿੰਮ ਵੇਲੇ ਕਪੂਰੀ ਦਾ ਹਾਕਮ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਅਬਦੁਸ ਸਮਦ ਖ਼ਾਨ",
+        "ਵਜ਼ੀਰ ਖ਼ਾਨ",
+        "ਉਸਮਾਨ ਖ਼ਾਨ",
+        "ਕਦਮ-ਉਦ-ਦੀਨ"
+      ],
+      "explanation": "ਕਪੂਰੀ ਦਾ ਹਾਕਮ ਕਦਮੁੱਦੀਨ ਸੀ। ਸਢੌਰੇ ਦਾ ਹਾਕਮ ਉਸਮਾਨ ਖ਼ਾਨ ਅਤੇ ਸਰਹਿੰਦ ਦਾ ਸੂਬੇਦਾਰ ਵਜ਼ੀਰ ਖ਼ਾਨ ਸੀ।"
+    }
+  },
+  {
+    "id": 144,
+    "ql": 85,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-315"
+    ],
+    "aliases": [
+      "GAP-315"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Whom did Banda Singh Bahadur appoint to administer Samana after its capture?",
+      "options": [
+        "Baj Singh",
+        "Kahan Singh",
+        "Fateh Singh",
+        "Binod Singh"
+      ],
+      "explanation": "Fateh Singh, a commander in Banda Singh’s army, took charge of Samana in 1709."
+    },
+    "hi": {
+      "stem": "समाना जीतने के बाद बंदा सिंह बहादुर ने वहाँ का प्रशासन किसे सौंपा?",
+      "options": [
+        "बाज सिंह",
+        "काहन सिंह",
+        "फतेह सिंह",
+        "बिनोद सिंह"
+      ],
+      "explanation": "1709 में बंदा सिंह बहादुर के सेनापति फतेह सिंह ने समाना का प्रशासन सँभाला।"
+    },
+    "pa": {
+      "stem": "ਸਮਾਣਾ ਜਿੱਤਣ ਮਗਰੋਂ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਉੱਥੋਂ ਦਾ ਪ੍ਰਬੰਧ ਕਿਸ ਨੂੰ ਸੌਂਪਿਆ?",
+      "options": [
+        "ਬਾਜ ਸਿੰਘ",
+        "ਕਾਹਨ ਸਿੰਘ",
+        "ਫ਼ਤਹਿ ਸਿੰਘ",
+        "ਬਿਨੋਦ ਸਿੰਘ"
+      ],
+      "explanation": "1709 ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੇ ਸੈਨਾਪਤੀ ਫ਼ਤਹਿ ਸਿੰਘ ਨੇ ਸਮਾਣੇ ਦਾ ਪ੍ਰਬੰਧ ਸੰਭਾਲਿਆ।"
+    }
+  },
+  {
+    "id": 145,
+    "ql": 85,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-316"
+    ],
+    "aliases": [
+      "GAP-316"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Where did Banda Singh Bahadur campaign to avenge the execution of Pir Buddhu Shah?",
+      "options": [
+        "Samana",
+        "Sadhaura",
+        "Gurdas Nangal",
+        "Sirhind"
+      ],
+      "explanation": "Usman Khan, the faujdar of Sadhaura, had ordered the Pir’s execution."
+    },
+    "hi": {
+      "stem": "पीर बुद्धू शाह की हत्या का बदला लेने के लिए बंदा सिंह बहादुर ने कहाँ हमला किया?",
+      "options": [
+        "समाना",
+        "सढौरा",
+        "गुरदास नंगल",
+        "सरहिंद"
+      ],
+      "explanation": "सढौरा के फौजदार उस्मान खान ने पीर साहिब की हत्या करवाई थी।"
+    },
+    "pa": {
+      "stem": "ਪੀਰ ਬੁੱਧੂ ਸ਼ਾਹ ਦੇ ਕਤਲ ਦਾ ਬਦਲਾ ਲੈਣ ਲਈ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਕਿੱਥੇ ਹਮਲਾ ਕੀਤਾ?",
+      "options": [
+        "ਸਮਾਣਾ",
+        "ਸਢੌਰਾ",
+        "ਗੁਰਦਾਸ ਨੰਗਲ",
+        "ਸਰਹਿੰਦ"
+      ],
+      "explanation": "ਸਢੌਰੇ ਦੇ ਫ਼ੌਜਦਾਰ ਉਸਮਾਨ ਖ਼ਾਨ ਨੇ ਪੀਰ ਸਾਹਿਬ ਦਾ ਕਤਲ ਕਰਵਾਇਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 157,
+    "ql": 85,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-511"
+    ],
+    "aliases": [
+      "GAP-511"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which town attacked by Banda Singh in 1709 was the home of the executioners of Guru Tegh Bahadur and the younger Sahibzadas?",
+      "options": [
+        "Sadhaura",
+        "Sirhind",
+        "Kapuri",
+        "Samana"
+      ],
+      "explanation": "The executioners came from Samana. The executions took place in Delhi and Sirhind respectively."
+    },
+    "hi": {
+      "stem": "1709 में बंदा सिंह ने किस नगर पर हमला किया जहाँ से गुरु तेग बहादुर जी और छोटे साहिबजादों के जल्लाद आए थे?",
+      "options": [
+        "सढ़ौरा",
+        "सरहिंद",
+        "कपूरी",
+        "समाना"
+      ],
+      "explanation": "जल्लाद समाना के थे। शहादतें क्रमशः दिल्ली और सरहिंद में हुईं।"
+    },
+    "pa": {
+      "stem": "1709 ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਨੇ ਕਿਹੜੇ ਸ਼ਹਿਰ ਉੱਤੇ ਹਮਲਾ ਕੀਤਾ ਜਿੱਥੋਂ ਗੁਰੂ ਤੇਗ ਬਹਾਦਰ ਜੀ ਅਤੇ ਛੋਟੇ ਸਾਹਿਬਜ਼ਾਦਿਆਂ ਦੇ ਜੱਲਾਦ ਆਏ ਸਨ?",
+      "options": [
+        "ਸਢੌਰਾ",
+        "ਸਰਹਿੰਦ",
+        "ਕਪੂਰੀ",
+        "ਸਮਾਣਾ"
+      ],
+      "explanation": "ਜੱਲਾਦ ਸਮਾਣੇ ਦੇ ਸਨ। ਸ਼ਹੀਦੀਆਂ ਕ੍ਰਮਵਾਰ ਦਿੱਲੀ ਅਤੇ ਸਰਹਿੰਦ ਵਿੱਚ ਹੋਈਆਂ।"
+    }
+  },
+  {
+    "id": 112,
+    "ql": 86,
+    "difficulty": "Hard",
+    "sources": [
+      "012"
+    ],
+    "aliases": [
+      "012"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "What is the victory tower at Chappar Chiri called?",
+      "options": [
+        "Fateh Burj",
+        "Vijay Stambh",
+        "Thanda Burj",
+        "Qutb Minar"
+      ],
+      "explanation": "Fateh Burj commemorates the Sikh victory over Wazir Khan in 1710. The tower at Chappar Chiri was inaugurated in 2011."
+    },
+    "hi": {
+      "stem": "चप्पड़चिड़ी में बने विजय स्तंभ का नाम क्या है?",
+      "options": [
+        "फतेह बुर्ज",
+        "विजय स्तंभ",
+        "ठंडा बुर्ज",
+        "कुतुब मीनार"
+      ],
+      "explanation": "फ़तेह बुर्ज 1710 में वज़ीर खाँ पर सिखों की जीत का स्मारक है। चप्पड़ चिड़ी में इसका उद्घाटन 2011 में हुआ।"
+    },
+    "pa": {
+      "stem": "ਚੱਪੜ ਚਿੜੀ ਵਿੱਚ ਬਣੇ ਜਿੱਤ ਦੇ ਬੁਰਜ ਦਾ ਨਾਂ ਕੀ ਹੈ?",
+      "options": [
+        "ਫ਼ਤਹਿ ਬੁਰਜ",
+        "ਜਿੱਤ ਥੰਮ੍ਹ",
+        "ਠੰਢਾ ਬੁਰਜ",
+        "ਕੁਤਬ ਮੀਨਾਰ"
+      ],
+      "explanation": "ਫ਼ਤਹਿ ਬੁਰਜ 1710 ਵਿੱਚ ਵਜ਼ੀਰ ਖ਼ਾਨ ਉੱਤੇ ਸਿੱਖਾਂ ਦੀ ਜਿੱਤ ਦੀ ਯਾਦਗਾਰ ਹੈ। ਚੱਪੜ ਚਿੜੀ ਵਿਖੇ ਇਸ ਦਾ ਉਦਘਾਟਨ 2011 ਵਿੱਚ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 113,
+    "ql": 86,
+    "difficulty": "Easy",
+    "sources": [
+      "013"
+    ],
+    "aliases": [
+      "013",
+      "015"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Who was the governor of Sirhind when Banda Singh Bahadur advanced against it?",
+      "options": [
+        "Usman Khan",
+        "Abdus Samad Khan",
+        "Wazir Khan",
+        "Qadam-ud-Din"
+      ],
+      "explanation": "Wazir Khan was the Mughal faujdar of Sirhind. He marched out to confront Banda Singh Bahadur at Chappar Chiri."
+    },
+    "hi": {
+      "stem": "जब बंदा सिंह बहादुर ने सरहिंद की ओर अभियान किया, तब वहाँ का सूबेदार कौन था?",
+      "options": [
+        "उस्मान खान",
+        "अब्दुस समद खान",
+        "वजीर खान",
+        "क़दमुद्दीन"
+      ],
+      "explanation": "वज़ीर खाँ सरहिंद का मुग़ल फ़ौजदार था। वह बंदा सिंह बहादुर का सामना करने चप्पड़ चिड़ी पहुँचा।"
+    },
+    "pa": {
+      "stem": "ਜਦੋਂ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਸਰਹਿੰਦ ਵੱਲ ਮੁਹਿੰਮ ਚਲਾਈ, ਉਸ ਵੇਲੇ ਉੱਥੇ ਦਾ ਸੂਬੇਦਾਰ ਕੌਣ ਸੀ?",
+      "options": [
+        "ਉਸਮਾਨ ਖ਼ਾਨ",
+        "ਅਬਦੁਸ ਸਮਦ ਖ਼ਾਨ",
+        "ਵਜ਼ੀਰ ਖ਼ਾਨ",
+        "ਕਦਮੁੱਦੀਨ"
+      ],
+      "explanation": "ਵਜ਼ੀਰ ਖ਼ਾਨ ਸਰਹਿੰਦ ਦਾ ਮੁਗ਼ਲ ਫ਼ੌਜਦਾਰ ਸੀ। ਉਹ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦਾ ਮੁਕਾਬਲਾ ਕਰਨ ਚੱਪੜ ਚਿੜੀ ਪਹੁੰਚਿਆ।"
+    }
+  },
+  {
+    "id": 116,
+    "ql": 86,
+    "difficulty": "Medium",
+    "sources": [
+      "016"
+    ],
+    "aliases": [
+      "016",
+      "018"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What happened to Wazir Khan at the Battle of Chappar Chiri?",
+      "options": [
+        "He was taken prisoner.",
+        "He died in combat.",
+        "He surrendered Sirhind by treaty.",
+        "He withdrew to Lahore."
+      ],
+      "explanation": "Wazir Khan, the governor of Sirhind, was killed at Chappar Chiri in 1710. The capture of Sirhind followed."
+    },
+    "hi": {
+      "stem": "चप्पड़ चिड़ी के युद्ध में वजीर खान के साथ क्या हुआ?",
+      "options": [
+        "वह बंदी बना लिया गया।",
+        "वह युद्ध में मारा गया।",
+        "उसने संधि करके सरहिंद सौंप दिया।",
+        "वह लाहौर लौट गया।"
+      ],
+      "explanation": "सरहिंद का सूबेदार वजीर खान 1710 में चप्पड़ चिड़ी की लड़ाई में मारा गया। इसके बाद सरहिंद पर बंदा सिंह बहादुर का अधिकार हुआ।"
+    },
+    "pa": {
+      "stem": "ਚੱਪੜ ਚਿੜੀ ਦੀ ਲੜਾਈ ਵਿੱਚ ਵਜ਼ੀਰ ਖ਼ਾਨ ਨਾਲ ਕੀ ਹੋਇਆ?",
+      "options": [
+        "ਉਸ ਨੂੰ ਕੈਦ ਕਰ ਲਿਆ ਗਿਆ।",
+        "ਉਹ ਲੜਾਈ ਵਿੱਚ ਮਾਰਿਆ ਗਿਆ।",
+        "ਉਸ ਨੇ ਸਮਝੌਤਾ ਕਰ ਕੇ ਸਰਹਿੰਦ ਸੌਂਪ ਦਿੱਤਾ।",
+        "ਉਹ ਲਾਹੌਰ ਪਰਤ ਗਿਆ।"
+      ],
+      "explanation": "ਸਰਹਿੰਦ ਦਾ ਸੂਬੇਦਾਰ ਵਜ਼ੀਰ ਖ਼ਾਨ 1710 ਵਿੱਚ ਚੱਪੜ ਚਿੜੀ ਦੀ ਲੜਾਈ ਵਿੱਚ ਮਾਰਿਆ ਗਿਆ। ਇਸ ਤੋਂ ਬਾਅਦ ਸਰਹਿੰਦ ਉੱਤੇ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦਾ ਕਬਜ਼ਾ ਹੋਇਆ।"
+    }
+  },
+  {
+    "id": 117,
+    "ql": 86,
+    "difficulty": "Medium",
+    "sources": [
+      "017"
+    ],
+    "aliases": [
+      "017"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "According to The Encyclopaedia of Sikhism, when did the Sikhs take Sirhind after the Battle of Chappar Chiri?",
+      "options": [
+        "12 May 1710",
+        "10 May 1710",
+        "16 May 1710",
+        "14 May 1710"
+      ],
+      "explanation": "The battle took place on 12 May 1710. Sirhind fell two days later, on 14 May."
+    },
+    "hi": {
+      "stem": "सिख धर्म विश्वकोश के अनुसार चप्पड़ चिड़ी की लड़ाई के बाद सिखों ने सरहिंद पर कब अधिकार किया?",
+      "options": [
+        "12 मई 1710",
+        "10 मई 1710",
+        "16 मई 1710",
+        "14 मई 1710"
+      ],
+      "explanation": "लड़ाई 12 मई 1710 को हुई। दो दिन बाद 14 मई को सरहिंद पर सिखों का अधिकार हो गया।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਧਰਮ ਵਿਸ਼ਵਕੋਸ਼ ਅਨੁਸਾਰ ਚੱਪੜ ਚਿੜੀ ਦੀ ਲੜਾਈ ਪਿੱਛੋਂ ਸਿੱਖਾਂ ਨੇ ਸਰਹਿੰਦ ਕਦੋਂ ਜਿੱਤਿਆ?",
+      "options": [
+        "12 ਮਈ 1710",
+        "10 ਮਈ 1710",
+        "16 ਮਈ 1710",
+        "14 ਮਈ 1710"
+      ],
+      "explanation": "ਲੜਾਈ 12 ਮਈ 1710 ਨੂੰ ਹੋਈ। ਦੋ ਦਿਨਾਂ ਮਗਰੋਂ 14 ਮਈ ਨੂੰ ਸਿੱਖਾਂ ਨੇ ਸਰਹਿੰਦ ਜਿੱਤ ਲਿਆ।"
+    }
+  },
+  {
+    "id": 124,
+    "ql": 86,
+    "difficulty": "Hard",
+    "sources": [
+      "024"
+    ],
+    "aliases": [
+      "024"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Chappar Chiri, where Wazir Khan was defeated, is in which present-day district?",
+      "options": [
+        "SAS Nagar (Mohali)",
+        "Fatehgarh Sahib",
+        "Patiala",
+        "Rupnagar"
+      ],
+      "explanation": "Chappar Chiri lies in Sahibzada Ajit Singh Nagar district near Mohali. Sirhind, the objective of the campaign, is in Fatehgarh Sahib district."
+    },
+    "hi": {
+      "stem": "चप्पड़चिड़ी, जहाँ वजीर खान की हार हुई, आज किस जिले में है?",
+      "options": [
+        "एसएएस नगर (मोहाली)",
+        "फतेहगढ़ साहिब",
+        "पटियाला",
+        "रूपनगर"
+      ],
+      "explanation": "चप्पड़ चिड़ी मोहाली के पास साहिबज़ादा अजीत सिंह नगर ज़िले में है। अभियान का लक्ष्य सरहिंद आज फ़तेहगढ़ साहिब ज़िले में है।"
+    },
+    "pa": {
+      "stem": "ਚੱਪੜ ਚਿੜੀ, ਜਿੱਥੇ ਵਜ਼ੀਰ ਖ਼ਾਨ ਹਾਰਿਆ, ਅੱਜ ਕਿਹੜੇ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ?",
+      "options": [
+        "ਐੱਸ.ਏ.ਐੱਸ. ਨਗਰ (ਮੋਹਾਲੀ)",
+        "ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ",
+        "ਪਟਿਆਲਾ",
+        "ਰੂਪਨਗਰ"
+      ],
+      "explanation": "ਚੱਪੜ ਚਿੜੀ ਮੁਹਾਲੀ ਨੇੜੇ ਸਾਹਿਬਜ਼ਾਦਾ ਅਜੀਤ ਸਿੰਘ ਨਗਰ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ। ਮੁਹਿੰਮ ਦਾ ਨਿਸ਼ਾਨਾ ਸਰਹਿੰਦ ਅੱਜ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ ਜ਼ਿਲ੍ਹੇ ਵਿੱਚ ਹੈ।"
+    }
+  },
+  {
+    "id": 146,
+    "ql": 86,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-317"
+    ],
+    "aliases": [
+      "GAP-317",
+      "014"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "On which date in 1710 was the Battle of Chappar Chiri fought?",
+      "options": [
+        "12 June",
+        "12 April",
+        "12 May",
+        "12 March"
+      ],
+      "explanation": "The victory on 12 May 1710 opened the way to Sirhind."
+    },
+    "hi": {
+      "stem": "1710 में चप्पड़चिड़ी की लड़ाई किस तारीख को हुई थी?",
+      "options": [
+        "12 जून",
+        "12 अप्रैल",
+        "12 मई",
+        "12 मार्च"
+      ],
+      "explanation": "12 मई 1710 की जीत से सरहिंद का रास्ता खुल गया।"
+    },
+    "pa": {
+      "stem": "1710 ਵਿੱਚ ਚੱਪੜ ਚਿੜੀ ਦੀ ਲੜਾਈ ਕਿਹੜੀ ਤਾਰੀਖ਼ ਨੂੰ ਹੋਈ ਸੀ?",
+      "options": [
+        "12 ਜੂਨ",
+        "12 ਅਪਰੈਲ",
+        "12 ਮਈ",
+        "12 ਮਾਰਚ"
+      ],
+      "explanation": "12 ਮਈ 1710 ਦੀ ਜਿੱਤ ਨਾਲ ਸਰਹਿੰਦ ਦਾ ਰਾਹ ਖੁੱਲ੍ਹ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 151,
+    "ql": 86,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-355"
+    ],
+    "aliases": [
+      "GAP-355"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Who commanded the right wing of Banda Singh Bahadur’s army at Chappar Chiri?",
+      "options": [
+        "Fateh Singh",
+        "Kahan Singh",
+        "Binod Singh",
+        "Baj Singh"
+      ],
+      "explanation": "Baj Singh led the right wing and confronted Wazir Khan in battle."
+    },
+    "hi": {
+      "stem": "चप्पड़चिड़ी की लड़ाई में बंदा सिंह बहादुर की सेना के दाएँ हिस्से की कमान किसके पास थी?",
+      "options": [
+        "फतेह सिंह",
+        "काहन सिंह",
+        "बिनोद सिंह",
+        "बाज सिंह"
+      ],
+      "explanation": "बाज सिंह ने दाएँ हिस्से की अगुआई की और युद्ध में वजीर खान का सामना किया।"
+    },
+    "pa": {
+      "stem": "ਚੱਪੜ ਚਿੜੀ ਦੀ ਲੜਾਈ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੀ ਫ਼ੌਜ ਦੇ ਸੱਜੇ ਪਾਸੇ ਦੀ ਕਮਾਨ ਕਿਸ ਕੋਲ ਸੀ?",
+      "options": [
+        "ਫ਼ਤਹਿ ਸਿੰਘ",
+        "ਕਾਹਨ ਸਿੰਘ",
+        "ਬਿਨੋਦ ਸਿੰਘ",
+        "ਬਾਜ ਸਿੰਘ"
+      ],
+      "explanation": "ਬਾਜ ਸਿੰਘ ਨੇ ਸੱਜੇ ਪਾਸੇ ਦੀ ਅਗਵਾਈ ਕੀਤੀ ਅਤੇ ਲੜਾਈ ਵਿੱਚ ਵਜ਼ੀਰ ਖ਼ਾਨ ਦਾ ਸਾਹਮਣਾ ਕੀਤਾ।"
+    }
+  },
+  {
+    "id": 158,
+    "ql": 86,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-512"
+    ],
+    "aliases": [
+      "GAP-512"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who led the Malerkotla contingent in Wazir Khan’s army at Chappar Chiri?",
+      "options": [
+        "Zakariya Khan",
+        "Sher Muhammad Khan",
+        "Usman Khan",
+        "Abdus Samad Khan"
+      ],
+      "explanation": "Nawab Sher Muhammad Khan of Malerkotla was killed in this battle in 1710."
+    },
+    "hi": {
+      "stem": "चप्पड़चिड़ी में वजीर खान की सेना में मलेरकोटला की टुकड़ी का नेतृत्व किसने किया?",
+      "options": [
+        "जकरिया खान",
+        "शेर मुहम्मद खान",
+        "उसमान खान",
+        "अब्दुस समद खान"
+      ],
+      "explanation": "मलेरकोटला के नवाब शेर मुहम्मद खान 1710 की इस लड़ाई में मारे गए।"
+    },
+    "pa": {
+      "stem": "ਚੱਪੜ ਚਿੜੀ ਵਿੱਚ ਵਜ਼ੀਰ ਖ਼ਾਨ ਦੀ ਫ਼ੌਜ ਵਿੱਚ ਮਾਲੇਰਕੋਟਲੇ ਦੀ ਟੁਕੜੀ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਜ਼ਕਰੀਆ ਖ਼ਾਨ",
+        "ਸ਼ੇਰ ਮੁਹੰਮਦ ਖ਼ਾਨ",
+        "ਉਸਮਾਨ ਖ਼ਾਨ",
+        "ਅਬਦੁਸ ਸਮਦ ਖ਼ਾਨ"
+      ],
+      "explanation": "ਮਾਲੇਰਕੋਟਲੇ ਦੇ ਨਵਾਬ ਸ਼ੇਰ ਮੁਹੰਮਦ ਖ਼ਾਨ 1710 ਦੀ ਇਸ ਲੜਾਈ ਵਿੱਚ ਮਾਰੇ ਗਏ।"
+    }
+  },
+  {
+    "id": 159,
+    "ql": 86,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-513"
+    ],
+    "aliases": [
+      "GAP-513"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who became governor and deputy governor of Sirhind respectively after its capture by Banda Singh Bahadur?",
+      "options": [
+        "Baj Singh and Ali Singh",
+        "Fateh Singh and Binod Singh",
+        "Baj Singh and Fateh Singh",
+        "Ali Singh and Baj Singh"
+      ],
+      "explanation": "Baj Singh took charge of Sirhind with Ali Singh as his deputy. Fateh Singh administered Samana."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर की सरहिंद विजय के बाद वहाँ के सूबेदार और नायब सूबेदार क्रमशः कौन बने?",
+      "options": [
+        "बाज सिंह और अली सिंह",
+        "फतेह सिंह और बिनोद सिंह",
+        "बाज सिंह और फतेह सिंह",
+        "अली सिंह और बाज सिंह"
+      ],
+      "explanation": "सरहिंद का प्रबंध बाज सिंह को मिला और अली सिंह उनके नायब बने। फतेह सिंह ने समाना सँभाला।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੀ ਸਰਹਿੰਦ ਜਿੱਤ ਮਗਰੋਂ ਉੱਥੇ ਸੂਬੇਦਾਰ ਅਤੇ ਨਾਇਬ ਸੂਬੇਦਾਰ ਕ੍ਰਮਵਾਰ ਕੌਣ ਬਣੇ?",
+      "options": [
+        "ਬਾਜ ਸਿੰਘ ਅਤੇ ਅਲੀ ਸਿੰਘ",
+        "ਫ਼ਤਿਹ ਸਿੰਘ ਅਤੇ ਬਿਨੋਦ ਸਿੰਘ",
+        "ਬਾਜ ਸਿੰਘ ਅਤੇ ਫ਼ਤਿਹ ਸਿੰਘ",
+        "ਅਲੀ ਸਿੰਘ ਅਤੇ ਬਾਜ ਸਿੰਘ"
+      ],
+      "explanation": "ਸਰਹਿੰਦ ਦਾ ਪ੍ਰਬੰਧ ਬਾਜ ਸਿੰਘ ਨੂੰ ਮਿਲਿਆ ਅਤੇ ਅਲੀ ਸਿੰਘ ਉਨ੍ਹਾਂ ਦੇ ਨਾਇਬ ਬਣੇ। ਫ਼ਤਿਹ ਸਿੰਘ ਨੇ ਸਮਾਣਾ ਸੰਭਾਲਿਆ।"
+    }
+  },
+  {
+    "id": 119,
+    "ql": 87,
+    "difficulty": "Easy",
+    "sources": [
+      "019"
+    ],
+    "aliases": [
+      "019"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "What was the capital of Banda Singh Bahadur?",
+      "options": [
+        "Sirhind",
+        "Amritsar",
+        "Lohgarh",
+        "Samana"
+      ],
+      "explanation": "Banda Singh Bahadur made Lohgarh his capital. Sirhind was the town his forces captured after the battle of Chappar Chiri."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर की राजधानी क्या थी?",
+      "options": [
+        "सरहिंद",
+        "अमृतसर",
+        "लोहगढ़",
+        "समाना"
+      ],
+      "explanation": "बंदा सिंह बहादुर ने लोहगढ़ को अपनी राजधानी बनाया। सरहिंद वह नगर था जिसे उन्होंने चप्पड़ चिड़ी की जीत के बाद जीता।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੀ ਰਾਜਧਾਨੀ ਕਿਹੜੀ ਸੀ?",
+      "options": [
+        "ਸਰਹਿੰਦ",
+        "ਅੰਮ੍ਰਿਤਸਰ",
+        "ਲੋਹਗੜ੍ਹ",
+        "ਸਮਾਣਾ"
+      ],
+      "explanation": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਲੋਹਗੜ੍ਹ ਨੂੰ ਆਪਣੀ ਰਾਜਧਾਨੀ ਬਣਾਇਆ। ਸਰਹਿੰਦ ਉਹ ਸ਼ਹਿਰ ਸੀ ਜੋ ਉਨ੍ਹਾਂ ਨੇ ਚੱਪੜ ਚਿੜੀ ਦੀ ਜਿੱਤ ਮਗਰੋਂ ਜਿੱਤਿਆ।"
+    }
+  },
+  {
+    "id": 120,
+    "ql": 87,
+    "difficulty": "Easy",
+    "sources": [
+      "020"
+    ],
+    "aliases": [
+      "020"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Sikh leader issued coins after the conquest of Sirhind and made Lohgarh his capital?",
+      "options": [
+        "Maharaja Ranjit Singh",
+        "Nawab Kapur Singh",
+        "Baba Ala Singh",
+        "Banda Singh Bahadur"
+      ],
+      "explanation": "Banda Singh Bahadur made Lohgarh his capital. Issuing coins was a way of asserting the authority of his new administration."
+    },
+    "hi": {
+      "stem": "सरहिंद विजय के बाद किस सिख नेता ने सिक्के जारी किए और लोहगढ़ को राजधानी बनाया?",
+      "options": [
+        "महाराजा रणजीत सिंह",
+        "नवाब कपूर सिंह",
+        "बाबा आला सिंह",
+        "बंदा सिंह बहादुर"
+      ],
+      "explanation": "बंदा सिंह बहादुर ने लोहगढ़ को राजधानी बनाया। सिक्के जारी करना उनके नए शासन की सत्ता का प्रतीक था।"
+    },
+    "pa": {
+      "stem": "ਸਰਹਿੰਦ ਦੀ ਜਿੱਤ ਮਗਰੋਂ ਕਿਹੜੇ ਸਿੱਖ ਆਗੂ ਨੇ ਸਿੱਕੇ ਜਾਰੀ ਕੀਤੇ ਅਤੇ ਲੋਹਗੜ੍ਹ ਨੂੰ ਰਾਜਧਾਨੀ ਬਣਾਇਆ?",
+      "options": [
+        "ਮਹਾਰਾਜਾ ਰਣਜੀਤ ਸਿੰਘ",
+        "ਨਵਾਬ ਕਪੂਰ ਸਿੰਘ",
+        "ਬਾਬਾ ਆਲਾ ਸਿੰਘ",
+        "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ"
+      ],
+      "explanation": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਲੋਹਗੜ੍ਹ ਨੂੰ ਰਾਜਧਾਨੀ ਬਣਾਇਆ। ਸਿੱਕੇ ਜਾਰੀ ਕਰਨਾ ਉਨ੍ਹਾਂ ਦੇ ਨਵੇਂ ਰਾਜ ਦੀ ਸੱਤਾ ਦਾ ਪ੍ਰਤੀਕ ਸੀ।"
+    }
+  },
+  {
+    "id": 121,
+    "ql": 87,
+    "difficulty": "Medium",
+    "sources": [
+      "021"
+    ],
+    "aliases": [
+      "021"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "In whose names did Banda Singh Bahadur issue his coins?",
+      "options": [
+        "Guru Nanak Dev and Guru Gobind Singh",
+        "Bahadur Shah I and Farrukhsiyar",
+        "Guru Arjan Dev and Guru Hargobind",
+        "Banda Singh Bahadur and Wazir Khan"
+      ],
+      "explanation": "Banda Singh Bahadur's coins honoured Guru Nanak Dev and Guru Gobind Singh, the first and tenth Sikh Gurus."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर ने अपने सिक्के किनके नाम पर जारी किए?",
+      "options": [
+        "गुरु नानक देव और गुरु गोबिंद सिंह",
+        "बहादुर शाह प्रथम और फर्रुखसियर",
+        "गुरु अर्जन देव और गुरु हरगोबिंद",
+        "बंदा सिंह बहादुर और वजीर खान"
+      ],
+      "explanation": "बंदा सिंह बहादुर के सिक्कों पर पहले गुरु नानक देव जी और दसवें गुरु गोबिंद सिंह जी के नाम का उल्लेख था।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੇ ਜਾਰੀ ਕੀਤੇ ਸਿੱਕਿਆਂ ਉੱਤੇ ਕਿਹੜੇ ਦੋ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੇ ਨਾਂ ਦਰਜ ਸਨ?",
+      "options": [
+        "ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਅਤੇ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ",
+        "ਬਹਾਦਰ ਸ਼ਾਹ ਪਹਿਲਾ ਅਤੇ ਫ਼ਰੁਖ਼ਸੀਅਰ",
+        "ਗੁਰੂ ਅਰਜਨ ਦੇਵ ਅਤੇ ਗੁਰੂ ਹਰਿਗੋਬਿੰਦ",
+        "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਅਤੇ ਵਜ਼ੀਰ ਖ਼ਾਨ"
+      ],
+      "explanation": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੇ ਸਿੱਕਿਆਂ ਉੱਤੇ ਪਹਿਲੇ ਗੁਰੂ ਨਾਨਕ ਦੇਵ ਜੀ ਅਤੇ ਦਸਵੇਂ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੇ ਨਾਂ ਦਾ ਜ਼ਿਕਰ ਸੀ।"
+    }
+  },
+  {
+    "id": 123,
+    "ql": 87,
+    "difficulty": "Medium",
+    "sources": [
+      "023"
+    ],
+    "aliases": [
+      "023",
+      "022"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "According to The Encyclopaedia of Sikhism, who gained ownership rights when Banda Singh Bahadur curtailed zamindari in areas under his control?",
+      "options": [
+        "Military commanders",
+        "Revenue contractors",
+        "Cultivators",
+        "Village accountants"
+      ],
+      "explanation": "The account credits Banda Singh with shifting ownership from intermediaries to those who cultivated the soil. The change concerned rights over land, beyond a reduction in revenue."
+    },
+    "hi": {
+      "stem": "सिख धर्म विश्वकोश के अनुसार बंदा सिंह बहादुर ने अपने अधीन क्षेत्रों में ज़मींदारी पर अंकुश लगाकर किसे भूमि का मालिकाना हक दिया?",
+      "options": [
+        "सैन्य अधिकारियों को",
+        "लगान के ठेकेदारों को",
+        "खेत जोतने वाले किसानों को",
+        "गाँव के पटवारियों को"
+      ],
+      "explanation": "इस विवरण के अनुसार ज़मीन का मालिकाना हक बिचौलियों से उसे जोतने वाले किसानों को मिला। बदलाव लगान की दर से आगे बढ़कर भूमि के अधिकार से जुड़ा था।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਧਰਮ ਵਿਸ਼ਵਕੋਸ਼ ਅਨੁਸਾਰ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਆਪਣੇ ਅਧੀਨ ਇਲਾਕਿਆਂ ਵਿੱਚ ਜ਼ਿਮੀਂਦਾਰੀ ਨੂੰ ਠੱਲ੍ਹ ਪਾ ਕੇ ਕਿਸ ਨੂੰ ਜ਼ਮੀਨ ਦੇ ਮਾਲਕੀ ਹੱਕ ਦਿੱਤੇ?",
+      "options": [
+        "ਫ਼ੌਜੀ ਅਫ਼ਸਰਾਂ ਨੂੰ",
+        "ਮਾਲੀਆ ਉਗਰਾਹੁਣ ਵਾਲੇ ਠੇਕੇਦਾਰਾਂ ਨੂੰ",
+        "ਜ਼ਮੀਨ ਵਾਹੁਣ ਵਾਲੇ ਕਿਸਾਨਾਂ ਨੂੰ",
+        "ਪਿੰਡਾਂ ਦੇ ਪਟਵਾਰੀਆਂ ਨੂੰ"
+      ],
+      "explanation": "ਇਸ ਬਿਰਤਾਂਤ ਅਨੁਸਾਰ ਜ਼ਮੀਨ ਦੇ ਮਾਲਕੀ ਹੱਕ ਵਿਚੋਲਿਆਂ ਤੋਂ ਜ਼ਮੀਨ ਵਾਹੁਣ ਵਾਲੇ ਕਿਸਾਨਾਂ ਨੂੰ ਮਿਲੇ। ਇਹ ਤਬਦੀਲੀ ਲਗਾਨ ਦੀ ਦਰ ਤੋਂ ਅੱਗੇ ਜ਼ਮੀਨ ਦੀ ਮਾਲਕੀ ਤੱਕ ਸੀ।"
+    }
+  },
+  {
+    "id": 160,
+    "ql": 87,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-514"
+    ],
+    "aliases": [
+      "GAP-514"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "After the victories at Sadhaura and Sirhind, Banda Singh controlled much of the tract between which two rivers?",
+      "options": [
+        "Ravi and Chenab",
+        "Yamuna and Sutlej",
+        "Sutlej and Beas",
+        "Beas and Ravi"
+      ],
+      "explanation": "The victories of 1710 extended his power across much of the plain between the Yamuna and the Sutlej."
+    },
+    "hi": {
+      "stem": "सढ़ौरा और सरहिंद की जीत के बाद किन दो नदियों के बीच के बड़े हिस्से पर बंदा सिंह का अधिकार हुआ?",
+      "options": [
+        "रावी और चिनाब",
+        "यमुना और सतलुज",
+        "सतलुज और ब्यास",
+        "ब्यास और रावी"
+      ],
+      "explanation": "1710 की इन जीतों से यमुना और सतलुज के बीच के बड़े मैदानी क्षेत्र में उनका राज फैल गया।"
+    },
+    "pa": {
+      "stem": "ਸਢੌਰੇ ਅਤੇ ਸਰਹਿੰਦ ਦੀ ਜਿੱਤ ਮਗਰੋਂ ਕਿਹੜੇ ਦੋ ਦਰਿਆਵਾਂ ਵਿਚਲੇ ਵੱਡੇ ਇਲਾਕੇ ਉੱਤੇ ਬੰਦਾ ਸਿੰਘ ਦਾ ਕਬਜ਼ਾ ਹੋਇਆ?",
+      "options": [
+        "ਰਾਵੀ ਅਤੇ ਝਨਾਂ",
+        "ਜਮੁਨਾ ਅਤੇ ਸਤਲੁਜ",
+        "ਸਤਲੁਜ ਅਤੇ ਬਿਆਸ",
+        "ਬਿਆਸ ਅਤੇ ਰਾਵੀ"
+      ],
+      "explanation": "1710 ਦੀਆਂ ਇਨ੍ਹਾਂ ਜਿੱਤਾਂ ਨਾਲ ਜਮੁਨਾ ਅਤੇ ਸਤਲੁਜ ਵਿਚਲੇ ਵੱਡੇ ਮੈਦਾਨੀ ਇਲਾਕੇ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦਾ ਰਾਜ ਫੈਲ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 161,
+    "ql": 87,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-515"
+    ],
+    "aliases": [
+      "GAP-515"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "During whose reign was the fort later called Lohgarh by Banda Singh originally built by Mukhlis Khan?",
+      "options": [
+        "Akbar",
+        "Bahadur Shah I",
+        "Aurangzeb",
+        "Shah Jahan"
+      ],
+      "explanation": "Mukhlis Khan built the fort in the Shivalik foothills during Shah Jahan’s reign. Banda Singh later made it his headquarters."
+    },
+    "hi": {
+      "stem": "मुखलिस खान ने किसके शासन में वह किला बनवाया था जिसे बाद में बंदा सिंह ने लोहगढ़ नाम दिया?",
+      "options": [
+        "अकबर",
+        "बहादुर शाह प्रथम",
+        "औरंगजेब",
+        "शाहजहाँ"
+      ],
+      "explanation": "मुखलिस खान ने शाहजहाँ के समय शिवालिक की तलहटी में यह किला बनवाया। बाद में बंदा सिंह ने इसे अपना मुख्य केंद्र बनाया।"
+    },
+    "pa": {
+      "stem": "ਮੁਖ਼ਲਿਸ ਖ਼ਾਨ ਨੇ ਕਿਸ ਦੇ ਰਾਜ ਵੇਲੇ ਉਹ ਕਿਲ੍ਹਾ ਬਣਵਾਇਆ ਸੀ ਜਿਸ ਦਾ ਨਾਂ ਬਾਅਦ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਨੇ ਲੋਹਗੜ੍ਹ ਰੱਖਿਆ?",
+      "options": [
+        "ਅਕਬਰ",
+        "ਬਹਾਦਰ ਸ਼ਾਹ ਪਹਿਲਾ",
+        "ਔਰੰਗਜ਼ੇਬ",
+        "ਸ਼ਾਹ ਜਹਾਨ"
+      ],
+      "explanation": "ਮੁਖ਼ਲਿਸ ਖ਼ਾਨ ਨੇ ਸ਼ਾਹ ਜਹਾਨ ਵੇਲੇ ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਇਹ ਕਿਲ੍ਹਾ ਬਣਵਾਇਆ। ਬਾਅਦ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਨੇ ਇਸ ਨੂੰ ਆਪਣਾ ਮੁੱਖ ਕੇਂਦਰ ਬਣਾਇਆ।"
+    }
+  },
+  {
+    "id": 162,
+    "ql": 87,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-516"
+    ],
+    "aliases": [
+      "GAP-516"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which objects do the words Deg and Tegh on Banda Singh Bahadur’s seal literally denote, respectively?",
+      "options": [
+        "Cauldron and sword",
+        "Standard and cauldron",
+        "Sword and shield",
+        "Drum and standard"
+      ],
+      "explanation": "Deg refers to the cauldron of the community kitchen, a symbol of sharing. Tegh means sword and represents the martial power of the Khalsa."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर की मुहर पर लिखे देग और तेग शब्दों का शाब्दिक अर्थ क्रमशः क्या है?",
+      "options": [
+        "बड़ा बर्तन और तलवार",
+        "ध्वज और बड़ा बर्तन",
+        "तलवार और ढाल",
+        "नगाड़ा और ध्वज"
+      ],
+      "explanation": "देग लंगर के बड़े बर्तन को कहते हैं जो बाँटकर खाने का प्रतीक है। तेग का अर्थ तलवार है जो खालसा की सैन्य शक्ति दर्शाती है।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੀ ਮੋਹਰ ਉੱਤੇ ਲਿਖੇ ਦੇਗ ਤੇ ਤੇਗ ਸ਼ਬਦਾਂ ਦੇ ਸ਼ਾਬਦਿਕ ਅਰਥ ਕ੍ਰਮਵਾਰ ਕੀ ਹਨ?",
+      "options": [
+        "ਵੱਡਾ ਭਾਂਡਾ ਤੇ ਤਲਵਾਰ",
+        "ਝੰਡਾ ਤੇ ਵੱਡਾ ਭਾਂਡਾ",
+        "ਤਲਵਾਰ ਤੇ ਢਾਲ",
+        "ਨਗਾਰਾ ਤੇ ਝੰਡਾ"
+      ],
+      "explanation": "ਦੇਗ ਲੰਗਰ ਪਕਾਉਣ ਵਾਲਾ ਵੱਡਾ ਭਾਂਡਾ ਹੈ ਜੋ ਵੰਡ ਛਕਣ ਦਾ ਪ੍ਰਤੀਕ ਹੈ। ਤੇਗ ਦਾ ਅਰਥ ਤਲਵਾਰ ਹੈ ਜੋ ਖ਼ਾਲਸੇ ਦੀ ਫ਼ੌਜੀ ਤਾਕਤ ਦਰਸਾਉਂਦੀ ਹੈ।"
+    }
+  },
+  {
+    "id": 111,
+    "ql": 88,
+    "difficulty": "Medium",
+    "sources": [
+      "011"
+    ],
+    "aliases": [
+      "011"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which new greeting did Banda Singh Bahadur introduce for a time?",
+      "options": [
+        "Waheguru Ji Ka Khalsa, Waheguru Ji Ki Fateh",
+        "Dhan Nirankar",
+        "Fateh Darshan",
+        "Sat Sri Akal"
+      ],
+      "explanation": "Fateh Darshan was used by Banda Singh’s followers. It differed from the traditional Khalsa greeting, which ends in Waheguru Ji Ki Fateh."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर ने कुछ समय के लिए कौन-सा नया अभिवादन चलाया?",
+      "options": [
+        "वाहेगुरु जी का खालसा, वाहेगुरु जी की फ़तेह",
+        "धन निरंकार",
+        "फ़तेह दर्शन",
+        "सत श्री अकाल"
+      ],
+      "explanation": "बंदा सिंह के अनुयायियों ने फ़तेह दर्शन का प्रयोग किया। खालसा के पारंपरिक अभिवादन के अंत में वाहेगुरु जी की फ़तेह कहा जाता है।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਕੁਝ ਸਮੇਂ ਲਈ ਮਿਲਣ ਵੇਲੇ ਦਾ ਕਿਹੜਾ ਨਵਾਂ ਬੋਲਾ ਚਲਾਇਆ?",
+      "options": [
+        "ਵਾਹਿਗੁਰੂ ਜੀ ਕਾ ਖ਼ਾਲਸਾ, ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫ਼ਤਹਿ",
+        "ਧੰਨ ਨਿਰੰਕਾਰ",
+        "ਫ਼ਤਹਿ ਦਰਸ਼ਨ",
+        "ਸਤਿ ਸ੍ਰੀ ਅਕਾਲ"
+      ],
+      "explanation": "ਬੰਦਾ ਸਿੰਘ ਦੇ ਪੈਰੋਕਾਰਾਂ ਨੇ ਫ਼ਤਹਿ ਦਰਸ਼ਨ ਦੀ ਵਰਤੋਂ ਕੀਤੀ। ਖ਼ਾਲਸੇ ਦੀ ਰਵਾਇਤੀ ਫ਼ਤਹਿ ਦੇ ਅੰਤ ਵਿੱਚ ਵਾਹਿਗੁਰੂ ਜੀ ਕੀ ਫ਼ਤਹਿ ਆਉਂਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 128,
+    "ql": 88,
+    "difficulty": "Medium",
+    "sources": [
+      "028"
+    ],
+    "aliases": [
+      "028"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who led the Mughal force that arrested Banda Singh Bahadur at Gurdas Nangal?",
+      "options": [
+        "Wazir Khan",
+        "Abdus Samad Khan",
+        "Qadam-ud-Din",
+        "Usman Khan"
+      ],
+      "explanation": "Abdus Samad Khan commanded the Mughal force at Gurdas Nangal. The siege ended with the capture of Banda Singh Bahadur."
+    },
+    "hi": {
+      "stem": "गुरदास नंगल में बंदा सिंह बहादुर को गिरफ्तार करने वाली मुगल सेना का नेतृत्व किसने किया?",
+      "options": [
+        "वजीर खान",
+        "अब्दुस समद खान",
+        "कदम-उद-दीन",
+        "उस्मान खान"
+      ],
+      "explanation": "गुरदास नंगल में मुगल सेना का नेतृत्व अब्दुस समद खान ने किया। घेराबंदी के अंत में बंदा सिंह बहादुर को बंदी बनाया गया।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਦਾਸ ਨੰਗਲ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੂੰ ਗ੍ਰਿਫ਼ਤਾਰ ਕਰਨ ਵਾਲੀ ਮੁਗ਼ਲ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਕਿਸ ਨੇ ਕੀਤੀ?",
+      "options": [
+        "ਵਜ਼ੀਰ ਖ਼ਾਨ",
+        "ਅਬਦੁਸ ਸਮਦ ਖ਼ਾਨ",
+        "ਕਦਮ-ਉਦ-ਦੀਨ",
+        "ਉਸਮਾਨ ਖ਼ਾਨ"
+      ],
+      "explanation": "ਗੁਰਦਾਸ ਨੰਗਲ ਵਿੱਚ ਮੁਗ਼ਲ ਫ਼ੌਜ ਦੀ ਅਗਵਾਈ ਅਬਦੁਸ ਸਮਦ ਖ਼ਾਨ ਨੇ ਕੀਤੀ। ਘੇਰਾਬੰਦੀ ਦੇ ਅੰਤ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੂੰ ਕੈਦ ਕਰ ਲਿਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 129,
+    "ql": 88,
+    "difficulty": "Hard",
+    "sources": [
+      "029"
+    ],
+    "aliases": [
+      "029"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "With whom did Banda Singh Bahadur disagree over how to respond to the siege of Gurdas Nangal?",
+      "options": [
+        "Bhai Kahan Singh",
+        "Bhai Fateh Singh",
+        "Bhai Baj Singh",
+        "Baba Binod Singh"
+      ],
+      "explanation": "Banda Singh Bahadur and Baba Binod Singh differed over how to respond to the siege. The disagreement weakened unity among the defenders."
+    },
+    "hi": {
+      "stem": "गुरदास नंगल की घेराबंदी से निपटने को लेकर बंदा सिंह बहादुर का किससे मतभेद हुआ?",
+      "options": [
+        "भाई काहन सिंह",
+        "भाई फतेह सिंह",
+        "भाई बाज सिंह",
+        "बाबा बिनोद सिंह"
+      ],
+      "explanation": "घेराबंदी से निपटने को लेकर बंदा सिंह बहादुर और बाबा बिनोद सिंह में मतभेद था। इससे घिरे हुए सैनिकों की एकता कमजोर हुई।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਦਾਸ ਨੰਗਲ ਦੀ ਘੇਰਾਬੰਦੀ ਨਾਲ ਨਜਿੱਠਣ ਬਾਰੇ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦਾ ਕਿਸ ਨਾਲ ਮਤਭੇਦ ਹੋਇਆ?",
+      "options": [
+        "ਭਾਈ ਕਾਹਨ ਸਿੰਘ",
+        "ਭਾਈ ਫਤਿਹ ਸਿੰਘ",
+        "ਭਾਈ ਬਾਜ ਸਿੰਘ",
+        "ਬਾਬਾ ਬਿਨੋਦ ਸਿੰਘ"
+      ],
+      "explanation": "ਘੇਰਾਬੰਦੀ ਨਾਲ ਨਜਿੱਠਣ ਬਾਰੇ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਅਤੇ ਬਾਬਾ ਬਿਨੋਦ ਸਿੰਘ ਵਿਚਕਾਰ ਮਤਭੇਦ ਸੀ। ਇਸ ਨਾਲ ਘਿਰੇ ਹੋਏ ਸਿੰਘਾਂ ਦੀ ਏਕਤਾ ਕਮਜ਼ੋਰ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 136,
+    "ql": 88,
+    "difficulty": "Hard",
+    "sources": [
+      "036"
+    ],
+    "aliases": [
+      "036",
+      "GAP-034"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Mughal emperor reigned both at the capture of Banda Singh Bahadur and at his execution?",
+      "options": [
+        "Farrukhsiyar",
+        "Bahadur Shah I",
+        "Muhammad Shah",
+        "Aurangzeb"
+      ],
+      "explanation": "Farrukhsiyar came to power in 1713. The siege ended in 1715 and the execution followed in 1716, both during his reign."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर की गिरफ़्तारी और शहादत दोनों के समय कौन मुग़ल बादशाह था?",
+      "options": [
+        "फर्रुखसियर",
+        "बहादुर शाह प्रथम",
+        "मुहम्मद शाह",
+        "औरंगजेब"
+      ],
+      "explanation": "फ़र्रुख़सियर 1713 में गद्दी पर बैठा। 1715 में घेराबंदी का अंत और 1716 में शहादत, दोनों उसके शासन में हुए।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੀ ਗ੍ਰਿਫ਼ਤਾਰੀ ਅਤੇ ਸ਼ਹੀਦੀ ਦੋਵਾਂ ਵੇਲਿਆਂ ’ਤੇ ਕਿਹੜਾ ਮੁਗ਼ਲ ਬਾਦਸ਼ਾਹ ਰਾਜ ਕਰ ਰਿਹਾ ਸੀ?",
+      "options": [
+        "ਫ਼ਰੁਖ਼ਸੀਅਰ",
+        "ਬਹਾਦਰ ਸ਼ਾਹ ਪਹਿਲਾ",
+        "ਮੁਹੰਮਦ ਸ਼ਾਹ",
+        "ਔਰੰਗਜ਼ੇਬ"
+      ],
+      "explanation": "ਫ਼ਰੁਖ਼ਸੀਅਰ 1713 ਵਿੱਚ ਗੱਦੀ ’ਤੇ ਬੈਠਾ। 1715 ਵਿੱਚ ਘੇਰਾਬੰਦੀ ਦਾ ਅੰਤ ਤੇ 1716 ਵਿੱਚ ਸ਼ਹੀਦੀ ਉਸੇ ਦੇ ਰਾਜ ਵਿੱਚ ਹੋਏ।"
+    }
+  },
+  {
+    "id": 149,
+    "ql": 88,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-342"
+    ],
+    "aliases": [
+      "GAP-342"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Where was Zakariya Khan posted as faujdar to assist his father Abdus Samad Khan against Banda Singh Bahadur?",
+      "options": [
+        "Samana",
+        "Sirhind",
+        "Jammu",
+        "Lahore"
+      ],
+      "explanation": "The father became governor of Lahore and the son was posted to Jammu."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर के विरुद्ध अपने पिता अब्दुस समद खान की सहायता के लिए जकरिया खान को कहाँ का फौजदार बनाया गया?",
+      "options": [
+        "समाना",
+        "सरहिंद",
+        "जम्मू",
+        "लाहौर"
+      ],
+      "explanation": "पिता को लाहौर का सूबेदार और पुत्र को जम्मू का फौजदार बनाया गया।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਵਿਰੁੱਧ ਆਪਣੇ ਪਿਤਾ ਅਬਦੁਸ ਸਮਦ ਖ਼ਾਨ ਦੀ ਮਦਦ ਲਈ ਜ਼ਕਰੀਆ ਖ਼ਾਨ ਨੂੰ ਕਿੱਥੋਂ ਦਾ ਫ਼ੌਜਦਾਰ ਬਣਾਇਆ ਗਿਆ?",
+      "options": [
+        "ਸਮਾਣਾ",
+        "ਸਰਹਿੰਦ",
+        "ਜੰਮੂ",
+        "ਲਾਹੌਰ"
+      ],
+      "explanation": "ਪਿਤਾ ਨੂੰ ਲਾਹੌਰ ਦਾ ਸੂਬੇਦਾਰ ਅਤੇ ਪੁੱਤਰ ਨੂੰ ਜੰਮੂ ਦਾ ਫ਼ੌਜਦਾਰ ਬਣਾਇਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 150,
+    "ql": 88,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-343"
+    ],
+    "aliases": [
+      "GAP-343"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which emperor sent Amin Khan and Rustam Dil Khan against Banda Singh Bahadur on returning from the Deccan?",
+      "options": [
+        "Aurangzeb",
+        "Bahadur Shah I",
+        "Farrukhsiyar",
+        "Jahandar Shah"
+      ],
+      "explanation": "Bahadur Shah sent the two commanders to recover lost territory."
+    },
+    "hi": {
+      "stem": "दक्कन से लौटकर किस बादशाह ने अमीन खान और रुस्तम दिल खान को बंदा सिंह बहादुर के विरुद्ध भेजा?",
+      "options": [
+        "औरंगजेब",
+        "बहादुर शाह प्रथम",
+        "फर्रुखसियर",
+        "जहाँदार शाह"
+      ],
+      "explanation": "बहादुर शाह ने खोए हुए इलाकों पर फिर से कब्जा करने के लिए दोनों को भेजा।"
+    },
+    "pa": {
+      "stem": "ਦੱਖਣ ਤੋਂ ਪਰਤ ਕੇ ਕਿਹੜੇ ਬਾਦਸ਼ਾਹ ਨੇ ਅਮੀਨ ਖ਼ਾਨ ਅਤੇ ਰੁਸਤਮ ਦਿਲ ਖ਼ਾਨ ਨੂੰ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਵਿਰੁੱਧ ਭੇਜਿਆ?",
+      "options": [
+        "ਔਰੰਗਜ਼ੇਬ",
+        "ਬਹਾਦਰ ਸ਼ਾਹ ਪਹਿਲਾ",
+        "ਫ਼ਰੁਖ਼ਸੀਅਰ",
+        "ਜਹਾਂਦਾਰ ਸ਼ਾਹ"
+      ],
+      "explanation": "ਬਹਾਦਰ ਸ਼ਾਹ ਨੇ ਹੱਥੋਂ ਨਿਕਲੇ ਇਲਾਕੇ ਮੁੜ ਜਿੱਤਣ ਲਈ ਦੋਵਾਂ ਨੂੰ ਭੇਜਿਆ।"
+    }
+  },
+  {
+    "id": 126,
+    "ql": 89,
+    "difficulty": "Medium",
+    "sources": [
+      "026"
+    ],
+    "aliases": [
+      "026"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "How many prisoners does The Encyclopaedia of Sikhism report in the procession that brought Banda Singh Bahadur to Delhi?",
+      "options": [
+        "740",
+        "840",
+        "640",
+        "694"
+      ],
+      "explanation": "The account records 740 prisoners in the procession. It separately mentions 694 prisoners handed to the kotwal in Delhi."
+    },
+    "hi": {
+      "stem": "सिख धर्म विश्वकोश के अनुसार बंदा सिंह बहादुर को दिल्ली लाने वाले जुलूस में कितने कैदी थे?",
+      "options": [
+        "740",
+        "840",
+        "640",
+        "694"
+      ],
+      "explanation": "वृत्तांत में जुलूस के 740 कैदियों और दिल्ली में कोतवाल को सौंपे गए 694 कैदियों का अलग-अलग उल्लेख है।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਧਰਮ ਵਿਸ਼ਵਕੋਸ਼ ਅਨੁਸਾਰ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੂੰ ਦਿੱਲੀ ਲਿਆਉਣ ਵਾਲੇ ਜਲੂਸ ਵਿੱਚ ਕਿੰਨੇ ਕੈਦੀ ਸਨ?",
+      "options": [
+        "740",
+        "840",
+        "640",
+        "694"
+      ],
+      "explanation": "ਬਿਰਤਾਂਤ ਵਿੱਚ ਜਲੂਸ ਦੇ 740 ਕੈਦੀਆਂ ਤੇ ਦਿੱਲੀ ਵਿੱਚ ਕੋਤਵਾਲ ਨੂੰ ਸੌਂਪੇ 694 ਕੈਦੀਆਂ ਦਾ ਵੱਖੋ-ਵੱਖਰਾ ਜ਼ਿਕਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 130,
+    "ql": 89,
+    "difficulty": "Hard",
+    "sources": [
+      "030"
+    ],
+    "aliases": [
+      "030"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which son of Banda Singh Bahadur was martyred with him in Delhi in 1716?",
+      "options": [
+        "Ranjit Singh",
+        "Baj Singh",
+        "Ajai Singh",
+        "Zorawar Singh"
+      ],
+      "explanation": "Ajai Singh was about four years old. He was put to death shortly before his father at Mehrauli in June 1716."
+    },
+    "hi": {
+      "stem": "1716 में बंदा सिंह बहादुर के साथ दिल्ली में उनका कौन-सा पुत्र शहीद हुआ?",
+      "options": [
+        "रणजीत सिंह",
+        "बाज सिंह",
+        "अजय सिंह",
+        "जोरावर सिंह"
+      ],
+      "explanation": "अजय सिंह लगभग चार वर्ष के थे। जून 1716 में महरौली में पिता की शहादत से कुछ समय पहले उन्हें शहीद किया गया।"
+    },
+    "pa": {
+      "stem": "1716 ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੇ ਨਾਲ ਦਿੱਲੀ ਵਿਖੇ ਉਨ੍ਹਾਂ ਦਾ ਕਿਹੜਾ ਪੁੱਤਰ ਸ਼ਹੀਦ ਹੋਇਆ?",
+      "options": [
+        "ਰਣਜੀਤ ਸਿੰਘ",
+        "ਬਾਜ ਸਿੰਘ",
+        "ਅਜੈ ਸਿੰਘ",
+        "ਜ਼ੋਰਾਵਰ ਸਿੰਘ"
+      ],
+      "explanation": "ਅਜੈ ਸਿੰਘ ਲਗਭਗ ਚਾਰ ਸਾਲ ਦੇ ਸਨ। ਜੂਨ 1716 ਵਿੱਚ ਮਹਿਰੌਲੀ ਵਿਖੇ ਪਿਤਾ ਦੀ ਸ਼ਹੀਦੀ ਤੋਂ ਥੋੜ੍ਹਾ ਪਹਿਲਾਂ ਉਨ੍ਹਾਂ ਨੂੰ ਸ਼ਹੀਦ ਕੀਤਾ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 131,
+    "ql": 89,
+    "difficulty": "Easy",
+    "sources": [
+      "031"
+    ],
+    "aliases": [
+      "031",
+      "027"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Where did the Mughal siege that ended in Banda Singh Bahadur's capture take place?",
+      "options": [
+        "Chappar Chiri",
+        "Nanded",
+        "Samana",
+        "Gurdas Nangal"
+      ],
+      "explanation": "The Mughals captured Banda Singh Bahadur after the siege of Gurdas Nangal. He was later taken to Delhi."
+    },
+    "hi": {
+      "stem": "किस स्थान की घेराबंदी के बाद मुगल सेना ने बंदा सिंह बहादुर को बंदी बनाया?",
+      "options": [
+        "चप्पड़ चिड़ी",
+        "नांदेड़",
+        "समाना",
+        "गुरदास नंगल"
+      ],
+      "explanation": "गुरदास नंगल की घेराबंदी के बाद मुगलों ने बंदा सिंह बहादुर को बंदी बनाया। बाद में उन्हें दिल्ली ले जाया गया।"
+    },
+    "pa": {
+      "stem": "ਕਿਸ ਥਾਂ ਦੀ ਘੇਰਾਬੰਦੀ ਮਗਰੋਂ ਮੁਗ਼ਲ ਫ਼ੌਜ ਨੇ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੂੰ ਕੈਦ ਕੀਤਾ?",
+      "options": [
+        "ਚੱਪੜ ਚਿੜੀ",
+        "ਨਾਂਦੇੜ",
+        "ਸਮਾਣਾ",
+        "ਗੁਰਦਾਸ ਨੰਗਲ"
+      ],
+      "explanation": "ਗੁਰਦਾਸ ਨੰਗਲ ਦੀ ਘੇਰਾਬੰਦੀ ਮਗਰੋਂ ਮੁਗ਼ਲਾਂ ਨੇ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੂੰ ਕੈਦ ਕਰ ਲਿਆ। ਬਾਅਦ ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੂੰ ਦਿੱਲੀ ਲਿਜਾਇਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 132,
+    "ql": 89,
+    "difficulty": "Easy",
+    "sources": [
+      "032"
+    ],
+    "aliases": [
+      "032"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which year was Banda Singh Bahadur captured at Gurdas Nangal?",
+      "options": [
+        "1710",
+        "1715",
+        "1716",
+        "1709"
+      ],
+      "explanation": "The siege of Gurdas Nangal ended with Banda Singh Bahadur's capture in 1715. His execution in Delhi came the following year."
+    },
+    "hi": {
+      "stem": "गुरदास नंगल में बंदा सिंह बहादुर किस वर्ष पकड़े गए?",
+      "options": [
+        "1710",
+        "1715",
+        "1716",
+        "1709"
+      ],
+      "explanation": "गुरदास नंगल की घेराबंदी के बाद बंदा सिंह बहादुर 1715 में पकड़े गए।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਦਾਸ ਨੰਗਲ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਕਿਹੜੇ ਸਾਲ ਫੜੇ ਗਏ?",
+      "options": [
+        "1710",
+        "1715",
+        "1716",
+        "1709"
+      ],
+      "explanation": "ਗੁਰਦਾਸ ਨੰਗਲ ਦੀ ਘੇਰਾਬੰਦੀ ਤੋਂ ਬਾਅਦ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ 1715 ਵਿੱਚ ਫੜੇ ਗਏ।"
+    }
+  },
+  {
+    "id": 133,
+    "ql": 89,
+    "difficulty": "Medium",
+    "sources": [
+      "033"
+    ],
+    "aliases": [
+      "033"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "What weakened the defenders during the long siege at Gurdas Nangal?",
+      "options": [
+        "Boats for crossing the river",
+        "Food supplies",
+        "Remounts for cavalry",
+        "Artillery crews"
+      ],
+      "explanation": "The siege cut off supplies to Gurdas Nangal. As food ran out, hunger weakened the defenders."
+    },
+    "hi": {
+      "stem": "गुरदास नंगल की लंबी घेराबंदी के दौरान रक्षकों को किस कमी ने कमजोर किया?",
+      "options": [
+        "नदी पार करने के लिए नावों की",
+        "खाद्य सामग्री की",
+        "घुड़सवारों के लिए नए घोड़ों की",
+        "तोपचियों की"
+      ],
+      "explanation": "घेराबंदी से गुरदास नंगल में रसद पहुँचना बंद हो गई। भोजन समाप्त होने पर भूख से सैनिक कमजोर पड़ गए।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਦਾਸ ਨੰਗਲ ਦੀ ਲੰਮੀ ਘੇਰਾਬੰਦੀ ਦੌਰਾਨ ਅੰਦਰ ਘਿਰੇ ਸਿੰਘਾਂ ਨੂੰ ਕਿਸ ਚੀਜ਼ ਦੀ ਘਾਟ ਨੇ ਕਮਜ਼ੋਰ ਕਰ ਦਿੱਤਾ?",
+      "options": [
+        "ਦਰਿਆ ਪਾਰ ਕਰਨ ਲਈ ਕਿਸ਼ਤੀਆਂ ਦੀ",
+        "ਖਾਣ-ਪੀਣ ਦੇ ਸਾਮਾਨ ਦੀ",
+        "ਘੋੜਸਵਾਰਾਂ ਲਈ ਨਵੇਂ ਘੋੜਿਆਂ ਦੀ",
+        "ਤੋਪਚੀਆਂ ਦੀ"
+      ],
+      "explanation": "ਘੇਰਾਬੰਦੀ ਕਾਰਨ ਗੁਰਦਾਸ ਨੰਗਲ ਵਿੱਚ ਰਸਦ ਪਹੁੰਚਣੀ ਬੰਦ ਹੋ ਗਈ। ਖਾਣਾ ਮੁੱਕਣ ਨਾਲ ਭੁੱਖ ਕਰਕੇ ਸਿਪਾਹੀ ਕਮਜ਼ੋਰ ਪੈ ਗਏ।"
+    }
+  },
+  {
+    "id": 134,
+    "ql": 89,
+    "difficulty": "Medium",
+    "sources": [
+      "034"
+    ],
+    "aliases": [
+      "034"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "After his capture, Banda Singh Bahadur was taken from Gurdas Nangal toward Delhi through which major city?",
+      "options": [
+        "Lahore",
+        "Multan",
+        "Sialkot",
+        "Sirhind"
+      ],
+      "explanation": "After capture at Gurdas Nangal, Banda Singh Bahadur and his companions were taken first toward Lahore and then to Delhi."
+    },
+    "hi": {
+      "stem": "गिरफ्तारी के बाद बंदा सिंह बहादुर को गुरदास नंगल से दिल्ली ले जाते समय किस बड़े शहर से होकर ले जाया गया?",
+      "options": [
+        "लाहौर",
+        "मुल्तान",
+        "सियालकोट",
+        "सरहिंद"
+      ],
+      "explanation": "गुरदास नंगल से गिरफ्तारी के बाद बंदा सिंह बहादुर और उनके साथियों को पहले लाहौर और फिर दिल्ली ले जाया गया।"
+    },
+    "pa": {
+      "stem": "ਗ੍ਰਿਫ਼ਤਾਰੀ ਤੋਂ ਬਾਅਦ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੂੰ ਗੁਰਦਾਸ ਨੰਗਲ ਤੋਂ ਦਿੱਲੀ ਲਿਜਾਂਦੇ ਸਮੇਂ ਕਿਹੜੇ ਵੱਡੇ ਸ਼ਹਿਰ ਰਾਹੀਂ ਲਿਜਾਇਆ ਗਿਆ?",
+      "options": [
+        "ਲਾਹੌਰ",
+        "ਮੁਲਤਾਨ",
+        "ਸਿਆਲਕੋਟ",
+        "ਸਰਹਿੰਦ"
+      ],
+      "explanation": "ਗੁਰਦਾਸ ਨੰਗਲ ਤੋਂ ਗ੍ਰਿਫ਼ਤਾਰੀ ਤੋਂ ਬਾਅਦ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਅਤੇ ਉਨ੍ਹਾਂ ਦੇ ਸਾਥੀਆਂ ਨੂੰ ਪਹਿਲਾਂ ਲਾਹੌਰ ਅਤੇ ਫਿਰ ਦਿੱਲੀ ਲਿਜਾਇਆ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 135,
+    "ql": 89,
+    "difficulty": "Easy",
+    "sources": [
+      "035"
+    ],
+    "aliases": [
+      "035",
+      "038"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "On which date was Banda Singh Bahadur martyred in Delhi?",
+      "options": [
+        "7 December 1715",
+        "27 February 1716",
+        "9 June 1716",
+        "9 March 1716"
+      ],
+      "explanation": "The capture occurred in December 1715. The prisoners reached Delhi in February 1716 and Banda Singh was executed on 9 June 1716."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर दिल्ली में किस तारीख को शहीद हुए?",
+      "options": [
+        "7 दिसंबर 1715",
+        "27 फ़रवरी 1716",
+        "9 जून 1716",
+        "9 मार्च 1716"
+      ],
+      "explanation": "गिरफ़्तारी दिसंबर 1715 में हुई। कैदी फ़रवरी 1716 में दिल्ली पहुँचे और बंदा सिंह 9 जून 1716 को शहीद हुए।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦਿੱਲੀ ਵਿੱਚ ਕਿਸ ਤਾਰੀਖ਼ ਨੂੰ ਸ਼ਹੀਦ ਹੋਏ?",
+      "options": [
+        "7 ਦਸੰਬਰ 1715",
+        "27 ਫ਼ਰਵਰੀ 1716",
+        "9 ਜੂਨ 1716",
+        "9 ਮਾਰਚ 1716"
+      ],
+      "explanation": "ਗ੍ਰਿਫ਼ਤਾਰੀ ਦਸੰਬਰ 1715 ਵਿੱਚ ਹੋਈ। ਕੈਦੀ ਫ਼ਰਵਰੀ 1716 ਵਿੱਚ ਦਿੱਲੀ ਪਹੁੰਚੇ ਤੇ ਬੰਦਾ ਸਿੰਘ 9 ਜੂਨ 1716 ਨੂੰ ਸ਼ਹੀਦ ਹੋਏ।"
+    }
+  },
+  {
+    "id": 148,
+    "ql": 89,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-319"
+    ],
+    "aliases": [
+      "GAP-319"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Whose fortified haveli did Banda Singh Bahadur defend at Gurdas Nangal?",
+      "options": [
+        "Todar Mal",
+        "Makhan Shah Lubana",
+        "Lakhi Shah Vanjara",
+        "Duni Chand"
+      ],
+      "explanation": "Duni Chand’s haveli served as the Sikh stronghold during the siege of 1715."
+    },
+    "hi": {
+      "stem": "गुरदास नंगल में बंदा सिंह बहादुर ने किसकी किलेनुमा हवेली से मोर्चा संभाला?",
+      "options": [
+        "टोडर मल",
+        "मक्खन शाह लुबाणा",
+        "लक्खी शाह वणजारा",
+        "दुनी चंद"
+      ],
+      "explanation": "1715 की घेराबंदी में दुनी चंद की हवेली सिखों का गढ़ बनी।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਦਾਸ ਨੰਗਲ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਕਿਸ ਦੀ ਕਿਲ੍ਹੇ ਵਰਗੀ ਹਵੇਲੀ ਤੋਂ ਮੋਰਚਾ ਸੰਭਾਲਿਆ?",
+      "options": [
+        "ਟੋਡਰ ਮੱਲ",
+        "ਮੱਖਣ ਸ਼ਾਹ ਲੁਬਾਣਾ",
+        "ਲੱਖੀ ਸ਼ਾਹ ਵਣਜਾਰਾ",
+        "ਦੁਨੀ ਚੰਦ"
+      ],
+      "explanation": "1715 ਦੀ ਘੇਰਾਬੰਦੀ ਵੇਲੇ ਦੁਨੀ ਚੰਦ ਦੀ ਹਵੇਲੀ ਸਿੱਖਾਂ ਦਾ ਗੜ੍ਹ ਬਣੀ।"
+    }
+  },
+  {
+    "id": 165,
+    "ql": 89,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-519"
+    ],
+    "aliases": [
+      "GAP-519"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "How long did the Mughal siege of Gurdas Nangal last in 1715?",
+      "options": [
+        "About twelve months",
+        "About five months",
+        "About eight months",
+        "About three months"
+      ],
+      "explanation": "The siege began in April and ended in early December, after the supply routes had been cut."
+    },
+    "hi": {
+      "stem": "1715 में गुरदास नंगल की मुगल घेराबंदी कितने समय तक चली?",
+      "options": [
+        "लगभग बारह महीने",
+        "लगभग पाँच महीने",
+        "लगभग आठ महीने",
+        "लगभग तीन महीने"
+      ],
+      "explanation": "घेरा अप्रैल से दिसंबर के शुरू तक रहा। रसद पहुँचने के रास्ते बंद कर दिए गए थे।"
+    },
+    "pa": {
+      "stem": "1715 ਵਿੱਚ ਗੁਰਦਾਸ ਨੰਗਲ ਦੀ ਮੁਗ਼ਲ ਘੇਰਾਬੰਦੀ ਕਿੰਨਾ ਸਮਾਂ ਚੱਲੀ?",
+      "options": [
+        "ਲਗਭਗ ਬਾਰਾਂ ਮਹੀਨੇ",
+        "ਲਗਭਗ ਪੰਜ ਮਹੀਨੇ",
+        "ਲਗਭਗ ਅੱਠ ਮਹੀਨੇ",
+        "ਲਗਭਗ ਤਿੰਨ ਮਹੀਨੇ"
+      ],
+      "explanation": "ਘੇਰਾ ਅਪਰੈਲ ਤੋਂ ਦਸੰਬਰ ਦੇ ਸ਼ੁਰੂ ਤੱਕ ਰਿਹਾ। ਰਸਦ ਪਹੁੰਚਣ ਦੇ ਰਾਹ ਬੰਦ ਕਰ ਦਿੱਤੇ ਗਏ ਸਨ।"
+    }
+  },
+  {
+    "id": 166,
+    "ql": 89,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-520"
+    ],
+    "aliases": [
+      "GAP-520"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which fortified place was Banda Singh unable to reach before taking shelter at Gurdas Nangal?",
+      "options": [
+        "Gurdaspur",
+        "Samana",
+        "Sirhind",
+        "Rahon"
+      ],
+      "explanation": "He had stocked the fort at Gurdaspur but had to defend a walled compound at nearby Gurdas Nangal."
+    },
+    "hi": {
+      "stem": "गुरदास नंगल में शरण लेने से पहले बंदा सिंह किस किले तक नहीं पहुँच पाए?",
+      "options": [
+        "गुरदासपुर",
+        "समाना",
+        "सरहिंद",
+        "राहों"
+      ],
+      "explanation": "उन्होंने गुरदासपुर के किले में रसद जमा की थी लेकिन पास के गुरदास नंगल की हवेली में मोर्चा लेना पड़ा।"
+    },
+    "pa": {
+      "stem": "ਗੁਰਦਾਸ ਨੰਗਲ ਵਿੱਚ ਪਨਾਹ ਲੈਣ ਤੋਂ ਪਹਿਲਾਂ ਬੰਦਾ ਸਿੰਘ ਕਿਹੜੇ ਕਿਲ੍ਹੇ ਤੱਕ ਨਹੀਂ ਪਹੁੰਚ ਸਕੇ?",
+      "options": [
+        "ਗੁਰਦਾਸਪੁਰ",
+        "ਸਮਾਣਾ",
+        "ਸਰਹਿੰਦ",
+        "ਰਾਹੋਂ"
+      ],
+      "explanation": "ਉਨ੍ਹਾਂ ਨੇ ਗੁਰਦਾਸਪੁਰ ਦੇ ਕਿਲ੍ਹੇ ਵਿੱਚ ਰਸਦ ਇਕੱਠੀ ਕੀਤੀ ਸੀ ਪਰ ਨੇੜੇ ਹੀ ਗੁਰਦਾਸ ਨੰਗਲ ਦੀ ਹਵੇਲੀ ਵਿੱਚ ਮੋਰਚਾ ਲਾਉਣਾ ਪਿਆ।"
+    }
+  },
+  {
+    "id": 167,
+    "ql": 89,
+    "difficulty": "Easy",
+    "sources": [
+      "GAP-521"
+    ],
+    "aliases": [
+      "GAP-521"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which part of Delhi is Gurdwara Shahidi Asthan Baba Banda Singh Bahadur located?",
+      "options": [
+        "Raisina",
+        "Mehrauli",
+        "Chandni Chowk",
+        "Majnu ka Tila"
+      ],
+      "explanation": "The gurdwara in Mehrauli commemorates Banda Singh’s martyrdom in 1716."
+    },
+    "hi": {
+      "stem": "दिल्ली के किस इलाके में गुरुद्वारा शहीदी अस्थान बाबा बंदा सिंह बहादुर है?",
+      "options": [
+        "रायसीना",
+        "महरौली",
+        "चाँदनी चौक",
+        "मजनूँ का टीला"
+      ],
+      "explanation": "महरौली का यह गुरुद्वारा 1716 में बंदा सिंह की शहादत की याद में बना है।"
+    },
+    "pa": {
+      "stem": "ਦਿੱਲੀ ਦੇ ਕਿਹੜੇ ਇਲਾਕੇ ਵਿੱਚ ਗੁਰਦੁਆਰਾ ਸ਼ਹੀਦੀ ਅਸਥਾਨ ਬਾਬਾ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਹੈ?",
+      "options": [
+        "ਰਾਇਸੀਨਾ",
+        "ਮਹਿਰੌਲੀ",
+        "ਚਾਂਦਨੀ ਚੌਕ",
+        "ਮਜਨੂੰ ਦਾ ਟਿੱਲਾ"
+      ],
+      "explanation": "ਮਹਿਰੌਲੀ ਦਾ ਇਹ ਗੁਰਦੁਆਰਾ 1716 ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਦੀ ਸ਼ਹੀਦੀ ਦੀ ਯਾਦ ਵਿੱਚ ਬਣਿਆ ਹੈ।"
+    }
+  },
+  {
+    "id": 137,
+    "ql": 90,
+    "difficulty": "Hard",
+    "sources": [
+      "037"
+    ],
+    "aliases": [
+      "037",
+      "039"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which sequence places the major events in Banda Singh Bahadur’s career in chronological order?",
+      "options": [
+        "Meeting at Nanded → Battle of Chappar Chiri → Capture of Samana → Capture at Gurdas Nangal → Execution in Delhi",
+        "Capture of Samana → Meeting at Nanded → Battle of Chappar Chiri → Capture at Gurdas Nangal → Execution in Delhi",
+        "Meeting at Nanded → Capture of Samana → Battle of Chappar Chiri → Execution in Delhi → Capture at Gurdas Nangal",
+        "Meeting at Nanded → Capture of Samana → Battle of Chappar Chiri → Capture at Gurdas Nangal → Execution in Delhi"
+      ],
+      "explanation": "After meeting Guru Gobind Singh at Nanded in 1708, Banda Singh Bahadur took Samana in 1709 and won at Chappar Chiri in 1710. He was captured at Gurdas Nangal in 1715 and executed in Delhi in 1716."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर के जीवन की प्रमुख घटनाओं का सही कालक्रम कौन-सा है?",
+      "options": [
+        "नांदेड़ में मुलाकात → चप्पड़ चिड़ी का युद्ध → समाना पर विजय → गुरदास नंगल में गिरफ्तारी → दिल्ली में मृत्युदंड",
+        "समाना पर विजय → नांदेड़ में मुलाकात → चप्पड़ चिड़ी का युद्ध → गुरदास नंगल में गिरफ्तारी → दिल्ली में मृत्युदंड",
+        "नांदेड़ में मुलाकात → समाना पर विजय → चप्पड़ चिड़ी का युद्ध → दिल्ली में मृत्युदंड → गुरदास नंगल में गिरफ्तारी",
+        "नांदेड़ में मुलाकात → समाना पर विजय → चप्पड़ चिड़ी का युद्ध → गुरदास नंगल में गिरफ्तारी → दिल्ली में मृत्युदंड"
+      ],
+      "explanation": "गुरु गोबिंद सिंह जी से 1708 में नांदेड़ में मिलने के बाद बंदा सिंह बहादुर ने 1709 में समाना और 1710 में चप्पड़ चिड़ी की लड़ाई जीती। उन्हें 1715 में गुरदास नंगल में बंदी बनाया गया और 1716 में दिल्ली में मृत्युदंड दिया गया।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੇ ਜੀਵਨ ਦੀਆਂ ਮੁੱਖ ਘਟਨਾਵਾਂ ਦਾ ਸਮੇਂ ਅਨੁਸਾਰ ਸਹੀ ਕ੍ਰਮ ਕਿਹੜਾ ਹੈ?",
+      "options": [
+        "ਨਾਂਦੇੜ ਵਿਖੇ ਮੁਲਾਕਾਤ → ਚੱਪੜ ਚਿੜੀ ਦੀ ਲੜਾਈ → ਸਮਾਣੇ ਦੀ ਜਿੱਤ → ਗੁਰਦਾਸ ਨੰਗਲ ਵਿਖੇ ਗ੍ਰਿਫ਼ਤਾਰੀ → ਦਿੱਲੀ ਵਿਖੇ ਸ਼ਹੀਦੀ",
+        "ਸਮਾਣੇ ਦੀ ਜਿੱਤ → ਨਾਂਦੇੜ ਵਿਖੇ ਮੁਲਾਕਾਤ → ਚੱਪੜ ਚਿੜੀ ਦੀ ਲੜਾਈ → ਗੁਰਦਾਸ ਨੰਗਲ ਵਿਖੇ ਗ੍ਰਿਫ਼ਤਾਰੀ → ਦਿੱਲੀ ਵਿਖੇ ਸ਼ਹੀਦੀ",
+        "ਨਾਂਦੇੜ ਵਿਖੇ ਮੁਲਾਕਾਤ → ਸਮਾਣੇ ਦੀ ਜਿੱਤ → ਚੱਪੜ ਚਿੜੀ ਦੀ ਲੜਾਈ → ਦਿੱਲੀ ਵਿਖੇ ਸ਼ਹੀਦੀ → ਗੁਰਦਾਸ ਨੰਗਲ ਵਿਖੇ ਗ੍ਰਿਫ਼ਤਾਰੀ",
+        "ਨਾਂਦੇੜ ਵਿਖੇ ਮੁਲਾਕਾਤ → ਸਮਾਣੇ ਦੀ ਜਿੱਤ → ਚੱਪੜ ਚਿੜੀ ਦੀ ਲੜਾਈ → ਗੁਰਦਾਸ ਨੰਗਲ ਵਿਖੇ ਗ੍ਰਿਫ਼ਤਾਰੀ → ਦਿੱਲੀ ਵਿਖੇ ਸ਼ਹੀਦੀ"
+      ],
+      "explanation": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੂੰ 1708 ਵਿੱਚ ਨਾਂਦੇੜ ਵਿਖੇ ਮਿਲਣ ਮਗਰੋਂ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ 1709 ਵਿੱਚ ਸਮਾਣਾ ਜਿੱਤਿਆ ਅਤੇ 1710 ਵਿੱਚ ਚੱਪੜ ਚਿੜੀ ਦੀ ਲੜਾਈ ਜਿੱਤੀ। ਉਨ੍ਹਾਂ ਨੂੰ 1715 ਵਿੱਚ ਗੁਰਦਾਸ ਨੰਗਲ ਵਿਖੇ ਕੈਦ ਕੀਤਾ ਗਿਆ ਅਤੇ 1716 ਵਿੱਚ ਦਿੱਲੀ ਵਿਖੇ ਸ਼ਹੀਦ ਕੀਤਾ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 140,
+    "ql": 90,
+    "difficulty": "Hard",
+    "sources": [
+      "040"
+    ],
+    "aliases": [
+      "040"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which poet wrote the Bengali poem 'Bandi Bir' on Banda Singh Bahadur?",
+      "options": [
+        "Rabindranath Tagore",
+        "Sarojini Naidu",
+        "Bankim Chandra Chatterji",
+        "Kazi Nazrul Islam"
+      ],
+      "explanation": "Rabindranath Tagore portrayed Banda Singh’s captivity and martyrdom in Bandi Bir. The Bengali title means “the captive hero”."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर पर बांग्ला कविता 'बंदी बीर' किसने लिखी?",
+      "options": [
+        "रवींद्रनाथ टैगोर",
+        "सरोजिनी नायडू",
+        "बंकिमचंद्र चटर्जी",
+        "काजी नजरुल इस्लाम"
+      ],
+      "explanation": "रवींद्रनाथ टैगोर ने बंदी बीर में बंदा सिंह की कैद और शहादत का चित्रण किया। बंगाली शीर्षक का अर्थ है कैदी वीर।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਬਾਰੇ ਬੰਗਾਲੀ ਕਵਿਤਾ 'ਬੰਦੀ ਬੀਰ' ਕਿਸ ਨੇ ਲਿਖੀ?",
+      "options": [
+        "ਰਬਿੰਦਰਨਾਥ ਟੈਗੋਰ",
+        "ਸਰੋਜਨੀ ਨਾਇਡੂ",
+        "ਬੰਕਿਮ ਚੰਦਰ ਚੈਟਰਜੀ",
+        "ਕਾਜ਼ੀ ਨਜ਼ਰੁਲ ਇਸਲਾਮ"
+      ],
+      "explanation": "ਰਬਿੰਦਰਨਾਥ ਟੈਗੋਰ ਨੇ ਬੰਦੀ ਬੀਰ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਦੀ ਕੈਦ ਤੇ ਸ਼ਹੀਦੀ ਦਾ ਚਿਤਰਣ ਕੀਤਾ। ਬੰਗਾਲੀ ਸਿਰਲੇਖ ਦਾ ਅਰਥ ਹੈ ਕੈਦੀ ਸੂਰਮਾ।"
+    }
+  },
+  {
+    "id": 141,
+    "ql": 90,
+    "difficulty": "Hard",
+    "sources": [
+      "041"
+    ],
+    "aliases": [
+      "041"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which Sikh martyr had his scalp removed at Lahore in 1745 for refusing to cut his hair?",
+      "options": [
+        "Baba Deep Singh",
+        "Bhai Mani Singh",
+        "Bhai Taru Singh",
+        "Bhai Mati Das"
+      ],
+      "explanation": "Bhai Taru Singh of Puhla was brought before Zakariya Khan in Lahore. His refusal to give up his unshorn hair is central to accounts of his martyrdom."
+    },
+    "hi": {
+      "stem": "केश कटवाने से इनकार करने पर 1745 में लाहौर में किस सिख शहीद की खोपड़ी उतारी गई?",
+      "options": [
+        "बाबा दीप सिंह",
+        "भाई मनी सिंह",
+        "भाई तारू सिंह",
+        "भाई मति दास"
+      ],
+      "explanation": "पूहला के भाई तारू सिंह को लाहौर में ज़करिया खाँ के सामने पेश किया गया। उनकी शहादत के वृत्तांत में केश कटवाने से इनकार का विशेष उल्लेख है।"
+    },
+    "pa": {
+      "stem": "ਕੇਸ ਕਟਵਾਉਣ ਤੋਂ ਇਨਕਾਰ ਕਰਨ ਉੱਤੇ 1745 ਵਿੱਚ ਲਾਹੌਰ ਵਿੱਚ ਕਿਹੜੇ ਸਿੱਖ ਸ਼ਹੀਦ ਦੀ ਖੋਪਰੀ ਲਾਹੀ ਗਈ?",
+      "options": [
+        "ਬਾਬਾ ਦੀਪ ਸਿੰਘ",
+        "ਭਾਈ ਮਨੀ ਸਿੰਘ",
+        "ਭਾਈ ਤਾਰੂ ਸਿੰਘ",
+        "ਭਾਈ ਮਤੀ ਦਾਸ"
+      ],
+      "explanation": "ਪੂਹਲਾ ਦੇ ਭਾਈ ਤਾਰੂ ਸਿੰਘ ਜੀ ਨੂੰ ਲਾਹੌਰ ਵਿੱਚ ਜ਼ਕਰੀਆ ਖ਼ਾਨ ਅੱਗੇ ਪੇਸ਼ ਕੀਤਾ ਗਿਆ। ਉਨ੍ਹਾਂ ਦੀ ਸ਼ਹੀਦੀ ਦੇ ਬਿਰਤਾਂਤ ਵਿੱਚ ਕੇਸ ਕਟਵਾਉਣ ਤੋਂ ਇਨਕਾਰ ਦਾ ਖ਼ਾਸ ਜ਼ਿਕਰ ਹੈ।"
+    }
+  },
+  {
+    "id": 142,
+    "ql": 90,
+    "difficulty": "Hard",
+    "sources": [
+      "042"
+    ],
+    "aliases": [
+      "042"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Consider the following statements:\nI. Sirhind served as Banda Singh Bahadur's capital.\nII. Sirhind was captured in 1710.\nIII. Gurdas Nangal was the site of his final major siege in 1715.\nIV. He was executed in Delhi in 1716.\nWhich of the statements given above are correct?",
+      "options": [
+        "I, III and IV only",
+        "II, III and IV only",
+        "I, II and III only",
+        "I, II, III and IV"
+      ],
+      "explanation": "Banda Singh Bahadur captured Sirhind in 1710 but made Lohgarh his capital. His last major siege ended at Gurdas Nangal in 1715, a year before his execution in Delhi."
+    },
+    "hi": {
+      "stem": "निम्न कथनों पर विचार करें:\nⅠ. सरहिंद बंदा सिंह बहादुर की राजधानी थी।\nⅡ. सरहिंद पर 1710 में कब्जा किया गया।\nⅢ. गुरदास नंगल 1715 में उनकी अंतिम बड़ी घेराबंदी का स्थान था।\nⅣ. उन्हें 1716 में दिल्ली में मृत्युदंड दिया गया।\nउपर्युक्त में से कौन-से कथन सही हैं?",
+      "options": [
+        "केवल Ⅰ, Ⅲ और Ⅳ",
+        "केवल Ⅱ, Ⅲ और Ⅳ",
+        "केवल Ⅰ, Ⅱ और Ⅲ",
+        "Ⅰ, Ⅱ, Ⅲ और Ⅳ"
+      ],
+      "explanation": "बंदा सिंह बहादुर ने 1710 में सरहिंद जीता लेकिन राजधानी लोहगढ़ को बनाया। गुरदास नंगल की घेराबंदी 1715 में समाप्त हुई और अगले वर्ष उन्हें दिल्ली में मृत्युदंड दिया गया।"
+    },
+    "pa": {
+      "stem": "ਹੇਠ ਲਿਖੇ ਕਥਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nⅠ. ਸਰਹਿੰਦ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੀ ਰਾਜਧਾਨੀ ਸੀ।\nⅡ. ਸਰਹਿੰਦ ਉੱਤੇ 1710 ਵਿੱਚ ਕਬਜ਼ਾ ਕੀਤਾ ਗਿਆ।\nⅢ. ਗੁਰਦਾਸ ਨੰਗਲ 1715 ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੀ ਆਖ਼ਰੀ ਵੱਡੀ ਘੇਰਾਬੰਦੀ ਦਾ ਸਥਾਨ ਸੀ।\nⅣ. ਉਨ੍ਹਾਂ ਨੂੰ 1716 ਵਿੱਚ ਦਿੱਲੀ ਵਿੱਚ ਮੌਤ ਦੀ ਸਜ਼ਾ ਦਿੱਤੀ ਗਈ।\nਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?",
+      "options": [
+        "ਸਿਰਫ਼ Ⅰ, Ⅲ ਅਤੇ Ⅳ",
+        "ਸਿਰਫ਼ Ⅱ, Ⅲ ਅਤੇ Ⅳ",
+        "ਸਿਰਫ਼ Ⅰ, Ⅱ ਅਤੇ Ⅲ",
+        "Ⅰ, Ⅱ, Ⅲ ਅਤੇ Ⅳ"
+      ],
+      "explanation": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ 1710 ਵਿੱਚ ਸਰਹਿੰਦ ਜਿੱਤਿਆ ਪਰ ਰਾਜਧਾਨੀ ਲੋਹਗੜ੍ਹ ਨੂੰ ਬਣਾਇਆ। ਗੁਰਦਾਸ ਨੰਗਲ ਦੀ ਘੇਰਾਬੰਦੀ 1715 ਵਿੱਚ ਮੁੱਕੀ ਅਤੇ ਅਗਲੇ ਸਾਲ ਉਨ੍ਹਾਂ ਨੂੰ ਦਿੱਲੀ ਵਿਖੇ ਸ਼ਹੀਦ ਕੀਤਾ ਗਿਆ।"
+    }
+  },
+  {
+    "id": 152,
+    "ql": 90,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-362"
+    ],
+    "aliases": [
+      "GAP-362"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which Persian history by Khafi Khan describes both Guru Gobind Singh and Banda Singh Bahadur?",
+      "options": [
+        "Ibratnama",
+        "Dabistan-i-Mazahib",
+        "Tuzuk-i-Jahangiri",
+        "Muntakhab-ul-Lubab"
+      ],
+      "explanation": "Khafi Khan wrote Muntakhab-ul-Lubab in Persian, though its title is Arabic."
+    },
+    "hi": {
+      "stem": "खाफी खान के किस फारसी इतिहास ग्रंथ में गुरु गोबिंद सिंह जी और बंदा सिंह बहादुर दोनों का वर्णन है?",
+      "options": [
+        "इबरतनामा",
+        "दबिस्तान-ए-मजाहिब",
+        "तुजुक-ए-जहाँगीरी",
+        "मुंतखब-उल-लुबाब"
+      ],
+      "explanation": "मुंतखब-उल-लुबाब का शीर्षक अरबी में है, जबकि खाफी खान ने यह ग्रंथ फारसी में लिखा था।"
+    },
+    "pa": {
+      "stem": "ਖ਼ਾਫ਼ੀ ਖ਼ਾਨ ਦੇ ਕਿਹੜੇ ਫ਼ਾਰਸੀ ਇਤਿਹਾਸ ਗ੍ਰੰਥ ਵਿੱਚ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਅਤੇ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੋਵਾਂ ਦਾ ਜ਼ਿਕਰ ਹੈ?",
+      "options": [
+        "ਇਬਰਤਨਾਮਾ",
+        "ਦਬਿਸਤਾਨ-ਏ-ਮਜ਼ਾਹਿਬ",
+        "ਤੁਜ਼ਕ-ਏ-ਜਹਾਂਗੀਰੀ",
+        "ਮੁੰਤਖ਼ਬ-ਉਲ-ਲੁਬਾਬ"
+      ],
+      "explanation": "ਮੁੰਤਖ਼ਬ-ਉਲ-ਲੁਬਾਬ ਦਾ ਸਿਰਲੇਖ ਅਰਬੀ ਵਿੱਚ ਹੈ ਪਰ ਖ਼ਾਫ਼ੀ ਖ਼ਾਨ ਨੇ ਇਹ ਗ੍ਰੰਥ ਫ਼ਾਰਸੀ ਵਿੱਚ ਲਿਖਿਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 153,
+    "ql": 90,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-363"
+    ],
+    "aliases": [
+      "GAP-363"
+    ],
+    "correctIndex": 2,
+    "en": {
+      "stem": "In which Persian work did Mirza Muhammad Harisi describe seeing Banda Singh Bahadur in an iron cage in Delhi?",
+      "options": [
+        "Tuzuk-i-Jahangiri",
+        "Dabistan-i-Mazahib",
+        "Ibratnama",
+        "Muntakhab-ul-Lubab"
+      ],
+      "explanation": "Harisi witnessed the procession in Delhi. His Ibratnama describes the iron cage on an elephant and is distinct from the work of the same title by Kamraj."
+    },
+    "hi": {
+      "stem": "मिर्ज़ा मुहम्मद हारिसी ने दिल्ली में बंदा सिंह बहादुर को लोहे के पिंजरे में देखने का वर्णन किस फ़ारसी ग्रंथ में किया?",
+      "options": [
+        "तुजुक-ए-जहाँगीरी",
+        "दबिस्तान-ए-मजाहिब",
+        "इबरतनामा",
+        "मुंतखब-उल-लुबाब"
+      ],
+      "explanation": "हारिसी ने दिल्ली में जुलूस स्वयं देखा था। उनके इबरतनामा में हाथी पर रखे लोहे के पिंजरे का वर्णन है। कामराज ने भी इसी नाम से अलग ग्रंथ लिखा था।"
+    },
+    "pa": {
+      "stem": "ਮਿਰਜ਼ਾ ਮੁਹੰਮਦ ਹਾਰਿਸੀ ਨੇ ਦਿੱਲੀ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੂੰ ਲੋਹੇ ਦੇ ਪਿੰਜਰੇ ਵਿੱਚ ਵੇਖਣ ਦਾ ਜ਼ਿਕਰ ਕਿਹੜੇ ਫ਼ਾਰਸੀ ਗ੍ਰੰਥ ਵਿੱਚ ਕੀਤਾ?",
+      "options": [
+        "ਤੁਜ਼ਕ-ਏ-ਜਹਾਂਗੀਰੀ",
+        "ਦਬਿਸਤਾਨ-ਏ-ਮਜ਼ਾਹਿਬ",
+        "ਇਬਰਤਨਾਮਾ",
+        "ਮੁੰਤਖ਼ਬ-ਉਲ-ਲੁਬਾਬ"
+      ],
+      "explanation": "ਹਾਰਿਸੀ ਨੇ ਦਿੱਲੀ ਵਿੱਚ ਜਲੂਸ ਆਪ ਵੇਖਿਆ ਸੀ। ਉਨ੍ਹਾਂ ਦੇ ਇਬਰਤਨਾਮੇ ਵਿੱਚ ਹਾਥੀ ਉੱਤੇ ਰੱਖੇ ਲੋਹੇ ਦੇ ਪਿੰਜਰੇ ਦਾ ਵੇਰਵਾ ਹੈ। ਕਾਮਰਾਜ ਨੇ ਵੀ ਇਸੇ ਨਾਂ ਦੀ ਵੱਖਰੀ ਰਚਨਾ ਲਿਖੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 163,
+    "ql": 90,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-517"
+    ],
+    "aliases": [
+      "GAP-517"
+    ],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Who killed Massa Ranghar in 1740 for dishonouring Harmandir Sahib?",
+      "options": [
+        "Mehtab Singh and Sukha Singh",
+        "Bota Singh and Garja Singh",
+        "Baj Singh and Fateh Singh",
+        "Mati Das and Sati Das"
+      ],
+      "explanation": "Zakariya Khan appointed Massa Ranghar kotwal of Amritsar. Mehtab Singh and Sukha Singh came from Rajasthan to confront him over the desecration of Harmandir Sahib."
+    },
+    "hi": {
+      "stem": "हरिमंदिर साहिब का अपमान करने पर 1740 में मस्सा रंघड़ को किसने मारा?",
+      "options": [
+        "मेहताब सिंह और सुक्खा सिंह",
+        "बोता सिंह और गरजा सिंह",
+        "बाज सिंह और फतेह सिंह",
+        "मति दास और सती दास"
+      ],
+      "explanation": "ज़करिया खाँ ने मस्सा रंगड़ को अमृतसर का कोतवाल बनाया था। हरिमंदिर साहिब की बेअदबी का समाचार पाकर मेहताब सिंह और सुखा सिंह राजस्थान से आए।"
+    },
+    "pa": {
+      "stem": "ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਦੀ ਬੇਅਦਬੀ ਕਰਨ ਉੱਤੇ 1740 ਵਿੱਚ ਮੱਸਾ ਰੰਘੜ ਨੂੰ ਕਿਸ ਨੇ ਮਾਰਿਆ?",
+      "options": [
+        "ਮਹਿਤਾਬ ਸਿੰਘ ਅਤੇ ਸੁੱਖਾ ਸਿੰਘ",
+        "ਬੋਤਾ ਸਿੰਘ ਅਤੇ ਗਰਜਾ ਸਿੰਘ",
+        "ਬਾਜ ਸਿੰਘ ਅਤੇ ਫ਼ਤਹਿ ਸਿੰਘ",
+        "ਮਤੀ ਦਾਸ ਅਤੇ ਸਤੀ ਦਾਸ"
+      ],
+      "explanation": "ਜ਼ਕਰੀਆ ਖ਼ਾਨ ਨੇ ਮੱਸੇ ਰੰਘੜ ਨੂੰ ਅੰਮ੍ਰਿਤਸਰ ਦਾ ਕੋਤਵਾਲ ਬਣਾਇਆ ਸੀ। ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਦੀ ਬੇਅਦਬੀ ਦੀ ਖ਼ਬਰ ਮਿਲਣ ’ਤੇ ਮਹਿਤਾਬ ਸਿੰਘ ਤੇ ਸੁੱਖਾ ਸਿੰਘ ਰਾਜਸਥਾਨ ਤੋਂ ਆਏ।"
+    }
+  },
+  {
+    "id": 164,
+    "ql": 90,
+    "difficulty": "Hard",
+    "sources": [
+      "GAP-518"
+    ],
+    "aliases": [
+      "GAP-518"
+    ],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which granthi of Harmandir Sahib was martyred at Lahore by being dismembered joint by joint?",
+      "options": [
+        "Bhai Gurdas",
+        "Bhai Mani Singh",
+        "Bhai Nand Lal",
+        "Bhai Taru Singh"
+      ],
+      "explanation": "Bhai Mani Singh served at Harmandir Sahib in Amritsar. His martyrdom at Lahore belongs to the period of Mughal repression after Banda Singh Bahadur’s death."
+    },
+    "hi": {
+      "stem": "हरिमंदिर साहिब के किस ग्रंथी को लाहौर में अंग-अंग काटकर शहीद किया गया?",
+      "options": [
+        "भाई गुरदास",
+        "भाई मनी सिंह",
+        "भाई नंद लाल",
+        "भाई तारू सिंह"
+      ],
+      "explanation": "भाई मनी सिंह ने अमृतसर के हरिमंदिर साहिब में सेवा की। लाहौर में उनकी शहादत बंदा सिंह बहादुर की मृत्यु के बाद के मुग़ल दमन के दौर में हुई।"
+    },
+    "pa": {
+      "stem": "ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਦੇ ਕਿਹੜੇ ਗ੍ਰੰਥੀ ਨੂੰ ਲਾਹੌਰ ਵਿੱਚ ਬੰਦ-ਬੰਦ ਕੱਟ ਕੇ ਸ਼ਹੀਦ ਕੀਤਾ ਗਿਆ?",
+      "options": [
+        "ਭਾਈ ਗੁਰਦਾਸ",
+        "ਭਾਈ ਮਨੀ ਸਿੰਘ",
+        "ਭਾਈ ਨੰਦ ਲਾਲ",
+        "ਭਾਈ ਤਾਰੂ ਸਿੰਘ"
+      ],
+      "explanation": "ਭਾਈ ਮਨੀ ਸਿੰਘ ਜੀ ਨੇ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਹਰਿਮੰਦਰ ਸਾਹਿਬ ਵਿਖੇ ਸੇਵਾ ਕੀਤੀ। ਲਾਹੌਰ ਵਿੱਚ ਉਨ੍ਹਾਂ ਦੀ ਸ਼ਹੀਦੀ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੀ ਸ਼ਹੀਦੀ ਤੋਂ ਬਾਅਦ ਮੁਗ਼ਲ ਜ਼ੁਲਮ ਦੇ ਦੌਰ ਵਿੱਚ ਹੋਈ।"
+    }
+  },
+  {
+    "id": 168,
+    "ql": 90,
+    "difficulty": "Medium",
+    "sources": [
+      "GAP-522"
+    ],
+    "aliases": [
+      "GAP-522"
+    ],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which group opposed the Bandai Sikhs in the dispute that followed Banda Singh’s death?",
+      "options": [
+        "Budha Dal",
+        "Nishanwalia Misl",
+        "Taruna Dal",
+        "Tat Khalsa"
+      ],
+      "explanation": "The dispute concerned religious authority. Budha Dal and Taruna Dal were later military divisions."
+    },
+    "hi": {
+      "stem": "बंदा सिंह की मृत्यु के बाद हुए विवाद में बंदई सिखों का विरोध किसने किया?",
+      "options": [
+        "बुड्ढा दल",
+        "निशानवालिया मिसल",
+        "तरुणा दल",
+        "तत खालसा"
+      ],
+      "explanation": "विवाद धार्मिक नेतृत्व को लेकर था। बुड्ढा दल और तरुणा दल बाद के सैनिक संगठन थे।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਦੀ ਮੌਤ ਮਗਰੋਂ ਹੋਏ ਵਿਵਾਦ ਵਿੱਚ ਬੰਦਈ ਸਿੱਖਾਂ ਦਾ ਵਿਰੋਧ ਕਿਸ ਨੇ ਕੀਤਾ?",
+      "options": [
+        "ਬੁੱਢਾ ਦਲ",
+        "ਨਿਸ਼ਾਨਵਾਲੀਆ ਮਿਸਲ",
+        "ਤਰੁਣਾ ਦਲ",
+        "ਤੱਤ ਖ਼ਾਲਸਾ"
+      ],
+      "explanation": "ਵਿਵਾਦ ਧਾਰਮਿਕ ਅਗਵਾਈ ਬਾਰੇ ਸੀ। ਬੁੱਢਾ ਦਲ ਅਤੇ ਤਰੁਣਾ ਦਲ ਬਾਅਦ ਦੇ ਫ਼ੌਜੀ ਜਥੇ ਸਨ।"
+    }
+  },
+  {
+    "id": 201,
+    "ql": 84,
+    "difficulty": "Medium",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "At which shrine near Kasur did Lachhman Dev join the Bairagi Ram Das, according to The Encyclopaedia of Sikhism?",
+      "options": [
+        "Ram Tirath",
+        "Katas Raj",
+        "Ram Thamman",
+        "Tilla Jogian"
+      ],
+      "explanation": "Lachhman Dev first studied under Janaki Prasad. At Ram Thamman he joined Ram Das and acquired the name Madho Das."
+    },
+    "hi": {
+      "stem": "सिख धर्म विश्वकोश के अनुसार कसूर के पास किस तीर्थ पर लछमन देव बैरागी राम दास के साथ हो गए?",
+      "options": [
+        "राम तीर्थ",
+        "कटास राज",
+        "राम थम्मन",
+        "टिल्ला जोगियाँ"
+      ],
+      "explanation": "लछमन देव ने पहले जानकी प्रसाद से शिक्षा ली। राम थम्मन में वे राम दास के साथ हो गए और उन्हें माधो दास नाम मिला।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਧਰਮ ਵਿਸ਼ਵਕੋਸ਼ ਅਨੁਸਾਰ ਕਸੂਰ ਨੇੜੇ ਕਿਹੜੇ ਅਸਥਾਨ ’ਤੇ ਲਛਮਣ ਦੇਵ ਬੈਰਾਗੀ ਰਾਮ ਦਾਸ ਨਾਲ ਰਲ ਗਏ?",
+      "options": [
+        "ਰਾਮ ਤੀਰਥ",
+        "ਕਟਾਸ ਰਾਜ",
+        "ਰਾਮ ਥੰਮਣ",
+        "ਟਿੱਲਾ ਜੋਗੀਆਂ"
+      ],
+      "explanation": "ਲਛਮਣ ਦੇਵ ਨੇ ਪਹਿਲਾਂ ਜਾਨਕੀ ਪ੍ਰਸਾਦ ਤੋਂ ਸਿੱਖਿਆ ਲਈ। ਰਾਮ ਥੰਮਣ ਵਿਖੇ ਉਹ ਰਾਮ ਦਾਸ ਨਾਲ ਰਲ ਗਏ ਤੇ ਉਨ੍ਹਾਂ ਦਾ ਨਾਂ ਮਾਧੋ ਦਾਸ ਪਿਆ।"
+    }
+  },
+  {
+    "id": 202,
+    "ql": 84,
+    "difficulty": "Medium",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Where did Madho Das study yoga under Aughar Nath before settling at Nanded?",
+      "options": [
+        "Hardwar on the Ganga",
+        "Panchvati near Nashik",
+        "Paithan near the Godavari",
+        "Pushkar near Ajmer"
+      ],
+      "explanation": "Madho Das learnt yoga in the woods of Panchvati. After his teacher died, he moved from Nashik to Nanded and established a monastery."
+    },
+    "hi": {
+      "stem": "नांदेड़ में बसने से पहले माधो दास ने औघड़ नाथ से योग कहाँ सीखा?",
+      "options": [
+        "गंगा के किनारे हरिद्वार",
+        "नासिक के पास पंचवटी",
+        "गोदावरी के किनारे पैठण",
+        "अजमेर के पास पुष्कर"
+      ],
+      "explanation": "माधो दास ने पंचवटी के जंगलों में योग सीखा। अपने गुरु की मृत्यु के बाद वे नासिक से नांदेड़ गए और वहाँ मठ बनाया।"
+    },
+    "pa": {
+      "stem": "ਨਾਂਦੇੜ ਵੱਸਣ ਤੋਂ ਪਹਿਲਾਂ ਮਾਧੋ ਦਾਸ ਨੇ ਔਘੜ ਨਾਥ ਤੋਂ ਯੋਗ ਕਿੱਥੇ ਸਿੱਖਿਆ?",
+      "options": [
+        "ਗੰਗਾ ਕੰਢੇ ਹਰਿਦੁਆਰ",
+        "ਨਾਸਿਕ ਨੇੜੇ ਪੰਚਵਟੀ",
+        "ਗੋਦਾਵਰੀ ਕੰਢੇ ਪੈਠਣ",
+        "ਅਜਮੇਰ ਨੇੜੇ ਪੁਸ਼ਕਰ"
+      ],
+      "explanation": "ਮਾਧੋ ਦਾਸ ਨੇ ਪੰਚਵਟੀ ਦੇ ਜੰਗਲਾਂ ਵਿੱਚ ਯੋਗ ਸਿੱਖਿਆ। ਆਪਣੇ ਗੁਰੂ ਦੀ ਮੌਤ ਮਗਰੋਂ ਉਹ ਨਾਸਿਕ ਤੋਂ ਨਾਂਦੇੜ ਗਏ ਤੇ ਉੱਥੇ ਮੱਠ ਬਣਾਇਆ।"
+    }
+  },
+  {
+    "id": 203,
+    "ql": 84,
+    "difficulty": "Medium",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which set of objects did Guru Gobind Singh give Banda Singh as marks of authority at Nanded?",
+      "options": [
+        "Drum, sword and five coins",
+        "Seal, sword and five coins",
+        "Seal, banner and five arrows",
+        "Drum, banner and five arrows"
+      ],
+      "explanation": "The drum, banner and arrows marked the Guru’s commission in 1708. The seal and coinage belong to the later period of Sikh rule in Punjab."
+    },
+    "hi": {
+      "stem": "गुरु गोबिंद सिंह ने नांदेड़ में बंदा सिंह को अधिकार के प्रतीक के रूप में कौन-सी वस्तुएँ दीं?",
+      "options": [
+        "नगाड़ा, तलवार और पाँच सिक्के",
+        "मुहर, तलवार और पाँच सिक्के",
+        "मुहर, ध्वज और पाँच तीर",
+        "नगाड़ा, ध्वज और पाँच तीर"
+      ],
+      "explanation": "नगाड़ा, ध्वज और तीर 1708 में गुरु से मिले अधिकार के चिह्न थे। मुहर और सिक्के पंजाब में बाद के सिख शासन के समय के हैं।"
+    },
+    "pa": {
+      "stem": "ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਨਾਂਦੇੜ ਵਿਖੇ ਬੰਦਾ ਸਿੰਘ ਨੂੰ ਅਧਿਕਾਰ ਦੀ ਨਿਸ਼ਾਨੀ ਵਜੋਂ ਕਿਹੜੀਆਂ ਵਸਤਾਂ ਦਿੱਤੀਆਂ?",
+      "options": [
+        "ਨਗਾਰਾ, ਤਲਵਾਰ ਤੇ ਪੰਜ ਸਿੱਕੇ",
+        "ਮੋਹਰ, ਤਲਵਾਰ ਤੇ ਪੰਜ ਸਿੱਕੇ",
+        "ਮੋਹਰ, ਝੰਡਾ ਤੇ ਪੰਜ ਤੀਰ",
+        "ਨਗਾਰਾ, ਝੰਡਾ ਤੇ ਪੰਜ ਤੀਰ"
+      ],
+      "explanation": "ਨਗਾਰਾ, ਝੰਡਾ ਤੇ ਤੀਰ 1708 ਵਿੱਚ ਗੁਰੂ ਜੀ ਵੱਲੋਂ ਦਿੱਤੇ ਅਧਿਕਾਰ ਦੀਆਂ ਨਿਸ਼ਾਨੀਆਂ ਸਨ। ਮੋਹਰ ਤੇ ਸਿੱਕੇ ਪੰਜਾਬ ਵਿੱਚ ਬਾਅਦ ਦੇ ਸਿੱਖ ਰਾਜ ਵੇਲੇ ਦੇ ਹਨ।"
+    }
+  },
+  {
+    "id": 204,
+    "ql": 85,
+    "difficulty": "Medium",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which brothers from the family of Chaudhary Phul provided material support for Banda Singh’s Punjab campaign?",
+      "options": [
+        "Ram Singh and Tilok Singh",
+        "Karam Singh and Dharam Singh",
+        "Binod Singh and Kahan Singh",
+        "Ali Singh and Mali Singh"
+      ],
+      "explanation": "Ram Singh and Tilok Singh were ancestors of the Phulkian rulers. Ali Singh and Mali Singh came from Salaudi near Sirhind."
+    },
+    "hi": {
+      "stem": "चौधरी फूल के परिवार के किन भाइयों ने पंजाब की मुहिम में बंदा सिंह को साधन उपलब्ध कराए?",
+      "options": [
+        "राम सिंह और तिलोक सिंह",
+        "करम सिंह और धरम सिंह",
+        "बिनोद सिंह और काहन सिंह",
+        "अली सिंह और माली सिंह"
+      ],
+      "explanation": "राम सिंह और तिलोक सिंह फूलकियाँ शासकों के पूर्वज थे। अली सिंह और माली सिंह सरहिंद के पास सलौदी से थे।"
+    },
+    "pa": {
+      "stem": "ਚੌਧਰੀ ਫੂਲ ਦੇ ਪਰਿਵਾਰ ਦੇ ਕਿਹੜੇ ਭਰਾਵਾਂ ਨੇ ਪੰਜਾਬ ਦੀ ਮੁਹਿੰਮ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਦੀ ਮਾਲੀ ਮਦਦ ਕੀਤੀ?",
+      "options": [
+        "ਰਾਮ ਸਿੰਘ ਤੇ ਤਿਲੋਕ ਸਿੰਘ",
+        "ਕਰਮ ਸਿੰਘ ਤੇ ਧਰਮ ਸਿੰਘ",
+        "ਬਿਨੋਦ ਸਿੰਘ ਤੇ ਕਾਹਨ ਸਿੰਘ",
+        "ਅਲੀ ਸਿੰਘ ਤੇ ਮਾਲੀ ਸਿੰਘ"
+      ],
+      "explanation": "ਰਾਮ ਸਿੰਘ ਤੇ ਤਿਲੋਕ ਸਿੰਘ ਫੂਲਕੀਆਂ ਰਿਆਸਤਾਂ ਦੇ ਸ਼ਾਸਕਾਂ ਦੇ ਵਡੇਰੇ ਸਨ। ਅਲੀ ਸਿੰਘ ਤੇ ਮਾਲੀ ਸਿੰਘ ਸਰਹਿੰਦ ਨੇੜੇ ਸਲੌਦੀ ਤੋਂ ਸਨ।"
+    }
+  },
+  {
+    "id": 205,
+    "ql": 85,
+    "difficulty": "Medium",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Before advancing on Sirhind, Banda Singh took a longer route to allow Sikh forces from which two regions to join him?",
+      "options": [
+        "Majha and Doaba",
+        "Doaba and Malwa",
+        "Majha and Puadh",
+        "Malwa and Pothohar"
+      ],
+      "explanation": "The operations at Kapuri and Sadhaura gave the Majha and Doaba contingents time to join the main force before it faced Wazir Khan."
+    },
+    "hi": {
+      "stem": "सरहिंद पर चढ़ाई से पहले बंदा सिंह ने किन दो क्षेत्रों की सिख टुकड़ियों को साथ आने का समय देने के लिए लंबा रास्ता अपनाया?",
+      "options": [
+        "माझा और दोआबा",
+        "दोआबा और मालवा",
+        "माझा और पुआध",
+        "मालवा और पोठोहार"
+      ],
+      "explanation": "कपूरी और सढौरा की मुहिमों से माझा और दोआबा के जत्थों को वज़ीर खाँ से मुकाबले से पहले मुख्य सेना से मिलने का समय मिला।"
+    },
+    "pa": {
+      "stem": "ਸਰਹਿੰਦ ’ਤੇ ਚੜ੍ਹਾਈ ਤੋਂ ਪਹਿਲਾਂ ਬੰਦਾ ਸਿੰਘ ਨੇ ਕਿਹੜੇ ਦੋ ਇਲਾਕਿਆਂ ਦੇ ਸਿੱਖ ਜਥਿਆਂ ਨੂੰ ਨਾਲ ਰਲਣ ਦਾ ਸਮਾਂ ਦੇਣ ਲਈ ਲੰਮਾ ਰਸਤਾ ਅਪਣਾਇਆ?",
+      "options": [
+        "ਮਾਝਾ ਤੇ ਦੁਆਬਾ",
+        "ਦੁਆਬਾ ਤੇ ਮਾਲਵਾ",
+        "ਮਾਝਾ ਤੇ ਪੁਆਧ",
+        "ਮਾਲਵਾ ਤੇ ਪੋਠੋਹਾਰ"
+      ],
+      "explanation": "ਕਪੂਰੀ ਤੇ ਸਢੌਰੇ ਦੀਆਂ ਮੁਹਿੰਮਾਂ ਕਾਰਨ ਮਾਝੇ ਤੇ ਦੁਆਬੇ ਦੇ ਜਥਿਆਂ ਨੂੰ ਵਜ਼ੀਰ ਖ਼ਾਨ ਨਾਲ ਟਾਕਰੇ ਤੋਂ ਪਹਿਲਾਂ ਮੁੱਖ ਫ਼ੌਜ ਨਾਲ ਰਲਣ ਦਾ ਸਮਾਂ ਮਿਲਿਆ।"
+    }
+  },
+  {
+    "id": 206,
+    "ql": 85,
+    "difficulty": "Medium",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "At which battle had Pir Buddhu Shah helped Guru Gobind Singh before incurring the hostility of Sadhaura’s ruler?",
+      "options": [
+        "Nadaun",
+        "Chamkaur",
+        "Muktsar",
+        "Bhangani"
+      ],
+      "explanation": "The Pir supported the Guru at Bhangani. His execution by Usman Khan later became a reason for Banda Singh’s attack on Sadhaura."
+    },
+    "hi": {
+      "stem": "सढौरा के शासक की नाराज़गी का कारण बनी पीर बुद्धू शाह की मदद गुरु गोबिंद सिंह को किस लड़ाई में मिली थी?",
+      "options": [
+        "नादौन",
+        "चमकौर",
+        "मुक्तसर",
+        "भंगाणी"
+      ],
+      "explanation": "पीर ने भंगाणी में गुरु का साथ दिया था। उस्मान खाँ के हाथों पीर की हत्या बाद में बंदा सिंह की सढौरा पर चढ़ाई का एक कारण बनी।"
+    },
+    "pa": {
+      "stem": "ਪੀਰ ਬੁੱਧੂ ਸ਼ਾਹ ਨੇ ਕਿਹੜੀ ਲੜਾਈ ਵਿੱਚ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਦੀ ਮਦਦ ਕੀਤੀ ਸੀ ਜਿਸ ਕਾਰਨ ਸਢੌਰੇ ਦਾ ਹਾਕਮ ਉਨ੍ਹਾਂ ਨਾਲ ਵੈਰ ਰੱਖਣ ਲੱਗਾ?",
+      "options": [
+        "ਨਦੌਣ",
+        "ਚਮਕੌਰ",
+        "ਮੁਕਤਸਰ",
+        "ਭੰਗਾਣੀ"
+      ],
+      "explanation": "ਪੀਰ ਜੀ ਨੇ ਭੰਗਾਣੀ ਵਿੱਚ ਗੁਰੂ ਜੀ ਦਾ ਸਾਥ ਦਿੱਤਾ ਸੀ। ਉਸਮਾਨ ਖ਼ਾਨ ਵੱਲੋਂ ਪੀਰ ਜੀ ਨੂੰ ਕਤਲ ਕਰਵਾਉਣਾ ਬਾਅਦ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਦੀ ਸਢੌਰੇ ਉੱਤੇ ਚੜ੍ਹਾਈ ਦਾ ਇੱਕ ਕਾਰਨ ਬਣਿਆ।"
+    }
+  },
+  {
+    "id": 207,
+    "ql": 86,
+    "difficulty": "Medium",
+    "sources": [
+      "BI"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Who commanded the Sikh left wing facing Sher Muhammad Khan’s troops at Chappar Chiri?",
+      "options": [
+        "Ali Singh",
+        "Binod Singh",
+        "Baj Singh",
+        "Gulab Singh"
+      ],
+      "explanation": "Binod Singh led the Sikh left against the Mughal right. Baj Singh commanded the opposite wing of the Sikh army."
+    },
+    "hi": {
+      "stem": "चप्पड़ चिड़ी में शेर मुहम्मद खाँ की टुकड़ी के सामने सिख सेना के बाएँ मोर्चे की कमान किसने सँभाली?",
+      "options": [
+        "अली सिंह",
+        "बिनोद सिंह",
+        "बाज सिंह",
+        "गुलाब सिंह"
+      ],
+      "explanation": "बिनोद सिंह ने सिख सेना के बाएँ मोर्चे से मुग़ल सेना के दाएँ मोर्चे का सामना किया। सिख सेना का दायाँ मोर्चा बाज सिंह के पास था।"
+    },
+    "pa": {
+      "stem": "ਚੱਪੜ ਚਿੜੀ ਵਿਖੇ ਸ਼ੇਰ ਮੁਹੰਮਦ ਖ਼ਾਨ ਦੀ ਟੁਕੜੀ ਸਾਹਮਣੇ ਸਿੱਖ ਫ਼ੌਜ ਦੇ ਖੱਬੇ ਮੋਰਚੇ ਦੀ ਕਮਾਨ ਕਿਸ ਨੇ ਸੰਭਾਲੀ?",
+      "options": [
+        "ਅਲੀ ਸਿੰਘ",
+        "ਬਿਨੋਦ ਸਿੰਘ",
+        "ਬਾਜ ਸਿੰਘ",
+        "ਗੁਲਾਬ ਸਿੰਘ"
+      ],
+      "explanation": "ਬਿਨੋਦ ਸਿੰਘ ਨੇ ਸਿੱਖ ਫ਼ੌਜ ਦੇ ਖੱਬੇ ਮੋਰਚੇ ਤੋਂ ਮੁਗ਼ਲ ਫ਼ੌਜ ਦੇ ਸੱਜੇ ਮੋਰਚੇ ਦਾ ਟਾਕਰਾ ਕੀਤਾ। ਸਿੱਖਾਂ ਦਾ ਸੱਜਾ ਮੋਰਚਾ ਬਾਜ ਸਿੰਘ ਕੋਲ ਸੀ।"
+    }
+  },
+  {
+    "id": 208,
+    "ql": 86,
+    "difficulty": "Medium",
+    "sources": [
+      "A"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which brothers left the service of Wazir Khan of Sirhind to join Banda Singh Bahadur?",
+      "options": [
+        "Karam Singh and Dharam Singh",
+        "Ram Singh and Tilok Singh",
+        "Ali Singh and Mali Singh",
+        "Baj Singh and Fateh Singh"
+      ],
+      "explanation": "Ali Singh of Salaudi left Wazir Khan’s service first. His brother Mali Singh followed him into Banda Singh’s army."
+    },
+    "hi": {
+      "stem": "सरहिंद के वज़ीर खाँ की सेवा छोड़कर कौन-से भाई बंदा सिंह बहादुर से आ मिले?",
+      "options": [
+        "करम सिंह और धरम सिंह",
+        "राम सिंह और तिलोक सिंह",
+        "अली सिंह और माली सिंह",
+        "बाज सिंह और फ़तेह सिंह"
+      ],
+      "explanation": "सलौदी के अली सिंह ने पहले वज़ीर खाँ की सेवा छोड़ी। उनके बाद उनके भाई माली सिंह भी बंदा सिंह की सेना में आ गए।"
+    },
+    "pa": {
+      "stem": "ਸਰਹਿੰਦ ਦੇ ਵਜ਼ੀਰ ਖ਼ਾਨ ਦੀ ਨੌਕਰੀ ਛੱਡ ਕੇ ਕਿਹੜੇ ਭਰਾ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨਾਲ ਆ ਰਲੇ?",
+      "options": [
+        "ਕਰਮ ਸਿੰਘ ਤੇ ਧਰਮ ਸਿੰਘ",
+        "ਰਾਮ ਸਿੰਘ ਤੇ ਤਿਲੋਕ ਸਿੰਘ",
+        "ਅਲੀ ਸਿੰਘ ਤੇ ਮਾਲੀ ਸਿੰਘ",
+        "ਬਾਜ ਸਿੰਘ ਤੇ ਫ਼ਤਹਿ ਸਿੰਘ"
+      ],
+      "explanation": "ਸਲੌਦੀ ਦੇ ਅਲੀ ਸਿੰਘ ਨੇ ਪਹਿਲਾਂ ਵਜ਼ੀਰ ਖ਼ਾਨ ਦੀ ਨੌਕਰੀ ਛੱਡੀ। ਉਨ੍ਹਾਂ ਮਗਰੋਂ ਉਨ੍ਹਾਂ ਦਾ ਭਰਾ ਮਾਲੀ ਸਿੰਘ ਵੀ ਬੰਦਾ ਸਿੰਘ ਦੀ ਫ਼ੌਜ ਵਿੱਚ ਆ ਰਲਿਆ।"
+    }
+  },
+  {
+    "id": 209,
+    "ql": 87,
+    "difficulty": "Medium",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Which event marked the beginning of the calendar introduced by Banda Singh Bahadur?",
+      "options": [
+        "Meeting at Nanded",
+        "Capture of Samana",
+        "Capture of Sirhind",
+        "Escape from Lohgarh"
+      ],
+      "explanation": "The conquest of Sirhind in May 1710 supplied the starting point for the new era. Like issuing coins, dating events from a victory asserted political authority."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर ने अपने संवत का आरंभ किस घटना से माना?",
+      "options": [
+        "नांदेड़ की भेंट",
+        "समाना की विजय",
+        "सरहिंद की विजय",
+        "लोहगढ़ से निकलना"
+      ],
+      "explanation": "मई 1710 में सरहिंद की विजय से नया संवत शुरू हुआ। सिक्के चलाने की तरह अपनी विजय से समय की गणना करना भी राजसत्ता की घोषणा थी।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਆਪਣੇ ਸੰਮਤ ਦਾ ਆਰੰਭ ਕਿਹੜੀ ਘਟਨਾ ਤੋਂ ਮੰਨਿਆ?",
+      "options": [
+        "ਨਾਂਦੇੜ ਦੀ ਮੁਲਾਕਾਤ",
+        "ਸਮਾਣੇ ਦੀ ਜਿੱਤ",
+        "ਸਰਹਿੰਦ ਦੀ ਜਿੱਤ",
+        "ਲੋਹਗੜ੍ਹ ਤੋਂ ਨਿਕਲਣਾ"
+      ],
+      "explanation": "ਮਈ 1710 ਵਿੱਚ ਸਰਹਿੰਦ ਦੀ ਜਿੱਤ ਤੋਂ ਨਵਾਂ ਸੰਮਤ ਸ਼ੁਰੂ ਹੋਇਆ। ਸਿੱਕੇ ਚਲਾਉਣ ਵਾਂਗ ਆਪਣੀ ਜਿੱਤ ਤੋਂ ਸੰਮਤ ਸ਼ੁਰੂ ਕਰਨਾ ਵੀ ਰਾਜਸੀ ਅਧਿਕਾਰ ਦਾ ਐਲਾਨ ਸੀ।"
+    }
+  },
+  {
+    "id": 210,
+    "ql": 87,
+    "difficulty": "Medium",
+    "sources": [
+      "BI",
+      "K"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which frontier district bordering Delhi’s territory was entrusted to Binod Singh after the fall of Sirhind?",
+      "options": [
+        "Hisar",
+        "Samana",
+        "Saharanpur",
+        "Karnal"
+      ],
+      "explanation": "Binod Singh took charge of Karnal with his son Kahan Singh as deputy. Their position guarded the approach from Delhi."
+    },
+    "hi": {
+      "stem": "सरहिंद की विजय के बाद दिल्ली के इलाके से लगा कौन-सा सीमावर्ती ज़िला बिनोद सिंह को सौंपा गया?",
+      "options": [
+        "हिसार",
+        "समाना",
+        "सहारनपुर",
+        "करनाल"
+      ],
+      "explanation": "बिनोद सिंह ने करनाल का प्रभार सँभाला और उनके पुत्र काहन सिंह उनके सहायक बने। यह मोर्चा दिल्ली की ओर से आने वाले रास्ते की रक्षा करता था।"
+    },
+    "pa": {
+      "stem": "ਸਰਹਿੰਦ ਦੀ ਜਿੱਤ ਮਗਰੋਂ ਦਿੱਲੀ ਦੇ ਇਲਾਕੇ ਨਾਲ ਲੱਗਦਾ ਕਿਹੜਾ ਸਰਹੱਦੀ ਜ਼ਿਲ੍ਹਾ ਬਿਨੋਦ ਸਿੰਘ ਨੂੰ ਸੌਂਪਿਆ ਗਿਆ?",
+      "options": [
+        "ਹਿਸਾਰ",
+        "ਸਮਾਣਾ",
+        "ਸਹਾਰਨਪੁਰ",
+        "ਕਰਨਾਲ"
+      ],
+      "explanation": "ਬਿਨੋਦ ਸਿੰਘ ਨੇ ਕਰਨਾਲ ਦਾ ਪ੍ਰਬੰਧ ਸੰਭਾਲਿਆ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਪੁੱਤਰ ਕਾਹਨ ਸਿੰਘ ਉਨ੍ਹਾਂ ਦੇ ਸਹਾਇਕ ਬਣੇ। ਇਹ ਮੋਰਚਾ ਦਿੱਲੀ ਵੱਲੋਂ ਆਉਂਦੇ ਰਸਤੇ ਦੀ ਰਾਖੀ ਕਰਦਾ ਸੀ।"
+    }
+  },
+  {
+    "id": 211,
+    "ql": 87,
+    "difficulty": "Medium",
+    "sources": [
+      "F"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "In which pargana of the Sirhind administrative division did the fort later called Lohgarh stand?",
+      "options": [
+        "Samana",
+        "Sadhaura",
+        "Khanna",
+        "Thanesar"
+      ],
+      "explanation": "Mukhlisgarh stood in Sadhaura pargana in the Shivalik foothills. Its position offered the Sikh leadership a defensible base close to the plains."
+    },
+    "hi": {
+      "stem": "सरहिंद सरकार के किस परगने में वह किला था जिसका नाम बाद में लोहगढ़ रखा गया?",
+      "options": [
+        "समाना",
+        "सढौरा",
+        "खन्ना",
+        "थानेसर"
+      ],
+      "explanation": "मुखलिसगढ़ शिवालिक की तलहटी में सढौरा परगने में था। मैदानों के पास पहाड़ी ढलान पर होने से किले की रक्षा आसान थी।"
+    },
+    "pa": {
+      "stem": "ਸਰਹਿੰਦ ਸਰਕਾਰ ਦੇ ਕਿਹੜੇ ਪਰਗਣੇ ਵਿੱਚ ਉਹ ਕਿਲ੍ਹਾ ਸੀ ਜਿਸ ਦਾ ਨਾਂ ਬਾਅਦ ਵਿੱਚ ਲੋਹਗੜ੍ਹ ਰੱਖਿਆ ਗਿਆ?",
+      "options": [
+        "ਸਮਾਣਾ",
+        "ਸਢੌਰਾ",
+        "ਖੰਨਾ",
+        "ਥਾਨੇਸਰ"
+      ],
+      "explanation": "ਮੁਖਲਿਸਗੜ੍ਹ ਸ਼ਿਵਾਲਿਕ ਦੀਆਂ ਪਹਾੜੀਆਂ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਸਢੌਰਾ ਪਰਗਣੇ ਵਿੱਚ ਸੀ। ਮੈਦਾਨਾਂ ਨੇੜੇ ਪਹਾੜੀ ਢਲਾਣ ’ਤੇ ਹੋਣ ਕਰਕੇ ਕਿਲ੍ਹੇ ਦੀ ਰਾਖੀ ਸੌਖੀ ਸੀ।"
+    }
+  },
+  {
+    "id": 212,
+    "ql": 88,
+    "difficulty": "Medium",
+    "sources": [
+      "G"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Whom did Mughal troops mistake for Banda Singh Bahadur when they entered Lohgarh in December 1710?",
+      "options": [
+        "Gulab Singh Bakhshi",
+        "Mali Singh",
+        "Kahan Singh",
+        "Binod Singh"
+      ],
+      "explanation": "Gulab Singh, the army paymaster, resembled Banda Singh and wore his clothes. The ruse allowed Banda Singh to escape towards Nahan."
+    },
+    "hi": {
+      "stem": "दिसंबर 1710 में लोहगढ़ में घुसते समय मुग़ल सैनिकों ने किसे बंदा सिंह बहादुर समझकर पकड़ लिया?",
+      "options": [
+        "गुलाब सिंह बख्शी",
+        "माली सिंह",
+        "काहन सिंह",
+        "बिनोद सिंह"
+      ],
+      "explanation": "सेना के वेतन का प्रबंध करने वाले गुलाब सिंह की शक्ल बंदा सिंह से मिलती थी। उन्होंने बंदा सिंह के कपड़े पहन लिए और बंदा सिंह नाहन की ओर निकल गए।"
+    },
+    "pa": {
+      "stem": "ਦਸੰਬਰ 1710 ਵਿੱਚ ਲੋਹਗੜ੍ਹ ਅੰਦਰ ਦਾਖ਼ਲ ਹੋਣ ਵੇਲੇ ਮੁਗ਼ਲ ਸਿਪਾਹੀਆਂ ਨੇ ਕਿਸ ਨੂੰ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਸਮਝ ਕੇ ਫੜ ਲਿਆ?",
+      "options": [
+        "ਗੁਲਾਬ ਸਿੰਘ ਬਖ਼ਸ਼ੀ",
+        "ਮਾਲੀ ਸਿੰਘ",
+        "ਕਾਹਨ ਸਿੰਘ",
+        "ਬਿਨੋਦ ਸਿੰਘ"
+      ],
+      "explanation": "ਫ਼ੌਜ ਦੀਆਂ ਤਨਖ਼ਾਹਾਂ ਦਾ ਪ੍ਰਬੰਧ ਕਰਨ ਵਾਲੇ ਗੁਲਾਬ ਸਿੰਘ ਦੀ ਸ਼ਕਲ ਬੰਦਾ ਸਿੰਘ ਨਾਲ ਮਿਲਦੀ ਸੀ। ਉਨ੍ਹਾਂ ਨੇ ਬੰਦਾ ਸਿੰਘ ਦੇ ਕੱਪੜੇ ਪਾ ਲਏ ਤੇ ਬੰਦਾ ਸਿੰਘ ਨਾਹਨ ਵੱਲ ਨਿਕਲ ਗਏ।"
+    }
+  },
+  {
+    "id": 213,
+    "ql": 88,
+    "difficulty": "Medium",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which city did Banda Singh’s forces take after crossing the Yamuna in the summer of 1710?",
+      "options": [
+        "Mathura",
+        "Meerut",
+        "Agra",
+        "Saharanpur"
+      ],
+      "explanation": "The advance beyond the Yamuna brought Saharanpur under Sikh control. Banda Singh reached Nanauta in July and then returned to Punjab."
+    },
+    "hi": {
+      "stem": "1710 की गर्मियों में यमुना पार करके बंदा सिंह की सेना ने किस नगर पर अधिकार किया?",
+      "options": [
+        "मथुरा",
+        "मेरठ",
+        "आगरा",
+        "सहारनपुर"
+      ],
+      "explanation": "यमुना के पार सहारनपुर सिखों के अधीन आया। जुलाई में बंदा सिंह ननौता पहुँचे और फिर पंजाब लौटे।"
+    },
+    "pa": {
+      "stem": "1710 ਦੀਆਂ ਗਰਮੀਆਂ ਵਿੱਚ ਯਮੁਨਾ ਪਾਰ ਕਰ ਕੇ ਬੰਦਾ ਸਿੰਘ ਦੀ ਫ਼ੌਜ ਨੇ ਕਿਹੜਾ ਨਗਰ ਜਿੱਤਿਆ?",
+      "options": [
+        "ਮਥੁਰਾ",
+        "ਮੇਰਠ",
+        "ਆਗਰਾ",
+        "ਸਹਾਰਨਪੁਰ"
+      ],
+      "explanation": "ਯਮੁਨਾ ਪਾਰ ਸਹਾਰਨਪੁਰ ਸਿੱਖਾਂ ਦੇ ਅਧੀਨ ਆ ਗਿਆ। ਜੁਲਾਈ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਨਨੌਤਾ ਪਹੁੰਚੇ ਤੇ ਫਿਰ ਪੰਜਾਬ ਪਰਤ ਆਏ।"
+    }
+  },
+  {
+    "id": 214,
+    "ql": 88,
+    "difficulty": "Medium",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Where in the Jalandhar Doab did Banda Singh Bahadur gain a foothold in October 1710?",
+      "options": [
+        "Phillaur",
+        "Kartarpur",
+        "Rahon",
+        "Sultanpur Lodhi"
+      ],
+      "explanation": "The occupation of Rahon in October followed the campaigns in Majha. It extended the fighting to the tract between the Beas and the Sutlej."
+    },
+    "hi": {
+      "stem": "अक्टूबर 1710 में बंदा सिंह बहादुर ने जालंधर दोआब के किस नगर पर अधिकार किया?",
+      "options": [
+        "फिल्लौर",
+        "करतारपुर",
+        "राहों",
+        "सुल्तानपुर लोधी"
+      ],
+      "explanation": "माझा की मुहिम के बाद अक्टूबर में राहों पर अधिकार हुआ। इस तरह लड़ाई ब्यास और सतलुज के बीच के इलाके तक पहुँची।"
+    },
+    "pa": {
+      "stem": "ਅਕਤੂਬਰ 1710 ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੇ ਜਲੰਧਰ ਦੁਆਬ ਦੇ ਕਿਹੜੇ ਨਗਰ ’ਤੇ ਕਬਜ਼ਾ ਕੀਤਾ?",
+      "options": [
+        "ਫਿਲੌਰ",
+        "ਕਰਤਾਰਪੁਰ",
+        "ਰਾਹੋਂ",
+        "ਸੁਲਤਾਨਪੁਰ ਲੋਧੀ"
+      ],
+      "explanation": "ਮਾਝੇ ਦੀ ਮੁਹਿੰਮ ਪਿੱਛੋਂ ਅਕਤੂਬਰ ਵਿੱਚ ਰਾਹੋਂ ਉੱਤੇ ਕਬਜ਼ਾ ਹੋਇਆ। ਇਸ ਤਰ੍ਹਾਂ ਲੜਾਈ ਬਿਆਸ ਤੇ ਸਤਲੁਜ ਵਿਚਕਾਰਲੇ ਇਲਾਕੇ ਤੱਕ ਪਹੁੰਚੀ।"
+    }
+  },
+  {
+    "id": 215,
+    "ql": 88,
+    "difficulty": "Medium",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "correctIndex": 1,
+    "en": {
+      "stem": "Which event at the Mughal court gave Banda Singh a temporary respite in 1712?",
+      "options": [
+        "Deposition of Farrukhsiyar",
+        "Succession struggle after Bahadur Shah’s death",
+        "Accession of Farrukhsiyar",
+        "Death of Aurangzeb"
+      ],
+      "explanation": "Bahadur Shah died in February 1712. Rival claims to the throne diverted imperial forces until Farrukhsiyar renewed the campaign after his accession in 1713."
+    },
+    "hi": {
+      "stem": "1712 में मुग़ल दरबार की किस घटना से बंदा सिंह को कुछ समय के लिए राहत मिली?",
+      "options": [
+        "फ़र्रुख़सियर को गद्दी से हटाया जाना",
+        "बहादुर शाह की मृत्यु के बाद उत्तराधिकार का संघर्ष",
+        "फ़र्रुख़सियर का राज्यारोहण",
+        "औरंगज़ेब की मृत्यु"
+      ],
+      "explanation": "फ़रवरी 1712 में बहादुर शाह की मृत्यु के बाद गद्दी की लड़ाई ने मुग़ल सेना का ध्यान बाँट दिया। 1713 में गद्दी पर बैठकर फ़र्रुख़सियर ने अभियान फिर तेज़ किया।"
+    },
+    "pa": {
+      "stem": "1712 ਵਿੱਚ ਮੁਗ਼ਲ ਦਰਬਾਰ ਦੀ ਕਿਹੜੀ ਘਟਨਾ ਕਾਰਨ ਬੰਦਾ ਸਿੰਘ ਨੂੰ ਕੁਝ ਸਮੇਂ ਲਈ ਰਾਹਤ ਮਿਲੀ?",
+      "options": [
+        "ਫ਼ਰੁਖ਼ਸੀਅਰ ਨੂੰ ਗੱਦੀ ਤੋਂ ਲਾਹੁਣਾ",
+        "ਬਹਾਦਰ ਸ਼ਾਹ ਦੀ ਮੌਤ ਮਗਰੋਂ ਗੱਦੀ ਲਈ ਲੜਾਈ",
+        "ਫ਼ਰੁਖ਼ਸੀਅਰ ਦਾ ਗੱਦੀ ’ਤੇ ਬੈਠਣਾ",
+        "ਔਰੰਗਜ਼ੇਬ ਦੀ ਮੌਤ"
+      ],
+      "explanation": "ਫ਼ਰਵਰੀ 1712 ਵਿੱਚ ਬਹਾਦਰ ਸ਼ਾਹ ਦੀ ਮੌਤ ਮਗਰੋਂ ਗੱਦੀ ਦੀ ਲੜਾਈ ਨੇ ਮੁਗ਼ਲ ਫ਼ੌਜ ਦਾ ਧਿਆਨ ਵੰਡ ਦਿੱਤਾ। 1713 ਵਿੱਚ ਗੱਦੀ ’ਤੇ ਬੈਠ ਕੇ ਫ਼ਰੁਖ਼ਸੀਅਰ ਨੇ ਮੁਹਿੰਮ ਫਿਰ ਤੇਜ਼ ਕੀਤੀ।"
+    }
+  },
+  {
+    "id": 216,
+    "ql": 89,
+    "difficulty": "Medium",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "correctIndex": 3,
+    "en": {
+      "stem": "Which contemporary chronicler described the defenders of Gurdas Nangal grinding tree bark for food?",
+      "options": [
+        "Abul Fazl",
+        "Ratan Singh Bhangu",
+        "Kesar Singh Chhibber",
+        "Khafi Khan"
+      ],
+      "explanation": "Khafi Khan recorded how the garrison resorted to leaves and bark when stores ran out. His account illustrates how the blockade wore down the defenders."
+    },
+    "hi": {
+      "stem": "किस समकालीन इतिहासकार ने गुरदास नंगल में घिरे सिखों द्वारा भोजन के लिए पेड़ों की छाल पीसने का वर्णन किया?",
+      "options": [
+        "अबुल फ़ज़ल",
+        "रतन सिंह भंगू",
+        "केसर सिंह छिब्बर",
+        "ख़ाफ़ी खाँ"
+      ],
+      "explanation": "ख़ाफ़ी खाँ ने लिखा कि रसद खत्म होने पर घिरे हुए लोगों को पत्तों और छाल से गुज़ारा करना पड़ा। इस विवरण से नाकेबंदी की गंभीरता का पता चलता है।"
+    },
+    "pa": {
+      "stem": "ਕਿਹੜੇ ਸਮਕਾਲੀ ਇਤਿਹਾਸਕਾਰ ਨੇ ਗੁਰਦਾਸ ਨੰਗਲ ਵਿੱਚ ਘਿਰੇ ਸਿੰਘਾਂ ਵੱਲੋਂ ਖਾਣ ਲਈ ਰੁੱਖਾਂ ਦੀ ਛਿੱਲ ਪੀਹਣ ਦਾ ਜ਼ਿਕਰ ਕੀਤਾ?",
+      "options": [
+        "ਅਬੁਲ ਫ਼ਜ਼ਲ",
+        "ਰਤਨ ਸਿੰਘ ਭੰਗੂ",
+        "ਕੇਸਰ ਸਿੰਘ ਛਿੱਬਰ",
+        "ਖ਼ਾਫ਼ੀ ਖ਼ਾਨ"
+      ],
+      "explanation": "ਖ਼ਾਫ਼ੀ ਖ਼ਾਨ ਅਨੁਸਾਰ ਰਸਦ ਮੁੱਕਣ ’ਤੇ ਘਿਰੇ ਹੋਏ ਸਿੰਘਾਂ ਨੂੰ ਪੱਤਿਆਂ ਤੇ ਛਿੱਲ ਨਾਲ ਗੁਜ਼ਾਰਾ ਕਰਨਾ ਪਿਆ। ਇਸ ਤੋਂ ਨਾਕਾਬੰਦੀ ਦੀ ਸਖ਼ਤੀ ਦਾ ਪਤਾ ਲੱਗਦਾ ਹੈ।"
+    }
+  },
+  {
+    "id": 217,
+    "ql": 89,
+    "difficulty": "Medium",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "correctIndex": 0,
+    "en": {
+      "stem": "Which Delhi official was given custody of most of the Sikh prisoners while Banda Singh and senior companions were held in the fort?",
+      "options": [
+        "Sarbarah Khan",
+        "Firoz Khan Mewati",
+        "Wazir Khan",
+        "Zakariya Khan"
+      ],
+      "explanation": "Sarbarah Khan was Delhi’s kotwal. The separation of the leaders explains why they remained in custody after the first executions."
+    },
+    "hi": {
+      "stem": "बंदा सिंह और उनके प्रमुख साथियों को किले में रखने के बाद अधिकांश सिख कैदी दिल्ली के किस अधिकारी को सौंपे गए?",
+      "options": [
+        "सरबराह खाँ",
+        "फ़िरोज़ खाँ मेवाती",
+        "वज़ीर खाँ",
+        "ज़करिया खाँ"
+      ],
+      "explanation": "सरबराह खाँ दिल्ली का कोतवाल था। प्रमुख साथियों को अलग रखा गया था, इसलिए पहली फाँसियों के बाद भी वे कैद में रहे।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਤੇ ਉਨ੍ਹਾਂ ਦੇ ਪ੍ਰਮੁੱਖ ਸਾਥੀਆਂ ਨੂੰ ਕਿਲ੍ਹੇ ਵਿੱਚ ਰੱਖਣ ਮਗਰੋਂ ਬਹੁਤੇ ਸਿੱਖ ਕੈਦੀ ਦਿੱਲੀ ਦੇ ਕਿਹੜੇ ਅਧਿਕਾਰੀ ਨੂੰ ਸੌਂਪੇ ਗਏ?",
+      "options": [
+        "ਸਰਬਰਾਹ ਖ਼ਾਨ",
+        "ਫ਼ਿਰੋਜ਼ ਖ਼ਾਨ ਮੇਵਾਤੀ",
+        "ਵਜ਼ੀਰ ਖ਼ਾਨ",
+        "ਜ਼ਕਰੀਆ ਖ਼ਾਨ"
+      ],
+      "explanation": "ਸਰਬਰਾਹ ਖ਼ਾਨ ਦਿੱਲੀ ਦਾ ਕੋਤਵਾਲ ਸੀ। ਆਗੂਆਂ ਨੂੰ ਵੱਖਰੇ ਰੱਖਿਆ ਗਿਆ ਸੀ, ਇਸ ਲਈ ਪਹਿਲੇ ਕੈਦੀਆਂ ਦੀ ਸ਼ਹੀਦੀ ਮਗਰੋਂ ਵੀ ਉਹ ਕੈਦ ਵਿੱਚ ਰਹੇ।"
+    }
+  },
+  {
+    "id": 218,
+    "ql": 89,
+    "difficulty": "Medium",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "correctIndex": 2,
+    "en": {
+      "stem": "Near which Sufi saint’s shrine was Banda Singh Bahadur executed in Mehrauli?",
+      "options": [
+        "Muinuddin Chishti",
+        "Nasiruddin Chiragh Dehlavi",
+        "Qutbuddin Bakhtiyar Kaki",
+        "Nizamuddin Auliya"
+      ],
+      "explanation": "The final group of prisoners was taken to the vicinity of Bakhtiyar Kaki’s shrine near the Qutb Minar. The earlier executions had taken place at the Kotwali."
+    },
+    "hi": {
+      "stem": "महरौली में किस सूफ़ी संत की दरगाह के पास बंदा सिंह बहादुर को शहीद किया गया?",
+      "options": [
+        "मुईनुद्दीन चिश्ती",
+        "नसीरुद्दीन चिराग़ देहलवी",
+        "क़ुतुबुद्दीन बख़्तियार काकी",
+        "निज़ामुद्दीन औलिया"
+      ],
+      "explanation": "अंतिम जत्थे को क़ुतुब मीनार के पास बख़्तियार काकी की दरगाह के निकट ले जाया गया। पहले जत्थों को कोतवाली में शहीद किया गया था।"
+    },
+    "pa": {
+      "stem": "ਮਹਿਰੌਲੀ ਵਿੱਚ ਕਿਹੜੇ ਸੂਫ਼ੀ ਸੰਤ ਦੀ ਦਰਗਾਹ ਨੇੜੇ ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਨੂੰ ਸ਼ਹੀਦ ਕੀਤਾ ਗਿਆ?",
+      "options": [
+        "ਮੁਈਨੁੱਦੀਨ ਚਿਸ਼ਤੀ",
+        "ਨਸੀਰੁੱਦੀਨ ਚਿਰਾਗ਼ ਦੇਹਲਵੀ",
+        "ਕੁਤਬੁੱਦੀਨ ਬਖ਼ਤਿਆਰ ਕਾਕੀ",
+        "ਨਿਜ਼ਾਮੁੱਦੀਨ ਔਲੀਆ"
+      ],
+      "explanation": "ਆਖ਼ਰੀ ਜਥੇ ਨੂੰ ਕੁਤਬ ਮੀਨਾਰ ਕੋਲ ਬਖ਼ਤਿਆਰ ਕਾਕੀ ਦੀ ਦਰਗਾਹ ਨੇੜੇ ਲਿਜਾਇਆ ਗਿਆ। ਪਹਿਲੇ ਜਥਿਆਂ ਨੂੰ ਕੋਤਵਾਲੀ ਵਿਖੇ ਸ਼ਹੀਦ ਕੀਤਾ ਗਿਆ ਸੀ।"
+    }
+  },
+  {
+    "id": 501,
+    "ql": 84,
+    "difficulty": "Hard",
+    "sources": [
+      "B",
+      "K"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements about the mission from Nanded are correct?\n1. Binod Singh and his son Kahan Singh were both in the party.\n2. Fateh Singh of Samana was one of the five companions chosen at Nanded.\n3. The faujdar of Sirhind was a principal target of the mission.",
+      "options": [
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "explanation": "The father and son left Nanded with the mission against Wazir Khan. Fateh Singh joined Banda Singh after he reached Punjab."
+    },
+    "hi": {
+      "stem": "नांदेड़ से भेजे गए दल के बारे में कौन-से कथन सही हैं?\n1. बिनोद सिंह और उनके पुत्र काहन सिंह दोनों दल में थे।\n2. समाना के प्रशासक फ़तेह सिंह नांदेड़ में चुने गए पाँच साथियों में थे।\n3. सरहिंद का फ़ौजदार मुहिम के मुख्य निशानों में था।",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "पिता और पुत्र वज़ीर खाँ के विरुद्ध मुहिम के लिए नांदेड़ से चले। फ़तेह सिंह पंजाब पहुँचने पर बंदा सिंह के साथ मिले।"
+    },
+    "pa": {
+      "stem": "ਨਾਂਦੇੜ ਤੋਂ ਭੇਜੇ ਜਥੇ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਬਿਨੋਦ ਸਿੰਘ ਤੇ ਉਨ੍ਹਾਂ ਦਾ ਪੁੱਤਰ ਕਾਹਨ ਸਿੰਘ ਦੋਵੇਂ ਜਥੇ ਵਿੱਚ ਸਨ।\n2. ਸਮਾਣੇ ਦੇ ਪ੍ਰਬੰਧਕ ਫ਼ਤਹਿ ਸਿੰਘ ਨਾਂਦੇੜ ਵਿੱਚ ਚੁਣੇ ਪੰਜ ਸਾਥੀਆਂ ਵਿੱਚੋਂ ਸਨ।\n3. ਸਰਹਿੰਦ ਦਾ ਫ਼ੌਜਦਾਰ ਮੁਹਿੰਮ ਦੇ ਮੁੱਖ ਨਿਸ਼ਾਨਿਆਂ ਵਿੱਚੋਂ ਸੀ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਪਿਉ ਤੇ ਪੁੱਤਰ ਵਜ਼ੀਰ ਖ਼ਾਨ ਵਿਰੁੱਧ ਮੁਹਿੰਮ ਲਈ ਨਾਂਦੇੜ ਤੋਂ ਚੱਲੇ। ਫ਼ਤਹਿ ਸਿੰਘ ਪੰਜਾਬ ਪਹੁੰਚਣ ’ਤੇ ਬੰਦਾ ਸਿੰਘ ਨਾਲ ਰਲੇ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 502,
+    "ql": 84,
+    "difficulty": "Hard",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match each stage of Banda Singh’s early life with the place.\nA. Birth\nB. Meeting the Bairagi Ram Das\nC. Study under Aughar Nath\nD. Initiation into the Khalsa\n1. Nashik\n2. Nanded\n3. Rajouri\n4. Ram Thamman",
+      "options": [
+        "A–3, B–4, C–1, D–2",
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–4, D–3",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "Born at Rajouri, Lachhman Dev took the name Madho Das at Ram Thamman. His training at Nashik preceded his initiation by Guru Gobind Singh at Nanded."
+    },
+    "hi": {
+      "stem": "बंदा सिंह के आरंभिक जीवन के हर पड़ाव को स्थान से मिलाइए।\nA. जन्म\nB. बैरागी राम दास से भेंट\nC. औघड़ नाथ से शिक्षा\nD. खालसा में दीक्षा\n1. नासिक\n2. नांदेड़\n3. राजौरी\n4. राम थम्मन",
+      "options": [
+        "A–3, B–4, C–1, D–2",
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–4, D–3",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "राजौरी में जन्मे लछमन देव का नाम राम थम्मन में माधो दास पड़ा। नासिक में शिक्षा के बाद नांदेड़ में गुरु गोबिंद सिंह ने उन्हें खालसा में दीक्षित किया।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਦੇ ਮੁੱਢਲੇ ਜੀਵਨ ਦੇ ਹਰੇਕ ਪੜਾਅ ਨੂੰ ਥਾਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਜਨਮ\nB. ਬੈਰਾਗੀ ਰਾਮ ਦਾਸ ਨਾਲ ਮੁਲਾਕਾਤ\nC. ਔਘੜ ਨਾਥ ਤੋਂ ਸਿੱਖਿਆ\nD. ਖ਼ਾਲਸੇ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਣਾ\n1. ਨਾਸਿਕ\n2. ਨਾਂਦੇੜ\n3. ਰਾਜੌਰੀ\n4. ਰਾਮ ਥੰਮਣ",
+      "options": [
+        "A–3, B–4, C–1, D–2",
+        "A–2, B–4, C–1, D–3",
+        "A–2, B–1, C–4, D–3",
+        "A–1, B–4, C–3, D–2"
+      ],
+      "explanation": "ਰਾਜੌਰੀ ਵਿੱਚ ਜਨਮੇ ਲਛਮਣ ਦੇਵ ਦਾ ਨਾਂ ਰਾਮ ਥੰਮਣ ਵਿੱਚ ਮਾਧੋ ਦਾਸ ਪਿਆ। ਨਾਸਿਕ ਵਿੱਚ ਸਿੱਖਿਆ ਮਗਰੋਂ ਨਾਂਦੇੜ ਵਿਖੇ ਗੁਰੂ ਗੋਬਿੰਦ ਸਿੰਘ ਜੀ ਨੇ ਉਨ੍ਹਾਂ ਨੂੰ ਅੰਮ੍ਰਿਤ ਛਕਾਇਆ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 503,
+    "ql": 85,
+    "difficulty": "Hard",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the following events from earliest to latest.\n1. Occupation of Shahabad on the early march\n2. Action against Usman Khan at Sadhaura\n3. Attack on Samana\n4. Attack on Qadam-ud-Din at Kapuri",
+      "options": [
+        "3 → 1 → 2 → 4",
+        "4 → 1 → 3 → 2",
+        "3 → 1 → 4 → 2",
+        "3 → 4 → 1 → 2"
+      ],
+      "explanation": "After Samana the Sikhs occupied several towns including Shahabad and Mustafabad. The attack on Kapuri preceded the march on Sadhaura."
+    },
+    "hi": {
+      "stem": "इन घटनाओं को पहले से बाद के क्रम में रखिए।\n1. शुरुआती अभियान में शाहाबाद पर अधिकार\n2. सढौरा में उस्मान खाँ के विरुद्ध कार्रवाई\n3. समाना पर हमला\n4. कपूरी में क़दमुद्दीन पर हमला",
+      "options": [
+        "3 → 1 → 2 → 4",
+        "4 → 1 → 3 → 2",
+        "3 → 1 → 4 → 2",
+        "3 → 4 → 1 → 2"
+      ],
+      "explanation": "समाना के बाद सिखों ने शाहाबाद और मुस्तफ़ाबाद सहित कई नगर जीते। कपूरी पर हमला सढौरा की चढ़ाई से पहले हुआ।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਮੁੱਢਲੀ ਮੁਹਿੰਮ ਵਿੱਚ ਸ਼ਾਹਾਬਾਦ ’ਤੇ ਕਬਜ਼ਾ\n2. ਸਢੌਰੇ ਵਿਖੇ ਉਸਮਾਨ ਖ਼ਾਨ ਵਿਰੁੱਧ ਕਾਰਵਾਈ\n3. ਸਮਾਣੇ ’ਤੇ ਹਮਲਾ\n4. ਕਪੂਰੀ ਵਿਖੇ ਕਦਮੁੱਦੀਨ ’ਤੇ ਹਮਲਾ",
+      "options": [
+        "3 → 1 → 2 → 4",
+        "4 → 1 → 3 → 2",
+        "3 → 1 → 4 → 2",
+        "3 → 4 → 1 → 2"
+      ],
+      "explanation": "ਸਮਾਣੇ ਤੋਂ ਬਾਅਦ ਸਿੱਖਾਂ ਨੇ ਸ਼ਾਹਾਬਾਦ ਤੇ ਮੁਸਤਫ਼ਾਬਾਦ ਸਮੇਤ ਕਈ ਨਗਰ ਜਿੱਤੇ। ਕਪੂਰੀ ਉੱਤੇ ਹਮਲਾ ਸਢੌਰੇ ਦੀ ਚੜ੍ਹਾਈ ਤੋਂ ਪਹਿਲਾਂ ਹੋਇਆ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 504,
+    "ql": 85,
+    "difficulty": "Hard",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which towns were occupied between the attack on Samana and the attack on Kapuri according to The Encyclopaedia of Sikhism?\n1. Ghuram\n2. Thaska\n3. Saharanpur",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1, 2 and 3",
+        "1 and 3 only"
+      ],
+      "explanation": "Ghuram and Thaska fell during the advance from Samana. Saharanpur was taken across the Yamuna after Sirhind fell in 1710."
+    },
+    "hi": {
+      "stem": "सिख धर्म विश्वकोश के अनुसार समाना और कपूरी पर हमलों के बीच किन नगरों पर अधिकार हुआ?\n1. घुड़ाम\n2. ठसका\n3. सहारनपुर",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "1, 2 और 3",
+        "केवल 1 और 3"
+      ],
+      "explanation": "घुड़ाम और ठसका समाना से आगे बढ़ते समय जीते गए। यमुना पार सहारनपुर की जीत 1710 में सरहिंद की विजय के बाद हुई।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਧਰਮ ਵਿਸ਼ਵਕੋਸ਼ ਅਨੁਸਾਰ ਸਮਾਣੇ ਤੇ ਕਪੂਰੀ ਉੱਤੇ ਹਮਲਿਆਂ ਵਿਚਕਾਰ ਕਿਹੜੇ ਨਗਰ ਜਿੱਤੇ ਗਏ?\n1. ਘੁੜਾਮ\n2. ਠਸਕਾ\n3. ਸਹਾਰਨਪੁਰ",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਘੁੜਾਮ ਤੇ ਠਸਕਾ ਸਮਾਣੇ ਤੋਂ ਅੱਗੇ ਵਧਦਿਆਂ ਜਿੱਤੇ ਗਏ। ਯਮੁਨਾ ਪਾਰ ਸਹਾਰਨਪੁਰ ਦੀ ਜਿੱਤ 1710 ਵਿੱਚ ਸਰਹਿੰਦ ਦੀ ਜਿੱਤ ਮਗਰੋਂ ਹੋਈ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 505,
+    "ql": 86,
+    "difficulty": "Hard",
+    "sources": [
+      "BI",
+      "K",
+      "B"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the commanders with their duties after the conquests of 1709–10.\nA. Baj Singh\nB. Fateh Singh\nC. Kahan Singh\nD. Binod Singh\n1. In charge of Karnal\n2. Administrator of Samana\n3. Deputy at Karnal\n4. Governor of Sirhind",
+      "options": [
+        "A–4, B–2, C–1, D–3",
+        "A–3, B–2, C–4, D–1",
+        "A–1, B–3, C–2, D–4",
+        "A–4, B–2, C–3, D–1"
+      ],
+      "explanation": "Fateh Singh took charge of Samana and Baj Singh of Sirhind. At Karnal the father, Binod Singh, held command and his son Kahan Singh assisted him."
+    },
+    "hi": {
+      "stem": "1709–10 की विजयों के बाद सेनानायकों को उनके दायित्वों से मिलाइए।\nA. बाज सिंह\nB. फ़तेह सिंह\nC. काहन सिंह\nD. बिनोद सिंह\n1. करनाल का प्रभार\n2. समाना का प्रशासक\n3. करनाल में सहायक\n4. सरहिंद का सूबेदार",
+      "options": [
+        "A–4, B–2, C–1, D–3",
+        "A–3, B–2, C–4, D–1",
+        "A–1, B–3, C–2, D–4",
+        "A–4, B–2, C–3, D–1"
+      ],
+      "explanation": "फ़तेह सिंह को समाना और बाज सिंह को सरहिंद का प्रभार मिला। करनाल में बिनोद सिंह प्रभारी और उनके पुत्र काहन सिंह सहायक थे।"
+    },
+    "pa": {
+      "stem": "1709–10 ਦੀਆਂ ਜਿੱਤਾਂ ਤੋਂ ਬਾਅਦ ਜਰਨੈਲਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੀਆਂ ਜ਼ਿੰਮੇਵਾਰੀਆਂ ਨਾਲ ਮਿਲਾਓ।\nA. ਬਾਜ ਸਿੰਘ\nB. ਫ਼ਤਹਿ ਸਿੰਘ\nC. ਕਾਹਨ ਸਿੰਘ\nD. ਬਿਨੋਦ ਸਿੰਘ\n1. ਕਰਨਾਲ ਦਾ ਪ੍ਰਬੰਧ\n2. ਸਮਾਣੇ ਦਾ ਪ੍ਰਬੰਧਕ\n3. ਕਰਨਾਲ ਵਿੱਚ ਸਹਾਇਕ\n4. ਸਰਹਿੰਦ ਦਾ ਸੂਬੇਦਾਰ",
+      "options": [
+        "A–4, B–2, C–1, D–3",
+        "A–3, B–2, C–4, D–1",
+        "A–1, B–3, C–2, D–4",
+        "A–4, B–2, C–3, D–1"
+      ],
+      "explanation": "ਫ਼ਤਹਿ ਸਿੰਘ ਨੂੰ ਸਮਾਣੇ ਤੇ ਬਾਜ ਸਿੰਘ ਨੂੰ ਸਰਹਿੰਦ ਦਾ ਪ੍ਰਬੰਧ ਮਿਲਿਆ। ਕਰਨਾਲ ਵਿੱਚ ਬਿਨੋਦ ਸਿੰਘ ਮੁਖੀ ਤੇ ਉਨ੍ਹਾਂ ਦਾ ਪੁੱਤਰ ਕਾਹਨ ਸਿੰਘ ਸਹਾਇਕ ਸੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 506,
+    "ql": 86,
+    "difficulty": "Hard",
+    "sources": [
+      "B",
+      "BI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements about the Battle of Chappar Chiri are correct?\n1. The Sikhs already held Sirhind when Wazir Khan attacked them.\n2. The Malerkotla contingent fought on the Mughal right.\n3. The Sikh right wing was led by the future governor of Sirhind.",
+      "options": [
+        "2 and 3 only",
+        "1 and 2 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "explanation": "Sher Muhammad Khan led the Mughal right. Baj Singh led the Sikh right and received charge of Sirhind only after the city fell following the battle."
+    },
+    "hi": {
+      "stem": "चप्पड़ चिड़ी की लड़ाई के बारे में कौन-से कथन सही हैं?\n1. वज़ीर खाँ के हमले से पहले ही सिखों का सरहिंद पर अधिकार था।\n2. मलेरकोटला की टुकड़ी मुग़ल सेना के दाएँ मोर्चे पर लड़ी।\n3. सिखों के दाएँ मोर्चे का नेतृत्व बाद में सरहिंद के सूबेदार बने सेनानायक ने किया।",
+      "options": [
+        "केवल 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ],
+      "explanation": "शेर मुहम्मद खाँ ने मुग़लों का और बाज सिंह ने सिखों का दायाँ मोर्चा सँभाला। युद्ध के बाद सरहिंद जीतकर उसका प्रभार बाज सिंह को दिया गया।"
+    },
+    "pa": {
+      "stem": "ਚੱਪੜ ਚਿੜੀ ਦੀ ਲੜਾਈ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਵਜ਼ੀਰ ਖ਼ਾਨ ਦੇ ਹਮਲੇ ਤੋਂ ਪਹਿਲਾਂ ਹੀ ਸਰਹਿੰਦ ਸਿੱਖਾਂ ਦੇ ਕਬਜ਼ੇ ਵਿੱਚ ਸੀ।\n2. ਮਾਲੇਰਕੋਟਲੇ ਦੀ ਟੁਕੜੀ ਮੁਗ਼ਲ ਫ਼ੌਜ ਦੇ ਸੱਜੇ ਮੋਰਚੇ ’ਤੇ ਲੜੀ।\n3. ਸਿੱਖਾਂ ਦੇ ਸੱਜੇ ਮੋਰਚੇ ਦੀ ਅਗਵਾਈ ਉਸ ਜਰਨੈਲ ਨੇ ਕੀਤੀ ਜੋ ਬਾਅਦ ਵਿੱਚ ਸਰਹਿੰਦ ਦਾ ਸੂਬੇਦਾਰ ਬਣਿਆ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਸ਼ੇਰ ਮੁਹੰਮਦ ਖ਼ਾਨ ਨੇ ਮੁਗ਼ਲਾਂ ਦਾ ਤੇ ਬਾਜ ਸਿੰਘ ਨੇ ਸਿੱਖਾਂ ਦਾ ਸੱਜਾ ਮੋਰਚਾ ਸੰਭਾਲਿਆ। ਲੜਾਈ ਮਗਰੋਂ ਸਰਹਿੰਦ ਜਿੱਤ ਕੇ ਉਸ ਦਾ ਪ੍ਰਬੰਧ ਬਾਜ ਸਿੰਘ ਨੂੰ ਦਿੱਤਾ ਗਿਆ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 507,
+    "ql": 87,
+    "difficulty": "Hard",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which measures under Banda Singh Bahadur directly expressed a claim to sovereign authority?\n1. Striking coins in the names of the Gurus\n2. Obtaining a Mughal appointment as faujdar of Sirhind\n3. Starting a new era from the conquest of Sirhind",
+      "options": [
+        "1 and 3 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only"
+      ],
+      "explanation": "Coinage and an independent calendar announced a new political authority. Banda Singh conquered Sirhind and appointed Baj Singh there without an imperial commission."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर के कौन-से कदम स्वतंत्र राजसत्ता के दावे को सीधे व्यक्त करते थे?\n1. गुरुओं के नाम पर सिक्के ढालना\n2. मुग़ल दरबार से सरहिंद के फ़ौजदार की नियुक्ति पाना\n3. सरहिंद की विजय से नया संवत चलाना",
+      "options": [
+        "केवल 1 और 3",
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "सिक्कों और अलग संवत ने नई राजसत्ता की घोषणा की। बंदा सिंह ने सरहिंद जीतकर वहाँ बाज सिंह को नियुक्त किया। इसके लिए मुग़ल बादशाह से पद नहीं लिया गया था।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਦੇ ਕਿਹੜੇ ਕਦਮ ਸੁਤੰਤਰ ਰਾਜ ਦਾ ਦਾਅਵਾ ਸਿੱਧੇ ਤੌਰ ’ਤੇ ਪ੍ਰਗਟ ਕਰਦੇ ਸਨ?\n1. ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੇ ਨਾਂ ’ਤੇ ਸਿੱਕੇ ਢਾਲਣੇ\n2. ਮੁਗ਼ਲ ਦਰਬਾਰ ਤੋਂ ਸਰਹਿੰਦ ਦੇ ਫ਼ੌਜਦਾਰ ਦੀ ਨਿਯੁਕਤੀ ਲੈਣੀ\n3. ਸਰਹਿੰਦ ਦੀ ਜਿੱਤ ਤੋਂ ਨਵਾਂ ਸੰਮਤ ਚਲਾਉਣਾ",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਸਿੱਕਿਆਂ ਤੇ ਵੱਖਰੇ ਸੰਮਤ ਨੇ ਨਵੀਂ ਰਾਜਸੱਤਾ ਦਾ ਐਲਾਨ ਕੀਤਾ। ਬੰਦਾ ਸਿੰਘ ਨੇ ਸਰਹਿੰਦ ਜਿੱਤ ਕੇ ਉੱਥੇ ਬਾਜ ਸਿੰਘ ਨੂੰ ਨਿਯੁਕਤ ਕੀਤਾ। ਇਸ ਲਈ ਮੁਗ਼ਲ ਬਾਦਸ਼ਾਹ ਤੋਂ ਅਹੁਦਾ ਨਹੀਂ ਲਿਆ ਗਿਆ ਸੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 508,
+    "ql": 87,
+    "difficulty": "Hard",
+    "sources": [
+      "B",
+      "F"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which conclusions about Banda Singh’s administration follow from the account in The Encyclopaedia of Sikhism?\n1. The administrative headquarters lay in the foothills.\n2. The agrarian change affected who owned the land.\n3. The transfer of ownership ended all land revenue collection.",
+      "options": [
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 3 only",
+        "1 and 2 only"
+      ],
+      "explanation": "Lohgarh stood in the Shivalik foothills. The account credits cultivators with ownership and also records revenue from the territory. Ownership and liability for revenue are separate questions."
+    },
+    "hi": {
+      "stem": "सिख धर्म विश्वकोश के अनुसार बंदा सिंह के प्रशासन के बारे में कौन-से निष्कर्ष सही हैं?\n1. मुख्य प्रशासनिक केंद्र पहाड़ियों की तलहटी में था।\n2. कृषि सुधार से भूमि की मिल्कियत बदली।\n3. मालिकाना हक बदलने से सारा भू-राजस्व समाप्त हो गया।",
+      "options": [
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "लोहगढ़ शिवालिक की तलहटी में था। विवरण में किसानों के मालिकाना हक और क्षेत्र से मिलने वाले राजस्व दोनों का ज़िक्र है। मालिकाना हक मिलने से लगान अपने आप समाप्त नहीं होता।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਧਰਮ ਵਿਸ਼ਵਕੋਸ਼ ਅਨੁਸਾਰ ਬੰਦਾ ਸਿੰਘ ਦੇ ਪ੍ਰਬੰਧ ਬਾਰੇ ਕਿਹੜੇ ਸਿੱਟੇ ਸਹੀ ਹਨ?\n1. ਮੁੱਖ ਪ੍ਰਬੰਧਕੀ ਕੇਂਦਰ ਪਹਾੜੀਆਂ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਸੀ।\n2. ਖੇਤੀ ਸੁਧਾਰ ਨਾਲ ਜ਼ਮੀਨ ਦੀ ਮਾਲਕੀ ਬਦਲੀ।\n3. ਮਾਲਕੀ ਬਦਲਣ ਨਾਲ ਜ਼ਮੀਨ ਦਾ ਸਾਰਾ ਮਾਲੀਆ ਖ਼ਤਮ ਹੋ ਗਿਆ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਲੋਹਗੜ੍ਹ ਸ਼ਿਵਾਲਿਕ ਦੇ ਪੈਰਾਂ ਵਿੱਚ ਸੀ। ਬਿਰਤਾਂਤ ਵਿੱਚ ਕਿਸਾਨਾਂ ਦੀ ਮਾਲਕੀ ਤੇ ਇਲਾਕੇ ਤੋਂ ਮਿਲਦੇ ਮਾਲੀਏ ਦੋਵਾਂ ਦਾ ਜ਼ਿਕਰ ਹੈ। ਮਾਲਕੀ ਮਿਲਣ ਨਾਲ ਮਾਲੀਆ ਆਪਣੇ ਆਪ ਖ਼ਤਮ ਨਹੀਂ ਹੁੰਦਾ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 509,
+    "ql": 88,
+    "difficulty": "Hard",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements describe Banda Singh’s campaigns in 1710–11?\n1. His forces occupied Lahore Fort.\n2. He issued fresh hukamnamas soon after escaping from Lohgarh.\n3. He fought at Bahrampur near Jammu in 1711.",
+      "options": [
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "explanation": "The governor remained inside Lahore Fort despite Sikh advances in Majha. The escape from Lohgarh was followed by renewed mobilisation and fighting near Jammu in June 1711."
+    },
+    "hi": {
+      "stem": "1710–11 की बंदा सिंह की मुहिमों के बारे में कौन-से कथन सही हैं?\n1. उनकी सेना ने लाहौर का किला जीत लिया।\n2. लोहगढ़ से निकलने के कुछ ही समय बाद उन्होंने नए हुकमनामे जारी किए।\n3. उन्होंने 1711 में जम्मू के पास बहरामपुर में लड़ाई लड़ी।",
+      "options": [
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3"
+      ],
+      "explanation": "माझा में सिखों की बढ़त के बावजूद लाहौर का सूबेदार किले में बना रहा। लोहगढ़ से निकलकर बंदा सिंह ने फिर सेना जुटाई और जून 1711 में जम्मू के पास लड़े।"
+    },
+    "pa": {
+      "stem": "1710–11 ਦੀਆਂ ਬੰਦਾ ਸਿੰਘ ਦੀਆਂ ਮੁਹਿੰਮਾਂ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਉਨ੍ਹਾਂ ਦੀ ਫ਼ੌਜ ਨੇ ਲਾਹੌਰ ਦਾ ਕਿਲ੍ਹਾ ਜਿੱਤ ਲਿਆ।\n2. ਲੋਹਗੜ੍ਹ ਤੋਂ ਨਿਕਲਣ ਤੋਂ ਛੇਤੀ ਬਾਅਦ ਉਨ੍ਹਾਂ ਨੇ ਨਵੇਂ ਹੁਕਮਨਾਮੇ ਜਾਰੀ ਕੀਤੇ।\n3. ਉਨ੍ਹਾਂ ਨੇ 1711 ਵਿੱਚ ਜੰਮੂ ਨੇੜੇ ਬਹਿਰਾਮਪੁਰ ਵਿਖੇ ਲੜਾਈ ਲੜੀ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਮਾਝੇ ਵਿੱਚ ਸਿੱਖਾਂ ਦੀ ਚੜ੍ਹਤ ਦੇ ਬਾਵਜੂਦ ਲਾਹੌਰ ਦਾ ਸੂਬੇਦਾਰ ਕਿਲ੍ਹੇ ਅੰਦਰ ਰਿਹਾ। ਲੋਹਗੜ੍ਹ ਤੋਂ ਨਿਕਲ ਕੇ ਬੰਦਾ ਸਿੰਘ ਨੇ ਫਿਰ ਫ਼ੌਜ ਇਕੱਠੀ ਕੀਤੀ ਤੇ ਜੂਨ 1711 ਵਿੱਚ ਜੰਮੂ ਨੇੜੇ ਲੜਾਈ ਲੜੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 510,
+    "ql": 88,
+    "difficulty": "Hard",
+    "sources": [
+      "BI"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "According to the entry on Binod Singh in The Encyclopaedia of Sikhism, in what order did he fight along the route north of Karnal in 1710?\n1. Thanesar\n2. Taraori\n3. Shahabad\n4. Amin",
+      "options": [
+        "3 → 4 → 1 → 2",
+        "2 → 1 → 4 → 3",
+        "1 → 4 → 2 → 3",
+        "2 → 4 → 1 → 3"
+      ],
+      "explanation": "The fighting moved north from Taraori to Amin and then to Thanesar. Shahabad lay still farther north on the approach to Punjab."
+    },
+    "hi": {
+      "stem": "सिख धर्म विश्वकोश में बिनोद सिंह की जीवनी के अनुसार 1710 में करनाल के उत्तर में उन्होंने किस क्रम में लड़ाइयाँ लड़ीं?\n1. थानेसर\n2. तरावड़ी\n3. शाहाबाद\n4. अमीन",
+      "options": [
+        "3 → 4 → 1 → 2",
+        "2 → 1 → 4 → 3",
+        "1 → 4 → 2 → 3",
+        "2 → 4 → 1 → 3"
+      ],
+      "explanation": "लड़ाई तरावड़ी से उत्तर में अमीन और फिर थानेसर पहुँची। पंजाब की ओर जाने वाले मार्ग पर शाहाबाद इनसे भी उत्तर में था।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਧਰਮ ਵਿਸ਼ਵਕੋਸ਼ ਵਿੱਚ ਬਿਨੋਦ ਸਿੰਘ ਦੀ ਜੀਵਨੀ ਅਨੁਸਾਰ 1710 ਵਿੱਚ ਕਰਨਾਲ ਦੇ ਉੱਤਰ ਵੱਲ ਉਨ੍ਹਾਂ ਨੇ ਕਿਸ ਕ੍ਰਮ ਵਿੱਚ ਲੜਾਈਆਂ ਲੜੀਆਂ?\n1. ਥਾਨੇਸਰ\n2. ਤਰਾਵੜੀ\n3. ਸ਼ਾਹਾਬਾਦ\n4. ਅਮੀਨ",
+      "options": [
+        "3 → 4 → 1 → 2",
+        "2 → 1 → 4 → 3",
+        "1 → 4 → 2 → 3",
+        "2 → 4 → 1 → 3"
+      ],
+      "explanation": "ਲੜਾਈ ਤਰਾਵੜੀ ਤੋਂ ਉੱਤਰ ਵੱਲ ਅਮੀਨ ਤੇ ਫਿਰ ਥਾਨੇਸਰ ਪਹੁੰਚੀ। ਪੰਜਾਬ ਨੂੰ ਜਾਂਦੇ ਰਾਹ ਉੱਤੇ ਸ਼ਾਹਾਬਾਦ ਇਨ੍ਹਾਂ ਤੋਂ ਵੀ ਉੱਤਰ ਵੱਲ ਸੀ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 511,
+    "ql": 89,
+    "difficulty": "Hard",
+    "sources": [
+      "B",
+      "G"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which statements distinguish the sieges of Lohgarh in 1710 and Gurdas Nangal in 1715?\n1. Food supplies ran short during both sieges.\n2. Gulab Singh Bakhshi was captured at Gurdas Nangal.\n3. Banda Singh escaped the earlier siege but was captured in the later one.",
+      "options": [
+        "1, 2 and 3",
+        "1 and 3 only",
+        "1 and 2 only",
+        "2 and 3 only"
+      ],
+      "explanation": "Both garrisons faced shortages. Gulab Singh was captured at Lohgarh as Banda Singh escaped. At Gurdas Nangal the blockade ended in Banda Singh’s capture."
+    },
+    "hi": {
+      "stem": "1710 में लोहगढ़ और 1715 में गुरदास नंगल की घेराबंदियों के बारे में कौन-से कथन सही हैं?\n1. दोनों घेराबंदियों में भोजन की कमी हुई।\n2. गुलाब सिंह बख्शी गुरदास नंगल में पकड़े गए।\n3. बंदा सिंह पहली घेराबंदी से निकल गए, पर दूसरी में पकड़े गए।",
+      "options": [
+        "1, 2 और 3",
+        "केवल 1 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3"
+      ],
+      "explanation": "दोनों जगह रसद घटी। लोहगढ़ में गुलाब सिंह पकड़े गए और बंदा सिंह निकल गए। गुरदास नंगल की नाकेबंदी के अंत में स्वयं बंदा सिंह पकड़े गए।"
+    },
+    "pa": {
+      "stem": "1710 ਵਿੱਚ ਲੋਹਗੜ੍ਹ ਤੇ 1715 ਵਿੱਚ ਗੁਰਦਾਸ ਨੰਗਲ ਦੀਆਂ ਘੇਰਾਬੰਦੀਆਂ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਦੋਵਾਂ ਘੇਰਾਬੰਦੀਆਂ ਵਿੱਚ ਖਾਣੇ ਦੀ ਘਾਟ ਹੋਈ।\n2. ਗੁਲਾਬ ਸਿੰਘ ਬਖ਼ਸ਼ੀ ਗੁਰਦਾਸ ਨੰਗਲ ਵਿਖੇ ਫੜੇ ਗਏ।\n3. ਬੰਦਾ ਸਿੰਘ ਪਹਿਲੀ ਘੇਰਾਬੰਦੀ ਵਿੱਚੋਂ ਨਿਕਲ ਗਏ ਪਰ ਦੂਜੀ ਵਿੱਚ ਫੜੇ ਗਏ।",
+      "options": [
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3"
+      ],
+      "explanation": "ਦੋਵੇਂ ਥਾਈਂ ਰਸਦ ਘਟੀ। ਲੋਹਗੜ੍ਹ ਵਿੱਚ ਗੁਲਾਬ ਸਿੰਘ ਫੜੇ ਗਏ ਤੇ ਬੰਦਾ ਸਿੰਘ ਨਿਕਲ ਗਏ। ਗੁਰਦਾਸ ਨੰਗਲ ਦੀ ਨਾਕਾਬੰਦੀ ਦੇ ਅੰਤ ਵਿੱਚ ਬੰਦਾ ਸਿੰਘ ਆਪ ਫੜੇ ਗਏ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 512,
+    "ql": 89,
+    "difficulty": "Hard",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the following events from earliest to latest.\n1. Execution of Banda Singh at Mehrauli\n2. Prisoners paraded in Lahore\n3. Breach of the defences at Gurdas Nangal\n4. Transfer of prisoners to Delhi’s kotwal",
+      "options": [
+        "3 → 2 → 1 → 4",
+        "3 → 1 → 4 → 2",
+        "2 → 3 → 4 → 1",
+        "3 → 2 → 4 → 1"
+      ],
+      "explanation": "After the capture in December 1715 the prisoners went through Lahore. They reached Delhi in February 1716, where most were handed to the kotwal. The leaders were held until June."
+    },
+    "hi": {
+      "stem": "इन घटनाओं को पहले से बाद के क्रम में रखिए।\n1. महरौली में बंदा सिंह की शहादत\n2. लाहौर में कैदियों का जुलूस\n3. गुरदास नंगल की रक्षापंक्ति टूटना\n4. दिल्ली के कोतवाल को कैदी सौंपना",
+      "options": [
+        "3 → 2 → 1 → 4",
+        "3 → 1 → 4 → 2",
+        "2 → 3 → 4 → 1",
+        "3 → 2 → 4 → 1"
+      ],
+      "explanation": "दिसंबर 1715 में गिरफ़्तारी के बाद कैदी लाहौर से होकर फ़रवरी 1716 में दिल्ली पहुँचे। वहाँ अधिकांश कैदी कोतवाल को सौंपे गए। नेताओं को जून तक कैद में रखा गया।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਮਹਿਰੌਲੀ ਵਿਖੇ ਬੰਦਾ ਸਿੰਘ ਦੀ ਸ਼ਹੀਦੀ\n2. ਲਾਹੌਰ ਵਿੱਚ ਕੈਦੀਆਂ ਦਾ ਜਲੂਸ\n3. ਗੁਰਦਾਸ ਨੰਗਲ ਦਾ ਮੋਰਚਾ ਟੁੱਟਣਾ\n4. ਦਿੱਲੀ ਦੇ ਕੋਤਵਾਲ ਨੂੰ ਕੈਦੀ ਸੌਂਪਣੇ",
+      "options": [
+        "3 → 2 → 1 → 4",
+        "3 → 1 → 4 → 2",
+        "2 → 3 → 4 → 1",
+        "3 → 2 → 4 → 1"
+      ],
+      "explanation": "ਦਸੰਬਰ 1715 ਵਿੱਚ ਗ੍ਰਿਫ਼ਤਾਰੀ ਮਗਰੋਂ ਕੈਦੀ ਲਾਹੌਰ ਰਾਹੀਂ ਫ਼ਰਵਰੀ 1716 ਵਿੱਚ ਦਿੱਲੀ ਪਹੁੰਚੇ। ਉੱਥੇ ਬਹੁਤੇ ਕੈਦੀ ਕੋਤਵਾਲ ਨੂੰ ਸੌਂਪੇ ਗਏ। ਆਗੂਆਂ ਨੂੰ ਜੂਨ ਤੱਕ ਕੈਦ ਵਿੱਚ ਰੱਖਿਆ ਗਿਆ।"
+    },
+    "correctIndex": 3
+  },
+  {
+    "id": 513,
+    "ql": 90,
+    "difficulty": "Hard",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Arrange the following events from earliest to latest.\n1. Banda Singh’s escape from Lohgarh in Bahadur Shah’s reign\n2. Accession of Farrukhsiyar\n3. Battle at Bahrampur near Jammu\n4. Banda Singh’s advance to Nanauta",
+      "options": [
+        "2 → 1 → 3 → 4",
+        "1 → 4 → 3 → 2",
+        "4 → 1 → 3 → 2",
+        "4 → 1 → 2 → 3"
+      ],
+      "explanation": "Nanauta was reached in July 1710 and the escape came in December. Bahrampur followed in June 1711. Farrukhsiyar took the throne in 1713."
+    },
+    "hi": {
+      "stem": "इन घटनाओं को पहले से बाद के क्रम में रखिए।\n1. बहादुर शाह के समय बंदा सिंह का लोहगढ़ से निकलना\n2. फ़र्रुख़सियर का गद्दी पर बैठना\n3. जम्मू के पास बहरामपुर की लड़ाई\n4. बंदा सिंह का ननौता पहुँचना",
+      "options": [
+        "2 → 1 → 3 → 4",
+        "1 → 4 → 3 → 2",
+        "4 → 1 → 3 → 2",
+        "4 → 1 → 2 → 3"
+      ],
+      "explanation": "बंदा सिंह जुलाई 1710 में ननौता पहुँचे और दिसंबर में लोहगढ़ से निकले। जून 1711 में बहरामपुर की लड़ाई हुई। फ़र्रुख़सियर 1713 में गद्दी पर बैठा।"
+    },
+    "pa": {
+      "stem": "ਇਨ੍ਹਾਂ ਘਟਨਾਵਾਂ ਨੂੰ ਪਹਿਲਾਂ ਤੋਂ ਬਾਅਦ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਰੱਖੋ।\n1. ਬਹਾਦਰ ਸ਼ਾਹ ਵੇਲੇ ਬੰਦਾ ਸਿੰਘ ਦਾ ਲੋਹਗੜ੍ਹ ਤੋਂ ਨਿਕਲਣਾ\n2. ਫ਼ਰੁਖ਼ਸੀਅਰ ਦਾ ਗੱਦੀ ’ਤੇ ਬੈਠਣਾ\n3. ਜੰਮੂ ਨੇੜੇ ਬਹਿਰਾਮਪੁਰ ਦੀ ਲੜਾਈ\n4. ਬੰਦਾ ਸਿੰਘ ਦਾ ਨਨੌਤਾ ਪਹੁੰਚਣਾ",
+      "options": [
+        "2 → 1 → 3 → 4",
+        "1 → 4 → 3 → 2",
+        "4 → 1 → 3 → 2",
+        "4 → 1 → 2 → 3"
+      ],
+      "explanation": "ਬੰਦਾ ਸਿੰਘ ਜੁਲਾਈ 1710 ਵਿੱਚ ਨਨੌਤਾ ਪਹੁੰਚੇ ਤੇ ਦਸੰਬਰ ਵਿੱਚ ਲੋਹਗੜ੍ਹ ਤੋਂ ਨਿਕਲੇ। ਜੂਨ 1711 ਵਿੱਚ ਬਹਿਰਾਮਪੁਰ ਦੀ ਲੜਾਈ ਹੋਈ। ਫ਼ਰੁਖ਼ਸੀਅਰ 1713 ਵਿੱਚ ਗੱਦੀ ’ਤੇ ਬੈਠਾ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 514,
+    "ql": 90,
+    "difficulty": "Hard",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Match the historical evidence concerning Banda Singh Bahadur with the question it most directly answers.\nA. Coin inscription\nB. Imperial order of December 1710\nC. Khafi Khan’s description of the siege\nD. Tagore’s Bandi Bir\n1. How did the defenders survive hunger?\n2. Whose names did the new rulers invoke?\n3. How was martyrdom remembered in Bengali literature?\n4. What action did the emperor direct his officials to take?",
+      "options": [
+        "A–2, B–4, C–3, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–4, B–2, C–1, D–3"
+      ],
+      "explanation": "The coins name the Gurus and the imperial order records Mughal policy. Khafi Khan describes deprivation during the siege. Tagore’s much later poem shows how the martyrdom entered literary memory."
+    },
+    "hi": {
+      "stem": "बंदा सिंह बहादुर के बारे में प्रत्येक ऐतिहासिक साक्ष्य को उस प्रश्न से मिलाइए जिसका उत्तर उससे सीधे मिलता है।\nA. सिक्के पर लेख\nB. दिसंबर 1710 का शाही आदेश\nC. ख़ाफ़ी खाँ का घेराबंदी का विवरण\nD. टैगोर की बंदी बीर\n1. रक्षकों ने भूख का सामना कैसे किया?\n2. नए शासकों ने किनके नाम पर सिक्के चलाए?\n3. बंगाली साहित्य में शहादत को कैसे याद किया गया?\n4. बादशाह ने अधिकारियों को किस कार्रवाई का निर्देश दिया?",
+      "options": [
+        "A–2, B–4, C–3, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–4, B–2, C–1, D–3"
+      ],
+      "explanation": "सिक्कों पर गुरुओं के नाम हैं और शाही आदेश से मुग़ल नीति पता चलती है। ख़ाफ़ी खाँ ने घेराबंदी की कठिनाइयाँ लिखीं। बहुत बाद में टैगोर ने शहादत को कविता में याद किया।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਬਹਾਦਰ ਬਾਰੇ ਹਰੇਕ ਇਤਿਹਾਸਕ ਸਬੂਤ ਨੂੰ ਉਸ ਸਵਾਲ ਨਾਲ ਮਿਲਾਓ ਜਿਸ ਦਾ ਸਿੱਧਾ ਜਵਾਬ ਉਸ ਤੋਂ ਮਿਲਦਾ ਹੈ।\nA. ਸਿੱਕੇ ਦੀ ਲਿਖਤ\nB. ਦਸੰਬਰ 1710 ਦਾ ਸ਼ਾਹੀ ਹੁਕਮ\nC. ਖ਼ਾਫ਼ੀ ਖ਼ਾਨ ਦਾ ਘੇਰਾਬੰਦੀ ਬਾਰੇ ਵੇਰਵਾ\nD. ਟੈਗੋਰ ਦੀ ਬੰਦੀ ਬੀਰ\n1. ਘਿਰੇ ਸਿੰਘਾਂ ਨੇ ਭੁੱਖ ਦਾ ਸਾਹਮਣਾ ਕਿਵੇਂ ਕੀਤਾ?\n2. ਨਵੇਂ ਹਾਕਮਾਂ ਨੇ ਕਿਨ੍ਹਾਂ ਦੇ ਨਾਂ ਉੱਤੇ ਸਿੱਕੇ ਚਲਾਏ?\n3. ਬੰਗਾਲੀ ਸਾਹਿਤ ਵਿੱਚ ਸ਼ਹੀਦੀ ਨੂੰ ਕਿਵੇਂ ਯਾਦ ਕੀਤਾ ਗਿਆ?\n4. ਬਾਦਸ਼ਾਹ ਨੇ ਅਫ਼ਸਰਾਂ ਨੂੰ ਕੀ ਕਾਰਵਾਈ ਕਰਨ ਲਈ ਕਿਹਾ?",
+      "options": [
+        "A–2, B–4, C–3, D–1",
+        "A–2, B–4, C–1, D–3",
+        "A–1, B–4, C–2, D–3",
+        "A–4, B–2, C–1, D–3"
+      ],
+      "explanation": "ਸਿੱਕਿਆਂ ਉੱਤੇ ਗੁਰੂ ਸਾਹਿਬਾਨ ਦੇ ਨਾਂ ਹਨ ਤੇ ਸ਼ਾਹੀ ਹੁਕਮ ਤੋਂ ਮੁਗ਼ਲ ਨੀਤੀ ਦਾ ਪਤਾ ਲੱਗਦਾ ਹੈ। ਖ਼ਾਫ਼ੀ ਖ਼ਾਨ ਨੇ ਘੇਰਾਬੰਦੀ ਦੀਆਂ ਔਕੜਾਂ ਲਿਖੀਆਂ। ਬਹੁਤ ਬਾਅਦ ਟੈਗੋਰ ਨੇ ਸ਼ਹੀਦੀ ਨੂੰ ਕਵਿਤਾ ਵਿੱਚ ਯਾਦ ਕੀਤਾ।"
+    },
+    "correctIndex": 1
+  },
+  {
+    "id": 515,
+    "ql": 90,
+    "difficulty": "Hard",
+    "sources": [
+      "B"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "According to The Encyclopaedia of Sikhism, which statements about the geographical extent of Banda Singh’s campaigns are correct?\n1. The campaigns extended east beyond the Yamuna.\n2. A Sikh contingent advanced towards Pathankot.\n3. The hill states of Mandi and Kullu submitted after the escape from Lohgarh.",
+      "options": [
+        "1, 2 and 3",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1 and 2 only"
+      ],
+      "explanation": "Saharanpur marks the eastern advance and Pathankot the northern one. The account distinguishes Mandi and Kullu, which submitted, from Bilaspur, which Banda Singh attacked."
+    },
+    "hi": {
+      "stem": "सिख धर्म विश्वकोश के अनुसार बंदा सिंह की मुहिमों के भौगोलिक विस्तार के बारे में कौन-से कथन सही हैं?\n1. मुहिमें पूर्व में यमुना के पार तक पहुँचीं।\n2. एक सिख टुकड़ी पठानकोट की ओर बढ़ी।\n3. लोहगढ़ से निकलने के बाद मंडी और कुल्लू की पहाड़ी रियासतों ने अधीनता स्वीकार की।",
+      "options": [
+        "1, 2 और 3",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "केवल 1 और 2"
+      ],
+      "explanation": "सहारनपुर पूर्व की और पठानकोट उत्तर की बढ़त दर्शाते हैं। विवरण के अनुसार मंडी और कुल्लू ने अधीनता मानी, जबकि बिलासपुर पर बंदा सिंह ने चढ़ाई की।"
+    },
+    "pa": {
+      "stem": "ਸਿੱਖ ਧਰਮ ਵਿਸ਼ਵਕੋਸ਼ ਅਨੁਸਾਰ ਬੰਦਾ ਸਿੰਘ ਦੀਆਂ ਮੁਹਿੰਮਾਂ ਦੇ ਭੂਗੋਲਿਕ ਪਸਾਰ ਬਾਰੇ ਕਿਹੜੇ ਕਥਨ ਸਹੀ ਹਨ?\n1. ਮੁਹਿੰਮਾਂ ਪੂਰਬ ਵਿੱਚ ਯਮੁਨਾ ਪਾਰ ਤੱਕ ਪਹੁੰਚੀਆਂ।\n2. ਇੱਕ ਸਿੱਖ ਜਥਾ ਪਠਾਨਕੋਟ ਵੱਲ ਵਧਿਆ।\n3. ਲੋਹਗੜ੍ਹ ਤੋਂ ਨਿਕਲਣ ਮਗਰੋਂ ਮੰਡੀ ਤੇ ਕੁੱਲੂ ਦੀਆਂ ਪਹਾੜੀ ਰਿਆਸਤਾਂ ਨੇ ਅਧੀਨਗੀ ਮੰਨੀ।",
+      "options": [
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2"
+      ],
+      "explanation": "ਸਹਾਰਨਪੁਰ ਪੂਰਬ ਵੱਲ ਤੇ ਪਠਾਨਕੋਟ ਉੱਤਰ ਵੱਲ ਵਧਣ ਦੀਆਂ ਮਿਸਾਲਾਂ ਹਨ। ਬਿਰਤਾਂਤ ਅਨੁਸਾਰ ਮੰਡੀ ਤੇ ਕੁੱਲੂ ਨੇ ਅਧੀਨਗੀ ਮੰਨੀ ਜਦਕਿ ਬਿਲਾਸਪੁਰ ’ਤੇ ਬੰਦਾ ਸਿੰਘ ਨੇ ਚੜ੍ਹਾਈ ਕੀਤੀ।"
+    },
+    "correctIndex": 0
+  },
+  {
+    "id": 516,
+    "ql": 89,
+    "difficulty": "Hard",
+    "sources": [
+      "I"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "What can be inferred from Mirza Muhammad Harisi’s account of the prisoners presented in Delhi?\n1. The group grew on the journey from Punjab.\n2. The Delhi total cannot by itself establish how many were captured at the siege.\n3. Harisi personally witnessed the surrender at Gurdas Nangal as well as the Delhi procession.",
+      "options": [
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 2 only",
+        "1 and 3 only"
+      ],
+      "explanation": "Harisi saw the Delhi procession and reported that people from villages along the way had been added. His account establishes direct observation in Delhi alone."
+    },
+    "hi": {
+      "stem": "दिल्ली में पेश किए गए कैदियों के बारे में मिर्ज़ा मुहम्मद हारिसी के विवरण से कौन-से निष्कर्ष निकलते हैं?\n1. पंजाब से दिल्ली के रास्ते में कैदियों की संख्या बढ़ी।\n2. केवल दिल्ली की गिनती से घेराबंदी में पकड़े गए लोगों की संख्या तय नहीं होती।\n3. हारिसी ने गुरदास नंगल का आत्मसमर्पण और दिल्ली का जुलूस दोनों स्वयं देखे।",
+      "options": [
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 1 और 3"
+      ],
+      "explanation": "हारिसी ने दिल्ली का जुलूस देखा और लिखा कि रास्ते के गाँवों से भी लोग पकड़कर लाए गए। उनके प्रत्यक्षदर्शी होने की पुष्टि दिल्ली के जुलूस के लिए ही होती है।"
+    },
+    "pa": {
+      "stem": "ਦਿੱਲੀ ਵਿੱਚ ਪੇਸ਼ ਕੀਤੇ ਕੈਦੀਆਂ ਬਾਰੇ ਮਿਰਜ਼ਾ ਮੁਹੰਮਦ ਹਾਰਿਸੀ ਦੇ ਵੇਰਵੇ ਤੋਂ ਕਿਹੜੇ ਸਿੱਟੇ ਨਿਕਲਦੇ ਹਨ?\n1. ਪੰਜਾਬ ਤੋਂ ਦਿੱਲੀ ਦੇ ਰਾਹ ਵਿੱਚ ਕੈਦੀਆਂ ਦੀ ਗਿਣਤੀ ਵਧੀ।\n2. ਸਿਰਫ਼ ਦਿੱਲੀ ਦੀ ਗਿਣਤੀ ਤੋਂ ਘੇਰਾਬੰਦੀ ਵੇਲੇ ਫੜੇ ਗਏ ਲੋਕਾਂ ਦੀ ਗਿਣਤੀ ਤੈਅ ਨਹੀਂ ਹੁੰਦੀ।\n3. ਹਾਰਿਸੀ ਨੇ ਗੁਰਦਾਸ ਨੰਗਲ ਵਿਖੇ ਹਥਿਆਰ ਸੁੱਟਣ ਦੀ ਘਟਨਾ ਅਤੇ ਦਿੱਲੀ ਦਾ ਜਲੂਸ ਦੋਵੇਂ ਆਪ ਵੇਖੇ।",
+      "options": [
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਹਾਰਿਸੀ ਨੇ ਦਿੱਲੀ ਦਾ ਜਲੂਸ ਵੇਖਿਆ ਤੇ ਲਿਖਿਆ ਕਿ ਰਾਹ ਦੇ ਪਿੰਡਾਂ ਤੋਂ ਵੀ ਲੋਕ ਫੜ ਕੇ ਨਾਲ ਲਿਆਂਦੇ ਗਏ। ਉਨ੍ਹਾਂ ਦੇ ਚਸ਼ਮਦੀਦ ਹੋਣ ਦੀ ਪੁਸ਼ਟੀ ਦਿੱਲੀ ਦੇ ਜਲੂਸ ਲਈ ਹੀ ਹੁੰਦੀ ਹੈ।"
+    },
+    "correctIndex": 2
+  },
+  {
+    "id": 517,
+    "ql": 90,
+    "difficulty": "Hard",
+    "sources": [
+      "B",
+      "G",
+      "I"
+    ],
+    "aliases": [],
+    "en": {
+      "stem": "Which pairs correctly identify a source and the information it provides about Banda Singh’s campaigns?\n1. Harisi’s eyewitness account — Escape from Lohgarh\n2. Report to Bahadur Shah — Muslim recruits near Batala and Kalanaur\n3. Banda Singh’s hukamnamas after Lohgarh — Appeal to continue resistance",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 3 only"
+      ],
+      "explanation": "Harisi witnessed the Delhi procession. The report to the emperor describes recruitment around Batala and Kalanaur. The hukamnamas show that Banda Singh continued to mobilise supporters after his escape."
+    },
+    "hi": {
+      "stem": "बंदा सिंह की मुहिमों के बारे में स्रोत और उससे मिली जानकारी के कौन-से जोड़े सही हैं?\n1. हारिसी का आँखों देखा विवरण — लोहगढ़ से निकलना\n2. बहादुर शाह को भेजी रिपोर्ट — बटाला और कलानौर के पास मुसलमानों की भर्ती\n3. लोहगढ़ के बाद बंदा सिंह के हुकमनामे — संघर्ष जारी रखने की अपील",
+      "options": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "1, 2 और 3",
+        "केवल 1 और 3"
+      ],
+      "explanation": "हारिसी ने दिल्ली का जुलूस देखा था। बादशाह को भेजी रिपोर्ट में बटाला और कलानौर के आसपास की भर्ती का ज़िक्र है। हुकमनामों से पता चलता है कि लोहगढ़ से निकलकर भी बंदा सिंह समर्थन जुटाते रहे।"
+    },
+    "pa": {
+      "stem": "ਬੰਦਾ ਸਿੰਘ ਦੀਆਂ ਮੁਹਿੰਮਾਂ ਬਾਰੇ ਸਰੋਤ ਤੇ ਉਸ ਤੋਂ ਮਿਲੀ ਜਾਣਕਾਰੀ ਦੇ ਕਿਹੜੇ ਜੋੜੇ ਸਹੀ ਹਨ?\n1. ਹਾਰਿਸੀ ਦਾ ਅੱਖੀਂ ਡਿੱਠਾ ਹਾਲ — ਲੋਹਗੜ੍ਹ ਤੋਂ ਨਿਕਲਣਾ\n2. ਬਹਾਦਰ ਸ਼ਾਹ ਨੂੰ ਭੇਜੀ ਰਿਪੋਰਟ — ਬਟਾਲੇ ਤੇ ਕਲਾਨੌਰ ਨੇੜੇ ਮੁਸਲਮਾਨਾਂ ਦੀ ਭਰਤੀ\n3. ਲੋਹਗੜ੍ਹ ਮਗਰੋਂ ਬੰਦਾ ਸਿੰਘ ਦੇ ਹੁਕਮਨਾਮੇ — ਸੰਘਰਸ਼ ਜਾਰੀ ਰੱਖਣ ਦੀ ਅਪੀਲ",
+      "options": [
+        "ਕੇਵਲ 1 ਅਤੇ 2",
+        "ਕੇਵਲ 2 ਅਤੇ 3",
+        "1, 2 ਅਤੇ 3",
+        "ਕੇਵਲ 1 ਅਤੇ 3"
+      ],
+      "explanation": "ਹਾਰਿਸੀ ਨੇ ਦਿੱਲੀ ਦਾ ਜਲੂਸ ਵੇਖਿਆ ਸੀ। ਬਾਦਸ਼ਾਹ ਨੂੰ ਭੇਜੀ ਰਿਪੋਰਟ ਵਿੱਚ ਬਟਾਲੇ ਤੇ ਕਲਾਨੌਰ ਲਾਗੇ ਭਰਤੀ ਦਾ ਜ਼ਿਕਰ ਹੈ। ਹੁਕਮਨਾਮਿਆਂ ਤੋਂ ਪਤਾ ਲੱਗਦਾ ਹੈ ਕਿ ਲੋਹਗੜ੍ਹ ਤੋਂ ਨਿਕਲ ਕੇ ਵੀ ਬੰਦਾ ਸਿੰਘ ਸਾਥੀ ਇਕੱਠੇ ਕਰਦੇ ਰਹੇ।"
+    },
+    "correctIndex": 1
+  }
+]
