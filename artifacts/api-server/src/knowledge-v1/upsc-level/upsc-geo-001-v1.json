@@ -1,0 +1,1889 @@
+[
+ {
+  "questionId": "UPSC-GEO-CP001-001",
+  "cpId": "UPSC-GEO-CP-001",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Tropic of Cancer in India, consider the following statements:\n1. It passes through eight States.\n2. Odisha is one of the States on it.\n3. Mizoram is one of the States on it.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The States are Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."
+  },
+  "hi": {
+   "stem": "भारत में कर्क रेखा के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह आठ राज्यों से गुज़रती है।\n2. ओडिशा इस पर पड़ने वाले राज्यों में है।\n3. मिज़ोरम इस पर पड़ने वाले राज्यों में है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "ये राज्य हैं: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਕਰਕ ਰੇਖਾ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਅੱਠ ਰਾਜਾਂ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ।\n2. ਓਡੀਸ਼ਾ ਇਸ ਉੱਤੇ ਪੈਣ ਵਾਲੇ ਰਾਜਾਂ ਵਿੱਚ ਹੈ।\n3. ਮਿਜ਼ੋਰਮ ਇਸ ਉੱਤੇ ਪੈਣ ਵਾਲੇ ਰਾਜਾਂ ਵਿੱਚ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਰਾਜ ਹਨ: ਗੁਜਰਾਤ, ਰਾਜਸਥਾਨ, ਮੱਧ ਪ੍ਰਦੇਸ਼, ਛੱਤੀਸਗੜ੍ਹ, ਝਾਰਖੰਡ, ਪੱਛਮੀ ਬੰਗਾਲ, ਤ੍ਰਿਪੁਰਾ ਅਤੇ ਮਿਜ਼ੋਰਮ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP001-002",
+  "cpId": "UPSC-GEO-CP-001",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the borders of Indian States, consider the following statements:\n1. Assam touches seven other States.\n2. Tripura shares a border with Myanmar.\n3. Sikkim touches only one Indian State.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Arunachal Pradesh, Nagaland, Manipur and Mizoram touch Myanmar. Sikkim's only neighbouring State is West Bengal."
+  },
+  "hi": {
+   "stem": "भारतीय राज्यों की सीमाओं के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. असम की सीमा सात अन्य राज्यों से लगती है।\n2. त्रिपुरा की सीमा म्यांमार से लगती है।\n3. सिक्किम की सीमा केवल एक भारतीय राज्य से लगती है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "म्यांमार से अरुणाचल प्रदेश, नागालैंड, मणिपुर और मिज़ोरम की सीमा लगती है। सिक्किम का एकमात्र पड़ोसी राज्य पश्चिम बंगाल है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤੀ ਰਾਜਾਂ ਦੀਆਂ ਹੱਦਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਅਸਾਮ ਦੀ ਹੱਦ ਸੱਤ ਹੋਰ ਰਾਜਾਂ ਨਾਲ ਲੱਗਦੀ ਹੈ।\n2. ਤ੍ਰਿਪੁਰਾ ਦੀ ਹੱਦ ਮਿਆਂਮਾਰ ਨਾਲ ਲੱਗਦੀ ਹੈ।\n3. ਸਿੱਕਮ ਦੀ ਹੱਦ ਸਿਰਫ਼ ਇੱਕ ਭਾਰਤੀ ਰਾਜ ਨਾਲ ਲੱਗਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਮਿਆਂਮਾਰ ਨਾਲ ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼, ਨਾਗਾਲੈਂਡ, ਮਣੀਪੁਰ ਅਤੇ ਮਿਜ਼ੋਰਮ ਦੀ ਹੱਦ ਲੱਗਦੀ ਹੈ। ਸਿੱਕਮ ਦਾ ਇੱਕੋ-ਇੱਕ ਗੁਆਂਢੀ ਰਾਜ ਪੱਛਮੀ ਬੰਗਾਲ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP001-003",
+  "cpId": "UPSC-GEO-CP-001",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to India's neighbours, consider the following statements:\n1. Five Indian States touch Nepal.\n2. Four Indian States touch Bhutan.\n3. Nagaland touches Bangladesh.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "West Bengal, Assam, Meghalaya, Tripura and Mizoram touch Bangladesh. Nagaland touches only Myanmar."
+  },
+  "hi": {
+   "stem": "भारत के पड़ोसी देशों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. नेपाल से पाँच भारतीय राज्यों की सीमा लगती है।\n2. भूटान से चार भारतीय राज्यों की सीमा लगती है।\n3. नागालैंड की सीमा बांग्लादेश से लगती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "बांग्लादेश से पश्चिम बंगाल, असम, मेघालय, त्रिपुरा और मिज़ोरम की सीमा लगती है। नागालैंड की विदेशी सीमा केवल म्यांमार से है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਗੁਆਂਢੀ ਦੇਸ਼ਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਨੇਪਾਲ ਨਾਲ ਪੰਜ ਭਾਰਤੀ ਰਾਜਾਂ ਦੀ ਹੱਦ ਲੱਗਦੀ ਹੈ।\n2. ਭੂਟਾਨ ਨਾਲ ਚਾਰ ਭਾਰਤੀ ਰਾਜਾਂ ਦੀ ਹੱਦ ਲੱਗਦੀ ਹੈ।\n3. ਨਾਗਾਲੈਂਡ ਦੀ ਹੱਦ ਬੰਗਲਾਦੇਸ਼ ਨਾਲ ਲੱਗਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਬੰਗਲਾਦੇਸ਼ ਨਾਲ ਪੱਛਮੀ ਬੰਗਾਲ, ਅਸਾਮ, ਮੇਘਾਲਿਆ, ਤ੍ਰਿਪੁਰਾ ਅਤੇ ਮਿਜ਼ੋਰਮ ਦੀ ਹੱਦ ਲੱਗਦੀ ਹੈ। ਨਾਗਾਲੈਂਡ ਦੀ ਵਿਦੇਸ਼ੀ ਹੱਦ ਸਿਰਫ਼ ਮਿਆਂਮਾਰ ਨਾਲ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP001-004",
+  "cpId": "UPSC-GEO-CP-001",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Bridge on the border and the neighbour it links):\n1. Maitri Setu – Bangladesh\n2. Jhulaghat bridge – Nepal\n3. Moreh–Tamu bridge – Bhutan\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Moreh in Manipur faces Tamu in Myanmar. Maitri Setu crosses the Feni river in Tripura."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (सीमा का पुल और उससे जुड़ा पड़ोसी देश):\n1. मैत्री सेतु – बांग्लादेश\n2. झूलाघाट पुल – नेपाल\n3. मोरेह–तामू पुल – भूटान\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "मणिपुर का मोरेह म्यांमार के तामू के सामने है। मैत्री सेतु त्रिपुरा में फेनी नदी पर है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਹੱਦ ਉੱਤੇ ਬਣਿਆ ਪੁਲ ਅਤੇ ਉਸ ਨਾਲ ਜੁੜਿਆ ਗੁਆਂਢੀ ਦੇਸ਼):\n1. ਮੈਤਰੀ ਸੇਤੂ – ਬੰਗਲਾਦੇਸ਼\n2. ਝੂਲਾਘਾਟ ਪੁਲ – ਨੇਪਾਲ\n3. ਮੋਰੇਹ–ਤਾਮੂ ਪੁਲ – ਭੂਟਾਨ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਮਣੀਪੁਰ ਦਾ ਮੋਰੇਹ ਮਿਆਂਮਾਰ ਦੇ ਤਾਮੂ ਦੇ ਸਾਹਮਣੇ ਹੈ। ਮੈਤਰੀ ਸੇਤੂ ਤ੍ਰਿਪੁਰਾ ਵਿੱਚ ਫੇਨੀ ਦਰਿਆ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP001-005",
+  "cpId": "UPSC-GEO-CP-001",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Arrange these State capitals from south to north:\n1. Shillong\n2. Agartala\n3. Itanagar\n4. Imphal\nSelect the correct order.",
+   "options": [
+    "4 → 2 → 1 → 3",
+    "2 → 4 → 1 → 3",
+    "2 → 3 → 1 → 4",
+    "2 → 1 → 4 → 3"
+   ],
+   "explanation": "Their latitudes are about 23.8°, 24.8°, 25.6° and 27.1° N. All four lie north of the Tropic of Cancer."
+  },
+  "hi": {
+   "stem": "इन राज्यों की राजधानियों को दक्षिण से उत्तर के क्रम में लगाइए:\n1. शिलांग\n2. अगरतला\n3. ईटानगर\n4. इंफाल\nसही क्रम चुनिए।",
+   "options": [
+    "4 → 2 → 1 → 3",
+    "2 → 4 → 1 → 3",
+    "2 → 3 → 1 → 4",
+    "2 → 1 → 4 → 3"
+   ],
+   "explanation": "इनके अक्षांश लगभग 23.8°, 24.8°, 25.6° और 27.1° उत्तर हैं। चारों कर्क रेखा के उत्तर में हैं।"
+  },
+  "pa": {
+   "stem": "ਰਾਜਾਂ ਦੀਆਂ ਇਨ੍ਹਾਂ ਰਾਜਧਾਨੀਆਂ ਨੂੰ ਦੱਖਣ ਤੋਂ ਉੱਤਰ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਾਓ:\n1. ਸ਼ਿਲਾਂਗ\n2. ਅਗਰਤਲਾ\n3. ਈਟਾਨਗਰ\n4. ਇੰਫਾਲ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "4 → 2 → 1 → 3",
+    "2 → 4 → 1 → 3",
+    "2 → 3 → 1 → 4",
+    "2 → 1 → 4 → 3"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਦੇ ਅਕਸ਼ਾਂਸ਼ ਲਗਭਗ 23.8°, 24.8°, 25.6° ਅਤੇ 27.1° ਉੱਤਰ ਹਨ। ਚਾਰੇ ਕਰਕ ਰੇਖਾ ਦੇ ਉੱਤਰ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP002-001",
+  "cpId": "UPSC-GEO-CP-002",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Himalayas, consider the following statements:\n1. The Shiwaliks are made mostly of material brought down by rivers.\n2. The Great Himalayas form the southernmost range.\n3. The duns lie between the Lesser Himalayas and the Shiwaliks.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "The Shiwaliks are the southernmost and youngest range. Dehradun is the best-known dun."
+  },
+  "hi": {
+   "stem": "हिमालय के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. शिवालिक मुख्यतः नदियों द्वारा लाए गए अवसादों से बने हैं।\n2. वृहत् हिमालय सबसे दक्षिणी श्रेणी है।\n3. दून लघु हिमालय और शिवालिक के बीच स्थित हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "शिवालिक सबसे दक्षिणी और सबसे नई श्रेणी है। देहरादून सबसे प्रसिद्ध दून है।"
+  },
+  "pa": {
+   "stem": "ਹਿਮਾਲਿਆ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸ਼ਿਵਾਲਿਕ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਦਰਿਆਵਾਂ ਦੀ ਲਿਆਂਦੀ ਸਮੱਗਰੀ ਨਾਲ ਬਣੇ ਹਨ।\n2. ਮਹਾਨ ਹਿਮਾਲਿਆ ਸਭ ਤੋਂ ਦੱਖਣੀ ਲੜੀ ਹੈ।\n3. ਦੂਨ ਲਘੂ ਹਿਮਾਲਿਆ ਅਤੇ ਸ਼ਿਵਾਲਿਕ ਦੇ ਵਿਚਕਾਰ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਸ਼ਿਵਾਲਿਕ ਸਭ ਤੋਂ ਦੱਖਣੀ ਅਤੇ ਸਭ ਤੋਂ ਨਵੀਂ ਲੜੀ ਹੈ। ਦੇਹਰਾਦੂਨ ਸਭ ਤੋਂ ਮਸ਼ਹੂਰ ਦੂਨ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP002-002",
+  "cpId": "UPSC-GEO-CP-002",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Mountain pass and the areas it links):\n1. Shipki La – Himachal Pradesh and Tibet\n2. Nathu La – Sikkim and Tibet\n3. Lipulekh – Arunachal Pradesh and Tibet\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Lipulekh links Uttarakhand with Tibet and is on a route to Kailash–Mansarovar."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (दर्रा और उससे जुड़े क्षेत्र):\n1. शिपकी ला – हिमाचल प्रदेश और तिब्बत\n2. नाथू ला – सिक्किम और तिब्बत\n3. लिपुलेख – अरुणाचल प्रदेश और तिब्बत\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "लिपुलेख उत्तराखंड को तिब्बत से जोड़ता है और कैलाश–मानसरोवर के एक मार्ग पर है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਦੱਰਾ ਅਤੇ ਉਸ ਨਾਲ ਜੁੜੇ ਖੇਤਰ):\n1. ਸ਼ਿਪਕੀ ਲਾ – ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼ ਅਤੇ ਤਿੱਬਤ\n2. ਨਾਥੂ ਲਾ – ਸਿੱਕਮ ਅਤੇ ਤਿੱਬਤ\n3. ਲਿਪੂਲੇਖ – ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼ ਅਤੇ ਤਿੱਬਤ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਲਿਪੂਲੇਖ ਉੱਤਰਾਖੰਡ ਨੂੰ ਤਿੱਬਤ ਨਾਲ ਜੋੜਦਾ ਹੈ ਅਤੇ ਕੈਲਾਸ਼–ਮਾਨਸਰੋਵਰ ਦੇ ਇੱਕ ਰਸਤੇ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP002-003",
+  "cpId": "UPSC-GEO-CP-002",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Arrange these Himalayan passes from west to east:\n1. Rohtang\n2. Jelep La\n3. Banihal\n4. Lipulekh\nSelect the correct order.",
+   "options": [
+    "4 → 1 → 3 → 2",
+    "3 → 2 → 4 → 1",
+    "3 → 1 → 4 → 2",
+    "3 → 4 → 1 → 2"
+   ],
+   "explanation": "They are in Jammu and Kashmir, Himachal Pradesh, Uttarakhand and Sikkim in that order."
+  },
+  "hi": {
+   "stem": "हिमालय के इन दर्रों को पश्चिम से पूर्व के क्रम में लगाइए:\n1. रोहतांग\n2. जेलेप ला\n3. बनिहाल\n4. लिपुलेख\nसही क्रम चुनिए।",
+   "options": [
+    "4 → 1 → 3 → 2",
+    "3 → 2 → 4 → 1",
+    "3 → 1 → 4 → 2",
+    "3 → 4 → 1 → 2"
+   ],
+   "explanation": "ये क्रमशः जम्मू-कश्मीर, हिमाचल प्रदेश, उत्तराखंड और सिक्किम में हैं।"
+  },
+  "pa": {
+   "stem": "ਹਿਮਾਲਿਆ ਦੇ ਇਨ੍ਹਾਂ ਦੱਰਿਆਂ ਨੂੰ ਪੱਛਮ ਤੋਂ ਪੂਰਬ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਾਓ:\n1. ਰੋਹਤਾਂਗ\n2. ਜੇਲੇਪ ਲਾ\n3. ਬਨਿਹਾਲ\n4. ਲਿਪੂਲੇਖ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "4 → 1 → 3 → 2",
+    "3 → 2 → 4 → 1",
+    "3 → 1 → 4 → 2",
+    "3 → 4 → 1 → 2"
+   ],
+   "explanation": "ਇਹ ਇਸੇ ਕ੍ਰਮ ਵਿੱਚ ਜੰਮੂ-ਕਸ਼ਮੀਰ, ਹਿਮਾਚਲ ਪ੍ਰਦੇਸ਼, ਉੱਤਰਾਖੰਡ ਅਤੇ ਸਿੱਕਮ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP002-004",
+  "cpId": "UPSC-GEO-CP-002",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The Himalayan region has frequent earthquakes.\nStatement-II: The Indian Plate is still pushing against the Eurasian Plate.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "The push builds up stress in the rocks, which is let out as earthquakes. It also keeps the mountains rising slowly."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: हिमालयी क्षेत्र में बार-बार भूकंप आते हैं।\nकथन-II: भारतीय प्लेट अब भी यूरेशियाई प्लेट को धकेल रही है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "इस दबाव से चट्टानों में तनाव बढ़ता है, जो भूकंप के रूप में निकलता है। इसी से पर्वत धीरे-धीरे ऊँचे भी हो रहे हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਹਿਮਾਲਿਆ ਦੇ ਖੇਤਰ ਵਿੱਚ ਵਾਰ-ਵਾਰ ਭੂਚਾਲ ਆਉਂਦੇ ਹਨ।\nਬਿਆਨ-II: ਭਾਰਤੀ ਪਲੇਟ ਅਜੇ ਵੀ ਯੂਰੇਸ਼ੀਆਈ ਪਲੇਟ ਨੂੰ ਧੱਕ ਰਹੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਧੱਕੇ ਨਾਲ ਚੱਟਾਨਾਂ ਵਿੱਚ ਤਣਾਅ ਵਧਦਾ ਹੈ, ਜੋ ਭੂਚਾਲ ਬਣ ਕੇ ਨਿਕਲਦਾ ਹੈ। ਇਸੇ ਨਾਲ ਪਹਾੜ ਹੌਲੀ-ਹੌਲੀ ਉੱਚੇ ਵੀ ਹੋ ਰਹੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP002-005",
+  "cpId": "UPSC-GEO-CP-002",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Northern Plains, consider the following statements:\n1. Streams disappear under the pebbles in the Bhabar belt.\n2. The Terai lies south of the Bhabar and is marshy.\n3. Khadar is the older alluvium and lies above the flood level.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The older alluvium is called Bhangar. Khadar is new alluvium renewed by floods and is more fertile."
+  },
+  "hi": {
+   "stem": "उत्तरी मैदानों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. भाबर पट्टी में धाराएँ कंकड़ों के नीचे लुप्त हो जाती हैं।\n2. तराई भाबर के दक्षिण में है और दलदली है।\n3. खादर पुराना जलोढ़ है और बाढ़ के स्तर से ऊपर रहता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "पुराने जलोढ़ को भांगर कहते हैं। खादर बाढ़ से हर बार नया होने वाला, अधिक उपजाऊ जलोढ़ है।"
+  },
+  "pa": {
+   "stem": "ਉੱਤਰੀ ਮੈਦਾਨਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਭਾਬਰ ਪੱਟੀ ਵਿੱਚ ਨਾਲੇ ਗੀਟਿਆਂ-ਪੱਥਰਾਂ ਹੇਠ ਅਲੋਪ ਹੋ ਜਾਂਦੇ ਹਨ।\n2. ਤਰਾਈ ਭਾਬਰ ਦੇ ਦੱਖਣ ਵਿੱਚ ਹੈ ਅਤੇ ਦਲਦਲੀ ਹੈ।\n3. ਖਾਦਰ ਪੁਰਾਣੀ ਜਲੋੜ੍ਹ ਮਿੱਟੀ ਹੈ ਅਤੇ ਹੜ੍ਹ ਦੇ ਪੱਧਰ ਤੋਂ ਉੱਪਰ ਰਹਿੰਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਪੁਰਾਣੀ ਜਲੋੜ੍ਹ ਮਿੱਟੀ ਨੂੰ ਬਾਂਗਰ ਕਹਿੰਦੇ ਹਨ। ਖਾਦਰ ਹੜ੍ਹਾਂ ਨਾਲ ਨਵੀਂ ਹੁੰਦੀ ਰਹਿਣ ਵਾਲੀ ਵੱਧ ਉਪਜਾਊ ਮਿੱਟੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP002-006",
+  "cpId": "UPSC-GEO-CP-002",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to mountain ranges on India's borders, consider the following statements:\n1. K2 is in the Karakoram Range.\n2. The Patkai hills lie along the border with Myanmar.\n3. The Zaskar Range lies north of the Ladakh Range.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "From north to south the ranges run Karakoram, Ladakh, Zaskar and Great Himalaya."
+  },
+  "hi": {
+   "stem": "भारत की सीमा की पर्वत श्रेणियों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. K2 काराकोरम श्रेणी में है।\n2. पटकाई पहाड़ियाँ म्यांमार की सीमा के साथ हैं।\n3. ज़ास्कर श्रेणी लद्दाख श्रेणी के उत्तर में है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "उत्तर से दक्षिण क्रम है: काराकोरम, लद्दाख, ज़ास्कर और वृहत् हिमालय।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੀ ਸਰਹੱਦ ਦੀਆਂ ਪਹਾੜੀ ਲੜੀਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. K2 ਕਾਰਾਕੋਰਮ ਲੜੀ ਵਿੱਚ ਹੈ।\n2. ਪਟਕਾਈ ਪਹਾੜੀਆਂ ਮਿਆਂਮਾਰ ਦੀ ਸਰਹੱਦ ਦੇ ਨਾਲ ਹਨ।\n3. ਜ਼ਾਂਸਕਰ ਲੜੀ ਲੱਦਾਖ ਲੜੀ ਦੇ ਉੱਤਰ ਵਿੱਚ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਉੱਤਰ ਤੋਂ ਦੱਖਣ ਵੱਲ ਕ੍ਰਮ ਹੈ: ਕਾਰਾਕੋਰਮ, ਲੱਦਾਖ, ਜ਼ਾਂਸਕਰ ਅਤੇ ਮਹਾਨ ਹਿਮਾਲਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP003-001",
+  "cpId": "UPSC-GEO-CP-003",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Peninsular Plateau, consider the following statements:\n1. Its general slope is from west to east.\n2. The Deccan Trap is made of granite.\n3. The Aravallis are among the oldest fold mountains in the world.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The Deccan Trap is made of basalt from old lava flows. Black soil has formed from it."
+  },
+  "hi": {
+   "stem": "प्रायद्वीपीय पठार के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसका सामान्य ढाल पश्चिम से पूर्व की ओर है।\n2. दक्कन ट्रैप ग्रेनाइट से बना है।\n3. अरावली विश्व के सबसे पुराने वलित पर्वतों में हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "दक्कन ट्रैप पुराने लावा प्रवाह के बेसाल्ट से बना है। काली मिट्टी इसी से बनी है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਾਇਦੀਪੀ ਪਠਾਰ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦੀ ਆਮ ਢਲਾਣ ਪੱਛਮ ਤੋਂ ਪੂਰਬ ਵੱਲ ਹੈ।\n2. ਦੱਕਨ ਟਰੈਪ ਗ੍ਰੇਨਾਈਟ ਦਾ ਬਣਿਆ ਹੈ।\n3. ਅਰਾਵਲੀ ਦੁਨੀਆ ਦੇ ਸਭ ਤੋਂ ਪੁਰਾਣੇ ਵਲਦਾਰ ਪਹਾੜਾਂ ਵਿੱਚੋਂ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਦੱਕਨ ਟਰੈਪ ਪੁਰਾਣੇ ਲਾਵੇ ਦੇ ਬਸਾਲਟ ਦਾ ਬਣਿਆ ਹੈ। ਕਾਲੀ ਮਿੱਟੀ ਇਸੇ ਤੋਂ ਬਣੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP003-002",
+  "cpId": "UPSC-GEO-CP-003",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Peak and the hills it is in):\n1. Guru Shikhar – Aravallis\n2. Doddabetta – Nilgiris\n3. Kalsubai – Western Ghats\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Kalsubai is the highest peak of Maharashtra. Anamudi in Kerala is the highest of the whole Western Ghats."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (चोटी और उसकी पर्वत श्रेणी):\n1. गुरु शिखर – अरावली\n2. दोदाबेट्टा – नीलगिरि\n3. कलसुबाई – पश्चिमी घाट\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कलसुबाई महाराष्ट्र की सबसे ऊँची चोटी है। पूरे पश्चिमी घाट की सबसे ऊँची चोटी केरल की अनामुडी है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਚੋਟੀ ਅਤੇ ਉਸ ਦੀ ਪਹਾੜੀ ਲੜੀ):\n1. ਗੁਰੂ ਸ਼ਿਖਰ – ਅਰਾਵਲੀ\n2. ਦੋਦਾਬੇਟਾ – ਨੀਲਗਿਰੀ\n3. ਕਲਸੂਬਾਈ – ਪੱਛਮੀ ਘਾਟ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਲਸੂਬਾਈ ਮਹਾਰਾਸ਼ਟਰ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਹੈ। ਪੂਰੇ ਪੱਛਮੀ ਘਾਟ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਕੇਰਲ ਦੀ ਅਨਾਮੁਡੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP003-003",
+  "cpId": "UPSC-GEO-CP-003",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Western Ghats and the Eastern Ghats, consider the following statements:\n1. The Eastern Ghats are higher and more continuous than the Western Ghats.\n2. The two meet in the Satpura hills.\n3. The Palghat Gap is a break in the Western Ghats.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Eastern Ghats are lower and cut by large rivers. The two meet in the Nilgiris. The Palghat Gap links Kerala with Tamil Nadu."
+  },
+  "hi": {
+   "stem": "पश्चिमी घाट और पूर्वी घाट के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. पूर्वी घाट पश्चिमी घाट से अधिक ऊँचे और निरंतर हैं।\n2. दोनों सतपुड़ा की पहाड़ियों में मिलते हैं।\n3. पालघाट दर्रा पश्चिमी घाट में एक अंतराल है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "पूर्वी घाट नीचे हैं और बड़ी नदियों से कटे हुए हैं। दोनों नीलगिरि में मिलते हैं। पालघाट दर्रा केरल को तमिलनाडु से जोड़ता है।"
+  },
+  "pa": {
+   "stem": "ਪੱਛਮੀ ਘਾਟ ਅਤੇ ਪੂਰਬੀ ਘਾਟ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਪੂਰਬੀ ਘਾਟ ਪੱਛਮੀ ਘਾਟ ਨਾਲੋਂ ਵੱਧ ਉੱਚੇ ਅਤੇ ਲਗਾਤਾਰ ਹਨ।\n2. ਦੋਵੇਂ ਸਤਪੁੜਾ ਦੀਆਂ ਪਹਾੜੀਆਂ ਵਿੱਚ ਮਿਲਦੇ ਹਨ।\n3. ਪਾਲਘਾਟ ਦੱਰਾ ਪੱਛਮੀ ਘਾਟ ਵਿੱਚ ਇੱਕ ਖੁੱਲ੍ਹੀ ਥਾਂ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਪੂਰਬੀ ਘਾਟ ਨੀਵੇਂ ਹਨ ਅਤੇ ਵੱਡੇ ਦਰਿਆਵਾਂ ਨਾਲ ਕੱਟੇ ਹੋਏ ਹਨ। ਦੋਵੇਂ ਨੀਲਗਿਰੀ ਵਿੱਚ ਮਿਲਦੇ ਹਨ। ਪਾਲਘਾਟ ਦੱਰਾ ਕੇਰਲ ਨੂੰ ਤਾਮਿਲਨਾਡੂ ਨਾਲ ਜੋੜਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP003-004",
+  "cpId": "UPSC-GEO-CP-003",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the coastal plains of India, consider the following statements:\n1. The western plain is narrower than the eastern plain.\n2. The backwaters of the Malabar coast are called kayals.\n3. The large river deltas are on the west coast.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The Mahanadi, Godavari, Krishna and Kaveri build deltas on the east coast. The Narmada and Tapi form estuaries in the west."
+  },
+  "hi": {
+   "stem": "भारत के तटीय मैदानों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. पश्चिमी मैदान पूर्वी मैदान से सँकरा है।\n2. मालाबार तट के पश्चजल को कयाल कहते हैं।\n3. बड़ी नदियों के डेल्टा पश्चिमी तट पर हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "महानदी, गोदावरी, कृष्णा और कावेरी पूर्वी तट पर डेल्टा बनाती हैं। पश्चिम में नर्मदा और तापी ज्वारनदमुख बनाती हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਤੱਟੀ ਮੈਦਾਨਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਪੱਛਮੀ ਮੈਦਾਨ ਪੂਰਬੀ ਮੈਦਾਨ ਨਾਲੋਂ ਤੰਗ ਹੈ।\n2. ਮਾਲਾਬਾਰ ਤੱਟ ਦੇ ਬੈਕਵਾਟਰ ਨੂੰ ਕਿਆਲ ਕਹਿੰਦੇ ਹਨ।\n3. ਵੱਡੇ ਦਰਿਆਵਾਂ ਦੇ ਡੈਲਟੇ ਪੱਛਮੀ ਤੱਟ ਉੱਤੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਮਹਾਨਦੀ, ਗੋਦਾਵਰੀ, ਕ੍ਰਿਸ਼ਨਾ ਅਤੇ ਕਾਵੇਰੀ ਪੂਰਬੀ ਤੱਟ ਉੱਤੇ ਡੈਲਟੇ ਬਣਾਉਂਦੇ ਹਨ। ਪੱਛਮ ਵਿੱਚ ਨਰਮਦਾ ਅਤੇ ਤਾਪੀ ਖੁੱਲ੍ਹੇ ਮੁਹਾਣੇ (ਐਸਚੁਰੀ) ਬਣਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP003-005",
+  "cpId": "UPSC-GEO-CP-003",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to India's islands, consider the following statements:\n1. The Nine Degree Channel separates the Andaman and the Nicobar Islands.\n2. Barren Island has an active volcano.\n3. The Lakshadweep islands are built of coral.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Ten Degree Channel separates Andaman from Nicobar. The Nine Degree Channel separates Minicoy from the rest of Lakshadweep."
+  },
+  "hi": {
+   "stem": "भारत के द्वीपों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. नौ डिग्री चैनल अंडमान और निकोबार द्वीपों को अलग करता है।\n2. बैरन द्वीप पर सक्रिय ज्वालामुखी है।\n3. लक्षद्वीप के द्वीप प्रवाल से बने हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अंडमान को निकोबार से दस डिग्री चैनल अलग करता है। नौ डिग्री चैनल मिनिकॉय को शेष लक्षद्वीप से अलग करता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਟਾਪੂਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਨੌਂ ਡਿਗਰੀ ਚੈਨਲ ਅੰਡੇਮਾਨ ਅਤੇ ਨਿਕੋਬਾਰ ਟਾਪੂਆਂ ਨੂੰ ਵੱਖ ਕਰਦਾ ਹੈ।\n2. ਬੈਰਨ ਟਾਪੂ ਉੱਤੇ ਸਰਗਰਮ ਜਵਾਲਾਮੁਖੀ ਹੈ।\n3. ਲਕਸ਼ਦੀਪ ਦੇ ਟਾਪੂ ਮੂੰਗੇ ਦੇ ਬਣੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਅੰਡੇਮਾਨ ਨੂੰ ਨਿਕੋਬਾਰ ਤੋਂ ਦਸ ਡਿਗਰੀ ਚੈਨਲ ਵੱਖ ਕਰਦਾ ਹੈ। ਨੌਂ ਡਿਗਰੀ ਚੈਨਲ ਮਿਨੀਕੋਇ ਨੂੰ ਬਾਕੀ ਲਕਸ਼ਦੀਪ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP004-001",
+  "cpId": "UPSC-GEO-CP-004",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Sutlej river, consider the following statements:\n1. It is an antecedent river.\n2. It enters India near Shipki La.\n3. It rises in the Rohtang Pass area.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "3 only",
+    "1 and 2 only"
+   ],
+   "explanation": "It rises near Rakas Tal in Tibet and is older than the Himalayas it cuts through. The Beas rises near Rohtang."
+  },
+  "hi": {
+   "stem": "सतलुज नदी के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह पूर्ववर्ती नदी है।\n2. यह शिपकी ला के पास भारत में प्रवेश करती है।\n3. यह रोहतांग दर्रे के क्षेत्र से निकलती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 2"
+   ],
+   "explanation": "यह तिब्बत में राकस ताल के पास से निकलती है और जिस हिमालय को काटती है उससे पुरानी है। रोहतांग के पास से ब्यास निकलती है।"
+  },
+  "pa": {
+   "stem": "ਸਤਲੁਜ ਦਰਿਆ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਹਿਮਾਲਿਆ ਦੇ ਉੱਠਣ ਤੋਂ ਪਹਿਲਾਂ ਦਾ ਦਰਿਆ ਹੈ।\n2. ਇਹ ਸ਼ਿਪਕੀ ਲਾ ਦੇ ਨੇੜੇ ਭਾਰਤ ਵਿੱਚ ਦਾਖ਼ਲ ਹੁੰਦਾ ਹੈ।\n3. ਇਹ ਰੋਹਤਾਂਗ ਦੱਰੇ ਦੇ ਇਲਾਕੇ ਵਿੱਚੋਂ ਨਿਕਲਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2"
+   ],
+   "explanation": "ਇਹ ਤਿੱਬਤ ਵਿੱਚ ਰਾਕਸ ਤਾਲ ਦੇ ਨੇੜਿਓਂ ਨਿਕਲਦਾ ਹੈ ਅਤੇ ਜਿਸ ਹਿਮਾਲਿਆ ਨੂੰ ਕੱਟਦਾ ਹੈ ਉਸ ਤੋਂ ਪੁਰਾਣਾ ਹੈ। ਰੋਹਤਾਂਗ ਦੇ ਨੇੜਿਓਂ ਬਿਆਸ ਨਿਕਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP004-002",
+  "cpId": "UPSC-GEO-CP-004",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Tributary and the river it joins):\n1. Zaskar – Sutlej\n2. Pranhita – Godavari\n3. Tawa – Krishna\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Zaskar joins the Indus near Leh. The Tawa is the longest tributary of the Narmada."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (सहायक नदी और मुख्य नदी):\n1. ज़ास्कर – सतलुज\n2. प्राणहिता – गोदावरी\n3. तवा – कृष्णा\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ज़ास्कर लेह के पास सिंधु में मिलती है। तवा नर्मदा की सबसे लंबी सहायक नदी है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸਹਾਇਕ ਦਰਿਆ ਅਤੇ ਮੁੱਖ ਦਰਿਆ):\n1. ਜ਼ਾਂਸਕਰ – ਸਤਲੁਜ\n2. ਪ੍ਰਾਣਹਿਤਾ – ਗੋਦਾਵਰੀ\n3. ਤਵਾ – ਕ੍ਰਿਸ਼ਨਾ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਜ਼ਾਂਸਕਰ ਲੇਹ ਦੇ ਨੇੜੇ ਸਿੰਧ ਵਿੱਚ ਮਿਲਦਾ ਹੈ। ਤਵਾ ਨਰਮਦਾ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਸਹਾਇਕ ਦਰਿਆ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP004-003",
+  "cpId": "UPSC-GEO-CP-004",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Ganga river system, consider the following statements:\n1. The Chambal joins the Yamuna.\n2. The Son joins the Ganga from the north.\n3. Bihar has the longest stretch of the Ganga.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Son comes from the Amarkantak area and joins from the south. Uttar Pradesh has the longest stretch, about 1,000 km or more."
+  },
+  "hi": {
+   "stem": "गंगा नदी तंत्र के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. चंबल यमुना में मिलती है।\n2. सोन उत्तर की ओर से गंगा में मिलती है।\n3. गंगा का सबसे लंबा भाग बिहार में है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "सोन अमरकंटक क्षेत्र से आती है और दक्षिण से मिलती है। सबसे लंबा भाग, लगभग 1,000 कि.मी. या अधिक, उत्तर प्रदेश में है।"
+  },
+  "pa": {
+   "stem": "ਗੰਗਾ ਦਰਿਆ ਪ੍ਰਣਾਲੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਚੰਬਲ ਜਮਨਾ ਵਿੱਚ ਮਿਲਦਾ ਹੈ।\n2. ਸੋਨ ਉੱਤਰ ਵੱਲੋਂ ਗੰਗਾ ਵਿੱਚ ਮਿਲਦਾ ਹੈ।\n3. ਗੰਗਾ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਹਿੱਸਾ ਬਿਹਾਰ ਵਿੱਚ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸੋਨ ਅਮਰਕੰਟਕ ਦੇ ਇਲਾਕੇ ਤੋਂ ਆਉਂਦਾ ਹੈ ਅਤੇ ਦੱਖਣ ਵੱਲੋਂ ਮਿਲਦਾ ਹੈ। ਸਭ ਤੋਂ ਲੰਮਾ ਹਿੱਸਾ, ਲਗਭਗ 1,000 ਕਿ.ਮੀ. ਜਾਂ ਵੱਧ, ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP004-004",
+  "cpId": "UPSC-GEO-CP-004",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "Arrange these rivers by where they join the Ganga, from west to east:\n1. Gandak\n2. Gomti\n3. Kosi\n4. Ghaghara\nSelect the correct order.",
+   "options": [
+    "1 → 4 → 2 → 3",
+    "4 → 2 → 1 → 3",
+    "3 → 4 → 1 → 2",
+    "2 → 4 → 1 → 3"
+   ],
+   "explanation": "The Gomti joins in eastern Uttar Pradesh. The Ghaghara joins near Chhapra, the Gandak near Hajipur and the Kosi near Kursela, all in Bihar."
+  },
+  "hi": {
+   "stem": "इन नदियों को गंगा में मिलने के स्थान के अनुसार पश्चिम से पूर्व के क्रम में लगाइए:\n1. गंडक\n2. गोमती\n3. कोसी\n4. घाघरा\nसही क्रम चुनिए।",
+   "options": [
+    "1 → 4 → 2 → 3",
+    "4 → 2 → 1 → 3",
+    "3 → 4 → 1 → 2",
+    "2 → 4 → 1 → 3"
+   ],
+   "explanation": "गोमती पूर्वी उत्तर प्रदेश में मिलती है। घाघरा छपरा के पास, गंडक हाजीपुर के पास और कोसी कुरसेला के पास मिलती है; ये तीनों बिहार में हैं।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਦਰਿਆਵਾਂ ਨੂੰ ਗੰਗਾ ਵਿੱਚ ਮਿਲਣ ਦੀ ਥਾਂ ਅਨੁਸਾਰ ਪੱਛਮ ਤੋਂ ਪੂਰਬ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਾਓ:\n1. ਗੰਡਕ\n2. ਗੋਮਤੀ\n3. ਕੋਸੀ\n4. ਘਾਗਰਾ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "1 → 4 → 2 → 3",
+    "4 → 2 → 1 → 3",
+    "3 → 4 → 1 → 2",
+    "2 → 4 → 1 → 3"
+   ],
+   "explanation": "ਗੋਮਤੀ ਪੂਰਬੀ ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਮਿਲਦੀ ਹੈ। ਘਾਗਰਾ ਛਪਰਾ ਨੇੜੇ, ਗੰਡਕ ਹਾਜੀਪੁਰ ਨੇੜੇ ਅਤੇ ਕੋਸੀ ਕੁਰਸੇਲਾ ਨੇੜੇ ਮਿਲਦੀ ਹੈ; ਇਹ ਤਿੰਨੇ ਥਾਵਾਂ ਬਿਹਾਰ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP004-005",
+  "cpId": "UPSC-GEO-CP-004",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The Narmada flows west, unlike most large rivers of the Peninsula.\nStatement-II: It runs through a rift valley between the Vindhyas and the Satpuras.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "The rift valley slopes to the west. The Tapi follows a similar course farther south."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: प्रायद्वीप की अधिकांश बड़ी नदियों के विपरीत नर्मदा पश्चिम की ओर बहती है।\nकथन-II: यह विंध्य और सतपुड़ा के बीच की भ्रंश घाटी से होकर बहती है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "भ्रंश घाटी का ढाल पश्चिम की ओर है। तापी भी और दक्षिण में ऐसे ही मार्ग से बहती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਪ੍ਰਾਇਦੀਪ ਦੇ ਬਹੁਤੇ ਵੱਡੇ ਦਰਿਆਵਾਂ ਤੋਂ ਉਲਟ ਨਰਮਦਾ ਪੱਛਮ ਵੱਲ ਵਗਦਾ ਹੈ।\nਬਿਆਨ-II: ਇਹ ਵਿੰਧਿਆ ਅਤੇ ਸਤਪੁੜਾ ਵਿਚਕਾਰਲੀ ਤਰੇੜ ਘਾਟੀ ਵਿੱਚੋਂ ਵਗਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਤਰੇੜ ਘਾਟੀ ਦੀ ਢਲਾਣ ਪੱਛਮ ਵੱਲ ਹੈ। ਤਾਪੀ ਵੀ ਹੋਰ ਦੱਖਣ ਵਿੱਚ ਇਹੋ ਜਿਹੇ ਰਸਤੇ ਵਗਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP004-006",
+  "cpId": "UPSC-GEO-CP-004",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the lakes of India, consider the following statements:\n1. Chilika is a brackish-water lagoon.\n2. Wular Lake was made by building a dam.\n3. Sambhar is an inland salt lake.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Wular in Kashmir is a natural freshwater lake fed by the Jhelum. Sambhar is in Rajasthan."
+  },
+  "hi": {
+   "stem": "भारत की झीलों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. चिल्का खारे-मीठे पानी का लैगून है।\n2. वुलर झील बाँध बनाने से बनी।\n3. सांभर अंतःस्थलीय खारे पानी की झील है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "कश्मीर की वुलर झेलम के पानी से भरने वाली प्राकृतिक मीठे पानी की झील है। सांभर राजस्थान में है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੀਆਂ ਝੀਲਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਚਿਲਕਾ ਹਲਕੇ ਖਾਰੇ ਪਾਣੀ ਦੀ ਲੈਗੂਨ ਹੈ।\n2. ਵੁਲਰ ਝੀਲ ਬੰਨ੍ਹ ਬਣਾਉਣ ਨਾਲ ਬਣੀ।\n3. ਸਾਂਭਰ ਧਰਤੀ ਦੇ ਅੰਦਰਲੇ ਹਿੱਸੇ ਦੀ ਖਾਰੇ ਪਾਣੀ ਦੀ ਝੀਲ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਕਸ਼ਮੀਰ ਦੀ ਵੁਲਰ ਜਿਹਲਮ ਦੇ ਪਾਣੀ ਨਾਲ ਭਰਨ ਵਾਲੀ ਕੁਦਰਤੀ ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਝੀਲ ਹੈ। ਸਾਂਭਰ ਰਾਜਸਥਾਨ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP004-007",
+  "cpId": "UPSC-GEO-CP-004",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Waterfall and river):\n1. Hundru – Subarnarekha\n2. Dhuandhar – Narmada\n3. Jog – Sharavathi\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "They are in Jharkhand, Madhya Pradesh and Karnataka. Jog is also called Gersoppa."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (जलप्रपात और नदी):\n1. हुंडरू – सुवर्णरेखा\n2. धुआँधार – नर्मदा\n3. जोग – शरावती\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ये झारखंड, मध्य प्रदेश और कर्नाटक में हैं। जोग को गरसोप्पा भी कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਝਰਨਾ ਅਤੇ ਦਰਿਆ):\n1. ਹੁੰਡਰੂ – ਸੁਬਰਨਰੇਖਾ\n2. ਧੂੰਆਂਧਾਰ – ਨਰਮਦਾ\n3. ਜੋਗ – ਸ਼ਰਾਵਤੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਝਾਰਖੰਡ, ਮੱਧ ਪ੍ਰਦੇਸ਼ ਅਤੇ ਕਰਨਾਟਕ ਵਿੱਚ ਹਨ। ਜੋਗ ਨੂੰ ਗਰਸੋਪਾ ਵੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP004-008",
+  "cpId": "UPSC-GEO-CP-004",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Brahmaputra, consider the following statements:\n1. It is called the Yarlung Tsangpo in Tibet.\n2. It enters India through Arunachal Pradesh.\n3. Majuli, a large river island in it, is in Assam.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "In Arunachal Pradesh it is called the Siang or Dihang. In Bangladesh it is called the Jamuna."
+  },
+  "hi": {
+   "stem": "ब्रह्मपुत्र नदी के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. तिब्बत में इसे यारलुंग सांगपो कहते हैं।\n2. यह अरुणाचल प्रदेश से भारत में प्रवेश करती है।\n3. इसका बड़ा नदी द्वीप माजुली असम में है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अरुणाचल प्रदेश में इसे सियांग या दिहांग और बांग्लादेश में जमुना कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਬ੍ਰਹਮਪੁੱਤਰ ਦਰਿਆ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਤਿੱਬਤ ਵਿੱਚ ਇਸ ਨੂੰ ਯਾਰਲੁੰਗ ਸਾਂਗਪੋ ਕਹਿੰਦੇ ਹਨ।\n2. ਇਹ ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼ ਰਾਹੀਂ ਭਾਰਤ ਵਿੱਚ ਦਾਖ਼ਲ ਹੁੰਦਾ ਹੈ।\n3. ਇਸ ਦਾ ਵੱਡਾ ਦਰਿਆਈ ਟਾਪੂ ਮਾਜੁਲੀ ਅਸਾਮ ਵਿੱਚ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼ ਵਿੱਚ ਇਸ ਨੂੰ ਸਿਆਂਗ ਜਾਂ ਦਿਹਾਂਗ ਅਤੇ ਬੰਗਲਾਦੇਸ਼ ਵਿੱਚ ਜਮੁਨਾ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP005-001",
+  "cpId": "UPSC-GEO-CP-005",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the south-west monsoon, consider the following statements:\n1. El Niño often weakens it.\n2. Its Arabian Sea branch strikes the Western Ghats.\n3. It gives the Tamil Nadu coast most of its rain.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The Tamil Nadu coast gets most of its rain from the north-east monsoon, from October to December."
+  },
+  "hi": {
+   "stem": "दक्षिण-पश्चिम मानसून के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. अल नीनो प्रायः इसे कमज़ोर करता है।\n2. इसकी अरब सागर शाखा पश्चिमी घाट से टकराती है।\n3. तमिलनाडु तट को अधिकांश वर्षा इसी से मिलती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "तमिलनाडु तट को अधिकांश वर्षा अक्टूबर से दिसंबर के उत्तर-पूर्वी मानसून से मिलती है।"
+  },
+  "pa": {
+   "stem": "ਦੱਖਣ-ਪੱਛਮੀ ਮਾਨਸੂਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਐਲ ਨੀਨੋ ਅਕਸਰ ਇਸ ਨੂੰ ਕਮਜ਼ੋਰ ਕਰਦਾ ਹੈ।\n2. ਇਸ ਦੀ ਅਰਬ ਸਾਗਰ ਸ਼ਾਖਾ ਪੱਛਮੀ ਘਾਟ ਨਾਲ ਟਕਰਾਉਂਦੀ ਹੈ।\n3. ਤਾਮਿਲਨਾਡੂ ਦੇ ਤੱਟ ਨੂੰ ਬਹੁਤਾ ਮੀਂਹ ਇਸੇ ਤੋਂ ਮਿਲਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਤਾਮਿਲਨਾਡੂ ਦੇ ਤੱਟ ਨੂੰ ਬਹੁਤਾ ਮੀਂਹ ਅਕਤੂਬਰ ਤੋਂ ਦਸੰਬਰ ਦੇ ਉੱਤਰ-ਪੂਰਬੀ ਮਾਨਸੂਨ ਤੋਂ ਮਿਲਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP005-002",
+  "cpId": "UPSC-GEO-CP-005",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Western Rajasthan gets very little rain from the south-west monsoon.\nStatement-II: The Aravallis run parallel to the winds of the Arabian Sea branch and do not block them.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Winds that are not forced to rise give little rain. The Bay of Bengal branch is also dry by the time it reaches there."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: पश्चिमी राजस्थान को दक्षिण-पश्चिम मानसून से बहुत कम वर्षा मिलती है।\nकथन-II: अरावली अरब सागर शाखा की हवाओं के समानांतर हैं और उन्हें नहीं रोकते।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "जिन हवाओं को ऊपर नहीं उठना पड़ता, वे कम वर्षा करती हैं। बंगाल की खाड़ी की शाखा भी वहाँ पहुँचने तक सूख जाती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਪੱਛਮੀ ਰਾਜਸਥਾਨ ਨੂੰ ਦੱਖਣ-ਪੱਛਮੀ ਮਾਨਸੂਨ ਤੋਂ ਬਹੁਤ ਘੱਟ ਮੀਂਹ ਮਿਲਦਾ ਹੈ।\nਬਿਆਨ-II: ਅਰਾਵਲੀ ਅਰਬ ਸਾਗਰ ਸ਼ਾਖਾ ਦੀਆਂ ਹਵਾਵਾਂ ਦੇ ਸਮਾਨਾਂਤਰ ਹਨ ਅਤੇ ਉਨ੍ਹਾਂ ਨੂੰ ਨਹੀਂ ਰੋਕਦੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਜਿਹੜੀਆਂ ਹਵਾਵਾਂ ਨੂੰ ਉੱਪਰ ਨਹੀਂ ਉੱਠਣਾ ਪੈਂਦਾ, ਉਹ ਘੱਟ ਮੀਂਹ ਪਾਉਂਦੀਆਂ ਹਨ। ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਵਾਲੀ ਸ਼ਾਖਾ ਵੀ ਉੱਥੇ ਪਹੁੰਚਣ ਤੱਕ ਸੁੱਕ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP005-003",
+  "cpId": "UPSC-GEO-CP-005",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the climate of the Andaman and Nicobar Islands, consider the following statements:\n1. The islands get rain from both monsoons.\n2. The temperature changes greatly from summer to winter.\n3. The air is humid all through the year.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The islands are near the Equator and surrounded by sea, so the temperature stays almost even."
+  },
+  "hi": {
+   "stem": "अंडमान और निकोबार द्वीपों की जलवायु के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. द्वीपों को दोनों मानसूनों से वर्षा मिलती है।\n2. गर्मी से सर्दी में तापमान में बहुत अंतर आता है।\n3. वायु वर्ष भर नम रहती है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "द्वीप भूमध्य रेखा के पास और समुद्र से घिरे हैं, इसलिए तापमान लगभग एक-सा रहता है।"
+  },
+  "pa": {
+   "stem": "ਅੰਡੇਮਾਨ ਅਤੇ ਨਿਕੋਬਾਰ ਟਾਪੂਆਂ ਦੇ ਜਲਵਾਯੂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਟਾਪੂਆਂ ਨੂੰ ਦੋਵਾਂ ਮਾਨਸੂਨਾਂ ਤੋਂ ਮੀਂਹ ਮਿਲਦਾ ਹੈ।\n2. ਗਰਮੀਆਂ ਤੋਂ ਸਰਦੀਆਂ ਤੱਕ ਤਾਪਮਾਨ ਵਿੱਚ ਬਹੁਤ ਫ਼ਰਕ ਪੈਂਦਾ ਹੈ।\n3. ਹਵਾ ਸਾਰਾ ਸਾਲ ਸਿੱਲ੍ਹੀ ਰਹਿੰਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਟਾਪੂ ਭੂ-ਮੱਧ ਰੇਖਾ ਦੇ ਨੇੜੇ ਅਤੇ ਸਮੁੰਦਰ ਨਾਲ ਘਿਰੇ ਹਨ, ਇਸ ਲਈ ਤਾਪਮਾਨ ਲਗਭਗ ਇੱਕੋ ਜਿਹਾ ਰਹਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP005-004",
+  "cpId": "UPSC-GEO-CP-005",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Local wind or shower and its area):\n1. Loo – Northern Plains\n2. Kalbaisakhi – West Bengal\n3. Mango showers – Punjab\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Mango showers fall in Kerala and Karnataka before the monsoon and help the mangoes ripen."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (स्थानीय पवन या वर्षा और उसका क्षेत्र):\n1. लू – उत्तरी मैदान\n2. कालबैसाखी – पश्चिम बंगाल\n3. आम्र वर्षा – पंजाब\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "आम्र वर्षा मानसून से पहले केरल और कर्नाटक में होती है और आम पकने में मदद करती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸਥਾਨਕ ਹਵਾ ਜਾਂ ਮੀਂਹ ਅਤੇ ਉਸ ਦਾ ਖੇਤਰ):\n1. ਲੂ – ਉੱਤਰੀ ਮੈਦਾਨ\n2. ਕਾਲ ਬੈਸਾਖੀ – ਪੱਛਮੀ ਬੰਗਾਲ\n3. ਅੰਬ ਵਰਖਾ (ਮੈਂਗੋ ਸ਼ਾਵਰ) – ਪੰਜਾਬ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਅੰਬ ਵਰਖਾ ਮਾਨਸੂਨ ਤੋਂ ਪਹਿਲਾਂ ਕੇਰਲ ਅਤੇ ਕਰਨਾਟਕ ਵਿੱਚ ਹੁੰਦੀ ਹੈ ਅਤੇ ਅੰਬ ਪੱਕਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP005-005",
+  "cpId": "UPSC-GEO-CP-005",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to western disturbances, consider the following statements:\n1. They are tropical cyclones.\n2. They come from the Mediterranean region.\n3. Their winter rain helps the wheat crop.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "They are extra-tropical storms carried to north-west India by the westerly winds. They also bring snow to the Himalayas."
+  },
+  "hi": {
+   "stem": "पश्चिमी विक्षोभ के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये उष्णकटिबंधीय चक्रवात हैं।\n2. ये भूमध्यसागरीय क्षेत्र से आते हैं।\n3. इनकी शीतकालीन वर्षा गेहूँ की फसल में मदद करती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "ये शीतोष्ण क्षेत्र के तूफान हैं, जिन्हें पछुआ पवनें उत्तर-पश्चिम भारत लाती हैं। ये हिमालय में हिमपात भी करते हैं।"
+  },
+  "pa": {
+   "stem": "ਪੱਛਮੀ ਗੜਬੜੀਆਂ (ਵੈਸਟਰਨ ਡਿਸਟਰਬੈਂਸ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਗਰਮ-ਖੰਡੀ ਚੱਕਰਵਾਤ ਹਨ।\n2. ਇਹ ਭੂ-ਮੱਧ ਸਾਗਰ ਦੇ ਖੇਤਰ ਤੋਂ ਆਉਂਦੀਆਂ ਹਨ।\n3. ਇਨ੍ਹਾਂ ਦਾ ਸਰਦੀਆਂ ਦਾ ਮੀਂਹ ਕਣਕ ਦੀ ਫ਼ਸਲ ਲਈ ਚੰਗਾ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਗਰਮ ਖੰਡ ਤੋਂ ਬਾਹਰ ਬਣਨ ਵਾਲੇ ਤੂਫ਼ਾਨ ਹਨ, ਜਿਨ੍ਹਾਂ ਨੂੰ ਪੱਛਮੀ ਹਵਾਵਾਂ ਉੱਤਰ-ਪੱਛਮੀ ਭਾਰਤ ਲਿਆਉਂਦੀਆਂ ਹਨ। ਇਹ ਹਿਮਾਲਿਆ ਵਿੱਚ ਬਰਫ਼ ਵੀ ਪਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP005-006",
+  "cpId": "UPSC-GEO-CP-005",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Mawsynram in Meghalaya is one of the wettest places on Earth.\nStatement-II: It lies on the side of the Khasi Hills that is sheltered from the monsoon winds.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "It is on the side that faces the winds. Shillong, on the sheltered side, gets far less rain."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: मेघालय का मौसिनराम पृथ्वी के सबसे अधिक वर्षा वाले स्थानों में है।\nकथन-II: यह खासी पहाड़ियों के उस ओर है जो मानसूनी पवनों से बचा रहता है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "यह पवनों के सामने वाले भाग में है। बचे हुए भाग में स्थित शिलांग में बहुत कम वर्षा होती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਮੇਘਾਲਿਆ ਦਾ ਮੌਸਿਨਰਾਮ ਧਰਤੀ ਦੀਆਂ ਸਭ ਤੋਂ ਵੱਧ ਮੀਂਹ ਵਾਲੀਆਂ ਥਾਵਾਂ ਵਿੱਚੋਂ ਹੈ।\nਬਿਆਨ-II: ਇਹ ਖਾਸੀ ਪਹਾੜੀਆਂ ਦੇ ਉਸ ਪਾਸੇ ਹੈ ਜਿਹੜਾ ਮਾਨਸੂਨੀ ਹਵਾਵਾਂ ਤੋਂ ਬਚਿਆ ਰਹਿੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਹ ਹਵਾਵਾਂ ਦੇ ਸਾਹਮਣੇ ਵਾਲੇ ਪਾਸੇ ਹੈ। ਬਚੇ ਹੋਏ ਪਾਸੇ ਵਾਲੇ ਸ਼ਿਲਾਂਗ ਵਿੱਚ ਬਹੁਤ ਘੱਟ ਮੀਂਹ ਪੈਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP005-007",
+  "cpId": "UPSC-GEO-CP-005",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to cyclones in the seas around India, consider the following statements:\n1. More cyclones form in the Arabian Sea than in the Bay of Bengal.\n2. They draw their energy from warm sea water.\n3. Most of the severe ones come in July and August.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Bay of Bengal has more cyclones. The main seasons are before the monsoon (April to June) and after it (October to December)."
+  },
+  "hi": {
+   "stem": "भारत के आसपास के समुद्रों के चक्रवातों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. बंगाल की खाड़ी की तुलना में अरब सागर में अधिक चक्रवात बनते हैं।\n2. इन्हें ऊर्जा गर्म समुद्री जल से मिलती है।\n3. अधिकांश तीव्र चक्रवात जुलाई और अगस्त में आते हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "बंगाल की खाड़ी में अधिक चक्रवात आते हैं। मुख्य समय मानसून से पहले (अप्रैल से जून) और बाद (अक्टूबर से दिसंबर) का है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਸਮੁੰਦਰਾਂ ਦੇ ਚੱਕਰਵਾਤਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਨਾਲੋਂ ਅਰਬ ਸਾਗਰ ਵਿੱਚ ਵੱਧ ਚੱਕਰਵਾਤ ਬਣਦੇ ਹਨ।\n2. ਇਨ੍ਹਾਂ ਨੂੰ ਊਰਜਾ ਗਰਮ ਸਮੁੰਦਰੀ ਪਾਣੀ ਤੋਂ ਮਿਲਦੀ ਹੈ।\n3. ਬਹੁਤੇ ਤੇਜ਼ ਚੱਕਰਵਾਤ ਜੁਲਾਈ ਅਤੇ ਅਗਸਤ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਵਿੱਚ ਵੱਧ ਚੱਕਰਵਾਤ ਆਉਂਦੇ ਹਨ। ਮੁੱਖ ਸਮਾਂ ਮਾਨਸੂਨ ਤੋਂ ਪਹਿਲਾਂ (ਅਪ੍ਰੈਲ ਤੋਂ ਜੂਨ) ਅਤੇ ਬਾਅਦ (ਅਕਤੂਬਰ ਤੋਂ ਦਸੰਬਰ) ਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP005-008",
+  "cpId": "UPSC-GEO-CP-005",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Chennai gets more rain from October to December than from June to September.\nStatement-II: The Himalayas stop the south-west monsoon from reaching Chennai.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Chennai lies in the rain shadow of the Western Ghats. The north-east monsoon picks up moisture over the Bay of Bengal and rains there."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: चेन्नई में जून से सितंबर की तुलना में अक्टूबर से दिसंबर में अधिक वर्षा होती है।\nकथन-II: हिमालय दक्षिण-पश्चिम मानसून को चेन्नई पहुँचने से रोकता है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "चेन्नई पश्चिमी घाट के वृष्टि छाया क्षेत्र में है। उत्तर-पूर्वी मानसून बंगाल की खाड़ी से नमी लेकर वहाँ वर्षा करता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਚੇਨੱਈ ਵਿੱਚ ਜੂਨ ਤੋਂ ਸਤੰਬਰ ਨਾਲੋਂ ਅਕਤੂਬਰ ਤੋਂ ਦਸੰਬਰ ਵਿੱਚ ਵੱਧ ਮੀਂਹ ਪੈਂਦਾ ਹੈ।\nਬਿਆਨ-II: ਹਿਮਾਲਿਆ ਦੱਖਣ-ਪੱਛਮੀ ਮਾਨਸੂਨ ਨੂੰ ਚੇਨੱਈ ਪਹੁੰਚਣ ਤੋਂ ਰੋਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਚੇਨੱਈ ਪੱਛਮੀ ਘਾਟ ਦੇ ਵਰਖਾ ਛਾਂ ਵਾਲੇ ਖੇਤਰ ਵਿੱਚ ਹੈ। ਉੱਤਰ-ਪੂਰਬੀ ਮਾਨਸੂਨ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਤੋਂ ਨਮੀ ਲੈ ਕੇ ਉੱਥੇ ਮੀਂਹ ਪਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP006-001",
+  "cpId": "UPSC-GEO-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to black soil, consider the following statements:\n1. It holds moisture for a long time.\n2. It is rich in nitrogen.\n3. It cracks deeply in the hot season.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "It is poor in nitrogen, phosphorus and humus but rich in lime, iron, magnesia and potash."
+  },
+  "hi": {
+   "stem": "काली मिट्टी के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह लंबे समय तक नमी बनाए रखती है।\n2. इसमें नाइट्रोजन प्रचुर मात्रा में होता है।\n3. गर्मी में इसमें गहरी दरारें पड़ जाती हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "इसमें नाइट्रोजन, फॉस्फोरस और ह्यूमस कम, पर चूना, लोहा, मैग्नीशिया और पोटाश अधिक होते हैं।"
+  },
+  "pa": {
+   "stem": "ਕਾਲੀ ਮਿੱਟੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਨਮੀ ਸਾਂਭ ਕੇ ਰੱਖਦੀ ਹੈ।\n2. ਇਸ ਵਿੱਚ ਨਾਈਟ੍ਰੋਜਨ ਬਹੁਤ ਹੁੰਦੀ ਹੈ।\n3. ਗਰਮੀਆਂ ਵਿੱਚ ਇਸ ਵਿੱਚ ਡੂੰਘੀਆਂ ਤਰੇੜਾਂ ਪੈ ਜਾਂਦੀਆਂ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਨਾਈਟ੍ਰੋਜਨ, ਫ਼ਾਸਫ਼ੋਰਸ ਅਤੇ ਮੱਲ੍ਹੜ (ਹਿਊਮਸ) ਘੱਟ, ਪਰ ਚੂਨਾ, ਲੋਹਾ, ਮੈਗਨੀਸ਼ੀਆ ਅਤੇ ਪੋਟਾਸ਼ ਵੱਧ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP006-002",
+  "cpId": "UPSC-GEO-CP-006",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Soil and its feature):\n1. Laterite – washed out by heavy rain\n2. Red soil – colour from iron\n3. Alluvial soil – formed from lava\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Rivers lay down alluvial soil. Black soil is the one formed from lava."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (मिट्टी और उसकी विशेषता):\n1. लैटेराइट – भारी वर्षा से निक्षालित\n2. लाल मिट्टी – लोहे से रंग\n3. जलोढ़ मिट्टी – लावा से बनी\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "जलोढ़ मिट्टी नदियाँ बिछाती हैं। लावा से काली मिट्टी बनी है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਮਿੱਟੀ ਅਤੇ ਉਸ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ):\n1. ਲੈਟੇਰਾਈਟ – ਭਾਰੀ ਮੀਂਹ ਨਾਲ ਖੁਰੀ ਹੋਈ\n2. ਲਾਲ ਮਿੱਟੀ – ਲੋਹੇ ਕਰਕੇ ਰੰਗ\n3. ਜਲੋੜ੍ਹ ਮਿੱਟੀ – ਲਾਵੇ ਤੋਂ ਬਣੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਜਲੋੜ੍ਹ ਮਿੱਟੀ ਦਰਿਆ ਵਿਛਾਉਂਦੇ ਹਨ। ਲਾਵੇ ਤੋਂ ਕਾਲੀ ਮਿੱਟੀ ਬਣੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP006-003",
+  "cpId": "UPSC-GEO-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to tropical evergreen forests in India, consider the following statements:\n1. Their trees do not shed all their leaves in one season.\n2. They grow where the yearly rainfall is above 200 cm.\n3. Teak is their main tree.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Teak is a tree of the deciduous (monsoon) forests. Rosewood, mahogany and ebony grow in evergreen forests."
+  },
+  "hi": {
+   "stem": "भारत के उष्णकटिबंधीय सदाबहार वनों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इनके पेड़ किसी एक ऋतु में सारे पत्ते नहीं गिराते।\n2. ये 200 सेमी से अधिक वार्षिक वर्षा वाले क्षेत्रों में उगते हैं।\n3. सागौन इनका मुख्य वृक्ष है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "सागौन पर्णपाती (मानसूनी) वनों का वृक्ष है। सदाबहार वनों में शीशम, महोगनी और आबनूस होते हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਗਰਮ-ਖੰਡੀ ਸਦਾਬਹਾਰ ਜੰਗਲਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਦੇ ਰੁੱਖ ਕਿਸੇ ਇੱਕ ਰੁੱਤ ਵਿੱਚ ਸਾਰੇ ਪੱਤੇ ਨਹੀਂ ਝਾੜਦੇ।\n2. ਇਹ 200 ਸੈਂ.ਮੀ. ਤੋਂ ਵੱਧ ਸਾਲਾਨਾ ਮੀਂਹ ਵਾਲੇ ਇਲਾਕਿਆਂ ਵਿੱਚ ਉੱਗਦੇ ਹਨ।\n3. ਸਾਗਵਾਨ ਇਨ੍ਹਾਂ ਦਾ ਮੁੱਖ ਰੁੱਖ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਸਾਗਵਾਨ ਪੱਤਝੜੀ (ਮਾਨਸੂਨੀ) ਜੰਗਲਾਂ ਦਾ ਰੁੱਖ ਹੈ। ਸਦਾਬਹਾਰ ਜੰਗਲਾਂ ਵਿੱਚ ਰੋਜ਼ਵੁੱਡ, ਮਹੋਗਨੀ ਅਤੇ ਆਬਨੂਸ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP006-004",
+  "cpId": "UPSC-GEO-CP-006",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to mangroves in India, consider the following statements:\n1. The Sundarbans hold the largest area of them.\n2. The Bhitarkanika mangroves are in Odisha.\n3. Some of them have roots that rise above the mud to breathe.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "These breathing roots are called pneumatophores. Mangroves also protect the coast from storm waves."
+  },
+  "hi": {
+   "stem": "भारत के मैंग्रोव के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इनका सबसे बड़ा क्षेत्र सुंदरवन में है।\n2. भितरकनिका के मैंग्रोव ओडिशा में हैं।\n3. इनमें से कुछ की जड़ें साँस लेने के लिए कीचड़ से ऊपर निकलती हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "इन श्वसन जड़ों को न्यूमैटोफोर कहते हैं। मैंग्रोव तूफानी लहरों से तट की रक्षा भी करते हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਮੈਂਗਰੋਵ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਖੇਤਰ ਸੁੰਦਰਬਨ ਵਿੱਚ ਹੈ।\n2. ਭਿਤਰਕਨਿਕਾ ਦੇ ਮੈਂਗਰੋਵ ਓਡੀਸ਼ਾ ਵਿੱਚ ਹਨ।\n3. ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਕੁਝ ਦੀਆਂ ਜੜ੍ਹਾਂ ਸਾਹ ਲੈਣ ਲਈ ਚਿੱਕੜ ਤੋਂ ਉੱਪਰ ਨਿਕਲਦੀਆਂ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਸਾਹ ਲੈਣ ਵਾਲੀਆਂ ਜੜ੍ਹਾਂ ਨੂੰ ਨਿਊਮੈਟੋਫ਼ੋਰ ਕਹਿੰਦੇ ਹਨ। ਮੈਂਗਰੋਵ ਤੂਫ਼ਾਨੀ ਲਹਿਰਾਂ ਤੋਂ ਤੱਟ ਦੀ ਰਾਖੀ ਵੀ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP006-005",
+  "cpId": "UPSC-GEO-CP-006",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Shifting cultivation is called jhum in north-east India.\nStatement-II: Cutting terraces on hill slopes reduces soil erosion.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Both are true but separate. In jhum, a patch of forest is cleared and farmed for a few years, and then left."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: पूर्वोत्तर भारत में स्थानांतरी कृषि को झूम कहते हैं।\nकथन-II: पहाड़ी ढालों पर सीढ़ीदार खेत बनाने से मृदा अपरदन घटता है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "दोनों सही हैं, पर अलग-अलग तथ्य हैं। झूम में वन का एक टुकड़ा साफ करके कुछ वर्ष खेती की जाती है और फिर छोड़ दिया जाता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਉੱਤਰ-ਪੂਰਬੀ ਭਾਰਤ ਵਿੱਚ ਥਾਂ ਬਦਲ ਕੇ ਕੀਤੀ ਜਾਣ ਵਾਲੀ ਖੇਤੀ ਨੂੰ ਝੂਮ ਕਹਿੰਦੇ ਹਨ।\nਬਿਆਨ-II: ਪਹਾੜੀ ਢਲਾਣਾਂ ਉੱਤੇ ਪੌੜੀਦਾਰ ਖੇਤ ਬਣਾਉਣ ਨਾਲ ਮਿੱਟੀ ਦਾ ਖੁਰਨਾ ਘਟਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ ਵੱਖ-ਵੱਖ ਤੱਥ ਹਨ। ਝੂਮ ਵਿੱਚ ਜੰਗਲ ਦਾ ਇੱਕ ਟੋਟਾ ਸਾਫ਼ ਕਰਕੇ ਕੁਝ ਸਾਲ ਖੇਤੀ ਕੀਤੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਫਿਰ ਛੱਡ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP007-001",
+  "cpId": "UPSC-GEO-CP-007",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to millets in India, consider the following statements:\n1. They need less water than rice.\n2. Bajra is grown mostly in Kerala.\n3. Ragi is rich in calcium.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Rajasthan leads in bajra, which suits dry, sandy areas. Karnataka leads in ragi."
+  },
+  "hi": {
+   "stem": "भारत में मोटे अनाज (मिलेट) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इन्हें धान से कम पानी चाहिए।\n2. बाजरा मुख्यतः केरल में उगाया जाता है।\n3. रागी में कैल्शियम अधिक होता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "शुष्क, रेतीले क्षेत्रों की फसल बाजरा में राजस्थान आगे है। रागी में कर्नाटक आगे है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਮੋਟੇ ਅਨਾਜ (ਮਿਲਟ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਨੂੰ ਝੋਨੇ ਨਾਲੋਂ ਘੱਟ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ।\n2. ਬਾਜਰਾ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਕੇਰਲ ਵਿੱਚ ਉਗਾਇਆ ਜਾਂਦਾ ਹੈ।\n3. ਰਾਗੀ ਵਿੱਚ ਕੈਲਸ਼ੀਅਮ ਵੱਧ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਖ਼ੁਸ਼ਕ, ਰੇਤਲੇ ਇਲਾਕਿਆਂ ਦੀ ਫ਼ਸਲ ਬਾਜਰੇ ਵਿੱਚ ਰਾਜਸਥਾਨ ਮੋਹਰੀ ਹੈ। ਰਾਗੀ ਵਿੱਚ ਕਰਨਾਟਕ ਮੋਹਰੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP007-002",
+  "cpId": "UPSC-GEO-CP-007",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Crop and its season):\n1. Mustard – rabi\n2. Cotton – rabi\n3. Watermelon – zaid\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Cotton is a kharif crop. Zaid is the short summer season between rabi and kharif."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (फसल और उसकी ऋतु):\n1. सरसों – रबी\n2. कपास – रबी\n3. तरबूज – ज़ायद\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कपास खरीफ फसल है। ज़ायद रबी और खरीफ के बीच की छोटी ग्रीष्म ऋतु है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਫ਼ਸਲ ਅਤੇ ਉਸ ਦੀ ਰੁੱਤ):\n1. ਸਰ੍ਹੋਂ – ਹਾੜ੍ਹੀ\n2. ਕਪਾਹ – ਹਾੜ੍ਹੀ\n3. ਤਰਬੂਜ਼ – ਜ਼ਾਇਦ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਪਾਹ ਸਾਉਣੀ ਦੀ ਫ਼ਸਲ ਹੈ। ਜ਼ਾਇਦ ਹਾੜ੍ਹੀ ਅਤੇ ਸਾਉਣੀ ਵਿਚਕਾਰਲੀ ਛੋਟੀ ਗਰਮੀ ਦੀ ਰੁੱਤ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP007-003",
+  "cpId": "UPSC-GEO-CP-007",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to tea and coffee in India, consider the following statements:\n1. Assam grows the most tea.\n2. Kerala grows the most coffee.\n3. Tea grows best where water stands around its roots.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Karnataka grows about 70% of India's coffee. Tea needs much rain but also slopes or soil from which water drains away."
+  },
+  "hi": {
+   "stem": "भारत में चाय और कॉफी के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. सबसे अधिक चाय असम में होती है।\n2. सबसे अधिक कॉफी केरल में होती है।\n3. चाय वहाँ सबसे अच्छी होती है जहाँ जड़ों में पानी खड़ा रहे।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "भारत की लगभग 70% कॉफी कर्नाटक में होती है। चाय को अधिक वर्षा चाहिए, पर ऐसी ढाल या मिट्टी भी जिससे पानी निकल जाए।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਚਾਹ ਅਤੇ ਕੌਫ਼ੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਭ ਤੋਂ ਵੱਧ ਚਾਹ ਅਸਾਮ ਵਿੱਚ ਹੁੰਦੀ ਹੈ।\n2. ਸਭ ਤੋਂ ਵੱਧ ਕੌਫ਼ੀ ਕੇਰਲ ਵਿੱਚ ਹੁੰਦੀ ਹੈ।\n3. ਚਾਹ ਉੱਥੇ ਸਭ ਤੋਂ ਚੰਗੀ ਹੁੰਦੀ ਹੈ ਜਿੱਥੇ ਜੜ੍ਹਾਂ ਵਿੱਚ ਪਾਣੀ ਖੜ੍ਹਾ ਰਹੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਭਾਰਤ ਦੀ ਲਗਭਗ 70% ਕੌਫ਼ੀ ਕਰਨਾਟਕ ਵਿੱਚ ਹੁੰਦੀ ਹੈ। ਚਾਹ ਨੂੰ ਵੱਧ ਮੀਂਹ ਚਾਹੀਦਾ ਹੈ, ਪਰ ਅਜਿਹੀ ਢਲਾਣ ਜਾਂ ਮਿੱਟੀ ਵੀ ਜਿਸ ਤੋਂ ਪਾਣੀ ਨਿਕਲ ਜਾਵੇ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP007-004",
+  "cpId": "UPSC-GEO-CP-007",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to irrigation in India, consider the following statements:\n1. The Indira Gandhi Canal takes its water from the Harike barrage.\n2. Canals water more land than wells and tube wells do.\n3. Drip irrigation gives water near the roots of the plant.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Groundwater from wells and tube wells irrigates the largest area. Harike is where the Beas meets the Sutlej in Punjab."
+  },
+  "hi": {
+   "stem": "भारत में सिंचाई के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इंदिरा गांधी नहर को पानी हरिके बैराज से मिलता है।\n2. कुओं और नलकूपों से अधिक भूमि नहरों से सींची जाती है।\n3. ड्रिप सिंचाई में पानी पौधे की जड़ों के पास दिया जाता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "सबसे अधिक क्षेत्र कुओं और नलकूपों के भूजल से सींचा जाता है। हरिके पंजाब में ब्यास और सतलुज के संगम पर है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਸਿੰਜਾਈ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇੰਦਰਾ ਗਾਂਧੀ ਨਹਿਰ ਨੂੰ ਪਾਣੀ ਹਰੀਕੇ ਬੈਰਾਜ ਤੋਂ ਮਿਲਦਾ ਹੈ।\n2. ਖੂਹਾਂ ਅਤੇ ਟਿਊਬਵੈੱਲਾਂ ਨਾਲੋਂ ਵੱਧ ਜ਼ਮੀਨ ਨਹਿਰਾਂ ਨਾਲ ਸਿੰਜੀ ਜਾਂਦੀ ਹੈ।\n3. ਤੁਪਕਾ ਸਿੰਜਾਈ ਵਿੱਚ ਪਾਣੀ ਬੂਟੇ ਦੀਆਂ ਜੜ੍ਹਾਂ ਨੇੜੇ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਸਭ ਤੋਂ ਵੱਧ ਰਕਬਾ ਖੂਹਾਂ ਅਤੇ ਟਿਊਬਵੈੱਲਾਂ ਦੇ ਜ਼ਮੀਨੀ ਪਾਣੀ ਨਾਲ ਸਿੰਜਿਆ ਜਾਂਦਾ ਹੈ। ਹਰੀਕੇ ਪੰਜਾਬ ਵਿੱਚ ਬਿਆਸ ਅਤੇ ਸਤਲੁਜ ਦੇ ਸੰਗਮ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP008-001",
+  "cpId": "UPSC-GEO-CP-008",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Mining area and mineral):\n1. Khetri – copper\n2. Kolar – diamond\n3. Zawar – bauxite\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Kolar in Karnataka was known for gold. Zawar in Rajasthan has lead and zinc."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (खनन क्षेत्र और खनिज):\n1. खेतड़ी – ताँबा\n2. कोलार – हीरा\n3. जावर – बॉक्साइट\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कर्नाटक का कोलार सोने के लिए प्रसिद्ध था। राजस्थान के जावर में सीसा और जस्ता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਖਾਣ ਦਾ ਇਲਾਕਾ ਅਤੇ ਖਣਿਜ):\n1. ਖੇਤੜੀ – ਤਾਂਬਾ\n2. ਕੋਲਾਰ – ਹੀਰਾ\n3. ਜ਼ਾਵਰ – ਬਾਕਸਾਈਟ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਰਨਾਟਕ ਦਾ ਕੋਲਾਰ ਸੋਨੇ ਲਈ ਮਸ਼ਹੂਰ ਸੀ। ਰਾਜਸਥਾਨ ਦੇ ਜ਼ਾਵਰ ਵਿੱਚ ਸਿੱਕਾ ਅਤੇ ਜਿਸਤ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP008-002",
+  "cpId": "UPSC-GEO-CP-008",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to coal in India, consider the following statements:\n1. Most of it is found in Gondwana rocks.\n2. Lignite has more carbon than bituminous coal.\n3. Jharia is known for coking coal.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Carbon increases in the order peat, lignite, bituminous, anthracite. Neyveli in Tamil Nadu has lignite."
+  },
+  "hi": {
+   "stem": "भारत में कोयला के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. अधिकांश कोयला गोंडवाना चट्टानों में मिलता है।\n2. लिग्नाइट में बिटुमिनस कोयले से अधिक कार्बन होता है।\n3. झरिया कोकिंग कोयले के लिए प्रसिद्ध है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "कार्बन इस क्रम में बढ़ता है: पीट, लिग्नाइट, बिटुमिनस, एन्थ्रेसाइट। तमिलनाडु के नेवेली में लिग्नाइट है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਕੋਲਾ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਬਹੁਤਾ ਕੋਲਾ ਗੋਂਡਵਾਨਾ ਚੱਟਾਨਾਂ ਵਿੱਚ ਮਿਲਦਾ ਹੈ।\n2. ਲਿਗਨਾਈਟ ਵਿੱਚ ਬਿਟੂਮਿਨਸ ਕੋਲੇ ਨਾਲੋਂ ਵੱਧ ਕਾਰਬਨ ਹੁੰਦਾ ਹੈ।\n3. ਝਰੀਆ ਕੋਕਿੰਗ ਕੋਲੇ ਲਈ ਮਸ਼ਹੂਰ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਕਾਰਬਨ ਇਸ ਕ੍ਰਮ ਵਿੱਚ ਵਧਦਾ ਹੈ: ਪੀਟ, ਲਿਗਨਾਈਟ, ਬਿਟੂਮਿਨਸ, ਐਂਥਰਾਸਾਈਟ। ਤਾਮਿਲਨਾਡੂ ਦੇ ਨੇਵੇਲੀ ਵਿੱਚ ਲਿਗਨਾਈਟ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP008-003",
+  "cpId": "UPSC-GEO-CP-008",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to atomic minerals in India, consider the following statements:\n1. Monazite contains thorium.\n2. The beach sands of Kerala contain monazite.\n3. Jaduguda is a thorium mine.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Jaduguda in Jharkhand is India's first uranium mine."
+  },
+  "hi": {
+   "stem": "भारत के परमाणु खनिजों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. मोनाज़ाइट में थोरियम होता है।\n2. केरल के समुद्र तट की रेत में मोनाज़ाइट है।\n3. जादूगुड़ा थोरियम की खान है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "झारखंड का जादूगुड़ा भारत की पहली यूरेनियम खान है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਪਰਮਾਣੂ ਖਣਿਜਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਮੋਨਾਜ਼ਾਈਟ ਵਿੱਚ ਥੋਰੀਅਮ ਹੁੰਦਾ ਹੈ।\n2. ਕੇਰਲ ਦੇ ਸਮੁੰਦਰੀ ਕੰਢੇ ਦੀ ਰੇਤ ਵਿੱਚ ਮੋਨਾਜ਼ਾਈਟ ਹੈ।\n3. ਜਾਦੂਗੁੜਾ ਥੋਰੀਅਮ ਦੀ ਖਾਣ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਝਾਰਖੰਡ ਦਾ ਜਾਦੂਗੁੜਾ ਭਾਰਤ ਦੀ ਪਹਿਲੀ ਯੂਰੇਨੀਅਮ ਖਾਣ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP008-004",
+  "cpId": "UPSC-GEO-CP-008",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to renewable energy sites in India, consider the following statements:\n1. The Gulf of Khambhat has good potential for tidal energy.\n2. Puga in Ladakh has hot springs suited to geothermal energy.\n3. The Muppandal wind farm is in Gujarat.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Muppandal is near Kanyakumari in Tamil Nadu. The Gulf of Kutch also has tidal potential."
+  },
+  "hi": {
+   "stem": "भारत के नवीकरणीय ऊर्जा स्थलों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. खंभात की खाड़ी में ज्वारीय ऊर्जा की अच्छी संभावना है।\n2. लद्दाख के पूगा में भूतापीय ऊर्जा के योग्य गर्म झरने हैं।\n3. मुप्पंडल पवन ऊर्जा केंद्र गुजरात में है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "मुप्पंडल तमिलनाडु में कन्याकुमारी के पास है। कच्छ की खाड़ी में भी ज्वारीय ऊर्जा की संभावना है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਨਵਿਆਉਣਯੋਗ ਊਰਜਾ ਵਾਲੇ ਸਥਾਨਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਖੰਭਾਤ ਦੀ ਖਾੜੀ ਵਿੱਚ ਜਵਾਰ-ਭਾਟੇ ਦੀ ਊਰਜਾ ਦੀ ਚੰਗੀ ਸੰਭਾਵਨਾ ਹੈ।\n2. ਲੱਦਾਖ ਦੇ ਪੁਗਾ ਵਿੱਚ ਧਰਤੀ ਹੇਠਲੇ ਤਾਪ ਦੀ ਊਰਜਾ ਲਈ ਢੁਕਵੇਂ ਗਰਮ ਚਸ਼ਮੇ ਹਨ।\n3. ਮੁੱਪੰਡਲ ਪੌਣ ਊਰਜਾ ਕੇਂਦਰ ਗੁਜਰਾਤ ਵਿੱਚ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਮੁੱਪੰਡਲ ਤਾਮਿਲਨਾਡੂ ਵਿੱਚ ਕੰਨਿਆਕੁਮਾਰੀ ਦੇ ਨੇੜੇ ਹੈ। ਕੱਛ ਦੀ ਖਾੜੀ ਵਿੱਚ ਵੀ ਜਵਾਰ-ਭਾਟੇ ਦੀ ਊਰਜਾ ਦੀ ਸੰਭਾਵਨਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP009-001",
+  "cpId": "UPSC-GEO-CP-009",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Major port and State):\n1. Paradip – Odisha\n2. Kandla – Gujarat\n3. New Mangalore – Kerala\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "New Mangalore is in Karnataka. Kandla is now called Deendayal Port."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (प्रमुख बंदरगाह और राज्य):\n1. पारादीप – ओडिशा\n2. कांडला – गुजरात\n3. न्यू मंगलौर – केरल\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "न्यू मंगलौर कर्नाटक में है। कांडला को अब दीनदयाल बंदरगाह कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਵੱਡੀ ਬੰਦਰਗਾਹ ਅਤੇ ਰਾਜ):\n1. ਪਾਰਾਦੀਪ – ਓਡੀਸ਼ਾ\n2. ਕਾਂਡਲਾ – ਗੁਜਰਾਤ\n3. ਨਿਊ ਮੰਗਲੌਰ – ਕੇਰਲ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਨਿਊ ਮੰਗਲੌਰ ਕਰਨਾਟਕ ਵਿੱਚ ਹੈ। ਕਾਂਡਲਾ ਨੂੰ ਹੁਣ ਦੀਨਦਿਆਲ ਬੰਦਰਗਾਹ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP009-002",
+  "cpId": "UPSC-GEO-CP-009",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to India's National Waterways, consider the following statements:\n1. National Waterway 2 is on the Godavari.\n2. National Waterway 1 runs from Prayagraj to Haldia.\n3. National Waterway 3 is in Kerala.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "National Waterway 2 is on the Brahmaputra, from Dhubri to Sadiya. National Waterway 3 is the West Coast Canal."
+  },
+  "hi": {
+   "stem": "भारत के राष्ट्रीय जलमार्गों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. राष्ट्रीय जलमार्ग 2 गोदावरी पर है।\n2. राष्ट्रीय जलमार्ग 1 प्रयागराज से हल्दिया तक है।\n3. राष्ट्रीय जलमार्ग 3 केरल में है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "राष्ट्रीय जलमार्ग 2 ब्रह्मपुत्र पर धुबरी से सदिया तक है। राष्ट्रीय जलमार्ग 3 पश्चिमी तट नहर है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਕੌਮੀ ਜਲ ਮਾਰਗਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕੌਮੀ ਜਲ ਮਾਰਗ 2 ਗੋਦਾਵਰੀ ਉੱਤੇ ਹੈ।\n2. ਕੌਮੀ ਜਲ ਮਾਰਗ 1 ਪ੍ਰਯਾਗਰਾਜ ਤੋਂ ਹਲਦੀਆ ਤੱਕ ਹੈ।\n3. ਕੌਮੀ ਜਲ ਮਾਰਗ 3 ਕੇਰਲ ਵਿੱਚ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਕੌਮੀ ਜਲ ਮਾਰਗ 2 ਬ੍ਰਹਮਪੁੱਤਰ ਉੱਤੇ ਧੁਬਰੀ ਤੋਂ ਸਦੀਆ ਤੱਕ ਹੈ। ਕੌਮੀ ਜਲ ਮਾਰਗ 3 ਪੱਛਮੀ ਤੱਟ ਨਹਿਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP009-003",
+  "cpId": "UPSC-GEO-CP-009",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Sugar mills are usually set up close to the cane fields.\nStatement-II: Sugarcane loses weight and sugar soon after it is cut.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "The cane is best crushed within a day of being cut. It is also bulky, so carrying it far costs a lot."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: चीनी मिलें प्रायः गन्ने के खेतों के पास लगाई जाती हैं।\nकथन-II: कटने के बाद गन्ने का भार और चीनी की मात्रा जल्दी घटती है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "गन्ना कटने के एक दिन के भीतर पेरना सबसे अच्छा है। यह भारी भी होता है, इसलिए दूर ले जाना महँगा पड़ता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਖੰਡ ਮਿੱਲਾਂ ਆਮ ਤੌਰ ਉੱਤੇ ਗੰਨੇ ਦੇ ਖੇਤਾਂ ਨੇੜੇ ਲਾਈਆਂ ਜਾਂਦੀਆਂ ਹਨ।\nਬਿਆਨ-II: ਵੱਢਣ ਤੋਂ ਬਾਅਦ ਗੰਨੇ ਦਾ ਭਾਰ ਅਤੇ ਖੰਡ ਦੀ ਮਾਤਰਾ ਛੇਤੀ ਘਟਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਗੰਨਾ ਵੱਢਣ ਦੇ ਇੱਕ ਦਿਨ ਦੇ ਅੰਦਰ ਪੀੜਨਾ ਸਭ ਤੋਂ ਚੰਗਾ ਹੈ। ਇਹ ਭਾਰਾ ਵੀ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਦੂਰ ਲਿਜਾਣਾ ਮਹਿੰਗਾ ਪੈਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP009-004",
+  "cpId": "UPSC-GEO-CP-009",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to steel plants set up in the 1950s, consider the following statements:\n1. Bhilai was built with Soviet help.\n2. Rourkela was built with British help.\n3. Durgapur was built with German help.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Rourkela had German help and Durgapur had British help. They are in Odisha and West Bengal."
+  },
+  "hi": {
+   "stem": "1950 के दशक के इस्पात संयंत्रों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. भिलाई सोवियत सहायता से बना।\n2. राउरकेला ब्रिटिश सहायता से बना।\n3. दुर्गापुर जर्मन सहायता से बना।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "राउरकेला को जर्मनी और दुर्गापुर को ब्रिटेन से सहायता मिली। ये ओडिशा और पश्चिम बंगाल में हैं।"
+  },
+  "pa": {
+   "stem": "1950 ਦੇ ਦਹਾਕੇ ਦੇ ਇਸਪਾਤ ਕਾਰਖ਼ਾਨਿਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਭਿਲਾਈ ਸੋਵੀਅਤ ਮਦਦ ਨਾਲ ਬਣਿਆ।\n2. ਰਾਊਰਕੇਲਾ ਬਰਤਾਨਵੀ ਮਦਦ ਨਾਲ ਬਣਿਆ।\n3. ਦੁਰਗਾਪੁਰ ਜਰਮਨ ਮਦਦ ਨਾਲ ਬਣਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਰਾਊਰਕੇਲਾ ਨੂੰ ਜਰਮਨੀ ਅਤੇ ਦੁਰਗਾਪੁਰ ਨੂੰ ਬ੍ਰਿਟੇਨ ਤੋਂ ਮਦਦ ਮਿਲੀ। ਇਹ ਓਡੀਸ਼ਾ ਅਤੇ ਪੱਛਮੀ ਬੰਗਾਲ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP010-001",
+  "cpId": "UPSC-GEO-CP-010",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Census of 2011, consider the following statements:\n1. Kerala had the highest sex ratio among the States.\n2. Arunachal Pradesh had the highest density of population.\n3. Nagaland recorded a fall in population from 2001.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Bihar was the densest State and Arunachal Pradesh the least dense. Nagaland's population fell by about 0.6%."
+  },
+  "hi": {
+   "stem": "2011 की जनगणना के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. राज्यों में सबसे अधिक लिंगानुपात केरल का था।\n2. जनसंख्या घनत्व सबसे अधिक अरुणाचल प्रदेश का था।\n3. नागालैंड की जनसंख्या 2001 की तुलना में घटी।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "सबसे अधिक घनत्व बिहार का और सबसे कम अरुणाचल प्रदेश का था। नागालैंड की जनसंख्या लगभग 0.6% घटी।"
+  },
+  "pa": {
+   "stem": "2011 ਦੀ ਮਰਦਮਸ਼ੁਮਾਰੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਾਜਾਂ ਵਿੱਚੋਂ ਸਭ ਤੋਂ ਵੱਧ ਲਿੰਗ ਅਨੁਪਾਤ ਕੇਰਲ ਦਾ ਸੀ।\n2. ਆਬਾਦੀ ਦੀ ਘਣਤਾ ਸਭ ਤੋਂ ਵੱਧ ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼ ਦੀ ਸੀ।\n3. ਨਾਗਾਲੈਂਡ ਦੀ ਆਬਾਦੀ 2001 ਦੇ ਮੁਕਾਬਲੇ ਘਟੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਸਭ ਤੋਂ ਵੱਧ ਘਣਤਾ ਬਿਹਾਰ ਦੀ ਅਤੇ ਸਭ ਤੋਂ ਘੱਟ ਅਰੁਣਾਚਲ ਪ੍ਰਦੇਸ਼ ਦੀ ਸੀ। ਨਾਗਾਲੈਂਡ ਦੀ ਆਬਾਦੀ ਲਗਭਗ 0.6% ਘਟੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-GEO-CP010-002",
+  "cpId": "UPSC-GEO-CP-010",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Tribe and where its people live):\n1. Toda – Rajasthan\n2. Jarawa – Andaman Islands\n3. Khasi – Nagaland\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Todas live in the Nilgiris of Tamil Nadu and the Khasis mainly in Meghalaya."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (जनजाति और उसका निवास):\n1. टोडा – राजस्थान\n2. जारवा – अंडमान द्वीप\n3. खासी – नागालैंड\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "टोडा तमिलनाडु की नीलगिरि पहाड़ियों में और खासी मुख्यतः मेघालय में रहते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਕਬੀਲਾ ਅਤੇ ਉਸ ਦਾ ਵਸੇਬਾ):\n1. ਟੋਡਾ – ਰਾਜਸਥਾਨ\n2. ਜਾਰਵਾ – ਅੰਡੇਮਾਨ ਟਾਪੂ\n3. ਖਾਸੀ – ਨਾਗਾਲੈਂਡ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਟੋਡਾ ਤਾਮਿਲਨਾਡੂ ਦੀਆਂ ਨੀਲਗਿਰੀ ਪਹਾੜੀਆਂ ਵਿੱਚ ਅਤੇ ਖਾਸੀ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਮੇਘਾਲਿਆ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ।"
+  }
+ }
+]

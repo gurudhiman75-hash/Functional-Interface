@@ -1,5 +1,7 @@
+import upscGeo001 from "./upsc-geo-001-v1.json";
 import upscHis001 from "./upsc-his-001-v1.json";
 import upscPol001 from "./upsc-pol-001-v1.json";
+import upscWge001 from "./upsc-wge-001-v1.json";
 
 /**
  * UPSC and State PCS level question packs.
@@ -53,6 +55,18 @@ const HISTORY_TITLES = [
   "National Movement 1885-1919", "National Movement 1919-1934", "National Movement 1935-1947", "Art and Culture",
 ];
 
+const INDIAN_GEOGRAPHY_TITLES = [
+  "Location, States and Neighbours", "Himalayas and Northern Plains", "Peninsular Plateau, Coasts and Islands",
+  "Rivers and Lakes", "Climate", "Soils and Forests", "Agriculture and Irrigation", "Minerals and Energy",
+  "Industry and Transport", "Population and Tribes",
+];
+
+const WORLD_GEOGRAPHY_TITLES = [
+  "Earth, Sun and Time", "Plates, Earthquakes and Volcanoes", "Rocks and Landforms", "Atmosphere and Temperature",
+  "Winds", "Oceans", "Climate Regions", "Rivers, Lakes and Mountains", "Countries, Straits and Canals",
+  "Resources and Economy",
+];
+
 function pack(
   code: string, topic: string, titles: readonly string[], raw: unknown,
 ): UpscPackV1 {
@@ -72,4 +86,6 @@ function pack(
 export const UPSC_PACKS_V1: readonly UpscPackV1[] = Object.freeze([
   pack("POL", "Indian Polity", POLITY_TITLES, upscPol001),
   pack("HIS", "Indian History", HISTORY_TITLES, upscHis001),
+  pack("GEO", "Indian Geography", INDIAN_GEOGRAPHY_TITLES, upscGeo001),
+  pack("WGE", "World Geography", WORLD_GEOGRAPHY_TITLES, upscWge001),
 ]);

@@ -1,0 +1,1704 @@
+[
+ {
+  "questionId": "UPSC-WGE-CP001-001",
+  "cpId": "UPSC-WGE-CP-001",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Sun and the length of the day, consider the following statements:\n1. On 21 June the North Pole has 24 hours of daylight.\n2. On 22 December the Sun is overhead at the Tropic of Cancer.\n3. At the equinoxes day and night are nearly equal everywhere.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "On 22 December the Sun is overhead at the Tropic of Capricorn. The equinoxes fall around 21 March and 23 September."
+  },
+  "hi": {
+   "stem": "सूर्य और दिन की अवधि के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. 21 जून को उत्तरी ध्रुव पर 24 घंटे दिन रहता है।\n2. 22 दिसंबर को सूर्य कर्क रेखा पर सीधा चमकता है।\n3. विषुव के दिन पूरे विश्व में दिन-रात लगभग बराबर होते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "22 दिसंबर को सूर्य मकर रेखा पर सीधा चमकता है। विषुव लगभग 21 मार्च और 23 सितंबर को होते हैं।"
+  },
+  "pa": {
+   "stem": "ਸੂਰਜ ਅਤੇ ਦਿਨ ਦੀ ਲੰਬਾਈ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. 21 ਜੂਨ ਨੂੰ ਉੱਤਰੀ ਧਰੁਵ ਉੱਤੇ 24 ਘੰਟੇ ਦਿਨ ਰਹਿੰਦਾ ਹੈ।\n2. 22 ਦਸੰਬਰ ਨੂੰ ਸੂਰਜ ਕਰਕ ਰੇਖਾ ਉੱਤੇ ਸਿੱਧਾ ਚਮਕਦਾ ਹੈ।\n3. ਬਰਾਬਰ ਦਿਨ-ਰਾਤ ਵਾਲੀਆਂ ਮਿਤੀਆਂ (ਇਕੁਇਨੌਕਸ) ਨੂੰ ਸਾਰੀ ਦੁਨੀਆ ਵਿੱਚ ਦਿਨ-ਰਾਤ ਲਗਭਗ ਬਰਾਬਰ ਹੁੰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "22 ਦਸੰਬਰ ਨੂੰ ਸੂਰਜ ਮਕਰ ਰੇਖਾ ਉੱਤੇ ਸਿੱਧਾ ਚਮਕਦਾ ਹੈ। ਬਰਾਬਰ ਦਿਨ-ਰਾਤ ਲਗਭਗ 21 ਮਾਰਚ ਅਤੇ 23 ਸਤੰਬਰ ਨੂੰ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP001-002",
+  "cpId": "UPSC-WGE-CP-001",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the movements of the Earth, consider the following statements:\n1. A point on the Equator moves faster in rotation than a point near the poles.\n2. The Earth is closest to the Sun in July.\n3. The tilt of the axis is the main cause of the seasons.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Earth is closest to the Sun in early January and farthest in early July. The axis is tilted by about 23.5°."
+  },
+  "hi": {
+   "stem": "पृथ्वी की गतियों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. घूर्णन में भूमध्य रेखा का बिंदु ध्रुवों के पास के बिंदु से तेज़ चलता है।\n2. पृथ्वी जुलाई में सूर्य के सबसे निकट होती है।\n3. ऋतुओं का मुख्य कारण अक्ष का झुकाव है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "पृथ्वी जनवरी के आरंभ में सूर्य के सबसे निकट और जुलाई के आरंभ में सबसे दूर होती है। अक्ष लगभग 23.5° झुका है।"
+  },
+  "pa": {
+   "stem": "ਧਰਤੀ ਦੀਆਂ ਗਤੀਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਘੁੰਮਣ ਵੇਲੇ ਭੂ-ਮੱਧ ਰੇਖਾ ਦਾ ਬਿੰਦੂ ਧਰੁਵਾਂ ਨੇੜਲੇ ਬਿੰਦੂ ਨਾਲੋਂ ਤੇਜ਼ ਚੱਲਦਾ ਹੈ।\n2. ਧਰਤੀ ਜੁਲਾਈ ਵਿੱਚ ਸੂਰਜ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਹੁੰਦੀ ਹੈ।\n3. ਰੁੱਤਾਂ ਦਾ ਮੁੱਖ ਕਾਰਨ ਧੁਰੇ ਦਾ ਝੁਕਾਅ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਧਰਤੀ ਜਨਵਰੀ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਸੂਰਜ ਦੇ ਸਭ ਤੋਂ ਨੇੜੇ ਅਤੇ ਜੁਲਾਈ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਸਭ ਤੋਂ ਦੂਰ ਹੁੰਦੀ ਹੈ। ਧੁਰਾ ਲਗਭਗ 23.5° ਝੁਕਿਆ ਹੋਇਆ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP001-003",
+  "cpId": "UPSC-WGE-CP-001",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to longitude and time, consider the following statements:\n1. The Earth turns through 15° of longitude in one hour.\n2. The International Date Line bends so that island groups are not divided.\n3. A ship that crosses the Date Line from Asia to America skips a day.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "A ship going east to America repeats the same date. A ship going west to Asia skips a day."
+  },
+  "hi": {
+   "stem": "देशांतर और समय के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. पृथ्वी एक घंटे में 15° देशांतर घूमती है।\n2. अंतरराष्ट्रीय तिथि रेखा द्वीप समूहों को न बाँटने के लिए मुड़ती है।\n3. एशिया से अमेरिका जाते हुए तिथि रेखा पार करने वाला जहाज़ एक दिन छोड़ देता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "पूर्व की ओर अमेरिका जाने वाला जहाज़ वही तिथि दोहराता है। पश्चिम की ओर एशिया जाने वाला जहाज़ एक दिन छोड़ता है।"
+  },
+  "pa": {
+   "stem": "ਦੇਸ਼ਾਂਤਰ ਅਤੇ ਸਮੇਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਧਰਤੀ ਇੱਕ ਘੰਟੇ ਵਿੱਚ 15° ਦੇਸ਼ਾਂਤਰ ਘੁੰਮਦੀ ਹੈ।\n2. ਕੌਮਾਂਤਰੀ ਮਿਤੀ ਰੇਖਾ ਟਾਪੂ ਸਮੂਹਾਂ ਨੂੰ ਨਾ ਵੰਡਣ ਲਈ ਮੁੜਦੀ ਹੈ।\n3. ਏਸ਼ੀਆ ਤੋਂ ਅਮਰੀਕਾ ਜਾਂਦਿਆਂ ਮਿਤੀ ਰੇਖਾ ਪਾਰ ਕਰਨ ਵਾਲਾ ਜਹਾਜ਼ ਇੱਕ ਦਿਨ ਛੱਡ ਦਿੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਪੂਰਬ ਵੱਲ ਅਮਰੀਕਾ ਜਾਣ ਵਾਲਾ ਜਹਾਜ਼ ਉਹੀ ਮਿਤੀ ਦੁਹਰਾਉਂਦਾ ਹੈ। ਪੱਛਮ ਵੱਲ ਏਸ਼ੀਆ ਜਾਣ ਵਾਲਾ ਜਹਾਜ਼ ਇੱਕ ਦਿਨ ਛੱਡਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP001-004",
+  "cpId": "UPSC-WGE-CP-001",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Melting of polar ice is making the day very slightly longer.\nStatement-II: The meltwater spreads towards the Equator, which slows the Earth's rotation.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Mass moves farther from the axis, as when a spinning skater spreads the arms. The change is only about a thousandth of a second in a century."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: ध्रुवीय बर्फ पिघलने से दिन बहुत थोड़ा लंबा हो रहा है।\nकथन-II: पिघला पानी भूमध्य रेखा की ओर फैलता है, जिससे पृथ्वी का घूर्णन धीमा होता है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "द्रव्यमान अक्ष से दूर जाता है, जैसे घूमता स्केटर बाँहें फैलाए। यह बदलाव एक शताब्दी में केवल सेकंड के लगभग हज़ारवें भाग का है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਧਰੁਵੀ ਬਰਫ਼ ਪਿਘਲਣ ਨਾਲ ਦਿਨ ਬਹੁਤ ਥੋੜ੍ਹਾ ਜਿਹਾ ਲੰਮਾ ਹੋ ਰਿਹਾ ਹੈ।\nਬਿਆਨ-II: ਪਿਘਲਿਆ ਪਾਣੀ ਭੂ-ਮੱਧ ਰੇਖਾ ਵੱਲ ਫੈਲਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਧਰਤੀ ਦਾ ਘੁੰਮਣਾ ਹੌਲੀ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਪੁੰਜ ਧੁਰੇ ਤੋਂ ਦੂਰ ਜਾਂਦਾ ਹੈ, ਜਿਵੇਂ ਘੁੰਮਦਾ ਸਕੇਟਰ ਬਾਹਾਂ ਫੈਲਾਵੇ। ਇਹ ਤਬਦੀਲੀ ਇੱਕ ਸਦੀ ਵਿੱਚ ਸਿਰਫ਼ ਸਕਿੰਟ ਦੇ ਲਗਭਗ ਹਜ਼ਾਰਵੇਂ ਹਿੱਸੇ ਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP002-001",
+  "cpId": "UPSC-WGE-CP-002",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to plate boundaries, consider the following statements:\n1. Plates move apart at the Mid-Atlantic Ridge.\n2. The Himalayas formed where two oceanic plates met.\n3. Plates slide past each other at the San Andreas Fault.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The Himalayas formed where two continental blocks, India and Eurasia, collided."
+  },
+  "hi": {
+   "stem": "प्लेट सीमाओं के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. मध्य अटलांटिक कटक पर प्लेटें एक-दूसरे से दूर जाती हैं।\n2. हिमालय दो महासागरीय प्लेटों के मिलने से बना।\n3. सैन एंड्रियास भ्रंश पर प्लेटें एक-दूसरे के साथ सरकती हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "हिमालय दो महाद्वीपीय खंडों, भारत और यूरेशिया, की टक्कर से बना।"
+  },
+  "pa": {
+   "stem": "ਪਲੇਟਾਂ ਦੀਆਂ ਹੱਦਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਮੱਧ ਅਟਲਾਂਟਿਕ ਪਹਾੜੀ ਲੜੀ (ਰਿੱਜ) ਉੱਤੇ ਪਲੇਟਾਂ ਇੱਕ-ਦੂਜੀ ਤੋਂ ਦੂਰ ਜਾਂਦੀਆਂ ਹਨ।\n2. ਹਿਮਾਲਿਆ ਦੋ ਮਹਾਂਸਾਗਰੀ ਪਲੇਟਾਂ ਦੇ ਮਿਲਣ ਨਾਲ ਬਣਿਆ।\n3. ਸੈਨ ਐਂਡਰੀਆਸ ਤਰੇੜ ਉੱਤੇ ਪਲੇਟਾਂ ਇੱਕ-ਦੂਜੀ ਦੇ ਨਾਲ-ਨਾਲ ਖਿਸਕਦੀਆਂ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਹਿਮਾਲਿਆ ਦੋ ਮਹਾਂਦੀਪੀ ਹਿੱਸਿਆਂ, ਭਾਰਤ ਅਤੇ ਯੂਰੇਸ਼ੀਆ, ਦੀ ਟੱਕਰ ਨਾਲ ਬਣਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP002-002",
+  "cpId": "UPSC-WGE-CP-002",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the evidence for continental drift, consider the following statements:\n1. Rocks of the same age match on the coasts of Brazil and West Africa.\n2. Fossils of Mesosaurus occur in both South America and southern Africa.\n3. Similar old glacial deposits are found in India, Africa and Australia.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Alfred Wegener put forward the theory in 1912. He called the single old landmass Pangaea."
+  },
+  "hi": {
+   "stem": "महाद्वीपीय विस्थापन के प्रमाणों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ब्राज़ील और पश्चिमी अफ्रीका के तटों पर एक ही आयु की चट्टानें मिलती हैं।\n2. मेसोसॉरस के जीवाश्म दक्षिण अमेरिका और दक्षिणी अफ्रीका दोनों में मिलते हैं।\n3. भारत, अफ्रीका और ऑस्ट्रेलिया में एक जैसे प्राचीन हिमनदीय निक्षेप मिलते हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अल्फ्रेड वेगनर ने यह सिद्धांत 1912 में दिया। उन्होंने प्राचीन एकल भूभाग को पैंजिया कहा।"
+  },
+  "pa": {
+   "stem": "ਮਹਾਂਦੀਪਾਂ ਦੇ ਖਿਸਕਣ ਦੇ ਸਬੂਤਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਬ੍ਰਾਜ਼ੀਲ ਅਤੇ ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਦੇ ਤੱਟਾਂ ਉੱਤੇ ਇੱਕੋ ਉਮਰ ਦੀਆਂ ਚੱਟਾਨਾਂ ਮਿਲਦੀਆਂ ਹਨ।\n2. ਮੈਸੋਸੌਰਸ ਦੇ ਪਥਰਾਟ ਦੱਖਣੀ ਅਮਰੀਕਾ ਅਤੇ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਦੋਵਾਂ ਵਿੱਚ ਮਿਲਦੇ ਹਨ।\n3. ਭਾਰਤ, ਅਫ਼ਰੀਕਾ ਅਤੇ ਆਸਟਰੇਲੀਆ ਵਿੱਚ ਇੱਕੋ ਜਿਹੇ ਪੁਰਾਣੇ ਗਲੇਸ਼ੀਅਰੀ ਜਮਾਅ ਮਿਲਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਐਲਫ਼ਰੈੱਡ ਵੈਗਨਰ ਨੇ ਇਹ ਸਿਧਾਂਤ 1912 ਵਿੱਚ ਦਿੱਤਾ। ਉਸ ਨੇ ਪੁਰਾਣੇ ਇਕਹਿਰੇ ਭੂ-ਭਾਗ ਨੂੰ ਪੈਂਜੀਆ ਕਿਹਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP002-003",
+  "cpId": "UPSC-WGE-CP-002",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Volcano and country):\n1. Etna – Italy\n2. Cotopaxi – Ecuador\n3. Krakatoa – Philippines\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Krakatoa is in Indonesia, between Java and Sumatra. Mayon is in the Philippines."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (ज्वालामुखी और देश):\n1. एटना – इटली\n2. कोटोपैक्सी – इक्वाडोर\n3. क्राकाटोआ – फिलीपींस\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "क्राकाटोआ इंडोनेशिया में जावा और सुमात्रा के बीच है। मेयोन फिलीपींस में है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਜਵਾਲਾਮੁਖੀ ਅਤੇ ਦੇਸ਼):\n1. ਐਟਨਾ – ਇਟਲੀ\n2. ਕੋਟੋਪੈਕਸੀ – ਇਕਵਾਡੋਰ\n3. ਕ੍ਰਾਕਾਟੋਆ – ਫ਼ਿਲੀਪੀਨਜ਼\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕ੍ਰਾਕਾਟੋਆ ਇੰਡੋਨੇਸ਼ੀਆ ਵਿੱਚ ਜਾਵਾ ਅਤੇ ਸੁਮਾਤਰਾ ਵਿਚਕਾਰ ਹੈ। ਮੇਯੋਨ ਫ਼ਿਲੀਪੀਨਜ਼ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP002-004",
+  "cpId": "UPSC-WGE-CP-002",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to earthquake waves, consider the following statements:\n1. P-waves are the first to reach a recording station.\n2. S-waves can pass through the outer core.\n3. P-waves can travel only through solids.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "3 only",
+    "1 and 2 only"
+   ],
+   "explanation": "S-waves cannot pass through liquids, and this shows that the outer core is liquid. P-waves pass through solids, liquids and gases."
+  },
+  "hi": {
+   "stem": "भूकंपीय तरंगों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. P-तरंगें अभिलेखन केंद्र पर सबसे पहले पहुँचती हैं।\n2. S-तरंगें बाह्य क्रोड से गुज़र सकती हैं।\n3. P-तरंगें केवल ठोस से होकर चल सकती हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 2"
+   ],
+   "explanation": "S-तरंगें द्रव से नहीं गुज़रतीं; इसी से पता चला कि बाह्य क्रोड तरल है। P-तरंगें ठोस, द्रव और गैस तीनों से गुज़रती हैं।"
+  },
+  "pa": {
+   "stem": "ਭੂਚਾਲ ਦੀਆਂ ਤਰੰਗਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. P-ਤਰੰਗਾਂ ਰਿਕਾਰਡ ਕਰਨ ਵਾਲੇ ਕੇਂਦਰ ਉੱਤੇ ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਪਹੁੰਚਦੀਆਂ ਹਨ।\n2. S-ਤਰੰਗਾਂ ਬਾਹਰੀ ਕੋਰ ਵਿੱਚੋਂ ਲੰਘ ਸਕਦੀਆਂ ਹਨ।\n3. P-ਤਰੰਗਾਂ ਸਿਰਫ਼ ਠੋਸ ਵਿੱਚੋਂ ਲੰਘ ਸਕਦੀਆਂ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2"
+   ],
+   "explanation": "S-ਤਰੰਗਾਂ ਤਰਲ ਵਿੱਚੋਂ ਨਹੀਂ ਲੰਘਦੀਆਂ; ਇਸੇ ਤੋਂ ਪਤਾ ਲੱਗਿਆ ਕਿ ਬਾਹਰੀ ਕੋਰ ਤਰਲ ਹੈ। P-ਤਰੰਗਾਂ ਠੋਸ, ਤਰਲ ਅਤੇ ਗੈਸ ਤਿੰਨਾਂ ਵਿੱਚੋਂ ਲੰਘਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP002-005",
+  "cpId": "UPSC-WGE-CP-002",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Most of the world's active volcanoes lie around the Pacific Ocean.\nStatement-II: The volcanoes of Hawaii lie where two plates meet.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Hawaii is in the middle of the Pacific Plate, above a hot spot. The belt around the ocean is called the Ring of Fire."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: विश्व के अधिकांश सक्रिय ज्वालामुखी प्रशांत महासागर के चारों ओर हैं।\nकथन-II: हवाई के ज्वालामुखी दो प्लेटों के मिलन स्थल पर हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "हवाई प्रशांत प्लेट के बीच में एक तप्त स्थल (हॉट स्पॉट) के ऊपर है। महासागर के चारों ओर की पट्टी को अग्नि वलय कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਦੁਨੀਆ ਦੇ ਬਹੁਤੇ ਸਰਗਰਮ ਜਵਾਲਾਮੁਖੀ ਪ੍ਰਸ਼ਾਂਤ ਮਹਾਂਸਾਗਰ ਦੇ ਦੁਆਲੇ ਹਨ।\nਬਿਆਨ-II: ਹਵਾਈ ਦੇ ਜਵਾਲਾਮੁਖੀ ਦੋ ਪਲੇਟਾਂ ਦੇ ਮਿਲਣ ਵਾਲੀ ਥਾਂ ਉੱਤੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਹਵਾਈ ਪ੍ਰਸ਼ਾਂਤ ਪਲੇਟ ਦੇ ਵਿਚਕਾਰ ਇੱਕ ਗਰਮ ਬਿੰਦੂ (ਹੌਟ ਸਪੌਟ) ਦੇ ਉੱਪਰ ਹੈ। ਮਹਾਂਸਾਗਰ ਦੁਆਲੇ ਦੀ ਪੱਟੀ ਨੂੰ ਅੱਗ ਦਾ ਘੇਰਾ (ਰਿੰਗ ਆਫ਼ ਫ਼ਾਇਰ) ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP003-001",
+  "cpId": "UPSC-WGE-CP-003",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to rocks, consider the following statements:\n1. Marble forms from limestone.\n2. Basalt forms when lava cools at the surface.\n3. Slate is an igneous rock.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Slate is a metamorphic rock formed from shale. Granite is an igneous rock that cools deep below the surface."
+  },
+  "hi": {
+   "stem": "चट्टानों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. संगमरमर चूना पत्थर से बनता है।\n2. बेसाल्ट सतह पर लावा ठंडा होने से बनता है।\n3. स्लेट आग्नेय चट्टान है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "स्लेट शेल से बनी रूपांतरित चट्टान है। ग्रेनाइट सतह के नीचे गहराई में ठंडी होने वाली आग्नेय चट्टान है।"
+  },
+  "pa": {
+   "stem": "ਚੱਟਾਨਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸੰਗਮਰਮਰ ਚੂਨਾ ਪੱਥਰ ਤੋਂ ਬਣਦਾ ਹੈ।\n2. ਬਸਾਲਟ ਸਤਹ ਉੱਤੇ ਲਾਵਾ ਠੰਢਾ ਹੋਣ ਨਾਲ ਬਣਦਾ ਹੈ।\n3. ਸਲੇਟ ਅਗਨੀ ਚੱਟਾਨ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਸਲੇਟ ਸ਼ੇਲ ਤੋਂ ਬਣੀ ਰੂਪਾਂਤਰਿਤ ਚੱਟਾਨ ਹੈ। ਗ੍ਰੇਨਾਈਟ ਸਤਹ ਤੋਂ ਹੇਠਾਂ ਡੂੰਘਾਈ ਵਿੱਚ ਠੰਢੀ ਹੋਣ ਵਾਲੀ ਅਗਨੀ ਚੱਟਾਨ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP003-002",
+  "cpId": "UPSC-WGE-CP-003",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Landform and what makes it):\n1. Cirque – glacier\n2. Barchan – wind\n3. Stalactite – groundwater\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A barchan is a crescent-shaped dune. Stalactites hang from the roof of limestone caves."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (भू-आकृति और उसका कारक):\n1. सर्क – हिमनद\n2. बरखान – पवन\n3. स्टैलेक्टाइट – भूमिगत जल\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "बरखान अर्धचंद्राकार बालू का टीला है। स्टैलेक्टाइट चूना पत्थर की गुफाओं की छत से लटकते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਜ਼ਮੀਨੀ ਰੂਪ ਅਤੇ ਉਸ ਨੂੰ ਬਣਾਉਣ ਵਾਲਾ):\n1. ਸਰਕ – ਗਲੇਸ਼ੀਅਰ\n2. ਬਰਖਾਨ – ਹਵਾ\n3. ਸਟੈਲੇਕਟਾਈਟ – ਧਰਤੀ ਹੇਠਲਾ ਪਾਣੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਬਰਖਾਨ ਅੱਧੇ ਚੰਦ ਵਰਗਾ ਰੇਤ ਦਾ ਟਿੱਬਾ ਹੈ। ਸਟੈਲੇਕਟਾਈਟ ਚੂਨਾ ਪੱਥਰ ਦੀਆਂ ਗੁਫ਼ਾਵਾਂ ਦੀ ਛੱਤ ਤੋਂ ਲਟਕਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP003-003",
+  "cpId": "UPSC-WGE-CP-003",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Water passes through chalk much more easily than through clay.\nStatement-II: Clay has no pores in it.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Clay is full of pores, but they are so tiny that water hardly moves through them."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: पानी चिकनी मिट्टी की तुलना में चॉक से कहीं आसानी से गुज़रता है।\nकथन-II: चिकनी मिट्टी में छिद्र नहीं होते।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "चिकनी मिट्टी में बहुत छिद्र होते हैं, पर वे इतने छोटे हैं कि पानी मुश्किल से गुज़रता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਪਾਣੀ ਚੀਕਣੀ ਮਿੱਟੀ ਨਾਲੋਂ ਚਾਕ ਵਿੱਚੋਂ ਕਿਤੇ ਸੌਖਾ ਲੰਘਦਾ ਹੈ।\nਬਿਆਨ-II: ਚੀਕਣੀ ਮਿੱਟੀ ਵਿੱਚ ਮੁਸਾਮ ਨਹੀਂ ਹੁੰਦੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਚੀਕਣੀ ਮਿੱਟੀ ਵਿੱਚ ਮੁਸਾਮ ਬਹੁਤ ਹੁੰਦੇ ਹਨ, ਪਰ ਉਹ ਇੰਨੇ ਛੋਟੇ ਹਨ ਕਿ ਪਾਣੀ ਮੁਸ਼ਕਲ ਨਾਲ ਲੰਘਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP003-004",
+  "cpId": "UPSC-WGE-CP-003",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to landforms made by rivers, consider the following statements:\n1. An ox-bow lake is a cut-off bend of a river.\n2. Deltas form in the upper course of a river.\n3. A U-shaped valley is the work of a young river.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A young river cuts a V-shaped valley. Glaciers make U-shaped ones. A delta forms at the river's mouth."
+  },
+  "hi": {
+   "stem": "नदियों द्वारा बनी भू-आकृतियों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. गोखुर झील नदी का कटा हुआ मोड़ है।\n2. डेल्टा नदी के ऊपरी भाग में बनता है।\n3. U-आकार की घाटी युवा नदी का कार्य है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "युवा नदी V-आकार की घाटी काटती है। U-आकार की घाटी हिमनद बनाते हैं। डेल्टा नदी के मुहाने पर बनता है।"
+  },
+  "pa": {
+   "stem": "ਦਰਿਆਵਾਂ ਦੇ ਬਣਾਏ ਜ਼ਮੀਨੀ ਰੂਪਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਗਊਖੁਰ ਝੀਲ ਦਰਿਆ ਦਾ ਕੱਟਿਆ ਹੋਇਆ ਮੋੜ ਹੈ।\n2. ਡੈਲਟਾ ਦਰਿਆ ਦੇ ਉੱਪਰਲੇ ਹਿੱਸੇ ਵਿੱਚ ਬਣਦਾ ਹੈ।\n3. U-ਆਕਾਰ ਦੀ ਘਾਟੀ ਜਵਾਨ ਦਰਿਆ ਬਣਾਉਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਜਵਾਨ ਦਰਿਆ V-ਆਕਾਰ ਦੀ ਘਾਟੀ ਕੱਟਦਾ ਹੈ। U-ਆਕਾਰ ਦੀ ਘਾਟੀ ਗਲੇਸ਼ੀਅਰ ਬਣਾਉਂਦੇ ਹਨ। ਡੈਲਟਾ ਦਰਿਆ ਦੇ ਮੁਹਾਣੇ ਉੱਤੇ ਬਣਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP004-001",
+  "cpId": "UPSC-WGE-CP-004",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the layers of the atmosphere, consider the following statements:\n1. Temperature falls with height in the mesosphere.\n2. The troposphere is thickest over the poles.\n3. The ionosphere sends radio waves back to the Earth.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "The troposphere is about 18 km thick at the Equator and 8 km at the poles, because strong rising air carries heat high up at the Equator."
+  },
+  "hi": {
+   "stem": "वायुमंडल की परतों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. मध्यमंडल में ऊँचाई के साथ तापमान घटता है।\n2. क्षोभमंडल ध्रुवों पर सबसे मोटा होता है।\n3. आयनमंडल रेडियो तरंगों को पृथ्वी पर लौटाता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "क्षोभमंडल भूमध्य रेखा पर लगभग 18 कि.मी. और ध्रुवों पर 8 कि.मी. मोटा है, क्योंकि भूमध्य रेखा पर तेज़ उठती हवा ऊष्मा को ऊँचाई तक ले जाती है।"
+  },
+  "pa": {
+   "stem": "ਵਾਯੂਮੰਡਲ ਦੀਆਂ ਪਰਤਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਮੱਧ-ਮੰਡਲ (ਮੈਸੋਸਫ਼ੀਅਰ) ਵਿੱਚ ਉਚਾਈ ਨਾਲ ਤਾਪਮਾਨ ਘਟਦਾ ਹੈ।\n2. ਟਰੋਪੋਸਫ਼ੀਅਰ ਧਰੁਵਾਂ ਉੱਤੇ ਸਭ ਤੋਂ ਮੋਟਾ ਹੁੰਦਾ ਹੈ।\n3. ਆਇਨ-ਮੰਡਲ (ਆਇਨੋਸਫ਼ੀਅਰ) ਰੇਡੀਓ ਤਰੰਗਾਂ ਨੂੰ ਧਰਤੀ ਵੱਲ ਮੋੜਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਟਰੋਪੋਸਫ਼ੀਅਰ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਲਗਭਗ 18 ਕਿ.ਮੀ. ਅਤੇ ਧਰੁਵਾਂ ਉੱਤੇ 8 ਕਿ.ਮੀ. ਮੋਟਾ ਹੈ, ਕਿਉਂਕਿ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਤੇਜ਼ੀ ਨਾਲ ਉੱਠਦੀ ਹਵਾ ਗਰਮੀ ਨੂੰ ਉਚਾਈ ਤੱਕ ਲੈ ਜਾਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP004-002",
+  "cpId": "UPSC-WGE-CP-004",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The atmosphere is heated mainly from below.\nStatement-II: Air absorbs the Earth's long-wave heat better than the Sun's short-wave rays.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "The Sun warms the ground first, and the ground then warms the air. This is why it gets colder as we go up a mountain."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: वायुमंडल मुख्यतः नीचे से गर्म होता है।\nकथन-II: वायु सूर्य की लघु तरंगों की तुलना में पृथ्वी की दीर्घ तरंग ऊष्मा को अधिक सोखती है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "सूर्य पहले धरातल को गर्म करता है और फिर धरातल वायु को। इसीलिए पर्वत पर ऊपर जाने पर ठंड बढ़ती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਵਾਯੂਮੰਡਲ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਹੇਠੋਂ ਗਰਮ ਹੁੰਦਾ ਹੈ।\nਬਿਆਨ-II: ਹਵਾ ਸੂਰਜ ਦੀਆਂ ਛੋਟੀਆਂ ਤਰੰਗਾਂ ਨਾਲੋਂ ਧਰਤੀ ਦੀਆਂ ਲੰਮੀਆਂ ਤਰੰਗਾਂ ਦੀ ਗਰਮੀ ਵੱਧ ਸੋਖਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਸੂਰਜ ਪਹਿਲਾਂ ਧਰਤੀ ਨੂੰ ਗਰਮ ਕਰਦਾ ਹੈ ਅਤੇ ਫਿਰ ਧਰਤੀ ਹਵਾ ਨੂੰ। ਇਸੇ ਲਈ ਪਹਾੜ ਉੱਤੇ ਚੜ੍ਹਦਿਆਂ ਠੰਢ ਵਧਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP004-003",
+  "cpId": "UPSC-WGE-CP-004",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the January isotherms of the Northern Hemisphere, consider the following statements:\n1. They bend towards the Equator over the continents.\n2. They bend towards the pole over the oceans.\n3. They are straighter than those of the Southern Hemisphere.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "In winter land is colder than the sea, so the lines bend. The Southern Hemisphere is mostly ocean, so its lines are straighter."
+  },
+  "hi": {
+   "stem": "उत्तरी गोलार्ध की जनवरी की समताप रेखाओं के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये महाद्वीपों पर भूमध्य रेखा की ओर मुड़ती हैं।\n2. ये महासागरों पर ध्रुव की ओर मुड़ती हैं।\n3. ये दक्षिणी गोलार्ध की रेखाओं से अधिक सीधी होती हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "शीत ऋतु में स्थल समुद्र से ठंडा होता है, इसलिए रेखाएँ मुड़ती हैं। दक्षिणी गोलार्ध में महासागर अधिक है, इसलिए वहाँ रेखाएँ अधिक सीधी हैं।"
+  },
+  "pa": {
+   "stem": "ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਦੀਆਂ ਜਨਵਰੀ ਦੀਆਂ ਸਮਤਾਪ ਰੇਖਾਵਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਮਹਾਂਦੀਪਾਂ ਉੱਤੇ ਭੂ-ਮੱਧ ਰੇਖਾ ਵੱਲ ਮੁੜਦੀਆਂ ਹਨ।\n2. ਇਹ ਮਹਾਂਸਾਗਰਾਂ ਉੱਤੇ ਧਰੁਵ ਵੱਲ ਮੁੜਦੀਆਂ ਹਨ।\n3. ਇਹ ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਦੀਆਂ ਰੇਖਾਵਾਂ ਨਾਲੋਂ ਵੱਧ ਸਿੱਧੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸਰਦੀਆਂ ਵਿੱਚ ਜ਼ਮੀਨ ਸਮੁੰਦਰ ਨਾਲੋਂ ਠੰਢੀ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਰੇਖਾਵਾਂ ਮੁੜਦੀਆਂ ਹਨ। ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਮਹਾਂਸਾਗਰ ਵੱਧ ਹੈ, ਇਸ ਲਈ ਉੱਥੇ ਰੇਖਾਵਾਂ ਵੱਧ ਸਿੱਧੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP004-004",
+  "cpId": "UPSC-WGE-CP-004",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to water vapour in the air, consider the following statements:\n1. Its share falls with height.\n2. Its share is highest at the poles.\n3. It absorbs part of the heat given out by the Earth.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It is highest in the warm, wet tropics, where it can be about 4% of the air by volume. In cold and desert areas it can be below 1%."
+  },
+  "hi": {
+   "stem": "वायु में जलवाष्प के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ऊँचाई के साथ इसकी मात्रा घटती है।\n2. इसकी मात्रा ध्रुवों पर सबसे अधिक होती है।\n3. यह पृथ्वी से निकली ऊष्मा का कुछ भाग सोखती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह गर्म, नम उष्णकटिबंध में सबसे अधिक होती है, जहाँ आयतन का लगभग 4% तक हो सकती है। ठंडे और मरुस्थलीय क्षेत्रों में यह 1% से कम हो सकती है।"
+  },
+  "pa": {
+   "stem": "ਹਵਾ ਵਿੱਚ ਪਾਣੀ ਦੀ ਭਾਫ਼ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਉਚਾਈ ਨਾਲ ਇਸ ਦੀ ਮਾਤਰਾ ਘਟਦੀ ਹੈ।\n2. ਇਸ ਦੀ ਮਾਤਰਾ ਧਰੁਵਾਂ ਉੱਤੇ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ।\n3. ਇਹ ਧਰਤੀ ਤੋਂ ਨਿਕਲੀ ਗਰਮੀ ਦਾ ਕੁਝ ਹਿੱਸਾ ਸੋਖਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਗਰਮ, ਸਿੱਲ੍ਹੇ ਖੰਡੀ ਇਲਾਕਿਆਂ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ, ਜਿੱਥੇ ਆਇਤਨ ਦਾ ਲਗਭਗ 4% ਤੱਕ ਹੋ ਸਕਦੀ ਹੈ। ਠੰਢੇ ਅਤੇ ਮਾਰੂਥਲੀ ਇਲਾਕਿਆਂ ਵਿੱਚ ਇਹ 1% ਤੋਂ ਘੱਟ ਹੋ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP005-001",
+  "cpId": "UPSC-WGE-CP-005",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Coriolis force, consider the following statements:\n1. It is strongest at the Equator.\n2. It increases as the wind blows faster.\n3. It turns winds to the left in the Northern Hemisphere.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It is zero at the Equator and strongest at the poles. It turns winds to the right in the Northern Hemisphere."
+  },
+  "hi": {
+   "stem": "कोरिऑलिस बल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह भूमध्य रेखा पर सबसे अधिक होता है।\n2. पवन की गति बढ़ने पर यह बढ़ता है।\n3. यह उत्तरी गोलार्ध में पवनों को बाईं ओर मोड़ता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह भूमध्य रेखा पर शून्य और ध्रुवों पर सबसे अधिक होता है। उत्तरी गोलार्ध में यह पवनों को दाईं ओर मोड़ता है।"
+  },
+  "pa": {
+   "stem": "ਕੋਰੀਓਲਿਸ ਬਲ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ।\n2. ਹਵਾ ਦੀ ਗਤੀ ਵਧਣ ਨਾਲ ਇਹ ਵਧਦਾ ਹੈ।\n3. ਇਹ ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਹਵਾਵਾਂ ਨੂੰ ਖੱਬੇ ਪਾਸੇ ਮੋੜਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਭੂ-ਮੱਧ ਰੇਖਾ ਉੱਤੇ ਸਿਫ਼ਰ ਅਤੇ ਧਰੁਵਾਂ ਉੱਤੇ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ। ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਇਹ ਹਵਾਵਾਂ ਨੂੰ ਸੱਜੇ ਪਾਸੇ ਮੋੜਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP005-002",
+  "cpId": "UPSC-WGE-CP-005",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Local wind and where it blows):\n1. Chinook – Rocky Mountains\n2. Mistral – southern France\n3. Harmattan – Argentina\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Harmattan is a dry, dusty wind from the Sahara that blows over West Africa."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (स्थानीय पवन और उसका क्षेत्र):\n1. चिनूक – रॉकी पर्वत\n2. मिस्ट्रल – दक्षिणी फ्रांस\n3. हरमट्टन – अर्जेंटीना\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "हरमट्टन सहारा से पश्चिमी अफ्रीका पर चलने वाली शुष्क, धूल भरी पवन है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸਥਾਨਕ ਹਵਾ ਅਤੇ ਉਸ ਦਾ ਖੇਤਰ):\n1. ਚਿਨੂਕ – ਰੌਕੀ ਪਹਾੜ\n2. ਮਿਸਟਰਲ – ਦੱਖਣੀ ਫ਼ਰਾਂਸ\n3. ਹਰਮੱਟਨ – ਅਰਜਨਟੀਨਾ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਹਰਮੱਟਨ ਸਹਾਰਾ ਤੋਂ ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਉੱਤੇ ਚੱਲਣ ਵਾਲੀ ਖ਼ੁਸ਼ਕ, ਧੂੜ ਭਰੀ ਹਵਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP005-003",
+  "cpId": "UPSC-WGE-CP-005",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to jet streams, consider the following statements:\n1. They are narrow belts of fast wind high in the air.\n2. The westerly jet helps bring winter storms to north-west India.\n3. The westerly jet stays over the Ganga plain through the monsoon.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The westerly jet shifts north of the Himalayas in early summer, and this helps the monsoon to set in."
+  },
+  "hi": {
+   "stem": "जेट धाराओं के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये ऊँचाई पर तेज़ पवनों की सँकरी पट्टियाँ हैं।\n2. पछुआ जेट उत्तर-पश्चिम भारत में शीतकालीन तूफान लाने में मदद करती है।\n3. पछुआ जेट पूरे मानसून में गंगा के मैदान पर बनी रहती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "ग्रीष्म के आरंभ में पछुआ जेट हिमालय के उत्तर में चली जाती है और इससे मानसून आने में मदद मिलती है।"
+  },
+  "pa": {
+   "stem": "ਜੈੱਟ ਧਾਰਾਵਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਉਚਾਈ ਉੱਤੇ ਤੇਜ਼ ਹਵਾਵਾਂ ਦੀਆਂ ਤੰਗ ਪੱਟੀਆਂ ਹਨ।\n2. ਪੱਛਮੀ ਜੈੱਟ ਧਾਰਾ ਉੱਤਰ-ਪੱਛਮੀ ਭਾਰਤ ਵਿੱਚ ਸਰਦੀਆਂ ਦੇ ਤੂਫ਼ਾਨ ਲਿਆਉਣ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ।\n3. ਪੱਛਮੀ ਜੈੱਟ ਧਾਰਾ ਸਾਰੇ ਮਾਨਸੂਨ ਦੌਰਾਨ ਗੰਗਾ ਦੇ ਮੈਦਾਨ ਉੱਤੇ ਬਣੀ ਰਹਿੰਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਗਰਮੀਆਂ ਦੇ ਸ਼ੁਰੂ ਵਿੱਚ ਪੱਛਮੀ ਜੈੱਟ ਧਾਰਾ ਹਿਮਾਲਿਆ ਦੇ ਉੱਤਰ ਵੱਲ ਚਲੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਇਸ ਨਾਲ ਮਾਨਸੂਨ ਆਉਣ ਵਿੱਚ ਮਦਦ ਮਿਲਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP005-004",
+  "cpId": "UPSC-WGE-CP-005",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Trade winds in the Northern Hemisphere blow from the north-east.\nStatement-II: Westerlies blow more strongly in the Southern Hemisphere, where there is little land.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Both are true, but trade winds get their direction from the Coriolis force. Sailors named the southern westerlies the Roaring Forties."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: उत्तरी गोलार्ध में व्यापारिक पवनें उत्तर-पूर्व से चलती हैं।\nकथन-II: पछुआ पवनें दक्षिणी गोलार्ध में अधिक तेज़ चलती हैं, जहाँ स्थल कम है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "दोनों सही हैं, पर व्यापारिक पवनों की दिशा कोरिऑलिस बल से तय होती है। नाविकों ने दक्षिणी पछुआ पवनों को 'गरजता चालीसा' कहा।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਉੱਤਰੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਵਪਾਰਕ ਹਵਾਵਾਂ ਉੱਤਰ-ਪੂਰਬ ਤੋਂ ਚੱਲਦੀਆਂ ਹਨ।\nਬਿਆਨ-II: ਪੱਛਮੀ ਹਵਾਵਾਂ ਦੱਖਣੀ ਅਰਧ-ਗੋਲੇ ਵਿੱਚ ਵੱਧ ਤੇਜ਼ ਚੱਲਦੀਆਂ ਹਨ, ਜਿੱਥੇ ਜ਼ਮੀਨ ਘੱਟ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ ਵਪਾਰਕ ਹਵਾਵਾਂ ਦੀ ਦਿਸ਼ਾ ਕੋਰੀਓਲਿਸ ਬਲ ਨਾਲ ਤੈਅ ਹੁੰਦੀ ਹੈ। ਮਲਾਹਾਂ ਨੇ ਦੱਖਣੀ ਪੱਛਮੀ ਹਵਾਵਾਂ ਨੂੰ 'ਗਰਜਦਾ ਚਾਲੀਆ' (ਰੋਰਿੰਗ ਫ਼ੋਰਟੀਜ਼) ਕਿਹਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP006-001",
+  "cpId": "UPSC-WGE-CP-006",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Ocean current and its type):\n1. Humboldt – cold\n2. Agulhas – cold\n3. Canary – warm\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Agulhas, off south-east Africa, is warm. The Canary, off north-west Africa, is cold."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (महासागरीय धारा और उसका प्रकार):\n1. हम्बोल्ट – ठंडी\n2. अगुलहास – ठंडी\n3. कैनरी – गर्म\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "दक्षिण-पूर्वी अफ्रीका के पास की अगुलहास धारा गर्म है। उत्तर-पश्चिमी अफ्रीका के पास की कैनरी धारा ठंडी है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸਮੁੰਦਰੀ ਧਾਰਾ ਅਤੇ ਉਸ ਦੀ ਕਿਸਮ):\n1. ਹੰਬੋਲਟ – ਠੰਢੀ\n2. ਅਗੁਲਹਾਸ – ਠੰਢੀ\n3. ਕੈਨਰੀ – ਗਰਮ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਦੱਖਣ-ਪੂਰਬੀ ਅਫ਼ਰੀਕਾ ਨੇੜੇ ਦੀ ਅਗੁਲਹਾਸ ਧਾਰਾ ਗਰਮ ਹੈ। ਉੱਤਰ-ਪੱਛਮੀ ਅਫ਼ਰੀਕਾ ਨੇੜੇ ਦੀ ਕੈਨਰੀ ਧਾਰਾ ਠੰਢੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP006-002",
+  "cpId": "UPSC-WGE-CP-006",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Ocean trench and ocean):\n1. Mariana – Pacific\n2. Puerto Rico – Atlantic\n3. Sunda (Java) – Indian\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Challenger Deep in the Mariana Trench is the deepest known point, at nearly 11 km."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (महासागरीय खाई और महासागर):\n1. मारियाना – प्रशांत\n2. प्यूर्टो रिको – अटलांटिक\n3. सुंडा (जावा) – हिंद\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "मारियाना खाई का चैलेंजर डीप लगभग 11 कि.मी. के साथ सबसे गहरा ज्ञात स्थान है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸਮੁੰਦਰੀ ਖਾਈ ਅਤੇ ਮਹਾਂਸਾਗਰ):\n1. ਮਾਰੀਆਨਾ – ਪ੍ਰਸ਼ਾਂਤ\n2. ਪੋਰਟੋ ਰੀਕੋ – ਅਟਲਾਂਟਿਕ\n3. ਸੁੰਡਾ (ਜਾਵਾ) – ਹਿੰਦ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਮਾਰੀਆਨਾ ਖਾਈ ਦਾ ਚੈਲੰਜਰ ਡੀਪ ਲਗਭਗ 11 ਕਿ.ਮੀ. ਨਾਲ ਸਭ ਤੋਂ ਡੂੰਘੀ ਜਾਣੀ-ਪਛਾਣੀ ਥਾਂ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP006-003",
+  "cpId": "UPSC-WGE-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the salinity of seas, consider the following statements:\n1. The Red Sea is very salty because much water evaporates.\n2. The Baltic Sea is saltier than the open ocean.\n3. The Bay of Bengal is less salty than the Arabian Sea.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Many rivers bring fresh water to the Baltic Sea and the Bay of Bengal, and this lowers their salinity."
+  },
+  "hi": {
+   "stem": "समुद्रों की लवणता के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. अधिक वाष्पीकरण के कारण लाल सागर बहुत खारा है।\n2. बाल्टिक सागर खुले महासागर से अधिक खारा है।\n3. बंगाल की खाड़ी अरब सागर से कम खारी है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "बाल्टिक सागर और बंगाल की खाड़ी में अनेक नदियाँ मीठा पानी लाती हैं, जिससे लवणता घटती है।"
+  },
+  "pa": {
+   "stem": "ਸਮੁੰਦਰਾਂ ਦੇ ਖਾਰੇਪਣ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਬਹੁਤ ਪਾਣੀ ਭਾਫ਼ ਬਣਨ ਕਰਕੇ ਲਾਲ ਸਾਗਰ ਬਹੁਤ ਖਾਰਾ ਹੈ।\n2. ਬਾਲਟਿਕ ਸਾਗਰ ਖੁੱਲ੍ਹੇ ਮਹਾਂਸਾਗਰ ਨਾਲੋਂ ਵੱਧ ਖਾਰਾ ਹੈ।\n3. ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਅਰਬ ਸਾਗਰ ਨਾਲੋਂ ਘੱਟ ਖਾਰੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਬਾਲਟਿਕ ਸਾਗਰ ਅਤੇ ਬੰਗਾਲ ਦੀ ਖਾੜੀ ਵਿੱਚ ਕਈ ਦਰਿਆ ਮਿੱਠਾ ਪਾਣੀ ਲਿਆਉਂਦੇ ਹਨ, ਜਿਸ ਨਾਲ ਖਾਰਾਪਣ ਘਟਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP006-004",
+  "cpId": "UPSC-WGE-CP-006",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to tides, consider the following statements:\n1. Spring tides come at full moon and new moon.\n2. The Sun's effect on tides is greater than the Moon's.\n3. At neap tides the Sun, the Moon and the Earth are in a straight line.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Moon is much closer, so its effect is about twice the Sun's. At neap tides the Sun and the Moon pull at right angles."
+  },
+  "hi": {
+   "stem": "ज्वार-भाटा के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. दीर्घ ज्वार पूर्णिमा और अमावस्या को आते हैं।\n2. ज्वार पर सूर्य का प्रभाव चंद्रमा से अधिक होता है।\n3. लघु ज्वार के समय सूर्य, चंद्रमा और पृथ्वी एक सीध में होते हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "चंद्रमा बहुत पास है, इसलिए उसका प्रभाव सूर्य से लगभग दोगुना है। लघु ज्वार में सूर्य और चंद्रमा समकोण पर खींचते हैं।"
+  },
+  "pa": {
+   "stem": "ਜਵਾਰ-ਭਾਟੇ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਵੱਡੇ ਜਵਾਰ-ਭਾਟੇ ਪੂਰਨਮਾਸ਼ੀ ਅਤੇ ਮੱਸਿਆ ਨੂੰ ਆਉਂਦੇ ਹਨ।\n2. ਜਵਾਰ-ਭਾਟੇ ਉੱਤੇ ਸੂਰਜ ਦਾ ਅਸਰ ਚੰਦ ਨਾਲੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ।\n3. ਛੋਟੇ ਜਵਾਰ-ਭਾਟੇ ਵੇਲੇ ਸੂਰਜ, ਚੰਦ ਅਤੇ ਧਰਤੀ ਇੱਕ ਸਿੱਧੀ ਰੇਖਾ ਵਿੱਚ ਹੁੰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਚੰਦ ਬਹੁਤ ਨੇੜੇ ਹੈ, ਇਸ ਲਈ ਉਸ ਦਾ ਅਸਰ ਸੂਰਜ ਨਾਲੋਂ ਲਗਭਗ ਦੁੱਗਣਾ ਹੈ। ਛੋਟੇ ਜਵਾਰ-ਭਾਟੇ ਵਿੱਚ ਸੂਰਜ ਅਤੇ ਚੰਦ ਸਮਕੋਣ ਉੱਤੇ ਖਿੱਚਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP006-005",
+  "cpId": "UPSC-WGE-CP-006",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The sea off Newfoundland became one of the world's great fishing grounds.\nStatement-II: The cold Labrador Current and the warm Gulf Stream meet there and plankton grows well.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Fish feed on plankton. The shallow Grand Banks let sunlight reach deep into the water, and this helps the plankton."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: न्यूफाउंडलैंड के पास का समुद्र विश्व के बड़े मत्स्य क्षेत्रों में रहा है।\nकथन-II: वहाँ ठंडी लैब्राडोर धारा और गर्म गल्फ स्ट्रीम मिलती हैं और प्लवक खूब पनपते हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "मछलियाँ प्लवक खाती हैं। उथले ग्रैंड बैंक में सूर्य का प्रकाश पानी में नीचे तक पहुँचता है, जिससे प्लवक बढ़ते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਨਿਊਫ਼ਾਊਂਡਲੈਂਡ ਨੇੜਲਾ ਸਮੁੰਦਰ ਦੁਨੀਆ ਦੇ ਵੱਡੇ ਮੱਛੀ ਖੇਤਰਾਂ ਵਿੱਚੋਂ ਰਿਹਾ ਹੈ।\nਬਿਆਨ-II: ਉੱਥੇ ਠੰਢੀ ਲੈਬਰਾਡੋਰ ਧਾਰਾ ਅਤੇ ਗਰਮ ਗਲਫ਼ ਸਟ੍ਰੀਮ ਮਿਲਦੀਆਂ ਹਨ ਅਤੇ ਪਲੈਂਕਟਨ ਖ਼ੂਬ ਵਧਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਮੱਛੀਆਂ ਪਲੈਂਕਟਨ ਖਾਂਦੀਆਂ ਹਨ। ਘੱਟ ਡੂੰਘੇ ਗ੍ਰੈਂਡ ਬੈਂਕਸ ਵਿੱਚ ਧੁੱਪ ਪਾਣੀ ਵਿੱਚ ਹੇਠਾਂ ਤੱਕ ਪਹੁੰਚਦੀ ਹੈ, ਜਿਸ ਨਾਲ ਪਲੈਂਕਟਨ ਵਧਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP006-006",
+  "cpId": "UPSC-WGE-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to reef-building corals, consider the following statements:\n1. They grow best where rivers bring a lot of mud.\n2. They need warm, clear and shallow sea water.\n3. They live mostly in the cold seas near the poles.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only"
+   ],
+   "explanation": "Mud blocks light and harms coral. Bleaching happens mainly when the water gets too warm and corals lose the algae that live in them."
+  },
+  "hi": {
+   "stem": "भित्ति बनाने वाले प्रवाल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये वहाँ सबसे अच्छे बढ़ते हैं जहाँ नदियाँ बहुत गाद लाती हैं।\n2. इन्हें गर्म, साफ और उथला समुद्री जल चाहिए।\n3. ये अधिकतर ध्रुवों के पास के ठंडे समुद्रों में रहते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3"
+   ],
+   "explanation": "गाद प्रकाश रोकती है और प्रवाल को हानि पहुँचाती है। विरंजन मुख्यतः पानी अधिक गर्म होने पर होता है, जब प्रवाल अपने भीतर के शैवाल खो देते हैं।"
+  },
+  "pa": {
+   "stem": "ਚੱਟਾਨ ਬਣਾਉਣ ਵਾਲੇ ਮੂੰਗੇ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਉੱਥੇ ਸਭ ਤੋਂ ਚੰਗੇ ਵਧਦੇ ਹਨ ਜਿੱਥੇ ਦਰਿਆ ਬਹੁਤ ਗਾਰ ਲਿਆਉਂਦੇ ਹਨ।\n2. ਇਨ੍ਹਾਂ ਨੂੰ ਗਰਮ, ਸਾਫ਼ ਅਤੇ ਘੱਟ ਡੂੰਘਾ ਸਮੁੰਦਰੀ ਪਾਣੀ ਚਾਹੀਦਾ ਹੈ।\n3. ਇਹ ਬਹੁਤੇ ਧਰੁਵਾਂ ਨੇੜਲੇ ਠੰਢੇ ਸਮੁੰਦਰਾਂ ਵਿੱਚ ਰਹਿੰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਗਾਰ ਰੋਸ਼ਨੀ ਰੋਕਦੀ ਹੈ ਅਤੇ ਮੂੰਗੇ ਨੂੰ ਨੁਕਸਾਨ ਕਰਦੀ ਹੈ। ਮੂੰਗੇ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਪਾਣੀ ਵੱਧ ਗਰਮ ਹੋਣ ਨਾਲ ਚਿੱਟੇ ਹੁੰਦੇ ਹਨ, ਜਦੋਂ ਉਹ ਆਪਣੇ ਅੰਦਰਲੀ ਕਾਈ ਗੁਆ ਦਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP007-001",
+  "cpId": "UPSC-WGE-CP-007",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Mediterranean type of climate, consider the following statements:\n1. Most of its rain falls in summer.\n2. It is found on the western sides of continents.\n3. It suits olives, grapes and citrus fruit.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Summers are dry and rain comes in winter with the westerlies. Central Chile and California also have this climate."
+  },
+  "hi": {
+   "stem": "भूमध्यसागरीय जलवायु के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसमें अधिकांश वर्षा ग्रीष्म में होती है।\n2. यह महाद्वीपों के पश्चिमी भागों में मिलती है।\n3. यह जैतून, अंगूर और खट्टे फलों के अनुकूल है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "ग्रीष्म शुष्क होता है और वर्षा शीत ऋतु में पछुआ पवनों से होती है। मध्य चिली और कैलिफोर्निया में भी यही जलवायु है।"
+  },
+  "pa": {
+   "stem": "ਭੂ-ਮੱਧ ਸਾਗਰੀ ਜਲਵਾਯੂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਵਿੱਚ ਬਹੁਤਾ ਮੀਂਹ ਗਰਮੀਆਂ ਵਿੱਚ ਪੈਂਦਾ ਹੈ।\n2. ਇਹ ਮਹਾਂਦੀਪਾਂ ਦੇ ਪੱਛਮੀ ਪਾਸਿਆਂ ਉੱਤੇ ਮਿਲਦਾ ਹੈ।\n3. ਇਹ ਜ਼ੈਤੂਨ, ਅੰਗੂਰ ਅਤੇ ਖੱਟੇ ਫਲਾਂ ਲਈ ਢੁਕਵਾਂ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਗਰਮੀਆਂ ਖ਼ੁਸ਼ਕ ਹੁੰਦੀਆਂ ਹਨ ਅਤੇ ਮੀਂਹ ਸਰਦੀਆਂ ਵਿੱਚ ਪੱਛਮੀ ਹਵਾਵਾਂ ਨਾਲ ਪੈਂਦਾ ਹੈ। ਕੇਂਦਰੀ ਚਿਲੀ ਅਤੇ ਕੈਲੀਫ਼ੋਰਨੀਆ ਵਿੱਚ ਵੀ ਇਹੀ ਜਲਵਾਯੂ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP007-002",
+  "cpId": "UPSC-WGE-CP-007",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Grassland and country):\n1. Pampas – Argentina\n2. Veld – Australia\n3. Downs – South Africa\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Veld is in South Africa and the Downs are in Australia."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (घास का मैदान और देश):\n1. पम्पास – अर्जेंटीना\n2. वेल्ड – ऑस्ट्रेलिया\n3. डाउन्स – दक्षिण अफ्रीका\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "वेल्ड दक्षिण अफ्रीका में और डाउन्स ऑस्ट्रेलिया में हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਘਾਹ ਦਾ ਮੈਦਾਨ ਅਤੇ ਦੇਸ਼):\n1. ਪੰਪਾਸ – ਅਰਜਨਟੀਨਾ\n2. ਵੈਲਡ – ਆਸਟਰੇਲੀਆ\n3. ਡਾਊਨਜ਼ – ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਵੈਲਡ ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ ਵਿੱਚ ਅਤੇ ਡਾਊਨਜ਼ ਆਸਟਰੇਲੀਆ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP007-003",
+  "cpId": "UPSC-WGE-CP-007",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The soils of tropical rainforests are usually poor in plant food.\nStatement-II: Heavy rain washes the nutrients down, and plants quickly take up what is left.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Most of the nutrients are held in the living plants. When the forest is cut, the soil soon loses its strength."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: उष्णकटिबंधीय वर्षावनों की मिट्टी में प्रायः पोषक तत्व कम होते हैं।\nकथन-II: भारी वर्षा पोषक तत्वों को नीचे बहा ले जाती है और शेष को पौधे जल्दी सोख लेते हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "अधिकांश पोषक तत्व जीवित पौधों में ही रहते हैं। वन कटने पर मिट्टी जल्दी अपनी शक्ति खो देती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਗਰਮ-ਖੰਡੀ ਵਰਖਾ ਜੰਗਲਾਂ ਦੀ ਮਿੱਟੀ ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਪੌਸ਼ਟਿਕ ਤੱਤ ਘੱਟ ਹੁੰਦੇ ਹਨ।\nਬਿਆਨ-II: ਭਾਰੀ ਮੀਂਹ ਪੌਸ਼ਟਿਕ ਤੱਤਾਂ ਨੂੰ ਹੇਠਾਂ ਵਹਾ ਲੈ ਜਾਂਦਾ ਹੈ ਅਤੇ ਬਾਕੀ ਨੂੰ ਬੂਟੇ ਛੇਤੀ ਸੋਖ ਲੈਂਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਬਹੁਤੇ ਪੌਸ਼ਟਿਕ ਤੱਤ ਜਿਊਂਦੇ ਬੂਟਿਆਂ ਵਿੱਚ ਹੀ ਰਹਿੰਦੇ ਹਨ। ਜੰਗਲ ਕੱਟਣ ਉੱਤੇ ਮਿੱਟੀ ਛੇਤੀ ਆਪਣੀ ਤਾਕਤ ਗੁਆ ਦਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP007-004",
+  "cpId": "UPSC-WGE-CP-007",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the deserts of the world, consider the following statements:\n1. The Atacama is on the west coast of South America.\n2. The Gobi is a cold desert.\n3. The cold Benguela Current flows past the Namib.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Cold currents cool the air near the coast, so it holds little moisture and gives little rain."
+  },
+  "hi": {
+   "stem": "विश्व के मरुस्थलों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. अटाकामा दक्षिण अमेरिका के पश्चिमी तट पर है।\n2. गोबी ठंडा मरुस्थल है।\n3. नामिब के पास से ठंडी बेंगुएला धारा बहती है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ठंडी धाराएँ तट के पास की वायु को ठंडा करती हैं, इसलिए उसमें नमी और वर्षा कम होती है।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਦੇ ਮਾਰੂਥਲਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਅਟਾਕਾਮਾ ਦੱਖਣੀ ਅਮਰੀਕਾ ਦੇ ਪੱਛਮੀ ਤੱਟ ਉੱਤੇ ਹੈ।\n2. ਗੋਬੀ ਠੰਢਾ ਮਾਰੂਥਲ ਹੈ।\n3. ਨਾਮਿਬ ਦੇ ਨੇੜਿਓਂ ਠੰਢੀ ਬੈਂਗੁਏਲਾ ਧਾਰਾ ਲੰਘਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਠੰਢੀਆਂ ਧਾਰਾਵਾਂ ਤੱਟ ਨੇੜਲੀ ਹਵਾ ਨੂੰ ਠੰਢਾ ਕਰਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਉਸ ਵਿੱਚ ਨਮੀ ਅਤੇ ਮੀਂਹ ਘੱਟ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP008-001",
+  "cpId": "UPSC-WGE-CP-008",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (River and the sea it flows into):\n1. Danube – Black Sea\n2. Volga – Caspian Sea\n3. Rhine – Mediterranean Sea\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Rhine flows into the North Sea in the Netherlands. The Volga is Europe's longest river."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (नदी और जिस सागर में वह गिरती है):\n1. डेन्यूब – काला सागर\n2. वोल्गा – कैस्पियन सागर\n3. राइन – भूमध्य सागर\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "राइन नीदरलैंड में उत्तरी सागर में गिरती है। वोल्गा यूरोप की सबसे लंबी नदी है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਦਰਿਆ ਅਤੇ ਜਿਸ ਸਾਗਰ ਵਿੱਚ ਉਹ ਡਿੱਗਦਾ ਹੈ):\n1. ਡੈਨਿਊਬ – ਕਾਲਾ ਸਾਗਰ\n2. ਵੋਲਗਾ – ਕੈਸਪੀਅਨ ਸਾਗਰ\n3. ਰਾਈਨ – ਭੂ-ਮੱਧ ਸਾਗਰ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਰਾਈਨ ਨੀਦਰਲੈਂਡ ਵਿੱਚ ਉੱਤਰੀ ਸਾਗਰ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ। ਵੋਲਗਾ ਯੂਰਪ ਦਾ ਸਭ ਤੋਂ ਲੰਮਾ ਦਰਿਆ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP008-002",
+  "cpId": "UPSC-WGE-CP-008",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to Lake Turkana, consider the following statements:\n1. Most of it lies in Kenya.\n2. It is a freshwater lake that drains into the Nile.\n3. The Omo river flows into it.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It is a salty, alkaline lake with no outlet. It is the largest permanent desert lake in the world."
+  },
+  "hi": {
+   "stem": "तुर्काना झील के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसका अधिकांश भाग केन्या में है।\n2. यह मीठे पानी की झील है जिसका पानी नील नदी में जाता है।\n3. ओमो नदी इसमें गिरती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह खारी, क्षारीय झील है जिससे कोई नदी नहीं निकलती। यह विश्व की सबसे बड़ी स्थायी मरुस्थलीय झील है।"
+  },
+  "pa": {
+   "stem": "ਤੁਰਕਾਨਾ ਝੀਲ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦਾ ਬਹੁਤਾ ਹਿੱਸਾ ਕੀਨੀਆ ਵਿੱਚ ਹੈ।\n2. ਇਹ ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਝੀਲ ਹੈ ਜਿਸ ਦਾ ਪਾਣੀ ਨੀਲ ਦਰਿਆ ਵਿੱਚ ਜਾਂਦਾ ਹੈ।\n3. ਓਮੋ ਦਰਿਆ ਇਸ ਵਿੱਚ ਡਿੱਗਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਖਾਰੀ ਝੀਲ ਹੈ ਜਿਸ ਵਿੱਚੋਂ ਕੋਈ ਦਰਿਆ ਨਹੀਂ ਨਿਕਲਦਾ। ਇਹ ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਸਥਾਈ ਮਾਰੂਥਲੀ ਝੀਲ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP008-003",
+  "cpId": "UPSC-WGE-CP-008",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Equator, consider the following statements:\n1. It passes through Indonesia.\n2. The Congo river crosses it twice.\n3. It passes through Lake Tanganyika.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It passes through Lake Victoria. Lake Tanganyika lies wholly south of the Equator."
+  },
+  "hi": {
+   "stem": "भूमध्य रेखा के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह इंडोनेशिया से गुज़रती है।\n2. कांगो नदी इसे दो बार पार करती है।\n3. यह टैंगानिका झील से गुज़रती है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह विक्टोरिया झील से गुज़रती है। टैंगानिका झील पूरी तरह भूमध्य रेखा के दक्षिण में है।"
+  },
+  "pa": {
+   "stem": "ਭੂ-ਮੱਧ ਰੇਖਾ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਇੰਡੋਨੇਸ਼ੀਆ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ।\n2. ਕਾਂਗੋ ਦਰਿਆ ਇਸ ਨੂੰ ਦੋ ਵਾਰ ਪਾਰ ਕਰਦਾ ਹੈ।\n3. ਇਹ ਟਾਂਗਾਨੀਕਾ ਝੀਲ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਵਿਕਟੋਰੀਆ ਝੀਲ ਵਿੱਚੋਂ ਲੰਘਦੀ ਹੈ। ਟਾਂਗਾਨੀਕਾ ਝੀਲ ਪੂਰੀ ਤਰ੍ਹਾਂ ਭੂ-ਮੱਧ ਰੇਖਾ ਦੇ ਦੱਖਣ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP008-004",
+  "cpId": "UPSC-WGE-CP-008",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Andes mountains, consider the following statements:\n1. They pass through Bolivia.\n2. They pass through Paraguay.\n3. Their highest peak is in Peru.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The highest peak, Aconcagua, is in Argentina. The Andes run through seven countries, from Venezuela to Chile and Argentina."
+  },
+  "hi": {
+   "stem": "एंडीज़ पर्वत के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये बोलीविया से गुज़रते हैं।\n2. ये पराग्वे से गुज़रते हैं।\n3. इनकी सबसे ऊँची चोटी पेरू में है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "सबसे ऊँची चोटी अकोंकागुआ अर्जेंटीना में है। एंडीज़ वेनेज़ुएला से चिली और अर्जेंटीना तक सात देशों से गुज़रते हैं।"
+  },
+  "pa": {
+   "stem": "ਐਂਡੀਜ਼ ਪਹਾੜਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਬੋਲੀਵੀਆ ਵਿੱਚੋਂ ਲੰਘਦੇ ਹਨ।\n2. ਇਹ ਪੈਰਾਗੁਏ ਵਿੱਚੋਂ ਲੰਘਦੇ ਹਨ।\n3. ਇਨ੍ਹਾਂ ਦੀ ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਪੇਰੂ ਵਿੱਚ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸਭ ਤੋਂ ਉੱਚੀ ਚੋਟੀ ਅਕੋਂਕਾਗੁਆ ਅਰਜਨਟੀਨਾ ਵਿੱਚ ਹੈ। ਐਂਡੀਜ਼ ਵੈਨੇਜ਼ੁਏਲਾ ਤੋਂ ਚਿਲੀ ਅਤੇ ਅਰਜਨਟੀਨਾ ਤੱਕ ਸੱਤ ਦੇਸ਼ਾਂ ਵਿੱਚੋਂ ਲੰਘਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP008-005",
+  "cpId": "UPSC-WGE-CP-008",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Mountain range and country):\n1. Atlas – Morocco\n2. Drakensberg – South Africa\n3. Appalachians – USA\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Appalachians are old fold mountains with rich coal fields. The Atlas is a young fold range."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (पर्वत श्रेणी और देश):\n1. एटलस – मोरक्को\n2. ड्रेकेन्सबर्ग – दक्षिण अफ्रीका\n3. एपलेशियन – अमेरिका\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "एपलेशियन पुराने वलित पर्वत हैं जहाँ कोयला बहुत है। एटलस नवीन वलित श्रेणी है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਪਹਾੜੀ ਲੜੀ ਅਤੇ ਦੇਸ਼):\n1. ਐਟਲਸ – ਮੋਰੱਕੋ\n2. ਡ੍ਰੇਕਨਜ਼ਬਰਗ – ਦੱਖਣੀ ਅਫ਼ਰੀਕਾ\n3. ਐਪਲੇਸ਼ੀਅਨ – ਅਮਰੀਕਾ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਐਪਲੇਸ਼ੀਅਨ ਪੁਰਾਣੇ ਵਲਦਾਰ ਪਹਾੜ ਹਨ ਜਿੱਥੇ ਕੋਲਾ ਬਹੁਤ ਹੈ। ਐਟਲਸ ਨਵੀਂ ਵਲਦਾਰ ਲੜੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP009-001",
+  "cpId": "UPSC-WGE-CP-009",
+  "format": "ORDER",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Arrange these straits from west to east:\n1. Hormuz\n2. Gibraltar\n3. Malacca\n4. Bosporus\nSelect the correct order.",
+   "options": [
+    "1 → 4 → 2 → 3",
+    "2 → 4 → 1 → 3",
+    "2 → 3 → 1 → 4",
+    "2 → 4 → 3 → 1"
+   ],
+   "explanation": "Gibraltar is between Spain and Morocco, the Bosporus is in Turkey, Hormuz is between Iran and Oman, and Malacca is between Malaysia and Sumatra."
+  },
+  "hi": {
+   "stem": "इन जलडमरूमध्यों को पश्चिम से पूर्व के क्रम में लगाइए:\n1. होर्मुज़\n2. जिब्राल्टर\n3. मलक्का\n4. बोस्पोरस\nसही क्रम चुनिए।",
+   "options": [
+    "1 → 4 → 2 → 3",
+    "2 → 4 → 1 → 3",
+    "2 → 3 → 1 → 4",
+    "2 → 4 → 3 → 1"
+   ],
+   "explanation": "जिब्राल्टर स्पेन और मोरक्को के बीच, बोस्पोरस तुर्की में, होर्मुज़ ईरान और ओमान के बीच तथा मलक्का मलेशिया और सुमात्रा के बीच है।"
+  },
+  "pa": {
+   "stem": "ਇਨ੍ਹਾਂ ਜਲਡਮਰੂਆਂ ਨੂੰ ਪੱਛਮ ਤੋਂ ਪੂਰਬ ਦੇ ਕ੍ਰਮ ਵਿੱਚ ਲਾਓ:\n1. ਹੋਰਮੁਜ਼\n2. ਜਿਬਰਾਲਟਰ\n3. ਮਲੱਕਾ\n4. ਬੋਸਪੋਰਸ\nਸਹੀ ਕ੍ਰਮ ਚੁਣੋ।",
+   "options": [
+    "1 → 4 → 2 → 3",
+    "2 → 4 → 1 → 3",
+    "2 → 3 → 1 → 4",
+    "2 → 4 → 3 → 1"
+   ],
+   "explanation": "ਜਿਬਰਾਲਟਰ ਸਪੇਨ ਅਤੇ ਮੋਰੱਕੋ ਵਿਚਕਾਰ, ਬੋਸਪੋਰਸ ਤੁਰਕੀ ਵਿੱਚ, ਹੋਰਮੁਜ਼ ਈਰਾਨ ਅਤੇ ਓਮਾਨ ਵਿਚਕਾਰ ਅਤੇ ਮਲੱਕਾ ਮਲੇਸ਼ੀਆ ਅਤੇ ਸੁਮਾਤਰਾ ਵਿਚਕਾਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP009-002",
+  "cpId": "UPSC-WGE-CP-009",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Strait and the waters it joins):\n1. Bab-el-Mandeb – Red Sea and Gulf of Aden\n2. Hormuz – Persian Gulf and Gulf of Oman\n3. Bering – Arctic Ocean and Atlantic Ocean\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Bering Strait joins the Arctic Ocean with the Bering Sea, a part of the Pacific. It separates Russia from Alaska."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (जलडमरूमध्य और उससे जुड़े जलक्षेत्र):\n1. बाब-अल-मंदेब – लाल सागर और अदन की खाड़ी\n2. होर्मुज़ – फारस की खाड़ी और ओमान की खाड़ी\n3. बेरिंग – आर्कटिक महासागर और अटलांटिक महासागर\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "बेरिंग जलडमरूमध्य आर्कटिक महासागर को प्रशांत के भाग बेरिंग सागर से जोड़ता है। यह रूस को अलास्का से अलग करता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਜਲਡਮਰੂ ਅਤੇ ਉਸ ਨਾਲ ਜੁੜੇ ਸਮੁੰਦਰ):\n1. ਬਾਬ-ਅਲ-ਮੰਦੇਬ – ਲਾਲ ਸਾਗਰ ਅਤੇ ਅਦਨ ਦੀ ਖਾੜੀ\n2. ਹੋਰਮੁਜ਼ – ਫ਼ਾਰਸ ਦੀ ਖਾੜੀ ਅਤੇ ਓਮਾਨ ਦੀ ਖਾੜੀ\n3. ਬੇਰਿੰਗ – ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ ਅਤੇ ਅਟਲਾਂਟਿਕ ਮਹਾਂਸਾਗਰ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਬੇਰਿੰਗ ਜਲਡਮਰੂ ਆਰਕਟਿਕ ਮਹਾਂਸਾਗਰ ਨੂੰ ਪ੍ਰਸ਼ਾਂਤ ਦੇ ਹਿੱਸੇ ਬੇਰਿੰਗ ਸਾਗਰ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਇਹ ਰੂਸ ਨੂੰ ਅਲਾਸਕਾ ਤੋਂ ਵੱਖ ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP009-003",
+  "cpId": "UPSC-WGE-CP-009",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the shores of the Caspian Sea, consider the following statements:\n1. Kazakhstan has a coast on it.\n2. Uzbekistan has a coast on it.\n3. Georgia has a coast on it.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The five countries on it are Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan. Georgia is on the Black Sea."
+  },
+  "hi": {
+   "stem": "कैस्पियन सागर के तट के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इस पर कज़ाखस्तान का तट है।\n2. इस पर उज़्बेकिस्तान का तट है।\n3. इस पर जॉर्जिया का तट है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "इस पर पाँच देश हैं: रूस, कज़ाखस्तान, तुर्कमेनिस्तान, ईरान और अज़रबैजान। जॉर्जिया काला सागर पर है।"
+  },
+  "pa": {
+   "stem": "ਕੈਸਪੀਅਨ ਸਾਗਰ ਦੇ ਕੰਢਿਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਉੱਤੇ ਕਜ਼ਾਖਸਤਾਨ ਦਾ ਤੱਟ ਹੈ।\n2. ਇਸ ਉੱਤੇ ਉਜ਼ਬੇਕਿਸਤਾਨ ਦਾ ਤੱਟ ਹੈ।\n3. ਇਸ ਉੱਤੇ ਜਾਰਜੀਆ ਦਾ ਤੱਟ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਉੱਤੇ ਪੰਜ ਦੇਸ਼ ਹਨ: ਰੂਸ, ਕਜ਼ਾਖਸਤਾਨ, ਤੁਰਕਮੇਨਿਸਤਾਨ, ਈਰਾਨ ਅਤੇ ਅਜ਼ਰਬਾਈਜਾਨ। ਜਾਰਜੀਆ ਕਾਲੇ ਸਾਗਰ ਉੱਤੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP009-004",
+  "cpId": "UPSC-WGE-CP-009",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the land borders of countries, consider the following statements:\n1. Canada and the USA share the longest border.\n2. Mongolia shares a border with Kazakhstan.\n3. China and Russia each touch 14 countries.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Mongolia touches only Russia and China. A strip of about 40 km separates it from Kazakhstan."
+  },
+  "hi": {
+   "stem": "देशों की स्थलीय सीमाओं के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. सबसे लंबी सीमा कनाडा और अमेरिका के बीच है।\n2. मंगोलिया की सीमा कज़ाखस्तान से लगती है।\n3. चीन और रूस दोनों की सीमा 14-14 देशों से लगती है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "मंगोलिया की सीमा केवल रूस और चीन से लगती है। लगभग 40 कि.मी. की पट्टी उसे कज़ाखस्तान से अलग करती है।"
+  },
+  "pa": {
+   "stem": "ਦੇਸ਼ਾਂ ਦੀਆਂ ਜ਼ਮੀਨੀ ਸਰਹੱਦਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਭ ਤੋਂ ਲੰਮੀ ਸਰਹੱਦ ਕੈਨੇਡਾ ਅਤੇ ਅਮਰੀਕਾ ਵਿਚਕਾਰ ਹੈ।\n2. ਮੰਗੋਲੀਆ ਦੀ ਸਰਹੱਦ ਕਜ਼ਾਖਸਤਾਨ ਨਾਲ ਲੱਗਦੀ ਹੈ।\n3. ਚੀਨ ਅਤੇ ਰੂਸ ਦੋਵਾਂ ਦੀ ਸਰਹੱਦ 14-14 ਦੇਸ਼ਾਂ ਨਾਲ ਲੱਗਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਮੰਗੋਲੀਆ ਦੀ ਸਰਹੱਦ ਸਿਰਫ਼ ਰੂਸ ਅਤੇ ਚੀਨ ਨਾਲ ਲੱਗਦੀ ਹੈ। ਲਗਭਗ 40 ਕਿ.ਮੀ. ਦੀ ਪੱਟੀ ਉਸ ਨੂੰ ਕਜ਼ਾਖਸਤਾਨ ਤੋਂ ਵੱਖ ਕਰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP009-005",
+  "cpId": "UPSC-WGE-CP-009",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Island and the country it belongs to):\n1. Sardinia – Italy\n2. Corsica – France\n3. Crete – Turkey\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Crete is the largest island of Greece. All three are in the Mediterranean Sea."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (द्वीप और उसका देश):\n1. सार्डिनिया – इटली\n2. कोर्सिका – फ्रांस\n3. क्रीट – तुर्की\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "क्रीट यूनान का सबसे बड़ा द्वीप है। तीनों भूमध्य सागर में हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਟਾਪੂ ਅਤੇ ਉਸ ਦਾ ਦੇਸ਼):\n1. ਸਾਰਡੀਨੀਆ – ਇਟਲੀ\n2. ਕੋਰਸਿਕਾ – ਫ਼ਰਾਂਸ\n3. ਕ੍ਰੀਟ – ਤੁਰਕੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕ੍ਰੀਟ ਯੂਨਾਨ ਦਾ ਸਭ ਤੋਂ ਵੱਡਾ ਟਾਪੂ ਹੈ। ਤਿੰਨੇ ਭੂ-ਮੱਧ ਸਾਗਰ ਵਿੱਚ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP009-006",
+  "cpId": "UPSC-WGE-CP-009",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Suez and Panama Canals, consider the following statements:\n1. The Suez Canal has no locks.\n2. The Panama Canal links the Mediterranean and the Red Sea.\n3. The Panama Canal gets its water from Gatun Lake.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "The Panama Canal joins the Atlantic and the Pacific. A drought that lowers Gatun Lake cuts the number of ships that can pass."
+  },
+  "hi": {
+   "stem": "स्वेज़ और पनामा नहरों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. स्वेज़ नहर में जलपाश (लॉक) नहीं हैं।\n2. पनामा नहर भूमध्य सागर और लाल सागर को जोड़ती है।\n3. पनामा नहर को पानी गातुन झील से मिलता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "पनामा नहर अटलांटिक और प्रशांत को जोड़ती है। सूखे से गातुन झील का स्तर घटने पर कम जहाज़ गुज़र पाते हैं।"
+  },
+  "pa": {
+   "stem": "ਸੁਏਜ਼ ਅਤੇ ਪਨਾਮਾ ਨਹਿਰਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸੁਏਜ਼ ਨਹਿਰ ਵਿੱਚ ਪਾਣੀ ਦੇ ਫਾਟਕ (ਲਾਕ) ਨਹੀਂ ਹਨ।\n2. ਪਨਾਮਾ ਨਹਿਰ ਭੂ-ਮੱਧ ਸਾਗਰ ਅਤੇ ਲਾਲ ਸਾਗਰ ਨੂੰ ਜੋੜਦੀ ਹੈ।\n3. ਪਨਾਮਾ ਨਹਿਰ ਨੂੰ ਪਾਣੀ ਗਾਤੁਨ ਝੀਲ ਤੋਂ ਮਿਲਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਪਨਾਮਾ ਨਹਿਰ ਅਟਲਾਂਟਿਕ ਅਤੇ ਪ੍ਰਸ਼ਾਂਤ ਨੂੰ ਜੋੜਦੀ ਹੈ। ਸੋਕੇ ਨਾਲ ਗਾਤੁਨ ਝੀਲ ਦਾ ਪੱਧਰ ਘਟਣ ਉੱਤੇ ਘੱਟ ਜਹਾਜ਼ ਲੰਘ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP010-001",
+  "cpId": "UPSC-WGE-CP-010",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the mining of critical minerals in 2025, consider the following statements:\n1. DR Congo mined the most cobalt.\n2. Indonesia mined the most nickel.\n3. Chile mined the most lithium.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Australia mined the most lithium. Chile leads in copper and China in rare earths."
+  },
+  "hi": {
+   "stem": "2025 में महत्वपूर्ण खनिजों के खनन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. सबसे अधिक कोबाल्ट डीआर कांगो में निकाला गया।\n2. सबसे अधिक निकेल इंडोनेशिया में निकाला गया।\n3. सबसे अधिक लिथियम चिली में निकाला गया।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "सबसे अधिक लिथियम ऑस्ट्रेलिया में निकाला गया। ताँबे में चिली और दुर्लभ मृदा तत्वों में चीन आगे है।"
+  },
+  "pa": {
+   "stem": "2025 ਵਿੱਚ ਅਹਿਮ ਖਣਿਜਾਂ ਦੀ ਖੁਦਾਈ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਭ ਤੋਂ ਵੱਧ ਕੋਬਾਲਟ ਡੀ.ਆਰ. ਕਾਂਗੋ ਵਿੱਚ ਕੱਢਿਆ ਗਿਆ।\n2. ਸਭ ਤੋਂ ਵੱਧ ਨਿਕਲ ਇੰਡੋਨੇਸ਼ੀਆ ਵਿੱਚ ਕੱਢਿਆ ਗਿਆ।\n3. ਸਭ ਤੋਂ ਵੱਧ ਲਿਥੀਅਮ ਚਿਲੀ ਵਿੱਚ ਕੱਢਿਆ ਗਿਆ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਸਭ ਤੋਂ ਵੱਧ ਲਿਥੀਅਮ ਆਸਟਰੇਲੀਆ ਵਿੱਚ ਕੱਢਿਆ ਗਿਆ। ਤਾਂਬੇ ਵਿੱਚ ਚਿਲੀ ਅਤੇ ਦੁਰਲੱਭ ਧਾਤਾਂ (ਰੇਅਰ ਅਰਥ) ਵਿੱਚ ਚੀਨ ਮੋਹਰੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP010-002",
+  "cpId": "UPSC-WGE-CP-010",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Industrial region and country):\n1. Lorraine – Spain\n2. Ruhr – Poland\n3. Lancashire – United Kingdom\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Lorraine is an iron-ore area of France. The Ruhr is a coal and steel area of Germany. Lancashire was known for cotton textiles."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (औद्योगिक क्षेत्र और देश):\n1. लॉरेन – स्पेन\n2. रूर – पोलैंड\n3. लंकाशायर – यूनाइटेड किंगडम\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "लॉरेन फ्रांस का लौह अयस्क क्षेत्र है। रूर जर्मनी का कोयला और इस्पात क्षेत्र है। लंकाशायर सूती वस्त्र के लिए प्रसिद्ध था।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਉਦਯੋਗਿਕ ਖੇਤਰ ਅਤੇ ਦੇਸ਼):\n1. ਲੋਰੇਨ – ਸਪੇਨ\n2. ਰੂਰ – ਪੋਲੈਂਡ\n3. ਲੰਕਾਸ਼ਾਇਰ – ਯੂਨਾਈਟਿਡ ਕਿੰਗਡਮ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਲੋਰੇਨ ਫ਼ਰਾਂਸ ਦਾ ਕੱਚੇ ਲੋਹੇ ਦਾ ਖੇਤਰ ਹੈ। ਰੂਰ ਜਰਮਨੀ ਦਾ ਕੋਲੇ ਅਤੇ ਇਸਪਾਤ ਦਾ ਖੇਤਰ ਹੈ। ਲੰਕਾਸ਼ਾਇਰ ਸੂਤੀ ਕੱਪੜੇ ਲਈ ਮਸ਼ਹੂਰ ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP010-003",
+  "cpId": "UPSC-WGE-CP-010",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Name of shifting cultivation and country):\n1. Ladang – Indonesia\n2. Milpa – Mexico\n3. Roca – Sri Lanka\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Roca is the name used in Brazil. In Sri Lanka it is called chena."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (स्थानांतरी कृषि का नाम और देश):\n1. लदांग – इंडोनेशिया\n2. मिल्पा – मेक्सिको\n3. रोका – श्रीलंका\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "रोका नाम ब्राज़ील में प्रचलित है। श्रीलंका में इसे चेना कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਥਾਂ ਬਦਲ ਕੇ ਕੀਤੀ ਖੇਤੀ ਦਾ ਨਾਂ ਅਤੇ ਦੇਸ਼):\n1. ਲਾਦਾਂਗ – ਇੰਡੋਨੇਸ਼ੀਆ\n2. ਮਿਲਪਾ – ਮੈਕਸੀਕੋ\n3. ਰੋਕਾ – ਸ੍ਰੀਲੰਕਾ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਰੋਕਾ ਨਾਂ ਬ੍ਰਾਜ਼ੀਲ ਵਿੱਚ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। ਸ੍ਰੀਲੰਕਾ ਵਿੱਚ ਇਸ ਨੂੰ ਚੇਨਾ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-WGE-CP010-004",
+  "cpId": "UPSC-WGE-CP-010",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to plantation crops of the world, consider the following statements:\n1. Brazil grows the most coffee.\n2. Côte d'Ivoire grows the most cocoa.\n3. India grows the most natural rubber.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Thailand grows the most natural rubber, followed by Indonesia. Ghana is another large grower of cocoa."
+  },
+  "hi": {
+   "stem": "विश्व की बागानी फसलों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. सबसे अधिक कॉफी ब्राज़ील में होती है।\n2. सबसे अधिक कोको कोट डी'आइवर में होता है।\n3. सबसे अधिक प्राकृतिक रबड़ भारत में होता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "सबसे अधिक प्राकृतिक रबड़ थाईलैंड में और उसके बाद इंडोनेशिया में होता है। घाना भी कोको का बड़ा उत्पादक है।"
+  },
+  "pa": {
+   "stem": "ਦੁਨੀਆ ਦੀਆਂ ਬਾਗਾਨੀ ਫ਼ਸਲਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਭ ਤੋਂ ਵੱਧ ਕੌਫ਼ੀ ਬ੍ਰਾਜ਼ੀਲ ਵਿੱਚ ਹੁੰਦੀ ਹੈ।\n2. ਸਭ ਤੋਂ ਵੱਧ ਕੋਕੋ ਕੋਟ ਡੀ'ਆਈਵਰ (ਆਈਵਰੀ ਕੋਸਟ) ਵਿੱਚ ਹੁੰਦਾ ਹੈ।\n3. ਸਭ ਤੋਂ ਵੱਧ ਕੁਦਰਤੀ ਰਬੜ ਭਾਰਤ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਸਭ ਤੋਂ ਵੱਧ ਕੁਦਰਤੀ ਰਬੜ ਥਾਈਲੈਂਡ ਵਿੱਚ ਅਤੇ ਉਸ ਤੋਂ ਬਾਅਦ ਇੰਡੋਨੇਸ਼ੀਆ ਵਿੱਚ ਹੁੰਦਾ ਹੈ। ਘਾਨਾ ਵੀ ਕੋਕੋ ਦਾ ਵੱਡਾ ਉਤਪਾਦਕ ਹੈ।"
+  }
+ }
+]
