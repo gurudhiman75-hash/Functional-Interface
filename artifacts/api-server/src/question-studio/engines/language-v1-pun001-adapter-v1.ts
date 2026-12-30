@@ -16,7 +16,7 @@ import { CP006_FAMILIES, getCP006BreadthReport } from "../../punjabi-v1/packages
 import { CP007_FAMILIES, cp007PairRanks, getCP007BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP007";
 import { CP008_FAMILIES, getCP008BreadthReport, affixRank } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP008";
 import { CP009_FAMILIES, getCP009BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP009";
-import { CP010_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP010";
+import { CP010_FAMILIES, getCP010BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP010";
 import { CP011_FAMILIES, getCP011BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP011";
 import { CP012_FAMILIES, getCP012BreadthReport } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP012";
 import { CP013_FAMILIES } from "../../punjabi-v1/packages/PUN-001/checkpoints/CP013";
@@ -92,10 +92,11 @@ const spelling = getCP002BreadthReport();
 const modifiers = getCP005BreadthReport();
 const verbs = getCP006BreadthReport();
 const relations = getCP007BreadthReport();
+const phrases = getCP010BreadthReport();
 const vocabulary = getCP009BreadthReport();
 const affixes = getCP008BreadthReport();
-const FIXED_AUTHORITIES = vocabulary.totalAtomicAuthorities - 268 + affixes.totalAtomicAuthorities - 503 + relations.totalAtomicAuthorities - 197 + 3024 - 331 + verbs.totalAtomicAuthorities - 375 - 261 + modifiers.totalAtomicAuthorities + contextCount;
-const FIXED_CAPACITY = vocabulary.totalSemanticCapacity - 66463 + affixes.totalSemanticCapacity - 38927 + relations.totalSemanticCapacity - 6459 + 9755410957 - 1462 + verbs.totalSemanticCapacity - 9731687658 - 100333 + modifiers.totalSemanticCapacity + contextCapacity;
+const FIXED_AUTHORITIES = phrases.totalAtomicAuthorities - 177 + vocabulary.totalAtomicAuthorities - 268 + affixes.totalAtomicAuthorities - 503 + relations.totalAtomicAuthorities - 197 + 3024 - 331 + verbs.totalAtomicAuthorities - 375 - 261 + modifiers.totalAtomicAuthorities + contextCount;
+const FIXED_CAPACITY = phrases.totalSemanticCapacity - 25293 + vocabulary.totalSemanticCapacity - 66463 + affixes.totalSemanticCapacity - 38927 + relations.totalSemanticCapacity - 6459 + 9755410957 - 1462 + verbs.totalSemanticCapacity - 9731687658 - 100333 + modifiers.totalSemanticCapacity + contextCapacity;
 const finiteSelectors = new Set<string>([
   ...CP015_BATCH_LIMITS.keys(), ...CP016_BATCH_LIMITS.keys(), ...CP017_BATCH_LIMITS.keys(), ...CP018_BATCH_LIMITS.keys(), ...CP019_BATCH_LIMITS.keys(), ...capacities.keys(),
 ]);
@@ -426,8 +427,8 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
       let question = family.generate(generationSeed, difficulty);
       const selector = cp.cpId + "-" + family.familyId;
       const limit = batchLimits.get(selector);
-      if (cp.cpId === "PUN-001-CP008" || cp.cpId === "PUN-001-CP009") {
-        const vocab = cp.cpId === "PUN-001-CP009";
+      if (cp.cpId === "PUN-001-CP008" || cp.cpId === "PUN-001-CP009" || cp.cpId === "PUN-001-CP010") {
+        const poolReport = cp.cpId === "PUN-001-CP010" ? phrases : cp.cpId === "PUN-001-CP009" ? vocabulary : affixes;
         const mixed=requestedDifficulty==="Mixed" && !!selection.cpId && !selection.familyId;
         const pool=selection.familyId?[family]:cp.families.filter(f=>mixed||f.targetDifficulties.includes(difficulty));
         const order=pool.map((_,i)=>at(pool,pool.indexOf(family)+i));
@@ -436,13 +437,13 @@ export const languageV1Pun001QuestionStudioAdapterV1: QuestionStudioEngineAdapte
         for(const candidate of order){
           const id=candidate.familyId;
           const slot=cp.cpId+"-"+id;
-          const size=(vocab?vocabulary:affixes).capacities[id] ?? extraLimits.get(cp.cpId+"-"+id)!;
+          const size=poolReport.capacities[id] ?? extraLimits.get(cp.cpId+"-"+id)!;
           const start=stableSeed(baseSeed+":"+cp.cpId+":"+id)-1;
           const level=candidate.targetDifficulties[0]!;
           let offset=rankCursors.get(slot)??0;
           while(offset<size){
-            // 1009 is prime and coprime to each CP009 capacity, including F09.
-            const rank=vocab ? 1+(start+offset++*1009)%size : affixRank(id,size,start,offset++);
+            // 1009 is prime and coprime to each CP009 and CP010 capacity, including F09.
+            const rank=poolReport!==affixes ? 1+(start+offset++*1009)%size : affixRank(id,size,start,offset++);
             rankCursors.set(slot,offset);
             const draw=candidate.generate(rank,level);
             const key=punKey(draw.stem,draw.options,draw.id,draw.correctIndex);
