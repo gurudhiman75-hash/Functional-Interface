@@ -1,0 +1,2703 @@
+[
+ {
+  "questionId": "UPSC-ECO-CP001-001",
+  "cpId": "UPSC-ECO-CP-001",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the potential output of an economy, consider the following statements:\n1. It is the output possible without pushing up inflation.\n2. A positive output gap means many factories are idle.\n3. The output gap is usually negative in a recession.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The output gap is actual output minus potential output. When it is positive, demand is running ahead of capacity and prices tend to rise."
+  },
+  "hi": {
+   "stem": "अर्थव्यवस्था के संभावित उत्पादन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह वह उत्पादन है जो महँगाई बढ़ाए बिना संभव है।\n2. धनात्मक उत्पादन अंतराल का अर्थ है कि कई कारखाने बेकार पड़े हैं।\n3. मंदी में उत्पादन अंतराल प्रायः ऋणात्मक होता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "उत्पादन अंतराल = वास्तविक उत्पादन − संभावित उत्पादन। धनात्मक होने पर माँग क्षमता से आगे होती है और दाम बढ़ने लगते हैं।"
+  },
+  "pa": {
+   "stem": "ਆਰਥਿਕਤਾ ਦੇ ਸੰਭਾਵੀ ਉਤਪਾਦਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਉਹ ਉਤਪਾਦਨ ਹੈ ਜੋ ਮਹਿੰਗਾਈ ਵਧਾਏ ਬਿਨਾਂ ਸੰਭਵ ਹੈ।\n2. ਧਨਾਤਮਕ ਉਤਪਾਦਨ ਅੰਤਰ ਦਾ ਅਰਥ ਹੈ ਕਿ ਕਈ ਕਾਰਖ਼ਾਨੇ ਵਿਹਲੇ ਪਏ ਹਨ।\n3. ਮੰਦੀ ਵਿੱਚ ਉਤਪਾਦਨ ਅੰਤਰ ਆਮ ਤੌਰ ਉੱਤੇ ਰਿਣਾਤਮਕ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਉਤਪਾਦਨ ਅੰਤਰ = ਅਸਲ ਉਤਪਾਦਨ − ਸੰਭਾਵੀ ਉਤਪਾਦਨ। ਧਨਾਤਮਕ ਹੋਣ ਉੱਤੇ ਮੰਗ ਸਮਰੱਥਾ ਤੋਂ ਅੱਗੇ ਹੁੰਦੀ ਹੈ ਅਤੇ ਕੀਮਤਾਂ ਵਧਣ ਲੱਗਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP001-002",
+  "cpId": "UPSC-ECO-CP-001",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the incremental capital-output ratio (ICOR), consider the following statements:\n1. It shows how much extra capital is needed for one more unit of output.\n2. A higher ICOR means that capital is used more efficiently.\n3. With an ICOR of 5, investment of 35% of GDP can give growth of about 7%.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Growth is roughly the investment rate divided by the ICOR: 35 ÷ 5 = 7. A lower ICOR means better use of capital."
+  },
+  "hi": {
+   "stem": "वृद्धिशील पूँजी-उत्पादन अनुपात (ICOR) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह बताता है कि एक अतिरिक्त इकाई उत्पादन के लिए कितनी अतिरिक्त पूँजी चाहिए।\n2. अधिक ICOR का अर्थ है कि पूँजी का उपयोग अधिक कुशल है।\n3. ICOR 5 होने पर GDP के 35% निवेश से लगभग 7% वृद्धि हो सकती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "वृद्धि लगभग निवेश दर ÷ ICOR होती है: 35 ÷ 5 = 7। कम ICOR का अर्थ पूँजी का बेहतर उपयोग है।"
+  },
+  "pa": {
+   "stem": "ਵਾਧੂ ਪੂੰਜੀ-ਉਤਪਾਦਨ ਅਨੁਪਾਤ (ICOR) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਦੱਸਦਾ ਹੈ ਕਿ ਇੱਕ ਹੋਰ ਇਕਾਈ ਉਤਪਾਦਨ ਲਈ ਕਿੰਨੀ ਵਾਧੂ ਪੂੰਜੀ ਚਾਹੀਦੀ ਹੈ।\n2. ਵੱਧ ICOR ਦਾ ਅਰਥ ਹੈ ਕਿ ਪੂੰਜੀ ਦੀ ਵਰਤੋਂ ਵੱਧ ਕੁਸ਼ਲ ਹੈ।\n3. ICOR 5 ਹੋਣ ਉੱਤੇ GDP ਦੇ 35% ਨਿਵੇਸ਼ ਨਾਲ ਲਗਭਗ 7% ਵਾਧਾ ਹੋ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਵਾਧਾ ਲਗਭਗ ਨਿਵੇਸ਼ ਦਰ ÷ ICOR ਹੁੰਦਾ ਹੈ: 35 ÷ 5 = 7। ਘੱਟ ICOR ਦਾ ਅਰਥ ਪੂੰਜੀ ਦੀ ਬਿਹਤਰ ਵਰਤੋਂ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP001-003",
+  "cpId": "UPSC-ECO-CP-001",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Some countries stay at the middle-income level for decades.\nStatement-II: Their wages become too high for cheap goods, but their skills are not enough for advanced goods.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "This is called the middle-income trap. South Korea is often given as a country that escaped it through education and technology."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: कुछ देश दशकों तक मध्यम आय स्तर पर ही रह जाते हैं।\nकथन-II: सस्ते माल के लिए उनकी मज़दूरी अधिक हो जाती है, पर उन्नत माल के लिए कौशल पर्याप्त नहीं होता।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "इसे मध्यम आय जाल कहते हैं। शिक्षा और तकनीक से इससे निकलने वाले देश का उदाहरण दक्षिण कोरिया है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਕੁਝ ਦੇਸ਼ ਦਹਾਕਿਆਂ ਤੱਕ ਦਰਮਿਆਨੀ ਆਮਦਨ ਦੇ ਪੱਧਰ ਉੱਤੇ ਹੀ ਰਹਿ ਜਾਂਦੇ ਹਨ।\nਬਿਆਨ-II: ਸਸਤੇ ਮਾਲ ਲਈ ਉਨ੍ਹਾਂ ਦੀ ਮਜ਼ਦੂਰੀ ਵੱਧ ਹੋ ਜਾਂਦੀ ਹੈ, ਪਰ ਉੱਨਤ ਮਾਲ ਲਈ ਹੁਨਰ ਕਾਫ਼ੀ ਨਹੀਂ ਹੁੰਦਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਦਰਮਿਆਨੀ ਆਮਦਨ ਦਾ ਜਾਲ ਕਹਿੰਦੇ ਹਨ। ਸਿੱਖਿਆ ਅਤੇ ਤਕਨੀਕ ਨਾਲ ਇਸ ਵਿੱਚੋਂ ਨਿਕਲਣ ਵਾਲੇ ਦੇਸ਼ ਦੀ ਉਦਾਹਰਨ ਦੱਖਣੀ ਕੋਰੀਆ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP001-004",
+  "cpId": "UPSC-ECO-CP-001",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the measurement of GDP, consider the following statements:\n1. GDP equals GVA at basic prices plus product taxes minus product subsidies.\n2. Money sent home by Indians working abroad is counted in India's GDP.\n3. Double deflation adjusts the prices of output and of inputs separately.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "GDP counts what is produced inside the country. Remittances are transfers and are shown in the balance of payments."
+  },
+  "hi": {
+   "stem": "GDP के मापन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. GDP = मूल कीमतों पर GVA + उत्पाद कर − उत्पाद सब्सिडी।\n2. विदेश में काम करने वाले भारतीयों का भेजा धन भारत की GDP में गिना जाता है।\n3. दोहरी अपस्फीति में उत्पादन और आगत की कीमतों का समायोजन अलग-अलग होता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "GDP देश के भीतर हुए उत्पादन को गिनती है। भेजा गया धन अंतरण है और भुगतान संतुलन में दिखता है।"
+  },
+  "pa": {
+   "stem": "GDP ਦੇ ਮਾਪ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. GDP = ਮੂਲ ਕੀਮਤਾਂ ਉੱਤੇ GVA + ਉਤਪਾਦ ਟੈਕਸ − ਉਤਪਾਦ ਸਬਸਿਡੀ।\n2. ਵਿਦੇਸ਼ਾਂ ਵਿੱਚ ਕੰਮ ਕਰਦੇ ਭਾਰਤੀਆਂ ਦਾ ਭੇਜਿਆ ਪੈਸਾ ਭਾਰਤ ਦੀ GDP ਵਿੱਚ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।\n3. ਦੋਹਰੀ ਡਿਫਲੇਸ਼ਨ ਵਿੱਚ ਉਤਪਾਦਨ ਅਤੇ ਕੱਚੇ ਮਾਲ ਦੀਆਂ ਕੀਮਤਾਂ ਦਾ ਮੇਲ ਵੱਖ-ਵੱਖ ਕੀਤਾ ਜਾਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "GDP ਦੇਸ਼ ਦੇ ਅੰਦਰ ਹੋਏ ਉਤਪਾਦਨ ਨੂੰ ਗਿਣਦੀ ਹੈ। ਭੇਜਿਆ ਪੈਸਾ ਇੱਕ ਤਬਾਦਲਾ ਹੈ ਅਤੇ ਭੁਗਤਾਨ ਸੰਤੁਲਨ ਵਿੱਚ ਦਿਸਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP001-005",
+  "cpId": "UPSC-ECO-CP-001",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Indian index or series and its present base year):\n1. GDP – 2022-23\n2. Consumer Price Index – 2024\n3. Index of Industrial Production – 2022-23\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "All three were revised in 2026. The earlier base years were 2011-12 for GDP and industrial production, and 2012 for consumer prices."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (भारतीय सूचकांक या शृंखला और उसका वर्तमान आधार वर्ष):\n1. GDP – 2022-23\n2. उपभोक्ता मूल्य सूचकांक – 2024\n3. औद्योगिक उत्पादन सूचकांक – 2022-23\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "तीनों का संशोधन 2026 में हुआ। पहले GDP और औद्योगिक उत्पादन का आधार वर्ष 2011-12 और उपभोक्ता मूल्य का 2012 था।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਭਾਰਤੀ ਸੂਚਕ ਅੰਕ ਜਾਂ ਲੜੀ ਅਤੇ ਉਸ ਦਾ ਮੌਜੂਦਾ ਆਧਾਰ ਸਾਲ):\n1. GDP – 2022-23\n2. ਖਪਤਕਾਰ ਕੀਮਤ ਸੂਚਕ ਅੰਕ – 2024\n3. ਉਦਯੋਗਿਕ ਉਤਪਾਦਨ ਸੂਚਕ ਅੰਕ – 2022-23\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਤਿੰਨਾਂ ਦੀ ਸੋਧ 2026 ਵਿੱਚ ਹੋਈ। ਪਹਿਲਾਂ GDP ਅਤੇ ਉਦਯੋਗਿਕ ਉਤਪਾਦਨ ਦਾ ਆਧਾਰ ਸਾਲ 2011-12 ਅਤੇ ਖਪਤਕਾਰ ਕੀਮਤਾਂ ਦਾ 2012 ਸੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP002-001",
+  "cpId": "UPSC-ECO-CP-002",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to a liquidity trap, consider the following statements:\n1. Interest rates are already very low.\n2. People rush to put their cash into bonds.\n3. Adding more money does little to raise spending.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "People hold on to cash because they expect rates to rise and bond prices to fall. Keynes linked this idea with a deep slump."
+  },
+  "hi": {
+   "stem": "तरलता जाल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ब्याज दरें पहले से बहुत कम होती हैं।\n2. लोग अपनी नकदी तेज़ी से बॉन्ड में लगाते हैं।\n3. और मुद्रा डालने से खर्च बहुत कम बढ़ता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "लोग नकदी रखते हैं, क्योंकि उन्हें दरें बढ़ने और बॉन्ड के दाम गिरने की आशा होती है। कीन्स ने इसे गहरी मंदी से जोड़ा।"
+  },
+  "pa": {
+   "stem": "ਤਰਲਤਾ ਜਾਲ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਵਿਆਜ ਦਰਾਂ ਪਹਿਲਾਂ ਹੀ ਬਹੁਤ ਘੱਟ ਹੁੰਦੀਆਂ ਹਨ।\n2. ਲੋਕ ਆਪਣੀ ਨਕਦੀ ਤੇਜ਼ੀ ਨਾਲ ਬਾਂਡਾਂ ਵਿੱਚ ਲਾਉਂਦੇ ਹਨ।\n3. ਹੋਰ ਪੈਸਾ ਪਾਉਣ ਨਾਲ ਖ਼ਰਚ ਬਹੁਤ ਘੱਟ ਵਧਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਲੋਕ ਨਕਦੀ ਕੋਲ ਰੱਖਦੇ ਹਨ, ਕਿਉਂਕਿ ਉਨ੍ਹਾਂ ਨੂੰ ਦਰਾਂ ਵਧਣ ਅਤੇ ਬਾਂਡਾਂ ਦੀ ਕੀਮਤ ਡਿੱਗਣ ਦੀ ਆਸ ਹੁੰਦੀ ਹੈ। ਕੇਨਜ਼ ਨੇ ਇਸ ਨੂੰ ਡੂੰਘੀ ਮੰਦੀ ਨਾਲ ਜੋੜਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP002-002",
+  "cpId": "UPSC-ECO-CP-002",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to inflation that is higher than expected, consider the following statements:\n1. People with fixed-rate loans gain from it.\n2. People living on a fixed pension gain from it.\n3. People who lent money at a fixed rate gain from it.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Borrowers repay in money that buys less than before. The real interest rate is roughly the stated rate minus inflation."
+  },
+  "hi": {
+   "stem": "अनुमान से अधिक महँगाई के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. निश्चित दर पर ऋण लेने वालों को इससे लाभ होता है।\n2. निश्चित पेंशन पर रहने वालों को इससे लाभ होता है।\n3. निश्चित दर पर ऋण देने वालों को इससे लाभ होता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ऋण लेने वाले ऐसी मुद्रा में लौटाते हैं जिसकी क्रय शक्ति घट चुकी है। वास्तविक ब्याज दर लगभग घोषित दर − महँगाई दर होती है।"
+  },
+  "pa": {
+   "stem": "ਅਨੁਮਾਨ ਤੋਂ ਵੱਧ ਮਹਿੰਗਾਈ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਪੱਕੀ ਦਰ ਉੱਤੇ ਕਰਜ਼ਾ ਲੈਣ ਵਾਲਿਆਂ ਨੂੰ ਇਸ ਨਾਲ ਲਾਭ ਹੁੰਦਾ ਹੈ।\n2. ਪੱਕੀ ਪੈਨਸ਼ਨ ਉੱਤੇ ਰਹਿਣ ਵਾਲਿਆਂ ਨੂੰ ਇਸ ਨਾਲ ਲਾਭ ਹੁੰਦਾ ਹੈ।\n3. ਪੱਕੀ ਦਰ ਉੱਤੇ ਕਰਜ਼ਾ ਦੇਣ ਵਾਲਿਆਂ ਨੂੰ ਇਸ ਨਾਲ ਲਾਭ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਰਜ਼ਾ ਲੈਣ ਵਾਲੇ ਅਜਿਹੇ ਪੈਸੇ ਵਿੱਚ ਮੋੜਦੇ ਹਨ ਜਿਸ ਦੀ ਖ਼ਰੀਦ ਸ਼ਕਤੀ ਘਟ ਚੁੱਕੀ ਹੈ। ਅਸਲ ਵਿਆਜ ਦਰ ਲਗਭਗ ਐਲਾਨੀ ਦਰ − ਮਹਿੰਗਾਈ ਦਰ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP003-001",
+  "cpId": "UPSC-ECO-CP-003",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the RBI's interest rate corridor, consider the following statements:\n1. The Standing Deposit Facility rate is its floor.\n2. Under the Standing Deposit Facility, the RBI gives no securities to banks.\n3. The Marginal Standing Facility rate is lower than the repo rate.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "The Marginal Standing Facility rate is the ceiling, and the repo rate lies in between. The overnight call money rate is meant to stay within the corridor."
+  },
+  "hi": {
+   "stem": "RBI के ब्याज दर गलियारे के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. स्थायी जमा सुविधा (SDF) दर इसकी निचली सीमा है।\n2. स्थायी जमा सुविधा में RBI बैंकों को कोई प्रतिभूति नहीं देता।\n3. सीमांत स्थायी सुविधा (MSF) दर रेपो दर से कम होती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "MSF दर ऊपरी सीमा है और रेपो दर बीच में रहती है। एक रात की मुद्रा दर को इसी गलियारे में रखने का प्रयास होता है।"
+  },
+  "pa": {
+   "stem": "RBI ਦੇ ਵਿਆਜ ਦਰ ਲਾਂਘੇ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਥਾਈ ਜਮ੍ਹਾਂ ਸਹੂਲਤ (SDF) ਦੀ ਦਰ ਇਸ ਦੀ ਹੇਠਲੀ ਹੱਦ ਹੈ।\n2. ਸਥਾਈ ਜਮ੍ਹਾਂ ਸਹੂਲਤ ਵਿੱਚ RBI ਬੈਂਕਾਂ ਨੂੰ ਕੋਈ ਪ੍ਰਤੀਭੂਤੀ ਨਹੀਂ ਦਿੰਦਾ।\n3. ਸੀਮਾਂਤ ਸਥਾਈ ਸਹੂਲਤ (MSF) ਦੀ ਦਰ ਰੈਪੋ ਦਰ ਤੋਂ ਘੱਟ ਹੁੰਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "MSF ਦਰ ਉੱਪਰਲੀ ਹੱਦ ਹੈ ਅਤੇ ਰੈਪੋ ਦਰ ਵਿਚਕਾਰ ਰਹਿੰਦੀ ਹੈ। ਇੱਕ ਰਾਤ ਦੇ ਕਰਜ਼ੇ ਦੀ ਦਰ ਨੂੰ ਇਸੇ ਲਾਂਘੇ ਵਿੱਚ ਰੱਖਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP003-002",
+  "cpId": "UPSC-ECO-CP-003",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to steps that add rupees to the banking system, consider the following statements:\n1. The RBI buying government bonds adds rupees.\n2. The RBI raising the Cash Reserve Ratio adds rupees.\n3. The RBI selling dollars adds rupees.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "When the RBI buys anything it pays in rupees. When it sells dollars, banks pay rupees to it, so rupees go out of the system."
+  },
+  "hi": {
+   "stem": "बैंकिंग प्रणाली में रुपये बढ़ाने वाले कदमों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. RBI द्वारा सरकारी बॉन्ड खरीदने से रुपये बढ़ते हैं।\n2. RBI द्वारा नकद आरक्षित अनुपात (CRR) बढ़ाने से रुपये बढ़ते हैं।\n3. RBI द्वारा डॉलर बेचने से रुपये बढ़ते हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "RBI कुछ भी खरीदे तो भुगतान रुपये में करता है। डॉलर बेचने पर बैंक उसे रुपये देते हैं, इसलिए प्रणाली से रुपये घटते हैं।"
+  },
+  "pa": {
+   "stem": "ਬੈਂਕਿੰਗ ਪ੍ਰਣਾਲੀ ਵਿੱਚ ਰੁਪਏ ਵਧਾਉਣ ਵਾਲੇ ਕਦਮਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. RBI ਵੱਲੋਂ ਸਰਕਾਰੀ ਬਾਂਡ ਖ਼ਰੀਦਣ ਨਾਲ ਰੁਪਏ ਵਧਦੇ ਹਨ।\n2. RBI ਵੱਲੋਂ ਨਕਦ ਰਾਖਵਾਂ ਅਨੁਪਾਤ (CRR) ਵਧਾਉਣ ਨਾਲ ਰੁਪਏ ਵਧਦੇ ਹਨ।\n3. RBI ਵੱਲੋਂ ਡਾਲਰ ਵੇਚਣ ਨਾਲ ਰੁਪਏ ਵਧਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "RBI ਕੁਝ ਵੀ ਖ਼ਰੀਦੇ ਤਾਂ ਭੁਗਤਾਨ ਰੁਪਏ ਵਿੱਚ ਕਰਦਾ ਹੈ। ਡਾਲਰ ਵੇਚਣ ਉੱਤੇ ਬੈਂਕ ਉਸ ਨੂੰ ਰੁਪਏ ਦਿੰਦੇ ਹਨ, ਇਸ ਲਈ ਪ੍ਰਣਾਲੀ ਵਿੱਚੋਂ ਰੁਪਏ ਘਟਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP003-003",
+  "cpId": "UPSC-ECO-CP-003",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to sterilisation by the RBI, consider the following statements:\n1. Its aim is to raise inflation.\n2. It is needed because buying dollars puts more rupees in the market.\n3. It can be done by selling government bonds.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Selling bonds takes back the extra rupees, so that the inflow of dollars does not push up prices."
+  },
+  "hi": {
+   "stem": "RBI के निष्प्रभावीकरण (स्टेरिलाइज़ेशन) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसका उद्देश्य महँगाई बढ़ाना है।\n2. इसकी ज़रूरत इसलिए होती है कि डॉलर खरीदने से बाज़ार में रुपये बढ़ते हैं।\n3. इसे सरकारी बॉन्ड बेचकर किया जा सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "बॉन्ड बेचने से अतिरिक्त रुपये वापस आ जाते हैं, ताकि डॉलर आने से दाम न बढ़ें।"
+  },
+  "pa": {
+   "stem": "RBI ਦੀ ਸਟੈਰੇਲਾਈਜ਼ੇਸ਼ਨ ਕਾਰਵਾਈ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦਾ ਮਕਸਦ ਮਹਿੰਗਾਈ ਵਧਾਉਣਾ ਹੈ।\n2. ਇਸ ਦੀ ਲੋੜ ਇਸ ਲਈ ਹੁੰਦੀ ਹੈ ਕਿ ਡਾਲਰ ਖ਼ਰੀਦਣ ਨਾਲ ਮੰਡੀ ਵਿੱਚ ਰੁਪਏ ਵਧਦੇ ਹਨ।\n3. ਇਹ ਸਰਕਾਰੀ ਬਾਂਡ ਵੇਚ ਕੇ ਕੀਤੀ ਜਾ ਸਕਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਬਾਂਡ ਵੇਚਣ ਨਾਲ ਵਾਧੂ ਰੁਪਏ ਵਾਪਸ ਆ ਜਾਂਦੇ ਹਨ, ਤਾਂ ਜੋ ਡਾਲਰ ਆਉਣ ਨਾਲ ਕੀਮਤਾਂ ਨਾ ਵਧਣ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP003-004",
+  "cpId": "UPSC-ECO-CP-003",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The RBI pays its surplus to the Central Government.\nStatement-II: The RBI earns no income from its foreign assets.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Interest on foreign assets and on government bonds is a main source of RBI income. Part is kept as a risk buffer and the rest is paid to the Centre."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: RBI अपना अधिशेष केंद्र सरकार को देता है।\nकथन-II: RBI को अपनी विदेशी परिसंपत्तियों से कोई आय नहीं होती।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "विदेशी परिसंपत्तियों और सरकारी बॉन्ड का ब्याज RBI की आय का मुख्य स्रोत है। एक भाग जोखिम कोष में रखकर शेष केंद्र को दिया जाता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: RBI ਆਪਣੀ ਵਾਧੂ ਰਕਮ ਕੇਂਦਰ ਸਰਕਾਰ ਨੂੰ ਦਿੰਦਾ ਹੈ।\nਬਿਆਨ-II: RBI ਨੂੰ ਆਪਣੀਆਂ ਵਿਦੇਸ਼ੀ ਸੰਪਤੀਆਂ ਤੋਂ ਕੋਈ ਆਮਦਨ ਨਹੀਂ ਹੁੰਦੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਵਿਦੇਸ਼ੀ ਸੰਪਤੀਆਂ ਅਤੇ ਸਰਕਾਰੀ ਬਾਂਡਾਂ ਦਾ ਵਿਆਜ RBI ਦੀ ਆਮਦਨ ਦਾ ਮੁੱਖ ਸਰੋਤ ਹੈ। ਇੱਕ ਹਿੱਸਾ ਜੋਖਮ ਫੰਡ ਵਿੱਚ ਰੱਖ ਕੇ ਬਾਕੀ ਕੇਂਦਰ ਨੂੰ ਦਿੱਤਾ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP003-005",
+  "cpId": "UPSC-ECO-CP-003",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the money multiplier, consider the following statements:\n1. It falls when people keep more cash with themselves.\n2. It falls when banks must keep higher reserves.\n3. It is reserve money divided by broad money.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It is broad money divided by reserve money, so it is normally above 1. Banks create the extra money by lending out deposits."
+  },
+  "hi": {
+   "stem": "मुद्रा गुणक के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. लोग अपने पास अधिक नकदी रखें तो यह घटता है।\n2. बैंकों को अधिक आरक्षित निधि रखनी पड़े तो यह घटता है।\n3. यह आरक्षित मुद्रा ÷ व्यापक मुद्रा है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह व्यापक मुद्रा ÷ आरक्षित मुद्रा है, इसलिए सामान्यतः 1 से अधिक होता है। बैंक जमा राशि उधार देकर अतिरिक्त मुद्रा बनाते हैं।"
+  },
+  "pa": {
+   "stem": "ਮੁਦਰਾ ਗੁਣਕ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਲੋਕ ਆਪਣੇ ਕੋਲ ਵੱਧ ਨਕਦੀ ਰੱਖਣ ਤਾਂ ਇਹ ਘਟਦਾ ਹੈ।\n2. ਬੈਂਕਾਂ ਨੂੰ ਵੱਧ ਰਾਖਵੀਂ ਰਕਮ ਰੱਖਣੀ ਪਵੇ ਤਾਂ ਇਹ ਘਟਦਾ ਹੈ।\n3. ਇਹ ਰਾਖਵੀਂ ਮੁਦਰਾ ÷ ਵਿਆਪਕ ਮੁਦਰਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਵਿਆਪਕ ਮੁਦਰਾ ÷ ਰਾਖਵੀਂ ਮੁਦਰਾ ਹੈ, ਇਸ ਲਈ ਆਮ ਤੌਰ ਉੱਤੇ 1 ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ। ਬੈਂਕ ਜਮ੍ਹਾਂ ਰਕਮ ਉਧਾਰ ਦੇ ਕੇ ਵਾਧੂ ਮੁਦਰਾ ਬਣਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP003-006",
+  "cpId": "UPSC-ECO-CP-003",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (RBI action and its effect on money with banks):\n1. Variable rate repo auction – takes money out\n2. Variable rate reverse repo auction – takes money out\n3. Sale of government bonds – adds money\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "In a repo the RBI lends to banks, so money is added. A reverse repo and a sale of bonds both take money out."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (RBI का कदम और बैंकों के पास धन पर प्रभाव):\n1. परिवर्ती दर रेपो नीलामी – धन घटाती है\n2. परिवर्ती दर रिवर्स रेपो नीलामी – धन घटाती है\n3. सरकारी बॉन्ड की बिक्री – धन बढ़ाती है\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "रेपो में RBI बैंकों को उधार देता है, इसलिए धन बढ़ता है। रिवर्स रेपो और बॉन्ड की बिक्री दोनों धन घटाते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (RBI ਦਾ ਕਦਮ ਅਤੇ ਬੈਂਕਾਂ ਕੋਲ ਪੈਸੇ ਉੱਤੇ ਅਸਰ):\n1. ਬਦਲਵੀਂ ਦਰ ਦੀ ਰੈਪੋ ਨਿਲਾਮੀ – ਪੈਸਾ ਘਟਾਉਂਦੀ ਹੈ\n2. ਬਦਲਵੀਂ ਦਰ ਦੀ ਰਿਵਰਸ ਰੈਪੋ ਨਿਲਾਮੀ – ਪੈਸਾ ਘਟਾਉਂਦੀ ਹੈ\n3. ਸਰਕਾਰੀ ਬਾਂਡਾਂ ਦੀ ਵਿਕਰੀ – ਪੈਸਾ ਵਧਾਉਂਦੀ ਹੈ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਰੈਪੋ ਵਿੱਚ RBI ਬੈਂਕਾਂ ਨੂੰ ਉਧਾਰ ਦਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਪੈਸਾ ਵਧਦਾ ਹੈ। ਰਿਵਰਸ ਰੈਪੋ ਅਤੇ ਬਾਂਡਾਂ ਦੀ ਵਿਕਰੀ ਦੋਵੇਂ ਪੈਸਾ ਘਟਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP004-001",
+  "cpId": "UPSC-ECO-CP-004",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to Domestic Systemically Important Banks in India, consider the following statements:\n1. They must hold extra core capital.\n2. The Government guarantees all deposits held in them.\n3. The RBI announces the list of these banks.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "They are called 'too big to fail' because their failure would hurt the whole system. The 2026 list has State Bank of India, HDFC Bank and ICICI Bank."
+  },
+  "hi": {
+   "stem": "भारत के घरेलू प्रणालीगत महत्वपूर्ण बैंकों (D-SIB) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इन्हें अतिरिक्त मूल पूँजी रखनी होती है।\n2. इनकी सभी जमाओं की गारंटी सरकार देती है।\n3. इन बैंकों की सूची RBI जारी करता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "इनके डूबने से पूरी प्रणाली को हानि होगी, इसलिए इन्हें 'इतने बड़े कि डूब न सकें' कहते हैं। 2026 की सूची में SBI, HDFC बैंक और ICICI बैंक हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਘਰੇਲੂ ਪੱਧਰ ਉੱਤੇ ਅਹਿਮ ਬੈਂਕਾਂ (D-SIB) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਨੂੰ ਵਾਧੂ ਮੂਲ ਪੂੰਜੀ ਰੱਖਣੀ ਪੈਂਦੀ ਹੈ।\n2. ਇਨ੍ਹਾਂ ਵਿੱਚ ਜਮ੍ਹਾਂ ਸਾਰੀ ਰਕਮ ਦੀ ਗਾਰੰਟੀ ਸਰਕਾਰ ਦਿੰਦੀ ਹੈ।\n3. ਇਨ੍ਹਾਂ ਬੈਂਕਾਂ ਦੀ ਸੂਚੀ RBI ਜਾਰੀ ਕਰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਦੇ ਡੁੱਬਣ ਨਾਲ ਪੂਰੀ ਪ੍ਰਣਾਲੀ ਨੂੰ ਨੁਕਸਾਨ ਹੋਵੇਗਾ, ਇਸ ਲਈ ਇਨ੍ਹਾਂ ਨੂੰ 'ਇੰਨੇ ਵੱਡੇ ਕਿ ਡੁੱਬ ਨਾ ਸਕਣ' ਕਹਿੰਦੇ ਹਨ। 2026 ਦੀ ਸੂਚੀ ਵਿੱਚ SBI, HDFC ਬੈਂਕ ਅਤੇ ICICI ਬੈਂਕ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP004-002",
+  "cpId": "UPSC-ECO-CP-004",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to deposit insurance in India, consider the following statements:\n1. The interest on a deposit is not covered.\n2. The cover is counted for each depositor in each bank.\n3. Since April 2026 safer banks can pay a lower premium.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The limit of ₹5 lakh covers principal and interest together. The bank pays the premium, not the depositor."
+  },
+  "hi": {
+   "stem": "भारत में जमा बीमा के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. जमा पर मिला ब्याज इसमें शामिल नहीं है।\n2. सुरक्षा सीमा प्रत्येक बैंक में प्रत्येक जमाकर्ता के लिए गिनी जाती है।\n3. अप्रैल 2026 से अधिक सुरक्षित बैंक कम प्रीमियम दे सकते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "₹5 लाख की सीमा में मूलधन और ब्याज दोनों आते हैं। प्रीमियम बैंक देता है, जमाकर्ता नहीं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਜਮ੍ਹਾਂ ਰਕਮ ਦੇ ਬੀਮੇ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਜਮ੍ਹਾਂ ਰਕਮ ਉੱਤੇ ਮਿਲਿਆ ਵਿਆਜ ਇਸ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹੈ।\n2. ਬੀਮੇ ਦੀ ਹੱਦ ਹਰ ਬੈਂਕ ਵਿੱਚ ਹਰ ਜਮ੍ਹਾਂਕਰਤਾ ਲਈ ਗਿਣੀ ਜਾਂਦੀ ਹੈ।\n3. ਅਪ੍ਰੈਲ 2026 ਤੋਂ ਵੱਧ ਸੁਰੱਖਿਅਤ ਬੈਂਕ ਘੱਟ ਪ੍ਰੀਮੀਅਮ ਦੇ ਸਕਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "₹5 ਲੱਖ ਦੀ ਹੱਦ ਵਿੱਚ ਮੂਲ ਰਕਮ ਅਤੇ ਵਿਆਜ ਦੋਵੇਂ ਆਉਂਦੇ ਹਨ। ਪ੍ਰੀਮੀਅਮ ਬੈਂਕ ਦਿੰਦਾ ਹੈ, ਜਮ੍ਹਾਂਕਰਤਾ ਨਹੀਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP004-003",
+  "cpId": "UPSC-ECO-CP-004",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the RBI's Prompt Corrective Action, consider the following statements:\n1. Low capital can bring a bank under it.\n2. A bank under it may face limits on dividends.\n3. A bank under it must stop paying its depositors.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The framework looks at capital, bad loans and leverage. It aims to repair a weak bank early, and depositors can go on using their accounts."
+  },
+  "hi": {
+   "stem": "RBI की त्वरित सुधारात्मक कार्रवाई (PCA) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. पूँजी कम होने पर बैंक इसके दायरे में आ सकता है।\n2. इसके दायरे के बैंक पर लाभांश देने की रोक लग सकती है।\n3. इसके दायरे के बैंक को जमाकर्ताओं का भुगतान रोकना होता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "इस ढाँचे में पूँजी, डूबे ऋण और उधारी का स्तर देखा जाता है। उद्देश्य कमज़ोर बैंक को समय रहते सुधारना है; जमाकर्ता अपने खाते चलाते रहते हैं।"
+  },
+  "pa": {
+   "stem": "RBI ਦੀ ਫ਼ੌਰੀ ਸੁਧਾਰ ਕਾਰਵਾਈ (PCA) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਪੂੰਜੀ ਘੱਟ ਹੋਣ ਉੱਤੇ ਬੈਂਕ ਇਸ ਦੇ ਘੇਰੇ ਵਿੱਚ ਆ ਸਕਦਾ ਹੈ।\n2. ਇਸ ਦੇ ਘੇਰੇ ਵਾਲੇ ਬੈਂਕ ਉੱਤੇ ਲਾਭਅੰਸ਼ ਦੇਣ ਦੀ ਰੋਕ ਲੱਗ ਸਕਦੀ ਹੈ।\n3. ਇਸ ਦੇ ਘੇਰੇ ਵਾਲੇ ਬੈਂਕ ਨੂੰ ਜਮ੍ਹਾਂਕਰਤਾਵਾਂ ਦਾ ਭੁਗਤਾਨ ਰੋਕਣਾ ਪੈਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਸ ਢਾਂਚੇ ਵਿੱਚ ਪੂੰਜੀ, ਡੁੱਬੇ ਕਰਜ਼ੇ ਅਤੇ ਉਧਾਰੀ ਦਾ ਪੱਧਰ ਵੇਖਿਆ ਜਾਂਦਾ ਹੈ। ਮਕਸਦ ਕਮਜ਼ੋਰ ਬੈਂਕ ਨੂੰ ਵੇਲੇ ਸਿਰ ਸੁਧਾਰਨਾ ਹੈ; ਜਮ੍ਹਾਂਕਰਤਾ ਆਪਣੇ ਖਾਤੇ ਚਲਾਉਂਦੇ ਰਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP004-004",
+  "cpId": "UPSC-ECO-CP-004",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the capital of a bank, consider the following statements:\n1. Share capital and retained profit are part of Tier 1 capital.\n2. Savings deposits are part of Tier 1 capital.\n3. Tier 2 capital takes losses before Tier 1 does.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Deposits are money the bank owes to others. Tier 1 absorbs losses first while the bank keeps running, and Tier 2 mainly when it fails."
+  },
+  "hi": {
+   "stem": "बैंक की पूँजी के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. शेयर पूँजी और रोका गया लाभ टियर 1 पूँजी में आते हैं।\n2. बचत जमाएँ टियर 1 पूँजी में आती हैं।\n3. हानि पहले टियर 2 और फिर टियर 1 पूँजी उठाती है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "जमाएँ बैंक की देनदारी हैं। बैंक चलते रहने पर हानि पहले टियर 1 उठाती है; टियर 2 मुख्यतः बैंक डूबने पर काम आती है।"
+  },
+  "pa": {
+   "stem": "ਬੈਂਕ ਦੀ ਪੂੰਜੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸ਼ੇਅਰ ਪੂੰਜੀ ਅਤੇ ਬਚਾ ਕੇ ਰੱਖਿਆ ਮੁਨਾਫ਼ਾ ਟੀਅਰ 1 ਪੂੰਜੀ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।\n2. ਬੱਚਤ ਖਾਤਿਆਂ ਦੀ ਰਕਮ ਟੀਅਰ 1 ਪੂੰਜੀ ਵਿੱਚ ਆਉਂਦੀ ਹੈ।\n3. ਘਾਟਾ ਪਹਿਲਾਂ ਟੀਅਰ 2 ਅਤੇ ਫਿਰ ਟੀਅਰ 1 ਪੂੰਜੀ ਝੱਲਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਜਮ੍ਹਾਂ ਰਕਮ ਬੈਂਕ ਦੀ ਦੇਣਦਾਰੀ ਹੈ। ਬੈਂਕ ਚੱਲਦਾ ਰਹੇ ਤਾਂ ਘਾਟਾ ਪਹਿਲਾਂ ਟੀਅਰ 1 ਝੱਲਦੀ ਹੈ; ਟੀਅਰ 2 ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਬੈਂਕ ਡੁੱਬਣ ਵੇਲੇ ਕੰਮ ਆਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP004-005",
+  "cpId": "UPSC-ECO-CP-004",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to a company under insolvency resolution, consider the following statements:\n1. Its old directors go on running it during the process.\n2. A committee of its creditors votes on the rescue plan.\n3. It can be wound up if no plan is approved.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "A resolution professional takes over the management. The National Company Law Tribunal hears the cases of companies."
+  },
+  "hi": {
+   "stem": "दिवाला समाधान प्रक्रिया वाली कंपनी के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. प्रक्रिया के दौरान पुराने निदेशक ही इसे चलाते रहते हैं।\n2. बचाव योजना पर इसके ऋणदाताओं की समिति मतदान करती है।\n3. कोई योजना स्वीकृत न होने पर इसका परिसमापन हो सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "प्रबंधन समाधान पेशेवर के हाथ में आ जाता है। कंपनियों के मामले राष्ट्रीय कंपनी विधि अधिकरण (NCLT) सुनता है।"
+  },
+  "pa": {
+   "stem": "ਦੀਵਾਲਾ ਹੱਲ ਪ੍ਰਕਿਰਿਆ ਵਾਲੀ ਕੰਪਨੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਪ੍ਰਕਿਰਿਆ ਦੌਰਾਨ ਪੁਰਾਣੇ ਡਾਇਰੈਕਟਰ ਹੀ ਇਸ ਨੂੰ ਚਲਾਉਂਦੇ ਰਹਿੰਦੇ ਹਨ।\n2. ਬਚਾਅ ਯੋਜਨਾ ਉੱਤੇ ਇਸ ਦੇ ਕਰਜ਼ਦਾਤਿਆਂ ਦੀ ਕਮੇਟੀ ਵੋਟ ਪਾਉਂਦੀ ਹੈ।\n3. ਕੋਈ ਯੋਜਨਾ ਮਨਜ਼ੂਰ ਨਾ ਹੋਣ ਉੱਤੇ ਇਸ ਨੂੰ ਬੰਦ ਕਰਕੇ ਸੰਪਤੀ ਵੇਚੀ ਜਾ ਸਕਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਪ੍ਰਬੰਧ ਹੱਲ ਪੇਸ਼ੇਵਰ ਦੇ ਹੱਥ ਆ ਜਾਂਦਾ ਹੈ। ਕੰਪਨੀਆਂ ਦੇ ਕੇਸ ਨੈਸ਼ਨਲ ਕੰਪਨੀ ਲਾਅ ਟ੍ਰਿਬਿਊਨਲ (NCLT) ਸੁਣਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP004-006",
+  "cpId": "UPSC-ECO-CP-004",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Full insurance of every bank deposit could make banks more careless.\nStatement-II: Those who are protected from a loss have less reason to avoid risk.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "This problem is called moral hazard. A limit on the cover keeps large depositors watchful."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: हर बैंक जमा का पूरा बीमा होने से बैंक अधिक लापरवाह हो सकते हैं।\nकथन-II: जिन्हें हानि से सुरक्षा मिली हो, उनके पास जोखिम से बचने का कारण कम होता है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "इस समस्या को नैतिक संकट (मोरल हैज़र्ड) कहते हैं। सीमा होने से बड़े जमाकर्ता सतर्क रहते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਹਰ ਬੈਂਕ ਜਮ੍ਹਾਂ ਰਕਮ ਦਾ ਪੂਰਾ ਬੀਮਾ ਹੋਣ ਨਾਲ ਬੈਂਕ ਵੱਧ ਲਾਪਰਵਾਹ ਹੋ ਸਕਦੇ ਹਨ।\nਬਿਆਨ-II: ਜਿਨ੍ਹਾਂ ਨੂੰ ਘਾਟੇ ਤੋਂ ਸੁਰੱਖਿਆ ਮਿਲੀ ਹੋਵੇ, ਉਨ੍ਹਾਂ ਕੋਲ ਜੋਖਮ ਤੋਂ ਬਚਣ ਦਾ ਕਾਰਨ ਘੱਟ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਸਮੱਸਿਆ ਨੂੰ ਨੈਤਿਕ ਖ਼ਤਰਾ (ਮੋਰਲ ਹੈਜ਼ਰਡ) ਕਹਿੰਦੇ ਹਨ। ਹੱਦ ਹੋਣ ਨਾਲ ਵੱਡੇ ਜਮ੍ਹਾਂਕਰਤਾ ਚੌਕਸ ਰਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP005-001",
+  "cpId": "UPSC-ECO-CP-005",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to bond prices and yields, consider the following statements:\n1. Prices of old bonds fall when interest rates rise.\n2. The yield of a bond rises when its price rises.\n3. A long-term bond usually moves more in price than a short-term one.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Price and yield move in opposite directions, because the interest paid each year is fixed."
+  },
+  "hi": {
+   "stem": "बॉन्ड की कीमत और प्रतिफल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ब्याज दरें बढ़ने पर पुराने बॉन्ड के दाम गिरते हैं।\n2. बॉन्ड का दाम बढ़ने पर उसका प्रतिफल बढ़ता है।\n3. दीर्घकालिक बॉन्ड का दाम प्रायः अल्पकालिक से अधिक घटता-बढ़ता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "दाम और प्रतिफल विपरीत दिशा में चलते हैं, क्योंकि हर वर्ष मिलने वाला ब्याज निश्चित है।"
+  },
+  "pa": {
+   "stem": "ਬਾਂਡ ਦੀ ਕੀਮਤ ਅਤੇ ਪ੍ਰਾਪਤੀ (ਯੀਲਡ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਵਿਆਜ ਦਰਾਂ ਵਧਣ ਉੱਤੇ ਪੁਰਾਣੇ ਬਾਂਡਾਂ ਦੀ ਕੀਮਤ ਡਿੱਗਦੀ ਹੈ।\n2. ਬਾਂਡ ਦੀ ਕੀਮਤ ਵਧਣ ਉੱਤੇ ਉਸ ਦੀ ਯੀਲਡ ਵਧਦੀ ਹੈ।\n3. ਲੰਮੇ ਸਮੇਂ ਦੇ ਬਾਂਡ ਦੀ ਕੀਮਤ ਆਮ ਤੌਰ ਉੱਤੇ ਛੋਟੇ ਸਮੇਂ ਵਾਲੇ ਨਾਲੋਂ ਵੱਧ ਘਟਦੀ-ਵਧਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਕੀਮਤ ਅਤੇ ਯੀਲਡ ਉਲਟ ਦਿਸ਼ਾ ਵਿੱਚ ਚੱਲਦੇ ਹਨ, ਕਿਉਂਕਿ ਹਰ ਸਾਲ ਮਿਲਣ ਵਾਲਾ ਵਿਆਜ ਪੱਕਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP005-002",
+  "cpId": "UPSC-ECO-CP-005",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to REITs and InvITs, consider the following statements:\n1. A REIT owns property that earns rent.\n2. An InvIT owns assets such as roads and power lines.\n3. They are regulated by the RBI in India.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "SEBI regulates both. Investors buy units and receive a share of the rent or toll income."
+  },
+  "hi": {
+   "stem": "REIT और InvIT के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. REIT के पास किराया देने वाली संपत्ति होती है।\n2. InvIT के पास सड़क और बिजली लाइन जैसी परिसंपत्तियाँ होती हैं।\n3. भारत में इनका नियमन RBI करता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "दोनों का नियमन SEBI करता है। निवेशक यूनिट खरीदते हैं और किराये या टोल की आय का हिस्सा पाते हैं।"
+  },
+  "pa": {
+   "stem": "REIT ਅਤੇ InvIT ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. REIT ਕੋਲ ਕਿਰਾਇਆ ਕਮਾਉਣ ਵਾਲੀ ਜਾਇਦਾਦ ਹੁੰਦੀ ਹੈ।\n2. InvIT ਕੋਲ ਸੜਕਾਂ ਅਤੇ ਬਿਜਲੀ ਦੀਆਂ ਲਾਈਨਾਂ ਵਰਗੀਆਂ ਸੰਪਤੀਆਂ ਹੁੰਦੀਆਂ ਹਨ।\n3. ਭਾਰਤ ਵਿੱਚ ਇਨ੍ਹਾਂ ਦੀ ਨਿਗਰਾਨੀ RBI ਕਰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਦੋਵਾਂ ਦੀ ਨਿਗਰਾਨੀ SEBI ਕਰਦਾ ਹੈ। ਨਿਵੇਸ਼ਕ ਯੂਨਿਟ ਖ਼ਰੀਦਦੇ ਹਨ ਅਤੇ ਕਿਰਾਏ ਜਾਂ ਟੋਲ ਦੀ ਆਮਦਨ ਦਾ ਹਿੱਸਾ ਲੈਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP005-003",
+  "cpId": "UPSC-ECO-CP-005",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Short-term instrument and who issues it):\n1. Commercial paper – companies\n2. Certificate of deposit – banks\n3. Treasury bill – State governments\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Only the Central Government issues Treasury bills. States borrow through State Development Loans, which are longer-term bonds."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (अल्पकालिक साधन और उसका जारीकर्ता):\n1. वाणिज्यिक पत्र – कंपनियाँ\n2. जमा प्रमाणपत्र – बैंक\n3. ट्रेज़री बिल – राज्य सरकारें\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ट्रेज़री बिल केवल केंद्र सरकार जारी करती है। राज्य दीर्घकालिक बॉन्ड 'राज्य विकास ऋण' से उधार लेते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਛੋਟੇ ਸਮੇਂ ਦਾ ਸਾਧਨ ਅਤੇ ਉਸ ਨੂੰ ਜਾਰੀ ਕਰਨ ਵਾਲਾ):\n1. ਕਮਰਸ਼ੀਅਲ ਪੇਪਰ – ਕੰਪਨੀਆਂ\n2. ਜਮ੍ਹਾਂ ਸਰਟੀਫ਼ਿਕੇਟ – ਬੈਂਕ\n3. ਖ਼ਜ਼ਾਨਾ ਬਿੱਲ – ਰਾਜ ਸਰਕਾਰਾਂ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਖ਼ਜ਼ਾਨਾ ਬਿੱਲ ਸਿਰਫ਼ ਕੇਂਦਰ ਸਰਕਾਰ ਜਾਰੀ ਕਰਦੀ ਹੈ। ਰਾਜ ਲੰਮੇ ਸਮੇਂ ਦੇ ਬਾਂਡ 'ਰਾਜ ਵਿਕਾਸ ਕਰਜ਼ੇ' ਰਾਹੀਂ ਉਧਾਰ ਲੈਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP005-004",
+  "cpId": "UPSC-ECO-CP-005",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to futures and options, consider the following statements:\n1. A futures contract binds both the buyer and the seller.\n2. The buyer of an option must complete the deal.\n3. The most an option buyer can lose is the premium paid.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "An option gives a right, not a duty. The seller of an option can lose much more than the premium received."
+  },
+  "hi": {
+   "stem": "वायदा (फ्यूचर्स) और विकल्प (ऑप्शन) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. फ्यूचर्स अनुबंध खरीदार और विक्रेता दोनों को बाँधता है।\n2. ऑप्शन के खरीदार को सौदा पूरा करना ही होता है।\n3. ऑप्शन के खरीदार की अधिकतम हानि दिया गया प्रीमियम है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "ऑप्शन अधिकार देता है, बाध्यता नहीं। ऑप्शन बेचने वाले की हानि मिले प्रीमियम से कहीं अधिक हो सकती है।"
+  },
+  "pa": {
+   "stem": "ਫਿਊਚਰਜ਼ ਅਤੇ ਆਪਸ਼ਨਜ਼ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਫਿਊਚਰਜ਼ ਦਾ ਇਕਰਾਰ ਖ਼ਰੀਦਦਾਰ ਅਤੇ ਵੇਚਣ ਵਾਲੇ ਦੋਵਾਂ ਨੂੰ ਬੰਨ੍ਹਦਾ ਹੈ।\n2. ਆਪਸ਼ਨ ਦੇ ਖ਼ਰੀਦਦਾਰ ਨੂੰ ਸੌਦਾ ਪੂਰਾ ਕਰਨਾ ਹੀ ਪੈਂਦਾ ਹੈ।\n3. ਆਪਸ਼ਨ ਦੇ ਖ਼ਰੀਦਦਾਰ ਦਾ ਵੱਧ ਤੋਂ ਵੱਧ ਘਾਟਾ ਦਿੱਤਾ ਗਿਆ ਪ੍ਰੀਮੀਅਮ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਆਪਸ਼ਨ ਹੱਕ ਦਿੰਦਾ ਹੈ, ਮਜਬੂਰੀ ਨਹੀਂ। ਆਪਸ਼ਨ ਵੇਚਣ ਵਾਲੇ ਦਾ ਘਾਟਾ ਮਿਲੇ ਪ੍ਰੀਮੀਅਮ ਤੋਂ ਕਿਤੇ ਵੱਧ ਹੋ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP005-005",
+  "cpId": "UPSC-ECO-CP-005",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to participatory notes, consider the following statements:\n1. Registered foreign portfolio investors issue them.\n2. The RBI issues them to raise dollars.\n3. Their holders need not register directly with SEBI.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The notes are issued abroad against Indian securities. SEBI has tightened the rules because the real owner of the money can be hard to trace."
+  },
+  "hi": {
+   "stem": "पार्टिसिपेटरी नोट (P-नोट) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इन्हें पंजीकृत विदेशी पोर्टफोलियो निवेशक जारी करते हैं।\n2. डॉलर जुटाने के लिए इन्हें RBI जारी करता है।\n3. इनके धारकों को सीधे SEBI में पंजीकरण नहीं कराना होता।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ये नोट भारतीय प्रतिभूतियों के आधार पर विदेश में जारी होते हैं। धन के असली मालिक का पता लगाना कठिन होने से SEBI ने नियम कड़े किए हैं।"
+  },
+  "pa": {
+   "stem": "ਪਾਰਟੀਸਿਪੇਟਰੀ ਨੋਟਾਂ (P-ਨੋਟ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਨੂੰ ਰਜਿਸਟਰਡ ਵਿਦੇਸ਼ੀ ਪੋਰਟਫੋਲੀਓ ਨਿਵੇਸ਼ਕ ਜਾਰੀ ਕਰਦੇ ਹਨ।\n2. ਡਾਲਰ ਇਕੱਠੇ ਕਰਨ ਲਈ ਇਨ੍ਹਾਂ ਨੂੰ RBI ਜਾਰੀ ਕਰਦਾ ਹੈ।\n3. ਇਨ੍ਹਾਂ ਦੇ ਧਾਰਕਾਂ ਨੂੰ ਸਿੱਧੇ SEBI ਕੋਲ ਰਜਿਸਟਰ ਹੋਣ ਦੀ ਲੋੜ ਨਹੀਂ ਹੁੰਦੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਨੋਟ ਭਾਰਤੀ ਸ਼ੇਅਰਾਂ ਅਤੇ ਬਾਂਡਾਂ ਦੇ ਆਧਾਰ ਉੱਤੇ ਵਿਦੇਸ਼ਾਂ ਵਿੱਚ ਜਾਰੀ ਹੁੰਦੇ ਹਨ। ਪੈਸੇ ਦੇ ਅਸਲ ਮਾਲਕ ਦਾ ਪਤਾ ਲਾਉਣਾ ਔਖਾ ਹੋਣ ਕਰਕੇ SEBI ਨੇ ਨਿਯਮ ਸਖ਼ਤ ਕੀਤੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP005-006",
+  "cpId": "UPSC-ECO-CP-005",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Type of bond and its feature):\n1. Green bond – money for environmental projects\n2. Masala bond – issued abroad in rupees\n3. Zero-coupon bond – sold below face value\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "With a Masala bond the foreign investor carries the currency risk. A zero-coupon bond pays no yearly interest."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (बॉन्ड का प्रकार और उसकी विशेषता):\n1. ग्रीन बॉन्ड – पर्यावरण परियोजनाओं के लिए धन\n2. मसाला बॉन्ड – विदेश में रुपये में जारी\n3. शून्य कूपन बॉन्ड – अंकित मूल्य से कम पर बिक्री\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "मसाला बॉन्ड में मुद्रा का जोखिम विदेशी निवेशक उठाता है। शून्य कूपन बॉन्ड पर वार्षिक ब्याज नहीं मिलता।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਬਾਂਡ ਦੀ ਕਿਸਮ ਅਤੇ ਉਸ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ):\n1. ਗ੍ਰੀਨ ਬਾਂਡ – ਵਾਤਾਵਰਨ ਪ੍ਰੋਜੈਕਟਾਂ ਲਈ ਪੈਸਾ\n2. ਮਸਾਲਾ ਬਾਂਡ – ਵਿਦੇਸ਼ ਵਿੱਚ ਰੁਪਏ ਵਿੱਚ ਜਾਰੀ\n3. ਜ਼ੀਰੋ ਕੂਪਨ ਬਾਂਡ – ਅੰਕਿਤ ਮੁੱਲ ਤੋਂ ਘੱਟ ਉੱਤੇ ਵਿਕਰੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਮਸਾਲਾ ਬਾਂਡ ਵਿੱਚ ਮੁਦਰਾ ਦਾ ਜੋਖਮ ਵਿਦੇਸ਼ੀ ਨਿਵੇਸ਼ਕ ਝੱਲਦਾ ਹੈ। ਜ਼ੀਰੋ ਕੂਪਨ ਬਾਂਡ ਉੱਤੇ ਸਾਲਾਨਾ ਵਿਆਜ ਨਹੀਂ ਮਿਲਦਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP005-007",
+  "cpId": "UPSC-ECO-CP-005",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to a credit default swap, consider the following statements:\n1. The buyer pays a regular fee for protection against default.\n2. It removes the risk of default from the whole economy.\n3. Its price falls when the borrower looks weaker.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It only moves the risk to the seller. The fee goes up when default looks more likely."
+  },
+  "hi": {
+   "stem": "क्रेडिट डिफॉल्ट स्वैप के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. खरीदार चूक से सुरक्षा के लिए नियमित शुल्क देता है।\n2. यह पूरी अर्थव्यवस्था से चूक का जोखिम हटा देता है।\n3. ऋण लेने वाला कमज़ोर दिखे तो इसका मूल्य घटता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह जोखिम को केवल विक्रेता पर डालता है। चूक की संभावना बढ़ने पर शुल्क बढ़ता है।"
+  },
+  "pa": {
+   "stem": "ਕ੍ਰੈਡਿਟ ਡਿਫਾਲਟ ਸਵੈਪ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਖ਼ਰੀਦਦਾਰ ਕਰਜ਼ਾ ਨਾ ਮੁੜਨ ਤੋਂ ਸੁਰੱਖਿਆ ਲਈ ਬੱਝਵੀਂ ਫ਼ੀਸ ਦਿੰਦਾ ਹੈ।\n2. ਇਹ ਪੂਰੀ ਆਰਥਿਕਤਾ ਵਿੱਚੋਂ ਕਰਜ਼ਾ ਨਾ ਮੁੜਨ ਦਾ ਜੋਖਮ ਹਟਾ ਦਿੰਦਾ ਹੈ।\n3. ਕਰਜ਼ਦਾਰ ਕਮਜ਼ੋਰ ਦਿਸੇ ਤਾਂ ਇਸ ਦੀ ਕੀਮਤ ਘਟਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਜੋਖਮ ਨੂੰ ਸਿਰਫ਼ ਵੇਚਣ ਵਾਲੇ ਉੱਤੇ ਪਾਉਂਦਾ ਹੈ। ਕਰਜ਼ਾ ਨਾ ਮੁੜਨ ਦੀ ਸੰਭਾਵਨਾ ਵਧਣ ਉੱਤੇ ਫ਼ੀਸ ਵਧਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP005-008",
+  "cpId": "UPSC-ECO-CP-005",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Central Government bonds in rupees carry almost no risk of default.\nStatement-II: The market price of these bonds never changes.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Their price changes with interest rates. A person who sells before the due date can make a loss."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: केंद्र सरकार के रुपये वाले बॉन्ड में चूक का जोखिम लगभग नहीं होता।\nकथन-II: इन बॉन्ड का बाज़ार मूल्य कभी नहीं बदलता।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "ब्याज दरों के साथ इनका मूल्य बदलता है। अवधि से पहले बेचने पर हानि हो सकती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਕੇਂਦਰ ਸਰਕਾਰ ਦੇ ਰੁਪਏ ਵਾਲੇ ਬਾਂਡਾਂ ਵਿੱਚ ਪੈਸਾ ਨਾ ਮੁੜਨ ਦਾ ਜੋਖਮ ਲਗਭਗ ਨਹੀਂ ਹੁੰਦਾ।\nਬਿਆਨ-II: ਇਨ੍ਹਾਂ ਬਾਂਡਾਂ ਦੀ ਮੰਡੀ ਕੀਮਤ ਕਦੇ ਨਹੀਂ ਬਦਲਦੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਵਿਆਜ ਦਰਾਂ ਨਾਲ ਇਨ੍ਹਾਂ ਦੀ ਕੀਮਤ ਬਦਲਦੀ ਹੈ। ਮਿਆਦ ਤੋਂ ਪਹਿਲਾਂ ਵੇਚਣ ਉੱਤੇ ਘਾਟਾ ਪੈ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP006-001",
+  "cpId": "UPSC-ECO-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to a Budget with total spending ₹100 crore, revenue receipts ₹70 crore, loan recoveries ₹5 crore and interest payments ₹15 crore, consider the following statements:\n1. The fiscal deficit is ₹25 crore.\n2. The primary deficit is ₹10 crore.\n3. The revenue deficit must be ₹30 crore.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Fiscal deficit = 100 − (70 + 5) = 25. Primary deficit = 25 − 15 = 10. The revenue deficit cannot be found without the revenue spending."
+  },
+  "hi": {
+   "stem": "ऐसे बजट जिसमें कुल व्यय ₹100 करोड़, राजस्व प्राप्ति ₹70 करोड़, ऋण वसूली ₹5 करोड़ और ब्याज भुगतान ₹15 करोड़ है के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. राजकोषीय घाटा ₹25 करोड़ है।\n2. प्राथमिक घाटा ₹10 करोड़ है।\n3. राजस्व घाटा ₹30 करोड़ ही होगा।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "राजकोषीय घाटा = 100 − (70 + 5) = 25। प्राथमिक घाटा = 25 − 15 = 10। राजस्व व्यय जाने बिना राजस्व घाटा नहीं निकल सकता।"
+  },
+  "pa": {
+   "stem": "ਅਜਿਹੇ ਬਜਟ ਜਿਸ ਵਿੱਚ ਕੁੱਲ ਖ਼ਰਚ ₹100 ਕਰੋੜ, ਮਾਲੀਆ ਪ੍ਰਾਪਤੀ ₹70 ਕਰੋੜ, ਕਰਜ਼ਾ ਵਸੂਲੀ ₹5 ਕਰੋੜ ਅਤੇ ਵਿਆਜ ਭੁਗਤਾਨ ₹15 ਕਰੋੜ ਹੈ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਰਾਜਕੋਸ਼ੀ ਘਾਟਾ ₹25 ਕਰੋੜ ਹੈ।\n2. ਮੁੱਢਲਾ ਘਾਟਾ ₹10 ਕਰੋੜ ਹੈ।\n3. ਮਾਲੀਆ ਘਾਟਾ ₹30 ਕਰੋੜ ਹੀ ਹੋਵੇਗਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਰਾਜਕੋਸ਼ੀ ਘਾਟਾ = 100 − (70 + 5) = 25। ਮੁੱਢਲਾ ਘਾਟਾ = 25 − 15 = 10। ਮਾਲੀਆ ਖ਼ਰਚ ਜਾਣੇ ਬਿਨਾਂ ਮਾਲੀਆ ਘਾਟਾ ਨਹੀਂ ਕੱਢਿਆ ਜਾ ਸਕਦਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP006-002",
+  "cpId": "UPSC-ECO-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to Ways and Means Advances, consider the following statements:\n1. They are short-term loans from the RBI to governments.\n2. They are meant to finance the whole fiscal deficit.\n3. State governments can also use them.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "They cover a short gap between receipts and payments and are to be repaid within three months."
+  },
+  "hi": {
+   "stem": "अर्थोपाय अग्रिम (WMA) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये RBI द्वारा सरकारों को दिए गए अल्पकालिक ऋण हैं।\n2. ये पूरे राजकोषीय घाटे की पूर्ति के लिए हैं।\n3. राज्य सरकारें भी इनका उपयोग कर सकती हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "ये प्राप्ति और भुगतान के बीच का अल्पकालिक अंतर भरते हैं और तीन महीने में लौटाने होते हैं।"
+  },
+  "pa": {
+   "stem": "ਵੇਜ਼ ਐਂਡ ਮੀਨਜ਼ ਐਡਵਾਂਸ (WMA) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ RBI ਵੱਲੋਂ ਸਰਕਾਰਾਂ ਨੂੰ ਦਿੱਤੇ ਛੋਟੇ ਸਮੇਂ ਦੇ ਕਰਜ਼ੇ ਹਨ।\n2. ਇਹ ਪੂਰੇ ਰਾਜਕੋਸ਼ੀ ਘਾਟੇ ਦੀ ਪੂਰਤੀ ਲਈ ਹਨ।\n3. ਰਾਜ ਸਰਕਾਰਾਂ ਵੀ ਇਨ੍ਹਾਂ ਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦੀਆਂ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਪ੍ਰਾਪਤੀ ਅਤੇ ਭੁਗਤਾਨ ਵਿਚਕਾਰਲਾ ਥੋੜ੍ਹੇ ਸਮੇਂ ਦਾ ਫ਼ਰਕ ਪੂਰਾ ਕਰਦੇ ਹਨ ਅਤੇ ਤਿੰਨ ਮਹੀਨਿਆਂ ਵਿੱਚ ਮੋੜਨੇ ਹੁੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP006-003",
+  "cpId": "UPSC-ECO-CP-006",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to off-budget borrowing, consider the following statements:\n1. A public body borrows for a government scheme.\n2. It makes the fiscal deficit look smaller than it is.\n3. It never has to be repaid from the Budget.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The government often repays the loan and interest later, so it is still a public burden. The CAG has asked for such borrowing to be shown clearly."
+  },
+  "hi": {
+   "stem": "बजट से बाहर की उधारी के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. कोई सार्वजनिक संस्था सरकारी योजना के लिए उधार लेती है।\n2. इससे राजकोषीय घाटा वास्तविकता से कम दिखता है।\n3. इसे बजट से कभी नहीं चुकाना पड़ता।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "सरकार प्रायः बाद में मूलधन और ब्याज चुकाती है, इसलिए यह सार्वजनिक बोझ ही है। CAG ने ऐसी उधारी स्पष्ट दिखाने को कहा है।"
+  },
+  "pa": {
+   "stem": "ਬਜਟ ਤੋਂ ਬਾਹਰਲੀ ਉਧਾਰੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕੋਈ ਸਰਕਾਰੀ ਅਦਾਰਾ ਸਰਕਾਰੀ ਯੋਜਨਾ ਲਈ ਉਧਾਰ ਲੈਂਦਾ ਹੈ।\n2. ਇਸ ਨਾਲ ਰਾਜਕੋਸ਼ੀ ਘਾਟਾ ਅਸਲ ਨਾਲੋਂ ਘੱਟ ਦਿਸਦਾ ਹੈ।\n3. ਇਸ ਨੂੰ ਬਜਟ ਵਿੱਚੋਂ ਕਦੇ ਨਹੀਂ ਮੋੜਨਾ ਪੈਂਦਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸਰਕਾਰ ਅਕਸਰ ਬਾਅਦ ਵਿੱਚ ਮੂਲ ਰਕਮ ਅਤੇ ਵਿਆਜ ਮੋੜਦੀ ਹੈ, ਇਸ ਲਈ ਇਹ ਲੋਕਾਂ ਉੱਤੇ ਭਾਰ ਹੀ ਹੈ। CAG ਨੇ ਅਜਿਹੀ ਉਧਾਰੀ ਸਾਫ਼ ਦਿਖਾਉਣ ਲਈ ਕਿਹਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP006-004",
+  "cpId": "UPSC-ECO-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the effective revenue deficit, consider the following statements:\n1. It is always larger than the revenue deficit.\n2. It leaves out grants given to create capital assets.\n3. It leaves out interest payments.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Effective revenue deficit = revenue deficit − grants for capital assets, so it cannot be larger. Interest is left out in the primary deficit."
+  },
+  "hi": {
+   "stem": "प्रभावी राजस्व घाटे के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह सदा राजस्व घाटे से बड़ा होता है।\n2. इसमें पूँजीगत परिसंपत्ति बनाने के लिए दिए अनुदान नहीं गिने जाते।\n3. इसमें ब्याज भुगतान नहीं गिना जाता।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "प्रभावी राजस्व घाटा = राजस्व घाटा − पूँजीगत परिसंपत्ति हेतु अनुदान, इसलिए यह बड़ा नहीं हो सकता। ब्याज प्राथमिक घाटे में घटाया जाता है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਭਾਵੀ ਮਾਲੀਆ ਘਾਟੇ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਹਮੇਸ਼ਾ ਮਾਲੀਆ ਘਾਟੇ ਤੋਂ ਵੱਡਾ ਹੁੰਦਾ ਹੈ।\n2. ਇਸ ਵਿੱਚ ਪੂੰਜੀਗਤ ਸੰਪਤੀ ਬਣਾਉਣ ਲਈ ਦਿੱਤੀਆਂ ਗ੍ਰਾਂਟਾਂ ਨਹੀਂ ਗਿਣੀਆਂ ਜਾਂਦੀਆਂ।\n3. ਇਸ ਵਿੱਚ ਵਿਆਜ ਦਾ ਭੁਗਤਾਨ ਨਹੀਂ ਗਿਣਿਆ ਜਾਂਦਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਪ੍ਰਭਾਵੀ ਮਾਲੀਆ ਘਾਟਾ = ਮਾਲੀਆ ਘਾਟਾ − ਪੂੰਜੀਗਤ ਸੰਪਤੀ ਲਈ ਗ੍ਰਾਂਟਾਂ, ਇਸ ਲਈ ਇਹ ਵੱਡਾ ਨਹੀਂ ਹੋ ਸਕਦਾ। ਵਿਆਜ ਮੁੱਢਲੇ ਘਾਟੇ ਵਿੱਚ ਘਟਾਇਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP006-005",
+  "cpId": "UPSC-ECO-CP-006",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The fiscal deficit widens in a slump even without any new decision.\nStatement-II: Tax collection falls and spending on welfare rises by itself.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "These are called automatic stabilisers, because they support demand when incomes fall. A rural job guarantee is an example."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: मंदी में बिना किसी नए निर्णय के भी राजकोषीय घाटा बढ़ जाता है।\nकथन-II: कर संग्रह घटता है और कल्याण पर व्यय अपने आप बढ़ता है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "इन्हें स्वचालित स्थिरक कहते हैं, क्योंकि आय घटने पर ये माँग को सहारा देते हैं। ग्रामीण रोज़गार गारंटी इसका उदाहरण है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਮੰਦੀ ਵਿੱਚ ਬਿਨਾਂ ਕਿਸੇ ਨਵੇਂ ਫ਼ੈਸਲੇ ਦੇ ਵੀ ਰਾਜਕੋਸ਼ੀ ਘਾਟਾ ਵਧ ਜਾਂਦਾ ਹੈ।\nਬਿਆਨ-II: ਟੈਕਸ ਦੀ ਵਸੂਲੀ ਘਟਦੀ ਹੈ ਅਤੇ ਭਲਾਈ ਉੱਤੇ ਖ਼ਰਚ ਆਪਣੇ ਆਪ ਵਧਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਨੂੰ ਆਪਣੇ-ਆਪ ਕੰਮ ਕਰਨ ਵਾਲੇ ਸਥਿਰਕ ਕਹਿੰਦੇ ਹਨ, ਕਿਉਂਕਿ ਆਮਦਨ ਘਟਣ ਉੱਤੇ ਇਹ ਮੰਗ ਨੂੰ ਸਹਾਰਾ ਦਿੰਦੇ ਹਨ। ਪੇਂਡੂ ਰੁਜ਼ਗਾਰ ਗਾਰੰਟੀ ਇਸ ਦੀ ਉਦਾਹਰਨ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP006-006",
+  "cpId": "UPSC-ECO-CP-006",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the idea of Ricardian equivalence, consider the following statements:\n1. People save more today because they expect higher taxes later.\n2. A tax cut paid for by borrowing greatly raises total demand.\n3. It says that governments should never borrow.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It says that taxing and borrowing have the same effect on demand. David Ricardo raised the idea and Robert Barro developed it."
+  },
+  "hi": {
+   "stem": "रिकार्डो समतुल्यता के विचार के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. लोग आज अधिक बचाते हैं, क्योंकि उन्हें आगे अधिक कर की आशा होती है।\n2. उधार लेकर की गई कर कटौती से कुल माँग बहुत बढ़ती है।\n3. इसके अनुसार सरकार को कभी उधार नहीं लेना चाहिए।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "इसके अनुसार माँग पर कर और उधार का प्रभाव एक-सा है। विचार डेविड रिकार्डो ने रखा और रॉबर्ट बैरो ने विकसित किया।"
+  },
+  "pa": {
+   "stem": "ਰਿਕਾਰਡੋ ਸਮਾਨਤਾ ਦੇ ਵਿਚਾਰ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਲੋਕ ਅੱਜ ਵੱਧ ਬਚਾਉਂਦੇ ਹਨ, ਕਿਉਂਕਿ ਉਨ੍ਹਾਂ ਨੂੰ ਅੱਗੇ ਵੱਧ ਟੈਕਸ ਦੀ ਆਸ ਹੁੰਦੀ ਹੈ।\n2. ਉਧਾਰ ਲੈ ਕੇ ਕੀਤੀ ਟੈਕਸ ਕਟੌਤੀ ਨਾਲ ਕੁੱਲ ਮੰਗ ਬਹੁਤ ਵਧਦੀ ਹੈ।\n3. ਇਸ ਅਨੁਸਾਰ ਸਰਕਾਰ ਨੂੰ ਕਦੇ ਉਧਾਰ ਨਹੀਂ ਲੈਣਾ ਚਾਹੀਦਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਸ ਅਨੁਸਾਰ ਮੰਗ ਉੱਤੇ ਟੈਕਸ ਅਤੇ ਉਧਾਰ ਦਾ ਅਸਰ ਇੱਕੋ ਜਿਹਾ ਹੈ। ਵਿਚਾਰ ਡੇਵਿਡ ਰਿਕਾਰਡੋ ਨੇ ਰੱਖਿਆ ਅਤੇ ਰੌਬਰਟ ਬੈਰੋ ਨੇ ਅੱਗੇ ਵਧਾਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP006-007",
+  "cpId": "UPSC-ECO-CP-006",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Government receipt and its class):\n1. Sale of shares in public companies – non-debt capital receipt\n2. Dividend from public companies – capital receipt\n3. Market borrowing – debt capital receipt\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A dividend is a non-tax revenue receipt: it creates no debt and reduces no asset."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (सरकारी प्राप्ति और उसका वर्ग):\n1. सार्वजनिक कंपनियों के शेयरों की बिक्री – गैर-ऋण पूँजीगत प्राप्ति\n2. सार्वजनिक कंपनियों से लाभांश – पूँजीगत प्राप्ति\n3. बाज़ार से उधार – ऋण पूँजीगत प्राप्ति\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "लाभांश गैर-कर राजस्व प्राप्ति है: इससे न ऋण बनता है और न परिसंपत्ति घटती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸਰਕਾਰੀ ਪ੍ਰਾਪਤੀ ਅਤੇ ਉਸ ਦਾ ਵਰਗ):\n1. ਸਰਕਾਰੀ ਕੰਪਨੀਆਂ ਦੇ ਸ਼ੇਅਰਾਂ ਦੀ ਵਿਕਰੀ – ਗ਼ੈਰ-ਕਰਜ਼ਾ ਪੂੰਜੀਗਤ ਪ੍ਰਾਪਤੀ\n2. ਸਰਕਾਰੀ ਕੰਪਨੀਆਂ ਤੋਂ ਲਾਭਅੰਸ਼ – ਪੂੰਜੀਗਤ ਪ੍ਰਾਪਤੀ\n3. ਮੰਡੀ ਤੋਂ ਉਧਾਰ – ਕਰਜ਼ੇ ਵਾਲੀ ਪੂੰਜੀਗਤ ਪ੍ਰਾਪਤੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਲਾਭਅੰਸ਼ ਗ਼ੈਰ-ਟੈਕਸ ਮਾਲੀਆ ਪ੍ਰਾਪਤੀ ਹੈ: ਇਸ ਨਾਲ ਨਾ ਕਰਜ਼ਾ ਬਣਦਾ ਹੈ ਅਤੇ ਨਾ ਸੰਪਤੀ ਘਟਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP007-001",
+  "cpId": "UPSC-ECO-CP-007",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the 16th Finance Commission's formula for sharing taxes among States, consider the following statements:\n1. A State's contribution to GDP is a new criterion.\n2. Forest cover has been dropped from it.\n3. Income distance has the largest weight.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Income distance has 42.5% and contribution to GDP has 10%. Tax effort was dropped, not forest. The States' total share stays at 41% for 2026–31."
+  },
+  "hi": {
+   "stem": "राज्यों में कर बाँटने के 16वें वित्त आयोग के सूत्र के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. GDP में राज्य का योगदान एक नया मानदंड है।\n2. इसमें से वन क्षेत्र हटा दिया गया है।\n3. आय दूरी का भार सबसे अधिक है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "आय दूरी का भार 42.5% और GDP में योगदान का 10% है। वन नहीं, कर प्रयास हटाया गया। 2026–31 में राज्यों का कुल हिस्सा 41% ही है।"
+  },
+  "pa": {
+   "stem": "ਰਾਜਾਂ ਵਿੱਚ ਟੈਕਸ ਵੰਡਣ ਦੇ 16ਵੇਂ ਵਿੱਤ ਕਮਿਸ਼ਨ ਦੇ ਫ਼ਾਰਮੂਲੇ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. GDP ਵਿੱਚ ਰਾਜ ਦਾ ਯੋਗਦਾਨ ਇੱਕ ਨਵਾਂ ਪੈਮਾਨਾ ਹੈ।\n2. ਇਸ ਵਿੱਚੋਂ ਜੰਗਲਾਂ ਦਾ ਰਕਬਾ ਹਟਾ ਦਿੱਤਾ ਗਿਆ ਹੈ।\n3. ਆਮਦਨ ਦੂਰੀ ਦਾ ਭਾਰ ਸਭ ਤੋਂ ਵੱਧ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਆਮਦਨ ਦੂਰੀ ਦਾ ਭਾਰ 42.5% ਅਤੇ GDP ਵਿੱਚ ਯੋਗਦਾਨ ਦਾ 10% ਹੈ। ਜੰਗਲ ਨਹੀਂ, ਟੈਕਸ ਯਤਨ ਹਟਾਇਆ ਗਿਆ। 2026–31 ਵਿੱਚ ਰਾਜਾਂ ਦਾ ਕੁੱਲ ਹਿੱਸਾ 41% ਹੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP007-002",
+  "cpId": "UPSC-ECO-CP-007",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the cesses and surcharges of the Union, consider the following statements:\n1. They are kept out of the pool shared with the States.\n2. The Finance Commission fixes their rates.\n3. Money from a cess is meant for any purpose of the Union.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Parliament fixes them. A cess is meant for a stated purpose, such as education, while a surcharge can be used for any Union purpose."
+  },
+  "hi": {
+   "stem": "संघ के उपकर और अधिभार के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये राज्यों के साथ बँटने वाले कोष से बाहर रहते हैं।\n2. इनकी दरें वित्त आयोग तय करता है।\n3. उपकर का धन संघ के किसी भी काम के लिए होता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "इन्हें संसद तय करती है। उपकर घोषित उद्देश्य, जैसे शिक्षा, के लिए होता है, जबकि अधिभार संघ के किसी भी काम में लग सकता है।"
+  },
+  "pa": {
+   "stem": "ਕੇਂਦਰ ਦੇ ਸੈੱਸ ਅਤੇ ਸਰਚਾਰਜ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਰਾਜਾਂ ਨਾਲ ਵੰਡੇ ਜਾਣ ਵਾਲੇ ਫੰਡ ਤੋਂ ਬਾਹਰ ਰਹਿੰਦੇ ਹਨ।\n2. ਇਨ੍ਹਾਂ ਦੀਆਂ ਦਰਾਂ ਵਿੱਤ ਕਮਿਸ਼ਨ ਤੈਅ ਕਰਦਾ ਹੈ।\n3. ਸੈੱਸ ਦਾ ਪੈਸਾ ਕੇਂਦਰ ਦੇ ਕਿਸੇ ਵੀ ਕੰਮ ਲਈ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਨੂੰ ਸੰਸਦ ਤੈਅ ਕਰਦੀ ਹੈ। ਸੈੱਸ ਐਲਾਨੇ ਮਕਸਦ, ਜਿਵੇਂ ਸਿੱਖਿਆ, ਲਈ ਹੁੰਦਾ ਹੈ, ਜਦਕਿ ਸਰਚਾਰਜ ਕੇਂਦਰ ਦੇ ਕਿਸੇ ਵੀ ਕੰਮ ਵਿੱਚ ਲੱਗ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP007-003",
+  "cpId": "UPSC-ECO-CP-007",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Tax term and what it is about):\n1. Tax buoyancy – growth of tax revenue against growth of GDP\n2. Transfer pricing – prices between related companies\n3. GAAR – customs duty on gold\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "GAAR stands for General Anti-Avoidance Rules. They let the tax office reject deals made only to avoid tax."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (कर संबंधी शब्द और उसका विषय):\n1. कर उत्प्लावकता – GDP वृद्धि की तुलना में कर राजस्व की वृद्धि\n2. हस्तांतरण मूल्य निर्धारण – संबंधित कंपनियों के बीच कीमतें\n3. GAAR – सोने पर सीमा शुल्क\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "GAAR का अर्थ सामान्य कर-परिहार रोधी नियम है। इनसे केवल कर बचाने के लिए किए सौदे अस्वीकार किए जा सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਟੈਕਸ ਨਾਲ ਜੁੜਿਆ ਸ਼ਬਦ ਅਤੇ ਉਸ ਦਾ ਵਿਸ਼ਾ):\n1. ਟੈਕਸ ਉਛਾਲ (ਬੋਇੰਸੀ) – GDP ਵਾਧੇ ਦੇ ਮੁਕਾਬਲੇ ਟੈਕਸ ਆਮਦਨ ਦਾ ਵਾਧਾ\n2. ਟ੍ਰਾਂਸਫ਼ਰ ਪ੍ਰਾਈਸਿੰਗ – ਆਪਸ ਵਿੱਚ ਜੁੜੀਆਂ ਕੰਪਨੀਆਂ ਵਿਚਕਾਰ ਕੀਮਤਾਂ\n3. GAAR – ਸੋਨੇ ਉੱਤੇ ਕਸਟਮ ਡਿਊਟੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "GAAR ਦਾ ਅਰਥ ਟੈਕਸ ਬਚਾਉਣ ਦੀਆਂ ਚਾਲਾਂ ਵਿਰੁੱਧ ਆਮ ਨਿਯਮ ਹੈ। ਇਨ੍ਹਾਂ ਨਾਲ ਸਿਰਫ਼ ਟੈਕਸ ਬਚਾਉਣ ਲਈ ਕੀਤੇ ਸੌਦੇ ਰੱਦ ਕੀਤੇ ਜਾ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP007-004",
+  "cpId": "UPSC-ECO-CP-007",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to an inverted duty structure, consider the following statements:\n1. Inputs are taxed at a higher rate than the finished good.\n2. Under GST it can leave a firm with unused tax credit.\n3. In customs duty it protects local makers of the finished good.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It favours importing the finished good over making it at home, so it hurts local makers."
+  },
+  "hi": {
+   "stem": "प्रतिलोम शुल्क संरचना के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. आगत पर तैयार माल से अधिक दर से कर लगता है।\n2. GST में इससे फर्म के पास अप्रयुक्त कर क्रेडिट जमा हो सकता है।\n3. सीमा शुल्क में यह तैयार माल के स्थानीय निर्माताओं को संरक्षण देती है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "इससे देश में बनाने की जगह तैयार माल मँगाने को बढ़ावा मिलता है, इसलिए स्थानीय निर्माताओं को हानि होती है।"
+  },
+  "pa": {
+   "stem": "ਉਲਟੇ ਡਿਊਟੀ ਢਾਂਚੇ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕੱਚੇ ਮਾਲ ਉੱਤੇ ਤਿਆਰ ਮਾਲ ਨਾਲੋਂ ਵੱਧ ਦਰ ਨਾਲ ਟੈਕਸ ਲੱਗਦਾ ਹੈ।\n2. GST ਵਿੱਚ ਇਸ ਨਾਲ ਫ਼ਰਮ ਕੋਲ ਅਣਵਰਤਿਆ ਟੈਕਸ ਕ੍ਰੈਡਿਟ ਇਕੱਠਾ ਹੋ ਸਕਦਾ ਹੈ।\n3. ਕਸਟਮ ਡਿਊਟੀ ਵਿੱਚ ਇਹ ਤਿਆਰ ਮਾਲ ਦੇ ਸਥਾਨਕ ਨਿਰਮਾਤਾਵਾਂ ਨੂੰ ਸੁਰੱਖਿਆ ਦਿੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਸ ਨਾਲ ਦੇਸ਼ ਵਿੱਚ ਬਣਾਉਣ ਦੀ ਥਾਂ ਤਿਆਰ ਮਾਲ ਬਾਹਰੋਂ ਮੰਗਵਾਉਣ ਨੂੰ ਹੁਲਾਰਾ ਮਿਲਦਾ ਹੈ, ਇਸ ਲਈ ਸਥਾਨਕ ਨਿਰਮਾਤਾਵਾਂ ਨੂੰ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP007-005",
+  "cpId": "UPSC-ECO-CP-007",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Income tax in India takes a larger share from higher incomes.\nStatement-II: A uniform tax on goods weighs more heavily on poor families than on rich ones.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Income tax is progressive because its rates rise with income. A uniform tax on goods is regressive because poor families spend most of what they earn."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: भारत में आयकर ऊँची आय से बड़ा हिस्सा लेता है।\nकथन-II: वस्तुओं पर एक समान कर अमीर की तुलना में गरीब परिवारों पर अधिक भारी पड़ता है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "आयकर प्रगामी है, क्योंकि आय के साथ दर बढ़ती है। वस्तुओं पर एक समान कर प्रतिगामी है, क्योंकि गरीब परिवार अपनी अधिकांश आय खर्च कर देते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਭਾਰਤ ਵਿੱਚ ਆਮਦਨ ਟੈਕਸ ਉੱਚੀ ਆਮਦਨ ਤੋਂ ਵੱਡਾ ਹਿੱਸਾ ਲੈਂਦਾ ਹੈ।\nਬਿਆਨ-II: ਵਸਤਾਂ ਉੱਤੇ ਇੱਕੋ ਜਿਹਾ ਟੈਕਸ ਅਮੀਰਾਂ ਨਾਲੋਂ ਗ਼ਰੀਬ ਪਰਿਵਾਰਾਂ ਉੱਤੇ ਵੱਧ ਭਾਰੂ ਪੈਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਆਮਦਨ ਟੈਕਸ ਪ੍ਰਗਤੀਸ਼ੀਲ ਹੈ, ਕਿਉਂਕਿ ਆਮਦਨ ਨਾਲ ਦਰ ਵਧਦੀ ਹੈ। ਵਸਤਾਂ ਉੱਤੇ ਇੱਕੋ ਜਿਹਾ ਟੈਕਸ ਗ਼ਰੀਬਾਂ ਉੱਤੇ ਵੱਧ ਭਾਰੂ ਹੈ, ਕਿਉਂਕਿ ਉਹ ਆਪਣੀ ਬਹੁਤੀ ਆਮਦਨ ਖ਼ਰਚ ਕਰ ਦਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP008-001",
+  "cpId": "UPSC-ECO-CP-008",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to effective exchange rates, consider the following statements:\n1. NEER compares the rupee with a basket of currencies.\n2. REER ignores the difference in inflation between countries.\n3. A rise in REER makes a country's exports less competitive.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "REER is NEER adjusted for inflation at home and abroad. It can rise even when the rupee is steady, if Indian prices rise faster."
+  },
+  "hi": {
+   "stem": "प्रभावी विनिमय दरों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. NEER रुपये की तुलना मुद्राओं के समूह से करती है।\n2. REER देशों के बीच महँगाई के अंतर को नहीं गिनती।\n3. REER बढ़ने से देश के निर्यात की प्रतिस्पर्धा घटती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "REER देश और विदेश की महँगाई से समायोजित NEER है। भारतीय कीमतें तेज़ी से बढ़ें तो रुपया स्थिर रहने पर भी यह बढ़ सकती है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਭਾਵੀ ਵਟਾਂਦਰਾ ਦਰਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. NEER ਰੁਪਏ ਦੀ ਤੁਲਨਾ ਮੁਦਰਾਵਾਂ ਦੇ ਸਮੂਹ ਨਾਲ ਕਰਦੀ ਹੈ।\n2. REER ਦੇਸ਼ਾਂ ਵਿਚਕਾਰ ਮਹਿੰਗਾਈ ਦੇ ਫ਼ਰਕ ਨੂੰ ਨਹੀਂ ਗਿਣਦੀ।\n3. REER ਵਧਣ ਨਾਲ ਦੇਸ਼ ਦੀ ਬਰਾਮਦ ਮੁਕਾਬਲੇ ਵਿੱਚ ਪਿੱਛੇ ਪੈਂਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "REER ਦੇਸ਼ ਅਤੇ ਵਿਦੇਸ਼ ਦੀ ਮਹਿੰਗਾਈ ਅਨੁਸਾਰ ਸੋਧੀ ਹੋਈ NEER ਹੈ। ਭਾਰਤੀ ਕੀਮਤਾਂ ਤੇਜ਼ੀ ਨਾਲ ਵਧਣ ਤਾਂ ਰੁਪਿਆ ਟਿਕਿਆ ਰਹਿਣ ਉੱਤੇ ਵੀ ਇਹ ਵਧ ਸਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP008-002",
+  "cpId": "UPSC-ECO-CP-008",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the three goals in the 'impossible trinity', consider the following statements:\n1. A fixed exchange rate is one of them.\n2. Free movement of capital is one of them.\n3. An independent monetary policy is one of them.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A country can have only two of the three in full at the same time. The idea is linked with economists Robert Mundell and Marcus Fleming."
+  },
+  "hi": {
+   "stem": "'असंभव त्रयी' के तीन लक्ष्यों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. स्थिर विनिमय दर इनमें से एक है।\n2. पूँजी का मुक्त प्रवाह इनमें से एक है।\n3. स्वतंत्र मौद्रिक नीति इनमें से एक है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कोई देश एक साथ तीनों में से केवल दो पूरी तरह पा सकता है। यह विचार अर्थशास्त्री रॉबर्ट मुंडेल और मार्कस फ्लेमिंग से जुड़ा है।"
+  },
+  "pa": {
+   "stem": "'ਅਸੰਭਵ ਤਿੱਕੜੀ' ਦੇ ਤਿੰਨ ਟੀਚਿਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਪੱਕੀ ਵਟਾਂਦਰਾ ਦਰ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।\n2. ਪੂੰਜੀ ਦਾ ਖੁੱਲ੍ਹਾ ਵਹਾਅ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।\n3. ਸੁਤੰਤਰ ਮੁਦਰਾ ਨੀਤੀ ਇਨ੍ਹਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕੋਈ ਦੇਸ਼ ਇੱਕੋ ਸਮੇਂ ਤਿੰਨਾਂ ਵਿੱਚੋਂ ਸਿਰਫ਼ ਦੋ ਪੂਰੀ ਤਰ੍ਹਾਂ ਹਾਸਲ ਕਰ ਸਕਦਾ ਹੈ। ਇਹ ਵਿਚਾਰ ਅਰਥ-ਸ਼ਾਸਤਰੀ ਰੌਬਰਟ ਮੁੰਡੇਲ ਅਤੇ ਮਾਰਕਸ ਫਲੇਮਿੰਗ ਨਾਲ ਜੁੜਿਆ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP008-003",
+  "cpId": "UPSC-ECO-CP-008",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the balance of payments, consider the following statements:\n1. Money sent home by workers is in the current account.\n2. Foreign direct investment is in the capital account.\n3. A loan taken by an Indian firm abroad is in the current account.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The loan is in the capital account, but the interest paid on it is in the current account."
+  },
+  "hi": {
+   "stem": "भुगतान संतुलन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. श्रमिकों का भेजा धन चालू खाते में आता है।\n2. प्रत्यक्ष विदेशी निवेश पूँजी खाते में आता है।\n3. भारतीय फर्म का विदेश से लिया ऋण चालू खाते में आता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "ऋण पूँजी खाते में आता है, पर उस पर दिया ब्याज चालू खाते में।"
+  },
+  "pa": {
+   "stem": "ਭੁਗਤਾਨ ਸੰਤੁਲਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕਾਮਿਆਂ ਦਾ ਭੇਜਿਆ ਪੈਸਾ ਚਾਲੂ ਖਾਤੇ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।\n2. ਸਿੱਧਾ ਵਿਦੇਸ਼ੀ ਨਿਵੇਸ਼ ਪੂੰਜੀ ਖਾਤੇ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।\n3. ਭਾਰਤੀ ਫ਼ਰਮ ਦਾ ਵਿਦੇਸ਼ ਤੋਂ ਲਿਆ ਕਰਜ਼ਾ ਚਾਲੂ ਖਾਤੇ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਕਰਜ਼ਾ ਪੂੰਜੀ ਖਾਤੇ ਵਿੱਚ ਆਉਂਦਾ ਹੈ, ਪਰ ਉਸ ਉੱਤੇ ਦਿੱਤਾ ਵਿਆਜ ਚਾਲੂ ਖਾਤੇ ਵਿੱਚ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP008-004",
+  "cpId": "UPSC-ECO-CP-008",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the convertibility of the rupee, consider the following statements:\n1. It is full on the current account.\n2. It is full on the capital account.\n3. The Tarapore Committee opposed any opening of the capital account.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Full current account convertibility came in 1994. The Tarapore Committees (1997 and 2006) suggested opening the capital account step by step, once certain conditions were met."
+  },
+  "hi": {
+   "stem": "रुपये की परिवर्तनीयता के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह चालू खाते पर पूर्ण है।\n2. यह पूँजी खाते पर पूर्ण है।\n3. तारापोर समिति ने पूँजी खाता खोलने का पूर्ण विरोध किया।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "चालू खाते पर पूर्ण परिवर्तनीयता 1994 में आई। तारापोर समितियों (1997 और 2006) ने शर्तें पूरी होने पर पूँजी खाता चरणों में खोलने का सुझाव दिया।"
+  },
+  "pa": {
+   "stem": "ਰੁਪਏ ਨੂੰ ਵਿਦੇਸ਼ੀ ਮੁਦਰਾ ਵਿੱਚ ਬਦਲਣ ਦੀ ਖੁੱਲ੍ਹ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਚਾਲੂ ਖਾਤੇ ਉੱਤੇ ਇਹ ਪੂਰੀ ਹੈ।\n2. ਪੂੰਜੀ ਖਾਤੇ ਉੱਤੇ ਇਹ ਪੂਰੀ ਹੈ।\n3. ਤਾਰਾਪੋਰ ਕਮੇਟੀ ਨੇ ਪੂੰਜੀ ਖਾਤਾ ਖੋਲ੍ਹਣ ਦਾ ਪੂਰਾ ਵਿਰੋਧ ਕੀਤਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਚਾਲੂ ਖਾਤੇ ਉੱਤੇ ਪੂਰੀ ਖੁੱਲ੍ਹ 1994 ਵਿੱਚ ਆਈ। ਤਾਰਾਪੋਰ ਕਮੇਟੀਆਂ (1997 ਅਤੇ 2006) ਨੇ ਸ਼ਰਤਾਂ ਪੂਰੀਆਂ ਹੋਣ ਉੱਤੇ ਪੂੰਜੀ ਖਾਤਾ ਪੜਾਅਵਾਰ ਖੋਲ੍ਹਣ ਦਾ ਸੁਝਾਅ ਦਿੱਤਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP008-005",
+  "cpId": "UPSC-ECO-CP-008",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to what is counted in India's foreign exchange reserves, consider the following statements:\n1. Gold held by the RBI is counted.\n2. Gold held by Indian families is counted.\n3. India's reserve tranche position in the IMF is counted.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "The four parts are foreign currency assets, gold, SDRs and the reserve tranche position. Foreign currency assets are the largest."
+  },
+  "hi": {
+   "stem": "भारत के विदेशी मुद्रा भंडार में गिनी जाने वाली मदों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. RBI का सोना गिना जाता है।\n2. भारतीय परिवारों का सोना गिना जाता है।\n3. IMF में भारत की आरक्षित अंश स्थिति गिनी जाती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "चार भाग हैं: विदेशी मुद्रा परिसंपत्तियाँ, सोना, SDR और आरक्षित अंश स्थिति। सबसे बड़ा भाग विदेशी मुद्रा परिसंपत्तियाँ हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਵਿਦੇਸ਼ੀ ਮੁਦਰਾ ਭੰਡਾਰ ਵਿੱਚ ਗਿਣੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਚੀਜ਼ਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. RBI ਕੋਲ ਰੱਖਿਆ ਸੋਨਾ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।\n2. ਭਾਰਤੀ ਪਰਿਵਾਰਾਂ ਕੋਲ ਰੱਖਿਆ ਸੋਨਾ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।\n3. IMF ਵਿੱਚ ਭਾਰਤ ਦੀ ਰਾਖਵੇਂ ਹਿੱਸੇ (ਰਿਜ਼ਰਵ ਟ੍ਰਾਂਚ) ਦੀ ਰਕਮ ਗਿਣੀ ਜਾਂਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਚਾਰ ਹਿੱਸੇ ਹਨ: ਵਿਦੇਸ਼ੀ ਮੁਦਰਾ ਸੰਪਤੀਆਂ, ਸੋਨਾ, SDR ਅਤੇ ਰਿਜ਼ਰਵ ਟ੍ਰਾਂਚ। ਸਭ ਤੋਂ ਵੱਡਾ ਹਿੱਸਾ ਵਿਦੇਸ਼ੀ ਮੁਦਰਾ ਸੰਪਤੀਆਂ ਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP008-006",
+  "cpId": "UPSC-ECO-CP-008",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: A foreign bank can keep a rupee account with an Indian bank to settle trade.\nStatement-II: The rupee is one of the currencies in the SDR basket.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Such an account is called a Special Rupee Vostro Account, allowed since 2022. The SDR basket has the dollar, euro, yuan, yen and pound."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: विदेशी बैंक व्यापार निपटान के लिए भारतीय बैंक में रुपया खाता रख सकता है।\nकथन-II: रुपया SDR समूह की मुद्राओं में से एक है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "ऐसे खाते को विशेष रुपया वोस्ट्रो खाता कहते हैं, जिसकी अनुमति 2022 से है। SDR समूह में डॉलर, यूरो, युआन, येन और पाउंड हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਵਿਦੇਸ਼ੀ ਬੈਂਕ ਵਪਾਰ ਦੇ ਨਿਪਟਾਰੇ ਲਈ ਭਾਰਤੀ ਬੈਂਕ ਵਿੱਚ ਰੁਪਏ ਦਾ ਖਾਤਾ ਰੱਖ ਸਕਦਾ ਹੈ।\nਬਿਆਨ-II: ਰੁਪਿਆ SDR ਸਮੂਹ ਦੀਆਂ ਮੁਦਰਾਵਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਅਜਿਹੇ ਖਾਤੇ ਨੂੰ ਵਿਸ਼ੇਸ਼ ਰੁਪਿਆ ਵੋਸਟਰੋ ਖਾਤਾ ਕਹਿੰਦੇ ਹਨ, ਜਿਸ ਦੀ ਆਗਿਆ 2022 ਤੋਂ ਹੈ। SDR ਸਮੂਹ ਵਿੱਚ ਡਾਲਰ, ਯੂਰੋ, ਯੁਆਨ, ਯੇਨ ਅਤੇ ਪੌਂਡ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP008-007",
+  "cpId": "UPSC-ECO-CP-008",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the 'Dutch disease', consider the following statements:\n1. It can follow a sudden rise in exports of oil or gas.\n2. The country's currency becomes stronger.\n3. Its factory exports get a boost.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A strong currency makes other exports costly, so factories suffer. The name comes from the Netherlands after its natural gas finds."
+  },
+  "hi": {
+   "stem": "'डच रोग' के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह तेल या गैस के निर्यात में अचानक वृद्धि के बाद हो सकता है।\n2. देश की मुद्रा मज़बूत हो जाती है।\n3. उसके कारखानों के निर्यात को बढ़ावा मिलता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "मज़बूत मुद्रा से अन्य निर्यात महँगे होते हैं और कारखानों को हानि होती है। नाम नीदरलैंड में प्राकृतिक गैस मिलने के बाद पड़ा।"
+  },
+  "pa": {
+   "stem": "'ਡੱਚ ਰੋਗ' ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਤੇਲ ਜਾਂ ਗੈਸ ਦੀ ਬਰਾਮਦ ਵਿੱਚ ਅਚਾਨਕ ਵਾਧੇ ਤੋਂ ਬਾਅਦ ਹੋ ਸਕਦਾ ਹੈ।\n2. ਦੇਸ਼ ਦੀ ਮੁਦਰਾ ਮਜ਼ਬੂਤ ਹੋ ਜਾਂਦੀ ਹੈ।\n3. ਉਸ ਦੇ ਕਾਰਖ਼ਾਨਿਆਂ ਦੀ ਬਰਾਮਦ ਨੂੰ ਹੁਲਾਰਾ ਮਿਲਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਮਜ਼ਬੂਤ ਮੁਦਰਾ ਨਾਲ ਹੋਰ ਬਰਾਮਦ ਮਹਿੰਗੀ ਹੁੰਦੀ ਹੈ ਅਤੇ ਕਾਰਖ਼ਾਨਿਆਂ ਨੂੰ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ। ਨਾਂ ਨੀਦਰਲੈਂਡ ਵਿੱਚ ਕੁਦਰਤੀ ਗੈਸ ਮਿਲਣ ਤੋਂ ਬਾਅਦ ਪਿਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP009-001",
+  "cpId": "UPSC-ECO-CP-009",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (WTO farm subsidy box and its feature):\n1. Amber Box – support that distorts trade\n2. Green Box – farm research and training\n3. Blue Box – support that raises output without limit\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Blue Box is for payments that require farmers to limit their output. Only the Amber Box is subject to reduction limits."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (WTO की कृषि सब्सिडी पेटी और उसकी विशेषता):\n1. एम्बर बॉक्स – व्यापार को विकृत करने वाली सहायता\n2. ग्रीन बॉक्स – कृषि अनुसंधान और प्रशिक्षण\n3. ब्लू बॉक्स – बिना सीमा उत्पादन बढ़ाने वाली सहायता\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ब्लू बॉक्स में वे भुगतान आते हैं जिनमें किसानों को उत्पादन सीमित रखना होता है। कटौती की सीमा केवल एम्बर बॉक्स पर लागू है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (WTO ਦਾ ਖੇਤੀ ਸਬਸਿਡੀ ਬਕਸਾ ਅਤੇ ਉਸ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ):\n1. ਐਂਬਰ ਬਾਕਸ – ਵਪਾਰ ਨੂੰ ਵਿਗਾੜਨ ਵਾਲੀ ਮਦਦ\n2. ਗ੍ਰੀਨ ਬਾਕਸ – ਖੇਤੀ ਖੋਜ ਅਤੇ ਸਿਖਲਾਈ\n3. ਬਲੂ ਬਾਕਸ – ਬਿਨਾਂ ਹੱਦ ਉਤਪਾਦਨ ਵਧਾਉਣ ਵਾਲੀ ਮਦਦ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਬਲੂ ਬਾਕਸ ਵਿੱਚ ਉਹ ਭੁਗਤਾਨ ਆਉਂਦੇ ਹਨ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਕਿਸਾਨਾਂ ਨੂੰ ਉਤਪਾਦਨ ਸੀਮਤ ਰੱਖਣਾ ਪੈਂਦਾ ਹੈ। ਕਟੌਤੀ ਦੀ ਹੱਦ ਸਿਰਫ਼ ਐਂਬਰ ਬਾਕਸ ਉੱਤੇ ਲਾਗੂ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP009-002",
+  "cpId": "UPSC-ECO-CP-009",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to trade remedy duties, consider the following statements:\n1. Anti-dumping duty is used when goods are sold below their normal price.\n2. Countervailing duty is used against foreign subsidies.\n3. Safeguard duty needs proof of unfair trade.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "A safeguard duty is a temporary shield against a sudden rise in imports, even if the trade is fair."
+  },
+  "hi": {
+   "stem": "व्यापार उपचार शुल्कों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. सामान्य मूल्य से कम पर माल बेचे जाने पर एंटी-डंपिंग शुल्क लगता है।\n2. प्रतिकारी शुल्क विदेशी सब्सिडी के विरुद्ध लगता है।\n3. रक्षोपाय शुल्क के लिए अनुचित व्यापार का प्रमाण चाहिए।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "रक्षोपाय शुल्क आयात में अचानक वृद्धि से अस्थायी बचाव है, चाहे व्यापार उचित ही हो।"
+  },
+  "pa": {
+   "stem": "ਵਪਾਰ ਬਚਾਅ ਡਿਊਟੀਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਆਮ ਕੀਮਤ ਤੋਂ ਘੱਟ ਉੱਤੇ ਮਾਲ ਵੇਚੇ ਜਾਣ ਉੱਤੇ ਐਂਟੀ-ਡੰਪਿੰਗ ਡਿਊਟੀ ਲੱਗਦੀ ਹੈ।\n2. ਜਵਾਬੀ (ਕਾਊਂਟਰਵੇਲਿੰਗ) ਡਿਊਟੀ ਵਿਦੇਸ਼ੀ ਸਬਸਿਡੀ ਵਿਰੁੱਧ ਲੱਗਦੀ ਹੈ।\n3. ਸੇਫ਼ਗਾਰਡ ਡਿਊਟੀ ਲਈ ਗ਼ਲਤ ਵਪਾਰ ਦਾ ਸਬੂਤ ਚਾਹੀਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਸੇਫ਼ਗਾਰਡ ਡਿਊਟੀ ਦਰਾਮਦ ਵਿੱਚ ਅਚਾਨਕ ਵਾਧੇ ਤੋਂ ਆਰਜ਼ੀ ਬਚਾਅ ਹੈ, ਭਾਵੇਂ ਵਪਾਰ ਜਾਇਜ਼ ਹੀ ਹੋਵੇ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP009-003",
+  "cpId": "UPSC-ECO-CP-009",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the basic rules of the WTO, consider the following statements:\n1. The Most Favoured Nation rule means equal treatment of all members.\n2. Free trade agreements are allowed as an exception to that rule.\n3. National treatment means treating imported and local goods alike after entry.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Despite its name, 'Most Favoured Nation' does not mean special favour. Customs duty at the border does not break national treatment."
+  },
+  "hi": {
+   "stem": "WTO के मूल नियमों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. सर्वाधिक अनुकूल राष्ट्र नियम का अर्थ सभी सदस्यों से समान व्यवहार है।\n2. मुक्त व्यापार समझौते उस नियम के अपवाद के रूप में मान्य हैं।\n3. राष्ट्रीय व्यवहार का अर्थ प्रवेश के बाद आयातित और स्थानीय माल से समान व्यवहार है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "नाम के विपरीत, 'सर्वाधिक अनुकूल राष्ट्र' का अर्थ विशेष कृपा नहीं है। सीमा पर लगने वाला शुल्क राष्ट्रीय व्यवहार का उल्लंघन नहीं है।"
+  },
+  "pa": {
+   "stem": "WTO ਦੇ ਮੁੱਢਲੇ ਨਿਯਮਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਭ ਤੋਂ ਤਰਜੀਹੀ ਦੇਸ਼ (MFN) ਨਿਯਮ ਦਾ ਅਰਥ ਸਾਰੇ ਮੈਂਬਰਾਂ ਨਾਲ ਬਰਾਬਰ ਵਰਤਾਓ ਹੈ।\n2. ਮੁਕਤ ਵਪਾਰ ਸਮਝੌਤੇ ਉਸ ਨਿਯਮ ਦੇ ਅਪਵਾਦ ਵਜੋਂ ਮੰਨੇ ਜਾਂਦੇ ਹਨ।\n3. ਕੌਮੀ ਵਰਤਾਓ ਨਿਯਮ ਦਾ ਅਰਥ ਦਾਖ਼ਲੇ ਤੋਂ ਬਾਅਦ ਦਰਾਮਦ ਅਤੇ ਸਥਾਨਕ ਮਾਲ ਨਾਲ ਬਰਾਬਰ ਵਰਤਾਓ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਨਾਂ ਤੋਂ ਉਲਟ, 'ਸਭ ਤੋਂ ਤਰਜੀਹੀ ਦੇਸ਼' ਦਾ ਅਰਥ ਖ਼ਾਸ ਮਿਹਰਬਾਨੀ ਨਹੀਂ ਹੈ। ਸਰਹੱਦ ਉੱਤੇ ਲੱਗਦੀ ਡਿਊਟੀ ਕੌਮੀ ਵਰਤਾਓ ਨਿਯਮ ਦੀ ਉਲੰਘਣਾ ਨਹੀਂ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP009-004",
+  "cpId": "UPSC-ECO-CP-009",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the European Union's carbon border charge (CBAM), consider the following statements:\n1. It is based on the carbon released in making the goods.\n2. It covers iron and steel.\n3. It is charged on goods that the EU exports.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It is charged on imports into the EU. It aims to stop firms from moving to countries with weak climate rules, which is called carbon leakage."
+  },
+  "hi": {
+   "stem": "यूरोपीय संघ के कार्बन सीमा शुल्क (CBAM) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह माल बनाने में निकले कार्बन पर आधारित है।\n2. इसमें लोहा और इस्पात शामिल है।\n3. यह यूरोपीय संघ के निर्यात पर लगता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह यूरोपीय संघ में आने वाले आयात पर लगता है। उद्देश्य फर्मों को ढीले जलवायु नियम वाले देशों में जाने से रोकना है, जिसे कार्बन रिसाव कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਯੂਰਪੀ ਸੰਘ ਦੇ ਕਾਰਬਨ ਸਰਹੱਦੀ ਟੈਕਸ (CBAM) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਮਾਲ ਬਣਾਉਣ ਵਿੱਚ ਨਿਕਲੀ ਕਾਰਬਨ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ।\n2. ਇਸ ਵਿੱਚ ਲੋਹਾ ਅਤੇ ਇਸਪਾਤ ਸ਼ਾਮਲ ਹੈ।\n3. ਇਹ ਯੂਰਪੀ ਸੰਘ ਦੀ ਬਰਾਮਦ ਉੱਤੇ ਲੱਗਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਯੂਰਪੀ ਸੰਘ ਵਿੱਚ ਆਉਣ ਵਾਲੀ ਦਰਾਮਦ ਉੱਤੇ ਲੱਗਦਾ ਹੈ। ਮਕਸਦ ਫ਼ਰਮਾਂ ਨੂੰ ਢਿੱਲੇ ਜਲਵਾਯੂ ਨਿਯਮਾਂ ਵਾਲੇ ਦੇਸ਼ਾਂ ਵਿੱਚ ਜਾਣ ਤੋਂ ਰੋਕਣਾ ਹੈ, ਜਿਸ ਨੂੰ ਕਾਰਬਨ ਲੀਕੇਜ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP009-005",
+  "cpId": "UPSC-ECO-CP-009",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the WTO 'peace clause', consider the following statements:\n1. It protects public stocks of food bought at support prices from legal challenge.\n2. It was agreed at Doha in 2001.\n3. It lets countries export such stocks freely.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It was agreed at Bali in 2013. India has used it for its rice programme."
+  },
+  "hi": {
+   "stem": "WTO के 'शांति खंड' के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह समर्थन मूल्य पर खरीदे सार्वजनिक खाद्य भंडार को कानूनी चुनौती से बचाता है।\n2. यह 2001 में दोहा में तय हुआ।\n3. यह देशों को ऐसे भंडार का मुक्त निर्यात करने देता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह 2013 में बाली में तय हुआ। भारत ने अपने चावल कार्यक्रम के लिए इसका प्रयोग किया है।"
+  },
+  "pa": {
+   "stem": "WTO ਦੀ 'ਸ਼ਾਂਤੀ ਧਾਰਾ' (ਪੀਸ ਕਲਾਜ਼) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਸਮਰਥਨ ਮੁੱਲ ਉੱਤੇ ਖ਼ਰੀਦੇ ਸਰਕਾਰੀ ਅਨਾਜ ਭੰਡਾਰ ਨੂੰ ਕਾਨੂੰਨੀ ਚੁਣੌਤੀ ਤੋਂ ਬਚਾਉਂਦੀ ਹੈ।\n2. ਇਹ 2001 ਵਿੱਚ ਦੋਹਾ ਵਿੱਚ ਤੈਅ ਹੋਈ।\n3. ਇਹ ਦੇਸ਼ਾਂ ਨੂੰ ਅਜਿਹੇ ਭੰਡਾਰ ਦੀ ਖੁੱਲ੍ਹੀ ਬਰਾਮਦ ਕਰਨ ਦਿੰਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ 2013 ਵਿੱਚ ਬਾਲੀ ਵਿੱਚ ਤੈਅ ਹੋਈ। ਭਾਰਤ ਨੇ ਆਪਣੇ ਚੌਲ ਪ੍ਰੋਗਰਾਮ ਲਈ ਇਸ ਦੀ ਵਰਤੋਂ ਕੀਤੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP009-006",
+  "cpId": "UPSC-ECO-CP-009",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (WTO agreement and its subject):\n1. TRIMS – patents\n2. GATS – trade in farm goods\n3. SPS – food safety and plant health\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "TRIMS deals with investment rules and GATS with trade in services. TRIPS is the agreement that covers patents."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (WTO समझौता और उसका विषय):\n1. TRIMS – पेटेंट\n2. GATS – कृषि वस्तुओं का व्यापार\n3. SPS – खाद्य सुरक्षा और पादप स्वास्थ्य\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "TRIMS निवेश नियमों और GATS सेवाओं के व्यापार के बारे में है। पेटेंट TRIPS समझौते में आते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (WTO ਸਮਝੌਤਾ ਅਤੇ ਉਸ ਦਾ ਵਿਸ਼ਾ):\n1. TRIMS – ਪੇਟੈਂਟ\n2. GATS – ਖੇਤੀ ਵਸਤਾਂ ਦਾ ਵਪਾਰ\n3. SPS – ਖਾਣੇ ਦੀ ਸੁਰੱਖਿਆ ਅਤੇ ਬੂਟਿਆਂ ਦੀ ਸਿਹਤ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "TRIMS ਨਿਵੇਸ਼ ਨਿਯਮਾਂ ਅਤੇ GATS ਸੇਵਾਵਾਂ ਦੇ ਵਪਾਰ ਬਾਰੇ ਹੈ। ਪੇਟੈਂਟ TRIPS ਸਮਝੌਤੇ ਵਿੱਚ ਆਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP010-001",
+  "cpId": "UPSC-ECO-CP-010",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Measure of farm cost and what it includes):\n1. A2 – costs the farmer actually pays\n2. FL – unpaid work of the family\n3. C2 – also rent and interest on own land and capital\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "C2 is the widest measure. The government's rule of one and a half times the cost uses A2+FL, not C2."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (कृषि लागत का माप और उसमें शामिल मद):\n1. A2 – किसान द्वारा वास्तव में चुकाई लागत\n2. FL – परिवार का बिना वेतन श्रम\n3. C2 – अपनी भूमि और पूँजी का किराया और ब्याज भी\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "C2 सबसे व्यापक माप है। लागत के डेढ़ गुने का सरकारी नियम A2+FL पर आधारित है, C2 पर नहीं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਖੇਤੀ ਲਾਗਤ ਦਾ ਮਾਪ ਅਤੇ ਉਸ ਵਿੱਚ ਸ਼ਾਮਲ ਚੀਜ਼ਾਂ):\n1. A2 – ਕਿਸਾਨ ਵੱਲੋਂ ਅਸਲ ਵਿੱਚ ਦਿੱਤੀ ਲਾਗਤ\n2. FL – ਪਰਿਵਾਰ ਦੀ ਬਿਨਾਂ ਤਨਖ਼ਾਹ ਮਿਹਨਤ\n3. C2 – ਆਪਣੀ ਜ਼ਮੀਨ ਅਤੇ ਪੂੰਜੀ ਦਾ ਕਿਰਾਇਆ ਅਤੇ ਵਿਆਜ ਵੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "C2 ਸਭ ਤੋਂ ਵਿਆਪਕ ਮਾਪ ਹੈ। ਲਾਗਤ ਦੇ ਡੇਢ ਗੁਣਾ ਵਾਲਾ ਸਰਕਾਰੀ ਨਿਯਮ A2+FL ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ, C2 ਉੱਤੇ ਨਹੀਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP010-002",
+  "cpId": "UPSC-ECO-CP-010",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the prices paid for sugarcane, consider the following statements:\n1. Sugar mills must pay at least the Fair and Remunerative Price.\n2. State governments fix the Fair and Remunerative Price.\n3. The Food Corporation of India buys the cane at this price.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Centre fixes the FRP and the mills buy the cane. Some States, such as Punjab and Uttar Pradesh, announce their own higher price (SAP)."
+  },
+  "hi": {
+   "stem": "गन्ने के मूल्यों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. चीनी मिलों को कम से कम उचित एवं लाभकारी मूल्य (FRP) देना होता है।\n2. FRP राज्य सरकारें तय करती हैं।\n3. इस मूल्य पर गन्ना भारतीय खाद्य निगम खरीदता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "FRP केंद्र तय करता है और गन्ना मिलें खरीदती हैं। पंजाब और उत्तर प्रदेश जैसे कुछ राज्य अपना अधिक मूल्य (SAP) घोषित करते हैं।"
+  },
+  "pa": {
+   "stem": "ਗੰਨੇ ਦੇ ਮੁੱਲਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਖੰਡ ਮਿੱਲਾਂ ਨੂੰ ਘੱਟੋ-ਘੱਟ ਵਾਜਬ ਅਤੇ ਲਾਹੇਵੰਦ ਮੁੱਲ (FRP) ਦੇਣਾ ਪੈਂਦਾ ਹੈ।\n2. FRP ਰਾਜ ਸਰਕਾਰਾਂ ਤੈਅ ਕਰਦੀਆਂ ਹਨ।\n3. ਇਸ ਮੁੱਲ ਉੱਤੇ ਗੰਨਾ ਭਾਰਤੀ ਖਾਧ ਨਿਗਮ (FCI) ਖ਼ਰੀਦਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "FRP ਕੇਂਦਰ ਤੈਅ ਕਰਦਾ ਹੈ ਅਤੇ ਗੰਨਾ ਮਿੱਲਾਂ ਖ਼ਰੀਦਦੀਆਂ ਹਨ। ਪੰਜਾਬ ਅਤੇ ਉੱਤਰ ਪ੍ਰਦੇਸ਼ ਵਰਗੇ ਕੁਝ ਰਾਜ ਆਪਣਾ ਵੱਧ ਮੁੱਲ (SAP) ਐਲਾਨਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP010-003",
+  "cpId": "UPSC-ECO-CP-010",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to India's food subsidy, consider the following statements:\n1. It covers the gap between the economic cost of grain and its issue price.\n2. The economic cost includes storage and transport.\n3. It grows if the support price rises and the issue price stays the same.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "A higher support price makes the grain costlier for the government. The issue price is what ration card holders are charged, if anything."
+  },
+  "hi": {
+   "stem": "भारत की खाद्य सब्सिडी के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह अनाज की आर्थिक लागत और निर्गम मूल्य का अंतर भरती है।\n2. आर्थिक लागत में भंडारण और परिवहन शामिल है।\n3. समर्थन मूल्य बढ़े और निर्गम मूल्य वही रहे तो यह बढ़ती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "समर्थन मूल्य बढ़ने पर अनाज सरकार को महँगा पड़ता है। निर्गम मूल्य वह है जो राशन कार्ड धारक से लिया जाता है, यदि कुछ लिया जाए।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੀ ਖਾਧ ਸਬਸਿਡੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਅਨਾਜ ਦੀ ਆਰਥਿਕ ਲਾਗਤ ਅਤੇ ਵੰਡ ਮੁੱਲ ਦਾ ਫ਼ਰਕ ਪੂਰਾ ਕਰਦੀ ਹੈ।\n2. ਆਰਥਿਕ ਲਾਗਤ ਵਿੱਚ ਭੰਡਾਰਨ ਅਤੇ ਢੋਆ-ਢੁਆਈ ਸ਼ਾਮਲ ਹੈ।\n3. ਸਮਰਥਨ ਮੁੱਲ ਵਧੇ ਅਤੇ ਵੰਡ ਮੁੱਲ ਉਹੀ ਰਹੇ ਤਾਂ ਇਹ ਵਧਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਸਮਰਥਨ ਮੁੱਲ ਵਧਣ ਉੱਤੇ ਅਨਾਜ ਸਰਕਾਰ ਨੂੰ ਮਹਿੰਗਾ ਪੈਂਦਾ ਹੈ। ਵੰਡ ਮੁੱਲ ਉਹ ਹੈ ਜੋ ਰਾਸ਼ਨ ਕਾਰਡ ਧਾਰਕ ਤੋਂ ਲਿਆ ਜਾਂਦਾ ਹੈ, ਜੇ ਕੁਝ ਲਿਆ ਜਾਵੇ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP010-004",
+  "cpId": "UPSC-ECO-CP-010",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The price of crops such as onion often swings from year to year.\nStatement-II: Farmers decide how much to sow by looking at last season's price.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "A high price leads to more sowing and then a glut; a low price leads to less sowing and then a shortage. This is called the cobweb cycle."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: प्याज जैसी फसलों का दाम प्रायः साल-दर-साल बहुत घटता-बढ़ता है।\nकथन-II: किसान पिछले मौसम का दाम देखकर बुवाई तय करते हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "ऊँचे दाम से अधिक बुवाई और फिर अधिकता होती है; कम दाम से कम बुवाई और फिर कमी। इसे मकड़जाल चक्र कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਪਿਆਜ਼ ਵਰਗੀਆਂ ਫ਼ਸਲਾਂ ਦਾ ਭਾਅ ਅਕਸਰ ਸਾਲ-ਦਰ-ਸਾਲ ਬਹੁਤ ਘਟਦਾ-ਵਧਦਾ ਹੈ।\nਬਿਆਨ-II: ਕਿਸਾਨ ਪਿਛਲੇ ਮੌਸਮ ਦਾ ਭਾਅ ਵੇਖ ਕੇ ਬਿਜਾਈ ਤੈਅ ਕਰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਉੱਚੇ ਭਾਅ ਨਾਲ ਵੱਧ ਬਿਜਾਈ ਅਤੇ ਫਿਰ ਬਹੁਤਾਤ ਹੁੰਦੀ ਹੈ; ਘੱਟ ਭਾਅ ਨਾਲ ਘੱਟ ਬਿਜਾਈ ਅਤੇ ਫਿਰ ਥੁੜ੍ਹ। ਇਸ ਨੂੰ ਮੱਕੜੀ-ਜਾਲ (ਕੌਬਵੈੱਬ) ਚੱਕਰ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP011-001",
+  "cpId": "UPSC-ECO-CP-011",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Project model and its feature):\n1. BOT (Toll) – the private firm earns from tolls\n2. Hybrid Annuity – the government pays part of the cost during building\n3. EPC – the private firm pays for the project\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Under EPC the government pays for everything and the firm only designs and builds. In the Hybrid Annuity Model the government pays 40% during building."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (परियोजना मॉडल और उसकी विशेषता):\n1. BOT (टोल) – निजी फर्म टोल से कमाती है\n2. हाइब्रिड एन्युटी – निर्माण के दौरान सरकार लागत का भाग देती है\n3. EPC – परियोजना का खर्च निजी फर्म उठाती है\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "EPC में पूरा खर्च सरकार उठाती है और फर्म केवल डिज़ाइन और निर्माण करती है। हाइब्रिड एन्युटी में निर्माण के दौरान सरकार 40% देती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਪ੍ਰੋਜੈਕਟ ਮਾਡਲ ਅਤੇ ਉਸ ਦੀ ਵਿਸ਼ੇਸ਼ਤਾ):\n1. BOT (ਟੋਲ) – ਨਿੱਜੀ ਫ਼ਰਮ ਟੋਲ ਤੋਂ ਕਮਾਉਂਦੀ ਹੈ\n2. ਹਾਈਬ੍ਰਿਡ ਐਨੂਇਟੀ – ਉਸਾਰੀ ਦੌਰਾਨ ਸਰਕਾਰ ਲਾਗਤ ਦਾ ਹਿੱਸਾ ਦਿੰਦੀ ਹੈ\n3. EPC – ਪ੍ਰੋਜੈਕਟ ਦਾ ਖ਼ਰਚ ਨਿੱਜੀ ਫ਼ਰਮ ਚੁੱਕਦੀ ਹੈ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "EPC ਵਿੱਚ ਸਾਰਾ ਖ਼ਰਚ ਸਰਕਾਰ ਚੁੱਕਦੀ ਹੈ ਅਤੇ ਫ਼ਰਮ ਸਿਰਫ਼ ਡਿਜ਼ਾਈਨ ਅਤੇ ਉਸਾਰੀ ਕਰਦੀ ਹੈ। ਹਾਈਬ੍ਰਿਡ ਐਨੂਇਟੀ ਵਿੱਚ ਉਸਾਰੀ ਦੌਰਾਨ ਸਰਕਾਰ 40% ਦਿੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP011-002",
+  "cpId": "UPSC-ECO-CP-011",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to Viability Gap Funding, consider the following statements:\n1. It is a loan that must be repaid with interest.\n2. It is for projects that society needs but that do not earn enough.\n3. It supports public-private partnership projects.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It is a capital grant, usually given to the bidder who asks for the least support."
+  },
+  "hi": {
+   "stem": "व्यवहार्यता अंतराल निधि (VGF) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह ब्याज सहित लौटाया जाने वाला ऋण है।\n2. यह उन परियोजनाओं के लिए है जो समाज के लिए ज़रूरी हैं पर पर्याप्त कमाई नहीं करतीं।\n3. यह सार्वजनिक-निजी भागीदारी परियोजनाओं को सहायता देती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह पूँजी अनुदान है, जो प्रायः सबसे कम सहायता माँगने वाले बोलीदाता को मिलता है।"
+  },
+  "pa": {
+   "stem": "ਵਿਹਾਰਕਤਾ ਪਾੜਾ ਫੰਡ (VGF) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਵਿਆਜ ਸਮੇਤ ਮੋੜਿਆ ਜਾਣ ਵਾਲਾ ਕਰਜ਼ਾ ਹੈ।\n2. ਇਹ ਉਨ੍ਹਾਂ ਪ੍ਰੋਜੈਕਟਾਂ ਲਈ ਹੈ ਜਿਨ੍ਹਾਂ ਦੀ ਸਮਾਜ ਨੂੰ ਲੋੜ ਹੈ ਪਰ ਜੋ ਕਾਫ਼ੀ ਕਮਾਈ ਨਹੀਂ ਕਰਦੇ।\n3. ਇਹ ਸਰਕਾਰੀ-ਨਿੱਜੀ ਭਾਈਵਾਲੀ ਵਾਲੇ ਪ੍ਰੋਜੈਕਟਾਂ ਦੀ ਮਦਦ ਕਰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਪੂੰਜੀਗਤ ਗ੍ਰਾਂਟ ਹੈ, ਜੋ ਆਮ ਤੌਰ ਉੱਤੇ ਸਭ ਤੋਂ ਘੱਟ ਮਦਦ ਮੰਗਣ ਵਾਲੇ ਬੋਲੀਕਾਰ ਨੂੰ ਮਿਲਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP011-003",
+  "cpId": "UPSC-ECO-CP-011",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the National Monetisation Pipeline, consider the following statements:\n1. Existing public assets are given to private firms to run for a fixed time.\n2. The ownership of the assets is sold for ever.\n3. The money raised is meant for building new infrastructure.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The government stays the owner and gets the asset back at the end. Toll-Operate-Transfer for highways is one method used."
+  },
+  "hi": {
+   "stem": "राष्ट्रीय मुद्रीकरण पाइपलाइन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. मौजूदा सार्वजनिक परिसंपत्तियाँ निश्चित समय के लिए निजी फर्मों को चलाने को दी जाती हैं।\n2. परिसंपत्तियों का स्वामित्व सदा के लिए बेच दिया जाता है।\n3. मिला धन नई आधारभूत संरचना बनाने के लिए होता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "स्वामित्व सरकार के पास रहता है और अंत में परिसंपत्ति उसे वापस मिलती है। राजमार्गों के लिए टोल-ऑपरेट-ट्रांसफर एक तरीका है।"
+  },
+  "pa": {
+   "stem": "ਨੈਸ਼ਨਲ ਮੋਨੀਟਾਈਜ਼ੇਸ਼ਨ ਪਾਈਪਲਾਈਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਮੌਜੂਦਾ ਸਰਕਾਰੀ ਸੰਪਤੀਆਂ ਪੱਕੇ ਸਮੇਂ ਲਈ ਨਿੱਜੀ ਫ਼ਰਮਾਂ ਨੂੰ ਚਲਾਉਣ ਲਈ ਦਿੱਤੀਆਂ ਜਾਂਦੀਆਂ ਹਨ।\n2. ਸੰਪਤੀਆਂ ਦੀ ਮਾਲਕੀ ਹਮੇਸ਼ਾ ਲਈ ਵੇਚ ਦਿੱਤੀ ਜਾਂਦੀ ਹੈ।\n3. ਮਿਲਿਆ ਪੈਸਾ ਨਵਾਂ ਬੁਨਿਆਦੀ ਢਾਂਚਾ ਬਣਾਉਣ ਲਈ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਮਾਲਕੀ ਸਰਕਾਰ ਕੋਲ ਰਹਿੰਦੀ ਹੈ ਅਤੇ ਅੰਤ ਵਿੱਚ ਸੰਪਤੀ ਉਸ ਨੂੰ ਵਾਪਸ ਮਿਲਦੀ ਹੈ। ਸ਼ਾਹਰਾਹਾਂ ਲਈ ਟੋਲ-ਆਪਰੇਟ-ਟ੍ਰਾਂਸਫ਼ਰ ਇੱਕ ਢੰਗ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP011-004",
+  "cpId": "UPSC-ECO-CP-011",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to strategic disinvestment, consider the following statements:\n1. Control of the company passes to the buyer.\n2. Selling a 5% stake on the stock market is an example.\n3. The money received is counted as tax revenue.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only"
+   ],
+   "explanation": "If the government keeps control, it is only a minority sale. Air India, handed to the Tata group in 2022, was a strategic sale. The money is a capital receipt."
+  },
+  "hi": {
+   "stem": "रणनीतिक विनिवेश के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. कंपनी का नियंत्रण खरीदार को मिल जाता है।\n2. शेयर बाज़ार में 5% हिस्सेदारी बेचना इसका उदाहरण है।\n3. मिला धन कर राजस्व में गिना जाता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3"
+   ],
+   "explanation": "सरकार का नियंत्रण बना रहे तो वह केवल अल्पांश बिक्री है। 2022 में टाटा समूह को सौंपी गई एयर इंडिया की बिक्री रणनीतिक थी। धन पूँजीगत प्राप्ति है।"
+  },
+  "pa": {
+   "stem": "ਰਣਨੀਤਕ ਵਿਨਿਵੇਸ਼ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕੰਪਨੀ ਦਾ ਕੰਟਰੋਲ ਖ਼ਰੀਦਦਾਰ ਨੂੰ ਮਿਲ ਜਾਂਦਾ ਹੈ।\n2. ਸ਼ੇਅਰ ਬਾਜ਼ਾਰ ਵਿੱਚ 5% ਹਿੱਸਾ ਵੇਚਣਾ ਇਸ ਦੀ ਉਦਾਹਰਨ ਹੈ।\n3. ਮਿਲਿਆ ਪੈਸਾ ਟੈਕਸ ਆਮਦਨ ਵਿੱਚ ਗਿਣਿਆ ਜਾਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਸਰਕਾਰ ਦਾ ਕੰਟਰੋਲ ਬਣਿਆ ਰਹੇ ਤਾਂ ਉਹ ਸਿਰਫ਼ ਛੋਟੇ ਹਿੱਸੇ ਦੀ ਵਿਕਰੀ ਹੈ। 2022 ਵਿੱਚ ਟਾਟਾ ਸਮੂਹ ਨੂੰ ਸੌਂਪੀ ਗਈ ਏਅਰ ਇੰਡੀਆ ਦੀ ਵਿਕਰੀ ਰਣਨੀਤਕ ਸੀ। ਪੈਸਾ ਪੂੰਜੀਗਤ ਪ੍ਰਾਪਤੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP011-005",
+  "cpId": "UPSC-ECO-CP-011",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to a natural monopoly, consider the following statements:\n1. One firm can serve the market more cheaply than several can.\n2. A network of electricity lines is an example.\n3. A regulator often controls its prices.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Its fixed cost is very high, so a second network would be wasteful. Buyers have no other choice, so the price needs a check."
+  },
+  "hi": {
+   "stem": "प्राकृतिक एकाधिकार के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. एक फर्म कई फर्मों से सस्ते में बाज़ार की आपूर्ति कर सकती है।\n2. बिजली की लाइनों का जाल इसका उदाहरण है।\n3. इसकी कीमतों को प्रायः नियामक नियंत्रित करता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "इसकी स्थिर लागत बहुत अधिक है, इसलिए दूसरा जाल बिछाना अपव्यय होगा। खरीदारों के पास विकल्प नहीं होता, इसलिए कीमत पर रोक ज़रूरी है।"
+  },
+  "pa": {
+   "stem": "ਕੁਦਰਤੀ ਇਜਾਰੇਦਾਰੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇੱਕ ਫ਼ਰਮ ਕਈ ਫ਼ਰਮਾਂ ਨਾਲੋਂ ਸਸਤੇ ਵਿੱਚ ਮੰਡੀ ਦੀ ਪੂਰਤੀ ਕਰ ਸਕਦੀ ਹੈ।\n2. ਬਿਜਲੀ ਦੀਆਂ ਲਾਈਨਾਂ ਦਾ ਜਾਲ ਇਸ ਦੀ ਉਦਾਹਰਨ ਹੈ।\n3. ਇਸ ਦੀਆਂ ਕੀਮਤਾਂ ਉੱਤੇ ਆਮ ਤੌਰ ਉੱਤੇ ਰੈਗੂਲੇਟਰ ਕਾਬੂ ਰੱਖਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਦੀ ਸਥਿਰ ਲਾਗਤ ਬਹੁਤ ਵੱਧ ਹੈ, ਇਸ ਲਈ ਦੂਜਾ ਜਾਲ ਵਿਛਾਉਣਾ ਫ਼ਜ਼ੂਲ ਹੋਵੇਗਾ। ਖ਼ਰੀਦਦਾਰਾਂ ਕੋਲ ਹੋਰ ਚੋਣ ਨਹੀਂ ਹੁੰਦੀ, ਇਸ ਲਈ ਕੀਮਤ ਉੱਤੇ ਰੋਕ ਜ਼ਰੂਰੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP012-001",
+  "cpId": "UPSC-ECO-CP-012",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to account aggregators, consider the following statements:\n1. They share a customer's financial data only with consent.\n2. The RBI licenses them as a type of NBFC.\n3. They give loans from their own funds.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "They only carry encrypted data between, say, a bank and a lender. This helps small borrowers show their cash flow."
+  },
+  "hi": {
+   "stem": "अकाउंट एग्रीगेटर के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये ग्राहक का वित्तीय डेटा केवल सहमति से साझा करते हैं।\n2. RBI इन्हें एक प्रकार की NBFC के रूप में लाइसेंस देता है।\n3. ये अपने कोष से ऋण देते हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ये केवल बैंक और ऋणदाता जैसे पक्षों के बीच एन्क्रिप्टेड डेटा पहुँचाते हैं। इससे छोटे ऋण लेने वाले अपना नकद प्रवाह दिखा पाते हैं।"
+  },
+  "pa": {
+   "stem": "ਅਕਾਊਂਟ ਐਗਰੀਗੇਟਰਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਗਾਹਕ ਦਾ ਵਿੱਤੀ ਡਾਟਾ ਸਿਰਫ਼ ਸਹਿਮਤੀ ਨਾਲ ਸਾਂਝਾ ਕਰਦੇ ਹਨ।\n2. RBI ਇਨ੍ਹਾਂ ਨੂੰ ਇੱਕ ਕਿਸਮ ਦੀ NBFC ਵਜੋਂ ਲਾਇਸੰਸ ਦਿੰਦਾ ਹੈ।\n3. ਇਹ ਆਪਣੇ ਫੰਡ ਵਿੱਚੋਂ ਕਰਜ਼ਾ ਦਿੰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਸਿਰਫ਼ ਬੈਂਕ ਅਤੇ ਕਰਜ਼ਦਾਤਾ ਵਰਗੀਆਂ ਧਿਰਾਂ ਵਿਚਕਾਰ ਕੋਡਬੱਧ ਡਾਟਾ ਪਹੁੰਚਾਉਂਦੇ ਹਨ। ਇਸ ਨਾਲ ਛੋਟੇ ਕਰਜ਼ਦਾਰ ਆਪਣੀ ਨਕਦ ਆਮਦਨ ਦਿਖਾ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP012-002",
+  "cpId": "UPSC-ECO-CP-012",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Trade Receivables Discounting System (TReDS), consider the following statements:\n1. It helps small firms get money early against unpaid bills.\n2. Financiers bid for the bills on it.\n3. If the buyer does not pay, the small firm must return the money.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The deal is 'without recourse', so the financier carries the risk of the buyer. The RBI authorises these platforms."
+  },
+  "hi": {
+   "stem": "व्यापार प्राप्य बट्टा प्रणाली (TReDS) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह छोटी फर्मों को बकाया बिलों पर जल्दी धन दिलाती है।\n2. इस पर वित्तदाता बिलों के लिए बोली लगाते हैं।\n3. खरीदार भुगतान न करे तो छोटी फर्म को धन लौटाना होता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "सौदा 'बिना प्रत्यावर्तन' होता है, इसलिए खरीदार का जोखिम वित्तदाता उठाता है। इन मंचों को RBI अनुमति देता है।"
+  },
+  "pa": {
+   "stem": "ਵਪਾਰਕ ਬਿੱਲਾਂ ਉੱਤੇ ਛੋਟ ਦੀ ਪ੍ਰਣਾਲੀ (TReDS) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਛੋਟੀਆਂ ਫ਼ਰਮਾਂ ਨੂੰ ਬਕਾਇਆ ਬਿੱਲਾਂ ਉੱਤੇ ਛੇਤੀ ਪੈਸਾ ਦਿਵਾਉਂਦੀ ਹੈ।\n2. ਇਸ ਉੱਤੇ ਪੈਸਾ ਦੇਣ ਵਾਲੇ ਬਿੱਲਾਂ ਲਈ ਬੋਲੀ ਲਾਉਂਦੇ ਹਨ।\n3. ਖ਼ਰੀਦਦਾਰ ਭੁਗਤਾਨ ਨਾ ਕਰੇ ਤਾਂ ਛੋਟੀ ਫ਼ਰਮ ਨੂੰ ਪੈਸਾ ਮੋੜਨਾ ਪੈਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਸੌਦਾ 'ਬਿਨਾਂ ਵਾਪਸੀ ਦਾਅਵੇ' ਦੇ ਹੁੰਦਾ ਹੈ, ਇਸ ਲਈ ਖ਼ਰੀਦਦਾਰ ਦਾ ਜੋਖਮ ਪੈਸਾ ਦੇਣ ਵਾਲਾ ਝੱਲਦਾ ਹੈ। ਇਨ੍ਹਾਂ ਮੰਚਾਂ ਨੂੰ RBI ਮਨਜ਼ੂਰੀ ਦਿੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP012-003",
+  "cpId": "UPSC-ECO-CP-012",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Open Network for Digital Commerce (ONDC), consider the following statements:\n1. It is a shopping app that competes with other apps.\n2. A buyer on one app can order from a seller on another.\n3. It keeps its own warehouses of goods.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It is a set of open rules that lets different apps talk to one another, much as UPI does for payments."
+  },
+  "hi": {
+   "stem": "डिजिटल वाणिज्य के लिए खुला नेटवर्क (ONDC) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह अन्य ऐप से प्रतिस्पर्धा करने वाला खरीदारी ऐप है।\n2. एक ऐप का खरीदार दूसरे ऐप के विक्रेता से माल मँगा सकता है।\n3. यह माल के अपने गोदाम रखता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह खुले नियमों का समूह है जिससे अलग-अलग ऐप आपस में जुड़ते हैं, जैसे भुगतान में UPI करता है।"
+  },
+  "pa": {
+   "stem": "ਡਿਜੀਟਲ ਵਪਾਰ ਲਈ ਖੁੱਲ੍ਹੇ ਨੈੱਟਵਰਕ (ONDC) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਹੋਰ ਐਪਾਂ ਨਾਲ ਮੁਕਾਬਲਾ ਕਰਨ ਵਾਲੀ ਖ਼ਰੀਦਦਾਰੀ ਐਪ ਹੈ।\n2. ਇੱਕ ਐਪ ਦਾ ਖ਼ਰੀਦਦਾਰ ਦੂਜੀ ਐਪ ਦੇ ਵਿਕਰੇਤਾ ਤੋਂ ਮਾਲ ਮੰਗਵਾ ਸਕਦਾ ਹੈ।\n3. ਇਹ ਮਾਲ ਦੇ ਆਪਣੇ ਗੋਦਾਮ ਰੱਖਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਖੁੱਲ੍ਹੇ ਨਿਯਮਾਂ ਦਾ ਸਮੂਹ ਹੈ ਜਿਸ ਨਾਲ ਵੱਖ-ਵੱਖ ਐਪਾਂ ਆਪਸ ਵਿੱਚ ਜੁੜਦੀਆਂ ਹਨ, ਜਿਵੇਂ ਭੁਗਤਾਨ ਵਿੱਚ UPI ਕਰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP012-004",
+  "cpId": "UPSC-ECO-CP-012",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The RBI lets new financial products be tested first in a regulatory sandbox.\nStatement-II: A trial with a few customers shows the risks before a wide launch.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Some rules may be relaxed for a short time during the trial. SEBI and IRDAI also run sandboxes."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: RBI नए वित्तीय उत्पादों को पहले नियामक सैंडबॉक्स में परखने देता है।\nकथन-II: कुछ ग्राहकों पर परीक्षण से बड़े स्तर पर शुरू करने से पहले जोखिम पता चलते हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "परीक्षण के दौरान कुछ नियमों में थोड़े समय की छूट मिल सकती है। SEBI और IRDAI भी सैंडबॉक्स चलाते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: RBI ਨਵੇਂ ਵਿੱਤੀ ਉਤਪਾਦਾਂ ਨੂੰ ਪਹਿਲਾਂ ਰੈਗੂਲੇਟਰੀ ਸੈਂਡਬਾਕਸ ਵਿੱਚ ਪਰਖਣ ਦਿੰਦਾ ਹੈ।\nਬਿਆਨ-II: ਕੁਝ ਗਾਹਕਾਂ ਉੱਤੇ ਪਰਖ ਨਾਲ ਵੱਡੇ ਪੱਧਰ ਉੱਤੇ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਜੋਖਮ ਪਤਾ ਲੱਗਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਪਰਖ ਦੌਰਾਨ ਕੁਝ ਨਿਯਮਾਂ ਵਿੱਚ ਥੋੜ੍ਹੇ ਸਮੇਂ ਦੀ ਛੋਟ ਮਿਲ ਸਕਦੀ ਹੈ। SEBI ਅਤੇ IRDAI ਵੀ ਸੈਂਡਬਾਕਸ ਚਲਾਉਂਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP013-001",
+  "cpId": "UPSC-ECO-CP-013",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to India's National Multidimensional Poverty Index, consider the following statements:\n1. It is based on a family's income.\n2. It leaves out education.\n3. It includes having a bank account as an indicator.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It covers health, education and standard of living through 12 indicators. Bank account and maternal health were added to the ten of the global index."
+  },
+  "hi": {
+   "stem": "भारत के राष्ट्रीय बहुआयामी गरीबी सूचकांक के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह परिवार की आय पर आधारित है।\n2. इसमें शिक्षा शामिल नहीं है।\n3. इसमें बैंक खाता होना एक संकेतक है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह 12 संकेतकों से स्वास्थ्य, शिक्षा और जीवन स्तर को मापता है। वैश्विक सूचकांक के दस में बैंक खाता और मातृ स्वास्थ्य जोड़े गए हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਕੌਮੀ ਬਹੁ-ਪੱਖੀ ਗ਼ਰੀਬੀ ਸੂਚਕ ਅੰਕ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਪਰਿਵਾਰ ਦੀ ਆਮਦਨ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ।\n2. ਇਸ ਵਿੱਚ ਸਿੱਖਿਆ ਸ਼ਾਮਲ ਨਹੀਂ ਹੈ।\n3. ਇਸ ਵਿੱਚ ਬੈਂਕ ਖਾਤਾ ਹੋਣਾ ਇੱਕ ਸੂਚਕ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ 12 ਸੂਚਕਾਂ ਰਾਹੀਂ ਸਿਹਤ, ਸਿੱਖਿਆ ਅਤੇ ਜੀਵਨ ਪੱਧਰ ਨੂੰ ਮਾਪਦਾ ਹੈ। ਵਿਸ਼ਵ ਸੂਚਕ ਅੰਕ ਦੇ ਦਸ ਵਿੱਚ ਬੈਂਕ ਖਾਤਾ ਅਤੇ ਜੱਚਾ ਸਿਹਤ ਜੋੜੇ ਗਏ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP013-002",
+  "cpId": "UPSC-ECO-CP-013",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Curve and what it shows):\n1. Lorenz curve – inequality of income\n2. Laffer curve – price and quantity sold\n3. Kuznets curve – inflation and unemployment\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Laffer curve links the tax rate with tax revenue. The Kuznets curve says that inequality first rises and then falls as a country grows."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (वक्र और वह क्या दिखाता है):\n1. लॉरेंज वक्र – आय की असमानता\n2. लैफर वक्र – मूल्य और बिक्री की मात्रा\n3. कुज़नेट्स वक्र – महँगाई और बेरोज़गारी\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "लैफर वक्र कर दर को कर राजस्व से जोड़ता है। कुज़नेट्स वक्र के अनुसार विकास के साथ असमानता पहले बढ़ती और फिर घटती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਵਕਰ ਅਤੇ ਉਹ ਕੀ ਦਿਖਾਉਂਦਾ ਹੈ):\n1. ਲੋਰੈਂਜ਼ ਵਕਰ – ਆਮਦਨ ਦੀ ਨਾ-ਬਰਾਬਰੀ\n2. ਲੈਫ਼ਰ ਵਕਰ – ਕੀਮਤ ਅਤੇ ਵਿਕਰੀ ਦੀ ਮਾਤਰਾ\n3. ਕੁਜ਼ਨੇਟਸ ਵਕਰ – ਮਹਿੰਗਾਈ ਅਤੇ ਬੇਰੁਜ਼ਗਾਰੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਲੈਫ਼ਰ ਵਕਰ ਟੈਕਸ ਦਰ ਨੂੰ ਟੈਕਸ ਆਮਦਨ ਨਾਲ ਜੋੜਦਾ ਹੈ। ਕੁਜ਼ਨੇਟਸ ਵਕਰ ਅਨੁਸਾਰ ਵਿਕਾਸ ਨਾਲ ਨਾ-ਬਰਾਬਰੀ ਪਹਿਲਾਂ ਵਧਦੀ ਅਤੇ ਫਿਰ ਘਟਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP013-003",
+  "cpId": "UPSC-ECO-CP-013",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to market failure, consider the following statements:\n1. One person's use of a public good does not reduce its use by others.\n2. Pollution from a factory is a negative externality.\n3. In adverse selection one side hides facts before the deal.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Street lighting is a public good. If mostly sick people buy health insurance and hide it, the insurer faces adverse selection."
+  },
+  "hi": {
+   "stem": "बाज़ार की विफलता के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. सार्वजनिक वस्तु का एक व्यक्ति द्वारा उपयोग दूसरों का उपयोग नहीं घटाता।\n2. कारखाने का प्रदूषण नकारात्मक बाह्यता है।\n3. प्रतिकूल चयन में एक पक्ष सौदे से पहले तथ्य छिपाता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "सड़क की रोशनी सार्वजनिक वस्तु है। यदि अधिकतर बीमार लोग बीमारी छिपाकर स्वास्थ्य बीमा लें, तो बीमा कंपनी के लिए यह प्रतिकूल चयन है।"
+  },
+  "pa": {
+   "stem": "ਮੰਡੀ ਦੀ ਨਾਕਾਮੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਜਨਤਕ ਵਸਤੂ ਦੀ ਇੱਕ ਵਿਅਕਤੀ ਵੱਲੋਂ ਵਰਤੋਂ ਦੂਜਿਆਂ ਦੀ ਵਰਤੋਂ ਨਹੀਂ ਘਟਾਉਂਦੀ।\n2. ਕਾਰਖ਼ਾਨੇ ਦਾ ਪ੍ਰਦੂਸ਼ਣ ਦੂਜਿਆਂ ਉੱਤੇ ਪੈਣ ਵਾਲਾ ਮਾੜਾ ਅਸਰ (ਨੈਗੇਟਿਵ ਐਕਸਟਰਨੈਲਿਟੀ) ਹੈ।\n3. ਮਾੜੀ ਚੋਣ (ਐਡਵਰਸ ਸਿਲੈਕਸ਼ਨ) ਵਿੱਚ ਇੱਕ ਧਿਰ ਸੌਦੇ ਤੋਂ ਪਹਿਲਾਂ ਤੱਥ ਲੁਕਾਉਂਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਸੜਕ ਦੀ ਰੋਸ਼ਨੀ ਜਨਤਕ ਵਸਤੂ ਹੈ। ਜੇ ਬਹੁਤੇ ਬਿਮਾਰ ਲੋਕ ਬਿਮਾਰੀ ਲੁਕਾ ਕੇ ਸਿਹਤ ਬੀਮਾ ਲੈਣ, ਤਾਂ ਬੀਮਾ ਕੰਪਨੀ ਲਈ ਇਹ ਮਾੜੀ ਚੋਣ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP013-004",
+  "cpId": "UPSC-ECO-CP-013",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to gig workers under the Code on Social Security, 2020, consider the following statements:\n1. The Code gives a legal definition of a gig worker.\n2. It provides for a contribution by platform companies to a social security fund.\n3. It makes all gig workers permanent employees.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It treats them as working outside the usual employer–employee relation. The company's share is to be between 1% and 2% of yearly turnover, as notified by the Centre."
+  },
+  "hi": {
+   "stem": "सामाजिक सुरक्षा संहिता, 2020 में गिग कामगारों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. संहिता गिग कामगार की कानूनी परिभाषा देती है।\n2. इसमें प्लेटफॉर्म कंपनियों द्वारा सामाजिक सुरक्षा कोष में योगदान का प्रावधान है।\n3. यह सभी गिग कामगारों को स्थायी कर्मचारी बनाती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 2",
+    "1, 2 और 3"
+   ],
+   "explanation": "इसमें उन्हें सामान्य नियोक्ता–कर्मचारी संबंध से बाहर माना गया है। कंपनी का योगदान केंद्र की अधिसूचना के अनुसार वार्षिक कारोबार का 1% से 2% होगा।"
+  },
+  "pa": {
+   "stem": "ਸਮਾਜਿਕ ਸੁਰੱਖਿਆ ਸੰਹਿਤਾ, 2020 ਅਧੀਨ ਗਿਗ ਕਾਮਿਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸੰਹਿਤਾ ਗਿਗ ਕਾਮੇ ਦੀ ਕਾਨੂੰਨੀ ਪਰਿਭਾਸ਼ਾ ਦਿੰਦੀ ਹੈ।\n2. ਇਸ ਵਿੱਚ ਪਲੇਟਫ਼ਾਰਮ ਕੰਪਨੀਆਂ ਵੱਲੋਂ ਸਮਾਜਿਕ ਸੁਰੱਖਿਆ ਫੰਡ ਵਿੱਚ ਯੋਗਦਾਨ ਦਾ ਪ੍ਰਬੰਧ ਹੈ।\n3. ਇਹ ਸਾਰੇ ਗਿਗ ਕਾਮਿਆਂ ਨੂੰ ਪੱਕੇ ਮੁਲਾਜ਼ਮ ਬਣਾਉਂਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਉਨ੍ਹਾਂ ਨੂੰ ਆਮ ਮਾਲਕ–ਮੁਲਾਜ਼ਮ ਰਿਸ਼ਤੇ ਤੋਂ ਬਾਹਰ ਮੰਨਿਆ ਗਿਆ ਹੈ। ਕੰਪਨੀ ਦਾ ਯੋਗਦਾਨ ਕੇਂਦਰ ਦੀ ਨੋਟੀਫਿਕੇਸ਼ਨ ਅਨੁਸਾਰ ਸਾਲਾਨਾ ਕਾਰੋਬਾਰ ਦਾ 1% ਤੋਂ 2% ਹੋਵੇਗਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP014-001",
+  "cpId": "UPSC-ECO-CP-014",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Institution and its headquarters):\n1. New Development Bank – Shanghai\n2. Bank for International Settlements – Geneva\n3. Asian Development Bank – Tokyo\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Bank for International Settlements is at Basel in Switzerland and the Asian Development Bank at Manila in the Philippines."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (संस्था और उसका मुख्यालय):\n1. न्यू डेवलपमेंट बैंक – शंघाई\n2. अंतरराष्ट्रीय निपटान बैंक – जिनेवा\n3. एशियाई विकास बैंक – टोक्यो\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अंतरराष्ट्रीय निपटान बैंक स्विट्ज़रलैंड के बासेल में और एशियाई विकास बैंक फिलीपींस के मनीला में है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸੰਸਥਾ ਅਤੇ ਉਸ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ):\n1. ਨਿਊ ਡਿਵੈਲਪਮੈਂਟ ਬੈਂਕ – ਸ਼ੰਘਾਈ\n2. ਕੌਮਾਂਤਰੀ ਨਿਪਟਾਰਾ ਬੈਂਕ – ਜਨੇਵਾ\n3. ਏਸ਼ੀਆਈ ਵਿਕਾਸ ਬੈਂਕ – ਟੋਕੀਓ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕੌਮਾਂਤਰੀ ਨਿਪਟਾਰਾ ਬੈਂਕ ਸਵਿਟਜ਼ਰਲੈਂਡ ਦੇ ਬਾਸੇਲ ਵਿੱਚ ਅਤੇ ਏਸ਼ੀਆਈ ਵਿਕਾਸ ਬੈਂਕ ਫ਼ਿਲੀਪੀਨਜ਼ ਦੇ ਮਨੀਲਾ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP014-002",
+  "cpId": "UPSC-ECO-CP-014",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the IMF's Special Drawing Rights, consider the following statements:\n1. Their value depends on a basket of five currencies.\n2. A private company can hold them.\n3. They are given to members in proportion to their quotas.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "An SDR is a reserve asset, not a currency. Only members, the IMF and some official bodies can hold it. A member can exchange it for usable currency."
+  },
+  "hi": {
+   "stem": "IMF के विशेष आहरण अधिकार (SDR) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इनका मूल्य पाँच मुद्राओं के समूह पर निर्भर है।\n2. निजी कंपनी इन्हें रख सकती है।\n3. ये सदस्यों को उनके कोटे के अनुपात में मिलते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "SDR आरक्षित परिसंपत्ति है, मुद्रा नहीं। इसे केवल सदस्य, IMF और कुछ आधिकारिक संस्थाएँ रख सकती हैं। सदस्य इसे उपयोगी मुद्रा से बदल सकता है।"
+  },
+  "pa": {
+   "stem": "IMF ਦੇ ਵਿਸ਼ੇਸ਼ ਨਿਕਾਸੀ ਅਧਿਕਾਰਾਂ (SDR) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਦੀ ਕੀਮਤ ਪੰਜ ਮੁਦਰਾਵਾਂ ਦੇ ਸਮੂਹ ਉੱਤੇ ਨਿਰਭਰ ਹੈ।\n2. ਨਿੱਜੀ ਕੰਪਨੀ ਇਨ੍ਹਾਂ ਨੂੰ ਰੱਖ ਸਕਦੀ ਹੈ।\n3. ਇਹ ਮੈਂਬਰਾਂ ਨੂੰ ਉਨ੍ਹਾਂ ਦੇ ਕੋਟੇ ਦੇ ਅਨੁਪਾਤ ਵਿੱਚ ਮਿਲਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "SDR ਰਾਖਵੀਂ ਸੰਪਤੀ ਹੈ, ਮੁਦਰਾ ਨਹੀਂ। ਇਸ ਨੂੰ ਸਿਰਫ਼ ਮੈਂਬਰ, IMF ਅਤੇ ਕੁਝ ਅਧਿਕਾਰਤ ਸੰਸਥਾਵਾਂ ਰੱਖ ਸਕਦੀਆਂ ਹਨ। ਮੈਂਬਰ ਇਸ ਨੂੰ ਵਰਤੋਂ ਵਾਲੀ ਮੁਦਰਾ ਨਾਲ ਵਟਾ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP014-003",
+  "cpId": "UPSC-ECO-CP-014",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the World Bank Group, consider the following statements:\n1. IDA lends to the poorest countries on easy terms.\n2. IFC lends only to governments.\n3. MIGA insures investors against political risk.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "IFC works with private firms. The fifth member, ICSID, settles investment disputes, and India has not joined it."
+  },
+  "hi": {
+   "stem": "विश्व बैंक समूह के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. IDA सबसे गरीब देशों को आसान शर्तों पर ऋण देता है।\n2. IFC केवल सरकारों को ऋण देता है।\n3. MIGA निवेशकों को राजनीतिक जोखिम से बीमा देता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "IFC निजी फर्मों के साथ काम करता है। पाँचवाँ सदस्य ICSID निवेश विवाद सुलझाता है और भारत इसमें शामिल नहीं है।"
+  },
+  "pa": {
+   "stem": "ਵਿਸ਼ਵ ਬੈਂਕ ਸਮੂਹ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. IDA ਸਭ ਤੋਂ ਗ਼ਰੀਬ ਦੇਸ਼ਾਂ ਨੂੰ ਸੌਖੀਆਂ ਸ਼ਰਤਾਂ ਉੱਤੇ ਕਰਜ਼ਾ ਦਿੰਦਾ ਹੈ।\n2. IFC ਸਿਰਫ਼ ਸਰਕਾਰਾਂ ਨੂੰ ਕਰਜ਼ਾ ਦਿੰਦਾ ਹੈ।\n3. MIGA ਨਿਵੇਸ਼ਕਾਂ ਨੂੰ ਸਿਆਸੀ ਜੋਖਮ ਤੋਂ ਬੀਮਾ ਦਿੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "IFC ਨਿੱਜੀ ਫ਼ਰਮਾਂ ਨਾਲ ਕੰਮ ਕਰਦਾ ਹੈ। ਪੰਜਵਾਂ ਮੈਂਬਰ ICSID ਨਿਵੇਸ਼ ਝਗੜੇ ਨਿਬੇੜਦਾ ਹੈ ਅਤੇ ਭਾਰਤ ਇਸ ਵਿੱਚ ਸ਼ਾਮਲ ਨਹੀਂ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ECO-CP014-004",
+  "cpId": "UPSC-ECO-CP-014",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Financial Action Task Force (FATF), consider the following statements:\n1. It gives loans to stop money laundering.\n2. It is an agency of the United Nations.\n3. Countries on its grey list are under closer watch.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "1 and 2 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It only sets standards against money laundering and terror funding. The G7 set it up in 1989, and India became a member in 2010."
+  },
+  "hi": {
+   "stem": "वित्तीय कार्रवाई कार्यबल (FATF) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह धन शोधन रोकने के लिए ऋण देता है।\n2. यह संयुक्त राष्ट्र की एजेंसी है।\n3. इसकी ग्रे सूची के देशों पर अधिक निगरानी रहती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 2",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह केवल धन शोधन और आतंकी वित्तपोषण के विरुद्ध मानक तय करता है। इसे 1989 में G7 ने बनाया और भारत 2010 में सदस्य बना।"
+  },
+  "pa": {
+   "stem": "ਵਿੱਤੀ ਕਾਰਵਾਈ ਟਾਸਕ ਫੋਰਸ (FATF) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਕਾਲੇ ਧਨ ਨੂੰ ਚਿੱਟਾ ਕਰਨ ਤੋਂ ਰੋਕਣ ਲਈ ਕਰਜ਼ਾ ਦਿੰਦੀ ਹੈ।\n2. ਇਹ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦੀ ਏਜੰਸੀ ਹੈ।\n3. ਇਸ ਦੀ ਗ੍ਰੇਅ ਸੂਚੀ ਵਾਲੇ ਦੇਸ਼ਾਂ ਉੱਤੇ ਵੱਧ ਨਜ਼ਰ ਰੱਖੀ ਜਾਂਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਸਿਰਫ਼ ਕਾਲੇ ਧਨ ਨੂੰ ਚਿੱਟਾ ਕਰਨ ਅਤੇ ਅੱਤਵਾਦ ਦੇ ਪੈਸੇ ਵਿਰੁੱਧ ਮਿਆਰ ਤੈਅ ਕਰਦੀ ਹੈ। ਇਸ ਨੂੰ 1989 ਵਿੱਚ G7 ਨੇ ਬਣਾਇਆ ਅਤੇ ਭਾਰਤ 2010 ਵਿੱਚ ਮੈਂਬਰ ਬਣਿਆ।"
+  }
+ }
+]
