@@ -1,4 +1,5 @@
 import upscEco001 from "./upsc-eco-001-v1.json";
+import upscEnv001 from "./upsc-env-001-v1.json";
 import upscGeo001 from "./upsc-geo-001-v1.json";
 import upscHis001 from "./upsc-his-001-v1.json";
 import upscPol001 from "./upsc-pol-001-v1.json";
@@ -75,6 +76,13 @@ const ECONOMY_TITLES = [
   "Poverty, Welfare and Labour", "International Institutions",
 ];
 
+const ENVIRONMENT_TITLES = [
+  "Ecology Basics", "Species Relations and Adaptations", "Oceans, Peatlands and Reefs", "Animals of India",
+  "Plants, Forests and Communities", "Protected Areas and Laws", "Air Pollution", "Water and Soil Pollution",
+  "Waste and Circular Economy", "Climate Science", "Carbon Markets and Climate Funds", "Clean Fuels",
+  "Global Agreements", "Disasters and Health",
+];
+
 function pack(
   code: string, topic: string, titles: readonly string[], raw: unknown,
 ): UpscPackV1 {
@@ -97,4 +105,5 @@ export const UPSC_PACKS_V1: readonly UpscPackV1[] = Object.freeze([
   pack("GEO", "Indian Geography", INDIAN_GEOGRAPHY_TITLES, upscGeo001),
   pack("WGE", "World Geography", WORLD_GEOGRAPHY_TITLES, upscWge001),
   pack("ECO", "Indian Economy", ECONOMY_TITLES, upscEco001),
+  pack("ENV", "Environment & Ecology", ENVIRONMENT_TITLES, upscEnv001),
 ]);
