@@ -1,0 +1,2555 @@
+[
+ {
+  "questionId": "UPSC-ENV-CP001-001",
+  "cpId": "UPSC-ENV-CP-001",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the flow of energy and nutrients in an ecosystem, consider the following statements:\n1. Only about one-tenth of the energy passes to the next level of the food chain.\n2. Energy is recycled again and again, as nutrients are.\n3. Decomposers return nutrients to the soil.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Energy flows one way and is lost as heat at each step. This is why food chains rarely have more than four or five links."
+  },
+  "hi": {
+   "stem": "पारितंत्र में ऊर्जा और पोषक तत्वों के प्रवाह के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. खाद्य शृंखला के अगले स्तर तक ऊर्जा का लगभग दसवाँ भाग ही पहुँचता है।\n2. पोषक तत्वों की तरह ऊर्जा का भी बार-बार पुनर्चक्रण होता है।\n3. अपघटक पोषक तत्वों को मिट्टी में लौटाते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "ऊर्जा एक दिशा में बहती है और हर चरण पर ऊष्मा के रूप में नष्ट होती है। इसीलिए खाद्य शृंखला में प्रायः चार-पाँच से अधिक कड़ियाँ नहीं होतीं।"
+  },
+  "pa": {
+   "stem": "ਪਰਿਸਥਿਤਿਕ ਤੰਤਰ ਵਿੱਚ ਊਰਜਾ ਅਤੇ ਪੌਸ਼ਟਿਕ ਤੱਤਾਂ ਦੇ ਵਹਾਅ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਭੋਜਨ ਲੜੀ ਦੇ ਅਗਲੇ ਪੱਧਰ ਤੱਕ ਊਰਜਾ ਦਾ ਲਗਭਗ ਦਸਵਾਂ ਹਿੱਸਾ ਹੀ ਪਹੁੰਚਦਾ ਹੈ।\n2. ਪੌਸ਼ਟਿਕ ਤੱਤਾਂ ਵਾਂਗ ਊਰਜਾ ਵੀ ਵਾਰ-ਵਾਰ ਮੁੜ ਵਰਤੀ ਜਾਂਦੀ ਹੈ।\n3. ਨਿਖੇੜਕ ਪੌਸ਼ਟਿਕ ਤੱਤਾਂ ਨੂੰ ਮਿੱਟੀ ਵਿੱਚ ਮੋੜਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਊਰਜਾ ਇੱਕ ਪਾਸੇ ਵਗਦੀ ਹੈ ਅਤੇ ਹਰ ਕਦਮ ਉੱਤੇ ਗਰਮੀ ਬਣ ਕੇ ਖ਼ਤਮ ਹੁੰਦੀ ਹੈ। ਇਸੇ ਲਈ ਭੋਜਨ ਲੜੀ ਵਿੱਚ ਆਮ ਤੌਰ ਉੱਤੇ ਚਾਰ-ਪੰਜ ਤੋਂ ਵੱਧ ਕੜੀਆਂ ਨਹੀਂ ਹੁੰਦੀਆਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP001-002",
+  "cpId": "UPSC-ENV-CP-001",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to r-selected and K-selected species, consider the following statements:\n1. Insects, which have many young, are r-selected.\n2. K-selected species give little care to their young.\n3. K-selected species recover quickly when their numbers fall.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "K-selected animals, such as elephants and tigers, have few young and raise them for long, so hunting harms them badly."
+  },
+  "hi": {
+   "stem": "r-चयनित और K-चयनित प्रजातियों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. बहुत अधिक संतान वाले कीट r-चयनित हैं।\n2. K-चयनित प्रजातियाँ अपनी संतान की कम देखभाल करती हैं।\n3. संख्या घटने पर K-चयनित प्रजातियाँ जल्दी उबर जाती हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "हाथी और बाघ जैसे K-चयनित जंतुओं की संतान कम होती है और वे उन्हें लंबे समय तक पालते हैं, इसलिए शिकार से उन्हें भारी हानि होती है।"
+  },
+  "pa": {
+   "stem": "r-ਚੁਣੀਆਂ ਅਤੇ K-ਚੁਣੀਆਂ ਪ੍ਰਜਾਤੀਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਬਹੁਤ ਜ਼ਿਆਦਾ ਬੱਚੇ ਪੈਦਾ ਕਰਨ ਵਾਲੇ ਕੀੜੇ r-ਚੁਣੀ ਕਿਸਮ ਦੇ ਹਨ।\n2. K-ਚੁਣੀਆਂ ਪ੍ਰਜਾਤੀਆਂ ਆਪਣੇ ਬੱਚਿਆਂ ਦੀ ਘੱਟ ਸੰਭਾਲ ਕਰਦੀਆਂ ਹਨ।\n3. ਗਿਣਤੀ ਘਟਣ ਉੱਤੇ K-ਚੁਣੀਆਂ ਪ੍ਰਜਾਤੀਆਂ ਛੇਤੀ ਮੁੜ ਵਧ ਜਾਂਦੀਆਂ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਹਾਥੀ ਅਤੇ ਬਾਘ ਵਰਗੇ K-ਚੁਣੇ ਜਾਨਵਰਾਂ ਦੇ ਬੱਚੇ ਘੱਟ ਹੁੰਦੇ ਹਨ ਅਤੇ ਉਹ ਉਨ੍ਹਾਂ ਨੂੰ ਲੰਮਾ ਸਮਾਂ ਪਾਲਦੇ ਹਨ, ਇਸ ਲਈ ਸ਼ਿਕਾਰ ਨਾਲ ਉਨ੍ਹਾਂ ਨੂੰ ਭਾਰੀ ਨੁਕਸਾਨ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP001-003",
+  "cpId": "UPSC-ENV-CP-001",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to living indicators of pollution, consider the following statements:\n1. Many lichens die out where sulphur dioxide is high.\n2. Tubifex worms can live in water that has little oxygen.\n3. E. coli in water shows that the water is clean.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "E. coli lives in the gut, so it shows that sewage has mixed with the water."
+  },
+  "hi": {
+   "stem": "प्रदूषण के जैव सूचकों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. जहाँ सल्फर डाइऑक्साइड अधिक हो वहाँ अनेक लाइकेन नष्ट हो जाते हैं।\n2. ट्यूबिफेक्स कृमि कम ऑक्सीजन वाले पानी में जीवित रह सकते हैं।\n3. पानी में ई. कोलाई का होना उसके स्वच्छ होने का संकेत है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "ई. कोलाई आँत में रहता है, इसलिए यह पानी में मल मिलने का संकेत है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰਦੂਸ਼ਣ ਦੇ ਜੀਵ ਸੂਚਕਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਜਿੱਥੇ ਸਲਫ਼ਰ ਡਾਈਆਕਸਾਈਡ ਵੱਧ ਹੋਵੇ ਉੱਥੇ ਕਈ ਲਾਈਕੇਨ ਖ਼ਤਮ ਹੋ ਜਾਂਦੇ ਹਨ।\n2. ਟਿਊਬੀਫ਼ੈਕਸ ਕੀੜੇ ਘੱਟ ਆਕਸੀਜਨ ਵਾਲੇ ਪਾਣੀ ਵਿੱਚ ਜਿਊਂਦੇ ਰਹਿ ਸਕਦੇ ਹਨ।\n3. ਪਾਣੀ ਵਿੱਚ ਈ. ਕੋਲਾਈ ਦਾ ਹੋਣਾ ਉਸ ਦੇ ਸਾਫ਼ ਹੋਣ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਈ. ਕੋਲਾਈ ਆਂਦਰਾਂ ਵਿੱਚ ਰਹਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਇਹ ਪਾਣੀ ਵਿੱਚ ਮਲ ਰਲਣ ਦੀ ਨਿਸ਼ਾਨੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP001-004",
+  "cpId": "UPSC-ENV-CP-001",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Type of species and its meaning):\n1. Umbrella species – protecting it protects many others\n2. Flagship species – used to win public support\n3. Keystone species – always the most numerous one\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A keystone species has an effect much larger than its numbers suggest. The most numerous one is called the dominant species."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (प्रजाति का प्रकार और उसका अर्थ):\n1. छत्र प्रजाति – इसे बचाने से अनेक अन्य बचती हैं\n2. फ्लैगशिप प्रजाति – जन समर्थन पाने के लिए प्रयुक्त\n3. कीस्टोन प्रजाति – सदा सबसे अधिक संख्या वाली\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कीस्टोन प्रजाति का प्रभाव उसकी संख्या की तुलना में बहुत बड़ा होता है। सबसे अधिक संख्या वाली को प्रभावी प्रजाति कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਪ੍ਰਜਾਤੀ ਦੀ ਕਿਸਮ ਅਤੇ ਉਸ ਦਾ ਅਰਥ):\n1. ਛਤਰੀ ਪ੍ਰਜਾਤੀ – ਇਸ ਨੂੰ ਬਚਾਉਣ ਨਾਲ ਕਈ ਹੋਰ ਬਚਦੀਆਂ ਹਨ\n2. ਫਲੈਗਸ਼ਿਪ ਪ੍ਰਜਾਤੀ – ਲੋਕਾਂ ਦਾ ਸਾਥ ਲੈਣ ਲਈ ਵਰਤੀ ਜਾਂਦੀ\n3. ਕੀਸਟੋਨ ਪ੍ਰਜਾਤੀ – ਹਮੇਸ਼ਾ ਸਭ ਤੋਂ ਵੱਧ ਗਿਣਤੀ ਵਾਲੀ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕੀਸਟੋਨ ਪ੍ਰਜਾਤੀ ਦਾ ਅਸਰ ਉਸ ਦੀ ਗਿਣਤੀ ਦੇ ਮੁਕਾਬਲੇ ਬਹੁਤ ਵੱਡਾ ਹੁੰਦਾ ਹੈ। ਸਭ ਤੋਂ ਵੱਧ ਗਿਣਤੀ ਵਾਲੀ ਨੂੰ ਭਾਰੂ ਪ੍ਰਜਾਤੀ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP001-005",
+  "cpId": "UPSC-ENV-CP-001",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Breaking a large forest into small patches leads to loss of species.\nStatement-II: Small patches hold small groups of animals, which can die out more easily.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Small groups also breed among themselves and grow weaker. Wildlife corridors join patches so that animals can move between them."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: बड़े वन के छोटे टुकड़ों में बँटने से प्रजातियाँ घटती हैं।\nकथन-II: छोटे टुकड़ों में जंतुओं के छोटे समूह होते हैं, जो आसानी से नष्ट हो सकते हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "छोटे समूह आपस में ही प्रजनन करके कमज़ोर भी होते हैं। वन्यजीव गलियारे टुकड़ों को जोड़ते हैं ताकि जंतु आ-जा सकें।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਵੱਡੇ ਜੰਗਲ ਦੇ ਛੋਟੇ ਟੁਕੜਿਆਂ ਵਿੱਚ ਵੰਡੇ ਜਾਣ ਨਾਲ ਪ੍ਰਜਾਤੀਆਂ ਘਟਦੀਆਂ ਹਨ।\nਬਿਆਨ-II: ਛੋਟੇ ਟੁਕੜਿਆਂ ਵਿੱਚ ਜਾਨਵਰਾਂ ਦੇ ਛੋਟੇ ਸਮੂਹ ਹੁੰਦੇ ਹਨ, ਜੋ ਸੌਖੇ ਖ਼ਤਮ ਹੋ ਸਕਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਛੋਟੇ ਸਮੂਹ ਆਪਸ ਵਿੱਚ ਹੀ ਪ੍ਰਜਨਨ ਕਰਕੇ ਕਮਜ਼ੋਰ ਵੀ ਹੁੰਦੇ ਹਨ। ਜੰਗਲੀ ਜੀਵ ਲਾਂਘੇ ਟੁਕੜਿਆਂ ਨੂੰ ਜੋੜਦੇ ਹਨ ਤਾਂ ਜੋ ਜਾਨਵਰ ਆ-ਜਾ ਸਕਣ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP001-006",
+  "cpId": "UPSC-ENV-CP-001",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the 'planetary boundaries' framework, consider the following statements:\n1. It names nine processes that keep the Earth stable.\n2. It leaves out climate change.\n3. It includes the use of fresh water.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Johan Rockström and other scientists proposed it in 2009. Climate change and loss of living species are its two core boundaries."
+  },
+  "hi": {
+   "stem": "'ग्रहीय सीमाओं' के ढाँचे के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह पृथ्वी को स्थिर रखने वाली नौ प्रक्रियाएँ बताता है।\n2. इसमें जलवायु परिवर्तन शामिल नहीं है।\n3. इसमें मीठे पानी का उपयोग शामिल है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "इसे 2009 में योहान रॉकस्ट्रॉम और अन्य वैज्ञानिकों ने रखा। जलवायु परिवर्तन और जीव विविधता की हानि इसकी दो मूल सीमाएँ हैं।"
+  },
+  "pa": {
+   "stem": "'ਗ੍ਰਹਿ ਦੀਆਂ ਹੱਦਾਂ' ਦੇ ਢਾਂਚੇ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਧਰਤੀ ਨੂੰ ਸਥਿਰ ਰੱਖਣ ਵਾਲੀਆਂ ਨੌਂ ਪ੍ਰਕਿਰਿਆਵਾਂ ਦੱਸਦਾ ਹੈ।\n2. ਇਸ ਵਿੱਚ ਜਲਵਾਯੂ ਤਬਦੀਲੀ ਸ਼ਾਮਲ ਨਹੀਂ ਹੈ।\n3. ਇਸ ਵਿੱਚ ਮਿੱਠੇ ਪਾਣੀ ਦੀ ਵਰਤੋਂ ਸ਼ਾਮਲ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਨੂੰ 2009 ਵਿੱਚ ਯੋਹਾਨ ਰੌਕਸਟ੍ਰੌਮ ਅਤੇ ਹੋਰ ਵਿਗਿਆਨੀਆਂ ਨੇ ਪੇਸ਼ ਕੀਤਾ। ਜਲਵਾਯੂ ਤਬਦੀਲੀ ਅਤੇ ਜੈਵ ਵਿਭਿੰਨਤਾ ਦਾ ਘਟਣਾ ਇਸ ਦੀਆਂ ਦੋ ਮੂਲ ਹੱਦਾਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP002-001",
+  "cpId": "UPSC-ENV-CP-002",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Example and the relation it shows):\n1. Fungus on pine roots – mutualism\n2. Cuscuta on a hedge – parasitism\n3. Orchid on a mango branch – parasitism\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The orchid only uses the branch for support and makes its own food, so this is commensalism. The root fungus is called mycorrhiza."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (उदाहरण और उसका पारस्परिक संबंध):\n1. चीड़ की जड़ों पर कवक – सहोपकारिता\n2. बाड़ पर अमरबेल – परजीविता\n3. आम की शाखा पर ऑर्किड – परजीविता\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ऑर्किड शाखा का केवल सहारा लेता है और अपना भोजन स्वयं बनाता है, इसलिए यह सहभोजिता है। जड़ के कवक संबंध को माइकोराइज़ा कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਉਦਾਹਰਨ ਅਤੇ ਉਸ ਵਿਚਲਾ ਰਿਸ਼ਤਾ):\n1. ਚੀਲ ਦੀਆਂ ਜੜ੍ਹਾਂ ਉੱਤੇ ਉੱਲੀ – ਆਪਸੀ ਲਾਭ\n2. ਵਾੜ ਉੱਤੇ ਅਮਰਵੇਲ – ਪਰਜੀਵੀਪੁਣਾ\n3. ਅੰਬ ਦੀ ਟਾਹਣੀ ਉੱਤੇ ਆਰਕਿਡ – ਪਰਜੀਵੀਪੁਣਾ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਆਰਕਿਡ ਟਾਹਣੀ ਦਾ ਸਿਰਫ਼ ਸਹਾਰਾ ਲੈਂਦਾ ਹੈ ਅਤੇ ਆਪਣਾ ਭੋਜਨ ਆਪ ਬਣਾਉਂਦਾ ਹੈ, ਇਸ ਲਈ ਇਹ ਸਹਿਭੋਜਤਾ (ਕਮੈਂਸਲਿਜ਼ਮ) ਹੈ। ਜੜ੍ਹਾਂ ਵਾਲੀ ਉੱਲੀ ਦੇ ਰਿਸ਼ਤੇ ਨੂੰ ਮਾਈਕੋਰਾਈਜ਼ਾ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP002-002",
+  "cpId": "UPSC-ENV-CP-002",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to allelopathy, consider the following statements:\n1. A plant gives out chemicals that affect other plants.\n2. It is a way in which animals mark their territory.\n3. It always helps the plants growing nearby.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It often stops other seeds from sprouting. Black walnut is the best-known example, and some invasive weeds also do this."
+  },
+  "hi": {
+   "stem": "एलीलोपैथी के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. कोई पौधा ऐसे रसायन छोड़ता है जो दूसरे पौधों को प्रभावित करते हैं।\n2. यह जंतुओं द्वारा अपना क्षेत्र चिह्नित करने का तरीका है।\n3. इससे पास के पौधों को सदा लाभ होता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह प्रायः दूसरे बीजों का अंकुरण रोकती है। काला अखरोट सबसे प्रसिद्ध उदाहरण है और कुछ आक्रामक खरपतवार भी ऐसा करते हैं।"
+  },
+  "pa": {
+   "stem": "ਐਲੀਲੋਪੈਥੀ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕੋਈ ਪੌਦਾ ਅਜਿਹੇ ਰਸਾਇਣ ਛੱਡਦਾ ਹੈ ਜੋ ਦੂਜੇ ਪੌਦਿਆਂ ਉੱਤੇ ਅਸਰ ਪਾਉਂਦੇ ਹਨ।\n2. ਇਹ ਜਾਨਵਰਾਂ ਵੱਲੋਂ ਆਪਣਾ ਇਲਾਕਾ ਨਿਸ਼ਾਨਬੱਧ ਕਰਨ ਦਾ ਢੰਗ ਹੈ।\n3. ਇਸ ਨਾਲ ਨੇੜਲੇ ਪੌਦਿਆਂ ਨੂੰ ਹਮੇਸ਼ਾ ਲਾਭ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਅਕਸਰ ਦੂਜੇ ਬੀਜਾਂ ਨੂੰ ਪੁੰਗਰਨ ਤੋਂ ਰੋਕਦੀ ਹੈ। ਕਾਲਾ ਅਖਰੋਟ ਸਭ ਤੋਂ ਮਸ਼ਹੂਰ ਉਦਾਹਰਨ ਹੈ ਅਤੇ ਕੁਝ ਹਮਲਾਵਰ ਨਦੀਨ ਵੀ ਇੰਜ ਕਰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP002-003",
+  "cpId": "UPSC-ENV-CP-002",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to insect-eating plants, consider the following statements:\n1. The Indian pitcher plant grows wild in Meghalaya.\n2. They usually grow in soil that is poor in nitrogen.\n3. They cannot make food by photosynthesis.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "They are green and make their own sugar. Insects give them the nitrogen that the soil lacks. Sundews and bladderworts are other examples."
+  },
+  "hi": {
+   "stem": "कीटभक्षी पौधों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. भारतीय घटपर्णी मेघालय में जंगली रूप से उगता है।\n2. ये प्रायः नाइट्रोजन की कमी वाली मिट्टी में उगते हैं।\n3. ये प्रकाश संश्लेषण से भोजन नहीं बना सकते।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "ये हरे होते हैं और अपनी शर्करा स्वयं बनाते हैं। कीटों से इन्हें वह नाइट्रोजन मिलता है जो मिट्टी में कम है। ड्रोसेरा और यूट्रिकुलेरिया अन्य उदाहरण हैं।"
+  },
+  "pa": {
+   "stem": "ਕੀੜੇ ਖਾਣ ਵਾਲੇ ਪੌਦਿਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਭਾਰਤੀ ਘੜਾ-ਬੂਟਾ (ਪਿੱਚਰ ਪਲਾਂਟ) ਮੇਘਾਲਿਆ ਵਿੱਚ ਕੁਦਰਤੀ ਉੱਗਦਾ ਹੈ।\n2. ਇਹ ਆਮ ਤੌਰ ਉੱਤੇ ਨਾਈਟ੍ਰੋਜਨ ਦੀ ਘਾਟ ਵਾਲੀ ਮਿੱਟੀ ਵਿੱਚ ਉੱਗਦੇ ਹਨ।\n3. ਇਹ ਪ੍ਰਕਾਸ਼ ਸੰਸਲੇਸ਼ਣ ਨਾਲ ਭੋਜਨ ਨਹੀਂ ਬਣਾ ਸਕਦੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਹਰੇ ਹੁੰਦੇ ਹਨ ਅਤੇ ਆਪਣੀ ਸ਼ੱਕਰ ਆਪ ਬਣਾਉਂਦੇ ਹਨ। ਕੀੜਿਆਂ ਤੋਂ ਇਨ੍ਹਾਂ ਨੂੰ ਉਹ ਨਾਈਟ੍ਰੋਜਨ ਮਿਲਦੀ ਹੈ ਜੋ ਮਿੱਟੀ ਵਿੱਚ ਘੱਟ ਹੈ। ਡ੍ਰੋਸੇਰਾ ਅਤੇ ਯੂਟ੍ਰੀਕੁਲੇਰੀਆ ਹੋਰ ਉਦਾਹਰਨਾਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP002-004",
+  "cpId": "UPSC-ENV-CP-002",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Bats help some plants by carrying their pollen and seeds.\nStatement-II: Most bats of the world feed on blood.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Only three species, all in Latin America, drink blood. Most bats eat insects, and fruit bats eat fruit and nectar."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: चमगादड़ पराग और बीज ले जाकर कुछ पौधों की मदद करते हैं।\nकथन-II: विश्व के अधिकांश चमगादड़ रक्त पीते हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "केवल तीन प्रजातियाँ, सभी लैटिन अमेरिका की, रक्त पीती हैं। अधिकांश चमगादड़ कीट खाते हैं और फलभक्षी चमगादड़ फल और मकरंद।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਚਮਗਿੱਦੜ ਪਰਾਗ ਅਤੇ ਬੀਜ ਲਿਜਾ ਕੇ ਕੁਝ ਪੌਦਿਆਂ ਦੀ ਮਦਦ ਕਰਦੇ ਹਨ।\nਬਿਆਨ-II: ਦੁਨੀਆ ਦੇ ਬਹੁਤੇ ਚਮਗਿੱਦੜ ਖ਼ੂਨ ਪੀਂਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਸਿਰਫ਼ ਤਿੰਨ ਪ੍ਰਜਾਤੀਆਂ, ਸਾਰੀਆਂ ਲਾਤੀਨੀ ਅਮਰੀਕਾ ਦੀਆਂ, ਖ਼ੂਨ ਪੀਂਦੀਆਂ ਹਨ। ਬਹੁਤੇ ਚਮਗਿੱਦੜ ਕੀੜੇ ਖਾਂਦੇ ਹਨ ਅਤੇ ਫਲ ਖਾਣ ਵਾਲੇ ਚਮਗਿੱਦੜ ਫਲ ਅਤੇ ਫੁੱਲਾਂ ਦਾ ਰਸ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP002-005",
+  "cpId": "UPSC-ENV-CP-002",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to light made by living things (bioluminescence), consider the following statements:\n1. Fireflies use it to find mates.\n2. Some sea plankton glow at night because of it.\n3. It gives out a lot of heat with the light.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It is a chemical reaction called 'cold light' because almost no heat is lost. Many deep-sea fish also use it."
+  },
+  "hi": {
+   "stem": "जीवों द्वारा उत्पन्न प्रकाश (जैव संदीप्ति) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. जुगनू इसका उपयोग साथी खोजने के लिए करते हैं।\n2. इसके कारण कुछ समुद्री प्लवक रात में चमकते हैं।\n3. इसमें प्रकाश के साथ बहुत ऊष्मा निकलती है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह एक रासायनिक क्रिया है जिसे 'ठंडा प्रकाश' कहते हैं, क्योंकि ऊष्मा लगभग नहीं निकलती। गहरे समुद्र की अनेक मछलियाँ भी इसका उपयोग करती हैं।"
+  },
+  "pa": {
+   "stem": "ਜੀਵਾਂ ਵੱਲੋਂ ਪੈਦਾ ਕੀਤੀ ਰੋਸ਼ਨੀ (ਬਾਇਓਲੂਮਿਨਿਸੈਂਸ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਜੁਗਨੂੰ ਇਸ ਦੀ ਵਰਤੋਂ ਸਾਥੀ ਲੱਭਣ ਲਈ ਕਰਦੇ ਹਨ।\n2. ਇਸ ਕਰਕੇ ਕੁਝ ਸਮੁੰਦਰੀ ਪਲੈਂਕਟਨ ਰਾਤ ਨੂੰ ਚਮਕਦੇ ਹਨ।\n3. ਇਸ ਵਿੱਚ ਰੋਸ਼ਨੀ ਦੇ ਨਾਲ ਬਹੁਤ ਗਰਮੀ ਨਿਕਲਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਇੱਕ ਰਸਾਇਣਕ ਕਿਰਿਆ ਹੈ ਜਿਸ ਨੂੰ 'ਠੰਢੀ ਰੋਸ਼ਨੀ' ਕਹਿੰਦੇ ਹਨ, ਕਿਉਂਕਿ ਗਰਮੀ ਲਗਭਗ ਨਹੀਂ ਨਿਕਲਦੀ। ਡੂੰਘੇ ਸਮੁੰਦਰ ਦੀਆਂ ਕਈ ਮੱਛੀਆਂ ਵੀ ਇਸ ਦੀ ਵਰਤੋਂ ਕਰਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP003-001",
+  "cpId": "UPSC-ENV-CP-003",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to plants of the sea, consider the following statements:\n1. Seagrasses are flowering plants.\n2. Kelp is a flowering plant.\n3. Dugongs feed on seagrass.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Kelp is a large brown alga of cool seas. Seagrasses, mangroves and salt marshes store 'blue carbon'."
+  },
+  "hi": {
+   "stem": "समुद्र के पौधों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. समुद्री घास पुष्पी पौधे हैं।\n2. केल्प पुष्पी पौधा है।\n3. डुगोंग समुद्री घास खाते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "केल्प ठंडे समुद्रों का बड़ा भूरा शैवाल है। समुद्री घास, मैंग्रोव और लवणीय दलदल 'नीला कार्बन' संचित करते हैं।"
+  },
+  "pa": {
+   "stem": "ਸਮੁੰਦਰ ਦੇ ਪੌਦਿਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਮੁੰਦਰੀ ਘਾਹ ਫੁੱਲਾਂ ਵਾਲੇ ਪੌਦੇ ਹਨ।\n2. ਕੈਲਪ ਫੁੱਲਾਂ ਵਾਲਾ ਪੌਦਾ ਹੈ।\n3. ਡੂਗੌਂਗ ਸਮੁੰਦਰੀ ਘਾਹ ਖਾਂਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਕੈਲਪ ਠੰਢੇ ਸਮੁੰਦਰਾਂ ਦੀ ਵੱਡੀ ਭੂਰੀ ਕਾਈ ਹੈ। ਸਮੁੰਦਰੀ ਘਾਹ, ਮੈਂਗਰੋਵ ਅਤੇ ਖਾਰੀਆਂ ਦਲਦਲਾਂ 'ਨੀਲੀ ਕਾਰਬਨ' ਸਾਂਭਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP003-002",
+  "cpId": "UPSC-ENV-CP-003",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the dead zones of the sea, consider the following statements:\n1. Their water has very little oxygen.\n2. Fertiliser washed off farms can cause them.\n3. A large one forms near the mouth of the Mississippi.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Nutrients make algae grow fast. When the algae die, bacteria use up the oxygen while breaking them down."
+  },
+  "hi": {
+   "stem": "समुद्र के मृत क्षेत्रों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इनके पानी में ऑक्सीजन बहुत कम होती है।\n2. खेतों से बहकर आया उर्वरक इनका कारण बन सकता है।\n3. मिसिसिपी नदी के मुहाने के पास एक बड़ा मृत क्षेत्र बनता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "पोषक तत्वों से शैवाल तेज़ी से बढ़ते हैं। उनके मरने पर जीवाणु उन्हें सड़ाते हुए ऑक्सीजन समाप्त कर देते हैं।"
+  },
+  "pa": {
+   "stem": "ਸਮੁੰਦਰ ਦੇ ਮਰੇ ਖੇਤਰਾਂ (ਡੈੱਡ ਜ਼ੋਨ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਦੇ ਪਾਣੀ ਵਿੱਚ ਆਕਸੀਜਨ ਬਹੁਤ ਘੱਟ ਹੁੰਦੀ ਹੈ।\n2. ਖੇਤਾਂ ਤੋਂ ਰੁੜ੍ਹ ਕੇ ਆਈ ਖਾਦ ਇਨ੍ਹਾਂ ਦਾ ਕਾਰਨ ਬਣ ਸਕਦੀ ਹੈ।\n3. ਮਿਸੀਸਿਪੀ ਦਰਿਆ ਦੇ ਮੁਹਾਣੇ ਨੇੜੇ ਇੱਕ ਵੱਡਾ ਮਰਿਆ ਖੇਤਰ ਬਣਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਪੌਸ਼ਟਿਕ ਤੱਤਾਂ ਨਾਲ ਕਾਈ ਤੇਜ਼ੀ ਨਾਲ ਵਧਦੀ ਹੈ। ਉਸ ਦੇ ਮਰਨ ਉੱਤੇ ਜੀਵਾਣੂ ਉਸ ਨੂੰ ਗਾਲਦਿਆਂ ਆਕਸੀਜਨ ਮੁਕਾ ਦਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP003-003",
+  "cpId": "UPSC-ENV-CP-003",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Draining a peatland sends carbon dioxide into the air.\nStatement-II: Peat is old plant matter that did not rot because it lay under water.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Once dry, it meets air, rots and may even burn. Peatlands hold more carbon than all the world's forests put together."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: पीटभूमि को सुखाने से वायु में कार्बन डाइऑक्साइड जाती है।\nकथन-II: पीट पुराना वनस्पति पदार्थ है जो पानी में डूबे रहने से सड़ा नहीं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "सूखने पर यह वायु के संपर्क में आकर सड़ता है और जल भी सकता है। पीटभूमियों में विश्व के सभी वनों से अधिक कार्बन संचित है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਪੀਟ ਵਾਲੀ ਦਲਦਲੀ ਜ਼ਮੀਨ ਨੂੰ ਸੁਕਾਉਣ ਨਾਲ ਹਵਾ ਵਿੱਚ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਜਾਂਦੀ ਹੈ।\nਬਿਆਨ-II: ਪੀਟ ਪੁਰਾਣਾ ਬਨਸਪਤੀ ਪਦਾਰਥ ਹੈ ਜੋ ਪਾਣੀ ਹੇਠ ਰਹਿਣ ਕਰਕੇ ਗਲਿਆ ਨਹੀਂ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਸੁੱਕਣ ਉੱਤੇ ਇਹ ਹਵਾ ਦੇ ਸੰਪਰਕ ਵਿੱਚ ਆ ਕੇ ਗਲਦਾ ਹੈ ਅਤੇ ਸੜ ਵੀ ਸਕਦਾ ਹੈ। ਪੀਟ ਵਾਲੀਆਂ ਜ਼ਮੀਨਾਂ ਵਿੱਚ ਦੁਨੀਆ ਦੇ ਸਾਰੇ ਜੰਗਲਾਂ ਨਾਲੋਂ ਵੱਧ ਕਾਰਬਨ ਸਾਂਭੀ ਹੋਈ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP003-004",
+  "cpId": "UPSC-ENV-CP-003",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to coral bleaching, consider the following statements:\n1. The coral loses the tiny algae living inside it.\n2. A bleached coral is already dead.\n3. A long spell of warm sea water can cause it.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "A bleached coral is starving but alive. It can recover if the water cools soon and the algae come back."
+  },
+  "hi": {
+   "stem": "प्रवाल विरंजन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. प्रवाल अपने भीतर के सूक्ष्म शैवाल खो देता है।\n2. विरंजित प्रवाल मर चुका होता है।\n3. समुद्री जल के लंबे समय तक गर्म रहने से यह हो सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "विरंजित प्रवाल भूखा पर जीवित होता है। पानी जल्दी ठंडा हो और शैवाल लौट आएँ तो वह उबर सकता है।"
+  },
+  "pa": {
+   "stem": "ਮੂੰਗਿਆਂ ਦੇ ਚਿੱਟੇ ਹੋਣ (ਬਲੀਚਿੰਗ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਮੂੰਗਾ ਆਪਣੇ ਅੰਦਰ ਰਹਿੰਦੀ ਸੂਖਮ ਕਾਈ ਗੁਆ ਦਿੰਦਾ ਹੈ।\n2. ਚਿੱਟਾ ਹੋਇਆ ਮੂੰਗਾ ਮਰ ਚੁੱਕਾ ਹੁੰਦਾ ਹੈ।\n3. ਸਮੁੰਦਰੀ ਪਾਣੀ ਦੇ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਗਰਮ ਰਹਿਣ ਨਾਲ ਇਹ ਹੋ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਚਿੱਟਾ ਹੋਇਆ ਮੂੰਗਾ ਭੁੱਖਾ ਪਰ ਜਿਊਂਦਾ ਹੁੰਦਾ ਹੈ। ਪਾਣੀ ਛੇਤੀ ਠੰਢਾ ਹੋਵੇ ਅਤੇ ਕਾਈ ਮੁੜ ਆਵੇ ਤਾਂ ਉਹ ਠੀਕ ਹੋ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP004-001",
+  "cpId": "UPSC-ENV-CP-004",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the Gangetic river dolphin, consider the following statements:\n1. It finds its food by sound.\n2. It spends part of the year in the sea.\n3. It comes to the surface to breathe.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "It is almost blind and lives only in fresh water. It is India's national aquatic animal and is listed as Endangered."
+  },
+  "hi": {
+   "stem": "गंगा नदी डॉल्फिन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह ध्वनि से अपना भोजन खोजती है।\n2. यह वर्ष का कुछ समय समुद्र में बिताती है।\n3. यह साँस लेने सतह पर आती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "यह लगभग दृष्टिहीन है और केवल मीठे पानी में रहती है। यह भारत का राष्ट्रीय जलीय जीव है और संकटग्रस्त (Endangered) सूची में है।"
+  },
+  "pa": {
+   "stem": "ਗੰਗਾ ਦਰਿਆ ਦੀ ਡਾਲਫਿਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਆਵਾਜ਼ ਰਾਹੀਂ ਆਪਣਾ ਭੋਜਨ ਲੱਭਦੀ ਹੈ।\n2. ਇਹ ਸਾਲ ਦਾ ਕੁਝ ਸਮਾਂ ਸਮੁੰਦਰ ਵਿੱਚ ਬਿਤਾਉਂਦੀ ਹੈ।\n3. ਇਹ ਸਾਹ ਲੈਣ ਲਈ ਸਤਹ ਉੱਤੇ ਆਉਂਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਲਗਭਗ ਅੰਨ੍ਹੀ ਹੈ ਅਤੇ ਸਿਰਫ਼ ਮਿੱਠੇ ਪਾਣੀ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ। ਇਹ ਭਾਰਤ ਦਾ ਕੌਮੀ ਜਲ-ਜੀਵ ਹੈ ਅਤੇ 'ਖ਼ਤਰੇ ਵਿੱਚ' (Endangered) ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP004-002",
+  "cpId": "UPSC-ENV-CP-004",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the fishing cat, consider the following statements:\n1. It lives mainly in wetlands and mangroves.\n2. It is the State animal of West Bengal.\n3. It keeps away from water.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It is a good swimmer and dives to catch fish. It is listed as Vulnerable because wetlands are being drained."
+  },
+  "hi": {
+   "stem": "मछुआरी बिल्ली (फिशिंग कैट) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह मुख्यतः आर्द्रभूमि और मैंग्रोव में रहती है।\n2. यह पश्चिम बंगाल का राज्य पशु है।\n3. यह पानी से दूर रहती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह अच्छी तैराक है और गोता लगाकर मछली पकड़ती है। आर्द्रभूमियाँ सूखने से यह असुरक्षित (Vulnerable) सूची में है।"
+  },
+  "pa": {
+   "stem": "ਮੱਛੀਆਂ ਫੜਨ ਵਾਲੀ ਬਿੱਲੀ (ਫਿਸ਼ਿੰਗ ਕੈਟ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਜਲਗਾਹਾਂ ਅਤੇ ਮੈਂਗਰੋਵਾਂ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ।\n2. ਇਹ ਪੱਛਮੀ ਬੰਗਾਲ ਦਾ ਰਾਜ ਪਸ਼ੂ ਹੈ।\n3. ਇਹ ਪਾਣੀ ਤੋਂ ਦੂਰ ਰਹਿੰਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਚੰਗੀ ਤੈਰਾਕ ਹੈ ਅਤੇ ਚੁੱਭੀ ਮਾਰ ਕੇ ਮੱਛੀ ਫੜਦੀ ਹੈ। ਜਲਗਾਹਾਂ ਸੁੱਕਣ ਕਰਕੇ ਇਹ 'ਅਸੁਰੱਖਿਅਤ' (Vulnerable) ਸ਼੍ਰੇਣੀ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP004-003",
+  "cpId": "UPSC-ENV-CP-004",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the horseshoe crab, consider the following statements:\n1. It is found on the coast of Odisha.\n2. A substance from its blood is used to test injections for germs' toxins.\n3. It is a true crab.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It is closer to spiders and scorpions. It is called a living fossil, and its blood is blue because it contains copper."
+  },
+  "hi": {
+   "stem": "हॉर्सशू क्रैब (नाल केकड़ा) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह ओडिशा के तट पर मिलता है।\n2. इसके रक्त का एक पदार्थ इंजेक्शन में जीवाणु विष की जाँच में काम आता है।\n3. यह वास्तविक केकड़ा है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह मकड़ी और बिच्छू के अधिक निकट है। इसे जीवित जीवाश्म कहते हैं और ताँबे के कारण इसका रक्त नीला होता है।"
+  },
+  "pa": {
+   "stem": "ਘੋੜੇ ਦੀ ਖੁਰੀ ਵਰਗੇ ਕੇਕੜੇ (ਹੌਰਸਸ਼ੂ ਕਰੈਬ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਓਡੀਸ਼ਾ ਦੇ ਤੱਟ ਉੱਤੇ ਮਿਲਦਾ ਹੈ।\n2. ਇਸ ਦੇ ਖ਼ੂਨ ਦਾ ਇੱਕ ਪਦਾਰਥ ਟੀਕਿਆਂ ਵਿੱਚ ਜੀਵਾਣੂਆਂ ਦੇ ਜ਼ਹਿਰ ਦੀ ਜਾਂਚ ਵਿੱਚ ਕੰਮ ਆਉਂਦਾ ਹੈ।\n3. ਇਹ ਅਸਲੀ ਕੇਕੜਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਮੱਕੜੀ ਅਤੇ ਬਿੱਛੂ ਦੇ ਵੱਧ ਨੇੜੇ ਹੈ। ਇਸ ਨੂੰ ਜਿਊਂਦਾ ਪਥਰਾਟ ਕਹਿੰਦੇ ਹਨ ਅਤੇ ਤਾਂਬੇ ਕਰਕੇ ਇਸ ਦਾ ਖ਼ੂਨ ਨੀਲਾ ਹੁੰਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP004-004",
+  "cpId": "UPSC-ENV-CP-004",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to pangolins, consider the following statements:\n1. Their scales are made of keratin, as our nails are.\n2. They chew hard seeds with strong teeth.\n3. Commercial trade in wild pangolins is allowed under CITES.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "They have no teeth and lick up ants and termites. All eight species are in Appendix I of CITES, which bars commercial trade."
+  },
+  "hi": {
+   "stem": "पैंगोलिन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इनके शल्क हमारे नाखूनों की तरह केराटिन के बने होते हैं।\n2. ये मज़बूत दाँतों से कठोर बीज चबाते हैं।\n3. CITES में जंगली पैंगोलिन के वाणिज्यिक व्यापार की अनुमति है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "इनके दाँत नहीं होते और ये चींटी-दीमक चाटकर खाते हैं। सभी आठ प्रजातियाँ CITES के परिशिष्ट I में हैं, जो वाणिज्यिक व्यापार रोकता है।"
+  },
+  "pa": {
+   "stem": "ਪੈਂਗੋਲਿਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਨ੍ਹਾਂ ਦੇ ਛਿਲਕੇ ਸਾਡੇ ਨਹੁੰਆਂ ਵਾਂਗ ਕੇਰਾਟਿਨ ਦੇ ਬਣੇ ਹੁੰਦੇ ਹਨ।\n2. ਇਹ ਮਜ਼ਬੂਤ ਦੰਦਾਂ ਨਾਲ ਸਖ਼ਤ ਬੀਜ ਚੱਬਦੇ ਹਨ।\n3. CITES ਅਧੀਨ ਜੰਗਲੀ ਪੈਂਗੋਲਿਨ ਦੇ ਵਪਾਰ ਦੀ ਆਗਿਆ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਨ੍ਹਾਂ ਦੇ ਦੰਦ ਨਹੀਂ ਹੁੰਦੇ ਅਤੇ ਇਹ ਕੀੜੀਆਂ ਤੇ ਸਿਉਂਕ ਚੱਟ ਕੇ ਖਾਂਦੇ ਹਨ। ਸਾਰੀਆਂ ਅੱਠ ਪ੍ਰਜਾਤੀਆਂ CITES ਦੀ ਅੰਤਿਕਾ I ਵਿੱਚ ਹਨ, ਜੋ ਵਪਾਰ ਰੋਕਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP004-005",
+  "cpId": "UPSC-ENV-CP-004",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Migratory animal and a place it visits in India):\n1. Olive ridley turtle – Gahirmatha\n2. Whale shark – coast of Gujarat\n3. Demoiselle crane – Khichan\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Khichan is in Rajasthan and Gahirmatha in Odisha. The whale shark is the largest fish in the world and feeds on plankton."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (प्रवासी जीव और भारत में उसका स्थान):\n1. ओलिव रिडले कछुआ – गहिरमाथा\n2. व्हेल शार्क – गुजरात तट\n3. डेमोइसेल क्रेन (कुरजाँ) – खीचन\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "खीचन राजस्थान में और गहिरमाथा ओडिशा में है। व्हेल शार्क विश्व की सबसे बड़ी मछली है और प्लवक खाती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਪਰਵਾਸੀ ਜੀਵ ਅਤੇ ਭਾਰਤ ਵਿੱਚ ਉਸ ਦੀ ਥਾਂ):\n1. ਓਲਿਵ ਰਿਡਲੇ ਕੱਛੂ – ਗਹਿਰਮਾਥਾ\n2. ਵੇਲ੍ਹ ਸ਼ਾਰਕ – ਗੁਜਰਾਤ ਦਾ ਤੱਟ\n3. ਡੈਮੋਇਸੇਲ ਕੂੰਜ – ਖੀਚਨ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਖੀਚਨ ਰਾਜਸਥਾਨ ਵਿੱਚ ਅਤੇ ਗਹਿਰਮਾਥਾ ਓਡੀਸ਼ਾ ਵਿੱਚ ਹੈ। ਵੇਲ੍ਹ ਸ਼ਾਰਕ ਦੁਨੀਆ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਮੱਛੀ ਹੈ ਅਤੇ ਪਲੈਂਕਟਨ ਖਾਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP004-006",
+  "cpId": "UPSC-ENV-CP-004",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Vultures in India almost disappeared after the 1990s.\nStatement-II: They ate dead cattle that had been treated with diclofenac.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "The drug destroys the kidneys of vultures. India banned its use for animals in 2006, and meloxicam is a safer choice."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: 1990 के दशक के बाद भारत में गिद्ध लगभग लुप्त हो गए।\nकथन-II: उन्होंने डाइक्लोफेनाक से उपचारित मृत पशुओं को खाया।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "यह दवा गिद्धों के गुर्दे नष्ट करती है। भारत ने 2006 में पशुओं में इसका उपयोग रोका; मेलॉक्सिकैम अधिक सुरक्षित विकल्प है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: 1990 ਦੇ ਦਹਾਕੇ ਤੋਂ ਬਾਅਦ ਭਾਰਤ ਵਿੱਚ ਗਿਰਝਾਂ ਲਗਭਗ ਖ਼ਤਮ ਹੋ ਗਈਆਂ।\nਬਿਆਨ-II: ਉਨ੍ਹਾਂ ਨੇ ਡਾਈਕਲੋਫੇਨੈਕ ਨਾਲ ਇਲਾਜ ਕੀਤੇ ਮਰੇ ਪਸ਼ੂ ਖਾਧੇ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਹ ਦਵਾਈ ਗਿਰਝਾਂ ਦੇ ਗੁਰਦੇ ਨਸ਼ਟ ਕਰਦੀ ਹੈ। ਭਾਰਤ ਨੇ 2006 ਵਿੱਚ ਪਸ਼ੂਆਂ ਲਈ ਇਸ ਦੀ ਵਰਤੋਂ ਰੋਕੀ; ਮੈਲੋਕਸੀਕੈਮ ਵੱਧ ਸੁਰੱਖਿਅਤ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP005-001",
+  "cpId": "UPSC-ENV-CP-005",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to Prosopis juliflora (vilayati kikar), consider the following statements:\n1. It is a native tree of the Thar Desert.\n2. It has spread over the Banni grassland of Gujarat.\n3. It is used as firewood by villagers.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "It came from Central and South America and was planted to stop the desert. The native tree of the Thar is the khejri (Prosopis cineraria)."
+  },
+  "hi": {
+   "stem": "प्रोसोपिस जूलीफ्लोरा (विलायती कीकर) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह थार मरुस्थल का मूल वृक्ष है।\n2. यह गुजरात की बन्नी घासभूमि में फैल गया है।\n3. ग्रामीण इसे जलाऊ लकड़ी के रूप में उपयोग करते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "यह मध्य और दक्षिण अमेरिका से आया और मरुस्थल रोकने के लिए लगाया गया। थार का मूल वृक्ष खेजड़ी (प्रोसोपिस सिनेरेरिया) है।"
+  },
+  "pa": {
+   "stem": "ਪ੍ਰੋਸੋਪਿਸ ਜੂਲੀਫਲੋਰਾ (ਵਲੈਤੀ ਕਿੱਕਰ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਥਾਰ ਮਾਰੂਥਲ ਦਾ ਮੂਲ ਰੁੱਖ ਹੈ।\n2. ਇਹ ਗੁਜਰਾਤ ਦੇ ਬੰਨੀ ਘਾਹ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਫੈਲ ਗਿਆ ਹੈ।\n3. ਪਿੰਡਾਂ ਦੇ ਲੋਕ ਇਸ ਨੂੰ ਬਾਲਣ ਵਜੋਂ ਵਰਤਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਕੇਂਦਰੀ ਅਤੇ ਦੱਖਣੀ ਅਮਰੀਕਾ ਤੋਂ ਆਇਆ ਅਤੇ ਮਾਰੂਥਲ ਰੋਕਣ ਲਈ ਲਾਇਆ ਗਿਆ। ਥਾਰ ਦਾ ਮੂਲ ਰੁੱਖ ਜੰਡ (ਖੇਜੜੀ) ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP005-002",
+  "cpId": "UPSC-ENV-CP-005",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: The spread of Lantana in a forest leaves less food for deer.\nStatement-II: It grows in thick bushes that crowd out grass.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Fewer deer mean less prey for tigers. Lantana came to India as a garden plant in British times."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: वन में लैंटाना फैलने से हिरणों का भोजन घटता है।\nकथन-II: यह घनी झाड़ियों में उगता है और घास को उगने नहीं देता।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "हिरण घटने से बाघों का शिकार घटता है। लैंटाना ब्रिटिश काल में बगीचे के पौधे के रूप में भारत आया।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਜੰਗਲ ਵਿੱਚ ਲੈਂਟਾਨਾ ਫੈਲਣ ਨਾਲ ਹਿਰਨਾਂ ਦਾ ਭੋਜਨ ਘਟਦਾ ਹੈ।\nਬਿਆਨ-II: ਇਹ ਸੰਘਣੀਆਂ ਝਾੜੀਆਂ ਵਿੱਚ ਉੱਗਦਾ ਹੈ ਅਤੇ ਘਾਹ ਨੂੰ ਵਧਣ ਨਹੀਂ ਦਿੰਦਾ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਹਿਰਨ ਘਟਣ ਨਾਲ ਬਾਘਾਂ ਦਾ ਸ਼ਿਕਾਰ ਘਟਦਾ ਹੈ। ਲੈਂਟਾਨਾ ਬਰਤਾਨਵੀ ਕਾਲ ਵਿੱਚ ਬਾਗ਼ ਦੇ ਪੌਦੇ ਵਜੋਂ ਭਾਰਤ ਆਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP005-003",
+  "cpId": "UPSC-ENV-CP-005",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the sacred groves of India, consider the following statements:\n1. Local people protect them because of their faith.\n2. They often keep rare plants alive.\n3. They are called devrai in Maharashtra.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "They are called oran in Rajasthan and kavu in Kerala. Mawphlang in Meghalaya is a well-known one."
+  },
+  "hi": {
+   "stem": "भारत के पवित्र उपवनों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. स्थानीय लोग आस्था के कारण इनकी रक्षा करते हैं।\n2. इनमें प्रायः दुर्लभ पौधे बचे रहते हैं।\n3. महाराष्ट्र में इन्हें देवराई कहते हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "राजस्थान में इन्हें ओरण और केरल में कावु कहते हैं। मेघालय का मावफ्लांग प्रसिद्ध है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਪਵਿੱਤਰ ਜੰਗਲਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਥਾਨਕ ਲੋਕ ਸ਼ਰਧਾ ਕਰਕੇ ਇਨ੍ਹਾਂ ਦੀ ਰਾਖੀ ਕਰਦੇ ਹਨ।\n2. ਇਨ੍ਹਾਂ ਵਿੱਚ ਅਕਸਰ ਦੁਰਲੱਭ ਪੌਦੇ ਬਚੇ ਰਹਿੰਦੇ ਹਨ।\n3. ਮਹਾਰਾਸ਼ਟਰ ਵਿੱਚ ਇਨ੍ਹਾਂ ਨੂੰ ਦੇਵਰਾਈ ਕਹਿੰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਰਾਜਸਥਾਨ ਵਿੱਚ ਇਨ੍ਹਾਂ ਨੂੰ ਓਰਣ ਅਤੇ ਕੇਰਲ ਵਿੱਚ ਕਾਵੂ ਕਹਿੰਦੇ ਹਨ। ਮੇਘਾਲਿਆ ਦਾ ਮਾਵਫਲਾਂਗ ਮਸ਼ਹੂਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP005-004",
+  "cpId": "UPSC-ENV-CP-005",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Forest Rights Act, 2006, consider the following statements:\n1. It covers only the Scheduled Tribes.\n2. The Gram Sabha starts the process of deciding claims.\n3. It gives communities rights over minor forest produce.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It also covers other traditional forest dwellers who have lived there for three generations (75 years). The Tribal Affairs Ministry is the nodal ministry."
+  },
+  "hi": {
+   "stem": "वन अधिकार अधिनियम, 2006 के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसमें केवल अनुसूचित जनजातियाँ आती हैं।\n2. दावों के निर्णय की प्रक्रिया ग्राम सभा शुरू करती है।\n3. यह समुदायों को लघु वनोपज पर अधिकार देता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "इसमें तीन पीढ़ियों (75 वर्ष) से वहाँ रहने वाले अन्य परंपरागत वन निवासी भी आते हैं। जनजातीय कार्य मंत्रालय इसका नोडल मंत्रालय है।"
+  },
+  "pa": {
+   "stem": "ਜੰਗਲ ਅਧਿਕਾਰ ਐਕਟ, 2006 ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਵਿੱਚ ਸਿਰਫ਼ ਅਨੁਸੂਚਿਤ ਕਬੀਲੇ ਆਉਂਦੇ ਹਨ।\n2. ਦਾਅਵਿਆਂ ਦੇ ਫ਼ੈਸਲੇ ਦੀ ਪ੍ਰਕਿਰਿਆ ਗ੍ਰਾਮ ਸਭਾ ਸ਼ੁਰੂ ਕਰਦੀ ਹੈ।\n3. ਇਹ ਭਾਈਚਾਰਿਆਂ ਨੂੰ ਜੰਗਲ ਦੀ ਛੋਟੀ ਉਪਜ ਉੱਤੇ ਹੱਕ ਦਿੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਤਿੰਨ ਪੀੜ੍ਹੀਆਂ (75 ਸਾਲ) ਤੋਂ ਉੱਥੇ ਰਹਿੰਦੇ ਹੋਰ ਰਵਾਇਤੀ ਜੰਗਲ ਵਾਸੀ ਵੀ ਆਉਂਦੇ ਹਨ। ਕਬਾਇਲੀ ਮਾਮਲੇ ਮੰਤਰਾਲਾ ਇਸ ਦਾ ਨੋਡਲ ਮੰਤਰਾਲਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP005-005",
+  "cpId": "UPSC-ENV-CP-005",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Van (Sanrakshan Evam Samvardhan) Adhiniyam, consider the following statements:\n1. It is the new name of the Forest (Conservation) Act, 1980.\n2. It exempts some strategic projects near the border.\n3. It lets States use forest land for any purpose without the Centre.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "The Centre's prior approval is still needed for non-forest use. The change was made by an amendment in 2023; the border exemption covers land within 100 km."
+  },
+  "hi": {
+   "stem": "वन (संरक्षण एवं संवर्धन) अधिनियम के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह वन (संरक्षण) अधिनियम, 1980 का नया नाम है।\n2. यह सीमा के निकट कुछ सामरिक परियोजनाओं को छूट देता है।\n3. यह राज्यों को केंद्र के बिना वन भूमि किसी भी काम में लेने देता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "गैर-वन उपयोग के लिए केंद्र की पूर्व अनुमति अब भी ज़रूरी है। बदलाव 2023 के संशोधन से हुआ; सीमा वाली छूट 100 कि.मी. तक की भूमि के लिए है।"
+  },
+  "pa": {
+   "stem": "ਵਣ (ਸੰਭਾਲ ਅਤੇ ਵਾਧਾ) ਐਕਟ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਜੰਗਲ (ਸੰਭਾਲ) ਐਕਟ, 1980 ਦਾ ਨਵਾਂ ਨਾਂ ਹੈ।\n2. ਇਹ ਸਰਹੱਦ ਨੇੜਲੇ ਕੁਝ ਰਣਨੀਤਕ ਪ੍ਰੋਜੈਕਟਾਂ ਨੂੰ ਛੋਟ ਦਿੰਦਾ ਹੈ।\n3. ਇਹ ਰਾਜਾਂ ਨੂੰ ਕੇਂਦਰ ਤੋਂ ਬਿਨਾਂ ਜੰਗਲ ਦੀ ਜ਼ਮੀਨ ਕਿਸੇ ਵੀ ਕੰਮ ਲਈ ਵਰਤਣ ਦਿੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਗ਼ੈਰ-ਜੰਗਲੀ ਵਰਤੋਂ ਲਈ ਕੇਂਦਰ ਦੀ ਪਹਿਲਾਂ ਮਨਜ਼ੂਰੀ ਅਜੇ ਵੀ ਜ਼ਰੂਰੀ ਹੈ। ਤਬਦੀਲੀ 2023 ਦੀ ਸੋਧ ਨਾਲ ਹੋਈ; ਸਰਹੱਦ ਵਾਲੀ ਛੋਟ 100 ਕਿ.ਮੀ. ਤੱਕ ਦੀ ਜ਼ਮੀਨ ਲਈ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP006-001",
+  "cpId": "UPSC-ENV-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the core and buffer areas of a tiger reserve, consider the following statements:\n1. The core is called the critical tiger habitat.\n2. The buffer is closed to all human use.\n3. The core is meant for farming by villagers.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only"
+   ],
+   "explanation": "The core is kept free of disturbance for tigers to breed. In the buffer, people and wildlife share the land."
+  },
+  "hi": {
+   "stem": "बाघ अभयारण्य के कोर और बफर क्षेत्र के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. कोर को क्रांतिक बाघ आवास कहते हैं।\n2. बफर में सभी मानवीय उपयोग वर्जित हैं।\n3. कोर ग्रामीणों की खेती के लिए होता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3"
+   ],
+   "explanation": "कोर को बाघों के प्रजनन के लिए बाधा से मुक्त रखा जाता है। बफर में लोग और वन्यजीव साथ-साथ रहते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਾਘ ਰਾਖਵੇਂ ਖੇਤਰ ਦੇ ਕੋਰ ਅਤੇ ਬਫ਼ਰ ਹਿੱਸਿਆਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕੋਰ ਨੂੰ ਬਾਘਾਂ ਦਾ ਨਾਜ਼ੁਕ ਵਸੇਬਾ (ਕ੍ਰਿਟੀਕਲ ਟਾਈਗਰ ਹੈਬੀਟੈਟ) ਕਹਿੰਦੇ ਹਨ।\n2. ਬਫ਼ਰ ਵਿੱਚ ਹਰ ਤਰ੍ਹਾਂ ਦੀ ਮਨੁੱਖੀ ਵਰਤੋਂ ਮਨ੍ਹਾ ਹੈ।\n3. ਕੋਰ ਪਿੰਡ ਵਾਸੀਆਂ ਦੀ ਖੇਤੀ ਲਈ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਕੋਰ ਨੂੰ ਬਾਘਾਂ ਦੇ ਪ੍ਰਜਨਨ ਲਈ ਦਖ਼ਲ ਤੋਂ ਮੁਕਤ ਰੱਖਿਆ ਜਾਂਦਾ ਹੈ। ਬਫ਼ਰ ਵਿੱਚ ਲੋਕ ਅਤੇ ਜੰਗਲੀ ਜੀਵ ਨਾਲ-ਨਾਲ ਰਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP006-002",
+  "cpId": "UPSC-ENV-CP-006",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Wild Life (Protection) Act after its 2022 amendment, consider the following statements:\n1. The number of Schedules was cut to four.\n2. One Schedule lists species covered by CITES.\n3. Animals in Schedule II may be hunted freely.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Schedules I and II protect animals, III protects plants and IV lists CITES species. Vermin no longer have a Schedule of their own."
+  },
+  "hi": {
+   "stem": "2022 के संशोधन के बाद वन्यजीव (संरक्षण) अधिनियम के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. अनुसूचियों की संख्या घटाकर चार की गई।\n2. एक अनुसूची में CITES की प्रजातियाँ हैं।\n3. अनुसूची II के जंतुओं का शिकार मुक्त रूप से किया जा सकता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अनुसूची I और II जंतुओं को, III पौधों को संरक्षण देती है और IV में CITES प्रजातियाँ हैं। नाशक जीवों (वर्मिन) की अब अलग अनुसूची नहीं है।"
+  },
+  "pa": {
+   "stem": "2022 ਦੀ ਸੋਧ ਤੋਂ ਬਾਅਦ ਜੰਗਲੀ ਜੀਵ (ਸੁਰੱਖਿਆ) ਐਕਟ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਅਨੁਸੂਚੀਆਂ ਦੀ ਗਿਣਤੀ ਘਟਾ ਕੇ ਚਾਰ ਕੀਤੀ ਗਈ।\n2. ਇੱਕ ਅਨੁਸੂਚੀ ਵਿੱਚ CITES ਵਾਲੀਆਂ ਪ੍ਰਜਾਤੀਆਂ ਹਨ।\n3. ਅਨੁਸੂਚੀ II ਦੇ ਜਾਨਵਰਾਂ ਦਾ ਸ਼ਿਕਾਰ ਖੁੱਲ੍ਹੇਆਮ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਅਨੁਸੂਚੀ I ਅਤੇ II ਜਾਨਵਰਾਂ ਨੂੰ, III ਪੌਦਿਆਂ ਨੂੰ ਸੁਰੱਖਿਆ ਦਿੰਦੀ ਹੈ ਅਤੇ IV ਵਿੱਚ CITES ਵਾਲੀਆਂ ਪ੍ਰਜਾਤੀਆਂ ਹਨ। ਨੁਕਸਾਨ ਕਰਨ ਵਾਲੇ ਜੀਵਾਂ (ਵਰਮਿਨ) ਦੀ ਹੁਣ ਵੱਖਰੀ ਅਨੁਸੂਚੀ ਨਹੀਂ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP006-003",
+  "cpId": "UPSC-ENV-CP-006",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the Coastal Regulation Zone rules, consider the following statements:\n1. Mangroves and coral reefs fall under CRZ-I.\n2. They are issued under the Environment (Protection) Act, 1986.\n3. CRZ-IV covers built-up city land.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only"
+   ],
+   "explanation": "CRZ-IV is the water area up to 12 nautical miles. Built-up land close to the shore is CRZ-II."
+  },
+  "hi": {
+   "stem": "तटीय विनियमन क्षेत्र (CRZ) नियमों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. मैंग्रोव और प्रवाल भित्तियाँ CRZ-I में आती हैं।\n2. ये पर्यावरण (संरक्षण) अधिनियम, 1986 के तहत जारी होते हैं।\n3. CRZ-IV में शहर की निर्मित भूमि आती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3"
+   ],
+   "explanation": "CRZ-IV 12 समुद्री मील तक का जल क्षेत्र है। तट के पास की निर्मित भूमि CRZ-II है।"
+  },
+  "pa": {
+   "stem": "ਤੱਟੀ ਨਿਯਮ ਖੇਤਰ (CRZ) ਦੇ ਨਿਯਮਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਮੈਂਗਰੋਵ ਅਤੇ ਮੂੰਗੇ ਦੀਆਂ ਚੱਟਾਨਾਂ CRZ-I ਵਿੱਚ ਆਉਂਦੀਆਂ ਹਨ।\n2. ਇਹ ਵਾਤਾਵਰਨ (ਸੁਰੱਖਿਆ) ਐਕਟ, 1986 ਅਧੀਨ ਜਾਰੀ ਹੁੰਦੇ ਹਨ।\n3. CRZ-IV ਵਿੱਚ ਸ਼ਹਿਰ ਦੀ ਉਸਾਰੀ ਵਾਲੀ ਜ਼ਮੀਨ ਆਉਂਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3"
+   ],
+   "explanation": "CRZ-IV 12 ਸਮੁੰਦਰੀ ਮੀਲ ਤੱਕ ਦਾ ਪਾਣੀ ਵਾਲਾ ਖੇਤਰ ਹੈ। ਤੱਟ ਨੇੜਲੀ ਉਸਾਰੀ ਵਾਲੀ ਜ਼ਮੀਨ CRZ-II ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP006-004",
+  "cpId": "UPSC-ENV-CP-006",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Body and the law that set it up):\n1. Central Pollution Control Board – Air Act, 1981\n2. National Tiger Conservation Authority – Biological Diversity Act, 2002\n3. National Green Tribunal – Act of 2010\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Central Pollution Control Board was set up under the Water Act, 1974. The tiger authority comes under the Wild Life (Protection) Act."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (संस्था और उसे बनाने वाला कानून):\n1. केंद्रीय प्रदूषण नियंत्रण बोर्ड – वायु अधिनियम, 1981\n2. राष्ट्रीय बाघ संरक्षण प्राधिकरण – जैव विविधता अधिनियम, 2002\n3. राष्ट्रीय हरित अधिकरण – 2010 का अधिनियम\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "केंद्रीय प्रदूषण नियंत्रण बोर्ड जल अधिनियम, 1974 के तहत बना। बाघ प्राधिकरण वन्यजीव (संरक्षण) अधिनियम के तहत है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸੰਸਥਾ ਅਤੇ ਉਸ ਨੂੰ ਬਣਾਉਣ ਵਾਲਾ ਕਾਨੂੰਨ):\n1. ਕੇਂਦਰੀ ਪ੍ਰਦੂਸ਼ਣ ਕੰਟਰੋਲ ਬੋਰਡ – ਹਵਾ ਐਕਟ, 1981\n2. ਨੈਸ਼ਨਲ ਟਾਈਗਰ ਕੰਜ਼ਰਵੇਸ਼ਨ ਅਥਾਰਟੀ – ਜੈਵ ਵਿਭਿੰਨਤਾ ਐਕਟ, 2002\n3. ਨੈਸ਼ਨਲ ਗ੍ਰੀਨ ਟ੍ਰਿਬਿਊਨਲ – 2010 ਦਾ ਐਕਟ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕੇਂਦਰੀ ਪ੍ਰਦੂਸ਼ਣ ਕੰਟਰੋਲ ਬੋਰਡ ਪਾਣੀ ਐਕਟ, 1974 ਅਧੀਨ ਬਣਿਆ। ਬਾਘ ਅਥਾਰਟੀ ਜੰਗਲੀ ਜੀਵ (ਸੁਰੱਖਿਆ) ਐਕਟ ਅਧੀਨ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP006-005",
+  "cpId": "UPSC-ENV-CP-006",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to access and benefit sharing, consider the following statements:\n1. A firm using a local plant commercially may have to share its gains with the community.\n2. The benefit must always be paid in cash.\n3. The Cartagena Protocol is the treaty on it.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Nagoya Protocol deals with it. Benefits can also be training, technology or joint research. Cartagena is about living modified organisms."
+  },
+  "hi": {
+   "stem": "पहुँच और लाभ साझाकरण के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. स्थानीय पौधे का वाणिज्यिक उपयोग करने वाली फर्म को समुदाय से लाभ बाँटना पड़ सकता है।\n2. लाभ सदा नकद में ही देना होता है।\n3. इसकी संधि कार्टाजेना प्रोटोकॉल है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह नागोया प्रोटोकॉल का विषय है। लाभ प्रशिक्षण, तकनीक या संयुक्त शोध भी हो सकता है। कार्टाजेना जीवित संशोधित जीवों के बारे में है।"
+  },
+  "pa": {
+   "stem": "ਪਹੁੰਚ ਅਤੇ ਲਾਭ ਦੀ ਵੰਡ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਸਥਾਨਕ ਪੌਦੇ ਦੀ ਵਪਾਰਕ ਵਰਤੋਂ ਕਰਨ ਵਾਲੀ ਫ਼ਰਮ ਨੂੰ ਭਾਈਚਾਰੇ ਨਾਲ ਲਾਭ ਵੰਡਣਾ ਪੈ ਸਕਦਾ ਹੈ।\n2. ਲਾਭ ਹਮੇਸ਼ਾ ਨਕਦ ਹੀ ਦੇਣਾ ਪੈਂਦਾ ਹੈ।\n3. ਇਸ ਬਾਰੇ ਸੰਧੀ ਕਾਰਟਾਜੀਨਾ ਪ੍ਰੋਟੋਕੋਲ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਨਾਗੋਯਾ ਪ੍ਰੋਟੋਕੋਲ ਦਾ ਵਿਸ਼ਾ ਹੈ। ਲਾਭ ਸਿਖਲਾਈ, ਤਕਨੀਕ ਜਾਂ ਸਾਂਝੀ ਖੋਜ ਵੀ ਹੋ ਸਕਦਾ ਹੈ। ਕਾਰਟਾਜੀਨਾ ਜਿਊਂਦੇ ਸੋਧੇ ਹੋਏ ਜੀਵਾਂ ਬਾਰੇ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP007-001",
+  "cpId": "UPSC-ENV-CP-007",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to India's Air Quality Index, consider the following statements:\n1. It is based on eight pollutants.\n2. Carbon dioxide is one of these pollutants.\n3. The worst pollutant decides the final figure.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The eight are PM10, PM2.5, nitrogen dioxide, sulphur dioxide, carbon monoxide, ozone, ammonia and lead."
+  },
+  "hi": {
+   "stem": "भारत के वायु गुणवत्ता सूचकांक के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह आठ प्रदूषकों पर आधारित है।\n2. कार्बन डाइऑक्साइड इन प्रदूषकों में से एक है।\n3. अंतिम अंक सबसे खराब प्रदूषक से तय होता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "आठ प्रदूषक हैं: PM10, PM2.5, नाइट्रोजन डाइऑक्साइड, सल्फर डाइऑक्साइड, कार्बन मोनोऑक्साइड, ओज़ोन, अमोनिया और सीसा।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੇ ਹਵਾ ਗੁਣਵੱਤਾ ਸੂਚਕ ਅੰਕ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਅੱਠ ਪ੍ਰਦੂਸ਼ਕਾਂ ਉੱਤੇ ਆਧਾਰਿਤ ਹੈ।\n2. ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਇਨ੍ਹਾਂ ਪ੍ਰਦੂਸ਼ਕਾਂ ਵਿੱਚੋਂ ਇੱਕ ਹੈ।\n3. ਆਖ਼ਰੀ ਅੰਕ ਸਭ ਤੋਂ ਮਾੜੇ ਪ੍ਰਦੂਸ਼ਕ ਤੋਂ ਤੈਅ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਅੱਠ ਪ੍ਰਦੂਸ਼ਕ ਹਨ: PM10, PM2.5, ਨਾਈਟ੍ਰੋਜਨ ਡਾਈਆਕਸਾਈਡ, ਸਲਫ਼ਰ ਡਾਈਆਕਸਾਈਡ, ਕਾਰਬਨ ਮੋਨੋਆਕਸਾਈਡ, ਓਜ਼ੋਨ, ਅਮੋਨੀਆ ਅਤੇ ਸਿੱਕਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP007-002",
+  "cpId": "UPSC-ENV-CP-007",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to fine dust in the air, consider the following statements:\n1. PM2.5 can pass from the lungs into the blood.\n2. PM2.5 settles on the ground faster than PM10.\n3. Some of it forms in the air from gases such as ammonia.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Finer particles stay in the air longer and travel farther. Particles that form in the air are called secondary particles."
+  },
+  "hi": {
+   "stem": "वायु के महीन कणों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. PM2.5 फेफड़ों से रक्त में जा सकता है।\n2. PM2.5, PM10 से जल्दी धरातल पर बैठता है।\n3. इसका कुछ भाग अमोनिया जैसी गैसों से वायु में ही बनता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "महीन कण वायु में अधिक समय रहते हैं और दूर तक जाते हैं। वायु में बनने वाले कणों को द्वितीयक कण कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਹਵਾ ਦੇ ਬਰੀਕ ਕਣਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. PM2.5 ਫੇਫੜਿਆਂ ਤੋਂ ਖ਼ੂਨ ਵਿੱਚ ਜਾ ਸਕਦਾ ਹੈ।\n2. PM2.5, PM10 ਨਾਲੋਂ ਛੇਤੀ ਧਰਤੀ ਉੱਤੇ ਬੈਠਦਾ ਹੈ।\n3. ਇਸ ਦਾ ਕੁਝ ਹਿੱਸਾ ਅਮੋਨੀਆ ਵਰਗੀਆਂ ਗੈਸਾਂ ਤੋਂ ਹਵਾ ਵਿੱਚ ਹੀ ਬਣਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਬਰੀਕ ਕਣ ਹਵਾ ਵਿੱਚ ਵੱਧ ਸਮਾਂ ਰਹਿੰਦੇ ਹਨ ਅਤੇ ਦੂਰ ਤੱਕ ਜਾਂਦੇ ਹਨ। ਹਵਾ ਵਿੱਚ ਬਣਨ ਵਾਲੇ ਕਣਾਂ ਨੂੰ ਦੂਜੇ ਦਰਜੇ ਦੇ ਕਣ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP007-003",
+  "cpId": "UPSC-ENV-CP-007",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Smog in the northern plains is worst in winter.\nStatement-II: Cold air near the ground gets trapped under a layer of warmer air.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "This is called temperature inversion. Weak winds and crop fires make it worse, because the smoke cannot rise or blow away."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: उत्तरी मैदानों में धुंध-धुआँ (स्मॉग) शीत ऋतु में सबसे अधिक होता है।\nकथन-II: धरातल की ठंडी वायु ऊपर की गर्म वायु की परत के नीचे फँस जाती है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "इसे तापमान व्युत्क्रमण कहते हैं। कमज़ोर हवा और पराली जलाने से स्थिति बिगड़ती है, क्योंकि धुआँ न ऊपर उठता है न बहता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਉੱਤਰੀ ਮੈਦਾਨਾਂ ਵਿੱਚ ਧੁਆਂਖੀ ਧੁੰਦ (ਸਮੌਗ) ਸਰਦੀਆਂ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ।\nਬਿਆਨ-II: ਧਰਤੀ ਨੇੜਲੀ ਠੰਢੀ ਹਵਾ ਉੱਪਰਲੀ ਗਰਮ ਹਵਾ ਦੀ ਪਰਤ ਹੇਠ ਫਸ ਜਾਂਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਤਾਪਮਾਨ ਦਾ ਉਲਟਾਅ ਕਹਿੰਦੇ ਹਨ। ਕਮਜ਼ੋਰ ਹਵਾ ਅਤੇ ਪਰਾਲੀ ਸਾੜਨ ਨਾਲ ਹਾਲਤ ਵਿਗੜਦੀ ਹੈ, ਕਿਉਂਕਿ ਧੂੰਆਂ ਨਾ ਉੱਪਰ ਉੱਠਦਾ ਹੈ ਨਾ ਉੱਡਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP007-004",
+  "cpId": "UPSC-ENV-CP-007",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to black carbon, consider the following statements:\n1. It comes from fuel that does not burn fully.\n2. It makes snow melt faster when it falls on it.\n3. It stays in the air for hundreds of years.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It stays only for days or weeks, so cutting it brings a quick benefit. Diesel engines, cook stoves and crop fires are main sources."
+  },
+  "hi": {
+   "stem": "ब्लैक कार्बन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह ईंधन के अधूरे जलने से निकलता है।\n2. बर्फ पर गिरने से यह उसे जल्दी पिघलाता है।\n3. यह सैकड़ों वर्ष वायु में रहता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह केवल कुछ दिन या सप्ताह रहता है, इसलिए इसे घटाने से जल्दी लाभ मिलता है। डीज़ल इंजन, चूल्हे और पराली की आग मुख्य स्रोत हैं।"
+  },
+  "pa": {
+   "stem": "ਕਾਲੀ ਕਾਰਬਨ (ਬਲੈਕ ਕਾਰਬਨ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਬਾਲਣ ਦੇ ਪੂਰਾ ਨਾ ਸੜਨ ਕਰਕੇ ਨਿਕਲਦੀ ਹੈ।\n2. ਬਰਫ਼ ਉੱਤੇ ਡਿੱਗਣ ਨਾਲ ਇਹ ਉਸ ਨੂੰ ਛੇਤੀ ਪਿਘਲਾਉਂਦੀ ਹੈ।\n3. ਇਹ ਸੈਂਕੜੇ ਸਾਲ ਹਵਾ ਵਿੱਚ ਰਹਿੰਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਸਿਰਫ਼ ਕੁਝ ਦਿਨ ਜਾਂ ਹਫ਼ਤੇ ਰਹਿੰਦੀ ਹੈ, ਇਸ ਲਈ ਇਸ ਨੂੰ ਘਟਾਉਣ ਨਾਲ ਛੇਤੀ ਲਾਭ ਮਿਲਦਾ ਹੈ। ਡੀਜ਼ਲ ਇੰਜਣ, ਚੁੱਲ੍ਹੇ ਅਤੇ ਪਰਾਲੀ ਦੀ ਅੱਗ ਮੁੱਖ ਸਰੋਤ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP007-005",
+  "cpId": "UPSC-ENV-CP-007",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to flue gas desulphurisation in power plants, consider the following statements:\n1. It takes sulphur dioxide out of the smoke.\n2. Its main aim is to remove carbon dioxide.\n3. A limestone-based unit can give gypsum as a by-product.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Gypsum is used in cement and plasterboard. Sulphur dioxide causes acid rain and also helps form fine particles."
+  },
+  "hi": {
+   "stem": "बिजलीघरों में फ्लू गैस विसल्फरीकरण के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह धुएँ से सल्फर डाइऑक्साइड हटाता है।\n2. इसका मुख्य उद्देश्य कार्बन डाइऑक्साइड हटाना है।\n3. चूना पत्थर वाली इकाई से उपोत्पाद के रूप में जिप्सम मिल सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "जिप्सम सीमेंट और प्लास्टर बोर्ड में काम आता है। सल्फर डाइऑक्साइड से अम्ल वर्षा होती है और महीन कण भी बनते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਿਜਲੀ ਘਰਾਂ ਵਿੱਚ ਧੂੰਏਂ ਵਿੱਚੋਂ ਗੰਧਕ ਕੱਢਣ (FGD) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਧੂੰਏਂ ਵਿੱਚੋਂ ਸਲਫ਼ਰ ਡਾਈਆਕਸਾਈਡ ਹਟਾਉਂਦਾ ਹੈ।\n2. ਇਸ ਦਾ ਮੁੱਖ ਮਕਸਦ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਹਟਾਉਣਾ ਹੈ।\n3. ਚੂਨਾ ਪੱਥਰ ਵਾਲੀ ਇਕਾਈ ਤੋਂ ਨਾਲ-ਨਾਲ ਜਿਪਸਮ ਮਿਲ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਜਿਪਸਮ ਸੀਮਿੰਟ ਅਤੇ ਪਲਾਸਟਰ ਬੋਰਡ ਵਿੱਚ ਕੰਮ ਆਉਂਦਾ ਹੈ। ਸਲਫ਼ਰ ਡਾਈਆਕਸਾਈਡ ਨਾਲ ਤੇਜ਼ਾਬੀ ਮੀਂਹ ਪੈਂਦਾ ਹੈ ਅਤੇ ਬਰੀਕ ਕਣ ਵੀ ਬਣਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP007-006",
+  "cpId": "UPSC-ENV-CP-007",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Air pollutant and how it arises):\n1. Ground-level ozone – sunlight acting on other gases\n2. Carbon monoxide – fuel burning with little air\n3. Ammonia – fertiliser and animal waste\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "No chimney gives out much ozone directly. It forms from nitrogen oxides and organic vapours, so it peaks on hot, sunny days."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (वायु प्रदूषक और उसकी उत्पत्ति):\n1. धरातलीय ओज़ोन – अन्य गैसों पर सूर्य का प्रकाश\n2. कार्बन मोनोऑक्साइड – कम वायु में ईंधन का जलना\n3. अमोनिया – उर्वरक और पशु अपशिष्ट\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "ओज़ोन सीधे चिमनी से अधिक नहीं निकलती। यह नाइट्रोजन ऑक्साइड और कार्बनिक वाष्प से बनती है, इसलिए गर्म, धूप वाले दिनों में अधिक होती है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਹਵਾ ਦਾ ਪ੍ਰਦੂਸ਼ਕ ਅਤੇ ਉਹ ਕਿਵੇਂ ਬਣਦਾ ਹੈ):\n1. ਧਰਤੀ ਨੇੜਲੀ ਓਜ਼ੋਨ – ਹੋਰ ਗੈਸਾਂ ਉੱਤੇ ਸੂਰਜ ਦੀ ਰੋਸ਼ਨੀ\n2. ਕਾਰਬਨ ਮੋਨੋਆਕਸਾਈਡ – ਘੱਟ ਹਵਾ ਵਿੱਚ ਬਾਲਣ ਦਾ ਸੜਨਾ\n3. ਅਮੋਨੀਆ – ਖਾਦ ਅਤੇ ਪਸ਼ੂਆਂ ਦਾ ਮਲ-ਮੂਤਰ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਓਜ਼ੋਨ ਸਿੱਧੀ ਚਿਮਨੀ ਤੋਂ ਬਹੁਤੀ ਨਹੀਂ ਨਿਕਲਦੀ। ਇਹ ਨਾਈਟ੍ਰੋਜਨ ਆਕਸਾਈਡ ਅਤੇ ਕਾਰਬਨੀ ਭਾਫ਼ ਤੋਂ ਬਣਦੀ ਹੈ, ਇਸ ਲਈ ਗਰਮ, ਧੁੱਪ ਵਾਲੇ ਦਿਨਾਂ ਵਿੱਚ ਵੱਧ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP008-001",
+  "cpId": "UPSC-ENV-CP-008",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to tests of water pollution, consider the following statements:\n1. A high Biochemical Oxygen Demand means more organic waste.\n2. Chemical Oxygen Demand also counts matter that microbes cannot break down.\n3. More dissolved oxygen means dirtier water.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Clean water holds more dissolved oxygen, and fish need it. COD is usually higher than BOD for the same water."
+  },
+  "hi": {
+   "stem": "जल प्रदूषण की जाँच के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. अधिक जैव रासायनिक ऑक्सीजन माँग (BOD) का अर्थ अधिक कार्बनिक अपशिष्ट है।\n2. रासायनिक ऑक्सीजन माँग (COD) में वह पदार्थ भी आता है जिसे सूक्ष्मजीव नहीं तोड़ सकते।\n3. घुली ऑक्सीजन अधिक होने का अर्थ है पानी अधिक गंदा है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "स्वच्छ पानी में घुली ऑक्सीजन अधिक होती है, जो मछलियों को चाहिए। एक ही पानी में COD प्रायः BOD से अधिक होती है।"
+  },
+  "pa": {
+   "stem": "ਪਾਣੀ ਦੇ ਪ੍ਰਦੂਸ਼ਣ ਦੀ ਜਾਂਚ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਵੱਧ ਜੀਵ-ਰਸਾਇਣਕ ਆਕਸੀਜਨ ਮੰਗ (BOD) ਦਾ ਅਰਥ ਵੱਧ ਜੈਵਿਕ ਗੰਦਗੀ ਹੈ।\n2. ਰਸਾਇਣਕ ਆਕਸੀਜਨ ਮੰਗ (COD) ਵਿੱਚ ਉਹ ਪਦਾਰਥ ਵੀ ਆਉਂਦਾ ਹੈ ਜਿਸ ਨੂੰ ਸੂਖਮ ਜੀਵ ਨਹੀਂ ਤੋੜ ਸਕਦੇ।\n3. ਘੁਲੀ ਹੋਈ ਆਕਸੀਜਨ ਵੱਧ ਹੋਣ ਦਾ ਅਰਥ ਹੈ ਪਾਣੀ ਵੱਧ ਗੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਸਾਫ਼ ਪਾਣੀ ਵਿੱਚ ਘੁਲੀ ਆਕਸੀਜਨ ਵੱਧ ਹੁੰਦੀ ਹੈ, ਜਿਸ ਦੀ ਮੱਛੀਆਂ ਨੂੰ ਲੋੜ ਹੈ। ਇੱਕੋ ਪਾਣੀ ਵਿੱਚ COD ਆਮ ਤੌਰ ਉੱਤੇ BOD ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP008-002",
+  "cpId": "UPSC-ENV-CP-008",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following pairs (Pollutant in water and the illness it can cause):\n1. Nitrate – blue baby syndrome\n2. Cadmium – Minamata disease\n3. Mercury – itai-itai disease\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Mercury caused Minamata disease and cadmium caused itai-itai, both in Japan. Arsenic in groundwater can cause black foot disease."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (जल प्रदूषक और उससे होने वाला रोग):\n1. नाइट्रेट – ब्लू बेबी सिंड्रोम\n2. कैडमियम – मिनामाता रोग\n3. पारा – इटाई-इटाई रोग\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "पारे से मिनामाता और कैडमियम से इटाई-इटाई रोग हुआ, दोनों जापान में। भूजल का आर्सेनिक ब्लैक फुट रोग कर सकता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਪਾਣੀ ਦਾ ਪ੍ਰਦੂਸ਼ਕ ਅਤੇ ਉਸ ਨਾਲ ਹੋਣ ਵਾਲਾ ਰੋਗ):\n1. ਨਾਈਟ੍ਰੇਟ – ਬਲੂ ਬੇਬੀ ਸਿੰਡਰੋਮ\n2. ਕੈਡਮੀਅਮ – ਮਿਨਾਮਾਤਾ ਰੋਗ\n3. ਪਾਰਾ – ਇਟਾਈ-ਇਟਾਈ ਰੋਗ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਪਾਰੇ ਨਾਲ ਮਿਨਾਮਾਤਾ ਅਤੇ ਕੈਡਮੀਅਮ ਨਾਲ ਇਟਾਈ-ਇਟਾਈ ਰੋਗ ਹੋਇਆ, ਦੋਵੇਂ ਜਪਾਨ ਵਿੱਚ। ਧਰਤੀ ਹੇਠਲੇ ਪਾਣੀ ਦਾ ਆਰਸੈਨਿਕ ਬਲੈਕ ਫੁੱਟ ਰੋਗ ਕਰ ਸਕਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP008-003",
+  "cpId": "UPSC-ENV-CP-008",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to microplastics, consider the following statements:\n1. They are pieces smaller than 5 mm.\n2. Tyres and synthetic clothes shed them.\n3. They rot away completely within a year.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Plastic breaks into ever smaller pieces but does not disappear. Microplastics have been found in the deep sea and in human blood."
+  },
+  "hi": {
+   "stem": "सूक्ष्म प्लास्टिक (माइक्रोप्लास्टिक) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये 5 मि.मी. से छोटे टुकड़े होते हैं।\n2. टायर और कृत्रिम कपड़ों से ये झड़ते हैं।\n3. ये एक वर्ष में पूरी तरह सड़ जाते हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "प्लास्टिक छोटे टुकड़ों में टूटता जाता है पर समाप्त नहीं होता। सूक्ष्म प्लास्टिक गहरे समुद्र और मानव रक्त में भी मिला है।"
+  },
+  "pa": {
+   "stem": "ਬਰੀਕ ਪਲਾਸਟਿਕ (ਮਾਈਕ੍ਰੋਪਲਾਸਟਿਕ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ 5 ਮਿ.ਮੀ. ਤੋਂ ਛੋਟੇ ਟੁਕੜੇ ਹੁੰਦੇ ਹਨ।\n2. ਟਾਇਰਾਂ ਅਤੇ ਸਿੰਥੈਟਿਕ ਕੱਪੜਿਆਂ ਤੋਂ ਇਹ ਝੜਦੇ ਹਨ।\n3. ਇਹ ਇੱਕ ਸਾਲ ਵਿੱਚ ਪੂਰੀ ਤਰ੍ਹਾਂ ਗਲ ਜਾਂਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਪਲਾਸਟਿਕ ਛੋਟੇ ਟੁਕੜਿਆਂ ਵਿੱਚ ਟੁੱਟਦਾ ਜਾਂਦਾ ਹੈ ਪਰ ਖ਼ਤਮ ਨਹੀਂ ਹੁੰਦਾ। ਬਰੀਕ ਪਲਾਸਟਿਕ ਡੂੰਘੇ ਸਮੁੰਦਰ ਅਤੇ ਮਨੁੱਖੀ ਖ਼ੂਨ ਵਿੱਚ ਵੀ ਮਿਲਿਆ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP008-004",
+  "cpId": "UPSC-ENV-CP-008",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to cleaning up pollution with living things, consider the following statements:\n1. Some bacteria can break down spilt oil.\n2. Phytoremediation means using fish to clean water.\n3. It works only inside a laboratory.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "3 only",
+    "2 and 3 only"
+   ],
+   "explanation": "Phytoremediation uses plants to take up metals and other wastes. 'Oilzapper', developed in India by TERI, uses bacteria on oil spills in the field."
+  },
+  "hi": {
+   "stem": "जीवों द्वारा प्रदूषण की सफाई के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. कुछ जीवाणु फैले हुए तेल को तोड़ सकते हैं।\n2. पादप उपचार का अर्थ मछलियों से पानी साफ करना है।\n3. यह केवल प्रयोगशाला में काम करता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 3",
+    "केवल 2 और 3"
+   ],
+   "explanation": "पादप उपचार में पौधे धातु और अन्य अपशिष्ट सोखते हैं। भारत में TERI द्वारा विकसित 'ऑयलज़ैपर' तेल रिसाव वाले स्थान पर जीवाणु प्रयोग करता है।"
+  },
+  "pa": {
+   "stem": "ਜੀਵਾਂ ਰਾਹੀਂ ਪ੍ਰਦੂਸ਼ਣ ਦੀ ਸਫ਼ਾਈ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕੁਝ ਜੀਵਾਣੂ ਡੁੱਲ੍ਹੇ ਤੇਲ ਨੂੰ ਤੋੜ ਸਕਦੇ ਹਨ।\n2. ਫਾਈਟੋਰੈਮੀਡੀਏਸ਼ਨ ਦਾ ਅਰਥ ਮੱਛੀਆਂ ਨਾਲ ਪਾਣੀ ਸਾਫ਼ ਕਰਨਾ ਹੈ।\n3. ਇਹ ਸਿਰਫ਼ ਪ੍ਰਯੋਗਸ਼ਾਲਾ ਵਿੱਚ ਕੰਮ ਕਰਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਫਾਈਟੋਰੈਮੀਡੀਏਸ਼ਨ ਵਿੱਚ ਪੌਦੇ ਧਾਤਾਂ ਅਤੇ ਹੋਰ ਗੰਦਗੀ ਸੋਖਦੇ ਹਨ। ਭਾਰਤ ਵਿੱਚ TERI ਦਾ ਬਣਾਇਆ 'ਆਇਲਜ਼ੈਪਰ' ਤੇਲ ਡੁੱਲ੍ਹਣ ਵਾਲੀ ਥਾਂ ਉੱਤੇ ਜੀਵਾਣੂ ਵਰਤਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP008-005",
+  "cpId": "UPSC-ENV-CP-008",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Biochar added to soil can lock up carbon for a long time.\nStatement-II: Earthworms are used to turn farm waste into compost.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "Both are true but separate. Biochar is made by heating plant waste with very little oxygen. Compost made by worms is called vermicompost."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: मिट्टी में मिलाया बायोचार लंबे समय तक कार्बन संचित रख सकता है।\nकथन-II: खेत के अपशिष्ट को खाद बनाने में केंचुओं का उपयोग होता है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "दोनों सही हैं पर अलग-अलग। बायोचार वनस्पति अपशिष्ट को बहुत कम ऑक्सीजन में गर्म करके बनता है। केंचुओं से बनी खाद को वर्मीकम्पोस्ट कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਮਿੱਟੀ ਵਿੱਚ ਪਾਇਆ ਬਾਇਓਚਾਰ ਲੰਮੇ ਸਮੇਂ ਤੱਕ ਕਾਰਬਨ ਸਾਂਭ ਸਕਦਾ ਹੈ।\nਬਿਆਨ-II: ਖੇਤ ਦੀ ਰਹਿੰਦ-ਖੂੰਹਦ ਨੂੰ ਖਾਦ ਬਣਾਉਣ ਲਈ ਗੰਡੋਏ ਵਰਤੇ ਜਾਂਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਦੋਵੇਂ ਸਹੀ ਹਨ ਪਰ ਵੱਖ-ਵੱਖ। ਬਾਇਓਚਾਰ ਬਨਸਪਤੀ ਰਹਿੰਦ-ਖੂੰਹਦ ਨੂੰ ਬਹੁਤ ਘੱਟ ਆਕਸੀਜਨ ਵਿੱਚ ਗਰਮ ਕਰਕੇ ਬਣਦਾ ਹੈ। ਗੰਡੋਇਆਂ ਤੋਂ ਬਣੀ ਖਾਦ ਨੂੰ ਵਰਮੀਕੰਪੋਸਟ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP009-001",
+  "cpId": "UPSC-ENV-CP-009",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to Extended Producer Responsibility in India, consider the following statements:\n1. Producers must see that used products are collected and recycled.\n2. It applies to plastic packaging alone.\n3. Electronic waste is covered by it.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "It also covers batteries, tyres and used oil. Producers can meet targets by buying certificates from registered recyclers."
+  },
+  "hi": {
+   "stem": "भारत में विस्तारित उत्पादक उत्तरदायित्व के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. उत्पादकों को प्रयुक्त उत्पादों का संग्रह और पुनर्चक्रण सुनिश्चित करना होता है।\n2. यह केवल प्लास्टिक पैकेजिंग पर लागू है।\n3. इलेक्ट्रॉनिक अपशिष्ट इसमें आता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "इसमें बैटरी, टायर और प्रयुक्त तेल भी आते हैं। उत्पादक पंजीकृत पुनर्चक्रणकर्ताओं से प्रमाणपत्र खरीदकर लक्ष्य पूरा कर सकते हैं।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵਿੱਚ ਉਤਪਾਦਕ ਦੀ ਵਧੀ ਹੋਈ ਜ਼ਿੰਮੇਵਾਰੀ (EPR) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਉਤਪਾਦਕਾਂ ਨੂੰ ਵਰਤੇ ਹੋਏ ਉਤਪਾਦ ਇਕੱਠੇ ਕਰਨ ਅਤੇ ਮੁੜ ਵਰਤਣਯੋਗ ਬਣਾਉਣ ਦਾ ਪ੍ਰਬੰਧ ਕਰਨਾ ਪੈਂਦਾ ਹੈ।\n2. ਇਹ ਸਿਰਫ਼ ਪਲਾਸਟਿਕ ਪੈਕਿੰਗ ਉੱਤੇ ਲਾਗੂ ਹੈ।\n3. ਇਲੈਕਟ੍ਰਾਨਿਕ ਕੂੜਾ ਇਸ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਬੈਟਰੀਆਂ, ਟਾਇਰ ਅਤੇ ਵਰਤਿਆ ਤੇਲ ਵੀ ਆਉਂਦੇ ਹਨ। ਉਤਪਾਦਕ ਰਜਿਸਟਰਡ ਰੀਸਾਈਕਲਰਾਂ ਤੋਂ ਸਰਟੀਫ਼ਿਕੇਟ ਖ਼ਰੀਦ ਕੇ ਟੀਚਾ ਪੂਰਾ ਕਰ ਸਕਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP009-002",
+  "cpId": "UPSC-ENV-CP-009",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the Solid Waste Management Rules, 2026, consider the following statements:\n1. Households must sort waste into four streams.\n2. Large waste producers have extra duties.\n3. Sanitary waste is to be mixed with wet waste.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The four are wet, dry, sanitary and special care waste. The rules replaced those of 2016 from 1 April 2026."
+  },
+  "hi": {
+   "stem": "ठोस अपशिष्ट प्रबंधन नियम, 2026 के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. घरों को कचरा चार भागों में अलग करना होता है।\n2. बड़े कचरा उत्पादकों के अतिरिक्त दायित्व हैं।\n3. सैनिटरी कचरे को गीले कचरे में मिलाना होता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "चार भाग हैं: गीला, सूखा, सैनिटरी और विशेष देखभाल वाला कचरा। ये नियम 1 अप्रैल 2026 से 2016 के नियमों की जगह लागू हुए।"
+  },
+  "pa": {
+   "stem": "ਠੋਸ ਕੂੜਾ ਪ੍ਰਬੰਧ ਨਿਯਮ, 2026 ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਘਰਾਂ ਨੂੰ ਕੂੜਾ ਚਾਰ ਹਿੱਸਿਆਂ ਵਿੱਚ ਵੱਖ ਕਰਨਾ ਪੈਂਦਾ ਹੈ।\n2. ਬਹੁਤਾ ਕੂੜਾ ਪੈਦਾ ਕਰਨ ਵਾਲਿਆਂ ਦੇ ਵਾਧੂ ਫ਼ਰਜ਼ ਹਨ।\n3. ਸੈਨੇਟਰੀ ਕੂੜੇ ਨੂੰ ਗਿੱਲੇ ਕੂੜੇ ਵਿੱਚ ਮਿਲਾਉਣਾ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਚਾਰ ਹਿੱਸੇ ਹਨ: ਗਿੱਲਾ, ਸੁੱਕਾ, ਸੈਨੇਟਰੀ ਅਤੇ ਖ਼ਾਸ ਸੰਭਾਲ ਵਾਲਾ ਕੂੜਾ। ਇਹ ਨਿਯਮ 1 ਅਪ੍ਰੈਲ 2026 ਤੋਂ 2016 ਦੇ ਨਿਯਮਾਂ ਦੀ ਥਾਂ ਲਾਗੂ ਹੋਏ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP009-003",
+  "cpId": "UPSC-ENV-CP-009",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to a circular economy, consider the following statements:\n1. Products are designed to be repaired and reused.\n2. It follows the path of 'take, make and throw away'.\n3. It needs more mining as it grows.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "'Take, make and throw away' describes a linear economy. Recycling metals in particular saves ore and energy."
+  },
+  "hi": {
+   "stem": "चक्रीय अर्थव्यवस्था के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. उत्पाद मरम्मत और पुनः उपयोग के योग्य बनाए जाते हैं।\n2. यह 'लो, बनाओ और फेंको' का मार्ग अपनाती है।\n3. इसके बढ़ने पर अधिक खनन चाहिए।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "'लो, बनाओ और फेंको' रैखिक अर्थव्यवस्था है। विशेषकर धातुओं के पुनर्चक्रण से अयस्क और ऊर्जा बचती है।"
+  },
+  "pa": {
+   "stem": "ਚੱਕਰੀ ਆਰਥਿਕਤਾ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਉਤਪਾਦ ਮੁਰੰਮਤ ਅਤੇ ਮੁੜ ਵਰਤੋਂ ਦੇ ਯੋਗ ਬਣਾਏ ਜਾਂਦੇ ਹਨ।\n2. ਇਹ 'ਲਓ, ਬਣਾਓ ਅਤੇ ਸੁੱਟੋ' ਦੇ ਰਾਹ ਉੱਤੇ ਚੱਲਦੀ ਹੈ।\n3. ਇਸ ਦੇ ਵਧਣ ਉੱਤੇ ਵੱਧ ਖੁਦਾਈ ਚਾਹੀਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "'ਲਓ, ਬਣਾਓ ਅਤੇ ਸੁੱਟੋ' ਸਿੱਧੀ ਰੇਖਾ ਵਾਲੀ ਆਰਥਿਕਤਾ ਹੈ। ਖ਼ਾਸ ਕਰਕੇ ਧਾਤਾਂ ਨੂੰ ਮੁੜ ਵਰਤਣ ਨਾਲ ਕੱਚੀ ਧਾਤ ਅਤੇ ਊਰਜਾ ਬਚਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP009-004",
+  "cpId": "UPSC-ENV-CP-009",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to fly ash, consider the following statements:\n1. It is used in making bricks and cement.\n2. It can carry toxic metals such as arsenic and lead.\n3. It comes mainly from nuclear power plants.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "1 and 2 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It comes from burning coal. Indian coal has a lot of ash, so power plants must find uses for it."
+  },
+  "hi": {
+   "stem": "फ्लाई ऐश के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसका उपयोग ईंट और सीमेंट बनाने में होता है।\n2. इसमें आर्सेनिक और सीसे जैसी विषैली धातुएँ हो सकती हैं।\n3. यह मुख्यतः परमाणु बिजलीघरों से निकलती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "यह कोयला जलाने से निकलती है। भारतीय कोयले में राख अधिक होती है, इसलिए बिजलीघरों को इसका उपयोग खोजना होता है।"
+  },
+  "pa": {
+   "stem": "ਫਲਾਈ ਐਸ਼ (ਉੱਡਣ ਵਾਲੀ ਸੁਆਹ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦੀ ਵਰਤੋਂ ਇੱਟਾਂ ਅਤੇ ਸੀਮਿੰਟ ਬਣਾਉਣ ਵਿੱਚ ਹੁੰਦੀ ਹੈ।\n2. ਇਸ ਵਿੱਚ ਆਰਸੈਨਿਕ ਅਤੇ ਸਿੱਕੇ ਵਰਗੀਆਂ ਜ਼ਹਿਰੀਲੀਆਂ ਧਾਤਾਂ ਹੋ ਸਕਦੀਆਂ ਹਨ।\n3. ਇਹ ਮੁੱਖ ਤੌਰ ਉੱਤੇ ਪਰਮਾਣੂ ਬਿਜਲੀ ਘਰਾਂ ਤੋਂ ਨਿਕਲਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਕੋਲਾ ਸਾੜਨ ਨਾਲ ਨਿਕਲਦੀ ਹੈ। ਭਾਰਤੀ ਕੋਲੇ ਵਿੱਚ ਸੁਆਹ ਵੱਧ ਹੁੰਦੀ ਹੈ, ਇਸ ਲਈ ਬਿਜਲੀ ਘਰਾਂ ਨੂੰ ਇਸ ਦੀ ਵਰਤੋਂ ਲੱਭਣੀ ਪੈਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP010-001",
+  "cpId": "UPSC-ENV-CP-010",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to albedo, consider the following statements:\n1. Fresh snow has a high albedo.\n2. The open sea has a higher albedo than ice.\n3. Loss of sea ice makes the Arctic warm faster.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Dark water absorbs most of the sunlight. More warming melts more ice, and this melting brings still more warming."
+  },
+  "hi": {
+   "stem": "एल्बिडो (परावर्तन क्षमता) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ताज़ी बर्फ का एल्बिडो अधिक होता है।\n2. खुले समुद्र का एल्बिडो बर्फ से अधिक होता है।\n3. समुद्री बर्फ घटने से आर्कटिक तेज़ी से गर्म होता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "गहरा जल अधिकांश सूर्य प्रकाश सोखता है। अधिक गर्मी से अधिक बर्फ पिघलती है और इससे गर्मी और बढ़ती है।"
+  },
+  "pa": {
+   "stem": "ਐਲਬੀਡੋ (ਰੋਸ਼ਨੀ ਮੋੜਨ ਦੀ ਸਮਰੱਥਾ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਤਾਜ਼ੀ ਬਰਫ਼ ਦਾ ਐਲਬੀਡੋ ਵੱਧ ਹੁੰਦਾ ਹੈ।\n2. ਖੁੱਲ੍ਹੇ ਸਮੁੰਦਰ ਦਾ ਐਲਬੀਡੋ ਬਰਫ਼ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ।\n3. ਸਮੁੰਦਰੀ ਬਰਫ਼ ਘਟਣ ਨਾਲ ਆਰਕਟਿਕ ਤੇਜ਼ੀ ਨਾਲ ਗਰਮ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਗੂੜ੍ਹਾ ਪਾਣੀ ਬਹੁਤੀ ਧੁੱਪ ਸੋਖ ਲੈਂਦਾ ਹੈ। ਵੱਧ ਗਰਮੀ ਨਾਲ ਵੱਧ ਬਰਫ਼ ਪਿਘਲਦੀ ਹੈ ਅਤੇ ਇਸ ਨਾਲ ਗਰਮੀ ਹੋਰ ਵਧਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP010-002",
+  "cpId": "UPSC-ENV-CP-010",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to Global Warming Potential, consider the following statements:\n1. Carbon dioxide has a value of 1.\n2. Methane has a higher value over 20 years than over 100 years.\n3. Nitrous oxide has a lower value than carbon dioxide.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Methane is strong but stays in the air only about 12 years. Nitrous oxide is over 250 times as strong as carbon dioxide over 100 years."
+  },
+  "hi": {
+   "stem": "वैश्विक तापन क्षमता (GWP) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. कार्बन डाइऑक्साइड का मान 1 है।\n2. मीथेन का मान 100 वर्ष की तुलना में 20 वर्ष की अवधि में अधिक है।\n3. नाइट्रस ऑक्साइड का मान कार्बन डाइऑक्साइड से कम है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "मीथेन प्रबल है पर वायु में केवल लगभग 12 वर्ष रहती है। 100 वर्ष में नाइट्रस ऑक्साइड कार्बन डाइऑक्साइड से 250 गुना से अधिक प्रबल है।"
+  },
+  "pa": {
+   "stem": "ਧਰਤੀ ਨੂੰ ਗਰਮ ਕਰਨ ਦੀ ਸਮਰੱਥਾ (GWP) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਦਾ ਮੁੱਲ 1 ਹੈ।\n2. ਮੀਥੇਨ ਦਾ ਮੁੱਲ 100 ਸਾਲ ਦੇ ਮੁਕਾਬਲੇ 20 ਸਾਲ ਦੇ ਸਮੇਂ ਵਿੱਚ ਵੱਧ ਹੈ।\n3. ਨਾਈਟ੍ਰਸ ਆਕਸਾਈਡ ਦਾ ਮੁੱਲ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਤੋਂ ਘੱਟ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਮੀਥੇਨ ਤਾਕਤਵਰ ਹੈ ਪਰ ਹਵਾ ਵਿੱਚ ਸਿਰਫ਼ ਲਗਭਗ 12 ਸਾਲ ਰਹਿੰਦੀ ਹੈ। 100 ਸਾਲ ਵਿੱਚ ਨਾਈਟ੍ਰਸ ਆਕਸਾਈਡ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਤੋਂ 250 ਗੁਣਾ ਤੋਂ ਵੱਧ ਤਾਕਤਵਰ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP010-003",
+  "cpId": "UPSC-ENV-CP-010",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to aerosols in the atmosphere, consider the following statements:\n1. All of them warm the Earth.\n2. Sulphate particles from a big volcano can cool the Earth for a year or two.\n3. They stay in the air longer than carbon dioxide.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "3 only",
+    "1 and 2 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Sulphates reflect sunlight, while black carbon absorbs it. The eruption of Pinatubo in 1991 cooled the world by about 0.5°C."
+  },
+  "hi": {
+   "stem": "वायुमंडल के एरोसोल के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये सभी पृथ्वी को गर्म करते हैं।\n2. बड़े ज्वालामुखी के सल्फेट कण पृथ्वी को एक-दो वर्ष ठंडा कर सकते हैं।\n3. ये वायु में कार्बन डाइऑक्साइड से अधिक समय रहते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 1 और 3"
+   ],
+   "explanation": "सल्फेट सूर्य का प्रकाश लौटाते हैं, जबकि ब्लैक कार्बन सोखता है। 1991 के पिनातुबो विस्फोट से विश्व लगभग 0.5°C ठंडा हुआ।"
+  },
+  "pa": {
+   "stem": "ਵਾਯੂਮੰਡਲ ਦੇ ਐਰੋਸੋਲ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਸਾਰੇ ਧਰਤੀ ਨੂੰ ਗਰਮ ਕਰਦੇ ਹਨ।\n2. ਵੱਡੇ ਜਵਾਲਾਮੁਖੀ ਦੇ ਸਲਫ਼ੇਟ ਕਣ ਧਰਤੀ ਨੂੰ ਇੱਕ-ਦੋ ਸਾਲ ਠੰਢਾ ਕਰ ਸਕਦੇ ਹਨ।\n3. ਇਹ ਹਵਾ ਵਿੱਚ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਨਾਲੋਂ ਵੱਧ ਸਮਾਂ ਰਹਿੰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਸਲਫ਼ੇਟ ਧੁੱਪ ਨੂੰ ਮੋੜਦੇ ਹਨ, ਜਦਕਿ ਕਾਲੀ ਕਾਰਬਨ ਸੋਖਦੀ ਹੈ। 1991 ਵਿੱਚ ਪਿਨਾਟੂਬੋ ਫਟਣ ਨਾਲ ਦੁਨੀਆ ਲਗਭਗ 0.5°C ਠੰਢੀ ਹੋਈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP010-004",
+  "cpId": "UPSC-ENV-CP-010",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Nitrous oxide from fertilised soil adds to global warming.\nStatement-II: Nitrous oxide helps to repair the ozone layer.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "It harms the ozone layer as well. It is not controlled by the Montreal Protocol, though it is covered by the Kyoto Protocol."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: उर्वरक वाली मिट्टी से निकली नाइट्रस ऑक्साइड वैश्विक तापन बढ़ाती है।\nकथन-II: नाइट्रस ऑक्साइड ओज़ोन परत की मरम्मत में मदद करती है।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "यह ओज़ोन परत को भी हानि पहुँचाती है। यह मॉन्ट्रियल प्रोटोकॉल से नियंत्रित नहीं है, पर क्योटो प्रोटोकॉल में शामिल है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਖਾਦ ਵਾਲੀ ਮਿੱਟੀ ਤੋਂ ਨਿਕਲੀ ਨਾਈਟ੍ਰਸ ਆਕਸਾਈਡ ਧਰਤੀ ਦੀ ਗਰਮੀ ਵਧਾਉਂਦੀ ਹੈ।\nਬਿਆਨ-II: ਨਾਈਟ੍ਰਸ ਆਕਸਾਈਡ ਓਜ਼ੋਨ ਪਰਤ ਨੂੰ ਠੀਕ ਕਰਨ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਹ ਓਜ਼ੋਨ ਪਰਤ ਨੂੰ ਵੀ ਨੁਕਸਾਨ ਪਹੁੰਚਾਉਂਦੀ ਹੈ। ਇਹ ਮਾਂਟਰੀਅਲ ਪ੍ਰੋਟੋਕੋਲ ਅਧੀਨ ਨਹੀਂ ਆਉਂਦੀ, ਪਰ ਕਿਓਟੋ ਪ੍ਰੋਟੋਕੋਲ ਵਿੱਚ ਸ਼ਾਮਲ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP010-005",
+  "cpId": "UPSC-ENV-CP-010",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to wet-bulb temperature, consider the following statements:\n1. It shows the joint effect of heat and moisture.\n2. It is always higher than the ordinary air temperature.\n3. It is highest in dry desert air.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It is never above the air temperature. Around 35°C is taken as the limit at which sweating can no longer cool the body."
+  },
+  "hi": {
+   "stem": "वेट-बल्ब तापमान के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह गर्मी और नमी का संयुक्त प्रभाव दिखाता है।\n2. यह सदा सामान्य वायु तापमान से अधिक होता है।\n3. यह शुष्क मरुस्थलीय वायु में सबसे अधिक होता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "यह वायु तापमान से कभी अधिक नहीं होता। लगभग 35°C वह सीमा मानी जाती है जिस पर पसीना शरीर को ठंडा नहीं कर पाता।"
+  },
+  "pa": {
+   "stem": "ਵੈੱਟ-ਬਲਬ ਤਾਪਮਾਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਗਰਮੀ ਅਤੇ ਸਿੱਲ੍ਹ ਦਾ ਸਾਂਝਾ ਅਸਰ ਦਿਖਾਉਂਦਾ ਹੈ।\n2. ਇਹ ਹਮੇਸ਼ਾ ਹਵਾ ਦੇ ਆਮ ਤਾਪਮਾਨ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ।\n3. ਇਹ ਖ਼ੁਸ਼ਕ ਮਾਰੂਥਲੀ ਹਵਾ ਵਿੱਚ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਹ ਹਵਾ ਦੇ ਤਾਪਮਾਨ ਤੋਂ ਕਦੇ ਵੱਧ ਨਹੀਂ ਹੁੰਦਾ। ਲਗਭਗ 35°C ਉਹ ਹੱਦ ਮੰਨੀ ਜਾਂਦੀ ਹੈ ਜਿਸ ਉੱਤੇ ਪਸੀਨਾ ਸਰੀਰ ਨੂੰ ਠੰਢਾ ਨਹੀਂ ਕਰ ਸਕਦਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP010-006",
+  "cpId": "UPSC-ENV-CP-010",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to climate tipping points, consider the following statements:\n1. A small extra warming can start a large change.\n2. The change can be very hard to undo.\n3. The melting of the Greenland ice sheet is given as an example.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Other examples are the drying of the Amazon forest and the loss of warm-water coral reefs."
+  },
+  "hi": {
+   "stem": "जलवायु के टिपिंग पॉइंट के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. थोड़ी अतिरिक्त गर्मी बड़ा बदलाव शुरू कर सकती है।\n2. इस बदलाव को पलटना बहुत कठिन हो सकता है।\n3. ग्रीनलैंड की हिम चादर का पिघलना इसका उदाहरण बताया जाता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "अन्य उदाहरण अमेज़न वन का सूखना और गर्म जल की प्रवाल भित्तियों का नष्ट होना है।"
+  },
+  "pa": {
+   "stem": "ਜਲਵਾਯੂ ਦੇ ਟਿਪਿੰਗ ਪੁਆਇੰਟ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਥੋੜ੍ਹੀ ਵਾਧੂ ਗਰਮੀ ਵੱਡੀ ਤਬਦੀਲੀ ਸ਼ੁਰੂ ਕਰ ਸਕਦੀ ਹੈ।\n2. ਇਸ ਤਬਦੀਲੀ ਨੂੰ ਵਾਪਸ ਮੋੜਨਾ ਬਹੁਤ ਔਖਾ ਹੋ ਸਕਦਾ ਹੈ।\n3. ਗ੍ਰੀਨਲੈਂਡ ਦੀ ਬਰਫ਼ ਦੀ ਚਾਦਰ ਦਾ ਪਿਘਲਣਾ ਇਸ ਦੀ ਉਦਾਹਰਨ ਦੱਸੀ ਜਾਂਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਹੋਰ ਉਦਾਹਰਨਾਂ ਐਮਾਜ਼ਨ ਜੰਗਲ ਦਾ ਸੁੱਕਣਾ ਅਤੇ ਗਰਮ ਪਾਣੀ ਦੀਆਂ ਮੂੰਗਾ ਚੱਟਾਨਾਂ ਦਾ ਖ਼ਤਮ ਹੋਣਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP011-001",
+  "cpId": "UPSC-ENV-CP-011",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to Article 6 of the Paris Agreement, consider the following statements:\n1. One country can buy emission cuts made in another.\n2. Both countries may count the same cut towards their targets.\n3. It also has a crediting mechanism supervised by a UN body.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "A 'corresponding adjustment' stops double counting: the selling country adds the emissions back to its own account."
+  },
+  "hi": {
+   "stem": "पेरिस समझौते के अनुच्छेद 6 के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. एक देश दूसरे देश में हुई उत्सर्जन कटौती खरीद सकता है।\n2. दोनों देश एक ही कटौती को अपने-अपने लक्ष्य में गिन सकते हैं।\n3. इसमें UN संस्था की देखरेख वाली क्रेडिट व्यवस्था भी है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "'संगत समायोजन' दोहरी गिनती रोकता है: बेचने वाला देश वह उत्सर्जन अपने खाते में वापस जोड़ता है।"
+  },
+  "pa": {
+   "stem": "ਪੈਰਿਸ ਸਮਝੌਤੇ ਦੇ ਆਰਟੀਕਲ 6 ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇੱਕ ਦੇਸ਼ ਦੂਜੇ ਦੇਸ਼ ਵਿੱਚ ਹੋਈ ਗੈਸਾਂ ਦੀ ਕਟੌਤੀ ਖ਼ਰੀਦ ਸਕਦਾ ਹੈ।\n2. ਦੋਵੇਂ ਦੇਸ਼ ਇੱਕੋ ਕਟੌਤੀ ਨੂੰ ਆਪਣੇ-ਆਪਣੇ ਟੀਚੇ ਵਿੱਚ ਗਿਣ ਸਕਦੇ ਹਨ।\n3. ਇਸ ਵਿੱਚ UN ਸੰਸਥਾ ਦੀ ਨਿਗਰਾਨੀ ਵਾਲਾ ਕ੍ਰੈਡਿਟ ਪ੍ਰਬੰਧ ਵੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "'ਅਨੁਸਾਰੀ ਸੋਧ' (ਕੌਰਸਪੌਂਡਿੰਗ ਐਡਜਸਟਮੈਂਟ) ਦੋਹਰੀ ਗਿਣਤੀ ਰੋਕਦੀ ਹੈ: ਵੇਚਣ ਵਾਲਾ ਦੇਸ਼ ਉਹ ਗੈਸਾਂ ਆਪਣੇ ਖਾਤੇ ਵਿੱਚ ਮੁੜ ਜੋੜਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP011-002",
+  "cpId": "UPSC-ENV-CP-011",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to putting a price on carbon, consider the following statements:\n1. One carbon credit stands for one tonne of carbon dioxide or its equal.\n2. A carbon tax fixes the total amount that can be emitted.\n3. Only governments are allowed to buy carbon credits.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "A tax fixes the price and lets the amount change. A cap-and-trade system fixes the amount and lets the price change. Companies can buy credits too."
+  },
+  "hi": {
+   "stem": "कार्बन पर कीमत लगाने के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. एक कार्बन क्रेडिट एक टन कार्बन डाइऑक्साइड या उसके तुल्य गैस दर्शाता है।\n2. कार्बन कर कुल उत्सर्जन की मात्रा तय करता है।\n3. कार्बन क्रेडिट केवल सरकारें खरीद सकती हैं।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "कर कीमत तय करता है और मात्रा बदल सकती है। कैप-एंड-ट्रेड में मात्रा तय होती है और कीमत बदलती है। कंपनियाँ भी क्रेडिट खरीद सकती हैं।"
+  },
+  "pa": {
+   "stem": "ਕਾਰਬਨ ਉੱਤੇ ਕੀਮਤ ਲਾਉਣ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇੱਕ ਕਾਰਬਨ ਕ੍ਰੈਡਿਟ ਇੱਕ ਟਨ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਜਾਂ ਉਸ ਦੇ ਬਰਾਬਰ ਗੈਸ ਦਰਸਾਉਂਦਾ ਹੈ।\n2. ਕਾਰਬਨ ਟੈਕਸ ਛੱਡੀਆਂ ਜਾਣ ਵਾਲੀਆਂ ਗੈਸਾਂ ਦੀ ਕੁੱਲ ਮਾਤਰਾ ਤੈਅ ਕਰਦਾ ਹੈ।\n3. ਕਾਰਬਨ ਕ੍ਰੈਡਿਟ ਸਿਰਫ਼ ਸਰਕਾਰਾਂ ਖ਼ਰੀਦ ਸਕਦੀਆਂ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਟੈਕਸ ਕੀਮਤ ਤੈਅ ਕਰਦਾ ਹੈ ਅਤੇ ਮਾਤਰਾ ਬਦਲ ਸਕਦੀ ਹੈ। ਕੈਪ-ਐਂਡ-ਟ੍ਰੇਡ ਵਿੱਚ ਮਾਤਰਾ ਤੈਅ ਹੁੰਦੀ ਹੈ ਅਤੇ ਕੀਮਤ ਬਦਲਦੀ ਹੈ। ਕੰਪਨੀਆਂ ਵੀ ਕ੍ਰੈਡਿਟ ਖ਼ਰੀਦ ਸਕਦੀਆਂ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP011-003",
+  "cpId": "UPSC-ENV-CP-011",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to India's Carbon Credit Trading Scheme, consider the following statements:\n1. It puts a limit on the emissions of every household.\n2. It sets targets for emissions per unit of output.\n3. A plant that beats its target can earn certificates to sell.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "It covers heavy industries such as cement and aluminium and is run by the Bureau of Energy Efficiency."
+  },
+  "hi": {
+   "stem": "भारत की कार्बन क्रेडिट ट्रेडिंग योजना के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह हर परिवार के उत्सर्जन पर सीमा लगाती है।\n2. यह प्रति इकाई उत्पादन उत्सर्जन के लक्ष्य तय करती है।\n3. लक्ष्य से बेहतर करने वाला संयंत्र बेचने योग्य प्रमाणपत्र पा सकता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "इसमें सीमेंट और एल्युमिनियम जैसे भारी उद्योग आते हैं और इसे ऊर्जा दक्षता ब्यूरो चलाता है।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਦੀ ਕਾਰਬਨ ਕ੍ਰੈਡਿਟ ਵਪਾਰ ਯੋਜਨਾ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਹਰ ਪਰਿਵਾਰ ਵੱਲੋਂ ਛੱਡੀਆਂ ਗੈਸਾਂ ਉੱਤੇ ਹੱਦ ਲਾਉਂਦੀ ਹੈ।\n2. ਇਹ ਪ੍ਰਤੀ ਇਕਾਈ ਉਤਪਾਦਨ ਗੈਸਾਂ ਦੇ ਟੀਚੇ ਤੈਅ ਕਰਦੀ ਹੈ।\n3. ਟੀਚੇ ਤੋਂ ਵਧੀਆ ਕਰਨ ਵਾਲਾ ਕਾਰਖ਼ਾਨਾ ਵੇਚਣਯੋਗ ਸਰਟੀਫ਼ਿਕੇਟ ਲੈ ਸਕਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਸੀਮਿੰਟ ਅਤੇ ਐਲੂਮੀਨੀਅਮ ਵਰਗੇ ਭਾਰੀ ਉਦਯੋਗ ਆਉਂਦੇ ਹਨ ਅਤੇ ਇਸ ਨੂੰ ਊਰਜਾ ਕੁਸ਼ਲਤਾ ਬਿਊਰੋ (BEE) ਚਲਾਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP011-004",
+  "cpId": "UPSC-ENV-CP-011",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Climate fund and where it is based):\n1. Green Climate Fund – Incheon, South Korea\n2. Global Environment Facility – Washington, D.C.\n3. Board of the loss and damage fund – India\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Philippines hosts the board of the loss and damage fund, which was agreed at COP27 in Egypt."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (जलवायु कोष और उसका स्थान):\n1. हरित जलवायु कोष – इंचियोन, दक्षिण कोरिया\n2. वैश्विक पर्यावरण सुविधा – वाशिंगटन डी.सी.\n3. हानि एवं क्षति कोष का बोर्ड – भारत\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "हानि एवं क्षति कोष के बोर्ड का मेज़बान फिलीपींस है। इस कोष पर मिस्र के COP27 में सहमति बनी।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਜਲਵਾਯੂ ਫੰਡ ਅਤੇ ਉਸ ਦੀ ਥਾਂ):\n1. ਗ੍ਰੀਨ ਕਲਾਈਮੇਟ ਫੰਡ – ਇੰਚਿਓਨ, ਦੱਖਣੀ ਕੋਰੀਆ\n2. ਵਿਸ਼ਵ ਵਾਤਾਵਰਨ ਸਹੂਲਤ (GEF) – ਵਾਸ਼ਿੰਗਟਨ ਡੀ.ਸੀ.\n3. ਨੁਕਸਾਨ ਅਤੇ ਹਾਨੀ ਫੰਡ ਦਾ ਬੋਰਡ – ਭਾਰਤ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਨੁਕਸਾਨ ਅਤੇ ਹਾਨੀ ਫੰਡ ਦੇ ਬੋਰਡ ਦਾ ਮੇਜ਼ਬਾਨ ਫ਼ਿਲੀਪੀਨਜ਼ ਹੈ। ਇਸ ਫੰਡ ਉੱਤੇ ਮਿਸਰ ਦੇ COP27 ਵਿੱਚ ਸਹਿਮਤੀ ਬਣੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP012-001",
+  "cpId": "UPSC-ENV-CP-012",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "Consider the following pairs (Generation of biofuel and its raw material):\n1. First – sugarcane and maize\n2. Second – crop waste such as straw\n3. Third – algae\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "First-generation fuels compete with food for land. India's first plant to make ethanol from rice straw is at Panipat."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (जैव ईंधन की पीढ़ी और उसका कच्चा माल):\n1. पहली – गन्ना और मक्का\n2. दूसरी – पराली जैसे फसल अवशेष\n3. तीसरी – शैवाल\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "पहली पीढ़ी के ईंधन भूमि के लिए भोजन से प्रतिस्पर्धा करते हैं। धान की पराली से एथेनॉल बनाने वाला भारत का पहला संयंत्र पानीपत में है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਜੈਵਿਕ ਬਾਲਣ ਦੀ ਪੀੜ੍ਹੀ ਅਤੇ ਉਸ ਦਾ ਕੱਚਾ ਮਾਲ):\n1. ਪਹਿਲੀ – ਗੰਨਾ ਅਤੇ ਮੱਕੀ\n2. ਦੂਜੀ – ਪਰਾਲੀ ਵਰਗੀ ਫ਼ਸਲੀ ਰਹਿੰਦ-ਖੂੰਹਦ\n3. ਤੀਜੀ – ਕਾਈ (ਐਲਗੀ)\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਪਹਿਲੀ ਪੀੜ੍ਹੀ ਦੇ ਬਾਲਣ ਜ਼ਮੀਨ ਲਈ ਭੋਜਨ ਨਾਲ ਮੁਕਾਬਲਾ ਕਰਦੇ ਹਨ। ਝੋਨੇ ਦੀ ਪਰਾਲੀ ਤੋਂ ਈਥਾਨੌਲ ਬਣਾਉਣ ਵਾਲਾ ਭਾਰਤ ਦਾ ਪਹਿਲਾ ਕਾਰਖ਼ਾਨਾ ਪਾਣੀਪਤ ਵਿੱਚ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP012-002",
+  "cpId": "UPSC-ENV-CP-012",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to hydrogen as a fuel, consider the following statements:\n1. Green hydrogen is made by splitting water with renewable power.\n2. Hydrogen used in a fuel cell gives out only water.\n3. Grey hydrogen is made without giving out carbon dioxide.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only",
+    "1, 2 and 3"
+   ],
+   "explanation": "Grey hydrogen is made from natural gas and gives out much carbon dioxide. If that gas is captured, it is called blue hydrogen."
+  },
+  "hi": {
+   "stem": "ईंधन के रूप में हाइड्रोजन के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. हरित हाइड्रोजन नवीकरणीय बिजली से जल को तोड़कर बनती है।\n2. ईंधन सेल में हाइड्रोजन से केवल जल निकलता है।\n3. धूसर हाइड्रोजन बनाने में कार्बन डाइऑक्साइड नहीं निकलती।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3",
+    "1, 2 और 3"
+   ],
+   "explanation": "धूसर हाइड्रोजन प्राकृतिक गैस से बनती है और बहुत कार्बन डाइऑक्साइड निकलती है। इसे पकड़ लिया जाए तो नीली हाइड्रोजन कहते हैं।"
+  },
+  "pa": {
+   "stem": "ਬਾਲਣ ਵਜੋਂ ਹਾਈਡ੍ਰੋਜਨ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਹਰੀ ਹਾਈਡ੍ਰੋਜਨ ਨਵਿਆਉਣਯੋਗ ਬਿਜਲੀ ਨਾਲ ਪਾਣੀ ਨੂੰ ਤੋੜ ਕੇ ਬਣਦੀ ਹੈ।\n2. ਫਿਊਲ ਸੈੱਲ ਵਿੱਚ ਹਾਈਡ੍ਰੋਜਨ ਤੋਂ ਸਿਰਫ਼ ਪਾਣੀ ਨਿਕਲਦਾ ਹੈ।\n3. ਸਲੇਟੀ (ਗ੍ਰੇਅ) ਹਾਈਡ੍ਰੋਜਨ ਬਣਾਉਣ ਵਿੱਚ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਨਹੀਂ ਨਿਕਲਦੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3",
+    "1, 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਸਲੇਟੀ ਹਾਈਡ੍ਰੋਜਨ ਕੁਦਰਤੀ ਗੈਸ ਤੋਂ ਬਣਦੀ ਹੈ ਅਤੇ ਬਹੁਤ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਨਿਕਲਦੀ ਹੈ। ਉਸ ਨੂੰ ਫੜ ਲਿਆ ਜਾਵੇ ਤਾਂ ਨੀਲੀ ਹਾਈਡ੍ਰੋਜਨ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP012-003",
+  "cpId": "UPSC-ENV-CP-012",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to sustainable aviation fuel, consider the following statements:\n1. Used cooking oil can be turned into it.\n2. It can be used only in newly designed engines.\n3. It gives out no carbon dioxide when burnt.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It is blended with ordinary jet fuel in today's engines. The saving comes because plants or waste supplied its carbon, not fossil oil."
+  },
+  "hi": {
+   "stem": "संवहनीय विमानन ईंधन (SAF) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. प्रयुक्त खाद्य तेल से यह बनाया जा सकता है।\n2. इसका उपयोग केवल नए डिज़ाइन के इंजनों में हो सकता है।\n3. जलने पर इससे कार्बन डाइऑक्साइड नहीं निकलती।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "इसे आज के इंजनों में सामान्य जेट ईंधन के साथ मिलाया जाता है। बचत इसलिए होती है कि इसका कार्बन जीवाश्म तेल से नहीं, पौधों या अपशिष्ट से आता है।"
+  },
+  "pa": {
+   "stem": "ਟਿਕਾਊ ਹਵਾਈ ਬਾਲਣ (SAF) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਵਰਤੇ ਹੋਏ ਖਾਣ ਵਾਲੇ ਤੇਲ ਤੋਂ ਇਹ ਬਣਾਇਆ ਜਾ ਸਕਦਾ ਹੈ।\n2. ਇਸ ਦੀ ਵਰਤੋਂ ਸਿਰਫ਼ ਨਵੇਂ ਡਿਜ਼ਾਈਨ ਦੇ ਇੰਜਣਾਂ ਵਿੱਚ ਹੋ ਸਕਦੀ ਹੈ।\n3. ਸੜਨ ਉੱਤੇ ਇਸ ਤੋਂ ਕਾਰਬਨ ਡਾਈਆਕਸਾਈਡ ਨਹੀਂ ਨਿਕਲਦੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਅੱਜ ਦੇ ਇੰਜਣਾਂ ਵਿੱਚ ਆਮ ਜੈੱਟ ਬਾਲਣ ਨਾਲ ਮਿਲਾਇਆ ਜਾਂਦਾ ਹੈ। ਬੱਚਤ ਇਸ ਲਈ ਹੁੰਦੀ ਹੈ ਕਿ ਇਸ ਦੀ ਕਾਰਬਨ ਪਥਰਾਟ ਤੇਲ ਤੋਂ ਨਹੀਂ, ਪੌਦਿਆਂ ਜਾਂ ਰਹਿੰਦ-ਖੂੰਹਦ ਤੋਂ ਆਉਂਦੀ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP012-004",
+  "cpId": "UPSC-ENV-CP-012",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: Paddy straw can be used to make compressed biogas.\nStatement-II: Microbes break it down without oxygen and give out methane.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "The gas is cleaned and pressed for use like CNG. The slurry left behind is a good manure, so straw need not be burnt."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: धान की पराली से संपीड़ित बायोगैस बनाई जा सकती है।\nकथन-II: सूक्ष्मजीव इसे बिना ऑक्सीजन के तोड़ते हैं और मीथेन छोड़ते हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "गैस को साफ और संपीड़ित कर CNG की तरह उपयोग किया जाता है। बचा घोल अच्छी खाद है, इसलिए पराली जलाने की ज़रूरत नहीं रहती।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਝੋਨੇ ਦੀ ਪਰਾਲੀ ਤੋਂ ਕੰਪ੍ਰੈੱਸਡ ਬਾਇਓਗੈਸ ਬਣਾਈ ਜਾ ਸਕਦੀ ਹੈ।\nਬਿਆਨ-II: ਸੂਖਮ ਜੀਵ ਇਸ ਨੂੰ ਬਿਨਾਂ ਆਕਸੀਜਨ ਦੇ ਤੋੜਦੇ ਹਨ ਅਤੇ ਮੀਥੇਨ ਛੱਡਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਗੈਸ ਨੂੰ ਸਾਫ਼ ਅਤੇ ਦਬਾ ਕੇ CNG ਵਾਂਗ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ। ਬਚਿਆ ਘੋਲ ਚੰਗੀ ਖਾਦ ਹੈ, ਇਸ ਲਈ ਪਰਾਲੀ ਸਾੜਨ ਦੀ ਲੋੜ ਨਹੀਂ ਰਹਿੰਦੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP013-001",
+  "cpId": "UPSC-ENV-CP-013",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to the High Seas Treaty (BBNJ Agreement), consider the following statements:\n1. It covers waters outside any country's control.\n2. It allows protected areas to be set up in those waters.\n3. It was made under the Convention on Biological Diversity.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "1 and 2 only",
+    "2 and 3 only"
+   ],
+   "explanation": "It was made under the UN Convention on the Law of the Sea. It came into force on 17 January 2026, and India ratified it in December 2026."
+  },
+  "hi": {
+   "stem": "उच्च सागर संधि (BBNJ समझौता) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसमें किसी भी देश के अधिकार से बाहर का समुद्र आता है।\n2. यह उस समुद्र में संरक्षित क्षेत्र बनाने की व्यवस्था करती है।\n3. यह जैव विविधता अभिसमय के तहत बनी।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 1 और 2",
+    "केवल 2 और 3"
+   ],
+   "explanation": "यह संयुक्त राष्ट्र समुद्री कानून अभिसमय (UNCLOS) के तहत बनी। यह 17 जनवरी 2026 को लागू हुई और भारत ने दिसंबर 2026 में अनुसमर्थन किया।"
+  },
+  "pa": {
+   "stem": "ਖੁੱਲ੍ਹੇ ਸਮੁੰਦਰਾਂ ਦੀ ਸੰਧੀ (BBNJ ਸਮਝੌਤਾ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਵਿੱਚ ਕਿਸੇ ਵੀ ਦੇਸ਼ ਦੇ ਅਧਿਕਾਰ ਤੋਂ ਬਾਹਰਲਾ ਸਮੁੰਦਰ ਆਉਂਦਾ ਹੈ।\n2. ਇਹ ਉਸ ਸਮੁੰਦਰ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਖੇਤਰ ਬਣਾਉਣ ਦਾ ਪ੍ਰਬੰਧ ਕਰਦੀ ਹੈ।\n3. ਇਹ ਜੈਵ ਵਿਭਿੰਨਤਾ ਕਨਵੈਨਸ਼ਨ ਅਧੀਨ ਬਣੀ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਦੀ ਸਮੁੰਦਰੀ ਕਾਨੂੰਨ ਕਨਵੈਨਸ਼ਨ (UNCLOS) ਅਧੀਨ ਬਣੀ। ਇਹ 17 ਜਨਵਰੀ 2026 ਨੂੰ ਲਾਗੂ ਹੋਈ ਅਤੇ ਭਾਰਤ ਨੇ ਦਸੰਬਰ 2026 ਵਿੱਚ ਇਸ ਦੀ ਪੁਸ਼ਟੀ ਕੀਤੀ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP013-002",
+  "cpId": "UPSC-ENV-CP-013",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "With reference to the Kunming–Montreal biodiversity framework, consider the following statements:\n1. It aims to conserve 30% of land and sea by 2030.\n2. It replaced the Paris Agreement.\n3. It bans the use of all pesticides by 2030.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only"
+   ],
+   "explanation": "It was adopted in 2022 under the Convention on Biological Diversity after the Aichi targets. It asks to halve the overall risk from pesticides, not to ban them all."
+  },
+  "hi": {
+   "stem": "कुनमिंग–मॉन्ट्रियल जैव विविधता ढाँचे के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसका लक्ष्य 2030 तक 30% भूमि और समुद्र का संरक्षण है।\n2. इसने पेरिस समझौते की जगह ली।\n3. यह 2030 तक सभी कीटनाशकों पर रोक लगाता है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3"
+   ],
+   "explanation": "यह आइची लक्ष्यों के बाद 2022 में जैव विविधता अभिसमय के तहत अपनाया गया। यह कीटनाशकों का कुल जोखिम आधा करने को कहता है, सब पर रोक नहीं।"
+  },
+  "pa": {
+   "stem": "ਕੁਨਮਿੰਗ–ਮਾਂਟਰੀਅਲ ਜੈਵ ਵਿਭਿੰਨਤਾ ਢਾਂਚੇ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦਾ ਟੀਚਾ 2030 ਤੱਕ 30% ਜ਼ਮੀਨ ਅਤੇ ਸਮੁੰਦਰ ਦੀ ਸੰਭਾਲ ਹੈ।\n2. ਇਸ ਨੇ ਪੈਰਿਸ ਸਮਝੌਤੇ ਦੀ ਥਾਂ ਲਈ।\n3. ਇਹ 2030 ਤੱਕ ਸਾਰੀਆਂ ਕੀਟਨਾਸ਼ਕ ਦਵਾਈਆਂ ਉੱਤੇ ਰੋਕ ਲਾਉਂਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਆਈਚੀ ਟੀਚਿਆਂ ਤੋਂ ਬਾਅਦ 2022 ਵਿੱਚ ਜੈਵ ਵਿਭਿੰਨਤਾ ਕਨਵੈਨਸ਼ਨ ਅਧੀਨ ਅਪਣਾਇਆ ਗਿਆ। ਇਹ ਕੀਟਨਾਸ਼ਕਾਂ ਦਾ ਕੁੱਲ ਜੋਖਮ ਅੱਧਾ ਕਰਨ ਲਈ ਕਹਿੰਦਾ ਹੈ, ਸਾਰੀਆਂ ਉੱਤੇ ਰੋਕ ਨਹੀਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP013-003",
+  "cpId": "UPSC-ENV-CP-013",
+  "format": "PAIRS",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "Consider the following pairs (Agreement and its subject):\n1. Cartagena Protocol – living modified organisms\n2. Kigali Amendment – mercury\n3. Rotterdam Convention – trade in hazardous chemicals\nHow many of the pairs given above are correctly matched?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "The Kigali Amendment cuts hydrofluorocarbons and is part of the Montreal Protocol. Mercury is covered by the Minamata Convention."
+  },
+  "hi": {
+   "stem": "निम्न युग्मों पर विचार कीजिए (समझौता और उसका विषय):\n1. कार्टाजेना प्रोटोकॉल – जीवित संशोधित जीव\n2. किगाली संशोधन – पारा\n3. रॉटरडैम अभिसमय – खतरनाक रसायनों का व्यापार\nऊपर दिए गए युग्मों में से कितने सही सुमेलित हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "किगाली संशोधन हाइड्रोफ्लोरोकार्बन घटाता है और मॉन्ट्रियल प्रोटोकॉल का भाग है। पारा मिनामाता अभिसमय में आता है।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਜੋੜਿਆਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ (ਸਮਝੌਤਾ ਅਤੇ ਉਸ ਦਾ ਵਿਸ਼ਾ):\n1. ਕਾਰਟਾਜੀਨਾ ਪ੍ਰੋਟੋਕੋਲ – ਜਿਊਂਦੇ ਸੋਧੇ ਹੋਏ ਜੀਵ\n2. ਕਿਗਾਲੀ ਸੋਧ – ਪਾਰਾ\n3. ਰੋਟਰਡੈਮ ਕਨਵੈਨਸ਼ਨ – ਖ਼ਤਰਨਾਕ ਰਸਾਇਣਾਂ ਦਾ ਵਪਾਰ\nਉੱਪਰ ਦਿੱਤੇ ਜੋੜਿਆਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਮਿਲਾਏ ਗਏ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਕਿਗਾਲੀ ਸੋਧ ਹਾਈਡ੍ਰੋਫਲੋਰੋਕਾਰਬਨ ਘਟਾਉਂਦੀ ਹੈ ਅਤੇ ਮਾਂਟਰੀਅਲ ਪ੍ਰੋਟੋਕੋਲ ਦਾ ਹਿੱਸਾ ਹੈ। ਪਾਰਾ ਮਿਨਾਮਾਤਾ ਕਨਵੈਨਸ਼ਨ ਵਿੱਚ ਆਉਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP013-004",
+  "cpId": "UPSC-ENV-CP-013",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 3,
+  "en": {
+   "stem": "With reference to the UN Convention to Combat Desertification, consider the following statements:\n1. It aims at land degradation neutrality.\n2. It deals only with natural deserts such as the Sahara.\n3. India hosted its COP14 near Delhi in 2019.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Neutrality means that the area of healthy land does not shrink. Desertification is the decline of dry farm and grazing land, not the spread of old deserts."
+  },
+  "hi": {
+   "stem": "संयुक्त राष्ट्र मरुस्थलीकरण रोकथाम अभिसमय (UNCCD) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. इसका लक्ष्य भूमि क्षरण तटस्थता है।\n2. यह केवल सहारा जैसे प्राकृतिक मरुस्थलों के बारे में है।\n3. भारत ने 2019 में दिल्ली के पास इसका COP14 आयोजित किया।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "तटस्थता का अर्थ है कि स्वस्थ भूमि का क्षेत्र न घटे। मरुस्थलीकरण शुष्क कृषि और चराई भूमि का क्षरण है, पुराने मरुस्थलों का फैलाव नहीं।"
+  },
+  "pa": {
+   "stem": "ਮਾਰੂਥਲੀਕਰਨ ਰੋਕਣ ਬਾਰੇ ਸੰਯੁਕਤ ਰਾਸ਼ਟਰ ਕਨਵੈਨਸ਼ਨ (UNCCD) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਸ ਦਾ ਟੀਚਾ ਜ਼ਮੀਨ ਦੇ ਖ਼ਰਾਬ ਹੋਣ ਨੂੰ ਬਰਾਬਰ ਦੀ ਬਹਾਲੀ ਨਾਲ ਰੋਕਣਾ ਹੈ।\n2. ਇਹ ਸਿਰਫ਼ ਸਹਾਰਾ ਵਰਗੇ ਕੁਦਰਤੀ ਮਾਰੂਥਲਾਂ ਬਾਰੇ ਹੈ।\n3. ਭਾਰਤ ਨੇ 2019 ਵਿੱਚ ਦਿੱਲੀ ਨੇੜੇ ਇਸ ਦੀ COP14 ਕਰਵਾਈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਸ ਦਾ ਅਰਥ ਹੈ ਕਿ ਚੰਗੀ ਜ਼ਮੀਨ ਦਾ ਰਕਬਾ ਨਾ ਘਟੇ। ਮਾਰੂਥਲੀਕਰਨ ਖ਼ੁਸ਼ਕ ਖੇਤੀ ਅਤੇ ਚਰਾਂਦ ਵਾਲੀ ਜ਼ਮੀਨ ਦਾ ਖ਼ਰਾਬ ਹੋਣਾ ਹੈ, ਪੁਰਾਣੇ ਮਾਰੂਥਲਾਂ ਦਾ ਫੈਲਣਾ ਨਹੀਂ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP013-005",
+  "cpId": "UPSC-ENV-CP-013",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to global groups started by India, consider the following statements:\n1. The International Solar Alliance is based at Gurugram.\n2. The Coalition for Disaster Resilient Infrastructure works on infrastructure that can stand disasters.\n3. The International Big Cat Alliance covers only the tiger.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "It covers seven cats: tiger, lion, leopard, snow leopard, cheetah, jaguar and puma."
+  },
+  "hi": {
+   "stem": "भारत द्वारा शुरू किए गए वैश्विक समूहों के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. अंतरराष्ट्रीय सौर गठबंधन का मुख्यालय गुरुग्राम में है।\n2. आपदा रोधी अवसंरचना गठबंधन (CDRI) आपदा सह सकने वाली अवसंरचना पर काम करता है।\n3. अंतरराष्ट्रीय बिग कैट एलायंस केवल बाघ के लिए है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "इसमें सात प्रजातियाँ हैं: बाघ, सिंह, तेंदुआ, हिम तेंदुआ, चीता, जगुआर और प्यूमा।"
+  },
+  "pa": {
+   "stem": "ਭਾਰਤ ਵੱਲੋਂ ਸ਼ੁਰੂ ਕੀਤੇ ਵਿਸ਼ਵ ਸਮੂਹਾਂ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਕੌਮਾਂਤਰੀ ਸੂਰਜੀ ਗੱਠਜੋੜ ਦਾ ਮੁੱਖ ਦਫ਼ਤਰ ਗੁਰੂਗ੍ਰਾਮ ਵਿੱਚ ਹੈ।\n2. ਆਫ਼ਤ ਸਹਿਣ ਵਾਲੇ ਬੁਨਿਆਦੀ ਢਾਂਚੇ ਦਾ ਗੱਠਜੋੜ (CDRI) ਆਫ਼ਤਾਂ ਝੱਲ ਸਕਣ ਵਾਲੇ ਢਾਂਚੇ ਉੱਤੇ ਕੰਮ ਕਰਦਾ ਹੈ।\n3. ਕੌਮਾਂਤਰੀ ਬਿੱਗ ਕੈਟ ਅਲਾਇੰਸ ਸਿਰਫ਼ ਬਾਘ ਲਈ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਇਸ ਵਿੱਚ ਸੱਤ ਪ੍ਰਜਾਤੀਆਂ ਹਨ: ਬਾਘ, ਸ਼ੇਰ, ਤੇਂਦੂਆ, ਬਰਫ਼ਾਨੀ ਤੇਂਦੂਆ, ਚੀਤਾ, ਜੈਗੂਆਰ ਅਤੇ ਪਿਊਮਾ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP014-001",
+  "cpId": "UPSC-ENV-CP-014",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to glacial lake outburst floods, consider the following statements:\n1. They can start when a natural dam of loose rock breaks.\n2. One in Sikkim in 2023 broke the Teesta-III dam.\n3. They become less likely as glaciers melt faster.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "3 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "Faster melting makes more and larger lakes, so the danger grows. The 2023 flood came from South Lhonak Lake."
+  },
+  "hi": {
+   "stem": "हिमनद झील फटने से आई बाढ़ (GLOF) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. ये ढीली चट्टानों के प्राकृतिक बाँध के टूटने से आ सकती हैं।\n2. 2023 में सिक्किम की ऐसी बाढ़ ने तीस्ता-III बाँध तोड़ दिया।\n3. हिमनद तेज़ी से पिघलने पर इनकी संभावना घटती है।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 3",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "तेज़ पिघलने से अधिक और बड़ी झीलें बनती हैं, इसलिए खतरा बढ़ता है। 2023 की बाढ़ दक्षिण ल्होनाक झील से आई।"
+  },
+  "pa": {
+   "stem": "ਗਲੇਸ਼ੀਅਰ ਝੀਲ ਫਟਣ ਨਾਲ ਆਏ ਹੜ੍ਹਾਂ (GLOF) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਢਿੱਲੇ ਪੱਥਰਾਂ ਦੇ ਕੁਦਰਤੀ ਬੰਨ੍ਹ ਦੇ ਟੁੱਟਣ ਨਾਲ ਆ ਸਕਦੇ ਹਨ।\n2. 2023 ਵਿੱਚ ਸਿੱਕਮ ਦੇ ਅਜਿਹੇ ਹੜ੍ਹ ਨੇ ਤੀਸਤਾ-III ਬੰਨ੍ਹ ਤੋੜ ਦਿੱਤਾ।\n3. ਗਲੇਸ਼ੀਅਰ ਤੇਜ਼ੀ ਨਾਲ ਪਿਘਲਣ ਉੱਤੇ ਇਨ੍ਹਾਂ ਦੀ ਸੰਭਾਵਨਾ ਘਟਦੀ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਤੇਜ਼ ਪਿਘਲਣ ਨਾਲ ਵੱਧ ਅਤੇ ਵੱਡੀਆਂ ਝੀਲਾਂ ਬਣਦੀਆਂ ਹਨ, ਇਸ ਲਈ ਖ਼ਤਰਾ ਵਧਦਾ ਹੈ। 2023 ਦਾ ਹੜ੍ਹ ਦੱਖਣੀ ਲ੍ਹੋਨਾਕ ਝੀਲ ਤੋਂ ਆਇਆ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP014-002",
+  "cpId": "UPSC-ENV-CP-014",
+  "format": "HOW_MANY",
+  "difficulty": "Hard",
+  "correctIndex": 1,
+  "en": {
+   "stem": "With reference to the 'One Health' approach, consider the following statements:\n1. It links the health of people, animals and the environment.\n2. It matters because many new diseases come from animals.\n3. Nipah virus reaches people through mosquito bites.\nHow many of the statements given above are correct?",
+   "options": [
+    "Only one",
+    "Only two",
+    "All three",
+    "None"
+   ],
+   "explanation": "Nipah comes from fruit bats, directly, through food or through pigs. Diseases that pass from animals to people are called zoonotic."
+  },
+  "hi": {
+   "stem": "'वन हेल्थ' दृष्टिकोण के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह लोगों, पशुओं और पर्यावरण के स्वास्थ्य को जोड़ता है।\n2. यह इसलिए महत्वपूर्ण है कि अनेक नए रोग पशुओं से आते हैं।\n3. निपाह वायरस मच्छर के काटने से लोगों तक पहुँचता है।\nऊपर दिए गए कथनों में से कितने सही हैं?",
+   "options": [
+    "केवल एक",
+    "केवल दो",
+    "तीनों",
+    "कोई नहीं"
+   ],
+   "explanation": "निपाह फलभक्षी चमगादड़ों से सीधे, भोजन या सूअरों द्वारा आता है। पशुओं से लोगों में आने वाले रोगों को पशुजन्य (ज़ूनोटिक) कहते हैं।"
+  },
+  "pa": {
+   "stem": "'ਵਨ ਹੈਲਥ' (ਸਾਂਝੀ ਸਿਹਤ) ਸੋਚ ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਲੋਕਾਂ, ਪਸ਼ੂਆਂ ਅਤੇ ਵਾਤਾਵਰਨ ਦੀ ਸਿਹਤ ਨੂੰ ਜੋੜਦੀ ਹੈ।\n2. ਇਹ ਇਸ ਲਈ ਅਹਿਮ ਹੈ ਕਿ ਕਈ ਨਵੇਂ ਰੋਗ ਪਸ਼ੂਆਂ ਤੋਂ ਆਉਂਦੇ ਹਨ।\n3. ਨਿਪਾਹ ਵਾਇਰਸ ਮੱਛਰ ਦੇ ਕੱਟਣ ਨਾਲ ਲੋਕਾਂ ਤੱਕ ਪਹੁੰਚਦਾ ਹੈ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿੰਨੇ ਸਹੀ ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ ਇੱਕ",
+    "ਸਿਰਫ਼ ਦੋ",
+    "ਤਿੰਨੇ",
+    "ਕੋਈ ਨਹੀਂ"
+   ],
+   "explanation": "ਨਿਪਾਹ ਫਲ ਖਾਣ ਵਾਲੇ ਚਮਗਿੱਦੜਾਂ ਤੋਂ ਸਿੱਧਾ, ਭੋਜਨ ਜਾਂ ਸੂਰਾਂ ਰਾਹੀਂ ਆਉਂਦਾ ਹੈ। ਪਸ਼ੂਆਂ ਤੋਂ ਲੋਕਾਂ ਨੂੰ ਲੱਗਣ ਵਾਲੇ ਰੋਗਾਂ ਨੂੰ ਜ਼ੂਨੋਟਿਕ ਕਹਿੰਦੇ ਹਨ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP014-003",
+  "cpId": "UPSC-ENV-CP-014",
+  "format": "STATEMENT_CODES",
+  "difficulty": "Hard",
+  "correctIndex": 2,
+  "en": {
+   "stem": "With reference to cloud seeding, consider the following statements:\n1. It can bring rain from a clear, dry sky.\n2. Silver iodide is often used for it.\n3. The particles help water in clouds to collect.\nWhich of the statements given above is/are correct?",
+   "options": [
+    "1 only",
+    "1 and 2 only",
+    "2 and 3 only",
+    "1 and 3 only"
+   ],
+   "explanation": "It cannot make clouds; it only helps moist clouds that are already there. Common salt is also used in warm clouds."
+  },
+  "hi": {
+   "stem": "क्लाउड सीडिंग (कृत्रिम वर्षा) के संदर्भ में निम्न कथनों पर विचार कीजिए:\n1. यह साफ, शुष्क आकाश से वर्षा करा सकती है।\n2. इसमें प्रायः सिल्वर आयोडाइड का उपयोग होता है।\n3. कण बादलों के जल को इकट्ठा होने में मदद करते हैं।\nऊपर दिए गए कथनों में से कौन-सा/से सही है/हैं?",
+   "options": [
+    "केवल 1",
+    "केवल 1 और 2",
+    "केवल 2 और 3",
+    "केवल 1 और 3"
+   ],
+   "explanation": "यह बादल नहीं बना सकती; केवल पहले से मौजूद नम बादलों में मदद करती है। गर्म बादलों में साधारण नमक भी प्रयुक्त होता है।"
+  },
+  "pa": {
+   "stem": "ਕਲਾਊਡ ਸੀਡਿੰਗ (ਨਕਲੀ ਮੀਂਹ) ਬਾਰੇ ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\n1. ਇਹ ਸਾਫ਼, ਖ਼ੁਸ਼ਕ ਅਸਮਾਨ ਤੋਂ ਮੀਂਹ ਪਵਾ ਸਕਦੀ ਹੈ।\n2. ਇਸ ਵਿੱਚ ਅਕਸਰ ਸਿਲਵਰ ਆਇਓਡਾਈਡ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।\n3. ਕਣ ਬੱਦਲਾਂ ਦੇ ਪਾਣੀ ਨੂੰ ਇਕੱਠਾ ਹੋਣ ਵਿੱਚ ਮਦਦ ਕਰਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਵਿੱਚੋਂ ਕਿਹੜਾ/ਕਿਹੜੇ ਸਹੀ ਹੈ/ਹਨ?",
+   "options": [
+    "ਸਿਰਫ਼ 1",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 2",
+    "ਸਿਰਫ਼ 2 ਅਤੇ 3",
+    "ਸਿਰਫ਼ 1 ਅਤੇ 3"
+   ],
+   "explanation": "ਇਹ ਬੱਦਲ ਨਹੀਂ ਬਣਾ ਸਕਦੀ; ਸਿਰਫ਼ ਪਹਿਲਾਂ ਤੋਂ ਮੌਜੂਦ ਸਿੱਲ੍ਹੇ ਬੱਦਲਾਂ ਵਿੱਚ ਮਦਦ ਕਰਦੀ ਹੈ। ਗਰਮ ਬੱਦਲਾਂ ਵਿੱਚ ਆਮ ਲੂਣ ਵੀ ਵਰਤਿਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ {
+  "questionId": "UPSC-ENV-CP014-004",
+  "cpId": "UPSC-ENV-CP-014",
+  "format": "STATEMENT_RELATION",
+  "difficulty": "Hard",
+  "correctIndex": 0,
+  "en": {
+   "stem": "Consider the following statements:\nStatement-I: A big city stays warmer at night than the villages around it.\nStatement-II: Concrete and tar store heat by day and give it out slowly.\nWhich one of the following is correct about the above statements?",
+   "options": [
+    "Both I and II are correct, and II explains I",
+    "Both I and II are correct, but II does not explain I",
+    "I is correct, but II is not correct",
+    "I is not correct, but II is correct"
+   ],
+   "explanation": "This is called the urban heat island effect. Trees, ponds and light-coloured roofs reduce it."
+  },
+  "hi": {
+   "stem": "निम्न कथनों पर विचार कीजिए:\nकथन-I: बड़ा शहर रात में आसपास के गाँवों से अधिक गर्म रहता है।\nकथन-II: कंक्रीट और डामर दिन में ऊष्मा संचित कर उसे धीरे-धीरे छोड़ते हैं।\nऊपर दिए गए कथनों के बारे में कौन-सा विकल्प सही है?",
+   "options": [
+    "I और II दोनों सही हैं और II, I की व्याख्या करता है",
+    "I और II दोनों सही हैं, पर II, I की व्याख्या नहीं करता",
+    "I सही है, पर II सही नहीं है",
+    "I सही नहीं है, पर II सही है"
+   ],
+   "explanation": "इसे नगरीय ऊष्मा द्वीप प्रभाव कहते हैं। पेड़, तालाब और हल्के रंग की छतें इसे घटाती हैं।"
+  },
+  "pa": {
+   "stem": "ਹੇਠ ਲਿਖੇ ਬਿਆਨਾਂ ਉੱਤੇ ਵਿਚਾਰ ਕਰੋ:\nਬਿਆਨ-I: ਵੱਡਾ ਸ਼ਹਿਰ ਰਾਤ ਨੂੰ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਪਿੰਡਾਂ ਨਾਲੋਂ ਵੱਧ ਗਰਮ ਰਹਿੰਦਾ ਹੈ।\nਬਿਆਨ-II: ਕੰਕਰੀਟ ਅਤੇ ਲੁੱਕ ਦਿਨੇ ਗਰਮੀ ਸਾਂਭ ਕੇ ਉਸ ਨੂੰ ਹੌਲੀ-ਹੌਲੀ ਛੱਡਦੇ ਹਨ।\nਉੱਪਰ ਦਿੱਤੇ ਬਿਆਨਾਂ ਬਾਰੇ ਕਿਹੜਾ ਵਿਕਲਪ ਸਹੀ ਹੈ?",
+   "options": [
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ ਅਤੇ II, I ਦੀ ਵਿਆਖਿਆ ਕਰਦਾ ਹੈ",
+    "I ਅਤੇ II ਦੋਵੇਂ ਸਹੀ ਹਨ, ਪਰ II, I ਦੀ ਵਿਆਖਿਆ ਨਹੀਂ ਕਰਦਾ",
+    "I ਸਹੀ ਹੈ, ਪਰ II ਸਹੀ ਨਹੀਂ ਹੈ",
+    "I ਸਹੀ ਨਹੀਂ ਹੈ, ਪਰ II ਸਹੀ ਹੈ"
+   ],
+   "explanation": "ਇਸ ਨੂੰ ਸ਼ਹਿਰੀ ਗਰਮੀ ਟਾਪੂ ਅਸਰ ਕਹਿੰਦੇ ਹਨ। ਰੁੱਖ, ਛੱਪੜ ਅਤੇ ਹਲਕੇ ਰੰਗ ਦੀਆਂ ਛੱਤਾਂ ਇਸ ਨੂੰ ਘਟਾਉਂਦੀਆਂ ਹਨ।"
+  }
+ }
+]
