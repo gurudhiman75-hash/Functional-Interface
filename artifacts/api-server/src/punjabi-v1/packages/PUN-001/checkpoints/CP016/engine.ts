@@ -53,7 +53,7 @@ export const CP016_FAMILIES = [
   family("F01", "SYMBOL_TO_NAME", "Easy", MARKS.length, (i) => {
     const m = MARKS[i]!;
     return {
-      stem: `ਹੇਠ ਦਿੱਤੇ ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ਦਾ ਨਾਂ ਕੀ ਹੈ?\n${m.symbol}`,
+      stem: `ਵਿਸਰਾਮ ਚਿੰਨ੍ਹ ( ${m.id === "BRACKET" ? "()" : m.symbol} ) ਦਾ ਨਾਂ ਕੀ ਹੈ?`,
       correctAnswer: m.name, distractors: MARKS.filter((x) => x !== m).map((x) => x.name),
       explanation: `${claim(m.id,rule(m.id))} ਉਦਾਹਰਨ — ${examples[m.id]}`, authorityIds: [`CP016-MRK-${m.id}`],
     };

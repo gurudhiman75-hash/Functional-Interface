@@ -63,7 +63,10 @@ for(const f of CP016_FAMILIES){
     assert(ids.length && ids.every(x=>x.includes("CP016-")));
     assert(!q.explanation.includes("▢"));
     switch(f.familyId){
-      case "F01":assert.equal(answer,MARKS[i]!.name);break;
+      case "F01":
+        assert(q.stem.includes(MARKS[i]!.id==="BRACKET"?"()":MARKS[i]!.symbol));
+        assert(q.stem.endsWith("?"),"instruction must follow the displayed symbol");
+        assert.equal(answer,MARKS[i]!.name);break;
       case "F02":assert.equal(answer,MARKS[i]!.symbol);break;
       case "F03":{
         const words=Array.from(q.stem.matchAll(/‘([^’]+)’/gu),m=>m[1]!);
