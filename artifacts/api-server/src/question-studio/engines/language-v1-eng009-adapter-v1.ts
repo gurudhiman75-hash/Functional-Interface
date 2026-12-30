@@ -89,11 +89,17 @@ export const languageV1Eng009QuestionStudioAdapterV1:QuestionStudioEngineAdapter
   if(r.runtimeMode&&r.runtimeMode!=="review-only")throw new Error("ENG-009 only supports review-only runtime");
   const outputLanguage=language(r.language),forced=explicitCp(r),baseSeed=text(r.seed)||"eng009-question-studio-v1";
   if(forced==="ENG-009-CP006"){
-   const sets=count(r.count,10),profile=profileFromRequest(r),questions:Record<string,unknown>[]=[];
-   for(let i=0;i<sets;i++){
+   // Count is the number of questions, as every Question Studio caller expects.
+   // Whole passage sets (5 or 6 blanks) are added in order; the last set is cut
+   // to the remaining number so the batch has exactly the requested count.
+   const total=count(r.count,50),profile=profileFromRequest(r),questions:Record<string,unknown>[]=[];
+   let sets=0;
+   for(let i=0;questions.length<total;i++){
     const setSeed=`${baseSeed}:set:${i}`,set=generateEng009Cp006SetV1(setSeed,profile);
-    set.questions.forEach((q:any,j:number)=>questions.push(studioQuestion(q,"ENG-009-CP006",`${setSeed}:q:${j}`,{
-      sourceCpId:set.cpId,composerProfile:set.profile,setId:`${set.cpId}:${set.passageId}:${hash(setSeed).toString(16)}`,setQuestionIndex:j+1,setQuestionCount:set.questions.length
+    const taken=set.questions.slice(0,total-questions.length);
+    sets++;
+    taken.forEach((q:any,j:number)=>questions.push(studioQuestion(q,"ENG-009-CP006",`${setSeed}:q:${j}`,{
+      sourceCpId:set.cpId,composerProfile:set.profile,setId:`${set.cpId}:${set.passageId}:${hash(setSeed).toString(16)}`,setQuestionIndex:j+1,setQuestionCount:taken.length
     })));
    }
    return{questions,generationContext:{...lifecycle,engineId:"language-v1",packageId:ENG009_QUESTION_STUDIO_PACKAGE_ID_V1,cpSelection:"ENG-009-CP006",profile:profile??"DETERMINISTIC_MIXED",runtimeMode:"review-only",registrationAuthorityId:ENG009_HUMAN_APPROVAL_V1.authorityId,humanReviewApproved:ENG009_HUMAN_APPROVAL_V1.humanReviewApproved,reviewOnly:true,language:outputLanguage,seed:baseSeed,setCount:sets}};

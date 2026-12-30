@@ -80,6 +80,61 @@ function eng003TopicText(request: QuestionStudioGenerationRequest) {
   return `${typeof request.topic === "string" ? request.topic : ""} ${typeof request.subtopic === "string" ? request.subtopic : ""}`.toLowerCase();
 }
 
+const ENG003_CHAPTER_MIX_ADAPTERS = [
+  ["ENG-003-CP001", languageV1Eng003Cp001QuestionStudioAdapterV1],
+  ["ENG-003-CP002", languageV1Eng003Cp002QuestionStudioAdapterV1],
+  ["ENG-003-CP003", languageV1Eng003Cp003QuestionStudioAdapterV1],
+  ["ENG-003-CP004", languageV1Eng003Cp004QuestionStudioAdapterV1],
+  ["ENG-003-CP005", languageV1Eng003Cp005QuestionStudioAdapterV1],
+  ["ENG-003-CP006", languageV1Eng003Cp006QuestionStudioAdapterV1],
+  ["ENG-003-CP007", languageV1Eng003Cp007QuestionStudioAdapterV1],
+  ["ENG-003-CP008", languageV1Eng003Cp008QuestionStudioAdapterV1],
+  ["ENG-003-CP009", languageV1Eng003Cp009QuestionStudioAdapterV1],
+  ["ENG-003-CP010", languageV1Eng003Cp010QuestionStudioAdapterV1],
+  ["ENG-003-CP011", languageV1Eng003Cp011QuestionStudioAdapterV1],
+  ["ENG-003-CP012", languageV1Eng003Cp012QuestionStudioAdapterV1],
+  ["ENG-003-CP013", languageV1Eng003Cp013QuestionStudioAdapterV1],
+] as const;
+
+function eng003MixHash(value: string) {
+  let h = 0x811c9dc5;
+  for (let i = 0; i < value.length; i += 1) { h ^= value.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return h >>> 0;
+}
+
+// A whole-chapter Grammar Fillers batch (no checkpoint, rule or single-topic
+// subtopic chosen), as the main Generate page sends it. Checkpoints are dealt in
+// a seed-shuffled round robin, so a 13-question batch covers every checkpoint once.
+async function generateEng003ChapterMix(request: QuestionStudioGenerationRequest): Promise<QuestionStudioGenerationResult> {
+  const total = request.count ?? 5;
+  if (!Number.isInteger(total) || total < 1 || total > 50) throw new Error("ENG-003 chapter batches require count between 1 and 50");
+  const seed = request.seed?.trim() || "eng003-question-studio-chapter-mix-v1";
+  const order = [...ENG003_CHAPTER_MIX_ADAPTERS].sort((a, b) =>
+    eng003MixHash(`${seed}:order:${a[0]}`) - eng003MixHash(`${seed}:order:${b[0]}`) || a[0].localeCompare(b[0]));
+  const slots = Array.from({ length: total }, (_, index) => order[index % order.length]!);
+  const cpCounts = new Map<string, number>();
+  for (const [cpId] of slots) cpCounts.set(cpId, (cpCounts.get(cpId) ?? 0) + 1);
+  const queues = new Map<string, QuestionStudioGenerationResult["questions"]>();
+  for (const [cpId, adapter] of order) {
+    const count = cpCounts.get(cpId);
+    if (!count) continue;
+    const result = await adapter.generate({
+      ...request, canonicalProblemId: cpId, patternId: undefined, questionLanguageId: undefined,
+      count, seed: `${seed}:cp:${cpId}`,
+    });
+    if (result.questions.length !== count) throw new Error(`${cpId} returned ${result.questions.length} question(s); expected ${count}`);
+    queues.set(cpId, [...result.questions]);
+  }
+  return {
+    questions: slots.map(([cpId]) => queues.get(cpId)!.shift()!),
+    generationContext: {
+      engineId: "language-v1", packageId: ENG003_QUESTION_STUDIO_PACKAGE_ID_V1, runtimeMode: "review-only",
+      cpSelection: "SEEDED_ROUND_ROBIN_ACROSS_ENG003_CP001..CP013", reviewOnly: true, language: "en",
+      seed, count: total, cpCounts: Object.fromEntries(cpCounts),
+    },
+  };
+}
+
 /** Composite adapter for approved English review-only generators. */
 export const languageV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
   engineId: "language-v1",
@@ -171,7 +226,8 @@ export const languageV1QuestionStudioAdapter: QuestionStudioEngineAdapter = {
       if (selectors.some((value) => value.startsWith("GR-SVA-")) || /subject.?verb|agreement/.test(topic)) {
         return languageV1Eng003Cp001QuestionStudioAdapterV1.generate(request);
       }
-      throw new Error("ENG-003 grammar-fillers package requires an explicit checkpoint, grammar rule, or approved subtopic");
+      if (selectors.length) throw new Error("ENG-003 grammar-fillers package requires an explicit checkpoint, grammar rule, or approved subtopic");
+      return generateEng003ChapterMix(request);
     }
 
     // Explicit ENG-002 checkpoint selectors are authoritative. This prevents broad topic aliases

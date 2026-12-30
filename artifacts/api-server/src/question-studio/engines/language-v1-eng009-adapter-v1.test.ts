@@ -35,14 +35,22 @@ for(const cp of["ENG-009-CP001","ENG-009-CP002","ENG-009-CP003","ENG-009-CP004",
   assert.ok(String(q.passage).includes("____("));assert.equal((q.options as unknown[]).length,4);assert.ok(String(q.explanation).length>10);
  }
 }
-const ssc=await languageV1QuestionStudioAdapter.generate({...base,canonicalProblemId:"ENG-009-CP006",subtopic:"ssc-standard",count:2,seed:"composer:ssc"});
+const ssc=await languageV1QuestionStudioAdapter.generate({...base,canonicalProblemId:"ENG-009-CP006",subtopic:"ssc-standard",count:10,seed:"composer:ssc"});
 assert.equal(ssc.questions.length,10);
 assert.equal(new Set(ssc.questions.map(q=>q.setId)).size,2);
 assert.ok(ssc.questions.every(q=>q.sourceCpId==="ENG-009-CP001"));
 assert.ok(ssc.questions.every(q=>q.humanReviewApproved===true&&q.authoringReviewApproved===true&&q.productionReleased===false));assert.equal(ssc.generationContext.humanReviewApproved,true);
 
+// The cockpit's count is questions, not sets: a batch is exactly that size.
+for(const n of[1,5,7,13,50]){
+ const r=await languageV1QuestionStudioAdapter.generate({...base,canonicalProblemId:"ENG-009-CP006",count:n,seed:`composer:count:${n}`});
+ assert.equal(r.questions.length,n);
+ assert.ok(r.questions.every(q=>q.cpId==="ENG-009-CP006"&&(q.options as unknown[]).length===4));
+}
+const partial=await languageV1QuestionStudioAdapter.generate({...base,canonicalProblemId:"ENG-009-CP006",subtopic:"ssc-standard",count:7,seed:"composer:partial"});
+assert.equal(partial.questions.length,7);assert.equal(new Set(partial.questions.map(q=>q.setId)).size,2);assert.equal(partial.generationContext.setCount,2);
 const newPattern=await languageV1QuestionStudioAdapter.generate({...base,canonicalProblemId:"ENG-009-CP006",subtopic:"banking-new-pattern",count:1,seed:"composer:new-pattern"});assert.ok(newPattern.questions.every(q=>q.sourceCpId==="ENG-009-CP005"&&q.humanReviewApproved===true&&q.authoringReviewApproved===true&&q.reviewOnly===true&&q.productionReleased===false));
-const mains=await languageV1QuestionStudioAdapter.generate({...base,canonicalProblemId:"ENG-009-CP006",subtopic:"banking-mains",count:2,seed:"composer:mains"});
+const mains=await languageV1QuestionStudioAdapter.generate({...base,canonicalProblemId:"ENG-009-CP006",subtopic:"banking-mains",count:12,seed:"composer:mains"});
 assert.equal(mains.questions.length,12);
 assert.equal(new Set(mains.questions.map(q=>q.setId)).size,2);
 assert.ok(mains.questions.every(q=>q.sourceCpId==="ENG-009-CP004"));assert.ok(mains.questions.every(q=>q.humanReviewApproved===true&&q.reviewOnly===true));

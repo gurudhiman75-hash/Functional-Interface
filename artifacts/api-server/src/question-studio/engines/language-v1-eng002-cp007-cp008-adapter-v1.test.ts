@@ -68,4 +68,18 @@ await assert.rejects(languageV1QuestionStudioAdapter.generate({ ...cp007Base, la
 await assert.rejects(languageV1QuestionStudioAdapter.generate({ ...cp008Base, runtimeMode: "production", count: 1 }), /review-only/i);
 await assert.rejects(languageV1QuestionStudioAdapter.generate({ ...cp007Base, canonicalProblemId: "GR-NQN-001", count: 1 }), /selector|explicit/i);
 
+// The cockpit sends the package's own subtopic, which names both CP007 and CP008
+// topics. The explicit checkpoint must decide which one is generated.
+for (const cpId of ["ENG-002-CP007", "ENG-002-CP008"] as const) {
+  const result = await languageV1QuestionStudioAdapter.generate({
+    ...(cpId === "ENG-002-CP007" ? cp007Base : cp008Base),
+    subtopic: String(eng002.subtopic), difficulty: "Medium", count: 5, seed: `${cpId}:cockpit`,
+  });
+  assert.equal(result.questions.length, 5);
+  assert.equal(result.generationContext.cpId, cpId);
+}
+await assert.rejects(() => languageV1QuestionStudioAdapter.generate({
+  ...cp007Base, questionLanguageId: "ENG-002-CP008", difficulty: "Medium", count: 1,
+}), /one explicit CP007\/CP008/);
+
 console.log("ENG-002 CP007/CP008 Question Studio review-only adapter tests passed.");

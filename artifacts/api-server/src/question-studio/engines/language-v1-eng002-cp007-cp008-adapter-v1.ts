@@ -38,21 +38,27 @@ function normalizeDifficulty(value: QuestionStudioGenerationRequest["difficulty"
 const capitalizeDifficulty = (value: EnglishDifficulty) => `${value[0]!.toUpperCase()}${value.slice(1)}` as "Easy" | "Medium" | "Hard";
 const selectors = (request: QuestionStudioGenerationRequest) => [request.patternId, request.canonicalProblemId, request.questionLanguageId].map((value) => text(value).toUpperCase()).filter(Boolean);
 
+// The package's own subtopic names both "Conjunctions and Parallelism" and
+// "Nouns and Quantifiers", and the main Generate page sends it with every
+// request. Topic text that names both checkpoints says nothing about which one
+// is wanted, so only a topic naming exactly one of them counts.
+function topicCp007Cp008(request: QuestionStudioGenerationRequest) {
+  const topic = `${text(request.topic)} ${text(request.subtopic)}`.toLowerCase();
+  if (text(request.packageId).toLowerCase() !== ENG002_QUESTION_STUDIO_PACKAGE_ID_V1) return { cp007: false, cp008: false };
+  const cp007 = /(conjunction|parallel)/.test(topic), cp008 = /(noun|quantifier)/.test(topic);
+  return cp007 && cp008 ? { cp007: false, cp008: false } : { cp007, cp008 };
+}
 export function isEng002Cp007QuestionStudioRequestV1(request: QuestionStudioGenerationRequest) {
   const values = selectors(request);
-  const topic = `${text(request.topic)} ${text(request.subtopic)}`.toLowerCase();
-  const packageId = text(request.packageId).toLowerCase();
   return values.includes(ENG002_QUESTION_STUDIO_CP007_ID_V1)
     || values.some((value) => value.startsWith("GR-CON-"))
-    || (packageId === ENG002_QUESTION_STUDIO_PACKAGE_ID_V1 && /(conjunction|parallel)/.test(topic));
+    || topicCp007Cp008(request).cp007;
 }
 export function isEng002Cp008QuestionStudioRequestV1(request: QuestionStudioGenerationRequest) {
   const values = selectors(request);
-  const topic = `${text(request.topic)} ${text(request.subtopic)}`.toLowerCase();
-  const packageId = text(request.packageId).toLowerCase();
   return values.includes(ENG002_QUESTION_STUDIO_CP008_ID_V1)
     || values.some((value) => value.startsWith("GR-NQN-"))
-    || (packageId === ENG002_QUESTION_STUDIO_PACKAGE_ID_V1 && /(noun|quantifier)/.test(topic));
+    || topicCp007Cp008(request).cp008;
 }
 
 function normalizeCp007Rule(request: QuestionStudioGenerationRequest, difficulty: EnglishDifficulty): ConjunctionRuleId | undefined {
