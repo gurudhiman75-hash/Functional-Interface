@@ -1,3 +1,5 @@
+import { checkParts } from "./parts-check";
+import { parts } from "./parts-data";
 import { checkSpeech } from "./speech-check";
 import { advanced } from "./advanced-check";
 import assert from "node:assert/strict";
@@ -181,6 +183,32 @@ for(const cp of supplements){
       positions[idx]=positions[idx]!+1;
       const [a,b]=(q.authorityIds as string[]).map(v=>Number(v.slice(-3))-1);
       let expected:string;
+      if(n===25&&a!>=parts.length){
+        expected=checkParts(f.familyId,a!-parts.length,stem);
+      }else if(n===25){
+        const [m,h,x,v]=parts[a!]!;
+        const s=m+" "+h,p=x+" "+v;
+        assert(stem.includes("“"+s+" "+p+"।”"));
+        const statements=stem.split("\n");
+        switch(f.familyId){
+          case "F01":assert(options.every(o=>!o.includes(" ")&&parts[a!]!.join(" ").split(" ").includes(o)));expected=h;break;
+          case "F02":expected=s;break;
+          case "F03":expected=p;break;
+          case "F04":
+            assert(options.every(o=>o.replace(" / "," ")===s+" "+p));
+            expected=s+" / "+p;break;
+          case "F05":{
+            const first=statements[1]!.includes("‘"+s+"’"),second=statements[2]!.includes("‘"+p+"’");
+            expected=first?(second?"ਦੋਵੇਂ ਸਹੀ":"ਕੇਵਲ ਪਹਿਲਾ ਸਹੀ"):(second?"ਕੇਵਲ ਦੂਜਾ ਸਹੀ":"ਦੋਵੇਂ ਗ਼ਲਤ");break;
+          }
+          case "F06":{
+            const other=parts[b!]!;
+            assert(stem.includes(other.join(" ")));
+            expected=s+" / "+other.slice(2).join(" ");break;
+          }
+          default:throw Error(f.familyId);
+        }
+      }else
       if(n===24){
         expected=checkSpeech(f.familyId,a!,stem,options,b);
         if(f.familyId==="F15"){
@@ -270,10 +298,10 @@ for (const cpId of pkg.cpIds.slice(15)) {
   assert.ok(next.every(q=>!keys.includes(punKey(q.stem,q.options))));
 }
 assert.equal(expressionPairs.size,72);
-assert.equal(stems.size,8392);
-console.log("Passed 8392 questions, 103 families and 4 new checkpoint rotations");
+assert.equal(stems.size,9160);
+console.log("Passed 9160 questions, 115 families and 5 new checkpoint rotations");
 
-for(const [cpId,levelSize] of [["PUN-001-CP021",280],["PUN-001-CP022",320],["PUN-001-CP023",1112],["PUN-001-CP024",456]] as const) {
+for(const [cpId,levelSize] of [["PUN-001-CP021",280],["PUN-001-CP022",320],["PUN-001-CP023",1112],["PUN-001-CP024",456],["PUN-001-CP025",256]] as const) {
 for (const difficulty of ["Easy","Medium","Hard","Mixed"]) {
   for (let i=0; i<12; i++) {
     const input = {...request,canonicalProblemId:cpId,difficulty,count:50,seed:cpId+"-"+i};
