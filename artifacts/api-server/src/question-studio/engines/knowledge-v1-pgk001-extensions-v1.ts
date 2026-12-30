@@ -101,6 +101,16 @@ export function pgkMislExtensionQl(id: string) {
   }
 }
 
+// Keep the three banked CP015 extensions available in individual QL draws.
+export function pgkRanjitExtensionQl(id: string) {
+  switch (id.replace(/-(EN|HI|PA)$/, "")) {
+    case "PGK-001-GAP-573": return "PGK-001-QL-099";
+    case "PGK-001-GAP-575":
+    case "PGK-001-GAP-576": return "PGK-001-QL-104";
+    default: return undefined;
+  }
+}
+
 const guruLanes: Readonly<Record<string, number>> = guruExtensions;
 export function pgkGuruExtensionQl(id: string) {
   const lane = guruLanes[id.replace(/-(EN|HI|PA)$/, "")];
@@ -138,7 +148,8 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
   const lifecycle = PGK_001_FULL_RELEASE_LIFECYCLE_V1;
   const bandaQl = pgkBandaExtensionQl(questionId);
   const mislQl = pgkMislExtensionQl(questionId);
-  const mappedQl = mislQl ?? bandaQl ?? pgkGuruExtensionQl(questionId);
+  const ranjitQl = pgkRanjitExtensionQl(questionId);
+  const mappedQl = ranjitQl ?? mislQl ?? bandaQl ?? pgkGuruExtensionQl(questionId);
   const common = {
     packageId: "PGK-001",
     subtopic: "Complete Chapter",
@@ -152,7 +163,7 @@ export function pgkExtensionPayload(questionId: string, language: PgkExtensionLa
     extensionKind: kind,
     ...(mappedQl ? {
       qlId: mappedQl, sourceQlIds: [mappedQl],
-      sourceIds: [(mislQl ? "PGK-MISLS-" : bandaQl ? "PGK-BANDA-" : "PGK-GURUS-") + kind],
+      sourceIds: [(ranjitQl ? "PGK-RANJIT-" : mislQl ? "PGK-MISLS-" : bandaQl ? "PGK-BANDA-" : "PGK-GURUS-") + kind],
       sourceFactIds: [questionId.replace(/-(EN|HI|PA)$/, "")],
     } : {}),
   };
