@@ -1,3 +1,4 @@
+import upscHis001 from "./upsc-his-001-v1.json";
 import upscPol001 from "./upsc-pol-001-v1.json";
 
 /**
@@ -44,6 +45,14 @@ const POLITY_TITLES = [
   "Public Services and Tribunals", "Trade and Cooperative Societies",
 ];
 
+const HISTORY_TITLES = [
+  "Stone Age and Harappan Civilisation", "Vedic Age", "Mahajanapadas, Jainism and Buddhism", "Mauryan Empire",
+  "Post-Mauryan and Sangam Age", "Gupta and Post-Gupta Period", "Early Medieval Kingdoms", "Delhi Sultanate",
+  "Vijayanagara", "Mughal Empire", "Bhakti, Sufi and Medieval Literature", "Marathas, Sikhs and 18th-Century States",
+  "Europeans and British Expansion", "British Economic Policy", "Uprisings and 1857", "Social Reform, Press and Education",
+  "National Movement 1885-1919", "National Movement 1919-1934", "National Movement 1935-1947", "Art and Culture",
+];
+
 function pack(
   code: string, topic: string, titles: readonly string[], raw: unknown,
 ): UpscPackV1 {
@@ -62,4 +71,5 @@ function pack(
 
 export const UPSC_PACKS_V1: readonly UpscPackV1[] = Object.freeze([
   pack("POL", "Indian Polity", POLITY_TITLES, upscPol001),
+  pack("HIS", "Indian History", HISTORY_TITLES, upscHis001),
 ]);

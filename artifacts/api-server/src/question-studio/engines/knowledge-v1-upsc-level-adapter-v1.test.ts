@@ -3,7 +3,7 @@ import { strict as assert } from "node:assert";
 import { UPSC_PACKS_V1 } from "../../knowledge-v1/upsc-level/upsc-level-v1";
 import { knowledgeV1QuestionStudioAdapter as engine } from "./knowledge-v1-adapter";
 
-const EXPECTED: Readonly<Record<string, number>> = { "UPSC-POL-001": 66 };
+const EXPECTED: Readonly<Record<string, number>> = { "UPSC-POL-001": 66, "UPSC-HIS-001": 69 };
 
 async function run() {
   assert.deepEqual(Object.fromEntries(UPSC_PACKS_V1.map((p) => [p.packageId, p.questions.length])), EXPECTED);
