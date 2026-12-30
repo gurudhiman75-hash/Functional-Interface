@@ -7,6 +7,10 @@ const {
   POLITY_LEARN_CP_MAP,
   loadApprovedEnglishVocabularyQuestions,
   loadFrozenPolityQuestions,
+  UPSC_LEARN_TOPICS,
+  loadUpscLearnQuestions,
+  releasedLearnSections,
+  default: learnRouter,
 } = await import("./learn-practice");
 
 assert.equal(Object.keys(POLITY_LEARN_CP_MAP).length, 67);
@@ -109,3 +113,44 @@ for (const topicId of [
 }
 
 console.log("English vocabulary Learn practice: four approved 20-question topic draws verified.");
+
+assert.deepEqual(releasedLearnSections({}), [], "UPSC stays hidden until released");
+const [upscSection] = releasedLearnSections({ LEARN_UPSC_RELEASED: "1" });
+assert.deepEqual(upscSection!.topics.map((topic) => topic.id), Object.keys(UPSC_LEARN_TOPICS));
+const { UPSC_PACKS_V1 } = await import("../knowledge-v1/upsc-level/upsc-level-v1");
+assert.deepEqual(
+  Object.values(UPSC_LEARN_TOPICS).sort(),
+  UPSC_PACKS_V1.map((pack) => pack.packageId).sort(),
+  "every UPSC pack has a Learn topic",
+);
+for (const topic of upscSection!.topics) {
+  assert.ok(topic.questionCount >= 20, topic.id);
+  for (const language of ["en", "hi", "pa"] as const) {
+    const questions = await loadUpscLearnQuestions({ topicId: topic.id, language, limit: 20, fresh: false });
+    assert.ok(questions);
+    assert.equal(new Set(questions.map((question) => question.id)).size, 20);
+    for (const question of questions) {
+      assert.equal(question.topicId, topic.id);
+      assert.equal(question.options.length, 4);
+      assert.ok(question.options[question.correctOptionIndex]);
+      assert.ok(question.text.trim() && question.explanation.trim());
+    }
+  }
+}
+assert.equal(await loadUpscLearnQuestions({ topicId: "POL-LRN-001", language: "en", limit: 20, fresh: false }), null);
+
+// Route behaviour, with the switch off and on.
+delete process.env.LEARN_UPSC_RELEASED;
+const { default: express } = await import("express");
+const server = express().use(learnRouter).listen(0);
+await new Promise((resolve) => server.once("listening", resolve));
+const address = server.address();
+assert.ok(address && typeof address === "object");
+const base = `http://127.0.0.1:${address.port}/learn/practice`;
+assert.deepEqual(await (await fetch(`${base}/sections`)).json(), { sections: [] });
+assert.equal((await fetch(`${base}/questions?topicId=UPSC-LRN-POL`)).status, 401, "questions still need sign-in");
+process.env.LEARN_UPSC_RELEASED = "1";
+assert.equal((await (await fetch(`${base}/sections`)).json() as any).sections[0].topics.length, 8);
+delete process.env.LEARN_UPSC_RELEASED;
+await new Promise((resolve) => server.close(resolve));
+console.log("UPSC Learn section: eight topics, three languages, hidden until released.");

@@ -11,7 +11,8 @@ on:
       - artifacts/api-server/src/question-studio/engines/language-v1-eng004-adapter-v1.ts
       - artifacts/api-server/src/question-studio/engines/language-v1-eng005-adapter-v1.ts
       - artifacts/api-server/src/question-studio/engines/language-v1-eng006-adapter-v1.ts
-      - .github/workflows/learn-practice-contract.yml
+      - artifacts/api-server/src/question-studio/engines/knowledge-v1-upsc-level-adapter-v1.ts
+      - artifacts/api-server/src/knowledge-v1/upsc-level/**
   workflow_dispatch:
 
 permissions:
