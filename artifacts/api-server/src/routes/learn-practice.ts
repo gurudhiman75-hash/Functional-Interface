@@ -14,6 +14,10 @@ import {
 import {
   languageV1Eng006QuestionStudioAdapterV1,
 } from "../question-studio/engines/language-v1-eng006-adapter-v1";
+import {
+  knowledgeV1UpscLevelQuestionStudioAdapterV1,
+} from "../question-studio/engines/knowledge-v1-upsc-level-adapter-v1";
+import { UPSC_PACKS_V1 } from "../knowledge-v1/upsc-level/upsc-level-v1";
 
 const router = Router();
 
@@ -235,6 +239,65 @@ export async function loadApprovedEnglishVocabularyQuestions(input: {
 }
 
 
+/** Learn topic → UPSC-level pack. One topic per chapter. */
+export const UPSC_LEARN_TOPICS: Readonly<Record<string, string>> = Object.freeze({
+  "UPSC-LRN-POL": "UPSC-POL-001",
+  "UPSC-LRN-HIS": "UPSC-HIS-001",
+  "UPSC-LRN-WHI": "UPSC-WHI-001",
+  "UPSC-LRN-GEO": "UPSC-GEO-001",
+  "UPSC-LRN-WGE": "UPSC-WGE-001",
+  "UPSC-LRN-ECO": "UPSC-ECO-001",
+  "UPSC-LRN-ENV": "UPSC-ENV-001",
+  "UPSC-LRN-SCI": "UPSC-SCI-001",
+});
+
+/** The UPSC questions stay hidden from students until the owner approves them and sets this switch. */
+export function upscLearnReleased(env: NodeJS.ProcessEnv = process.env): boolean {
+  return env.LEARN_UPSC_RELEASED === "1";
+}
+
+/** Sections the app may show beyond its built-in ones. Empty until a section is released. */
+export function releasedLearnSections(env: NodeJS.ProcessEnv = process.env) {
+  if (!upscLearnReleased(env)) return [];
+  const sizes = new Map(UPSC_PACKS_V1.map((pack) => [pack.packageId, pack.questions.length]));
+  return [{
+    id: "upsc",
+    topics: Object.entries(UPSC_LEARN_TOPICS).map(([id, packageId]) => ({
+      id,
+      questionCount: sizes.get(packageId) ?? 0,
+    })),
+  }];
+}
+
+export async function loadUpscLearnQuestions(input: {
+  topicId: string;
+  language: "en" | "hi" | "pa";
+  limit: number;
+  fresh: boolean;
+}) {
+  const packageId = UPSC_LEARN_TOPICS[input.topicId];
+  if (!packageId) return null;
+  const result = await knowledgeV1UpscLevelQuestionStudioAdapterV1.generate({
+    packageId,
+    language: input.language,
+    count: input.limit,
+    difficulty: "Mixed",
+    runtimeMode: "review-only",
+    seed: `learn:${input.topicId}:${input.fresh ? Date.now().toString() : "stable"}`,
+  });
+  return result.questions.map((question: any) => ({
+    id: String(question.sourceQuestionId),
+    topicId: input.topicId,
+    text: String(question.stem),
+    options: question.options.map(String),
+    correctOptionIndex: Number(question.correctIndex),
+    explanation: String(question.explanation),
+    cpId: String(question.cpId),
+    difficulty: String(question.difficulty),
+    source: packageId,
+  }));
+}
+
 function slug(value: unknown): string {
   return String(value ?? "")
     .trim()
@@ -258,6 +321,10 @@ function limitFromQuery(value: unknown): number {
   if (!Number.isFinite(parsed)) return 20;
   return Math.max(5, Math.min(20, parsed));
 }
+
+router.get("/learn/practice/sections", (_req, res): void => {
+  res.json({ sections: releasedLearnSections() });
+});
 
 router.get(
   "/learn/practice/questions",
@@ -308,6 +375,27 @@ router.get(
           count: englishVocabulary.length,
           source: "ENGLISH_VOCABULARY_HUMAN_APPROVED_LEARN_ONLY",
           questions: englishVocabulary,
+        });
+        return;
+      }
+
+      if (UPSC_LEARN_TOPICS[topicId] && !upscLearnReleased()) {
+        res.status(409).json({
+          error: "This Learn topic has not been released yet.",
+          code: "LEARN_TOPIC_NOT_RELEASED",
+          topicId,
+        });
+        return;
+      }
+      const upscQuestions = await loadUpscLearnQuestions({ topicId, language, limit, fresh });
+      if (upscQuestions != null) {
+        res.json({
+          topicId,
+          language,
+          requested: limit,
+          count: upscQuestions.length,
+          source: UPSC_LEARN_TOPICS[topicId],
+          questions: upscQuestions,
         });
         return;
       }
