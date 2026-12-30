@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { buildPickRequest, buildWriteRequest, extractJson, permutationFor, readHandoff, readPicks, shuffleMcq } from './ai-handoff';
+import { buildOneRoundRequest, buildPickRequest, buildWriteRequest, extractJson, permutationFor, pictureIdeaOf, readHandoff, readOneRoundReply, readPicks, shuffleMcq, UNCHECKED_NOTE } from './ai-handoff';
 
 const headlines = [
   { id: 'h1', title: 'Cabinet approves scheme', url: 'https://a.example/1', sourceName: 'PIB', summary: 'The Union Cabinet approved X.' },
@@ -221,5 +221,81 @@ describe('picture source rule', () => {
     const text = buildWriteRequest('2026-12-08', [{ id: 'h1', title: 'X', sourceName: 'PIB', text: 'T' }]);
     expect(text).toContain('Do NOT use Wikimedia');
     expect(text).toContain('wikipedia.org');
+  });
+});
+
+describe('one round: choose and write in the same chat', () => {
+  const pickRules = (text: string) => text.slice(text.indexOf('PREFER (highest first)'), text.indexOf('"alsoSee".') + 10);
+
+  it('uses exactly the same picking rules as the two-round picks file', () => {
+    const one = buildOneRoundRequest('2026-12-30', headlines);
+    expect(pickRules(one).length).toBeGreaterThan(500);
+    expect(pickRules(one)).toBe(pickRules(buildPickRequest('2026-12-30', headlines, 0)));
+    expect(one).toContain('There is NO fixed number');
+    expect(buildOneRoundRequest('2026-12-30', headlines, { count: 25 })).toContain('Choose the 25 that are most likely');
+  });
+
+  it('gives each headline its link, marks the editor\'s includes and leaves out skipped ones', () => {
+    const text = buildOneRoundRequest('2026-12-30', headlines, { skipUrls: new Set(['https://a.example/2']), include: new Set(['h3']) });
+    expect(text).toContain('"link":"https://a.example/1"');
+    expect(text).toContain('HEADLINES (2)');
+    expect(text).not.toContain('"id":"h2"');
+    expect(text).toMatch(/"id":"h3"[^\n]*"editorInclude"/);
+    expect(text).toContain('Always include headlines marked editorInclude.');
+  });
+
+  it('carries the writing rules and asks for stories in batches', () => {
+    const text = buildOneRoundRequest('2026-12-30', headlines, { batch: 8 });
+    expect(text).toContain('Open the link and read the article whenever you can');
+    expect(text).toContain('repo rate = रेपो दर (Hindi) = ਰੈਪੋ ਦਰ (Punjabi)');
+    expect(text).toContain('should not always be 0');
+    expect(text).toContain('Do NOT use Wikimedia');
+    expect(text).toContain('first 8 picks only');
+    expect(text).toContain('"hi":{');
+    const english = buildOneRoundRequest('2026-12-30', headlines, { withTranslations: false });
+    expect(english).toContain('in English only');
+    expect(english).not.toContain('"hi":{');
+  });
+
+  it('reads picks and stories from one reply, and stories alone from the next', () => {
+    const first = readOneRoundReply(JSON.stringify({ picks: [{ id: 'h1', score: 9 }, { id: 'h3', score: 6 }], stories: reply.stories }), headlines);
+    expect(first.picks?.picks.map((pick) => pick.id)).toEqual(['h1', 'h3']);
+    expect(first.stories.stories).toHaveLength(1);
+    expect(first.stories.stories[0]!.translations.hi?.title).toBe(hi.headline);
+
+    const next = readOneRoundReply('Here you go\n```json\n' + JSON.stringify({ stories: [{ id: 'h3', headline: 'Cheetahs', summary: 'Count rose.', keyPoints: ['66'] }] }) + '\n```\nMORE STORIES: type next', headlines);
+    expect(next.picks).toBeNull();
+    expect(next.stories.stories[0]!.url).toBe('https://a.example/3');
+
+    const picksOnly = readOneRoundReply(JSON.stringify({ picks: [{ id: 'h2', score: 5 }] }), headlines);
+    expect(picksOnly.stories.stories).toEqual([]);
+    expect(() => readOneRoundReply('{"picks":[],"stories":[]}', headlines)).toThrow(/no picks or stories/);
+  });
+
+  it('leaves out stories already on the desk', () => {
+    const { picks, stories } = readOneRoundReply(JSON.stringify({ picks: [{ id: 'h1', score: 9 }], stories: reply.stories }), headlines, new Set(['https://a.example/1']));
+    expect(picks?.picks).toEqual([]);
+    expect(stories.stories).toEqual([]);
+    expect(stories.skipped[0]).toMatch(/already on the desk/);
+  });
+
+  it('asks Gemini to say whether it read each article, and flags the stories it did not', () => {
+    const text = buildOneRoundRequest('2026-12-30', headlines);
+    expect(text).toContain('"articleRead": true only if you opened the link');
+    expect(text).toContain('"articleRead":<true or false>');
+    expect(buildWriteRequest('2026-12-30', [{ id: 'h1', title: 'x', sourceName: 'PIB', text: 'y' }])).not.toContain('articleRead');
+
+    const { stories } = readOneRoundReply(JSON.stringify({ stories: [
+      { id: 'h1', articleRead: false, headline: 'Scheme', summary: 'Approved.', keyPoints: ['A'], pictureIdea: 'Parliament House' },
+      { id: 'h2', articleRead: true, headline: 'Repo', summary: 'Held.', keyPoints: ['B'] },
+      { id: 'h3', articleRead: 'false', headline: 'Cheetahs', summary: 'Rose.', keyPoints: ['C'] },
+    ] }), headlines);
+    expect(stories.stories[0]!.editorNote).toBe(`Picture idea: Parliament House\n${UNCHECKED_NOTE}`);
+    expect(pictureIdeaOf(stories.stories[0]!.editorNote)).toBe('Parliament House');
+    expect(stories.stories[1]!.editorNote).toBe('');
+    expect(stories.stories[2]!.editorNote).toBe(UNCHECKED_NOTE);
+    expect(pictureIdeaOf(stories.stories[2]!.editorNote)).toBe('');
+    expect(stories.warnings.filter((note) => /could not open the article/.test(note))).toHaveLength(2);
+    expect(pictureIdeaOf('Use the dam photo')).toBe('Use the dam photo');
   });
 });

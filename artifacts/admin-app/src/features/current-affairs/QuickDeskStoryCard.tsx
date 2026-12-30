@@ -1,4 +1,5 @@
 import { StoryImage } from './StoryImage';
+import { pictureIdeaOf, UNCHECKED_NOTE } from './ai-handoff';
 import { useState, type ReactNode } from 'react';
 import { ArrowDown, ArrowUp, Loader2, Plus, Sparkles, Trash2 } from 'lucide-react';
 
@@ -175,7 +176,8 @@ export function QuickDeskStoryCard({ story, index, count, references, aiAvailabl
       <Button size="icon" variant="ghost" aria-label="Remove" disabled={disabled} onClick={remove}><Trash2 className="h-4 w-4" /></Button>
     </div>
     <Input aria-label={`Headline ${index + 1}`} placeholder="Headline" value={story.title} disabled={disabled} onChange={(event) => patch({ title: event.target.value })} />
-    <StoryImage image={story.image} disabled={disabled} idea={story.editorNote.replace(/^Picture idea:\s*/i, '').trim() || story.title} onChange={(image) => patch({ image })} />
+    {story.editorNote.includes(UNCHECKED_NOTE) ? <p role="status" className="rounded-md bg-amber-50 p-2 text-xs text-amber-900 dark:bg-amber-950 dark:text-amber-200">Not checked against the article. Gemini could not open its link and wrote this from the summary only, so check the facts before publishing. Remove the line from the internal note once checked.</p> : null}
+    <StoryImage image={story.image} disabled={disabled} idea={pictureIdeaOf(story.editorNote) || story.title} onChange={(image) => patch({ image })} />
     <Section title="Quick facts box" hint={story.profile?.name}><ProfileFields profile={story.profile} disabled={disabled} onChange={(profile) => patch({ profile })} /></Section>
     <Area label="Summary of the event" rows={3} value={story.note} disabled={disabled} onChange={(note) => patch({ note })} />
     <Area label="Key points (one bullet per line)" rows={5} value={story.keyFacts.join('\n')} disabled={disabled} onChange={(text) => patch({ keyFacts: text ? text.split('\n') : [] })} />
