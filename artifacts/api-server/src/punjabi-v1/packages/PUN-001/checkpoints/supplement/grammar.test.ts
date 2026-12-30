@@ -1,3 +1,4 @@
+import { checkSpeech } from "./speech-check";
 import { advanced } from "./advanced-check";
 import assert from "node:assert/strict";
 import { supplements, cpTitles, capacities } from "./index";
@@ -137,6 +138,7 @@ for (const f of CP020_FAMILIES) {
 const stems=new Set<string>(), ids=new Set<string>();
 const request={packageId:"PUN-001",language:"pa" as const,seed:"grammar-audit",count:12};
 assert.deepEqual(pkg.cpIds,Object.keys(cpTitles));
+const expressionPairs=new Set<string>();
 for(const cp of supplements){
   const n=Number(cp.cpId.slice(-3));
   const cpStems=new Set<string>();
@@ -179,7 +181,13 @@ for(const cp of supplements){
       positions[idx]=positions[idx]!+1;
       const [a,b]=(q.authorityIds as string[]).map(v=>Number(v.slice(-3))-1);
       let expected:string;
-      if(n===21){
+      if(n===24){
+        expected=checkSpeech(f.familyId,a!,stem,options,b);
+        if(f.familyId==="F15"){
+          assert.notEqual(expected.split(" ਤੇ ")[0],expected.split(" ਤੇ ")[1]);
+          expressionPairs.add(expected);
+        }
+      }else if(n===21){
         expected=check21(f.familyId,[a!,b!],stem,options);
       }else if(n===22){
         const no=Number(f.familyId.slice(1));
@@ -261,10 +269,11 @@ for (const cpId of pkg.cpIds.slice(15)) {
   const next = (await adapter.generate({...sample,count:9,punExcludedKeys:keys})).questions;
   assert.ok(next.every(q=>!keys.includes(punKey(q.stem,q.options))));
 }
-assert.equal(stems.size,7024);
-console.log("Passed 7024 questions, 88 families and 3 new checkpoint rotations");
+assert.equal(expressionPairs.size,72);
+assert.equal(stems.size,8392);
+console.log("Passed 8392 questions, 103 families and 4 new checkpoint rotations");
 
-for(const [cpId,levelSize] of [["PUN-001-CP021",280],["PUN-001-CP022",320],["PUN-001-CP023",1112]] as const) {
+for(const [cpId,levelSize] of [["PUN-001-CP021",280],["PUN-001-CP022",320],["PUN-001-CP023",1112],["PUN-001-CP024",456]] as const) {
 for (const difficulty of ["Easy","Medium","Hard","Mixed"]) {
   for (let i=0; i<12; i++) {
     const input = {...request,canonicalProblemId:cpId,difficulty,count:50,seed:cpId+"-"+i};
