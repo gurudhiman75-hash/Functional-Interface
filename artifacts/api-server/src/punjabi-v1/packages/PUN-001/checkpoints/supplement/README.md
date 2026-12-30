@@ -1,6 +1,6 @@
 # Punjabi Grammar review · CP001–CP023
 
-The current supplement adds 75 families and 3,732 prompts from 792 entries. CP017 owns its phonetics exercises. CP016 owns its paired punctuation family, including the original twelve examples.
+The current supplement adds 88 families and 7,024 prompts from 1,028 entries. CP017 owns its phonetics exercises. CP016 owns its paired punctuation family, including the original twelve examples.
 
 | Checkpoint | Changes | Added prompts |
 |---|---|---:|
@@ -9,9 +9,9 @@ The current supplement adds 75 families and 3,732 prompts from 792 entries. CP01
 | CP020 | Word origins now live in [CP020](../CP020). | 0 |
 | CP021 | Vowel sandhi, compounds and contrasts with reduplication | 840 |
 | CP022 | Active, passive and impersonal voice | 2,832 |
-| CP023 | Multiple meanings, moved from the draft CP018 | 60 |
+| CP023 | Multiple meanings, moved from the draft CP018 | 3,352 |
 
-Originally, of the 432 draft prompts, 72 duplicated existing tasks and were removed. This also removes the disputed Sangrur dialect example. CP022 supports 752 easy, 1,040 medium and 1,040 hard questions. CP023 supports 20 at each level. The counts exclude option permutations. Correct positions are balanced across each complete family. A single family or difficulty can run out before the whole checkpoint does.
+Originally, of the 432 draft prompts, 72 duplicated existing tasks and were removed. This also removes the disputed Sangrur dialect example. CP022 supports 752 easy, 1,040 medium and 1,040 hard questions. CP023 supports 1,112 easy, 1,112 medium and 1,128 hard questions. The counts exclude option permutations. Correct positions are balanced across each complete family. A single family or difficulty can run out before the whole checkpoint does.
 
 For example, the original CP019 prompt opened with “ਖ਼ਾਲੀ ਥਾਂ ਲਈ ਸਹੀ ਸ਼ਬਦ ਕਿਹੜਾ ਹੈ?” and then gave the sentence. The revised prompt puts the context first.
 
@@ -87,3 +87,14 @@ A201–488 use 96 object and verb pairings in three series. A489–608 use 40 si
 - P — Punjab Police Constable, 6 August 2024, shift 1, third-party reproduction linked above. It supports recognition as an exam task. The passages and distractors were newly authored.
 
 Local validation covers every selector through the adapter in pages of at most 50, replay, exhaustion, mixed difficulty, key reconstruction and position balance. Normalized exact stem comparison covers CP004, CP006, CP007, CP013 and CP016–023. Shared words and reused contexts are expected. No assertion of independent human sign-off or of complete semantic deduplication across other chapters is made.
+
+## CP023 · ਬਹੁਅਰਥਕ ਸ਼ਬਦ
+
+The 256 slots contain 600 contextual readings. 88 words have a third reading. Four of the 16 passages changed in this pass. The 56 replacement slots reuse numeric IDs, including A012, A014, A016 and A017. Review caches or saved selections keyed by ID before activation.
+
+The source ledger lists links for A, B and where applicable C. This pass replaced 132 readings, including all 77 unresolved readings and 55 previously sourced ones. Each new word has one reference covering its readings. Examples are authored practice. Links indicate evidence, not independent linguistic certification. Phrase evidence applies only in context. Two retained idioms use Punjabi.com idiom entries.
+
+NFC comparisons found 79 headwords in CP002 spelling and 67 in CP019 contrasts. None match the 12 CP019 multiple-meaning targets. The stem comparison includes 38,000 CP002 prompts and 1,580 CP019 prompts. Semantic overlap remains possible. Run grammar.test.ts for answer reconstruction, balance and fresh and exhaustive batches.
+PSEB Punjabi grammar grade 6, page 49, illustrates contrast across contexts.
+https://static.pseb.ac.in/media/1655273547_Punjabi-Vayakaran-ate-lekh-rachna-6.pdf#page=49
+No past-paper provenance is asserted. Keep the package review-only.
