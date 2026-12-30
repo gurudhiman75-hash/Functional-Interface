@@ -1,0 +1,496 @@
+authority_id	example_or_rule	basis	sources	families
+CP016-BREAK-0	ਜੇ ਬੱਸ ਨਾ ਆਈ ਤਾਂ — ਛੱਡੋ, ਪਹਿਲਾਂ ਸਮਾਂ ਵੇਖੀਏ।	application	P11 S	F08,F22
+CP016-BREAK-1	ਮੈਂ ਉਸ ਨੂੰ ਦੱਸਣ ਹੀ ਲੱਗਾ ਸੀ ਕਿ — ਚਲੋ, ਇਹ ਗੱਲ ਫਿਰ ਕਰਾਂਗੇ।	application	P11 S	F08,F22
+CP016-BREAK-10	ਜੇ ਮੈਨੂੰ ਮੌਕਾ ਮਿਲਦਾ ਤਾਂ — ਖ਼ੈਰ, ਹੁਣ ਵੇਲਾ ਲੰਘ ਗਿਆ ਹੈ।	application	P11 S	F08,F22
+CP016-BREAK-11	ਉਹ ਚਿੱਠੀ ਸ਼ਾਇਦ — ਹਾਂ, ਹੁਣ ਯਾਦ ਆਇਆ।	application	P11 S	F08,F22
+CP016-BREAK-12	ਇਸ ਸਵਾਲ ਦਾ ਜਵਾਬ ਹੈ — ਠਹਿਰੋ, ਮੈਂ ਫੇਰ ਹਿਸਾਬ ਲਾ ਲਵਾਂ।	application	P11 S	F08,F22
+CP016-BREAK-13	ਜਦੋਂ ਮੈਂ ਪਿੰਡ ਪਹੁੰਚਿਆ ਤਾਂ — ਮਾਫ਼ ਕਰਨਾ, ਫ਼ੋਨ ਆ ਰਿਹਾ ਹੈ।	application	P11 S	F08,F22
+CP016-BREAK-14	ਅਸੀਂ ਅੱਜ ਸ਼ਾਮ ਨੂੰ — ਲਓ, ਬੱਤੀ ਫਿਰ ਚਲੀ ਗਈ।	application	P11 S	F08,F22
+CP016-BREAK-15	ਜੇ ਕੋਈ ਪੁੱਛੇ ਤਾਂ — ਚਲੋ, ਇਹ ਕੰਮ ਮੈਂ ਆਪ ਕਰ ਲਵਾਂਗਾ।	application	P11 S	F08,F22
+CP016-BREAK-2	ਕਾਸ਼ ਉਸ ਦਿਨ ਮੈਂ — ਖ਼ੈਰ, ਬੀਤੀ ਗੱਲ ਨੂੰ ਛੱਡੋ।	application	P11 S	F08,F22
+CP016-BREAK-3	ਜੇ ਕੱਲ੍ਹ ਮੀਂਹ ਪਿਆ ਤਾਂ — ਰੁਕੋ, ਮੌਸਮ ਦੀ ਖ਼ਬਰ ਆ ਰਹੀ ਹੈ।	application	P11 S	F08,F22
+CP016-BREAK-4	ਮੇਰੇ ਖ਼ਿਆਲ ਵਿੱਚ ਸਾਨੂੰ — ਨਹੀਂ, ਪਹਿਲਾਂ ਤੁਸੀਂ ਬੋਲੋ।	application	P11 S	F08,F22
+CP016-BREAK-5	ਉਸ ਨੇ ਤਾਂ ਇਹ ਵੀ ਕਿਹਾ ਸੀ ਕਿ — ਛੱਡੋ, ਉਸ ਦੀ ਗੱਲ ਰਹਿਣ ਦਿਓ।	application	P11 S	F08,F22
+CP016-BREAK-6	ਮੈਂ ਸੋਚਦਾ ਸੀ ਕਿ — ਲਓ, ਉਹ ਆਪ ਹੀ ਆ ਗਿਆ।	application	P11 S	F08,F22
+CP016-BREAK-7	ਜੇ ਇਹ ਚਾਬੀ ਨਾ ਲੱਗੀ ਤਾਂ — ਔਹ ਵੇਖੋ, ਬੂਹਾ ਤਾਂ ਖੁੱਲ੍ਹਾ ਹੈ।	application	P11 S	F08,F22
+CP016-BREAK-8	ਇੱਕ ਵਾਰ ਅਸੀਂ ਸਾਰੇ — ਰੁਕੋ, ਮੈਨੂੰ ਸਾਲ ਯਾਦ ਕਰ ਲੈਣ ਦਿਓ।	application	P11 S	F08,F22
+CP016-BREAK-9	ਮੈਂ ਤਾਂ ਸਿਰਫ਼ ਇਹ ਕਹਿਣ ਲੱਗਾ ਸੀ ਕਿ — ਚੰਗਾ, ਤੁਸੀਂ ਪਹਿਲਾਂ ਦੱਸੋ।	application	P11 S	F08,F22
+CP016-CALL-0	ਯਾਤਰੀਓ, ਰਸਤਾ ਖੁੱਲ੍ਹਣ ਤੱਕ ਉਡੀਕ ਕਰੋ।	application	P2 V	F17,F21,F22
+CP016-CALL-1	ਬੱਚਿਓ, ਆਪਣੀਆਂ ਕਾਪੀਆਂ ਖੋਲ੍ਹੋ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-10	ਭੈਣ ਜੀ, ਪਿੰਡ ਵਾਲਾ ਰਸਤਾ ਦੱਸੋ।	application	P2 V	F17,F21,F22
+CP016-CALL-11	ਵੀਰ ਜੀ, ਦੀਵਾ ਖਿੜਕੀ ਤੋਂ ਦੂਰ ਰੱਖੋ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-12	ਜਸਲੀਨ, ਮੈਨੂੰ ਇੱਕ ਪੈੱਨ ਦਿਓ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-13	ਵੀਰ ਜੀ, ਕਿਤਾਬ ਮੈਨੂੰ ਫੜਾਓ।	application	P2 V	F17,F21,F22
+CP016-CALL-14	ਪਿਤਾ ਜੀ, ਅੱਜ ਛੇਤੀ ਘਰ ਆਉਣਾ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-15	ਗੁਰਪ੍ਰੀਤ, ਬੱਤੀ ਜਗਾ ਦੇ।	application	P2 V	F17,F21,F22
+CP016-CALL-16	ਖਿਡਾਰੀਓ, ਆਪਣੀਆਂ ਥਾਵਾਂ ਉੱਤੇ ਖੜ੍ਹੇ ਹੋਵੋ।	application	P2 V	F17,F21,F22
+CP016-CALL-17	ਮਨਪ੍ਰੀਤ, ਇਹ ਵਰਕੇ ਸੁੱਕਣ ਲਈ ਰੱਖ ਦਿਓ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-18	ਪਰਮਜੀਤ, ਪਰਦਾ ਚੁੱਕ ਦਿਓ।	application	P2 V	F17,F21,F22
+CP016-CALL-19	ਮਾਲੀ ਜੀ, ਬੂਟਿਆਂ ਨੂੰ ਪਾਣੀ ਦਿਓ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-2	ਖਿਡਾਰੀਓ, ਹੁਣ ਖੇਡ ਬੰਦ ਕਰੋ।	application	P2 V	F17,F21,F22
+CP016-CALL-20	ਸਿਮਰ, ਬੂਹਾ ਬੰਦ ਕਰ ਦਿਓ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-21	ਵੀਰ ਜੀ, ਦੂਜੇ ਰਸਤੇ ਜਾਓ।	application	P2 V	F17,F21,F22
+CP016-CALL-22	ਨਵਜੋਤ, ਸਮਾਂ ਪੁੱਛ ਕੇ ਦੱਸੋ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-23	ਭਰਾ ਜੀ, ਦਾਤੀਆਂ ਤਿੱਖੀਆਂ ਕਰਵਾ ਲਓ।	application	P2 V	F17,F21,F22
+CP016-CALL-24	ਸੁਖਦੀਪ, ਦੋ ਹੋਰ ਕੁਰਸੀਆਂ ਲਿਆਓ।	application	P2 V	F17,F21,F22
+CP016-CALL-25	ਮੁਸਾਫ਼ਰੋ, ਵਾਰੀ ਸਿਰ ਚੜ੍ਹੋ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-26	ਮਨਵੀਰ, ਕੱਪੜੇ ਉਤਾਰ ਲਿਆਓ।	application	P2 V	F17,F21,F22
+CP016-CALL-27	ਰਮਨ, ਇੱਥੇ ਬਾਲਟੀ ਰੱਖ ਦਿਓ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-28	ਵਿਦਿਆਰਥੀਓ, ਆਪਣਾ ਰੋਲ ਨੰਬਰ ਲਿਖੋ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-29	ਬੱਚਿਓ, ਸੜਕ ਧਿਆਨ ਨਾਲ ਪਾਰ ਕਰੋ।	application	P2 V	F17,F21,F22
+CP016-CALL-3	ਭਰਾ ਜੀ, ਬਜ਼ੁਰਗਾਂ ਲਈ ਥਾਂ ਛੱਡੋ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-30	ਸੇਵਾਦਾਰੋ, ਪਾਣੀ ਵਰਤਾਓ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-31	ਜੀਤ, ਖਿੜਕੀਆਂ ਬੰਦ ਕਰ ਦਿਓ।	application	P2 V	F17,F21,F22
+CP016-CALL-32	ਬੀਬੀ ਜੀ, ਆਪਣੀ ਅਰਜ਼ੀ ਇੱਥੇ ਦਿਓ।	application	P2 V	F17,F21,F22
+CP016-CALL-33	ਹਰਲੀਨ, ਸਾਫ਼ ਤਸਵੀਰ ਭੇਜੋ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-34	ਮੋਹਨ, ਸਾਰਿਆਂ ਨੂੰ ਚਾਹ ਦਿਓ।	application	P2 V	F17,F21,F22
+CP016-CALL-35	ਯਾਤਰੀਓ, ਆਪਣਾ ਸਾਮਾਨ ਸੰਭਾਲੋ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-4	ਸਾਥੀਓ, ਹੌਸਲੇ ਨਾਲ ਖੇਡੋ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-5	ਮਾਤਾ ਜੀ, ਧੁੱਪ ਵਿੱਚ ਬੈਠੋ।	application	P2 V	F17,F21,F22
+CP016-CALL-6	ਮਿੱਤਰੋ, ਬੱਚਿਆਂ ਦਾ ਹੌਸਲਾ ਵਧਾਓ।	application	P2 V	F12,F17,F21,F22
+CP016-CALL-7	ਪੁੱਤਰ, ਖੇਤ ਵਿੱਚ ਬੀਜ ਲੈ ਜਾਓ।	application	P2 V	F17,F21,F22
+CP016-CALL-8	ਸਿਮਰਨ, ਗੱਡੀ ਦਾ ਨਵਾਂ ਸਮਾਂ ਪੁੱਛੋ।	application	P2 V	F17,F21,F22
+CP016-CALL-9	ਰਵੀ, ਆਪਣੀਆਂ ਤਸਵੀਰਾਂ ਵਿਖਾਓ।	application	P2 V	F12,F17,F21,F22
+CP016-CLAUSE-0	ਮੀਂਹ ਰੁਕ ਗਿਆ; ਰਸਤੇ ਅਜੇ ਵੀ ਬੰਦ ਸਨ।	application	P4	F15,F21,F22
+CP016-CLAUSE-1	ਘੰਟੀ ਵੱਜ ਗਈ; ਜਮਾਤ ਸ਼ਾਂਤ ਰਹੀ।	application	P4	F15,F21,F22
+CP016-CLAUSE-10	ਇੱਕ ਰਸਤਾ ਪਿੰਡ ਵੱਲ ਜਾਂਦਾ ਹੈ; ਦੂਜਾ ਰਸਤਾ ਸ਼ਹਿਰ ਵੱਲ ਜਾਂਦਾ ਹੈ।	application	P4	F15,F21,F22
+CP016-CLAUSE-11	ਬੱਤੀ ਚਲੀ ਗਈ; ਦੁਕਾਨਦਾਰ ਨੇ ਦੀਵਾ ਬਾਲ ਲਿਆ।	application	P4	F15,F21,F22
+CP016-CLAUSE-12	ਮੇਰੀ ਕਲਮ ਦੀ ਸਿਆਹੀ ਮੁੱਕ ਗਈ; ਮੈਂ ਅਜੇ ਅੱਧਾ ਪੰਨਾ ਲਿਖਣਾ ਹੈ।	application	P4	F15,F21,F22
+CP016-CLAUSE-13	ਕਿਤਾਬ ਰੱਖਣ ਦੀ ਮਿਆਦ ਮੁੱਕ ਗਈ ਹੈ; ਅੱਜ ਇਸ ਨੂੰ ਵਾਪਸ ਕਰਨਾ ਹੈ।	application	P4	F15,F21,F22
+CP016-CLAUSE-14	ਹਨੇਰਾ ਹੋ ਗਿਆ ਹੈ; ਬੱਸ ਅਜੇ ਨਹੀਂ ਆਈ।	application	P4	F15,F21,F22
+CP016-CLAUSE-15	ਸੂਰਜ ਡੁੱਬ ਚੁੱਕਾ ਹੈ; ਕਮਰੇ ਵਿੱਚ ਹਨੇਰਾ ਹੈ।	application	P4	F15,F21,F22
+CP016-CLAUSE-16	ਪਹਿਲੀ ਦੌੜ ਮੁੱਕ ਗਈ; ਦੂਜੀ ਦੌੜ ਸ਼ੁਰੂ ਹੋਣ ਵਾਲੀ ਹੈ।	application	P4	F15,F21,F22
+CP016-CLAUSE-17	ਕਾਗਜ਼ ਭਿੱਜ ਗਏ ਹਨ; ਕੁਝ ਅੱਖਰ ਮਿਟ ਗਏ ਹਨ।	application	P4	F15,F21,F22
+CP016-CLAUSE-18	ਮੰਚ ਤਿਆਰ ਹੈ; ਪਰਦਾ ਅਜੇ ਡਿੱਗਿਆ ਹੋਇਆ ਹੈ।	application	P4	F15,F21,F22
+CP016-CLAUSE-19	ਇੱਕ ਬੂਟਾ ਸੁੱਕ ਗਿਆ ਹੈ; ਦੂਜੇ ਨੂੰ ਨਵੇਂ ਪੱਤੇ ਨਿਕਲੇ ਹਨ।	application	P4	F15,F21,F22
+CP016-CLAUSE-2	ਸੂਰਜ ਡੁੱਬ ਗਿਆ; ਖਿਡਾਰੀ ਖੇਡਦੇ ਰਹੇ।	application	P4	F15,F21,F22
+CP016-CLAUSE-20	ਦੁਕਾਨਾਂ ਬੰਦ ਹੋ ਗਈਆਂ; ਗਲੀ ਸੁੰਨੀ ਹੋ ਗਈ।	application	P4	F15,F21,F22
+CP016-CLAUSE-21	ਪਾਣੀ ਚੜ੍ਹ ਗਿਆ ਹੈ; ਪੁਲ ਉੱਤੋਂ ਲੰਘਣਾ ਔਖਾ ਹੈ।	application	P4	F15,F21,F22
+CP016-CLAUSE-22	ਘੜੀ ਰੁਕ ਗਈ ਹੈ; ਸਾਨੂੰ ਸਮੇਂ ਦਾ ਅੰਦਾਜ਼ਾ ਨਹੀਂ।	application	P4	F15,F21,F22
+CP016-CLAUSE-23	ਕਣਕ ਪੱਕ ਗਈ ਹੈ; ਵਾਢੀ ਭਲਕੇ ਸ਼ੁਰੂ ਹੋਵੇਗੀ।	application	P4	F15,F21,F22
+CP016-CLAUSE-24	ਸਾਰੇ ਮਹਿਮਾਨ ਆ ਗਏ ਹਨ; ਦੋ ਕੁਰਸੀਆਂ ਘੱਟ ਹਨ।	application	P4	F15,F21,F22
+CP016-CLAUSE-25	ਬੱਸ ਅੱਡੇ ਉੱਤੇ ਆ ਗਈ ਹੈ; ਸਵਾਰੀਆਂ ਕਤਾਰ ਵਿੱਚ ਖੜ੍ਹੀਆਂ ਹਨ।	application	P4	F15,F21,F22
+CP016-CLAUSE-26	ਧੁੱਪ ਤੇਜ਼ ਹੋ ਗਈ ਹੈ; ਕੱਪੜੇ ਸੁੱਕ ਗਏ ਹਨ।	application	P4	F15,F21,F22
+CP016-CLAUSE-27	ਛੱਤ ਚੋ ਰਹੀ ਹੈ; ਫ਼ਰਸ਼ ਗਿੱਲਾ ਹੋ ਗਿਆ ਹੈ।	application	P4	F15,F21,F22
+CP016-CLAUSE-28	ਪਹਿਲੀ ਘੰਟੀ ਵੱਜ ਗਈ ਹੈ; ਪੇਪਰ ਵੰਡੇ ਜਾ ਰਹੇ ਹਨ।	application	P4	F15,F21,F22
+CP016-CLAUSE-29	ਸਕੂਲ ਦੀ ਛੁੱਟੀ ਹੋ ਗਈ ਹੈ; ਬੱਚੇ ਗੇਟ ਕੋਲ ਖੜ੍ਹੇ ਹਨ।	application	P4	F15,F21,F22
+CP016-CLAUSE-3	ਸਾਰੀਆਂ ਸੀਟਾਂ ਭਰ ਗਈਆਂ; ਕਈ ਲੋਕ ਖੜ੍ਹੇ ਰਹੇ।	application	P4	F15,F21,F22
+CP016-CLAUSE-30	ਲੰਗਰ ਤਿਆਰ ਹੈ; ਸੰਗਤ ਬੈਠ ਗਈ ਹੈ।	application	P4	F15,F21,F22
+CP016-CLAUSE-31	ਹਵਾ ਤੇਜ਼ ਹੋ ਗਈ ਹੈ; ਖਿੜਕੀਆਂ ਖੜਕ ਰਹੀਆਂ ਹਨ।	application	P4	F15,F21,F22
+CP016-CLAUSE-32	ਦਫ਼ਤਰ ਖੁੱਲ੍ਹ ਗਿਆ ਹੈ; ਅਰਜ਼ੀਆਂ ਲਈਆਂ ਜਾ ਰਹੀਆਂ ਹਨ।	application	P4	F15,F21,F22
+CP016-CLAUSE-33	ਤਸਵੀਰ ਧੁੰਦਲੀ ਹੈ; ਚਿਹਰਾ ਪਛਾਣਿਆ ਨਹੀਂ ਜਾ ਰਿਹਾ।	application	P4	F15,F21,F22
+CP016-CLAUSE-34	ਚਾਹ ਬਣ ਗਈ ਹੈ; ਸਾਰੇ ਮੇਜ਼ ਦੁਆਲੇ ਬੈਠੇ ਹਨ।	application	P4	F15,F21,F22
+CP016-CLAUSE-35	ਰੇਲਗੱਡੀ ਰੁਕ ਗਈ ਹੈ; ਯਾਤਰੀ ਉਤਰ ਰਹੇ ਹਨ।	application	P4	F15,F21,F22
+CP016-CLAUSE-4	ਇੱਕ ਟੀਮ ਨੇ ਬੱਲੇਬਾਜ਼ੀ ਚੁਣੀ; ਦੂਜੀ ਨੇ ਗੇਂਦਬਾਜ਼ੀ ਸੰਭਾਲੀ।	application	P4	F15,F21,F22
+CP016-CLAUSE-5	ਸਵੇਰੇ ਠੰਢ ਸੀ; ਦੁਪਹਿਰੇ ਧੁੱਪ ਨਿਕਲ ਆਈ।	application	P4	F15,F21,F22
+CP016-CLAUSE-6	ਕੁਝ ਬੱਚੇ ਗਾ ਰਹੇ ਸਨ; ਬਾਕੀ ਤਾੜੀਆਂ ਵਜਾ ਰਹੇ ਸਨ।	application	P4	F15,F21,F22
+CP016-CLAUSE-7	ਕਿਸਾਨ ਨੇ ਬੀਜ ਖ਼ਰੀਦੇ; ਮਜ਼ਦੂਰਾਂ ਨੇ ਖੇਤ ਤਿਆਰ ਕੀਤਾ।	application	P4	F15,F21,F22
+CP016-CLAUSE-8	ਅਸੀਂ ਸਮੇਂ ਸਿਰ ਪਹੁੰਚੇ; ਗੱਡੀ ਦੇਰ ਨਾਲ ਆਈ।	application	P4	F15,F21,F22
+CP016-CLAUSE-9	ਅਮਨ ਨੇ ਲੇਖ ਲਿਖਿਆ; ਰਵੀ ਨੇ ਤਸਵੀਰਾਂ ਬਣਾਈਆਂ।	application	P4	F15,F21,F22
+CP016-GAP-01	ਵਾਹ! ਕਿੰਨਾ ਸੋਹਣਾ ਨਜ਼ਾਰਾ ਹੈ।	application	P6	F06,F10,F11
+CP016-GAP-02	ਹਾਏ! ਮੇਰਾ ਬਟੂਆ ਗੁੰਮ ਹੋ ਗਿਆ।	application	P6	F06,F10,F11
+CP016-GAP-03	ਸ਼ਾਬਾਸ਼! ਤੂੰ ਬਹੁਤ ਵਧੀਆ ਕੰਮ ਕੀਤਾ।	application	P6	F06,F10,F11
+CP016-GAP-04	ਉਫ਼! ਕਿੰਨੀ ਗਰਮੀ ਪੈ ਰਹੀ ਹੈ।	application	P6	F06,F10,F11
+CP016-GAP-05	ਤੁਸੀਂ ਸ਼ਹਿਰ ਕਦੋਂ ਜਾਓਗੇ?	application	P3	F06,F10,F11
+CP016-GAP-06	ਇਹ ਕਿਤਾਬ ਕਿਸ ਦੀ ਹੈ?	application	P3	F06,F10,F11
+CP016-GAP-07	ਮੇਲਾ ਕਿੱਥੇ ਲੱਗਦਾ ਹੈ?	application	P3	F06,F10,F11
+CP016-GAP-08	ਕੱਲ੍ਹ ਤੁਹਾਡੇ ਘਰ ਕੌਣ ਆਇਆ ਸੀ?	application	P3	F06,F10,F11
+CP016-GAP-09	ਕੱਲ੍ਹ ਸਾਡੇ ਪਿੰਡ ਮੇਲਾ ਲੱਗੇਗਾ।	application	P1	F06,F10,F11
+CP016-GAP-10	ਬੱਚੇ ਮੈਦਾਨ ਵਿੱਚ ਖੇਡ ਰਹੇ ਹਨ।	application	P1	F06,F10,F11
+CP016-GAP-11	ਉਸ ਨੇ ਪੁੱਛਿਆ ਕਿ ਗੱਡੀ ਕਦੋਂ ਆਵੇਗੀ।	application	P1	F06,F10,F11
+CP016-GAP-12	ਮੈਨੂੰ ਨਹੀਂ ਪਤਾ ਕਿ ਉਹ ਕਿੱਥੇ ਰਹਿੰਦਾ ਹੈ।	application	P1	F06,F10,F11
+CP016-GAP-13	ਮੈਂ ਬਜ਼ਾਰੋਂ ਸੇਬ, ਕੇਲੇ ਅਤੇ ਅੰਬ ਲਿਆਂਦੇ।	application	P2	F06,F10,F11
+CP016-GAP-14	ਰਾਮ, ਸ਼ਾਮ ਅਤੇ ਮੋਹਨ ਪੱਕੇ ਮਿੱਤਰ ਹਨ।	application	P2	F06,F10,F11
+CP016-GAP-15	ਸਤਲੁਜ, ਬਿਆਸ ਅਤੇ ਰਾਵੀ ਪੰਜਾਬ ਦੇ ਦਰਿਆ ਹਨ।	application	P2	F06,F10,F11
+CP016-GAP-16	ਕਣਕ, ਝੋਨਾ ਅਤੇ ਮੱਕੀ ਅਨਾਜ ਵਾਲੀਆਂ ਫ਼ਸਲਾਂ ਹਨ।	application	P2	F06,F10,F11
+CP016-GAP-17	ਜ਼ਿੰਦਗੀ ਵਿੱਚ ਸੁੱਖ-ਦੁੱਖ ਆਉਂਦੇ ਰਹਿੰਦੇ ਹਨ।	application	P13	F06,F10,F11
+CP016-GAP-18	ਸਾਨੂੰ ਮਾਤਾ-ਪਿਤਾ ਦਾ ਆਦਰ ਕਰਨਾ ਚਾਹੀਦਾ ਹੈ।	application	P13	F06,F10,F11
+CP016-GAP-19	ਉਹ ਦਿਨ-ਰਾਤ ਮਿਹਨਤ ਕਰਦਾ ਹੈ।	application	P13	F06,F10,F11
+CP016-GAP-20	ਬੱਚਿਆਂ ਨੂੰ ਦੋ-ਦੋ ਲੱਡੂ ਮਿਲੇ।	application	P13	F06,F10,F11
+CP016-GAP-21	ਉਹ ਹੌਲੀ-ਹੌਲੀ ਤੁਰ ਰਿਹਾ ਸੀ।	application	P13	F06,F10,F11
+CP016-GAP-22	ਡਾ. ਹਰਜੀਤ ਸਿੰਘ ਹਸਪਤਾਲ ਪਹੁੰਚ ਗਏ ਹਨ।	application	P9 T	F06,F10,F11
+CP016-GAP-23	ਪ੍ਰੋ. ਗੁਰਮੀਤ ਕੌਰ ਪੰਜਾਬੀ ਪੜ੍ਹਾਉਂਦੇ ਹਨ।	application	P9 T	F06,F10,F11
+CP016-GAP-24	ਕਿਤਾਬ ਮੇਜ਼ ’ਤੇ ਪਈ ਹੈ।	application	P10 S	F06,F10,F11
+CP016-GAP-25	ਦੁੱਧ ਗਲਾਸ ’ਚ ਪਾ ਦਿਓ।	application	P10 S	F06,F10,F11
+CP016-GAP-26	ਕਿਹੜੀ ਟੀਮ ਨੇ ਫਾਈਨਲ ਜਿੱਤਿਆ?	application	P3	F06,F10,F11
+CP016-GAP-27	ਕੀ ਤੁਸੀਂ ਨਵੀਂ ਪੁਸਤਕ ਪੜ੍ਹੀ ਹੈ?	application	P3	F06,F10,F11
+CP016-GAP-28	ਤੁਹਾਡੇ ਸਕੂਲ ਦੀ ਛੁੱਟੀ ਕਿੰਨੇ ਵਜੇ ਹੁੰਦੀ ਹੈ?	application	P3	F06,F10,F11
+CP016-GAP-29	ਤੂੰ ਮੈਨੂੰ ਪਹਿਲਾਂ ਕਿਉਂ ਨਹੀਂ ਦੱਸਿਆ?	application	P3	F06,F10,F11
+CP016-GAP-30	ਉਹ ਜਾਣਨਾ ਚਾਹੁੰਦੀ ਸੀ ਕਿ ਨਤੀਜਾ ਕਦੋਂ ਆਵੇਗਾ।	application	P1	F06,F10,F11
+CP016-GAP-31	ਮੈਨੂੰ ਪਤਾ ਹੈ ਕਿ ਚਾਬੀ ਕਿੱਥੇ ਪਈ ਹੈ।	application	P1	F06,F10,F11
+CP016-GAP-32	ਅਧਿਆਪਕ ਨੇ ਦੱਸਿਆ ਕਿ ਮੇਲਾ ਕਿੱਥੇ ਲੱਗੇਗਾ।	application	P1	F06,F10,F11
+CP016-GAP-33	ਅਸੀਂ ਪੁੱਛਿਆ ਕਿ ਕਿਹੜੀ ਬੱਸ ਅੰਮ੍ਰਿਤਸਰ ਜਾਵੇਗੀ।	application	P1	F06,F10,F11
+CP016-GAP-34	ਸਾਥੀਓ, ਆਓ ਰੁੱਖ ਲਾਈਏ।	application	P2 V	F06,F10,F11
+CP016-GAP-35	ਭੈਣ ਜੀ, ਜ਼ਰਾ ਰਸਤਾ ਦੱਸੋ।	application	P2 V	F06,F10,F11
+CP016-GAP-36	ਹਾਂ, ਮੈਂ ਤੁਹਾਡੀ ਚਿੱਠੀ ਪੜ੍ਹ ਲਈ ਹੈ।	application	P2	F06,F10,F11
+CP016-GAP-37	ਨਹੀਂ, ਅੱਜ ਦਫ਼ਤਰ ਬੰਦ ਹੈ।	application	P2	F06,F10,F11
+CP016-GAP-38	ਬਾਗ਼ ਵਿੱਚ ਗੁਲਾਬ, ਗੇਂਦੇ ਅਤੇ ਚਮੇਲੀ ਦੇ ਫੁੱਲ ਹਨ।	application	P2	F06,F10,F11
+CP016-GAP-39	ਕਮੀਜ਼ਾਂ ਚਿੱਟੀਆਂ, ਨੀਲੀਆਂ ਅਤੇ ਹਰੀਆਂ ਸਨ।	application	P2	F06,F10,F11
+CP016-GAP-40	ਉਸ ਦੀ ਇੱਕੋ ਇੱਛਾ ਸੀ: ਪਿੰਡ ਵਿੱਚ ਸਕੂਲ ਖੋਲ੍ਹਣਾ।	application	P5	F06,F10,F11
+CP016-GAP-41	ਅੱਜ ਦੇ ਦੋ ਕੰਮ ਹਨ: ਪਾਠ ਪੜ੍ਹਨਾ ਅਤੇ ਚਿੱਠੀ ਲਿਖਣੀ।	application	P5	F06,F10,F11
+CP016-GAP-42	ਅਸੀਂ ਤਿੰਨ ਸ਼ਹਿਰ ਵੇਖੇ: ਪਟਿਆਲਾ, ਬਠਿੰਡਾ ਅਤੇ ਮਾਨਸਾ।	application	P5	F06,F10,F11
+CP016-GAP-43	ਇੱਕ ਗੱਲ ਯਾਦ ਰੱਖੋ: ਸਮਾਂ ਕਿਸੇ ਦੀ ਉਡੀਕ ਨਹੀਂ ਕਰਦਾ।	application	P5	F06,F10,F11
+CP016-GAP-44	ਸਾਰੇ ਵਿਦਿਆਰਥੀ ਇੱਕ-ਇੱਕ ਕਰ ਕੇ ਆਏ।	application	P13	F06,F10,F11
+CP016-GAP-45	ਰਸਤੇ ਵਿੱਚ ਥਾਂ-ਥਾਂ ਪਾਣੀ ਖੜ੍ਹਾ ਸੀ।	application	P13	F06,F10,F11
+CP016-GAP-46	ਉਸ ਨੇ ਵਾਰ-ਵਾਰ ਇਹੀ ਗੱਲ ਆਖੀ।	application	P13	F06,F10,F11
+CP016-GAP-47	ਭੈਣ-ਭਰਾ ਇਕੱਠੇ ਸਕੂਲ ਗਏ।	application	P13	F06,F10,F11
+CP016-GAP-48	ਸ਼ਾਬਾਸ਼! ਤੁਸੀਂ ਔਖਾ ਸਵਾਲ ਹੱਲ ਕਰ ਲਿਆ।	application	P6	F06,F10,F11
+CP016-GAP-49	ਹਾਏ! ਮੇਰੀ ਉਂਗਲ ਸੜ ਗਈ।	application	P6	F06,F10,F11
+CP016-GAP-50	ਅਫ਼ਸੋਸ! ਅਖ਼ੀਰਲਾ ਮੌਕਾ ਵੀ ਖੁੰਝ ਗਿਆ।	application	P6	F06,F10,F11
+CP016-GAP-51	ਵਾਹ! ਬੱਚਿਆਂ ਨੇ ਕਿੰਨਾ ਸੋਹਣਾ ਗੀਤ ਗਾਇਆ।	application	P6	F06,F10,F11
+CP016-GAP-52	ਬੱਲੇ! ਸਾਡੀ ਟੀਮ ਜਿੱਤ ਗਈ।	application	P6	F06,F10,F11
+CP016-GAP-53	ਓਹੋ! ਮੈਂ ਤਾਂ ਚਾਬੀ ਘਰ ਭੁੱਲ ਆਇਆ।	application	P6	F06,F10,F11
+CP016-GAP-54	ਪਾਣੀ ਦੀ ਵਾਰੀ ਕਿਸ ਦਿਨ ਹੈ?	application	P3	F06,F10,F11
+CP016-GAP-55	ਇਹ ਤਸਵੀਰ ਕਿਸ ਨੇ ਖਿੱਚੀ?	application	P3	F06,F10,F11
+CP016-GAP-56	ਕਿਹੜਾ ਰਸਤਾ ਹਸਪਤਾਲ ਵੱਲ ਜਾਂਦਾ ਹੈ?	application	P3	F06,F10,F11
+CP016-GAP-57	ਤੁਸੀਂ ਪਿਛਲੀ ਵਾਰ ਇੱਥੇ ਕਦੋਂ ਆਏ ਸੀ?	application	P3	F06,F10,F11
+CP016-GAP-58	ਬੱਸ ਅੱਜ ਦੇਰ ਨਾਲ ਕਿਉਂ ਆਈ?	application	P3	F06,F10,F11
+CP016-GAP-59	ਇਸ ਬੋਰੀ ਦਾ ਭਾਰ ਕਿੰਨਾ ਹੈ?	application	P3	F06,F10,F11
+CP016-GAP-60	ਮੈਨੂੰ ਯਾਦ ਨਹੀਂ ਕਿ ਮੇਰੀ ਛਤਰੀ ਕਿੱਥੇ ਹੈ।	application	P1	F06,F10,F11
+CP016-GAP-61	ਉਸ ਨੇ ਜਾਣਨਾ ਚਾਹਿਆ ਕਿ ਪੇਪਰ ਕਦੋਂ ਹੋਵੇਗਾ।	application	P1	F06,F10,F11
+CP016-GAP-62	ਸਾਨੂੰ ਪਤਾ ਲੱਗ ਗਿਆ ਕਿ ਆਵਾਜ਼ ਕਿੱਥੋਂ ਆ ਰਹੀ ਸੀ।	application	P1	F06,F10,F11
+CP016-GAP-63	ਉਹ ਸੋਚ ਰਿਹਾ ਸੀ ਕਿ ਘਰ ਕਿਵੇਂ ਪਹੁੰਚੇਗਾ।	application	P1	F06,F10,F11
+CP016-GAP-64	ਮਾਂ ਨੇ ਪੁੱਛਿਆ ਕਿ ਬੂਹਾ ਕਿਸ ਨੇ ਖੋਲ੍ਹਿਆ ਸੀ।	application	P1	F06,F10,F11
+CP016-GAP-65	ਉਸ ਨੇ ਦੱਸਿਆ ਕਿ ਖੇਡਾਂ ਕਿਉਂ ਮੁਲਤਵੀ ਹੋਈਆਂ।	application	P1	F06,F10,F11
+CP016-GAP-66	ਚਿੱਟੇ, ਨੀਲੇ ਅਤੇ ਪੀਲੇ ਝੰਡੇ ਲਹਿਰਾ ਰਹੇ ਸਨ।	application	P2	F06,F10,F11
+CP016-GAP-67	ਅਸੀਂ ਆਟਾ, ਘਿਓ ਅਤੇ ਖੰਡ ਖ਼ਰੀਦੇ।	application	P2	F06,F10,F11
+CP016-GAP-68	ਰੇਲਗੱਡੀ ਵਿੱਚ ਬੱਚੇ, ਜਵਾਨ ਤੇ ਬਜ਼ੁਰਗ ਸਫ਼ਰ ਕਰ ਰਹੇ ਸਨ।	application	P2	F06,F10,F11
+CP016-GAP-69	ਮੇਰੇ ਕੋਲ ਕਲਮ, ਦਵਾਤ ਅਤੇ ਕਾਗਜ਼ ਹਨ।	application	P2	F06,F10,F11
+CP016-GAP-70	ਮੈਂ ਸੋਮਵਾਰ, ਮੰਗਲਵਾਰ ਅਤੇ ਵੀਰਵਾਰ ਨੂੰ ਆਵਾਂਗਾ।	application	P2	F06,F10,F11
+CP016-GAP-71	ਰਵੀ, ਨੂਰ ਅਤੇ ਅਮਨ ਨੇ ਗੀਤ ਗਾਇਆ।	application	P2	F06,F10,F11
+CP016-GAP-72	ਮੇਰੇ ਦੋ ਸ਼ੌਕ ਹਨ: ਪੜ੍ਹਨਾ ਤੇ ਲਿਖਣਾ।	application	P5	F06,F10,F11
+CP016-GAP-73	ਉਸ ਨੇ ਇੱਕ ਸ਼ਰਤ ਰੱਖੀ: ਸਾਰੇ ਖਿਡਾਰੀ ਸਮੇਂ ਸਿਰ ਆਉਣ।	application	P5	F06,F10,F11
+CP016-GAP-74	ਸਾਨੂੰ ਤਿੰਨ ਰੰਗ ਚਾਹੀਦੇ ਹਨ: ਲਾਲ, ਪੀਲਾ ਅਤੇ ਨੀਲਾ।	application	P5	F06,F10,F11
+CP016-GAP-75	ਸੁਨੇਹਾ ਬੜਾ ਸਪਸ਼ਟ ਸੀ: ਅੱਜ ਛੁੱਟੀ ਹੈ।	application	P5	F06,F10,F11
+CP016-GAP-76	ਅਸੀਂ ਦੋ ਫ਼ਸਲਾਂ ਬੀਜੀਆਂ: ਕਣਕ ਤੇ ਸਰ੍ਹੋਂ।	application	P5	F06,F10,F11
+CP016-GAP-77	ਮੁਕਾਬਲੇ ਦੇ ਦੋ ਭਾਗ ਹਨ: ਲਿਖਤੀ ਤੇ ਮੌਖਿਕ।	application	P5	F06,F10,F11
+CP016-GAP-78	ਪਿੰਡ ਦੀ ਗਲੀ-ਗਲੀ ਵਿੱਚ ਰੌਣਕ ਸੀ।	application	P13	F06,F10,F11
+CP016-GAP-79	ਪਾਣੀ ਬੂੰਦ-ਬੂੰਦ ਕਰ ਕੇ ਡਿੱਗ ਰਿਹਾ ਹੈ।	application	P13	F06,F10,F11
+CP016-GAP-80	ਉਸ ਨੇ ਮੁੜ-ਮੁੜ ਉਹੀ ਸਵਾਲ ਪੁੱਛਿਆ।	application	P13	F06,F10,F11
+CP016-GAP-81	ਦੋਵੇਂ ਭੈਣਾਂ ਨਾਲ-ਨਾਲ ਤੁਰ ਰਹੀਆਂ ਸਨ।	application	P13	F06,F10,F11
+CP016-GAP-82	ਬੱਚਿਆਂ ਨੂੰ ਚਾਰ-ਚਾਰ ਪੈਨਸਿਲਾਂ ਮਿਲੀਆਂ।	application	P13	F06,F10,F11
+CP016-GAP-83	ਸਭ ਨੇ ਉੱਚੀ-ਉੱਚੀ ਗੀਤ ਗਾਇਆ।	application	P13	F06,F10,F11
+CP016-GAP-84	ਕਾਪੀ ਬਸਤੇ ’ਚ ਰੱਖ ਦਿਓ।	application	P10 S	F06,F10,F11
+CP016-GAP-85	ਮੈਂ ਸਕੂਲ ’ਚ ਪੜ੍ਹਾਉਂਦਾ ਹਾਂ।	application	P10 S	F06,F10,F11
+CP016-GAP-86	ਬਟੂਆ ਜੇਬ ’ਚੋਂ ਡਿੱਗ ਪਿਆ।	application	P10 S	F06,F10,F11
+CP016-GAP-87	ਬਿੱਲੀ ਕਮਰੇ ’ਚੋਂ ਨਿਕਲੀ।	application	P10 S	F06,F10,F11
+CP016-GAP-88	ਹੱਥ ਮੇਜ਼ ’ਤੇ ਰੱਖੋ।	application	P10 S	F06,F10,F11
+CP016-GAP-89	ਬੱਚਾ ਝੂਲੇ ’ਤੇ ਬੈਠਾ ਹੈ।	application	P10 S	F06,F10,F11
+CP016-GAP-90	ਡਾ. ਨਵਨੀਤ ਕੌਰ ਨੇ ਮਰੀਜ਼ ਦੀ ਜਾਂਚ ਕੀਤੀ।	application	P9 T	F06,F10,F11
+CP016-GAP-91	ਪ੍ਰੋ. ਗੁਰਦਿਆਲ ਸਿੰਘ ਨੇ ਭਾਸ਼ਣ ਦਿੱਤਾ।	application	P9 T	F06,F10,F11
+CP016-GAP-92	ਡਾ. ਮਨਪ੍ਰੀਤ ਅੱਜ ਛੁੱਟੀ ਉੱਤੇ ਹਨ।	application	P9 T	F06,F10,F11
+CP016-GAP-93	ਪ੍ਰੋ. ਰੁਪਿੰਦਰ ਨੇ ਪਾਠ ਪੜ੍ਹਾਇਆ।	application	P9 T	F06,F10,F11
+CP016-GAP-94	ਡਾ. ਰਾਜਨ ਨੇ ਰਿਪੋਰਟ ਪੜ੍ਹੀ।	application	P9 T	F06,F10,F11
+CP016-GAP-95	ਪ੍ਰੋ. ਸੁਰਜੀਤ ਕੌਰ ਨੇ ਕਿਤਾਬ ਲਿਖੀ।	application	P9 T	F06,F10,F11
+CP016-HYP-01	ਖਰਾ-ਖੋਟਾ	compound or repetition	P13 H	F03
+CP016-HYP-02	ਸੁੱਖ-ਦੁੱਖ	compound or repetition	P13 H	F03
+CP016-HYP-03	ਮਾਤਾ-ਪਿਤਾ	compound or repetition	P13 H	F03
+CP016-HYP-04	ਦਿਨ-ਰਾਤ	compound or repetition	P13 H	F03
+CP016-HYP-05	ਭੈਣ-ਭਰਾ	compound or repetition	P13 H	F03
+CP016-HYP-06	ਦੋ-ਦੋ	compound or repetition	P13 H	F03
+CP016-HYP-07	ਘਰ-ਘਰ	compound or repetition	P13 H	F03
+CP016-HYP-08	ਹੌਲੀ-ਹੌਲੀ	compound or repetition	P13 H	F03
+CP016-HYP-09	ਰੋਟੀ-ਪਾਣੀ	compound or repetition	P13 H	F03
+CP016-HYP-10	ਚਾਹ-ਪਾਣੀ	compound or repetition	P13 H	F03
+CP016-HYP-11	ਲੈਣ-ਦੇਣ	compound or repetition	P13 H	F03
+CP016-HYP-12	ਆਉਣਾ-ਜਾਣਾ	compound or repetition	P13 H	F03
+CP016-HYP-13	ਧੁੱਪ-ਛਾਂ	compound or repetition	P13 H	F03
+CP016-HYP-14	ਨਫ਼ਾ-ਨੁਕਸਾਨ	compound or repetition	P13 H	F03
+CP016-HYP-15	ਛੋਟਾ-ਵੱਡਾ	compound or repetition	P13 H	F03
+CP016-HYP-16	ਕਦੇ-ਕਦੇ	compound or repetition	P13 H	F03
+CP016-HYP-17	ਹੱਸਦਾ-ਹੱਸਦਾ	compound or repetition	P13 H	F03
+CP016-HYP-18	ਹਾਰ-ਜਿੱਤ	compound or repetition	P13 H	F03
+CP016-HYP-19	ਅਮੀਰ-ਗ਼ਰੀਬ	compound or repetition	P13 H	F03
+CP016-HYP-20	ਪਿੰਡ-ਪਿੰਡ	compound or repetition	P13 H	F03
+CP016-HYP-21	ਮਾਂ-ਪਿਉ	compound or repetition	P13 H	F03
+CP016-HYP-22	ਚੰਗਾ-ਮਾੜਾ	compound or repetition	P13 H	F03
+CP016-HYP-23	ਸਵੇਰ-ਸ਼ਾਮ	compound or repetition	P13 H	F03
+CP016-HYP-24	ਉੱਚਾ-ਨੀਵਾਂ	compound or repetition	P13 H	F03
+CP016-HYP-25	ਧੀ-ਪੁੱਤ	compound or repetition	P13 H	F03
+CP016-HYP-26	ਖ਼ਰੀਦ-ਵੇਚ	compound or repetition	P13 H	F03
+CP016-HYP-27	ਅੱਗੇ-ਪਿੱਛੇ	compound or repetition	P13 H	F03
+CP016-HYP-28	ਚੜ੍ਹਾਈ-ਉਤਰਾਈ	compound or repetition	P13 H	F03
+CP016-HYP-29	ਵਾਰ-ਵਾਰ	compound or repetition	P13 H	F03
+CP016-HYP-30	ਵੱਖ-ਵੱਖ	compound or repetition	P13 H	F03
+CP016-HYP-31	ਨਿੱਕੇ-ਨਿੱਕੇ	compound or repetition	P13 H	F03
+CP016-HYP-32	ਥਾਂ-ਥਾਂ	compound or repetition	P13 H	F03
+CP016-HYP-33	ਇੱਕ-ਇੱਕ	compound or repetition	P13 H	F03
+CP016-HYP-34	ਰੋਜ਼-ਰੋਜ਼	compound or repetition	P13 H	F03
+CP016-HYP-35	ਕਦਮ-ਕਦਮ	compound or repetition	P13 H	F03
+CP016-HYP-36	ਆਪੋ-ਆਪਣਾ	compound or repetition	P13 H	F03
+CP016-HYP-37	ਹੱਥ-ਪੈਰ	compound or repetition	P13 H	F03
+CP016-HYP-38	ਖੇਡ-ਕੁੱਦ	compound or repetition	P13 H	F03
+CP016-HYP-39	ਚਾਲ-ਚਲਣ	compound or repetition	P13 H	F03
+CP016-HYP-40	ਮਾਂ-ਧੀ	compound or repetition	P13 H	F03
+CP016-HYP-41	ਲਾਭ-ਹਾਨੀ	compound or repetition	P13 H	F03
+CP016-HYP-42	ਉੱਪਰ-ਹੇਠਾਂ	compound or repetition	P13 H	F03
+CP016-HYP-43	ਅੰਦਰ-ਬਾਹਰ	compound or repetition	P13 H	F03
+CP016-HYP-44	ਨੇੜੇ-ਦੂਰ	compound or repetition	P13 H	F03
+CP016-HYP-45	ਖੱਟਾ-ਮਿੱਠਾ	compound or repetition	P13 H	F03
+CP016-HYP-46	ਨਵਾਂ-ਪੁਰਾਣਾ	compound or repetition	P13 H	F03
+CP016-HYP-47	ਉੱਠਣਾ-ਬੈਠਣਾ	compound or repetition	P13 H	F03
+CP016-HYP-48	ਰਹਿਣ-ਸਹਿਣ	compound or repetition	P13 H	F03
+CP016-HYP-49	ਖਾਣ-ਪੀਣ	compound or repetition	P13 H	F03
+CP016-HYP-50	ਪੜ੍ਹਨਾ-ਲਿਖਣਾ	compound or repetition	P13 H	F03
+CP016-HYP-51	ਜੰਮਣਾ-ਮਰਨਾ	compound or repetition	P13 H	F03
+CP016-HYP-52	ਭਲਾ-ਬੁਰਾ	compound or repetition	P13 H	F03
+CP016-HYP-53	ਗਲੀ-ਗਲੀ	compound or repetition	P13 H	F03
+CP016-HYP-54	ਸ਼ਹਿਰ-ਸ਼ਹਿਰ	compound or repetition	P13 H	F03
+CP016-HYP-55	ਬੂੰਦ-ਬੂੰਦ	compound or repetition	P13 H	F03
+CP016-HYP-56	ਰਤਾ-ਰਤਾ	compound or repetition	P13 H	F03
+CP016-HYP-57	ਪਲ-ਪਲ	compound or repetition	P13 H	F03
+CP016-HYP-58	ਮੁੜ-ਮੁੜ	compound or repetition	P13 H	F03
+CP016-HYP-59	ਤਿੰਨ-ਤਿੰਨ	compound or repetition	P13 H	F03
+CP016-HYP-60	ਚਾਰ-ਚਾਰ	compound or repetition	P13 H	F03
+CP016-HYP-61	ਜਲਦੀ-ਜਲਦੀ	compound or repetition	P13 H	F03
+CP016-HYP-62	ਉੱਚੀ-ਉੱਚੀ	compound or repetition	P13 H	F03
+CP016-HYP-63	ਵੱਡੇ-ਵੱਡੇ	compound or repetition	P13 H	F03
+CP016-HYP-64	ਨਾਲ-ਨਾਲ	compound or repetition	P13 H	F03
+CP016-LIST-0	ਬਸਤੇ ਵਿੱਚ ਕਾਪੀ, ਪੈਨਸਿਲ ਅਤੇ ਕਿਤਾਬ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-1	ਟੋਕਰੀ ਵਿੱਚ ਸੇਬ, ਕੇਲੇ ਅਤੇ ਅੰਗੂਰ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-10	ਝੋਲੇ ਵਿੱਚ ਰੋਟੀ, ਅਚਾਰ ਅਤੇ ਗੁੜ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-11	ਥਾਲੀ ਵਿੱਚ ਦਾਲ, ਚੌਲ ਅਤੇ ਸਲਾਦ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-12	ਦਰਾਜ਼ ਵਿੱਚ ਮੋਹਰ, ਕੈਂਚੀ ਅਤੇ ਫੀਤਾ ਹਨ।	application	P2 P5 P12	F08,F15,F16,F22
+CP016-LIST-13	ਸੰਦੂਕ ਵਿੱਚ ਫੁਲਕਾਰੀ, ਦਰੀ ਅਤੇ ਖੇਸ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-14	ਕਿਆਰੀ ਵਿੱਚ ਪਾਲਕ, ਮੇਥੀ ਅਤੇ ਧਨੀਆ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-15	ਟਰੇਅ ਵਿੱਚ ਕੱਪ, ਕੇਤਲੀ ਅਤੇ ਚਮਚਾ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-16	ਲਿਫ਼ਾਫ਼ੇ ਵਿੱਚ ਚਿੱਠੀ, ਤਸਵੀਰ ਅਤੇ ਰਸੀਦ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-17	ਦਵਾਈਆਂ ਵਾਲੇ ਡੱਬੇ ਵਿੱਚ ਰੂੰ, ਪੱਟੀ ਅਤੇ ਟੇਪ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-18	ਵਿਹੜੇ ਵਿੱਚ ਮੰਜਾ, ਕੁਰਸੀ ਅਤੇ ਮੇਜ਼ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-19	ਸਟੇਜ ਉੱਤੇ ਢੋਲ, ਤਬਲਾ ਅਤੇ ਹਾਰਮੋਨੀਅਮ ਹਨ।	application	P2 P5 P12	F08,F15,F16,F22
+CP016-LIST-2	ਮੇਜ਼ ਉੱਤੇ ਗਲਾਸ, ਪਲੇਟ ਅਤੇ ਚਮਚਾ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-20	ਥੈਲੇ ਵਿੱਚ ਗਾਜਰਾਂ, ਮੂਲੀਆਂ ਅਤੇ ਸ਼ਲਗਮ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-21	ਸ਼ੈਲਫ਼ ਉੱਤੇ ਸ਼ਬਦਕੋਸ਼, ਰਸਾਲਾ ਅਤੇ ਨਾਵਲ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-22	ਸੰਦਾਂ ਵਾਲੇ ਬਕਸੇ ਵਿੱਚ ਹਥੌੜਾ, ਆਰੀ ਅਤੇ ਰੰਦਾ ਹਨ।	application	P2 P5 P12	F08,F15,F16,F22
+CP016-LIST-23	ਗੱਡੀ ਵਿੱਚ ਨਕਸ਼ਾ, ਟਾਰਚ ਅਤੇ ਕੰਬਲ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-24	ਜਮਾਤ ਵਿੱਚ ਬੋਰਡ, ਚਾਕ ਅਤੇ ਡਸਟਰ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-25	ਚਿੱਤਰ ਵਿੱਚ ਪਹਾੜ, ਨਦੀ ਅਤੇ ਪੁਲ ਹਨ।	application	P2 P5 P12	F08,F15,F16,F22
+CP016-LIST-26	ਭੰਡਾਰ ਵਿੱਚ ਆਟਾ, ਚੌਲ ਅਤੇ ਦਾਲ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-27	ਕਮਰੇ ਵਿੱਚ ਪੱਖਾ, ਘੜੀ ਅਤੇ ਸ਼ੀਸ਼ਾ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-28	ਪਰਾਤ ਵਿੱਚ ਆਟਾ, ਲੂਣ ਅਤੇ ਘਿਓ ਹਨ।	application	P2 P5 P12	F08,F15,F16,F22
+CP016-LIST-29	ਨਕਸ਼ੇ ਉੱਤੇ ਸੜਕ, ਨਹਿਰ ਅਤੇ ਰੇਲਵੇ ਲਾਈਨ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-3	ਬਾਗ਼ ਵਿੱਚ ਅੰਬ, ਅਮਰੂਦ ਅਤੇ ਨਿੰਬੂ ਹਨ।	application	P2 P5 P12	F08,F15,F16,F22
+CP016-LIST-30	ਫ਼ਾਈਲ ਵਿੱਚ ਅਰਜ਼ੀ, ਸਰਟੀਫਿਕੇਟ ਅਤੇ ਹਲਫ਼ਨਾਮਾ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-31	ਖੇਡਾਂ ਵਾਲੇ ਬੈਗ ਵਿੱਚ ਕਮੀਜ਼, ਪਤਲੂਨ ਅਤੇ ਟਾਈ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-32	ਪਲੇਟ ਵਿੱਚ ਖੀਰਾ, ਟਮਾਟਰ ਅਤੇ ਪਿਆਜ਼ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-33	ਕਾਰਡ ਉੱਤੇ ਨਾਂ, ਪਤਾ ਅਤੇ ਤਸਵੀਰ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-34	ਖਿਡੌਣਿਆਂ ਦੀ ਟੋਕਰੀ ਵਿੱਚ ਗੁੱਡੀ, ਗੇਂਦ ਅਤੇ ਗੱਡੀ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-35	ਛੱਤ ਉੱਤੇ ਟੈਂਕੀ, ਐਂਟੀਨਾ ਅਤੇ ਪਤੰਗ ਹਨ।	application	P2 P5 P12	F08,F15,F16,F22
+CP016-LIST-4	ਦੁਕਾਨ ਵਿੱਚ ਚਾਹ, ਖੰਡ ਅਤੇ ਦੁੱਧ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-5	ਅਲਮਾਰੀ ਵਿੱਚ ਕਮੀਜ਼, ਕੋਟ ਅਤੇ ਪੱਗ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-6	ਡੱਬੇ ਵਿੱਚ ਸੂਈ, ਧਾਗਾ ਅਤੇ ਬਟਨ ਹਨ।	application	P2 P5 P12	F08,F15,F16,F22
+CP016-LIST-7	ਮੈਦਾਨ ਵਿੱਚ ਗੇਂਦ, ਬੱਲਾ ਅਤੇ ਹੈਲਮਟ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-8	ਰਸੋਈ ਵਿੱਚ ਲੂਣ, ਮਿਰਚ ਅਤੇ ਹਲਦੀ ਹਨ।	application	P2 P5 P12	F08,F12,F15,F16,F22
+CP016-LIST-9	ਬਕਸੇ ਵਿੱਚ ਤਾਲਾ, ਚਾਬੀ ਅਤੇ ਰੱਸੀ ਹਨ।	application	P2 P5 P12	F08,F15,F16,F22
+CP016-MRK-APOSTROPHE	ਛੁੱਟ-ਮਰੋੜੀ ’	symbol	P10 B	F01,F02
+CP016-MRK-BRACKET	ਬਰੈਕਟ ( )	symbol	P8 B	F01,F02
+CP016-MRK-COLON	ਦੁਬਿੰਦੀ :	symbol	P5 B	F01,F02
+CP016-MRK-COLON_DASH	ਦੁਬਿੰਦੀ-ਡੈਸ਼ :—	symbol	P12 B	F01,F02
+CP016-MRK-COMMA	ਕਾਮਾ ,	symbol	P2 B	F01,F02
+CP016-MRK-DANDI	ਡੰਡੀ ।	symbol	P1 B	F01,F02
+CP016-MRK-DASH	ਡੈਸ਼ —	symbol	P11 B	F01,F02
+CP016-MRK-DOT	ਬਿੰਦੀ .	symbol	P9 B	F01,F02
+CP016-MRK-EXCLAMATION	ਵਿਸਮਿਕ ਚਿੰਨ੍ਹ !	symbol	P6 B	F01,F02
+CP016-MRK-HYPHEN	ਜੋੜਨੀ -	symbol	P13 B	F01,F02
+CP016-MRK-QUESTION	ਪ੍ਰਸ਼ਨ-ਚਿੰਨ੍ਹ ?	symbol	P3 B	F01,F02
+CP016-MRK-QUOTES	ਪੁੱਠੇ ਕਾਮੇ “ ”	symbol	P7 B	F01,F02
+CP016-MRK-SEMICOLON	ਬਿੰਦੀ-ਕਾਮਾ ;	symbol	P4 B	F01,F02
+CP016-NOTE-0	ਸਾਡੀ ਕਪਤਾਨ (ਨਵਜੋਤ ਕੌਰ) ਨੇ ਟੀਮ ਨੂੰ ਵਧਾਈ ਦਿੱਤੀ।	application	P8	F08,F22
+CP016-NOTE-1	ਮੇਰੇ ਮਾਮਾ ਜੀ (ਸੁਰਜੀਤ ਸਿੰਘ) ਅੱਜ ਘਰ ਆਏ।	application	P8	F08,F22
+CP016-NOTE-10	ਸਾਲਾਨਾ ਸਮਾਗਮ (ਇਨਾਮ ਵੰਡ ਸਮਾਰੋਹ) ਸ਼ਨੀਵਾਰ ਨੂੰ ਹੋਵੇਗਾ।	application	P8	F08,F22
+CP016-NOTE-11	ਮੇਰਾ ਮਨਪਸੰਦ ਫਲ (ਅੰਬ) ਗਰਮੀਆਂ ਵਿੱਚ ਮਿਲਦਾ ਹੈ।	application	P8	F08,F22
+CP016-NOTE-12	ਨਾਟਕ ਦਾ ਪਹਿਲਾ ਦ੍ਰਿਸ਼ (ਪਿੰਡ ਦੀ ਸੱਥ) ਸਭ ਨੂੰ ਪਸੰਦ ਆਇਆ।	application	P8	F08,F22
+CP016-NOTE-13	ਸਾਡੇ ਸਕੂਲ ਦੀ ਪੱਤਰਿਕਾ (ਨਵੀਂ ਸਵੇਰ) ਛਪ ਗਈ ਹੈ।	application	P8	F08,F22
+CP016-NOTE-14	ਸਕੂਲ ਦੀ ਸਭ ਤੋਂ ਛੋਟੀ ਜਮਾਤ (ਪਹਿਲੀ) ਦੇ ਬੱਚੇ ਮੰਚ ਉੱਤੇ ਆਏ।	application	P8	F08,F22
+CP016-NOTE-15	ਇਸ ਮੁਹਿੰਮ ਦਾ ਮੁੱਖ ਮੰਤਵ (ਪਾਣੀ ਦੀ ਬੱਚਤ) ਸਭ ਲਈ ਮਹੱਤਵਪੂਰਨ ਹੈ।	application	P8	F08,F22
+CP016-NOTE-2	ਸਕੂਲ ਦੀ ਮੁੱਖ ਅਧਿਆਪਕਾ (ਬੀਬੀ ਅਮਰਜੀਤ ਕੌਰ) ਨੇ ਸਭਾ ਦੀ ਸ਼ੁਰੂਆਤ ਕੀਤੀ।	application	P8	F08,F22
+CP016-NOTE-3	ਇਸ ਪੁਸਤਕ ਦੇ ਲੇਖਕ (ਜਸਵੰਤ ਸਿੰਘ) ਨੂੰ ਸਨਮਾਨ ਮਿਲਿਆ।	application	P8	F08,F22
+CP016-NOTE-4	ਪਿੰਡ ਦੇ ਸਰਪੰਚ (ਕਰਨੈਲ ਸਿੰਘ) ਨੇ ਮਤਾ ਪੜ੍ਹਿਆ।	application	P8	F08,F22
+CP016-NOTE-5	ਸਾਡੀ ਟੀਮ ਦਾ ਗੋਲਕੀਪਰ (ਅਰਜਨ) ਅੱਜ ਨਹੀਂ ਖੇਡੇਗਾ।	application	P8	F08,F22
+CP016-NOTE-6	ਮੇਰੀ ਵੱਡੀ ਭੈਣ (ਗਗਨਦੀਪ) ਲੁਧਿਆਣੇ ਰਹਿੰਦੀ ਹੈ।	application	P8	F08,F22
+CP016-NOTE-7	ਮੁਕਾਬਲੇ ਦੀ ਜੇਤੂ (ਰਮਨਦੀਪ) ਨੇ ਆਪਣਾ ਤਜਰਬਾ ਸਾਂਝਾ ਕੀਤਾ।	application	P8	F08,F22
+CP016-NOTE-8	ਪਹਿਲੀ ਬੱਸ (ਸਵੇਰ ਵਾਲੀ) ਅੱਜ ਰੱਦ ਹੋ ਗਈ।	application	P8	F08,F22
+CP016-NOTE-9	ਨਵੀਂ ਇਮਾਰਤ (ਪੁਸਤਕਾਲਾ) ਵਿਦਿਆਰਥੀਆਂ ਲਈ ਖੋਲ੍ਹ ਦਿੱਤੀ ਗਈ।	application	P8	F08,F22
+CP016-ORDER-0	“ਯਾਤਰੀਆਂ ਨੂੰ ਰੋਕੋ ਨਾ, ਜਾਣ ਦਿਓ।” / “ਯਾਤਰੀਆਂ ਨੂੰ ਰੋਕੋ, ਨਾ ਜਾਣ ਦਿਓ।”	application	B P2	F18
+CP016-ORDER-1	“ਬੱਚਿਆਂ ਨੂੰ ਰੋਕੋ ਨਾ, ਲੰਘਣ ਦਿਓ।” / “ਬੱਚਿਆਂ ਨੂੰ ਰੋਕੋ, ਨਾ ਲੰਘਣ ਦਿਓ।”	application	B P2	F18
+CP016-ORDER-10	“ਕਿਸਾਨਾਂ ਨੂੰ ਰੋਕੋ ਨਾ, ਟਰਾਲੀਆਂ ਲਿਜਾਣ ਦਿਓ।” / “ਕਿਸਾਨਾਂ ਨੂੰ ਰੋਕੋ, ਨਾ ਟਰਾਲੀਆਂ ਲਿਜਾਣ ਦਿਓ।”	application	B P2	F18
+CP016-ORDER-11	“ਗਾਇਕਾਂ ਨੂੰ ਰੋਕੋ ਨਾ, ਅਭਿਆਸ ਕਰਨ ਦਿਓ।” / “ਗਾਇਕਾਂ ਨੂੰ ਰੋਕੋ, ਨਾ ਅਭਿਆਸ ਕਰਨ ਦਿਓ।”	application	B P2	F18
+CP016-ORDER-12	“ਮਜ਼ਦੂਰਾਂ ਨੂੰ ਰੋਕੋ ਨਾ, ਕੰਮ ਸ਼ੁਰੂ ਕਰਨ ਦਿਓ।” / “ਮਜ਼ਦੂਰਾਂ ਨੂੰ ਰੋਕੋ, ਨਾ ਕੰਮ ਸ਼ੁਰੂ ਕਰਨ ਦਿਓ।”	application	B P2	F18
+CP016-ORDER-13	“ਪੱਤਰਕਾਰਾਂ ਨੂੰ ਰੋਕੋ ਨਾ, ਤਸਵੀਰਾਂ ਖਿੱਚਣ ਦਿਓ।” / “ਪੱਤਰਕਾਰਾਂ ਨੂੰ ਰੋਕੋ, ਨਾ ਤਸਵੀਰਾਂ ਖਿੱਚਣ ਦਿਓ।”	application	B P2	F18
+CP016-ORDER-14	“ਦਰਸ਼ਕਾਂ ਨੂੰ ਰੋਕੋ ਨਾ, ਬੈਠਣ ਦਿਓ।” / “ਦਰਸ਼ਕਾਂ ਨੂੰ ਰੋਕੋ, ਨਾ ਬੈਠਣ ਦਿਓ।”	application	B P2	F18
+CP016-ORDER-15	“ਦੌੜਾਕਾਂ ਨੂੰ ਰੋਕੋ ਨਾ, ਦੌੜਨ ਦਿਓ।” / “ਦੌੜਾਕਾਂ ਨੂੰ ਰੋਕੋ, ਨਾ ਦੌੜਨ ਦਿਓ।”	application	B P2	F18
+CP016-ORDER-2	“ਖਿਡਾਰੀਆਂ ਨੂੰ ਰੋਕੋ ਨਾ, ਖੇਡਣ ਦਿਓ।” / “ਖਿਡਾਰੀਆਂ ਨੂੰ ਰੋਕੋ, ਨਾ ਖੇਡਣ ਦਿਓ।”	application	B P2	F18
+CP016-ORDER-3	“ਬੁਲਾਰੇ ਨੂੰ ਰੋਕੋ ਨਾ, ਬੋਲਣ ਦਿਓ।” / “ਬੁਲਾਰੇ ਨੂੰ ਰੋਕੋ, ਨਾ ਬੋਲਣ ਦਿਓ।”	application	B P2	F18
+CP016-ORDER-4	“ਵਿਦਿਆਰਥੀ ਨੂੰ ਰੋਕੋ ਨਾ, ਪੜ੍ਹਨ ਦਿਓ।” / “ਵਿਦਿਆਰਥੀ ਨੂੰ ਰੋਕੋ, ਨਾ ਪੜ੍ਹਨ ਦਿਓ।”	application	B P2	F18
+CP016-ORDER-5	“ਮਹਿਮਾਨਾਂ ਨੂੰ ਰੋਕੋ ਨਾ, ਅੰਦਰ ਆਉਣ ਦਿਓ।” / “ਮਹਿਮਾਨਾਂ ਨੂੰ ਰੋਕੋ, ਨਾ ਅੰਦਰ ਆਉਣ ਦਿਓ।”	application	B P2	F18
+CP016-ORDER-6	“ਕਲਾਕਾਰਾਂ ਨੂੰ ਰੋਕੋ ਨਾ, ਗਾਉਣ ਦਿਓ।” / “ਕਲਾਕਾਰਾਂ ਨੂੰ ਰੋਕੋ, ਨਾ ਗਾਉਣ ਦਿਓ।”	application	B P2	F18
+CP016-ORDER-7	“ਸਾਥੀਆਂ ਨੂੰ ਰੋਕੋ ਨਾ, ਅੱਗੇ ਵਧਣ ਦਿਓ।” / “ਸਾਥੀਆਂ ਨੂੰ ਰੋਕੋ, ਨਾ ਅੱਗੇ ਵਧਣ ਦਿਓ।”	application	B P2	F18
+CP016-ORDER-8	“ਪਾਠਕਾਂ ਨੂੰ ਰੋਕੋ ਨਾ, ਕਿਤਾਬਾਂ ਲੈਣ ਦਿਓ।” / “ਪਾਠਕਾਂ ਨੂੰ ਰੋਕੋ, ਨਾ ਕਿਤਾਬਾਂ ਲੈਣ ਦਿਓ।”	application	B P2	F18
+CP016-ORDER-9	“ਟੀਮਾਂ ਨੂੰ ਰੋਕੋ ਨਾ, ਮੈਦਾਨ ਵਿੱਚ ਉਤਰਨ ਦਿਓ।” / “ਟੀਮਾਂ ਨੂੰ ਰੋਕੋ, ਨਾ ਮੈਦਾਨ ਵਿੱਚ ਉਤਰਨ ਦਿਓ।”	application	B P2	F18
+CP016-PLAIN-01	ਮੇਰਾ ਘਰ	ordinary modifier + noun	P13 H	F03
+CP016-PLAIN-02	ਲਾਲ ਕਿਤਾਬ	ordinary modifier + noun	P13 H	F03
+CP016-PLAIN-03	ਉੱਚੀ ਕੰਧ	ordinary modifier + noun	P13 H	F03
+CP016-PLAIN-04	ਠੰਢਾ ਪਾਣੀ	ordinary modifier + noun	P13 H	F03
+CP016-PLAIN-05	ਮਿੱਠਾ ਅੰਬ	ordinary modifier + noun	P13 H	F03
+CP016-PLAIN-06	ਤੁਹਾਡਾ ਪਿੰਡ	ordinary modifier + noun	P13 H	F03
+CP016-PLAIN-07	ਪੁਰਾਣਾ ਖੂਹ	ordinary modifier + noun	P13 H	F03
+CP016-PLAIN-08	ਸੋਹਣਾ ਫੁੱਲ	ordinary modifier + noun	P13 H	F03
+CP016-PLAIN-09	ਤੇਜ਼ ਹਵਾ	ordinary modifier + noun	P13 H	F03
+CP016-PLAIN-10	ਨਵੀਂ ਕਮੀਜ਼	ordinary modifier + noun	P13 H	F03
+CP016-PLAIN-11	ਕਾਲਾ ਘੋੜਾ	ordinary modifier + noun	P13 H	F03
+CP016-PLAIN-12	ਸਾਡਾ ਸਕੂਲ	ordinary modifier + noun	P13 H	F03
+CP016-SEN-01	ਵਾਹ! ਤੁਸੀਂ ਤਾਂ ਕਮਾਲ ਹੀ ਕਰ ਦਿੱਤਾ।	application	P6 P1	F08,F22
+CP016-SEN-02	ਹੈਂ! ਇਹ ਕੀ ਹੋ ਗਿਆ?	application	P6 P3	F08,F22
+CP016-SEN-03	ਅਧਿਆਪਕ ਨੇ ਕਿਹਾ, “ਰੋਜ਼ ਅਭਿਆਸ ਕਰੋ।”	application	P7 P1	F08,F22
+CP016-SEN-04	ਮਾਂ ਨੇ ਪੁੱਛਿਆ, “ਤੂੰ ਰੋਟੀ ਖਾ ਲਈ ਹੈ?”	application	P7 P3	F08,F22
+CP016-SEN-05	ਮੈਂ ਕਾਪੀ, ਕਿਤਾਬ ਅਤੇ ਪੈੱਨ ਖ਼ਰੀਦੇ।	application	P2	F08,F22
+CP016-SEN-06	ਉਸ ਨੇ ਪੁੱਛਿਆ ਕਿ ਬੱਸ ਕਦੋਂ ਚੱਲੇਗੀ।	application	P1	F08,F22
+CP016-SEN-07	ਬੱਚਿਓ, ਧਿਆਨ ਨਾਲ ਸੁਣੋ।	application	P2 V	F08,F22
+CP016-SEN-08	ਮਾਤਾ-ਪਿਤਾ ਘਰ ਵਿੱਚ ਹਨ।	application	P13 H	F08,F22
+CP016-SEN-09	ਘਰ-ਘਰ ਦੀਵੇ ਜਗ ਰਹੇ ਹਨ।	application	P13	F08,F22
+CP016-SEN-10	ਉਹ ਛੱਤ ’ਤੇ ਖੜ੍ਹਾ ਹੈ।	application	P10 S	F08,F22
+CP016-SEN-11	ਕੀ ਤੁਸੀਂ ਕੱਲ੍ਹ ਸਕੂਲ ਜਾਓਗੇ?	application	P3	F08,F22
+CP016-SEN-12	ਡਾ. ਅਮਰਜੀਤ ਸਿੰਘ ਛੁੱਟੀ ’ਤੇ ਹਨ।	application	P9 T P10	F08,F22
+CP016-SEN-13	“ਮੈਂ ਕੱਲ੍ਹ ਆਵਾਂਗਾ,” ਉਸ ਨੇ ਕਿਹਾ।	application	P7 P2	F08,F22
+CP016-SEN-14	ਅਫ਼ਸੋਸ! ਅਸੀਂ ਮੈਚ ਹਾਰ ਗਏ।	application	P6	F08,F22
+CP016-SEN-15	ਨਹੀਂ, ਮੈਂ ਅੱਜ ਨਹੀਂ ਆ ਸਕਦਾ।	application	P2	F08,F22
+CP016-SEN-16	ਮੇਰੇ ਦੋ ਮਨਪਸੰਦ ਵਿਸ਼ੇ ਹਨ: ਪੰਜਾਬੀ ਅਤੇ ਗਣਿਤ।	application	P5	F08,F22
+CP016-SHT-01	ਕਿਤਾਬ ਮੇਜ਼ ’ਤੇ ਪਈ ਹੈ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-02	ਪੰਛੀ ਰੁੱਖ ’ਤੇ ਬੈਠਾ ਹੈ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-03	ਉਹ ਘੋੜੇ ’ਤੇ ਚੜ੍ਹਿਆ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-04	ਕੰਧ ’ਤੇ ਤਸਵੀਰ ਲੱਗੀ ਹੈ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-05	ਪਾਣੀ ਘੜੇ ’ਚ ਹੈ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-06	ਬੱਚੇ ਕਮਰੇ ’ਚ ਖੇਡਦੇ ਹਨ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-07	ਪੈਸੇ ਜੇਬ ’ਚ ਰੱਖ ਲਓ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-08	ਮੱਛੀਆਂ ਦਰਿਆ ’ਚ ਤੈਰਦੀਆਂ ਹਨ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-09	ਉਹ ਕਮਰੇ ’ਚੋਂ ਬਾਹਰ ਆਇਆ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SHT-10	ਬਾਲਟੀ ’ਚੋਂ ਪਾਣੀ ਕੱਢੋ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SHT-11	ਇਹਨਾਂ ’ਚੋਂ ਇੱਕ ਚੁਣ ਲਓ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SHT-12	ਖੇਤ ’ਚੋਂ ਘਾਹ ਵੱਢੋ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SHT-13	ਮੈਦਾਨ ’ਚ ਖਿਡਾਰੀ ਇਕੱਠੇ ਹੋਏ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-14	ਉਸ ਨੇ ਪੱਤਰ ਲਿਫ਼ਾਫ਼ੇ ’ਚ ਰੱਖਿਆ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-15	ਉਨ੍ਹਾਂ ਨੇ ਪਿੰਡ ’ਚ ਸਕੂਲ ਖੋਲ੍ਹਿਆ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-16	ਬਾਗ਼ ’ਚ ਫੁੱਲ ਖਿੜੇ ਹਨ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-17	ਬੱਚੇ ਨੇ ਬਸਤੇ ’ਚੋਂ ਕਾਪੀ ਕੱਢੀ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SHT-18	ਭੀੜ ’ਚੋਂ ਇੱਕ ਆਵਾਜ਼ ਆਈ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SHT-19	ਬੱਦਲਾਂ ’ਚੋਂ ਚੰਦ ਨਿਕਲਿਆ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SHT-20	ਉਸ ਨੇ ਡੱਬੇ ’ਚੋਂ ਮਿਠਾਈ ਕੱਢੀ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SHT-21	ਦਰਵਾਜ਼ੇ ’ਤੇ ਨਾਂ ਲਿਖਿਆ ਹੈ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-22	ਰੇਲਗੱਡੀ ਪੁਲ ’ਤੇ ਰੁਕੀ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-23	ਦੀਵਾ ਬਨੇਰੇ ’ਤੇ ਰੱਖੋ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-24	ਚਿੜੀ ਟਾਹਣੀ ’ਤੇ ਬੈਠੀ ਹੈ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-25	ਘੜੀ ਕੰਧ ’ਤੇ ਟੰਗੀ ਹੈ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-26	ਕਿਸ਼ਤੀ ਪਾਣੀ ’ਤੇ ਤੈਰ ਰਹੀ ਹੈ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-27	ਕਿਰਨ ਨੇ ਕਾਗਜ਼ ’ਤੇ ਨਕਸ਼ਾ ਬਣਾਇਆ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-28	ਲੋਕ ਅੱਡੇ ’ਤੇ ਖੜ੍ਹੇ ਸਨ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-29	ਕਬੂਤਰ ਛੱਤ ’ਤੇ ਉੱਤਰਿਆ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-30	ਵੇਲ ਵਾੜ ’ਤੇ ਚੜ੍ਹ ਗਈ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-31	ਕਲਮ ਕਾਪੀ ’ਤੇ ਰੱਖ ਦਿਓ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-32	ਬਜ਼ੁਰਗ ਮੰਜੇ ’ਤੇ ਬੈਠੇ ਸਨ। ← ਉੱਤੇ	application	P10 S	F07
+CP016-SHT-33	ਪਿੰਡ ’ਚ ਮੇਲਾ ਲੱਗਿਆ ਹੈ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-34	ਉਸ ਨੇ ਗਲਾਸ ’ਚ ਦੁੱਧ ਪਾਇਆ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-35	ਵਿਹੜੇ ’ਚ ਬੱਚੇ ਖੇਡ ਰਹੇ ਹਨ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-36	ਹਵਾ ’ਚ ਫੁੱਲਾਂ ਦੀ ਮਹਿਕ ਸੀ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-37	ਬੱਸ ’ਚ ਕੋਈ ਸੀਟ ਖ਼ਾਲੀ ਨਹੀਂ ਸੀ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-38	ਖੂਹ ’ਚ ਪਾਣੀ ਘੱਟ ਗਿਆ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-39	ਰਵੀ ਨੇ ਡਾਇਰੀ ’ਚ ਪਤਾ ਲਿਖਿਆ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-40	ਮੁਕਾਬਲੇ ’ਚ ਅੱਠ ਟੀਮਾਂ ਨੇ ਹਿੱਸਾ ਲਿਆ। ← ਵਿੱਚ	application	P10 S	F07
+CP016-SHT-41	ਸੰਦੂਕ ’ਚੋਂ ਖੇਸ ਕੱਢ ਲਓ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SHT-42	ਬੱਸ ’ਚੋਂ ਤਿੰਨ ਸਵਾਰੀਆਂ ਉਤਰੀਆਂ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SHT-43	ਉਸ ਨੇ ਕਿਤਾਬ ’ਚੋਂ ਪਰਚੀ ਕੱਢੀ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SHT-44	ਜੰਗਲ ’ਚੋਂ ਇੱਕ ਹਿਰਨ ਨਿਕਲਿਆ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SHT-45	ਚੁੱਲ੍ਹੇ ’ਚੋਂ ਧੂੰਆਂ ਨਿਕਲ ਰਿਹਾ ਸੀ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SHT-46	ਟੋਕਰੀ ’ਚੋਂ ਦੋ ਅੰਬ ਚੁੱਕ ਲਓ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SHT-47	ਅਲਮਾਰੀ ’ਚੋਂ ਕੋਟ ਕੱਢ ਦਿਓ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SHT-48	ਕਤਾਰ ’ਚੋਂ ਇੱਕ ਮੁੰਡਾ ਬਾਹਰ ਆਇਆ। ← ਵਿੱਚੋਂ	application	P10 S	F07
+CP016-SP-0	ਮਾਂ ਨੇ ਪੁੱਛਿਆ, “ਦਵਾਈ ਕਦੋਂ ਲੈਣੀ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਦਵਾਈ ਖਾਣੇ ਤੋਂ ਬਾਅਦ ਲੈਣੀ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-1	ਅਧਿਆਪਕ ਨੇ ਪੁੱਛਿਆ, “ਕਿਸ ਨੇ ਕਵਿਤਾ ਲਿਖੀ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਕਵਿਤਾ ਸੁਖਮਨ ਨੇ ਲਿਖੀ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-10	ਦਾਦੀ ਨੇ ਪੁੱਛਿਆ, “ਚਿੱਠੀ ਕਿੱਥੋਂ ਆਈ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਚਿੱਠੀ ਪਟਿਆਲੇ ਤੋਂ ਆਈ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-11	ਖਿਡਾਰੀ ਨੇ ਪੁੱਛਿਆ, “ਮੈਚ ਕਿੱਥੇ ਹੋਵੇਗਾ?” ਜਵਾਬ ਮਿਲਿਆ, “ਮੈਚ ਪਿੰਡ ਦੇ ਮੈਦਾਨ ਵਿੱਚ ਹੋਵੇਗਾ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-12	ਜਸਪ੍ਰੀਤ ਨੇ ਪੁੱਛਿਆ, “ਬੱਸ ਕਿੱਥੇ ਰੁਕੇਗੀ?” ਜਵਾਬ ਮਿਲਿਆ, “ਬੱਸ ਚੌਕ ਕੋਲ ਰੁਕੇਗੀ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-13	ਅਮਨ ਨੇ ਪੁੱਛਿਆ, “ਇਹ ਚਾਬੀ ਕਿਸ ਦੀ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਇਹ ਚਾਬੀ ਪਹਿਰੇਦਾਰ ਦੀ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-14	ਕਿਸਾਨ ਨੇ ਪੁੱਛਿਆ, “ਮੰਡੀ ਕਿੰਨੀ ਦੂਰ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਮੰਡੀ ਦੋ ਕਿਲੋਮੀਟਰ ਦੂਰ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-15	ਸੰਪਾਦਕ ਨੇ ਪੁੱਛਿਆ, “ਲੇਖ ਕਦੋਂ ਛਪੇਗਾ?” ਜਵਾਬ ਮਿਲਿਆ, “ਲੇਖ ਐਤਵਾਰ ਨੂੰ ਛਪੇਗਾ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-16	ਨਰਸ ਨੇ ਪੁੱਛਿਆ, “ਪਰਚੀ ਕਿਸ ਕੋਲ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਪਰਚੀ ਮਰੀਜ਼ ਕੋਲ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-17	ਮਨਦੀਪ ਨੇ ਪੁੱਛਿਆ, “ਨਹਿਰ ਦਾ ਪਾਣੀ ਕਦੋਂ ਆਵੇਗਾ?” ਜਵਾਬ ਮਿਲਿਆ, “ਪਾਣੀ ਸੋਮਵਾਰ ਨੂੰ ਆਵੇਗਾ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-18	ਕੰਡਕਟਰ ਨੇ ਪੁੱਛਿਆ, “ਕਿੰਨੀਆਂ ਸਵਾਰੀਆਂ ਉਤਰਨਗੀਆਂ?” ਜਵਾਬ ਮਿਲਿਆ, “ਅਗਲੇ ਅੱਡੇ ਉੱਤੇ ਚਾਰ ਸਵਾਰੀਆਂ ਉਤਰਨਗੀਆਂ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-19	ਸੀਮਾ ਨੇ ਪੁੱਛਿਆ, “ਪੁਰਾਣੀਆਂ ਅਖ਼ਬਾਰਾਂ ਕਿੱਥੇ ਰੱਖੀਆਂ ਹਨ?” ਜਵਾਬ ਮਿਲਿਆ, “ਉਹ ਪਿਛਲੇ ਕਮਰੇ ਵਿੱਚ ਪਈਆਂ ਹਨ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-2	ਯਾਤਰੀ ਨੇ ਪੁੱਛਿਆ, “ਗੱਡੀ ਕਿਹੜੇ ਪਲੇਟਫਾਰਮ ਉੱਤੇ ਆਵੇਗੀ?” ਜਵਾਬ ਮਿਲਿਆ, “ਗੱਡੀ ਦੂਜੇ ਪਲੇਟਫਾਰਮ ਉੱਤੇ ਆਵੇਗੀ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-20	ਦਰਜ਼ੀ ਨੇ ਪੁੱਛਿਆ, “ਕਮੀਜ਼ ਦੀਆਂ ਬਾਹਾਂ ਕਿੰਨੀਆਂ ਲੰਮੀਆਂ ਰੱਖਣੀਆਂ ਹਨ?” ਜਵਾਬ ਮਿਲਿਆ, “ਬਾਹਾਂ ਕੂਹਣੀ ਤੱਕ ਰੱਖਣੀਆਂ ਹਨ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-21	ਚੌਕੀਦਾਰ ਨੇ ਪੁੱਛਿਆ, “ਬਾਹਰ ਕੌਣ ਖੜ੍ਹਾ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਬਾਹਰ ਡਾਕੀਆ ਖੜ੍ਹਾ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-22	ਹਰਪ੍ਰੀਤ ਨੇ ਪੁੱਛਿਆ, “ਸੜਕ ਕਿਉਂ ਬੰਦ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਪੁਲ ਦੀ ਮੁਰੰਮਤ ਹੋ ਰਹੀ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-23	ਪਾਠਕ ਨੇ ਪੁੱਛਿਆ, “ਕਹਾਣੀ ਦਾ ਅੰਤ ਕਿਵੇਂ ਬਦਲਿਆ?” ਜਵਾਬ ਮਿਲਿਆ, “ਲੇਖਕ ਨੇ ਆਖ਼ਰੀ ਦ੍ਰਿਸ਼ ਮੁੜ ਲਿਖਿਆ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-24	ਬੀਬੀ ਜੀ ਨੇ ਪੁੱਛਿਆ, “ਦੁੱਧ ਕਿੰਨਾ ਬਚਿਆ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਅੱਧਾ ਲਿਟਰ ਦੁੱਧ ਬਚਿਆ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-25	ਹਰਮਨ ਨੇ ਪੁੱਛਿਆ, “ਸਭਾ ਦੀ ਪ੍ਰਧਾਨਗੀ ਕੌਣ ਕਰੇਗਾ?” ਜਵਾਬ ਮਿਲਿਆ, “ਸਭਾ ਦੀ ਪ੍ਰਧਾਨਗੀ ਸਰਪੰਚ ਕਰੇਗੀ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-26	ਸਰਪੰਚ ਨੇ ਪੁੱਛਿਆ, “ਇਸ ਵਾਰ ਕਿੰਨੇ ਬੂਟੇ ਲੱਗੇ ਹਨ?” ਜਵਾਬ ਮਿਲਿਆ, “ਇਸ ਵਾਰ ਸੌ ਬੂਟੇ ਲੱਗੇ ਹਨ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-27	ਦੀਪਕ ਨੇ ਪੁੱਛਿਆ, “ਮੇਲੇ ਦਾ ਉਦਘਾਟਨ ਕਿਸ ਨੇ ਕੀਤਾ?” ਜਵਾਬ ਮਿਲਿਆ, “ਪਿੰਡ ਦੀ ਸਭ ਤੋਂ ਵੱਡੀ ਉਮਰ ਦੀ ਬੀਬੀ ਨੇ ਕੀਤਾ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-28	ਮੁਸਾਫ਼ਰ ਨੇ ਪੁੱਛਿਆ, “ਟਿਕਟ ਕਿੱਥੋਂ ਮਿਲੇਗੀ?” ਜਵਾਬ ਮਿਲਿਆ, “ਟਿਕਟ ਸਾਹਮਣੇ ਵਾਲੀ ਬਾਰੀ ਤੋਂ ਮਿਲੇਗੀ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-29	ਕਪਤਾਨ ਨੇ ਪੁੱਛਿਆ, “ਪਹਿਲਾ ਓਵਰ ਕੌਣ ਕਰੇਗਾ?” ਜਵਾਬ ਮਿਲਿਆ, “ਪਹਿਲਾ ਓਵਰ ਮਨਵੀਰ ਕਰੇਗਾ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-3	ਕੋਚ ਨੇ ਪੁੱਛਿਆ, “ਅਭਿਆਸ ਕਿੰਨੇ ਵਜੇ ਸ਼ੁਰੂ ਹੋਵੇਗਾ?” ਜਵਾਬ ਮਿਲਿਆ, “ਅਭਿਆਸ ਸਵੇਰੇ ਛੇ ਵਜੇ ਸ਼ੁਰੂ ਹੋਵੇਗਾ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-30	ਕਿਰਨ ਨੇ ਪੁੱਛਿਆ, “ਖੇਡਾਂ ਲਈ ਨਾਂ ਕਦੋਂ ਤੱਕ ਦੇਣੇ ਹਨ?” ਜਵਾਬ ਮਿਲਿਆ, “ਸ਼ੁੱਕਰਵਾਰ ਤੱਕ ਨਾਂ ਦੇਣੇ ਹਨ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-31	ਮੁੱਖ ਅਧਿਆਪਕ ਨੇ ਪੁੱਛਿਆ, “ਕਿਹੜੀ ਜਮਾਤ ਨੇ ਨਾਟਕ ਤਿਆਰ ਕੀਤਾ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਅੱਠਵੀਂ ਜਮਾਤ ਨੇ ਨਾਟਕ ਤਿਆਰ ਕੀਤਾ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-32	ਗਾਇਕਾ ਨੇ ਪੁੱਛਿਆ, “ਸਾਜ਼ ਕਿਸ ਨੇ ਸੁਰ ਕੀਤੇ ਹਨ?” ਜਵਾਬ ਮਿਲਿਆ, “ਸਾਜ਼ ਉਸਤਾਦ ਜੀ ਨੇ ਸੁਰ ਕੀਤੇ ਹਨ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-33	ਨਿਰਦੇਸ਼ਕ ਨੇ ਪੁੱਛਿਆ, “ਨਾਟਕ ਦਾ ਪਹਿਲਾ ਦ੍ਰਿਸ਼ ਕਿੱਥੇ ਫ਼ਿਲਮਾਇਆ ਜਾਵੇਗਾ?” ਜਵਾਬ ਮਿਲਿਆ, “ਪਹਿਲਾ ਦ੍ਰਿਸ਼ ਹਵੇਲੀ ਵਿੱਚ ਫ਼ਿਲਮਾਇਆ ਜਾਵੇਗਾ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-34	ਚਿੱਤਰਕਾਰ ਨੇ ਪੁੱਛਿਆ, “ਕੰਧ ਲਈ ਕਿਹੜਾ ਰੰਗ ਚੁਣਿਆ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਹਲਕਾ ਨੀਲਾ ਰੰਗ ਚੁਣਿਆ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-35	ਤਰਖਾਣ ਨੇ ਪੁੱਛਿਆ, “ਦਰਵਾਜ਼ਾ ਕਿਸ ਪਾਸੇ ਖੁੱਲ੍ਹੇਗਾ?” ਜਵਾਬ ਮਿਲਿਆ, “ਦਰਵਾਜ਼ਾ ਵਿਹੜੇ ਵੱਲ ਖੁੱਲ੍ਹੇਗਾ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-36	ਭੈਣ ਨੇ ਪੁੱਛਿਆ, “ਸੱਦਾ ਕਿਸ ਨੇ ਭੇਜਿਆ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਸੱਦਾ ਮਾਸੀ ਨੇ ਭੇਜਿਆ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-37	ਦਾਦਾ ਜੀ ਨੇ ਪੁੱਛਿਆ, “ਚਰਖਾ ਕਿੱਥੇ ਪਿਆ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਚਰਖਾ ਦਲਾਨ ਵਿੱਚ ਪਿਆ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-38	ਗੁਰਨੂਰ ਨੇ ਪੁੱਛਿਆ, “ਇਹ ਰਸਤਾ ਕਿੱਧਰ ਜਾਂਦਾ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਇਹ ਰਸਤਾ ਨਹਿਰ ਤੱਕ ਜਾਂਦਾ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-39	ਅਰਸ਼ਦੀਪ ਨੇ ਪੁੱਛਿਆ, “ਪ੍ਰਦਰਸ਼ਨੀ ਕਿੰਨੇ ਦਿਨ ਚੱਲੇਗੀ?” ਜਵਾਬ ਮਿਲਿਆ, “ਪ੍ਰਦਰਸ਼ਨੀ ਹਫ਼ਤਾ ਭਰ ਚੱਲੇਗੀ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-4	ਡਾਕਟਰ ਨੇ ਪੁੱਛਿਆ, “ਦਰਦ ਕਿੱਥੇ ਹੁੰਦਾ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਦਰਦ ਸੱਜੇ ਗੋਡੇ ਵਿੱਚ ਹੁੰਦਾ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-40	ਪੱਤਰਕਾਰ ਨੇ ਪੁੱਛਿਆ, “ਪਾਣੀ ਦੀ ਸਪਲਾਈ ਕਦੋਂ ਬਹਾਲ ਹੋਵੇਗੀ?” ਜਵਾਬ ਮਿਲਿਆ, “ਸਪਲਾਈ ਸ਼ਾਮ ਤੱਕ ਬਹਾਲ ਹੋਵੇਗੀ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-41	ਸਕੱਤਰ ਨੇ ਪੁੱਛਿਆ, “ਮਤੇ ਦੇ ਹੱਕ ਵਿੱਚ ਕਿੰਨੀਆਂ ਵੋਟਾਂ ਪਈਆਂ?” ਜਵਾਬ ਮਿਲਿਆ, “ਮਤੇ ਦੇ ਹੱਕ ਵਿੱਚ ਸੱਤ ਵੋਟਾਂ ਪਈਆਂ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-42	ਰੀਤ ਨੇ ਪੁੱਛਿਆ, “ਇਸ ਕਵਿਤਾ ਵਿੱਚ ਕਿਸ ਰੁੱਤ ਦਾ ਵਰਣਨ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਇਸ ਕਵਿਤਾ ਵਿੱਚ ਬਸੰਤ ਦਾ ਵਰਣਨ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-43	ਵਿਦਿਆਰਥਣ ਨੇ ਪੁੱਛਿਆ, “ਫ਼ਾਰਮ ਕਿੱਥੇ ਜਮ੍ਹਾਂ ਕਰਵਾਉਣਾ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਫ਼ਾਰਮ ਦਫ਼ਤਰ ਵਿੱਚ ਜਮ੍ਹਾਂ ਕਰਵਾਉਣਾ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-44	ਸੁਖਬੀਰ ਨੇ ਪੁੱਛਿਆ, “ਪਹੀਆ ਕਿਵੇਂ ਟੁੱਟਿਆ?” ਜਵਾਬ ਮਿਲਿਆ, “ਪਹੀਆ ਟੋਏ ਵਿੱਚ ਵੱਜ ਕੇ ਟੁੱਟਿਆ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-45	ਪ੍ਰਬੰਧਕ ਨੇ ਪੁੱਛਿਆ, “ਮਹਿਮਾਨ ਕਿਸ ਵੇਲੇ ਪਹੁੰਚਣਗੇ?” ਜਵਾਬ ਮਿਲਿਆ, “ਮਹਿਮਾਨ ਦੁਪਹਿਰ ਤੱਕ ਪਹੁੰਚਣਗੇ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-46	ਦੁਭਾਸ਼ੀਏ ਨੇ ਪੁੱਛਿਆ, “ਭਾਸ਼ਣ ਕਿਸ ਭਾਸ਼ਾ ਵਿੱਚ ਹੋਵੇਗਾ?” ਜਵਾਬ ਮਿਲਿਆ, “ਭਾਸ਼ਣ ਪੰਜਾਬੀ ਵਿੱਚ ਹੋਵੇਗਾ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-47	ਰੁਪਿੰਦਰ ਨੇ ਪੁੱਛਿਆ, “ਇਸ ਕਿਤਾਬ ਦਾ ਅਨੁਵਾਦ ਕਿਸ ਨੇ ਕੀਤਾ?” ਜਵਾਬ ਮਿਲਿਆ, “ਅਨੁਵਾਦ ਸਾਡੀ ਅਧਿਆਪਕਾ ਨੇ ਕੀਤਾ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-5	ਦੁਕਾਨਦਾਰ ਨੇ ਪੁੱਛਿਆ, “ਕਿੰਨਾ ਕੱਪੜਾ ਚਾਹੀਦਾ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਦੋ ਮੀਟਰ ਕੱਪੜਾ ਚਾਹੀਦਾ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-6	ਪਿਤਾ ਨੇ ਪੁੱਛਿਆ, “ਨਤੀਜਾ ਕਦੋਂ ਆਵੇਗਾ?” ਜਵਾਬ ਮਿਲਿਆ, “ਨਤੀਜਾ ਭਲਕੇ ਆਵੇਗਾ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-7	ਮਾਲੀ ਨੇ ਪੁੱਛਿਆ, “ਨਵੇਂ ਬੂਟੇ ਕਿੱਥੇ ਲਾਉਣੇ ਹਨ?” ਜਵਾਬ ਮਿਲਿਆ, “ਨਵੇਂ ਬੂਟੇ ਗੇਟ ਕੋਲ ਲਾਉਣੇ ਹਨ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-8	ਲਾਇਬ੍ਰੇਰੀਅਨ ਨੇ ਪੁੱਛਿਆ, “ਕਿਹੜੀ ਕਿਤਾਬ ਚਾਹੀਦੀ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਕਹਾਣੀਆਂ ਦੀ ਕਿਤਾਬ ਚਾਹੀਦੀ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-SP-9	ਗਾਹਕ ਨੇ ਪੁੱਛਿਆ, “ਇਹ ਥੈਲਾ ਕਿੰਨੇ ਦਾ ਹੈ?” ਜਵਾਬ ਮਿਲਿਆ, “ਇਹ ਥੈਲਾ ਪੰਜਾਹ ਰੁਪਏ ਦਾ ਹੈ।”	application	P7 P3 P1 P2	F08,F13,F14,F21,F22
+CP016-TITLE-0	ਡਾ. ਅਮਨਦੀਪ ਕੌਰ ਨੇ ਜਾਂਚ ਕੀਤੀ।	application	P9 T	F19
+CP016-TITLE-1	ਪ੍ਰੋ. ਗੁਰਪ੍ਰੀਤ ਸਿੰਘ ਨੇ ਭਾਸ਼ਣ ਦਿੱਤਾ।	application	P9 T	F19
+CP016-TITLE-10	ਡਾ. ਨਵਦੀਪ ਨੇ ਕੈਂਪ ਲਾਇਆ।	application	P9 T	F19
+CP016-TITLE-11	ਪ੍ਰੋ. ਜਸਵੰਤ ਸਿੰਘ ਨੇ ਬਹਿਸ ਕਰਵਾਈ।	application	P9 T	F19
+CP016-TITLE-12	ਡਾ. ਮਹਿਕ ਨੇ ਬੱਚਿਆਂ ਨਾਲ ਗੱਲ ਕੀਤੀ।	application	P9 T	F19
+CP016-TITLE-13	ਪ੍ਰੋ. ਦਲਜੀਤ ਨੇ ਕਵਿਤਾ ਸੁਣਾਈ।	application	P9 T	F19
+CP016-TITLE-14	ਡਾ. ਅਰਸ਼ ਨੇ ਬੁਖ਼ਾਰ ਮਾਪਿਆ।	application	P9 T	F19
+CP016-TITLE-15	ਪ੍ਰੋ. ਜੋਤੀ ਨੇ ਪੁਸਤਕ ਦੀ ਸਮੀਖਿਆ ਕੀਤੀ।	application	P9 T	F19
+CP016-TITLE-2	ਡਾ. ਕਿਰਨ ਨੇ ਦਵਾਈ ਲਿਖੀ।	application	P9 T	F19
+CP016-TITLE-3	ਪ੍ਰੋ. ਹਰਪਾਲ ਨੇ ਲੇਖ ਪੜ੍ਹਿਆ।	application	P9 T	F19
+CP016-TITLE-4	ਡਾ. ਇਕਬਾਲ ਸਿੰਘ ਨੇ ਅੱਖਾਂ ਦੀ ਜਾਂਚ ਕੀਤੀ।	application	P9 T	F19
+CP016-TITLE-5	ਪ੍ਰੋ. ਮਨਜੀਤ ਕੌਰ ਨੇ ਪੁਸਤਕ ਲਿਖੀ।	application	P9 T	F19
+CP016-TITLE-6	ਡਾ. ਰਮਨ ਨੇ ਮਰੀਜ਼ ਨੂੰ ਆਰਾਮ ਦੀ ਸਲਾਹ ਦਿੱਤੀ।	application	P9 T	F19
+CP016-TITLE-7	ਪ੍ਰੋ. ਸੁਖਵੰਤ ਨੇ ਪਾਠ ਸਮਝਾਇਆ।	application	P9 T	F19
+CP016-TITLE-8	ਡਾ. ਸਹਿਜ ਨੇ ਰਿਪੋਰਟ ਵੇਖੀ।	application	P9 T	F19
+CP016-TITLE-9	ਪ੍ਰੋ. ਬਲਜੀਤ ਕੌਰ ਨੇ ਖੋਜ ਪੱਤਰ ਪੇਸ਼ ਕੀਤਾ।	application	P9 T	F19
+CP016-USE-01	ਸਧਾਰਨ ਬਿਆਨੀਆ ਵਾਕ ਦੇ ਅੰਤ ਵਿੱਚ	rule	P1	F04,F05,F09,F20
+CP016-USE-02	ਸਿੱਧਾ ਸਵਾਲ ਪੁੱਛਣ ਵਾਲੇ ਵਾਕ ਦੇ ਅੰਤ ਵਿੱਚ	rule	P3	F04,F05,F09,F20
+CP016-USE-03	ਖ਼ੁਸ਼ੀ, ਗ਼ਮੀ ਜਾਂ ਹੈਰਾਨੀ ਪ੍ਰਗਟ ਕਰਨ ਵਾਲੇ ਸ਼ਬਦ ਪਿੱਛੋਂ	rule	P6	F04,F05,F09,F20
+CP016-USE-04	ਵਾਕ ਵਿੱਚ ਇੱਕੋ ਕਿਸਮ ਦੇ ਕਈ ਸ਼ਬਦਾਂ ਨੂੰ ਵੱਖ-ਵੱਖ ਕਰਨ ਲਈ	rule	P2	F04,F05,F09,F20
+CP016-USE-05	ਪੜ੍ਹਦਿਆਂ ਸਭ ਤੋਂ ਛੋਟਾ ਠਹਿਰਾਅ ਦੱਸਣ ਲਈ	rule	P2	F04,F05,F09,F20
+CP016-USE-06	ਕਾਮੇ ਤੋਂ ਵੱਧ ਪਰ ਡੰਡੀ ਤੋਂ ਘੱਟ ਠਹਿਰਾਅ ਦੱਸਣ ਲਈ	rule	P4	F04,F05,F09,F20
+CP016-USE-07	ਕਿਸੇ ਕਥਨ ਦੀ ਵਿਆਖਿਆ ਜਾਂ ਵੇਰਵਾ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ	rule	P5	F04,F05,F09,F20
+CP016-USE-08	ਸੂਚੀ ਤੋਂ ਪਹਿਲਾਂ ਦੋ ਬਿੰਦੀਆਂ ਨਾਲ ਲੰਮੀ ਲਕੀਰ ਜੋੜ ਕੇ ਵੇਰਵਾ ਸ਼ੁਰੂ ਕਰਨ ਲਈ	rule	P12	F04,F05,F09,F20
+CP016-USE-09	ਬੋਲਦਿਆਂ ਗੱਲ ਅਚਾਨਕ ਟੁੱਟਣ ਜਾਂ ਵਿਚਾਰ ਬਦਲਣ ਵੇਲੇ	rule	P11 S	F04,F05,F09,F20
+CP016-USE-10	ਕਿਸੇ ਦੇ ਕਹੇ ਸ਼ਬਦ ਹੂ-ਬ-ਹੂ ਲਿਖਣ ਲਈ	rule	P7	F04,F05,F09,F20
+CP016-USE-11	ਵਾਕ ਵਿਚਲੇ ਸ਼ਬਦ ਦਾ ਅਰਥ ਜਾਂ ਵਾਧੂ ਜਾਣਕਾਰੀ ਘੇਰ ਕੇ ਲਿਖਣ ਲਈ	rule	P8	F04,F05,F09,F20
+CP016-USE-12	ਮਾਤਾ ਤੇ ਪਿਤਾ ਵਰਗੇ ਜੁੜਵੇਂ ਸ਼ਬਦਾਂ ਦੇ ਹਿੱਸੇ ਜੋੜਨ ਲਈ	rule	P13	F04,F05,F09,F20
+CP016-USE-13	ਦੁਹਰਾਏ ਗਏ ਸ਼ਬਦਾਂ ਨੂੰ ਆਪਸ ਵਿੱਚ ਜੋੜਨ ਲਈ	rule	P13	F04,F05,F09,F20
+CP016-USE-14	ਸ਼ਬਦ ਵਿੱਚੋਂ ਛੱਡੇ ਗਏ ਅੱਖਰ ਦੀ ਥਾਂ ਦੱਸਣ ਲਈ	rule	P10	F04,F05,F09,F20
+CP016-USE-15	ਡਾਕਟਰ ਅਤੇ ਪ੍ਰੋਫ਼ੈਸਰ ਦੇ ਸੰਖੇਪ ਰੂਪਾਂ ਪਿੱਛੋਂ	rule	P9 T	F04,F05,F09,F20
+PUN-001-CP016-PUNCTUATION-A001	ਤੁਸੀਂ ਪਿੰਡ ਕਦੋਂ ਪਹੁੰਚੋਗੇ▢ → ?	application	P3	F10
+PUN-001-CP016-PUNCTUATION-A002	ਕੱਲ੍ਹ ਸਾਰੇ ਸਕੂਲ ਖੁੱਲ੍ਹੇ ਰਹਿਣਗੇ▢ → ।	application	P1	F10
+PUN-001-CP016-PUNCTUATION-A003	ਟੋਕਰੀ ਵਿੱਚ ਅੰਬ▢ ਸੇਬ ਅਤੇ ਨਾਸ਼ਪਾਤੀਆਂ ਸਨ। → ,	application	P2	F10
+PUN-001-CP016-PUNCTUATION-A004	ਵਾਹ▢ ਕਿੰਨਾ ਸੋਹਣਾ ਦ੍ਰਿਸ਼ ਹੈ। → !	application	P6	F10
+PUN-001-CP016-PUNCTUATION-A005	ਮਾਪਿਆਂ ਨੇ ਬੱਚਿਆਂ ਦੀ ਦੇਖ▢ਭਾਲ ਕੀਤੀ। → -	application	P13	F10
+PUN-001-CP016-PUNCTUATION-A006	ਤਿੰਨ ਚੀਜ਼ਾਂ ਲਿਆਓ▢ ਕਾਗਜ਼, ਕਲਮ ਅਤੇ ਸਿਆਹੀ। → :	application	P5	F10
+PUN-001-CP016-PUNCTUATION-A007	ਸਾਡੇ ਕਪਤਾਨ ▢ਮਨਜੀਤ ਸਿੰਘ▢ ਨੇ ਟਰਾਫ਼ੀ ਲਈ। → ( )	application	P8	F10
+PUN-001-CP016-PUNCTUATION-A008	ਅਧਿਆਪਕ ਨੇ ਕਿਹਾ, ▢ਸਮੇਂ ਦੀ ਕਦਰ ਕਰੋ।▢ → “ ”	application	P7	F10
+PUN-001-CP016-PUNCTUATION-A009	ਸਿਮਰਨ▢ ਮੇਰੀ ਕਿਤਾਬ ਵੀ ਲਿਆਈਂ। → ,	application	P2 V	F10
+PUN-001-CP016-PUNCTUATION-A010	ਕੀ ਅੱਜ ਡਾਕਘਰ ਖੁੱਲ੍ਹਾ ਹੈ▢ → ?	application	P3	F10
+PUN-001-CP016-PUNCTUATION-A011	ਪ੍ਰੋ▢ ਜਸਪਾਲ ਸਿੰਘ ਨੇ ਕਵਿਤਾ ਪੜ੍ਹੀ। → .	application	P9 T	F10
+PUN-001-CP016-PUNCTUATION-A012	ਹਾਏ▢ ਮੇਰੇ ਪੈਰ ਵਿੱਚ ਕੰਡਾ ਚੁੱਭ ਗਿਆ। → !	application	P6	F10
